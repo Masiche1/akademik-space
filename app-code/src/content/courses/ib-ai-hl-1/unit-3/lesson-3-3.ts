@@ -43,10 +43,100 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Radian measure",
+            figure: {
+              kind: "geometry",
+              view: { x: [-4, 4], y: [-4, 4] },
+              grid: true,
+              axes: true,
+              elements: [
+                { t: "circle", center: [0, 0], r: 3, dashed: true },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "O",
+                  labelOffset: [0.3, -0.4],
+                },
+                { t: "segment", from: [0, 0], to: [3, 0] },
+                { t: "segment", from: [0, 0], to: [1.5, 2.6] },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [3, 0],
+                    [2.6, 1.5],
+                    [1.5, 2.6],
+                  ],
+                  fill: "url(#g-violet)",
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [3, 0],
+                  to: [1.5, 2.6],
+                  radius: 0.7,
+                  label: "$\\frac{\\pi}{3}$",
+                },
+                {
+                  t: "label",
+                  at: [2.35, 1.75],
+                  text: "$s=r\\theta$",
+                  offset: [0.2, 0.2],
+                },
+                { t: "label", at: [1.3, 0.3], text: "$r$", offset: [0, -0.4] },
+              ],
+              caption:
+                "Arc length $s=r\\theta$ and sector area $A=\\frac12r^2\\theta$ with $\\theta$ in radians.",
+            },
             body: "Convert with $\\theta_{\\text{rad}}=\\theta_{\\text{deg}}\\times\\frac{\\pi}{180}$. In radians an arc has length $s=r\\theta$ and a sector has area $A=\\frac12r^2\\theta$. These are simpler than the degree versions. Set the GDC to radian mode when working with radians; most errors come from the wrong mode.",
           },
           {
             heading: "Identities",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 1.5], y: [-1.5, 1.5] },
+              grid: true,
+              axes: true,
+              elements: [
+                { t: "circle", center: [0, 0], r: 1 },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "O",
+                  labelOffset: [0.3, -0.3],
+                },
+                { t: "segment", from: [0, 0], to: [0.5, 0.87] },
+                { t: "point", at: [0.5, 0.87], label: "$P$" },
+                { t: "segment", from: [0.5, 0.87], to: [0.5, 0], dashed: true },
+                {
+                  t: "segment",
+                  from: [0.5, 0.87],
+                  to: [0, 0.87],
+                  dashed: true,
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [1, 0],
+                  to: [0.5, 0.87],
+                  radius: 0.5,
+                  label: "$\\theta$",
+                },
+                {
+                  t: "label",
+                  at: [0.3, -0.15],
+                  text: "$\\cos\\theta$",
+                  offset: [0, -0.3],
+                },
+                {
+                  t: "label",
+                  at: [-0.35, 0.5],
+                  text: "$\\sin\\theta$",
+                  offset: [-0.5, 0],
+                },
+              ],
+              caption:
+                "On the unit circle, $\\cos\\theta$ and $\\sin\\theta$ are the coordinates of $P$, so $\\sin^2\\theta+\\cos^2\\theta=1$.",
+            },
             body: "On the unit circle $\\sin^2\\theta+\\cos^2\\theta=1$ and $\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}$. The double angle identities are $\\sin2\\theta=2\\sin\\theta\\cos\\theta$ and $\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta=1-2\\sin^2\\theta=2\\cos^2\\theta-1$. The sign of $\\sin\\theta$ or $\\cos\\theta$ is decided by the quadrant, so state it before taking a square root.",
           },
         ],
@@ -67,6 +157,39 @@ export const lesson33: Lesson = {
             "A sector of a circle of radius 6 cm has angle $\\frac{\\pi}{3}$. Find its arc length and area.",
           solution:
             "Arc length $s=6\\times\\frac\\pi3=2\\pi\\approx6.28$ cm. Area $A=\\frac12(36)\\frac\\pi3=6\\pi\\approx18.8$ cm$^2$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-8, 8], y: [-8, 8] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "circle", center: [0, 0], r: 6, dashed: true },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.4] },
+              { t: "segment", from: [0, 0], to: [6, 0] },
+              { t: "segment", from: [0, 0], to: [3, 5.2] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [5.2, 3],
+                  [3, 5.2],
+                ],
+                fill: "url(#g-violet)",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [6, 0],
+                to: [3, 5.2],
+                radius: 1,
+                label: "$\\frac{\\pi}{3}$",
+              },
+              { t: "label", at: [4.4, 3.5], text: "$r=6$", offset: [0.3, 0.3] },
+            ],
+            caption:
+              "Sector of radius $6$ cm and angle $\\frac{\\pi}{3}$ radians.",
+          },
         },
       },
       questions: [
@@ -1001,6 +1124,147 @@ export const lesson33: Lesson = {
             ],
           },
         },
+        {
+          id: "aihl-u3-radians-identities-q17",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The diagram shows a sector of a circle of radius $4$ cm with angle $\\theta=\\frac{\\pi}{2}$ radians. Find the length of the arc $AB$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-6, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "circle", center: [0, 0], r: 4, dashed: true },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.4] },
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              { t: "segment", from: [0, 0], to: [0, 4] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [3, 2],
+                  [2, 3],
+                  [0, 4],
+                ],
+                fill: "url(#g-violet)",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4, 0],
+                to: [0, 4],
+                radius: 0.8,
+                label: "$\\frac{\\pi}{2}$",
+              },
+              { t: "label", at: [2.8, 2.8], text: "$A$", offset: [0, 0.3] },
+              { t: "label", at: [4.2, 0], text: "$B$", offset: [0, -0.4] },
+            ],
+            caption: "Sector with $r=4$ and $\\theta=\\frac{\\pi}{2}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Arc length $s$",
+                answer: 6.28,
+                tolerance: 0.005,
+                unit: "cm",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Arc length",
+                statement: "$s=r\\theta$ ($\\theta$ in radians)",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Apply $s=r\\theta$ with $r=4$ and $\\theta=\\frac{\\pi}{2}$.",
+                working: "s=4\\times\\frac{\\pi}{2}=2\\pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate to 3 significant figures.",
+                working: "s\\approx6.28\\text{ cm}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$s=2\\pi\\approx6.28$ cm",
+            commonErrors: [
+              "Using the degree formula $\\frac{\\theta}{360}\\times2\\pi r$ with $\\theta=\\frac{\\pi}{2}$ treated as degrees.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u3-radians-identities-q18",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The diagram shows the point $P$ on the unit circle corresponding to angle $\\theta$ in the second quadrant. Find the exact value of $\\cos\\theta$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 1.5], y: [-1.5, 1.5] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "circle", center: [0, 0], r: 1 },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.3] },
+              { t: "segment", from: [0, 0], to: [-0.5, 0.87] },
+              { t: "point", at: [-0.5, 0.87], label: "$P$" },
+              { t: "segment", from: [-0.5, 0.87], to: [-0.5, 0], dashed: true },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [1, 0],
+                to: [-0.5, 0.87],
+                radius: 0.5,
+                label: "$\\theta$",
+              },
+            ],
+            caption: "$P=(\\cos\\theta,\\sin\\theta)$ on the unit circle.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$\\cos\\theta$", answer: -0.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Unit circle",
+                statement:
+                  "The point on the unit circle at angle $\\theta$ has coordinates $(\\cos\\theta,\\sin\\theta)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the $x$-coordinate of $P$ from the diagram (the dashed line meets the $x$-axis at $-0.5$).",
+                working: "\\cos\\theta=-0.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Since $\\theta=\\frac{2\\pi}{3}$, the exact value is $\\cos\\frac{2\\pi}{3}=-\\frac12$.",
+                working: "\\cos\\theta=-\\frac12",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\cos\\theta=-\\frac12$",
+            commonErrors: ["Giving $+\\frac12$ and ignoring the quadrant."],
+          },
+        },
       ],
     },
     {
@@ -1012,10 +1276,68 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Matrices as transformations",
+            figure: {
+              kind: "geometry",
+              view: { x: [-2, 2], y: [-1, 2] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [1, 0],
+                    [1, 1],
+                    [0, 1],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [0, 1],
+                    [-1, 1],
+                    [-1, 0],
+                  ],
+                  fill: "url(#g-green)",
+                  dashed: true,
+                },
+                {
+                  t: "label",
+                  at: [0.5, 0.5],
+                  text: "object",
+                  offset: [0, -0.2],
+                },
+                {
+                  t: "label",
+                  at: [-0.5, 0.5],
+                  text: "image",
+                  offset: [0, -0.2],
+                },
+              ],
+              caption:
+                "The columns of $M$ are the images of $(1,0)$ and $(0,1)$; here a rotation of $90^\\circ$ anticlockwise.",
+            },
             body: "The image of a point is $\\begin{pmatrix} x' \\\\ y' \\end{pmatrix}=M\\begin{pmatrix} x \\\\ y \\end{pmatrix}$. The columns of $M$ are the images of $(1,0)$ and $(0,1)$. Standard matrices: reflection in the $x$-axis $\\begin{pmatrix} 1 & 0 \\\\ 0 & -1 \\end{pmatrix}$, reflection in $y=x$ $\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$, horizontal stretch factor $k$ $\\begin{pmatrix} k & 0 \\\\ 0 & 1 \\end{pmatrix}$, enlargement factor $k$ $\\begin{pmatrix} k & 0 \\\\ 0 & k \\end{pmatrix}$, and rotation by $\\theta$ above.",
           },
           {
             heading: "Compositions and area",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$M$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$2$", "$0$"],
+                    ["row 2", "$0$", "$3$"],
+                  ],
+                },
+              ],
+              caption:
+                "Area scale factor $=|\\det M|=|2\\times3-0\\times0|=6$; new area $=6\\times$ old area.",
+            },
             body: "If $B$ is applied first and then $A$, the combined matrix is $AB$ (the first transformation is on the right). Areas are multiplied by $|\\det M|$. A negative determinant means that orientation is reversed, as in a reflection. The inverse matrix $M^{-1}$ undoes the transformation, and exists only if $\\det M\\ne0$.",
           },
         ],
@@ -1036,6 +1358,40 @@ export const lesson33: Lesson = {
             "Find the image of $(2,3)$ under a rotation of $90^\\circ$ anticlockwise about the origin.",
           solution:
             "$R=\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$, so the image is $\\begin{pmatrix} -3 \\\\ 2 \\end{pmatrix}$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4, 3], y: [-1, 4] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [2, 3],
+                arrow: true,
+                label: "$\\boldsymbol p$",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [-3, 2],
+                arrow: true,
+                label: "$\\boldsymbol p'$",
+              },
+              { t: "point", at: [2, 3], label: "$(2,3)$" },
+              { t: "point", at: [-3, 2], label: "$(-3,2)$" },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [2, 3],
+                to: [-3, 2],
+                radius: 0.8,
+                label: "$90^\\circ$",
+              },
+            ],
+            caption:
+              "A $90^\\circ$ anticlockwise rotation sends $(2,3)$ to $(-3,2)$.",
+          },
         },
       },
       questions: [
@@ -2039,6 +2395,125 @@ export const lesson33: Lesson = {
             finalAnswer: "**(d)** $AB$",
             commonErrors: [
               "Writing $BA$, which reverses the order of application.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u3-matrix-transformations-q17",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 1,
+          stem: "The diagram shows the point $P(1,0)$ and its image $P'(0,1)$ under a matrix transformation. Which matrix produces this image?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 3], y: [-2, 3] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [1, 0], label: "$P(1,0)$" },
+              { t: "point", at: [0, 1], label: "$P'(0,1)$" },
+              { t: "segment", from: [0, 0], to: [1, 0], dashed: true },
+              { t: "segment", from: [0, 0], to: [0, 1], dashed: true },
+            ],
+            caption:
+              "The columns of $M$ are the images of $(1,0)$ and $(0,1)$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "$\\begin{pmatrix} 1 & 0 \\\\ 0 & -1 \\end{pmatrix}$",
+              },
+              {
+                id: "b",
+                text: "$\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$",
+              },
+              {
+                id: "c",
+                text: "$\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}$",
+              },
+              {
+                id: "d",
+                text: "$\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$",
+              },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Columns as images",
+                statement:
+                  "The first column of $M$ is the image of $(1,0)$ and the second column is the image of $(0,1)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The image of $(1,0)$ is $(0,1)$ and the image of $(0,1)$ is $(1,0)$, so the columns are $(0,1)$ and $(1,0)$.",
+                working: "M=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(b)** $\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$",
+            commonErrors: [
+              "Reading rows instead of columns when building $M$.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u3-matrix-transformations-q18",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The table shows the matrix $M$ of a transformation. Find the factor by which areas are multiplied.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$M$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$3$", "$0$"],
+                  ["row 2", "$0$", "$2$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Area scale factor", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Area scale factor",
+                statement:
+                  "$\\text{new area}=|\\det M|\\times\\text{old area}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compute the determinant of $M$.",
+                working: "\\det M=3\\times2-0\\times0=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Areas are multiplied by $|\\det M|=6$.",
+                working: "|\\det M|=6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Areas are multiplied by $6$",
+            commonErrors: [
+              "Using $\\det M$ without the absolute value, or using the trace instead.",
             ],
           },
         },

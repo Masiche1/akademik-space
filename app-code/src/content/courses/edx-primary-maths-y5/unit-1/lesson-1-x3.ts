@@ -311,6 +311,63 @@ export const exam13: Lesson = {
             finalAnswer: "12",
           },
         },
+        {
+          id: "edpm5-u1-x3-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows four calculations. One answer is wrong. Which calculation is incorrect?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Calculations",
+                columns: ["Calculation", "Answer"],
+                rows: [
+                  ["$348 + 275$", "623"],
+                  ["$512 - 189$", "333"],
+                  ["$36 \\times 14$", "504"],
+                  ["$846 \\div 6$", "141"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$348 + 275$" },
+              { id: "b", text: "$512 - 189$" },
+              { id: "c", text: "$36 \\times 14$" },
+              { id: "d", text: "$846 \\div 6$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Checking calculations",
+                statement: "Check each answer by reversing the operation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "348 + 275 = 623 ✓; 36 × 14 = 504 ✓; 846 ÷ 6 = 141 ✓.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "512 − 189 = 323, not 333 — this answer is wrong.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $512 - 189$",
+            commonErrors: [
+              "Assuming the first row is wrong without checking all rows.",
+            ],
+          },
+        },
       ],
     },
   ],

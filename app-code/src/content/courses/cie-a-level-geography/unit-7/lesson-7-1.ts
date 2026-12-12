@@ -406,7 +406,11 @@ export const lesson71: Lesson = {
             steps: [
               { reasoning: "Question + hypothesis.", marks: 1, markCode: "M" },
               { reasoning: "Method selection.", marks: 1, markCode: "M" },
-              { reasoning: "Data collection + analysis.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Data collection + analysis.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Conclusion/evaluation.", marks: 1, markCode: "A" },
             ],
             finalAnswer:

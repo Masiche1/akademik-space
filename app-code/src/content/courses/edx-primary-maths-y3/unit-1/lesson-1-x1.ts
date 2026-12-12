@@ -339,6 +339,51 @@ export const exam11: Lesson = {
             finalAnswer: "2/20",
           },
         },
+        {
+          id: "edpm3-u1-x1-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the value of each digit in a four-digit number. What is the number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Digit", "Place", "Value"],
+                rows: [
+                  ["1", "Thousands", "1000"],
+                  ["0", "Hundreds", "0"],
+                  ["4", "Tens", "40"],
+                  ["7", "Ones", "7"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number", answer: 1047, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Place value",
+                statement: "1000 + 0 + 40 + 7 = 1047.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the place values: 1000 + 40 + 7 = 1047.",
+                working: "1047",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "1047",
+            commonErrors: [
+              "Writing 1470 — putting the 4 in the hundreds place.",
+            ],
+          },
+        },
       ],
     },
   ],

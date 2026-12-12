@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "el9-u1",
   code: "1",
   title: "Reading 19th-century Fiction",
-  description: "Infer meaning from unfamiliar language, analyse language, narrative voice and structure, and evaluate how successfully nineteenth-century style writers create effects.",
+  description:
+    "Infer meaning from unfamiliar language, analyse language, narrative voice and structure, and evaluate how successfully nineteenth-century style writers create effects.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson265: Lesson = {
   id: "cieibs-u2-lesson-2-5",
@@ -43,10 +44,51 @@ export const lesson265: Lesson = {
           {
             heading: "Small business characteristics",
             body: "Advantages: flexibility, close customer relationships, lower overheads, quick decisions. Challenges: limited capital, lack of economies of scale, vulnerability to competition, difficulty accessing finance.",
+            figure: compareTables(
+              {
+                title: "Advantages",
+                columns: ["Strength", "Why it helps"],
+                rows: [
+                  ["Flexibility", "Adapt quickly to changes"],
+                  ["Customer closeness", "Know customers personally"],
+                  ["Low overheads", "Cheap to run"],
+                  ["Fast decisions", "Owner decides instantly"],
+                ],
+              },
+              {
+                title: "Challenges",
+                columns: ["Weakness", "Consequence"],
+                rows: [
+                  ["Limited capital", "Can't fund growth"],
+                  ["No economies of scale", "Higher unit costs"],
+                  ["Competition", "Big rivals undercut prices"],
+                  ["Finance access", "Banks hesitate to lend"],
+                ],
+              },
+              { caption: "Small = agile but fragile." },
+            ),
           },
           {
             heading: "Support and growth",
             body: "Support: government grants, business incubators, mentoring, training. Growth barriers: finance, skills, market access, regulation. Successful small businesses innovate and find niches.",
+            figure: acctTable(
+              ["Barrier", "Impact", "Support available"],
+              [
+                [
+                  "Finance",
+                  "Can't fund expansion",
+                  "Grants, loans, incubators",
+                ],
+                ["Skills", "Owner lacks expertise", "Training, mentoring"],
+                [
+                  "Market access",
+                  "Hard to reach customers",
+                  "E-commerce, networks",
+                ],
+                ["Regulation", "Compliance burden", "Advisory services"],
+              ],
+              { title: "Growth barriers and the support that counters them" },
+            ),
           },
         ],
         keyFormulas: [
@@ -60,6 +102,17 @@ export const lesson265: Lesson = {
           problem: "Why do most small businesses fail in first 5 years?",
           solution:
             "Insufficient capital, poor planning, competition, cash flow problems, lack of experience.",
+          figure: acctTable(
+            ["Cause", "Category"],
+            [
+              ["Insufficient capital", "Internal"],
+              ["Poor planning", "Internal"],
+              ["Cash flow problems", "Internal"],
+              ["Competition", "External"],
+              ["Economic downturn", "External"],
+            ],
+            { title: "Why small businesses fail" },
+          ),
         },
       },
       questions: [
@@ -680,6 +733,74 @@ export const lesson265: Lesson = {
               },
             ],
             finalAnswer: "Small business dynamics and failure evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u2-sm-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "Two friends debate starting a dog-walking business. One argues small businesses are 'too risky'; the other says they're 'the best way to start'. Using the figure, give two advantages and two disadvantages of small business status, then a balanced conclusion.",
+          response: { type: "open" },
+          figure: compareTables(
+            {
+              title: "Advantages of small business",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["Control", "Owner decides everything"],
+                ["Flexibility", "Adapt quickly to customers"],
+                ["Setup", "Low cost, simple"],
+              ],
+            },
+            {
+              title: "Disadvantages",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["Risk", "Owner bears all losses"],
+                ["Resources", "Limited capital, staff"],
+                ["Survival", "High failure rate"],
+              ],
+            },
+            { caption: "Small = agile but fragile." },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Small business",
+                statement: "Independently owned, limited employees/revenue.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Advantages: owner keeps full control and profit; the business can adapt quickly to local demand.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Advantages continued: low setup costs and simple structure make entry easy — relevant to a dog-walking start-up.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Disadvantages: unlimited personal liability for debts; limited capital restricts growth; small firms fail at higher rates.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Balanced conclusion: small business suits low-cost, owner-controlled ventures like dog-walking — but the owner must manage risk and limited resources.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Advantages: control, flexibility, low entry cost. Disadvantages: risk, limited resources, high failure rate — balanced verdict needed.",
+            commonErrors: [
+              "One-sided answer — 'discuss' style requires both sides.",
+            ],
           },
         },
       ],

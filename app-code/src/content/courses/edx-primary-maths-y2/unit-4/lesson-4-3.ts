@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure, measureFigure } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "edpm2-u4-lesson-4-3",
@@ -25,6 +26,10 @@ export const lesson43: Lesson = {
           {
             heading: "Telling time",
             body: "A clock has an hour hand (short) and minute hand (long). O'clock: minute hand on 12, hour hand on the number — 3:00. Half past: minute hand on 6 — 3:30. Quarter past: minute hand on 3 — 3:15. Quarter to: minute hand on 9 — 3:45 (quarter to 4).",
+            figure: clockFigure(3, 15, {
+              caption:
+                "Minute hand on 3, hour hand just past 3 → quarter past 3.",
+            }),
           },
           {
             heading: "Duration",
@@ -41,6 +46,10 @@ export const lesson43: Lesson = {
           problem:
             "What time is it when the minute hand is on 6 and hour hand is between 4 and 5?",
           solution: "Half past 4 = 4:30.",
+          figure: clockFigure(4, 30, {
+            caption:
+              "Minute hand on 6 → half past; hour hand between 4 and 5 → 4:30.",
+          }),
         },
       },
       questions: [
@@ -170,6 +179,96 @@ export const lesson43: Lesson = {
             commonErrors: ["Wrong calculation."],
           },
         },
+        {
+          id: "edpm2-u4-tm-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What time does the clock show?",
+          figure: clockFigure(6, 45, {
+            caption: "Minute hand on 9 means quarter to the next hour.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "6:15" },
+              { id: "b", text: "6:45" },
+              { id: "c", text: "Quarter to 7" },
+              { id: "d", text: "Half past 6" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Quarter to",
+                statement:
+                  "Minute hand on 9 = 15 minutes before the next hour.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand on 9, hour hand nearly at 7 → quarter to 7 (6:45).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Quarter to 7",
+            commonErrors: [
+              "Saying quarter to 6 — the hour hand shows the NEXT hour.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u4-tm-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows when a film starts and ends. How long is the film?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Event", "Time"],
+                rows: [
+                  ["Film starts", "2:00"],
+                  ["Film ends", "3:30"],
+                  ["Duration", "$2:00 \\to 3:30$"],
+                ],
+              },
+            ],
+            caption: "Count the hours and minutes between the two times.",
+          },
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Duration",
+                statement: "2:00 → 3:00 = 1 hour; 3:00 → 3:30 = 30 min.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "2:00 to 3:00 is 1 hour, 3:00 to 3:30 is 30 minutes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total duration = 1 hour 30 minutes.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "1 hour 30 minutes",
+            commonErrors: [
+              "Stopping at 1 hour and forgetting the extra 30 minutes.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -185,6 +284,12 @@ export const lesson43: Lesson = {
           {
             heading: "Comparing and converting",
             body: "To compare measurements, convert to the same unit. 'Which is longer: 50 cm or 0.6 m?' Convert 0.6 m = 60 cm. 60 cm > 50 cm. To convert: multiply by 10 for cm→mm, by 100 for m→cm, by 1000 for kg→g or l→ml.",
+            figure: measureFigure([50, 60], {
+              unit: "cm",
+              labels: ["50 cm", "0.6 m = 60 cm"],
+              caption:
+                "Convert to the same unit before comparing: 60 cm > 50 cm.",
+            }),
           },
         ],
         keyFormulas: [
@@ -197,6 +302,19 @@ export const lesson43: Lesson = {
         workedExample: {
           problem: "Which is heavier: 500 g or 0.6 kg?",
           solution: "0.6 kg = 600 g. 600 g > 500 g, so 0.6 kg is heavier.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Amount", "In grams"],
+                rows: [
+                  ["500 g", "500 g"],
+                  ["0.6 kg", "$0.6 \\times 1000 = 600$ g"],
+                ],
+              },
+            ],
+            caption: "Convert both to grams, then compare.",
+          },
         },
       },
       questions: [
@@ -300,6 +418,96 @@ export const lesson43: Lesson = {
             ],
             finalAnswer: "1500 ml = 1.5 l",
             commonErrors: ["Wrong conversion."],
+          },
+        },
+        {
+          id: "edpm2-u4-ms-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows two ribbons measured with same-size cubes. Which ribbon is longer?",
+          figure: measureFigure([7, 10], {
+            unit: "cm",
+            labels: ["Ribbon A", "Ribbon B"],
+            caption: "Each cube is 1 cm.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Ribbon A" },
+              { id: "b", text: "They are the same" },
+              { id: "c", text: "Ribbon B" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Comparing",
+                statement: "10 cubes > 7 cubes, so Ribbon B is longer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Ribbon B has 10 cubes, Ribbon A has 7.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Ribbon B",
+            commonErrors: ["Comparing the labels instead of the cube counts."],
+          },
+        },
+        {
+          id: "edpm2-u4-ms-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows lengths in different units. Which is the longest?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Object", "Length", "In cm"],
+                rows: [
+                  ["Pencil", "15 cm", "15 cm"],
+                  ["Ruler", "0.3 m", "$0.3 \\times 100 = 30$ cm"],
+                  ["Book", "25 cm", "25 cm"],
+                ],
+              },
+            ],
+            caption: "Convert everything to centimetres first.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Pencil" },
+              { id: "b", text: "Ruler" },
+              { id: "c", text: "Book" },
+              { id: "d", text: "They are equal" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Converting units",
+                statement: "0.3 m = 30 cm, which beats 25 cm and 15 cm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "30 cm > 25 cm > 15 cm, so the ruler is longest.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: the ruler.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(b)** Ruler",
+            commonErrors: [
+              "Comparing 0.3 with 25 without converting — 0.3 m is 30 cm.",
+            ],
           },
         },
       ],

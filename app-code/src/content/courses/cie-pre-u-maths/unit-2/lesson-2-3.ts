@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { coordFigure, vectorFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson23: Lesson = {
   id: "cipum-u2-lesson-2-3",
@@ -35,10 +36,60 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Polar coordinates",
+            figure: coordFigure({
+              view: { x: [-1, 4], y: [-1, 4] },
+              elements: [
+                { t: "point", at: [0, 0], label: "O" },
+                {
+                  t: "point",
+                  at: [2, 0],
+                  label: "$(r,0)$",
+                  labelOffset: [0, -0.5],
+                },
+                {
+                  t: "point",
+                  at: [1, 1.73],
+                  label: "$(r,\\theta)$",
+                  labelOffset: [0.3, 0.3],
+                },
+                { t: "segment", from: [0, 0], to: [2, 0] },
+                { t: "segment", from: [0, 0], to: [1, 1.73] },
+                { t: "segment", from: [2, 0], to: [1, 1.73], dashed: true },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [2, 0],
+                  to: [1, 1.73],
+                  radius: 0.8,
+                  label: "$\\theta$",
+                },
+              ],
+              caption:
+                "Polar $(r,\\theta)$: distance $r$ from $O$ at angle $\\theta$.",
+            }),
             body: "Convert $(r, \\theta)$ to Cartesian: $x = r\\cos\\theta$, $y = r\\sin\\theta$. Convert back: $r = \\sqrt{x^2+y^2}$, $\\theta = \\arctan(y/x)$ (adjusting for quadrant). Polar is natural for circles and rotations.",
           },
           {
             heading: "Vector operations",
+            figure: vectorFigure({
+              points: {
+                A: [0, 0],
+                B: [3, 1],
+                C: [4, 3],
+              },
+              arrows: [
+                { from: [0, 0], to: [3, 1], label: "$\\mathbf{a}$" },
+                { from: [3, 1], to: [4, 3], label: "$\\mathbf{b}$" },
+                {
+                  from: [0, 0],
+                  to: [4, 3],
+                  label: "$\\mathbf{a}+\\mathbf{b}$",
+                },
+              ],
+              view: { x: [-1, 6], y: [-1, 5] },
+              caption:
+                "Dot product $\\mathbf{a}\\cdot\\mathbf{b}=|\\mathbf{a}||\\mathbf{b}|\\cos\\theta$; zero $\\Rightarrow$ perpendicular.",
+            }),
             body: "Vectors add component-wise. Scalar (dot) product: $\\mathbf{a} \\cdot \\mathbf{b} = a_1b_1 + a_2b_2 = |\\mathbf{a}||\\mathbf{b}|\\cos\\theta$ — zero means perpendicular. Vector equation of a line: $\\mathbf{r} = \\mathbf{a} + t\\mathbf{b}$.",
           },
         ],
@@ -57,9 +108,127 @@ export const lesson23: Lesson = {
             "Convert the point $(2, \\frac{\\pi}{3})$ from polar to Cartesian.",
           solution:
             "$x = 2\\cos\\frac{\\pi}{3} = 1$; $y = 2\\sin\\frac{\\pi}{3} = \\sqrt{3}$. Point: $(1, \\sqrt{3})$.",
+          figure: coordFigure({
+            view: { x: [-1, 3], y: [-1, 3] },
+            elements: [
+              { t: "point", at: [0, 0], label: "O" },
+              {
+                t: "point",
+                at: [1, 1.73],
+                label: "$(1,\\sqrt3)$",
+                labelOffset: [0.3, 0.3],
+              },
+              { t: "segment", from: [0, 0], to: [1, 1.73] },
+              {
+                t: "point",
+                at: [2, 0],
+                label: "$r=2$",
+                labelOffset: [0, -0.5],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [2, 0],
+                to: [1, 1.73],
+                radius: 0.6,
+                label: "$\\frac{\\pi}{3}$",
+              },
+            ],
+            caption:
+              "$(2,\\frac{\\pi}{3})_{\\text{polar}}=(1,\\sqrt3)_{\\text{Cartesian}}$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u2-ve-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Convert the polar point $(4, \\frac{\\pi}{6})$ to Cartesian coordinates.",
+          figure: coordFigure({
+            view: { x: [-1, 5], y: [-1, 4] },
+            elements: [
+              { t: "point", at: [0, 0], label: "O" },
+              { t: "segment", from: [0, 0], to: [3.46, 2] },
+              {
+                t: "point",
+                at: [3.46, 2],
+                label: "$(4,\\frac{\\pi}{6})$",
+                labelOffset: [0.3, 0.3],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4, 0],
+                to: [3.46, 2],
+                radius: 0.8,
+                label: "$\\frac{\\pi}{6}$",
+              },
+            ],
+            caption: "$x=4\\cos\\frac{\\pi}{6}$, $y=4\\sin\\frac{\\pi}{6}$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Polar → Cartesian",
+                statement: "$x=r\\cos\\theta$, $y=r\\sin\\theta$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$x=4\\times\\frac{\\sqrt3}{2}=2\\sqrt3$; $y=4\\times\\frac12=2$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $(2\\sqrt3,\\ 2)$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(2\\sqrt3,2)$",
+          },
+        },
+        {
+          id: "cipum-u2-ve-q18",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Vectors $\\mathbf{a}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$ and $\\mathbf{b}=\\begin{pmatrix}1\\\\-2\\end{pmatrix}$. Find $\\mathbf{a}\\cdot\\mathbf{b}$ and hence the angle between them.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Dot product",
+                statement:
+                  "$\\mathbf{a}\\cdot\\mathbf{b}=|\\mathbf{a}||\\mathbf{b}|\\cos\\theta$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\mathbf{a}\\cdot\\mathbf{b}=3\\times1+4\\times(-2)=-5$; $|\\mathbf{a}|=5$, $|\\mathbf{b}|=\\sqrt5$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\cos\\theta=\\frac{-5}{5\\sqrt5}=\\frac{-1}{\\sqrt5}$ → $\\theta\\approx116.6°$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $-5$; $\\approx116.6°$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$-5$; $\\approx116.6°$",
+          },
+        },
         {
           id: "cipum-u2-ve-q1",
           difficulty: "foundation",
@@ -218,12 +387,14 @@ export const lesson23: Lesson = {
               {
                 kind: "law",
                 name: "Polar coordinates",
-                statement: "$r = \\sqrt{x^2+y^2}$, $\\theta = \\arctan(y/x)$ adjusted for quadrant.",
+                statement:
+                  "$r = \\sqrt{x^2+y^2}$, $\\theta = \\arctan(y/x)$ adjusted for quadrant.",
               },
             ],
             steps: [
               {
-                reasoning: "$r = 3$; the point is on the positive $y$-axis, so $\\theta = \\frac{\\pi}{2}$.",
+                reasoning:
+                  "$r = 3$; the point is on the positive $y$-axis, so $\\theta = \\frac{\\pi}{2}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -250,7 +421,8 @@ export const lesson23: Lesson = {
             ],
             steps: [
               {
-                reasoning: "In polar form $(r, \\theta)$, $r$ is already the distance from the origin.",
+                reasoning:
+                  "In polar form $(r, \\theta)$, $r$ is already the distance from the origin.",
                 marks: 1,
                 markCode: "M",
               },
@@ -274,7 +446,8 @@ export const lesson23: Lesson = {
               {
                 kind: "law",
                 name: "Perpendicular vectors",
-                statement: "$\\mathbf{a} \\perp \\mathbf{b}$ iff $\\mathbf{a} \\cdot \\mathbf{b} = 0$.",
+                statement:
+                  "$\\mathbf{a} \\perp \\mathbf{b}$ iff $\\mathbf{a} \\cdot \\mathbf{b} = 0$.",
               },
             ],
             steps: [
@@ -374,7 +547,8 @@ export const lesson23: Lesson = {
               {
                 kind: "technique",
                 name: "Polar equations",
-                statement: "Substitute $x = r\\cos\\theta$, $y = r\\sin\\theta$.",
+                statement:
+                  "Substitute $x = r\\cos\\theta$, $y = r\\sin\\theta$.",
               },
             ],
             steps: [
@@ -390,7 +564,8 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Divide by $r$ (excluding the origin point $r=0$, which still satisfies the result): $r = 2\\cos\\theta$.",
+                reasoning:
+                  "Divide by $r$ (excluding the origin point $r=0$, which still satisfies the result): $r = 2\\cos\\theta$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -423,7 +598,8 @@ export const lesson23: Lesson = {
               {
                 kind: "law",
                 name: "Dot product",
-                statement: "$\\mathbf{a} \\cdot \\mathbf{b} = a_1b_1 + a_2b_2$.",
+                statement:
+                  "$\\mathbf{a} \\cdot \\mathbf{b} = a_1b_1 + a_2b_2$.",
               },
             ],
             steps: [
@@ -489,7 +665,8 @@ export const lesson23: Lesson = {
               {
                 kind: "law",
                 name: "Dot product and angle",
-                statement: "$\\mathbf{a} \\cdot \\mathbf{b} = |\\mathbf{a}||\\mathbf{b}|\\cos\\theta$; zero dot product means $\\theta = 90^\\circ$.",
+                statement:
+                  "$\\mathbf{a} \\cdot \\mathbf{b} = |\\mathbf{a}||\\mathbf{b}|\\cos\\theta$; zero dot product means $\\theta = 90^\\circ$.",
               },
             ],
             steps: [
@@ -520,12 +697,14 @@ export const lesson23: Lesson = {
               {
                 kind: "technique",
                 name: "Cartesian to polar",
-                statement: "$r = \\sqrt{x^2+y^2}$, $\\theta$ adjusted for the correct quadrant.",
+                statement:
+                  "$r = \\sqrt{x^2+y^2}$, $\\theta$ adjusted for the correct quadrant.",
               },
             ],
             steps: [
               {
-                reasoning: "$r = \\sqrt{9 + 9} = \\sqrt{18} = 3\\sqrt{2} \\approx 4.243$.",
+                reasoning:
+                  "$r = \\sqrt{9 + 9} = \\sqrt{18} = 3\\sqrt{2} \\approx 4.243$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -536,7 +715,8 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Polar coordinates: $(3\\sqrt{2}, \\frac{5\\pi}{4})$.",
+                reasoning:
+                  "Polar coordinates: $(3\\sqrt{2}, \\frac{5\\pi}{4})$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -560,12 +740,14 @@ export const lesson23: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Substitute $x = r\\cos\\theta$ into $x = 2$: $r\\cos\\theta = 2$.",
+                reasoning:
+                  "Substitute $x = r\\cos\\theta$ into $x = 2$: $r\\cos\\theta = 2$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Divide by $\\cos\\theta$: $r = \\frac{2}{\\cos\\theta}$.",
+                reasoning:
+                  "Divide by $\\cos\\theta$: $r = \\frac{2}{\\cos\\theta}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -603,7 +785,8 @@ export const lesson23: Lesson = {
               {
                 kind: "definition",
                 name: "Polar equation",
-                statement: "Constant $r$ means constant distance from the origin.",
+                statement:
+                  "Constant $r$ means constant distance from the origin.",
               },
             ],
             steps: [

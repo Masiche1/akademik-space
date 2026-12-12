@@ -6,6 +6,7 @@ export const unit2: Unit = {
   id: "apr-u2",
   code: "2",
   title: "Academic Writing and Communication",
-  description: "Structuring research papers, writing academically, and presenting findings.",
+  description:
+    "Structuring research papers, writing academically, and presenting findings.",
   lessons: [lesson21, lesson22],
 };

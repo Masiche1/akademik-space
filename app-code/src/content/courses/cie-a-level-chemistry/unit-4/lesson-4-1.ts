@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  ballStickFigure,
+  calorimeterFigure,
+  energyProfileFigure,
+  hessCycleFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson411: Lesson = {
   id: "cial-c-u4-lesson-4-1",
@@ -21,8 +29,7 @@ export const lesson411: Lesson = {
     },
     {
       term: "Hess's law",
-      definition:
-        "Total enthalpy change is independent of the route taken.",
+      definition: "Total enthalpy change is independent of the route taken.",
     },
     {
       term: "Bond enthalpy",
@@ -43,21 +50,36 @@ export const lesson411: Lesson = {
         sections: [
           {
             heading: "Enthalpy changes",
+            figure: energyProfileFigure({
+              exo: true,
+              caption:
+                "Exothermic profile: products lie lower in energy, so ΔH < 0 and heat is released.",
+            }),
             body: "$\\Delta H$ = heat change at constant pressure. Exothermic $\\Delta H<0$ (products lower energy); endothermic $\\Delta H>0$. Key types: combustion, formation, neutralisation, solution, atomisation.",
           },
           {
             heading: "Calorimetry",
+            figure: calorimeterFigure({
+              caption:
+                "Simple calorimeter: the temperature rise of the solution gives q = mcΔT.",
+            }),
             body: "$q = mc\\Delta T$ where $m$ = mass (g), $c$ = specific heat capacity, $\\Delta T$ = temp change. For solutions use the mass of water. $\\Delta H = \\frac{q}{n}$ per mole of limiting reactant. Assume no heat loss to surroundings.",
           },
           {
             heading: "Sign conventions",
+            figure: energyProfileFigure({
+              exo: false,
+              caption:
+                "Endothermic profile: products lie higher in energy, so ΔH > 0 and heat is absorbed.",
+            }),
             body: "System loses heat $\\to$ surroundings gain $\\to$ exothermic ($\\Delta H<0$). Temperature rises $\\to$ exothermic. Temperature falls $\\to$ endothermic.",
           },
         ],
         keyFormulas: [
           {
             name: "Heat change",
-            statement: "$q = mc\\Delta T$; $\\Delta H = \\frac{q}{n}$ mol$^{-1}$.",
+            statement:
+              "$q = mc\\Delta T$; $\\Delta H = \\frac{q}{n}$ mol$^{-1}$.",
           },
           {
             name: "Signs",
@@ -67,6 +89,10 @@ export const lesson411: Lesson = {
         workedExample: {
           problem:
             "Burning $0.10$ mol of fuel raises $200$ g of water by $15$ °C. Calculate $\\Delta H_{combustion}$ ($c=4.18$ J g$^{-1}$°C$^{-1}$).",
+          figure: calorimeterFigure({
+            caption:
+              "Fuel burns beneath the solution: measure ΔT, then q = mcΔT and ΔH = −q/n.",
+          }),
           solution:
             "$q=200 \\times 4.18 \\times 15 = 12540$ J released. $\\Delta H = -\\frac{12540}{0.10} = -125.4$ kJ mol$^{-1}$ (exothermic).",
         },
@@ -151,18 +177,21 @@ export const lesson411: Lesson = {
               {
                 kind: "formula",
                 name: "Calorimetry",
-                statement: "$\\Delta H = -\\frac{mc\\Delta T}{n}$ (exothermic negative).",
+                statement:
+                  "$\\Delta H = -\\frac{mc\\Delta T}{n}$ (exothermic negative).",
               },
             ],
             steps: [
               {
-                reasoning: "$q = 100 \\times 4.18 \\times 3.0 = 1254$ J released.",
+                reasoning:
+                  "$q = 100 \\times 4.18 \\times 3.0 = 1254$ J released.",
                 working: "100 \\times 4.18 \\times 3.0",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Temperature rose $\\to$ exothermic, $\\Delta H < 0$.",
+                reasoning:
+                  "Temperature rose $\\to$ exothermic, $\\Delta H < 0$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -190,17 +219,20 @@ export const lesson411: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Define exothermic and endothermic reactions in terms of $\\Delta H$.",
+              prompt:
+                "Define exothermic and endothermic reactions in terms of $\\Delta H$.",
               marks: 2,
             },
             {
               label: "b",
-              prompt: "Calculate $q$ for $50$ g water heated by $10$ °C ($c=4.18$).",
+              prompt:
+                "Calculate $q$ for $50$ g water heated by $10$ °C ($c=4.18$).",
               marks: 2,
             },
             {
               label: "c",
-              prompt: "If this heat came from $0.010$ mol of reactant, find $\\Delta H$ and state its sign.",
+              prompt:
+                "If this heat came from $0.010$ mol of reactant, find $\\Delta H$ and state its sign.",
               marks: 3,
             },
             {
@@ -248,7 +280,8 @@ export const lesson411: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$\\Delta H = \\frac{2090}{0.010}=209000$ J with negative sign (exothermic).",
+                reasoning:
+                  "$\\Delta H = \\frac{2090}{0.010}=209000$ J with negative sign (exothermic).",
                 working: "-209",
                 marks: 1,
                 markCode: "M",
@@ -278,7 +311,8 @@ export const lesson411: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) exo<0 endo>0 (b) 2.09 kJ (c) -209 kJ/mol (d) no heat loss, solution only",
+            finalAnswer:
+              "(a) exo<0 endo>0 (b) 2.09 kJ (c) -209 kJ/mol (d) no heat loss, solution only",
           },
         },
         {
@@ -306,7 +340,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Heat released warms the solution, so temperature rises.",
+                reasoning:
+                  "Heat released warms the solution, so temperature rises.",
                 marks: 1,
                 markCode: "A",
               },
@@ -339,7 +374,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Decomposing $CaCO_3$ requires heat input; the others release heat.",
+                reasoning:
+                  "Decomposing $CaCO_3$ requires heat input; the others release heat.",
                 marks: 1,
                 markCode: "A",
               },
@@ -352,6 +388,10 @@ export const lesson411: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Calculate the heat energy $q$ when $250$ g of water ($c=4.18$ J g$^{-1}$ °C$^{-1}$) is heated from $18$ °C to $26$ °C.",
+          figure: calorimeterFigure({
+            caption:
+              "250 g of water warmed from 18 °C to 26 °C — find q = mcΔT first.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "q", answer: 8.36, unit: "kJ" }],
@@ -396,18 +436,21 @@ export const lesson411: Lesson = {
               {
                 kind: "formula",
                 name: "Calorimetry",
-                statement: "$q = mc\\Delta T$; $\\Delta H = -\\frac{q}{n}$ for exothermic.",
+                statement:
+                  "$q = mc\\Delta T$; $\\Delta H = -\\frac{q}{n}$ for exothermic.",
               },
             ],
             steps: [
               {
-                reasoning: "$q = 150 \\times 4.18 \\times 4.2 = 2633$ J released.",
+                reasoning:
+                  "$q = 150 \\times 4.18 \\times 4.2 = 2633$ J released.",
                 working: "150 \\times 4.18 \\times 4.2",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Temperature rose $\\to$ exothermic, so $\\Delta H < 0$.",
+                reasoning:
+                  "Temperature rose $\\to$ exothermic, so $\\Delta H < 0$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -447,12 +490,14 @@ export const lesson411: Lesson = {
               {
                 kind: "definition",
                 name: "Sign conventions",
-                statement: "Surroundings warm $\\to$ system loses heat $\\to$ exothermic.",
+                statement:
+                  "Surroundings warm $\\to$ system loses heat $\\to$ exothermic.",
               },
             ],
             steps: [
               {
-                reasoning: "Heat transferred to surroundings means the reaction released energy.",
+                reasoning:
+                  "Heat transferred to surroundings means the reaction released energy.",
                 marks: 1,
                 markCode: "A",
               },
@@ -474,18 +519,21 @@ export const lesson411: Lesson = {
               {
                 kind: "formula",
                 name: "Calorimetry",
-                statement: "$\\Delta H = -\\frac{mc\\Delta T}{n}$ for exothermic combustion.",
+                statement:
+                  "$\\Delta H = -\\frac{mc\\Delta T}{n}$ for exothermic combustion.",
               },
             ],
             steps: [
               {
-                reasoning: "$q = 100 \\times 4.18 \\times 12 = 5016$ J released.",
+                reasoning:
+                  "$q = 100 \\times 4.18 \\times 12 = 5016$ J released.",
                 working: "100 \\times 4.18 \\times 12",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$\\Delta H = -\\frac{5016}{0.20} = -25080$ J mol$^{-1}$.",
+                reasoning:
+                  "$\\Delta H = -\\frac{5016}{0.20} = -25080$ J mol$^{-1}$.",
                 working: "-\\frac{5016}{0.20}",
                 marks: 1,
                 markCode: "M",
@@ -513,7 +561,8 @@ export const lesson411: Lesson = {
             },
             {
               label: "b",
-              prompt: "Burning $0.025$ mol of fuel raises $80$ g of water by $9.5$ °C. Calculate $\\Delta H_{combustion}$ ($c=4.18$).",
+              prompt:
+                "Burning $0.025$ mol of fuel raises $80$ g of water by $9.5$ °C. Calculate $\\Delta H_{combustion}$ ($c=4.18$).",
               marks: 3,
             },
             {
@@ -523,7 +572,8 @@ export const lesson411: Lesson = {
             },
             {
               label: "d",
-              prompt: "Give two reasons why experimental enthalpy values are often less exothermic than expected.",
+              prompt:
+                "Give two reasons why experimental enthalpy values are often less exothermic than expected.",
               marks: 3,
             },
           ],
@@ -533,25 +583,29 @@ export const lesson411: Lesson = {
               {
                 kind: "definition",
                 name: "Enthalpy of combustion",
-                statement: "Heat released when 1 mol burns completely in oxygen.",
+                statement:
+                  "Heat released when 1 mol burns completely in oxygen.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Enthalpy change when one mole of substance burns completely in oxygen.",
+                reasoning:
+                  "Enthalpy change when one mole of substance burns completely in oxygen.",
                 marks: 1,
                 markCode: "A",
               },
               {
                 part: "a",
-                reasoning: "Products are $CO_2$ and $H_2O$ (and $SO_2$ for sulfur compounds).",
+                reasoning:
+                  "Products are $CO_2$ and $H_2O$ (and $SO_2$ for sulfur compounds).",
                 marks: 1,
                 markCode: "B",
               },
               {
                 part: "b",
-                reasoning: "$q = 80 \\times 4.18 \\times 9.5 = 3177$ J released.",
+                reasoning:
+                  "$q = 80 \\times 4.18 \\times 9.5 = 3177$ J released.",
                 working: "80 \\times 4.18 \\times 9.5",
                 marks: 1,
                 markCode: "M",
@@ -571,7 +625,8 @@ export const lesson411: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Negative — combustion is exothermic, heat released.",
+                reasoning:
+                  "Negative — combustion is exothermic, heat released.",
                 marks: 1,
                 markCode: "A",
               },
@@ -594,7 +649,8 @@ export const lesson411: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) 1 mol burns in O2 (b) -127 kJ/mol (c) negative, exothermic (d) heat loss, incomplete combustion, water vapour",
+            finalAnswer:
+              "(a) 1 mol burns in O2 (b) -127 kJ/mol (c) negative, exothermic (d) heat loss, incomplete combustion, water vapour",
           },
         },
         {
@@ -649,7 +705,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\Delta T = \\frac{3010}{120 \\times 4.18} = \\frac{3010}{501.6}$.",
+                reasoning:
+                  "$\\Delta T = \\frac{3010}{120 \\times 4.18} = \\frac{3010}{501.6}$.",
                 working: "\\frac{3010}{501.6}",
                 marks: 1,
                 markCode: "M",
@@ -668,18 +725,24 @@ export const lesson411: Lesson = {
           difficulty: "core",
           totalMarks: 4,
           stem: "Equal volumes of $1.00$ mol dm$^{-3}$ HCl and $1.00$ mol dm$^{-3}$ NaOH ($50.0$ cm$^3$ each) are mixed and the temperature rises by $6.8$ °C. Assuming the mass of solution is $100$ g and $c=4.18$, calculate $\\Delta H_{neutralisation}$.",
+          figure: calorimeterFigure({
+            caption:
+              "50.0 cm³ of each 1.00 mol dm⁻³ solution mixed: ΔT = 6.8 °C in 100 g of solution.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
               {
                 kind: "formula",
                 name: "Neutralisation calorimetry",
-                statement: "$\\Delta H = -\\frac{mc\\Delta T}{n}$; $n$ = moles of $H^+$ = moles of $OH^- = 0.050$ mol.",
+                statement:
+                  "$\\Delta H = -\\frac{mc\\Delta T}{n}$; $n$ = moles of $H^+$ = moles of $OH^- = 0.050$ mol.",
               },
             ],
             steps: [
               {
-                reasoning: "$q = 100 \\times 4.18 \\times 6.8 = 2842$ J released.",
+                reasoning:
+                  "$q = 100 \\times 4.18 \\times 6.8 = 2842$ J released.",
                 working: "100 \\times 4.18 \\times 6.8",
                 marks: 1,
                 markCode: "M",
@@ -702,7 +765,9 @@ export const lesson411: Lesson = {
               },
             ],
             finalAnswer: "$-56.8$ kJ mol$^{-1}$",
-            commonErrors: ["Dividing by total moles of both solutions instead of limiting reactant."],
+            commonErrors: [
+              "Dividing by total moles of both solutions instead of limiting reactant.",
+            ],
           },
         },
         {
@@ -725,7 +790,8 @@ export const lesson411: Lesson = {
               {
                 kind: "definition",
                 name: "Sign conventions",
-                statement: "Temperature falls $\\to$ endothermic, $\\Delta H > 0$.",
+                statement:
+                  "Temperature falls $\\to$ endothermic, $\\Delta H > 0$.",
               },
             ],
             steps: [
@@ -746,17 +812,20 @@ export const lesson411: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "State the sign of $\\Delta H$ for exothermic and endothermic changes.",
+              prompt:
+                "State the sign of $\\Delta H$ for exothermic and endothermic changes.",
               marks: 2,
             },
             {
               label: "b",
-              prompt: "Calculate $q$ when $300$ g of water is heated from $14$ °C to $27$ °C ($c=4.18$).",
+              prompt:
+                "Calculate $q$ when $300$ g of water is heated from $14$ °C to $27$ °C ($c=4.18$).",
               marks: 3,
             },
             {
               label: "c",
-              prompt: "If this heat came from $0.15$ mol of reactant, find $\\Delta H$.",
+              prompt:
+                "If this heat came from $0.15$ mol of reactant, find $\\Delta H$.",
               marks: 2,
             },
             {
@@ -771,7 +840,8 @@ export const lesson411: Lesson = {
               {
                 kind: "formula",
                 name: "Calorimetry",
-                statement: "$q = mc\\Delta T$; $\\Delta H = \\frac{q}{n}$ with sign.",
+                statement:
+                  "$q = mc\\Delta T$; $\\Delta H = \\frac{q}{n}$ with sign.",
               },
             ],
             steps: [
@@ -808,7 +878,8 @@ export const lesson411: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Temperature rose $\\to$ exothermic: $\\Delta H = -\\frac{16302}{0.15}$.",
+                reasoning:
+                  "Temperature rose $\\to$ exothermic: $\\Delta H = -\\frac{16302}{0.15}$.",
                 working: "-\\frac{16302}{0.15}",
                 marks: 1,
                 markCode: "M",
@@ -821,18 +892,21 @@ export const lesson411: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "No heat loss to surroundings / all heat absorbed by water.",
+                reasoning:
+                  "No heat loss to surroundings / all heat absorbed by water.",
                 marks: 1,
                 markCode: "B",
               },
               {
                 part: "d",
-                reasoning: "Specific heat capacity of solution $=$ that of water.",
+                reasoning:
+                  "Specific heat capacity of solution $=$ that of water.",
                 marks: 1,
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) exo<0 endo>0 (b) 16.3 kJ (c) -109 kJ/mol (d) no heat loss, c of solution = water",
+            finalAnswer:
+              "(a) exo<0 endo>0 (b) 16.3 kJ (c) -109 kJ/mol (d) no heat loss, c of solution = water",
           },
         },
       ],
@@ -840,19 +914,82 @@ export const lesson411: Lesson = {
     {
       id: "cial-c-u4-hess-bonds",
       title: "Hess's law and bond enthalpies",
-      skill: "Apply Hess's law and bond enthalpy cycles to find enthalpy changes.",
+      skill:
+        "Apply Hess's law and bond enthalpy cycles to find enthalpy changes.",
       lesson: {
         sections: [
           {
             heading: "Hess's law",
+            figure: hessCycleFigure({
+              nodes: ["Reactants", "Products", "via step 2"],
+              edges: [
+                { from: 0, to: 1, label: "ΔH direct" },
+                { from: 0, to: 2, label: "ΔH₁" },
+                { from: 2, to: 1, label: "ΔH₂" },
+              ],
+              caption:
+                "Hess cycle: the direct route and the two-step route give the same total ΔH.",
+            }),
             body: "Enthalpy is a state function — the route doesn't matter. Build a cycle: $\\Delta H_1 = \\Delta H_2 + \\Delta H_3$ etc. Rearrange to find unknown enthalpy. Always check directions and signs.",
           },
           {
             heading: "Bond enthalpies",
+            figure: ballStickFigure({
+              atoms: [
+                { x: 70, y: 60, label: "H", fill: "#dbeafe" },
+                { x: 96, y: 60, label: "H", fill: "#dbeafe" },
+                { x: 170, y: 60, label: "Cl", fill: "#dcfce7" },
+                { x: 196, y: 60, label: "Cl", fill: "#dcfce7" },
+                { x: 300, y: 170, label: "H", fill: "#dbeafe" },
+                { x: 326, y: 170, label: "Cl", fill: "#dcfce7" },
+                { x: 390, y: 170, label: "H", fill: "#dbeafe" },
+                { x: 416, y: 170, label: "Cl", fill: "#dcfce7" },
+              ],
+              bonds: [
+                [0, 1],
+                [2, 3],
+                [4, 5],
+                [6, 7],
+              ],
+              width: 480,
+              height: 230,
+              labels: [
+                {
+                  text: "bonds broken: H–H + Cl–Cl = 436 + 243 = 679 kJ mol⁻¹",
+                  at: [133, 30],
+                  anchor: "middle",
+                },
+                {
+                  text: "bonds formed: 2 × H–Cl = 2 × 432 = 864 kJ mol⁻¹",
+                  at: [360, 210],
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "H₂ + Cl₂ → 2HCl: ΔH = Σ(bonds broken) − Σ(bonds formed) = 679 − 864 = −185 kJ mol⁻¹.",
+            }),
             body: "$\\Delta H = \\sum(\\text{bonds broken}) - \\sum(\\text{bonds formed})$. Breaking bonds costs energy (positive), forming releases (negative). Mean bond enthalpies are averages — actual values differ slightly.",
           },
           {
             heading: "Born–Haber style",
+            figure: processFigure(
+              [
+                { title: "Na(s) → Na(g)", subtitle: "atomisation" },
+                { title: "Na(g) → Na⁺(g) + e⁻", subtitle: "ionisation" },
+                { title: "½Cl₂ → Cl(g)", subtitle: "atomisation" },
+                { title: "Cl(g) + e⁻ → Cl⁻(g)", subtitle: "electron affinity" },
+                {
+                  title: "Na⁺(g) + Cl⁻(g) → NaCl(s)",
+                  subtitle: "lattice enthalpy",
+                },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption:
+                  "Born–Haber cycle: the sum of all steps around the cycle equals ΔHf of the ionic solid.",
+              },
+            ),
             body: "For ionic compounds: atomisation + ionisation + electron affinity + lattice enthalpy cycle gives $\\Delta H_f$. Lattice enthalpy is the energy released when gaseous ions form the solid.",
           },
         ],
@@ -867,7 +1004,42 @@ export const lesson411: Lesson = {
           },
         ],
         workedExample: {
-          problem: "For $H_2 + Cl_2 \\to 2HCl$, $BE(H-H)=436$, $BE(Cl-Cl)=243$, $BE(H-Cl)=432$ kJ/mol. Find $\\Delta H$.",
+          problem:
+            "For $H_2 + Cl_2 \\to 2HCl$, $BE(H-H)=436$, $BE(Cl-Cl)=243$, $BE(H-Cl)=432$ kJ/mol. Find $\\Delta H$.",
+          figure: ballStickFigure({
+            atoms: [
+              { x: 70, y: 60, label: "H", fill: "#dbeafe" },
+              { x: 96, y: 60, label: "H", fill: "#dbeafe" },
+              { x: 170, y: 60, label: "Cl", fill: "#dcfce7" },
+              { x: 196, y: 60, label: "Cl", fill: "#dcfce7" },
+              { x: 300, y: 170, label: "H", fill: "#dbeafe" },
+              { x: 326, y: 170, label: "Cl", fill: "#dcfce7" },
+              { x: 390, y: 170, label: "H", fill: "#dbeafe" },
+              { x: 416, y: 170, label: "Cl", fill: "#dcfce7" },
+            ],
+            bonds: [
+              [0, 1],
+              [2, 3],
+              [4, 5],
+              [6, 7],
+            ],
+            width: 480,
+            height: 230,
+            labels: [
+              {
+                text: "broken: 436 + 243 = 679",
+                at: [133, 30],
+                anchor: "middle",
+              },
+              {
+                text: "formed: 2 × 432 = 864",
+                at: [360, 210],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Count every bond in the balanced equation: two H–Cl bonds are formed.",
+          }),
           solution:
             "Broken: $436+243=679$; formed: $2 \\times 432=864$. $\\Delta H = 679-864 = -185$ kJ/mol.",
         },
@@ -898,7 +1070,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Hess's law: $\\Delta H$ depends only on initial/final states.",
+                reasoning:
+                  "Hess's law: $\\Delta H$ depends only on initial/final states.",
                 marks: 1,
                 markCode: "A",
               },
@@ -942,7 +1115,9 @@ export const lesson411: Lesson = {
               },
             ],
             finalAnswer: "$-814$ kJ/mol",
-            commonErrors: ["Counting wrong number of bonds — check the equation."],
+            commonErrors: [
+              "Counting wrong number of bonds — check the equation.",
+            ],
           },
         },
         {
@@ -950,6 +1125,16 @@ export const lesson411: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Given: $C(s)+O_2(g)\\to CO_2(g)$ $\\Delta H=-394$; $CO(g)+\\frac12O_2\\to CO_2$ $\\Delta H=-283$. Find $\\Delta H$ for $C(s)+\\frac12O_2\\to CO(g)$.",
+          figure: hessCycleFigure({
+            nodes: ["C(s) + O₂(g)", "CO(g) + ½O₂(g)", "CO₂(g)"],
+            edges: [
+              { from: 0, to: 1, label: "ΔH = ?" },
+              { from: 1, to: 2, label: "ΔH = −283" },
+              { from: 0, to: 2, label: "ΔH = −394" },
+            ],
+            caption:
+              "Two routes from C + O₂ to CO₂: directly, or via CO. The missing step is the target.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -961,7 +1146,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Target = first reaction minus second: $C+O_2-CO-\\frac12O_2$.",
+                reasoning:
+                  "Target = first reaction minus second: $C+O_2-CO-\\frac12O_2$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -972,7 +1158,8 @@ export const lesson411: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Check: $CO + \\frac12O_2 \\to CO_2$ gives $-283$; adding $-111$ gives $-394$. Consistent.",
+                reasoning:
+                  "Check: $CO + \\frac12O_2 \\to CO_2$ gives $-283$; adding $-111$ gives $-394$. Consistent.",
                 marks: 1,
                 markCode: "M",
               },
@@ -983,7 +1170,9 @@ export const lesson411: Lesson = {
               },
             ],
             finalAnswer: "$-111$ kJ/mol",
-            commonErrors: ["Adding instead of subtracting — check the cycle direction."],
+            commonErrors: [
+              "Adding instead of subtracting — check the cycle direction.",
+            ],
           },
         },
         {
@@ -999,12 +1188,14 @@ export const lesson411: Lesson = {
             },
             {
               label: "b",
-              prompt: "For $H_2+Cl_2\\to2HCl$ with $BE(H-H)=436$, $BE(Cl-Cl)=243$, $BE(H-Cl)=432$, find $\\Delta H$.",
+              prompt:
+                "For $H_2+Cl_2\\to2HCl$ with $BE(H-H)=436$, $BE(Cl-Cl)=243$, $BE(H-Cl)=432$, find $\\Delta H$.",
               marks: 4,
             },
             {
               label: "c",
-              prompt: "Explain why bond enthalpy calculations give approximate values.",
+              prompt:
+                "Explain why bond enthalpy calculations give approximate values.",
               marks: 2,
             },
             {
@@ -1019,7 +1210,8 @@ export const lesson411: Lesson = {
               {
                 kind: "law",
                 name: "Hess and bond enthalpies",
-                statement: "$\\Delta H$ route-independent; bond enthalpies are averages.",
+                statement:
+                  "$\\Delta H$ route-independent; bond enthalpies are averages.",
               },
             ],
             steps: [
@@ -1055,7 +1247,8 @@ export const lesson411: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Bond enthalpies are mean values — actual bonds differ by molecule/environment.",
+                reasoning:
+                  "Bond enthalpies are mean values — actual bonds differ by molecule/environment.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1067,7 +1260,8 @@ export const lesson411: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Average energy to break a bond across many molecules.",
+                reasoning:
+                  "Average energy to break a bond across many molecules.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1078,7 +1272,8 @@ export const lesson411: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) route-independent (b) -185 (c) mean values (d) average BE",
+            finalAnswer:
+              "(a) route-independent (b) -185 (c) mean values (d) average BE",
           },
         },
         {
@@ -1106,7 +1301,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\Delta H = \\sum BE_{broken} - \\sum BE_{formed}$.",
+                reasoning:
+                  "$\\Delta H = \\sum BE_{broken} - \\sum BE_{formed}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1139,7 +1335,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Broken: $436+151=587$; formed: $2 \\times 299=598$; $\\Delta H = 587-598 = -11$ kJ mol$^{-1}$.",
+                reasoning:
+                  "Broken: $436+151=587$; formed: $2 \\times 299=598$; $\\Delta H = 587-598 = -11$ kJ mol$^{-1}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1161,7 +1358,8 @@ export const lesson411: Lesson = {
               {
                 kind: "formula",
                 name: "Bond enthalpy cycle",
-                statement: "$\\Delta H = \\sum BE_{broken} - \\sum BE_{formed}$.",
+                statement:
+                  "$\\Delta H = \\sum BE_{broken} - \\sum BE_{formed}$.",
               },
             ],
             steps: [
@@ -1172,7 +1370,8 @@ export const lesson411: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Formed: $6(391) = 2346$ kJ (2 $NH_3$ has 6 N-H bonds).",
+                reasoning:
+                  "Formed: $6(391) = 2346$ kJ (2 $NH_3$ has 6 N-H bonds).",
                 working: "6(391)=2346",
                 marks: 1,
                 markCode: "M",
@@ -1198,18 +1397,21 @@ export const lesson411: Lesson = {
               {
                 kind: "law",
                 name: "Hess's law",
-                statement: "Formation cycle: elements $\\to$ compound via combustion data.",
+                statement:
+                  "Formation cycle: elements $\\to$ compound via combustion data.",
               },
             ],
             steps: [
               {
-                reasoning: "Elements: $C + 2H_2 \\to CO_2 + 2H_2O$ releases $-394 + 2(-286) = -966$ kJ.",
+                reasoning:
+                  "Elements: $C + 2H_2 \\to CO_2 + 2H_2O$ releases $-394 + 2(-286) = -966$ kJ.",
                 working: "-394+2(-286)=-966",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Target: $C + 2H_2 \\to CH_4$; cycle subtracts combustion of $CH_4$.",
+                reasoning:
+                  "Target: $C + 2H_2 \\to CH_4$; cycle subtracts combustion of $CH_4$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1226,7 +1428,9 @@ export const lesson411: Lesson = {
               },
             ],
             finalAnswer: "$-76$ kJ mol$^{-1}$",
-            commonErrors: ["Adding the combustion enthalpy instead of subtracting."],
+            commonErrors: [
+              "Adding the combustion enthalpy instead of subtracting.",
+            ],
           },
         },
         {
@@ -1239,8 +1443,14 @@ export const lesson411: Lesson = {
             choices: [
               { id: "a", text: "They change with temperature" },
               { id: "b", text: "They only apply to ionic compounds" },
-              { id: "c", text: "They are measured in kJ g$^{-1}$ not kJ mol$^{-1}$" },
-              { id: "d", text: "They are averages over many molecules where the same bond has slightly different energies" },
+              {
+                id: "c",
+                text: "They are measured in kJ g$^{-1}$ not kJ mol$^{-1}$",
+              },
+              {
+                id: "d",
+                text: "They are averages over many molecules where the same bond has slightly different energies",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1254,7 +1464,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Bond energy varies slightly with molecular environment; tables give the mean.",
+                reasoning:
+                  "Bond energy varies slightly with molecular environment; tables give the mean.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1267,6 +1478,19 @@ export const lesson411: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "For $2H_2 + O_2 \\to 2H_2O$, given $BE(H-H)=436$, $BE(O=O)=498$, $BE(O-H)=463$ kJ mol$^{-1}$, calculate $\\Delta H$ for the equation as written.",
+          figure: acctTable(
+            ["Bond", "Number broken", "BE / kJ mol⁻¹"],
+            [
+              ["H–H", "2", "436"],
+              ["O=O", "1", "498"],
+              ["O–H (formed)", "4", "463"],
+            ],
+            {
+              title: "Mean bond enthalpies for 2H₂ + O₂ → 2H₂O",
+              caption:
+                "Broken: 2 H–H + 1 O=O. Formed: 4 O–H bonds (two in each H₂O).",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "dH", answer: -482, unit: "kJ" }],
@@ -1276,7 +1500,8 @@ export const lesson411: Lesson = {
               {
                 kind: "formula",
                 name: "Bond enthalpy cycle",
-                statement: "$\\Delta H = \\sum BE_{broken} - \\sum BE_{formed}$.",
+                statement:
+                  "$\\Delta H = \\sum BE_{broken} - \\sum BE_{formed}$.",
               },
             ],
             steps: [
@@ -1287,7 +1512,8 @@ export const lesson411: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Formed: $4(463) = 1852$ kJ ($2H_2O$ has 4 O-H bonds).",
+                reasoning:
+                  "Formed: $4(463) = 1852$ kJ ($2H_2O$ has 4 O-H bonds).",
                 working: "4(463)=1852",
                 marks: 1,
                 markCode: "M",
@@ -1318,22 +1544,26 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Na(s) $\\to$ Na(g): atomisation enthalpy (endothermic).",
+                reasoning:
+                  "Na(s) $\\to$ Na(g): atomisation enthalpy (endothermic).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Na(g) $\\to$ Na$^+$(g) + $e^-$: ionisation enthalpy (endothermic).",
+                reasoning:
+                  "Na(g) $\\to$ Na$^+$(g) + $e^-$: ionisation enthalpy (endothermic).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Gaseous ions $\\to$ NaCl(s): lattice enthalpy, exothermic ($\\Delta H < 0$).",
+                reasoning:
+                  "Gaseous ions $\\to$ NaCl(s): lattice enthalpy, exothermic ($\\Delta H < 0$).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Sum of all steps = $\\Delta H_f(NaCl)$ by Hess's law.",
+                reasoning:
+                  "Sum of all steps = $\\Delta H_f(NaCl)$ by Hess's law.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1349,7 +1579,10 @@ export const lesson411: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "State function — it depends only on initial and final states" },
+              {
+                id: "a",
+                text: "State function — it depends only on initial and final states",
+              },
               { id: "b", text: "Scalar quantity measured in joules" },
               { id: "c", text: "Path function — it depends on the route" },
               { id: "d", text: "Property of the catalyst used" },
@@ -1423,7 +1656,8 @@ export const lesson411: Lesson = {
               {
                 kind: "formula",
                 name: "Bond enthalpy cycle",
-                statement: "$\\Delta H = \\sum BE_{broken} - \\sum BE_{formed}$.",
+                statement:
+                  "$\\Delta H = \\sum BE_{broken} - \\sum BE_{formed}$.",
               },
             ],
             steps: [
@@ -1434,7 +1668,8 @@ export const lesson411: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Formed: $3(413) + 327 + 431 = 1239 + 758 = 1997$ kJ.",
+                reasoning:
+                  "Formed: $3(413) + 327 + 431 = 1239 + 758 = 1997$ kJ.",
                 working: "3(413)+327+431=1997",
                 marks: 1,
                 markCode: "M",
@@ -1452,7 +1687,9 @@ export const lesson411: Lesson = {
               },
             ],
             finalAnswer: "$-102$ kJ mol$^{-1}$",
-            commonErrors: ["Using 4 C-H bonds formed instead of 3 in $CH_3Cl$."],
+            commonErrors: [
+              "Using 4 C-H bonds formed instead of 3 in $CH_3Cl$.",
+            ],
           },
         },
         {
@@ -1480,7 +1717,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Reverse reaction has $\\Delta H$ of opposite sign, same value.",
+                reasoning:
+                  "Reverse reaction has $\\Delta H$ of opposite sign, same value.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1501,17 +1739,20 @@ export const lesson411: Lesson = {
             },
             {
               label: "b",
-              prompt: "For $N_2 + 3H_2 \\to 2NH_3$ with $BE(N\\equiv N)=945$, $BE(N-H)=391$, $BE(H-H)=436$, find $\\Delta H$.",
+              prompt:
+                "For $N_2 + 3H_2 \\to 2NH_3$ with $BE(N\\equiv N)=945$, $BE(N-H)=391$, $BE(H-H)=436$, find $\\Delta H$.",
               marks: 4,
             },
             {
               label: "c",
-              prompt: "Explain why bond enthalpy calculations give approximate $\\Delta H$ values.",
+              prompt:
+                "Explain why bond enthalpy calculations give approximate $\\Delta H$ values.",
               marks: 2,
             },
             {
               label: "d",
-              prompt: "Give one other use of a Hess cycle besides bond enthalpies.",
+              prompt:
+                "Give one other use of a Hess cycle besides bond enthalpies.",
               marks: 2,
             },
           ],
@@ -1527,7 +1768,8 @@ export const lesson411: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Enthalpy change independent of the route/path taken.",
+                reasoning:
+                  "Enthalpy change independent of the route/path taken.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1557,7 +1799,8 @@ export const lesson411: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Bond enthalpies are mean values — actual bond energies differ by molecule.",
+                reasoning:
+                  "Bond enthalpies are mean values — actual bond energies differ by molecule.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1569,7 +1812,8 @@ export const lesson411: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Born–Haber cycle for lattice/formation enthalpies (or finding $\\Delta H_f$ from combustion).",
+                reasoning:
+                  "Born–Haber cycle for lattice/formation enthalpies (or finding $\\Delta H_f$ from combustion).",
                 marks: 1,
                 markCode: "A",
               },
@@ -1580,7 +1824,66 @@ export const lesson411: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) route-independent (b) -93 (c) mean values (d) Born-Haber",
+            finalAnswer:
+              "(a) route-independent (b) -93 (c) mean values (d) Born-Haber",
+          },
+        },
+        {
+          id: "ciealc-u4-hess-bonds-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The Hess cycle shows two routes from the elements C(s) and H₂(g) to the combustion products of methane. Use the enthalpy data on the arrows to calculate the standard enthalpy of formation of methane, $\\Delta H_f(CH_4)$.",
+          figure: hessCycleFigure({
+            nodes: ["C(s) + 2H₂(g)", "CH₄(g)", "CO₂(g) + 2H₂O(l)"],
+            edges: [
+              { from: 0, to: 1, label: "ΔHf = ?" },
+              { from: 1, to: 2, label: "ΔHc(CH₄) = −890" },
+              { from: 0, to: 2, label: "−394 + 2(−286) = −966" },
+            ],
+            caption:
+              "Formation cycle: elements → CH₄ directly, or elements → combustion products via burning C and H₂.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Hess's law",
+                statement:
+                  "Route-independent ΔH: ΔHf(CH₄) + ΔHc(CH₄) = ΔH combustion of elements.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the data from the cycle: burning CH₄ gives −890; burning the elements C + 2H₂ gives −394 + 2(−286).",
+                working: "-394+2(-286)=-966",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Apply Hess's law: ΔHf(CH₄) + (−890) = −966 — the two routes must be equal.",
+                working: "\\Delta H_f + (-890) = -966",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Rearrange with correct sign handling.",
+                working: "\\Delta H_f = -966 - (-890)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\Delta H_f = -76$ kJ mol$^{-1}$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$-76$ kJ mol$^{-1}$",
+            commonErrors: [
+              "Adding −890 to −966 instead of subtracting — check the cycle direction.",
+            ],
           },
         },
       ],
@@ -1590,8 +1893,7 @@ export const lesson411: Lesson = {
     {
       id: "cial-c-u4-enthalpy-notes",
       title: "Enthalpy changes — revision notes",
-      summary:
-        "Calorimetry, Hess's law and bond enthalpy calculations.",
+      summary: "Calorimetry, Hess's law and bond enthalpy calculations.",
       sections: [
         {
           heading: "Calorimetry",

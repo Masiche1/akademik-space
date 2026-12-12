@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apah-u1",
   code: "1",
   title: "Ancient Mediterranean Art",
-  description: "Egyptian, Greek, and Roman art — formal analysis and cultural context.",
+  description:
+    "Egyptian, Greek, and Roman art — formal analysis and cultural context.",
   lessons: [lesson11, lesson12, lesson13],
 };

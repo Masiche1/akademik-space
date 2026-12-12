@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { vennFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson611: Lesson = {
   id: "cial-m-u6-lesson-6-1",
@@ -40,6 +41,18 @@ export const lesson611: Lesson = {
           {
             heading: "Basic rules",
             body: "$0 \\leq P(A) \\leq 1$; $P(A') = 1 - P(A)$. Addition: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. For mutually exclusive: $P(A \\cup B) = P(A) + P(B)$.",
+            figure: vennFigure({
+              aLabel: "$A$",
+              bLabel: "$B$",
+              regions: {
+                aOnly: "$P(A\\cap B')$",
+                both: "$P(A\\cap B)$",
+                bOnly: "$P(A'\\cap B)$",
+                neither: "$P(A'\\cap B')$",
+              },
+              caption:
+                "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ — the overlap is counted twice without the correction.",
+            }),
           },
           {
             heading: "Multiplication and independence",
@@ -60,6 +73,18 @@ export const lesson611: Lesson = {
         workedExample: {
           problem: "P(A)=0.3, P(B)=0.5, P(A∩B)=0.15. Find P(A|B).",
           solution: "$P(A|B) = \\frac{0.15}{0.5} = 0.3$.",
+          figure: vennFigure({
+            aLabel: "$A$",
+            bLabel: "$B$",
+            regions: {
+              aOnly: "0.15",
+              both: "0.15",
+              bOnly: "0.35",
+              neither: "0.35",
+            },
+            caption:
+              "$P(A|B)=\\frac{P(A\\cap B)}{P(B)}=\\frac{0.15}{0.5}=0.3$ — restrict to $B$.",
+          }),
         },
       },
       questions: [
@@ -311,7 +336,11 @@ export const lesson611: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$= 0.6 \\times 0.3 = 0.18$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$= 0.6 \\times 0.3 = 0.18$.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$0.18$",
@@ -346,7 +375,8 @@ export const lesson611: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Bayes updates prior probability with new information.",
+                reasoning:
+                  "Bayes updates prior probability with new information.",
                 marks: 1,
                 markCode: "M",
               },
@@ -374,12 +404,14 @@ export const lesson611: Lesson = {
             ],
             steps: [
               {
-                reasoning: "First red: $\\frac{4}{10}$; second red: $\\frac{3}{9}$.",
+                reasoning:
+                  "First red: $\\frac{4}{10}$; second red: $\\frac{3}{9}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$P = \\frac{4}{10} \\times \\frac{3}{9} = \\frac{12}{90}$.",
+                reasoning:
+                  "$P = \\frac{4}{10} \\times \\frac{3}{9} = \\frac{12}{90}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -411,7 +443,8 @@ export const lesson611: Lesson = {
               {
                 kind: "technique",
                 name: "Addition rule",
-                statement: "$P(A \\cup B) = P(A)+P(B)-P(A \\cap B)$; neither = $1 - P(A \\cup B)$.",
+                statement:
+                  "$P(A \\cup B) = P(A)+P(B)-P(A \\cap B)$; neither = $1 - P(A \\cup B)$.",
               },
             ],
             steps: [
@@ -462,7 +495,11 @@ export const lesson611: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Intersection over the conditioning event.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Intersection over the conditioning event.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(c)** $\\frac{P(A \\cap B)}{P(B)}$",
             commonErrors: ["Dividing by $P(A)$ instead of $P(B)$."],
@@ -487,7 +524,8 @@ export const lesson611: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Favourable: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) — 6 outcomes.",
+                reasoning:
+                  "Favourable: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) — 6 outcomes.",
                 marks: 1,
                 markCode: "M",
               },
@@ -496,7 +534,11 @@ export const lesson611: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$= \\frac{1}{6} \\approx 0.167$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$= \\frac{1}{6} \\approx 0.167$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\frac{1}{6} \\approx 0.167$",
             commonErrors: ["Counting (3,4) only once or missing orderings."],
@@ -513,18 +555,21 @@ export const lesson611: Lesson = {
               {
                 kind: "technique",
                 name: "Addition + conditional",
-                statement: "Rearrange addition rule, then apply conditional formula.",
+                statement:
+                  "Rearrange addition rule, then apply conditional formula.",
               },
             ],
             steps: [
               {
-                reasoning: "$P(A \\cap B) = P(A)+P(B)-P(A \\cup B) = 0.4+0.5-0.7$.",
+                reasoning:
+                  "$P(A \\cap B) = P(A)+P(B)-P(A \\cup B) = 0.4+0.5-0.7$.",
                 marks: 1,
                 markCode: "M",
               },
               { reasoning: "$= 0.2$.", marks: 1, markCode: "M" },
               {
-                reasoning: "$P(A|B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.2}{0.5}$.",
+                reasoning:
+                  "$P(A|B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.2}{0.5}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -560,7 +605,8 @@ export const lesson611: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$0.6 \\times 0.3 = 0.18 = P(A \\cap B)$ → independent.",
+                reasoning:
+                  "$0.6 \\times 0.3 = 0.18 = P(A \\cap B)$ → independent.",
                 marks: 1,
                 markCode: "M",
               },
@@ -580,12 +626,14 @@ export const lesson611: Lesson = {
               {
                 kind: "technique",
                 name: "Bayes",
-                statement: "$P(A|D) = \\frac{P(D|A)P(A)}{P(D)}$ with $P(D)$ from both machines.",
+                statement:
+                  "$P(A|D) = \\frac{P(D|A)P(A)}{P(D)}$ with $P(D)$ from both machines.",
               },
             ],
             steps: [
               {
-                reasoning: "$P(D) = 0.01 \\times 0.7 + 0.04 \\times 0.3 = 0.007 + 0.012 = 0.019$.",
+                reasoning:
+                  "$P(D) = 0.01 \\times 0.7 + 0.04 \\times 0.3 = 0.007 + 0.012 = 0.019$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -625,7 +673,8 @@ export const lesson611: Lesson = {
             },
             {
               label: "c",
-              prompt: "Given $P(A \\cap B) = 0.15$ and $P(B) = 0.5$, find $P(A|B)$.",
+              prompt:
+                "Given $P(A \\cap B) = 0.15$ and $P(B) = 0.5$, find $P(A|B)$.",
               marks: 3,
             },
             {
@@ -645,7 +694,8 @@ export const lesson611: Lesson = {
               {
                 kind: "definition",
                 name: "Probability rules",
-                statement: "Complement+addition+conditional+independence+Bayes.",
+                statement:
+                  "Complement+addition+conditional+independence+Bayes.",
               },
             ],
             steps: [
@@ -688,7 +738,8 @@ export const lesson611: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "$P(A|B) = \\frac{P(B|A)P(A)}{P(B|A)P(A)+P(B|A')P(A')}$ or equivalent.",
+                reasoning:
+                  "$P(A|B) = \\frac{P(B|A)P(A)}{P(B|A)P(A)+P(B|A')P(A')}$ or equivalent.",
                 marks: 1,
                 markCode: "M",
               },
@@ -698,10 +749,65 @@ export const lesson611: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { part: "e", reasoning: "Correctly stated.", marks: 1, markCode: "A" },
+              {
+                part: "e",
+                reasoning: "Correctly stated.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "(a) 1−P(A) (b) P(A)+P(B) (c) 0.3 (d) P(A∩B)=P(A)P(B) (e) Bayes formula",
+          },
+        },
+        {
+          id: "cial-m-u6-pr-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The Venn diagram shows the probabilities for events $A$ and $B$. Find $P(A \\cup B)$.",
+          figure: vennFigure({
+            aLabel: "$A$",
+            bLabel: "$B$",
+            regions: {
+              aOnly: "0.2",
+              both: "0.3",
+              bOnly: "0.1",
+              neither: "0.4",
+            },
+            universe: "1",
+            caption: "Add all four region probabilities to get $1$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "$P(A\\cup B)$", answer: 0.6, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Addition rule",
+                statement: "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$P(A)=0.2+0.3=0.5$ and $P(B)=0.3+0.1=0.4$; so $P(A\\cup B)=0.5+0.4-0.3=0.6$.",
+                working: "0.5+0.4-0.3=0.6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct value.",
+                working: "0.6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$P(A\\cup B)=0.6$",
+            commonErrors: [
+              "Adding all four regions (0.2+0.3+0.1+0.4) without excluding `neither` — or forgetting to subtract the overlap twice.",
+            ],
           },
         },
       ],

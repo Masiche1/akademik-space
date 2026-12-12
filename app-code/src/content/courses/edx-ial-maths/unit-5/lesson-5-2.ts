@@ -48,10 +48,132 @@ export const lesson52: Lesson = {
           {
             heading: "Newton's second law",
             body: "Draw a clear diagram with all forces labelled. Resolve horizontally and vertically; apply $F=ma$ in the direction of motion. For a particle on a **smooth** plane there is no friction; on a **rough** plane friction $F=\\mu R$ acts opposite to motion or tendency to move, where $R$ is the normal reaction.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-2, 5.5], y: [-2.5, 3.5] },
+              grid: true,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0.5, 0],
+                    [2.5, 0],
+                    [2.5, 1],
+                    [0.5, 1],
+                  ],
+                  fill: "url(#g-blue)",
+                  label: "mass $m$",
+                  labelAt: [1.5, 0.5],
+                },
+                {
+                  t: "line",
+                  through: [
+                    [-2, 0],
+                    [5, 0],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "segment",
+                  from: [1.5, 0.5],
+                  to: [1.5, -1.5],
+                  arrow: true,
+                  label: "$mg$",
+                  labelOffset: [-0.8, 0],
+                },
+                {
+                  t: "segment",
+                  from: [1.5, 1],
+                  to: [1.5, 2.3],
+                  arrow: true,
+                  label: "$R$",
+                  labelOffset: [-0.7, 0],
+                },
+                {
+                  t: "segment",
+                  from: [2.5, 0.5],
+                  to: [4.2, 0.5],
+                  arrow: true,
+                  label: "$P$",
+                  labelOffset: [0, 0.6],
+                },
+                {
+                  t: "segment",
+                  from: [0.5, 0.5],
+                  to: [-1.2, 0.5],
+                  arrow: true,
+                  label: "$F$",
+                  labelOffset: [0, 0.6],
+                },
+              ],
+              caption:
+                "Free-body diagram: $R$ and $mg$ balance vertically; $P$ and friction $F$ act horizontally.",
+            },
           },
           {
             heading: "Inclined planes",
             body: "Resolve the weight $mg$ into components parallel and perpendicular to the plane: $mg\\sin\\theta$ down the plane and $mg\\cos\\theta$ into the plane. The normal reaction on a smooth plane is $R=mg\\cos\\theta$.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 5], y: [-1.5, 3] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [4, 0],
+                    [4, 2],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "rightAngle", at: [4, 0], from: [0, 0], to: [4, 2] },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [4, 0],
+                  to: [4, 2],
+                  radius: 0.9,
+                  label: "$\\theta$",
+                },
+                {
+                  t: "point",
+                  at: [2, 1],
+                  label: "block",
+                  labelOffset: [0, 0.5],
+                },
+                {
+                  t: "segment",
+                  from: [2, 1],
+                  to: [2, -0.6],
+                  arrow: true,
+                  label: "$mg$",
+                  labelOffset: [0.6, 0],
+                },
+                {
+                  t: "segment",
+                  from: [2, 1],
+                  to: [0.85, 0.45],
+                  arrow: true,
+                  dashed: true,
+                  label: "$mg\\sin\\theta$",
+                  labelOffset: [-0.4, 0.5],
+                },
+                {
+                  t: "segment",
+                  from: [2, 1],
+                  to: [2.25, 0.55],
+                  arrow: true,
+                  dashed: true,
+                  label: "$mg\\cos\\theta$",
+                  labelOffset: [0.7, -0.2],
+                },
+              ],
+              caption:
+                "Weight resolves into $mg\\sin\\theta$ parallel to the plane and $mg\\cos\\theta$ perpendicular to it.",
+            },
           },
           {
             heading: "Connected particles and pulleys",
@@ -76,6 +198,68 @@ export const lesson52: Lesson = {
             "A particle of mass $5$ kg on a rough horizontal plane ($\\mu=0.3$) is pulled by a $20$ N horizontal force. Find its acceleration ($g=9.8$).",
           solution:
             "Vertically: $R=mg=49$ N. Friction $F=\\mu R=0.3\\times49=14.7$ N opposing motion. Resultant $=20-14.7=5.3$ N. So $a=\\frac{5.3}{5}=1.06$ m/s$^2$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 6], y: [-8, 8] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [2, 0],
+                  [2, 1],
+                  [0, 1],
+                ],
+                fill: "url(#g-blue)",
+                label: "$m=5$",
+                labelAt: [1, 0.5],
+              },
+              {
+                t: "line",
+                through: [
+                  [-2, 0],
+                  [6, 0],
+                ],
+                dashed: true,
+              },
+              {
+                t: "segment",
+                from: [1, 0.5],
+                to: [1, -2],
+                arrow: true,
+                label: "$mg=49$ N",
+                labelOffset: [-1.5, 0],
+              },
+              {
+                t: "segment",
+                from: [1, 1],
+                to: [1, 2.2],
+                arrow: true,
+                label: "$R=49$ N",
+                labelOffset: [-1.5, 0],
+              },
+              {
+                t: "segment",
+                from: [2, 0.5],
+                to: [4.5, 0.5],
+                arrow: true,
+                label: "$P=20$ N",
+                labelOffset: [0, 0.6],
+              },
+              {
+                t: "segment",
+                from: [0, 0.5],
+                to: [-1.6, 0.5],
+                arrow: true,
+                label: "$F=14.7$ N",
+                labelOffset: [0, 0.6],
+              },
+            ],
+            caption:
+              "All four forces shown with their values; resultant $=20-14.7=5.3$ N.",
+          },
         },
       },
       questions: [
@@ -321,6 +505,89 @@ export const lesson52: Lesson = {
               "Answers depend on $g=9.8$; accept $a\\approx4.1$–$4.2$ m/s$^2$.",
           },
         },
+        {
+          id: "edial-maths-u5-newt-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows a particle of mass $4$ kg resting on a smooth plane inclined at $30^\\circ$ to the horizontal. Find the acceleration of the particle down the plane ($g=9.8$).",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5], y: [-1.5, 3] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [4, 2.31],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4, 0],
+                to: [4, 2.31],
+                radius: 0.9,
+                label: "$30^\\circ$",
+              },
+              {
+                t: "point",
+                at: [1.7, 0.98],
+                label: "$m=4$ kg",
+                labelOffset: [0.4, 0.4],
+              },
+              {
+                t: "segment",
+                from: [1.7, 0.98],
+                to: [1.7, -0.4],
+                arrow: true,
+                label: "$mg$",
+                labelOffset: [0.6, 0],
+              },
+            ],
+            caption:
+              "On a smooth plane the only forces are $mg$ and the normal reaction $R=mg\\cos30^\\circ$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Incline resolution",
+                statement:
+                  "Component down the plane $=mg\\sin\\theta$; smooth plane so no friction.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Resolve $mg$ parallel to the plane: $F=mg\\sin30^\\circ=4\\times9.8\\times0.5=19.6$ N.",
+                working: "F=19.6 N",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Apply $F=ma$ down the plane: $a=\\frac{19.6}{4}$.",
+                working: "a=4.9",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State $a=4.9$ m/s$^2$ down the plane.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$a=4.9$ m/s$^2$ down the plane",
+            commonErrors: [
+              "Using $mg\\cos\\theta$ instead of $mg\\sin\\theta$.",
+              "Assuming the acceleration equals $g$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -356,6 +623,45 @@ export const lesson52: Lesson = {
             "A $2$ kg ball moving at $6$ m/s hits a wall and rebounds at $4$ m/s. Find the impulse on the ball.",
           solution:
             "Take the initial direction as positive: $u=6$, $v=-4$. Impulse $=m(v-u)=2(-4-6)=2(-10)=-20$ N s, i.e. magnitude $20$ N s directed away from the wall.",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 5.5], y: [-1, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "segment",
+                from: [4, -1],
+                to: [4, 3],
+                label: "wall",
+                labelOffset: [0.6, 0],
+              },
+              {
+                t: "point",
+                at: [1, 1.6],
+                label: "$m=2$ kg",
+                labelOffset: [0, -0.6],
+              },
+              {
+                t: "segment",
+                from: [1, 1.6],
+                to: [3.7, 1.6],
+                arrow: true,
+                label: "$u=6$ m/s",
+                labelOffset: [0, 0.55],
+              },
+              {
+                t: "segment",
+                from: [3.7, 0.9],
+                to: [1.2, 0.9],
+                arrow: true,
+                label: "$v=-4$ m/s",
+                labelOffset: [0, -0.55],
+              },
+            ],
+            caption:
+              "Rebound reverses the velocity, so $\\Delta v=v-u=-4-6=-10$ m/s.",
+          },
         },
       },
       questions: [

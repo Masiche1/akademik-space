@@ -17,18 +17,59 @@ const MARKET: TextExtract = {
 const LEVELS = (part: string, top: number): MarkLevel[] => {
   const step = Math.floor(top / 5);
   return [
-    { part, level: "Level 5", marks: `${top - step + 1}-${top}`, descriptor: "Perceptive, discriminating analysis of the writer's methods and their effects on the reader; assured terminology; judicious evidence." },
-    { part, level: "Level 4", marks: `${top - 2 * step + 1}-${top - step}`, descriptor: "Thorough analysis with well-chosen evidence and effective terminology." },
-    { part, level: "Level 3", marks: `${top - 3 * step + 1}-${top - 2 * step}`, descriptor: "Clear, relevant analysis with relevant evidence." },
-    { part, level: "Level 2", marks: `${top - 4 * step + 1}-${top - 3 * step}`, descriptor: "Some understanding with some relevant references; analysis partial." },
-    { part, level: "Level 1", marks: `1-${top - 4 * step}`, descriptor: "Simple, limited; retelling or feature-spotting." },
+    {
+      part,
+      level: "Level 5",
+      marks: `${top - step + 1}-${top}`,
+      descriptor:
+        "Perceptive, discriminating analysis of the writer's methods and their effects on the reader; assured terminology; judicious evidence.",
+    },
+    {
+      part,
+      level: "Level 4",
+      marks: `${top - 2 * step + 1}-${top - step}`,
+      descriptor:
+        "Thorough analysis with well-chosen evidence and effective terminology.",
+    },
+    {
+      part,
+      level: "Level 3",
+      marks: `${top - 3 * step + 1}-${top - 2 * step}`,
+      descriptor: "Clear, relevant analysis with relevant evidence.",
+    },
+    {
+      part,
+      level: "Level 2",
+      marks: `${top - 4 * step + 1}-${top - 3 * step}`,
+      descriptor:
+        "Some understanding with some relevant references; analysis partial.",
+    },
+    {
+      part,
+      level: "Level 1",
+      marks: `1-${top - 4 * step}`,
+      descriptor: "Simple, limited; retelling or feature-spotting.",
+    },
   ];
 };
 
 const SHORT: MarkLevel[] = [
-  { level: "Level 3", marks: "5-6", descriptor: "Clear, developed analysis of effects on the reader with well-chosen evidence." },
-  { level: "Level 2", marks: "3-4", descriptor: "Some understanding of effects with some relevant references." },
-  { level: "Level 1", marks: "1-2", descriptor: "Simple, limited comment; retelling." },
+  {
+    level: "Level 3",
+    marks: "5-6",
+    descriptor:
+      "Clear, developed analysis of effects on the reader with well-chosen evidence.",
+  },
+  {
+    level: "Level 2",
+    marks: "3-4",
+    descriptor: "Some understanding of effects with some relevant references.",
+  },
+  {
+    level: "Level 1",
+    marks: "1-2",
+    descriptor: "Simple, limited comment; retelling.",
+  },
 ];
 
 export const lesson32: Lesson = {
@@ -38,19 +79,42 @@ export const lesson32: Lesson = {
   goal: "I CAN analyse how a prose writer builds character, setting and tension, and write about the effects on the reader.",
   standards: ["4EA1 Paper 2", "4EA1 AO1", "4EA1 AO2"],
   vocabulary: [
-    { term: "Atmosphere", definition: "The mood or feeling a scene creates for the reader." },
-    { term: "Foreshadowing", definition: "Hints early in a text about what is to come." },
-    { term: "Pathetic fallacy", definition: "Using weather or setting to reflect mood or events." },
-    { term: "Characterisation", definition: "The methods a writer uses to create and reveal a character." },
-    { term: "Semantic field", definition: "A group of words linked by a shared meaning or theme." },
-    { term: "Symbolism", definition: "Using an object, character or image to represent a bigger idea." },
-    { term: "Tension", definition: "A feeling of nervous anticipation created by the writer." },
+    {
+      term: "Atmosphere",
+      definition: "The mood or feeling a scene creates for the reader.",
+    },
+    {
+      term: "Foreshadowing",
+      definition: "Hints early in a text about what is to come.",
+    },
+    {
+      term: "Pathetic fallacy",
+      definition: "Using weather or setting to reflect mood or events.",
+    },
+    {
+      term: "Characterisation",
+      definition: "The methods a writer uses to create and reveal a character.",
+    },
+    {
+      term: "Semantic field",
+      definition: "A group of words linked by a shared meaning or theme.",
+    },
+    {
+      term: "Symbolism",
+      definition:
+        "Using an object, character or image to represent a bigger idea.",
+    },
+    {
+      term: "Tension",
+      definition: "A feeling of nervous anticipation created by the writer.",
+    },
   ],
   concepts: [
     {
       id: "el10-u3-prose-analysis",
       title: "Analysing prose fiction",
-      skill: "Analyse how a writer uses setting, character and sentence form to create atmosphere and tension.",
+      skill:
+        "Analyse how a writer uses setting, character and sentence form to create atmosphere and tension.",
       lesson: {
         sections: [
           {
@@ -67,14 +131,30 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Pathetic fallacy", statement: "The fog mirrors Daniel's confusion and growing fear." },
-          { name: "Short sentences", statement: "Slow the pace, emphasise stillness and raise suspense." },
-          { name: "Sensory detail", statement: "Sound and sight pull the reader into the character's experience." },
-          { name: "Cliffhanger ending", statement: "An unexplained final line leaves the reader wanting to know more." },
+          {
+            name: "Pathetic fallacy",
+            statement: "The fog mirrors Daniel's confusion and growing fear.",
+          },
+          {
+            name: "Short sentences",
+            statement: "Slow the pace, emphasise stillness and raise suspense.",
+          },
+          {
+            name: "Sensory detail",
+            statement:
+              "Sound and sight pull the reader into the character's experience.",
+          },
+          {
+            name: "Cliffhanger ending",
+            statement:
+              "An unexplained final line leaves the reader wanting to know more.",
+          },
         ],
         workedExample: {
-          problem: "How does the writer create tension in the third paragraph of ‘The Salt Road’?",
-          solution: "The writer builds tension by revealing the horse slowly and strangely. The simile ‘pale as bone’ links it with death, and the eyes like ‘two coins of dull amber’ are cold and lifeless. Two short sentences, ‘It did not blink. It did not breathe’, slow the pace, and the qualification ‘or if it did, the fog hid the breath’ leaves the reader uncertain, unsettled. Daniel's paralysis, ‘he could not move his feet’, makes the reader share his helplessness.",
+          problem:
+            "How does the writer create tension in the third paragraph of ‘The Salt Road’?",
+          solution:
+            "The writer builds tension by revealing the horse slowly and strangely. The simile ‘pale as bone’ links it with death, and the eyes like ‘two coins of dull amber’ are cold and lifeless. Two short sentences, ‘It did not blink. It did not breathe’, slow the pace, and the qualification ‘or if it did, the fog hid the breath’ leaves the reader uncertain, unsettled. Daniel's paralysis, ‘he could not move his feet’, makes the reader share his helplessness.",
         },
       },
       questions: [
@@ -95,10 +175,27 @@ export const lesson32: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Personification", statement: "Giving the fog the action of eating makes it predatory." }],
-            steps: [{ reasoning: "‘Swallowing’ implies consuming, so the fog seems predatory.", evidence: "swallowing the hedges", marks: 1, markCode: "AO2" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Personification",
+                statement:
+                  "Giving the fog the action of eating makes it predatory.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "‘Swallowing’ implies consuming, so the fog seems predatory.",
+                evidence: "swallowing the hedges",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
             finalAnswer: "**(b)** Hungry and threatening.",
-            commonErrors: ["Choosing (a), ignoring the connotations of swallowing."],
+            commonErrors: [
+              "Choosing (a), ignoring the connotations of swallowing.",
+            ],
           },
         },
         {
@@ -109,13 +206,39 @@ export const lesson32: Lesson = {
           stem: "Explain what the sentence ‘He told himself that he was not lost’ suggests about Daniel.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Inference", statement: "Read between the lines of what a character says or thinks." }],
-            steps: [
-              { reasoning: "He is trying to reassure himself, suggesting anxiety.", evidence: "He told himself", marks: 1, markCode: "AO2" },
-              { reasoning: "Needing to say it implies he does fear that he is lost.", evidence: "was not lost", marks: 1, markCode: "AO2" },
-              { reasoning: "The next line, ‘The road was a road; it went somewhere’, sounds like forced confidence.", evidence: "it went somewhere", marks: 1, markCode: "AO2" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Inference",
+                statement:
+                  "Read between the lines of what a character says or thinks.",
+              },
             ],
-            finalAnswer: "Daniel is hiding a growing fear: he must reassure himself, which suggests he doubts it.",
+            steps: [
+              {
+                reasoning:
+                  "He is trying to reassure himself, suggesting anxiety.",
+                evidence: "He told himself",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Needing to say it implies he does fear that he is lost.",
+                evidence: "was not lost",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The next line, ‘The road was a road; it went somewhere’, sounds like forced confidence.",
+                evidence: "it went somewhere",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Daniel is hiding a growing fear: he must reassure himself, which suggests he doubts it.",
             commonErrors: ["Saying he is simply confident."],
           },
         },
@@ -127,14 +250,39 @@ export const lesson32: Lesson = {
           stem: "How does the writer use sound in the second paragraph to create fear? Refer to the text.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Sensory detail", statement: "Sound makes a threat felt before it is seen." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Sensory detail",
+                statement: "Sound makes a threat felt before it is seen.",
+              },
+            ],
             steps: [
-              { reasoning: "The bell is ‘far off and flat’, an eerie, lifeless sound that is hard to place.", evidence: "far off and flat", marks: 2, markCode: "AO2" },
-              { reasoning: "The sound grows closer, creating a sense of approach and rising danger.", evidence: "It sounded again, closer", marks: 2, markCode: "AO2" },
-              { reasoning: "The dragging through reeds is heavy and unseen, and Daniel's reaction, a dry mouth and fragile movement, shows his fear.", evidence: "something heavy dragging through the reeds", marks: 2, markCode: "AO2" },
+              {
+                reasoning:
+                  "The bell is ‘far off and flat’, an eerie, lifeless sound that is hard to place.",
+                evidence: "far off and flat",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The sound grows closer, creating a sense of approach and rising danger.",
+                evidence: "It sounded again, closer",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The dragging through reeds is heavy and unseen, and Daniel's reaction, a dry mouth and fragile movement, shows his fear.",
+                evidence: "something heavy dragging through the reeds",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
             levels: SHORT,
-            finalAnswer: "The flat distant bell, its approach, and the unseen dragging sound create unease before any danger is visible, while Daniel's bodily fear makes the reader share it.",
+            finalAnswer:
+              "The flat distant bell, its approach, and the unseen dragging sound create unease before any danger is visible, while Daniel's bodily fear makes the reader share it.",
             commonErrors: ["Retelling what Daniel hears."],
           },
         },
@@ -145,41 +293,175 @@ export const lesson32: Lesson = {
           extract: FOG,
           stem: "Read the extract from ‘The Salt Road’ and answer the questions that follow.",
           parts: [
-            { label: "a", prompt: "Give two details about the horse.", marks: 2 },
-            { label: "b", prompt: "Explain the effect of the simile ‘pale as bone’.", marks: 3 },
-            { label: "c", prompt: "How does the writer use sentence structure in the third paragraph to create suspense?", marks: 5 },
-            { label: "d", prompt: "How does the writer create a sense of fear and mystery in the extract as a whole? Support your answer with detailed reference to the text.", marks: 15 },
+            {
+              label: "a",
+              prompt: "Give two details about the horse.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the effect of the simile ‘pale as bone’.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "How does the writer use sentence structure in the third paragraph to create suspense?",
+              marks: 5,
+            },
+            {
+              label: "d",
+              prompt:
+                "How does the writer create a sense of fear and mystery in the extract as a whole? Support your answer with detailed reference to the text.",
+              marks: 15,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Atmosphere", statement: "Setting, sound and sentence form combine to create dread." },
-              { kind: "skill", name: "Whole-text focus", statement: "Comment on the opening, middle and ending." },
+              {
+                kind: "technique",
+                name: "Atmosphere",
+                statement:
+                  "Setting, sound and sentence form combine to create dread.",
+              },
+              {
+                kind: "skill",
+                name: "Whole-text focus",
+                statement: "Comment on the opening, middle and ending.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "It is enormous and pale.", evidence: "enormous and pale as bone", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "Its eyes are dull amber and it does not blink.", evidence: "two coins of dull amber", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Bone suggests death.", evidence: "pale as bone", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "It makes the horse seem ghostly and unnatural.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "The cold image heightens Daniel's fear and the reader's.", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Short sentences slow the pace.", evidence: "It did not blink.", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Repetition of ‘It did not’ builds menace.", evidence: "It did not breathe", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "The qualification leaves uncertainty.", evidence: "or if it did, the fog hid the breath", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "The sentence about the paralysed feet delivers the climax of helplessness.", evidence: "he could not move his feet", marks: 2, markCode: "AO2" },
-              { part: "d", reasoning: "Personified fog swallows the world, creating isolation.", evidence: "swallowing the hedges, then the fence posts", marks: 3, markCode: "AO2" },
-              { part: "d", reasoning: "Denial reveals Daniel's fear.", evidence: "He told himself that he was not lost", marks: 3, markCode: "AO2" },
-              { part: "d", reasoning: "Sound creates unseen menace.", evidence: "something heavy dragging through the reeds", marks: 3, markCode: "AO2" },
-              { part: "d", reasoning: "The horse is described as unnatural and deathly.", evidence: "pale as bone", marks: 3, markCode: "AO2" },
-              { part: "d", reasoning: "The final line is a mysterious twist and cliffhanger, with a voice ‘dry as paper’ implying a lifeless speaker.", evidence: "You took your time", marks: 3, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "It is enormous and pale.",
+                evidence: "enormous and pale as bone",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "Its eyes are dull amber and it does not blink.",
+                evidence: "two coins of dull amber",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Bone suggests death.",
+                evidence: "pale as bone",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "It makes the horse seem ghostly and unnatural.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The cold image heightens Daniel's fear and the reader's.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Short sentences slow the pace.",
+                evidence: "It did not blink.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Repetition of ‘It did not’ builds menace.",
+                evidence: "It did not breathe",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "The qualification leaves uncertainty.",
+                evidence: "or if it did, the fog hid the breath",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The sentence about the paralysed feet delivers the climax of helplessness.",
+                evidence: "he could not move his feet",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Personified fog swallows the world, creating isolation.",
+                evidence: "swallowing the hedges, then the fence posts",
+                marks: 3,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Denial reveals Daniel's fear.",
+                evidence: "He told himself that he was not lost",
+                marks: 3,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Sound creates unseen menace.",
+                evidence: "something heavy dragging through the reeds",
+                marks: 3,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "The horse is described as unnatural and deathly.",
+                evidence: "pale as bone",
+                marks: 3,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "The final line is a mysterious twist and cliffhanger, with a voice ‘dry as paper’ implying a lifeless speaker.",
+                evidence: "You took your time",
+                marks: 3,
+                markCode: "AO2",
+              },
             ],
             levels: [
-              { part: "c", level: "Level 3", marks: "5", descriptor: "Clear, developed analysis of sentence structure with well-chosen evidence." },
-              { part: "c", level: "Level 2", marks: "3-4", descriptor: "Some comment with some evidence." },
-              { part: "c", level: "Level 1", marks: "1-2", descriptor: "Simple, limited comment." },
+              {
+                part: "c",
+                level: "Level 3",
+                marks: "5",
+                descriptor:
+                  "Clear, developed analysis of sentence structure with well-chosen evidence.",
+              },
+              {
+                part: "c",
+                level: "Level 2",
+                marks: "3-4",
+                descriptor: "Some comment with some evidence.",
+              },
+              {
+                part: "c",
+                level: "Level 1",
+                marks: "1-2",
+                descriptor: "Simple, limited comment.",
+              },
               ...LEVELS("d", 15),
             ],
-            finalAnswer: "(a) It is enormous and pale; its eyes are dull amber and it does not blink. (b) The simile links the horse with death, making it ghostly. (c) Short repetitive sentences slow the pace, a qualification leaves uncertainty, and the paralysed feet give a climax. (d) Fear and mystery come from the predatory fog, Daniel's denial, unseen sounds, the deathly horse and the cryptic final voice.",
-            commonErrors: ["Retelling the story.", "Only analysing one paragraph in (d).", "Naming techniques without effect."],
+            finalAnswer:
+              "(a) It is enormous and pale; its eyes are dull amber and it does not blink. (b) The simile links the horse with death, making it ghostly. (c) Short repetitive sentences slow the pace, a qualification leaves uncertainty, and the paralysed feet give a climax. (d) Fear and mystery come from the predatory fog, Daniel's denial, unseen sounds, the deathly horse and the cryptic final voice.",
+            commonErrors: [
+              "Retelling the story.",
+              "Only analysing one paragraph in (d).",
+              "Naming techniques without effect.",
+            ],
           },
         },
       ],
@@ -187,7 +469,8 @@ export const lesson32: Lesson = {
     {
       id: "el10-u3-effects-on-reader",
       title: "Writing about effects on the reader",
-      skill: "Explain precisely what a reader thinks and feels and how the writer's methods produce that response.",
+      skill:
+        "Explain precisely what a reader thinks and feels and how the writer's methods produce that response.",
       lesson: {
         sections: [
           {
@@ -204,13 +487,27 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Method, evidence, effect", statement: "Name what the writer does, quote it briefly, state the response it creates." },
-          { name: "Precise effect verbs", statement: "Evokes, conveys, implies, highlights, creates, generates." },
-          { name: "Shift in mood", statement: "Track how the reader's feelings move from the opening to the ending." },
+          {
+            name: "Method, evidence, effect",
+            statement:
+              "Name what the writer does, quote it briefly, state the response it creates.",
+          },
+          {
+            name: "Precise effect verbs",
+            statement:
+              "Evokes, conveys, implies, highlights, creates, generates.",
+          },
+          {
+            name: "Shift in mood",
+            statement:
+              "Track how the reader's feelings move from the opening to the ending.",
+          },
         ],
         workedExample: {
-          problem: "What effect does the ending of ‘The Last Stall’ have on the reader?",
-          solution: "The ending creates quiet hope and warmth. The balanced pans prove his claim that the scales ‘have never been wrong’, restoring Mr Basu's dignity, and the personification of the square, which ‘seemed to hold its breath’, suggests a moment of reverence. After the sadness of ‘the market was dying’ the reader feels comforted, even though the threat remains.",
+          problem:
+            "What effect does the ending of ‘The Last Stall’ have on the reader?",
+          solution:
+            "The ending creates quiet hope and warmth. The balanced pans prove his claim that the scales ‘have never been wrong’, restoring Mr Basu's dignity, and the personification of the square, which ‘seemed to hold its breath’, suggests a moment of reverence. After the sadness of ‘the market was dying’ the reader feels comforted, even though the threat remains.",
         },
       },
       questions: [
@@ -224,15 +521,32 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "That Mr Basu is hiding his distress" },
-              { id: "b", text: "That Mr Basu has done something wrong to the council" },
+              {
+                id: "b",
+                text: "That Mr Basu has done something wrong to the council",
+              },
               { id: "c", text: "That the letter is funny" },
               { id: "d", text: "That the letter is long" },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Simile", statement: "A comparison that reveals emotion." }],
-            steps: [{ reasoning: "Shame suggests he conceals his hurt, evoking sympathy.", evidence: "folded small, like something he was ashamed of", marks: 1, markCode: "AO2" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Simile",
+                statement: "A comparison that reveals emotion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Shame suggests he conceals his hurt, evoking sympathy.",
+                evidence: "folded small, like something he was ashamed of",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
             finalAnswer: "**(a)** He is hiding his distress.",
             commonErrors: ["Choosing (d), taking ‘ashamed’ literally."],
           },
@@ -245,13 +559,36 @@ export const lesson32: Lesson = {
           stem: "What effect does the phrase ‘the market was dying’ have on the reader?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Metaphor", statement: "‘Dying’ gives the market life, then takes it away." }],
-            steps: [
-              { reasoning: "Metaphor presents the market as a living thing near its end.", evidence: "the market was dying", marks: 1, markCode: "AO2" },
-              { reasoning: "It creates a sad, elegiac mood at the opening.", marks: 1, markCode: "AO2" },
-              { reasoning: "Details like ‘bruised fruit’ and pigeons reinforce decay.", evidence: "bruised fruit", marks: 1, markCode: "AO2" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Metaphor",
+                statement: "‘Dying’ gives the market life, then takes it away.",
+              },
             ],
-            finalAnswer: "The metaphor of dying creates sadness and a sense of decline.",
+            steps: [
+              {
+                reasoning:
+                  "Metaphor presents the market as a living thing near its end.",
+                evidence: "the market was dying",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "It creates a sad, elegiac mood at the opening.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Details like ‘bruised fruit’ and pigeons reinforce decay.",
+                evidence: "bruised fruit",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "The metaphor of dying creates sadness and a sense of decline.",
             commonErrors: ["Taking it literally."],
           },
         },
@@ -263,14 +600,39 @@ export const lesson32: Lesson = {
           stem: "How does the writer make the reader feel sympathy for Mr Basu? Refer to the text.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Method, evidence, effect", statement: "Link technique to a precise reader response." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Method, evidence, effect",
+                statement: "Link technique to a precise reader response.",
+              },
+            ],
             steps: [
-              { reasoning: "His polished scales and nobody to admire them show loneliness and unseen pride.", evidence: "polished to a shine nobody was there to admire", marks: 2, markCode: "AO2" },
-              { reasoning: "His forty-one years and knowledge of the stones show the loss of a lifetime's home.", evidence: "forty-one years", marks: 2, markCode: "AO2" },
-              { reasoning: "The hidden letter shows quiet shame, so he is vulnerable.", evidence: "folded small", marks: 2, markCode: "AO2" },
+              {
+                reasoning:
+                  "His polished scales and nobody to admire them show loneliness and unseen pride.",
+                evidence: "polished to a shine nobody was there to admire",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "His forty-one years and knowledge of the stones show the loss of a lifetime's home.",
+                evidence: "forty-one years",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The hidden letter shows quiet shame, so he is vulnerable.",
+                evidence: "folded small",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
             levels: SHORT,
-            finalAnswer: "The unadmired scales, his forty-one years, and the hidden letter present him as dedicated, rooted and quietly hurt, so the reader sympathises.",
+            finalAnswer:
+              "The unadmired scales, his forty-one years, and the hidden letter present him as dedicated, rooted and quietly hurt, so the reader sympathises.",
             commonErrors: ["Listing facts without effects."],
           },
         },
@@ -281,40 +643,170 @@ export const lesson32: Lesson = {
           extract: MARKET,
           stem: "Read the extract from ‘The Last Stall’ and answer the questions that follow.",
           parts: [
-            { label: "a", prompt: "Give two details about Mr Basu's stall.", marks: 2 },
-            { label: "b", prompt: "Explain the effect of the girl's question, ‘Do they work?’", marks: 3 },
-            { label: "c", prompt: "How does the writer use the last paragraph to create a hopeful mood?", marks: 5 },
-            { label: "d", prompt: "How does the writer use language and structure to make the reader feel sympathy and hope? Support your answer with detailed reference to the text.", marks: 15 },
+            {
+              label: "a",
+              prompt: "Give two details about Mr Basu's stall.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain the effect of the girl's question, ‘Do they work?’",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "How does the writer use the last paragraph to create a hopeful mood?",
+              marks: 5,
+            },
+            {
+              label: "d",
+              prompt:
+                "How does the writer use language and structure to make the reader feel sympathy and hope? Support your answer with detailed reference to the text.",
+              marks: 15,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Effects on the reader", statement: "Name precise emotions and link them to methods." },
-              { kind: "technique", name: "Contrast", statement: "The sadness of the opening sets off the hope of the ending." },
+              {
+                kind: "skill",
+                name: "Effects on the reader",
+                statement: "Name precise emotions and link them to methods.",
+              },
+              {
+                kind: "technique",
+                name: "Contrast",
+                statement:
+                  "The sadness of the opening sets off the hope of the ending.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "It is the only stall still standing.", evidence: "Only Mr Basu's stall still stood", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "Its brass scales are polished to a shine.", evidence: "brass scales polished to a shine", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "A simple question from a child brings a note of innocence.", evidence: "Do they work?", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "It gives Mr Basu a chance to show pride in his work.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "It marks the turn from loneliness to connection.", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "The coin and apricots are small, warm, human details.", evidence: "a handful of apricots", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "The balanced pans prove the scales are exact, restoring dignity.", evidence: "the pans balanced", marks: 2, markCode: "AO2" },
-              { part: "c", reasoning: "Personification of the square holding its breath conveys reverence.", evidence: "the square seemed to hold its breath", marks: 2, markCode: "AO2" },
-              { part: "d", reasoning: "Metaphor of the dying market creates sadness.", evidence: "the market was dying", marks: 3, markCode: "AO2" },
-              { part: "d", reasoning: "Unadmired scales show dedication unnoticed.", evidence: "nobody was there to admire", marks: 3, markCode: "AO2" },
-              { part: "d", reasoning: "The letter simile reveals hidden shame.", evidence: "like something he was ashamed of", marks: 3, markCode: "AO2" },
-              { part: "d", reasoning: "The girl brings contrast: youth, curiosity, connection.", evidence: "a school bag far too big for her", marks: 3, markCode: "AO2" },
-              { part: "d", reasoning: "Structure moves from decline to a moment of hope.", evidence: "just a moment", marks: 3, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "It is the only stall still standing.",
+                evidence: "Only Mr Basu's stall still stood",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "Its brass scales are polished to a shine.",
+                evidence: "brass scales polished to a shine",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "A simple question from a child brings a note of innocence.",
+                evidence: "Do they work?",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "It gives Mr Basu a chance to show pride in his work.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "It marks the turn from loneliness to connection.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The coin and apricots are small, warm, human details.",
+                evidence: "a handful of apricots",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The balanced pans prove the scales are exact, restoring dignity.",
+                evidence: "the pans balanced",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Personification of the square holding its breath conveys reverence.",
+                evidence: "the square seemed to hold its breath",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Metaphor of the dying market creates sadness.",
+                evidence: "the market was dying",
+                marks: 3,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Unadmired scales show dedication unnoticed.",
+                evidence: "nobody was there to admire",
+                marks: 3,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "The letter simile reveals hidden shame.",
+                evidence: "like something he was ashamed of",
+                marks: 3,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "The girl brings contrast: youth, curiosity, connection.",
+                evidence: "a school bag far too big for her",
+                marks: 3,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Structure moves from decline to a moment of hope.",
+                evidence: "just a moment",
+                marks: 3,
+                markCode: "AO2",
+              },
             ],
             levels: [
-              { part: "c", level: "Level 3", marks: "5", descriptor: "Clear, developed analysis with well-chosen evidence." },
-              { part: "c", level: "Level 2", marks: "3-4", descriptor: "Some analysis with some evidence." },
-              { part: "c", level: "Level 1", marks: "1-2", descriptor: "Simple, limited comment." },
+              {
+                part: "c",
+                level: "Level 3",
+                marks: "5",
+                descriptor:
+                  "Clear, developed analysis with well-chosen evidence.",
+              },
+              {
+                part: "c",
+                level: "Level 2",
+                marks: "3-4",
+                descriptor: "Some analysis with some evidence.",
+              },
+              {
+                part: "c",
+                level: "Level 1",
+                marks: "1-2",
+                descriptor: "Simple, limited comment.",
+              },
               ...LEVELS("d", 15),
             ],
-            finalAnswer: "(a) It is the only stall left; its brass scales are polished. (b) The innocent question lets Mr Basu show pride and signals the turn to connection. (c) The apricots, the balanced pans and the square holding its breath create warmth and hope. (d) Decay imagery, the hidden letter and unseen dedication create sympathy, while the girl and the balanced scales shift the mood to hope.",
-            commonErrors: ["Retelling without effects.", "Forgetting the shift in mood."],
+            finalAnswer:
+              "(a) It is the only stall left; its brass scales are polished. (b) The innocent question lets Mr Basu show pride and signals the turn to connection. (c) The apricots, the balanced pans and the square holding its breath create warmth and hope. (d) Decay imagery, the hidden letter and unseen dedication create sympathy, while the girl and the balanced scales shift the mood to hope.",
+            commonErrors: [
+              "Retelling without effects.",
+              "Forgetting the shift in mood.",
+            ],
           },
         },
       ],

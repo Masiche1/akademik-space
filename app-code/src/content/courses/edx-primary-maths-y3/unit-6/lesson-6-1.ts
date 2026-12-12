@@ -38,6 +38,93 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore equivalent fractions and fractions of amounts as part of fractions, measure and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 6.5], y: [-1.4, 2.2] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [2, 0],
+                    [2, 1],
+                    [0, 1],
+                  ],
+                  fill: "none",
+                },
+                {
+                  t: "segment",
+                  from: [1, 0],
+                  to: [1, 1],
+                },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [1, 0],
+                    [1, 1],
+                    [0, 1],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "label",
+                  at: [1, -0.45],
+                  text: "1/2",
+                  anchor: "middle",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [3.5, 0],
+                    [5.5, 0],
+                    [5.5, 1],
+                    [3.5, 1],
+                  ],
+                  fill: "none",
+                },
+                {
+                  t: "segment",
+                  from: [4.25, 0],
+                  to: [4.25, 1],
+                },
+                {
+                  t: "segment",
+                  from: [5, 0],
+                  to: [5, 1],
+                },
+                {
+                  t: "region",
+                  points: [
+                    [3.5, 0],
+                    [4.25, 0],
+                    [4.25, 1],
+                    [3.5, 1],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [4.25, 0],
+                    [5, 0],
+                    [5, 1],
+                    [4.25, 1],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "label",
+                  at: [4.5, -0.45],
+                  text: "2/4",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "1/2 and 2/4 shade the same amount — they are equivalent fractions.",
+            },
           },
           {
             heading: "How to succeed",
@@ -194,6 +281,86 @@ export const lesson61: Lesson = {
             finalAnswer: "54 cm",
           },
         },
+        {
+          id: "edpm3-u6-l1c1q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The diagram shows a fraction bar. What fraction is shaded? Give your answer in its simplest form.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.8, 4.8], y: [-1.4, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [4, 1],
+                  [0, 1],
+                ],
+                fill: "none",
+              },
+              { t: "segment", from: [1, 0], to: [1, 1] },
+              { t: "segment", from: [2, 0], to: [2, 1] },
+              { t: "segment", from: [3, 0], to: [3, 1] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [1, 0],
+                  [1, 1],
+                  [0, 1],
+                ],
+                fill: "url(#g-amber)",
+              },
+              {
+                t: "region",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 1],
+                  [1, 1],
+                ],
+                fill: "url(#g-amber)",
+              },
+            ],
+            caption: "The bar is split into 4 equal parts.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "2/4" },
+              { id: "b", text: "1/2" },
+              { id: "c", text: "1/4" },
+              { id: "d", text: "3/4" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction",
+                statement:
+                  "Shaded parts out of equal parts; simplify by common factors.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "2 of 4 parts are shaded: 2/4, which simplifies to 1/2.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 1/2",
+            commonErrors: [
+              "Choosing 2/4 — the question asks for the simplest form.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -206,6 +373,93 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore equivalent fractions and fractions of amounts as part of fractions, measure and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 6.5], y: [-1.4, 2.2] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [2, 0],
+                    [2, 1],
+                    [0, 1],
+                  ],
+                  fill: "none",
+                },
+                {
+                  t: "segment",
+                  from: [1, 0],
+                  to: [1, 1],
+                },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [1, 0],
+                    [1, 1],
+                    [0, 1],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "label",
+                  at: [1, -0.45],
+                  text: "1/2",
+                  anchor: "middle",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [3.5, 0],
+                    [5.5, 0],
+                    [5.5, 1],
+                    [3.5, 1],
+                  ],
+                  fill: "none",
+                },
+                {
+                  t: "segment",
+                  from: [4.25, 0],
+                  to: [4.25, 1],
+                },
+                {
+                  t: "segment",
+                  from: [5, 0],
+                  to: [5, 1],
+                },
+                {
+                  t: "region",
+                  points: [
+                    [3.5, 0],
+                    [4.25, 0],
+                    [4.25, 1],
+                    [3.5, 1],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [4.25, 0],
+                    [5, 0],
+                    [5, 1],
+                    [4.25, 1],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "label",
+                  at: [4.5, -0.45],
+                  text: "2/4",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "1/2 and 2/4 shade the same amount — they are equivalent fractions.",
+            },
           },
           {
             heading: "How to succeed",
@@ -365,6 +619,59 @@ export const lesson61: Lesson = {
               },
             ],
             finalAnswer: "**(a)** An organised collection of data",
+          },
+        },
+        {
+          id: "edpm3-u6-l1c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows fractions of 24. Which fraction of 24 gives 8?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fractions of 24",
+                columns: ["Fraction", "Amount"],
+                rows: [
+                  ["1/2 of 24", "12"],
+                  ["1/4 of 24", "6"],
+                  ["1/3 of 24", "8"],
+                  ["1/6 of 24", "4"],
+                ],
+              },
+            ],
+            caption: "Find the row where the amount is 8.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/4" },
+              { id: "b", text: "1/3" },
+              { id: "c", text: "1/6" },
+              { id: "d", text: "1/2" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Fraction of an amount",
+                statement:
+                  "Read the table to match the fraction to its amount.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The row with amount 8 is 1/3 of 24.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 1/3",
+            commonErrors: [
+              "Reading the wrong column — match the amount, not the fraction column.",
+            ],
           },
         },
       ],

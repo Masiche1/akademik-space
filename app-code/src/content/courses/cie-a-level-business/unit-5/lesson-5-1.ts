@@ -363,7 +363,11 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Social", statement: "Demographics+lifestyle." },
+              {
+                kind: "fact",
+                name: "Social",
+                statement: "Demographics+lifestyle.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Social",
@@ -802,7 +806,11 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "WT vs SO", statement: "Strategy types." },
+              {
+                kind: "principle",
+                name: "WT vs SO",
+                statement: "Strategy types.",
+              },
             ],
             steps: [
               { reasoning: "SO explained.", marks: 1, markCode: "M" },

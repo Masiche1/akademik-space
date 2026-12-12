@@ -12,5 +12,5 @@ export const ibTheatreSl1: Course = {
   description:
     "Theatre making and performance skills — physical theatre, voice, ensemble and improvisation — play analysis and context, and devising, scriptwork and staging for the DP theatre course.",
   units: [unit1, unit2, unit3],
-  ib: {"subject":"theatre","level":"sl","year":1},
+  ib: { subject: "theatre", level: "sl", year: 1 },
 };

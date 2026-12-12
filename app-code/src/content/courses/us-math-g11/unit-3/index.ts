@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "m11-u3",
   code: "3",
   title: "Exponential, Logarithmic and Rational Functions",
-  description: "Analyze exponential growth and decay, evaluate logarithms and graph rational functions with asymptotes.",
+  description:
+    "Analyze exponential growth and decay, evaluate logarithms and graph rational functions with asymptotes.",
   lessons: [lesson31, lesson32, lesson33],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson131: Lesson = {
   id: "cial-m-u3-lesson-3-1",
@@ -40,6 +41,30 @@ export const lesson131: Lesson = {
           {
             heading: "Recognising APs",
             body: "An AP has a constant difference: 3, 7, 11, 15, ... with d = 4. Check by subtracting consecutive terms — same result each time.",
+            figure: graphFigure({
+              x: [0, 5],
+              y: [0, 18],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 4, b: -1 },
+                  dashed: true,
+                  label: "$u_n=4n-1$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [1, 3],
+                    [2, 7],
+                    [3, 11],
+                    [4, 15],
+                  ],
+                  label: "terms",
+                },
+              ],
+              caption:
+                "Terms of an AP lie on a straight line: constant difference $d=4$ is the gradient.",
+            }),
           },
           {
             heading: "nth term and sum",
@@ -59,6 +84,29 @@ export const lesson131: Lesson = {
             "Find the 20th term and sum of first 20 terms of 5, 9, 13, ...",
           solution:
             "d = 4, a = 5. $u_{20} = 5 + 19 \\times 4 = 81$. $S_{20} = \\frac{20}{2}[2(5) + 19(4)] = 10 \\times 86 = 860$.",
+          figure: graphFigure({
+            x: [0, 6],
+            y: [0, 22],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 4, b: 1 },
+                dashed: true,
+                label: "$u_n=4n+1$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [1, 5],
+                  [2, 9],
+                  [3, 13],
+                  [4, 17],
+                ],
+                label: "terms",
+              },
+            ],
+            caption: "AP $5,9,13,\\dots$: $a=5$, $d=4$, $u_n=4n+1$.",
+          }),
         },
       },
       questions: [
@@ -253,10 +301,16 @@ export const lesson131: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$7 - 10 = -3$ — constant.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$7 - 10 = -3$ — constant.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(b)** $d=-3$",
-            commonErrors: ["Giving the absolute difference instead of signed $d$."],
+            commonErrors: [
+              "Giving the absolute difference instead of signed $d$.",
+            ],
           },
         },
         {
@@ -339,14 +393,17 @@ export const lesson131: Lesson = {
             steps: [
               { reasoning: "$a = 1, d = 3$.", marks: 1, markCode: "M" },
               {
-                reasoning: "$S_{10} = \\frac{10}{2}[2(1) + 9(3)] = 5 \\times 29$.",
+                reasoning:
+                  "$S_{10} = \\frac{10}{2}[2(1) + 9(3)] = 5 \\times 29$.",
                 marks: 1,
                 markCode: "M",
               },
               { reasoning: "$= 145$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$145$",
-            commonErrors: ["Using $n$ terms of $u_n$ formula instead of sum formula."],
+            commonErrors: [
+              "Using $n$ terms of $u_n$ formula instead of sum formula.",
+            ],
           },
         },
         {
@@ -622,7 +679,8 @@ export const lesson131: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$S_{12} = \\frac{12}{2}[10 + 11(4)] = 6 \\times 54$.",
+                reasoning:
+                  "$S_{12} = \\frac{12}{2}[10 + 11(4)] = 6 \\times 54$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -718,7 +776,8 @@ export const lesson131: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "$S_{30} = \\frac{30}{2}[2(4) + 29(3)] = 15 \\times 95$.",
+                reasoning:
+                  "$S_{30} = \\frac{30}{2}[2(4) + 29(3)] = 15 \\times 95$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -741,8 +800,71 @@ export const lesson131: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) $u_n=a+(n-1)d$ (b) $46$ (c) $a=4,d=3$ (d) $1425$",
+            finalAnswer: "(a) $u_n=a+(n-1)d$ (b) $46$ (c) $a=4,d=3$ (d) $1425$",
+          },
+        },
+        {
+          id: "cial-m-u3-ap-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows the first four terms of an arithmetic progression plotted against $n$. Find the 10th term of the progression.",
+          figure: graphFigure({
+            x: [0, 11],
+            y: [0, 45],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 2],
+                  [2, 6],
+                  [3, 10],
+                  [4, 14],
+                ],
+                label: "first terms",
+              },
+            ],
+            points: [
+              { at: [1, 2], label: "$(1,2)$", labelOffset: [0.5, -0.7] },
+              { at: [4, 14], label: "$(4,14)$", labelOffset: [0.5, 0.3] },
+            ],
+            caption: "The points lie on a straight line — extend the pattern.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "u_10", answer: 38 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "AP nth term",
+                statement: "$u_n = a + (n-1)d$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From the graph $a=2$ and $d=4$ (constant rise).",
+                working: "a=2,\\ d=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$u_n = 2 + (n-1)4 = 4n - 2$.",
+                working: "u_n = 4n-2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$u_{10} = 4(10) - 2 = 38$.",
+                working: "u_{10} = 38",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$u_{10} = 38$",
+            commonErrors: [
+              "Using $u_{10}=2+10\\times4$ — the first term uses $(n-1)d$.",
+            ],
           },
         },
       ],
@@ -757,6 +879,22 @@ export const lesson131: Lesson = {
           {
             heading: "Recognising GPs",
             body: "A GP has a constant ratio: 2, 6, 18, 54, ... with $r = 3$. Check by dividing consecutive terms.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Geometric progression $2,6,18,54,\\dots$",
+                  columns: ["$n$", "$u_n$", "ratio $u_n/u_{n-1}$"],
+                  rows: [
+                    ["1", "2", "—"],
+                    ["2", "6", "$\\times 3$"],
+                    ["3", "18", "$\\times 3$"],
+                    ["4", "54", "$\\times 3$"],
+                  ],
+                },
+              ],
+              caption: "Each term is $3$ times the previous one: $r=3$.",
+            },
           },
           {
             heading: "nth term and sum",
@@ -779,6 +917,25 @@ export const lesson131: Lesson = {
           problem: "Find $S_\\infty$ of 12, 6, 3, 1.5, ...",
           solution:
             "$a=12, r=\\frac{1}{2}$. $S_\\infty = \\frac{12}{1 - 1/2} = 24$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Terms of $12,6,3,1.5,\\dots$",
+                columns: ["$n$", "$u_n$"],
+                rows: [
+                  ["1", "12"],
+                  ["2", "6"],
+                  ["3", "3"],
+                  ["4", "1.5"],
+                  ["5", "0.75"],
+                  ["6", "0.375"],
+                ],
+              },
+            ],
+            caption:
+              "$r=\\frac12$: terms shrink towards $0$, so $S_\\infty=\\frac{12}{1-1/2}=24$.",
+          },
         },
       },
       questions: [
@@ -983,9 +1140,7 @@ export const lesson131: Lesson = {
                 statement: "Constant multiplier between GP terms.",
               },
             ],
-            steps: [
-              { reasoning: "$6 \\div 2 = 3$.", marks: 1, markCode: "M" },
-            ],
+            steps: [{ reasoning: "$6 \\div 2 = 3$.", marks: 1, markCode: "M" }],
             finalAnswer: "**(b)** $r=3$",
             commonErrors: ["Subtracting instead of dividing."],
           },
@@ -1105,7 +1260,8 @@ export const lesson131: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$r = \\frac{1}{2}$, $|r| < 1$ converges: $S_\\infty = \\frac{10}{1 - 1/2} = 20$.",
+                reasoning:
+                  "$r = \\frac{1}{2}$, $|r| < 1$ converges: $S_\\infty = \\frac{10}{1 - 1/2} = 20$.",
                 working: "20",
                 marks: 1,
                 markCode: "M",
@@ -1139,11 +1295,16 @@ export const lesson131: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$u_5 = 4 \\times (\\frac{1}{2})^4 = 4 \\times \\frac{1}{16}$.",
+                reasoning:
+                  "$u_5 = 4 \\times (\\frac{1}{2})^4 = 4 \\times \\frac{1}{16}$.",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$= \\frac{1}{4} = 0.25$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$= \\frac{1}{4} = 0.25$.",
+                marks: 1,
+                markCode: "M",
+              },
               {
                 reasoning: "Correct term.",
                 marks: 1,
@@ -1151,7 +1312,9 @@ export const lesson131: Lesson = {
               },
             ],
             finalAnswer: "$0.25$",
-            commonErrors: ["Computing $(\\frac{1}{2})^5$ — exponent is $n-1=4$."],
+            commonErrors: [
+              "Computing $(\\frac{1}{2})^5$ — exponent is $n-1=4$.",
+            ],
           },
         },
         {
@@ -1176,7 +1339,8 @@ export const lesson131: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$u_3 = 6 \\times (\\frac{3}{5})^2 = 6 \\times \\frac{9}{25} = \\frac{54}{25}$.",
+                reasoning:
+                  "$u_3 = 6 \\times (\\frac{3}{5})^2 = 6 \\times \\frac{9}{25} = \\frac{54}{25}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1245,7 +1409,8 @@ export const lesson131: Lesson = {
             steps: [
               { reasoning: "$a = 3, r = 2$.", marks: 1, markCode: "M" },
               {
-                reasoning: "$S_{10} = \\frac{3(2^{10} - 1)}{2 - 1} = 3 \\times 1023$.",
+                reasoning:
+                  "$S_{10} = \\frac{3(2^{10} - 1)}{2 - 1} = 3 \\times 1023$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1430,7 +1595,8 @@ export const lesson131: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$r = \\frac{1}{2}$; $S_\\infty = \\frac{20}{1 - 1/2} = 40$.",
+                reasoning:
+                  "$r = \\frac{1}{2}$; $S_\\infty = \\frac{20}{1 - 1/2} = 40$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1442,7 +1608,8 @@ export const lesson131: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "$24 = \\frac{8}{1 - r}$, so $1 - r = \\frac{1}{3}$, $r = \\frac{2}{3}$.",
+                reasoning:
+                  "$24 = \\frac{8}{1 - r}$, so $1 - r = \\frac{1}{3}$, $r = \\frac{2}{3}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1473,6 +1640,67 @@ export const lesson131: Lesson = {
             ],
             finalAnswer:
               "(a) $ar^{n-1}$ (b) $1458$ (c) $40$ (d) $r=\\frac{2}{3}, u_5=\\frac{128}{81}$",
+          },
+        },
+        {
+          id: "cial-m-u3-gp-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the first five terms of an infinite geometric progression. Find the sum to infinity of the progression.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Terms of the progression",
+                columns: ["$n$", "$u_n$"],
+                rows: [
+                  ["1", "8"],
+                  ["2", "4"],
+                  ["3", "2"],
+                  ["4", "1"],
+                  ["5", "0.5"],
+                ],
+              },
+            ],
+            caption: "Each term is half the previous one.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "S_infinity", answer: 16 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Infinite GP sum",
+                statement: "$S_\\infty = \\frac{a}{1-r}$ when $|r|<1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From the table $a=8$ and $r=\\frac12$.",
+                working: "a=8,\\ r=\\frac12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$S_\\infty = \\frac{8}{1-\\frac12} = \\frac{8}{\\frac12}$.",
+                working: "S_\\infty = 8 \\div \\frac12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$S_\\infty = 16$.",
+                working: "S_\\infty = 16",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$S_\\infty = 16$",
+            commonErrors: [
+              "Using $r=2$ (dividing the wrong way) or forgetting $|r|<1$.",
+            ],
           },
         },
       ],

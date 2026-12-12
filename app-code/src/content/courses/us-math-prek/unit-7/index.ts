@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "mpk-u7",
   code: "7",
   title: "Numbers to 20",
-  description: "Extend counting to 20, meet teen numbers and practice counting on.",
+  description:
+    "Extend counting to 20, meet teen numbers and practice counting on.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

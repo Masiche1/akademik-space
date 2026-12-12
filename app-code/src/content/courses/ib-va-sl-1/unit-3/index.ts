@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "va-u3",
   code: "3",
   title: "Analysing and Reflecting",
-  description: "Compare artworks across contexts, write critical responses, and develop reflective practice to support portfolio growth.",
+  description:
+    "Compare artworks across contexts, write critical responses, and develop reflective practice to support portfolio growth.",
   lessons: [lesson31, lesson32, lesson33],
 };

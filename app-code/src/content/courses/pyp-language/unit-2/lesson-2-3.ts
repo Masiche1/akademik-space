@@ -11,18 +11,43 @@ export const lesson23: Lesson = {
     "PYP transdisciplinary theme: Who We Are",
   ],
   vocabulary: [
-    { term: "Viewing", definition: "Looking at and making sense of pictures, posters, photographs and screens." },
-    { term: "Poster", definition: "A large printed picture with words, made to give information or advertise something." },
-    { term: "Caption", definition: "The short words under a picture that explain or describe it." },
-    { term: "Response", definition: "What you think or feel about a text — your opinion, prediction or question." },
-    { term: "Clue", definition: "A detail in a picture or text that helps you work out what is happening." },
-    { term: "Recommend", definition: "To tell someone a book or film is good and they should try it." },
+    {
+      term: "Viewing",
+      definition:
+        "Looking at and making sense of pictures, posters, photographs and screens.",
+    },
+    {
+      term: "Poster",
+      definition:
+        "A large printed picture with words, made to give information or advertise something.",
+    },
+    {
+      term: "Caption",
+      definition:
+        "The short words under a picture that explain or describe it.",
+    },
+    {
+      term: "Response",
+      definition:
+        "What you think or feel about a text — your opinion, prediction or question.",
+    },
+    {
+      term: "Clue",
+      definition:
+        "A detail in a picture or text that helps you work out what is happening.",
+    },
+    {
+      term: "Recommend",
+      definition:
+        "To tell someone a book or film is good and they should try it.",
+    },
   ],
   concepts: [
     {
       id: "pypl-u2l3-c1-viewing-visuals",
       title: "Reading pictures and posters",
-      skill: "Use clues in pictures, posters and screens to understand meaning.",
+      skill:
+        "Use clues in pictures, posters and screens to understand meaning.",
       lesson: {
         sections: [
           {
@@ -35,11 +60,16 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Viewing checklist", statement: "Biggest picture → caption → headings → colours → clues" },
+          {
+            name: "Viewing checklist",
+            statement: "Biggest picture → caption → headings → colours → clues",
+          },
         ],
         workedExample: {
-          problem: "A poster shows a dark rain cloud over a beach with the words 'Storm warning — stay safe'. What is its purpose?",
-          solution: "It warns people about dangerous weather and tells them to stay safe. The dark cloud and red warning colours show danger.",
+          problem:
+            "A poster shows a dark rain cloud over a beach with the words 'Storm warning — stay safe'. What is its purpose?",
+          solution:
+            "It warns people about dangerous weather and tells them to stay safe. The dark cloud and red warning colours show danger.",
         },
       },
       questions: [
@@ -60,13 +90,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Caption", statement: "A caption is the short text under a picture that explains it." },
+              {
+                kind: "definition",
+                name: "Caption",
+                statement:
+                  "A caption is the short text under a picture that explains it.",
+              },
             ],
             steps: [
-              { reasoning: "The text under a picture is the caption.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The text under a picture is the caption.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Caption",
-            commonErrors: ["Choosing 'title' — a title names the whole text, a caption sits under a picture."],
+            commonErrors: [
+              "Choosing 'title' — a title names the whole text, a caption sits under a picture.",
+            ],
           },
         },
         {
@@ -77,14 +118,31 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Reading posters", statement: "The words on a poster state its purpose; pictures and colours support the message." },
+              {
+                kind: "context",
+                name: "Reading posters",
+                statement:
+                  "The words on a poster state its purpose; pictures and colours support the message.",
+              },
             ],
             steps: [
-              { reasoning: "The caption/words say 'Plant a tree today' — that is the request.", marks: 1, markCode: "M" },
-              { reasoning: "The sun and trees show nature, supporting the planting message.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The caption/words say 'Plant a tree today' — that is the request.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The sun and trees show nature, supporting the planting message.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Plant a tree today",
-            commonErrors: ["Describing the picture instead of reading the words that state the purpose."],
+            commonErrors: [
+              "Describing the picture instead of reading the words that state the purpose.",
+            ],
           },
         },
         {
@@ -95,15 +153,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Viewing clues", statement: "Viewers combine what they see — faces, weather, actions — to work out meaning." },
+              {
+                kind: "technique",
+                name: "Viewing clues",
+                statement:
+                  "Viewers combine what they see — faces, weather, actions — to work out meaning.",
+              },
             ],
             steps: [
-              { reasoning: "First clue: children playing happily in sunshine — a calm, fun scene.", marks: 1, markCode: "M" },
-              { reasoning: "Second clue: dark clouds and lightning signal a storm is coming.", marks: 1, markCode: "M" },
-              { reasoning: "Together the clues tell a story: fun weather is turning dangerous, so the children may need to go inside.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "First clue: children playing happily in sunshine — a calm, fun scene.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Second clue: dark clouds and lightning signal a storm is coming.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Together the clues tell a story: fun weather is turning dangerous, so the children may need to go inside.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Clues: happy players + sunny scene, then storm clouds/lightning — meaning weather is turning dangerous.",
-            commonErrors: ["Describing only one scene without linking the clues into a meaning."],
+            finalAnswer:
+              "Clues: happy players + sunny scene, then storm clouds/lightning — meaning weather is turning dangerous.",
+            commonErrors: [
+              "Describing only one scene without linking the clues into a meaning.",
+            ],
           },
         },
         {
@@ -112,27 +193,92 @@ export const lesson23: Lesson = {
           totalMarks: 7,
           stem: "Your class sees this poster: a picture of a smiling child watering a flower, green background, big words 'Save water — every drop counts', small words 'Turn off taps!'.",
           parts: [
-            { label: "a", prompt: "What is the poster's main message?", marks: 1 },
-            { label: "b", prompt: "Name two visual clues (picture or colour) that support the message.", marks: 2 },
-            { label: "c", prompt: "Who is the poster probably trying to reach?", marks: 1 },
-            { label: "d", prompt: "Suggest one action the poster wants viewers to take and explain how the small words help.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What is the poster's main message?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Name two visual clues (picture or colour) that support the message.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Who is the poster probably trying to reach?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Suggest one action the poster wants viewers to take and explain how the small words help.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Poster analysis", statement: "Message = words + pictures + colours + layout; small text gives the action." },
+              {
+                kind: "technique",
+                name: "Poster analysis",
+                statement:
+                  "Message = words + pictures + colours + layout; small text gives the action.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Save water — every drop counts.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Smiling child watering a flower shows water helping living things.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Green background suggests nature/earth; the single drop idea is reinforced by one flower.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Children or families at home / the whole school community.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Action: turn off taps (or use less water).", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "The small words give a specific, doable step.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Big words give the message; small words tell exactly what to do.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Save water — every drop counts.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Smiling child watering a flower shows water helping living things.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Green background suggests nature/earth; the single drop idea is reinforced by one flower.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Children or families at home / the whole school community.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Action: turn off taps (or use less water).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "The small words give a specific, doable step.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Big words give the message; small words tell exactly what to do.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Save water. (b) Flower-watering picture, green nature colours. (c) Children/families. (d) Turn off taps — small words give the action.",
-            commonErrors: ["In (b), naming colours only without linking them to meaning."],
+            finalAnswer:
+              "(a) Save water. (b) Flower-watering picture, green nature colours. (c) Children/families. (d) Turn off taps — small words give the action.",
+            commonErrors: [
+              "In (b), naming colours only without linking them to meaning.",
+            ],
           },
         },
         {
@@ -152,13 +298,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Caption", statement: "A caption is the short text under a picture that explains it." },
+              {
+                kind: "definition",
+                name: "Caption",
+                statement:
+                  "A caption is the short text under a picture that explains it.",
+              },
             ],
             steps: [
-              { reasoning: "The words under a picture are the caption.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The words under a picture are the caption.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Caption",
-            commonErrors: ["Choosing 'title' — a title names the whole text, a caption sits under a picture."],
+            commonErrors: [
+              "Choosing 'title' — a title names the whole text, a caption sits under a picture.",
+            ],
           },
         },
         {
@@ -166,18 +323,31 @@ export const lesson23: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "The viewing checklist has five things to look at: biggest picture, caption, headings, colours and clues. How many things are on the checklist?",
-          response: { type: "numeric", parts: [
-            { label: "Checklist items", answer: 5 },
-          ] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Checklist items", answer: 5 }],
+          },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Viewing checklist", statement: "Viewers check the biggest picture, caption, headings, colours and clues." },
+              {
+                kind: "technique",
+                name: "Viewing checklist",
+                statement:
+                  "Viewers check the biggest picture, caption, headings, colours and clues.",
+              },
             ],
             steps: [
-              { reasoning: "Count: picture, caption, headings, colours, clues = 5 items.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Count: picture, caption, headings, colours, clues = 5 items.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "5",
-            commonErrors: ["Answering 4 — forgetting one item such as colours."],
+            commonErrors: [
+              "Answering 4 — forgetting one item such as colours.",
+            ],
           },
         },
         {
@@ -197,10 +367,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Colours on posters", statement: "Red often means stop or danger; green can mean go or nature." },
+              {
+                kind: "context",
+                name: "Colours on posters",
+                statement:
+                  "Red often means stop or danger; green can mean go or nature.",
+              },
             ],
             steps: [
-              { reasoning: "Red is used for warnings and danger signs.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Red is used for warnings and danger signs.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Stop or danger",
             commonErrors: ["Choosing (a) — green suggests nature/go, not red."],
@@ -214,14 +393,32 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Viewing posters", statement: "Look at the biggest picture, caption, headings, colours and clues." },
+              {
+                kind: "technique",
+                name: "Viewing posters",
+                statement:
+                  "Look at the biggest picture, caption, headings, colours and clues.",
+              },
             ],
             steps: [
-              { reasoning: "One thing, e.g. the biggest picture or the caption.", marks: 1, markCode: "M" },
-              { reasoning: "Second thing, e.g. headings, colours or clues in the picture.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "One thing, e.g. the biggest picture or the caption.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Second thing, e.g. headings, colours or clues in the picture.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Any two of: biggest picture; caption; headings; colours; clues.",
-            commonErrors: ["Saying 'just the words' — posters use pictures and colours too."],
+            finalAnswer:
+              "Any two of: biggest picture; caption; headings; colours; clues.",
+            commonErrors: [
+              "Saying 'just the words' — posters use pictures and colours too.",
+            ],
           },
         },
         {
@@ -229,18 +426,30 @@ export const lesson23: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A poster has 1 caption and 2 headings. How many text parts does the poster have altogether?",
-          response: { type: "numeric", parts: [
-            { label: "Text parts", answer: 3 },
-          ] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Text parts", answer: 3 }],
+          },
           markscheme: {
             principles: [
-              { kind: "context", name: "Counting poster parts", statement: "Total text parts = captions plus headings (plus any big words)." },
+              {
+                kind: "context",
+                name: "Counting poster parts",
+                statement:
+                  "Total text parts = captions plus headings (plus any big words).",
+              },
             ],
             steps: [
-              { reasoning: "1 caption + 2 headings = 3 text parts.", marks: 1, markCode: "B" },
+              {
+                reasoning: "1 caption + 2 headings = 3 text parts.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Answering 2 — forgetting to add the caption and both headings."],
+            commonErrors: [
+              "Answering 2 — forgetting to add the caption and both headings.",
+            ],
           },
         },
         {
@@ -251,15 +460,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Colours and meaning", statement: "Colours carry meaning — red warns, green suggests nature or go." },
+              {
+                kind: "technique",
+                name: "Colours and meaning",
+                statement:
+                  "Colours carry meaning — red warns, green suggests nature or go.",
+              },
             ],
             steps: [
-              { reasoning: "Colours send feelings — red can warn of danger, making you take the message seriously.", marks: 1, markCode: "M" },
-              { reasoning: "Green can suggest nature or going ahead, matching a friendly message.", marks: 1, markCode: "M" },
-              { reasoning: "So colours support the words and pictures to make the message clearer.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Colours send feelings — red can warn of danger, making you take the message seriously.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Green can suggest nature or going ahead, matching a friendly message.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "So colours support the words and pictures to make the message clearer.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Colours add meaning — red warns, green suggests nature/go — supporting the poster's message.",
-            commonErrors: ["Saying colours are 'just pretty' — they carry meaning."],
+            finalAnswer:
+              "Colours add meaning — red warns, green suggests nature/go — supporting the poster's message.",
+            commonErrors: [
+              "Saying colours are 'just pretty' — they carry meaning.",
+            ],
           },
         },
         {
@@ -271,7 +503,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Close your eyes" },
-              { id: "b", text: "Pause it and look for clues like faces, weather and actions" },
+              {
+                id: "b",
+                text: "Pause it and look for clues like faces, weather and actions",
+              },
               { id: "c", text: "Watch it once quickly and guess" },
               { id: "d", text: "Turn the sound off forever" },
             ],
@@ -279,12 +514,23 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Viewing screens", statement: "Pause videos and study clues — who, what, where — to understand meaning." },
+              {
+                kind: "technique",
+                name: "Viewing screens",
+                statement:
+                  "Pause videos and study clues — who, what, where — to understand meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Pausing lets you catch the clues that fast-moving video hides.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Pausing lets you catch the clues that fast-moving video hides.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** Pause it and look for clues like faces, weather and actions",
+            finalAnswer:
+              "**(b)** Pause it and look for clues like faces, weather and actions",
             commonErrors: ["Choosing (a) — fast watching misses the clues."],
           },
         },
@@ -296,15 +542,34 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Viewing questions", statement: "Ask who is in it, what they are doing and where it happens." },
+              {
+                kind: "technique",
+                name: "Viewing questions",
+                statement:
+                  "Ask who is in it, what they are doing and where it happens.",
+              },
             ],
             steps: [
-              { reasoning: "Who: ask who is in the picture or video.", marks: 1, markCode: "M" },
-              { reasoning: "What: ask what the people or things are doing.", marks: 1, markCode: "M" },
-              { reasoning: "Where: ask where the scene is happening.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Who: ask who is in the picture or video.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "What: ask what the people or things are doing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Where: ask where the scene is happening.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Who is in it? What are they doing? Where is it?",
-            commonErrors: ["Asking 'is it nice?' — viewing questions should find out what is happening."],
+            commonErrors: [
+              "Asking 'is it nice?' — viewing questions should find out what is happening.",
+            ],
           },
         },
         {
@@ -312,15 +577,25 @@ export const lesson23: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Three questions help you view a picture: who, what and where. How many viewing questions are there?",
-          response: { type: "numeric", parts: [
-            { label: "Viewing questions", answer: 3 },
-          ] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Viewing questions", answer: 3 }],
+          },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Viewing questions", statement: "Who, what and where are the key questions for viewing." },
+              {
+                kind: "technique",
+                name: "Viewing questions",
+                statement:
+                  "Who, what and where are the key questions for viewing.",
+              },
             ],
             steps: [
-              { reasoning: "Count: who, what, where = 3 questions.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Count: who, what, where = 3 questions.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Answering 4 — there are three viewing questions."],
@@ -343,10 +618,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Poster", statement: "A poster uses pictures, colours, words and layout to give information or advertise." },
+              {
+                kind: "definition",
+                name: "Poster",
+                statement:
+                  "A poster uses pictures, colours, words and layout to give information or advertise.",
+              },
             ],
             steps: [
-              { reasoning: "Posters inform or advertise — that is their purpose.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Posters inform or advertise — that is their purpose.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** To give information or advertise something",
             commonErrors: ["Choosing (a) — posters are not long stories."],
@@ -369,13 +654,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Reading posters", statement: "The words on the poster state its request; pictures support it." },
+              {
+                kind: "technique",
+                name: "Reading posters",
+                statement:
+                  "The words on the poster state its request; pictures support it.",
+              },
             ],
             steps: [
-              { reasoning: "'Walk your dog daily' is the request — walk the dog every day.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "'Walk your dog daily' is the request — walk the dog every day.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Walk their dog every day",
-            commonErrors: ["Choosing (a) — the poster is about walking, not buying."],
+            commonErrors: [
+              "Choosing (a) — the poster is about walking, not buying.",
+            ],
           },
         },
         {
@@ -384,27 +681,90 @@ export const lesson23: Lesson = {
           totalMarks: 7,
           stem: "Your class sees this poster: a picture of children putting rubbish in a bin, bright green background, big words 'Keep our park clean', small words 'Bin it, don't drop it!'.",
           parts: [
-            { label: "a", prompt: "What is the poster's main message?", marks: 1 },
-            { label: "b", prompt: "Name two visual clues that support the message.", marks: 2 },
-            { label: "c", prompt: "Who is the poster probably trying to reach?", marks: 1 },
-            { label: "d", prompt: "Suggest one action the poster wants viewers to take and explain how the small words help.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What is the poster's main message?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two visual clues that support the message.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Who is the poster probably trying to reach?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Suggest one action the poster wants viewers to take and explain how the small words help.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Poster analysis", statement: "Message = words + pictures + colours; small text gives the action." },
+              {
+                kind: "technique",
+                name: "Poster analysis",
+                statement:
+                  "Message = words + pictures + colours; small text gives the action.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Keep our park clean.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Children putting rubbish in a bin shows the right behaviour.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Green background suggests nature/park.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Children or park visitors / the school community.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Action: put rubbish in the bin (don't drop litter).", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "The small words give a simple, doable instruction.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Big words give the message; small words tell exactly what to do.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Keep our park clean.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Children putting rubbish in a bin shows the right behaviour.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Green background suggests nature/park.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Children or park visitors / the school community.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Action: put rubbish in the bin (don't drop litter).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "The small words give a simple, doable instruction.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Big words give the message; small words tell exactly what to do.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Keep park clean. (b) Bin picture, green nature colour. (c) Children/park users. (d) Bin your rubbish — small words give the action.",
-            commonErrors: ["In (b), naming colours without linking to meaning."],
+            finalAnswer:
+              "(a) Keep park clean. (b) Bin picture, green nature colour. (c) Children/park users. (d) Bin your rubbish — small words give the action.",
+            commonErrors: [
+              "In (b), naming colours without linking to meaning.",
+            ],
           },
         },
       ],
@@ -425,11 +785,17 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Response starters", statement: "I predict... / I liked... because... / I wonder why... / I recommend this because..." },
+          {
+            name: "Response starters",
+            statement:
+              "I predict... / I liked... because... / I wonder why... / I recommend this because...",
+          },
         ],
         workedExample: {
-          problem: "A story ends: 'The door creaked open. Something small and furry peeked inside.' Predict what happens next.",
-          solution: "A sensible prediction: a small animal (mouse or kitten) comes into the room. It uses the clues 'small and furry' and 'peaked inside'.",
+          problem:
+            "A story ends: 'The door creaked open. Something small and furry peeked inside.' Predict what happens next.",
+          solution:
+            "A sensible prediction: a small animal (mouse or kitten) comes into the room. It uses the clues 'small and furry' and 'peaked inside'.",
         },
       },
       questions: [
@@ -450,13 +816,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Predict", statement: "To predict is to guess what will happen next using clues." },
+              {
+                kind: "definition",
+                name: "Predict",
+                statement:
+                  "To predict is to guess what will happen next using clues.",
+              },
             ],
             steps: [
-              { reasoning: "Guessing what happens next = predicting.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Guessing what happens next = predicting.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Predicting",
-            commonErrors: ["Choosing 'summarising' — that is retelling what already happened."],
+            commonErrors: [
+              "Choosing 'summarising' — that is retelling what already happened.",
+            ],
           },
         },
         {
@@ -473,14 +850,32 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Prediction", statement: "Predictions use clues in the text and are reasonable guesses." },
+              {
+                kind: "technique",
+                name: "Prediction",
+                statement:
+                  "Predictions use clues in the text and are reasonable guesses.",
+              },
             ],
             steps: [
-              { reasoning: "The clue is the scarf is 'extra long' and 'perfect for a game of tag'.", marks: 1, markCode: "M" },
-              { reasoning: "A good prediction: Jo and friends play tag with the long scarf.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The clue is the scarf is 'extra long' and 'perfect for a game of tag'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A good prediction: Jo and friends play tag with the long scarf.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Any prediction linked to the long scarf/tag clue, e.g. Jo plays tag with it.",
-            commonErrors: ["A prediction with no link to the text, e.g. 'The scarf turns into a dragon.'"],
+            finalAnswer:
+              "Any prediction linked to the long scarf/tag clue, e.g. Jo plays tag with it.",
+            commonErrors: [
+              "A prediction with no link to the text, e.g. 'The scarf turns into a dragon.'",
+            ],
           },
         },
         {
@@ -497,15 +892,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Questioning a text", statement: "Good readers ask questions about texts and use books or research to find answers." },
+              {
+                kind: "skill",
+                name: "Questioning a text",
+                statement:
+                  "Good readers ask questions about texts and use books or research to find answers.",
+              },
             ],
             steps: [
-              { reasoning: "Yes — wondering shows curiosity and thinking beyond the text.", marks: 1, markCode: "M" },
-              { reasoning: "Max could read another book or ask a grown-up what sharks need to survive.", marks: 1, markCode: "M" },
-              { reasoning: "He would learn that sharks need salt water, so the pond idea is impossible — curiosity leads to learning.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Yes — wondering shows curiosity and thinking beyond the text.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Max could read another book or ask a grown-up what sharks need to survive.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "He would learn that sharks need salt water, so the pond idea is impossible — curiosity leads to learning.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "It is a good wondering question; Max could research what sharks need (salt water) to answer it.",
-            commonErrors: ["Saying the question is 'silly' — wondering questions drive inquiry."],
+            finalAnswer:
+              "It is a good wondering question; Max could research what sharks need (salt water) to answer it.",
+            commonErrors: [
+              "Saying the question is 'silly' — wondering questions drive inquiry.",
+            ],
           },
         },
         {
@@ -520,27 +938,93 @@ export const lesson23: Lesson = {
           },
           stem: "Read the story, then answer.",
           parts: [
-            { label: "a", prompt: "Who won the race and by how much?", marks: 1 },
-            { label: "b", prompt: "Give two reasons why Eli might have won.", marks: 2 },
-            { label: "c", prompt: "Write one sentence recommending this story to a friend, giving a reason.", marks: 2 },
-            { label: "d", prompt: "Predict what Kofi might do next time and explain your prediction.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Who won the race and by how much?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give two reasons why Eli might have won.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one sentence recommending this story to a friend, giving a reason.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Predict what Kofi might do next time and explain your prediction.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Responding to stories", statement: "Good responses use evidence from the text and connect to personal experience." },
+              {
+                kind: "skill",
+                name: "Responding to stories",
+                statement:
+                  "Good responses use evidence from the text and connect to personal experience.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Eli won by a second.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Eli kept his eyes on the finish line — he stayed focused.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Eli had no shoe problem — Kofi's lace came undone and slowed him.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "A recommendation with a reason, e.g. 'You should read this — the ending surprised me when Eli won.'", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The reason is linked to the story.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "A sensible prediction, e.g. Kofi will practise tying his shoes or stay focused.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "The prediction links to what went wrong (shoelace) or what Eli did well (focus).", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning: "Eli won by a second.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Eli kept his eyes on the finish line — he stayed focused.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Eli had no shoe problem — Kofi's lace came undone and slowed him.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A recommendation with a reason, e.g. 'You should read this — the ending surprised me when Eli won.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "The reason is linked to the story.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "A sensible prediction, e.g. Kofi will practise tying his shoes or stay focused.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "The prediction links to what went wrong (shoelace) or what Eli did well (focus).",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) Eli, by a second. (b) Focus + no distraction. (c) Any recommendation with story-linked reason. (d) Prediction linked to shoelace/focus clues.",
-            commonErrors: ["In (b), saying 'Eli was faster' — the text never says that; focus and luck mattered."],
+            finalAnswer:
+              "(a) Eli, by a second. (b) Focus + no distraction. (c) Any recommendation with story-linked reason. (d) Prediction linked to shoelace/focus clues.",
+            commonErrors: [
+              "In (b), saying 'Eli was faster' — the text never says that; focus and luck mattered.",
+            ],
           },
         },
         {
@@ -560,13 +1044,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Response", statement: "A response is what you think or feel about a text — your opinion, prediction or question." },
+              {
+                kind: "definition",
+                name: "Response",
+                statement:
+                  "A response is what you think or feel about a text — your opinion, prediction or question.",
+              },
             ],
             steps: [
-              { reasoning: "Your thoughts and feelings about a text are your response.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Your thoughts and feelings about a text are your response.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Response",
-            commonErrors: ["Choosing 'summary' — a summary retells the text; a response shares your own thoughts."],
+            commonErrors: [
+              "Choosing 'summary' — a summary retells the text; a response shares your own thoughts.",
+            ],
           },
         },
         {
@@ -574,18 +1070,31 @@ export const lesson23: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Four response starters were listed: predict, liked, wonder and recommend. How many starters are there?",
-          response: { type: "numeric", parts: [
-            { label: "Response starters", answer: 4 },
-          ] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Response starters", answer: 4 }],
+          },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Response starters", statement: "'I predict...', 'I liked...', 'I wonder...' and 'I recommend...' are response starters." },
+              {
+                kind: "technique",
+                name: "Response starters",
+                statement:
+                  "'I predict...', 'I liked...', 'I wonder...' and 'I recommend...' are response starters.",
+              },
             ],
             steps: [
-              { reasoning: "Count: predict, liked, wonder, recommend = 4 starters.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Count: predict, liked, wonder, recommend = 4 starters.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4",
-            commonErrors: ["Answering 3 — forgetting one starter such as 'I wonder'."],
+            commonErrors: [
+              "Answering 3 — forgetting one starter such as 'I wonder'.",
+            ],
           },
         },
         {
@@ -605,13 +1114,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Prediction", statement: "Predictions use clues from the text to make a reasonable guess." },
+              {
+                kind: "technique",
+                name: "Prediction",
+                statement:
+                  "Predictions use clues from the text to make a reasonable guess.",
+              },
             ],
             steps: [
-              { reasoning: "Clues in the text make a prediction sensible and connected.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Clues in the text make a prediction sensible and connected.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Clues in the text",
-            commonErrors: ["Choosing (a) — a guess without clues is not a good prediction."],
+            commonErrors: [
+              "Choosing (a) — a guess without clues is not a good prediction.",
+            ],
           },
         },
         {
@@ -622,14 +1143,32 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Response starters", statement: "'I predict...' guesses what happens next; 'I recommend...' tells others to try the text." },
+              {
+                kind: "technique",
+                name: "Response starters",
+                statement:
+                  "'I predict...' guesses what happens next; 'I recommend...' tells others to try the text.",
+              },
             ],
             steps: [
-              { reasoning: "A prediction starter, e.g. 'I predict that...' or 'I think next...'.", marks: 1, markCode: "M" },
-              { reasoning: "A recommendation starter, e.g. 'I recommend this book because...' or 'You should read this because...'.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A prediction starter, e.g. 'I predict that...' or 'I think next...'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A recommendation starter, e.g. 'I recommend this book because...' or 'You should read this because...'.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Any sensible pair, e.g. 'I predict that...' and 'I recommend this because...'.",
-            commonErrors: ["Writing a summary instead of a personal response starter."],
+            finalAnswer:
+              "Any sensible pair, e.g. 'I predict that...' and 'I recommend this because...'.",
+            commonErrors: [
+              "Writing a summary instead of a personal response starter.",
+            ],
           },
         },
         {
@@ -637,18 +1176,28 @@ export const lesson23: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A story ends: 'The door creaked open. Something small and furry peeked inside.' How many clues suggest what is coming?",
-          response: { type: "numeric", parts: [
-            { label: "Clues", answer: 3 },
-          ] },
+          response: { type: "numeric", parts: [{ label: "Clues", answer: 3 }] },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Prediction clues", statement: "Clues like 'creaked', 'small' and 'furry' hint at what comes next." },
+              {
+                kind: "technique",
+                name: "Prediction clues",
+                statement:
+                  "Clues like 'creaked', 'small' and 'furry' hint at what comes next.",
+              },
             ],
             steps: [
-              { reasoning: "Count the clues: door creaked open, something small, furry, peeked = key clues point to a small animal.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Count the clues: door creaked open, something small, furry, peeked = key clues point to a small animal.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Answering 4 — the three strong clues are the creak, small and furry/peeked details."],
+            commonErrors: [
+              "Answering 4 — the three strong clues are the creak, small and furry/peeked details.",
+            ],
           },
         },
         {
@@ -659,15 +1208,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Personal response", statement: "A response is your own honest reaction to a text, linked to the story." },
+              {
+                kind: "skill",
+                name: "Personal response",
+                statement:
+                  "A response is your own honest reaction to a text, linked to the story.",
+              },
             ],
             steps: [
-              { reasoning: "Different readers notice different clues and feel different things.", marks: 1, markCode: "M" },
-              { reasoning: "So many different predictions, likes and questions can all be good.", marks: 1, markCode: "M" },
-              { reasoning: "But a good response must still be honest and linked to the text.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Different readers notice different clues and feel different things.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "So many different predictions, likes and questions can all be good.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "But a good response must still be honest and linked to the text.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Responses are personal — many answers can be good if they are honest and linked to the text.",
-            commonErrors: ["Saying any answer is fine — it must connect to the text."],
+            finalAnswer:
+              "Responses are personal — many answers can be good if they are honest and linked to the text.",
+            commonErrors: [
+              "Saying any answer is fine — it must connect to the text.",
+            ],
           },
         },
         {
@@ -681,18 +1253,32 @@ export const lesson23: Lesson = {
               { id: "a", text: "To copy the book" },
               { id: "b", text: "To hide the book from them" },
               { id: "c", text: "To read it backwards" },
-              { id: "d", text: "To tell them the book is good and they should try it" },
+              {
+                id: "d",
+                text: "To tell them the book is good and they should try it",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Recommend", statement: "To recommend is to tell someone a book or film is good and they should try it." },
+              {
+                kind: "definition",
+                name: "Recommend",
+                statement:
+                  "To recommend is to tell someone a book or film is good and they should try it.",
+              },
             ],
             steps: [
-              { reasoning: "Recommending means suggesting others try the text because you liked it.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Recommending means suggesting others try the text because you liked it.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** To tell them the book is good and they should try it",
+            finalAnswer:
+              "**(d)** To tell them the book is good and they should try it",
             commonErrors: ["Choosing (c) — copying is not recommending."],
           },
         },
@@ -704,15 +1290,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Prediction and clues", statement: "Good predictions quote or use the clues that led to the guess." },
+              {
+                kind: "technique",
+                name: "Prediction and clues",
+                statement:
+                  "Good predictions quote or use the clues that led to the guess.",
+              },
             ],
             steps: [
-              { reasoning: "Find the clue in the text, e.g. 'the sky is going dark'.", marks: 1, markCode: "M" },
-              { reasoning: "Use it to guess what happens next, e.g. 'I predict rain is coming'.", marks: 1, markCode: "M" },
-              { reasoning: "Explaining the link shows your prediction is reasonable, not random.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Find the clue in the text, e.g. 'the sky is going dark'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Use it to guess what happens next, e.g. 'I predict rain is coming'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Explaining the link shows your prediction is reasonable, not random.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Point to the clue, then predict from it — e.g. dark sky → rain coming.",
-            commonErrors: ["Giving a prediction with no clue — it looks like a random guess."],
+            finalAnswer:
+              "Point to the clue, then predict from it — e.g. dark sky → rain coming.",
+            commonErrors: [
+              "Giving a prediction with no clue — it looks like a random guess.",
+            ],
           },
         },
         {
@@ -720,18 +1329,30 @@ export const lesson23: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "After reading, you can share three things: what you liked, what surprised you and what you wonder. How many things can you share?",
-          response: { type: "numeric", parts: [
-            { label: "Things to share", answer: 3 },
-          ] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Things to share", answer: 3 }],
+          },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sharing a response", statement: "Share what you liked, what surprised you and what you wonder." },
+              {
+                kind: "skill",
+                name: "Sharing a response",
+                statement:
+                  "Share what you liked, what surprised you and what you wonder.",
+              },
             ],
             steps: [
-              { reasoning: "Count: liked, surprised, wonder = 3 things.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Count: liked, surprised, wonder = 3 things.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Answering 2 — forgetting one thing such as 'what surprised you'."],
+            commonErrors: [
+              "Answering 2 — forgetting one thing such as 'what surprised you'.",
+            ],
           },
         },
         {
@@ -744,20 +1365,36 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "'It was okay, I guess.'" },
               { id: "b", text: "'Everyone says it is boring.'" },
-              { id: "c", text: "'I liked it because the ending surprised me.'" },
+              {
+                id: "c",
+                text: "'I liked it because the ending surprised me.'",
+              },
               { id: "d", text: "'I did not read it.'" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Honest response", statement: "A good response is honest and linked to the text — a reason makes it stronger." },
+              {
+                kind: "skill",
+                name: "Honest response",
+                statement:
+                  "A good response is honest and linked to the text — a reason makes it stronger.",
+              },
             ],
             steps: [
-              { reasoning: "(b) gives an honest opinion with a reason from the story.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "(b) gives an honest opinion with a reason from the story.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** 'I liked it because the ending surprised me.'",
-            commonErrors: ["Choosing (d) — repeating others' opinions is not your own response."],
+            finalAnswer:
+              "**(c)** 'I liked it because the ending surprised me.'",
+            commonErrors: [
+              "Choosing (d) — repeating others' opinions is not your own response.",
+            ],
           },
         },
         {
@@ -768,7 +1405,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "'Its owner will open the gate and take it home.'" },
+              {
+                id: "a",
+                text: "'Its owner will open the gate and take it home.'",
+              },
               { id: "b", text: "'Nothing will happen.'" },
               { id: "c", text: "'The dog will become a cat.'" },
               { id: "d", text: "'The dog will fly to the moon.'" },
@@ -777,12 +1417,23 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Prediction", statement: "Predictions use clues — a lost dog barking at a gate suggests its owner is near." },
+              {
+                kind: "technique",
+                name: "Prediction",
+                statement:
+                  "Predictions use clues — a lost dog barking at a gate suggests its owner is near.",
+              },
             ],
             steps: [
-              { reasoning: "A lost dog at a gate most likely wants its owner — (b) uses the clues well.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "A lost dog at a gate most likely wants its owner — (b) uses the clues well.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** 'Its owner will open the gate and take it home.'",
+            finalAnswer:
+              "**(a)** 'Its owner will open the gate and take it home.'",
             commonErrors: ["Choosing (a) — it ignores the clues completely."],
           },
         },
@@ -798,27 +1449,95 @@ export const lesson23: Lesson = {
           },
           stem: "Read the story, then answer.",
           parts: [
-            { label: "a", prompt: "What problem did Sofia face in the middle of the story?", marks: 1 },
-            { label: "b", prompt: "Give two reasons why the first cake did not turn out well.", marks: 2 },
-            { label: "c", prompt: "Write one sentence recommending this story to a friend, giving a reason.", marks: 2 },
-            { label: "d", prompt: "Predict what Sofia might do differently next time and explain your prediction.", marks: 2 },
+            {
+              label: "a",
+              prompt: "What problem did Sofia face in the middle of the story?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Give two reasons why the first cake did not turn out well.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one sentence recommending this story to a friend, giving a reason.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Predict what Sofia might do differently next time and explain your prediction.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Responding to stories", statement: "Good responses use evidence from the text and connect to the story's events." },
+              {
+                kind: "skill",
+                name: "Responding to stories",
+                statement:
+                  "Good responses use evidence from the text and connect to the story's events.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "She forgot the sugar, so the cake came out flat and salty.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "She forgot the sugar — a key ingredient was missing.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Without sugar the cake was flat and tasted salty/wrong.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "A recommendation with a reason, e.g. 'You should read this — the second cake was a happy surprise.'", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The reason is linked to the story.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "A sensible prediction, e.g. she will check the recipe list twice or ask for help.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "The prediction links to what went wrong (forgetting sugar).", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning:
+                  "She forgot the sugar, so the cake came out flat and salty.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "She forgot the sugar — a key ingredient was missing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Without sugar the cake was flat and tasted salty/wrong.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A recommendation with a reason, e.g. 'You should read this — the second cake was a happy surprise.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "The reason is linked to the story.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "A sensible prediction, e.g. she will check the recipe list twice or ask for help.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "The prediction links to what went wrong (forgetting sugar).",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) Forgot sugar; flat salty cake. (b) Missing sugar; wrong taste/texture. (c) Any recommendation with story-linked reason. (d) Prediction linked to checking ingredients.",
-            commonErrors: ["In (b), saying she 'cannot bake' — the problem was forgetting an ingredient."],
+            finalAnswer:
+              "(a) Forgot sugar; flat salty cake. (b) Missing sugar; wrong taste/texture. (c) Any recommendation with story-linked reason. (d) Prediction linked to checking ingredients.",
+            commonErrors: [
+              "In (b), saying she 'cannot bake' — the problem was forgetting an ingredient.",
+            ],
           },
         },
       ],

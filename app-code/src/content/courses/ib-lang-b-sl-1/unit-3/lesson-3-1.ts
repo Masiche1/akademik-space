@@ -7,18 +7,43 @@ export const lesson31: Lesson = {
   goal: "I CAN listen for gist and specific information and take useful notes while listening in any language.",
   standards: ["Listening", "Comprehension", "Note-taking", "Language B SL"],
   vocabulary: [
-    { term: "Gist listening", definition: "Listening to grasp the main idea of a spoken text without catching every word." },
-    { term: "Note-taking", definition: "Recording key words and ideas while listening, using abbreviations and symbols." },
-    { term: "Dictation", definition: "Writing down exactly what is heard — a common Language B listening exercise." },
-    { term: "Signal words", definition: "Words like 'first', 'however', 'for example' that structure a spoken text." },
-    { term: "Accent", definition: "The way a language is pronounced by a particular group or region." },
-    { term: "Predictive listening", definition: "Guessing what will be said next from context before it is heard." },
+    {
+      term: "Gist listening",
+      definition:
+        "Listening to grasp the main idea of a spoken text without catching every word.",
+    },
+    {
+      term: "Note-taking",
+      definition:
+        "Recording key words and ideas while listening, using abbreviations and symbols.",
+    },
+    {
+      term: "Dictation",
+      definition:
+        "Writing down exactly what is heard — a common Language B listening exercise.",
+    },
+    {
+      term: "Signal words",
+      definition:
+        "Words like 'first', 'however', 'for example' that structure a spoken text.",
+    },
+    {
+      term: "Accent",
+      definition:
+        "The way a language is pronounced by a particular group or region.",
+    },
+    {
+      term: "Predictive listening",
+      definition:
+        "Guessing what will be said next from context before it is heard.",
+    },
   ],
   concepts: [
     {
       id: "langb-u3-listening-strategies",
       title: "Listening strategies for gist and detail",
-      skill: "Use prediction, signal words and selective attention to understand spoken texts in a target language.",
+      skill:
+        "Use prediction, signal words and selective attention to understand spoken texts in a target language.",
       lesson: {
         sections: [
           {
@@ -35,12 +60,22 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Listen once", statement: "Read questions first -> predict -> catch gist, then details on second play" },
-          { name: "Signal words", statement: "first/then = sequence; however = contrast; for example = detail; numbers = test targets" },
+          {
+            name: "Listen once",
+            statement:
+              "Read questions first -> predict -> catch gist, then details on second play",
+          },
+          {
+            name: "Signal words",
+            statement:
+              "first/then = sequence; however = contrast; for example = detail; numbers = test targets",
+          },
         ],
         workedExample: {
-          problem: "A question asks 'When does the trip leave?' during a listening. What do you do?",
-          solution: "Before audio: predict time expressions (o'clock, am/pm, days). During: write any time you hear immediately — do not wait to process the sentence.",
+          problem:
+            "A question asks 'When does the trip leave?' during a listening. What do you do?",
+          solution:
+            "Before audio: predict time expressions (o'clock, am/pm, days). During: write any time you hear immediately — do not wait to process the sentence.",
         },
       },
       questions: [
@@ -61,14 +96,29 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Gist listening", statement: "Listening to understand the overall topic, not every word." },
+              {
+                kind: "definition",
+                name: "Gist listening",
+                statement:
+                  "Listening to understand the overall topic, not every word.",
+              },
             ],
             steps: [
-              { reasoning: "Gist listening targets the main idea of speech.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Gist listening targets the main idea of speech.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Catching the main idea of a spoken text",
-            commonErrors: ["Trying to catch every word and missing the overall meaning."],
+            commonErrors: [
+              "Trying to catch every word and missing the overall meaning.",
+            ],
           },
         },
         {
@@ -79,15 +129,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Signal words", statement: "Sequence, contrast and example markers organise spoken discourse." },
+              {
+                kind: "skill",
+                name: "Signal words",
+                statement:
+                  "Sequence, contrast and example markers organise spoken discourse.",
+              },
             ],
             steps: [
-              { reasoning: "Sequence: 'first', 'then', 'finally' signal the order of points.", marks: 1, markCode: "M" },
-              { reasoning: "Contrast: 'however', 'but', 'on the other hand' signal a change or opposite idea.", marks: 1, markCode: "M" },
-              { reasoning: "Example/detail: 'for example', 'such as' signal supporting information is coming.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sequence: 'first', 'then', 'finally' signal the order of points.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Contrast: 'however', 'but', 'on the other hand' signal a change or opposite idea.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Example/detail: 'for example', 'such as' signal supporting information is coming.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "first/then (sequence), however (contrast), for example (detail).",
-            commonErrors: ["Ignoring signal words and treating speech as an unstructured stream."],
+            finalAnswer:
+              "first/then (sequence), however (contrast), for example (detail).",
+            commonErrors: [
+              "Ignoring signal words and treating speech as an unstructured stream.",
+            ],
           },
         },
         {
@@ -98,16 +171,44 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Predictive listening", statement: "Questions reveal what to listen for — names, numbers, opinions." },
+              {
+                kind: "skill",
+                name: "Predictive listening",
+                statement:
+                  "Questions reveal what to listen for — names, numbers, opinions.",
+              },
             ],
             steps: [
-              { reasoning: "Questions tell you whether you need gist or specific detail.", marks: 1, markCode: "M" },
-              { reasoning: "They let you predict likely vocabulary and prepare to catch it.", marks: 1, markCode: "M" },
-              { reasoning: "You can prioritise attention — e.g. write numbers immediately when a date is asked.", marks: 1, markCode: "R" },
-              { reasoning: "This focused listening beats passive hearing, which catches everything and retains nothing.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Questions tell you whether you need gist or specific detail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They let you predict likely vocabulary and prepare to catch it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "You can prioritise attention — e.g. write numbers immediately when a date is asked.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "This focused listening beats passive hearing, which catches everything and retains nothing.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Questions focus attention, enable prediction and prioritise what to catch.",
-            commonErrors: ["Starting to listen without knowing what is being tested."],
+            finalAnswer:
+              "Questions focus attention, enable prediction and prioritise what to catch.",
+            commonErrors: [
+              "Starting to listen without knowing what is being tested.",
+            ],
           },
         },
         {
@@ -116,26 +217,88 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "You will hear a short announcement about a school event. Practise the pre-listening routine.",
           parts: [
-            { label: "a", prompt: "List three things you would do before the audio begins.", marks: 2 },
-            { label: "b", prompt: "Explain what you would listen for if a question asks 'How much does it cost?'", marks: 2 },
-            { label: "c", prompt: "Explain why you should not panic if you miss one word.", marks: 3 },
+            {
+              label: "a",
+              prompt: "List three things you would do before the audio begins.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain what you would listen for if a question asks 'How much does it cost?'",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why you should not panic if you miss one word.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening preparation", statement: "Prepare before, target during, recover after — panic loses marks." },
+              {
+                kind: "skill",
+                name: "Listening preparation",
+                statement:
+                  "Prepare before, target during, recover after — panic loses marks.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Read all questions first.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Predict key vocabulary and decide gist vs detail needs.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Listen for numbers, currency words, 'free', 'costs', 'price' — write immediately.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Numbers are exact facts that cannot be inferred — must be caught on first hearing.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "One missed word rarely blocks overall comprehension.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Meaning often becomes clear from surrounding context later in the text.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Stopping to worry means missing the next information — keep listening.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Read all questions first.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Predict key vocabulary and decide gist vs detail needs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Listen for numbers, currency words, 'free', 'costs', 'price' — write immediately.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Numbers are exact facts that cannot be inferred — must be caught on first hearing.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "One missed word rarely blocks overall comprehension.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Meaning often becomes clear from surrounding context later in the text.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Stopping to worry means missing the next information — keep listening.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Read questions, predict vocabulary, decide gist/detail. (b) Catch numbers/cost words instantly. (c) Missed words recover via context; keep listening.",
-            commonErrors: ["Freezing after missing a word instead of continuing."],
+            finalAnswer:
+              "(a) Read questions, predict vocabulary, decide gist/detail. (b) Catch numbers/cost words instantly. (c) Missed words recover via context; keep listening.",
+            commonErrors: [
+              "Freezing after missing a word instead of continuing.",
+            ],
           },
         },
         {
@@ -147,7 +310,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "You can skip parts of the audio" },
-              { id: "b", text: "It focuses your attention on what to listen for" },
+              {
+                id: "b",
+                text: "It focuses your attention on what to listen for",
+              },
               { id: "c", text: "You can memorise the answers in advance" },
               { id: "d", text: "The recording becomes easier to understand" },
             ],
@@ -155,14 +321,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pre-listening preparation", statement: "Questions reveal the target information before the audio begins." },
+              {
+                kind: "skill",
+                name: "Pre-listening preparation",
+                statement:
+                  "Questions reveal the target information before the audio begins.",
+              },
             ],
             steps: [
-              { reasoning: "Reading questions first tells you whether you need gist or specific details.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reading questions first tells you whether you need gist or specific details.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** It focuses your attention on what to listen for",
-            commonErrors: ["Thinking preparation means memorising answers rather than focusing attention."],
+            finalAnswer:
+              "**(b)** It focuses your attention on what to listen for",
+            commonErrors: [
+              "Thinking preparation means memorising answers rather than focusing attention.",
+            ],
           },
         },
         {
@@ -182,14 +365,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Signal words", statement: "Signal words mark the structure of spoken discourse." },
+              {
+                kind: "definition",
+                name: "Signal words",
+                statement:
+                  "Signal words mark the structure of spoken discourse.",
+              },
             ],
             steps: [
-              { reasoning: "'However' marks a contrast or opposing idea in speech.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'However' marks a contrast or opposing idea in speech.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** A contrast or change of idea",
-            commonErrors: ["Confusing contrast markers with sequence markers like 'first' or 'then'."],
+            commonErrors: [
+              "Confusing contrast markers with sequence markers like 'first' or 'then'.",
+            ],
           },
         },
         {
@@ -209,14 +408,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail catching", statement: "Numbers and dates are exact facts that cannot be inferred later." },
+              {
+                kind: "skill",
+                name: "Detail catching",
+                statement:
+                  "Numbers and dates are exact facts that cannot be inferred later.",
+              },
             ],
             steps: [
-              { reasoning: "Numbers are precise facts often tested in questions.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Numbers are precise facts often tested in questions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** They are exact facts needed for answers",
-            commonErrors: ["Waiting to process the full sentence and forgetting the number."],
+            commonErrors: [
+              "Waiting to process the full sentence and forgetting the number.",
+            ],
           },
         },
         {
@@ -228,7 +443,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Guessing the meaning of unknown words" },
-              { id: "b", text: "Catching specific facts such as names, dates and numbers" },
+              {
+                id: "b",
+                text: "Catching specific facts such as names, dates and numbers",
+              },
               { id: "c", text: "Writing down every word of the recording" },
               { id: "d", text: "Listening only for the main topic" },
             ],
@@ -236,14 +454,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Detail listening", statement: "Catching specific information within a spoken text." },
+              {
+                kind: "definition",
+                name: "Detail listening",
+                statement:
+                  "Catching specific information within a spoken text.",
+              },
             ],
             steps: [
-              { reasoning: "Detail listening targets specific facts, not the overall topic.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Detail listening targets specific facts, not the overall topic.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Catching specific facts such as names, dates and numbers",
-            commonErrors: ["Confusing detail listening with writing a full transcript."],
+            finalAnswer:
+              "**(b)** Catching specific facts such as names, dates and numbers",
+            commonErrors: [
+              "Confusing detail listening with writing a full transcript.",
+            ],
           },
         },
         {
@@ -256,21 +491,41 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "Panic and try to guess what was said" },
               { id: "b", text: "Stop listening and wait for the next section" },
-              { id: "c", text: "Keep listening and use context to recover the meaning" },
+              {
+                id: "c",
+                text: "Keep listening and use context to recover the meaning",
+              },
               { id: "d", text: "Ask the examiner to replay that part" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening recovery", statement: "Context usually clarifies a missed word if you keep listening." },
+              {
+                kind: "skill",
+                name: "Listening recovery",
+                statement:
+                  "Context usually clarifies a missed word if you keep listening.",
+              },
             ],
             steps: [
-              { reasoning: "One missed word rarely blocks comprehension; surrounding context often clarifies it.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "One missed word rarely blocks comprehension; surrounding context often clarifies it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Keep listening and use context to recover the meaning",
-            commonErrors: ["Freezing or dwelling on the missed word instead of continuing."],
+            finalAnswer:
+              "**(c)** Keep listening and use context to recover the meaning",
+            commonErrors: [
+              "Freezing or dwelling on the missed word instead of continuing.",
+            ],
           },
         },
         {
@@ -283,21 +538,44 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "Repeating what the speaker says aloud" },
               { id: "b", text: "Predicting the speaker's accent" },
-              { id: "c", text: "Predicting likely content and vocabulary before hearing it" },
-              { id: "d", text: "Guessing the correct answers before listening" },
+              {
+                id: "c",
+                text: "Predicting likely content and vocabulary before hearing it",
+              },
+              {
+                id: "d",
+                text: "Guessing the correct answers before listening",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Predictive listening", statement: "Anticipating likely words and content from context before they are heard." },
+              {
+                kind: "definition",
+                name: "Predictive listening",
+                statement:
+                  "Anticipating likely words and content from context before they are heard.",
+              },
             ],
             steps: [
-              { reasoning: "Prediction prepares the ear for likely vocabulary based on questions and context.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Prediction prepares the ear for likely vocabulary based on questions and context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Predicting likely content and vocabulary before hearing it",
-            commonErrors: ["Confusing prediction with guessing answers rather than preparing to recognise words."],
+            finalAnswer:
+              "**(c)** Predicting likely content and vocabulary before hearing it",
+            commonErrors: [
+              "Confusing prediction with guessing answers rather than preparing to recognise words.",
+            ],
           },
         },
         {
@@ -308,23 +586,46 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Translating the questions into your first language" },
+              {
+                id: "a",
+                text: "Translating the questions into your first language",
+              },
               { id: "b", text: "Writing down every word you hear" },
-              { id: "c", text: "Reading all the questions before the audio starts" },
+              {
+                id: "c",
+                text: "Reading all the questions before the audio starts",
+              },
               { id: "d", text: "Waiting silently until the recording ends" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pre-listening routine", statement: "Preparation before the audio directs attention during it." },
+              {
+                kind: "skill",
+                name: "Pre-listening routine",
+                statement:
+                  "Preparation before the audio directs attention during it.",
+              },
             ],
             steps: [
-              { reasoning: "Reading questions first reveals what to listen for.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reading questions first reveals what to listen for.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Reading all the questions before the audio starts",
-            commonErrors: ["Starting to listen without knowing what the questions ask."],
+            finalAnswer:
+              "**(c)** Reading all the questions before the audio starts",
+            commonErrors: [
+              "Starting to listen without knowing what the questions ask.",
+            ],
           },
         },
         {
@@ -335,16 +636,44 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comprehension strategy", statement: "Whole-text comprehension beats word-by-word translation while listening." },
+              {
+                kind: "skill",
+                name: "Comprehension strategy",
+                statement:
+                  "Whole-text comprehension beats word-by-word translation while listening.",
+              },
             ],
             steps: [
-              { reasoning: "Listening and translating compete for the same limited attention.", marks: 1, markCode: "R" },
-              { reasoning: "Translation is slower than speech, so you fall behind the recording.", marks: 1, markCode: "M" },
-              { reasoning: "While decoding words you miss the next information.", marks: 1, markCode: "R" },
-              { reasoning: "Aiming for overall meaning keeps pace with normal speech speed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Listening and translating compete for the same limited attention.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Translation is slower than speech, so you fall behind the recording.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "While decoding words you miss the next information.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Aiming for overall meaning keeps pace with normal speech speed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Translation is slower than speech and splits attention, causing you to miss information.",
-            commonErrors: ["Believing every word must be understood for comprehension."],
+            finalAnswer:
+              "Translation is slower than speech and splits attention, causing you to miss information.",
+            commonErrors: [
+              "Believing every word must be understood for comprehension.",
+            ],
           },
         },
         {
@@ -355,17 +684,50 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Signal word analysis", statement: "Signal words mark sequence, contrast and consequence in speech." },
+              {
+                kind: "skill",
+                name: "Signal word analysis",
+                statement:
+                  "Signal words mark sequence, contrast and consequence in speech.",
+              },
             ],
             steps: [
-              { reasoning: "'First' signals the start of a sequence of information.", marks: 1, markCode: "M" },
-              { reasoning: "'However' signals a contrast — limited tickets work against the positive news.", marks: 1, markCode: "M" },
-              { reasoning: "'So' signals a consequence — an action (booking early) is needed.", marks: 1, markCode: "M" },
-              { reasoning: "'Friday' is an exact fact likely to be tested, so it should be noted immediately.", marks: 1, markCode: "A" },
-              { reasoning: "Signal words let the listener prioritise which information matters most.", marks: 1, markCode: "R" },
+              {
+                reasoning:
+                  "'First' signals the start of a sequence of information.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'However' signals a contrast — limited tickets work against the positive news.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'So' signals a consequence — an action (booking early) is needed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Friday' is an exact fact likely to be tested, so it should be noted immediately.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Signal words let the listener prioritise which information matters most.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "'First' = sequence, 'however' = contrast, 'so' = consequence; 'Friday' is a testable fact.",
-            commonErrors: ["Treating speech as an unstructured stream and missing the signal words' guidance."],
+            finalAnswer:
+              "'First' = sequence, 'however' = contrast, 'so' = consequence; 'Friday' is a testable fact.",
+            commonErrors: [
+              "Treating speech as an unstructured stream and missing the signal words' guidance.",
+            ],
           },
         },
         {
@@ -376,16 +738,44 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Predictive listening", statement: "Anticipating likely content and vocabulary from context before it is heard." },
+              {
+                kind: "definition",
+                name: "Predictive listening",
+                statement:
+                  "Anticipating likely content and vocabulary from context before it is heard.",
+              },
             ],
             steps: [
-              { reasoning: "It means guessing what will probably be said next from context.", marks: 1, markCode: "M" },
-              { reasoning: "Predictions are based on the questions and the topic of the recording.", marks: 1, markCode: "M" },
-              { reasoning: "Example: if asked 'When does it start?', predict time words like 'o'clock' or days.", marks: 1, markCode: "A" },
-              { reasoning: "Prediction frees attention during listening because likely words are already primed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "It means guessing what will probably be said next from context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Predictions are based on the questions and the topic of the recording.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Example: if asked 'When does it start?', predict time words like 'o'clock' or days.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Prediction frees attention during listening because likely words are already primed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Predicting likely words/content before hearing it; e.g. expecting time expressions when asked 'when'.",
-            commonErrors: ["Confusing prediction with guessing the answers themselves."],
+            finalAnswer:
+              "Predicting likely words/content before hearing it; e.g. expecting time expressions when asked 'when'.",
+            commonErrors: [
+              "Confusing prediction with guessing the answers themselves.",
+            ],
           },
         },
         {
@@ -396,17 +786,49 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Targeted listening", statement: "Different question types require catching different categories of information." },
+              {
+                kind: "skill",
+                name: "Targeted listening",
+                statement:
+                  "Different question types require catching different categories of information.",
+              },
             ],
             steps: [
-              { reasoning: "Listen for place vocabulary: 'hall', 'stadium', 'school', 'online', 'at the...'.", marks: 1, markCode: "M" },
-              { reasoning: "Watch for prepositions 'in' and 'at' which often introduce places.", marks: 1, markCode: "M" },
-              { reasoning: "Write the place down immediately as an exact fact.", marks: 1, markCode: "M" },
-              { reasoning: "A place cannot be inferred from context later, so it must be caught on first hearing.", marks: 1, markCode: "R" },
-              { reasoning: "Beforehand, predict venue-related vocabulary so it is recognised instantly.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Listen for place vocabulary: 'hall', 'stadium', 'school', 'online', 'at the...'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Watch for prepositions 'in' and 'at' which often introduce places.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Write the place down immediately as an exact fact.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A place cannot be inferred from context later, so it must be caught on first hearing.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Beforehand, predict venue-related vocabulary so it is recognised instantly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Catch place words after 'in/at', note them instantly; predict venue vocabulary beforehand.",
-            commonErrors: ["Listening generally instead of targeting place expressions."],
+            finalAnswer:
+              "Catch place words after 'in/at', note them instantly; predict venue vocabulary beforehand.",
+            commonErrors: [
+              "Listening generally instead of targeting place expressions.",
+            ],
           },
         },
         {
@@ -415,26 +837,90 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "You will hear a talk about a new sports centre opening next month.",
           parts: [
-            { label: "a", prompt: "Decide whether 'What is the main purpose of the talk?' needs gist or detail listening, and explain why.", marks: 2 },
-            { label: "b", prompt: "List two signal words you would listen for and explain what each signals.", marks: 2 },
-            { label: "c", prompt: "Explain what you should do if you miss a word during the talk.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Decide whether 'What is the main purpose of the talk?' needs gist or detail listening, and explain why.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "List two signal words you would listen for and explain what each signals.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain what you should do if you miss a word during the talk.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Strategic listening", statement: "Match listening type to question type and recover gracefully from missed words." },
+              {
+                kind: "skill",
+                name: "Strategic listening",
+                statement:
+                  "Match listening type to question type and recover gracefully from missed words.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Main purpose' asks for the overall idea, so gist listening is needed.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The purpose is the main message, not a specific fact, so no detail catching is required.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "E.g. 'however' signals a contrast or important change; 'for example' signals supporting detail.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Both signal words mark where key information is likely to appear.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Keep listening rather than stopping or panicking.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "The meaning of the missed word usually becomes clear from surrounding context.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Dwelling on the missed word means missing the next information.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "'Main purpose' asks for the overall idea, so gist listening is needed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The purpose is the main message, not a specific fact, so no detail catching is required.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "E.g. 'however' signals a contrast or important change; 'for example' signals supporting detail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Both signal words mark where key information is likely to appear.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Keep listening rather than stopping or panicking.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The meaning of the missed word usually becomes clear from surrounding context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Dwelling on the missed word means missing the next information.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Gist listening — purpose is the main idea. (b) 'However' = contrast, 'for example' = detail. (c) Keep listening; context usually clarifies.",
-            commonErrors: ["Using detail listening for a gist question and missing the overall message."],
+            finalAnswer:
+              "(a) Gist listening — purpose is the main idea. (b) 'However' = contrast, 'for example' = detail. (c) Keep listening; context usually clarifies.",
+            commonErrors: [
+              "Using detail listening for a gist question and missing the overall message.",
+            ],
           },
         },
       ],
@@ -442,7 +928,8 @@ export const lesson31: Lesson = {
     {
       id: "langb-u3-note-taking",
       title: "Note-taking techniques",
-      skill: "Take efficient notes while listening using abbreviations, symbols and structured layouts.",
+      skill:
+        "Take efficient notes while listening using abbreviations, symbols and structured layouts.",
       lesson: {
         sections: [
           {
@@ -459,12 +946,22 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Note rules", statement: "Keywords + abbreviations + symbols; structure matches the talk's shape" },
-          { name: "Layout choice", statement: "Sequence -> list; comparison -> table; topic + aspects -> spider" },
+          {
+            name: "Note rules",
+            statement:
+              "Keywords + abbreviations + symbols; structure matches the talk's shape",
+          },
+          {
+            name: "Layout choice",
+            statement:
+              "Sequence -> list; comparison -> table; topic + aspects -> spider",
+          },
         ],
         workedExample: {
-          problem: "A talk lists 'three reasons for the festival': food, music, community. How should you note it?",
-          solution: "Spider or numbered list: 'Festival: 1) food 2) music 3) community' — keywords only, matching the talk's enumeration.",
+          problem:
+            "A talk lists 'three reasons for the festival': food, music, community. How should you note it?",
+          solution:
+            "Spider or numbered list: 'Festival: 1) food 2) music 3) community' — keywords only, matching the talk's enumeration.",
         },
       },
       questions: [
@@ -485,14 +982,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Efficient notes", statement: "Notes are memory aids — keywords and symbols, not transcripts." },
+              {
+                kind: "skill",
+                name: "Efficient notes",
+                statement:
+                  "Notes are memory aids — keywords and symbols, not transcripts.",
+              },
             ],
             steps: [
-              { reasoning: "Full sentences cannot be written fast enough while listening.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Full sentences cannot be written fast enough while listening.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Keywords and abbreviations",
-            commonErrors: ["Trying to write full sentences and missing the next information."],
+            commonErrors: [
+              "Trying to write full sentences and missing the next information.",
+            ],
           },
         },
         {
@@ -503,15 +1016,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Layout matching", statement: "Note structure mirrors the talk's structure for fast retrieval." },
+              {
+                kind: "skill",
+                name: "Layout matching",
+                statement:
+                  "Note structure mirrors the talk's structure for fast retrieval.",
+              },
             ],
             steps: [
-              { reasoning: "List (numbered): suits sequential or enumerated talks — steps, reasons, events.", marks: 1, markCode: "M" },
-              { reasoning: "Table (columns): suits comparisons — two or more options side by side.", marks: 1, markCode: "M" },
-              { reasoning: "Spider/branching: suits a central topic with several aspects around it.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "List (numbered): suits sequential or enumerated talks — steps, reasons, events.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Table (columns): suits comparisons — two or more options side by side.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Spider/branching: suits a central topic with several aspects around it.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "List = sequence; table = comparison; spider = topic with aspects.",
-            commonErrors: ["Using one layout for every talk regardless of structure."],
+            finalAnswer:
+              "List = sequence; table = comparison; spider = topic with aspects.",
+            commonErrors: [
+              "Using one layout for every talk regardless of structure.",
+            ],
           },
         },
         {
@@ -522,15 +1058,41 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Shorthand", statement: "Abbreviations reduce writing time so attention stays on listening." },
+              {
+                kind: "technique",
+                name: "Shorthand",
+                statement:
+                  "Abbreviations reduce writing time so attention stays on listening.",
+              },
             ],
             steps: [
-              { reasoning: "Listening and writing compete for attention — faster writing means less missed speech.", marks: 1, markCode: "R" },
-              { reasoning: "Abbreviations ('b4', 'w/', 'info') and symbols (arrows, ticks) cut writing time dramatically.", marks: 1, markCode: "M" },
-              { reasoning: "A personal consistent system becomes automatic with practice.", marks: 1, markCode: "M" },
-              { reasoning: "The result: notes that keep pace with normal speech speed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Listening and writing compete for attention — faster writing means less missed speech.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Abbreviations ('b4', 'w/', 'info') and symbols (arrows, ticks) cut writing time dramatically.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A personal consistent system becomes automatic with practice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The result: notes that keep pace with normal speech speed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Abbreviations/symbols write faster, keeping pace with speech and preserving attention.",
+            finalAnswer:
+              "Abbreviations/symbols write faster, keeping pace with speech and preserving attention.",
             commonErrors: ["Developing a system too complex to use quickly."],
           },
         },
@@ -540,26 +1102,89 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "During a talk you hear: 'There are three main problems: cost, transport and safety. Cost is the biggest issue.'",
           parts: [
-            { label: "a", prompt: "Write notes for this information using keywords only.", marks: 2 },
-            { label: "b", prompt: "Explain why you chose numbers or symbols in your notes.", marks: 2 },
-            { label: "c", prompt: "Explain how these notes would help you answer 'What is the biggest problem?' afterwards.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write notes for this information using keywords only.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain why you chose numbers or symbols in your notes.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how these notes would help you answer 'What is the biggest problem?' afterwards.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Selective note-taking", statement: "Capture the list + the emphasised item; keywords suffice." },
+              {
+                kind: "skill",
+                name: "Selective note-taking",
+                statement:
+                  "Capture the list + the emphasised item; keywords suffice.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Notes capture: 3 problems = cost, transport, safety; cost = biggest.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Keywords only, no full sentences — e.g. '3 problems: cost, transport, safety. cost = biggest'.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Numbers show there were exactly three items; symbols/marking show 'biggest' was emphasised.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Symbols like '=' or '*' capture relationships faster than words.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Notes already contain the answer keyword 'cost = biggest' for instant retrieval.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Structured notes prevent confusion with the other two problems.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The reader does not need to replay the audio mentally — notes carry the fact.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Notes capture: 3 problems = cost, transport, safety; cost = biggest.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Keywords only, no full sentences — e.g. '3 problems: cost, transport, safety. cost = biggest'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Numbers show there were exactly three items; symbols/marking show 'biggest' was emphasised.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Symbols like '=' or '*' capture relationships faster than words.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Notes already contain the answer keyword 'cost = biggest' for instant retrieval.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Structured notes prevent confusion with the other two problems.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The reader does not need to replay the audio mentally — notes carry the fact.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) '3 problems: cost, transport, safety; cost = biggest'. (b) Numbers show count; symbols capture emphasis. (c) Answer is retrievable instantly from notes.",
-            commonErrors: ["Writing full sentences and missing later information."],
+            finalAnswer:
+              "(a) '3 problems: cost, transport, safety; cost = biggest'. (b) Numbers show count; symbols capture emphasis. (c) Answer is retrievable instantly from notes.",
+            commonErrors: [
+              "Writing full sentences and missing later information.",
+            ],
           },
         },
         {
@@ -571,7 +1196,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They replace the need to listen carefully" },
-              { id: "b", text: "They let you write faster so you keep up with speech" },
+              {
+                id: "b",
+                text: "They let you write faster so you keep up with speech",
+              },
               { id: "c", text: "They are required in all exams" },
               { id: "d", text: "They make notes look more professional" },
             ],
@@ -579,14 +1207,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Shorthand", statement: "Abbreviations reduce writing time so attention stays on listening." },
+              {
+                kind: "skill",
+                name: "Shorthand",
+                statement:
+                  "Abbreviations reduce writing time so attention stays on listening.",
+              },
             ],
             steps: [
-              { reasoning: "Writing speed determines whether notes keep pace with speech.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Writing speed determines whether notes keep pace with speech.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** They let you write faster so you keep up with speech",
-            commonErrors: ["Choosing a system that is too complex to use quickly."],
+            finalAnswer:
+              "**(b)** They let you write faster so you keep up with speech",
+            commonErrors: [
+              "Choosing a system that is too complex to use quickly.",
+            ],
           },
         },
         {
@@ -606,14 +1251,29 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Layout matching", statement: "Comparisons suit side-by-side columns." },
+              {
+                kind: "skill",
+                name: "Layout matching",
+                statement: "Comparisons suit side-by-side columns.",
+              },
             ],
             steps: [
-              { reasoning: "Comparing two items is clearest in columns so features align.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Comparing two items is clearest in columns so features align.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** A two-column table",
-            commonErrors: ["Using a list layout for a comparison and losing the side-by-side view."],
+            commonErrors: [
+              "Using a list layout for a comparison and losing the side-by-side view.",
+            ],
           },
         },
         {
@@ -633,14 +1293,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Efficient notes", statement: "Notes are memory aids built from keywords, not transcripts." },
+              {
+                kind: "skill",
+                name: "Efficient notes",
+                statement:
+                  "Notes are memory aids built from keywords, not transcripts.",
+              },
             ],
             steps: [
-              { reasoning: "Keywords and abbreviations capture meaning fast enough while listening.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Keywords and abbreviations capture meaning fast enough while listening.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Keywords and abbreviations",
-            commonErrors: ["Writing full sentences and missing later information."],
+            commonErrors: [
+              "Writing full sentences and missing later information.",
+            ],
           },
         },
         {
@@ -651,7 +1327,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Underline or mark it because repetition signals importance" },
+              {
+                id: "a",
+                text: "Underline or mark it because repetition signals importance",
+              },
               { id: "b", text: "Write it out in full as a sentence" },
               { id: "c", text: "Stop taking notes until the repetition ends" },
               { id: "d", text: "Ignore it because it was already said" },
@@ -660,14 +1339,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Selective attention", statement: "Repetition in speech signals that information is important." },
+              {
+                kind: "skill",
+                name: "Selective attention",
+                statement:
+                  "Repetition in speech signals that information is important.",
+              },
             ],
             steps: [
-              { reasoning: "Speakers repeat points they want the audience to remember.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Speakers repeat points they want the audience to remember.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Underline or mark it because repetition signals importance",
-            commonErrors: ["Assuming repeated information is redundant rather than emphasised."],
+            finalAnswer:
+              "**(a)** Underline or mark it because repetition signals importance",
+            commonErrors: [
+              "Assuming repeated information is redundant rather than emphasised.",
+            ],
           },
         },
         {
@@ -687,14 +1383,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Note layout", statement: "Space between notes allows later additions without rewriting." },
+              {
+                kind: "technique",
+                name: "Note layout",
+                statement:
+                  "Space between notes allows later additions without rewriting.",
+              },
             ],
             steps: [
-              { reasoning: "Details missed while listening can be added in the gaps afterwards.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Details missed while listening can be added in the gaps afterwards.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** It gives room to add forgotten details later",
-            commonErrors: ["Filling every line and having no space for additions."],
+            commonErrors: [
+              "Filling every line and having no space for additions.",
+            ],
           },
         },
         {
@@ -714,14 +1426,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Note review", statement: "Reviewing notes while memory is fresh fills gaps and checks accuracy." },
+              {
+                kind: "skill",
+                name: "Note review",
+                statement:
+                  "Reviewing notes while memory is fresh fills gaps and checks accuracy.",
+              },
             ],
             steps: [
-              { reasoning: "Memory fades quickly after listening, so immediate review is most accurate.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Memory fades quickly after listening, so immediate review is most accurate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Your memory of the talk is still fresh",
-            commonErrors: ["Waiting too long to review notes and forgetting context."],
+            commonErrors: [
+              "Waiting too long to review notes and forgetting context.",
+            ],
           },
         },
         {
@@ -741,14 +1469,29 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Personal shorthand", statement: "Short, consistent abbreviations speed up note-taking." },
+              {
+                kind: "technique",
+                name: "Personal shorthand",
+                statement:
+                  "Short, consistent abbreviations speed up note-taking.",
+              },
             ],
             steps: [
-              { reasoning: "'b4' is short, clear and easy to write quickly.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "'b4' is short, clear and easy to write quickly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** 'b4' meaning 'before'",
-            commonErrors: ["Inventing too many symbols that cannot be remembered under pressure."],
+            commonErrors: [
+              "Inventing too many symbols that cannot be remembered under pressure.",
+            ],
           },
         },
         {
@@ -759,16 +1502,43 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Structured notes", statement: "Match the note layout to the talk's enumeration." },
+              {
+                kind: "skill",
+                name: "Structured notes",
+                statement: "Match the note layout to the talk's enumeration.",
+              },
             ],
             steps: [
-              { reasoning: "Use a numbered list or spider layout matching the three-point structure.", marks: 1, markCode: "M" },
-              { reasoning: "Record keywords only, e.g. 'club: 1) cheap 2) fun 3) meet ppl'.", marks: 1, markCode: "M" },
-              { reasoning: "Numbers capture that there were exactly three reasons.", marks: 1, markCode: "A" },
-              { reasoning: "The mirrored layout makes each reason easy to retrieve when answering.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Use a numbered list or spider layout matching the three-point structure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Record keywords only, e.g. 'club: 1) cheap 2) fun 3) meet ppl'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Numbers capture that there were exactly three reasons.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "The mirrored layout makes each reason easy to retrieve when answering.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "'club: 1) cheap 2) fun 3) meet ppl' — numbered keywords matching the talk's structure.",
-            commonErrors: ["Writing full sentences and losing track of later points."],
+            finalAnswer:
+              "'club: 1) cheap 2) fun 3) meet ppl' — numbered keywords matching the talk's structure.",
+            commonErrors: [
+              "Writing full sentences and losing track of later points.",
+            ],
           },
         },
         {
@@ -779,17 +1549,50 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Structural mirroring", statement: "Notes organised like the talk are faster to write and faster to search." },
+              {
+                kind: "skill",
+                name: "Structural mirroring",
+                statement:
+                  "Notes organised like the talk are faster to write and faster to search.",
+              },
             ],
             steps: [
-              { reasoning: "You can usually predict the talk's structure from the questions or topic.", marks: 1, markCode: "R" },
-              { reasoning: "Sequence suits lists, comparisons suit tables, topics with aspects suit spider notes.", marks: 1, markCode: "M" },
-              { reasoning: "A matching layout lets you write faster because you know where each new point goes.", marks: 1, markCode: "M" },
-              { reasoning: "A mismatched layout loses track of the structure and slows retrieval.", marks: 1, markCode: "R" },
-              { reasoning: "Under exam time pressure, organised notes mean faster, more accurate answers.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "You can usually predict the talk's structure from the questions or topic.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Sequence suits lists, comparisons suit tables, topics with aspects suit spider notes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A matching layout lets you write faster because you know where each new point goes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A mismatched layout loses track of the structure and slows retrieval.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Under exam time pressure, organised notes mean faster, more accurate answers.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Matching layout speeds writing and retrieval; mismatched layouts lose structure and cost time.",
-            commonErrors: ["Using one layout for every talk regardless of its shape."],
+            finalAnswer:
+              "Matching layout speeds writing and retrieval; mismatched layouts lose structure and cost time.",
+            commonErrors: [
+              "Using one layout for every talk regardless of its shape.",
+            ],
           },
         },
         {
@@ -798,26 +1601,89 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "You hear: 'The trip leaves at 9 am from the main gate. It costs 20 euros. Bring a packed lunch.'",
           parts: [
-            { label: "a", prompt: "Write notes for this information using keywords and symbols.", marks: 2 },
-            { label: "b", prompt: "Explain why you used the symbols or numbers you chose.", marks: 2 },
-            { label: "c", prompt: "Explain how your notes would help answer 'When does the trip leave?', 'Where does it leave from?' and 'What does it cost?'", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Write notes for this information using keywords and symbols.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain why you used the symbols or numbers you chose.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how your notes would help answer 'When does the trip leave?', 'Where does it leave from?' and 'What does it cost?'",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Selective note-taking", statement: "Capture exact facts as keywords and symbols; answers become instant lookups." },
+              {
+                kind: "skill",
+                name: "Selective note-taking",
+                statement:
+                  "Capture exact facts as keywords and symbols; answers become instant lookups.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Notes capture all three facts, e.g. 'trip: 9am, main gate, 20€, packed lunch'.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Keywords and symbols only, no full sentences.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Numbers like '9' and '20' are exact facts that cannot be guessed, and '€' saves writing time.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Symbols write faster than words, keeping pace with speech.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Each answer is directly retrievable from the notes without replaying the audio mentally.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "The labelled facts ('9am', 'gate', '20€') cannot be confused with each other.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Structured notes turn three scattered facts into instant answers under time pressure.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Notes capture all three facts, e.g. 'trip: 9am, main gate, 20€, packed lunch'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Keywords and symbols only, no full sentences.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Numbers like '9' and '20' are exact facts that cannot be guessed, and '€' saves writing time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Symbols write faster than words, keeping pace with speech.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Each answer is directly retrievable from the notes without replaying the audio mentally.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The labelled facts ('9am', 'gate', '20€') cannot be confused with each other.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Structured notes turn three scattered facts into instant answers under time pressure.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 'trip: 9am, main gate, 20€, packed lunch'. (b) Numbers are exact; symbols are fast. (c) Each answer is an instant lookup.",
-            commonErrors: ["Writing full sentences and missing later information."],
+            finalAnswer:
+              "(a) 'trip: 9am, main gate, 20€, packed lunch'. (b) Numbers are exact; symbols are fast. (c) Each answer is an instant lookup.",
+            commonErrors: [
+              "Writing full sentences and missing later information.",
+            ],
           },
         },
         {
@@ -828,15 +1694,37 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Note quality", statement: "Effective notes are fast to write, structured and easy to search." },
+              {
+                kind: "skill",
+                name: "Note quality",
+                statement:
+                  "Effective notes are fast to write, structured and easy to search.",
+              },
             ],
             steps: [
-              { reasoning: "Keywords only, not full sentences.", marks: 1, markCode: "M" },
-              { reasoning: "Abbreviations and symbols for speed.", marks: 1, markCode: "M" },
-              { reasoning: "A layout that mirrors the talk's structure.", marks: 1, markCode: "M" },
-              { reasoning: "Legible and spaced so details can be added later.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Keywords only, not full sentences.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Abbreviations and symbols for speed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A layout that mirrors the talk's structure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Legible and spaced so details can be added later.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Keywords, abbreviations/symbols, matching layout, space for additions.",
+            finalAnswer:
+              "Keywords, abbreviations/symbols, matching layout, space for additions.",
             commonErrors: ["Listing features of essays rather than notes."],
           },
         },
@@ -848,17 +1736,48 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Notes vs transcript", statement: "A transcript records every word; notes record only what is needed." },
+              {
+                kind: "skill",
+                name: "Notes vs transcript",
+                statement:
+                  "A transcript records every word; notes record only what is needed.",
+              },
             ],
             steps: [
-              { reasoning: "A transcript copies every word in full sentences.", marks: 1, markCode: "M" },
-              { reasoning: "It is impossible to write at speech speed, so a transcript cannot keep pace while listening.", marks: 1, markCode: "R" },
-              { reasoning: "Notes capture only keywords and key facts.", marks: 1, markCode: "M" },
-              { reasoning: "Faster writing keeps your attention on listening rather than on the page.", marks: 1, markCode: "M" },
-              { reasoning: "Exam questions need facts and ideas, not verbatim text, so notes serve the purpose better.", marks: 1, markCode: "A" },
+              {
+                reasoning: "A transcript copies every word in full sentences.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It is impossible to write at speech speed, so a transcript cannot keep pace while listening.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Notes capture only keywords and key facts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Faster writing keeps your attention on listening rather than on the page.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Exam questions need facts and ideas, not verbatim text, so notes serve the purpose better.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Transcripts cannot keep pace with speech; keyword notes preserve attention and still hold the needed facts.",
-            commonErrors: ["Believing more writing equals better listening performance."],
+            finalAnswer:
+              "Transcripts cannot keep pace with speech; keyword notes preserve attention and still hold the needed facts.",
+            commonErrors: [
+              "Believing more writing equals better listening performance.",
+            ],
           },
         },
       ],

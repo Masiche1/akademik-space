@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "sci4-u2-lesson-2-2",
@@ -26,6 +27,19 @@ export const lesson22: Lesson = {
           {
             heading: "Light travels",
             body: "**Light** is a **wave** of **energy** that travels through space. It can **reflect** (bounce), **refract** (bend), **absorb** (take in), or **transmit** (pass through) depending on the material.",
+            figure: acctTable(
+              ["Interaction", "What happens", "Example"],
+              [
+                ["Reflect", "light bounces back", "mirror image"],
+                ["Refract", "light bends passing through", "pencil looks bent in water"],
+                ["Absorb", "light taken in as energy", "dark shirt feels warm in sun"],
+                ["Transmit", "light passes through", "light through a window"],
+              ],
+              {
+                caption:
+                  "Light never just stops — it reflects, bends, absorbs or passes through.",
+              },
+            ),
           },
           {
             heading: "Materials",
@@ -33,11 +47,16 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Light", statement: "Reflect + refract + absorb + transmit = light interactions." },
+          {
+            name: "Light",
+            statement:
+              "Reflect + refract + absorb + transmit = light interactions.",
+          },
         ],
         workedExample: {
           problem: "Why can you see through a window but not a wall?",
-          solution: "Glass is **transparent** — light **transmits** through it. Wood is **opaque** — it **absorbs/reflects** light.",
+          solution:
+            "Glass is **transparent** — light **transmits** through it. Wood is **opaque** — it **absorbs/reflects** light.",
         },
       },
       questions: [
@@ -47,47 +66,45 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "Light is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a substance"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a wave of energy"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a particle only"
-                    },
-                    {
-                              "id": "d",
-                              "text": "heat"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a substance",
+              },
+              {
+                id: "b",
+                text: "a wave of energy",
+              },
+              {
+                id: "c",
+                text: "a particle only",
+              },
+              {
+                id: "d",
+                text: "heat",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Light = energy wave."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Light = energy wave.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "a wave of energy",
-          "commonErrors": [
-                    "Thinks it's a substance."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Light = energy wave.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Light = energy wave.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "a wave of energy",
+            commonErrors: ["Thinks it's a substance."],
+          },
         },
         {
           id: "sci4-u2-light-waves-q2",
@@ -95,47 +112,45 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "'Transparent' means...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "blocks light"
-                    },
-                    {
-                              "id": "b",
-                              "text": "lets light through"
-                    },
-                    {
-                              "id": "c",
-                              "text": "reflects light"
-                    },
-                    {
-                              "id": "d",
-                              "text": "is dark"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "blocks light",
+              },
+              {
+                id: "b",
+                text: "lets light through",
+              },
+              {
+                id: "c",
+                text: "reflects light",
+              },
+              {
+                id: "d",
+                text: "is dark",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Transparent = light passes."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Transparent = light passes.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "lets light through",
-          "commonErrors": [
-                    "Confuses with opaque."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Transparent = light passes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Transparent = light passes.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "lets light through",
+            commonErrors: ["Confuses with opaque."],
+          },
         },
         {
           id: "sci4-u2-light-waves-q3",
@@ -143,29 +158,27 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "Explain what happens to light when it hits a mirror, glass, and wood.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Light",
-                              "statement": "Reflect + transmit + absorb."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Explains all three.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Mirror: reflects; Glass: transmits; Wood: absorbs/reflects.'**",
-          "commonErrors": [
-                    "Only one material.",
-                    "Wrong interactions."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Light",
+                statement: "Reflect + transmit + absorb.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Explains all three.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Mirror: reflects; Glass: transmits; Wood: absorbs/reflects.'**",
+            commonErrors: ["Only one material.", "Wrong interactions."],
+          },
         },
         {
           id: "sci4-u2-light-waves-q4",
@@ -173,47 +186,45 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "'Refraction' is when light...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "bounces back"
-                    },
-                    {
-                              "id": "b",
-                              "text": "bends as it passes through"
-                    },
-                    {
-                              "id": "c",
-                              "text": "disappears"
-                    },
-                    {
-                              "id": "d",
-                              "text": "speeds up only"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "bounces back",
+              },
+              {
+                id: "b",
+                text: "bends as it passes through",
+              },
+              {
+                id: "c",
+                text: "disappears",
+              },
+              {
+                id: "d",
+                text: "speeds up only",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Refraction = bending."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Refraction = bending.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "bends as it passes through",
-          "commonErrors": [
-                    "Confuses with reflection."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Refraction = bending.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Refraction = bending.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "bends as it passes through",
+            commonErrors: ["Confuses with reflection."],
+          },
         },
         {
           id: "sci4-u2-light-waves-q5",
@@ -221,178 +232,176 @@ export const lesson22: Lesson = {
           totalMarks: 2,
           stem: "Design an experiment to test which materials are transparent, translucent and opaque. What would you measure?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Light",
-                              "statement": "Experiment design."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Designs experiment.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Identifies measurement.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Shine light through materials; observe how much light passes vs scatters vs blocks.'**",
-          "commonErrors": [
-                    "Cannot design.",
-                    "No measurement."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Light",
+                statement: "Experiment design.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Designs experiment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Identifies measurement.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Shine light through materials; observe how much light passes vs scatters vs blocks.'**",
+            commonErrors: ["Cannot design.", "No measurement."],
+          },
         },
         {
           id: "sci4-u2-light-waves-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Light\" mean?",
+          stem: 'What does the word "Light" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Energy moving."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Visible energy."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Bounce back."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Bend through."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Energy moving.",
+              },
+              {
+                id: "b",
+                text: "Visible energy.",
+              },
+              {
+                id: "c",
+                text: "Bounce back.",
+              },
+              {
+                id: "d",
+                text: "Bend through.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Light\" means Visible energy."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Light\" means Visible energy.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Light** = Visible energy.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Light" means Visible energy.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Light" means Visible energy.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Light** = Visible energy.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci4-u2-light-waves-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Wave\" mean?",
+          stem: 'What does the word "Wave" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Bounce back."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Bend through."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Take in."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Energy moving."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Bounce back.",
+              },
+              {
+                id: "b",
+                text: "Bend through.",
+              },
+              {
+                id: "c",
+                text: "Take in.",
+              },
+              {
+                id: "d",
+                text: "Energy moving.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Wave\" means Energy moving."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Wave\" means Energy moving.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Wave** = Energy moving.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Wave" means Energy moving.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Wave" means Energy moving.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Wave** = Energy moving.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci4-u2-light-waves-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Reflect\" mean?",
+          stem: 'What does the word "Reflect" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Bend through."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Bounce back."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Take in."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Pass through."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Bend through.",
+              },
+              {
+                id: "b",
+                text: "Bounce back.",
+              },
+              {
+                id: "c",
+                text: "Take in.",
+              },
+              {
+                id: "d",
+                text: "Pass through.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Reflect\" means Bounce back."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Reflect\" means Bounce back.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Reflect** = Bounce back.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Reflect" means Bounce back.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Reflect" means Bounce back.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Reflect** = Bounce back.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

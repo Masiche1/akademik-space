@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure, objectGroupsFigure } from "../figures.ts";
 
 export const exam15: Lesson = {
   id: "edpm1-u1-exam5",
@@ -342,6 +343,77 @@ export const exam15: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u1-x5-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What time does the clock show?",
+          figure: clockFigure(6, 30, { label: "o'clock / half past" }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "6 o'clock" },
+              { id: "b", text: "half past 6" },
+              { id: "c", text: "half past 12" },
+              { id: "d", text: "6:30 exactly is not shown" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Telling the time",
+                statement:
+                  "Minute hand on 6 means half past; hour hand between 6 and 7 → half past 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand points to 6 (30 minutes); hour hand is past 6 → half past 6.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** half past 6",
+          },
+        },
+        {
+          id: "edpm1-u1-x5-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The picture shows two groups of shells. How many shells are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 7, label: "group 1" },
+              { count: 4, label: "group 2" },
+            ],
+            perRow: 10,
+            caption: "Count all the shells.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Shells altogether", answer: 11 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Addition",
+                statement: "7 + 4 = 11.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count on from 7: 8, 9, 10, 11.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "11 shells",
           },
         },
       ],

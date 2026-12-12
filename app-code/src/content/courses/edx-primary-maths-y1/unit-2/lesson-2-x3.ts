@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure, polygonFigure } from "../figures.ts";
 
 export const exam23: Lesson = {
   id: "edpm1-u2-exam3",
@@ -342,6 +343,80 @@ export const exam23: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u2-x3-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "How many sides does the shape in the picture have?",
+          figure: polygonFigure({
+            points: [
+              [0, 0],
+              [3, 0],
+              [4.4, 2.6],
+              [3.2, 4.4],
+              [0.8, 4.4],
+              [-1.2, 2.2],
+            ],
+            caption: "Count the sides.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Sides", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Hexagon",
+                statement: "A hexagon has 6 straight sides.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the sides in the figure: 6.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "6 sides",
+          },
+        },
+        {
+          id: "edpm1-u2-x3-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "What time does the clock show?",
+          figure: clockFigure(12, 30, { label: "" }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "12 o'clock" },
+              { id: "b", text: "half past 12" },
+              { id: "c", text: "half past 6" },
+              { id: "d", text: "6 o'clock" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Half past",
+                statement:
+                  "Minute hand on 6 = half past; hour hand past 12 → half past 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand points to 6 (30 minutes); hour hand is just past 12 → half past 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** half past 12",
           },
         },
       ],

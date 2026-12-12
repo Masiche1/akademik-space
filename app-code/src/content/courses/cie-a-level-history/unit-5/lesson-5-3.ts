@@ -287,7 +287,10 @@ export const lesson53: Lesson = {
               { id: "a", text: "Immediate Arab independence" },
               { id: "b", text: "A Palestinian state" },
               { id: "c", text: "Jewish control of Jerusalem" },
-              { id: "d", text: "British support for a Jewish homeland in Palestine" },
+              {
+                id: "d",
+                text: "British support for a Jewish homeland in Palestine",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -338,9 +341,21 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Attacked on Yom Kippur, Judaism's holiest day.", marks: 1, markCode: "M" },
-              { reasoning: "Egypt and Syria coordinated a simultaneous attack.", marks: 1, markCode: "M" },
-              { reasoning: "Initial Arab gains before Israel recovered.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Attacked on Yom Kippur, Judaism's holiest day.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Egypt and Syria coordinated a simultaneous attack.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Initial Arab gains before Israel recovered.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Egypt and Syria launched a coordinated attack on the holiest Jewish day, exploiting Israeli overconfidence after 1967 — initial Arab successes forced a US airlift to Israel.",
@@ -362,10 +377,30 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Historically rejected Israel's right to exist — armed struggle.", marks: 1, markCode: "M" },
-              { reasoning: "Shifted to diplomacy: recognised Israel in Oslo Accords 1993.", marks: 1, markCode: "M" },
-              { reasoning: "Created Palestinian Authority but 'final status' issues stalled.", marks: 1, markCode: "M" },
-              { reasoning: "Assessment: essential partner yet constrained by internal factions.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Historically rejected Israel's right to exist — armed struggle.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Shifted to diplomacy: recognised Israel in Oslo Accords 1993.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Created Palestinian Authority but 'final status' issues stalled.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Assessment: essential partner yet constrained by internal factions.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "PLO moved from armed struggle to recognition and negotiation — indispensable to peace but weakened by factionalism and stalled 'final status' issues.",
@@ -387,10 +422,30 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "1948: Israeli victory, Nakba displacement, armistice borders.", marks: 1, markCode: "M" },
-              { reasoning: "1967: Israel captured Sinai, West Bank, Golan, East Jerusalem.", marks: 1, markCode: "M" },
-              { reasoning: "1948 created the conflict; 1967 created the occupation issue.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: 1967 is the deeper turning point — settlements and land-for-peace began.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "1948: Israeli victory, Nakba displacement, armistice borders.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "1967: Israel captured Sinai, West Bank, Golan, East Jerusalem.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "1948 created the conflict; 1967 created the occupation issue.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: 1967 is the deeper turning point — settlements and land-for-peace began.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "1948 founded Israel amid Palestinian catastrophe; 1967 made it an occupying power — the war that defined today's territorial dispute.",
@@ -412,9 +467,24 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Case for: core issues (Jerusalem, refugees, settlements) appear irreconcilable.", marks: 1, markCode: "M" },
-              { reasoning: "Case against: Camp David and Oslo prove agreements are possible.", marks: 1, markCode: "M" },
-              { reasoning: "External factors: US patronage, regional rivalries, Iranian influence complicate.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Case for: core issues (Jerusalem, refugees, settlements) appear irreconcilable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Case against: Camp David and Oslo prove agreements are possible.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "External factors: US patronage, regional rivalries, Iranian influence complicate.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
@@ -711,7 +781,11 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "OPEC", statement: "Producer cartel." },
+              {
+                kind: "definition",
+                name: "OPEC",
+                statement: "Producer cartel.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(a)** Oil-producing cartel",
@@ -756,9 +830,23 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Oil supply cut → shortages and queues at petrol stations.", marks: 1, markCode: "M" },
-              { reasoning: "Price quadrupled ($3 to $12 per barrel).", marks: 1, markCode: "M" },
-              { reasoning: "Rationing, speed limits and heating crises followed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Oil supply cut → shortages and queues at petrol stations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Price quadrupled ($3 to $12 per barrel).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rationing, speed limits and heating crises followed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Embargoed oil meant shortages, quadrupled prices, petrol queues and rationing — a visible supply shock across Western daily life.",
@@ -780,10 +868,30 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Oil importers (mostly North + developing) suffered cost shocks.", marks: 1, markCode: "M" },
-              { reasoning: "Oil exporters (OPEC, Gulf states) gained massive wealth.", marks: 1, markCode: "M" },
-              { reasoning: "Oil-importing developing countries faced debt crises (e.g. Latin America).", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: crisis deepened the North-South divide.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Oil importers (mostly North + developing) suffered cost shocks.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Oil exporters (OPEC, Gulf states) gained massive wealth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Oil-importing developing countries faced debt crises (e.g. Latin America).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: crisis deepened the North-South divide.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "The crisis transferred wealth from oil importers to exporters — developing importers were hit hardest, deepening global inequality.",
@@ -805,10 +913,29 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "1973: deliberate OPEC embargo over Yom Kippur War.", marks: 1, markCode: "M" },
-              { reasoning: "1979: Iranian revolution cut production — supply disruption, not embargo.", marks: 1, markCode: "M" },
-              { reasoning: "Similar mechanism: sudden supply loss → price spike → stagflation.", marks: 1, markCode: "M" },
-              { reasoning: "Difference: 1979 was geopolitical accident, not political weapon.", marks: 1, markCode: "A" },
+              {
+                reasoning: "1973: deliberate OPEC embargo over Yom Kippur War.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "1979: Iranian revolution cut production — supply disruption, not embargo.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Similar mechanism: sudden supply loss → price spike → stagflation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Difference: 1979 was geopolitical accident, not political weapon.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Both caused supply shocks and stagflation; 1973 was a deliberate embargo, 1979 a revolution-driven production collapse — showing systemic oil vulnerability.",
@@ -830,9 +957,24 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Increased: petrodollar system and OPEC power tied economies closer.", marks: 1, markCode: "M" },
-              { reasoning: "Decreased: energy security pushed diversification, efficiency and national self-reliance.", marks: 1, markCode: "M" },
-              { reasoning: "Evidence: oil dependence continued but strategic reserves and alternatives grew.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Increased: petrodollar system and OPEC power tied economies closer.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Decreased: energy security pushed diversification, efficiency and national self-reliance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evidence: oil dependence continued but strategic reserves and alternatives grew.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],

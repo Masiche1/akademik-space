@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, flowerFigure, plantFigure } from "../figures.ts";
 
 export const lesson213: Lesson = {
   id: "edps3-u2-lesson-2-3",
@@ -25,10 +26,12 @@ export const lesson213: Lesson = {
           {
             heading: "Root system",
             body: "**Roots**: anchor the plant, absorb water and minerals from soil, store food (carrots are roots!). Root hairs increase absorption surface.",
+            figure: plantFigure({ caption: "Root system" }),
           },
           {
             heading: "Shoot system",
             body: "**Stem**: supports and transports water/nutrients. **Leaves**: main site of photosynthesis — large flat surface traps light. **Flowers**: reproduction; produce seeds. **Fruit**: protects and disperses seeds.",
+            figure: flowerFigure({ caption: "Shoot system" }),
           },
         ],
         keyFormulas: [
@@ -40,6 +43,7 @@ export const lesson213: Lesson = {
           problem: "Why are leaves usually flat and green?",
           solution:
             "Flat = large light-catching surface; green = chlorophyll pigment.",
+          figure: acctTable(["Key point"], [["Flat = large light-catching surface; green = chlorophyll pigment."]], { caption: "Why are leaves usually flat and green?" }),
         },
       },
       questions: [
@@ -183,10 +187,12 @@ export const lesson213: Lesson = {
           {
             heading: "Photosynthesis",
             body: "Plants make their own food (**glucose**) using **light energy**, **water** and **carbon dioxide**. **Chlorophyll** in leaves traps light. Oxygen is released as a by-product: light + water + CO₂ → glucose + oxygen.",
+            figure: acctTable(["Key point"], [["Plants make their own food (glucose) using light energy, water and carbon dioxi…"],["Chlorophyll in leaves traps light."],["Oxygen is released as a by-product: light + water + CO₂ → glucose + oxygen."]], { caption: "Photosynthesis" }),
           },
           {
             heading: "What plants need",
             body: "Light, water (via roots), carbon dioxide (via leaves), minerals. Without light, plants become pale (**etiolated**) and can't make food.",
+            figure: plantFigure({ caption: "What plants need" }),
           },
         ],
         keyFormulas: [
@@ -200,6 +206,7 @@ export const lesson213: Lesson = {
         workedExample: {
           problem: "What gas do plants release during photosynthesis?",
           solution: "Oxygen.",
+          figure: plantFigure({ caption: "What gas do plants release during photosynthesis?" }),
         },
       },
       questions: [
@@ -337,6 +344,42 @@ export const lesson213: Lesson = {
             finalAnswer:
               "Keep all same except light; measure height/leaf growth; predict no-light plant grows poorly",
             commonErrors: ["Unfair test."],
+          },
+        },
+        {
+          id: "edps3-u2-ph-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Plant Parts and Growth — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

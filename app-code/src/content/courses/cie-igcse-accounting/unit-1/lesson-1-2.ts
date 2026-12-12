@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "cieiacct-u1-lesson-1-2",
@@ -43,6 +44,40 @@ export const lesson12: Lesson = {
           {
             heading: "Internal users",
             body: "**Owners/shareholders** want to know if the business is profitable and whether their investment is secure — they read the income statement and statement of financial position. **Managers** need detailed figures to plan, control costs and measure performance. **Employees** are interested in job security, wage levels and whether the firm can afford pay rises.",
+            figure: compareTables(
+              {
+                title: "Internal users",
+                columns: ["User", "What they need from the accounts"],
+                rows: [
+                  [
+                    "Owners / shareholders",
+                    "Profit earned, return on capital, security of investment",
+                  ],
+                  [
+                    "Managers",
+                    "Detailed figures for planning, control and performance",
+                  ],
+                  ["Employees", "Job security, wage levels, ability to pay"],
+                ],
+              },
+              {
+                title: "External users",
+                columns: ["User", "What they need from the accounts"],
+                rows: [
+                  [
+                    "Banks / lenders",
+                    "Ability to repay loans — profit, liquidity, security",
+                  ],
+                  ["Suppliers", "Whether the customer can pay its debts"],
+                  ["Government", "Taxable profit and economic statistics"],
+                  ["Customers", "Confidence the business will keep trading"],
+                ],
+              },
+              {
+                caption:
+                  "Internal users are inside the business; external users are outside it.",
+              },
+            ),
           },
           {
             heading: "External users",
@@ -51,6 +86,35 @@ export const lesson12: Lesson = {
           {
             heading: "Different questions, same records",
             body: "One set of accounts answers many questions: 'Is it profitable?' (owners), 'Can it pay me?' (suppliers), 'Is it safe to lend?' (banks), 'How much tax?' (government). This is why accounting follows standard rules — comparability between businesses and periods.",
+            figure: acctTable(
+              ["Question asked", "Who asks it", "Where they find the answer"],
+              [
+                [
+                  "Is it profitable?",
+                  "Owners",
+                  "Income statement — profit for the year",
+                ],
+                [
+                  "Can it pay its debts?",
+                  "Suppliers, lenders",
+                  "Statement of financial position — current assets vs liabilities",
+                ],
+                [
+                  "Is it safe to lend?",
+                  "Banks",
+                  "Liquidity and security — cash, debtors, assets",
+                ],
+                [
+                  "How much tax?",
+                  "Government",
+                  "Taxable profit per the income statement",
+                ],
+              ],
+              {
+                caption:
+                  "The same records answer each stakeholder's question differently.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -292,7 +356,8 @@ export const lesson12: Lesson = {
               {
                 kind: "definition",
                 name: "Internal user",
-                statement: "Someone inside the business — owner, manager, employee.",
+                statement:
+                  "Someone inside the business — owner, manager, employee.",
               },
             ],
             steps: [
@@ -304,7 +369,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "(c) A business manager.",
-            commonErrors: ["Classifying lenders or suppliers as internal users."],
+            commonErrors: [
+              "Classifying lenders or suppliers as internal users.",
+            ],
           },
         },
         {
@@ -650,7 +717,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "(b) Compare profitability and performance.",
-            commonErrors: ["Thinking competitors have no legitimate use for published accounts."],
+            commonErrors: [
+              "Thinking competitors have no legitimate use for published accounts.",
+            ],
           },
         },
         {
@@ -803,6 +872,86 @@ export const lesson12: Lesson = {
             finalAnswer:
               "Internal users are inside the business with full access; external users are outside with limited access.",
             commonErrors: ["Listing users instead of differences."],
+          },
+        },
+        {
+          id: "cieiacct-u1-usr-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Classify each user as internal or external: (i) the owner, (ii) a bank manager, (iii) an employee, (iv) a creditor.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "State one reason why an external user typically receives less detailed accounting information than an internal user.",
+              marks: 2,
+            },
+          ],
+          stem: "A business prepares accounting information for its users.",
+          figure: compareTables(
+            {
+              title: "Internal users",
+              columns: ["User", "Access"],
+              rows: [
+                ["Owner", "Full accounts + detail"],
+                ["Manager", "Full accounts + detail"],
+                ["Employee", "Payroll/own records"],
+              ],
+            },
+            {
+              title: "External users",
+              columns: ["User", "Access"],
+              rows: [
+                ["Bank manager", "Published accounts only"],
+                ["Creditor", "Published accounts only"],
+                ["Government", "Tax returns / filings"],
+              ],
+            },
+            {
+              caption:
+                "Inside vs outside the business — different access levels.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Internal vs external",
+                statement:
+                  "Internal users are inside the business; external users are outside it.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Internal: owner and employee. External: bank manager and creditor.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "External users only need enough to make their decision — full detail could be commercially sensitive or costly to prepare.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Published accounts are prepared under standard rules so outsiders get comparable, verified information.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Internal: owner, employee. External: bank manager, creditor. (b) Outsiders need only decision-relevant, verified summaries — detail may be confidential or costly.",
           },
         },
       ],

@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "el8-u1",
   code: "1",
   title: "Reading Fiction",
-  description: "Retrieve information, infer character and feeling, analyse a writer's language and imagery, and explain how structure shapes the reader's response.",
+  description:
+    "Retrieve information, infer character and feeling, analyse a writer's language and imagery, and explain how structure shapes the reader's response.",
   lessons: [lesson11, lesson12, lesson13],
 };

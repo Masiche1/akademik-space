@@ -335,6 +335,87 @@ export const exam12: Lesson = {
             finalAnswer: "8/10",
           },
         },
+        {
+          id: "edpm3-u1-x2-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows 467 + 285 split into two jumps through 500. What is the final number?",
+          figure: {
+            kind: "geometry",
+            view: { x: [450, 800], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [460, 0],
+                  [790, 0],
+                ],
+              },
+              { t: "label", at: [460, 0], text: "460", offset: [0, -0.8] },
+              { t: "label", at: [560, 0], text: "560", offset: [0, -0.8] },
+              { t: "label", at: [660, 0], text: "660", offset: [0, -0.8] },
+              { t: "label", at: [760, 0], text: "760", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [467, 0],
+                label: "467",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [500, 0],
+                label: "500",
+                labelOffset: [0, -0.9],
+              },
+              { t: "point", at: [752, 0], label: "?", labelOffset: [0, -0.9] },
+              {
+                t: "curve",
+                points: [
+                  [467, 0.5],
+                  [483, 1.4],
+                  [500, 0.5],
+                ],
+                label: "+33",
+              },
+              {
+                t: "curve",
+                points: [
+                  [500, 0.5],
+                  [626, 2.4],
+                  [752, 0.5],
+                ],
+                label: "+252",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Final number", answer: 752, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Partition add",
+                statement: "467 + 285 = 33 + 252 on top of 500 = 752.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "First jump: 467 + 33 = 500. Second jump: 500 + 252 = 752.",
+                working: "500 + 252 = 752",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 752.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "752",
+            commonErrors: [
+              "Answering 752 incorrectly as 725 — check 467 + 285 by partitioning.",
+            ],
+          },
+        },
       ],
     },
   ],

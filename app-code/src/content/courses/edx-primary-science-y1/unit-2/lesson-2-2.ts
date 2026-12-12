@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, moonPhasesFigure, shadowFigure, soundFigure } from "../figures.ts";
 
 export const lesson112: Lesson = {
   id: "edps1-u2-lesson-2-2",
@@ -26,10 +27,12 @@ export const lesson112: Lesson = {
           {
             heading: "Light sources",
             body: "Light comes from sources: **sun**, **lamps**, **candles**, **fireflies**, **stars**. Some things make their own light (natural sources); others reflect light (moon reflects sunlight).",
+            figure: moonPhasesFigure({ caption: "Light sources" }),
           },
           {
             heading: "Seeing things",
             body: "We see objects when light bounces off them into our eyes. In the dark, we can't see because there's no light. Shadows are made when light is blocked.",
+            figure: shadowFigure({ lowSun: false, caption: "Seeing things" }),
           },
         ],
         keyFormulas: [
@@ -40,6 +43,7 @@ export const lesson112: Lesson = {
         workedExample: {
           problem: "Why can't we see in a dark room?",
           solution: "No light — light is needed to see objects.",
+          figure: acctTable(["Key point"], [["No light — light is needed to see objects."]], { caption: "Why can't we see in a dark room?" }),
         },
       },
       questions: [
@@ -194,10 +198,12 @@ export const lesson112: Lesson = {
           {
             heading: "Making sound",
             body: "Sound is made when things **vibrate** (move back and forth quickly). Plucking a guitar string, hitting a drum, or speaking all make vibrations that we hear as sound.",
+            figure: soundFigure({ caption: "Making sound" }),
           },
           {
             heading: "Loud and quiet",
             body: "Louder sounds have bigger vibrations. We can make sounds louder by: hitting harder, using bigger objects, or amplifying. Sound travels through air, water and solids.",
+            figure: soundFigure({ caption: "Loud and quiet" }),
           },
         ],
         keyFormulas: [
@@ -208,6 +214,7 @@ export const lesson112: Lesson = {
         workedExample: {
           problem: "Why does a drum make sound when hit?",
           solution: "Hitting makes the drum skin vibrate, creating sound.",
+          figure: soundFigure({ caption: "Why does a drum make sound when hit?" }),
         },
       },
       questions: [
@@ -349,6 +356,42 @@ export const lesson112: Lesson = {
             finalAnswer:
               "Sound travels through water so we can hear; light doesn't travel well through water so we can't see clearly",
             commonErrors: ["Incomplete comparison."],
+          },
+        },
+        {
+          id: "edps1-u2-so-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Light and Sound — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

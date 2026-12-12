@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { circuitFigure, dataGraph } from "../figures.ts";
 
 export const lesson312: Lesson = {
   id: "edps4-u3-lesson-3-2",
@@ -22,10 +23,12 @@ export const lesson312: Lesson = {
           {
             heading: "Complete circuit",
             body: "A **circuit** needs a power source (battery), wires, and a component (bulb/buzzer) all connected in a complete loop. Electricity flows from positive to negative terminal. If the loop is broken (switch open, wire cut), no current flows.",
+            figure: circuitFigure({ open: true, caption: "Complete circuit" }),
           },
           {
             heading: "Series circuits",
             body: "In a **series circuit**, components are in one path — if one bulb breaks, all go out. Adding more bulbs makes each dimmer (current shared). A **switch** opens/closes the circuit.",
+            figure: circuitFigure({ open: true, caption: "Series circuits" }),
           },
         ],
         keyFormulas: [
@@ -36,6 +39,7 @@ export const lesson312: Lesson = {
         workedExample: {
           problem: "Why does a bulb go out when you unscrew it?",
           solution: "Unscrewing breaks the circuit — current can't flow.",
+          figure: circuitFigure({ open: true, caption: "Why does a bulb go out when you unscrew it?" }),
         },
       },
       questions: [
@@ -181,10 +185,12 @@ export const lesson312: Lesson = {
           {
             heading: "Conductors",
             body: "**Conductors** allow electricity to flow: metals (copper, aluminium, iron), graphite, wet materials, humans (body conducts!). Used for wires, contacts, circuit components.",
+            figure: circuitFigure({ open: false, caption: "Conductors" }),
           },
           {
             heading: "Insulators",
             body: "**Insulators** block electricity: plastic, rubber, glass, wood, dry air. Used for wire coating, handles, plugs — keeping us safe from shocks.",
+            figure: circuitFigure({ open: false, caption: "Insulators" }),
           },
         ],
         keyFormulas: [
@@ -196,6 +202,7 @@ export const lesson312: Lesson = {
           problem: "Why are plug pins metal but the casing plastic?",
           solution:
             "Metal pins conduct electricity; plastic casing insulates to prevent shock.",
+          figure: circuitFigure({ open: false, caption: "Why are plug pins metal but the casing plastic?" }),
         },
       },
       questions: [
@@ -328,6 +335,43 @@ export const lesson312: Lesson = {
             finalAnswer:
               "Human body conducts electricity; touching live wires lets current flow through body causing burns/shock",
             commonErrors: ["No body conductivity."],
+          },
+        },
+        {
+          id: "edps4-u3-co-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Electricity: Circuits — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

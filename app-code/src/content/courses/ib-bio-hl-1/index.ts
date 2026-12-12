@@ -12,5 +12,10 @@ export const ibBioHl1: Course = {
   description:
     "Higher level extension only: additional higher level content covering DNA replication mechanisms, transcription and translation detail, gene expression regulation, respiration and photosynthesis in depth, population genetics, and biotechnology including PCR and genetic modification.",
   units: [unit1, unit2, unit3],
-  ib: { subject: "biology", level: "hl", year: 1, coreCourseIds: ["ib-bio-sl-1", "ib-bio-sl-2"] },
+  ib: {
+    subject: "biology",
+    level: "hl",
+    year: 1,
+    coreCourseIds: ["ib-bio-sl-1", "ib-bio-sl-2"],
+  },
 };

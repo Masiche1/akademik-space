@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, breakEvenGraph, compareTables } from "../figures.ts";
 
 export const lesson255: Lesson = {
   id: "cieibs-u1-lesson-1-5",
@@ -31,10 +32,37 @@ export const lesson255: Lesson = {
           {
             heading: "Revenue and costs",
             body: "Revenue = price × quantity sold. Fixed costs: rent, salaries, insurance — don't change with output. Variable costs: materials, labour per unit — change with output. Total costs = fixed + variable.",
+            figure: acctTable(
+              ["Cost type", "Changes with output?", "Examples"],
+              [
+                [
+                  "Fixed",
+                  "No — same every period",
+                  "Rent, salaries, insurance",
+                ],
+                [
+                  "Variable",
+                  "Yes — rises per unit",
+                  "Materials, hourly labour",
+                ],
+                ["Total cost", "Fixed + variable", "—"],
+              ],
+              {
+                caption:
+                  "Fixed costs are flat; variable costs slope upward with output.",
+              },
+            ),
           },
           {
             heading: "Profit and break-even",
             body: "Profit = revenue - total costs. Loss = total costs - revenue. Break-even point: revenue = total costs (no profit/loss). Formula: BEP (units) = fixed costs / (price - variable cost per unit).",
+            figure: breakEvenGraph({
+              fixed: 5000,
+              price: 10,
+              variable: 6,
+              caption:
+                "Revenue and total cost cross at the break-even point — beyond it, profit grows.",
+            }),
           },
         ],
         keyFormulas: [
@@ -51,6 +79,13 @@ export const lesson255: Lesson = {
             "Fixed costs = $5000, price = $10, variable cost = $6/unit. Find break-even point and profit at 2000 units.",
           solution:
             "BEP = 5000 / (10-6) = 1250 units. At 2000: Revenue = 2000×10 = $20000. Costs = 5000 + (2000×6) = $17000. Profit = $3000.",
+          figure: breakEvenGraph({
+            fixed: 5000,
+            price: 10,
+            variable: 6,
+            caption:
+              "BEP at 1,250 units; at 2,000 units the gap between the lines is \\$3,000 profit.",
+          }),
         },
       },
       questions: [
@@ -135,6 +170,12 @@ export const lesson255: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Fixed costs = $2000, price = $5, variable cost = $3. Find break-even point.",
+          figure: breakEvenGraph({
+            fixed: 2000,
+            price: 5,
+            variable: 3,
+            xmax: 3000,
+          }),
           response: {
             type: "open",
           },
@@ -301,6 +342,12 @@ export const lesson255: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Fixed costs = $4,000, price = $12, variable cost = $8 per unit. (a) Calculate the break-even point in units. (b) Calculate profit at 2,000 units.",
+          figure: breakEvenGraph({
+            fixed: 4000,
+            price: 12,
+            variable: 8,
+            xmax: 3000,
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -401,6 +448,12 @@ export const lesson255: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A business sells units at $10 each with variable cost of $6 per unit and fixed costs of $3,000. (a) Calculate the contribution per unit. (b) Calculate the break-even point.",
+          figure: breakEvenGraph({
+            fixed: 3000,
+            price: 10,
+            variable: 6,
+            xmax: 2000,
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -469,6 +522,12 @@ export const lesson255: Lesson = {
           difficulty: "core",
           totalMarks: 4,
           stem: "Fixed costs = $6,000, price = $15, variable cost = $9 per unit. (a) Calculate the break-even point. (b) Calculate profit at 1,500 units sold. Show all working.",
+          figure: breakEvenGraph({
+            fixed: 6000,
+            price: 15,
+            variable: 9,
+            xmax: 2500,
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -662,6 +721,74 @@ export const lesson255: Lesson = {
               },
             ],
             finalAnswer: "Revenue, costs, profit, break-even calculations.",
+          },
+        },
+        {
+          id: "cieibs-u1-fin-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A shop shows a profit of $8,000 for the year but its bank balance has fallen by $3,000. The owner is confused. Using the figure, explain how this can happen and give two possible causes.",
+          response: { type: "open" },
+          figure: compareTables(
+            {
+              title: "Profit",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["Measures", "Revenue − costs earned"],
+                ["Timing", "When sales are MADE"],
+                ["Credit sales", "Counted before cash arrives"],
+              ],
+            },
+            {
+              title: "Cash flow",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["Measures", "Actual money in/out"],
+                ["Timing", "When cash MOVES"],
+                ["Credit sales", "Counted when paid"],
+              ],
+            },
+            { caption: "Profit on paper ≠ cash in the bank." },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Profit vs cash flow",
+                statement: "Accrual profit can differ from cash movement.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Profit counts credit sales as revenue when earned, but customers may not have paid yet — receivables grew.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cause 1: large credit sales — revenue recognised but cash still owed by customers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cause 2: big one-off payments — e.g., buying stock or equipment, or loan repayments that don't appear in profit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The shop is profitable but illiquid — it may struggle to pay suppliers even while showing $8,000 profit.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Timing difference — profit is earned, cash moves later; causes: credit sales and capital/loan payments.",
+            commonErrors: [
+              "Claiming the accounts must be wrong — accruals legitimately differ from cash.",
+            ],
           },
         },
       ],

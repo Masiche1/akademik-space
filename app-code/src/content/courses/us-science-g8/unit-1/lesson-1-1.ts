@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, forceFigure } from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "s8-u1-lesson-1-1",
@@ -59,10 +60,12 @@ export const lesson11: Lesson = {
           {
             heading: "Speed and distance-time graphs",
             body: "**Speed** tells you how fast an object is moving.\n\n$$\\text{speed}=\\frac{\\text{distance}}{\\text{time}}$$\n\nSpeed is measured in meters per second ($\\text{m/s}$). On a **distance-time graph**, time is on the horizontal axis and distance on the vertical axis.\n\n- A **horizontal** line means the object is **stationary** (distance is not changing).\n- A **straight sloped** line means **constant speed**. The steeper the line, the faster the object.\n- A **curved** line means the speed is changing.\n\nThe slope (gradient) of the line equals the speed.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Speed and distance-time graphs" }),
           },
           {
             heading: "Balanced and unbalanced forces",
             body: "A force is a push or a pull, measured in newtons (N). Several forces can act on one object. The **net force** is their combined effect, with forces in opposite directions subtracting.\n\n- **Balanced forces:** net force is zero. A stationary object stays at rest. A moving object keeps moving at the same speed in a straight line.\n- **Unbalanced forces:** net force is not zero. The object speeds up, slows down, or changes direction.\n\nA car moving at a steady 20 m/s has the forward force from the engine balanced by friction and air resistance. Balanced forces do **not** mean there is no motion.",
+            figure: forceFigure({ forces: [{"name":"friction","direction":"left"},{"name":"push","direction":"right"},{"name":"pull","direction":"left"},{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "Balanced and unbalanced forces" }),
           },
         ],
         keyFormulas: [
@@ -86,6 +89,7 @@ export const lesson11: Lesson = {
             "A student walks 240 m in 200 s, stops for 60 s, then walks another 120 m in 100 s. Calculate her average speed for the whole trip.",
           solution:
             "Total distance $=240+120=360\\text{ m}$. Total time $=200+60+100=360\\text{ s}$ (the stop counts). Average speed $=\\dfrac{360}{360}=1\\text{ m/s}$.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A student walks 240 m in 200 s, stops for 60 s, then walks another 12…" }),
         },
       },
       questions: [
@@ -343,10 +347,12 @@ export const lesson11: Lesson = {
           {
             heading: "Newton's three laws",
             body: "- **First law (inertia):** An object at rest stays at rest, and an object in motion keeps moving at constant velocity, unless an unbalanced force acts on it.\n- **Second law:** The acceleration of an object depends on the net force on it and on its mass. A bigger net force gives a bigger acceleration. A bigger mass gives a smaller acceleration for the same force.\n- **Third law:** When object A pushes on object B, object B pushes back on A with an equal force in the opposite direction.\n\nThe two forces in a third-law pair act on **different objects**, so they never cancel each other out.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"}], blockLabel: "object", caption: "Newton's three laws" }),
           },
           {
             heading: "Calculating with F = ma",
             body: "The second law can be written as an equation.\n\n$$F=ma$$\n\n$F$ is the **net force** in newtons (N), $m$ is mass in kilograms (kg), and $a$ is acceleration in $\\text{m/s}^2$. Rearranged: $a=\\dfrac{F}{m}$ and $m=\\dfrac{F}{a}$.\n\nTo find net force, subtract opposing forces: a 2000 N forward force with a 500 N backward force gives a net force of 1500 N forward.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Calculating with F = ma" }),
           },
         ],
         keyFormulas: [
@@ -362,6 +368,7 @@ export const lesson11: Lesson = {
           problem:
             "A 5 kg cart is pushed with a net force of 20 N. Calculate its acceleration.",
           solution: "$a=\\dfrac{F}{m}=\\dfrac{20}{5}=4\\text{ m/s}^2$.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"}], blockLabel: "object", caption: "A 5 kg cart is pushed with a net force of 20 N. Calculate its acceler…" }),
         },
       },
       questions: [
@@ -625,6 +632,42 @@ export const lesson11: Lesson = {
             ],
             examinerNote:
               "(a) Allow 'every action has an equal and opposite reaction'. (b) Reject 'the forces cancel out'. (c) Allow ecf in (d) from a wrong method only if the same method is used.",
+          },
+        },
+        {
+          id: "s8-u1-newtons-laws-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Motion and Forces — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

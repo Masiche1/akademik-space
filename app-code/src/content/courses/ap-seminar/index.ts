@@ -9,7 +9,8 @@ export const apSeminar: Course = {
   shortTitle: "AP Seminar",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Academic inquiry, evidence evaluation, argumentation, and collaborative research methods for college readiness.",
+  description:
+    "Academic inquiry, evidence evaluation, argumentation, and collaborative research methods for college readiness.",
   units: [unit1, unit2, unit3],
   ap: { exam: "seminar" },
 };

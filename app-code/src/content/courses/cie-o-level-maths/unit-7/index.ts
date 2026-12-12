@@ -7,6 +7,7 @@ export const unit7: Unit = {
   id: "olm-u7",
   code: "7",
   title: "Probability",
-  description: "Basic probability, combined events, Venn diagrams, two-way tables and tree diagrams.",
+  description:
+    "Basic probability, combined events, Venn diagrams, two-way tables and tree diagrams.",
   lessons: [lesson71, lesson73, lesson74],
 };

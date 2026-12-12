@@ -16,6 +16,20 @@ export const unit1: Unit = {
   id: "apelit-u1",
   code: "1",
   title: "Reading Literature Closely",
-  description: "Close reading, figurative language, and how literary elements create meaning in prose and poetry.",
-  lessons: [lesson11, lesson12, lesson13, lesson14, lesson15, lesson16, lesson17, lesson18, lesson19, lesson110, lesson111, lesson112],
+  description:
+    "Close reading, figurative language, and how literary elements create meaning in prose and poetry.",
+  lessons: [
+    lesson11,
+    lesson12,
+    lesson13,
+    lesson14,
+    lesson15,
+    lesson16,
+    lesson17,
+    lesson18,
+    lesson19,
+    lesson110,
+    lesson111,
+    lesson112,
+  ],
 };

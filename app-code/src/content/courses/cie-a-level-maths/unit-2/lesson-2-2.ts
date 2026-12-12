@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { rightTriangleFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson122: Lesson = {
   id: "cial-m-u2-lesson-2-2",
@@ -43,6 +44,14 @@ export const lesson122: Lesson = {
           {
             heading: "The Pythagorean identity",
             body: "$\\sin^2\\theta + \\cos^2\\theta = 1$ holds for every angle. Rearranged: $\\sin^2\\theta = 1 - \\cos^2\\theta$ and $\\cos^2\\theta = 1 - \\sin^2\\theta$. If you know one ratio, find the others via this identity and the quadrant signs.",
+            figure: rightTriangleFigure({
+              angle: "$\\theta$",
+              hypotenuse: "$1$",
+              adjacent: "$\\cos\\theta$",
+              opposite: "$\\sin\\theta$",
+              caption:
+                "Right triangle with hypotenuse $1$: $\\sin\\theta=\\frac{\\text{opp}}{1}$, $\\cos\\theta=\\frac{\\text{adj}}{1}$, so $\\sin^2\\theta+\\cos^2\\theta=1$.",
+            }),
           },
           {
             heading: "The quotient identity",
@@ -73,6 +82,13 @@ export const lesson122: Lesson = {
             "Given $\\sin\\theta = \\frac{3}{5}$ and $\\theta$ is acute, find $\\cos\\theta$ and $\\tan\\theta$.",
           solution:
             "$\\cos^2\\theta = 1 - \\frac{9}{25} = \\frac{16}{25}$, acute so $\\cos\\theta = \\frac{4}{5}$. Then $\\tan\\theta = \\frac{3/5}{4/5} = \\frac{3}{4}$.",
+          figure: rightTriangleFigure({
+            angle: "$\\theta$",
+            hypotenuse: "$5$",
+            opposite: "$3$",
+            adjacent: "$4$",
+            caption: "The $3$-$4$-$5$ triangle behind $\\sin\\theta=\\frac35$.",
+          }),
         },
       },
       questions: [
@@ -326,7 +342,8 @@ export const lesson122: Lesson = {
               {
                 kind: "law",
                 name: "Quotient identity",
-                statement: "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$.",
+                statement:
+                  "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$.",
               },
             ],
             steps: [
@@ -348,9 +365,7 @@ export const lesson122: Lesson = {
           stem: "If $\\cos\\theta = \\frac{5}{13}$ and $\\theta$ is acute, find $\\sin\\theta$.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "sin theta", answer: 0.923, tolerance: 0.001 },
-            ],
+            parts: [{ label: "sin theta", answer: 0.923, tolerance: 0.001 }],
           },
           markscheme: {
             principles: [
@@ -389,7 +404,10 @@ export const lesson122: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "$\\tan\\theta = \\frac{\\cos\\theta}{\\sin\\theta}$" },
+              {
+                id: "a",
+                text: "$\\tan\\theta = \\frac{\\cos\\theta}{\\sin\\theta}$",
+              },
               { id: "b", text: "$\\sin^2\\theta - \\cos^2\\theta = 1$" },
               { id: "c", text: "$1 - \\tan^2\\theta = \\sec^2\\theta$" },
               { id: "d", text: "$1 + \\tan^2\\theta = \\sec^2\\theta$" },
@@ -450,7 +468,8 @@ export const lesson122: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$\\tan\\theta = \\frac{5/13}{12/13} = \\frac{5}{12}$.",
+                reasoning:
+                  "$\\tan\\theta = \\frac{5/13}{12/13} = \\frac{5}{12}$.",
                 working: "\\frac{5}{12}",
                 marks: 1,
                 markCode: "A",
@@ -467,9 +486,7 @@ export const lesson122: Lesson = {
           stem: "If $\\sin\\theta = -\\frac{5}{13}$ and $\\theta$ lies in the third quadrant, find $\\cos\\theta$.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "cos theta", answer: -0.923, tolerance: 0.001 },
-            ],
+            parts: [{ label: "cos theta", answer: -0.923, tolerance: 0.001 }],
           },
           markscheme: {
             principles: [
@@ -583,8 +600,7 @@ export const lesson122: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "LHS $= 1 - \\sin^2\\theta = \\cos^2\\theta$ = RHS.",
+            finalAnswer: "LHS $= 1 - \\sin^2\\theta = \\cos^2\\theta$ = RHS.",
             commonErrors: ["Sign error in expanding the product."],
           },
         },
@@ -622,9 +638,7 @@ export const lesson122: Lesson = {
               },
             ],
             finalAnswer: "$\\sin\\theta = \\frac{3}{5}$",
-            commonErrors: [
-              "Answering $\\frac{3}{4}$ — tan is not sin.",
-            ],
+            commonErrors: ["Answering $\\frac{3}{4}$ — tan is not sin."],
           },
         },
         {
@@ -653,7 +667,8 @@ export const lesson122: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\cot\\theta \\tan\\theta = \\frac{\\cos}{\\sin} \\times \\frac{\\sin}{\\cos} = 1$.",
+                reasoning:
+                  "$\\cot\\theta \\tan\\theta = \\frac{\\cos}{\\sin} \\times \\frac{\\sin}{\\cos} = 1$.",
                 working: "1",
                 marks: 1,
                 markCode: "M",
@@ -675,9 +690,7 @@ export const lesson122: Lesson = {
           stem: "If $\\sin\\theta = \\frac{7}{25}$ and $\\theta$ is acute, find $\\cos\\theta$.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "cos theta", answer: 0.96, tolerance: 0.001 },
-            ],
+            parts: [{ label: "cos theta", answer: 0.96, tolerance: 0.001 }],
           },
           markscheme: {
             principles: [
@@ -724,7 +737,8 @@ export const lesson122: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Replace numerator: $\\frac{\\sin^2\\theta}{\\sin\\theta}$.",
+                reasoning:
+                  "Replace numerator: $\\frac{\\sin^2\\theta}{\\sin\\theta}$.",
                 working: "\\frac{\\sin^2\\theta}{\\sin\\theta}",
                 marks: 1,
                 markCode: "M",
@@ -736,7 +750,8 @@ export const lesson122: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Check: $\\sin\\theta \\times \\sin\\theta = \\sin^2\\theta$.",
+                reasoning:
+                  "Check: $\\sin\\theta \\times \\sin\\theta = \\sin^2\\theta$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -815,7 +830,8 @@ export const lesson122: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$\\tan\\theta = \\frac{8/17}{15/17} = \\frac{8}{15}$.",
+                reasoning:
+                  "$\\tan\\theta = \\frac{8/17}{15/17} = \\frac{8}{15}$.",
                 working: "\\frac{8}{15}",
                 marks: 1,
                 markCode: "M",
@@ -843,7 +859,8 @@ export const lesson122: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "$1 - \\sin^2\\theta = \\cos^2\\theta$ by the Pythagorean identity.",
+                reasoning:
+                  "$1 - \\sin^2\\theta = \\cos^2\\theta$ by the Pythagorean identity.",
                 working: "\\cos^2\\theta",
                 marks: 1,
                 markCode: "M",
@@ -855,8 +872,53 @@ export const lesson122: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) sin²+cos²=1 (b) 15/17 (c) 8/15 (d) proved",
+            finalAnswer: "(a) sin²+cos²=1 (b) 15/17 (c) 8/15 (d) proved",
+          },
+        },
+        {
+          id: "cial-m-u2-id-q17",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The diagram shows a right-angled triangle. The hypotenuse is $13$ and the side opposite $\\theta$ is $5$. Find $\\cos\\theta$.",
+          figure: rightTriangleFigure({
+            angle: "$\\theta$",
+            hypotenuse: "$13$",
+            opposite: "$5$",
+            caption:
+              "Find the adjacent side, then $\\cos\\theta=\\frac{\\text{adj}}{\\text{hyp}}$.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{5}{13}$" },
+              { id: "b", text: "$\\frac{12}{13}$" },
+              { id: "c", text: "$\\frac{13}{12}$" },
+              { id: "d", text: "$\\frac{5}{12}$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "theorem",
+                name: "Pythagoras",
+                statement:
+                  "Adjacent $=\\sqrt{13^2-5^2}=12$; $\\cos\\theta=\\frac{\\text{adj}}{\\text{hyp}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Adjacent side $=\\sqrt{169-25}=12$, so $\\cos\\theta=\\frac{12}{13}$.",
+                working: "\\cos\\theta=\\frac{12}{13}",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "**(b)** $\\frac{12}{13}$",
+            commonErrors: [
+              "Answering $\\frac{5}{13}$ — that is $\\sin\\theta$, not $\\cos\\theta$.",
+            ],
           },
         },
       ],
@@ -871,6 +933,68 @@ export const lesson122: Lesson = {
           {
             heading: "Basic equations",
             body: "For $\\sin\\theta = k$: find the principal value $\\arcsin(k)$, then use quadrant signs. In $[0^\\circ, 360^\\circ)$: sine positive in Q1, Q2; cosine positive in Q1, Q4; tangent positive in Q1, Q3. General solutions add $360^\\circ k$.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-3.6, 3.6], y: [-1.2, 3.8] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "circle", center: [0, 0], r: 3 },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "O",
+                  labelOffset: [0.3, -0.4],
+                },
+                { t: "segment", from: [0, 0], to: [3, 0] },
+                { t: "segment", from: [0, 0], to: [2.6, 1.5] },
+                { t: "segment", from: [0, 0], to: [-2.6, 1.5] },
+                {
+                  t: "line",
+                  through: [
+                    [-3.4, 1.5],
+                    [3.4, 1.5],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "label",
+                  at: [0, 1.75],
+                  text: "$\\sin\\theta=\\frac12$",
+                  offset: [0, 0.2],
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [3, 0],
+                  to: [2.6, 1.5],
+                  radius: 0.8,
+                  label: "$\\theta$",
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [-2.6, 1.5],
+                  to: [3, 0],
+                  radius: 1.3,
+                  label: "$180^\\circ-\\theta$",
+                },
+                {
+                  t: "point",
+                  at: [2.6, 1.5],
+                  label: "P",
+                  labelOffset: [0.4, 0.3],
+                },
+                {
+                  t: "point",
+                  at: [-2.6, 1.5],
+                  label: "Q",
+                  labelOffset: [-1.1, 0.3],
+                },
+              ],
+              caption:
+                "On the unit circle, $\\sin\\theta$ is the $y$-coordinate: $\\sin\\theta=\\frac12$ at $\\theta=30^\\circ$ and $150^\\circ$.",
+            },
           },
           {
             heading: "Quadratic in trig functions",
@@ -896,6 +1020,46 @@ export const lesson122: Lesson = {
             "Solve $2\\sin\\theta - 1 = 0$ for $0^\\circ \\le \\theta < 360^\\circ$.",
           solution:
             "$\\sin\\theta = \\frac{1}{2}$. Principal $30^\\circ$; sine positive in Q1, Q2: $\\theta = 30^\\circ, 150^\\circ$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3.6, 3.6], y: [-1.2, 3.8] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 3 },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.4] },
+              { t: "segment", from: [0, 0], to: [3, 0] },
+              { t: "segment", from: [0, 0], to: [2.6, 1.5] },
+              { t: "segment", from: [0, 0], to: [-2.6, 1.5] },
+              {
+                t: "line",
+                through: [
+                  [-3.4, 1.5],
+                  [3.4, 1.5],
+                ],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [0, 1.75],
+                text: "$\\sin\\theta=\\frac12$",
+                offset: [0, 0.2],
+              },
+              {
+                t: "point",
+                at: [2.6, 1.5],
+                label: "$30^\\circ$",
+                labelOffset: [0.4, 0.3],
+              },
+              {
+                t: "point",
+                at: [-2.6, 1.5],
+                label: "$150^\\circ$",
+                labelOffset: [-1.9, 0.3],
+              },
+            ],
+            caption: "The two intersections in $[0^\\circ,360^\\circ)$.",
+          },
         },
       },
       questions: [
@@ -1161,7 +1325,8 @@ export const lesson122: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\cos\\theta = \\frac{1}{2}$: $60^\\circ$ and $300^\\circ$ — two solutions.",
+                reasoning:
+                  "$\\cos\\theta = \\frac{1}{2}$: $60^\\circ$ and $300^\\circ$ — two solutions.",
                 working: "60^\\circ, 300^\\circ",
                 marks: 1,
                 markCode: "M",
@@ -1191,13 +1356,13 @@ export const lesson122: Lesson = {
               {
                 kind: "law",
                 name: "Trig equation",
-                statement:
-                  "Principal $60^\\circ$; sine positive in Q1 and Q2.",
+                statement: "Principal $60^\\circ$; sine positive in Q1 and Q2.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\sin\\theta = \\frac{\\sqrt{3}}{2}$: principal $60^\\circ$; Q2 gives $120^\\circ$.",
+                reasoning:
+                  "$\\sin\\theta = \\frac{\\sqrt{3}}{2}$: principal $60^\\circ$; Q2 gives $120^\\circ$.",
                 working: "60^\\circ, 120^\\circ",
                 marks: 1,
                 markCode: "M",
@@ -1209,7 +1374,9 @@ export const lesson122: Lesson = {
               },
             ],
             finalAnswer: "$\\theta = 60^\\circ, 120^\\circ$",
-            commonErrors: ["Using $30^\\circ$ — $\\sin 30^\\circ = \\frac{1}{2}$."],
+            commonErrors: [
+              "Using $30^\\circ$ — $\\sin 30^\\circ = \\frac{1}{2}$.",
+            ],
           },
         },
         {
@@ -1232,7 +1399,8 @@ export const lesson122: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\sin 30^\\circ = \\frac{1}{2}$, so $\\arcsin(\\frac{1}{2}) = 30^\\circ$.",
+                reasoning:
+                  "$\\sin 30^\\circ = \\frac{1}{2}$, so $\\arcsin(\\frac{1}{2}) = 30^\\circ$.",
                 working: "30^\\circ",
                 marks: 1,
                 markCode: "M",
@@ -1259,7 +1427,8 @@ export const lesson122: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\cos\\theta = \\frac{1}{2}$: $60^\\circ$ and $300^\\circ$.",
+                reasoning:
+                  "$\\cos\\theta = \\frac{1}{2}$: $60^\\circ$ and $300^\\circ$.",
                 working: "60^\\circ, 300^\\circ",
                 marks: 1,
                 markCode: "M",
@@ -1271,7 +1440,9 @@ export const lesson122: Lesson = {
               },
             ],
             finalAnswer: "$\\theta = 60^\\circ, 300^\\circ$",
-            commonErrors: ["Giving $60^\\circ$ and $120^\\circ$ — that's sine's pattern."],
+            commonErrors: [
+              "Giving $60^\\circ$ and $120^\\circ$ — that's sine's pattern.",
+            ],
           },
         },
         {
@@ -1300,7 +1471,8 @@ export const lesson122: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\tan\\theta = \\sqrt{3}$: $60^\\circ$; add period $180^\\circ$: $240^\\circ$.",
+                reasoning:
+                  "$\\tan\\theta = \\sqrt{3}$: $60^\\circ$; add period $180^\\circ$: $240^\\circ$.",
                 working: "60^\\circ, 240^\\circ",
                 marks: 1,
                 markCode: "M",
@@ -1338,7 +1510,8 @@ export const lesson122: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Principal magnitude $30^\\circ$; sine negative in Q3, Q4.",
+                reasoning:
+                  "Principal magnitude $30^\\circ$; sine negative in Q3, Q4.",
                 working: "Q3, Q4",
                 marks: 1,
                 markCode: "M",
@@ -1428,7 +1601,8 @@ export const lesson122: Lesson = {
               {
                 kind: "law",
                 name: "Trig equation",
-                statement: "$\\sin\\theta = 1$ only at the maximum $\\frac{\\pi}{2}$.",
+                statement:
+                  "$\\sin\\theta = 1$ only at the maximum $\\frac{\\pi}{2}$.",
               },
             ],
             steps: [
@@ -1440,7 +1614,9 @@ export const lesson122: Lesson = {
               },
             ],
             finalAnswer: "One solution: $\\frac{\\pi}{2}$",
-            commonErrors: ["Expecting two solutions like $\\sin\\theta = \\frac{1}{2}$."],
+            commonErrors: [
+              "Expecting two solutions like $\\sin\\theta = \\frac{1}{2}$.",
+            ],
           },
         },
         {
@@ -1460,7 +1636,8 @@ export const lesson122: Lesson = {
               {
                 kind: "law",
                 name: "Trig equation",
-                statement: "Tangent has period $\\pi$ — solutions repeat every $\\pi$.",
+                statement:
+                  "Tangent has period $\\pi$ — solutions repeat every $\\pi$.",
               },
             ],
             steps: [
@@ -1471,13 +1648,15 @@ export const lesson122: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Add $\\pi$: $\\frac{\\pi}{4} + \\pi = \\frac{5\\pi}{4}$.",
+                reasoning:
+                  "Add $\\pi$: $\\frac{\\pi}{4} + \\pi = \\frac{5\\pi}{4}$.",
                 working: "\\frac{5\\pi}{4}",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Both in range; $\\frac{\\pi}{4} \\approx 0.785$, $\\frac{5\\pi}{4} \\approx 3.93$.",
+                reasoning:
+                  "Both in range; $\\frac{\\pi}{4} \\approx 0.785$, $\\frac{5\\pi}{4} \\approx 3.93$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1525,7 +1704,9 @@ export const lesson122: Lesson = {
               },
             ],
             finalAnswer: "Three solutions: $0^\\circ, 90^\\circ, 180^\\circ$",
-            commonErrors: ["Missing $\\theta = 0^\\circ$ since $0$ is in the range."],
+            commonErrors: [
+              "Missing $\\theta = 0^\\circ$ since $0$ is in the range.",
+            ],
           },
         },
         {
@@ -1536,12 +1717,14 @@ export const lesson122: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Solve $\\sin\\theta = \\frac{\\sqrt{2}}{2}$ in $[0^\\circ, 360^\\circ)$.",
+              prompt:
+                "Solve $\\sin\\theta = \\frac{\\sqrt{2}}{2}$ in $[0^\\circ, 360^\\circ)$.",
               marks: 2,
             },
             {
               label: "b",
-              prompt: "Solve $\\cos\\theta = -\\frac{1}{2}$ in $[0^\\circ, 360^\\circ)$.",
+              prompt:
+                "Solve $\\cos\\theta = -\\frac{1}{2}$ in $[0^\\circ, 360^\\circ)$.",
               marks: 2,
             },
             {
@@ -1562,7 +1745,8 @@ export const lesson122: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "$\\sin\\theta = \\frac{\\sqrt{2}}{2}$: $45^\\circ, 135^\\circ$.",
+                reasoning:
+                  "$\\sin\\theta = \\frac{\\sqrt{2}}{2}$: $45^\\circ, 135^\\circ$.",
                 working: "45,135",
                 marks: 1,
                 markCode: "M",
@@ -1575,7 +1759,8 @@ export const lesson122: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$\\cos\\theta = -\\frac{1}{2}$: negative in Q2, Q3: $120^\\circ, 240^\\circ$.",
+                reasoning:
+                  "$\\cos\\theta = -\\frac{1}{2}$: negative in Q2, Q3: $120^\\circ, 240^\\circ$.",
                 working: "120,240",
                 marks: 1,
                 markCode: "M",
@@ -1588,7 +1773,8 @@ export const lesson122: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$\\tan\\theta = -1$: negative in Q2, Q4: $135^\\circ, 315^\\circ$.",
+                reasoning:
+                  "$\\tan\\theta = -1$: negative in Q2, Q4: $135^\\circ, 315^\\circ$.",
                 working: "135,315",
                 marks: 1,
                 markCode: "M",
@@ -1617,7 +1803,8 @@ export const lesson122: Lesson = {
             },
             {
               label: "b",
-              prompt: "Solve $\\cos\\theta = \\frac{\\sqrt{3}}{2}$ in $[0^\\circ, 360^\\circ)$.",
+              prompt:
+                "Solve $\\cos\\theta = \\frac{\\sqrt{3}}{2}$ in $[0^\\circ, 360^\\circ)$.",
               marks: 2,
             },
             {
@@ -1664,7 +1851,8 @@ export const lesson122: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$\\cos\\theta = \\frac{\\sqrt{3}}{2}$: $30^\\circ, 330^\\circ$.",
+                reasoning:
+                  "$\\cos\\theta = \\frac{\\sqrt{3}}{2}$: $30^\\circ, 330^\\circ$.",
                 working: "30,330",
                 marks: 1,
                 markCode: "M",
@@ -1677,7 +1865,8 @@ export const lesson122: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Factor: $(2\\sin\\theta + 1)(\\sin\\theta - 1) = 0$.",
+                reasoning:
+                  "Factor: $(2\\sin\\theta + 1)(\\sin\\theta - 1) = 0$.",
                 working: "\\text{factor}",
                 marks: 1,
                 markCode: "M",
@@ -1691,14 +1880,16 @@ export const lesson122: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$\\theta = \\frac{\\pi}{2}, \\frac{7\\pi}{6}, \\frac{11\\pi}{6}$.",
+                reasoning:
+                  "$\\theta = \\frac{\\pi}{2}, \\frac{7\\pi}{6}, \\frac{11\\pi}{6}$.",
                 working: "\\theta \\text{ values}",
                 marks: 1,
                 markCode: "A",
               },
               {
                 part: "d",
-                reasoning: "$\\tan\\theta = \\pm\\sqrt{3}$: $\\frac{\\pi}{3}, \\frac{2\\pi}{3}, \\frac{4\\pi}{3}, \\frac{5\\pi}{3}$.",
+                reasoning:
+                  "$\\tan\\theta = \\pm\\sqrt{3}$: $\\frac{\\pi}{3}, \\frac{2\\pi}{3}, \\frac{4\\pi}{3}, \\frac{5\\pi}{3}$.",
                 working: "4 \\text{ solutions}",
                 marks: 1,
                 markCode: "M",
@@ -1712,6 +1903,103 @@ export const lesson122: Lesson = {
             ],
             finalAnswer:
               "(a) 30°,150° (b) 30°,330° (c) π/2,7π/6,11π/6 (d) π/3,2π/3,4π/3,5π/3",
+          },
+        },
+        {
+          id: "cial-m-u2-te-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows the unit circle and the line $y = \\frac{1}{2}$. The intersection points give the solutions of $\\sin\\theta = \\frac{1}{2}$. Write down the two values of $\\theta$ in degrees, where $0^\\circ \\le \\theta < 360^\\circ$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3.6, 3.6], y: [-1.2, 3.8] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 3 },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.4] },
+              { t: "segment", from: [0, 0], to: [3, 0] },
+              {
+                t: "line",
+                through: [
+                  [-3.4, 1.5],
+                  [3.4, 1.5],
+                ],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [0, 1.75],
+                text: "$y=\\frac12$",
+                offset: [0, 0.2],
+              },
+              {
+                t: "point",
+                at: [2.6, 1.5],
+                label: "P",
+                labelOffset: [0.4, 0.3],
+              },
+              {
+                t: "point",
+                at: [-2.6, 1.5],
+                label: "Q",
+                labelOffset: [-1.1, 0.3],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [3, 0],
+                to: [2.6, 1.5],
+                radius: 0.9,
+                label: "$\\theta_1$",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [-2.6, 1.5],
+                to: [3, 0],
+                radius: 1.4,
+                label: "$\\theta_2$",
+              },
+            ],
+            caption: "Read $\\theta_1$ and $\\theta_2$ from the unit circle.",
+          },
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "theta_1", answer: 30, unit: "degrees" },
+              { label: "theta_2", answer: 150, unit: "degrees" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Unit circle",
+                statement:
+                  "On the unit circle $\\sin\\theta$ is the $y$-coordinate; $y=\\frac12$ meets the circle at $30^\\circ$ and $150^\\circ$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the two intersection angles from the diagram.",
+                working: "\\theta_1=30^\\circ,\\ \\theta_2=150^\\circ",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check: $\\sin30^\\circ=\\frac12$ and $\\sin150^\\circ=\\frac12$.",
+                working: "\\sin\\theta=\\frac12",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$30^\\circ$ and $150^\\circ$",
+            commonErrors: [
+              "Missing $150^\\circ$ — sine is also positive in Q2.",
+            ],
           },
         },
       ],

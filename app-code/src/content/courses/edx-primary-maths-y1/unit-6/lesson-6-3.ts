@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure, fractionBarFigure } from "../figures.ts";
 
 export const lesson63: Lesson = {
   id: "edpm1-u6-lesson-6-3",
@@ -37,6 +38,10 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore time, money and simple problems as part of shape, measure and real-life problems. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: clockFigure(3, 0, {
+              caption:
+                "Time is read from an analogue clock: the short hour hand and the long minute hand.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -198,6 +203,46 @@ export const lesson63: Lesson = {
             finalAnswer: "**(a)** 4",
           },
         },
+        {
+          id: "edpm1-u6-l3c1q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The clock shows the time. What time is it?",
+          figure: clockFigure(3, 0, {
+            caption:
+              "The minute hand points to 12 and the hour hand points to 3.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "3:00" },
+              { id: "b", text: "12:15" },
+              { id: "c", text: "3:30" },
+              { id: "d", text: "6:00" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Reading a clock",
+                statement:
+                  "Minute hand on 12 means o'clock; hour hand on 3 means 3 o'clock.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The minute hand is on 12, so it is o'clock. The hour hand points to 3, so the time is 3:00.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 3:00",
+            commonErrors: ["Swapping the hands and reading 12:15."],
+          },
+        },
       ],
     },
     {
@@ -209,6 +254,10 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore time, money and simple problems as part of shape, measure and real-life problems. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: clockFigure(3, 0, {
+              caption:
+                "Time is read from an analogue clock: the short hour hand and the long minute hand.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -373,6 +422,48 @@ export const lesson63: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Put it in order",
+          },
+        },
+        {
+          id: "edpm1-u6-l3c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The diagram shows a fraction bar. What fraction of the bar is shaded?",
+          figure: fractionBarFigure({
+            parts: 4,
+            shaded: 1,
+            caption: "The bar is split into 4 equal parts.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/2" },
+              { id: "b", text: "3/4" },
+              { id: "c", text: "1/4" },
+              { id: "d", text: "2/4" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction",
+                statement: "Count equal parts shaded out of all equal parts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "4 equal parts in total and 1 part is shaded, so the fraction is 1/4.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 1/4",
+            commonErrors: [
+              "Counting the unshaded parts instead of the shaded ones.",
+            ],
           },
         },
       ],

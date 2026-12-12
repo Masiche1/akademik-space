@@ -32,11 +32,17 @@ export const lesson25: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Characters", statement: "Traits + feelings + compare + message = understanding characters and stories." },
+          {
+            name: "Characters",
+            statement:
+              "Traits + feelings + compare + message = understanding characters and stories.",
+          },
         ],
         workedExample: {
-          problem: "Compare two characters' feelings and say the story's message.",
-          solution: "Character A feels happy (because X); Character B feels sad (because Y); message: be kind.",
+          problem:
+            "Compare two characters' feelings and say the story's message.",
+          solution:
+            "Character A feels happy (because X); Character B feels sad (because Y); message: be kind.",
         },
       },
       questions: [
@@ -46,47 +52,45 @@ export const lesson25: Lesson = {
           totalMarks: 1,
           stem: "Understanding characters includes...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only names"
-                    },
-                    {
-                              "id": "b",
-                              "text": "traits, feelings, comparing, messages"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only sizes"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only colors"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only names",
+              },
+              {
+                id: "b",
+                text: "traits, feelings, comparing, messages",
+              },
+              {
+                id: "c",
+                text: "only sizes",
+              },
+              {
+                id: "d",
+                text: "only colors",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "All character skills."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All character skills.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**all character skills**",
-          "commonErrors": [
-                    "Lists one skill."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "All character skills.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All character skills.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**all character skills**",
+            commonErrors: ["Lists one skill."],
+          },
         },
         {
           id: "ela0-u2-characters-review-q2",
@@ -94,46 +98,38 @@ export const lesson25: Lesson = {
           totalMarks: 1,
           stem: "Pick a story. Tell how the main character feels (with 'because'), compare them to another character, and say the message.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "Characters",
-                                                  "Feeling + compare + message."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "Characters",
-                                                  "Feeling + compare + message."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Does all three.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Feels happy because X; different from Y because Z; message: share.'**"
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: [
+                  ["skill", "Characters", "Feeling + compare + message."],
+                ],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [
+                  ["skill", "Characters", "Feeling + compare + message."],
+                ],
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Does all three.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Feels happy because X; different from Y because Z; message: share.'**",
+            ],
+          },
         },
         {
           id: "ela0-u2-characters-review-q3",
@@ -141,47 +137,45 @@ export const lesson25: Lesson = {
           totalMarks: 1,
           stem: "A 'trait' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a feeling"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a quality of a character"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a place"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a thing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a feeling",
+              },
+              {
+                id: "b",
+                text: "a quality of a character",
+              },
+              {
+                id: "c",
+                text: "a place",
+              },
+              {
+                id: "d",
+                text: "a thing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Trait = character quality."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Trait = character quality.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**character quality**",
-          "commonErrors": [
-                    "Confuses with feeling."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Trait = character quality.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Trait = character quality.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**character quality**",
+            commonErrors: ["Confuses with feeling."],
+          },
         },
         {
           id: "ela0-u2-characters-review-q4",
@@ -189,239 +183,237 @@ export const lesson25: Lesson = {
           totalMarks: 1,
           stem: "To explain a character's feeling, use...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "'and'"
-                    },
-                    {
-                              "id": "b",
-                              "text": "'because' + reason"
-                    },
-                    {
-                              "id": "c",
-                              "text": "'but' only"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nothing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "'and'",
+              },
+              {
+                id: "b",
+                text: "'because' + reason",
+              },
+              {
+                id: "c",
+                text: "'but' only",
+              },
+              {
+                id: "d",
+                text: "nothing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "'Because' introduces the reason for a feeling."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Because' introduces the reason for a feeling.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**because + reason**",
-          "commonErrors": [
-                    "No reason given."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "'Because' introduces the reason for a feeling.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Because' introduces the reason for a feeling.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**because + reason**",
+            commonErrors: ["No reason given."],
+          },
         },
         {
           id: "ela0-u2-characters-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Character\" mean?",
+          stem: 'What does the word "Character" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Same and different."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Person or animal in story."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Emotion."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Gives reason."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Same and different.",
+              },
+              {
+                id: "b",
+                text: "Person or animal in story.",
+              },
+              {
+                id: "c",
+                text: "Emotion.",
+              },
+              {
+                id: "d",
+                text: "Gives reason.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Character\" means Person or animal in story."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Character\" means Person or animal in story.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Character** = Person or animal in story.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Character" means Person or animal in story.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Character" means Person or animal in story.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Character** = Person or animal in story.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela0-u2-characters-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Compare\" mean?",
+          stem: 'What does the word "Compare" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Emotion."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Gives reason."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What story teaches."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Same and different."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Emotion.",
+              },
+              {
+                id: "b",
+                text: "Gives reason.",
+              },
+              {
+                id: "c",
+                text: "What story teaches.",
+              },
+              {
+                id: "d",
+                text: "Same and different.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Compare\" means Same and different."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Compare\" means Same and different.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Compare** = Same and different.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Compare" means Same and different.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Compare" means Same and different.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Compare** = Same and different.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela0-u2-characters-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Feeling\" mean?",
+          stem: 'What does the word "Feeling" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Gives reason."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Emotion."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What story teaches."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What we learn."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Gives reason.",
+              },
+              {
+                id: "b",
+                text: "Emotion.",
+              },
+              {
+                id: "c",
+                text: "What story teaches.",
+              },
+              {
+                id: "d",
+                text: "What we learn.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Feeling\" means Emotion."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Feeling\" means Emotion.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Feeling** = Emotion.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Feeling" means Emotion.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Feeling" means Emotion.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Feeling** = Emotion.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela0-u2-characters-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Because\" mean?",
+          stem: 'What does the word "Because" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "What story teaches."
-                    },
-                    {
-                              "id": "b",
-                              "text": "What we learn."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Character quality."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Gives reason."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "What story teaches.",
+              },
+              {
+                id: "b",
+                text: "What we learn.",
+              },
+              {
+                id: "c",
+                text: "Character quality.",
+              },
+              {
+                id: "d",
+                text: "Gives reason.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Because\" means Gives reason."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Because\" means Gives reason.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Because** = Gives reason.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Because" means Gives reason.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Because" means Gives reason.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Because** = Gives reason.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

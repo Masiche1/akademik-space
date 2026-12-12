@@ -392,8 +392,7 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(b) Who tells the story and from what perspective.",
+            finalAnswer: "(b) Who tells the story and from what perspective.",
             commonErrors: [
               "Treating narrative voice as the plot rather than the telling.",
             ],
@@ -433,8 +432,7 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(b) Shifts in tone, subject or attitude.",
+            finalAnswer: "(b) Shifts in tone, subject or attitude.",
             commonErrors: [
               "Looking for turning points only in the plot, not in tone or structure.",
             ],
@@ -478,11 +476,8 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(b) Ends with punctuation and completes a thought.",
-            commonErrors: [
-              "Confusing end-stopped lines with enjambed lines.",
-            ],
+            finalAnswer: "(b) Ends with punctuation and completes a thought.",
+            commonErrors: ["Confusing end-stopped lines with enjambed lines."],
           },
         },
         {
@@ -522,9 +517,7 @@ export const lesson13: Lesson = {
             ],
             finalAnswer:
               "(b) Rhythmic and sound patterns such as metre, rhyme and alliteration.",
-            commonErrors: [
-              "Thinking prosody means the poem's subject matter.",
-            ],
+            commonErrors: ["Thinking prosody means the poem's subject matter."],
           },
         },
         {
@@ -638,9 +631,7 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "14",
-            commonErrors: [
-              "Confusing sonnet line count with stanza count.",
-            ],
+            commonErrors: ["Confusing sonnet line count with stanza count."],
           },
         },
         {
@@ -651,7 +642,8 @@ export const lesson13: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "How many lines are in the octave of a Petrarchan sonnet?",
+              prompt:
+                "How many lines are in the octave of a Petrarchan sonnet?",
               marks: 1,
             },
             {
@@ -709,7 +701,8 @@ export const lesson13: Lesson = {
               {
                 kind: "skill",
                 name: "Form analysis",
-                statement: "Form shapes meaning — the poem's shape mirrors its argument.",
+                statement:
+                  "Form shapes meaning — the poem's shape mirrors its argument.",
               },
             ],
             steps: [
@@ -753,8 +746,7 @@ export const lesson13: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Explain how you would analyse the poem's use of sound.",
+              prompt: "Explain how you would analyse the poem's use of sound.",
               marks: 3,
             },
           ],

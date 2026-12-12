@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Comprehension, Grammar and Story Writing",
   description:
     "Year 2 extension: inference, prediction, non-fiction and comparing texts; verbs, tenses, punctuation, nouns and adjectives; recounts, story writing with dialogue, proofreading and editing.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

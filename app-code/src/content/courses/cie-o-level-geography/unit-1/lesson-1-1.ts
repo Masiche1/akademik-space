@@ -568,7 +568,11 @@ export const lesson11: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Any two valid situations.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Any two valid situations.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Correctly explained.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "E.g. gentler gradient, inside bends, mouth.",
@@ -584,8 +588,16 @@ export const lesson11: Lesson = {
             { label: "a", prompt: "Define deposition.", marks: 1 },
             { label: "b", prompt: "Name two erosion types.", marks: 1 },
             { label: "c", prompt: "Three types of load?", marks: 2 },
-            { label: "d", prompt: "Why does deposition occur at a river mouth?", marks: 2 },
-            { label: "e", prompt: "How does energy change along a river?", marks: 3 },
+            {
+              label: "d",
+              prompt: "Why does deposition occur at a river mouth?",
+              marks: 2,
+            },
+            {
+              label: "e",
+              prompt: "How does energy change along a river?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -603,7 +615,12 @@ export const lesson11: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { part: "b", reasoning: "Any two types.", marks: 1, markCode: "AO1" },
+              {
+                part: "b",
+                reasoning: "Any two types.",
+                marks: 1,
+                markCode: "AO1",
+              },
               {
                 part: "c",
                 reasoning: "Dissolved/suspended/bed.",
@@ -1043,7 +1060,8 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Delta types",
-                statement: "Arcuate=Nile, cuspate=Tiber, bird's foot=Mississippi.",
+                statement:
+                  "Arcuate=Nile, cuspate=Tiber, bird's foot=Mississippi.",
               },
             ],
             steps: [
@@ -1204,7 +1222,11 @@ export const lesson11: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Any two valid landforms.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Any two valid landforms.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Correctly identified.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "E.g. meander, oxbow lake, interlocking spurs.",

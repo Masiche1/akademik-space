@@ -12,17 +12,30 @@ export const lesson12: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "Implied meaning", definition: "What a text suggests without stating it directly." },
-    { term: "Inference", definition: "A conclusion drawn from evidence in the text." },
+    {
+      term: "Implied meaning",
+      definition: "What a text suggests without stating it directly.",
+    },
+    {
+      term: "Inference",
+      definition: "A conclusion drawn from evidence in the text.",
+    },
     { term: "Tone", definition: "The writer's attitude towards the subject." },
-    { term: "Conclusion", definition: "What the writer wants you to take away from the text." },
-    { term: "Nuance", definition: "A subtle difference in meaning or feeling." },
+    {
+      term: "Conclusion",
+      definition: "What the writer wants you to take away from the text.",
+    },
+    {
+      term: "Nuance",
+      definition: "A subtle difference in meaning or feeling.",
+    },
   ],
   concepts: [
     {
       id: "mla4-u1-implied-meaning",
       title: "Inferring implied meaning",
-      skill: "Read between the lines: identify what a text implies about attitudes, relationships and conclusions.",
+      skill:
+        "Read between the lines: identify what a text implies about attitudes, relationships and conclusions.",
       lesson: {
         sections: [
           {
@@ -39,11 +52,16 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Inference sources", statement: "Word choice + emphasis + omission + final paragraph" },
+          {
+            name: "Inference sources",
+            statement: "Word choice + emphasis + omission + final paragraph",
+          },
         ],
         workedExample: {
-          problem: "Text ends: 'Some say the new policy will fail. Only time will tell.' What is implied about the writer's confidence?",
-          solution: "The writer is sceptical — 'only time will tell' suggests doubt about success without saying 'I think it will fail'.",
+          problem:
+            "Text ends: 'Some say the new policy will fail. Only time will tell.' What is implied about the writer's confidence?",
+          solution:
+            "The writer is sceptical — 'only time will tell' suggests doubt about success without saying 'I think it will fail'.",
         },
       },
       questions: [
@@ -55,7 +73,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "What a text suggests without stating it directly" },
+              {
+                id: "a",
+                text: "What a text suggests without stating it directly",
+              },
               { id: "b", text: "A direct quote" },
               { id: "c", text: "The title of a text" },
               { id: "d", text: "The literal meaning of words" },
@@ -64,12 +85,23 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Implied meaning", statement: "Suggested but not stated directly." },
+              {
+                kind: "definition",
+                name: "Implied meaning",
+                statement: "Suggested but not stated directly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — implied = suggested, not stated.", working: "suggested not stated", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — implied = suggested, not stated.",
+                working: "suggested not stated",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** What a text suggests without stating it directly",
+            finalAnswer:
+              "**(a)** What a text suggests without stating it directly",
             commonErrors: ["Confusing with literal meaning."],
             examinerNote: "B1 for (b).",
           },
@@ -88,15 +120,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inference from details", statement: "Locked gates + covered equipment + vague sign = delayed opening." },
+              {
+                kind: "skill",
+                name: "Inference from details",
+                statement:
+                  "Locked gates + covered equipment + vague sign = delayed opening.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — implies the opening is delayed/postponed.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — evidence: gates still locked, equipment covered.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'Opening soon' with no date reinforces vagueness/delay.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — implies the opening is delayed/postponed.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — evidence: gates still locked, equipment covered.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'Opening soon' with no date reinforces vagueness/delay.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Opening is delayed — gates locked, equipment covered, vague 'soon'.",
-            commonErrors: ["Saying it 'will open soon' literally — the implication is delay."],
+            finalAnswer:
+              "Opening is delayed — gates locked, equipment covered, vague 'soon'.",
+            commonErrors: [
+              "Saying it 'will open soon' literally — the implication is delay.",
+            ],
             examinerNote: "Must cite evidence.",
           },
         },
@@ -114,15 +169,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Balanced attitude inference", statement: "Positive technical praise + negative emotional response = mixed but ultimately negative." },
+              {
+                kind: "skill",
+                name: "Balanced attitude inference",
+                statement:
+                  "Positive technical praise + negative emotional response = mixed but ultimately negative.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — attitude: mixed but ultimately negative (checked time = bored).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — positive: impressive visuals, powerful score.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — negative: hollow story, characters not alive, bored.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation shows how contrast builds the attitude.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — attitude: mixed but ultimately negative (checked time = bored).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — positive: impressive visuals, powerful score.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — negative: hollow story, characters not alive, bored.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation shows how contrast builds the attitude.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Mixed but negative — praises visuals/music but criticises story; boredom confirms it.",
+            finalAnswer:
+              "Mixed but negative — praises visuals/music but criticises story; boredom confirms it.",
             commonErrors: ["Calling it purely positive or purely negative."],
             examinerNote: "Must recognise the contrast structure.",
           },
@@ -139,28 +220,101 @@ export const lesson12: Lesson = {
           },
           stem: "Read the letter and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the writer's main concern?", marks: 1 },
-            { label: "b", prompt: "What argument does the writer use against the council's position?", marks: 2 },
-            { label: "c", prompt: "What does 'false economy' imply?", marks: 2 },
-            { label: "d", prompt: "What action does the writer want readers to take?", marks: 1 },
-            { label: "e", prompt: "Write one sentence describing the writer's tone.", marks: 2 },
+            {
+              label: "a",
+              prompt: "What is the writer's main concern?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "What argument does the writer use against the council's position?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What does 'false economy' imply?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "What action does the writer want readers to take?",
+              marks: 1,
+            },
+            {
+              label: "e",
+              prompt: "Write one sentence describing the writer's tone.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter analysis", statement: "Extract concern, argument, implied meaning, action, tone." },
+              {
+                kind: "skill",
+                name: "Letter analysis",
+                statement:
+                  "Extract concern, argument, implied meaning, action, tone.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — library closure is the concern.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'false economy' argument: saving money now loses community value.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — counter-argument clearly stated.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'false economy' implies the savings are not worth the loss.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — implied meaning explained.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — sign the petition.", marks: 1, markCode: "B" },
-              { part: "e", reasoning: "Criterion B: Reading — tone: urgent, concerned, persuasive.", marks: 1, markCode: "B" },
-              { part: "e", reasoning: "Criterion D: Writing — tone described accurately in one sentence.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — library closure is the concern.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'false economy' argument: saving money now loses community value.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — counter-argument clearly stated.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'false economy' implies the savings are not worth the loss.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — implied meaning explained.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion B: Reading — sign the petition.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "Criterion B: Reading — tone: urgent, concerned, persuasive.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "Criterion D: Writing — tone described accurately in one sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) library closure (b) false economy/community value (c) savings not worth loss (d) sign petition (e) urgent/concerned.",
+            finalAnswer:
+              "(a) library closure (b) false economy/community value (c) savings not worth loss (d) sign petition (e) urgent/concerned.",
             commonErrors: ["Missing the implied meaning of 'false economy'."],
             examinerNote: "(c) must be an inference, not literal.",
           },
@@ -174,7 +328,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "To skip difficult words" },
-              { id: "b", text: "To find meaning that is suggested but not stated" },
+              {
+                id: "b",
+                text: "To find meaning that is suggested but not stated",
+              },
               { id: "c", text: "To translate the text" },
               { id: "d", text: "To read the last paragraph only" },
             ],
@@ -182,12 +339,23 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Reading between the lines", statement: "Inferring implied meaning." },
+              {
+                kind: "definition",
+                name: "Reading between the lines",
+                statement: "Inferring implied meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — implied meaning = suggested, not stated.", working: "implied", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — implied meaning = suggested, not stated.",
+                working: "implied",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** To find meaning that is suggested but not stated",
+            finalAnswer:
+              "**(b)** To find meaning that is suggested but not stated",
             commonErrors: ["Thinking it means skipping text."],
             examinerNote: "B1 for (b).",
           },
@@ -209,13 +377,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inference from action", statement: "Body language implies emotion." },
+              {
+                kind: "skill",
+                name: "Inference from action",
+                statement: "Body language implies emotion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — sighing + staring out = sadness/worry, implied not stated.", working: "sad", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — sighing + staring out = sadness/worry, implied not stated.",
+                working: "sad",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** They are sad or worried",
-            commonErrors: ["Choosing literal actions instead of implied feeling."],
+            commonErrors: [
+              "Choosing literal actions instead of implied feeling.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -233,14 +413,32 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inference from details", statement: "Dark windows + painted sign + absent owner = closed permanently." },
+              {
+                kind: "skill",
+                name: "Inference from details",
+                statement:
+                  "Dark windows + painted sign + absent owner = closed permanently.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — implies the shop has closed, possibly permanently.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — evidence: dark windows, painted sign, owner absent for weeks.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — implies the shop has closed, possibly permanently.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — evidence: dark windows, painted sign, owner absent for weeks.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "The shop has closed (possibly permanently) — dark windows, painted sign, owner gone.",
-            commonErrors: ["Saying it is 'closed today' — the implication is longer-term."],
+            finalAnswer:
+              "The shop has closed (possibly permanently) — dark windows, painted sign, owner gone.",
+            commonErrors: [
+              "Saying it is 'closed today' — the implication is longer-term.",
+            ],
             examinerNote: "Evidence must support the inference.",
           },
         },
@@ -257,16 +455,24 @@ export const lesson12: Lesson = {
           stem: "How many parts does the film have?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "parts", answer: 3 },
-            ],
+            parts: [{ label: "parts", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail scanning", statement: "Scan for the specific number asked." },
+              {
+                kind: "skill",
+                name: "Detail scanning",
+                statement: "Scan for the specific number asked.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — text lists opening, middle, ending = 3 parts.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — text lists opening, middle, ending = 3 parts.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**3**",
             commonErrors: ["Miscounting the listed sections."],
@@ -296,11 +502,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude inference", statement: "Word choice like 'experiment' implies uncertainty." },
+              {
+                kind: "skill",
+                name: "Attitude inference",
+                statement: "Word choice like 'experiment' implies uncertainty.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'experiment' suggests trying something unproven.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'bold' + 'reviewed' = cautious optimism.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'experiment' suggests trying something unproven.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'bold' + 'reviewed' = cautious optimism.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** She is cautiously optimistic but uncertain",
             commonErrors: ["Reading 'bold' as certain success."],
@@ -321,14 +541,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Character emotion inference", statement: "Physical details imply feelings." },
+              {
+                kind: "skill",
+                name: "Character emotion inference",
+                statement: "Physical details imply feelings.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — start: nervous (trembling hands, whisper).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — end: confident/happy (smiling, applause).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — contrast shows she overcame her nerves.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — start: nervous (trembling hands, whisper).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — end: confident/happy (smiling, applause).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — contrast shows she overcame her nerves.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Nervous at start (trembling, whisper); confident and happy at end (smiling, applause).",
+            finalAnswer:
+              "Nervous at start (trembling, whisper); confident and happy at end (smiling, applause).",
             commonErrors: ["Missing the change in emotion."],
             examinerNote: "Both emotions needed.",
           },
@@ -347,14 +587,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Implied consequence", statement: "Closures imply job losses despite positive framing." },
+              {
+                kind: "skill",
+                name: "Implied consequence",
+                statement:
+                  "Closures imply job losses despite positive framing.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — implies jobs will be lost at the two factories.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'necessary adjustments' softens the negative news.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — contrast between profits and closures is implied.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — implies jobs will be lost at the two factories.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'necessary adjustments' softens the negative news.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — contrast between profits and closures is implied.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Job losses are implied; 'necessary adjustments' is euphemistic framing of negative news.",
+            finalAnswer:
+              "Job losses are implied; 'necessary adjustments' is euphemistic framing of negative news.",
             commonErrors: ["Missing that 'adjustments' is a softened term."],
             examinerNote: "Must infer the unstated consequence.",
           },
@@ -376,13 +637,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tone", statement: "The writer's attitude shown through word choice." },
+              {
+                kind: "definition",
+                name: "Tone",
+                statement: "The writer's attitude shown through word choice.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'disappointingly' signals criticism.", working: "critical", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'disappointingly' signals criticism.",
+                working: "critical",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Critical and disappointed",
-            commonErrors: ["Missing the negative evaluation in 'disappointingly'."],
+            commonErrors: [
+              "Missing the negative evaluation in 'disappointingly'.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -409,11 +682,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sarcasm/implied critique", statement: "'Whether... is another question' implies doubt." },
+              {
+                kind: "skill",
+                name: "Sarcasm/implied critique",
+                statement: "'Whether... is another question' implies doubt.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'another question entirely' implies doubt about quality.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — implies food may not match the reasonable prices.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'another question entirely' implies doubt about quality.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — implies food may not match the reasonable prices.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** The food is probably not worth the price",
             commonErrors: ["Taking 'reasonable prices' praise at face value."],
@@ -434,15 +721,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nuanced inference", statement: "Mixed signals (smile + wet eyes) imply complex emotion." },
+              {
+                kind: "skill",
+                name: "Nuanced inference",
+                statement:
+                  "Mixed signals (smile + wet eyes) imply complex emotion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — workshop holds memories/value (unchanged, beloved).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — wet eyes imply sadness or nostalgia.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — smile + tears = mixed feelings: joy and loss.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation acknowledges complexity.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — workshop holds memories/value (unchanged, beloved).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — wet eyes imply sadness or nostalgia.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — smile + tears = mixed feelings: joy and loss.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation acknowledges complexity.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Nostalgia and sadness — the workshop holds memories; wet eyes show emotion despite the smile.",
+            finalAnswer:
+              "Nostalgia and sadness — the workshop holds memories; wet eyes show emotion despite the smile.",
             commonErrors: ["Choosing only happiness or only sadness."],
             examinerNote: "Must capture the mixed emotion.",
           },
@@ -470,10 +783,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Quoted word inference", statement: "Scare quotes signal the writer's distance from the word." },
+              {
+                kind: "skill",
+                name: "Quoted word inference",
+                statement:
+                  "Scare quotes signal the writer's distance from the word.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'forever' exaggerates; complainers think it took too long.", working: "too long", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'forever' exaggerates; complainers think it took too long.",
+                working: "too long",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** They think the delay was too long",
             commonErrors: ["Taking 'forever' literally."],
@@ -492,25 +816,82 @@ export const lesson12: Lesson = {
           },
           stem: "Read the letter and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the writer's position on the curfew?", marks: 1 },
-            { label: "b", prompt: "What argument does the writer use?", marks: 2 },
-            { label: "c", prompt: "What does 'trust must be earned, not dictated by a clock' imply?", marks: 2 },
-            { label: "d", prompt: "Write one sentence describing the writer's tone.", marks: 1 },
+            {
+              label: "a",
+              prompt: "What is the writer's position on the curfew?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "What argument does the writer use?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What does 'trust must be earned, not dictated by a clock' imply?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write one sentence describing the writer's tone.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter analysis", statement: "Extract position, argument, implied meaning, tone." },
+              {
+                kind: "skill",
+                name: "Letter analysis",
+                statement: "Extract position, argument, implied meaning, tone.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — writer opposes the curfew.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — argument: teenagers can manage responsibility (brother's job/schedule).", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — counter to safety concern acknowledged first.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — implies responsibility should be based on maturity, not age rules.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — implied meaning explained accurately.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — tone: persuasive, thoughtful, slightly challenging.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — writer opposes the curfew.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — argument: teenagers can manage responsibility (brother's job/schedule).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — counter to safety concern acknowledged first.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — implies responsibility should be based on maturity, not age rules.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — implied meaning explained accurately.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — tone: persuasive, thoughtful, slightly challenging.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(a) against curfew (b) responsibility argument (c) maturity over rules (d) persuasive/challenging.",
+            finalAnswer:
+              "(a) against curfew (b) responsibility argument (c) maturity over rules (d) persuasive/challenging.",
             commonErrors: ["Missing the implied criticism of age-based rules."],
             examinerNote: "(c) must be an inference.",
           },
@@ -520,7 +901,8 @@ export const lesson12: Lesson = {
     {
       id: "mla4-u1-long-texts",
       title: "Reading longer texts efficiently",
-      skill: "Use skimming, scanning and note-taking strategies for longer articles and reports.",
+      skill:
+        "Use skimming, scanning and note-taking strategies for longer articles and reports.",
       lesson: {
         sections: [
           {
@@ -537,11 +919,16 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "SQ3R", statement: "Survey → Question → Read → Recite → Review" },
+          {
+            name: "SQ3R",
+            statement: "Survey → Question → Read → Recite → Review",
+          },
         ],
         workedExample: {
-          problem: "How would you approach a 3-page article about climate change?",
-          solution: "Survey headings → form questions → read actively → summarise each section → review notes.",
+          problem:
+            "How would you approach a 3-page article about climate change?",
+          solution:
+            "Survey headings → form questions → read actively → summarise each section → review notes.",
         },
       },
       questions: [
@@ -562,10 +949,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Skimming", statement: "Quick reading for gist/main idea." },
+              {
+                kind: "definition",
+                name: "Skimming",
+                statement: "Quick reading for gist/main idea.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — skimming = quick read for main idea.", working: "quick for main idea", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — skimming = quick read for main idea.",
+                working: "quick for main idea",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Reading quickly for the main idea",
             commonErrors: ["Confusing with scanning for detail."],
@@ -580,11 +977,24 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "SQ3R", statement: "Survey, Question, Read, Recite, Review." },
+              {
+                kind: "technique",
+                name: "SQ3R",
+                statement: "Survey, Question, Read, Recite, Review.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — first three steps: Survey, Question, Read.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — last two: Recite, Review.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — first three steps: Survey, Question, Read.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — last two: Recite, Review.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Survey → Question → Read → Recite → Review",
             commonErrors: ["Wrong order or missing steps."],
@@ -605,15 +1015,40 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Skim + scan strategy", statement: "Skim for main idea; scan for specific details." },
+              {
+                kind: "skill",
+                name: "Skim + scan strategy",
+                statement: "Skim for main idea; scan for specific details.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main idea: school switching to healthy-only menu.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — removed: chips, burgers, sugary drinks (any two).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — reason: improve children's health (nutritionists' view).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — all three answered clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main idea: school switching to healthy-only menu.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — removed: chips, burgers, sugary drinks (any two).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — reason: improve children's health (nutritionists' view).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — all three answered clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Healthy menu; chips/burgers/sugary drinks; better health.",
+            finalAnswer:
+              "Healthy menu; chips/burgers/sugary drinks; better health.",
             commonErrors: ["Listing new foods instead of removed ones."],
             examinerNote: "Must distinguish old vs new menu.",
           },
@@ -630,28 +1065,96 @@ export const lesson12: Lesson = {
           },
           stem: "Read the article and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the main idea of the article?", marks: 1 },
-            { label: "b", prompt: "Give two statistics from the text.", marks: 2 },
-            { label: "c", prompt: "Name one advantage and one disadvantage of electric cars.", marks: 2 },
+            {
+              label: "a",
+              prompt: "What is the main idea of the article?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give two statistics from the text.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Name one advantage and one disadvantage of electric cars.",
+              marks: 2,
+            },
             { label: "d", prompt: "What do experts predict?", marks: 1 },
-            { label: "e", prompt: "Write three questions you would ask after reading this article.", marks: 2 },
+            {
+              label: "e",
+              prompt:
+                "Write three questions you would ask after reading this article.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Long text analysis", statement: "Extract main idea, statistics, pros/cons, predictions; generate questions." },
+              {
+                kind: "skill",
+                name: "Long text analysis",
+                statement:
+                  "Extract main idea, statistics, pros/cons, predictions; generate questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — electric cars are growing in popularity.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 3% in 2020, 18% in 2024.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — both statistics correct.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — advantage: grants/charging stations/government support; disadvantage: expensive batteries/slow charging.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — both sides identified.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — electric vehicles will dominate within a decade.", marks: 1, markCode: "B" },
-              { part: "e", reasoning: "Criterion C: Speaking — three relevant questions about the article.", marks: 1, markCode: "C" },
-              { part: "e", reasoning: "Criterion D: Writing — questions well-formed.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — electric cars are growing in popularity.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 3% in 2020, 18% in 2024.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — both statistics correct.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — advantage: grants/charging stations/government support; disadvantage: expensive batteries/slow charging.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — both sides identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — electric vehicles will dominate within a decade.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "Criterion C: Speaking — three relevant questions about the article.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "e",
+                reasoning: "Criterion D: Writing — questions well-formed.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) EV growth (b) 3%→18% (c) advantage+disadvantage (d) dominate in decade (e) three questions.",
+            finalAnswer:
+              "(a) EV growth (b) 3%→18% (c) advantage+disadvantage (d) dominate in decade (e) three questions.",
             commonErrors: ["Questions unrelated to the article."],
             examinerNote: "(e) must relate to article content.",
           },
@@ -673,10 +1176,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Scanning", statement: "Quick search for specific details." },
+              {
+                kind: "definition",
+                name: "Scanning",
+                statement: "Quick search for specific details.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — scanning = quick search for details.", working: "details", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — scanning = quick search for details.",
+                working: "details",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Looking quickly for specific information",
             commonErrors: ["Confusing scanning with skimming."],
@@ -700,10 +1213,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "SQ3R", statement: "Survey, Question, Read, Recite, Review." },
+              {
+                kind: "technique",
+                name: "SQ3R",
+                statement: "Survey, Question, Read, Recite, Review.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Q = Question (turn headings into questions).", working: "Question", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Q = Question (turn headings into questions).",
+                working: "Question",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Question",
             commonErrors: ["Forgetting the SQ3R order."],
@@ -724,11 +1247,24 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Skim + scan", statement: "Skim for topic; scan for details." },
+              {
+                kind: "skill",
+                name: "Skim + scan",
+                statement: "Skim for topic; scan for details.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main topic: new cycling path along the river.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — opens in spring.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main topic: new cycling path along the river.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — opens in spring.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Cycling path; opens in spring.",
             commonErrors: ["Answering the cost instead of the opening time."],
@@ -748,16 +1284,24 @@ export const lesson12: Lesson = {
           stem: "How many places did the field trip visit?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "places", answer: 3 },
-            ],
+            parts: [{ label: "places", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail scanning", statement: "Count the listed items." },
+              {
+                kind: "skill",
+                name: "Detail scanning",
+                statement: "Count the listed items.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — museum, garden, harbour = 3 places.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — museum, garden, harbour = 3 places.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**3**",
             commonErrors: ["Miscounting the list."],
@@ -787,11 +1331,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "SQ3R Question step", statement: "Turn headings into guiding questions." },
+              {
+                kind: "technique",
+                name: "SQ3R Question step",
+                statement: "Turn headings into guiding questions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — heading 'Why Sleep Matters' → 'Why is sleep important?'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — question guides reading of the section.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — heading 'Why Sleep Matters' → 'Why is sleep important?'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — question guides reading of the section.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** 'Why is sleep important for students?'",
             commonErrors: ["Questions unrelated to the heading."],
@@ -812,12 +1370,31 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Scanning for details", statement: "Locate specific facts quickly." },
+              {
+                kind: "skill",
+                name: "Scanning for details",
+                statement: "Locate specific facts quickly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 200 kilograms of rubbish collected.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — event will be repeated next month.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — both details correctly scanned.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 200 kilograms of rubbish collected.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — event will be repeated next month.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — both details correctly scanned.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "200 kg of rubbish; event repeated next month.",
             commonErrors: ["Finding the main idea instead of details."],
@@ -838,14 +1415,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summarising", statement: "Capture main idea concisely in own words." },
+              {
+                kind: "skill",
+                name: "Summarising",
+                statement: "Capture main idea concisely in own words.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main idea: urban farming is rising in cities.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — includes both sides: benefits (fresh food) and limits (small yields, cost).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — summary is accurate and in own words.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main idea: urban farming is rising in cities.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — includes both sides: benefits (fresh food) and limits (small yields, cost).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — summary is accurate and in own words.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Urban farming is growing; it offers fresh food but has small yields and high start-up costs.",
+            finalAnswer:
+              "Urban farming is growing; it offers fresh food but has small yields and high start-up costs.",
             commonErrors: ["Copying sentences instead of summarising."],
             examinerNote: "Must capture both sides briefly.",
           },
@@ -861,18 +1458,32 @@ export const lesson12: Lesson = {
               { id: "a", text: "It is against the rules" },
               { id: "b", text: "Unknown words are never important" },
               { id: "c", text: "Dictionaries are not allowed" },
-              { id: "d", text: "It breaks your concentration and slows comprehension" },
+              {
+                id: "d",
+                text: "It breaks your concentration and slows comprehension",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Vocabulary strategy", statement: "Use context and look up key words later." },
+              {
+                kind: "principle",
+                name: "Vocabulary strategy",
+                statement: "Use context and look up key words later.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — stopping breaks flow and slows understanding.", working: "flow", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — stopping breaks flow and slows understanding.",
+                working: "flow",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** It breaks your concentration and slows comprehension",
+            finalAnswer:
+              "**(d)** It breaks your concentration and slows comprehension",
             commonErrors: ["Thinking every word must be known first."],
             examinerNote: "B1 for (a).",
           },
@@ -900,11 +1511,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Strategy choice", statement: "Specific questions → scanning; general idea → skimming." },
+              {
+                kind: "technique",
+                name: "Strategy choice",
+                statement:
+                  "Specific questions → scanning; general idea → skimming.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — specific details needed → scan.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — scanning finds price and dates quickly.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — specific details needed → scan.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — scanning finds price and dates quickly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Scan for the specific details",
             commonErrors: ["Choosing skimming for detail questions."],
@@ -925,15 +1551,40 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summarise + detail", statement: "Main idea plus a supporting problem." },
+              {
+                kind: "skill",
+                name: "Summarise + detail",
+                statement: "Main idea plus a supporting problem.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — summary: chess club grew rapidly (8→40).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — benefit: teaches patience and strategy.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — problem: no permanent room; meetings move around.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — summary is clear and concise.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — summary: chess club grew rapidly (8→40).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — benefit: teaches patience and strategy.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — problem: no permanent room; meetings move around.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — summary is clear and concise.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Chess club grew to 40 members and teaches patience/strategy; problem: no permanent room.",
+            finalAnswer:
+              "Chess club grew to 40 members and teaches patience/strategy; problem: no permanent room.",
             commonErrors: ["Missing the room problem."],
             examinerNote: "Summary and problem both needed.",
           },
@@ -952,7 +1603,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Because the organiser gave no figures to support it" },
+              {
+                id: "a",
+                text: "Because the organiser gave no figures to support it",
+              },
               { id: "b", text: "Because quotes are always unreliable" },
               { id: "c", text: "Because climbing is a difficult word" },
               { id: "d", text: "Because the class is in the evening" },
@@ -961,13 +1615,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence evaluation", statement: "Claims without figures are hard to verify." },
+              {
+                kind: "skill",
+                name: "Evidence evaluation",
+                statement: "Claims without figures are hard to verify.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'no figures released' = claim is unverifiable.", working: "no evidence", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'no figures released' = claim is unverifiable.",
+                working: "no evidence",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** Because the organiser gave no figures to support it",
-            commonErrors: ["Distrusting quotes automatically rather than missing evidence."],
+            finalAnswer:
+              "**(a)** Because the organiser gave no figures to support it",
+            commonErrors: [
+              "Distrusting quotes automatically rather than missing evidence.",
+            ],
             examinerNote: "B1 for (a).",
           },
         },
@@ -983,25 +1650,83 @@ export const lesson12: Lesson = {
           },
           stem: "Read the article and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the article mainly about?", marks: 1 },
-            { label: "b", prompt: "Give one positive and one negative point mentioned.", marks: 2 },
-            { label: "c", prompt: "What will happen at the end of the term?", marks: 1 },
-            { label: "d", prompt: "Write one question you would ask the school about this pilot.", marks: 2 },
+            {
+              label: "a",
+              prompt: "What is the article mainly about?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give one positive and one negative point mentioned.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What will happen at the end of the term?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write one question you would ask the school about this pilot.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Long text analysis", statement: "Extract main idea, pros/cons, future action; generate a question." },
+              {
+                kind: "skill",
+                name: "Long text analysis",
+                statement:
+                  "Extract main idea, pros/cons, future action; generate a question.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — school pilot of homework-free weekends.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — positive: students more rested; negative: parents worry about forgetting.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — both sides identified.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — school will review the pilot.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — relevant question (e.g. about results or continuation).", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — question is grammatically correct.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — school pilot of homework-free weekends.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — positive: students more rested; negative: parents worry about forgetting.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — both sides identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — school will review the pilot.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — relevant question (e.g. about results or continuation).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — question is grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) homework-free weekend pilot (b) rested vs forgetting (c) review at term end (d) one question.",
+            finalAnswer:
+              "(a) homework-free weekend pilot (b) rested vs forgetting (c) review at term end (d) one question.",
             commonErrors: ["Question unrelated to the pilot."],
             examinerNote: "(d) must relate to article content.",
           },

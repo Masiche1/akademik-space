@@ -9,6 +9,7 @@ export const unit8: Unit = {
   id: "spk-u8",
   code: "8",
   title: "Integrated Science Review",
-  description: "Mixed review of observing, weather, living things, earth/sky, materials, forces and the body.",
+  description:
+    "Mixed review of observing, weather, living things, earth/sky, materials, forces and the body.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85],
 };

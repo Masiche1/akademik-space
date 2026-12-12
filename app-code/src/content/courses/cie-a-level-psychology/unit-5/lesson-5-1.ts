@@ -341,8 +341,7 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Miller (1956) estimated STM capacity at 7±2 items.",
+                reasoning: "Miller (1956) estimated STM capacity at 7±2 items.",
                 marks: 1,
                 markCode: "M",
               },

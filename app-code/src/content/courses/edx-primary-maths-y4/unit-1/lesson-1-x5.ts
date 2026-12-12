@@ -305,6 +305,51 @@ export const exam15: Lesson = {
             finalAnswer: "48",
           },
         },
+        {
+          id: "edpm4-u1-x5-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows numbers and whether each is a square number. How many square numbers are in the table?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number", "Square number?"],
+                rows: [
+                  ["9", "Yes"],
+                  ["10", "No"],
+                  ["16", "Yes"],
+                  ["20", "No"],
+                  ["25", "Yes"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Square numbers", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Square number",
+                statement: "A square number is a number × itself: 9, 16, 25.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the 'Yes' rows: 9, 16 and 25 → 3.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 3.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "3",
+            commonErrors: ["Counting 10 and 20 — they are not square numbers."],
+          },
+        },
       ],
     },
   ],

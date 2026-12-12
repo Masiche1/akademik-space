@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "edps1-u4-lesson-4-2",
@@ -28,10 +29,12 @@ export const lesson42: Lesson = {
           {
             heading: "One thing at a time",
             body: "A fair test changes only ONE thing (the variable) and keeps everything else the same. If you test which paper towel absorbs most water, change only the towel type — same size, same amount of water, same container. If two things change, you can't tell which caused the result.",
+            figure: acctTable(["Key point"], [["A fair test changes only ONE thing (the variable) and keeps everything else the…"],["If you test which paper towel absorbs most water, change only the towel type —…"],["If two things change, you can't tell which caused the result."]], { caption: "One thing at a time" }),
           },
           {
             heading: "Prediction first",
             body: "Before testing, make a prediction: 'I think the cotton towel will absorb the most because...' Then test and compare results to your prediction. Being wrong is okay — it teaches you something.",
+            figure: processFigure([{"title":"Before testing, make a prediction…","icon":"arrow-right"},{"title":"' Then test and compare results to…","icon":"flask"},{"title":"Being wrong is okay — it teaches yo…","icon":"check-circle"}], { caption: "Prediction first" }),
           },
         ],
         keyFormulas: [
@@ -44,6 +47,7 @@ export const lesson42: Lesson = {
           problem: "Test: which ball bounces highest — tennis or football?",
           solution:
             "Change: ball type. Keep same: drop height, surface, how dropped.",
+          figure: acctTable(["Key point"], [["Change: ball type."],["Keep same: drop height, surface, how dropped."]], { caption: "Test: which ball bounces highest — tennis or football?" }),
         },
       },
       questions: [
@@ -196,10 +200,12 @@ export const lesson42: Lesson = {
           {
             heading: "Predictions",
             body: "A prediction is what you think will happen BEFORE you test. 'I predict the heavier ball will roll further because...' Give a reason for your prediction. Predictions can be right or wrong — both teach you something about the world.",
+            figure: acctTable(["Key point"], [["A prediction is what you think will happen BEFORE you test."],["'I predict the heavier ball will roll further because."],["' Give a reason for your prediction."],["Predictions can be right or wrong — both teach you something about the world."]], { caption: "Predictions" }),
           },
           {
             heading: "Conclusions",
             body: "A conclusion answers your question using your results: 'The cotton towel absorbed the most water (50 ml), so it is the best absorber.' Link your conclusion back to your prediction: 'My prediction was correct/incorrect because...'",
+            figure: acctTable(["Key point"], [["A conclusion answers your question using your results: 'The cotton towel absorb…"],["' Link your conclusion back to your prediction: 'My prediction was correct/inco…"]], { caption: "Conclusions" }),
           },
         ],
         keyFormulas: [
@@ -213,6 +219,7 @@ export const lesson42: Lesson = {
             "You predicted red would win but blue won 8-3. What's your conclusion?",
           solution:
             "Blue was the better team today — my prediction was wrong, but the results show blue won.",
+          figure: acctTable(["Key point"], [["Blue was the better team today — my prediction was wrong, but the results show…"]], { caption: "You predicted red would win but blue won 8-3. What's your conclusion?" }),
         },
       },
       questions: [
@@ -353,6 +360,42 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "Not a failure — results still teach",
             commonErrors: ["Thinking wrong = bad."],
+          },
+        },
+        {
+          id: "edps1-u4-pr-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Fair Testing — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

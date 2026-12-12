@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson51: Lesson = {
   id: "bio9-u5-lesson-5-1",
@@ -61,14 +66,54 @@ export const lesson51: Lesson = {
         sections: [
           {
             heading: "The three variable types",
+            figure: acctTable(
+              ["Variable", "Role", "Example"],
+              [
+                ["Independent (IV)", "What the experimenter changes", "Amount of fertilizer"],
+                ["Dependent (DV)", "What is measured", "Plant height after 4 weeks"],
+                ["Controlled (CV)", "Kept the same in all groups", "Water, light, soil type"],
+              ],
+              { caption: "Independent, dependent and controlled variables" },
+            ),
             body: "Every fair investigation separates variables:\n\n- **Independent**: what you change (e.g., light intensity on plants)\n- **Dependent**: what you measure (e.g., rate of oxygen production)\n- **Controlled**: what you keep constant (temperature, water, species, pot size)\n\nIf a controlled variable is allowed to vary, the results are confounded — you cannot tell which factor caused the effect.",
           },
           {
             heading: "Controls and comparisons",
+            figure: compareTables(
+              {
+                title: "Control group",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Treatment", "No experimental variable applied"],
+                  ["Purpose", "Baseline for comparison"],
+                  ["Example", "Plants get water only, no fertilizer"],
+                ],
+              },
+              {
+                title: "Experimental group",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Treatment", "Experimental variable applied"],
+                  ["Purpose", "Test the effect of the variable"],
+                  ["Example", "Plants get water plus fertilizer"],
+                ],
+              },
+              { caption: "Control versus experimental group" },
+            ),
             body: "A **control group** receives no treatment so you can compare it with experimental groups. **Replication** — repeating trials and measuring many individuals — guards against flukes. A single measurement of a single plant proves little; the pattern across many plants is the evidence.",
           },
           {
             heading: "From question to claim",
+            figure: processFigure(
+              [
+                { title: "Question", subtitle: "A testable scientific question", icon: "book-open" },
+                { title: "Hypothesis", subtitle: "A predicted relationship", icon: "brain" },
+                { title: "Experiment", subtitle: "Fair test with controls", icon: "flask" },
+                { title: "Evidence", subtitle: "Data that supports or refutes", icon: "check-circle" },
+                { title: "Claim", subtitle: "Conclusion limited by the evidence", icon: "arrow-right" },
+              ],
+              { caption: "From research question to evidence-based claim" },
+            ),
             body: "A strong investigation starts with a testable claim: 'Increasing light intensity increases the rate of photosynthesis in pondweed up to a saturation point.' The design must be able to show the claim is wrong — if no outcome could refute it, it is not a real test.",
           },
         ],
@@ -87,6 +132,14 @@ export const lesson51: Lesson = {
         workedExample: {
           problem:
             "A student tests whether fertilizer increases plant growth but waters the fertilizer group twice as much. What is wrong?",
+          figure: acctTable(
+            ["Variable", "Control group", "Fertilizer group"],
+            [
+              ["Fertilizer (IV)", "None", "Added"],
+              ["Water (CV)", "Normal amount", "Twice as much"],
+            ],
+            { caption: "Water is a controlled variable that was not controlled" },
+          ),
           solution:
             "Water is a controlled variable that was not controlled — growth differences could be caused by water, not fertilizer. The comparison is confounded and the evidence cannot support the claim about fertilizer.",
         },
@@ -342,14 +395,43 @@ export const lesson51: Lesson = {
         sections: [
           {
             heading: "What makes evidence strong",
+            figure: acctTable(
+              ["Criterion", "Why it matters"],
+              [
+                ["Fair test", "Only the IV differs between groups"],
+                ["Replication", "Repeated trials reduce chance effects"],
+                ["Sample size", "Larger samples are more representative"],
+                ["Peer review", "Independent experts check the method"],
+                ["Controlled variables", "Confounds are removed"],
+              ],
+              { caption: "Criteria for strong scientific evidence" },
+            ),
             body: "Strong biological evidence is:\n- **Replicated**: repeated by independent researchers\n- **Controlled**: variables isolated\n- **Quantitative**: measured, not just observed\n- **Peer-reviewed**: checked by other scientists\n- **Consistent**: multiple lines of evidence point the same way",
           },
           {
             heading: "Weak evidence and common errors",
+            figure: processFigure(
+              [
+                { title: "Anecdote", subtitle: "One person's experience", icon: "book-open" },
+                { title: "Correlation", subtitle: "Two things change together", icon: "repeat" },
+                { title: "Weak claim", subtitle: "Cannot show cause or effect", icon: "x-circle" },
+              ],
+              { caption: "Weak evidence patterns to watch for" },
+            ),
             body: "Weak evidence includes: anecdotes ('my plant grew faster with music'), single studies never replicated, correlation mistaken for causation, cherry-picked data, and claims that cannot be tested. Correlation shows two things happen together; causation requires an experiment isolating the cause.",
           },
           {
             heading: "Evaluating arguments",
+            figure: acctTable(
+              ["Question", "What to check"],
+              [
+                ["Is the claim testable?", "Can it be investigated fairly?"],
+                ["Who funded it?", "Possible bias or conflict of interest"],
+                ["Sample and method", "Size, controls, replication"],
+                ["Does evidence match claim?", "Or does it overreach?"],
+              ],
+              { caption: "Questions for evaluating a scientific argument" },
+            ),
             body: "A good argument links evidence to a claim with reasoning (a warrant). Ask: Does the evidence actually support the claim? Are there alternative explanations? Has the opposing view been addressed? Strong science considers what would change the conclusion.",
           },
         ],
@@ -368,6 +450,27 @@ export const lesson51: Lesson = {
         workedExample: {
           problem:
             "A study finds students who eat breakfast score higher on tests. Does this prove breakfast improves scores?",
+          figure: compareTables(
+            {
+              title: "Correlation",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Observation", "Two variables change together"],
+                ["Cause?", "Cannot be determined"],
+                ["Example", "Breakfast eaters also score higher"],
+              ],
+            },
+            {
+              title: "Causation",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Observation", "Changing one variable changes another"],
+                ["Cause?", "Requires a controlled experiment"],
+                ["Example", "Randomly assigned breakfast groups compared"],
+              ],
+            },
+            { caption: "Correlation does not prove causation" },
+          ),
           solution:
             "No — correlation only. Students who eat breakfast may also sleep more, have more stable homes, or come from higher-income families. An experiment (randomly assigning breakfast) would be needed for causation.",
         },
@@ -607,6 +710,67 @@ export const lesson51: Lesson = {
               "(a) small sample, self-report, no control/conflict (b) RCT + replication (c) independent research, regulator stance, side effects, testability.",
             commonErrors: ["Accepting company-funded evidence uncritically."],
             examinerNote: "3+3+4 = 10.",
+          },
+        },
+        {
+          id: "bio9-u5-evaluating-evidence-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows mean plant heights for a control group and a fertilizer group in a controlled experiment.\n\nUsing the figure, calculate the percentage increase in mean height for the fertilizer group compared with the control group.",
+          figure: acctTable(
+            ["Group", "Mean height (cm)"],
+            [
+              ["Control (no fertilizer)", "12"],
+              ["Fertilizer group", "15"],
+            ],
+            { caption: "Mean plant height after 4 weeks" },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Percent increase",
+                answer: 25,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent change",
+                statement:
+                  "percent change = (new - old) / old x 100%",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the mean heights from the figure: 12 cm control, 15 cm fertilizer.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Find the difference in mean height.",
+                working: "15-12=3\\text{ cm}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Divide by the control value and convert to a percentage.",
+                working: "\\frac{3}{12}\\times100=25\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "25%",
+            commonErrors: [
+              "Dividing by 15 instead of 12, giving 20%.",
+              "Giving the difference 3 cm as the answer.",
+            ],
+            examinerNote: "M1 correct values. M1 3. A1 25%.",
           },
         },
       ],

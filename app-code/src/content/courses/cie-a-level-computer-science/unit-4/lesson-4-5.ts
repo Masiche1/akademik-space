@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsGanttFigure,
+  acctTable,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson155: Lesson = {
   id: "ciealc-u4-lesson-4-5",
@@ -43,10 +48,58 @@ export const lesson155: Lesson = {
           {
             heading: "Project lifecycle",
             body: "Design: requirements, specifications. Implement: code development. Test: verify functionality. Evaluate: assess against requirements. Maintain: update and fix.",
+            figure: processFigure(
+              [
+                {
+                  title: "Design",
+                  subtitle: "requirements & specification",
+                  icon: "book-open",
+                },
+                {
+                  title: "Implement",
+                  subtitle: "write and debug the code",
+                  icon: "code",
+                },
+                {
+                  title: "Test",
+                  subtitle: "normal, edge and error cases",
+                  icon: "check-circle",
+                },
+                {
+                  title: "Evaluate",
+                  subtitle: "check against requirements",
+                  icon: "brain",
+                },
+                {
+                  title: "Maintain",
+                  subtitle: "fix faults, add features",
+                  icon: "repeat",
+                },
+              ],
+              {
+                caption:
+                  "Project lifecycle — each stage feeds the next; evaluation may send work back to design or implementation.",
+              },
+            ),
           },
           {
             heading: "Evaluation criteria",
             body: "Does it meet all requirements? Is code readable? Are edge cases handled? Is it efficient? Is it user-friendly? Documentation adequate?",
+            figure: acctTable(
+              ["Criterion", "Question it answers"],
+              [
+                ["Requirements met", "Does it do everything specified?"],
+                ["Readability", "Can others understand the code?"],
+                ["Edge cases", "Do unusual inputs behave correctly?"],
+                ["Efficiency", "Does it run within time/memory limits?"],
+                ["Usability", "Is it easy for the intended user?"],
+                ["Documentation", "Are comments/guides adequate?"],
+              ],
+              {
+                title: "Evaluation criteria",
+                caption: "A complete evaluation checks every criterion, not just 'does it run'.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -63,6 +116,20 @@ export const lesson155: Lesson = {
           problem: "Design a student grade calculator project.",
           solution:
             "Requirements: input scores, calculate average, output grade. Implement: functions for input, calculation, output. Test: various score combinations. Evaluate: meets all requirements?",
+          figure: acctTable(
+            ["Test case", "Input scores", "Expected grade", "Actual"],
+            [
+              ["Normal", "80, 90, 70", "B", "B"],
+              ["Edge: all zeros", "0, 0, 0", "F", "F"],
+              ["Edge: max", "100, 100, 100", "A", "A"],
+              ["Error: negative", "-5, 80, 90", "Reject input", "Reject input"],
+            ],
+            {
+              title: "Grade calculator — test plan",
+              caption:
+                "Normal, edge and error cases must all pass before evaluation.",
+            },
+          ),
         },
       },
       questions: [
@@ -584,6 +651,21 @@ export const lesson155: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "During evaluation a project is assessed against 5 criteria: requirements, readability, efficiency, usability and documentation. The program fully meets 4 criteria and partly meets 1. (a) What percentage of the criteria are fully met? (b) If each fully met criterion is worth 20 marks out of 100, what total score does the program achieve? Give both answers as numbers.",
+          figure: acctTable(
+            ["Criterion", "Weight", "Result"],
+            [
+              ["Requirements", "20", "Fully met"],
+              ["Readability", "20", "Fully met"],
+              ["Efficiency", "20", "Fully met"],
+              ["Usability", "20", "Fully met"],
+              ["Documentation", "20", "Partly met"],
+            ],
+            {
+              title: "Evaluation scorecard",
+              strongRows: [5],
+              caption: "4 of 5 criteria fully met; each is worth 20 marks.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -622,6 +704,17 @@ export const lesson155: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A student must design a program to record attendance at school clubs. Outline the main stages of the project lifecycle and describe what should happen at each stage.",
+          figure: aLevelCsGanttFigure({
+            tasks: [
+              { name: "Design spec", start: 0, end: 2 },
+              { name: "Implement", start: 2, end: 5 },
+              { name: "Test", start: 5, end: 7 },
+              { name: "Evaluate", start: 7, end: 8 },
+            ],
+            horizon: 8,
+            caption:
+              "Example 8-week schedule — testing cannot start until implementation finishes.",
+          }),
           response: {
             type: "open",
           },
@@ -702,6 +795,66 @@ export const lesson155: Lesson = {
             ],
             finalAnswer:
               "Specification, testing types, evaluation and post-release documentation and maintenance.",
+          },
+        },
+        {
+          id: "ciealc-u4-pj-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure summarises the test results for a club attendance program. (a) Calculate the total number of test cases run. (b) Calculate the percentage of tests that passed. (c) State which lifecycle stage the team must return to in order to fix the 3 failures, and justify your answer. (d) Give one example of an edge-case test that should be added for this program.",
+          figure: acctTable(
+            ["Test category", "Cases run", "Passed", "Failed"],
+            [
+              ["Normal", "40", "39", "1"],
+              ["Edge", "12", "11", "1"],
+              ["Error", "8", "7", "1"],
+              ["Total", "60", "57", "3"],
+            ],
+            {
+              title: "Test results",
+              strongRows: [4],
+              caption: "60 cases run; 57 passed; 3 failures remain.",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Test analysis",
+                statement: "Totals, pass rate, and returning to implementation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) Total cases = 40 + 12 + 8 = 60 (or read the Total row).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) Pass rate = $\\frac{57}{60} \\times 100 = 95$ percent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) Return to Implement (or Test→fix loop): the failures are defects in the code, so implementation must be corrected and retested.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(d) Any valid edge case, e.g. registering the same student twice, a club with zero members, or an attendance entry with a missing date.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "60 cases; 95% pass; fix in Implement then retest; e.g. duplicate registration",
           },
         },
       ],

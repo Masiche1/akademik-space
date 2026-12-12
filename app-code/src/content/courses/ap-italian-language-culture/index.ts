@@ -7,7 +7,8 @@ export const apItalianLanguageCulture: Course = {
   shortTitle: "AP Italian",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Italian language proficiency — communication skills and cultural contexts.",
+  description:
+    "Italian language proficiency — communication skills and cultural contexts.",
   units: [unit1],
   ap: { exam: "italian-language-culture" },
 };

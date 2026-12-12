@@ -12,5 +12,5 @@ export const ibTheatreSl2: Course = {
   description:
     "Comparative theatre studies across dramatic texts, directorial and production practice, and critical evaluation with portfolio development for the DP theatre course.",
   units: [unit4, unit5, unit6],
-  ib: {"subject":"theatre","level":"sl","year":2},
+  ib: { subject: "theatre", level: "sl", year: 2 },
 };

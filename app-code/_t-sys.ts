@@ -1,0 +1,22 @@
+import { parseSys, solveSys2, elimQuestion, subQuestion, matrixQuestion, graphQuestion, natureQuestion, sys3Question, modelQuestion, matrixFormQuestion } from "./src/content/courses/shared-practice-bank/unit-7/syslib.ts";
+
+const s = parseSys(["x+y=10","x-y=4"]);
+console.log(JSON.stringify(solveSys2(s)));
+const s2 = parseSys(["3x+4y=26","3x-4y=2"]);
+console.log(JSON.stringify(solveSys2(s2)));
+const q = elimQuestion({id:"t1",difficulty:"foundation",eqs:["x+y=10","x-y=4"]});
+console.log(q.stem); console.log(q.markscheme.finalAnswer); q.markscheme.steps.forEach(st=>console.log(st.markCode,st.marks,st.working));
+const q2 = subQuestion({id:"t2",difficulty:"foundation",eqs:["y=x+2","x+y=10"]});
+console.log(q2.markscheme.finalAnswer); q2.markscheme.steps.forEach(st=>console.log(st.markCode,st.marks,st.working));
+const q3 = matrixQuestion({id:"t3",difficulty:"core",eqs:["x+y=9","x-y=3"]});
+console.log(q3.markscheme.finalAnswer); q3.markscheme.steps.forEach(st=>console.log(st.markCode,st.marks,(st.working||"").slice(0,140)));
+const q4 = natureQuestion({id:"t4",difficulty:"core",eqs:["x+y=6","2x+2y=12"]});
+console.log(q4.markscheme.finalAnswer);
+const q5 = sys3Question({id:"t5",difficulty:"challenge",eqs:["x+y+z=6","2x+y-z=3","x-y+2z=5"]});
+console.log(q5.markscheme.finalAnswer);
+const q6 = modelQuestion({id:"t6",difficulty:"core",story:"Test",varsTex:"Let $x$ and $y$.",eqs:["x+y=35","x-y=9"],answerTex:"22 and 13"});
+console.log(q6.markscheme.finalAnswer, q6.totalMarks);
+const q7 = graphQuestion({id:"t7",difficulty:"foundation",eqs:["y=x+2","y=-x+6"]});
+console.log(q7.markscheme.finalAnswer);
+const q8 = matrixFormQuestion({id:"t8",difficulty:"foundation",eqs:["x+y=8","2x-y=4"]});
+console.log(q8.markscheme.finalAnswer);

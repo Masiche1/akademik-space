@@ -342,13 +342,25 @@ export const lesson172: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Precision", statement: "Replace vague words with specific ones that cannot mean anything else." },
+              {
+                kind: "skill",
+                name: "Precision",
+                statement:
+                  "Replace vague words with specific ones that cannot mean anything else.",
+              },
             ],
             steps: [
-              { reasoning: "'Device' names a specific object; the others are vague or informal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "'Device' names a specific object; the others are vague or informal.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Device",
-            commonErrors: ["Choosing a vague synonym instead of a precise noun."],
+            commonErrors: [
+              "Choosing a vague synonym instead of a precise noun.",
+            ],
           },
         },
         {
@@ -359,12 +371,22 @@ export const lesson172: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Connotation", statement: "Associations beyond dictionary meaning shape judgement." },
+              {
+                kind: "definition",
+                name: "Connotation",
+                statement:
+                  "Associations beyond dictionary meaning shape judgement.",
+              },
             ],
             steps: [
-              { reasoning: "'Frugal' is approving; 'stingy' is disapproving.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "'Frugal' is approving; 'stingy' is disapproving.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "Both mean careful with money, but 'frugal' is positive while 'stingy' is negative.",
+            finalAnswer:
+              "Both mean careful with money, but 'frugal' is positive while 'stingy' is negative.",
             commonErrors: ["Treating them as exact synonyms."],
           },
         },
@@ -376,13 +398,28 @@ export const lesson172: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Precision over generality", statement: "Replace 'nice', 'thing', 'got' with specific words." },
+              {
+                kind: "skill",
+                name: "Precision over generality",
+                statement:
+                  "Replace 'nice', 'thing', 'got' with specific words.",
+              },
             ],
             steps: [
-              { reasoning: "Replace vague words: 'delicious', 'purchased/collected', etc.", marks: 1, markCode: "AO2" },
-              { reasoning: "Result is clearer and more controlled.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Replace vague words: 'delicious', 'purchased/collected', etc.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Result is clearer and more controlled.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "e.g. 'The meal was delicious and I purchased it from the bakery.'",
+            finalAnswer:
+              "e.g. 'The meal was delicious and I purchased it from the bakery.'",
             commonErrors: ["Changing grammar but keeping vague words."],
           },
         },
@@ -403,10 +440,19 @@ export const lesson172: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Negative connotation", statement: "'Nosy' suggests intrusive, unwelcome interest." },
+              {
+                kind: "definition",
+                name: "Negative connotation",
+                statement: "'Nosy' suggests intrusive, unwelcome interest.",
+              },
             ],
             steps: [
-              { reasoning: "'Nosy' implies prying; the others are neutral or positive.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "'Nosy' implies prying; the others are neutral or positive.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Nosy",
             commonErrors: ["Assuming similar meanings share connotation."],
@@ -420,13 +466,28 @@ export const lesson172: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Strong verbs", statement: "Precise verbs (received, obtained, collected) are more vivid than 'got'." },
+              {
+                kind: "skill",
+                name: "Strong verbs",
+                statement:
+                  "Precise verbs (received, obtained, collected) are more vivid than 'got'.",
+              },
             ],
             steps: [
-              { reasoning: "'Got' is vague — it hides how something was obtained.", marks: 1, markCode: "AO1" },
-              { reasoning: "Replacement, e.g. 'received' or 'was sent'.", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "'Got' is vague — it hides how something was obtained.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Replacement, e.g. 'received' or 'was sent'.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "'Got' is vague; 'received' is precise — 'She received a letter from her aunt.'",
+            finalAnswer:
+              "'Got' is vague; 'received' is precise — 'She received a letter from her aunt.'",
             commonErrors: ["Not explaining why 'got' is weak."],
           },
         },
@@ -438,14 +499,32 @@ export const lesson172: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Verb precision", statement: "Strong verbs carry manner, replacing adverb+weak-verb combinations." },
+              {
+                kind: "skill",
+                name: "Verb precision",
+                statement:
+                  "Strong verbs carry manner, replacing adverb+weak-verb combinations.",
+              },
             ],
             steps: [
-              { reasoning: "'Walked quickly' → 'strode'/'hurried'.", marks: 1, markCode: "AO2" },
-              { reasoning: "'Sat down heavily' → 'slumped'/'collapsed'.", marks: 1, markCode: "AO2" },
-              { reasoning: "Rewrite is grammatical and vivid.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "'Walked quickly' → 'strode'/'hurried'.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "'Sat down heavily' → 'slumped'/'collapsed'.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Rewrite is grammatical and vivid.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "e.g. 'The man strode into the room and slumped into his chair.'",
+            finalAnswer:
+              "e.g. 'The man strode into the room and slumped into his chair.'",
             commonErrors: ["Keeping the same weak verbs with added adverbs."],
           },
         },
@@ -466,10 +545,20 @@ export const lesson172: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cliché", statement: "A tired, overused expression that weakens original writing." },
+              {
+                kind: "definition",
+                name: "Cliché",
+                statement:
+                  "A tired, overused expression that weakens original writing.",
+              },
             ],
             steps: [
-              { reasoning: "'At the end of the day' is a stock phrase; the others are plain but original.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "'At the end of the day' is a stock phrase; the others are plain but original.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** At the end of the day",
             commonErrors: ["Confusing a simple sentence with a cliché."],
@@ -483,15 +572,36 @@ export const lesson172: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Precision in description", statement: "Specific words create clear images and show control." },
+              {
+                kind: "skill",
+                name: "Precision in description",
+                statement:
+                  "Specific words create clear images and show control.",
+              },
             ],
             steps: [
-              { reasoning: "Precise words create vivid, specific images.", marks: 1, markCode: "AO2" },
-              { reasoning: "Vague words force the reader to guess or lose interest.", marks: 1, markCode: "AO2" },
-              { reasoning: "Precision signals control and earns marks.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Precise words create vivid, specific images.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Vague words force the reader to guess or lose interest.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Precision signals control and earns marks.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Precise vocabulary creates vivid images, keeps the reader engaged and demonstrates control.",
-            commonErrors: ["Saying precision 'sounds better' without explaining how."],
+            finalAnswer:
+              "Precise vocabulary creates vivid images, keeps the reader engaged and demonstrates control.",
+            commonErrors: [
+              "Saying precision 'sounds better' without explaining how.",
+            ],
           },
         },
         {
@@ -502,15 +612,38 @@ export const lesson172: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Eliminating weak words", statement: "Replace repeated 'nice' with precise adjectives and stronger structure." },
+              {
+                kind: "skill",
+                name: "Eliminating weak words",
+                statement:
+                  "Replace repeated 'nice' with precise adjectives and stronger structure.",
+              },
             ],
             steps: [
-              { reasoning: "All three uses of 'nice' identified as weak.", marks: 1, markCode: "AO2" },
-              { reasoning: "Precise alternatives chosen, e.g. 'golden', 'warm', 'cheerful'.", marks: 1, markCode: "AO2" },
-              { reasoning: "Varied structure avoids repetition.", marks: 1, markCode: "AO2" },
-              { reasoning: "Result is grammatical and more expressive.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "All three uses of 'nice' identified as weak.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Precise alternatives chosen, e.g. 'golden', 'warm', 'cheerful'.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Varied structure avoids repetition.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Result is grammatical and more expressive.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "e.g. 'It was a golden day; the warm weather filled us with cheer.'",
+            finalAnswer:
+              "e.g. 'It was a golden day; the warm weather filled us with cheer.'",
             commonErrors: ["Replacing only one instance of 'nice'."],
           },
         },
@@ -521,30 +654,108 @@ export const lesson172: Lesson = {
           stem: "Word choice practice.",
           parts: [
             { label: "a", prompt: "Contrast 'curious' and 'nosy'.", marks: 2 },
-            { label: "b", prompt: "Replace two weak verbs: 'She got the book and went home.'", marks: 2 },
-            { label: "c", prompt: "Give two fresh alternatives to the cliché 'think outside the box'.", marks: 2 },
+            {
+              label: "b",
+              prompt:
+                "Replace two weak verbs: 'She got the book and went home.'",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Give two fresh alternatives to the cliché 'think outside the box'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word choice", statement: "Connotation, verb precision, original phrasing." },
+              {
+                kind: "skill",
+                name: "Word choice",
+                statement: "Connotation, verb precision, original phrasing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Curious' is positive/neutral; 'nosy' implies intrusive prying.", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "Connotation difference clear.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "e.g. 'collected/borrowed' and 'returned/departed'.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Both replacements precise and grammatical.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Two original alternatives, e.g. 'approach it differently'.", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Alternatives are genuinely fresh, not synonyms of the cliché.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "'Curious' is positive/neutral; 'nosy' implies intrusive prying.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "Connotation difference clear.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "e.g. 'collected/borrowed' and 'returned/departed'.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Both replacements precise and grammatical.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Two original alternatives, e.g. 'approach it differently'.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Alternatives are genuinely fresh, not synonyms of the cliché.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) curious=positive, nosy=negative (b) precise verbs (c) fresh alternatives",
+            finalAnswer:
+              "(a) curious=positive, nosy=negative (b) precise verbs (c) fresh alternatives",
             levels: [
-              { level: "Level 2", marks: "2", descriptor: "Contrast clear.", part: "a" },
-              { level: "Level 1", marks: "0-1", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "2", descriptor: "Both replaced.", part: "b" },
-              { level: "Level 1", marks: "0-1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "2", descriptor: "Two fresh phrases.", part: "c" },
-              { level: "Level 1", marks: "0-1", descriptor: "Clichés remain.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "2",
+                descriptor: "Contrast clear.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Vague.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "2",
+                descriptor: "Both replaced.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "2",
+                descriptor: "Two fresh phrases.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Clichés remain.",
+                part: "c",
+              },
             ],
             commonErrors: ["Offering synonyms that are themselves clichés."],
           },
@@ -557,16 +768,42 @@ export const lesson172: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Vocabulary and tone", statement: "Word connotation and formality level build the writer's attitude." },
+              {
+                kind: "technique",
+                name: "Vocabulary and tone",
+                statement:
+                  "Word connotation and formality level build the writer's attitude.",
+              },
             ],
             steps: [
-              { reasoning: "Formal, respectful vocabulary suits the audience.", marks: 1, markCode: "AO2" },
-              { reasoning: "Emotive or evaluative words shape attitude (e.g. 'urgent', 'unfair').", marks: 1, markCode: "AO2" },
-              { reasoning: "Precise nouns/verbs strengthen the argument.", marks: 1, markCode: "AO2" },
-              { reasoning: "Link between choices and persuasive tone explained.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Formal, respectful vocabulary suits the audience.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Emotive or evaluative words shape attitude (e.g. 'urgent', 'unfair').",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Precise nouns/verbs strengthen the argument.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Link between choices and persuasive tone explained.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Formal, precise and appropriately emotive word choice builds a respectful yet persuasive tone for the headteacher.",
-            commonErrors: ["Describing tone without linking to specific words."],
+            finalAnswer:
+              "Formal, precise and appropriately emotive word choice builds a respectful yet persuasive tone for the headteacher.",
+            commonErrors: [
+              "Describing tone without linking to specific words.",
+            ],
           },
         },
         {
@@ -577,37 +814,142 @@ export const lesson172: Lesson = {
           parts: [
             { label: "a", prompt: "Define 'connotation'.", marks: 1 },
             { label: "b", prompt: "Contrast 'slim' and 'skinny'.", marks: 2 },
-            { label: "c", prompt: "Rewrite 'The food was nice.' in two different tones.", marks: 3 },
-            { label: "d", prompt: "Explain why clichés weaken writing and give two examples.", marks: 3 },
+            {
+              label: "c",
+              prompt: "Rewrite 'The food was nice.' in two different tones.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain why clichés weaken writing and give two examples.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word choice mastery", statement: "Connotation, tone shifts, cliché avoidance." },
+              {
+                kind: "skill",
+                name: "Word choice mastery",
+                statement: "Connotation, tone shifts, cliché avoidance.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Associations beyond dictionary meaning.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "'Slim' is complimentary; 'skinny' can be negative.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Same referent, different judgement.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Two distinct tonal rewrites attempted.", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Vocabulary clearly signals each tone.", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Both rewrites grammatical and effective.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Clichés are tired and show lack of originality.", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Two examples given, e.g. 'at the end of the day', 'think outside the box'.", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Weakening effect explained.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Associations beyond dictionary meaning.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "'Slim' is complimentary; 'skinny' can be negative.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Same referent, different judgement.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Two distinct tonal rewrites attempted.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Vocabulary clearly signals each tone.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Both rewrites grammatical and effective.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "Clichés are tired and show lack of originality.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Two examples given, e.g. 'at the end of the day', 'think outside the box'.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Weakening effect explained.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) associations (b) slim+/skinny- (c) two tonal rewrites (d) clichés=tired, weak originality",
+            finalAnswer:
+              "(a) associations (b) slim+/skinny- (c) two tonal rewrites (d) clichés=tired, weak originality",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "2", descriptor: "Contrast clear.", part: "b" },
-              { level: "Level 1", marks: "0-1", descriptor: "Partial.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Two clear rewrites.", part: "c" },
-              { level: "Level 3", marks: "2", descriptor: "Attempted.", part: "c" },
-              { level: "Level 1", marks: "0-1", descriptor: "Weak.", part: "c" },
-              { level: "Level 3", marks: "3", descriptor: "Explained+examples.", part: "d" },
-              { level: "Level 2", marks: "2", descriptor: "Partial.", part: "d" },
-              { level: "Level 1", marks: "0-1", descriptor: "Vague.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "2",
+                descriptor: "Contrast clear.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Two clear rewrites.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2",
+                descriptor: "Attempted.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Weak.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "3",
+                descriptor: "Explained+examples.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "2",
+                descriptor: "Partial.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Vague.",
+                part: "d",
+              },
             ],
             commonErrors: ["Synonym-swapping without considering connotation."],
           },
@@ -927,7 +1269,8 @@ export const lesson172: Lesson = {
               {
                 kind: "definition",
                 name: "Informal register",
-                statement: "Casual, conversational phrasing for familiar contexts.",
+                statement:
+                  "Casual, conversational phrasing for familiar contexts.",
               },
             ],
             steps: [
@@ -993,7 +1336,8 @@ export const lesson172: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Exclamation marks add energy; ellipsis suggests hesitation.",
+                reasoning:
+                  "Exclamation marks add energy; ellipsis suggests hesitation.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1067,7 +1411,8 @@ export const lesson172: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Adjust register — formal for officials, casual for friends.",
+                reasoning:
+                  "Adjust register — formal for officials, casual for friends.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1107,8 +1452,7 @@ export const lesson172: Lesson = {
               {
                 kind: "convention",
                 name: "Letter closings",
-                statement:
-                  "'Dear Sir or Madam' pairs with 'Yours faithfully'.",
+                statement: "'Dear Sir or Madam' pairs with 'Yours faithfully'.",
               },
             ],
             steps: [
@@ -1119,7 +1463,9 @@ export const lesson172: Lesson = {
               },
             ],
             finalAnswer: "**(d)** Yours faithfully",
-            commonErrors: ["Choosing 'Yours sincerely' — needs a named recipient."],
+            commonErrors: [
+              "Choosing 'Yours sincerely' — needs a named recipient.",
+            ],
           },
         },
         {
@@ -1174,7 +1520,8 @@ export const lesson172: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Any two of: no contractions, impersonal phrasing, polite vocabulary, complete sentences.",
+                reasoning:
+                  "Any two of: no contractions, impersonal phrasing, polite vocabulary, complete sentences.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1184,7 +1531,8 @@ export const lesson172: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "No contractions, impersonal/polite phrasing, formal vocabulary.",
+            finalAnswer:
+              "No contractions, impersonal/polite phrasing, formal vocabulary.",
             commonErrors: ["Listing informal features instead."],
           },
         },
@@ -1231,10 +1579,22 @@ export const lesson172: Lesson = {
           totalMarks: 8,
           stem: "Adapting a message.",
           parts: [
-            { label: "a", prompt: "Rewrite 'This is broken' in formal register.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Rewrite 'This is broken' in formal register.",
+              marks: 2,
+            },
             { label: "b", prompt: "Rewrite it in a humorous tone.", marks: 2 },
-            { label: "c", prompt: "Explain how the two versions differ.", marks: 2 },
-            { label: "d", prompt: "Give an audience for each version.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Explain how the two versions differ.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Give an audience for each version.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1248,7 +1608,8 @@ export const lesson172: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "A formal rewrite, e.g. 'This item is not functioning'.",
+                reasoning:
+                  "A formal rewrite, e.g. 'This item is not functioning'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1260,7 +1621,8 @@ export const lesson172: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "A humorous rewrite, e.g. 'This is, frankly, a disaster'.",
+                reasoning:
+                  "A humorous rewrite, e.g. 'This is, frankly, a disaster'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1272,7 +1634,8 @@ export const lesson172: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Formal = impersonal; humorous = exaggerated and playful.",
+                reasoning:
+                  "Formal = impersonal; humorous = exaggerated and playful.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1298,13 +1661,33 @@ export const lesson172: Lesson = {
             finalAnswer:
               "(a) formal rewrite (b) humorous rewrite (c) contrast explained (d) two audiences",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Formal rewrite.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Formal rewrite.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Humorous rewrite.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Humorous rewrite.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Contrast clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Contrast clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Audiences matched.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Audiences matched.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Rewrites that do not change register or tone."],
@@ -1317,9 +1700,21 @@ export const lesson172: Lesson = {
           stem: "Register control.",
           parts: [
             { label: "a", prompt: "Define 'register'.", marks: 1 },
-            { label: "b", prompt: "Give two formal alternatives to 'get in touch'.", marks: 2 },
-            { label: "c", prompt: "Explain how tone differs from topic.", marks: 3 },
-            { label: "d", prompt: "Rewrite 'This is great' in formal and critical tones.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Give two formal alternatives to 'get in touch'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how tone differs from topic.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Rewrite 'This is great' in formal and critical tones.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1339,7 +1734,8 @@ export const lesson172: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Any two of 'contact', 'correspond', 'make contact with'.",
+                reasoning:
+                  "Any two of 'contact', 'correspond', 'make contact with'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1389,15 +1785,45 @@ export const lesson172: Lesson = {
             finalAnswer:
               "(a) formality level (b) two formal options (c) topic vs attitude (d) two tonal rewrites",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two formal options.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two formal options.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Distinction clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Distinction clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Two controlled rewrites.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Attempted.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Two controlled rewrites.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Attempted.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Tones that do not differ clearly."],
@@ -1442,7 +1868,9 @@ export const lesson172: Lesson = {
             ],
             finalAnswer:
               "A controlled tone shift can emphasise, surprise or reframe — if purposeful.",
-            commonErrors: ["Shifting without purpose, which confuses the reader."],
+            commonErrors: [
+              "Shifting without purpose, which confuses the reader.",
+            ],
           },
         },
       ],

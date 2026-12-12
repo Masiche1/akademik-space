@@ -8,6 +8,7 @@ export const unit8: Unit = {
   code: "8",
   number: 8,
   title: "Translations and Reflections of Graphs",
-  description: "Translations and Reflections of Graphs; Trigonometric Graphs and Solving Equations Graphically; Distance-Time, Speed-Time and Conversion Graphs.",
+  description:
+    "Translations and Reflections of Graphs; Trigonometric Graphs and Solving Equations Graphically; Distance-Time, Speed-Time and Conversion Graphs.",
   lessons: [lesson81, lesson82, lesson83],
 };

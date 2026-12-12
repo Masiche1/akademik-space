@@ -48,10 +48,58 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Exponential decay to a limit",
+            figure: {
+              kind: "graph",
+              x: [0, 50],
+              y: [0, 100],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 95],
+                    [10, 47.6],
+                    [20, 30.1],
+                    [30, 23.7],
+                    [50, 20.5],
+                  ],
+                  label: "$T=20+75e^{-0.1t}$",
+                },
+              ],
+              asymptotes: [{ axis: "y", at: 20 }],
+              caption:
+                "$T\\to20$ as $t\\to\\infty$: the horizontal asymptote is the limiting value.",
+            },
             body: "A cooling object or a charging battery approaches a limiting value. The model $T(t)=A+Be^{-kt}$ with $k>0$ has horizontal asymptote $y=A$, because $e^{-kt}\\to0$. At $t=0$ the value is $A+B$. Solve for the time at which a target value is reached by isolating the exponential and taking natural logarithms.",
           },
           {
             heading: "Logistic growth",
+            figure: {
+              kind: "graph",
+              x: [0, 12],
+              y: [0, 1100],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 50],
+                    [2, 143],
+                    [4, 280],
+                    [6, 514],
+                    [8, 742],
+                    [10, 934],
+                    [12, 976],
+                  ],
+                  label: "$P=\\frac{1000}{1+19e^{-0.5t}}$",
+                },
+              ],
+              asymptotes: [{ axis: "y", at: 1000 }],
+              caption:
+                "Logistic growth is S-shaped, levelling off at the carrying capacity $L$.",
+            },
             body: "Populations are limited by resources. A logistic model $P(t)=\\frac{L}{1+Ce^{-kt}}$ starts at $\\frac{L}{1+C}$, grows quickly, then levels off at $L$. Growth is fastest when $P=\\frac L2$, and the rate of change satisfies $\\frac{dP}{dt}=kP\\left(1-\\frac PL\\right)$. The graph has two horizontal asymptotes, $y=0$ and $y=L$, and an S-shape.",
           },
         ],
@@ -75,6 +123,29 @@ export const lesson22: Lesson = {
             "A drink cools according to $T=20+75e^{-0.1t}$, where $T$ is in degrees Celsius and $t$ in minutes. Find the initial temperature and the room temperature.",
           solution:
             "At $t=0$, $T=20+75=95$ degrees Celsius. As $t\\to\\infty$, $e^{-0.1t}\\to0$, so $T\\to20$: the room temperature is 20 degrees Celsius.",
+          figure: {
+            kind: "graph",
+            x: [0, 50],
+            y: [0, 100],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 95],
+                  [10, 47.6],
+                  [20, 30.1],
+                  [30, 23.7],
+                  [50, 20.5],
+                ],
+                label: "$T=20+75e^{-0.1t}$",
+              },
+            ],
+            asymptotes: [{ axis: "y", at: 20 }],
+            caption:
+              "Initial temperature $95^\\circ$C, room (asymptotic) temperature $20^\\circ$C.",
+          },
         },
       },
       questions: [
@@ -1156,6 +1227,123 @@ export const lesson22: Lesson = {
             ],
           },
         },
+        {
+          id: "aihl-u2-exp-logistic-q18",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 1,
+          stem: "The graph shows the temperature $T$ of a cooling drink, in degrees Celsius, $t$ minutes after it was poured. Use the graph to write down the initial temperature.",
+          figure: {
+            kind: "graph",
+            x: [0, 50],
+            y: [0, 100],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 95],
+                  [10, 47.6],
+                  [20, 30.1],
+                  [30, 23.7],
+                  [50, 20.5],
+                ],
+                label: "$T$",
+              },
+            ],
+            asymptotes: [{ axis: "y", at: 20 }],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Initial temperature", answer: 95, unit: "°C" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Initial value",
+                statement:
+                  "The initial value is the $y$-intercept of the model graph.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the value of $T$ at $t=0$ from the graph.",
+                working: "T(0)=95",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "$95^\\circ$C",
+            commonErrors: [
+              "Reading the asymptote $20^\\circ$C instead of the initial value.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u2-exp-logistic-q19",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The graph shows a logistic model $P(t)=\\frac{L}{1+Ce^{-kt}}$ for a population. Use the graph to estimate the carrying capacity $L$.",
+          figure: {
+            kind: "graph",
+            x: [0, 12],
+            y: [0, 1100],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 50],
+                  [2, 143],
+                  [4, 280],
+                  [6, 514],
+                  [8, 742],
+                  [10, 934],
+                  [12, 976],
+                ],
+                label: "$P(t)$",
+              },
+            ],
+            asymptotes: [{ axis: "y", at: 1000 }],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$L$", answer: 1000 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Logistic asymptote",
+                statement:
+                  "As $t\\to\\infty$, $e^{-kt}\\to0$ so $P\\to L$; $L$ is the horizontal asymptote.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The carrying capacity is the level the curve approaches, shown by the asymptote.",
+                working: "L=1000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Read the asymptote value from the graph.",
+                working: "L=1000",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$L=1000$",
+            commonErrors: [
+              "Reading the initial population $50$ or the value at $t=12$ instead of the asymptote.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1167,10 +1355,54 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Piecewise and sinusoidal models",
+            figure: {
+              kind: "graph",
+              x: [0, 13],
+              y: [0, 8],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 6.5],
+                    [3.14, 4],
+                    [6.28, 1.5],
+                    [9.42, 4],
+                    [12.57, 6.5],
+                  ],
+                  label: "$h=2.5\\cos(0.5t)+4$",
+                },
+              ],
+              caption:
+                "Amplitude $|a|$, principal axis $y=d$, period $\\frac{2\\pi}{b}$.",
+            },
             body: "A piecewise model uses different rules on different intervals, such as a utility tariff. Check each boundary and use the rule for the interval in which the input lies. A sinusoidal model $y=a\\sin(b(t-c))+d$ has amplitude $|a|$, period $\\frac{2\\pi}{b}$ (radians), principal axis $y=d$, maximum $d+|a|$ and minimum $d-|a|$. Solve $y=$ target on the GDC and use the symmetry of the sine curve for the second solution in a cycle.",
           },
           {
             heading: "Rational models",
+            figure: {
+              kind: "graph",
+              x: [0, 9],
+              y: [0, 2.5],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [1, 1.6],
+                    [2, 2],
+                    [4, 1.6],
+                    [8, 0.94],
+                  ],
+                  label: "$C(t)=\\frac{8t}{t^2+4}$",
+                },
+              ],
+              caption:
+                "A rational model rises from 0, peaks, then tends to 0 as $t\\to\\infty$.",
+            },
             body: "A rational function such as $C(t)=\\frac{pt}{t^2+q^2}$ models rise and fall, for example drug concentration: it is zero at $t=0$, reaches a peak, then tends to zero as $t\\to\\infty$ since the denominator grows faster. To find when it equals a target, multiply through by the denominator to obtain a polynomial equation. Use the GDC to find maxima, or differentiate.",
           },
         ],
@@ -1189,6 +1421,26 @@ export const lesson22: Lesson = {
             "A taxi charges $\\$5$ for the first 10 km and then $\\$0.80$ per km after that. Write the cost $C(x)$ for $x$ km.",
           solution:
             "$C(x)=5$ for $0<x\\le10$, and $C(x)=5+0.8(x-10)$ for $x>10$. Check the boundary: both rules give 5 at $x=10$, so the model is continuous.",
+          figure: {
+            kind: "graph",
+            x: [0, 20],
+            y: [0, 15],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 5],
+                  [10, 5],
+                  [20, 13],
+                ],
+                label: "$C(x)$",
+              },
+            ],
+            caption:
+              "Flat segment for $0<x\\le10$, then a line of gradient $0.8$.",
+          },
         },
       },
       questions: [
@@ -2298,6 +2550,130 @@ export const lesson22: Lesson = {
             ],
             examinerNote:
               "Accept answers from GDC intersection; FT in (d) from (a) is not required since $d$ is independent.",
+          },
+        },
+        {
+          id: "aihl-u2-piecewise-rational-sinusoidal-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The graph shows the tide height $h=2.5\\cos(0.5t)+4$ metres. Use the graph to write down the amplitude and the maximum height.",
+          figure: {
+            kind: "graph",
+            x: [0, 13],
+            y: [0, 8],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 6.5],
+                  [3.14, 4],
+                  [6.28, 1.5],
+                  [9.42, 4],
+                  [12.57, 6.5],
+                ],
+                label: "$h(t)$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Amplitude (m)", answer: 2.5 },
+              { label: "Maximum height (m)", answer: 6.5 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Sinusoidal parameters",
+                statement:
+                  "$y=a\\sin(b(t-c))+d$: amplitude $|a|$, maximum $d+|a|$, axis $y=d$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the graph the axis is $y=4$ and the maximum is $6.5$, so the amplitude is $6.5-4=2.5$ m.",
+                working: "a=2.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Read the maximum height directly.",
+                working: "h_{\\max}=6.5\\text{ m}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Amplitude $2.5$ m, maximum $6.5$ m",
+            commonErrors: [
+              "Giving the maximum $6.5$ as the amplitude instead of $2.5$.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u2-piecewise-rational-sinusoidal-q19",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The graph shows a drug concentration modelled by $C(t)=\\frac{8t}{t^2+4}$. Use the graph to estimate the time at which the concentration is greatest.",
+          figure: {
+            kind: "graph",
+            x: [0, 9],
+            y: [0, 2.5],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [1, 1.6],
+                  [2, 2],
+                  [4, 1.6],
+                  [8, 0.94],
+                ],
+                label: "$C(t)$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Time of maximum", answer: 2, unit: "h" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Rational model maximum",
+                statement:
+                  "For $C(t)=\\frac{pt}{t^2+q^2}$ the maximum occurs at $t=q$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the $t$-coordinate of the peak of the curve from the graph.",
+                working: "t=2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Confirm: $C(2)=\\frac{16}{8}=2$, the largest plotted value.",
+                working: "t=2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$t=2$ hours",
+            commonErrors: [
+              "Reading the maximum concentration value instead of the time.",
+            ],
           },
         },
       ],

@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson52: Lesson = {
   id: "bio9-u5-lesson-5-2",
@@ -56,14 +61,51 @@ export const lesson52: Lesson = {
         sections: [
           {
             heading: "Measuring populations",
+            figure: processFigure(
+              [
+                { title: "Quadrat sampling", subtitle: "Count organisms in fixed frames", icon: "compass" },
+                { title: "Mark and recapture", subtitle: "Tag, release, recapture to estimate N", icon: "repeat" },
+                { title: "Population density", subtitle: "Number per unit area", icon: "calculator" },
+              ],
+              { caption: "Methods for measuring populations" },
+            ),
             body: "Population density = individuals ÷ area. Growth rate can be estimated from repeated counts over time. Populations grow exponentially at first (J-curve) but slow as they approach **carrying capacity** (S-curve), limited by food, space, disease and predators.",
           },
           {
             heading: "Reading population graphs",
+            figure: graphFigure({
+              x: [0, 20],
+              y: [0, 120],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 10],
+                    [5, 30],
+                    [10, 60],
+                    [15, 90],
+                    [20, 100],
+                  ],
+                  label: "population",
+                },
+              ],
+              points: [{ at: [20, 100], label: "carrying capacity" }],
+              caption: "Population size over time leveling off at carrying capacity",
+            }),
             body: "An exponential curve means resources are abundant; a leveling curve means the population has hit limits. A sudden drop indicates a crash — disease, disaster, or overhunting. Steep declines can take years to recover even after the cause is removed.",
           },
           {
             heading: "Biodiversity measures",
+            figure: acctTable(
+              ["Measure", "What it counts"],
+              [
+                ["Species richness", "Number of different species"],
+                ["Species evenness", "How equally abundant species are"],
+                ["Genetic diversity", "Allele variation within species"],
+                ["Index (e.g. Simpson)", "Combines richness and evenness"],
+              ],
+              { caption: "Ways to measure biodiversity" },
+            ),
             body: "**Species richness** (number of species) and **evenness** (how equally abundant they are) together describe biodiversity. More diverse ecosystems tend to be more stable — they have backup species if one fails.",
           },
         ],
@@ -80,6 +122,14 @@ export const lesson52: Lesson = {
         workedExample: {
           problem:
             "A lake has 450 fish in 1.5 km². What is the population density?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Fish counted", "450"],
+              ["Lake area", "1.5 km2"],
+            ],
+            { caption: "Density = population / area" },
+          ),
           solution: "450 ÷ 1.5 = 300 fish per km².",
         },
       },
@@ -338,14 +388,42 @@ export const lesson52: Lesson = {
         sections: [
           {
             heading: "Major impacts",
+            figure: processFigure(
+              [
+                { title: "Deforestation", subtitle: "Habitat loss and fragmentation", icon: "x-circle" },
+                { title: "Pollution", subtitle: "Nutrients, chemicals, plastics", icon: "flask" },
+                { title: "Overexploitation", subtitle: "Unsustainable harvesting", icon: "zap" },
+                { title: "Invasive species", subtitle: "Outcompete natives", icon: "globe" },
+              ],
+              { caption: "Major human impacts on ecosystems" },
+            ),
             body: "- **Habitat loss**: agriculture, urbanization and logging destroy or fragment habitats — the leading cause of species decline\n- **Eutrophication**: fertilizer runoff adds nutrients → algal blooms → oxygen depletion → dead zones\n- **Climate change**: rising temperatures shift habitats faster than species can adapt\n- **Invasive species**: non-native species outcompete natives (e.g., zebra mussels)\n- **Overexploitation**: hunting/fishing beyond sustainable yield",
           },
           {
             heading: "Conservation strategies",
+            figure: processFigure(
+              [
+                { title: "Protect habitat", subtitle: "Reserves, corridors, restoration", icon: "leaf" },
+                { title: "Manage sustainably", subtitle: "Quotas, breeding programs", icon: "check-circle" },
+                { title: "Reduce threats", subtitle: "Control pollution and invasives", icon: "zap" },
+                { title: "Monitor", subtitle: "Track populations over time", icon: "repeat" },
+              ],
+              { caption: "Strategies for conserving biodiversity" },
+            ),
             body: "- **Protected areas**: national parks, reserves\n- **Sustainable practices**: quotas, rotation, organic farming\n- **Restoration**: reforestation, wetland rebuilding\n- **Captive breeding**: zoos, seed banks\n- **Policy**: endangered species acts, emissions limits",
           },
           {
             heading: "Individual action",
+            figure: acctTable(
+              ["Action", "Impact"],
+              [
+                ["Reduce, reuse, recycle", "Less waste and resource use"],
+                ["Choose sustainable products", "Supports responsible sourcing"],
+                ["Conserve water and energy", "Lower environmental footprint"],
+                ["Support conservation", "Funds reserves and research"],
+              ],
+              { caption: "Actions individuals can take for the environment" },
+            ),
             body: "Individual choices matter: reducing waste, choosing sustainable products, supporting conservation organizations, and understanding ecological footprints.",
           },
         ],
@@ -362,6 +440,15 @@ export const lesson52: Lesson = {
         workedExample: {
           problem:
             "A lake suddenly has massive algal blooms every summer. What is the likely cause and consequence?",
+          figure: processFigure(
+            [
+              { title: "Fertilizer runoff", subtitle: "N and P enter the lake", icon: "droplets" },
+              { title: "Algal bloom", subtitle: "Algae grow explosively", icon: "leaf" },
+              { title: "Decomposition", subtitle: "Dead algae consumed by bacteria", icon: "repeat" },
+              { title: "Oxygen depletion", subtitle: "Fish kills / dead zone", icon: "x-circle" },
+            ],
+            { caption: "Eutrophication: nutrient pollution causes algal blooms and oxygen loss" },
+          ),
           solution:
             "Fertilizer runoff adds nitrogen/phosphorus → eutrophication. Algae die and decompose, consuming oxygen → fish kills (dead zone).",
         },
@@ -616,6 +703,68 @@ export const lesson52: Lesson = {
               "Framing as all-or-nothing; ignoring compromise options.",
             ],
             examinerNote: "3+3+4 = 10.",
+          },
+        },
+        {
+          id: "bio9-u5-human-impact-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the number of plant species recorded in two survey sites.\n\nUsing the figure, calculate the percentage increase in species richness from Site A to Site B.",
+          figure: acctTable(
+            ["Site", "Plant species recorded"],
+            [
+              ["Site A (urban park)", "18"],
+              ["Site B (nature reserve)", "24"],
+            ],
+            { caption: "Species richness at two survey sites" },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Percent increase",
+                answer: 33,
+                unit: "%",
+                tolerance: 0.5,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent change",
+                statement:
+                  "percent change = (new - old) / old x 100%",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the species counts from the figure: 18 at Site A and 24 at Site B.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Find the difference in species richness.",
+                working: "24-18=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Divide by the Site A value and convert to a percentage.",
+                working: "\\frac{6}{18}\\times100=33\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "33%",
+            commonErrors: [
+              "Dividing by 24 instead of 18, giving 25%.",
+              "Giving the difference 6 as a percentage.",
+            ],
+            examinerNote: "M1 correct values. M1 6. A1 33 (accept 33.3).",
           },
         },
       ],

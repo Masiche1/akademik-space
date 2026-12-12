@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "bio9-u2-lesson-2-1",
@@ -57,14 +62,48 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Stage 1: the light-dependent reactions",
+            figure: processFigure(
+              [
+                { title: "Light energy", subtitle: "Absorbed by chlorophyll", icon: "zap" },
+                { title: "Photolysis", subtitle: "Water splits → e⁻, H⁺, O₂", icon: "droplets" },
+                { title: "Electron transport", subtitle: "Builds ATP", icon: "repeat" },
+                { title: "NADP⁺ reduced", subtitle: "Makes NADPH", icon: "atom" },
+              ],
+              {
+                layout: "row",
+                caption: "Light-dependent reactions in the thylakoid membranes",
+              },
+            ),
             body: "These reactions occur in the **thylakoid membranes** of the chloroplast. Chlorophyll and other pigments absorb light energy, which excites electrons.\n\n- Light energy splits water (**photolysis**), releasing electrons, hydrogen ions and **oxygen gas**.\n- The energized electrons pass along an electron transport chain, which powers the formation of **ATP**.\n- The electrons finally reduce the carrier NADP$^+$ to **NADPH**.\n\nThe outputs are ATP, NADPH and $\\text{O}_2$. The oxygen released by plants comes from **water**, not from carbon dioxide.",
           },
           {
             heading: "Stage 2: the Calvin cycle",
+            figure: processFigure(
+              [
+                { title: "CO₂ fixation", subtitle: "Rubisco attaches CO₂ to RuBP", icon: "flask" },
+                { title: "G3P formation", subtitle: "ATP + NADPH supply energy", icon: "atom" },
+                { title: "Sugar export", subtitle: "Some G3P leaves for glucose", icon: "leaf" },
+                { title: "RuBP regeneration", subtitle: "Cycle continues", icon: "repeat" },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption: "The Calvin cycle in the stroma",
+              },
+            ),
             body: "The Calvin cycle takes place in the **stroma**. It does not use light directly, but it depends on the ATP and NADPH made in stage 1.\n\n- $\\text{CO}_2$ is attached to a five-carbon sugar by the enzyme rubisco (carbon fixation).\n- ATP and NADPH supply the energy and electrons to convert the fixed carbon into three-carbon sugars (G3P).\n- Some G3P leaves the cycle to build glucose and other organic molecules. The rest is used to regenerate the five-carbon sugar so the cycle can continue.\n\nThe cycle must turn six times to fix the six carbon atoms needed for one glucose molecule.",
           },
           {
             heading: "The overall equation",
+            figure: acctTable(
+              ["", "Reactants", "Products"],
+              [
+                ["Carbon dioxide / glucose", "$6\\text{CO}_2$", "$\\text{C}_6\\text{H}_{12}\\text{O}_6$"],
+                ["Water / oxygen", "$6\\text{H}_2\\text{O}$", "$6\\text{O}_2$"],
+                ["Energy", "light", "stored in glucose"],
+              ],
+              { caption: "Photosynthesis: light energy is stored as chemical energy" },
+            ),
             body: "Overall, light energy is stored as chemical energy in glucose.\n\n$$6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\xrightarrow{\\text{light}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$$\n\nIn words: carbon dioxide + water $\\rightarrow$ glucose + oxygen. Each side has 6 carbon, 12 hydrogen and 18 oxygen atoms, so the equation is balanced.",
           },
         ],
@@ -88,6 +127,15 @@ export const lesson21: Lesson = {
         workedExample: {
           problem:
             "A leaf cell is kept in the dark after a period in bright light. Predict what happens to the Calvin cycle and explain.",
+          figure: processFigure(
+            [
+              { title: "Light", subtitle: "Present, then removed", icon: "zap" },
+              { title: "Light-dependent reactions", subtitle: "Stop in the dark", icon: "droplets" },
+              { title: "ATP + NADPH", subtitle: "Supply runs out", icon: "battery" },
+              { title: "Calvin cycle", subtitle: "Stops without ATP/NADPH", icon: "flask" },
+            ],
+            { layout: "row", caption: "Why the Calvin cycle stops in the dark" },
+          ),
           solution:
             "In the dark the light-dependent reactions stop, so no new ATP or NADPH is made. The Calvin cycle needs both to convert fixed carbon into sugar, so after the small supply of ATP and NADPH is used up the Calvin cycle also stops, even though it does not use light directly.",
         },

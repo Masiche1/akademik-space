@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cycleFigure, dataGraph, plantFigure } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "s7-u4-lesson-4-3",
@@ -64,14 +65,17 @@ export const lesson43: Lesson = {
           {
             heading: "Real problems are interdisciplinary",
             body: "Climate change involves: physics (energy transfer), chemistry (greenhouse gases), biology (ecosystem impacts), earth science (atmosphere, oceans). Water pollution involves chemistry (contaminants), biology (organism effects), earth science (watershed dynamics).",
+            figure: acctTable(["Key point"], [["Climate change involves: physics (energy transfer), chemistry (greenhouse gases…"],["Water pollution involves chemistry (contaminants), biology (organism effects)…"]], { caption: "Real problems are interdisciplinary" }),
           },
           {
             heading: "Systems thinking",
             body: "Everything is connected: human activities → emissions → climate → ecosystems → human health. Feedback loops amplify or stabilize. Understanding one part requires understanding the whole system.",
+            figure: plantFigure({ caption: "Systems thinking" }),
           },
           {
             heading: "Science for solutions",
             body: "Interdisciplinary science informs solutions: renewable energy (physics + chemistry), conservation (biology + ecology), pollution control (chemistry + engineering). Effective solutions address root causes across systems.",
+            figure: acctTable(["Key point"], [["Interdisciplinary science informs solutions: renewable energy (physics + chemis…"],["Effective solutions address root causes across systems."]], { caption: "Science for solutions" }),
           },
         ],
         keyFormulas: [
@@ -89,6 +93,7 @@ export const lesson43: Lesson = {
             "Explain how fertilizer runoff affects a lake ecosystem using multiple disciplines.",
           solution:
             "Chemistry: nutrients dissolve in water; biology: algae bloom depletes oxygen; earth science: runoff carries nutrients from land; result: fish kills — all disciplines connect.",
+          figure: plantFigure({ caption: "Explain how fertilizer runoff affects a lake ecosystem using multiple…" }),
         },
       },
       questions: [
@@ -352,14 +357,17 @@ export const lesson43: Lesson = {
           {
             heading: "Human impacts",
             body: "Deforestation, pollution, overfishing, climate change — human activities stress Earth systems. Impacts cascade: one change affects multiple systems. Understanding impacts requires systems thinking.",
+            figure: acctTable(["Key point"], [["Deforestation, pollution, overfishing, climate change — human activities stress…"],["Impacts cascade: one change affects multiple systems."],["Understanding impacts requires systems thinking."]], { caption: "Human impacts" }),
           },
           {
             heading: "Sustainability principles",
             body: "Renewable resources used at sustainable rates. Pollution minimized or eliminated. Biodiversity protected. Future needs considered alongside present. Circular economy: waste becomes resource.",
+            figure: acctTable(["Key point"], [["Renewable resources used at sustainable rates."],["Pollution minimized or eliminated."],["Biodiversity protected."],["Future needs considered alongside present."]], { caption: "Sustainability principles" }),
           },
           {
             heading: "Solutions require trade-offs",
             body: "Every solution has costs: solar requires land and materials; recycling requires energy; conservation requires behavior change. Evaluate solutions by: effectiveness, feasibility, equity, and long-term sustainability.",
+            figure: acctTable(["Key point"], [["Every solution has costs: solar requires land and materials; recycling requires…"],["Evaluate solutions by: effectiveness, feasibility, equity, and long-term sustai…"]], { caption: "Solutions require trade-offs" }),
           },
         ],
         keyFormulas: [
@@ -373,6 +381,7 @@ export const lesson43: Lesson = {
           problem: "Is electric vehicles 'sustainable'?",
           solution:
             "Depends: zero tailpipe emissions but battery production has environmental costs; electricity source matters; still better than fossil fuels overall.",
+          figure: acctTable(["Key point"], [["Depends: zero tailpipe emissions but battery production has environmental costs…"]], { caption: "Is electric vehicles 'sustainable'?" }),
         },
       },
       questions: [
@@ -629,14 +638,17 @@ export const lesson43: Lesson = {
           {
             heading: "Complete concept map",
             body: "- **Life science**: cells, body systems, homeostasis, ecosystems, energy flow, nutrient cycling\n- **Physical science**: atoms, density, chemical reactions, energy changes\n- **Earth science**: rock cycle, plate tectonics, water cycle, weather, resources\n- **Scientific practice**: investigation design, data analysis, evidence evaluation, communication",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "Complete concept map" }),
           },
           {
             heading: "Big ideas",
             body: "Matter and energy flow through systems. Structure determines function. Systems interact through feedback. Science is evidence-based and provisional. Understanding requires multiple perspectives.",
+            figure: acctTable(["Key point"], [["Matter and energy flow through systems."],["Structure determines function."],["Systems interact through feedback."],["Science is evidence-based and provisional."]], { caption: "Big ideas" }),
           },
           {
             heading: "Science in your life",
             body: "Everyday phenomena connect to these concepts: cooking (chemistry), exercise (biology), weather (earth science), recycling (sustainability). Science isn't just in textbooks — it's how we understand and interact with the world.",
+            figure: acctTable(["Key point"], [["Everyday phenomena connect to these concepts: cooking (chemistry), exercise (bi…"],["Science isn't just in textbooks — it's how we understand and interact with the…"]], { caption: "Science in your life" }),
           },
         ],
         keyFormulas: [
@@ -654,6 +666,7 @@ export const lesson43: Lesson = {
             "Review: Explain photosynthesis using chemistry and biology concepts.",
           solution:
             "Chemistry: CO₂ + H₂O → C₆H₁₂O₆ + O₂ is a chemical reaction storing energy. Biology: plants use it for growth; oxygen supports animal respiration; energy flows through ecosystems.",
+          figure: acctTable(["Key point"], [["Chemistry: CO₂ + H₂O → C₆H₁₂O₆ + O₂ is a chemical reaction storing energy."],["Biology: plants use it for growth; oxygen supports animal respiration; energy f…"]], { caption: "Review: Explain photosynthesis using chemistry and biology concepts." }),
         },
       },
       questions: [
@@ -901,6 +914,43 @@ export const lesson43: Lesson = {
               "(a) reduced infiltration/groundwater (b) ecosystem collapse (c) conserve/capture/drought-resistant (d) all sciences connect.",
             commonErrors: ["Only addressing one aspect or discipline."],
             examinerNote: "3+3+2+2 = 10.",
+          },
+        },
+        {
+          id: "s7-u4-review-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Capstone: Interdisciplinary Science and Review — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

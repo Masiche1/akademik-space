@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "el10-u3",
   code: "3",
   title: "Paper 2: Poetry and Prose Texts and Imaginative Writing",
-  description: "Analyse language, form and structure in poetry and prose fiction, and write imaginative openings and well-structured narratives with resonant endings.",
+  description:
+    "Analyse language, form and structure in poetry and prose fiction, and write imaginative openings and well-structured narratives with resonant endings.",
   lessons: [lesson31, lesson32, lesson33],
 };

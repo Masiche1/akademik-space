@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "esc7-u2-lesson-2-2",
@@ -37,10 +38,35 @@ export const lesson22: Lesson = {
           {
             heading: "Signs of chemical reaction",
             body: "Chemical changes differ from physical changes — new substances form with different properties. Signs: **colour change**, **gas production** (bubbles), **temperature change** (exothermic=heats up, endothermic=cools down), **precipitate formation** (insoluble solid appears), **light/sound**.\n\n**Conservation of mass**: total mass of reactants = total mass of products — atoms are rearranged, not created/destroyed. This is why equations must balance.",
+            figure: acctTable(
+              ["Sign", "What you observe"],
+              [
+                ["Colour change", "Substance turns a different colour"],
+                ["Gas production", "Bubbles of gas form"],
+                ["Temperature change", "Mixture heats up or cools down"],
+                ["Precipitate", "Insoluble solid appears in solution"],
+              ],
+              {
+                caption:
+                  "Each sign shows a new substance has formed — a chemical change.",
+              },
+            ),
           },
           {
             heading: "Symbol equations",
             body: "Equations use chemical symbols: **word equation** describes in words; **symbol equation** uses formulas. **Balancing**: same number of each atom on both sides — adjust coefficients, never change formulas.\n\nExample: hydrogen + oxygen → water becomes 2H₂ + O₂ → 2H₂O (4 H atoms and 2 O atoms each side). Unbalanced equations violate conservation of mass.",
+            figure: acctTable(
+              ["Species", "H atoms", "O atoms"],
+              [
+                ["2H₂ + O₂ (reactants)", "4", "2"],
+                ["2H₂O (product)", "4", "2"],
+              ],
+              {
+                title: "Balancing 2H₂ + O₂ → 2H₂O",
+                caption:
+                  "Each element must have the same atom count on both sides.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -60,6 +86,19 @@ export const lesson22: Lesson = {
             "Write and balance: methane + oxygen → carbon dioxide + water.",
           solution:
             "CH₄ + 2O₂ → CO₂ + 2H₂O — balanced: 1 C, 4 H, 4 O each side.",
+          figure: acctTable(
+            ["Atom", "Reactants", "Products"],
+            [
+              ["C", "1", "1"],
+              ["H", "4", "4"],
+              ["O", "4", "4"],
+            ],
+            {
+              title: "CH₄ + 2O₂ → CO₂ + 2H₂O",
+              caption:
+                "Check each atom is conserved — the equation is balanced.",
+            },
+          ),
         },
       },
       questions: [
@@ -270,10 +309,51 @@ export const lesson22: Lesson = {
           {
             heading: "Acids and alkalis",
             body: "**Acids**: pH < 7, produce H⁺ ions, taste sour (don't taste chemicals!), react with metals → hydrogen, react with carbonates → CO₂, turn litmus red, have pH 0-6. Examples: HCl, H₂SO₄, citric acid, vinegar.\n\n**Alkalis**: soluble bases, pH > 7, produce OH⁻ ions, feel slippery (don't touch!), turn litmus blue, react with acids → salt + water (neutralisation). Examples: NaOH, KOH, ammonia, soap.",
+            figure: compareTables(
+              {
+                title: "Acids",
+                columns: ["Property", "Detail"],
+                rows: [
+                  ["pH", "Below 7"],
+                  ["Ions", "H⁺"],
+                  ["Litmus", "Red"],
+                  ["With metal", "Salt + hydrogen"],
+                ],
+              },
+              {
+                title: "Alkalis",
+                columns: ["Property", "Detail"],
+                rows: [
+                  ["pH", "Above 7"],
+                  ["Ions", "OH⁻"],
+                  ["Litmus", "Blue"],
+                  ["With acid", "Salt + water"],
+                ],
+              },
+              {
+                caption:
+                  "Acids and alkalis have opposite pH, ions and indicator colours.",
+              },
+            ),
           },
           {
             heading: "pH scale and neutralisation",
             body: "**pH scale** 0-14: 0-6 acids (strong→weak), 7 neutral, 8-14 alkalis (weak→strong). Each unit is 10× concentration change — pH 3 is 10× more acidic than pH 4.\n\n**Neutralisation**: acid + alkali → salt + water. HCl + NaOH → NaCl + H₂O. Used in: indigestion tablets (neutralise stomach acid), soil treatment (lime for acidic soil), bee stings (vinegar for alkaline sting, baking soda for acidic).",
+            figure: acctTable(
+              ["pH", "Type", "Relative acidity"],
+              [
+                ["1", "Strong acid", "$10^{6}$ times more H⁺ than pH 7"],
+                ["3", "Weak acid", "$10^{4}$ times more H⁺ than pH 7"],
+                ["7", "Neutral", "Reference point"],
+                ["10", "Weak alkali", "$10^{3}$ times more OH⁻ than pH 7"],
+                ["13", "Strong alkali", "$10^{6}$ times more OH⁻ than pH 7"],
+              ],
+              {
+                title: "pH scale is logarithmic",
+                caption:
+                  "Each pH step represents a tenfold change in ion concentration.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -292,6 +372,19 @@ export const lesson22: Lesson = {
             "A solution has pH 2. Is it acid or alkali? How does it compare to pH 4?",
           solution:
             "Acid (below 7); pH 2 is 10× more acidic than pH 4 (each pH unit = 10× difference).",
+          figure: acctTable(
+            ["pH", "Classification", "H⁺ concentration relative to pH 4"],
+            [
+              ["2", "Acid", "10× higher"],
+              ["4", "Acid", "Reference"],
+              ["7", "Neutral", "Much lower H⁺"],
+            ],
+            {
+              title: "pH comparison",
+              caption:
+                "Two pH units below pH 4 means ten times more acidic.",
+            },
+          ),
         },
       },
       questions: [
@@ -466,6 +559,75 @@ export const lesson22: Lesson = {
             finalAnswer:
               "(a) lime/alkali to neutralise (b) acid+alkali→salt+water (c) pH test confirms neutralisation",
             commonErrors: ["Wrong substance.", "No verification."],
+          },
+        },
+        {
+          id: "esc7-u2-acids-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows the pH of four household liquids. Use the table to identify the strongest acid, calculate how many times more H⁺ ions it contains than the pH 6 liquid, and explain what would happen if the strongest acid were mixed with an alkali.",
+          figure: acctTable(
+            ["Liquid", "pH"],
+            [
+              ["Vinegar", "3"],
+              ["Rain water", "6"],
+              ["Soap solution", "9"],
+              ["Drain cleaner", "13"],
+            ],
+            {
+              title: "Household pH values",
+              caption:
+                "Each pH unit represents a tenfold difference in ion concentration.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "pH scale",
+                statement:
+                  "pH below 7 is acidic; each unit is a tenfold change in H⁺ concentration.",
+              },
+              {
+                kind: "principle",
+                name: "Neutralisation",
+                statement: "Acid + alkali → salt + water.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Vinegar (pH 3) is the strongest acid in the table.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Difference = 6 − 3 = 3 pH units; $10^{3}$ times more H⁺.",
+                working: "10^{6-3}=10^3=1000",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The acid would neutralise the alkali, forming salt and water.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The pH would move toward 7 as H⁺ and OH⁻ react.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "Vinegar is strongest; it has 1000 times more H⁺ than rain water; with an alkali it neutralises to salt and water, moving pH toward 7.",
+            commonErrors: [
+              "Choosing drain cleaner as the acid.",
+              "Using a linear factor instead of powers of ten.",
+            ],
           },
         },
       ],

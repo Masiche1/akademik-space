@@ -7,18 +7,39 @@ export const lesson91: Lesson = {
   goal: "I CAN plan and deliver a clear spoken presentation and contribute effectively to group discussion.",
   standards: ["0861 Speaking: presentation and discussion"],
   vocabulary: [
-    { term: "Presentation", definition: "A structured spoken delivery of information to an audience." },
-    { term: "Eye contact", definition: "Looking at audience members to engage them and show confidence." },
-    { term: "Pace", definition: "The speed of delivery — too fast loses the audience, too slow bores them." },
-    { term: "Projection", definition: "Speaking loudly and clearly enough for everyone to hear." },
-    { term: "Discussion", definition: "A structured exchange of views between speakers." },
-    { term: "Turn-taking", definition: "Waiting for and respecting others' speaking turns." },
+    {
+      term: "Presentation",
+      definition: "A structured spoken delivery of information to an audience.",
+    },
+    {
+      term: "Eye contact",
+      definition:
+        "Looking at audience members to engage them and show confidence.",
+    },
+    {
+      term: "Pace",
+      definition:
+        "The speed of delivery — too fast loses the audience, too slow bores them.",
+    },
+    {
+      term: "Projection",
+      definition: "Speaking loudly and clearly enough for everyone to hear.",
+    },
+    {
+      term: "Discussion",
+      definition: "A structured exchange of views between speakers.",
+    },
+    {
+      term: "Turn-taking",
+      definition: "Waiting for and respecting others' speaking turns.",
+    },
   ],
   concepts: [
     {
       id: "cile-u9-presentation-skills",
       title: "Delivering a presentation",
-      skill: "Plan structure, engage the audience and deliver a clear spoken presentation.",
+      skill:
+        "Plan structure, engage the audience and deliver a clear spoken presentation.",
       lesson: {
         sections: [
           {
@@ -35,11 +56,17 @@ export const lesson91: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Presentation formula", statement: "Hook → signposted points → confident close. Delivery: eye contact, pace, volume, body language." },
+          {
+            name: "Presentation formula",
+            statement:
+              "Hook → signposted points → confident close. Delivery: eye contact, pace, volume, body language.",
+          },
         ],
         workedExample: {
-          problem: "Presentation on 'Why reading matters' — plan the structure.",
-          solution: "Hook: 'Imagine a world without stories.' Points: (1) reading builds vocabulary, (2) reading develops empathy, (3) reading is lifelong learning. Close: 'Reading opens doors — start today.'",
+          problem:
+            "Presentation on 'Why reading matters' — plan the structure.",
+          solution:
+            "Hook: 'Imagine a world without stories.' Points: (1) reading builds vocabulary, (2) reading develops empathy, (3) reading is lifelong learning. Close: 'Reading opens doors — start today.'",
         },
       },
       questions: [
@@ -60,13 +87,26 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Signposting", statement: "Guides audience through structure — 'first', 'secondly', 'finally'." },
+              {
+                kind: "technique",
+                name: "Signposting",
+                statement:
+                  "Guides audience through structure — 'first', 'secondly', 'finally'.",
+              },
             ],
             steps: [
-              { reasoning: "Signposts orient the listener to where they are in the presentation.", working: "\\text{orientation}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Signposts orient the listener to where they are in the presentation.",
+                working: "\\text{orientation}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** To guide the audience through the structure",
-            commonErrors: ["Choosing (a) — signposting is about clarity, not vocabulary display."],
+            commonErrors: [
+              "Choosing (a) — signposting is about clarity, not vocabulary display.",
+            ],
           },
         },
         {
@@ -77,14 +117,33 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Delivery vs reading", statement: "Reading removes eye contact, natural pace and audience engagement." },
+              {
+                kind: "technique",
+                name: "Delivery vs reading",
+                statement:
+                  "Reading removes eye contact, natural pace and audience engagement.",
+              },
             ],
             steps: [
-              { reasoning: "Reading from notes means no eye contact and flat delivery.", working: "\\text{no eye contact}", marks: 1, markCode: "AO2" },
-              { reasoning: "Presentations should sound like natural speech — memorise points, not scripts.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Reading from notes means no eye contact and flat delivery.",
+                working: "\\text{no eye contact}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Presentations should sound like natural speech — memorise points, not scripts.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Reading word-for-word removes eye contact, natural pacing and engagement — it sounds like reading, not speaking. Memorising key points allows natural delivery.",
-            commonErrors: ["Saying 'it is boring' — the issue is delivery quality, not content."],
+            finalAnswer:
+              "Reading word-for-word removes eye contact, natural pacing and engagement — it sounds like reading, not speaking. Memorising key points allows natural delivery.",
+            commonErrors: [
+              "Saying 'it is boring' — the issue is delivery quality, not content.",
+            ],
           },
         },
         {
@@ -95,16 +154,43 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pace control", statement: "Too fast loses the audience; practise timing and slowing down." },
+              {
+                kind: "skill",
+                name: "Pace control",
+                statement:
+                  "Too fast loses the audience; practise timing and slowing down.",
+              },
             ],
             steps: [
-              { reasoning: "Consequence: audience cannot follow or absorb information.", working: "\\text{can't follow}", marks: 1, markCode: "AO2" },
-              { reasoning: "Consequence: speaker looks nervous or unprepared.", marks: 1, markCode: "AO2" },
-              { reasoning: "Fix: practise with timing, add pauses, slow down deliberately.", marks: 1, markCode: "AO2" },
-              { reasoning: "Fix: prepare more content or expand examples.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Consequence: audience cannot follow or absorb information.",
+                working: "\\text{can't follow}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Consequence: speaker looks nervous or unprepared.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Fix: practise with timing, add pauses, slow down deliberately.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Fix: prepare more content or expand examples.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Consequences: audience can't follow, speaker looks nervous. Fixes: practise timing, add deliberate pauses, expand content with examples, slow down.",
-            commonErrors: ["Only listing consequences without fixes — the question asks for both."],
+            finalAnswer:
+              "Consequences: audience can't follow, speaker looks nervous. Fixes: practise timing, add deliberate pauses, expand content with examples, slow down.",
+            commonErrors: [
+              "Only listing consequences without fixes — the question asks for both.",
+            ],
           },
         },
         {
@@ -113,39 +199,133 @@ export const lesson91: Lesson = {
           totalMarks: 9,
           stem: "You are preparing a 3-minute presentation on a topic of your choice.",
           parts: [
-            { label: "a", prompt: "Write your opening hook and introduction.", marks: 2 },
-            { label: "b", prompt: "List your three main points with signposting.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write your opening hook and introduction.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "List your three main points with signposting.",
+              marks: 3,
+            },
             { label: "c", prompt: "Write your conclusion.", marks: 2 },
-            { label: "d", prompt: "List two delivery techniques you will use.", marks: 2 },
+            {
+              label: "d",
+              prompt: "List two delivery techniques you will use.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Presentation planning", statement: "Hook → signposted points → confident close, delivered with engagement techniques." },
+              {
+                kind: "technique",
+                name: "Presentation planning",
+                statement:
+                  "Hook → signposted points → confident close, delivered with engagement techniques.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Hook engages; introduction states topic clearly.", working: "\\text{hook}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Appropriate for audience.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Three points present and logical.", working: "\\text{points}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Signposting used.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Points are developed enough for 3 minutes.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Conclusion summarises and ends confidently.", working: "\\text{close}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "No new information introduced.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Two delivery techniques listed.", working: "\\text{techniques}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Techniques are specific and applicable.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Hook engages; introduction states topic clearly.",
+                working: "\\text{hook}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Appropriate for audience.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Three points present and logical.",
+                working: "\\text{points}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Signposting used.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Points are developed enough for 3 minutes.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Conclusion summarises and ends confidently.",
+                working: "\\text{close}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "No new information introduced.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "Two delivery techniques listed.",
+                working: "\\text{techniques}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Techniques are specific and applicable.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) engaging hook + intro (b) three signposted points (c) confident conclusion (d) two delivery techniques",
+            finalAnswer:
+              "(a) engaging hook + intro (b) three signposted points (c) confident conclusion (d) two delivery techniques",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Engaging opening.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Engaging opening.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Weak.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Three developed signposted points.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Confident conclusion.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Three developed signposted points.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Confident conclusion.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Weak.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two specific techniques.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two specific techniques.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
-            commonErrors: ["In (b) listing topics without signposting or development."],
+            commonErrors: [
+              "In (b) listing topics without signposting or development.",
+            ],
           },
         },
         {
@@ -159,19 +339,36 @@ export const lesson91: Lesson = {
               { id: "a", text: "To read your notes aloud" },
               { id: "b", text: "To give the conclusion first" },
               { id: "c", text: "To list every detail of the presentation" },
-              { id: "d", text: "To grab the audience's attention and introduce the topic" },
+              {
+                id: "d",
+                text: "To grab the audience's attention and introduce the topic",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hook", statement: "An attention-grabbing opening that introduces the topic." },
+              {
+                kind: "definition",
+                name: "Hook",
+                statement:
+                  "An attention-grabbing opening that introduces the topic.",
+              },
             ],
             steps: [
-              { reasoning: "The hook engages the audience before the main points begin.", working: "\\text{engage}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The hook engages the audience before the main points begin.",
+                working: "\\text{engage}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** To grab the audience's attention and introduce the topic",
-            commonErrors: ["Choosing (a) — the hook is brief; detail comes in the body."],
+            finalAnswer:
+              "**(d)** To grab the audience's attention and introduce the topic",
+            commonErrors: [
+              "Choosing (a) — the hook is brief; detail comes in the body.",
+            ],
           },
         },
         {
@@ -182,7 +379,10 @@ export const lesson91: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Signposting with words like 'first' and 'finally'" },
+              {
+                id: "a",
+                text: "Signposting with words like 'first' and 'finally'",
+              },
               { id: "b", text: "Speaking as fast as possible" },
               { id: "c", text: "Avoiding all pauses" },
               { id: "d", text: "Reading directly from notes" },
@@ -191,13 +391,27 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Signposting", statement: "Orienting phrases guide listeners through the structure." },
+              {
+                kind: "technique",
+                name: "Signposting",
+                statement:
+                  "Orienting phrases guide listeners through the structure.",
+              },
             ],
             steps: [
-              { reasoning: "Signposts tell the audience where they are and what comes next.", working: "\\text{orient}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Signposts tell the audience where they are and what comes next.",
+                working: "\\text{orient}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** Signposting with words like 'first' and 'finally'",
-            commonErrors: ["Choosing (a) — speed reduces comprehension, not structure."],
+            finalAnswer:
+              "**(a)** Signposting with words like 'first' and 'finally'",
+            commonErrors: [
+              "Choosing (a) — speed reduces comprehension, not structure.",
+            ],
           },
         },
         {
@@ -210,20 +424,37 @@ export const lesson91: Lesson = {
             choices: [
               { id: "a", text: "Read them as fast as you can" },
               { id: "b", text: "Hide them completely and never check" },
-              { id: "c", text: "Memorise key points and glance at them occasionally" },
+              {
+                id: "c",
+                text: "Memorise key points and glance at them occasionally",
+              },
               { id: "d", text: "Read them word-for-word" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Note use", statement: "Notes are prompts, not scripts — memorise points, glance for prompts." },
+              {
+                kind: "technique",
+                name: "Note use",
+                statement:
+                  "Notes are prompts, not scripts — memorise points, glance for prompts.",
+              },
             ],
             steps: [
-              { reasoning: "Memorised key points allow natural delivery with occasional glances for prompts.", working: "\\text{prompts}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Memorised key points allow natural delivery with occasional glances for prompts.",
+                working: "\\text{prompts}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(c)** Memorise key points and glance at them occasionally",
-            commonErrors: ["Choosing (a) — word-for-word reading kills engagement."],
+            finalAnswer:
+              "**(c)** Memorise key points and glance at them occasionally",
+            commonErrors: [
+              "Choosing (a) — word-for-word reading kills engagement.",
+            ],
           },
         },
         {
@@ -243,13 +474,26 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Projection", statement: "Speak loudly and clearly enough for the whole room." },
+              {
+                kind: "technique",
+                name: "Projection",
+                statement:
+                  "Speak loudly and clearly enough for the whole room.",
+              },
             ],
             steps: [
-              { reasoning: "Projection ensures audibility without shouting or rushing.", working: "\\text{project}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Projection ensures audibility without shouting or rushing.",
+                working: "\\text{project}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(d)** Project their voice so everyone can hear",
-            commonErrors: ["Choosing (a) — faster speech is harder to hear, not easier."],
+            commonErrors: [
+              "Choosing (a) — faster speech is harder to hear, not easier.",
+            ],
           },
         },
         {
@@ -263,19 +507,34 @@ export const lesson91: Lesson = {
               { id: "a", text: "To check the time" },
               { id: "b", text: "To build anticipation and signal importance" },
               { id: "c", text: "To apologise for a mistake" },
-              { id: "d", text: "To fill silence because the speaker forgot their words" },
+              {
+                id: "d",
+                text: "To fill silence because the speaker forgot their words",
+              },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pauses", statement: "Silence before key points builds anticipation." },
+              {
+                kind: "technique",
+                name: "Pauses",
+                statement: "Silence before key points builds anticipation.",
+              },
             ],
             steps: [
-              { reasoning: "A planned pause makes the audience listen for what follows.", working: "\\text{anticipation}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "A planned pause makes the audience listen for what follows.",
+                working: "\\text{anticipation}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(b)** To build anticipation and signal importance",
-            commonErrors: ["Choosing (a) — a planned pause is a technique, not a memory lapse."],
+            commonErrors: [
+              "Choosing (a) — a planned pause is a technique, not a memory lapse.",
+            ],
           },
         },
         {
@@ -289,14 +548,31 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Timing", statement: "Plan time for each section so the presentation fits its slot." },
+              {
+                kind: "skill",
+                name: "Timing",
+                statement:
+                  "Plan time for each section so the presentation fits its slot.",
+              },
             ],
             steps: [
-              { reasoning: "Total time is 5 minutes; opening takes 1 and body takes 3.", working: "5-1-3=1", marks: 1, markCode: "AO2" },
-              { reasoning: "The remaining minute is for the conclusion.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Total time is 5 minutes; opening takes 1 and body takes 3.",
+                working: "5-1-3=1",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "The remaining minute is for the conclusion.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "1 minute",
-            commonErrors: ["Answering 5 — the opening and body already take 4 minutes."],
+            commonErrors: [
+              "Answering 5 — the opening and body already take 4 minutes.",
+            ],
           },
         },
         {
@@ -313,14 +589,33 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Timing calculation", statement: "Body = sum of points; total = hook + body + conclusion." },
+              {
+                kind: "skill",
+                name: "Timing calculation",
+                statement:
+                  "Body = sum of points; total = hook + body + conclusion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Three points at 60 s each: 3 x 60 = 180 s.", working: "3 \\times 60 = 180", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Total = 30 + 180 + 30 = 270 s.", working: "30+180+30=270", marks: 2, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "Three points at 60 s each: 3 x 60 = 180 s.",
+                working: "3 \\times 60 = 180",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Total = 30 + 180 + 30 = 270 s.",
+                working: "30+180+30=270",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 180 s (b) 270 s",
-            commonErrors: ["Forgetting the hook and conclusion when finding the total."],
+            commonErrors: [
+              "Forgetting the hook and conclusion when finding the total.",
+            ],
           },
         },
         {
@@ -338,16 +633,44 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Mark awareness", statement: "Check that mark allocations sum to the total and match the question's parts." },
+              {
+                kind: "skill",
+                name: "Mark awareness",
+                statement:
+                  "Check that mark allocations sum to the total and match the question's parts.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Body points carry 4 marks.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Opening plus conclusion = 2 + 2 = 4.", working: "2+2=4", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Delivery carries 1 mark.", marks: 1, markCode: "AO2" },
-              { reasoning: "Check: 4 + 4 + 1 = 9, matching the total.", working: "4+4+1=9", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Body points carry 4 marks.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Opening plus conclusion = 2 + 2 = 4.",
+                working: "2+2=4",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Delivery carries 1 mark.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Check: 4 + 4 + 1 = 9, matching the total.",
+                working: "4+4+1=9",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 4 (b) 4 (c) 1",
-            commonErrors: ["Answering part (b) as 2 — opening and conclusion are combined."],
+            commonErrors: [
+              "Answering part (b) as 2 — opening and conclusion are combined.",
+            ],
           },
         },
         {
@@ -361,14 +684,30 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time allocation", statement: "Body time = total minus opening and conclusion." },
+              {
+                kind: "skill",
+                name: "Time allocation",
+                statement: "Body time = total minus opening and conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Opening + conclusion = 2 minutes used.", working: "1+1=2", marks: 1, markCode: "AO2" },
-              { reasoning: "Body = 6 - 2 = 4 minutes.", working: "6-2=4", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Opening + conclusion = 2 minutes used.",
+                working: "1+1=2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Body = 6 - 2 = 4 minutes.",
+                working: "6-2=4",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "4 minutes",
-            commonErrors: ["Answering 6 — forgetting to subtract opening and conclusion."],
+            commonErrors: [
+              "Answering 6 — forgetting to subtract opening and conclusion.",
+            ],
           },
         },
         {
@@ -379,14 +718,33 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pace", statement: "Varying speed keeps the audience engaged and emphasises key points." },
+              {
+                kind: "technique",
+                name: "Pace",
+                statement:
+                  "Varying speed keeps the audience engaged and emphasises key points.",
+              },
             ],
             steps: [
-              { reasoning: "A constant pace becomes monotonous — the audience tunes out.", working: "\\text{monotonous}", marks: 1, markCode: "AO2" },
-              { reasoning: "Slowing for key points and speeding through transitions creates emphasis and momentum.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "A constant pace becomes monotonous — the audience tunes out.",
+                working: "\\text{monotonous}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Slowing for key points and speeding through transitions creates emphasis and momentum.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Varying pace prevents monotony, keeps attention and highlights important points — slow down for key ideas, move faster through transitions.",
-            commonErrors: ["Saying 'it is more interesting' without explaining the mechanism."],
+            finalAnswer:
+              "Varying pace prevents monotony, keeps attention and highlights important points — slow down for key ideas, move faster through transitions.",
+            commonErrors: [
+              "Saying 'it is more interesting' without explaining the mechanism.",
+            ],
           },
         },
         {
@@ -397,15 +755,39 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Delivery improvement", statement: "Target specific weaknesses: eye contact, vocal variety, pace." },
+              {
+                kind: "skill",
+                name: "Delivery improvement",
+                statement:
+                  "Target specific weaknesses: eye contact, vocal variety, pace.",
+              },
             ],
             steps: [
-              { reasoning: "Improvement 1: make eye contact — scan the room instead of staring at notes.", working: "\\text{eye contact}", marks: 1, markCode: "AO2" },
-              { reasoning: "Improvement 2: vary pitch and pace — monotone delivery loses the audience.", marks: 1, markCode: "AO2" },
-              { reasoning: "Improvement 2 also addresses the short finish: expand with examples or pauses.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Improvement 1: make eye contact — scan the room instead of staring at notes.",
+                working: "\\text{eye contact}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Improvement 2: vary pitch and pace — monotone delivery loses the audience.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Improvement 2 also addresses the short finish: expand with examples or pauses.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Make eye contact and scan the room; vary pitch and pace, and use the full time by adding examples or deliberate pauses.",
-            commonErrors: ["Suggesting 'practise more' without naming specific techniques."],
+            finalAnswer:
+              "Make eye contact and scan the room; vary pitch and pace, and use the full time by adding examples or deliberate pauses.",
+            commonErrors: [
+              "Suggesting 'practise more' without naming specific techniques.",
+            ],
           },
         },
         {
@@ -416,16 +798,45 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation structure", statement: "Hook → signposted points → confident close gives the audience a clear path." },
+              {
+                kind: "skill",
+                name: "Presentation structure",
+                statement:
+                  "Hook → signposted points → confident close gives the audience a clear path.",
+              },
             ],
             steps: [
-              { reasoning: "Diagnose: lack of structure leaves the audience lost.", working: "\\text{structure}", marks: 1, markCode: "AO2" },
-              { reasoning: "Technique 1: plan an opening hook that states the topic.", marks: 1, markCode: "AO2" },
-              { reasoning: "Technique 2: order 2-3 main points and signpost them ('first', 'secondly', 'finally').", marks: 1, markCode: "AO2" },
-              { reasoning: "Technique 3: end with a conclusion that summarises and closes confidently.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Diagnose: lack of structure leaves the audience lost.",
+                working: "\\text{structure}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Technique 1: plan an opening hook that states the topic.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Technique 2: order 2-3 main points and signpost them ('first', 'secondly', 'finally').",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Technique 3: end with a conclusion that summarises and closes confidently.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Advise planning a hook + topic statement, ordering and signposting 2-3 main points, and finishing with a summary conclusion — the hook-points-close structure.",
-            commonErrors: ["Listing delivery tips only — the problem is structural, not vocal."],
+            finalAnswer:
+              "Advise planning a hook + topic statement, ordering and signposting 2-3 main points, and finishing with a summary conclusion — the hook-points-close structure.",
+            commonErrors: [
+              "Listing delivery tips only — the problem is structural, not vocal.",
+            ],
           },
         },
       ],
@@ -433,7 +844,8 @@ export const lesson91: Lesson = {
     {
       id: "cile-u9-discussion-skills",
       title: "Discussion and debate skills",
-      skill: "Contribute to discussion with relevant points, respectful disagreement and active listening.",
+      skill:
+        "Contribute to discussion with relevant points, respectful disagreement and active listening.",
       lesson: {
         sections: [
           {
@@ -450,11 +862,17 @@ export const lesson91: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Discussion skills", statement: "Build + disagree respectfully + ask questions + respect turns = effective discussion." },
+          {
+            name: "Discussion skills",
+            statement:
+              "Build + disagree respectfully + ask questions + respect turns = effective discussion.",
+          },
         ],
         workedExample: {
-          problem: "Discussing 'Homework should be banned.' Give a respectful disagreement.",
-          solution: "'I see your point about stress, but I think homework builds independent learning skills. Could you explain how you'd replace it?' — acknowledges their view, offers counter, asks for elaboration.",
+          problem:
+            "Discussing 'Homework should be banned.' Give a respectful disagreement.",
+          solution:
+            "'I see your point about stress, but I think homework builds independent learning skills. Could you explain how you'd replace it?' — acknowledges their view, offers counter, asks for elaboration.",
         },
       },
       questions: [
@@ -467,7 +885,10 @@ export const lesson91: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Taking notes while others speak" },
-              { id: "b", text: "Waiting for and respecting others' speaking turns" },
+              {
+                id: "b",
+                text: "Waiting for and respecting others' speaking turns",
+              },
               { id: "c", text: "Speaking as fast as possible" },
               { id: "d", text: "Agreeing with everything" },
             ],
@@ -475,13 +896,26 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Turn-taking", statement: "Respecting speaking order — wait, don't interrupt." },
+              {
+                kind: "definition",
+                name: "Turn-taking",
+                statement: "Respecting speaking order — wait, don't interrupt.",
+              },
             ],
             steps: [
-              { reasoning: "Turn-taking = orderly exchange of speaking opportunities.", working: "\\text{orderly}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Turn-taking = orderly exchange of speaking opportunities.",
+                working: "\\text{orderly}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(b)** Waiting for and respecting others' speaking turns",
-            commonErrors: ["Choosing (a) — speed is irrelevant to turn-taking."],
+            finalAnswer:
+              "**(b)** Waiting for and respecting others' speaking turns",
+            commonErrors: [
+              "Choosing (a) — speed is irrelevant to turn-taking.",
+            ],
           },
         },
         {
@@ -492,14 +926,34 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Respectful disagreement", statement: "Acknowledge the view, then offer a counter — never attack the person." },
+              {
+                kind: "technique",
+                name: "Respectful disagreement",
+                statement:
+                  "Acknowledge the view, then offer a counter — never attack the person.",
+              },
             ],
             steps: [
-              { reasoning: "Problem: 'completely wrong' attacks the person, not the idea.", working: "\\text{ad hominem}", marks: 1, markCode: "AO2" },
-              { reasoning: "Fix: 'I see it differently — I think...' or 'I understand your view, but...'", working: "\\text{acknowledge + counter}", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Problem: 'completely wrong' attacks the person, not the idea.",
+                working: "\\text{ad hominem}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Fix: 'I see it differently — I think...' or 'I understand your view, but...'",
+                working: "\\text{acknowledge + counter}",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "'I see it differently — I think the evidence suggests otherwise.' or 'I understand your view, but I have a different interpretation.'",
-            commonErrors: ["'I disagree' alone — need to acknowledge then counter, not just negate."],
+            finalAnswer:
+              "'I see it differently — I think the evidence suggests otherwise.' or 'I understand your view, but I have a different interpretation.'",
+            commonErrors: [
+              "'I disagree' alone — need to acknowledge then counter, not just negate.",
+            ],
           },
         },
         {
@@ -510,16 +964,45 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Debate", statement: "Strong arguments have evidence; refutation targets the strongest point." },
+              {
+                kind: "skill",
+                name: "Debate",
+                statement:
+                  "Strong arguments have evidence; refutation targets the strongest point.",
+              },
             ],
             steps: [
-              { reasoning: "Proposition argument: uniforms reduce bullying based on clothing and promote equality.", working: "\\text{argument}", marks: 1, markCode: "AO2" },
-              { reasoning: "Refutation strategy: target the equality claim — uniforms don't stop other forms of bullying.", working: "\\text{refute}", marks: 1, markCode: "AO2" },
-              { reasoning: "Counter-evidence: bullying continues in uniformed schools via other markers.", marks: 1, markCode: "AO2" },
-              { reasoning: "Clear, logical exchange.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Proposition argument: uniforms reduce bullying based on clothing and promote equality.",
+                working: "\\text{argument}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Refutation strategy: target the equality claim — uniforms don't stop other forms of bullying.",
+                working: "\\text{refute}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Counter-evidence: bullying continues in uniformed schools via other markers.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Clear, logical exchange.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Proposition: uniforms reduce clothing-based bullying and promote equality. Refutation: bullying persists through other markers (accessories, attitude); uniforms restrict self-expression without eliminating inequality.",
-            commonErrors: ["Repeating your own case instead of addressing the opponent's point."],
+            finalAnswer:
+              "Proposition: uniforms reduce clothing-based bullying and promote equality. Refutation: bullying persists through other markers (accessories, attitude); uniforms restrict self-expression without eliminating inequality.",
+            commonErrors: [
+              "Repeating your own case instead of addressing the opponent's point.",
+            ],
           },
         },
         {
@@ -528,37 +1011,130 @@ export const lesson91: Lesson = {
           totalMarks: 9,
           stem: "You are participating in a group discussion on 'Should school uniforms be compulsory?'",
           parts: [
-            { label: "a", prompt: "State your position in one sentence.", marks: 1 },
+            {
+              label: "a",
+              prompt: "State your position in one sentence.",
+              marks: 1,
+            },
             { label: "b", prompt: "Give two supporting reasons.", marks: 3 },
-            { label: "c", prompt: "Anticipate and refute one counter-argument.", marks: 3 },
-            { label: "d", prompt: "Write a sentence that builds on someone else's point.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Anticipate and refute one counter-argument.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Write a sentence that builds on someone else's point.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Discussion contribution", statement: "Position → reasons → refutation → building on others = full contribution." },
+              {
+                kind: "skill",
+                name: "Discussion contribution",
+                statement:
+                  "Position → reasons → refutation → building on others = full contribution.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Clear position stated.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Two relevant reasons given.", working: "\\text{reasons}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Reasons are developed.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Reasons are logical.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Counter-argument identified accurately.", working: "\\text{counter}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Refutation addresses the point directly.", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Refutation is logical.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Builds on another's point explicitly.", working: "\\text{build}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Extension adds new insight.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Clear position stated.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Two relevant reasons given.",
+                working: "\\text{reasons}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Reasons are developed.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Reasons are logical.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Counter-argument identified accurately.",
+                working: "\\text{counter}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Refutation addresses the point directly.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Refutation is logical.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "Builds on another's point explicitly.",
+                working: "\\text{build}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Extension adds new insight.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) clear position (b) two developed reasons (c) counter-argument refuted logically (d) point built upon",
+            finalAnswer:
+              "(a) clear position (b) two developed reasons (c) counter-argument refuted logically (d) point built upon",
             levels: [
-              { level: "Level 2", marks: "1-3", descriptor: "Position and reasons clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-3",
+                descriptor: "Position and reasons clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Counter-argument refuted logically.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Point built upon effectively.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Counter-argument refuted logically.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Point built upon effectively.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (c) attacking the person rather than the argument."],
+            commonErrors: [
+              "In (c) attacking the person rather than the argument.",
+            ],
           },
         },
         {
@@ -569,22 +1145,42 @@ export const lesson91: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Ignoring their point and starting a new topic" },
+              {
+                id: "a",
+                text: "Ignoring their point and starting a new topic",
+              },
               { id: "b", text: "Interrupting to finish their sentence" },
               { id: "c", text: "Agreeing with everything they say" },
-              { id: "d", text: "Adding to or extending another speaker's idea" },
+              {
+                id: "d",
+                text: "Adding to or extending another speaker's idea",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Building on", statement: "Extending another's idea — e.g. 'Building on Sam's point...'" },
+              {
+                kind: "definition",
+                name: "Building on",
+                statement:
+                  "Extending another's idea — e.g. 'Building on Sam's point...'",
+              },
             ],
             steps: [
-              { reasoning: "Building on adds to an existing contribution rather than replacing it.", working: "\\text{extend}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Building on adds to an existing contribution rather than replacing it.",
+                working: "\\text{extend}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** Adding to or extending another speaker's idea",
-            commonErrors: ["Choosing (a) — building on can include respectful disagreement, not just agreement."],
+            finalAnswer:
+              "**(d)** Adding to or extending another speaker's idea",
+            commonErrors: [
+              "Choosing (a) — building on can include respectful disagreement, not just agreement.",
+            ],
           },
         },
         {
@@ -604,13 +1200,26 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Respectful disagreement", statement: "Acknowledge then counter — never attack the person." },
+              {
+                kind: "technique",
+                name: "Respectful disagreement",
+                statement:
+                  "Acknowledge then counter — never attack the person.",
+              },
             ],
             steps: [
-              { reasoning: "'I see it differently because...' acknowledges the view and offers reasoning.", working: "\\text{acknowledge + reason}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "'I see it differently because...' acknowledges the view and offers reasoning.",
+                working: "\\text{acknowledge + reason}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** I see it differently because...",
-            commonErrors: ["Choosing (a) or (c) — these attack the person, not the idea."],
+            commonErrors: [
+              "Choosing (a) or (c) — these attack the person, not the idea.",
+            ],
           },
         },
         {
@@ -630,13 +1239,25 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Turn-taking", statement: "Wait for a pause; note your point meanwhile." },
+              {
+                kind: "skill",
+                name: "Turn-taking",
+                statement: "Wait for a pause; note your point meanwhile.",
+              },
             ],
             steps: [
-              { reasoning: "Respecting turns means waiting for a natural pause before contributing.", working: "\\text{wait}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Respecting turns means waiting for a natural pause before contributing.",
+                working: "\\text{wait}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Note your point and wait for a natural pause",
-            commonErrors: ["Choosing (a) — interrupting disrespects others' turns."],
+            commonErrors: [
+              "Choosing (a) — interrupting disrespects others' turns.",
+            ],
           },
         },
         {
@@ -647,7 +1268,10 @@ export const lesson91: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "State their own case and refute the proposition's strongest point" },
+              {
+                id: "a",
+                text: "State their own case and refute the proposition's strongest point",
+              },
               { id: "b", text: "Agree with the proposition to be polite" },
               { id: "c", text: "Refuse to speak until the judge asks" },
               { id: "d", text: "Repeat the proposition's arguments louder" },
@@ -656,13 +1280,27 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Debate structure", statement: "Opposition rebuts — targets the strongest opposing point." },
+              {
+                kind: "skill",
+                name: "Debate structure",
+                statement:
+                  "Opposition rebuts — targets the strongest opposing point.",
+              },
             ],
             steps: [
-              { reasoning: "A debate requires refuting the opponent's case, not repeating your own.", working: "\\text{rebut}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "A debate requires refuting the opponent's case, not repeating your own.",
+                working: "\\text{rebut}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** State their own case and refute the proposition's strongest point",
-            commonErrors: ["Choosing (d) — agreeing abandons the opposition's role."],
+            finalAnswer:
+              "**(a)** State their own case and refute the proposition's strongest point",
+            commonErrors: [
+              "Choosing (d) — agreeing abandons the opposition's role.",
+            ],
           },
         },
         {
@@ -675,20 +1313,37 @@ export const lesson91: Lesson = {
             choices: [
               { id: "a", text: "Change the subject completely" },
               { id: "b", text: "Wait silently for someone else to start" },
-              { id: "c", text: "Ask a question or offer a brief summary of the points so far" },
+              {
+                id: "c",
+                text: "Ask a question or offer a brief summary of the points so far",
+              },
               { id: "d", text: "Declare the discussion over" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reviving discussion", statement: "Ask a question or summarise to restart stalled discussion." },
+              {
+                kind: "skill",
+                name: "Reviving discussion",
+                statement:
+                  "Ask a question or summarise to restart stalled discussion.",
+              },
             ],
             steps: [
-              { reasoning: "A question or summary gives others something to respond to.", working: "\\text{prompt}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "A question or summary gives others something to respond to.",
+                working: "\\text{prompt}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** Ask a question or offer a brief summary of the points so far",
-            commonErrors: ["Choosing (a) — silence does not restart a stalled discussion."],
+            finalAnswer:
+              "**(c)** Ask a question or offer a brief summary of the points so far",
+            commonErrors: [
+              "Choosing (a) — silence does not restart a stalled discussion.",
+            ],
           },
         },
         {
@@ -702,10 +1357,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Discussion timing", statement: "Total speaking time = number of speakers x time each." },
+              {
+                kind: "skill",
+                name: "Discussion timing",
+                statement:
+                  "Total speaking time = number of speakers x time each.",
+              },
             ],
             steps: [
-              { reasoning: "Multiply members by minutes each: 4 x 3.", working: "4 \\times 3 = 12", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Multiply members by minutes each: 4 x 3.",
+                working: "4 \\times 3 = 12",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Total = 12 minutes.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "12 minutes",
@@ -723,11 +1388,26 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time allocation", statement: "Responses time = total minus both opening speeches." },
+              {
+                kind: "skill",
+                name: "Time allocation",
+                statement:
+                  "Responses time = total minus both opening speeches.",
+              },
             ],
             steps: [
-              { reasoning: "Openings use 6 + 6 = 12 minutes.", working: "6+6=12", marks: 1, markCode: "AO2" },
-              { reasoning: "Responses = 20 - 12 = 8 minutes.", working: "20-12=8", marks: 2, markCode: "AO2" },
+              {
+                reasoning: "Openings use 6 + 6 = 12 minutes.",
+                working: "6+6=12",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Responses = 20 - 12 = 8 minutes.",
+                working: "20-12=8",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "8 minutes",
             commonErrors: ["Subtracting only one opening — both count."],
@@ -747,14 +1427,32 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Mark awareness", statement: "Missing marks = total minus the given parts." },
+              {
+                kind: "skill",
+                name: "Mark awareness",
+                statement: "Missing marks = total minus the given parts.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Refutation = 8 - 1 - 3 = 4 marks.", working: "8-1-3=4", marks: 2, markCode: "AO2" },
-              { part: "b", reasoning: "Reasons plus refutation = 3 + 4 = 7 marks.", working: "3+4=7", marks: 2, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "Refutation = 8 - 1 - 3 = 4 marks.",
+                working: "8-1-3=4",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Reasons plus refutation = 3 + 4 = 7 marks.",
+                working: "3+4=7",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 4 (b) 7",
-            commonErrors: ["Forgetting the position mark when finding the remainder."],
+            commonErrors: [
+              "Forgetting the position mark when finding the remainder.",
+            ],
           },
         },
         {
@@ -768,14 +1466,32 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Contribution skills", statement: "Building, disagreeing and asking questions all add to the discussion." },
+              {
+                kind: "skill",
+                name: "Contribution skills",
+                statement:
+                  "Building, disagreeing and asking questions all add to the discussion.",
+              },
             ],
             steps: [
-              { reasoning: "Building on, disagreeing and asking questions all contribute actively — 3 skills.", working: "\\text{3}", marks: 1, markCode: "AO2" },
-              { reasoning: "Respecting turns is about listening order, not contributing ideas.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Building on, disagreeing and asking questions all contribute actively — 3 skills.",
+                working: "\\text{3}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Respecting turns is about listening order, not contributing ideas.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Answering 4 — respecting turns is not a contribution technique."],
+            commonErrors: [
+              "Answering 4 — respecting turns is not a contribution technique.",
+            ],
           },
         },
         {
@@ -786,14 +1502,33 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Asking questions", statement: "Questions clarify, deepen understanding and keep discussion moving." },
+              {
+                kind: "skill",
+                name: "Asking questions",
+                statement:
+                  "Questions clarify, deepen understanding and keep discussion moving.",
+              },
             ],
             steps: [
-              { reasoning: "Questions like 'Could you explain what you mean by...?' clarify unclear points.", working: "\\text{clarify}", marks: 1, markCode: "AO2" },
-              { reasoning: "They also invite others to contribute and reveal new angles.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Questions like 'Could you explain what you mean by...?' clarify unclear points.",
+                working: "\\text{clarify}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "They also invite others to contribute and reveal new angles.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Questions clarify speakers' meaning, deepen the discussion and prompt further contributions — a sign of active engagement.",
-            commonErrors: ["Saying questions are 'rude' — genuine clarification questions are valuable."],
+            finalAnswer:
+              "Questions clarify speakers' meaning, deepen the discussion and prompt further contributions — a sign of active engagement.",
+            commonErrors: [
+              "Saying questions are 'rude' — genuine clarification questions are valuable.",
+            ],
           },
         },
         {
@@ -804,15 +1539,39 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Respectful disagreement", statement: "Acknowledge the view, then offer a counter with reasoning." },
+              {
+                kind: "technique",
+                name: "Respectful disagreement",
+                statement:
+                  "Acknowledge the view, then offer a counter with reasoning.",
+              },
             ],
             steps: [
-              { reasoning: "Problem: 'Stop — you're wrong' attacks the person and interrupts.", working: "\\text{ad hominem}", marks: 1, markCode: "AO2" },
-              { reasoning: "Fix: acknowledge first — 'I see your point about homework...'", marks: 1, markCode: "AO2" },
-              { reasoning: "Then counter with reasoning — '...but I think it builds independent skills.'", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Problem: 'Stop — you're wrong' attacks the person and interrupts.",
+                working: "\\text{ad hominem}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Fix: acknowledge first — 'I see your point about homework...'",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Then counter with reasoning — '...but I think it builds independent skills.'",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "'I see your point about homework, but I think it builds independent learning skills.' — acknowledges, then counters respectfully.",
-            commonErrors: ["Keeping 'you're wrong' — must remove the personal attack."],
+            finalAnswer:
+              "'I see your point about homework, but I think it builds independent learning skills.' — acknowledges, then counters respectfully.",
+            commonErrors: [
+              "Keeping 'you're wrong' — must remove the personal attack.",
+            ],
           },
         },
         {
@@ -823,16 +1582,45 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Refutation", statement: "Target the opponent's reasoning with counter-evidence or a stronger principle." },
+              {
+                kind: "skill",
+                name: "Refutation",
+                statement:
+                  "Target the opponent's reasoning with counter-evidence or a stronger principle.",
+              },
             ],
             steps: [
-              { reasoning: "Identify the target: the claim that self-expression matters more than equality.", working: "\\text{target}", marks: 1, markCode: "AO2" },
-              { reasoning: "Refute: clothing is a small part of self-expression — accessories, attitude and talent remain free.", marks: 1, markCode: "AO2" },
-              { reasoning: "Counter-argument: uniforms promote equality and reduce bullying — outweighing limited clothing choice.", marks: 1, markCode: "AO2" },
-              { reasoning: "Deliver clearly and stay on the debate's structure.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Identify the target: the claim that self-expression matters more than equality.",
+                working: "\\text{target}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Refute: clothing is a small part of self-expression — accessories, attitude and talent remain free.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Counter-argument: uniforms promote equality and reduce bullying — outweighing limited clothing choice.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Deliver clearly and stay on the debate's structure.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Refute by showing self-expression extends beyond clothing (accessories, attitude, talent) while uniforms deliver equality and reduce bullying — a stronger benefit.",
-            commonErrors: ["Repeating the proposition's case without addressing the self-expression point."],
+            finalAnswer:
+              "Refute by showing self-expression extends beyond clothing (accessories, attitude, talent) while uniforms deliver equality and reduce bullying — a stronger benefit.",
+            commonErrors: [
+              "Repeating the proposition's case without addressing the self-expression point.",
+            ],
           },
         },
       ],

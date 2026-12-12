@@ -18,6 +18,17 @@ export const edxBusinessY11: Course = {
   framework: "Pearson Edexcel International GCSE Business (4BS0)",
   description:
     "International GCSE Business, second year: finance, financial statements and ratios; human resources, motivation and employment law; and external influences, market structures, ethics and sustainability.",
-  units: [ unit10, unit11, unit12, unit13, unit4, unit5, unit6, unit7, unit8, unit9,],
+  units: [
+    unit10,
+    unit11,
+    unit12,
+    unit13,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+  ],
   edexcel: { stage: "igcse", subject: "business", year: 11 },
 };

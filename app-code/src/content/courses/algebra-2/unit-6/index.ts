@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "alg2-u6",
   code: "6",
   title: "Exponential and Logarithmic Functions",
-  description: "Analyze exponential and logarithmic functions, solve equations, and apply growth, decay, cooling, pH, and sound-level models.",
+  description:
+    "Analyze exponential and logarithmic functions, solve equations, and apply growth, decay, cooling, pH, and sound-level models.",
   lessons: [lesson61, lesson62, lesson63],
 };

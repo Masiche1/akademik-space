@@ -35,10 +35,52 @@ export const lesson23: Lesson = {
           {
             heading: "The conversion triangle",
             body: "Percentages, decimals and fractions are the same value in different forms. **Fraction → percentage**: convert to decimal (divide), multiply by 100. $\\frac{3}{4} = 0.75 = 75\\%$. **Percentage → fraction**: divide by 100, simplify. $60\\% = \\frac{60}{100} = \\frac{3}{5}$.\n\n**Key equivalents to memorise**: $\\frac{1}{2} = 50\\%$, $\\frac{1}{4} = 25\\%$, $\\frac{3}{4} = 75\\%$, $\\frac{1}{5} = 20\\%$, $\\frac{1}{10} = 10\\%$, $\\frac{1}{8} = 12.5\\%$. These appear constantly.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Key equivalents",
+                  columns: ["Fraction", "Decimal", "Percentage"],
+                  rows: [
+                    ["$\\frac{1}{2}$", "$0.5$", "$50\\%$"],
+                    ["$\\frac{1}{4}$", "$0.25$", "$25\\%$"],
+                    ["$\\frac{3}{4}$", "$0.75$", "$75\\%$"],
+                    ["$\\frac{1}{5}$", "$0.2$", "$20\\%$"],
+                    ["$\\frac{1}{10}$", "$0.1$", "$10\\%$"],
+                    ["$\\frac{1}{8}$", "$0.125$", "$12.5\\%$"],
+                  ],
+                },
+              ],
+              caption:
+                "Learn these — they appear in almost every percentage question.",
+            },
           },
           {
             heading: "Percentage increase and decrease",
             body: "**Percentage change** = change ÷ original × 100. A price rises £40 → £50: change £10, $\\frac{10}{40} = 25\\%$ increase.\n\n**Multipliers** shortcut: $+25\\%$ → multiply by $1.25$; $-20\\%$ → multiply by $0.8$. £50 × 1.25 = £62.50. Watch direction — always divide by ORIGINAL amount for the percentage.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Percentage change examples",
+                  columns: [
+                    "Item",
+                    "Before (£)",
+                    "After (£)",
+                    "Change",
+                    "% change",
+                  ],
+                  rows: [
+                    ["Price rise", "$40$", "$50$", "$+10$", "$+25\\%$"],
+                    ["Price fall", "$80$", "$60$", "$-20$", "$-25\\%$"],
+                    ["Phone", "$200$", "$230$", "$+30$", "$+15\\%$"],
+                  ],
+                  strongRows: [1],
+                },
+              ],
+              caption:
+                "$\\%\\text{ change} = \\frac{\\text{change}}{\\text{original}} \\times 100$.",
+            },
           },
         ],
         keyFormulas: [
@@ -58,6 +100,25 @@ export const lesson23: Lesson = {
             "Convert $\\frac{5}{8}$ to a percentage and find $15\\%$ of 200.",
           solution:
             "$\\frac{5}{8} = 0.625 = 62.5\\%$. $15\\%$ of 200 $= 0.15 \\times 200 = 30$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Part", "Working", "Result"],
+                rows: [
+                  [
+                    "$\\frac{5}{8}$ as %",
+                    "$5 \\div 8 \\times 100$",
+                    "$62.5\\%$",
+                  ],
+                  ["$15\\%$ of 200", "$0.15 \\times 200$", "$30$"],
+                ],
+                strongRows: [1],
+              },
+            ],
+            caption:
+              "Divide to convert to a decimal, multiply by the amount for 'of'.",
+          },
         },
       },
       questions: [
@@ -234,6 +295,116 @@ export const lesson23: Lesson = {
             commonErrors: ["Dividing by new price.", "Subtraction errors."],
           },
         },
+        {
+          id: "edm7-u2-percent-convert-q5",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The table shows key fraction–percentage equivalents. What percentage is missing for $\\frac{1}{5}$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Fraction", "Percentage"],
+                rows: [
+                  ["$\\frac{1}{2}$", "$50\\%$"],
+                  ["$\\frac{1}{4}$", "$25\\%$"],
+                  ["$\\frac{1}{5}$", "$?$"],
+                  ["$\\frac{1}{10}$", "$10\\%$"],
+                ],
+              },
+            ],
+            caption: "Convert the fraction to a decimal, then multiply by 100.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Percentage", answer: 20 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Fraction → percentage",
+                statement: "$\\frac{1}{5} = 0.2 = 20\\%$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$1 \\div 5 = 0.2$, and $0.2 \\times 100 = 20$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\frac{1}{5} = 20\\%$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$20\\%$",
+            commonErrors: [
+              "Answering 5 — reading the denominator instead of converting.",
+            ],
+          },
+        },
+        {
+          id: "edm7-u2-percent-convert-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows how three prices changed. Which item had the greatest percentage increase?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Price changes",
+                columns: ["Item", "Before (£)", "After (£)", "Change (£)"],
+                rows: [
+                  ["A", "$20$", "$25$", "$+5$"],
+                  ["B", "$80$", "$88$", "$+8$"],
+                  ["C", "$40$", "$44$", "$+4$"],
+                ],
+              },
+            ],
+            caption:
+              "Percentage change = change ÷ original × 100 — compare carefully.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Item A" },
+              { id: "b", text: "Item B" },
+              { id: "c", text: "Item C" },
+              { id: "d", text: "All equal" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Percentage increase",
+                statement:
+                  "$\\frac{\\text{change}}{\\text{original}} \\times 100\\%$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A: $\\frac{5}{20} = 25\\%$; B: $\\frac{8}{80} = 10\\%$; C: $\\frac{4}{40} = 10\\%$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Item A has the greatest percentage increase despite the smallest pound change.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** Item A ($25\\%$)",
+            commonErrors: [
+              "Choosing B — largest pound increase is not the largest percentage.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -245,10 +416,44 @@ export const lesson23: Lesson = {
           {
             heading: "Methods for percentage of",
             body: "Three methods: **decimal** — convert % to decimal, multiply ($20\\%$ of $85 = 0.2 \\times 85 = 17$). **Fraction** — $25\\% = \\frac{1}{4}$, divide by 4. **10% method** — find 10%, then scale: $30\\%$ of $60$: 10% = 6, so 30% = 18.\n\nChoose the easiest — 10% method great for mental maths; decimal method most reliable; fraction method when % is a nice fraction.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Three methods for $20\\%$ of $85$",
+                  columns: ["Method", "Working", "Answer"],
+                  rows: [
+                    ["Decimal", "$0.2 \\times 85$", "$17$"],
+                    ["Fraction", "$\\frac{1}{5} \\times 85$", "$17$"],
+                    ["10% method", "$8.5 \\times 2$", "$17$"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption:
+                "All three methods give the same answer — pick the one you find easiest.",
+            },
           },
           {
             heading: "Percentage problems",
             body: "**Finding the whole**: if $20\\%$ of a number is 15, the number is $15 \\div 0.2 = 75$ — reverse the process. **Percentage increase**: new = original × (1 + %). **Successive changes**: apply sequentially — $+10\\%$ then $-10\\%$ doesn't return to start ($\\times 1.1 \\times 0.9 = \\times 0.99$).",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Successive changes on £100",
+                  columns: ["Stage", "Multiplier", "Amount (£)"],
+                  rows: [
+                    ["Start", "—", "$100$"],
+                    ["$+10\\%$", "$\\times 1.1$", "$110$"],
+                    ["$-10\\%$", "$\\times 0.9$", "$99$"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption:
+                "$+10\\%$ then $-10\\%$ leaves £99 — the changes are not symmetric.",
+            },
           },
         ],
         keyFormulas: [
@@ -266,6 +471,22 @@ export const lesson23: Lesson = {
           problem: "Find 35% of 240.",
           solution:
             "10% method: 10% = 24, 30% = 72, 5% = 12 → 72 + 12 = 84. Check: $0.35 \\times 240 = 84$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Part", "Working", "Value"],
+                rows: [
+                  ["10% of 240", "$240 \\div 10$", "$24$"],
+                  ["30%", "$24 \\times 3$", "$72$"],
+                  ["5%", "$24 \\div 2$", "$12$"],
+                  ["35% total", "$72 + 12$", "$84$"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "Build 35% from 30% + 5%, both derived from 10% = 24.",
+          },
         },
       },
       questions: [

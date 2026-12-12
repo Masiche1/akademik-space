@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson263: Lesson = {
   id: "cieibs-u2-lesson-2-3",
@@ -43,10 +44,42 @@ export const lesson263: Lesson = {
           {
             heading: "Business ethics",
             body: "Ethical issues: fair wages, safe working conditions, environmental responsibility, honest advertising, anti-corruption. Unethical practices: exploitation, pollution, misleading claims, tax avoidance.",
+            figure: acctTable(
+              ["Area", "Ethical practice", "Unethical practice"],
+              [
+                [
+                  "Workers",
+                  "Fair wages, safe conditions",
+                  "Exploitation, unsafe work",
+                ],
+                ["Environment", "Sustainable practices", "Pollution, waste"],
+                ["Customers", "Honest advertising", "Misleading claims"],
+                ["Government", "Pay fair tax", "Tax avoidance schemes"],
+              ],
+              { title: "Ethics in business — right vs wrong" },
+            ),
           },
           {
             heading: "CSR",
             body: "Businesses have responsibilities beyond profit: to employees (fair treatment), customers (quality/safety), environment (sustainability), community (employment/support). Triple bottom line: people, planet, profit.",
+            figure: acctTable(
+              ["Responsibility", "To whom", "Example"],
+              [
+                ["Fair treatment", "Employees", "Living wage, safe conditions"],
+                [
+                  "Quality & safety",
+                  "Customers",
+                  "Safe products, honest labels",
+                ],
+                ["Sustainability", "Environment", "Reduce emissions, recycle"],
+                [
+                  "Employment & support",
+                  "Community",
+                  "Local hiring, sponsorship",
+                ],
+              ],
+              { title: "Corporate social responsibility" },
+            ),
           },
         ],
         keyFormulas: [
@@ -59,6 +92,16 @@ export const lesson263: Lesson = {
             "A clothing company uses sweatshop labour. What are the ethical issues?",
           solution:
             "Exploitation of workers, unsafe conditions, unfair wages — violates business ethics. CSR would require fair treatment and safe conditions.",
+          figure: acctTable(
+            ["Ethical breach", "Who is harmed"],
+            [
+              ["Sweatshop labour", "Workers — exploitation"],
+              ["Unsafe conditions", "Workers — injury risk"],
+              ["Unfair wages", "Workers — poverty pay"],
+              ["Company reputation", "Brand — consumer boycotts"],
+            ],
+            { title: "Sweatshop labour — the stakeholders affected" },
+          ),
         },
       },
       questions: [
@@ -682,6 +725,79 @@ export const lesson263: Lesson = {
               },
             ],
             finalAnswer: "Ethics, CSR concepts and evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u2-eth-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A clothing brand discovers its supplier uses child labour. Switching suppliers will raise costs 20% and force 200 layoffs. Using the figure, evaluate the ethical options open to the business.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Option", "Ethical position", "Business cost"],
+            [
+              [
+                "Ignore it",
+                "Unethical — profits over people",
+                "None short-term, huge reputational risk",
+              ],
+              [
+                "Switch suppliers",
+                "Ethical — ends child labour",
+                "+20% costs, 200 layoffs",
+              ],
+              [
+                "Work with supplier",
+                "Reform — audit, fund schooling",
+                "Moderate cost, keeps jobs",
+              ],
+            ],
+            { title: "Ethical options" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Business ethics",
+                statement: "Right treatment of stakeholders vs profit.",
+              },
+              {
+                kind: "definition",
+                name: "CSR",
+                statement: "Going beyond legal minimums.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Ignoring it is clearly unethical — child labour violates basic human rights and risks consumer boycott.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Switching suppliers is the clean ethical choice but the 20% cost rise and 200 layoffs harm other stakeholders — ethics is not cost-free.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Working with the supplier (audits, funding schooling) may fix the problem while preserving jobs — a pragmatic middle path.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evaluation: the best answer weighs stakeholder harm — immediate supplier switch vs gradual reform — and reaches a justified conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Three options: ignore (unethical), switch (clean but costly), reform supplier (balanced) — justify by stakeholder impact.",
+            commonErrors: [
+              "Saying 'just switch' without weighing the layoffs it causes.",
+            ],
           },
         },
       ],

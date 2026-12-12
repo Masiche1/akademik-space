@@ -8,6 +8,7 @@ export const unit2: Unit = {
   id: "tok-u2",
   code: "2",
   title: "Areas of Knowledge",
-  description: "Compare the nature and methods of knowledge in mathematics, the natural and human sciences, history, ethics, the arts and religion — asking what each area can and cannot tell us about the world.",
+  description:
+    "Compare the nature and methods of knowledge in mathematics, the natural and human sciences, history, ethics, the arts and religion — asking what each area can and cannot tell us about the world.",
   lessons: [lesson21, lesson22, lesson23, lesson24],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, processFigure } from "../figures.ts";
 
 export const lesson102: Lesson = {
   id: "s7-u10-lesson-10-2",
@@ -52,10 +53,12 @@ export const lesson102: Lesson = {
           {
             heading: "Steps of design",
             body: "The engineering design process:\n\n1. **Define the problem**: What needs to be solved?\n2. **Research**: Gather information about constraints and existing solutions.\n3. **Brainstorm**: Generate possible solutions.\n4. **Choose and design**: Select the best idea and create a detailed plan.\n5. **Build prototype**: Create a working model.\n6. **Test and evaluate**: Test against criteria and constraints.\n7. **Iterate**: Improve based on results.\n8. **Implement**: Final solution.",
+            figure: processFigure([{"title":"Define the problem: What needs to b…","icon":"arrow-right"},{"title":"Research: Gather information about…","icon":"flask"},{"title":"Brainstorm: Generate possible solut…","icon":"check-circle"},{"title":"Choose and design: Select the best…","icon":"book-open"},{"title":"Build prototype: Create a working m…","icon":"leaf"}], { caption: "Steps of design" }),
           },
           {
             heading: "Criteria and constraints",
             body: "- **Criteria**: requirements the solution must meet (e.g., must be cheap, durable, safe).\n- **Constraints**: limitations on the design (e.g., budget, available materials, time).\n\nA good design meets all criteria while respecting constraints.",
+            figure: acctTable(["Key point"], [["Criteria: requirements the solution must meet (e.g., must be cheap, durable, sa…"],["Constraints: limitations on the design (e.g., budget, available materials, time…"]], { caption: "Criteria and constraints" }),
           },
         ],
         keyFormulas: [
@@ -71,6 +74,7 @@ export const lesson102: Lesson = {
           problem: "Design a bridge to span a river.",
           solution:
             "Define (cross river safely), research (materials, load), brainstorm (beam, arch, suspension), design, prototype, test, iterate, build.",
+          figure: acctTable(["Key point"], [["Define (cross river safely), research (materials, load), brainstorm (beam, arch…"]], { caption: "Design a bridge to span a river." }),
         },
       },
       questions: [
@@ -263,10 +267,12 @@ export const lesson102: Lesson = {
           {
             heading: "Trade-offs in design",
             body: "A **trade-off** is a compromise where improving one aspect worsens another. Examples:\n\n- **Car design**: lighter = better fuel economy but less safe.\n- **Building materials**: stronger = heavier and more expensive.\n- **Energy**: solar = clean but expensive initially; fossil fuels = cheap but polluting.\n\nGood engineers identify trade-offs and choose the best balance.",
+            figure: acctTable(["Key point"], [["Car design: lighter = better fuel economy but less safe."],["Building materials: stronger = heavier and more expensive."],["Energy: solar = clean but expensive initially; fossil fuels = cheap but polluti…"]], { caption: "Trade-offs in design" }),
           },
           {
             heading: "Optimization",
             body: "**Optimization** means making the best possible design given constraints. This involves:\n\n- Identifying the most important criteria.\n- Finding the design that best balances competing factors.\n- Accepting that perfection is impossible — the goal is the best compromise.",
+            figure: acctTable(["Key point"], [["Identifying the most important criteria."],["Finding the design that best balances competing factors."],["Accepting that perfection is impossible — the goal is the best compromise."]], { caption: "Optimization" }),
           },
         ],
         keyFormulas: [
@@ -288,6 +294,7 @@ export const lesson102: Lesson = {
             "A laptop battery should be light but long-lasting. What's the trade-off?",
           solution:
             "Lighter batteries have less capacity; larger batteries are heavier. The design must balance weight vs battery life.",
+          figure: forcesFigure({ forces: [{"name":"weight","direction":"down"}], objectLabel: "object", caption: "A laptop battery should be light but long-lasting. What's the trade-o…" }),
         },
       },
       questions: [
@@ -483,10 +490,12 @@ export const lesson102: Lesson = {
           {
             heading: "Technology's impacts",
             body: "Technology affects society in many ways:\n\n- **Positive**: clean energy, medical advances, communication, efficiency.\n- **Negative**: pollution, resource depletion, job displacement, privacy concerns.\n- **Mixed**: smartphones (connectivity vs distraction), social media (communication vs misinformation).",
+            figure: acctTable(["Key point"], [["Positive: clean energy, medical advances, communication, efficiency."],["Negative: pollution, resource depletion, job displacement, privacy concerns."],["Mixed: smartphones (connectivity vs distraction), social media (communication v…"]], { caption: "Technology's impacts" }),
           },
           {
             heading: "Responsible technology",
             body: "Responsible technology development considers:\n\n- Environmental impact (lifecycle analysis).\n- Social equity (access for all).\n- Ethical implications (privacy, safety).\n- Long-term sustainability.",
+            figure: processFigure([{"title":"Environmental impact (lifecycle ana…","icon":"arrow-right"},{"title":"Social equity (access for all).","icon":"flask"},{"title":"Ethical implications (privacy, safe…","icon":"check-circle"},{"title":"Long-term sustainability.","icon":"book-open"}], { caption: "Responsible technology" }),
           },
         ],
         keyFormulas: [
@@ -507,6 +516,7 @@ export const lesson102: Lesson = {
           problem: "Evaluate solar panels as a technology.",
           solution:
             "Positive: clean energy, reduces emissions. Negative: manufacturing impacts, initial cost. Overall: sustainable if managed well.",
+          figure: acctTable(["Key point"], [["Positive: clean energy, reduces emissions."],["Negative: manufacturing impacts, initial cost."],["Overall: sustainable if managed well."]], { caption: "Evaluate solar panels as a technology." }),
         },
       },
       questions: [
@@ -677,6 +687,43 @@ export const lesson102: Lesson = {
             finalAnswer:
               "(a) Reduce emissions (b) Clean, cheap to run (c) Cost, infrastructure (d) Depends on context.",
             commonErrors: ["Ignoring electricity source or infrastructure."],
+          },
+        },
+        {
+          id: "s7-u10-tech-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Engineering Design and Technology — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

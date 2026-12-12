@@ -1,0 +1,4115 @@
+
+===== [user] =====
+Sets for solving a system of equations by elimination method
+
+===== [assistant] =====
+# Solving Systems of Linear Equations by Elimination Method – Practice Sets
+
+These practice sets are arranged progressively, from basic elimination to more advanced IB/IGCSE-style applications. Each system contains two simultaneous linear equations in two unknowns.
+
+## Set 1: Basic elimination – same coefficients
+
+*Eliminate one variable directly by adding or subtracting the equations.*
+
+1. 
+   \[
+   \begin{aligned}
+   x+y&=10\\
+   x-y&=4
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   x+y&=12\\
+   x-y&=6
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   2x+y&=11\\
+   2x-y&=5
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   3x+y&=14\\
+   3x-y&=4
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   x+2y&=13\\
+   x-2y&=5
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4x+3y&=25\\
+   4x-3y&=7
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   5x+2y&=24\\
+   5x-2y&=16
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   3x+4y&=26\\
+   3x-4y&=2
+   \end{aligned}
+   \]
+
+## Set 2: Elimination by multiplication
+
+*Multiply one or both equations before adding or subtracting to eliminate a variable.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y&=8\\
+   2x+y&=11
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   x+2y&=11\\
+   3x+2y&=19
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   2x+y&=13\\
+   x+3y&=14
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   3x+2y&=16\\
+   2x+3y&=14
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   2x+3y&=16\\
+   3x+2y&=14
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4x+3y&=23\\
+   2x+5y&=19
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   3x+4y&=25\\
+   5x+2y&=27
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   5x+3y&=31\\
+   2x+4y&=20
+   \end{aligned}
+   \]
+
+## Set 3: Elimination involving negative coefficients
+
+1.
+   \[
+   \begin{aligned}
+   2x-3y&=1\\
+   2x+3y&=13
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   3x-2y&=8\\
+   5x+2y&=16
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   4x-3y&=5\\
+   2x+3y&=13
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   -2x+3y&=7\\
+   2x+3y&=15
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   3x-4y&=-2\\
+   2x+4y&=12
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   -3x+2y&=1\\
+   5x+2y&=17
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   4x-5y&=-7\\
+   6x+5y&=17
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   -5x+3y&=4\\
+   2x-3y&=-11
+   \end{aligned}
+   \]
+
+## Set 4: Equations requiring multiplication of both equations
+
+1.
+   \[
+   \begin{aligned}
+   2x+3y&=13\\
+   4x-5y&=1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   3x+4y&=18\\
+   5x-6y&=4
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   4x+7y&=29\\
+   6x-5y&=13
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   5x+6y&=28\\
+   3x-4y&=4
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   7x+3y&=31\\
+   4x-5y&=2
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   6x-7y&=5\\
+   8x+3y&=31
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   5x-8y&=-11\\
+   7x+6y&=31
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   9x+4y&=38\\
+   5x-6y&=4
+   \end{aligned}
+   \]
+
+## Set 5: Equations involving fractions
+
+*Clear the fractions first by multiplying through by the appropriate LCM.*
+
+1.
+   \[
+   \begin{aligned}
+   \frac{x}{2}+\frac{y}{2}&=5\\
+   \frac{x}{2}-\frac{y}{2}&=1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   \frac{x}{2}+y&=7\\
+   x-\frac{y}{2}&=5
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   \frac{x}{3}+\frac{y}{2}&=5\\
+   \frac{x}{2}-\frac{y}{3}&=1
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   \frac{x+1}{2}+\frac{y}{3}&=5\\
+   \frac{x}{3}-\frac{y-1}{2}&=1
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   \frac{2x}{3}+\frac{y}{4}&=6\\
+   \frac{x}{2}-\frac{y}{3}&=1
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   \frac{x-2}{3}+\frac{y+1}{2}&=4\\
+   \frac{x+1}{2}-\frac{y-2}{3}&=2
+   \end{aligned}
+   \]
+
+## Set 6: Equations involving brackets
+
+*Expand the brackets and simplify before applying elimination.*
+
+1.
+   \[
+   \begin{aligned}
+   2(x+y)&=12\\
+   3x-y&=8
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   3(x+2y)&=21\\
+   2(x-y)&=2
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   2(3x-y)&=14\\
+   3(x+y)&=18
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   4(x-2y)+3y&=10\\
+   2(2x+y)&=18
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   3(2x+y)-4&=20\\
+   2(x-3y)+5&=1
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   5(x-y)+2x&=19\\
+   3(2x+y)-y&=21
+   \end{aligned}
+   \]
+
+## Set 7: Special cases – no solution or infinitely many solutions
+
+*Determine whether each system has one solution, no solution or infinitely many solutions.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y&=6\\
+   2x+2y&=12
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   2x+3y&=8\\
+   4x+6y&=20
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   3x-2y&=7\\
+   6x-4y&=14
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   5x+2y&=11\\
+   10x+4y&=25
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   2x-4y&=10\\
+   x-2y&=5
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   3x+5y&=12\\
+   6x+10y&=30
+   \end{aligned}
+   \]
+
+## Set 8: Word problems and mathematical modelling
+
+1. The sum of two numbers is 25. Their difference is 7. Find the two numbers.
+
+2. The sum of two numbers is 42. Three times the first number exceeds twice the second number by 11. Find the numbers.
+
+3. A shop sells pens and pencils. Three pens and two pencils cost Ksh 110. Two pens and three pencils cost Ksh 90. Find the price of each item.
+
+4. The sum of the ages of a father and his son is 60 years. The father is three times as old as his son. Find their ages.
+
+5. A cinema sells adult and child tickets. Two adult tickets and three child tickets cost Ksh 1,300. Three adult tickets and two child tickets cost Ksh 1,700. Find the price of each ticket.
+
+6. A farmer has chickens and goats. There are 30 animals altogether and 84 legs. Find the number of chickens and goats.
+
+7. The perimeter of a rectangle is 54 cm. Its length is 3 cm more than twice its width. Find its dimensions.
+
+8. A school purchases 15 items consisting of notebooks and textbooks. A notebook costs Ksh 40 and a textbook costs Ksh 120. The total cost is Ksh 1,160. Find the number of each item.
+
+---
+
+## Set 9: Challenge questions – IB/IGCSE extension
+
+1.
+   \[
+   \begin{aligned}
+   3(2x-y)+4&=20\\
+   5(x+2y)-3&=22
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   \frac{2x-3y}{4}&=2\\
+   \frac{3x+y}{5}&=5
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   0.3x+0.2y&=2.1\\
+   0.5x-0.4y&=0.7
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   2x+3y&=a\\
+   4x+6y&=12
+   \end{aligned}
+   \]
+   Determine the values of \(a\) for which the system has:
+   - One solution.
+   - No solution.
+   - Infinitely many solutions.
+
+5. The equations of two straight lines are:
+   \[
+   \begin{aligned}
+   (k-1)x+2y&=6\\
+   3x+(k+1)y&=9
+   \end{aligned}
+   \]
+   Determine the values of \(k\) for which the system has a unique solution.
+
+---
+
+## Answer key
+
+<text color="secondary" size="xs">Answers are given as (x, y), or as requested in the word problems.</text>
+
+| Set | Answers |
+|---|---|
+| 1 | (7,3), (9,3), (4,3), (3,5), (9,2), (4,3), (4,2), ( 14/3, 3/2) |
+| 2 | (3,5), (4,7/2), (11/5, 43/5), (4,2), (2,4), (4,7/3), (29/7, 9/2), (5,2) |
+| 3 | (7/2,2), (3,1/2), (3,7/3), (-2,1), (2,2), (-2, -5/2), (1, 11/5), (1,3) |
+| 4 | (2,3), (4,3/2), (3, 17/7), (4,1/3), (167/47, -8/47), (2,1), (1,2), (4,1/2) |
+| 5 | (6,4), (6,4), (6,6), (5, 9/2), (6,8), (5,4) |
+| 6 | (4,2), (4, 3/2), (4,2), (5, 5/2), (3,2), (3,2) |
+| 7 | Infinitely many; no solution; infinitely many; no solution; infinitely many; no solution |
+
+**Set 8:**
+
+1. 16 and 9
+2. 17 and 25
+3. Pen = Ksh 30; pencil = Ksh 10
+4. Father = 45; son = 15
+5. Adult = Ksh 500; child = Ksh 100
+6. 18 chickens and 12 goats
+7. Length = 19 cm; width = 8 cm
+8. 7 notebooks and 8 textbooks
+
+**Set 9:**
+
+1. \((3,2)\)
+2. \((7,2)\)
+3. \((6,1.5)\)
+4. One solution: never; no solution: \(a\ne6\); infinitely many: \(a=6\).
+5. \(k\ne-5\) and \(k\ne5\).
+
+*Note: The special-case classification in Set 9 Question 4 follows from the fact that the second equation is exactly twice the left-hand side of the first.*
+
+I can also prepare a separate set of **exam-style elimination questions with marks allocated, worked solutions and a progressive difficulty structure** for Akademik Space.
+
+===== [user] =====
+Set for Solving a system of equations by substitutions
+
+===== [assistant] =====
+# Solving Systems of Linear Equations by Substitution Method – Practice Sets
+
+These practice sets are arranged progressively from basic substitution to advanced IB/IGCSE-style problems. Each question requires finding the values of two unknowns, usually \(x\) and \(y\).
+
+## Set 1: Basic substitution – one variable already isolated
+
+*Substitute the value or expression of one variable directly into the other equation.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=x+2\\
+   x+y&=10
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=2x+1\\
+   x+y&=13
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   x&=y+3\\
+   x+y&=11
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   y&=3x-2\\
+   2x+y&=13
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   x&=2y+4\\
+   x+y&=16
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   y&=5-x\\
+   3x+y&=13
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   x&=3y-1\\
+   2x+y&=13
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   y&=4x+3\\
+   3x-y&=-6
+   \end{aligned}
+   \]
+
+## Set 2: Making a variable the subject first
+
+*Rearrange one equation to make either \(x\) or \(y\) the subject, then substitute.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y&=12\\
+   2x+y&=17
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   2x+y&=13\\
+   x+3y&=16
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   3x+y&=14\\
+   2x-y&=1
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   x+2y&=11\\
+   3x-y&=9
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   4x+y&=19\\
+   2x+3y&=17
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   5x-2y&=16\\
+   3x+y&=11
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   2x-3y&=1\\
+   4x+y&=17
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   3x+2y&=19\\
+   5x-y&=11
+   \end{aligned}
+   \]
+
+## Set 3: Substitution involving negative coefficients
+
+1.
+   \[
+   \begin{aligned}
+   y&=4-2x\\
+   3x-y&=6
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   x&=5-3y\\
+   2x+y&=4
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   2x-y&=7\\
+   3x+2y&=4
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   4x+3y&=5\\
+   x-2y&=8
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   -2x+y&=6\\
+   3x+2y&=4
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   5x-3y&=-1\\
+   2x+y&=8
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   -3x+2y&=10\\
+   4x-y&=-9
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   2x+5y&=-4\\
+   3x-2y&=11
+   \end{aligned}
+   \]
+
+## Set 4: Substitution involving fractions
+
+*Rearrange equations carefully and simplify fractions at every stage.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=\frac{x}{2}+3\\
+   x+y&=12
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   x&=\frac{y}{3}+4\\
+   2x+y&=14
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   \frac{x}{2}+\frac{y}{3}&=5\\
+   x-y&=3
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   \frac{x+1}{2}+y&=6\\
+   x-2y&=1
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   \frac{2x-y}{3}&=4\\
+   x+y&=15
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   \frac{x}{3}+\frac{y}{4}&=3\\
+   \frac{x}{2}-\frac{y}{3}&=1
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   \frac{2x+1}{3}-y&=2\\
+   x+2y&=8
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   \frac{x-2}{4}+\frac{y+1}{3}&=3\\
+   2x-y&=7
+   \end{aligned}
+   \]
+
+## Set 5: Substitution involving brackets
+
+*Expand the brackets, simplify, rearrange and substitute.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=2(x+3)\\
+   x+y&=15
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   2(x+y)&=18\\
+   x-y&=3
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   3(x-y)&=6\\
+   2x+y&=13
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   2(3x-y)&=14\\
+   x+2y&=9
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   3(x+2y)-4&=17\\
+   2(x-y)+3&=8
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4(x-y)+2x&=18\\
+   3(x+y)-y&=15
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   2(2x+3y)-5&=19\\
+   3(x-y)+4&=10
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   5(x-2y)+3y&=4\\
+   2(3x+y)-7&=15
+   \end{aligned}
+   \]
+
+## Set 6: Substitution involving decimals
+
+1.
+   \[
+   \begin{aligned}
+   y&=0.5x+2\\
+   x+y&=11
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   0.2x+y&=5\\
+   x-y&=4
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   0.3x+0.2y&=2.1\\
+   y&=x-3
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   1.5x+y&=10\\
+   0.5x-y&=2
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   0.4x+0.6y&=5\\
+   x+2y&=13
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   2.5x-0.5y&=8\\
+   x+y&=8
+   \end{aligned}
+   \]
+
+## Set 7: Special cases – no solution or infinitely many solutions
+
+*Use substitution to determine the nature of each system.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=2x+3\\
+   2y&=4x+6
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=3x+2\\
+   2y&=6x+10
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   2x+y&=8\\
+   y&=8-2x
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   3x-2y&=6\\
+   6x-4y&=15
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   x&=2y+1\\
+   2x-4y&=2
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4x+y&=9\\
+   y&=9-4x
+   \end{aligned}
+   \]
+
+## Set 8: Word problems and mathematical modelling
+
+1. The sum of two numbers is 36. The larger number is twice the smaller number. Find both numbers.
+
+2. The sum of a father's age and his son's age is 56 years. The father is four times as old as his son. Find their ages.
+
+3. A stationery shop sells pens and pencils. A pen costs Ksh 20 more than a pencil. Three pens and two pencils cost Ksh 160. Find the price of each item.
+
+4. The length of a rectangle is 5 cm more than its width. Its perimeter is 50 cm. Find its dimensions.
+
+5. A taxi charges a fixed booking fee plus a constant amount per kilometre. A 5 km journey costs Ksh 450, while an 8 km journey costs Ksh 600. Find the booking fee and the cost per kilometre.
+
+6. Two numbers have a difference of 8. Three times the smaller number plus twice the larger number equals 46. Find the numbers.
+
+7. A school sells adult and student tickets for an event. An adult ticket costs twice as much as a student ticket. Two adult tickets and five student tickets cost Ksh 1,100. Find the price of each ticket.
+
+8. A farmer has chickens and goats. There are 35 animals altogether. The number of chickens is five more than twice the number of goats. Find the number of each animal.
+
+## Set 9: Challenge questions – IB/IGCSE extension
+
+1. Solve:
+   \[
+   \begin{aligned}
+   3x+2y&=17\\
+   4x-3y&=6
+   \end{aligned}
+   \]
+
+2. Solve:
+   \[
+   \begin{aligned}
+   2(x+3y)&=19\\
+   3(2x-y)&=12
+   \end{aligned}
+   \]
+
+3. Solve:
+   \[
+   \begin{aligned}
+   \frac{3x-2}{4}+\frac{y}{2}&=5\\
+   \frac{2x+y}{3}&=4
+   \end{aligned}
+   \]
+
+4. Given:
+   \[
+   \begin{aligned}
+   y&=kx+3\\
+   2x+y&=9
+   \end{aligned}
+   \]
+   Find the value of \(k\) for which the system:
+   - Has a unique solution.
+   - Has no solution.
+   - Has infinitely many solutions.
+
+5. The equations of two straight lines are:
+   \[
+   \begin{aligned}
+   y&=3x+a\\
+   2y&=6x+8
+   \end{aligned}
+   \]
+   Determine the value of \(a\) for which the system has infinitely many solutions, and the values for which it has no solution.
+
+---
+
+## Answer key
+
+<text color="secondary" size="xs">Ordered pairs are written as (x, y).</text>
+
+| Set | Answers |
+|---|---|
+| 1 | (4,6), (4,9), (7,4), (3,7), (12,4), (4,1), (5,2), (3,15) |
+| 2 | (5,7), (5,3), (3,5), (29/7, 24/7), (5, -1), (38/11, 7/11), (26/7, 15/7), (31/13, 37/13) |
+| 3 | (2,0), (1, 4/3), (18/7, -13/7), (1, 1/3), (-1,4), (23/11, -2/11), (-4, -1), (47/19, -34/19) |
+| 4 | (6,6), (6,6), (36/5, 21/5), (3, 7/2), (9,6), (6,4), (4,2), (37/11, 3/11) |
+| 5 | (5,10/3), (21/6, 15/2), (4,2), (4, 5/2), (3, 7/2), (3, 3), (2,3), (3,1) |
+| 6 | (6,5), (20/3, 8/3), (3,0), (6,1), (2, 11/2), (4,4) |
+| 7 | Infinitely many; no solution; infinitely many; no solution; infinitely many; infinitely many |
+
+**Set 8:**
+
+1. 12 and 24
+2. Father = 44.8 years; son = 11.2 years
+3. Pen = Ksh 40; pencil = Ksh 20
+4. Length = 15 cm; width = 10 cm
+5. Booking fee = Ksh 200; cost per kilometre = Ksh 50
+6. Smaller = 10; larger = 18
+7. Adult = Ksh 400; student = Ksh 200
+8. 25 chickens and 10 goats
+
+**Set 9:**
+
+1. \((3,4)\)
+2. \((3, 13/6)\)
+3. \((4, 10/3)\)
+4. Unique solution: \(k\ne-2\); no solution: \(k=-2\); infinitely many: never.
+5. Infinitely many: \(a=4\); no solution: \(a\ne4\).
+
+---
+
+**Teaching progression recommendation:** Learners should master Sets 1–3 before moving to fractions, brackets and decimals. Sets 7–9 develop deeper algebraic reasoning, interpretation and examination readiness.
+
+===== [user] =====
+Set for Solving a system of equations by matrix
+
+===== [assistant] =====
+# Solving Systems of Linear Equations Using Matrices – Practice Sets
+
+These practice sets cover solving simultaneous linear equations using matrix methods, progressively moving from matrix representation to inverse matrices, determinants, Cramer's Rule and IB/IGCSE-style applications.
+
+The systems are mainly two-variable linear equations, with extensions to three variables.
+
+## Key methods and formulas
+
+For a system:
+
+\[
+\begin{aligned}
+ax+by&=e\\
+cx+dy&=f
+\end{aligned}
+\]
+
+The matrix representation is:
+
+\[
+AX=B
+\]
+
+Where:
+
+\[
+\underbrace{\begin{bmatrix}
+a&b\\c&d
+\end{bmatrix}}_{A}
+\underbrace{\begin{bmatrix}x\\y\end{bmatrix}}_{X}
+=
+\underbrace{\begin{bmatrix}e\\f\end{bmatrix}}_{B}
+\]
+
+When the inverse exists:
+
+\[
+X=A^{-1}B
+\]
+
+For a \(2\times2\) matrix:
+
+\[
+A^{-1}=\frac{1}{ad-bc}
+\begin{bmatrix}
+d&-b\\-c&a
+\end{bmatrix}
+\]
+
+Provided that:
+
+\[
+ad-bc\ne0
+\]
+
+---
+
+## Set 1: Expressing simultaneous equations in matrix form
+
+*Write each system in the form \(AX=B\). Do not solve the equations.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y&=8\\
+   2x-y&=4
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   3x+2y&=13\\
+   x+4y&=11
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   5x-3y&=7\\
+   2x+y&=8
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   4x+5y&=22\\
+   3x-2y&=4
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   6x-2y&=10\\
+   3x+4y&=17
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   -2x+3y&=9\\
+   5x-4y&=6
+   \end{aligned}
+   \]
+
+## Set 2: Solving simultaneous equations using inverse matrices
+
+*Find the inverse of the coefficient matrix and use it to solve each system.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y&=9\\
+   x-y&=3
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   2x+y&=11\\
+   x+2y&=10
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   3x+y&=13\\
+   2x-y&=2
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   4x+2y&=18\\
+   x-3y&=-5
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   5x+2y&=19\\
+   3x-y&=5
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   2x-3y&=-4\\
+   4x+y&=14
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   3x+4y&=25\\
+   5x-2y&=9
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   6x+y&=23\\
+   2x-3y&=-1
+   \end{aligned}
+   \]
+
+## Set 3: Finding determinants and inverses before solving
+
+*For each system:*
+
+- Form the coefficient matrix.
+- Calculate its determinant.
+- Find its inverse.
+- Solve using \(X=A^{-1}B\).
+
+1.
+   \[
+   \begin{aligned}
+   2x+3y&=13\\
+   4x+y&=11
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   3x-2y&=4\\
+   5x+4y&=22
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   4x+3y&=18\\
+   2x-5y&=-4
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   7x+2y&=23\\
+   3x-4y&=-1
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   5x-3y&=16\\
+   2x+7y&=11
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   8x+3y&=29\\
+   5x-2y&=8
+   \end{aligned}
+   \]
+
+## Set 4: Solving systems involving fractions and decimals using matrices
+
+*Convert the equations into standard form before constructing the coefficient matrix.*
+
+1.
+   \[
+   \begin{aligned}
+   \frac{x}{2}+\frac{y}{2}&=5\\
+   \frac{x}{2}-\frac{y}{2}&=1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   \frac{x}{3}+\frac{y}{2}&=5\\
+   \frac{x}{2}-\frac{y}{3}&=1
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   0.2x+0.3y&=2.1\\
+   0.4x-0.1y&=1.1
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   \frac{2x-y}{3}&=4\\
+   \frac{x+2y}{2}&=7
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   \frac{x+1}{2}+\frac{y}{3}&=5\\
+   \frac{x}{3}-\frac{y-1}{2}&=1
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   0.5x+0.25y&=4\\
+   0.2x+0.4y&=3.2
+   \end{aligned}
+   \]
+
+## Set 5: Solving simultaneous equations using Cramer's Rule
+
+For:
+
+\[
+AX=B
+\]
+
+Use:
+
+\[
+x=\frac{D_x}{D},\qquad
+y=\frac{D_y}{D}
+\]
+
+Where:
+
+\[
+D=\begin{vmatrix}a&b\\c&d\end{vmatrix}
+\]
+
+\[
+D_x=\begin{vmatrix}e&b\\f&d\end{vmatrix},
+\quad
+D_y=\begin{vmatrix}a&e\\c&f\end{vmatrix}
+\]
+
+Solve:
+
+1.
+   \[
+   \begin{aligned}
+   2x+y&=8\\
+   3x-2y&=5
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   4x+3y&=18\\
+   2x-y&=4
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   5x-2y&=12\\
+   3x+4y&=18
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   6x+y&=19\\
+   2x+3y&=13
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   3x+5y&=21\\
+   4x-2y&=6
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   7x-3y&=11\\
+   2x+5y&=16
+   \end{aligned}
+   \]
+
+## Set 6: Matrix method involving brackets and negative coefficients
+
+*Simplify each equation before forming the coefficient matrix.*
+
+1.
+   \[
+   \begin{aligned}
+   2(x+y)&=14\\
+   3x-y&=7
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   3(x-2y)&=6\\
+   2(x+y)&=14
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   4(x+y)-3y&=13\\
+   2(2x-y)&=10
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   5(x-y)+2x&=16\\
+   3(x+y)-y&=11
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   2(3x-y)+4&=20\\
+   3(x+2y)-5&=13
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4(2x+y)-3x&=21\\
+   3(x-2y)+2y&=1
+   \end{aligned}
+   \]
+
+## Set 7: Singular matrices and the nature of solutions
+
+*Calculate the determinant of the coefficient matrix and determine whether the system has a unique solution, no solution or infinitely many solutions.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y&=5\\
+   2x+2y&=10
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   2x+3y&=7\\
+   4x+6y&=15
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   3x-2y&=8\\
+   6x-4y&=16
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   5x+4y&=12\\
+   10x+8y&=30
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   2x-6y&=8\\
+   x-3y&=4
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4x+2y&=10\\
+   8x+4y&=25
+   \end{aligned}
+   \]
+
+## Set 8: Three-variable systems using matrices
+
+*Represent each system as \(AX=B\), calculate the determinant and solve using an appropriate matrix method.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y+z&=6\\
+   2x+y-z&=3\\
+   x-y+2z&=5
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   2x+y+z&=9\\
+   x+2y+z&=8\\
+   x+y+2z&=9
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   x+2y+z&=8\\
+   2x-y+z&=3\\
+   3x+y-2z&=1
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   2x+y-z&=4\\
+   x+3y+2z&=13\\
+   3x-y+z&=5
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   3x+y+z&=10\\
+   x+2y+z&=8\\
+   2x+y+3z&=13
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   x+y+z&=9\\
+   2x-y+3z&=13\\
+   3x+2y-z&=8
+   \end{aligned}
+   \]
+
+## Set 9: Word problems and applications of matrices
+
+1. A shop sells pens and pencils. Two pens and three pencils cost Ksh 130. Three pens and two pencils cost Ksh 140. Use matrices to find the price of each item.
+
+2. A company supplies products to two different sites using two suppliers.
+
+   The cost matrix is:
+
+   \[
+   C=\begin{bmatrix}
+   20&30\\
+   25&15
+   \end{bmatrix}
+   \]
+
+   The supply matrix is:
+
+   \[
+   Q=\begin{bmatrix}
+   40&30\\
+   20&50
+   \end{bmatrix}
+   \]
+
+   Calculate the total cost matrix \(CQ\) and interpret its entries, assuming rows represent products and columns represent suppliers in \(C\), and rows represent suppliers and columns represent sites in \(Q\).
+
+3. A cinema sells adult, child and student tickets. The following transactions are recorded:
+
+   - 2 adult, 1 child and 1 student ticket cost Ksh 1,000.
+   - 1 adult, 2 child and 1 student ticket cost Ksh 800.
+   - 1 adult, 1 child and 2 student tickets cost Ksh 900.
+
+   Use a \(3\times3\) matrix to determine the price of each ticket.
+
+4. A factory manufactures three products using three different resources. The resource consumption matrix and resource cost vector are:
+
+   \[
+   A=\begin{bmatrix}
+   2&1&3\\
+   1&2&2\\
+   3&1&1
+   \end{bmatrix}
+   \]
+
+   \[
+   B=\begin{bmatrix}
+   100\\80\\90
+   \end{bmatrix}
+   \]
+
+   Find the production quantities \(x,y,z\) satisfying \(AX=B\).
+
+5. A school purchases textbooks, exercise books and pens.
+
+   - 2 textbooks, 3 exercise books and 2 pens cost Ksh 1,100.
+   - 3 textbooks, 2 exercise books and 1 pen cost Ksh 1,250.
+   - 1 textbook, 4 exercise books and 3 pens cost Ksh 950.
+
+   Use matrix inversion to determine the unit price of each item.
+
+## Set 10: Advanced IB/IGCSE challenge
+
+1. Given:
+
+   \[
+   A=\begin{bmatrix}k&2\\3&6\end{bmatrix}
+   \]
+
+   Find the value of \(k\) for which \(A\) has no inverse.
+
+2. Given:
+
+   \[
+   A=\begin{bmatrix}2&1\\3&k\end{bmatrix}
+   \]
+
+   Find the values of \(k\) for which the system \(AX=B\) has a unique solution.
+
+3. A system is represented by:
+
+   \[
+   \begin{bmatrix}
+   2&3\\
+   4&k
+   \end{bmatrix}
+   \begin{bmatrix}x\\y\end{bmatrix}
+   =
+   \begin{bmatrix}7\\14\end{bmatrix}
+   \]
+
+   Determine the value of \(k\) for which the system has infinitely many solutions.
+
+4. Given:
+
+   \[
+   A=\begin{bmatrix}
+   3&2\\
+   5&4
+   \end{bmatrix}
+   \]
+
+   Find \(A^{-1}\), then solve:
+
+   \[
+   AX=\begin{bmatrix}16\\28\end{bmatrix}
+   \]
+
+5. Given:
+
+   \[
+   A=\begin{bmatrix}
+   1&2\\
+   3&5
+   \end{bmatrix},
+   \quad
+   B=\begin{bmatrix}
+   4\\7
+   \end{bmatrix}
+   \]
+
+   Find \(X\) if:
+
+   \[
+   AX+B=\begin{bmatrix}10\\18\end{bmatrix}
+   \]
+
+---
+
+## Answer key
+
+### Set 1: Matrix representation
+
+For each question, use the coefficient matrix, variable matrix and constant matrix in their original equation order.
+
+Example for Question 1:
+
+\[
+\begin{bmatrix}1&1\\2&-1\end{bmatrix}
+\begin{bmatrix}x\\y\end{bmatrix}
+=
+\begin{bmatrix}8\\4\end{bmatrix}
+\]
+
+### Sets 2–6: Solutions
+
+| Set | Question | Answer \((x,y)\) |
+|---|---:|---|
+| 2 | 1 | (6, 3) |
+| 2 | 2 | (4, 3) |
+| 2 | 3 | (3, 4) |
+| 2 | 4 | (4, 1) |
+| 2 | 5 | (3, 2) |
+| 2 | 6 | (3, 10/3) |
+| 2 | 7 | (3, 4) |
+| 2 | 8 | (4, -1) |
+| 3 | 1 | (2, 3) |
+| 3 | 2 | (4, 4) |
+| 3 | 3 | (3, 2) |
+| 3 | 4 | (3, 1) |
+| 3 | 5 | (5, 3) |
+| 3 | 6 | (2, 13/3) |
+| 4 | 1 | (6, 4) |
+| 4 | 2 | (6, 6) |
+| 4 | 3 | (4, 5/3) |
+| 4 | 4 | (5, 3) |
+| 4 | 5 | (5, 9/2) |
+| 4 | 6 | (4, 8) |
+| 5 | 1 | (21/7, 2) |
+| 5 | 2 | (5, -2/3) |
+| 5 | 3 | (3, 3/2) |
+| 5 | 4 | (22/16, 11/3) |
+| 5 | 5 | (3, 12/5) |
+| 5 | 6 | (2, 1) |
+| 6 | 1 | (4, 3) |
+| 6 | 2 | (4, 2) |
+| 6 | 3 | (4, 3) |
+| 6 | 4 | (2, 1) |
+| 6 | 5 | (3, 1) |
+| 6 | 6 | (3, 3) |
+
+### Set 7: Nature of solutions
+
+| Question | Answer |
+|---|---|
+| 1 | Infinitely many solutions |
+| 2 | No solution |
+| 3 | Infinitely many solutions |
+| 4 | No solution |
+| 5 | Infinitely many solutions |
+| 6 | No solution |
+
+### Set 8: Three-variable solutions
+
+| Question | Answer \((x,y,z)\) |
+|---|---|
+| 1 | (1, 2, 3) |
+| 2 | (3, 2, 2) |
+| 3 | (1, 2, 3) |
+| 4 | (2, 3, 3) |
+| 5 | (2, 3, 1) |
+| 6 | (2, 3, 4) |
+
+### Set 9: Applications
+
+1. Pen = Ksh 32; pencil = Ksh 22.
+2. 
+   \[
+   CQ=\begin{bmatrix}
+   1400&2100\\
+   1300&1500
+   \end{bmatrix}
+   \]
+3. Adult = Ksh 300; child = Ksh 100; student = Ksh 300.
+4. \((x,y,z)=(10,10,20)\).
+5. Textbook = Ksh 300; exercise book = Ksh 150; pen = Ksh 100.
+
+### Set 10: Advanced
+
+1. \(k=2\).
+2. \(k\ne\frac32\).
+3. \(k=6\).
+4.
+   \[
+   A^{-1}=\begin{bmatrix}
+   2&-1\\
+   -\frac52&\frac32
+   \end{bmatrix}
+   \]
+   \[
+   X=\begin{bmatrix}4\\2\end{bmatrix}
+   \]
+5.
+   \[
+   X=\begin{bmatrix}0\\2\end{bmatrix}
+   \]
+
+---
+
+## Recommended teaching sequence
+
+| Stage | Skills to master |
+|---|---|
+| Foundation | Matrix representation of simultaneous equations |
+| Developing | Determinants and inverse of \(2\times2\) matrices |
+| Standard | Solving systems using \(A^{-1}B\) |
+| Intermediate | Cramer's Rule and fractional coefficients |
+| Higher | Singular matrices and consistency of systems |
+| Advanced | Three-variable systems and \(3\times3\) inverses |
+| IB extension | Matrix modelling, parameters and applications |
+
+**Important distinction:** Learners should understand that matrix multiplication and matrix inversion are not interchangeable. The inverse method requires a square, non-singular coefficient matrix. Cramer's Rule also requires a non-zero determinant.
+
+
+
+===== [user] =====
+Set for Solving a system of equations by graphing
+
+===== [assistant] =====
+# Solving Systems of Linear Equations by Graphing – Practice Sets
+
+These practice sets develop learners' ability to solve simultaneous linear equations graphically by plotting two straight lines and identifying their point of intersection.
+
+The progression covers basic plotting, making tables of values, finding intersections, fractional and negative gradients, special cases, and real-life applications. Suitable for foundation through IB/IGCSE intermediate and advanced preparation.
+
+## Key concepts and formulas
+
+A system of two linear equations can be written as:
+
+\[
+\begin{aligned}
+y&=m_1x+c_1\\
+y&=m_2x+c_2
+\end{aligned}
+\]
+
+Where:
+- \(m\) is the gradient (slope).
+- \(c\) is the y-intercept.
+- The solution is the point where the two lines intersect.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Example**
+
+  Solve graphically:
+
+  \[
+  \begin{aligned}
+  y&=x+1\\
+  y&=-x+5
+  \end{aligned}
+  \]
+
+  <Graph expressions={[{"latex":"y=x+1"},{"latex":"y=-x+5"}]}/>
+  <badge color="success">Solution</badge>
+  \[
+  \boxed{(x,y)=(2,3)}
+  \]
+  The two lines intersect at \((2,3)\).
+</box>
+
+## Set 1: Basic graphing – equations in \(y=mx+c\) form
+
+*Plot each pair of straight lines on the same coordinate plane. Identify their point of intersection.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=x+2\\
+   y&=-x+6
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=2x+1\\
+   y&=-x+7
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   y&=x-1\\
+   y&=-2x+8
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   y&=3x-2\\
+   y&=-x+6
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   y&=2x+4\\
+   y&=-2x+8
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   y&=-x+3\\
+   y&=2x-3
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   y&=4x-5\\
+   y&=-2x+7
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   y&=3x+1\\
+   y&=-3x+7
+   \end{aligned}
+   \]
+
+## Set 2: Making tables of values before graphing
+
+*Construct a table of at least three to five coordinate pairs for each equation. Plot both lines and determine the intersection.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=x+3\\
+   y&=2x+1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=2x-2\\
+   y&=-x+4
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   y&=3x+2\\
+   y&=-2x+7
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   y&=-2x+5\\
+   y&=x-1
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   y&=4x-3\\
+   y&=-x+7
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   y&=-3x+6\\
+   y&=2x-4
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   y&=\frac12x+2\\
+   y&=-x+5
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   y&=\frac23x+1\\
+   y&=-\frac13x+4
+   \end{aligned}
+   \]
+
+
+
+===== [assistant] =====
+# Solving Systems of Linear Equations by Graphing – Practice Sets
+
+These practice sets develop learners' ability to solve simultaneous linear equations graphically by plotting two straight lines and identifying their point of intersection.
+
+The progression covers basic plotting, making tables of values, finding intersections, fractional and negative gradients, special cases, and real-life applications. Suitable for foundation through IB/IGCSE intermediate and advanced preparation.
+
+## Key concepts and formulas
+
+A system of two linear equations can be written as:
+
+\[
+\begin{aligned}
+y&=m_1x+c_1\\
+y&=m_2x+c_2
+\end{aligned}
+\]
+
+Where:
+- \(m\) is the gradient (slope).
+- \(c\) is the y-intercept.
+- The solution is the point where the two lines intersect.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Example**
+
+  Solve graphically:
+
+  \[
+  \begin{aligned}
+  y&=x+1\\
+  y&=-x+5
+  \end{aligned}
+  \]
+
+  <Graph expressions={[{"latex":"y=x+1"},{"latex":"y=-x+5"}]}/>
+  <badge color="success">Solution</badge>
+  \[
+  \boxed{(x,y)=(2,3)}
+  \]
+  The two lines intersect at \((2,3)\).
+</box>
+
+## Set 1: Basic graphing – equations in \(y=mx+c\) form
+
+*Plot each pair of straight lines on the same coordinate plane. Identify their point of intersection.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=x+2\\
+   y&=-x+6
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=2x+1\\
+   y&=-x+7
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   y&=x-1\\
+   y&=-2x+8
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   y&=3x-2\\
+   y&=-x+6
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   y&=2x+4\\
+   y&=-2x+8
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   y&=-x+3\\
+   y&=2x-3
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   y&=4x-5\\
+   y&=-2x+7
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   y&=3x+1\\
+   y&=-3x+7
+   \end{aligned}
+   \]
+
+## Set 2: Making tables of values before graphing
+
+*Construct a table of at least three to five coordinate pairs for each equation. Plot both lines and determine the intersection.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=x+3\\
+   y&=2x+1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=2x-2\\
+   y&=-x+4
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   y&=3x+2\\
+   y&=-2x+7
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   y&=-2x+5\\
+   y&=x-1
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   y&=4x-3\\
+   y&=-x+7
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   y&=-3x+6\\
+   y&=2x-4
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   y&=\frac12x+2\\
+   y&=-x+5
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   y&=\frac23x+1\\
+   y&=-\frac13x+4
+   \end{aligned}
+   \]
+
+## Set 3: Graphing equations in standard form
+
+*Rearrange each equation into \(y=mx+c\) form before plotting.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y&=7\\
+   x-y&=1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   2x+y&=8\\
+   x+y&=5
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   3x+y&=10\\
+   x-y&=2
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   2x+3y&=12\\
+   x+y&=5
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   3x-2y&=4\\
+   x+y&=5
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4x+y&=13\\
+   2x-y&=5
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   5x+2y&=16\\
+   x-y&=1
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   2x-3y&=-4\\
+   3x+y&=9
+   \end{aligned}
+   \]
+
+## Set 4: Graphing equations with negative and fractional gradients
+
+*Pay attention to the direction of the lines, the scale of the axes and fractional coordinates.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=-\frac12x+4\\
+   y&=x+1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=\frac23x+1\\
+   y&=-\frac13x+4
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   y&=-\frac32x+6\\
+   y&=\frac12x
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   y&=\frac34x+1\\
+   y&=-\frac14x+5
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   y&=-\frac23x+5\\
+   y&=\frac13x+2
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   y&=\frac52x-3\\
+   y&=-\frac12x+3
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   y&=-\frac14x+3\\
+   y&=\frac34x-1
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   y&=\frac23x-2\\
+   y&=-\frac13x+1
+   \end{aligned}
+   \]
+
+## Set 5: Special cases – parallel and coincident lines
+
+*Graph each pair and describe the relationship between the two lines.*
+
+For each question, state whether the system has:
+
+- One solution.
+- No solution.
+- Infinitely many solutions.
+
+1.
+   \[
+   \begin{aligned}
+   y&=2x+3\\
+   y&=2x-1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=-3x+5\\
+   y&=-3x+5
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   2x+y&=7\\
+   4x+2y&=14
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   3x-y&=6\\
+   6x-2y&=15
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   y&=\frac12x+2\\
+   y&=-2x+7
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4x+2y&=10\\
+   2x+y&=5
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   y&=4x-3\\
+   y&=4x+2
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   5x-2y&=8\\
+   10x-4y&=16
+   \end{aligned}
+   \]
+
+## Set 6: Word problems solved graphically
+
+*Define your variables, construct two linear equations, graph both equations and interpret their intersection in the context of the problem.*
+
+1. **Buying stationery**
+
+   A pen and a pencil have prices \(x\) and \(y\), respectively. Two pens and three pencils cost Ksh 110. Three pens and two pencils cost Ksh 140.
+
+   Find the price of each item.
+
+2. **Ages**
+
+   The sum of the ages of two siblings is 30 years. The older sibling is 6 years older than the younger sibling.
+
+   Find their ages.
+
+3. **Taxi fares**
+
+   Taxi A charges a fixed fee of Ksh 100 and Ksh 40 per kilometre. Taxi B charges a fixed fee of Ksh 200 and Ksh 20 per kilometre.
+
+   Determine the distance at which both taxis charge the same amount.
+
+4. **Ticket sales**
+
+   Adult tickets cost Ksh 500 and child tickets cost Ksh 300. A group buys 10 tickets for Ksh 3,800.
+
+   Find the number of adult and child tickets purchased.
+
+5. **Rectangle dimensions**
+
+   The perimeter of a rectangle is 40 cm. Its length is 4 cm greater than its width.
+
+   Find its length and width.
+
+6. **Mobile phone plans**
+
+   Plan A charges Ksh 300 monthly plus Ksh 5 per minute of calls. Plan B charges Ksh 100 monthly plus Ksh 10 per minute.
+
+   After how many minutes will the two plans cost the same?
+
+7. **Production**
+
+   A factory manufactures two products, A and B. The total production is 50 items. Product A requires 2 hours per item, while product B requires 3 hours per item. The factory uses 120 production hours.
+
+   Find the number of each product manufactured.
+
+8. **Savings**
+
+   Two students save money over time.
+
+   - Student A starts with Ksh 500 and saves Ksh 100 every week.
+   - Student B starts with Ksh 1,000 and saves Ksh 50 every week.
+
+   After how many weeks will they have equal savings, and how much will each have?
+
+## Set 7: Challenge – graphical interpretation and modelling
+
+1. The equations of two straight lines are:
+
+   \[
+   y=2x+k
+   \]
+
+   \[
+   y=-x+6
+   \]
+
+   If the lines intersect at \((2,4)\), determine \(k\).
+
+2. Two lines intersect at \((3,5)\). One line has equation:
+
+   \[
+   y=2x-1
+   \]
+
+   Find the equation of the second line if its gradient is \(-2\).
+
+3. The following two lines intersect at a point:
+
+   \[
+   y=mx+2
+   \]
+
+   \[
+   y=3x-4
+   \]
+
+   Given that their point of intersection has an x-coordinate of 3, determine \(m\).
+
+4. A learner graphs two equations and obtains two parallel lines. Explain what this tells you about the system of equations.
+
+5. A learner graphs two equations and obtains exactly the same line. Explain the number of possible solutions and why.
+
+6. The equations of two lines are:
+
+   \[
+   2x+3y=12
+   \]
+
+   \[
+   4x+6y=k
+   \]
+
+   Determine the value of \(k\) for which:
+   - The lines coincide.
+   - The lines are parallel and distinct.
+
+7. A straight line passes through \((0,4)\) and \((2,8)\). Another passes through \((0,10)\) and \((2,4)\).
+
+   Find their intersection graphically.
+
+8. Two linear functions represent the costs of two businesses:
+
+   \[
+   C_1(x)=150+25x
+   \]
+
+   \[
+   C_2(x)=300+10x
+   \]
+
+   Graph both functions and determine:
+   - The break-even quantity.
+   - The common cost.
+   - Which business is cheaper below the break-even quantity.
+   - Which business is cheaper above the break-even quantity.
+
+---
+
+## Answer key
+
+<text color="secondary" size="xs">Solutions are expressed as coordinate pairs \((x,y)\), unless otherwise stated. For graphical questions, allow reasonable plotting accuracy.</text>
+
+### Sets 1–4: Points of intersection
+
+| Set | Q | Solution |
+|---|---:|---|
+| 1 | 1 | (2, 4) |
+| 1 | 2 | (2, 5) |
+| 1 | 3 | (3, 2) |
+| 1 | 4 | (2, 4) |
+| 1 | 5 | (1, 6) |
+| 1 | 6 | (2, 1) |
+| 1 | 7 | (2, 3) |
+| 1 | 8 | (1, 4) |
+| 2 | 1 | (2, 5) |
+| 2 | 2 | (2, 2) |
+| 2 | 3 | (1, 5) |
+| 2 | 4 | (2, 1) |
+| 2 | 5 | (2, 5) |
+| 2 | 6 | (2, 0) |
+| 2 | 7 | (2, 3) |
+| 2 | 8 | (3, 3) |
+| 3 | 1 | (3, 1) |
+| 3 | 2 | (3, 2) |
+| 3 | 3 | (3, 1) |
+| 3 | 4 | (3, 2) |
+| 3 | 5 | (14/5, 11/5) |
+| 3 | 6 | (3, 1) |
+| 3 | 7 | (18/7, 11/7) |
+| 3 | 8 | (23/11, 30/11) |
+| 4 | 1 | (2, 3) |
+| 4 | 2 | (3, 3) |
+| 4 | 3 | (3, 3/2) |
+| 4 | 4 | (4, 4) |
+| 4 | 5 | (3, 3) |
+| 4 | 6 | (2, 2) |
+| 4 | 7 | (4, 2) |
+| 4 | 8 | (3, 0) |
+
+### Set 5: Special cases
+
+| Question | Answer |
+|---|---|
+| 1 | No solution – parallel lines |
+| 2 | Infinitely many solutions – coincident lines |
+| 3 | Infinitely many solutions – coincident lines |
+| 4 | No solution – parallel lines |
+| 5 | One solution |
+| 6 | Infinitely many solutions |
+| 7 | No solution – parallel lines |
+| 8 | Infinitely many solutions |
+
+### Set 6: Word problems
+
+| Question | Answer |
+|---|---|
+| 1 | Pen = Ksh 40; pencil = Ksh 10 |
+| 2 | Older = 18 years; younger = 12 years |
+| 3 | 5 km; both charge Ksh 300 |
+| 4 | 4 adult tickets; 6 child tickets |
+| 5 | Length = 12 cm; width = 8 cm |
+| 6 | 40 minutes; both cost Ksh 500 |
+| 7 | Product A = 30; Product B = 20 |
+| 8 | 10 weeks; each has Ksh 1,500 |
+
+### Set 7: Challenge answers
+
+1. \(k=0\).
+2. \(y=-2x+11\).
+3. \(m=1\).
+4. The system has no solution because parallel lines never intersect.
+5. The system has infinitely many solutions because both equations represent the same line.
+6. 
+   - Coincident: \(k=24\).
+   - Parallel and distinct: \(k\ne24\).
+7. 
+   \[
+   \left(\frac65,\frac{32}{5}\right)
+   \]
+8.
+   - Break-even quantity: 10 units.
+   - Common cost: Ksh 400.
+   - Below 10 units: Business 1 is cheaper.
+   - Above 10 units: Business 2 is cheaper.
+
+---
+
+## Recommended graphing skills progression
+
+| Level | Learning objective |
+|---|---|
+| Foundation | Understanding coordinates, axes and plotting points |
+| Beginner | Plotting straight lines using tables of values |
+| Developing | Identifying gradients and y-intercepts |
+| Standard | Rearranging equations into \(y=mx+c\) |
+| Intermediate | Finding intersections of two straight lines |
+| Higher | Fractional gradients, negative gradients and fractional solutions |
+| Advanced | Parallel lines, coincident lines and inconsistent systems |
+| IB/IGCSE extension | Modelling, graphical interpretation and break-even analysis |
+
+**Important assessment instruction:** Learners should show their tables of values, accurately label both axes, use an appropriate scale, identify both lines and state the coordinates of the intersection. Where the intersection is not an integer, graphical answers may be approximate.
+
+
+
+===== [assistant] =====
+## Set 3: Graphing equations in standard form
+
+*Rearrange each equation into \(y=mx+c\) form before plotting.*
+
+1.
+   \[
+   \begin{aligned}
+   x+y&=7\\
+   x-y&=1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   2x+y&=8\\
+   x+y&=5
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   3x+y&=10\\
+   x-y&=2
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   2x+3y&=12\\
+   x+y&=5
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   3x-2y&=4\\
+   x+y&=5
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4x+y&=13\\
+   2x-y&=5
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   5x+2y&=16\\
+   x-y&=1
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   2x-3y&=-4\\
+   3x+y&=9
+   \end{aligned}
+   \]
+
+## Set 4: Graphing equations with negative and fractional gradients
+
+*Pay attention to the direction of the lines, the scale of the axes and fractional coordinates.*
+
+1.
+   \[
+   \begin{aligned}
+   y&=-\frac12x+4\\
+   y&=x+1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=\frac23x+1\\
+   y&=-\frac13x+4
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   y&=-\frac32x+6\\
+   y&=\frac12x
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   y&=\frac34x+1\\
+   y&=-\frac14x+5
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   y&=-\frac23x+5\\
+   y&=\frac13x+2
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   y&=\frac52x-3\\
+   y&=-\frac12x+3
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   y&=-\frac14x+3\\
+   y&=\frac34x-1
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   y&=\frac23x-2\\
+   y&=-\frac13x+1
+   \end{aligned}
+   \]
+
+## Set 5: Special cases – parallel and coincident lines
+
+*Graph each pair and describe the relationship between the two lines.*
+
+For each question, state whether the system has:
+
+- One solution.
+- No solution.
+- Infinitely many solutions.
+
+1.
+   \[
+   \begin{aligned}
+   y&=2x+3\\
+   y&=2x-1
+   \end{aligned}
+   \]
+
+2.
+   \[
+   \begin{aligned}
+   y&=-3x+5\\
+   y&=-3x+5
+   \end{aligned}
+   \]
+
+3.
+   \[
+   \begin{aligned}
+   2x+y&=7\\
+   4x+2y&=14
+   \end{aligned}
+   \]
+
+4.
+   \[
+   \begin{aligned}
+   3x-y&=6\\
+   6x-2y&=15
+   \end{aligned}
+   \]
+
+5.
+   \[
+   \begin{aligned}
+   y&=\frac12x+2\\
+   y&=-2x+7
+   \end{aligned}
+   \]
+
+6.
+   \[
+   \begin{aligned}
+   4x+2y&=10\\
+   2x+y&=5
+   \end{aligned}
+   \]
+
+7.
+   \[
+   \begin{aligned}
+   y&=4x-3\\
+   y&=4x+2
+   \end{aligned}
+   \]
+
+8.
+   \[
+   \begin{aligned}
+   5x-2y&=8\\
+   10x-4y&=16
+   \end{aligned}
+   \]
+
+## Set 6: Word problems solved graphically
+
+*Define your variables, construct two linear equations, graph both equations and interpret their intersection in the context of the problem.*
+
+1. **Buying stationery**
+
+   A pen and a pencil have prices \(x\) and \(y\), respectively. Two pens and three pencils cost Ksh 110. Three pens and two pencils cost Ksh 140.
+
+   Find the price of each item.
+
+2. **Ages**
+
+   The sum of the ages of two siblings is 30 years. The older sibling is 6 years older than the younger sibling.
+
+   Find their ages.
+
+3. **Taxi fares**
+
+   Taxi A charges a fixed fee of Ksh 100 and Ksh 40 per kilometre. Taxi B charges a fixed fee of Ksh 200 and Ksh 20 per kilometre.
+
+   Determine the distance at which both taxis charge the same amount.
+
+4. **Ticket sales**
+
+   Adult tickets cost Ksh 500 and child tickets cost Ksh 300. A group buys 10 tickets for Ksh 3,800.
+
+   Find the number of adult and child tickets purchased.
+
+5. **Rectangle dimensions**
+
+   The perimeter of a rectangle is 40 cm. Its length is 4 cm greater than its width.
+
+   Find its length and width.
+
+6. **Mobile phone plans**
+
+   Plan A charges Ksh 300 monthly plus Ksh 5 per minute of calls. Plan B charges Ksh 100 monthly plus Ksh 10 per minute.
+
+   After how many minutes will the two plans cost the same?
+
+7. **Production**
+
+   A factory manufactures two products, A and B. The total production is 50 items. Product A requires 2 hours per item, while product B requires 3 hours per item. The factory uses 120 production hours.
+
+   Find the number of each product manufactured.
+
+8. **Savings**
+
+   Two students save money over time.
+
+   - Student A starts with Ksh 500 and saves Ksh 100 every week.
+   - Student B starts with Ksh 1,000 and saves Ksh 50 every week.
+
+   After how many weeks will they have equal savings, and how much will each have?
+
+## Set 7: Challenge – graphical interpretation and modelling
+
+1. The equations of two straight lines are:
+
+   \[
+   y=2x+k
+   \]
+
+   \[
+   y=-x+6
+   \]
+
+   If the lines intersect at \((2,4)\), determine \(k\).
+
+2. Two lines intersect at \((3,5)\). One line has equation:
+
+   \[
+   y=2x-1
+   \]
+
+   Find the equation of the second line if its gradient is \(-2\).
+
+3. The following two lines intersect at a point:
+
+   \[
+   y=mx+2
+   \]
+
+   \[
+   y=3x-4
+   \]
+
+   Given that their point of intersection has an x-coordinate of 3, determine \(m\).
+
+4. A learner graphs two equations and obtains two parallel lines. Explain what this tells you about the system of equations.
+
+5. A learner graphs two equations and obtains exactly the same line. Explain the number of possible solutions and why.
+
+6. The equations of two lines are:
+
+   \[
+   2x+3y=12
+   \]
+
+   \[
+   4x+6y=k
+   \]
+
+   Determine the value of \(k\) for which:
+   - The lines coincide.
+   - The lines are parallel and distinct.
+
+7. A straight line passes through \((0,4)\) and \((2,8)\). Another passes through \((0,10)\) and \((2,4)\).
+
+   Find their intersection graphically.
+
+8. Two linear functions represent the costs of two businesses:
+
+   \[
+   C_1(x)=150+25x
+   \]
+
+   \[
+   C_2(x)=300+10x
+   \]
+
+   Graph both functions and determine:
+   - The break-even quantity.
+   - The common cost.
+   - Which business is cheaper below the break-even quantity.
+   - Which business is cheaper above the break-even quantity.
+
+
+
+===== [assistant] =====
+---
+
+## Answer key
+
+<text color="secondary" size="xs">Solutions are expressed as coordinate pairs \((x,y)\), unless otherwise stated. For graphical questions, allow reasonable plotting accuracy.</text>
+
+### Sets 1–4: Points of intersection
+
+| Set | Q | Solution |
+|---|---:|---|
+| 1 | 1 | (2, 4) |
+| 1 | 2 | (2, 5) |
+| 1 | 3 | (3, 2) |
+| 1 | 4 | (2, 4) |
+| 1 | 5 | (1, 6) |
+| 1 | 6 | (2, 1) |
+| 1 | 7 | (2, 3) |
+| 1 | 8 | (1, 4) |
+| 2 | 1 | (2, 5) |
+| 2 | 2 | (2, 2) |
+| 2 | 3 | (1, 5) |
+| 2 | 4 | (2, 1) |
+| 2 | 5 | (2, 5) |
+| 2 | 6 | (2, 0) |
+| 2 | 7 | (2, 3) |
+| 2 | 8 | (3, 3) |
+| 3 | 1 | (3, 1) |
+| 3 | 2 | (3, 2) |
+| 3 | 3 | (3, 1) |
+| 3 | 4 | (3, 2) |
+| 3 | 5 | (14/5, 11/5) |
+| 3 | 6 | (3, 1) |
+| 3 | 7 | (18/7, 11/7) |
+| 3 | 8 | (23/11, 30/11) |
+| 4 | 1 | (2, 3) |
+| 4 | 2 | (3, 3) |
+| 4 | 3 | (3, 3/2) |
+| 4 | 4 | (4, 4) |
+| 4 | 5 | (3, 3) |
+| 4 | 6 | (2, 2) |
+| 4 | 7 | (4, 2) |
+| 4 | 8 | (3, 0) |
+
+### Set 5: Special cases
+
+| Question | Answer |
+|---|---|
+| 1 | No solution – parallel lines |
+| 2 | Infinitely many solutions – coincident lines |
+| 3 | Infinitely many solutions – coincident lines |
+| 4 | No solution – parallel lines |
+| 5 | One solution |
+| 6 | Infinitely many solutions |
+| 7 | No solution – parallel lines |
+| 8 | Infinitely many solutions |
+
+### Set 6: Word problems
+
+| Question | Answer |
+|---|---|
+| 1 | Pen = Ksh 40; pencil = Ksh 10 |
+| 2 | Older = 18 years; younger = 12 years |
+| 3 | 5 km; both charge Ksh 300 |
+| 4 | 4 adult tickets; 6 child tickets |
+| 5 | Length = 12 cm; width = 8 cm |
+| 6 | 40 minutes; both cost Ksh 500 |
+| 7 | Product A = 30; Product B = 20 |
+| 8 | 10 weeks; each has Ksh 1,500 |
+
+### Set 7: Challenge answers
+
+1. \(k=0\).
+2. \(y=-2x+11\).
+3. \(m=1\).
+4. The system has no solution because parallel lines never intersect.
+5. The system has infinitely many solutions because both equations represent the same line.
+6. 
+   - Coincident: \(k=24\).
+   - Parallel and distinct: \(k\ne24\).
+7. 
+   \[
+   \left(\frac65,\frac{32}{5}\right)
+   \]
+8.
+   - Break-even quantity: 10 units.
+   - Common cost: Ksh 400.
+   - Below 10 units: Business 1 is cheaper.
+   - Above 10 units: Business 2 is cheaper.
+
+---
+
+## Recommended graphing skills progression
+
+| Level | Learning objective |
+|---|---|
+| Foundation | Understanding coordinates, axes and plotting points |
+| Beginner | Plotting straight lines using tables of values |
+| Developing | Identifying gradients and y-intercepts |
+| Standard | Rearranging equations into \(y=mx+c\) |
+| Intermediate | Finding intersections of two straight lines |
+| Higher | Fractional gradients, negative gradients and fractional solutions |
+| Advanced | Parallel lines, coincident lines and inconsistent systems |
+| IB/IGCSE extension | Modelling, graphical interpretation and break-even analysis |
+
+**Important assessment instruction:** Learners should show their tables of values, accurately label both axes, use an appropriate scale, identify both lines and state the coordinates of the intersection. Where the intersection is not an integer, graphical answers may be approximate.
+
+
+
+===== [user] =====
+Sets for Modelling a system of equations from a word problem
+
+===== [assistant] =====
+# Modelling Systems of Linear Equations from Word Problems – Practice Sets
+
+These practice sets develop learners' ability to translate real-life situations into systems of two or more linear equations, define variables, construct mathematical models and solve them.
+
+The focus is not simply solving simultaneous equations. Learners must first understand the information in a word problem, identify unknown quantities, establish relationships and formulate the correct equations.
+
+Suitable for Cambridge IGCSE, IB MYP, GCSE and general secondary mathematics.
+
+## 1. Modelling framework
+
+Teach learners to follow these five steps when solving modelling questions.
+
+<box border radius="lg" padding={3} gap={3}>
+  <list connector="solid" marker="number" gap={3}>
+    <list-item>
+      **Identify the unknowns**
+
+      Decide what quantities need to be found.
+    </list-item>
+    <list-item>
+      **Define the variables**
+
+      For example, let \(x\) represent the number of adult tickets and \(y\) represent the number of child tickets.
+    </list-item>
+    <list-item>
+      **Translate the information into equations**
+
+      Convert statements into mathematical relationships.
+    </list-item>
+    <list-item>
+      **Solve the system**
+
+      Use elimination, substitution, matrices or graphical methods.
+    </list-item>
+    <list-item>
+      **Interpret and verify the answer**
+
+      State the answer in context and check that it satisfies the original conditions.
+    </list-item>
+  </list>
+</box>
+
+### Common language translations
+
+| Words in a problem | Mathematical representation |
+|---|---|
+| Sum of two numbers | \(x+y\) |
+| Difference between two numbers | \(x-y\) |
+| Twice a number | \(2x\) |
+| Three times a number | \(3x\) |
+| A number is 5 more than another | \(x=y+5\) |
+| A number is 4 less than another | \(x=y-4\) |
+| Total cost | Sum of individual costs |
+| Total number | Sum of quantities |
+| Perimeter of rectangle | \(2l+2w\) |
+| Total distance | Speed \(\times\) time |
+| Total work | Rate \(\times\) time |
+
+---
+
+## Set 1: Modelling problems involving two unknown numbers
+
+*Define two variables and construct a pair of simultaneous equations.*
+
+1. The sum of two numbers is 35. Their difference is 9. Find the two numbers.
+
+2. The sum of two numbers is 48. One number is three times the other. Find the numbers.
+
+3. The difference between two numbers is 12. Their sum is 52. Find the numbers.
+
+4. Two numbers add up to 60. Twice the first number plus three times the second number equals 140. Find the numbers.
+
+5. The sum of two numbers is 42. When the first number is doubled and the second is tripled, the result is 108. Find the numbers.
+
+6. The sum of two numbers is 75. The larger number is 15 more than twice the smaller number. Find both numbers.
+
+7. Two numbers have a sum of 100. If 10 is added to the first and 5 is subtracted from the second, the resulting numbers are equal. Find the original numbers.
+
+8. The sum of three times one number and twice another is 46. Their difference is 4. Find the two numbers.
+
+## Set 2: Age-related modelling problems
+
+*Translate age relationships into simultaneous equations.*
+
+1. The sum of the ages of two siblings is 30 years. One is 6 years older than the other. Find their ages.
+
+2. A father is four times as old as his son. Their combined age is 50 years. Find their ages.
+
+3. The sum of a mother's age and her daughter's age is 54 years. In 6 years, the mother will be twice as old as her daughter. Find their current ages.
+
+4. A father is 30 years older than his son. Five years ago, the father was four times as old as his son. Find their current ages.
+
+5. The combined ages of three siblings are 45 years. The second is twice as old as the first, while the third is 5 years older than the second. Find their ages.
+
+6. A grandfather is six times as old as his grandson. In 10 years, their combined ages will be 100 years. Find their present ages.
+
+7. A mother is three times as old as her daughter. Eight years ago, the mother was five times as old as her daughter. Find their current ages.
+
+8. The sum of the ages of two brothers is 40 years. Four years ago, the older brother was twice as old as the younger brother. Find their current ages.
+
+## Set 3: Shopping, prices and financial modelling
+
+*Use variables to represent unit prices, quantities or total expenditure.*
+
+1. Two pens and three pencils cost Ksh 110. Three pens and two pencils cost Ksh 140. Find the price of each item.
+
+2. Three notebooks and two rulers cost Ksh 190. Two notebooks and four rulers cost Ksh 180. Find the price of each item.
+
+3. A shop sells adult and child tickets. Two adult tickets and three child tickets cost Ksh 1,300. Three adult tickets and two child tickets cost Ksh 1,700. Find the price of each ticket.
+
+4. A customer buys 4 kg of apples and 3 kg of oranges for Ksh 1,100. Another customer buys 2 kg of apples and 5 kg of oranges for Ksh 1,000. Find the price per kilogram of each fruit.
+
+5. Three shirts and two trousers cost Ksh 5,500. Two shirts and three trousers cost Ksh 6,000. Find the price of a shirt and a pair of trousers.
+
+6. A stationery shop sells exercise books and textbooks. Five exercise books and two textbooks cost Ksh 1,100. Three exercise books and four textbooks cost Ksh 1,500. Find the price of each.
+
+7. A customer buys 3 adult meals and 2 children's meals for Ksh 2,100. Two adult meals and 4 children's meals cost Ksh 2,000. Find the cost of each meal.
+
+8. A shop sells two types of rice. A customer buys 4 kg of type A and 3 kg of type B for Ksh 1,160. Another buys 2 kg of type A and 5 kg of type B for Ksh 1,240. Find the price per kilogram of each type.
+
+
+
+===== [assistant] =====
+# Modelling Systems of Linear Equations from Word Problems – Practice Sets
+
+These practice sets develop learners' ability to translate real-life situations into systems of two or more linear equations, define variables, construct mathematical models and solve them.
+
+The focus is not simply solving simultaneous equations. Learners must first understand the information in a word problem, identify unknown quantities, establish relationships and formulate the correct equations.
+
+Suitable for Cambridge IGCSE, IB MYP, GCSE and general secondary mathematics.
+
+## 1. Modelling framework
+
+Teach learners to follow these five steps when solving modelling questions.
+
+<box border radius="lg" padding={3} gap={3}>
+  <list connector="solid" marker="number" gap={3}>
+    <list-item>
+      **Identify the unknowns**
+
+      Decide what quantities need to be found.
+    </list-item>
+    <list-item>
+      **Define the variables**
+
+      For example, let \(x\) represent the number of adult tickets and \(y\) represent the number of child tickets.
+    </list-item>
+    <list-item>
+      **Translate the information into equations**
+
+      Convert statements into mathematical relationships.
+    </list-item>
+    <list-item>
+      **Solve the system**
+
+      Use elimination, substitution, matrices or graphical methods.
+    </list-item>
+    <list-item>
+      **Interpret and verify the answer**
+
+      State the answer in context and check that it satisfies the original conditions.
+    </list-item>
+  </list>
+</box>
+
+### Common language translations
+
+| Words in a problem | Mathematical representation |
+|---|---|
+| Sum of two numbers | \(x+y\) |
+| Difference between two numbers | \(x-y\) |
+| Twice a number | \(2x\) |
+| Three times a number | \(3x\) |
+| A number is 5 more than another | \(x=y+5\) |
+| A number is 4 less than another | \(x=y-4\) |
+| Total cost | Sum of individual costs |
+| Total number | Sum of quantities |
+| Perimeter of rectangle | \(2l+2w\) |
+| Total distance | Speed \(\times\) time |
+| Total work | Rate \(\times\) time |
+
+---
+
+## Set 1: Modelling problems involving two unknown numbers
+
+*Define two variables and construct a pair of simultaneous equations.*
+
+1. The sum of two numbers is 35. Their difference is 9. Find the two numbers.
+
+2. The sum of two numbers is 48. One number is three times the other. Find the numbers.
+
+3. The difference between two numbers is 12. Their sum is 52. Find the numbers.
+
+4. Two numbers add up to 60. Twice the first number plus three times the second number equals 140. Find the numbers.
+
+5. The sum of two numbers is 42. When the first number is doubled and the second is tripled, the result is 108. Find the numbers.
+
+6. The sum of two numbers is 75. The larger number is 15 more than twice the smaller number. Find both numbers.
+
+7. Two numbers have a sum of 100. If 10 is added to the first and 5 is subtracted from the second, the resulting numbers are equal. Find the original numbers.
+
+8. The sum of three times one number and twice another is 46. Their difference is 4. Find the two numbers.
+
+## Set 2: Age-related modelling problems
+
+*Translate age relationships into simultaneous equations.*
+
+1. The sum of the ages of two siblings is 30 years. One is 6 years older than the other. Find their ages.
+
+2. A father is four times as old as his son. Their combined age is 50 years. Find their ages.
+
+3. The sum of a mother's age and her daughter's age is 54 years. In 6 years, the mother will be twice as old as her daughter. Find their current ages.
+
+4. A father is 30 years older than his son. Five years ago, the father was four times as old as his son. Find their current ages.
+
+5. The combined ages of three siblings are 45 years. The second is twice as old as the first, while the third is 5 years older than the second. Find their ages.
+
+6. A grandfather is six times as old as his grandson. In 10 years, their combined ages will be 100 years. Find their present ages.
+
+7. A mother is three times as old as her daughter. Eight years ago, the mother was five times as old as her daughter. Find their current ages.
+
+8. The sum of the ages of two brothers is 40 years. Four years ago, the older brother was twice as old as the younger brother. Find their current ages.
+
+## Set 3: Shopping, prices and financial modelling
+
+*Use variables to represent unit prices, quantities or total expenditure.*
+
+1. Two pens and three pencils cost Ksh 110. Three pens and two pencils cost Ksh 140. Find the price of each item.
+
+2. Three notebooks and two rulers cost Ksh 190. Two notebooks and four rulers cost Ksh 180. Find the price of each item.
+
+3. A shop sells adult and child tickets. Two adult tickets and three child tickets cost Ksh 1,300. Three adult tickets and two child tickets cost Ksh 1,700. Find the price of each ticket.
+
+4. A customer buys 4 kg of apples and 3 kg of oranges for Ksh 1,100. Another customer buys 2 kg of apples and 5 kg of oranges for Ksh 1,000. Find the price per kilogram of each fruit.
+
+5. Three shirts and two trousers cost Ksh 5,500. Two shirts and three trousers cost Ksh 6,000. Find the price of a shirt and a pair of trousers.
+
+6. A stationery shop sells exercise books and textbooks. Five exercise books and two textbooks cost Ksh 1,100. Three exercise books and four textbooks cost Ksh 1,500. Find the price of each.
+
+7. A customer buys 3 adult meals and 2 children's meals for Ksh 2,100. Two adult meals and 4 children's meals cost Ksh 2,000. Find the cost of each meal.
+
+8. A shop sells two types of rice. A customer buys 4 kg of type A and 3 kg of type B for Ksh 1,160. Another buys 2 kg of type A and 5 kg of type B for Ksh 1,240. Find the price per kilogram of each type.
+
+## Set 4: Geometry and measurement modelling
+
+*Translate geometric relationships into simultaneous equations.*
+
+1. The perimeter of a rectangle is 50 cm. Its length is 5 cm greater than its width. Find its dimensions.
+
+2. The perimeter of a rectangle is 72 cm. Its length is twice its width. Find its dimensions.
+
+3. The length of a rectangle is 3 cm more than twice its width. Its perimeter is 66 cm. Find its dimensions.
+
+4. The sum of the lengths of two sides of a triangle is 25 cm. One side is 5 cm longer than the other. Find their lengths.
+
+5. Two angles are supplementary. The larger angle is 30° more than twice the smaller angle. Find both angles.
+
+6. Two angles on a straight line are in the ratio \(2:3\). Find the angles.
+
+7. The angles of a triangle are \(x\), \(y\) and \(z\). The third angle is 20° more than the first, while the second angle is twice the first. Find all three angles.
+
+8. The length and width of a rectangle add up to 28 cm. The length is 4 cm more than the width. Find its area.
+
+## Set 5: Speed, distance and travel modelling
+
+*Use the relationship:*
+
+\[
+\text{Distance}=\text{Speed}\times\text{Time}
+\]
+
+1. Two cars travel in the same direction. Car A travels at 80 km/h and Car B at 60 km/h. After 3 hours, how much farther has Car A travelled?
+
+2. Two cyclists travel towards each other from towns 150 km apart. Their speeds are 20 km/h and 30 km/h. How long will they take to meet?
+
+3. A car travels a certain distance at 60 km/h and returns along the same route at 40 km/h. The total journey takes 5 hours. Find the one-way distance.
+
+4. Two trains travel towards each other from stations 300 km apart. One travels at 80 km/h and the other at 70 km/h. Find the time taken to meet.
+
+5. A boat travels downstream at 24 km/h and upstream at 16 km/h. Find the speed of the boat in still water and the speed of the current.
+
+6. Two vehicles cover the same distance. Vehicle A travels at 60 km/h and Vehicle B at 80 km/h. Vehicle A takes 1 hour longer. Find the distance travelled.
+
+7. A person walks to a destination at 4 km/h and returns along the same route at 6 km/h. The total journey takes 5 hours. Find the one-way distance.
+
+8. Two runners start from opposite ends of a 400 m track and run towards each other. Their speeds are 6 m/s and 4 m/s. How long will they take to meet?
+
+## Set 6: Mixtures, quantities and percentages
+
+*Use variables to represent quantities, concentrations or percentages.*
+
+1. A shop mixes two types of tea. Type A costs Ksh 400 per kg and Type B costs Ksh 600 per kg. The shop mixes 10 kg of tea costing Ksh 4,800 altogether. Find the quantity of each type.
+
+2. A container holds 20 litres of a mixture of milk and water. There are 4 litres more milk than water. Find the quantity of each.
+
+3. A student obtains 70 marks in two examinations. The first examination is out of 100 and the second is also out of 100. The first score is 10 marks higher than the second. Find the two scores.
+
+4. A shopkeeper mixes two grades of coffee worth Ksh 500 and Ksh 800 per kg to obtain 20 kg of coffee worth Ksh 650 per kg. Find the quantity of each grade.
+
+5. A solution contains acid and water. The total volume is 30 litres. The amount of acid is twice the amount of water. Find the quantities.
+
+6. A school has 400 students. The number of boys is 40 more than the number of girls. Find the number of boys and girls.
+
+7. A company has 60 employees. The number of male employees is 10 more than twice the number of female employees. Find the number of employees in each group.
+
+8. A trader invests Ksh 20,000 in two accounts. One account earns 5% annual interest and the other earns 8%. The total annual interest is Ksh 1,300. Find the amount invested in each account.
+
+## Set 7: Work, production and resource allocation
+
+*Model relationships involving quantities, production rates, resources and total output.*
+
+1. A factory produces tables and chairs. It manufactures 40 items altogether. Each table requires 4 hours and each chair requires 2 hours. The total production time is 120 hours. Find the number of tables and chairs.
+
+2. A company produces two types of products, A and B. Product A requires 3 kg of material and Product B requires 5 kg. A total of 70 products are manufactured using 290 kg of material. Find the quantity of each product.
+
+3. Two machines produce 500 items altogether. Machine A produces 20 more items than Machine B. Find the output of each machine.
+
+4. A factory uses two production lines. Line A produces 30 items per hour and Line B produces 20 items per hour. Together they produce 500 items in 10 hours. Find the number of hours each line operates if their combined operating time is 20 hours.
+
+5. A school purchases 30 computers and printers. A computer costs Ksh 50,000 and a printer costs Ksh 15,000. The total purchase cost is Ksh 1,050,000. Find the number of computers and printers.
+
+6. Two workers complete a task together in 6 hours. Worker A takes 5 hours less than Worker B to complete the task alone. Find the individual completion times.
+
+7. A farmer keeps chickens and goats. There are 50 animals altogether and 140 legs. Find the number of each animal.
+
+8. A warehouse stores two sizes of boxes. Small boxes occupy 2 cubic metres each and large boxes occupy 5 cubic metres each. There are 40 boxes occupying 125 cubic metres. Find the number of each type.
+
+## Set 8: Business, revenue and break-even modelling
+
+*Construct linear equations representing costs, revenue, profit or pricing.*
+
+1. A company has fixed costs of Ksh 10,000 and variable costs of Ksh 200 per unit. Another company has fixed costs of Ksh 15,000 and variable costs of Ksh 100 per unit. Determine the production quantity at which their total costs are equal.
+
+2. A business sells two products. The total revenue from selling 10 units of Product A and 5 units of Product B is Ksh 15,000. Revenue from 5 units of A and 10 units of B is Ksh 12,000. Find the selling price per unit of each product.
+
+3. A business earns Ksh 500 per unit sold. Its fixed costs are Ksh 10,000 and variable costs are Ksh 200 per unit. Determine the number of units needed to break even.
+
+4. Two mobile service providers offer different pricing plans:
+
+   - Plan A charges Ksh 200 monthly and Ksh 3 per minute.
+   - Plan B charges Ksh 100 monthly and Ksh 5 per minute.
+
+   Find the usage level at which both plans cost the same.
+
+5. A trader buys two types of goods. The first costs Ksh 100 per item and the second Ksh 150 per item. The trader buys 40 items for Ksh 5,000. Find the number of each type.
+
+6. A company sells two subscription packages. The basic package costs Ksh 500 per month and the premium package costs Ksh 1,000 per month. The company has 100 subscribers and earns Ksh 70,000 monthly. Find the number of subscribers on each package.
+
+7. A business sells two products. The first generates a profit of Ksh 50 per unit and the second generates Ksh 80 per unit. The business sells 100 units and earns a total profit of Ksh 6,500. Find the number of each product sold.
+
+8. A company produces two products. The revenue function is \(R=500x+800y\), while the total production cost is \(C=300x+400y+10,000\). If the company sells 50 units of Product A and 25 units of Product B, calculate its revenue, cost and profit.
+
+## Set 9: Multi-step modelling and examination-style problems
+
+*These questions require careful interpretation. Some involve several conditions, while others require learners to construct equations before deciding which solving method to use.*
+
+1. A two-digit number has digits whose sum is 11. The number is 27 greater than the number obtained by reversing its digits. Find the original number.
+
+2. A shop sells two types of tickets. A family buys 3 adult tickets and 2 child tickets for Ksh 1,900. Another family buys 2 adult tickets and 4 child tickets for Ksh 2,000. Find the price of each ticket.
+
+3. A rectangle has a perimeter of 64 cm. If its length is reduced by 4 cm and its width is increased by 6 cm, it becomes a square. Find its original dimensions.
+
+4. A farmer sells eggs in trays and individual eggs. A customer buys 4 trays and 12 individual eggs for Ksh 1,320. Another buys 2 trays and 18 individual eggs for Ksh 840. Find the price of a tray and an individual egg.
+
+5. Two buses leave different towns at the same time and travel towards each other. The towns are 360 km apart. One bus travels 20 km/h faster than the other. They meet after 3 hours. Find their speeds.
+
+6. A school organizes a trip using buses and minibuses. A total of 12 vehicles transport 360 learners. Each bus carries 40 learners, while each minibus carries 20 learners. Find the number of buses and minibuses.
+
+7. A trader buys 30 items consisting of shirts and trousers. Each shirt costs Ksh 800 and each pair of trousers costs Ksh 1,200. The total purchase cost is Ksh 30,000. Find the number of each item.
+
+8. A company has two branches. Branch A has 20 more employees than Branch B. If 10 employees move from Branch A to Branch B, both branches will have the same number of employees. Find their original employee numbers.
+
+## Set 10: Advanced IB/IGCSE modelling challenges
+
+1. A company produces two products, A and B. Product A generates Ksh 300 profit per unit and Product B generates Ksh 500 profit per unit. The company sells 100 units and makes Ksh 38,000 profit. Formulate a system of equations and determine the quantity of each product sold.
+
+2. A school organizes an excursion. The total cost of hiring buses is shared equally among the learners. If 10 more learners participate, each learner pays Ksh 20 less. If 20 fewer learners participate, each learner pays Ksh 40 more. Formulate a system of equations to determine the original number of learners and the total cost.
+
+3. A two-digit number has digits that add up to 12. When the digits are reversed, the new number is 18 less than the original number. Find the original number.
+
+4. A company sells two types of products. The first product requires 2 hours of labour and 3 units of raw material. The second requires 4 hours of labour and 2 units of raw material. The company has 40 labour hours and 30 units of raw material available. Formulate a system of equations to determine the number of products that can be manufactured if all resources are used.
+
+5. A water tank contains a mixture of two solutions. Solution A contains 20% salt and Solution B contains 50% salt. The final mixture is 30 litres containing 30% salt. Find the volume of each solution.
+
+6. A business has two branches. Branch A's monthly revenue is Ksh 200,000 more than Branch B's. Their combined revenue is Ksh 1,400,000. Find the revenue of each branch.
+
+7. A cyclist travels from town A to town B at a certain speed and returns at a speed 5 km/h faster. The distance between the towns is 60 km. The total journey takes 5.5 hours. Formulate equations to determine the two speeds.
+
+8. A manufacturer sells two products. Product A requires 2 hours of labour and Product B requires 3 hours. The company has 60 labour hours available. It wants to produce 25 products in total. Formulate a system of equations and determine the number of each product.
+
+---
+
+## Answer key and model formulation
+
+The following answers focus on the equations learners should construct and the resulting solutions.
+
+### Set 1: Two unknown numbers
+
+| Q | Mathematical model | Answer |
+|---|---|---|
+| 1 | \(x+y=35,\ x-y=9\) | 22, 13 |
+| 2 | \(x+y=48,\ x=3y\) | 36, 12 |
+| 3 | \(x+y=52,\ x-y=12\) | 32, 20 |
+| 4 | \(x+y=60,\ 2x+3y=140\) | 40, 20 |
+| 5 | \(x+y=42,\ 2x+3y=108\) | 18, 24 |
+| 6 | \(x+y=75,\ x=2y+15\) | 55, 20 |
+| 7 | \(x+y=75,\ x+10=y-5\) | 30, 45 |
+| 8 | \(3x+2y=46,\ x-y=4\) | 10.8, 6.8 |
+
+### Set 2: Age problems
+
+| Q | Answer |
+|---|---|
+| 1 | 18 years, 12 years |
+| 2 | Father = 40; son = 10 |
+| 3 | Mother = 38; daughter = 16 |
+| 4 | Father = 45; son = 15 |
+| 5 | 8, 16 and 21 years |
+| 6 | Grandfather = \(480/7\); grandson = \(80/7\) years |
+| 7 | Mother = 48; daughter = 16 |
+| 8 | Older = \(76/3\); younger = \(44/3\) years |
+
+### Set 3: Shopping and financial modelling
+
+| Q | Answer |
+|---|---|
+| 1 | Pen = Ksh 40; pencil = Ksh 10 |
+| 2 | Notebook = Ksh 50; ruler = Ksh 20 |
+| 3 | Adult = Ksh 500; child = Ksh 100 |
+| 4 | Apples = Ksh \(1250/7\); oranges = Ksh \(900/7\) per kg |
+| 5 | Shirt = Ksh 900; trousers = Ksh 1,400 |
+| 6 | Exercise book = Ksh 100; textbook = Ksh 300 |
+| 7 | Adult meal = Ksh 550; child meal = Ksh 225 |
+| 8 | Type A = Ksh \(1040/7\); Type B = Ksh \(1320/7\) per kg |
+
+### Set 4: Geometry
+
+| Q | Answer |
+|---|---|
+| 1 | Length = 15 cm; width = 10 cm |
+| 2 | Length = 24 cm; width = 12 cm |
+| 3 | Length = 21 cm; width = 12 cm |
+| 4 | 15 cm and 10 cm |
+| 5 | 130° and 50° |
+| 6 | 72° and 108° |
+| 7 | 40°, 80° and 60° |
+| 8 | Area = 192 cm² |
+
+### Set 5: Speed and distance
+
+| Q | Answer |
+|---|---|
+| 1 | 60 km farther |
+| 2 | 3 hours |
+| 3 | 120 km |
+| 4 | 2 hours |
+| 5 | Boat = 20 km/h; current = 4 km/h |
+| 6 | 240 km |
+| 7 | 12.5 km |
+| 8 | 40 seconds |
+
+### Set 6: Mixtures and quantities
+
+| Q | Answer |
+|---|---|
+| 1 | Type A = 6 kg; Type B = 4 kg |
+| 2 | Milk = 12 L; water = 8 L |
+| 3 | 40 marks and 30 marks |
+| 4 | 10 kg of each grade |
+| 5 | Acid = 20 L; water = 10 L |
+| 6 | Boys = 220; girls = 180 |
+| 7 | Male = \(110/3\); female = \(50/3\) |
+| 8 | 5% account = Ksh 10,000; 8% account = Ksh 10,000 |
+
+*For Set 6 Question 7, the original figures produce non-integer employee numbers. For a whole-number answer, change the total workforce from 60 to 64. The resulting answer is 46 male and 18 female employees.*
+
+### Set 7: Production and resources
+
+| Q | Answer |
+|---|---|
+| 1 | 20 tables; 20 chairs |
+| 2 | 30 Product A; 40 Product B |
+| 3 | Machine A = 260; Machine B = 240 |
+| 4 | Line A = 10 hours; Line B = 10 hours |
+| 5 | 12 computers; 18 printers |
+| 6 | Worker A = 10 hours; Worker B = 15 hours |
+| 7 | 30 chickens; 20 goats |
+| 8 | 25 small boxes; 15 large boxes |
+
+*Set 7 Question 4 should be read as: the two lines operate for a combined 20 machine-hours and produce 500 items. This avoids the conflicting 10-hour statement in the original wording.*
+
+### Set 8: Business and break-even
+
+| Q | Answer |
+|---|---|
+| 1 | 50 units |
+| 2 | Product A = Ksh 1,200; Product B = Ksh 600 |
+| 3 | \(33\frac13\) units; 34 whole units to cover costs |
+| 4 | 50 minutes |
+| 5 | 20 items of each type |
+| 6 | 60 basic; 40 premium subscribers |
+| 7 | 50 units of each product |
+| 8 | Revenue = Ksh 45,000; cost = Ksh 35,000; profit = Ksh 10,000 |
+
+### Set 9: Examination-style problems
+
+| Q | Answer |
+|---|---|
+| 1 | 74 |
+| 2 | Adult = Ksh 450; child = Ksh 275 |
+| 3 | Length = 21 cm; width = 11 cm |
+| 4 | Tray = Ksh 270; individual egg = Ksh 20 |
+| 5 | 70 km/h and 50 km/h |
+| 6 | 6 buses; 6 minibuses |
+| 7 | 15 shirts; 15 pairs of trousers |
+| 8 | Difference between branches = 20 employees, but individual numbers cannot be determined without another condition |
+
+### Set 10: Advanced challenges
+
+1. Product A = 60 units; Product B = 40 units.
+
+2. Revised version and answer:
+
+   Let \(n\) be the original number of learners and \(C\) the total trip cost.
+
+   - With 10 additional learners, each pays Ksh 100 less.
+   - With 10 fewer learners, each pays Ksh 150 more.
+
+   The model is:
+
+   \[
+   \frac{C}{n+10}=\frac{C}{n}-100
+   \]
+
+   \[
+   \frac{C}{n-10}=\frac{C}{n}+150
+   \]
+
+   Answer:
+
+   \[
+   \boxed{n=50,\quad C=\text{Ksh }30,000}
+   \]
+
+3. Original number = 75.
+
+4. Product A = 5 units; Product B = 7.5 units. If whole products are required, the resource figures need adjustment.
+
+5. Solution A = 20 litres; Solution B = 10 litres.
+
+6. Branch A = Ksh 800,000; Branch B = Ksh 600,000.
+
+7. Slower speed approximately 19.60 km/h; faster speed approximately 24.60 km/h.
+
+8. Product A = 15 units; Product B = 10 units.
+
+---
+
+## Recommended assessment structure
+
+For a learner assessment, I recommend allocating marks to the modelling process rather than awarding marks only for the final answer.
+
+| Assessment criterion | Marks |
+|---|---:|
+| Identifying unknowns and defining variables | 2 |
+| Translating information into the first equation | 2 |
+| Translating information into the second equation | 2 |
+| Correctly solving the simultaneous equations | 3 |
+| Interpreting and stating the final answer | 1 |
+| **Total** | **10** |
+
+## Suggested progression for Akademik Space
+
+<box border radius="lg" gap={3} padding={3}>
+  <title size="lg">Systems of equations: modelling pathway</title>
+  <list connector="solid" marker="number" gap={3}>
+    <list-item>
+      **Foundation modelling**
+
+      Simple number problems, sums, differences and comparisons.
+    </list-item>
+    <list-item>
+      **Everyday applications**
+
+      Ages, shopping, prices, tickets and quantities.
+    </list-item>
+    <list-item>
+      **Mathematical applications**
+
+      Geometry, distance, speed, mixtures and percentages.
+    </list-item>
+    <list-item>
+      **Business and resource modelling**
+
+      Production, costs, revenue, investment and break-even.
+    </list-item>
+    <list-item>
+      **Advanced modelling**
+
+      Multi-step problems, constraints, parameters and interpretation.
+    </list-item>
+  </list>
+</box>
+
+**Important curriculum recommendation:** Keep modelling as a separate learning strand from solving methods. Once learners can formulate a correct system, they should be able to solve that same system using elimination, substitution, matrices or graphing. This develops mathematical transfer rather than teaching each solving method as an isolated skill.
+
+---
+
+If you want, I can:
+
+- Pedir ejemplos explicados
+- Solicitar problemas con mayor dificultad
+- Pedir estrategias para verificar respuestas
+
+===== [assistant] =====
+## Set 4: Geometry and measurement modelling
+
+*Translate geometric relationships into simultaneous equations.*
+
+1. The perimeter of a rectangle is 50 cm. Its length is 5 cm greater than its width. Find its dimensions.
+
+2. The perimeter of a rectangle is 72 cm. Its length is twice its width. Find its dimensions.
+
+3. The length of a rectangle is 3 cm more than twice its width. Its perimeter is 66 cm. Find its dimensions.
+
+4. The sum of the lengths of two sides of a triangle is 25 cm. One side is 5 cm longer than the other. Find their lengths.
+
+5. Two angles are supplementary. The larger angle is 30° more than twice the smaller angle. Find both angles.
+
+6. Two angles on a straight line are in the ratio \(2:3\). Find the angles.
+
+7. The angles of a triangle are \(x\), \(y\) and \(z\). The third angle is 20° more than the first, while the second angle is twice the first. Find all three angles.
+
+8. The length and width of a rectangle add up to 28 cm. The length is 4 cm more than the width. Find its area.
+
+## Set 5: Speed, distance and travel modelling
+
+*Use the relationship:*
+
+\[
+\text{Distance}=\text{Speed}\times\text{Time}
+\]
+
+1. Two cars travel in the same direction. Car A travels at 80 km/h and Car B at 60 km/h. After 3 hours, how much farther has Car A travelled?
+
+2. Two cyclists travel towards each other from towns 150 km apart. Their speeds are 20 km/h and 30 km/h. How long will they take to meet?
+
+3. A car travels a certain distance at 60 km/h and returns along the same route at 40 km/h. The total journey takes 5 hours. Find the one-way distance.
+
+4. Two trains travel towards each other from stations 300 km apart. One travels at 80 km/h and the other at 70 km/h. Find the time taken to meet.
+
+5. A boat travels downstream at 24 km/h and upstream at 16 km/h. Find the speed of the boat in still water and the speed of the current.
+
+6. Two vehicles cover the same distance. Vehicle A travels at 60 km/h and Vehicle B at 80 km/h. Vehicle A takes 1 hour longer. Find the distance travelled.
+
+7. A person walks to a destination at 4 km/h and returns along the same route at 6 km/h. The total journey takes 5 hours. Find the one-way distance.
+
+8. Two runners start from opposite ends of a 400 m track and run towards each other. Their speeds are 6 m/s and 4 m/s. How long will they take to meet?
+
+## Set 6: Mixtures, quantities and percentages
+
+*Use variables to represent quantities, concentrations or percentages.*
+
+1. A shop mixes two types of tea. Type A costs Ksh 400 per kg and Type B costs Ksh 600 per kg. The shop mixes 10 kg of tea costing Ksh 4,800 altogether. Find the quantity of each type.
+
+2. A container holds 20 litres of a mixture of milk and water. There are 4 litres more milk than water. Find the quantity of each.
+
+3. A student obtains 70 marks in two examinations. The first examination is out of 100 and the second is also out of 100. The first score is 10 marks higher than the second. Find the two scores.
+
+4. A shopkeeper mixes two grades of coffee worth Ksh 500 and Ksh 800 per kg to obtain 20 kg of coffee worth Ksh 650 per kg. Find the quantity of each grade.
+
+5. A solution contains acid and water. The total volume is 30 litres. The amount of acid is twice the amount of water. Find the quantities.
+
+6. A school has 400 students. The number of boys is 40 more than the number of girls. Find the number of boys and girls.
+
+7. A company has 60 employees. The number of male employees is 10 more than twice the number of female employees. Find the number of employees in each group.
+
+8. A trader invests Ksh 20,000 in two accounts. One account earns 5% annual interest and the other earns 8%. The total annual interest is Ksh 1,300. Find the amount invested in each account.
+
+## Set 7: Work, production and resource allocation
+
+*Model relationships involving quantities, production rates, resources and total output.*
+
+1. A factory produces tables and chairs. It manufactures 40 items altogether. Each table requires 4 hours and each chair requires 2 hours. The total production time is 120 hours. Find the number of tables and chairs.
+
+2. A company produces two types of products, A and B. Product A requires 3 kg of material and Product B requires 5 kg. A total of 70 products are manufactured using 290 kg of material. Find the quantity of each product.
+
+3. Two machines produce 500 items altogether. Machine A produces 20 more items than Machine B. Find the output of each machine.
+
+4. A factory uses two production lines. Line A produces 30 items per hour and Line B produces 20 items per hour. Together they produce 500 items in 10 hours. Find the number of hours each line operates if their combined operating time is 20 hours.
+
+5. A school purchases 30 computers and printers. A computer costs Ksh 50,000 and a printer costs Ksh 15,000. The total purchase cost is Ksh 1,050,000. Find the number of computers and printers.
+
+6. Two workers complete a task together in 6 hours. Worker A takes 5 hours less than Worker B to complete the task alone. Find the individual completion times.
+
+7. A farmer keeps chickens and goats. There are 50 animals altogether and 140 legs. Find the number of each animal.
+
+8. A warehouse stores two sizes of boxes. Small boxes occupy 2 cubic metres each and large boxes occupy 5 cubic metres each. There are 40 boxes occupying 125 cubic metres. Find the number of each type.
+
+## Set 8: Business, revenue and break-even modelling
+
+*Construct linear equations representing costs, revenue, profit or pricing.*
+
+1. A company has fixed costs of Ksh 10,000 and variable costs of Ksh 200 per unit. Another company has fixed costs of Ksh 15,000 and variable costs of Ksh 100 per unit. Determine the production quantity at which their total costs are equal.
+
+2. A business sells two products. The total revenue from selling 10 units of Product A and 5 units of Product B is Ksh 15,000. Revenue from 5 units of A and 10 units of B is Ksh 12,000. Find the selling price per unit of each product.
+
+3. A business earns Ksh 500 per unit sold. Its fixed costs are Ksh 10,000 and variable costs are Ksh 200 per unit. Determine the number of units needed to break even.
+
+4. Two mobile service providers offer different pricing plans:
+
+   - Plan A charges Ksh 200 monthly and Ksh 3 per minute.
+   - Plan B charges Ksh 100 monthly and Ksh 5 per minute.
+
+   Find the usage level at which both plans cost the same.
+
+5. A trader buys two types of goods. The first costs Ksh 100 per item and the second Ksh 150 per item. The trader buys 40 items for Ksh 5,000. Find the number of each type.
+
+6. A company sells two subscription packages. The basic package costs Ksh 500 per month and the premium package costs Ksh 1,000 per month. The company has 100 subscribers and earns Ksh 70,000 monthly. Find the number of subscribers on each package.
+
+7. A business sells two products. The first generates a profit of Ksh 50 per unit and the second generates Ksh 80 per unit. The business sells 100 units and earns a total profit of Ksh 6,500. Find the number of each product sold.
+
+8. A company produces two products. The revenue function is \(R=500x+800y\), while the total production cost is \(C=300x+400y+10,000\). If the company sells 50 units of Product A and 25 units of Product B, calculate its revenue, cost and profit.
+
+## Set 9: Multi-step modelling and examination-style problems
+
+*These questions require careful interpretation. Some involve several conditions, while others require learners to construct equations before deciding which solving method to use.*
+
+1. A two-digit number has digits whose sum is 11. The number is 27 greater than the number obtained by reversing its digits. Find the original number.
+
+2. A shop sells two types of tickets. A family buys 3 adult tickets and 2 child tickets for Ksh 1,900. Another family buys 2 adult tickets and 4 child tickets for Ksh 2,000. Find the price of each ticket.
+
+3. A rectangle has a perimeter of 64 cm. If its length is reduced by 4 cm and its width is increased by 6 cm, it becomes a square. Find its original dimensions.
+
+4. A farmer sells eggs in trays and individual eggs. A customer buys 4 trays and 12 individual eggs for Ksh 1,320. Another buys 2 trays and 18 individual eggs for Ksh 840. Find the price of a tray and an individual egg.
+
+5. Two buses leave different towns at the same time and travel towards each other. The towns are 360 km apart. One bus travels 20 km/h faster than the other. They meet after 3 hours. Find their speeds.
+
+6. A school organizes a trip using buses and minibuses. A total of 12 vehicles transport 360 learners. Each bus carries 40 learners, while each minibus carries 20 learners. Find the number of buses and minibuses.
+
+7. A trader buys 30 items consisting of shirts and trousers. Each shirt costs Ksh 800 and each pair of trousers costs Ksh 1,200. The total purchase cost is Ksh 30,000. Find the number of each item.
+
+8. A company has two branches. Branch A has 20 more employees than Branch B. If 10 employees move from Branch A to Branch B, both branches will have the same number of employees. Find their original employee numbers.
+
+## Set 10: Advanced IB/IGCSE modelling challenges
+
+1. A company produces two products, A and B. Product A generates Ksh 300 profit per unit and Product B generates Ksh 500 profit per unit. The company sells 100 units and makes Ksh 38,000 profit. Formulate a system of equations and determine the quantity of each product sold.
+
+2. A school organizes an excursion. The total cost of hiring buses is shared equally among the learners. If 10 more learners participate, each learner pays Ksh 20 less. If 20 fewer learners participate, each learner pays Ksh 40 more. Formulate a system of equations to determine the original number of learners and the total cost.
+
+3. A two-digit number has digits that add up to 12. When the digits are reversed, the new number is 18 less than the original number. Find the original number.
+
+4. A company sells two types of products. The first product requires 2 hours of labour and 3 units of raw material. The second requires 4 hours of labour and 2 units of raw material. The company has 40 labour hours and 30 units of raw material available. Formulate a system of equations to determine the number of products that can be manufactured if all resources are used.
+
+5. A water tank contains a mixture of two solutions. Solution A contains 20% salt and Solution B contains 50% salt. The final mixture is 30 litres containing 30% salt. Find the volume of each solution.
+
+6. A business has two branches. Branch A's monthly revenue is Ksh 200,000 more than Branch B's. Their combined revenue is Ksh 1,400,000. Find the revenue of each branch.
+
+7. A cyclist travels from town A to town B at a certain speed and returns at a speed 5 km/h faster. The distance between the towns is 60 km. The total journey takes 5.5 hours. Formulate equations to determine the two speeds.
+
+8. A manufacturer sells two products. Product A requires 2 hours of labour and Product B requires 3 hours. The company has 60 labour hours available. It wants to produce 25 products in total. Formulate a system of equations and determine the number of each product.
+
+
+
+===== [assistant] =====
+---
+
+## Answer key and model formulation
+
+The following answers focus on the equations learners should construct and the resulting solutions.
+
+### Set 1: Two unknown numbers
+
+| Q | Mathematical model | Answer |
+|---|---|---|
+| 1 | \(x+y=35,\ x-y=9\) | 22, 13 |
+| 2 | \(x+y=48,\ x=3y\) | 36, 12 |
+| 3 | \(x+y=52,\ x-y=12\) | 32, 20 |
+| 4 | \(x+y=60,\ 2x+3y=140\) | 40, 20 |
+| 5 | \(x+y=42,\ 2x+3y=108\) | 18, 24 |
+| 6 | \(x+y=75,\ x=2y+15\) | 55, 20 |
+| 7 | \(x+y=75,\ x+10=y-5\) | 30, 45 |
+| 8 | \(3x+2y=46,\ x-y=4\) | 10.8, 6.8 |
+
+### Set 2: Age problems
+
+| Q | Answer |
+|---|---|
+| 1 | 18 years, 12 years |
+| 2 | Father = 40; son = 10 |
+| 3 | Mother = 38; daughter = 16 |
+| 4 | Father = 45; son = 15 |
+| 5 | 8, 16 and 21 years |
+| 6 | Grandfather = \(480/7\); grandson = \(80/7\) years |
+| 7 | Mother = 48; daughter = 16 |
+| 8 | Older = \(76/3\); younger = \(44/3\) years |
+
+### Set 3: Shopping and financial modelling
+
+| Q | Answer |
+|---|---|
+| 1 | Pen = Ksh 40; pencil = Ksh 10 |
+| 2 | Notebook = Ksh 50; ruler = Ksh 20 |
+| 3 | Adult = Ksh 500; child = Ksh 100 |
+| 4 | Apples = Ksh \(1250/7\); oranges = Ksh \(900/7\) per kg |
+| 5 | Shirt = Ksh 900; trousers = Ksh 1,400 |
+| 6 | Exercise book = Ksh 100; textbook = Ksh 300 |
+| 7 | Adult meal = Ksh 550; child meal = Ksh 225 |
+| 8 | Type A = Ksh \(1040/7\); Type B = Ksh \(1320/7\) per kg |
+
+### Set 4: Geometry
+
+| Q | Answer |
+|---|---|
+| 1 | Length = 15 cm; width = 10 cm |
+| 2 | Length = 24 cm; width = 12 cm |
+| 3 | Length = 21 cm; width = 12 cm |
+| 4 | 15 cm and 10 cm |
+| 5 | 130° and 50° |
+| 6 | 72° and 108° |
+| 7 | 40°, 80° and 60° |
+| 8 | Area = 192 cm² |
+
+### Set 5: Speed and distance
+
+| Q | Answer |
+|---|---|
+| 1 | 60 km farther |
+| 2 | 3 hours |
+| 3 | 120 km |
+| 4 | 2 hours |
+| 5 | Boat = 20 km/h; current = 4 km/h |
+| 6 | 240 km |
+| 7 | 12.5 km |
+| 8 | 40 seconds |
+
+### Set 6: Mixtures and quantities
+
+| Q | Answer |
+|---|---|
+| 1 | Type A = 6 kg; Type B = 4 kg |
+| 2 | Milk = 12 L; water = 8 L |
+| 3 | 40 marks and 30 marks |
+| 4 | 10 kg of each grade |
+| 5 | Acid = 20 L; water = 10 L |
+| 6 | Boys = 220; girls = 180 |
+| 7 | Male = \(110/3\); female = \(50/3\) |
+| 8 | 5% account = Ksh 10,000; 8% account = Ksh 10,000 |
+
+*For Set 6 Question 7, the original figures produce non-integer employee numbers. For a whole-number answer, change the total workforce from 60 to 64. The resulting answer is 46 male and 18 female employees.*
+
+### Set 7: Production and resources
+
+| Q | Answer |
+|---|---|
+| 1 | 20 tables; 20 chairs |
+| 2 | 30 Product A; 40 Product B |
+| 3 | Machine A = 260; Machine B = 240 |
+| 4 | Line A = 10 hours; Line B = 10 hours |
+| 5 | 12 computers; 18 printers |
+| 6 | Worker A = 10 hours; Worker B = 15 hours |
+| 7 | 30 chickens; 20 goats |
+| 8 | 25 small boxes; 15 large boxes |
+
+*Set 7 Question 4 should be read as: the two lines operate for a combined 20 machine-hours and produce 500 items. This avoids the conflicting 10-hour statement in the original wording.*
+
+### Set 8: Business and break-even
+
+| Q | Answer |
+|---|---|
+| 1 | 50 units |
+| 2 | Product A = Ksh 1,200; Product B = Ksh 600 |
+| 3 | \(33\frac13\) units; 34 whole units to cover costs |
+| 4 | 50 minutes |
+| 5 | 20 items of each type |
+| 6 | 60 basic; 40 premium subscribers |
+| 7 | 50 units of each product |
+| 8 | Revenue = Ksh 45,000; cost = Ksh 35,000; profit = Ksh 10,000 |
+
+### Set 9: Examination-style problems
+
+| Q | Answer |
+|---|---|
+| 1 | 74 |
+| 2 | Adult = Ksh 450; child = Ksh 275 |
+| 3 | Length = 21 cm; width = 11 cm |
+| 4 | Tray = Ksh 270; individual egg = Ksh 20 |
+| 5 | 70 km/h and 50 km/h |
+| 6 | 6 buses; 6 minibuses |
+| 7 | 15 shirts; 15 pairs of trousers |
+| 8 | Difference between branches = 20 employees, but individual numbers cannot be determined without another condition |
+
+### Set 10: Advanced challenges
+
+1. Product A = 60 units; Product B = 40 units.
+
+2. Revised version and answer:
+
+   Let \(n\) be the original number of learners and \(C\) the total trip cost.
+
+   - With 10 additional learners, each pays Ksh 100 less.
+   - With 10 fewer learners, each pays Ksh 150 more.
+
+   The model is:
+
+   \[
+   \frac{C}{n+10}=\frac{C}{n}-100
+   \]
+
+   \[
+   \frac{C}{n-10}=\frac{C}{n}+150
+   \]
+
+   Answer:
+
+   \[
+   \boxed{n=50,\quad C=\text{Ksh }30,000}
+   \]
+
+3. Original number = 75.
+
+4. Product A = 5 units; Product B = 7.5 units. If whole products are required, the resource figures need adjustment.
+
+5. Solution A = 20 litres; Solution B = 10 litres.
+
+6. Branch A = Ksh 800,000; Branch B = Ksh 600,000.
+
+7. Slower speed approximately 19.60 km/h; faster speed approximately 24.60 km/h.
+
+8. Product A = 15 units; Product B = 10 units.
+
+---
+
+## Recommended assessment structure
+
+For a learner assessment, I recommend allocating marks to the modelling process rather than awarding marks only for the final answer.
+
+| Assessment criterion | Marks |
+|---|---:|
+| Identifying unknowns and defining variables | 2 |
+| Translating information into the first equation | 2 |
+| Translating information into the second equation | 2 |
+| Correctly solving the simultaneous equations | 3 |
+| Interpreting and stating the final answer | 1 |
+| **Total** | **10** |
+
+## Suggested progression for Akademik Space
+
+<box border radius="lg" gap={3} padding={3}>
+  <title size="lg">Systems of equations: modelling pathway</title>
+  <list connector="solid" marker="number" gap={3}>
+    <list-item>
+      **Foundation modelling**
+
+      Simple number problems, sums, differences and comparisons.
+    </list-item>
+    <list-item>
+      **Everyday applications**
+
+      Ages, shopping, prices, tickets and quantities.
+    </list-item>
+    <list-item>
+      **Mathematical applications**
+
+      Geometry, distance, speed, mixtures and percentages.
+    </list-item>
+    <list-item>
+      **Business and resource modelling**
+
+      Production, costs, revenue, investment and break-even.
+    </list-item>
+    <list-item>
+      **Advanced modelling**
+
+      Multi-step problems, constraints, parameters and interpretation.
+    </list-item>
+  </list>
+</box>
+
+**Important curriculum recommendation:** Keep modelling as a separate learning strand from solving methods. Once learners can formulate a correct system, they should be able to solve that same system using elimination, substitution, matrices or graphing. This develops mathematical transfer rather than teaching each solving method as an isolated skill.

@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  graphFigure,
+  seriesCircuit,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "eph10-u4-lesson-4-1",
@@ -35,10 +40,54 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Instruments",
+            figure: compareTables(
+              {
+                title: "Length",
+                columns: ["Instrument", "Resolution", "Uncertainty"],
+                rows: [
+                  ["Ruler", "1 mm", "$\\pm 0.5\\text{ mm}$"],
+                  ["Vernier calipers", "0.01 mm", "$\\pm 0.01\\text{ mm}$"],
+                  ["Micrometer screw", "0.01 mm", "$\\pm 0.01\\text{ mm}$"],
+                ],
+              },
+              {
+                title: "Other",
+                columns: ["Instrument", "Check"],
+                rows: [
+                  ["Thermometer", "range + stabilisation time"],
+                  ["Balance", "tare / zero first, wait to settle"],
+                ],
+              },
+              {
+                caption:
+                  "Read at **eye level** to avoid parallax; single-reading uncertainty is half the smallest division.",
+              },
+            ),
             body: "**Ruler**: mm resolution, ±0.5mm uncertainty — read at eye level. **Vernier calipers**: 0.01mm — main + vernier scale. **Micrometer screw**: 0.01mm — thimble + ratchet. **Thermometer**: check range, wait for stabilisation. **Balance**: tare/zero first, wait for reading to settle.\n\n**Parallax**: always read at eye level — angle causes error. **Zero error**: check instrument reads zero — correct by subtracting offset. **Uncertainty** = half smallest division for single readings.",
           },
           {
             heading: "Recording and repeats",
+            figure: graphFigure({
+              x: [0, 5],
+              y: [0.4, 0.9],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [1, 0.52],
+                    [2, 0.54],
+                    [3, 0.53],
+                    [4, 0.78],
+                  ],
+                  color: "#2563eb",
+                },
+              ],
+              points: [{ at: [4, 0.78], label: "anomaly" }],
+              caption:
+                "Repeat readings of wire diameter (mm): take a mean and treat the spread as the uncertainty.",
+            }),
             body: "Record to instrument precision — don't estimate beyond resolution unless instructed. **Repeats**: take 3+ readings, calculate mean, note range as uncertainty estimate. **Anomalies**: investigate before discarding — repeat if possible.\n\n**Significant figures**: match result precision to measurement precision — 2 sig figs for ruler, 3-4 for digital. **Units**: always include, convert consistently.",
           },
         ],
@@ -54,6 +103,17 @@ export const lesson41: Lesson = {
         ],
         workedExample: {
           problem: "Ruler reads 5.2 cm. What's the uncertainty?",
+          figure: acctTable(
+            ["Reading", "Value"],
+            [
+              ["Smallest division (ruler)", "$1\\text{ mm}$"],
+              ["Reading", "$5.2\\text{ cm}$"],
+            ],
+            {
+              caption:
+                "Uncertainty $= \\pm$ half smallest division $= \\pm 0.05\\text{ cm}$.",
+            },
+          ),
           solution: "±0.05 cm — half of 1mm smallest division.",
         },
       },
@@ -214,10 +274,41 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Circuit setup",
+            figure: seriesCircuit({
+              top: [
+                { type: "resistor", label: "R" },
+                { type: "variable-resistor", label: "VR" },
+              ],
+              ammeter: true,
+              caption:
+                "Ammeter in **series** with the component; voltmeter connected **parallel** across it.",
+            }),
             body: "**Components**: power supply, ammeter (series), voltmeter (parallel), resistors, variable resistor, switch. **Wiring**: connect securely, check polarity, ammeter in series with component, voltmeter across component.\n\n**Measurements**: read analogue meters at eye level, digital to appropriate precision. **V-I characteristics**: vary current via variable resistor, record V and I pairs, plot graph.",
           },
           {
             heading: "Data analysis",
+            figure: graphFigure({
+              x: [0, 6],
+              y: [0, 8],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 1.2, b: 0, c: 0 },
+                  color: "#2563eb",
+                  label: "ohmic resistor",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 0.22, b: 0, c: 0 },
+                  color: "#b45309",
+                  label: "filament bulb",
+                },
+              ],
+              caption:
+                "V–I graph: a straight line through the origin is ohmic; the bulb curves because resistance rises with temperature.",
+            }),
             body: "**Ohmic conductors**: straight line through origin — R = V/I constant. **Non-ohmic**: filament bulb curves (R increases with temp), diode (one direction only). **Calculations**: R = V/I at each point — average for consistency. **Power**: P = VI — verify with measurements.",
           },
         ],
@@ -230,6 +321,14 @@ export const lesson41: Lesson = {
         ],
         workedExample: {
           problem: "V=6V, I=0.5A. Resistance?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["$V$", "$6\\text{ V}$"],
+              ["$I$", "$0.5\\text{ A}$"],
+            ],
+            { caption: "$R = \\frac{V}{I} = \\frac{6}{0.5} = 12\\ \\Omega$." },
+          ),
           solution: "R = 6/0.5 = 12 Ω.",
         },
       },
@@ -400,6 +499,58 @@ export const lesson41: Lesson = {
             finalAnswer:
               "(a) circuit+meters (b) vary+record+plot (c) straight line for ohmic",
             commonErrors: ["Wrong meter placement.", "No graph."],
+          },
+        },
+        {
+          id: "eph10-u4-circuits-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows the readings taken for a resistor. Use $R = \\frac{V}{I}$ to calculate its resistance.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Potential difference $V$", "$9.0\\text{ V}$"],
+              ["Current $I$", "$0.75\\text{ A}$"],
+            ],
+            { caption: "Substitute into $R = \\frac{V}{I}$." },
+          ),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Resistance", answer: 12, unit: "\\Omega" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Resistance",
+                statement: "$R = \\frac{V}{I}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Substitute the values from the table.",
+                working: "R = \\frac{9.0}{0.75}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Divide.",
+                working: "R = 12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer with its unit.",
+                working: "R = 12\\ \\Omega",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$12\\ \\Omega$",
+            commonErrors: [
+              "Inverting the formula to $R = \\frac{I}{V}$, giving $0.083\\ \\Omega$.",
+            ],
+            examinerNote: "Allow $12$ without the unit for 2 marks.",
           },
         },
       ],

@@ -8,6 +8,7 @@ export const unit10: Unit = {
   code: "10",
   number: 10,
   title: "Imagery, Metaphor and Symbolism",
-  description: "Imagery, Metaphor and Symbolism; Sound, Rhythm and Form; Whole-Poem Analysis and Comparison.",
+  description:
+    "Imagery, Metaphor and Symbolism; Sound, Rhythm and Form; Whole-Poem Analysis and Comparison.",
   lessons: [lesson101, lesson102, lesson103],
 };

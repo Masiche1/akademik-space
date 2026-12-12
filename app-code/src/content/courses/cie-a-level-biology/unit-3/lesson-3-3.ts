@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  crossingOverFigure,
+  homologousPairsFigure,
+  mitosisFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson313: Lesson = {
   id: "cial-b-u3-lesson-3-3",
@@ -38,14 +46,37 @@ export const lesson313: Lesson = {
         sections: [
           {
             heading: "Purpose of mitosis",
+            figure: mitosisFigure(
+              "Two genetically identical diploid daughter cells",
+            ),
             body: "Mitosis produces two genetically identical diploid daughter cells. Used for growth, repair and asexual reproduction. One DNA replication followed by one division.",
           },
           {
             heading: "Stages of mitosis",
+            figure: mitosisFigure(
+              "PMAT — chromosomes align at equator, then sister chromatids separate",
+            ),
             body: "Prophase: chromosomes condense, spindle forms. Metaphase: chromosomes align at equator. Anaphase: sister chromatids separate to opposite poles. Telophase: nuclear envelopes reform; cytokinesis follows.",
           },
           {
             heading: "Interphase before division",
+            figure: processFigure(
+              [
+                { title: "G1", subtitle: "Cell growth", icon: "zap" },
+                { title: "S", subtitle: "DNA replication", icon: "dna" },
+                {
+                  title: "G2",
+                  subtitle: "Preparation for division",
+                  icon: "clock",
+                },
+                {
+                  title: "M",
+                  subtitle: "Mitosis — relatively short",
+                  icon: "git-branch",
+                },
+              ],
+              { caption: "The cell cycle — interphase dominates" },
+            ),
             body: "Most of cell cycle is interphase: G1 (growth), S (DNA replication), G2 (preparation). Mitosis (M phase) is relatively short.",
           },
         ],
@@ -59,6 +90,9 @@ export const lesson313: Lesson = {
         workedExample: {
           problem:
             "How many chromosomes in daughter cells after mitosis of a diploid cell (2n=46)?",
+          figure: mitosisFigure(
+            "Diploid 2n=46 → two diploid daughters, 46 each",
+          ),
           solution: "46 — mitosis preserves chromosome number.",
         },
       },
@@ -250,11 +284,17 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Mitosis",
-                statement: "Mitosis produces two genetically identical diploid daughter cells.",
+                statement:
+                  "Mitosis produces two genetically identical diploid daughter cells.",
               },
             ],
             steps: [
-              { reasoning: "Mitosis preserves chromosome number and genetic identity.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Mitosis preserves chromosome number and genetic identity.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Two identical diploid cells",
             commonErrors: ["Confusing mitosis with meiosis."],
@@ -280,11 +320,17 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Prophase",
-                statement: "Prophase involves chromosome condensation and spindle formation.",
+                statement:
+                  "Prophase involves chromosome condensation and spindle formation.",
               },
             ],
             steps: [
-              { reasoning: "Condensation and spindle formation define prophase.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Condensation and spindle formation define prophase.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Chromosomes condense; spindle forms",
             commonErrors: ["Confusing prophase with metaphase."],
@@ -310,11 +356,16 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Anaphase",
-                statement: "In anaphase, sister chromatids are pulled to opposite poles.",
+                statement:
+                  "In anaphase, sister chromatids are pulled to opposite poles.",
               },
             ],
             steps: [
-              { reasoning: "Anaphase separates sister chromatids.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Anaphase separates sister chromatids.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Sister chromatids",
             commonErrors: ["Confusing anaphase with meiosis I."],
@@ -340,11 +391,16 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Cytokinesis",
-                statement: "Cytokinesis divides the cytoplasm after nuclear division.",
+                statement:
+                  "Cytokinesis divides the cytoplasm after nuclear division.",
               },
             ],
             steps: [
-              { reasoning: "Cytokinesis completes cell division.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Cytokinesis completes cell division.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Cytokinesis",
             commonErrors: ["Confusing cytokinesis with mitosis stages."],
@@ -370,11 +426,16 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Interphase",
-                statement: "Interphase includes G1 growth, S DNA replication and G2 preparation.",
+                statement:
+                  "Interphase includes G1 growth, S DNA replication and G2 preparation.",
               },
             ],
             steps: [
-              { reasoning: "Interphase consists of G1, S and G2.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Interphase consists of G1, S and G2.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** G1, S and G2",
             commonErrors: ["Including mitotic phases in interphase."],
@@ -400,11 +461,17 @@ export const lesson313: Lesson = {
               {
                 kind: "principle",
                 name: "Role of mitosis",
-                statement: "Mitosis supports growth, repair and asexual reproduction.",
+                statement:
+                  "Mitosis supports growth, repair and asexual reproduction.",
               },
             ],
             steps: [
-              { reasoning: "Identical diploid cells are needed for tissue growth and repair.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Identical diploid cells are needed for tissue growth and repair.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Growth and repair",
             commonErrors: ["Confusing mitosis with meiosis."],
@@ -415,6 +482,9 @@ export const lesson313: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "A diploid human cell has $2n=46$ chromosomes. How many chromosomes are present in each daughter cell after mitosis?",
+          figure: mitosisFigure(
+            "Mitosis preserves chromosome number — 46 in each daughter",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 46 }],
@@ -428,8 +498,17 @@ export const lesson313: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Each daughter cell receives the same chromosome complement.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore each cell has 46 chromosomes.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Each daughter cell receives the same chromosome complement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore each cell has 46 chromosomes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "46 chromosomes",
             commonErrors: ["Halving the chromosome number as in meiosis."],
@@ -440,6 +519,9 @@ export const lesson313: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A cell with 8 chromosomes undergoes mitosis. How many chromosomes are present in each of the two daughter cells?",
+          figure: mitosisFigure(
+            "Each daughter receives the full chromosome set",
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -452,12 +534,21 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Mitosis products",
-                statement: "Mitosis produces two daughter cells with the same chromosome number as the parent.",
+                statement:
+                  "Mitosis produces two daughter cells with the same chromosome number as the parent.",
               },
             ],
             steps: [
-              { reasoning: "Each daughter cell has 8 chromosomes.", marks: 1, markCode: "M" },
-              { reasoning: "There are two daughter cells.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Each daughter cell has 8 chromosomes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "There are two daughter cells.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "8 chromosomes per cell; 2 cells",
             commonErrors: ["Answering 16 chromosomes per daughter cell."],
@@ -468,6 +559,9 @@ export const lesson313: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "How many named stages are in the standard mitotic sequence PMAT?",
+          figure: mitosisFigure(
+            "P = prophase, M = metaphase, A = anaphase, T = telophase",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 4 }],
@@ -477,11 +571,16 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Mitosis stages",
-                statement: "Prophase, metaphase, anaphase and telophase are the four stages.",
+                statement:
+                  "Prophase, metaphase, anaphase and telophase are the four stages.",
               },
             ],
             steps: [
-              { reasoning: "Count prophase, metaphase, anaphase and telophase.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Count prophase, metaphase, anaphase and telophase.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are 4 stages.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4 stages",
@@ -493,6 +592,9 @@ export const lesson313: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "After DNA replication, a cell contains 10 chromosomes, each consisting of two sister chromatids. How many chromatids are present?",
+          figure: mitosisFigure(
+            "Each replicated chromosome = two sister chromatids joined at centromere",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 20 }],
@@ -502,12 +604,22 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Sister chromatids",
-                statement: "After replication each chromosome has two identical sister chromatids.",
+                statement:
+                  "After replication each chromosome has two identical sister chromatids.",
               },
             ],
             steps: [
-              { reasoning: "Ten replicated chromosomes each have two chromatids.", marks: 1, markCode: "M" },
-              { reasoning: "$10 \\times 2 = 20$ chromatids.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ten replicated chromosomes each have two chromatids.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$10 \\times 2 = 20$ chromatids.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "20 chromatids",
             commonErrors: ["Answering 10 by counting chromosomes only."],
@@ -531,7 +643,12 @@ export const lesson313: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Three divisions double the cell number three times.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Three divisions double the cell number three times.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "$2^3=8$ cells.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "8 cells",
@@ -549,15 +666,32 @@ export const lesson313: Lesson = {
               {
                 kind: "principle",
                 name: "Mitosis fidelity",
-                statement: "Sister chromatids are identical copies separated into daughter nuclei.",
+                statement:
+                  "Sister chromatids are identical copies separated into daughter nuclei.",
               },
             ],
             steps: [
-              { reasoning: "DNA is replicated before mitosis, producing identical sister chromatids.", marks: 1, markCode: "M" },
-              { reasoning: "The spindle ensures each daughter nucleus receives the same chromosome set.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore both daughter cells have identical genetic material.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "DNA is replicated before mitosis, producing identical sister chromatids.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The spindle ensures each daughter nucleus receives the same chromosome set.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Therefore both daughter cells have identical genetic material.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Identical chromatids are separated equally, producing genetically identical diploid cells.",
+            finalAnswer:
+              "Identical chromatids are separated equally, producing genetically identical diploid cells.",
             commonErrors: ["Claiming mitosis creates variation."],
           },
         },
@@ -571,14 +705,41 @@ export const lesson313: Lesson = {
         sections: [
           {
             heading: "Purpose of meiosis",
+            figure: homologousPairsFigure(
+              "Homologous pairs separate in meiosis I — chromosome number halves",
+            ),
             body: "Meiosis produces four genetically different haploid gametes. Two divisions: meiosis I (homologous chromosomes separate) and meiosis II (sister chromatids separate). Crossing over and independent assortment create variation.",
           },
           {
             heading: "Meiosis I vs II",
+            figure: compareTables(
+              {
+                title: "Meiosis I",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Separates", "Homologous chromosomes"],
+                  ["Result", "Diploid → haploid (reduction)"],
+                  ["Variation", "Crossing over + independent assortment"],
+                ],
+              },
+              {
+                title: "Meiosis II",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Separates", "Sister chromatids"],
+                  ["Result", "Two haploid → four haploid"],
+                  ["Variation", "None new (like mitosis)"],
+                ],
+              },
+              { caption: "Meiosis I vs meiosis II" },
+            ),
             body: "Meiosis I: homologous pairs separate (reduction division — diploid to haploid). Meiosis II: sister chromatids separate (like mitosis). Result: 4 haploid cells, each genetically unique.",
           },
           {
             heading: "Sources of variation",
+            figure: crossingOverFigure(
+              "Chiasma — non-sister chromatids exchange segments in prophase I",
+            ),
             body: "Crossing over: homologous chromosomes exchange segments in prophase I. Independent assortment: random orientation of chromosome pairs in metaphase I. Random fertilisation adds further variation.",
           },
         ],
@@ -592,6 +753,7 @@ export const lesson313: Lesson = {
         workedExample: {
           problem:
             "How many chromosomes in gametes from a diploid cell (2n=46)?",
+          figure: homologousPairsFigure("Diploid 2n=46 → haploid gametes n=23"),
           solution: "23 — meiosis halves chromosome number.",
         },
       },
@@ -804,11 +966,17 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Meiosis",
-                statement: "Meiosis produces four genetically different haploid gametes.",
+                statement:
+                  "Meiosis produces four genetically different haploid gametes.",
               },
             ],
             steps: [
-              { reasoning: "Meiosis halves chromosome number and creates variation.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Meiosis halves chromosome number and creates variation.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Four different haploid cells",
             commonErrors: ["Confusing meiosis with mitosis."],
@@ -838,7 +1006,11 @@ export const lesson313: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Homologous chromosomes separate in meiosis I.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Homologous chromosomes separate in meiosis I.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Homologous chromosomes",
             commonErrors: ["Saying sister chromatids separate in meiosis I."],
@@ -864,11 +1036,16 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Meiosis II",
-                statement: "Meiosis II separates sister chromatids like mitosis.",
+                statement:
+                  "Meiosis II separates sister chromatids like mitosis.",
               },
             ],
             steps: [
-              { reasoning: "Sister chromatids separate in meiosis II.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Sister chromatids separate in meiosis II.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Sister chromatids",
             commonErrors: ["Confusing meiosis I and II."],
@@ -894,11 +1071,16 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Crossing over",
-                statement: "Crossing over occurs between homologous chromosomes in prophase I.",
+                statement:
+                  "Crossing over occurs between homologous chromosomes in prophase I.",
               },
             ],
             steps: [
-              { reasoning: "Crossing over is a prophase I event.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Crossing over is a prophase I event.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Prophase I",
             commonErrors: ["Placing crossing over in mitosis."],
@@ -924,11 +1106,17 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Independent assortment",
-                statement: "Random orientation of chromosome pairs in metaphase I creates variation.",
+                statement:
+                  "Random orientation of chromosome pairs in metaphase I creates variation.",
               },
             ],
             steps: [
-              { reasoning: "Independent assortment is associated with metaphase I alignment.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Independent assortment is associated with metaphase I alignment.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Metaphase I",
             commonErrors: ["Confusing it with crossing over."],
@@ -954,11 +1142,17 @@ export const lesson313: Lesson = {
               {
                 kind: "principle",
                 name: "Genetic variation",
-                statement: "Random fertilisation combines different gametes and adds variation.",
+                statement:
+                  "Random fertilisation combines different gametes and adds variation.",
               },
             ],
             steps: [
-              { reasoning: "Any sperm can fertilise any egg, increasing variation.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Any sperm can fertilise any egg, increasing variation.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Random fertilisation",
             commonErrors: ["Thinking meiosis alone determines all variation."],
@@ -969,6 +1163,9 @@ export const lesson313: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "A diploid cell has $2n=46$ chromosomes. How many chromosomes are present in each gamete produced by meiosis?",
+          figure: homologousPairsFigure(
+            "Gametes are haploid — half the diploid chromosome number",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 23 }],
@@ -978,12 +1175,21 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Meiosis",
-                statement: "Meiosis halves the chromosome number to produce haploid gametes.",
+                statement:
+                  "Meiosis halves the chromosome number to produce haploid gametes.",
               },
             ],
             steps: [
-              { reasoning: "Meiosis reduces $2n$ to $n$.", marks: 1, markCode: "M" },
-              { reasoning: "$46 \\div 2 = 23$ chromosomes.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Meiosis reduces $2n$ to $n$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$46 \\div 2 = 23$ chromosomes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "23 chromosomes",
             commonErrors: ["Leaving the chromosome number at 46."],
@@ -994,6 +1200,21 @@ export const lesson313: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "How many daughter cells are produced by one complete meiosis?",
+          figure: processFigure(
+            [
+              {
+                title: "Meiosis I",
+                subtitle: "Homologous pairs separate → 2 haploid cells",
+                icon: "git-branch",
+              },
+              {
+                title: "Meiosis II",
+                subtitle: "Sister chromatids separate → 4 haploid cells",
+                icon: "repeat",
+              },
+            ],
+            { caption: "One meiosis → four haploid daughter cells" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 4 }],
@@ -1007,8 +1228,16 @@ export const lesson313: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Meiosis involves meiosis I and meiosis II.", marks: 1, markCode: "M" },
-              { reasoning: "The result is 4 daughter cells.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Meiosis involves meiosis I and meiosis II.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The result is 4 daughter cells.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4 cells",
             commonErrors: ["Answering 2 as in mitosis."],
@@ -1019,6 +1248,7 @@ export const lesson313: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A diploid organism has 12 chromosomes in each body cell. How many chromosomes are present in each gamete?",
+          figure: homologousPairsFigure("Body cell 2n=12 → gamete n=6"),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 6 }],
@@ -1028,12 +1258,21 @@ export const lesson313: Lesson = {
               {
                 kind: "definition",
                 name: "Haploid gamete",
-                statement: "Gametes contain half the diploid chromosome number.",
+                statement:
+                  "Gametes contain half the diploid chromosome number.",
               },
             ],
             steps: [
-              { reasoning: "The diploid number is 12.", marks: 1, markCode: "M" },
-              { reasoning: "$12 \\div 2 = 6$ chromosomes.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The diploid number is 12.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$12 \\div 2 = 6$ chromosomes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "6 chromosomes",
             commonErrors: ["Answering 12."],
@@ -1044,6 +1283,9 @@ export const lesson313: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A diploid cell has three pairs of homologous chromosomes. Assuming independent assortment only, how many possible chromosome combinations can be produced in gametes?",
+          figure: homologousPairsFigure(
+            "Each of the 3 pairs can orient two ways — 2³ combinations",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 8 }],
@@ -1053,11 +1295,16 @@ export const lesson313: Lesson = {
               {
                 kind: "formula",
                 name: "Independent assortment",
-                statement: "For $n$ chromosome pairs there are $2^n$ possible gamete combinations.",
+                statement:
+                  "For $n$ chromosome pairs there are $2^n$ possible gamete combinations.",
               },
             ],
             steps: [
-              { reasoning: "Each of 3 pairs can orient in two ways.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Each of 3 pairs can orient in two ways.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "$2^3=8$ combinations.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "8 combinations",
@@ -1069,6 +1316,21 @@ export const lesson313: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "How many meiotic divisions are required to produce four haploid cells from one diploid cell?",
+          figure: processFigure(
+            [
+              {
+                title: "Meiosis I",
+                subtitle: "2 haploid cells",
+                icon: "git-branch",
+              },
+              {
+                title: "Meiosis II",
+                subtitle: "4 haploid cells",
+                icon: "repeat",
+              },
+            ],
+            { caption: "Two meiotic divisions produce four haploid cells" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 2 }],
@@ -1082,7 +1344,11 @@ export const lesson313: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Meiosis I and meiosis II are two divisions.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Meiosis I and meiosis II are two divisions.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "The number is 2.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "2 divisions",
@@ -1100,16 +1366,129 @@ export const lesson313: Lesson = {
               {
                 kind: "principle",
                 name: "Sources of variation",
-                statement: "Crossing over reshuffles alleles between homologous chromosomes; independent assortment randomises chromosome combinations.",
+                statement:
+                  "Crossing over reshuffles alleles between homologous chromosomes; independent assortment randomises chromosome combinations.",
               },
             ],
             steps: [
-              { reasoning: "Crossing over exchanges segments between homologous chromosomes in prophase I.", marks: 1, markCode: "M" },
-              { reasoning: "Independent assortment randomly orients chromosome pairs in metaphase I.", marks: 1, markCode: "M" },
-              { reasoning: "Together they produce gametes with different allele combinations.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Crossing over exchanges segments between homologous chromosomes in prophase I.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Independent assortment randomly orients chromosome pairs in metaphase I.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Together they produce gametes with different allele combinations.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Crossing over and independent assortment create different allele combinations in gametes.",
+            finalAnswer:
+              "Crossing over and independent assortment create different allele combinations in gametes.",
             commonErrors: ["Describing only one source of variation."],
+          },
+        },
+        {
+          id: "ciealb-u3-mitosis-meiosis-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table summarises two sources of genetic variation in meiosis.",
+          figure: acctTable(
+            ["Process", "Stage", "Result"],
+            [
+              [
+                "Crossing over",
+                "Prophase I",
+                "Segments exchanged between non-sister chromatids → recombinant chromatids",
+              ],
+              [
+                "Independent assortment",
+                "Metaphase I",
+                "Homologous pairs orient randomly → different chromosome combinations",
+              ],
+            ],
+            { caption: "Sources of variation in meiosis I" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "State the stage of meiosis I during which crossing over occurs.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain how crossing over produces genetic variation.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "A diploid cell has four pairs of homologous chromosomes. Assuming independent assortment only, calculate the number of possible chromosome combinations in gametes.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "State two differences between the products of mitosis and meiosis.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Genetic variation",
+                statement:
+                  "Crossing over creates recombinant chromatids; independent assortment gives 2ⁿ combinations.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Crossing over occurs in prophase I.",
+                working: "\\text{Prophase I}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Segments are exchanged between non-sister chromatids, producing recombinant chromatids with new allele combinations.",
+                working: "\\text{exchange} \\to \\text{recombinant chromatids}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "$2^4=16$ possible combinations.",
+                working: "2^4 = 16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Mitosis: 2 genetically identical diploid cells; meiosis: 4 genetically different haploid gametes.",
+                working:
+                  "\\text{mitosis: 2 diploid identical; meiosis: 4 haploid different}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) prophase I (b) exchanged segments create recombinant chromatids (c) 16 combinations (d) mitosis → 2 identical diploid cells; meiosis → 4 different haploid cells",
+            commonErrors: [
+              "Saying independent assortment occurs in prophase I — it is metaphase I.",
+            ],
           },
         },
       ],

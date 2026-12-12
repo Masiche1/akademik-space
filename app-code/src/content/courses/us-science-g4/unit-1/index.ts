@@ -9,6 +9,7 @@ export const unit1: Unit = {
   id: "sci4-u1",
   code: "1",
   title: "Energy: Heat and Temperature",
-  description: "Heat transfer, temperature measurement and energy conservation.",
+  description:
+    "Heat transfer, temperature measurement and energy conservation.",
   lessons: [lesson11, lesson12, lesson13, lesson14, lesson15],
 };

@@ -36,8 +36,10 @@ export const lesson33: Lesson = {
           { name: "Recycling", statement: "Reuse." },
         ],
         workedExample: {
-          problem: "Name one strategy to make fossil fuel use more sustainable.",
-          solution: "Improve efficiency (more energy per unit fuel) and transition to renewables; also recycle materials to reduce extraction.",
+          problem:
+            "Name one strategy to make fossil fuel use more sustainable.",
+          solution:
+            "Improve efficiency (more energy per unit fuel) and transition to renewables; also recycle materials to reduce extraction.",
         },
       },
       questions: [
@@ -47,47 +49,46 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "Resource management aims for ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "maximum extraction"
-                    },
-                    {
-                              "id": "b",
-                              "text": "sustainable use for future generations"
-                    },
-                    {
-                              "id": "c",
-                              "text": "no use at all"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only profit"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "maximum extraction",
+              },
+              {
+                id: "b",
+                text: "sustainable use for future generations",
+              },
+              {
+                id: "c",
+                text: "no use at all",
+              },
+              {
+                id: "d",
+                text: "only profit",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Sustainability",
-                              "statement": "Meet needs without compromising future."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Resource management seeks sustainable use — meeting present needs without compromising future generations.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** sustainable use for future generations",
-          "commonErrors": [
-                    "Thinking it's just about profit."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Sustainability",
+                statement: "Meet needs without compromising future.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Resource management seeks sustainable use — meeting present needs without compromising future generations.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** sustainable use for future generations",
+            commonErrors: ["Thinking it's just about profit."],
+          },
         },
         {
           id: "ess12-u3-resource-management-q2",
@@ -95,47 +96,46 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "Recycling primarily helps with ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "increasing extraction"
-                    },
-                    {
-                              "id": "b",
-                              "text": "reducing waste and resource demand"
-                    },
-                    {
-                              "id": "c",
-                              "text": "polluting more"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nothing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "increasing extraction",
+              },
+              {
+                id: "b",
+                text: "reducing waste and resource demand",
+              },
+              {
+                id: "c",
+                text: "polluting more",
+              },
+              {
+                id: "d",
+                text: "nothing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Recycling",
-                              "statement": "Reuses materials, reduces extraction."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Recycling reduces waste and the need to extract new raw materials.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** reducing waste and resource demand",
-          "commonErrors": [
-                    "Thinking recycling pollutes."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Recycling",
+                statement: "Reuses materials, reduces extraction.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Recycling reduces waste and the need to extract new raw materials.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** reducing waste and resource demand",
+            commonErrors: ["Thinking recycling pollutes."],
+          },
         },
         {
           id: "ess12-u3-resource-management-q3",
@@ -143,34 +143,32 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "Sustainability strategies include efficiency, recycling, substitution, protection — how many?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Strategies",
-                              "answer": 4
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Strategies",
+                answer: 4,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Count",
-                              "statement": "Count strategies."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "4 strategies.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$4$",
-          "commonErrors": [
-                    "Missing protection."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Count",
+                statement: "Count strategies.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4 strategies.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$4$",
+            commonErrors: ["Missing protection."],
+          },
         },
         {
           id: "ess12-u3-resource-management-q4",
@@ -178,38 +176,38 @@ export const lesson33: Lesson = {
           totalMarks: 2,
           stem: "Compare managing a renewable resource (forests) vs a nonrenewable resource (oil) — how do strategies differ?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Renewable",
-                              "statement": "Can regenerate."
-                    },
-                    {
-                              "kind": "definition",
-                              "name": "Nonrenewable",
-                              "statement": "Cannot replace."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Forests (renewable): sustainable harvesting at/below regrowth rate, replanting, protection. Oil (nonrenewable): conservation, efficiency, recycling, substitution with renewables — once extracted it's gone forever.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Correctly contrasts management approaches.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Renewable: harvest ≤ regrowth; nonrenewable: conserve/replace.**",
-          "commonErrors": [
-                    "Using same strategy for both."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Renewable",
+                statement: "Can regenerate.",
+              },
+              {
+                kind: "definition",
+                name: "Nonrenewable",
+                statement: "Cannot replace.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Forests (renewable): sustainable harvesting at/below regrowth rate, replanting, protection. Oil (nonrenewable): conservation, efficiency, recycling, substitution with renewables — once extracted it's gone forever.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correctly contrasts management approaches.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**Renewable: harvest ≤ regrowth; nonrenewable: conserve/replace.**",
+            commonErrors: ["Using same strategy for both."],
+          },
         },
       ],
     },

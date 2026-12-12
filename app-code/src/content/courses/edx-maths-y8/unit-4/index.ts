@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "edm8-u4",
   code: "4",
   title: "Statistics and Probability",
-  description: "Calculate and compare averages, draw and read charts, interpret scatter graphs, and work out probabilities using sample spaces and relative frequency.",
+  description:
+    "Calculate and compare averages, draw and read charts, interpret scatter graphs, and work out probabilities using sample spaces and relative frequency.",
   lessons: [lesson41, lesson42, lesson43],
 };

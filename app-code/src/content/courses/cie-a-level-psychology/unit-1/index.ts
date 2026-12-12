@@ -8,6 +8,7 @@ export const unit1: Unit = {
   id: "ciealpsy-u1",
   code: "1",
   title: "Social Psychology and Memory",
-  description: "Social influence, memory models, eyewitness testimony, attachment.",
+  description:
+    "Social influence, memory models, eyewitness testimony, attachment.",
   lessons: [lesson711, lesson712, lesson713, lesson714],
 };

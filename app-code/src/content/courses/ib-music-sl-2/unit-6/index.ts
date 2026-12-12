@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "music-u6",
   code: "6",
   title: "Portfolio and Performance",
-  description: "Develop a musical portfolio documenting growth, practise collaborative performance skills, and write reflective evaluations of musical development.",
+  description:
+    "Develop a musical portfolio documenting growth, practise collaborative performance skills, and write reflective evaluations of musical development.",
   lessons: [lesson61, lesson62, lesson63],
 };

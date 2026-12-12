@@ -9,7 +9,8 @@ export const apUsHistory: Course = {
   shortTitle: "APUSH",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Colonial America through the modern era — political, social, economic, and cultural change in exam-style questions.",
+  description:
+    "Colonial America through the modern era — political, social, economic, and cultural change in exam-style questions.",
   units: [unit1, unit2, unit3],
   ap: { exam: "us-history" },
 };

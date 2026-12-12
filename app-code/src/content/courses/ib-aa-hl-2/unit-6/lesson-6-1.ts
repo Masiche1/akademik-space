@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure, processFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson61: Lesson = {
   id: "aahl-u6-lesson-6-1",
@@ -48,10 +49,63 @@ export const lesson61: Lesson = {
           {
             heading: "Standard forms",
             body: "From the formula booklet: $\\int\\frac{1}{a^2+x^2}dx=\\frac1a\\arctan\\frac xa+C$ and $\\int\\frac{1}{\\sqrt{a^2-x^2}}dx=\\arcsin\\frac xa+C$ for $|x|<a$. When a quadratic does not match directly, complete the square first, or factor out a constant: $\\frac{1}{9-4x^2}$-type roots need $4x^2=(2x)^2$.",
+            figure: graphFigure({
+              x: [-5, 5],
+              y: [-0.05, 0.3],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-5, 0.038],
+                    [-4, 0.05],
+                    [-3, 0.077],
+                    [-2, 0.125],
+                    [-1, 0.2],
+                    [0, 0.25],
+                    [1, 0.2],
+                    [2, 0.125],
+                    [3, 0.077],
+                    [4, 0.05],
+                    [5, 0.038],
+                  ],
+                  label: "$y=\\frac{1}{4+x^2}$",
+                },
+              ],
+              caption:
+                "The bell-shaped curve $y=\\frac{1}{4+x^2}$ has a finite total area, $\\frac{\\pi}{2}$.",
+            }),
           },
           {
             heading: "Substitution",
             body: "Choose $u$ so that its derivative appears (up to a constant) in the integrand. Replace $dx$ using $du=g'(x)\\,dx$, and change the limits of a definite integral at the same time. Check that no $x$ remains.",
+            figure: processFigure(
+              [
+                {
+                  title: "Choose $u$",
+                  subtitle: "so $du=g'(x)\\,dx$ appears",
+                  icon: "compass",
+                },
+                {
+                  title: "Substitute",
+                  subtitle: "replace $x$ and $dx$ by $u$ and $du$",
+                  icon: "repeat",
+                },
+                {
+                  title: "Change limits",
+                  subtitle: "convert $x$-limits to $u$-limits",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Integrate",
+                  subtitle: "evaluate in $u$, then back-substitute",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                layout: "row",
+                caption: "A clean substitution leaves no $x$ in the integral.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -69,6 +123,31 @@ export const lesson61: Lesson = {
         workedExample: {
           problem: "Find $\\int\\frac{1}{4+x^2}dx$.",
           solution: "With $a=2$: $\\frac12\\arctan\\frac x2+C$.",
+          figure: graphFigure({
+            x: [-5, 5],
+            y: [-0.05, 0.3],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-5, 0.038],
+                  [-4, 0.05],
+                  [-3, 0.077],
+                  [-2, 0.125],
+                  [-1, 0.2],
+                  [0, 0.25],
+                  [1, 0.2],
+                  [2, 0.125],
+                  [3, 0.077],
+                  [4, 0.05],
+                  [5, 0.038],
+                ],
+                label: "$y=\\frac{1}{4+x^2}$",
+              },
+            ],
+            caption:
+              "Here $a=2$, so an antiderivative is $\\frac12\\arctan\\frac x2+C$.",
+          }),
         },
       },
       questions: [
@@ -1156,6 +1235,78 @@ export const lesson61: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u6-substitution-q17",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The graph shows the curve $y=\\dfrac{1}{9+x^2}$.\n\nWhich of the following is an antiderivative of $\\dfrac{1}{9+x^2}$?",
+          figure: graphFigure({
+            x: [-6, 6],
+            y: [-0.02, 0.13],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-6, 0.024],
+                  [-5, 0.029],
+                  [-4, 0.04],
+                  [-3, 0.056],
+                  [-2, 0.077],
+                  [-1, 0.1],
+                  [0, 0.111],
+                  [1, 0.1],
+                  [2, 0.077],
+                  [3, 0.056],
+                  [4, 0.04],
+                  [5, 0.029],
+                  [6, 0.024],
+                ],
+                label: "$y=\\frac{1}{9+x^2}$",
+              },
+            ],
+            caption: "A bell-shaped curve with finite total area.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\arctan\\dfrac x3+C$" },
+              { id: "b", text: "$3\\arctan\\dfrac x3+C$" },
+              { id: "c", text: "$\\dfrac13\\arctan\\dfrac x3+C$" },
+              { id: "d", text: "$\\dfrac19\\arctan\\dfrac x3+C$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Arctan integral",
+                statement:
+                  "$\\int\\frac1{a^2+x^2}dx=\\frac1a\\arctan\\frac xa+C$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Match $a^2+x^2$ with $9+x^2$, so $a=3$.",
+                working: "a=3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Apply $\\frac1a\\arctan\\frac xa+C$.",
+                working: "\\frac13\\arctan\\frac x3+C",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** $\\frac13\\arctan\\frac x3+C$",
+            commonErrors: [
+              "Omitting the factor $\\frac1a$ (choosing (a)).",
+              "Multiplying by $a$ instead of dividing (choosing (b)).",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1172,6 +1323,28 @@ export const lesson61: Lesson = {
           {
             heading: "Repeated and cyclic parts",
             body: "A power $x^n$ times $e^x$, $\\sin x$ or $\\cos x$ needs $n$ applications. For $e^x\\sin x$ two applications return the original integral, so write $I=\\dots-I$ and solve for $I$. A reduction formula comes from one application of parts that links $I_n$ to $I_{n-1}$.",
+            figure: graphFigure({
+              x: [-1.3, 1.6],
+              y: [-1, 8],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-1.2, -0.36],
+                    [-1, -0.37],
+                    [-0.5, -0.3],
+                    [0, 0],
+                    [0.5, 0.82],
+                    [1, 2.72],
+                    [1.3, 4.76],
+                    [1.5, 6.72],
+                  ],
+                  label: "$y=xe^x$",
+                },
+              ],
+              caption:
+                "Products like $xe^x$ are handled by parts; each application lowers the power of $x$.",
+            }),
           },
         ],
         keyFormulas: [
@@ -1185,6 +1358,28 @@ export const lesson61: Lesson = {
           problem: "Find $\\int xe^x\\,dx$.",
           solution:
             "$u=x$, $\\frac{dv}{dx}=e^x$: $xe^x-\\int e^x\\,dx=(x-1)e^x+C$.",
+          figure: graphFigure({
+            x: [-1.3, 1.6],
+            y: [-1, 8],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-1.2, -0.36],
+                  [-1, -0.37],
+                  [-0.5, -0.3],
+                  [0, 0],
+                  [0.5, 0.82],
+                  [1, 2.72],
+                  [1.3, 4.76],
+                  [1.5, 6.72],
+                ],
+                label: "$y=xe^x$",
+              },
+            ],
+            caption:
+              "With $u=x$, $dv=e^xdx$, parts gives $\\int xe^xdx=(x-1)e^x+C$.",
+          }),
         },
       },
       questions: [
@@ -2310,6 +2505,77 @@ export const lesson61: Lesson = {
             commonErrors: [
               "Evaluating $x^{n+1}\\ln x$ at $x=0$ as $0$ without justification.",
               "Forgetting that $\\frac{d}{dx}\\ln x=\\frac1x$.",
+            ],
+          },
+        },
+        {
+          id: "aahl-u6-parts-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The graph shows the curve $y=xe^x$. It is given that $F(x)=(x-1)e^x$ is an antiderivative of $xe^x$.\n\nUse the graph and the antiderivative to find the exact value of $\\displaystyle\\int_0^1 xe^x\\,dx$.",
+          figure: graphFigure({
+            x: [-1.3, 1.6],
+            y: [-1, 8],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-1.2, -0.36],
+                  [-1, -0.37],
+                  [-0.5, -0.3],
+                  [0, 0],
+                  [0.5, 0.82],
+                  [1, 2.72],
+                  [1.3, 4.76],
+                  [1.5, 6.72],
+                ],
+                label: "$y=xe^x$",
+              },
+            ],
+            points: [
+              { at: [0, 0], label: "$0$", labelOffset: [-12, -12] },
+              { at: [1, 2.72], label: "$1$", labelOffset: [12, 0] },
+            ],
+            caption:
+              "The required integral is the signed area under $y=xe^x$ from $x=0$ to $x=1$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Exact integral value", answer: 1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Fundamental theorem",
+                statement: "$\\int_a^bf(x)\\,dx=F(b)-F(a)$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Identify the limits $0$ and $1$ on the graph.",
+                working: "a=0,\\ b=1",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Evaluate $F$ at the limits.",
+                working: "F(1)=(1-1)e^1=0,\\quad F(0)=(0-1)e^0=-1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Subtract.",
+                working: "0-(-1)=1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$1$",
+            commonErrors: [
+              "Using $F(1)=e$ by forgetting the factor $(x-1)$ vanishes at $x=1$.",
+              "Giving the decimal area from the GDC instead of the exact value.",
             ],
           },
         },

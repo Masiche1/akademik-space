@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "ebi11-u3",
   code: "3",
   title: "Ecology and Biotechnology",
-  description: "Study ecosystems, sampling and energy flow, the carbon and nitrogen cycles, human impacts on the environment, and food production, genetic modification and cloning.",
+  description:
+    "Study ecosystems, sampling and energy flow, the carbon and nitrogen cycles, human impacts on the environment, and food production, genetic modification and cloning.",
   lessons: [lesson31, lesson32, lesson33],
 };

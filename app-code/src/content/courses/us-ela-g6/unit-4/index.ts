@@ -9,6 +9,7 @@ export const unit4: Unit = {
   id: "ela6-u4",
   code: "4",
   title: "Informational Text: Main Idea and Details",
-  description: "Determine central ideas, analyze text structure, and integrate information from multiple sources.",
+  description:
+    "Determine central ideas, analyze text structure, and integrate information from multiple sources.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45],
 };

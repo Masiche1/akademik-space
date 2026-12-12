@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, seasonsFigure, solarSystemFigure, soundFigure } from "../figures.ts";
 
 export const lesson123: Lesson = {
   id: "edps2-u3-lesson-3-3",
@@ -28,10 +29,12 @@ export const lesson123: Lesson = {
           {
             heading: "Pitch and volume",
             body: "**Pitch** = how high or low a sound is (whistle = high, drum = low). **Volume** = how loud or quiet (shout = loud, whisper = quiet). Both come from vibrations.",
+            figure: soundFigure({ caption: "Pitch and volume" }),
           },
           {
             heading: "Making sounds",
             body: "Sounds are made by vibrations. Faster vibrations = higher pitch. Bigger vibrations = louder volume. Sound travels through air, water and solids — it can't travel through a vacuum (empty space).",
+            figure: soundFigure({ caption: "Making sounds" }),
           },
         ],
         keyFormulas: [
@@ -42,6 +45,7 @@ export const lesson123: Lesson = {
         workedExample: {
           problem: "Why does a tight guitar string make higher pitch?",
           solution: "Tight string vibrates faster = higher pitch.",
+          figure: soundFigure({ caption: "Why does a tight guitar string make higher pitch?" }),
         },
       },
       questions: [
@@ -183,10 +187,12 @@ export const lesson123: Lesson = {
           {
             heading: "What changes",
             body: "**Temperature** (hot/cold), **daylight** (long/short days), **weather** (rain/snow/sun), **plants** (grow/dormant), **animals** (migrate/hibernate/thicker fur).",
+            figure: solarSystemFigure({ caption: "What changes" }),
           },
           {
             heading: "Adaptations to seasons",
             body: "Animals adapt: bears hibernate (sleep through winter), birds migrate (fly south), squirrels collect food, trees drop leaves. Humans adapt: wear different clothes, change activities.",
+            figure: seasonsFigure({ caption: "Adaptations to seasons" }),
           },
         ],
         keyFormulas: [
@@ -198,6 +204,7 @@ export const lesson123: Lesson = {
           problem: "What do birds do in winter?",
           solution:
             "Many migrate to warmer places; some stay and grow thicker feathers.",
+          figure: acctTable(["Key point"], [["Many migrate to warmer places; some stay and grow thicker feathers."]], { caption: "What do birds do in winter?" }),
         },
       },
       questions: [
@@ -335,6 +342,43 @@ export const lesson123: Lesson = {
             finalAnswer:
               "Animals migrate/hibernate; plants lose leaves/rest; both conserve energy",
             commonErrors: ["Incomplete comparison."],
+          },
+        },
+        {
+          id: "edps2-u3-se-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Sound and Seasonal Change — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

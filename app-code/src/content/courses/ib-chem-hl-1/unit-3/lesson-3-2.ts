@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, particleStatesFigure } from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "chemhl-u1-lesson-3-2",
@@ -48,14 +49,44 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "What entropy measures",
+            figure: particleStatesFigure({
+              caption:
+                "Entropy increases from solid to liquid to gas as the particles gain freedom of movement.",
+            }),
             body: "Entropy ($S$) measures how dispersed or disordered energy is within a system. A gas has higher entropy than a liquid, which has higher entropy than a solid, because particles have more freedom of movement. The second law of thermodynamics states that for any spontaneous process the entropy of the universe increases — isolated systems evolve toward maximum entropy.",
           },
           {
             heading: "Calculating $\\Delta S$",
+            figure: acctTable(
+              ["Species", "$S^\\circ$ / J K⁻¹ mol⁻¹"],
+              [
+                ["N₂(g) — reactant", "191.6"],
+                ["3 × H₂(g) — reactant", "3 × 130.7 = 392.1"],
+                ["2 × NH₃(g) — product", "2 × 192.5 = 385.0"],
+              ],
+              {
+                title: "Standard molar entropies for N₂ + 3H₂ → 2NH₃",
+                caption:
+                  "$\\Delta S^\\circ = \\sum S^\\circ_{products} - \\sum S^\\circ_{reactants}$.",
+              },
+            ),
             body: "For a reaction, $\\Delta S^\\circ = \\sum S^\\circ(\\text{products}) - \\sum S^\\circ(\\text{reactants})$, using standard molar entropies at 298 K. Unlike enthalpies, elements have non-zero standard entropies (e.g. S$^\\circ$(C, graphite) $= 5.7$ J K$^{-1}$ mol$^{-1}$, not zero). A positive $\\Delta S$ means the products are more disordered — typical when moles of gas increase or solids become liquids/gases.",
           },
           {
             heading: "Factors affecting entropy",
+            figure: acctTable(
+              ["Change", "Effect on entropy"],
+              [
+                ["Moles of gas increase", "Increases $\\Delta S$"],
+                ["Solid melts / liquid vaporises", "Increases $\\Delta S$"],
+                ["Solution becomes more dilute", "Increases $\\Delta S$"],
+                ["Gas condenses / liquid freezes", "Decreases $\\Delta S$"],
+              ],
+              {
+                caption:
+                  "Entropy rises whenever particles gain freedom or gas moles increase.",
+              },
+            ),
             body: "Entropy increases when: number of gas moles increases, solids melt or liquids vaporise, solutions become more dilute, or particles gain freedom. Entropy decreases when gases condense, liquids freeze, or gases dissolve to form ordered structures. A reaction that produces more gas molecules almost always has positive $\\Delta S$.",
           },
         ],
@@ -78,6 +109,18 @@ export const lesson32: Lesson = {
         workedExample: {
           problem:
             "For $N_2(g) + 3H_2(g) \\to 2NH_3(g)$, $S^\\circ$ values are $191.6$, $130.7$ and $192.5$ J K$^{-1}$ mol$^{-1}$ respectively. Calculate $\\Delta S^\\circ$.",
+          figure: acctTable(
+            ["Term", "Value / J K⁻¹ mol⁻¹"],
+            [
+              ["$\\sum S^\\circ$ products = 2 × 192.5", "385.0"],
+              ["$\\sum S^\\circ$ reactants = 191.6 + 3 × 130.7", "583.7"],
+            ],
+            {
+              strongRows: [0, 1],
+              caption:
+                "$\\Delta S^\\circ = 385.0 - 583.7 = -198.7$ J K⁻¹ mol⁻¹.",
+            },
+          ),
           solution:
             "$\\Delta S^\\circ = 2(192.5) - [191.6 + 3(130.7)] = 385 - 583.7 = -198.7$ J K$^{-1}$ mol$^{-1}$. Negative because 4 mol gas → 2 mol gas (fewer gas moles).",
         },
@@ -941,14 +984,54 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "The Gibbs equation",
+            figure: acctTable(
+              ["$\\Delta G$", "Meaning"],
+              [
+                ["$\\Delta G < 0$", "Spontaneous as written"],
+                ["$\\Delta G = 0$", "System at equilibrium"],
+                ["$\\Delta G > 0$", "Non-spontaneous as written"],
+              ],
+              {
+                title: "Interpreting $\\Delta G = \\Delta H - T\\Delta S$",
+                caption:
+                  "The sign of $\\Delta G$ decides whether a reaction is spontaneous.",
+              },
+            ),
             body: "$\\Delta G = \\Delta H - T\\Delta S$ combines enthalpy and entropy into a single spontaneity criterion. $\\Delta G < 0$ → spontaneous; $\\Delta G = 0$ → equilibrium; $\\Delta G > 0$ → non-spontaneous. The temperature dependence is key: for reactions with $\\Delta H > 0$ and $\\Delta S > 0$, increasing $T$ eventually makes $T\\Delta S > \\Delta H$ so $\\Delta G < 0$ — high temperature favours entropy-driven reactions. For $\\Delta H < 0$ and $\\Delta S < 0$, low temperature favours the reaction.",
           },
           {
             heading: "The four sign combinations",
+            figure: acctTable(
+              ["$\\Delta H$", "$\\Delta S$", "Spontaneity"],
+              [
+                ["< 0", "> 0", "Always spontaneous"],
+                ["> 0", "< 0", "Never spontaneous"],
+                ["< 0", "< 0", "Spontaneous at LOW T"],
+                ["> 0", "> 0", "Spontaneous at HIGH T"],
+              ],
+              {
+                title: "The four $\\Delta H$ / $\\Delta S$ sign combinations",
+                caption:
+                  "Temperature decides the outcome whenever $\\Delta H$ and $\\Delta S$ have the same sign.",
+              },
+            ),
             body: "Exothermic + entropy increase ($\\Delta H < 0, \\Delta S > 0$): always spontaneous ($\\Delta G < 0$ at all T). Endothermic + entropy decrease ($\\Delta H > 0, \\Delta S < 0$): never spontaneous. Exothermic + entropy decrease ($\\Delta H < 0, \\Delta S < 0$): spontaneous at LOW temperature. Endothermic + entropy increase ($\\Delta H > 0, \\Delta S > 0$): spontaneous at HIGH temperature.",
           },
           {
             heading: "Equilibrium temperature",
+            figure: acctTable(
+              ["Quantity", "Value"],
+              [
+                ["$\\Delta H$ for CaCO₃ decomposition", "+178 kJ mol⁻¹"],
+                ["$\\Delta S$ for CaCO₃ decomposition", "+160 J K⁻¹ mol⁻¹"],
+                ["$T_{eq} = \\Delta H / \\Delta S$", "$178 / 0.160 \\approx 1113$ K"],
+              ],
+              {
+                strongRows: [2],
+                caption:
+                  "Above ~1113 K the decomposition of CaCO₃ becomes spontaneous.",
+              },
+            ),
             body: "When $\\Delta G = 0$, $T = \\Delta H / \\Delta S$. This gives the temperature at which the reaction is at equilibrium — below or above it determines spontaneity direction. For CaCO$_3$ decomposition ($\\Delta H = +178$, $\\Delta S = +160$ J/K), $T_{eq} = 178/0.160 \\approx 1113$ K — above this the decomposition is spontaneous.",
           },
         ],
@@ -971,6 +1054,19 @@ export const lesson32: Lesson = {
         workedExample: {
           problem:
             "For a reaction $\\Delta H = -50$ kJ mol$^{-1}$ and $\\Delta S = -100$ J K$^{-1}$ mol$^{-1}$. At what temperature does it stop being spontaneous?",
+          figure: acctTable(
+            ["Temperature / K", "$\\Delta G$ / kJ mol⁻¹"],
+            [
+              ["298", "$-50 + 0.100(298) = -20.2$"],
+              ["500", "$-50 + 0.100(500) = 0$"],
+              ["800", "$-50 + 0.100(800) = +30$"],
+            ],
+            {
+              strongRows: [1],
+              caption:
+                "$\\Delta G = -50 - T(-0.100) = -50 + 0.100T$ kJ mol⁻¹; $\\Delta G = 0$ at $T = 500$ K.",
+            },
+          ),
           solution:
             "$\\Delta G = -50 - T(-0.100) = -50 + 0.100T$. Setting $\\Delta G = 0$: $T = 50/0.100 = 500$ K. Below 500 K, $\\Delta G < 0$ (spontaneous); above 500 K, non-spontaneous.",
         },
@@ -1826,6 +1922,104 @@ export const lesson32: Lesson = {
             finalAnswer:
               "(a) $\\Delta G(298) = -142$ kJ mol$^{-1}$; $\\Delta G(1000) = -11$ kJ mol$^{-1}$. (b) $T_{eq} \\approx 1059$ K. (c) Moderate T balances rate vs spontaneity/yield.",
             commonErrors: ["Using $\\Delta S$ in J without converting to kJ."],
+          },
+        },
+        {
+          id: "chemhl-u3-gibbs-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The table gives thermodynamic data for two reactions at 298 K. Study the figure, then answer the questions below. ($\\Delta G = \\Delta H - T\\Delta S$; use $\\Delta S$ in kJ K⁻¹ mol⁻¹.)",
+          figure: acctTable(
+            ["Reaction", "$\\Delta H$ / kJ mol⁻¹", "$\\Delta S$ / J K⁻¹ mol⁻¹"],
+            [
+              ["P", "+120", "+150"],
+              ["Q", "−90", "−100"],
+            ],
+            {
+              title: "Thermodynamic data at 298 K",
+              caption:
+                "Reaction P is endothermic with entropy increase; reaction Q is exothermic with entropy decrease.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "(a) $T_{eq}$ for P / K",
+                answer: 800,
+                tolerance: 0.1,
+                unit: "K",
+              },
+              {
+                label: "(b) $T_{eq}$ for Q / K",
+                answer: 900,
+                tolerance: 0.1,
+                unit: "K",
+              },
+              {
+                label: "(c) $\\Delta G$ for P at 1000 K / kJ mol⁻¹",
+                answer: -30,
+                tolerance: 0.1,
+                unit: "kJ mol⁻¹",
+              },
+              {
+                label: "(d) $\\Delta G$ for Q at 800 K / kJ mol⁻¹",
+                answer: -10,
+                tolerance: 0.1,
+                unit: "kJ mol⁻¹",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Gibbs equation",
+                statement: "$\\Delta G = \\Delta H - T\\Delta S$",
+              },
+              {
+                kind: "formula",
+                name: "Equilibrium temperature",
+                statement: "$T_{eq} = \\Delta H / \\Delta S$ when $\\Delta G = 0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) Convert $\\Delta S$ to kJ: $0.150$ kJ K⁻¹ mol⁻¹; $T_{eq}=120/0.150=800$ K.",
+                working: "120/0.150=800",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) $T_{eq}=90/0.100=900$ K for reaction Q.",
+                working: "90/0.100=900",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) $\\Delta G=120-1000(0.150)=120-150=-30$ kJ mol⁻¹.",
+                working: "120-150=-30",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(d) $\\Delta G=-90-800(-0.100)=-90+80=-10$ kJ mol⁻¹.",
+                working: "-90+80=-10",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "(a) $800$ K (b) $900$ K (c) $-30$ kJ mol⁻¹ (d) $-10$ kJ mol⁻¹",
+            commonErrors: [
+              "Forgetting to convert $\\Delta S$ from J to kJ before using it in $\\Delta G$.",
+              "Sign errors in (d): $\\Delta S$ is negative so $-T\\Delta S$ is positive.",
+            ],
           },
         },
       ],

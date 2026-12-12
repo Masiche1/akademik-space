@@ -36,10 +36,128 @@ export const lesson81: Lesson = {
           {
             heading: "Related denominators",
             body: "For 1/2 + 1/4, convert to the bigger denominator: 1/2 = 2/4, so 2/4 + 1/4 = 3/4. For 2/3 + 1/6: 2/3 = 4/6, so 4/6 + 1/6 = 5/6. Always find the **lowest common denominator**.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 9], y: [-0.5, 6.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                // halves bar: 1/2 shaded = 2/4
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 4.6],
+                    [8, 4.6],
+                    [8, 5.6],
+                    [0, 5.6],
+                  ],
+                  fill: "none",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [0, 4.6],
+                    [4, 4.6],
+                    [4, 5.6],
+                    [0, 5.6],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "segment", from: [4, 4.6], to: [4, 5.6] },
+                { t: "segment", from: [0, 4.6], to: [8, 4.6] },
+                { t: "segment", from: [0, 5.6], to: [8, 5.6] },
+                {
+                  t: "label",
+                  at: [2, 6.1],
+                  text: "$\\frac{1}{2} = \\frac{2}{4}$",
+                  offset: [0, 0.2],
+                },
+                // quarters bar: 2/4 shaded then +1/4 = 3/4
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 2.6],
+                    [8, 2.6],
+                    [8, 3.6],
+                    [0, 3.6],
+                  ],
+                  fill: "none",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [0, 2.6],
+                    [4, 2.6],
+                    [4, 3.6],
+                    [0, 3.6],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [4, 2.6],
+                    [6, 2.6],
+                    [6, 3.6],
+                    [4, 3.6],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                { t: "segment", from: [2, 2.6], to: [2, 3.6] },
+                { t: "segment", from: [4, 2.6], to: [4, 3.6] },
+                { t: "segment", from: [6, 2.6], to: [6, 3.6] },
+                { t: "segment", from: [0, 2.6], to: [8, 2.6] },
+                { t: "segment", from: [0, 3.6], to: [8, 3.6] },
+                {
+                  t: "label",
+                  at: [2, 4.1],
+                  text: "$\\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4}$",
+                  offset: [0, 0.2],
+                },
+              ],
+              caption:
+                "Convert to the lowest common denominator before adding.",
+            },
           },
           {
             heading: "Mixed numbers and improper fractions",
             body: "1 1/2 = 3/2 (improper). To add mixed numbers: convert to improper, add, convert back. 1 1/4 + 2 1/2 = 5/4 + 5/2 = 5/4 + 10/4 = 15/4 = 3 3/4. Subtraction may need borrowing: 2 1/4 − 1 1/2 = 9/4 − 6/4 = 3/4.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Mixed ↔ improper",
+                  columns: [
+                    "Mixed number",
+                    "Improper fraction",
+                    "Improper fraction",
+                    "Mixed number",
+                  ],
+                  rows: [
+                    [
+                      "$1\\frac{1}{4}$",
+                      "$\\frac{5}{4}$",
+                      "$\\frac{11}{4}$",
+                      "$2\\frac{3}{4}$",
+                    ],
+                    [
+                      "$1\\frac{1}{2}$",
+                      "$\\frac{3}{2}$",
+                      "$\\frac{15}{4}$",
+                      "$3\\frac{3}{4}$",
+                    ],
+                    [
+                      "$2\\frac{1}{4}$",
+                      "$\\frac{9}{4}$",
+                      "$\\frac{6}{4}$",
+                      "$1\\frac{1}{2}$",
+                    ],
+                  ],
+                },
+              ],
+              caption:
+                "Multiply the whole number by the denominator, add the numerator.",
+            },
           },
         ],
         keyFormulas: [
@@ -55,6 +173,25 @@ export const lesson81: Lesson = {
         workedExample: {
           problem: "Calculate 1 1/4 + 1 1/2.",
           solution: "5/4 + 3/2 = 5/4 + 6/4 = 11/4 = 2 3/4.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Working in quarters",
+                columns: ["Step", "Calculation", "Result"],
+                rows: [
+                  [
+                    "Convert",
+                    "$1\\frac{1}{4} = \\frac{5}{4}$; $1\\frac{1}{2} = \\frac{3}{2} = \\frac{6}{4}$",
+                    "",
+                  ],
+                  ["Add", "$\\frac{5}{4} + \\frac{6}{4}$", "$\\frac{11}{4}$"],
+                  ["Simplify", "$\\frac{11}{4}$", "$2\\frac{3}{4}$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -252,6 +389,119 @@ export const lesson81: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm5-u2-as-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The fraction bars show $\\frac{2}{3}$ and $\\frac{1}{6}$. What is $\\frac{2}{3} + \\frac{1}{6}$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 9], y: [-0.5, 6.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 4.6],
+                  [8, 4.6],
+                  [8, 5.6],
+                  [0, 5.6],
+                ],
+                fill: "none",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 4.6],
+                  [5.33, 4.6],
+                  [5.33, 5.6],
+                  [0, 5.6],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [2.67, 4.6], to: [2.67, 5.6] },
+              { t: "segment", from: [5.33, 4.6], to: [5.33, 5.6] },
+              { t: "segment", from: [0, 4.6], to: [8, 4.6] },
+              { t: "segment", from: [0, 5.6], to: [8, 5.6] },
+              {
+                t: "label",
+                at: [2.7, 6.1],
+                text: "$\\frac{2}{3}$",
+                offset: [0, 0.2],
+              },
+              {
+                t: "polygon",
+                points: [
+                  [0, 2.2],
+                  [8, 2.2],
+                  [8, 3.2],
+                  [0, 3.2],
+                ],
+                fill: "none",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 2.2],
+                  [1.33, 2.2],
+                  [1.33, 3.2],
+                  [0, 3.2],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "segment", from: [1.33, 2.2], to: [1.33, 3.2] },
+              { t: "segment", from: [2.67, 2.2], to: [2.67, 3.2] },
+              { t: "segment", from: [4, 2.2], to: [4, 3.2] },
+              { t: "segment", from: [5.33, 2.2], to: [5.33, 3.2] },
+              { t: "segment", from: [6.67, 2.2], to: [6.67, 3.2] },
+              { t: "segment", from: [0, 2.2], to: [8, 2.2] },
+              { t: "segment", from: [0, 3.2], to: [8, 3.2] },
+              {
+                t: "label",
+                at: [0.7, 3.7],
+                text: "$\\frac{1}{6}$",
+                offset: [0, 0.2],
+              },
+              { t: "label", at: [8.6, 3.9], text: "+", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{3}{9}$" },
+              { id: "b", text: "$\\frac{5}{6}$" },
+              { id: "c", text: "$\\frac{3}{6}$" },
+              { id: "d", text: "$\\frac{1}{2}$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Related denominators",
+                statement:
+                  "$\\frac{2}{3} = \\frac{4}{6}$, so $\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Convert thirds to sixths: 2/3 = 4/6 (the shaded part of the first bar is 4 of the 6 equal parts).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "4/6 + 1/6 = 5/6.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** $\\frac{5}{6}$",
+            commonErrors: ["Adding denominators to get 3/9."],
+          },
+        },
       ],
     },
     {
@@ -268,6 +518,22 @@ export const lesson81: Lesson = {
           {
             heading: "Fractions of amounts",
             body: "Find the unit fraction first, then multiply: two fifths of 30 = (30 ÷ 5) × 2 = 6 × 2 = 12. For mixed numbers: 1 1/2 × 8 = 12, or 8 + half of 8 = 8 + 4 = 12.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Unit fractions of 30",
+                  columns: ["Fraction", "Calculation", "Value"],
+                  rows: [
+                    ["$\\frac{1}{5}$ of 30", "$30 \\div 5$", "6"],
+                    ["$\\frac{2}{5}$ of 30", "$6 \\times 2$", "12"],
+                    ["$\\frac{1}{3}$ of 30", "$30 \\div 3$", "10"],
+                    ["$\\frac{2}{3}$ of 30", "$10 \\times 2$", "20"],
+                  ],
+                },
+              ],
+              caption: "Find one part first, then scale up.",
+            },
           },
         ],
         keyFormulas: [
@@ -277,6 +543,28 @@ export const lesson81: Lesson = {
         workedExample: {
           problem: "Calculate 2/5 × 6.",
           solution: "2/5 × 6 = 12/5 = 2 2/5.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "2/5 × 6",
+                columns: ["Method", "Working", "Answer"],
+                rows: [
+                  [
+                    "Repeated addition",
+                    "$\\frac{2}{5} + \\frac{2}{5} + \\frac{2}{5} + \\frac{2}{5} + \\frac{2}{5} + \\frac{2}{5}$",
+                    "",
+                  ],
+                  [
+                    "Multiply numerator",
+                    "$\\frac{2 \\times 6}{5} = \\frac{12}{5}$",
+                    "$2\\frac{2}{5}$",
+                  ],
+                ],
+                strongRows: [1],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -460,6 +748,59 @@ export const lesson81: Lesson = {
             finalAnswer: "45 litres; full (1); 0 litres",
             commonErrors: [
               "For part (c): the tank is already full after part (b).",
+            ],
+          },
+        },
+        {
+          id: "edpm5-u2-mf-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows some fractions of 24. What is three eighths of 24?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fractions of 24",
+                columns: ["Fraction of 24", "Value"],
+                rows: [
+                  ["$\\frac{1}{2}$", "12"],
+                  ["$\\frac{1}{3}$", "8"],
+                  ["$\\frac{1}{4}$", "6"],
+                  ["$\\frac{1}{6}$", "4"],
+                  ["$\\frac{1}{8}$", "3"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 9, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Fractions of amounts",
+                statement:
+                  "$\\frac{1}{8}$ of 24 = 3, so $\\frac{3}{8}$ of 24 = 3 × 3 = 9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From the table, one eighth of 24 is 3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Three eighths = 3 × 3 = 9.",
+                working: "3 × 3 = 9",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "9",
+            commonErrors: [
+              "Answering 3 (one eighth) or dividing 24 by 8 and stopping.",
             ],
           },
         },

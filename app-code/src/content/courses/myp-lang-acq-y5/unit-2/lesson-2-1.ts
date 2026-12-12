@@ -12,17 +12,36 @@ export const lesson21: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Motion", definition: "The proposition being debated, usually stated as a full sentence." },
-    { term: "Rebuttal", definition: "A response that challenges another speaker's argument." },
-    { term: "Concession", definition: "Acknowledging a valid point from the opposing side before countering it." },
-    { term: "Moderator", definition: "The person who manages a discussion or debate and ensures fair participation." },
-    { term: "Consensus", definition: "General agreement reached after discussion." },
+    {
+      term: "Motion",
+      definition:
+        "The proposition being debated, usually stated as a full sentence.",
+    },
+    {
+      term: "Rebuttal",
+      definition: "A response that challenges another speaker's argument.",
+    },
+    {
+      term: "Concession",
+      definition:
+        "Acknowledging a valid point from the opposing side before countering it.",
+    },
+    {
+      term: "Moderator",
+      definition:
+        "The person who manages a discussion or debate and ensures fair participation.",
+    },
+    {
+      term: "Consensus",
+      definition: "General agreement reached after discussion.",
+    },
   ],
   concepts: [
     {
       id: "mla5-u2-formal-discussion",
       title: "Formal discussion etiquette",
-      skill: "Use academic register, active listening phrases and polite disagreement in formal discussions.",
+      skill:
+        "Use academic register, active listening phrases and polite disagreement in formal discussions.",
       lesson: {
         sections: [
           {
@@ -39,12 +58,22 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Formal agreement + challenge", statement: "I take your point, but / That is fair; however / I understand, yet" },
-          { name: "Clarifying phrases", statement: "If I understand correctly / Could you clarify / Am I right in thinking" },
+          {
+            name: "Formal agreement + challenge",
+            statement:
+              "I take your point, but / That is fair; however / I understand, yet",
+          },
+          {
+            name: "Clarifying phrases",
+            statement:
+              "If I understand correctly / Could you clarify / Am I right in thinking",
+          },
         ],
         workedExample: {
-          problem: "Peer says: 'Uniforms are expensive.' Respond formally while disagreeing partially.",
-          solution: "'That is a valid concern; however, the initial cost may be offset by reduced spending on trend-based clothing.'",
+          problem:
+            "Peer says: 'Uniforms are expensive.' Respond formally while disagreeing partially.",
+          solution:
+            "'That is a valid concern; however, the initial cost may be offset by reduced spending on trend-based clothing.'",
         },
       },
       questions: [
@@ -58,20 +87,37 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "'You're totally wrong.'" },
               { id: "b", text: "'That is stupid.'" },
-              { id: "c", text: "'I take your point, although the evidence suggests otherwise.'" },
+              {
+                id: "c",
+                text: "'I take your point, although the evidence suggests otherwise.'",
+              },
               { id: "d", text: "'Whatever.'" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal register", statement: "Academic discussion uses respectful, precise language." },
+              {
+                kind: "convention",
+                name: "Formal register",
+                statement:
+                  "Academic discussion uses respectful, precise language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — option b acknowledges then challenges formally.", working: "acknowledge-challenge", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — option b acknowledges then challenges formally.",
+                working: "acknowledge-challenge",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(c)** 'I take your point, although the evidence suggests otherwise.'",
-            commonErrors: ["Choosing polite-sounding but vague language instead of precise challenge."],
+            finalAnswer:
+              "**(c)** 'I take your point, although the evidence suggests otherwise.'",
+            commonErrors: [
+              "Choosing polite-sounding but vague language instead of precise challenge.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -89,12 +135,32 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Discussion strategies", statement: "Acknowledge, qualify and clarify before responding." },
+              {
+                kind: "skill",
+                name: "Discussion strategies",
+                statement:
+                  "Acknowledge, qualify and clarify before responding.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — acknowledges concern: 'I understand the concern about stress.'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — qualifies position: issue may be quality rather than quantity.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — asks clarifying question to avoid misunderstanding.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — acknowledges concern: 'I understand the concern about stress.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — qualifies position: issue may be quality rather than quantity.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — asks clarifying question to avoid misunderstanding.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "Acknowledgement, qualification and clarification.",
             commonErrors: ["Missing the clarifying question."],
@@ -115,17 +181,46 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Constructive disagreement", statement: "Concede valid point, qualify and propose alternative." },
+              {
+                kind: "skill",
+                name: "Constructive disagreement",
+                statement:
+                  "Concede valid point, qualify and propose alternative.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — Speaker B concedes 'inequality point' before challenging.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — challenges with qualified 'may' rather than absolute claim.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — proposes targeted policy as alternative.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — exchange is collaborative but still clearly positioned.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Speaker B concedes 'inequality point' before challenging.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — challenges with qualified 'may' rather than absolute claim.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — proposes targeted policy as alternative.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — exchange is collaborative but still clearly positioned.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Speaker B concedes a point, qualifies disagreement and offers an alternative — a constructive, balanced contribution.",
-            commonErrors: ["Treating concession as surrender rather than strategic acknowledgement."],
-            examinerNote: "Must evaluate contribution quality, not just content.",
+            finalAnswer:
+              "Speaker B concedes a point, qualifies disagreement and offers an alternative — a constructive, balanced contribution.",
+            commonErrors: [
+              "Treating concession as surrender rather than strategic acknowledgement.",
+            ],
+            examinerNote:
+              "Must evaluate contribution quality, not just content.",
           },
         },
         {
@@ -141,27 +236,93 @@ export const lesson21: Lesson = {
           stem: "Prepare and write responses as if participating in the debate.",
           parts: [
             { label: "a", prompt: "State the motion clearly.", marks: 1 },
-            { label: "b", prompt: "Write a 40-word opening statement for the 'for' side.", marks: 2 },
-            { label: "c", prompt: "Write a 40-word rebuttal from the 'against' side.", marks: 3 },
-            { label: "d", prompt: "Write a 30-word concession plus counter-argument.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Write a 40-word opening statement for the 'for' side.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write a 40-word rebuttal from the 'against' side.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Write a 30-word concession plus counter-argument.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Debate production", statement: "Clear motion, position, rebuttal and concession." },
+              {
+                kind: "skill",
+                name: "Debate production",
+                statement: "Clear motion, position, rebuttal and concession.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — motion stated accurately.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — opening states clear position and reason.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — formal register and accuracy within word range.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — rebuttal targets strongest opposing argument.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — uses concession or qualification.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — clear, accurate academic language.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — concession acknowledges valid point.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion C: Speaking — counter-argument is distinct and relevant.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — motion stated accurately.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — opening states clear position and reason.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — formal register and accuracy within word range.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — rebuttal targets strongest opposing argument.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — uses concession or qualification.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — clear, accurate academic language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — concession acknowledges valid point.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — counter-argument is distinct and relevant.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) motion (b) for-opening (c) against-rebuttal (d) concession + counter.",
-            commonErrors: ["Rebutting only weak arguments or failing to concede."],
+            finalAnswer:
+              "(a) motion (b) for-opening (c) against-rebuttal (d) concession + counter.",
+            commonErrors: [
+              "Rebutting only weak arguments or failing to concede.",
+            ],
             examinerNote: "Responses should model formal debate conventions.",
           },
         },
@@ -175,19 +336,34 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "You are so wrong, OBVIOUSLY" },
               { id: "b", text: "Whatever, I guess" },
-              { id: "c", text: "I would suggest that the evidence points elsewhere" },
+              {
+                id: "c",
+                text: "I would suggest that the evidence points elsewhere",
+              },
               { id: "d", text: "That's totally bogus, honestly" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Academic register", statement: "Formal discussion uses precise, cautious and respectful language." },
+              {
+                kind: "convention",
+                name: "Academic register",
+                statement:
+                  "Formal discussion uses precise, cautious and respectful language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — only (b) is precise, cautious and respectful.", working: "formal register", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — only (b) is precise, cautious and respectful.",
+                working: "formal register",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(c)** I would suggest that the evidence points elsewhere",
+            finalAnswer:
+              "**(c)** I would suggest that the evidence points elsewhere",
             commonErrors: ["Choosing slang or emphatic informal language."],
             examinerNote: "C1 for (b).",
           },
@@ -209,13 +385,25 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Clarifying phrases", statement: "Checking understanding reduces miscommunication." },
+              {
+                kind: "convention",
+                name: "Clarifying phrases",
+                statement: "Checking understanding reduces miscommunication.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — the phrase verifies the other speaker's position first.", working: "clarify", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — the phrase verifies the other speaker's position first.",
+                working: "clarify",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** To check understanding before responding",
-            commonErrors: ["Reading it as disagreement rather than clarification."],
+            commonErrors: [
+              "Reading it as disagreement rather than clarification.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -233,7 +421,10 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Acknowledging the point with 'That is a valid concern' before qualifying" },
+              {
+                id: "a",
+                text: "Acknowledging the point with 'That is a valid concern' before qualifying",
+              },
               { id: "b", text: "Saying 'too expensive'" },
               { id: "c", text: "Using the word 'clothing'" },
               { id: "d", text: "Speaking at all" },
@@ -242,13 +433,27 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Polite disagreement", statement: "Acknowledge before challenging to preserve collaboration." },
+              {
+                kind: "skill",
+                name: "Polite disagreement",
+                statement:
+                  "Acknowledge before challenging to preserve collaboration.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'valid concern' acknowledges before 'however' qualifies.", working: "acknowledge+challenge", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'valid concern' acknowledges before 'however' qualifies.",
+                working: "acknowledge+challenge",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** Acknowledging the point with 'That is a valid concern' before qualifying",
-            commonErrors: ["Choosing vocabulary rather than discourse structure."],
+            finalAnswer:
+              "**(a)** Acknowledging the point with 'That is a valid concern' before qualifying",
+            commonErrors: [
+              "Choosing vocabulary rather than discourse structure.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -269,10 +474,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register markers", statement: "'Would suggest', 'may', 'although' and 'could you clarify' mark formal register." },
+              {
+                kind: "skill",
+                name: "Register markers",
+                statement:
+                  "'Would suggest', 'may', 'although' and 'could you clarify' mark formal register.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — count 'I would suggest', 'may', 'although', 'Could you clarify' = 4.", working: "4", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — count 'I would suggest', 'may', 'although', 'Could you clarify' = 4.",
+                working: "4",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Counting 'the' or 'you' instead of phrases."],
@@ -287,15 +503,38 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register transformation", statement: "Replace judgement and slang with precise, respectful language." },
+              {
+                kind: "skill",
+                name: "Register transformation",
+                statement:
+                  "Replace judgement and slang with precise, respectful language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — removes insult 'dumb' and slang 'kids'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — preserves the concession and partial agreement using 'however' or 'although'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion C: Speaking — resulting sentence is precise, polite and academically appropriate.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion D: Writing — removes insult 'dumb' and slang 'kids'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — preserves the concession and partial agreement using 'however' or 'although'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — resulting sentence is precise, polite and academically appropriate.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Example: 'I understand the intention, although I question the premise; uniforms may reduce costs for some families.'",
-            commonErrors: ["Keeping the insult while changing only a few words."],
+            finalAnswer:
+              "Example: 'I understand the intention, although I question the premise; uniforms may reduce costs for some families.'",
+            commonErrors: [
+              "Keeping the insult while changing only a few words.",
+            ],
             examinerNote: "Must change register, not just vocabulary.",
           },
         },
@@ -322,10 +561,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Discourse moves", statement: "'I take your point' acknowledges; 'although I would qualify' challenges politely." },
+              {
+                kind: "skill",
+                name: "Discourse moves",
+                statement:
+                  "'I take your point' acknowledges; 'although I would qualify' challenges politely.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'take your point' = acknowledgement; 'although I would qualify' = challenge.", working: "acknowledge+qualify", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'take your point' = acknowledgement; 'although I would qualify' = challenge.",
+                working: "acknowledge+qualify",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Acknowledgement and qualified challenge",
             commonErrors: ["Missing the two-part structure."],
@@ -346,16 +596,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Qualified response", statement: "Acknowledge the point, then add conditions and counter-considerations." },
+              {
+                kind: "skill",
+                name: "Qualified response",
+                statement:
+                  "Acknowledge the point, then add conditions and counter-considerations.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — acknowledges 'important point' before qualifying.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — concedes flexibility 'may benefit some students'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — adds limitation: unreliable internet or quiet space.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — position: partial agreement with significant qualifications.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — acknowledges 'important point' before qualifying.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — concedes flexibility 'may benefit some students'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — adds limitation: unreliable internet or quiet space.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — position: partial agreement with significant qualifications.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Speaker B partially agrees: flexibility helps some but disadvantages others without resources.",
-            commonErrors: ["Describing Speaker B as fully supportive or fully opposed."],
+            finalAnswer:
+              "Speaker B partially agrees: flexibility helps some but disadvantages others without resources.",
+            commonErrors: [
+              "Describing Speaker B as fully supportive or fully opposed.",
+            ],
             examinerNote: "Must capture the qualified middle position.",
           },
         },
@@ -379,11 +657,26 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clarification counting", statement: "Distinguish genuine questions from statements checking understanding." },
+              {
+                kind: "skill",
+                name: "Clarification counting",
+                statement:
+                  "Distinguish genuine questions from statements checking understanding.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Could you clarify' and 'Am I right in thinking' are questions/checks = 2.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — 'If I understand correctly' is a statement = 1.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Could you clarify' and 'Am I right in thinking' are questions/checks = 2.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'If I understand correctly' is a statement = 1.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "2 questions/checks; 1 statement.",
             commonErrors: ["Counting all three as questions."],
@@ -407,10 +700,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Polite disagreement", statement: "Respect the speaker while maintaining a clear position." },
+              {
+                kind: "definition",
+                name: "Polite disagreement",
+                statement:
+                  "Respect the speaker while maintaining a clear position.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — elements: respect + clear position = 2.", working: "2", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — elements: respect + clear position = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'discussion' as an element."],
@@ -428,18 +732,33 @@ export const lesson21: Lesson = {
               { id: "a", text: "Asks for evidence" },
               { id: "b", text: "Ends the debate" },
               { id: "c", text: "Changes the subject" },
-              { id: "d", text: "Acknowledges a point before introducing disagreement" },
+              {
+                id: "d",
+                text: "Acknowledges a point before introducing disagreement",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Agreement-challenge pattern", statement: "'Fair point, but' balances acknowledgement with counter-argument." },
+              {
+                kind: "convention",
+                name: "Agreement-challenge pattern",
+                statement:
+                  "'Fair point, but' balances acknowledgement with counter-argument.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'fair point' acknowledges; 'but' introduces the challenge.", working: "acknowledge+challenge", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'fair point' acknowledges; 'but' introduces the challenge.",
+                working: "acknowledge+challenge",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(d)** Acknowledges a point before introducing disagreement",
+            finalAnswer:
+              "**(d)** Acknowledges a point before introducing disagreement",
             commonErrors: ["Reading it as full agreement."],
             examinerNote: "C1 for (b).",
           },
@@ -457,28 +776,95 @@ export const lesson21: Lesson = {
           stem: "Read the discussion and complete the tasks.",
           parts: [
             { label: "a", prompt: "State the discussion question.", marks: 1 },
-            { label: "b", prompt: "Give two reasons Student A supports part-time work.", marks: 2 },
-            { label: "c", prompt: "What qualified position does Student B take?", marks: 2 },
-            { label: "d", prompt: "Write a 60-80 word synthesis of the discussion.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Give two reasons Student A supports part-time work.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What qualified position does Student B take?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a 60-80 word synthesis of the discussion.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Discussion synthesis", statement: "Identify positions, qualifications and clarifying moves." },
+              {
+                kind: "skill",
+                name: "Discussion synthesis",
+                statement:
+                  "Identify positions, qualifications and clarifying moves.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — whether students should work part-time in term time.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — reason 1: builds responsibility.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — reason 2: builds financial awareness.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — accepts benefit but warns about study time and stress.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — implies balance or limits are needed.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion B: Reading — synthesis captures support, caution and call for balance.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — formal register and cohesion.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — accurate and within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — whether students should work part-time in term time.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — reason 1: builds responsibility.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — reason 2: builds financial awareness.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — accepts benefit but warns about study time and stress.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — implies balance or limits are needed.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — synthesis captures support, caution and call for balance.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — formal register and cohesion.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — accurate and within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) part-time work in term time (b) responsibility; financial awareness (c) benefits but balance needed (d) accurate synthesis.",
+            finalAnswer:
+              "(a) part-time work in term time (b) responsibility; financial awareness (c) benefits but balance needed (d) accurate synthesis.",
             commonErrors: ["Saying the discussion reached no conclusion."],
-            examinerNote: "(d) should capture the shared concern about balance.",
+            examinerNote:
+              "(d) should capture the shared concern about balance.",
           },
         },
         {
@@ -496,7 +882,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It uses slang effectively" },
-              { id: "b", text: "It balances honesty about uncertainty with a stated position" },
+              {
+                id: "b",
+                text: "It balances honesty about uncertainty with a stated position",
+              },
               { id: "c", text: "It criticises the questioner" },
               { id: "d", text: "It avoids giving any view" },
             ],
@@ -504,13 +893,27 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Honest qualification", statement: "Admitting what is unknown while stating a view models intellectual honesty." },
+              {
+                kind: "skill",
+                name: "Honest qualification",
+                statement:
+                  "Admitting what is unknown while stating a view models intellectual honesty.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'need to check' admits limits; 'initial view' still contributes.", working: "honest+position", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'need to check' admits limits; 'initial view' still contributes.",
+                working: "honest+position",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(b)** It balances honesty about uncertainty with a stated position",
-            commonErrors: ["Thinking admitting uncertainty weakens the response."],
+            finalAnswer:
+              "**(b)** It balances honesty about uncertainty with a stated position",
+            commonErrors: [
+              "Thinking admitting uncertainty weakens the response.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -519,7 +922,8 @@ export const lesson21: Lesson = {
     {
       id: "mla5-u2-structured-presentation",
       title: "Structured presentations and panel contributions",
-      skill: "Plan and deliver structured academic presentations with clear thesis, evidence, transitions and response to questions.",
+      skill:
+        "Plan and deliver structured academic presentations with clear thesis, evidence, transitions and response to questions.",
       lesson: {
         sections: [
           {
@@ -536,12 +940,21 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Presentation structure", statement: "Hook -> Thesis -> Points + evidence -> Qualification -> Conclusion" },
-          { name: "Question response", statement: "Restate -> Answer -> Qualify -> Invite follow-up" },
+          {
+            name: "Presentation structure",
+            statement:
+              "Hook -> Thesis -> Points + evidence -> Qualification -> Conclusion",
+          },
+          {
+            name: "Question response",
+            statement: "Restate -> Answer -> Qualify -> Invite follow-up",
+          },
         ],
         workedExample: {
-          problem: "Presentation thesis: 'Uniforms can reduce inequality but may limit expression.' How should it be developed?",
-          solution: "Point 1: cost/equality benefit. Point 2: identity/expression cost. Qualification: depends on policy design. Conclusion: balanced approach.",
+          problem:
+            "Presentation thesis: 'Uniforms can reduce inequality but may limit expression.' How should it be developed?",
+          solution:
+            "Point 1: cost/equality benefit. Point 2: identity/expression cost. Qualification: depends on policy design. Conclusion: balanced approach.",
         },
       },
       questions: [
@@ -562,10 +975,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Thesis", statement: "The central argument stated clearly and early." },
+              {
+                kind: "convention",
+                name: "Thesis",
+                statement: "The central argument stated clearly and early.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — thesis = central argument early.", working: "thesis", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — thesis = central argument early.",
+                working: "thesis",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** State the central argument clearly and early",
             commonErrors: ["Confusing thesis with topic announcement."],
@@ -586,14 +1009,34 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation structure", statement: "Thesis plus supporting points must be clear." },
+              {
+                kind: "skill",
+                name: "Presentation structure",
+                statement: "Thesis plus supporting points must be clear.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — thesis: financial literacy should be compulsory.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — supporting point 1: practical life skills.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — supporting point 2: reduces debt risk / supports independence.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — thesis: financial literacy should be compulsory.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — supporting point 1: practical life skills.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — supporting point 2: reduces debt risk / supports independence.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Thesis: compulsory financial literacy; points: practical skills, debt risk, independence.",
+            finalAnswer:
+              "Thesis: compulsory financial literacy; points: practical skills, debt risk, independence.",
             commonErrors: ["Listing the opening context as the thesis."],
             examinerNote: "Must distinguish thesis from supporting points.",
           },
@@ -612,17 +1055,46 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Handling challenges", statement: "Acknowledge example, clarify claim and distinguish categories." },
+              {
+                kind: "skill",
+                name: "Handling challenges",
+                statement:
+                  "Acknowledge example, clarify claim and distinguish categories.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — acknowledges question as important rather than dismissing it.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — clarifies original claim: passive scrolling during class.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — distinguishes active purposeful use from passive use.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — response is respectful and logically precise.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — acknowledges question as important rather than dismissing it.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — clarifies original claim: passive scrolling during class.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — distinguishes active purposeful use from passive use.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — response is respectful and logically precise.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "The presenter handles it well by acknowledging the example, narrowing the claim and distinguishing use types.",
-            commonErrors: ["Defending the original claim without recognising valid counterexample."],
-            examinerNote: "Must evaluate handling quality, not just answer correctness.",
+            finalAnswer:
+              "The presenter handles it well by acknowledging the example, narrowing the claim and distinguishing use types.",
+            commonErrors: [
+              "Defending the original claim without recognising valid counterexample.",
+            ],
+            examinerNote:
+              "Must evaluate handling quality, not just answer correctness.",
           },
         },
         {
@@ -638,27 +1110,93 @@ export const lesson21: Lesson = {
           stem: "Plan and write your presentation notes and answer one likely question.",
           parts: [
             { label: "a", prompt: "Write a one-sentence thesis.", marks: 1 },
-            { label: "b", prompt: "Write an opening sentence that contextualises the issue.", marks: 1 },
-            { label: "c", prompt: "Write two supporting points with brief evidence.", marks: 3 },
-            { label: "d", prompt: "Write a response to the question: 'What evidence is missing?'", marks: 3 },
+            {
+              label: "b",
+              prompt:
+                "Write an opening sentence that contextualises the issue.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Write two supporting points with brief evidence.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a response to the question: 'What evidence is missing?'",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation planning", statement: "Thesis, context, evidence and honest limitation." },
+              {
+                kind: "skill",
+                name: "Presentation planning",
+                statement: "Thesis, context, evidence and honest limitation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — thesis is clear and arguable.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — opening gives relevant context.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — point 1 with evidence.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — point 2 with evidence.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — accurate language and structure.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — identifies missing engagement/wellbeing data.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion C: Speaking — acknowledges limitation without undermining thesis.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — formal, precise response.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — thesis is clear and arguable.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — opening gives relevant context.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — point 1 with evidence.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — point 2 with evidence.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — accurate language and structure.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — identifies missing engagement/wellbeing data.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — acknowledges limitation without undermining thesis.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion D: Writing — formal, precise response.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) thesis (b) context (c) two evidenced points (d) limitation response.",
-            commonErrors: ["Claiming complete evidence despite missing engagement data."],
+            finalAnswer:
+              "(a) thesis (b) context (c) two evidenced points (d) limitation response.",
+            commonErrors: [
+              "Claiming complete evidence despite missing engagement data.",
+            ],
             examinerNote: "(d) should model intellectual honesty.",
           },
         },
@@ -672,19 +1210,34 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "To give the conclusion" },
               { id: "b", text: "To list all the evidence" },
-              { id: "c", text: "To capture attention and introduce the context" },
+              {
+                id: "c",
+                text: "To capture attention and introduce the context",
+              },
               { id: "d", text: "To apologise for the topic" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation architecture", statement: "Hook/context opens the presentation before the thesis." },
+              {
+                kind: "convention",
+                name: "Presentation architecture",
+                statement:
+                  "Hook/context opens the presentation before the thesis.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — the hook engages and frames context.", working: "hook", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — the hook engages and frames context.",
+                working: "hook",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(c)** To capture attention and introduce the context",
+            finalAnswer:
+              "**(c)** To capture attention and introduce the context",
             commonErrors: ["Confusing the hook with the conclusion."],
             examinerNote: "C1 for (b).",
           },
@@ -700,18 +1253,33 @@ export const lesson21: Lesson = {
               { id: "a", text: "A topic is spoken; a thesis is written" },
               { id: "b", text: "A thesis is always longer" },
               { id: "c", text: "There is no difference" },
-              { id: "d", text: "A topic names the subject; a thesis makes an arguable claim" },
+              {
+                id: "d",
+                text: "A topic names the subject; a thesis makes an arguable claim",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis", statement: "An arguable claim that the presentation will defend." },
+              {
+                kind: "definition",
+                name: "Thesis",
+                statement:
+                  "An arguable claim that the presentation will defend.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — topic = subject; thesis = arguable position.", working: "claim", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — topic = subject; thesis = arguable position.",
+                working: "claim",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(d)** A topic names the subject; a thesis makes an arguable claim",
+            finalAnswer:
+              "**(d)** A topic names the subject; a thesis makes an arguable claim",
             commonErrors: ["Treating the thesis as a topic label."],
             examinerNote: "C1 for (b).",
           },
@@ -739,10 +1307,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation architecture", statement: "Hook -> Thesis -> Points + evidence -> Qualification -> Conclusion." },
+              {
+                kind: "skill",
+                name: "Presentation architecture",
+                statement:
+                  "Hook -> Thesis -> Points + evidence -> Qualification -> Conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — qualification ('it depends on...') is absent.", working: "qualification", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — qualification ('it depends on...') is absent.",
+                working: "qualification",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** An explicit qualification of the claim",
             commonErrors: ["Missing that qualification is a distinct element."],
@@ -766,13 +1345,25 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Structure counting", statement: "Count each planned element accurately." },
+              {
+                kind: "skill",
+                name: "Structure counting",
+                statement: "Count each planned element accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — count the listed elements: context, thesis, supporting points, evidence, qualification, conclusion = 6.", working: "6", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — count the listed elements: context, thesis, supporting points, evidence, qualification, conclusion = 6.",
+                working: "6",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "6",
-            commonErrors: ["Forgetting the qualification or counting 'two' as a separate number."],
+            commonErrors: [
+              "Forgetting the qualification or counting 'two' as a separate number.",
+            ],
             examinerNote: "Accept 6; count each listed element once.",
           },
         },
@@ -784,14 +1375,35 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation sequencing", statement: "Hook -> Thesis -> Evidence -> Qualification -> Conclusion." },
+              {
+                kind: "skill",
+                name: "Presentation sequencing",
+                statement:
+                  "Hook -> Thesis -> Evidence -> Qualification -> Conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — hook opens the presentation.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — thesis then evidence then qualification follow.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — conclusion closes the sequence.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — hook opens the presentation.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — thesis then evidence then qualification follow.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion closes the sequence.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Hook -> Thesis -> Supporting evidence -> Qualification -> Conclusion",
+            finalAnswer:
+              "Hook -> Thesis -> Supporting evidence -> Qualification -> Conclusion",
             commonErrors: ["Placing the conclusion before the qualification."],
             examinerNote: "Full sequence must be correct.",
           },
@@ -819,10 +1431,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Question handling", statement: "Restate/acknowledge -> answer -> qualify -> invite follow-up." },
+              {
+                kind: "skill",
+                name: "Question handling",
+                statement:
+                  "Restate/acknowledge -> answer -> qualify -> invite follow-up.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'important point' acknowledges; 'my response is' answers; 'though I would need to check' qualifies.", working: "ack-answer-qualify", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'important point' acknowledges; 'my response is' answers; 'though I would need to check' qualifies.",
+                working: "ack-answer-qualify",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Acknowledge, answer, qualify",
             commonErrors: ["Missing the qualification move."],
@@ -843,15 +1466,41 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Structured argument", statement: "Clear signposts, two-sided points and a qualified conclusion." },
+              {
+                kind: "skill",
+                name: "Structured argument",
+                statement:
+                  "Clear signposts, two-sided points and a qualified conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — signposts: 'My first point', 'My second point'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — two benefits identified: cost equality and trend pressure.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — counter-point: uniforms can limit self-expression.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — conclusion is qualified: design matters more than the uniform.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — signposts: 'My first point', 'My second point'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — two benefits identified: cost equality and trend pressure.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — counter-point: uniforms can limit self-expression.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — conclusion is qualified: design matters more than the uniform.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Well-structured: signposted points, acknowledged cost, conditional conclusion about design.",
+            finalAnswer:
+              "Well-structured: signposted points, acknowledged cost, conditional conclusion about design.",
             commonErrors: ["Missing the qualification in the conclusion."],
             examinerNote: "Must identify structure and the qualified ending.",
           },
@@ -876,11 +1525,26 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Signpost counting", statement: "'First point', 'second point' and 'to conclude' are signposts." },
+              {
+                kind: "skill",
+                name: "Signpost counting",
+                statement:
+                  "'First point', 'second point' and 'to conclude' are signposts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'first point', 'leads to my second point', 'to conclude' = 3 signposts.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — cost and identity = 2 signposted points.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'first point', 'leads to my second point', 'to conclude' = 3 signposts.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — cost and identity = 2 signposted points.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "3 signposts; 2 points.",
             commonErrors: ["Counting 'both' as a signpost."],
@@ -904,10 +1568,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Qualified thesis", statement: "A thesis may contain a benefit and a condition." },
+              {
+                kind: "definition",
+                name: "Qualified thesis",
+                statement: "A thesis may contain a benefit and a condition.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — claim 1: homework can support learning; claim 2: effectiveness depends on design = 2.", working: "2", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — claim 1: homework can support learning; claim 2: effectiveness depends on design = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'but' as a claim."],
@@ -924,19 +1598,34 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "Read the slide aloud and move on" },
               { id: "b", text: "Skip the statistic entirely" },
-              { id: "c", text: "Explain what the statistic shows and why it matters" },
+              {
+                id: "c",
+                text: "Explain what the statistic shows and why it matters",
+              },
               { id: "d", text: "Assume everyone understands it" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence use", statement: "Statistics need interpretation and connection to the argument." },
+              {
+                kind: "skill",
+                name: "Evidence use",
+                statement:
+                  "Statistics need interpretation and connection to the argument.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — evidence must be explained, not just displayed.", working: "interpret", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — evidence must be explained, not just displayed.",
+                working: "interpret",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(c)** Explain what the statistic shows and why it matters",
+            finalAnswer:
+              "**(c)** Explain what the statistic shows and why it matters",
             commonErrors: ["Letting the slide carry the argument."],
             examinerNote: "C1 for (b).",
           },
@@ -955,25 +1644,87 @@ export const lesson21: Lesson = {
           parts: [
             { label: "a", prompt: "State the presentation thesis.", marks: 1 },
             { label: "b", prompt: "List the two supporting points.", marks: 2 },
-            { label: "c", prompt: "Give the evidence and the qualification.", marks: 2 },
-            { label: "d", prompt: "Write a 60-80 word conclusion for the presentation.", marks: 3 },
+            {
+              label: "c",
+              prompt: "Give the evidence and the qualification.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a 60-80 word conclusion for the presentation.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation construction", statement: "Thesis, points, evidence, qualification and conclusion." },
+              {
+                kind: "skill",
+                name: "Presentation construction",
+                statement:
+                  "Thesis, points, evidence, qualification and conclusion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — sleep quality affects learning more than study time alone.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — point 1: memory consolidation during sleep.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — point 2: attention and mood effects of poor sleep.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — evidence: 30% better recall after adequate sleep.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — qualification: individual variation; correlation is not causation.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion C: Speaking — conclusion synthesises points and honours the qualification.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — clear, formal delivery language.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — accurate and within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — sleep quality affects learning more than study time alone.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — point 1: memory consolidation during sleep.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — point 2: attention and mood effects of poor sleep.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — evidence: 30% better recall after adequate sleep.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — qualification: individual variation; correlation is not causation.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — conclusion synthesises points and honours the qualification.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — clear, formal delivery language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — accurate and within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) sleep vs study time (b) memory consolidation; attention/mood (c) 30% recall; individual variation (d) synthesising conclusion.",
+            finalAnswer:
+              "(a) sleep vs study time (b) memory consolidation; attention/mood (c) 30% recall; individual variation (d) synthesising conclusion.",
             commonErrors: ["Ending with new evidence instead of synthesis."],
             examinerNote: "(d) must synthesise, not introduce new points.",
           },
@@ -995,18 +1746,33 @@ export const lesson21: Lesson = {
               { id: "a", text: "It avoids taking any position" },
               { id: "b", text: "It introduces a brand-new argument" },
               { id: "c", text: "It repeats the hook word for word" },
-              { id: "d", text: "It synthesises both sides into a qualified judgement" },
+              {
+                id: "d",
+                text: "It synthesises both sides into a qualified judgement",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conclusion function", statement: "A strong conclusion synthesises the argument rather than repeating it." },
+              {
+                kind: "skill",
+                name: "Conclusion function",
+                statement:
+                  "A strong conclusion synthesises the argument rather than repeating it.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — conclusion weighs benefit and cost, then gives a conditional judgement.", working: "synthesis", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion weighs benefit and cost, then gives a conditional judgement.",
+                working: "synthesis",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(d)** It synthesises both sides into a qualified judgement",
+            finalAnswer:
+              "**(d)** It synthesises both sides into a qualified judgement",
             commonErrors: ["Thinking repetition equals a good conclusion."],
             examinerNote: "C1 for (b).",
           },

@@ -1,4 +1,8 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  forcesFigure,
+} from "../figures.ts";
 
 export const lesson35: Lesson = {
   id: "s1-u3-lesson-3-5",
@@ -25,19 +29,27 @@ export const lesson35: Lesson = {
         sections: [
           {
             heading: "All motion knowledge",
+            figure: forcesFigure({forces:[{name:"push",direction:"right"},{name:"friction",direction:"left"},{name:"gravity",direction:"down"}],objectLabel:"object",caption:"All motion knowledge"}),
             body: "**Pushes** move things away, **pulls** move them toward us. Both **forces** can **start/stop/speed/slow/change direction** of motion. **Friction** slows things.",
           },
           {
             heading: "Put it together",
+            figure: forcesFigure({forces:[{name:"push",direction:"right"},{name:"pull",direction:"left"},{name:"gravity",direction:"down"}],objectLabel:"object",caption:"Put it together"}),
             body: "Identify pushes and pulls and describe their effects on motion.",
           },
         ],
         keyFormulas: [
-          { name: "Push/Pull", statement: "Push=away, Pull=toward; forces affect motion; friction slows." },
+          {
+            name: "Push/Pull",
+            statement:
+              "Push=away, Pull=toward; forces affect motion; friction slows.",
+          },
         ],
         workedExample: {
+          figure: forcesFigure({forces:[{name:"push",direction:"right"},{name:"pull",direction:"left"},{name:"gravity",direction:"down"}],objectLabel:"object",caption:"Worked example — Motion Review"}),
           problem: "Describe a push and a pull and their effects.",
-          solution: "Push ball away (starts motion); pull drawer toward (brings closer).",
+          solution:
+            "Push ball away (starts motion); pull drawer toward (brings closer).",
         },
       },
       questions: [
@@ -47,47 +59,45 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "Push/pull knowledge includes...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only names"
-                    },
-                    {
-                              "id": "b",
-                              "text": "identify forces + describe motion effects + friction"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only colors"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only size"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only names",
+              },
+              {
+                id: "b",
+                text: "identify forces + describe motion effects + friction",
+              },
+              {
+                id: "c",
+                text: "only colors",
+              },
+              {
+                id: "d",
+                text: "only size",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All motion topics."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All motion topics.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**all topics**",
-          "commonErrors": [
-                    "Lists one topic."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All motion topics.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All motion topics.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**all topics**",
+            commonErrors: ["Lists one topic."],
+          },
         },
         {
           id: "s1-u3-motion-review-q2",
@@ -95,51 +105,39 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "Push a toy and describe the force type and three effects on its motion.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "Push/Pull",
-                                                  "Force type + 3 effects."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "Push/Pull",
-                                                  "Force type + 3 effects."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Identifies force type.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Describes 3 effects.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Push away; started moving, sped up, stopped due to friction.'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [["skill", "Push/Pull", "Force type + 3 effects."]],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [["skill", "Push/Pull", "Force type + 3 effects."]],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Identifies force type.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Describes 3 effects.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Push away; started moving, sped up, stopped due to friction.'**",
+            ],
+          },
         },
         {
           id: "s1-u3-motion-review-q3",
@@ -147,287 +145,321 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "Friction makes things...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "move faster"
-                    },
-                    {
-                              "id": "b",
-                              "text": "slow down"
-                    },
-                    {
-                              "id": "c",
-                              "text": "fly"
-                    },
-                    {
-                              "id": "d",
-                              "text": "disappear"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "move faster",
+              },
+              {
+                id: "b",
+                text: "slow down",
+              },
+              {
+                id: "c",
+                text: "fly",
+              },
+              {
+                id: "d",
+                text: "disappear",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Friction slows motion."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Friction slows motion.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**slow down**",
-          "commonErrors": [
-                    "Thinks friction speeds up."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Friction slows motion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Friction slows motion.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**slow down**",
+            commonErrors: ["Thinks friction speeds up."],
+          },
         },
         {
           id: "s1-u3-motion-review-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Push\" mean?",
+          stem: 'What does the word "Push" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Force toward."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Force away."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Push or pull."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Movement."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Force toward.",
+              },
+              {
+                id: "b",
+                text: "Force away.",
+              },
+              {
+                id: "c",
+                text: "Push or pull.",
+              },
+              {
+                id: "d",
+                text: "Movement.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Push\" means Force away."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Push\" means Force away.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Push** = Force away.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Push" means Force away.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Push" means Force away.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Push** = Force away.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "s1-u3-motion-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Pull\" mean?",
+          stem: 'What does the word "Pull" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Push or pull."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Movement."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Slows motion."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Force toward."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Push or pull.",
+              },
+              {
+                id: "b",
+                text: "Movement.",
+              },
+              {
+                id: "c",
+                text: "Slows motion.",
+              },
+              {
+                id: "d",
+                text: "Force toward.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Pull\" means Force toward."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Pull\" means Force toward.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Pull** = Force toward.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Pull" means Force toward.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Pull" means Force toward.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Pull** = Force toward.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "s1-u3-motion-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Force\" mean?",
+          stem: 'What does the word "Force" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Movement."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Push or pull."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Slows motion."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Begin moving."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Movement.",
+              },
+              {
+                id: "b",
+                text: "Push or pull.",
+              },
+              {
+                id: "c",
+                text: "Slows motion.",
+              },
+              {
+                id: "d",
+                text: "Begin moving.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Force\" means Push or pull."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Force\" means Push or pull.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Force** = Push or pull.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Force" means Push or pull.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Force" means Push or pull.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Force** = Push or pull.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "s1-u3-motion-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Motion\" mean?",
+          stem: 'What does the word "Motion" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Slows motion."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Begin moving."
-                    },
-                    {
-                              "id": "c",
-                              "text": "End moving."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Movement."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Slows motion.",
+              },
+              {
+                id: "b",
+                text: "Begin moving.",
+              },
+              {
+                id: "c",
+                text: "End moving.",
+              },
+              {
+                id: "d",
+                text: "Movement.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Motion\" means Movement."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Motion\" means Movement.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Motion** = Movement.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Motion" means Movement.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Motion" means Movement.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Motion** = Movement.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "s1-u3-motion-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Friction\" mean?",
+          stem: 'What does the word "Friction" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Begin moving."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Slows motion."
-                    },
-                    {
-                              "id": "c",
-                              "text": "End moving."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Which way."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Begin moving.",
+              },
+              {
+                id: "b",
+                text: "Slows motion.",
+              },
+              {
+                id: "c",
+                text: "End moving.",
+              },
+              {
+                id: "d",
+                text: "Which way.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Friction\" means Slows motion."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Friction\" means Slows motion.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Friction** = Slows motion.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Friction" means Slows motion.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Friction" means Slows motion.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Friction** = Slows motion.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "s1-u3-motion-review-q9",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table lists the key vocabulary for \"Motion Review\". Using the meanings given in the table, (i) state the meaning of \"Push\"; and (ii) explain how \"Pull\" is relevant to Pushes and pulls review.",
+          figure: acctTable(["Term","Definition"],[["\"Push\"","\"Force away.\""],["\"Pull\"","\"Force toward.\""],["\"Force\"","\"Push or pull.\""],["\"Motion\"","\"Movement.\""],["\"Friction\"","\"Slows motion.\""],["\"Start\"","\"Begin moving.\""]],{title:"Motion Review",caption:"Key vocabulary for Motion Review"}),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Table terms",
+                statement: "Each term's meaning is given in the figure table.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Recall the definition of \"Push\" exactly as given in the table.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Apply the meaning of \"Push\" to explain its role in Pushes and pulls review.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Use the definition of \"Pull\" from the table to explain its relevance to Pushes and pulls review.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "\"Push\" and \"Pull\" defined and applied using the table.",
+            commonErrors: ["Answering from memory instead of using the table.","Confusing the two terms."],
+          },
         },
       ],
     },

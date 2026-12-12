@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { solidFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson91: Lesson = {
   id: "edpm5-u3-lesson-3-1",
@@ -31,6 +32,37 @@ export const lesson91: Lesson = {
           {
             heading: "Rectangle area",
             body: "Area = length × width in **square units**. 6 cm × 4 cm = 24 cm². For compound shapes, split into rectangles, find each area, add. An L-shape = two rectangles.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 8], y: [-1.8, 6.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [6, 0],
+                    [6, 4],
+                    [0, 4],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "segment", from: [1, 0], to: [1, 4] },
+                { t: "segment", from: [2, 0], to: [2, 4] },
+                { t: "segment", from: [3, 0], to: [3, 4] },
+                { t: "segment", from: [4, 0], to: [4, 4] },
+                { t: "segment", from: [5, 0], to: [5, 4] },
+                { t: "segment", from: [0, 1], to: [6, 1] },
+                { t: "segment", from: [0, 2], to: [6, 2] },
+                { t: "segment", from: [0, 3], to: [6, 3] },
+                { t: "label", at: [3, -0.7], text: "6 cm", offset: [0, 0] },
+                { t: "label", at: [-0.7, 2], text: "4 cm", offset: [0, 0] },
+                { t: "label", at: [3, 2], text: "24 cm²", offset: [0, 0] },
+              ],
+              caption:
+                "Each small square is $1\\ \\text{cm}^2$; $6 \\times 4 = 24$ squares.",
+            },
           },
           {
             heading: "From area to side",
@@ -44,6 +76,26 @@ export const lesson91: Lesson = {
         workedExample: {
           problem: "Find the area of a 9 m × 5 m rectangle.",
           solution: "9 × 5 = 45 m².",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 11], y: [-1.8, 7] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [9, 0],
+                  [9, 5],
+                  [0, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [4.5, -0.8], text: "9 m", offset: [0, 0] },
+              { t: "label", at: [-0.8, 2.5], text: "5 m", offset: [0, 0] },
+            ],
+          },
         },
       },
       questions: [
@@ -221,6 +273,71 @@ export const lesson91: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm5-u3-ar-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows an L-shaped floor plan with the dimensions labelled. What is its total area?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9.5], y: [-1.8, 8.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [8, 0],
+                  [8, 3],
+                  [5, 3],
+                  [5, 7],
+                  [0, 7],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [0, 3], to: [8, 3], dashed: true },
+              { t: "segment", from: [5, 0], to: [5, 7], dashed: true },
+              { t: "label", at: [4, -0.8], text: "8 m", offset: [0, 0] },
+              { t: "label", at: [8.6, 1.5], text: "3 m", offset: [0, 0] },
+              { t: "label", at: [-0.8, 5], text: "4 m", offset: [0, 0] },
+              { t: "label", at: [2.5, 5], text: "5 m", offset: [0, 0] },
+            ],
+            caption: "Split the L into two rectangles.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Area", answer: 44, tolerance: 0, unit: "m²" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Compound area",
+                statement:
+                  "Bottom rectangle 8 × 3 = 24; left rectangle 5 × 4 = 20; total 44 m².",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Split at the dashed lines: 8 × 3 = 24 m² and 5 × 4 = 20 m².",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "24 + 20 = 44 m².",
+                working: "24 + 20 = 44",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "44 m²",
+            commonErrors: [
+              "Using 8 × 7 for the bottom part or double-counting the 5 × 3 overlap.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -236,6 +353,11 @@ export const lesson91: Lesson = {
           {
             heading: "Volume formula",
             body: "For a cuboid: **V = length × width × height**. A 4 cm × 3 cm × 2 cm box: V = 4 × 3 × 2 = 24 cm³. Think: area of base (4×3=12) × height (2) = 24.",
+            figure: solidFigure({
+              shape: "cuboid",
+              dims: { w: "4 cm", d: "3 cm", h: "2 cm" },
+              caption: "$V = 4 \\times 3 \\times 2 = 24\\ \\text{cm}^3$",
+            }),
           },
         ],
         keyFormulas: [
@@ -245,6 +367,10 @@ export const lesson91: Lesson = {
         workedExample: {
           problem: "Find the volume of a 5 cm × 4 cm × 3 cm box.",
           solution: "5 × 4 × 3 = 60 cm³.",
+          figure: solidFigure({
+            shape: "cuboid",
+            dims: { w: "5 cm", d: "4 cm", h: "3 cm" },
+          }),
         },
       },
       questions: [
@@ -426,6 +552,46 @@ export const lesson91: Lesson = {
             ],
             finalAnswer: "60 000 cm³; 60 litres; 60 bottles",
             commonErrors: ["Forgetting 1 litre = 1000 cm³ conversion."],
+          },
+        },
+        {
+          id: "edpm5-u3-vol-q5",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The diagram shows a cuboid with its dimensions labelled. What is its volume?",
+          figure: solidFigure({
+            shape: "cuboid",
+            dims: { w: "6 cm", d: "4 cm", h: "3 cm" },
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Volume", answer: 72, tolerance: 0, unit: "cm³" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Volume",
+                statement: "$V = 6 \\times 4 \\times 3 = 72\\ \\text{cm}^3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Multiply the three labelled dimensions: 6 × 4 × 3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "6 × 4 = 24; 24 × 3 = 72 cm³.",
+                working: "24 × 3 = 72",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "72 cm³",
+            commonErrors: [
+              "Adding the dimensions or forgetting the cubic unit.",
+            ],
           },
         },
       ],

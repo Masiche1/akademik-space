@@ -10,6 +10,7 @@ export const unit8: Unit = {
   id: "m5-u8",
   code: "8",
   title: "Grade 5 Math Review",
-  description: "Review all Grade 5 math topics: place value, operations, fractions, decimals, measurement, geometry and data.",
+  description:
+    "Review all Grade 5 math topics: place value, operations, fractions, decimals, measurement, geometry and data.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85, lesson86],
 };

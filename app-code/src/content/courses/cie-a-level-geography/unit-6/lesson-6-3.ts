@@ -322,7 +322,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Amount of food produced and imported nationally" },
+              {
+                id: "a",
+                text: "Amount of food produced and imported nationally",
+              },
               { id: "b", text: "Consistency of supply over time" },
               { id: "c", text: "Ability of households to afford food" },
               { id: "d", text: "Nutrition quality of diets" },
@@ -430,7 +433,11 @@ export const lesson63: Lesson = {
             ],
             steps: [
               { reasoning: "Arguments for.", marks: 1, markCode: "M" },
-              { reasoning: "Arguments against/limits.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Arguments against/limits.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Examples.", marks: 1, markCode: "A" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, geo, graphFigure } from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "phys11-u1-lesson-1-1",
@@ -53,10 +54,46 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "Scalars and vectors of motion",
+            figure: acctTable(
+              ["Quantity", "Type", "Needs a direction?"],
+              [
+                ["Distance", "scalar", "no"],
+                ["Speed", "scalar", "no"],
+                ["Displacement", "vector", "yes"],
+                ["Velocity", "vector", "yes"],
+                ["Acceleration", "vector", "yes"],
+              ],
+              {
+                caption:
+                  "Vectors carry both magnitude and direction; scalars carry magnitude only.",
+              },
+            ),
             body: "**Distance** and **speed** are scalars: they have size only. **Displacement** and **velocity** are vectors: they have size and direction. In one dimension, direction is shown by a sign (for example, right is $+$ and left is $-$).\n\nAverage velocity is $v = \\frac{\\Delta x}{\\Delta t}$, where $\\Delta x = x_f - x_i$. Average speed is total distance divided by total time. If an object returns to its start, its displacement and average velocity are zero even though it traveled a long way.\n\nAcceleration is $a = \\frac{\\Delta v}{\\Delta t} = \\frac{v_f - v_i}{\\Delta t}$. A negative acceleration means the acceleration points in the negative direction; the object speeds up or slows down depending on the sign of its velocity.",
           },
           {
             heading: "Reading graphs",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 14],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [4, 12],
+                    [10, 12],
+                    [12, 0],
+                  ],
+                  color: "#2563eb",
+                  label: "v–t",
+                },
+              ],
+              points: [
+                { at: [4, 12], label: "gradient = a" },
+              ],
+              caption:
+                "On a v–t graph the **slope** is acceleration and the **area** under the line is displacement.",
+            }),
             body: "On a **position-time graph**, the slope is velocity. A straight sloped line means constant velocity, a horizontal line means at rest, and a negative slope means moving in the negative direction.\n\nOn a **velocity-time graph**, the slope is acceleration and the **area between the line and the time axis** is displacement. Area above the axis counts as positive displacement and area below counts as negative. Split complicated shapes into rectangles and triangles.",
           },
         ],
@@ -78,6 +115,27 @@ export const lesson11: Lesson = {
         workedExample: {
           problem:
             "A cart moves along a track. Its velocity increases uniformly from $0$ to $6.0\\ \\text{m/s}$ in $3.0\\ \\text{s}$. Find its acceleration and its displacement in this time.",
+          figure: graphFigure({
+            x: [0, 4],
+            y: [0, 7],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [3, 6],
+                ],
+                color: "#2563eb",
+                label: "v–t",
+              },
+            ],
+            points: [
+              { at: [0, 0], label: "u = 0" },
+              { at: [3, 6], label: "v = 6.0 m/s" },
+            ],
+            caption:
+              "Area under the v–t line (triangle) gives the displacement.",
+          }),
           solution:
             "Acceleration: $a = \\frac{6.0 - 0}{3.0} = 2.0\\ \\text{m/s}^2$. The velocity-time graph is a straight line from the origin, so the area is a triangle: $\\Delta x = \\frac{1}{2}(3.0)(6.0) = 9.0\\ \\text{m}$.",
         },
@@ -129,6 +187,26 @@ export const lesson11: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A car traveling in a straight line speeds up from $8.0\\ \\text{m/s}$ to $20.0\\ \\text{m/s}$ in $6.0\\ \\text{s}$. Calculate the car's average acceleration.",
+          figure: graphFigure({
+            x: [0, 7],
+            y: [0, 25],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 8],
+                  [6, 20],
+                ],
+                color: "#2563eb",
+                label: "v–t",
+              },
+            ],
+            points: [
+              { at: [0, 8], label: "8.0 m/s" },
+              { at: [6, 20], label: "20.0 m/s" },
+            ],
+            caption: "Velocity–time graph for the car.",
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -178,6 +256,29 @@ export const lesson11: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A train moves along a straight track. Its velocity-time graph has three sections:\n\n- From $t = 0$ to $4.0\\ \\text{s}$, the velocity rises uniformly from $0$ to $12\\ \\text{m/s}$.\n- From $t = 4.0\\ \\text{s}$ to $10.0\\ \\text{s}$, the velocity is constant at $12\\ \\text{m/s}$.\n- From $t = 10.0\\ \\text{s}$ to $12.0\\ \\text{s}$, the velocity falls uniformly from $12\\ \\text{m/s}$ to $0$.\n\nCalculate the total displacement of the train.",
+          figure: graphFigure({
+            x: [0, 13],
+            y: [0, 14],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [4, 12],
+                  [10, 12],
+                  [12, 0],
+                ],
+                color: "#2563eb",
+                label: "v–t",
+              },
+            ],
+            points: [
+              { at: [0, 0], label: "0" },
+              { at: [4, 12], label: "12 m/s" },
+            ],
+            caption:
+              "Velocity–time graph for the train: find the displacement from the areas.",
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -247,6 +348,27 @@ export const lesson11: Lesson = {
           difficulty: "challenge",
           totalMarks: 8,
           stem: "A cyclist rides along a straight road. Her position-time graph has three straight sections: from $t = 0$ to $10\\ \\text{s}$ the position rises from $0$ to $+30\\ \\text{m}$; from $10\\ \\text{s}$ to $20\\ \\text{s}$ the position stays at $+30\\ \\text{m}$; from $20\\ \\text{s}$ to $30\\ \\text{s}$ the position falls back to $0$.",
+          figure: graphFigure({
+            x: [0, 32],
+            y: [-2, 32],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [10, 30],
+                  [20, 30],
+                  [30, 0],
+                ],
+                color: "#2563eb",
+                label: "x–t",
+              },
+            ],
+            points: [
+              { at: [10, 30], label: "+30 m" },
+            ],
+            caption: "Position–time graph for the cyclist.",
+          }),
           parts: [
             {
               label: "a",

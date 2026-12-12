@@ -48,6 +48,52 @@ export const lesson51: Lesson = {
           {
             heading: "Speed and direction",
             body: "The speed is the magnitude $|\\mathbf{v}|=\\sqrt{\\dot{x}^2+\\dot{y}^2}$. The direction can be given as a bearing, a compass direction, or the angle $\\theta=\\arctan\\frac{\\dot{y}}{\\dot{x}}$ measured from the positive $x$-direction (adjust for the quadrant).",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 6.5], y: [-1.5, 5] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [4, 3],
+                  label: "$\\mathbf{v}$",
+                  labelOffset: [0.6, 1.4],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [4, 0],
+                  label: "$4\\mathbf{i}$",
+                  labelOffset: [2, -0.7],
+                },
+                {
+                  t: "segment",
+                  from: [4, 0],
+                  to: [4, 3],
+                  label: "$3\\mathbf{j}$",
+                  labelOffset: [0.9, 1.5],
+                },
+                { t: "point", at: [4, 3], label: "P", labelOffset: [0.3, 0.4] },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "O",
+                  labelOffset: [-0.5, -0.5],
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [1.5, 0],
+                  to: [4, 3],
+                  radius: 1.1,
+                  label: "$\\theta$",
+                },
+              ],
+              caption:
+                "$\\mathbf{v}=4\\mathbf{i}+3\\mathbf{j}$: speed $=\\sqrt{16+9}=5$, direction $\\theta=\\arctan\\frac34$.",
+            },
           },
           {
             heading: "When the particle is instantaneously at rest",
@@ -74,6 +120,25 @@ export const lesson51: Lesson = {
             "A particle has position $\\mathbf{r}=t^2\\mathbf{i}+(3t-2)\\mathbf{j}$. Find its velocity and speed at $t=2$.",
           solution:
             "$\\mathbf{v}=2t\\mathbf{i}+3\\mathbf{j}$, so at $t=2$, $\\mathbf{v}=4\\mathbf{i}+3\\mathbf{j}$ and speed $=\\sqrt{16+9}=5$ m/s.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 6.5], y: [-1.5, 5] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [4, 3],
+                label: "$\\mathbf{v}(2)$",
+                labelOffset: [0.6, 1.4],
+              },
+              { t: "point", at: [4, 3], label: "tip", labelOffset: [0.3, 0.4] },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [-0.5, -0.5] },
+            ],
+            caption:
+              "At $t=2$ the velocity vector is $4\\mathbf{i}+3\\mathbf{j}$ — a $3$-$4$-$5$ triangle.",
+          },
         },
       },
       questions: [
@@ -329,6 +394,91 @@ export const lesson51: Lesson = {
               "In (b) accept $\\sqrt{148}$ or $2\\sqrt{37}$ or $12.2$; in (c) the acceleration is constant so its magnitude is time-independent.",
           },
         },
+        {
+          id: "edial-maths-u5-vec-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows the velocity vector of a particle at an instant, drawn on a coordinate grid. Find the speed of the particle and the angle its direction makes with the positive $x$-direction.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-1.5, 5] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [3, 4],
+                arrow: true,
+                label: "$\\mathbf{v}$",
+                labelOffset: [0.5, 1.2],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [3, 0],
+                label: "$3$",
+                labelOffset: [1.4, -0.6],
+              },
+              {
+                t: "segment",
+                from: [3, 0],
+                to: [3, 4],
+                label: "$4$",
+                labelOffset: [0.8, 1.6],
+              },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [-0.5, -0.5] },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [1.6, 0],
+                to: [3, 4],
+                radius: 1.2,
+                label: "$\\theta$",
+              },
+            ],
+            caption: "Read the components from the grid, then use Pythagoras.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Vector magnitude",
+                statement:
+                  "$|\\mathbf{v}|=\\sqrt{v_x^2+v_y^2}$; direction $\\theta=\\arctan\\frac{v_y}{v_x}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the diagram $\\mathbf{v}=3\\mathbf{i}+4\\mathbf{j}$.",
+                working: "v=(3,4)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Speed $=\\sqrt{3^2+4^2}=5$ m/s.",
+                working: "5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Direction $\\theta=\\arctan\\frac43\\approx53.1^\\circ$ from the positive $x$-direction.",
+                working: "53.1^\\circ",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Speed $5$ m/s; direction $\\approx53.1^\\circ$ above the positive $x$-direction",
+            commonErrors: [
+              "Using $3+4=7$ for the speed.",
+              "Reporting the angle from the $y$-axis instead of the $x$-axis.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -345,6 +495,24 @@ export const lesson51: Lesson = {
           {
             heading: "Motion graphs",
             body: "On a **velocity–time** graph: gradient $=$ acceleration, area under the graph $=$ displacement. On a **displacement–time** graph: gradient $=$ velocity, and a stationary point (zero gradient) means the particle is momentarily at rest. On an **acceleration–time** graph: area $=$ change in velocity.",
+            figure: {
+              kind: "graph",
+              x: [-0.5, 4.5],
+              y: [-4, 12],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 3, b: -12, c: 9 },
+                  label: "$v=3t^2-12t+9$",
+                },
+              ],
+              points: [
+                { at: [1, 0], label: "at rest" },
+                { at: [3, 0], label: "" },
+              ],
+              caption:
+                "The particle is at rest where the $v$–$t$ graph crosses the $t$-axis; signed area gives displacement.",
+            },
           },
           {
             heading: "Free fall",
@@ -368,6 +536,24 @@ export const lesson51: Lesson = {
             "A stone is projected vertically upwards at $15$ m/s. Find the maximum height reached ($g=9.8$).",
           solution:
             "At the top $v=0$. Use $v^2=u^2+2as$: $0=225+2(-9.8)s$, so $s=\\frac{225}{19.6}\\approx11.5$ m.",
+          figure: {
+            kind: "graph",
+            x: [-0.3, 3.5],
+            y: [-2, 18],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -9.8, b: 15 },
+                label: "$v=15-9.8t$",
+              },
+            ],
+            points: [
+              { at: [0, 15], label: "$(0,15)$" },
+              { at: [1.53, 0], label: "top" },
+            ],
+            caption:
+              "The velocity falls linearly; the shaded triangle's area is the maximum height $\\approx11.5$ m.",
+          },
         },
       },
       questions: [
@@ -608,6 +794,73 @@ export const lesson51: Lesson = {
             ],
             examinerNote:
               "In (c) displacement $=\\int_0^4 v\\,dt=4$ m even though the particle travels further — distance would be larger.",
+          },
+        },
+        {
+          id: "edial-maths-u5-kin-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The velocity–time graph shows a particle moving in a straight line. Find the displacement of the particle during the 6 seconds shown.",
+          figure: {
+            kind: "graph",
+            x: [-0.5, 6.5],
+            y: [-1, 12],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 4],
+                  [2, 10],
+                  [4, 10],
+                  [6, 4],
+                ],
+                label: "$v$ (m/s)",
+              },
+            ],
+            points: [
+              { at: [0, 4], label: "$(0,4)$" },
+              { at: [6, 4], label: "$(6,4)$" },
+            ],
+            caption:
+              "Displacement equals the (signed) area under a $v$–$t$ graph.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Graph rules",
+                statement:
+                  "On a $v$–$t$ graph, area under the graph $=$ displacement.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Split into a trapezium ($0\\le t\\le2$) and shapes for $2\\le t\\le6$: area $=\\frac{4+10}{2}\\times2+10\\times2+\\frac{10+4}{2}\\times2$.",
+                working: "14+20+14",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Alternatively one trapezium: $\\frac{4+10}{2}\\times2+10\\times2+\\frac{10+4}{2}\\times2=48$ m$^2$ in $v$–$t$ units = metres.",
+                working: "48",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "State the displacement $48$ m (velocity is positive throughout, so distance equals displacement).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$48$ m",
+            commonErrors: [
+              "Using the average of the endpoints over the whole 6 s instead of splitting at $t=2$ and $t=4$.",
+              "Reporting the area as distance without checking the sign of $v$.",
+            ],
           },
         },
       ],

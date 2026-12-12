@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "m9-u1",
   code: "1",
   title: "Linear Equations and Inequalities",
-  description: "Solve multi-step equations, rewrite formulas, and solve and graph linear inequalities.",
+  description:
+    "Solve multi-step equations, rewrite formulas, and solve and graph linear inequalities.",
   lessons: [lesson11, lesson12, lesson13],
 };

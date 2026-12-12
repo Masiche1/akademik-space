@@ -344,7 +344,8 @@ export const lesson102: Lesson = {
             ],
             steps: [
               {
-                reasoning: "No author, date or evidence fails reliability checks.",
+                reasoning:
+                  "No author, date or evidence fails reliability checks.",
                 marks: 1,
                 markCode: "M",
               },
@@ -456,17 +457,20 @@ export const lesson102: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Response options must cover all reasonable answers.",
+                reasoning:
+                  "Response options must cover all reasonable answers.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Question must actually measure the intended variable.",
+                reasoning:
+                  "Question must actually measure the intended variable.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Clear wording + full options + measures the right thing",
+            finalAnswer:
+              "Clear wording + full options + measures the right thing",
           },
         },
         {
@@ -487,12 +491,14 @@ export const lesson102: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Articles are checked by experts before publication.",
+                reasoning:
+                  "Articles are checked by experts before publication.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "They cite evidence and named, credentialled authors.",
+                reasoning:
+                  "They cite evidence and named, credentialled authors.",
                 marks: 1,
                 markCode: "M",
               },
@@ -518,22 +524,26 @@ export const lesson102: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Surveys give breadth and representativeness; interviews give depth.",
+                reasoning:
+                  "Surveys give breadth and representativeness; interviews give depth.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Surveys risk superficial answers; interviews risk small biased samples.",
+                reasoning:
+                  "Surveys risk superficial answers; interviews risk small biased samples.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Surveys suit measuring attitudes at scale; interviews suit exploring reasons.",
+                reasoning:
+                  "Surveys suit measuring attitudes at scale; interviews suit exploring reasons.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Best approach combines both to triangulate findings.",
+                reasoning:
+                  "Best approach combines both to triangulate findings.",
                 marks: 1,
                 markCode: "A",
               },
@@ -604,12 +614,14 @@ export const lesson102: Lesson = {
             ],
             steps: [
               {
-                reasoning: "e.g. named authors with credentials and publication dates.",
+                reasoning:
+                  "e.g. named authors with credentials and publication dates.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. links to reputable sources or a reputable organisation.",
+                reasoning:
+                  "e.g. links to reputable sources or a reputable organisation.",
                 marks: 1,
                 markCode: "M",
               },
@@ -680,32 +692,38 @@ export const lesson102: Lesson = {
             ],
             steps: [
               {
-                reasoning: "TikTok is opinion-heavy, unverified and algorithm-biased.",
+                reasoning:
+                  "TikTok is opinion-heavy, unverified and algorithm-biased.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Claims cannot be corroborated against independent sources.",
+                reasoning:
+                  "Claims cannot be corroborated against independent sources.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Use reputable sources: regulators, NGOs, peer-reviewed studies.",
+                reasoning:
+                  "Use reputable sources: regulators, NGOs, peer-reviewed studies.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Add primary data such as a short survey or interviews.",
+                reasoning:
+                  "Add primary data such as a short survey or interviews.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Acknowledge remaining limitations honestly in the project.",
+                reasoning:
+                  "Acknowledge remaining limitations honestly in the project.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Weak single-source approach; replace with reputable + corroborated + primary data",
+            finalAnswer:
+              "Weak single-source approach; replace with reputable + corroborated + primary data",
           },
         },
       ],

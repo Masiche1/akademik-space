@@ -43,10 +43,52 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Power models: log-log",
+            figure: {
+              kind: "graph",
+              x: [-1, 3],
+              y: [-1, 8],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [1, 3],
+                    [2, 5],
+                    [3, 7],
+                  ],
+                  label: "$\\ln y=b\\ln x+\\ln a$",
+                },
+              ],
+              caption:
+                "A straight line on a log-log plot means a power model; gradient $=b$, intercept $=\\ln a$.",
+            },
             body: "Take natural logarithms of $y=ax^b$: $\\ln y=\\ln a+b\\ln x$. Plotting $\\ln y$ against $\\ln x$ gives a straight line with gradient $b$ and vertical intercept $\\ln a$. So $a=e^{\\text{intercept}}$. Square-root, area and inverse-square laws are power models.",
           },
           {
             heading: "Exponential models: semi-log",
+            figure: {
+              kind: "graph",
+              x: [-1, 7],
+              y: [-1, 8],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [2, 3],
+                    [4, 5],
+                    [6, 7],
+                  ],
+                  label: "$\\ln y=(\\ln a)x+\\ln k$",
+                },
+              ],
+              caption:
+                "A straight line on a semi-log plot means an exponential model; gradient $=\\ln a$, intercept $=\\ln k$.",
+            },
             body: "Take natural logarithms of $y=ka^x$: $\\ln y=\\ln k+(\\ln a)x$. Plotting $\\ln y$ against $x$ gives a straight line with gradient $\\ln a$ and intercept $\\ln k$. So $a=e^{\\text{gradient}}$ and $k=e^{\\text{intercept}}$. A quick test: if $\\ln y$ against $x$ is straight the data is exponential, and if $\\ln y$ against $\\ln x$ is straight the data is a power law.",
           },
         ],
@@ -64,6 +106,26 @@ export const lesson23: Lesson = {
           problem:
             "A plot of $\\ln y$ against $\\ln x$ has gradient 3 and intercept $\\ln 2$. Find the model.",
           solution: "$\\ln y=3\\ln x+\\ln2=\\ln(2x^3)$, so $y=2x^3$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 2],
+            y: [-1, 8],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0.69],
+                  [1, 3.69],
+                  [2, 6.69],
+                ],
+                label: "$\\ln y=3\\ln x+\\ln 2$",
+              },
+            ],
+            caption:
+              "Gradient $3$ gives $b=3$; intercept $\\ln 2$ gives $a=2$.",
+          },
         },
       },
       questions: [
@@ -1119,6 +1181,125 @@ export const lesson23: Lesson = {
               "Any consistent logarithm base is acceptable; values of $\\ln$ may be replaced by $\\log_{10}$ consistently.",
           },
         },
+        {
+          id: "aihl-u2-linearize-q18",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The graph shows a straight line for $\\ln y$ against $\\ln x$ for data following $y=ax^b$. Use the graph to find the value of $b$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 3],
+            y: [-1, 8],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 1],
+                  [1, 3],
+                  [2, 5],
+                  [3, 7],
+                ],
+                label: "best-fit line",
+              },
+            ],
+          },
+          response: { type: "numeric", parts: [{ label: "$b$", answer: 2 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Power model linearization",
+                statement: "$y=ax^b\\Rightarrow\\ln y=b\\ln x+\\ln a$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The gradient of the line is $b$; from the graph the line rises 2 units in $\\ln y$ for each 1 unit in $\\ln x$.",
+                working: "b=\\frac{7-1}{3-0}=2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Verify with a second pair of points.",
+                working: "\\frac{5-3}{2-1}=2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State $b$.",
+                working: "b=2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$b=2$",
+            commonErrors: [
+              "Reading the intercept $1$ (which is $\\ln a$) instead of the gradient.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u2-linearize-q19",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The graph shows a straight line for $\\ln y$ against $x$ for data following $y=ka^x$. Use the graph to find $a$, giving your answer to 3 significant figures.",
+          figure: {
+            kind: "graph",
+            x: [-1, 7],
+            y: [-1, 8],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0.5],
+                  [2, 2.5],
+                  [4, 4.5],
+                  [6, 6.5],
+                ],
+                label: "best-fit line",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$a$", answer: 2.72, tolerance: 0.005 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Exponential model linearization",
+                statement: "$y=ka^x\\Rightarrow\\ln y=(\\ln a)x+\\ln k$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The gradient of the line is $\\ln a$; the line rises 1 unit in $\\ln y$ for each unit of $x$.",
+                working: "\\ln a=\\frac{6.5-0.5}{6-0}=1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Exponentiate: $a=e^1=e\\approx2.72$.",
+                working: "a=e\\approx2.72",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$a\\approx2.72$",
+            commonErrors: [
+              "Using the intercept as $\\ln a$ instead of the gradient.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1130,10 +1311,50 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "The coefficient of determination",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Comparing models",
+                  columns: ["Model", "$R^2$"],
+                  rows: [
+                    ["Linear", "$0.98$"],
+                    ["Quadratic", "$0.995$"],
+                    ["Exponential", "$0.90$"],
+                  ],
+                },
+              ],
+              caption:
+                "$R^2$ lies between 0 and 1; values nearer 1 mean the model explains more of the variation.",
+            },
             body: "$R^2=1-\\frac{SS_{\\text{res}}}{SS_{\\text{tot}}}$, where $SS_{\\text{res}}=\\sum(y-\\hat y)^2$ and $SS_{\\text{tot}}=\\sum(y-\\bar y)^2$. It lies between 0 and 1 for a regression with an intercept; a value near 1 means the model explains most of the variation. For linear regression $R^2=r^2$, the square of Pearson's coefficient. GDCs report $R^2$ for many regression types.",
           },
           {
             heading: "Residuals and judgement",
+            figure: {
+              kind: "graph",
+              x: [0, 7],
+              y: [-1, 1],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, -0.5],
+                    [1, -0.3],
+                    [2, -0.1],
+                    [3, 0],
+                    [4, -0.1],
+                    [5, -0.3],
+                    [6, -0.5],
+                  ],
+                  label: "residuals",
+                },
+              ],
+              caption:
+                "This U-shaped pattern is not random — the model has the wrong shape even if $R^2$ is high.",
+            },
             body: "A high $R^2$ alone does not prove that a model is correct. Plot or list the residuals: they should scatter randomly around zero. A pattern, such as positive then negative then positive, shows that the model has the wrong shape. Also think about context and about extrapolation, which can be unreliable far outside the data.",
           },
         ],
@@ -2176,6 +2397,133 @@ export const lesson23: Lesson = {
             ],
             examinerNote:
               "Accept either consistent sign convention for residuals if applied throughout.",
+          },
+        },
+        {
+          id: "aihl-u2-choose-models-r2-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 1,
+          stem: "The table shows $R^2$ values for three candidate models fitted to the same data. Which model should be preferred?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Model comparison",
+                columns: ["Model", "$R^2$"],
+                rows: [
+                  ["Linear", "$0.91$"],
+                  ["Quadratic", "$0.87$"],
+                  ["Exponential", "$0.99$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Linear" },
+              { id: "b", text: "Quadratic" },
+              { id: "c", text: "Exponential" },
+              { id: "d", text: "They are equally good" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Coefficient of determination",
+                statement:
+                  "A higher $R^2$ (closer to 1) means the model explains more of the variation in $y$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Compare the $R^2$ values: $0.99>0.91>0.87$, so the exponential model fits best.",
+                working: "R^2=0.99\\text{ is largest}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Exponential",
+            commonErrors: ["Choosing the simplest model regardless of fit."],
+          },
+        },
+        {
+          id: "aihl-u2-choose-models-r2-q19",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The graph shows the residuals of a fitted model plotted against $x$. What does the pattern indicate about the model?",
+          figure: {
+            kind: "graph",
+            x: [0, 7],
+            y: [-1, 1],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, -0.5],
+                  [1, -0.3],
+                  [2, -0.1],
+                  [3, 0],
+                  [4, -0.1],
+                  [5, -0.3],
+                  [6, -0.5],
+                ],
+                label: "residuals",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "The residuals are random, so the model is appropriate",
+              },
+              {
+                id: "b",
+                text: "The residuals show a systematic pattern, so the model has the wrong shape",
+              },
+              { id: "c", text: "The model over-predicts everywhere" },
+              { id: "d", text: "$R^2$ must be negative" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Residual diagnosis",
+                statement:
+                  "Residuals should scatter randomly around zero; a pattern indicates the model has the wrong shape.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The residuals form a U-shape rather than scattering randomly — they are systematically negative away from the centre.",
+                working: "\\text{systematic pattern}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A patterned residual plot means the model is inappropriate even if $R^2$ looks high.",
+                working: "\\text{wrong shape}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** The model has the wrong shape",
+            commonErrors: [
+              "Judging a model only by $R^2$ without inspecting residuals.",
+            ],
           },
         },
       ],

@@ -62,6 +62,19 @@ export const lesson92: Lesson = {
           problem:
             "Find probability of rolling a number greater than 4 on a fair die.",
           solution: "$P = \\frac{2}{6} = \\frac{1}{3}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Die outcomes",
+                columns: ["Outcome", "1", "2", "3", "4", "5", "6"],
+                rows: [
+                  ["Greater than 4?", "No", "No", "No", "No", "Yes", "Yes"],
+                ],
+              },
+            ],
+            caption: "$2$ of $6$ outcomes are favorable.",
+          },
         },
       },
       questions: [
@@ -258,6 +271,112 @@ export const lesson92: Lesson = {
             commonErrors: ["In (a), not recognizing prime numbers."],
           },
         },
+        {
+          id: "m8-u9-basic-probability-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the marbles in a bag. According to the table, what is the probability of drawing a blue marble at random?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Marbles in a bag",
+                columns: ["Color", "Count"],
+                rows: [
+                  ["Red", "4"],
+                  ["Blue", "6"],
+                  ["Green", "2"],
+                  ["Total", "12"],
+                ],
+              },
+            ],
+            caption: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Basic probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$P(\\text{blue}) = \\frac{6}{12} = 0.5$.",
+                working: "\\frac{6}{12} = 0.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "0.5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.5$ (or $\\frac{1}{2}$)",
+            commonErrors: ["Using $6$ as the total instead of $12$."],
+          },
+        },
+        {
+          id: "m8-u9-basic-probability-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the six faces of a fair die. According to the table, what is the probability of NOT rolling a $6$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Die faces",
+                columns: ["Face", "1", "2", "3", "4", "5", "6"],
+                rows: [["Is it 6?", "No", "No", "No", "No", "No", "Yes"]],
+              },
+            ],
+            caption: "Use the complement: $P(E') = 1 - P(E)$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{1}{6}$" },
+              { id: "b", text: "$\\frac{5}{6}$" },
+              { id: "c", text: "$\\frac{1}{2}$" },
+              { id: "d", text: "$1$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Complement",
+                statement: "$P(E') = 1 - P(E)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$P(\\text{not } 6) = \\frac{5}{6}$, or $1 - \\frac{1}{6} = \\frac{5}{6}$.",
+                evidence: "5/6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                evidence: "5/6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** $\\frac{5}{6}$",
+            commonErrors: [
+              "Answering $\\frac{1}{6}$, which is $P(6)$ not its complement.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -298,6 +417,18 @@ export const lesson92: Lesson = {
           problem: "Find probability of rolling even OR rolling 5 on a die.",
           solution:
             "$P(\\text{even}) = \\frac{1}{2}$, $P(5) = \\frac{1}{6}$, mutually exclusive → $P = \\frac{1}{2} + \\frac{1}{6} = \\frac{2}{3}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Die outcomes",
+                columns: ["Outcome", "1", "2", "3", "4", "5", "6"],
+                rows: [["Even or 5?", "No", "Yes", "No", "Yes", "Yes", "Yes"]],
+              },
+            ],
+            caption:
+              "$4$ of $6$ outcomes are favorable: $\\frac{4}{6} = \\frac{2}{3}$.",
+          },
         },
       },
       questions: [
@@ -500,6 +631,123 @@ export const lesson92: Lesson = {
             commonErrors: ["In (a), not recognizing overlap."],
           },
         },
+        {
+          id: "m8-u9-compound-probability-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows all outcomes of flipping two coins. According to the table, what is the probability of getting at least one head?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two coin flips",
+                columns: ["Outcome 1", "Outcome 2", "At least one head?"],
+                rows: [
+                  ["Heads", "Heads", "Yes"],
+                  ["Heads", "Tails", "Yes"],
+                  ["Tails", "Heads", "Yes"],
+                  ["Tails", "Tails", "No"],
+                ],
+              },
+            ],
+            caption: "$3$ of $4$ equally likely outcomes are favorable.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.75 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Basic probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Three outcomes (HH, HT, TH) have at least one head: $\\frac{3}{4} = 0.75$.",
+                working: "\\frac{3}{4} = 0.75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "0.75",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.75$ (or $\\frac{3}{4}$)",
+            commonErrors: ["Counting only HH and forgetting HT and TH."],
+          },
+        },
+        {
+          id: "m8-u9-compound-probability-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows all outcomes of flipping two coins. According to the table, which event has probability $\\frac{1}{2}$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two coin flips",
+                columns: ["Outcome 1", "Outcome 2", "Exactly one head?"],
+                rows: [
+                  ["Heads", "Heads", "No"],
+                  ["Heads", "Tails", "Yes"],
+                  ["Tails", "Heads", "Yes"],
+                  ["Tails", "Tails", "No"],
+                ],
+              },
+            ],
+            caption: "Each outcome has probability $\\frac{1}{4}$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Getting two heads" },
+              { id: "b", text: "Getting exactly one head" },
+              { id: "c", text: "Getting at least one head" },
+              { id: "d", text: "Getting two tails" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Basic probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Exactly one head occurs for HT and TH: $\\frac{2}{4} = \\frac{1}{2}$.",
+                evidence: "exactly one head",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check others: two heads $= \\frac{1}{4}$, at least one head $= \\frac{3}{4}$, two tails $= \\frac{1}{4}$.",
+                evidence: "verify",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the event.",
+                evidence: "exactly one head",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Getting exactly one head",
+            commonErrors: ["Confusing 'exactly one' with 'at least one'."],
+          },
+        },
       ],
     },
     {
@@ -539,6 +787,20 @@ export const lesson92: Lesson = {
           problem:
             "A raffle has 100 tickets, one winner gets $\\$500$. What is expected value per ticket?",
           solution: "$EV = \\frac{1}{100}(500) = \\$5$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Raffle outcomes",
+                columns: ["Outcome", "Prize", "Probability"],
+                rows: [
+                  ["Win", "$500", "$\\frac{1}{100}$"],
+                  ["Lose", "$0", "$\\frac{99}{100}$"],
+                ],
+              },
+            ],
+            caption: "$EV = \\frac{1}{100}(500) + \\frac{99}{100}(0) = \\$5$.",
+          },
         },
       },
       questions: [
@@ -747,6 +1009,127 @@ export const lesson92: Lesson = {
             finalAnswer:
               "(a) Not fair (b) $\\$1$ (c) $\\$100$ (d) Entertainment/hope",
             commonErrors: ["In (a), not comparing EV to cost."],
+          },
+        },
+        {
+          id: "m8-u9-probability-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the outcomes of a game. According to the table, what is the expected value of one play?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Game outcomes",
+                columns: ["Outcome", "Prize", "Probability"],
+                rows: [
+                  ["Win", "$30", "$\\frac{1}{5}$"],
+                  ["Lose", "$0", "$\\frac{4}{5}$"],
+                ],
+              },
+            ],
+            caption: "$EV = \\frac{1}{5}(30) + \\frac{4}{5}(0)$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "EV ($)", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement: "$EV = \\sum P(x_i) \\cdot x_i$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$EV = \\frac{1}{5}(30) + \\frac{4}{5}(0) = 6 + 0 = \\$6$.",
+                working: "6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$6$",
+            commonErrors: [
+              "Forgetting to weight the prize by its probability.",
+            ],
+          },
+        },
+        {
+          id: "m8-u9-probability-applications-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows the outcomes of a game that costs $\\$5$ to play. According to the table, is the game fair for the player?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Game outcomes",
+                columns: ["Outcome", "Prize", "Probability"],
+                rows: [
+                  ["Win", "$30", "$\\frac{1}{5}$"],
+                  ["Lose", "$0", "$\\frac{4}{5}$"],
+                ],
+              },
+            ],
+            caption: "Compare EV with the $\\$5$ cost.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Yes, because EV $= \\$6 > \\$5$" },
+              { id: "b", text: "No, because EV $= \\$6 > \\$5$" },
+              { id: "c", text: "Yes, because the prize is $\\$30$" },
+              { id: "d", text: "Cannot determine" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement: "$EV = \\sum P(x_i) \\cdot x_i$.",
+              },
+              {
+                kind: "skill",
+                name: "Fair game",
+                statement: "A game is fair when EV equals the cost.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$EV = \\frac{1}{5}(30) = \\$6$.",
+                evidence: "6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The game is favorable (more than fair) because $EV = \\$6$ exceeds the $\\$5$ cost.",
+                evidence: "favorable",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State conclusion.",
+                evidence: "yes",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** Yes — EV $= \\$6$ exceeds the $\\$5$ cost",
+            commonErrors: [
+              "Comparing the prize to cost instead of EV to cost.",
+            ],
           },
         },
       ],

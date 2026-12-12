@@ -265,7 +265,10 @@ export const lesson53: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Linear progression from traditional to modern" },
+              {
+                id: "a",
+                text: "Linear progression from traditional to modern",
+              },
               { id: "b", text: "Identical for all countries" },
               { id: "c", text: "A structural hierarchy imposed by the West" },
               { id: "d", text: "Impossible without revolution" },
@@ -404,7 +407,10 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "State-run economies" },
               { id: "b", text: "Cultural isolation" },
-              { id: "c", text: "Structural adjustment and free-market policies" },
+              {
+                id: "c",
+                text: "Structural adjustment and free-market policies",
+              },
               { id: "d", text: "Protectionist tariffs" },
             ],
             correctChoiceId: "c",
@@ -653,7 +659,8 @@ export const lesson53: Lesson = {
             },
             {
               label: "d",
-              prompt: "Evaluate the impact of globalisation on developing countries.",
+              prompt:
+                "Evaluate the impact of globalisation on developing countries.",
               marks: 3,
             },
           ],
@@ -722,7 +729,8 @@ export const lesson53: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "(a) definition (b) modernisation (c) theories (d) evaluation",
+            finalAnswer:
+              "(a) definition (b) modernisation (c) theories (d) evaluation",
           },
         },
       ],

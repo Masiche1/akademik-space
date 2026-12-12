@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Algebra, Angles and Problem Solving",
   description:
     "Year 4 extension: introduction to algebra with equations and sequences, types of angles, shape properties, perimeter and area, money, time and multi-step problem solving.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

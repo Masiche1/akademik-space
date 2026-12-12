@@ -26,6 +26,26 @@ export const lesson25: Lesson = {
           {
             heading: "All multiplication skills",
             body: "Multiply using **facts**, **arrays**, **skip counting**, **break-apart** and **distributive** strategies. Be **fluent** — fast and accurate.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Multiplication strategies",
+                  columns: ["Strategy", "Example", "Answer"],
+                  rows: [
+                    ["Skip count", "$8 \\times 7$", "56"],
+                    [
+                      "Break apart",
+                      "$6 \\times 14 = 6 \\times 10 + 6 \\times 4$",
+                      "84",
+                    ],
+                    ["Known facts", "$7 \\times 8$", "56"],
+                    ["Commutative", "$6 \\times 9 = 9 \\times 6$", "54"],
+                  ],
+                },
+              ],
+              caption: "Choose the strategy that fits the problem.",
+            },
           },
           {
             heading: "Put it together",
@@ -33,11 +53,28 @@ export const lesson25: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Multiply review", statement: "Facts + strategies + fluency = all skills." },
+          {
+            name: "Multiply review",
+            statement: "Facts + strategies + fluency = all skills.",
+          },
         ],
         workedExample: {
-          problem: "Solve $8 \\times 7$ and $6 \\times 14$ using different strategies.",
+          problem:
+            "Solve $8 \\times 7$ and $6 \\times 14$ using different strategies.",
           solution: "56 and 84 — using facts and break-apart.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two problems, two strategies",
+                columns: ["Problem", "Strategy", "Answer"],
+                rows: [
+                  ["$8 \\times 7$", "Known fact / skip count", "56"],
+                  ["$6 \\times 14$", "Break apart: $60 + 24$", "84"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -47,47 +84,45 @@ export const lesson25: Lesson = {
           totalMarks: 1,
           stem: "Multiplication skills include...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only facts"
-                    },
-                    {
-                              "id": "b",
-                              "text": "facts, arrays, strategies, fluency"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only arrays"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only strategies"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only facts",
+              },
+              {
+                id: "b",
+                text: "facts, arrays, strategies, fluency",
+              },
+              {
+                id: "c",
+                text: "only arrays",
+              },
+              {
+                id: "d",
+                text: "only strategies",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All multiplication skills."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All multiplication skills.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**all skills**",
-          "commonErrors": [
-                    "Lists one skill."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All multiplication skills.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All multiplication skills.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**all skills**",
+            commonErrors: ["Lists one skill."],
+          },
         },
         {
           id: "m3-u2-multiply-review-q2",
@@ -95,51 +130,37 @@ export const lesson25: Lesson = {
           totalMarks: 1,
           stem: "Solve $7 \\times 8$, $9 \\times 6$, and $8 \\times 15$. Show strategy for at least one.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "All multiply",
-                                                  "Facts + strategies."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "All multiply",
-                                                  "Facts + strategies."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Solves all three.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    },
-                    {
-                              "reasoning": "Shows strategy.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    }
-          ],
-          "commonErrors": [
-                    "**56, 54, 120**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [["skill", "All multiply", "Facts + strategies."]],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [["skill", "All multiply", "Facts + strategies."]],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Solves all three.",
+                marks: 1,
+                markCode: "M1",
+              },
+              {
+                reasoning: "Shows strategy.",
+                marks: 1,
+                markCode: "M1",
+              },
+            ],
+            commonErrors: ["**56, 54, 120**"],
+          },
         },
         {
           id: "m3-u2-multiply-review-q3",
@@ -147,287 +168,969 @@ export const lesson25: Lesson = {
           totalMarks: 1,
           stem: "$12 \\times 3$ can be solved by...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "12 + 3"
-                    },
-                    {
-                              "id": "b",
-                              "text": "10 x 3 + 2 x 3 = 36"
-                    },
-                    {
-                              "id": "c",
-                              "text": "12 x 3 = 15"
-                    },
-                    {
-                              "id": "d",
-                              "text": "3 x 12 = 36 only"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "12 + 3",
+              },
+              {
+                id: "b",
+                text: "10 x 3 + 2 x 3 = 36",
+              },
+              {
+                id: "c",
+                text: "12 x 3 = 15",
+              },
+              {
+                id: "d",
+                text: "3 x 12 = 36 only",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Break apart: 30 + 6 = 36."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Break apart: 30 + 6 = 36.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "break apart",
-          "commonErrors": [
-                    "Wrong method."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Break apart: 30 + 6 = 36.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Break apart: 30 + 6 = 36.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "break apart",
+            commonErrors: ["Wrong method."],
+          },
         },
         {
           id: "m3-u2-multiply-review-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Multiply\" mean?",
+          stem: 'What does the word "Multiply" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Multiplication equation."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Repeated addition."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Answer."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Rows and columns."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Multiplication equation.",
+              },
+              {
+                id: "b",
+                text: "Repeated addition.",
+              },
+              {
+                id: "c",
+                text: "Answer.",
+              },
+              {
+                id: "d",
+                text: "Rows and columns.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Multiply\" means Repeated addition."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Multiply\" means Repeated addition.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Multiply** = Repeated addition.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Multiply" means Repeated addition.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Multiply" means Repeated addition.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Multiply** = Repeated addition.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u2-multiply-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Fact\" mean?",
+          stem: 'What does the word "Fact" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Answer."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Rows and columns."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Multiplication equation."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Answer.",
+              },
+              {
+                id: "b",
+                text: "Rows and columns.",
+              },
+              {
+                id: "c",
+                text: "Way to solve.",
+              },
+              {
+                id: "d",
+                text: "Multiplication equation.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Fact\" means Multiplication equation."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Fact\" means Multiplication equation.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Fact** = Multiplication equation.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Fact" means Multiplication equation.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Fact" means Multiplication equation.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Fact** = Multiplication equation.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u2-multiply-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Product\" mean?",
+          stem: 'What does the word "Product" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Rows and columns."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Answer."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Order doesn't matter."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Rows and columns.",
+              },
+              {
+                id: "b",
+                text: "Answer.",
+              },
+              {
+                id: "c",
+                text: "Way to solve.",
+              },
+              {
+                id: "d",
+                text: "Order doesn't matter.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Product\" means Answer."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Product\" means Answer.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Product** = Answer.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Product" means Answer.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Product" means Answer.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Product** = Answer.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u2-multiply-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Array\" mean?",
+          stem: 'What does the word "Array" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Order doesn't matter."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Split into parts."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Rows and columns."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Way to solve.",
+              },
+              {
+                id: "b",
+                text: "Order doesn't matter.",
+              },
+              {
+                id: "c",
+                text: "Split into parts.",
+              },
+              {
+                id: "d",
+                text: "Rows and columns.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Array\" means Rows and columns."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Array\" means Rows and columns.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Array** = Rows and columns.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Array" means Rows and columns.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Array" means Rows and columns.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Array** = Rows and columns.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u2-multiply-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Strategy\" mean?",
+          stem: 'What does the word "Strategy" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Order doesn't matter."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Split into parts."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Fast recall."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Order doesn't matter.",
+              },
+              {
+                id: "b",
+                text: "Way to solve.",
+              },
+              {
+                id: "c",
+                text: "Split into parts.",
+              },
+              {
+                id: "d",
+                text: "Fast recall.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Strategy\" means Way to solve."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Strategy\" means Way to solve.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Strategy** = Way to solve.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Strategy" means Way to solve.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Strategy" means Way to solve.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Strategy** = Way to solve.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m3-u2-multiply-review-qf1",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows four calculations. One answer is wrong. Which one?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Calculations",
+                columns: ["Calculation", "Answer"],
+                rows: [
+                  ["$7 \\times 9$", "63"],
+                  ["$8 \\times 6$", "48"],
+                  ["$12 \\times 5$", "50"],
+                  ["$4 \\times 11$", "44"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$7 \\times 9$" },
+              { id: "b", text: "$8 \\times 6$" },
+              { id: "c", text: "$12 \\times 5$" },
+              { id: "d", text: "$4 \\times 11$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Checking calculations",
+                statement:
+                  "Check each product by skip counting or a known fact.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$12 \\times 5 = 60$, not 50 — this answer is wrong. The others check out: 63, 48, 44.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $12 \\times 5$",
+            commonErrors: ["Assuming $12 \\times 5 = 50$ without checking."],
+          },
+        },
+        {
+          id: "m3-u2-multiply-review-qf2",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The array shows 9 rows of 6 counters. How many counters are there?",
+          figure: {
+            kind: "labeled",
+            view: { width: 302, height: 388 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "9 rows", at: [8, 192], anchor: "middle" },
+              { text: "6 columns", at: [156, 370], anchor: "middle" },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters", answer: 54 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Array model",
+                statement: "Rows $\\times$ columns = total.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$9 \\times 6 = 54$ (or $6 \\times 9$).",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "There are 54 counters.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "54",
+            commonErrors: ["Adding 9 + 6 or counting only part of the array."],
+          },
         },
       ],
     },

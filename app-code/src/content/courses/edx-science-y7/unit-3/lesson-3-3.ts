@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  circuitFigure,
+  compareTables,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "esc7-u3-lesson-3-3",
@@ -36,10 +43,38 @@ export const lesson33: Lesson = {
           {
             heading: "Circuit basics",
             body: "**Closed circuit**: complete loop — current flows; **open circuit**: gap — no current. **Series**: one path — same current everywhere, components share voltage. **Parallel**: multiple paths — same voltage across each, current splits.\n\n**Components**: cell/battery (source), wire (conductor), switch (control), bulb (uses energy → light), resistor (limits current), ammeter (measures current — in series), voltmeter (measures voltage — in parallel).",
+            figure: circuitFigure({
+              caption:
+                "A complete loop lets charge flow from the cell through the bulb and back.",
+            }),
           },
           {
             heading: "Current, voltage, resistance",
             body: "**Current (I)**: charge flow rate (amperes). **Voltage (V)**: energy per charge (volts) — 'push'. **Resistance (R)**: opposition to flow (ohms). **Ohm's law**: V = IR — voltage = current × resistance.\n\nIncreasing voltage increases current; increasing resistance decreases current. Series resistance adds up; parallel resistance decreases. Power = VI (watts) — energy transfer rate.",
+            figure: compareTables(
+              {
+                title: "Series circuit",
+                columns: ["Quantity", "Behaviour"],
+                rows: [
+                  ["Current", "Same through every component"],
+                  ["Voltage", "Shared between components"],
+                  ["Resistance", "Total resistance increases"],
+                ],
+              },
+              {
+                title: "Parallel circuit",
+                columns: ["Quantity", "Behaviour"],
+                rows: [
+                  ["Current", "Splits between branches"],
+                  ["Voltage", "Same across each branch"],
+                  ["Resistance", "Total resistance decreases"],
+                ],
+              },
+              {
+                caption:
+                  "Series and parallel arrangements change how current and voltage are shared.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -57,6 +92,18 @@ export const lesson33: Lesson = {
           problem:
             "A 6V battery drives 0.5A through a resistor. Calculate resistance.",
           solution: "R = V/I = 6/0.5 = 12 Ω.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Voltage", "6 V"],
+              ["Current", "0.5 A"],
+              ["Resistance", "$R = V/I = 6/0.5 = 12\\,\\Omega$"],
+            ],
+            {
+              title: "Using Ohm's law",
+              caption: "Resistance = voltage ÷ current.",
+            },
+          ),
         },
       },
       questions: [
@@ -242,10 +289,52 @@ export const lesson33: Lesson = {
           {
             heading: "Electrical safety",
             body: "**Hazards**: electric shock (current through body), fires (overheating), burns. **Protection**: **fuse** (melts when current too high — breaks circuit), **circuit breaker** (trips on overload/short circuit), **earth wire** (diverts fault current to ground — prevents shock), **insulation** (plastic coating prevents contact).\n\n**Mains electricity**: ~230V AC in UK — dangerous. Safety rules: never touch bare wires, don't overload sockets, keep water away from electrics, use RCDs for outdoor use. Double insulation on some appliances = no earth wire needed.",
+            figure: processFigure(
+              [
+                {
+                  title: "Fault occurs",
+                  subtitle: "Overload or damaged insulation",
+                  icon: "zap",
+                },
+                {
+                  title: "Device responds",
+                  subtitle: "Fuse melts or breaker trips",
+                  icon: "repeat",
+                },
+                {
+                  title: "Circuit stops",
+                  subtitle: "Current cannot continue",
+                  icon: "x-circle",
+                },
+                {
+                  title: "Person protected",
+                  subtitle: "Shock and fire risk reduced",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Safety devices detect dangerous current and break the circuit.",
+              },
+            ),
           },
           {
             heading: "Electrical uses",
             body: "**Power** = rate of energy transfer (watts). **Energy** = power × time (kWh for billing). Appliances convert electrical → other forms: kettle = thermal, fan = kinetic, bulb = light+heat.\n\n**Efficiency** = useful output ÷ total input × 100%. LED bulbs ~90% efficient vs old filament ~10% (rest = heat). Choosing efficient appliances saves money and reduces environmental impact.",
+            figure: acctTable(
+              ["Appliance", "Electrical energy becomes", "Useful output"],
+              [
+                ["Kettle", "Thermal energy", "Heated water"],
+                ["Fan", "Kinetic energy", "Moving air"],
+                ["LED bulb", "Light + heat", "Light"],
+                ["Phone charger", "Chemical energy", "Charged battery"],
+              ],
+              {
+                title: "Energy transfers in appliances",
+                caption:
+                  "Efficiency is the useful output as a percentage of the total energy input.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -259,6 +348,18 @@ export const lesson33: Lesson = {
           problem: "A 100W bulb runs for 10 hours. Calculate energy used.",
           solution:
             "100W × 10h = 1 kWh (kilowatt-hour) — the unit on electricity bills.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Power", "100 W = 0.1 kW"],
+              ["Time", "10 h"],
+              ["Energy", "$0.1 \\times 10 = 1$ kWh"],
+            ],
+            {
+              title: "Energy used by a bulb",
+              caption: "Energy = power × time; bills use kilowatt-hours.",
+            },
+          ),
         },
       },
       questions: [
@@ -441,6 +542,102 @@ export const lesson33: Lesson = {
             finalAnswer:
               "(a) 5kW (b) exceeds rating → overheating → fire (c) separate sockets, check rating",
             commonErrors: ["No rating context.", "No fire mechanism."],
+          },
+        },
+        {
+          id: "esc7-u3-safety-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows the cumulative electrical energy used by an LED bulb and an old filament bulb over 10 hours. Use the graph to answer the questions.",
+          figure: graphFigure({
+            x: [-1, 11],
+            y: [-0.05, 0.7],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [5, 0.045],
+                  [10, 0.09],
+                ],
+                label: "LED bulb (9 W)",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [5, 0.3],
+                  [10, 0.6],
+                ],
+                label: "Filament bulb (60 W)",
+              },
+            ],
+            caption:
+              "Cumulative energy in kWh against time in hours — the filament bulb uses far more energy.",
+          }),
+          parts: [
+            { label: "a", prompt: "Read the LED energy used after 10 h.", marks: 1 },
+            {
+              label: "b",
+              prompt: "Read the filament bulb energy used after 10 h.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Calculate the extra energy used by the filament bulb.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Electricity costs $0.20 per kWh. Calculate the money saved by using the LED bulb for 10 h.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading energy graphs",
+                statement:
+                  "Read cumulative kWh values; energy = power × time.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "LED line ends at 0.09 kWh after 10 h.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Filament line ends at 0.60 kWh after 10 h.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Extra energy = 0.60 − 0.09 = 0.51 kWh.",
+                working: "0.60-0.09 = 0.51",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Saving = 0.51 × $0.20 = $0.102 per 10 h.",
+                working: "0.51\\times0.20 = 0.102",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "(a) 0.09 kWh (b) 0.60 kWh (c) 0.51 kWh (d) $0.102 saved",
+            commonErrors: [
+              "Reading the power in watts instead of cumulative kWh.",
+              "Forgetting to multiply the energy difference by the price.",
+            ],
           },
         },
       ],

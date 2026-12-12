@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { fractionBarFigure, measureFigure } from "../figures.ts";
 
 export const exam22: Lesson = {
   id: "edpm1-u2-exam2",
@@ -342,6 +343,77 @@ export const exam22: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u2-x2-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows a pencil measured with cubes. How many cubes long is the pencil?",
+          figure: measureFigure([6], {
+            unit: "cube",
+            labels: ["pencil"],
+            caption: "Count the cubes end to end.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Cubes", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Non-standard measure",
+                statement: "Length = number of same-size units end to end.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the cubes in the figure: 6.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "6 cubes",
+          },
+        },
+        {
+          id: "edpm1-u2-x2-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 8 equal parts and 4 parts are shaded. What fraction of the bar is shaded?",
+          figure: fractionBarFigure({
+            parts: 8,
+            shaded: 4,
+            caption: "8 equal parts; 4 are shaded.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A half" },
+              { id: "b", text: "A quarter" },
+              { id: "c", text: "Three quarters" },
+              { id: "d", text: "One whole" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction of a shape",
+                statement: "4 shaded of 8 equal parts = half the bar.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "4 of 8 equal parts is half — the shaded and unshaded parts are the same size.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** A half",
           },
         },
       ],

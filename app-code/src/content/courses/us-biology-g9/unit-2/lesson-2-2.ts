@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "bio9-u2-lesson-2-2",
@@ -49,14 +55,42 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Three stages of aerobic respiration",
+            figure: processFigure(
+              [
+                { title: "Glycolysis", subtitle: "Cytoplasm · net 2 ATP, no O2 needed", icon: "zap" },
+                { title: "Krebs cycle", subtitle: "Mitochondrial matrix · 2 ATP + NADH/FADH2", icon: "repeat" },
+                { title: "Electron transport chain", subtitle: "Inner membrane · most ATP; O2 is final acceptor", icon: "atom" },
+              ],
+              { caption: "The three stages of aerobic respiration" },
+            ),
             body: "Cells release the energy stored in glucose in three stages.\n\n1. **Glycolysis** (cytoplasm): one glucose (6 carbons) is split into two pyruvate molecules. There is a net gain of **2 ATP** and 2 NADH. No oxygen is needed.\n2. **Krebs cycle** (mitochondrial matrix): pyruvate is broken down and $\\text{CO}_2$ is released. This gives a net gain of **2 ATP** per glucose, plus many NADH and FADH$_2$.\n3. **Electron transport chain** (inner mitochondrial membrane): NADH and FADH$_2$ pass electrons along the chain. The energy released builds a hydrogen ion gradient that drives ATP synthesis. **Oxygen** is the final electron acceptor and combines with hydrogen to form water.",
           },
           {
             heading: "Overall equation and ATP yield",
+            figure: acctTable(
+              ["Stage", "ATP per glucose"],
+              [
+                ["Glycolysis", "2"],
+                ["Krebs cycle", "2"],
+                ["Electron transport chain", "about 26"],
+                ["Total", "about 30"],
+              ],
+              { caption: "ATP yield by stage of aerobic respiration" },
+            ),
             body: "$$\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\rightarrow 6\\text{CO}_2 + 6\\text{H}_2\\text{O} + \\text{energy (about 30 ATP)}$$\n\nThe electron transport chain makes the largest share of ATP. The total is roughly **30 to 32 ATP** per glucose; this lesson uses **30 ATP**. Photosynthesis and respiration are close to reverse processes: the products of one are the reactants of the other.",
           },
           {
             heading: "How efficient is respiration?",
+            figure: acctTable(
+              ["Quantity", "Value"],
+              [
+                ["Energy released per mole of glucose", "2870 kJ"],
+                ["Energy stored per mole of ATP", "30.5 kJ"],
+                ["ATP made per mole of glucose", "30 mol"],
+                ["Efficiency", "about 32%"],
+              ],
+              { caption: "Energy budget of aerobic respiration" },
+            ),
             body: "Complete oxidation of one mole of glucose releases about $2870\\text{ kJ}$. Each mole of ATP made stores about $30.5\\text{ kJ}$.\n\n$$\\text{efficiency}=\\frac{\\text{energy stored in ATP}}{\\text{energy released from glucose}}\\times100\\%$$\n\nThe rest of the energy is transferred to the surroundings as thermal energy, which helps maintain body temperature.",
           },
         ],
@@ -80,6 +114,11 @@ export const lesson22: Lesson = {
         workedExample: {
           problem:
             "A muscle cell respires 4 mol of glucose aerobically and makes 30 mol of ATP per mol of glucose. Calculate the total moles of ATP made.",
+          figure: acctTable(
+            ["Glucose respired", "ATP per glucose", "Total ATP"],
+            [["4 mol", "30 mol", "120 mol"]],
+            { caption: "Total ATP = moles of glucose x ATP per glucose" },
+          ),
           solution: "Total ATP $= 4\\times30 = 120\\text{ mol}$.",
         },
       },
@@ -362,14 +401,66 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Respiration without oxygen",
+            figure: processFigure(
+              [
+                { title: "Glycolysis", subtitle: "Makes 2 ATP but needs NAD+", icon: "zap" },
+                { title: "Fermentation", subtitle: "Regenerates NAD+ without O2", icon: "repeat" },
+                { title: "Glycolysis continues", subtitle: "Net 2 ATP per glucose", icon: "check-circle" },
+              ],
+              { caption: "Fermentation keeps glycolysis running when oxygen is absent" },
+            ),
             body: "When oxygen is not available, the electron transport chain stops and NADH cannot be recycled to NAD$^+$. Glycolysis needs NAD$^+$, so cells use **fermentation** to regenerate it. Glycolysis can then continue to make a small amount of ATP, a net **2 ATP** per glucose.\n\nGlucose is only partly broken down, so much of its energy stays in the products.",
           },
           {
             heading: "Two types of fermentation",
+            figure: compareTables(
+              {
+                title: "Lactic acid fermentation",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Organisms", "Muscle cells, some bacteria"],
+                  ["Products", "2 lactic acid + 2 ATP"],
+                  ["CO2 released", "No"],
+                ],
+              },
+              {
+                title: "Alcoholic fermentation",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Organisms", "Yeast, some plant cells"],
+                  ["Products", "2 ethanol + 2 CO2 + 2 ATP"],
+                  ["CO2 released", "Yes — makes dough rise"],
+                ],
+              },
+              { caption: "The two fermentation pathways" },
+            ),
             body: "- **Lactic acid fermentation** (muscle cells, some bacteria): $\\text{glucose} \\rightarrow 2\\text{ lactic acid (lactate)} + 2\\text{ ATP}$. No carbon dioxide is released.\n- **Alcoholic fermentation** (yeast, some plant cells): $\\text{glucose} \\rightarrow 2\\text{ ethanol} + 2\\text{CO}_2 + 2\\text{ ATP}$. Bread rises because of the $\\text{CO}_2$; beer and wine contain the ethanol.\n\nMuscle cells use lactic acid fermentation during intense exercise when oxygen supply cannot keep up. Lactate builds up and is later converted back (needing oxygen), which is part of the oxygen debt.",
           },
           {
             heading: "Comparing the pathways",
+            figure: compareTables(
+              {
+                title: "Aerobic respiration",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Oxygen needed", "Yes"],
+                  ["Location", "Cytoplasm and mitochondria"],
+                  ["ATP per glucose", "about 30"],
+                  ["Products", "CO2 and H2O"],
+                ],
+              },
+              {
+                title: "Fermentation",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Oxygen needed", "No"],
+                  ["Location", "Cytoplasm only"],
+                  ["ATP per glucose", "2"],
+                  ["Products", "Lactic acid, or ethanol + CO2"],
+                ],
+              },
+              { caption: "Aerobic respiration versus fermentation" },
+            ),
             body: "| Feature | Aerobic | Fermentation |\n| --- | --- | --- |\n| Oxygen needed | Yes | No |\n| Location | Cytoplasm and mitochondria | Cytoplasm only |\n| ATP per glucose | about 30 | 2 |\n| Products | $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ | Lactic acid, or ethanol and $\\text{CO}_2$ |\n\nFermentation is fast but inefficient. It allows short bursts of activity and lets organisms survive in low-oxygen environments.",
           },
         ],
@@ -392,6 +483,17 @@ export const lesson22: Lesson = {
         workedExample: {
           problem:
             "How many glucose molecules must yeast ferment to make 40 ATP, and how many carbon dioxide molecules are released?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["ATP needed", "40"],
+              ["ATP per glucose (fermentation)", "2"],
+              ["Glucose fermented", "20"],
+              ["CO2 per glucose", "2"],
+              ["CO2 released", "40 molecules"],
+            ],
+            { caption: "Fermentation: 2 ATP and 2 CO2 per glucose" },
+          ),
           solution:
             "Fermentation gives 2 ATP per glucose, so $40\\div2=20$ glucose molecules. Each glucose releases 2 $\\text{CO}_2$, so $20\\times2=40$ molecules of carbon dioxide.",
         },
@@ -661,6 +763,91 @@ export const lesson22: Lesson = {
             ],
             examinerNote:
               "(a) Either order. (e) Accept any two valid differences, e.g. ethanol vs lactic acid, CO2 released vs not, different organisms.",
+          },
+        },
+        {
+          id: "bio9-u2-anaerobic-fermentation-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The graph shows the ATP produced for different numbers of glucose molecules respired aerobically and by fermentation.\n\nUsing the data in the figure, calculate the ATP produced when 6 glucose molecules are respired aerobically, the ATP produced when the same 6 glucose molecules are fermented, and the difference between them.",
+          figure: graphFigure({
+            x: [0, 6],
+            y: [0, 200],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 30],
+                  [2, 60],
+                  [3, 90],
+                  [4, 120],
+                  [5, 150],
+                  [6, 180],
+                ],
+                label: "aerobic",
+              },
+              {
+                kind: "points",
+                points: [
+                  [1, 2],
+                  [2, 4],
+                  [3, 6],
+                  [4, 8],
+                  [5, 10],
+                  [6, 12],
+                ],
+                label: "fermentation",
+              },
+            ],
+            caption: "ATP produced versus glucose respired: aerobic and fermentation",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Aerobic ATP", answer: 180 },
+              { label: "Fermentation ATP", answer: 12 },
+              { label: "Difference", answer: 168 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "ATP yield",
+                statement:
+                  "Aerobic respiration gives about 30 ATP per glucose; fermentation gives 2 ATP per glucose.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the aerobic yield from the graph: 30 ATP per glucose.",
+                working: "6\\times30=180",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Read the fermentation yield from the graph: 2 ATP per glucose.",
+                working: "6\\times2=12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Subtract to find the difference.",
+                working: "180-12=168",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "180 ATP aerobically, 12 ATP by fermentation, a difference of 168 ATP",
+            commonErrors: [
+              "Using 30 ATP per glucose for fermentation.",
+              "Giving only the aerobic value without the difference.",
+            ],
+            examinerNote:
+              "M1 for 180, M1 for 12, A1 for 168. Allow ecf.",
           },
         },
       ],

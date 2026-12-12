@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "theatre-u6",
   code: "6",
   title: "Critical Evaluation and Portfolio",
-  description: "Write critical reviews of performances, develop reflective practice, and prepare a portfolio documenting theatrical growth for assessment.",
+  description:
+    "Write critical reviews of performances, develop reflective practice, and prepare a portfolio documenting theatrical growth for assessment.",
   lessons: [lesson61, lesson62, lesson63],
 };

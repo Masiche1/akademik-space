@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson403: Lesson = {
   id: "edxbtechsc-u4-lesson-4-3",
@@ -41,10 +42,12 @@ export const lesson403: Lesson = {
           {
             heading: "Individual approaches",
             body: "Individual-level promotion uses health education, counselling, brief interventions (e.g. asking about smoking at every appointment — 'very brief advice'), screening and behaviour change models. The **Health Belief Model** suggests people act if they perceive susceptibility, severity, benefits and low barriers.\n\n**Stages of Change** (Prochaska): precontemplation → contemplation → preparation → action → maintenance. Interventions must match stage — advice to someone not ready to quit fails. **Motivational interviewing** helps people find their own reasons for change.",
+            figure: processFigure([{"title":"Individual-level promotion uses hea…","icon":"arrow-right"},{"title":"asking about smoking at every appoi…","icon":"flask"},{"title":"The Health Belief Model suggests pe…","icon":"check-circle"},{"title":"Stages of Change (Prochaska): preco…","icon":"book-open"},{"title":"Interventions must match stage — ad…","icon":"leaf"}], { caption: "Individual approaches" }),
           },
           {
             heading: "Population approaches",
             body: "Population-level promotion changes environments: **legislation** (smoking ban, drink-driving limits), **fiscal measures** (sugar tax, alcohol duty), **regulation** (food labelling, advertising restrictions), **urban planning** (cycle lanes, green space), **media campaigns** (Change4Life).\n\nThe **Ottawa Charter** principles remain current: build healthy public policy, create supportive environments, strengthen community action, develop personal skills, reorient health services. Effective programmes combine individual and structural approaches.",
+            figure: processFigure([{"title":"Population-level promotion changes…","icon":"arrow-right"},{"title":"The Ottawa Charter principles remai…","icon":"flask"},{"title":"Effective programmes combine indivi…","icon":"check-circle"}], { caption: "Population approaches" }),
           },
         ],
         keyFormulas: [
@@ -63,6 +66,7 @@ export const lesson403: Lesson = {
             "Design a smoking cessation programme for a deprived community.",
           solution:
             "Combine: very brief advice in GP (individual), stop-smoking services (support), minimum pricing/legislation (structural), community champions (empowerment). Match interventions to stages of change.",
+          figure: processFigure([{"title":"Combine: very brief advice in GP (i…","icon":"arrow-right"},{"title":"Match interventions to stages of ch…","icon":"flask"}], { caption: "Design a smoking cessation programme for a deprived community." }),
         },
       },
       questions: [
@@ -279,10 +283,12 @@ export const lesson403: Lesson = {
           {
             heading: "Evaluation framework",
             body: "Evaluation asks: **Did it work?** (outcomes) and **How was it delivered?** (process). Outcome measures include behaviour change (smoking rates), health status (hospital admissions), and intermediate measures (knowledge, attitudes).\n\n**Process evaluation** examines reach, fidelity (was it delivered as designed?), dose (how much exposure) and satisfaction. **Economic evaluation** compares costs to benefits — cost-effectiveness (cost per outcome) and cost-benefit (monetary).",
+            figure: processFigure([{"title":"Evaluation asks: Did it work?","icon":"arrow-right"},{"title":"(outcomes) and How was it delivered?","icon":"flask"},{"title":"(process).","icon":"check-circle"},{"title":"Outcome measures include behaviour…","icon":"book-open"},{"title":"Process evaluation examines reach…","icon":"leaf"}], { caption: "Evaluation framework" }),
           },
           {
             heading: "Challenges in evaluation",
             body: "Health promotion effects are often **long-term and diffuse** — smoking bans reduce heart attacks over years; education effects emerge later. **Attribution** is hard: many factors influence health simultaneously. **Equity evaluation** asks whether benefits reach disadvantaged groups or widen inequalities.\n\nGood evaluations use **mixed methods** — quantitative data (rates, surveys) + qualitative insight (interviews, observation). Baseline data is essential for comparison.",
+            figure: processFigure([{"title":"Health promotion effects are often…","icon":"arrow-right"},{"title":"Attribution is hard: many factors i…","icon":"flask"},{"title":"Equity evaluation asks whether bene…","icon":"check-circle"},{"title":"Good evaluations use mixed methods…","icon":"book-open"},{"title":"Baseline data is essential for comp…","icon":"leaf"}], { caption: "Challenges in evaluation" }),
           },
         ],
         keyFormulas: [
@@ -301,6 +307,7 @@ export const lesson403: Lesson = {
             "A stop-smoking campaign reports 5% quit rate. How evaluate success?",
           solution:
             "Compare to baseline and control areas; assess cost per quitter; examine equity (did deprived groups benefit?); check reach/fidelity of delivery.",
+          figure: acctTable(["Key point"], [["Compare to baseline and control areas; assess cost per quitter; examine equity…"],["); check reach/fidelity of delivery."]], { caption: "A stop-smoking campaign reports 5 quit rate. How evaluate success?" }),
         },
       },
       questions: [
@@ -508,6 +515,43 @@ export const lesson403: Lesson = {
               "Only celebrating overall success.",
               "No equity lens.",
             ],
+          },
+        },
+        {
+          id: "edxbtechsc-u4-l3-evaluation-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Promoting Health and Wellbeing — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

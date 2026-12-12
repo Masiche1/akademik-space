@@ -348,6 +348,59 @@ export const exam42: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u4-x2-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The diagram shows a hexagon. How many sides does it have?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 7], y: [-1, 6] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [3, 0],
+                  [6, 1.5],
+                  [5.5, 4.5],
+                  [3, 5.5],
+                  [0.5, 4.5],
+                  [1, 1.5],
+                ],
+                fill: "url(#g-blue)",
+              },
+            ],
+            caption: "Count the straight sides.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "5" },
+              { id: "b", text: "6" },
+              { id: "c", text: "7" },
+              { id: "d", text: "8" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Hexagon",
+                statement: "A hexagon has 6 straight sides.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the sides: 6.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 6",
+            commonErrors: ["Counting corners as 7 — recount carefully."],
+          },
+        },
       ],
     },
   ],

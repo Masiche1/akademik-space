@@ -1,0 +1,598 @@
+### ib-phys-hl-1\unit-1\lesson-1-1.ts
+physhl-u1-gsr-q1 | foundation | p1 | 2m | According to Galilean relativity, if a frame $S'$ moves at velocity $V$ relative to frame $S$, the velocity of
+physhl-u1-gsr-q2 | core | p1 | 3m | State the two postulates of special relativity and explain why the second contradicts Galilean velocity additi
+physhl-u1-gsr-q3 | challenge | p2 | 4m | An observer on a platform sees a train travelling at 25 m/s. A passenger on the train throws a ball forwards a
+physhl-u1-gsr-q4 | challenge | p3 | 8m | Two spaceships, each travelling at 0.6c in opposite directions, pass each other.
+physhl-u1-gsr-q5 | foundation | p1 | 2m | Which of the following describes an inertial frame of reference?
+physhl-u1-gsr-q6 | core | p1 | 2m | Which of the following is NOT a postulate of Einstein's special relativity?
+physhl-u1-gsr-q7 | challenge | p1 | 2m | Two events are simultaneous in inertial frame $S$. In another inertial frame $S'$ moving relative to $S$, the 
+physhl-u1-gsr-q8 | foundation | p1 | 2m | A torch on a train moving at $0.9c$ shines light forwards. An observer on the ground measures the speed of tha
+physhl-u1-gsr-q9 | core | p1 | 2m | In Galilean (classical) relativity, which quantity is the same in all inertial frames?
+physhl-u1-gsr-q10 | core | p2 | 3m | A car travels at $20$ m/s along a straight road. A passenger walks at $2.0$ m/s towards the rear of the car. U
+physhl-u1-gsr-q11 | challenge | p1 | 3m | Two spaceships travel in the same direction. Ship A moves at $0.8c$ and ship B at $0.5c$ relative to Earth. Ca
+physhl-u1-gsr-q12 | challenge | p2 | 4m | A particle has Lorentz factor $\\gamma = 2.0$. Determine its speed as a fraction of $c$.
+physhl-u1-gsr-q13 | foundation | p1 | 2m | Calculate the Lorentz factor for an object moving at $0.6c$.
+physhl-u1-gsr-q14 | challenge | p2 | 4m | Two probes travel towards each other head-on, each at $0.6c$ relative to Earth. Use the relativistic velocity 
+physhl-u1-gsr-q15 | challenge | p2 | 6m | Light is emitted from the midpoint of a long carriage on a train moving at relativistic speed. An observer on 
+physhl-u1-gsr-q16 | challenge | p3 | 9m | Two probes approach each other head-on, each moving at $0.8c$ relative to Earth.
+physhl-u1-tl-q1 | foundation | p1 | 2m | A clock moving at relativistic speed relative to an observer appears to run:
+physhl-u1-tl-q2 | core | p1 | 3m | A rod of proper length 10 m moves at 0.6c relative to an observer. Calculate its length as measured by the obs
+physhl-u1-tl-q3 | challenge | p2 | 4m | A muon created in the upper atmosphere travels at 0.995c. In its own rest frame its lifetime is 2.2 $\\mu$s. (
+physhl-u1-tl-q4 | challenge | p3 | 8m | The twin paradox: Twin A stays on Earth while twin B travels at 0.8c to a star 4 light-years away and returns.
+physhl-u1-tl-q5 | foundation | p1 | 2m | The proper time $\\Delta t_0$ between two events is the time interval measured:
+physhl-u1-tl-q6 | core | p1 | 2m | A spaceship flies past Earth at $0.9c$ carrying a rod oriented PERPENDICULAR to its direction of motion. The r
+physhl-u1-tl-q7 | challenge | p1 | 2m | In the twin paradox, which twin returns to Earth having aged LESS?
+physhl-u1-tl-q8 | foundation | p1 | 3m | A clock ticks once per second in its own rest frame. It moves at $0.8c$ relative to a stationary observer ($\\
+physhl-u1-tl-q9 | core | p1 | 3m | Observers on Earth measure a spaceship's journey to take 15 years. The ship travels at a speed giving $\\gamma
+physhl-u1-tl-q10 | core | p2 | 4m | A spaceship travels at $0.6c$ ($\\gamma = 1.25$). Earth observers measure the journey to take 20 years.
+physhl-u1-tl-q11 | foundation | p1 | 2m | A muon has a proper lifetime of $2.2\\ \\mu$s and travels at $0.995c$, for which $\\gamma \\approx 10$. Calcul
+physhl-u1-tl-q12 | core | p1 | 2m | Which statement about length contraction is correct?
+physhl-u1-tl-q13 | challenge | p2 | 5m | A rod of proper length 20 m is carried on a spaceship moving at $0.8c$ ($\\gamma = 1.67$).
+physhl-u1-tl-q14 | core | p1 | 3m | An astronaut's clock records a journey of 8.0 years, while clocks on Earth record 12.0 years for the same jour
+physhl-u1-tl-q15 | challenge | p2 | 6m | Explain why time dilation and length contraction are not independent effects but two consequences of the same 
+physhl-u1-tl-q16 | challenge | p3 | 8m | A spaceship travels to a star 8.0 light-years away at $0.8c$ relative to Earth ($\\gamma = 1.67$).
+### ib-phys-hl-1\unit-1\lesson-1-2.ts
+physhl-u1-torque-q1 | foundation | p1 | 2m | A force of 20 N is applied perpendicular to a lever arm of 0.50 m. The torque produced is:
+physhl-u1-torque-q2 | core | p1 | 3m | A solid disc ($I = \\frac{1}{2}MR^2$) and a hoop ($I = MR^2$) have the same mass and radius. Which has the lar
+physhl-u1-torque-q3 | challenge | p2 | 4m | A uniform metre rule of weight 2.0 N is pivoted at the 30 cm mark. A 5.0 N weight hangs at the 80 cm mark. Cal
+physhl-u1-torque-q4 | challenge | p3 | 8m | A solid disc of mass 5.0 kg and radius 0.40 m ($I = \\frac{1}{2}MR^2$) is free to rotate about its centre. A c
+physhl-u1-torque-q5 | foundation | p1 | 2m | The SI unit of torque is:
+physhl-u1-torque-q6 | core | p1 | 2m | A force of 10 N is applied at $0.50$ m from a pivot, at $30°$ to the line joining pivot and force. The torque 
+physhl-u1-torque-q7 | core | p1 | 2m | A couple consists of:
+physhl-u1-torque-q8 | foundation | p1 | 2m | For a system of point masses, the moment of inertia about an axis is:
+physhl-u1-torque-q9 | foundation | p1 | 3m | A force of 40 N is applied perpendicular to a spanner at a distance of 0.25 m from the nut. Calculate the torq
+physhl-u1-torque-q10 | core | p1 | 3m | A uniform rod of mass 2.0 kg and length 1.5 m rotates about an axis through one end, perpendicular to the rod.
+physhl-u1-torque-q11 | core | p2 | 4m | A solid disc of mass 4.0 kg and radius 0.50 m ($I = \\frac{1}{2}MR^2$) is free to rotate about its centre. A c
+physhl-u1-torque-q12 | challenge | p2 | 5m | On a see-saw pivoted at the centre, a child of weight 300 N sits 1.2 m to the left of the pivot. A second chil
+physhl-u1-torque-q13 | core | p1 | 3m | A constant torque of 24 N m acts on a wheel with moment of inertia 3.0 kg m$^2$. Calculate the angular acceler
+physhl-u1-torque-q14 | challenge | p2 | 4m | Two forces act on a door hinged at one edge. Force $F_1 = 30$ N acts perpendicular to the door at 0.80 m from 
+physhl-u1-torque-q15 | core | p2 | 6m | Explain why a longer spanner makes it easier to undo a tight nut, and why pushing directly towards the pivot p
+physhl-u1-torque-q16 | challenge | p3 | 8m | A hoop of mass 2.0 kg and radius 0.30 m ($I = MR^2$) is free to rotate about its centre. A constant tangential
+physhl-u1-am-q1 | foundation | p1 | 2m | Angular momentum $L$ for a rigid body is given by:
+physhl-u1-am-q2 | core | p1 | 3m | A spinning figure skater pulls her arms in and spins faster. Explain this using conservation of angular moment
+physhl-u1-am-q3 | challenge | p2 | 4m | A planet orbits the Sun in an elliptical orbit. Explain why the planet moves faster at perihelion (closest app
+physhl-u1-am-q4 | challenge | p3 | 8m | A merry-go-round (initially at rest, $I = 200$ kg m²) has a child of mass 30 kg standing at the rim (radius 2.
+physhl-u1-am-q5 | foundation | p1 | 2m | The angular momentum of a point mass $m$ moving in a circle of radius $r$ with speed $v$ is:
+physhl-u1-am-q6 | core | p1 | 2m | The rotational analogue of Newton's second law states that torque equals:
+physhl-u1-am-q7 | challenge | p1 | 2m | The direction of the angular momentum vector of a rotating body is:
+physhl-u1-am-q8 | foundation | p1 | 2m | Angular momentum of a system is conserved when:
+physhl-u1-am-q9 | foundation | p1 | 3m | A flywheel has moment of inertia 0.50 kg m$^2$ and spins at 20 rad s$^{-1}$. Calculate its angular momentum.
+physhl-u1-am-q10 | core | p1 | 3m | A figure skater spins at 1.5 rad s$^{-1}$ with moment of inertia 5.0 kg m$^2$. She pulls her arms in, reducing
+physhl-u1-am-q11 | core | p2 | 5m | A merry-go-round has moment of inertia 150 kg m$^2$ and spins at 0.80 rad s$^{-1}$. A child of mass 40 kg stan
+physhl-u1-am-q12 | challenge | p1 | 4m | A satellite moves in a circular orbit. At radius $7.0 \\times 10^6$ m its speed is 7500 m/s. Calculate its spe
+physhl-u1-am-q13 | core | p1 | 3m | A constant torque of 50 N m acts on a wheel of moment of inertia 2.0 kg m$^2$ for 0.40 s. Calculate the change
+physhl-u1-am-q14 | challenge | p2 | 5m | A disc of moment of inertia 0.80 kg m$^2$ spins at 25 rad s$^{-1}$. A braking torque of 16 N m acts opposite t
+physhl-u1-am-q15 | core | p2 | 5m | A satellite in circular orbit experiences a small drag force that slowly reduces its orbital radius. Explain, 
+physhl-u1-am-q16 | challenge | p3 | 8m | A person of mass 60 kg stands on a rotating stool of moment of inertia 3.0 kg m$^2$, initially spinning at 1.0
+### ib-phys-hl-1\unit-1\lesson-1-3.ts
+physhl-u1-rke-q1 | foundation | p1 | 2m | The rotational kinetic energy of a spinning object is:
+physhl-u1-rke-q2 | core | p1 | 3m | A hoop ($I = MR^2$) and a solid cylinder ($I = \\frac{1}{2}MR^2$) of the same mass and radius roll down an inc
+physhl-u1-rke-q3 | challenge | p2 | 4m | A solid sphere ($I = \\frac{2}{5}MR^2$, $M = 3.0$ kg, $R = 0.20$ m) rolls without slipping from rest down a 2.
+physhl-u1-rke-q4 | challenge | p3 | 8m | A yo-yo consists of two discs ($I = \\frac{1}{2}MR^2$) of total mass 0.20 kg and radius 0.050 m, falling while
+physhl-u1-rke-q5 | foundation | p1 | 2m | The rotational kinetic energy of a rigid body spinning with angular velocity $\\omega$ is:
+physhl-u1-rke-q6 | core | p1 | 2m | For an object that is both translating and rotating (such as a rolling ball), the total kinetic energy is:
+physhl-u1-rke-q7 | challenge | p1 | 2m | Objects of the same mass and radius are released from rest at the top of the same incline. Which reaches the b
+physhl-u1-rke-q8 | foundation | p1 | 2m | For an object rolling without slipping, the angular velocity $\\omega$ is related to its linear speed $v$ and 
+physhl-u1-rke-q9 | foundation | p1 | 3m | A wheel has moment of inertia 0.40 kg m$^2$ and spins at 15 rad s$^{-1}$. Calculate its rotational kinetic ene
+physhl-u1-rke-q10 | core | p1 | 4m | A solid disc of mass 2.0 kg and radius 0.20 m rolls without slipping at $v = 5.0$ m/s. Calculate its total kin
+physhl-u1-rke-q11 | core | p2 | 4m | A solid cylinder ($I = \\frac{1}{2}MR^2$) rolls without slipping from rest down a rough incline through a vert
+physhl-u1-rke-q12 | core | p2 | 4m | A hoop of mass 1.0 kg and radius 0.20 m rolls without slipping at $v = 3.0$ m/s. Calculate its total kinetic e
+physhl-u1-rke-q13 | challenge | p2 | 5m | A solid sphere of mass 2.0 kg and radius 0.10 m ($I = \\frac{2}{5}MR^2$) rolls without slipping from rest down
+physhl-u1-rke-q14 | core | p1 | 3m | A solid cylinder ($I = \\frac{1}{2}MR^2$) rolls without slipping at speed $v$. What fraction of its total kine
+physhl-u1-rke-q15 | core | p2 | 5m | A hoop and a solid cylinder of the same mass and radius are released together from rest at the top of the same
+physhl-u1-rke-q16 | challenge | p3 | 8m | A solid cylinder of mass 5.0 kg and radius 0.20 m ($I = \\frac{1}{2}MR^2$) rolls without slipping down a verti
+physhl-u1-roll-q1 | foundation | p1 | 2m | For an object rolling without slipping, the relationship between linear speed $v$ and angular velocity $\\omeg
+physhl-u1-roll-q2 | core | p1 | 3m | Explain why friction is necessary for a ball to roll without slipping down an incline, even though it does no 
+physhl-u1-roll-q3 | challenge | p2 | 4m | A solid cylinder ($I = \\frac{1}{2}MR^2$) and a hoop ($I = MR^2$) of the same mass roll down a 30° incline of 
+physhl-u1-roll-q4 | challenge | p3 | 8m | A solid sphere ($I = \\frac{2}{5}MR^2$, $M = 4.0$ kg, $R = 0.15$ m) rolls without slipping up a rough incline 
+physhl-u1-roll-q5 | foundation | p1 | 2m | For an object rolling without slipping, the velocity of the contact point relative to the ground is:
+physhl-u1-roll-q6 | core | p1 | 2m | A ball rolls down a rough incline. The force of friction on the ball acts:
+physhl-u1-roll-q7 | challenge | p1 | 2m | Two wheels roll without slipping at the same linear speed $v$. Wheel A has radius 0.10 m and wheel B has radiu
+physhl-u1-roll-q8 | foundation | p1 | 2m | Static friction acting on a ball rolling without slipping does no work because:
+physhl-u1-roll-q9 | foundation | p1 | 3m | A wheel of radius 0.35 m rolls without slipping at a speed of 7.0 m/s. Calculate its angular velocity.
+physhl-u1-roll-q10 | core | p1 | 3m | A hoop of radius 0.25 m rolls without slipping with angular velocity 40 rad s$^{-1}$. Calculate its linear spe
+physhl-u1-roll-q11 | core | p2 | 4m | A solid sphere ($I = \\frac{2}{5}MR^2$) of radius 0.10 m rolls without slipping from rest down a rough incline
+physhl-u1-roll-q12 | core | p2 | 4m | A solid disc and a hoop, each of mass 2.0 kg and radius 0.15 m, roll without slipping from rest down the same 
+physhl-u1-roll-q13 | challenge | p2 | 5m | A solid cylinder of mass 3.0 kg and radius 0.20 m rolls without slipping up a rough incline. It is launched at
+physhl-u1-roll-q14 | core | p1 | 3m | A hoop of radius 0.25 m rolls without slipping at $v = 5.0$ m/s. Calculate its angular velocity.
+physhl-u1-roll-q15 | core | p2 | 5m | Explain why friction is essential for a ball to roll without slipping down an incline, even though static fric
+physhl-u1-roll-q16 | challenge | p3 | 8m | A solid sphere ($I = \\frac{2}{5}MR^2$, $R = 0.12$ m) rolls without slipping from rest down a rough incline at
+### ib-phys-hl-1\unit-2\lesson-2-1.ts
+physhl-u2-fl-q1 | foundation | p1 | 2m | The first law of thermodynamics states:
+physhl-u2-fl-q2 | core | p1 | 3m | A gas in a rigid container is heated. Explain what happens to its internal energy and why no work is done.
+physhl-u2-fl-q3 | challenge | p2 | 4m | A gas expands isothermally at 300 K, absorbing 800 J of heat. (a) What is $\\Delta U$? (b) How much work does 
+physhl-u2-fl-q4 | challenge | p3 | 8m | A gas undergoes a cyclic process on a P–V diagram: isobaric expansion at 200 kPa from 0.50 to 1.50 dm³, then i
+physhl-u2-fl-q5 | foundation | p1 | 2m | In the first law $\\Delta U = Q + W$, the symbol $W$ represents:
+physhl-u2-fl-q6 | core | p1 | 2m | During an isobaric expansion of an ideal gas, the heat supplied $Q$ is given by:
+physhl-u2-fl-q7 | challenge | p1 | 2m | A gas is compressed adiabatically (rapidly, in an insulated cylinder). Which statement is correct?
+physhl-u2-fl-q8 | core | p1 | 2m | For which process is $\\Delta U = 0$ for an ideal gas?
+physhl-u2-fl-q9 | foundation | p1 | 2m | On a P–V diagram, the work done BY a gas during a change of volume equals:
+physhl-u2-fl-q10 | core | p2 | 3m | A gas absorbs 450 J of heat and expands, doing 180 J of work on the surroundings. Calculate the change in inte
+physhl-u2-fl-q11 | core | p2 | 4m | An ideal gas expands isobarically at $P = 200$ kPa from $V = 1.0$ dm³ to $V = 3.0$ dm³. During this expansion 
+physhl-u2-fl-q12 | challenge | p2 | 5m | An ideal gas ($n = 2.0$ mol, $C_V = 12.5$ J mol$^{-1}$ K$^{-1}$) is compressed adiabatically. During the compr
+physhl-u2-fl-q13 | core | p2 | 3m | A fixed mass of gas is contained in a rigid (constant-volume) vessel. Heat of 250 J is added to the gas.
+physhl-u2-fl-q14 | challenge | p2 | 5m | A gas undergoes a rectangular cycle on a P–V diagram: isobaric expansion at 300 kPa from $0.40$ to $1.40$ dm³,
+physhl-u2-fl-q15 | core | p2 | 6m | A student claims: 'When a gas is heated, all of the heat goes into making the gas expand.' Discuss this statem
+physhl-u2-fl-q16 | challenge | p3 | 8m | A fixed mass of ideal gas undergoes two consecutive processes: (i) isothermal expansion at 320 K, during which
+physhl-u2-proc-q1 | foundation | p1 | 2m | In an adiabatic process, which quantity is zero?
+physhl-u2-proc-q2 | core | p1 | 3m | Explain why an adiabatic compression causes the temperature of a gas to rise.
+physhl-u2-proc-q3 | challenge | p2 | 4m | A gas expands adiabatically and does 600 J of work. (a) What is $\\Delta U$? (b) Does the temperature rise or 
+physhl-u2-proc-q4 | challenge | p3 | 8m | A fixed mass of ideal gas undergoes the following cycle: (1) isobaric expansion at 150 kPa from 1.0 to 3.0 dm³
+physhl-u2-proc-q5 | foundation | p1 | 2m | On a P–V diagram, an isobaric process is represented by:
+physhl-u2-proc-q6 | core | p1 | 2m | For an isochoric process involving an ideal gas, which statement is correct?
+physhl-u2-proc-q7 | challenge | p1 | 2m | Compared with an isothermal curve on a P–V diagram passing through the same point, an adiabatic curve is:
+physhl-u2-proc-q8 | foundation | p1 | 2m | For a monatomic ideal gas, the ratio $\\gamma = C_P/C_V$ is approximately:
+physhl-u2-proc-q9 | core | p1 | 2m | During the isothermal expansion of an ideal gas, which quantities remain constant?
+physhl-u2-proc-q10 | core | p1 | 2m | When an ideal gas expands adiabatically, its temperature:
+physhl-u2-proc-q11 | core | p2 | 4m | An ideal gas expands isobarically at $P = 150$ kPa from $V = 2.0$ dm³ to $V = 4.0$ dm³. Its internal energy in
+physhl-u2-proc-q12 | core | p2 | 4m | A fixed mass of ideal gas ($n = 2.0$ mol, $C_V = 12.5$ J mol$^{-1}$ K$^{-1}$) is heated in a rigid container b
+physhl-u2-proc-q13 | challenge | p2 | 5m | An ideal gas ($n = 4.0$ mol, $C_V = 12.5$ J mol$^{-1}$ K$^{-1}$) is compressed adiabatically. During the compr
+physhl-u2-proc-q14 | foundation | p2 | 3m | An ideal gas expands isothermally, absorbing 600 J of heat from its surroundings. Calculate the work done BY t
+physhl-u2-proc-q15 | challenge | p2 | 4m | A fixed mass of ideal gas ($\\gamma = 1.4$) is compressed adiabatically from $P_1 = 200$ kPa, $V_1 = 1.0$ dm³ 
+physhl-u2-proc-q16 | challenge | p3 | 8m | A fixed mass of ideal gas undergoes a four-stage cycle: (i) isothermal expansion at 400 K absorbing 1000 J of 
+### ib-phys-hl-1\unit-2\lesson-2-2.ts
+physhl-u2-ent-q1 | foundation | p1 | 2m | Which process increases the entropy of a system?
+physhl-u2-ent-q2 | core | p1 | 3m | Calculate the entropy change when 200 g of water boils at 100 °C ($L_v = 2.26 \\times 10^6$ J/kg).
+physhl-u2-ent-q3 | challenge | p2 | 4m | Explain why a cup of hot coffee left on a table cools down spontaneously, even though this decreases the entro
+physhl-u2-ent-q4 | challenge | p3 | 8m | Consider the following processes: (a) ice melting at 0 °C; (b) water freezing at 0 °C; (c) a gas expanding int
+physhl-u2-ent-q5 | foundation | p1 | 2m | The SI unit of entropy is:
+physhl-u2-ent-q6 | core | p1 | 2m | Entropy is described as a 'state function'. This means its change depends on:
+physhl-u2-ent-q7 | core | p1 | 2m | A gas expands freely into a vacuum (Joule expansion). What happens to the entropy of the gas?
+physhl-u2-ent-q8 | challenge | p1 | 2m | The formula $\\Delta S = Q_{rev}/T$ applies when:
+physhl-u2-ent-q9 | foundation | p1 | 2m | Which process DECREASES the entropy of a substance?
+physhl-u2-ent-q10 | core | p1 | 2m | The second law of thermodynamics implies that the entropy of the universe:
+physhl-u2-ent-q11 | core | p2 | 3m | Calculate the entropy change when 150 g of ice melts at 0 °C. ($L_f = 3.34 \\times 10^5$ J/kg)
+physhl-u2-ent-q12 | core | p2 | 4m | 60 g of water at its boiling point vaporises completely at 100 °C ($L_v = 2.26 \\times 10^6$ J/kg).
+physhl-u2-ent-q13 | challenge | p2 | 4m | 600 J of heat flows spontaneously from a hot body at 400 K to a cold body at 200 K.
+physhl-u2-ent-q14 | challenge | p2 | 5m | 0.20 kg of water vaporises at 100 °C ($L_v = 2.26 \\times 10^6$ J/kg) and separately 0.20 kg of ice melts at 0
+physhl-u2-ent-q15 | foundation | p2 | 3m | A body absorbs 800 J of heat reversibly at a constant temperature of 320 K. Calculate the entropy change of th
+physhl-u2-ent-q16 | challenge | p2 | 6m | Explain why entropy is called a 'state function', and describe how the entropy change of an irreversible proce
+physhl-u2-sl-q1 | foundation | p1 | 2m | The second law of thermodynamics states that:
+physhl-u2-sl-q2 | core | p1 | 3m | Explain why no heat engine can be 100% efficient, using the second law.
+physhl-u2-sl-q3 | challenge | p2 | 4m | A student claims to have invented a machine that takes heat from a cold reservoir and converts it entirely int
+physhl-u2-sl-q4 | challenge | p3 | 8m | The arrow of time: many physical laws are time-symmetric, yet we observe processes only in one direction.
+physhl-u2-sl-q5 | foundation | p1 | 2m | The Clausius statement of the second law says that:
+physhl-u2-sl-q6 | foundation | p1 | 2m | The Kelvin statement of the second law says that:
+physhl-u2-sl-q7 | core | p1 | 2m | How does the second law of thermodynamics differ from the first law?
+physhl-u2-sl-q8 | core | p1 | 2m | A refrigerator must have a work input (compressor) because:
+physhl-u2-sl-q9 | foundation | p1 | 2m | The third law of thermodynamics states that the entropy of a perfect crystal at absolute zero is:
+physhl-u2-sl-q10 | core | p1 | 2m | Which of the following processes is ALLOWED by the second law of thermodynamics?
+physhl-u2-sl-q11 | core | p2 | 3m | 1200 J of heat leaves a reservoir at a constant temperature of 400 K. Calculate the entropy change of the rese
+physhl-u2-sl-q12 | core | p2 | 4m | A refrigerator uses a work input of 150 J per cycle to remove 600 J of heat from its cold interior and reject 
+physhl-u2-sl-q13 | challenge | p2 | 4m | 400 J of heat flows spontaneously from a body at 500 K to a body at 300 K. Calculate the total entropy change 
+physhl-u2-sl-q14 | challenge | p2 | 5m | A heat engine absorbs 1200 J of heat at 600 K and rejects 800 J of heat at 300 K each cycle.
+physhl-u2-sl-q15 | core | p2 | 3m | 0.50 kg of steam condenses back to water at 100 °C, releasing $1.13 \\times 10^6$ J of heat. Calculate the ent
+physhl-u2-sl-q16 | challenge | p2 | 6m | A student proposes a 'self-cooling' refrigerator that extracts heat from a box using only the thermal energy o
+### ib-phys-hl-1\unit-2\lesson-2-3.ts
+physhl-u2-he-q1 | foundation | p1 | 2m | The efficiency of a heat engine is defined as:
+physhl-u2-he-q2 | core | p1 | 3m | A heat engine absorbs 2000 J from a hot reservoir and rejects 1400 J to a cold reservoir. Calculate the work d
+physhl-u2-he-q3 | challenge | p2 | 4m | A real engine operating between 500 K and 300 K has an efficiency of 25%. The Carnot efficiency is higher. Exp
+physhl-u2-he-q4 | challenge | p3 | 8m | A steam engine absorbs heat from steam at 200 °C and rejects heat to cooling water at 40 °C. It produces 500 k
+physhl-u2-he-q5 | core | p1 | 2m | For a heat engine operating in a cycle, the work output per cycle is:
+physhl-u2-he-q6 | foundation | p1 | 2m | On a P–V diagram, a clockwise cycle represents:
+physhl-u2-he-q7 | core | p1 | 2m | The efficiency of a heat engine increases when:
+physhl-u2-he-q8 | foundation | p1 | 2m | The net work done by a heat engine in one complete cycle equals:
+physhl-u2-he-q9 | core | p1 | 2m | A heat engine absorbs $Q_h = 800$ J and rejects $Q_c = 500$ J per cycle. Its efficiency is:
+physhl-u2-he-q10 | foundation | p1 | 2m | Which factor does NOT reduce the efficiency of a real heat engine compared with an ideal one?
+physhl-u2-he-q11 | core | p2 | 4m | A heat engine absorbs $Q_h = 2500$ J of heat per cycle and produces $W = 750$ J of work.
+physhl-u2-he-q12 | core | p2 | 4m | A heat engine has an efficiency of 22% and absorbs $Q_h = 4000$ J of heat per cycle.
+physhl-u2-he-q13 | challenge | p2 | 5m | A heat engine produces $W = 600$ J of work per cycle with an efficiency of 40%.
+physhl-u2-he-q14 | challenge | p2 | 4m | A gas undergoes a rectangular cycle on a P–V diagram: isobaric expansion at 250 kPa from 1.0 to 3.0 dm³, isoch
+physhl-u2-he-q15 | core | p2 | 3m | A heat engine absorbs 1800 J of heat and rejects 1350 J to the cold reservoir in each cycle. Calculate its eff
+physhl-u2-he-q16 | challenge | p2 | 6m | A car engine absorbs 4000 J of heat from burning fuel per cycle and does 1000 J of useful work. (a) Calculate 
+physhl-u2-car-q1 | foundation | p1 | 2m | The Carnot efficiency depends only on:
+physhl-u2-car-q2 | core | p1 | 3m | Calculate the Carnot efficiency of an engine operating between 800 K and 400 K. Explain how you could increase
+physhl-u2-car-q3 | challenge | p2 | 4m | Two engines operate between the same reservoirs: Engine A follows a Carnot cycle, Engine B is real. Engine B h
+physhl-u2-car-q4 | challenge | p3 | 8m | A Carnot engine operates between 500 K and 300 K. In each cycle it absorbs 2000 J of heat.
+physhl-u2-car-q5 | foundation | p1 | 2m | The four stages of the Carnot cycle, in order, are:
+physhl-u2-car-q6 | core | p1 | 2m | On a P–V diagram, the Carnot cycle consists of:
+physhl-u2-car-q7 | core | p1 | 2m | For a Carnot engine, the ratio of heat rejected to heat absorbed is:
+physhl-u2-car-q8 | foundation | p1 | 2m | To increase the Carnot efficiency of an engine, one should:
+physhl-u2-car-q9 | challenge | p1 | 2m | If the hot and cold reservoirs of a Carnot engine are at the SAME temperature ($T_h = T_c$), the efficiency is
+physhl-u2-car-q10 | core | p1 | 2m | The Carnot efficiency formula $\\eta = 1 - T_c/T_h$ requires temperatures in kelvin because:
+physhl-u2-car-q11 | core | p2 | 3m | Calculate the Carnot efficiency of an engine operating between reservoirs at 900 K and 300 K.
+physhl-u2-car-q12 | core | p2 | 4m | A Carnot engine has an efficiency of 50% and its hot reservoir is at 800 K. In each cycle it absorbs 2400 J of
+physhl-u2-car-q13 | challenge | p2 | 5m | A Carnot engine operates between 600 K and 300 K and absorbs $Q_h = 3000$ J per cycle.
+physhl-u2-car-q14 | challenge | p2 | 5m | A Carnot engine operates with $T_h = 700$ K. Initially $T_c = 350$ K; it is then modified so $T_c = 250$ K whi
+physhl-u2-car-q15 | challenge | p2 | 4m | A real engine operates between 500 K and 300 K with an actual efficiency of 35%. It produces 700 J of work per
+physhl-u2-car-q16 | challenge | p3 | 8m | A Carnot engine operates between 800 K and 400 K and absorbs 5000 J of heat per cycle.
+### ib-phys-hl-1\unit-3\lesson-3-1.ts
+physhl-u3-sw-q1 | foundation | p1 | 2m | In a standing wave, nodes are points where:
+physhl-u3-sw-q2 | core | p1 | 3m | Explain why a string fixed at both ends can only vibrate at certain discrete frequencies.
+physhl-u3-sw-q3 | challenge | p2 | 4m | A guitar string of length 0.65 m has a fundamental frequency of 330 Hz. (a) Calculate the wave speed on the st
+physhl-u3-sw-q4 | challenge | p3 | 8m | A pipe open at both ends has length 0.80 m. The speed of sound is 340 m/s.
+physhl-u3-sw-q5 | foundation | p1 | 2m | In a standing wave, adjacent nodes are separated by:
+physhl-u3-sw-q6 | core | p1 | 4m | A standing wave on a string has nodes spaced 0.30 m apart. (a) Calculate the wavelength. (b) Calculate the dis
+physhl-u3-sw-q7 | core | p1 | 2m | In a pipe closed at one end and open at the other, the closed end must be:
+physhl-u3-sw-q8 | core | p1 | 4m | A string of length 0.80 m is fixed at both ends and vibrates in its 2nd harmonic with wave speed 200 m/s. (a) 
+physhl-u3-sw-q9 | challenge | p1 | 2m | Two identical waves of amplitude $A$ travel in opposite directions and superpose. The maximum displacement at 
+physhl-u3-sw-q10 | challenge | p2 | 5m | A string fixed at both ends is made to vibrate in its 3rd harmonic.
+physhl-u3-sw-q11 | core | p1 | 4m | An open pipe of length 0.60 m resonates with the speed of sound 340 m/s. (a) Calculate the fundamental frequen
+physhl-u3-sw-q12 | foundation | p1 | 2m | The open end of an organ pipe acts as:
+physhl-u3-sw-q13 | challenge | p1 | 4m | On a string of length 2.00 m fixed at both ends, a standing wave pattern has nodes at both ends and three addi
+physhl-u3-sw-q14 | challenge | p3 | 8m | A string is fixed at one end and free at the other, with length 0.90 m and wave speed 180 m/s.
+physhl-u3-sw-q15 | challenge | p1 | 4m | A string of length 1.20 m carries waves at 240 m/s. For the 3rd harmonic: (a) calculate the wavelength; (b) ca
+physhl-u3-sw-q16 | challenge | p1 | 2m | The superposition of two identical waves travelling in opposite directions along a string produces:
+physhl-u3-harm-q1 | foundation | p1 | 2m | A pipe closed at one end has fundamental wavelength:
+physhl-u3-harm-q2 | core | p1 | 3m | Explain why a closed pipe produces only odd harmonics while an open pipe produces all harmonics.
+physhl-u3-harm-q3 | challenge | p2 | 4m | A string of length 1.2 m and mass 2.4 g is under tension 50 N. Calculate: (a) the wave speed; (b) the fundamen
+physhl-u3-harm-q4 | challenge | p3 | 8m | An organ pipe is closed at one end and open at the other. Its fundamental frequency is 110 Hz.
+physhl-u3-harm-q5 | foundation | p1 | 2m | The first overtone of a pipe closed at one end corresponds to:
+physhl-u3-harm-q6 | foundation | p1 | 2m | A pipe closed at one end has length 0.85 m. The speed of sound is 340 m/s. Calculate the fundamental frequency
+physhl-u3-harm-q7 | core | p1 | 4m | A pipe open at both ends has length 1.0 m and the speed of sound is 340 m/s. (a) Calculate the fundamental fre
+physhl-u3-harm-q8 | core | p1 | 2m | The speed of waves on a stretched string is given by:
+physhl-u3-harm-q9 | core | p1 | 4m | A string fixed at both ends has length 0.50 m and a fundamental frequency of 220 Hz. (a) Calculate the wavelen
+physhl-u3-harm-q10 | challenge | p1 | 2m | Two identical strings are under the same tension. String X has twice the mass per unit length of string Y. Com
+physhl-u3-harm-q11 | challenge | p2 | 5m | A string of length 0.80 m has mass per unit length $2.0 \\times 10^{-3}$ kg/m and vibrates at its fundamental 
+physhl-u3-harm-q12 | foundation | p1 | 2m | The number of antinodes in the nth harmonic of a string fixed at both ends is:
+physhl-u3-harm-q13 | core | p1 | 4m | A pipe closed at one end has length 0.425 m; the speed of sound is 340 m/s. (a) Calculate the fundamental freq
+physhl-u3-harm-q14 | challenge | p2 | 6m | Two organ pipes have the same length 0.68 m. Pipe P is open at both ends; pipe Q is closed at one end. The spe
+physhl-u3-harm-q15 | challenge | p1 | 3m | An open pipe of length 0.34 m resonates with the speed of sound 340 m/s. (a) Calculate the fundamental frequen
+physhl-u3-harm-q16 | challenge | p3 | 8m | A flute can be modelled as a pipe open at both ends of length 0.66 m. A clarinet is modelled as a pipe closed 
+### ib-phys-hl-1\unit-3\lesson-3-2.ts
+physhl-u3-ss-q1 | foundation | p1 | 2m | The first minimum of a single-slit diffraction pattern occurs at:
+physhl-u3-ss-q2 | core | p1 | 3m | Explain why narrowing a slit makes the diffraction pattern wider.
+physhl-u3-ss-q3 | challenge | p2 | 4m | Red light (650 nm) and blue light (450 nm) pass through the same slit of width 0.20 mm. Calculate the angle to
+physhl-u3-ss-q4 | challenge | p3 | 8m | Monochromatic light passes through a single slit and forms a diffraction pattern on a screen 2.0 m away.
+physhl-u3-ss-q5 | foundation | p1 | 2m | If the width of a single slit is increased, the diffraction pattern on a distant screen becomes:
+physhl-u3-ss-q6 | foundation | p1 | 2m | Light of wavelength 500 nm passes through a slit of width 0.25 mm. Calculate the angle to the first minimum in
+physhl-u3-ss-q7 | core | p1 | 4m | Monochromatic light of wavelength 600 nm passes through a single slit. The first minimum falls at $y = 2.0$ mm
+physhl-u3-ss-q8 | core | p1 | 4m | Light passes through a slit of width 0.20 mm onto a screen 1.5 m away. (a) Calculate the position of the first
+physhl-u3-ss-q9 | challenge | p1 | 2m | The central maximum of a single-slit diffraction pattern is wider and brighter than the secondary maxima mainl
+physhl-u3-ss-q10 | challenge | p2 | 5m | A student investigates single-slit diffraction with a laser, measuring the width of the central maximum for tw
+physhl-u3-ss-q11 | foundation | p1 | 2m | When the wavelength of light passing through a single slit is increased, the angle to the first minimum:
+physhl-u3-ss-q12 | core | p1 | 4m | The first minimum of a single-slit pattern is at $y = 3.0$ mm with slit width $a$. If the slit width is double
+physhl-u3-ss-q13 | challenge | p1 | 2m | Which combination produces the WIDEST central maximum in a single-slit pattern?
+physhl-u3-ss-q14 | core | p2 | 4m | Light of wavelength 550 nm passes through a slit of width 0.25 mm. A screen is placed 2.0 m away.
+physhl-u3-ss-q15 | challenge | p2 | 5m | A laser of wavelength 650 nm shines through a slit onto a screen 3.0 m away. The first minimum is measured at 
+physhl-u3-ss-q16 | challenge | p3 | 8m | Monochromatic light of unknown wavelength passes through a single slit of width 0.30 mm. On a screen 2.5 m awa
+physhl-u3-gr-q1 | foundation | p1 | 2m | The condition for a principal maximum in a diffraction grating is:
+physhl-u3-gr-q2 | core | p1 | 3m | A grating has 500 lines per mm. Calculate the spacing between adjacent slits.
+physhl-u3-gr-q3 | challenge | p2 | 4m | Light of wavelength 550 nm is incident on a grating with spacing $2.0 \\times 10^{-6}$ m. Calculate the angles
+physhl-u3-gr-q4 | challenge | p3 | 8m | White light passes through a diffraction grating. The first-order spectrum is observed at 20° from the central
+physhl-u3-gr-q5 | foundation | p1 | 2m | The zeroth-order maximum in a diffraction grating pattern is always at:
+physhl-u3-gr-q6 | foundation | p1 | 2m | A diffraction grating has 1200 lines per mm. Calculate the spacing between adjacent slits.
+physhl-u3-gr-q7 | core | p1 | 4m | A grating has 400 lines per mm and is illuminated with light of wavelength 500 nm. (a) Calculate the angle of 
+physhl-u3-gr-q8 | core | p1 | 3m | In first order, light of wavelength 600 nm is diffracted at 30° by a diffraction grating. Calculate the gratin
+physhl-u3-gr-q9 | challenge | p1 | 2m | A grating has spacing $2.0 \\times 10^{-6}$ m and is used with light of wavelength 500 nm. The highest order t
+physhl-u3-gr-q10 | challenge | p1 | 4m | A grating of spacing $2.0 \\times 10^{-6}$ m is illuminated with light containing wavelengths 500 nm and 600 n
+physhl-u3-gr-q11 | foundation | p1 | 2m | Increasing the number of lines per mm on a diffraction grating:
+physhl-u3-gr-q12 | core | p2 | 4m | Explain why a diffraction grating is preferred over a prism for analysing the emission spectrum of a gas disch
+physhl-u3-gr-q13 | core | p1 | 4m | The second-order maximum of light of wavelength 550 nm from a diffraction grating appears at 30°. (a) Calculat
+physhl-u3-gr-q14 | challenge | p2 | 5m | A diffraction grating is used in a spectrometer to resolve two closely spaced spectral lines of similar wavele
+physhl-u3-gr-q15 | challenge | p1 | 2m | Compared with a prism, a diffraction grating:
+physhl-u3-gr-q16 | challenge | p3 | 8m | Monochromatic light of unknown wavelength is incident normally on a grating with 600 lines per mm. The second-
+### ib-phys-hl-1\unit-3\lesson-3-3.ts
+physhl-u3-dop-q1 | foundation | p1 | 2m | When a source moves towards a stationary observer, the observed frequency:
+physhl-u3-dop-q2 | core | p1 | 3m | A car horn emits 500 Hz. The car moves away from a stationary observer at 25 m/s (speed of sound = 340 m/s). C
+physhl-u3-dop-q3 | challenge | p2 | 4m | An aircraft flies at Mach 1.5 (speed of sound = 340 m/s). (a) Calculate its speed. (b) Explain what a sonic bo
+physhl-u3-dop-q4 | challenge | p3 | 8m | A police car with siren at 700 Hz approaches a stationary observer, then passes and moves away.
+physhl-u3-dop-q5 | foundation | p1 | 2m | A stationary observer hears a higher frequency from a source when the source:
+physhl-u3-dop-q6 | foundation | p1 | 2m | A source emitting 440 Hz recedes from a stationary observer at 20 m/s (speed of sound = 340 m/s). Calculate th
+physhl-u3-dop-q7 | core | p1 | 4m | A stationary source emits 500 Hz. An observer moves towards it at 30 m/s, then later moves away from it at 30 
+physhl-u3-dop-q8 | core | p1 | 3m | A source of frequency 600 Hz moves away from a stationary observer at 30 m/s (speed of sound = 340 m/s). Calcu
+physhl-u3-dop-q9 | challenge | p1 | 2m | A sound source moving faster than the speed of sound produces:
+physhl-u3-dop-q10 | challenge | p1 | 4m | The Mach cone half-angle $\\theta$ satisfies $\\sin\\theta = 1/M$. (a) Calculate $\\theta$ for Mach 2.0. (b) C
+physhl-u3-dop-q11 | foundation | p1 | 2m | Redshift of a star's spectral lines indicates that the star is:
+physhl-u3-dop-q12 | core | p2 | 4m | Explain what is meant by blueshift and redshift, and describe how astronomers use them.
+physhl-u3-dop-q13 | core | p1 | 4m | A train whistle emits 800 Hz. The train approaches a stationary observer at 40 m/s, then passes and recedes at
+physhl-u3-dop-q14 | challenge | p2 | 5m | Describe how the pitch heard by a stationary observer changes as an ambulance with a sounding siren approaches
+physhl-u3-dop-q15 | challenge | p1 | 2m | When a sound source moves at exactly the speed of sound (Mach 1):
+physhl-u3-dop-q16 | challenge | p3 | 8m | A car sounding its horn at 500 Hz approaches a stationary observer at 30 m/s. The speed of sound is 340 m/s.
+physhl-u3-we-q1 | foundation | p1 | 2m | Intensity is defined as:
+physhl-u3-we-q2 | core | p1 | 3m | A point source radiates uniformly. If the distance is doubled, the intensity becomes:
+physhl-u3-we-q3 | challenge | p2 | 4m | A wave has amplitude A and intensity I. If the amplitude is tripled, calculate the new intensity in terms of I
+physhl-u3-we-q4 | challenge | p3 | 8m | A loudspeaker emits sound uniformly in all directions. At 1.0 m the intensity is $2.0 \\times 10^{-2}$ W/m².
+physhl-u3-we-q5 | foundation | p1 | 2m | The intensity of a wave is proportional to:
+physhl-u3-we-q6 | foundation | p1 | 2m | At a distance of 2.0 m from a point source the intensity is $4.0 \\times 10^{-3}$ W/m². Calculate the intensit
+physhl-u3-we-q7 | core | p1 | 4m | A loudspeaker radiates 2.0 W uniformly in all directions. (a) Calculate the intensity at 4.0 m. (b) Calculate 
+physhl-u3-we-q8 | core | p1 | 3m | A sound wave has intensity $8.0 \\times 10^{-3}$ W/m² when its amplitude is $A$. (a) By what factor does the i
+physhl-u3-we-q9 | challenge | p1 | 2m | Increasing the intensity of a sound by a factor of 10 raises its decibel level by:
+physhl-u3-we-q10 | challenge | p1 | 4m | The threshold of hearing is $I_0 = 10^{-12}$ W/m². Calculate the decibel level of (a) $I = 10^{-6}$ W/m² and (
+physhl-u3-we-q11 | foundation | p1 | 2m | For a point source radiating uniformly in 3D, the intensity at distance $r$ is proportional to:
+physhl-u3-we-q12 | core | p2 | 4m | Explain the difference between wave intensity and wave amplitude, and why intensity depends on the square of a
+physhl-u3-we-q13 | core | p1 | 4m | A loudspeaker emits 5.0 W uniformly in all directions. (a) Calculate the intensity at 10 m. (b) Calculate the 
+physhl-u3-we-q14 | challenge | p2 | 5m | Sound A has an intensity 100 times that of sound B. Sound B has a decibel level of 40 dB.
+physhl-u3-we-q15 | challenge | p1 | 2m | Doubling the distance from a point source of sound causes the intensity to:
+physhl-u3-we-q16 | challenge | p3 | 8m | A loudspeaker emits 0.50 W uniformly in all directions. The threshold of hearing is $I_0 = 10^{-12}$ W/m².
+### ib-phys-hl-2\unit-4\lesson-4-1.ts
+physhl-u4-far-q1 | foundation | p1 | 2m | Faraday's law states that induced EMF is proportional to:
+physhl-u4-far-q2 | core | p1 | 3m | A magnet is moved towards a coil. Explain why an EMF is induced and how Lenz's law determines the direction of
+physhl-u4-far-q3 | challenge | p2 | 4m | A rectangular coil of 100 turns, area 0.0050 m², rotates in a magnetic field of 0.20 T. The flux changes from 
+physhl-u4-far-q4 | challenge | p3 | 8m | A simple AC generator consists of a coil rotating in a magnetic field.
+physhl-u4-far-q5 | foundation | p1 | 2m | The SI unit of magnetic flux is:
+physhl-u4-far-q6 | foundation | p1 | 2m | An EMF is induced in a circuit only when:
+physhl-u4-far-q7 | core | p1 | 2m | Which of the following produces the largest induced EMF?
+physhl-u4-far-q8 | core | p1 | 2m | The north pole of a bar magnet is moved towards a coil. By Lenz's law, the face of the coil nearest the magnet
+physhl-u4-far-q9 | challenge | p1 | 2m | A rectangular coil rotates at constant speed in a uniform magnetic field. The induced EMF is zero when:
+physhl-u4-far-q10 | challenge | p1 | 2m | The number of turns in a coil is doubled and the time over which the same flux change occurs is halved. The in
+physhl-u4-far-q11 | foundation | p1 | 2m | A flat loop of area 0.030 m² is placed perpendicular to a uniform magnetic field of 0.40 T. Calculate the magn
+physhl-u4-far-q12 | core | p1 | 2m | The flux through a single-turn coil changes from 1.0 mWb to 4.0 mWb in 0.20 s. Calculate the induced EMF.
+physhl-u4-far-q13 | core | p2 | 3m | A coil of 250 turns experiences a change in flux of 6.0 mWb in 0.12 s. Calculate the induced EMF.
+physhl-u4-far-q14 | challenge | p2 | 4m | A coil of 400 turns and area 0.0040 m² rotates in a uniform field of 0.25 T. The flux through the coil changes
+physhl-u4-far-q15 | core | p1 | 2m | A single loop experiences a flux change of 8.0 × 10⁻³ Wb in 0.040 s. Calculate the induced EMF.
+physhl-u4-far-q16 | challenge | p2 | 5m | The flux through each turn of an 800-turn coil decreases uniformly from 10 mWb to 2 mWb in 0.40 s. (a) Calcula
+physhl-u4-far-q17 | core | p1 | 3m | A coil of 150 turns experiences a flux change of 3.0 mWb in 0.060 s. Calculate the induced EMF.
+physhl-u4-far-q18 | core | p2 | 6m | A coil of 120 turns and area 0.0025 m² is placed in a magnetic field.
+physhl-u4-far-q19 | core | p2 | 5m | A bar magnet is dropped vertically through a horizontal coil connected to a centre-zero galvanometer.
+physhl-u4-far-q20 | challenge | p3 | 9m | A simple AC generator consists of a rectangular coil rotating at frequency $f$ in a uniform magnetic field.
+physhl-u4-app-q1 | foundation | p1 | 2m | In an ideal transformer, the ratio of secondary to primary voltage equals:
+physhl-u4-app-q2 | core | p1 | 3m | Explain how an induction cooker heats a pan without a flame.
+physhl-u4-app-q3 | challenge | p2 | 4m | A step-down transformer has 2000 primary turns and 100 secondary turns. Input: 240 V, 2.0 A. Assuming 100% eff
+physhl-u4-app-q4 | challenge | p3 | 8m | Eddy current braking is used on trains and roller coasters.
+physhl-u4-app-q5 | foundation | p1 | 2m | For an ideal transformer, which quantity is conserved between primary and secondary?
+physhl-u4-app-q6 | foundation | p1 | 2m | The frequency of the UK mains electricity supply is:
+physhl-u4-app-q7 | core | p1 | 2m | Which situation requires a step-up transformer?
+physhl-u4-app-q8 | core | p1 | 2m | Eddy currents are most easily induced in:
+physhl-u4-app-q9 | core | p1 | 2m | An ideal transformer steps 240 V down to 12 V. The primary current is 2.0 A. The secondary current is:
+physhl-u4-app-q10 | foundation | p1 | 2m | A transformer has 1000 primary turns and 200 secondary turns connected to a 240 V supply. Calculate the second
+physhl-u4-app-q11 | core | p1 | 3m | An ideal transformer has primary voltage 240 V and primary current 1.5 A. The secondary voltage is 48 V. Calcu
+physhl-u4-app-q12 | core | p2 | 4m | A 2.0 kW heater operates on the 230 V mains supply.
+physhl-u4-app-q13 | challenge | p2 | 5m | An ideal transformer has 600 primary turns and 150 secondary turns. The primary is connected to 240 V and draw
+physhl-u4-app-q14 | challenge | p2 | 5m | A 400 W appliance operates on 230 V mains.
+physhl-u4-app-q15 | core | p2 | 6m | Explain why the national grid transmits electricity as alternating current rather than direct current.
+physhl-u4-app-q16 | challenge | p3 | 9m | A power station generates electricity at 11 kV. It is stepped up to 400 kV for grid transmission and later ste
+### ib-phys-hl-2\unit-4\lesson-4-2.ts
+physhl-u4-ac-q1 | foundation | p1 | 2m | The RMS value of an AC supply is:
+physhl-u4-ac-q2 | core | p1 | 3m | The UK mains supply is 230 V RMS at 50 Hz. Calculate the peak voltage.
+physhl-u4-ac-q3 | challenge | p2 | 4m | A 100 W light bulb operates on 230 V mains. (a) Calculate the RMS current. (b) If the same bulb were connected
+physhl-u4-ac-q4 | challenge | p3 | 8m | A heater has resistance 20 Ω and is connected to 230 V RMS mains.
+physhl-u4-ac-q5 | foundation | p1 | 2m | The peak voltage corresponding to an RMS voltage of 100 V is approximately:
+physhl-u4-ac-q6 | foundation | p1 | 2m | Why is the RMS value used to describe AC voltage rather than the peak value?
+physhl-u4-ac-q7 | core | p1 | 2m | The UK mains supply of 230 V RMS has a peak voltage of approximately:
+physhl-u4-ac-q8 | core | p1 | 2m | The average power dissipated in a resistor connected to an AC supply is given by:
+physhl-u4-ac-q9 | core | p1 | 2m | The period of the UK mains supply (50 Hz) is:
+physhl-u4-ac-q10 | foundation | p1 | 2m | An AC supply has a peak voltage of 325 V. Calculate its RMS voltage.
+physhl-u4-ac-q11 | core | p1 | 3m | A 2.3 kW appliance operates on 230 V mains. Calculate the RMS current.
+physhl-u4-ac-q12 | core | p2 | 4m | A heater of resistance 25 Ω is connected to 230 V mains.
+physhl-u4-ac-q13 | challenge | p2 | 4m | A 100 W light bulb designed for 230 V mains is accidentally connected to a 115 V supply.
+physhl-u4-ac-q14 | challenge | p2 | 3m | A transformer secondary outputs 12 V RMS at 50 Hz.
+physhl-u4-ac-q15 | core | p2 | 6m | Explain what is meant by the RMS value of an alternating voltage and why it is useful for power calculations.
+physhl-u4-ac-q16 | challenge | p3 | 9m | An AC generator supplies 230 V RMS at 50 Hz to a resistive load of 20 Ω.
+physhl-u4-tr-q1 | foundation | p1 | 2m | A step-up transformer has:
+physhl-u4-tr-q2 | core | p1 | 3m | Explain why transformers cannot work with DC supply.
+physhl-u4-tr-q3 | challenge | p2 | 4m | A transformer has 250 primary turns and 50 secondary turns. The primary is connected to 240 V. (a) Calculate t
+physhl-u4-tr-q4 | challenge | p3 | 8m | The national grid transmits electricity at 400 kV before stepping down to 230 V for consumers.
+physhl-u4-tr-q5 | foundation | p1 | 2m | For a transformer, the ratio of secondary to primary voltage equals:
+physhl-u4-tr-q6 | foundation | p1 | 2m | A step-down transformer:
+physhl-u4-tr-q7 | core | p1 | 2m | The core of a transformer is made of laminated iron. The main reason for laminations is to:
+physhl-u4-tr-q8 | core | p1 | 2m | Which of the following is NOT a source of energy loss in a real transformer?
+physhl-u4-tr-q9 | core | p1 | 2m | Which transformer would be used to supply 230 V to homes from an 11 kV line?
+physhl-u4-tr-q10 | foundation | p1 | 2m | A transformer has 500 primary turns and 100 secondary turns on a 240 V supply. Calculate the secondary voltage
+physhl-u4-tr-q11 | core | p1 | 3m | A transformer steps 240 V up to 12 kV. The primary coil has 800 turns. Calculate the number of secondary turns
+physhl-u4-tr-q12 | core | p2 | 4m | An ideal transformer has primary voltage 240 V and primary current 2.0 A. The secondary voltage is 48 V.
+physhl-u4-tr-q13 | challenge | p2 | 4m | A transformer is 90% efficient. It steps 240 V down to 48 V with a primary current of 2.0 A.
+physhl-u4-tr-q14 | challenge | p2 | 4m | A transformer has a turns ratio $N_s:N_p = 1:20$ and the primary voltage is 6.0 kV.
+physhl-u4-tr-q15 | core | p2 | 6m | Describe and explain how a transformer transfers power from the primary to the secondary coil.
+physhl-u4-tr-q16 | challenge | p3 | 9m | A transformer is rated 240 V input, 12 V output, 5.0 A output current, with 96% efficiency.
+### ib-phys-hl-2\unit-4\lesson-4-3.ts
+physhl-u4-cf-q1 | foundation | p1 | 2m | The magnetic force on a moving charge is zero when:
+physhl-u4-cf-q2 | core | p1 | 3m | Explain why the magnetic force on a moving charge does no work.
+physhl-u4-cf-q3 | challenge | p2 | 4m | An electron moves at $5.0\\times10^6$ m/s perpendicular to a 0.20 T magnetic field. Calculate the radius of it
+physhl-u4-cf-q4 | challenge | p3 | 8m | A mass spectrometer accelerates ions to a known speed then passes them through a magnetic field.
+physhl-u4-cf-q5 | foundation | p1 | 2m | The magnetic force on a moving charge is greatest when:
+physhl-u4-cf-q6 | foundation | p1 | 2m | As a charged particle moves in a uniform magnetic field (perpendicular to its velocity), its kinetic energy:
+physhl-u4-cf-q7 | core | p1 | 2m | Compared with a positive charge moving in a magnetic field, an electron moving with the same velocity experien
+physhl-u4-cf-q8 | core | p1 | 2m | The radius of the circular path of a charged particle moving perpendicular to a uniform magnetic field depends
+physhl-u4-cf-q9 | challenge | p1 | 2m | The period of revolution of a charged particle in a uniform magnetic field:
+physhl-u4-cf-q10 | foundation | p1 | 2m | A proton ($q = 1.6\\times10^{-19}$ C) moves at $2.0\\times10^6$ m/s perpendicular to a 0.30 T field. Calculate
+physhl-u4-cf-q11 | core | p1 | 3m | An electron ($m = 9.11\\times10^{-31}$ kg, $q = 1.6\\times10^{-19}$ C) moves at $3.0\\times10^6$ m/s perpendic
+physhl-u4-cf-q12 | core | p2 | 4m | A proton ($q = 1.6\\times10^{-19}$ C, $m = 1.67\\times10^{-27}$ kg) moves at $1.0\\times10^6$ m/s perpendicula
+physhl-u4-cf-q13 | challenge | p2 | 4m | A proton ($q = 1.6\\times10^{-19}$ C, $m = 1.67\\times10^{-27}$ kg) moves in a circle in a 0.40 T magnetic fie
+physhl-u4-cf-q14 | challenge | p2 | 3m | A charge of $2.0\\times10^{-19}$ C moves at $3.0\\times10^5$ m/s at 30° to a 0.50 T magnetic field. Calculate 
+physhl-u4-cf-q15 | core | p2 | 6m | Explain why a charged particle moving perpendicular to a uniform magnetic field follows a circular path at con
+physhl-u4-cf-q16 | challenge | p3 | 9m | In a mass spectrometer, ions of charge $+e$ are accelerated to speed $v$ and enter a uniform magnetic field $B
+physhl-u4-cw-q1 | foundation | p1 | 2m | The force on a current-carrying wire in a magnetic field is:
+physhl-u4-cw-q2 | core | p1 | 3m | Explain how a split-ring commutator allows a DC motor to rotate continuously.
+physhl-u4-cw-q3 | challenge | p2 | 4m | Two parallel wires carry currents of 3.0 A and 5.0 A in the SAME direction, separated by 0.10 m. Calculate the
+physhl-u4-cw-q4 | challenge | p3 | 8m | A rectangular coil of 50 turns, dimensions 0.10 m × 0.20 m, carries 0.50 A in a 0.40 T field.
+physhl-u4-cw-q5 | foundation | p1 | 2m | The force on a current-carrying wire in a magnetic field is maximum when:
+physhl-u4-cw-q6 | foundation | p1 | 2m | Two long parallel wires carry currents in the SAME direction. The wires:
+physhl-u4-cw-q7 | core | p1 | 2m | A current-carrying wire experiences zero magnetic force when:
+physhl-u4-cw-q8 | core | p1 | 2m | Fleming's left-hand rule is used to find:
+physhl-u4-cw-q9 | challenge | p1 | 2m | The split-ring commutator in a DC motor:
+physhl-u4-cw-q10 | foundation | p1 | 2m | A wire of length 0.30 m carries 2.5 A perpendicular to a 0.40 T field. Calculate the force on it.
+physhl-u4-cw-q11 | core | p1 | 3m | Two long parallel wires 0.050 m apart carry currents of 2.0 A and 4.0 A in the SAME direction. Calculate the f
+physhl-u4-cw-q12 | core | p2 | 4m | A rectangular coil of 100 turns and area 0.020 m² carries 0.80 A in a 0.50 T field.
+physhl-u4-cw-q13 | challenge | p2 | 4m | A straight wire of length 0.20 m carries a current of 1.5 A.
+physhl-u4-cw-q14 | challenge | p2 | 3m | Two long parallel wires 0.10 m apart carry currents of 3.0 A and 6.0 A in OPPOSITE directions. Calculate the f
+physhl-u4-cw-q15 | core | p2 | 6m | Explain how a simple DC electric motor produces continuous rotation.
+physhl-u4-cw-q16 | challenge | p3 | 9m | A rectangular coil of 80 turns, 0.15 m × 0.25 m, carries 0.60 A in a uniform 0.30 T field.
+### ib-phys-hl-2\unit-5\lesson-5-1.ts
+physhl-u5-pe-q1 | foundation | p1 | 2m | The photoelectric effect demonstrates that light behaves as:
+physhl-u5-pe-q2 | core | p1 | 3m | Explain why increasing the intensity of light below the threshold frequency does NOT cause photoemission.
+physhl-u5-pe-q3 | challenge | p2 | 4m | A metal has threshold frequency $5.5\\times10^{14}$ Hz. Light of frequency $8.0\\times10^{14}$ Hz is incident.
+physhl-u5-pe-q4 | challenge | p3 | 8m | Ultraviolet light of wavelength 200 nm shines on a zinc surface (work function 4.3 eV).
+physhl-u5-pe-q5 | foundation | p1 | 2m | The work function $\\phi$ of a metal is best defined as:
+physhl-u5-pe-q6 | foundation | p1 | 2m | For photoelectrons, the maximum kinetic energy $KE_{max}$ is related to the stopping potential $V_s$ by:
+physhl-u5-pe-q7 | core | p1 | 2m | Light of frequency above the threshold illuminates a metal. Which change increases the maximum kinetic energy 
+physhl-u5-pe-q8 | core | p1 | 2m | Einstein's photoelectric equation rearranged for the maximum kinetic energy of emitted electrons is:
+physhl-u5-pe-q9 | challenge | p1 | 2m | In Einstein's model, when a photon of energy $hf$ strikes the metal surface of a photocell, the energy that is
+physhl-u5-pe-q10 | core | p1 | 3m | Light of frequency $7.5\\times10^{14}$ Hz is incident on a metal with work function $3.0\\times10^{-19}$ J. Ca
+physhl-u5-pe-q11 | core | p1 | 2m | A metal surface has a work function of $4.2\\times10^{-19}$ J. Calculate its threshold frequency. ($h = 6.63\\
+physhl-u5-pe-q12 | core | p1 | 3m | Photoelectrons are emitted with a maximum kinetic energy of $4.8\\times10^{-19}$ J. Calculate the stopping pot
+physhl-u5-pe-q13 | core | p2 | 3m | Calculate the energy of a single photon of wavelength 400 nm. ($h = 6.63\\times10^{-34}$ J s, $c = 3.0\\times1
+physhl-u5-pe-q14 | challenge | p2 | 4m | A metal has work function $3.6\\times10^{-19}$ J and is illuminated with light of frequency $1.0\\times10^{15}
+physhl-u5-pe-q15 | challenge | p2 | 6m | Describe how you would determine the work function of a metal experimentally using the photoelectric effect, i
+physhl-u5-pe-q16 | challenge | p3 | 8m | Light of wavelength 250 nm is incident on a calcium surface with work function 4.6 eV ($h = 4.14\\times10^{-15
+physhl-u5-ev-q1 | foundation | p1 | 2m | Millikan's experiment provided evidence for photons by showing:
+physhl-u5-ev-q2 | core | p1 | 3m | In a photoelectric experiment, increasing the light intensity (above threshold) causes:
+physhl-u5-ev-q3 | challenge | p2 | 4m | Describe the evidence that light exhibits BOTH wave and particle properties, giving one example of each.
+physhl-u5-ev-q4 | challenge | p3 | 8m | In Millikan's experiment, stopping potentials of 0.80 V and 1.60 V were measured for frequencies $6.0\\times10
+physhl-u5-ev-q5 | foundation | p1 | 2m | In Millikan's photoelectric experiment, the quantity plotted against frequency $f$ was:
+physhl-u5-ev-q6 | core | p1 | 2m | The x-intercept of the $eV_s$ versus $f$ graph in Millikan's experiment gives:
+physhl-u5-ev-q7 | foundation | p1 | 2m | For a given photocell and metal surface, the stopping potential depends on:
+physhl-u5-ev-q8 | core | p1 | 2m | When the intensity of light above the threshold frequency is increased, the quantity that increases is the:
+physhl-u5-ev-q9 | core | p1 | 2m | Wave-particle duality of light means that:
+physhl-u5-ev-q10 | core | p1 | 3m | Light of frequency $8.0\\times10^{14}$ Hz falls on a metal surface with work function $3.5\\times10^{-19}$ J. 
+physhl-u5-ev-q11 | challenge | p1 | 4m | Stopping potentials of 0.60 V and 1.50 V are measured for light frequencies $6.5\\times10^{14}$ Hz and $9.0\\t
+physhl-u5-ev-q12 | core | p1 | 3m | Photoelectrons are emitted with a maximum kinetic energy of $5.0\\times10^{-19}$ J. Determine the stopping pot
+physhl-u5-ev-q13 | challenge | p1 | 4m | For a certain metal surface, the stopping potential is 1.00 V when illuminated with light of frequency $8.0\\t
+physhl-u5-ev-q14 | core | p2 | 5m | Explain why, in the photoelectric effect, the stopping potential is independent of the light intensity while t
+physhl-u5-ev-q15 | challenge | p2 | 6m | Describe how Millikan's experiment provided evidence for the photon model of light, including the measurements
+physhl-u5-ev-q16 | challenge | p3 | 8m | In a Millikan-type experiment, stopping potentials of 0.50 V and 1.30 V are recorded for frequencies $6.0\\tim
+### ib-phys-hl-2\unit-5\lesson-5-2.ts
+physhl-u5-db-q1 | foundation | p1 | 2m | The de Broglie wavelength of a particle is:
+physhl-u5-db-q2 | core | p1 | 3m | Explain why de Broglie wavelengths are only significant for microscopic particles, not everyday objects.
+physhl-u5-db-q3 | challenge | p2 | 4m | An electron and a proton have the same kinetic energy. (a) Which has the larger de Broglie wavelength? (b) Exp
+physhl-u5-db-q4 | challenge | p3 | 8m | Electrons are accelerated through a potential difference of 100 V before hitting a crystal.
+physhl-u5-db-q5 | foundation | p1 | 2m | The de Broglie wavelength $\\lambda$ of a moving particle is inversely proportional to:
+physhl-u5-db-q6 | core | p1 | 2m | An electron and a neutron travel at the same speed. The particle with the larger de Broglie wavelength is the:
+physhl-u5-db-q7 | foundation | p1 | 2m | The de Broglie wavelength of a 1 kg object moving at 1 m/s is approximately:
+physhl-u5-db-q8 | core | p1 | 2m | If the speed of a particle (moving much slower than light) is doubled, its de Broglie wavelength:
+physhl-u5-db-q9 | challenge | p1 | 2m | The Compton wavelength of a particle is defined as:
+physhl-u5-db-q10 | core | p1 | 3m | Calculate the de Broglie wavelength of an electron ($m = 9.11\\times10^{-31}$ kg) moving at $2.0\\times10^6$ m
+physhl-u5-db-q11 | core | p1 | 3m | A neutron ($m = 1.67\\times10^{-27}$ kg) moves at $4.0\\times10^3$ m/s. Calculate its de Broglie wavelength. (
+physhl-u5-db-q12 | challenge | p2 | 4m | An electron has a de Broglie wavelength of $1.0\\times10^{-10}$ m. Calculate its speed. ($m_e = 9.11\\times10^
+physhl-u5-db-q13 | challenge | p2 | 5m | An electron has kinetic energy $1.6\\times10^{-18}$ J. Calculate its de Broglie wavelength. ($m_e = 9.11\\time
+physhl-u5-db-q14 | challenge | p2 | 4m | An electron ($m = 9.11\\times10^{-31}$ kg) and a proton ($m = 1.67\\times10^{-27}$ kg) each have kinetic energ
+physhl-u5-db-q15 | challenge | p2 | 5m | Explain why the wave properties of a bullet fired from a rifle are never observed, even though de Broglie's fo
+physhl-u5-db-q16 | challenge | p3 | 8m | Electrons are accelerated from rest through a potential difference of 200 V before reaching a diffraction grat
+physhl-u5-ed-q1 | foundation | p1 | 2m | The Davisson–Germer experiment demonstrated that:
+physhl-u5-ed-q2 | core | p1 | 3m | Explain how a crystal can act as a diffraction grating for electrons.
+physhl-u5-ed-q3 | challenge | p2 | 4m | Explain why the double-slit experiment with electrons demonstrates wave-particle duality more dramatically tha
+physhl-u5-ed-q4 | challenge | p3 | 8m | In an electron diffraction experiment, electrons with de Broglie wavelength 0.10 nm pass through a crystal wit
+physhl-u5-ed-q5 | foundation | p1 | 2m | The observation of a diffraction pattern when electrons pass through a thin crystal shows that:
+physhl-u5-ed-q6 | core | p1 | 2m | In the Davisson–Germer experiment, electrons scattered from a nickel crystal showed intensity maxima at partic
+physhl-u5-ed-q7 | core | p1 | 2m | A crystal can act as a diffraction grating for electrons because:
+physhl-u5-ed-q8 | core | p1 | 2m | Electrons are preferred over X-rays in electron microscopes mainly because:
+physhl-u5-ed-q9 | challenge | p1 | 2m | If the accelerating voltage applied to the electrons in a diffraction experiment is increased, the first-order
+physhl-u5-ed-q10 | core | p1 | 3m | Electrons with de Broglie wavelength 0.10 nm strike a crystal with atomic spacing 0.20 nm. Calculate the angle
+physhl-u5-ed-q11 | core | p1 | 3m | Calculate the speed of an electron whose de Broglie wavelength is $2.0\\times10^{-10}$ m. ($m_e = 9.11\\times1
+physhl-u5-ed-q12 | core | p1 | 3m | Electrons are accelerated from rest through a potential difference of 50 V. Calculate their kinetic energy in 
+physhl-u5-ed-q13 | challenge | p2 | 4m | An electron ($m_e = 9.11\\times10^{-31}$ kg) and a neutron ($m_n = 1.67\\times10^{-27}$ kg) both move at $1.0\
+physhl-u5-ed-q14 | core | p2 | 5m | Describe how electron diffraction is used to determine the structure of a crystal, referring to the role of th
+physhl-u5-ed-q15 | challenge | p2 | 6m | Explain the significance of the electron double-slit experiment (where an interference pattern forms even when
+physhl-u5-ed-q16 | challenge | p3 | 8m | Electrons with de Broglie wavelength 0.15 nm are directed at a crystal with atomic spacing 0.30 nm.
+### ib-phys-hl-2\unit-5\lesson-5-3.ts
+physhl-u5-el-q1 | foundation | p1 | 2m | An emission spectrum consists of:
+physhl-u5-el-q2 | core | p1 | 3m | Explain why atomic spectra consist of discrete lines rather than a continuous spectrum.
+physhl-u5-el-q3 | challenge | p2 | 4m | An absorption spectrum of a gas shows dark lines at the SAME wavelengths as the emission spectrum of the same 
+physhl-u5-el-q4 | challenge | p3 | 8m | Starlight passing through a cool gas cloud shows absorption lines. Analysis reveals lines at 656 nm and 486 nm
+physhl-u5-el-q5 | foundation | p1 | 2m | When an electron makes a transition from a higher to a lower energy level in an atom, it:
+physhl-u5-el-q6 | core | p1 | 2m | An electron in an atom can absorb a photon only if:
+physhl-u5-el-q7 | core | p1 | 2m | The Balmer series of the hydrogen spectrum consists of transitions:
+physhl-u5-el-q8 | foundation | p1 | 2m | Each element produces a unique line spectrum because:
+physhl-u5-el-q9 | core | p1 | 2m | A bright line emission spectrum is produced when:
+physhl-u5-el-q10 | core | p1 | 4m | An electron transition in an atom releases energy $\\Delta E = 2.5\\times10^{-19}$ J. Calculate the frequency 
+physhl-u5-el-q11 | core | p1 | 3m | A photon of wavelength 500 nm is absorbed by an atom, causing an electron to move to a higher level. Calculate
+physhl-u5-el-q12 | challenge | p1 | 4m | A photon of wavelength 450 nm is emitted by an atom. Calculate its energy in joules and in electronvolts. ($h 
+physhl-u5-el-q13 | challenge | p2 | 3m | Two transitions in an atom have energy gaps $\\Delta E_A = 3.0\\times10^{-19}$ J and $\\Delta E_B = 1.5\\times
+physhl-u5-el-q14 | core | p2 | 5m | Describe how the emission line spectrum of an element is produced, from the excitation of the atoms to the obs
+physhl-u5-el-q15 | challenge | p2 | 6m | Explain how astronomers use absorption spectra to determine both the composition and the temperature of stars.
+physhl-u5-el-q16 | challenge | p3 | 8m | The energy levels of hydrogen are $E_1 = -13.6$ eV, $E_2 = -3.4$ eV, $E_3 = -1.51$ eV and $E_4 = -0.85$ eV ($1
+physhl-u5-laser-q1 | foundation | p1 | 2m | Laser light is described as:
+physhl-u5-laser-q2 | core | p1 | 3m | Explain the difference between spontaneous and stimulated emission.
+physhl-u5-laser-q3 | challenge | p2 | 4m | Explain why population inversion is necessary for laser operation.
+physhl-u5-laser-q4 | challenge | p3 | 8m | A ruby laser uses chromium ions in an aluminium oxide crystal as the gain medium.
+physhl-u5-laser-q5 | foundation | p1 | 2m | In stimulated emission, the photon emitted by the atom is identical to the stimulating photon in:
+physhl-u5-laser-q6 | core | p1 | 2m | Population inversion in a laser gain medium means that:
+physhl-u5-laser-q7 | foundation | p1 | 2m | The two mirrors at the ends of a laser cavity are:
+physhl-u5-laser-q8 | core | p1 | 2m | The role of 'pumping' in a laser is to:
+physhl-u5-laser-q9 | foundation | p1 | 2m | Monochromatic light is light that:
+physhl-u5-laser-q10 | core | p1 | 3m | A helium–neon laser emits light of wavelength 632.8 nm. Calculate the energy of each photon. ($h = 6.63\\times
+physhl-u5-laser-q11 | core | p1 | 3m | Calculate the frequency of the light emitted by a laser of wavelength 650 nm. ($c = 3.0\\times10^8$ m/s)
+physhl-u5-laser-q12 | challenge | p2 | 4m | A laser pulse delivers 10 mJ of energy at a wavelength of 650 nm. Calculate the number of photons in the pulse
+physhl-u5-laser-q13 | challenge | p2 | 3m | A laser transition has wavelength 550 nm. Calculate the energy gap between the two levels involved, in electro
+physhl-u5-laser-q14 | core | p2 | 5m | Explain the role of each of the two mirrors in a laser cavity.
+physhl-u5-laser-q15 | challenge | p2 | 6m | Explain why ordinary light sources (such as a lamp or the Sun) produce incoherent light while a laser produces
+physhl-u5-laser-q16 | challenge | p3 | 8m | A three-level laser uses a gain medium pumped by an external energy source, with photons bouncing between two 
+### ib-phys-hl-2\unit-6\lesson-6-1.ts
+physhl-u6-md-q1 | foundation | p1 | 2m | The mass defect is:
+physhl-u6-md-q2 | core | p1 | 3m | Explain why a nucleus is more stable than its separate nucleons.
+physhl-u6-md-q3 | challenge | p2 | 4m | The mass defect of a nucleus is $3.0\\times10^{-2}$ u. Calculate the binding energy ($1\\text{ u} = 1.66\\time
+physhl-u6-md-q4 | challenge | p3 | 8m | The binding energy per nucleon curve peaks at iron-56.
+physhl-u6-md-q5 | core | p1 | 4m | A lithium-7 nucleus ($Z=3$, $A=7$) has mass $7.0144$ u. The masses of a proton and a neutron are $1.0073$ u an
+physhl-u6-md-q6 | foundation | p1 | 2m | Binding energy per nucleon is found by dividing the total binding energy by:
+physhl-u6-md-q7 | core | p1 | 2m | Which of these nuclei has the greatest binding energy per nucleon?
+physhl-u6-md-q8 | challenge | p1 | 4m | An oxygen-16 nucleus ($Z=8$, $N=8$) has mass $15.995$ u. Calculate its binding energy in MeV. (Mass of proton 
+physhl-u6-md-q9 | core | p2 | 3m | A nucleus has a binding energy of $4.48\\times10^{-11}$ J. Express this in MeV. ($1\\text{ eV}=1.6\\times10^{-
+physhl-u6-md-q10 | challenge | p1 | 2m | A free neutron is unstable and decays spontaneously, but a neutron inside a stable nucleus does not. The best 
+physhl-u6-md-q11 | core | p2 | 5m | Explain, with reference to the binding energy per nucleon curve, why energy is released when two light nuclei 
+physhl-u6-md-q12 | challenge | p3 | 7m | Nucleus X has mass number $A=200$ and binding energy per nucleon $7.6$ MeV. Nucleus Y has mass number $A=100$ 
+physhl-u6-md-q13 | foundation | p1 | 2m | The mass defect of a nucleus is $0.020$ u. Express this in units of $10^{-29}$ kg. ($1\\text{ u}=1.66\\times10
+physhl-u6-md-q14 | core | p1 | 4m | A helium-4 nucleus has mass $4.0015$ u. Calculate its binding energy in MeV. (Mass of proton $=1.0073$ u, neut
+physhl-u6-md-q15 | core | p2 | 2m | For a nucleus with a small mass number ($A<56$), energy can be released by:
+physhl-u6-md-q16 | challenge | p1 | 2m | Two nuclei have the same mass number $A$. Nucleus P has a larger total binding energy than nucleus Q. It follo
+physhl-u6-ns-q1 | foundation | p1 | 2m | The strong nuclear force acts between:
+physhl-u6-ns-q2 | core | p1 | 3m | Explain why heavy stable nuclei have more neutrons than protons.
+physhl-u6-ns-q3 | challenge | p2 | 4m | Explain why a nucleus with too many neutrons undergoes beta-minus decay.
+physhl-u6-ns-q4 | challenge | p3 | 8m | Consider the nuclei: helium-4 (2p, 2n), carbon-12 (6p, 6n), iron-56 (26p, 30n), uranium-238 (92p, 146n).
+physhl-u6-ns-q5 | foundation | p1 | 2m | The strong nuclear force is most accurately described as:
+physhl-u6-ns-q6 | core | p1 | 2m | For stable heavy nuclei, the neutron-to-proton ratio is generally:
+physhl-u6-ns-q7 | core | p1 | 2m | A proton-rich nucleus is most likely to undergo:
+physhl-u6-ns-q8 | core | p1 | 2m | Lead-208 has $Z=82$ and $A=208$. Calculate its neutron-to-proton ratio.
+physhl-u6-ns-q9 | foundation | p1 | 2m | A nucleus contains 50 protons and 70 neutrons. What is its mass number $A$?
+physhl-u6-ns-q10 | challenge | p2 | 3m | A stable nucleus has $N/Z=1.5$ and atomic number $Z=60$. Calculate its neutron number $N$.
+physhl-u6-ns-q11 | core | p1 | 2m | Uranium-238 has $Z=92$ and $A=238$. How many neutrons does it contain?
+physhl-u6-ns-q12 | core | p2 | 3m | Carbon-14 ($Z=6$) undergoes beta-minus decay. What is the atomic number of the daughter nucleus?
+physhl-u6-ns-q13 | challenge | p2 | 3m | Sodium-22 ($Z=11$) undergoes beta-plus decay. What is the atomic number of the daughter nucleus?
+physhl-u6-ns-q14 | challenge | p2 | 3m | Beryllium-7 ($Z=4$) undergoes electron capture. What is the atomic number of the daughter nucleus?
+physhl-u6-ns-q15 | challenge | p1 | 2m | Which statement best explains why extra neutrons help stabilise a heavy nucleus?
+physhl-u6-ns-q16 | challenge | p1 | 2m | Which nucleus is expected to be especially stable because it has a 'magic number' of nucleons?
+### ib-phys-hl-2\unit-6\lesson-6-2.ts
+physhl-u6-dt-q1 | foundation | p1 | 2m | In beta-minus decay, a neutron converts to:
+physhl-u6-dt-q2 | core | p1 | 3m | Write the decay equation for $^{210}_{84}\\text{Po}$ undergoing alpha decay.
+physhl-u6-dt-q3 | challenge | p2 | 4m | A radioactive nucleus undergoes beta-plus decay. Explain what happens to the proton number and neutron number,
+physhl-u6-dt-q4 | challenge | p3 | 8m | Uranium-238 undergoes a decay series: $^{238}_{92}\\text{U} \\to ^{234}_{90}\\text{Th} \\to ^{234}_{91}\\text{
+physhl-u6-dt-q5 | foundation | p1 | 2m | In alpha decay, the daughter nucleus has:
+physhl-u6-dt-q6 | foundation | p1 | 2m | Beta-minus decay emits:
+physhl-u6-dt-q7 | core | p1 | 2m | A nucleus in an excited state emits a gamma photon. Which statement is correct?
+physhl-u6-dt-q8 | challenge | p1 | 2m | In electron capture, the nucleus:
+physhl-u6-dt-q9 | core | p1 | 2m | $^{14}_{6}\\text{C}\\to^{14}_{7}\\text{N}+{}^0_{-1}\\beta+\\bar{\\nu}$ is an example of:
+physhl-u6-dt-q10 | foundation | p1 | 2m | Polonium-210 undergoes alpha decay. What is the mass number of the daughter nucleus?
+physhl-u6-dt-q11 | core | p1 | 2m | Uranium-238 ($Z=92$) undergoes alpha decay. What is the atomic number of the daughter nucleus?
+physhl-u6-dt-q12 | core | p2 | 3m | Cobalt-60 ($Z=27$) undergoes beta-minus decay. What is the atomic number of the daughter nucleus?
+physhl-u6-dt-q13 | challenge | p2 | 3m | Nitrogen-13 ($Z=7$) undergoes beta-plus decay. What is the atomic number of the daughter nucleus?
+physhl-u6-dt-q14 | challenge | p2 | 3m | A nucleus emits an alpha particle and the daughter has $A=206$. What was the parent mass number?
+physhl-u6-dt-q15 | core | p1 | 2m | An excited nuclear state lies $2.2\\text{ MeV}$ above the ground state. What is the energy of the emitted gamm
+physhl-u6-dt-q16 | core | p2 | 2m | Sodium-22 undergoes beta-plus decay. What is the mass number of the daughter nucleus?
+physhl-u6-dl-q1 | foundation | p1 | 2m | The half-life of a radioactive isotope is:
+physhl-u6-dl-q2 | core | p1 | 3m | A sample has initial activity 400 Bq and half-life 10 days. Calculate the activity after 30 days.
+physhl-u6-dl-q3 | challenge | p2 | 4m | Explain how carbon-14 dating works and state its limitations.
+physhl-u6-dl-q4 | challenge | p3 | 8m | A radioactive sample has initial activity 1000 Bq. After 20 days, activity is 125 Bq.
+physhl-u6-dl-q5 | foundation | p1 | 2m | The decay constant $\\lambda$ is best described as:
+physhl-u6-dl-q6 | foundation | p1 | 2m | One becquerel (Bq) is equivalent to:
+physhl-u6-dl-q7 | core | p1 | 2m | The activity $A$ of a sample is related to the number of undecayed nuclei $N$ by:
+physhl-u6-dl-q8 | core | p1 | 2m | After $n$ half-lives, the fraction of nuclei remaining is:
+physhl-u6-dl-q9 | core | p1 | 2m | Carbon-14 dating is limited mainly because:
+physhl-u6-dl-q10 | challenge | p2 | 4m | A sample initially contains $N_0=1.0\\times10^6$ undecayed nuclei. The decay constant is $\\lambda=0.10\\text{
+physhl-u6-dl-q11 | core | p2 | 3m | A radioactive isotope has decay constant $\\lambda=0.050\\text{ day}^{-1}$. Calculate its half-life.
+physhl-u6-dl-q12 | core | p2 | 3m | A sample has $N=5.0\\times10^4$ undecayed nuclei and $\\lambda=0.020\\text{ s}^{-1}$. Calculate its activity.
+physhl-u6-dl-q13 | challenge | p2 | 3m | An isotope has half-life $t_{1/2}=8.0$ days. Calculate its decay constant in day$^{-1}$.
+physhl-u6-dl-q14 | foundation | p1 | 2m | A sample starts with $2.4\\times10^6$ nuclei and has half-life 2 days. How many nuclei remain after 6 days?
+physhl-u6-dl-q15 | challenge | p2 | 4m | An organic sample contains one quarter of the carbon-14 activity expected in living material. Given $t_{1/2}=5
+physhl-u6-dl-q16 | challenge | p2 | 4m | A source has initial activity $640$ Bq and half-life $4.0$ days. Calculate its activity after $10$ days.
+### ib-phys-hl-2\unit-6\lesson-6-3.ts
+physhl-u6-fi-q1 | foundation | p1 | 2m | Nuclear fission is:
+physhl-u6-fi-q2 | core | p1 | 3m | Explain why a chain reaction occurs in nuclear fission.
+physhl-u6-fi-q3 | challenge | p2 | 4m | Explain the role of control rods in a nuclear reactor.
+physhl-u6-fi-q4 | challenge | p3 | 8m | A nuclear reactor uses enriched uranium-235 fuel.
+physhl-u6-fi-q5 | foundation | p1 | 2m | The main role of the moderator in a thermal fission reactor is to:
+physhl-u6-fi-q6 | foundation | p1 | 2m | Critical mass is:
+physhl-u6-fi-q7 | core | p1 | 2m | Control rods in a reactor are usually made from materials such as cadmium or boron because they:
+physhl-u6-fi-q8 | core | p1 | 2m | Most of the heat produced in a fission reactor comes from:
+physhl-u6-fi-q9 | challenge | p1 | 2m | A reactor is critical when, on average:
+physhl-u6-fi-q10 | core | p2 | 3m | In $^{235}_{92}\\text{U}+{}^1_0\\text{n}\\to^{141}_{56}\\text{Ba}+^{92}_{36}\\text{Kr}+x{}^1_0\\text{n}$, find
+physhl-u6-fi-q11 | challenge | p2 | 4m | Uranium-235 captures a neutron and fissions into barium-141, an unknown fragment, and two neutrons. Find the m
+physhl-u6-fi-q12 | core | p2 | 3m | One U-235 fission releases about $200\\text{ MeV}$. Convert this energy to joules. ($1\\text{ eV}=1.6\\times10
+physhl-u6-fi-q13 | challenge | p2 | 4m | A reactor performs $1.0\\times10^{15}$ fissions per second, each releasing $3.2\\times10^{-11}$ J. Calculate t
+physhl-u6-fi-q14 | core | p2 | 4m | Each U-235 fission releases $3.2\\times10^{-11}$ J. Calculate how many fissions are needed to release $1.0$ J.
+physhl-u6-fi-q15 | foundation | p1 | 2m | In a steady critical reactor, the effective multiplication factor is approximately:
+physhl-u6-fi-q16 | challenge | p2 | 4m | A fission releases $3.2\\times10^{-11}$ J. Calculate the mass equivalent converted by $E=mc^2$, using $c=3.0\\
+physhl-u6-fu-q1 | foundation | p1 | 2m | Nuclear fusion is:
+physhl-u6-fu-q2 | core | p1 | 3m | Explain why fusion requires extremely high temperatures.
+physhl-u6-fu-q3 | challenge | p2 | 4m | Compare nuclear fission and fusion in terms of fuel, waste, and energy released.
+physhl-u6-fu-q4 | challenge | p3 | 8m | The Sun produces energy through the proton-proton chain.
+physhl-u6-fu-q5 | foundation | p1 | 2m | Fusion reactions typically use fuel consisting of:
+physhl-u6-fu-q6 | foundation | p1 | 2m | The very high temperature needed for fusion mainly allows nuclei to:
+physhl-u6-fu-q7 | core | p1 | 2m | In $^2_1\\text{H}+^3_1\\text{H}\\to^4_2\\text{He}+^1_0\\text{n}$, the released energy is about:
+physhl-u6-fu-q8 | core | p1 | 2m | Magnetic confinement in a tokamak is used to:
+physhl-u6-fu-q9 | challenge | p1 | 2m | Compared with fission, a major advantage of fusion fuel is that it is:
+physhl-u6-fu-q10 | core | p2 | 2m | In $^2_1\\text{H}+^3_1\\text{H}\\to^4_2\\text{He}+x{}^1_0\\text{n}$, find $x$.
+physhl-u6-fu-q11 | challenge | p2 | 3m | In the overall proton-proton reaction $4{}^1_1\\text{H}\\to^4_2\\text{He}+2{}^0_{+1}\\beta^++2\\nu+\\gamma$, h
+physhl-u6-fu-q12 | core | p2 | 3m | A D-T fusion reaction releases $17.6\\text{ MeV}$. Convert this to joules. ($1\\text{ eV}=1.6\\times10^{-19}\\
+physhl-u6-fu-q13 | challenge | p2 | 3m | The mass defect in a fusion reaction is $0.018\\text{ u}$. Given $1\\text{ u}=931.5\\text{ MeV}\\,c^{-2}$, cal
+physhl-u6-fu-q14 | challenge | p2 | 4m | A fusion experiment completes $5.0\\times10^{19}$ reactions, each releasing $2.8\\times10^{-12}$ J. Calculate 
+physhl-u6-fu-q15 | core | p2 | 4m | A fusion device produces $1.0\\times10^{20}$ reactions per second, each releasing $2.8\\times10^{-12}$ J. Calc
+physhl-u6-fu-q16 | challenge | p2 | 3m | A D-T fusion releases $17.6\\text{ MeV}$ and involves 5 nucleons in total. Calculate the approximate energy re

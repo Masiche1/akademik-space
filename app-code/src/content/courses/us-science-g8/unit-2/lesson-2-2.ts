@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forceFigure, processFigure } from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "s8-u2-lesson-2-2",
@@ -57,14 +58,17 @@ export const lesson22: Lesson = {
           {
             heading: "Light is an electromagnetic wave",
             body: "Visible light is one part of a family of **electromagnetic (EM) waves**. Unlike sound, EM waves do **not** need a medium, so they can travel through the vacuum of space. All EM waves travel at the same speed in a vacuum: about $3.0 \\times 10^{8}\\text{ m/s}$.\n\nBecause the speed is fixed, the wave equation $v = f\\lambda$ shows that waves with a higher frequency have a shorter wavelength.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Light is an electromagnetic wave" }),
           },
           {
             heading: "The spectrum in order",
             body: "From **lowest** frequency (longest wavelength) to **highest** frequency (shortest wavelength):\n\n**radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays**\n\nHigher-frequency waves carry more energy per wave. That is why ultraviolet, X-rays and gamma rays can damage living cells, while radio waves are generally harmless.\n\nWithin visible light, red has the lowest frequency and longest wavelength, and violet has the highest frequency and shortest wavelength.",
+            figure: processFigure([{"title":"From lowest frequency (longest wave…","icon":"arrow-right"},{"title":"radio waves, microwaves, infrared…","icon":"flask"},{"title":"Higher-frequency waves carry more e…","icon":"check-circle"},{"title":"That is why ultraviolet, X-rays and…","icon":"book-open"},{"title":"Within visible light, red has the l…","icon":"leaf"}], { caption: "The spectrum in order" }),
           },
           {
             heading: "Uses and hazards",
             body: "- **Radio waves**: broadcasting and communication.\n- **Microwaves**: cooking and cell phone signals.\n- **Infrared**: remote controls, heat lamps and thermal cameras.\n- **Visible light**: seeing, and fiber-optic communication.\n- **Ultraviolet**: sterilizing water; too much causes sunburn and skin cancer.\n- **X-rays**: medical images of bones; limited use because they damage cells.\n- **Gamma rays**: treating cancer and sterilizing equipment; very harmful to cells.",
+            figure: acctTable(["Key point"], [["Radio waves: broadcasting and communication."],["Microwaves: cooking and cell phone signals."],["Infrared: remote controls, heat lamps and thermal cameras."],["Visible light: seeing, and fiber-optic communication."]], { caption: "Uses and hazards" }),
           },
         ],
         keyFormulas: [
@@ -84,6 +88,7 @@ export const lesson22: Lesson = {
             "A radio station broadcasts at a frequency of $1.0 \\times 10^{8}\\text{ Hz}$. Radio waves travel at $3.0 \\times 10^{8}\\text{ m/s}$. Calculate the wavelength.",
           solution:
             "Rearrange $v = f\\lambda$ to $\\lambda = \\dfrac{v}{f}$. Substitute: $\\lambda = \\dfrac{3.0 \\times 10^{8}}{1.0 \\times 10^{8}} = 3.0\\text{ m}$.",
+          figure: acctTable(["Key point"], [["Rearrange v = f to = v f ."],["Substitute: $ = 3."],["0 10 8 1."],["0 10 8 = 3."]], { caption: "A radio station broadcasts at a frequency of 1.0 10 8 Hz . Radio wave…" }),
         },
       },
       questions: [
@@ -359,14 +364,17 @@ export const lesson22: Lesson = {
           {
             heading: "Reflection",
             body: "When light hits a surface it can bounce off. This is **reflection**. Angles are measured from the **normal**, a line at $90^\\circ$ to the surface. The **law of reflection** says:\n\n$$\\text{angle of incidence} = \\text{angle of reflection}$$\n\nA smooth, shiny surface such as a mirror gives a clear image because all the reflected rays leave in the same direction. A rough surface scatters light in many directions, so no clear image forms.",
+            figure: acctTable(["Key point"], [["When light hits a surface it can bounce off."],["This is reflection."],["Angles are measured from the normal, a line at 90 to the surface."],["The law of reflection says:"]], { caption: "Reflection" }),
           },
           {
             heading: "Refraction",
             body: "When light passes from one material into another, its speed changes and it can change direction. This is **refraction**. Light entering a denser material such as glass or water from air slows down and bends **toward** the normal. Leaving the denser material it speeds up and bends **away** from the normal. A straw in water looks bent because of refraction. Lenses use refraction to focus light.",
+            figure: forceFigure({ forces: [{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "Refraction" }),
           },
           {
             heading: "Absorption and transmission",
             body: "When light hits a material it can be reflected, absorbed, transmitted, or a mixture.\n\n- **Transparent** materials transmit most light (clear glass).\n- **Translucent** materials transmit some light, scattered (frosted glass).\n- **Opaque** materials absorb or reflect all light (wood, metal).\n\nAbsorbed light energy transfers to the material, usually warming it. The color of an object depends on which colors it reflects: a red shirt reflects red light and absorbs the other colors. A white object reflects all colors; a black object absorbs nearly all.",
+            figure: acctTable(["Key point"], [["Transparent materials transmit most light (clear glass)."],["Translucent materials transmit some light, scattered (frosted glass)."],["Opaque materials absorb or reflect all light (wood, metal)."]], { caption: "Absorption and transmission" }),
           },
         ],
         keyFormulas: [
@@ -389,6 +397,7 @@ export const lesson22: Lesson = {
             "A ray of light hits a flat mirror with an angle of incidence of $40^\\circ$. State the angle of reflection and the angle between the incident ray and the reflected ray.",
           solution:
             "By the law of reflection, the angle of reflection is $40^\\circ$. The angle between the two rays is $40^\\circ + 40^\\circ = 80^\\circ$.",
+          figure: acctTable(["Key point"], [["By the law of reflection, the angle of reflection is 40 ."],["The angle between the two rays is 40 + 40 = 80 ."]], { caption: "A ray of light hits a flat mirror with an angle of incidence of 40…" }),
         },
       },
       questions: [
@@ -652,6 +661,42 @@ export const lesson22: Lesson = {
             ],
             examinerNote:
               "(a) Allow mirror as an additional correct opaque answer if only one opaque answer is required. (e) Allow any valid method to improve precision or reliability.",
+          },
+        },
+        {
+          id: "s8-u2-light-interactions-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Light — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

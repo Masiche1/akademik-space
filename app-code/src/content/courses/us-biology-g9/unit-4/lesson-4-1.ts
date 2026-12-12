@@ -1,4 +1,8 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "bio9-u4-lesson-4-1",
@@ -59,14 +63,37 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Four lines of evidence",
+            figure: acctTable(
+              ["Evidence", "What it shows"],
+              [
+                ["Fossils", "Organisms that lived in the past and their order in rock"],
+                ["Comparative anatomy", "Homologous structures point to common ancestry"],
+                ["Embryology", "Similar early development in related species"],
+                ["Molecular biology", "DNA and protein sequences are nearly identical in close relatives"],
+              ],
+              { caption: "Four independent lines of evidence for common ancestry" },
+            ),
             body: "Scientists test the claim that all life shares common ancestry with several independent lines of evidence that point to the same conclusion.\n\n- **Fossils**: rock layers show organisms in order of age. Transitional fossils such as *Tiktaalik* (fish with a neck and limb-like fins) show intermediate features between major groups.\n- **Comparative anatomy**: **homologous structures** have the same bone pattern but different functions. The forelimbs of a human, bat and whale all have one upper-arm bone, two lower-arm bones and finger bones, because they inherited the pattern from a common ancestor. **Analogous structures** (such as bird and insect wings) do the same job but evolved separately and do not show close ancestry. **Vestigial structures**, such as the tiny pelvis bones of whales, are reduced remnants of structures that were useful in ancestors.\n- **Embryology**: vertebrate embryos look very similar early in development, including pharyngeal pouches.\n- **Molecular evidence**: all living things use DNA and nearly the same genetic code.",
           },
           {
             heading: "Comparing DNA and protein sequences",
+            figure: acctTable(
+              ["Comparison", "Human vs chimpanzee", "Human vs cow", "Human vs frog"],
+              [["Amino acid differences in a protein", "0", "12", "25"]],
+              { caption: "Fewer molecular differences mean a more recent common ancestor" },
+            ),
             body: "Mutations accumulate in DNA over time at a roughly steady rate. When two species split from a common ancestor, their sequences start identical and then **gradually differ**. Therefore:\n\n- **Fewer** differences in DNA bases or amino acids means the species share a **more recent** common ancestor.\n- **More** differences means the split happened **longer ago**.\n\nThis lets scientists compare species that look very different, and the results usually agree with the fossil and anatomical evidence.",
           },
           {
             heading: "Reading a cladogram",
+            figure: processFigure(
+              [
+                { title: "Find the branches", subtitle: "Each branch point is a common ancestor", icon: "git-branch" },
+                { title: "Closer branch points", subtitle: "Mean more recent shared ancestry", icon: "arrow-right" },
+                { title: "Read relationships", subtitle: "Species sharing a node are more closely related", icon: "check-circle" },
+              ],
+              { caption: "A cladogram shows relatedness by shared branch points" },
+            ),
             body: "A **cladogram** is a branching tree. Each branch point (node) represents a **most recent common ancestor**. Characters that appear for the first time in a group are **shared derived characters** and are used to define branches.\n\nTo judge how closely related two species are, find the node where their lineages join. The **more recent** that node, the more closely related the species. Position at the tip of the tree does not mean 'more advanced', and one living species does not evolve from another living species: they share an ancestor.",
           },
         ],
@@ -90,6 +117,15 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "A protein has 0 amino acid differences between humans and chimpanzees, 12 between humans and cows, and 25 between humans and frogs. Rank the species by how closely related they are to humans, and explain.",
+          figure: acctTable(
+            ["Species pair", "Amino acid differences"],
+            [
+              ["Human - chimpanzee", "0"],
+              ["Human - cow", "12"],
+              ["Human - frog", "25"],
+            ],
+            { caption: "More differences = earlier common ancestor" },
+          ),
           solution:
             "Fewer differences means a more recent common ancestor, so the ranking from most to least closely related is chimpanzee (0), cow (12), frog (25). Mutations build up in each lineage after the split, so the frog lineage, with the most differences, split from the human lineage longest ago.",
         },
@@ -354,14 +390,43 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Four conditions",
+            figure: acctTable(
+              ["Condition", "Meaning"],
+              [
+                ["Variation", "Individuals in a population differ in traits"],
+                ["Heritability", "Differences are passed from parents to offspring"],
+                ["Differential survival", "Some variants survive and reproduce better"],
+                ["Overproduction", "More offspring are produced than can survive"],
+              ],
+              { caption: "The four conditions required for natural selection" },
+            ),
             body: "Natural selection occurs when four things are true:\n\n1. **Variation**: individuals in a population differ in traits.\n2. **Heritability**: at least some of that variation is controlled by alleles passed to offspring.\n3. **Overproduction and competition**: more offspring are born than the environment can support, so individuals compete for food, mates and space.\n4. **Differential survival and reproduction**: individuals with traits that suit the environment are more likely to survive and leave more offspring.\n\nThe alleles that help survival become **more frequent** in the next generation. Variation originates from **mutations**, and sexual reproduction shuffles alleles into new combinations.",
           },
           {
             heading: "Common misconceptions",
+            figure: processFigure(
+              [
+                { title: "Misconception", subtitle: "Organisms 'try' to adapt on purpose", icon: "x-circle" },
+                { title: "Reality", subtitle: "Selection acts on existing random variation", icon: "repeat" },
+                { title: "Misconception", subtitle: "Evolution has a goal or direction", icon: "x-circle" },
+                { title: "Reality", subtitle: "Change is driven by environment, not intent", icon: "check-circle" },
+              ],
+              { caption: "Natural selection has no purpose or foresight" },
+            ),
             body: "- Individuals do **not** change their genes because they 'need' to. Selection acts on variation that already exists.\n- Natural selection acts on **individuals**, but it is **populations** that evolve.\n- Traits acquired during life, such as larger muscles from exercise, are not inherited.\n- 'Fitness' means reproductive success, not strength.\n- Selection depends on the environment: a trait that helps in one environment may harm in another. When the environment changes, the favored trait can change too.",
           },
           {
             heading: "Interpreting evidence",
+            figure: acctTable(
+              ["Data type", "How it is used"],
+              [
+                ["Fossil record", "Shows change in traits over geological time"],
+                ["Comparative anatomy", "Homologous vs analogous structures"],
+                ["Molecular sequences", "Count differences to estimate relatedness"],
+                ["Observed selection", "Track trait frequencies before and after selection"],
+              ],
+              { caption: "Ways to test predictions about evolution" },
+            ),
             body: "Strong evidence for natural selection includes measured changes in trait frequency along with a clear environmental cause. In Galapagos finches, a drought left mostly large, hard seeds. Birds with deeper beaks could crack them and survived at higher rates. Their offspring also had deeper beaks, because beak depth is heritable, so the **average beak depth rose** in the next generation.\n\nFor percent calculations, use $\\text{percent survival}=\\dfrac{\\text{number surviving}}{\\text{starting number}}\\times100$ and $\\text{percent change}=\\dfrac{\\text{new}-\\text{old}}{\\text{old}}\\times100$.",
           },
         ],
@@ -385,6 +450,15 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "A population of 200 mice has 50 light mice and 150 dark mice on dark soil. Hawks eat 40 light mice and 30 dark mice. What percent of the survivors are light?",
+          figure: acctTable(
+            ["Group", "Before", "Eaten", "Survivors"],
+            [
+              ["Light mice", "50", "40", "10"],
+              ["Dark mice", "150", "30", "120"],
+              ["Total", "200", "70", "130"],
+            ],
+            { caption: "Predation on light versus dark mice" },
+          ),
           solution:
             "Light survivors: $50-40=10$. Dark survivors: $150-30=120$. Total survivors: $130$. Percent light: $\\dfrac{10}{130}\\times100\\approx7.7\\%$, down from $\\dfrac{50}{200}\\times100=25\\%$. Dark mice are better camouflaged, so they survive more and pass on their alleles.",
         },
@@ -666,6 +740,69 @@ export const lesson41: Lesson = {
             ],
             examinerNote:
               "(b) Allow 6.52 or 6.5. M1 for 0.6 / 9.2 (oe). Allow ecf from (a). (d) Allow 'raise chicks in the same conditions' for a controlled comparison.",
+          },
+        },
+        {
+          id: "bio9-u4-natural-selection-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the survival rate of finches with different beak depths feeding on hard seeds.\n\nUsing the figure, calculate the percentage increase in survival rate for finches with 9.0 mm beaks compared with finches with 5.0 mm beaks.",
+          figure: acctTable(
+            ["Beak depth (mm)", "Survival rate (%)"],
+            [
+              ["5.0", "2.4"],
+              ["7.0", "5.0"],
+              ["9.0", "8.6"],
+            ],
+            { caption: "Survival rate versus beak depth in a finch population" },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Percent increase",
+                answer: 258,
+                unit: "%",
+                tolerance: 1,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent change",
+                statement:
+                  "percent change = (new value - old value) / old value x 100%",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the survival rates from the figure: 2.4% at 5.0 mm and 8.6% at 9.0 mm.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Find the difference in survival rates.",
+                working: "8.6-2.4=6.2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Divide by the original value and convert to a percentage.",
+                working: "\\frac{6.2}{2.4}\\times100=258\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "258%",
+            commonErrors: [
+              "Dividing 8.6 by 2.4 and giving 358% (forgets to subtract first).",
+              "Giving the absolute difference 6.2% instead of the percent increase.",
+            ],
+            examinerNote: "M1 correct values read. M1 6.2. A1 258 (accept 257-259).",
           },
         },
       ],

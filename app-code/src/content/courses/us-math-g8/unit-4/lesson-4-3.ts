@@ -81,6 +81,44 @@ export const lesson43: Lesson = {
           problem:
             "Triangle has vertices (1,1), (3,1), (1,4). Translate by (2, -1).",
           solution: "New vertices: (3,0), (5,0), (3,3).",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 7], y: [-2, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [3, 1],
+                  [1, 4],
+                ],
+                fill: "none",
+                label: "original",
+                labelAt: [2, 2],
+              },
+              {
+                t: "polygon",
+                points: [
+                  [3, 0],
+                  [5, 0],
+                  [3, 3],
+                ],
+                dashed: true,
+                fill: "none",
+                label: "image",
+                labelAt: [4, 1],
+              },
+              { t: "label", at: [1, 1], text: "(1, 1)", offset: [-14, -10] },
+              { t: "label", at: [3, 1], text: "(3, 1)", offset: [0, -10] },
+              { t: "label", at: [1, 4], text: "(1, 4)", offset: [-14, 0] },
+              { t: "label", at: [3, 0], text: "(3, 0)", offset: [-14, -10] },
+              { t: "label", at: [5, 0], text: "(5, 0)", offset: [0, -10] },
+              { t: "label", at: [3, 3], text: "(3, 3)", offset: [10, 0] },
+            ],
+            caption: "Translation by $(2, -1)$ moves every point the same way.",
+          },
         },
       },
       questions: [
@@ -297,6 +335,137 @@ export const lesson43: Lesson = {
             examinerNote: "2+2+2+4 = 10.",
           },
         },
+        {
+          id: "m8-u4-transformations-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows point $P(3, 1)$ and its image $P'$ after a $90^\\circ$ counterclockwise rotation about the origin. Find the coordinates of $P'$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5, 5], y: [-4, 5] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [3, 1], label: "P(3, 1)" },
+              { t: "point", at: [-1, 3], label: "P'" },
+              {
+                t: "segment",
+                from: [3, 1],
+                to: [-1, 3],
+                dashed: true,
+              },
+            ],
+            caption: "Rotation $90^\\circ$ counterclockwise: $(x, y) \\to (-y, x)$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$-coordinate of $P'$", answer: -1 },
+              { label: "$y$-coordinate of $P'$", answer: 3 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Rotation 90 degrees counterclockwise",
+                statement: "$(x, y) \\to (-y, x)$ about the origin.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read $P'$ from the figure: $(-1, 3)$.",
+                working: "(-1, 3)",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Check with the rule: $(3, 1) \\to (-1, 3)$.",
+                working: "x=-1,\\ y=3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$P' = (-1, 3)$",
+            commonErrors: [
+              "Using the clockwise rule $(x, y) \\to (y, -x)$, giving $(1, -3)$.",
+              "Only swapping coordinates without changing signs.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-transformations-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows a triangle and its image after a dilation. The side of length $7$ in the original corresponds to the side marked $?$. Find the length of $?$, in units.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 21], y: [-1, 23] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [0, 7],
+                ],
+                fill: "none",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [7, 0],
+                  [19, 0],
+                  [7, 21],
+                ],
+                dashed: true,
+                fill: "none",
+              },
+              { t: "label", at: [2, -1], text: "4" },
+              { t: "label", at: [-1.6, 3.5], text: "7" },
+              { t: "label", at: [13, -1], text: "12" },
+              { t: "label", at: [5.4, 10.5], text: "?" },
+            ],
+            caption:
+              "Corresponding sides are in proportion: $\\frac{12}{4} = 3$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Length of $?", answer: 21, unit: "units" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Similar figures",
+                statement:
+                  "Corresponding sides of similar figures are proportional; the ratio is the scale factor.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The scale factor is $\\frac{12}{4} = 3$, so the image of the side of length $7$ is $3 \\times 7$.",
+                working: "3 \\times 7 = 21",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the length.",
+                working: "21",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$21$ units",
+            commonErrors: [
+              "Adding the difference $12 - 4 = 8$ to $7$ to get $15$.",
+              "Dividing $7$ by $3$ instead of multiplying.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -328,6 +497,27 @@ export const lesson43: Lesson = {
             "Data shows ice cream sales vs temperature with positive correlation. What does this mean?",
           solution:
             "Higher temperatures associated with more ice cream sales — but correlation isn't causation; both may depend on season.",
+          figure: {
+            kind: "graph",
+            x: [0, 9],
+            y: [0, 90],
+            series: [
+              {
+                kind: "points",
+                label: "Ice cream sales vs temperature",
+                points: [
+                  [1, 20],
+                  [2, 35],
+                  [3, 30],
+                  [4, 50],
+                  [5, 55],
+                  [6, 65],
+                  [7, 60],
+                  [8, 75],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -556,6 +746,130 @@ export const lesson43: Lesson = {
             examinerNote: "2+3+1+4 = 10.",
           },
         },
+        {
+          id: "m8-u4-data-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows a scatter plot with line of best fit $y=2x+10$. Use the line to predict the value of $y$ when $x=6$.",
+          figure: {
+            kind: "graph",
+            x: [0, 8],
+            y: [0, 30],
+            series: [
+              {
+                kind: "points",
+                label: "Data",
+                points: [
+                  [1, 11],
+                  [2, 15],
+                  [3, 17],
+                  [4, 19],
+                  [5, 21],
+                  [6, 24],
+                  [7, 25],
+                ],
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 10 },
+                label: "$y=2x+10$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Predicted $y$", answer: 22 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Line of best fit",
+                statement: "Predict $y$ by substituting $x$ into $y=mx+b$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Substitute $x = 6$ into the equation of the line.",
+                working: "y = 2(6) + 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "y = 22",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$y = 22$",
+            commonErrors: [
+              "Reading a data point instead of using the line (the point at $x=6$ is $24$, but the prediction uses the line).",
+              "Forgetting to add the intercept $10$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-data-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The scatter plot shows the relationship between two variables. Which statement describes the association?",
+          figure: {
+            kind: "graph",
+            x: [0, 9],
+            y: [0, 10],
+            series: [
+              {
+                kind: "points",
+                label: "Data",
+                points: [
+                  [1, 8],
+                  [2, 3],
+                  [3, 9],
+                  [4, 2],
+                  [5, 7],
+                  [6, 4],
+                  [7, 6],
+                  [8, 1],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Strong positive association" },
+              { id: "b", text: "Strong negative association" },
+              { id: "c", text: "No association" },
+              { id: "d", text: "Nonlinear association" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Association",
+                statement:
+                  "No association means the points show no upward or downward trend as $x$ increases.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The points are scattered with no clear upward or downward pattern, so there is no association.",
+                working: "\\text{no trend}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** No association",
+            commonErrors: [
+              "Seeing a pattern in random scatter; the points do not trend in either direction.",
+              "Confusing scattered points with a weak negative trend.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -593,6 +907,41 @@ export const lesson43: Lesson = {
             "A rectangular garden 20m × 15m has a path 2m wide around it. Find path area and cost if paving costs $\\$5$/m².",
           solution:
             "Outer: 24×19=456 m²; inner: 300 m²; path: 156 m²; cost: $780.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 26], y: [-1, 21] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [24, 0],
+                  [24, 19],
+                  [0, 19],
+                ],
+                fill: "none",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [2, 2],
+                  [22, 2],
+                  [22, 17],
+                  [2, 17],
+                ],
+                dashed: true,
+                fill: "none",
+              },
+              { t: "label", at: [12, -1], text: "24 m" },
+              { t: "label", at: [-1.6, 9.5], text: "19 m" },
+              { t: "label", at: [12, 9.5], text: "garden: 20 m × 15 m" },
+              { t: "label", at: [1, 18.6], text: "path: 2 m wide" },
+            ],
+            caption:
+              "Path area $=$ outer area $-$ inner area $= 456 - 300 = 156$ m$^2$.",
+          },
         },
       },
       questions: [
@@ -802,6 +1151,144 @@ export const lesson43: Lesson = {
               "(a) R=25h, P=22h (b) $330 (c) 14 hrs (d) 12 hrs at $30.",
             commonErrors: ["Forgetting costs; not rounding up hours."],
             examinerNote: "3+2+2+3 = 10.",
+          },
+        },
+        {
+          id: "m8-u4-synthesis-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows a rectangular garden $20$ m by $15$ m with a straight diagonal path from corner to corner. How long is the path, in meters?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 22], y: [-1, 17] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [20, 0],
+                  [20, 15],
+                  [0, 15],
+                ],
+                fill: "none",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [20, 15],
+                dashed: true,
+              },
+              { t: "label", at: [10, -1], text: "20 m" },
+              { t: "label", at: [-1.8, 7.5], text: "15 m" },
+              { t: "label", at: [11, 9.5], text: "path?" },
+              {
+                t: "rightAngle",
+                at: [20, 0],
+                from: [0, 0],
+                to: [20, 15],
+              },
+            ],
+            caption: "The diagonal is the hypotenuse of a $20$-$15$-$25$ triangle.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Path length", answer: 25, unit: "meters" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Pythagorean Theorem",
+                statement: "$d = \\sqrt{20^2 + 15^2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The diagonal is the hypotenuse: $d^2 = 400 + 225 = 625$.",
+                working: "d^2 = 625",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Take the square root.",
+                working: "d = 25",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$25$ m",
+            commonErrors: [
+              "Adding the sides: $20 + 15 = 35$.",
+              "Using $20^2 - 15^2$ instead of adding the squares.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-synthesis-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The graph shows data collected for $x$ values between $1$ and $7$, with a line of best fit. A prediction is made for $x = 12$ using the line. Why is this prediction unreliable?",
+          figure: {
+            kind: "graph",
+            x: [0, 14],
+            y: [0, 30],
+            series: [
+              {
+                kind: "points",
+                label: "Data ($x = 1$ to $7$)",
+                points: [
+                  [1, 6],
+                  [2, 8],
+                  [3, 10],
+                  [4, 13],
+                  [5, 15],
+                  [6, 17],
+                  [7, 19],
+                ],
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2.2, b: 3.5 },
+                label: "Line of best fit",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The line of best fit is curved" },
+              { id: "b", text: "$x=12$ is outside the data range (extrapolation)" },
+              { id: "c", text: "The slope is negative" },
+              { id: "d", text: "There are too many data points" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Extrapolation",
+                statement:
+                  "Predictions far outside the range of the data are unreliable because the pattern may not continue.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The data only covers $x = 1$ to $7$; $x = 12$ requires extending the line beyond the data (extrapolation).",
+                working: "12 > 7",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $x=12$ is outside the data range",
+            commonErrors: [
+              "Saying the prediction is always wrong; extrapolation is less reliable, not impossible.",
+              "Thinking more data points would fix the issue.",
+            ],
           },
         },
       ],

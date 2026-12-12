@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  processFigure,
+  xyFigure,
+  greenhouseFigure,
+} from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "cipuc-u2-lesson-2-2",
@@ -51,14 +57,78 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Polymers",
+            figure: acctTable(
+              ["Polymer", "Type", "Monomer(s)", "By-product"],
+              [
+                ["Poly(ethene)", "addition", "CH₂=CH₂", "none"],
+                ["PVC", "addition", "CH₂=CHCl", "none"],
+                ["PTFE", "addition", "CF₂=CF₂", "none"],
+                [
+                  "PET (polyester)",
+                  "condensation",
+                  "dicarboxylic acid + diol",
+                  "H₂O",
+                ],
+                [
+                  "Nylon-6,6",
+                  "condensation",
+                  "diamine + dicarboxylic acid",
+                  "H₂O",
+                ],
+                ["Protein", "condensation", "amino acids", "H₂O"],
+              ],
+              {
+                title: "Addition vs condensation polymers",
+                caption:
+                  "Addition: C=C opens, no by-product. Condensation: functional groups react, eliminating a small molecule (usually H₂O).",
+              },
+            ),
             body: "**Addition polymers** form from C=C monomers — repeating unit is the monomer minus the π bond: poly(ethene) –[CH₂–CH₂]–, PVC –[CH₂–CHCl]–, PTFE –[CF₂–CF₂]–. Properties depend on chains: LDPE branched (flexible, packaging), HDPE linear (rigid, bottles). **Condensation polymers**: polyester (dicarboxylic acid + diol → water eliminated), nylon-6,6 (diamines + dicarboxylic acids → HCl/water), proteins (amino acids → peptide bonds + water), DNA/RNA. Biodegradable polymers (starch-based) vs persistent plastics — disposal problems: landfill, incineration (toxic emissions), recycling (sorted by resin code), and microplastics.",
           },
           {
             heading: "Spectroscopic analysis",
+            figure: xyFigure({
+              view: { x: [400, 4000], y: [-5, 105] },
+              curves: [
+                {
+                  points: [
+                    [400, 95],
+                    [1600, 95],
+                    [1680, 60],
+                    [1720, 15],
+                    [1760, 60],
+                    [2400, 95],
+                    [2800, 55],
+                    [2920, 50],
+                    [3050, 60],
+                    [3150, 95],
+                    [3250, 92],
+                    [3350, 45],
+                    [3500, 60],
+                    [3650, 95],
+                    [4000, 95],
+                  ],
+                  smooth: true,
+                  label: "% transmittance",
+                },
+              ],
+              elements: [
+                { t: "label", at: [1720, 8], text: "C=O ~1700" },
+                { t: "label", at: [2920, 42], text: "C–H ~2900" },
+                { t: "label", at: [3350, 38], text: "O–H ~3300 (broad)" },
+                { t: "label", at: [2200, -2], text: "wavenumber / cm⁻¹" },
+              ],
+              caption:
+                "IR spectrum: characteristic absorption dips identify functional groups — O–H ~3300 (broad), C=O ~1700 (sharp, strong), C–H ~2900.",
+            }),
             body: "**Mass spectrometry**: molecular ion peak (M⁺) gives Mr; base peak is most stable fragment. Nitrogen rule: odd Mr → odd N count. **IR spectroscopy**: O–H stretch ~3200–3600 (broad for H-bonded), N–H ~3300, C=O ~1700 (sharp, strong), C–H ~2850–3000. **NMR**: ¹H chemical shift identifies environments — CH₃ ~0.9, CH₂ ~1.3, CH–O ~3.5–4.0; integration gives proton ratio; splitting (n+1 rule) reveals neighbours. Combined techniques uniquely identify unknown organic compounds.",
           },
           {
             heading: "Environmental chemistry",
+            figure: greenhouseFigure({
+              caption:
+                "Greenhouse effect: incoming solar radiation warms Earth; greenhouse gases (CO₂, CH₄, N₂O, water vapour) absorb outgoing infrared and re-radiate it back — enhanced by fossil-fuel combustion.",
+            }),
             body: "Fossil fuel combustion releases CO₂ (greenhouse gas), SO₂ (→ acid rain via H₂SO₄), NOₓ (photochemical smog → O₃), CO (incomplete combustion — toxic), particulates. Mitigation: catalytic converters (2CO + 2NO → 2CO₂ + N₂), flue-gas desulphurisation (CaO + SO₂ → CaSO₃/CaSO₄), low-sulphur fuels, catalytic cracking of heavy fractions. Greenhouse effect: gases absorb outgoing IR — enhanced effect causes warming. Alternatives: biofuels (carbon-neutral in theory), hydrogen fuel cells (2H₂ + O₂ → 2H₂O), solar/wind. Ozone layer: CFCs release Cl radicals destroying O₃ — Montreal Protocol phased them out.",
           },
         ],
@@ -76,6 +146,18 @@ export const lesson22: Lesson = {
         workedExample: {
           problem:
             "Identify the functional group from IR peaks at 3300 (broad) and 1715 cm⁻¹.",
+          figure: acctTable(
+            ["Peak / cm⁻¹", "Assignment", "Appearance"],
+            [
+              ["3300 (broad)", "O–H stretch", "broad — hydrogen bonded"],
+              ["1715", "C=O stretch", "sharp, strong"],
+            ],
+            {
+              title: "IR spectrum data",
+              caption:
+                "O–H plus C=O together indicate a carboxylic acid, –COOH.",
+            },
+          ),
           solution:
             "Broad 3300 → O–H (alcohol or carboxylic acid); 1715 → C=O. Together → carboxylic acid (–COOH).",
         },
@@ -120,6 +202,20 @@ export const lesson22: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "An IR spectrum shows a strong sharp peak at 1720 cm⁻¹ and no peak above 3000 cm⁻¹. What functional group is present?",
+          figure: acctTable(
+            ["Bond", "Wavenumber / cm⁻¹", "Typical appearance"],
+            [
+              ["O–H", "3200–3600", "broad if H-bonded"],
+              ["N–H", "~3300", "medium"],
+              ["C=O", "~1700", "sharp, strong"],
+              ["C–H", "2850–3000", "medium"],
+            ],
+            {
+              title: "IR frequency guide",
+              caption:
+                "1720 cm⁻¹ matches C=O; no peak above 3000 cm⁻¹ rules out O–H and N–H.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -151,6 +247,30 @@ export const lesson22: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Explain how a catalytic converter reduces vehicle emissions.",
+          figure: processFigure(
+            [
+              {
+                title: "2CO + 2NO",
+                subtitle: "toxic exhaust gases",
+                icon: "flask",
+              },
+              {
+                title: "Pt/Rh/Pd catalyst",
+                subtitle: "surface reaction",
+                icon: "atom",
+              },
+              {
+                title: "2CO₂ + N₂",
+                subtitle: "less harmful products",
+                icon: "flask-conical",
+              },
+            ],
+            {
+              layout: "row",
+              caption:
+                "Catalytic converter: CO is oxidised to CO₂ and NOₓ is reduced to N₂ over a platinum-group catalyst.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -269,6 +389,18 @@ export const lesson22: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "0.50 mol of ethene undergoes complete addition polymerisation. Calculate the mass of poly(ethene) formed. ($M_r$ of the repeat unit C₂H₄ = 28)",
+          figure: acctTable(
+            ["Step", "Calculation", "Result"],
+            [
+              ["n(repeat units)", "1 ethene → 1 –CH₂–CH₂–", "0.50 mol"],
+              ["m = n × M_r", "0.50 × 28", "14 g"],
+            ],
+            {
+              title: "Polymer mass",
+              caption:
+                "Addition polymerisation conserves mass — no atoms are lost as by-products.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Mass", answer: 14, unit: "g" }],
@@ -341,6 +473,17 @@ export const lesson22: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "An IR spectrum shows a broad absorption at ~3300 cm⁻¹ and a sharp strong peak at ~1715 cm⁻¹. Which functional group is most likely present?",
+          figure: acctTable(
+            ["Peak / cm⁻¹", "Assignment", "Note"],
+            [
+              ["~3300 broad", "O–H stretch", "broad → hydrogen bonded –OH"],
+              ["~1715 sharp", "C=O stretch", "strong → carbonyl"],
+            ],
+            {
+              title: "IR data",
+              caption: "O–H + C=O together indicate –COOH (carboxylic acid).",
+            },
+          ),
           response: {
             type: "mcq",
             choices: [
@@ -391,8 +534,7 @@ export const lesson22: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Odd Mr → odd number of N atoms; the minimum is 1.",
+                reasoning: "Odd Mr → odd number of N atoms; the minimum is 1.",
                 marks: 1,
                 markCode: "A",
               },
@@ -485,6 +627,19 @@ export const lesson22: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "In flue-gas desulphurisation, calcium oxide absorbs sulfur dioxide: CaO + SO₂ → CaSO₃. Calculate the mass of CaSO₃ formed from 64 g of SO₂. ($M_r$: SO₂ = 64, CaSO₃ = 120)",
+          figure: acctTable(
+            ["Step", "Calculation", "Result"],
+            [
+              ["n(SO₂)", "64 / 64", "1.0 mol"],
+              ["n(CaSO₃)", "1 : 1 mole ratio", "1.0 mol"],
+              ["m(CaSO₃)", "1.0 × 120", "120 g"],
+            ],
+            {
+              title: "Stoichiometry",
+              caption:
+                "CaO + SO₂ → CaSO₃ — one mole of SO₂ gives one mole of CaSO₃.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Mass of CaSO₃", answer: 120, unit: "g" }],
@@ -499,7 +654,8 @@ export const lesson22: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$n(SO_2) = 64/64 = 1.0$ mol → $n(CaSO_3) = 1.0$ mol.",
+                reasoning:
+                  "$n(SO_2) = 64/64 = 1.0$ mol → $n(CaSO_3) = 1.0$ mol.",
                 marks: 1,
                 markCode: "M",
               },
@@ -552,6 +708,19 @@ export const lesson22: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Explain what the integration and chemical shift of a signal in a $^{1}$H NMR spectrum tell you about a proton environment.",
+          figure: acctTable(
+            ["Environment", "Typical δ / ppm"],
+            [
+              ["CH₃", "~0.9"],
+              ["CH₂", "~1.3"],
+              ["CH–O", "~3.5–4.0"],
+            ],
+            {
+              title: "¹H NMR chemical shifts",
+              caption:
+                "Shift identifies the electronic environment; integration gives the number of equivalent protons; splitting (n+1 rule) counts neighbours.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -600,8 +769,7 @@ export const lesson22: Lesson = {
               {
                 kind: "formula",
                 name: "Repeat unit mass",
-                statement:
-                  "$M_r(C_2H_4) = 2(12) + 4(1) = 28$.",
+                statement: "$M_r(C_2H_4) = 2(12) + 4(1) = 28$.",
               },
             ],
             steps: [
@@ -626,7 +794,10 @@ export const lesson22: Lesson = {
                 id: "a",
                 text: "Release of chlorine radicals from CFCs",
               },
-              { id: "b", text: "Release of nitrogen oxides from vehicle exhausts" },
+              {
+                id: "b",
+                text: "Release of nitrogen oxides from vehicle exhausts",
+              },
               { id: "c", text: "Release of sulfur dioxide from coal burning" },
               { id: "d", text: "Release of carbon dioxide from combustion" },
             ],
@@ -650,6 +821,73 @@ export const lesson22: Lesson = {
               },
             ],
             finalAnswer: "a",
+          },
+        },
+        {
+          id: "ciepuc-u2-pol-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows the mass spectrum of an unknown organic compound X. (a) State the relative molecular mass of X. (b) Use the nitrogen rule to deduce whether X must contain nitrogen. (c) The base peak is at m/z = 43 — suggest a fragment ion consistent with this and the functional group it indicates.",
+          figure: acctTable(
+            ["m/z", "Assignment", "Relative intensity (%)"],
+            [
+              ["58", "M⁺ molecular ion", "35"],
+              ["43", "base peak — fragment", "100"],
+              ["29", "fragment", "60"],
+              ["15", "CH₃⁺", "45"],
+            ],
+            {
+              title: "Mass spectrum of X",
+              caption:
+                "Molecular ion peak gives M_r; the base peak is the most stable fragment ion.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Mass spectrometry",
+                statement:
+                  "M⁺ peak gives M_r; base peak is the most abundant (most stable) fragment.",
+              },
+              {
+                kind: "definition",
+                name: "Nitrogen rule",
+                statement:
+                  "An odd M_r indicates an odd number of nitrogen atoms; an even M_r means zero or an even number of N atoms.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "(a) M_r = m/z of the molecular ion peak = 58.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) 58 is even → the molecule contains an even number of nitrogen atoms; the minimum is zero, so nitrogen is not required (likely absent in a simple organic compound).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) m/z 43 = CH₃CO⁺ (C₂H₃O⁺: 24 + 3 + 16) — a stable acylium ion indicating a carbonyl group; with M_r 58 the compound is consistent with propanone, CH₃COCH₃ (a methyl ketone).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The m/z 29 fragment (C₂H₅⁺ or CHO⁺) supports a small carbonyl compound rather than a larger hydrocarbon.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 58 (b) no nitrogen required — even M_r (c) CH₃CO⁺ indicates a carbonyl (e.g. propanone, CH₃COCH₃)",
+            commonErrors: [
+              "Reading the base peak as the molecular ion — M⁺ is at m/z 58, not 43.",
+            ],
           },
         },
       ],

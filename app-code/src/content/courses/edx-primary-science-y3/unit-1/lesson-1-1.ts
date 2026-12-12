@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson131: Lesson = {
   id: "edps3-u1-lesson-1-1",
@@ -23,10 +24,48 @@ export const lesson131: Lesson = {
           {
             heading: "Vertebrates",
             body: "**Vertebrates** have backbones. Five groups: **mammals** (fur, milk — dogs, whales), **birds** (feathers, beaks, lay eggs — eagles), **reptiles** (scaly skin, cold-blooded — snakes, lizards), **amphibians** (moist skin, live in water then land — frogs), **fish** (gills, fins, scales — sharks).",
+            figure: acctTable(
+              ["Group", "Key features", "Example"],
+              [
+                ["Mammal", "Fur, milk, warm-blooded", "dog, whale"],
+                ["Bird", "Feathers, beak, lays eggs", "eagle"],
+                ["Reptile", "Scaly skin, cold-blooded", "snake, lizard"],
+                ["Amphibian", "Moist skin, water then land", "frog"],
+                ["Fish", "Gills, fins, scales", "shark"],
+              ],
+              {
+                title: "The five vertebrate groups",
+                caption:
+                  "All vertebrates have a backbone — the groups are sorted by body covering, birth and breathing.",
+              },
+            ),
           },
           {
             heading: "Key features",
             body: "Mammals are warm-blooded and feed milk. Birds have feathers and hollow bones. Reptiles have dry scaly skin. Amphibians start life in water with gills. Fish breathe through gills.",
+            figure: compareTables(
+              {
+                title: "Warm-blooded",
+                columns: ["Group", "Body covering"],
+                rows: [
+                  ["Mammal", "fur / hair"],
+                  ["Bird", "feathers"],
+                ],
+              },
+              {
+                title: "Cold-blooded",
+                columns: ["Group", "Body covering"],
+                rows: [
+                  ["Reptile", "dry scales"],
+                  ["Amphibian", "moist skin"],
+                  ["Fish", "wet scales"],
+                ],
+              },
+              {
+                caption:
+                  "Warm-blooded animals keep a steady body temperature; cold-blooded animals depend on their surroundings.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -38,6 +77,19 @@ export const lesson131: Lesson = {
           problem: "Is a frog a reptile or amphibian?",
           solution:
             "Amphibian — moist skin, lives in water as tadpole then on land.",
+          figure: acctTable(
+            ["Feature", "Frog", "Reptile"],
+            [
+              ["Skin", "moist", "dry and scaly"],
+              ["Young", "tadpole in water", "hatch from eggs on land"],
+              ["Body temperature", "cold-blooded", "cold-blooded"],
+            ],
+            {
+              title: "Frog compared with a reptile",
+              caption:
+                "Moist skin and an aquatic larval stage make the frog an amphibian.",
+            },
+          ),
         },
       },
       questions: [
@@ -131,6 +183,19 @@ export const lesson131: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A whale lives in water and has flippers. Is it a fish? Justify your answer.",
+          figure: acctTable(
+            ["Feature", "Whale", "Fish"],
+            [
+              ["Breathing", "breathes air through lungs", "breathes water through gills"],
+              ["Body covering", "smooth skin", "scales"],
+              ["Young", "feeds milk", "lays eggs"],
+            ],
+            {
+              title: "Whale compared with a fish",
+              caption:
+                "Living in water does not make an animal a fish — check body covering, breathing and young.",
+            },
+          ),
           parts: [
             { label: "a", prompt: "Key features of whale", marks: 1 },
             { label: "b", prompt: "Compare with fish", marks: 1 },
@@ -183,10 +248,49 @@ export const lesson131: Lesson = {
           {
             heading: "Invertebrates",
             body: "**Invertebrates** have no backbone — the largest animal group. Main groups: **insects** (6 legs, 3 body parts — ants, butterflies), **arachnids** (8 legs — spiders), **crustaceans** (many legs, hard shell — crabs, prawns), **molluscs** (soft body — snails, slugs, octopus), **worms** (segmented — earthworms).",
+            figure: acctTable(
+              ["Invertebrate group", "Body covering", "Example"],
+              [
+                ["Insect", "3 body parts, 6 legs", "ant, butterfly"],
+                ["Arachnid", "8 legs, 2 body parts", "spider"],
+                ["Crustacean", "hard shell, many legs", "crab, prawn"],
+                ["Mollusc", "soft body", "snail, octopus"],
+                ["Worm", "segmented body", "earthworm"],
+              ],
+              {
+                title: "Major invertebrate groups",
+                caption:
+                  "Invertebrates have no backbone — they are sorted by body parts, legs and covering.",
+              },
+            ),
           },
           {
             heading: "Counting legs",
             body: "Insects have exactly **6 legs** in 3 pairs; spiders have **8**; crabs have 10+; centipedes many. Body parts: insects have head/thorax/abdomen.",
+            figure: compareTables(
+              {
+                title: "Insect",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Legs", "6 (3 pairs)"],
+                  ["Body parts", "head, thorax, abdomen"],
+                  ["Wings", "often yes"],
+                ],
+              },
+              {
+                title: "Arachnid (spider)",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Legs", "8 (4 pairs)"],
+                  ["Body parts", "cephalothorax, abdomen"],
+                  ["Wings", "never"],
+                ],
+              },
+              {
+                caption:
+                  "Counting legs and body parts separates insects from arachnids.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -197,6 +301,20 @@ export const lesson131: Lesson = {
         workedExample: {
           problem: "Is a spider an insect?",
           solution: "No — spiders are arachnids with 8 legs; insects have 6.",
+          figure: acctTable(
+            ["Animal", "Legs", "Body parts", "Group"],
+            [
+              ["ant", "6", "3", "insect"],
+              ["spider", "8", "2", "arachnid"],
+              ["crab", "10+", "—", "crustacean"],
+              ["earthworm", "0", "segmented", "worm"],
+            ],
+            {
+              title: "Legs and body parts",
+              caption:
+                "A spider has 8 legs, not 6 — it is an arachnid, not an insect.",
+            },
+          ),
         },
       },
       questions: [
@@ -286,6 +404,19 @@ export const lesson131: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Create a classification key to sort: ant, spider, crab, earthworm.",
+          figure: acctTable(
+            ["Animal", "Legs", "Body covering"],
+            [
+              ["ant", "6", "hard exoskeleton"],
+              ["spider", "8", "hard exoskeleton"],
+              ["crab", "10+", "hard shell"],
+              ["earthworm", "0", "soft, segmented"],
+            ],
+            {
+              title: "Animals to classify",
+              caption: "Use legs and body covering to build the key.",
+            },
+          ),
           parts: [
             { label: "a", prompt: "First question", marks: 1 },
             { label: "b", prompt: "Second question", marks: 1 },
@@ -325,6 +456,60 @@ export const lesson131: Lesson = {
             finalAnswer:
               "e.g. 1a legs>6? → crab; 1b 6 legs? → ant; 1c 8 legs? → spider; no legs → earthworm",
             commonErrors: ["Key doesn't sort all."],
+          },
+        },
+        {
+          id: "edps3-u1-in-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Use the table to answer: which animal has the most legs, and which group does it belong to?",
+          figure: acctTable(
+            ["Animal", "Legs", "Group"],
+            [
+              ["ant", "6", "insect"],
+              ["spider", "8", "arachnid"],
+              ["centipede", "30+", "myriapod"],
+              ["earthworm", "0", "worm"],
+            ],
+            {
+              title: "Leg count by animal",
+              caption:
+                "Read the Legs column to find the animal with the most legs.",
+            },
+          ),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Ant — insect" },
+              { id: "b", text: "Spider — arachnid" },
+              { id: "c", text: "Centipede — myriapod" },
+              { id: "d", text: "Earthworm — worm" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Reading a table",
+                statement:
+                  "Find the largest value in the Legs column, then read its group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Centipede has 30+ legs — the most.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Its group is myriapod.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** Centipede — myriapod",
+            commonErrors: ["Choosing spider because arachnids have many legs."],
           },
         },
       ],

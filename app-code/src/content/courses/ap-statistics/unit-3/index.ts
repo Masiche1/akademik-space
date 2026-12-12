@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "apst-u3",
   code: "3",
   title: "Statistical Inference",
-  description: "Confidence intervals and significance tests for proportions and means.",
+  description:
+    "Confidence intervals and significance tests for proportions and means.",
   lessons: [lesson31, lesson32, lesson33],
 };

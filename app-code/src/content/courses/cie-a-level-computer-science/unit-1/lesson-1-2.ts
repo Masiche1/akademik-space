@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsArrayFigure,
+  acctTable,
+  compareTables,
+} from "../figures.ts";
 
 export const lesson122: Lesson = {
   id: "ciealc-u1-lesson-1-2",
@@ -39,10 +44,46 @@ export const lesson122: Lesson = {
         sections: [
           {
             heading: "Text and image encoding",
+            figure: compareTables(
+              {
+                title: "ASCII",
+                columns: ["Feature", "Value"],
+                rows: [
+                  ["Bits per character", "7"],
+                  ["Characters", "128"],
+                  ["Coverage", "Basic English only"],
+                  ["File size", "$\\text{chars} \\times 7 \\div 8$"],
+                ],
+              },
+              {
+                title: "Unicode / UTF-8",
+                columns: ["Feature", "Value"],
+                rows: [
+                  ["Bits per character", "8–32 (variable)"],
+                  ["Characters", "$>100\\ 000$"],
+                  ["Coverage", "All languages, emoji, symbols"],
+                  ["File size", "Variable per character"],
+                ],
+              },
+              { caption: "Text encodings" },
+            ),
             body: "Text: ASCII (7-bit, 128 chars) or Unicode (more bits, all languages). File size = characters × bits per character ÷ 8. Images: pixel grid, each pixel stores colour values. File size = pixels × colour depth ÷ 8.",
           },
           {
             heading: "Sound encoding",
+            figure: acctTable(
+              ["Parameter", "Higher value → quality", "Higher value → size"],
+              [
+                ["Sample rate (Hz)", "Smoother waveform", "More samples"],
+                ["Bit depth", "Less quantisation noise", "More bits per sample"],
+                ["Channels", "Stereo vs mono", "2× data for stereo"],
+                ["Duration", "—", "Linear increase"],
+              ],
+              {
+                caption:
+                  "File size = sample rate × bit depth × duration × channels ÷ 8",
+              },
+            ),
             body: "Sound sampled at intervals; amplitude stored as binary. File size = sample rate × bit depth × duration × channels. Higher rates = better quality, bigger files.",
           },
         ],
@@ -54,6 +95,15 @@ export const lesson122: Lesson = {
         workedExample: {
           problem:
             "Calculate file size of a 1000×800 image at 24-bit colour depth.",
+          figure: acctTable(
+            ["Step", "Working", "Result"],
+            [
+              ["Pixels", "$1000 \\times 800$", "800,000"],
+              ["Total bits", "$800\\ 000 \\times 24$", "19,200,000"],
+              ["Bytes", "$19\\ 200\\ 000 \\div 8$", "2,400,000 B ≈ 2.4 MB"],
+            ],
+            { caption: "Image file size calculation" },
+          ),
           solution:
             "Pixels = 1000×800 = 800,000. Bits = 800,000 × 24 = 19,200,000. Bytes = 19,200,000 ÷ 8 = 2,400,000 bytes ≈ 2.4 MB.",
         },
@@ -140,6 +190,15 @@ export const lesson122: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Calculate file size of a 500×400 image at 16-bit colour depth.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Resolution", "$500 \\times 400$ px"],
+              ["Colour depth", "16 bits/px"],
+              ["Formula", "$\\text{bytes} = \\text{pixels} \\times \\text{depth} \\div 8$"],
+            ],
+            { caption: "Image parameters" },
+          ),
           response: {
             type: "open",
           },
@@ -299,6 +358,15 @@ export const lesson122: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A 640 × 480 image uses 24-bit colour depth. Calculate the uncompressed image size in bytes. Give your answer as a number.",
+          figure: acctTable(
+            ["Parameter", "Value"],
+            [
+              ["Width", "640 px"],
+              ["Height", "480 px"],
+              ["Colour depth", "24 bits/px"],
+            ],
+            { caption: "Image specification" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 921600 }],
@@ -364,6 +432,16 @@ export const lesson122: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A 30-second stereo sound sample is recorded at 44,100 Hz with 16-bit samples. Calculate the uncompressed data size in bytes. Give your answer as a number.",
+          figure: acctTable(
+            ["Parameter", "Value"],
+            [
+              ["Sample rate", "44,100 Hz"],
+              ["Bit depth", "16 bits"],
+              ["Duration", "30 s"],
+              ["Channels", "2 (stereo)"],
+            ],
+            { caption: "Sound recording parameters" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 5292000 }],
@@ -570,6 +648,14 @@ export const lesson122: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A display has resolution 1920 × 1080. (a) How many pixels does it contain? (b) What is the uncompressed size in bytes at 24-bit colour depth? Give both answers as numbers.",
+          figure: acctTable(
+            ["Parameter", "Value"],
+            [
+              ["Resolution", "$1920 \\times 1080$"],
+              ["Colour depth", "24 bits/px"],
+            ],
+            { caption: "Display specification" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -635,6 +721,65 @@ export const lesson122: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Lower resolution and colour depth",
+          },
+        },
+        {
+          id: "ciealc-u1-md-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows an uncompressed bitmap image made of 12 pixels (a 4 × 3 grid) with an 8-bit colour depth per pixel. (a) How many pixels does the image contain? (b) Calculate the uncompressed file size in bytes. (c) State how many distinct colours 8-bit colour depth can represent. (d) State the effect on file size if the colour depth is increased to 24 bits per pixel, keeping the resolution the same.",
+          figure: aLevelCsArrayFigure({
+            cells: ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9", "P10", "P11", "P12"],
+            caption: "12 pixels in a 4 × 3 bitmap, 8 bits per pixel",
+          }),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Image file size",
+                statement: "Bytes = pixels × colour depth ÷ 8.",
+              },
+              {
+                kind: "skill",
+                name: "Colour depth",
+                statement: "n bits → $2^n$ colours.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "$4 \\times 3 = 12$ pixels.",
+                working: "4 \\times 3 = 12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "$12 \\times 8 \\div 8 = 12$ bytes.",
+                working: "12 \\times 8 \\div 8 = 12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "$2^8 = 256$ colours.",
+                working: "2^8 = 256",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "File size triples: $12 \\times 24 \\div 8 = 36$ bytes (3× larger).",
+                working: "12 \\times 24 \\div 8 = 36",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "12 pixels; 12 bytes; 256 colours; size triples to 36 bytes",
           },
         },
       ],

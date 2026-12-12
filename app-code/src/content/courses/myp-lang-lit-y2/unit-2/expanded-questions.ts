@@ -18,17 +18,22 @@ const principle = (
 ): PrincipleInput => ({ kind, name, statement });
 const letter = (index: number): string => String.fromCharCode(97 + index);
 
-const MCQ_SPECIAL = /all of the (above|these)|none of the (above|these)|none of these|\b[abcd]\s+and\s+[abcd]\b/i;
+const MCQ_SPECIAL =
+  /all of the (above|these)|none of the (above|these)|none of these|\b[abcd]\s+and\s+[abcd]\b/i;
 const mcqSeed = (s: string): number => {
   let h = 2166136261;
-  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
   return h >>> 0;
 };
 const mcqOrder = (texts: readonly string[], seed: string): number[] | null => {
   if (texts.some((t) => MCQ_SPECIAL.test(t))) return null;
   let a = mcqSeed(seed);
   const rnd = () => {
-    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
     let t = Math.imul(a ^ (a >>> 15), 1 | a);
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
@@ -38,13 +43,17 @@ const mcqOrder = (texts: readonly string[], seed: string): number[] | null => {
     const j = Math.floor(rnd() * (i + 1));
     [order[i], order[j]] = [order[j], order[i]];
   }
-  return order.every((v, i) => v === i) && order.length > 1 ? [order[1], order[0], ...order.slice(2)] : order;
+  return order.every((v, i) => v === i) && order.length > 1
+    ? [order[1], order[0], ...order.slice(2)]
+    : order;
 };
 const letterOf = (i: number): string => String.fromCharCode(97 + i);
 const letterMapOf = (order: number[]): Record<string, string> =>
   Object.fromEntries(order.map((oldI, pos) => [letterOf(oldI), letterOf(pos)]));
 const remapLetters = (s: string, map: Record<string, string> | null): string =>
-  map ? s.replace(/\(([abcd])\)/g, (m, L) => (map[L] ? "(" + map[L] + ")" : m)) : s;
+  map
+    ? s.replace(/\(([abcd])\)/g, (m, L) => (map[L] ? "(" + map[L] + ")" : m))
+    : s;
 
 const mcq = (
   id: string,
@@ -59,7 +68,12 @@ const mcq = (
   markCode: MarkStep["markCode"] = "A",
 ): Question => {
   const __o = mcqOrder(choices, id);
-  const __choices = (__o ? __o.map((i) => choices[i]) : choices) as [string, string, string, string];
+  const __choices = (__o ? __o.map((i) => choices[i]) : choices) as [
+    string,
+    string,
+    string,
+    string,
+  ];
   const __correct = __o ? __o.indexOf(correct) : correct;
   const __lmap = __o ? letterMapOf(__o) : null;
   return {
@@ -75,7 +89,9 @@ const mcq = (
     },
     markscheme: {
       principles: [principle],
-      steps: [{ reasoning: remapLetters(reasoning, __lmap), marks: 1, markCode }],
+      steps: [
+        { reasoning: remapLetters(reasoning, __lmap), marks: 1, markCode },
+      ],
       finalAnswer: remapLetters(finalAnswer, __lmap),
     },
   };
@@ -103,14 +119,13 @@ const numeric = (
       {
         reasoning,
         marks: 1,
-        markCode:
-          reasoning.startsWith("Criterion D")
-            ? "D"
-            : reasoning.startsWith("Criterion C")
-              ? "C"
-              : reasoning.startsWith("Criterion B")
-                ? "B"
-                : "A",
+        markCode: reasoning.startsWith("Criterion D")
+          ? "D"
+          : reasoning.startsWith("Criterion C")
+            ? "C"
+            : reasoning.startsWith("Criterion B")
+              ? "B"
+              : "A",
       },
     ],
     finalAnswer,
@@ -145,7 +160,11 @@ export const wordClassesQuestions: Question[] = [
     "In 'The teacher opened the door', what word class is 'teacher'?",
     ["Verb", "Noun", "Adjective", "Adverb"],
     1,
-    principle("definition", "Noun", "A noun names a person, place, thing or idea."),
+    principle(
+      "definition",
+      "Noun",
+      "A noun names a person, place, thing or idea.",
+    ),
     "Criterion A (Analysing): 'teacher' names a person — noun — (b).",
     "**(b)** Noun",
     undefined,
@@ -171,7 +190,11 @@ export const wordClassesQuestions: Question[] = [
     "In 'She spoke softly to the child', what word class is 'softly'?",
     ["Noun", "Verb", "Adjective", "Adverb"],
     3,
-    principle("definition", "Adverb", "Adverbs describe verbs and often end in -ly."),
+    principle(
+      "definition",
+      "Adverb",
+      "Adverbs describe verbs and often end in -ly.",
+    ),
     "Criterion A (Analysing): 'softly' describes how she spoke — adverb — (d).",
     "**(d)** Adverb",
     undefined,
@@ -182,10 +205,24 @@ export const wordClassesQuestions: Question[] = [
     "core",
     2,
     "Identify the noun, verb and adjective in this sentence.",
-    principle("definition", "Word classes", "Nouns name, verbs act, adjectives describe nouns."),
+    principle(
+      "definition",
+      "Word classes",
+      "Nouns name, verbs act, adjectives describe nouns.",
+    ),
     [
-      { reasoning: "Criterion A (Analysing): noun — 'garden'; verb — 'bloomed'; adjective — 'bright'.", marks: 1, markCode: "A" },
-      { reasoning: "Criterion A (Analysing): 'bright' describes the flowers/garden, not the action.", marks: 1, markCode: "A" },
+      {
+        reasoning:
+          "Criterion A (Analysing): noun — 'garden'; verb — 'bloomed'; adjective — 'bright'.",
+        marks: 1,
+        markCode: "A",
+      },
+      {
+        reasoning:
+          "Criterion A (Analysing): 'bright' describes the flowers/garden, not the action.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "Noun: garden/flowers. Verb: bloomed. Adjective: bright.",
     {
@@ -200,7 +237,11 @@ export const wordClassesQuestions: Question[] = [
     "Which verb is the strongest replacement for 'went' in 'She went to the door'?",
     ["Moved", "Travelled", "Crept", "Progressed"],
     2,
-    principle("technique", "Strong verbs", "Precise verbs show manner and mood."),
+    principle(
+      "technique",
+      "Strong verbs",
+      "Precise verbs show manner and mood.",
+    ),
     "Criterion D (Using language): 'crept' suggests quiet, cautious movement — strongest here — (c).",
     "**(c)** Crept",
     undefined,
@@ -211,11 +252,30 @@ export const wordClassesQuestions: Question[] = [
     "challenge",
     3,
     "Improve this sentence by replacing weak words with stronger ones.",
-    principle("technique", "Precise word choice", "Stronger nouns, verbs, adjectives and adverbs create vivid writing."),
+    principle(
+      "technique",
+      "Precise word choice",
+      "Stronger nouns, verbs, adjectives and adverbs create vivid writing.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'went' → 'sprinted', 'stumbled' or 'strode'.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'big' → 'enormous', 'sprawling' or a stronger noun like 'palace'.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion C (Producing text): e.g. 'The stranger strode into the enormous hall.'", marks: 1, markCode: "C" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'went' → 'sprinted', 'stumbled' or 'strode'.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'big' → 'enormous', 'sprawling' or a stronger noun like 'palace'.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion C (Producing text): e.g. 'The stranger strode into the enormous hall.'",
+        marks: 1,
+        markCode: "C",
+      },
     ],
     "e.g. 'The stranger strode into the enormous hall.'",
     {
@@ -230,7 +290,11 @@ export const wordClassesQuestions: Question[] = [
     "In 'The bird sang beautifully', what word class is 'beautifully'?",
     ["Noun", "Verb", "Adjective", "Adverb"],
     3,
-    principle("definition", "Adverb", "Adverbs describe how an action happens."),
+    principle(
+      "definition",
+      "Adverb",
+      "Adverbs describe how an action happens.",
+    ),
     "Criterion A (Analysing): 'beautifully' describes how the bird sang — adverb — (d).",
     "**(d)** Adverb",
   ),
@@ -239,7 +303,11 @@ export const wordClassesQuestions: Question[] = [
     "core",
     "How many nouns appear in this sentence?",
     3,
-    principle("definition", "Noun", "Nouns name people, places, things or ideas."),
+    principle(
+      "definition",
+      "Noun",
+      "Nouns name people, places, things or ideas.",
+    ),
     "Criterion A (Analysing): 'boy', 'ball' and 'garden' are nouns — 3.",
     "3",
     {
@@ -253,11 +321,30 @@ export const wordClassesQuestions: Question[] = [
     "challenge",
     3,
     "Rewrite this sentence using stronger word classes.",
-    principle("technique", "Word precision", "Choose verbs and adjectives that carry exact meaning."),
+    principle(
+      "technique",
+      "Word precision",
+      "Choose verbs and adjectives that carry exact meaning.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'walked' → 'shuffled', 'crept' or 'strode'.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'old' → 'crumbling', 'ancient' or 'weathered'.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion C (Producing text): e.g. 'He shuffled towards the crumbling house.'", marks: 1, markCode: "C" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'walked' → 'shuffled', 'crept' or 'strode'.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'old' → 'crumbling', 'ancient' or 'weathered'.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion C (Producing text): e.g. 'He shuffled towards the crumbling house.'",
+        marks: 1,
+        markCode: "C",
+      },
     ],
     "e.g. 'He shuffled towards the crumbling house.'",
     {
@@ -280,9 +367,18 @@ export const wordClassesQuestions: Question[] = [
     "mll2-u2-word-classes-q15",
     "core",
     "Why is 'sprinted' better than 'ran quickly' in a story?",
-    ["It is longer", "One precise verb is more vivid and economical", "It uses too many adjectives", "It is in the wrong tense"],
+    [
+      "It is longer",
+      "One precise verb is more vivid and economical",
+      "It uses too many adjectives",
+      "It is in the wrong tense",
+    ],
     1,
-    principle("technique", "Word economy", "One precise verb can replace a weak verb plus adverb."),
+    principle(
+      "technique",
+      "Word economy",
+      "One precise verb can replace a weak verb plus adverb.",
+    ),
     "Criterion D (Using language): 'sprinted' is one strong verb — more vivid and economical — (b).",
     "**(b)** One precise verb is more vivid and economical",
     undefined,
@@ -293,13 +389,46 @@ export const wordClassesQuestions: Question[] = [
     "challenge",
     5,
     "Answer all parts.",
-    principle("technique", "Word class precision", "Identifying word classes helps you choose stronger alternatives."),
+    principle(
+      "technique",
+      "Word class precision",
+      "Identifying word classes helps you choose stronger alternatives.",
+    ),
     [
-      { part: "a", reasoning: "Criterion A (Analysing): 'quiet' = adjective, 'mouse' = noun, 'hid' = verb, 'quickly' = adverb.", marks: 1, markCode: "A" },
-      { part: "a", reasoning: "Criterion A (Analysing): all four labels are correct.", marks: 1, markCode: "A" },
-      { part: "b", reasoning: "Criterion D (Using language): e.g. 'The timid mouse scurried away.' — stronger adjective and verb.", marks: 1, markCode: "D" },
-      { part: "b", reasoning: "Criterion C (Producing text): grammar and word order remain correct.", marks: 1, markCode: "C" },
-      { part: "c", reasoning: "Criterion A (Analysing): precise words paint a clearer picture than general ones.", marks: 1, markCode: "A" },
+      {
+        part: "a",
+        reasoning:
+          "Criterion A (Analysing): 'quiet' = adjective, 'mouse' = noun, 'hid' = verb, 'quickly' = adverb.",
+        marks: 1,
+        markCode: "A",
+      },
+      {
+        part: "a",
+        reasoning: "Criterion A (Analysing): all four labels are correct.",
+        marks: 1,
+        markCode: "A",
+      },
+      {
+        part: "b",
+        reasoning:
+          "Criterion D (Using language): e.g. 'The timid mouse scurried away.' — stronger adjective and verb.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        part: "b",
+        reasoning:
+          "Criterion C (Producing text): grammar and word order remain correct.",
+        marks: 1,
+        markCode: "C",
+      },
+      {
+        part: "c",
+        reasoning:
+          "Criterion A (Analysing): precise words paint a clearer picture than general ones.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "(a) quiet=adj, mouse=noun, hid=verb, quickly=adv. (b) e.g. 'The timid mouse scurried away.' (c) Precision makes the picture clearer.",
     {
@@ -309,7 +438,11 @@ export const wordClassesQuestions: Question[] = [
     },
     [
       { label: "a", prompt: "Label the word class of each word.", marks: 2 },
-      { label: "b", prompt: "Rewrite the sentence with stronger words.", marks: 2 },
+      {
+        label: "b",
+        prompt: "Rewrite the sentence with stronger words.",
+        marks: 2,
+      },
       { label: "c", prompt: "Explain why your changes improve it.", marks: 1 },
     ],
   ),
@@ -333,7 +466,11 @@ export const clausesQuestions: Question[] = [
     "foundation",
     "How many conjunctions join the clauses in this sentence?",
     1,
-    principle("convention", "Conjunctions", "Conjunctions join clauses or ideas."),
+    principle(
+      "convention",
+      "Conjunctions",
+      "Conjunctions join clauses or ideas.",
+    ),
     "Criterion A (Analysing): 'and' joins the two clauses — 1 conjunction.",
     "1",
     {
@@ -346,9 +483,18 @@ export const clausesQuestions: Question[] = [
     "mll2-u2-clauses-q7",
     "core",
     "Which sentence is complex?",
-    ["She smiled and left.", "Because she smiled, he relaxed.", "She smiled; he relaxed.", "She smiled."],
+    [
+      "She smiled and left.",
+      "Because she smiled, he relaxed.",
+      "She smiled; he relaxed.",
+      "She smiled.",
+    ],
     1,
-    principle("definition", "Complex sentence", "A complex sentence joins a dependent clause to a main clause."),
+    principle(
+      "definition",
+      "Complex sentence",
+      "A complex sentence joins a dependent clause to a main clause.",
+    ),
     "Criterion A (Analysing): 'Because she smiled' depends on 'he relaxed' — complex — (b).",
     "**(b)** Because she smiled, he relaxed.",
     undefined,
@@ -359,10 +505,24 @@ export const clausesQuestions: Question[] = [
     "core",
     2,
     "Combine these into one compound sentence.",
-    principle("convention", "Compound sentence", "Join two independent clauses with a coordinating conjunction."),
+    principle(
+      "convention",
+      "Compound sentence",
+      "Join two independent clauses with a coordinating conjunction.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'The sun came out, and the snow began to melt.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'so' also works — 'The sun came out, so the snow began to melt.'", marks: 1, markCode: "D" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'The sun came out, and the snow began to melt.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'so' also works — 'The sun came out, so the snow began to melt.'",
+        marks: 1,
+        markCode: "D",
+      },
     ],
     "The sun came out, and the snow began to melt.",
     {
@@ -375,9 +535,18 @@ export const clausesQuestions: Question[] = [
     "mll2-u2-clauses-q9",
     "challenge",
     "In 'Although she was tired, she kept working', which part is the dependent clause?",
-    ["She was tired", "She kept working", "Although she was tired", "The whole sentence"],
+    [
+      "She was tired",
+      "She kept working",
+      "Although she was tired",
+      "The whole sentence",
+    ],
     2,
-    principle("definition", "Dependent clause", "A dependent clause cannot stand alone as a sentence."),
+    principle(
+      "definition",
+      "Dependent clause",
+      "A dependent clause cannot stand alone as a sentence.",
+    ),
     "Criterion A (Analysing): 'Although she was tired' depends on the main clause — (c).",
     "**(c)** Although she was tired",
   ),
@@ -386,11 +555,30 @@ export const clausesQuestions: Question[] = [
     "challenge",
     3,
     "Rewrite these choppy sentences as one complex sentence.",
-    principle("technique", "Sentence combining", "Subordinating conjunctions link ideas with logic."),
+    principle(
+      "technique",
+      "Sentence combining",
+      "Subordinating conjunctions link ideas with logic.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): e.g. 'Because it was late and I was tired, I went straight to bed.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion B (Organizing): causes are subordinated to the main action.", marks: 1, markCode: "B" },
-      { reasoning: "Criterion C (Producing text): the combined sentence flows more smoothly than the choppy original.", marks: 1, markCode: "C" },
+      {
+        reasoning:
+          "Criterion D (Using language): e.g. 'Because it was late and I was tired, I went straight to bed.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion B (Organizing): causes are subordinated to the main action.",
+        marks: 1,
+        markCode: "B",
+      },
+      {
+        reasoning:
+          "Criterion C (Producing text): the combined sentence flows more smoothly than the choppy original.",
+        marks: 1,
+        markCode: "C",
+      },
     ],
     "e.g. 'Because it was late and I was tired, I went straight to bed.'",
     {
@@ -403,9 +591,18 @@ export const clausesQuestions: Question[] = [
     "mll2-u2-clauses-q11",
     "foundation",
     "Which is a simple sentence?",
-    ["She ran and he walked.", "Although it rained, we played.", "The dog barked.", "When she called, I answered."],
+    [
+      "She ran and he walked.",
+      "Although it rained, we played.",
+      "The dog barked.",
+      "When she called, I answered.",
+    ],
     2,
-    principle("definition", "Simple sentence", "A simple sentence has one independent clause."),
+    principle(
+      "definition",
+      "Simple sentence",
+      "A simple sentence has one independent clause.",
+    ),
     "Criterion A (Analysing): 'The dog barked' has one clause — (c).",
     "**(c)** The dog barked.",
   ),
@@ -443,7 +640,11 @@ export const clausesQuestions: Question[] = [
     "Which conjunction best joins contrasting ideas?",
     ["And", "But", "So", "Because"],
     1,
-    principle("convention", "Coordinating conjunctions", "'But' signals contrast."),
+    principle(
+      "convention",
+      "Coordinating conjunctions",
+      "'But' signals contrast.",
+    ),
     "Criterion D (Using language): 'but' joins contrasting ideas — (b).",
     "**(b)** But",
     undefined,
@@ -454,10 +655,24 @@ export const clausesQuestions: Question[] = [
     "core",
     2,
     "Write one compound sentence and one complex sentence about the same event.",
-    principle("convention", "Sentence types", "Compound joins equal clauses; complex subordinates one clause."),
+    principle(
+      "convention",
+      "Sentence types",
+      "Compound joins equal clauses; complex subordinates one clause.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): compound — 'The rain stopped, and we went outside.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): complex — 'When the rain stopped, we went outside.'", marks: 1, markCode: "D" },
+      {
+        reasoning:
+          "Criterion D (Using language): compound — 'The rain stopped, and we went outside.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): complex — 'When the rain stopped, we went outside.'",
+        marks: 1,
+        markCode: "D",
+      },
     ],
     "Compound: 'The rain stopped, and we went outside.' Complex: 'When the rain stopped, we went outside.'",
   ),
@@ -466,18 +681,49 @@ export const clausesQuestions: Question[] = [
     "challenge",
     5,
     "Answer all parts.",
-    principle("technique", "Sentence variety", "Simple, compound and complex sentences serve different purposes."),
+    principle(
+      "technique",
+      "Sentence variety",
+      "Simple, compound and complex sentences serve different purposes.",
+    ),
     [
-      { part: "a", reasoning: "Criterion D (Using language): a simple sentence — 'The wind blew.'", marks: 1, markCode: "D" },
-      { part: "b", reasoning: "Criterion D (Using language): a compound sentence — 'The wind blew, but the sky stayed clear.'", marks: 2, markCode: "D" },
-      { part: "c", reasoning: "Criterion D (Using language): a complex sentence — 'Although the wind blew, the sky stayed clear.'", marks: 2, markCode: "D" },
+      {
+        part: "a",
+        reasoning:
+          "Criterion D (Using language): a simple sentence — 'The wind blew.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        part: "b",
+        reasoning:
+          "Criterion D (Using language): a compound sentence — 'The wind blew, but the sky stayed clear.'",
+        marks: 2,
+        markCode: "D",
+      },
+      {
+        part: "c",
+        reasoning:
+          "Criterion D (Using language): a complex sentence — 'Although the wind blew, the sky stayed clear.'",
+        marks: 2,
+        markCode: "D",
+      },
     ],
     "(a) 'The wind blew.' (b) 'The wind blew, but the sky stayed clear.' (c) 'Although the wind blew, the sky stayed clear.'",
     undefined,
     [
       { label: "a", prompt: "Write one simple sentence.", marks: 1 },
-      { label: "b", prompt: "Write a compound sentence using 'but' or 'so'.", marks: 2 },
-      { label: "c", prompt: "Write a complex sentence using 'although', 'because' or 'when'.", marks: 2 },
+      {
+        label: "b",
+        prompt: "Write a compound sentence using 'but' or 'so'.",
+        marks: 2,
+      },
+      {
+        label: "c",
+        prompt:
+          "Write a complex sentence using 'although', 'because' or 'when'.",
+        marks: 2,
+      },
     ],
   ),
 ];
@@ -487,9 +733,18 @@ export const tensesQuestions: Question[] = [
     "mll2-u2-tenses-q5",
     "foundation",
     "Which sentence is in the future tense?",
-    ["She walks to school.", "She walked to school.", "She will walk to school.", "She is walking to school."],
+    [
+      "She walks to school.",
+      "She walked to school.",
+      "She will walk to school.",
+      "She is walking to school.",
+    ],
     2,
-    principle("definition", "Future tense", "Future tense uses 'will' or 'is going to' for actions that will happen."),
+    principle(
+      "definition",
+      "Future tense",
+      "Future tense uses 'will' or 'is going to' for actions that will happen.",
+    ),
     "Criterion D (Using language): 'will walk' signals future — (c).",
     "**(c)** She will walk to school.",
     undefined,
@@ -500,7 +755,11 @@ export const tensesQuestions: Question[] = [
     "foundation",
     "How many past-tense verbs appear in this sentence?",
     2,
-    principle("definition", "Past tense", "Past tense verbs describe completed actions."),
+    principle(
+      "definition",
+      "Past tense",
+      "Past tense verbs describe completed actions.",
+    ),
     "Criterion D (Using language): 'walked' and 'ate' are past tense — 2.",
     "2",
     {
@@ -515,7 +774,11 @@ export const tensesQuestions: Question[] = [
     "Which time expression signals the past tense?",
     ["Tomorrow", "Every day", "Last week", "Next year"],
     2,
-    principle("convention", "Time signals", "'Last week', 'yesterday' and 'ago' signal past tense."),
+    principle(
+      "convention",
+      "Time signals",
+      "'Last week', 'yesterday' and 'ago' signal past tense.",
+    ),
     "Criterion D (Using language): 'last week' is a past-time signal — (c).",
     "**(c)** Last week",
     undefined,
@@ -526,10 +789,24 @@ export const tensesQuestions: Question[] = [
     "core",
     2,
     "Rewrite this sentence in the past tense.",
-    principle("convention", "Tense conversion", "Change the verb to its past form and keep time signals consistent."),
+    principle(
+      "convention",
+      "Tense conversion",
+      "Change the verb to its past form and keep time signals consistent.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'We ate dinner at six.' — 'eat' becomes 'ate'.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): if keeping 'every day', it describes a repeated past habit — acceptable.", marks: 1, markCode: "D" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'We ate dinner at six.' — 'eat' becomes 'ate'.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): if keeping 'every day', it describes a repeated past habit — acceptable.",
+        marks: 1,
+        markCode: "D",
+      },
     ],
     "We ate dinner at six.",
     {
@@ -542,9 +819,18 @@ export const tensesQuestions: Question[] = [
     "mll2-u2-tenses-q9",
     "challenge",
     "Which sentence correctly uses the future tense?",
-    ["Tomorrow, we go to the museum.", "Tomorrow, we will go to the museum.", "Tomorrow, we went to the museum.", "Tomorrow, we are going to went to the museum."],
+    [
+      "Tomorrow, we go to the museum.",
+      "Tomorrow, we will go to the museum.",
+      "Tomorrow, we went to the museum.",
+      "Tomorrow, we are going to went to the museum.",
+    ],
     1,
-    principle("convention", "Future tense", "'Will' + base verb or 'is going to' + base verb."),
+    principle(
+      "convention",
+      "Future tense",
+      "'Will' + base verb or 'is going to' + base verb.",
+    ),
     "Criterion D (Using language): 'will go' is correct future — (b).",
     "**(b)** Tomorrow, we will go to the museum.",
     undefined,
@@ -555,11 +841,30 @@ export const tensesQuestions: Question[] = [
     "challenge",
     3,
     "Fix the tense consistency in this paragraph.",
-    principle("convention", "Tense consistency", "Keep one tense unless there is a clear reason to change."),
+    principle(
+      "convention",
+      "Tense consistency",
+      "Keep one tense unless there is a clear reason to change.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'last night' signals past — all verbs must be past.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): corrected — 'Last night, I watched a film. I ate popcorn. I went to bed early.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion B (Organizing): consistent tense keeps the timeline clear.", marks: 1, markCode: "B" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'last night' signals past — all verbs must be past.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): corrected — 'Last night, I watched a film. I ate popcorn. I went to bed early.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion B (Organizing): consistent tense keeps the timeline clear.",
+        marks: 1,
+        markCode: "B",
+      },
     ],
     "Last night, I watched a film. I ate popcorn. I went to bed early.",
     {
@@ -572,9 +877,18 @@ export const tensesQuestions: Question[] = [
     "mll2-u2-tenses-q11",
     "foundation",
     "Which sentence is in the present tense?",
-    ["She sings every morning.", "She sang yesterday.", "She will sing tomorrow.", "She is singing now."],
+    [
+      "She sings every morning.",
+      "She sang yesterday.",
+      "She will sing tomorrow.",
+      "She is singing now.",
+    ],
     0,
-    principle("definition", "Present tense", "Present tense describes actions happening now or regularly."),
+    principle(
+      "definition",
+      "Present tense",
+      "Present tense describes actions happening now or regularly.",
+    ),
     "Criterion D (Using language): 'sings every morning' is a regular present action — (a).",
     "**(a)** She sings every morning.",
     undefined,
@@ -585,7 +899,11 @@ export const tensesQuestions: Question[] = [
     "core",
     "How many past-tense verbs appear in this sentence?",
     3,
-    principle("definition", "Past tense", "Past tense verbs describe completed actions."),
+    principle(
+      "definition",
+      "Past tense",
+      "Past tense verbs describe completed actions.",
+    ),
     "Criterion D (Using language): 'walked', 'saw' and 'stopped' are past — 3.",
     "3",
     {
@@ -599,7 +917,11 @@ export const tensesQuestions: Question[] = [
     "challenge",
     "How many past-tense verbs appear in this passage?",
     3,
-    principle("definition", "Past tense", "Past tense verbs describe completed actions."),
+    principle(
+      "definition",
+      "Past tense",
+      "Past tense verbs describe completed actions.",
+    ),
     "Criterion D (Using language): 'walked', 'pulled' and 'looked' are past tense — 3.",
     "3",
     {
@@ -612,7 +934,12 @@ export const tensesQuestions: Question[] = [
     "mll2-u2-tenses-q14",
     "foundation",
     "Which is correct future tense?",
-    ["I going to call you.", "I will call you.", "I will called you.", "I am call you."],
+    [
+      "I going to call you.",
+      "I will call you.",
+      "I will called you.",
+      "I am call you.",
+    ],
     1,
     principle("convention", "Future tense", "Use 'will' + base verb."),
     "Criterion D (Using language): 'will call' is correct — (b).",
@@ -625,10 +952,24 @@ export const tensesQuestions: Question[] = [
     "core",
     2,
     "Rewrite this paragraph in the future tense.",
-    principle("convention", "Tense conversion", "Change verbs to future forms and adjust time words."),
+    principle(
+      "convention",
+      "Tense conversion",
+      "Change verbs to future forms and adjust time words.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'Tomorrow, we will visit the museum. We will see the dinosaur exhibit.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'will' + base verb throughout; time word 'tomorrow' signals future.", marks: 1, markCode: "D" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'Tomorrow, we will visit the museum. We will see the dinosaur exhibit.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'will' + base verb throughout; time word 'tomorrow' signals future.",
+        marks: 1,
+        markCode: "D",
+      },
     ],
     "Tomorrow, we will visit the museum. We will see the dinosaur exhibit.",
     {
@@ -642,21 +983,71 @@ export const tensesQuestions: Question[] = [
     "challenge",
     5,
     "Answer all parts.",
-    principle("convention", "Tense usage", "Different tenses serve different purposes in writing."),
+    principle(
+      "convention",
+      "Tense usage",
+      "Different tenses serve different purposes in writing.",
+    ),
     [
-      { part: "a", reasoning: "Criterion D (Using language): a past tense sentence — 'We visited the beach last summer.'", marks: 1, markCode: "D" },
-      { part: "b", reasoning: "Criterion D (Using language): a present tense version — 'We visit the beach every summer.'", marks: 1, markCode: "D" },
-      { part: "c", reasoning: "Criterion D (Using language): a future tense version — 'We will visit the beach next summer.'", marks: 1, markCode: "D" },
-      { part: "d", reasoning: "Criterion A (Analysing): past tense dominates stories because they retell events.", marks: 1, markCode: "A" },
-      { part: "d", reasoning: "Criterion A (Analysing): present tense can create immediacy but past is the convention.", marks: 1, markCode: "A" },
+      {
+        part: "a",
+        reasoning:
+          "Criterion D (Using language): a past tense sentence — 'We visited the beach last summer.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        part: "b",
+        reasoning:
+          "Criterion D (Using language): a present tense version — 'We visit the beach every summer.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        part: "c",
+        reasoning:
+          "Criterion D (Using language): a future tense version — 'We will visit the beach next summer.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        part: "d",
+        reasoning:
+          "Criterion A (Analysing): past tense dominates stories because they retell events.",
+        marks: 1,
+        markCode: "A",
+      },
+      {
+        part: "d",
+        reasoning:
+          "Criterion A (Analysing): present tense can create immediacy but past is the convention.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "(a) 'We visited...' (b) 'We visit...' (c) 'We will visit...' (d) Past tense — stories retell events.",
     undefined,
     [
-      { label: "a", prompt: "Write a sentence in the past tense about a holiday.", marks: 1 },
-      { label: "b", prompt: "Write the same event in the present tense.", marks: 1 },
-      { label: "c", prompt: "Write the same event in the future tense.", marks: 1 },
-      { label: "d", prompt: "Explain which tense is most common in stories and why.", marks: 2 },
+      {
+        label: "a",
+        prompt: "Write a sentence in the past tense about a holiday.",
+        marks: 1,
+      },
+      {
+        label: "b",
+        prompt: "Write the same event in the present tense.",
+        marks: 1,
+      },
+      {
+        label: "c",
+        prompt: "Write the same event in the future tense.",
+        marks: 1,
+      },
+      {
+        label: "d",
+        prompt: "Explain which tense is most common in stories and why.",
+        marks: 2,
+      },
     ],
   ),
 ];
@@ -666,9 +1057,18 @@ export const tenseConsistencyQuestions: Question[] = [
     "mll2-u2-tense-consistency-q5",
     "foundation",
     "What does past perfect ('had seen') show?",
-    ["An action happening now", "An action completed before another past action", "A future plan", "A repeated habit"],
+    [
+      "An action happening now",
+      "An action completed before another past action",
+      "A future plan",
+      "A repeated habit",
+    ],
     1,
-    principle("technique", "Past perfect", "Past perfect places an action earlier than the main past-time event."),
+    principle(
+      "technique",
+      "Past perfect",
+      "Past perfect places an action earlier than the main past-time event.",
+    ),
     "Criterion A (Analysing): 'had seen' marks an earlier completed action — (b).",
     "**(b)** An action completed before another past action",
   ),
@@ -677,7 +1077,11 @@ export const tenseConsistencyQuestions: Question[] = [
     "foundation",
     "How many flashback signals appear in this passage?",
     2,
-    principle("technique", "Flashback signals", "Time phrases like 'years earlier' signal a shift backward."),
+    principle(
+      "technique",
+      "Flashback signals",
+      "Time phrases like 'years earlier' signal a shift backward.",
+    ),
     "Criterion A (Analysing): 'years earlier' and 'when she was young' are two flashback signals — 2.",
     "2",
     {
@@ -690,9 +1094,18 @@ export const tenseConsistencyQuestions: Question[] = [
     "mll2-u2-tense-consistency-q7",
     "core",
     "Why might a writer use 'She had never seen snow' instead of 'She never saw snow'?",
-    ["To make it sound more formal", "To show the seeing happened before the main past-time event", "To confuse the reader", "To change the subject"],
+    [
+      "To make it sound more formal",
+      "To show the seeing happened before the main past-time event",
+      "To confuse the reader",
+      "To change the subject",
+    ],
     1,
-    principle("technique", "Past perfect", "Past perfect marks an earlier experience before the narrative present."),
+    principle(
+      "technique",
+      "Past perfect",
+      "Past perfect marks an earlier experience before the narrative present.",
+    ),
     "Criterion A (Analysing): 'had never seen' places the experience before 'now' — (b).",
     "**(b)** To show the seeing happened before the main past-time event",
   ),
@@ -701,10 +1114,24 @@ export const tenseConsistencyQuestions: Question[] = [
     "core",
     2,
     "Explain the function of 'had left' in this sentence.",
-    principle("technique", "Past perfect", "Past perfect shows an action completed before another past action."),
+    principle(
+      "technique",
+      "Past perfect",
+      "Past perfect shows an action completed before another past action.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'had left' shows the leaving happened before she arrived — earlier on the timeline.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion A (Analysing): simple 'left' would suggest simultaneous timing, which is less accurate.", marks: 1, markCode: "A" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'had left' shows the leaving happened before she arrived — earlier on the timeline.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion A (Analysing): simple 'left' would suggest simultaneous timing, which is less accurate.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "'Had left' places the departure before her arrival — an earlier completed action.",
     {
@@ -717,9 +1144,18 @@ export const tenseConsistencyQuestions: Question[] = [
     "mll2-u2-tense-consistency-q9",
     "challenge",
     "In reported speech, what usually happens to the tense?",
-    ["It stays exactly the same", "It shifts back one step", "It always becomes future", "It disappears"],
+    [
+      "It stays exactly the same",
+      "It shifts back one step",
+      "It always becomes future",
+      "It disappears",
+    ],
     1,
-    principle("convention", "Reported speech backshift", "Reported speech often shifts tense back one step."),
+    principle(
+      "convention",
+      "Reported speech backshift",
+      "Reported speech often shifts tense back one step.",
+    ),
     "Criterion D (Using language): 'am' → 'was', 'will' → 'would' — backshift — (b).",
     "**(b)** It shifts back one step",
     undefined,
@@ -730,11 +1166,30 @@ export const tenseConsistencyQuestions: Question[] = [
     "challenge",
     3,
     "Explain how the tense choices create the flashback effect.",
-    principle("technique", "Tense and flashback", "Past perfect marks earlier events within a past narrative."),
+    principle(
+      "technique",
+      "Tense and flashback",
+      "Past perfect marks earlier events within a past narrative.",
+    ),
     [
-      { reasoning: "Criterion A (Analysing): 'was' sets the main narrative time — now.", marks: 1, markCode: "A" },
-      { reasoning: "Criterion A (Analysing): 'had been' and 'had found' mark earlier childhood events — a flashback.", marks: 1, markCode: "A" },
-      { reasoning: "Criterion A (Analysing): the shift signals memory — the reader understands these are past experiences.", marks: 1, markCode: "A" },
+      {
+        reasoning:
+          "Criterion A (Analysing): 'was' sets the main narrative time — now.",
+        marks: 1,
+        markCode: "A",
+      },
+      {
+        reasoning:
+          "Criterion A (Analysing): 'had been' and 'had found' mark earlier childhood events — a flashback.",
+        marks: 1,
+        markCode: "A",
+      },
+      {
+        reasoning:
+          "Criterion A (Analysing): the shift signals memory — the reader understands these are past experiences.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "Simple past sets 'now'; past perfect ('had been', 'had found') marks the earlier childhood events — a flashback.",
     {
@@ -749,7 +1204,11 @@ export const tenseConsistencyQuestions: Question[] = [
     "Which phrase signals a flashback?",
     ["Right now", "Years earlier", "Next week", "Every morning"],
     1,
-    principle("convention", "Flashback signals", "Time phrases like 'years earlier' signal a shift backward."),
+    principle(
+      "convention",
+      "Flashback signals",
+      "Time phrases like 'years earlier' signal a shift backward.",
+    ),
     "Criterion A (Analysing): 'years earlier' points to past events — (b).",
     "**(b)** Years earlier",
   ),
@@ -758,7 +1217,11 @@ export const tenseConsistencyQuestions: Question[] = [
     "core",
     "How many past-perfect verbs appear in this passage?",
     2,
-    principle("technique", "Past perfect", "Past perfect uses 'had' + past participle."),
+    principle(
+      "technique",
+      "Past perfect",
+      "Past perfect uses 'had' + past participle.",
+    ),
     "Criterion D (Using language): 'had left' and 'had forgotten' are past perfect — 2.",
     "2",
     {
@@ -772,11 +1235,30 @@ export const tenseConsistencyQuestions: Question[] = [
     "challenge",
     3,
     "Rewrite this passage to keep the tense consistent.",
-    principle("convention", "Tense consistency", "Keep one tense unless there is a reason to change."),
+    principle(
+      "convention",
+      "Tense consistency",
+      "Keep one tense unless there is a reason to change.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'last summer' signals past — all verbs must be past.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): corrected — 'Last summer, we visited the coast. We swam every day. We watched the sunset.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion B (Organizing): consistent past tense keeps the timeline clear.", marks: 1, markCode: "B" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'last summer' signals past — all verbs must be past.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): corrected — 'Last summer, we visited the coast. We swam every day. We watched the sunset.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion B (Organizing): consistent past tense keeps the timeline clear.",
+        marks: 1,
+        markCode: "B",
+      },
     ],
     "Last summer, we visited the coast. We swam every day. We watched the sunset.",
     {
@@ -789,9 +1271,18 @@ export const tenseConsistencyQuestions: Question[] = [
     "mll2-u2-tense-consistency-q14",
     "foundation",
     "Which is correct reported speech?",
-    ["She said she is happy.", "She said she was happy.", "She said she will be happy.", "She said she am happy."],
+    [
+      "She said she is happy.",
+      "She said she was happy.",
+      "She said she will be happy.",
+      "She said she am happy.",
+    ],
     1,
-    principle("convention", "Reported speech", "Reported speech shifts tense back — 'am' → 'was'."),
+    principle(
+      "convention",
+      "Reported speech",
+      "Reported speech shifts tense back — 'am' → 'was'.",
+    ),
     "Criterion D (Using language): 'was' is the backshifted form — (b).",
     "**(b)** She said she was happy.",
     undefined,
@@ -801,9 +1292,18 @@ export const tenseConsistencyQuestions: Question[] = [
     "mll2-u2-tense-consistency-q15",
     "core",
     "Why does the writer use 'had found' instead of 'found'?",
-    ["To make it sound more formal", "To show the finding happened before the main past-time event", "To confuse the reader", "To change the subject"],
+    [
+      "To make it sound more formal",
+      "To show the finding happened before the main past-time event",
+      "To confuse the reader",
+      "To change the subject",
+    ],
     1,
-    principle("technique", "Past perfect", "Past perfect shows an earlier completed action."),
+    principle(
+      "technique",
+      "Past perfect",
+      "Past perfect shows an earlier completed action.",
+    ),
     "Criterion D (Using language): 'had found' places the discovery before 'when he opened the drawer' — (b).",
     "**(b)** To show the finding happened before the main past-time event",
     {
@@ -818,11 +1318,33 @@ export const tenseConsistencyQuestions: Question[] = [
     "challenge",
     5,
     "Answer all parts.",
-    principle("technique", "Tense in narrative", "Tense positions events on a timeline and creates effects."),
+    principle(
+      "technique",
+      "Tense in narrative",
+      "Tense positions events on a timeline and creates effects.",
+    ),
     [
-      { part: "a", reasoning: "Criterion D (Using language): main narrative is simple past — 'stood', 'pulled', 'realized'.", marks: 1, markCode: "D" },
-      { part: "b", reasoning: "Criterion A (Analysing): 'had brought' places the arrival before her current moment.", marks: 2, markCode: "A" },
-      { part: "c", reasoning: "Criterion A (Analysing): past perfect creates layering — present shock over past events.", marks: 2, markCode: "A" },
+      {
+        part: "a",
+        reasoning:
+          "Criterion D (Using language): main narrative is simple past — 'stood', 'pulled', 'realized'.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        part: "b",
+        reasoning:
+          "Criterion A (Analysing): 'had brought' places the arrival before her current moment.",
+        marks: 2,
+        markCode: "A",
+      },
+      {
+        part: "c",
+        reasoning:
+          "Criterion A (Analysing): past perfect creates layering — present shock over past events.",
+        marks: 2,
+        markCode: "A",
+      },
     ],
     "(a) Simple past. (b) 'had brought' = earlier event. (c) Tense layering mirrors emotional reveal.",
     {
@@ -832,8 +1354,16 @@ export const tenseConsistencyQuestions: Question[] = [
     },
     [
       { label: "a", prompt: "Identify the main narrative tense.", marks: 1 },
-      { label: "b", prompt: "Explain the function of 'had brought'.", marks: 2 },
-      { label: "c", prompt: "Explain how the tense creates emotional effect.", marks: 2 },
+      {
+        label: "b",
+        prompt: "Explain the function of 'had brought'.",
+        marks: 2,
+      },
+      {
+        label: "c",
+        prompt: "Explain how the tense creates emotional effect.",
+        marks: 2,
+      },
     ],
   ),
 ];
@@ -845,7 +1375,11 @@ export const pronounsQuestions: Question[] = [
     "Which pronoun correctly completes: '___ saw the bird'? (referring to Ana)",
     ["Her", "She", "Hers", "Him"],
     1,
-    principle("convention", "Pronoun case", "Subject pronouns do the action; object pronouns receive it."),
+    principle(
+      "convention",
+      "Pronoun case",
+      "Subject pronouns do the action; object pronouns receive it.",
+    ),
     "Criterion D (Using language): 'She saw' — subject pronoun — (b).",
     "**(b)** She",
     undefined,
@@ -869,9 +1403,18 @@ export const pronounsQuestions: Question[] = [
     "mll2-u2-pronouns-q7",
     "core",
     "Which is correct?",
-    ["Me and Tom went home.", "Tom and I went home.", "Him and me went home.", "Me went home."],
+    [
+      "Me and Tom went home.",
+      "Tom and I went home.",
+      "Him and me went home.",
+      "Me went home.",
+    ],
     1,
-    principle("convention", "Pronoun case", "Subjects need subject pronouns — 'I', not 'me'."),
+    principle(
+      "convention",
+      "Pronoun case",
+      "Subjects need subject pronouns — 'I', not 'me'.",
+    ),
     "Criterion D (Using language): 'Tom and I went' uses subject pronouns — (b).",
     "**(b)** Tom and I went home.",
     undefined,
@@ -882,10 +1425,24 @@ export const pronounsQuestions: Question[] = [
     "core",
     2,
     "Rewrite this sentence using pronouns to avoid repetition.",
-    principle("technique", "Pronoun use", "Pronouns replace repeated nouns for smoother writing."),
+    principle(
+      "technique",
+      "Pronoun use",
+      "Pronouns replace repeated nouns for smoother writing.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'Maria picked up the book. She opened it and read it.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'she' = Maria, 'it' = book — references are clear.", marks: 1, markCode: "D" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'Maria picked up the book. She opened it and read it.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'she' = Maria, 'it' = book — references are clear.",
+        marks: 1,
+        markCode: "D",
+      },
     ],
     "Maria picked up the book. She opened it and read it.",
     {
@@ -898,9 +1455,18 @@ export const pronounsQuestions: Question[] = [
     "mll2-u2-pronouns-q9",
     "challenge",
     "Why is 'When Ana met Lena, she was happy' confusing?",
-    ["It uses too many pronouns", "'She' could refer to Ana or Lena", "It has no verb", "It is too short"],
+    [
+      "It uses too many pronouns",
+      "'She' could refer to Ana or Lena",
+      "It has no verb",
+      "It is too short",
+    ],
     1,
-    principle("technique", "Pronoun reference", "Pronouns must clearly refer to one specific noun."),
+    principle(
+      "technique",
+      "Pronoun reference",
+      "Pronouns must clearly refer to one specific noun.",
+    ),
     "Criterion A (Analysing): 'she' is ambiguous — Ana or Lena? — (b).",
     "**(b)** 'She' could refer to Ana or Lena",
   ),
@@ -909,11 +1475,30 @@ export const pronounsQuestions: Question[] = [
     "challenge",
     3,
     "Fix this ambiguous sentence.",
-    principle("technique", "Clear pronoun reference", "Repeat the noun or restructure to remove ambiguity."),
+    principle(
+      "technique",
+      "Clear pronoun reference",
+      "Repeat the noun or restructure to remove ambiguity.",
+    ),
     [
-      { reasoning: "Criterion A (Analysing): 'he' is unclear — could be Leo or Omar.", marks: 1, markCode: "A" },
-      { reasoning: "Criterion D (Using language): fix by repeating the noun — 'When Leo met Omar, Leo was wearing a red hat.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion B (Organizing): clear reference helps the reader know who does what.", marks: 1, markCode: "B" },
+      {
+        reasoning:
+          "Criterion A (Analysing): 'he' is unclear — could be Leo or Omar.",
+        marks: 1,
+        markCode: "A",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): fix by repeating the noun — 'When Leo met Omar, Leo was wearing a red hat.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion B (Organizing): clear reference helps the reader know who does what.",
+        marks: 1,
+        markCode: "B",
+      },
     ],
     "'When Leo met Omar, Leo was wearing a red hat.' — repeating 'Leo' removes ambiguity.",
     {
@@ -928,7 +1513,11 @@ export const pronounsQuestions: Question[] = [
     "Which pronoun is an object pronoun?",
     ["She", "He", "They", "Them"],
     3,
-    principle("definition", "Object pronoun", "Object pronouns receive the action — me, him, her, us, them."),
+    principle(
+      "definition",
+      "Object pronoun",
+      "Object pronouns receive the action — me, him, her, us, them.",
+    ),
     "Criterion D (Using language): 'them' is an object pronoun — (d).",
     "**(d)** Them",
     undefined,
@@ -939,7 +1528,11 @@ export const pronounsQuestions: Question[] = [
     "core",
     "How many pronouns need to be replaced to remove ambiguity in this sentence?",
     1,
-    principle("technique", "Pronoun reference", "Ambiguous pronouns should be replaced with clear nouns."),
+    principle(
+      "technique",
+      "Pronoun reference",
+      "Ambiguous pronouns should be replaced with clear nouns.",
+    ),
     "Criterion A (Analysing): 'she' is ambiguous — 1 pronoun needs replacing.",
     "1",
     {
@@ -966,9 +1559,18 @@ export const pronounsQuestions: Question[] = [
     "mll2-u2-pronouns-q14",
     "foundation",
     "Which sentence uses a pronoun correctly?",
-    ["Me went to the shop.", "I went to the shop.", "Him went to the shop.", "Us went to the shop."],
+    [
+      "Me went to the shop.",
+      "I went to the shop.",
+      "Him went to the shop.",
+      "Us went to the shop.",
+    ],
     1,
-    principle("convention", "Pronoun case", "Subjects need subject pronouns — I, he, she, we, they."),
+    principle(
+      "convention",
+      "Pronoun case",
+      "Subjects need subject pronouns — I, he, she, we, they.",
+    ),
     "Criterion D (Using language): 'I went' uses the correct subject pronoun — (b).",
     "**(b)** I went to the shop.",
     undefined,
@@ -979,10 +1581,24 @@ export const pronounsQuestions: Question[] = [
     "core",
     2,
     "Rewrite this sentence to avoid repeating the noun.",
-    principle("technique", "Pronoun use", "Pronouns replace repeated nouns for smoother writing."),
+    principle(
+      "technique",
+      "Pronoun use",
+      "Pronouns replace repeated nouns for smoother writing.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'The dog barked. It ran to the gate. It waited there.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'it' clearly refers to 'the dog' — references are clear.", marks: 1, markCode: "D" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'The dog barked. It ran to the gate. It waited there.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'it' clearly refers to 'the dog' — references are clear.",
+        marks: 1,
+        markCode: "D",
+      },
     ],
     "The dog barked. It ran to the gate. It waited there.",
     {
@@ -996,17 +1612,48 @@ export const pronounsQuestions: Question[] = [
     "challenge",
     5,
     "Answer all parts.",
-    principle("convention", "Pronoun case and reference", "Use correct pronoun case and clear references."),
+    principle(
+      "convention",
+      "Pronoun case and reference",
+      "Use correct pronoun case and clear references.",
+    ),
     [
-      { part: "a", reasoning: "Criterion D (Using language): 'She and I went to the shop' or 'We went to the shop'.", marks: 2, markCode: "D" },
-      { part: "b", reasoning: "Criterion D (Using language): 'The twins played football. They scored a goal. They celebrated.'", marks: 2, markCode: "D" },
-      { part: "c", reasoning: "Criterion A (Analysing): 'I' is a subject pronoun; 'me' is an object pronoun — subjects need 'I'.", marks: 1, markCode: "A" },
+      {
+        part: "a",
+        reasoning:
+          "Criterion D (Using language): 'She and I went to the shop' or 'We went to the shop'.",
+        marks: 2,
+        markCode: "D",
+      },
+      {
+        part: "b",
+        reasoning:
+          "Criterion D (Using language): 'The twins played football. They scored a goal. They celebrated.'",
+        marks: 2,
+        markCode: "D",
+      },
+      {
+        part: "c",
+        reasoning:
+          "Criterion A (Analysing): 'I' is a subject pronoun; 'me' is an object pronoun — subjects need 'I'.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "(a) 'She and I went...' or 'We went...'. (b) 'They scored... They celebrated.' (c) 'I' is subject; 'me' is object.",
     undefined,
     [
-      { label: "a", prompt: "Correct: 'Her and me went to the shop.'", marks: 2 },
-      { label: "b", prompt: "Rewrite using pronouns: 'The twins played. The twins scored. The twins celebrated.'", marks: 2 },
+      {
+        label: "a",
+        prompt: "Correct: 'Her and me went to the shop.'",
+        marks: 2,
+      },
+      {
+        label: "b",
+        prompt:
+          "Rewrite using pronouns: 'The twins played. The twins scored. The twins celebrated.'",
+        marks: 2,
+      },
       { label: "c", prompt: "Explain why 'Me and Sam' is wrong.", marks: 1 },
     ],
   ),
@@ -1017,9 +1664,18 @@ export const reportedSpeechQuestions: Question[] = [
     "mll2-u2-reported-speech-q5",
     "foundation",
     "Which is reported speech?",
-    ["'I am happy,' she said.", "She said she was happy.", "'Are you happy?' he asked.", "She shouted 'Hooray!'"],
+    [
+      "'I am happy,' she said.",
+      "She said she was happy.",
+      "'Are you happy?' he asked.",
+      "She shouted 'Hooray!'",
+    ],
     1,
-    principle("convention", "Reported speech", "Reported speech has no speech marks and shifts pronouns/tenses."),
+    principle(
+      "convention",
+      "Reported speech",
+      "Reported speech has no speech marks and shifts pronouns/tenses.",
+    ),
     "Criterion D (Using language): 'She said she was happy' is reported — (b).",
     "**(b)** She said she was happy.",
     undefined,
@@ -1030,7 +1686,11 @@ export const reportedSpeechQuestions: Question[] = [
     "foundation",
     "How many changes are made when reporting 'I will come tomorrow'?",
     3,
-    principle("convention", "Reported speech shifts", "Pronouns, tenses and time words all shift."),
+    principle(
+      "convention",
+      "Reported speech shifts",
+      "Pronouns, tenses and time words all shift.",
+    ),
     "Criterion D (Using language): 'I'→'she', 'will'→'would', 'tomorrow'→'the next day' — 3 changes.",
     "3",
   ),
@@ -1040,7 +1700,11 @@ export const reportedSpeechQuestions: Question[] = [
     "In reported speech, 'will' usually becomes...",
     ["Will", "Would", "Shall", "Can"],
     1,
-    principle("convention", "Reported speech shifts", "'Will' shifts back to 'would'."),
+    principle(
+      "convention",
+      "Reported speech shifts",
+      "'Will' shifts back to 'would'.",
+    ),
     "Criterion D (Using language): 'will' → 'would' — (b).",
     "**(b)** Would",
     undefined,
@@ -1051,10 +1715,24 @@ export const reportedSpeechQuestions: Question[] = [
     "core",
     2,
     "Report this direct speech.",
-    principle("convention", "Reported speech", "Shift pronouns, tenses and time words."),
+    principle(
+      "convention",
+      "Reported speech",
+      "Shift pronouns, tenses and time words.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'Ben said he couldn't come that day.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'I'→'he', 'can't'→'couldn't', 'today'→'that day'.", marks: 1, markCode: "D" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'Ben said he couldn't come that day.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'I'→'he', 'can't'→'couldn't', 'today'→'that day'.",
+        marks: 1,
+        markCode: "D",
+      },
     ],
     "Ben said he couldn't come that day.",
     {
@@ -1067,9 +1745,18 @@ export const reportedSpeechQuestions: Question[] = [
     "mll2-u2-reported-speech-q9",
     "challenge",
     "Which is correct reported speech for a question?",
-    ["He asked where do you live.", "He asked where I lived.", "He asked where did I live.", "He asked where I live?"],
+    [
+      "He asked where do you live.",
+      "He asked where I lived.",
+      "He asked where did I live.",
+      "He asked where I live?",
+    ],
     1,
-    principle("convention", "Reported questions", "Questions become statements — no inversion or question mark."),
+    principle(
+      "convention",
+      "Reported questions",
+      "Questions become statements — no inversion or question mark.",
+    ),
     "Criterion D (Using language): 'where I lived' — statement order — (b).",
     "**(b)** He asked where I lived.",
     undefined,
@@ -1080,11 +1767,30 @@ export const reportedSpeechQuestions: Question[] = [
     "challenge",
     3,
     "Convert this to reported speech and explain each change.",
-    principle("convention", "Reported speech", "Shift pronouns, tenses and time words; questions become statements."),
+    principle(
+      "convention",
+      "Reported speech",
+      "Shift pronouns, tenses and time words; questions become statements.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'The stranger asked where I lived.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'you'→'I', 'do live'→'lived' — pronoun and tense shifts.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion A (Analysing): question word order removed — reported questions follow statement order.", marks: 1, markCode: "A" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'The stranger asked where I lived.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'you'→'I', 'do live'→'lived' — pronoun and tense shifts.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion A (Analysing): question word order removed — reported questions follow statement order.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "The stranger asked where I lived. — 'you'→'I', 'do'→past, statement order.",
     {
@@ -1097,9 +1803,18 @@ export const reportedSpeechQuestions: Question[] = [
     "mll2-u2-reported-speech-q11",
     "foundation",
     "What marks reported speech?",
-    ["Speech marks", "No speech marks and shifted pronouns/tenses", "Exclamation marks", "Question marks only"],
+    [
+      "Speech marks",
+      "No speech marks and shifted pronouns/tenses",
+      "Exclamation marks",
+      "Question marks only",
+    ],
     1,
-    principle("convention", "Reported speech", "Reported speech has no quotation marks and uses shifts."),
+    principle(
+      "convention",
+      "Reported speech",
+      "Reported speech has no quotation marks and uses shifts.",
+    ),
     "Criterion D (Using language): no speech marks + shifts — (b).",
     "**(b)** No speech marks and shifted pronouns/tenses",
     undefined,
@@ -1110,7 +1825,11 @@ export const reportedSpeechQuestions: Question[] = [
     "core",
     "How many pronouns change when reporting 'I will help you'?",
     2,
-    principle("convention", "Reported speech shifts", "Pronouns change to match the reporter's perspective."),
+    principle(
+      "convention",
+      "Reported speech shifts",
+      "Pronouns change to match the reporter's perspective.",
+    ),
     "Criterion D (Using language): 'I'→'he/she' and 'you'→'me/him/her' — 2 pronoun changes.",
     "2",
   ),
@@ -1119,11 +1838,30 @@ export const reportedSpeechQuestions: Question[] = [
     "challenge",
     3,
     "Report this dialogue and explain the changes.",
-    principle("convention", "Reported speech", "Shift pronouns, tenses and time words; use reporting verbs."),
+    principle(
+      "convention",
+      "Reported speech",
+      "Shift pronouns, tenses and time words; use reporting verbs.",
+    ),
     [
-      { reasoning: "Criterion D (Using language): 'Maya said she would finish her homework that night.'", marks: 1, markCode: "D" },
-      { reasoning: "Criterion D (Using language): 'I'→'she', 'will'→'would', 'tonight'→'that night'.", marks: 1, markCode: "D" },
-      { reasoning: "Criterion A (Analysing): 'said' signals relayed speech — no quotation marks needed.", marks: 1, markCode: "A" },
+      {
+        reasoning:
+          "Criterion D (Using language): 'Maya said she would finish her homework that night.'",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion D (Using language): 'I'→'she', 'will'→'would', 'tonight'→'that night'.",
+        marks: 1,
+        markCode: "D",
+      },
+      {
+        reasoning:
+          "Criterion A (Analysing): 'said' signals relayed speech — no quotation marks needed.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "Maya said she would finish her homework that night. — 'I'→'she', 'will'→'would', 'tonight'→'that night'.",
     {
@@ -1138,7 +1876,11 @@ export const reportedSpeechQuestions: Question[] = [
     "In reported speech, 'tomorrow' usually becomes...",
     ["Tomorrow", "Today", "The next day", "Yesterday"],
     2,
-    principle("convention", "Reported speech shifts", "Time words shift — 'tomorrow' → 'the next day'."),
+    principle(
+      "convention",
+      "Reported speech shifts",
+      "Time words shift — 'tomorrow' → 'the next day'.",
+    ),
     "Criterion D (Using language): 'tomorrow' → 'the next day' — (c).",
     "**(c)** The next day",
     undefined,
@@ -1148,9 +1890,18 @@ export const reportedSpeechQuestions: Question[] = [
     "mll2-u2-reported-speech-q15",
     "core",
     "Which is correct reported speech for 'Can you help me?' asked Tom?",
-    ["Tom asked can you help me.", "Tom asked if I could help him.", "Tom asked where I live.", "Tom asked if you could help me?"],
+    [
+      "Tom asked can you help me.",
+      "Tom asked if I could help him.",
+      "Tom asked where I live.",
+      "Tom asked if you could help me?",
+    ],
     1,
-    principle("convention", "Reported speech", "Shift pronouns, tenses and time words; questions become statements."),
+    principle(
+      "convention",
+      "Reported speech",
+      "Shift pronouns, tenses and time words; questions become statements.",
+    ),
     "Criterion D (Using language): 'you'→'I', 'me'→'him', 'can'→'could', statement order — (b).",
     "**(b)** Tom asked if I could help him.",
     {
@@ -1165,18 +1916,48 @@ export const reportedSpeechQuestions: Question[] = [
     "challenge",
     5,
     "Answer all parts.",
-    principle("convention", "Reported speech rules", "Shift pronouns, tenses and time words; questions become statements."),
+    principle(
+      "convention",
+      "Reported speech rules",
+      "Shift pronouns, tenses and time words; questions become statements.",
+    ),
     [
-      { part: "a", reasoning: "Criterion D (Using language): 'Maya said she would finish her homework that night.'", marks: 2, markCode: "D" },
-      { part: "b", reasoning: "Criterion D (Using language): 'Tom asked if I could help him.'", marks: 2, markCode: "D" },
-      { part: "c", reasoning: "Criterion A (Analysing): reported speech distances the original words — 'said/asked' signals relaying.", marks: 1, markCode: "A" },
+      {
+        part: "a",
+        reasoning:
+          "Criterion D (Using language): 'Maya said she would finish her homework that night.'",
+        marks: 2,
+        markCode: "D",
+      },
+      {
+        part: "b",
+        reasoning:
+          "Criterion D (Using language): 'Tom asked if I could help him.'",
+        marks: 2,
+        markCode: "D",
+      },
+      {
+        part: "c",
+        reasoning:
+          "Criterion A (Analysing): reported speech distances the original words — 'said/asked' signals relaying.",
+        marks: 1,
+        markCode: "A",
+      },
     ],
     "(a) 'Maya said she would finish her homework that night.' (b) 'Tom asked if I could help him.' (c) Reporting signals relayed speech.",
     undefined,
     [
-      { label: "a", prompt: "Report: 'I will finish my homework tonight,' said Maya.", marks: 2 },
+      {
+        label: "a",
+        prompt: "Report: 'I will finish my homework tonight,' said Maya.",
+        marks: 2,
+      },
       { label: "b", prompt: "Report: 'Can you help me?' asked Tom.", marks: 2 },
-      { label: "c", prompt: "Explain why reported speech uses 'said' or 'asked'.", marks: 1 },
+      {
+        label: "c",
+        prompt: "Explain why reported speech uses 'said' or 'asked'.",
+        marks: 1,
+      },
     ],
   ),
 ];

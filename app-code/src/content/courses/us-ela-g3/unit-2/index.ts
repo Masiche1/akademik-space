@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "ela3-u2",
   code: "2",
   title: "Reading Literature: Story Structure and Purpose",
-  description: "Identify story elements, problem/solution and author's purpose.",
+  description:
+    "Identify story elements, problem/solution and author's purpose.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

@@ -333,6 +333,62 @@ export const exam24: Lesson = {
             finalAnswer: "2/8",
           },
         },
+        {
+          id: "edpm3-u2-x4-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar shows 20 counters split into 4 equal groups. Three groups are shaded. How many counters are shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 6.5], y: [-1, 3.5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              { t: "segment", from: [4, 0], to: [4, 1.5] },
+              { t: "segment", from: [4, 1.5], to: [0, 1.5] },
+              { t: "segment", from: [0, 1.5], to: [0, 0] },
+              { t: "segment", from: [1, 0], to: [1, 1.5] },
+              { t: "segment", from: [2, 0], to: [2, 1.5] },
+              { t: "segment", from: [3, 0], to: [3, 1.5] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [3, 0],
+                  [3, 1.5],
+                  [0, 1.5],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [2, 2.1], text: "20 counters", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters shaded", answer: 15, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Non-unit fraction",
+                statement: "Three quarters of 20 = (20 ÷ 4) × 3 = 15.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each group has 20 ÷ 4 = 5 counters; 3 groups = 15.",
+                working: "5 × 3 = 15",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 15 counters.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "15",
+            commonErrors: [
+              "Answering 5 — finding one quarter not three quarters.",
+            ],
+          },
+        },
       ],
     },
   ],

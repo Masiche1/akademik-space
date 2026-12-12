@@ -48,14 +48,17 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "What is a species?",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "The biological species concept defines a species as a group of populations whose members can interbreed in nature to produce **fertile** offspring. Populations that cannot interbreed — or whose hybrids are sterile — are separate species. Mules (horse × donkey) are fertile neither way, so horses and donkeys are different species.",
           },
           {
             heading: "Allopatric speciation",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "In **allopatric speciation** a physical barrier — a river, mountain range or sea — splits a population. The separated groups experience different selection pressures and mutations, so their gene pools diverge. If the barrier later disappears, the groups may no longer interbreed successfully because of accumulated differences: they are reproductively isolated and have speciated. Island species such as Darwin's finches are classic examples.",
           },
           {
             heading: "Other isolation mechanisms",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Sympatric speciation** occurs without a physical barrier, for example through polyploidy in plants or shifts in mating behaviour. Isolation can be **pre-zygotic** (different mating seasons, courtship behaviours or habitats that prevent fertilisation) or **post-zygotic** (hybrid inviability, sterility or breakdown in later generations).",
           },
         ],
@@ -79,6 +82,7 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "A population of snails is split by a new river valley. After 20 generations the barrier is removed but the two groups no longer produce fertile offspring when they meet. Name the process and explain each step.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Allopatric speciation. The valley isolated the gene pools; different selection pressures and mutations caused divergence; when the barrier was removed the populations had become reproductively isolated, so they behaved as separate species.",
         },
@@ -1072,14 +1076,17 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Naming and hierarchy",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Linnaeus's **binomial nomenclature** gives each species a two-part Latin name: genus (capitalised) plus species (lowercase), e.g. *Homo sapiens*. Organisms are grouped into a hierarchy — domain, kingdom, phylum, class, order, family, genus, species — where each level contains more diverse organisms than the one below. Modern classification is **evolutionary**: groups reflect common ancestry.",
           },
           {
             heading: "Reading evolutionary trees",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "A **phylogenetic tree** (cladogram) shows branching points where lineages diverged. Species that share a more recent common ancestor sit closer together on the tree. The position of the branches, not the order of the tips, carries the information — rotating branches around a node changes nothing.",
           },
           {
             heading: "Biodiversity",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Biodiversity** includes genetic diversity within species, species diversity (often measured simply as **species richness**, the number of species present) and ecosystem diversity. High biodiversity generally indicates a healthy, resilient ecosystem; low biodiversity makes ecosystems vulnerable to change and disease.",
           },
         ],
@@ -1103,6 +1110,7 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "On a phylogenetic tree, species P and Q share a branch point more recently than either shares with species R. Which pair is most closely related?",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "P and Q — a more recent common ancestor means a closer evolutionary relationship. R branched off earlier, so it is more distantly related to both.",
         },
@@ -2081,6 +2089,76 @@ export const lesson42: Lesson = {
             ],
             examinerNote:
               "M1 A1 per part (a)-(c); A1 for (d). Accept any valid example for each level.",
+          },
+        },
+        {
+          id: "biosl-u4-classification-biodiversity-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Speciation, Classification and Biodiversity, the figure tabulates four recorded sample counts. Calculate the range, the mean count, and the percentage decrease from the first to the last sample.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded biological values",
+                columns: ["Sample", "Count", "Unit"],
+                rows: [
+                  ["Sample 1", "120", "individuals"],
+                  ["Sample 2", "80", "individuals"],
+                  ["Sample 3", "60", "individuals"],
+                  ["Sample 4", "40", "individuals"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Range of counts", answer: 80, unit: "individuals" },
+              { label: "Mean count", answer: 75, unit: "individuals" },
+              {
+                label: "Percentage decrease from first to last sample",
+                answer: 66.7,
+                tolerance: 0.1,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest count is $120$ and the smallest is $40$, so the range is $120 - 40 = 80$.",
+                working: "120 - 40 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(120 + 80 + 60 + 40)/4 = 300/4 = 75$.",
+                working: "\\frac{120+80+60+40}{4} = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(120 - 40)/120 \\times 100 = 66.7\\%$.",
+                working: "\\frac{120-40}{120} \\times 100 = 66.7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80$ individuals; $75$ individuals; $66.7\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

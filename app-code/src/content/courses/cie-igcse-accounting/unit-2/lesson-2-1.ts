@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, journal } from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "cieiacct-u2-lesson-2-1",
@@ -50,14 +51,73 @@ export const lesson21: Lesson = {
           {
             heading: "Why books of prime entry?",
             body: "Transactions arrive in many forms — cash sales, credit purchases, returns, expenses. Recording each type in a **separate book of prime entry** keeps the records organised and makes errors easier to trace. Entries are then posted to the ledger in summary form.",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                {
+                  title: "Transaction occurs",
+                  detail: "Sale, purchase, return, expense — in some form",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Book of prime entry",
+                  detail: "Recorded in the matching day book or journal",
+                  icon: "book-open",
+                },
+                {
+                  title: "Ledger posting",
+                  detail: "Summarised into ledger accounts",
+                  icon: "database",
+                },
+                {
+                  title: "Trial balance",
+                  detail: "Check that debits equal credits",
+                  icon: "check-circle",
+                },
+              ],
+              caption:
+                "Day books feed the ledger; the ledger feeds the trial balance.",
+            },
           },
           {
             heading: "The main books",
             body: "**Sales day book**: credit sales to customers. **Purchases day book**: credit purchases from suppliers. **Sales returns day book**: goods returned by customers (sales returns inwards). **Purchases returns day book**: goods returned to suppliers (returns outwards). **Cash book**: all cash and cheque/bank receipts and payments — it doubles as the cash and bank ledger accounts.",
+            figure: acctTable(
+              ["Book of prime entry", "Records"],
+              [
+                ["Sales day book", "Credit sales to customers"],
+                ["Purchases day book", "Credit purchases from suppliers"],
+                [
+                  "Sales returns day book",
+                  "Goods returned by customers (returns inwards)",
+                ],
+                [
+                  "Purchases returns day book",
+                  "Goods returned to suppliers (returns outwards)",
+                ],
+                ["Cash book", "All cash and bank receipts and payments"],
+              ],
+              {
+                caption: "Each routine transaction type has its own day book.",
+              },
+            ),
           },
           {
             heading: "Other day books",
             body: "**General journal** records non-routine entries: opening balances, corrections, transfers, and dishonoured cheques. **Petty cash book** records small cash expenses. The rule: routine transactions of one type go to their day book; anything unusual goes to the journal.",
+            figure: journal(
+              [
+                ["1 Jan", "Balance b/d — premises", "", "5000"],
+                ["5 Jan", "Bank charges (correction)", "45", ""],
+                ["8 Jan", "Transfer to petty cash", "100", ""],
+              ],
+              {
+                title: "General journal — non-routine entries",
+                caption:
+                  "Opening balances, corrections and transfers go in the journal, not a day book.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -77,6 +137,15 @@ export const lesson21: Lesson = {
             "Where is each recorded: (a) goods sold on credit, (b) cash paid for wages, (c) goods returned by a customer, (d) correction of an error?",
           solution:
             "(a) Sales day book; (b) Cash book (payments side); (c) Sales returns day book; (d) General journal.",
+          figure: acctTable(
+            ["Transaction", "Book of prime entry"],
+            [
+              ["Goods sold on credit", "Sales day book"],
+              ["Cash paid for wages", "Cash book — payments side"],
+              ["Goods returned by a customer", "Sales returns day book"],
+              ["Correction of an error", "General journal"],
+            ],
+          ),
         },
       },
       questions: [
@@ -395,7 +464,11 @@ export const lesson21: Lesson = {
           response: {
             type: "numeric",
             parts: [
-              { label: "Total posted to sales ledger", answer: 24200, unit: "$" },
+              {
+                label: "Total posted to sales ledger",
+                answer: 24200,
+                unit: "$",
+              },
             ],
           },
           markscheme: {
@@ -748,8 +821,7 @@ export const lesson21: Lesson = {
               },
               {
                 part: "c",
-                reasoning:
-                  "Recorded in the general journal as a correction.",
+                reasoning: "Recorded in the general journal as a correction.",
                 marks: 1,
                 markCode: "M",
               },
@@ -763,6 +835,65 @@ export const lesson21: Lesson = {
             ],
             finalAnswer:
               "(a) Cash book → credit debtor. (b) Sales day book → credit sales. (c) General journal → Dr correct supplier, Cr wrong supplier \\$50.",
+          },
+        },
+        {
+          id: "cieiacct-u2-bpe-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "For each transaction, name the book of prime entry it is first recorded in.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "State the ledger account postings for the goods returned by a customer.",
+              marks: 2,
+            },
+          ],
+          stem: "A business records daily transactions in its books of prime entry before posting to the ledger.",
+          figure: acctTable(
+            ["Transaction", "Book of prime entry"],
+            [
+              ["Sold goods for cash", "Cash book"],
+              ["Bought goods on credit", "Purchases day book"],
+              ["Customer returns goods", "?"],
+              ["Correcting an error of principle", "?"],
+            ],
+            { title: "Transaction → book of prime entry" },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Books of prime entry",
+                statement:
+                  "Day books record transactions chronologically before ledger posting.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Customer returns → returns inwards day book; error correction → general journal.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Dr sales returns (returns inwards) / Cr the debtor's account — the customer owes less.",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Returns inwards day book; general journal. (b) Dr sales returns / Cr debtor.",
           },
         },
       ],

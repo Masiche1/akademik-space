@@ -426,7 +426,8 @@ export const lesson513: Lesson = {
                 id: "b",
                 text: "The play exposes how unchecked ambition destroys the protagonist's moral judgement",
               },
-              { id: "c",
+              {
+                id: "c",
                 text: "The protagonist is ambitious and this causes problems.",
               },
               {
@@ -446,7 +447,8 @@ export const lesson513: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A thesis must be arguable and specific, not a topic statement.",
+                reasoning:
+                  "A thesis must be arguable and specific, not a topic statement.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -469,7 +471,10 @@ export const lesson513: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Because performance replaces textual analysis" },
+              {
+                id: "a",
+                text: "Because performance replaces textual analysis",
+              },
               { id: "b", text: "Because plays are only ever read silently" },
               { id: "c", text: "Because directors always change the play" },
               {
@@ -484,7 +489,8 @@ export const lesson513: Lesson = {
               {
                 kind: "technique",
                 name: "Performance awareness",
-                statement: "Drama is written for performance; staging shapes meaning.",
+                statement:
+                  "Drama is written for performance; staging shapes meaning.",
               },
             ],
             steps: [
@@ -532,12 +538,14 @@ export const lesson513: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Conclusions synthesise rather than introduce new material.",
+                reasoning:
+                  "Conclusions synthesise rather than introduce new material.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "A judgement on effectiveness is required at the top level.",
+                reasoning:
+                  "A judgement on effectiveness is required at the top level.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -698,7 +706,8 @@ export const lesson513: Lesson = {
               {
                 kind: "technique",
                 name: "Essay evidence",
-                statement: "Stage directions and linking phrases support analysis.",
+                statement:
+                  "Stage directions and linking phrases support analysis.",
               },
             ],
             steps: [
@@ -747,12 +756,14 @@ export const lesson513: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Embed the stage direction or speech naturally in a sentence.",
+                reasoning:
+                  "Embed the stage direction or speech naturally in a sentence.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Analyse what the evidence reveals about character/mood.",
+                reasoning:
+                  "Analyse what the evidence reveals about character/mood.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1139,7 +1150,8 @@ export const lesson513: Lesson = {
                 markCode: "AO3",
               },
               {
-                reasoning: "This fails the comparative requirement of the task.",
+                reasoning:
+                  "This fails the comparative requirement of the task.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1182,7 +1194,8 @@ export const lesson513: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "It deepens rather than replaces textual comparison.",
+                reasoning:
+                  "It deepens rather than replaces textual comparison.",
                 marks: 1,
                 markCode: "AO3",
               },

@@ -8,6 +8,7 @@ export const unit3: Unit = {
   id: "cialfm-u3",
   code: "3",
   title: "Polar Coordinates and Complex Numbers",
-  description: "Argand diagrams, modulus-argument form, loci, De Moivre's theorem, complex exponentials and polar curves.",
+  description:
+    "Argand diagrams, modulus-argument form, loci, De Moivre's theorem, complex exponentials and polar curves.",
   lessons: [lesson31, lesson32, lesson33, lesson34],
 };

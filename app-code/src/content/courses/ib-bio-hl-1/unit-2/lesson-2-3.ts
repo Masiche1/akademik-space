@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson23: Lesson = {
   id: "biohl-u2-lesson-2-3",
@@ -48,14 +54,51 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Carboxylation and reduction",
+            figure: processFigure(
+              [
+                { title: "CO2 + RuBP", subtitle: "RuBisCO carboxylation", icon: "flask" },
+                { title: "2 × 3-PGA", subtitle: "Unstable 6C intermediate splits", icon: "arrow-right" },
+                { title: "2 × G3P", subtitle: "ATP + NADPH reduce 3-PGA", icon: "battery" },
+                { title: "1 exported, 5 recycled", subtitle: "Regenerate 3 RuBP", icon: "repeat" },
+              ],
+              { caption: "The Calvin cycle — carboxylation, reduction and RuBP regeneration", layout: "cycle", loop: true },
+            ),
             body: "In the stroma, RuBisCO attaches $CO_2$ to RuBP (a 5-carbon sugar), producing two molecules of the unstable 6-carbon intermediate that immediately splits into two molecules of 3-PGA. Each 3-PGA is then phosphorylated by ATP and reduced by NADPH to G3P — the reduction stage. Of every six G3P produced, one is exported to make glucose and five are recycled through a series of reactions (using further ATP) to regenerate three RuBP molecules, allowing the cycle to continue.",
           },
           {
             heading: "Stoichiometry of carbon fixation",
+            figure: acctTable(
+              ["Scale", "CO2 fixed", "ATP required", "NADPH required"],
+              [
+                ["Per CO2", "1", "3", "2"],
+                ["Per glucose (6 turns)", "6", "18", "12"],
+                ["9 CO2", "9", "27", "18"],
+              ],
+              { caption: "ATP and NADPH cost of carbon fixation" },
+            ),
             body: "Fixing one $CO_2$ requires 1 RuBisCO reaction, 3 ATP (2 for reduction of 3-PGA plus share of RuBP regeneration) and 2 NADPH. Producing one glucose requires six turns of the cycle: $6CO_2$, $18$ ATP and $12$ NADPH. This is why the light reactions must supply ATP and NADPH in approximately a 3:2 ratio.",
           },
           {
             heading: "Photorespiration",
+            figure: compareTables(
+              {
+                title: "Carboxylation (normal)",
+                columns: ["Step", "Result"],
+                rows: [
+                  ["RuBisCO + CO2 + RuBP", "2 × 3-PGA"],
+                  ["Net effect", "Carbon fixed; costs ATP + NADPH"],
+                ],
+              },
+              {
+                title: "Oxygenation (photorespiration)",
+                columns: ["Step", "Result"],
+                rows: [
+                  ["RuBisCO + O2 + RuBP", "Phosphoglycolate + 3-PGA"],
+                  ["Net effect", "CO2 released; ATP + NADPH wasted"],
+                ],
+              },
+              { caption: "RuBisCO carboxylase versus oxygenase activity" },
+            ),
             body: "RuBisCO can also bind oxygen instead of carbon dioxide, especially at high temperatures and low $CO_2$. This oxygenase reaction produces phosphoglycolate, which must be recycled at the cost of ATP and NADPH and releases $CO_2$ — a wasteful process called photorespiration. C4 and CAM plants have evolved mechanisms to concentrate $CO_2$ around RuBisCO and suppress photorespiration.",
           },
         ],
@@ -78,6 +121,14 @@ export const lesson23: Lesson = {
         workedExample: {
           problem:
             "Calculate the ATP and NADPH required to fix 9 molecules of $CO_2$ in the Calvin cycle.",
+          figure: acctTable(
+            ["Quantity", "Cost per CO2", "For 9 CO2"],
+            [
+              ["ATP", "3", "to calculate"],
+              ["NADPH", "2", "to calculate"],
+            ],
+            { caption: "Data for the fixation cost calculation" },
+          ),
           solution:
             "Each $CO_2$ costs $3$ ATP and $2$ NADPH, so $9 \\times 3 = 27$ ATP and $9 \\times 2 = 18$ NADPH.",
         },
@@ -133,6 +184,15 @@ export const lesson23: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "The Calvin cycle fixes 12 molecules of $CO_2$. Each $CO_2$ fixed consumes 3 ATP and 2 NADPH. Calculate the total ATP and total NADPH required.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["CO2 molecules fixed", "12"],
+              ["ATP per CO2", "3"],
+              ["NADPH per CO2", "2"],
+            ],
+            { caption: "Data for the fixation calculation" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -984,14 +1044,69 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Factors that limit the rate",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 12],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [2, 3],
+                    [4, 6],
+                    [6, 8.5],
+                    [8, 10.5],
+                    [10, 11],
+                  ],
+                  label: "Rate vs light intensity — rises then plateaus",
+                  color: "#0e7490",
+                },
+              ],
+              caption:
+                "Rate of photosynthesis against a limiting factor — linear rise then plateau",
+            }),
             body: "Photosynthesis is limited by whichever factor is in shortest supply. At low light intensity the rate rises almost linearly with light because the light reactions cannot supply enough ATP and NADPH; at high light the rate plateaus when the Calvin cycle or other factors become limiting. Carbon dioxide shows a similar saturating curve: increasing $CO_2$ raises the rate until RuBisCO is saturated. Temperature affects enzyme activity — the rate rises to an optimum then falls as enzymes denature.",
           },
           {
             heading: "Compensation point and data analysis",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [-3, 8],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, -3],
+                    [2, -2],
+                    [4, -1],
+                    [6, 0],
+                    [8, 2],
+                    [10, 4],
+                  ],
+                  label: "Net CO2 exchange",
+                  color: "#16a34a",
+                },
+              ],
+              points: [
+                { at: [6, 0], label: "compensation point" },
+              ],
+              caption:
+                "Net carbon exchange against light intensity — the zero crossing is the compensation point",
+            }),
             body: "Photosynthesis and respiration occur simultaneously. At the compensation point the rate of $CO_2$ uptake by photosynthesis equals the rate of $CO_2$ release by respiration, so there is no net exchange of carbon. Below this light intensity the plant loses carbon; above it the plant gains carbon. Interpreting such data requires reading rates at different light intensities and identifying where the photosynthesis and respiration curves cross.",
           },
           {
             heading: "Interactions between factors",
+            figure: acctTable(
+              ["Factor raised", "Other factors limiting?", "Result"],
+              [
+                ["Light intensity", "Yes (low CO2 or temperature)", "Little or no increase in rate"],
+                ["Light intensity", "No — CO2 and temperature adequate", "Rate rises until next factor limits"],
+                ["CO2 concentration", "Yes (low light)", "Rate unchanged — light still limits"],
+                ["Temperature", "Above optimum", "Rate falls — enzymes denature"],
+              ],
+              { caption: "Limiting-factor interactions" },
+            ),
             body: "Limiting factors interact: raising light intensity only helps if $CO_2$ and temperature are also adequate, and warming only helps if light is sufficient. In practice the factor that is most limiting at a given moment sets the ceiling on the rate. Farmers and greenhouse growers exploit this by supplementing $CO_2$, adjusting temperature and providing optimal light to remove successive limitations.",
           },
         ],
@@ -1015,6 +1130,15 @@ export const lesson23: Lesson = {
         workedExample: {
           problem:
             "At a light intensity of 200 arbitrary units, a plant fixes $CO_2$ at 12 units per hour while respiration releases 4 units per hour. What is the net carbon exchange?",
+          figure: acctTable(
+            ["Quantity", "Rate (units per hour)"],
+            [
+              ["Light intensity", "200"],
+              ["Photosynthetic CO2 fixation", "12"],
+              ["Respiratory CO2 release", "4"],
+            ],
+            { caption: "Data for the net exchange calculation" },
+          ),
           solution:
             "Net exchange $= 12 - 4 = 8$ units per hour uptake, so the plant is gaining carbon.",
         },
@@ -1912,6 +2036,17 @@ export const lesson23: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "A leaf's net carbon exchange was measured at different light intensities. At 20 units the net exchange is $-1$ unit per hour; at 40 units it is $0$; at 60 units it is $+2$; at 80 units it is $+5$; at 100 units it is $+6$. Respiration is constant at 3 units per hour.",
+          figure: acctTable(
+            ["Light intensity (units)", "Net CO2 exchange (units/hour)"],
+            [
+              ["20", "$-1$"],
+              ["40", "$0$"],
+              ["60", "$+2$"],
+              ["80", "$+5$"],
+              ["100", "$+6$"],
+            ],
+            { caption: "Net carbon exchange data; respiration = 3 units/hour" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1982,6 +2117,98 @@ export const lesson23: Lesson = {
             commonErrors: [
               "Subtracting respiration from net exchange instead of adding it to obtain gross photosynthesis.",
             ],
+          },
+        },
+        {
+          id: "biohl-u2-limiting-q17",
+          difficulty: "challenge",
+          paper: "3",
+          totalMarks: 4,
+          stem: "The table shows the rate of photosynthesis of a leaf measured at four light intensities when carbon dioxide is abundant, together with the constant rate of respiration.",
+          figure: acctTable(
+            ["Light intensity (klux)", "Photosynthesis (mg CO2 m-2 s-1)", "Respiration (mg CO2 m-2 s-1)"],
+            [
+              ["2", "2", "4"],
+              ["4", "6", "4"],
+              ["8", "12", "4"],
+              ["16", "15", "4"],
+            ],
+            { caption: "Photosynthesis and respiration rates" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Calculate the net carbon exchange at each light intensity and identify the compensation point.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "State the light intensity above which the leaf gains carbon overall.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why doubling light from 8 to 16 klux produces only a small further increase in the rate of photosynthesis.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Net exchange",
+                statement:
+                  "Net exchange $=$ photosynthesis $-$ respiration; the compensation point is where net exchange $= 0$.",
+              },
+              {
+                kind: "principle",
+                name: "Limiting factor",
+                statement:
+                  "Once light is no longer limiting, another factor (e.g. $CO_2$ or RuBisCO capacity) sets the ceiling on the rate.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Net exchange values are $2-4=-2$, $6-4=+2$, $12-4=+8$ and $15-4=+11$ mg CO2 m-2 s-1.",
+                working: "-2,\\ +2,\\ +8,\\ +11",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Net exchange changes sign between 2 and 4 klux, so the compensation point lies between 2 and 4 klux (closer to 4).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Above about 4 klux the net exchange is positive, so the leaf gains carbon at 8 and 16 klux.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "At high light the rate plateaus because another factor — RuBisCO capacity or $CO_2$ supply — becomes limiting; extra light cannot be used.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer:
+              "(a) Net exchange $-2$, $+2$, $+8$, $+11$; compensation point between 2 and 4 klux. (b) Above $\\approx 4$ klux. (c) Another factor limits the rate at high light.",
+            commonErrors: [
+              "In (a), adding respiration instead of subtracting it.",
+              "Claiming the compensation point is exactly 4 klux — only the bracket can be determined from the table.",
+            ],
+            examinerNote: "M1 for correct subtraction of all four values; A1 for identifying the sign change.",
           },
         },
       ],

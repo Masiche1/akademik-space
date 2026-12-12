@@ -9,7 +9,8 @@ export const apStatistics: Course = {
   shortTitle: "AP Stats",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Exploring data, probability and sampling distributions, and statistical inference — confidence intervals and significance tests in exam-style questions.",
+  description:
+    "Exploring data, probability and sampling distributions, and statistical inference — confidence intervals and significance tests in exam-style questions.",
   units: [unit1, unit2, unit3],
   ap: { exam: "statistics" },
 };

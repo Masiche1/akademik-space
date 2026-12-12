@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, flowerFigure, plantFigure } from "../figures.ts";
 
 export const lesson103: Lesson = {
   id: "edps2-u1-lesson-1-3",
@@ -31,10 +32,12 @@ export const lesson103: Lesson = {
           {
             heading: "Plant parts",
             body: "**Roots**: absorb water, anchor plant. **Stem**: supports plant, carries water/nutrients. **Leaves**: make food via photosynthesis. **Flowers**: produce seeds. **Fruit**: protects and carries seeds.",
+            figure: flowerFigure({ caption: "Plant parts" }),
           },
           {
             heading: "What plants need",
             body: "Plants need: **sunlight** (food), **water** (roots absorb), **air** (carbon dioxide), **soil nutrients**. Different plants need different amounts — cacti need little water, water lilies need lots.",
+            figure: plantFigure({ caption: "What plants need" }),
           },
         ],
         keyFormulas: [
@@ -46,6 +49,7 @@ export const lesson103: Lesson = {
           problem: "What does photosynthesis need?",
           solution:
             "Sunlight, water and carbon dioxide — leaves produce food (glucose) and oxygen.",
+          figure: acctTable(["Key point"], [["Sunlight, water and carbon dioxide — leaves produce food (glucose) and oxygen."]], { caption: "What does photosynthesis need?" }),
         },
       },
       questions: [
@@ -185,10 +189,12 @@ export const lesson103: Lesson = {
           {
             heading: "Growth stages",
             body: "**Seed** → **germination** (root/shoot emerge) → **seedling** → **adult plant** → **flower** → **fruit with seeds** → seeds disperse → new plants. We can measure growth over weeks.",
+            figure: flowerFigure({ caption: "Growth stages" }),
           },
           {
             heading: "Seasonal change",
             body: "Plants respond to seasons: spring = new growth/flowers; summer = full growth/fruits; autumn = leaves change colour and fall; winter = dormant (resting). Deciduous trees lose leaves; evergreens stay green.",
+            figure: flowerFigure({ caption: "Seasonal change" }),
           },
         ],
         keyFormulas: [
@@ -203,6 +209,7 @@ export const lesson103: Lesson = {
           problem: "What happens to deciduous trees in autumn?",
           solution:
             "Leaves change colour and fall off; tree rests until spring.",
+          figure: acctTable(["Key point"], [["Leaves change colour and fall off; tree rests until spring."]], { caption: "What happens to deciduous trees in autumn?" }),
         },
       },
       questions: [
@@ -338,6 +345,43 @@ export const lesson103: Lesson = {
             finalAnswer:
               "Losing leaves saves energy — no need to maintain them in cold/dark winter",
             commonErrors: ["No benefit or incomplete."],
+          },
+        },
+        {
+          id: "edps2-u1-gr-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Plants: Parts, Needs and Growth — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

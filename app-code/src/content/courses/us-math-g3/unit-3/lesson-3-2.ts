@@ -26,6 +26,27 @@ export const lesson32: Lesson = {
           {
             heading: "Facts to know",
             body: "Know division facts through **100 \\div 10**. Special facts: **0** divided by anything = 0; anything divided by **1** = itself.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Division by 9",
+                  columns: ["Dividend", "Quotient"],
+                  rows: [
+                    ["9", "1"],
+                    ["18", "2"],
+                    ["27", "3"],
+                    ["36", "4"],
+                    ["45", "5"],
+                    ["54", "6"],
+                    ["63", "7"],
+                    ["72", "8"],
+                    ["81", "9"],
+                  ],
+                },
+              ],
+              caption: "Skip count by 9 to find $\\div 9$ facts.",
+            },
           },
           {
             heading: "Use multiplication",
@@ -40,6 +61,908 @@ export const lesson32: Lesson = {
         workedExample: {
           problem: "What is $81 \\div 9$?",
           solution: "$9 \\times 9 = 81$, so $81 \\div 9 = 9$.",
+          figure: {
+            kind: "labeled",
+            view: { width: 428, height: 388 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 366,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "9 rows", at: [8, 192], anchor: "middle" },
+              { text: "9 columns", at: [219, 370], anchor: "middle" },
+            ],
+            caption: "$81 \\div 9 = 9$ — nine equal groups of nine.",
+          },
         },
       },
       questions: [
@@ -49,47 +972,45 @@ export const lesson32: Lesson = {
           totalMarks: 1,
           stem: "$81 \\div 9$ equals...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "8"
-                    },
-                    {
-                              "id": "b",
-                              "text": "9"
-                    },
-                    {
-                              "id": "c",
-                              "text": "10"
-                    },
-                    {
-                              "id": "d",
-                              "text": "11"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "8",
+              },
+              {
+                id: "b",
+                text: "9",
+              },
+              {
+                id: "c",
+                text: "10",
+              },
+              {
+                id: "d",
+                text: "11",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "9 x 9 = 81."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "9 x 9 = 81.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "9",
-          "commonErrors": [
-                    "Wrong quotient."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "9 x 9 = 81.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "9 x 9 = 81.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "9",
+            commonErrors: ["Wrong quotient."],
+          },
         },
         {
           id: "m3-u3-divide-facts-q2",
@@ -97,47 +1018,45 @@ export const lesson32: Lesson = {
           totalMarks: 1,
           stem: "$45 \\div 5$ equals...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "8"
-                    },
-                    {
-                              "id": "b",
-                              "text": "9"
-                    },
-                    {
-                              "id": "c",
-                              "text": "10"
-                    },
-                    {
-                              "id": "d",
-                              "text": "11"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "8",
+              },
+              {
+                id: "b",
+                text: "9",
+              },
+              {
+                id: "c",
+                text: "10",
+              },
+              {
+                id: "d",
+                text: "11",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "5 x 9 = 45."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "5 x 9 = 45.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "9",
-          "commonErrors": [
-                    "Wrong quotient."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "5 x 9 = 45.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "5 x 9 = 45.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "9",
+            commonErrors: ["Wrong quotient."],
+          },
         },
         {
           id: "m3-u3-divide-facts-q3",
@@ -145,34 +1064,32 @@ export const lesson32: Lesson = {
           totalMarks: 1,
           stem: "Solve $96 \\div 8$.",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Answer",
-                              "answer": 12
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Answer",
+                answer: 12,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "reasoning",
-                              "statement": "8 x 12 = 96."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "12",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "12",
-          "commonErrors": [
-                    "Wrong quotient."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "reasoning",
+                statement: "8 x 12 = 96.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "12",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "12",
+            commonErrors: ["Wrong quotient."],
+          },
         },
         {
           id: "m3-u3-divide-facts-q4",
@@ -180,34 +1097,32 @@ export const lesson32: Lesson = {
           totalMarks: 1,
           stem: "Solve $100 \\div 10$.",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Answer",
-                              "answer": 10
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Answer",
+                answer: 10,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "reasoning",
-                              "statement": "10 x 10 = 100."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "10",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "10",
-          "commonErrors": [
-                    "Wrong quotient."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "reasoning",
+                statement: "10 x 10 = 100.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "10",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "10",
+            commonErrors: ["Wrong quotient."],
+          },
         },
         {
           id: "m3-u3-divide-facts-q5",
@@ -215,178 +1130,526 @@ export const lesson32: Lesson = {
           totalMarks: 2,
           stem: "Solve $64 \\div 8$ and $72 \\div 8$. Explain the pattern.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Divide facts",
-                              "statement": "64/8=8, 72/8=9."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Solves both.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    },
-                    {
-                              "reasoning": "Explains pattern.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    }
-          ],
-          "finalAnswer": "**8 and 9; quotients differ by 1**",
-          "commonErrors": [
-                    "Wrong answers.",
-                    "No pattern."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Divide facts",
+                statement: "64/8=8, 72/8=9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Solves both.",
+                marks: 1,
+                markCode: "M1",
+              },
+              {
+                reasoning: "Explains pattern.",
+                marks: 1,
+                markCode: "M1",
+              },
+            ],
+            finalAnswer: "**8 and 9; quotients differ by 1**",
+            commonErrors: ["Wrong answers.", "No pattern."],
+          },
         },
         {
           id: "m3-u3-divide-facts-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Fact\" mean?",
+          stem: 'What does the word "Fact" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Answer."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Division equation."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Number divided."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Number divided by."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Answer.",
+              },
+              {
+                id: "b",
+                text: "Division equation.",
+              },
+              {
+                id: "c",
+                text: "Number divided.",
+              },
+              {
+                id: "d",
+                text: "Number divided by.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Fact\" means Division equation."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Fact\" means Division equation.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Fact** = Division equation.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Fact" means Division equation.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Fact" means Division equation.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Fact** = Division equation.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u3-divide-facts-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Quotient\" mean?",
+          stem: 'What does the word "Quotient" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Number divided."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Number divided by."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Opposite of multiply."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Answer."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Number divided.",
+              },
+              {
+                id: "b",
+                text: "Number divided by.",
+              },
+              {
+                id: "c",
+                text: "Opposite of multiply.",
+              },
+              {
+                id: "d",
+                text: "Answer.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Quotient\" means Answer."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Quotient\" means Answer.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Quotient** = Answer.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Quotient" means Answer.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Quotient" means Answer.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Quotient** = Answer.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u3-divide-facts-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Dividend\" mean?",
+          stem: 'What does the word "Dividend" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Number divided by."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Number divided."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Opposite of multiply."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Fast recall."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Number divided by.",
+              },
+              {
+                id: "b",
+                text: "Number divided.",
+              },
+              {
+                id: "c",
+                text: "Opposite of multiply.",
+              },
+              {
+                id: "d",
+                text: "Fast recall.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Dividend\" means Number divided."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Dividend\" means Number divided.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Dividend** = Number divided.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Dividend" means Number divided.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Dividend" means Number divided.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Dividend** = Number divided.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m3-u3-divide-facts-qf1",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows some division facts. What is the missing quotient for $48 \\div 8$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Division facts",
+                columns: ["Division", "Quotient"],
+                rows: [
+                  ["$64 \\div 8$", "8"],
+                  ["$56 \\div 8$", "7"],
+                  ["$48 \\div 8$", "?"],
+                  ["$40 \\div 8$", "5"],
+                  ["$32 \\div 8$", "4"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Quotient", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Related facts",
+                statement:
+                  "The quotients count down by 1 as the dividend drops by 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Between 7 and 5 the quotient must be 6: $8 \\times 6 = 48$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "6",
+            commonErrors: ["Using $48 \\div 6$ or miscounting the quotients."],
+          },
+        },
+        {
+          id: "m3-u3-divide-facts-qf2",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The array shows 8 rows of 3 tiles. What is $24 \\div 8$?",
+          figure: {
+            kind: "labeled",
+            view: { width: 176, height: 352 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "8 rows", at: [8, 174], anchor: "middle" },
+              { text: "3 columns", at: [93, 334], anchor: "middle" },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Division as equal groups",
+                statement:
+                  "Sharing 24 into 8 equal groups gives the size of each group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each row has 3 tiles, so $24 \\div 8 = 3$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "3",
+            commonErrors: [
+              "Answering 8 (the number of groups) instead of the group size.",
+            ],
+          },
         },
       ],
     },

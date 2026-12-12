@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "chem10-u5",
   code: "5",
   title: "Capstone: Applied Chemistry",
-  description: "Apply stoichiometry to real processes, analyze energy changes, practice safe laboratory technique, and evaluate experimental design for reliability.",
+  description:
+    "Apply stoichiometry to real processes, analyze energy changes, practice safe laboratory technique, and evaluate experimental design for reliability.",
   lessons: [lesson51, lesson52, lesson53],
 };

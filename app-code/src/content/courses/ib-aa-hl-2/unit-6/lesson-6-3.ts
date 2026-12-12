@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson63: Lesson = {
   id: "aahl-u6-lesson-6-3",
@@ -53,6 +54,35 @@ export const lesson63: Lesson = {
           {
             heading: "Building new series",
             body: "Standard series: $e^x=1+x+\\frac{x^2}{2!}+\\cdots$, $\\sin x=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\cdots$, $\\cos x=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\cdots$, $\\ln(1+x)=x-\\frac{x^2}2+\\frac{x^3}3-\\cdots$. Substitute for $x$ (for example $e^{-x^2}$), multiply two series and collect powers up to the required order, or integrate a series term by term.",
+            figure: graphFigure({
+              x: [-3.5, 3.5],
+              y: [-1.6, 1.6],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "sin", a: 1, b: 1, c: 0 },
+                  label: "$\\sin x$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [-3, -1.5],
+                    [-2, -0.667],
+                    [-1, -0.833],
+                    [-0.5, -0.479],
+                    [0, 0],
+                    [0.5, 0.479],
+                    [1, 0.833],
+                    [2, 0.667],
+                    [3, 1.5],
+                  ],
+                  label: "$x-\\frac{x^3}{6}$",
+                  dashed: true,
+                },
+              ],
+              caption:
+                "The cubic truncation $x-\\frac{x^3}{6}$ hugs $\\sin x$ near $0$ and drifts away further out.",
+            }),
           },
         ],
         keyFormulas: [
@@ -71,6 +101,33 @@ export const lesson63: Lesson = {
           problem: "Find the Maclaurin series of $e^{2x}$ up to $x^3$.",
           solution:
             "Replace $x$ by $2x$: $1+2x+\\frac{(2x)^2}{2}+\\frac{(2x)^3}{6}=1+2x+2x^2+\\frac43x^3$.",
+          figure: graphFigure({
+            x: [-1.2, 1.3],
+            y: [-1, 12],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "exp", a: 1, b: 2, c: 0 },
+                label: "$e^{2x}$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-1.2, -0.824],
+                  [-1, -0.333],
+                  [-0.5, 0.333],
+                  [0, 1],
+                  [0.5, 2.667],
+                  [1, 6.333],
+                  [1.2, 8.584],
+                ],
+                label: "$1+2x+2x^2+\\frac43x^3$",
+                dashed: true,
+              },
+            ],
+            caption:
+              "The cubic approximation matches $e^{2x}$ well near $x=0$.",
+          }),
         },
       },
       questions: [
@@ -1186,6 +1243,94 @@ export const lesson63: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u6-maclaurin-construction-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The graph shows $y=e^{2x}$ and its cubic Maclaurin approximation $p(x)=1+2x+2x^2+\\frac43x^3$.\n\nUse the graph to estimate the value of $e^2-p(1)$, giving your answer to 3 significant figures.",
+          figure: graphFigure({
+            x: [-1.2, 1.3],
+            y: [-1, 12],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "exp", a: 1, b: 2, c: 0 },
+                label: "$e^{2x}$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-1.2, -0.824],
+                  [-1, -0.333],
+                  [-0.5, 0.333],
+                  [0, 1],
+                  [0.5, 2.667],
+                  [1, 6.333],
+                  [1.2, 8.584],
+                ],
+                label: "$p(x)$",
+                dashed: true,
+              },
+            ],
+            points: [
+              {
+                at: [1, 7.389],
+                label: "$e^2\\approx7.39$",
+                labelOffset: [0, 12],
+              },
+              {
+                at: [1, 6.333],
+                label: "$p(1)\\approx6.33$",
+                labelOffset: [0, -14],
+              },
+            ],
+            caption: "At $x=1$ the approximation underestimates $e^{2x}$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Estimated error", answer: 1.06, tolerance: 0.05 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Maclaurin approximation",
+                statement:
+                  "The truncated series approximates $f$ near $x=0$; the gap on the graph is the approximation error.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the two values at $x=1$ from the graph (or compute $p(1)=1+2+2+\\frac43=\\frac{19}{3}\\approx6.333$).",
+                working: "e^2\\approx7.389,\\quad p(1)\\approx6.333",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Subtract the approximation from the exact value.",
+                working: "7.389-6.333\\approx1.06",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State to 3 significant figures.",
+                working: "1.06",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Approximately $1.06$ (the approximation underestimates)",
+            commonErrors: [
+              "Quoting $p(1)$ or $e^2$ instead of their difference.",
+              "Giving the error at a different $x$ value.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1198,6 +1343,34 @@ export const lesson63: Lesson = {
           {
             heading: "Limits and approximations",
             body: "For a $\\frac00$ limit as $x\\to0$, replace each function by its series, cancel the common power of $x$, then let $x\\to0$. To approximate a definite integral that has no elementary antiderivative, integrate the truncated series term by term. For alternating series the error is smaller than the first omitted term.",
+            figure: graphFigure({
+              x: [-4.5, 4.5],
+              y: [-0.05, 0.55],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-4, 0.103],
+                    [-3, 0.221],
+                    [-2, 0.354],
+                    [-1, 0.46],
+                    [-0.5, 0.49],
+                    [0, 0.5],
+                    [0.5, 0.49],
+                    [1, 0.46],
+                    [2, 0.354],
+                    [3, 0.221],
+                    [4, 0.103],
+                  ],
+                  label: "$\\dfrac{1-\\cos x}{x^2}$",
+                },
+              ],
+              points: [
+                { at: [0, 0.5], label: "$\\frac12$", labelOffset: [0, 12] },
+              ],
+              caption:
+                "The graph approaches $\\frac12$ as $x\\to0$, matching the series limit.",
+            }),
           },
           {
             heading: "Series solutions of differential equations",
@@ -1215,6 +1388,33 @@ export const lesson63: Lesson = {
           problem: "Find $\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}$.",
           solution:
             "$1-\\cos x=\\frac{x^2}2-\\frac{x^4}{24}+\\cdots$. Dividing by $x^2$ gives $\\frac12-\\frac{x^2}{24}+\\cdots\\to\\frac12$.",
+          figure: graphFigure({
+            x: [-4.5, 4.5],
+            y: [-0.05, 0.55],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-4, 0.103],
+                  [-3, 0.221],
+                  [-2, 0.354],
+                  [-1, 0.46],
+                  [-0.5, 0.49],
+                  [0, 0.5],
+                  [0.5, 0.49],
+                  [1, 0.46],
+                  [2, 0.354],
+                  [3, 0.221],
+                  [4, 0.103],
+                ],
+                label: "$\\dfrac{1-\\cos x}{x^2}$",
+              },
+            ],
+            points: [
+              { at: [0, 0.5], label: "limit $\\frac12$", labelOffset: [0, 12] },
+            ],
+            caption: "The curve settles at height $\\frac12$ near the origin.",
+          }),
         },
       },
       questions: [
@@ -2295,6 +2495,81 @@ export const lesson63: Lesson = {
             commonErrors: ["Differentiating $y^2$ as $2y$ instead of $2yy'$."],
             examinerNote:
               "Series gives $y(0.2)\\approx0.020016$; Euler with $h=0.1$ gives $0.02001$, agreeing to 4 s.f.",
+          },
+        },
+        {
+          id: "aahl-u6-series-applications-q17",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The graph shows $y=\\dfrac{1-\\cos x}{x^2}$ for $-4\\le x\\le4$, with the value $\\frac12$ marked at the origin.\n\nWrite down the value of $\\displaystyle\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}$.",
+          figure: graphFigure({
+            x: [-4.5, 4.5],
+            y: [-0.05, 0.55],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-4, 0.103],
+                  [-3, 0.221],
+                  [-2, 0.354],
+                  [-1, 0.46],
+                  [-0.5, 0.49],
+                  [0, 0.5],
+                  [0.5, 0.49],
+                  [1, 0.46],
+                  [2, 0.354],
+                  [3, 0.221],
+                  [4, 0.103],
+                ],
+                label: "$\\dfrac{1-\\cos x}{x^2}$",
+              },
+            ],
+            points: [
+              { at: [0, 0.5], label: "$\\frac12$", labelOffset: [0, 12] },
+            ],
+            caption:
+              "The curve is undefined at $x=0$ but approaches $\\frac12$.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$0$" },
+              { id: "b", text: "$\\dfrac12$" },
+              { id: "c", text: "$1$" },
+              { id: "d", text: "$2$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Series for cosine",
+                statement: "$1-\\cos x=\\frac{x^2}{2}-\\frac{x^4}{24}+\\cdots$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the limiting height from the graph, or divide the series by $x^2$.",
+                working:
+                  "\\frac{1-\\cos x}{x^2}=\\frac12-\\frac{x^2}{24}+\\cdots",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Let $x\\to0$.",
+                working: "\\frac12",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** $\\frac12$",
+            commonErrors: [
+              "Thinking the function is undefined at $0$ so the limit does not exist.",
+              "Answering $0$ by ignoring the $x^2$ cancellation.",
+            ],
           },
         },
       ],

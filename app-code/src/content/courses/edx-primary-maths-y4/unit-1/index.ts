@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Number: Place Value, Operations and Number Types",
   description:
     "Place value to 10 000, rounding and estimating, column addition and subtraction with exchanging, factors, multiples, prime, square and cube numbers.",
-  lessons: [lesson41, lesson42, lesson43, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

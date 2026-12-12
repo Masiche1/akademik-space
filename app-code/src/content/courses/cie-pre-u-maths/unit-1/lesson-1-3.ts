@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson13: Lesson = {
   id: "cipum-u1-lesson-1-3",
@@ -37,10 +38,46 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "Series and sigma",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Arithmetic vs geometric",
+                  columns: [
+                    "",
+                    "Arithmetic ($d$ constant)",
+                    "Geometric ($r$ constant)",
+                  ],
+                  rows: [
+                    ["$n$th term", "$a+(n-1)d$", "$ar^{n-1}$"],
+                    [
+                      "Sum $S_n$",
+                      "$\\frac{n}{2}[2a+(n-1)d]$",
+                      "$\\frac{a(1-r^n)}{1-r}$",
+                    ],
+                    ["$S_\\infty$", "diverges", "$\\frac{a}{1-r}$ if $|r|<1$"],
+                  ],
+                },
+              ],
+            },
             body: "Arithmetic series: $S_n = \\frac{n}{2}[2a + (n-1)d]$. Geometric series: $S_n = \\frac{a(1-r^n)}{1-r}$ for $r \\neq 1$; infinite sum converges only if $|r| < 1$, giving $S_\\infty = \\frac{a}{1-r}$. Sigma notation $\\sum_{k=1}^{n} u_k$ sums terms $u_1$ to $u_n$.",
           },
           {
             heading: "Binomial expansion",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Pascal's triangle — coefficients of $(a+b)^n$",
+                  columns: ["$n$", "Coefficients $\\binom{n}{r}$"],
+                  rows: [
+                    ["2", "1, 2, 1"],
+                    ["3", "1, 3, 3, 1"],
+                    ["4", "1, 4, 6, 4, 1"],
+                  ],
+                },
+              ],
+            },
             body: "$(a+b)^n = \\sum_{r=0}^{n} \\binom{n}{r} a^{n-r} b^r$ for positive integer $n$. For fractional/negative $n$, the expansion is infinite and valid only for $|b/a| < 1$ — used for approximations.",
           },
         ],
@@ -60,9 +97,119 @@ export const lesson13: Lesson = {
             "Find the sum to infinity of $9 + 3 + 1 + \\frac{1}{3} + \\cdots$.",
           solution:
             "$a = 9$, $r = \\frac{1}{3}$, $|r| < 1$: $S_\\infty = \\frac{9}{1 - 1/3} = \\frac{27}{2} = 13.5$.",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 14],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [2, 9],
+                  [5, 12.5],
+                  [10, 13.4],
+                ],
+                label: "partial sums $S_n$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 13.5],
+                  [10, 13.5],
+                ],
+                label: "$S_\\infty=13.5$",
+                dashed: true,
+              },
+            ],
+            caption: "Partial sums approach $S_\\infty=13.5$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u1-se-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Find the sum to infinity of the geometric series $24 + 12 + 6 + 3 + \\cdots$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Geometric series",
+                columns: ["Term", "Value", "Ratio"],
+                rows: [
+                  ["$a$", "$24$", ""],
+                  ["$r$", "", "$\\frac12$"],
+                  ["$|r|<1$?", "", "yes → converges"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$S_\\infty$", answer: 48 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Infinite sum",
+                statement: "$S_\\infty=\\frac{a}{1-r}$ for $|r|<1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$r=\\frac{12}{24}=\\frac12$; $S_\\infty=\\frac{24}{1-1/2}=48$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $48$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$48$",
+          },
+        },
+        {
+          id: "cipum-u1-se-q18",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Expand $(2 - x)^3$ fully, stating the coefficient of $x^2$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Binomial coefficients for $n=3$",
+                columns: ["$r$", "0", "1", "2", "3"],
+                rows: [["$\\binom{3}{r}$", "$1$", "$3$", "$3$", "$1$"]],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Binomial theorem",
+                statement: "$(a+b)^n=\\sum\\binom{n}{r}a^{n-r}b^r$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$(2-x)^3=8-12x+6x^2-x^3$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Coefficient of $x^2$ is $6$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$8-12x+6x^2-x^3$; coefficient $6$",
+          },
+        },
         {
           id: "cipum-u1-se-q1",
           difficulty: "foundation",
@@ -314,7 +461,8 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\binom{6}{3} = \\frac{6 \\times 5 \\times 4}{3 \\times 2 \\times 1} = 20$.",
+                reasoning:
+                  "$\\binom{6}{3} = \\frac{6 \\times 5 \\times 4}{3 \\times 2 \\times 1} = 20$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -371,7 +519,8 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Binomial coefficients for $n=5$: $1, 5, 10, 10, 5, 1$.",
+                reasoning:
+                  "Binomial coefficients for $n=5$: $1, 5, 10, 10, 5, 1$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -382,8 +531,7 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$1 - 10x + 40x^2 - 80x^3 + 80x^4 - 32x^5$.",
+                reasoning: "$1 - 10x + 40x^2 - 80x^3 + 80x^4 - 32x^5$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -448,7 +596,8 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$a = 12$, $r = \\frac{1}{2}$; $|r| < 1$ so converges.",
+                reasoning:
+                  "$a = 12$, $r = \\frac{1}{2}$; $|r| < 1$ so converges.",
                 marks: 1,
                 markCode: "M",
               },
@@ -476,7 +625,8 @@ export const lesson13: Lesson = {
               {
                 kind: "law",
                 name: "Arithmetic series",
-                statement: "$u_n = a + (n-1)d$; $S_n = \\frac{n}{2}[2a+(n-1)d]$.",
+                statement:
+                  "$u_n = a + (n-1)d$; $S_n = \\frac{n}{2}[2a+(n-1)d]$.",
               },
             ],
             steps: [
@@ -521,7 +671,8 @@ export const lesson13: Lesson = {
               {
                 kind: "law",
                 name: "Binomial convergence",
-                statement: "Non-integer binomial expansions require $|b/a| < 1$.",
+                statement:
+                  "Non-integer binomial expansions require $|b/a| < 1$.",
               },
             ],
             steps: [
@@ -585,7 +736,8 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$a = \\frac{5}{3}$; each term is $\\frac{1}{3}$ of the previous, so $r = \\frac{1}{3}$.",
+                reasoning:
+                  "$a = \\frac{5}{3}$; each term is $\\frac{1}{3}$ of the previous, so $r = \\frac{1}{3}$.",
                 marks: 1,
                 markCode: "M",
               },

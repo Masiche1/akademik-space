@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apcab-u1",
   code: "1",
   title: "Limits and Continuity",
-  description: "Evaluate limits algebraically and graphically, apply limit laws, and test functions for continuity.",
+  description:
+    "Evaluate limits algebraically and graphically, apply limit laws, and test functions for continuity.",
   lessons: [lesson11, lesson12, lesson13],
 };

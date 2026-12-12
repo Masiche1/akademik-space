@@ -19,6 +19,18 @@ export const cieIgcseBiology: Course = {
   framework: "Cambridge International Examinations — Biology 0653",
   description:
     "Cambridge IGCSE Biology 0653 covering cell biology, biological molecules, enzymes, nutrition, transport, respiration, homeostasis, coordination, reproduction, inheritance, evolution, ecology, biotechnology and human influences.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10, unit11],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+    unit11,
+  ],
   cie: { qualification: "igcse", subject: "biology-0610" },
 };

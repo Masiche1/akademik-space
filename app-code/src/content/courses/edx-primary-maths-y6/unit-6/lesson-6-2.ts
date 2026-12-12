@@ -38,6 +38,32 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore ratio, proportion and percentage problems as part of algebra, ratio and examination skills. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Smoothie recipe (4 people)",
+                  columns: ["Ingredient", "Amount"],
+                  rows: [
+                    ["Yogurt", "200 g"],
+                    ["Fruit", "300 g"],
+                    ["Honey", "2 tbsp"],
+                  ],
+                },
+                {
+                  title: "Percentages of 80",
+                  columns: ["Percentage", "Of 80"],
+                  rows: [
+                    ["10%", "8"],
+                    ["25%", "20"],
+                    ["50%", "40"],
+                    ["75%", "60"],
+                  ],
+                },
+              ],
+              caption:
+                "Proportion scales all ingredients equally; percentages are parts of a whole.",
+            },
           },
           {
             heading: "How to succeed",
@@ -196,6 +222,59 @@ export const lesson62: Lesson = {
             finalAnswer: "81 cm²",
           },
         },
+        {
+          id: "edpm6-u6-l2c1q6",
+          difficulty: "challenge",
+          totalMarks: 2,
+          stem: "The table shows a smoothie recipe for 4 people. How much fruit is needed for 6 people?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Smoothie recipe (4 people)",
+                columns: ["Ingredient", "Amount"],
+                rows: [
+                  ["Yogurt", "200 g"],
+                  ["Fruit", "300 g"],
+                  ["Honey", "2 tbsp"],
+                ],
+              },
+            ],
+            caption: "Scale every ingredient by the same factor.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Fruit", answer: 450, unit: "g" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Proportion",
+                statement: "Per person: 300 ÷ 4 = 75 g; for 6 people: 75 × 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Find the amount per person first: 300 g ÷ 4 = 75 g.",
+                working: "300 ÷ 4 = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "75 g × 6 people = 450 g.",
+                working: "450 g",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "450 g",
+            commonErrors: [
+              "Adding half of 300 g — proportion is not 'half for 6 people'; use per-person amounts.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -208,6 +287,32 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore ratio, proportion and percentage problems as part of algebra, ratio and examination skills. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Smoothie recipe (4 people)",
+                  columns: ["Ingredient", "Amount"],
+                  rows: [
+                    ["Yogurt", "200 g"],
+                    ["Fruit", "300 g"],
+                    ["Honey", "2 tbsp"],
+                  ],
+                },
+                {
+                  title: "Percentages of 80",
+                  columns: ["Percentage", "Of 80"],
+                  rows: [
+                    ["10%", "8"],
+                    ["25%", "20"],
+                    ["50%", "40"],
+                    ["75%", "60"],
+                  ],
+                },
+              ],
+              caption:
+                "Proportion scales all ingredients equally; percentages are parts of a whole.",
+            },
           },
           {
             heading: "How to succeed",
@@ -369,6 +474,59 @@ export const lesson62: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It can calculate and sort automatically",
+          },
+        },
+        {
+          id: "edpm6-u6-l2c2q6",
+          difficulty: "challenge",
+          totalMarks: 2,
+          stem: "The table shows percentages of 80. What is 20% of 80?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percentages of 80",
+                columns: ["Percentage", "Of 80"],
+                rows: [
+                  ["10%", "8"],
+                  ["25%", "20"],
+                  ["50%", "40"],
+                  ["75%", "60"],
+                ],
+              },
+            ],
+            caption: "20% is double 10%.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 16 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Percentage of an amount",
+                statement: "20% = 2 × 10%; the table gives 10% of 80 = 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From the table, 10% of 80 = 8, so 20% = 2 × 8.",
+                working: "2 × 8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "20% of 80 = 16.",
+                working: "16",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "16",
+            commonErrors: [
+              "Answering 20 — reading the 25% row instead of building 20% from 10%.",
+            ],
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, plantFigure, soundFigure } from "../figures.ts";
 
 export const lesson213: Lesson = {
   id: "edps5-u2-lesson-2-3",
@@ -22,10 +23,12 @@ export const lesson213: Lesson = {
           {
             heading: "Breathing mechanics",
             body: "**Inhalation**: diaphragm contracts and flattens → chest expands → air rushes in. **Exhalation**: diaphragm relaxes and domes → chest contracts → air pushed out. Rib muscles assist.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"}], objectLabel: "object", caption: "Breathing mechanics" }),
           },
           {
             heading: "Gas exchange",
             body: "In **alveoli** (tiny air sacs), oxygen diffuses into blood and carbon dioxide diffuses out. Alveoli have huge surface area + thin walls + rich blood supply for efficient exchange.",
+            figure: acctTable(["Key point"], [["In alveoli (tiny air sacs), oxygen diffuses into blood and carbon dioxide diffu…"],["Alveoli have huge surface area + thin walls + rich blood supply for efficient e…"]], { caption: "Gas exchange" }),
           },
         ],
         keyFormulas: [
@@ -36,6 +39,7 @@ export const lesson213: Lesson = {
         workedExample: {
           problem: "Why are alveoli so small and numerous?",
           solution: "Huge surface area for maximum gas exchange.",
+          figure: acctTable(["Key point"], [["Huge surface area for maximum gas exchange."]], { caption: "Why are alveoli so small and numerous?" }),
         },
       },
       questions: [
@@ -181,10 +185,12 @@ export const lesson213: Lesson = {
           {
             heading: "Nervous system",
             body: "**Brain** (processes), **spinal cord** (relay), **nerves** (carry signals). **Neurons** transmit electrical impulses. **Synapses** connect neurons via chemicals. **Reflexes** are automatic fast responses (touch hot → withdraw hand) protecting us.",
+            figure: plantFigure({ caption: "Nervous system" }),
           },
           {
             heading: "Senses",
             body: "**Eyes** (light), **ears** (sound/balance), **nose** (smell), **tongue** (taste), **skin** (touch/temperature/pain). Receptors detect stimuli → neurons carry to brain → response sent back.",
+            figure: soundFigure({ caption: "Senses" }),
           },
         ],
         keyFormulas: [
@@ -197,6 +203,7 @@ export const lesson213: Lesson = {
             "Why do you pull your hand from a hot pan before feeling pain?",
           solution:
             "Reflex arc bypasses brain — spinal cord sends instant response.",
+          figure: forcesFigure({ forces: [{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Why do you pull your hand from a hot pan before feeling pain?" }),
         },
       },
       questions: [
@@ -320,6 +327,42 @@ export const lesson213: Lesson = {
             finalAnswer:
               "Reflexes go receptor→spinal cord→muscle (short path); voluntary go receptor→brain→spinal cord→muscle (longer)",
             commonErrors: ["No path comparison."],
+          },
+        },
+        {
+          id: "edps5-u2-ne-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Breathing and the Nervous System — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -37,14 +37,125 @@ export const lesson22: Lesson = {
           {
             heading: "Unit fractions",
             body: "A **unit fraction** has 1 on top: 1/2, 1/3, 1/4, 1/5, 1/10. To find one, divide by the denominator: a third of 12 = 12 ÷ 3 = 4. Unit fractions name one equal part of a whole.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 5.5], y: [-1, 3.5] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [4, 0] },
+                { t: "segment", from: [4, 0], to: [4, 1.5] },
+                { t: "segment", from: [4, 1.5], to: [0, 1.5] },
+                { t: "segment", from: [0, 1.5], to: [0, 0] },
+                { t: "segment", from: [1, 0], to: [1, 1.5] },
+                { t: "segment", from: [2, 0], to: [2, 1.5] },
+                { t: "segment", from: [3, 0], to: [3, 1.5] },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [1, 0],
+                    [1, 1.5],
+                    [0, 1.5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [2, 2.1],
+                  text: "1/4 shaded",
+                  offset: [0, 0],
+                },
+              ],
+              caption: "One of four equal parts is shaded: $\\frac14$.",
+            },
           },
           {
             heading: "Non-unit fractions",
             body: "A **non-unit fraction** has more than 1 on top: 2/3, 3/4, 5/8. To find it, find the unit fraction then multiply by the numerator: two thirds of 12 = (12 ÷ 3) × 2 = 4 × 2 = 8. Or divide by denominator then multiply.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 4.5], y: [-1, 3.5] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [3, 0] },
+                { t: "segment", from: [3, 0], to: [3, 1.5] },
+                { t: "segment", from: [3, 1.5], to: [0, 1.5] },
+                { t: "segment", from: [0, 1.5], to: [0, 0] },
+                { t: "segment", from: [1, 0], to: [1, 1.5] },
+                { t: "segment", from: [2, 0], to: [2, 1.5] },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [2, 0],
+                    [2, 1.5],
+                    [0, 1.5],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "label",
+                  at: [1.5, 2.1],
+                  text: "2/3 shaded",
+                  offset: [0, 0],
+                },
+              ],
+              caption: "Two of three equal parts are shaded: $\\frac23$.",
+            },
           },
           {
             heading: "Equivalent fractions",
             body: "Fractions that mean the same amount are **equivalent**: 1/2 = 2/4 = 4/8. Multiply numerator and denominator by the same number: 1/3 = 2/6 = 3/9. Simplify by dividing both by the same number: 4/8 = 1/2.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 8], y: [-1, 3.5] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [2, 0] },
+                { t: "segment", from: [2, 0], to: [2, 1.5] },
+                { t: "segment", from: [2, 1.5], to: [0, 1.5] },
+                { t: "segment", from: [0, 1.5], to: [0, 0] },
+                { t: "segment", from: [1, 0], to: [1, 1.5] },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [1, 0],
+                    [1, 1.5],
+                    [0, 1.5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [1, 2.2],
+                  text: "$\\frac12$",
+                  offset: [0, 0],
+                },
+                { t: "segment", from: [3, 0], to: [7, 0] },
+                { t: "segment", from: [7, 0], to: [7, 1.5] },
+                { t: "segment", from: [7, 1.5], to: [3, 1.5] },
+                { t: "segment", from: [3, 1.5], to: [3, 0] },
+                { t: "segment", from: [4, 0], to: [4, 1.5] },
+                { t: "segment", from: [5, 0], to: [5, 1.5] },
+                { t: "segment", from: [6, 0], to: [6, 1.5] },
+                {
+                  t: "region",
+                  points: [
+                    [3, 0],
+                    [5, 0],
+                    [5, 1.5],
+                    [3, 1.5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [5, 2.2],
+                  text: "$\\frac24$",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Both bars show the same shaded amount: $\\frac12 = \\frac24$.",
+            },
           },
         ],
         keyFormulas: [
@@ -56,6 +167,52 @@ export const lesson22: Lesson = {
           problem: "Find three quarters of 20.",
           solution:
             "Quarter of 20 = 5. Three quarters = 5 × 3 = 15. Check: 5 + 5 + 5 + 5 = 20.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1, 6.5] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [4, 5],
+                  [0, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [1, 0], to: [1, 5] },
+              { t: "segment", from: [2, 0], to: [2, 5] },
+              { t: "segment", from: [3, 0], to: [3, 5] },
+              { t: "segment", from: [0, 1], to: [4, 1] },
+              { t: "segment", from: [0, 2], to: [4, 2] },
+              { t: "segment", from: [0, 3], to: [4, 3] },
+              { t: "segment", from: [0, 4], to: [4, 4] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [3, 0],
+                  [3, 5],
+                  [0, 5],
+                ],
+                fill: "url(#g-green)",
+              },
+              {
+                t: "label",
+                at: [2, -0.8],
+                text: "20 pencils",
+                offset: [0, -0.3],
+              },
+              {
+                t: "label",
+                at: [-1.2, 2.5],
+                text: "3 of 4 columns shaded = 15",
+                offset: [-0.8, 0],
+              },
+            ],
+            caption: "Three quarters of 20 = 15.",
+          },
         },
       },
       questions: [
@@ -250,6 +407,74 @@ export const lesson22: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm3-u2-frac-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar shows 30 counters split into 5 equal groups. The first two groups are shaded. How many counters are shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 6.5], y: [-1, 3.5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [5, 0] },
+              { t: "segment", from: [5, 0], to: [5, 1.5] },
+              { t: "segment", from: [5, 1.5], to: [0, 1.5] },
+              { t: "segment", from: [0, 1.5], to: [0, 0] },
+              { t: "segment", from: [1, 0], to: [1, 1.5] },
+              { t: "segment", from: [2, 0], to: [2, 1.5] },
+              { t: "segment", from: [3, 0], to: [3, 1.5] },
+              { t: "segment", from: [4, 0], to: [4, 1.5] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [2, 0],
+                  [2, 1.5],
+                  [0, 1.5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "label",
+                at: [2.5, 2.1],
+                text: "30 counters",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [-0.6, 0.75],
+                text: "2 shaded",
+                offset: [-0.5, 0],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters shaded", answer: 12, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Non-unit fraction",
+                statement: "Two fifths of 30 = (30 ÷ 5) × 2 = 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each group has 30 ÷ 5 = 6 counters; 2 groups = 12.",
+                working: "6 × 2 = 12",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 12 counters.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "12",
+            commonErrors: [
+              "Answering 6 — finding one fifth instead of two fifths.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -262,10 +487,82 @@ export const lesson22: Lesson = {
           {
             heading: "Fractions of amounts",
             body: "'Half the class' = class ÷ 2. 'A quarter of the 20 apples' = 20 ÷ 4 = 5. 'Three fifths of 30' = (30 ÷ 5) × 3 = 6 × 3 = 18. Always identify the whole first, then the fraction.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Fraction of 12", "Calculation", "Amount"],
+                  rows: [
+                    ["Half", "12 ÷ 2", "6"],
+                    ["Quarter", "12 ÷ 4", "3"],
+                    ["Three quarters", "(12 ÷ 4) × 3", "9"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Comparing fractions",
             body: "Compare fractions with the same denominator: 3/8 > 5/8? No — 3/8 < 5/8 because 3 < 8 parts. Same numerator: 1/4 > 1/8 because fewer parts = bigger each. Different denominators need equivalent fractions to compare fairly.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 13], y: [-1, 3.5] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [5, 0] },
+                { t: "segment", from: [5, 0], to: [5, 1.5] },
+                { t: "segment", from: [5, 1.5], to: [0, 1.5] },
+                { t: "segment", from: [0, 1.5], to: [0, 0] },
+                { t: "segment", from: [1, 0], to: [1, 1.5] },
+                { t: "segment", from: [2, 0], to: [2, 1.5] },
+                { t: "segment", from: [3, 0], to: [3, 1.5] },
+                { t: "segment", from: [4, 0], to: [4, 1.5] },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [3, 0],
+                    [3, 1.5],
+                    [0, 1.5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [2.5, 2.1],
+                  text: "$\\frac38$",
+                  offset: [0, 0],
+                },
+                { t: "segment", from: [4, 0], to: [8, 0] },
+                { t: "segment", from: [8, 0], to: [8, 1.5] },
+                { t: "segment", from: [8, 1.5], to: [4, 1.5] },
+                { t: "segment", from: [4, 1.5], to: [4, 0] },
+                { t: "segment", from: [4.5, 0], to: [4.5, 1.5] },
+                { t: "segment", from: [5, 0], to: [5, 1.5] },
+                { t: "segment", from: [5.5, 0], to: [5.5, 1.5] },
+                { t: "segment", from: [6, 0], to: [6, 1.5] },
+                { t: "segment", from: [6.5, 0], to: [6.5, 1.5] },
+                { t: "segment", from: [7, 0], to: [7, 1.5] },
+                { t: "segment", from: [7.5, 0], to: [7.5, 1.5] },
+                {
+                  t: "region",
+                  points: [
+                    [4, 0],
+                    [6.5, 0],
+                    [6.5, 1.5],
+                    [4, 1.5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [6, 2.1],
+                  text: "$\\frac58$",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Same-size wholes: more shaded parts means a bigger fraction — $\\frac58 > \\frac38$.",
+            },
           },
           {
             heading: "Fractions of a whole in context",
@@ -284,6 +581,54 @@ export const lesson22: Lesson = {
           problem:
             "A class of 30 children: two fifths walk to school. How many walk?",
           solution: "Fifth of 30 = 6. Two fifths = 6 × 2 = 12 children walk.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 7], y: [-1, 7.5] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [5, 0],
+                  [5, 6],
+                  [0, 6],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [1, 0], to: [1, 6] },
+              { t: "segment", from: [2, 0], to: [2, 6] },
+              { t: "segment", from: [3, 0], to: [3, 6] },
+              { t: "segment", from: [4, 0], to: [4, 6] },
+              { t: "segment", from: [0, 1], to: [5, 1] },
+              { t: "segment", from: [0, 2], to: [5, 2] },
+              { t: "segment", from: [0, 3], to: [5, 3] },
+              { t: "segment", from: [0, 4], to: [5, 4] },
+              { t: "segment", from: [0, 5], to: [5, 5] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [2, 0],
+                  [2, 6],
+                  [0, 6],
+                ],
+                fill: "url(#g-green)",
+              },
+              {
+                t: "label",
+                at: [2.5, -0.8],
+                text: "30 children",
+                offset: [0, -0.3],
+              },
+              {
+                t: "label",
+                at: [-1.3, 3],
+                text: "2 of 5 columns = 12",
+                offset: [-0.8, 0],
+              },
+            ],
+            caption: "Two fifths of 30 = 12 children.",
+          },
         },
       },
       questions: [
@@ -487,6 +832,90 @@ export const lesson22: Lesson = {
             ],
             finalAnswer: "30 litres; 10 litres; one half",
             commonErrors: ["Forgetting to simplify 20/40 to 1/2."],
+          },
+        },
+        {
+          id: "edpm3-u2-fr2-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The two bars show the same-size wholes. Bar A has 2 of 3 parts shaded; Bar B has 3 of 4 parts shaded. Which bar shows the bigger fraction?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 9], y: [-1, 3.5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [3, 0] },
+              { t: "segment", from: [3, 0], to: [3, 1.5] },
+              { t: "segment", from: [3, 1.5], to: [0, 1.5] },
+              { t: "segment", from: [0, 1.5], to: [0, 0] },
+              { t: "segment", from: [1, 0], to: [1, 1.5] },
+              { t: "segment", from: [2, 0], to: [2, 1.5] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [2, 0],
+                  [2, 1.5],
+                  [0, 1.5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "label",
+                at: [1.5, 2.2],
+                text: "Bar A: 2/3",
+                offset: [0, 0],
+              },
+              { t: "segment", from: [4, 0], to: [8, 0] },
+              { t: "segment", from: [8, 0], to: [8, 1.5] },
+              { t: "segment", from: [8, 1.5], to: [4, 1.5] },
+              { t: "segment", from: [4, 1.5], to: [4, 0] },
+              { t: "segment", from: [5, 0], to: [5, 1.5] },
+              { t: "segment", from: [6, 0], to: [6, 1.5] },
+              { t: "segment", from: [7, 0], to: [7, 1.5] },
+              {
+                t: "region",
+                points: [
+                  [4, 0],
+                  [7, 0],
+                  [7, 1.5],
+                  [4, 1.5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [6, 2.2], text: "Bar B: 3/4", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Bar A (2/3)" },
+              { id: "b", text: "They are equal" },
+              { id: "c", text: "Bar B (3/4)" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing fractions",
+                statement: "2/3 = 8/12 and 3/4 = 9/12, so 3/4 > 2/3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Compare with equivalents: 2/3 = 8/12, 3/4 = 9/12; 9/12 is bigger.",
+                working: "2/3 = 8/12 < 9/12 = 3/4",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Bar B (3/4)",
+            commonErrors: [
+              "Counting shaded parts (3 > 2) without checking the denominators.",
+            ],
           },
         },
       ],

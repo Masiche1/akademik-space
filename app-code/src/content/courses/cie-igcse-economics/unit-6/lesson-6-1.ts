@@ -878,7 +878,8 @@ export const lesson61: Lesson = {
               {
                 kind: "method",
                 name: "Growth rates",
-                statement: "(New − old) ÷ old × 100; per capita ≈ GDP growth − population growth.",
+                statement:
+                  "(New − old) ÷ old × 100; per capita ≈ GDP growth − population growth.",
               },
             ],
             steps: [
@@ -943,7 +944,11 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Property rights secure returns.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Property rights secure returns.",
+                marks: 1,
+                markCode: "M",
+              },
               {
                 reasoning: "Stable government reduces uncertainty.",
                 marks: 1,

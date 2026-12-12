@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "aahl-u3",
   code: "3",
   title: "Vectors",
-  description: "Develop vector methods in three dimensions: magnitude and scalar product, lines and their relationships, the vector product, and equations of planes with intersections and angles.",
+  description:
+    "Develop vector methods in three dimensions: magnitude and scalar product, lines and their relationships, the vector product, and equations of planes with intersections and angles.",
   lessons: [lesson31, lesson32, lesson33],
 };

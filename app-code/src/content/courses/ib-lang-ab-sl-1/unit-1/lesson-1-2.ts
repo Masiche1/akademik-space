@@ -7,9 +7,20 @@ export const lesson12: Lesson = {
   goal: "I CAN say numbers, tell the time, give dates and use common everyday expressions.",
   standards: ["Speaking", "Listening", "Reading", "Vocabulary"],
   vocabulary: [
-    { term: "One to ten", definition: "The first ten counting numbers: one, two, three, four, five, six, seven, eight, nine, ten." },
-    { term: "Eleven to twenty", definition: "The next numbers: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty." },
-    { term: "O'clock", definition: "Used after a number for exact hours, e.g. three o'clock." },
+    {
+      term: "One to ten",
+      definition:
+        "The first ten counting numbers: one, two, three, four, five, six, seven, eight, nine, ten.",
+    },
+    {
+      term: "Eleven to twenty",
+      definition:
+        "The next numbers: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+    },
+    {
+      term: "O'clock",
+      definition: "Used after a number for exact hours, e.g. three o'clock.",
+    },
     { term: "Today", definition: "The present day." },
     { term: "Tomorrow", definition: "The day after today." },
     { term: "Thank you", definition: "A polite expression of gratitude." },
@@ -27,16 +38,22 @@ export const lesson12: Lesson = {
           },
           {
             heading: "Telling the time",
-            body: "For exact hours say the number plus **o'clock**: \"It is three o'clock.\" For half past, say the hour plus **half past**: \"It is half past four.\" For minutes, say the hour then the minutes: \"It is four twenty.\"",
+            body: 'For exact hours say the number plus **o\'clock**: "It is three o\'clock." For half past, say the hour plus **half past**: "It is half past four." For minutes, say the hour then the minutes: "It is four twenty."',
           },
           {
             heading: "Dates and days",
-            body: "Days of the week: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Say dates with the day first: \"Monday, the fifth of May\" or simply \"the fifth of May\". Use **today**, **tomorrow** and **yesterday** for nearby days.",
+            body: 'Days of the week: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Say dates with the day first: "Monday, the fifth of May" or simply "the fifth of May". Use **today**, **tomorrow** and **yesterday** for nearby days.',
           },
         ],
         keyFormulas: [
-          { name: "Exact time", statement: "It is + number + o'clock (It is five o'clock)." },
-          { name: "Half past", statement: "It is + hour + half past (It is half past two)." },
+          {
+            name: "Exact time",
+            statement: "It is + number + o'clock (It is five o'clock).",
+          },
+          {
+            name: "Half past",
+            statement: "It is + hour + half past (It is half past two).",
+          },
         ],
         workedExample: {
           problem: "Say the time shown on a clock at 7:30.",
@@ -61,11 +78,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Number order", statement: "The sequence is seventeen, eighteen, nineteen, twenty." },
+              {
+                kind: "definition",
+                name: "Number order",
+                statement:
+                  "The sequence is seventeen, eighteen, nineteen, twenty.",
+              },
             ],
             steps: [
-              { reasoning: "Eighteen follows seventeen in counting order.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Eighteen follows seventeen in counting order.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Eighteen",
             commonErrors: ["Confusing eighteen with eighty."],
@@ -79,15 +109,27 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Telling time", statement: "Exact hours use o'clock; half hours use half past; minutes follow the hour." },
+              {
+                kind: "convention",
+                name: "Telling time",
+                statement:
+                  "Exact hours use o'clock; half hours use half past; minutes follow the hour.",
+              },
             ],
             steps: [
               { reasoning: "9:00 = nine o'clock.", marks: 1, markCode: "M" },
               { reasoning: "2:30 = half past two.", marks: 1, markCode: "M" },
-              { reasoning: "6:15 = six fifteen (or a quarter past six if taught).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "6:15 = six fifteen (or a quarter past six if taught).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Nine o'clock; half past two; six fifteen.",
-            commonErrors: ["Saying \"thirty past two\" — the correct form is half past two."],
+            commonErrors: [
+              'Saying "thirty past two" — the correct form is half past two.',
+            ],
           },
         },
         {
@@ -103,13 +145,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading times", statement: "Locate each time in the text and answer in the same form." },
+              {
+                kind: "skill",
+                name: "Reading times",
+                statement:
+                  "Locate each time in the text and answer in the same form.",
+              },
             ],
             steps: [
-              { reasoning: "School starts at eight thirty.", marks: 1, markCode: "M" },
-              { reasoning: "Lunch is at twelve o'clock.", marks: 1, markCode: "M" },
-              { reasoning: "School finishes at three thirty.", marks: 1, markCode: "A" },
-              { reasoning: "All answers match the text exactly.", marks: 1, markCode: "B" },
+              {
+                reasoning: "School starts at eight thirty.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Lunch is at twelve o'clock.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "School finishes at three thirty.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "All answers match the text exactly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Eight thirty; twelve o'clock; three thirty.",
             commonErrors: ["Mixing up morning and afternoon times."],
@@ -121,22 +184,62 @@ export const lesson12: Lesson = {
           totalMarks: 5,
           stem: "Plan your school day using times.",
           parts: [
-            { label: "a", prompt: "Write the time school starts for you.", marks: 1 },
-            { label: "b", prompt: "Write the time of one lesson or break.", marks: 2 },
-            { label: "c", prompt: "Write the time school finishes and one thing you do after school.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write the time school starts for you.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write the time of one lesson or break.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write the time school finishes and one thing you do after school.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Personal timetable", statement: "A personal timetable uses correct time expressions and simple activity sentences." },
+              {
+                kind: "skill",
+                name: "Personal timetable",
+                statement:
+                  "A personal timetable uses correct time expressions and simple activity sentences.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A correct time expression, e.g. \"My school starts at eight o'clock.\"", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "A correct time for a lesson or break.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Correct linking of time and activity.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Finish time plus one simple activity sentence.", marks: 2, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  'A correct time expression, e.g. "My school starts at eight o\'clock."',
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "A correct time for a lesson or break.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Correct linking of time and activity.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Finish time plus one simple activity sentence.",
+                marks: 2,
+                markCode: "M",
+              },
             ],
-            finalAnswer: "(a) Start time. (b) One lesson/break time. (c) Finish time + activity.",
+            finalAnswer:
+              "(a) Start time. (b) One lesson/break time. (c) Finish time + activity.",
             commonErrors: ["Writing times as digits only without a sentence."],
           },
         },
@@ -157,11 +260,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Number order", statement: "The counting sequence is eleven, twelve, thirteen, fourteen, fifteen." },
+              {
+                kind: "definition",
+                name: "Number order",
+                statement:
+                  "The counting sequence is eleven, twelve, thirteen, fourteen, fifteen.",
+              },
             ],
             steps: [
-              { reasoning: "Thirteen follows twelve in counting order.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Thirteen follows twelve in counting order.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Thirteen",
             commonErrors: ["Confusing thirteen with thirty."],
@@ -184,14 +300,29 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Exact hours", statement: "Exact hours are said as the number plus 'o'clock'." },
+              {
+                kind: "convention",
+                name: "Exact hours",
+                statement: "Exact hours are said as the number plus 'o'clock'.",
+              },
             ],
             steps: [
-              { reasoning: "8:00 is an exact hour, so 'eight o'clock' is correct.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "8:00 is an exact hour, so 'eight o'clock' is correct.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Eight o'clock",
-            commonErrors: ["Adding minutes that are not there, e.g. 'eight thirty'."],
+            commonErrors: [
+              "Adding minutes that are not there, e.g. 'eight thirty'.",
+            ],
           },
         },
         {
@@ -202,11 +333,20 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Number words", statement: "Numbers one to twenty have fixed English words; 13 and 20 are common errors." },
+              {
+                kind: "definition",
+                name: "Number words",
+                statement:
+                  "Numbers one to twenty have fixed English words; 13 and 20 are common errors.",
+              },
             ],
             steps: [
               { reasoning: "5 = five.", marks: 1, markCode: "M" },
-              { reasoning: "13 = thirteen (not 'threeteen' or 'thirty').", marks: 1, markCode: "M" },
+              {
+                reasoning: "13 = thirteen (not 'threeteen' or 'thirty').",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "20 = twenty.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "Five; thirteen; twenty.",
@@ -230,15 +370,36 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Half past", statement: "30 minutes past the hour is 'half past' plus the hour." },
+              {
+                kind: "convention",
+                name: "Half past",
+                statement:
+                  "30 minutes past the hour is 'half past' plus the hour.",
+              },
             ],
             steps: [
-              { reasoning: "4:30 is half an hour after four, so 'half past four'.", marks: 1, markCode: "M" },
-              { reasoning: "The other options give the wrong hour or the wrong time expression.", marks: 1, markCode: "A" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "4:30 is half an hour after four, so 'half past four'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The other options give the wrong hour or the wrong time expression.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Half past four",
-            commonErrors: ["Saying 'half past three' — the hour is the one before the minutes."],
+            commonErrors: [
+              "Saying 'half past three' — the hour is the one before the minutes.",
+            ],
           },
         },
         {
@@ -254,15 +415,36 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading times", statement: "Locate each time in the text and answer using the same time expression." },
+              {
+                kind: "skill",
+                name: "Reading times",
+                statement:
+                  "Locate each time in the text and answer using the same time expression.",
+              },
             ],
             steps: [
-              { reasoning: "Breakfast is at seven thirty — found in the second sentence.", marks: 1, markCode: "M" },
-              { reasoning: "School starts at eight fifteen — found in the last sentence.", marks: 1, markCode: "M" },
-              { reasoning: "Both answers are correct and complete.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Breakfast is at seven thirty — found in the second sentence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "School starts at eight fifteen — found in the last sentence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Both answers are correct and complete.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Seven thirty; eight fifteen.",
-            commonErrors: ["Mixing up 'get up' (seven o'clock) with 'breakfast' (seven thirty)."],
+            commonErrors: [
+              "Mixing up 'get up' (seven o'clock) with 'breakfast' (seven thirty).",
+            ],
           },
         },
         {
@@ -282,11 +464,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Days of the week", statement: "The order is Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday." },
+              {
+                kind: "definition",
+                name: "Days of the week",
+                statement:
+                  "The order is Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+              },
             ],
             steps: [
-              { reasoning: "Thursday follows Wednesday.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Thursday follows Wednesday.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Thursday",
             commonErrors: ["Skipping Thursday and choosing Friday."],
@@ -299,21 +494,55 @@ export const lesson12: Lesson = {
           stem: "Write your morning routine with three times.",
           parts: [
             { label: "a", prompt: "Write the time you get up.", marks: 1 },
-            { label: "b", prompt: "Write the time you have breakfast.", marks: 1 },
-            { label: "c", prompt: "Write the time you go to school or start lessons, plus one activity.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Write the time you have breakfast.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write the time you go to school or start lessons, plus one activity.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Daily routine times", statement: "A routine uses correct time expressions linked to activities." },
+              {
+                kind: "skill",
+                name: "Daily routine times",
+                statement:
+                  "A routine uses correct time expressions linked to activities.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A correct time, e.g. 'I get up at seven o'clock.'", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "A correct breakfast time, e.g. 'I have breakfast at seven thirty.'", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Correct school time plus one simple activity sentence.", marks: 2, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "A correct time, e.g. 'I get up at seven o'clock.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "A correct breakfast time, e.g. 'I have breakfast at seven thirty.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Correct school time plus one simple activity sentence.",
+                marks: 2,
+                markCode: "M",
+              },
             ],
-            finalAnswer: "(a) Wake-up time. (b) Breakfast time. (c) School time + activity.",
-            commonErrors: ["Giving times without saying what happens at that time."],
+            finalAnswer:
+              "(a) Wake-up time. (b) Breakfast time. (c) School time + activity.",
+            commonErrors: [
+              "Giving times without saying what happens at that time.",
+            ],
           },
         },
         {
@@ -333,12 +562,31 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "-teen vs -ty", statement: "-teen numbers end in '-teen' (fourteen); -ty numbers end in '-ty' (forty)." },
+              {
+                kind: "definition",
+                name: "-teen vs -ty",
+                statement:
+                  "-teen numbers end in '-teen' (fourteen); -ty numbers end in '-ty' (forty).",
+              },
             ],
             steps: [
-              { reasoning: "'Forty' is the correct spelling of the -ty number; 'fourty' is a common error.", marks: 1, markCode: "M" },
-              { reasoning: "'Fourteen' and 'forteen' are misspellings of different numbers.", marks: 1, markCode: "A" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'Forty' is the correct spelling of the -ty number; 'fourty' is a common error.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Fourteen' and 'forteen' are misspellings of different numbers.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Forty",
             commonErrors: ["Writing 'fourty' — the u is dropped in 'forty'."],
@@ -350,22 +598,59 @@ export const lesson12: Lesson = {
           totalMarks: 5,
           stem: "Plan a birthday party schedule for your friend.",
           parts: [
-            { label: "a", prompt: "Write the day and date of the party.", marks: 2 },
-            { label: "b", prompt: "Write the time the party starts.", marks: 1 },
-            { label: "c", prompt: "Write two activities with times (for example, food at five, games at six).", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write the day and date of the party.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write the time the party starts.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write two activities with times (for example, food at five, games at six).",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Event planning", statement: "An event plan gives day/date, start time and activities with times." },
+              {
+                kind: "skill",
+                name: "Event planning",
+                statement:
+                  "An event plan gives day/date, start time and activities with times.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Correct day and date, e.g. 'on Saturday, the tenth of May.'", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "A correct time, e.g. 'at four o'clock.'", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Two activities each linked to a correct time.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Correct day and date, e.g. 'on Saturday, the tenth of May.'",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "A correct time, e.g. 'at four o'clock.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Two activities each linked to a correct time.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Day + date. (b) Start time. (c) Two timed activities.",
-            commonErrors: ["Writing the month before the day number in a confusing way."],
+            finalAnswer:
+              "(a) Day + date. (b) Start time. (c) Two timed activities.",
+            commonErrors: [
+              "Writing the month before the day number in a confusing way.",
+            ],
           },
         },
         {
@@ -385,12 +670,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Half past", statement: "'Half past' the hour means 30 minutes past that hour." },
+              {
+                kind: "convention",
+                name: "Half past",
+                statement:
+                  "'Half past' the hour means 30 minutes past that hour.",
+              },
             ],
             steps: [
-              { reasoning: "Half past ten = ten thirty = 10:30.", marks: 1, markCode: "M" },
-              { reasoning: "15 minutes would be 'quarter past', not 'half past'.", marks: 1, markCode: "A" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Half past ten = ten thirty = 10:30.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "15 minutes would be 'quarter past', not 'half past'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** 10:30",
             commonErrors: ["Thinking 'half past' means 15 minutes."],
@@ -402,21 +705,52 @@ export const lesson12: Lesson = {
           totalMarks: 5,
           stem: "Write a short message to a friend telling them your weekend plan.",
           parts: [
-            { label: "a", prompt: "Say what you are doing on Saturday and the time.", marks: 2 },
-            { label: "b", prompt: "Say what you are doing on Sunday and the time.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Say what you are doing on Saturday and the time.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Say what you are doing on Sunday and the time.",
+              marks: 2,
+            },
             { label: "c", prompt: "End the message politely.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Weekend plans", statement: "Plans name the day, the activity and the time in simple sentences." },
+              {
+                kind: "skill",
+                name: "Weekend plans",
+                statement:
+                  "Plans name the day, the activity and the time in simple sentences.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Saturday activity with a correct time, e.g. 'On Saturday I play football at ten o'clock.'", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Sunday activity with a correct time.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Polite ending such as 'See you!' or 'Write back soon.'", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Saturday activity with a correct time, e.g. 'On Saturday I play football at ten o'clock.'",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Sunday activity with a correct time.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Polite ending such as 'See you!' or 'Write back soon.'",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Saturday + time. (b) Sunday + time. (c) Polite close.",
+            finalAnswer:
+              "(a) Saturday + time. (b) Sunday + time. (c) Polite close.",
             commonErrors: ["Giving an activity without a time."],
           },
         },
@@ -428,20 +762,49 @@ export const lesson12: Lesson = {
           parts: [
             { label: "a", prompt: "Morning activity with a time.", marks: 1 },
             { label: "b", prompt: "Afternoon activity with a time.", marks: 1 },
-            { label: "c", prompt: "Evening activity with a time, in full sentences.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Evening activity with a time, in full sentences.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Timetable writing", statement: "A timetable lists activities in order with correct time expressions." },
+              {
+                kind: "skill",
+                name: "Timetable writing",
+                statement:
+                  "A timetable lists activities in order with correct time expressions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A morning activity with a correct time, e.g. 'I have breakfast at nine o'clock.'", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "An afternoon activity with a correct time.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "An evening activity with a correct time in a full sentence.", marks: 2, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "A morning activity with a correct time, e.g. 'I have breakfast at nine o'clock.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "An afternoon activity with a correct time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "An evening activity with a correct time in a full sentence.",
+                marks: 2,
+                markCode: "M",
+              },
             ],
-            finalAnswer: "(a) Morning + time. (b) Afternoon + time. (c) Evening + time.",
-            commonErrors: ["Writing times as digits only, e.g. '9:00', without words or a sentence."],
+            finalAnswer:
+              "(a) Morning + time. (b) Afternoon + time. (c) Evening + time.",
+            commonErrors: [
+              "Writing times as digits only, e.g. '9:00', without words or a sentence.",
+            ],
           },
         },
       ],
@@ -449,7 +812,8 @@ export const lesson12: Lesson = {
     {
       id: "langab-u1-everyday-expressions",
       title: "Everyday expressions and dates",
-      skill: "Use polite expressions and give dates and days in simple sentences.",
+      skill:
+        "Use polite expressions and give dates and days in simple sentences.",
       lesson: {
         sections: [
           {
@@ -458,20 +822,27 @@ export const lesson12: Lesson = {
           },
           {
             heading: "Days and months",
-            body: "Days: Monday to Sunday. Months: January, February, March, April, May, June, July, August, September, October, November, December. Give a date like \"the third of June\" — say the day number first, then the month.",
+            body: 'Days: Monday to Sunday. Months: January, February, March, April, May, June, July, August, September, October, November, December. Give a date like "the third of June" — say the day number first, then the month.',
           },
           {
             heading: "Near and far time words",
-            body: "Use **today**, **tomorrow**, **yesterday**, **this week**, **next week** and **last week** to place events in time. Example: \"My birthday is next week.\" / \"We had a test yesterday.\"",
+            body: 'Use **today**, **tomorrow**, **yesterday**, **this week**, **next week** and **last week** to place events in time. Example: "My birthday is next week." / "We had a test yesterday."',
           },
         ],
         keyFormulas: [
-          { name: "Dates", statement: "the + number + of + month (the fifth of May)." },
-          { name: "Polite requests", statement: "Please + request -> Thank you -> You're welcome." },
+          {
+            name: "Dates",
+            statement: "the + number + of + month (the fifth of May).",
+          },
+          {
+            name: "Polite requests",
+            statement: "Please + request -> Thank you -> You're welcome.",
+          },
         ],
         workedExample: {
           problem: "Say the date 14 February politely.",
-          solution: "The fourteenth of February. (Or simply: February the fourteenth.)",
+          solution:
+            "The fourteenth of February. (Or simply: February the fourteenth.)",
         },
       },
       questions: [
@@ -492,14 +863,29 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite responses", statement: "Thank you expresses gratitude; you're welcome replies to thanks." },
+              {
+                kind: "convention",
+                name: "Polite responses",
+                statement:
+                  "Thank you expresses gratitude; you're welcome replies to thanks.",
+              },
             ],
             steps: [
-              { reasoning: "\"Thank you\" is the standard expression of thanks.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: '"Thank you" is the standard expression of thanks.',
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Thank you",
-            commonErrors: ["Saying please after receiving — please is used when asking."],
+            commonErrors: [
+              "Saying please after receiving — please is used when asking.",
+            ],
           },
         },
         {
@@ -510,14 +896,33 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Days of the week", statement: "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday." },
+              {
+                kind: "definition",
+                name: "Days of the week",
+                statement:
+                  "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+              },
             ],
             steps: [
-              { reasoning: "First four days in order: Monday, Tuesday, Wednesday, Thursday.", marks: 1, markCode: "M" },
-              { reasoning: "Last three days: Friday, Saturday, Sunday.", marks: 1, markCode: "M" },
-              { reasoning: "All seven days correct and in order.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "First four days in order: Monday, Tuesday, Wednesday, Thursday.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Last three days: Friday, Saturday, Sunday.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "All seven days correct and in order.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+            finalAnswer:
+              "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
             commonErrors: ["Swapping Saturday and Sunday."],
           },
         },
@@ -534,13 +939,29 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading an invitation", statement: "Identify the day, date and time given in the text." },
+              {
+                kind: "skill",
+                name: "Reading an invitation",
+                statement: "Identify the day, date and time given in the text.",
+              },
             ],
             steps: [
               { reasoning: "The day is Saturday.", marks: 1, markCode: "M" },
-              { reasoning: "The date is the twenty-first of June.", marks: 1, markCode: "M" },
-              { reasoning: "The time is half past five.", marks: 1, markCode: "A" },
-              { reasoning: "All three details correctly located.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The date is the twenty-first of June.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The time is half past five.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "All three details correctly located.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Saturday, the twenty-first of June, half past five.",
             commonErrors: ["Reading twenty-first as twenty-one."],
@@ -552,23 +973,58 @@ export const lesson12: Lesson = {
           totalMarks: 5,
           stem: "Write a short message inviting a friend to your birthday.",
           parts: [
-            { label: "a", prompt: "Say when your birthday is (day and date).", marks: 2 },
+            {
+              label: "a",
+              prompt: "Say when your birthday is (day and date).",
+              marks: 2,
+            },
             { label: "b", prompt: "Say the time of the party.", marks: 1 },
             { label: "c", prompt: "Add a polite ending.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Invitations", statement: "An invitation gives the event, day/date, time and a polite closing." },
+              {
+                kind: "convention",
+                name: "Invitations",
+                statement:
+                  "An invitation gives the event, day/date, time and a polite closing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Correct day and date expression, e.g. \"on Saturday, the tenth of May.\"", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "A correct time expression, e.g. \"at four o'clock.\"", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Polite ending such as \"Please come!\" or \"I hope you can come.\"", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Friendly, appropriate tone.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  'Correct day and date expression, e.g. "on Saturday, the tenth of May."',
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  'A correct time expression, e.g. "at four o\'clock."',
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  'Polite ending such as "Please come!" or "I hope you can come."',
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Friendly, appropriate tone.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Day + date. (b) Time. (c) Polite invitation ending.",
-            commonErrors: ["Writing the date with the month first, e.g. \"May tenth\" in a confusing order."],
+            finalAnswer:
+              "(a) Day + date. (b) Time. (c) Polite invitation ending.",
+            commonErrors: [
+              'Writing the date with the month first, e.g. "May tenth" in a confusing order.',
+            ],
           },
         },
         {
@@ -588,14 +1044,29 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite requests", statement: "'Please' is used when asking for something; 'thank you' when receiving." },
+              {
+                kind: "convention",
+                name: "Polite requests",
+                statement:
+                  "'Please' is used when asking for something; 'thank you' when receiving.",
+              },
             ],
             steps: [
-              { reasoning: "'Please' softens a request.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "'Please' softens a request.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Please",
-            commonErrors: ["Using 'thank you' when asking instead of when receiving."],
+            commonErrors: [
+              "Using 'thank you' when asking instead of when receiving.",
+            ],
           },
         },
         {
@@ -615,11 +1086,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Replies to thanks", statement: "'You're welcome' is the standard reply to 'thank you'." },
+              {
+                kind: "convention",
+                name: "Replies to thanks",
+                statement:
+                  "'You're welcome' is the standard reply to 'thank you'.",
+              },
             ],
             steps: [
-              { reasoning: "'You're welcome' answers thanks.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "'You're welcome' answers thanks.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** You're welcome",
             commonErrors: ["Replying 'please', which is used when asking."],
@@ -633,15 +1117,30 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite formula", statement: "The sequence is Please ... Thank you ... You're welcome." },
+              {
+                kind: "convention",
+                name: "Polite formula",
+                statement:
+                  "The sequence is Please ... Thank you ... You're welcome.",
+              },
             ],
             steps: [
               { reasoning: "First gap: 'Please'.", marks: 1, markCode: "M" },
-              { reasoning: "Second gap: 'you' — 'Thank you'.", marks: 1, markCode: "M" },
-              { reasoning: "Third gap: 'welcome' — 'You're welcome'.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Second gap: 'you' — 'Thank you'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Third gap: 'welcome' — 'You're welcome'.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Please; you; welcome.",
-            commonErrors: ["Writing 'your welcome' — the correct form is 'you're welcome'."],
+            commonErrors: [
+              "Writing 'your welcome' — the correct form is 'you're welcome'.",
+            ],
           },
         },
         {
@@ -661,14 +1160,29 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Excuse me", statement: "'Excuse me' politely gets attention or apologises for a small interruption." },
+              {
+                kind: "convention",
+                name: "Excuse me",
+                statement:
+                  "'Excuse me' politely gets attention or apologises for a small interruption.",
+              },
             ],
             steps: [
-              { reasoning: "'Excuse me' is used to get attention politely.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "'Excuse me' is used to get attention politely.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** To get someone's attention politely",
-            commonErrors: ["Confusing 'excuse me' with 'sorry', which apologises for a mistake."],
+            commonErrors: [
+              "Confusing 'excuse me' with 'sorry', which apologises for a mistake.",
+            ],
           },
         },
         {
@@ -684,12 +1198,25 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading invitations", statement: "Find the day, date and time in the message before answering." },
+              {
+                kind: "skill",
+                name: "Reading invitations",
+                statement:
+                  "Find the day, date and time in the message before answering.",
+              },
             ],
             steps: [
               { reasoning: "The day is Friday.", marks: 1, markCode: "M" },
-              { reasoning: "The date is the eighteenth of April.", marks: 1, markCode: "M" },
-              { reasoning: "The time is half past six.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The date is the eighteenth of April.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The time is half past six.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Friday; the eighteenth of April; half past six.",
             commonErrors: ["Reading 'eighteenth' as 'eighty'."],
@@ -712,15 +1239,34 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Date formula", statement: "Dates are said 'the + number + of + month'." },
+              {
+                kind: "convention",
+                name: "Date formula",
+                statement: "Dates are said 'the + number + of + month'.",
+              },
             ],
             steps: [
-              { reasoning: "'The fifth of May' follows the correct formula.", marks: 1, markCode: "M" },
-              { reasoning: "The other options put the month in the wrong place or miss 'of'.", marks: 1, markCode: "A" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "'The fifth of May' follows the correct formula.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The other options put the month in the wrong place or miss 'of'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** The fifth of May",
-            commonErrors: ["Putting the month before 'of', e.g. 'the May fifth'."],
+            commonErrors: [
+              "Putting the month before 'of', e.g. 'the May fifth'.",
+            ],
           },
         },
         {
@@ -729,19 +1275,49 @@ export const lesson12: Lesson = {
           totalMarks: 5,
           stem: "Write a short invitation to a friend for a film night at your home.",
           parts: [
-            { label: "a", prompt: "Say what the event is and on which day.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Say what the event is and on which day.",
+              marks: 2,
+            },
             { label: "b", prompt: "Give the date.", marks: 1 },
-            { label: "c", prompt: "Give the time and a polite ending.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Give the time and a polite ending.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Invitations", statement: "An invitation gives the event, day/date, time and a polite closing." },
+              {
+                kind: "convention",
+                name: "Invitations",
+                statement:
+                  "An invitation gives the event, day/date, time and a polite closing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Event and day in a correct sentence, e.g. 'I am having a film night on Saturday.'", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Correct date, e.g. 'on the twelfth of June.'", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Correct time plus polite ending such as 'Please come!'", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Event and day in a correct sentence, e.g. 'I am having a film night on Saturday.'",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Correct date, e.g. 'on the twelfth of June.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Correct time plus polite ending such as 'Please come!'",
+                marks: 2,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) Event + day. (b) Date. (c) Time + please come.",
             commonErrors: ["Forgetting the polite ending."],
@@ -764,12 +1340,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Time words", statement: "'Last week' is the past week, 'this week' is now, 'next week' is the coming week." },
+              {
+                kind: "definition",
+                name: "Time words",
+                statement:
+                  "'Last week' is the past week, 'this week' is now, 'next week' is the coming week.",
+              },
             ],
             steps: [
-              { reasoning: "A future plan needs 'next week'; 'last week' and 'yesterday' are past.", marks: 1, markCode: "M" },
-              { reasoning: "'tomorrows' is not an English word.", marks: 1, markCode: "A" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A future plan needs 'next week'; 'last week' and 'yesterday' are past.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "'tomorrows' is not an English word.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** I am going to the cinema next week.",
             commonErrors: ["Using 'last week' for a future plan."],
@@ -783,17 +1377,43 @@ export const lesson12: Lesson = {
           parts: [
             { label: "a", prompt: "Give the day and date.", marks: 2 },
             { label: "b", prompt: "Give the time.", marks: 1 },
-            { label: "c", prompt: "Add 'Please come!' and end with thanks.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Add 'Please come!' and end with thanks.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Party message", statement: "A party message gives day/date, time and a polite invitation." },
+              {
+                kind: "skill",
+                name: "Party message",
+                statement:
+                  "A party message gives day/date, time and a polite invitation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Correct day and date, e.g. 'on Saturday, the second of August.'", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Correct time, e.g. 'at five o'clock.'", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "'Please come!' plus a thanks closing such as 'I hope you can come!'", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Correct day and date, e.g. 'on Saturday, the second of August.'",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Correct time, e.g. 'at five o'clock.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "'Please come!' plus a thanks closing such as 'I hope you can come!'",
+                marks: 2,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) Day + date. (b) Time. (c) Please come + thanks.",
             commonErrors: ["Writing the date as 'August second' without 'of'."],
@@ -807,14 +1427,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Polite note", statement: "A note combines please, thank you / you're welcome and a correct date." },
+              {
+                kind: "skill",
+                name: "Polite note",
+                statement:
+                  "A note combines please, thank you / you're welcome and a correct date.",
+              },
             ],
             steps: [
-              { reasoning: "At least three different polite expressions used correctly (please, thank you, you're welcome, excuse me, sorry).", marks: 2, markCode: "M" },
-              { reasoning: "One correct date is given, e.g. 'on Monday, the ninth of March.'", marks: 1, markCode: "M" },
-              { reasoning: "The note reads naturally and politely.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "At least three different polite expressions used correctly (please, thank you, you're welcome, excuse me, sorry).",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "One correct date is given, e.g. 'on Monday, the ninth of March.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The note reads naturally and politely.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "A short polite note with three expressions and one date.",
+            finalAnswer:
+              "A short polite note with three expressions and one date.",
             commonErrors: ["Using 'your welcome' instead of 'you're welcome'."],
           },
         },
@@ -835,12 +1475,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Politeness", statement: "Polite expressions are thank you, please, you're welcome, excuse me and sorry." },
+              {
+                kind: "convention",
+                name: "Politeness",
+                statement:
+                  "Polite expressions are thank you, please, you're welcome, excuse me and sorry.",
+              },
             ],
             steps: [
-              { reasoning: "'Shut up' is rude; the other three are polite.", marks: 1, markCode: "M" },
-              { reasoning: "The other three are standard polite expressions used every day.", marks: 1, markCode: "A" },
-              { reasoning: "Therefore choice (d) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "'Shut up' is rude; the other three are polite.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The other three are standard polite expressions used every day.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Therefore choice (d) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Shut up",
             commonErrors: ["Thinking any short phrase is polite."],
@@ -853,22 +1511,53 @@ export const lesson12: Lesson = {
           stem: "Write a four-line note to your teacher about a school event.",
           parts: [
             { label: "a", prompt: "Line 1: greet your teacher.", marks: 1 },
-            { label: "b", prompt: "Line 2: say the event and the day.", marks: 1 },
+            {
+              label: "b",
+              prompt: "Line 2: say the event and the day.",
+              marks: 1,
+            },
             { label: "c", prompt: "Line 3: give the date and time.", marks: 1 },
             { label: "d", prompt: "Line 4: end politely.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Notes to teachers", statement: "A note to a teacher has a greeting, the information, and a polite closing." },
+              {
+                kind: "convention",
+                name: "Notes to teachers",
+                statement:
+                  "A note to a teacher has a greeting, the information, and a polite closing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A greeting such as 'Dear teacher' or 'Hello,'", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Event and day in a correct sentence.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Correct date and time together.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Polite closing such as 'Thank you' or 'See you then.'", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "A greeting such as 'Dear teacher' or 'Hello,'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Event and day in a correct sentence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Correct date and time together.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Polite closing such as 'Thank you' or 'See you then.'",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Greeting. (b) Event + day. (c) Date + time. (d) Polite close.",
+            finalAnswer:
+              "(a) Greeting. (b) Event + day. (c) Date + time. (d) Polite close.",
             commonErrors: ["Writing the note without a greeting or a closing."],
           },
         },

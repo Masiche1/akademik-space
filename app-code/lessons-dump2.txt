@@ -1,0 +1,490 @@
+
+=== cie-pre-u-maths/unit-1/lesson-1-1.ts
+  [cipum-u1-s1-algebra] Algebra foundations
+    skill: Solve equations, inequalities and modulus problems rigorously.
+    heads: Beyond IGCSE algebra | Modulus and inequalities
+    WE: Solve $|2x - 3| = 7$.
+    WS: $2x - 3 = 7 \\Rightarrow x = 5$; or $2x - 3 = -7 \\Rightarrow x = -2$. Solutions: $x = 5, -2$.
+    lastQ: cipum-u1-al-q16 n=16
+
+=== cie-pre-u-maths/unit-1/lesson-1-2.ts
+  [cipum-u1-s2-functions] Functions and composition
+    skill: Find domains, ranges and composite/inverse functions.
+    heads: Domain and range | Composition and inverse
+    WE: Find the domain of $f(x) = \\frac{1}{\\sqrt{x-2}}$.
+    WS: Need $x - 2 > 0$ (square root positive) and $\\sqrt{x-2} \\neq 0$. So $x > 2$.
+    lastQ: cipum-u1-fn-q16 n=16
+
+=== cie-pre-u-maths/unit-1/lesson-1-3.ts
+  [cipum-u1-s3-series] Sequences, series and binomial theorem
+    skill: Sum series, use sigma notation and expand binomial expressions.
+    heads: Series and sigma | Binomial expansion
+    WE: Find the sum to infinity of $9 + 3 + 1 + \\frac{1}{3} + \\cdots$.
+    WS: $a = 9$, $r = \\frac{1}{3}$, $|r| < 1$: $S_\\infty = \\frac{9}{1 - 1/3} = \\frac{27}{2} = 13.5$.
+    lastQ: cipum-u1-se-q16 n=16
+
+=== cie-pre-u-maths/unit-2/lesson-2-1.ts
+  [cipum-u2-s1-conics] Conic sections
+    skill: Identify and work with circles, parabolas, ellipses and hyperbolas.
+    heads: Conics at Pre-U | Key results
+    WE: Find the focus of the parabola $y^2 = 12x$.
+    WS: $4a = 12 \\Rightarrow a = 3$; focus is $(3, 0)$.
+    lastQ: cipum-u2-co-q16 n=16
+
+=== cie-pre-u-maths/unit-2/lesson-2-2.ts
+  [cipum-u2-s2-trig] Radians and trig equations
+    skill: Work in radians and solve trigonometric equations rigorously.
+    heads: Radians | Trig equations
+    WE: Solve $2\\sin\\theta = 1$ for $0 \\leq \\theta < 2\\pi$.
+    WS: $\\sin\\theta = \\frac{1}{2}$; $\\theta = \\frac{\\pi}{6}$ or $\\frac{5\\pi}{6}$.
+    lastQ: cipum-u2-tr-q16 n=16
+
+=== cie-pre-u-maths/unit-2/lesson-2-3.ts
+  [cipum-u2-s3-vectors] Vectors and polar form
+    skill: Convert between coordinate systems and apply vector operations.
+    heads: Polar coordinates | Vector operations
+    WE: Convert the point $(2, \\frac{\\pi}{3})$ from polar to Cartesian.
+    WS: $x = 2\\cos\\frac{\\pi}{3} = 1$; $y = 2\\sin\\frac{\\pi}{3} = \\sqrt{3}$. Point: $(1, \\sqrt{3})$.
+    lastQ: cipum-u2-ve-q16 n=16
+
+=== cie-pre-u-maths/unit-3/lesson-3-1.ts
+  [cipum-u3-s1-diff] Differentiation techniques
+    skill: Differentiate polynomials, products, quotients and composites; find stationary points.
+    heads: Core rules | Stationary points
+    WE: Find and classify the stationary points of $y = x^3 - 3x$.
+    WS: $\\frac{dy}{dx} = 3x^2 - 3 = 0 \\Rightarrow x = \\pm 1$. $\\frac{d^2y}{dx^2} = 6x$: at $x=-1$, $f''=-6<0$ → maximum at $(-1, 2)$; at $x=1$, $f''=6>0$ → minimum at $(1, -2)$.
+    lastQ: cipum-u3-dif-q16 n=16
+
+=== cie-pre-u-maths/unit-3/lesson-3-2.ts
+  [cipum-u3-s1-integral] Integration techniques
+    skill: Integrate polynomials, standard functions and use substitution; evaluate definite integrals.
+    heads: Standard integrals | Substitution | Definite integrals
+    WE: Evaluate $\\int_0^1 (3x^2 + 2x)\\,dx$.
+    WS: $F(x) = x^3 + x^2$; $F(1) - F(0) = (1+1) - 0 = 2$. The integral equals 2.
+    lastQ: cipum-u3-int-q16 n=16
+
+=== cie-pre-u-maths/unit-3/lesson-3-3.ts
+  [cipum-u3-s1-apps] Calculus in context
+    skill: Use derivatives for rates and optimisation; use integrals for accumulated change and kinematics.
+    heads: Rates of change | Optimisation | Kinematics with integrals
+    WE: A ball is thrown with velocity v(t) = 20 − 10t m/s. Find its displacement after 2 seconds (from rest at origin).
+    WS: $s = \\int_0^2 (20 - 10t)\\,dt = [20t - 5t^2]_0^2 = 40 - 20 = 20$ m. Displacement is 20 m.
+    lastQ: cipum-u3-app-q16 n=16
+
+=== cie-pre-u-maths/unit-4/lesson-4-1.ts
+  [cipum-u4-s1-explog] Exponentials and logarithms
+    skill: Simplify log expressions, solve exponential equations and model growth/decay.
+    heads: Logarithm laws | Exponential equations | Growth and decay models
+    WE: Solve $2^{x+1} = 5$.
+    WS: $(x+1)\\ln 2 = \\ln 5 \\Rightarrow x + 1 = \\frac{\\ln 5}{\\ln 2} \\approx 2.32 \\Rightarrow x \\approx 1.32$.
+    lastQ: cipum-u4-exp-q16 n=16
+
+=== cie-pre-u-maths/unit-4/lesson-4-2.ts
+  [cipum-u4-s1-diffeq] First-order differential equations
+    skill: Form, separate and solve differential equations; apply initial conditions.
+    heads: Forming differential equations | Separation of variables | Exponential models
+    WE: Solve $\\frac{dy}{dx} = 2xy$ with $y(0) = 3$.
+    WS: $\\frac{dy}{y} = 2x\\,dx \\Rightarrow \\ln|y| = x^2 + C \\Rightarrow y = Ae^{x^2}$. At $x=0$, $y=3$: $A = 3$, so $y = 3e^{x^2}$.
+    lastQ: cipum-u4-de-q16 n=16
+
+=== cie-pre-u-maths/unit-4/lesson-4-3.ts
+  [cipum-u4-s1-applications] Real-world models
+    skill: Apply exponential and differential equation models to finance, physics and population problems.
+    heads: Finance | Physics: cooling and decay | Population models
+    WE: A £1000 investment earns 5% continuously compounded interest. Find its value after 10 years.
+    WS: $A = 1000e^{0.05 \\times 10} = 1000e^{0.5} \\approx 1000 \\times 1.6487 = £1649$.
+    lastQ: cipum-u4-apl-q16 n=16
+
+=== cie-pre-u-maths/unit-5/lesson-5-1.ts
+  [cipum-u5-s1-probability] Advanced probability
+    skill: Apply conditional probability, Bayes' theorem and work with distributions.
+    heads: Conditional probability and Bayes | Discrete distributions | Continuous distributions
+    WE: A factory produces 60% good, 40% defective items. A test detects defects with 90% accuracy but gives 5% false positives on good items. What is P(defective | test positive)?
+    WS: $P(D|+) = \\frac{0.9 \\times 0.4}{0.9 \\times 0.4 + 0.05 \\times 0.6} = \\frac{0.36}{0.39} \\approx 0.923$.
+    lastQ: cipum-u5-prb-q16 n=16
+
+=== cie-pre-u-maths/unit-5/lesson-5-2.ts
+  [cipum-u5-s1-stats] Normal distribution and inference
+    skill: Standardise normal variables, find probabilities and carry out hypothesis tests.
+    heads: Normal distribution | Hypothesis testing procedure | Types of errors
+    WE: X ~ N(50, 9). Find P(X < 45).
+    WS: $z = (45-50)/3 = -1.67$; $P(Z < -1.67) \\approx 0.0475$ — about 4.75%.
+    lastQ: cipum-u5-sta-q16 n=16
+
+=== cie-pre-u-maths/unit-5/lesson-5-3.ts
+  [cipum-u5-s1-mechanics] Statics and dynamics
+    skill: Resolve forces, apply equilibrium and moments, solve projectile problems.
+    heads: Force resolution and equilibrium | Moments | Projectile motion
+    WE: A particle is projected at 20 m/s at 30° to the horizontal. Find its range (g = 9.8).
+    WS: $R = \\frac{20^2 \\sin 60°}{9.8} = \\frac{400 \\times 0.866}{9.8} \\approx 35.3$ m.
+    lastQ: cipum-u5-mec-q16 n=16
+
+=== cie-pre-u-maths/unit-6/lesson-6-1.ts
+  [cipum-u6-cn-cartesian] Complex numbers in Cartesian form
+    skill: Perform arithmetic with complex numbers and find modulus, argument and conjugate.
+    heads: Arithmetic | Modulus, argument, conjugate | Argand diagram
+    WE: Find modulus and argument of z = 3 + 4i.
+    WS: |z| = √(9+16) = 5. arg(z) = arctan(4/3) ≈ 0.927 rad.
+    lastQ: cipum-u6-c1-q30 n=30
+  [cipum-u6-cn-polar] Polar form and De Moivre's theorem
+    skill: Convert between Cartesian and polar form and apply De Moivre's theorem.
+    heads: Polar form | Operations in polar form | Roots of unity
+    WE: Express z = 1 + i in polar form and find z⁴.
+    WS: r = √2, θ = π/4. z⁴ = (√2)⁴ cis(4·π/4) = 4 cis(π) = −4.
+    lastQ: cipum-u6-c2-q30 n=30
+
+=== cie-pre-u-maths/unit-6/lesson-6-2.ts
+  [cipum-u6-hyp] Hyperbolic functions
+    skill: Use definitions and identities of hyperbolic functions.
+    heads: Definitions | Key identities | Graphs and calculus
+    WE: Show cosh²x − sinh²x = 1.
+    WS: cosh²x − sinh²x = [(e^x+e^(−x))/2]² − [(e^x−e^(−x))/2]² = (1/4)[(e^x+e^(−x))² − (e^x−e^(−x))²] = (1/4)(4) = 1.
+    lastQ: cipum-u6-h1-q30 n=30
+  [cipum-u6-num] Numerical methods
+    skill: Apply iteration, Newton-Raphson, and bisection to find roots.
+    heads: Iteration | Newton-Raphson | Sign change / bisection
+    WE: Find root of x² − 2 = 0 using Newton-Raphson from x₀ = 1.
+    WS: f(x) = x²−2, f′(x) = 2x. x₁ = 1 − (−1)/2 = 1.5. x₂ = 1.5 − 0.25/3 = 1.4167 → √2 ≈ 1.4142.
+    lastQ: cipum-u6-n1-q30 n=30
+
+=== cie-pre-u-maths/unit-6/lesson-6-3.ts
+  [cipum-u6-vec] Vectors in 2D and 3D
+    skill: Perform vector operations and apply scalar/vector products.
+    heads: Vector operations | Geometric applications | Vector equations of lines
+    WE: Find angle between a = (1,2,0) and b = (0,1,1).
+    WS: a·b = 2; |a| = √5, |b| = √2. cos θ = 2/√10 ≈ 0.632 → θ ≈ 50.8°.
+    lastQ: cipum-u6-v1-q30 n=30
+  [cipum-u6-coord] Further coordinate geometry
+    skill: Apply polar coordinates, parametric equations and loci.
+    heads: Polar coordinates | Parametric equations | Loci
+    WE: Convert (x,y) = (1,1) to polar.
+    WS: r = √2, θ = π/4. Polar = (√2, π/4).
+    lastQ: cipum-u6-cg1-q30 n=30
+
+=== cie-pre-u-maths/unit-6/lesson-6-4.ts
+  [cipum-u6-series] Series and sequences
+    skill: Sum arithmetic and geometric series and apply sigma notation.
+    heads: Arithmetic series | Geometric series | Sigma notation
+    WE: Sum of 1 + 2 + 4 + ... + 256 (geometric, r=2).
+    WS: a=1, r=2, n=9 (256 = 2^8). S_9 = (2^9−1)/(2−1) = 511.
+    lastQ: cipum-u6-s1-q30 n=30
+  [cipum-u6-proof] Mathematical proof
+    skill: Use proof by induction, contradiction and direct methods.
+    heads: Proof by induction | Proof by contradiction | Direct proof
+    WE: Prove 1+2+...+n = n(n+1)/2 by induction.
+    WS: n=1: 1 = 1·2/2 ✓. Assume for n=k: sum = k(k+1)/2. For k+1: k(k+1)/2 + (k+1) = (k+1)(k/2+1) = (k+1)(k+2)/2 ✓.
+    lastQ: cipum-u6-p1-q30 n=30
+  [cipum-u6-de] First-order differential equations
+    skill: Solve separable and linear first-order differential equations.
+    heads: Separable equations | Linear equations | Applications
+    WE: Solve dy/dx = 2x with y(0) = 1.
+    WS: Separable: dy = 2x dx → y = x² + C. y(0)=1 → C=1. y = x² + 1.
+    lastQ: cipum-u6-d1-q30 n=30
+
+=== cie-primary-maths/unit-1/lesson-1-1.ts
+  [cipm-u1-s1-counting] Counting and comparing numbers
+    skill: Count to 100 and compare numbers at Stage 1 level.
+    heads: Counting | Comparing
+    WE: Which is greater: 56 or 65?
+    WS: Both have 5 tens. Compare ones: 6 > 5, so 65 is greater.
+    lastQ: cipm-u1-s1-c-q16 n=16
+  [cipm-u1-s1-addition] Adding within 100
+    skill: Add two-digit numbers at Stage 1 level.
+    heads: Adding | Number bonds
+    WE: Work out $36 + 42$.
+    WS: 3 tens + 4 tens = 7 tens. 6 + 2 = 8. Answer: 78.
+    lastQ: cipm-u1-s1-a-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-10.ts
+  [cipm-u1-s10-mult-div-frac] Multiplication, division and fraction names
+    skill: Use × and ÷ facts, arrays and name halves/quarters at Stage 2 level.
+    heads: Multiplication and division | Simple fractions
+    WE: Share 12 biscuits equally between 3 children. How many each?
+    WS: 12 ÷ 3 = 4 biscuits each.
+    lastQ: cipm-u1-mf-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-11.ts
+  [cipm-u1-s11-written-data] Written multiplication and charts
+    skill: Multiply two-digit numbers and read bar charts at Stage 3 level.
+    heads: Column multiplication | Reading charts
+    WE: Calculate 34 × 6 using the column method.
+    WS: 4×6=24 (write 4, carry 2); 3×6=18+2=20; answer 204.
+    lastQ: cipm-u1-wd-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-12.ts
+  [cipm-u1-s12-double-halve] Doubling, halving, sharing and estimating
+    skill: Use doubling and halving facts, share objects equally and estimate quantities at Stage 1 level.
+    heads: Doubling and halving | Sharing and estimating
+    WE: Share 14 grapes equally between 2 children. How many each?
+    WS: 14 ÷ 2 = 7 grapes each.
+    lastQ: cipm-u1-dh-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-13.ts
+  [cipm-u1-s13-money-time] Money totals, change and telling the time
+    skill: Add coin and note values, calculate change and read analogue clocks at Stage 2 level.
+    heads: Money | Time
+    WE: A pencil costs 45p. You pay with a £1 coin. What is the change? Then write the time when the long hand is on 6 and the short hand is between 3 and 4.
+    WS: Change = 100p − 45p = 55p. Long hand on 6 = half past; short hand between 3 and 4 → 3:30 (half past three).
+    lastQ: cipm-u1-mny-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-14.ts
+  [cipm-u1-s14-chance] Describing chance and recording experiments
+    skill: Use chance language, predict outcomes and tally results of simple experiments at Stage 2 level.
+    heads: Chance language | Chance experiments
+    WE: You roll a dice once. Is rolling a 4 impossible, unlikely, even chance, likely or certain? Then describe rolling an even number.
+    WS: Rolling a 4 = even chance (1 of 6 faces, same as any number). Rolling an even number (2,4,6) = likely — 3 of 6 faces.
+    lastQ: cipm-u1-ch-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-2.ts
+  [cipm-u1-s2-place-value] Place value to 1000
+    skill: Read and write numbers to 1000 at Stage 2 level.
+    heads: Hundreds, tens and ones | Partitioning
+    WE: Partition 728.
+    WS: $728 = 700 + 20 + 8$.
+    lastQ: cipm-u1-s2-pv-q16 n=16
+  [cipm-u1-s2-subtraction] Subtracting two-digit numbers
+    skill: Subtract with and without exchanging at Stage 2 level.
+    heads: Subtracting | Exchange
+    WE: Work out $63 - 28$.
+    WS: Exchange: 63 becomes 5 tens and 13 ones. $13 - 8 = 5$; $5 - 2 = 3$. Answer: 35.
+    lastQ: cipm-u1-s2-sub-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-3.ts
+  [cipm-u1-s3-times-tables] Times tables and multiplication
+    skill: Recall times tables to 12x12 and multiply at Stage 3 level.
+    heads: Times tables | Arrays and groups
+    WE: Work out $7 \\times 8$.
+    WS: $7 \\times 8 = 56$ — recall from the times tables.
+    lastQ: cipm-u1-s3-tt-q16 n=16
+  [cipm-u1-s3-fractions] Simple fractions
+    skill: Recognise and find halves, quarters and other simple fractions.
+    heads: What is a fraction? | Halves, thirds and quarters
+    WE: What is $\\frac{1}{3}$ of 12?
+    WS: $12 \\div 3 = 4$. So $\\frac{1}{3}$ of 12 is 4.
+    lastQ: cipm-u1-s3-fr-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-4.ts
+  [cipm-u1-s4-geometry] Shapes, position and simple data
+    skill: Identify shapes, describe position and interpret simple data at Stage 3 level.
+    heads: Shapes and symmetry | Position and data
+    WE: How many lines of symmetry does a square have?
+    WS: 4 — vertical, horizontal and both diagonals.
+    lastQ: cipm-u1-gp-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-5.ts
+  [cipm-u1-s5-times-measure] Times tables and measuring amounts
+    skill: Use ×2, ×5 and ×10 facts and compare measurements at Stage 2 level.
+    heads: Times tables | Measuring
+    WE: A pencil is 14 cm long. Is it longer or shorter than a 20 cm ruler?
+    WS: 14 cm is less than 20 cm, so the pencil is shorter than the ruler.
+    lastQ: cipm-u1-tm-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-6.ts
+  [cipm-u1-s6-bonds-shapes] Number bonds, subtraction and naming shapes
+    skill: Recall bonds to 10 and 20, subtract and identify shapes at Stage 1 level.
+    heads: Number bonds and subtraction | Naming shapes
+    WE: What is double 6, and what is half of 14?
+    WS: Double 6 = 6 + 6 = 12. Half of 14 = 7 (since 7 + 7 = 14).
+    lastQ: cipm-u1-ns-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-7.ts
+  [cipm-u1-s7-measures-data] Comparing measures, money and sorting data
+    skill: Compare lengths/masses/capacities, recognise coins and sort data at Stage 1 level.
+    heads: Comparing measures and money | Sorting data
+    WE: You have a 10p, a 5p and a 2p coin. How much money is that?
+    WS: 10 + 5 + 2 = 17p.
+    lastQ: cipm-u1-md-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-8.ts
+  [cipm-u1-s8-shapes-data] Shape properties, position and pictograms
+    skill: Describe 2D/3D shapes, describe position and interpret pictograms at Stage 2 level.
+    heads: Shape properties | Position and pictograms
+    WE: A pictogram shows 4 whole stars and 1 half star for pets; key = 1 star means 2 pets. How many pets?
+    WS: 4 × 2 + 1 = 9 pets.
+    lastQ: cipm-u1-sd-q16 n=16
+
+=== cie-primary-maths/unit-1/lesson-1-9.ts
+  [cipm-u1-s9-money-time] Money, time and measurement
+    skill: Calculate with money, read analogue/digital time and measure at Stage 3 level.
+    heads: Money | Time and measures
+    WE: A book costs £2.50 and you pay with £5. What is the change?
+    WS: £5.00 − £2.50 = £2.50 change.
+    lastQ: cipm-u1-mt-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-1.ts
+  [cipm-u2-s4-multiply-divide] Multiplying and dividing larger numbers
+    skill: Multiply and divide at Stage 4 level using times tables and place value.
+    heads: Multiplying | Dividing with remainders
+    WE: Work out $34 \\times 6$.
+    WS: $30 \\times 6 = 180$; $4 \\times 6 = 24$; $180 + 24 = 204$.
+    lastQ: cipm-u2-s4-md-q16 n=16
+  [cipm-u2-s4-decimals] Decimals — tenths and hundredths
+    skill: Recognise and order decimals at Stage 4 level.
+    heads: What are decimals? | Money and decimals
+    WE: Write $\\frac{3}{10}$ as a decimal.
+    WS: Three tenths is $0.3$.
+    lastQ: cipm-u2-s4-dec-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-10.ts
+  [cipm-u2-s10-speed-density] Speed, density and rates
+    skill: Apply speed = distance/time and density = mass/volume at Stage 6 level.
+    heads: Speed | Density and rates
+    WE: A car travels 150 km in 2 hours. What is its average speed?
+    WS: 150 ÷ 2 = 75 km/h.
+    lastQ: cipm-u2-sd2-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-11.ts
+  [cipm-u2-s11-bonds-patterns] Bonds to 100, patterns and estimating
+    skill: Recall bonds to 100, extend patterns and round/estimate at Stage 4 level.
+    heads: Bonds and patterns | Estimating
+    WE: Estimate 297 + 408, then find the exact answer.
+    WS: ≈ 300 + 400 = 700. Exact: 297 + 408 = 705 — close to estimate, sensible.
+    lastQ: cipm-u2-ep-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-12.ts
+  [cipm-u2-s12-ratio-algebra] Ratio, simple algebra and line graphs
+    skill: Compare quantities by ratio, solve one-step equations and interpret line graphs at Stage 5 level.
+    heads: Ratio and algebra | Line graphs
+    WE: Share £24 between Sam and Jo in the ratio 1:3.
+    WS: Total parts = 4; each part = £6; Sam gets £6, Jo gets £18.
+    lastQ: cipm-u2-ra-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-13.ts
+  [cipm-u2-s13-equations-averages] Equations, polygon angles and averages
+    skill: Solve simple equations, use angle sums for polygons and find averages at Stage 6 level.
+    heads: Equations | Polygon angles and averages
+    WE: A regular pentagon — find each interior angle.
+    WS: Pentagon sum = 540°; regular ⇒ 540 ÷ 5 = 108°.
+    lastQ: cipm-u2-eq-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-14.ts
+  [cipm-u2-s14-round-turn] Rounding, halves and turns
+    skill: Round two-digit numbers, find halves of shapes/numbers and identify turns at Stage 2 level.
+    heads: Rounding and halves | Turns
+    WE: Round 68 to the nearest 10. Then find half of 68.
+    WS: 68 → 70 (8 rounds up); half of 68 = 34.
+    lastQ: cipm-u2-rt-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-15.ts
+  [cipm-u2-s15-complement-time] Complements, three-digit numbers and time
+    skill: Find complements to 100, partition and calculate with three-digit numbers and time intervals at Stage 3 level.
+    heads: Complements and three-digit numbers | Time intervals
+    WE: Find the complement of 63 and partition 472.
+    WS: Complement = 37 (63 + 37 = 100); 472 = 400 + 70 + 2.
+    lastQ: cipm-u2-ct-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-16.ts
+  [cipm-u2-s16-decimal-angle] Decimals, negatives and angles in degrees
+    skill: Read/write decimals to two places, use negative numbers and measure angles at Stage 4 level.
+    heads: Decimals and negatives | Angles in degrees
+    WE: Write 7/10 as a decimal and name the angle type for 120°.
+    WS: 7/10 = 0.7; 120° is obtuse (between 90° and 180°).
+    lastQ: cipm-u2-da-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-17.ts
+  [cipm-u2-s17-coord-fraction] Coordinates, large numbers and fractions of quantities
+    skill: Read and plot first-quadrant coordinates, handle large numbers and find fractions of amounts at Stage 5 level.
+    heads: Coordinates and large numbers | Fractions of quantities
+    WE: Plot (4, 3) and find 3/5 of 45.
+    WS: (4,3): 4 right, 3 up. 45 ÷ 5 = 9; 9 × 3 = 27.
+    lastQ: cipm-u2-cf-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-18.ts
+  [cipm-u2-s18-prime-percent] Prime numbers, percentages and transformations
+    skill: Identify prime numbers, find percentages of quantities and describe grid transformations at Stage 6 level.
+    heads: Primes and percentages | Transformations
+    WE: Is 91 prime? Find 15% of 80.
+    WS: 91 = 7 × 13, so NOT prime. 15% of 80 = 80 × 15 ÷ 100 = 12.
+    lastQ: cipm-u2-pp-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-19.ts
+  [cipm-u2-s19-probability] Probability as fractions and experiments
+    skill: Calculate theoretical probability, list sample spaces and compare with experimental results at Stage 4 level.
+    heads: Theoretical probability | Experimental probability
+    WE: A bag contains 4 green, 3 yellow and 3 red beads. Find P(green) and P(not red).
+    WS: Total = 10. P(green) = 4/10 = 2/5. Not red = green + yellow = 7/10.
+    lastQ: cipm-u2-pr2-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-2.ts
+  [cipm-u2-s5-convert] Fractions, decimals and percentages
+    skill: Convert between fractions, decimals and percentages at Stage 5 level.
+    heads: Converting | Percentages of amounts
+    WE: Write $\\frac{3}{5}$ as a percentage.
+    WS: $\\frac{3}{5} = \\frac{60}{100} = 60\\%$.
+    lastQ: cipm-u2-s5-conv-q16 n=16
+  [cipm-u2-s5-statistics] Mean and simple statistics
+    skill: Find the mean and read simple data at Stage 5 level.
+    heads: What is the mean? | Reading data
+    WE: Find the mean of 6, 8, 10, 12.
+    WS: Sum $= 36$; $36 \\div 4 = 9$. Mean is 9.
+    lastQ: cipm-u2-s5-stat-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-20.ts
+  [cipm-u2-s20-prob-stats] Probability predictions and data averages
+    skill: Use probability to predict frequencies and calculate all three averages at Stage 6 level.
+    heads: Expected frequency | Averages
+    WE: Data: 4, 7, 7, 9, 12, 15. Find mean, median, mode and range. Then: P(even) on a dice = 1/2 — expected even results in 100 rolls?
+    WS: Sum = 54, n = 6 → mean = 9. Ordered middle = (7+9)/2 = 8 → median 8. Mode = 7. Range = 15−4 = 11. Expected evens = 100 × 1/2 = 50.
+    lastQ: cipm-u2-pa-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-3.ts
+  [cipm-u2-s6-ratio-algebra] Ratio and simple algebra
+    skill: Use simple ratios and write expressions at Stage 6 level.
+    heads: Ratio | Algebra
+    WE: Share $\\$20$ in the ratio $1:3$.
+    WS: Total parts $= 1 + 3 = 4$; one share $= 20 \\div 4 = 5$. Shares: $\\$5$ and $\\$15$.
+    lastQ: cipm-u2-s6-ra-q16 n=16
+  [cipm-u2-s6-geometry] Perimeter, area and symmetry
+    skill: Find perimeter and area and identify symmetry at Stage 6 level.
+    heads: Perimeter | Area and symmetry
+    WE: Find the area of a rectangle 8 cm by 5 cm.
+    WS: $A = 8 \\times 5 = 40\\ \\text{cm}^2$.
+    lastQ: cipm-u2-s6-geo-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-4.ts
+  [cipm-u2-s4-position] Position, direction and data at Stage 6
+    skill: Use coordinates and transformations; interpret data displays.
+    heads: Coordinates and transformations | Handling data
+    WE: Find the mean of 12, 18, 15, 21.
+    WS: Total $= 66$; mean $= 66 \\div 4 = 16.5$.
+    lastQ: cipm-u2-pd-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-5.ts
+  [cipm-u2-s5-algebra-data] Formulae, measures and averages
+    skill: Substitute into formulae, find perimeter/area and compute mean/median at Stage 5 level.
+    heads: Formulae and measures | Averages
+    WE: Find the mean of 4, 7, 9, 10.
+    WS: Sum = 30; count = 4; mean = 30 ÷ 4 = 7.5.
+    lastQ: cipm-u2-am-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-6.ts
+  [cipm-u2-s6-measure-data] Perimeter, area, time and charts
+    skill: Calculate perimeter/area, tell time and interpret charts at Stage 4 level.
+    heads: Perimeter and area | Time and data
+    WE: A rectangle is 5 cm by 3 cm. Find its perimeter and area.
+    WS: Perimeter = 2(5+3) = 16 cm. Area = 5 × 3 = 15 cm².
+    lastQ: cipm-u2-me-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-7.ts
+  [cipm-u2-s7-probability] Simple probability and equivalent fractions
+    skill: Calculate basic probabilities and convert between fractions, decimals and percentages.
+    heads: Probability | Equivalent fractions, decimals and percentages
+    WE: A bag has 3 red and 7 blue counters. What is P(red)?
+    WS: Total = 10 counters; favourable = 3; P(red) = 3/10 = 0.3 = 30%.
+    lastQ: cipm-u2-pr-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-8.ts
+  [cipm-u2-s8-fractions-angles] Fractions, decimals and angles
+    skill: Compare/order fractions and decimals and classify angles at Stage 4 level.
+    heads: Fractions and decimals | Angles
+    WE: Classify a 120° angle.
+    WS: 120° is between 90° and 180°, so it is obtuse.
+    lastQ: cipm-u2-fa-q16 n=16
+
+=== cie-primary-maths/unit-2/lesson-2-9.ts
+  [cipm-u2-s9-angles-measures] Angles, areas and volumes
+    skill: Use angle facts, find areas and volumes at Stage 5 level.
+    heads: Angle facts | Area and volume
+    WE: A triangle has angles 50° and 60°. Find the third angle.
+    WS: 180 − 50 − 60 = 70°.
+    lastQ: cipm-u2-av-q16 n=16

@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  blackbodySpectrumFigure,
+  compareTables,
+  galaxyFigure,
+  hrDiagram,
+  processFigure,
+  starFigure,
+} from "../figures.ts";
 
 export const lesson53: Lesson = {
   id: "edialphys-u5-lesson-5-3",
@@ -44,14 +53,44 @@ export const lesson53: Lesson = {
         sections: [
           {
             heading: "The expanding Universe",
+            figure: galaxyFigure({
+              caption:
+                "Spectral lines from distant galaxies are redshifted: $z = \\Delta\\lambda/\\lambda \\approx v/c$ and $v = H_0 d$.",
+            }),
             body: "Spectral lines from distant galaxies are shifted to longer wavelengths (redshift). z = Δλ/λ ≈ v/c for speeds small compared with light. Hubble's law v = H₀d shows recession velocity proportional to distance, evidence that space itself is expanding — more distant galaxies recede faster.",
           },
           {
             heading: "The cosmic microwave background",
+            figure: blackbodySpectrumFigure({
+              caption:
+                "The CMB is near-perfect black-body radiation peaked in the microwave (~2.7 K), redshifted from the hot early Universe.",
+            }),
             body: "The cosmic microwave background radiation (CMBR) is microwave radiation arriving uniformly from all directions. It is redshifted thermal radiation emitted about 380 000 years after the Big Bang, when atoms first formed and the Universe became transparent. Its near-perfect uniformity, with tiny fluctuations, strongly supports the Big Bang model and seeded galaxy formation.",
           },
           {
             heading: "Evidence for the Big Bang",
+            figure: compareTables(
+              {
+                title: "Expansion of the Universe",
+                columns: ["Evidence", "What it shows"],
+                rows: [
+                  ["Redshift of galaxies", "Space is expanding"],
+                  ["Hubble's law v = H₀d", "Recession velocity ∝ distance"],
+                ],
+              },
+              {
+                title: "Remnants and abundances",
+                columns: ["Evidence", "What it shows"],
+                rows: [
+                  ["Cosmic microwave background", "Hot early Universe cooled and redshifted"],
+                  ["Light element abundances", "Nucleosynthesis in the first minutes"],
+                ],
+              },
+              {
+                caption:
+                  "Three independent lines of evidence support the Big Bang model.",
+              },
+            ),
             body: "Three main lines of evidence: the expansion of the Universe (redshift and Hubble's law), the CMBR, and the observed abundance of light elements such as hydrogen and helium formed in the early Universe.",
           },
         ],
@@ -63,6 +102,16 @@ export const lesson53: Lesson = {
         workedExample: {
           problem:
             "A spectral line normally at 656 nm is observed at 658 nm. Calculate the redshift.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Rest wavelength", "$\\lambda$", "$656\\ \\text{nm}$"],
+              ["Observed wavelength", "$\\lambda + \\Delta\\lambda$", "$658\\ \\text{nm}$"],
+            ],
+            {
+              caption: "$z = \\dfrac{\\Delta\\lambda}{\\lambda}$",
+            },
+          ),
           solution: "Δλ = 2 nm, so z = Δλ/λ = 2/656 ≈ 0.00305.",
         },
       },
@@ -108,6 +157,16 @@ export const lesson53: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A galaxy recedes at 2100 km/s. Taking H₀ = 70 km s⁻¹ Mpc⁻¹, calculate its distance using Hubble's law.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Recession velocity", "$v$", "$2100\\ \\text{km/s}$"],
+              ["Hubble constant", "$H_0$", "$70\\ \\text{km s}^{-1}\\text{Mpc}^{-1}$"],
+            ],
+            {
+              caption: "$v = H_0 d \\Rightarrow d = \\dfrac{v}{H_0}$",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -180,6 +239,16 @@ export const lesson53: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "A spectral line normally at 656 nm is observed at 658 nm from a distant galaxy.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Rest wavelength", "$\\lambda$", "$656\\ \\text{nm}$"],
+              ["Observed wavelength", "$\\lambda + \\Delta\\lambda$", "$658\\ \\text{nm}$"],
+            ],
+            {
+              caption: "$z = \\dfrac{\\Delta\\lambda}{\\lambda}$",
+            },
+          ),
           parts: [
             { label: "a", prompt: "Calculate the redshift z.", marks: 3 },
             {
@@ -284,14 +353,50 @@ export const lesson53: Lesson = {
         sections: [
           {
             heading: "Luminosity and apparent brightness",
+            figure: starFigure({
+              caption:
+                "Luminosity $L$ is the total power radiated; apparent brightness $b = L/(4\\pi d^2)$ falls with the inverse square of distance.",
+            }),
             body: "A star's luminosity L is its total power output in watts. The apparent brightness b at Earth follows the inverse-square law: b = L/(4πd²), where d is the distance. A star twice as far away appears one quarter as bright; ten times further, one hundredth as bright.",
           },
           {
             heading: "The Hertzsprung–Russell diagram",
+            figure: hrDiagram({
+              caption:
+                "H–R diagram: luminosity against surface temperature — position reveals temperature, size and evolutionary stage.",
+            }),
             body: "The H–R diagram plots luminosity (or absolute magnitude) against surface temperature. Most stars lie on the main sequence, where temperature increases with luminosity — these are hydrogen-burning stars like the Sun. Red giants are cool but very luminous; white dwarfs are hot but faint. A star's position reveals its evolutionary stage.",
           },
           {
             heading: "Stellar evolution",
+            figure: processFigure(
+              [
+                {
+                  title: "Nebula",
+                  subtitle: "Gas and dust collapse under gravity",
+                  icon: "droplets",
+                },
+                {
+                  title: "Main sequence",
+                  subtitle: "Core hydrogen fusion — longest phase",
+                  icon: "zap",
+                },
+                {
+                  title: "Red giant",
+                  subtitle: "Hydrogen exhausted; star swells and cools",
+                  icon: "thermometer",
+                },
+                {
+                  title: "Remnant",
+                  subtitle: "White dwarf, neutron star or black hole",
+                  icon: "atom",
+                },
+              ],
+              {
+                caption:
+                  "Low-mass stars shed their envelopes to leave white dwarfs; massive stars end in supernovae.",
+              },
+            ),
             body: "Stars are born in nebulae and spend most of their lives on the main sequence. When core hydrogen is exhausted, a star like the Sun swells into a red giant, then sheds its outer layers to leave a white dwarf. Massive stars (> about 8 solar masses) end in a supernova, leaving a neutron star or, for the most massive, a black hole.",
           },
         ],
@@ -301,6 +406,16 @@ export const lesson53: Lesson = {
         workedExample: {
           problem:
             "A star has luminosity 4.0 × 10²⁶ W and is 10 pc away (1 pc = 3.09 × 10¹⁶ m). Calculate its apparent brightness at Earth.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Luminosity", "$L$", "$4.0 \\times 10^{26}\\ \\text{W}$"],
+              ["Distance", "$d$", "$10\\ \\text{pc} = 3.09 \\times 10^{17}\\ \\text{m}$"],
+            ],
+            {
+              caption: "$b = \\dfrac{L}{4\\pi d^2}$",
+            },
+          ),
           solution:
             "d = 3.09 × 10¹⁷ m; b = 4.0 × 10²⁶/(4π × (3.09 × 10¹⁷)²) = 4.0 × 10²⁶/1.2 × 10³⁶ ≈ 3.3 × 10⁻¹⁰ W/m².",
         },
@@ -345,6 +460,16 @@ export const lesson53: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A star has apparent brightness 2.0 × 10⁻⁸ W/m² at Earth. Calculate its apparent brightness at half its current distance from Earth.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Apparent brightness", "$b$", "$2.0 \\times 10^{-8}\\ \\text{W/m}^2$"],
+              ["New distance", "$d'$", "$d/2$"],
+            ],
+            {
+              caption: "$b = \\dfrac{L}{4\\pi d^2}$ — brightness $\\propto 1/d^2$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -429,6 +554,16 @@ export const lesson53: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "A star has luminosity L = 3.8 × 10²⁶ W and is 1.5 × 10¹¹ m from Earth.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Luminosity", "$L$", "$3.8 \\times 10^{26}\\ \\text{W}$"],
+              ["Distance from Earth", "$d$", "$1.5 \\times 10^{11}\\ \\text{m}$"],
+            ],
+            {
+              caption: "$b = \\dfrac{L}{4\\pi d^2}$",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -529,6 +664,74 @@ export const lesson53: Lesson = {
               "b ≈ 1.3 × 10³ W/m²; main sequence = hydrogen burning; low mass → white dwarf, high mass → supernova remnant",
             commonErrors: [
               "Forgetting to square the distance in b = L/(4πd²).",
+            ],
+          },
+        },
+        {
+          id: "edialphys-u5-astrophysics-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows data for a star observed from Earth. (a) Calculate the apparent brightness of the star at Earth. (b) Calculate the apparent brightness if the same star were observed from twice its current distance.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Luminosity", "$L$", "$2.0 \\times 10^{27}\\ \\text{W}$"],
+              ["Distance", "$d$", "$4.0 \\times 10^{17}\\ \\text{m}$"],
+            ],
+            {
+              caption: "$b = \\dfrac{L}{4\\pi d^2}$; doubling $d$ divides $b$ by 4.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "(a) Brightness at Earth", answer: 9.9e-10, tolerance: 0.1e-10, unit: "W/m²" },
+              { label: "(b) Brightness at 2d", answer: 2.5e-10, tolerance: 0.05e-10, unit: "W/m²" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Apparent brightness",
+                statement: "$b = L/(4\\pi d^2)$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Substitute into $b = L/(4\\pi d^2)$.",
+                working:
+                  "b = \\frac{2.0 \\times 10^{27}}{4\\pi \\times (4.0 \\times 10^{17})^2} = \\frac{2.0 \\times 10^{27}}{2.01 \\times 10^{36}}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Apparent brightness at Earth.",
+                working: "b \\approx 9.9 \\times 10^{-10}\\ \\text{W/m}^2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Doubling the distance divides the brightness by $2^2 = 4$ (inverse-square law).",
+                working: "b' = \\frac{9.9 \\times 10^{-10}}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Apparent brightness at twice the distance.",
+                working: "b' \\approx 2.5 \\times 10^{-10}\\ \\text{W/m}^2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) 9.9 × 10⁻¹⁰ W/m² (b) 2.5 × 10⁻¹⁰ W/m²",
+            commonErrors: [
+              "Halving the brightness instead of dividing by 4.",
             ],
           },
         },

@@ -8,6 +8,7 @@ export const unit6: Unit = {
   code: "6",
   number: 6,
   title: "Analysing Poetry",
-  description: "Analysing Poetry; Analysing Drama; Comparing and Evaluating Texts.",
+  description:
+    "Analysing Poetry; Analysing Drama; Comparing and Evaluating Texts.",
   lessons: [lesson61, lesson62, lesson63],
 };

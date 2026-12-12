@@ -1,0 +1,1630 @@
+
+===== [user] =====
+###
+
+Given that x = 1 is a root of x³ − x² + x − 1 = 0, use synthetic division to find the remaining roots.
+
+x = 1 and x = −1
+
+x = i only
+
+x = 1 + i and x = 1 − i
+
+x = i and x = −i
+
+===== [assistant] =====
+**Correct answer: Option 4 — \(x=i\) and \(x=-i\).**
+
+### Step 1: Apply synthetic division
+
+Given:
+
+\[
+x^3-x^2+x-1=0
+\]
+
+Since \(x=1\) is a root, divide by \(x-1\).
+
+<math block value="\\begin{array}{r|rrrr}1&1&-1&1&-1\\\\ & &1&0&1\\\\ \\hline &1&0&1&0\\end{array}"/>
+
+The quotient is:
+
+\[
+x^2+1=0
+\]
+
+### Step 2: Find the remaining roots
+
+\[
+x^2=-1
+\]
+
+Taking square roots:
+
+\[
+x=\pm\sqrt{-1}
+\]
+
+\[
+\boxed{x=i,\quad x=-i}
+\]
+
+<badge color="success">Correct option: 4</badge>
+
+===== [user] =====
+###
+
+A nonzero remainder in synthetic division confirms that the tested value is a root.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: False</badge>
+
+A **zero remainder** in synthetic division confirms that the tested value is a root.
+
+A **nonzero remainder** means the tested value is NOT a root.
+
+This follows from the Remainder Theorem:
+
+\[
+f(a)=\text{remainder}
+\]
+
+===== [user] =====
+###
+
+How many roots does a degree-5 polynomial have, counting complex roots and multiplicity?
+
+4
+
+5
+
+It depends on the polynomial
+
+10
+
+===== [assistant] =====
+<badge color="success">Correct answer: 5</badge>
+
+According to the **Fundamental Theorem of Algebra**, a polynomial of degree \(n\) has exactly \(n\) complex roots, counting multiplicities.
+
+Therefore, a degree-5 polynomial has:
+
+\[
+\boxed{5\text{ complex roots}}
+\]
+
+These may include real roots, non-real complex roots, and repeated roots.
+
+===== [user] =====
+###
+
+Which number system is needed to solve 4x = 3?
+
+Rational numbers
+
+Real numbers
+
+Integers
+
+Complex numbers
+
+===== [assistant] =====
+<badge color="success">Correct answer: Rational numbers</badge>
+
+Given:
+
+\[
+4x=3
+\]
+
+Divide both sides by 4:
+
+\[
+x=\frac{3}{4}
+\]
+
+Since \(\frac{3}{4}\) is a ratio of two integers, it is a **rational number** (\(\mathbb Q\)).
+
+**Answer: Option 1 — Rational numbers.**
+
+===== [user] =====
+###
+
+A polynomial with real coefficients can have exactly one complex root, with the rest of its roots real.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: False</badge>
+
+For a polynomial with real coefficients, non-real complex roots always occur in **conjugate pairs**.
+
+If \(a+bi\) is a root, then \(a-bi\) must also be a root.
+
+Therefore, a polynomial cannot have exactly one non-real complex root.
+
+===== [user] =====
+###
+
+Multiplying a complex number by its conjugate always gives a real number.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+A complex number multiplied by its conjugate always gives a real, non-negative number.
+
+For example:
+
+\[
+z=3+2i
+\]
+
+Its conjugate is:
+
+\[
+\bar z=3-2i
+\]
+
+Multiplying:
+
+\[
+(3+2i)(3-2i)
+\]
+
+\[
+=9-6i+6i-4i^2
+\]
+
+Since \(i^2=-1\):
+
+\[
+=9+4=\boxed{13}
+\]
+
+**General rule:**
+
+\[
+\boxed{z\bar z=a^2+b^2\geq 0}
+\]
+
+===== [user] =====
+**Find the modulus of 6 + 8i.**
+
+===== [assistant] =====
+To find the modulus of \(6+8i\), use:
+
+\[
+|z|=\sqrt{a^2+b^2}
+\]
+
+Given:
+
+\[
+z=6+8i
+\]
+
+Therefore, \(a=6\) and \(b=8\).
+
+Substitute:
+
+\[
+|z|=\sqrt{6^2+8^2}
+\]
+
+\[
+=\sqrt{36+64}
+\]
+
+\[
+=\sqrt{100}
+\]
+
+\[
+\boxed{|z|=10}
+\]
+
+**Answer: 10**
+
+===== [user] =====
+**Simplify (1 + i) / (1 − i).**
+
+===== [assistant] =====
+To simplify:
+
+\[
+\frac{1+i}{1-i}
+\]
+
+### Step 1: Multiply by the conjugate of the denominator
+
+The conjugate of \(1-i\) is \(1+i\).
+
+\[
+=\frac{1+i}{1-i}\times\frac{1+i}{1+i}
+\]
+
+### Step 2: Expand the numerator and denominator
+
+\[
+=\frac{(1+i)^2}{(1-i)(1+i)}
+\]
+
+Numerator:
+
+\[
+(1+i)^2=1+2i+i^2
+\]
+
+Since \(i^2=-1\):
+
+\[
+=1+2i-1=2i
+\]
+
+Denominator:
+
+\[
+(1-i)(1+i)=1-i^2=2
+\]
+
+### Step 3: Simplify
+
+\[
+=\frac{2i}{2}
+\]
+
+\[
+\boxed{i}
+\]
+
+**Final answer: \(i\)**
+
+===== [user] =====
+###
+
+Solve x³ − 4x² + 9x − 36 = 0 by factoring.
+
+x = 4, x = 9i, x = −9i
+
+x = 4, x = 3i, x = −3i
+
+x = −4, x = 3i, x = −3i
+
+x = 4, x = 3, x = −3
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2</badge>
+
+\[
+\boxed{x=4,\quad x=3i,\quad x=-3i}
+\]
+
+### Step 1: Factor by grouping
+
+Given:
+
+\[
+x^3-4x^2+9x-36=0
+\]
+
+Group the terms:
+
+\[
+(x^3-4x^2)+(9x-36)=0
+\]
+
+Factor each group:
+
+\[
+x^2(x-4)+9(x-4)=0
+\]
+
+### Step 2: Factor out the common factor
+
+\[
+(x-4)(x^2+9)=0
+\]
+
+### Step 3: Solve each factor
+
+First factor:
+
+\[
+x-4=0
+\]
+
+\[
+x=4
+\]
+
+Second factor:
+
+\[
+x^2+9=0
+\]
+
+\[
+x^2=-9
+\]
+
+\[
+x=\pm\sqrt{-9}
+\]
+
+\[
+x=\pm3i
+\]
+
+### Final answer
+
+\[
+\boxed{x=4,\quad x=3i,\quad x=-3i}
+\]
+
+**Key concept:** When a quadratic factor has a negative discriminant, its roots are complex conjugates.
+
+===== [user] =====
+###
+
+Multiplying any matrix by the identity matrix leaves it unchanged, when the dimensions are compatible.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+The **identity matrix** acts like the number 1 in matrix multiplication.
+
+For any compatible matrix \(A\):
+
+\[
+AI=A \quad \text{and} \quad IA=A
+\]
+
+For example:
+
+\[
+A=\begin{pmatrix}2&3\\4&5\end{pmatrix},
+\quad
+I=\begin{pmatrix}1&0\\0&1\end{pmatrix}
+\]
+
+Then:
+
+\[
+AI=
+\begin{pmatrix}2&3\\4&5\end{pmatrix}
+=A
+\]
+
+**Remember:** Matrix multiplication requires compatible dimensions, and the identity matrix must have the appropriate order.
+
+===== [user] =====
+###### 1
+
+###
+
+Can a 3×2 matrix be multiplied by a 4×2 matrix?
+
+Yes, resulting in a 3×2 matrix
+
+No
+
+Yes, resulting in a 4×2 matrix
+
+Yes, resulting in a 3×4 matrix
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2 — No</badge>
+
+### Explanation
+
+For matrix multiplication to be possible:
+
+\[
+(m\times n)(p\times q)
+\]
+
+The **number of columns in the first matrix must equal the number of rows in the second matrix**.
+
+Given:
+
+\[
+(3\times2)(4\times2)
+\]
+
+- First matrix: 2 columns.
+- Second matrix: 4 rows.
+
+Since:
+
+\[
+2\neq4
+\]
+
+The multiplication is **not defined**.
+
+**Remember:** The inner dimensions must match, while the outer dimensions determine the resulting matrix order.
+
+===== [user] =====
+###
+
+Given C = [[1, −3], [4, 2]], find 3C.
+
+[[4, 0], [7, 5]]
+
+[[1, −3], [4, 2]]
+
+[[3, −9], [12, 6]]
+
+[[3, −9], [12, 5]]
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 3</badge>
+
+Given:
+
+\[
+C=\begin{pmatrix}1&-3\\4&2\end{pmatrix}
+\]
+
+To find \(3C\), multiply every element by 3.
+
+\[
+3C=3\begin{pmatrix}1&-3\\4&2\end{pmatrix}
+\]
+
+\[
+=\begin{pmatrix}
+3(1)&3(-3)\\
+3(4)&3(2)
+\end{pmatrix}
+\]
+
+Therefore:
+
+\[
+\boxed{3C=\begin{pmatrix}3&-9\\12&6\end{pmatrix}}
+\]
+
+**Answer: Option 3.**
+
+Remember: Scalar multiplication applies to every element of the matrix.
+
+===== [user] =====
+###
+
+A company's cost is C(x) = 0.5x² + 10x + 200, and its revenue is R(x) = 50x. Which value is closer to the lower break-even point?
+
+74.64
+
+5.36
+
+40
+
+80
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2 — 5.36</badge>
+
+### Step 1: Find the break-even condition
+
+At break-even:
+
+\[
+R(x)=C(x)
+\]
+
+Therefore:
+
+\[
+50x=0.5x^2+10x+200
+\]
+
+### Step 2: Rearrange into a quadratic equation
+
+\[
+0.5x^2-40x+200=0
+\]
+
+Multiply by 2:
+
+\[
+x^2-80x+400=0
+\]
+
+### Step 3: Apply the quadratic formula
+
+\[
+x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}
+\]
+
+Where \(a=1,\ b=-80,\ c=400\).
+
+\[
+x=\frac{80\pm\sqrt{6400-1600}}{2}
+\]
+
+\[
+x=\frac{80\pm\sqrt{4800}}{2}
+\]
+
+\[
+x=\frac{80\pm69.28}{2}
+\]
+
+### Step 4: Find the two break-even points
+
+\[
+x_1=\frac{80-69.28}{2}=5.36
+\]
+
+\[
+x_2=\frac{80+69.28}{2}=74.64
+\]
+
+<badge color="success">Lower break-even point: 5.36</badge>
+
+**Answer: Option 2.**
+
+
+
+===== [user] =====
+###
+
+The identity matrix has 1s everywhere and 0s on the main diagonal.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">Correct answer: False</badge>
+
+The identity matrix has **1s on the main diagonal** and **0s everywhere else**.
+
+For example:
+
+\[
+I_3=
+\begin{pmatrix}
+1&0&0\\
+0&1&0\\
+0&0&1
+\end{pmatrix}
+\]
+
+Remember: The main diagonal runs from the top-left corner to the bottom-right corner.
+
+===== [user] =====
+###
+
+Given inputs x = [2, 3] and weights W = [[1, 4], [2, −1]], find xW.
+
+[8, 5]
+
+[5, 8]
+
+[2, 3]
+
+[10, 5]
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 1 — [8, 5]</badge>
+
+### Step 1: Write the matrices
+
+\[
+x=[2\quad 3]
+\]
+
+\[
+W=\begin{pmatrix}1&4\\2&-1\end{pmatrix}
+\]
+
+### Step 2: Multiply the row matrix by the matrix
+
+\[
+xW=
+[2\quad3]
+\begin{pmatrix}1&4\\2&-1\end{pmatrix}
+\]
+
+Multiply corresponding elements and add:
+
+First column:
+
+\[
+(2\times1)+(3\times2)=2+6=8
+\]
+
+Second column:
+
+\[
+(2\times4)+(3\times-1)=8-3=5
+\]
+
+### Final answer
+
+\[
+\boxed{xW=[8\quad5]}
+\]
+
+**Answer: Option 1 — [8, 5].**
+
+Remember: Row-by-matrix multiplication uses the dot product of the row vector with each column of the matrix.
+
+===== [user] =====
+accessibility_new
+
+# Module 5 Quiz: Systems of Equations, Inequalities & Matrices
+
+###### Algebra 2 EHS A
+
+###### Question 7
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Match each term to its definition.
+
+**Drag the correct answers infront of the prompts to match the following**
+
+Prompts
+
+Answers
+
+Entry
+
+a matrix's size, written as rows × columns
+
+svg
+
+Dimensions
+
+a rectangular arrangement of numbers organized into rows and columns
+
+svg
+
+Matrix
+
+a single regular number, not a matrix
+
+svg
+
+Scalar
+
+a single number inside a matrix
+
+svg
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 55m 41s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+**5**
+
+svg
+
+**6**
+
+svg
+
+**7**
+
+svg
+
+**8**
+
+**9**
+
+**10**
+
+**11**
+
+**12**
+
+**13**
+
+svg
+
+**14**
+
+**15**
+
+**svg**
+
+===== [assistant] =====
+Match the terms as follows:
+
+| Definition | Correct term |
+|---|---|
+| A matrix's size, written as rows × columns | **Dimensions** |
+| A rectangular arrangement of numbers organized into rows and columns | **Matrix** |
+| A single regular number, not a matrix | **Scalar** |
+| A single number inside a matrix | **Entry** |
+
+**Final matching order:**
+
+1. Dimensions
+2. Matrix
+3. Scalar
+4. Entry
+
+===== [user] =====
+###
+
+Solve the system y = x² + 1 and y = x + 3. Which point is a solution?
+
+(2, 3)
+
+(−1, −2)
+
+(2, 5)
+
+(1, 4)
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 3 — (2, 5)</badge>
+
+### Step 1: Set the equations equal
+
+\[
+x^2+1=x+3
+\]
+
+### Step 2: Rearrange
+
+\[
+x^2-x-2=0
+\]
+
+Factorise:
+
+\[
+(x-2)(x+1)=0
+\]
+
+Therefore:
+
+\[
+x=2 \quad \text{or}\quad x=-1
+\]
+
+### Step 3: Find the corresponding y-values
+
+When \(x=2\):
+
+\[
+y=2^2+1=5
+\]
+
+So the point is:
+
+\[
+(2,5)
+\]
+
+When \(x=-1\):
+
+\[
+y=(-1)^2+1=2
+\]
+
+So the other point is:
+
+\[
+(-1,2)
+\]
+
+### Final answer
+
+\[
+\boxed{(2,5)}
+\]
+
+**Option 3.**
+
+There are actually two intersection points, but only one appears among the choices.
+
+===== [user] =====
+###
+
+Two parabolas of the form y = ax² + bx + c, as covered in this module, can never have more than 2 solutions.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+### Explanation
+
+To find the intersection points of two parabolas, set their equations equal:
+
+\[
+a_1x^2+b_1x+c_1=a_2x^2+b_2x+c_2
+\]
+
+Rearranging gives a quadratic equation:
+
+\[
+Ax^2+Bx+C=0
+\]
+
+A quadratic equation can have at most **2 real solutions**.
+
+Therefore, two parabolas can intersect at:
+- 0 points (no intersection).
+- 1 point (one intersection).
+- 2 points (two intersections).
+
+Hence, they can never have more than **2 real intersection points**.
+
+===== [user] =====
+###
+
+For matrix M = [[3, 7], [1, −2], [0, 5]], what are its dimensions?
+
+2×3
+
+6×1
+
+3×3
+
+3×2
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 4 — 3 × 2</badge>
+
+Given:
+
+\[
+M=\begin{pmatrix}
+3&7\\
+1&-2\\
+0&5
+\end{pmatrix}
+\]
+
+Count the rows and columns:
+
+- **Rows:** 3
+- **Columns:** 2
+
+Therefore:
+
+\[
+\boxed{3\times2}
+\]
+
+**Remember:** Matrix dimensions are always written as **Rows × Columns**.
+
+===== [user] =====
+###
+
+A neural network layer has inputs x = [1, 2] and weights W = [[1, 0], [0, 1]] (the identity matrix). What is xW?
+
+[2, 1]
+
+[1, 1]
+
+[0, 0]
+
+[1, 2]
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 4 — [1, 2]</badge>
+
+### Step 1: Write the matrices
+
+\[
+x=[1\quad2]
+\]
+
+\[
+W=\begin{pmatrix}1&0\\0&1\end{pmatrix}
+\]
+
+### Step 2: Multiply
+
+\[
+xW=
+[1\quad2]
+\begin{pmatrix}1&0\\0&1\end{pmatrix}
+\]
+
+First column:
+
+\[
+(1\times1)+(2\times0)=1
+\]
+
+Second column:
+
+\[
+(1\times0)+(2\times1)=2
+\]
+
+### Final answer
+
+\[
+\boxed{xW=[1\quad2]}
+\]
+
+**Key concept:** Multiplying a vector by an identity matrix leaves the vector unchanged.
+
+===== [user] =====
+**Drag the correct answers infront of the prompts to match the following**
+Prompts
+Answers
+Line and parabola overlap completely
+0 solutions
+svg
+Line crosses the parabola twice
+1 solution
+svg
+Line misses the parabola entirely
+2 solutions
+svg
+Line is tangent to the parabola
+infinitely many solutions
+
+===== [assistant] =====
+Correct matching:
+
+| Prompt | Correct answer |
+|---|---|
+| Line and parabola overlap completely | **Infinitely many solutions** |
+| Line crosses the parabola twice | **2 solutions** |
+| Line misses the parabola entirely | **0 solutions** |
+| Line is tangent to the parabola | **1 solution** |
+
+**Remember:**
+- No intersection = 0 solutions.
+- Touches once = 1 solution.
+- Crosses twice = 2 solutions.
+- Overlap completely = infinitely many solutions.
+
+===== [user] =====
+###
+
+Solve the system y = x² − 4 and y = 0.
+
+x = 2 and x = −2
+
+x = 2 only
+
+No solution
+
+x = 4 and x = −4
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 1 — \(x=2\) and \(x=-2\)</badge>
+
+### Step 1: Set the equations equal
+
+\[
+x^2-4=0
+\]
+
+### Step 2: Solve
+
+\[
+x^2=4
+\]
+
+\[
+x=\pm\sqrt{4}
+\]
+
+\[
+\boxed{x=2\quad\text{or}\quad x=-2}
+\]
+
+### Step 3: Find the intersection points
+
+Since \(y=0\), the solutions are:
+
+\[
+\boxed{(2,0)\text{ and }(-2,0)}
+\]
+
+**Answer: Option 1.**
+
+===== [user] =====
+###
+
+Given A = [[2, 4], [−1, 3]] and B = [[5, −2], [0, 6]], find A + B.
+
+[[7, −6], [−1, 9]]
+
+[[7, 2], [1, 9]]
+
+[[7, 2], [−1, 9]]
+
+[[−3, 6], [−1, −3]]
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 3</badge>
+
+### Step 1: Write the matrices
+
+\[
+A=\begin{pmatrix}2&4\\-1&3\end{pmatrix}
+\]
+
+\[
+B=\begin{pmatrix}5&-2\\0&6\end{pmatrix}
+\]
+
+### Step 2: Add corresponding elements
+
+\[
+A+B=
+\begin{pmatrix}
+2+5&4+(-2)\\
+-1+0&3+6
+\end{pmatrix}
+\]
+
+### Step 3: Simplify
+
+\[
+\boxed{
+A+B=
+\begin{pmatrix}
+7&2\\
+-1&9
+\end{pmatrix}
+}
+\]
+
+**Answer: Option 3.**
+
+Remember: Matrix addition involves adding corresponding elements. The matrices must have the same dimensions.
+
+===== [user] =====
+**An employee contributes $2,500/year, and the employer matches 100% ($2,500/year), for a total of $5,000/year. Using 5% annual growth over 10 years, how much extra does the match add, compared to contributing alone?**
+
+===== [assistant] =====
+The employer match adds approximately **$31,445.67** over 10 years, assuming contributions are made at the end of each year and growth compounds annually.
+
+### Step 1: Future value formula
+
+\[
+FV=P\left(\frac{(1+r)^n-1}{r}\right)
+\]
+
+Where:
+- \(P=\$2,500\) annual contribution
+- \(r=0.05\) annual growth
+- \(n=10\) years
+
+### Step 2: Calculate employee contributions alone
+
+\[
+FV=2500\left(\frac{(1.05)^{10}-1}{0.05}\right)
+\]
+
+\[
+FV=2500(12.57789)
+\]
+
+\[
+FV=\$31,444.73
+\]
+
+### Step 3: Calculate employer match
+
+Since the employer matches 100%, they contribute another $2,500 annually.
+
+\[
+FV_{\text{match}}=\$31,444.73
+\]
+
+### Step 4: Calculate total retirement savings
+
+\[
+FV_{\text{total}}=31,444.73+31,444.73
+\]
+
+\[
+=\$62,889.46
+\]
+
+<box border radius="lg" padding={3} gap={3}>
+  **10-year comparison**
+  <row justify="between">
+    <text color="secondary" size="sm">Employee contributions alone</text>
+    **$31,444.73**
+  </row>
+  <row justify="between">
+    <text color="secondary" size="sm">Employer match adds</text>
+    <title color="success" size="xl" tabularNums={true}>+$31,444.73</title>
+  </row>
+  <divider color="default"/>
+  <row justify="between">
+    **Total retirement savings**
+    <title size="2xl" color="success" tabularNums={true}>$62,889.46</title>
+  </row>
+</box>
+
+**Conclusion:** The employer match effectively doubles the annual contributions and adds approximately **$31,445** in retirement savings after 10 years, including investment growth.
+
+===== [user] =====
+###
+
+In the formula A = P(1 + r/n)^(nt), n represents the number of years.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: False</badge>
+
+In the compound interest formula:
+
+\[
+A=P\left(1+\frac{r}{n}\right)^{nt}
+\]
+
+\(n\) represents the **number of compounding periods per year**, not the number of years.
+
+- \(A\) = Final amount
+- \(P\) = Principal
+- \(r\) = Annual interest rate
+- \(n\) = Compounding frequency per year
+- \(t\) = Time in years
+
+**Answer: False.**
+
+===== [user] =====
+**An investor withdraws $5,000 early, triggering a 10% penalty plus 24% income tax. Find the total cost and the net amount received.**
+
+===== [assistant] =====
+Given:
+
+- Withdrawal amount = $5,000
+- Early withdrawal penalty = 10%
+- Income tax = 24%
+
+Assuming both charges are calculated on the full withdrawal amount:
+
+### Step 1: Calculate the penalty
+
+\[
+5000\times 0.10=\$500
+\]
+
+### Step 2: Calculate income tax
+
+\[
+5000\times 0.24=\$1,200
+\]
+
+### Step 3: Calculate total cost
+
+\[
+500+1200=\boxed{\$1,700}
+\]
+
+### Step 4: Calculate net amount received
+
+\[
+5000-1700=\boxed{\$3,300}
+\]
+
+<box border radius="lg" padding={3} gap={2}>
+  **Final answers**
+  <row justify="between">
+    Penalty
+
+    **$500**
+  </row>
+  <row justify="between">
+    Income tax
+
+    **$1,200**
+  </row>
+  <divider color="default"/>
+  <row justify="between">
+    **Total cost**
+
+    <title color="danger" size="xl">$1,700</title>
+  </row>
+  <row justify="between">
+    **Net amount received**
+
+    <title color="success" size="2xl">$3,300</title>
+  </row>
+</box>
+
+**Answer:** Total cost = **$1,700**; net amount received = **$3,300**.
+
+===== [user] =====
+###
+
+An investor expects to be in a higher tax bracket in retirement than they are now. Which account type tends to come out ahead?
+
+Roth
+
+Traditional
+
+Neither — employer match matters more
+
+They're always equal regardless of tax rate changes
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 1 — Roth</badge>
+
+### Explanation
+
+A **Roth account** generally comes out ahead when an investor expects to be in a higher tax bracket during retirement.
+
+- **Roth:** Contributions are made with after-tax income. Qualified withdrawals in retirement are tax-free.
+- **Traditional:** Contributions may be tax-deductible now, but withdrawals are generally taxed as ordinary income in retirement.
+
+Since the investor expects higher taxes in retirement, paying taxes now through a Roth account can be more advantageous.
+
+**Key principle:**
+- Higher tax rate now → Traditional may be better.
+- Higher tax rate in retirement → Roth may be better.
+
+===== [user] =====
+###
+
+Starting 5 years earlier with smaller contributions can outperform starting later with larger ones.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+Starting earlier allows investments more time to benefit from **compound growth**.
+
+Even smaller contributions can accumulate significantly over time because interest earns additional interest.
+
+**Key principle:** Time in the market is a powerful advantage in long-term investing.
+
+===== [user] =====
+**$1,000 grows to $1,200 in 5 years, compounded annually. Find the approximate annual interest rate.**
+
+===== [assistant] =====
+Given:
+
+- Principal (\(P\)) = $1,000
+- Future value (\(A\)) = $1,200
+- Time (\(t\)) = 5 years
+- Annual interest rate (\(r\)) = ?
+
+### Step 1: Apply the compound interest formula
+
+\[
+A=P(1+r)^t
+\]
+
+### Step 2: Substitute the values
+
+\[
+1200=1000(1+r)^5
+\]
+
+Divide by 1,000:
+
+\[
+1.2=(1+r)^5
+\]
+
+### Step 3: Take the fifth root
+
+\[
+1+r=\sqrt[5]{1.2}
+\]
+
+\[
+1+r\approx1.03714
+\]
+
+\[
+r=1.03714-1
+\]
+
+\[
+r\approx0.03714
+\]
+
+### Final answer
+
+<badge color="success">3.71% per year</badge>
+
+\[
+\boxed{r\approx3.71\%}
+\]
+
+===== [user] =====
+accessibility_new
+
+# Module 6 Quiz: Financial Literacy — Interest, Loans & Retirement
+
+###### Algebra 2 EHS B
+
+###### Question 7
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Match each account type to its tax treatment.
+
+**Drag the correct answers infront of the prompts to match the following**
+
+Prompts
+
+Answers
+
+Taxable brokerage
+
+pre-tax contributions now, taxed as ordinary income at withdrawal
+
+svg
+
+Traditional
+
+pre-tax contributions, tax-free growth, and tax-free withdrawals for qualified medical expenses
+
+svg
+
+Health Savings Account (HSA)
+
+contributions are made with after-tax money, and investment gains may be taxed
+
+svg
+
+Roth
+
+after-tax contributions now, tax-free growth and withdrawal
+
+svg
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 55m 27s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+**5**
+
+svg
+
+**6**
+
+svg
+
+**7**
+
+svg
+
+**8**
+
+**9**
+
+**10**
+
+**11**
+
+**12**
+
+svg
+
+**13**
+
+**14**
+
+svg
+
+**15**
+
+**svg**
+
+===== [assistant] =====
+Correct matching:
+
+| Account type | Correct tax treatment |
+|---|---|
+| **Taxable brokerage** | Contributions are made with after-tax money, and investment gains may be taxed |
+| **Traditional** | Pre-tax contributions now, taxed as ordinary income at withdrawal |
+| **Health Savings Account (HSA)** | Pre-tax contributions, tax-free growth, and tax-free withdrawals for qualified medical expenses |
+| **Roth** | After-tax contributions now, tax-free growth and withdrawal |
+
+**Final matching order:**
+
+1. Taxable brokerage → Option 3
+2. Traditional → Option 1
+3. HSA → Option 2
+4. Roth → Option 4
+
+===== [user] =====
+###
+
+For the same principal, rate, and time, which compounding frequency produces the largest final amount?
+
+Annually
+
+It depends on the principal
+
+Monthly
+
+They're all the same
+
+===== [assistant] =====
+<badge color="success">Correct answer: Monthly</badge>
+
+### Explanation
+
+For the same principal, annual interest rate, and investment period, **more frequent compounding produces a larger final amount**.
+
+- Annually: Interest compounds once per year.
+- Monthly: Interest compounds 12 times per year.
+
+Monthly compounding allows interest to earn additional interest more frequently.
+
+**Answer: Option 3 — Monthly.**
+
+===== [user] =====
+###
+
+If the interest rate on a loan increases but the monthly payment stays exactly the same, what happens to the payoff time?
+
+It's impossible to tell
+
+It stays the same
+
+It decreases
+
+It increases
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 4 — It increases</badge>
+
+### Explanation
+
+When the loan interest rate increases:
+
+- More of each monthly payment goes toward paying interest.
+- Less of the payment goes toward reducing the principal.
+- The loan balance decreases more slowly.
+
+Therefore, with the same monthly payment, **it takes longer to pay off the loan**.
+
+**Answer: It increases.**
+
+===== [user] =====
+###
+
+A higher monthly payment shortens a loan's payoff time and reduces its total interest paid.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+### Explanation
+
+A higher monthly loan payment:
+
+1. Reduces the outstanding principal faster.
+2. Decreases the interest accumulated over time.
+3. Shortens the total repayment period.
+4. Reduces the total interest paid.
+
+**Key principle:** Paying more toward your loan principal generally saves money on interest and helps you become debt-free sooner.
+
+===== [user] =====
+###
+
+$3,000 is invested at 4% annual interest, compounded annually, for 8 years. Find the final amount.
+
+$4,105.71
+
+$4,320.00
+
+$3,960.00
+
+$3,000.96
+
+===== [assistant] =====
+<badge color="success">Correct answer: $4,105.71</badge>
+
+Use the compound interest formula:
+
+\[
+A=P(1+r)^t
+\]
+
+Substitute:
+
+\[
+A=3000(1+0.04)^8
+\]
+
+\[
+A=3000(1.04)^8
+\]
+
+\[
+A=3000(1.368569)
+\]
+
+\[
+\boxed{A=\$4,105.71}
+\]

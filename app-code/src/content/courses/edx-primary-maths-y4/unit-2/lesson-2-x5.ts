@@ -309,6 +309,73 @@ export const exam25: Lesson = {
             finalAnswer: "30",
           },
         },
+        {
+          id: "edpm4-u2-x5-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar is split into 8 equal parts and 6 parts are shaded. What fraction of the bar is shaded in its simplest form?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.6, 8.6], y: [-0.8, 2.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [8, 0],
+                  [8, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "none",
+              },
+              ...[1, 2, 3, 4, 5, 6, 7].map((i) => ({
+                t: "segment" as const,
+                from: [i, 0] as [number, number],
+                to: [i, 1.4] as [number, number],
+              })),
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [6, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "url(#g-amber)",
+              },
+            ],
+            caption: "Six of eight equal parts are shaded.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/2" },
+              { id: "b", text: "3/4" },
+              { id: "c", text: "5/8" },
+              { id: "d", text: "2/3" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Equivalent fractions",
+                statement: "6/8 = 3/4 — three quarters of the bar is shaded.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "6/8 simplifies to 3/4.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 3/4.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(b)** 3/4",
+            commonErrors: ["Answering 6/8 — not the simplest form."],
+          },
+        },
       ],
     },
   ],

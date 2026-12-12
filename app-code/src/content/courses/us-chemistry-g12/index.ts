@@ -9,7 +9,8 @@ export const usChemistryG12: Course = {
   shortTitle: "Chemistry G12",
   grade: "Grade 12",
   framework: "Next Generation Science Standards (NGSS)",
-  description: "Explore atomic structure, chemical bonding, reactions and kinetics, and equilibrium and acids/bases.",
+  description:
+    "Explore atomic structure, chemical bonding, reactions and kinetics, and equilibrium and acids/bases.",
   units: [unit1, unit2, unit3],
   us: { subject: "chemistry", grade: 12 },
 };

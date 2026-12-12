@@ -10,7 +10,8 @@ export const apStudioArt: Course = {
   shortTitle: "AP Studio Art",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Portfolio-based art course — sustained investigation, 2D/3D design, drawing, and critical reflection for college credit.",
+  description:
+    "Portfolio-based art course — sustained investigation, 2D/3D design, drawing, and critical reflection for college credit.",
   units: [unit1, unit2, unit3, unit4],
   ap: { exam: "studio-art" },
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure } from "../figures.ts";
 
 export const exam42: Lesson = {
   id: "edpm1-u4-exam2",
@@ -346,6 +347,86 @@ export const exam42: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u4-x2-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What time does the clock show?",
+          figure: clockFigure(6, 30, {
+            caption: "The minute hand points to 6.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Half past 6" },
+              { id: "b", text: "6 o'clock" },
+              { id: "c", text: "Quarter to 7" },
+              { id: "d", text: "6:15" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Time",
+                statement: "Minute hand on 6 = half past.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The minute hand points to 6 (30 minutes) and the hour hand is between 6 and 7: half past 6.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Half past 6",
+          },
+        },
+        {
+          id: "edpm1-u4-x2-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The pictogram shows favourite animals. The key says 1 picture = 2 children. How many children chose Dogs?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite animals",
+                columns: ["Animal", "Pictures"],
+                rows: [
+                  ["Cats", "5"],
+                  ["Dogs", "4"],
+                  ["Birds", "2"],
+                ],
+              },
+            ],
+            caption: "Key: 1 picture = 2 children.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Children choosing dogs", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Pictogram key",
+                statement: "Dogs have 4 pictures; 4 × 2 = 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Find Dogs (4 pictures) and multiply by the key: 4 × 2 = 8.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "8 children",
           },
         },
       ],

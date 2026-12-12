@@ -33,11 +33,263 @@ export const lesson64: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Compare", statement: "Measure each -> more=longer, fewer=shorter, equal=same." },
+          {
+            name: "Compare",
+            statement:
+              "Measure each -> more=longer, fewer=shorter, equal=same.",
+          },
         ],
         workedExample: {
-          problem: "Rope A is 9 units long, Rope B is 7 units long, Rope C is 9 units long. Order them shortest to longest.",
-          solution: "**B (7), A (9), C (9)** — B shortest, A and C tied longest.",
+          problem:
+            "Rope A is 9 units long, Rope B is 7 units long, Rope C is 9 units long. Order them shortest to longest.",
+          solution:
+            "**B (7), A (9), C (9)** — B shortest, A and C tied longest.",
+          figure: {
+            kind: "labeled",
+            view: { width: 424, height: 202 },
+            shapes: [
+              {
+                t: "rect",
+                x: 110,
+                y: 40,
+                w: 270,
+                h: 22,
+                rx: 4,
+                fill: "#e05252",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 40,
+                x2: 140,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 40,
+                x2: 170,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 40,
+                x2: 200,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 230,
+                y1: 40,
+                x2: 230,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 40,
+                x2: 260,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 290,
+                y1: 40,
+                x2: 290,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 320,
+                y1: 40,
+                x2: 320,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 350,
+                y1: 40,
+                x2: 350,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 110,
+                y: 86,
+                w: 210,
+                h: 22,
+                rx: 4,
+                fill: "#3e7cb1",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 86,
+                x2: 140,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 86,
+                x2: 170,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 86,
+                x2: 200,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 230,
+                y1: 86,
+                x2: 230,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 86,
+                x2: 260,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 290,
+                y1: 86,
+                x2: 290,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 110,
+                y: 132,
+                w: 270,
+                h: 22,
+                rx: 4,
+                fill: "#4c9a5f",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 132,
+                x2: 140,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 132,
+                x2: 170,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 132,
+                x2: 200,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 230,
+                y1: 132,
+                x2: 230,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 132,
+                x2: 260,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 290,
+                y1: 132,
+                x2: 290,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 320,
+                y1: 132,
+                x2: 320,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 350,
+                y1: 132,
+                x2: 350,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "A", at: [98, 52], anchor: "end" },
+              { text: "9", at: [390, 52], anchor: "start" },
+              { text: "B", at: [98, 98], anchor: "end" },
+              { text: "7", at: [330, 98], anchor: "start" },
+              { text: "C", at: [98, 144], anchor: "end" },
+              { text: "9", at: [390, 144], anchor: "start" },
+            ],
+            caption: "Rope lengths",
+          },
         },
       },
       questions: [
@@ -47,47 +299,45 @@ export const lesson64: Lesson = {
           totalMarks: 1,
           stem: "Object A is 8 units long, Object B is 5 units long. Which is longer?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "A"
-                    },
-                    {
-                              "id": "b",
-                              "text": "B"
-                    },
-                    {
-                              "id": "c",
-                              "text": "Same"
-                    },
-                    {
-                              "id": "d",
-                              "text": "Cannot tell"
-                    }
-          ],
-          "correctChoiceId": "a"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "A",
+              },
+              {
+                id: "b",
+                text: "B",
+              },
+              {
+                id: "c",
+                text: "Same",
+              },
+              {
+                id: "d",
+                text: "Cannot tell",
+              },
+            ],
+            correctChoiceId: "a",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "8 > 5, so A is longer."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "8 > 5, so A is longer.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**A**",
-          "commonErrors": [
-                    "Compares wrong."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "8 > 5, so A is longer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "8 > 5, so A is longer.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**A**",
+            commonErrors: ["Compares wrong."],
+          },
         },
         {
           id: "m1-u6-compare-lengths-q2",
@@ -95,34 +345,32 @@ export const lesson64: Lesson = {
           totalMarks: 1,
           stem: "A is 12 units, B is 9 units. How many units longer is A?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Difference",
-                              "answer": 3
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Difference",
+                answer: 3,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "$12 - 9 = 3$."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "$12 - 9 = 3$.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(3)**",
-          "commonErrors": [
-                    "Adds instead."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "$12 - 9 = 3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$12 - 9 = 3$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(3)**",
+            commonErrors: ["Adds instead."],
+          },
         },
         {
           id: "m1-u6-compare-lengths-q3",
@@ -130,51 +378,37 @@ export const lesson64: Lesson = {
           totalMarks: 1,
           stem: "Measure three objects. Order them from shortest to longest and explain how you know.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "method",
-                                                  "Compare lengths",
-                                                  "Measure + order."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "method",
-                                                  "Compare lengths",
-                                                  "Measure + order."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Measures all three.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Orders correctly + explains.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Short=4, Medium=7, Long=10 units'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [["method", "Compare lengths", "Measure + order."]],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [["method", "Compare lengths", "Measure + order."]],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Measures all three.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Orders correctly + explains.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            commonErrors: ["**e.g., 'Short=4, Medium=7, Long=10 units'**"],
+          },
         },
         {
           id: "m1-u6-compare-lengths-q4",
@@ -182,47 +416,45 @@ export const lesson64: Lesson = {
           totalMarks: 1,
           stem: "To compare lengths, you should...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "guess"
-                    },
-                    {
-                              "id": "b",
-                              "text": "measure each object"
-                    },
-                    {
-                              "id": "c",
-                              "text": "look at color"
-                    },
-                    {
-                              "id": "d",
-                              "text": "ignore size"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "guess",
+              },
+              {
+                id: "b",
+                text: "measure each object",
+              },
+              {
+                id: "c",
+                text: "look at color",
+              },
+              {
+                id: "d",
+                text: "ignore size",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Measure to compare."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Measure to compare.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**measure**",
-          "commonErrors": [
-                    "Thinks guessing works."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Measure to compare.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Measure to compare.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**measure**",
+            commonErrors: ["Thinks guessing works."],
+          },
         },
         {
           id: "m1-u6-compare-lengths-q5",
@@ -230,226 +462,711 @@ export const lesson64: Lesson = {
           totalMarks: 2,
           stem: "Compare two objects' lengths. Which is longer? How do you know?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Compare lengths",
-                              "statement": "Measure both + compare."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Measures both.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Compares correctly.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Pencil=6in, crayon=4in; pencil longer'**",
-          "commonErrors": [
-                    "Cannot measure.",
-                    "Wrong comparison."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Compare lengths",
+                statement: "Measure both + compare.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Measures both.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compares correctly.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**e.g., 'Pencil=6in, crayon=4in; pencil longer'**",
+            commonErrors: ["Cannot measure.", "Wrong comparison."],
+          },
         },
         {
           id: "m1-u6-compare-lengths-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Compare\" mean?",
+          stem: 'What does the word "Compare" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "How long."
-                    },
-                    {
-                              "id": "b",
-                              "text": "See which is longer/shorter."
-                    },
-                    {
-                              "id": "c",
-                              "text": "More length."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Less length."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "How long.",
+              },
+              {
+                id: "b",
+                text: "See which is longer/shorter.",
+              },
+              {
+                id: "c",
+                text: "More length.",
+              },
+              {
+                id: "d",
+                text: "Less length.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Compare\" means See which is longer/shorter."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Compare\" means See which is longer/shorter.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Compare** = See which is longer/shorter.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Compare" means See which is longer/shorter.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Compare" means See which is longer/shorter.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Compare** = See which is longer/shorter.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m1-u6-compare-lengths-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Length\" mean?",
+          stem: 'What does the word "Length" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "More length."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Less length."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Equal length."
-                    },
-                    {
-                              "id": "d",
-                              "text": "How long."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "More length.",
+              },
+              {
+                id: "b",
+                text: "Less length.",
+              },
+              {
+                id: "c",
+                text: "Equal length.",
+              },
+              {
+                id: "d",
+                text: "How long.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Length\" means How long."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Length\" means How long.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Length** = How long.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Length" means How long.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Length" means How long.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Length** = How long.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m1-u6-compare-lengths-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Longer\" mean?",
+          stem: 'What does the word "Longer" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Less length."
-                    },
-                    {
-                              "id": "b",
-                              "text": "More length."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Equal length."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Find length."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Less length.",
+              },
+              {
+                id: "b",
+                text: "More length.",
+              },
+              {
+                id: "c",
+                text: "Equal length.",
+              },
+              {
+                id: "d",
+                text: "Find length.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Longer\" means More length."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Longer\" means More length.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Longer** = More length.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Longer" means More length.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Longer" means More length.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Longer** = More length.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m1-u6-compare-lengths-q9",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Shorter\" mean?",
+          stem: 'What does the word "Shorter" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Equal length."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Find length."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What you measure with."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Less length."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Equal length.",
+              },
+              {
+                id: "b",
+                text: "Find length.",
+              },
+              {
+                id: "c",
+                text: "What you measure with.",
+              },
+              {
+                id: "d",
+                text: "Less length.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Shorter\" means Less length."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Shorter\" means Less length.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Shorter** = Less length.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Shorter" means Less length.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Shorter" means Less length.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Shorter** = Less length.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m1-u6-compare-lengths-q10",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows three ropes. Which rope is the shortest?",
+          figure: {
+            kind: "labeled",
+            view: {
+              width: 364,
+              height: 202,
+            },
+            shapes: [
+              {
+                t: "rect",
+                x: 110,
+                y: 40,
+                w: 120,
+                h: 22,
+                rx: 4,
+                fill: "#e05252",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 40,
+                x2: 140,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 40,
+                x2: 170,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 40,
+                x2: 200,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 110,
+                y: 86,
+                w: 210,
+                h: 22,
+                rx: 4,
+                fill: "#3e7cb1",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 86,
+                x2: 140,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 86,
+                x2: 170,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 86,
+                x2: 200,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 230,
+                y1: 86,
+                x2: 230,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 86,
+                x2: 260,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 290,
+                y1: 86,
+                x2: 290,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 110,
+                y: 132,
+                w: 150,
+                h: 22,
+                rx: 4,
+                fill: "#4c9a5f",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 132,
+                x2: 140,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 132,
+                x2: 170,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 132,
+                x2: 200,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 230,
+                y1: 132,
+                x2: 230,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              {
+                text: "A",
+                at: [98, 52],
+                anchor: "end",
+              },
+              {
+                text: "4",
+                at: [240, 52],
+                anchor: "start",
+              },
+              {
+                text: "B",
+                at: [98, 98],
+                anchor: "end",
+              },
+              {
+                text: "7",
+                at: [330, 98],
+                anchor: "start",
+              },
+              {
+                text: "C",
+                at: [98, 144],
+                anchor: "end",
+              },
+              {
+                text: "5",
+                at: [270, 144],
+                anchor: "start",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Rope A",
+              },
+              {
+                id: "b",
+                text: "Rope B",
+              },
+              {
+                id: "c",
+                text: "Rope C",
+              },
+              {
+                id: "d",
+                text: "They are all the same",
+              },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement:
+                  "Rope A is 4 units, the smallest, so it is the shortest.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the lengths: 4, 7, 5. 4 is the smallest.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** Rope A",
+          },
+        },
+        {
+          id: "m1-u6-compare-lengths-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The picture shows three ribbons. How much longer is the longest ribbon than the shortest ribbon?",
+          figure: {
+            kind: "labeled",
+            view: {
+              width: 424,
+              height: 202,
+            },
+            shapes: [
+              {
+                t: "rect",
+                x: 110,
+                y: 40,
+                w: 270,
+                h: 22,
+                rx: 4,
+                fill: "#e05252",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 40,
+                x2: 140,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 40,
+                x2: 170,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 40,
+                x2: 200,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 230,
+                y1: 40,
+                x2: 230,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 40,
+                x2: 260,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 290,
+                y1: 40,
+                x2: 290,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 320,
+                y1: 40,
+                x2: 320,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 350,
+                y1: 40,
+                x2: 350,
+                y2: 62,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 110,
+                y: 86,
+                w: 180,
+                h: 22,
+                rx: 4,
+                fill: "#3e7cb1",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 86,
+                x2: 140,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 86,
+                x2: 170,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 86,
+                x2: 200,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 230,
+                y1: 86,
+                x2: 230,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 86,
+                x2: 260,
+                y2: 108,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 110,
+                y: 132,
+                w: 120,
+                h: 22,
+                rx: 4,
+                fill: "#4c9a5f",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 132,
+                x2: 140,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 132,
+                x2: 170,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 132,
+                x2: 200,
+                y2: 154,
+                stroke: "rgba(255,255,255,0.7)",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              {
+                text: "A",
+                at: [98, 52],
+                anchor: "end",
+              },
+              {
+                text: "9",
+                at: [390, 52],
+                anchor: "start",
+              },
+              {
+                text: "B",
+                at: [98, 98],
+                anchor: "end",
+              },
+              {
+                text: "6",
+                at: [300, 98],
+                anchor: "start",
+              },
+              {
+                text: "C",
+                at: [98, 144],
+                anchor: "end",
+              },
+              {
+                text: "4",
+                at: [240, 144],
+                anchor: "start",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Longer by",
+                answer: 5,
+                unit: "units",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Longest is 9 and shortest is 4; 9 - 4 = 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Find the longest (9) and shortest (4). 9 - 4 = 5.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$5$ units",
+          },
         },
       ],
     },

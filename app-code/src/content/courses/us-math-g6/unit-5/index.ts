@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "m6-u5",
   code: "5",
   title: "Statistics and Probability",
-  description: "Data displays, measures of center/spread, and basic probability.",
+  description:
+    "Data displays, measures of center/spread, and basic probability.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

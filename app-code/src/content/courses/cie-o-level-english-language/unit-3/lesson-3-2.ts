@@ -7,18 +7,31 @@ export const lesson32: Lesson = {
   goal: "I CAN write formal letters, reports, emails and other transactional texts.",
   standards: ["1123 Writing: transactional"],
   vocabulary: [
-    { term: "Transactional writing", definition: "Writing with practical purpose — letters, emails, reports." },
-    { term: "Register", definition: "Level of formality appropriate to context." },
+    {
+      term: "Transactional writing",
+      definition: "Writing with practical purpose — letters, emails, reports.",
+    },
+    {
+      term: "Register",
+      definition: "Level of formality appropriate to context.",
+    },
     { term: "Salutation", definition: "Greeting at start of letter/email." },
-    { term: "Valediction", definition: "Closing phrase — 'Yours faithfully', 'Kind regards'." },
+    {
+      term: "Valediction",
+      definition: "Closing phrase — 'Yours faithfully', 'Kind regards'.",
+    },
     { term: "Subject line", definition: "Brief summary of email content." },
-    { term: "Tone", definition: "Attitude conveyed — formal, friendly, urgent." },
+    {
+      term: "Tone",
+      definition: "Attitude conveyed — formal, friendly, urgent.",
+    },
   ],
   concepts: [
     {
       id: "cie-ol-el-transactional",
       title: "Transactional writing",
-      skill: "Write formal and informal transactional texts with appropriate register.",
+      skill:
+        "Write formal and informal transactional texts with appropriate register.",
       lesson: {
         sections: [
           {
@@ -35,11 +48,16 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Transactional", statement: "Formal letter: address→date→recipient→salutation→body→valediction→signature." },
+          {
+            name: "Transactional",
+            statement:
+              "Formal letter: address→date→recipient→salutation→body→valediction→signature.",
+          },
         ],
         workedExample: {
           problem: "Write a formal complaint letter.",
-          solution: "Formal register, letter format, state problem clearly, request remedy, polite but firm.",
+          solution:
+            "Formal register, letter format, state problem clearly, request remedy, polite but firm.",
         },
       },
       questions: [
@@ -60,10 +78,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Register", statement: "Level of formality appropriate to context." },
+              {
+                kind: "definition",
+                name: "Register",
+                statement: "Level of formality appropriate to context.",
+              },
             ],
             steps: [
-              { reasoning: "Register = formality level.", working: "formality", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Register = formality level.",
+                working: "formality",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Level of formality",
             commonErrors: ["Choosing (b) — that's word count."],
@@ -77,13 +104,23 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Letter elements", statement: "Salutation, valediction, addresses, signature." },
+              {
+                kind: "convention",
+                name: "Letter elements",
+                statement: "Salutation, valediction, addresses, signature.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "elements", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Salutation, valediction, addresses, signature (any two).",
+            finalAnswer:
+              "Salutation, valediction, addresses, signature (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -95,15 +132,36 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register choice", statement: "Recipient determines register — official=business, friends=casual." },
+              {
+                kind: "skill",
+                name: "Register choice",
+                statement:
+                  "Recipient determines register — official=business, friends=casual.",
+              },
             ],
             steps: [
-              { reasoning: "Official/business → formal register.", working: "formal", marks: 1, markCode: "AO2" },
-              { reasoning: "Friends/family → informal register.", working: "informal", marks: 1, markCode: "AO2" },
-              { reasoning: "Match language, greeting, closing to recipient.", working: "match", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Official/business → formal register.",
+                working: "formal",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Friends/family → informal register.",
+                working: "informal",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Match language, greeting, closing to recipient.",
+                working: "match",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Choice explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Official→formal; friends→informal; match language to recipient.",
+            finalAnswer:
+              "Official→formal; friends→informal; match language to recipient.",
             commonErrors: ["Same register for all — must adapt."],
           },
         },
@@ -121,31 +179,93 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Transactional writing", statement: "Register, letter format, email format." },
+              {
+                kind: "skill",
+                name: "Transactional writing",
+                statement: "Register, letter format, email format.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Level of formality appropriate to context.", working: "register", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Sender's address→date→recipient→salutation→body→valediction→signature.", working: "letter", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Level of formality appropriate to context.",
+                working: "register",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Sender's address→date→recipient→salutation→body→valediction→signature.",
+                working: "letter",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO2" },
               { part: "b", reasoning: "Complete.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Official→formal; friends→informal; match language.", working: "choice", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Official→formal; friends→informal; match language.",
+                working: "choice",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Subject line→greeting→body→closing→signature.", working: "email", marks: 1, markCode: "AO1" },
+              {
+                part: "d",
+                reasoning: "Subject line→greeting→body→closing→signature.",
+                working: "email",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "d", reasoning: "Accurate.", marks: 1, markCode: "AO2" },
               { part: "d", reasoning: "Complete.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) formality (b) letter format (c) recipient determines (d) email format",
+            finalAnswer:
+              "(a) formality (b) letter format (c) recipient determines (d) email format",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Complete format.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Complete format.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Complete format.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Complete format.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Wrong register for recipient — formal for friends."],
+            commonErrors: [
+              "Wrong register for recipient — formal for friends.",
+            ],
           },
         },
         {
@@ -159,18 +279,31 @@ export const lesson32: Lesson = {
               { id: "a", text: "A drama script" },
               { id: "b", text: "A novel" },
               { id: "c", text: "A poem" },
-              { id: "d", text: "Text for a practical purpose like letters or emails" },
+              {
+                id: "d",
+                text: "Text for a practical purpose like letters or emails",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Transactional text", statement: "Text written for a practical purpose." },
+              {
+                kind: "definition",
+                name: "Transactional text",
+                statement: "Text written for a practical purpose.",
+              },
             ],
             steps: [
-              { reasoning: "Transactional = practical purpose.", working: "purpose", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Transactional = practical purpose.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** Text for a practical purpose like letters or emails",
+            finalAnswer:
+              "**(d)** Text for a practical purpose like letters or emails",
             commonErrors: ["Choosing (b) — that's literary."],
           },
         },
@@ -188,11 +321,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter structure", statement: "All 5 elements required." },
+              {
+                kind: "skill",
+                name: "Letter structure",
+                statement: "All 5 elements required.",
+              },
             ],
             steps: [
-              { reasoning: "5 elements are required.", working: "5", marks: 1, markCode: "AO1" },
-              { reasoning: "2 are missing.", working: "2 missing", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "5 elements are required.",
+                working: "5",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "2 are missing.",
+                working: "2 missing",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 5; (b) 2",
             commonErrors: ["Forgetting salutation or sign-off."],
@@ -215,10 +362,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal salutation", statement: "Dear Sir/Madam or Dear [Name]." },
+              {
+                kind: "convention",
+                name: "Formal salutation",
+                statement: "Dear Sir/Madam or Dear [Name].",
+              },
             ],
             steps: [
-              { reasoning: "Formal = Dear Sir/Madam.", working: "dear", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Formal = Dear Sir/Madam.",
+                working: "dear",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Dear Sir/Madam",
             commonErrors: ["Choosing (b) — too informal."],
@@ -232,13 +388,24 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Letter register", statement: "Formal uses polite language; informal uses contractions/slang." },
+              {
+                kind: "convention",
+                name: "Letter register",
+                statement:
+                  "Formal uses polite language; informal uses contractions/slang.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "differences", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "differences",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Formal vs informal language, contractions, salutation, tone (any two).",
+            finalAnswer:
+              "Formal vs informal language, contractions, salutation, tone (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -257,12 +424,31 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter word count", statement: "Count paragraphs and words." },
+              {
+                kind: "skill",
+                name: "Letter word count",
+                statement: "Count paragraphs and words.",
+              },
             ],
             steps: [
-              { reasoning: "3 paragraphs are given.", working: "3", marks: 1, markCode: "AO1" },
-              { reasoning: "240 divided by 3 equals 80 words per paragraph.", working: "240 / 3 = 80", marks: 1, markCode: "AO2" },
-              { reasoning: "240 total words are given.", working: "240", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 paragraphs are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "240 divided by 3 equals 80 words per paragraph.",
+                working: "240 / 3 = 80",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "240 total words are given.",
+                working: "240",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3; (b) 80 words; (c) 240 words",
             commonErrors: ["Not matching word count to paragraphs."],
@@ -285,10 +471,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Email format", statement: "Subject line required." },
+              {
+                kind: "convention",
+                name: "Email format",
+                statement: "Subject line required.",
+              },
             ],
             steps: [
-              { reasoning: "Emails need subject lines.", working: "subject", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Emails need subject lines.",
+                working: "subject",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Subject line",
             commonErrors: ["Choosing (b) — that's for letters."],
@@ -302,12 +497,31 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter structure", statement: "Addresses, date, salutation, body, sign-off." },
+              {
+                kind: "skill",
+                name: "Letter structure",
+                statement: "Addresses, date, salutation, body, sign-off.",
+              },
             ],
             steps: [
-              { reasoning: "Include sender's and recipient's addresses.", working: "addresses", marks: 1, markCode: "AO2" },
-              { reasoning: "Add date and formal salutation.", working: "date", marks: 1, markCode: "AO2" },
-              { reasoning: "Clear body paragraphs and polite sign-off.", working: "body", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Include sender's and recipient's addresses.",
+                working: "addresses",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Add date and formal salutation.",
+                working: "date",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Clear body paragraphs and polite sign-off.",
+                working: "body",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Structure explained.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Addresses→date→salutation→body→sign-off.",
@@ -331,10 +545,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register choice", statement: "Job applications require formal register." },
+              {
+                kind: "convention",
+                name: "Register choice",
+                statement: "Job applications require formal register.",
+              },
             ],
             steps: [
-              { reasoning: "Job application = formal.", working: "formal", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Job application = formal.",
+                working: "formal",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Formal",
             commonErrors: ["Choosing (b) — too casual for job application."],
@@ -354,11 +577,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter checking", statement: "Include all elements; meet word count." },
+              {
+                kind: "skill",
+                name: "Letter checking",
+                statement: "Include all elements; meet word count.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 missing elements.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "300 minus 200 equals 100 words needed.", working: "300 - 200 = 100", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 missing elements.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "300 minus 200 equals 100 words needed.",
+                working: "300 - 200 = 100",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 100 words",
             commonErrors: ["Not including all required elements."],
@@ -370,30 +607,104 @@ export const lesson32: Lesson = {
           totalMarks: 6,
           stem: "Apply transactional writing skills.",
           parts: [
-            { label: "a", prompt: "List the elements of a formal letter.", marks: 2 },
-            { label: "b", prompt: "Describe formal vs informal register.", marks: 2 },
-            { label: "c", prompt: "What makes a letter clear and effective?", marks: 2 },
+            {
+              label: "a",
+              prompt: "List the elements of a formal letter.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe formal vs informal register.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What makes a letter clear and effective?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Transactional writing", statement: "Structure, register, clarity." },
+              {
+                kind: "skill",
+                name: "Transactional writing",
+                statement: "Structure, register, clarity.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Addresses, date, salutation, body, sign-off.", working: "elements", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "All listed.", working: "all", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Formal uses polite language; informal uses contractions/slang.", working: "register", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear distinction.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Clear purpose, appropriate tone, correct format.", working: "clarity", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Addresses, date, salutation, body, sign-off.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "All listed.",
+                working: "all",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Formal uses polite language; informal uses contractions/slang.",
+                working: "register",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear distinction.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Clear purpose, appropriate tone, correct format.",
+                working: "clarity",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) elements (b) formal vs informal (c) purpose+tone+format",
+            finalAnswer:
+              "(a) elements (b) formal vs informal (c) purpose+tone+format",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "All listed.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "All listed.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Wrong register for the situation."],
@@ -416,10 +727,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal sign-off", statement: "Yours faithfully/sincerely." },
+              {
+                kind: "convention",
+                name: "Formal sign-off",
+                statement: "Yours faithfully/sincerely.",
+              },
             ],
             steps: [
-              { reasoning: "Yours faithfully is formal.", working: "faithfully", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Yours faithfully is formal.",
+                working: "faithfully",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Yours faithfully",
             commonErrors: ["Choosing (b) — too informal."],
@@ -439,11 +759,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter checking", statement: "Check elements; calculate word distribution." },
+              {
+                kind: "skill",
+                name: "Letter checking",
+                statement: "Check elements; calculate word distribution.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 4 equals 1 missing element.", working: "5 - 4 = 1", marks: 1, markCode: "AO2" },
-              { reasoning: "250 divided by 3 equals 83.3 words per paragraph.", working: "250 / 3 = 83.3", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 4 equals 1 missing element.",
+                working: "5 - 4 = 1",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "250 divided by 3 equals 83.3 words per paragraph.",
+                working: "250 / 3 = 83.3",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 1; (b) 83.3 words",
             commonErrors: ["Not calculating averages correctly."],
@@ -471,11 +805,16 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Letter types", statement: "Complaint: problem→details→remedy. Application: self→position→qualifications→request." },
+          {
+            name: "Letter types",
+            statement:
+              "Complaint: problem→details→remedy. Application: self→position→qualifications→request.",
+          },
         ],
         workedExample: {
           problem: "Write a job application letter.",
-          solution: "Formal register, introduce self, state position, highlight relevant qualifications/experience, request opportunity.",
+          solution:
+            "Formal register, introduce self, state position, highlight relevant qualifications/experience, request opportunity.",
         },
       },
       questions: [
@@ -496,10 +835,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Complaint letter", statement: "Problem→details→remedy request." },
+              {
+                kind: "convention",
+                name: "Complaint letter",
+                statement: "Problem→details→remedy request.",
+              },
             ],
             steps: [
-              { reasoning: "Problem, details, remedy.", working: "elements", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Problem, details, remedy.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Problem, details, remedy request",
             commonErrors: ["Missing remedy request — key element."],
@@ -513,13 +861,24 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Letter types", statement: "Complaint, application, invitation, thank-you, apology." },
+              {
+                kind: "convention",
+                name: "Letter types",
+                statement:
+                  "Complaint, application, invitation, thank-you, apology.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "types", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "types",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Complaint, application, invitation, thank-you, apology (any two).",
+            finalAnswer:
+              "Complaint, application, invitation, thank-you, apology (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -531,15 +890,37 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Application letter", statement: "Introduce→position→qualifications→request opportunity." },
+              {
+                kind: "skill",
+                name: "Application letter",
+                statement:
+                  "Introduce→position→qualifications→request opportunity.",
+              },
             ],
             steps: [
-              { reasoning: "Introduce self and purpose.", working: "introduce", marks: 1, markCode: "AO2" },
-              { reasoning: "State position and highlight qualifications/experience.", working: "qualifications", marks: 1, markCode: "AO2" },
-              { reasoning: "Request opportunity — formal closing.", working: "request", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Introduce self and purpose.",
+                working: "introduce",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "State position and highlight qualifications/experience.",
+                working: "qualifications",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Request opportunity — formal closing.",
+                working: "request",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Structure clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Introduce→position→qualifications→request opportunity.",
+            finalAnswer:
+              "Introduce→position→qualifications→request opportunity.",
             commonErrors: ["Missing qualifications — key selling point."],
           },
         },
@@ -557,28 +938,88 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter types", statement: "Complaint, application, informal email." },
+              {
+                kind: "skill",
+                name: "Letter types",
+                statement: "Complaint, application, informal email.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Complaint, application, invitation, thank-you, apology.", working: "types", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "Three+ valid.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Problem→details→remedy request→polite but firm.", working: "complaint", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning:
+                  "Complaint, application, invitation, thank-you, apology.",
+                working: "types",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "Three+ valid.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Problem→details→remedy request→polite but firm.",
+                working: "complaint",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO2" },
               { part: "b", reasoning: "Complete.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Introduce→position→qualifications→request.", working: "application", marks: 1, markCode: "AO1" },
+              {
+                part: "c",
+                reasoning: "Introduce→position→qualifications→request.",
+                working: "application",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Friends/family — casual, personal, relaxed.", working: "informal", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Friends/family — casual, personal, relaxed.",
+                working: "informal",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) types (b) complaint structure (c) application structure (d) friends/family",
+            finalAnswer:
+              "(a) types (b) complaint structure (c) application structure (d) friends/family",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Three+ types.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Three+ types.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Complete.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Complete.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Complaint too aggressive — must stay polite."],
@@ -601,10 +1042,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Letter type", statement: "Friends = informal." },
+              {
+                kind: "convention",
+                name: "Letter type",
+                statement: "Friends = informal.",
+              },
             ],
             steps: [
-              { reasoning: "Friend = informal letter.", working: "informal", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Friend = informal letter.",
+                working: "informal",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Informal letter",
             commonErrors: ["Choosing (b) — too formal for friend."],
@@ -624,11 +1074,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter type counting", statement: "Count types and required letters." },
+              {
+                kind: "skill",
+                name: "Letter type counting",
+                statement: "Count types and required letters.",
+              },
             ],
             steps: [
-              { reasoning: "4 letter types are listed.", working: "4", marks: 1, markCode: "AO1" },
-              { reasoning: "2 letters must be written.", working: "2", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "4 letter types are listed.",
+                working: "4",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "2 letters must be written.",
+                working: "2",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 4; (b) 2",
             commonErrors: ["Confusing letter types."],
@@ -651,10 +1115,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Complaint register", statement: "Complaints require formal register." },
+              {
+                kind: "convention",
+                name: "Complaint register",
+                statement: "Complaints require formal register.",
+              },
             ],
             steps: [
-              { reasoning: "Complaint = formal.", working: "formal", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Complaint = formal.",
+                working: "formal",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Formal",
             commonErrors: ["Choosing (b) — too casual."],
@@ -668,13 +1141,23 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Informal letter", statement: "Contractions, slang, personal tone, 'Dear [name]'." },
+              {
+                kind: "convention",
+                name: "Informal letter",
+                statement: "Contractions, slang, personal tone, 'Dear [name]'.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "features", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "features",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Contractions, slang, personal tone, Dear [name] (any two).",
+            finalAnswer:
+              "Contractions, slang, personal tone, Dear [name] (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -693,12 +1176,31 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter type counting", statement: "Count letters by type." },
+              {
+                kind: "skill",
+                name: "Letter type counting",
+                statement: "Count letters by type.",
+              },
             ],
             steps: [
-              { reasoning: "3 letters are given.", working: "3", marks: 1, markCode: "AO1" },
-              { reasoning: "1 is formal.", working: "1 formal", marks: 1, markCode: "AO2" },
-              { reasoning: "3 minus 1 equals 2 non-formal.", working: "3 - 1 = 2", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 letters are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "1 is formal.",
+                working: "1 formal",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "3 minus 1 equals 2 non-formal.",
+                working: "3 - 1 = 2",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3; (b) 1; (c) 2",
             commonErrors: ["Confusing formal and semi-formal."],
@@ -721,10 +1223,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sign-off by type", statement: "Formal uses Yours sincerely/faithfully." },
+              {
+                kind: "convention",
+                name: "Sign-off by type",
+                statement: "Formal uses Yours sincerely/faithfully.",
+              },
             ],
             steps: [
-              { reasoning: "Yours sincerely = formal.", working: "formal", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Yours sincerely = formal.",
+                working: "formal",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Formal letter",
             commonErrors: ["Choosing (b) — informal uses 'Love/Best wishes'."],
@@ -738,12 +1249,34 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter selection", statement: "Consider audience, purpose, relationship." },
+              {
+                kind: "skill",
+                name: "Letter selection",
+                statement: "Consider audience, purpose, relationship.",
+              },
             ],
             steps: [
-              { reasoning: "Identify the audience — friend vs stranger vs company.", working: "audience", marks: 1, markCode: "AO2" },
-              { reasoning: "Determine the purpose — personal vs business vs complaint.", working: "purpose", marks: 1, markCode: "AO2" },
-              { reasoning: "Match register to relationship and formality needed.", working: "register", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Identify the audience — friend vs stranger vs company.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Determine the purpose — personal vs business vs complaint.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Match register to relationship and formality needed.",
+                working: "register",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Selection explained.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Audience + purpose + relationship → choose type.",
@@ -767,10 +1300,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Business letter", statement: "Reference numbers, formal language, clear structure." },
+              {
+                kind: "convention",
+                name: "Business letter",
+                statement:
+                  "Reference numbers, formal language, clear structure.",
+              },
             ],
             steps: [
-              { reasoning: "Business letters use reference numbers.", working: "reference", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Business letters use reference numbers.",
+                working: "reference",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Reference number",
             commonErrors: ["Choosing (c) — emoticons are informal."],
@@ -790,11 +1333,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter planning", statement: "Count letter types; calculate total words." },
+              {
+                kind: "skill",
+                name: "Letter planning",
+                statement: "Count letter types; calculate total words.",
+              },
             ],
             steps: [
-              { reasoning: "2 letters are formal.", working: "2", marks: 1, markCode: "AO1" },
-              { reasoning: "4 times 200 equals 800 words total.", working: "4 x 200 = 800", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "2 letters are formal.",
+                working: "2",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "4 times 200 equals 800 words total.",
+                working: "4 x 200 = 800",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 2; (b) 800 words",
             commonErrors: ["Forgetting to multiply by number of letters."],
@@ -807,29 +1364,95 @@ export const lesson32: Lesson = {
           stem: "Apply letter type knowledge.",
           parts: [
             { label: "a", prompt: "Name the four letter types.", marks: 2 },
-            { label: "b", prompt: "Describe features of informal letters.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Describe features of informal letters.",
+              marks: 2,
+            },
             { label: "c", prompt: "When to use formal vs informal?", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter types", statement: "Types, features, register choice." },
+              {
+                kind: "skill",
+                name: "Letter types",
+                statement: "Types, features, register choice.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Formal, informal, semi-formal, business.", working: "types", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "All named.", working: "all", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Contractions, slang, personal tone, Dear [name].", working: "features", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Multiple valid.", working: "multiple", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Formal for business/strangers; informal for friends/family.", working: "choice", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Formal, informal, semi-formal, business.",
+                working: "types",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "All named.",
+                working: "all",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Contractions, slang, personal tone, Dear [name].",
+                working: "features",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Multiple valid.",
+                working: "multiple",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Formal for business/strangers; informal for friends/family.",
+                working: "choice",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) four types (b) informal features (c) formal vs informal choice",
+            finalAnswer:
+              "(a) four types (b) informal features (c) formal vs informal choice",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "All named.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Multiple.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "All named.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Multiple.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Wrong register for the audience."],
@@ -852,10 +1475,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Informal salutation", statement: "Dear [name] or Hi [name]." },
+              {
+                kind: "convention",
+                name: "Informal salutation",
+                statement: "Dear [name] or Hi [name].",
+              },
             ],
             steps: [
-              { reasoning: "Informal = Dear [name].", working: "dear name", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Informal = Dear [name].",
+                working: "dear name",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Dear [name]",
             commonErrors: ["Choosing (b) — that's formal."],
@@ -875,11 +1507,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter counting", statement: "Count types; calculate total words." },
+              {
+                kind: "skill",
+                name: "Letter counting",
+                statement: "Count types; calculate total words.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 formal letters.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "5 times 150 equals 750 words total.", working: "5 x 150 = 750", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 formal letters.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "5 times 150 equals 750 words total.",
+                working: "5 x 150 = 750",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 750 words",
             commonErrors: ["Not subtracting correctly."],
@@ -907,11 +1553,16 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Report writing", statement: "Title→intro→findings→conclusion→recommendations; factual, objective." },
+          {
+            name: "Report writing",
+            statement:
+              "Title→intro→findings→conclusion→recommendations; factual, objective.",
+          },
         ],
         workedExample: {
           problem: "Write a report about school event.",
-          solution: "Title, introduction, what happened, outcomes, conclusion — factual, structured, objective.",
+          solution:
+            "Title, introduction, what happened, outcomes, conclusion — factual, structured, objective.",
         },
       },
       questions: [
@@ -932,10 +1583,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Report", statement: "Factual account of events/findings." },
+              {
+                kind: "definition",
+                name: "Report",
+                statement: "Factual account of events/findings.",
+              },
             ],
             steps: [
-              { reasoning: "Report = factual, objective.", working: "factual", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Report = factual, objective.",
+                working: "factual",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Factual account",
             commonErrors: ["Choosing (b) — reports are objective."],
@@ -949,13 +1609,24 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Report sections", statement: "Introduction, findings/method, conclusion, recommendations." },
+              {
+                kind: "convention",
+                name: "Report sections",
+                statement:
+                  "Introduction, findings/method, conclusion, recommendations.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "sections", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "sections",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Introduction, findings/method, conclusion, recommendations (any two).",
+            finalAnswer:
+              "Introduction, findings/method, conclusion, recommendations (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -967,15 +1638,37 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Objectivity", statement: "Reports state facts — no personal opinion; credibility depends on it." },
+              {
+                kind: "skill",
+                name: "Objectivity",
+                statement:
+                  "Reports state facts — no personal opinion; credibility depends on it.",
+              },
             ],
             steps: [
-              { reasoning: "Objectivity makes report credible and trustworthy.", working: "credible", marks: 1, markCode: "AO2" },
-              { reasoning: "Personal opinion would bias the findings.", working: "bias", marks: 1, markCode: "AO2" },
-              { reasoning: "Readers rely on reports for facts — must be accurate.", working: "accurate", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Objectivity makes report credible and trustworthy.",
+                working: "credible",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Personal opinion would bias the findings.",
+                working: "bias",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Readers rely on reports for facts — must be accurate.",
+                working: "accurate",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Importance explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Credibility, avoids bias, accuracy — essential for factual reports.",
+            finalAnswer:
+              "Credibility, avoids bias, accuracy — essential for factual reports.",
             commonErrors: ["Including opinions — violates objectivity."],
           },
         },
@@ -993,31 +1686,99 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Report writing", statement: "Factual account, structure, objectivity, formal language." },
+              {
+                kind: "skill",
+                name: "Report writing",
+                statement:
+                  "Factual account, structure, objectivity, formal language.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Factual account of events/findings.", working: "definition", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Title→intro→findings→conclusion→recommendations.", working: "structure", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Factual account of events/findings.",
+                working: "definition",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Title→intro→findings→conclusion→recommendations.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO2" },
               { part: "b", reasoning: "Complete.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Credibility, avoids bias, accuracy.", working: "objectivity", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Credibility, avoids bias, accuracy.",
+                working: "objectivity",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Formal register, passive voice, technical terms, statistics.", working: "features", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Formal register, passive voice, technical terms, statistics.",
+                working: "features",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) factual account (b) structure (c) credibility (d) formal/passive/technical",
+            finalAnswer:
+              "(a) factual account (b) structure (c) credibility (d) formal/passive/technical",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Complete.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Complete.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Multiple features.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Multiple features.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Including personal opinions — violates objectivity."],
+            commonErrors: [
+              "Including personal opinions — violates objectivity.",
+            ],
           },
         },
         {
@@ -1037,10 +1798,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Report purpose", statement: "Present facts objectively." },
+              {
+                kind: "definition",
+                name: "Report purpose",
+                statement: "Present facts objectively.",
+              },
             ],
             steps: [
-              { reasoning: "Report = factual/objective.", working: "factual", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Report = factual/objective.",
+                working: "factual",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** To present factual information objectively",
             commonErrors: ["Choosing (c) — that's persuasion."],
@@ -1060,11 +1830,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Report structure", statement: "All 4 sections required." },
+              {
+                kind: "skill",
+                name: "Report structure",
+                statement: "All 4 sections required.",
+              },
             ],
             steps: [
-              { reasoning: "4 sections are required.", working: "4", marks: 1, markCode: "AO1" },
-              { reasoning: "1 is missing.", working: "1 missing", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "4 sections are required.",
+                working: "4",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "1 is missing.",
+                working: "1 missing",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 4; (b) 1",
             commonErrors: ["Forgetting recommendations."],
@@ -1087,10 +1871,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Report register", statement: "Formal and objective." },
+              {
+                kind: "convention",
+                name: "Report register",
+                statement: "Formal and objective.",
+              },
             ],
             steps: [
-              { reasoning: "Report = formal/objective.", working: "formal", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Report = formal/objective.",
+                working: "formal",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Formal and objective",
             commonErrors: ["Choosing (b) — too casual."],
@@ -1104,13 +1897,23 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Report features", statement: "Objective, factual, structured, clear headings." },
+              {
+                kind: "convention",
+                name: "Report features",
+                statement: "Objective, factual, structured, clear headings.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "features", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "features",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Objective, factual, structured, clear headings (any two).",
+            finalAnswer:
+              "Objective, factual, structured, clear headings (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -1129,12 +1932,31 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Report counting", statement: "Count findings and recommendations." },
+              {
+                kind: "skill",
+                name: "Report counting",
+                statement: "Count findings and recommendations.",
+              },
             ],
             steps: [
-              { reasoning: "5 findings are given.", working: "5", marks: 1, markCode: "AO1" },
-              { reasoning: "3 recommendations are given.", working: "3", marks: 1, markCode: "AO2" },
-              { reasoning: "5 plus 3 equals 8 total points.", working: "5 + 3 = 8", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 findings are given.",
+                working: "5",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "3 recommendations are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "5 plus 3 equals 8 total points.",
+                working: "5 + 3 = 8",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 5; (b) 3; (c) 8",
             commonErrors: ["Forgetting recommendations in total."],
@@ -1157,10 +1979,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Report style", statement: "Factual and objective." },
+              {
+                kind: "convention",
+                name: "Report style",
+                statement: "Factual and objective.",
+              },
             ],
             steps: [
-              { reasoning: "Reports are factual/objective.", working: "factual", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Reports are factual/objective.",
+                working: "factual",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Factual, objective statements",
             commonErrors: ["Choosing (b) — emotion not appropriate."],
@@ -1174,12 +2005,31 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Report structure", statement: "Title, introduction, findings, recommendations." },
+              {
+                kind: "skill",
+                name: "Report structure",
+                statement: "Title, introduction, findings, recommendations.",
+              },
             ],
             steps: [
-              { reasoning: "Clear title and introduction stating purpose.", working: "title", marks: 1, markCode: "AO2" },
-              { reasoning: "Findings presented factually and objectively.", working: "findings", marks: 1, markCode: "AO2" },
-              { reasoning: "Recommendations based on findings.", working: "recommendations", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Clear title and introduction stating purpose.",
+                working: "title",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Findings presented factually and objectively.",
+                working: "findings",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Recommendations based on findings.",
+                working: "recommendations",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Structure explained.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Title→intro→findings→recommendations.",
@@ -1203,10 +2053,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Report sections", statement: "No dialogue — objective only." },
+              {
+                kind: "convention",
+                name: "Report sections",
+                statement: "No dialogue — objective only.",
+              },
             ],
             steps: [
-              { reasoning: "Dialogue is not a report section.", working: "dialogue", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Dialogue is not a report section.",
+                working: "dialogue",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Dialogue between characters",
             commonErrors: ["Choosing (b) — introduction is standard."],
@@ -1226,11 +2085,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Report checking", statement: "Check sections; calculate word distribution." },
+              {
+                kind: "skill",
+                name: "Report checking",
+                statement: "Check sections; calculate word distribution.",
+              },
             ],
             steps: [
-              { reasoning: "4 minus 3 equals 1 missing section.", working: "4 - 3 = 1", marks: 1, markCode: "AO2" },
-              { reasoning: "800 divided by 4 equals 200 words per section.", working: "800 / 4 = 200", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 minus 3 equals 1 missing section.",
+                working: "4 - 3 = 1",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "800 divided by 4 equals 200 words per section.",
+                working: "800 / 4 = 200",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 1; (b) 200 words",
             commonErrors: ["Not dividing evenly."],
@@ -1249,23 +2122,84 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Report writing", statement: "Sections, register, findings." },
+              {
+                kind: "skill",
+                name: "Report writing",
+                statement: "Sections, register, findings.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Title, introduction, findings, recommendations.", working: "sections", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "All listed.", working: "all", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Formal and objective.", working: "register", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Factual, objective statements; no opinion.", working: "findings", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Title, introduction, findings, recommendations.",
+                working: "sections",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "All listed.",
+                working: "all",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Formal and objective.",
+                working: "register",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Factual, objective statements; no opinion.",
+                working: "findings",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) sections (b) formal+objective (c) factual+objective",
+            finalAnswer:
+              "(a) sections (b) formal+objective (c) factual+objective",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "All listed.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "All listed.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Including opinion — reports are objective."],
@@ -1288,10 +2222,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Recommendations", statement: "Based on findings." },
+              {
+                kind: "convention",
+                name: "Recommendations",
+                statement: "Based on findings.",
+              },
             ],
             steps: [
-              { reasoning: "Recommendations follow findings.", working: "findings", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Recommendations follow findings.",
+                working: "findings",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** The findings",
             commonErrors: ["Choosing (b) — opinions not appropriate."],
@@ -1311,11 +2254,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Report checking", statement: "Check sections; calculate word distribution." },
+              {
+                kind: "skill",
+                name: "Report checking",
+                statement: "Check sections; calculate word distribution.",
+              },
             ],
             steps: [
-              { reasoning: "4 minus 2 equals 2 missing sections.", working: "4 - 2 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "600 divided by 5 points equals 120 words each.", working: "600 / 5 = 120", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 minus 2 equals 2 missing sections.",
+                working: "4 - 2 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "600 divided by 5 points equals 120 words each.",
+                working: "600 / 5 = 120",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 120 words",
             commonErrors: ["Not dividing by total points."],
@@ -1343,11 +2300,16 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Articles/reviews", statement: "Article: headline→hook→body→conclusion; review: assessment→strengths/weaknesses→recommendation." },
+          {
+            name: "Articles/reviews",
+            statement:
+              "Article: headline→hook→body→conclusion; review: assessment→strengths/weaknesses→recommendation.",
+          },
         ],
         workedExample: {
           problem: "Write a review of a film.",
-          solution: "Title, brief intro, plot summary, assessment of acting/technique, strengths/weaknesses, recommendation.",
+          solution:
+            "Title, brief intro, plot summary, assessment of acting/technique, strengths/weaknesses, recommendation.",
         },
       },
       questions: [
@@ -1368,10 +2330,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Headline", statement: "Grabs attention — engages reader." },
+              {
+                kind: "convention",
+                name: "Headline",
+                statement: "Grabs attention — engages reader.",
+              },
             ],
             steps: [
-              { reasoning: "Headline = attention grabber.", working: "attention", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Headline = attention grabber.",
+                working: "attention",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Grab attention",
             commonErrors: ["Choosing (b) — that's summary, not headline."],
@@ -1385,13 +2356,23 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Review types", statement: "Film, book, product, restaurant, performance." },
+              {
+                kind: "convention",
+                name: "Review types",
+                statement: "Film, book, product, restaurant, performance.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "types", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "types",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Film, book, product, restaurant, performance (any two).",
+            finalAnswer:
+              "Film, book, product, restaurant, performance (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -1403,12 +2384,32 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Balanced review", statement: "Acknowledge strengths AND weaknesses — fair judgement." },
+              {
+                kind: "skill",
+                name: "Balanced review",
+                statement:
+                  "Acknowledge strengths AND weaknesses — fair judgement.",
+              },
             ],
             steps: [
-              { reasoning: "Identify strengths with examples.", working: "strengths", marks: 1, markCode: "AO2" },
-              { reasoning: "Identify weaknesses with examples.", working: "weaknesses", marks: 1, markCode: "AO2" },
-              { reasoning: "Weigh both to form fair judgement.", working: "judgement", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Identify strengths with examples.",
+                working: "strengths",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Identify weaknesses with examples.",
+                working: "weaknesses",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Weigh both to form fair judgement.",
+                working: "judgement",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Balance explained.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Strengths+weaknesses with examples → fair judgement.",
@@ -1429,28 +2430,83 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Articles/reviews", statement: "Structure, headlines, balanced judgement." },
+              {
+                kind: "skill",
+                name: "Articles/reviews",
+                statement: "Structure, headlines, balanced judgement.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Headline→hook→body→conclusion.", working: "article", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Headline→hook→body→conclusion.",
+                working: "article",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Title→intro→assessment→strengths/weaknesses→recommendation.", working: "review", marks: 1, markCode: "AO1" },
+              {
+                part: "b",
+                reasoning:
+                  "Title→intro→assessment→strengths/weaknesses→recommendation.",
+                working: "review",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO2" },
               { part: "b", reasoning: "Complete.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Short, catchy, intriguing — grab attention.", working: "headline", marks: 1, markCode: "AO1" },
+              {
+                part: "c",
+                reasoning: "Short, catchy, intriguing — grab attention.",
+                working: "headline",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Fair judgement, credibility, reader trust.", working: "balance", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Fair judgement, credibility, reader trust.",
+                working: "balance",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) article structure (b) review structure (c) catchy headline (d) fair judgement",
+            finalAnswer:
+              "(a) article structure (b) review structure (c) catchy headline (d) fair judgement",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Complete.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Complete.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["One-sided review — only praise or only criticism."],
@@ -1473,10 +2529,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Article purpose", statement: "Inform readers about event/issue." },
+              {
+                kind: "definition",
+                name: "Article purpose",
+                statement: "Inform readers about event/issue.",
+              },
             ],
             steps: [
-              { reasoning: "Article = inform readers.", working: "inform", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Article = inform readers.",
+                working: "inform",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** To inform readers about an event or issue",
             commonErrors: ["Choosing (b) — that's entertainment."],
@@ -1496,11 +2561,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article structure", statement: "All 5 elements required." },
+              {
+                kind: "skill",
+                name: "Article structure",
+                statement: "All 5 elements required.",
+              },
             ],
             steps: [
-              { reasoning: "5 elements are required.", working: "5", marks: 1, markCode: "AO1" },
-              { reasoning: "2 are missing.", working: "2 missing", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "5 elements are required.",
+                working: "5",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "2 are missing.",
+                working: "2 missing",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 5; (b) 2",
             commonErrors: ["Forgetting quotes or conclusion."],
@@ -1523,10 +2602,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Headline", statement: "Title grabbing attention." },
+              {
+                kind: "definition",
+                name: "Headline",
+                statement: "Title grabbing attention.",
+              },
             ],
             steps: [
-              { reasoning: "Headline = attention-grabbing title.", working: "title", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Headline = attention-grabbing title.",
+                working: "title",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** The title that grabs attention",
             commonErrors: ["Choosing (c) — that's a quote."],
@@ -1540,10 +2628,19 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Article types", statement: "News, feature, opinion, review." },
+              {
+                kind: "convention",
+                name: "Article types",
+                statement: "News, feature, opinion, review.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "types", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "types",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "News, feature, opinion, review (any two).",
@@ -1565,12 +2662,31 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article counting", statement: "Count facts, quotes, statistics." },
+              {
+                kind: "skill",
+                name: "Article counting",
+                statement: "Count facts, quotes, statistics.",
+              },
             ],
             steps: [
-              { reasoning: "4 facts are given.", working: "4", marks: 1, markCode: "AO1" },
-              { reasoning: "3 quotes are given.", working: "3", marks: 1, markCode: "AO2" },
-              { reasoning: "4 plus 3 plus 2 equals 9 evidence pieces.", working: "4 + 3 + 2 = 9", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 facts are given.",
+                working: "4",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "3 quotes are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "4 plus 3 plus 2 equals 9 evidence pieces.",
+                working: "4 + 3 + 2 = 9",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 4; (b) 3; (c) 9",
             commonErrors: ["Forgetting statistics in total."],
@@ -1593,10 +2709,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Headline writing", statement: "Catchy and informative." },
+              {
+                kind: "convention",
+                name: "Headline writing",
+                statement: "Catchy and informative.",
+              },
             ],
             steps: [
-              { reasoning: "Headline should be catchy/informative.", working: "catchy", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Headline should be catchy/informative.",
+                working: "catchy",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Catchy and informative",
             commonErrors: ["Choosing (b) — boring headlines fail."],
@@ -1610,16 +2735,42 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article writing", statement: "Headline, introduction, facts, quotes, conclusion." },
+              {
+                kind: "skill",
+                name: "Article writing",
+                statement: "Headline, introduction, facts, quotes, conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Write catchy, informative headline.", working: "headline", marks: 1, markCode: "AO2" },
-              { reasoning: "Introduction states who/what/when/where/why.", working: "intro", marks: 1, markCode: "AO2" },
-              { reasoning: "Body presents facts and quotes objectively.", working: "body", marks: 1, markCode: "AO2" },
-              { reasoning: "Conclusion summarises key points.", working: "conclusion", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Write catchy, informative headline.",
+                working: "headline",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Introduction states who/what/when/where/why.",
+                working: "intro",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Body presents facts and quotes objectively.",
+                working: "body",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Conclusion summarises key points.",
+                working: "conclusion",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "Headline→intro→facts+quotes→conclusion.",
-            commonErrors: ["Missing facts or quotes — article lacks substance."],
+            commonErrors: [
+              "Missing facts or quotes — article lacks substance.",
+            ],
           },
         },
         {
@@ -1639,10 +2790,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Byline", statement: "Author's name." },
+              {
+                kind: "definition",
+                name: "Byline",
+                statement: "Author's name.",
+              },
             ],
             steps: [
-              { reasoning: "Byline = author name.", working: "author", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Byline = author name.",
+                working: "author",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** The author's name",
             commonErrors: ["Choosing (b) — that's headline."],
@@ -1662,11 +2822,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article checking", statement: "Check elements; calculate word distribution." },
+              {
+                kind: "skill",
+                name: "Article checking",
+                statement: "Check elements; calculate word distribution.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 missing elements.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "600 divided by 5 equals 120 words per paragraph.", working: "600 / 5 = 120", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 missing elements.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "600 divided by 5 equals 120 words per paragraph.",
+                working: "600 / 5 = 120",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 120 words",
             commonErrors: ["Not dividing evenly."],
@@ -1685,23 +2859,83 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article writing", statement: "Elements, types, headline." },
+              {
+                kind: "skill",
+                name: "Article writing",
+                statement: "Elements, types, headline.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Headline, intro, body, quotes, conclusion.", working: "elements", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "All listed.", working: "all", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "News, feature, opinion, review — any two.", working: "types", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Two valid.", working: "two", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Catchy and informative.", working: "headline", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Headline, intro, body, quotes, conclusion.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "All listed.",
+                working: "all",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "News, feature, opinion, review — any two.",
+                working: "types",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Two valid.",
+                working: "two",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Catchy and informative.",
+                working: "headline",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) elements (b) two types (c) catchy+informative",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "All listed.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two valid.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "All listed.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two valid.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Boring or vague headlines."],
@@ -1724,10 +2958,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Article register", statement: "Formal and objective." },
+              {
+                kind: "convention",
+                name: "Article register",
+                statement: "Formal and objective.",
+              },
             ],
             steps: [
-              { reasoning: "News = formal/objective.", working: "formal", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "News = formal/objective.",
+                working: "formal",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Formal and objective",
             commonErrors: ["Choosing (b) — too casual."],
@@ -1747,11 +2990,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article checking", statement: "Check elements; calculate word distribution." },
+              {
+                kind: "skill",
+                name: "Article checking",
+                statement: "Check elements; calculate word distribution.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 4 equals 1 missing element.", working: "5 - 4 = 1", marks: 1, markCode: "AO2" },
-              { reasoning: "500 divided by 5 equals 100 words per paragraph.", working: "500 / 5 = 100", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 4 equals 1 missing element.",
+                working: "5 - 4 = 1",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "500 divided by 5 equals 100 words per paragraph.",
+                working: "500 / 5 = 100",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 1; (b) 100 words",
             commonErrors: ["Not calculating averages correctly."],

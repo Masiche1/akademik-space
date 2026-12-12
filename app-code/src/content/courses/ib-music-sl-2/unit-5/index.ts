@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "music-u5",
   code: "5",
   title: "Analysis and Aural Skills",
-  description: "Develop analytical listening techniques to identify musical elements and write informed analysis and commentary.",
+  description:
+    "Develop analytical listening techniques to identify musical elements and write informed analysis and commentary.",
   lessons: [lesson51, lesson52, lesson53],
 };

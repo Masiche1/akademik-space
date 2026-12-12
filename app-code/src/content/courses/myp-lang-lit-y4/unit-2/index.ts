@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "myl4u2",
   code: "2",
   title: "Register and Persuasion",
-  description: "Analyse register, modality and persuasive techniques in texts, and understand how language choices influence audiences.",
+  description:
+    "Analyse register, modality and persuasive techniques in texts, and understand how language choices influence audiences.",
   lessons: [lesson21, lesson22, lesson23],
 };

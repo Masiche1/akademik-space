@@ -316,7 +316,10 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "Layered lake sediments" },
               { id: "b", text: "Wind-blown loess" },
-              { id: "c", text: "Unsorted, unstratified sediment deposited by ice" },
+              {
+                id: "c",
+                text: "Unsorted, unstratified sediment deposited by ice",
+              },
               { id: "d", text: "Sorted sand and gravel from meltwater" },
             ],
             correctChoiceId: "c",

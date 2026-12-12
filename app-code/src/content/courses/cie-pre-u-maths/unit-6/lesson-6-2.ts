@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson62: Lesson = {
   id: "cipum-u6-lesson-6-2",
@@ -48,14 +49,82 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Definitions",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Hyperbolic definitions",
+                  columns: ["Function", "Definition", "Parity"],
+                  rows: [
+                    ["$\\sinh x$", "$\\frac{e^x-e^{-x}}{2}$", "odd"],
+                    ["$\\cosh x$", "$\\frac{e^x+e^{-x}}{2}$", "even"],
+                    ["$\\tanh x$", "$\\frac{\\sinh x}{\\cosh x}$", "odd"],
+                  ],
+                },
+              ],
+            },
             body: "**sinh x** = (e^x − e^(−x))/2 — odd function. **cosh x** = (e^x + e^(−x))/2 — even function. **tanh x** = sinh x/cosh x. **coth, sech, csch** defined analogously. All defined for all real x.",
           },
           {
             heading: "Key identities",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Key identities",
+                  columns: ["Identity", "Analogue"],
+                  rows: [
+                    ["$\\cosh^2x-\\sinh^2x=1$", "$\\cos^2+\\sin^2=1$"],
+                    ["$1-\\tanh^2x=\\text{sech}^2x$", "$\\sec^2=1+\\tan^2$"],
+                    [
+                      "$\\sinh2x=2\\sinh x\\cosh x$",
+                      "$\\sin2x=2\\sin x\\cos x$",
+                    ],
+                  ],
+                },
+              ],
+            },
             body: "**cosh²x − sinh²x = 1** (analogue of cos²+sin²=1). **1 − tanh²x = sech²x** (analogue of sec² = 1+tan²). **sinh(2x) = 2 sinh x cosh x**. **cosh(2x) = cosh²x + sinh²x = 2cosh²x−1 = 1+2sinh²x**.",
           },
           {
             heading: "Graphs and calculus",
+            figure: graphFigure({
+              x: [-3, 3],
+              y: [-4, 5],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-3, -10],
+                    [-2, -3.6],
+                    [-1, -1.2],
+                    [0, 0],
+                    [1, 1.2],
+                    [2, 3.6],
+                    [3, 10],
+                  ],
+                  label: "$\\sinh x$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [-3, 10],
+                    [-2, 3.8],
+                    [-1, 1.5],
+                    [0, 1],
+                    [1, 1.5],
+                    [2, 3.8],
+                    [3, 10],
+                  ],
+                  label: "$\\cosh x$",
+                },
+              ],
+              points: [{ at: [0, 1], label: "min of $\\cosh$" }],
+              caption:
+                "$\\sinh$ is S-shaped; $\\cosh$ is U-shaped with minimum $1$.",
+            }),
             body: "sinh x: S-shaped through origin. cosh x: U-shaped, minimum 1 at x=0. tanh x: S-shaped, asymptotes ±1. Derivatives: d/dx sinh = cosh, cosh = sinh, tanh = sech².",
           },
         ],
@@ -69,9 +138,91 @@ export const lesson62: Lesson = {
           problem: "Show cosh²x − sinh²x = 1.",
           solution:
             "cosh²x − sinh²x = [(e^x+e^(−x))/2]² − [(e^x−e^(−x))/2]² = (1/4)[(e^x+e^(−x))² − (e^x−e^(−x))²] = (1/4)(4) = 1.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Expansion",
+                columns: ["Term", "Value"],
+                rows: [
+                  ["$(e^x+e^{-x})^2-(e^x-e^{-x})^2$", "$4$"],
+                  ["$\\cosh^2x-\\sinh^2x$", "$\\frac14\\times4=1$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cipum-u6-h1-q31",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Evaluate $\\sinh(\\ln 2)$ exactly.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Working",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["$\\sinh x$", "$\\frac{e^x-e^{-x}}{2}$"],
+                  ["$e^{\\ln2}=2$, $e^{-\\ln2}=\\frac12$", ""],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "sinh",
+                statement: "$\\sinh x=\\frac{e^x-e^{-x}}{2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sinh(\\ln2)=\\frac{2-1/2}{2}=\\frac{3/2}{2}=\\frac34$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $\\frac34$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$\\frac34$",
+          },
+        },
+        {
+          id: "cipum-u6-h1-q32",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Show that $\\tanh^2 x + \\text{sech}^2 x = 1$.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "theorem",
+                name: "Identity",
+                statement: "Divide $\\cosh^2-\\sinh^2=1$ by $\\cosh^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\frac{\\cosh^2x-\\sinh^2x}{\\cosh^2x}=1 \\Rightarrow 1-\\tanh^2x=\\text{sech}^2x$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Hence $\\tanh^2x+\\text{sech}^2x=1$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Proven",
+          },
+        },
         {
           id: "cipum-u6-h1-q1",
           difficulty: "foundation",
@@ -85,7 +236,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "(e^x + e^(−x))/2" },
               { id: "d", text: "e^x" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -114,7 +265,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "e^(−x)" },
               { id: "d", text: "(e^x + e^(−x))/2" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -141,7 +292,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "cosh x / sinh x" },
               { id: "d", text: "1/sinh x" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -166,7 +317,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "0" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -193,7 +344,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Constant" },
               { id: "d", text: "Neither" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -220,7 +371,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Constant" },
               { id: "d", text: "Odd function" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -247,7 +398,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "−1" },
               { id: "d", text: "No minimum" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -270,7 +421,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "cosh x" },
               { id: "d", text: "−cosh x" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -297,7 +448,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "cosh x" },
               { id: "d", text: "sinh x" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -324,7 +475,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "Undefined" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -347,7 +498,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "0" },
               { id: "d", text: "1" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -370,7 +521,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "−1" },
               { id: "d", text: "∞" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -397,7 +548,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "sinh²x + cosh²x" },
               { id: "d", text: "2 sinh x cosh x" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -426,7 +577,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "2 sinh x cosh x" },
               { id: "d", text: "2 cosh x" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -455,7 +606,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "sech²x" },
               { id: "d", text: "csch²x" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -482,7 +633,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "1/cosh x" },
               { id: "d", text: "cosh x · sinh x" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -505,7 +656,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "sinh x/cosh x" },
               { id: "d", text: "1/sinh x" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -528,7 +679,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "1/cosh x" },
               { id: "d", text: "cosh x/sinh x" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -553,7 +704,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "−1" },
               { id: "d", text: "1" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -698,7 +849,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "∞" },
               { id: "d", text: "−1" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -788,7 +939,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "Undefined" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -908,14 +1059,83 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Iteration",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Iteration $x_{n+1}=g(x_n)$",
+                  columns: ["$n$", "$x_n$", "$g(x_n)$"],
+                  rows: [
+                    ["0", "$1.0000$", "$1.5000$"],
+                    ["1", "$1.5000$", "$1.4167$"],
+                    ["2", "$1.4167$", "$1.4142$"],
+                    ["3", "$1.4142$", "$\\approx\\sqrt2$"],
+                  ],
+                },
+              ],
+            },
             body: "Rewrite equation f(x) = 0 as x = g(x). Iterate x_{n+1} = g(x_n) starting from x₀. If converging, x_n → root. Convergence depends on |g′(root)| < 1.",
           },
           {
             heading: "Newton-Raphson",
+            figure: graphFigure({
+              x: [0, 2.5],
+              y: [-1, 4],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, -2],
+                    [1, -1],
+                    [1.5, 0.25],
+                    [1.75, 1.06],
+                    [2, 2],
+                    [2.5, 4.25],
+                  ],
+                  label: "$y=x^2-2$",
+                },
+              ],
+              points: [
+                { at: [1, -1], label: "$x_0=1$" },
+                { at: [1.5, 1], label: "tangent → $x_1$" },
+                { at: [1.414, 0], label: "$\\sqrt2$" },
+              ],
+              caption: "Newton-Raphson: follow tangents to the x-axis.",
+            }),
             body: "**x_{n+1} = x_n − f(x_n)/f′(x_n)**. Quadratic convergence — very fast. Needs f and f′. May fail if f′(x_n) = 0 or poor initial guess.",
           },
           {
             heading: "Sign change / bisection",
+            figure: graphFigure({
+              x: [0, 3],
+              y: [-2, 4],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, -2],
+                    [0.5, -1.75],
+                    [1, -1],
+                    [1.5, 0.25],
+                    [2, 2],
+                    [2.5, 4.25],
+                    [3, 7],
+                  ],
+                  label: "$y=x^2-2$",
+                },
+              ],
+              points: [
+                { at: [1, 0], label: "f(1)<0" },
+                { at: [2, 0], label: "f(2)>0" },
+                { at: [1.5, 0], label: "midpoint" },
+              ],
+              caption:
+                "Sign change between $x=1$ and $x=2$ → root exists in between.",
+            }),
             body: "If f(a) and f(b) have opposite signs, root in (a,b) (Intermediate Value Theorem). **Bisection**: evaluate midpoint, keep subinterval with sign change — halves error each step. Slow but guaranteed.",
           },
         ],
@@ -929,9 +1149,129 @@ export const lesson62: Lesson = {
           problem: "Find root of x² − 2 = 0 using Newton-Raphson from x₀ = 1.",
           solution:
             "f(x) = x²−2, f′(x) = 2x. x₁ = 1 − (−1)/2 = 1.5. x₂ = 1.5 − 0.25/3 = 1.4167 → √2 ≈ 1.4142.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Newton-Raphson iterations",
+                columns: ["$n$", "$x_n$", "$f(x_n)$"],
+                rows: [
+                  ["0", "$1$", "$-1$"],
+                  ["1", "$1.5$", "$0.25$"],
+                  ["2", "$1.4167$", "$\\approx0.0069$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cipum-u6-n1-q31",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Use the iteration $x_{n+1}=\\frac12\\left(x_n+\\frac{2}{x_n}\\right)$ starting from $x_0=2$ to find $\\sqrt2$ correct to 4 decimal places.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Iteration table",
+                columns: ["$n$", "$x_n$"],
+                rows: [
+                  ["0", "$2$"],
+                  ["1", "$1.5$"],
+                  ["2", "$1.4167$"],
+                  ["3", "$1.4142$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$\\sqrt2$", answer: 1.4142, tolerance: 0.0001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Iteration",
+                statement: "$x_{n+1}=g(x_n)$ until convergence.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Values converge: $2 \\to 1.5 \\to 1.4167 \\to 1.4142$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $\\approx1.4142$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\approx1.4142$",
+          },
+        },
+        {
+          id: "cipum-u6-n1-q32",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The equation $x^3 - x - 2 = 0$ has a root between $x=1$ and $x=2$. Use two steps of bisection to narrow the interval containing the root.",
+          figure: graphFigure({
+            x: [0.5, 2.5],
+            y: [-3, 5],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0.5, -2.4],
+                  [1, -2],
+                  [1.2, -1.57],
+                  [1.5, -0.625],
+                  [1.8, 0.632],
+                  [2, 4],
+                ],
+                label: "$y=x^3-x-2$",
+              },
+            ],
+            points: [{ at: [1.5, 0], label: "midpoint" }],
+            caption: "Sign change brackets the root near $x\\approx1.52$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Bisection",
+                statement:
+                  "Evaluate midpoint; keep subinterval with sign change.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$f(1.5)=-0.625<0$ → root in $(1.5,2)$; midpoint $1.75$: $f(1.75)=1.047>0$ → root in $(1.5,1.75)$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: root in $(1.5, 1.75)$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(Interval width halved twice.)",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(1.5, 1.75)$",
+          },
+        },
         {
           id: "cipum-u6-n1-q1",
           difficulty: "foundation",
@@ -945,7 +1285,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "x = f(x)" },
               { id: "d", text: "x = g(x)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -968,7 +1308,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "x_{n+1} = x_n²" },
               { id: "d", text: "x_{n+1} = x_n − f(x_n)/f′(x_n)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -997,7 +1337,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Derivative" },
               { id: "d", text: "Sign change indicating a root" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1024,7 +1364,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Cubic" },
               { id: "d", text: "Linear" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1053,7 +1393,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Always converges" },
               { id: "d", text: "g′ = 0" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1080,7 +1420,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "No root" },
               { id: "d", text: "Sign change → root exists between" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1107,7 +1447,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Halves the interval" },
               { id: "d", text: "Keeps it same" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1136,7 +1476,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Tangent line approximation" },
               { id: "d", text: "Bisection" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1163,7 +1503,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "y-intercept" },
               { id: "d", text: "Maximum" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1186,7 +1526,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Never fails" },
               { id: "d", text: "g is linear" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1215,7 +1555,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "1.25" },
               { id: "d", text: "0.5" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1242,7 +1582,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "f(x) and f′(x) = 3x² − 1" },
               { id: "d", text: "Only f′" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1265,7 +1605,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "1.25" },
               { id: "d", text: "1.75" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1288,7 +1628,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "0.25" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1315,7 +1655,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "f is continuous" },
               { id: "d", text: "f′(x_n) = 0 at some iterate" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1342,7 +1682,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Value where x = g(x)" },
               { id: "d", text: "Maximum" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1371,7 +1711,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "f(a)·f(b) > 0" },
               { id: "d", text: "No conditions" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1401,7 +1741,7 @@ export const lesson62: Lesson = {
               },
               { id: "d", text: "Uses more points" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1430,7 +1770,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "No method" },
               { id: "d", text: "Visualising iteration convergence" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1593,7 +1933,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Never guaranteed" },
               { id: "d", text: "f is linear" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1691,7 +2031,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "Neither" },
               { id: "d", text: "f(x) and its derivative" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [

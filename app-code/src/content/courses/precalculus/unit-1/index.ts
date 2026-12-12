@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "pc-u1",
   code: "1",
   title: "Polynomial and Rational Functions",
-  description: "Analyze polynomial graphs through degree, zeros, multiplicity, and end behavior; use polynomial division and root theorems; and interpret rational functions through their discontinuities, intercepts, and asymptotes.",
+  description:
+    "Analyze polynomial graphs through degree, zeros, multiplicity, and end behavior; use polynomial division and root theorems; and interpret rational functions through their discontinuities, intercepts, and asymptotes.",
   lessons: [lesson11, lesson12, lesson13],
 };

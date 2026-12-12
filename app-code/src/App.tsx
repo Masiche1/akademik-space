@@ -7,6 +7,7 @@ import CoursePage from "./pages/courses/page.tsx";
 import PracticePage from "./pages/practice/page.tsx";
 import ProgressPage from "./pages/progress/page.tsx";
 import CurriculumPage from "./pages/curricula/page.tsx";
+import SearchPage from "./pages/search/page.tsx";
 import SignInPage from "./pages/sign-in/page.tsx";
 import AccountPage from "./pages/account/page.tsx";
 import TeachPage from "./pages/teach/page.tsx";
@@ -34,6 +35,7 @@ export default function App() {
             <Route path="/progress" element={<ProgressPage />} />
             <Route path="/curricula/myp" element={<Navigate to="/curricula/ib" replace />} />
             <Route path="/curricula/:slug" element={<CurriculumPage />} />
+            <Route path="/search" element={<SearchPage />} />
             <Route path="/sign-in" element={<SignInPage />} />
             <Route path="/account" element={<AccountPage />} />
             <Route path="/teach" element={<TeachPage />} />

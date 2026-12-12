@@ -344,6 +344,79 @@ export const exam34: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u3-x4-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows how many books three children read. How many books were read altogether?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 7], y: [-2, 8] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 7] },
+              { t: "segment", from: [0, 0], to: [6, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 7], text: "7", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 4],
+                  [1, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 4.6], text: "A 4", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 6],
+                  [3.5, 6],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 6.6], text: "B 6", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [5, 0],
+                  [6, 0],
+                  [6, 3],
+                  [5, 3],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [5.5, 3.6], text: "C 3", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total books", answer: 13 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Data totals",
+                statement: "4 + 6 + 3 = 13.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add all three bar values.",
+                working: "4 + 6 + 3",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 13 books.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "13",
+            commonErrors: ["Missing one bar when adding."],
+          },
+        },
       ],
     },
   ],

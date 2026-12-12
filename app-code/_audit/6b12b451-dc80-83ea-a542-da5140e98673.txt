@@ -1,0 +1,559 @@
+
+===== [user] =====
+###
+
+$5,000 is invested at 3% annual interest, compounded monthly, for 10 years. Find the final amount.
+
+$6,746.77
+
+$6,719.58
+
+$6,500.00
+
+$5,150.00
+
+===== [assistant] =====
+<badge color="success">Correct answer: $6,746.77</badge>
+
+**Formula:**
+
+\[
+A=P\left(1+\frac{r}{n}\right)^{nt}
+\]
+
+Where:
+- \(P=5000\)
+- \(r=0.03\)
+- \(n=12\)
+- \(t=10\)
+
+**Substitution:**
+
+\[
+A=5000\left(1+\frac{0.03}{12}\right)^{12(10)}
+\]
+
+\[
+A=5000(1.0025)^{120}
+\]
+
+\[
+\boxed{A=\$6,746.77}
+\]
+
+**Final answer: Option 1 — $6,746.77.**
+
+===== [user] =====
+###
+
+A dataset has a mean of 60 and a standard deviation of 8. Find the range that contains about 68% of values.
+
+36 to 84
+
+44 to 76
+
+52 to 68
+
+60 to 68
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2 — 44 to 76</badge>
+
+**Using the Empirical Rule (68–95–99.7 rule):**
+
+Approximately 68% of values in a normal distribution lie within **1 standard deviation** of the mean.
+
+\[
+\text{Range}=\mu\pm\sigma
+\]
+
+Given:
+- Mean (\(\mu\)) = 60
+- Standard deviation (\(\sigma\)) = 8
+
+Lower limit:
+
+\[
+60-8=52
+\]
+
+Upper limit:
+
+\[
+60+8=68
+\]
+
+\[
+\boxed{52\text{ to }68}
+\]
+
+<badge color="success">Correct option: 3 — 52 to 68</badge>
+
+
+
+===== [user] =====
+###
+
+A study asks people to self-report their opinions, without manipulating anything. What type of study is this?
+
+Experiment
+
+Observational study
+
+Simulation
+
+Survey
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2 — Observational study</badge>
+
+**Explanation:**
+
+An observational study involves collecting information from participants without manipulating variables or imposing treatments.
+
+Here, researchers simply ask people to report their opinions and observe their responses.
+
+- **Experiment:** Researchers manipulate variables or apply treatments.
+- **Observational study:** Researchers collect data without intervention.
+- **Simulation:** Uses a model to imitate a real-world process.
+- **Survey:** A method of collecting data by asking questions.
+
+**Important distinction:** A survey is the data collection method, while an observational study is the broader study design.
+
+**Correct option: 2 — Observational study.**
+
+===== [user] =====
+###
+
+An observational study can prove causation.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: False</badge>
+
+**Explanation:**
+
+An observational study cannot establish cause and effect because researchers do not manipulate variables or control all possible confounding factors.
+
+It can identify **associations or correlations**, but correlation does not necessarily imply causation.
+
+**Correct option: False.**
+
+===== [user] =====
+###### ra 2 EHS B
+
+###### Question 4
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Match each term to its meaning.
+
+**Drag the correct answers infront of the prompts to match the following**
+
+Prompts
+
+Answers
+
+Empirical rule
+
+the 68-95-99.7 rule for normal distributions
+
+svg
+
+Z-score
+
+natural variation in results between repeated samples
+
+svg
+
+Sampling variability
+
+measures how many standard deviations a value is from the mean
+
+svg
+
+Standard deviation
+
+measures how spread out values are around the mean
+
+===== [assistant] =====
+### Question 4 — Correct Matching
+
+| Term | Correct meaning |
+|---|---|
+| **1. Empirical rule** | The 68-95-99.7 rule for normal distributions |
+| **2. Z-score** | Measures how many standard deviations a value is from the mean |
+| **3. Sampling variability** | Natural variation in results between repeated samples |
+| **4. Standard deviation** | Measures how spread out values are around the mean |
+
+**All four matches are correct as shown.**
+
+===== [user] =====
+###
+
+A study randomly assigns people to a treatment group and a control group. What type of study is this?
+
+Experiment
+
+Census
+
+Survey
+
+Observational study
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 1 — Experiment</badge>
+
+**Explanation:**
+
+An experiment involves researchers actively assigning participants to different groups and applying treatments or interventions.
+
+Here:
+- **Treatment group:** Receives the treatment.
+- **Control group:** Does not receive the treatment or receives a placebo.
+- **Random assignment:** Helps reduce bias and balance differences between groups.
+
+**Correct option: Experiment.**
+
+===== [user] =====
+###### Question 6
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Match each study type to its definition.
+
+**Drag the correct answers infront of the prompts to match the following**
+
+Prompts
+
+Answers
+
+Census
+
+self-reported answers, nothing manipulated
+
+svg
+
+Survey
+
+researcher records data without manipulating anything
+
+svg
+
+Experiment
+
+data collected from every member of the population
+
+svg
+
+Observational study
+
+researcher manipulates a treatment, ideally with random assignment
+
+svg
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 55m 02s
+
+**1**
+
+svg
+
+**2**
+
+===== [assistant] =====
+### Question 6 — Correct Matching
+
+| Study type | Correct definition |
+|---|---|
+| **1. Census** | Data collected from every member of the population |
+| **2. Survey** | Self-reported answers, nothing manipulated |
+| **3. Experiment** | Researcher manipulates a treatment, ideally with random assignment |
+| **4. Observational study** | Researcher records data without manipulating anything |
+
+**All four correct matches are listed above.**
+
+===== [user] =====
+###
+
+A researcher divides a population into subgroups and samples proportionally from each one. What sampling method is this?
+
+Cluster sample
+
+Stratified sample
+
+Simple random sample
+
+Systematic sample
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2 — Stratified sample</badge>
+
+**Explanation:**
+
+Stratified sampling involves:
+
+1. Dividing the population into subgroups (strata) based on shared characteristics.
+2. Randomly selecting participants from each subgroup.
+3. Selecting participants proportionally to each subgroup's population size.
+
+**Example:** A school has 600 students:
+- Grade 10: 200 students
+- Grade 11: 250 students
+- Grade 12: 150 students
+
+For a sample of 120 students, select proportionally:
+- Grade 10: 40
+- Grade 11: 50
+- Grade 12: 30
+
+**Correct option: Stratified sample.**
+
+===== [user] =====
+**Using the same dataset (mean 60, standard deviation 8), find the z-score for a value of 76.**
+
+===== [assistant] =====
+**Formula:**
+
+\[
+z=\frac{x-\mu}{\sigma}
+\]
+
+Where:
+- \(x=76\) (value)
+- \(\mu=60\) (mean)
+- \(\sigma=8\) (standard deviation)
+
+**Substitution:**
+
+\[
+z=\frac{76-60}{8}
+\]
+
+\[
+z=\frac{16}{8}
+\]
+
+\[
+\boxed{z=2}
+\]
+
+<badge color="success">Final answer: 2</badge>
+
+**Interpretation:** The value 76 is **2 standard deviations above the mean**.
+
+===== [user] =====
+###
+
+An online poll lets anyone click to vote. What sampling method is this?
+
+Convenience sample
+
+Simple random sample
+
+Voluntary response sample
+
+Systematic sample
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 3 — Voluntary response sample</badge>
+
+**Explanation:**
+
+A voluntary response sample occurs when people choose themselves whether to participate in a study or poll.
+
+In this case, anyone can click to vote, meaning participation is entirely voluntary.
+
+**Correct option: Voluntary response sample.**
+
+===== [user] =====
+###
+
+A convenience sample is prone to undercoverage bias.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+**Explanation:**
+
+A convenience sample selects participants who are easiest to reach or readily available.
+
+This can lead to **undercoverage bias** because some groups in the population may be less likely to be included or may be completely excluded.
+
+**Correct answer: True.**
+
+===== [user] =====
+###
+
+Using the same dataset (mean 60, standard deviation 8), find the range that contains about 95% of values.
+
+60 to 76
+
+36 to 84
+
+44 to 76
+
+52 to 68
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2 — 36 to 84</badge>
+
+**Explanation:**
+
+Using the Empirical Rule (68–95–99.7 rule), approximately 95% of values lie within **2 standard deviations** of the mean.
+
+Given:
+- Mean = 60
+- Standard deviation = 8
+
+Lower limit:
+
+\[
+60-2(8)=44
+\]
+
+Upper limit:
+
+\[
+60+2(8)=76
+\]
+
+\[
+\boxed{44\text{ to }76}
+\]
+
+<badge color="success">Correct option: 3 — 44 to 76</badge>
+
+===== [user] =====
+###
+
+Using the same dataset (mean 60, standard deviation 8), find the z-score for a value of 44.
+
+−16
+
+2
+
+−1
+
+−2
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 4 — −2</badge>
+
+**Formula:**
+
+\[
+z=\frac{x-\mu}{\sigma}
+\]
+
+Given:
+- \(x=44\)
+- Mean = 60
+- Standard deviation = 8
+
+**Substitution:**
+
+\[
+z=\frac{44-60}{8}
+\]
+
+\[
+z=\frac{-16}{8}
+\]
+
+\[
+\boxed{z=-2}
+\]
+
+**Interpretation:** The value 44 is 2 standard deviations below the mean.
+
+**Correct option: 4 — −2.**
+
+===== [user] =====
+###
+
+A well-designed, randomized experiment can support a causal claim.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+**Explanation:**
+
+A well-designed randomized experiment can support causal claims because:
+
+- Researchers manipulate the independent variable.
+- Participants are randomly assigned to treatment and control groups.
+- Random assignment helps reduce confounding variables and selection bias.
+- Differences in outcomes can therefore be attributed more confidently to the treatment.
+
+**Correct answer: True.**
+
+===== [user] =====
+###
+
+The empirical rule states that about 99.7% of values fall within 3 standard deviations of the mean.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+**Explanation:**
+
+The Empirical Rule (68–95–99.7 rule) states that for a normal distribution:
+
+- **68%** of values fall within 1 standard deviation.
+- **95%** fall within 2 standard deviations.
+- **99.7%** fall within 3 standard deviations.
+
+<LearningViz type_id="COMMON_NORMAL_INTERVALS" initial_values={{z:3}}/>
+
+**Correct answer: True.**
+
+===== [user] =====
+###
+
+A voluntary response sample tends to underrepresent strong opinions.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">False</badge>
+
+A voluntary response sample tends to **overrepresent people with strong opinions**, because they are more likely to choose to participate.

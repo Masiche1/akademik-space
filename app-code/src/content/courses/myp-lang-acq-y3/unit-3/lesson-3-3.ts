@@ -12,17 +12,34 @@ export const lesson33: Lesson = {
     "Criterion D: Writing",
   ],
   vocabulary: [
-    { term: "Global issue", definition: "A problem affecting people worldwide: climate change, pollution, poverty." },
-    { term: "Environment", definition: "The natural world: air, water, land, plants and animals." },
-    { term: "Pollution", definition: "Harmful substances in air, water or land." },
-    { term: "Recycle", definition: "To process used materials so they can be used again." },
-    { term: "Cultural exchange", definition: "Sharing ideas, food and customs between different cultures." },
+    {
+      term: "Global issue",
+      definition:
+        "A problem affecting people worldwide: climate change, pollution, poverty.",
+    },
+    {
+      term: "Environment",
+      definition: "The natural world: air, water, land, plants and animals.",
+    },
+    {
+      term: "Pollution",
+      definition: "Harmful substances in air, water or land.",
+    },
+    {
+      term: "Recycle",
+      definition: "To process used materials so they can be used again.",
+    },
+    {
+      term: "Cultural exchange",
+      definition: "Sharing ideas, food and customs between different cultures.",
+    },
   ],
   concepts: [
     {
       id: "mla3-u3-global-issues",
       title: "Discussing global issues",
-      skill: "Talk about environmental and social issues using simple present perfect and opinion language.",
+      skill:
+        "Talk about environmental and social issues using simple present perfect and opinion language.",
       lesson: {
         sections: [
           {
@@ -39,11 +56,15 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Issue discussion", statement: "Opinion + because + reason + solution (should/must)" },
+          {
+            name: "Issue discussion",
+            statement: "Opinion + because + reason + solution (should/must)",
+          },
         ],
         workedExample: {
           problem: "Give your opinion on plastic pollution in two sentences.",
-          solution: "'I think plastic pollution is a serious problem because it harms sea animals. We should stop using single-use plastic bags.'",
+          solution:
+            "'I think plastic pollution is a serious problem because it harms sea animals. We should stop using single-use plastic bags.'",
         },
       },
       questions: [
@@ -64,10 +85,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Recycling", statement: "Processing used materials for reuse." },
+              {
+                kind: "definition",
+                name: "Recycling",
+                statement: "Processing used materials for reuse.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — recycling = reusing materials.", working: "reusing materials", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — recycling = reusing materials.",
+                working: "reusing materials",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Reusing materials to make new things",
             commonErrors: ["Confusing recycling with waste."],
@@ -82,15 +113,37 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Environmental language", statement: "Present perfect for what has happened to the environment." },
+              {
+                kind: "skill",
+                name: "Environmental language",
+                statement:
+                  "Present perfect for what has happened to the environment.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — real environmental issue named.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct have/has + participle.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — accurate vocabulary and punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — real environmental issue named.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct have/has + participle.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — accurate vocabulary and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Pollution has damaged many rivers.'",
-            commonErrors: ["Past simple with specific time instead of present perfect."],
+            commonErrors: [
+              "Past simple with specific time instead of present perfect.",
+            ],
             examinerNote: "Must use present perfect.",
           },
         },
@@ -108,16 +161,44 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Issue comprehension", statement: "Extract achievements, problems and implied solutions." },
+              {
+                kind: "skill",
+                name: "Issue comprehension",
+                statement:
+                  "Extract achievements, problems and implied solutions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — collected/recycled 100+ items of paper/plastic/cans.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — problem: some students use wrong bin.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — solution: remind students / use correct bins ('do better').", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — all three parts answered clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — collected/recycled 100+ items of paper/plastic/cans.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — problem: some students use wrong bin.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — solution: remind students / use correct bins ('do better').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — all three parts answered clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Recycled 100+ items; problem = wrong bin use; solution = remind students to sort properly.",
-            commonErrors: ["Saying the project 'failed' — it is working but needs improvement."],
+            finalAnswer:
+              "Recycled 100+ items; problem = wrong bin use; solution = remind students to sort properly.",
+            commonErrors: [
+              "Saying the project 'failed' — it is working but needs improvement.",
+            ],
             examinerNote: "All three questions must be answered.",
           },
         },
@@ -127,27 +208,90 @@ export const lesson33: Lesson = {
           totalMarks: 8,
           stem: "Write a short opinion piece about an environmental issue for a school magazine.",
           parts: [
-            { label: "a", prompt: "Name the issue and give your opinion.", marks: 2 },
-            { label: "b", prompt: "Give two reasons or facts supporting your view.", marks: 3 },
-            { label: "c", prompt: "Suggest one solution using should/must.", marks: 2 },
-            { label: "d", prompt: "End with a call to action for readers.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Name the issue and give your opinion.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give two reasons or facts supporting your view.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Suggest one solution using should/must.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "End with a call to action for readers.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion writing", statement: "Opinion + reasons + solution + call to action." },
+              {
+                kind: "skill",
+                name: "Opinion writing",
+                statement: "Opinion + reasons + solution + call to action.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — clear issue + opinion stated.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — accurate issue vocabulary.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — two valid reasons/facts.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion D: Writing — reasons expressed clearly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct grammar throughout.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — solution uses should/must appropriately.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — modal + base verb correct.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — effective call to action.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — clear issue + opinion stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — accurate issue vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — two valid reasons/facts.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — reasons expressed clearly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — correct grammar throughout.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — solution uses should/must appropriately.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — modal + base verb correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion C: Speaking — effective call to action.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Issue + opinion + 2 reasons + solution + call to action.",
+            finalAnswer:
+              "Issue + opinion + 2 reasons + solution + call to action.",
             commonErrors: ["Opinion with no reasons."],
             examinerNote: "All four elements required.",
           },
@@ -169,10 +313,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Pollution", statement: "Harmful substances contaminating air, water or land." },
+              {
+                kind: "definition",
+                name: "Pollution",
+                statement:
+                  "Harmful substances contaminating air, water or land.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — pollution = harmful substances.", working: "harmful substances", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — pollution = harmful substances.",
+                working: "harmful substances",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** Harmful substances in air, water or land",
             commonErrors: ["Confusing with recycling."],
@@ -196,10 +351,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Global issue", statement: "A problem affecting people worldwide." },
+              {
+                kind: "definition",
+                name: "Global issue",
+                statement: "A problem affecting people worldwide.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — climate change is worldwide.", working: "climate change", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — climate change is worldwide.",
+                working: "climate change",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Climate change affects people worldwide",
             commonErrors: ["Choosing a personal problem."],
@@ -223,13 +388,25 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present perfect for issues", statement: "have/has + participle for what has happened." },
+              {
+                kind: "convention",
+                name: "Present perfect for issues",
+                statement: "have/has + participle for what has happened.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'has damaged' is correct present perfect.", working: "has damaged", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'has damaged' is correct present perfect.",
+                working: "has damaged",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Pollution has damaged many rivers.",
-            commonErrors: ["Using past simple with no time or present continuous."],
+            commonErrors: [
+              "Using past simple with no time or present continuous.",
+            ],
             examinerNote: "D1 for (a).",
           },
         },
@@ -243,19 +420,33 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "The ocean is dirty." },
               { id: "b", text: "I saw plastic on the beach." },
-              { id: "c", text: "We should stop using single-use plastic bags." },
+              {
+                id: "c",
+                text: "We should stop using single-use plastic bags.",
+              },
               { id: "d", text: "Plastic is everywhere." },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Solution language", statement: "'We should/must...' proposes solutions." },
+              {
+                kind: "skill",
+                name: "Solution language",
+                statement: "'We should/must...' proposes solutions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'should stop using' is a solution.", working: "should stop using", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'should stop using' is a solution.",
+                working: "should stop using",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(c)** We should stop using single-use plastic bags.",
+            finalAnswer:
+              "**(c)** We should stop using single-use plastic bags.",
             commonErrors: ["Choosing a problem statement."],
             examinerNote: "C1 for (b).",
           },
@@ -276,19 +467,34 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Fewer cars have helped." },
               { id: "b", text: "Our city has rivers." },
-              { id: "c", text: "Plastic waste is a serious problem that needs action." },
+              {
+                id: "c",
+                text: "Plastic waste is a serious problem that needs action.",
+              },
               { id: "d", text: "Air quality has improved." },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Fact vs opinion", statement: "'Serious problem that needs action' is a judgement." },
+              {
+                kind: "skill",
+                name: "Fact vs opinion",
+                statement:
+                  "'Serious problem that needs action' is a judgement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'serious problem' + 'needs action' = opinion/judgement.", working: "serious problem", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'serious problem' + 'needs action' = opinion/judgement.",
+                working: "serious problem",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** Plastic waste is a serious problem that needs action.",
+            finalAnswer:
+              "**(c)** Plastic waste is a serious problem that needs action.",
             commonErrors: ["Choosing a factual statement."],
             examinerNote: "B1 for (c).",
           },
@@ -301,7 +507,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Give an opinion with a reason and a suggestion" },
+              {
+                id: "a",
+                text: "Give an opinion with a reason and a suggestion",
+              },
               { id: "b", text: "Ignore the problem" },
               { id: "c", text: "Only talk about facts, no views" },
               { id: "d", text: "Just complain with no reasons" },
@@ -310,12 +519,23 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Issue discussion", statement: "Opinion + reason + solution = strong discussion." },
+              {
+                kind: "skill",
+                name: "Issue discussion",
+                statement: "Opinion + reason + solution = strong discussion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — opinion + reason + suggestion is the full structure.", working: "opinion + reason + suggestion", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — opinion + reason + suggestion is the full structure.",
+                working: "opinion + reason + suggestion",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** Give an opinion with a reason and a suggestion",
+            finalAnswer:
+              "**(a)** Give an opinion with a reason and a suggestion",
             commonErrors: ["Choosing complaint-only or facts-only."],
             examinerNote: "C1 for (b).",
           },
@@ -337,10 +557,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting issues", statement: "Count the named problems." },
+              {
+                kind: "skill",
+                name: "Counting issues",
+                statement: "Count the named problems.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — air pollution, plastic waste, deforestation = 3.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — air pollution, plastic waste, deforestation = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'animals' as a problem."],
@@ -367,11 +597,28 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Suggestion counting", statement: "Modal verbs mark suggestions; count those about recycling/waste." },
+              {
+                kind: "skill",
+                name: "Suggestion counting",
+                statement:
+                  "Modal verbs mark suggestions; count those about recycling/waste.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — should, must, could, have to = 4 suggestions.", working: "4", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — recycle paper/plastic + stop single-use bags = 2 about recycling/waste.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — should, must, could, have to = 4 suggestions.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — recycle paper/plastic + stop single-use bags = 2 about recycling/waste.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4 suggestions; 2 about recycling/waste.",
             commonErrors: ["Counting 'protect animals' as recycling."],
@@ -386,11 +633,25 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present perfect for issues", statement: "have/has + participle for what has happened." },
+              {
+                kind: "convention",
+                name: "Present perfect for issues",
+                statement: "have/has + participle for what has happened.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — real environmental problem named.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct present perfect form.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — real environmental problem named.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct present perfect form.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Air pollution has made the city smell bad.'",
             commonErrors: ["Past simple with specific time."],
@@ -405,14 +666,33 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion + reason + solution", statement: "Opinion + because + reason + should/must solution." },
+              {
+                kind: "skill",
+                name: "Opinion + reason + solution",
+                statement: "Opinion + because + reason + should/must solution.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — clear opinion on deforestation.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — reason given correctly.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — suggestion with should/must correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — clear opinion on deforestation.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion D: Writing — reason given correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — suggestion with should/must correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I think deforestation is terrible because it destroys animal homes. We must plant more trees.'",
+            finalAnswer:
+              "e.g. 'I think deforestation is terrible because it destroys animal homes. We must plant more trees.'",
             commonErrors: ["Opinion with no reason or solution."],
             examinerNote: "All three elements needed.",
           },
@@ -431,16 +711,42 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Issue comprehension", statement: "Extract actions, problems and implied solutions." },
+              {
+                kind: "skill",
+                name: "Issue comprehension",
+                statement: "Extract actions, problems and implied solutions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — planted trees, posters, collected litter.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — problem: some classes did not take part.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — solution: involve every class next year.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — all three parts clear.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — planted trees, posters, collected litter.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — problem: some classes did not take part.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — solution: involve every class next year.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion C: Speaking — all three parts clear.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Planted trees/posters/litter pick; problem = some classes absent; solution = involve all.",
-            commonErrors: ["Saying it 'failed' — it was a success with one gap."],
+            finalAnswer:
+              "Planted trees/posters/litter pick; problem = some classes absent; solution = involve all.",
+            commonErrors: [
+              "Saying it 'failed' — it was a success with one gap.",
+            ],
             examinerNote: "All three answers needed.",
           },
         },
@@ -450,25 +756,73 @@ export const lesson33: Lesson = {
           totalMarks: 6,
           stem: "Write a short opinion piece about an environmental issue for a school magazine.",
           parts: [
-            { label: "a", prompt: "Name the issue and give your opinion.", marks: 2 },
-            { label: "b", prompt: "Give two reasons or facts supporting your view.", marks: 2 },
-            { label: "c", prompt: "Suggest one solution using should/must.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Name the issue and give your opinion.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give two reasons or facts supporting your view.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Suggest one solution using should/must.",
+              marks: 1,
+            },
             { label: "d", prompt: "End with a call to action.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion writing", statement: "Opinion + reasons + solution + call to action." },
+              {
+                kind: "skill",
+                name: "Opinion writing",
+                statement: "Opinion + reasons + solution + call to action.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — clear issue + opinion.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — accurate issue vocabulary.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — two valid reasons/facts.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion D: Writing — reasons expressed clearly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — should/must + base verb correct.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — effective call to action.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — clear issue + opinion.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — accurate issue vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — two valid reasons/facts.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — reasons expressed clearly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — should/must + base verb correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion C: Speaking — effective call to action.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Issue + opinion + 2 reasons + solution + call to action.",
+            finalAnswer:
+              "Issue + opinion + 2 reasons + solution + call to action.",
             commonErrors: ["Opinion with no reasons."],
             examinerNote: "All four elements required.",
           },
@@ -478,7 +832,8 @@ export const lesson33: Lesson = {
     {
       id: "mla3-u3-cultural-exchange",
       title: "Cultural exchange and communication across cultures",
-      skill: "Discuss cultural exchange topics and communicate respectfully about cultural differences.",
+      skill:
+        "Discuss cultural exchange topics and communicate respectfully about cultural differences.",
       lesson: {
         sections: [
           {
@@ -495,11 +850,17 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Cultural talk", statement: "In my culture we... / That's interesting — how is it in your country?" },
+          {
+            name: "Cultural talk",
+            statement:
+              "In my culture we... / That's interesting — how is it in your country?",
+          },
         ],
         workedExample: {
-          problem: "A classmate asks 'What do people eat in your country?' How do you answer?",
-          solution: "'In my country, we eat rice with most meals. We also have a traditional dish called [name] for celebrations.'",
+          problem:
+            "A classmate asks 'What do people eat in your country?' How do you answer?",
+          solution:
+            "'In my country, we eat rice with most meals. We also have a traditional dish called [name] for celebrations.'",
         },
       },
       questions: [
@@ -513,19 +874,33 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Travelling for work" },
               { id: "b", text: "Trading money between countries" },
-              { id: "c", text: "Sharing ideas, food and customs between cultures" },
+              {
+                id: "c",
+                text: "Sharing ideas, food and customs between cultures",
+              },
               { id: "d", text: "Learning only English" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cultural exchange", statement: "Sharing customs, food, ideas between cultures." },
+              {
+                kind: "definition",
+                name: "Cultural exchange",
+                statement: "Sharing customs, food, ideas between cultures.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — cultural exchange = sharing between cultures.", working: "sharing ideas/food/customs", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — cultural exchange = sharing between cultures.",
+                working: "sharing ideas/food/customs",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** Sharing ideas, food and customs between cultures",
+            finalAnswer:
+              "**(c)** Sharing ideas, food and customs between cultures",
             commonErrors: ["Confusing with economic trade."],
             examinerNote: "B1 for (b).",
           },
@@ -538,13 +913,28 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Describing own culture", statement: "Use 'In my country/culture, we...' + present simple." },
+              {
+                kind: "skill",
+                name: "Describing own culture",
+                statement:
+                  "Use 'In my country/culture, we...' + present simple.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — real custom described.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct 'we' + present simple + punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion C: Speaking — real custom described.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct 'we' + present simple + punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'In my culture, we eat dinner together as a family every evening.'",
+            finalAnswer:
+              "e.g. 'In my culture, we eat dinner together as a family every evening.'",
             commonErrors: ["Using 'I' instead of 'we' for customs."],
             examinerNote: "Must be a genuine custom.",
           },
@@ -557,15 +947,41 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respectful response", statement: "Correct 'weird' politely; share positively; invite curiosity." },
+              {
+                kind: "context",
+                name: "Respectful response",
+                statement:
+                  "Correct 'weird' politely; share positively; invite curiosity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — polite correction: 'It's not weird, it's just different' or similar.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — positive framing: 'It's delicious — would you like to try?'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B: Reading — recognizes 'weird' is judgemental.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — responses grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — polite correction: 'It's not weird, it's just different' or similar.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — positive framing: 'It's delicious — would you like to try?'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — recognizes 'weird' is judgemental.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — responses grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'It's not weird — it's just different! It's actually delicious. Would you like to try some?'",
+            finalAnswer:
+              "e.g. 'It's not weird — it's just different! It's actually delicious. Would you like to try some?'",
             commonErrors: ["Agreeing that it is 'weird' or getting angry."],
             examinerNote: "Two distinct respectful responses needed.",
           },
@@ -576,26 +992,93 @@ export const lesson33: Lesson = {
           totalMarks: 8,
           stem: "Write a 'My Culture' page for an international class magazine.",
           parts: [
-            { label: "a", prompt: "Describe one tradition or festival from your culture (3 sentences).", marks: 3 },
-            { label: "b", prompt: "Describe one food or dish and when people eat it.", marks: 2 },
-            { label: "c", prompt: "Invite readers to ask you questions or share their own culture.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Describe one tradition or festival from your culture (3 sentences).",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Describe one food or dish and when people eat it.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Invite readers to ask you questions or share their own culture.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cultural self-presentation", statement: "Accurate cultural facts + welcoming tone." },
+              {
+                kind: "skill",
+                name: "Cultural self-presentation",
+                statement: "Accurate cultural facts + welcoming tone.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — tradition described accurately.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion D: Writing — correct grammar and vocabulary.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion C: Speaking — clear, engaging description.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion B: Reading — food + eating context accurate.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion D: Writing — correct 'we eat' present simple.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — welcoming invitation to readers.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — correct question/invitation form.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — invitation is clear and encouraging.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — tradition described accurately.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — clear, engaging description.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — food + eating context accurate.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct 'we eat' present simple.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — welcoming invitation to readers.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — correct question/invitation form.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — invitation is clear and encouraging.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Tradition (3 sentences) + food description + welcoming invitation.",
+            finalAnswer:
+              "Tradition (3 sentences) + food description + welcoming invitation.",
             commonErrors: ["Invented traditions.", "No invitation to readers."],
             examinerNote: "Cultural accuracy is essential.",
           },
@@ -611,18 +1094,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "Learning English grammar" },
               { id: "b", text: "Travelling for business" },
               { id: "c", text: "Buying goods from another country" },
-              { id: "d", text: "An international food festival where students share dishes" },
+              {
+                id: "d",
+                text: "An international food festival where students share dishes",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cultural exchange", statement: "Sharing food, customs, ideas between cultures." },
+              {
+                kind: "definition",
+                name: "Cultural exchange",
+                statement: "Sharing food, customs, ideas between cultures.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — food festival shares culture between groups.", working: "food festival", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — food festival shares culture between groups.",
+                working: "food festival",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** An international food festival where students share dishes",
+            finalAnswer:
+              "**(d)** An international food festival where students share dishes",
             commonErrors: ["Confusing with economic trade."],
             examinerNote: "B1 for (b).",
           },
@@ -644,10 +1141,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Cultural talk", statement: "'In my country/culture, we...' uses 'we' for customs." },
+              {
+                kind: "convention",
+                name: "Cultural talk",
+                statement:
+                  "'In my country/culture, we...' uses 'we' for customs.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'In my country, we...' is neutral and respectful.", working: "In my country, we", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'In my country, we...' is neutral and respectful.",
+                working: "In my country, we",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** In my country, we...",
             commonErrors: ["Choosing judgemental or overgeneralising phrases."],
@@ -665,18 +1173,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "That's strange, I don't get it." },
               { id: "b", text: "That's weird." },
               { id: "c", text: "You should do it my way." },
-              { id: "d", text: "That's interesting — how is it in your country?" },
+              {
+                id: "d",
+                text: "That's interesting — how is it in your country?",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respectful responses", statement: "Neutral, curious responses respect differences." },
+              {
+                kind: "context",
+                name: "Respectful responses",
+                statement: "Neutral, curious responses respect differences.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — C is curious and respectful.", working: "That's interesting", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — C is curious and respectful.",
+                working: "That's interesting",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(d)** That's interesting — how is it in your country?",
+            finalAnswer:
+              "**(d)** That's interesting — how is it in your country?",
             commonErrors: ["Choosing judgemental 'weird'/'strange'."],
             examinerNote: "C1 for (c).",
           },
@@ -698,10 +1220,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Neutral language", statement: "'Weird'/'strange' sound judgemental; use neutral words." },
+              {
+                kind: "convention",
+                name: "Neutral language",
+                statement:
+                  "'Weird'/'strange' sound judgemental; use neutral words.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'weird' is judgemental.", working: "weird", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'weird' is judgemental.",
+                working: "weird",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** weird",
             commonErrors: ["Choosing neutral words like 'different'."],
@@ -723,7 +1255,10 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It is too formal" },
-              { id: "b", text: "It judges someone's culture as 'boring' — disrespectful" },
+              {
+                id: "b",
+                text: "It judges someone's culture as 'boring' — disrespectful",
+              },
               { id: "c", text: "It asks a question" },
               { id: "d", text: "It is grammatically wrong" },
             ],
@@ -731,12 +1266,23 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respectful talk", statement: "Calling a tradition 'boring' judges it." },
+              {
+                kind: "context",
+                name: "Respectful talk",
+                statement: "Calling a tradition 'boring' judges it.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'boring' dismisses someone's meaningful custom.", working: "boring = judgement", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'boring' dismisses someone's meaningful custom.",
+                working: "boring = judgement",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** It judges someone's culture as 'boring' — disrespectful",
+            finalAnswer:
+              "**(b)** It judges someone's culture as 'boring' — disrespectful",
             commonErrors: ["Missing the judgement."],
             examinerNote: "B1 for (b).",
           },
@@ -750,7 +1296,10 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "I don't want to talk about it." },
-              { id: "b", text: "In my country, we eat [dish] with most meals. It's delicious — would you like to try some?" },
+              {
+                id: "b",
+                text: "In my country, we eat [dish] with most meals. It's delicious — would you like to try some?",
+              },
               { id: "c", text: "You probably wouldn't understand." },
               { id: "d", text: "We eat strange food you wouldn't like." },
             ],
@@ -758,12 +1307,23 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Cultural sharing", statement: "Describe positively + invite curiosity." },
+              {
+                kind: "context",
+                name: "Cultural sharing",
+                statement: "Describe positively + invite curiosity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — B answers positively and invites sharing.", working: "positive + invitation", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — B answers positively and invites sharing.",
+                working: "positive + invitation",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(b)** In my country, we eat [dish] with most meals. It's delicious — would you like to try some?",
+            finalAnswer:
+              "**(b)** In my country, we eat [dish] with most meals. It's delicious — would you like to try some?",
             commonErrors: ["Choosing dismissive or negative responses."],
             examinerNote: "C1 for (b).",
           },
@@ -785,10 +1345,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting activities", statement: "Each sharing activity counts once." },
+              {
+                kind: "skill",
+                name: "Counting activities",
+                statement: "Each sharing activity counts once.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — food, greetings, clothes = 3 activities.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — food, greetings, clothes = 3 activities.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting '12 countries' as an activity."],
@@ -815,11 +1385,28 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Custom counting", statement: "Each described custom counts; 'we' marks group customs." },
+              {
+                kind: "skill",
+                name: "Custom counting",
+                statement:
+                  "Each described custom counts; 'we' marks group customs.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — customs: family dinner, new clothes, gifts, hugs/king cake — count as 4 (dinner, clothes+gifts could be one).", working: "4", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'we' appears for group customs throughout.", working: "4", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — customs: family dinner, new clothes, gifts, hugs/king cake — count as 4 (dinner, clothes+gifts could be one).",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'we' appears for group customs throughout.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4 customs; 'we' used for group throughout.",
             commonErrors: ["Counting 'New Year' as a custom."],
@@ -834,13 +1421,27 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Describing own culture", statement: "Use 'In my culture, we...' + present simple." },
+              {
+                kind: "skill",
+                name: "Describing own culture",
+                statement: "Use 'In my culture, we...' + present simple.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — real custom described.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct 'we' + present simple + punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion C: Speaking — real custom described.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct 'we' + present simple + punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'In my culture, we eat dinner together as a family every evening.'",
+            finalAnswer:
+              "e.g. 'In my culture, we eat dinner together as a family every evening.'",
             commonErrors: ["Using 'I' instead of 'we'."],
             examinerNote: "Must be a genuine custom.",
           },
@@ -853,14 +1454,34 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cultural Q&A", statement: "Use 'we' + present simple to describe customs." },
+              {
+                kind: "skill",
+                name: "Cultural Q&A",
+                statement: "Use 'we' + present simple to describe customs.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — answers the greeting question.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — two sentences with 'we' + present simple.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — culturally accurate and polite.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — answers the greeting question.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — two sentences with 'we' + present simple.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — culturally accurate and polite.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'In my country, we shake hands when we meet. With family, we hug or kiss on the cheek.'",
+            finalAnswer:
+              "e.g. 'In my country, we shake hands when we meet. With family, we hug or kiss on the cheek.'",
             commonErrors: ["Using 'I' or past tense."],
             examinerNote: "Must use 'we' + present simple.",
           },
@@ -879,15 +1500,41 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respectful cultural explanation", statement: "Explain custom + show it's normal + invite understanding." },
+              {
+                kind: "context",
+                name: "Respectful cultural explanation",
+                statement:
+                  "Explain custom + show it's normal + invite understanding.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — explains the custom without embarrassment.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — frames it as normal/traditional, not 'weird'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B: Reading — acknowledges the question politely.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — response grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explains the custom without embarrassment.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — frames it as normal/traditional, not 'weird'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — acknowledges the question politely.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — response grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'In my culture, eating with hands is traditional and considered respectful. It's perfectly hygienic — we wash our hands first. Would you like to try?'",
+            finalAnswer:
+              "e.g. 'In my culture, eating with hands is traditional and considered respectful. It's perfectly hygienic — we wash our hands first. Would you like to try?'",
             commonErrors: ["Apologising excessively or calling it weird."],
             examinerNote: "Must explain + stay positive.",
           },
@@ -898,24 +1545,78 @@ export const lesson33: Lesson = {
           totalMarks: 6,
           stem: "Write a 'My Culture' page for an international class magazine.",
           parts: [
-            { label: "a", prompt: "Describe one tradition or festival from your culture (3 sentences).", marks: 3 },
-            { label: "b", prompt: "Describe one food or dish and when people eat it.", marks: 1 },
-            { label: "c", prompt: "Invite readers to ask you questions or share their culture.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Describe one tradition or festival from your culture (3 sentences).",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Describe one food or dish and when people eat it.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Invite readers to ask you questions or share their culture.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cultural self-presentation", statement: "Accurate cultural facts + welcoming tone." },
+              {
+                kind: "skill",
+                name: "Cultural self-presentation",
+                statement: "Accurate cultural facts + welcoming tone.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — tradition described accurately.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion D: Writing — correct grammar and vocabulary.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion C: Speaking — clear, engaging description.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion B: Reading — food + eating context accurate.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion C: Speaking — welcoming invitation.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — correct question/invitation form.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — tradition described accurately.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — clear, engaging description.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — food + eating context accurate.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — welcoming invitation.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — correct question/invitation form.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Tradition (3 sentences) + food + welcoming invitation.",
+            finalAnswer:
+              "Tradition (3 sentences) + food + welcoming invitation.",
             commonErrors: ["Invented traditions.", "No invitation."],
             examinerNote: "Cultural accuracy essential.",
           },

@@ -309,6 +309,68 @@ export const exam45: Lesson = {
             finalAnswer: "56",
           },
         },
+        {
+          id: "edpm4-u4-x5-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows two angles on a straight line. One angle is 110°. What is the size of the other angle marked x?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 7], y: [-1, 4] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [6, 0],
+                ],
+              },
+              { t: "point", at: [2.5, 0] },
+              {
+                t: "segment",
+                from: [2.5, 0],
+                to: [5.5, 2.6],
+              },
+              {
+                t: "label",
+                at: [1.2, 0.7],
+                text: "110°",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [4.5, 0.7],
+                text: "x",
+                anchor: "middle",
+              },
+            ],
+            caption: "Angles on a straight line add to 180°.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 70, unit: "°" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Angles on a line",
+                statement: "110 + x = 180 → x = 70.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "180 − 110 = 70.",
+                working: "70°",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 70°.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "70°",
+            commonErrors: ["Answering 110 — angles on a line are not equal."],
+          },
+        },
       ],
     },
   ],

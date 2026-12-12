@@ -1,4 +1,16 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  decayFigure,
+  diffractionFigure,
+  galaxyFigure,
+  gasLawGraph,
+  gasPressureFigure,
+  geo,
+  graphFigure,
+  hrDiagram,
+  labeledFigure,
+  nuclearProcessFigure,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "cipup-u3-lesson-3-3",
@@ -44,14 +56,145 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Gas laws",
+            figure: gasLawGraph({
+              law: "boyle",
+              caption:
+                "Boyle's law: $P \\propto 1/V$ at constant $T$ — a rectangular hyperbola on the $P$–$V$ plane.",
+            }),
             body: "**Ideal gas**: PV = nRT. **Boyle's law**: PV constant at constant T. **Charles's law**: V/T constant at constant P. **Pressure law**: P/T constant at constant V. **Combined**: P₁V₁/T₁ = P₂V₂/T₂. T in kelvin: K = °C + 273.",
           },
           {
             heading: "First law of thermodynamics",
+            figure: geo({
+              view: { x: [-6, 6], y: [-4, 4] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [-3, -2],
+                    [3, -2],
+                    [4.4, -0.5],
+                    [4.4, 1.5],
+                    [3, 3.2],
+                    [-3, 3.2],
+                    [-4.4, 1.5],
+                    [-4.4, -0.5],
+                    [-3, -2],
+                  ],
+                  fill: "url(#g-blue)",
+                  label: "gas",
+                },
+                {
+                  t: "segment",
+                  from: [-1.5, -2.6],
+                  to: [0.5, -3.4],
+                  arrow: true,
+                  label: "$Q$ in",
+                  labelOffset: [0, -0.4],
+                },
+                {
+                  t: "segment",
+                  from: [3.5, 1.2],
+                  to: [5.2, 1.6],
+                  arrow: true,
+                  label: "$W = P\\Delta V$ out",
+                  labelOffset: [0.3, 0],
+                },
+                {
+                  t: "label",
+                  at: [0, 4.2],
+                  text: "$\\Delta U = Q - W$",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "First law: heat added $Q$ splits into work done by the gas $W$ and internal energy change $\\Delta U$.",
+            }),
             body: "**ΔU = Q - W**: change in internal energy = heat added - work done by gas. **Work done by gas**: W = PΔV. **Adiabatic**: Q = 0 → ΔU = -W. **Isothermal**: ΔU = 0 → Q = W. **Isobaric**: constant P. **Isochoric**: constant V → W = 0.",
           },
           {
             heading: "Heat engines",
+            figure: labeledFigure({
+              width: 440,
+              height: 230,
+              shapes: [
+                {
+                  t: "rect",
+                  x: 30,
+                  y: 60,
+                  w: 110,
+                  h: 60,
+                  rx: 8,
+                  fill: "url(#g-amber)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "rect",
+                  x: 300,
+                  y: 60,
+                  w: 110,
+                  h: 60,
+                  rx: 8,
+                  fill: "url(#g-cyan)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "rect",
+                  x: 165,
+                  y: 110,
+                  w: 110,
+                  h: 60,
+                  rx: 8,
+                  fill: "url(#g-blue)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "line",
+                  x1: 140,
+                  y1: 90,
+                  x2: 165,
+                  y2: 130,
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "line",
+                  x1: 275,
+                  y1: 130,
+                  x2: 300,
+                  y2: 90,
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+              ],
+              labels: [
+                {
+                  text: "hot reservoir $Q_{in}$",
+                  at: [85, 45],
+                  anchor: "middle",
+                },
+                {
+                  text: "cold reservoir $Q_{out}$",
+                  at: [355, 45],
+                  anchor: "middle",
+                },
+                {
+                  text: "engine: $W = Q_{in} - Q_{out}$",
+                  at: [220, 195],
+                  anchor: "middle",
+                },
+                {
+                  text: "$\\eta = W/Q_{in}$",
+                  at: [220, 170],
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Heat engine: absorbs $Q_{in}$ from hot source, rejects $Q_{out}$ to cold sink, converts the difference to work $W$.",
+            }),
             body: "**Heat engine**: converts heat to work. **Efficiency**: η = W/Q_in = (Q_in - Q_out)/Q_in. **Carnot**: maximum efficiency depends on temperatures. **Second law**: heat cannot spontaneously flow cold → hot.",
           },
         ],
@@ -63,6 +206,29 @@ export const lesson33: Lesson = {
         ],
         workedExample: {
           problem: "Gas at 300 K, 2 atm, 3 L. Find P at 600 K, same V.",
+          figure: graphFigure({
+            x: [0, 700],
+            y: [0, 5],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [300, 2],
+                  [600, 4],
+                ],
+                color: "#2563eb",
+                label: "constant $V$",
+              },
+            ],
+            points: [
+              { at: [300, 2], label: "$(300\\ \\text{K}, 2\\ \\text{atm})$" },
+              { at: [600, 4], label: "$(600\\ \\text{K}, ?)$" },
+            ],
+            caption:
+              "Pressure law: at constant $V$, $P \\propto T$ — doubling $T$ doubles $P$.",
+          }),
           solution: "P/T constant: P₂ = P₁T₂/T₁ = 2×600/300 = 4 atm.",
         },
       },
@@ -80,7 +246,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "PV = nT" },
               { id: "d", text: "PV = nRT" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -103,7 +269,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Decreasing" },
               { id: "d", text: "Constant" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -128,7 +294,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Decreasing" },
               { id: "d", text: "Zero" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -153,7 +319,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "100 K" },
               { id: "d", text: "0 K" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -180,7 +346,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "0°C" },
               { id: "d", text: "0 K = -273°C" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -203,7 +369,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "ΔU = Q + W" },
               { id: "d", text: "No law" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -226,7 +392,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Q" },
               { id: "d", text: "PΔV" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -249,7 +415,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Constant temperature" },
               { id: "d", text: "Constant P" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -274,7 +440,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No heat transfer" },
               { id: "d", text: "Const V" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -299,7 +465,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Q_out/Q_in" },
               { id: "d", text: "W/Q_out" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -326,7 +492,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "2 L" },
               { id: "d", text: "8 L" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -353,7 +519,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "6 L" },
               { id: "d", text: "12 L" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -380,7 +546,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Positive" },
               { id: "d", text: "Variable" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -405,7 +571,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Decreases" },
               { id: "d", text: "Increases" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -438,7 +604,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No law" },
               { id: "d", text: "Energy created" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -467,7 +633,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Energy" },
               { id: "d", text: "Disorder/randomness" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -490,7 +656,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Q" },
               { id: "d", text: "Zero (constant V)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -513,7 +679,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Temperatures of hot and cold reservoirs" },
               { id: "d", text: "Pressure" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -538,7 +704,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "3×10⁸" },
               { id: "d", text: "8.31 J/(mol·K)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -647,6 +813,31 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Gas expands isothermally from 2 L at 1 atm to 4 L. Calculate work done (in L·atm, then J with 1 L·atm = 101.3 J).",
+          figure: graphFigure({
+            x: [0, 6],
+            y: [0, 3],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 2],
+                  [1.4, 1.43],
+                  [2, 1],
+                  [4, 0.5],
+                ],
+                color: "#2563eb",
+                label: "isothermal $PV = $ const",
+              },
+            ],
+            points: [
+              { at: [2, 1], label: "$(2\\ \\text{L}, 1\\ \\text{atm})$" },
+              { at: [4, 0.5], label: "$(4\\ \\text{L}, 0.5\\ \\text{atm})$" },
+            ],
+            caption:
+              "Isothermal expansion: work done $=$ area under the $P$–$V$ curve; $\\Delta U = 0$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -695,7 +886,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Strong forces" },
               { id: "d", text: "No intermolecular forces, negligible volume" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -788,7 +979,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Ideal gas" },
               { id: "d", text: "Boyle's law" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -838,6 +1029,10 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "1 mole gas at 8.31 J/(mol·K)×... Calculate PV at 300 K (R=8.31).",
+          figure: gasPressureFigure({
+            caption:
+              "1 mol at 300 K: $PV = nRT = 1 \\times 8.31 \\times 300 = 2493$ J.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -904,14 +1099,100 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Photoelectric effect",
+            figure: labeledFigure({
+              width: 440,
+              height: 200,
+              shapes: [
+                {
+                  t: "line",
+                  x1: 60,
+                  y1: 100,
+                  x2: 140,
+                  y2: 100,
+                  stroke: "#2563eb",
+                  strokeWidth: 4,
+                },
+                {
+                  t: "line",
+                  x1: 60,
+                  y1: 88,
+                  x2: 60,
+                  y2: 112,
+                  stroke: "#2563eb",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "line",
+                  x1: 140,
+                  y1: 88,
+                  x2: 140,
+                  y2: 112,
+                  stroke: "#2563eb",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "rect",
+                  x: 200,
+                  y: 70,
+                  w: 110,
+                  h: 60,
+                  rx: 6,
+                  fill: "url(#g-amber)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "circle",
+                  cx: 255,
+                  cy: 35,
+                  r: 5,
+                  fill: "url(#g-blue)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "line",
+                  x1: 150,
+                  y1: 110,
+                  x2: 240,
+                  y2: 40,
+                  stroke: "#16a34a",
+                  strokeWidth: 2,
+                },
+              ],
+              labels: [
+                { text: "photon $E = hf$", at: [100, 130], anchor: "middle" },
+                {
+                  text: "metal (work function $\\phi$)",
+                  at: [255, 145],
+                  anchor: "middle",
+                },
+                {
+                  text: "ejected electron: $KE_{max} = hf - \\phi$",
+                  at: [300, 40],
+                  anchor: "start",
+                },
+              ],
+              caption:
+                "Einstein's equation: photon energy above the work function becomes electron kinetic energy.",
+            }),
             body: "**Photoelectric effect**: light ejects electrons from metal. **Threshold frequency**: minimum f to eject — depends on metal. **Einstein**: E = hf = φ + KE_max. **Intensity** affects number of electrons, not their energy. **Evidence for photons**.",
           },
           {
             heading: "Wave-particle duality",
+            figure: diffractionFigure({
+              caption:
+                "Electron diffraction through a thin foil confirms matter waves with $\\lambda = h/mv$.",
+            }),
             body: "**De Broglie**: matter has wavelength λ = h/mv. **Heisenberg**: can't know position and momentum exactly — ΔxΔp ≥ h/4π. **Electron diffraction**: confirms matter waves. **Complementarity**: wave and particle aspects both real.",
           },
           {
             heading: "Nuclear physics",
+            figure: nuclearProcessFigure({
+              type: "fission",
+              caption:
+                "Fission: a neutron absorbed by a heavy nucleus splits it into lighter nuclei plus neutrons and energy $E = mc^2$.",
+            }),
             body: "**Nucleus**: protons + neutrons. **Binding energy**: energy to separate nucleons — E = mc². **Fission**: heavy nucleus splits — chain reaction, nuclear power. **Fusion**: light nuclei join — stars, hydrogen bomb. **Radioactive decay**: α, β, γ emission.",
           },
         ],
@@ -924,6 +1205,10 @@ export const lesson33: Lesson = {
         workedExample: {
           problem:
             "Electron m=9.11×10⁻³¹ kg, v=10⁶ m/s. Find λ (h=6.63×10⁻³⁴).",
+          figure: diffractionFigure({
+            caption:
+              "Electron wavelength $\\lambda = h/mv \\approx 7.3 \\times 10^{-10}$ m — comparable to atomic spacings, hence crystal diffraction.",
+          }),
           solution: "λ = h/mv = 6.63×10⁻³⁴/(9.11×10⁻³¹×10⁶) = 7.28×10⁻¹⁰ m.",
         },
       },
@@ -941,7 +1226,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Emission of electrons by light" },
               { id: "d", text: "No effect" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -974,7 +1259,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Minimum frequency to eject electrons" },
               { id: "d", text: "Maximum f" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1003,7 +1288,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "hf = φ + KE_max" },
               { id: "d", text: "No equation" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1030,7 +1315,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "λ = mv/h" },
               { id: "d", text: "λ = h/mv" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1053,7 +1338,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No process" },
               { id: "d", text: "Electron emission" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1082,7 +1367,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No process" },
               { id: "d", text: "Heavy splits" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1107,7 +1392,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Electron" },
               { id: "d", text: "Helium nucleus (2p + 2n)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1130,7 +1415,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Neutron" },
               { id: "d", text: "He nucleus" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1153,7 +1438,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Electron" },
               { id: "d", text: "Neutron" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1176,7 +1461,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Zero" },
               { id: "d", text: "Max energy" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1206,7 +1491,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Increases energy" },
               { id: "d", text: "Decreases" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1239,7 +1524,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Only intensity" },
               { id: "d", text: "Increases electron energy" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1262,7 +1547,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No relation" },
               { id: "d", text: "p decreases" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1289,7 +1574,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "ΔxΔp ≥ h/4π" },
               { id: "d", text: "ΔxΔp ≤ h" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1316,7 +1601,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Momentum" },
               { id: "d", text: "Mass and energy" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1343,7 +1628,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Kinetic energy" },
               { id: "d", text: "No energy" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1372,7 +1657,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Neutrons split more nuclei" },
               { id: "d", text: "No chain" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1401,7 +1686,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Cold" },
               { id: "d", text: "Very high temperature and pressure" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1430,7 +1715,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Lightest" },
               { id: "d", text: "Heaviest and most ionising" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1580,7 +1865,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Predictable" },
               { id: "d", text: "Random and spontaneous" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1658,6 +1943,10 @@ export const lesson33: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Penetrating power: α < β < γ (least to most). True or false?",
+          figure: decayFigure({
+            caption:
+              "Penetrating power: $\\alpha$ (stopped by paper) < $\\beta$ (thin Al) < $\\gamma$ (lead/concrete).",
+          }),
           response: {
             type: "mcq",
             choices: [
@@ -1666,7 +1955,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Unknown" },
               { id: "d", text: "False — γ < β < α" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1716,6 +2005,87 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate KE_max for photon f = 10¹⁵ Hz hitting metal with φ = 2 eV (h = 4.14×10⁻¹⁵ eV·s).",
+          figure: labeledFigure({
+            width: 440,
+            height: 200,
+            shapes: [
+              {
+                t: "line",
+                x1: 60,
+                y1: 100,
+                x2: 140,
+                y2: 100,
+                stroke: "#2563eb",
+                strokeWidth: 4,
+              },
+              {
+                t: "line",
+                x1: 60,
+                y1: 88,
+                x2: 60,
+                y2: 112,
+                stroke: "#2563eb",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 88,
+                x2: 140,
+                y2: 112,
+                stroke: "#2563eb",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 200,
+                y: 70,
+                w: 110,
+                h: 60,
+                rx: 6,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "circle",
+                cx: 255,
+                cy: 35,
+                r: 5,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 150,
+                y1: 110,
+                x2: 240,
+                y2: 40,
+                stroke: "#16a34a",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              {
+                text: "photon: $hf = 4.14$ eV",
+                at: [100, 130],
+                anchor: "middle",
+              },
+              {
+                text: "metal, $\\phi = 2$ eV",
+                at: [255, 145],
+                anchor: "middle",
+              },
+              {
+                text: "$KE_{max} = hf - \\phi = 2.14$ eV",
+                at: [300, 40],
+                anchor: "start",
+              },
+            ],
+            caption:
+              "Photoelectric equation: $KE_{max} = hf - \\phi$ — photon energy minus work function.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1787,14 +2157,82 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Special relativity",
+            figure: labeledFigure({
+              width: 440,
+              height: 230,
+              shapes: [
+                {
+                  t: "rect",
+                  x: 40,
+                  y: 80,
+                  w: 150,
+                  h: 90,
+                  rx: 8,
+                  fill: "url(#g-blue)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "rect",
+                  x: 250,
+                  y: 90,
+                  w: 140,
+                  h: 70,
+                  rx: 10,
+                  fill: "url(#g-amber)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "path",
+                  d: "M 300 90 L 340 60 L 390 60 L 390 130 L 350 160 L 300 160 Z",
+                  fill: "none",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "circle",
+                  cx: 70,
+                  cy: 125,
+                  r: 20,
+                  fill: "url(#g-cyan)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+              ],
+              labels: [
+                { text: "Earth frame", at: [115, 55], anchor: "middle" },
+                {
+                  text: "clock $\\Delta t_0$",
+                  at: [70, 155],
+                  anchor: "middle",
+                },
+                { text: "rocket at $v$", at: [320, 45], anchor: "middle" },
+                {
+                  text: "moving clock runs slow: $\\Delta t = \\gamma\\Delta t_0$",
+                  at: [320, 185],
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Time dilation: a clock moving at speed $v$ ticks slower by factor $\\gamma = 1/\\sqrt{1-v^2/c^2}$ as seen from Earth.",
+            }),
             body: "**Postulates**: laws same in all inertial frames; light speed c constant. **Time dilation**: moving clocks run slow — Δt = γΔt₀. **Length contraction**: moving objects shorten — L = L₀/γ. **γ = 1/√(1-v²/c²)**. **Mass-energy**: E = mc² — mass and energy equivalent.",
           },
           {
             heading: "Astrophysics",
+            figure: hrDiagram({
+              caption:
+                "Hertzsprung–Russell diagram: stars evolve off the main sequence — red giants expand, then collapse to white dwarfs or explode as supernovae.",
+            }),
             body: "**Stars**: fusion of H → He. **Main sequence**: stable fusion. **Red giant**: H depleted → expands. **White dwarf**: dead star core. **Supernova**: massive star explodes. **Black hole**: gravity so strong nothing escapes. **Dark matter/energy**: unknown components of universe.",
           },
           {
             heading: "Cosmology",
+            figure: galaxyFigure({
+              caption:
+                "Expansion of the universe: distant galaxies recede, their light redshifted — evidence for the Big Bang.",
+            }),
             body: "**Big Bang**: universe began ~13.8 billion years ago. **Expansion**: galaxies recede — redshift. **Cosmic microwave background**: remnant radiation. **Dark matter**: ~27% of universe — gravitational effects. **Dark energy**: ~68% — drives expansion.",
           },
         ],
@@ -1807,6 +2245,58 @@ export const lesson33: Lesson = {
         workedExample: {
           problem:
             "Clock on rocket moving at 0.8c. If 1 hour passes on Earth, how much on rocket?",
+          figure: labeledFigure({
+            width: 440,
+            height: 230,
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 160,
+                h: 90,
+                rx: 8,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 260,
+                y: 90,
+                w: 130,
+                h: 70,
+                rx: 10,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "circle",
+                cx: 75,
+                cy: 125,
+                r: 20,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              {
+                text: "Earth: $\\Delta t = 1$ h",
+                at: [120, 55],
+                anchor: "middle",
+              },
+              { text: "rocket clock", at: [325, 45], anchor: "middle" },
+              {
+                text: "$\\gamma = 1/\\sqrt{1-0.8^2} = 1.67$ → rocket time $= 1/1.67 = 0.6$ h",
+                at: [220, 195],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Moving clock ticks slower: rocket measures only 0.6 h while Earth measures 1 h.",
+          }),
           solution:
             "γ = 1/√(1-0.64) = 1/0.6 = 1.67. Rocket time = 1/1.67 = 0.6 hour.",
         },
@@ -1825,7 +2315,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No postulates" },
               { id: "d", text: "c varies" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1852,7 +2342,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Fast" },
               { id: "d", text: "Same" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1881,7 +2371,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Moving objects shorten" },
               { id: "d", text: "Zero" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1914,7 +2404,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "c/v" },
               { id: "d", text: "1-v/c" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1939,7 +2429,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Exploding" },
               { id: "d", text: "Stable hydrogen fusion" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1971,7 +2461,7 @@ export const lesson33: Lesson = {
                 text: "Object with gravity so strong nothing escapes",
               },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2000,7 +2490,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No motion" },
               { id: "d", text: "Static" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2029,7 +2519,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Star light" },
               { id: "d", text: "Remnant radiation from Big Bang" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2058,7 +2548,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Matter inferred from gravitational effects" },
               { id: "d", text: "No matter" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2085,7 +2575,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "3 × 10⁸ m/s" },
               { id: "d", text: "Zero" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2108,7 +2598,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "1.0" },
               { id: "d", text: "1.25" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2135,7 +2625,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No formula" },
               { id: "d", text: "Δt = γt" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2162,7 +2652,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "L = L₀/γ" },
               { id: "d", text: "L = L₀γ" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2189,7 +2679,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No fusion" },
               { id: "d", text: "Hydrogen depleted in core" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2218,7 +2708,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No star" },
               { id: "d", text: "Dead star core — electron degenerate" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2245,7 +2735,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Massive star explodes" },
               { id: "d", text: "Planet forms" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2274,7 +2764,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Low speeds" },
               { id: "d", text: "Any speed" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2297,7 +2787,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Length contraction" },
               { id: "d", text: "Gravity" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2326,7 +2816,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Matter" },
               { id: "d", text: "No energy" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2434,6 +2924,58 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Rocket at 0.6c. Earth observer sees 10 years pass. How much time on rocket? (γ = 1/√(1-0.36) = 1.25)",
+          figure: labeledFigure({
+            width: 440,
+            height: 230,
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 160,
+                h: 90,
+                rx: 8,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 260,
+                y: 90,
+                w: 130,
+                h: 70,
+                rx: 10,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "circle",
+                cx: 75,
+                cy: 125,
+                r: 20,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              {
+                text: "Earth: $\\Delta t = 10$ y",
+                at: [120, 55],
+                anchor: "middle",
+              },
+              { text: "rocket", at: [325, 45], anchor: "middle" },
+              {
+                text: "$\\Delta t_0 = \\Delta t/\\gamma = 10/1.25 = 8$ y",
+                at: [220, 195],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Time dilation: the moving rocket clock records less elapsed time.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -2473,7 +3015,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "No relation" },
               { id: "d", text: "Galaxy recession velocity to distance" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2560,7 +3102,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Nothing" },
               { id: "d", text: "Galaxy mass" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2606,6 +3148,51 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate redshift z if λ_observed = 650 nm, λ_emitted = 500 nm.",
+          figure: labeledFigure({
+            width: 480,
+            height: 180,
+            shapes: [
+              {
+                t: "rect",
+                x: 60,
+                y: 60,
+                w: 180,
+                h: 24,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "rect",
+                x: 60,
+                y: 110,
+                w: 234,
+                h: 24,
+                fill: "url(#g-red)",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+            ],
+            labels: [
+              {
+                text: "emitted $\\lambda = 500$ nm",
+                at: [150, 45],
+                anchor: "middle",
+              },
+              {
+                text: "observed $\\lambda = 650$ nm",
+                at: [177, 155],
+                anchor: "middle",
+              },
+              {
+                text: "$z = (650-500)/500 = 0.30$",
+                at: [330, 100],
+                anchor: "start",
+              },
+            ],
+            caption:
+              "Redshift: observed wavelength longer than emitted — the galaxy is receding.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -2660,6 +3247,98 @@ export const lesson33: Lesson = {
               },
             ],
             finalAnswer: "Postulate → relativistic effects.",
+          },
+        },
+        {
+          id: "cipup-u3-rel-q31",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The spectrum diagram shows the absorbed lines of a distant galaxy compared with the same lines measured in a laboratory. The H-$\\alpha$ line emitted at $656.3$ nm is observed at $672.6$ nm. (a) Define redshift $z$. (b) Calculate $z$ for this galaxy. (c) Explain what redshift tells us about the galaxy's motion. (d) State one piece of evidence that supports the expanding-universe model.",
+          figure: labeledFigure({
+            width: 480,
+            height: 190,
+            shapes: [
+              {
+                t: "rect",
+                x: 60,
+                y: 60,
+                w: 160,
+                h: 24,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "rect",
+                x: 60,
+                y: 115,
+                w: 164,
+                h: 24,
+                fill: "url(#g-red)",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+            ],
+            labels: [
+              {
+                text: "laboratory: $656.3$ nm",
+                at: [140, 45],
+                anchor: "middle",
+              },
+              { text: "galaxy: $672.6$ nm", at: [142, 160], anchor: "middle" },
+              {
+                text: "$\\Delta\\lambda = 16.3$ nm",
+                at: [300, 100],
+                anchor: "start",
+              },
+            ],
+            caption:
+              "Spectral lines shifted to longer wavelength — redshift $z = \\Delta\\lambda/\\lambda_{emit}$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Redshift",
+                statement:
+                  "$z = (\\lambda_{obs} - \\lambda_{emit})/\\lambda_{emit}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Redshift $z$ is the fractional increase in wavelength: $z = \\Delta\\lambda/\\lambda_{emit} = (\\lambda_{obs}-\\lambda_{emit})/\\lambda_{emit}$.",
+                working:
+                  "z = \\frac{\\lambda_{obs}-\\lambda_{emit}}{\\lambda_{emit}}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$z = (672.6 - 656.3)/656.3 = 16.3/656.3 = 0.0248$.",
+                working: "z = 16.3/656.3 = 0.0248",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Positive redshift means the galaxy is receding; larger $z$ means faster recession (Hubble's law).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evidence: distant galaxies show redshift increasing with distance; cosmic microwave background radiation; observed expansion of space.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$z = 0.0248$ — galaxy receding; redshift–distance relation supports expansion.",
+            commonErrors: [
+              "Dividing by the observed wavelength instead of the emitted one.",
+              "Quoting a negative or zero shift despite the observed line being longer.",
+            ],
           },
         },
       ],

@@ -240,7 +240,8 @@ export const lesson61: Lesson = {
               {
                 kind: "convention",
                 name: "Paper 3 Section A",
-                statement: "Comparative essay on set texts or text plus unseen.",
+                statement:
+                  "Comparative essay on set texts or text plus unseen.",
               },
             ],
             steps: [
@@ -301,7 +302,7 @@ export const lesson61: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Ability to apply genre conventions and close reading to new material"
+                text: "Ability to apply genre conventions and close reading to new material",
               },
               { id: "b", text: "Memorised knowledge of set texts" },
               { id: "c", text: "Speed of handwriting" },
@@ -319,7 +320,8 @@ export const lesson61: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Unseen material rewards analytical method over recall.",
+                reasoning:
+                  "Unseen material rewards analytical method over recall.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -339,7 +341,7 @@ export const lesson61: Lesson = {
               { id: "a", text: "Plot summary of every set text" },
               {
                 id: "b",
-                text: "Precise textual evidence, analysis of methods, context and comparison where required"
+                text: "Precise textual evidence, analysis of methods, context and comparison where required",
               },
               { id: "c", text: "Long quotations with no analysis" },
               { id: "d", text: "General comments about literature" },
@@ -351,8 +353,7 @@ export const lesson61: Lesson = {
               {
                 kind: "principle",
                 name: "Strong essay",
-                statement:
-                  "Evidence + method analysis + context + comparison.",
+                statement: "Evidence + method analysis + context + comparison.",
               },
             ],
             steps: [
@@ -382,7 +383,7 @@ export const lesson61: Lesson = {
               { id: "a", text: "Only dialogue analysis" },
               {
                 id: "b",
-                text: "Narrative voice, characterisation, setting and themes"
+                text: "Narrative voice, characterisation, setting and themes",
               },
               { id: "c", text: "Only rhyme and metre" },
               { id: "d", text: "Only stage directions" },
@@ -394,7 +395,8 @@ export const lesson61: Lesson = {
               {
                 kind: "convention",
                 name: "Prose analysis",
-                statement: "Narrative voice, characterisation, setting, themes.",
+                statement:
+                  "Narrative voice, characterisation, setting, themes.",
               },
             ],
             steps: [
@@ -426,7 +428,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "Chapter structure and flashbacks" },
               {
                 id: "d",
-                text: "Stagecraft, dialogue, dramatic irony and themes"
+                text: "Stagecraft, dialogue, dramatic irony and themes",
               },
             ],
             correctChoiceId: "d",
@@ -645,7 +647,8 @@ export const lesson61: Lesson = {
               {
                 kind: "principle",
                 name: "Examiners' criteria",
-                statement: "Evidence, method analysis, comparison, context, judgement.",
+                statement:
+                  "Evidence, method analysis, comparison, context, judgement.",
               },
             ],
             steps: [
@@ -945,7 +948,8 @@ export const lesson61: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Postcolonial lens centres on colonial power relations.",
+                reasoning:
+                  "Postcolonial lens centres on colonial power relations.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1011,7 +1015,8 @@ export const lesson61: Lesson = {
               {
                 kind: "definition",
                 name: "Structuralism",
-                statement: "Reveals underlying structures and patterns in texts.",
+                statement:
+                  "Reveals underlying structures and patterns in texts.",
               },
             ],
             steps: [
@@ -1312,7 +1317,8 @@ export const lesson61: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Show how the reading differs from a context-free one.",
+                reasoning:
+                  "Show how the reading differs from a context-free one.",
                 marks: 1,
                 markCode: "AO2",
               },

@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  gasCollectionFigure,
+  limitingReactantFigure,
+  moleConceptFigure,
+  processFigure,
+  titrationApparatusFigure,
+} from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "cipuc-u3-lesson-3-2",
@@ -66,14 +74,50 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "The mole concept",
+            figure: moleConceptFigure({
+              caption:
+                "Mole relationships: n = mass ÷ molar mass = particles ÷ 6.02 × 10²³ = gas volume ÷ 24 dm³ (at RTP).",
+            }),
             body: "**Mole**: amount of substance containing 6.02 × 10²³ particles. **Avogadro's constant**: number of particles per mole. **Molar mass**: mass of one mole in grams — numerically equal to atomic/molecular mass. **Relationships**: moles = mass / molar mass = particles / Avogadro's number = volume (gas at RTP) / 24 dm³.",
           },
           {
             heading: "Empirical and molecular formulas",
+            figure: processFigure(
+              [
+                {
+                  title: "% or mass",
+                  subtitle: "assume 100 g sample",
+                  icon: "database",
+                },
+                {
+                  title: "Convert to moles",
+                  subtitle: "mass ÷ atomic mass",
+                  icon: "calculator",
+                },
+                {
+                  title: "Divide by smallest",
+                  subtitle: "get mole ratio",
+                  icon: "calculator",
+                },
+                {
+                  title: "Whole numbers",
+                  subtitle: "empirical formula",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Empirical formula = simplest whole-number ratio; molecular = empirical × n.",
+              },
+            ),
             body: "**Empirical formula**: simplest whole-number ratio. Steps: % or mass → moles → divide by smallest → whole numbers. **Molecular formula**: actual atoms — empirical × n where n = molecular mass / empirical mass. Example: CH₂O (empirical) → C₆H₁₂O₆ (molecular, n=6).",
           },
           {
             heading: "Stoichiometry",
+            figure: limitingReactantFigure({
+              caption:
+                "The limiting reagent is consumed first and stops the reaction — it fixes the theoretical yield; the excess reagent is left over.",
+            }),
             body: "**Balanced equation**: shows mole ratios. **Limiting reagent**: completely consumed — determines product. **Excess**: left over. **Theoretical yield**: max product from limiting reagent. **Percentage yield**: (actual/theoretical) × 100. **Concentration**: moles/volume — mol dm⁻³.",
           },
         ],
@@ -97,6 +141,21 @@ export const lesson32: Lesson = {
         ],
         workedExample: {
           problem: "What is empirical formula of C₂H₆O₂?",
+          figure: processFigure(
+            [
+              { title: "C : H : O", subtitle: "2 : 6 : 2", icon: "database" },
+              {
+                title: "÷ 2",
+                subtitle: "divide by smallest",
+                icon: "calculator",
+              },
+              { title: "1 : 3 : 1", subtitle: "CH₃O", icon: "check-circle" },
+            ],
+            {
+              caption:
+                "Divide each atom count by the smallest number (2) to get the simplest ratio.",
+            },
+          ),
           solution: "Divide by 2: CH₃O — empirical formula.",
         },
       },
@@ -753,6 +812,18 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate moles in 18g of water (H₂O).",
+          figure: acctTable(
+            ["Element", "Atoms", "Ar", "Contribution to Mr"],
+            [
+              ["H", "2", "1", "2"],
+              ["O", "1", "16", "16"],
+              ["Total molar mass Mr", "", "", "18 g/mol"],
+            ],
+            {
+              title: "Molar mass of H₂O",
+              caption: "n = mass ÷ Mr = 18 ÷ 18.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -936,6 +1007,18 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "2H₂ + O₂ → 2H₂O. How many moles of water from 4 moles H₂?",
+          figure: acctTable(
+            ["Species", "Equation ratio", "Moles used"],
+            [
+              ["H₂", "2", "4"],
+              ["O₂", "1", "2"],
+              ["H₂O", "2", "4"],
+            ],
+            {
+              title: "Mole ratio table",
+              caption: "Use the equation ratio 2 : 1 : 2 to convert moles.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1010,14 +1093,50 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Solution chemistry",
+            figure: processFigure(
+              [
+                {
+                  title: "Dissolve solute",
+                  subtitle: "in a little solvent",
+                  icon: "flask",
+                },
+                {
+                  title: "Transfer to flask",
+                  subtitle: "volumetric flask",
+                  icon: "flask-conical",
+                },
+                {
+                  title: "Make up to mark",
+                  subtitle: "exact volume",
+                  icon: "droplets",
+                },
+                {
+                  title: "Dilute",
+                  subtitle: "c₁V₁ = c₂V₂",
+                  icon: "repeat",
+                },
+              ],
+              {
+                caption:
+                  "Concentration = moles ÷ volume (mol dm⁻³); dilution keeps moles constant: c₁V₁ = c₂V₂.",
+              },
+            ),
             body: "**Concentration**: moles of solute per litre — mol dm⁻³. **Preparation**: dissolve in solvent, transfer to volumetric flask, make up to mark. **Dilution**: c₁V₁ = c₂V₂ — concentration decreases, volume increases. **Units**: mol dm⁻³ = M.",
           },
           {
             heading: "Titrations",
+            figure: titrationApparatusFigure({
+              caption:
+                "Titration apparatus: burette delivers standard solution into a conical flask containing pipetted unknown + indicator, until the endpoint colour change.",
+            }),
             body: "**Titration**: determine concentration of unknown using known solution. **Endpoint**: indicator changes colour — equivalence point. **Calculation**: moles acid = moles base (1:1) or ratio from equation. **Burette**: delivers known volume; **pipette**: delivers fixed volume; **flask**: receives solution.",
           },
           {
             heading: "Gas volumes and ideal gas",
+            figure: gasCollectionFigure({
+              caption:
+                "At RTP, 1 mole of any gas occupies 24 dm³ (Avogadro's law) — PV = nRT for the ideal gas.",
+            }),
             body: "**Gas at RTP**: 1 mole = 24 dm³. **Avogadro's law**: equal volumes = equal moles. **Molar volume**: V/n = 24 dm³/mol at RTP. **Ideal gas**: PV = nRT — pressure × volume = moles × gas constant × temperature.",
           },
         ],
@@ -1041,6 +1160,18 @@ export const lesson32: Lesson = {
         ],
         workedExample: {
           problem: "What volume of 0.1 M HCl contains 0.02 moles?",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Concentration c", "mol dm⁻³", "0.1"],
+              ["Moles n", "mol", "0.02"],
+              ["Volume V = n/c", "dm³", "0.2 (= 200 cm³)"],
+            ],
+            {
+              title: "n = cV rearranged",
+              caption: "Rearrange n = cV to find the missing quantity.",
+            },
+          ),
           solution: "V = n/c = 0.02/0.1 = 0.2 dm³ = 200 cm³.",
         },
       },
@@ -1705,6 +1836,17 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "25 cm³ of 0.1 M NaOH neutralises 20 cm³ HCl. Calculate HCl concentration.",
+          figure: acctTable(
+            ["Solution", "Volume", "Concentration", "Moles n = cV"],
+            [
+              ["NaOH", "0.025 dm³", "0.1 mol dm⁻³", "0.0025 mol"],
+              ["HCl", "0.020 dm³", "?", "0.0025 mol (1:1)"],
+            ],
+            {
+              title: "Titration data",
+              caption: "1:1 ratio → equal moles; then c = n/V for HCl.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1894,6 +2036,18 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate moles in 2.0 dm³ of 0.5 M HCl.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Concentration c", "mol dm⁻³", "0.5"],
+              ["Volume V", "dm³", "2.0"],
+              ["Moles n = cV", "mol", "1.0"],
+            ],
+            {
+              title: "n = cV",
+              caption: "Multiply concentration by volume in dm³.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1955,6 +2109,66 @@ export const lesson32: Lesson = {
               },
             ],
             finalAnswer: "Exact volume → accurate concentration.",
+          },
+        },
+        {
+          id: "ciepuc-u3-quant-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows titration data for an unknown acid. (a) Calculate the concentration of the acid. (b) State one reason why repeating the titration gives more reliable results than a single run.",
+          figure: acctTable(
+            ["Quantity", "NaOH (standard)", "Acid (unknown)"],
+            [
+              ["Volume used", "25.0 cm³", "18.5 cm³"],
+              ["Concentration", "0.20 mol dm⁻³", "?"],
+              ["Moles (1:1)", "0.0050 mol", "0.0050 mol"],
+            ],
+            {
+              title: "Titration results",
+              caption:
+                "n = cV for NaOH; the 1:1 ratio fixes the acid moles; then c = n/V.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Titration calculation",
+                statement: "n = cV; 1:1 ratio → equal moles.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Check NaOH moles: n = cV = 0.20 × 0.0250 = 0.0050 mol.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "1:1 ratio → acid moles = 0.0050 mol; c = n/V = 0.0050 ÷ 0.0185 = 0.27 mol dm⁻³.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: acid concentration ≈ 0.27 mol dm⁻³.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Repeats allow concordant titres to be averaged / anomalous results discarded, reducing random error.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "0.27 mol dm⁻³; repeats improve reliability (averaging/identifying anomalies).",
+            commonErrors: [
+              "Forgetting to convert cm³ to dm³ before using c = n/V.",
+              "Assuming the acid and base moles are equal without checking the equation ratio.",
+            ],
           },
         },
       ],

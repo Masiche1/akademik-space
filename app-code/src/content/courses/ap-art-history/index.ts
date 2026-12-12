@@ -10,7 +10,8 @@ export const apArtHistory: Course = {
   shortTitle: "AP Art Hist",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Global art history from prehistory to contemporary — visual analysis, cultural context, and art historical interpretation.",
+  description:
+    "Global art history from prehistory to contemporary — visual analysis, cultural context, and art historical interpretation.",
   units: [unit1, unit2, unit3, unit4],
   ap: { exam: "art-history" },
 };

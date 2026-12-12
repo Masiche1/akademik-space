@@ -8,6 +8,7 @@ export const unit1: Unit = {
   id: "aahl-u1",
   code: "1",
   title: "Counting, Proof, Complex Numbers and Linear Systems",
-  description: "Extend counting and the binomial theorem, work with complex numbers in Cartesian, polar and Euler form, prove results by induction, contradiction and De Moivre's theorem, and solve systems of linear equations.",
+  description:
+    "Extend counting and the binomial theorem, work with complex numbers in Cartesian, polar and Euler form, prove results by induction, contradiction and De Moivre's theorem, and solve systems of linear equations.",
   lessons: [lesson11, lesson12, lesson13, lesson14],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure, solidFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson62: Lesson = {
   id: "aahl-u6-lesson-6-2",
@@ -49,10 +50,33 @@ export const lesson62: Lesson = {
           {
             heading: "Area with respect to y",
             body: "When the curve is easier to write as $x=g(y)$, the area between the curve and the $y$-axis from $y=c$ to $y=d$ is $\\int_c^d x\\,dy$. Express $x$ in terms of $y$ first, and use the $y$-limits.",
+            figure: graphFigure({
+              x: [-0.5, 4.5],
+              y: [-0.5, 4.5],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                  label: "$y=x^2$",
+                },
+              ],
+              points: [
+                { at: [2, 4], label: "$(2,4)$", labelOffset: [12, 0] },
+                { at: [1, 1], label: "$(1,1)$", labelOffset: [12, 0] },
+              ],
+              caption:
+                "For $y=x^2$ the inverse is $x=\\sqrt y$, so the area to the left of the curve uses $\\int x\\,dy$.",
+            }),
           },
           {
             heading: "Volumes of revolution",
             body: "Rotating a region about the $x$-axis makes discs of radius $y$, so $V=\\pi\\int_a^b y^2\\,dx$. Rotating about the $y$-axis uses $V=\\pi\\int_c^d x^2\\,dy$. For a region between two curves, subtract the squares (washers), not the square of the difference.",
+            figure: solidFigure({
+              shape: "cone",
+              dims: { r: "$3$", h: "$3$" },
+              caption:
+                "Rotating the region under $y=x$ ($0\\le x\\le3$) about the $x$-axis forms this cone.",
+            }),
           },
         ],
         keyFormulas: [
@@ -70,6 +94,12 @@ export const lesson62: Lesson = {
             "Region under $y=x$ for $0\\le x\\le3$ is rotated about the $x$-axis. Find the volume.",
           solution:
             "$V=\\pi\\int_0^3x^2dx=\\pi\\left[\\frac{x^3}3\\right]_0^3=9\\pi$ (a cone of radius 3 and height 3).",
+          figure: solidFigure({
+            shape: "cone",
+            dims: { r: "$3$", h: "$3$" },
+            caption:
+              "A cone of radius $3$ and height $3$: $V=\\frac13\\pi r^2h=9\\pi$.",
+          }),
         },
       },
       questions: [
@@ -1120,6 +1150,72 @@ export const lesson62: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u6-volumes-q17",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 3,
+          stem: "The region bounded by $y=x^2$, the $x$-axis and the line $x=2$ is rotated through $2\\pi$ about the $x$-axis, as shown.\n\nFind the volume of the solid formed, giving your answer in terms of $\\pi$.",
+          figure: graphFigure({
+            x: [-0.3, 2.4],
+            y: [-0.5, 5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                label: "$y=x^2$",
+              },
+            ],
+            points: [{ at: [2, 4], label: "$2$", labelOffset: [0, -12] }],
+            caption:
+              "The region under $y=x^2$ from $x=0$ to $x=2$ is rotated about the $x$-axis.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\dfrac{32\\pi}{5}$" },
+              { id: "b", text: "$\\dfrac{16\\pi}{5}$" },
+              { id: "c", text: "$8\\pi$" },
+              { id: "d", text: "$\\dfrac{32\\pi}{3}$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Volume of revolution",
+                statement: "$V=\\pi\\int_a^by^2dx$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Square $y$: $y^2=x^4$, and read the limits $0$ and $2$ from the graph.",
+                working: "V=\\pi\\int_0^2x^4dx",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Integrate.",
+                working: "\\pi\\left[\\frac{x^5}{5}\\right]_0^2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "\\frac{32\\pi}{5}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $\\frac{32\\pi}{5}$",
+            commonErrors: [
+              "Using $y^2=x^2$ instead of $x^4$.",
+              "Integrating to $x=4$ (the height) instead of $x=2$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1136,6 +1232,30 @@ export const lesson62: Lesson = {
           {
             heading: "Euler's method",
             body: "Starting from $(x_0,y_0)$ with step $h$: $y_{n+1}=y_n+h\\,f(x_n,y_n)$. Each step follows the tangent line, so errors accumulate; smaller $h$ gives better accuracy. Carry full calculator accuracy between steps.",
+            figure: graphFigure({
+              x: [0, 2],
+              y: [0, 8],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "exp", a: 1, b: 1, c: 0 },
+                  label: "exact $y=e^x$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [0.5, 1.5],
+                    [1, 2.25],
+                    [1.5, 3.375],
+                    [2, 5.0625],
+                  ],
+                  label: "Euler, $h=0.5$",
+                },
+              ],
+              caption:
+                "Each Euler step follows a tangent; for the convex curve $e^x$ the estimate falls below the true value.",
+            }),
           },
         ],
         keyFormulas: [
@@ -1150,6 +1270,31 @@ export const lesson62: Lesson = {
           problem: "Solve $\\frac{dy}{dx}=2xy$ with $y(0)=3$.",
           solution:
             "$\\int\\frac{dy}{y}=\\int2x\\,dx$ gives $\\ln|y|=x^2+c$, so $y=Ae^{x^2}$. With $y(0)=3$, $A=3$: $y=3e^{x^2}$.",
+          figure: graphFigure({
+            x: [-1.3, 1.3],
+            y: [0, 14],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-1.2, 12.64],
+                  [-1, 8.15],
+                  [-0.75, 5.27],
+                  [-0.5, 3.85],
+                  [-0.25, 3.19],
+                  [0, 3],
+                  [0.25, 3.19],
+                  [0.5, 3.85],
+                  [0.75, 5.27],
+                  [1, 8.15],
+                  [1.2, 12.64],
+                ],
+                label: "$y=3e^{x^2}$",
+              },
+            ],
+            caption:
+              "The solution curve through $(0,3)$ is symmetric about the $y$-axis.",
+          }),
         },
       },
       questions: [
@@ -2280,6 +2425,99 @@ export const lesson62: Lesson = {
             commonErrors: [
               "Forgetting the $v$ term when substituting $y=vx$.",
               "Writing $\\frac{v^2}{2}=\\ln x$ without the constant.",
+            ],
+          },
+        },
+        {
+          id: "aahl-u6-odes-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The graph shows the exact solution $y=e^x$ of $\\frac{dy}{dx}=y$, $y(0)=1$, and the Euler approximation with step $h=0.5$.\n\n(a) State the Euler estimate of $y(2)$.\n\n(b) State the exact value of $y(2)$, and hence the absolute error in the Euler estimate, each to 3 significant figures.",
+          figure: graphFigure({
+            x: [0, 2],
+            y: [0, 8],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "exp", a: 1, b: 1, c: 0 },
+                label: "exact $y=e^x$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 1],
+                  [0.5, 1.5],
+                  [1, 2.25],
+                  [1.5, 3.375],
+                  [2, 5.0625],
+                ],
+                label: "Euler, $h=0.5$",
+              },
+            ],
+            points: [
+              {
+                at: [2, 5.0625],
+                label: "Euler $\\approx5.06$",
+                labelOffset: [-30, -14],
+              },
+              {
+                at: [2, 7.389],
+                label: "exact $\\approx7.39$",
+                labelOffset: [8, 12],
+              },
+            ],
+            caption: "The Euler estimate at $x=2$ lies below the exact curve.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "(b) Absolute error", answer: 2.33, tolerance: 0.05 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Euler's method",
+                statement: "$y_{n+1}=y_n+hf(x_n,y_n)$",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Read the last Euler point on the graph (or compute $y_4=5.0625$).",
+                working: "y_{\\text{Euler}}(2)=5.0625\\approx5.06",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "The exact solution is $y=e^x$, so $y(2)=e^2$.",
+                working: "y(2)=e^2\\approx7.389",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Subtract the estimate from the exact value.",
+                working: "7.389-5.0625\\approx2.33",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State to 3 significant figures.",
+                working: "2.33",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $5.06$ (b) exact $7.39$; error $2.33$",
+            commonErrors: [
+              "Quoting $5.0625$ as the error instead of the difference.",
+              "Reading the exact value at $x=2$ as the Euler value.",
             ],
           },
         },

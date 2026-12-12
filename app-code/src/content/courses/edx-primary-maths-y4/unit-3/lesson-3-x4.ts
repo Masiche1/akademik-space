@@ -305,6 +305,90 @@ export const exam34: Lesson = {
             finalAnswer: "21",
           },
         },
+        {
+          id: "edpm4-u3-x4-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows the number of goals scored by four teams. How many goals were scored altogether?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-2, 9] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 8] },
+              { t: "segment", from: [0, 0], to: [8, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 8], text: "8", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 5],
+                  [1, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 5.6], text: "A 5", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 7],
+                  [3.5, 7],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 7.6], text: "B 7", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 3],
+                  [6, 3],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [6.5, 3.6], text: "C 3", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [8, 0],
+                  [9, 0],
+                  [9, 6],
+                  [8, 6],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "label", at: [8.5, 6.6], text: "D 6", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total goals", answer: 21 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Data totals",
+                statement: "5 + 7 + 3 + 6 = 21.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add all four bar values.",
+                working: "5 + 7 + 3 + 6",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 21 goals.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "21",
+            commonErrors: ["Missing one bar when adding."],
+          },
+        },
       ],
     },
   ],

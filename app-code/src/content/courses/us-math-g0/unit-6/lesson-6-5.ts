@@ -19,7 +19,8 @@ export const lesson65: Lesson = {
     {
       id: "m0-u6-measure-review",
       title: "Measurement and data review",
-      skill: "Combine length/weight comparison, classification and data collection.",
+      skill:
+        "Combine length/weight comparison, classification and data collection.",
       lesson: {
         sections: [
           {
@@ -32,11 +33,30 @@ export const lesson65: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Review", statement: "Compare length/weight + classify + count data = measurement and data skills." },
+          {
+            name: "Review",
+            statement:
+              "Compare length/weight + classify + count data = measurement and data skills.",
+          },
         ],
         workedExample: {
-          problem: "Compare two ribbons by length, then sort buttons by color and count.",
+          problem:
+            "Compare two ribbons by length, then sort buttons by color and count.",
           solution: "Ribbons: one longer. Buttons: red=4, blue=3, total=7.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ribbons",
+                columns: ["Ribbon", "Length (clips)"],
+                rows: [
+                  ["Red", "8"],
+                  ["Blue", "5"],
+                ],
+              },
+            ],
+            caption: "Ribbon lengths",
+          },
         },
       },
       questions: [
@@ -46,47 +66,45 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "Measurement in kindergarten includes...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only counting"
-                    },
-                    {
-                              "id": "b",
-                              "text": "comparing length and weight"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only shapes"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only data"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only counting",
+              },
+              {
+                id: "b",
+                text: "comparing length and weight",
+              },
+              {
+                id: "c",
+                text: "only shapes",
+              },
+              {
+                id: "d",
+                text: "only data",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "K measurement = compare length and weight."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "K measurement = compare length and weight.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**length + weight**",
-          "commonErrors": [
-                    "Lists wrong skills."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "K measurement = compare length and weight.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "K measurement = compare length and weight.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**length + weight**",
+            commonErrors: ["Lists wrong skills."],
+          },
         },
         {
           id: "m0-u6-measure-review-q2",
@@ -94,46 +112,46 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "Compare two objects by length AND by weight. Then sort a group into categories and count.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "Measure + classify + data",
-                                                  "Compare, sort, count."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "Measure + classify + data",
-                                                  "Compare, sort, count."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Does all three tasks.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Pencil longer, book heavier; red=3, blue=5, total=8'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [
+                  [
+                    "skill",
+                    "Measure + classify + data",
+                    "Compare, sort, count.",
+                  ],
+                ],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [
+                  [
+                    "skill",
+                    "Measure + classify + data",
+                    "Compare, sort, count.",
+                  ],
+                ],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Does all three tasks.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Pencil longer, book heavier; red=3, blue=5, total=8'**",
+            ],
+          },
         },
         {
           id: "m0-u6-measure-review-q3",
@@ -141,47 +159,45 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "A balance scale compares...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "length"
-                    },
-                    {
-                              "id": "b",
-                              "text": "weight"
-                    },
-                    {
-                              "id": "c",
-                              "text": "color"
-                    },
-                    {
-                              "id": "d",
-                              "text": "shape"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "length",
+              },
+              {
+                id: "b",
+                text: "weight",
+              },
+              {
+                id: "c",
+                text: "color",
+              },
+              {
+                id: "d",
+                text: "shape",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Balance scale compares weight."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Balance scale compares weight.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**weight**",
-          "commonErrors": [
-                    "Confuses with length."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Balance scale compares weight.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Balance scale compares weight.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**weight**",
+            commonErrors: ["Confuses with length."],
+          },
         },
         {
           id: "m0-u6-measure-review-q4",
@@ -189,239 +205,329 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "When classifying objects, you sort them by...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "random"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a shared feature like color or shape"
-                    },
-                    {
-                              "id": "c",
-                              "text": "size only"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nothing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "random",
+              },
+              {
+                id: "b",
+                text: "a shared feature like color or shape",
+              },
+              {
+                id: "c",
+                text: "size only",
+              },
+              {
+                id: "d",
+                text: "nothing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Classify = sort by shared feature."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Classify = sort by shared feature.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**shared feature**",
-          "commonErrors": [
-                    "Thinks sorting is random."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Classify = sort by shared feature.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Classify = sort by shared feature.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**shared feature**",
+            commonErrors: ["Thinks sorting is random."],
+          },
         },
         {
           id: "m0-u6-measure-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Length\" mean?",
+          stem: 'What does the word "Length" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "How heavy."
-                    },
-                    {
-                              "id": "b",
-                              "text": "How long."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Greater length."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Weighs more."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "How heavy.",
+              },
+              {
+                id: "b",
+                text: "How long.",
+              },
+              {
+                id: "c",
+                text: "Greater length.",
+              },
+              {
+                id: "d",
+                text: "Weighs more.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Length\" means How long."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Length\" means How long.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Length** = How long.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Length" means How long.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Length" means How long.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Length** = How long.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m0-u6-measure-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Weight\" mean?",
+          stem: 'What does the word "Weight" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Greater length."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Weighs more."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Sort by feature."
-                    },
-                    {
-                              "id": "d",
-                              "text": "How heavy."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Greater length.",
+              },
+              {
+                id: "b",
+                text: "Weighs more.",
+              },
+              {
+                id: "c",
+                text: "Sort by feature.",
+              },
+              {
+                id: "d",
+                text: "How heavy.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Weight\" means How heavy."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Weight\" means How heavy.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Weight** = How heavy.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Weight" means How heavy.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Weight" means How heavy.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Weight** = How heavy.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m0-u6-measure-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Longer\" mean?",
+          stem: 'What does the word "Longer" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Weighs more."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Greater length."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Sort by feature."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Collected information."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Weighs more.",
+              },
+              {
+                id: "b",
+                text: "Greater length.",
+              },
+              {
+                id: "c",
+                text: "Sort by feature.",
+              },
+              {
+                id: "d",
+                text: "Collected information.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Longer\" means Greater length."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Longer\" means Greater length.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Longer** = Greater length.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Longer" means Greater length.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Longer" means Greater length.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Longer** = Greater length.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m0-u6-measure-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Heavier\" mean?",
+          stem: 'What does the word "Heavier" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Sort by feature."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Collected information."
-                    },
-                    {
-                              "id": "c",
-                              "text": "A counted group."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Weighs more."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Sort by feature.",
+              },
+              {
+                id: "b",
+                text: "Collected information.",
+              },
+              {
+                id: "c",
+                text: "A counted group.",
+              },
+              {
+                id: "d",
+                text: "Weighs more.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Heavier\" means Weighs more."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Heavier\" means Weighs more.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Heavier** = Weighs more.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Heavier" means Weighs more.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Heavier" means Weighs more.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Heavier** = Weighs more.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m0-u6-measure-review-q9",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows how long two ribbons are. How many clips longer is the red ribbon?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ribbons",
+                columns: ["Ribbon", "Length (clips)"],
+                rows: [
+                  ["Red", "8"],
+                  ["Blue", "5"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Longer by",
+                answer: 3,
+                unit: "clips",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "8 - 5 = 3, so the red ribbon is 3 clips longer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Subtract the lengths: 8 - 5. 8 - 5 = 3.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$3$ clips",
+          },
+        },
+        {
+          id: "m0-u6-measure-review-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows buttons sorted by color. How many buttons are there in all?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Buttons",
+                columns: ["Color", "How many"],
+                rows: [
+                  ["Red", "4"],
+                  ["Blue", "3"],
+                  ["Green", "2"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "In all",
+                answer: 9,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Add all the buttons: 4 + 3 + 2 = 9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the three groups. 4 + 3 + 2 = 9.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$9$",
+          },
         },
       ],
     },

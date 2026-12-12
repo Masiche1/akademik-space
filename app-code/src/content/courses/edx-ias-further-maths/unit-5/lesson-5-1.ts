@@ -7,16 +7,31 @@ export const lesson51: Lesson = {
   goal: "I CAN use calculus to analyse motion with non-constant acceleration, including displacements as integrals of velocity.",
   standards: ["WME02 M2", "Kinematics"],
   vocabulary: [
-    { term: "Variable acceleration", definition: "Acceleration $a(t)$ varying with time, requiring calculus rather than SUVAT equations." },
-    { term: "Displacement from velocity", definition: "$s=\\int v\\,dt$; distance $=\\int|v|\\,dt$." },
-    { term: "Velocity from acceleration", definition: "$v=\\int a\\,dt + C$, constant fixed by initial conditions." },
-    { term: "Rest instant", definition: "Time when $v=0$; sign changes of $v$ indicate changes of direction." },
+    {
+      term: "Variable acceleration",
+      definition:
+        "Acceleration $a(t)$ varying with time, requiring calculus rather than SUVAT equations.",
+    },
+    {
+      term: "Displacement from velocity",
+      definition: "$s=\\int v\\,dt$; distance $=\\int|v|\\,dt$.",
+    },
+    {
+      term: "Velocity from acceleration",
+      definition: "$v=\\int a\\,dt + C$, constant fixed by initial conditions.",
+    },
+    {
+      term: "Rest instant",
+      definition:
+        "Time when $v=0$; sign changes of $v$ indicate changes of direction.",
+    },
   ],
   concepts: [
     {
       id: "edxifm-u5-var-kin",
       title: "Integration in kinematics",
-      skill: "Integrate acceleration to velocity and velocity to displacement, applying initial conditions.",
+      skill:
+        "Integrate acceleration to velocity and velocity to displacement, applying initial conditions.",
       lesson: {
         sections: [
           {
@@ -26,6 +41,26 @@ export const lesson51: Lesson = {
           {
             heading: "Sign and direction",
             body: "When $v>0$ the particle moves forward; $v<0$ backward. Distance travelled is $\\int|v|\\,dt$, not the absolute value of displacement — split the integral at times where $v=0$.",
+            figure: {
+              kind: "graph",
+              x: [0, 2.5],
+              y: [0, 10],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 3, b: -4, c: 2 },
+                  label: "$v=3t^2-4t+2$",
+                },
+              ],
+              points: [
+                { at: [0, 2], label: "$v(0)=2$" },
+                { at: [0.67, 0.67], label: "minimum" },
+              ],
+              caption:
+                "$v>0$ means motion in the positive direction; $v<0$ reverses it.",
+            },
           },
           {
             heading: "Acceleration as derivative",
@@ -34,15 +69,91 @@ export const lesson51: Lesson = {
         ],
         keyFormulas: [
           { name: "Velocity", statement: "$v=\\int a\\,dt+C$" },
-          { name: "Displacement", statement: "$\\Delta s=\\int_{t_1}^{t_2}v\\,dt$" },
+          {
+            name: "Displacement",
+            statement: "$\\Delta s=\\int_{t_1}^{t_2}v\\,dt$",
+          },
           { name: "Chain rule form", statement: "$a=v\\frac{dv}{ds}$" },
         ],
         workedExample: {
-          problem: "A particle has $a=6t-4$, $v(0)=2$, $s(0)=0$. Find $v$ and $s$.",
-          solution: "$v=\\int(6t-4)dt=3t^2-4t+C$; $v(0)=2\\Rightarrow C=2$, so $v=3t^2-4t+2$. Then $s=\\int(3t^2-4t+2)dt=t^3-2t^2+2t$.",
+          problem:
+            "A particle has $a=6t-4$, $v(0)=2$, $s(0)=0$. Find $v$ and $s$.",
+          solution:
+            "$v=\\int(6t-4)dt=3t^2-4t+C$; $v(0)=2\\Rightarrow C=2$, so $v=3t^2-4t+2$. Then $s=\\int(3t^2-4t+2)dt=t^3-2t^2+2t$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Building $v$ then $s$",
+                columns: ["$t$", "$v=3t^2-4t+2$", "$s=t^3-2t^2+2t$"],
+                rows: [
+                  ["$0$", "$2$", "$0$"],
+                  ["$1$", "$1$", "$1$"],
+                  ["$2$", "$6$", "$4$"],
+                ],
+              },
+            ],
+            caption: "Integrate $a$ to get $v$, then integrate $v$ to get $s$.",
+          },
         },
       },
       questions: [
+        {
+          id: "edxifm-m2k-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The graph shows the velocity $v$ of a particle at time $t$, where $v=t^2-4t+3$.",
+          figure: {
+            kind: "graph",
+            x: [0, 4],
+            y: [-2, 4],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: -4, c: 3 },
+                label: "$v=t^2-4t+3$",
+              },
+            ],
+            points: [
+              { at: [1, 0], label: "$t=1$" },
+              { at: [3, 0], label: "$t=3$" },
+            ],
+            caption: "The velocity is zero at $t=1$ and $t=3$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Velocity sign",
+                statement:
+                  "$v>0$: positive direction; $v<0$: negative direction; $v=0$: instant rest.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The curve crosses the $t$-axis at $t=1$ and $t=3$.",
+                working: "t=1 \\text{ and } t=3",
+                marks: 2,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "$v<0$ between the roots where the curve dips below the axis.",
+                working: "1<t<3",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $t=1$ and $t=3$ (b) $1<t<3$ (negative direction)",
+            commonErrors: [
+              "Giving $t=0$ or $t=4$ as the rest times.",
+              "Saying the particle always moves forwards.",
+            ],
+          },
+        },
         {
           id: "edxifm-m2k-q1",
           difficulty: "foundation",
@@ -59,8 +170,20 @@ export const lesson51: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Kinematics", statement: "$v=\\int a\\,dt+C$." }],
-            steps: [{ reasoning: "Acceleration is derivative of velocity.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Kinematics",
+                statement: "$v=\\int a\\,dt+C$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Acceleration is derivative of velocity.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(b)** integrating",
           },
         },
@@ -71,11 +194,32 @@ export const lesson51: Lesson = {
           stem: "A particle has $a=4t$, $v(0)=1$, $s(0)=0$. Find $v(t)$ and the displacement at $t=2$.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Integration", statement: "Integrate twice with constants." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Integration",
+                statement: "Integrate twice with constants.",
+              },
+            ],
             steps: [
-              { reasoning: "$v=\\int4t\\,dt=2t^2+C$; $v(0)=1\\Rightarrow C=1$, $v=2t^2+1$.", working: "v=2t^2+1", marks: 1, markCode: "M" },
-              { reasoning: "$s=\\int(2t^2+1)dt=\\frac{2t^3}{3}+t$.", working: "s=2t^3/3+t", marks: 1, markCode: "M" },
-              { reasoning: "$s(2)=\\frac{16}{3}+2=\\frac{22}{3}$.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$v=\\int4t\\,dt=2t^2+C$; $v(0)=1\\Rightarrow C=1$, $v=2t^2+1$.",
+                working: "v=2t^2+1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$s=\\int(2t^2+1)dt=\\frac{2t^3}{3}+t$.",
+                working: "s=2t^3/3+t",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$s(2)=\\frac{16}{3}+2=\\frac{22}{3}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$v=2t^2+1$, $s(2)=\\frac{22}{3}$",
             commonErrors: ["Losing the constant of integration."],
@@ -88,12 +232,39 @@ export const lesson51: Lesson = {
           stem: "A particle moves with $v=3t^2-12t+9$. Find the times when it is instantaneously at rest and the displacement between $t=0$ and $t=3$.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Rest and displacement", statement: "Set $v=0$; integrate $v$ for $\\Delta s$." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Rest and displacement",
+                statement: "Set $v=0$; integrate $v$ for $\\Delta s$.",
+              },
+            ],
             steps: [
-              { reasoning: "$v=3(t^2-4t+3)=3(t-1)(t-3)$; rest at $t=1$ and $t=3$.", working: "t=1,3", marks: 1, markCode: "M" },
-              { reasoning: "$\\Delta s=\\int_0^3(3t^2-12t+9)dt=[t^3-6t^2+9t]_0^3=27-54+27=0$.", working: "0", marks: 1, markCode: "M" },
-              { reasoning: "Displacement is zero — particle returns to start.", marks: 1, markCode: "A" },
-              { reasoning: "Note distance travelled is nonzero (reverses at $t=1$).", marks: 1, markCode: "R" },
+              {
+                reasoning:
+                  "$v=3(t^2-4t+3)=3(t-1)(t-3)$; rest at $t=1$ and $t=3$.",
+                working: "t=1,3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\Delta s=\\int_0^3(3t^2-12t+9)dt=[t^3-6t^2+9t]_0^3=27-54+27=0$.",
+                working: "0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Displacement is zero — particle returns to start.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Note distance travelled is nonzero (reverses at $t=1$).",
+                marks: 1,
+                markCode: "R",
+              },
             ],
             finalAnswer: "Rest at $t=1,3$; displacement $0$",
             commonErrors: ["Confusing displacement with distance."],
@@ -107,24 +278,78 @@ export const lesson51: Lesson = {
           parts: [
             { label: "a", prompt: "Find $v(t)$.", marks: 3 },
             { label: "b", prompt: "Find $s(t)$.", marks: 3 },
-            { label: "c", prompt: "Find the displacement between $t=1$ and $t=3$.", marks: 4 },
+            {
+              label: "c",
+              prompt: "Find the displacement between $t=1$ and $t=3$.",
+              marks: 4,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Integration with conditions", statement: "Apply initial conditions to fix constants." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Integration with conditions",
+                statement: "Apply initial conditions to fix constants.",
+              },
+            ],
             steps: [
-              { part: "a", reasoning: "$v=\\int6t^{-2}dt=-\\frac{6}{t}+C$; $v(1)=3\\Rightarrow-6+C=3\\Rightarrow C=9$.", working: "v=9-6/t", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "$v=9-\\frac{6}{t}$.", working: "v(t)", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "$v=\\int6t^{-2}dt=-\\frac{6}{t}+C$; $v(1)=3\\Rightarrow-6+C=3\\Rightarrow C=9$.",
+                working: "v=9-6/t",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "$v=9-\\frac{6}{t}$.",
+                working: "v(t)",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "State $v$.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "$s=\\int(9-6t^{-1})dt=9t-6\\ln t+C_2$; $s(1)=0\\Rightarrow9-0+C_2=0\\Rightarrow C_2=-9$.", working: "C2=-9", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "$s=9t-6\\ln t-9$.", working: "s(t)", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning:
+                  "$s=\\int(9-6t^{-1})dt=9t-6\\ln t+C_2$; $s(1)=0\\Rightarrow9-0+C_2=0\\Rightarrow C_2=-9$.",
+                working: "C2=-9",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "$s=9t-6\\ln t-9$.",
+                working: "s(t)",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "State $s$.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "$\\Delta s=s(3)-s(1)=9(3)-6\\ln3-9-0=18-6\\ln3$.", working: "18-6ln3", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "$\\approx18-6(1.0986)=18-6.59=11.41$.", working: "11.41", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State exact and approximate.", marks: 1, markCode: "A" },
+              {
+                part: "c",
+                reasoning: "$\\Delta s=s(3)-s(1)=9(3)-6\\ln3-9-0=18-6\\ln3$.",
+                working: "18-6ln3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "$\\approx18-6(1.0986)=18-6.59=11.41$.",
+                working: "11.41",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State exact and approximate.",
+                marks: 1,
+                markCode: "A",
+              },
               { part: "c", reasoning: "Conclude.", marks: 1, markCode: "R" },
             ],
-            finalAnswer: "(a) $v=9-\\frac6t$ (b) $s=9t-6\\ln t-9$ (c) $18-6\\ln3\\approx11.41$",
+            finalAnswer:
+              "(a) $v=9-\\frac6t$ (b) $s=9t-6\\ln t-9$ (c) $18-6\\ln3\\approx11.41$",
             commonErrors: ["Log integration; constant of integration."],
           },
         },
@@ -133,7 +358,8 @@ export const lesson51: Lesson = {
     {
       id: "edxifm-u5-var-adv",
       title: "Velocity as a function of displacement",
-      skill: "Use $a=v\\frac{dv}{ds}$ and related techniques for motion where $v$ is given in terms of $s$.",
+      skill:
+        "Use $a=v\\frac{dv}{ds}$ and related techniques for motion where $v$ is given in terms of $s$.",
       lesson: {
         sections: [
           {
@@ -143,6 +369,27 @@ export const lesson51: Lesson = {
           {
             heading: "Solving for motion",
             body: "If $v^2=f(s)$, find where $v=0$ (turning points), determine direction changes, and integrate $\\frac{ds}{dt}=v(s)$ (often separable) for $t$ as a function of $s$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Using $v^2=4s+9$",
+                  columns: [
+                    "$s$",
+                    "$v^2=4s+9$",
+                    "gradient of $\\frac{v^2}{2}$ vs $s$",
+                  ],
+                  rows: [
+                    ["$0$", "$9$", "$2$"],
+                    ["$1$", "$13$", "$2$"],
+                    ["$2$", "$17$", "$2$"],
+                    ["$3$", "$21$", "$2$"],
+                  ],
+                },
+              ],
+              caption:
+                "Since $\\frac{d}{ds}\\left(\\frac{v^2}{2}\\right)=a$, a constant gradient means constant acceleration.",
+            },
           },
           {
             heading: "Projectile-like problems",
@@ -150,15 +397,112 @@ export const lesson51: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Chain rule", statement: "$a=v\\frac{dv}{ds}=\\frac{d}{ds}\\left(\\frac{v^2}{2}\\right)$" },
-          { name: "Time from position", statement: "$t=\\int\\frac{ds}{v(s)}$" },
+          {
+            name: "Chain rule",
+            statement:
+              "$a=v\\frac{dv}{ds}=\\frac{d}{ds}\\left(\\frac{v^2}{2}\\right)$",
+          },
+          {
+            name: "Time from position",
+            statement: "$t=\\int\\frac{ds}{v(s)}$",
+          },
         ],
         workedExample: {
-          problem: "A particle has $v^2=4s+9$. Find acceleration in terms of $s$.",
-          solution: "$\\frac{d}{ds}(\\frac{v^2}{2})=\\frac{d}{ds}(2s+\\frac92)=2$, so $a=2$ m/s² constant.",
+          problem:
+            "A particle has $v^2=4s+9$. Find acceleration in terms of $s$.",
+          solution:
+            "$\\frac{d}{ds}(\\frac{v^2}{2})=\\frac{d}{ds}(2s+\\frac92)=2$, so $a=2$ m/s² constant.",
+          figure: {
+            kind: "graph",
+            x: [0, 8],
+            y: [0, 45],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 4, b: 9 },
+                label: "$v^2=4s+9$",
+              },
+            ],
+            points: [{ at: [0, 9], label: "$v^2=9$ at $s=0$" }],
+            caption:
+              "The gradient of $v^2$ against $s$ is $4$, so $2a=4$ and $a=2$.",
+          },
         },
       },
       questions: [
+        {
+          id: "edxifm-m2v-q5",
+          difficulty: "challenge",
+          totalMarks: 5,
+          stem: "A particle moves so that $v^2=6s+4$. The table shows values of $v^2$ at three positions.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Values of $v^2=6s+4$",
+                columns: ["$s$", "$v^2$"],
+                rows: [
+                  ["$0$", "$4$"],
+                  ["$1$", "$10$"],
+                  ["$2$", "$16$"],
+                  ["$3$", "$22$"],
+                ],
+              },
+            ],
+            caption:
+              "Use $a=v\\frac{dv}{ds}$, i.e. $a=\\frac12\\frac{d(v^2)}{ds}$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Chain rule form",
+                statement: "$a=v\\frac{dv}{ds}=\\frac12\\frac{d(v^2)}{ds}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The gradient of $v^2$ against $s$ is $6$, so $2a=6$.",
+                working: "2a=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Solve for acceleration.",
+                working: "a=3\\text{ m/s}^2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "At $s=3$, $v^2=22$ from the table/formula.",
+                working: "v^2=6(3)+4=22",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Take the positive square root for speed.",
+                working: "v=\\sqrt{22}\\approx4.69\\text{ m/s}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the speed.",
+                working: "4.69\\text{ m/s}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $a=3$ m/s$^2$ (b) $v=\\sqrt{22}\\approx4.69$ m/s",
+            commonErrors: [
+              "Using gradient $6$ as the acceleration without halving.",
+              "Giving $v=22$ instead of $v=\\sqrt{22}$.",
+            ],
+          },
+        },
         {
           id: "edxifm-m2v-q1",
           difficulty: "foundation",
@@ -175,8 +519,17 @@ export const lesson51: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Chain rule", statement: "$\\frac{dv}{dt}=\\frac{dv}{ds}\\cdot\\frac{ds}{dt}=v\\frac{dv}{ds}$." }],
-            steps: [{ reasoning: "Direct application.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Chain rule",
+                statement:
+                  "$\\frac{dv}{dt}=\\frac{dv}{ds}\\cdot\\frac{ds}{dt}=v\\frac{dv}{ds}$.",
+              },
+            ],
+            steps: [
+              { reasoning: "Direct application.", marks: 1, markCode: "B" },
+            ],
             finalAnswer: "**(a)** chain rule",
           },
         },
@@ -187,14 +540,32 @@ export const lesson51: Lesson = {
           stem: "A particle has $v^2=6s+4$. Find its acceleration as a function of $s$.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Chain rule", statement: "$a=\\frac{d}{ds}(\\frac{v^2}{2})$." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Chain rule",
+                statement: "$a=\\frac{d}{ds}(\\frac{v^2}{2})$.",
+              },
+            ],
             steps: [
-              { reasoning: "$\\frac{v^2}{2}=3s+2$; $\\frac{d}{ds}(3s+2)=3$.", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "$a=3$ (constant).", working: "a=3", marks: 1, markCode: "M" },
+              {
+                reasoning: "$\\frac{v^2}{2}=3s+2$; $\\frac{d}{ds}(3s+2)=3$.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$a=3$ (constant).",
+                working: "a=3",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State $a=3$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$a=3$",
-            commonErrors: ["Differentiating $v^2$ instead of $\\frac{v^2}{2}$."],
+            commonErrors: [
+              "Differentiating $v^2$ instead of $\\frac{v^2}{2}$.",
+            ],
           },
         },
         {
@@ -204,12 +575,34 @@ export const lesson51: Lesson = {
           stem: "A particle moves with $v^2=9-4s$ for $0\\le s\\le\\frac94$. Find the maximum displacement and the value of $v$ at $s=0$.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Turning point", statement: "$v=0$ when $v^2=0$." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Turning point",
+                statement: "$v=0$ when $v^2=0$.",
+              },
+            ],
             steps: [
-              { reasoning: "$v=0\\Rightarrow9-4s=0\\Rightarrow s=\\frac94$ — maximum displacement.", working: "9/4", marks: 1, markCode: "M" },
-              { reasoning: "At $s=0$: $v^2=9\\Rightarrow v=\\pm3$; take $v=3$ if moving positive direction.", working: "v=3", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "$v=0\\Rightarrow9-4s=0\\Rightarrow s=\\frac94$ — maximum displacement.",
+                working: "9/4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "At $s=0$: $v^2=9\\Rightarrow v=\\pm3$; take $v=3$ if moving positive direction.",
+                working: "v=3",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State results.", marks: 1, markCode: "A" },
-              { reasoning: "Note particle decelerates to rest at $s=\\frac94$.", marks: 1, markCode: "R" },
+              {
+                reasoning: "Note particle decelerates to rest at $s=\\frac94$.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
             finalAnswer: "Max $s=\\frac94$; $v(0)=3$",
             commonErrors: ["Sign of $v$; wrong turning point."],
@@ -223,24 +616,94 @@ export const lesson51: Lesson = {
           parts: [
             { label: "a", prompt: "Show that $\\frac{dv}{ds}=-kv$.", marks: 3 },
             { label: "b", prompt: "Solve for $v$ in terms of $s$.", marks: 4 },
-            { label: "c", prompt: "Find the distance travelled when $v=\\frac{u}{2}$.", marks: 3 },
+            {
+              label: "c",
+              prompt: "Find the distance travelled when $v=\\frac{u}{2}$.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Separation", statement: "Divide by $v$ and integrate." }],
-            steps: [
-              { part: "a", reasoning: "$v\\frac{dv}{ds}=-kv^2$; divide by $v$ (valid while $v\\ne0$): $\\frac{dv}{ds}=-kv$.", working: "dv/ds=-kv", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State result.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Note assumption $v>0$.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Separate: $\\frac{dv}{v}=-k\\,ds$; integrate: $\\ln v=-ks+C$.", working: "ln v", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "$ln v=\\ln u-ks$ (using $v(0)=u$), so $v=ue^{-ks}$.", working: "v=ue^{-ks}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State solution.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Verify at $s=0$: $v=u$ ✓.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "$\\frac{u}{2}=ue^{-ks}\\Rightarrow e^{-ks}=\\frac12\\Rightarrow ks=\\ln2$.", working: "ks=ln2", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "$s=\\frac{\\ln2}{k}$.", working: "ln2/k", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State distance.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Separation",
+                statement: "Divide by $v$ and integrate.",
+              },
             ],
-            finalAnswer: "(a) $\\frac{dv}{ds}=-kv$ (b) $v=ue^{-ks}$ (c) $s=\\frac{\\ln2}{k}$",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "$v\\frac{dv}{ds}=-kv^2$; divide by $v$ (valid while $v\\ne0$): $\\frac{dv}{ds}=-kv$.",
+                working: "dv/ds=-kv",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State result.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning: "Note assumption $v>0$.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Separate: $\\frac{dv}{v}=-k\\,ds$; integrate: $\\ln v=-ks+C$.",
+                working: "ln v",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$ln v=\\ln u-ks$ (using $v(0)=u$), so $v=ue^{-ks}$.",
+                working: "v=ue^{-ks}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State solution.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Verify at $s=0$: $v=u$ ✓.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "$\\frac{u}{2}=ue^{-ks}\\Rightarrow e^{-ks}=\\frac12\\Rightarrow ks=\\ln2$.",
+                working: "ks=ln2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "$s=\\frac{\\ln2}{k}$.",
+                working: "ln2/k",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State distance.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $\\frac{dv}{ds}=-kv$ (b) $v=ue^{-ks}$ (c) $s=\\frac{\\ln2}{k}$",
             commonErrors: ["Dividing by $v$ carelessly; sign errors."],
           },
         },

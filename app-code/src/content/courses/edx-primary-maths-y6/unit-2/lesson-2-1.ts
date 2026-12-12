@@ -25,6 +25,23 @@ export const lesson71: Lesson = {
           {
             heading: "Add and subtract any fractions",
             body: "Find LCM of denominators, convert, operate, simplify. 3/4 + 2/5: LCM 20 → 15/20 + 8/20 = 23/20 = 1 3/20. For mixed numbers, convert to improper first.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "3/4 + 2/5 with denominator 20",
+                  columns: ["Step", "Working"],
+                  rows: [
+                    ["Common denominator", "LCM of 4 and 5 = 20"],
+                    ["Rewrite", "3/4 = 15/20; 2/5 = 8/20"],
+                    ["Add", "15/20 + 8/20 = 23/20"],
+                    ["Simplify", "23/20 = 1 3/20"],
+                  ],
+                  strongRows: [4],
+                },
+              ],
+              caption: "Convert first, then add only the numerators.",
+            },
           },
           {
             heading: "Multiply and divide",
@@ -44,6 +61,26 @@ export const lesson71: Lesson = {
         workedExample: {
           problem: "Calculate 1 1/2 + 2 1/4.",
           solution: "3/2 + 9/4 = 6/4 + 9/4 = 15/4 = 3 3/4.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "1 1/2 + 2 1/4",
+                columns: ["Step", "Working"],
+                rows: [
+                  [
+                    "Improper fractions",
+                    "$1\\frac{1}{2} = \\frac{3}{2}$; $2\\frac{1}{4} = \\frac{9}{4}$",
+                  ],
+                  ["Common denominator 4", "$\\frac{3}{2} = \\frac{6}{4}$"],
+                  ["Add", "$\\frac{6}{4} + \\frac{9}{4} = \\frac{15}{4}$"],
+                  ["Mixed number", "$\\frac{15}{4} = 3\\frac{3}{4}$"],
+                ],
+                strongRows: [4],
+              },
+            ],
+            caption: "Mixed numbers must be improper before adding.",
+          },
         },
       },
       questions: [
@@ -212,6 +249,56 @@ export const lesson71: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm6-u2-fr-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows 3/4 and 2/5 rewritten with denominator 20. Use it to calculate 3/4 + 2/5, giving your answer as a mixed number.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rewriting with denominator 20",
+                columns: ["Fraction", "As twentieths"],
+                rows: [
+                  ["3/4", "15/20"],
+                  ["2/5", "8/20"],
+                  ["1/5", "4/20"],
+                ],
+              },
+            ],
+            caption: "Add the twentieths, then convert back to a mixed number.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Common denominator",
+                statement: "From the table: 15/20 + 8/20 = 23/20 = 1 3/20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the table: 3/4 = 15/20 and 2/5 = 8/20.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "15/20 + 8/20 = 23/20.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "23/20 = 1 3/20 as a mixed number.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "1 3/20",
+            commonErrors: ["Adding denominators: 3/4 + 2/5 ≠ 5/9."],
+          },
+        },
       ],
     },
     {
@@ -228,6 +315,22 @@ export const lesson71: Lesson = {
           {
             heading: "Percentage problems",
             body: "Find % of amount: convert to decimal (15% = 0.15) or use 10% method. **Percentage change**: (new−old)÷old×100. £80→£92 = +15%. **Reverse**: 20% off £100 = pay £80.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Percentages of £120",
+                  columns: ["Percentage", "Of £120"],
+                  rows: [
+                    ["10%", "£12"],
+                    ["25%", "£30"],
+                    ["50%", "£60"],
+                  ],
+                },
+              ],
+              caption:
+                "Anchor percentages to 10% and build the others from it.",
+            },
           },
         ],
         keyFormulas: [
@@ -240,6 +343,18 @@ export const lesson71: Lesson = {
         workedExample: {
           problem: "What is 25% of £120?",
           solution: "25% = quarter → £120 ÷ 4 = £30.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "25% of £120",
+                columns: ["Step", "Working", "Amount"],
+                rows: [["25% = a quarter", "£120 ÷ 4", "£30"]],
+                strongRows: [1],
+              },
+            ],
+            caption: "25% is one quarter of the amount.",
+          },
         },
       },
       questions: [
@@ -409,6 +524,58 @@ export const lesson71: Lesson = {
             finalAnswer: "£24; 40%; £75.60",
             commonErrors: [
               "For part (b): dividing profit by selling price instead of cost price.",
+            ],
+          },
+        },
+        {
+          id: "edpm6-u2-dec-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows percentages of £200. What is 35% of £200?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percentages of £200",
+                columns: ["Percentage", "Of £200"],
+                rows: [
+                  ["10%", "£20"],
+                  ["5%", "£10"],
+                  ["50%", "£100"],
+                ],
+              },
+            ],
+            caption: "35% = 10% + 10% + 10% + 5%.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 70, unit: "£" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Percentage of an amount",
+                statement: "35% = 3 × 10% + 5%; from the table: 3 × £20 + £10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 × £20 = £60; £60 + £10 = £70.",
+                working: "£70",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: £70.",
+                working: "£70",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£70",
+            commonErrors: [
+              "Answering £35 — confusing the percentage with the amount.",
             ],
           },
         },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson261: Lesson = {
   id: "cieibs-u2-lesson-2-1",
@@ -43,10 +44,52 @@ export const lesson261: Lesson = {
           {
             heading: "External influences",
             body: "Economic: inflation, interest rates, exchange rates, economic growth. Social: demographics, lifestyle changes, consumer attitudes. Technological: internet, automation, digitalisation. Political/legal: government policies, regulations, taxes. Environmental: climate change, resource availability.",
+            figure: acctTable(
+              ["PESTLE factor", "Influence on business", "Example"],
+              [
+                [
+                  "Political",
+                  "Government policy, stability",
+                  "Trade deals, subsidies",
+                ],
+                [
+                  "Economic",
+                  "Growth, inflation, rates",
+                  "Recession cuts demand",
+                ],
+                ["Social", "Demographics, trends", "Aging population"],
+                ["Technological", "Innovation, automation", "E-commerce shift"],
+                ["Legal", "Laws, regulations", "Minimum wage, GDPR"],
+                ["Environmental", "Climate, resources", "Carbon taxes"],
+              ],
+              { title: "PESTLE — the external environment" },
+            ),
           },
           {
             heading: "Impact analysis",
             body: "Businesses must monitor external environment and adapt. Positive influences create opportunities; negative create threats. PESTLE analysis framework helps organise analysis.",
+            figure: compareTables(
+              {
+                title: "Opportunities",
+                columns: ["Influence", "Benefit"],
+                rows: [
+                  ["Economic growth", "Rising demand"],
+                  ["New technology", "Efficiency gains"],
+                ],
+              },
+              {
+                title: "Threats",
+                columns: ["Influence", "Risk"],
+                rows: [
+                  ["Recession", "Falling sales"],
+                  ["New regulation", "Compliance costs"],
+                ],
+              },
+              {
+                caption:
+                  "Same environment — different effects on different firms.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -60,6 +103,15 @@ export const lesson261: Lesson = {
           problem: "How does rising interest rates affect a small business?",
           solution:
             "Higher borrowing costs, reduced consumer spending, slower growth — negative economic influence requiring adaptation.",
+          figure: acctTable(
+            ["Channel", "Effect of higher rates"],
+            [
+              ["Borrowing costs", "Loans and overdrafts cost more"],
+              ["Consumer spending", "Mortgages cost more → less spending"],
+              ["Growth", "Investment slows → demand falls"],
+            ],
+            { title: "Interest rate rise — transmission" },
+          ),
         },
       },
       questions: [
@@ -690,6 +742,66 @@ export const lesson261: Lesson = {
               },
             ],
             finalAnswer: "External influences, PESTLE and calculation.",
+          },
+        },
+        {
+          id: "cieibs-u2-ex-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A UK coffee shop chain faces: a government sugar tax; an economic boom raising disposable income; younger customers preferring oat milk; a new ordering app; new food-hygiene laws; and pressure to cut single-use cups. Using PESTLE, classify each influence.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Influence", "PESTLE factor"],
+            [
+              ["Government sugar tax", "Political / Legal"],
+              ["Economic boom", "Economic"],
+              ["Oat-milk trend", "Social"],
+              ["New ordering app", "Technological"],
+              ["Food-hygiene laws", "Legal"],
+              ["Single-use cup pressure", "Environmental"],
+            ],
+            { title: "Classifying external influences" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "PESTLE",
+                statement:
+                  "Political, Economic, Social, Technological, Legal, Environmental.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Sugar tax = political/legal — government policy enforced by law.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Economic boom = economic — affects demand and disposable income.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Oat-milk trend = social — changing consumer preferences; ordering app = technological.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Hygiene laws = legal; cup pressure = environmental (with social elements).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Tax=political/legal, boom=economic, oat milk=social, app=technological, hygiene=legal, cups=environmental.",
+            commonErrors: [
+              "Forcing each item into exactly one letter — some span two factors.",
+            ],
           },
         },
       ],

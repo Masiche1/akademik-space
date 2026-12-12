@@ -326,7 +326,10 @@ export const lesson72: Lesson = {
               { id: "a", text: "producing more output than any competitor" },
               { id: "b", text: "receiving government support" },
               { id: "c", text: "having the lowest absolute production cost" },
-              { id: "d", text: "the ability to produce a good at a lower opportunity cost than another producer" },
+              {
+                id: "d",
+                text: "the ability to produce a good at a lower opportunity cost than another producer",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -381,7 +384,10 @@ export const lesson72: Lesson = {
             choices: [
               { id: "a", text: "only the advanced country gains" },
               { id: "b", text: "autarky is the optimal outcome" },
-              { id: "c", text: "both countries can still gain from trade through comparative advantage" },
+              {
+                id: "c",
+                text: "both countries can still gain from trade through comparative advantage",
+              },
               { id: "d", text: "trade cannot benefit anyone" },
             ],
             correctChoiceId: "c",
@@ -426,7 +432,8 @@ export const lesson72: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "New ToT = 110/100 = 1.1; % change = (1.1−1.2)/1.2 = −8.3%.",
+                reasoning:
+                  "New ToT = 110/100 = 1.1; % change = (1.1−1.2)/1.2 = −8.3%.",
                 marks: 1,
                 markCode: "M",
               },
@@ -444,7 +451,10 @@ export const lesson72: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "higher profits for domestic firms" },
-              { id: "b", text: "access to a greater variety of goods and lower prices" },
+              {
+                id: "b",
+                text: "access to a greater variety of goods and lower prices",
+              },
               { id: "c", text: "increased government revenue" },
               { id: "d", text: "lower wages for workers" },
             ],
@@ -834,7 +844,10 @@ export const lesson72: Lesson = {
             choices: [
               { id: "a", text: "is itself a tax on imports" },
               { id: "b", text: "raises government revenue" },
-              { id: "c", text: "limits quantity directly and generates no government revenue" },
+              {
+                id: "c",
+                text: "limits quantity directly and generates no government revenue",
+              },
               { id: "d", text: "always costs consumers less" },
             ],
             correctChoiceId: "c",
@@ -899,7 +912,10 @@ export const lesson72: Lesson = {
               { id: "a", text: "benefit only foreign consumers" },
               { id: "b", text: "raise world prices for imports" },
               { id: "c", text: "reduce competition in the market" },
-              { id: "d", text: "lower their costs and make imports relatively more expensive" },
+              {
+                id: "d",
+                text: "lower their costs and make imports relatively more expensive",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -935,7 +951,8 @@ export const lesson72: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Rent per unit = 14 − 10 = $4; total = 500 × 4 = $2,000.",
+                reasoning:
+                  "Rent per unit = 14 − 10 = $4; total = 500 × 4 = $2,000.",
                 marks: 1,
                 markCode: "M",
               },

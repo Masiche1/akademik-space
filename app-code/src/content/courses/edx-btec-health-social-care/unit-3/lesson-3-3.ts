@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson303: Lesson = {
   id: "edxbtechsc-u3-lesson-3-3",
@@ -40,10 +41,12 @@ export const lesson303: Lesson = {
           {
             heading: "Health vs social care settings",
             body: "**Health care** settings focus on treatment: hospitals (acute care), GP surgeries (primary care), clinics, emergency departments. Staff are regulated health professionals (doctors, nurses).\n\n**Social care** settings focus on daily living support: residential care homes (24-hour care), nursing homes (nursing + personal care), domiciliary care (visits to people's homes), day centres, supported living. Social care staff include care workers, support workers, social workers.",
+            figure: processFigure([{"title":"Health care settings focus on treat…","icon":"arrow-right"},{"title":"Staff are regulated health professi…","icon":"flask"},{"title":"Social care settings focus on daily…","icon":"check-circle"},{"title":"Social care staff include care work…","icon":"book-open"}], { caption: "Health vs social care settings" }),
           },
           {
             heading: "Community and specialist settings",
             body: "**Community settings** include: **domiciliary care** (help at home), **extra-care/sheltered housing** (independent living with support available), **supported living** (own tenancy + tailored support), **respite care** (temporary relief for carers), **hospice care** (end-of-life).\n\nSpecialist settings: mental health units, learning disability services, substance misuse services, children's services. The trend is **care in the community** — supporting people in their own homes rather than institutions.",
+            figure: processFigure([{"title":"Community settings include: domicil…","icon":"arrow-right"},{"title":"Specialist settings: mental health…","icon":"flask"},{"title":"The trend is care in the community…","icon":"check-circle"}], { caption: "Community and specialist settings" }),
           },
         ],
         keyFormulas: [
@@ -63,6 +66,7 @@ export const lesson303: Lesson = {
             "An elderly person with mobility issues but good cognition wants to stay at home. Which settings might suit?",
           solution:
             "Domiciliary care (visiting support), sheltered housing (if housing unsuitable), or supported living — balancing independence with safety.",
+          figure: acctTable(["Key point"], [["Domiciliary care (visiting support), sheltered housing (if housing unsuitable)…"]], { caption: "An elderly person with mobility issues but good cognition wants to st…" }),
         },
       },
       questions: [
@@ -267,10 +271,12 @@ export const lesson303: Lesson = {
           {
             heading: "Care roles",
             body: "**Care workers/support workers** provide personal care — washing, dressing, feeding, mobility — often the most frequent contact with service users. **Nurses** deliver clinical care — medication, wound care, assessments. **Social workers** assess needs, coordinate services and protect vulnerable people.\n\n**Healthcare assistants** support nurses; **occupational therapists** help with daily living skills; **physiotherapists** restore movement; **psychologists** address mental health; **GPs/doctors** diagnose and treat. The **Care Certificate** is the minimum standard for adult social care workers.",
+            figure: processFigure([{"title":"Care workers/support workers provid…","icon":"arrow-right"},{"title":"Nurses deliver clinical care — medi…","icon":"flask"},{"title":"Social workers assess needs, coordi…","icon":"check-circle"},{"title":"Healthcare assistants support nurse…","icon":"book-open"},{"title":"The Care Certificate is the minimum…","icon":"leaf"}], { caption: "Care roles" }),
           },
           {
             heading: "Regulation and standards",
             body: "The **Care Quality Commission (CQC)** regulates English care services — inspecting and rating them (Outstanding, Good, Requires Improvement, Inadequate). Registration is required for providers; managers must be fit and qualified.\n\nStandards include: person-centred care, dignity and respect, safeguarding, staffing levels, training, complaints handling. **Skills for Care** and **Skills for Health** set workforce standards. Professional bodies (NMC for nurses, HCPC for therapists) maintain registers and codes of conduct.",
+            figure: acctTable(["Key point"], [["The Care Quality Commission (CQC) regulates English care services — inspecting…"],["Registration is required for providers; managers must be fit and qualified."],["Standards include: person-centred care, dignity and respect, safeguarding, staf…"],["Skills for Care and Skills for Health set workforce standards."]], { caption: "Regulation and standards" }),
           },
         ],
         keyFormulas: [
@@ -288,6 +294,7 @@ export const lesson303: Lesson = {
           problem: "What does CQC registration mean for a care home?",
           solution:
             "The provider must meet fundamental standards — safe, effective, caring, responsive, well-led — and is subject to inspection and rating.",
+          figure: acctTable(["Key point"], [["The provider must meet fundamental standards — safe, effective, caring, respons…"]], { caption: "What does CQC registration mean for a care home?" }),
         },
       },
       questions: [
@@ -479,6 +486,42 @@ export const lesson303: Lesson = {
             finalAnswer:
               "(a) below standards, improvement required (b) safeguarding/staffing/PCC (c) training/policy/feedback",
             commonErrors: ["Rating misunderstood.", "No improvement actions."],
+          },
+        },
+        {
+          id: "edxbtechsc-u3-l3-workforce-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Care Settings and the Workforce — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

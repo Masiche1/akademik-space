@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "sci3-u3",
   code: "3",
   title: "Life Cycles",
-  description: "Life cycles of plants and animals: stages, birth, growth, reproduction, death.",
+  description:
+    "Life cycles of plants and animals: stages, birth, growth, reproduction, death.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, atomFigure, dataGraph, plantFigure, processFigure } from "../figures.ts";
 
 export const lesson103: Lesson = {
   id: "s7-u10-lesson-10-3",
@@ -52,10 +53,12 @@ export const lesson103: Lesson = {
           {
             heading: "Steps of investigation",
             body: "A scientific investigation follows these steps:\n\n1. **Ask a question**: What do you want to find out?\n2. **Research**: What is already known?\n3. **Hypothesis**: Make a testable prediction.\n4. **Design experiment**: Plan variables, controls and procedure.\n5. **Conduct experiment**: Collect data carefully.\n6. **Analyze data**: Look for patterns.\n7. **Draw conclusions**: Does data support hypothesis?\n8. **Communicate**: Share findings.",
+            figure: processFigure([{"title":"Ask a question: What do you want to…","icon":"arrow-right"},{"title":"Research: What is already known?","icon":"flask"},{"title":"Hypothesis: Make a testable predict…","icon":"check-circle"},{"title":"Design experiment: Plan variables…","icon":"book-open"},{"title":"Conduct experiment: Collect data ca…","icon":"leaf"}], { caption: "Steps of investigation" }),
           },
           {
             heading: "Variables and controls",
             body: "- **Independent variable**: what you change (e.g., amount of fertilizer).\n- **Dependent variable**: what you measure (e.g., plant height).\n- **Controlled variables**: kept the same (e.g., light, water, soil type).\n- **Control group**: baseline for comparison (e.g., plants with no fertilizer).\n\nA **fair test** changes only the independent variable while keeping others constant.",
+            figure: plantFigure({ caption: "Variables and controls" }),
           },
         ],
         keyFormulas: [
@@ -75,6 +78,7 @@ export const lesson103: Lesson = {
           problem: "Test how light affects plant growth.",
           solution:
             "Independent variable: light amount. Dependent: plant height. Controlled: water, soil, temperature. Control: plants in normal light.",
+          figure: plantFigure({ caption: "Test how light affects plant growth." }),
         },
       },
       questions: [
@@ -270,10 +274,12 @@ export const lesson103: Lesson = {
           {
             heading: "Types of data",
             body: "Data can be:\n\n- **Quantitative**: numerical (measurements, counts).\n- **Qualitative**: descriptive (colors, observations).\n\nData is often presented in **tables**, **graphs** (bar, line, scatter) and **diagrams**.",
+            figure: acctTable(["Key point"], [["Quantitative: numerical (measurements, counts)."],["Qualitative: descriptive (colors, observations)."]], { caption: "Types of data" }),
           },
           {
             heading: "Analyzing data",
             body: "To analyze data:\n\n- Look for **patterns** and **trends**.\n- Calculate **averages** (mean, median, mode).\n- Compare **groups** and **conditions**.\n- Identify **outliers** (unusual values).\n- Determine if results are **reliable** (repeatable).",
+            figure: acctTable(["Key point"], [["Look for patterns and trends."],["Calculate averages (mean, median, mode)."],["Compare groups and conditions."],["Identify outliers (unusual values)."]], { caption: "Analyzing data" }),
           },
         ],
         keyFormulas: [
@@ -293,6 +299,7 @@ export const lesson103: Lesson = {
             "Plant heights with different fertilizers: 10, 12, 15, 18, 20 cm.",
           solution:
             "Mean = 15 cm. Heights increase with more fertilizer — positive correlation. All values are within reasonable range.",
+          figure: plantFigure({ caption: "Plant heights with different fertilizers: 10, 12, 15, 18, 20 cm." }),
         },
       },
       questions: [
@@ -489,10 +496,12 @@ export const lesson103: Lesson = {
           {
             heading: "Scientific communication",
             body: "Scientists communicate findings through:\n\n- **Lab reports**: question, hypothesis, methods, data, conclusions.\n- **Presentations**: oral or visual summaries.\n- **Scientific papers**: detailed written reports for experts.\n- **Posters and models**: visual displays.\n\nEffective communication requires clear organization, accurate data presentation, and evidence-based conclusions.",
+            figure: processFigure([{"title":"Lab reports: question, hypothesis…","icon":"arrow-right"},{"title":"Presentations: oral or visual summa…","icon":"flask"},{"title":"Scientific papers: detailed written…","icon":"check-circle"},{"title":"Posters and models: visual displays.","icon":"book-open"}], { caption: "Scientific communication" }),
           },
           {
             heading: "Elements of good communication",
             body: "- **Clear question**: what was investigated.\n- **Accurate methods**: how data was collected.\n- **Honest data**: all results reported, including outliers.\n- **Evidence-based conclusions**: conclusions supported by data.\n- **Acknowledgment of limitations**: what the study couldn't determine.",
+            figure: atomFigure({ caption: "Elements of good communication" }),
           },
         ],
         keyFormulas: [
@@ -515,6 +524,7 @@ export const lesson103: Lesson = {
             "How should you report an experiment where results were unexpected?",
           solution:
             "Report all data honestly, discuss possible explanations, acknowledge limitations, and suggest further research.",
+          figure: acctTable(["Key point"], [["Report all data honestly, discuss possible explanations, acknowledge limitation…"]], { caption: "How should you report an experiment where results were unexpected?" }),
         },
       },
       questions: [
@@ -688,6 +698,42 @@ export const lesson103: Lesson = {
             finalAnswer:
               "(a) Hypothesis (b) Data summary (c) Supported/not (d) Limitations acknowledged.",
             commonErrors: ["Conclusion not supported by data."],
+          },
+        },
+        {
+          id: "s7-u10-comm-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Scientific Investigation and Data Analysis — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

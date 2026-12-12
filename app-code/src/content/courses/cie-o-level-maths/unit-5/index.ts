@@ -8,6 +8,7 @@ export const unit5: Unit = {
   id: "olm-u5",
   code: "5",
   title: "Mensuration",
-  description: "Area, perimeter, volume and surface area, density, rates and capacity.",
+  description:
+    "Area, perimeter, volume and surface area, density, rates and capacity.",
   lessons: [lesson51, lesson52, lesson53, lesson54],
 };

@@ -9,6 +9,7 @@ export const unit1: Unit = {
   id: "sci5-u1",
   code: "1",
   title: "Matter: Properties and Changes",
-  description: "Physical and chemical properties, states of matter, physical and chemical changes.",
+  description:
+    "Physical and chemical properties, states of matter, physical and chemical changes.",
   lessons: [lesson11, lesson12, lesson13, lesson14, lesson15],
 };

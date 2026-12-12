@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "langa-u1",
   code: "1",
   title: "Reading and Text Analysis",
-  description: "Identify prose, poetry and drama genres and conventions, practise close reading of language and literary devices, and begin connecting texts to context and authorial purpose.",
+  description:
+    "Identify prose, poetry and drama genres and conventions, practise close reading of language and literary devices, and begin connecting texts to context and authorial purpose.",
   lessons: [lesson11, lesson12, lesson13],
 };

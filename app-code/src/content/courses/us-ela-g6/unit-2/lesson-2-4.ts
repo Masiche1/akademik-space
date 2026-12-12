@@ -20,7 +20,8 @@ export const lesson24: Lesson = {
     {
       id: "ela6-u2-character-change",
       title: "Character change",
-      skill: "Analyze how characters change or stay the same throughout a story.",
+      skill:
+        "Analyze how characters change or stay the same throughout a story.",
       lesson: {
         sections: [
           {
@@ -33,10 +34,15 @@ export const lesson24: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Character change", statement: "Dynamic characters grow through events; static stay same." },
+          {
+            name: "Character change",
+            statement:
+              "Dynamic characters grow through events; static stay same.",
+          },
         ],
         workedExample: {
-          problem: "A character starts selfish and ends generous. Is this dynamic or static?",
+          problem:
+            "A character starts selfish and ends generous. Is this dynamic or static?",
           solution: "**Dynamic — character changed through story events.**",
         },
       },
@@ -47,47 +53,45 @@ export const lesson24: Lesson = {
           totalMarks: 1,
           stem: "A 'dynamic character' is one who...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "stays the same"
-                    },
-                    {
-                              "id": "b",
-                              "text": "changes and grows"
-                    },
-                    {
-                              "id": "c",
-                              "text": "is static"
-                    },
-                    {
-                              "id": "d",
-                              "text": "is minor"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "stays the same",
+              },
+              {
+                id: "b",
+                text: "changes and grows",
+              },
+              {
+                id: "c",
+                text: "is static",
+              },
+              {
+                id: "d",
+                text: "is minor",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Changes and grows."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Changes and grows.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "changes and grows",
-          "commonErrors": [
-                    "Confuses with static."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Changes and grows.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Changes and grows.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "changes and grows",
+            commonErrors: ["Confuses with static."],
+          },
         },
         {
           id: "ela6-u2-character-change-q2",
@@ -95,47 +99,45 @@ export const lesson24: Lesson = {
           totalMarks: 1,
           stem: "To track character change, you should look for...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only the beginning"
-                    },
-                    {
-                              "id": "b",
-                              "text": "before and after differences"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only the ending"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only dialogue"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only the beginning",
+              },
+              {
+                id: "b",
+                text: "before and after differences",
+              },
+              {
+                id: "c",
+                text: "only the ending",
+              },
+              {
+                id: "d",
+                text: "only dialogue",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Before and after."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Before and after.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "before and after differences",
-          "commonErrors": [
-                    "Too narrow."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Before and after.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Before and after.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "before and after differences",
+            commonErrors: ["Too narrow."],
+          },
         },
         {
           id: "ela6-u2-character-change-q3",
@@ -143,29 +145,27 @@ export const lesson24: Lesson = {
           totalMarks: 1,
           stem: "Describe how a character might change in a story and what events would cause that change.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Character change",
-                              "statement": "Change described."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Describes change.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Starts fearful, faces challenge, learns courage, becomes confident.'**",
-          "commonErrors": [
-                    "No change described.",
-                    "Missing events."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Character change",
+                statement: "Change described.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Describes change.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Starts fearful, faces challenge, learns courage, becomes confident.'**",
+            commonErrors: ["No change described.", "Missing events."],
+          },
         },
         {
           id: "ela6-u2-character-change-q4",
@@ -173,47 +173,45 @@ export const lesson24: Lesson = {
           totalMarks: 1,
           stem: "A 'static character' is one who...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "changes a lot"
-                    },
-                    {
-                              "id": "b",
-                              "text": "stays the same"
-                    },
-                    {
-                              "id": "c",
-                              "text": "is dynamic"
-                    },
-                    {
-                              "id": "d",
-                              "text": "is minor"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "changes a lot",
+              },
+              {
+                id: "b",
+                text: "stays the same",
+              },
+              {
+                id: "c",
+                text: "is dynamic",
+              },
+              {
+                id: "d",
+                text: "is minor",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Stays the same."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Stays the same.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "stays the same",
-          "commonErrors": [
-                    "Confuses with dynamic."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Stays the same.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Stays the same.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "stays the same",
+            commonErrors: ["Confuses with dynamic."],
+          },
         },
         {
           id: "ela6-u2-character-change-q5",
@@ -221,178 +219,176 @@ export const lesson24: Lesson = {
           totalMarks: 2,
           stem: "Compare a dynamic and static character in a story and explain the difference.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Character change",
-                              "statement": "Comparison."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Compares characters.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Explains difference.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Dynamic: learns lesson and changes; Static: remains same throughout.'**",
-          "commonErrors": [
-                    "Cannot compare.",
-                    "No difference explained."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Character change",
+                statement: "Comparison.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compares characters.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Explains difference.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Dynamic: learns lesson and changes; Static: remains same throughout.'**",
+            commonErrors: ["Cannot compare.", "No difference explained."],
+          },
         },
         {
           id: "ela6-u2-character-change-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Change\" mean?",
+          stem: 'What does the word "Change" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Develops."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Becomes different."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Journey."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Stays same."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Develops.",
+              },
+              {
+                id: "b",
+                text: "Becomes different.",
+              },
+              {
+                id: "c",
+                text: "Journey.",
+              },
+              {
+                id: "d",
+                text: "Stays same.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Change\" means Becomes different."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Change\" means Becomes different.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Change** = Becomes different.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Change" means Becomes different.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Change" means Becomes different.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Change** = Becomes different.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela6-u2-character-change-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Growth\" mean?",
+          stem: 'What does the word "Growth" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Journey."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Stays same."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Changes."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Develops."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Journey.",
+              },
+              {
+                id: "b",
+                text: "Stays same.",
+              },
+              {
+                id: "c",
+                text: "Changes.",
+              },
+              {
+                id: "d",
+                text: "Develops.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Growth\" means Develops."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Growth\" means Develops.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Growth** = Develops.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Growth" means Develops.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Growth" means Develops.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Growth** = Develops.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela6-u2-character-change-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Arc\" mean?",
+          stem: 'What does the word "Arc" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Stays same."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Journey."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Changes."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Why."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Stays same.",
+              },
+              {
+                id: "b",
+                text: "Journey.",
+              },
+              {
+                id: "c",
+                text: "Changes.",
+              },
+              {
+                id: "d",
+                text: "Why.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Arc\" means Journey."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Arc\" means Journey.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Arc** = Journey.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Arc" means Journey.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Arc" means Journey.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Arc** = Journey.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

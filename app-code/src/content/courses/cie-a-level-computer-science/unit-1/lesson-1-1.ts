@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsBinaryFigure,
+  acctTable,
+  compareTables,
+} from "../figures.ts";
 
 export const lesson121: Lesson = {
   id: "ciealc-u1-lesson-1-1",
@@ -39,10 +44,45 @@ export const lesson121: Lesson = {
         sections: [
           {
             heading: "Place values and conversions",
+            figure: acctTable(
+              ["Denary", "Binary", "Hexadecimal"],
+              [
+                ["0", "$0000\\ 0000$", "$0\\text{x}00$"],
+                ["1", "$0000\\ 0001$", "$0\\text{x}01$"],
+                ["15", "$0000\\ 1111$", "$0\\text{x}0\\text{F}$"],
+                ["182", "$1011\\ 0110$", "$0\\text{x}\\text{B}6$"],
+                ["255", "$1111\\ 1111$", "$0\\text{x}\\text{F}\\text{F}$"],
+              ],
+              {
+                title: "Place values: 128 64 32 16 8 4 2 1",
+                caption: "Each hex digit = one nibble (4 bits)",
+              },
+            ),
             body: "Binary place values double: 128 64 32 16 8 4 2 1. Denary→binary: halve repeatedly, record remainders bottom-up. Binary→denary: sum place values of 1-bits. Hex: group binary into nibbles (4 bits each).",
           },
           {
             heading: "Overflow and range",
+            figure: compareTables(
+              {
+                title: "Unsigned 4-bit",
+                columns: ["Value", "Binary", "Denary"],
+                rows: [
+                  ["Min", "$0000$", "0"],
+                  ["Max", "$1111$", "15"],
+                  ["Overflow", "$1111+1$", "wraps to $0000$"],
+                ],
+              },
+              {
+                title: "Signed 4-bit (two's complement)",
+                columns: ["Value", "Binary", "Denary"],
+                rows: [
+                  ["Min", "$1000$", "−8"],
+                  ["Max", "$0111$", "7"],
+                  ["−1", "$1111$", "−1"],
+                ],
+              },
+              { caption: "n bits → range 0 to $2^n-1$ unsigned" },
+            ),
             body: "n-bit values range 0 to 2^n−1. 8-bit: 0–255. Overflow when exceeding max — may wrap (modulo) or error. Signed representation uses two's complement for negatives.",
           },
         ],
@@ -54,6 +94,10 @@ export const lesson121: Lesson = {
         workedExample: {
           problem:
             "Convert 1011 0110 to denary and hex. What's the max 8-bit value?",
+          figure: aLevelCsBinaryFigure({
+            bits: "10110110",
+            caption: "8-bit register: place values 128 64 32 16 8 4 2 1",
+          }),
           solution:
             "Denary: 128+32+16+4+2=182. Hex: 1011=B, 0110=6 → 0xB6. Max 8-bit=255.",
         },
@@ -109,6 +153,10 @@ export const lesson121: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "Convert 0110 1010 to denary.",
+          figure: aLevelCsBinaryFigure({
+            bits: "01101010",
+            caption: "8-bit value to convert",
+          }),
           response: {
             type: "open",
           },
@@ -140,6 +188,10 @@ export const lesson121: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Convert 0x2F to binary and denary. Show working.",
+          figure: aLevelCsBinaryFigure({
+            bits: "00101111",
+            caption: "$0\\text{x}2\\text{F}$ = $0010\\ 1111$ in binary",
+          }),
           response: {
             type: "open",
           },
@@ -478,6 +530,10 @@ export const lesson121: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "An unsigned 4-bit register contains 1111. One is added to it. What value is stored afterwards, and why?",
+          figure: aLevelCsBinaryFigure({
+            bits: "1111",
+            caption: "4-bit register before the addition",
+          }),
           response: {
             type: "mcq",
             choices: [
@@ -548,6 +604,10 @@ export const lesson121: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain how two's complement represents negative numbers in binary, and show how -5 is stored in 4 bits.",
+          figure: aLevelCsBinaryFigure({
+            bits: "1011",
+            caption: "4-bit two's complement result for −5",
+          }),
           response: {
             type: "open",
           },
@@ -613,6 +673,66 @@ export const lesson121: Lesson = {
               },
             ],
             finalAnswer: "128",
+          },
+        },
+        {
+          id: "ciealc-u1-ns-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows an 8-bit register containing the binary value 1010 1101. (a) Write the value in denary. (b) Write the value in hexadecimal. (c) State the largest unsigned value this register can store. (d) Explain what happens to the stored value if 1010 1101 is interpreted as a signed (two's complement) 8-bit number.",
+          figure: aLevelCsBinaryFigure({
+            bits: "10101101",
+            caption: "8-bit register contents",
+          }),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Binary conversions",
+                statement: "Place values and nibble grouping.",
+              },
+              {
+                kind: "principle",
+                name: "Two's complement",
+                statement: "MSB = sign bit; value = unsigned − 2^n.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "128+32+8+4+1 = 173 (or 128+0+32+0+8+0+4+1).",
+                working: "128+32+8+4+1 = 173",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Group nibbles: 1010=A, 1101=D → 0xAD.",
+                working: "1010\\ 1101 \\rightarrow \\text{A}\\text{D}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "8 bits unsigned max = $2^8 - 1 = 255$.",
+                working: "2^8 - 1 = 255",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "MSB is 1 so value is negative: unsigned 173 − 256 = −83.",
+                working: "173 - 256 = -83",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "173, 0xAD, 255, −83",
           },
         },
       ],

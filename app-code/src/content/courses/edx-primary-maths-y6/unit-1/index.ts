@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Number: Place Value, Operations and BIDMAS",
   description:
     "Place value to 10 million, order of operations (BIDMAS), formal multiplication and division, and fraction/decimal/percentage operations.",
-  lessons: [lesson61, lesson62, lesson63, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson61,
+    lesson62,
+    lesson63,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

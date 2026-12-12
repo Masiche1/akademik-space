@@ -8,6 +8,7 @@ export const unit5: Unit = {
   id: "cialfm-u5",
   code: "5",
   title: "Further Calculus",
-  description: "Parametric and implicit differentiation, Maclaurin series, advanced integration and reduction formulae.",
+  description:
+    "Parametric and implicit differentiation, Maclaurin series, advanced integration and reduction formulae.",
   lessons: [lesson51, lesson52, lesson53, lesson54],
 };

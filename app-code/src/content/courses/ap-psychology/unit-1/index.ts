@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "appsych-u1",
   code: "1",
   title: "Biological Bases of Behavior",
-  description: "Neurons, brain structures, neurotransmitters, and the biological foundations of psychology.",
+  description:
+    "Neurons, brain structures, neurotransmitters, and the biological foundations of psychology.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -6,6 +6,7 @@ export const unit4: Unit = {
   id: "apah-u4",
   code: "4",
   title: "Contemporary Art and Global Traditions",
-  description: "Postmodernism, contemporary movements, and non-Western art traditions.",
+  description:
+    "Postmodernism, contemporary movements, and non-Western art traditions.",
   lessons: [lesson41, lesson42],
 };

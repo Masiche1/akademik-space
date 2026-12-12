@@ -501,7 +501,11 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Scale economies explained.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Scale economies explained.",
+                marks: 1,
+                markCode: "M",
+              },
               {
                 reasoning: "One firm supplies at lower cost than two.",
                 marks: 1,
@@ -951,7 +955,11 @@ export const lesson53: Lesson = {
           response: {
             type: "numeric",
             parts: [
-              { label: "Short-run total supernormal profit", answer: 200, unit: "$" },
+              {
+                label: "Short-run total supernormal profit",
+                answer: 200,
+                unit: "$",
+              },
               { label: "Long-run profit per unit", answer: 0, unit: "$" },
             ],
           },
@@ -970,7 +978,8 @@ export const lesson53: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Free entry drives long-run profit to zero (normal profit).",
+                reasoning:
+                  "Free entry drives long-run profit to zero (normal profit).",
                 marks: 1,
                 markCode: "M",
               },
@@ -1062,7 +1071,8 @@ export const lesson53: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "P − MC = 10 − 7 = $3 — measures allocative inefficiency.",
+                reasoning:
+                  "P − MC = 10 − 7 = $3 — measures allocative inefficiency.",
                 marks: 1,
                 markCode: "M",
               },

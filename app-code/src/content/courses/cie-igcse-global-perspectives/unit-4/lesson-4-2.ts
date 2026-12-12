@@ -473,10 +473,16 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Resource wealth can fund armed groups and elites.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Resource wealth can fund armed groups and elites.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Resource wealth → conflict/weak governance",
-            commonErrors: ["Assuming resources automatically bring development."],
+            commonErrors: [
+              "Assuming resources automatically bring development.",
+            ],
           },
         },
         {
@@ -497,7 +503,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "5000/8000 x 100 = 62.5%.", marks: 1, markCode: "A" },
+              {
+                reasoning: "5000/8000 x 100 = 62.5%.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "62.5%",
             commonErrors: ["Inverting the ratio."],
@@ -520,11 +530,11 @@ export const lesson42: Lesson = {
                 statement: "Total divided equally.",
               },
             ],
-            steps: [
-              { reasoning: "120/3 = $40m.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "120/3 = $40m.", marks: 1, markCode: "A" }],
             finalAnswer: "$40 million",
-            commonErrors: ["Not checking whether equal division is fair given differing needs."],
+            commonErrors: [
+              "Not checking whether equal division is fair given differing needs.",
+            ],
           },
         },
         {
@@ -543,19 +553,23 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "States have a duty to protect civilians from mass atrocities.",
+                reasoning:
+                  "States have a duty to protect civilians from mass atrocities.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Sovereignty argument acknowledged as counterweight.",
+                reasoning:
+                  "Sovereignty argument acknowledged as counterweight.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Duty to protect civilians from atrocities — but contested on sovereignty grounds.",
-            commonErrors: ["One-sided argument without acknowledging sovereignty."],
+            commonErrors: [
+              "One-sided argument without acknowledging sovereignty.",
+            ],
           },
         },
         {
@@ -569,22 +583,26 @@ export const lesson42: Lesson = {
               {
                 kind: "principle",
                 name: "Institutions before elections",
-                statement: "Elections without checks can legitimise incumbents.",
+                statement:
+                  "Elections without checks can legitimise incumbents.",
               },
             ],
             steps: [
               {
-                reasoning: "Weak institutions can't enforce fair rules or checks.",
+                reasoning:
+                  "Weak institutions can't enforce fair rules or checks.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Elites control media, money and coercion to win votes.",
+                reasoning:
+                  "Elites control media, money and coercion to win votes.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Result: elections legitimise rather than constrain power.",
+                reasoning:
+                  "Result: elections legitimise rather than constrain power.",
                 marks: 1,
                 markCode: "A",
               },
@@ -610,12 +628,14 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "For: restrict funds/resources to armed groups and elites.",
+                reasoning:
+                  "For: restrict funds/resources to armed groups and elites.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: harm civilians, elites evade, humanitarian costs.",
+                reasoning:
+                  "Against: harm civilians, elites evade, humanitarian costs.",
                 marks: 1,
                 markCode: "M",
               },
@@ -625,14 +645,17 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: most effective when targeted and multilateral.",
+                reasoning:
+                  "Judgement: most effective when targeted and multilateral.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Can pressure elites but often harms civilians; effective mainly when targeted, multilateral and paired with diplomacy.",
-            commonErrors: ["Treating sanctions as cost-free or always effective."],
+            commonErrors: [
+              "Treating sanctions as cost-free or always effective.",
+            ],
           },
         },
       ],
@@ -1088,7 +1111,12 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Push factors drive people out; war/persecution are classic examples.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Push factors drive people out; war/persecution are classic examples.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** War and persecution",
             commonErrors: ["Confusing push factors with pull factors."],
@@ -1115,7 +1143,8 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Protects those who cannot be vaccinated; slows spread.",
+                reasoning:
+                  "Protects those who cannot be vaccinated; slows spread.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1167,7 +1196,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "0.70 x 200 = 140 million.", marks: 1, markCode: "A" },
+              {
+                reasoning: "0.70 x 200 = 140 million.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "140 million",
             commonErrors: ["Forgetting units — answer in millions."],
@@ -1184,17 +1217,20 @@ export const lesson42: Lesson = {
               {
                 kind: "principle",
                 name: "Vaccine equity",
-                statement: "Fair access to vaccines across rich and poor countries.",
+                statement:
+                  "Fair access to vaccines across rich and poor countries.",
               },
             ],
             steps: [
               {
-                reasoning: "Defines vaccine equity: fair access regardless of income.",
+                reasoning:
+                  "Defines vaccine equity: fair access regardless of income.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "COVAX pooled funds to buy vaccines for poor countries.",
+                reasoning:
+                  "COVAX pooled funds to buy vaccines for poor countries.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1230,24 +1266,29 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Against: migrants fill labour gaps; remittances help origin countries.",
+                reasoning:
+                  "Against: migrants fill labour gaps; remittances help origin countries.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Complicating: brain drain for origin; integration costs short-term.",
+                reasoning:
+                  "Complicating: brain drain for origin; integration costs short-term.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: net effect depends on management and context.",
+                reasoning:
+                  "Judgement: net effect depends on management and context.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Short-term service strain is real, but migrants contribute labour and remittances; outcomes depend on policy and integration.",
-            commonErrors: ["Ignoring benefits to origin countries (remittances)."],
+            commonErrors: [
+              "Ignoring benefits to origin countries (remittances).",
+            ],
           },
         },
       ],

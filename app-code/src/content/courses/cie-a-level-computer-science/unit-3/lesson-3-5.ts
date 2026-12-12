@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsArrayFigure,
+  acctTable,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson145: Lesson = {
   id: "ciealc-u3-lesson-3-5",
@@ -30,10 +35,43 @@ export const lesson145: Lesson = {
         sections: [
           {
             heading: "Strings and lists",
+            figure: aLevelCsArrayFigure({
+              cells: ["h", "e", "l", "l", "o"],
+              caption:
+                "A string is an indexed sequence — str[0] = 'h', str[4] = 'o'; lists work the same way but are mutable.",
+            }),
             body: "Strings: access by index, slicing, concatenation, methods (len, upper, find). Lists: index access, append, insert, remove, sort, iterate. Lists are mutable; strings often immutable.",
           },
           {
             heading: "File handling",
+            figure: processFigure(
+              [
+                {
+                  title: "Open file",
+                  subtitle: "Choose read or write mode",
+                  icon: "book-open",
+                },
+                {
+                  title: "Read / write",
+                  subtitle: "Transfer data between program and file",
+                  icon: "database",
+                },
+                {
+                  title: "Validate input",
+                  subtitle: "Check data before processing",
+                  icon: "check-circle",
+                },
+                {
+                  title: "Close & handle errors",
+                  subtitle: "Always close; catch exceptions",
+                  icon: "x-circle",
+                },
+              ],
+              {
+                caption:
+                  "Safe file handling: open → transfer → validate → close, with exception handling.",
+              },
+            ),
             body: "Read: open file → read data → close. Write: open file → write data → close. Always validate input before processing. Exception handling for errors (file not found, bad input).",
           },
         ],
@@ -46,6 +84,21 @@ export const lesson145: Lesson = {
           problem: "Write pseudocode to count vowels in a string.",
           solution:
             "count = 0; FOR i = 0 TO len(str)-1 DO IF str[i] IN 'aeiou' THEN count = count + 1; ENDIF; ENDFOR; OUTPUT count.",
+          figure: acctTable(
+            ["i", "str[i]", "Vowel?", "count"],
+            [
+              ["0", "B", "no", "0"],
+              ["1", "A", "yes", "1"],
+              ["2", "N", "no", "1"],
+              ["3", "A", "yes", "2"],
+              ["4", "N", "no", "2"],
+              ["5", "A", "yes", "3"],
+            ],
+            {
+              caption:
+                "Dry run of the vowel counter on \"BANANA\" — count reaches 3.",
+            },
+          ),
         },
       },
       questions: [
@@ -611,6 +664,54 @@ export const lesson145: Lesson = {
               },
             ],
             finalAnswer: "**(c)** Handle errors gracefully",
+          },
+        },
+        {
+          id: "ciealc-u3-pr-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The string \"BANANA\" is stored as indexed cells. State (a) the index of the first letter 'A' and (b) the number of vowels in the string.",
+          figure: aLevelCsArrayFigure({
+            cells: ["B", "A", "N", "A", "N", "A"],
+            caption:
+              "Indexed cells of \"BANANA\" — indices 0 to 5; vowels are A, E, I, O, U.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 1 },
+              { label: "b", answer: 3 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "String indexing",
+                statement: "Indexing is 0-based; count matching characters.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "First 'A' sits at index 1 (0-based).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Vowels at indices 1, 3, 5 → 3 vowels.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Recognising that string indexing starts at 0, not 1.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) index 1   (b) 3 vowels",
           },
         },
       ],

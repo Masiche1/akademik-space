@@ -540,7 +540,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "They reflect different cultural values about 'the family'" },
+              {
+                id: "a",
+                text: "They reflect different cultural values about 'the family'",
+              },
               { id: "b", text: "Only wealthy countries have policies" },
               { id: "c", text: "Policies are random with no pattern" },
               { id: "d", text: "All countries have identical policies" },
@@ -610,7 +613,11 @@ export const lesson33: Lesson = {
           stem: "Family and social policy.",
           parts: [
             { label: "a", prompt: "Define social policy.", marks: 1 },
-            { label: "b", prompt: "Name three family-related policies.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Name three family-related policies.",
+              marks: 2,
+            },
             {
               label: "c",
               prompt: "Explain how parental leave can affect gender roles.",
@@ -623,7 +630,8 @@ export const lesson33: Lesson = {
             },
             {
               label: "e",
-              prompt: "Evaluate how well family policies reflect diverse family forms.",
+              prompt:
+                "Evaluate how well family policies reflect diverse family forms.",
               marks: 2,
             },
           ],

@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "apbio-u2",
   code: "2",
   title: "Heredity, Gene Expression, and Evolution",
-  description: "Meiosis, Mendelian and molecular genetics, natural selection, and phylogenetics.",
+  description:
+    "Meiosis, Mendelian and molecular genetics, natural selection, and phylogenetics.",
   lessons: [lesson21, lesson22, lesson23],
 };

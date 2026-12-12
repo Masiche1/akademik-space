@@ -246,9 +246,20 @@ export const lesson524: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Renewable resources", statement: "Resources that are naturally replenished." },
+              {
+                kind: "definition",
+                name: "Renewable resources",
+                statement: "Resources that are naturally replenished.",
+              },
             ],
-            steps: [{ reasoning: "Solar energy is continuously available and regenerates.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Solar energy is continuously available and regenerates.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Solar energy",
           },
         },
@@ -260,14 +271,35 @@ export const lesson524: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Renewable limits", statement: "Renewability depends on use staying within regeneration rates." },
+              {
+                kind: "principle",
+                name: "Renewable limits",
+                statement:
+                  "Renewability depends on use staying within regeneration rates.",
+              },
             ],
             steps: [
-              { reasoning: "Forests, fisheries and water renew only if extraction is below regeneration.", marks: 1, markCode: "M" },
-              { reasoning: "Overuse reduces stocks faster than nature replaces them.", marks: 1, markCode: "M" },
-              { reasoning: "Degradation and habitat loss can make recovery very slow or impossible.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Forests, fisheries and water renew only if extraction is below regeneration.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Overuse reduces stocks faster than nature replaces them.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Degradation and habitat loss can make recovery very slow or impossible.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "When extraction exceeds regeneration, renewable resources become depleted like finite resources.",
+            finalAnswer:
+              "When extraction exceeds regeneration, renewable resources become depleted like finite resources.",
             commonErrors: ["Assuming renewable means unlimited."],
           },
         },
@@ -288,9 +320,20 @@ export const lesson524: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Non-renewable resources", statement: "Finite stocks formed over geological time." },
+              {
+                kind: "definition",
+                name: "Non-renewable resources",
+                statement: "Finite stocks formed over geological time.",
+              },
             ],
-            steps: [{ reasoning: "Petroleum forms slowly and is consumed faster than it regenerates.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Petroleum forms slowly and is consumed faster than it regenerates.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Petroleum",
           },
         },
@@ -302,15 +345,38 @@ export const lesson524: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sustainable management", statement: "Efficiency, substitution, recycling and protection reduce resource pressure." },
+              {
+                kind: "skill",
+                name: "Sustainable management",
+                statement:
+                  "Efficiency, substitution, recycling and protection reduce resource pressure.",
+              },
             ],
             steps: [
-              { reasoning: "Improve efficiency so less resource is needed per unit of output.", marks: 1, markCode: "M" },
-              { reasoning: "Substitute scarce resources with alternatives where possible.", marks: 1, markCode: "M" },
-              { reasoning: "Recycle materials and protect ecosystems that regenerate resources.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Improve efficiency so less resource is needed per unit of output.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Substitute scarce resources with alternatives where possible.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Recycle materials and protect ecosystems that regenerate resources.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Use efficiency, substitution, recycling and ecosystem protection.",
-            commonErrors: ["Listing strategies without explaining sustainability."],
+            finalAnswer:
+              "Use efficiency, substitution, recycling and ecosystem protection.",
+            commonErrors: [
+              "Listing strategies without explaining sustainability.",
+            ],
           },
         },
         {
@@ -322,7 +388,10 @@ export const lesson524: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Banning all economic growth" },
-              { id: "b", text: "Meeting present needs without compromising future generations" },
+              {
+                id: "b",
+                text: "Meeting present needs without compromising future generations",
+              },
               { id: "c", text: "Ignoring environmental costs" },
               { id: "d", text: "Using resources as fast as possible" },
             ],
@@ -330,9 +399,21 @@ export const lesson524: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sustainability", statement: "Meeting needs while preserving resources for the future." },
+              {
+                kind: "definition",
+                name: "Sustainability",
+                statement:
+                  "Meeting needs while preserving resources for the future.",
+              },
             ],
-            steps: [{ reasoning: "Sustainability balances present use with long-term availability.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Sustainability balances present use with long-term availability.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Meeting needs without compromising the future.",
           },
         },
@@ -350,11 +431,25 @@ export const lesson524: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Resource depletion", statement: "Reserve life = reserves / annual extraction." },
+              {
+                kind: "skill",
+                name: "Resource depletion",
+                statement: "Reserve life = reserves / annual extraction.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "2000000000 / 40000000 = 50 years.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "2000000000 / 25000000 = 80 years.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "2000000000 / 40000000 = 50 years.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "2000000000 / 25000000 = 80 years.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 50 years; b) 80 years",
             commonErrors: ["Using million and billion units inconsistently."],
@@ -368,15 +463,40 @@ export const lesson524: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Recycling", statement: "Recycling reduces demand but cannot replace all primary extraction." },
+              {
+                kind: "principle",
+                name: "Recycling",
+                statement:
+                  "Recycling reduces demand but cannot replace all primary extraction.",
+              },
             ],
             steps: [
-              { reasoning: "Recycling conserves materials and reduces waste.", marks: 1, markCode: "M" },
-              { reasoning: "It lowers demand for virgin resources and associated impacts.", marks: 1, markCode: "M" },
-              { reasoning: "Energy, quality loss and collection costs limit effectiveness.", marks: 1, markCode: "A" },
-              { reasoning: "It is one part of a wider efficiency and substitution strategy.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Recycling conserves materials and reduces waste.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It lowers demand for virgin resources and associated impacts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Energy, quality loss and collection costs limit effectiveness.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "It is one part of a wider efficiency and substitution strategy.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Recycling helps reduce scarcity but must be combined with efficiency, substitution and reduced consumption.",
+            finalAnswer:
+              "Recycling helps reduce scarcity but must be combined with efficiency, substitution and reduced consumption.",
             commonErrors: ["Assuming recycling eliminates all extraction."],
           },
         },
@@ -389,17 +509,35 @@ export const lesson524: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Remove all trade barriers" },
-              { id: "b", text: "Harm development through dependence, corruption or conflict" },
-              { id: "c", text: "Increase agricultural employment automatically" },
+              {
+                id: "b",
+                text: "Harm development through dependence, corruption or conflict",
+              },
+              {
+                id: "c",
+                text: "Increase agricultural employment automatically",
+              },
               { id: "d", text: "Guarantee rapid prosperity" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Resource curse", statement: "Resource wealth can weaken governance and diversify-away growth." },
+              {
+                kind: "definition",
+                name: "Resource curse",
+                statement:
+                  "Resource wealth can weaken governance and diversify-away growth.",
+              },
             ],
-            steps: [{ reasoning: "Resource dependence can create economic and political problems.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Resource dependence can create economic and political problems.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Harm development despite wealth.",
           },
         },
@@ -417,14 +555,31 @@ export const lesson524: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Water stress", statement: "Deficit = demand - supply; demand as percentage = demand / supply x 100." },
+              {
+                kind: "skill",
+                name: "Water stress",
+                statement:
+                  "Deficit = demand - supply; demand as percentage = demand / supply x 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "900000000 - 600000000 = 300000000 m3.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "900000000 / 600000000 x 100 = 150%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "900000000 - 600000000 = 300000000 m3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "900000000 / 600000000 x 100 = 150%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 300000000 m3; b) 150%",
-            commonErrors: ["Reporting deficit as a percentage rather than volume."],
+            commonErrors: [
+              "Reporting deficit as a percentage rather than volume.",
+            ],
           },
         },
         {
@@ -438,15 +593,30 @@ export const lesson524: Lesson = {
               { id: "a", text: "Regeneration is always instant" },
               { id: "b", text: "The resource has no value" },
               { id: "c", text: "Only one person uses it" },
-              { id: "d", text: "Individual users gain while costs are shared by everyone" },
+              {
+                id: "d",
+                text: "Individual users gain while costs are shared by everyone",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Tragedy of commons", statement: "Private benefits can exceed individual costs while depletion costs are shared." },
+              {
+                kind: "principle",
+                name: "Tragedy of commons",
+                statement:
+                  "Private benefits can exceed individual costs while depletion costs are shared.",
+              },
             ],
-            steps: [{ reasoning: "Each user has an incentive to exploit the shared resource.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Each user has an incentive to exploit the shared resource.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Benefits are private but depletion costs are shared.",
           },
         },
@@ -464,11 +634,25 @@ export const lesson524: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Waste calculation", statement: "Recovered percentage = recovered / total x 100." },
+              {
+                kind: "skill",
+                name: "Waste calculation",
+                statement: "Recovered percentage = recovered / total x 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "500000 - 200000 = 300000 tonnes.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "200000 / 500000 x 100 = 40%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "500000 - 200000 = 300000 tonnes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "200000 / 500000 x 100 = 40%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 300000 tonnes; b) 40%",
             commonErrors: ["Using unrecovered waste as the denominator."],
@@ -482,14 +666,35 @@ export const lesson524: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Resource substitution", statement: "Alternative materials or energy sources can replace scarce inputs." },
+              {
+                kind: "principle",
+                name: "Resource substitution",
+                statement:
+                  "Alternative materials or energy sources can replace scarce inputs.",
+              },
             ],
             steps: [
-              { reasoning: "A scarce material can be replaced by a more abundant or renewable one.", marks: 1, markCode: "M" },
-              { reasoning: "Technology may allow lower quantities of the scarce resource to be used.", marks: 1, markCode: "M" },
-              { reasoning: "Substitution reduces pressure but may create new environmental or cost trade-offs.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A scarce material can be replaced by a more abundant or renewable one.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Technology may allow lower quantities of the scarce resource to be used.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Substitution reduces pressure but may create new environmental or cost trade-offs.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Substitution replaces scarce inputs with alternatives, though it may create new trade-offs.",
+            finalAnswer:
+              "Substitution replaces scarce inputs with alternatives, though it may create new trade-offs.",
             commonErrors: ["Ignoring costs and feasibility of alternatives."],
           },
         },

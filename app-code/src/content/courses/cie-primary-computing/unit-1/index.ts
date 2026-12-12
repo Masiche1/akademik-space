@@ -17,6 +17,21 @@ export const unit1: Unit = {
   id: "cipc-u1",
   code: "1",
   title: "Computational Thinking and Programming Basics",
-  description: "Computer systems, algorithms, data, programming basics, networks and online safety across Stages 1-3.",
-  lessons: [lesson11, lesson12, lesson13, lesson14, lesson15, lesson16, lesson17, lesson18, lesson19, lesson110, lesson111, lesson112, lesson113],
+  description:
+    "Computer systems, algorithms, data, programming basics, networks and online safety across Stages 1-3.",
+  lessons: [
+    lesson11,
+    lesson12,
+    lesson13,
+    lesson14,
+    lesson15,
+    lesson16,
+    lesson17,
+    lesson18,
+    lesson19,
+    lesson110,
+    lesson111,
+    lesson112,
+    lesson113,
+  ],
 };

@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "langa-u5",
   code: "5",
   title: "Comparative Essay Writing",
-  description: "Structure sustained comparative arguments, maintain balance and evaluation throughout, and practise timed comparative essays.",
+  description:
+    "Structure sustained comparative arguments, maintain balance and evaluation throughout, and practise timed comparative essays.",
   lessons: [lesson51, lesson52, lesson53],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson134: Lesson = {
   id: "ciealc-u2-lesson-2-4",
@@ -36,10 +37,49 @@ export const lesson134: Lesson = {
         sections: [
           {
             heading: "OS functions",
+            figure: acctTable(
+              ["Function", "What the OS does"],
+              [
+                ["Resource management", "allocates CPU time, RAM, storage, devices"],
+                ["Process management", "schedules and runs programs"],
+                ["File management", "organises, stores and retrieves files"],
+                ["User interface", "GUI or CLI for user interaction"],
+                ["Security", "user accounts, permissions, encryption"],
+                ["Device management", "drivers let OS talk to hardware"],
+              ],
+              {
+                title: "Operating system functions",
+                caption: "The kernel is the core component performing these tasks.",
+              },
+            ),
             body: "OS manages hardware resources (CPU, memory, storage, devices), runs programs, handles files, provides user interface (GUI/CLI). Kernel is core component. Drivers let OS talk to specific hardware.",
           },
           {
             heading: "Software types",
+            figure: compareTables(
+              {
+                title: "System software",
+                columns: ["Type", "Examples"],
+                rows: [
+                  ["Operating system", "Windows, Linux, macOS, Android"],
+                  ["Utility software", "antivirus, backup, defrag"],
+                  ["Driver", "printer, GPU, network drivers"],
+                ],
+              },
+              {
+                title: "Application software",
+                columns: ["Type", "Examples"],
+                rows: [
+                  ["Productivity", "word processor, spreadsheet"],
+                  ["Web", "browser, email client"],
+                  ["Entertainment", "games, media players"],
+                ],
+              },
+              {
+                caption:
+                  "Each layer builds on the one below: hardware ← OS ← applications.",
+              },
+            ),
             body: "System software: OS, utilities, drivers. Application software: word processors, browsers, games. Utility software: antivirus, backup, compression, defragmentation. Each layer builds on the one below.",
           },
         ],
@@ -50,6 +90,34 @@ export const lesson134: Lesson = {
         ],
         workedExample: {
           problem: "What happens when you double-click a file? Trace OS role.",
+          figure: processFigure(
+            [
+              {
+                title: "Double-click",
+                subtitle: "user selects the file",
+                icon: "arrow-right",
+              },
+              {
+                title: "OS reads association",
+                subtitle: "file type → which app opens it",
+                icon: "database",
+              },
+              {
+                title: "Launch app",
+                subtitle: "allocates memory + CPU time",
+                icon: "cpu",
+              },
+              {
+                title: "File displayed",
+                subtitle: "app reads file via OS",
+                icon: "check-circle",
+              },
+            ],
+            {
+              layout: "row",
+              caption: "Opening a file — the OS mediates every step.",
+            },
+          ),
           solution:
             "OS reads file association → launches correct app → allocates memory → app displays file.",
         },
@@ -335,6 +403,18 @@ export const lesson134: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A computer has 2 GB (2048 MB) of RAM. Four applications each require 512 MB. How many MB of RAM remain after all four are loaded? Give your answer as a number.",
+          figure: acctTable(
+            ["Item", "Size (MB)"],
+            [
+              ["Total RAM", "2048"],
+              ["App 1", "512"],
+              ["App 2", "512"],
+              ["App 3", "512"],
+              ["App 4", "512"],
+              ["Remaining", "$2048 - 4 \\times 512$"],
+            ],
+            { title: "Memory allocation", caption: "RAM budget check." },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 0 }],
@@ -624,6 +704,75 @@ export const lesson134: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Launches the associated application",
+          },
+        },
+        {
+          id: "ciealc-u2-os-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure lists software found on a school laptop. (a) Classify each item as system software or application software. (b) Identify which item is a utility and state its purpose. (c) Explain why a printer needs a driver even though the OS already manages devices. (d) Describe what the kernel does that the user interface does not.",
+          figure: acctTable(
+            ["Software item", "Observed behaviour"],
+            [
+              ["Windows", "boots the machine, manages files"],
+              ["Antivirus", "scans files for malware"],
+              ["Printer driver", "lets OS send print jobs"],
+              ["Spreadsheet", "user edits budget file"],
+              ["Disk cleanup tool", "deletes temporary files"],
+            ],
+            {
+              title: "Software inventory — school laptop",
+              caption: "Classify each item and justify the kernel/driver roles.",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Software classification",
+                statement: "System vs application vs utility.",
+              },
+              {
+                kind: "principle",
+                name: "Kernel and drivers",
+                statement: "Kernel manages resources; drivers translate.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "System: Windows, antivirus, printer driver, disk cleanup. Application: spreadsheet.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Antivirus/disk cleanup are utilities — they maintain and protect the system rather than perform user tasks.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Each printer model has unique commands; the driver translates generic OS print requests into device-specific instructions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "The kernel performs low-level resource management (memory, CPU, devices) invisibly; the UI only presents interaction to the user.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Windows/antivirus/driver/cleanup=system; spreadsheet=app; driver translates; kernel manages resources",
           },
         },
       ],

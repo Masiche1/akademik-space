@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "cieibs-u3-lesson-3-2",
@@ -36,10 +37,48 @@ export const lesson32: Lesson = {
           {
             heading: "Location factors",
             body: "Primary sector businesses locate near raw materials (farms on fertile land, mines at deposits). Secondary sector weighs transport links, labour supply, costs and markets. Tertiary sector prioritises customer access — shops need footfall, services need visibility. Factors include transport, labour, land/rent costs, markets, utilities, government incentives and quality of life for staff.",
+            figure: acctTable(
+              ["Sector", "Main driver", "Example site"],
+              [
+                [
+                  "Primary (extract)",
+                  "Near raw materials",
+                  "Mine at the deposit",
+                ],
+                [
+                  "Secondary (make)",
+                  "Transport + labour",
+                  "Factory near motorway",
+                ],
+                ["Tertiary (serve)", "Customer access", "Shop in high street"],
+              ],
+              { title: "Where each sector wants to be" },
+            ),
           },
           {
             heading: "Evaluation",
             body: "No location is perfect — every site involves trade-offs. A strong answer weighs competing factors: cheap land vs poor transport, customer access vs high rent, government grants vs isolation.",
+            figure: compareTables(
+              {
+                title: "Edge-of-town site",
+                columns: ["Factor", "Score"],
+                rows: [
+                  ["Land & rent", "Cheap — big site, parking"],
+                  ["Customer access", "Good for cars, poor for walkers"],
+                  ["Competition", "Fewer rivals nearby"],
+                ],
+              },
+              {
+                title: "Town-centre site",
+                columns: ["Factor", "Score"],
+                rows: [
+                  ["Land & rent", "Expensive — small space"],
+                  ["Customer access", "High footfall, prime visibility"],
+                  ["Competition", "Crowded — rivals adjacent"],
+                ],
+              },
+              { caption: "Every location is a bundle of trade-offs." },
+            ),
           },
         ],
         keyFormulas: [
@@ -57,6 +96,16 @@ export const lesson32: Lesson = {
             "Why would a supermarket choose a site on a main road on the edge of town?",
           solution:
             "High accessibility for cars, large cheap land for parking, and visibility — balancing customer access against lower rent than town centre.",
+          figure: acctTable(
+            ["Factor", "Edge-of-town score", "Why it wins"],
+            [
+              ["Land cost", "Low", "Cheaper per sq metre"],
+              ["Parking", "Abundant", "Big site, free parking"],
+              ["Visibility", "High", "Roadside signage"],
+              ["Footfall", "Lower", "Fewer passing shoppers"],
+            ],
+            { title: "Supermarket location trade-off" },
+          ),
         },
       },
       questions: [
@@ -655,6 +704,65 @@ export const lesson32: Lesson = {
               },
             ],
             finalAnswer: "Location factors, sectors and site evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u3-loc-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A new bakery must choose between two sites. Site A is cheap with parking but 8 km from the town centre; Site B is expensive, small, but on the high street with heavy footfall. Using the figure, recommend a site and justify your choice.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Factor", "Site A (edge of town)", "Site B (high street)"],
+            [
+              ["Rent", "Low", "High"],
+              ["Space/parking", "Large", "Small"],
+              [
+                "Customer access",
+                "Car-friendly, far",
+                "Walkers, prime footfall",
+              ],
+              ["Competition nearby", "Few rivals", "Crowded"],
+            ],
+            { title: "Site comparison" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Location trade-offs",
+                statement: "No perfect site — weigh competing factors.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Site B wins on customer access — bakeries depend on passing trade, and high-street footfall drives impulse purchases.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Site A's low rent and space are attractive, but 8 km from the centre means few casual customers — bad for a bakery.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Site B's small space limits production capacity and its high rent squeezes margin — real drawbacks.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Recommendation: Site B if footfall can support the rent; Site A only if the bakery does delivery/wholesale. The decision depends on the business model — justify either way.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "High street (B) for footfall-dependent retail bakery; edge-of-town (A) only if delivery model — justify with factors.",
+            commonErrors: ["Choosing on rent alone without customer access."],
           },
         },
       ],

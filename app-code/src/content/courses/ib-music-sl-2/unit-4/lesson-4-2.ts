@@ -5,23 +5,45 @@ export const lesson42: Lesson = {
   code: "4-2",
   title: "Asian and Indigenous Traditions",
   goal: "I CAN identify the musical characteristics and cultural contexts of Asian and Indigenous music traditions.",
-  standards: [
-    "Contextual Studies",
-    "Global Music",
-  ],
+  standards: ["Contextual Studies", "Global Music"],
   vocabulary: [
-    { term: "Gamelan", definition: "Indonesian ensemble of gongs, metallophones and drums playing interlocking patterns." },
-    { term: "Sitar", definition: "Indian plucked string instrument with sympathetic strings, central to Hindustani classical music." },
-    { term: "Raga", definition: "Indian melodic framework — a set of notes and rules for improvisation, associated with mood and time of day." },
-    { term: "Tala", definition: "Indian rhythmic cycle — a repeating pattern of beats organising improvisation." },
-    { term: "Aboriginal songlines", definition: "Australian Indigenous musical narratives mapping landscape and ancestral knowledge." },
-    { term: "Powwow", definition: "North American Indigenous gathering featuring competitive dancing and drum music." },
+    {
+      term: "Gamelan",
+      definition:
+        "Indonesian ensemble of gongs, metallophones and drums playing interlocking patterns.",
+    },
+    {
+      term: "Sitar",
+      definition:
+        "Indian plucked string instrument with sympathetic strings, central to Hindustani classical music.",
+    },
+    {
+      term: "Raga",
+      definition:
+        "Indian melodic framework — a set of notes and rules for improvisation, associated with mood and time of day.",
+    },
+    {
+      term: "Tala",
+      definition:
+        "Indian rhythmic cycle — a repeating pattern of beats organising improvisation.",
+    },
+    {
+      term: "Aboriginal songlines",
+      definition:
+        "Australian Indigenous musical narratives mapping landscape and ancestral knowledge.",
+    },
+    {
+      term: "Powwow",
+      definition:
+        "North American Indigenous gathering featuring competitive dancing and drum music.",
+    },
   ],
   concepts: [
     {
       id: "music-u4-asian-traditions",
       title: "Asian musical traditions",
-      skill: "Identify the characteristics and cultural contexts of Indian classical and Indonesian gamelan music.",
+      skill:
+        "Identify the characteristics and cultural contexts of Indian classical and Indonesian gamelan music.",
       lesson: {
         sections: [
           {
@@ -38,12 +60,22 @@ export const lesson42: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Indian elements", statement: "Raga (melody framework) + tala (rhythm cycle) + improvisation" },
-          { name: "Gamelan", statement: "Interlocking patterns + communal ensemble + cyclical structure" },
+          {
+            name: "Indian elements",
+            statement:
+              "Raga (melody framework) + tala (rhythm cycle) + improvisation",
+          },
+          {
+            name: "Gamelan",
+            statement:
+              "Interlocking patterns + communal ensemble + cyclical structure",
+          },
         ],
         workedExample: {
-          problem: "A sitar player improvises within a melodic framework while a tabla player maintains a repeating beat cycle. What Indian classical elements are present?",
-          solution: "Raga (the melodic framework guiding improvisation) and tala (the rhythmic cycle provided by tabla). The improvisation occurs within these structures — freedom within framework is the essence of Indian classical performance.",
+          problem:
+            "A sitar player improvises within a melodic framework while a tabla player maintains a repeating beat cycle. What Indian classical elements are present?",
+          solution:
+            "Raga (the melodic framework guiding improvisation) and tala (the rhythmic cycle provided by tabla). The improvisation occurs within these structures — freedom within framework is the essence of Indian classical performance.",
         },
       },
       questions: [
@@ -57,20 +89,38 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "A dance form" },
               { id: "b", text: "A rhythmic cycle" },
-              { id: "c", text: "A melodic framework prescribing notes, ornamentation and mood" },
+              {
+                id: "c",
+                text: "A melodic framework prescribing notes, ornamentation and mood",
+              },
               { id: "d", text: "A type of instrument" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Raga", statement: "A melodic framework with specific notes, rules and associated mood/time." },
+              {
+                kind: "definition",
+                name: "Raga",
+                statement:
+                  "A melodic framework with specific notes, rules and associated mood/time.",
+              },
             ],
             steps: [
-              { reasoning: "A raga is a melodic framework — scale, ornamentation rules and mood — for improvisation.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A raga is a melodic framework — scale, ornamentation rules and mood — for improvisation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** A melodic framework prescribing notes, ornamentation and mood",
+            finalAnswer:
+              "**(c)** A melodic framework prescribing notes, ornamentation and mood",
             commonErrors: [
               "Confusing raga (melodic framework) with tala (rhythmic cycle).",
             ],
@@ -84,14 +134,35 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Gamelan features", statement: "Interlocking patterns, communal ensemble, cyclical structure." },
+              {
+                kind: "context",
+                name: "Gamelan features",
+                statement:
+                  "Interlocking patterns, communal ensemble, cyclical structure.",
+              },
             ],
             steps: [
-              { reasoning: "Ensemble of gongs, metallophones and drums playing interlocking parts.", marks: 1, markCode: "M" },
-              { reasoning: "Cyclical structure — patterns repeat and evolve rather than develop linearly.", marks: 1, markCode: "M" },
-              { reasoning: "Communal function — music serves ritual, ceremony and community cohesion.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ensemble of gongs, metallophones and drums playing interlocking parts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cyclical structure — patterns repeat and evolve rather than develop linearly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Communal function — music serves ritual, ceremony and community cohesion.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Gamelan features interlocking patterns, cyclical form and communal function.",
+            finalAnswer:
+              "Gamelan features interlocking patterns, cyclical form and communal function.",
             commonErrors: [
               "Describing gamelan as solo performance or Western-style development.",
             ],
@@ -105,15 +176,41 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Improvisation within framework", statement: "Raga and tala provide structure; musician improvises within them." },
+              {
+                kind: "principle",
+                name: "Improvisation within framework",
+                statement:
+                  "Raga and tala provide structure; musician improvises within them.",
+              },
             ],
             steps: [
-              { reasoning: "The raga provides melodic rules — which notes, which ornaments, which mood.", marks: 1, markCode: "M" },
-              { reasoning: "The tala provides rhythmic cycle — the beat pattern the improviser must follow.", marks: 1, markCode: "M" },
-              { reasoning: "Within these frameworks, the musician creates spontaneous variations — freedom within structure.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: improvisation is guided creativity, not randomness.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The raga provides melodic rules — which notes, which ornaments, which mood.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The tala provides rhythmic cycle — the beat pattern the improviser must follow.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Within these frameworks, the musician creates spontaneous variations — freedom within structure.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: improvisation is guided creativity, not randomness.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Improvisation occurs within raga/tala frameworks — guided creativity.",
+            finalAnswer:
+              "Improvisation occurs within raga/tala frameworks — guided creativity.",
             commonErrors: [
               "Treating improvisation as completely free rather than framework-bound.",
             ],
@@ -125,24 +222,75 @@ export const lesson42: Lesson = {
           totalMarks: 6,
           stem: "Compare Indian classical and gamelan musical traditions.",
           parts: [
-            { label: "a", prompt: "Identify one similarity between the traditions.", marks: 2 },
-            { label: "b", prompt: "Identify one key difference and explain its cause.", marks: 2 },
-            { label: "c", prompt: "Evaluate which tradition is more 'communal'.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify one similarity between the traditions.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Identify one key difference and explain its cause.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate which tradition is more 'communal'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Asian traditions comparison", statement: "Both use frameworks for improvisation but differ in ensemble vs solo emphasis." },
+              {
+                kind: "context",
+                name: "Asian traditions comparison",
+                statement:
+                  "Both use frameworks for improvisation but differ in ensemble vs solo emphasis.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Both use strict frameworks for improvisation — raga/tala vs gamelan patterns.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Similarity correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Indian: soloist improvises within framework, ensemble accompanies; Gamelan: all players interlock equally — caused by different performance structures.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Difference explained convincingly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Gamelan is more communal — no soloist hierarchy, all parts essential; Indian classical has soloist-centred structure despite group accompaniment.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement on communal emphasis.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Both use strict frameworks for improvisation — raga/tala vs gamelan patterns.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Similarity correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Indian: soloist improvises within framework, ensemble accompanies; Gamelan: all players interlock equally — caused by different performance structures.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Difference explained convincingly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Gamelan is more communal — no soloist hierarchy, all parts essential; Indian classical has soloist-centred structure despite group accompaniment.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned judgement on communal emphasis.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Framework-bound improvisation. (b) Soloist vs interlocking ensemble. (c) Gamelan more communal.",
+            finalAnswer:
+              "(a) Framework-bound improvisation. (b) Soloist vs interlocking ensemble. (c) Gamelan more communal.",
             commonErrors: [
               "Comparing surface features without understanding structural differences.",
             ],
@@ -159,19 +307,37 @@ export const lesson42: Lesson = {
               { id: "a", text: "A type of sitar tuning" },
               { id: "b", text: "A devotional hymn" },
               { id: "c", text: "A melodic framework of notes and moods" },
-              { id: "d", text: "A repeating rhythmic cycle organising the performance" },
+              {
+                id: "d",
+                text: "A repeating rhythmic cycle organising the performance",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tala", statement: "A repeating rhythmic cycle that structures improvisation." },
+              {
+                kind: "definition",
+                name: "Tala",
+                statement:
+                  "A repeating rhythmic cycle that structures improvisation.",
+              },
             ],
             steps: [
-              { reasoning: "Tala is the rhythmic framework — a cycle of beats within which improvisation occurs.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Tala is the rhythmic framework — a cycle of beats within which improvisation occurs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** A repeating rhythmic cycle organising the performance",
+            finalAnswer:
+              "**(d)** A repeating rhythmic cycle organising the performance",
             commonErrors: [
               "Confusing tala (rhythm) with raga (melody framework).",
             ],
@@ -185,11 +351,25 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Indian instruments", statement: "Sitar carries melodic improvisation; tabla articulates the tala cycle." },
+              {
+                kind: "context",
+                name: "Indian instruments",
+                statement:
+                  "Sitar carries melodic improvisation; tabla articulates the tala cycle.",
+              },
             ],
             steps: [
-              { reasoning: "Sitar (or sarod/santoor) provides melody; tabla provides the rhythmic cycle.", marks: 1, markCode: "M" },
-              { reasoning: "Both instruments correctly identified with roles.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sitar (or sarod/santoor) provides melody; tabla provides the rhythmic cycle.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Both instruments correctly identified with roles.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Sitar for melody; tabla for the tala rhythmic cycle.",
             commonErrors: [
@@ -206,21 +386,42 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Western functional harmony" },
-              { id: "b", text: "Interlocking parts played by gongs, metallophones and drums" },
-              { id: "c", text: "A single soloist with orchestral accompaniment" },
+              {
+                id: "b",
+                text: "Interlocking parts played by gongs, metallophones and drums",
+              },
+              {
+                id: "c",
+                text: "A single soloist with orchestral accompaniment",
+              },
               { id: "d", text: "Through-composed linear development" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Gamelan texture", statement: "Each gamelan instrument plays an interlocking part in a layered texture." },
+              {
+                kind: "context",
+                name: "Gamelan texture",
+                statement:
+                  "Each gamelan instrument plays an interlocking part in a layered texture.",
+              },
             ],
             steps: [
-              { reasoning: "Gamelan distributes the music across interlocking parts for many instruments rather than a soloist.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Gamelan distributes the music across interlocking parts for many instruments rather than a soloist.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Interlocking parts played by gongs, metallophones and drums",
+            finalAnswer:
+              "**(b)** Interlocking parts played by gongs, metallophones and drums",
             commonErrors: [
               "Assuming gamelan resembles a Western orchestra with a soloist.",
             ],
@@ -234,14 +435,35 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Spiritual function", statement: "Ragas are believed to affect consciousness; performance requires deep concentration." },
+              {
+                kind: "context",
+                name: "Spiritual function",
+                statement:
+                  "Ragas are believed to affect consciousness; performance requires deep concentration.",
+              },
             ],
             steps: [
-              { reasoning: "Ragas carry associated moods and times of day and are believed to influence consciousness.", marks: 1, markCode: "M" },
-              { reasoning: "Improvisation within raga/tala demands sustained mental focus and discipline.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: performance is a spiritual discipline, not merely display.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ragas carry associated moods and times of day and are believed to influence consciousness.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Improvisation within raga/tala demands sustained mental focus and discipline.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: performance is a spiritual discipline, not merely display.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Raga's spiritual associations and disciplined improvisation make performance a meditative practice.",
+            finalAnswer:
+              "Raga's spiritual associations and disciplined improvisation make performance a meditative practice.",
             commonErrors: [
               "Treating Indian classical music as purely secular entertainment.",
             ],
@@ -256,7 +478,10 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A random collection of notes" },
-              { id: "b", text: "A framework linking melody, mood and cosmic/temporal order" },
+              {
+                id: "b",
+                text: "A framework linking melody, mood and cosmic/temporal order",
+              },
               { id: "c", text: "A dance notation system" },
               { id: "d", text: "A fixed composition" },
             ],
@@ -264,13 +489,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Raga associations", statement: "Ragas are linked to moods, times and even seasons in tradition." },
+              {
+                kind: "context",
+                name: "Raga associations",
+                statement:
+                  "Ragas are linked to moods, times and even seasons in tradition.",
+              },
             ],
             steps: [
-              { reasoning: "Time-of-day associations reveal raga as an ordered framework connecting sound to mood and cosmic rhythm.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Time-of-day associations reveal raga as an ordered framework connecting sound to mood and cosmic rhythm.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** A framework linking melody, mood and cosmic/temporal order",
+            finalAnswer:
+              "**(b)** A framework linking melody, mood and cosmic/temporal order",
             commonErrors: [
               "Reducing raga to a scale without its cultural associations.",
             ],
@@ -288,24 +528,59 @@ export const lesson42: Lesson = {
           },
           stem: "Analyse the described gamelan performance.",
           parts: [
-            { label: "a", prompt: "Identify two structural features of gamelan music.", marks: 2 },
-            { label: "b", prompt: "Explain how the form differs from Western through-composition.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two structural features of gamelan music.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain how the form differs from Western through-composition.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Gamelan form", statement: "Gamelan uses cyclical, layered structures rather than linear development." },
+              {
+                kind: "context",
+                name: "Gamelan form",
+                statement:
+                  "Gamelan uses cyclical, layered structures rather than linear development.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Cyclical structure (gong marking cycle) and interlocking parts — any two.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two features correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Western music develops linearly through sections; gamelan repeats and varies within cycles.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Difference convincingly explained.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Cyclical structure (gong marking cycle) and interlocking parts — any two.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two features correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Western music develops linearly through sections; gamelan repeats and varies within cycles.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Difference convincingly explained.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Cyclical form, interlocking texture, gong punctuation. (b) Repetition/variation vs linear development.",
-            commonErrors: [
-              "Forcing Western formal categories onto gamelan.",
-            ],
+            finalAnswer:
+              "(a) Cyclical form, interlocking texture, gong punctuation. (b) Repetition/variation vs linear development.",
+            commonErrors: ["Forcing Western formal categories onto gamelan."],
           },
         },
         {
@@ -316,7 +591,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Indian classical centres on a soloist improvising over accompaniment while gamelan interlocks equally among all players" },
+              {
+                id: "a",
+                text: "Indian classical centres on a soloist improvising over accompaniment while gamelan interlocks equally among all players",
+              },
               { id: "b", text: "Both are identical in structure" },
               { id: "c", text: "Indian music has no rhythm" },
               { id: "d", text: "Gamelan uses solo improvisation exclusively" },
@@ -325,13 +603,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Soloist vs ensemble", statement: "Indian classical features a soloist; gamelan distributes parts equally." },
+              {
+                kind: "context",
+                name: "Soloist vs ensemble",
+                statement:
+                  "Indian classical features a soloist; gamelan distributes parts equally.",
+              },
             ],
             steps: [
-              { reasoning: "Indian classical centres the soloist's improvisation; gamelan has no hierarchy — all parts essential.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Indian classical centres the soloist's improvisation; gamelan has no hierarchy — all parts essential.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Indian classical centres on a soloist improvising over accompaniment while gamelan interlocks equally among all players",
+            finalAnswer:
+              "**(a)** Indian classical centres on a soloist improvising over accompaniment while gamelan interlocks equally among all players",
             commonErrors: [
               "Missing the soloist-versus-ensemble structural contrast.",
             ],
@@ -345,15 +638,41 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Framework-bound creativity", statement: "Raga/tala and gamelan patterns constrain and enable improvisation." },
+              {
+                kind: "principle",
+                name: "Framework-bound creativity",
+                statement:
+                  "Raga/tala and gamelan patterns constrain and enable improvisation.",
+              },
             ],
             steps: [
-              { reasoning: "Frameworks define what is possible — permitted notes, rhythms, patterns.", marks: 1, markCode: "M" },
-              { reasoning: "Within them, musicians create spontaneous variations — the constraints generate creativity.", marks: 1, markCode: "M" },
-              { reasoning: "This differs from free improvisation — mastery means deep knowledge of the rules.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: structure and freedom are complementary, not opposed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Frameworks define what is possible — permitted notes, rhythms, patterns.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Within them, musicians create spontaneous variations — the constraints generate creativity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This differs from free improvisation — mastery means deep knowledge of the rules.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: structure and freedom are complementary, not opposed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Asian traditions bind improvisation to strict frameworks — freedom exists within defined rules.",
+            finalAnswer:
+              "Asian traditions bind improvisation to strict frameworks — freedom exists within defined rules.",
             commonErrors: [
               "Treating improvisation as either totally free or totally fixed.",
             ],
@@ -371,24 +690,75 @@ export const lesson42: Lesson = {
           },
           stem: "Compare the two described performances.",
           parts: [
-            { label: "a", prompt: "Identify the tradition each performance represents.", marks: 2 },
-            { label: "b", prompt: "Describe one structural difference.", marks: 2 },
-            { label: "c", prompt: "Evaluate which is more 'communal'.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the tradition each performance represents.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe one structural difference.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate which is more 'communal'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Comparative structure", statement: "Indian classical centres a soloist; gamelan interlocks equal parts cyclically." },
+              {
+                kind: "context",
+                name: "Comparative structure",
+                statement:
+                  "Indian classical centres a soloist; gamelan interlocks equal parts cyclically.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A = Indian classical (raga/tala, sitar/tabla); B = gamelan (interlocking metallophones/gongs).", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Both traditions correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "A is soloist-centred with accompaniment; B distributes melody/rhythm across all players in cycles.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Difference clearly described.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Gamelan more communal — no soloist hierarchy, every part essential; Indian classical retains soloist focus.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement offered.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "A = Indian classical (raga/tala, sitar/tabla); B = gamelan (interlocking metallophones/gongs).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Both traditions correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "A is soloist-centred with accompaniment; B distributes melody/rhythm across all players in cycles.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Difference clearly described.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Gamelan more communal — no soloist hierarchy, every part essential; Indian classical retains soloist focus.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned judgement offered.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) A: Indian classical; B: gamelan. (b) Soloist vs interlocking ensemble. (c) Gamelan more communal.",
+            finalAnswer:
+              "(a) A: Indian classical; B: gamelan. (b) Soloist vs interlocking ensemble. (c) Gamelan more communal.",
             commonErrors: [
               "Comparing features without linking to tradition or structure.",
             ],
@@ -402,7 +772,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Oral transmission and improvisation within strict frameworks" },
+              {
+                id: "a",
+                text: "Oral transmission and improvisation within strict frameworks",
+              },
               { id: "b", text: "Linear through-composed forms" },
               { id: "c", text: "Written notation as primary transmission" },
               { id: "d", text: "Individual authorship of compositions" },
@@ -411,13 +784,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Shared traits", statement: "Both traditions transmit orally and improvise within defined frameworks." },
+              {
+                kind: "context",
+                name: "Shared traits",
+                statement:
+                  "Both traditions transmit orally and improvise within defined frameworks.",
+              },
             ],
             steps: [
-              { reasoning: "Both rely on oral transmission and framework-bound improvisation rather than scores.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Both rely on oral transmission and framework-bound improvisation rather than scores.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Oral transmission and improvisation within strict frameworks",
+            finalAnswer:
+              "**(a)** Oral transmission and improvisation within strict frameworks",
             commonErrors: [
               "Overlooking shared oral/ improvisatory foundations.",
             ],
@@ -431,15 +819,41 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Commune vs concert", statement: "Gamelan integrates all players equally; Western concerts separate performer and audience." },
+              {
+                kind: "principle",
+                name: "Commune vs concert",
+                statement:
+                  "Gamelan integrates all players equally; Western concerts separate performer and audience.",
+              },
             ],
             steps: [
-              { reasoning: "In gamelan every player owns an essential interlocking part — no soloist hierarchy.", marks: 1, markCode: "M" },
-              { reasoning: "Western concerts typically foreground a soloist or conductor with listeners as passive audience.", marks: 1, markCode: "M" },
-              { reasoning: "Gamelan's structure embodies communal values; concert practice reflects individualist aesthetics.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: ensemble structure can express different social philosophies.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "In gamelan every player owns an essential interlocking part — no soloist hierarchy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Western concerts typically foreground a soloist or conductor with listeners as passive audience.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Gamelan's structure embodies communal values; concert practice reflects individualist aesthetics.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: ensemble structure can express different social philosophies.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Gamelan models communal equality, contrasting Western concert's performer-audience divide.",
+            finalAnswer:
+              "Gamelan models communal equality, contrasting Western concert's performer-audience divide.",
             commonErrors: [
               "Describing differences without linking them to social values.",
             ],
@@ -462,16 +876,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tala function", statement: "The tabla articulates the tala — the repeating rhythmic cycle." },
+              {
+                kind: "definition",
+                name: "Tala function",
+                statement:
+                  "The tabla articulates the tala — the repeating rhythmic cycle.",
+              },
             ],
             steps: [
-              { reasoning: "Tabla performs the tala cycle while sitar improvises within the raga.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Tabla performs the tala cycle while sitar improvises within the raga.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Tala",
-            commonErrors: [
-              "Confusing raga (melody) with tala (rhythm).",
-            ],
+            commonErrors: ["Confusing raga (melody) with tala (rhythm)."],
           },
         },
       ],
@@ -479,7 +905,8 @@ export const lesson42: Lesson = {
     {
       id: "music-u4-indigenous-traditions",
       title: "Indigenous musical traditions",
-      skill: "Identify the characteristics and cultural functions of Aboriginal Australian and North American Indigenous music.",
+      skill:
+        "Identify the characteristics and cultural functions of Aboriginal Australian and North American Indigenous music.",
       lesson: {
         sections: [
           {
@@ -496,12 +923,22 @@ export const lesson42: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Songlines", statement: "Musical narratives mapping landscape and ancestral knowledge" },
-          { name: "Powwow structure", statement: "Central drum + singers + competitive dancers = community celebration" },
+          {
+            name: "Songlines",
+            statement:
+              "Musical narratives mapping landscape and ancestral knowledge",
+          },
+          {
+            name: "Powwow structure",
+            statement:
+              "Central drum + singers + competitive dancers = community celebration",
+          },
         ],
         workedExample: {
-          problem: "A traveller uses a song to navigate across unfamiliar territory, with the melody encoding landmarks and water sources. What Indigenous musical concept is this?",
-          solution: "Songlines — Aboriginal musical narratives that map the landscape. The song functions as a navigational tool, encoding geographical and spiritual knowledge in melody. This demonstrates music as functional knowledge, not just art.",
+          problem:
+            "A traveller uses a song to navigate across unfamiliar territory, with the melody encoding landmarks and water sources. What Indigenous musical concept is this?",
+          solution:
+            "Songlines — Aboriginal musical narratives that map the landscape. The song functions as a navigational tool, encoding geographical and spiritual knowledge in melody. This demonstrates music as functional knowledge, not just art.",
         },
       },
       questions: [
@@ -514,7 +951,10 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Religious hymns" },
-              { id: "b", text: "Musical narratives mapping landscape and ancestral knowledge" },
+              {
+                id: "b",
+                text: "Musical narratives mapping landscape and ancestral knowledge",
+              },
               { id: "c", text: "Dance competitions" },
               { id: "d", text: "Casual folk songs" },
             ],
@@ -522,13 +962,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Songlines", statement: "Musical narratives encoding geographical and spiritual knowledge." },
+              {
+                kind: "context",
+                name: "Songlines",
+                statement:
+                  "Musical narratives encoding geographical and spiritual knowledge.",
+              },
             ],
             steps: [
-              { reasoning: "Songlines are musical narratives that map landscape and encode ancestral knowledge.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Songlines are musical narratives that map landscape and encode ancestral knowledge.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Musical narratives mapping landscape and ancestral knowledge",
+            finalAnswer:
+              "**(b)** Musical narratives mapping landscape and ancestral knowledge",
             commonErrors: [
               "Treating songlines as entertainment rather than functional knowledge.",
             ],
@@ -542,14 +997,35 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Powwow features", statement: "Central drum, competitive dancing, communal celebration and tradition-modern blend." },
+              {
+                kind: "context",
+                name: "Powwow features",
+                statement:
+                  "Central drum, competitive dancing, communal celebration and tradition-modern blend.",
+              },
             ],
             steps: [
-              { reasoning: "Central drum group provides rhythmic foundation — the 'heartbeat' of the community.", marks: 1, markCode: "M" },
-              { reasoning: "Singers and dancers perform competitively in categories while audience participates.", marks: 1, markCode: "M" },
-              { reasoning: "Blends traditional elements with contemporary songs and styles.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Central drum group provides rhythmic foundation — the 'heartbeat' of the community.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Singers and dancers perform competitively in categories while audience participates.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Blends traditional elements with contemporary songs and styles.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Powwow features central drum, competitive dancing and tradition-modern blend.",
+            finalAnswer:
+              "Powwow features central drum, competitive dancing and tradition-modern blend.",
             commonErrors: [
               "Describing powwow as passive concert rather than participatory celebration.",
             ],
@@ -563,15 +1039,41 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Land and ancestry", statement: "Music encodes geographical knowledge and ancestral presence." },
+              {
+                kind: "context",
+                name: "Land and ancestry",
+                statement:
+                  "Music encodes geographical knowledge and ancestral presence.",
+              },
             ],
             steps: [
-              { reasoning: "Songlines map landscapes — melody encodes routes, landmarks and water sources.", marks: 1, markCode: "M" },
-              { reasoning: "Songs invoke ancestors — performance maintains spiritual connection across generations.", marks: 1, markCode: "M" },
-              { reasoning: "Music is inseparable from country — the land is both subject and instrument.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: Indigenous music embodies relationship to place and time.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Songlines map landscapes — melody encodes routes, landmarks and water sources.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Songs invoke ancestors — performance maintains spiritual connection across generations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Music is inseparable from country — the land is both subject and instrument.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: Indigenous music embodies relationship to place and time.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Indigenous music encodes land knowledge and ancestral connection in sound.",
+            finalAnswer:
+              "Indigenous music encodes land knowledge and ancestral connection in sound.",
             commonErrors: [
               "Treating Indigenous music as generic 'world music' without land connection.",
             ],
@@ -583,24 +1085,76 @@ export const lesson42: Lesson = {
           totalMarks: 6,
           stem: "Compare Aboriginal and North American Indigenous musical traditions.",
           parts: [
-            { label: "a", prompt: "Identify one similarity between the traditions.", marks: 2 },
-            { label: "b", prompt: "Identify one key difference and explain its cause.", marks: 2 },
-            { label: "c", prompt: "Evaluate which tradition more directly encodes practical knowledge.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify one similarity between the traditions.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Identify one key difference and explain its cause.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate which tradition more directly encodes practical knowledge.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Indigenous comparison", statement: "Both connect music to land and community but differ in structure and function." },
+              {
+                kind: "context",
+                name: "Indigenous comparison",
+                statement:
+                  "Both connect music to land and community but differ in structure and function.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Both connect music to land, ancestors and community; both use natural instruments and oral transmission.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Similarity correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Songlines: navigational/spiritual narratives; Powwow: competitive dance celebration — caused by different cultural needs and environments.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Difference explained convincingly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Songlines more directly encode practical knowledge — they are literal maps; powwow music serves social/spiritual celebration more than practical function.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement on practical encoding.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Both connect music to land, ancestors and community; both use natural instruments and oral transmission.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Similarity correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Songlines: navigational/spiritual narratives; Powwow: competitive dance celebration — caused by different cultural needs and environments.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Difference explained convincingly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Songlines more directly encode practical knowledge — they are literal maps; powwow music serves social/spiritual celebration more than practical function.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned judgement on practical encoding.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Land/ancestor/community connection. (b) Navigational vs celebratory. (c) Songlines more practical.",
+            finalAnswer:
+              "(a) Land/ancestor/community connection. (b) Navigational vs celebratory. (c) Songlines more practical.",
             commonErrors: [
               "Comparing surface features without understanding cultural function.",
             ],
@@ -623,11 +1177,25 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Didgeridoo", statement: "The didgeridoo produces a sustained fundamental drone supporting vocal songlines." },
+              {
+                kind: "context",
+                name: "Didgeridoo",
+                statement:
+                  "The didgeridoo produces a sustained fundamental drone supporting vocal songlines.",
+              },
             ],
             steps: [
-              { reasoning: "The didgeridoo is a drone instrument — a continuous low fundamental tone.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The didgeridoo is a drone instrument — a continuous low fundamental tone.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** A continuous low drone",
             commonErrors: [
@@ -643,13 +1211,28 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Powwow roles", statement: "Drum group provides rhythm; singers provide vocals; dancers perform competitively." },
+              {
+                kind: "context",
+                name: "Powwow roles",
+                statement:
+                  "Drum group provides rhythm; singers provide vocals; dancers perform competitively.",
+              },
             ],
             steps: [
-              { reasoning: "Drum group (heartbeat rhythm), singers (vocals), dancers (competitive categories) — all three named.", marks: 1, markCode: "M" },
-              { reasoning: "Roles accurately described for each group.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Drum group (heartbeat rhythm), singers (vocals), dancers (competitive categories) — all three named.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Roles accurately described for each group.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Drum group (rhythm), singers (vocals), dancers (competition).",
+            finalAnswer:
+              "Drum group (rhythm), singers (vocals), dancers (competition).",
             commonErrors: [
               "Omitting one of the three core groups or their roles.",
             ],
@@ -666,19 +1249,37 @@ export const lesson42: Lesson = {
               { id: "a", text: "Lullabies for children" },
               { id: "b", text: "Entertainment for travellers" },
               { id: "c", text: "Dance accompaniment only" },
-              { id: "d", text: "Musical maps encoding routes, landmarks and ancestral knowledge" },
+              {
+                id: "d",
+                text: "Musical maps encoding routes, landmarks and ancestral knowledge",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Songline function", statement: "Songlines encode geographical and spiritual knowledge in melody." },
+              {
+                kind: "context",
+                name: "Songline function",
+                statement:
+                  "Songlines encode geographical and spiritual knowledge in melody.",
+              },
             ],
             steps: [
-              { reasoning: "Songlines are navigational and spiritual maps sung across the landscape.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Songlines are navigational and spiritual maps sung across the landscape.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Musical maps encoding routes, landmarks and ancestral knowledge",
+            finalAnswer:
+              "**(d)** Musical maps encoding routes, landmarks and ancestral knowledge",
             commonErrors: [
               "Treating songlines as entertainment rather than functional knowledge.",
             ],
@@ -692,14 +1293,35 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Sacred drum", statement: "The powwow drum is regarded as the community's heartbeat and spiritual centre." },
+              {
+                kind: "context",
+                name: "Sacred drum",
+                statement:
+                  "The powwow drum is regarded as the community's heartbeat and spiritual centre.",
+              },
             ],
             steps: [
-              { reasoning: "The drum is understood as the heartbeat of the community — its rhythm sustains the gathering.", marks: 1, markCode: "M" },
-              { reasoning: "It carries songs that connect people to ancestors and cultural identity.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: the drum is a sacred object central to spiritual and social life.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The drum is understood as the heartbeat of the community — its rhythm sustains the gathering.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It carries songs that connect people to ancestors and cultural identity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: the drum is a sacred object central to spiritual and social life.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The drum is the community's sacred heartbeat, carrying songs and ancestral connection.",
+            finalAnswer:
+              "The drum is the community's sacred heartbeat, carrying songs and ancestral connection.",
             commonErrors: [
               "Treating the drum as merely a rhythmic accompaniment.",
             ],
@@ -713,7 +1335,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Celebrate culture and maintain tradition through skilled performance" },
+              {
+                id: "a",
+                text: "Celebrate culture and maintain tradition through skilled performance",
+              },
               { id: "b", text: "Impress judges from outside the community" },
               { id: "c", text: "Eliminate weaker dancers" },
               { id: "d", text: "Earn money for the drum group only" },
@@ -722,13 +1347,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Powwow competition", statement: "Dance categories honour skill and sustain cultural practice." },
+              {
+                kind: "context",
+                name: "Powwow competition",
+                statement:
+                  "Dance categories honour skill and sustain cultural practice.",
+              },
             ],
             steps: [
-              { reasoning: "Competition celebrates cultural achievement and keeps traditional dance alive.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Competition celebrates cultural achievement and keeps traditional dance alive.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Celebrate culture and maintain tradition through skilled performance",
+            finalAnswer:
+              "**(a)** Celebrate culture and maintain tradition through skilled performance",
             commonErrors: [
               "Reading competition as purely Western-style rivalry rather than cultural celebration.",
             ],
@@ -747,20 +1387,52 @@ export const lesson42: Lesson = {
           stem: "Analyse the described performance.",
           parts: [
             { label: "a", prompt: "Identify two musical features.", marks: 2 },
-            { label: "b", prompt: "Explain the song's cultural function.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Explain the song's cultural function.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Songline analysis", statement: "Drone, clapsticks and melody-as-map encode landscape and ancestral knowledge." },
+              {
+                kind: "context",
+                name: "Songline analysis",
+                statement:
+                  "Drone, clapsticks and melody-as-map encode landscape and ancestral knowledge.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Didgeridoo drone; clapstick rhythm; melodic contour mapping route — any two.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two features correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Song functions as navigational map and spiritual teaching — knowledge transmission, not entertainment.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Cultural function convincingly explained.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Didgeridoo drone; clapstick rhythm; melodic contour mapping route — any two.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two features correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Song functions as navigational map and spiritual teaching — knowledge transmission, not entertainment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Cultural function convincingly explained.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Drone, clapsticks, melody-as-map. (b) Navigational/spiritual knowledge transmission.",
+            finalAnswer:
+              "(a) Drone, clapsticks, melody-as-map. (b) Navigational/spiritual knowledge transmission.",
             commonErrors: [
               "Describing sound without addressing the songline's mapping function.",
             ],
@@ -775,7 +1447,10 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Lack of access to manufactured instruments" },
-              { id: "b", text: "A deep connection between music, land and tradition" },
+              {
+                id: "b",
+                text: "A deep connection between music, land and tradition",
+              },
               { id: "c", text: "European missionary influence" },
               { id: "d", text: "Deliberate primitivism" },
             ],
@@ -783,13 +1458,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Natural materials", statement: "Instruments made from local natural materials embody relationship to country." },
+              {
+                kind: "context",
+                name: "Natural materials",
+                statement:
+                  "Instruments made from local natural materials embody relationship to country.",
+              },
             ],
             steps: [
-              { reasoning: "Natural materials connect instruments to the land and to ancestral craft traditions.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Natural materials connect instruments to the land and to ancestral craft traditions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** A deep connection between music, land and tradition",
+            finalAnswer:
+              "**(b)** A deep connection between music, land and tradition",
             commonErrors: [
               "Reading natural materials as limitation rather than intentional connection.",
             ],
@@ -803,15 +1493,41 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Knowledge encoding", statement: "Songlines carry law, geography and identity; powwow songs carry community memory." },
+              {
+                kind: "context",
+                name: "Knowledge encoding",
+                statement:
+                  "Songlines carry law, geography and identity; powwow songs carry community memory.",
+              },
             ],
             steps: [
-              { reasoning: "Songs encode practical knowledge — routes, resources, sacred sites — in melody.", marks: 1, markCode: "M" },
-              { reasoning: "They transmit law and cultural protocols across generations orally.", marks: 1, markCode: "M" },
-              { reasoning: "Performance affirms identity — who you are is tied to what you sing and where.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: music is a technology of memory and belonging.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Songs encode practical knowledge — routes, resources, sacred sites — in melody.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They transmit law and cultural protocols across generations orally.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Performance affirms identity — who you are is tied to what you sing and where.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: music is a technology of memory and belonging.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Indigenous music encodes practical knowledge, law and identity — a technology of memory.",
+            finalAnswer:
+              "Indigenous music encodes practical knowledge, law and identity — a technology of memory.",
             commonErrors: [
               "Treating Indigenous music as generic 'world music' without knowledge function.",
             ],
@@ -830,23 +1546,71 @@ export const lesson42: Lesson = {
           stem: "Compare the two described Indigenous traditions.",
           parts: [
             { label: "a", prompt: "Identify each tradition.", marks: 2 },
-            { label: "b", prompt: "Describe one key difference in function.", marks: 2 },
-            { label: "c", prompt: "Evaluate which more directly preserves practical knowledge.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Describe one key difference in function.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate which more directly preserves practical knowledge.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Songline vs powwow", statement: "Songlines encode navigation/knowledge; powwow celebrates community through competition." },
+              {
+                kind: "context",
+                name: "Songline vs powwow",
+                statement:
+                  "Songlines encode navigation/knowledge; powwow celebrates community through competition.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A = Aboriginal songlines; B = North American powwow.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Both traditions correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Songlines serve navigational/spiritual knowledge transmission; powwow serves communal celebration and cultural continuity.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Functional difference clearly stated.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Songlines more directly encode practical knowledge — literal maps of routes and resources; powwow's knowledge function is more social/spiritual.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement offered.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "A = Aboriginal songlines; B = North American powwow.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Both traditions correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Songlines serve navigational/spiritual knowledge transmission; powwow serves communal celebration and cultural continuity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Functional difference clearly stated.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Songlines more directly encode practical knowledge — literal maps of routes and resources; powwow's knowledge function is more social/spiritual.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned judgement offered.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Songlines vs powwow. (b) Knowledge transmission vs celebration. (c) Songlines more practical.",
+            finalAnswer:
+              "(a) Songlines vs powwow. (b) Knowledge transmission vs celebration. (c) Songlines more practical.",
             commonErrors: [
               "Comparing surface features without addressing function.",
             ],
@@ -860,7 +1624,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Oral transmission, land connection and communal function" },
+              {
+                id: "a",
+                text: "Oral transmission, land connection and communal function",
+              },
               { id: "b", text: "Passive audience listening" },
               { id: "c", text: "Written notation and composed scores" },
               { id: "d", text: "Western harmonic structures" },
@@ -869,13 +1636,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Indigenous commonalities", statement: "Both connect music to land, ancestors and community through oral means." },
+              {
+                kind: "context",
+                name: "Indigenous commonalities",
+                statement:
+                  "Both connect music to land, ancestors and community through oral means.",
+              },
             ],
             steps: [
-              { reasoning: "Both traditions transmit orally, connect to land and serve communal rather than passive functions.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Both traditions transmit orally, connect to land and serve communal rather than passive functions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Oral transmission, land connection and communal function",
+            finalAnswer:
+              "**(a)** Oral transmission, land connection and communal function",
             commonErrors: [
               "Focusing on differences and missing shared foundations.",
             ],
@@ -889,15 +1671,41 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Resilience", statement: "Traditions adapted to new conditions while maintaining core functions." },
+              {
+                kind: "context",
+                name: "Resilience",
+                statement:
+                  "Traditions adapted to new conditions while maintaining core functions.",
+              },
             ],
             steps: [
-              { reasoning: "Suppression and forced assimilation threatened languages, instruments and ceremonial practices.", marks: 1, markCode: "M" },
-              { reasoning: "Communities preserved knowledge through songlines, oral transmission and continued performance.", marks: 1, markCode: "M" },
-              { reasoning: "Adaptation occurred — powwow blends traditional and contemporary elements — without losing core identity.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: survival reflects deliberate cultural resistance and adaptability.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Suppression and forced assimilation threatened languages, instruments and ceremonial practices.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Communities preserved knowledge through songlines, oral transmission and continued performance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Adaptation occurred — powwow blends traditional and contemporary elements — without losing core identity.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: survival reflects deliberate cultural resistance and adaptability.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Indigenous music survived through oral persistence, community practice and adaptive blending.",
+            finalAnswer:
+              "Indigenous music survived through oral persistence, community practice and adaptive blending.",
             commonErrors: [
               "Claiming traditions vanished or survived unchanged.",
             ],
@@ -911,7 +1719,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Songlines that encode the landscape in melody" },
+              {
+                id: "a",
+                text: "Songlines that encode the landscape in melody",
+              },
               { id: "b", text: "Competitive dance categories" },
               { id: "c", text: "Powwow drum circles" },
               { id: "d", text: "Clapstick rhythms" },
@@ -920,16 +1731,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Land as score", statement: "Songlines map the land itself into musical form." },
+              {
+                kind: "context",
+                name: "Land as score",
+                statement: "Songlines map the land itself into musical form.",
+              },
             ],
             steps: [
-              { reasoning: "Songlines literally encode landscape routes and sites in melodic form.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Songlines literally encode landscape routes and sites in melodic form.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Songlines that encode the landscape in melody",
-            commonErrors: [
-              "Missing the songline-land connection.",
-            ],
+            finalAnswer:
+              "**(a)** Songlines that encode the landscape in melody",
+            commonErrors: ["Missing the songline-land connection."],
           },
         },
       ],

@@ -221,6 +221,54 @@ export const exam35: Lesson = {
             finalAnswer: "**(a)** Shows only matching items",
           },
         },
+        {
+          id: "edpm3-u3-x5-q7",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The pictogram shows how many goals each team scored. Each ★ stands for 2 goals. How many goals did the Lions score?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Goals scored",
+                columns: ["Team", "Symbols", "Goals"],
+                rows: [
+                  ["Tigers", "★★★★", "8"],
+                  ["Lions", "★★★½", "?"],
+                  ["Bears", "★★", "4"],
+                ],
+              },
+            ],
+            caption: "Key: each ★ = 2 goals; ½ symbol = 1 goal.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Lions' goals", answer: 7, unit: "goals" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Pictogram scale",
+                statement: "3 full symbols + 1 half = 3 × 2 + 1 = 7.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "3 full stars = 6 goals; the half star = 1 goal; total 7.",
+                working: "6 + 1 = 7",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 7 goals.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "7",
+            commonErrors: [
+              "Counting the half symbol as a full one — that gives 8.",
+            ],
+          },
+        },
       ],
     },
   ],

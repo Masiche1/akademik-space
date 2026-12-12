@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  electrodeScaleFigure,
+  processFigure,
+  simpleCellFigure,
+} from "../figures.ts";
 
 export const lesson412: Lesson = {
   id: "cial-c-u4-lesson-4-2",
@@ -22,7 +29,8 @@ export const lesson412: Lesson = {
     },
     {
       term: "Standard electrode potential",
-      definition: "$E^\\circ$ — voltage of a half-cell vs standard hydrogen electrode.",
+      definition:
+        "$E^\\circ$ — voltage of a half-cell vs standard hydrogen electrode.",
     },
     {
       term: "Cell potential",
@@ -42,14 +50,73 @@ export const lesson412: Lesson = {
         sections: [
           {
             heading: "Oxidation states",
+            figure: acctTable(
+              ["Species / rule", "Oxidation state"],
+              [
+                ["Element", "0"],
+                ["H (except metal hydrides)", "+1"],
+                ["H in metal hydrides", "−1"],
+                ["O (except peroxides)", "−2"],
+                ["O in peroxides", "−1"],
+                ["Halogen with a metal", "−1"],
+                ["Overall: sum of OS = charge", "—"],
+              ],
+              {
+                title: "Oxidation state rules",
+                caption:
+                  "Assign OS so the sum equals the overall charge — e.g. MnO₄⁻ gives Mn = +7.",
+              },
+            ),
             body: "Rules: element = 0; $H=+1$ (except metal hydrides $-1$); $O=-2$ (except peroxides $-1$); halogens $-1$ in compounds with metals; sum = overall charge. $MnO_4^-$: Mn is $+7$. Transition metals show variable states.",
           },
           {
             heading: "Half-equations",
+            figure: processFigure(
+              [
+                { title: "Balance atoms", icon: "ruler" },
+                { title: "Balance charge with e⁻", icon: "zap" },
+                {
+                  title: "Add H⁺/H₂O (acid) or OH⁻/H₂O (alkali)",
+                  icon: "flask",
+                },
+                { title: "Combine so e⁻ cancel", icon: "repeat" },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Half-equation balancing sequence: atoms first, then charge, then combine.",
+              },
+            ),
             body: "Write oxidation and reduction separately, balance atoms then charge with $e^-$. In acid add $H^+$ and $H_2O$; in alkali add $OH^-$ and $H_2O$. Combine so electrons cancel.",
           },
           {
             heading: "Oxidising/reducing agents",
+            figure: compareTables(
+              {
+                title: "Oxidising agent",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Electron change", "gains electrons"],
+                  ["OS change", "decreases"],
+                  ["Species itself", "is reduced"],
+                  ["Examples", "KMnO₄, K₂Cr₂O₇"],
+                ],
+              },
+              {
+                title: "Reducing agent",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Electron change", "loses electrons"],
+                  ["OS change", "increases"],
+                  ["Species itself", "is oxidised"],
+                  ["Examples", "Zn, I⁻"],
+                ],
+              },
+              {
+                caption:
+                  "The two redox roles are opposite — check OS changes to assign them.",
+              },
+            ),
             body: "Oxidising agent is reduced (gains electrons, OS decreases). Reducing agent is oxidised. $KMnO_4$ and $K_2Cr_2O_7$ are common oxidising agents in titrations.",
           },
         ],
@@ -65,6 +132,20 @@ export const lesson412: Lesson = {
         ],
         workedExample: {
           problem: "Find the oxidation state of Mn in $MnO_4^-$.",
+          figure: acctTable(
+            ["Species", "Contribution to charge"],
+            [
+              ["MnO₄⁻ overall", "−1"],
+              ["4 × O at −2", "−8"],
+              ["Mn = x", "x"],
+              ["Sum rule: x + (−8) = −1", "x = +7"],
+            ],
+            {
+              title: "Oxidation state of Mn in MnO₄⁻",
+              strongRows: [3],
+              caption: "Four oxygens contribute −8; the sum must equal −1.",
+            },
+          ),
           solution:
             "$x + 4(-2) = -1 \\Rightarrow x - 8 = -1 \\Rightarrow x = +7$.",
         },
@@ -124,7 +205,8 @@ export const lesson412: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Charge: left $+2$, right $+3$ — add $e^-$ to right.",
+                reasoning:
+                  "Charge: left $+2$, right $+3$ — add $e^-$ to right.",
                 marks: 1,
                 markCode: "M",
               },
@@ -148,8 +230,7 @@ export const lesson412: Lesson = {
               {
                 kind: "definition",
                 name: "Redox roles",
-                statement:
-                  "Oxidising agent reduced; reducing agent oxidised.",
+                statement: "Oxidising agent reduced; reducing agent oxidised.",
               },
             ],
             steps: [
@@ -195,12 +276,14 @@ export const lesson412: Lesson = {
             },
             {
               label: "c",
-              prompt: "In $MnO_4^- + 8H^+ + 5e^- \\to Mn^{2+} + 4H_2O$, what is Mn reduced to?",
+              prompt:
+                "In $MnO_4^- + 8H^+ + 5e^- \\to Mn^{2+} + 4H_2O$, what is Mn reduced to?",
               marks: 1,
             },
             {
               label: "d",
-              prompt: "Explain why $KMnO_4$ is a good oxidising agent in acidic solution.",
+              prompt:
+                "Explain why $KMnO_4$ is a good oxidising agent in acidic solution.",
               marks: 4,
             },
           ],
@@ -254,7 +337,8 @@ export const lesson412: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Can gain electrons to reach lower states ($+2$ in acid).",
+                reasoning:
+                  "Can gain electrons to reach lower states ($+2$ in acid).",
                 marks: 1,
                 markCode: "M",
               },
@@ -266,7 +350,8 @@ export const lesson412: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Purple $MnO_4^-$ decolourises — visual endpoint in titrations.",
+                reasoning:
+                  "Purple $MnO_4^-$ decolourises — visual endpoint in titrations.",
                 marks: 1,
                 markCode: "B",
               },
@@ -345,6 +430,19 @@ export const lesson412: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Find the oxidation state of chromium in $Cr_2O_7^{2-}$.",
+          figure: acctTable(
+            ["Species", "Contribution to charge"],
+            [
+              ["Cr₂O₇²⁻ overall", "−2"],
+              ["7 × O at −2", "−14"],
+              ["2 × Cr = 2x", "2x"],
+              ["Sum rule: 2x − 14 = −2", "x = +6"],
+            ],
+            {
+              title: "Oxidation state of Cr in Cr₂O₇²⁻",
+              strongRows: [3],
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "OS", answer: 6, unit: "" }],
@@ -399,7 +497,8 @@ export const lesson412: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Charge: left $-2$, right $0$ — add $2e^-$ to right.",
+                reasoning:
+                  "Charge: left $-2$, right $0$ — add $2e^-$ to right.",
                 marks: 1,
                 markCode: "M",
               },
@@ -421,7 +520,10 @@ export const lesson412: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They are oxidised" },
-              { id: "b", text: "They increase the oxidation state of other species" },
+              {
+                id: "b",
+                text: "They increase the oxidation state of other species",
+              },
               { id: "c", text: "They always contain oxygen" },
               { id: "d", text: "They are themselves reduced" },
             ],
@@ -496,17 +598,20 @@ export const lesson412: Lesson = {
             },
             {
               label: "b",
-              prompt: "In acidic solution, $MnO_4^-$ is reduced to $Mn^{2+}$. Write the balanced half-equation.",
+              prompt:
+                "In acidic solution, $MnO_4^-$ is reduced to $Mn^{2+}$. Write the balanced half-equation.",
               marks: 3,
             },
             {
               label: "c",
-              prompt: "Give the oxidation state change of Mn in this reduction.",
+              prompt:
+                "Give the oxidation state change of Mn in this reduction.",
               marks: 1,
             },
             {
               label: "d",
-              prompt: "Why does the purple colour of $MnO_4^-$ make it useful in titrations?",
+              prompt:
+                "Why does the purple colour of $MnO_4^-$ make it useful in titrations?",
               marks: 3,
             },
           ],
@@ -522,7 +627,8 @@ export const lesson412: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Species that gains electrons / causes oxidation of another.",
+                reasoning:
+                  "Species that gains electrons / causes oxidation of another.",
                 marks: 1,
                 markCode: "A",
               },
@@ -534,7 +640,8 @@ export const lesson412: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Atoms and O balanced with $H_2O$: $MnO_4^- + 8H^+ \\to Mn^{2+} + 4H_2O$.",
+                reasoning:
+                  "Atoms and O balanced with $H_2O$: $MnO_4^- + 8H^+ \\to Mn^{2+} + 4H_2O$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -558,13 +665,15 @@ export const lesson412: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Intense purple colour visible against colourless solution.",
+                reasoning:
+                  "Intense purple colour visible against colourless solution.",
                 marks: 1,
                 markCode: "B",
               },
               {
                 part: "d",
-                reasoning: "Endpoint shown by sudden disappearance of purple colour.",
+                reasoning:
+                  "Endpoint shown by sudden disappearance of purple colour.",
                 marks: 1,
                 markCode: "B",
               },
@@ -575,7 +684,8 @@ export const lesson412: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) gains e-, reduced (b) MnO4-+8H++5e-→Mn2++4H2O (c) +7→+2 (d) purple colour endpoint",
+            finalAnswer:
+              "(a) gains e-, reduced (b) MnO4-+8H++5e-→Mn2++4H2O (c) +7→+2 (d) purple colour endpoint",
           },
         },
         {
@@ -603,7 +713,8 @@ export const lesson412: Lesson = {
             ],
             steps: [
               {
-                reasoning: "NaH is a metal hydride: $+1 + x = 0 \\Rightarrow x = -1$.",
+                reasoning:
+                  "NaH is a metal hydride: $+1 + x = 0 \\Rightarrow x = -1$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -642,7 +753,8 @@ export const lesson412: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$Zn + 2H^+ \\to Zn^{2+} + H_2$ — atoms and charge balance.",
+                reasoning:
+                  "$Zn + 2H^+ \\to Zn^{2+} + H_2$ — atoms and charge balance.",
                 marks: 1,
                 markCode: "A",
               },
@@ -734,17 +846,20 @@ export const lesson412: Lesson = {
             },
             {
               label: "b",
-              prompt: "Balance the reduction half-equation $MnO_4^- \\to Mn^{2+}$ in acidic solution.",
+              prompt:
+                "Balance the reduction half-equation $MnO_4^- \\to Mn^{2+}$ in acidic solution.",
               marks: 3,
             },
             {
               label: "c",
-              prompt: "Write the oxidation half-equation for $Fe^{2+} \\to Fe^{3+}$.",
+              prompt:
+                "Write the oxidation half-equation for $Fe^{2+} \\to Fe^{3+}$.",
               marks: 1,
             },
             {
               label: "d",
-              prompt: "Combine the half-equations to give the full ionic equation for $MnO_4^-$ oxidising $Fe^{2+}$.",
+              prompt:
+                "Combine the half-equations to give the full ionic equation for $MnO_4^-$ oxidising $Fe^{2+}$.",
               marks: 3,
             },
           ],
@@ -772,7 +887,8 @@ export const lesson412: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$MnO_4^- + 8H^+ + 5e^- \\to Mn^{2+} + 4H_2O$ — atoms balanced.",
+                reasoning:
+                  "$MnO_4^- + 8H^+ + 5e^- \\to Mn^{2+} + 4H_2O$ — atoms balanced.",
                 marks: 1,
                 markCode: "M",
               },
@@ -802,7 +918,8 @@ export const lesson412: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Add: $MnO_4^- + 8H^+ + 5Fe^{2+} \\to Mn^{2+} + 4H_2O + 5Fe^{3+}$.",
+                reasoning:
+                  "Add: $MnO_4^- + 8H^+ + 5Fe^{2+} \\to Mn^{2+} + 4H_2O + 5Fe^{3+}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -813,7 +930,8 @@ export const lesson412: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "(a) +7 (b) MnO4-+8H++5e-→Mn2++4H2O (c) Fe2+→Fe3++e- (d) MnO4-+8H++5Fe2+→Mn2++5Fe3++4H2O",
+            finalAnswer:
+              "(a) +7 (b) MnO4-+8H++5e-→Mn2++4H2O (c) Fe2+→Fe3++e- (d) MnO4-+8H++5Fe2+→Mn2++5Fe3++4H2O",
           },
         },
       ],
@@ -826,14 +944,45 @@ export const lesson412: Lesson = {
         sections: [
           {
             heading: "Half-cells and $E^\\circ$",
+            figure: electrodeScaleFigure(),
             body: "Each electrode has a standard potential measured vs SHE ($E^\\circ=0$). More positive $E^\\circ$ = stronger oxidising agent. Electrons flow from negative electrode (anode, oxidation) to positive (cathode, reduction).",
           },
           {
             heading: "Cell potential",
+            figure: simpleCellFigure({
+              caption:
+                "Voltaic cell: two half-cells joined by a salt bridge; electrons flow anode → cathode through the wire.",
+            }),
             body: "$E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$. If $E^\\circ_{cell}>0$ the cell reaction is spontaneous. $\\Delta G^\\circ = -nFE^\\circ$ links to Gibbs energy.",
           },
           {
             heading: "Electrolysis vs cells",
+            figure: compareTables(
+              {
+                title: "Voltaic cell",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Energy flow", "chemical → electrical"],
+                  ["Spontaneity", "spontaneous"],
+                  ["Cathode", "reduction"],
+                  ["Anode", "oxidation"],
+                ],
+              },
+              {
+                title: "Electrolysis",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Energy flow", "electrical → chemical"],
+                  ["Spontaneity", "non-spontaneous, driven"],
+                  ["Cathode", "reduction (cations)"],
+                  ["Anode", "oxidation (anions)"],
+                ],
+              },
+              {
+                caption:
+                  "Both have cathode = reduction and anode = oxidation; only the energy source and spontaneity differ.",
+              },
+            ),
             body: "Voltaic cell: spontaneous, chemical $\\to$ electrical energy. Electrolysis: electrical $\\to$ chemical, non-spontaneous driven by external supply. In electrolysis, cations reduced at cathode, anions oxidised at anode.",
           },
         ],
@@ -850,6 +999,15 @@ export const lesson412: Lesson = {
         workedExample: {
           problem:
             "Given $E^\\circ(Cu^{2+}/Cu)=+0.34$ V and $E^\\circ(Zn^{2+}/Zn)=-0.76$ V, calculate $E^\\circ_{cell}$ for the Daniell cell.",
+          figure: electrodeScaleFigure({
+            entries: [
+              { label: "Zn²⁺/Zn", value: -0.76 },
+              { label: "SHE", value: 0 },
+              { label: "Cu²⁺/Cu", value: 0.34 },
+            ],
+            caption:
+              "Daniell cell: Zn is the anode (lower E°), Cu the cathode — E°cell = 0.34 − (−0.76).",
+          }),
           solution:
             "Cu is cathode (reduction), Zn is anode: $E^\\circ_{cell}=0.34-(-0.76)=+1.10$ V. Positive $\\to$ spontaneous.",
         },
@@ -875,12 +1033,14 @@ export const lesson412: Lesson = {
               {
                 kind: "definition",
                 name: "Anode",
-                statement: "Oxidation occurs at anode (negative in voltaic cell).",
+                statement:
+                  "Oxidation occurs at anode (negative in voltaic cell).",
               },
             ],
             steps: [
               {
-                reasoning: "Anode = oxidation = negative electrode in voltaic cell.",
+                reasoning:
+                  "Anode = oxidation = negative electrode in voltaic cell.",
                 marks: 1,
                 markCode: "A",
               },
@@ -893,6 +1053,14 @@ export const lesson412: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Given $E^\\circ(Cu^{2+}/Cu)=+0.34$ V and $E^\\circ(Mg^{2+}/Mg)=-2.37$ V, calculate $E^\\circ_{cell}$ for the Mg/Cu cell.",
+          figure: electrodeScaleFigure({
+            entries: [
+              { label: "Mg²⁺/Mg", value: -2.37 },
+              { label: "Cu²⁺/Cu", value: 0.34 },
+            ],
+            caption:
+              "The more positive couple (Cu²⁺/Cu) is the cathode; subtract anode from cathode.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "Ecell", answer: 2.71, unit: "V" }],
@@ -902,7 +1070,8 @@ export const lesson412: Lesson = {
               {
                 kind: "formula",
                 name: "Cell potential",
-                statement: "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$.",
+                statement:
+                  "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$.",
               },
             ],
             steps: [
@@ -937,12 +1106,14 @@ export const lesson412: Lesson = {
               {
                 kind: "law",
                 name: "Spontaneity",
-                statement: "$E^\\circ_{cell}>0 \\Rightarrow \\Delta G^\\circ<0$ — spontaneous.",
+                statement:
+                  "$E^\\circ_{cell}>0 \\Rightarrow \\Delta G^\\circ<0$ — spontaneous.",
               },
             ],
             steps: [
               {
-                reasoning: "Positive $E^\\circ_{cell}$ means cell reaction is spontaneous.",
+                reasoning:
+                  "Positive $E^\\circ_{cell}$ means cell reaction is spontaneous.",
                 marks: 1,
                 markCode: "M",
               },
@@ -952,12 +1123,14 @@ export const lesson412: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Positive $E^\\circ \\to$ negative $\\Delta G^\\circ$.",
+                reasoning:
+                  "Positive $E^\\circ \\to$ negative $\\Delta G^\\circ$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Negative $\\Delta G^\\circ$ = thermodynamically favourable.",
+                reasoning:
+                  "Negative $\\Delta G^\\circ$ = thermodynamically favourable.",
                 marks: 1,
                 markCode: "B",
               },
@@ -978,7 +1151,8 @@ export const lesson412: Lesson = {
             },
             {
               label: "b",
-              prompt: "Given $E^\\circ(Cu^{2+}/Cu)=+0.34$ and $E^\\circ(Ag^+/Ag)=+0.80$, which is the stronger oxidising agent and why?",
+              prompt:
+                "Given $E^\\circ(Cu^{2+}/Cu)=+0.34$ and $E^\\circ(Ag^+/Ag)=+0.80$, which is the stronger oxidising agent and why?",
               marks: 3,
             },
             {
@@ -998,13 +1172,15 @@ export const lesson412: Lesson = {
               {
                 kind: "formula",
                 name: "Electrode potentials",
-                statement: "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$; higher $E^\\circ$ = stronger oxidant.",
+                statement:
+                  "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$; higher $E^\\circ$ = stronger oxidant.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Voltage of half-cell vs standard hydrogen electrode under standard conditions.",
+                reasoning:
+                  "Voltage of half-cell vs standard hydrogen electrode under standard conditions.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1016,7 +1192,8 @@ export const lesson412: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$Ag^+/Ag$ has higher $E^\\circ$ ($+0.80$ vs $+0.34$).",
+                reasoning:
+                  "$Ag^+/Ag$ has higher $E^\\circ$ ($+0.80$ vs $+0.34$).",
                 marks: 1,
                 markCode: "M",
               },
@@ -1058,7 +1235,8 @@ export const lesson412: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(a) vs SHE (b) Ag+ stronger (c) +0.46V (d) Ag+ reduced, Cu oxidised",
+            finalAnswer:
+              "(a) vs SHE (b) Ag+ stronger (c) +0.46V (d) Ag+ reduced, Cu oxidised",
           },
         },
         {
@@ -1081,12 +1259,14 @@ export const lesson412: Lesson = {
               {
                 kind: "definition",
                 name: "Cathode",
-                statement: "Reduction occurs at cathode (positive in voltaic cell).",
+                statement:
+                  "Reduction occurs at cathode (positive in voltaic cell).",
               },
             ],
             steps: [
               {
-                reasoning: "Cathode = reduction = positive electrode in a voltaic cell.",
+                reasoning:
+                  "Cathode = reduction = positive electrode in a voltaic cell.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1108,7 +1288,8 @@ export const lesson412: Lesson = {
               {
                 kind: "formula",
                 name: "Cell potential",
-                statement: "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$.",
+                statement:
+                  "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$.",
               },
             ],
             steps: [
@@ -1157,7 +1338,8 @@ export const lesson412: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$+0.80 > +0.34$, so $Ag^+$ is the stronger oxidant.",
+                reasoning:
+                  "$+0.80 > +0.34$, so $Ag^+$ is the stronger oxidant.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1181,7 +1363,8 @@ export const lesson412: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Substitute: $\\Delta G^\\circ = -2 \\times 96485 \\times 1.10$.",
+                reasoning:
+                  "Substitute: $\\Delta G^\\circ = -2 \\times 96485 \\times 1.10$.",
                 working: "-2 \\times 96485 \\times 1.10",
                 marks: 1,
                 markCode: "M",
@@ -1197,7 +1380,8 @@ export const lesson412: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Negative $\\Delta G^\\circ$ confirms spontaneous cell.",
+                reasoning:
+                  "Negative $\\Delta G^\\circ$ confirms spontaneous cell.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1210,6 +1394,14 @@ export const lesson412: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "Given $E^\\circ(Zn^{2+}/Zn)=-0.76$ V and $E^\\circ(Ag^+/Ag)=+0.80$ V, calculate $E^\\circ_{cell}$ for the Zn/Ag cell.",
+          figure: electrodeScaleFigure({
+            entries: [
+              { label: "Zn²⁺/Zn", value: -0.76 },
+              { label: "Ag⁺/Ag", value: 0.8 },
+            ],
+            caption:
+              "Ag⁺/Ag is far more positive — it is the cathode; Zn is the anode.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "Ecell", answer: 1.56, unit: "V" }],
@@ -1219,12 +1411,14 @@ export const lesson412: Lesson = {
               {
                 kind: "formula",
                 name: "Cell potential",
-                statement: "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$.",
+                statement:
+                  "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$.",
               },
             ],
             steps: [
               {
-                reasoning: "Ag cathode, Zn anode: $E^\\circ_{cell}=0.80-(-0.76)$.",
+                reasoning:
+                  "Ag cathode, Zn anode: $E^\\circ_{cell}=0.80-(-0.76)$.",
                 working: "0.80-(-0.76)",
                 marks: 1,
                 markCode: "M",
@@ -1268,7 +1462,8 @@ export const lesson412: Lesson = {
             ],
             steps: [
               {
-                reasoning: "SHE is defined as zero for all temperatures at standard conditions.",
+                reasoning:
+                  "SHE is defined as zero for all temperatures at standard conditions.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1281,6 +1476,10 @@ export const lesson412: Lesson = {
           difficulty: "challenge",
           totalMarks: 9,
           stem: "The Zn/Ag cell.",
+          figure: simpleCellFigure({
+            caption:
+              "Zn anode (oxidation) and Ag cathode (reduction) joined by a salt bridge.",
+          }),
           parts: [
             {
               label: "a",
@@ -1289,7 +1488,8 @@ export const lesson412: Lesson = {
             },
             {
               label: "b",
-              prompt: "Calculate $E^\\circ_{cell}$ using $E^\\circ(Zn^{2+}/Zn)=-0.76$ and $E^\\circ(Ag^+/Ag)=+0.80$ V.",
+              prompt:
+                "Calculate $E^\\circ_{cell}$ using $E^\\circ(Zn^{2+}/Zn)=-0.76$ and $E^\\circ(Ag^+/Ag)=+0.80$ V.",
               marks: 2,
             },
             {
@@ -1309,7 +1509,8 @@ export const lesson412: Lesson = {
               {
                 kind: "formula",
                 name: "Cell potential",
-                statement: "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$; positive = spontaneous.",
+                statement:
+                  "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$; positive = spontaneous.",
               },
             ],
             steps: [
@@ -1364,12 +1565,14 @@ export const lesson412: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Electrons flow Zn $\\to$ Ag through external circuit.",
+                reasoning:
+                  "Electrons flow Zn $\\to$ Ag through external circuit.",
                 marks: 1,
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) Ag cathode, Zn anode (b) +1.56 V (c) spontaneous (d) Ag+ +e-→Ag; Zn→Zn2++2e-",
+            finalAnswer:
+              "(a) Ag cathode, Zn anode (b) +1.56 V (c) spontaneous (d) Ag+ +e-→Ag; Zn→Zn2++2e-",
           },
         },
         {
@@ -1380,7 +1583,10 @@ export const lesson412: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It drives a non-spontaneous reaction using an external power supply" },
+              {
+                id: "a",
+                text: "It drives a non-spontaneous reaction using an external power supply",
+              },
               { id: "b", text: "Cations are oxidised at the cathode" },
               { id: "c", text: "It produces electrical energy spontaneously" },
               { id: "d", text: "It only occurs in voltaic cells" },
@@ -1392,12 +1598,14 @@ export const lesson412: Lesson = {
               {
                 kind: "definition",
                 name: "Electrolysis",
-                statement: "Electrical energy drives non-spontaneous chemical change.",
+                statement:
+                  "Electrical energy drives non-spontaneous chemical change.",
               },
             ],
             steps: [
               {
-                reasoning: "Electrolysis = non-spontaneous, driven by applied voltage.",
+                reasoning:
+                  "Electrolysis = non-spontaneous, driven by applied voltage.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1454,12 +1662,14 @@ export const lesson412: Lesson = {
               {
                 kind: "formula",
                 name: "Cell potential",
-                statement: "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$; positive = spontaneous.",
+                statement:
+                  "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$; positive = spontaneous.",
               },
             ],
             steps: [
               {
-                reasoning: "Zn has lower $E^\\circ$ so is oxidised; $Cu^{2+}$ reduced.",
+                reasoning:
+                  "Zn has lower $E^\\circ$ so is oxidised; $Cu^{2+}$ reduced.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1475,7 +1685,8 @@ export const lesson412: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Zn dissolves; blue $Cu^{2+}$ colour fades as Cu metal deposits.",
+                reasoning:
+                  "Zn dissolves; blue $Cu^{2+}$ colour fades as Cu metal deposits.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1494,7 +1705,10 @@ export const lesson412: Lesson = {
               { id: "a", text: "The cell reaction is spontaneous" },
               { id: "b", text: "$\\Delta G^\\circ = 0$" },
               { id: "c", text: "The electrodes are identical" },
-              { id: "d", text: "The cell reaction is non-spontaneous as written" },
+              {
+                id: "d",
+                text: "The cell reaction is non-spontaneous as written",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1503,12 +1717,14 @@ export const lesson412: Lesson = {
               {
                 kind: "principle",
                 name: "Spontaneity",
-                statement: "$E^\\circ_{cell}<0 \\Rightarrow$ non-spontaneous; reversing gives positive $E^\\circ$.",
+                statement:
+                  "$E^\\circ_{cell}<0 \\Rightarrow$ non-spontaneous; reversing gives positive $E^\\circ$.",
               },
             ],
             steps: [
               {
-                reasoning: "Negative $E^\\circ_{cell}$ means the reaction as written is not spontaneous.",
+                reasoning:
+                  "Negative $E^\\circ_{cell}$ means the reaction as written is not spontaneous.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1529,7 +1745,8 @@ export const lesson412: Lesson = {
             },
             {
               label: "b",
-              prompt: "Given $E^\\circ(Mg^{2+}/Mg)=-2.37$, $E^\\circ(Cu^{2+}/Cu)=+0.34$ and $E^\\circ(Ag^+/Ag)=+0.80$ V, identify which metal is the strongest reducing agent.",
+              prompt:
+                "Given $E^\\circ(Mg^{2+}/Mg)=-2.37$, $E^\\circ(Cu^{2+}/Cu)=+0.34$ and $E^\\circ(Ag^+/Ag)=+0.80$ V, identify which metal is the strongest reducing agent.",
               marks: 2,
             },
             {
@@ -1539,7 +1756,8 @@ export const lesson412: Lesson = {
             },
             {
               label: "d",
-              prompt: "State the relationship between $E^\\circ_{cell}$, $n$, $F$ and $\\Delta G^\\circ$ and what its sign tells you.",
+              prompt:
+                "State the relationship between $E^\\circ_{cell}$, $n$, $F$ and $\\Delta G^\\circ$ and what its sign tells you.",
               marks: 3,
             },
           ],
@@ -1549,13 +1767,15 @@ export const lesson412: Lesson = {
               {
                 kind: "formula",
                 name: "Electrode potentials",
-                statement: "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$; $\\Delta G^\\circ=-nFE^\\circ$.",
+                statement:
+                  "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$; $\\Delta G^\\circ=-nFE^\\circ$.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Voltage of a half-cell measured vs SHE under standard conditions.",
+                reasoning:
+                  "Voltage of a half-cell measured vs SHE under standard conditions.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1567,7 +1787,8 @@ export const lesson412: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Most negative $E^\\circ$ = strongest reducing agent: Mg ($-2.37$ V).",
+                reasoning:
+                  "Most negative $E^\\circ$ = strongest reducing agent: Mg ($-2.37$ V).",
                 marks: 1,
                 markCode: "M",
               },
@@ -1598,7 +1819,8 @@ export const lesson412: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Positive $E^\\circ_{cell}$ gives negative $\\Delta G^\\circ$.",
+                reasoning:
+                  "Positive $E^\\circ_{cell}$ gives negative $\\Delta G^\\circ$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1609,7 +1831,68 @@ export const lesson412: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) vs SHE (b) Mg (c) +2.71 V (d) ΔG=-nFE, E>0 spontaneous",
+            finalAnswer:
+              "(a) vs SHE (b) Mg (c) +2.71 V (d) ΔG=-nFE, E>0 spontaneous",
+          },
+        },
+        {
+          id: "ciealc-u4-electrochem-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The diagram shows standard electrode potentials for four couples. (i) Identify the strongest oxidising agent and the strongest reducing agent. (ii) Calculate $E^\\circ_{cell}$ for an Mg/Cu cell. (iii) State whether Zn metal will react spontaneously with Cu²⁺(aq) ions.",
+          figure: electrodeScaleFigure({
+            entries: [
+              { label: "Mg²⁺/Mg", value: -2.37 },
+              { label: "Zn²⁺/Zn", value: -0.76 },
+              { label: "Cu²⁺/Cu", value: 0.34 },
+              { label: "Ag⁺/Ag", value: 0.8 },
+            ],
+            caption:
+              "Read E° values from the scale: highest E° = strongest oxidant, lowest E° = strongest reductant.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Cell potential",
+                statement:
+                  "E°cell = E°cathode − E°anode; more positive E° = stronger oxidant, more negative = stronger reductant.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Highest E° is Ag⁺/Ag (+0.80 V) so Ag⁺ is the strongest oxidising agent; lowest is Mg²⁺/Mg (−2.37 V) so Mg is the strongest reducing agent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "For Mg/Cu: Cu is cathode (+0.34), Mg is anode (−2.37): E°cell = 0.34 − (−2.37).",
+                working: "0.34-(-2.37)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$E^\\circ_{cell} = +2.71$ V — positive, so spontaneous.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Zn (−0.76) vs Cu²⁺/Cu (+0.34): E°cell = 0.34 − (−0.76) = +1.10 V > 0, so Zn + Cu²⁺ → Zn²⁺ + Cu is spontaneous.",
+                working: "0.34-(-0.76)=+1.10",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(i) Ag⁺ oxidant, Mg reductant (ii) +2.71 V (iii) yes, E°cell = +1.10 V",
+            commonErrors: [
+              "Confusing oxidising agent (the ion, Ag⁺) with the electrode material (Ag).",
+            ],
           },
         },
       ],

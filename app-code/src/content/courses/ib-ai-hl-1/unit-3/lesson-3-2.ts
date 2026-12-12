@@ -43,10 +43,67 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Two forms of the scalar product",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 5], y: [-1, 4] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [3, 1],
+                  arrow: true,
+                  label: "$\\boldsymbol a$",
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [1, 2],
+                  arrow: true,
+                  label: "$\\boldsymbol b$",
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [3, 1],
+                  to: [1, 2],
+                  radius: 0.8,
+                  label: "$\\theta$",
+                },
+              ],
+              caption:
+                "$\\boldsymbol a\\cdot\\boldsymbol b=|\\boldsymbol a||\\boldsymbol b|\\cos\\theta$ with both vectors from the same point.",
+            },
             body: "In components, $\\boldsymbol a\\cdot\\boldsymbol b=a_1b_1+a_2b_2+a_3b_3$. Geometrically $\\boldsymbol a\\cdot\\boldsymbol b=|\\boldsymbol a||\\boldsymbol b|\\cos\\theta$, where $\\theta$ is the angle between the vectors when both start at the same point. Equating the two gives $\\cos\\theta=\\dfrac{\\boldsymbol a\\cdot\\boldsymbol b}{|\\boldsymbol a||\\boldsymbol b|}$.",
           },
           {
             heading: "Perpendicularity and angles between lines",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 5], y: [-1, 4] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [4, 0],
+                  arrow: true,
+                  label: "$\\boldsymbol a$",
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [0, 3],
+                  arrow: true,
+                  label: "$\\boldsymbol b$",
+                },
+                { t: "rightAngle", at: [0, 0], from: [4, 0], to: [0, 3] },
+              ],
+              caption:
+                "$\\boldsymbol a\\cdot\\boldsymbol b=0$ exactly when the vectors are perpendicular.",
+            },
             body: "Non-zero vectors are perpendicular exactly when $\\boldsymbol a\\cdot\\boldsymbol b=0$. For the angle at a vertex of a triangle $ABC$ at $A$ use $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$, both pointing away from $A$. For two lines, use their direction vectors and take the acute angle by using the absolute value of the scalar product. In a real context, work is $W=\\boldsymbol F\\cdot\\boldsymbol d$.",
           },
         ],
@@ -71,6 +128,31 @@ export const lesson32: Lesson = {
             "Find the angle between $\\boldsymbol a=\\begin{pmatrix} 1 \\\\ 2 \\\\ 2 \\end{pmatrix}$ and $\\boldsymbol b=\\begin{pmatrix} 2 \\\\ 0 \\\\ 1 \\end{pmatrix}$.",
           solution:
             "$\\boldsymbol a\\cdot\\boldsymbol b=2+0+2=4$, $|\\boldsymbol a|=3$, $|\\boldsymbol b|=\\sqrt5$. So $\\cos\\theta=\\frac{4}{3\\sqrt5}=0.5963$ and $\\theta=53.4^\\circ$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$\\boldsymbol a$",
+                columns: ["component", "value"],
+                rows: [
+                  ["$a_1$", "$1$"],
+                  ["$a_2$", "$2$"],
+                  ["$a_3$", "$2$"],
+                ],
+              },
+              {
+                title: "$\\boldsymbol b$",
+                columns: ["component", "value"],
+                rows: [
+                  ["$b_1$", "$2$"],
+                  ["$b_2$", "$0$"],
+                  ["$b_3$", "$1$"],
+                ],
+              },
+            ],
+            caption:
+              "$\\boldsymbol a\\cdot\\boldsymbol b=4$, $|\\boldsymbol a|=3$, $|\\boldsymbol b|=\\sqrt5$.",
+          },
         },
       },
       questions: [
@@ -1015,6 +1097,156 @@ export const lesson32: Lesson = {
             commonErrors: ["Sign error when handling $(-1)k$."],
           },
         },
+        {
+          id: "aihl-u3-scalar-product-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The diagram shows vectors $\\boldsymbol a$ and $\\boldsymbol b$ from the origin. Given $\\boldsymbol a=\\begin{pmatrix}2\\\\0\\end{pmatrix}$, $\\boldsymbol b=\\begin{pmatrix}1\\\\\\sqrt3\\end{pmatrix}$ and the angle between them is $60^\\circ$, find $\\boldsymbol a\\cdot\\boldsymbol b$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 4], y: [-1, 3] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [2, 0],
+                arrow: true,
+                label: "$\\boldsymbol a$",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [1, 1.73],
+                arrow: true,
+                label: "$\\boldsymbol b$",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [2, 0],
+                to: [1, 1.73],
+                radius: 0.7,
+                label: "$60^\\circ$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$\\boldsymbol a\\cdot\\boldsymbol b$", answer: 2 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Component form",
+                statement: "$\\boldsymbol a\\cdot\\boldsymbol b=a_1b_1+a_2b_2$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Compute the scalar product from the components shown.",
+                working: "\\boldsymbol a\\cdot\\boldsymbol b=2(1)+0(\\sqrt3)=2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check with the geometric form: $|\\boldsymbol a|=2$, $|\\boldsymbol b|=\\sqrt{1+3}=2$, so $\\boldsymbol a\\cdot\\boldsymbol b=2\\times2\\cos60^\\circ=2$.",
+                working: "2\\times2\\times\\frac12=2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\boldsymbol a\\cdot\\boldsymbol b=2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\boldsymbol a\\cdot\\boldsymbol b=2$",
+            commonErrors: [
+              "Using $\\sin 60^\\circ$ instead of $\\cos 60^\\circ$ in the geometric check.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u3-scalar-product-q18",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The diagram shows vectors $\\boldsymbol a=\\begin{pmatrix}2\\\\1\\end{pmatrix}$ and $\\boldsymbol b=\\begin{pmatrix}-1\\\\2\\end{pmatrix}$ from the origin. Calculate $\\boldsymbol a\\cdot\\boldsymbol b$ and state whether the vectors are perpendicular.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 4], y: [-1, 4] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [2, 1],
+                arrow: true,
+                label: "$\\boldsymbol a$",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [-1, 2],
+                arrow: true,
+                label: "$\\boldsymbol b$",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [2, 1],
+                to: [-1, 2],
+                radius: 0.8,
+                label: "$\\theta$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$\\boldsymbol a\\cdot\\boldsymbol b$", answer: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Perpendicular test",
+                statement:
+                  "Non-zero vectors are perpendicular exactly when $\\boldsymbol a\\cdot\\boldsymbol b=0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Multiply corresponding components and add.",
+                working: "\\boldsymbol a\\cdot\\boldsymbol b=2(-1)+1(2)=0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Since the scalar product is 0 and both vectors are non-zero, they are perpendicular.",
+                working:
+                  "\\boldsymbol a\\cdot\\boldsymbol b=0\\Rightarrow\\text{perpendicular}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$\\boldsymbol a\\cdot\\boldsymbol b=0$; the vectors are perpendicular",
+            commonErrors: ["Adding component products with the wrong sign."],
+          },
+        },
       ],
     },
     {
@@ -1026,10 +1258,60 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Calculating $\\boldsymbol a\\times\\boldsymbol b$",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Components of $\\boldsymbol a\\times\\boldsymbol b$",
+                  columns: ["component", "formula"],
+                  rows: [
+                    ["first", "$a_2b_3-a_3b_2$"],
+                    ["second", "$a_3b_1-a_1b_3$"],
+                    ["third", "$a_1b_2-a_2b_1$"],
+                  ],
+                },
+              ],
+              caption:
+                "The result is perpendicular to both $\\boldsymbol a$ and $\\boldsymbol b$.",
+            },
             body: "For $\\boldsymbol a=(a_1,a_2,a_3)$ and $\\boldsymbol b=(b_1,b_2,b_3)$, $\\boldsymbol a\\times\\boldsymbol b=\\begin{pmatrix} a_2b_3-a_3b_2 \\\\ a_3b_1-a_1b_3 \\\\ a_1b_2-a_2b_1 \\end{pmatrix}$. The result is perpendicular to both $\\boldsymbol a$ and $\\boldsymbol b$, and $\\boldsymbol b\\times\\boldsymbol a=-\\boldsymbol a\\times\\boldsymbol b$. Check by taking the scalar product with each original vector: it must be zero.",
           },
           {
             heading: "Areas",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 6], y: [-1, 4] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [4, 0],
+                    [5, 2],
+                    [1, 2],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [4, 0],
+                  arrow: true,
+                  label: "$\\boldsymbol a$",
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [1, 2],
+                  arrow: true,
+                  label: "$\\boldsymbol b$",
+                },
+              ],
+              caption:
+                "The parallelogram with sides $\\boldsymbol a$ and $\\boldsymbol b$ has area $|\\boldsymbol a\\times\\boldsymbol b|$.",
+            },
             body: "$|\\boldsymbol a\\times\\boldsymbol b|=|\\boldsymbol a||\\boldsymbol b|\\sin\\theta$ is the area of the parallelogram with sides $\\boldsymbol a$ and $\\boldsymbol b$. The triangle with those sides has area $\\frac12|\\boldsymbol a\\times\\boldsymbol b|$. Two vectors are parallel exactly when their vector product is the zero vector.",
           },
         ],
@@ -1053,6 +1335,31 @@ export const lesson32: Lesson = {
             "Find $\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}\\times\\begin{pmatrix} 3 \\\\ 1 \\\\ 0 \\end{pmatrix}$.",
           solution:
             "First: $0(0)-2(1)=-2$. Second: $2(3)-1(0)=6$. Third: $1(1)-0(3)=1$. The result is $\\begin{pmatrix} -2 \\\\ 6 \\\\ 1 \\end{pmatrix}$. Check: dot with $(1,0,2)$ gives $-2+0+2=0$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$\\boldsymbol a$",
+                columns: ["component", "value"],
+                rows: [
+                  ["$a_1$", "$1$"],
+                  ["$a_2$", "$0$"],
+                  ["$a_3$", "$2$"],
+                ],
+              },
+              {
+                title: "$\\boldsymbol b$",
+                columns: ["component", "value"],
+                rows: [
+                  ["$b_1$", "$3$"],
+                  ["$b_2$", "$1$"],
+                  ["$b_3$", "$0$"],
+                ],
+              },
+            ],
+            caption:
+              "$\\boldsymbol a\\times\\boldsymbol b=\\begin{pmatrix}-2\\\\6\\\\1\\end{pmatrix}$.",
+          },
         },
       },
       questions: [
@@ -2044,6 +2351,146 @@ export const lesson32: Lesson = {
             finalAnswer: "**(d)** $\\sqrt3$",
             commonErrors: [
               "Using $\\frac12|\\boldsymbol a\\times\\boldsymbol b|$, which is the triangle area.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u3-vector-product-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The diagram shows a parallelogram with side vectors $\\boldsymbol a=\\begin{pmatrix}3\\\\0\\end{pmatrix}$ and $\\boldsymbol b=\\begin{pmatrix}1\\\\2\\end{pmatrix}$. Find its area.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 5], y: [-1, 4] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [3, 0],
+                  [4, 2],
+                  [1, 2],
+                ],
+                fill: "url(#g-green)",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [3, 0],
+                arrow: true,
+                label: "$\\boldsymbol a$",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [1, 2],
+                arrow: true,
+                label: "$\\boldsymbol b$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Area", answer: 6, unit: "units²" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Parallelogram area",
+                statement:
+                  "$A=|\\boldsymbol a\\times\\boldsymbol b|=|a_1b_2-a_2b_1|$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Compute the (scalar) cross product magnitude in 2D.",
+                working: "|\\boldsymbol a\\times\\boldsymbol b|=|3(2)-0(1)|=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Equivalently base $\\times$ height $=3\\times2=6$.",
+                working: "A=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the area.",
+                working: "A=6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$A=6$ square units",
+            commonErrors: [
+              "Computing $|\\boldsymbol a||\\boldsymbol b|$ instead of $|\\boldsymbol a\\times\\boldsymbol b|$.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u3-vector-product-q18",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The table shows vectors $\\boldsymbol a$ and $\\boldsymbol b$. Find the first component of $\\boldsymbol a\\times\\boldsymbol b$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$\\boldsymbol a$",
+                columns: ["component", "value"],
+                rows: [
+                  ["$a_1$", "$1$"],
+                  ["$a_2$", "$2$"],
+                  ["$a_3$", "$3$"],
+                ],
+              },
+              {
+                title: "$\\boldsymbol b$",
+                columns: ["component", "value"],
+                rows: [
+                  ["$b_1$", "$0$"],
+                  ["$b_2$", "$1$"],
+                  ["$b_3$", "$4$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "First component", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Vector product",
+                statement:
+                  "First component of $\\boldsymbol a\\times\\boldsymbol b$ is $a_2b_3-a_3b_2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Apply the first-component formula.",
+                working: "a_2b_3-a_3b_2=2(4)-3(1)=8-3=5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the result.",
+                working: "5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "First component $=5$",
+            commonErrors: [
+              "Using $a_1b_2-a_2b_1$ (the third-component formula) for the first component.",
             ],
           },
         },

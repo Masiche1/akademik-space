@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, processFigure } from "../figures.ts";
 
 export const exam44: Lesson = {
   id: "edps4-u4-exam4",
@@ -38,6 +39,7 @@ export const exam44: Lesson = {
           {
             heading: "Practice technique",
             body: "These questions practise scientific enquiry and investigation in the style of the Pearson Edexcel International Primary Curriculum. Read each question carefully, show your working where needed, and check your answer makes sense. For English answers, write in full sentences with correct punctuation; for maths, give exact answers unless told otherwise.",
+            figure: processFigure([{"title":"These questions practise scientific…","icon":"arrow-right"},{"title":"Read each question carefully, show…","icon":"flask"},{"title":"For English answers, write in full…","icon":"check-circle"}], { caption: "Practice technique" }),
           },
         ],
         keyFormulas: [
@@ -320,6 +322,42 @@ export const exam44: Lesson = {
               },
             ],
             finalAnswer: "**(a)** A force that slows moving surfaces",
+          },
+        },
+        {
+          id: "edps4-u4-x4-q10",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Exam Practice 4: Scientific Enquiry and Investigation — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  basePairingFigure,
+  compareTables,
+  dnaFigure,
+  processFigure,
+  replicationForkFigure,
+} from "../figures.ts";
 
 export const lesson311: Lesson = {
   id: "cial-b-u3-lesson-3-1",
@@ -42,14 +49,42 @@ export const lesson311: Lesson = {
         sections: [
           {
             heading: "Nucleotides and the helix",
+            figure: dnaFigure({
+              caption: "DNA double helix — two antiparallel nucleotide strands",
+            }),
             body: "DNA is a polymer of nucleotides: phosphate, deoxyribose sugar, and one of four bases (A, T, G, C). Two strands wind into a double helix — antiparallel (run in opposite directions).",
           },
           {
             heading: "Base pairing",
+            figure: basePairingFigure(
+              "ATGCCG",
+              "A pairs with T (2 H-bonds); G pairs with C (3 H-bonds)",
+            ),
             body: "Adenine pairs with thymine (2 H-bonds); guanine pairs with cytosine (3 H-bonds). This complementarity enables replication and information storage. The sequence of bases encodes genetic information.",
           },
           {
             heading: "Why DNA?",
+            figure: compareTables(
+              {
+                title: "DNA",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Sugar", "Deoxyribose (stable)"],
+                  ["Strands", "Double helix"],
+                  ["Role", "Long-term information store"],
+                ],
+              },
+              {
+                title: "RNA",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Sugar", "Ribose (more reactive)"],
+                  ["Strands", "Usually single"],
+                  ["Role", "Versatile — mRNA, tRNA, rRNA"],
+                ],
+              },
+              { caption: "DNA vs RNA" },
+            ),
             body: "DNA is stable (deoxyribose lacks reactive OH group), can store vast information (4^n sequences), and replicates accurately. RNA is used for protein synthesis because it's more versatile.",
           },
         ],
@@ -62,6 +97,10 @@ export const lesson311: Lesson = {
         workedExample: {
           problem:
             "If one DNA strand is ATGCCG, what is the complementary strand?",
+          figure: basePairingFigure(
+            "ATGCCG",
+            "Each base pairs with its complement — A→T, T→A, G→C, C→G",
+          ),
           solution: "TACGGC — A→T, T→A, G→C, C→G, C→G, G→C.",
         },
       },
@@ -263,7 +302,11 @@ export const lesson311: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "The complement of ATGCCG is TACGGC.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The complement of ATGCCG is TACGGC.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** $5'-TACGGC-3'$",
             commonErrors: ["Writing the complement in the opposite direction."],
@@ -289,11 +332,16 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "DNA nucleotide",
-                statement: "DNA nucleotides contain phosphate, deoxyribose and a base.",
+                statement:
+                  "DNA nucleotides contain phosphate, deoxyribose and a base.",
               },
             ],
             steps: [
-              { reasoning: "DNA uses deoxyribose, not ribose.", marks: 1, markCode: "B" },
+              {
+                reasoning: "DNA uses deoxyribose, not ribose.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Deoxyribose",
             commonErrors: ["Confusing DNA with RNA."],
@@ -323,7 +371,11 @@ export const lesson311: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "G-C has three hydrogen bonds.", marks: 1, markCode: "B" },
+              {
+                reasoning: "G-C has three hydrogen bonds.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** G-C",
             commonErrors: ["Thinking A-T has three bonds."],
@@ -339,7 +391,10 @@ export const lesson311: Lesson = {
             choices: [
               { id: "a", text: "They are parallel polymers" },
               { id: "b", text: "They are not base paired" },
-              { id: "c", text: "They run in opposite $5'\\rightarrow3'$ directions" },
+              {
+                id: "c",
+                text: "They run in opposite $5'\\rightarrow3'$ directions",
+              },
               { id: "d", text: "They are identical sequences" },
             ],
             correctChoiceId: "c",
@@ -349,11 +404,17 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "Antiparallel",
-                statement: "The strands have opposite polarity and run in opposite directions.",
+                statement:
+                  "The strands have opposite polarity and run in opposite directions.",
               },
             ],
             steps: [
-              { reasoning: "One strand is $5'\\rightarrow3'$ while the other is $3'\\rightarrow5'$.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "One strand is $5'\\rightarrow3'$ while the other is $3'\\rightarrow5'$.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Opposite directions",
             commonErrors: ["Thinking antiparallel means unpaired."],
@@ -368,7 +429,10 @@ export const lesson311: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "DNA has no bases" },
-              { id: "b", text: "Deoxyribose lacks the reactive hydroxyl group found on ribose" },
+              {
+                id: "b",
+                text: "Deoxyribose lacks the reactive hydroxyl group found on ribose",
+              },
               { id: "c", text: "DNA is always single-stranded" },
               { id: "d", text: "RNA contains phosphate" },
             ],
@@ -379,11 +443,16 @@ export const lesson311: Lesson = {
               {
                 kind: "principle",
                 name: "DNA stability",
-                statement: "Deoxyribose lacks the 2' hydroxyl group present in ribose, making DNA less reactive.",
+                statement:
+                  "Deoxyribose lacks the 2' hydroxyl group present in ribose, making DNA less reactive.",
               },
             ],
             steps: [
-              { reasoning: "The missing OH group reduces chemical reactivity.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The missing OH group reduces chemical reactivity.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Deoxyribose lacks reactive OH",
             commonErrors: ["Claiming DNA has no chemical bonds."],
@@ -400,7 +469,10 @@ export const lesson311: Lesson = {
               { id: "a", text: "It cannot be copied accurately" },
               { id: "b", text: "It is always single-stranded" },
               { id: "c", text: "It contains only two bases" },
-              { id: "d", text: "The order of bases can encode a vast number of sequences" },
+              {
+                id: "d",
+                text: "The order of bases can encode a vast number of sequences",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -409,14 +481,21 @@ export const lesson311: Lesson = {
               {
                 kind: "principle",
                 name: "Information storage",
-                statement: "Four bases allow many possible sequences that can encode information.",
+                statement:
+                  "Four bases allow many possible sequences that can encode information.",
               },
             ],
             steps: [
-              { reasoning: "Base sequence variation stores information.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Base sequence variation stores information.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Base sequence encodes information",
-            commonErrors: ["Thinking DNA stores information chemically rather than by sequence."],
+            commonErrors: [
+              "Thinking DNA stores information chemically rather than by sequence.",
+            ],
           },
         },
         {
@@ -424,6 +503,10 @@ export const lesson311: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A DNA template strand contains 8 nucleotide bases. How many bases are present in the complementary strand?",
+          figure: basePairingFigure(
+            "8-base template",
+            "Every template base gets one complementary partner",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 8 }],
@@ -437,8 +520,16 @@ export const lesson311: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Complementary pairing is one-to-one.", marks: 1, markCode: "M" },
-              { reasoning: "The complementary strand also has 8 bases.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Complementary pairing is one-to-one.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The complementary strand also has 8 bases.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "8 bases",
             commonErrors: ["Adding extra bases for pairing."],
@@ -449,6 +540,10 @@ export const lesson311: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "In a DNA molecule, adenine makes up $20\\%$ of all bases. Assuming normal base pairing, calculate the percentage of bases that are guanine.",
+          figure: basePairingFigure(
+            "A=T and G=C",
+            "Equal percentages: %A = %T and %G = %C",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 30 }],
@@ -462,7 +557,11 @@ export const lesson311: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "A $=20\\%$, so T $=20\\%$; G+C $=60\\%$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "A $=20\\%$, so T $=20\\%$; G+C $=60\\%$.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "G $=$ C $=30\\%$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "30%",
@@ -474,6 +573,10 @@ export const lesson311: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A short DNA sequence contains the triplet $ATG$. How many hydrogen bonds hold the three complementary base pairs together?",
+          figure: basePairingFigure(
+            "ATG",
+            "A–T contributes 2 H-bonds; G–C contributes 3 H-bonds",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 7 }],
@@ -487,8 +590,16 @@ export const lesson311: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "ATG pairs with TAC: A-T, T-A and G-C.", marks: 1, markCode: "M" },
-              { reasoning: "$2+2+3=7$ hydrogen bonds.", marks: 1, markCode: "A" },
+              {
+                reasoning: "ATG pairs with TAC: A-T, T-A and G-C.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$2+2+3=7$ hydrogen bonds.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "7 hydrogen bonds",
             commonErrors: ["Counting one bond per base pair."],
@@ -499,6 +610,9 @@ export const lesson311: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "State the number of components in one DNA nucleotide.",
+          figure: dnaFigure({
+            caption: "Nucleotide = phosphate + deoxyribose sugar + base",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3 }],
@@ -508,12 +622,21 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "Nucleotide",
-                statement: "A nucleotide contains phosphate, deoxyribose and a nitrogenous base.",
+                statement:
+                  "A nucleotide contains phosphate, deoxyribose and a nitrogenous base.",
               },
             ],
             steps: [
-              { reasoning: "List phosphate, sugar and base.", marks: 1, markCode: "M" },
-              { reasoning: "There are three components.", marks: 1, markCode: "A" },
+              {
+                reasoning: "List phosphate, sugar and base.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "There are three components.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 components",
             commonErrors: ["Counting hydrogen and oxygen atoms as components."],
@@ -524,6 +647,10 @@ export const lesson311: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "In a DNA sample, G and C together make up $58\\%$ of bases and A makes up $21\\%$. Assuming A $=$ T, calculate the percentage of cytosine.",
+          figure: basePairingFigure(
+            "A=T, G=C",
+            "%C equals %G — split the G+C total",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 29 }],
@@ -533,11 +660,16 @@ export const lesson311: Lesson = {
               {
                 kind: "formula",
                 name: "Base composition",
-                statement: "G $=$ C and A $=$ T, so C $=$ (G+C percentage) $\\div 2$.",
+                statement:
+                  "G $=$ C and A $=$ T, so C $=$ (G+C percentage) $\\div 2$.",
               },
             ],
             steps: [
-              { reasoning: "G+C $=58\\%$, so each contributes half if G $=$ C.", marks: 1, markCode: "M" },
+              {
+                reasoning: "G+C $=58\\%$, so each contributes half if G $=$ C.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "C $=58\\div2=29\\%$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "29%",
@@ -555,15 +687,31 @@ export const lesson311: Lesson = {
               {
                 kind: "principle",
                 name: "Template pairing",
-                statement: "Each base has a specific partner, so the original strand determines the new sequence.",
+                statement:
+                  "Each base has a specific partner, so the original strand determines the new sequence.",
               },
             ],
             steps: [
-              { reasoning: "A pairs only with T and G pairs only with C.", marks: 1, markCode: "M" },
-              { reasoning: "Each original strand therefore specifies the sequence of its complementary strand.", marks: 1, markCode: "M" },
-              { reasoning: "This allows accurate copying of the genetic information.", marks: 1, markCode: "A" },
+              {
+                reasoning: "A pairs only with T and G pairs only with C.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Each original strand therefore specifies the sequence of its complementary strand.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This allows accurate copying of the genetic information.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Complementary pairing makes each strand a template for a matching new strand.",
+            finalAnswer:
+              "Complementary pairing makes each strand a template for a matching new strand.",
             commonErrors: ["Saying bases pair randomly."],
           },
         },
@@ -577,14 +725,45 @@ export const lesson311: Lesson = {
         sections: [
           {
             heading: "Semi-conservative model",
+            figure: replicationForkFigure(
+              "Each daughter molecule keeps one parental strand",
+            ),
             body: "Each daughter DNA molecule contains one original strand and one newly synthesised strand. This ensures accurate copying — the original serves as a template.",
           },
           {
             heading: "Replication enzymes",
+            figure: processFigure(
+              [
+                {
+                  title: "Helicase",
+                  subtitle: "Unwinds the double helix",
+                  icon: "dna",
+                },
+                {
+                  title: "Primase",
+                  subtitle: "Lays down RNA primers",
+                  icon: "repeat",
+                },
+                {
+                  title: "DNA polymerase",
+                  subtitle: "Adds complementary nucleotides 5'→3'",
+                  icon: "code",
+                },
+                {
+                  title: "Ligase",
+                  subtitle: "Seals gaps between fragments",
+                  icon: "check-circle",
+                },
+              ],
+              { caption: "Enzymes of DNA replication", layout: "row" },
+            ),
             body: "Helicase unwinds the helix. DNA polymerase adds complementary nucleotides (A-T, G-C). Primase makes RNA primers. Ligase seals gaps. The process is called semi-conservative because half of each new molecule is old.",
           },
           {
             heading: "Directionality",
+            figure: replicationForkFigure(
+              "Leading strand continuous; lagging strand in Okazaki fragments",
+            ),
             body: "DNA polymerase only works in the 5'→3' direction. The leading strand is synthesised continuously; the lagging strand in fragments (Okazaki fragments) later joined by ligase.",
           },
         ],
@@ -597,6 +776,9 @@ export const lesson311: Lesson = {
         ],
         workedExample: {
           problem: "What does 'semi-conservative' mean?",
+          figure: replicationForkFigure(
+            "Two daughters — each with one old strand and one new strand",
+          ),
           solution:
             "Each new DNA molecule has one old strand and one new strand — half conserved.",
         },
@@ -796,7 +978,10 @@ export const lesson311: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Each daughter molecule contains one old strand and one new strand" },
+              {
+                id: "a",
+                text: "Each daughter molecule contains one old strand and one new strand",
+              },
               { id: "b", text: "Both strands are completely new" },
               { id: "c", text: "DNA is copied twice before division" },
               { id: "d", text: "Only half of each chromosome replicates" },
@@ -812,7 +997,11 @@ export const lesson311: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "One strand is conserved in each daughter molecule.", marks: 1, markCode: "B" },
+              {
+                reasoning: "One strand is conserved in each daughter molecule.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** One old and one new strand",
             commonErrors: ["Thinking only half the DNA replicates."],
@@ -838,11 +1027,16 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "Helicase",
-                statement: "Helicase breaks hydrogen bonds and unwinds the double helix.",
+                statement:
+                  "Helicase breaks hydrogen bonds and unwinds the double helix.",
               },
             ],
             steps: [
-              { reasoning: "Helicase separates the two strands.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Helicase separates the two strands.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Helicase",
             commonErrors: ["Confusing helicase with DNA polymerase."],
@@ -868,11 +1062,16 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "DNA polymerase direction",
-                statement: "DNA polymerase adds nucleotides only in the $5'\\rightarrow3'$ direction.",
+                statement:
+                  "DNA polymerase adds nucleotides only in the $5'\\rightarrow3'$ direction.",
               },
             ],
             steps: [
-              { reasoning: "Synthesis occurs $5'\\rightarrow3'$.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Synthesis occurs $5'\\rightarrow3'$.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** $5'\\rightarrow3'$",
             commonErrors: ["Reversing the direction of synthesis."],
@@ -898,11 +1097,17 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "Primase",
-                statement: "Primase synthesises RNA primers required for DNA polymerase to begin.",
+                statement:
+                  "Primase synthesises RNA primers required for DNA polymerase to begin.",
               },
             ],
             steps: [
-              { reasoning: "Primase provides the starting point for polymerase.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Primase provides the starting point for polymerase.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Synthesises RNA primer",
             commonErrors: ["Confusing primase with ligase."],
@@ -928,11 +1133,16 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "Ligase",
-                statement: "DNA ligase joins Okazaki fragments by forming phosphodiester bonds.",
+                statement:
+                  "DNA ligase joins Okazaki fragments by forming phosphodiester bonds.",
               },
             ],
             steps: [
-              { reasoning: "Ligase seals nicks between fragments.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Ligase seals nicks between fragments.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Ligase",
             commonErrors: ["Confusing ligase with polymerase."],
@@ -949,7 +1159,10 @@ export const lesson311: Lesson = {
               { id: "a", text: "Helicase only unwinds one strand" },
               { id: "b", text: "Ligase cannot join continuous strands" },
               { id: "c", text: "The lagging strand contains no bases" },
-              { id: "d", text: "DNA polymerase only works $5'\\rightarrow3'$ while the template runs opposite" },
+              {
+                id: "d",
+                text: "DNA polymerase only works $5'\\rightarrow3'$ while the template runs opposite",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -958,14 +1171,22 @@ export const lesson311: Lesson = {
               {
                 kind: "principle",
                 name: "Lagging strand",
-                statement: "Opposite template polarity forces discontinuous synthesis in fragments.",
+                statement:
+                  "Opposite template polarity forces discontinuous synthesis in fragments.",
               },
             ],
             steps: [
-              { reasoning: "Polymerase directionality prevents continuous synthesis on the lagging strand.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Polymerase directionality prevents continuous synthesis on the lagging strand.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Polymerase direction forces fragments",
-            commonErrors: ["Thinking both strands are synthesised continuously."],
+            commonErrors: [
+              "Thinking both strands are synthesised continuously.",
+            ],
           },
         },
         {
@@ -973,6 +1194,9 @@ export const lesson311: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Starting with one DNA molecule, calculate the number of DNA molecules after two complete rounds of replication.",
+          figure: replicationForkFigure(
+            "Each round doubles the number of DNA molecules",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 4 }],
@@ -982,15 +1206,23 @@ export const lesson311: Lesson = {
               {
                 kind: "formula",
                 name: "Replication doubling",
-                statement: "Each round doubles the number of DNA molecules: $N=2^n$.",
+                statement:
+                  "Each round doubles the number of DNA molecules: $N=2^n$.",
               },
             ],
             steps: [
-              { reasoning: "After one round there are 2 molecules; after two rounds there are 4.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "After one round there are 2 molecules; after two rounds there are 4.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "$2^2=4$ molecules.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4 molecules",
-            commonErrors: ["Adding two molecules each round instead of doubling."],
+            commonErrors: [
+              "Adding two molecules each round instead of doubling.",
+            ],
           },
         },
         {
@@ -998,6 +1230,9 @@ export const lesson311: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Starting with one DNA molecule, calculate the number of DNA molecules after three rounds of replication.",
+          figure: replicationForkFigure(
+            "Molecules double each round: 1 → 2 → 4 → 8",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 8 }],
@@ -1011,7 +1246,11 @@ export const lesson311: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Three rounds double the number three times.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Three rounds double the number three times.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "$2^3=8$ molecules.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "8 molecules",
@@ -1023,6 +1262,9 @@ export const lesson311: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A DNA molecule contains 600 base pairs. After one semi-conservative replication, how many newly synthesised nucleotide bases are present across all daughter molecules?",
+          figure: replicationForkFigure(
+            "Semi-conservative — one newly synthesised strand per daughter",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 1200 }],
@@ -1032,12 +1274,22 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "Semi-conservative replication",
-                statement: "Two daughter molecules are produced, each with one new strand.",
+                statement:
+                  "Two daughter molecules are produced, each with one new strand.",
               },
             ],
             steps: [
-              { reasoning: "Two daughter molecules contain two new strands of 600 bases each.", marks: 1, markCode: "M" },
-              { reasoning: "$600 \\times 2 = 1200$ new bases.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Two daughter molecules contain two new strands of 600 bases each.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$600 \\times 2 = 1200$ new bases.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "1200 newly synthesised bases",
             commonErrors: ["Counting both strands in both daughters as new."],
@@ -1048,6 +1300,9 @@ export const lesson311: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A lagging strand of 2000 nucleotides is synthesised as Okazaki fragments averaging 200 nucleotides each. How many fragments are produced?",
+          figure: replicationForkFigure(
+            "Lagging strand built in short Okazaki fragments",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 10 }],
@@ -1057,12 +1312,21 @@ export const lesson311: Lesson = {
               {
                 kind: "formula",
                 name: "Fragment number",
-                statement: "Number of fragments $=$ total nucleotides $\\div$ average fragment length.",
+                statement:
+                  "Number of fragments $=$ total nucleotides $\\div$ average fragment length.",
               },
             ],
             steps: [
-              { reasoning: "$2000 \\div 200 = 10$ fragments.", marks: 1, markCode: "M" },
-              { reasoning: "The strand is made from 10 Okazaki fragments.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$2000 \\div 200 = 10$ fragments.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The strand is made from 10 Okazaki fragments.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "10 fragments",
             commonErrors: ["Dividing by 2 because DNA is double-stranded."],
@@ -1073,6 +1337,9 @@ export const lesson311: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A DNA molecule has 4000 base pairs. After replication, how many DNA double helices are present if the original molecule was the only starting molecule?",
+          figure: replicationForkFigure(
+            "One original molecule → two daughter double helices",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 2 }],
@@ -1082,15 +1349,27 @@ export const lesson311: Lesson = {
               {
                 kind: "definition",
                 name: "Replication product",
-                statement: "One replication event produces two daughter double helices.",
+                statement:
+                  "One replication event produces two daughter double helices.",
               },
             ],
             steps: [
-              { reasoning: "Replication is semiconservative and produces two molecules.", marks: 1, markCode: "M" },
-              { reasoning: "The answer is 2 double helices.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Replication is semiconservative and produces two molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The answer is 2 double helices.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2 double helices",
-            commonErrors: ["Thinking chromosome number changes during replication."],
+            commonErrors: [
+              "Thinking chromosome number changes during replication.",
+            ],
           },
         },
         {
@@ -1104,16 +1383,114 @@ export const lesson311: Lesson = {
               {
                 kind: "principle",
                 name: "Semi-conservative accuracy",
-                statement: "The parental strand remains intact as a template for complementary synthesis.",
+                statement:
+                  "The parental strand remains intact as a template for complementary synthesis.",
               },
             ],
             steps: [
-              { reasoning: "Each parental strand separates and remains unchanged.", marks: 1, markCode: "M" },
-              { reasoning: "Complementary base pairing ensures the new strand matches the template.", marks: 1, markCode: "M" },
-              { reasoning: "Each daughter molecule therefore contains an exact copy of the original sequence.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Each parental strand separates and remains unchanged.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Complementary base pairing ensures the new strand matches the template.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Each daughter molecule therefore contains an exact copy of the original sequence.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Parent strands template complementary strands, preserving sequence accurately.",
-            commonErrors: ["Saying replication is random or error-free without template pairing."],
+            finalAnswer:
+              "Parent strands template complementary strands, preserving sequence accurately.",
+            commonErrors: [
+              "Saying replication is random or error-free without template pairing.",
+            ],
+          },
+        },
+        {
+          id: "ciealb-u3-dna-structure-replication-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The diagram summarises the key events at a DNA replication fork.",
+          figure: replicationForkFigure(
+            "Replication fork — helicase unwinds; polymerase builds both strands",
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "Name the enzyme that unwinds the double helix.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "State which of the two new strands is synthesised continuously and which is synthesised in fragments.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why each daughter DNA molecule contains one original strand and one new strand.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Semi-conservative replication",
+                statement:
+                  "Parent strands separate and each templates one new complementary strand.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Helicase breaks the hydrogen bonds and unwinds the helix.",
+                working: "\\text{Helicase}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Leading strand continuous; lagging strand in Okazaki fragments.",
+                working: "\\text{leading continuous; lagging fragments}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Each parental strand separates intact and acts as a template.",
+                working: "\\text{parent strand = template}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Complementary base pairing builds a new strand opposite each parent, so each daughter keeps one old and one new strand.",
+                working:
+                  "\\text{A-T, G-C} \\to \\text{one old + one new per daughter}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) helicase (b) leading continuous, lagging in Okazaki fragments (c) each parent strand templates one new complementary strand — semi-conservative",
+            commonErrors: [
+              "Saying both strands are newly synthesised (conservative replication).",
+            ],
           },
         },
       ],

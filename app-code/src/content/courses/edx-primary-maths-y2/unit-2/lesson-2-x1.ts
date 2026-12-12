@@ -348,6 +348,52 @@ export const exam21: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u2-x1-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows part of the 4 times table. What is the missing value?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "4 times table",
+                columns: ["n", "4 × n"],
+                rows: [
+                  ["5", "20"],
+                  ["6", "24"],
+                  ["7", "?"],
+                  ["8", "32"],
+                  ["9", "36"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing value", answer: 28 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Times tables",
+                statement: "4 × 7 = 28; each step adds 4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "24 + 4 = 28.",
+                working: "28",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 28.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "28",
+            commonErrors: ["Adding 7 instead of 4 to the previous term."],
+          },
+        },
       ],
     },
   ],

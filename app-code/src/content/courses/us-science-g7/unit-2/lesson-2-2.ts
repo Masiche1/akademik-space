@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, dissolvingFigure, magnetFigure, particleFigure, statesFigure } from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "s7-u2-lesson-2-2",
@@ -58,14 +59,17 @@ export const lesson22: Lesson = {
           {
             heading: "Particles in solids, liquids and gases",
             body: "All matter is made of particles that are always moving.\n\n- In a **solid**, particles are packed closely in a fixed pattern. They vibrate in place, so a solid keeps its shape and volume.\n- In a **liquid**, particles are close together but can slide past each other. A liquid keeps its volume but takes the shape of its container.\n- In a **gas**, particles are far apart and move quickly in all directions. A gas fills its container, so its shape and volume both change.",
+            figure: statesFigure({ caption: "Particles in solids, liquids and gases" }),
           },
           {
             heading: "Temperature and thermal energy",
             body: "The faster particles move, the more kinetic energy they have. **Temperature** measures the average kinetic energy of the particles. **Thermal energy** is the total kinetic energy of all the particles, so it depends on both the temperature and the amount of matter. A bathtub of warm water has more thermal energy than a cup of boiling water, even though the cup has the higher temperature.\n\nWhen thermal energy is added, particles move faster and the temperature rises. Thermal energy moves from a warmer object to a cooler one.",
+            figure: particleFigure("solid", { caption: "Temperature and thermal energy" }),
           },
           {
             heading: "Changes of state",
             body: "During a change of state, added energy is used to pull particles apart instead of making them move faster, so the **temperature stays constant** until the change is complete. This shows up as a flat section on a heating graph.\n\n- Melting: solid to liquid (energy added)\n- Boiling or evaporating: liquid to gas (energy added)\n- Freezing: liquid to solid (energy removed)\n- Condensing: gas to liquid (energy removed)\n\nThe number and type of particles stay the same in a change of state, so mass is conserved.",
+            figure: statesFigure({ caption: "Changes of state" }),
           },
         ],
         keyFormulas: [
@@ -89,6 +93,7 @@ export const lesson22: Lesson = {
             "Ice at $-10^\\circ\\text{C}$ is heated steadily. The temperature rises to $0^\\circ\\text{C}$, stays at $0^\\circ\\text{C}$ for several minutes, then rises again. Explain why the temperature stays at $0^\\circ\\text{C}$ although energy is still being added.",
           solution:
             "At $0^\\circ\\text{C}$ the ice is melting. The added thermal energy is used to overcome the attractions holding the particles in a fixed pattern, so the particles can slide past each other. It does not increase their average kinetic energy, so the temperature stays constant until all the ice has melted.",
+          figure: particleFigure("solid", { caption: "Ice at -10 C is heated steadily. The temperature rises to 0 C , stays…" }),
         },
       },
       questions: [
@@ -363,14 +368,17 @@ export const lesson22: Lesson = {
           {
             heading: "Physical changes",
             body: "In a **physical change** the substance keeps its identity. Particles may be rearranged or separated, but no new substance forms. Melting ice, dissolving sugar in water, crushing a can and boiling water are all physical changes. Physical changes can often be reversed, for example by freezing the water again, though not always.",
+            figure: dissolvingFigure({ caption: "Physical changes" }),
           },
           {
             heading: "Chemical changes and evidence",
             body: "In a **chemical change** (a chemical reaction) atoms are rearranged to form one or more **new substances** with different properties. Burning wood, rusting iron, baking a cake and an antacid tablet fizzing in water are chemical changes.\n\nEvidence that a chemical reaction may have happened includes:\n\n- a gas is produced (bubbles that are not boiling)\n- a solid precipitate forms in a liquid\n- a permanent color change\n- a temperature change not caused by heating or cooling from outside\n- light or a new odor is given off",
+            figure: particleFigure("liquid", { caption: "Chemical changes and evidence" }),
           },
           {
             heading: "Be careful with evidence",
             body: "One sign alone is not always proof. Boiling water makes bubbles, but they are water vapor, a physical change. A color change can also be physical, such as mixing paints. The best proof of a chemical change is that a new substance with **different properties** has formed. For example, when iron rusts, the orange-brown solid is brittle and not attracted to a magnet in the way iron is.",
+            figure: magnetFigure("attract", { caption: "Be careful with evidence" }),
           },
         ],
         keyFormulas: [
@@ -394,6 +402,7 @@ export const lesson22: Lesson = {
             "A student mixes two clear liquids and a cloudy white solid forms that settles to the bottom. Is this a chemical change? Give evidence.",
           solution:
             "Yes, it is most likely a chemical change. A solid (a precipitate) formed from two liquids, which is evidence that a new substance with different properties was made. The student could confirm by testing whether the solid has properties, such as solubility, different from both liquids.",
+          figure: particleFigure("liquid", { caption: "A student mixes two clear liquids and a cloudy white solid forms that…" }),
         },
       },
       questions: [
@@ -648,6 +657,42 @@ export const lesson22: Lesson = {
             ],
             examinerNote:
               "(b) Allow 'ribbon gets smaller' as one piece of evidence. (c) Allow boiling off the water. (d) Allow 100 without unit for A1 if the unit appears in the working.",
+          },
+        },
+        {
+          id: "s7-u2-physical-chemical-changes-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "States and Changes — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forceFigure, processFigure } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "s8-u4-lesson-4-3",
@@ -60,14 +61,17 @@ export const lesson43: Lesson = {
           {
             heading: "Real problems are interdisciplinary",
             body: "Climate change involves: physics (energy transfer), chemistry (greenhouse gases), biology (ecosystem impacts), earth science (atmosphere, oceans). Technology involves physics (energy), engineering (design), biology (human factors). Everything connects.",
+            figure: acctTable(["Key point"], [["Climate change involves: physics (energy transfer), chemistry (greenhouse gases…"],["Technology involves physics (energy), engineering (design), biology (human fact…"],["Everything connects."]], { caption: "Real problems are interdisciplinary" }),
           },
           {
             heading: "Systems thinking",
             body: "Define boundaries: what's inside vs outside? Identify feedback loops. Look for emergent properties. Consider time scales (immediate vs long-term). Evaluate trade-offs and unintended consequences.",
+            figure: processFigure([{"title":"Define boundaries: what's inside vs…","icon":"arrow-right"},{"title":"Identify feedback loops.","icon":"flask"},{"title":"Look for emergent properties.","icon":"check-circle"},{"title":"Consider time scales (immediate vs…","icon":"book-open"},{"title":"Evaluate trade-offs and unintended…","icon":"leaf"}], { caption: "Systems thinking" }),
           },
           {
             heading: "Science for solutions",
             body: "Effective solutions require understanding multiple disciplines: renewable energy (physics + chemistry + economics), conservation (biology + ecology + policy), technology (physics + engineering + ethics).",
+            figure: acctTable(["Key point"], [["Effective solutions require understanding multiple disciplines: renewable energ…"]], { caption: "Science for solutions" }),
           },
         ],
         keyFormulas: [
@@ -85,6 +89,7 @@ export const lesson43: Lesson = {
             "How does smartphone technology connect physics and biology?",
           solution:
             "Physics: EM waves for communication, circuits for processing. Biology: human factors design, ergonomics, cognitive load. Both needed for effective technology.",
+          figure: processFigure([{"title":"Physics: EM waves for communication…","icon":"arrow-right"},{"title":"Biology: human factors design, ergo…","icon":"flask"},{"title":"Both needed for effective technolog…","icon":"check-circle"}], { caption: "How does smartphone technology connect physics and biology?" }),
         },
       },
       questions: [
@@ -343,14 +348,17 @@ export const lesson43: Lesson = {
           {
             heading: "Complete concept map",
             body: "- **Physical science**: forces, motion, energy, waves, light, information, circuits\n- **Life science**: cells, heredity, DNA, evolution, natural selection, ecosystems\n- **Earth/space science**: solar system, Earth's systems, plate tectonics, climate, resources\n- **Scientific practice**: investigation design, data analysis, argument from evidence, evaluation",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Complete concept map" }),
           },
           {
             heading: "Big ideas",
             body: "Matter and energy flow through systems. Forces cause motion. Energy transforms but isn't created. Life evolves through selection. Earth is a complex system in space. Science is evidence-based and interdisciplinary.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Big ideas" }),
           },
           {
             heading: "Connections",
             body: "Technology (waves/info/circuits), medicine (evolution/antibiotics), environment (climate/energy), space exploration (astronomy). Grade 8 science connects to everything around you — it's the foundation for understanding how the world works.",
+            figure: acctTable(["Key point"], [["Technology (waves/info/circuits), medicine (evolution/antibiotics), environment…"],["Grade 8 science connects to everything around you — it's the foundation for und…"]], { caption: "Connections" }),
           },
         ],
         keyFormulas: [
@@ -372,6 +380,7 @@ export const lesson43: Lesson = {
             "Review: Explain antibiotic resistance using evolution and physics.",
           solution:
             "Evolution: resistant bacteria survive selection. Physics: energy for reproduction from metabolism; antibiotic (selection pressure) determines survival.",
+          figure: acctTable(["Key point"], [["Evolution: resistant bacteria survive selection."],["Physics: energy for reproduction from metabolism; antibiotic (selection pressur…"]], { caption: "Review: Explain antibiotic resistance using evolution and physics." }),
         },
       },
       questions: [
@@ -615,6 +624,43 @@ export const lesson43: Lesson = {
               "(a) solar/wind vs fossil efficiency (b) fossil emits; renewables clean but intermittent (c) costs/jobs/health (d) transition recommended.",
             commonErrors: ["Ignoring trade-offs or transition challenges."],
             examinerNote: "3+3+2+2 = 10.",
+          },
+        },
+        {
+          id: "s8-u4-review-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Capstone: Science Synthesis and Review — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

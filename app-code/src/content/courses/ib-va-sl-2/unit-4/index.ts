@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "va-u4",
   code: "4",
   title: "Comparative Analysis",
-  description: "Develop sophisticated comparative skills across cultures, historical periods and thematic concerns, and learn to evaluate artworks through critical frameworks.",
+  description:
+    "Develop sophisticated comparative skills across cultures, historical periods and thematic concerns, and learn to evaluate artworks through critical frameworks.",
   lessons: [lesson41, lesson42, lesson43],
 };

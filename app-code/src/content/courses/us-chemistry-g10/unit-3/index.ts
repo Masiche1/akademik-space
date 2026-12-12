@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "chem10-u3",
   code: "3",
   title: "Chemical Reactions and Stoichiometry",
-  description: "Balance chemical equations, classify reactions and predict products, use the mole to connect mass and particles, find formulas, and calculate reactant and product amounts including limiting reactants and percent yield.",
+  description:
+    "Balance chemical equations, classify reactions and predict products, use the mole to connect mass and particles, find formulas, and calculate reactant and product amounts including limiting reactants and percent yield.",
   lessons: [lesson31, lesson32, lesson33],
 };

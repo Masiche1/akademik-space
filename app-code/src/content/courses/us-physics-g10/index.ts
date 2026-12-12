@@ -9,7 +9,8 @@ export const usPhysicsG10: Course = {
   shortTitle: "Physics G10",
   grade: "Grade 10",
   framework: "Next Generation Science Standards (NGSS)",
-  description: "Explore forces and motion, energy transfer and conservation, and waves including the electromagnetic spectrum.",
+  description:
+    "Explore forces and motion, energy transfer and conservation, and waves including the electromagnetic spectrum.",
   units: [unit1, unit2, unit3],
   us: { subject: "physics", grade: 10 },
 };

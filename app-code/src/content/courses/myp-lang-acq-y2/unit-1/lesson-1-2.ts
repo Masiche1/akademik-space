@@ -12,17 +12,31 @@ export const lesson12: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "Article", definition: "A short non-fiction text in a newspaper or magazine about a real event or topic." },
-    { term: "Headline", definition: "The title of an article, written in large letters." },
-    { term: "Paragraph", definition: "A block of sentences about one idea within a text." },
+    {
+      term: "Article",
+      definition:
+        "A short non-fiction text in a newspaper or magazine about a real event or topic.",
+    },
+    {
+      term: "Headline",
+      definition: "The title of an article, written in large letters.",
+    },
+    {
+      term: "Paragraph",
+      definition: "A block of sentences about one idea within a text.",
+    },
     { term: "Fact", definition: "Something that is true and can be checked." },
-    { term: "Opinion", definition: "What someone thinks or feels — not necessarily true." },
+    {
+      term: "Opinion",
+      definition: "What someone thinks or feels — not necessarily true.",
+    },
   ],
   concepts: [
     {
       id: "mla2-u1-articles-facts",
       title: "Articles: facts, details and opinions",
-      skill: "Read a short article and distinguish facts from opinions and main idea from details.",
+      skill:
+        "Read a short article and distinguish facts from opinions and main idea from details.",
       lesson: {
         sections: [
           {
@@ -39,12 +53,20 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Article structure", statement: "Headline → opening (main news) → detail paragraphs" },
-          { name: "Opinion signals", statement: "think, believe, best, worst, should, amazing, terrible" },
+          {
+            name: "Article structure",
+            statement: "Headline → opening (main news) → detail paragraphs",
+          },
+          {
+            name: "Opinion signals",
+            statement: "think, believe, best, worst, should, amazing, terrible",
+          },
         ],
         workedExample: {
-          problem: "Article sentence: 'The concert was the best I have ever heard.' Fact or opinion?",
-          solution: "Opinion — 'the best I have ever heard' expresses a personal judgement, not a checkable fact.",
+          problem:
+            "Article sentence: 'The concert was the best I have ever heard.' Fact or opinion?",
+          solution:
+            "Opinion — 'the best I have ever heard' expresses a personal judgement, not a checkable fact.",
         },
       },
       questions: [
@@ -65,13 +87,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Opinion", statement: "A personal judgement that cannot be proved true or false." },
+              {
+                kind: "definition",
+                name: "Opinion",
+                statement:
+                  "A personal judgement that cannot be proved true or false.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'absolutely brilliant' is a judgement; the others are checkable facts.", working: "the match was absolutely brilliant", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'absolutely brilliant' is a judgement; the others are checkable facts.",
+                working: "the match was absolutely brilliant",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** The match was absolutely brilliant.",
-            commonErrors: ["Choosing a fact with a number — numbers do not make opinions."],
+            commonErrors: [
+              "Choosing a fact with a number — numbers do not make opinions.",
+            ],
             examinerNote: "B1 for (c).",
           },
         },
@@ -89,15 +124,39 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article comprehension", statement: "Details (who/what/when) are located in specific sentences; names are key evidence." },
+              {
+                kind: "skill",
+                name: "Article comprehension",
+                statement:
+                  "Details (who/what/when) are located in specific sentences; names are key evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — won the city robot competition.", working: "the city robot competition", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — '4 minutes and 20 seconds'.", working: "4 minutes 20 seconds", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — head teacher Mrs Lane.", working: "Mrs Lane / the head teacher", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — won the city robot competition.",
+                working: "the city robot competition",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — '4 minutes and 20 seconds'.",
+                working: "4 minutes 20 seconds",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — head teacher Mrs Lane.",
+                working: "Mrs Lane / the head teacher",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "The city robot competition; 4 minutes 20 seconds; head teacher Mrs Lane.",
-            commonErrors: ["Saying 'three months' — that is how long they worked, not the robot's time."],
+            finalAnswer:
+              "The city robot competition; 4 minutes 20 seconds; head teacher Mrs Lane.",
+            commonErrors: [
+              "Saying 'three months' — that is how long they worked, not the robot's time.",
+            ],
             examinerNote: "Each detail worth 1 mark.",
           },
         },
@@ -115,16 +174,44 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Fact vs opinion", statement: "Facts are checkable; opinions contain judgement words like 'best'." },
+              {
+                kind: "definition",
+                name: "Fact vs opinion",
+                statement:
+                  "Facts are checkable; opinions contain judgement words like 'best'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — fact: 'The park has a lake, a playground and a football field' — checkable.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains fact = can be verified.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — opinion: 'This is the best park in our town' — judgement word 'best'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains opinion = personal judgement, not provable.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — fact: 'The park has a lake, a playground and a football field' — checkable.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains fact = can be verified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — opinion: 'This is the best park in our town' — judgement word 'best'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains opinion = personal judgement, not provable.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Fact: the park has a lake/playground/field (checkable). Opinion: 'the best park in our town' (judgement).",
-            commonErrors: ["Labeling without explaining why it is fact/opinion."],
+            finalAnswer:
+              "Fact: the park has a lake/playground/field (checkable). Opinion: 'the best park in our town' (judgement).",
+            commonErrors: [
+              "Labeling without explaining why it is fact/opinion.",
+            ],
             examinerNote: "Both label AND explanation required.",
           },
         },
@@ -140,28 +227,103 @@ export const lesson12: Lesson = {
           },
           stem: "Read the article and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the main idea of the article? One sentence.", marks: 2 },
-            { label: "b", prompt: "Give two details: how many students cycle now, and what the school built.", marks: 2 },
-            { label: "c", prompt: "Find one problem mentioned and one solution being discussed.", marks: 2 },
-            { label: "d", prompt: "Do you think more students should cycle to school? Write two sentences giving your opinion and a reason.", marks: 2 },
+            {
+              label: "a",
+              prompt: "What is the main idea of the article? One sentence.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Give two details: how many students cycle now, and what the school built.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Find one problem mentioned and one solution being discussed.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Do you think more students should cycle to school? Write two sentences giving your opinion and a reason.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading for main idea, detail and opinion", statement: "Main idea summarises; details support; opinion needs a reason." },
+              {
+                kind: "skill",
+                name: "Reading for main idea, detail and opinion",
+                statement:
+                  "Main idea summarises; details support; opinion needs a reason.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — main idea: more students are cycling to school / a trend with benefits and problems.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion D: Writing — expressed in one complete sentence.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — 120 students; new bike racks behind the gym.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — both details correct.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — problem: busy roads/safety worries; solution: 'bike bus' with teacher.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — both problem and solution identified.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — clear opinion with a supporting reason.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — two correct sentences with accurate grammar.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — main idea: more students are cycling to school / a trend with benefits and problems.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — expressed in one complete sentence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 120 students; new bike racks behind the gym.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — both details correct.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — problem: busy roads/safety worries; solution: 'bike bus' with teacher.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — both problem and solution identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — clear opinion with a supporting reason.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — two correct sentences with accurate grammar.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) More students are cycling to school. (b) 120 students; new bike racks (c) busy roads/safety → bike bus (d) reasoned opinion.",
-            commonErrors: ["Giving a detail as the main idea.", "Opinion with no reason."],
+            finalAnswer:
+              "(a) More students are cycling to school. (b) 120 students; new bike racks (c) busy roads/safety → bike bus (d) reasoned opinion.",
+            commonErrors: [
+              "Giving a detail as the main idea.",
+              "Opinion with no reason.",
+            ],
             examinerNote: "(d) must include both opinion AND reason.",
           },
         },
@@ -182,13 +344,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Inverted pyramid", statement: "Journalists put the most important information first in an article." },
+              {
+                kind: "convention",
+                name: "Inverted pyramid",
+                statement:
+                  "Journalists put the most important information first in an article.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — headline and opening paragraph give the main news.", working: "headline + first paragraph", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — headline and opening paragraph give the main news.",
+                working: "headline + first paragraph",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** In the headline and first paragraph",
-            commonErrors: ["Thinking important details only appear at the end."],
+            commonErrors: [
+              "Thinking important details only appear at the end.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -209,10 +384,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Fact", statement: "A fact can be checked and proved true or false." },
+              {
+                kind: "definition",
+                name: "Fact",
+                statement: "A fact can be checked and proved true or false.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — opening time can be checked; 'worst' is a judgement.", working: "opens at nine o'clock", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — opening time can be checked; 'worst' is a judgement.",
+                working: "opens at nine o'clock",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** The library opens at nine o'clock.",
             commonErrors: ["Choosing a sentence with strong feeling words."],
@@ -236,13 +421,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Opinion signals", statement: "Words like think, believe, best, should signal personal judgement." },
+              {
+                kind: "definition",
+                name: "Opinion signals",
+                statement:
+                  "Words like think, believe, best, should signal personal judgement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'believe' expresses what someone thinks, not a checkable fact.", working: "believe", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'believe' expresses what someone thinks, not a checkable fact.",
+                working: "believe",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** believe",
-            commonErrors: ["Choosing a past-tense verb — tense does not make an opinion."],
+            commonErrors: [
+              "Choosing a past-tense verb — tense does not make an opinion.",
+            ],
             examinerNote: "B1 for (c).",
           },
         },
@@ -260,15 +458,37 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article comprehension", statement: "Details such as dates, names and durations are located in specific sentences." },
+              {
+                kind: "skill",
+                name: "Article comprehension",
+                statement:
+                  "Details such as dates, names and durations are located in specific sentences.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'opened on Saturday'.", working: "Saturday", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'The mayor, Ms Ford'.", working: "Ms Ford / the mayor", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'took eight months'.", working: "eight months", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'opened on Saturday'.",
+                working: "Saturday",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'The mayor, Ms Ford'.",
+                working: "Ms Ford / the mayor",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'took eight months'.",
+                working: "eight months",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Saturday; Ms Ford (the mayor); eight months.",
-            commonErrors: ["Saying 'eleven o'clock' was the opening date — that is the ribbon-cutting time."],
+            commonErrors: [
+              "Saying 'eleven o'clock' was the opening date — that is the ribbon-cutting time.",
+            ],
             examinerNote: "Each detail worth 1 mark.",
           },
         },
@@ -292,14 +512,32 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in articles", statement: "Figures in an article are key details to locate and report accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in articles",
+                statement:
+                  "Figures in an article are key details to locate and report accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'About 150 tickets were sold'.", working: "150", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'ran twice'.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'About 150 tickets were sold'.",
+                working: "150",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'ran twice'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 150 (b) 2",
-            commonErrors: ["Answering 5 and 7 for the times — the question asks for counts, not times."],
+            commonErrors: [
+              "Answering 5 and 7 for the times — the question asks for counts, not times.",
+            ],
             examinerNote: "Accept 150 and 2.",
           },
         },
@@ -317,16 +555,45 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Fact vs opinion", statement: "Facts are checkable; opinions contain judgement or personal views." },
+              {
+                kind: "definition",
+                name: "Fact vs opinion",
+                statement:
+                  "Facts are checkable; opinions contain judgement or personal views.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — fact: 'returned to Milltown on Sunday' / 'forty stalls' — checkable.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains fact = verifiable detail.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — opinion: 'the heart of our town' — personal judgement by a trader.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains opinion = a view someone holds, not provable.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — fact: 'returned to Milltown on Sunday' / 'forty stalls' — checkable.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains fact = verifiable detail.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — opinion: 'the heart of our town' — personal judgement by a trader.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains opinion = a view someone holds, not provable.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Fact: market returned Sunday / forty stalls (checkable). Opinion: 'the heart of our town' (judgement).",
-            commonErrors: ["Labeling without explanation.", "Choosing 'the council hopes' as an opinion — it is a reported plan."],
+            finalAnswer:
+              "Fact: market returned Sunday / forty stalls (checkable). Opinion: 'the heart of our town' (judgement).",
+            commonErrors: [
+              "Labeling without explanation.",
+              "Choosing 'the council hopes' as an opinion — it is a reported plan.",
+            ],
             examinerNote: "Both label AND explanation required.",
           },
         },
@@ -344,24 +611,76 @@ export const lesson12: Lesson = {
           parts: [
             { label: "a", prompt: "When did Book Week happen?", marks: 1 },
             { label: "b", prompt: "What did every class do?", marks: 1 },
-            { label: "c", prompt: "How many pages did the reading-challenge winner read?", marks: 1 },
-            { label: "d", prompt: "Find one fact and one opinion in the article and explain the difference.", marks: 3 },
+            {
+              label: "c",
+              prompt: "How many pages did the reading-challenge winner read?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Find one fact and one opinion in the article and explain the difference.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article comprehension + evaluation", statement: "Locate details, then distinguish checkable facts from judgements." },
+              {
+                kind: "skill",
+                name: "Article comprehension + evaluation",
+                statement:
+                  "Locate details, then distinguish checkable facts from judgements.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'last week'.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'chose a favourite story and made a book character costume'.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'read 2,000 pages'.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — identifies a correct fact (e.g. parents came Thursday).", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — identifies a correct opinion ('best event of the year').", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — explains the fact/opinion distinction.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'last week'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'chose a favourite story and made a book character costume'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'read 2,000 pages'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — identifies a correct fact (e.g. parents came Thursday).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — identifies a correct opinion ('best event of the year').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — explains the fact/opinion distinction.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(a) last week (b) chose a favourite story and made a costume (c) 2,000 pages (d) correct fact + opinion with explanation.",
-            commonErrors: ["Saying Book Week is 'the best event' as a fact.", "Missing the costume detail."],
+            finalAnswer:
+              "(a) last week (b) chose a favourite story and made a costume (c) 2,000 pages (d) correct fact + opinion with explanation.",
+            commonErrors: [
+              "Saying Book Week is 'the best event' as a fact.",
+              "Missing the costume detail.",
+            ],
             examinerNote: "(d) needs both a fact and an opinion with reasons.",
           },
         },
@@ -382,10 +701,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Headline", statement: "The headline tells the topic of an article in a few words." },
+              {
+                kind: "definition",
+                name: "Headline",
+                statement:
+                  "The headline tells the topic of an article in a few words.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the headline names the topic before you read.", working: "the topic", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the headline names the topic before you read.",
+                working: "the topic",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** To tell you the topic of the article",
             commonErrors: ["Thinking a headline must be a question."],
@@ -412,14 +742,33 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in articles", statement: "Dates, durations and times are key details to locate in articles." },
+              {
+                kind: "skill",
+                name: "Numbers in articles",
+                statement:
+                  "Dates, durations and times are key details to locate in articles.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'three days'.", working: "3", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'closes at seven thirty' → hour 19 (7 p.m.).", working: "19", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'three days'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'closes at seven thirty' → hour 19 (7 p.m.).",
+                working: "19",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 3 (b) 19",
-            commonErrors: ["Answering 7 for (b) — 7.30 p.m. is hour 19 in 24-hour time.", "Counting the three days wrong."],
+            commonErrors: [
+              "Answering 7 for (b) — 7.30 p.m. is hour 19 in 24-hour time.",
+              "Counting the three days wrong.",
+            ],
             examinerNote: "Accept 3 and 19 (or 7 with explanation).",
           },
         },
@@ -440,13 +789,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea vs detail", statement: "Details are specific facts that support the main idea." },
+              {
+                kind: "skill",
+                name: "Main idea vs detail",
+                statement:
+                  "Details are specific facts that support the main idea.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the start time is a specific detail supporting the event.", working: "started at eight", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the start time is a specific detail supporting the event.",
+                working: "started at eight",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** It started at eight",
-            commonErrors: ["Choosing 'on Saturday' — that is closer to the main news."],
+            commonErrors: [
+              "Choosing 'on Saturday' — that is closer to the main news.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -463,19 +825,28 @@ export const lesson12: Lesson = {
           stem: "How many winners were there in the spelling bee? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 2 },
-            ],
+            parts: [{ label: "a", answer: 2 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in articles", statement: "Counts and quantities are key details in articles." },
+              {
+                kind: "skill",
+                name: "Numbers in articles",
+                statement: "Counts and quantities are key details in articles.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'had two winners'.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'had two winners'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Answering 4 and 6 — those are the school years of the winners."],
+            commonErrors: [
+              "Answering 4 and 6 — those are the school years of the winners.",
+            ],
             examinerNote: "Accept 2 only.",
           },
         },
@@ -491,29 +862,104 @@ export const lesson12: Lesson = {
           },
           stem: "Read the article and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What did the students plant, and how many?", marks: 1 },
-            { label: "b", prompt: "Give two benefits of the trees mentioned in the article.", marks: 2 },
-            { label: "c", prompt: "Find one fact and one opinion, and explain the difference.", marks: 2 },
-            { label: "d", prompt: "Write a headline (up to 8 words) for this article.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What did the students plant, and how many?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Give two benefits of the trees mentioned in the article.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Find one fact and one opinion, and explain the difference.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a headline (up to 8 words) for this article.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article comprehension and headline writing", statement: "Summarise main news accurately; headlines are short and capture the topic." },
+              {
+                kind: "skill",
+                name: "Article comprehension and headline writing",
+                statement:
+                  "Summarise main news accurately; headlines are short and capture the topic.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'planted fifty trees'.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'greener' / 'gives birds a home' — both benefits.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — two distinct benefits given.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — identifies fact (e.g. fifty trees, Monday) and opinion ('best day of the year').", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — explains fact vs opinion correctly.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — headline captures the main news (tree planting).", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — headline is 8 words or fewer.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — headline uses capital letters and no full stop.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'planted fifty trees'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'greener' / 'gives birds a home' — both benefits.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — two distinct benefits given.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — identifies fact (e.g. fifty trees, Monday) and opinion ('best day of the year').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — explains fact vs opinion correctly.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — headline captures the main news (tree planting).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — headline is 8 words or fewer.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — headline uses capital letters and no full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) fifty trees (b) greener field, home for birds (c) fact + opinion explained (d) accurate short headline.",
-            commonErrors: ["Headline that is a full sentence with a full stop.", "Benefits invented rather than from the text."],
-            examinerNote: "Headline conventions: short, no full stop, captures topic.",
+            finalAnswer:
+              "(a) fifty trees (b) greener field, home for birds (c) fact + opinion explained (d) accurate short headline.",
+            commonErrors: [
+              "Headline that is a full sentence with a full stop.",
+              "Benefits invented rather than from the text.",
+            ],
+            examinerNote:
+              "Headline conventions: short, no full stop, captures topic.",
           },
         },
       ],
@@ -521,7 +967,8 @@ export const lesson12: Lesson = {
     {
       id: "mla2-u1-stories-extended",
       title: "Reading longer stories and identifying feelings",
-      skill: "Follow a longer story, track characters and events, and understand how characters feel.",
+      skill:
+        "Follow a longer story, track characters and events, and understand how characters feel.",
       lesson: {
         sections: [
           {
@@ -538,12 +985,20 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Story shape", statement: "Beginning (who/where) → problem/adventure → ending" },
-          { name: "Feeling clues", statement: "Direct words (excited) + actions (jumped up and down)" },
+          {
+            name: "Story shape",
+            statement: "Beginning (who/where) → problem/adventure → ending",
+          },
+          {
+            name: "Feeling clues",
+            statement: "Direct words (excited) + actions (jumped up and down)",
+          },
         ],
         workedExample: {
-          problem: "Story: 'Tom was late for school. He ran all the way but still missed the bus. He felt very sad.' How did Tom feel and how do you know?",
-          solution: "Sad — stated directly ('felt very sad') and shown by missing the bus.",
+          problem:
+            "Story: 'Tom was late for school. He ran all the way but still missed the bus. He felt very sad.' How did Tom feel and how do you know?",
+          solution:
+            "Sad — stated directly ('felt very sad') and shown by missing the bus.",
         },
       },
       questions: [
@@ -564,13 +1019,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Story structure", statement: "Stories have a beginning, middle and end." },
+              {
+                kind: "convention",
+                name: "Story structure",
+                statement: "Stories have a beginning, middle and end.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the three parts are beginning/middle/end.", working: "beginning, middle, end", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the three parts are beginning/middle/end.",
+                working: "beginning, middle, end",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Beginning, middle, end",
-            commonErrors: ["Choosing 'problem, solution, moral' — that is a different structure."],
+            commonErrors: [
+              "Choosing 'problem, solution, moral' — that is a different structure.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -588,15 +1055,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Feeling identification", statement: "Feelings are stated directly ('worried') or shown through actions ('jumped and shouted')." },
+              {
+                kind: "skill",
+                name: "Feeling identification",
+                statement:
+                  "Feelings are stated directly ('worried') or shown through actions ('jumped and shouted').",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'worried' after the other team scored twice.", working: "worried", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'jumped and shouted with joy' = happy/excited at the end.", working: "happy / excited / joyful", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — both feelings linked to the correct moments.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'worried' after the other team scored twice.",
+                working: "worried",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'jumped and shouted with joy' = happy/excited at the end.",
+                working: "happy / excited / joyful",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — both feelings linked to the correct moments.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Worried (when losing 0-2); happy/excited (after the winning goal).",
-            commonErrors: ["Missing that 'with joy' means happiness.", "Saying he was 'angry' — the text shows worry then joy."],
+            finalAnswer:
+              "Worried (when losing 0-2); happy/excited (after the winning goal).",
+            commonErrors: [
+              "Missing that 'with joy' means happiness.",
+              "Saying he was 'angry' — the text shows worry then joy.",
+            ],
             examinerNote: "Feelings must match the story moments.",
           },
         },
@@ -614,16 +1107,44 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Emotional arc", statement: "Feelings change as events change: disappointed → happy with the new plan." },
+              {
+                kind: "skill",
+                name: "Emotional arc",
+                statement:
+                  "Feelings change as events change: disappointed → happy with the new plan.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — starts disappointed: rain ruined the picnic.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — then he has an idea and the day becomes fun.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — ends happy: 'even better than a picnic'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation is clear and organised.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — starts disappointed: rain ruined the picnic.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — then he has an idea and the day becomes fun.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — ends happy: 'even better than a picnic'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation is clear and organised.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Disappointed at first (rain ruined picnic), then happy when the indoor plan works out even better.",
-            commonErrors: ["Saying he stayed sad — the ending changes his feelings."],
+            finalAnswer:
+              "Disappointed at first (rain ruined picnic), then happy when the indoor plan works out even better.",
+            commonErrors: [
+              "Saying he stayed sad — the ending changes his feelings.",
+            ],
             examinerNote: "Must show the change, not just one feeling.",
           },
         },
@@ -639,29 +1160,105 @@ export const lesson12: Lesson = {
           },
           stem: "Read the story and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the main event of the story?", marks: 1 },
-            { label: "b", prompt: "How did Nina feel when she heard the whispering? How do you know?", marks: 2 },
-            { label: "c", prompt: "Why did Nina 'pretend not to hear'?", marks: 2 },
-            { label: "d", prompt: "Write a short summary of the story in 3 sentences using 'First', 'Then', 'At the end'.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What is the main event of the story?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "How did Nina feel when she heard the whispering? How do you know?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Why did Nina 'pretend not to hear'?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a short summary of the story in 3 sentences using 'First', 'Then', 'At the end'.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story comprehension and summary", statement: "Summaries keep main events in order with sequence markers." },
+              {
+                kind: "skill",
+                name: "Story comprehension and summary",
+                statement:
+                  "Summaries keep main events in order with sequence markers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — friends organise a surprise birthday party.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — she probably felt curious/suspicious but wanted to keep the secret.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'pretended not to hear' shows she understood but stayed quiet.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — to keep the surprise a secret for the party.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — linked to the friends' surprise plan.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — three sentences cover main events in order.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — sequence markers First/Then/At the end used.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — accurate past tense and punctuation.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — friends organise a surprise birthday party.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — she probably felt curious/suspicious but wanted to keep the secret.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'pretended not to hear' shows she understood but stayed quiet.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — to keep the surprise a secret for the party.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — linked to the friends' surprise plan.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — three sentences cover main events in order.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — sequence markers First/Then/At the end used.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — accurate past tense and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) surprise birthday party (b) curious but kept secret (c) to keep the surprise secret (d) ordered 3-sentence summary.",
-            commonErrors: ["Summary includes too many small details.", "Missing the 'pretend' motive."],
-            examinerNote: "(b) accepts curious/suspicious/happy — must cite 'pretended not to hear'.",
+            finalAnswer:
+              "(a) surprise birthday party (b) curious but kept secret (c) to keep the surprise secret (d) ordered 3-sentence summary.",
+            commonErrors: [
+              "Summary includes too many small details.",
+              "Missing the 'pretend' motive.",
+            ],
+            examinerNote:
+              "(b) accepts curious/suspicious/happy — must cite 'pretended not to hear'.",
           },
         },
         {
@@ -681,10 +1278,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Story structure", statement: "The middle of a story contains the problem or main events." },
+              {
+                kind: "convention",
+                name: "Story structure",
+                statement:
+                  "The middle of a story contains the problem or main events.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the middle develops the problem/adventure.", working: "problem or adventure", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the middle develops the problem/adventure.",
+                working: "problem or adventure",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** The problem or adventure",
             commonErrors: ["Thinking the middle only repeats the beginning."],
@@ -708,13 +1316,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Feeling words", statement: "Feeling words name emotions directly: delighted, scared, proud." },
+              {
+                kind: "definition",
+                name: "Feeling words",
+                statement:
+                  "Feeling words name emotions directly: delighted, scared, proud.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'delighted' is the direct feeling word.", working: "delighted", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'delighted' is the direct feeling word.",
+                working: "delighted",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** delighted",
-            commonErrors: ["Choosing 'saw' — that is an action, not a feeling."],
+            commonErrors: [
+              "Choosing 'saw' — that is an action, not a feeling.",
+            ],
             examinerNote: "B1 for (a).",
           },
         },
@@ -735,10 +1356,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Feelings through action", statement: "Actions like clenched fists and shouting show anger without naming it." },
+              {
+                kind: "skill",
+                name: "Feelings through action",
+                statement:
+                  "Actions like clenched fists and shouting show anger without naming it.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — clenched fists + shouting = anger.", working: "angry", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — clenched fists + shouting = anger.",
+                working: "angry",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Angry",
             commonErrors: ["Guessing 'happy' — the actions are aggressive."],
@@ -759,12 +1391,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story comprehension", statement: "Events and feelings are tracked through the story's sequence." },
+              {
+                kind: "skill",
+                name: "Story comprehension",
+                statement:
+                  "Events and feelings are tracked through the story's sequence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Buddy ran out of the garden gate and did not return.", working: "ran away / got lost", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'felt very worried' / shaking hands.", working: "worried", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'so relieved' at the end.", working: "relieved", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Buddy ran out of the garden gate and did not return.",
+                working: "ran away / got lost",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'felt very worried' / shaking hands.",
+                working: "worried",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'so relieved' at the end.",
+                working: "relieved",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Buddy ran away; worried; relieved.",
             commonErrors: ["Missing the feeling change at the end."],
@@ -791,14 +1445,31 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in stories", statement: "Quantities in a story are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in stories",
+                statement:
+                  "Quantities in a story are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'Five friends'.", working: "5", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'watched two films'.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'Five friends'.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'watched two films'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 5 (b) 2",
-            commonErrors: ["Confusing 'midnight' (a time) with the counts asked."],
+            commonErrors: [
+              "Confusing 'midnight' (a time) with the counts asked.",
+            ],
             examinerNote: "Accept 5 and 2.",
           },
         },
@@ -816,16 +1487,44 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Emotional arc", statement: "Feelings change as events change; track the shift from upset to happy." },
+              {
+                kind: "skill",
+                name: "Emotional arc",
+                statement:
+                  "Feelings change as events change; track the shift from upset to happy.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — starts angry and disappointed when the kite is lost.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — sister's suggestion leads to building a new kite.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — ends happy: 'smiled', new kite flies higher.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation is clear and organised.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — starts angry and disappointed when the kite is lost.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — sister's suggestion leads to building a new kite.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — ends happy: 'smiled', new kite flies higher.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation is clear and organised.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Angry/disappointed at first, then happy when the new kite flies even higher.",
-            commonErrors: ["Saying he stayed angry — the ending changes his feelings."],
+            finalAnswer:
+              "Angry/disappointed at first, then happy when the new kite flies even higher.",
+            commonErrors: [
+              "Saying he stayed angry — the ending changes his feelings.",
+            ],
             examinerNote: "Must show the change, not just one feeling.",
           },
         },
@@ -841,26 +1540,78 @@ export const lesson12: Lesson = {
           },
           stem: "Read the story and complete the tasks.",
           parts: [
-            { label: "a", prompt: "How old was Amina on her first day?", marks: 1 },
-            { label: "b", prompt: "How did Amina feel at the beginning, and how do you know?", marks: 2 },
+            {
+              label: "a",
+              prompt: "How old was Amina on her first day?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "How did Amina feel at the beginning, and how do you know?",
+              marks: 2,
+            },
             { label: "c", prompt: "What helped Amina feel better?", marks: 2 },
             { label: "d", prompt: "How does the story end?", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story comprehension", statement: "Track details, feelings shown through actions, and the ending." },
+              {
+                kind: "skill",
+                name: "Story comprehension",
+                statement:
+                  "Track details, feelings shown through actions, and the ending.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'five years old'.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — nervous; 'clutched her mother's hand tightly'.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — feeling shown through action, not just named.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — teacher smiled, showed reading corner, made two friends.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'felt much happier' by lunchtime.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — she could not wait for the next day.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'five years old'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — nervous; 'clutched her mother's hand tightly'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — feeling shown through action, not just named.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — teacher smiled, showed reading corner, made two friends.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'felt much happier' by lunchtime.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — she could not wait for the next day.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(a) five (b) nervous — clutching mother's hand (c) friendly teacher and new friends (d) happy, looking forward to next day.",
-            commonErrors: ["Saying she was 'scared of school' — the text shows nervousness, not fear."],
+            finalAnswer:
+              "(a) five (b) nervous — clutching mother's hand (c) friendly teacher and new friends (d) happy, looking forward to next day.",
+            commonErrors: [
+              "Saying she was 'scared of school' — the text shows nervousness, not fear.",
+            ],
             examinerNote: "(b) needs both feeling and evidence.",
           },
         },
@@ -872,7 +1623,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A short version keeping only the main events, in order" },
+              {
+                id: "a",
+                text: "A short version keeping only the main events, in order",
+              },
               { id: "b", text: "A retelling of every small detail" },
               { id: "c", text: "A list of new words" },
               { id: "d", text: "The story copied word for word" },
@@ -881,12 +1635,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Summary", statement: "A summary keeps who, main events and ending — but skips small details." },
+              {
+                kind: "definition",
+                name: "Summary",
+                statement:
+                  "A summary keeps who, main events and ending — but skips small details.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — a summary is short but complete.", working: "main events in order", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — a summary is short but complete.",
+                working: "main events in order",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** A short version keeping only the main events, in order",
+            finalAnswer:
+              "**(a)** A short version keeping only the main events, in order",
             commonErrors: ["Thinking a summary must include every detail."],
             examinerNote: "B1 for (b).",
           },
@@ -911,14 +1677,31 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in stories", statement: "Quantities in a story are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in stories",
+                statement:
+                  "Quantities in a story are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'Three parents'.", working: "3", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'raised £300'.", working: "300", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'Three parents'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'raised £300'.",
+                working: "300",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 3 (b) 300",
-            commonErrors: ["Confusing the three stalls with the number of parents."],
+            commonErrors: [
+              "Confusing the three stalls with the number of parents.",
+            ],
             examinerNote: "Accept 3 and 300.",
           },
         },
@@ -939,13 +1722,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Story tense", statement: "Stories about finished events usually use the past simple." },
+              {
+                kind: "convention",
+                name: "Story tense",
+                statement:
+                  "Stories about finished events usually use the past simple.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — narrated events use past forms: 'went', 'played', 'was'.", working: "past simple", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — narrated events use past forms: 'went', 'played', 'was'.",
+                working: "past simple",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Past simple",
-            commonErrors: ["Choosing present — stories narrate what already happened."],
+            commonErrors: [
+              "Choosing present — stories narrate what already happened.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -962,16 +1758,25 @@ export const lesson12: Lesson = {
           stem: "How many children went camping? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 3 },
-            ],
+            parts: [{ label: "a", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in stories", statement: "Quantities in a story are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in stories",
+                statement:
+                  "Quantities in a story are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Mia + two brothers = three children.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Mia + two brothers = three children.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Answering 2 — forgetting Mia herself."],
@@ -984,28 +1789,97 @@ export const lesson12: Lesson = {
           totalMarks: 8,
           stem: "Write a very short story (4-5 sentences) about a small problem and how it is solved.",
           parts: [
-            { label: "a", prompt: "Write the beginning: who and where.", marks: 2 },
-            { label: "b", prompt: "Write the middle: the problem, and the end: how it is solved.", marks: 3 },
-            { label: "c", prompt: "Check: past tense throughout, one feeling word or action showing emotion, capitals and full stops.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write the beginning: who and where.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write the middle: the problem, and the end: how it is solved.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check: past tense throughout, one feeling word or action showing emotion, capitals and full stops.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Story writing", statement: "Beginning + problem + solution in past simple, with a feeling clue." },
+              {
+                kind: "convention",
+                name: "Story writing",
+                statement:
+                  "Beginning + problem + solution in past simple, with a feeling clue.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — clear who/where opening.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct past simple forms.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — a real problem is introduced.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — a believable solution follows.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — sequence of events is logical.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — consistent past tense.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — a feeling is shown or named.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion D: Writing — capitals and full stops correct.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — clear who/where opening.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — correct past simple forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — a real problem is introduced.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — a believable solution follows.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — sequence of events is logical.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — consistent past tense.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — a feeling is shown or named.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — capitals and full stops correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "4-5 sentence story: who/where → problem → solution, in past simple with a feeling clue.",
-            commonErrors: ["No clear problem or solution.", "Mixing present and past tense."],
-            examinerNote: "Story shape must be complete: beginning, problem, ending.",
+            finalAnswer:
+              "4-5 sentence story: who/where → problem → solution, in past simple with a feeling clue.",
+            commonErrors: [
+              "No clear problem or solution.",
+              "Mixing present and past tense.",
+            ],
+            examinerNote:
+              "Story shape must be complete: beginning, problem, ending.",
           },
         },
       ],

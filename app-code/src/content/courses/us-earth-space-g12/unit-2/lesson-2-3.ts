@@ -35,8 +35,10 @@ export const lesson23: Lesson = {
           { name: "Remote sensing", statement: "Orbital data." },
         ],
         workedExample: {
-          problem: "Name two everyday technologies that depend on space satellites.",
-          solution: "GPS navigation and weather forecasting — both rely on satellite data.",
+          problem:
+            "Name two everyday technologies that depend on space satellites.",
+          solution:
+            "GPS navigation and weather forecasting — both rely on satellite data.",
         },
       },
       questions: [
@@ -46,47 +48,46 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "The first artificial satellite was ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Apollo 11"
-                    },
-                    {
-                              "id": "b",
-                              "text": "Sputnik"
-                    },
-                    {
-                              "id": "c",
-                              "text": "Hubble"
-                    },
-                    {
-                              "id": "d",
-                              "text": "Voyager"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Apollo 11",
+              },
+              {
+                id: "b",
+                text: "Sputnik",
+              },
+              {
+                id: "c",
+                text: "Hubble",
+              },
+              {
+                id: "d",
+                text: "Voyager",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Sputnik",
-                              "statement": "First satellite, 1957."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Sputnik was the first artificial satellite, launched by the USSR in 1957.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** Sputnik",
-          "commonErrors": [
-                    "Choosing a crewed mission."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Sputnik",
+                statement: "First satellite, 1957.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Sputnik was the first artificial satellite, launched by the USSR in 1957.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Sputnik",
+            commonErrors: ["Choosing a crewed mission."],
+          },
         },
         {
           id: "ess12-u2-space-exploration-q2",
@@ -94,47 +95,46 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "Which is a benefit of satellite remote sensing?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only entertainment"
-                    },
-                    {
-                              "id": "b",
-                              "text": "weather forecasting and Earth monitoring"
-                    },
-                    {
-                              "id": "c",
-                              "text": "space tourism"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nothing useful"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only entertainment",
+              },
+              {
+                id: "b",
+                text: "weather forecasting and Earth monitoring",
+              },
+              {
+                id: "c",
+                text: "space tourism",
+              },
+              {
+                id: "d",
+                text: "nothing useful",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Remote sensing",
-                              "statement": "Orbital Earth observation."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Satellites provide weather data, climate monitoring, disaster tracking and resource mapping.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** weather forecasting and Earth monitoring",
-          "commonErrors": [
-                    "Underestimating satellite value."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Remote sensing",
+                statement: "Orbital Earth observation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Satellites provide weather data, climate monitoring, disaster tracking and resource mapping.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** weather forecasting and Earth monitoring",
+            commonErrors: ["Underestimating satellite value."],
+          },
         },
         {
           id: "ess12-u2-space-exploration-q3",
@@ -142,34 +142,32 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "Space exploration eras: satellites, crewed missions, stations, probes — how many types?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Types",
-                              "answer": 4
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Types",
+                answer: 4,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Count",
-                              "statement": "Count mission types."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "4 types.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$4$",
-          "commonErrors": [
-                    "Missing probes."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Count",
+                statement: "Count mission types.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4 types.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$4$",
+            commonErrors: ["Missing probes."],
+          },
         },
         {
           id: "ess12-u2-space-exploration-q4",
@@ -177,38 +175,37 @@ export const lesson23: Lesson = {
           totalMarks: 2,
           stem: "Explain two ways space exploration has contributed to science or technology beyond space itself.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Contributions",
-                              "statement": "Spinoff benefits."
-                    },
-                    {
-                              "kind": "technique",
-                              "name": "Examples",
-                              "statement": "Real applications."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Example 1: Satellite weather forecasting saves lives and enables agriculture. Example 2: Space research advanced materials (memory foam, insulated clothing) and medical imaging (CT/MRI derived from space tech).",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Two valid contributions explained.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Weather forecasting + technology spinoffs.**",
-          "commonErrors": [
-                    "Listing space achievements only."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Contributions",
+                statement: "Spinoff benefits.",
+              },
+              {
+                kind: "technique",
+                name: "Examples",
+                statement: "Real applications.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Example 1: Satellite weather forecasting saves lives and enables agriculture. Example 2: Space research advanced materials (memory foam, insulated clothing) and medical imaging (CT/MRI derived from space tech).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Two valid contributions explained.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Weather forecasting + technology spinoffs.**",
+            commonErrors: ["Listing space achievements only."],
+          },
         },
       ],
     },

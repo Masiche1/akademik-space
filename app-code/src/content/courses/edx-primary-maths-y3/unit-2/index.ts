@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Multiplication, Division and Fractions",
   description:
     "All times tables to 12 × 12, division with remainders, unit and non-unit fractions of shapes and amounts, equivalent fractions, and fractions on a number line.",
-  lessons: [lesson21, lesson22, lesson23, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson21,
+    lesson22,
+    lesson23,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

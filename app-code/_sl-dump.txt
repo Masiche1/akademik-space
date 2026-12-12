@@ -1,0 +1,828 @@
+
+===== src/content/courses/ib-phys-sl-1/unit-1/index.ts =====
+-- CONCEPT physsl-u1
+
+===== src/content/courses/ib-phys-sl-1/unit-1/lesson-1-1.ts =====
+-- CONCEPT physsl-u1-lesson-1-1
+-- CONCEPT physsl-u1-suvat
+   SEC: Describing motion
+   SEC: The suvat equations
+   SEC: Strategy
+   WORKED: A car accelerates uniformly from 8 m/s to 20 m/s in 4.0 s. Find its acceleration and the distance travelled.
+   Q physsl-u1-suvat-q1 [mcq] A car accelerates uniformly from rest at $2.0$ m/s² for $5.0$ s. What is its final velocity?
+   Q physsl-u1-suvat-q2 [mcq] A train accelerates uniformly from rest at $0.50$ m/s² for $30$ s. What distance does it cover?
+   Q physsl-u1-suvat-q3 [mcq] A stone falls freely from rest through a vertical distance of $19.62$ m. Taking $g = 9.81$ N/kg, what is its s
+   Q physsl-u1-suvat-q4 [open] A car travels at a constant speed of $15$ m/s for $20$ s, then accelerates uniformly at $1.5$ m/s² for a furth
+   Q physsl-u1-suvat-q5 [mcq] A cyclist accelerates uniformly from rest at $1.5$ m/s² for $8.0$ s. What distance does the cyclist cover?
+   Q physsl-u1-suvat-q6 [numeric] A motorbike accelerates uniformly from $10$ m/s to $30$ m/s in $5.0$ s. Calculate the distance travelled.
+   Q physsl-u1-suvat-q7 [mcq] A car travelling at $25$ m/s brakes with a uniform deceleration of $5.0$ m/s². How long does it take the car t
+   Q physsl-u1-suvat-q8 [numeric] A stone is dropped from rest and falls through a vertical distance of $44.1$ m. Take $g = 9.81$ N/kg. Calculat
+   Q physsl-u1-suvat-q9 [mcq] A ball is thrown vertically upwards with an initial speed of $15$ m/s. What is its maximum height? Take $g = 9
+   Q physsl-u1-suvat-q10 [numeric] A train decelerates uniformly from $20$ m/s to $8.0$ m/s while covering a distance of $240$ m.
+   Q physsl-u1-suvat-q11 [numeric] A ball is thrown vertically upwards with a speed of $14$ m/s. Take the upwards direction as positive and $g = 
+   Q physsl-u1-suvat-q12 [numeric] An object moves with an initial velocity of $6.0$ m/s and a uniform acceleration of $3.0$ m/s² for $4.0$ s. Ca
+   Q physsl-u1-suvat-q13 [numeric] A runner accelerates uniformly from $2.0$ m/s to $10$ m/s while covering a distance of $20$ m. Calculate the a
+   Q physsl-u1-suvat-q14 [numeric] A car starts from rest and accelerates uniformly at $2.0$ m/s² for $10$ s. It then travels at a constant speed
+   Q physsl-u1-suvat-q15 [open] A ball is dropped from rest from the top of a cliff of height $45$ m. Take $g = 9.81$ N/kg and ignore air resi
+   Q physsl-u1-suvat-q16 [open] A ball is thrown vertically upwards at $18$ m/s from a balcony $10$ m above the ground. Take $g = 9.81$ N/kg a
+-- CONCEPT physsl-u1-graphs
+   SEC: Distance–time graphs
+   SEC: Velocity–time graphs
+   SEC: Free fall
+   WORKED: A ball is thrown vertically upwards at 12 m/s. Find its velocity after 2.0 s. Take $g = 9.81$ N/kg.
+   Q physsl-u1-graphs-q1 [mcq] On a velocity–time graph, what does the area under the graph represent?
+   Q physsl-u1-graphs-q2 [mcq] A stone is dropped from rest. What is its velocity after $3.0$ s? Take $g = 9.81$ N/kg.
+   Q physsl-u1-graphs-q3 [mcq] An object accelerates uniformly from rest to $16$ m/s in $8$ s, then continues at a constant $16$ m/s for a fu
+   Q physsl-u1-graphs-q4 [open] A ball is projected vertically upwards with an initial speed of $12$ m/s from the ground. Take $g = 9.81$ N/kg
+   Q physsl-u1-graphs-q5 [mcq] On a velocity–time graph, what does the gradient represent?
+   Q physsl-u1-graphs-q6 [mcq] A distance–time graph for an object moving in a straight line is a straight line sloping upwards. What does th
+   Q physsl-u1-graphs-q7 [mcq] Which feature of a velocity–time graph gives the displacement of an object?
+   Q physsl-u1-graphs-q8 [numeric] A cyclist rides at a steady speed of $6.0$ m/s for $15$ s. Calculate the distance travelled.
+   Q physsl-u1-graphs-q9 [numeric] The velocity of an object increases uniformly from $4.0$ m/s to $12$ m/s over $8.0$ s. Calculate the displacem
+   Q physsl-u1-graphs-q10 [numeric] A velocity increases uniformly from $5.0$ m/s to $15$ m/s in $10$ s. What is the displacement during this time
+   Q physsl-u1-graphs-q11 [mcq] A ball is thrown vertically upwards at $10$ m/s. Taking the upwards direction as positive and $g = 9.81$ N/kg,
+   Q physsl-u1-graphs-q12 [numeric] The velocity of an object increases uniformly from $0$ to $12$ m/s in $6.0$ s and then remains constant at $12
+   Q physsl-u1-graphs-q13 [numeric] A stone is thrown vertically upwards from the ground with a speed of $20$ m/s. Take $g = 9.81$ N/kg and ignore
+   Q physsl-u1-graphs-q14 [numeric] A ball is dropped from rest from a height of $20$ m above the ground. Take $g = 9.81$ N/kg and ignore air resi
+   Q physsl-u1-graphs-q15 [mcq] A velocity–time graph shows a horizontal line. What does this indicate about the object's motion?
+   Q physsl-u1-graphs-q16 [open] The velocity–time graph of an object moving in a straight line consists of two stages: the velocity increases 
+
+===== src/content/courses/ib-phys-sl-1/unit-1/lesson-1-2.ts =====
+-- CONCEPT physsl-u1-lesson-1-2
+-- CONCEPT physsl-u1-newton
+   SEC: Newton's three laws
+   SEC: Resultant force and weight
+   SEC: Free-body reasoning
+   WORKED: A 5.0 kg box is pushed along a frictionless floor with a resultant force of 20 N. Find its acceleration.
+   Q physsl-u1-newton-q1 [mcq] What is the SI unit of force?
+   Q physsl-u1-newton-q2 [mcq] A $4.0$ kg mass accelerates at $3.0$ m/s². What is the resultant force acting on it?
+   Q physsl-u1-newton-q3 [mcq] A book rests on a horizontal table. The table exerts an upward normal force of $20$ N on the book. What force 
+   Q physsl-u1-newton-q4 [open] A $60$ kg person stands on weighing scales in a lift. The lift cable pulls the lift upwards so that it acceler
+   Q physsl-u1-newton-q5 [mcq] What is the weight of a $2.0$ kg mass near the Earth's surface? Take $g = 9.81$ N/kg.
+   Q physsl-u1-newton-q6 [mcq] Two horizontal forces act on a body: $30$ N directed east and $40$ N directed west. What is the resultant forc
+   Q physsl-u1-newton-q7 [mcq] According to Newton's first law of motion, an object moving with constant velocity will...
+   Q physsl-u1-newton-q8 [numeric] A mass of $3.0$ kg rests on the Earth's surface where $g = 9.81$ N/kg. Calculate its weight.
+   Q physsl-u1-newton-q9 [numeric] A resultant force of $24$ N acts on a $6.0$ kg mass on a smooth horizontal surface. Calculate the acceleration
+   Q physsl-u1-newton-q10 [numeric] A horizontal force of $18$ N acts on a $3.0$ kg mass on a smooth horizontal surface. Calculate the acceleratio
+   Q physsl-u1-newton-q11 [numeric] A $5.0$ kg box rests on a smooth horizontal floor. A horizontal force of $30$ N is applied to the box.
+   Q physsl-u1-newton-q12 [numeric] A $2.0$ kg object on a smooth horizontal surface experiences a force of $12$ N directed to the right and a for
+   Q physsl-u1-newton-q13 [numeric] A $10$ kg crate on a smooth horizontal floor is pulled by a horizontal force of $60$ N.
+   Q physsl-u1-newton-q14 [numeric] A $70$ kg person stands on weighing scales inside a lift. The lift accelerates upwards at $2.0$ m/s². Take $g 
+   Q physsl-u1-newton-q15 [open] An $80$ kg person stands on weighing scales in a lift. Take $g = 9.81$ N/kg.
+   Q physsl-u1-newton-q16 [open] A $12$ kg object on a smooth horizontal surface experiences a force of $50$ N directed to the right and a forc
+-- CONCEPT physsl-u1-friction
+   SEC: Friction
+   SEC: Forces on an incline
+   SEC: Equilibrium
+   WORKED: A $2.0$ kg block slides at constant speed down a $30^\\circ$ incline with $\\mu = 0.20$. Find the friction force. Take $g = 9.81$ N/kg.
+   Q physsl-u1-friction-q1 [mcq] In which direction does the friction force act on a sliding block?
+   Q physsl-u1-friction-q2 [mcq] A $10$ kg box slides on a horizontal floor with coefficient of friction $\\mu = 0.30$. Take $g = 9.81$ N/kg. W
+   Q physsl-u1-friction-q3 [mcq] A $2.0$ kg block slides down a rough $30^\\circ$ incline. The coefficient of kinetic friction is $\\mu = 0.20$
+   Q physsl-u1-friction-q4 [open] A $5.0$ kg crate is pulled along a horizontal floor at constant speed by a horizontal force $P$. The coefficie
+   Q physsl-u1-friction-q5 [mcq] What does the coefficient of friction $\\mu$ between two surfaces in contact depend on?
+   Q physsl-u1-friction-q6 [mcq] A block rests on a rough incline at an angle $\\theta$ to the horizontal. What is the normal reaction force on
+   Q physsl-u1-friction-q7 [mcq] A crate is pulled along a rough horizontal floor at constant speed by a horizontal force $P$. What is the magn
+   Q physsl-u1-friction-q8 [numeric] A $4.0$ kg box slides on a rough horizontal floor where $\\mu = 0.25$. Take $g = 9.81$ N/kg. Calculate the fri
+   Q physsl-u1-friction-q9 [numeric] A $6.0$ kg crate rests on a rough horizontal floor where $\\mu = 0.20$. Take $g = 9.81$ N/kg. Calculate the fr
+   Q physsl-u1-friction-q10 [numeric] A $5.0$ kg block slides at constant speed down a rough $25^\\circ$ incline. The coefficient of kinetic frictio
+   Q physsl-u1-friction-q11 [numeric] A $8.0$ kg box is pulled at constant speed along a rough horizontal floor by a horizontal force $P$. The coeff
+   Q physsl-u1-friction-q12 [numeric] A $2.0$ kg block slides down a rough $30^\\circ$ incline. The coefficient of kinetic friction is $\\mu = 0.30$
+   Q physsl-u1-friction-q13 [numeric] A $4.0$ kg block slides down a rough $20^\\circ$ incline. The coefficient of kinetic friction is $\\mu = 0.40$
+   Q physsl-u1-friction-q14 [numeric] A $10$ kg crate rests on a rough $30^\\circ$ incline and is held in place by a rope parallel to the slope. The
+   Q physsl-u1-friction-q15 [open] A $5.0$ kg crate is placed on a rough $35^\\circ$ incline. The coefficient of static friction is $\\mu_s = 0.3
+   Q physsl-u1-friction-q16 [open] A $3.0$ kg block is pulled at constant speed up a rough $20^\\circ$ incline by a rope parallel to the slope. T
+
+===== src/content/courses/ib-phys-sl-1/unit-1/lesson-1-3.ts =====
+-- CONCEPT physsl-u1-lesson-1-3
+-- CONCEPT physsl-u1-momentum
+   SEC: Momentum
+   SEC: Impulse
+   SEC: Working with vectors
+   WORKED: A $0.20$ kg ball moving at $15$ m/s is stopped by a catcher's mitt in $0.050$ s. Find the average force exerted.
+   Q physsl-u1-momentum-q1 [mcq] What is the SI unit of momentum?
+   Q physsl-u1-momentum-q2 [mcq] A $2.0$ kg trolley moves at $3.0$ m/s. What is its momentum?
+   Q physsl-u1-momentum-q3 [mcq] A constant force of $50$ N acts on a $5.0$ kg mass for $0.20$ s. What is the change in velocity of the mass?
+   Q physsl-u1-momentum-q4 [open] A $0.15$ kg ball travelling horizontally at $12$ m/s strikes a wall and rebounds at $8.0$ m/s in the opposite 
+   Q physsl-u1-momentum-q5 [mcq] The momentum of an object is defined as...
+   Q physsl-u1-momentum-q6 [mcq] The impulse delivered to an object is equal to...
+   Q physsl-u1-momentum-q7 [mcq] A ball strikes a wall and rebounds with the same speed at which it arrived. Compared with its momentum just be
+   Q physsl-u1-momentum-q8 [numeric] A $0.50$ kg ball moves at $12$ m/s. Calculate its momentum.
+   Q physsl-u1-momentum-q9 [numeric] A car of mass $1500$ kg travels at $20$ m/s. Calculate its momentum.
+   Q physsl-u1-momentum-q10 [numeric] A $2.0$ kg object speeds up uniformly from $3.0$ m/s to $7.0$ m/s. Calculate the change in its momentum.
+   Q physsl-u1-momentum-q11 [numeric] A $0.20$ kg ball initially at rest is struck by a bat and leaves at $15$ m/s. The contact between bat and ball
+   Q physsl-u1-momentum-q12 [numeric] A $0.10$ kg ball moving at $20$ m/s strikes a wall and rebounds at $15$ m/s in the opposite direction. The con
+   Q physsl-u1-momentum-q13 [numeric] A constant horizontal force of $80$ N acts on a $4.0$ kg trolley for $0.50$ s.
+   Q physsl-u1-momentum-q14 [numeric] A $2.0$ kg trolley moving at $4.0$ m/s is brought to rest by a constant braking force acting for $0.80$ s.
+   Q physsl-u1-momentum-q15 [open] A stationary shell of mass $2.0$ kg explodes into two fragments of masses $0.80$ kg and $1.20$ kg that move in
+   Q physsl-u1-momentum-q16 [open] A ball of mass $0.050$ kg moving horizontally at $30$ m/s is caught and brought to rest by a person's hands. T
+-- CONCEPT physsl-u1-collisions
+   SEC: The principle
+   SEC: Collisions and explosions
+   SEC: Energy note
+   WORKED: A $2.0$ kg trolley moving at $3.0$ m/s collides with a stationary $1.0$ kg trolley and they stick together. Find their common velocity.
+   Q physsl-u1-collisions-q1 [mcq] In an isolated system undergoing a collision, what happens to the total momentum?
+   Q physsl-u1-collisions-q2 [mcq] A $2.0$ kg trolley moving at $3.0$ m/s collides with a stationary $1.0$ kg trolley. They stick together. What 
+   Q physsl-u1-collisions-q3 [mcq] A stationary $4.0$ kg object explodes into two pieces of masses $1.0$ kg and $3.0$ kg that move in opposite di
+   Q physsl-u1-collisions-q4 [open] A $3.0$ kg trolley moving at $4.0$ m/s collides with a stationary $1.0$ kg trolley on a frictionless track. Th
+   Q physsl-u1-collisions-q5 [mcq] The total momentum of a system of colliding objects is conserved provided that...
+   Q physsl-u1-collisions-q6 [mcq] In an inelastic collision in which the objects stick together, which quantity is conserved?
+   Q physsl-u1-collisions-q7 [mcq] Two trolleys of equal mass $m$ collide elastically head-on: one moving at speed $u$ and the other stationary. 
+   Q physsl-u1-collisions-q8 [numeric] A $5.0$ kg trolley moves at $4.0$ m/s. Calculate its momentum.
+   Q physsl-u1-collisions-q9 [numeric] A stationary object of mass $2.0$ kg explodes into two pieces of equal mass $1.0$ kg that move in opposite dir
+   Q physsl-u1-collisions-q10 [numeric] A $1.0$ kg trolley moving at $5.0$ m/s collides with a stationary $4.0$ kg trolley and they stick together. Ca
+   Q physsl-u1-collisions-q11 [numeric] A $1.5$ kg trolley moving at $6.0$ m/s collides with a stationary $0.50$ kg trolley on a smooth track. The tro
+   Q physsl-u1-collisions-q12 [numeric] Two trolleys of masses $1.0$ kg and $2.0$ kg move along the same line in the same direction at $3.0$ m/s and $
+   Q physsl-u1-collisions-q13 [numeric] A $2.0$ kg trolley moving at $5.0$ m/s collides with a stationary $3.0$ kg trolley on a smooth track. The trol
+   Q physsl-u1-collisions-q14 [numeric] A $0.50$ kg ball moving at $8.0$ m/s collides with a stationary $1.5$ kg ball. The balls stick together after 
+   Q physsl-u1-collisions-q15 [open] A $4.0$ kg trolley moving at $3.0$ m/s collides with a stationary $2.0$ kg trolley on a smooth horizontal trac
+   Q physsl-u1-collisions-q16 [open] Two trolleys on a smooth horizontal track collide head-on and stick together. Trolley A has mass $2.0$ kg and 
+
+===== src/content/courses/ib-phys-sl-1/unit-2/index.ts =====
+-- CONCEPT physsl-u2
+
+===== src/content/courses/ib-phys-sl-1/unit-2/lesson-2-1.ts =====
+-- CONCEPT physsl-u2-lesson-2-1
+-- CONCEPT physsl-u2-work
+   SEC: Work done by a force
+   SEC: Kinetic energy and the work–energy theorem
+   SEC: Sign conventions
+   WORKED: A $50$ N force pulls a crate $8.0$ m along the floor at $60^\\circ$ to the horizontal. Find the work done.
+   Q physsl-u2-work-q1 [mcq] What is the SI unit of work done?
+   Q physsl-u2-work-q2 [mcq] A horizontal force of $20$ N pushes a box through $5.0$ m in the direction of the force. What work is done?
+   Q physsl-u2-work-q3 [mcq] A force of $20$ N pulls a crate $10$ m along a horizontal floor, acting at $60^\\circ$ above the horizontal. W
+   Q physsl-u2-work-q4 [open] A sledge of mass $10$ kg is pulled $25$ m across level snow at constant speed by a rope that makes an angle of
+   Q physsl-u2-work-q5 [mcq] A $40$ N force acts vertically upwards on a box while the box moves $3.0$ m horizontally. What work is done by
+   Q physsl-u2-work-q6 [mcq] The work done by friction on a body that is sliding along a surface is:
+   Q physsl-u2-work-q7 [mcq] A $15$ kg trolley moves at a steady $3.0$ m/s. What is its kinetic energy?
+   Q physsl-u2-work-q8 [mcq] A $12$ N force pulls a sledge $8.0$ m along the ground at $30^\\circ$ to the horizontal. How much work is done
+   Q physsl-u2-work-q9 [mcq] A $4.0$ kg mass speeds up from $2.0$ m/s to $6.0$ m/s. What is the net work done on the mass?
+   Q physsl-u2-work-q10 [numeric] A horizontal force of $35$ N pushes a box through $4.0$ m in the direction of the force. Calculate the work do
+   Q physsl-u2-work-q11 [numeric] A $2.5$ kg mass travels at $8.0$ m/s. Calculate its kinetic energy.
+   Q physsl-u2-work-q12 [numeric] A $3.0$ kg crate initially at rest on a smooth horizontal floor is pushed by a constant horizontal force of $9
+   Q physsl-u2-work-q13 [numeric] A $20$ kg crate is dragged $15$ m along a horizontal floor by a rope at $40^\\circ$ to the horizontal. The ten
+   Q physsl-u2-work-q14 [numeric] A $50$ N horizontal force acts on a $10$ kg box initially at rest on a smooth horizontal floor for $4.0$ s.
+   Q physsl-u2-work-q15 [open] A $5.0$ kg crate is pushed $12$ m along a horizontal floor by a force of $45$ N directed at $25^\\circ$ above 
+   Q physsl-u2-work-q16 [open] A car of mass $900$ kg accelerates uniformly from rest to $20$ m/s over a distance of $200$ m on a level road.
+-- CONCEPT physsl-u2-power
+   SEC: Power as a rate
+   SEC: Choosing the formula
+   SEC: Efficiency
+   WORKED: A car experiences a driving force of $400$ N while moving at $25$ m/s. What power does the engine deliver?
+   Q physsl-u2-power-q1 [mcq] What is the SI unit of power?
+   Q physsl-u2-power-q2 [mcq] A machine does $600$ J of work in $30$ s. What is its power output?
+   Q physsl-u2-power-q3 [mcq] A car experiences a constant driving force of $400$ N while travelling at a steady $25$ m/s. What power is the
+   Q physsl-u2-power-q4 [open] A $60$ kg student climbs a flight of stairs of total vertical height $12$ m in $20$ s. Take $g = 9.81$ N/kg.
+   Q physsl-u2-power-q5 [mcq] Power is defined as:
+   Q physsl-u2-power-q6 [mcq] An electric motor does $2400$ J of work in $60$ s. What is the power output of the motor?
+   Q physsl-u2-power-q7 [mcq] $1$ kilowatt ($1$ kW) is equal to:
+   Q physsl-u2-power-q8 [mcq] A crane exerts a steady upward force of $50$ N on a load moving vertically upwards at $8.0$ m/s. What power is
+   Q physsl-u2-power-q9 [mcq] A device uses $300$ J of input energy to provide $240$ J of useful output energy. What is the efficiency of th
+   Q physsl-u2-power-q10 [numeric] A water pump does $1800$ J of work in $45$ s. Calculate the power output of the pump.
+   Q physsl-u2-power-q11 [numeric] An $80$ kg person climbs a vertical height of $15$ m in $30$ s at constant speed. Take $g = 9.81$ N/kg.
+   Q physsl-u2-power-q12 [numeric] A car engine provides a driving force of $500$ N while the car moves at a steady $30$ m/s. The overall efficie
+   Q physsl-u2-power-q13 [numeric] A pump lifts $200$ kg of water through a vertical height of $10$ m in $60$ s. Take $g = 9.81$ N/kg. The motor 
+   Q physsl-u2-power-q14 [numeric] A $75$ kg cyclist rides up a hill gaining $20$ m of vertical height in $40$ s at constant speed. Take $g = 9.8
+   Q physsl-u2-power-q15 [open] An electric motor rated at an input power of $800$ W lifts a crate. The motor has an efficiency of $70\\%$. Th
+   Q physsl-u2-power-q16 [open] A $1400$ kg car travels at a steady $30$ m/s up a straight road rising $1$ m for every $20$ m of road travelle
+
+===== src/content/courses/ib-phys-sl-1/unit-2/lesson-2-2.ts =====
+-- CONCEPT physsl-u2-lesson-2-2
+-- CONCEPT physsl-u2-gpe
+   SEC: Gravitational potential energy
+   SEC: Falling and energy conservation
+   SEC: Lifting at constant speed
+   WORKED: A $2.0$ kg mass is dropped from rest $5.0$ m above the ground. Find its speed on reaching the ground. Take $g = 9.81$ N/kg.
+   Q physsl-u2-gpe-q1 [mcq] Gravitational potential energy $E_p = mgh$ is measured relative to what?
+   Q physsl-u2-gpe-q2 [mcq] A $2.0$ kg mass is raised through a height of $5.0$ m. How much gravitational potential energy does it gain? T
+   Q physsl-u2-gpe-q3 [mcq] A $3.0$ kg mass falls freely from rest through a vertical distance of $8.0$ m. What is its kinetic energy just
+   Q physsl-u2-gpe-q4 [open] A crane lifts a crate of mass $25$ kg vertically from the ground to a shelf $30$ m high at constant speed. Tak
+   Q physsl-u2-gpe-q5 [mcq] The gravitational potential energy $E_p = mgh$ of a mass depends on:
+   Q physsl-u2-gpe-q6 [mcq] A $4.0$ kg mass is raised through a height of $6.0$ m. What is the gain in gravitational potential energy? Tak
+   Q physsl-u2-gpe-q7 [mcq] A body of mass $m$ falls freely from rest through a vertical height $h$. Its kinetic energy just before reachi
+   Q physsl-u2-gpe-q8 [mcq] Two spheres of different masses are dropped from rest at the same height and fall freely to the ground. Which 
+   Q physsl-u2-gpe-q9 [mcq] Lifting a $5.0$ kg mass vertically through a height $h$ requires $490$ J of work done against gravity. What is
+   Q physsl-u2-gpe-q10 [numeric] Calculate the gravitational potential energy gained by a $5.0$ kg mass raised through $6.0$ m. Take $g = 9.81$
+   Q physsl-u2-gpe-q11 [numeric] A crane lifts a crate of mass $60$ kg vertically through $25$ m at constant speed. Take $g = 9.81$ N/kg.
+   Q physsl-u2-gpe-q12 [numeric] A $2.0$ kg mass is dropped from rest from a height of $20$ m. Take $g = 9.81$ N/kg.
+   Q physsl-u2-gpe-q13 [numeric] A ball of mass $0.50$ kg is projected vertically upwards and reaches a maximum height of $12$ m above its laun
+   Q physsl-u2-gpe-q14 [numeric] A $10$ kg mass is raised from a height of $2.0$ m to a height of $9.0$ m above the ground. Take $g = 9.81$ N/k
+   Q physsl-u2-gpe-q15 [open] A stone of mass $0.50$ kg is dropped from rest from the top of a cliff $45$ m above the sea. Air resistance is
+   Q physsl-u2-gpe-q16 [open] A $2.0$ kg block is released from rest at the top of a frictionless ramp of vertical height $8.0$ m. It then s
+-- CONCEPT physsl-u2-energy
+   SEC: Conservation of mechanical energy
+   SEC: When energy is not conserved
+   SEC: Efficiency
+   WORKED: A motor uses $500$ J of electrical energy to lift a mass that gains $400$ J of gravitational potential energy. Calculate the efficiency.
+   Q physsl-u2-energy-q1 [mcq] The sum of kinetic and gravitational potential energy stays constant when:
+   Q physsl-u2-energy-q2 [mcq] A ball falls from rest through a vertical height of $10$ m. What is its speed just before hitting the ground? 
+   Q physsl-u2-energy-q3 [mcq] An engine does $2000$ J of work, of which $1500$ J is useful output energy. What is the efficiency of the engi
+   Q physsl-u2-energy-q4 [open] A $2.0$ kg block is released from rest at the top of a frictionless ramp of vertical height $3.0$ m. It then s
+   Q physsl-u2-energy-q5 [mcq] The mechanical energy of a body is the sum of:
+   Q physsl-u2-energy-q6 [mcq] An electric heater uses $450$ J of electrical energy to produce $360$ J of heat energy. What is its efficiency
+   Q physsl-u2-energy-q7 [mcq] When friction acts on a moving body, the mechanical energy of the body:
+   Q physsl-u2-energy-q8 [mcq] A ball is dropped from rest through a vertical height of $4.0$ m. What is its speed just before hitting the gr
+   Q physsl-u2-energy-q9 [mcq] A block of mass $m$ slides from rest down a frictionless slope of vertical height $h$. Its kinetic energy at t
+   Q physsl-u2-energy-q10 [numeric] A motor uses $800$ J of electrical energy to produce $600$ J of useful mechanical energy. Calculate the effici
+   Q physsl-u2-energy-q11 [numeric] A car of mass $1200$ kg accelerates uniformly from $10$ m/s to $20$ m/s.
+   Q physsl-u2-energy-q12 [numeric] A $1.5$ kg block slides $6.0$ m along a horizontal floor. The coefficient of kinetic friction between block an
+   Q physsl-u2-energy-q13 [numeric] A ball of mass $0.20$ kg rolls from rest down a frictionless hill of vertical height $1.2$ m to the bottom.
+   Q physsl-u2-energy-q14 [numeric] An inclined plane is used to raise a load. The useful work done on the load is $200$ J and the total work done
+   Q physsl-u2-energy-q15 [open] A skier of mass $60$ kg slides down a slope, dropping a vertical height of $30$ m. Friction does $4000$ J of w
+   Q physsl-u2-energy-q16 [open] Water of mass $500$ kg falls through a vertical height of $12$ m in a hydroelectric plant. The turbine and gen
+
+===== src/content/courses/ib-phys-sl-1/unit-2/lesson-2-3.ts =====
+-- CONCEPT physsl-u2-lesson-2-3
+-- CONCEPT physsl-u2-circular
+   SEC: Speed and period
+   SEC: Angular speed
+   SEC: Centripetal acceleration
+   WORKED: A ball on a string of length $1.5$ m completes $10$ revolutions in $20$ s. Find its angular speed, linear speed and centripetal acceleration
+   Q physsl-u2-circular-q1 [mcq] For an object in uniform circular motion, the velocity vector is always:
+   Q physsl-u2-circular-q2 [mcq] An object moves in a circle of radius $2.0$ m with a period of $4.0$ s. What is its speed?
+   Q physsl-u2-circular-q3 [mcq] A car rounds a horizontal bend of radius $50$ m at a steady $20$ m/s. What is its centripetal acceleration?
+   Q physsl-u2-circular-q4 [open] An object of mass $0.20$ kg attached to a string of length $1.5$ m moves in a horizontal circle, completing $1
+   Q physsl-u2-circular-q5 [mcq] The period $T$ of an object in circular motion is defined as:
+   Q physsl-u2-circular-q6 [mcq] An object moves in a circle of radius $3.0$ m with a period of $6.0$ s. What is its speed?
+   Q physsl-u2-circular-q7 [mcq] Angular speed $\\omega$ is measured in:
+   Q physsl-u2-circular-q8 [mcq] An object rotates with a frequency of $2.0$ Hz. What is its angular speed?
+   Q physsl-u2-circular-q9 [mcq] A point moves in a circle of radius $4.0$ m with angular speed $3.0$ rad/s. What is its centripetal accelerati
+   Q physsl-u2-circular-q10 [numeric] A rotor blade completes $20$ revolutions in $40$ s. Calculate the frequency of rotation.
+   Q physsl-u2-circular-q11 [numeric] An object moves in a circle of radius $2.5$ m with a period of $5.0$ s.
+   Q physsl-u2-circular-q12 [numeric] An object moves in a circle of radius $3.0$ m at a constant speed of $6.0$ m/s.
+   Q physsl-u2-circular-q13 [numeric] A fairground ride rotates in a horizontal circle of radius $8.0$ m. The ride completes one revolution every $4
+   Q physsl-u2-circular-q14 [numeric] The tip of a ceiling fan blade moves in a circle of radius $0.20$ m. The fan rotates at $5.0$ revolutions per 
+   Q physsl-u2-circular-q15 [open] A child of mass $30$ kg stands on a horizontal platform of a fairground ride. The platform rotates in a horizo
+   Q physsl-u2-circular-q16 [open] A record turntable of radius $0.30$ m rotates at $33.3$ revolutions per minute. A small object of mass $0.010$
+-- CONCEPT physsl-u2-centripetal
+   SEC: The centripetal force
+   SEC: Flat bends
+   SEC: Banked bends
+   WORKED: A $1200$ kg car rounds a flat bend of radius $100$ m at $15$ m/s. What friction force is required?
+   Q physsl-u2-centripetal-q1 [mcq] The centripetal force required for circular motion is directed:
+   Q physsl-u2-centripetal-q2 [mcq] A $0.50$ kg mass on a string of length $2.0$ m moves in a horizontal circle at $4.0$ m/s. What tension in the 
+   Q physsl-u2-centripetal-q3 [mcq] A $1200$ kg car travels around a flat circular bend of radius $100$ m at $15$ m/s. What minimum friction force
+   Q physsl-u2-centripetal-q4 [open] A car of mass $800$ kg travels around a flat circular bend of radius $60$ m at a steady $20$ m/s. The maximum 
+   Q physsl-u2-centripetal-q5 [mcq] The centripetal force on an object in uniform circular motion is:
+   Q physsl-u2-centripetal-q6 [mcq] A $2.0$ kg mass moves in a horizontal circle of radius $4.0$ m at a speed of $5.0$ m/s. What centripetal force
+   Q physsl-u2-centripetal-q7 [mcq] For a car travelling around a flat horizontal bend at constant speed, the centripetal force is provided by:
+   Q physsl-u2-centripetal-q8 [mcq] A car rounds a banked bend of radius $80$ m banked at an angle of $20^\\circ$. What is the ideal speed for the
+   Q physsl-u2-centripetal-q9 [mcq] A car travels around a flat bend of radius $25$ m. The coefficient of friction between the tyres and road is $
+   Q physsl-u2-centripetal-q10 [numeric] A $500$ kg car travels around a flat bend of radius $50$ m at $20$ m/s. Calculate the centripetal force requir
+   Q physsl-u2-centripetal-q11 [numeric] A car of mass $1000$ kg travels around a flat bend of radius $80$ m at a steady $25$ m/s.
+   Q physsl-u2-centripetal-q12 [numeric] A $1200$ kg car travels around a flat bend of radius $90$ m at $18$ m/s. The maximum available friction force 
+   Q physsl-u2-centripetal-q13 [numeric] A car of mass $1000$ kg travels around a banked bend of radius $60$ m banked at $15^\\circ$. The car takes the
+   Q physsl-u2-centripetal-q14 [numeric] A small mass of $0.40$ kg on a string of length $1.0$ m moves in a horizontal circle of radius $0.80$ m at a s
+   Q physsl-u2-centripetal-q15 [open] A $1200$ kg car travels around a flat circular bend of radius $50$ m at $20$ m/s. The coefficient of friction 
+   Q physsl-u2-centripetal-q16 [open] The drum of a washing machine has radius $0.25$ m and spins at $20$ revolutions per second during the spin cyc
+
+===== src/content/courses/ib-phys-sl-1/unit-3/index.ts =====
+-- CONCEPT physsl-u3
+
+===== src/content/courses/ib-phys-sl-1/unit-3/lesson-3-1.ts =====
+-- CONCEPT physsl-u3-lesson-3-1
+-- CONCEPT physsl-u3-temperature
+   SEC: Temperature and internal energy
+   SEC: Specific heat capacity
+   SEC: Heating calculations
+   WORKED: An electric kettle contains $0.80$ kg of water at $20$ °C. Calculate the energy needed to heat it to $100$ °C. Take $c = 4200$ J/(kg·K).
+   Q physsl-u3-temperature-q1 [mcq] What is absolute zero expressed in degrees Celsius?
+   Q physsl-u3-temperature-q2 [mcq] Convert a temperature of $27$ °C to kelvin.
+   Q physsl-u3-temperature-q3 [mcq] Energy is supplied to $2.0$ kg of water to raise its temperature from $20$ °C to $60$ °C. Given $c = 4200$ J/(
+   Q physsl-u3-temperature-q4 [open] An electric kettle contains $0.80$ kg of water initially at $20$ °C. The specific heat capacity of water is $4
+   Q physsl-u3-temperature-q5 [mcq] A temperature of $127$ °C is equivalent to:
+   Q physsl-u3-temperature-q6 [mcq] Ice at $0$ °C melts into water at $0$ °C. During the melting, the energy absorbed is used to:
+   Q physsl-u3-temperature-q7 [mcq] A $2.0$ kW electric heater supplies energy to $1.5$ kg of water ($c = 4200$ J/(kg·K)) for $5.0$ minutes. Assum
+   Q physsl-u3-temperature-q8 [mcq] Two blocks of equal mass receive the same quantity of energy. Block X has specific heat capacity $900$ J/(kg·K
+   Q physsl-u3-temperature-q9 [mcq] A kettle rated at $3.0$ kW is used to vaporise $0.50$ kg of water already at $100$ °C. Take $L_v = 2.26 \\time
+   Q physsl-u3-temperature-q10 [numeric] Calculate the energy needed to raise the temperature of $1.2$ kg of water from $15$ °C to $75$ °C. Take $c = 4
+   Q physsl-u3-temperature-q11 [numeric] An electric heater of power $700$ W operates for $20$ minutes and supplies all of its energy to $0.50$ kg of w
+   Q physsl-u3-temperature-q12 [numeric] A $1.5$ kW immersion heater is used to heat $1.0$ kg of water from $20$ °C to $100$ °C. Take $c = 4200$ J/(kg·
+   Q physsl-u3-temperature-q13 [numeric] Express a temperature of $350$ K in degrees Celsius.
+   Q physsl-u3-temperature-q14 [numeric] An unknown liquid of mass $0.40$ kg absorbs $20$ kJ of energy and its temperature rises from $20$ °C to $45$ °
+   Q physsl-u3-temperature-q15 [open] An electric kettle contains $1.5$ kg of water at $10$ °C. The specific heat capacity of water is $4200$ J/(kg·
+   Q physsl-u3-temperature-q16 [open] A $0.60$ kg block of aluminium ($c = 900$ J/(kg·K)) at $20$ °C is placed on a hotplate that supplies energy at
+-- CONCEPT physsl-u3-latent
+   SEC: Latent heat
+   SEC: Heating curves
+   SEC: Sign of the energy
+   WORKED: Calculate the energy needed to melt $0.50$ kg of ice at $0$ °C. Take $L_f = 3.34 \\times 10^5$ J/kg.
+   Q physsl-u3-latent-q1 [mcq] While a pure substance is melting, its temperature:
+   Q physsl-u3-latent-q2 [mcq] How much energy is needed to melt $0.50$ kg of ice at $0$ °C? Take $L_f = 3.34 \\times 10^5$ J/kg.
+   Q physsl-u3-latent-q3 [mcq] Steam at $100$ °C condenses to water at $100$ °C. For $0.10$ kg of steam, how much energy is released? Take $L
+   Q physsl-u3-latent-q4 [open] A block of ice of mass $0.20$ kg at $-10$ °C is heated until it becomes steam at $100$ °C. Given $c_{\\text{ic
+   Q physsl-u3-latent-q5 [mcq] While a pure substance condenses from vapour to liquid, its temperature:
+   Q physsl-u3-latent-q6 [mcq] How much energy is needed to freeze $0.25$ kg of water at $0$ °C? Take $L_f = 3.34 \\times 10^5$ J/kg.
+   Q physsl-u3-latent-q7 [mcq] For water, the specific latent heat of vaporisation $L_v$ is much larger than the specific latent heat of fusi
+   Q physsl-u3-latent-q8 [mcq] On a heating curve for a pure substance, the flat horizontal sections represent:
+   Q physsl-u3-latent-q9 [numeric] Calculate the energy needed to melt $0.80$ kg of ice at $0$ °C. Take $L_f = 3.34 \\times 10^5$ J/kg.
+   Q physsl-u3-latent-q10 [numeric] A $0.50$ kg mass of water initially at $20$ °C is heated to $100$ °C and then completely vaporised. Take $c = 
+   Q physsl-u3-latent-q11 [numeric] Calculate the energy released when $0.20$ kg of steam at $100$ °C condenses to water at $100$ °C. Take $L_v = 
+   Q physsl-u3-latent-q12 [numeric] An electric kettle of power $2.0$ kW is used to vaporise $0.30$ kg of water already at $100$ °C. Take $L_v = 2
+   Q physsl-u3-latent-q13 [open] A $0.40$ kg mass of water at $20$ °C is heated until it becomes steam at $100$ °C. Take $c = 4200$ J/(kg·K) an
+   Q physsl-u3-latent-q14 [numeric] Calculate the total energy needed to convert $1.0$ kg of ice at $-10$ °C into water at $100$ °C. Take $c_{\\te
+   Q physsl-u3-latent-q15 [mcq] Which of the following processes releases energy to the surroundings?
+   Q physsl-u3-latent-q16 [open] Scalds from steam are usually more severe than scalds from boiling water even though both are at $100$ °C. Tak
+
+===== src/content/courses/ib-phys-sl-1/unit-3/lesson-3-2.ts =====
+-- CONCEPT physsl-u3-lesson-3-2
+-- CONCEPT physsl-u3-conduction
+   SEC: Conduction
+   SEC: Insulation
+   SEC: Convection
+   WORKED: A copper bar of cross-section $4.0 \\times 10^{-4}$ m² and length $0.50$ m has ends at $100$ °C and $20$ °C. Given $k = 80$ W/(m·K), find th
+   Q physsl-u3-conduction-q1 [mcq] Heat is conducted through a metal by:
+   Q physsl-u3-conduction-q2 [mcq] A bar of cross-sectional area $0.02$ m², length $0.50$ m and thermal conductivity $k = 200$ W/(m·K) conducts b
+   Q physsl-u3-conduction-q3 [mcq] Convection currents are set up in a pan of water heated from below. Why does the heated water rise?
+   Q physsl-u3-conduction-q4 [open] A metal rod of length $0.50$ m and cross-sectional area $4.0 \\times 10^{-4}$ m² has thermal conductivity $k =
+   Q physsl-u3-conduction-q5 [mcq] Which material is usually the best conductor of heat?
+   Q physsl-u3-conduction-q6 [mcq] A metal bar of cross-sectional area $2.0 \\times 10^{-4}$ m² and thickness $0.40$ m has thermal conductivity $
+   Q physsl-u3-conduction-q7 [mcq] A wall conducts heat at a certain rate. If the thickness of the wall is doubled while the area, temperature di
+   Q physsl-u3-conduction-q8 [mcq] Convection cannot occur in a solid because:
+   Q physsl-u3-conduction-q9 [mcq] For a conductor with fixed $k$ and $\\Delta T$, the cross-sectional area is doubled and the thickness is halve
+   Q physsl-u3-conduction-q10 [numeric] Calculate the rate of heat conduction through a copper bar of cross-sectional area $1.5 \\times 10^{-4}$ m² an
+   Q physsl-u3-conduction-q11 [numeric] A wall of area $12$ m² and thickness $0.20$ m has thermal conductivity $k = 0.50$ W/(m·K). The inside and outs
+   Q physsl-u3-conduction-q12 [numeric] A metal rod of cross-sectional area $4.0 \\times 10^{-4}$ m² and length $0.60$ m conducts heat at a rate of $2
+   Q physsl-u3-conduction-q13 [numeric] A copper rod conducts heat along its length at a rate of $8.0$ W for $15$ minutes. Calculate the total energy 
+   Q physsl-u3-conduction-q14 [numeric] A brick wall of area $8.0$ m², thickness $0.15$ m and thermal conductivity $k = 0.20$ W/(m·K) separates two ro
+   Q physsl-u3-conduction-q15 [open] A wall of area $10$ m², thickness $0.25$ m and thermal conductivity $k = 0.40$ W/(m·K) separates a room at $25
+   Q physsl-u3-conduction-q16 [open] A metal rod of length $0.40$ m and cross-sectional area $1.0 \\times 10^{-3}$ m² has thermal conductivity $k =
+-- CONCEPT physsl-u3-radiation
+   SEC: Thermal radiation
+   SEC: Surfaces
+   SEC: Applications
+   WORKED: Explain why a shiny foil blanket helps retain body heat.
+   Q physsl-u3-radiation-q1 [mcq] Unlike conduction and convection, thermal radiation:
+   Q physsl-u3-radiation-q2 [mcq] Which surface is the best emitter of thermal radiation?
+   Q physsl-u3-radiation-q3 [mcq] The absolute temperature of a surface is doubled. Assuming it radiates as a black body, by what factor does th
+   Q physsl-u3-radiation-q4 [open] A blackened metal plate of surface area $0.10$ m² is maintained at a uniform temperature of $500$ K. The Stefa
+   Q physsl-u3-radiation-q5 [mcq] Thermal radiation is mainly:
+   Q physsl-u3-radiation-q6 [mcq] Which surface is the best absorber of thermal radiation?
+   Q physsl-u3-radiation-q7 [mcq] A shiny silvered surface is a poor emitter of thermal radiation mainly because it:
+   Q physsl-u3-radiation-q8 [mcq] A black body radiates with power $P$. If its absolute temperature is halved, the new radiated power is:
+   Q physsl-u3-radiation-q9 [mcq] For a black body, the radiated power $P$ is proportional to:
+   Q physsl-u3-radiation-q10 [numeric] Calculate the rate at which a blackened surface of area $0.050$ m² at a temperature of $400$ K radiates energy
+   Q physsl-u3-radiation-q11 [numeric] A black body has surface area $0.20$ m² and temperature $600$ K. Take $\\sigma = 5.67 \\times 10^{-8}$ W/(m²·K
+   Q physsl-u3-radiation-q12 [numeric] A black body of surface area $0.10$ m² radiates energy at a rate of $200$ W. Take $\\sigma = 5.67 \\times 10^{
+   Q physsl-u3-radiation-q13 [numeric] A person's head can be modelled as a black body of surface area $0.020$ m² at a skin temperature of $310$ K. T
+   Q physsl-u3-radiation-q14 [numeric] A black body must radiate energy at a rate of $500$ W while at a temperature of $500$ K. Take $\\sigma = 5.67 
+   Q physsl-u3-radiation-q15 [open] A blackened metal plate of surface area $0.15$ m² is maintained at a uniform temperature of $450$ K. Take $\\s
+   Q physsl-u3-radiation-q16 [open] A black body has surface area $2.0$ m². Take $\\sigma = 5.67 \\times 10^{-8}$ W/(m²·K⁴).
+
+===== src/content/courses/ib-phys-sl-1/unit-3/lesson-3-3.ts =====
+-- CONCEPT physsl-u3-lesson-3-3
+-- CONCEPT physsl-u3-gaslaws
+   SEC: Boyle's law
+   SEC: Charles' law and the pressure law
+   SEC: Combined gas law
+   WORKED: A fixed mass of gas at constant temperature has $p_1 = 100$ kPa and $V_1 = 0.50$ m³. It is compressed to $V_2 = 0.20$ m³. Find $p_2$.
+   Q physsl-u3-gaslaws-q1 [mcq] Boyle's law states that for a fixed mass of gas at constant temperature:
+   Q physsl-u3-gaslaws-q2 [mcq] A fixed mass of gas at constant temperature occupies $0.50$ m³ at a pressure of $100$ kPa. It is compressed to
+   Q physsl-u3-gaslaws-q3 [mcq] A fixed mass of gas at constant pressure occupies $2.0$ m³ at $27$ °C. What volume does it occupy at $127$ °C?
+   Q physsl-u3-gaslaws-q4 [open] A fixed mass of gas at constant temperature initially has pressure $80$ kPa and volume $3.0$ m³. It is then co
+   Q physsl-u3-gaslaws-q5 [mcq] Charles' law states that for a fixed mass of gas at constant pressure:
+   Q physsl-u3-gaslaws-q6 [mcq] A fixed mass of gas at constant temperature has pressure $200$ kPa and volume $0.30$ m³. It is compressed to $
+   Q physsl-u3-gaslaws-q7 [mcq] A fixed mass of gas at constant volume has pressure $100$ kPa at $300$ K. What is the pressure at $400$ K?
+   Q physsl-u3-gaslaws-q8 [mcq] Boyle's law applies to a gas when which quantities are kept constant?
+   Q physsl-u3-gaslaws-q9 [mcq] A fixed mass of gas initially at $100$ kPa, $0.50$ m³ and $300$ K is compressed to $0.40$ m³ and heated to $40
+   Q physsl-u3-gaslaws-q10 [numeric] A fixed mass of gas at constant temperature has pressure $150$ kPa and volume $0.80$ m³. It expands to a volum
+   Q physsl-u3-gaslaws-q11 [numeric] A fixed mass of gas at constant pressure occupies $1.5$ m³ at $290$ K. Calculate the volume it occupies at $58
+   Q physsl-u3-gaslaws-q12 [numeric] A fixed mass of gas at constant volume has pressure $80$ kPa at $250$ K. Calculate the pressure when the tempe
+   Q physsl-u3-gaslaws-q13 [numeric] A fixed mass of gas is initially at $120$ kPa, $0.60$ m³ and $300$ K. It is then brought to $200$ kPa and $400
+   Q physsl-u3-gaslaws-q14 [numeric] A fixed mass of gas occupies $0.80$ m³ at $100$ kPa and $27$ °C. It is heated to $127$ °C and compressed to $0
+   Q physsl-u3-gaslaws-q15 [open] A fixed mass of gas is sealed in a rigid container so its volume cannot change.
+   Q physsl-u3-gaslaws-q16 [open] A fixed mass of gas is initially at $100$ kPa, $0.50$ m³ and $300$ K.
+-- CONCEPT physsl-u3-idealgas
+   SEC: The ideal gas equation
+   SEC: Choosing the method
+   SEC: Worked strategy
+   WORKED: Calculate the pressure exerted by $0.50$ mol of an ideal gas occupying $0.020$ m³ at $320$ K.
+   Q physsl-u3-idealgas-q1 [mcq] In the ideal gas equation $pV = nRT$, the constant $R$ is:
+   Q physsl-u3-idealgas-q2 [mcq] An ideal gas has $n = 0.80$ mol, $T = 320$ K and occupies $V = 0.020$ m³. Calculate its pressure. Take $R = 8.
+   Q physsl-u3-idealgas-q3 [mcq] A fixed mass of gas at $300$ K, $100$ kPa and $0.40$ m³ is heated to $400$ K and compressed to $0.25$ m³. What
+   Q physsl-u3-idealgas-q4 [open] A cylinder contains a fixed mass of ideal gas initially at pressure $120$ kPa, volume $0.30$ m³ and temperatur
+   Q physsl-u3-idealgas-q5 [mcq] In the ideal gas equation $pV = nRT$, the product $pV$ has units of:
+   Q physsl-u3-idealgas-q6 [mcq] An ideal gas has $p = 1.0 \\times 10^5$ Pa, $V = 0.024$ m³ and $T = 300$ K. Calculate the amount of gas in mol
+   Q physsl-u3-idealgas-q7 [mcq] Real gases behave most like ideal gases under which conditions?
+   Q physsl-u3-idealgas-q8 [mcq] In all gas law calculations, the temperature must be expressed in:
+   Q physsl-u3-idealgas-q9 [mcq] For a fixed mass of gas changing between two states, $\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}$ because:
+   Q physsl-u3-idealgas-q10 [numeric] An ideal gas has $n = 0.25$ mol, $T = 300$ K and occupies $V = 0.010$ m³. Calculate its pressure. Take $R = 8.
+   Q physsl-u3-idealgas-q11 [numeric] An ideal gas has pressure $150$ kPa, volume $0.050$ m³ and temperature $350$ K. Calculate the amount of gas in
+   Q physsl-u3-idealgas-q12 [numeric] An ideal gas has $n = 0.60$ mol, $p = 200$ kPa and $T = 400$ K. Calculate the volume it occupies. Take $R = 8.
+   Q physsl-u3-idealgas-q13 [numeric] Oxygen gas at $100$ kPa, $0.040$ m³ and $300$ K behaves ideally. Take $R = 8.31$ J/(mol·K) and the molar mass 
+   Q physsl-u3-idealgas-q14 [numeric] A fixed mass of ideal gas is initially at $100$ kPa, $0.030$ m³ and $300$ K. It is then changed to a volume of
+   Q physsl-u3-idealgas-q15 [open] An ideal gas is stored in a cylinder at $120$ kPa, $0.045$ m³ and $330$ K. Take $R = 8.31$ J/(mol·K).
+   Q physsl-u3-idealgas-q16 [open] A cylinder contains a fixed mass of ideal gas initially at $110$ kPa, $0.25$ m³ and $280$ K. Take $R = 8.31$ J
+
+===== src/content/courses/ib-phys-sl-2/unit-4/index.ts =====
+-- CONCEPT physsl-u4
+
+===== src/content/courses/ib-phys-sl-2/unit-4/lesson-4-1.ts =====
+-- CONCEPT physsl-u4-lesson-4-1
+-- CONCEPT physsl-u4-wave-basics
+   SEC: Transverse and longitudinal waves
+   SEC: Wavelength, frequency, period and speed
+   SEC: Wavefronts and rays
+   WORKED: A wave on a string has wavelength $0.80$ m and frequency $5.0$ Hz. Find its speed and period.
+   Q physsl-u4-wave-basics-q1 [mcq] A sound wave travels through air. Which statement correctly describes the oscillations of the air molecules?
+   Q physsl-u4-wave-basics-q2 [mcq] A wave travels along a rope at $3.0$ m s$^{-1}$ with a wavelength of $0.60$ m. Calculate the frequency of the 
+   Q physsl-u4-wave-basics-q3 [mcq] A wave on a stretched string has wavelength $0.40$ m. A student counts $12$ wave crests passing a fixed point 
+   Q physsl-u4-wave-basics-q4 [open] A continuous wave travels along a string. Successive crests are $0.75$ m apart, and a student observes that $6
+   Q physsl-u4-wave-basics-q5 [mcq] A wave has a frequency of $2.5$ Hz. What is its period?
+   Q physsl-u4-wave-basics-q6 [numeric] A wave travels at $12$ m s$^{-1}$ with a frequency of $3.0$ Hz. Calculate the wavelength of the wave.
+   Q physsl-u4-wave-basics-q7 [mcq] Which statement about light travelling through a vacuum is correct?
+   Q physsl-u4-wave-basics-q8 [numeric] A wave has wavelength $0.50$ m and period $0.25$ s. Calculate its frequency and its speed.
+   Q physsl-u4-wave-basics-q9 [numeric] A wave travels along a rope. Successive crests are $0.40$ m apart, and $15$ crests pass a fixed point in $5.0$
+   Q physsl-u4-wave-basics-q10 [mcq] Which statement about wavefronts and rays is correct?
+   Q physsl-u4-wave-basics-q11 [numeric] A wave oscillates with a frequency of $8.0$ Hz. Calculate its period.
+   Q physsl-u4-wave-basics-q12 [open] A transverse wave travels along a stretched string with wavelength $0.60$ m and frequency $4.0$ Hz.
+   Q physsl-u4-wave-basics-q13 [mcq] A wave on a string has wavelength $0.25$ m. Which change would halve the frequency of the wave while keeping t
+   Q physsl-u4-wave-basics-q14 [mcq] What is the SI unit of frequency?
+   Q physsl-u4-wave-basics-q15 [numeric] A wave travels at $10$ m s$^{-1}$ and has a period of $0.50$ s.
+   Q physsl-u4-wave-basics-q16 [open] A continuous wave travels along a string with wavelength $0.30$ m. A student observes that $20$ crests pass a 
+-- CONCEPT physsl-u4-refraction-diffraction
+   SEC: Reflection and refraction
+   SEC: Diffraction
+   SEC: Superposition
+   WORKED: A water wave of frequency $3.0$ Hz travels at $2.4$ m s$^{-1}$ in deep water and at $1.2$ m s$^{-1}$ in shallow water. Find its wavelength i
+   Q physsl-u4-refraction-diffraction-q1 [mcq] A wave travels from a medium where its speed is high into a medium where its speed is low. Which pair of chang
+   Q physsl-u4-refraction-diffraction-q2 [mcq] Monochromatic water waves of wavelength $0.20$ m approach a barrier containing a single gap. Through which gap
+   Q physsl-u4-refraction-diffraction-q3 [mcq] A wave in a ripple tank has frequency $4.0$ Hz and travels at $3.0$ m s$^{-1}$ in the deep region. It enters a
+   Q physsl-u4-refraction-diffraction-q4 [open] A water wave of frequency $3.0$ Hz and wavelength $0.60$ m in deep water moves into a shallow region where its
+   Q physsl-u4-refraction-diffraction-q5 [mcq] When a wave is reflected from a surface, which statement is correct?
+   Q physsl-u4-refraction-diffraction-q6 [mcq] Water waves travel from deep water into shallow water, where the wave speed is lower. What happens to the wave
+   Q physsl-u4-refraction-diffraction-q7 [numeric] A wave of frequency $5.0$ Hz travels at $2.0$ m s$^{-1}$ in a medium. Calculate its wavelength in that medium.
+   Q physsl-u4-refraction-diffraction-q8 [mcq] A student observes diffraction of water waves ($\\lambda = 2.0$ cm) through a gap. Which gap width would produ
+   Q physsl-u4-refraction-diffraction-q9 [mcq] A wave of wavelength $0.80$ m and frequency $4.0$ Hz passes into a medium where the wave speed is half its ori
+   Q physsl-u4-refraction-diffraction-q10 [numeric] A ripple-tank wave of frequency $4.0$ Hz has speed $3.2$ m s$^{-1}$ in the deep region and speed $1.6$ m s$^{-
+   Q physsl-u4-refraction-diffraction-q11 [mcq] Light of wavelength $500$ nm passes through a gap of width $50$ nm. Compared with the light passing through a 
+   Q physsl-u4-refraction-diffraction-q12 [open] A wave is incident on a boundary between two media and partly passes through a narrow gap in a barrier.
+   Q physsl-u4-refraction-diffraction-q13 [mcq] Radio waves and light both meet a hill in their path. Why does the radio reception bend around the hill while 
+   Q physsl-u4-refraction-diffraction-q14 [mcq] What is the principle of superposition?
+   Q physsl-u4-refraction-diffraction-q15 [numeric] A wave has speed $6.0$ m s$^{-1}$ and wavelength $1.5$ m in region A. In region B its speed is $3.0$ m s$^{-1}
+   Q physsl-u4-refraction-diffraction-q16 [open] A student investigates diffraction using a ripple tank. Straight water waves of wavelength $0.20$ m approach a
+
+===== src/content/courses/ib-phys-sl-2/unit-4/lesson-4-2.ts =====
+-- CONCEPT physsl-u4-lesson-4-2
+-- CONCEPT physsl-u4-superposition
+   SEC: The principle of superposition
+   SEC: Path difference and phase
+   SEC: Conditions for a stable pattern
+   WORKED: Two loudspeakers emit sound of frequency $500$ Hz in phase. The speed of sound is $340$ m s$^{-1}$. A listener is $3.00$ m from speaker A an
+   Q physsl-u4-superposition-q1 [mcq] Two identical waves of wavelength $\\lambda$ arrive at a point with a path difference of $\\tfrac{3}{2}\\lambd
+   Q physsl-u4-superposition-q2 [mcq] Two coherent sources emit waves of wavelength $0.80$ m. At a certain point the path difference is $2.4$ m. Whi
+   Q physsl-u4-superposition-q3 [mcq] Two loudspeakers connected to the same signal generator emit sound of frequency $425$ Hz in phase. A listener 
+   Q physsl-u4-superposition-q4 [open] Two loudspeakers, A and B, are driven by the same signal generator so that they emit sound of frequency $500$ 
+   Q physsl-u4-superposition-q5 [mcq] Two coherent sources emit waves of wavelength $\\lambda$. Constructive interference occurs at a point when the
+   Q physsl-u4-superposition-q6 [mcq] Two coherent sources emit waves of wavelength $0.60$ m. At a point P the path difference is $0.30$ m. What is 
+   Q physsl-u4-superposition-q7 [numeric] A listener is $4.50$ m from loudspeaker A and $5.10$ m from loudspeaker B. Calculate the path difference of th
+   Q physsl-u4-superposition-q8 [mcq] What are coherent sources?
+   Q physsl-u4-superposition-q9 [mcq] Two loudspeakers driven by the same signal generator emit sound of frequency $340$ Hz in phase. The speed of s
+   Q physsl-u4-superposition-q10 [numeric] Two coherent loudspeakers emit sound of frequency $250$ Hz. The speed of sound is $340$ m s$^{-1}$. A point P 
+   Q physsl-u4-superposition-q11 [open] Two coherent sources S1 and S2 emit waves of the same wavelength $\\lambda$.
+   Q physsl-u4-superposition-q12 [mcq] Two loudspeakers play music from two different radios. No stable pattern of loud and quiet regions is heard in
+   Q physsl-u4-superposition-q13 [mcq] Two waves of the same amplitude arrive at a point in antiphase. What is the resultant amplitude at that point?
+   Q physsl-u4-superposition-q14 [numeric] Two coherent sources emit waves of wavelength $0.68$ m. A point is $1.02$ m further from source A than from so
+   Q physsl-u4-superposition-q15 [open] Two loudspeakers connected to the same signal generator emit sound of frequency $500$ Hz in phase. The speed o
+   Q physsl-u4-superposition-q16 [open] Two coherent sources emit waves of wavelength $0.80$ m. Point P is $2.40$ m from source A and $1.60$ m from so
+-- CONCEPT physsl-u4-standing-waves
+   SEC: Formation of standing waves
+   SEC: Harmonics on a string fixed at both ends
+   SEC: Pipes open and closed
+   WORKED: A string of length $0.60$ m fixed at both ends vibrates with wave speed $120$ m s$^{-1}$. Find the fundamental frequency and the frequency o
+   Q physsl-u4-standing-waves-q1 [mcq] In a standing wave on a string, what is a node?
+   Q physsl-u4-standing-waves-q2 [mcq] A string of length $0.80$ m is fixed at both ends and supports waves travelling at $160$ m s$^{-1}$. Calculate
+   Q physsl-u4-standing-waves-q3 [mcq] An organ pipe of length $0.85$ m is closed at one end. The speed of sound in air is $340$ m s$^{-1}$.
+   Q physsl-u4-standing-waves-q4 [open] A guitar string of length $0.65$ m is fixed at both ends. Transverse waves travel along it at $195$ m s$^{-1}$
+   Q physsl-u4-standing-waves-q5 [mcq] In a standing wave, what is an antinode?
+   Q physsl-u4-standing-waves-q6 [mcq] A string of length $1.2$ m is fixed at both ends. Waves travel along it at $240$ m s$^{-1}$. Calculate the fre
+   Q physsl-u4-standing-waves-q7 [numeric] A string of length $0.90$ m is fixed at both ends and vibrates in its fundamental mode. Calculate the waveleng
+   Q physsl-u4-standing-waves-q8 [mcq] An organ pipe is closed at one end and open at the other. Which harmonics can be produced in it?
+   Q physsl-u4-standing-waves-q9 [mcq] A string of length $0.50$ m fixed at both ends carries waves at $100$ m s$^{-1}$.
+   Q physsl-u4-standing-waves-q10 [numeric] An organ pipe of length $0.425$ m is open at both ends. The speed of sound is $340$ m s$^{-1}$.
+   Q physsl-u4-standing-waves-q11 [open] A string fixed at both ends vibrates in its second harmonic.
+   Q physsl-u4-standing-waves-q12 [mcq] A string fixed at both ends has fundamental frequency $f_1$. If the length of the string is doubled while the 
+   Q physsl-u4-standing-waves-q13 [numeric] A string fixed at both ends vibrates in its third harmonic. How many antinodes does the pattern have?
+   Q physsl-u4-standing-waves-q14 [mcq] Two pipes have the same length. Pipe X is open at both ends; pipe Y is closed at one end. How does the fundame
+   Q physsl-u4-standing-waves-q15 [open] An organ pipe of length $0.85$ m is closed at one end. The speed of sound in air is $340$ m s$^{-1}$.
+   Q physsl-u4-standing-waves-q16 [open] A guitar string of length $0.80$ m is fixed at both ends. Waves travel along it at $200$ m s$^{-1}$.
+
+===== src/content/courses/ib-phys-sl-2/unit-4/lesson-4-3.ts =====
+-- CONCEPT physsl-u4-lesson-4-3
+-- CONCEPT physsl-u4-doppler
+   SEC: What the Doppler effect is
+   SEC: Moving source, stationary observer
+   SEC: Moving observer, stationary source
+   WORKED: A source emits sound of frequency $440$ Hz and moves away from a stationary observer at $20$ m s$^{-1}$. The speed of sound is $340$ m s$^{-
+   Q physsl-u4-doppler-q1 [mcq] An ambulance sounding its siren drives towards a stationary observer and then passes and drives away. What hap
+   Q physsl-u4-doppler-q2 [mcq] A siren of frequency $440$ Hz on a car moving directly away from a stationary observer travels at $20$ m s$^{-
+   Q physsl-u4-doppler-q3 [mcq] A stationary source emits sound of frequency $440$ Hz. An observer on a bicycle rides directly towards the sou
+   Q physsl-u4-doppler-q4 [open] A police car with its siren sounding a steady $800$ Hz drives directly towards a stationary observer at $25$ m
+   Q physsl-u4-doppler-q5 [mcq] What is the Doppler effect?
+   Q physsl-u4-doppler-q6 [mcq] A source of sound moves directly towards a stationary observer. Compared with the emitted frequency, the frequ
+   Q physsl-u4-doppler-q7 [numeric] A stationary source emits sound of frequency $400$ Hz. An observer walks directly towards the source at $20$ m
+   Q physsl-u4-doppler-q8 [numeric] A stationary source emits sound of frequency $500$ Hz. An observer moves directly away from the source at $34$
+   Q physsl-u4-doppler-q9 [mcq] A source of sound and an observer both move directly towards each other, each at $10$ m s$^{-1}$, in still air
+   Q physsl-u4-doppler-q10 [numeric] A police car siren emits sound of frequency $800$ Hz and moves directly towards a stationary observer at $25$ 
+   Q physsl-u4-doppler-q11 [open] A source of sound of frequency $600$ Hz moves away from a stationary observer at $30$ m s$^{-1}$. The speed of
+   Q physsl-u4-doppler-q12 [mcq] A car sounding its horn drives towards a stationary observer. What happens to the wavelength of the sound in t
+   Q physsl-u4-doppler-q13 [mcq] In astronomy, a spectral line from a distant star is observed at a longer wavelength than the same line measur
+   Q physsl-u4-doppler-q14 [numeric] A source emits sound of frequency $740$ Hz and moves directly away from a stationary observer at $30$ m s$^{-1
+   Q physsl-u4-doppler-q15 [open] An ambulance with its siren sounding a steady $700$ Hz drives directly towards a stationary observer at $30$ m
+   Q physsl-u4-doppler-q16 [open] A train sounding a whistle of frequency $500$ Hz moves at $20$ m s$^{-1}$ along a straight track. A stationary
+-- CONCEPT physsl-u4-em-spectrum
+   SEC: Nature of electromagnetic waves
+   SEC: The electromagnetic spectrum
+   SEC: Photons and energy
+   WORKED: A photon has wavelength $500$ nm in a vacuum. Find its frequency and energy.
+   Q physsl-u4-em-spectrum-q1 [mcq] Which statement about electromagnetic waves in a vacuum is correct?
+   Q physsl-u4-em-spectrum-q2 [mcq] Which ordering of the electromagnetic spectrum is correct in order of increasing frequency?
+   Q physsl-u4-em-spectrum-q3 [mcq] An electromagnetic wave in a vacuum has frequency $6.0 \\times 10^{14}$ Hz. Take $c = 3.0 \\times 10^8$ m s$^{
+   Q physsl-u4-em-spectrum-q4 [open] Light from a distant star arrives at Earth with wavelength $4.86 \\times 10^{-7}$ m. Take $c = 3.0 \\times 10^
+   Q physsl-u4-em-spectrum-q5 [mcq] The energy of a single photon is given by
+   Q physsl-u4-em-spectrum-q6 [mcq] Which region of the electromagnetic spectrum lies between visible light and X-rays in order of increasing freq
+   Q physsl-u4-em-spectrum-q7 [numeric] A radio wave has frequency $1.5 \\times 10^{9}$ Hz. Taking $c = 3.0 \\times 10^8$ m s$^{-1}$, calculate its wa
+   Q physsl-u4-em-spectrum-q8 [numeric] Calculate the energy of a photon of frequency $3.0 \\times 10^{14}$ Hz. Take $h = 6.63 \\times 10^{-34}$ J s.
+   Q physsl-u4-em-spectrum-q9 [mcq] Two photons have frequencies $f_1 = 6.0 \\times 10^{14}$ Hz and $f_2 = 3.0 \\times 10^{15}$ Hz. Take $h = 6.63
+   Q physsl-u4-em-spectrum-q10 [numeric] Green light has wavelength $600$ nm in a vacuum. Take $c = 3.0 \\times 10^8$ m s$^{-1}$ and $h = 6.63 \\times 
+   Q physsl-u4-em-spectrum-q11 [open] Match each region of the electromagnetic spectrum to one of its uses: ultraviolet, infrared, X-rays.
+   Q physsl-u4-em-spectrum-q12 [mcq] Why are X-rays and gamma rays dangerous to living tissue while radio waves are not?
+   Q physsl-u4-em-spectrum-q13 [numeric] An electromagnetic wave in a vacuum has wavelength $3.0 \\times 10^{-7}$ m. Calculate its frequency. Take $c =
+   Q physsl-u4-em-spectrum-q14 [numeric] A photon has frequency $6.0 \\times 10^{14}$ Hz. Take $h = 6.63 \\times 10^{-34}$ J s and $1$ eV $= 1.6 \\time
+   Q physsl-u4-em-spectrum-q15 [open] A photon of ultraviolet radiation has wavelength $200$ nm. Take $c = 3.0 \\times 10^8$ m s$^{-1}$ and $h = 6.6
+   Q physsl-u4-em-spectrum-q16 [open] Light from a laser pointer has wavelength $650$ nm in a vacuum. Take $c = 3.0 \\times 10^8$ m s$^{-1}$, $h = 6
+
+===== src/content/courses/ib-phys-sl-2/unit-5/index.ts =====
+-- CONCEPT physsl-u5
+
+===== src/content/courses/ib-phys-sl-2/unit-5/lesson-5-1.ts =====
+-- CONCEPT physsl-u5-lesson-5-1
+-- CONCEPT physsl-u5-ohm
+   SEC: Current, voltage and resistance
+   SEC: Non-ohmic components
+   SEC: Electrical power and energy
+   WORKED: A $12$ V supply is connected across a resistor of resistance $4.0\\,\\Omega$. Find the current and the power dissipated.
+   Q physsl-u5-ohm-q1 [mcq] What is the SI unit of electric current?
+   Q physsl-u5-ohm-q2 [mcq] A potential difference of $6.0$ V is applied across a resistor and a current of $0.50$ A flows. Calculate the 
+   Q physsl-u5-ohm-q3 [mcq] A filament lamp is connected to a variable supply. At a potential difference of $6.0$ V the current is $0.40$ 
+   Q physsl-u5-ohm-q4 [open] A resistor of unknown resistance is connected to a $24$ V supply and a current of $2.0$ A flows through it.
+   Q physsl-u5-ohm-q5 [mcq] A charge of $45$ C flows through a conductor in $15$ s. What is the current in the conductor?
+   Q physsl-u5-ohm-q6 [numeric] A $9.0$ V supply is connected across a resistor of resistance $3.0\\,\\Omega$. Determine the current through t
+   Q physsl-u5-ohm-q7 [mcq] When a filament lamp is operated at a higher potential difference, its filament becomes hotter. Which statemen
+   Q physsl-u5-ohm-q8 [numeric] A component carries a current of $0.50$ A when the potential difference across it is $4.0$ V. Calculate its re
+   Q physsl-u5-ohm-q9 [numeric] A $12$ V supply delivers a current of $0.75$ A through a heater for $40$ s. Determine the charge that passes t
+   Q physsl-u5-ohm-q10 [mcq] A filament lamp draws a current of $0.20$ A when the p.d. across it is $4.0$ V, and a current of $0.25$ A when
+   Q physsl-u5-ohm-q11 [numeric] A $230$ V mains supply is connected across a heater of resistance $46\\,\\Omega$. The heater is switched on fo
+   Q physsl-u5-ohm-q12 [open] An electric kettle has a heating element of resistance $24\\,\\Omega$ and is connected to the $230$ V mains su
+   Q physsl-u5-ohm-q13 [mcq] Two filament lamps are marked $12$ V, $24$ W and $12$ V, $12$ W respectively. Both are operated at their rated
+   Q physsl-u5-ohm-q14 [numeric] A battery does $90$ J of work to move $15$ C of charge around a circuit. What is the potential difference acro
+   Q physsl-u5-ohm-q15 [mcq] An ohmic conductor at constant temperature has an $I$–$V$ graph that is best described as
+   Q physsl-u5-ohm-q16 [open] The current through a diode was measured at several forward potential differences. At a p.d. of $0.60$ V the c
+-- CONCEPT physsl-u5-circuits
+   SEC: Series circuits
+   SEC: Parallel circuits
+   SEC: Choosing an arrangement
+   WORKED: Two resistors of $6.0\\,\\Omega$ and $3.0\\,\\Omega$ are connected in parallel across a $12$ V supply. Find the total resistance and the tot
+   Q physsl-u5-circuits-q1 [mcq] In a parallel circuit, what is the same for every branch?
+   Q physsl-u5-circuits-q2 [mcq] Two resistors of $4.0\\,\\Omega$ each are connected in parallel. Calculate the total resistance.
+   Q physsl-u5-circuits-q3 [mcq] A circuit consists of two $6.0\\,\\Omega$ resistors connected in parallel, and this combination is connected i
+   Q physsl-u5-circuits-q4 [open] Two resistors, $R_1 = 6.0\\,\\Omega$ and $R_2 = 3.0\\,\\Omega$, are available. A $12$ V supply is connected fi
+   Q physsl-u5-circuits-q5 [mcq] In a series circuit containing several components, which quantity has the same value through every component?
+   Q physsl-u5-circuits-q6 [numeric] Two resistors of $8.0\\,\\Omega$ and $4.0\\,\\Omega$ are connected in parallel across a $12$ V supply. Calcula
+   Q physsl-u5-circuits-q7 [numeric] A $4.0\\,\\Omega$ resistor and a $12\\,\\Omega$ resistor are connected in parallel, and this combination is co
+   Q physsl-u5-circuits-q8 [numeric] Two $6.0\\,\\Omega$ resistors are connected in parallel, and this combination is connected in series with a th
+   Q physsl-u5-circuits-q9 [mcq] Household electrical appliances such as lamps and heaters are connected in parallel rather than in series. Wha
+   Q physsl-u5-circuits-q10 [mcq] Two identical filament lamps are connected in parallel across a battery. One lamp is unscrewed from its holder
+   Q physsl-u5-circuits-q11 [numeric] Three resistors of $2.0\\,\\Omega$, $4.0\\,\\Omega$ and $6.0\\,\\Omega$ are connected in series across a $12$ 
+   Q physsl-u5-circuits-q12 [open] A $5.0\\,\\Omega$ resistor and a $20\\,\\Omega$ resistor are connected in parallel across a $10$ V supply.
+   Q physsl-u5-circuits-q13 [mcq] Which statement about the equivalent resistance of resistors connected in parallel is always correct?
+   Q physsl-u5-circuits-q14 [numeric] A $3.0\\,\\Omega$ resistor and a $6.0\\,\\Omega$ resistor are connected first in series and then in parallel a
+   Q physsl-u5-circuits-q15 [mcq] Resistors of $12\\,\\Omega$, $6.0\\,\\Omega$ and $3.0\\,\\Omega$ are to be connected together. Which arrangeme
+   Q physsl-u5-circuits-q16 [open] A $10$ V supply is connected to a circuit in which a $4.0\\,\\Omega$ resistor and an $8.0\\,\\Omega$ resistor 
+
+===== src/content/courses/ib-phys-sl-2/unit-5/lesson-5-2.ts =====
+-- CONCEPT physsl-u5-lesson-5-2
+-- CONCEPT physsl-u5-emf-internal
+   SEC: e.m.f. versus terminal p.d.
+   SEC: Lost volts and short-circuit current
+   SEC: Practical cells
+   WORKED: A cell of e.m.f. $6.0$ V and internal resistance $1.0\\,\\Omega$ is connected to a $5.0\\,\\Omega$ resistor. Find the current, the terminal 
+   Q physsl-u5-emf-internal-q1 [mcq] What does the e.m.f. of a cell represent?
+   Q physsl-u5-emf-internal-q2 [mcq] A cell of e.m.f. $6.0$ V and internal resistance $2.0\\,\\Omega$ is connected to a $10\\,\\Omega$ resistor. Ca
+   Q physsl-u5-emf-internal-q3 [mcq] A battery has e.m.f. $12$ V and internal resistance $1.0\\,\\Omega$. It is connected to a $5.0\\,\\Omega$ resi
+   Q physsl-u5-emf-internal-q4 [open] A cell of e.m.f. $9.0$ V and internal resistance $1.5\\,\\Omega$ is connected to a $7.5\\,\\Omega$ resistor.
+   Q physsl-u5-emf-internal-q5 [mcq] What causes the internal resistance of a real cell?
+   Q physsl-u5-emf-internal-q6 [mcq] A cell of e.m.f. $5.0$ V and internal resistance $1.0\\,\\Omega$ is connected to a $4.0\\,\\Omega$ resistor. W
+   Q physsl-u5-emf-internal-q7 [numeric] A cell of e.m.f. $12$ V and internal resistance $2.0\\,\\Omega$ is connected to a $10\\,\\Omega$ resistor. Cal
+   Q physsl-u5-emf-internal-q8 [mcq] A cell reads $1.5$ V on a voltmeter when no current is drawn (open circuit). When it delivers a current of $0.
+   Q physsl-u5-emf-internal-q9 [numeric] The terminal p.d. of a cell was measured at two currents: $4.8$ V when the current was $0.40$ A, and $4.4$ V w
+   Q physsl-u5-emf-internal-q10 [numeric] A cell of e.m.f. $24$ V and internal resistance $1.0\\,\\Omega$ is connected to an $11\\,\\Omega$ resistor. Ca
+   Q physsl-u5-emf-internal-q11 [mcq] A cell of e.m.f. $6.0$ V and internal resistance $3.0\\,\\Omega$ is short-circuited (connected to a wire of ne
+   Q physsl-u5-emf-internal-q12 [open] A cell of e.m.f. $15$ V and internal resistance $0.50\\,\\Omega$ is connected to a variable resistor. The resi
+   Q physsl-u5-emf-internal-q13 [numeric] A $9.0$ V battery with internal resistance $0.50\\,\\Omega$ is connected to a torch bulb of resistance $17.5\\
+   Q physsl-u5-emf-internal-q14 [mcq] The 'lost volts' in a cell is given by which expression?
+   Q physsl-u5-emf-internal-q15 [numeric] A cell of e.m.f. $6.0$ V is connected to a $14\\,\\Omega$ resistor. The terminal p.d. across the resistor is m
+   Q physsl-u5-emf-internal-q16 [open] Two identical cells, each of e.m.f. $1.5$ V and internal resistance $0.50\\,\\Omega$, are connected in series 
+-- CONCEPT physsl-u5-induction
+   SEC: Force on a current-carrying conductor
+   SEC: Magnetic flux and Faraday's law
+   SEC: Lenz's law and energy conservation
+   WORKED: A coil of $200$ turns experiences a change in magnetic flux of $0.004$ Wb in $0.10$ s. Calculate the magnitude of the induced e.m.f.
+   Q physsl-u5-induction-q1 [mcq] A straight wire carrying current is placed perpendicular to a uniform magnetic field. What is the direction of
+   Q physsl-u5-induction-q2 [mcq] A wire of length $0.30$ m carrying a current of $5.0$ A is placed at right angles to a magnetic field of flux 
+   Q physsl-u5-induction-q3 [mcq] A coil of $200$ turns is moved so that the magnetic flux through it changes uniformly from $0.0050$ Wb to $0.0
+   Q physsl-u5-induction-q4 [open] A coil of $150$ turns is moved so that the magnetic flux linkage through it changes uniformly from $0.030$ Wb 
+   Q physsl-u5-induction-q5 [mcq] Fleming's left-hand rule is used to determine
+   Q physsl-u5-induction-q6 [numeric] A straight wire of length $0.50$ m carrying a current of $2.0$ A is placed perpendicular to a uniform magnetic
+   Q physsl-u5-induction-q7 [numeric] A wire of length $0.25$ m experiences a force of $0.60$ N when placed perpendicular to a magnetic field of flu
+   Q physsl-u5-induction-q8 [numeric] A flat loop of area $0.15$ m$^2$ is placed perpendicular to a uniform magnetic field of flux density $0.40$ T.
+   Q physsl-u5-induction-q9 [numeric] The magnetic flux through a coil of $100$ turns changes uniformly by $0.0020$ Wb in a time of $0.050$ s.
+   Q physsl-u5-induction-q10 [mcq] Lenz's law states that the direction of an induced e.m.f. is such that the induced current
+   Q physsl-u5-induction-q11 [mcq] The north pole of a bar magnet is moved towards a coil connected to a galvanometer. By Lenz's law, the induced
+   Q physsl-u5-induction-q12 [open] A coil of $50$ turns and area $0.010$ m$^2$ is placed perpendicular to a uniform magnetic field. The flux dens
+   Q physsl-u5-induction-q13 [numeric] The magnetic flux linkage through a coil of $80$ turns changes uniformly from $0.12$ Wb to $0.02$ Wb in $0.25$
+   Q physsl-u5-induction-q14 [mcq] In which situation is NO e.m.f. induced in a coil?
+   Q physsl-u5-induction-q15 [mcq] Two coils of the same area experience changing magnetic flux. Coil A has $100$ turns and its flux changes by $
+   Q physsl-u5-induction-q16 [open] A straight wire of length $0.40$ m carries a current of $3.0$ A. It is placed in a uniform magnetic field of f
+
+===== src/content/courses/ib-phys-sl-2/unit-5/lesson-5-3.ts =====
+-- CONCEPT physsl-u5-lesson-5-3
+-- CONCEPT physsl-u5-transformers
+   SEC: How a transformer works
+   SEC: Step-up and step-down
+   SEC: Real transformers and losses
+   WORKED: An ideal transformer has $200$ primary turns and $50$ secondary turns. The primary is connected to a $240$ V supply and draws $2.0$ A. Find 
+   Q physsl-u5-transformers-q1 [mcq] A step-up transformer has more turns on the secondary coil than on the primary coil. What happens to the volta
+   Q physsl-u5-transformers-q2 [mcq] An ideal transformer has $100$ primary turns and $400$ secondary turns. The primary is connected to a $12$ V s
+   Q physsl-u5-transformers-q3 [mcq] An ideal transformer has $200$ primary turns and $50$ secondary turns. The primary is connected to a $240$ V s
+   Q physsl-u5-transformers-q4 [open] An ideal transformer has $800$ turns on the primary coil and $40$ turns on the secondary coil. The primary is 
+   Q physsl-u5-transformers-q5 [mcq] Why does a transformer not work with a steady d.c. supply?
+   Q physsl-u5-transformers-q6 [mcq] An ideal transformer has $500$ primary turns and $100$ secondary turns. The primary is connected to a $240$ V 
+   Q physsl-u5-transformers-q7 [numeric] An ideal step-up transformer has $200$ primary turns and $800$ secondary turns. The primary is connected to a 
+   Q physsl-u5-transformers-q8 [numeric] An ideal transformer steps a $240$ V supply down to $12$ V. The primary current is $0.50$ A. Calculate the sec
+   Q physsl-u5-transformers-q9 [numeric] A real transformer has an input of $240$ V at $1.0$ A and an output of $48$ V at $4.5$ A. Calculate its effici
+   Q physsl-u5-transformers-q10 [mcq] Eddy currents in the iron core of a transformer are reduced by
+   Q physsl-u5-transformers-q11 [mcq] Which energy loss in a transformer is NOT reduced by laminating the iron core?
+   Q physsl-u5-transformers-q12 [open] An ideal step-down transformer has $4000$ primary turns and $200$ secondary turns. The primary is connected to
+   Q physsl-u5-transformers-q13 [numeric] A transformer is $95\\%$ efficient. Its primary is connected to a $200$ V supply drawing $0.80$ A. The seconda
+   Q physsl-u5-transformers-q14 [numeric] A transformer has a turns ratio $N_s/N_p = 0.25$. If the primary voltage is $400$ V, what is the secondary vol
+   Q physsl-u5-transformers-q15 [mcq] Two ideal transformers are each connected to a $12$ V supply. Transformer A has $100$ primary and $500$ second
+   Q physsl-u5-transformers-q16 [open] A power station delivers $200$ MW of electrical power at $25$ kV. A step-up transformer raises the voltage to 
+-- CONCEPT physsl-u5-ac
+   SEC: Alternating current
+   SEC: r.m.s. values
+   SEC: a.c. generators and uses
+   WORKED: A sinusoidal supply has peak voltage $24$ V. Find its r.m.s. voltage and the period if the frequency is $50$ Hz.
+   Q physsl-u5-ac-q1 [mcq] What distinguishes alternating current from direct current?
+   Q physsl-u5-ac-q2 [mcq] A sinusoidal a.c. supply has a peak voltage of $24$ V. Calculate its r.m.s. voltage.
+   Q physsl-u5-ac-q3 [mcq] The mains supply in a country has r.m.s. voltage $230$ V and frequency $50$ Hz.
+   Q physsl-u5-ac-q4 [open] An a.c. generator produces a sinusoidal e.m.f. with peak value $100$ V and frequency $60$ Hz. It is connected 
+   Q physsl-u5-ac-q5 [mcq] What is the frequency of the a.c. mains supply in most countries?
+   Q physsl-u5-ac-q6 [mcq] A sinusoidal a.c. supply has a peak voltage of $20$ V. Calculate its r.m.s. voltage.
+   Q physsl-u5-ac-q7 [numeric] A resistor of resistance $4.0\\,\\Omega$ is connected across a supply of r.m.s. voltage $12$ V. Calculate the 
+   Q physsl-u5-ac-q8 [mcq] A sinusoidal current has a peak value $I_0 = 5.0$ A. What is its r.m.s. value?
+   Q physsl-u5-ac-q9 [numeric] The mains supply in a country has r.m.s. voltage $230$ V and frequency $50$ Hz.
+   Q physsl-u5-ac-q10 [mcq] The r.m.s. value of an alternating voltage is defined as
+   Q physsl-u5-ac-q11 [numeric] An a.c. generator has a coil of $300$ turns. The magnetic flux linkage through the coil changes uniformly by $
+   Q physsl-u5-ac-q12 [open] A sinusoidal a.c. supply has peak voltage $60$ V and frequency $100$ Hz. It is connected across a resistor of 
+   Q physsl-u5-ac-q13 [numeric] A filament lamp is marked $60$ W, $230$ V (r.m.s.). The lamp is operated at its rated voltage. Calculate the r
+   Q physsl-u5-ac-q14 [mcq] Which statement about the waveform of a sinusoidal a.c. voltage is correct?
+   Q physsl-u5-ac-q15 [mcq] A sinusoidal supply has a peak voltage of $24$ V. In a resistor it dissipates the same power as which steady d
+   Q physsl-u5-ac-q16 [open] An electric heater has a resistance of $23\\,\\Omega$ and is connected to the $230$ V (r.m.s.) mains supply fo
+
+===== src/content/courses/ib-phys-sl-2/unit-6/index.ts =====
+-- CONCEPT physsl-u6
+
+===== src/content/courses/ib-phys-sl-2/unit-6/lesson-6-1.ts =====
+-- CONCEPT physsl-u6-lesson-6-1
+-- CONCEPT physsl-u6-photoelectric
+   SEC: Einstein's explanation
+   SEC: Key relationships
+   SEC: Evidence for the photon model
+   WORKED: Light of frequency $7.5 \\times 10^{14}$ Hz is incident on a metal with work function $3.6 \\times 10^{-19}$ J. Find the maximum kinetic ene
+   Q physsl-u6-photoelectric-q1 [mcq] In the photoelectric effect, what happens when the intensity of the incident radiation is increased (keeping t
+   Q physsl-u6-photoelectric-q2 [mcq] Calculate the energy of a photon of frequency $6.0 \\times 10^{14}$ Hz. ($h = 6.63 \\times 10^{-34}$ J s)
+   Q physsl-u6-photoelectric-q3 [mcq] Monochromatic light of frequency $8.0 \\times 10^{14}$ Hz is directed at a metal surface with work function $3
+   Q physsl-u6-photoelectric-q4 [open] Light of frequency $7.5 \\times 10^{14}$ Hz is incident on a metal surface of work function $3.6 \\times 10^{-
+   Q physsl-u6-photoelectric-q5 [mcq] What is meant by the work function of a metal surface?
+   Q physsl-u6-photoelectric-q6 [mcq] Calculate the energy of a photon of frequency $5.0 \\times 10^{14}$ Hz. ($h = 6.63 \\times 10^{-34}$ J s)
+   Q physsl-u6-photoelectric-q7 [numeric] Monochromatic light of frequency $7.0 \\times 10^{14}$ Hz is incident on a metal of work function $4.0 \\times
+   Q physsl-u6-photoelectric-q8 [numeric] A metal has a work function of $3.3 \\times 10^{-19}$ J. ($h = 6.63 \\times 10^{-34}$ J s, $c = 3.0 \\times 10
+   Q physsl-u6-photoelectric-q9 [numeric] Light of wavelength $500$ nm is incident on a metal surface of work function $2.0 \\times 10^{-19}$ J. ($h = 6
+   Q physsl-u6-photoelectric-q10 [numeric] Light of frequency $8.0 \\times 10^{14}$ Hz is incident on a metal of work function $5.0 \\times 10^{-19}$ J. 
+   Q physsl-u6-photoelectric-q11 [mcq] The frequency of the incident light on a metal surface is increased (remaining above the threshold frequency).
+   Q physsl-u6-photoelectric-q12 [mcq] The same light source shines on two different metals, A and B. Metal B has the larger work function. For the s
+   Q physsl-u6-photoelectric-q13 [numeric] The stopping potential for photoelectrons emitted from a metal is measured as $0.60$ V when light of wavelengt
+   Q physsl-u6-photoelectric-q14 [numeric] A laser of power $1.0 \\times 10^{-3}$ W emits light of wavelength $500$ nm. Assuming every photon ejects one 
+   Q physsl-u6-photoelectric-q15 [open] Light of frequency $6.0 \\times 10^{14}$ Hz is incident on a metal surface of work function $2.0 \\times 10^{-
+   Q physsl-u6-photoelectric-q16 [open] Light of wavelength $400$ nm is incident on a clean sodium surface of work function $3.7 \\times 10^{-19}$ J. 
+-- CONCEPT physsl-u6-spectra
+   SEC: Discrete energy levels
+   SEC: Emission and absorption spectra
+   SEC: The hydrogen spectrum
+   WORKED: An electron in a hydrogen atom transitions between two levels, emitting a photon of wavelength $656$ nm. Find the photon energy and frequenc
+   Q physsl-u6-spectra-q1 [mcq] What is an emission line spectrum?
+   Q physsl-u6-spectra-q2 [mcq] An electron in an atom makes a transition that releases energy $\\Delta E = 4.0 \\times 10^{-19}$ J. Calculate
+   Q physsl-u6-spectra-q3 [mcq] A photon is emitted when an electron in a hydrogen atom falls from a higher energy level to a lower one. The p
+   Q physsl-u6-spectra-q4 [open] In a hydrogen discharge tube, an electron makes a transition that emits a photon of wavelength $656$ nm (the r
+   Q physsl-u6-spectra-q5 [mcq] What causes an atom to emit a line spectrum rather than a continuous spectrum?
+   Q physsl-u6-spectra-q6 [mcq] An electron transition in an atom releases energy $\\Delta E = 2.0 \\times 10^{-19}$ J. Calculate the frequenc
+   Q physsl-u6-spectra-q7 [numeric] A photon is emitted with wavelength $450$ nm. ($h = 6.63 \\times 10^{-34}$ J s, $c = 3.0 \\times 10^{8}$ m s$^
+   Q physsl-u6-spectra-q8 [numeric] A transition in an atom releases energy $\\Delta E = 6.6 \\times 10^{-19}$ J. ($h = 6.63 \\times 10^{-34}$ J s
+   Q physsl-u6-spectra-q9 [numeric] In hydrogen, an electron transition emits an ultraviolet photon of wavelength $121.6$ nm. ($h = 6.63 \\times 1
+   Q physsl-u6-spectra-q10 [numeric] In the Bohr model of hydrogen the energy levels are $E_n = -13.6/n^2$ eV. An electron makes a transition from 
+   Q physsl-u6-spectra-q11 [mcq] What does an absorption spectrum look like, and how is it produced?
+   Q physsl-u6-spectra-q12 [mcq] Two photons have wavelengths $400$ nm and $800$ nm. Which statement about their energies is correct?
+   Q physsl-u6-spectra-q13 [numeric] Two visible lines of the hydrogen spectrum have wavelengths $656$ nm and $486$ nm. ($h = 6.63 \\times 10^{-34}
+   Q physsl-u6-spectra-q14 [numeric] White light passes through a cool gas and an absorption line is observed at a frequency of $6.8 \\times 10^{14
+   Q physsl-u6-spectra-q15 [open] A hot, low-pressure gas of an element emits light that is analysed with a spectrometer.
+   Q physsl-u6-spectra-q16 [open] Two prominent lines of the hydrogen spectrum are the Lyman-alpha line at $121.6$ nm and the Balmer H-alpha lin
+
+===== src/content/courses/ib-phys-sl-2/unit-6/lesson-6-2.ts =====
+-- CONCEPT physsl-u6-lesson-6-2
+-- CONCEPT physsl-u6-decay
+   SEC: Types of radioactive decay
+   SEC: Conservation laws in nuclear equations
+   SEC: Properties of alpha, beta and gamma
+   WORKED: Radium-226 ($^{226}_{88}$Ra) decays by alpha emission. Write the nuclear equation for the decay.
+   Q physsl-u6-decay-q1 [mcq] What happens to the mass number and proton number of a nucleus in alpha decay?
+   Q physsl-u6-decay-q2 [mcq] Which particle is emitted in beta-minus decay?
+   Q physsl-u6-decay-q3 [mcq] Carbon-14 ($^{14}_{6}$C) is a radioactive isotope that undergoes beta-minus decay.
+   Q physsl-u6-decay-q4 [open] Radium-226 ($^{226}_{88}$Ra) is an alpha emitter that decays to radon-222 ($^{222}_{86}$Rn).
+   Q physsl-u6-decay-q5 [mcq] Which type of radiation is stopped by a sheet of paper?
+   Q physsl-u6-decay-q6 [mcq] In beta-minus decay of a nucleus, what happens to the mass number $A$ and the proton number $Z$ of the nucleus
+   Q physsl-u6-decay-q7 [numeric] Uranium-238 ($^{238}_{92}$U) undergoes alpha decay.
+   Q physsl-u6-decay-q8 [numeric] An alpha particle is emitted in radioactive decay.
+   Q physsl-u6-decay-q9 [numeric] Carbon-14 ($^{14}_{6}$C) undergoes beta-minus decay to form nitrogen-14.
+   Q physsl-u6-decay-q10 [numeric] A nucleus ${}^{210}_{83}$Bi first undergoes beta-minus decay and the daughter then undergoes alpha decay.
+   Q physsl-u6-decay-q11 [mcq] Which statement about gamma radiation is correct?
+   Q physsl-u6-decay-q12 [mcq] Why is gamma radiation often emitted at the same time as an alpha or beta particle during radioactive decay?
+   Q physsl-u6-decay-q13 [numeric] Uranium-238 ($^{238}_{92}$U) undergoes two successive alpha decays followed by one beta-minus decay.
+   Q physsl-u6-decay-q14 [numeric] Carbon-14 is ${}^{14}_{6}$C and the nitrogen it decays into is ${}^{14}_{7}$N.
+   Q physsl-u6-decay-q15 [open] Carbon-14 ($^{14}_{6}$C) is used in radiocarbon dating.
+   Q physsl-u6-decay-q16 [open] Uranium-238 ($^{238}_{92}$U) is the start of a radioactive decay series. Its first alpha decay produces thoriu
+-- CONCEPT physsl-u6-half-life
+   SEC: Exponential decay and half-life
+   SEC: Decay constant and activity
+   SEC: Applications
+   WORKED: A sample initially contains $8.0 \\times 10^4$ undecayed nuclei of a nuclide with half-life $5.0$ days. How many remain after $15$ days?
+   Q physsl-u6-half-life-q1 [mcq] What is meant by the half-life of a radioactive nuclide?
+   Q physsl-u6-half-life-q2 [mcq] A radioactive sample has a half-life of $10$ days. What fraction of the original undecayed nuclei remain after
+   Q physsl-u6-half-life-q3 [mcq] A sample initially contains $1.2 \\times 10^{6}$ undecayed nuclei of a nuclide with half-life $4.0$ h.
+   Q physsl-u6-half-life-q4 [open] A radioactive sample initially contains $6.4 \\times 10^{4}$ undecayed nuclei with a half-life of $8.0$ days.
+   Q physsl-u6-half-life-q5 [mcq] What is the unit of activity of a radioactive sample?
+   Q physsl-u6-half-life-q6 [mcq] A radioactive sample has a half-life of $8.0$ days. What fraction of the original undecayed nuclei remain afte
+   Q physsl-u6-half-life-q7 [numeric] Radiocarbon dating uses carbon-14, which has a half-life of $5730$ years. A sample of wood contains $1/8$ of t
+   Q physsl-u6-half-life-q8 [numeric] A sample initially contains $4.8 \\times 10^{4}$ undecayed nuclei of a nuclide with half-life $3.0$ h.
+   Q physsl-u6-half-life-q9 [numeric] A radioactive nuclide has a half-life of $10$ s and a sample contains $2.0 \\times 10^{4}$ undecayed nuclei.
+   Q physsl-u6-half-life-q10 [numeric] The activity of a radioactive sample falls from $800$ Bq to $200$ Bq in $12$ days.
+   Q physsl-u6-half-life-q11 [mcq] Why does the half-life of a radioactive nuclide remain the same throughout the decay of a sample?
+   Q physsl-u6-half-life-q12 [mcq] The activity of a radioactive source falls to $1/16$ of its initial value. How many half-lives have elapsed?
+   Q physsl-u6-half-life-q13 [numeric] A radioactive source has an initial activity of $1.0 \\times 10^{6}$ Bq and a half-life of $8.0$ days.
+   Q physsl-u6-half-life-q14 [numeric] A nuclide has a half-life of $2.0$ days.
+   Q physsl-u6-half-life-q15 [open] An archaeological sample of wood contains only $1/16$ of the carbon-14 found in living wood. The half-life of 
+   Q physsl-u6-half-life-q16 [open] A sample initially contains $2.4 \\times 10^{7}$ undecayed nuclei of a nuclide with half-life $6.0$ h.
+
+===== src/content/courses/ib-phys-sl-2/unit-6/lesson-6-3.ts =====
+-- CONCEPT physsl-u6-lesson-6-3
+-- CONCEPT physsl-u6-fission-fusion
+   SEC: Nuclear fission
+   SEC: Mass defect and energy release
+   SEC: Nuclear fusion
+   WORKED: Each fission of a uranium-235 nucleus releases about $200$ MeV. Calculate the energy released per fission in joules, and the number of fissi
+   Q physsl-u6-fission-fusion-q1 [mcq] What is nuclear fission?
+   Q physsl-u6-fission-fusion-q2 [mcq] Each fission of a uranium-235 nucleus releases approximately $200$ MeV. The nucleus contains $235$ nucleons. A
+   Q physsl-u6-fission-fusion-q3 [mcq] In the Sun, hydrogen nuclei fuse to form helium. The mass of the products is slightly less than the mass of th
+   Q physsl-u6-fission-fusion-q4 [open] In a nuclear fission reactor, each fission of a uranium-235 nucleus releases about $200$ MeV of energy.
+   Q physsl-u6-fission-fusion-q5 [mcq] What is the role of the control rods in a nuclear fission reactor?
+   Q physsl-u6-fission-fusion-q6 [mcq] Why is a moderator used in a thermal fission reactor?
+   Q physsl-u6-fission-fusion-q7 [numeric] Each fission of a uranium-235 nucleus releases approximately $200$ MeV of energy. ($1$ eV $= 1.6 \\times 10^{-
+   Q physsl-u6-fission-fusion-q8 [numeric] Each fission of a uranium-235 nucleus releases about $200$ MeV and the nucleus contains $235$ nucleons.
+   Q physsl-u6-fission-fusion-q9 [numeric] In a fission reactor each fission of a uranium-235 nucleus releases $3.2 \\times 10^{-11}$ J. (Molar mass of U
+   Q physsl-u6-fission-fusion-q10 [numeric] In a fusion reaction the products have a mass defect of $\\Delta m = 2.0 \\times 10^{-29}$ kg. ($c = 3.0 \\tim
+   Q physsl-u6-fission-fusion-q11 [mcq] What is a nuclear chain reaction?
+   Q physsl-u6-fission-fusion-q12 [mcq] Why does nuclear fusion require temperatures of millions of kelvin?
+   Q physsl-u6-fission-fusion-q13 [numeric] A nuclear reactor must release energy at a rate of $1.0 \\times 10^{9}$ J s$^{-1}$, and each fission releases 
+   Q physsl-u6-fission-fusion-q14 [numeric] A particular fusion reaction releases $17.6$ MeV and involves 5 nucleons in total. Fission of a uranium-235 nu
+   Q physsl-u6-fission-fusion-q15 [open] A thermal fission reactor uses uranium-235 as fuel.
+   Q physsl-u6-fission-fusion-q16 [open] Both nuclear fission of heavy nuclei and nuclear fusion of light nuclei release energy.
+-- CONCEPT physsl-u6-space
+   SEC: Luminosity, brightness and distance
+   SEC: Redshift and the expanding universe
+   SEC: Stellar evolution and the HR diagram
+   WORKED: The Sun has apparent brightness $1400$ W m$^{-2}$ at Earth, where its distance is $1.5 \\times 10^{11}$ m. Calculate the Sun's luminosity.
+   Q physsl-u6-space-q1 [mcq] What does a redshift of a galaxy's spectral lines indicate?
+   Q physsl-u6-space-q2 [mcq] A star has luminosity $1.0 \\times 10^{26}$ W. At a distance of $1.0 \\times 10^{17}$ m its apparent brightnes
+   Q physsl-u6-space-q3 [mcq] A spectral line emitted by a distant galaxy at wavelength $500$ nm is observed on Earth at $550$ nm.
+   Q physsl-u6-space-q4 [open] A galaxy shows the hydrogen Balmer line normally at $656$ nm shifted to $700$ nm. Separately, the Sun has appa
+   Q physsl-u6-space-q5 [mcq] What is the luminosity of a star?
+   Q physsl-u6-space-q6 [mcq] Two identical stars are observed. Star B is twice as far away as star A. How does the apparent brightness of s
+   Q physsl-u6-space-q7 [numeric] A star-like object has luminosity $4.0 \\times 10^{26}$ W and is observed at a distance of $2.0 \\times 10^{11
+   Q physsl-u6-space-q8 [numeric] A spectral line emitted at $500$ nm is observed at $510$ nm.
+   Q physsl-u6-space-q9 [numeric] A hydrogen spectral line normally at $656$ nm is observed from a distant galaxy at $700$ nm.
+   Q physsl-u6-space-q10 [numeric] A star has luminosity $1.0 \\times 10^{27}$ W and its apparent brightness measured at Earth is $1.0 \\times 10
+   Q physsl-u6-space-q11 [mcq] On a Hertzsprung–Russell diagram, what powers the stars that lie on the main sequence?
+   Q physsl-u6-space-q12 [mcq] A galaxy shows a spectral line emitted at $400$ nm observed at $600$ nm. What is the redshift, and what does i
+   Q physsl-u6-space-q13 [numeric] A spectral line emitted at $500$ nm from a distant galaxy is observed on Earth at $600$ nm.
+   Q physsl-u6-space-q14 [numeric] A star similar to the Sun has luminosity $4.0 \\times 10^{26}$ W and is observed at a distance of $3.0 \\times
+   Q physsl-u6-space-q15 [open] The light from distant galaxies is shifted to longer wavelengths — this is called redshift.
+   Q physsl-u6-space-q16 [open] The Balmer line of hydrogen normally at $656$ nm is observed from a distant galaxy at $700$ nm. The Sun has ap

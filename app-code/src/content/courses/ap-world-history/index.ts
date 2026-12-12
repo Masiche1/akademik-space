@@ -9,7 +9,8 @@ export const apWorldHistory: Course = {
   shortTitle: "AP World History",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "A global survey from the Paleolithic era to the present — networks, empires, belief systems, and economic systems across all regions.",
+  description:
+    "A global survey from the Paleolithic era to the present — networks, empires, belief systems, and economic systems across all regions.",
   units: [unit1, unit2, unit3],
   ap: { exam: "world-history" },
 };

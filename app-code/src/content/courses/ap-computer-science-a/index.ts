@@ -9,7 +9,8 @@ export const apComputerScienceA: Course = {
   shortTitle: "AP CSA",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Java programming — primitive types, control structures, methods, arrays, ArrayLists, and object-oriented basics — the AP Computer Science A course in exam-style questions.",
+  description:
+    "Java programming — primitive types, control structures, methods, arrays, ArrayLists, and object-oriented basics — the AP Computer Science A course in exam-style questions.",
   units: [unit1, unit2, unit3],
   ap: { exam: "computer-science-a" },
 };

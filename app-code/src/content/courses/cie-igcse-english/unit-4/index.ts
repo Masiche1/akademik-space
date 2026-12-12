@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "ciege-u4",
   code: "4",
   title: "Argument and Discursive Writing",
-  description: "Argumentative essays, persuasive techniques and balanced discursive writing for IGCSE Paper 1.",
+  description:
+    "Argumentative essays, persuasive techniques and balanced discursive writing for IGCSE Paper 1.",
   lessons: [lesson41, lesson42, lesson43],
 };

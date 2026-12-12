@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, moonPhasesFigure, soundFigure } from "../figures.ts";
 
 export const lesson313: Lesson = {
   id: "edps6-u3-lesson-3-3",
@@ -22,10 +23,12 @@ export const lesson313: Lesson = {
           {
             heading: "Light behaviour",
             body: "Light travels straight at ~300,000 km/s. **Luminous** objects make own light; **non-luminous** reflect. **Reflection** bounces off surfaces (mirrors); **refraction** bends entering new medium (glass, water).",
+            figure: acctTable(["Key point"], [["Light travels straight at ~300,000 km/s."],["Luminous objects make own light; non-luminous reflect."],["Reflection bounces off surfaces (mirrors); refraction bends entering new medium…"]], { caption: "Light behaviour" }),
           },
           {
             heading: "Shadows and eclipses",
             body: "**Umbra** = total shadow; **penumbra** = partial. **Solar eclipse** = moon blocks sun; **lunar eclipse** = Earth's shadow on moon. Shadow size depends on light source size and distance.",
+            figure: moonPhasesFigure({ caption: "Shadows and eclipses" }),
           },
         ],
         keyFormulas: [
@@ -36,6 +39,7 @@ export const lesson313: Lesson = {
         workedExample: {
           problem: "Why does a straw look bent in water?",
           solution: "Light refracts entering/leaving water, bending image.",
+          figure: acctTable(["Key point"], [["Light refracts entering/leaving water, bending image."]], { caption: "Why does a straw look bent in water?" }),
         },
       },
       questions: [
@@ -172,10 +176,12 @@ export const lesson313: Lesson = {
           {
             heading: "Sound",
             body: "Sound = vibrations through medium (air/water/solid). **Pitch** = frequency (high/low); **volume** = amplitude (loud/quiet). Can't travel through vacuum. **Echo** = reflected sound; **echolocation** = animals using echoes.",
+            figure: soundFigure({ caption: "Sound" }),
           },
           {
             heading: "Space",
             body: "Solar system: Sun + 8 planets (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune). Earth 3rd — only known life. Moon orbits Earth → phases. Stars = distant suns; galaxies = groups of stars.",
+            figure: moonPhasesFigure({ caption: "Space" }),
           },
         ],
         keyFormulas: [
@@ -186,6 +192,7 @@ export const lesson313: Lesson = {
         workedExample: {
           problem: "Why can't we hear sound in space?",
           solution: "Space is vacuum — no medium for vibrations.",
+          figure: soundFigure({ caption: "Why can't we hear sound in space?" }),
         },
       },
       questions: [
@@ -305,6 +312,42 @@ export const lesson313: Lesson = {
             finalAnswer:
               "As Moon orbits Earth, we see different amounts of its sunlit side — new, crescent, quarter, gibbous, full",
             commonErrors: ["No orbit link."],
+          },
+        },
+        {
+          id: "edps6-u3-ss-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Light, Sound and Earth Space — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

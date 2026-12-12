@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, dataGraph } from "../figures.ts";
 
 export const lesson133: Lesson = {
   id: "edps3-u1-lesson-1-3",
@@ -25,10 +26,12 @@ export const lesson133: Lesson = {
           {
             heading: "Habitats",
             body: "A **habitat** provides food, water, shelter and space. Different habitats: pond, woodland, desert, ocean, garden. Each supports different animals and plants suited to its conditions.",
+            figure: acctTable(["Key point"], [["A habitat provides food, water, shelter and space."],["Different habitats: pond, woodland, desert, ocean, garden."],["Each supports different animals and plants suited to its conditions."]], { caption: "Habitats" }),
           },
           {
             heading: "Adaptations",
             body: "**Adaptations** are features that help survival: camel's hump stores fat for desert; penguin's feathers insulate in cold; cactus stores water. Camouflage helps hide from predators.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Adaptations", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -39,6 +42,7 @@ export const lesson133: Lesson = {
         workedExample: {
           problem: "Why do polar bears have thick fur?",
           solution: "Insulation adaptation for cold Arctic habitat.",
+          figure: acctTable(["Key point"], [["Insulation adaptation for cold Arctic habitat."]], { caption: "Why do polar bears have thick fur?" }),
         },
       },
       questions: [
@@ -197,10 +201,12 @@ export const lesson133: Lesson = {
           {
             heading: "Food chains",
             body: "A **food chain** shows energy flow: **producer → primary consumer → secondary consumer → top predator**. Arrows point towards the eater (show energy flow). Producers (plants) make their own food via photosynthesis.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Food chains", arrowLabel: "energy" }),
           },
           {
             heading: "Decomposers",
             body: "**Decomposers** (fungi, bacteria, worms) break down dead matter, returning nutrients to soil. Without them, dead plants/animals would pile up.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Decomposers", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -211,6 +217,7 @@ export const lesson133: Lesson = {
         workedExample: {
           problem: "Order: grass → rabbit → fox → (nothing eats fox).",
           solution: "Grass (producer) → rabbit (herbivore) → fox (carnivore).",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Order: grass → rabbit → fox → (nothing eats fox).", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -346,6 +353,42 @@ export const lesson133: Lesson = {
             finalAnswer:
               "Rabbit population would rise without foxes; grass would be eaten more; ecosystem imbalances",
             commonErrors: ["No chain reasoning."],
+          },
+        },
+        {
+          id: "edps3-u1-fc-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Habitats and Food Chains — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

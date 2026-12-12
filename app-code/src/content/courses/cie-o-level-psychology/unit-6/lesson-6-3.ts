@@ -257,7 +257,13 @@ export const lesson63: Lesson = {
                 statement: "Block dopamine receptors for schizophrenia.",
               },
             ],
-            steps: [{ reasoning: "Antipsychotics for schizophrenia.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Antipsychotics for schizophrenia.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(c)** Antipsychotics",
             commonErrors: ["Confusing drug classes."],
           },
@@ -285,7 +291,9 @@ export const lesson63: Lesson = {
                 statement: "Enhance GABA → reduce anxiety.",
               },
             ],
-            steps: [{ reasoning: "GABA enhancement.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "GABA enhancement.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "**(b)** GABA",
             commonErrors: ["Confusing with SSRIs."],
           },
@@ -334,7 +342,11 @@ export const lesson63: Lesson = {
             ],
             steps: [
               { reasoning: "Three drug classes.", marks: 1, markCode: "AO1" },
-              { reasoning: "Fluoxetine and sertraline.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Fluoxetine and sertraline.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 2",
             commonErrors: ["Wrong counts."],
@@ -364,8 +376,16 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Dependence is the key issue.", marks: 1, markCode: "AO1" },
-              { reasoning: "Usually short-term use only.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Dependence is the key issue.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Usually short-term use only.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** dependence and withdrawal symptoms",
             commonErrors: ["Confusing with antipsychotic side effects."],
@@ -393,7 +413,11 @@ export const lesson63: Lesson = {
             ],
             steps: [
               { reasoning: "Three drug classes.", marks: 1, markCode: "AO1" },
-              { reasoning: "Plus ECT and psychosurgery.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Plus ECT and psychosurgery.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 5",
             commonErrors: ["Forgetting ECT/psychosurgery."],
@@ -423,8 +447,16 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "ECT for severe drug-resistant depression.", marks: 1, markCode: "AO1" },
-              { reasoning: "Controversial due to memory loss.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "ECT for severe drug-resistant depression.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Controversial due to memory loss.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** severe depression unresponsive to drugs",
             commonErrors: ["Thinking ECT is first-line treatment."],
@@ -453,8 +485,16 @@ export const lesson63: Lesson = {
             ],
             steps: [
               { reasoning: "Three drug classes.", marks: 1, markCode: "AO1" },
-              { reasoning: "Five biological treatments.", marks: 1, markCode: "AO1" },
-              { reasoning: "Two antipsychotic side effects.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Five biological treatments.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Two antipsychotic side effects.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 5 (c) 2",
             commonErrors: ["Missing ECT/psychosurgery."],
@@ -468,7 +508,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "treats symptoms without addressing the underlying causes" },
+              {
+                id: "a",
+                text: "treats symptoms without addressing the underlying causes",
+              },
               { id: "b", text: "is too expensive for most patients" },
               { id: "c", text: "has no side effects" },
               { id: "d", text: "works instantly for everyone" },
@@ -484,10 +527,19 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Drugs manage symptoms only.", marks: 1, markCode: "AO1" },
-              { reasoning: "Relapse risk when stopped.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Drugs manage symptoms only.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Relapse risk when stopped.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** treats symptoms without addressing the underlying causes",
+            finalAnswer:
+              "**(a)** treats symptoms without addressing the underlying causes",
             commonErrors: ["Claiming drugs are always ineffective."],
           },
         },
@@ -514,8 +566,16 @@ export const lesson63: Lesson = {
             ],
             steps: [
               { reasoning: "Three drug classes.", marks: 1, markCode: "AO1" },
-              { reasoning: "Fluoxetine, sertraline.", marks: 1, markCode: "AO1" },
-              { reasoning: "Dependence and withdrawal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Fluoxetine, sertraline.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Dependence and withdrawal.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 2 (c) 2",
             commonErrors: ["Wrong counts."],
@@ -531,7 +591,10 @@ export const lesson63: Lesson = {
             choices: [
               { id: "a", text: "psychological therapy has no evidence" },
               { id: "b", text: "drugs are always harmful" },
-              { id: "c", text: "drugs manage symptoms while therapy addresses underlying thoughts and behaviours" },
+              {
+                id: "c",
+                text: "drugs manage symptoms while therapy addresses underlying thoughts and behaviours",
+              },
               { id: "d", text: "drugs alone cure all disorders" },
             ],
             correctChoiceId: "c",
@@ -545,10 +608,19 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Drugs manage symptoms.", marks: 1, markCode: "AO1" },
-              { reasoning: "Therapy addresses causes.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Drugs manage symptoms.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Therapy addresses causes.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** drugs manage symptoms while therapy addresses underlying thoughts and behaviours",
+            finalAnswer:
+              "**(c)** drugs manage symptoms while therapy addresses underlying thoughts and behaviours",
             commonErrors: ["Thinking one approach suffices."],
           },
         },
@@ -813,7 +885,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "gradual exposure to the feared stimulus with relaxation" },
+              {
+                id: "a",
+                text: "gradual exposure to the feared stimulus with relaxation",
+              },
               { id: "b", text: "immediate intense exposure with drugs" },
               { id: "c", text: "free association and dream analysis" },
               { id: "d", text: "token rewards for avoidance" },
@@ -828,8 +903,15 @@ export const lesson63: Lesson = {
                 statement: "Gradual exposure + relaxation hierarchy.",
               },
             ],
-            steps: [{ reasoning: "Gradual exposure with relaxation.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(a)** gradual exposure to the feared stimulus with relaxation",
+            steps: [
+              {
+                reasoning: "Gradual exposure with relaxation.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(a)** gradual exposure to the feared stimulus with relaxation",
             commonErrors: ["Confusing with flooding."],
           },
         },
@@ -856,7 +938,9 @@ export const lesson63: Lesson = {
                 statement: "Free association, dreams, transference.",
               },
             ],
-            steps: [{ reasoning: "Freudian techniques.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Freudian techniques.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "**(c)** psychoanalysis",
             commonErrors: ["Confusing with CBT techniques."],
           },
@@ -904,8 +988,16 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Desensitisation, flooding, token economy.", marks: 1, markCode: "AO1" },
-              { reasoning: "Six approaches listed.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Desensitisation, flooding, token economy.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Six approaches listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 6",
             commonErrors: ["Missing person-centred therapy."],
@@ -919,7 +1011,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "immediate, intense exposure to the feared stimulus" },
+              {
+                id: "a",
+                text: "immediate, intense exposure to the feared stimulus",
+              },
               { id: "b", text: "rewarding non-fearful behaviour" },
               { id: "c", text: "exploring childhood conflicts" },
               { id: "d", text: "gradual exposure over many sessions" },
@@ -935,10 +1030,19 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Flooding = direct intense exposure.", marks: 1, markCode: "AO1" },
-              { reasoning: "Faster but more distressing.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Flooding = direct intense exposure.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Faster but more distressing.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** immediate, intense exposure to the feared stimulus",
+            finalAnswer:
+              "**(a)** immediate, intense exposure to the feared stimulus",
             commonErrors: ["Confusing with desensitisation."],
           },
         },
@@ -963,8 +1067,16 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "CBT typically 12-20 sessions.", marks: 1, markCode: "AO1" },
-              { reasoning: "Three behavioural therapies.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "CBT typically 12-20 sessions.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Three behavioural therapies.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 12 (b) 3",
             commonErrors: ["Wrong session range."],
@@ -994,8 +1106,16 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Tokens = secondary reinforcers.", marks: 1, markCode: "AO1" },
-              { reasoning: "Used in institutions/with children.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Tokens = secondary reinforcers.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Used in institutions/with children.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(c)** tokens as rewards for desired behaviour",
             commonErrors: ["Confusing with punishment-based methods."],
@@ -1023,8 +1143,16 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "12-20 sessions typical.", marks: 1, markCode: "AO1" },
-              { reasoning: "Three behavioural therapies.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "12-20 sessions typical.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Three behavioural therapies.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Six approaches.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "(a) 12 (b) 3 (c) 6",
@@ -1041,7 +1169,10 @@ export const lesson63: Lesson = {
             choices: [
               { id: "a", text: "quick, cheap and well-tested" },
               { id: "b", text: "the most evidence-based therapy" },
-              { id: "c", text: "long-term, expensive and difficult to test scientifically" },
+              {
+                id: "c",
+                text: "long-term, expensive and difficult to test scientifically",
+              },
               { id: "d", text: "based on objective measurement" },
             ],
             correctChoiceId: "c",
@@ -1055,10 +1186,19 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Unconscious claims hard to test.", marks: 1, markCode: "AO1" },
-              { reasoning: "Expensive and lengthy.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Unconscious claims hard to test.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Expensive and lengthy.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** long-term, expensive and difficult to test scientifically",
+            finalAnswer:
+              "**(c)** long-term, expensive and difficult to test scientifically",
             commonErrors: ["Confusing with CBT's evidence base."],
           },
         },
@@ -1084,9 +1224,17 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Three behavioural therapies.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Three behavioural therapies.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Six approaches.", marks: 1, markCode: "AO1" },
-              { reasoning: "Three psychoanalytic techniques.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Three psychoanalytic techniques.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 6 (c) 3",
             commonErrors: ["Missing transference."],
@@ -1100,7 +1248,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "unconditional positive regard and active listening" },
+              {
+                id: "a",
+                text: "unconditional positive regard and active listening",
+              },
               { id: "b", text: "free association" },
               { id: "c", text: "challenging irrational thoughts" },
               { id: "d", text: "gradual exposure hierarchies" },
@@ -1116,10 +1267,15 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Rogers' core conditions.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Rogers' core conditions.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Client-led approach.", marks: 1, markCode: "AO2" },
             ],
-            finalAnswer: "**(a)** unconditional positive regard and active listening",
+            finalAnswer:
+              "**(a)** unconditional positive regard and active listening",
             commonErrors: ["Confusing with CBT."],
           },
         },
@@ -1404,7 +1560,13 @@ export const lesson63: Lesson = {
                 statement: "Three interacting levels of cause.",
               },
             ],
-            steps: [{ reasoning: "Bio + psycho + social.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Bio + psycho + social.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(a)** biological, psychological and social",
             commonErrors: ["Single-cause views."],
           },
@@ -1432,7 +1594,13 @@ export const lesson63: Lesson = {
                 statement: "Most evidence-based psychological treatment.",
               },
             ],
-            steps: [{ reasoning: "CBT most evidence-based.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "CBT most evidence-based.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(a)** CBT",
             commonErrors: ["Choosing psychoanalysis."],
           },
@@ -1481,7 +1649,11 @@ export const lesson63: Lesson = {
             ],
             steps: [
               { reasoning: "Bio, psycho, social.", marks: 1, markCode: "AO1" },
-              { reasoning: "Five approaches listed.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Five approaches listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 5",
             commonErrors: ["Wrong counts."],
@@ -1511,8 +1683,16 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "CBT targets underlying thoughts.", marks: 1, markCode: "AO1" },
-              { reasoning: "Better relapse prevention.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "CBT targets underlying thoughts.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Better relapse prevention.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(c)** preventing relapse after treatment ends",
             commonErrors: ["Confusing speed with durability."],
@@ -1570,8 +1750,16 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Cost and availability issues.", marks: 1, markCode: "AO1" },
-              { reasoning: "Time-limited but requires expertise.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Cost and availability issues.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Time-limited but requires expertise.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** is expensive and requires trained therapists",
             commonErrors: ["Claiming CBT is free and instant."],
@@ -1601,7 +1789,11 @@ export const lesson63: Lesson = {
             steps: [
               { reasoning: "Bio, psycho, social.", marks: 1, markCode: "AO1" },
               { reasoning: "Five approaches.", marks: 1, markCode: "AO1" },
-              { reasoning: "Combined targets all three.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Combined targets all three.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 5 (c) 3",
             commonErrors: ["Wrong counts."],
@@ -1617,7 +1809,10 @@ export const lesson63: Lesson = {
             choices: [
               { id: "a", text: "has no side effects" },
               { id: "b", text: "is completely ineffective" },
-              { id: "c", text: "treats symptoms rather than underlying causes" },
+              {
+                id: "c",
+                text: "treats symptoms rather than underlying causes",
+              },
               { id: "d", text: "is too slow to work" },
             ],
             correctChoiceId: "c",
@@ -1631,10 +1826,19 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Drugs don't address causes.", marks: 1, markCode: "AO1" },
-              { reasoning: "Relapse common when stopped.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Drugs don't address causes.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Relapse common when stopped.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** treats symptoms rather than underlying causes",
+            finalAnswer:
+              "**(c)** treats symptoms rather than underlying causes",
             commonErrors: ["Claiming drugs never work."],
           },
         },
@@ -1662,7 +1866,12 @@ export const lesson63: Lesson = {
             steps: [
               { reasoning: "Three levels.", marks: 1, markCode: "AO1" },
               { reasoning: "Five approaches.", marks: 1, markCode: "AO1" },
-              { reasoning: "CBT, desensitisation, flooding, token economy, psychoanalysis, person-centred.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "CBT, desensitisation, flooding, token economy, psychoanalysis, person-centred.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 5 (c) 6",
             commonErrors: ["Missing a psychological treatment."],
@@ -1676,7 +1885,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "less evidence-based than medical or psychological treatments" },
+              {
+                id: "a",
+                text: "less evidence-based than medical or psychological treatments",
+              },
               { id: "b", text: "the most effective option" },
               { id: "c", text: "too expensive for anyone to afford" },
               { id: "d", text: "having dangerous side effects" },
@@ -1692,10 +1904,19 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Less empirical support.", marks: 1, markCode: "AO1" },
-              { reasoning: "Still part of biopsychosocial care.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Less empirical support.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Still part of biopsychosocial care.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** less evidence-based than medical or psychological treatments",
+            finalAnswer:
+              "**(a)** less evidence-based than medical or psychological treatments",
             commonErrors: ["Claiming they are useless."],
           },
         },
@@ -1715,7 +1936,8 @@ export const lesson63: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Disorders have biological, psychological, social causes.",
+                reasoning:
+                  "Disorders have biological, psychological, social causes.",
                 marks: 1,
                 markCode: "AO1",
               },

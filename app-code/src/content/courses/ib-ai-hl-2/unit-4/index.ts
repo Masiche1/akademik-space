@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "aihl-u4",
   code: "4",
   title: "Graph Theory",
-  description: "Use degrees, adjacency matrices and transition matrices to analyse graphs; find minimum spanning trees and optimal inspection routes; and bound the travelling salesman problem.",
+  description:
+    "Use degrees, adjacency matrices and transition matrices to analyse graphs; find minimum spanning trees and optimal inspection routes; and bound the travelling salesman problem.",
   lessons: [lesson41, lesson42, lesson43],
 };

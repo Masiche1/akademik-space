@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { chainFigure, dataGraph } from "../figures.ts";
 
 export const lesson61: Lesson = {
   id: "s7-u6-lesson-6-1",
@@ -56,10 +57,12 @@ export const lesson61: Lesson = {
           {
             heading: "Producers, consumers and decomposers",
             body: "Every ecosystem depends on three groups of organisms:\n\n- **Producers** (autotrophs): plants, algae and some bacteria make their own food through photosynthesis. They capture energy from sunlight.\n- **Consumers** (heterotrophs): herbivores eat plants; carnivores eat animals; omnivores eat both.\n- **Decomposers**: fungi and bacteria break down dead organisms and waste, returning nutrients to the soil for producers to reuse.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Producers, consumers and decomposers", arrowLabel: "energy" }),
           },
           {
             heading: "Trophic levels in a food chain",
-            body: "A food chain shows energy transfer:\n\n$$\text{grass} \rightarrow \text{rabbit} \rightarrow \text{fox}$$\n\n- **Level 1**: Producers (grass)\n- **Level 2**: Primary consumers (herbivores like rabbit)\n- **Level 3**: Secondary consumers (carnivores like fox)\n- **Level 4+**: Tertiary consumers (top predators)\n\nDecomposers break down organisms at every level, recycling nutrients back to producers.",
+            body: "A food chain shows energy transfer:\n\n$$\\text{grass} \\rightarrow \\text{rabbit} \\rightarrow \\text{fox}$$\n\n- **Level 1**: Producers (grass)\n- **Level 2**: Primary consumers (herbivores like rabbit)\n- **Level 3**: Secondary consumers (carnivores like fox)\n- **Level 4+**: Tertiary consumers (top predators)\n\nDecomposers break down organisms at every level, recycling nutrients back to producers.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Trophic levels in a food chain", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -82,6 +85,7 @@ export const lesson61: Lesson = {
             "Identify the trophic level of each organism in: algae → shrimp → fish → heron.",
           solution:
             "Algae = producer (level 1), shrimp = primary consumer (level 2), fish = secondary consumer (level 3), heron = tertiary consumer (level 4).",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Identify the trophic level of each organism in: algae → shrimp → fish…", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -291,10 +295,12 @@ export const lesson61: Lesson = {
           {
             heading: "The 10% rule",
             body: "Only about **10% of the energy** at one trophic level is transferred to the next. The rest is lost as:\n\n- **Heat** from metabolic processes (most loss)\n- **Waste** (feces, urine)\n- **Unused energy** (not all food is eaten or digested)\n\nThis is why food chains rarely exceed 4-5 trophic levels — there isn't enough energy to support more.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "The 10 rule", arrowLabel: "energy" }),
           },
           {
             heading: "Energy pyramid",
-            body: "An **energy pyramid** shows the decreasing energy at each level:\n\n$$1000\text{ kcal} \rightarrow 100\text{ kcal} \rightarrow 10\text{ kcal} \rightarrow 1\text{ kcal}$$\n\nThe wide base represents producers with the most energy; the narrow top represents top predators with the least. This explains why there are always more producers than herbivores, and more herbivores than carnivores.",
+            body: "An **energy pyramid** shows the decreasing energy at each level:\n\n$$1000\\text{ kcal} \\rightarrow 100\\text{ kcal} \\rightarrow 10\\text{ kcal} \\rightarrow 1\\text{ kcal}$$\n\nThe wide base represents producers with the most energy; the narrow top represents top predators with the least. This explains why there are always more producers than herbivores, and more herbivores than carnivores.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Energy pyramid", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -316,6 +322,7 @@ export const lesson61: Lesson = {
             "If producers capture 10,000 kcal of energy, how much reaches secondary consumers?",
           solution:
             "10,000 × 10% = 1,000 kcal to primary consumers; 1,000 × 10% = 100 kcal to secondary consumers.",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "If producers capture 10,000 kcal of energy, how much reaches secondar…", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -525,10 +532,12 @@ export const lesson61: Lesson = {
           {
             heading: "Food webs vs food chains",
             body: "A **food chain** is a single linear sequence. Real ecosystems have **food webs** — interconnected food chains where organisms eat and are eaten by multiple species.\n\nExample: A grasshopper eats grass; it is eaten by a mouse, a bird and a spider. Each of those is eaten by different predators. This complexity provides stability.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Food webs vs food chains", arrowLabel: "energy" }),
           },
           {
             heading: "Ecosystem stability",
             body: "Food webs contribute to stability because:\n\n- If one prey species declines, predators can switch to other food sources.\n- If one predator disappears, prey populations may be controlled by other predators.\n- Diversity of feeding relationships buffers against disturbances.\n\nIn contrast, a simple food chain is fragile: remove one species and the whole chain can collapse.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Ecosystem stability", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -552,6 +561,7 @@ export const lesson61: Lesson = {
           problem: "Why is a food web more stable than a food chain?",
           solution:
             "Organisms have multiple food sources and predators, so the loss of one species doesn't collapse the entire system.",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Why is a food web more stable than a food chain?", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -745,6 +755,43 @@ export const lesson61: Lesson = {
             finalAnswer:
               "(a) Chain = linear; web = network (b) Web more stable — redundancy (c) Chain collapses; web adjusts.",
             commonErrors: ["Saying food chains are always more stable."],
+          },
+        },
+        {
+          id: "s7-u6-web-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Energy Flow in Ecosystems — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

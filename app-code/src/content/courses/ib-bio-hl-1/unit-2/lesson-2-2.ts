@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "biohl-u2-lesson-2-2",
@@ -48,14 +53,51 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Photosystem II and photolysis",
+            figure: processFigure(
+              [
+                { title: "Light absorbed by antenna pigments", subtitle: "Energy funnels to P680", icon: "zap" },
+                { title: "P680 donates excited electron", subtitle: "Electron enters transport chain", icon: "arrow-right" },
+                { title: "Photolysis of water", subtitle: "2H2O → O2 + 4H+ + 4e-", icon: "droplets" },
+                { title: "Oxygen released", subtitle: "Protons and electrons replace P680", icon: "check-circle" },
+              ],
+              { caption: "Photosystem II and photolysis of water" },
+            ),
             body: "Light absorbed by antenna pigments in photosystem II is funnelled to the reaction centre chlorophyll P680, which becomes excited and donates an electron to pheophytin, beginning electron transport down the thylakoid membrane. The electron hole left in P680 is filled by electrons released from water: photolysis splits $H_2O$ into oxygen, protons and electrons. Oxygen diffuses out of the chloroplast; protons contribute to the gradient across the thylakoid membrane.",
           },
           {
             heading: "Photosystem I and NADPH",
+            figure: processFigure(
+              [
+                { title: "Electrons arrive from transport chain", subtitle: "Protons pumped into lumen meanwhile", icon: "arrow-right" },
+                { title: "P700 re-energises electrons", subtitle: "Second light-driven boost", icon: "zap" },
+                { title: "Electrons to ferredoxin", subtitle: "Then to NADP+ reductase", icon: "repeat" },
+                { title: "NADPH formed in stroma", subtitle: "ATP made via chemiosmosis", icon: "battery" },
+              ],
+              { caption: "Photosystem I and NADPH formation" },
+            ),
             body: "The electron transport chain between the photosystems pumps protons into the thylakoid lumen. Electrons reaching photosystem I re-energise at P700 and are passed to ferredoxin, then to $NADP^+$ reductase, which reduces $NADP^+$ to NADPH using protons from the stroma. The overall non-cyclic flow — water to $NADP^+$ via both photosystems — forms the Z-scheme and yields ATP (via chemiosmosis), NADPH and oxygen.",
           },
           {
             heading: "Accessory pigments and light harvesting",
+            figure: compareTables(
+              {
+                title: "Reaction centre",
+                columns: ["Pigment", "Role"],
+                rows: [
+                  ["Chlorophyll a", "Does the photochemistry (P680/P700)"],
+                  ["Water splitting", "Supplies replacement electrons"],
+                ],
+              },
+              {
+                title: "Antenna complexes",
+                columns: ["Pigment", "Role"],
+                rows: [
+                  ["Chlorophyll b", "Absorbs extra wavelengths"],
+                  ["Carotenoids", "Absorb blue-green light; dissipate excess energy as heat"],
+                ],
+              },
+              { caption: "Reaction centres versus light-harvesting antennae" },
+            ),
             body: "Chlorophyll a in the reaction centres does the photochemistry, while chlorophyll b and carotenoids in the antenna complexes absorb additional wavelengths and funnel the energy to the reaction centre. This antenna system vastly increases the effective absorption cross-section and lets the plant use a broad spectrum of light. Accessory pigments also protect against photo-oxidative damage by dissipating excess energy as heat.",
           },
         ],
@@ -79,6 +121,15 @@ export const lesson22: Lesson = {
         workedExample: {
           problem:
             "Photolysis releases electrons that ultimately reduce $NADP^+$. How many molecules of NADPH are formed from the electrons released by the photolysis of 2 molecules of water?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Water molecules photolysed", "2"],
+              ["Electrons per water molecule", "2"],
+              ["Electrons needed per NADPH", "2"],
+            ],
+            { caption: "Data for the NADPH calculation" },
+          ),
           solution:
             "Two water molecules release $4$ electrons ($2H_2O \\rightarrow O_2 + 4H^+ + 4e^-$). Since each NADPH needs 2 electrons, $4 \\div 2 = 2$ NADPH are formed.",
         },
@@ -135,6 +186,15 @@ export const lesson22: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "Photolysis of water in photosystem II releases electrons, protons and oxygen. Calculate the number of electrons and the number of NADPH molecules that can be produced from the photolysis of 3 molecules of water.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Water molecules photolysed", "3"],
+              ["Photolysis equation", "$2H_2O \\rightarrow O_2 + 4H^+ + 4e^-$"],
+              ["Electrons per NADPH", "2"],
+            ],
+            { caption: "Data for the photolysis calculation" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -984,14 +1044,42 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Non-cyclic electron flow",
+            figure: processFigure(
+              [
+                { title: "Water donor", subtitle: "Photolysis at PSII", icon: "droplets" },
+                { title: "PSII → transport chain → PSI", subtitle: "Two light-driven boosts (Z-scheme)", icon: "zap" },
+                { title: "NADP+ acceptor", subtitle: "Becomes NADPH in stroma", icon: "arrow-right" },
+                { title: "Products: ATP + NADPH + O2", subtitle: "Used by the Calvin cycle", icon: "check-circle" },
+              ],
+              { caption: "Non-cyclic (Z-scheme) electron flow" },
+            ),
             body: "In non-cyclic photophosphorylation, electrons travel from water through photosystem II, the transport chain, photosystem I and finally to $NADP^+$. Because water is the ultimate donor, this process produces ATP, NADPH and oxygen. The products of the light reactions — ATP and NADPH — are then used in the Calvin cycle.",
           },
           {
             heading: "Cyclic electron flow",
+            figure: processFigure(
+              [
+                { title: "PSI re-energises electrons", subtitle: "Light absorbed at P700", icon: "zap" },
+                { title: "Electrons to ferredoxin", subtitle: "Returned to transport chain", icon: "repeat" },
+                { title: "Protons pumped into lumen", subtitle: "Gradient maintained", icon: "droplets" },
+                { title: "ATP only", subtitle: "No NADPH, no oxygen", icon: "battery" },
+              ],
+              { caption: "Cyclic electron flow around photosystem I", layout: "cycle", loop: true },
+            ),
             body: "When the cell needs more ATP relative to NADPH, electrons from ferredoxin are returned to the transport chain instead of reducing $NADP^+$. This cyclic flow around photosystem I still pumps protons and produces ATP, but no NADPH or oxygen. The balance between cyclic and non-cyclic flow lets the chloroplast adjust the ATP:NADPH ratio to the needs of carbon fixation.",
           },
           {
             heading: "Chemiosmosis in the chloroplast",
+            figure: acctTable(
+              ["Feature", "Thylakoid lumen", "Stroma"],
+              [
+                ["H+ concentration", "High (acidic)", "Low"],
+                ["Charge relative to other side", "Positive", "Negative"],
+                ["ATP synthase orientation", "CF0CF1 faces stroma", "Catalytic head in stroma"],
+                ["Proton flow", "Pumped in by ETC", "Returns through ATP synthase → ATP"],
+              ],
+              { caption: "Proton gradient across the thylakoid membrane" },
+            ),
             body: "The thylakoid membrane separates the lumen (inside) from the stroma (outside). Electron transport pumps protons into the lumen, making it acidic and positively charged relative to the stroma. Protons flow back to the stroma through ATP synthase (the $CF_0CF_1$ complex), whose rotation drives phosphorylation of ADP to ATP. This is the same chemiosmotic principle as in mitochondria but in the opposite topological orientation.",
           },
         ],
@@ -1015,6 +1103,27 @@ export const lesson22: Lesson = {
         workedExample: {
           problem:
             "Explain why a chloroplast might switch on cyclic photophosphorylation when the Calvin cycle is consuming NADPH faster than ATP.",
+          figure: compareTables(
+            {
+              title: "Non-cyclic flow",
+              columns: ["Output", "Per turn"],
+              rows: [
+                ["ATP", "Produced"],
+                ["NADPH", "Produced"],
+                ["O2", "Released"],
+              ],
+            },
+            {
+              title: "Cyclic flow",
+              columns: ["Output", "Per turn"],
+              rows: [
+                ["ATP", "Produced"],
+                ["NADPH", "None"],
+                ["O2", "None"],
+              ],
+            },
+            { caption: "Products of the two photophosphorylation pathways" },
+          ),
           solution:
             "Cyclic flow produces ATP without making more NADPH or oxygen, so it restores the ATP:NADPH balance needed by the Calvin cycle without over-reducing $NADP^+$.",
         },
@@ -1721,6 +1830,15 @@ export const lesson22: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "Photolysis of 12 molecules of water occurs during non-cyclic photophosphorylation. Calculate the oxygen molecules, the NADPH molecules, the $CO_2$ molecules that could be fixed and the ATP molecules required for that fixation.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Water molecules photolysed", "12"],
+              ["Photolysis equation", "$2H_2O \\rightarrow O_2 + 4H^+ + 4e^-$"],
+              ["Calvin cycle demand per $CO_2$", "2 NADPH + 3 ATP"],
+            ],
+            { caption: "Data for the photolysis and fixation calculation" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1908,6 +2026,109 @@ export const lesson22: Lesson = {
             commonErrors: [
               "Claiming the mutant cannot photosynthesise at all or cannot produce NADPH.",
             ],
+          },
+        },
+        {
+          id: "biohl-u2-cyclic-q17",
+          difficulty: "challenge",
+          paper: "3",
+          totalMarks: 4,
+          stem: "The table summarises the products of cyclic and non-cyclic photophosphorylation measured in a leaf under the same light intensity.",
+          figure: compareTables(
+            {
+              title: "Non-cyclic photophosphorylation",
+              columns: ["Product", "Rate (relative units)"],
+              rows: [
+                ["ATP", "10"],
+                ["NADPH", "6"],
+                ["O2", "2"],
+              ],
+            },
+            {
+              title: "Cyclic photophosphorylation",
+              columns: ["Product", "Rate (relative units)"],
+              rows: [
+                ["ATP", "4"],
+                ["NADPH", "0"],
+                ["O2", "0"],
+              ],
+            },
+            { caption: "Measured outputs of the two pathways" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Use the table to state which products differ between the two pathways.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "If both pathways run together, calculate the ATP:NADPH ratio of the combined output.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "The Calvin cycle fixing 3 molecules of $CO_2$ requires 9 ATP and 6 NADPH. Explain whether the combined output matches the demand, and what the cell could do to adjust.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Pathway comparison",
+                statement:
+                  "Non-cyclic flow produces ATP, NADPH and oxygen; cyclic flow produces ATP only.",
+              },
+              {
+                kind: "formula",
+                name: "Calvin demand",
+                statement:
+                  "Fixing $3$ $CO_2$ needs $9$ ATP and $6$ NADPH — a ratio of $1.5$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Cyclic photophosphorylation produces only ATP; NADPH and oxygen are produced solely by non-cyclic flow.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Combined ATP $= 10 + 4 = 14$; NADPH $= 6 + 0 = 6$; ratio $= 14 : 6 = 7 : 3 \\approx 2.33$.",
+                working: "14 : 6 = 7 : 3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The demand ratio is $9 : 6 = 1.5$, but the supply ratio is about $2.33$, so ATP is in excess relative to NADPH.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The cell could increase non-cyclic flow (more NADPH) or reduce cyclic flow to rebalance the outputs to the Calvin cycle.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) NADPH and O2 come only from non-cyclic flow. (b) $14 : 6 = 7 : 3$. (c) Supply ratio $\\approx 2.33$ exceeds the $1.5$ demand — increase non-cyclic flow or reduce cyclic flow.",
+            commonErrors: [
+              "In (b), using only the non-cyclic row and ignoring the ATP from cyclic flow.",
+              "In (c), claiming NADPH is limiting — the ATP:NADPH supply exceeds demand.",
+            ],
+            examinerNote: "M1 A1 for (a)-(b); R1 A1 for (c).",
           },
         },
       ],

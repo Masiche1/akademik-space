@@ -344,6 +344,72 @@ export const exam41: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u4-x1-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 4 equal parts and 3 parts are shaded. What fraction is shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.6, 4.6], y: [-0.8, 2.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [4, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "none",
+              },
+              ...[1, 2, 3].map((i) => ({
+                t: "segment" as const,
+                from: [i, 0] as [number, number],
+                to: [i, 1.4] as [number, number],
+              })),
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [3, 0],
+                  [3, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "url(#g-amber)",
+              },
+            ],
+            caption: "Three of four equal parts are shaded.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/4" },
+              { id: "b", text: "3/4" },
+              { id: "c", text: "4/3" },
+              { id: "d", text: "1/3" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction",
+                statement: "Shaded parts / total equal parts = 3/4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4 equal parts, 3 shaded → three quarters.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 3/4",
+            commonErrors: ["Writing 4/3 — flipping numerator and denominator."],
+          },
+        },
       ],
     },
   ],

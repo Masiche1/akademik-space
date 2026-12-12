@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "econ-u5",
   code: "5",
   title: "Fiscal and Monetary Policy",
-  description: "Fiscal policy through government spending and taxation; monetary policy through interest rates, money supply and quantitative easing; policy conflicts and supply-side policies.",
+  description:
+    "Fiscal policy through government spending and taxation; monetary policy through interest rates, money supply and quantitative easing; policy conflicts and supply-side policies.",
   lessons: [lesson51, lesson52, lesson53],
 };

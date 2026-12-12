@@ -7,12 +7,28 @@ export const lesson22: Lesson = {
   goal: "I CAN complete simple forms and write short messages and emails.",
   standards: ["Writing", "Reading", "Vocabulary"],
   vocabulary: [
-    { term: "Form", definition: "A document with spaces where you write personal information." },
+    {
+      term: "Form",
+      definition:
+        "A document with spaces where you write personal information.",
+    },
     { term: "Name", definition: "The word or words a person is known by." },
-    { term: "Address", definition: "Where someone lives, written street, city, country." },
-    { term: "Message", definition: "A short written note giving information to someone." },
-    { term: "Email", definition: "An electronic message sent over the internet." },
-    { term: "Subject", definition: "One line that says what an email or message is about." },
+    {
+      term: "Address",
+      definition: "Where someone lives, written street, city, country.",
+    },
+    {
+      term: "Message",
+      definition: "A short written note giving information to someone.",
+    },
+    {
+      term: "Email",
+      definition: "An electronic message sent over the internet.",
+    },
+    {
+      term: "Subject",
+      definition: "One line that says what an email or message is about.",
+    },
   ],
   concepts: [
     {
@@ -35,11 +51,19 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Form fields", statement: "Name / Date of birth / Address / Phone / Email / Signature." },
-          { name: "Checking a form", statement: "Spelling + numbers + date order + signature." },
+          {
+            name: "Form fields",
+            statement:
+              "Name / Date of birth / Address / Phone / Email / Signature.",
+          },
+          {
+            name: "Checking a form",
+            statement: "Spelling + numbers + date order + signature.",
+          },
         ],
         workedExample: {
-          problem: "A form asks: 'Date of birth: ___ / ___ / ___'. How do you write 3 June 2010?",
+          problem:
+            "A form asks: 'Date of birth: ___ / ___ / ___'. How do you write 3 June 2010?",
           solution: "03 / 06 / 2010 (day / month / year).",
         },
       },
@@ -61,11 +85,23 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Full name", statement: "Full name means first name plus family name." },
+              {
+                kind: "definition",
+                name: "Full name",
+                statement: "Full name means first name plus family name.",
+              },
             ],
             steps: [
-              { reasoning: "Full name includes first and last name.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Full name includes first and last name.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Your first and last name",
             commonErrors: ["Writing only the first name."],
@@ -84,12 +120,29 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Form completion", statement: "Write one correct piece of information in each field." },
+              {
+                kind: "skill",
+                name: "Form completion",
+                statement:
+                  "Write one correct piece of information in each field.",
+              },
             ],
             steps: [
-              { reasoning: "Name field: first and last name.", marks: 1, markCode: "M" },
-              { reasoning: "Age field: a number, e.g. 14.", marks: 1, markCode: "M" },
-              { reasoning: "Country and email filled with suitable answers.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Name field: first and last name.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Age field: a number, e.g. 14.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Country and email filled with suitable answers.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "All four fields completed correctly.",
             commonErrors: ["Writing words in the age field instead of digits."],
@@ -108,15 +161,29 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading forms", statement: "Match each question to the correct field on the form." },
+              {
+                kind: "skill",
+                name: "Reading forms",
+                statement:
+                  "Match each question to the correct field on the form.",
+              },
             ],
             steps: [
               { reasoning: "Name: Maria Santos.", marks: 1, markCode: "M" },
               { reasoning: "Age: 15.", marks: 1, markCode: "M" },
-              { reasoning: "Address: 12 Green Street, Lisbon.", marks: 1, markCode: "A" },
-              { reasoning: "Email: maria.s@example.com.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Address: 12 Green Street, Lisbon.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Email: maria.s@example.com.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Maria Santos; 15; 12 Green Street, Lisbon; maria.s@example.com.",
+            finalAnswer:
+              "Maria Santos; 15; 12 Green Street, Lisbon; maria.s@example.com.",
             commonErrors: ["Mixing up address and email fields."],
           },
         },
@@ -126,21 +193,55 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Design a sign-up form for a school club.",
           parts: [
-            { label: "a", prompt: "List four fields the form needs.", marks: 2 },
-            { label: "b", prompt: "Write the form with labels and lines.", marks: 2 },
-            { label: "c", prompt: "Add one instruction line, e.g. 'Please write clearly'.", marks: 1 },
+            {
+              label: "a",
+              prompt: "List four fields the form needs.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write the form with labels and lines.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Add one instruction line, e.g. 'Please write clearly'.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Form design", statement: "A form has clear labels, lines for answers and simple instructions." },
+              {
+                kind: "convention",
+                name: "Form design",
+                statement:
+                  "A form has clear labels, lines for answers and simple instructions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Four sensible fields, e.g. name, age, class, phone.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Form layout with labels and writing lines.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "A polite instruction line added.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Four sensible fields, e.g. name, age, class, phone.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Form layout with labels and writing lines.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "A polite instruction line added.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Four fields. (b) Labelled form. (c) Instruction line.",
+            finalAnswer:
+              "(a) Four fields. (b) Labelled form. (c) Instruction line.",
             commonErrors: ["Forgetting the lines where answers are written."],
           },
         },
@@ -161,11 +262,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Date of birth", statement: "Date of birth is the day, month and year a person was born." },
+              {
+                kind: "definition",
+                name: "Date of birth",
+                statement:
+                  "Date of birth is the day, month and year a person was born.",
+              },
             ],
             steps: [
-              { reasoning: "Date of birth means your birthday, not today's date.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Date of birth means your birthday, not today's date.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** The day, month and year you were born",
             commonErrors: ["Writing today's date instead of the birth date."],
@@ -188,11 +303,23 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Numbers on forms", statement: "Numbers on forms are written as digits, not words." },
+              {
+                kind: "convention",
+                name: "Numbers on forms",
+                statement: "Numbers on forms are written as digits, not words.",
+              },
             ],
             steps: [
-              { reasoning: "Forms use digits for numbers: 14, not fourteen.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Forms use digits for numbers: 14, not fourteen.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** 14",
             commonErrors: ["Writing the number as a word."],
@@ -215,11 +342,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Address", statement: "An address is where someone lives: street, city and country." },
+              {
+                kind: "definition",
+                name: "Address",
+                statement:
+                  "An address is where someone lives: street, city and country.",
+              },
             ],
             steps: [
-              { reasoning: "Address means where you live, not your email address.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Address means where you live, not your email address.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Your street, city and country",
             commonErrors: ["Confusing address with email address."],
@@ -242,11 +383,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Checking a form", statement: "Check spelling, numbers, date order and signature before finishing." },
+              {
+                kind: "skill",
+                name: "Checking a form",
+                statement:
+                  "Check spelling, numbers, date order and signature before finishing.",
+              },
             ],
             steps: [
-              { reasoning: "A careful check covers spelling, numbers, dates and the signature.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A careful check covers spelling, numbers, dates and the signature.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Spelling, numbers, dates and your signature",
             commonErrors: ["Rushing without checking the details."],
@@ -269,11 +424,24 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Signature", statement: "A signature is your name written by hand to show the form is yours." },
+              {
+                kind: "definition",
+                name: "Signature",
+                statement:
+                  "A signature is your name written by hand to show the form is yours.",
+              },
             ],
             steps: [
-              { reasoning: "A signature is handwritten, not printed or typed.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "A signature is handwritten, not printed or typed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Your name written by hand",
             commonErrors: ["Printing the name instead of signing."],
@@ -296,11 +464,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Nationality", statement: "Nationality is the country a person belongs to or comes from." },
+              {
+                kind: "definition",
+                name: "Nationality",
+                statement:
+                  "Nationality is the country a person belongs to or comes from.",
+              },
             ],
             steps: [
-              { reasoning: "Nationality = the country you are a citizen of or come from.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Nationality = the country you are a citizen of or come from.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** The country you come from",
             commonErrors: ["Writing a language instead of a country."],
@@ -323,14 +505,30 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clear writing", statement: "Clear handwriting ensures the information on a form is read correctly." },
+              {
+                kind: "skill",
+                name: "Clear writing",
+                statement:
+                  "Clear handwriting ensures the information on a form is read correctly.",
+              },
             ],
             steps: [
-              { reasoning: "Clear writing prevents mistakes when someone reads the form.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Clear writing prevents mistakes when someone reads the form.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** So the information can be read correctly",
-            commonErrors: ["Thinking handwriting style does not matter on forms."],
+            commonErrors: [
+              "Thinking handwriting style does not matter on forms.",
+            ],
           },
         },
         {
@@ -350,11 +548,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Phone numbers", statement: "Phone numbers on forms are written as digits, often in groups." },
+              {
+                kind: "convention",
+                name: "Phone numbers",
+                statement:
+                  "Phone numbers on forms are written as digits, often in groups.",
+              },
             ],
             steps: [
-              { reasoning: "Phone numbers use digits grouped for easy reading, e.g. 612 345 678.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Phone numbers use digits grouped for easy reading, e.g. 612 345 678.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** 612 345 678",
             commonErrors: ["Writing the number as words or leaving it blank."],
@@ -373,12 +585,29 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Form completion", statement: "Write one correct piece of information in each field." },
+              {
+                kind: "skill",
+                name: "Form completion",
+                statement:
+                  "Write one correct piece of information in each field.",
+              },
             ],
             steps: [
-              { reasoning: "Name: first and last name.", marks: 1, markCode: "M" },
-              { reasoning: "Age: a number as digits.", marks: 1, markCode: "M" },
-              { reasoning: "Class: a sensible class name such as 7B.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Name: first and last name.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Age: a number as digits.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Class: a sensible class name such as 7B.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "All three fields completed correctly.",
             commonErrors: ["Writing words instead of digits for age."],
@@ -397,12 +626,25 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading forms", statement: "Match each question to the correct field on the form." },
+              {
+                kind: "skill",
+                name: "Reading forms",
+                statement:
+                  "Match each question to the correct field on the form.",
+              },
             ],
             steps: [
-              { reasoning: "City: Valencia (from the address).", marks: 1, markCode: "M" },
+              {
+                reasoning: "City: Valencia (from the address).",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Phone: 655 201 938.", marks: 1, markCode: "M" },
-              { reasoning: "Email: ana.ruiz@example.com.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Email: ana.ruiz@example.com.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Age: 14.", marks: 1, markCode: "R" },
             ],
             finalAnswer: "Valencia; 655 201 938; ana.ruiz@example.com; 14.",
@@ -422,16 +664,45 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Checking forms", statement: "Dates must be real, numbers must be digits and addresses must be complete." },
+              {
+                kind: "skill",
+                name: "Checking forms",
+                statement:
+                  "Dates must be real, numbers must be digits and addresses must be complete.",
+              },
             ],
             steps: [
-              { reasoning: "31/02/2012 is impossible — February has no 31st.", marks: 1, markCode: "M" },
-              { reasoning: "The date should be a real day, e.g. 28/02/2012 or another date.", marks: 1, markCode: "A" },
-              { reasoning: "Age 'fourteen' should be digits: 12 or the correct age.", marks: 1, markCode: "M" },
-              { reasoning: "The address 'Madrid' is incomplete — a street is needed.", marks: 1, markCode: "A" },
-              { reasoning: "All three mistakes identified.", marks: 1, markCode: "R" },
+              {
+                reasoning: "31/02/2012 is impossible — February has no 31st.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The date should be a real day, e.g. 28/02/2012 or another date.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Age 'fourteen' should be digits: 12 or the correct age.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The address 'Madrid' is incomplete — a street is needed.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "All three mistakes identified.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "Impossible date 31/02; age as word not digits; incomplete address.",
+            finalAnswer:
+              "Impossible date 31/02; age as word not digits; incomplete address.",
             commonErrors: ["Missing one of the three mistakes."],
           },
         },
@@ -441,21 +712,52 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Design a registration form for a new student at your school.",
           parts: [
-            { label: "a", prompt: "List four fields the form needs.", marks: 2 },
-            { label: "b", prompt: "Write the form with labels and lines.", marks: 2 },
+            {
+              label: "a",
+              prompt: "List four fields the form needs.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write the form with labels and lines.",
+              marks: 2,
+            },
             { label: "c", prompt: "Add one instruction line.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Form design", statement: "A form has clear labels, lines for answers and simple instructions." },
+              {
+                kind: "convention",
+                name: "Form design",
+                statement:
+                  "A form has clear labels, lines for answers and simple instructions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Four sensible fields, e.g. name, age, class, phone.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "The form layout has labels and writing lines.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "A polite instruction such as 'Please write clearly'.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Four sensible fields, e.g. name, age, class, phone.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "The form layout has labels and writing lines.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A polite instruction such as 'Please write clearly'.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Four fields. (b) Labelled form. (c) Instruction line.",
+            finalAnswer:
+              "(a) Four fields. (b) Labelled form. (c) Instruction line.",
             commonErrors: ["Forgetting the answer lines."],
           },
         },
@@ -467,13 +769,34 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Date format", statement: "dd/mm/yyyy puts the day first, then month, then year; single digits get a zero." },
+              {
+                kind: "convention",
+                name: "Date format",
+                statement:
+                  "dd/mm/yyyy puts the day first, then month, then year; single digits get a zero.",
+              },
             ],
             steps: [
-              { reasoning: "7 November 2010 = 07/11/2010.", marks: 1, markCode: "M" },
-              { reasoning: "25 December 2009 = 25/12/2009.", marks: 1, markCode: "M" },
-              { reasoning: "3 May 2011 = 03/05/2011.", marks: 1, markCode: "A" },
-              { reasoning: "30 January 2008 = 30/01/2008.", marks: 1, markCode: "A" },
+              {
+                reasoning: "7 November 2010 = 07/11/2010.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "25 December 2009 = 25/12/2009.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "3 May 2011 = 03/05/2011.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "30 January 2008 = 30/01/2008.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "07/11/2010; 25/12/2009; 03/05/2011; 30/01/2008.",
             commonErrors: ["Writing month before day or forgetting the zero."],
@@ -490,21 +813,57 @@ export const lesson22: Lesson = {
             text: "Name: Leo Martins\nAge: 12\nClass: 7B\nEmergency contact: Mrs Martins, 655 441 209\nMedical info: none\nSignature: ____________",
           },
           parts: [
-            { label: "a", prompt: "Write Leo's name, age and class.", marks: 2 },
-            { label: "b", prompt: "Write the emergency contact phone number and medical information.", marks: 2 },
-            { label: "c", prompt: "What must Leo still do to finish the form, and why?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write Leo's name, age and class.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write the emergency contact phone number and medical information.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What must Leo still do to finish the form, and why?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Completing forms", statement: "Read each field carefully and finish every required part of the form." },
+              {
+                kind: "skill",
+                name: "Completing forms",
+                statement:
+                  "Read each field carefully and finish every required part of the form.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Leo Martins, 12, class 7B — all three correct.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Phone 655 441 209 and medical info 'none' both correct.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "He must sign the form because a signature shows the form is his and complete.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Leo Martins, 12, class 7B — all three correct.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Phone 655 441 209 and medical info 'none' both correct.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "He must sign the form because a signature shows the form is his and complete.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Name/age/class. (b) Phone + medical. (c) Sign the form.",
+            finalAnswer:
+              "(a) Name/age/class. (b) Phone + medical. (c) Sign the form.",
             commonErrors: ["Missing the empty signature line."],
           },
         },
@@ -516,17 +875,46 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Form conventions", statement: "Official forms need formal, identifying information." },
+              {
+                kind: "skill",
+                name: "Form conventions",
+                statement:
+                  "Official forms need formal, identifying information.",
+              },
             ],
             steps: [
-              { reasoning: "Full name means first name plus family name.", marks: 1, markCode: "M" },
-              { reasoning: "It identifies the person officially and legally.", marks: 1, markCode: "A" },
-              { reasoning: "A nickname is informal and may not identify you.", marks: 1, markCode: "A" },
-              { reasoning: "Forms are official documents, so formal information is needed.", marks: 1, markCode: "R" },
-              { reasoning: "The explanation is clear and complete.", marks: 1, markCode: "R" },
+              {
+                reasoning: "Full name means first name plus family name.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It identifies the person officially and legally.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "A nickname is informal and may not identify you.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Forms are official documents, so formal information is needed.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "The explanation is clear and complete.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "Full name identifies you officially; a nickname is informal and not accepted.",
-            commonErrors: ["Saying only 'because it is a rule' without a reason."],
+            finalAnswer:
+              "Full name identifies you officially; a nickname is informal and not accepted.",
+            commonErrors: [
+              "Saying only 'because it is a rule' without a reason.",
+            ],
           },
         },
         {
@@ -535,21 +923,53 @@ export const lesson22: Lesson = {
           totalMarks: 6,
           stem: "Create a sign-up form for the school football team.",
           parts: [
-            { label: "a", prompt: "List five fields the form needs.", marks: 2 },
-            { label: "b", prompt: "Write the form with labels and lines.", marks: 2 },
+            {
+              label: "a",
+              prompt: "List five fields the form needs.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write the form with labels and lines.",
+              marks: 2,
+            },
             { label: "c", prompt: "Add two instruction lines.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Form design", statement: "A good form has all needed fields, clear labels, answer lines and instructions." },
+              {
+                kind: "convention",
+                name: "Form design",
+                statement:
+                  "A good form has all needed fields, clear labels, answer lines and instructions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Five sensible fields, e.g. name, age, class, position, parent contact.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "The written form shows labels and lines for answers.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Two useful instructions, e.g. 'Write clearly' and 'Sign at the bottom'.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Five sensible fields, e.g. name, age, class, position, parent contact.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The written form shows labels and lines for answers.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Two useful instructions, e.g. 'Write clearly' and 'Sign at the bottom'.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Five fields. (b) Labelled form. (c) Two instructions.",
+            finalAnswer:
+              "(a) Five fields. (b) Labelled form. (c) Two instructions.",
             commonErrors: ["Missing contact details or instructions."],
           },
         },
@@ -558,7 +978,8 @@ export const lesson22: Lesson = {
     {
       id: "langab-u2-messages-emails",
       title: "Messages and simple emails",
-      skill: "Write short messages and emails with a greeting, the message and a polite ending.",
+      skill:
+        "Write short messages and emails with a greeting, the message and a polite ending.",
       lesson: {
         sections: [
           {
@@ -567,19 +988,26 @@ export const lesson22: Lesson = {
           },
           {
             heading: "Structure of an email",
-            body: "An email adds an opening line: To, From, **Subject**, then the greeting. Example subject: \"Sports day on Friday\". In the body say why you write, give the information, and end politely.",
+            body: 'An email adds an opening line: To, From, **Subject**, then the greeting. Example subject: "Sports day on Friday". In the body say why you write, give the information, and end politely.',
           },
           {
             heading: "Simple email practice",
-            body: "A beginner email: \"Dear Mr Lopez, Thank you for your email. I cannot come to the meeting on Monday. I am sick. Sorry! Best wishes, Tom\". Keep sentences short and check spelling before sending.",
+            body: 'A beginner email: "Dear Mr Lopez, Thank you for your email. I cannot come to the meeting on Monday. I am sick. Sorry! Best wishes, Tom". Keep sentences short and check spelling before sending.',
           },
         ],
         keyFormulas: [
-          { name: "Message structure", statement: "Greeting + message + polite ending." },
-          { name: "Email parts", statement: "To / From / Subject / Greeting / Body / Ending." },
+          {
+            name: "Message structure",
+            statement: "Greeting + message + polite ending.",
+          },
+          {
+            name: "Email parts",
+            statement: "To / From / Subject / Greeting / Body / Ending.",
+          },
         ],
         workedExample: {
-          problem: "Write a one-line subject for an email about a cancelled trip.",
+          problem:
+            "Write a one-line subject for an email about a cancelled trip.",
           solution: "Trip cancelled on Friday",
         },
       },
@@ -601,14 +1029,29 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Message structure", statement: "A message = greeting + message + polite ending." },
+              {
+                kind: "convention",
+                name: "Message structure",
+                statement: "A message = greeting + message + polite ending.",
+              },
             ],
             steps: [
-              { reasoning: "Greeting, message and polite ending are the three parts.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Greeting, message and polite ending are the three parts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Greeting, message, polite ending",
-            commonErrors: ["Confusing message structure with formal letter structure."],
+            commonErrors: [
+              "Confusing message structure with formal letter structure.",
+            ],
           },
         },
         {
@@ -619,14 +1062,33 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Short message", statement: "Greeting, reason and polite ending in three short lines." },
+              {
+                kind: "skill",
+                name: "Short message",
+                statement:
+                  "Greeting, reason and polite ending in three short lines.",
+              },
             ],
             steps: [
-              { reasoning: "Greeting line, e.g. \"Hi Sam,\"", marks: 1, markCode: "M" },
-              { reasoning: "Message line giving the reason, e.g. \"Sorry, I can't meet on Saturday.\"", marks: 1, markCode: "M" },
-              { reasoning: "Polite ending, e.g. \"See you next week.\"", marks: 1, markCode: "A" },
+              {
+                reasoning: 'Greeting line, e.g. "Hi Sam,"',
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  'Message line giving the reason, e.g. "Sorry, I can\'t meet on Saturday."',
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: 'Polite ending, e.g. "See you next week."',
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Hi Sam, / Sorry, I can't meet on Saturday. / See you next week.",
+            finalAnswer:
+              "Hi Sam, / Sorry, I can't meet on Saturday. / See you next week.",
             commonErrors: ["Missing the greeting or the ending."],
           },
         },
@@ -643,15 +1105,34 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading emails", statement: "Read the subject first, then find the question and details in the body." },
+              {
+                kind: "skill",
+                name: "Reading emails",
+                statement:
+                  "Read the subject first, then find the question and details in the body.",
+              },
             ],
             steps: [
-              { reasoning: "The email is about going to the cinema.", marks: 1, markCode: "M" },
-              { reasoning: "It is on Friday; the film starts at seven.", marks: 1, markCode: "M" },
-              { reasoning: "Julia asks if the reader wants to go — a yes/no answer is needed.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The email is about going to the cinema.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It is on Friday; the film starts at seven.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Julia asks if the reader wants to go — a yes/no answer is needed.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "All details correct.", marks: 1, markCode: "B" },
             ],
-            finalAnswer: "Cinema on Friday; film starts at seven; Julia asks to go together.",
+            finalAnswer:
+              "Cinema on Friday; film starts at seven; Julia asks to go together.",
             commonErrors: ["Missing the time of the film."],
           },
         },
@@ -661,19 +1142,48 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Write an email to your teacher saying you cannot attend a meeting.",
           parts: [
-            { label: "a", prompt: "Write To, From and Subject lines.", marks: 2 },
-            { label: "b", prompt: "Write a greeting and one sentence giving the reason.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write To, From and Subject lines.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write a greeting and one sentence giving the reason.",
+              marks: 2,
+            },
             { label: "c", prompt: "Write a polite ending.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Email format", statement: "Email = To/From/Subject + greeting + body + polite ending." },
+              {
+                kind: "convention",
+                name: "Email format",
+                statement:
+                  "Email = To/From/Subject + greeting + body + polite ending.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "All three header lines present and correct.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Greeting plus a clear reason in a full sentence.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Polite ending such as \"Best wishes\" or \"Thank you\".", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "All three header lines present and correct.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Greeting plus a clear reason in a full sentence.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  'Polite ending such as "Best wishes" or "Thank you".',
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) Headers. (b) Greeting + reason. (c) Ending.",
             commonErrors: ["No subject line or no polite ending."],
@@ -696,14 +1206,29 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite endings", statement: "Messages end politely: Thanks, See you, Best wishes." },
+              {
+                kind: "convention",
+                name: "Polite endings",
+                statement:
+                  "Messages end politely: Thanks, See you, Best wishes.",
+              },
             ],
             steps: [
-              { reasoning: "'Best wishes' is a standard polite ending.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "'Best wishes' is a standard polite ending.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Best wishes,",
-            commonErrors: ["Using a very informal ending for a teacher or formal email."],
+            commonErrors: [
+              "Using a very informal ending for a teacher or formal email.",
+            ],
           },
         },
         {
@@ -723,11 +1248,24 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subject", statement: "The subject is one line that says what the email is about." },
+              {
+                kind: "definition",
+                name: "Subject",
+                statement:
+                  "The subject is one line that says what the email is about.",
+              },
             ],
             steps: [
-              { reasoning: "The subject gives the topic of the email.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The subject gives the topic of the email.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** What the email is about",
             commonErrors: ["Confusing subject with sender."],
@@ -750,11 +1288,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Greeting", statement: "The greeting opens the message: Hi Ana, / Dear Mr Lopez," },
+              {
+                kind: "convention",
+                name: "Greeting",
+                statement:
+                  "The greeting opens the message: Hi Ana, / Dear Mr Lopez,",
+              },
             ],
             steps: [
-              { reasoning: "'Dear Mr Lopez,' opens the message — it is the greeting.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'Dear Mr Lopez,' opens the message — it is the greeting.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** The greeting",
             commonErrors: ["Confusing greeting with ending."],
@@ -777,11 +1329,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Email header", statement: "To, From and Subject form the header at the top of an email." },
+              {
+                kind: "convention",
+                name: "Email header",
+                statement:
+                  "To, From and Subject form the header at the top of an email.",
+              },
             ],
             steps: [
-              { reasoning: "To/From/Subject sit at the top before the greeting — the header.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "To/From/Subject sit at the top before the greeting — the header.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** The header lines",
             commonErrors: ["Thinking the subject is part of the body."],
@@ -804,11 +1370,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Informal greetings", statement: "'Hi + name' is informal; 'Dear + title/name' is more formal." },
+              {
+                kind: "convention",
+                name: "Informal greetings",
+                statement:
+                  "'Hi + name' is informal; 'Dear + title/name' is more formal.",
+              },
             ],
             steps: [
-              { reasoning: "'Hi Ana' is friendly and informal, used with friends.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'Hi Ana' is friendly and informal, used with friends.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** An informal greeting",
             commonErrors: ["Using 'Hi' with a teacher or in formal emails."],
@@ -822,7 +1402,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "say why you are writing and give the information" },
+              {
+                id: "a",
+                text: "say why you are writing and give the information",
+              },
               { id: "b", text: "be as long as possible" },
               { id: "c", text: "repeat the subject three times" },
               { id: "d", text: "contain only pictures" },
@@ -831,13 +1414,28 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Email body", statement: "The body says why you write, gives the information and asks for a reply if needed." },
+              {
+                kind: "skill",
+                name: "Email body",
+                statement:
+                  "The body says why you write, gives the information and asks for a reply if needed.",
+              },
             ],
             steps: [
-              { reasoning: "The body explains the reason and the message itself.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The body explains the reason and the message itself.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Say why you are writing and give the information",
+            finalAnswer:
+              "**(a)** Say why you are writing and give the information",
             commonErrors: ["Writing a body with no clear reason."],
           },
         },
@@ -850,7 +1448,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "An email cannot have a greeting" },
-              { id: "b", text: "An email has To, From and Subject lines; a message does not" },
+              {
+                id: "b",
+                text: "An email has To, From and Subject lines; a message does not",
+              },
               { id: "c", text: "A message is always longer" },
               { id: "d", text: "There is no difference" },
             ],
@@ -858,13 +1459,28 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Email vs message", statement: "An email adds To/From/Subject header lines to the greeting-message-ending structure." },
+              {
+                kind: "convention",
+                name: "Email vs message",
+                statement:
+                  "An email adds To/From/Subject header lines to the greeting-message-ending structure.",
+              },
             ],
             steps: [
-              { reasoning: "The email header (To, From, Subject) is the main structural difference.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The email header (To, From, Subject) is the main structural difference.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** An email has To, From and Subject lines; a message does not",
+            finalAnswer:
+              "**(b)** An email has To, From and Subject lines; a message does not",
             commonErrors: ["Thinking messages cannot have subjects."],
           },
         },
@@ -885,11 +1501,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Requests in messages", statement: "'Reply soon!' is a polite request for a quick answer." },
+              {
+                kind: "skill",
+                name: "Requests in messages",
+                statement:
+                  "'Reply soon!' is a polite request for a quick answer.",
+              },
             ],
             steps: [
-              { reasoning: "Reply soon means the sender wants an answer quickly.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reply soon means the sender wants an answer quickly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Answer quickly",
             commonErrors: ["Missing the request for a reply."],
@@ -903,14 +1533,33 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Message structure", statement: "Greeting + message + polite ending." },
+              {
+                kind: "convention",
+                name: "Message structure",
+                statement: "Greeting + message + polite ending.",
+              },
             ],
             steps: [
-              { reasoning: "A suitable greeting, e.g. 'Dear Mr Lopez,' or 'Hello,'", marks: 1, markCode: "M" },
-              { reasoning: "A clear sentence saying you are sick today.", marks: 1, markCode: "M" },
-              { reasoning: "A polite ending such as 'Thank you' or 'Best wishes'.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A suitable greeting, e.g. 'Dear Mr Lopez,' or 'Hello,'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A clear sentence saying you are sick today.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A polite ending such as 'Thank you' or 'Best wishes'.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Dear Mr Lopez, / I am sick today and cannot come to class. / Thank you, / Ana",
+            finalAnswer:
+              "Dear Mr Lopez, / I am sick today and cannot come to class. / Thank you, / Ana",
             commonErrors: ["Missing the greeting or ending."],
           },
         },
@@ -927,13 +1576,35 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading messages", statement: "Find the event, the reason and the writer in a short message." },
+              {
+                kind: "skill",
+                name: "Reading messages",
+                statement:
+                  "Find the event, the reason and the writer in a short message.",
+              },
             ],
             steps: [
-              { reasoning: "The message is about a party on Saturday.", marks: 1, markCode: "M" },
-              { reasoning: "Sara cannot come because her grandmother is visiting.", marks: 1, markCode: "M" },
-              { reasoning: "Sara wrote it (signed at the end).", marks: 1, markCode: "A" },
-              { reasoning: "The tone is polite — sorry and see you soon.", marks: 1, markCode: "R" },
+              {
+                reasoning: "The message is about a party on Saturday.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sara cannot come because her grandmother is visiting.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sara wrote it (signed at the end).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "The tone is polite — sorry and see you soon.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
             finalAnswer: "Party Saturday; grandmother visiting; Sara; polite.",
             commonErrors: ["Missing the reason for not coming."],
@@ -952,16 +1623,34 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading emails", statement: "Read the subject first, then find details in the body." },
+              {
+                kind: "skill",
+                name: "Reading emails",
+                statement:
+                  "Read the subject first, then find details in the body.",
+              },
             ],
             steps: [
-              { reasoning: "The trip is on Thursday 12 June.", marks: 1, markCode: "M" },
+              {
+                reasoning: "The trip is on Thursday 12 June.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "They leave at 8:30 am.", marks: 1, markCode: "M" },
-              { reasoning: "Students must bring a notebook and a water bottle.", marks: 1, markCode: "A" },
-              { reasoning: "Mr Diaz sent it (From line and signature).", marks: 1, markCode: "A" },
+              {
+                reasoning: "Students must bring a notebook and a water bottle.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Mr Diaz sent it (From line and signature).",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "All details correct.", marks: 1, markCode: "R" },
             ],
-            finalAnswer: "Thursday 12 June; 8:30 am; notebook + water bottle; Mr Diaz.",
+            finalAnswer:
+              "Thursday 12 June; 8:30 am; notebook + water bottle; Mr Diaz.",
             commonErrors: ["Missing one of the two items to bring."],
           },
         },
@@ -971,21 +1660,56 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Write an email inviting a friend to your birthday party.",
           parts: [
-            { label: "a", prompt: "Write the To, From and Subject lines.", marks: 2 },
-            { label: "b", prompt: "Write a greeting and one sentence inviting your friend.", marks: 2 },
-            { label: "c", prompt: "Give the date and time, then a polite ending.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write the To, From and Subject lines.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write a greeting and one sentence inviting your friend.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give the date and time, then a polite ending.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Email format", statement: "Email = To/From/Subject + greeting + body + polite ending." },
+              {
+                kind: "convention",
+                name: "Email format",
+                statement:
+                  "Email = To/From/Subject + greeting + body + polite ending.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "All three header lines present with a sensible subject.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Greeting plus a clear invitation sentence.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Date/time given and a polite ending such as 'See you there!'.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "All three header lines present with a sensible subject.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Greeting plus a clear invitation sentence.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Date/time given and a polite ending such as 'See you there!'.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Headers. (b) Greeting + invitation. (c) Details + ending.",
+            finalAnswer:
+              "(a) Headers. (b) Greeting + invitation. (c) Details + ending.",
             commonErrors: ["No subject line or no date/time."],
           },
         },
@@ -997,15 +1721,38 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Message structure", statement: "A message needs a greeting, a clear message and a polite ending, in that order." },
+              {
+                kind: "convention",
+                name: "Message structure",
+                statement:
+                  "A message needs a greeting, a clear message and a polite ending, in that order.",
+              },
             ],
             steps: [
-              { reasoning: "A greeting is added, e.g. 'Hi Sam,'.", marks: 1, markCode: "M" },
-              { reasoning: "The message is written as a full sentence, e.g. 'Please come to my party on Saturday.'", marks: 1, markCode: "M" },
-              { reasoning: "A polite ending is added, e.g. 'See you then!'.", marks: 1, markCode: "A" },
-              { reasoning: "The three parts appear in the correct order.", marks: 1, markCode: "R" },
+              {
+                reasoning: "A greeting is added, e.g. 'Hi Sam,'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The message is written as a full sentence, e.g. 'Please come to my party on Saturday.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A polite ending is added, e.g. 'See you then!'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "The three parts appear in the correct order.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "Hi Sam, / Please come to my party on Saturday. / See you then!",
+            finalAnswer:
+              "Hi Sam, / Please come to my party on Saturday. / See you then!",
             commonErrors: ["Keeping it as one rushed line without parts."],
           },
         },
@@ -1015,22 +1762,61 @@ export const lesson22: Lesson = {
           totalMarks: 6,
           stem: "Write a formal email to the school office saying you cannot attend Monday's meeting.",
           parts: [
-            { label: "a", prompt: "Write the To, From and Subject lines.", marks: 2 },
-            { label: "b", prompt: "Write a formal greeting and one sentence giving the reason.", marks: 2 },
-            { label: "c", prompt: "Apologise politely and write a formal ending.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write the To, From and Subject lines.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write a formal greeting and one sentence giving the reason.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Apologise politely and write a formal ending.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal email", statement: "Formal emails use Dear + title, clear reasons, apologies and polite endings." },
+              {
+                kind: "convention",
+                name: "Formal email",
+                statement:
+                  "Formal emails use Dear + title, clear reasons, apologies and polite endings.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Header lines correct with a subject like 'Absence on Monday'.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Formal greeting (Dear Sir/Madam or Dear Office) plus a clear reason.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "An apology and a formal ending such as 'Yours faithfully'.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Header lines correct with a subject like 'Absence on Monday'.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Formal greeting (Dear Sir/Madam or Dear Office) plus a clear reason.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "An apology and a formal ending such as 'Yours faithfully'.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Headers. (b) Greeting + reason. (c) Apology + ending.",
-            commonErrors: ["Using an informal greeting like 'Hi' for the office."],
+            finalAnswer:
+              "(a) Headers. (b) Greeting + reason. (c) Apology + ending.",
+            commonErrors: [
+              "Using an informal greeting like 'Hi' for the office.",
+            ],
           },
         },
         {
@@ -1041,17 +1827,44 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register", statement: "The ending should match the relationship: informal for friends, polite for teachers." },
+              {
+                kind: "skill",
+                name: "Register",
+                statement:
+                  "The ending should match the relationship: informal for friends, polite for teachers.",
+              },
             ],
             steps: [
-              { reasoning: "'Best wishes, Tom' is better for a teacher.", marks: 1, markCode: "M" },
-              { reasoning: "'See ya!' is very informal and suits friends.", marks: 1, markCode: "M" },
-              { reasoning: "Teachers deserve polite, respectful language.", marks: 1, markCode: "A" },
-              { reasoning: "'Best wishes' is a standard polite ending.", marks: 1, markCode: "A" },
-              { reasoning: "The comparison is clear and justified.", marks: 1, markCode: "R" },
+              {
+                reasoning: "'Best wishes, Tom' is better for a teacher.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "'See ya!' is very informal and suits friends.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Teachers deserve polite, respectful language.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "'Best wishes' is a standard polite ending.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "The comparison is clear and justified.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
             finalAnswer: "B is better — polite register suits a teacher.",
-            commonErrors: ["Choosing the shorter ending without thinking about register."],
+            commonErrors: [
+              "Choosing the shorter ending without thinking about register.",
+            ],
           },
         },
         {
@@ -1060,21 +1873,54 @@ export const lesson22: Lesson = {
           totalMarks: 6,
           stem: "Write a reply email accepting an invitation to the school concert.",
           parts: [
-            { label: "a", prompt: "Write a subject line and a greeting.", marks: 2 },
-            { label: "b", prompt: "Accept the invitation and give one detail, e.g. you will come.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write a subject line and a greeting.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Accept the invitation and give one detail, e.g. you will come.",
+              marks: 2,
+            },
             { label: "c", prompt: "Write a polite ending.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Replying to emails", statement: "A reply keeps the email structure and answers the invitation clearly." },
+              {
+                kind: "convention",
+                name: "Replying to emails",
+                statement:
+                  "A reply keeps the email structure and answers the invitation clearly.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A subject that references the concert plus a suitable greeting.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "A clear acceptance ('Yes, I will come') with one detail.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "A polite ending such as 'See you there!' or 'Best wishes'.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "A subject that references the concert plus a suitable greeting.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "A clear acceptance ('Yes, I will come') with one detail.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A polite ending such as 'See you there!' or 'Best wishes'.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Subject + greeting. (b) Acceptance + detail. (c) Ending.",
+            finalAnswer:
+              "(a) Subject + greeting. (b) Acceptance + detail. (c) Ending.",
             commonErrors: ["Not clearly saying yes or no."],
           },
         },

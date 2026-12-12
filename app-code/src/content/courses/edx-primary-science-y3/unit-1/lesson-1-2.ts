@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cycleFigure, plantFigure, dataGraph } from "../figures.ts";
 
 export const lesson132: Lesson = {
   id: "edps3-u1-lesson-1-2",
@@ -32,10 +33,37 @@ export const lesson132: Lesson = {
           {
             heading: "Different cycles",
             body: "**Mammals**: born live → grow → adult → reproduce. **Insects**: egg → larva → pupa → adult (butterfly: caterpillar → chrysalis → butterfly). **Amphibians**: egg → tadpole → froglet → adult frog. Some insects (grasshoppers) skip the pupa stage.",
+            figure: acctTable(
+              ["Animal", "Life cycle stages"],
+              [
+                ["Mammal", "live birth → grow → adult → reproduce"],
+                ["Butterfly", "egg → caterpillar → chrysalis → butterfly"],
+                ["Grasshopper", "egg → nymph → adult (no pupa)"],
+                ["Frog", "egg → tadpole → froglet → adult"],
+              ],
+              {
+                title: "Animal life cycles compared",
+                caption:
+                  "All cycles go from birth to reproduction — insects and amphibians change shape most.",
+              },
+            ),
           },
           {
             heading: "Comparing cycles",
             body: "All cycles involve **birth, growth, reproduction**. Some change dramatically (metamorphosis: butterfly); others look similar at each stage (human babies look like adults).",
+            figure: acctTable(
+              ["Feature", "Butterfly", "Human"],
+              [
+                ["Birth", "from egg", "live birth"],
+                ["Body change", "metamorphosis — caterpillar to butterfly", "gradual growth"],
+                ["Young vs adult", "look very different", "look similar"],
+              ],
+              {
+                title: "Metamorphosis or gradual growth?",
+                caption:
+                  "Metamorphosis means the body form changes completely between young and adult.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -47,6 +75,18 @@ export const lesson132: Lesson = {
           problem: "Order the butterfly life cycle.",
           solution:
             "Egg → caterpillar (larva) → chrysalis (pupa) → butterfly (adult).",
+          figure: cycleFigure(
+            [
+              { title: "Egg", detail: "laid on leaf" },
+              { title: "Caterpillar", detail: "larva — eats and grows" },
+              { title: "Chrysalis", detail: "pupa — resting stage" },
+              { title: "Butterfly", detail: "adult — reproduces" },
+            ],
+            {
+              caption:
+                "The butterfly life cycle: egg → larva → pupa → adult.",
+            },
+          ),
         },
       },
       questions: [
@@ -143,6 +183,19 @@ export const lesson132: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Compare the life cycle of a butterfly and a human.",
+          figure: acctTable(
+            ["Stage", "Butterfly", "Human"],
+            [
+              ["Start", "egg", "baby"],
+              ["Young", "caterpillar (larva)", "child"],
+              ["Resting stage", "chrysalis (pupa)", "none"],
+              ["Adult", "butterfly", "adult human"],
+            ],
+            {
+              title: "Two life cycles",
+              caption: "Both cycle through birth, growth and reproduction.",
+            },
+          ),
           parts: [
             { label: "a", prompt: "Butterfly stages", marks: 1 },
             { label: "b", prompt: "Human stages", marks: 1 },
@@ -201,10 +254,27 @@ export const lesson132: Lesson = {
           {
             heading: "Plant cycle",
             body: "**Seed → germination → seedling → mature plant → flower → pollination → seed/fruit → new seeds**. Seeds need water, warmth and air to germinate. Pollination moves pollen between flowers so seeds can form.",
+            figure: cycleFigure(
+              [
+                { title: "Seed", detail: "dormant start" },
+                { title: "Germination", detail: "needs water, warmth, air" },
+                { title: "Seedling", detail: "young plant" },
+                { title: "Mature plant", detail: "grows and flowers" },
+                { title: "Flower", detail: "pollination then seeds" },
+              ],
+              {
+                caption:
+                  "The plant life cycle: seed → germination → seedling → mature plant → flower → new seeds.",
+              },
+            ),
           },
           {
             heading: "Parts involved",
             body: "**Roots** absorb water; **stem** supports; **leaves** make food; **flowers** reproduce. After fertilisation, flowers become fruits containing seeds.",
+            figure: plantFigure({
+              caption:
+                "Roots absorb water, the stem carries it, leaves make food and flowers make seeds.",
+            }),
           },
         ],
         keyFormulas: [
@@ -216,6 +286,7 @@ export const lesson132: Lesson = {
           problem: "What does a seed need to germinate?",
           solution:
             "Water, warmth and air — light isn't always needed initially.",
+          figure: plantFigure({ caption: "What does a seed need to germinate?" }),
         },
       },
       questions: [
@@ -356,6 +427,43 @@ export const lesson132: Lesson = {
             finalAnswer:
               "Keep all same except light; count seeds that sprout; predict light doesn't affect germination",
             commonErrors: ["Unfair test."],
+          },
+        },
+        {
+          id: "edps3-u1-pl-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Life Cycles — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

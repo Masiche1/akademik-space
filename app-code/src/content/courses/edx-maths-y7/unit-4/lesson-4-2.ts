@@ -36,10 +36,64 @@ export const lesson42: Lesson = {
           {
             heading: "Basic formulas",
             body: "**Rectangle**: area $= l \\times w$; perimeter $= 2(l + w)$. **Triangle**: area $= \\frac{1}{2} \\times b \\times h$ — height must be perpendicular to base. **Parallelogram**: area $= b \\times h$ (perpendicular height, not slant side).\n\nUnits: area in cm², m² (square units); perimeter in cm, m (linear units). Always include units in answers.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 9.5], y: [-1.5, 6.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [8, 0],
+                    [8, 5],
+                    [0, 5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "rightAngle",
+                  at: [8, 0],
+                  from: [0, 0],
+                  to: [8, 5],
+                  size: 0.6,
+                },
+                { t: "label", at: [4, -0.8], text: "l", anchor: "middle" },
+                { t: "label", at: [-0.9, 2.5], text: "w", anchor: "end" },
+              ],
+              caption: "Rectangle: $A = l \\times w$, $P = 2(l + w)$.",
+            },
           },
           {
             heading: "Compound shapes",
             body: "Break compound shapes into simple parts — add areas for combined shape, subtract for cut-outs. Perimeter needs care: only count **external edges** — internal lines where shapes join don't count.\n\nExample: L-shape = rectangle minus rectangle. Area = big − small. Perimeter = sum of all outer edges — trace the outline carefully.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 11.5], y: [-1.5, 9.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [10, 0],
+                    [10, 4],
+                    [4, 4],
+                    [4, 8],
+                    [0, 8],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "segment", from: [4, 0], to: [4, 4], dashed: true },
+                { t: "label", at: [5, -0.8], text: "10 cm", anchor: "middle" },
+                { t: "label", at: [-0.9, 4], text: "8 cm", anchor: "end" },
+                { t: "label", at: [7, 6], text: "cut-out", anchor: "middle" },
+              ],
+              caption:
+                "L-shape = $10 \\times 8$ rectangle minus the $6 \\times 4$ cut-out.",
+            },
           },
         ],
         keyFormulas: [
@@ -56,6 +110,27 @@ export const lesson42: Lesson = {
           problem: "A rectangle is 8 cm by 5 cm. Find area and perimeter.",
           solution:
             "Area $= 8 \\times 5 = 40$ cm². Perimeter $= 2(8 + 5) = 26$ cm.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9.5], y: [-1.5, 6.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [8, 0],
+                  [8, 5],
+                  [0, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [4, -0.8], text: "8 cm", anchor: "middle" },
+              { t: "label", at: [-0.9, 2.5], text: "5 cm", anchor: "end" },
+            ],
+            caption: "$A = 8 \\times 5 = 40$ cm²; $P = 2(8 + 5) = 26$ cm.",
+          },
         },
       },
       questions: [
@@ -242,6 +317,75 @@ export const lesson42: Lesson = {
               "Subtracting shed from perimeter.",
               "Wrong perimeter formula.",
             ],
+          },
+        },
+        {
+          id: "edm7-u4-area-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The diagram shows an L-shape: a $12 \\text{ cm} \\times 9 \\text{ cm}$ rectangle with a $5 \\text{ cm} \\times 3 \\text{ cm}$ corner removed from the top right. Find the area of the L-shape.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 13.5], y: [-1.5, 10.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [12, 0],
+                  [12, 6],
+                  [7, 6],
+                  [7, 9],
+                  [0, 9],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [7, 0], to: [7, 6], dashed: true },
+              { t: "label", at: [6, -0.8], text: "12 cm", anchor: "middle" },
+              { t: "label", at: [-0.9, 4.5], text: "9 cm", anchor: "end" },
+              { t: "label", at: [9.5, 7.5], text: "5 cm", anchor: "middle" },
+              { t: "label", at: [8.6, 4.6], text: "3 cm", anchor: "middle" },
+            ],
+            caption: "Area = whole rectangle − removed corner.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Area in cm²", answer: 93 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Compound shape area",
+                statement: "Area = large rectangle − cut-out.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$12 \\times 9 = 108$ cm².",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Removed: $5 \\times 3 = 15$ cm².",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$108 - 15$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$= 93$ cm².",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$93$ cm²",
+            commonErrors: ["Adding the cut-out instead of subtracting."],
           },
         },
       ],

@@ -10,7 +10,8 @@ export const apHumanGeography: Course = {
   shortTitle: "AP Human Geo",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Population, migration, cultural patterns, political geography, urbanization, agriculture, industry, and development.",
+  description:
+    "Population, migration, cultural patterns, political geography, urbanization, agriculture, industry, and development.",
   units: [unit1, unit2, unit3, unit4],
   ap: { exam: "human-geography" },
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { coordFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson71: Lesson = {
   id: "cial-m-u7-lesson-7-1",
@@ -8,8 +9,14 @@ export const lesson71: Lesson = {
   standards: ["Cambridge A Level Mathematics 9709: vectors"],
   vocabulary: [
     { term: "Position vector", definition: "Vector from origin to a point." },
-    { term: "Scalar (dot) product", definition: "$\\mathbf{a}\\cdot\\mathbf{b} = |a||b|\\cos\\theta$." },
-    { term: "Magnitude", definition: "Length of a vector, $|\\mathbf{v}|=\\sqrt{x^2+y^2}$." },
+    {
+      term: "Scalar (dot) product",
+      definition: "$\\mathbf{a}\\cdot\\mathbf{b} = |a||b|\\cos\\theta$.",
+    },
+    {
+      term: "Magnitude",
+      definition: "Length of a vector, $|\\mathbf{v}|=\\sqrt{x^2+y^2}$.",
+    },
   ],
   concepts: [
     {
@@ -22,6 +29,24 @@ export const lesson71: Lesson = {
           {
             heading: "Vector notation",
             body: "Vector $\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}$ (position vector of B minus A). Column vector $\\begin{pmatrix} x \\ y \\end{pmatrix}$ or $\\mathbf{i} + 2\\mathbf{j}$ notation. Magnitude: $|\\mathbf{v}| = \\sqrt{x^2+y^2}$.",
+            figure: coordFigure({
+              view: { x: [-1, 6], y: [-1, 5] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [5, 3], arrow: true },
+                { t: "segment", from: [0, 0], to: [5, 0], dashed: true },
+                { t: "segment", from: [5, 0], to: [5, 3], dashed: true },
+                {
+                  t: "label",
+                  at: [5, 3],
+                  text: "$\\mathbf{v}=\\begin{pmatrix}5\\\\3\\end{pmatrix}$",
+                  offset: [0.4, 0.3],
+                },
+                { t: "label", at: [2.5, -0.6], text: "$5$" },
+                { t: "label", at: [5.5, 1.5], text: "$3$" },
+              ],
+              caption:
+                "Components of $\\mathbf{v}$: horizontal $5$, vertical $3$; magnitude $\\sqrt{5^2+3^2}=\\sqrt{34}$.",
+            }),
           },
           {
             heading: "Scalar (dot) product",
@@ -48,6 +73,33 @@ export const lesson71: Lesson = {
           problem: "Find $\\overrightarrow{AB}$ where A=(1,2), B=(4,6).",
           solution:
             "$\\overrightarrow{AB} = \\begin{pmatrix}4\\\\6\\end{pmatrix} - \\begin{pmatrix}1\\\\2\\end{pmatrix} = \\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+          figure: coordFigure({
+            view: { x: [-1, 6], y: [-1, 8] },
+            elements: [
+              {
+                t: "point",
+                at: [1, 2],
+                label: "$A(1,2)$",
+                labelOffset: [-1, -0.5],
+              },
+              {
+                t: "point",
+                at: [4, 6],
+                label: "$B(4,6)$",
+                labelOffset: [0.5, 0.4],
+              },
+              { t: "segment", from: [1, 2], to: [4, 6], arrow: true },
+              {
+                t: "label",
+                at: [2.5, 4],
+                text: "$\\overrightarrow{AB}$",
+                offset: [-0.6, 0.3],
+              },
+              { t: "segment", from: [1, 2], to: [4, 2], dashed: true },
+              { t: "segment", from: [4, 2], to: [4, 6], dashed: true },
+            ],
+            caption: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}=(3,4)$.",
+          }),
         },
       },
       questions: [
@@ -246,7 +298,8 @@ export const lesson71: Lesson = {
               {
                 kind: "technique",
                 name: "Vector subtraction",
-                statement: "$\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}$.",
+                statement:
+                  "$\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}$.",
               },
             ],
             steps: [
@@ -321,7 +374,9 @@ export const lesson71: Lesson = {
               },
             ],
             finalAnswer: "**(a)** $2$",
-            commonErrors: ["Adding corresponding components instead of multiplying."],
+            commonErrors: [
+              "Adding corresponding components instead of multiplying.",
+            ],
           },
         },
         {
@@ -385,7 +440,9 @@ export const lesson71: Lesson = {
               },
             ],
             finalAnswer: "**(a)** $\\begin{pmatrix}6\\\\-2\\end{pmatrix}$",
-            commonErrors: ["Adding 2 to each component instead of multiplying."],
+            commonErrors: [
+              "Adding 2 to each component instead of multiplying.",
+            ],
           },
         },
         {
@@ -411,11 +468,17 @@ export const lesson71: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$\\lambda = \\frac{3}{2}$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$\\lambda = \\frac{3}{2}$.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "$\\lambda = 1.5$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$1.5$",
-            commonErrors: ["Setting the vectors equal instead of using the dot product."],
+            commonErrors: [
+              "Setting the vectors equal instead of using the dot product.",
+            ],
           },
         },
         {
@@ -434,7 +497,10 @@ export const lesson71: Lesson = {
                 id: "b",
                 text: "$\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ are perpendicular",
               },
-              { id: "c", text: "$\\overrightarrow{BC} = \\overrightarrow{AB}$" },
+              {
+                id: "c",
+                text: "$\\overrightarrow{BC} = \\overrightarrow{AB}$",
+              },
               {
                 id: "d",
                 text: "$\\overrightarrow{BC} = -\\frac{1}{2}\\overrightarrow{AB}$",
@@ -447,7 +513,8 @@ export const lesson71: Lesson = {
               {
                 kind: "definition",
                 name: "Scalar multiple",
-                statement: "$\\begin{pmatrix}-2\\\\1\\end{pmatrix} = -\\frac{1}{2}\\begin{pmatrix}4\\\\-2\\end{pmatrix}$.",
+                statement:
+                  "$\\begin{pmatrix}-2\\\\1\\end{pmatrix} = -\\frac{1}{2}\\begin{pmatrix}4\\\\-2\\end{pmatrix}$.",
               },
             ],
             steps: [
@@ -458,8 +525,11 @@ export const lesson71: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(d)** $\\overrightarrow{BC} = -\\frac{1}{2}\\overrightarrow{AB}$",
-            commonErrors: ["Ignoring the negative sign in the scalar multiple."],
+            finalAnswer:
+              "**(d)** $\\overrightarrow{BC} = -\\frac{1}{2}\\overrightarrow{AB}$",
+            commonErrors: [
+              "Ignoring the negative sign in the scalar multiple.",
+            ],
           },
         },
         {
@@ -488,7 +558,8 @@ export const lesson71: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$\\cos\\theta = \\frac{5}{\\sqrt{50}} = \\frac{1}{\\sqrt{2}}$.",
+                reasoning:
+                  "$\\cos\\theta = \\frac{5}{\\sqrt{50}} = \\frac{1}{\\sqrt{2}}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -519,18 +590,22 @@ export const lesson71: Lesson = {
               {
                 kind: "formula",
                 name: "Dot product",
-                statement: "$\\cos\\theta = \\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|} = \\frac{6}{12} = \\frac{1}{2}$.",
+                statement:
+                  "$\\cos\\theta = \\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|} = \\frac{6}{12} = \\frac{1}{2}$.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\cos\\theta = \\frac{6}{3 \\times 4} = \\frac{1}{2}$, so $\\theta = 60°$.",
+                reasoning:
+                  "$\\cos\\theta = \\frac{6}{3 \\times 4} = \\frac{1}{2}$, so $\\theta = 60°$.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "**(d)** $60°$",
-            commonErrors: ["Forgetting to divide by the product of the magnitudes."],
+            commonErrors: [
+              "Forgetting to divide by the product of the magnitudes.",
+            ],
           },
         },
         {
@@ -557,7 +632,8 @@ export const lesson71: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$|\\mathbf{a}| = |\\mathbf{b}| = \\sqrt{2}$, so $\\cos\\theta = 0$.",
+                reasoning:
+                  "$|\\mathbf{a}| = |\\mathbf{b}| = \\sqrt{2}$, so $\\cos\\theta = 0$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -607,7 +683,11 @@ export const lesson71: Lesson = {
           totalMarks: 10,
           stem: "Vectors.",
           parts: [
-            { label: "a", prompt: "Formula for $\\overrightarrow{AB}$?", marks: 1 },
+            {
+              label: "a",
+              prompt: "Formula for $\\overrightarrow{AB}$?",
+              marks: 1,
+            },
             {
               label: "b",
               prompt: "$\\overrightarrow{AB}$ for A(-1,2), B(2,-3)?",
@@ -639,7 +719,8 @@ export const lesson71: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "$\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}$.",
+                reasoning:
+                  "$\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -683,8 +764,68 @@ export const lesson71: Lesson = {
               },
               { part: "e", reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer:
-              "(a) b−a (b) (3,−5) (c) a₁b₁+a₂b₂ (d) 2 (e) 90°",
+            finalAnswer: "(a) b−a (b) (3,−5) (c) a₁b₁+a₂b₂ (d) 2 (e) 90°",
+          },
+        },
+        {
+          id: "cial-m-u7-vc-q17",
+          difficulty: "foundation",
+          totalMarks: 3,
+          stem: "The diagram shows the vector $\\mathbf{v}$ from the origin to the point $(3, 4)$. Find the magnitude of $\\mathbf{v}$.",
+          figure: coordFigure({
+            view: { x: [-1, 5], y: [-1, 6] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [3, 4], arrow: true },
+              { t: "segment", from: [0, 0], to: [3, 0], dashed: true },
+              { t: "segment", from: [3, 0], to: [3, 4], dashed: true },
+              {
+                t: "point",
+                at: [3, 4],
+                label: "$(3,4)$",
+                labelOffset: [0.5, 0.3],
+              },
+              { t: "label", at: [1.5, -0.6], text: "$3$" },
+              { t: "label", at: [3.4, 2], text: "$4$" },
+            ],
+            caption: "$|\\mathbf{v}|=\\sqrt{3^2+4^2}$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "$|\\mathbf{v}|$", answer: 5, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Vector magnitude",
+                statement: "$|\\mathbf{v}|=\\sqrt{x^2+y^2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$|\\mathbf{v}|=\\sqrt{3^2+4^2}=\\sqrt{9+16}=\\sqrt{25}$.",
+                working: "\\sqrt{25}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$|\\mathbf{v}|=5$.",
+                working: "5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct value.",
+                working: "$5$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$|\\mathbf{v}|=5$",
+            commonErrors: [
+              "Adding components: $3+4=7$ — magnitude uses Pythagoras, not addition.",
+            ],
           },
         },
       ],
@@ -696,8 +837,14 @@ export const lesson71: Lesson = {
       title: "Vectors — revision notes",
       summary: "Vector subtraction, magnitude and dot product.",
       sections: [
-        { heading: "Basics", body: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$. Magnitude $\\sqrt{x^2+y^2}$. Dot product $a_1b_1+a_2b_2=|a||b|\\cos\\theta$; perpendicular vectors have dot product 0." },
-        { heading: "Lines", body: "Vector equation of a line: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$." },
+        {
+          heading: "Basics",
+          body: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$. Magnitude $\\sqrt{x^2+y^2}$. Dot product $a_1b_1+a_2b_2=|a||b|\\cos\\theta$; perpendicular vectors have dot product 0.",
+        },
+        {
+          heading: "Lines",
+          body: "Vector equation of a line: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        },
       ],
     },
   ],

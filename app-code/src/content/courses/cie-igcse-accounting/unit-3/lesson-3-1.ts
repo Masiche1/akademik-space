@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  bankRec,
+  compareTables,
+  controlAccount,
+} from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "cieiacct-u3-lesson-3-1",
@@ -55,6 +61,28 @@ export const lesson31: Lesson = {
           {
             heading: "Structure",
             body: "Debit side: **opening balance** (total owed at start), **credit sales** (total credit sales for the period), and **returns inwards** are credited... The standard layout: Debit = opening balance b/d + credit sales + interest charged − returns inwards − irrecoverable debts written off − allowances for doubtful debts. Credit = cash/bank received from debtors + discounts allowed + interest received + closing balance c/d (balancing figure = total owed at end).",
+            figure: controlAccount(
+              "Sales ledger control account",
+              [
+                "Opening balance b/d",
+                "Credit sales (total)",
+                "Interest charged to debtors",
+                "",
+                "",
+              ],
+              [
+                "Returns inwards",
+                "Irrecoverable debts written off",
+                "Increase in allowance for doubtful debts",
+                "Cash/bank received from debtors",
+                "Discounts allowed + interest received",
+                "Closing balance c/d",
+              ],
+              {
+                caption:
+                  "Debits increase what debtors owe; credits reduce it. The closing balance c/d is the balancing figure.",
+              },
+            ),
           },
           {
             heading: "Key rule",
@@ -192,9 +220,22 @@ export const lesson31: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "The sales ledger control account shows: opening balance \\$3,000; credit sales \\$25,000; returns inwards \\$800; cash received \\$19,000; discounts allowed \\$500. Calculate the closing balance.",
+          figure: controlAccount(
+            "Sales ledger control account",
+            [
+              "Opening balance b/d $3,000",
+              "Credit sales $25,000",
+              "Closing balance c/d ?",
+            ],
+            [
+              "Cash received $19,000",
+              "Discounts allowed $500",
+              "Returns inwards $800",
+            ],
+          ),
           response: {
             type: "numeric",
-            parts: [{ label: "Closing balance", answer: 8700, unit: "$" }],
+            parts: [{ label: "Closing balance", answer: 7700, unit: "$" }],
           },
           markscheme: {
             principles: [
@@ -546,7 +587,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Control account logic",
-                statement: "Receipts from debtors reduce what they owe — credited.",
+                statement:
+                  "Receipts from debtors reduce what they owe — credited.",
               },
             ],
             steps: [
@@ -565,6 +607,19 @@ export const lesson31: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "The sales ledger control account shows: opening balance \\$1,500; credit sales \\$12,000; returns inwards \\$400; cash received \\$9,000; discounts allowed \\$200. Calculate the closing balance.",
+          figure: controlAccount(
+            "Sales ledger control account",
+            [
+              "Opening balance b/d $1,500",
+              "Credit sales $12,000",
+              "Closing balance c/d ?",
+            ],
+            [
+              "Cash received $9,000",
+              "Discounts allowed $200",
+              "Returns inwards $400",
+            ],
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Closing balance", answer: 3900, unit: "$" }],
@@ -700,8 +755,7 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Credit side before balance.",
+                reasoning: "Credit side before balance.",
                 working: "900 + 300 + 21000 + 600 = 22800",
                 marks: 1,
                 markCode: "M",
@@ -790,10 +844,61 @@ export const lesson31: Lesson = {
           {
             heading: "Structure",
             body: "Debit side: opening balance, returns outwards, cash/bank paid to creditors, discounts received, interest paid, closing balance (balancing figure). Credit side: opening... correction: Credit side carries the **opening balance b/d** and **credit purchases** (purchases on credit). Debit side carries payments to creditors, returns outwards to suppliers, discounts received, interest paid to creditors, and the closing balance c/d.",
+            figure: controlAccount(
+              "Purchases ledger control account",
+              [
+                "Returns outwards",
+                "Cash/bank paid to creditors",
+                "Discounts received",
+                "Interest paid to creditors",
+                "",
+                "Closing balance c/d",
+              ],
+              [
+                "Opening balance b/d",
+                "Credit purchases (total)",
+                "",
+                "",
+                "",
+                "",
+              ],
+              {
+                caption:
+                  "Mirror of the SLCA: credit purchases are credited; payments are debited.",
+              },
+            ),
           },
           {
             heading: "Comparison with SLCA",
             body: "The PLAC is the mirror image of the SLCA: credit purchases are **credited** (they increase what is owed to suppliers); payments are **debited**. Returns outwards reduce what is owed — debited.",
+            figure: compareTables(
+              {
+                title: "Sales ledger control account",
+                columns: ["Item", "Side"],
+                rows: [
+                  ["Opening balance", "Debit"],
+                  ["Credit sales", "Debit"],
+                  ["Returns inwards", "Credit"],
+                  ["Cash received from debtors", "Credit"],
+                  ["Closing balance c/d", "Credit"],
+                ],
+              },
+              {
+                title: "Purchases ledger control account",
+                columns: ["Item", "Side"],
+                rows: [
+                  ["Opening balance", "Credit"],
+                  ["Credit purchases", "Credit"],
+                  ["Returns outwards", "Debit"],
+                  ["Payments to creditors", "Debit"],
+                  ["Closing balance c/d", "Debit"],
+                ],
+              },
+              {
+                caption:
+                  "Same structure, opposite sides — debtors vs creditors.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -928,6 +1033,16 @@ export const lesson31: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "The purchases ledger control account shows: opening balance \\$4,000; credit purchases \\$32,000; returns outwards \\$900; payments to creditors \\$25,000; discounts received \\$600. Calculate the closing balance.",
+          figure: controlAccount(
+            "Purchases ledger control account",
+            [
+              "Returns outwards $900",
+              "Payments to creditors $25,000",
+              "Discounts received $600",
+              "Closing balance c/d ?",
+            ],
+            ["Opening balance b/d $4,000", "Credit purchases $32,000"],
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Closing balance", answer: 9500, unit: "$" }],
@@ -1398,6 +1513,17 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "The purchases ledger control account shows: opening balance \\$6,000; credit purchases \\$35,000; returns outwards \\$1,200; payments to creditors \\$28,000; discounts received \\$900; interest paid to creditors \\$300. Calculate the closing balance.",
+          figure: controlAccount(
+            "Purchases ledger control account",
+            [
+              "Returns outwards $1,200",
+              "Payments to creditors $28,000",
+              "Discounts received $900",
+              "Interest paid $300",
+              "Closing balance c/d ?",
+            ],
+            ["Opening balance b/d $6,000", "Credit purchases $35,000"],
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Closing balance", answer: 10600, unit: "$" }],
@@ -1443,7 +1569,8 @@ export const lesson31: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "State the purpose of a purchases ledger control account.",
+              prompt:
+                "State the purpose of a purchases ledger control account.",
               marks: 2,
             },
             {
@@ -1501,6 +1628,23 @@ export const lesson31: Lesson = {
           {
             heading: "Method",
             body: "Start from the cash book balance (per books). **Add** uncredited deposits. **Deduct** unpresented cheques. This gives the **revised cash book balance**. Separately take the bank statement balance and adjust for items the bank has recorded but the books have not (bank charges, interest, direct debits) plus errors — this gives the **revised bank balance**. The two revised balances must agree.",
+            figure: bankRec({
+              cashBook: {
+                balance: "?",
+                add: ["Uncredited deposits"],
+                less: ["Unpresented cheques"],
+              },
+              bankStatement: {
+                balance: "?",
+                add: ["Uncredited deposits"],
+                less: [
+                  "Unpresented cheques",
+                  "Bank charges / interest not in books",
+                ],
+              },
+              caption:
+                "Both sides adjust to the same revised balance — that is the check.",
+            }),
           },
           {
             heading: "Common trap",
@@ -1700,6 +1844,18 @@ export const lesson31: Lesson = {
           difficulty: "core",
           totalMarks: 4,
           stem: "The cash book shows a bank balance of \\$2,800 Dr. The bank statement shows a balance of \\$2,660 Cr (the bank owes the business \\$2,660 — equivalent to \\$2,660 Dr in the cash book). Unpresented cheques total \\$400, uncredited deposits total \\$250, bank charges of \\$20 and bank interest of \\$10 have not been recorded in the cash book. Prepare the bank reconciliation statement.",
+          figure: bankRec({
+            cashBook: {
+              balance: "$2,800 Dr",
+              add: ["Uncredited deposits $250"],
+              less: ["Unpresented cheques $400"],
+            },
+            bankStatement: {
+              balance: "$2,660 Cr (= $2,660 Dr)",
+              add: ["Bank interest received $10"],
+              less: ["Bank charges $20"],
+            },
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -1794,6 +1950,18 @@ export const lesson31: Lesson = {
           difficulty: "core",
           totalMarks: 4,
           stem: "The cash book shows a bank balance of \\$8,150 Dr. The bank statement shows \\$7,900 Dr-equivalent (money held for the business). Unpresented cheques total \\$700; uncredited deposits total \\$600; bank charges of \\$40 and bank interest received of \\$20 have not been recorded. Calculate both revised balances.",
+          figure: bankRec({
+            cashBook: {
+              balance: "$8,150 Dr",
+              add: ["Uncredited deposits $600"],
+              less: ["Unpresented cheques $700"],
+            },
+            bankStatement: {
+              balance: "$7,900 Dr",
+              add: ["Bank interest received $20"],
+              less: ["Bank charges $40"],
+            },
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -2019,7 +2187,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Deducting them from the bank statement balance" },
+              {
+                id: "a",
+                text: "Deducting them from the bank statement balance",
+              },
               {
                 id: "b",
                 text: "Deducting them — the bank has not yet paid them",
@@ -2069,7 +2240,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Add uncredited deposits, deduct unpresented cheques.",
+                reasoning:
+                  "Add uncredited deposits, deduct unpresented cheques.",
                 working: "5000 + 600 - 900",
                 marks: 1,
                 markCode: "M",
@@ -2199,12 +2371,14 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Both revised balances agree at \\$7,200 — reconciliation complete.",
+                reasoning:
+                  "Both revised balances agree at \\$7,200 — reconciliation complete.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Revised cash book \\$7,200 Dr = revised bank \\$7,200 Dr.",
+            finalAnswer:
+              "Revised cash book \\$7,200 Dr = revised bank \\$7,200 Dr.",
           },
         },
         {
@@ -2263,6 +2437,68 @@ export const lesson31: Lesson = {
               "(a) Timing items (unpresented cheques, uncredited deposits) or bank-only items (charges, interest). (b) Both must show the same true balance; a remaining gap signals an error.",
           },
         },
+        {
+          id: "cieiacct-u3-brs-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The cash book shows a bank balance of \\$6,200 Dr. The bank statement shows \\$6,400 Dr. Unpresented cheques total \\$350 and uncredited deposits total \\$500. Bank charges of \\$80 and bank interest received of \\$30 have not been recorded in the cash book. A student deducted the unpresented cheques on the bank side as well, so their revised bank balance did not agree. Identify the error and state the correct revised bank balance.",
+          figure: bankRec({
+            cashBook: {
+              balance: "$6,200 Dr",
+              add: ["Uncredited deposits $500"],
+              less: ["Unpresented cheques $350"],
+            },
+            bankStatement: {
+              balance: "$6,400 Dr",
+              add: ["Bank interest received $30"],
+              less: ["Bank charges $80"],
+            },
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "BRS",
+                statement:
+                  "Books: + uncredited deposits − unpresented cheques. Bank: ± bank-only items only.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Revised cash book = 6,200 + 500 − 350 = \\$6,350 Dr.",
+                working: "6200 + 500 - 350 = 6350",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Revised bank = 6,400 + 30 − 80 = \\$6,350 Dr — unpresented cheques must NOT appear on the bank side.",
+                working: "6400 + 30 - 80 = 6350",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The student's error: unpresented cheques were deducted on the bank side too, making their revised bank \\$6,000 instead of \\$6,350 — a \\$350 discrepancy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Corrected, both revised balances are \\$6,350 Dr and agree.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "The unpresented cheques were deducted on both sides — they belong on the cash book side only. Correct revised bank balance = \\$6,350 Dr, agreeing with the cash book.",
+            commonErrors: [
+              "Deducting unpresented cheques on both sides — they only appear on the cash book side.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -2275,6 +2511,31 @@ export const lesson31: Lesson = {
           {
             heading: "Types of check",
             body: "**Casting** — adding up columns of figures to confirm totals. **Agreement** — checking that two related figures match, e.g. total debtors per sales ledger = SLCA balance, or bank charges per bank statement = charges account. **Narrative/visual checks** — does the figure 'make sense'? A debtor owing \\$50,000 may be a misplaced decimal. **Use of documents** — compare ledger entries with source documents (invoices, receipts).",
+            figure: acctTable(
+              ["Check", "What it verifies"],
+              [
+                [
+                  "Casting",
+                  "Column totals add up correctly — re-add to verify",
+                ],
+                [
+                  "Agreement",
+                  "Two related figures match, e.g. sales ledger total = SLCA balance",
+                ],
+                [
+                  "Narrative / visual",
+                  "The figure 'makes sense' — catches misplaced decimals",
+                ],
+                [
+                  "Use of documents",
+                  "Ledger entries agree with source invoices and receipts",
+                ],
+              ],
+              {
+                caption:
+                  "Verification checks catch errors that arithmetic alone misses.",
+              },
+            ),
           },
           {
             heading: "Common errors found",
@@ -2296,6 +2557,19 @@ export const lesson31: Lesson = {
             "The sales journal total is \\$4,320 but the sales ledger total is \\$4,230. The figures 320 and 230 suggest what error?",
           solution:
             "A transposition error — digits 2 and 3 reversed — likely in one entry.",
+          figure: acctTable(
+            ["Record", "Total ($)"],
+            [
+              ["Sales journal", "4 320"],
+              ["Sales ledger", "4 230"],
+              ["Difference", "90"],
+            ],
+            {
+              title: "Agreement check fails",
+              strongRows: [2],
+              caption: "4 320 vs 4 230 — digits transposed in one entry.",
+            },
+          ),
         },
       },
       questions: [
@@ -2737,12 +3011,14 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Casting",
-                statement: "Re-adding columns of figures to confirm totals are correct.",
+                statement:
+                  "Re-adding columns of figures to confirm totals are correct.",
               },
             ],
             steps: [
               {
-                reasoning: "Casting is the arithmetical check of column totals.",
+                reasoning:
+                  "Casting is the arithmetical check of column totals.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2919,9 +3195,14 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a",
-                text: "Re-adding the totals column of the payments journal" },
-              { id: "b", text: "Checking that the bank statement agrees with the cash book" },
+              {
+                id: "a",
+                text: "Re-adding the totals column of the payments journal",
+              },
+              {
+                id: "b",
+                text: "Checking that the bank statement agrees with the cash book",
+              },
               {
                 id: "c",
                 text: "Checking individual creditor accounts against source documents",
@@ -2961,6 +3242,31 @@ export const lesson31: Lesson = {
           {
             heading: "Exam technique",
             body: "Cambridge questions on verification typically ask you to: complete a control account from a list of items, prepare a bank reconciliation from given figures, or explain discrepancies. Always state Dr/Cr, show workings, and check that your revised balances agree.",
+            figure: acctTable(
+              ["Working", "Formula / layout"],
+              [
+                [
+                  "SLCA closing balance",
+                  "Opening + credit sales − returns − irrecoverable − receipts − discounts ± interest ± allowance",
+                ],
+                [
+                  "PLAC closing balance",
+                  "Opening + credit purchases − returns outwards − payments − discounts received ± interest",
+                ],
+                [
+                  "BRS — books side",
+                  "Cash book balance + uncredited deposits − unpresented cheques",
+                ],
+                [
+                  "BRS — bank side",
+                  "Bank statement balance ± bank-only items ± bank errors",
+                ],
+              ],
+              {
+                title: "Verification formulas at a glance",
+                caption: "Both revised balances in a BRS must come out equal.",
+              },
+            ),
           },
           {
             heading: "Common examiner expectations",
@@ -3265,7 +3571,8 @@ export const lesson31: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Books \\$1,070 Cr; bank \\$1,225 Cr; residual \\$155.",
+            finalAnswer:
+              "Books \\$1,070 Cr; bank \\$1,225 Cr; residual \\$155.",
             commonErrors: [
               "Treating unpresented cheques as reducing the overdraft — they increase it.",
             ],
@@ -3553,7 +3860,9 @@ export const lesson31: Lesson = {
               },
             ],
             finalAnswer: "\\$5,300",
-            commonErrors: ["Forgetting to deduct interest received from debtors."],
+            commonErrors: [
+              "Forgetting to deduct interest received from debtors.",
+            ],
           },
         },
         {
@@ -3588,7 +3897,8 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Revised cash book balance = \\$6,050 Dr — it agrees with the bank statement here because no bank-only items exist.",
+                reasoning:
+                  "Revised cash book balance = \\$6,050 Dr — it agrees with the bank statement here because no bank-only items exist.",
                 marks: 1,
                 markCode: "A",
               },

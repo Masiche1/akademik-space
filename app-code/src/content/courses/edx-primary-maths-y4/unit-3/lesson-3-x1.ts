@@ -305,6 +305,60 @@ export const exam31: Lesson = {
             finalAnswer: "77",
           },
         },
+        {
+          id: "edpm4-u3-x1-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The clock shows a time. What time is it?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4.4, 4.4], y: [-5.2, 4.4] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 3.1 },
+              { t: "label", at: [0, 3.75], text: "12", anchor: "middle" },
+              { t: "label", at: [3.75, 0], text: "3", anchor: "middle" },
+              { t: "label", at: [0, -3.75], text: "6", anchor: "middle" },
+              { t: "label", at: [-3.75, 0], text: "9", anchor: "middle" },
+              { t: "segment", from: [0, 0], to: [-1.2, -1.2] },
+              { t: "segment", from: [0, 0], to: [0, -2.5] },
+              { t: "point", at: [0, 0] },
+            ],
+            caption:
+              "The short hand is the hour hand; the long hand is the minute hand.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "7:30" },
+              { id: "b", text: "8:30" },
+              { id: "c", text: "6:30" },
+              { id: "d", text: "7:00" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "O'clock and half past",
+                statement:
+                  "Minute hand on 6 = half past; hour hand between 7 and 8 → 7:30.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand points to 6 (30 minutes); hour hand is past 7 → 7:30.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 7:30",
+            commonErrors: [
+              "Reading the hour hand as 8 — it has not reached 8 yet.",
+            ],
+          },
+        },
       ],
     },
   ],

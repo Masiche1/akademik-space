@@ -7,7 +7,8 @@ export const apJapaneseLanguageCulture: Course = {
   shortTitle: "AP Japanese",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Japanese language proficiency — communication skills and cultural contexts.",
+  description:
+    "Japanese language proficiency — communication skills and cultural contexts.",
   units: [unit1],
   ap: { exam: "japanese-language-culture" },
 };

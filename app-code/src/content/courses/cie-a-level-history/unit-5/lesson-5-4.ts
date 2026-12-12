@@ -288,7 +288,10 @@ export const lesson54: Lesson = {
             choices: [
               { id: "a", text: "Soviet dominance" },
               { id: "b", text: "A UN world government" },
-              { id: "c", text: "US unipolarity and promotion of democracy and free markets" },
+              {
+                id: "c",
+                text: "US unipolarity and promotion of democracy and free markets",
+              },
               { id: "d", text: "A new Cold War" },
             ],
             correctChoiceId: "c",
@@ -336,9 +339,22 @@ export const lesson54: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "US withdrew after Mogadishu casualties (1993).", marks: 1, markCode: "M" },
-              { reasoning: "'Never again Somalia' made states wary of intervention.", marks: 1, markCode: "M" },
-              { reasoning: "Same logic contributed to Rwanda non-intervention.", marks: 1, markCode: "A" },
+              {
+                reasoning: "US withdrew after Mogadishu casualties (1993).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Never again Somalia' made states wary of intervention.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Same logic contributed to Rwanda non-intervention.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Somalia's chaotic collapse and US casualties made Western powers risk-averse — fear of 'another Somalia' paralysed response to Rwanda 1994.",
@@ -360,10 +376,27 @@ export const lesson54: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Sectarian civil conflict between Sunni and Shia.", marks: 1, markCode: "M" },
-              { reasoning: "Power vacuum enabled the rise of ISIS.", marks: 1, markCode: "M" },
-              { reasoning: "Intensified Iran-Saudi rivalry across the region.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: Iraq became a failed state and regional destabiliser.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Sectarian civil conflict between Sunni and Shia.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Power vacuum enabled the rise of ISIS.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Intensified Iran-Saudi rivalry across the region.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: Iraq became a failed state and regional destabiliser.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Regime collapse unleashed sectarian war, ISIS and regional proxy rivalry — Iraq's instability spread across the Middle East.",
@@ -385,10 +418,30 @@ export const lesson54: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Gulf 1991: UN-mandated liberation of Kuwait — clear casus belli.", marks: 1, markCode: "M" },
-              { reasoning: "Iraq 2003: regime change justified by false WMD claims.", marks: 1, markCode: "M" },
-              { reasoning: "Legitimacy: Gulf had broad coalition support; Iraq was controversial 'war of choice'.", marks: 1, markCode: "M" },
-              { reasoning: "Outcome: Gulf achieved limited aims; Iraq caused long-term destabilisation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Gulf 1991: UN-mandated liberation of Kuwait — clear casus belli.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Iraq 2003: regime change justified by false WMD claims.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Legitimacy: Gulf had broad coalition support; Iraq was controversial 'war of choice'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Outcome: Gulf achieved limited aims; Iraq caused long-term destabilisation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Gulf War was a legitimate, limited UN-backed operation; Iraq War was a contested regime-change invasion with disastrous consequences — superficially similar, fundamentally different.",
@@ -410,9 +463,24 @@ export const lesson54: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "For: liberal democracy and capitalism seemed triumphant after Soviet collapse.", marks: 1, markCode: "M" },
-              { reasoning: "Against: Yugoslav wars, Rwanda genocide, 9/11 and Iraq showed conflict persisted.", marks: 1, markCode: "M" },
-              { reasoning: "Evidence: 'New World Order' failed to prevent atrocities or stabilise the Middle East.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For: liberal democracy and capitalism seemed triumphant after Soviet collapse.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: Yugoslav wars, Rwanda genocide, 9/11 and Iraq showed conflict persisted.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evidence: 'New World Order' failed to prevent atrocities or stabilise the Middle East.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
@@ -701,9 +769,7 @@ export const lesson54: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [
-              { kind: "fact", name: "UDHR", statement: "UN 1948." },
-            ],
+            principles: [{ kind: "fact", name: "UDHR", statement: "UN 1948." }],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(a)** United Nations 1948",
             commonErrors: ["League of Nations."],
@@ -747,9 +813,24 @@ export const lesson54: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Mandela imprisoned 27 years — symbol of resistance.", marks: 1, markCode: "M" },
-              { reasoning: "ANC combined armed struggle with mass mobilisation.", marks: 1, markCode: "M" },
-              { reasoning: "International pressure + negotiations → release 1990, elections 1994.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Mandela imprisoned 27 years — symbol of resistance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "ANC combined armed struggle with mass mobilisation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "International pressure + negotiations → release 1990, elections 1994.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Mandela's imprisonment made him a global icon; ANC resistance inside South Africa plus international sanctions and boycotts forced negotiations and democratic transition.",
@@ -771,10 +852,30 @@ export const lesson54: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Universal participation achieved — nearly all states signed.", marks: 1, markCode: "M" },
-              { reasoning: "Targets are nationally determined — no binding enforcement mechanism.", marks: 1, markCode: "M" },
-              { reasoning: "US withdrawal and re-entry showed political fragility.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: global governance works for norms but weak on enforcement.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Universal participation achieved — nearly all states signed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Targets are nationally determined — no binding enforcement mechanism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "US withdrawal and re-entry showed political fragility.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: global governance works for norms but weak on enforcement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Paris showed broad consensus is possible but compliance depends on voluntary pledges — governance without enforcement power.",
@@ -796,10 +897,29 @@ export const lesson54: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "UDHR: declares universal rights — moral and legal benchmark.", marks: 1, markCode: "M" },
-              { reasoning: "ICC: enforces against genocide, war crimes, crimes against humanity.", marks: 1, markCode: "M" },
-              { reasoning: "Different functions: declaration vs prosecution.", marks: 1, markCode: "M" },
-              { reasoning: "Together: norms plus (limited) enforcement mechanism.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "UDHR: declares universal rights — moral and legal benchmark.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "ICC: enforces against genocide, war crimes, crimes against humanity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Different functions: declaration vs prosecution.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Together: norms plus (limited) enforcement mechanism.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "UDHR established the rights; ICC provides a (limited) enforcement arm — complementary pillars, though ICC's reach is constrained by non-membership.",
@@ -821,9 +941,24 @@ export const lesson54: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "NGOs: document abuses, mobilise public opinion, 'name and shame'.", marks: 1, markCode: "M" },
-              { reasoning: "States: hold power, make law, can intervene militarily or impose sanctions.", marks: 1, markCode: "M" },
-              { reasoning: "Evidence: anti-apartheid succeeded via NGOs + state pressure combined.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "NGOs: document abuses, mobilise public opinion, 'name and shame'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "States: hold power, make law, can intervene militarily or impose sanctions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evidence: anti-apartheid succeeded via NGOs + state pressure combined.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],

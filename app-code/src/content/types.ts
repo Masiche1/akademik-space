@@ -1,3 +1,5 @@
+import type { DiagramSpecInput, ExplainerSpecInput } from "../explainer/schema.ts";
+
 /**
  * Curriculum content model.
  * Course > Unit > Lesson > Concept > Question.
@@ -115,6 +117,8 @@ export type QuestionPart = {
   label: string;
   prompt: string;
   marks: number;
+  /** Optional diagram/image/graph illustrating this part. */
+  figure?: DiagramSpecInput;
 };
 
 /** IB exam paper. AA Paper 1 is non-calculator; Paper 3 is HL only. */
@@ -138,6 +142,8 @@ export type Question = {
   extract?: TextExtract;
   /** Shared context/scenario. For structured questions, the sub-questions go in `parts`. */
   stem: string;
+  /** Optional diagram/image/graph illustrating the question (rendered under the stem). */
+  figure?: DiagramSpecInput;
   /** Structured question parts. Their marks must sum to totalMarks. */
   parts?: QuestionPart[];
   response: QuestionResponse;
@@ -147,11 +153,15 @@ export type Question = {
 export type LessonSection = {
   heading: string;
   body: string;
+  /** Optional diagram/image/graph illustrating this section. */
+  figure?: DiagramSpecInput;
 };
 
 export type WorkedExample = {
   problem: string;
   solution: string;
+  /** Optional diagram/image/graph for the worked example. */
+  figure?: DiagramSpecInput;
 };
 
 export type Concept = {
@@ -196,6 +206,8 @@ export type Lesson = {
   concepts: Concept[];
   /** Synthesised revision notes for this lesson's topics. */
   notes?: TopicNote[];
+  /** Guided explainer (scenes, diagrams, narration) — see src/explainer and EXPLAINER-AUTHORING.md. */
+  explainer?: ExplainerSpecInput;
   /** Cambridge stage this lesson targets: Primary stages 1-6 or Lower Secondary Checkpoint stages 7-9. */
   stage?: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9;
 };
@@ -384,4 +396,9 @@ export type Course = {
   pyp?: PypInfo;
   /** Present for Cambridge International courses. */
   cie?: CieInfo;
+  /** Present for reusable cross-pathway practice bank courses. */
+  bank?: {
+    pathways: string[];
+    levels: string[];
+  };
 };

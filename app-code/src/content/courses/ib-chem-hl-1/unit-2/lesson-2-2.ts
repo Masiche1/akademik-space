@@ -1,4 +1,14 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  INK,
+  labeledFigure,
+  sCircle,
+  sEllipse,
+  sLine,
+} from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "chemhl-u2-lesson-2-2",
@@ -48,14 +58,105 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "What hybridization means",
+            figure: acctTable(
+              ["Steric number", "Hybridization", "Geometry", "Bond angle"],
+              [
+                ["4", "$sp^3$", "tetrahedral", "$109.5°$"],
+                ["3", "$sp^2$", "trigonal planar", "$120°$"],
+                ["2", "$sp$", "linear", "$180°$"],
+              ],
+              {
+                title: "Steric number → hybridization",
+                caption:
+                  "The number of hybrid orbitals equals the number of electron domains on the central atom.",
+              },
+            ),
             body: "Atomic orbitals on the central atom mix (hybridize) to produce orbitals of equal energy that point in the directions needed for bonding. The number of hybrid orbitals equals the number of electron domains. $sp^3$ gives tetrahedral ($109.5°$), $sp^2$ gives trigonal planar ($120°$), and $sp$ gives linear ($180°$). Hybridization explains why VSEPR shapes occur — it is the orbital-level description behind the geometry.",
           },
           {
             heading: "Unhybridized p orbitals make pi bonds",
+            figure: labeledFigure({
+              width: 360,
+              height: 230,
+              shapes: [
+                sLine(120, 115, 240, 115, { stroke: "#64748b", strokeWidth: 5 }),
+                sEllipse(120, 55, 26, 45, {
+                  fill: "url(#g-violet)",
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                  opacity: 0.85,
+                }),
+                sEllipse(120, 175, 26, 45, {
+                  fill: "url(#g-violet)",
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                  opacity: 0.85,
+                }),
+                sEllipse(240, 55, 26, 45, {
+                  fill: "url(#g-violet)",
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                  opacity: 0.85,
+                }),
+                sEllipse(240, 175, 26, 45, {
+                  fill: "url(#g-violet)",
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                  opacity: 0.85,
+                }),
+                sCircle(120, 115, 20, {
+                  fill: "url(#g-slate)",
+                  stroke: INK,
+                  strokeWidth: 2,
+                }),
+                sCircle(240, 115, 20, {
+                  fill: "url(#g-slate)",
+                  stroke: INK,
+                  strokeWidth: 2,
+                }),
+              ],
+              labels: [
+                { text: "C", at: [120, 119], anchor: "middle" },
+                { text: "C", at: [240, 119], anchor: "middle" },
+                {
+                  text: "unhybridized p orbitals",
+                  at: [180, 205],
+                  anchor: "middle",
+                },
+                {
+                  text: "sideways overlap → $\\pi$ bond",
+                  at: [180, 20],
+                  anchor: "middle",
+                },
+                {
+                  text: "sp² orbitals → $\\sigma$ bond (end-on)",
+                  at: [180, 150],
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Ethene: each carbon is $sp^2$ hybridized — three $sp^2$ orbitals make $\\sigma$ bonds, and the leftover $p$ orbitals overlap sideways to form the $\\pi$ bond.",
+            }),
             body: "When an atom is $sp^2$ or $sp$ hybridized it has leftover unhybridized $p$ orbitals. In ethene each carbon is $sp^2$: three $sp^2$ orbitals form three $\\sigma$ bonds (two C–H and one C–C $\\sigma$), and the unhybridized $p$ orbitals overlap sideways to form the $\\pi$ bond of the double bond. In ethyne each carbon is $sp$: two $sp$ orbitals form $\\sigma$ bonds, and two pairs of $p$ orbitals form two $\\pi$ bonds for the triple bond.",
           },
           {
             heading: "Recognising hybridization",
+            figure: acctTable(
+              ["Species", "Steric number", "Hybridization", "Geometry"],
+              [
+                ["CH$_4$", "4", "$sp^3$", "tetrahedral"],
+                ["BF$_3$", "3", "$sp^2$", "trigonal planar"],
+                ["BeCl$_2$", "2", "$sp$", "linear"],
+                ["NH$_3$", "4 (incl. lone pair)", "$sp^3$", "trigonal pyramidal"],
+                ["ethene C", "3", "$sp^2$", "trigonal planar"],
+                ["ethyne C", "2", "$sp$", "linear"],
+              ],
+              {
+                title: "Hybridization examples",
+                caption:
+                  "Steric number counts bonding domains plus lone pairs; leftover $p$ orbitals form $\\pi$ bonds.",
+              },
+            ),
             body: "Use the steric number (bonding domains + lone pairs on the central atom): steric number 4 → $sp^3$, 3 → $sp^2$, 2 → $sp$. Examples: CH$_4$ $sp^3$, BF$_3$ $sp^2$, BeCl$_2$ $sp$, NH$_3$ $sp^3$ (the lone pair counts), ethene carbons $sp^2$, ethyne carbons $sp$.",
           },
         ],
@@ -79,6 +180,46 @@ export const lesson22: Lesson = {
         workedExample: {
           problem:
             "Determine the hybridization of the carbon atoms in ethene (CH$_2$=CH$_2$) and describe the bonding.",
+          figure: labeledFigure({
+            width: 360,
+            height: 200,
+            shapes: [
+              sLine(120, 100, 240, 100, { stroke: "#64748b", strokeWidth: 5 }),
+              sLine(150, 140, 150, 170, { stroke: "#64748b", strokeWidth: 3 }),
+              sLine(210, 140, 210, 170, { stroke: "#64748b", strokeWidth: 3 }),
+              sLine(90, 100, 60, 75, { stroke: "#64748b", strokeWidth: 3 }),
+              sLine(90, 100, 60, 125, { stroke: "#64748b", strokeWidth: 3 }),
+              sLine(270, 100, 300, 75, { stroke: "#64748b", strokeWidth: 3 }),
+              sLine(270, 100, 300, 125, { stroke: "#64748b", strokeWidth: 3 }),
+              sCircle(120, 100, 17, {
+                fill: "url(#g-slate)",
+                stroke: INK,
+                strokeWidth: 2,
+              }),
+              sCircle(240, 100, 17, {
+                fill: "url(#g-slate)",
+                stroke: INK,
+                strokeWidth: 2,
+              }),
+            ],
+            labels: [
+              { text: "C", at: [120, 104], anchor: "middle" },
+              { text: "C", at: [240, 104], anchor: "middle" },
+              { text: "H", at: [150, 176], anchor: "middle" },
+              { text: "H", at: [210, 176], anchor: "middle" },
+              { text: "H", at: [58, 70], anchor: "middle" },
+              { text: "H", at: [58, 130], anchor: "middle" },
+              { text: "H", at: [302, 70], anchor: "middle" },
+              { text: "H", at: [302, 130], anchor: "middle" },
+              {
+                text: "planar molecule — each C is $sp^2$",
+                at: [180, 192],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Ethene: each carbon forms three $\\sigma$ bonds at $120°$ ($sp^2$); the unhybridized $p$ orbitals make the $\\pi$ bond of C=C.",
+          }),
           solution:
             "Each carbon has 3 electron domains (2 C–H bonds + 1 C=C bond counted once) → $sp^2$ hybridized. Three $sp^2$ orbitals form $\\sigma$ bonds at $120°$; the unhybridized $p$ orbitals overlap sideways to form one $\\pi$ bond, giving the double bond. The molecule is planar.",
         },
@@ -649,6 +790,19 @@ export const lesson22: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "Give the approximate bond angle for each arrangement.",
+          figure: acctTable(
+            ["Hybridization", "Geometry", "Bond angle"],
+            [
+              ["$sp$", "linear", "$180°$"],
+              ["$sp^2$", "trigonal planar", "$120°$"],
+              ["$sp^3$", "tetrahedral", "$109.5°$"],
+            ],
+            {
+              title: "Hybridization → bond angle",
+              caption:
+                "Each hybridization gives a characteristic geometry and ideal bond angle.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -962,14 +1116,99 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "How sigma and pi bonds form",
+            figure: labeledFigure({
+              width: 380,
+              height: 220,
+              shapes: [
+                sCircle(90, 80, 24, {
+                  fill: "url(#g-cyan)",
+                  stroke: "#0e7490",
+                  strokeWidth: 1.5,
+                }),
+                sCircle(160, 80, 24, {
+                  fill: "url(#g-cyan)",
+                  stroke: "#0e7490",
+                  strokeWidth: 1.5,
+                }),
+                sEllipse(270, 50, 20, 45, {
+                  fill: "url(#g-violet)",
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                  opacity: 0.85,
+                }),
+                sEllipse(270, 150, 20, 45, {
+                  fill: "url(#g-violet)",
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                  opacity: 0.85,
+                }),
+                sEllipse(340, 50, 20, 45, {
+                  fill: "url(#g-violet)",
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                  opacity: 0.85,
+                }),
+                sEllipse(340, 150, 20, 45, {
+                  fill: "url(#g-violet)",
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                  opacity: 0.85,
+                }),
+              ],
+              labels: [
+                { text: "$\\sigma$: end-on overlap", at: [125, 30], anchor: "middle" },
+                { text: "$\\pi$: sideways p overlap", at: [305, 30], anchor: "middle" },
+                { text: "stronger, cylindrical symmetry", at: [125, 140], anchor: "middle" },
+                { text: "weaker, two lobes above and below", at: [305, 140], anchor: "middle" },
+              ],
+              caption:
+                "A $\\sigma$ bond forms by head-on orbital overlap along the bond axis; a $\\pi$ bond forms by sideways overlap of parallel p orbitals.",
+            }),
             body: "A $\\sigma$ bond is formed by end-on (head-on) overlap of orbitals along the internuclear axis — this can be $s$–$s$, $s$–$p$, $p$–$p$, or hybrid–hybrid overlap. A $\\pi$ bond is formed by sideways overlap of two parallel $p$ orbitals, one above and one below the bond axis (or two lobes above and two below). Every covalent bond contains exactly one $\\sigma$ bond; additional bonds in double and triple bonds are $\\pi$ bonds.",
           },
           {
             heading: "Bond order and strength",
+            figure: acctTable(
+              ["Bond", "Composition", "Bond order", "Length", "Strength"],
+              [
+                ["C–C single", "1 $\\sigma$", "1", "longest", "weakest"],
+                ["C=C double", "1 $\\sigma$ + 1 $\\pi$", "2", "shorter", "stronger"],
+                ["C≡C triple", "1 $\\sigma$ + 2 $\\pi$", "3", "shortest", "strongest"],
+              ],
+              {
+                title: "Bond order vs length and strength",
+                caption:
+                  "Higher bond order → more shared pairs → shorter, stronger bond; $\\pi$ bonds add less overlap than $\\sigma$ bonds.",
+              },
+            ),
             body: "Bond order = number of bonding electron pairs shared. A single bond has order 1 (one $\\sigma$), a double bond order 2 (one $\\sigma$ + one $\\pi$), a triple bond order 3 (one $\\sigma$ + two $\\pi$). Higher bond order means shorter, stronger bonds — the $\\pi$ bonds add sideways overlap but are weaker individually than $\\sigma$ bonds because overlap is less effective. Bond length decreases and bond enthalpy increases with bond order.",
           },
           {
             heading: "Pi bonds and restricted rotation",
+            figure: compareTables(
+              {
+                title: "Single bond (C–C)",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Composition", "1 $\\sigma$ bond only"],
+                  ["Rotation", "free — $\\sigma$ overlap is cylindrically symmetric"],
+                  ["Isomerism", "no geometric isomers"],
+                ],
+              },
+              {
+                title: "Double bond (C=C)",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Composition", "1 $\\sigma$ + 1 $\\pi$ bond"],
+                  ["Rotation", "restricted — $\\pi$ overlap needs parallel p orbitals"],
+                  ["Isomerism", "cis/trans geometric isomers possible"],
+                ],
+              },
+              {
+                caption:
+                  "The rigid $\\pi$ bond fixes the positions of substituents, allowing cis–trans isomerism.",
+              },
+            ),
             body: "A $\\pi$ bond requires the $p$ orbitals to stay parallel; rotating around the bond axis would break the sideways overlap. This restricted rotation is why double bonds give rise to geometric (cis/trans) isomerism — groups can be on the same or opposite sides of the rigid double bond. Single bonds, with only $\\sigma$ bonds, rotate freely.",
           },
         ],
@@ -993,6 +1232,28 @@ export const lesson22: Lesson = {
         workedExample: {
           problem:
             "The C–C bond length in ethane is $154$ pm, in ethene $134$ pm and in ethyne $120$ pm. Explain the trend.",
+          figure: graphFigure({
+            x: [0.5, 3.5],
+            y: [100, 170],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 154],
+                  [2, 134],
+                  [3, 120],
+                ],
+                label: "C–C bond length / pm",
+              },
+            ],
+            points: [
+              { at: [1, 154], label: "ethane" },
+              { at: [2, 134], label: "ethene" },
+              { at: [3, 120], label: "ethyne" },
+            ],
+            caption:
+              "C–C bond length falls as bond order rises from single (1) to triple (3).",
+          }),
           solution:
             "Bond order increases from single (1) to double (2) to triple (3). Higher bond order means more shared electron pairs and stronger attraction, pulling the nuclei closer — so bond length decreases.",
         },
@@ -1858,6 +2119,89 @@ export const lesson22: Lesson = {
             finalAnswer: "2, 2, 1",
             commonErrors: [
               "Counting each line of the displayed formula as a separate $\\sigma$ bond.",
+            ],
+          },
+        },
+        {
+          id: "chemhl-u2-sp-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The table shows data for carbon–carbon bonds. Study the figure, then answer the questions below.",
+          figure: acctTable(
+            ["Bond", "Bond order", "Bond length / pm", "Bond enthalpy / kJ mol⁻¹"],
+            [
+              ["C–C (single)", "1", "154", "348"],
+              ["C=C (double)", "2", "134", "614"],
+              ["C≡C (triple)", "3", "120", "839"],
+            ],
+            {
+              caption:
+                "Higher bond order → shorter bond and greater bond enthalpy: each extra $\\pi$ bond adds attraction.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "(a) Bond order of a C–C bond of length 120 pm",
+                answer: 3,
+              },
+              {
+                label: "(b) $\\Delta H$ for C≡C minus C=C / kJ mol⁻¹",
+                answer: 225,
+              },
+              {
+                label: "(c) Bond length of a bond of order 2 / pm",
+                answer: 134,
+              },
+              {
+                label: "(d) $\\pi$ bonds in a molecule containing three C=C double bonds",
+                answer: 3,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Bond order and properties",
+                statement:
+                  "Each additional $\\pi$ bond increases bond order, shortening the bond and raising the bond enthalpy.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) Length 120 pm matches the C≡C row → bond order 3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) Subtract the double-bond enthalpy from the triple-bond enthalpy.",
+                working: "839 - 614 = 225",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) Order 2 is the C=C row → 134 pm.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(d) Each C=C contains exactly one $\\pi$ bond → 3 double bonds give 3 $\\pi$ bonds.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $3$ (b) $225$ kJ mol$^{-1}$ (c) $134$ pm (d) $3$",
+            commonErrors: [
+              "Reading bond length as inversely related to order without checking the table.",
+              "Counting both the $\\sigma$ and $\\pi$ components of each double bond in part (d).",
             ],
           },
         },

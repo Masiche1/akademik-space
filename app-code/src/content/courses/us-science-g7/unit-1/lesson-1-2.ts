@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  dataGraph,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "s7-u1-lesson-1-2",
@@ -59,10 +65,42 @@ export const lesson12: Lesson = {
           {
             heading: "Levels of organization",
             body: "In a multicellular organism, structures are organized from small to large:\n\n**cell $\\rightarrow$ tissue $\\rightarrow$ organ $\\rightarrow$ organ system $\\rightarrow$ organism**\n\nFor example, muscle cells form muscle tissue; the heart is an organ made of muscle, nerve and connective tissue; the heart, blood and blood vessels form the circulatory system.",
+            figure: processFigure(
+              [
+                { title: "Cell", subtitle: "basic unit of life", icon: "circle-dot" },
+                { title: "Tissue", subtitle: "similar cells together", icon: "repeat" },
+                { title: "Organ", subtitle: "tissues for one job", icon: "book-open" },
+                {
+                  title: "Organ system",
+                  subtitle: "organs for a body function",
+                  icon: "network",
+                },
+                { title: "Organism", subtitle: "the whole living thing", icon: "globe" },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Levels of organization: each level is built from the level below.",
+              },
+            ),
           },
           {
             heading: "Systems work together",
             body: "No system works alone.\n\n- The **digestive system** breaks food into small molecules such as glucose.\n- The **respiratory system** takes in oxygen and removes carbon dioxide.\n- The **circulatory system** carries glucose and oxygen to every cell and carries wastes away.\n- The **nervous system** senses changes and sends signals to the muscles and other organs.\n- The **excretory system** removes wastes from the blood.\n\nDuring exercise, the nervous system senses the need for more energy, the heart beats faster and breathing speeds up so cells receive more oxygen and glucose.",
+            figure: acctTable(
+              ["System", "Main job", "Supplies to cells"],
+              [
+                ["Digestive", "Breaks food into glucose", "Glucose"],
+                ["Respiratory", "Takes in $O_2$, removes $CO_2$", "Oxygen"],
+                ["Circulatory", "Carries materials in blood", "Glucose + oxygen"],
+                ["Nervous", "Senses changes, sends signals", "Control signals"],
+                ["Excretory", "Removes wastes from blood", "Waste removal"],
+              ],
+              {
+                caption:
+                  "Body systems interact — no system works alone.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -81,6 +119,35 @@ export const lesson12: Lesson = {
             "Explain how the digestive, circulatory and respiratory systems work together to supply a muscle cell.",
           solution:
             "The digestive system breaks food down into glucose, which passes into the blood. The respiratory system takes oxygen into the blood in the lungs. The circulatory system carries both glucose and oxygen to the muscle cell, which uses them in cellular respiration.",
+          figure: processFigure(
+            [
+              {
+                title: "Digestive system",
+                subtitle: "breaks food into glucose",
+                icon: "droplets",
+              },
+              {
+                title: "Respiratory system",
+                subtitle: "takes in oxygen",
+                icon: "leaf",
+              },
+              {
+                title: "Circulatory system",
+                subtitle: "carries glucose + oxygen",
+                icon: "repeat",
+              },
+              {
+                title: "Muscle cell",
+                subtitle: "releases energy by respiration",
+                icon: "zap",
+              },
+            ],
+            {
+              layout: "row",
+              caption:
+                "Glucose and oxygen travel from the digestive and respiratory systems to the muscle cell via blood.",
+            },
+          ),
         },
       },
       questions: [
@@ -215,6 +282,17 @@ export const lesson12: Lesson = {
           difficulty: "challenge",
           totalMarks: 8,
           stem: "A student records the heart rate of a teenager at rest and during exercise.\n\n- At rest: 70 beats per minute, breathing rate 14 breaths per minute.\n- During exercise: 140 beats per minute, breathing rate 28 breaths per minute.",
+          figure: acctTable(
+            ["Measurement", "At rest", "During exercise"],
+            [
+              ["Heart rate", "70 beats/min", "140 beats/min"],
+              ["Breathing rate", "14 breaths/min", "28 breaths/min"],
+            ],
+            {
+              title: "Heart and breathing rates",
+              caption: "Both rates double during exercise.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -335,14 +413,64 @@ export const lesson12: Lesson = {
           {
             heading: "Photosynthesis",
             body: "Plants, algae and some bacteria use light energy to build glucose. This takes place in chloroplasts, where chlorophyll absorbs light.\n\n$$6\\text{CO}_2+6\\text{H}_2\\text{O}\\xrightarrow{\\text{light}}\\text{C}_6\\text{H}_{12}\\text{O}_6+6\\text{O}_2$$\n\nLight energy is stored as chemical energy in glucose. The atoms in the reactants are rearranged to form the products, so matter is conserved: there are 6 C, 12 H and 18 O atoms on each side.",
+            figure: acctTable(
+              ["Photosynthesis", "Equation part"],
+              [
+                ["Reactants", "$6\\ \\text{CO}_2 + 6\\ \\text{H}_2\\text{O}$"],
+                ["Condition", "light energy"],
+                ["Products", "$\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\ \\text{O}_2$"],
+                ["Where", "chloroplasts (chlorophyll absorbs light)"],
+              ],
+              {
+                caption:
+                  "Light energy is stored as chemical energy in glucose.",
+              },
+            ),
           },
           {
             heading: "Cellular respiration",
             body: "Cells of nearly all organisms, including plants, release energy from glucose.\n\n$$\\text{C}_6\\text{H}_{12}\\text{O}_6+6\\text{O}_2\\rightarrow6\\text{CO}_2+6\\text{H}_2\\text{O}+\\text{energy}$$\n\nSome of the energy is used by the cell and some is released as heat. Respiration happens mainly in the mitochondria.",
+            figure: acctTable(
+              ["Cellular respiration", "Equation part"],
+              [
+                ["Reactants", "$\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\ \\text{O}_2$"],
+                ["Products", "$6\\ \\text{CO}_2 + 6\\ \\text{H}_2\\text{O} + \\text{energy}$"],
+                ["Where", "mitochondria"],
+                ["Energy released as", "usable energy + heat"],
+              ],
+              {
+                caption:
+                  "Respiration releases the energy stored in glucose for the cell to use.",
+              },
+            ),
           },
           {
             heading: "Two linked processes",
             body: "The products of photosynthesis (glucose and oxygen) are the reactants of respiration, and the products of respiration (carbon dioxide and water) are the reactants of photosynthesis. Matter cycles between them, but energy does not cycle: light energy enters, and some leaves as heat.",
+            figure: compareTables(
+              {
+                title: "Photosynthesis",
+                columns: ["Role", "Substance"],
+                rows: [
+                  ["Reactants", "$CO_2$ + $H_2O$"],
+                  ["Products", "glucose + $O_2$"],
+                  ["Energy", "stores light energy"],
+                ],
+              },
+              {
+                title: "Cellular respiration",
+                columns: ["Role", "Substance"],
+                rows: [
+                  ["Reactants", "glucose + $O_2$"],
+                  ["Products", "$CO_2$ + $H_2O$"],
+                  ["Energy", "releases energy (+ heat)"],
+                ],
+              },
+              {
+                caption:
+                  "The products of one process are the reactants of the other — matter cycles, energy flows.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -362,6 +490,18 @@ export const lesson12: Lesson = {
             "How many molecules of carbon dioxide are needed to make 4 molecules of glucose by photosynthesis?",
           solution:
             "The equation shows 6 molecules of $\\text{CO}_2$ are used for each glucose molecule. For 4 glucose molecules: $4\\times6=24$ molecules of carbon dioxide.",
+          figure: acctTable(
+            ["Glucose molecules made", "CO$_2$ molecules needed", "O$_2$ molecules released"],
+            [
+              ["1", "6", "6"],
+              ["4", "24", "24"],
+            ],
+            {
+              title: "Photosynthesis stoichiometry",
+              caption:
+                "Each glucose needs 6 carbon dioxide and releases 6 oxygen.",
+            },
+          ),
         },
       },
       questions: [
@@ -503,6 +643,21 @@ export const lesson12: Lesson = {
           difficulty: "challenge",
           totalMarks: 9,
           stem: "A student places a sprig of pondweed in water in a clear tube under a lamp and counts the bubbles of oxygen released in one minute. The student moves the lamp closer each time.\n\n- 40 cm from the lamp: 6 bubbles per minute\n- 30 cm: 12 bubbles per minute\n- 20 cm: 24 bubbles per minute\n- 10 cm: 24 bubbles per minute",
+          figure: dataGraph(
+            [
+              [40, 6],
+              [30, 12],
+              [20, 24],
+              [10, 24],
+            ],
+            {
+              x: [8, 42],
+              y: [0, 28],
+              label: "bubbles/min",
+              caption:
+                "Bubbles per minute vs distance from the lamp — rate rises then plateaus.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -614,6 +769,83 @@ export const lesson12: Lesson = {
             ],
             examinerNote:
               "(b) Allow 'direct relationship' only if the plateau is also mentioned for the second mark. (d) Reject 'sunlight is made'.",
+          },
+        },
+        {
+          id: "s7-u1-photosynthesis-respiration-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "A student counts oxygen bubbles released by a pondweed sprig in bright light. The graph shows the total bubbles counted since the start. Use the figure to answer the questions.",
+          figure: dataGraph(
+            [
+              [0, 0],
+              [1, 8],
+              [2, 16],
+              [3, 24],
+            ],
+            {
+              x: [0, 3.5],
+              y: [0, 28],
+              label: "bubbles",
+              caption:
+                "Cumulative oxygen bubbles vs time — a straight line means a steady rate.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 8, unit: "bubbles/min" },
+              { label: "b", answer: 4, unit: "glucose" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Rate from a graph",
+                statement:
+                  "Rate = change in bubbles $\\div$ change in time; each $O_2$ bubble is one $O_2$ molecule.",
+              },
+              {
+                kind: "formula",
+                name: "Photosynthesis",
+                statement:
+                  "6 $CO_2$ + 6 $H_2O \\xrightarrow{light}$ glucose + 6 $O_2$",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "The line rises by 24 bubbles in 3 minutes: $24 \\div 3 = 8$ bubbles per minute.",
+                working: "\\frac{24-0}{3-0}=8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "24 oxygen bubbles means 24 $O_2$ molecules; each glucose releases 6 $O_2$, so $24 \\div 6 = 4$ glucose molecules.",
+                working: "\\frac{24}{6}=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Units: the answer is a number of glucose molecules formed in the 3 minutes.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 8 bubbles/min (b) 4 glucose molecules",
+            commonErrors: [
+              "Reading the total (24) as the rate instead of dividing by time.",
+              "Forgetting the 6:1 ratio of $O_2$ to glucose.",
+            ],
+            examinerNote:
+              "M1 for 24/3 and M1 for 24/6. A1 for correct units.",
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure } from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "edpm1-u3-lesson-3-2",
@@ -35,14 +36,46 @@ export const lesson32: Lesson = {
           {
             heading: "Sharing equally",
             body: "Division can mean **sharing equally**. 12 sweets shared between 3 children = 4 each, because 4 + 4 + 4 = 12. Deal them out one at a time until they're gone — each child gets the same.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "child 1" },
+                { count: 4, label: "child 2" },
+                { count: 4, label: "child 3" },
+              ],
+              perRow: 10,
+              caption: "12 sweets shared between 3 children = 4 each.",
+            }),
           },
           {
             heading: "Grouping",
             body: "Division can also mean **grouping**. 12 sweets in bags of 4 = 3 bags, because 4 + 4 + 4 = 12. How many groups of 4 fit into 12? That's division too. Sharing and grouping are inverse ways of thinking about the same total.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "bag 1" },
+                { count: 4, label: "bag 2" },
+                { count: 4, label: "bag 3" },
+              ],
+              perRow: 10,
+              caption: "12 sweets in bags of 4 = 3 bags.",
+            }),
           },
           {
             heading: "Division as the inverse of multiplication",
             body: "Division undoes multiplication. If 3 × 4 = 12, then 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Knowing times tables helps you divide quickly. 20 ÷ 5 = 4 because 5 × 4 = 20.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Multiplication", "Division"],
+                  rows: [
+                    ["3 × 4 = 12", "12 ÷ 3 = 4"],
+                    ["3 × 4 = 12", "12 ÷ 4 = 3"],
+                    ["5 × 4 = 20", "20 ÷ 5 = 4"],
+                  ],
+                },
+              ],
+              caption: "Division undoes multiplication.",
+            },
           },
         ],
         keyFormulas: [
@@ -60,6 +93,15 @@ export const lesson32: Lesson = {
           problem: "Share 18 grapes equally between 3 children. How many each?",
           solution:
             "18 ÷ 3 = 6, because 6 + 6 + 6 = 18. Each child gets 6 grapes.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 6, label: "child 1" },
+              { count: 6, label: "child 2" },
+              { count: 6, label: "child 3" },
+            ],
+            perRow: 10,
+            caption: "18 grapes shared between 3 children = 6 each.",
+          }),
         },
       },
       questions: [
@@ -244,6 +286,48 @@ export const lesson32: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm1-u3-div-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows 12 counters shared equally into 4 groups. How many counters are in each group?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 3, label: "group 1" },
+              { count: 3, label: "group 2" },
+              { count: 3, label: "group 3" },
+              { count: 3, label: "group 4" },
+            ],
+            perRow: 10,
+            caption: "12 counters in 4 equal groups.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Counters in each group", answer: 3, tolerance: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Sharing",
+                statement: "12 ÷ 4 = 3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count one group in the picture: 3 counters.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "3 counters",
+            commonErrors: [
+              "Answering 4 — giving the number of groups, not the share.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -264,6 +348,17 @@ export const lesson32: Lesson = {
           {
             heading: "Left over",
             body: "Sometimes items can't be shared equally — there's a **remainder**. 17 sweets shared between 4 children: each gets 4, with 1 left over (4 × 4 = 16, 17 − 16 = 1). The leftover can't be shared equally.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "child 1" },
+                { count: 4, label: "child 2" },
+                { count: 4, label: "child 3" },
+                { count: 4, label: "child 4" },
+                { count: 1, label: "left" },
+              ],
+              perRow: 10,
+              caption: "17 shared between 4: 4 each with 1 left over.",
+            }),
           },
         ],
         keyFormulas: [
@@ -282,6 +377,17 @@ export const lesson32: Lesson = {
             "Share 17 counters between 4 children. How many each and how many left over?",
           solution:
             "17 ÷ 4 = 4 each with 1 left over. Check: 4 × 4 = 16, 16 + 1 = 17.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 4, label: "child 1" },
+              { count: 4, label: "child 2" },
+              { count: 4, label: "child 3" },
+              { count: 4, label: "child 4" },
+              { count: 1, label: "left" },
+            ],
+            perRow: 10,
+            caption: "4 each, 1 left over.",
+          }),
         },
       },
       questions: [
@@ -465,6 +571,48 @@ export const lesson32: Lesson = {
             ],
             finalAnswer: "3 boxes; 6 eggs; 3 full boxes + 3 left",
             commonErrors: ["Rounding up to 4 boxes for part (c)."],
+          },
+        },
+        {
+          id: "edpm1-u3-dr-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The picture shows 19 counters shared equally between 4 children. How many counters are left over?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 4, label: "child 1" },
+              { count: 4, label: "child 2" },
+              { count: 4, label: "child 3" },
+              { count: 4, label: "child 4" },
+              { count: 3, label: "left" },
+            ],
+            perRow: 10,
+            caption: "19 counters shared between 4 children.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Left over", answer: 3, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Remainder",
+                statement: "19 = (4 × 4) + 3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Count the counters in the 'left' group in the picture: 3.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "3 counters",
+            commonErrors: [
+              "Answering 4 — giving each child's share instead of the leftover.",
+            ],
           },
         },
       ],

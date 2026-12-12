@@ -299,7 +299,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Unlinked points look like description, not analysis.",
+                reasoning:
+                  "Unlinked points look like description, not analysis.",
                 marks: 1,
                 markCode: "M",
               },
@@ -387,7 +388,8 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "e.g. 'Emissions rose 50%' → significance: undermines climate targets.",
+                reasoning:
+                  "e.g. 'Emissions rose 50%' → significance: undermines climate targets.",
                 marks: 1,
                 markCode: "M",
               },
@@ -397,7 +399,8 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Explains why evidence matters; prevents description-only",
+            finalAnswer:
+              "Explains why evidence matters; prevents description-only",
           },
         },
         {
@@ -426,12 +429,14 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Exam boards require counter-arguments and judgement.",
+                reasoning:
+                  "Exam boards require counter-arguments and judgement.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Incomplete weighing; exam requires balance and judgement",
+            finalAnswer:
+              "Incomplete weighing; exam requires balance and judgement",
           },
         },
         {
@@ -477,7 +482,9 @@ export const lesson32: Lesson = {
           stem: "A candidate makes 6 analytical points; 4 are linked to the question and 2 are not. What percentage are linked?",
           response: {
             type: "numeric",
-            parts: [{ label: "Percentage linked", answer: 66.7, tolerance: 0.1 }],
+            parts: [
+              { label: "Percentage linked", answer: 66.7, tolerance: 0.1 },
+            ],
           },
           markscheme: {
             principles: [
@@ -554,17 +561,20 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "P1: how sanctions pressure regimes (economy, elites).",
+                reasoning:
+                  "P1: how sanctions pressure regimes (economy, elites).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "P2: how engagement can encourage reform + its failures.",
+                reasoning:
+                  "P2: how engagement can encourage reform + its failures.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "P3: weighing — regime type and context decide effectiveness.",
+                reasoning:
+                  "P3: weighing — regime type and context decide effectiveness.",
                 marks: 1,
                 markCode: "M",
               },

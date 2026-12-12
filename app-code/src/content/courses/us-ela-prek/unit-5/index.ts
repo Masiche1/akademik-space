@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "epk-u5",
   code: "5",
   title: "Emergent Reading",
-  description: "Begin reading simple texts: sight words, picture clues and story meaning.",
+  description:
+    "Begin reading simple texts: sight words, picture clues and story meaning.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

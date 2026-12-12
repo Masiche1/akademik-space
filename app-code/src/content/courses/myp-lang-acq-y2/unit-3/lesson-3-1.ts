@@ -12,17 +12,34 @@ export const lesson31: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "Past simple", definition: "The tense for completed past actions." },
-    { term: "Irregular verb", definition: "A verb whose past form does not follow the -ed rule: go → went." },
-    { term: "Auxiliary verb", definition: "A helping verb: did (past), do/does (present), am/is/are." },
-    { term: "Negative", definition: "A sentence saying something did not happen: 'I didn't go.'" },
-    { term: "Base form", definition: "The dictionary form of a verb: go, eat, see." },
+    {
+      term: "Past simple",
+      definition: "The tense for completed past actions.",
+    },
+    {
+      term: "Irregular verb",
+      definition:
+        "A verb whose past form does not follow the -ed rule: go → went.",
+    },
+    {
+      term: "Auxiliary verb",
+      definition: "A helping verb: did (past), do/does (present), am/is/are.",
+    },
+    {
+      term: "Negative",
+      definition: "A sentence saying something did not happen: 'I didn't go.'",
+    },
+    {
+      term: "Base form",
+      definition: "The dictionary form of a verb: go, eat, see.",
+    },
   ],
   concepts: [
     {
       id: "mla2-u3-past-accuracy",
       title: "Past simple accuracy: statements, questions, negatives",
-      skill: "Form all three past simple patterns correctly with regular and irregular verbs.",
+      skill:
+        "Form all three past simple patterns correctly with regular and irregular verbs.",
       lesson: {
         sections: [
           {
@@ -39,11 +56,16 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Past patterns", statement: "S + past verb. | Did + S + base verb? | S + didn't + base verb" },
+          {
+            name: "Past patterns",
+            statement:
+              "S + past verb. | Did + S + base verb? | S + didn't + base verb",
+          },
         ],
         workedExample: {
           problem: "Make a negative: 'She watched TV last night.'",
-          solution: "'She didn't watch TV last night.' — didn't + base form 'watch'.",
+          solution:
+            "'She didn't watch TV last night.' — didn't + base form 'watch'.",
         },
       },
       questions: [
@@ -64,10 +86,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "didn't + base form", statement: "After didn't the verb returns to base form." },
+              {
+                kind: "convention",
+                name: "didn't + base form",
+                statement: "After didn't the verb returns to base form.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'didn't go' is correct; 'went' cannot follow didn't.", working: "didn't go", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'didn't go' is correct; 'went' cannot follow didn't.",
+                working: "didn't go",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** I didn't go to school.",
             commonErrors: ["Keeping the past form after didn't."],
@@ -82,11 +114,26 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular past", statement: "buy → bought (irregular)." },
+              {
+                kind: "convention",
+                name: "Irregular past",
+                statement: "buy → bought (irregular).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct form 'bought'.", working: "bought", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct sentence with bought.", working: "I bought ... yesterday.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — correct form 'bought'.",
+                working: "bought",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct sentence with bought.",
+                working: "I bought ... yesterday.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "bought — e.g. 'I bought a new book yesterday.'",
             commonErrors: ["'buyed' or 'buyed' — buy is irregular."],
@@ -101,15 +148,41 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "did + base form / past consistency", statement: "After did use base verb; answer must match question's tense." },
+              {
+                kind: "convention",
+                name: "did + base form / past consistency",
+                statement:
+                  "After did use base verb; answer must match question's tense.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Did you go to the cinema?' (go, not went).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'Yes, I did. I watched a great film.' (past form 'watched').", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — explains did + base form rule.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains tense consistency between question and answer.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Did you go to the cinema?' (go, not went).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Yes, I did. I watched a great film.' (past form 'watched').",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains did + base form rule.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains tense consistency between question and answer.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "'Did you go to the cinema?' 'Yes, I did. I watched a great film.'",
+            finalAnswer:
+              "'Did you go to the cinema?' 'Yes, I did. I watched a great film.'",
             commonErrors: ["Correcting only one error."],
             examinerNote: "Both errors must be fixed.",
           },
@@ -120,26 +193,92 @@ export const lesson31: Lesson = {
           totalMarks: 8,
           stem: "Write a short interview-style exchange about what someone did last weekend.",
           parts: [
-            { label: "a", prompt: "Write two past-simple questions with 'Did...'.", marks: 2 },
-            { label: "b", prompt: "Write two answers: one positive, one negative (didn't).", marks: 3 },
-            { label: "c", prompt: "Check: did + base verb in questions, didn't + base verb in negatives, correct irregulars.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write two past-simple questions with 'Did...'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write two answers: one positive, one negative (didn't).",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check: did + base verb in questions, didn't + base verb in negatives, correct irregulars.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past Q&A accuracy", statement: "did/didn't always take the base form; irregulars correct." },
+              {
+                kind: "convention",
+                name: "Past Q&A accuracy",
+                statement:
+                  "did/didn't always take the base form; irregulars correct.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two did-questions about the weekend.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct question order and base verbs.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — positive answer with correct past form.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — negative with didn't + base verb.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — answers match the questions.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check confirms all did/didn't + base forms.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — irregular verbs correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — exchange reads naturally and accurately.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — two did-questions about the weekend.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct question order and base verbs.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — positive answer with correct past form.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — negative with didn't + base verb.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — answers match the questions.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check confirms all did/didn't + base forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — irregular verbs correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — exchange reads naturally and accurately.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "2 questions + 1 positive + 1 negative answer, all accurate.",
+            finalAnswer:
+              "2 questions + 1 positive + 1 negative answer, all accurate.",
             commonErrors: ["'Did you went?' / 'I didn't went.'"],
             examinerNote: "Base verb after did/didn't is the key criterion.",
           },
@@ -161,10 +300,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "y → i before -ed", statement: "Verbs ending in consonant + y change y to i: study → studied." },
+              {
+                kind: "convention",
+                name: "y → i before -ed",
+                statement:
+                  "Verbs ending in consonant + y change y to i: study → studied.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'studied' is correct.", working: "studied", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'studied' is correct.",
+                working: "studied",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** studied",
             commonErrors: ["'studyed' — y must change to i."],
@@ -188,10 +337,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "didn't + base form", statement: "After 'didn't' the verb returns to base form." },
+              {
+                kind: "convention",
+                name: "didn't + base form",
+                statement: "After 'didn't' the verb returns to base form.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'didn't watch' is correct.", working: "didn't watch", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'didn't watch' is correct.",
+                working: "didn't watch",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** She didn't watch TV.",
             commonErrors: ["Keeping the past form after didn't."],
@@ -215,10 +373,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "did + base form", statement: "After 'did' the verb returns to base form." },
+              {
+                kind: "convention",
+                name: "did + base form",
+                statement: "After 'did' the verb returns to base form.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'did she go' uses base form correctly.", working: "Did she go home early?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'did she go' uses base form correctly.",
+                working: "Did she go home early?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Did she go home early?",
             commonErrors: ["'Did she went' — past form after did."],
@@ -233,11 +401,26 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular past", statement: "make → made (irregular)." },
+              {
+                kind: "convention",
+                name: "Irregular past",
+                statement: "make → made (irregular).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct form 'made'.", working: "made", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct sentence with 'made' and a past time word.", working: "I made ... yesterday.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — correct form 'made'.",
+                working: "made",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct sentence with 'made' and a past time word.",
+                working: "I made ... yesterday.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "made — e.g. 'I made a cake yesterday.'",
             commonErrors: ["'maked' or 'maked' — make is irregular."],
@@ -264,14 +447,32 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Quantities in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Quantities in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'won four–two' → our team scored 4.", working: "4", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'over five hundred fans'.", working: "500", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'won four–two' → our team scored 4.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'over five hundred fans'.",
+                working: "500",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 4 (b) 500",
-            commonErrors: ["Answering 3 — that was first-half goals; the final score is 4-2."],
+            commonErrors: [
+              "Answering 3 — that was first-half goals; the final score is 4-2.",
+            ],
             examinerNote: "Accept 4 and 500.",
           },
         },
@@ -283,15 +484,39 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "did/didn't + base form", statement: "did and didn't are followed by the base verb, never the past form." },
+              {
+                kind: "convention",
+                name: "did/didn't + base form",
+                statement:
+                  "did and didn't are followed by the base verb, never the past form.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Did you go to the beach?'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'I didn't see the film.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — explains did/didn't + base form rule.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains why 'went'/'saw' cannot follow did/didn't.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion D: Writing — 'Did you go to the beach?'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — 'I didn't see the film.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains did/didn't + base form rule.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains why 'went'/'saw' cannot follow did/didn't.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "'Did you go to the beach?' 'I didn't see the film.' — did/didn't take the base verb.",
+            finalAnswer:
+              "'Did you go to the beach?' 'I didn't see the film.' — did/didn't take the base verb.",
             commonErrors: ["Correcting only one sentence."],
             examinerNote: "Both sentences must be fixed with explanations.",
           },
@@ -302,24 +527,78 @@ export const lesson31: Lesson = {
           totalMarks: 6,
           stem: "Write an interview-style exchange about what someone did yesterday.",
           parts: [
-            { label: "a", prompt: "Write two past-simple questions with 'Did...'.", marks: 2 },
-            { label: "b", prompt: "Write two answers: one positive, one negative (didn't).", marks: 2 },
-            { label: "c", prompt: "Check: did/didn't + base verb, correct irregulars, punctuation.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write two past-simple questions with 'Did...'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write two answers: one positive, one negative (didn't).",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check: did/didn't + base verb, correct irregulars, punctuation.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past Q&A accuracy", statement: "did/didn't always take the base form; irregulars correct." },
+              {
+                kind: "convention",
+                name: "Past Q&A accuracy",
+                statement:
+                  "did/didn't always take the base form; irregulars correct.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two did-questions about yesterday.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct question order and base verbs.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — positive answer with correct past form.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — negative with didn't + base verb.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check confirms all did/didn't + base forms.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — irregular verbs correct.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — two did-questions about yesterday.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct question order and base verbs.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — positive answer with correct past form.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — negative with didn't + base verb.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check confirms all did/didn't + base forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — irregular verbs correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "2 questions + 1 positive + 1 negative answer, all accurate.",
+            finalAnswer:
+              "2 questions + 1 positive + 1 negative answer, all accurate.",
             commonErrors: ["'Did you went?' / 'I didn't went.'"],
             examinerNote: "Base verb after did/didn't is essential.",
           },
@@ -341,10 +620,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular past forms", statement: "'Take' is irregular: take → took." },
+              {
+                kind: "convention",
+                name: "Irregular past forms",
+                statement: "'Take' is irregular: take → took.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — past simple of 'take' is 'took'.", working: "took", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — past simple of 'take' is 'took'.",
+                working: "took",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** took",
             commonErrors: ["Choosing 'taked' — take is irregular."],
@@ -371,11 +660,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Quantities in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Quantities in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'took five hours'.", working: "5", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'three nights'.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'took five hours'.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'three nights'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 5 (b) 3",
             commonErrors: ["Swapping the two numbers."],
@@ -399,13 +703,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "did as auxiliary", statement: "'Did' marks past questions and negatives; the main verb returns to base form." },
+              {
+                kind: "convention",
+                name: "did as auxiliary",
+                statement:
+                  "'Did' marks past questions and negatives; the main verb returns to base form.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'did' is the past auxiliary: 'Did you go?' / 'I didn't go.'", working: "past questions/negatives", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'did' is the past auxiliary: 'Did you go?' / 'I didn't go.'",
+                working: "past questions/negatives",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** In past simple questions and negatives",
-            commonErrors: ["Thinking 'did' is only for questions, not negatives."],
+            commonErrors: [
+              "Thinking 'did' is only for questions, not negatives.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -422,19 +739,30 @@ export const lesson31: Lesson = {
           stem: "How much did the shopping cost in pounds? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 50 },
-            ],
+            parts: [{ label: "a", answer: 50 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Quantities in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Quantities in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'total cost was fifty pounds'.", working: "50", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'total cost was fifty pounds'.",
+                working: "50",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "50",
-            commonErrors: ["Answering 3 or 2 — those are item counts, not cost."],
+            commonErrors: [
+              "Answering 3 or 2 — those are item counts, not cost.",
+            ],
             examinerNote: "Accept 50 only.",
           },
         },
@@ -444,26 +772,87 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "Write a 'Find Someone Who...' interview task sheet for your class about the past.",
           parts: [
-            { label: "a", prompt: "Write three 'Did you...' questions about past activities.", marks: 2 },
-            { label: "b", prompt: "Write two 'I didn't...' negative sentences about things you did not do yesterday.", marks: 2 },
-            { label: "c", prompt: "Check: did/didn't + base verb everywhere, correct irregulars, punctuation.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Write three 'Did you...' questions about past activities.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write two 'I didn't...' negative sentences about things you did not do yesterday.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check: did/didn't + base verb everywhere, correct irregulars, punctuation.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past Q&A accuracy", statement: "did/didn't + base verb; irregulars correct." },
+              {
+                kind: "convention",
+                name: "Past Q&A accuracy",
+                statement: "did/didn't + base verb; irregulars correct.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three real did-questions.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct question order and base verbs.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — two true negative sentences.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — didn't + base verb correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check confirms all did/didn't + base forms.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — irregular verbs correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — sheet reads clearly.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — three real did-questions.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct question order and base verbs.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — two true negative sentences.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — didn't + base verb correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check confirms all did/didn't + base forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — irregular verbs correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — sheet reads clearly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "3 did-questions + 2 didn't-sentences + correct check.",
-            commonErrors: ["'Did you went?' errors.", "Negatives without didn't."],
+            finalAnswer:
+              "3 did-questions + 2 didn't-sentences + correct check.",
+            commonErrors: [
+              "'Did you went?' errors.",
+              "Negatives without didn't.",
+            ],
             examinerNote: "All forms must use base verbs after did/didn't.",
           },
         },
@@ -472,7 +861,8 @@ export const lesson31: Lesson = {
     {
       id: "mla2-u3-comparatives-linking",
       title: "Comparatives and linking words",
-      skill: "Compare things using comparatives and superlatives, and join sentences with and/but/because.",
+      skill:
+        "Compare things using comparatives and superlatives, and join sentences with and/but/because.",
       lesson: {
         sections: [
           {
@@ -489,12 +879,18 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Comparatives", statement: "adj+er / more + adj ... than; the + adj+est / the most + adj" },
+          {
+            name: "Comparatives",
+            statement:
+              "adj+er / more + adj ... than; the + adj+est / the most + adj",
+          },
           { name: "Linkers", statement: "and, but, because, so, or" },
         ],
         workedExample: {
-          problem: "Compare these: 'My bike is fast. Your bike is fast.' → one sentence.",
-          solution: "'Your bike is faster than mine.' or 'My bike is as fast as yours.'",
+          problem:
+            "Compare these: 'My bike is fast. Your bike is fast.' → one sentence.",
+          solution:
+            "'Your bike is faster than mine.' or 'My bike is as fast as yours.'",
         },
       },
       questions: [
@@ -515,10 +911,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular comparatives", statement: "good → better → best; bad → worse → worst." },
+              {
+                kind: "convention",
+                name: "Irregular comparatives",
+                statement: "good → better → best; bad → worse → worst.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'better' is the irregular comparative of 'good'.", working: "better", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'better' is the irregular comparative of 'good'.",
+                working: "better",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** better",
             commonErrors: ["'gooder' or 'more good' — 'good' is irregular."],
@@ -533,11 +939,25 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Comparative + than", statement: "Short adjectives take -er ... than." },
+              {
+                kind: "convention",
+                name: "Comparative + than",
+                statement: "Short adjectives take -er ... than.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'faster than' is correct.", working: "faster", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — complete correct sentence.", working: "A car is faster than a bike.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'faster than' is correct.",
+                working: "faster",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — complete correct sentence.",
+                working: "A car is faster than a bike.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "A car is faster than a bike.",
             commonErrors: ["'more fast' — short adjective takes -er."],
@@ -552,15 +972,37 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Linking words", statement: "but = contrast; because = reason." },
+              {
+                kind: "convention",
+                name: "Linking words",
+                statement: "but = contrast; because = reason.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I wanted to play football, but it rained.' (contrast).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — alternative with because: 'I stayed home because it rained.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — both versions preserve meaning correctly.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I wanted to play football, but it rained.' (contrast).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — alternative with because: 'I stayed home because it rained.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — both versions preserve meaning correctly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "'I wanted to play football, but it rained.' / 'I couldn't play because it rained.'",
-            commonErrors: ["Using 'so' instead of 'but' — changes the meaning."],
+            finalAnswer:
+              "'I wanted to play football, but it rained.' / 'I couldn't play because it rained.'",
+            commonErrors: [
+              "Using 'so' instead of 'but' — changes the meaning.",
+            ],
             examinerNote: "Either linker accepted if meaning is correct.",
           },
         },
@@ -570,26 +1012,87 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "Write three sentences comparing two hobbies or sports you enjoy.",
           parts: [
-            { label: "a", prompt: "Write one comparative sentence with 'than'.", marks: 2 },
-            { label: "b", prompt: "Write one superlative sentence with 'the'.", marks: 2 },
-            { label: "c", prompt: "Write one sentence joined with 'but' or 'because'.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write one comparative sentence with 'than'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write one superlative sentence with 'the'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one sentence joined with 'but' or 'because'.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Comparison + linking", statement: "Correct comparative/superlative forms and appropriate linkers." },
+              {
+                kind: "convention",
+                name: "Comparison + linking",
+                statement:
+                  "Correct comparative/superlative forms and appropriate linkers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — comparative adjective + 'than' correct.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — accurate spelling and punctuation.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — superlative with 'the' correct (the -est/the most).", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct spelling.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — linker used appropriately for the meaning.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — joined sentence grammatically correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — punctuation (comma or full stop) correct.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — comparative adjective + 'than' correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — accurate spelling and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — superlative with 'the' correct (the -est/the most).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — correct spelling.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — linker used appropriately for the meaning.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — joined sentence grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — punctuation (comma or full stop) correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "1 comparative + 1 superlative + 1 linked sentence.",
-            commonErrors: ["'more faster' — double comparative.", "Missing 'the' in superlative."],
+            commonErrors: [
+              "'more faster' — double comparative.",
+              "Missing 'the' in superlative.",
+            ],
             examinerNote: "All three structures must be correct.",
           },
         },
@@ -610,10 +1113,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Comparatives", statement: "Short adjectives add -er: tall → taller." },
+              {
+                kind: "convention",
+                name: "Comparatives",
+                statement: "Short adjectives add -er: tall → taller.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'taller' is the comparative of 'tall'.", working: "taller", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'taller' is the comparative of 'tall'.",
+                working: "taller",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** taller",
             commonErrors: ["Choosing 'tallest' — that is the superlative."],
@@ -637,10 +1150,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Superlatives", statement: "Superlatives use 'the' + -est for short adjectives: the fastest." },
+              {
+                kind: "convention",
+                name: "Superlatives",
+                statement:
+                  "Superlatives use 'the' + -est for short adjectives: the fastest.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'the fastest' is the superlative.", working: "the fastest", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'the fastest' is the superlative.",
+                working: "the fastest",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** the fastest",
             commonErrors: ["Missing 'the' or using comparative -er."],
@@ -664,10 +1188,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular comparatives", statement: "bad → worse → worst; good → better → best." },
+              {
+                kind: "convention",
+                name: "Irregular comparatives",
+                statement: "bad → worse → worst; good → better → best.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'worse' is the irregular comparative of 'bad'.", working: "worse", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'worse' is the irregular comparative of 'bad'.",
+                working: "worse",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** worse",
             commonErrors: ["'badder' or 'more bad' — 'bad' is irregular."],
@@ -682,11 +1216,27 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Comparative + than", statement: "Comparative adjective + 'than' compares two things." },
+              {
+                kind: "convention",
+                name: "Comparative + than",
+                statement:
+                  "Comparative adjective + 'than' compares two things.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct comparative form.", working: "...er/more ... than ...", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — complete correct sentence with 'than'.", working: "Football is more fun than homework.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — correct comparative form.",
+                working: "...er/more ... than ...",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — complete correct sentence with 'than'.",
+                working: "Football is more fun than homework.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Swimming is more fun than running.'",
             commonErrors: ["'more faster' — double comparative."],
@@ -713,11 +1263,27 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in comparisons", statement: "Figures in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in comparisons",
+                statement:
+                  "Figures in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'over eight million people'.", working: "8", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'eight hundred years old'.", working: "800", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'over eight million people'.",
+                working: "8",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'eight hundred years old'.",
+                working: "800",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 8 (b) 800",
             commonErrors: ["Confusing 'bigger' (comparison) with numbers."],
@@ -732,16 +1298,43 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Linking words", statement: "but = contrast; because = reason; so = result." },
+              {
+                kind: "convention",
+                name: "Linking words",
+                statement: "but = contrast; because = reason; so = result.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I wanted to go swimming, but the pool was closed.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'She studied hard, so she passed the exam.' or 'because'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'It was raining, so we stayed inside.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — all linkers used with correct meaning.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I wanted to go swimming, but the pool was closed.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'She studied hard, so she passed the exam.' or 'because'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'It was raining, so we stayed inside.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — all linkers used with correct meaning.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "1. but (contrast) 2. so/because (reason→result) 3. so (result).",
-            commonErrors: ["Using 'but' where 'so' is needed — changes meaning."],
+            finalAnswer:
+              "1. but (contrast) 2. so/because (reason→result) 3. so (result).",
+            commonErrors: [
+              "Using 'but' where 'so' is needed — changes meaning.",
+            ],
             examinerNote: "Each linker must preserve the logical relationship.",
           },
         },
@@ -751,25 +1344,79 @@ export const lesson31: Lesson = {
           totalMarks: 6,
           stem: "Write three sentences about your school comparing it to another school you know or have read about.",
           parts: [
-            { label: "a", prompt: "Write one comparative sentence with 'than'.", marks: 2 },
-            { label: "b", prompt: "Write one superlative sentence with 'the'.", marks: 2 },
-            { label: "c", prompt: "Join two ideas with 'but' or 'because'.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write one comparative sentence with 'than'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write one superlative sentence with 'the'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Join two ideas with 'but' or 'because'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Comparison + linking", statement: "Correct comparative/superlative forms and appropriate linkers." },
+              {
+                kind: "convention",
+                name: "Comparison + linking",
+                statement:
+                  "Correct comparative/superlative forms and appropriate linkers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — comparative + 'than' correct.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — accurate spelling and punctuation.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — superlative with 'the' correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct spelling.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — linker used appropriately.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — joined sentence grammatically correct.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — comparative + 'than' correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — accurate spelling and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — superlative with 'the' correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — correct spelling.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — linker used appropriately.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — joined sentence grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "1 comparative + 1 superlative + 1 linked sentence.",
-            commonErrors: ["'more faster' — double comparative.", "Missing 'the' in superlative."],
+            commonErrors: [
+              "'more faster' — double comparative.",
+              "Missing 'the' in superlative.",
+            ],
             examinerNote: "All three structures must be correct.",
           },
         },
@@ -790,10 +1437,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Long adjectives", statement: "Long adjectives use 'more': more interesting, more beautiful." },
+              {
+                kind: "convention",
+                name: "Long adjectives",
+                statement:
+                  "Long adjectives use 'more': more interesting, more beautiful.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'more interesting' is correct for a long adjective.", working: "more interesting", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'more interesting' is correct for a long adjective.",
+                working: "more interesting",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** more interesting",
             commonErrors: ["Adding -er to a long adjective."],
@@ -820,14 +1478,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in comparisons", statement: "Figures in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in comparisons",
+                statement:
+                  "Figures in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — '85 out of 100'.", working: "85", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'scored 98 marks'.", working: "98", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — '85 out of 100'.",
+                working: "85",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'scored 98 marks'.",
+                working: "98",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 85 (b) 98",
-            commonErrors: ["Answering 76 — that is the average, not the best score."],
+            commonErrors: [
+              "Answering 76 — that is the average, not the best score.",
+            ],
             examinerNote: "Accept 85 and 98.",
           },
         },
@@ -848,13 +1523,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Linkers", statement: "'But' joins contrasting ideas." },
+              {
+                kind: "convention",
+                name: "Linkers",
+                statement: "'But' joins contrasting ideas.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'but' marks contrast.", working: "but", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'but' marks contrast.",
+                working: "but",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** but",
-            commonErrors: ["Choosing 'because' — that gives a reason, not contrast."],
+            commonErrors: [
+              "Choosing 'because' — that gives a reason, not contrast.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -871,19 +1557,29 @@ export const lesson31: Lesson = {
           stem: "How many pets does the class have? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 3 },
-            ],
+            parts: [{ label: "a", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Quantities in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Quantities in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'three pets'.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'three pets'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Answering 2 — the superlatives mention two animals, but there are three pets."],
+            commonErrors: [
+              "Answering 2 — the superlatives mention two animals, but there are three pets.",
+            ],
             examinerNote: "Accept 3 only.",
           },
         },
@@ -893,27 +1589,90 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "Write a short paragraph comparing your town or city with another place you know.",
           parts: [
-            { label: "a", prompt: "Write two comparative sentences with 'than'.", marks: 2 },
-            { label: "b", prompt: "Write one superlative sentence with 'the'.", marks: 2 },
-            { label: "c", prompt: "Use 'but' or 'because' at least once to join ideas.", marks: 1 },
-            { label: "d", prompt: "Check: correct forms, linkers, capitals and full stops.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write two comparative sentences with 'than'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write one superlative sentence with 'the'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Use 'but' or 'because' at least once to join ideas.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Check: correct forms, linkers, capitals and full stops.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Comparison writing", statement: "Correct comparative/superlative forms + appropriate linkers." },
+              {
+                kind: "convention",
+                name: "Comparison writing",
+                statement:
+                  "Correct comparative/superlative forms + appropriate linkers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — two correct comparative sentences with 'than'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — accurate spelling and punctuation.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct superlative with 'the'.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — accurate spelling.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — linker used appropriately.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — self-check completed.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion B: Reading — paragraph reads clearly.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — two correct comparative sentences with 'than'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — accurate spelling and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct superlative with 'the'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — accurate spelling.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — linker used appropriately.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion D: Writing — self-check completed.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion B: Reading — paragraph reads clearly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "2 comparatives + 1 superlative + 1 linker + correct check.",
-            commonErrors: ["'more faster' — double comparative.", "Missing 'the' in superlative."],
+            finalAnswer:
+              "2 comparatives + 1 superlative + 1 linker + correct check.",
+            commonErrors: [
+              "'more faster' — double comparative.",
+              "Missing 'the' in superlative.",
+            ],
             examinerNote: "All comparison structures must be correct.",
           },
         },

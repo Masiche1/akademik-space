@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure } from "../figures.ts";
 
 export const lesson23: Lesson = {
   id: "edpm1-u2-lesson-2-3",
@@ -34,10 +35,84 @@ export const lesson23: Lesson = {
           {
             heading: "Repeating patterns",
             body: "A repeating pattern goes back to the start again and again: 🔴🔵🔴🔵🔴🔵 or A B B A B B A B B. To continue a pattern, find the part that repeats (the 'chunk') and repeat it. In 🔴🔵🔴🔵, the chunk is 🔴🔵 — two items. The next item after 🔵 is 🔴.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 8.6], y: [-1.4, 1.6] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [-0.4, -0.4],
+                    [0.4, -0.4],
+                    [0.4, 0.4],
+                    [-0.4, 0.4],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [0.75, -0.45],
+                    [1.65, -0.45],
+                    [1.2, 0.55],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [2.0, -0.4],
+                    [2.8, -0.4],
+                    [2.8, 0.4],
+                    [2.0, 0.4],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [3.15, -0.45],
+                    [4.05, -0.45],
+                    [3.6, 0.55],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [4.4, -0.4],
+                    [5.2, -0.4],
+                    [5.2, 0.4],
+                    [4.4, 0.4],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [5.55, -0.45],
+                    [6.45, -0.45],
+                    [6.0, 0.55],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                { t: "label", at: [7.2, 0], text: "?", anchor: "middle" },
+              ],
+              caption:
+                "Square, triangle, square, triangle ... the chunk repeats.",
+            },
           },
           {
             heading: "Growing number sequences",
             body: "Number sequences follow a rule. Counting in 2s: 2, 4, 6, 8, 10 — each number is 2 more than the last. Counting in 5s: 5, 10, 15, 20. To find the next number, add the same amount each time. Look at the gap between numbers to find the rule.",
+            figure: numberLineFigure({
+              from: 2,
+              to: 14,
+              step: 2,
+              caption: "Counting in 2s: each jump is +2.",
+            }),
           },
           {
             heading: "Shape and colour patterns",
@@ -58,6 +133,12 @@ export const lesson23: Lesson = {
           problem: "Continue the pattern: 3, 6, 9, 12, __",
           solution:
             "Each number is 3 more than the last (3, +3, 6, +3, 9, +3, 12). Next: 12 + 3 = 15.",
+          figure: numberLineFigure({
+            from: 3,
+            to: 15,
+            step: 3,
+            caption: "Add 3 each time: 3, 6, 9, 12, 15.",
+          }),
         },
       },
       questions: [
@@ -256,6 +337,41 @@ export const lesson23: Lesson = {
             commonErrors: ["Miscounting the position within the chunk."],
           },
         },
+        {
+          id: "edpm1-u2-pat-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line shows a sequence counting in 5s with one number missing. What number is missing?",
+          figure: numberLineFigure({
+            from: 5,
+            to: 25,
+            step: 5,
+            labels: { 20: "?" },
+            caption: "5, 10, 15, ?, 25",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 20, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Number sequence",
+                statement: "Counting in 5s: 15 + 5 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +5: 15, then 20, then 25.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "20",
+            commonErrors: ["Answering 16 — adding 1 instead of 5."],
+          },
+        },
       ],
     },
     {
@@ -268,10 +384,45 @@ export const lesson23: Lesson = {
           {
             heading: "Days of the week",
             body: "There are 7 days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. They repeat in order every week. Use them to talk about when things happen: 'We have PE on Tuesday and Friday.' Yesterday is the day before today; tomorrow is the day after.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Days of the week",
+                  columns: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+                  rows: [["1", "2", "3", "4", "5", "6", "7"]],
+                },
+              ],
+              caption: "The 7 days repeat in the same order every week.",
+            },
           },
           {
             heading: "Months of the year",
             body: "There are 12 months: January, February, March, April, May, June, July, August, September, October, November, December. They repeat in order every year. Use them for birthdays, holidays and seasons: December is winter, June is summer (in the northern hemisphere).",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Months of the year",
+                  columns: ["Month"],
+                  rows: [
+                    ["January"],
+                    ["February"],
+                    ["March"],
+                    ["April"],
+                    ["May"],
+                    ["June"],
+                    ["July"],
+                    ["August"],
+                    ["September"],
+                    ["October"],
+                    ["November"],
+                    ["December"],
+                  ],
+                },
+              ],
+              caption: "The 12 months repeat in the same order every year.",
+            },
           },
           {
             heading: "Today, yesterday and tomorrow",
@@ -294,6 +445,19 @@ export const lesson23: Lesson = {
             "Today is Friday. What day was yesterday? What day is tomorrow?",
           solution:
             "Yesterday = Thursday, tomorrow = Saturday. Days go in order: ... Wed, Thu, Fri, Sat, Sun ...",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Days of the week",
+                columns: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+                rows: [
+                  ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+                  ["", "", "", "yesterday", "today", "tomorrow", ""],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -491,6 +655,57 @@ export const lesson23: Lesson = {
             ],
             finalAnswer: "July; 0 or 1; September",
             commonErrors: ["Saying August again — not crossing the boundary."],
+          },
+        },
+        {
+          id: "edpm1-u2-cal-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The calendar strip shows that today is Wednesday. What day is tomorrow?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+                rows: [
+                  ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+                  ["", "", "today", "", "", "", ""],
+                ],
+              },
+            ],
+            caption: "Days repeat in order every week.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Thursday" },
+              { id: "b", text: "Tuesday" },
+              { id: "c", text: "Monday" },
+              { id: "d", text: "Friday" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Tomorrow",
+                statement:
+                  "Tomorrow is the day after today: Wednesday → Thursday.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the strip: the day after Wednesday is Thursday.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Thursday",
+            commonErrors: [
+              "Saying Tuesday — looking backwards instead of forwards.",
+            ],
           },
         },
       ],

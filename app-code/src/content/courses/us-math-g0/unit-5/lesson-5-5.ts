@@ -32,11 +32,184 @@ export const lesson55: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Word problems to 20", statement: "Identify operation, use teen/tens strategy, write equation, check answer." },
+          {
+            name: "Word problems to 20",
+            statement:
+              "Identify operation, use teen/tens strategy, write equation, check answer.",
+          },
         ],
         workedExample: {
           problem: "There are 12 birds. 5 more come. How many in all?",
           solution: "12 + 5 = **17** (12 = 10 + 2; 10 + 7 = 17).",
+          figure: {
+            kind: "labeled",
+            view: { width: 470, height: 174 },
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 264,
+                h: 30,
+                rx: 4,
+                fill: "#3e7cb1",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 62,
+                y1: 80,
+                x2: 62,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 84,
+                y1: 80,
+                x2: 84,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 106,
+                y1: 80,
+                x2: 106,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 128,
+                y1: 80,
+                x2: 128,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 150,
+                y1: 80,
+                x2: 150,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 172,
+                y1: 80,
+                x2: 172,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 194,
+                y1: 80,
+                x2: 194,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 216,
+                y1: 80,
+                x2: 216,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 238,
+                y1: 80,
+                x2: 238,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 80,
+                x2: 260,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 282,
+                y1: 80,
+                x2: 282,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "rect",
+                x: 304,
+                y: 80,
+                w: 110,
+                h: 30,
+                rx: 4,
+                fill: "#4c9a5f",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 326,
+                y1: 80,
+                x2: 326,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 348,
+                y1: 80,
+                x2: 348,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 370,
+                y1: 80,
+                x2: 370,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 392,
+                y1: 80,
+                x2: 392,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+            ],
+            labels: [
+              { text: "birds", at: [172, 130], anchor: "middle" },
+              { text: "more came", at: [359, 130], anchor: "middle" },
+              { text: "17", at: [430, 99], anchor: "start" },
+            ],
+            caption: "12 + 5 = 17",
+          },
         },
       },
       questions: [
@@ -46,34 +219,32 @@ export const lesson55: Lesson = {
           totalMarks: 1,
           stem: "Solve: 'There are 9 apples. You get 6 more. How many in all?'",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Apples",
-                              "answer": 15
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Apples",
+                answer: 15,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "9 + 6 = 15 (9 + 1 = 10, 10 + 5 = 15)."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "9 + 6 = 15 (9 + 1 = 10, 10 + 5 = 15).",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$15$",
-          "commonErrors": [
-                    "Adds wrong."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "9 + 6 = 15 (9 + 1 = 10, 10 + 5 = 15).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "9 + 6 = 15 (9 + 1 = 10, 10 + 5 = 15).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$15$",
+            commonErrors: ["Adds wrong."],
+          },
         },
         {
           id: "m0-u5-add-sub-20-words-q2",
@@ -81,34 +252,32 @@ export const lesson55: Lesson = {
           totalMarks: 1,
           stem: "Solve: 'There are 14 pencils. You give away 6. How many are left?'",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Pencils",
-                              "answer": 8
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Pencils",
+                answer: 8,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "14 - 6 = 8 (14 = 10+4; 10+4-6 = 10-2 = 8)."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "14 - 6 = 8 (14 = 10+4; 10+4-6 = 10-2 = 8).",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$8$",
-          "commonErrors": [
-                    "Adds instead of subtracts."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "14 - 6 = 8 (14 = 10+4; 10+4-6 = 10-2 = 8).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "14 - 6 = 8 (14 = 10+4; 10+4-6 = 10-2 = 8).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$8$",
+            commonErrors: ["Adds instead of subtracts."],
+          },
         },
         {
           id: "m0-u5-add-sub-20-words-q3",
@@ -116,34 +285,32 @@ export const lesson55: Lesson = {
           totalMarks: 1,
           stem: "There are 8 red stickers and 7 blue stickers. How many stickers in all?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "In all",
-                              "answer": 15
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "In all",
+                answer: 15,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Join the groups: 8 + 7 = 15."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Join the groups: 8 + 7 = 15.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$15$",
-          "commonErrors": [
-                    "Counts only one color."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Join the groups: 8 + 7 = 15.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Join the groups: 8 + 7 = 15.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$15$",
+            commonErrors: ["Counts only one color."],
+          },
         },
         {
           id: "m0-u5-add-sub-20-words-q4",
@@ -151,47 +318,45 @@ export const lesson55: Lesson = {
           totalMarks: 1,
           stem: "There are 8 red stickers and 7 blue stickers. How many stickers in all?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "15"
-                    },
-                    {
-                              "id": "b",
-                              "text": "16"
-                    },
-                    {
-                              "id": "c",
-                              "text": "13"
-                    },
-                    {
-                              "id": "d",
-                              "text": "18"
-                    }
-          ],
-          "correctChoiceId": "a"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "15",
+              },
+              {
+                id: "b",
+                text: "16",
+              },
+              {
+                id: "c",
+                text: "13",
+              },
+              {
+                id: "d",
+                text: "18",
+              },
+            ],
+            correctChoiceId: "a",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "8 + 7 = 15."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "8 + 7 = 15.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**15**",
-          "commonErrors": [
-                    "Subtracts instead of adds."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "8 + 7 = 15.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "8 + 7 = 15.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**15**",
+            commonErrors: ["Subtracts instead of adds."],
+          },
         },
         {
           id: "m0-u5-add-sub-20-words-q5",
@@ -199,46 +364,32 @@ export const lesson55: Lesson = {
           totalMarks: 1,
           stem: "Solve this word problem and write the equation: 'There are 11 kids. 4 more join. How many kids are there now?'",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "Word problem",
-                                                  "11 + 4 = 15."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "Word problem",
-                                                  "11 + 4 = 15."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Solves and writes 11 + 4 = 15.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "commonErrors": [
-                    "**11 + 4 = 15**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [["skill", "Word problem", "11 + 4 = 15."]],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [["skill", "Word problem", "11 + 4 = 15."]],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Solves and writes 11 + 4 = 15.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            commonErrors: ["**11 + 4 = 15**"],
+          },
         },
         {
           id: "m0-u5-add-sub-20-words-q6",
@@ -246,191 +397,657 @@ export const lesson55: Lesson = {
           totalMarks: 1,
           stem: "Which word signals subtraction?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "in all"
-                    },
-                    {
-                              "id": "b",
-                              "text": "left"
-                    },
-                    {
-                              "id": "c",
-                              "text": "more"
-                    },
-                    {
-                              "id": "d",
-                              "text": "total"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "in all",
+              },
+              {
+                id: "b",
+                text: "left",
+              },
+              {
+                id: "c",
+                text: "more",
+              },
+              {
+                id: "d",
+                text: "total",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "'Left' signals subtraction."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Left' signals subtraction.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**left**",
-          "commonErrors": [
-                    "Picks addition word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "'Left' signals subtraction.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Left' signals subtraction.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**left**",
+            commonErrors: ["Picks addition word."],
+          },
         },
         {
           id: "m0-u5-add-sub-20-words-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Word problem\" mean?",
+          stem: 'What does the word "Word problem" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Answers up to 20."
-                    },
-                    {
-                              "id": "b",
-                              "text": "A story problem with numbers."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Signals addition."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Signals subtraction."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Answers up to 20.",
+              },
+              {
+                id: "b",
+                text: "A story problem with numbers.",
+              },
+              {
+                id: "c",
+                text: "Signals addition.",
+              },
+              {
+                id: "d",
+                text: "Signals subtraction.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Word problem\" means A story problem with numbers."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Word problem\" means A story problem with numbers.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Word problem** = A story problem with numbers.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Word problem" means A story problem with numbers.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Word problem" means A story problem with numbers.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Word problem** = A story problem with numbers.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m0-u5-add-sub-20-words-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Within 20\" mean?",
+          stem: 'What does the word "Within 20" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Signals addition."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Signals subtraction."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Write the math sentence."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Answers up to 20."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Signals addition.",
+              },
+              {
+                id: "b",
+                text: "Signals subtraction.",
+              },
+              {
+                id: "c",
+                text: "Write the math sentence.",
+              },
+              {
+                id: "d",
+                text: "Answers up to 20.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Within 20\" means Answers up to 20."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Within 20\" means Answers up to 20.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Within 20** = Answers up to 20.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Within 20" means Answers up to 20.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Within 20" means Answers up to 20.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Within 20** = Answers up to 20.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m0-u5-add-sub-20-words-q9",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"In all\" mean?",
+          stem: 'What does the word "In all" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Signals subtraction."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Signals addition."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Write the math sentence."
-                    },
-                    {
-                              "id": "d",
-                              "text": "11-19 answers."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Signals subtraction.",
+              },
+              {
+                id: "b",
+                text: "Signals addition.",
+              },
+              {
+                id: "c",
+                text: "Write the math sentence.",
+              },
+              {
+                id: "d",
+                text: "11-19 answers.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"In all\" means Signals addition."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"In all\" means Signals addition.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**In all** = Signals addition.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"In all" means Signals addition.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"In all" means Signals addition.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**In all** = Signals addition.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m0-u5-add-sub-20-words-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar shows counters split into two parts. How many are there in all?",
+          figure: {
+            kind: "labeled",
+            view: {
+              width: 496,
+              height: 174,
+            },
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 260,
+                h: 30,
+                rx: 4,
+                fill: "#e05252",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 60,
+                y1: 80,
+                x2: 60,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 80,
+                y1: 80,
+                x2: 80,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 100,
+                y1: 80,
+                x2: 100,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 120,
+                y1: 80,
+                x2: 120,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 80,
+                x2: 140,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 160,
+                y1: 80,
+                x2: 160,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 180,
+                y1: 80,
+                x2: 180,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 80,
+                x2: 200,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 220,
+                y1: 80,
+                x2: 220,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 240,
+                y1: 80,
+                x2: 240,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 80,
+                x2: 260,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 280,
+                y1: 80,
+                x2: 280,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "rect",
+                x: 300,
+                y: 80,
+                w: 140,
+                h: 30,
+                rx: 4,
+                fill: "#3e7cb1",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 320,
+                y1: 80,
+                x2: 320,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 340,
+                y1: 80,
+                x2: 340,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 360,
+                y1: 80,
+                x2: 360,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 380,
+                y1: 80,
+                x2: 380,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 400,
+                y1: 80,
+                x2: 400,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 420,
+                y1: 80,
+                x2: 420,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+            ],
+            labels: [
+              {
+                text: "had",
+                at: [170, 130],
+                anchor: "middle",
+              },
+              {
+                text: "got",
+                at: [370, 130],
+                anchor: "middle",
+              },
+              {
+                text: "20",
+                at: [456, 99],
+                anchor: "start",
+              },
+            ],
+            caption: "13 + 7",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "In all",
+                answer: 20,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "13 + 7 = 20 counters in all.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the two parts: 13 and 7. 13 + 7 = 20.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$20$",
+          },
+        },
+        {
+          id: "m0-u5-add-sub-20-words-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "A baker had some cookies. 6 were eaten and 12 are left. The bar shows the cookies. How many cookies did the baker have at first?",
+          figure: {
+            kind: "labeled",
+            view: {
+              width: 456,
+              height: 174,
+            },
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 120,
+                h: 30,
+                rx: 4,
+                fill: "#e07b39",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 60,
+                y1: 80,
+                x2: 60,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 80,
+                y1: 80,
+                x2: 80,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 100,
+                y1: 80,
+                x2: 100,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 120,
+                y1: 80,
+                x2: 120,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 80,
+                x2: 140,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "rect",
+                x: 160,
+                y: 80,
+                w: 240,
+                h: 30,
+                rx: 4,
+                fill: "#4c9a5f",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 180,
+                y1: 80,
+                x2: 180,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 80,
+                x2: 200,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 220,
+                y1: 80,
+                x2: 220,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 240,
+                y1: 80,
+                x2: 240,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 80,
+                x2: 260,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 280,
+                y1: 80,
+                x2: 280,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 300,
+                y1: 80,
+                x2: 300,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 320,
+                y1: 80,
+                x2: 320,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 340,
+                y1: 80,
+                x2: 340,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 360,
+                y1: 80,
+                x2: 360,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 380,
+                y1: 80,
+                x2: 380,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+            ],
+            labels: [
+              {
+                text: "eaten",
+                at: [100, 130],
+                anchor: "middle",
+              },
+              {
+                text: "left",
+                at: [280, 130],
+                anchor: "middle",
+              },
+              {
+                text: "18",
+                at: [416, 99],
+                anchor: "start",
+              },
+            ],
+            caption: "6 eaten + 12 left",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "At first",
+                answer: 18,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "6 + 12 = 18 cookies at first.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the two parts of the bar. 6 + 12 = 18.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$18$",
+          },
         },
       ],
     },

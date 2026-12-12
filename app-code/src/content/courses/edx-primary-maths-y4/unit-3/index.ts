@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Geometry, Time and Statistics",
   description:
     "Area and perimeter, angle types and parallel/perpendicular lines, the 24-hour clock, Roman numerals, and interpreting line graphs and data displays.",
-  lessons: [lesson61, lesson62, lesson63, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson61,
+    lesson62,
+    lesson63,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson143: Lesson = {
   id: "cial-m-u4-lesson-4-3",
@@ -17,7 +18,8 @@ export const lesson143: Lesson = {
     },
     {
       term: "Axis of rotation",
-      definition: "Line about which a region is rotated; usually the x- or y-axis.",
+      definition:
+        "Line about which a region is rotated; usually the x- or y-axis.",
     },
     {
       term: "Intersection points",
@@ -34,14 +36,88 @@ export const lesson143: Lesson = {
           {
             heading: "Areas revisited",
             body: "Area between y=f(x) and y=g(x) from a to b: $\\int_a^b |f(x)-g(x)|\\,dx$. Find intersections first; split if curves cross within [a,b].",
+            figure: graphFigure({
+              x: [-0.5, 1.5],
+              y: [-0.5, 1.5],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "sqrt", a: 1, b: 1, c: 0 },
+                  label: "$y=\\sqrt{x}$",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 1, b: 0 },
+                  label: "$y=x$",
+                },
+              ],
+              points: [
+                { at: [0, 0], label: "$(0,0)$", labelOffset: [0.5, -0.7] },
+                { at: [1, 1], label: "$(1,1)$", labelOffset: [0.6, 0.4] },
+              ],
+              caption:
+                "On $[0,1]$, $\\sqrt{x}\\ge x$: area $=\\int_0^1(\\sqrt{x}-x)\\,dx$.",
+            }),
           },
           {
             heading: "Volumes of revolution",
             body: "Rotating y = f(x) about the x-axis generates a solid of revolution. Volume: $V = \\pi \\int_a^b [f(x)]^2\\,dx$. About y-axis requires expressing x in terms of y.",
+            figure: graphFigure({
+              x: [-0.5, 4.5],
+              y: [-0.5, 2.8],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "sqrt", a: 1, b: 1, c: 0 },
+                  label: "$y=\\sqrt{x}$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [4, -0.5],
+                    [4, 2.8],
+                  ],
+                  dashed: true,
+                },
+              ],
+              points: [
+                { at: [4, 2], label: "$(4,2)$", labelOffset: [0.6, 0.3] },
+              ],
+              caption:
+                "Region under $y=\\sqrt{x}$, $0\\le x\\le4$, rotated about the $x$-axis: $V=\\pi\\int_0^4 x\\,dx$.",
+            }),
           },
           {
             heading: "Practical applications",
             body: "Areas model displacement-time graphs (area = distance), velocity-time graphs (area = displacement). Volumes model capacity of containers formed by rotation.",
+            figure: graphFigure({
+              x: [0, 5],
+              y: [0, 5],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 3],
+                    [4, 3],
+                  ],
+                  label: "$v=3$ m/s",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [4, 0],
+                    [4, 3],
+                  ],
+                  dashed: true,
+                },
+              ],
+              points: [
+                { at: [0, 3], label: "$(0,3)$", labelOffset: [0.5, -0.7] },
+                { at: [4, 0], label: "$(4,0)$", labelOffset: [0.5, -0.7] },
+              ],
+              caption:
+                "Constant velocity $v=3$ m/s for $4$ s: distance $=$ area $=12$ m.",
+            }),
           },
         ],
         keyFormulas: [
@@ -53,6 +129,28 @@ export const lesson143: Lesson = {
             "Find volume when $y = \\sqrt{x}$ from x=0 to 4 is rotated about x-axis.",
           solution:
             "$V = \\pi \\int_0^4 x\\,dx = \\pi [\\frac{x^2}{2}]_0^4 = 8\\pi$ units³.",
+          figure: graphFigure({
+            x: [-0.5, 4.5],
+            y: [-0.5, 2.8],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "sqrt", a: 1, b: 1, c: 0 },
+                label: "$y=\\sqrt{x}$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [4, -0.5],
+                  [4, 2.8],
+                ],
+                dashed: true,
+              },
+            ],
+            points: [{ at: [4, 2], label: "$(4,2)$", labelOffset: [0.6, 0.3] }],
+            caption:
+              "$V=\\pi\\int_0^4(\\sqrt{x})^2\\,dx=\\pi\\int_0^4 x\\,dx=8\\pi$.",
+          }),
         },
       },
       questions: [
@@ -357,7 +455,10 @@ export const lesson143: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Always use absolute value of the final answer" },
+              {
+                id: "a",
+                text: "Always use absolute value of the final answer",
+              },
               {
                 id: "b",
                 text: "Split the integral at the intersection point(s)",
@@ -408,7 +509,8 @@ export const lesson143: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$[\\sqrt{x}]^2 = x$, so $V = \\pi \\int_0^4 x\\,dx$.",
+                reasoning:
+                  "$[\\sqrt{x}]^2 = x$, so $V = \\pi \\int_0^4 x\\,dx$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -447,7 +549,9 @@ export const lesson143: Lesson = {
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$\\frac{\\pi}{5}$",
-            commonErrors: ["Writing $\\pi \\int x^2$ instead of $\\pi \\int (x^2)^2$."],
+            commonErrors: [
+              "Writing $\\pi \\int x^2$ instead of $\\pi \\int (x^2)^2$.",
+            ],
           },
         },
         {
@@ -518,8 +622,16 @@ export const lesson143: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$= \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$.", marks: 1, markCode: "M" },
-              { reasoning: "Area $= \\frac{1}{6} \\approx 0.167$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$= \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Area $= \\frac{1}{6} \\approx 0.167$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\frac{1}{6}$",
             commonErrors: ["Integrating $x^2 - x$ gives a negative area."],
@@ -556,7 +668,9 @@ export const lesson143: Lesson = {
               { reasoning: "Displacement $= 0$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$0$",
-            commonErrors: ["Taking absolute area instead of signed displacement."],
+            commonErrors: [
+              "Taking absolute area instead of signed displacement.",
+            ],
           },
         },
         {
@@ -585,7 +699,8 @@ export const lesson143: Lesson = {
               {
                 kind: "technique",
                 name: "Volume about y-axis",
-                statement: "Rearrange to $x = g(y)$, then $V = \\pi\\int g(y)^2\\,dy$.",
+                statement:
+                  "Rearrange to $x = g(y)$, then $V = \\pi\\int g(y)^2\\,dy$.",
               },
             ],
             steps: [
@@ -610,7 +725,8 @@ export const lesson143: Lesson = {
               {
                 kind: "technique",
                 name: "Volume about y-axis",
-                statement: "$V = \\pi \\int [x(y)]^2\\,dy$; here $x = \\sqrt{y}$, $y:0\\to4$.",
+                statement:
+                  "$V = \\pi \\int [x(y)]^2\\,dy$; here $x = \\sqrt{y}$, $y:0\\to4$.",
               },
             ],
             steps: [
@@ -625,7 +741,8 @@ export const lesson143: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$V = \\pi \\int_0^4 (\\sqrt{y})^2\\,dy = \\pi \\int_0^4 y\\,dy$.",
+                reasoning:
+                  "$V = \\pi \\int_0^4 (\\sqrt{y})^2\\,dy = \\pi \\int_0^4 y\\,dy$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -634,7 +751,11 @@ export const lesson143: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Volume $= 8\\pi$ units³.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Volume $= 8\\pi$ units³.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Units and form correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$8\\pi$",
@@ -649,7 +770,8 @@ export const lesson143: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "State the formula for the area between $y=f(x)$ and $y=g(x)$.",
+              prompt:
+                "State the formula for the area between $y=f(x)$ and $y=g(x)$.",
               marks: 1,
             },
             {
@@ -659,12 +781,14 @@ export const lesson143: Lesson = {
             },
             {
               label: "c",
-              prompt: "Find the area between $y = x^2$ and $y = 2x$ from $x=0$ to $2$.",
+              prompt:
+                "Find the area between $y = x^2$ and $y = 2x$ from $x=0$ to $2$.",
               marks: 4,
             },
             {
               label: "d",
-              prompt: "Find the volume when $y=x$ from $x=0$ to $2$ is rotated about the x-axis.",
+              prompt:
+                "Find the volume when $y=x$ from $x=0$ to $2$ is rotated about the x-axis.",
               marks: 3,
             },
           ],
@@ -690,7 +814,12 @@ export const lesson143: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { part: "b", reasoning: "Includes π and square.", marks: 1, markCode: "A" },
+              {
+                part: "b",
+                reasoning: "Includes π and square.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "c",
                 reasoning: "Intersections: $x=0,2$; $2x \\ge x^2$.",
@@ -699,12 +828,23 @@ export const lesson143: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$\\int_0^2 (2x - x^2)\\,dx = [x^2 - \\frac{x^3}{3}]_0^2$.",
+                reasoning:
+                  "$\\int_0^2 (2x - x^2)\\,dx = [x^2 - \\frac{x^3}{3}]_0^2$.",
                 marks: 1,
                 markCode: "M",
               },
-              { part: "c", reasoning: "$= 4 - \\frac{8}{3} = \\frac{4}{3}$.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Area $= \\frac{4}{3}$.", marks: 1, markCode: "A" },
+              {
+                part: "c",
+                reasoning: "$= 4 - \\frac{8}{3} = \\frac{4}{3}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Area $= \\frac{4}{3}$.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "d",
                 reasoning: "$V = \\pi \\int_0^2 x^2\\,dx$.",
@@ -723,6 +863,147 @@ export const lesson143: Lesson = {
             commonErrors: ["Sign errors when curves cross."],
           },
         },
+        {
+          id: "cial-m-u4-va-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows the curves $y = \\sqrt{x}$ and $y = x$ meeting at $x = 0$ and $x = 1$. Find the area of the region enclosed between the two curves.",
+          figure: graphFigure({
+            x: [-0.5, 1.5],
+            y: [-0.5, 1.5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "sqrt", a: 1, b: 1, c: 0 },
+                label: "$y=\\sqrt{x}$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 0 },
+                label: "$y=x$",
+              },
+            ],
+            points: [
+              { at: [0, 0], label: "$(0,0)$", labelOffset: [0.5, -0.7] },
+              { at: [1, 1], label: "$(1,1)$", labelOffset: [0.6, 0.4] },
+            ],
+            caption: "Area $=\\int_0^1(\\sqrt{x}-x)\\,dx$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "area", answer: 0.1667, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Area between curves",
+                statement: "$A=\\int_a^b(f-g)\\,dx$ with $f$ the upper curve.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "On $[0,1]$, $\\sqrt{x}\\ge x$, so $A=\\int_0^1(\\sqrt{x}-x)\\,dx$.",
+                working: "\\int_0^1(\\sqrt{x}-x)\\,dx",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$= [\\frac{2}{3}x^{3/2}-\\frac{x^2}{2}]_0^1 = \\frac{2}{3}-\\frac{1}{2}$.",
+                working: "\\frac{2}{3}-\\frac{1}{2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$A=\\frac{1}{6}\\approx0.167$.",
+                working: "A=\\frac16",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\frac{1}{6} \\approx 0.167$ square units",
+            commonErrors: [
+              "Reversing the order to get $-\\frac16$ — take the upper curve first.",
+            ],
+          },
+        },
+        {
+          id: "cial-m-u4-va-q18",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The diagram shows the region under $y = x^2$ from $x = 0$ to $x = 1$. This region is rotated through $360^\\circ$ about the $x$-axis. Find the volume of the solid formed.",
+          figure: graphFigure({
+            x: [-0.5, 1.5],
+            y: [-0.5, 1.5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                label: "$y=x^2$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [1, -0.5],
+                  [1, 1.5],
+                ],
+                dashed: true,
+              },
+            ],
+            points: [
+              { at: [0, 0], label: "$(0,0)$", labelOffset: [0.5, -0.7] },
+              { at: [1, 1], label: "$(1,1)$", labelOffset: [0.6, 0.3] },
+            ],
+            caption: "$V=\\pi\\int_0^1(x^2)^2\\,dx=\\pi\\int_0^1 x^4\\,dx$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "volume",
+                answer: 0.6283,
+                tolerance: 0.001,
+                unit: "units³",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Volume of revolution",
+                statement: "$V=\\pi\\int_a^b[f(x)]^2\\,dx$ about the $x$-axis.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$V=\\pi\\int_0^1 x^4\\,dx=\\pi[\\frac{x^5}{5}]_0^1$.",
+                working: "\\pi[\\frac{x^5}{5}]_0^1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$V=\\frac{\\pi}{5}$.",
+                working: "V=\\frac{\\pi}{5}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$V\\approx0.628$ units$^3$.",
+                working: "0.628",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\frac{\\pi}{5} \\approx 0.628$ units$^3$",
+            commonErrors: [
+              "Using $\\int x^2$ instead of $\\int(x^2)^2=\\int x^4$.",
+            ],
+          },
+        },
       ],
     },
   ],
@@ -730,8 +1011,7 @@ export const lesson143: Lesson = {
     {
       id: "cial-m-u4-areas-notes",
       title: "Areas and volumes — revision notes",
-      summary:
-        "Areas between curves and volumes of revolution.",
+      summary: "Areas between curves and volumes of revolution.",
       sections: [
         {
           heading: "Areas and volumes",

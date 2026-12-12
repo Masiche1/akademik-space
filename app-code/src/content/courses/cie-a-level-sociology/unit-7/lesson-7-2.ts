@@ -396,8 +396,7 @@ export const lesson72: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Religion becomes personal rather than public",
+            finalAnswer: "**(c)** Religion becomes personal rather than public",
             commonErrors: ["Confusing with decline."],
           },
         },
@@ -537,8 +536,7 @@ export const lesson72: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(c)** Religion can remain or grow strong",
+            finalAnswer: "**(c)** Religion can remain or grow strong",
             commonErrors: ["Misreading the point."],
           },
         },
@@ -613,8 +611,7 @@ export const lesson72: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "(a) secular (b) indicators (c) causes (d) criticisms",
+            finalAnswer: "(a) secular (b) indicators (c) causes (d) criticisms",
           },
         },
         {
@@ -946,8 +943,7 @@ export const lesson72: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** Eclectic, individualistic spirituality",
+            finalAnswer: "**(a)** Eclectic, individualistic spirituality",
             commonErrors: ["Confusing with organised religion."],
           },
         },
@@ -1159,8 +1155,7 @@ export const lesson72: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(b)** Applied pejoratively to unfamiliar groups",
+            finalAnswer: "**(b)** Applied pejoratively to unfamiliar groups",
             commonErrors: ["Taking label literally."],
           },
         },
@@ -1234,8 +1229,7 @@ export const lesson72: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** Individual choice and personal spirituality",
+            finalAnswer: "**(a)** Individual choice and personal spirituality",
             commonErrors: ["Confusing with fundamentalism."],
           },
         },
@@ -1246,7 +1240,11 @@ export const lesson72: Lesson = {
           stem: "Gender, postmodernity and new religious movements.",
           parts: [
             { label: "a", prompt: "How is religion patriarchal?", marks: 2 },
-            { label: "b", prompt: "What is the spiritual marketplace?", marks: 2 },
+            {
+              label: "b",
+              prompt: "What is the spiritual marketplace?",
+              marks: 2,
+            },
             { label: "c", prompt: "Characteristics of NRMs?", marks: 2 },
             { label: "d", prompt: "Evaluate postmodern religion.", marks: 3 },
           ],

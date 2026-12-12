@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Authenticated, AuthLoading, Unauthenticated } from "convex/react";
-import { BookOpen, ChartColumn, LogIn, LogOut, Menu, Presentation, ShieldCheck, UserPlus, UserRound } from "lucide-react";
+import { BookOpen, ChartColumn, LogIn, LogOut, Menu, Presentation, Search, ShieldCheck, UserPlus, UserRound } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton.tsx";
 import { Button } from "@/components/ui/button.tsx";
 import {
@@ -87,6 +87,14 @@ function SiteMenu() {
             <Link to={n.to}><BookOpen className="size-4" /> {n.label}</Link>
           </DropdownMenuItem>
         ))}
+        <DropdownMenuSeparator />
+        <DropdownMenuLabel className={sectionLabel}>Practice</DropdownMenuLabel>
+        <DropdownMenuItem asChild className="cursor-pointer">
+          <Link to="/courses/shared-practice-bank"><BookOpen className="size-4" /> Practice bank</Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild className="cursor-pointer">
+          <Link to="/search"><Search className="size-4" /> Search everything</Link>
+        </DropdownMenuItem>
         <Authenticated><SignedInItems /></Authenticated>
         <Unauthenticated><SignedOutItems /></Unauthenticated>
       </DropdownMenuContent>
@@ -99,7 +107,10 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:px-6">
         <BrandMark />
-        <div className="ml-auto flex items-center">
+        <div className="ml-auto flex items-center gap-1">
+          <Button variant="ghost" size="icon" asChild className="cursor-pointer" aria-label="Search">
+            <Link to="/search"><Search className="size-4" /></Link>
+          </Button>
           <AuthLoading><Skeleton className="h-8 w-24" /></AuthLoading>
           <Authenticated><SiteMenu /></Authenticated>
           <Unauthenticated><SiteMenu /></Unauthenticated>

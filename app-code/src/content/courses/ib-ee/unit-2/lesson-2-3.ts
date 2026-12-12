@@ -7,18 +7,41 @@ export const lesson23: Lesson = {
   goal: "I CAN evaluate the quality of evidence and implement strategies to avoid plagiarism.",
   standards: ["EE", "Evidence Evaluation", "Plagiarism Prevention"],
   vocabulary: [
-    { term: "Evidence quality", definition: "The reliability, relevance and sufficiency of sources supporting a claim." },
-    { term: "Correlation vs causation", definition: "Correlation shows association; causation requires evidence that one causes the other." },
-    { term: "Sample bias", definition: "When a sample is not representative of the population being studied." },
-    { term: "Patchwriting", definition: "Changing a few words from a source but keeping the structure — still plagiarism." },
-    { term: "Self-plagiarism", definition: "Reusing one's own previous work without acknowledgement." },
-    { term: "Bibliography", definition: "The list of all sources cited in the essay." },
+    {
+      term: "Evidence quality",
+      definition:
+        "The reliability, relevance and sufficiency of sources supporting a claim.",
+    },
+    {
+      term: "Correlation vs causation",
+      definition:
+        "Correlation shows association; causation requires evidence that one causes the other.",
+    },
+    {
+      term: "Sample bias",
+      definition:
+        "When a sample is not representative of the population being studied.",
+    },
+    {
+      term: "Patchwriting",
+      definition:
+        "Changing a few words from a source but keeping the structure — still plagiarism.",
+    },
+    {
+      term: "Self-plagiarism",
+      definition: "Reusing one's own previous work without acknowledgement.",
+    },
+    {
+      term: "Bibliography",
+      definition: "The list of all sources cited in the essay.",
+    },
   ],
   concepts: [
     {
       id: "ee-u2-evidence-quality",
       title: "Evaluating evidence quality",
-      skill: "Assess whether evidence is reliable, relevant and sufficient to support a claim.",
+      skill:
+        "Assess whether evidence is reliable, relevant and sufficient to support a claim.",
       lesson: {
         sections: [
           {
@@ -35,12 +58,20 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Evidence tests", statement: "Reliable + relevant + sufficient = quality evidence" },
-          { name: "Correlation warning", statement: "Association does not prove causation" },
+          {
+            name: "Evidence tests",
+            statement: "Reliable + relevant + sufficient = quality evidence",
+          },
+          {
+            name: "Correlation warning",
+            statement: "Association does not prove causation",
+          },
         ],
         workedExample: {
-          problem: "A study shows ice cream sales correlate with drowning rates. Does ice cream cause drowning?",
-          solution: "No — this is correlation without causation. Both are caused by a third factor (hot weather). This illustrates why correlation alone cannot establish causation — a classic evidence evaluation problem.",
+          problem:
+            "A study shows ice cream sales correlate with drowning rates. Does ice cream cause drowning?",
+          solution:
+            "No — this is correlation without causation. Both are caused by a third factor (hot weather). This illustrates why correlation alone cannot establish causation — a classic evidence evaluation problem.",
         },
       },
       questions: [
@@ -53,7 +84,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They are identical" },
-              { id: "b", text: "They are associated but causation is not proven" },
+              {
+                id: "b",
+                text: "They are associated but causation is not proven",
+              },
               { id: "c", text: "They are unrelated" },
               { id: "d", text: "One causes the other" },
             ],
@@ -61,11 +95,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Correlation", statement: "Association between variables without proof of causation." },
+              {
+                kind: "definition",
+                name: "Correlation",
+                statement:
+                  "Association between variables without proof of causation.",
+              },
             ],
             steps: [
-              { reasoning: "Correlation shows association, not causation.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Correlation shows association, not causation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Associated but causation not proven",
             commonErrors: ["Confusing correlation with causation."],
@@ -79,15 +126,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence quality", statement: "Reliable + relevant + sufficient evidence supports strong claims." },
+              {
+                kind: "principle",
+                name: "Evidence quality",
+                statement:
+                  "Reliable + relevant + sufficient evidence supports strong claims.",
+              },
             ],
             steps: [
-              { reasoning: "Reliable: source is expert, peer-reviewed and unbiased.", marks: 1, markCode: "M" },
-              { reasoning: "Relevant: evidence actually addresses the research question.", marks: 1, markCode: "M" },
-              { reasoning: "Sufficient: enough evidence exists to support the claim adequately.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reliable: source is expert, peer-reviewed and unbiased.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Relevant: evidence actually addresses the research question.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sufficient: enough evidence exists to support the claim adequately.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evidence must be reliable (trustworthy), relevant (on-topic) and sufficient (adequate).",
-            commonErrors: ["Judging evidence only by whether it supports your argument."],
+            finalAnswer:
+              "Evidence must be reliable (trustworthy), relevant (on-topic) and sufficient (adequate).",
+            commonErrors: [
+              "Judging evidence only by whether it supports your argument.",
+            ],
           },
         },
         {
@@ -98,15 +168,41 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence quantity vs quality", statement: "More sources help only if they are reliable and relevant." },
+              {
+                kind: "principle",
+                name: "Evidence quantity vs quality",
+                statement:
+                  "More sources help only if they are reliable and relevant.",
+              },
             ],
             steps: [
-              { reasoning: "For: multiple sources provide corroboration and reduce reliance on single sources.", marks: 1, markCode: "M" },
-              { reasoning: "Against: many weak or biased sources do not improve evidence quality.", marks: 1, markCode: "M" },
-              { reasoning: "Quality matters more than quantity — a few strong sources beat many weak ones.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: aim for sufficient reliable sources, not maximum quantity.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For: multiple sources provide corroboration and reduce reliance on single sources.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: many weak or biased sources do not improve evidence quality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Quality matters more than quantity — a few strong sources beat many weak ones.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: aim for sufficient reliable sources, not maximum quantity.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "More sources help only if reliable and relevant; quality outweighs quantity.",
+            finalAnswer:
+              "More sources help only if reliable and relevant; quality outweighs quantity.",
             commonErrors: ["Padding the bibliography with weak sources."],
           },
         },
@@ -116,27 +212,92 @@ export const lesson23: Lesson = {
           totalMarks: 8,
           stem: "Examine how to evaluate evidence quality in the EE.",
           parts: [
-            { label: "a", prompt: "List three tests of evidence quality.", marks: 2 },
-            { label: "b", prompt: "Explain two common evidence problems.", marks: 3 },
-            { label: "c", prompt: "Evaluate how to strengthen evidence for an argument.", marks: 3 },
+            {
+              label: "a",
+              prompt: "List three tests of evidence quality.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain two common evidence problems.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate how to strengthen evidence for an argument.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence evaluation", statement: "Evidence must be reliable, relevant and sufficient to support claims." },
+              {
+                kind: "principle",
+                name: "Evidence evaluation",
+                statement:
+                  "Evidence must be reliable, relevant and sufficient to support claims.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Reliable, relevant, sufficient.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "All three tests listed.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Correlation vs causation: association does not prove cause.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Sample bias: unrepresentative samples distort findings.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Cherry-picking: selecting only supporting evidence.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Use multiple independent sources for corroboration.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Triangulate with different evidence types.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Acknowledge counter-evidence to strengthen argument.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Reliable, relevant, sufficient.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "All three tests listed.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Correlation vs causation: association does not prove cause.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Sample bias: unrepresentative samples distort findings.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Cherry-picking: selecting only supporting evidence.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Use multiple independent sources for corroboration.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Triangulate with different evidence types.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Acknowledge counter-evidence to strengthen argument.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Reliable, relevant, sufficient. (b) Correlation, bias, cherry-picking. (c) Corroborate, triangulate, acknowledge counter-evidence.",
-            commonErrors: ["Ignoring counter-evidence that contradicts your argument."],
+            finalAnswer:
+              "(a) Reliable, relevant, sufficient. (b) Correlation, bias, cherry-picking. (c) Corroborate, triangulate, acknowledge counter-evidence.",
+            commonErrors: [
+              "Ignoring counter-evidence that contradicts your argument.",
+            ],
           },
         },
         {
@@ -150,20 +311,40 @@ export const lesson23: Lesson = {
               { id: "a", text: "The source is very old" },
               { id: "b", text: "The sample is too large" },
               { id: "c", text: "The study uses statistics" },
-              { id: "d", text: "The sample is not representative of the population being studied" },
+              {
+                id: "d",
+                text: "The sample is not representative of the population being studied",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sample bias", statement: "When a sample is not representative of the population being studied." },
+              {
+                kind: "definition",
+                name: "Sample bias",
+                statement:
+                  "When a sample is not representative of the population being studied.",
+              },
             ],
             steps: [
-              { reasoning: "Sample bias means the studied group does not reflect the wider population.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sample bias means the studied group does not reflect the wider population.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** The sample is not representative of the population being studied",
-            commonErrors: ["Confusing large samples with representative samples."],
+            finalAnswer:
+              "**(d)** The sample is not representative of the population being studied",
+            commonErrors: [
+              "Confusing large samples with representative samples.",
+            ],
           },
         },
         {
@@ -176,21 +357,41 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Using only primary sources" },
               { id: "b", text: "Citing too many sources" },
-              { id: "c", text: "Selecting only evidence that supports your argument while ignoring contradictions" },
+              {
+                id: "c",
+                text: "Selecting only evidence that supports your argument while ignoring contradictions",
+              },
               { id: "d", text: "Selecting sources randomly" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence quality", statement: "Ignoring contradictory evidence undermines reliability and sufficiency." },
+              {
+                kind: "principle",
+                name: "Evidence quality",
+                statement:
+                  "Ignoring contradictory evidence undermines reliability and sufficiency.",
+              },
             ],
             steps: [
-              { reasoning: "Cherry-picking selects convenient evidence and suppresses counter-evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Cherry-picking selects convenient evidence and suppresses counter-evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Selecting only supporting evidence while ignoring contradictions",
-            commonErrors: ["Believing selective citation is efficient rather than dishonest."],
+            finalAnswer:
+              "**(c)** Selecting only supporting evidence while ignoring contradictions",
+            commonErrors: [
+              "Believing selective citation is efficient rather than dishonest.",
+            ],
           },
         },
         {
@@ -201,15 +402,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Correlation vs causation", statement: "Correlation shows association; causation requires evidence that one causes the other." },
+              {
+                kind: "definition",
+                name: "Correlation vs causation",
+                statement:
+                  "Correlation shows association; causation requires evidence that one causes the other.",
+              },
             ],
             steps: [
-              { reasoning: "Correlation means two variables move together, not that one produces the other.", marks: 1, markCode: "M" },
-              { reasoning: "Example: shoe size and reading ability both increase as children grow — age is the real factor.", marks: 1, markCode: "M" },
-              { reasoning: "A third variable or reverse causation can produce the association.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Correlation means two variables move together, not that one produces the other.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Example: shoe size and reading ability both increase as children grow — age is the real factor.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A third variable or reverse causation can produce the association.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Correlation only shows association — a third factor or reverse causation may explain it.",
-            commonErrors: ["Inferring causation directly from statistical association."],
+            finalAnswer:
+              "Correlation only shows association — a third factor or reverse causation may explain it.",
+            commonErrors: [
+              "Inferring causation directly from statistical association.",
+            ],
           },
         },
         {
@@ -220,15 +444,37 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence quality", statement: "Reliable + relevant + sufficient = quality evidence." },
+              {
+                kind: "principle",
+                name: "Evidence quality",
+                statement:
+                  "Reliable + relevant + sufficient = quality evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Reliable: the source is expert, peer-reviewed and unbiased.", marks: 1, markCode: "M" },
-              { reasoning: "Relevant: the evidence actually addresses the research question.", marks: 1, markCode: "M" },
-              { reasoning: "Sufficient: there is enough evidence to support the claim adequately.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reliable: the source is expert, peer-reviewed and unbiased.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Relevant: the evidence actually addresses the research question.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sufficient: there is enough evidence to support the claim adequately.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Evidence must be reliable, relevant and sufficient.",
-            commonErrors: ["Judging evidence only by whether it supports the argument."],
+            commonErrors: [
+              "Judging evidence only by whether it supports the argument.",
+            ],
           },
         },
         {
@@ -241,21 +487,41 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Using exactly three sources" },
               { id: "b", text: "Using only quantitative data" },
-              { id: "c", text: "Supporting a claim with multiple independent types of evidence" },
+              {
+                id: "c",
+                text: "Supporting a claim with multiple independent types of evidence",
+              },
               { id: "d", text: "Writing the essay in three languages" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Triangulation", statement: "Different evidence types converging on a claim strengthen reliability." },
+              {
+                kind: "principle",
+                name: "Triangulation",
+                statement:
+                  "Different evidence types converging on a claim strengthen reliability.",
+              },
             ],
             steps: [
-              { reasoning: "Triangulation means corroborating claims across different evidence types or sources.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Triangulation means corroborating claims across different evidence types or sources.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Supporting a claim with multiple independent types of evidence",
-            commonErrors: ["Confusing triangulation with a fixed number of sources."],
+            finalAnswer:
+              "**(c)** Supporting a claim with multiple independent types of evidence",
+            commonErrors: [
+              "Confusing triangulation with a fixed number of sources.",
+            ],
           },
         },
         {
@@ -266,16 +532,44 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence sufficiency", statement: "Broad claims need broad evidence; one study rarely suffices." },
+              {
+                kind: "principle",
+                name: "Evidence sufficiency",
+                statement:
+                  "Broad claims need broad evidence; one study rarely suffices.",
+              },
             ],
             steps: [
-              { reasoning: "For: a high-quality study is reliable and valuable evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Against: a single study may have limited sample, context or methodological scope.", marks: 1, markCode: "M" },
-              { reasoning: "Generalising to a broad claim risks overstatement from limited evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Judgement: one study supports a narrow claim; broader claims need corroboration.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For: a high-quality study is reliable and valuable evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: a single study may have limited sample, context or methodological scope.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Generalising to a broad claim risks overstatement from limited evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Judgement: one study supports a narrow claim; broader claims need corroboration.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "One excellent study supports only a proportionate claim; broad claims need multiple corroborating sources.",
-            commonErrors: ["Generalising far beyond what a single study's evidence covers."],
+            finalAnswer:
+              "One excellent study supports only a proportionate claim; broad claims need multiple corroborating sources.",
+            commonErrors: [
+              "Generalising far beyond what a single study's evidence covers.",
+            ],
           },
         },
         {
@@ -286,7 +580,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Sample bias — the sample is unlikely to represent all teenagers" },
+              {
+                id: "a",
+                text: "Sample bias — the sample is unlikely to represent all teenagers",
+              },
               { id: "b", text: "No problem exists" },
               { id: "c", text: "The study used too many sources" },
               { id: "d", text: "The study is too recent" },
@@ -295,14 +592,31 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sample bias", statement: "A sample must represent the population for findings to generalise." },
+              {
+                kind: "definition",
+                name: "Sample bias",
+                statement:
+                  "A sample must represent the population for findings to generalise.",
+              },
             ],
             steps: [
-              { reasoning: "Twenty volunteers cannot represent all teenagers; generalisation is unwarranted.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Twenty volunteers cannot represent all teenagers; generalisation is unwarranted.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Sample bias — the sample is unlikely to represent all teenagers",
-            commonErrors: ["Accepting small samples as representative of large populations."],
+            finalAnswer:
+              "**(a)** Sample bias — the sample is unlikely to represent all teenagers",
+            commonErrors: [
+              "Accepting small samples as representative of large populations.",
+            ],
           },
         },
         {
@@ -313,16 +627,44 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence quality", statement: "Evidence strength depends on fit to the question, not data type alone." },
+              {
+                kind: "principle",
+                name: "Evidence quality",
+                statement:
+                  "Evidence strength depends on fit to the question, not data type alone.",
+              },
             ],
             steps: [
-              { reasoning: "For quantitative: numbers allow measurement, comparison and generalisation.", marks: 1, markCode: "M" },
-              { reasoning: "Against: qualitative evidence captures depth, context and meaning that numbers miss.", marks: 1, markCode: "M" },
-              { reasoning: "The right type depends on whether the question asks 'how much' or 'why/how'.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: neither is inherently stronger — suitability to the question decides.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For quantitative: numbers allow measurement, comparison and generalisation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: qualitative evidence captures depth, context and meaning that numbers miss.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The right type depends on whether the question asks 'how much' or 'why/how'.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: neither is inherently stronger — suitability to the question decides.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Quantitative and qualitative evidence are complementary; strength depends on fit to the question.",
-            commonErrors: ["Privileging numbers regardless of the research question."],
+            finalAnswer:
+              "Quantitative and qualitative evidence are complementary; strength depends on fit to the question.",
+            commonErrors: [
+              "Privileging numbers regardless of the research question.",
+            ],
           },
         },
         {
@@ -333,15 +675,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence quality", statement: "Outdated evidence may be superseded by newer findings." },
+              {
+                kind: "principle",
+                name: "Evidence quality",
+                statement:
+                  "Outdated evidence may be superseded by newer findings.",
+              },
             ],
             steps: [
-              { reasoning: "Findings may have been corrected or superseded by later research.", marks: 1, markCode: "M" },
-              { reasoning: "Methods and standards improve, so old conclusions may rest on weaker evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Context changes — what was true or relevant then may not be now.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Findings may have been corrected or superseded by later research.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Methods and standards improve, so old conclusions may rest on weaker evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Context changes — what was true or relevant then may not be now.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Outdated sources risk superseded findings, weaker methods and changed context.",
-            commonErrors: ["Using old sources without checking for later scholarship."],
+            finalAnswer:
+              "Outdated sources risk superseded findings, weaker methods and changed context.",
+            commonErrors: [
+              "Using old sources without checking for later scholarship.",
+            ],
           },
         },
         {
@@ -355,19 +720,37 @@ export const lesson23: Lesson = {
               { id: "a", text: "Is required by citation format rules" },
               { id: "b", text: "Shows the evidence is weak" },
               { id: "c", text: "Reduces the word count needed" },
-              { id: "d", text: "Demonstrates balanced evaluation and anticipates objections" },
+              {
+                id: "d",
+                text: "Demonstrates balanced evaluation and anticipates objections",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence evaluation", statement: "Engaging counter-evidence demonstrates critical evaluation." },
+              {
+                kind: "principle",
+                name: "Evidence evaluation",
+                statement:
+                  "Engaging counter-evidence demonstrates critical evaluation.",
+              },
             ],
             steps: [
-              { reasoning: "Addressing objections shows the argument survives scrutiny, not that it is weak.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Addressing objections shows the argument survives scrutiny, not that it is weak.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Demonstrates balanced evaluation and anticipates objections",
+            finalAnswer:
+              "**(d)** Demonstrates balanced evaluation and anticipates objections",
             commonErrors: ["Hiding counter-evidence to protect the thesis."],
           },
         },
@@ -379,16 +762,44 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence evaluation", statement: "Engaging counter-evidence strengthens credibility and argument." },
+              {
+                kind: "principle",
+                name: "Evidence evaluation",
+                statement:
+                  "Engaging counter-evidence strengthens credibility and argument.",
+              },
             ],
             steps: [
-              { reasoning: "For the claim: conceding points may appear to undermine the thesis.", marks: 1, markCode: "M" },
-              { reasoning: "Against: acknowledging and rebutting counter-evidence shows critical thinking.", marks: 1, markCode: "M" },
-              { reasoning: "It anticipates examiner objections and demonstrates balanced scholarship.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: addressing counter-evidence strengthens, not weakens, the essay.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For the claim: conceding points may appear to undermine the thesis.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: acknowledging and rebutting counter-evidence shows critical thinking.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It anticipates examiner objections and demonstrates balanced scholarship.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: addressing counter-evidence strengthens, not weakens, the essay.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Acknowledging counter-evidence strengthens the essay by demonstrating critical evaluation.",
-            commonErrors: ["Ignoring contradictions to protect a one-sided argument."],
+            finalAnswer:
+              "Acknowledging counter-evidence strengthens the essay by demonstrating critical evaluation.",
+            commonErrors: [
+              "Ignoring contradictions to protect a one-sided argument.",
+            ],
           },
         },
         {
@@ -397,27 +808,93 @@ export const lesson23: Lesson = {
           totalMarks: 8,
           stem: "Examine how to evaluate evidence quality in a research essay.",
           parts: [
-            { label: "a", prompt: "List the three tests of evidence quality.", marks: 2 },
-            { label: "b", prompt: "Explain two common evidence problems.", marks: 3 },
-            { label: "c", prompt: "Evaluate how to strengthen evidence for an argument.", marks: 3 },
+            {
+              label: "a",
+              prompt: "List the three tests of evidence quality.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain two common evidence problems.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate how to strengthen evidence for an argument.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence evaluation", statement: "Quality evidence is reliable, relevant and sufficient, then strengthened by triangulation." },
+              {
+                kind: "principle",
+                name: "Evidence evaluation",
+                statement:
+                  "Quality evidence is reliable, relevant and sufficient, then strengthened by triangulation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Reliable, relevant, sufficient.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "All three tests listed.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Correlation vs causation: association does not prove cause.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Sample bias: unrepresentative samples distort findings.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Or: cherry-picking — selecting only supporting evidence.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Use multiple independent sources for corroboration.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Triangulate with different evidence types (quantitative and qualitative).", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Judgement: acknowledging counter-evidence strengthens the argument.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Reliable, relevant, sufficient.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "All three tests listed.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Correlation vs causation: association does not prove cause.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Sample bias: unrepresentative samples distort findings.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Or: cherry-picking — selecting only supporting evidence.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Use multiple independent sources for corroboration.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Triangulate with different evidence types (quantitative and qualitative).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: acknowledging counter-evidence strengthens the argument.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Reliable, relevant, sufficient. (b) Correlation, bias, cherry-picking. (c) Corroborate, triangulate, address counter-evidence.",
-            commonErrors: ["Treating volume of sources as a substitute for quality."],
+            finalAnswer:
+              "(a) Reliable, relevant, sufficient. (b) Correlation, bias, cherry-picking. (c) Corroborate, triangulate, address counter-evidence.",
+            commonErrors: [
+              "Treating volume of sources as a substitute for quality.",
+            ],
           },
         },
       ],
@@ -425,7 +902,8 @@ export const lesson23: Lesson = {
     {
       id: "ee-u2-plagiarism-prevention",
       title: "Practical plagiarism prevention",
-      skill: "Implement practical strategies to avoid plagiarism during research and writing.",
+      skill:
+        "Implement practical strategies to avoid plagiarism during research and writing.",
       lesson: {
         sections: [
           {
@@ -442,12 +920,22 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Prevention strategy", statement: "Note citations during research → check during writing → verify before submission" },
-          { name: "Paraphrase test", statement: "Is the sentence structure genuinely yours, not just swapped words?" },
+          {
+            name: "Prevention strategy",
+            statement:
+              "Note citations during research → check during writing → verify before submission",
+          },
+          {
+            name: "Paraphrase test",
+            statement:
+              "Is the sentence structure genuinely yours, not just swapped words?",
+          },
         ],
         workedExample: {
-          problem: "You find a perfect quote but worry about over-quoting. What to do?",
-          solution: "Use the quote sparingly for key evidence, then paraphrase surrounding ideas in your own words with citation. Too many direct quotes suggest over-reliance on sources; paraphrasing shows your own engagement.",
+          problem:
+            "You find a perfect quote but worry about over-quoting. What to do?",
+          solution:
+            "Use the quote sparingly for key evidence, then paraphrase surrounding ideas in your own words with citation. Too many direct quotes suggest over-reliance on sources; paraphrasing shows your own engagement.",
         },
       },
       questions: [
@@ -459,7 +947,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Changing a few words but keeping the source's structure" },
+              {
+                id: "a",
+                text: "Changing a few words but keeping the source's structure",
+              },
               { id: "b", text: "Summarising a source" },
               { id: "c", text: "Writing your own essay" },
               { id: "d", text: "Quoting with citation" },
@@ -468,14 +959,30 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Patchwriting", statement: "Changing a few words but keeping the source's structure — still plagiarism." },
+              {
+                kind: "definition",
+                name: "Patchwriting",
+                statement:
+                  "Changing a few words but keeping the source's structure — still plagiarism.",
+              },
             ],
             steps: [
-              { reasoning: "Patchwriting keeps source structure with minor word changes.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Patchwriting keeps source structure with minor word changes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Changing words but keeping source structure",
-            commonErrors: ["Thinking minor word changes make paraphrasing legitimate."],
+            commonErrors: [
+              "Thinking minor word changes make paraphrasing legitimate.",
+            ],
           },
         },
         {
@@ -486,14 +993,35 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Plagiarism prevention", statement: "Prevent at research, writing and submission stages." },
+              {
+                kind: "skill",
+                name: "Plagiarism prevention",
+                statement:
+                  "Prevent at research, writing and submission stages.",
+              },
             ],
             steps: [
-              { reasoning: "Research: record citations immediately; distinguish own ideas from sources.", marks: 1, markCode: "M" },
-              { reasoning: "Writing: check every claim; cite sources; ensure genuine paraphrasing.", marks: 1, markCode: "M" },
-              { reasoning: "Submission: run plagiarism check; verify bibliography matches citations.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Research: record citations immediately; distinguish own ideas from sources.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Writing: check every claim; cite sources; ensure genuine paraphrasing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Submission: run plagiarism check; verify bibliography matches citations.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Prevent during research (note citations), writing (cite and paraphrase properly), and before submission (check).",
+            finalAnswer:
+              "Prevent during research (note citations), writing (cite and paraphrase properly), and before submission (check).",
             commonErrors: ["Only checking for plagiarism at the very end."],
           },
         },
@@ -505,15 +1033,41 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Plagiarism intent", statement: "Plagiarism can be accidental through carelessness or ignorance." },
+              {
+                kind: "principle",
+                name: "Plagiarism intent",
+                statement:
+                  "Plagiarism can be accidental through carelessness or ignorance.",
+              },
             ],
             steps: [
-              { reasoning: "For deliberate: some plagiarism is intentional deception.", marks: 1, markCode: "M" },
-              { reasoning: "Against: accidental plagiarism occurs through poor note-taking or misunderstanding citation rules.", marks: 1, markCode: "M" },
-              { reasoning: "Patchwriting and forgotten citations are often unintentional.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: intent affects consequences but not whether it is plagiarism.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For deliberate: some plagiarism is intentional deception.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: accidental plagiarism occurs through poor note-taking or misunderstanding citation rules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Patchwriting and forgotten citations are often unintentional.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: intent affects consequences but not whether it is plagiarism.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Plagiarism can be accidental; intent affects consequences but the act is still plagiarism.",
+            finalAnswer:
+              "Plagiarism can be accidental; intent affects consequences but the act is still plagiarism.",
             commonErrors: ["Assuming all plagiarism is intentional cheating."],
           },
         },
@@ -523,26 +1077,92 @@ export const lesson23: Lesson = {
           totalMarks: 8,
           stem: "Examine how to avoid plagiarism throughout the EE process.",
           parts: [
-            { label: "a", prompt: "Explain what plagiarism is and why it matters.", marks: 2 },
-            { label: "b", prompt: "Describe three prevention strategies at different stages.", marks: 3 },
-            { label: "c", prompt: "Evaluate the consequences of plagiarism in the EE.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Explain what plagiarism is and why it matters.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Describe three prevention strategies at different stages.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate the consequences of plagiarism in the EE.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Plagiarism prevention", statement: "Plagiarism is unattributed use; prevention requires vigilance at all stages." },
+              {
+                kind: "principle",
+                name: "Plagiarism prevention",
+                statement:
+                  "Plagiarism is unattributed use; prevention requires vigilance at all stages.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Definition: using others' work without attribution.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Matters: academic offence, essay can fail, undermines scholarship.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Research stage: note citations immediately.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Writing stage: cite all sources; genuine paraphrasing.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Submission stage: plagiarism check; verify bibliography.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Consequences: essay fails, grade penalty, possible disciplinary action.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Even accidental plagiarism can have serious consequences.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Judgement: prevention is far easier than dealing with consequences.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Definition: using others' work without attribution.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Matters: academic offence, essay can fail, undermines scholarship.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Research stage: note citations immediately.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Writing stage: cite all sources; genuine paraphrasing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Submission stage: plagiarism check; verify bibliography.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Consequences: essay fails, grade penalty, possible disciplinary action.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Even accidental plagiarism can have serious consequences.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: prevention is far easier than dealing with consequences.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Unattributed use = offence. (b) Note, cite, check. (c) Severe consequences; prevent early.",
+            finalAnswer:
+              "(a) Unattributed use = offence. (b) Note, cite, check. (c) Severe consequences; prevent early.",
             commonErrors: ["Assuming plagiarism checks will catch everything."],
           },
         },
@@ -555,22 +1175,45 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Avoid writing down any source details" },
-              { id: "b", text: "Record citations immediately and mark direct quotes clearly" },
-              { id: "c", text: "Copy sources verbatim without recording where they came from" },
+              {
+                id: "b",
+                text: "Record citations immediately and mark direct quotes clearly",
+              },
+              {
+                id: "c",
+                text: "Copy sources verbatim without recording where they came from",
+              },
               { id: "d", text: "Paraphrase everything from memory later" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Plagiarism prevention", statement: "Record citations during research; do not rely on memory." },
+              {
+                kind: "skill",
+                name: "Plagiarism prevention",
+                statement:
+                  "Record citations during research; do not rely on memory.",
+              },
             ],
             steps: [
-              { reasoning: "Immediate citation capture prevents lost attribution later.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Immediate citation capture prevents lost attribution later.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Record citations immediately and mark direct quotes clearly",
-            commonErrors: ["Planning to reconstruct citations from memory later."],
+            finalAnswer:
+              "**(b)** Record citations immediately and mark direct quotes clearly",
+            commonErrors: [
+              "Planning to reconstruct citations from memory later.",
+            ],
           },
         },
         {
@@ -584,19 +1227,37 @@ export const lesson23: Lesson = {
               { id: "a", text: "Translating the source into another language" },
               { id: "b", text: "Shortening the original sentence" },
               { id: "c", text: "Changing only a few words from the source" },
-              { id: "d", text: "Rewriting in your own sentence structure and wording, with citation" },
+              {
+                id: "d",
+                text: "Rewriting in your own sentence structure and wording, with citation",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Paraphrase test", statement: "Is the sentence structure genuinely yours, not just swapped words?" },
+              {
+                kind: "definition",
+                name: "Paraphrase test",
+                statement:
+                  "Is the sentence structure genuinely yours, not just swapped words?",
+              },
             ],
             steps: [
-              { reasoning: "Real paraphrasing means own structure and wording plus attribution.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Real paraphrasing means own structure and wording plus attribution.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Rewriting in your own sentence structure and wording, with citation",
+            finalAnswer:
+              "**(d)** Rewriting in your own sentence structure and wording, with citation",
             commonErrors: ["Calling synonym-swapping paraphrasing."],
           },
         },
@@ -608,14 +1269,35 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Plagiarism prevention", statement: "Documentation of sources and process protects against accidental plagiarism." },
+              {
+                kind: "principle",
+                name: "Plagiarism prevention",
+                statement:
+                  "Documentation of sources and process protects against accidental plagiarism.",
+              },
             ],
             steps: [
-              { reasoning: "Notes link every borrowed idea to its source, preventing forgotten attribution.", marks: 1, markCode: "M" },
-              { reasoning: "Drafts show the development of your own argument over time.", marks: 1, markCode: "M" },
-              { reasoning: "They provide evidence of process if questions about originality arise.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Notes link every borrowed idea to its source, preventing forgotten attribution.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Drafts show the development of your own argument over time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They provide evidence of process if questions about originality arise.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Notes and drafts trace ideas to sources and document your genuine process.",
+            finalAnswer:
+              "Notes and drafts trace ideas to sources and document your genuine process.",
             commonErrors: ["Discarding notes once the essay is drafted."],
           },
         },
@@ -627,14 +1309,35 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Plagiarism prevention", statement: "Verify citations and originality before submission." },
+              {
+                kind: "skill",
+                name: "Plagiarism prevention",
+                statement:
+                  "Verify citations and originality before submission.",
+              },
             ],
             steps: [
-              { reasoning: "Run a plagiarism check if available and review flagged passages.", marks: 1, markCode: "M" },
-              { reasoning: "Verify the bibliography matches in-text citations in both directions.", marks: 1, markCode: "M" },
-              { reasoning: "Have a fresh reader or read aloud to catch remaining borrowed phrasing.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Run a plagiarism check if available and review flagged passages.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Verify the bibliography matches in-text citations in both directions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Have a fresh reader or read aloud to catch remaining borrowed phrasing.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Check plagiarism software, bibliography-citation consistency, and have fresh eyes review.",
+            finalAnswer:
+              "Check plagiarism software, bibliography-citation consistency, and have fresh eyes review.",
             commonErrors: ["Relying on a single automated check only."],
           },
         },
@@ -647,7 +1350,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Writing the essay automatically" },
-              { id: "b", text: "Organising references and generating citations consistently" },
+              {
+                id: "b",
+                text: "Organising references and generating citations consistently",
+              },
               { id: "c", text: "Translating foreign-language sources" },
               { id: "d", text: "Detecting plagiarism perfectly" },
             ],
@@ -655,14 +1361,31 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Plagiarism prevention", statement: "Citation managers organise references and format citations." },
+              {
+                kind: "skill",
+                name: "Plagiarism prevention",
+                statement:
+                  "Citation managers organise references and format citations.",
+              },
             ],
             steps: [
-              { reasoning: "Citation managers store references and produce correctly formatted citations.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Citation managers store references and produce correctly formatted citations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Organising references and generating citations consistently",
-            commonErrors: ["Expecting a citation manager to handle paraphrasing or detection."],
+            finalAnswer:
+              "**(b)** Organising references and generating citations consistently",
+            commonErrors: [
+              "Expecting a citation manager to handle paraphrasing or detection.",
+            ],
           },
         },
         {
@@ -673,15 +1396,41 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Plagiarism prevention", statement: "Software is one check among several, not a complete guarantee." },
+              {
+                kind: "principle",
+                name: "Plagiarism prevention",
+                statement:
+                  "Software is one check among several, not a complete guarantee.",
+              },
             ],
             steps: [
-              { reasoning: "For: automated checks efficiently flag verbatim matches.", marks: 1, markCode: "M" },
-              { reasoning: "Against: paraphrase, patchwriting and missing citations often evade detection.", marks: 1, markCode: "M" },
-              { reasoning: "False positives and negatives mean results require human interpretation.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: use software as a supplement alongside manual checks, never alone.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For: automated checks efficiently flag verbatim matches.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: paraphrase, patchwriting and missing citations often evade detection.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "False positives and negatives mean results require human interpretation.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: use software as a supplement alongside manual checks, never alone.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Detection software is a useful supplement but cannot replace manual citation and originality checks.",
+            finalAnswer:
+              "Detection software is a useful supplement but cannot replace manual citation and originality checks.",
             commonErrors: ["Treating a clean report as proof of originality."],
           },
         },
@@ -695,21 +1444,41 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Nothing of practical use" },
               { id: "b", text: "Spelling mistakes only" },
-              { id: "c", text: "Phrasing that still echoes the source's structure — possible patchwriting" },
+              {
+                id: "c",
+                text: "Phrasing that still echoes the source's structure — possible patchwriting",
+              },
               { id: "d", text: "Citation errors only" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Paraphrase test", statement: "Genuinely your own wording should sound natural when spoken." },
+              {
+                kind: "principle",
+                name: "Paraphrase test",
+                statement:
+                  "Genuinely your own wording should sound natural when spoken.",
+              },
             ],
             steps: [
-              { reasoning: "Copied or patchwritten phrasing often sounds unnatural when read aloud.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Copied or patchwritten phrasing often sounds unnatural when read aloud.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Phrasing that still echoes the source's structure — possible patchwriting",
-            commonErrors: ["Thinking proofreading aloud only catches surface errors."],
+            finalAnswer:
+              "**(c)** Phrasing that still echoes the source's structure — possible patchwriting",
+            commonErrors: [
+              "Thinking proofreading aloud only catches surface errors.",
+            ],
           },
         },
         {
@@ -720,16 +1489,44 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Self-plagiarism", statement: "Reusing prior work without acknowledgement misrepresents originality." },
+              {
+                kind: "principle",
+                name: "Self-plagiarism",
+                statement:
+                  "Reusing prior work without acknowledgement misrepresents originality.",
+              },
             ],
             steps: [
-              { reasoning: "For the claim: the ideas are genuinely yours, so no one is harmed.", marks: 1, markCode: "M" },
-              { reasoning: "Against: submitting reused work misrepresents this essay as new research.", marks: 1, markCode: "M" },
-              { reasoning: "It can breach assessment rules and devalue the demonstrated learning.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: self-plagiarism is not harmless — acknowledge or substantially rework prior material.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For the claim: the ideas are genuinely yours, so no one is harmed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: submitting reused work misrepresents this essay as new research.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It can breach assessment rules and devalue the demonstrated learning.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: self-plagiarism is not harmless — acknowledge or substantially rework prior material.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Self-plagiarism misrepresents originality and can breach rules; it is not harmless.",
-            commonErrors: ["Assuming ownership of work removes the need for acknowledgement."],
+            finalAnswer:
+              "Self-plagiarism misrepresents originality and can breach rules; it is not harmless.",
+            commonErrors: [
+              "Assuming ownership of work removes the need for acknowledgement.",
+            ],
           },
         },
         {
@@ -740,15 +1537,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Paraphrase test", statement: "Paraphrase must rebuild the sentence, not just swap words." },
+              {
+                kind: "principle",
+                name: "Paraphrase test",
+                statement:
+                  "Paraphrase must rebuild the sentence, not just swap words.",
+              },
             ],
             steps: [
-              { reasoning: "Read the source, then close it before writing your version.", marks: 1, markCode: "M" },
-              { reasoning: "Rebuild the sentence with your own structure and vocabulary.", marks: 1, markCode: "M" },
-              { reasoning: "Compare with the original to confirm no copied phrasing remains, then cite.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Read the source, then close it before writing your version.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rebuild the sentence with your own structure and vocabulary.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Compare with the original to confirm no copied phrasing remains, then cite.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Read, close, rewrite in your own structure, verify against the original and cite.",
-            commonErrors: ["Keeping the source open while paraphrasing, which invites patchwriting."],
+            finalAnswer:
+              "Read, close, rewrite in your own structure, verify against the original and cite.",
+            commonErrors: [
+              "Keeping the source open while paraphrasing, which invites patchwriting.",
+            ],
           },
         },
         {
@@ -759,7 +1579,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Be cited in the text, and every in-text citation should appear in the bibliography" },
+              {
+                id: "a",
+                text: "Be cited in the text, and every in-text citation should appear in the bibliography",
+              },
               { id: "b", text: "Be deleted to save space" },
               { id: "c", text: "Include only Wikipedia entries" },
               { id: "d", text: "Be longer than the essay itself" },
@@ -768,14 +1591,31 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Citation test", statement: "Bibliography and in-text citations must be consistent." },
+              {
+                kind: "principle",
+                name: "Citation test",
+                statement:
+                  "Bibliography and in-text citations must be consistent.",
+              },
             ],
             steps: [
-              { reasoning: "Every bibliography entry needs an in-text citation and vice versa.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Every bibliography entry needs an in-text citation and vice versa.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Be cited in the text, and every in-text citation should appear in the bibliography",
-            commonErrors: ["Listing sources never cited or citing sources absent from the bibliography."],
+            finalAnswer:
+              "**(a)** Be cited in the text, and every in-text citation should appear in the bibliography",
+            commonErrors: [
+              "Listing sources never cited or citing sources absent from the bibliography.",
+            ],
           },
         },
         {
@@ -786,16 +1626,44 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Plagiarism prevention", statement: "Most accidental plagiarism originates in poor research-stage record-keeping." },
+              {
+                kind: "principle",
+                name: "Plagiarism prevention",
+                statement:
+                  "Most accidental plagiarism originates in poor research-stage record-keeping.",
+              },
             ],
             steps: [
-              { reasoning: "Without recorded sources, paraphrased ideas lose their attribution trail.", marks: 1, markCode: "M" },
-              { reasoning: "Notes taken from memory drift toward the source's original phrasing — patchwriting risk.", marks: 1, markCode: "M" },
-              { reasoning: "Direct quotes copied without markers may later be mistaken for your own words.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: disciplined note-taking at the research stage is the cheapest plagiarism prevention.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Without recorded sources, paraphrased ideas lose their attribution trail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Notes taken from memory drift toward the source's original phrasing — patchwriting risk.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Direct quotes copied without markers may later be mistaken for your own words.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: disciplined note-taking at the research stage is the cheapest plagiarism prevention.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Poor notes sever the link between ideas and sources, making accidental plagiarism likely.",
-            commonErrors: ["Blaming only the writing stage for plagiarism that began in research."],
+            finalAnswer:
+              "Poor notes sever the link between ideas and sources, making accidental plagiarism likely.",
+            commonErrors: [
+              "Blaming only the writing stage for plagiarism that began in research.",
+            ],
           },
         },
         {
@@ -804,27 +1672,97 @@ export const lesson23: Lesson = {
           totalMarks: 8,
           stem: "Examine how to prevent plagiarism throughout the research and writing process.",
           parts: [
-            { label: "a", prompt: "Explain the role of careful note-taking during research.", marks: 2 },
-            { label: "b", prompt: "Describe three checks to complete before submission.", marks: 3 },
-            { label: "c", prompt: "Evaluate the usefulness of citation managers and fresh readers.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Explain the role of careful note-taking during research.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe three checks to complete before submission.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate the usefulness of citation managers and fresh readers.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Plagiarism prevention", statement: "Prevention works at every stage: notes, writing and final checks." },
+              {
+                kind: "principle",
+                name: "Plagiarism prevention",
+                statement:
+                  "Prevention works at every stage: notes, writing and final checks.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Record citations immediately and mark direct quotes.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "This preserves the link between borrowed ideas and their sources.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Run a plagiarism check and review flagged passages.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Verify bibliography matches in-text citations both ways.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Have fresh eyes or read aloud to catch borrowed phrasing.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Citation managers keep references organised and formats consistent.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Fresh readers catch accidental plagiarism automated tools miss.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Judgement: tools assist but human review remains essential.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Record citations immediately and mark direct quotes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "This preserves the link between borrowed ideas and their sources.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Run a plagiarism check and review flagged passages.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Verify bibliography matches in-text citations both ways.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Have fresh eyes or read aloud to catch borrowed phrasing.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Citation managers keep references organised and formats consistent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Fresh readers catch accidental plagiarism automated tools miss.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: tools assist but human review remains essential.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Notes preserve attribution. (b) Check, verify, review. (c) Tools help; human checks essential.",
-            commonErrors: ["Treating prevention as a single final step rather than a process."],
+            finalAnswer:
+              "(a) Notes preserve attribution. (b) Check, verify, review. (c) Tools help; human checks essential.",
+            commonErrors: [
+              "Treating prevention as a single final step rather than a process.",
+            ],
           },
         },
       ],

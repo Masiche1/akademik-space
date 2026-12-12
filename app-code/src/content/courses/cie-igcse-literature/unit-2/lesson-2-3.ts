@@ -320,9 +320,7 @@ export const lesson23: Lesson = {
             ],
             finalAnswer:
               "(b) A character speaking their thoughts aloud while alone on stage.",
-            commonErrors: [
-              "Confusing soliloquy with dialogue or aside.",
-            ],
+            commonErrors: ["Confusing soliloquy with dialogue or aside."],
           },
         },
         {
@@ -404,9 +402,7 @@ export const lesson23: Lesson = {
             ],
             finalAnswer:
               "(b) Cannot be fully trusted, giving a biased or distorted account.",
-            commonErrors: [
-              "Assuming the narrator always tells the truth.",
-            ],
+            commonErrors: ["Assuming the narrator always tells the truth."],
           },
         },
         {
@@ -444,8 +440,7 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(b) Mirror or contrast with mood and theme.",
+            finalAnswer: "(b) Mirror or contrast with mood and theme.",
             commonErrors: [
               "Describing setting without linking it to mood or meaning.",
             ],
@@ -564,7 +559,8 @@ export const lesson23: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "How many elements make up the drama-analysis focus: dialogue, stage directions, dramatic irony and performance?",
+              prompt:
+                "How many elements make up the drama-analysis focus: dialogue, stage directions, dramatic irony and performance?",
               marks: 1,
             },
             {
@@ -637,9 +633,7 @@ export const lesson23: Lesson = {
               },
             ],
             finalAnswer: "4",
-            commonErrors: [
-              "Omitting structure or narrator when counting.",
-            ],
+            commonErrors: ["Omitting structure or narrator when counting."],
           },
         },
         {

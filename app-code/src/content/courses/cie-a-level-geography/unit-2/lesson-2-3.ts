@@ -235,7 +235,10 @@ export const lesson523: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Rural population decline alone" },
-              { id: "b", text: "The proportion of a country's population living in urban areas" },
+              {
+                id: "b",
+                text: "The proportion of a country's population living in urban areas",
+              },
               { id: "c", text: "The number of skyscrapers" },
               { id: "d", text: "The total number of cities only" },
             ],
@@ -243,9 +246,20 @@ export const lesson523: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Urbanisation", statement: "Increase in the urban share of population." },
+              {
+                kind: "definition",
+                name: "Urbanisation",
+                statement: "Increase in the urban share of population.",
+              },
             ],
-            steps: [{ reasoning: "Urbanisation concerns the proportion, not just total urban numbers.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Urbanisation concerns the proportion, not just total urban numbers.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Urban share of population.",
           },
         },
@@ -257,14 +271,34 @@ export const lesson523: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Urban service strain", statement: "Population growth can outpace housing, water, transport and sanitation provision." },
+              {
+                kind: "principle",
+                name: "Urban service strain",
+                statement:
+                  "Population growth can outpace housing, water, transport and sanitation provision.",
+              },
             ],
             steps: [
-              { reasoning: "Housing supply may not keep pace with demand.", marks: 1, markCode: "M" },
-              { reasoning: "Transport, water and sanitation systems become overloaded.", marks: 1, markCode: "M" },
-              { reasoning: "Informal settlements and overcrowding often result.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Housing supply may not keep pace with demand.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Transport, water and sanitation systems become overloaded.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Informal settlements and overcrowding often result.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Rapid growth can exceed service capacity, producing housing and infrastructure shortages.",
+            finalAnswer:
+              "Rapid growth can exceed service capacity, producing housing and infrastructure shortages.",
             commonErrors: ["Listing problems without linking to growth."],
           },
         },
@@ -277,7 +311,10 @@ export const lesson523: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Construction of city centres" },
-              { id: "b", text: "Movement of people from urban areas to rural or smaller towns" },
+              {
+                id: "b",
+                text: "Movement of people from urban areas to rural or smaller towns",
+              },
               { id: "c", text: "Migration into informal settlements" },
               { id: "d", text: "Rapid growth of megacities" },
             ],
@@ -285,9 +322,20 @@ export const lesson523: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Counterurbanisation", statement: "Net movement away from large urban centres." },
+              {
+                kind: "definition",
+                name: "Counterurbanisation",
+                statement: "Net movement away from large urban centres.",
+              },
             ],
-            steps: [{ reasoning: "Counterurbanisation reverses the usual rural-to-urban movement.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Counterurbanisation reverses the usual rural-to-urban movement.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Movement away from large cities.",
           },
         },
@@ -299,15 +347,41 @@ export const lesson523: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Urbanisation patterns", statement: "Developed cities mature slowly while developing cities often grow rapidly." },
+              {
+                kind: "comparison",
+                name: "Urbanisation patterns",
+                statement:
+                  "Developed cities mature slowly while developing cities often grow rapidly.",
+              },
             ],
             steps: [
-              { reasoning: "Developed countries show slow growth, suburbanisation and counterurbanisation.", marks: 1, markCode: "M" },
-              { reasoning: "Developing countries often experience rapid growth, megacities and informal settlements.", marks: 1, markCode: "M" },
-              { reasoning: "Infrastructure and planning capacity differ between contexts.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion compares rates, drivers and outcomes.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Developed countries show slow growth, suburbanisation and counterurbanisation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Developing countries often experience rapid growth, megacities and informal settlements.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Infrastructure and planning capacity differ between contexts.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion compares rates, drivers and outcomes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Developed urbanisation is slower and more decentralised; developing urbanisation is often faster and more concentrated.",
+            finalAnswer:
+              "Developed urbanisation is slower and more decentralised; developing urbanisation is often faster and more concentrated.",
             commonErrors: ["Assuming all cities follow the same pattern."],
           },
         },
@@ -322,15 +396,30 @@ export const lesson523: Lesson = {
               { id: "a", text: "A protected green space" },
               { id: "b", text: "A government office district" },
               { id: "c", text: "A planned suburb with services" },
-              { id: "d", text: "Unplanned housing developed without official permission" },
+              {
+                id: "d",
+                text: "Unplanned housing developed without official permission",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Informal settlement", statement: "Unplanned housing often lacking services and legal status." },
+              {
+                kind: "definition",
+                name: "Informal settlement",
+                statement:
+                  "Unplanned housing often lacking services and legal status.",
+              },
             ],
-            steps: [{ reasoning: "Informal settlements develop outside formal planning controls.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Informal settlements develop outside formal planning controls.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Unplanned housing without official approval.",
           },
         },
@@ -348,11 +437,26 @@ export const lesson523: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Urbanisation percentage", statement: "Urban percentage = urban population / total population x 100." },
+              {
+                kind: "skill",
+                name: "Urbanisation percentage",
+                statement:
+                  "Urban percentage = urban population / total population x 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "18000000 + 7000000 = 25000000 people.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "18000000 / 25000000 x 100 = 72%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "18000000 + 7000000 = 25000000 people.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "18000000 / 25000000 x 100 = 72%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 25000000; b) 72%",
             commonErrors: ["Dividing urban population by rural population."],
@@ -366,16 +470,46 @@ export const lesson523: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Urban management", statement: "Transport, land-use and environmental policies can reduce urban pressures." },
+              {
+                kind: "skill",
+                name: "Urban management",
+                statement:
+                  "Transport, land-use and environmental policies can reduce urban pressures.",
+              },
             ],
             steps: [
-              { reasoning: "Public transport investment can reduce car dependency.", marks: 1, markCode: "M" },
-              { reasoning: "Congestion charging and low-emission zones reduce traffic pollution.", marks: 1, markCode: "M" },
-              { reasoning: "Planning and green space improve liveability.", marks: 1, markCode: "M" },
-              { reasoning: "Costs and political feasibility affect implementation.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion supports an integrated strategy.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Public transport investment can reduce car dependency.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Congestion charging and low-emission zones reduce traffic pollution.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Planning and green space improve liveability.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Costs and political feasibility affect implementation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion supports an integrated strategy.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Integrated transport, land-use and environmental policies are most effective but require funding and enforcement.",
+            finalAnswer:
+              "Integrated transport, land-use and environmental policies are most effective but require funding and enforcement.",
             commonErrors: ["Recommending one measure without evaluation."],
           },
         },
@@ -390,15 +524,29 @@ export const lesson523: Lesson = {
               { id: "a", text: "A city has no suburbs" },
               { id: "b", text: "Rural areas grow fastest" },
               { id: "c", text: "Several cities are equal in size" },
-              { id: "d", text: "One city dominates a country's population and economy" },
+              {
+                id: "d",
+                text: "One city dominates a country's population and economy",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Urban primacy", statement: "Dominance of one city over others." },
+              {
+                kind: "definition",
+                name: "Urban primacy",
+                statement: "Dominance of one city over others.",
+              },
             ],
-            steps: [{ reasoning: "Urban primacy means one city is disproportionately important.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Urban primacy means one city is disproportionately important.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "One city dominates.",
           },
         },
@@ -413,10 +561,19 @@ export const lesson523: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Population density", statement: "Density = population / area." },
+              {
+                kind: "skill",
+                name: "Population density",
+                statement: "Density = population / area.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "2000000 / 400 = 5000 people per km2.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "2000000 / 400 = 5000 people per km2.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "5000 people/km2",
             commonErrors: ["Dividing area by population."],
@@ -433,15 +590,30 @@ export const lesson523: Lesson = {
               { id: "a", text: "Automatic reductions in traffic" },
               { id: "b", text: "No change in land values" },
               { id: "c", text: "Guaranteed housing affordability" },
-              { id: "d", text: "Rising property prices and displacement of lower-income residents" },
+              {
+                id: "d",
+                text: "Rising property prices and displacement of lower-income residents",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Gentrification", statement: "Wealthy in-migration can raise prices and displace poorer residents." },
+              {
+                kind: "principle",
+                name: "Gentrification",
+                statement:
+                  "Wealthy in-migration can raise prices and displace poorer residents.",
+              },
             ],
-            steps: [{ reasoning: "New investment and demand can increase housing costs.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "New investment and demand can increase housing costs.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Rising prices and possible displacement.",
           },
         },
@@ -459,11 +631,25 @@ export const lesson523: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Population growth", statement: "Growth = population x percentage rate." },
+              {
+                kind: "skill",
+                name: "Population growth",
+                statement: "Growth = population x percentage rate.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "1200000 x 0.02 = 24000 people.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "1200000 + 24000 = 1224000 people.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "1200000 x 0.02 = 24000 people.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "1200000 + 24000 = 1224000 people.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 24000; b) 1224000",
             commonErrors: ["Adding 2 people rather than 2%."],
@@ -477,14 +663,34 @@ export const lesson523: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Urban sprawl", statement: "Uncontrolled outward growth consumes land and increases travel." },
+              {
+                kind: "principle",
+                name: "Urban sprawl",
+                statement:
+                  "Uncontrolled outward growth consumes land and increases travel.",
+              },
             ],
             steps: [
-              { reasoning: "Greenfield and farmland are converted to housing and roads.", marks: 1, markCode: "M" },
-              { reasoning: "Longer journeys increase traffic emissions.", marks: 1, markCode: "M" },
-              { reasoning: "Loss of habitats and open space reduces environmental quality.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Greenfield and farmland are converted to housing and roads.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Longer journeys increase traffic emissions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Loss of habitats and open space reduces environmental quality.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Sprawl destroys open land and increases car dependence, pollution and habitat loss.",
+            finalAnswer:
+              "Sprawl destroys open land and increases car dependence, pollution and habitat loss.",
             commonErrors: ["Treating sprawl as automatically beneficial."],
           },
         },

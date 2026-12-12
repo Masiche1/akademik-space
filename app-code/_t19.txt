@@ -1,0 +1,332 @@
+# Topic 19: Expected Value and Variance of Random Variables
+
+## Set 1: Foundation
+
+1. A discrete random variable \(X\) has the following probability distribution:
+
+   | \(x\) | 1 | 2 | 3 | 4 |
+   |---|---:|---:|---:|---:|
+   | \(P(X=x)\) | 0.1 | 0.2 | 0.4 | 0.3 |
+
+   Calculate \(E(X)\).
+
+2. Using the distribution in Question 1, calculate \(E(X^2)\).
+
+3. Using the distribution in Question 1, calculate \(\operatorname{Var}(X)\).
+
+4. A random variable \(X\) takes values \(0,1,2,3\) with probabilities \(0.2,0.3,0.3,0.2\), respectively. Find the expected value and variance of \(X\).
+
+5. A fair six-sided die is rolled once. Let \(X\) represent the number obtained. Find \(E(X)\) and \(\operatorname{Var}(X)\).
+
+6. A coin is tossed three times. Let \(X\) represent the number of heads obtained. Find the probability distribution of \(X\), its expected value and its variance.
+
+7. A random variable \(X\) follows a binomial distribution \(X\sim B(20,0.3)\). Find its expected value and variance.
+
+8. A random variable \(X\) follows a Poisson distribution with parameter \(\lambda=5\). Find its expected value and variance.
+
+9. A random variable \(X\) follows a normal distribution \(X\sim N(40,7^2)\). State its expected value and variance.
+
+10. A random variable \(X\) has \(E(X)=12\) and \(\operatorname{Var}(X)=9\). Find \(E(3X+5)\) and \(\operatorname{Var}(3X+5)\).
+
+## Set 2: Intermediate
+
+11. A random variable \(X\) has the following probability distribution:
+
+   | \(x\) | 0 | 1 | 2 | 3 | 4 |
+   |---|---:|---:|---:|---:|---:|
+   | \(P(X=x)\) | 0.15 | 0.20 | 0.30 | 0.25 | 0.10 |
+
+   Calculate \(E(X)\), \(E(X^2)\) and \(\operatorname{Var}(X)\).
+
+12. A random variable \(X\) has probability distribution
+
+   \[
+   P(X=x)=kx,\qquad x=1,2,3,4.
+   \]
+
+   Find \(k\), and hence calculate \(E(X)\).
+
+13. A random variable \(X\) takes values \(1,2,3\) with probabilities \(k,2k,3k\), respectively. Determine \(k\), the expected value and the variance.
+
+14. A random variable \(X\) has \(E(X)=8\) and \(\operatorname{Var}(X)=16\). Find:
+
+   a. \(E(2X-3)\)
+
+   b. \(\operatorname{Var}(2X-3)\)
+
+   c. \(E((2X-3)^2)\)
+
+15. The number of customers arriving at a shop in one hour follows a Poisson distribution with mean \(6\). Find the expected value and variance of the number of customers arriving in three independent hours.
+
+16. A random variable \(X\) follows \(X\sim B(50,0.4)\). Let \(Y=3X+2\). Find \(E(Y)\) and \(\operatorname{Var}(Y)\).
+
+17. A fair die is rolled twice. Let \(X\) be the sum of the two outcomes. Determine \(E(X)\) and \(\operatorname{Var}(X)\).
+
+18. A game involves rolling a fair die. A player wins Ksh 100 if a 6 is obtained, loses Ksh 20 if a 1 is obtained, and receives nothing otherwise. Find the expected monetary gain per game.
+
+19. A random variable \(X\) has mean \(15\) and variance \(25\). A new variable is defined by
+
+   \[
+   Y=\frac{X-15}{5}.
+   \]
+
+   Find \(E(Y)\) and \(\operatorname{Var}(Y)\).
+
+20. Two independent random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=5,\quad E(Y)=8,
+   \]
+
+   \[
+   \operatorname{Var}(X)=4,\quad \operatorname{Var}(Y)=9.
+   \]
+
+   Find \(E(2X+3Y)\) and \(\operatorname{Var}(2X+3Y)\).
+
+## Set 3: Upper Intermediate
+
+21. A random variable \(X\) has the probability distribution
+
+   | \(x\) | -2 | -1 | 0 | 1 | 2 |
+   |---|---:|---:|---:|---:|---:|
+   | \(P(X=x)\) | 0.1 | 0.2 | 0.4 | 0.2 | 0.1 |
+
+   Calculate \(E(X)\) and \(\operatorname{Var}(X)\).
+
+22. A random variable \(X\) has probability density function
+
+   \[
+   f(x)=kx,\qquad 0<x<2.
+   \]
+
+   Find \(k\), \(E(X)\) and \(\operatorname{Var}(X)\).
+
+23. A continuous random variable \(X\) has probability density function
+
+   \[
+   f(x)=k(1-x),\qquad 0<x<1.
+   \]
+
+   Determine \(k\), the expected value and the variance.
+
+24. A random variable \(X\) has probability density function
+
+   \[
+   f(x)=3x^2,\qquad 0<x<1.
+   \]
+
+   Calculate \(E(X)\), \(E(X^2)\) and \(\operatorname{Var}(X)\).
+
+25. A random variable \(X\) has \(E(X)=10\), \(\operatorname{Var}(X)=16\), and \(Y=4-2X\). Find \(E(Y)\), \(\operatorname{Var}(Y)\) and \(E(Y^2)\).
+
+26. Two independent random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=4,\quad E(Y)=7,
+   \]
+
+   \[
+   \operatorname{Var}(X)=9,\quad \operatorname{Var}(Y)=16.
+   \]
+
+   Find the expected value and variance of \(3X-2Y\).
+
+27. A shop sells two products independently. The daily sales revenue from product A has mean Ksh 4,000 and standard deviation Ksh 500. Product B has mean Ksh 6,000 and standard deviation Ksh 800. Find the expected total revenue and its standard deviation.
+
+28. A random variable \(X\) follows a binomial distribution \(B(n,p)\). Given that \(E(X)=12\) and \(\operatorname{Var}(X)=7.2\), determine \(n\) and \(p\).
+
+29. A random variable \(X\) follows a Poisson distribution. Given that
+
+   \[
+   E(X^2)=30,\qquad \operatorname{Var}(X)=6,
+   \]
+
+   determine the parameter \(\lambda\).
+
+30. A random variable \(X\) has mean \(20\) and variance \(25\). Another random variable is defined by
+
+   \[
+   Y=aX+b.
+   \]
+
+   Given that \(E(Y)=50\) and \(\operatorname{Var}(Y)=100\), determine the possible values of \(a\) and \(b\).
+
+## Set 4: Advanced IB Applications
+
+31. A random variable \(X\) has probability distribution
+
+   \[
+   P(X=x)=k(x+1),\qquad x=0,1,2,3,4.
+   \]
+
+   Find \(k\), \(E(X)\) and \(\operatorname{Var}(X)\).
+
+32. A continuous random variable \(X\) has probability density function
+
+   \[
+   f(x)=kx^2,\qquad 0<x<3.
+   \]
+
+   Determine \(k\), the mean and the variance.
+
+33. The probability density function of \(X\) is
+
+   \[
+   f(x)=k(4-x^2),\qquad 0<x<2.
+   \]
+
+   Find \(k\), \(E(X)\) and \(\operatorname{Var}(X)\).
+
+34. Two independent random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=10,\quad E(Y)=15,
+   \]
+
+   \[
+   \operatorname{Var}(X)=4,\quad \operatorname{Var}(Y)=9.
+   \]
+
+   Find the mean and variance of
+
+   \[
+   Z=5X-2Y+7.
+   \]
+
+35. Two random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=6,\quad E(Y)=8,
+   \]
+
+   \[
+   \operatorname{Var}(X)=16,\quad \operatorname{Var}(Y)=25,
+   \]
+
+   and \(\operatorname{Cov}(X,Y)=10\).
+
+   Calculate \(\operatorname{Var}(3X-2Y)\).
+
+36. Two random variables \(X\) and \(Y\) have standard deviations \(4\) and \(6\), respectively, and correlation coefficient \(0.5\). Calculate the variance of \(2X+3Y\).
+
+37. A company manufactures products whose weights have mean \(500\text{ g}\) and standard deviation \(12\text{ g}\). A random sample of 25 independent products is selected. Let \(S\) represent the total weight. Find \(E(S)\) and \(\operatorname{Var}(S)\).
+
+38. A machine produces 100 independent components. Each component has a probability of \(0.03\) of being defective. Let \(X\) represent the number of defective components. Find \(E(X)\), \(\operatorname{Var}(X)\) and the standard deviation of \(X\).
+
+39. A game has the following possible monetary outcomes:
+
+   | Gain (Ksh) | -100 | 0 | 200 | 500 |
+   |---|---:|---:|---:|---:|
+   | Probability | 0.2 | 0.3 | 0.4 | 0.1 |
+
+   Calculate the expected gain and variance of the gain.
+
+40. A random variable \(X\) has mean \(12\) and variance \(9\). A transformation is defined by
+
+   \[
+   Y=2X^2-3X.
+   \]
+
+   Explain why the given information is insufficient to determine \(E(Y)\), and identify the additional moment information required.
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\) has probability density function
+
+   \[
+   f(x)=kx(2-x),\qquad 0<x<2.
+   \]
+
+   Find \(k\), \(E(X)\), \(E(X^2)\) and \(\operatorname{Var}(X)\).
+
+42. A continuous random variable \(X\) has probability density function
+
+   \[
+   f(x)=ke^{-2x},\qquad x>0.
+   \]
+
+   Determine \(k\), \(E(X)\) and \(\operatorname{Var}(X)\).
+
+43. Two random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=5,\quad E(Y)=10,
+   \]
+
+   \[
+   \operatorname{Var}(X)=16,\quad \operatorname{Var}(Y)=25,
+   \]
+
+   and \(\operatorname{Cov}(X,Y)=-8\).
+
+   Find the mean and variance of
+
+   \[
+   Z=4X+3Y-12.
+   \]
+
+44. Two independent random variables \(X\) and \(Y\) have
+
+   \[
+   X\sim B(40,0.3),\qquad Y\sim B(60,0.2).
+   \]
+
+   Find the expected value and variance of \(X+Y\), and determine the standard deviation.
+
+45. A random variable \(X\) follows a Poisson distribution with parameter \(\lambda\). Given that
+
+   \[
+   E(X^2)=42,
+   \]
+
+   determine \(\lambda\) and \(\operatorname{Var}(X)\).
+
+46. A company operates two independent machines. The daily production of machine A has mean 500 units and variance 64. Machine B has mean 700 units and variance 100. The company sells each unit for Ksh 50. Calculate the expected daily revenue and the standard deviation of daily revenue.
+
+47. A random variable \(X\) has mean \(\mu\) and variance \(\sigma^2\). A transformed variable is defined by
+
+   \[
+   Y=3X+4.
+   \]
+
+   Given that \(E(Y)=25\) and \(\operatorname{Var}(Y)=81\), determine \(\mu\) and \(\sigma\).
+
+48. Two random variables \(X\) and \(Y\) have equal variances, with
+
+   \[
+   \operatorname{Var}(X)=\operatorname{Var}(Y)=16.
+   \]
+
+   Their correlation coefficient is \(0.25\). Determine the variance of \(X+Y\), and compare it with the variance of \(X-Y\).
+
+49. A random variable \(X\) has probability distribution
+
+   \[
+   P(X=x)=k(2x+1),\qquad x=0,1,2,3.
+   \]
+
+   Find \(k\), the expected value and the variance. Hence, determine the expected value and variance of \(Y=5-3X\).
+
+50. A company has two independent investment projects, A and B. The annual returns, in thousands of shillings, are represented by random variables \(X\) and \(Y\), where
+
+   \[
+   E(X)=80,\quad E(Y)=120,
+   \]
+
+   \[
+   \operatorname{Var}(X)=400,\quad \operatorname{Var}(Y)=900.
+   \]
+
+   The company invests \(60\%\) of its capital in project A and \(40\%\) in project B. The total return is
+
+   \[
+   R=0.6X+0.4Y.
+   \]
+
+   Calculate the expected total return, its variance and its standard deviation.
+
+### user
+Next
+
+### assistant

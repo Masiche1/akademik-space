@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Writing Skills",
   description:
     "Formal and transactional writing, persuasive techniques, narrative writing, revising and proofreading.",
-  lessons: [lesson121, lesson122, lesson123, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson121,
+    lesson122,
+    lesson123,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

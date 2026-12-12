@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson12: Lesson = {
   id: "cipum-u1-lesson-1-2",
@@ -34,10 +35,38 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "Domain and range",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Domain restrictions",
+                  columns: ["Feature", "Restriction", "Example"],
+                  rows: [
+                    ["Denominator", "$\\neq 0$", "$\\frac{1}{x-1}$: $x\\neq1$"],
+                    ["Square root", "$\\ge 0$", "$\\sqrt{x}$: $x\\ge0$"],
+                    ["Logarithm", "$> 0$", "$\\ln x$: $x>0$"],
+                  ],
+                },
+              ],
+            },
             body: "Domain restrictions come from: denominators (can't be zero), square roots (can't be negative), and logarithms (argument must be positive). Range requires analysing the function's behaviour — complete the square for quadratics, consider asymptotes for rational functions.",
           },
           {
             heading: "Composition and inverse",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Composition machine",
+                  columns: ["Step", "Operation", "Result"],
+                  rows: [
+                    ["Input", "$x$", ""],
+                    ["Apply $g$", "$g(x)$", ""],
+                    ["Apply $f$", "$f(g(x))$", "$(f\\circ g)(x)$"],
+                  ],
+                },
+              ],
+            },
             body: "Composite: $(f \\circ g)(x) = f(g(x))$ — apply g first. Inverse exists only for one-to-one functions; to find it, write $y = f(x)$ and rearrange for $x$ in terms of $y$. Domain of inverse = range of original.",
           },
         ],
@@ -52,9 +81,94 @@ export const lesson12: Lesson = {
           problem: "Find the domain of $f(x) = \\frac{1}{\\sqrt{x-2}}$.",
           solution:
             "Need $x - 2 > 0$ (square root positive) and $\\sqrt{x-2} \\neq 0$. So $x > 2$.",
+          figure: graphFigure({
+            x: [0, 8],
+            y: [-2, 4],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [2, 0],
+                  [3, 1],
+                  [6, 0.5],
+                ],
+                label: "$y=\\frac{1}{\\sqrt{x-2}}$",
+              },
+            ],
+            points: [{ at: [2, 0], label: "excluded: $x=2$" }],
+            caption: "Domain starts just right of $x=2$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u1-fn-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "State the domain of $f(x)=\\sqrt{5-x}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Domain check",
+                columns: ["Requirement", "Inequality", "Domain"],
+                rows: [["Radicand $\\ge 0$", "$5-x\\ge0$", "$x\\le5$"]],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "concept",
+                name: "Domain",
+                statement: "Square root needs non-negative argument.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$5-x\\ge0 \\Rightarrow x\\le5$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $x\\le5$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$x\\le5$",
+          },
+        },
+        {
+          id: "cipum-u1-fn-q18",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Given $f(x)=2x+1$ and $g(x)=x^2$, find $(f \\circ g)(x)$ and state whether $f$ is one-to-one.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Composite",
+                statement: "$(f\\circ g)(x)=f(g(x))$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$(f\\circ g)(x)=2x^2+1$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$f$ is a linear function with non-zero gradient → one-to-one → inverse exists.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $2x^2+1$; yes.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$2x^2+1$; one-to-one",
+          },
+        },
         {
           id: "cipum-u1-fn-q1",
           difficulty: "foundation",
@@ -362,7 +476,11 @@ export const lesson12: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$(f \\circ g)(x) = x^2 + 4x + 3$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$(f \\circ g)(x) = x^2 + 4x + 3$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$x^2 + 4x + 3$",
           },
@@ -519,7 +637,8 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$x(y - 3) = -1 - 2y \\Rightarrow x = \\frac{2y+1}{3-y}$.",
+                reasoning:
+                  "$x(y - 3) = -1 - 2y \\Rightarrow x = \\frac{2y+1}{3-y}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -530,7 +649,8 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$f^{-1}(x) = \\frac{2x+1}{3-x}$, domain $x \\neq 3$.",
+                reasoning:
+                  "$f^{-1}(x) = \\frac{2x+1}{3-x}$, domain $x \\neq 3$.",
                 marks: 1,
                 markCode: "A",
               },

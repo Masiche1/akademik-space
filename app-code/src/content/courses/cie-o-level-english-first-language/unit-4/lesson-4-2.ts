@@ -10,7 +10,10 @@ export const lesson142: Lesson = {
     { term: "Media text", definition: "Text designed for mass audience." },
     { term: "Headline", definition: "Title designed to attract attention." },
     { term: "Bias", definition: "One-sided perspective." },
-    { term: "Sensationalism", definition: "Emphasis on exciting/scandalous aspects." },
+    {
+      term: "Sensationalism",
+      definition: "Emphasis on exciting/scandalous aspects.",
+    },
     { term: "Clickbait", definition: "Misleading title to generate clicks." },
     { term: "Target audience", definition: "Intended readership/viewership." },
   ],
@@ -35,11 +38,15 @@ export const lesson142: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Media analysis", statement: "Audience+techniques+bias+credibility=analysis." },
+          {
+            name: "Media analysis",
+            statement: "Audience+techniques+bias+credibility=analysis.",
+          },
         ],
         workedExample: {
           problem: "Headline says 'SHOCKING new study reveals...' — effect?",
-          solution: "Sensationalism — 'SHOCKING' attracts attention; may exaggerate findings. Check actual content.",
+          solution:
+            "Sensationalism — 'SHOCKING' attracts attention; may exaggerate findings. Check actual content.",
         },
       },
       questions: [
@@ -60,10 +67,20 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sensationalism", statement: "Emphasis on exciting/scandalous aspects for attention." },
+              {
+                kind: "definition",
+                name: "Sensationalism",
+                statement:
+                  "Emphasis on exciting/scandalous aspects for attention.",
+              },
             ],
             steps: [
-              { reasoning: "Sensationalism = exciting emphasis.", working: "exciting", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Sensationalism = exciting emphasis.",
+                working: "exciting",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Emphasis on exciting aspects",
             commonErrors: ["Choosing (b) — that's accuracy."],
@@ -77,10 +94,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Clickbait", statement: "Misleading title designed to generate clicks." },
+              {
+                kind: "definition",
+                name: "Clickbait",
+                statement: "Misleading title designed to generate clicks.",
+              },
             ],
             steps: [
-              { reasoning: "Misleading for clicks.", working: "misleading", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Misleading for clicks.",
+                working: "misleading",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Misleading title designed to generate clicks.",
@@ -95,12 +121,32 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media bias", statement: "Word choice, selection, omission, images, placement." },
+              {
+                kind: "skill",
+                name: "Media bias",
+                statement:
+                  "Word choice, selection, omission, images, placement.",
+              },
             ],
             steps: [
-              { reasoning: "Word choice reveals attitude.", working: "word choice", marks: 1, markCode: "AO2" },
-              { reasoning: "Story selection/omission shows priorities.", working: "selection", marks: 1, markCode: "AO2" },
-              { reasoning: "Images and placement influence perception.", working: "images", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Word choice reveals attitude.",
+                working: "word choice",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Story selection/omission shows priorities.",
+                working: "selection",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Images and placement influence perception.",
+                working: "images",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Word choice+selection+omission+images+placement.",
@@ -121,28 +167,92 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media", statement: "Sensationalism, clickbait, bias, advertising." },
+              {
+                kind: "skill",
+                name: "Media",
+                statement: "Sensationalism, clickbait, bias, advertising.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Exciting/scandalous emphasis.", working: "sensationalism", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Misleading title for clicks.", working: "clickbait", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Exciting/scandalous emphasis.",
+                working: "sensationalism",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Misleading title for clicks.",
+                working: "clickbait",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Word choice, selection, omission, images.", working: "bias", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Word choice, selection, omission, images.",
+                working: "bias",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Celebrity, emotion, bandwagon, fear, aspiration.", working: "techniques", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Celebrity, emotion, bandwagon, fear, aspiration.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) exciting emphasis (b) misleading clicks (c) word choice+selection+images (d) celebrity/emotion/fear",
+            finalAnswer:
+              "(a) exciting emphasis (b) misleading clicks (c) word choice+selection+images (d) celebrity/emotion/fear",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Techniques listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Techniques listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing advertising techniques."],
@@ -159,18 +269,31 @@ export const lesson142: Lesson = {
               { id: "a", text: "It has no facts" },
               { id: "b", text: "It's fiction" },
               { id: "c", text: "It's always wrong" },
-              { id: "d", text: "Selection, word choice and placement shape it" },
+              {
+                id: "d",
+                text: "Selection, word choice and placement shape it",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "News bias", statement: "Selection/word choice/placement shape perception." },
+              {
+                kind: "convention",
+                name: "News bias",
+                statement: "Selection/word choice/placement shape perception.",
+              },
             ],
             steps: [
-              { reasoning: "Choices shape news.", working: "choices", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Choices shape news.",
+                working: "choices",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** Selection, word choice and placement shape it",
+            finalAnswer:
+              "**(d)** Selection, word choice and placement shape it",
             commonErrors: ["Accepting news as neutral."],
           },
         },
@@ -182,13 +305,23 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Headline", statement: "Designed to attract — may exaggerate vs content." },
+              {
+                kind: "convention",
+                name: "Headline",
+                statement: "Designed to attract — may exaggerate vs content.",
+              },
             ],
             steps: [
-              { reasoning: "Headline attracts attention.", working: "attract", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Headline attracts attention.",
+                working: "attract",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Headline is designed to attract — may differ from content.",
+            finalAnswer:
+              "Headline is designed to attract — may differ from content.",
             commonErrors: ["Headline as neutral summary."],
           },
         },
@@ -209,10 +342,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Celebrity endorsement", statement: "Uses fame to persuade." },
+              {
+                kind: "convention",
+                name: "Celebrity endorsement",
+                statement: "Uses fame to persuade.",
+              },
             ],
             steps: [
-              { reasoning: "Fame persuades.", working: "fame", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Fame persuades.",
+                working: "fame",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** A persuasion technique using fame",
             commonErrors: ["Treating as neutral."],
@@ -226,10 +368,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Target audience", statement: "Determines technique, tone, imagery." },
+              {
+                kind: "convention",
+                name: "Target audience",
+                statement: "Determines technique, tone, imagery.",
+              },
             ],
             steps: [
-              { reasoning: "Audience determines approach.", working: "approach", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Audience determines approach.",
+                working: "approach",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Determines techniques, tone and imagery used.",
@@ -244,12 +395,31 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Images", statement: "Emotion, framing, selection shape perception." },
+              {
+                kind: "skill",
+                name: "Images",
+                statement: "Emotion, framing, selection shape perception.",
+              },
             ],
             steps: [
-              { reasoning: "Images trigger emotion.", working: "emotion", marks: 1, markCode: "AO2" },
-              { reasoning: "Framing/selection bias perception.", working: "framing", marks: 1, markCode: "AO2" },
-              { reasoning: "Reinforces or contradicts text.", working: "reinforces", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Images trigger emotion.",
+                working: "emotion",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Framing/selection bias perception.",
+                working: "framing",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Reinforces or contradicts text.",
+                working: "reinforces",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Emotion+framing+reinforcement=images shape message.",
@@ -273,10 +443,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Bandwagon", statement: "Appeal to belonging/crowd." },
+              {
+                kind: "convention",
+                name: "Bandwagon",
+                statement: "Appeal to belonging/crowd.",
+              },
             ],
             steps: [
-              { reasoning: "Bandwagon = belonging.", working: "belonging", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Bandwagon = belonging.",
+                working: "belonging",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Desire to belong or follow the crowd",
             commonErrors: ["Confusing with fear appeal."],
@@ -290,13 +469,23 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Algorithms", statement: "Select content — often sensational/engaging." },
+              {
+                kind: "convention",
+                name: "Algorithms",
+                statement: "Select content — often sensational/engaging.",
+              },
             ],
             steps: [
-              { reasoning: "Algorithms filter content.", working: "filter", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Algorithms filter content.",
+                working: "filter",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Filter/select content — often favouring engagement/sensationalism.",
+            finalAnswer:
+              "Filter/select content — often favouring engagement/sensationalism.",
             commonErrors: ["Algorithm as neutral."],
           },
         },
@@ -317,10 +506,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Fear appeal", statement: "Uses fear to persuade." },
+              {
+                kind: "convention",
+                name: "Fear appeal",
+                statement: "Uses fear to persuade.",
+              },
             ],
             steps: [
-              { reasoning: "Fear persuades.", working: "fear", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Fear persuades.",
+                working: "fear",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Scare the audience into buying",
             commonErrors: ["Fear appeal as information."],
@@ -334,12 +532,31 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "News bias", statement: "Word choice, selection, omission, placement." },
+              {
+                kind: "skill",
+                name: "News bias",
+                statement: "Word choice, selection, omission, placement.",
+              },
             ],
             steps: [
-              { reasoning: "Word choice reveals attitude.", working: "word choice", marks: 1, markCode: "AO2" },
-              { reasoning: "Omission hides counter-views.", working: "omission", marks: 1, markCode: "AO2" },
-              { reasoning: "Placement/framing shapes importance.", working: "placement", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Word choice reveals attitude.",
+                working: "word choice",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Omission hides counter-views.",
+                working: "omission",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Placement/framing shapes importance.",
+                working: "placement",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Word choice+omission+placement=bias.",
@@ -363,10 +580,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Placement", statement: "Placement signals importance." },
+              {
+                kind: "convention",
+                name: "Placement",
+                statement: "Placement signals importance.",
+              },
             ],
             steps: [
-              { reasoning: "Placement = importance.", working: "importance", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Placement = importance.",
+                working: "importance",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Perceived importance",
             commonErrors: ["Placement as random."],
@@ -380,10 +606,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Credibility", statement: "Determines reliability of information." },
+              {
+                kind: "skill",
+                name: "Credibility",
+                statement: "Determines reliability of information.",
+              },
             ],
             steps: [
-              { reasoning: "Credibility = reliability.", working: "reliability", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Credibility = reliability.",
+                working: "reliability",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Determines whether information can be trusted.",
@@ -404,28 +639,92 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media", statement: "Sensationalism, clickbait, bias, advertising." },
+              {
+                kind: "skill",
+                name: "Media",
+                statement: "Sensationalism, clickbait, bias, advertising.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Exciting/scandalous emphasis.", working: "sensationalism", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Misleading title for clicks.", working: "clickbait", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Exciting/scandalous emphasis.",
+                working: "sensationalism",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Misleading title for clicks.",
+                working: "clickbait",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Word choice, selection, omission, images.", working: "bias", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Word choice, selection, omission, images.",
+                working: "bias",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Celebrity, emotion, bandwagon, fear, aspiration.", working: "techniques", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Celebrity, emotion, bandwagon, fear, aspiration.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) exciting emphasis (b) misleading clicks (c) word choice+selection+images (d) celebrity/emotion/fear",
+            finalAnswer:
+              "(a) exciting emphasis (b) misleading clicks (c) word choice+selection+images (d) celebrity/emotion/fear",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Techniques listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Techniques listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing advertising techniques."],
@@ -453,11 +752,17 @@ export const lesson142: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Media literacy", statement: "Credibility+fact/opinion+critical questions=evaluation." },
+          {
+            name: "Media literacy",
+            statement:
+              "Credibility+fact/opinion+critical questions=evaluation.",
+          },
         ],
         workedExample: {
-          problem: "Social media post claims 'scientists say...' with no source.",
-          solution: "Low credibility — no source, vague attribution. Verify with actual scientific sources.",
+          problem:
+            "Social media post claims 'scientists say...' with no source.",
+          solution:
+            "Low credibility — no source, vague attribution. Verify with actual scientific sources.",
         },
       },
       questions: [
@@ -478,10 +783,20 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Credibility", statement: "Qualified author, verifiable facts, transparent sources." },
+              {
+                kind: "convention",
+                name: "Credibility",
+                statement:
+                  "Qualified author, verifiable facts, transparent sources.",
+              },
             ],
             steps: [
-              { reasoning: "Qualified+verifiable=credible.", working: "qualified", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Qualified+verifiable=credible.",
+                working: "qualified",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Qualified author, verifiable facts",
             commonErrors: ["Choosing (d) — popularity ≠ credibility."],
@@ -495,10 +810,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Fact vs opinion", statement: "Facts verifiable; opinions are beliefs/judgements." },
+              {
+                kind: "convention",
+                name: "Fact vs opinion",
+                statement: "Facts verifiable; opinions are beliefs/judgements.",
+              },
             ],
             steps: [
-              { reasoning: "Facts can be verified.", working: "verifiable", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Facts can be verified.",
+                working: "verifiable",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Facts verifiable; opinions are beliefs/judgements.",
@@ -513,15 +837,36 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical questions", statement: "Who benefits? What's omitted? Assumptions? Alternative sources?" },
+              {
+                kind: "skill",
+                name: "Critical questions",
+                statement:
+                  "Who benefits? What's omitted? Assumptions? Alternative sources?",
+              },
             ],
             steps: [
-              { reasoning: "Who benefits from this message?", working: "benefits", marks: 1, markCode: "AO2" },
-              { reasoning: "What's omitted or left out?", working: "omitted", marks: 1, markCode: "AO2" },
-              { reasoning: "What assumptions are made?", working: "assumptions", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Who benefits from this message?",
+                working: "benefits",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "What's omitted or left out?",
+                working: "omitted",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "What assumptions are made?",
+                working: "assumptions",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Questions clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Who benefits+what's omitted+assumptions+alternative sources.",
+            finalAnswer:
+              "Who benefits+what's omitted+assumptions+alternative sources.",
             commonErrors: ["Passive consumption — no questions asked."],
           },
         },
@@ -539,29 +884,100 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media literacy", statement: "Credibility, fact/opinion, questions, verification." },
+              {
+                kind: "skill",
+                name: "Media literacy",
+                statement:
+                  "Credibility, fact/opinion, questions, verification.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Qualified author, verifiable facts.", working: "credible", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Facts verifiable; opinions are beliefs.", working: "fact/opinion", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Qualified author, verifiable facts.",
+                working: "credible",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Facts verifiable; opinions are beliefs.",
+                working: "fact/opinion",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Who benefits, what's omitted, assumptions.", working: "questions", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple questions.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Who benefits, what's omitted, assumptions.",
+                working: "questions",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple questions.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Check multiple sources, verify facts, look for evidence.", working: "verify", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Multiple methods.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Check multiple sources, verify facts, look for evidence.",
+                working: "verify",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple methods.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) qualified+verifiable (b) verifiable vs belief (c) benefits+omitted+assumptions (d) multiple sources+verify",
+            finalAnswer:
+              "(a) qualified+verifiable (b) verifiable vs belief (c) benefits+omitted+assumptions (d) multiple sources+verify",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Questions clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Methods clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Questions clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Methods clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Accepting information without verification."],
           },
@@ -583,10 +999,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Fact", statement: "Verifiable statement." },
+              {
+                kind: "convention",
+                name: "Fact",
+                statement: "Verifiable statement.",
+              },
             ],
             steps: [
-              { reasoning: "Fact = verifiable.", working: "verifiable", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Fact = verifiable.",
+                working: "verifiable",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Verified or checked",
             commonErrors: ["Fact as belief."],
@@ -600,10 +1025,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Agenda", statement: "Shapes selection, emphasis, framing." },
+              {
+                kind: "convention",
+                name: "Agenda",
+                statement: "Shapes selection, emphasis, framing.",
+              },
             ],
             steps: [
-              { reasoning: "Agenda shapes choices.", working: "shapes", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Agenda shapes choices.",
+                working: "shapes",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Shapes selection, emphasis and framing of content.",
@@ -627,10 +1061,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Disinformation", statement: "Deliberately false information." },
+              {
+                kind: "definition",
+                name: "Disinformation",
+                statement: "Deliberately false information.",
+              },
             ],
             steps: [
-              { reasoning: "Disinformation = deliberate.", working: "deliberate", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Disinformation = deliberate.",
+                working: "deliberate",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Deliberately false",
             commonErrors: ["Confusing with misinformation (accidental)."],
@@ -644,13 +1087,23 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Confirmation bias", statement: "Seeking/accepting views that agree with us." },
+              {
+                kind: "skill",
+                name: "Confirmation bias",
+                statement: "Seeking/accepting views that agree with us.",
+              },
             ],
             steps: [
-              { reasoning: "Seeking agreeing views.", working: "agreeing", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Seeking agreeing views.",
+                working: "agreeing",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Seeking and accepting views that confirm existing beliefs.",
+            finalAnswer:
+              "Seeking and accepting views that confirm existing beliefs.",
             commonErrors: ["Objective self-assessment assumption."],
           },
         },
@@ -662,12 +1115,31 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Fact-checking", statement: "Source, evidence, multiple sources, reverse image." },
+              {
+                kind: "skill",
+                name: "Fact-checking",
+                statement: "Source, evidence, multiple sources, reverse image.",
+              },
             ],
             steps: [
-              { reasoning: "Check original source.", working: "source", marks: 1, markCode: "AO2" },
-              { reasoning: "Verify with multiple sources.", working: "multiple", marks: 1, markCode: "AO2" },
-              { reasoning: "Look for supporting evidence.", working: "evidence", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Check original source.",
+                working: "source",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Verify with multiple sources.",
+                working: "multiple",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Look for supporting evidence.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Steps clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Source+multiple sources+evidence=verify.",
@@ -691,10 +1163,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Echo chamber", statement: "Only agreeing views encountered." },
+              {
+                kind: "definition",
+                name: "Echo chamber",
+                statement: "Only agreeing views encountered.",
+              },
             ],
             steps: [
-              { reasoning: "Echo = agreement only.", working: "agreement", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Echo = agreement only.",
+                working: "agreement",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Exposure only to agreeing views",
             commonErrors: ["Echo chamber as neutral."],
@@ -708,10 +1189,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Emotion and sharing", statement: "Strong emotion prompts sharing before checking." },
+              {
+                kind: "skill",
+                name: "Emotion and sharing",
+                statement: "Strong emotion prompts sharing before checking.",
+              },
             ],
             steps: [
-              { reasoning: "Emotion → share fast.", working: "share", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Emotion → share fast.",
+                working: "share",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Strong emotion prompts sharing before verification.",
@@ -735,10 +1225,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Reliable source", statement: "Citations, transparency, qualifications." },
+              {
+                kind: "convention",
+                name: "Reliable source",
+                statement: "Citations, transparency, qualifications.",
+              },
             ],
             steps: [
-              { reasoning: "Citations+transparency.", working: "transparent", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Citations+transparency.",
+                working: "transparent",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Citations and transparency",
             commonErrors: ["Popularity as reliability."],
@@ -752,12 +1251,31 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Bias evaluation", statement: "Loaded language, selection, omission, framing." },
+              {
+                kind: "skill",
+                name: "Bias evaluation",
+                statement: "Loaded language, selection, omission, framing.",
+              },
             ],
             steps: [
-              { reasoning: "Loaded/emotional language.", working: "loaded", marks: 1, markCode: "AO2" },
-              { reasoning: "Selective evidence/presentation.", working: "selective", marks: 1, markCode: "AO2" },
-              { reasoning: "Omission of opposing views.", working: "omission", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Loaded/emotional language.",
+                working: "loaded",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Selective evidence/presentation.",
+                working: "selective",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Omission of opposing views.",
+                working: "omission",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Techniques clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Loaded language+selection+omission=bias.",
@@ -781,10 +1299,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Weak evidence", statement: "Vague claims lack support." },
+              {
+                kind: "convention",
+                name: "Weak evidence",
+                statement: "Vague claims lack support.",
+              },
             ],
             steps: [
-              { reasoning: "Vague=unsupported.", working: "vague", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Vague=unsupported.",
+                working: "vague",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Vague and unsupported",
             commonErrors: ["Accepting consensus claims."],
@@ -798,10 +1325,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Context", statement: "Surrounding text/frame alters interpretation." },
+              {
+                kind: "skill",
+                name: "Context",
+                statement: "Surrounding text/frame alters interpretation.",
+              },
             ],
             steps: [
-              { reasoning: "Context alters meaning.", working: "alters", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Context alters meaning.",
+                working: "alters",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Surrounding text and framing alter interpretation.",
@@ -822,29 +1358,100 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media literacy", statement: "Credibility, fact/opinion, questions, verification." },
+              {
+                kind: "skill",
+                name: "Media literacy",
+                statement:
+                  "Credibility, fact/opinion, questions, verification.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Qualified author, verifiable facts.", working: "credible", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Facts verifiable; opinions are beliefs.", working: "fact/opinion", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Qualified author, verifiable facts.",
+                working: "credible",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Facts verifiable; opinions are beliefs.",
+                working: "fact/opinion",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Who benefits, what's omitted, assumptions.", working: "questions", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple questions.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Who benefits, what's omitted, assumptions.",
+                working: "questions",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple questions.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Check multiple sources, verify facts, look for evidence.", working: "verify", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Multiple methods.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Check multiple sources, verify facts, look for evidence.",
+                working: "verify",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple methods.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) qualified+verifiable (b) verifiable vs belief (c) benefits+omitted+assumptions (d) multiple sources+verify",
+            finalAnswer:
+              "(a) qualified+verifiable (b) verifiable vs belief (c) benefits+omitted+assumptions (d) multiple sources+verify",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Questions clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Methods clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Questions clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Methods clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Accepting information without verification."],
           },
@@ -871,11 +1478,16 @@ export const lesson142: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Text types", statement: "Genre conventions+purpose+audience+subversion=analysis." },
+          {
+            name: "Text types",
+            statement:
+              "Genre conventions+purpose+audience+subversion=analysis.",
+          },
         ],
         workedExample: {
           problem: "News article uses first-person 'I witnessed'.",
-          solution: "Subverts news convention — adds subjectivity/immediacy; analyse effect on credibility.",
+          solution:
+            "Subverts news convention — adds subjectivity/immediacy; analyse effect on credibility.",
         },
       },
       questions: [
@@ -896,10 +1508,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Genre conventions", statement: "Expected features/structure of text type." },
+              {
+                kind: "definition",
+                name: "Genre conventions",
+                statement: "Expected features/structure of text type.",
+              },
             ],
             steps: [
-              { reasoning: "Conventions = expected features.", working: "expected", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Conventions = expected features.",
+                working: "expected",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Expected features of text type",
             commonErrors: ["Choosing (b) — that's grammar."],
@@ -913,10 +1534,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Purpose/audience", statement: "Determine genre, register, structure." },
+              {
+                kind: "convention",
+                name: "Purpose/audience",
+                statement: "Determine genre, register, structure.",
+              },
             ],
             steps: [
-              { reasoning: "Purpose+audience determine choices.", working: "determine", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Purpose+audience determine choices.",
+                working: "determine",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Determine genre, register, structure.",
@@ -931,15 +1561,35 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Subversion", statement: "Creates surprise, irony, challenges expectations." },
+              {
+                kind: "skill",
+                name: "Subversion",
+                statement: "Creates surprise, irony, challenges expectations.",
+              },
             ],
             steps: [
-              { reasoning: "Creates surprise/irony.", working: "surprise", marks: 1, markCode: "AO2" },
-              { reasoning: "Challenges reader expectations.", working: "expectations", marks: 1, markCode: "AO2" },
-              { reasoning: "Adds creative/layered meaning.", working: "meaning", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Creates surprise/irony.",
+                working: "surprise",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Challenges reader expectations.",
+                working: "expectations",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Adds creative/layered meaning.",
+                working: "meaning",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Surprise+irony+challenge expectations+layered meaning.",
+            finalAnswer:
+              "Surprise+irony+challenge expectations+layered meaning.",
             commonErrors: ["Thinking conventions are fixed rules."],
           },
         },
@@ -957,28 +1607,92 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Text types", statement: "Conventions, purpose/audience, subversion, types." },
+              {
+                kind: "skill",
+                name: "Text types",
+                statement: "Conventions, purpose/audience, subversion, types.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Expected features of text type.", working: "conventions", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Determine genre, register, structure.", working: "purpose", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Expected features of text type.",
+                working: "conventions",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Determine genre, register, structure.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Surprise, irony, challenge expectations.", working: "subversion", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple effects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Surprise, irony, challenge expectations.",
+                working: "subversion",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple effects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "News, editorial, review, interview, blog, report.", working: "types", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "News, editorial, review, interview, blog, report.",
+                working: "types",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) expected features (b) determine genre/register (c) surprise+irony+challenge (d) news/editorial/review/blog",
+            finalAnswer:
+              "(a) expected features (b) determine genre/register (c) surprise+irony+challenge (d) news/editorial/review/blog",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Effects clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Types listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Effects clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Types listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Ignoring genre conventions."],
@@ -1001,10 +1715,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "News report", statement: "Informs objectively." },
+              {
+                kind: "convention",
+                name: "News report",
+                statement: "Informs objectively.",
+              },
             ],
             steps: [
-              { reasoning: "News = inform.", working: "inform", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "News = inform.",
+                working: "inform",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Inform objectively",
             commonErrors: ["News as persuasion."],
@@ -1018,10 +1741,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Editorial", statement: "Argues a viewpoint — opinion-led." },
+              {
+                kind: "convention",
+                name: "Editorial",
+                statement: "Argues a viewpoint — opinion-led.",
+              },
             ],
             steps: [
-              { reasoning: "Editorial = opinion.", working: "opinion", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Editorial = opinion.",
+                working: "opinion",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Editorial argues a viewpoint; news report informs.",
@@ -1045,10 +1777,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Review", statement: "Evaluates and recommends." },
+              {
+                kind: "convention",
+                name: "Review",
+                statement: "Evaluates and recommends.",
+              },
             ],
             steps: [
-              { reasoning: "Review = evaluate.", working: "evaluate", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Review = evaluate.",
+                working: "evaluate",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Evaluate and recommend",
             commonErrors: ["Review as neutral report."],
@@ -1062,13 +1803,23 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Interview", statement: "Speech, pauses, evasions reveal personality." },
+              {
+                kind: "convention",
+                name: "Interview",
+                statement: "Speech, pauses, evasions reveal personality.",
+              },
             ],
             steps: [
-              { reasoning: "Speech reveals personality.", working: "personality", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Speech reveals personality.",
+                working: "personality",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Speech patterns, pauses and evasions reveal personality.",
+            finalAnswer:
+              "Speech patterns, pauses and evasions reveal personality.",
             commonErrors: ["Interview as Q&A only."],
           },
         },
@@ -1080,12 +1831,31 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Satirical news", statement: "Mimics news form to mock its subject." },
+              {
+                kind: "skill",
+                name: "Satirical news",
+                statement: "Mimics news form to mock its subject.",
+              },
             ],
             steps: [
-              { reasoning: "Mimics news conventions.", working: "mimics", marks: 1, markCode: "AO2" },
-              { reasoning: "Absurd content signals satire.", working: "absurd", marks: 1, markCode: "AO2" },
-              { reasoning: "Critiques real issues indirectly.", working: "critiques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Mimics news conventions.",
+                working: "mimics",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Absurd content signals satire.",
+                working: "absurd",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Critiques real issues indirectly.",
+                working: "critiques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Mimics news+absurd content+indirect critique=satire.",
@@ -1109,10 +1879,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register/audience", statement: "Determines formality and style." },
+              {
+                kind: "convention",
+                name: "Register/audience",
+                statement: "Determines formality and style.",
+              },
             ],
             steps: [
-              { reasoning: "Register+audience.", working: "register", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Register+audience.",
+                working: "register",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Register and audience",
             commonErrors: ["Genre as only structure."],
@@ -1126,10 +1905,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Expected structure", statement: "Meets reader expectations for purpose." },
+              {
+                kind: "convention",
+                name: "Expected structure",
+                statement: "Meets reader expectations for purpose.",
+              },
             ],
             steps: [
-              { reasoning: "Meets expectations.", working: "expectations", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Meets expectations.",
+                working: "expectations",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "To meet reader expectations for the genre's purpose.",
@@ -1153,10 +1941,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Subversion", statement: "Creates surprise/irony/effect." },
+              {
+                kind: "skill",
+                name: "Subversion",
+                statement: "Creates surprise/irony/effect.",
+              },
             ],
             steps: [
-              { reasoning: "Subversion = effect.", working: "effect", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Subversion = effect.",
+                working: "effect",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Surprise, irony or emphasis",
             commonErrors: ["Convention-breaking as mistake."],
@@ -1170,12 +1967,31 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Purpose and genre", statement: "Different purposes need different conventions." },
+              {
+                kind: "skill",
+                name: "Purpose and genre",
+                statement: "Different purposes need different conventions.",
+              },
             ],
             steps: [
-              { reasoning: "Purpose needs conventions.", working: "purpose", marks: 1, markCode: "AO2" },
-              { reasoning: "Audience shapes choice too.", working: "audience", marks: 1, markCode: "AO2" },
-              { reasoning: "Effectiveness depends on fit.", working: "fit", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Purpose needs conventions.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Audience shapes choice too.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Effectiveness depends on fit.",
+                working: "fit",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Purpose+audience+fit=genre choice.",
@@ -1199,10 +2015,19 @@ export const lesson142: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Feature article", statement: "In-depth exploration." },
+              {
+                kind: "convention",
+                name: "Feature article",
+                statement: "In-depth exploration.",
+              },
             ],
             steps: [
-              { reasoning: "Feature = in-depth.", working: "depth", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Feature = in-depth.",
+                working: "depth",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Explores a topic in depth",
             commonErrors: ["Confusing with news report."],
@@ -1216,10 +2041,19 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Genre identification", statement: "Register, structure, tone signal genre." },
+              {
+                kind: "skill",
+                name: "Genre identification",
+                statement: "Register, structure, tone signal genre.",
+              },
             ],
             steps: [
-              { reasoning: "Features signal genre.", working: "signal", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Features signal genre.",
+                working: "signal",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Register, structure and tone signal the genre.",
@@ -1240,28 +2074,92 @@ export const lesson142: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Text types", statement: "Conventions, purpose/audience, subversion, types." },
+              {
+                kind: "skill",
+                name: "Text types",
+                statement: "Conventions, purpose/audience, subversion, types.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Expected features of text type.", working: "conventions", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Determine genre, register, structure.", working: "purpose", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Expected features of text type.",
+                working: "conventions",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Determine genre, register, structure.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Surprise, irony, challenge expectations.", working: "subversion", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple effects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Surprise, irony, challenge expectations.",
+                working: "subversion",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple effects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "News, editorial, review, interview, blog, report.", working: "types", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "News, editorial, review, interview, blog, report.",
+                working: "types",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) expected features (b) determine genre/register (c) surprise+irony+challenge (d) news/editorial/review/blog",
+            finalAnswer:
+              "(a) expected features (b) determine genre/register (c) surprise+irony+challenge (d) news/editorial/review/blog",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Effects clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Types listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Effects clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Types listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Ignoring genre conventions."],

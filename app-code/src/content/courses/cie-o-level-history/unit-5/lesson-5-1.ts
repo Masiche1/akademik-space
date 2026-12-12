@@ -269,7 +269,11 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Secret police of the Tsar.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Secret police of the Tsar.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** The Tsar's secret police",
             commonErrors: ["Confusing with the Duma."],
@@ -286,7 +290,10 @@ export const lesson51: Lesson = {
               { id: "a", text: "Returning land to peasants" },
               { id: "b", text: "Building railways across Russia" },
               { id: "c", text: "Expelling foreign armies" },
-              { id: "d", text: "Forcing Russian culture and language on minorities" },
+              {
+                id: "d",
+                text: "Forcing Russian culture and language on minorities",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -295,7 +302,8 @@ export const lesson51: Lesson = {
               {
                 kind: "definition",
                 name: "Russification",
-                statement: "Policy imposing Russian culture/language on minorities.",
+                statement:
+                  "Policy imposing Russian culture/language on minorities.",
               },
             ],
             steps: [
@@ -305,7 +313,8 @@ export const lesson51: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** Forcing Russian culture and language on minorities",
+            finalAnswer:
+              "**(d)** Forcing Russian culture and language on minorities",
             commonErrors: ["Thinking it was economic policy."],
           },
         },
@@ -319,7 +328,10 @@ export const lesson51: Lesson = {
             choices: [
               { id: "a", text: "The constitution of the Soviet Union" },
               { id: "b", text: "Laws granting peasants full land ownership" },
-              { id: "c", text: "Laws that kept ultimate power with the Tsar despite the Duma" },
+              {
+                id: "c",
+                text: "Laws that kept ultimate power with the Tsar despite the Duma",
+              },
               { id: "d", text: "Rules for the Red Army in WWI" },
             ],
             correctChoiceId: "c",
@@ -339,7 +351,8 @@ export const lesson51: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** Laws that kept ultimate power with the Tsar despite the Duma",
+            finalAnswer:
+              "**(c)** Laws that kept ultimate power with the Tsar despite the Duma",
             commonErrors: ["Thinking they limited the Tsar."],
           },
         },
@@ -363,11 +376,16 @@ export const lesson51: Lesson = {
               {
                 kind: "definition",
                 name: "Redemption payments",
-                statement: "Payments peasants owed for land after emancipation.",
+                statement:
+                  "Payments peasants owed for land after emancipation.",
               },
             ],
             steps: [
-              { reasoning: "Peasants paid for land.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Peasants paid for land.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Peasants",
             commonErrors: ["Confusing with factory workers."],
@@ -384,7 +402,10 @@ export const lesson51: Lesson = {
               { id: "a", text: "All railway workers joined the army" },
               { id: "b", text: "Peasants refused to sell any food" },
               { id: "c", text: "Germany stopped all grain imports" },
-              { id: "d", text: "Food could not be moved from farms to urban areas" },
+              {
+                id: "d",
+                text: "Food could not be moved from farms to urban areas",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -403,7 +424,8 @@ export const lesson51: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(d)** Food could not be moved from farms to urban areas",
+            finalAnswer:
+              "**(d)** Food could not be moved from farms to urban areas",
             commonErrors: ["Blaming only enemy action."],
           },
         },
@@ -425,7 +447,11 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Russia joined the war in 1914.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Russia joined the war in 1914.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1914",
           },
@@ -451,8 +477,18 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { part: "a", reasoning: "Defeats occurred in 1914.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Tsar took command in 1915.", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Defeats occurred in 1914.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Tsar took command in 1915.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 1914; (b) 1915",
           },
@@ -528,7 +564,8 @@ export const lesson51: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Burdened by redemption payments after emancipation.",
+                reasoning:
+                  "Burdened by redemption payments after emancipation.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -581,9 +618,21 @@ export const lesson51: Lesson = {
           totalMarks: 9,
           stem: "Tsarist Russia's weaknesses.",
           parts: [
-            { label: "a", prompt: "How did the Tsar restrict political life?", marks: 3 },
-            { label: "b", prompt: "What conditions did factory workers face?", marks: 3 },
-            { label: "c", prompt: "How did WWI change attitudes towards the Tsar?", marks: 3 },
+            {
+              label: "a",
+              prompt: "How did the Tsar restrict political life?",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "What conditions did factory workers face?",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "How did WWI change attitudes towards the Tsar?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1032,7 +1081,11 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Bloody Sunday was January 1905.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Bloody Sunday was January 1905.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1905",
           },
@@ -1058,8 +1111,18 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { part: "a", reasoning: "Manifesto issued 1905.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "First Duma elected 1906.", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Manifesto issued 1905.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "First Duma elected 1906.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 1905; (b) 1906",
           },
@@ -1083,7 +1146,8 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Liberals accepted; socialists rejected — two sides.",
+                reasoning:
+                  "Liberals accepted; socialists rejected — two sides.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1109,7 +1173,11 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Defeat contributed to 1905 unrest.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Defeat contributed to 1905 unrest.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1905",
           },
@@ -1130,12 +1198,14 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Liberals became Octobrists accepting limited reform.",
+                reasoning:
+                  "Liberals became Octobrists accepting limited reform.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Socialists/Bolsheviks saw it as insufficient and continued revolution.",
+                reasoning:
+                  "Socialists/Bolsheviks saw it as insufficient and continued revolution.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1189,9 +1259,21 @@ export const lesson51: Lesson = {
           stem: "The 1905 Revolution and its aftermath.",
           parts: [
             { label: "a", prompt: "Why did unrest erupt in 1905?", marks: 3 },
-            { label: "b", prompt: "What did the October Manifesto offer?", marks: 2 },
-            { label: "c", prompt: "How did Stolypin deal with revolutionaries?", marks: 2 },
-            { label: "d", prompt: "Why did the regime survive 1905?", marks: 2 },
+            {
+              label: "b",
+              prompt: "What did the October Manifesto offer?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "How did Stolypin deal with revolutionaries?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Why did the regime survive 1905?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {

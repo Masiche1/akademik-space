@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "edps1-u4-lesson-4-1",
@@ -25,10 +26,12 @@ export const lesson41: Lesson = {
           {
             heading: "Observing carefully",
             body: "Observation means using your eyes, ears, nose, hands and sometimes taste to notice things. Scientists look closely for details: colour, size, shape, texture, pattern, movement. Write or draw what you notice — good observations include lots of detail.",
+            figure: acctTable(["Key point"], [["Observation means using your eyes, ears, nose, hands and sometimes taste to not…"],["Scientists look closely for details: colour, size, shape, texture, pattern, mov…"],["Write or draw what you notice — good observations include lots of detail."]], { caption: "Observing carefully" }),
           },
           {
             heading: "Describing observations",
             body: "Describe what you see using clear words: 'The leaf is green, pointy and has lines running through it.' Don't guess — describe what you actually observe. 'I think it might be...' is a prediction, not an observation.",
+            figure: acctTable(["Key point"], [["Describe what you see using clear words: 'The leaf is green, pointy and has lin…"],["' Don't guess — describe what you actually observe."],["'I think it might be."],["' is a prediction, not an observation."]], { caption: "Describing observations" }),
           },
         ],
         keyFormulas: [
@@ -37,6 +40,7 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Observe a feather. What details would you note?",
           solution: "Colour, texture, length, shape of tip, any pattern.",
+          figure: acctTable(["Key point"], [["Colour, texture, length, shape of tip, any pattern."]], { caption: "Observe a feather. What details would you note?" }),
         },
       },
       questions: [
@@ -181,10 +185,12 @@ export const lesson41: Lesson = {
           {
             heading: "Comparing",
             body: "Comparing means finding similarities AND differences. Look at two things and ask: What is the same? What is different? Use words like 'both', 'same', 'different', 'whereas', 'but'. 'Both are animals, but the cat has fur and the fish has scales.'",
+            figure: acctTable(["Key point"], [["Comparing means finding similarities AND differences."],["Look at two things and ask: What is the same?"],["What is different?"],["Use words like 'both', 'same', 'different', 'whereas', 'but'."]], { caption: "Comparing" }),
           },
           {
             heading: "Sorting and classifying",
             body: "Sorting means grouping things by a feature: colour, size, shape, material, living or non-living. You can sort the same objects different ways — buttons by colour OR by size. A good classification uses ONE clear rule.",
+            figure: acctTable(["Key point"], [["Sorting means grouping things by a feature: colour, size, shape, material, livi…"],["You can sort the same objects different ways — buttons by colour OR by size."],["A good classification uses ONE clear rule."]], { caption: "Sorting and classifying" }),
           },
         ],
         keyFormulas: [
@@ -195,6 +201,7 @@ export const lesson41: Lesson = {
           problem: "Sort these: apple, banana, carrot, grape. How?",
           solution:
             "By type: fruits (apple, banana, grape) vs vegetable (carrot). Or by colour.",
+          figure: acctTable(["Key point"], [["By type: fruits (apple, banana, grape) vs vegetable (carrot)."],["Or by colour."]], { caption: "Sort these: apple, banana, carrot, grape. How?" }),
         },
       },
       questions: [
@@ -343,10 +350,12 @@ export const lesson41: Lesson = {
           {
             heading: "Simple measuring",
             body: "Scientists measure to compare: length (how long), mass (how heavy), capacity (how much liquid it holds), temperature (how hot/cold). Use non-standard units first: blocks, hand spans, cups. Then standard units: centimetres, grams, millilitres.",
+            figure: processFigure([{"title":"Scientists measure to compare: leng…","icon":"arrow-right"},{"title":"Use non-standard units first: block…","icon":"flask"},{"title":"Then standard units: centimetres, g…","icon":"check-circle"}], { caption: "Simple measuring" }),
           },
           {
             heading: "Recording results",
             body: "Record measurements clearly: what you measured, the tool used, and the result. 'The pencil was 12 cm long.' Drawings, charts and tables help organise results so patterns are easy to see.",
+            figure: acctTable(["Key point"], [["Record measurements clearly: what you measured, the tool used, and the result."],["'The pencil was 12 cm long."],["' Drawings, charts and tables help organise results so patterns are easy to see."]], { caption: "Recording results" }),
           },
         ],
         keyFormulas: [
@@ -359,6 +368,7 @@ export const lesson41: Lesson = {
           problem: "How would you measure how much water a bottle holds?",
           solution:
             "Pour into a measuring jug and read the scale, or fill cups and count.",
+          figure: acctTable(["Key point"], [["Pour into a measuring jug and read the scale, or fill cups and count."]], { caption: "How would you measure how much water a bottle holds?" }),
         },
       },
       questions: [
@@ -495,10 +505,12 @@ export const lesson41: Lesson = {
           {
             heading: "Tables and charts",
             body: "Data can be shown in tables (rows and columns), pictograms (pictures for counts), bar charts (bars for amounts) and tally charts (marks for counting). Label everything clearly: what is being counted, the categories, and the units.",
+            figure: acctTable(["Key point"], [["Data can be shown in tables (rows and columns), pictograms (pictures for counts…"],["Label everything clearly: what is being counted, the categories, and the units."]], { caption: "Tables and charts" }),
           },
           {
             heading: "Finding patterns",
             body: "Once data is recorded, look for patterns: Which is most common? Which is least? Are there differences between groups? Patterns in data help scientists answer questions and spot interesting results.",
+            figure: acctTable(["Key point"], [["Once data is recorded, look for patterns: Which is most common?"],["Which is least?"],["Are there differences between groups?"],["Patterns in data help scientists answer questions and spot interesting results."]], { caption: "Finding patterns" }),
           },
         ],
         keyFormulas: [
@@ -512,6 +524,7 @@ export const lesson41: Lesson = {
             "You counted 5 red, 3 blue, 8 green beads. How would you show this?",
           solution:
             "Bar chart or table: Red 5, Blue 3, Green 8 — green is most common.",
+          figure: acctTable(["Key point"], [["Bar chart or table: Red 5, Blue 3, Green 8 — green is most common."]], { caption: "You counted 5 red, 3 blue, 8 green beads. How would you show this?" }),
         },
       },
       questions: [
@@ -639,6 +652,43 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Clarity + prevents misreading",
             commonErrors: ["Vague reasons."],
+          },
+        },
+        {
+          id: "edps1-u4-rec-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Observing and Comparing — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

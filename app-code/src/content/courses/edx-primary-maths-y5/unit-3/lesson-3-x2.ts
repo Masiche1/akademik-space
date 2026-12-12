@@ -311,6 +311,62 @@ export const exam32: Lesson = {
             finalAnswer: "11",
           },
         },
+        {
+          id: "edpm5-u3-x2-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the perimeter of three rectangles. Which two rectangles have the same perimeter?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rectangles",
+                columns: [
+                  "Rectangle",
+                  "Length (cm)",
+                  "Width (cm)",
+                  "Perimeter (cm)",
+                ],
+                rows: [
+                  ["A", "8", "3", "22"],
+                  ["B", "6", "4", "20"],
+                  ["C", "9", "2", "22"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A and B" },
+              { id: "b", text: "A and C" },
+              { id: "c", text: "B and C" },
+              { id: "d", text: "None of them" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Perimeter",
+                statement:
+                  "Read the perimeter column: A = 22 cm, B = 20 cm, C = 22 cm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Rectangles A and C both have perimeter 22 cm.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** A and C",
+            commonErrors: [
+              "Comparing areas instead of reading the perimeter column.",
+            ],
+          },
+        },
       ],
     },
   ],

@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  coordFigure,
+  graphFigure,
+  vectorFigure,
+} from "../../cie-igcse-maths/figures.ts";
 
 export const lesson63: Lesson = {
   id: "cipum-u6-lesson-6-3",
@@ -45,14 +50,67 @@ export const lesson63: Lesson = {
         sections: [
           {
             heading: "Vector operations",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "3D vector operations",
+                  columns: ["Operation", "Rule"],
+                  rows: [
+                    ["Magnitude", "$|\\mathbf{a}|=\\sqrt{a_1^2+a_2^2+a_3^2}$"],
+                    [
+                      "Dot product",
+                      "$\\mathbf{a}\\cdot\\mathbf{b}=\\sum a_ib_i=|\\mathbf{a}||\\mathbf{b}|\\cos\\theta$",
+                    ],
+                    [
+                      "Cross product",
+                      "$|\\mathbf{a}\\times\\mathbf{b}|=|\\mathbf{a}||\\mathbf{b}|\\sin\\theta$",
+                    ],
+                  ],
+                },
+              ],
+            },
             body: "**Addition**: component-wise. **Scalar multiplication**: ka. **Magnitude**: |a| = √(a₁²+a₂²+a₃²). **Unit vector**: a/|a|. **Dot product**: a·b = a₁b₁+a₂b₂+a₃b₃ = |a||b|cos θ. **Cross product**: a×b perpendicular to both, |a×b| = |a||b|sin θ.",
           },
           {
             heading: "Geometric applications",
+            figure: vectorFigure({
+              points: {
+                O: [0, 0],
+                A: [4, 1],
+                B: [1, 3],
+              },
+              arrows: [
+                { from: [0, 0], to: [4, 1], label: "$\\mathbf{a}$" },
+                { from: [0, 0], to: [1, 3], label: "$\\mathbf{b}$" },
+              ],
+              view: { x: [-1, 6], y: [-1, 5] },
+              caption:
+                "Angle: $\\cos\\theta=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|}$; perpendicular when $\\mathbf{a}\\cdot\\mathbf{b}=0$.",
+            }),
             body: "**Collinear**: AB = λBC for some scalar λ. **Perpendicular**: a·b = 0. **Angle between**: cos θ = a·b/(|a||b|). **Area of triangle**: ½|a×b|. **Volume of parallelepiped**: |a·(b×c)|.",
           },
           {
             heading: "Vector equations of lines",
+            figure: vectorFigure({
+              points: {
+                A: [1, 1],
+                P1: [3, 2],
+                P2: [5, 3],
+              },
+              arrows: [
+                { from: [1, 1], to: [3, 2], label: "$\\lambda=1$" },
+                {
+                  from: [1, 1],
+                  to: [5, 3],
+                  label: "$\\lambda=2$",
+                  dashed: true,
+                },
+              ],
+              lines: [{ from: [1, 1], to: [7, 4] }],
+              view: { x: [0, 9], y: [0, 6] },
+              caption: "$\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{b}$.",
+            }),
             body: "**Line**: r = a + λb — position vector a, direction b. **Plane**: r·n = d — normal n, distance d. **Intersection**: solve simultaneous equations.",
           },
         ],
@@ -66,9 +124,92 @@ export const lesson63: Lesson = {
           problem: "Find angle between a = (1,2,0) and b = (0,1,1).",
           solution:
             "a·b = 2; |a| = √5, |b| = √2. cos θ = 2/√10 ≈ 0.632 → θ ≈ 50.8°.",
+          figure: vectorFigure({
+            points: { O: [0, 0] },
+            arrows: [
+              { from: [0, 0], to: [2, 1], label: "$\\mathbf{a}$" },
+              { from: [0, 0], to: [1, 1.5], label: "$\\mathbf{b}$" },
+            ],
+            view: { x: [-1, 4], y: [-1, 4] },
+            caption: "$\\cos\\theta=\\frac{2}{\\sqrt{10}}$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u6-v1-q31",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Find the angle between $\\mathbf{a}=(1,1,0)$ and $\\mathbf{b}=(0,1,1)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Working",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["$\\mathbf{a}\\cdot\\mathbf{b}$", "$1$"],
+                  ["$|\\mathbf{a}|$", "$\\sqrt2$"],
+                  ["$|\\mathbf{b}|$", "$\\sqrt2$"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Angle between vectors",
+                statement:
+                  "$\\cos\\theta=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\cos\\theta=\\frac{1}{2} \\Rightarrow \\theta=60°$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $60°$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$60°$",
+          },
+        },
+        {
+          id: "cipum-u6-v1-q32",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "Find a vector equation of the line through $A(1,0,2)$ parallel to $\\mathbf{d}=(2,1,-1)$.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Line",
+                statement: "$\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\mathbf{r}=\\begin{pmatrix}1\\\\0\\\\2\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(Parametric: $x=1+2\\lambda$, $y=\\lambda$, $z=2-\\lambda$.)",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: as above.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer:
+              "$\\mathbf{r}=\\begin{pmatrix}1\\\\0\\\\2\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$",
+          },
+        },
         {
           id: "cipum-u6-v1-q1",
           difficulty: "foundation",
@@ -82,7 +223,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "5" },
               { id: "d", text: "7" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -105,7 +246,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "a×b" },
               { id: "d", text: "|a|+|b|" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -128,7 +269,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "No relation" },
               { id: "d", text: "Perpendicular" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -155,7 +296,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "A scalar" },
               { id: "d", text: "Zero always" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -182,7 +323,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "|a|+|b|" },
               { id: "d", text: "|a||b|cos θ" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -211,7 +352,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "−1" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -240,7 +381,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "r = a/b" },
               { id: "d", text: "r = aλb" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -263,7 +404,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "AB = BC" },
               { id: "d", text: "AB = λBC for some scalar λ" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -286,7 +427,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "tan θ" },
               { id: "d", text: "cos θ = a·b/(|a||b|)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -313,7 +454,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "|a×b|" },
               { id: "d", text: "½|a×b|" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -340,7 +481,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "(5, −3)" },
               { id: "d", text: "(6, −3)" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -363,7 +504,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "(5, 2)" },
               { id: "d", text: "(2/3, −1/3)" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -390,7 +531,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "−5" },
               { id: "d", text: "11" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -417,7 +558,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "(0, 0, 1)" },
               { id: "d", text: "(0, 1, 0)" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -440,7 +581,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "(3, 4)" },
               { id: "d", text: "(3/5, 4/5)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -463,7 +604,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "0.5" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -486,7 +627,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "A plane" },
               { id: "d", text: "A circle" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -513,7 +654,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Position vector" },
               { id: "d", text: "Origin" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -540,7 +681,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Commutative" },
               { id: "d", text: "Cross product is anti-commutative" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -690,7 +831,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "a·b = 0" },
               { id: "d", text: "a×b = 0" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -779,7 +920,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "(y, x)" },
               { id: "d", text: "(0, 0)" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -890,14 +1031,94 @@ export const lesson63: Lesson = {
         sections: [
           {
             heading: "Polar coordinates",
+            figure: coordFigure({
+              view: { x: [-1, 4], y: [-1, 4] },
+              elements: [
+                { t: "point", at: [0, 0], label: "O" },
+                {
+                  t: "point",
+                  at: [1, 1],
+                  label: "$(r,\\theta)$",
+                  labelOffset: [0.3, 0.3],
+                },
+                { t: "segment", from: [0, 0], to: [1, 1] },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [1.8, 0],
+                  to: [1, 1],
+                  radius: 0.6,
+                  label: "$\\theta$",
+                },
+                {
+                  t: "label",
+                  at: [1.4, 0.4],
+                  text: "$r=\\sqrt2$",
+                  anchor: "start",
+                },
+              ],
+              caption: "Polar $(r,\\theta)$: distance and angle from the pole.",
+            }),
             body: "**Point**: (r, θ) — distance r from origin, angle θ from positive x-axis. **Conversion**: x = r cos θ, y = r sin θ. **r² = x²+y²**, θ = arctan(y/x). Polar curves: r = f(θ) — e.g., circle r = a, cardioid r = a(1+cos θ).",
           },
           {
             heading: "Parametric equations",
+            figure: graphFigure({
+              x: [-2, 2],
+              y: [-2, 2],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [2, 0],
+                    [1.41, 1.41],
+                    [0, 2],
+                    [-1.41, 1.41],
+                    [-2, 0],
+                    [-1.41, -1.41],
+                    [0, -2],
+                    [1.41, -1.41],
+                    [2, 0],
+                  ],
+                  label: "circle $x=\\cos t,\\ y=\\sin t$",
+                },
+              ],
+              points: [{ at: [1.41, 1.41], label: "$t=\\frac{\\pi}{4}$" }],
+              caption: "Parameter $t$ traces the unit circle.",
+            }),
             body: "Curve given by x = f(t), y = g(t) — parameter t traces curve. Eliminate t for Cartesian equation. Useful for circles (x = a cos t, y = a sin t), cycloids, trajectories.",
           },
           {
             heading: "Loci",
+            figure: coordFigure({
+              view: { x: [-4, 6], y: [-4, 6] },
+              elements: [
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "A",
+                  labelOffset: [0.3, -0.4],
+                },
+                { t: "point", at: [4, 4], label: "B", labelOffset: [0.3, 0.3] },
+                { t: "segment", from: [0, 0], to: [4, 4], dashed: true },
+                { t: "segment", from: [0, 4], to: [4, 0], dashed: true },
+                {
+                  t: "segment",
+                  from: [-0.5, 3.5],
+                  to: [4.5, -0.5],
+                },
+                {
+                  t: "label",
+                  at: [4.6, -0.8],
+                  text: "perpendicular bisector",
+                  anchor: "start",
+                },
+              ],
+              caption:
+                "Locus of points equidistant from A and B is the perpendicular bisector.",
+            }),
             body: "**Locus**: set of points satisfying condition. Examples: perpendicular bisector of segment; circle = constant distance; parabola = equidistant from point and line. Useful for geometric proofs.",
           },
         ],
@@ -910,9 +1131,118 @@ export const lesson63: Lesson = {
         workedExample: {
           problem: "Convert (x,y) = (1,1) to polar.",
           solution: "r = √2, θ = π/4. Polar = (√2, π/4).",
+          figure: coordFigure({
+            view: { x: [-1, 3], y: [-1, 3] },
+            elements: [
+              { t: "point", at: [0, 0], label: "O" },
+              {
+                t: "point",
+                at: [1, 1],
+                label: "$(1,1)$",
+                labelOffset: [0.3, 0.3],
+              },
+              { t: "segment", from: [0, 0], to: [1, 1] },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [1.8, 0],
+                to: [1, 1],
+                radius: 0.6,
+                label: "$\\frac{\\pi}{4}$",
+              },
+            ],
+            caption: "$r=\\sqrt2$, $\\theta=\\frac{\\pi}{4}$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u6-cg1-q31",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Convert the polar point $(3, \\frac{\\pi}{6})$ to Cartesian coordinates.",
+          figure: coordFigure({
+            view: { x: [-1, 4], y: [-1, 3] },
+            elements: [
+              { t: "point", at: [0, 0], label: "O" },
+              {
+                t: "point",
+                at: [2.6, 1.5],
+                label: "$(3,\\frac{\\pi}{6})$",
+                labelOffset: [0.3, 0.3],
+              },
+              { t: "segment", from: [0, 0], to: [2.6, 1.5] },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [3, 0],
+                to: [2.6, 1.5],
+                radius: 0.7,
+                label: "$\\frac{\\pi}{6}$",
+              },
+            ],
+            caption: "$x=3\\cos\\frac{\\pi}{6}$, $y=3\\sin\\frac{\\pi}{6}$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Polar → Cartesian",
+                statement: "$x=r\\cos\\theta$, $y=r\\sin\\theta$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$x=3\\times\\frac{\\sqrt3}{2}=\\frac{3\\sqrt3}{2}$; $y=3\\times\\frac12=1.5$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $(\\frac{3\\sqrt3}{2},\\ 1.5)$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(\\frac{3\\sqrt3}{2},1.5)$",
+          },
+        },
+        {
+          id: "cipum-u6-cg1-q32",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Find the Cartesian equation of the curve with parametric equations $x = t^2$, $y = t$.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Eliminate parameter",
+                statement: "$t=y \\Rightarrow x=y^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From $y=t$, substitute: $x=t^2=y^2$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $x=y^2$ — a parabola opening rightwards.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(Note $y\\in\\mathbb{R}$ — upper and lower halves.)",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x=y^2$",
+          },
+        },
         {
           id: "cipum-u6-cg1-q1",
           difficulty: "foundation",
@@ -926,7 +1256,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "(x, y)" },
               { id: "d", text: "(r, x)" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -949,7 +1279,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Angle" },
               { id: "d", text: "Distance from origin" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -972,7 +1302,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "x-coordinate" },
               { id: "d", text: "Distance" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -995,7 +1325,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "3D to 2D" },
               { id: "d", text: "Cartesian to polar" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1024,7 +1354,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "No conversion" },
               { id: "d", text: "3D" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1053,7 +1383,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "A single point" },
               { id: "d", text: "No definition" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1085,7 +1415,7 @@ export const lesson63: Lesson = {
                 text: "x = f(t), y = g(t) — curve traced by parameter",
               },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1118,7 +1448,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "On the segment" },
               { id: "d", text: "No points" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1147,7 +1477,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "θ = constant" },
               { id: "d", text: "r = a (constant)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1174,7 +1504,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "y-axis" },
               { id: "d", text: "Origin" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1201,7 +1531,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "(2, π/3)" },
               { id: "d", text: "(0.5, √3/2)" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1228,7 +1558,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "(0, π/2)" },
               { id: "d", text: "(3, 0)" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1255,7 +1585,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Ellipse" },
               { id: "d", text: "Unit circle" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1282,7 +1612,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Multiply them" },
               { id: "d", text: "Add them" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1311,7 +1641,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Parabola" },
               { id: "d", text: "Line" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1338,7 +1668,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Parabola" },
               { id: "d", text: "Perpendicular bisector" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1361,7 +1691,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Straight lines" },
               { id: "d", text: "3D shapes" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1390,7 +1720,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Quadrant of point" },
               { id: "d", text: "Magnitude" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1419,7 +1749,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Curves hard to express as y = f(x)" },
               { id: "d", text: "Only lines" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1574,7 +1904,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Parabola y² = x" },
               { id: "d", text: "Line" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1657,7 +1987,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Ellipse" },
               { id: "d", text: "Circle" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [

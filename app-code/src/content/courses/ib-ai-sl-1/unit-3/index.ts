@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "aisl-u3",
   code: "3",
   title: "Geometry and Trigonometry",
-  description: "Calculate distances, volumes and angles in three dimensions; solve triangles with the sine and cosine rules in bearing and elevation problems; and use arcs, sectors, perpendicular bisectors and Voronoi diagrams to solve spatial problems.",
+  description:
+    "Calculate distances, volumes and angles in three dimensions; solve triangles with the sine and cosine rules in bearing and elevation problems; and use arcs, sectors, perpendicular bisectors and Voronoi diagrams to solve spatial problems.",
   lessons: [lesson31, lesson32, lesson33],
 };

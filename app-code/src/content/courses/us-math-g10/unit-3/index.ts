@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "m10-u3",
   code: "3",
   title: "Circles, Area and Volume",
-  description: "Apply circle theorems, compute arc length and sector area, and find surface area and volume of solids.",
+  description:
+    "Apply circle theorems, compute arc length and sector area, and find surface area and volume of solids.",
   lessons: [lesson31, lesson32, lesson33],
 };

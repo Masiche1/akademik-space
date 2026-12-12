@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "cie-ol-fl-unit-1",
   code: "1",
   title: "Prose Literature Foundations",
-  description: "Narrative elements, characterisation, point of view, setting, imagery, extract analysis and essay writing.",
+  description:
+    "Narrative elements, characterisation, point of view, setting, imagery, extract analysis and essay writing.",
   lessons: [lesson111, lesson112, lesson113],
 };

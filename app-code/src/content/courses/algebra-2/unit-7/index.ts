@@ -7,6 +7,7 @@ export const unit7: Unit = {
   id: "alg2-u7",
   code: "7",
   title: "Function Operations, Sequences and Series",
-  description: "Combine and invert functions; represent sequences recursively and explicitly; and evaluate finite and infinite series in algebraic and real-world contexts.",
+  description:
+    "Combine and invert functions; represent sequences recursively and explicitly; and evaluate finite and infinite series in algebraic and real-world contexts.",
   lessons: [lesson71, lesson72, lesson73],
 };

@@ -14,7 +14,8 @@ export const usMathG6: Course = {
   shortTitle: "Math G6",
   grade: "Grade 6",
   framework: "Common Core State Standards for Mathematics",
-  description: "Ratios and proportions, integers, expressions and equations, inequalities, geometry (area/volume), coordinate plane and statistics.",
+  description:
+    "Ratios and proportions, integers, expressions and equations, inequalities, geometry (area/volume), coordinate plane and statistics.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "math", grade: 6 },
 };

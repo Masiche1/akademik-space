@@ -37,14 +37,90 @@ export const lesson33: Lesson = {
           {
             heading: "Telling time to the minute",
             body: "The **minute hand** (long) counts minutes; each number = 5 minutes. The **hour hand** (short) moves slowly. At 3:20, the hour hand is just past 3 and the minute hand points at 4 (20 minutes). To read: hour hand first, then minutes.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-6, 6], y: [-6, 6] },
+              elements: [
+                { t: "circle", center: [0, 0], r: 4, fill: "url(#g-blue)" },
+                { t: "segment", from: [0, 0], to: [3.46, -2], label: "minute" },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [3.94, -0.69],
+                  label: "hour",
+                },
+                { t: "point", at: [0, 0] },
+                { t: "label", at: [0, 4.7], text: "12", offset: [0, 0] },
+                { t: "label", at: [4.7, 0], text: "3", offset: [0, 0] },
+                { t: "label", at: [0, -4.9], text: "6", offset: [0, 0] },
+                { t: "label", at: [-4.7, 0], text: "9", offset: [0, 0] },
+              ],
+              caption:
+                "At 3:20 the minute hand points at 4 (20 minutes) and the hour hand is just past 3.",
+            },
           },
           {
             heading: "Elapsed time",
             body: "'The film starts at 2:15 and lasts 40 minutes. When does it end?' Count on: 2:15 + 45 min = 3:00, so 40 min ends at 2:55. Or count back from a known point. Timetables and clocks help.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 14], y: [-2, 4] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [12, 0],
+                  ],
+                },
+                { t: "label", at: [0, -0.8], text: "2:00", offset: [0, -0.3] },
+                { t: "label", at: [6, -0.8], text: "3:00", offset: [0, -0.3] },
+                { t: "label", at: [12, -0.8], text: "4:00", offset: [0, -0.3] },
+                {
+                  t: "point",
+                  at: [1.5, 0],
+                  label: "2:15",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [5.5, 0],
+                  label: "2:55",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [1.5, 0.5],
+                    [3.5, 1.5],
+                    [5.5, 0.5],
+                  ],
+                  label: "+40 min",
+                },
+              ],
+              caption: "Counting on from 2:15 by 40 minutes lands at 2:55.",
+            },
           },
           {
             heading: "Money problems",
             body: "Add prices to find totals. Subtract to find change. 'A book costs £4.75, you pay £5 — change = £0.25.' Remember £1 = 100p. Coins: 1p, 2p, 5p, 10p, 20p, 50p, £1, £2.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Working out change",
+                  columns: ["Step", "Amount"],
+                  rows: [
+                    ["Pencil", "45p"],
+                    ["Rubber", "30p"],
+                    ["Total", "75p"],
+                    ["Paid", "£1 = 100p"],
+                    ["Change", "25p"],
+                  ],
+                  strongRows: [4],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -63,6 +139,58 @@ export const lesson33: Lesson = {
             "A bus leaves at 10:45 and the journey takes 35 minutes. When does it arrive?",
           solution:
             "10:45 + 15 min = 11:00, then +20 min = 11:20. Arrival: 11:20.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 12], y: [-2, 4] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [10, 0],
+                ],
+              },
+              { t: "label", at: [0, -0.8], text: "10:30", offset: [0, -0.3] },
+              { t: "label", at: [5, -0.8], text: "11:00", offset: [0, -0.3] },
+              { t: "label", at: [10, -0.8], text: "11:30", offset: [0, -0.3] },
+              {
+                t: "point",
+                at: [2.5, 0],
+                label: "10:45",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [5, 0],
+                label: "11:00",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [8.33, 0],
+                label: "11:20",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [2.5, 0.5],
+                  [3.75, 1.5],
+                  [5, 0.5],
+                ],
+                label: "+15",
+              },
+              {
+                t: "curve",
+                points: [
+                  [5, 0.5],
+                  [6.67, 1.5],
+                  [8.33, 0.5],
+                ],
+                label: "+20",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -260,6 +388,57 @@ export const lesson33: Lesson = {
             commonErrors: ["Subtracting pence from £1 without converting."],
           },
         },
+        {
+          id: "edpm3-u3-tm-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The clock shows a time. What time is it?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-6, 6] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 4, fill: "url(#g-violet)" },
+              { t: "segment", from: [0, 0], to: [-2, -3.46], label: "minute" },
+              { t: "segment", from: [0, 0], to: [2.71, -2.95], label: "hour" },
+              { t: "point", at: [0, 0] },
+              { t: "label", at: [0, 4.7], text: "12", offset: [0, 0] },
+              { t: "label", at: [4.7, 0], text: "3", offset: [0, 0] },
+              { t: "label", at: [0, -4.9], text: "6", offset: [0, 0] },
+              { t: "label", at: [-4.7, 0], text: "9", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "4:35" },
+              { id: "b", text: "5:35" },
+              { id: "c", text: "7:20" },
+              { id: "d", text: "4:07" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Clock reading",
+                statement:
+                  "Minute hand on 7 = 35 minutes; hour hand between 4 and 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand points at 7 → 7 × 5 = 35 minutes. Hour hand is past 4, so 4:35.",
+                working: "4:35",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 4:35",
+            commonErrors: ["Swapping the hands and reading 7:20."],
+          },
+        },
       ],
     },
     {
@@ -271,10 +450,73 @@ export const lesson33: Lesson = {
           {
             heading: "Bar charts",
             body: "Bar charts show data with bars. Read the **scale** on the vertical axis — each grid line might be worth 2, 5 or 10 items. The height of the bar shows the value. Taller bar = more. Read axis labels to know what is being measured.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 7], y: [-2, 11] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [0, 10] },
+                { t: "segment", from: [0, 0], to: [6, 0] },
+                { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+                { t: "label", at: [-0.6, 5], text: "5", offset: [0, -0.3] },
+                { t: "label", at: [-0.6, 10], text: "10", offset: [0, -0.3] },
+                {
+                  t: "polygon",
+                  points: [
+                    [1, 0],
+                    [2, 0],
+                    [2, 8],
+                    [1, 8],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "label", at: [1.5, 8.6], text: "8", offset: [0, 0] },
+                {
+                  t: "label",
+                  at: [1.5, -0.8],
+                  text: "dogs",
+                  offset: [0, -0.3],
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [4, 0],
+                    [5, 0],
+                    [5, 5],
+                    [4, 5],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                { t: "label", at: [4.5, 5.6], text: "5", offset: [0, 0] },
+                {
+                  t: "label",
+                  at: [4.5, -0.8],
+                  text: "cats",
+                  offset: [0, -0.3],
+                },
+              ],
+              caption:
+                "Bar height = value; read the scale on the vertical axis.",
+            },
           },
           {
             heading: "Pictograms",
             body: "Pictograms use pictures or symbols. A **key** tells you what each symbol represents — e.g. 🍎 = 2 children. Count symbols and multiply by the key value. Half a symbol = half the value.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Favourite fruit pictogram",
+                  columns: ["Fruit", "Symbols", "Children"],
+                  rows: [
+                    ["Apples", "★★★★", "12"],
+                    ["Bananas", "★★★", "9"],
+                    ["Oranges", "★★", "6"],
+                  ],
+                },
+              ],
+              caption:
+                "Key: each symbol stands for 3 children. Apples: 4 × 3 = 12.",
+            },
           },
           {
             heading: "Answering questions from charts",
@@ -292,6 +534,17 @@ export const lesson33: Lesson = {
           problem:
             "A pictogram shows 4 apples and the key says each apple = 3 children. How many children like apples?",
           solution: "4 × 3 = 12 children.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Children who like apples",
+                columns: ["Symbols", "Key", "Total"],
+                rows: [["★★★★", "each symbol = 3 children", "12"]],
+                strongRows: [0],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -480,6 +733,138 @@ export const lesson33: Lesson = {
             ],
             finalAnswer: "Apple most, grape least; 36; 16",
             commonErrors: ["Misreading the scale — bars show values already."],
+          },
+        },
+        {
+          id: "edpm3-u3-data-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows how many pets four children own. How many pets are there altogether?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 11], y: [-2, 10] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 9] },
+              { t: "segment", from: [0, 0], to: [10, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 9], text: "9", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 8],
+                  [1, 8],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 8.6], text: "dogs 8", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 5],
+                  [3.5, 5],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 5.6], text: "cats 5", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 3],
+                  [6, 3],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [6.5, 3.6], text: "fish 3", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [8.5, 0],
+                  [9.5, 0],
+                  [9.5, 4],
+                  [8.5, 4],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "label", at: [9, 4.6], text: "birds 4", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total pets", answer: 20, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Interpreting charts",
+                statement: "Read each bar: 8 + 5 + 3 + 4 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the four bar values and add them all.",
+                working: "8 + 5 + 3 + 4 = 20",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 20 pets.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "20",
+            commonErrors: ["Adding only two bars or misreading a bar height."],
+          },
+        },
+        {
+          id: "edpm3-u3-data-q6",
+          difficulty: "challenge",
+          totalMarks: 2,
+          stem: "The pictogram shows votes for class representatives. Each symbol stands for 4 votes. How many votes did Alex get?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Class vote pictogram",
+                columns: ["Candidate", "Symbols", "Votes"],
+                rows: [
+                  ["Alex", "★★★★½", "?"],
+                  ["Sam", "★★★", "12"],
+                  ["Jo", "★★½", "10"],
+                ],
+              },
+            ],
+            caption: "Key: each ★ = 4 votes; ½ symbol = 2 votes.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Alex's votes", answer: 18, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Pictogram scale",
+                statement: "4 full symbols + 1 half = 4 × 4 + 2 = 18.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "4 full stars = 16 votes; the half star = 2 votes; total 18.",
+                working: "16 + 2 = 18",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 18 votes.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "18",
+            commonErrors: [
+              "Counting the half symbol as a full one — that gives 20.",
+            ],
           },
         },
       ],

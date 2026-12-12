@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  aminoAcidFigure,
+  condensationFigure,
+  enzymeFigure,
+  processFigure,
+  proteinStructureFigure,
+} from "../figures.ts";
 
 export const lesson222b: Lesson = {
   id: "cial-b-u2-lesson-2-2",
@@ -43,14 +51,40 @@ export const lesson222b: Lesson = {
         sections: [
           {
             heading: "Amino acid structure",
+            figure: aminoAcidFigure(
+              "General amino acid — R-group varies between the 20 types",
+            ),
             body: "Each amino acid has: an amino group (–NH₂), a carboxyl group (–COOH), a hydrogen atom, and a variable R-group — all attached to a central carbon. 20 standard amino acids differ only in R-group. R-group properties determine behaviour.",
           },
           {
             heading: "Polypeptide formation",
+            figure: condensationFigure(
+              "Condensation — peptide bond forms, water released",
+            ),
             body: "Condensation joins the carboxyl of one amino acid to the amino of the next, releasing water — forming a peptide bond. Hydrolysis reverses this. Chains of amino acids = polypeptides; folded polypeptides = proteins.",
           },
           {
             heading: "Protein test",
+            figure: processFigure(
+              [
+                {
+                  title: "Add Biuret reagent",
+                  subtitle: "NaOH + CuSO₄",
+                  icon: "flask-conical",
+                },
+                {
+                  title: "Mix and observe",
+                  subtitle: "Peptide bonds chelate copper",
+                  icon: "repeat",
+                },
+                {
+                  title: "Purple = protein",
+                  subtitle: "Blue = negative",
+                  icon: "check-circle",
+                },
+              ],
+              { caption: "Biuret test for protein" },
+            ),
             body: "Biuret test: add Biuret reagent (NaOH + CuSO₄). Purple/violet colour = protein present (peptide bonds chelate copper). Blue = negative.",
           },
         ],
@@ -63,6 +97,9 @@ export const lesson222b: Lesson = {
         ],
         workedExample: {
           problem: "Two amino acids join. What forms and what's released?",
+          figure: condensationFigure(
+            "Peptide bond forms; one water molecule released",
+          ),
           solution: "Peptide bond forms; water released (condensation).",
         },
       },
@@ -258,11 +295,16 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Amino acid",
-                statement: "All standard amino acids share amino, carboxyl, hydrogen and central carbon; only R-groups differ.",
+                statement:
+                  "All standard amino acids share amino, carboxyl, hydrogen and central carbon; only R-groups differ.",
               },
             ],
             steps: [
-              { reasoning: "The R-group is the variable side chain.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The R-group is the variable side chain.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** The R-group",
             commonErrors: ["Thinking the amino or carboxyl groups differ."],
@@ -276,7 +318,10 @@ export const lesson222b: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The carboxyl group of one amino acid and the amino group of the next" },
+              {
+                id: "a",
+                text: "The carboxyl group of one amino acid and the amino group of the next",
+              },
               { id: "b", text: "Two phosphate groups" },
               { id: "c", text: "Two R-groups" },
               { id: "d", text: "The amino groups of two amino acids" },
@@ -288,11 +333,17 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Peptide bond",
-                statement: "Condensation joins a carboxyl group to an amino group, releasing water.",
+                statement:
+                  "Condensation joins a carboxyl group to an amino group, releasing water.",
               },
             ],
             steps: [
-              { reasoning: "Peptide bonds form between carboxyl and amino groups.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Peptide bonds form between carboxyl and amino groups.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Carboxyl and amino groups",
             commonErrors: ["Saying two amino groups join."],
@@ -307,7 +358,10 @@ export const lesson222b: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Starch is present" },
-              { id: "b", text: "Peptide bonds are present and the colour becomes purple" },
+              {
+                id: "b",
+                text: "Peptide bonds are present and the colour becomes purple",
+              },
               { id: "c", text: "Lipid is present" },
               { id: "d", text: "Reducing sugar is present" },
             ],
@@ -318,11 +372,16 @@ export const lesson222b: Lesson = {
               {
                 kind: "method",
                 name: "Biuret test",
-                statement: "Biuret reagent gives a purple/violet colour when peptide bonds are present.",
+                statement:
+                  "Biuret reagent gives a purple/violet colour when peptide bonds are present.",
               },
             ],
             steps: [
-              { reasoning: "Purple colour indicates protein/peptide bonds.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Purple colour indicates protein/peptide bonds.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Peptide bonds present; purple colour",
             commonErrors: ["Confusing Biuret with Benedict's test."],
@@ -348,11 +407,16 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Hydrolysis",
-                statement: "Hydrolysis uses water to break bonds; condensation releases water.",
+                statement:
+                  "Hydrolysis uses water to break bonds; condensation releases water.",
               },
             ],
             steps: [
-              { reasoning: "Hydrolysis adds water across the peptide bond.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Hydrolysis adds water across the peptide bond.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Water",
             commonErrors: ["Reversing condensation and hydrolysis."],
@@ -368,7 +432,10 @@ export const lesson222b: Lesson = {
             choices: [
               { id: "a", text: "A lipid bilayer" },
               { id: "b", text: "A single amino acid" },
-              { id: "c", text: "A chain of amino acids joined by peptide bonds" },
+              {
+                id: "c",
+                text: "A chain of amino acids joined by peptide bonds",
+              },
               { id: "d", text: "A chain of monosaccharides" },
             ],
             correctChoiceId: "c",
@@ -378,11 +445,17 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Polypeptide",
-                statement: "A linear chain of amino acids linked by peptide bonds.",
+                statement:
+                  "A linear chain of amino acids linked by peptide bonds.",
               },
             ],
             steps: [
-              { reasoning: "Polypeptide = many amino acids joined by peptide bonds.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Polypeptide = many amino acids joined by peptide bonds.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Chain of amino acids",
             commonErrors: ["Confusing polypeptide with a single amino acid."],
@@ -408,14 +481,22 @@ export const lesson222b: Lesson = {
               {
                 kind: "formula",
                 name: "Condensation",
-                statement: "Joining $n$ amino acids releases $n-1$ water molecules.",
+                statement:
+                  "Joining $n$ amino acids releases $n-1$ water molecules.",
               },
             ],
             steps: [
-              { reasoning: "Three amino acids form two peptide bonds, releasing two water molecules.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Three amino acids form two peptide bonds, releasing two water molecules.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** 2",
-            commonErrors: ["Thinking three amino acids release three water molecules."],
+            commonErrors: [
+              "Thinking three amino acids release three water molecules.",
+            ],
           },
         },
         {
@@ -423,6 +504,9 @@ export const lesson222b: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A hexapeptide contains six amino acid residues. Calculate the number of peptide bonds and the number of water molecules released when it formed by condensation.",
+          figure: condensationFigure(
+            "Each condensation between residues releases one water molecule",
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -435,12 +519,17 @@ export const lesson222b: Lesson = {
               {
                 kind: "formula",
                 name: "Polypeptide chain",
-                statement: "A chain of $n$ amino acids has $n-1$ peptide bonds and releases $n-1$ water molecules.",
+                statement:
+                  "A chain of $n$ amino acids has $n-1$ peptide bonds and releases $n-1$ water molecules.",
               },
             ],
             steps: [
               { reasoning: "Peptide bonds $=6-1=5$.", marks: 1, markCode: "M" },
-              { reasoning: "Water released is also $6-1=5$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Water released is also $6-1=5$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "5 peptide bonds and 5 water molecules",
             commonErrors: ["Using six instead of five bonds."],
@@ -451,6 +540,9 @@ export const lesson222b: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "State the number of standard amino acids and the number of chemical groups directly attached to the central carbon of each amino acid.",
+          figure: aminoAcidFigure(
+            "Central carbon carries amino, carboxyl, hydrogen and R-group",
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -463,12 +555,21 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Amino acid structure",
-                statement: "There are 20 standard amino acids; the central carbon carries amino, carboxyl, hydrogen and R-group.",
+                statement:
+                  "There are 20 standard amino acids; the central carbon carries amino, carboxyl, hydrogen and R-group.",
               },
             ],
             steps: [
-              { reasoning: "There are 20 standard amino acids.", marks: 1, markCode: "M" },
-              { reasoning: "Four groups are attached to the central carbon.", marks: 1, markCode: "A" },
+              {
+                reasoning: "There are 20 standard amino acids.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Four groups are attached to the central carbon.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "20 amino acids; 4 groups",
             commonErrors: ["Counting the central carbon itself as a group."],
@@ -491,12 +592,21 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Hydrolysis",
-                statement: "Complete hydrolysis of $n$ residues breaks $n-1$ peptide bonds using $n-1$ water molecules.",
+                statement:
+                  "Complete hydrolysis of $n$ residues breaks $n-1$ peptide bonds using $n-1$ water molecules.",
               },
             ],
             steps: [
-              { reasoning: "Five residues contain four peptide bonds.", marks: 1, markCode: "M" },
-              { reasoning: "Each bond broken consumes one water molecule.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Five residues contain four peptide bonds.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Each bond broken consumes one water molecule.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4 peptide bonds and 4 water molecules",
             commonErrors: ["Counting five bonds in a five-residue chain."],
@@ -520,11 +630,21 @@ export const lesson222b: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Thirty residues are joined in a linear chain.", marks: 1, markCode: "M" },
-              { reasoning: "$30-1=29$ peptide bonds.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Thirty residues are joined in a linear chain.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$30-1=29$ peptide bonds.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "29 peptide bonds",
-            commonErrors: ["Answering 30 by counting residues instead of bonds."],
+            commonErrors: [
+              "Answering 30 by counting residues instead of bonds.",
+            ],
           },
         },
         {
@@ -541,12 +661,21 @@ export const lesson222b: Lesson = {
               {
                 kind: "method",
                 name: "Biuret reagent",
-                statement: "Biuret reagent contains sodium hydroxide and copper(II) sulfate.",
+                statement:
+                  "Biuret reagent contains sodium hydroxide and copper(II) sulfate.",
               },
             ],
             steps: [
-              { reasoning: "The reagent is made from two components.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore 2 reagent solutions are used.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The reagent is made from two components.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore 2 reagent solutions are used.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2 reagent solutions",
             commonErrors: ["Counting the sample as a reagent."],
@@ -563,15 +692,32 @@ export const lesson222b: Lesson = {
               {
                 kind: "principle",
                 name: "R-group properties",
-                statement: "Different R-groups have different charges, polarity and bonding ability, affecting folding and interactions.",
+                statement:
+                  "Different R-groups have different charges, polarity and bonding ability, affecting folding and interactions.",
               },
             ],
             steps: [
-              { reasoning: "The sequence of R-groups determines how the polypeptide folds.", marks: 1, markCode: "M" },
-              { reasoning: "R-group interactions such as ionic, hydrophobic and disulfide bonds stabilise tertiary structure.", marks: 1, markCode: "M" },
-              { reasoning: "The final 3D shape therefore depends on the amino acid sequence.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The sequence of R-groups determines how the polypeptide folds.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "R-group interactions such as ionic, hydrophobic and disulfide bonds stabilise tertiary structure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The final 3D shape therefore depends on the amino acid sequence.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "R-groups control folding interactions and hence protein shape and function.",
+            finalAnswer:
+              "R-groups control folding interactions and hence protein shape and function.",
             commonErrors: ["Saying all amino acids have identical properties."],
           },
         },
@@ -586,14 +732,23 @@ export const lesson222b: Lesson = {
         sections: [
           {
             heading: "Primary and secondary",
+            figure: proteinStructureFigure(
+              "Primary = sequence; secondary = local α-helix / β-sheet folds",
+            ),
             body: "Primary = amino acid sequence (peptide bonds). Secondary = local folding: α-helix (coiled, H-bonds along chain) or β-pleated sheet (zigzag, H-bonds between strands).",
           },
           {
             heading: "Tertiary and quaternary",
+            figure: proteinStructureFigure(
+              "Tertiary = 3D fold; quaternary = several chains (e.g. haemoglobin)",
+            ),
             body: "Tertiary = 3D fold of one polypeptide — bonds between R-groups: disulfide bridges, ionic, hydrophobic interactions, H-bonds. Quaternary = multiple polypeptides assemble (e.g. haemoglobin = 4 chains).",
           },
           {
             heading: "Structure determines function",
+            figure: enzymeFigure({
+              caption: "Enzyme active site shape = substrate specificity",
+            }),
             body: "Enzyme shape = active site fits substrate. Haemoglobin shape = binds oxygen. Denaturation (heat, pH) breaks tertiary/quaternary bonds — shape lost, function lost. Renaturation possible for some proteins.",
           },
         ],
@@ -605,6 +760,10 @@ export const lesson222b: Lesson = {
         ],
         workedExample: {
           problem: "What happens when an enzyme is denatured?",
+          figure: enzymeFigure({
+            caption:
+              "Denaturation — tertiary structure unfolds, active site deforms",
+          }),
           solution:
             "Heat/pH breaks bonds → tertiary structure unfolds → active site deforms → substrate can't bind → function lost.",
         },
@@ -796,11 +955,16 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Primary structure",
-                statement: "Primary structure is the amino acid sequence of a polypeptide.",
+                statement:
+                  "Primary structure is the amino acid sequence of a polypeptide.",
               },
             ],
             steps: [
-              { reasoning: "The sequence is primary structure.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The sequence is primary structure.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Primary",
             commonErrors: ["Confusing sequence with 3D folding."],
@@ -826,11 +990,17 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Secondary structure",
-                statement: "Local folding into alpha-helices or beta-pleated sheets stabilised by hydrogen bonds.",
+                statement:
+                  "Local folding into alpha-helices or beta-pleated sheets stabilised by hydrogen bonds.",
               },
             ],
             steps: [
-              { reasoning: "Alpha-helix and beta-sheet are secondary structures.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Alpha-helix and beta-sheet are secondary structures.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** $\\alpha$-helix and $\\beta$-pleated sheet",
             commonErrors: ["Naming tertiary bonds as secondary structure."],
@@ -846,7 +1016,10 @@ export const lesson222b: Lesson = {
             choices: [
               { id: "a", text: "The order of amino acids" },
               { id: "b", text: "A single alpha-helical region" },
-              { id: "c", text: "Several polypeptide chains assembled together" },
+              {
+                id: "c",
+                text: "Several polypeptide chains assembled together",
+              },
               { id: "d", text: "Hydrogen bonding within one chain" },
             ],
             correctChoiceId: "c",
@@ -856,11 +1029,16 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Quaternary structure",
-                statement: "Quaternary structure involves association of two or more polypeptide chains.",
+                statement:
+                  "Quaternary structure involves association of two or more polypeptide chains.",
               },
             ],
             steps: [
-              { reasoning: "Quaternary requires multiple chains.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Quaternary requires multiple chains.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Several polypeptide chains",
             commonErrors: ["Confusing quaternary with tertiary folding."],
@@ -877,7 +1055,10 @@ export const lesson222b: Lesson = {
               { id: "a", text: "Increase in substrate concentration" },
               { id: "b", text: "Increase in amino acid sequence length" },
               { id: "c", text: "Formation of additional peptide bonds" },
-              { id: "d", text: "Loss of tertiary shape so the active site deforms" },
+              {
+                id: "d",
+                text: "Loss of tertiary shape so the active site deforms",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -886,11 +1067,16 @@ export const lesson222b: Lesson = {
               {
                 kind: "principle",
                 name: "Denaturation",
-                statement: "Denaturation disrupts bonds maintaining tertiary/quaternary shape, altering the active site.",
+                statement:
+                  "Denaturation disrupts bonds maintaining tertiary/quaternary shape, altering the active site.",
               },
             ],
             steps: [
-              { reasoning: "Function depends on intact 3D shape.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Function depends on intact 3D shape.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Loss of tertiary shape",
             commonErrors: ["Saying the amino acid sequence changes."],
@@ -916,11 +1102,16 @@ export const lesson222b: Lesson = {
               {
                 kind: "context",
                 name: "Haemoglobin",
-                statement: "Haemoglobin consists of four associated polypeptide chains.",
+                statement:
+                  "Haemoglobin consists of four associated polypeptide chains.",
               },
             ],
             steps: [
-              { reasoning: "Haemoglobin is the classic quaternary protein.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Haemoglobin is the classic quaternary protein.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Haemoglobin",
             commonErrors: ["Choosing a single-chain protein."],
@@ -937,7 +1128,10 @@ export const lesson222b: Lesson = {
               { id: "a", text: "All proteins have identical shapes" },
               { id: "b", text: "Proteins never fold" },
               { id: "c", text: "Amino acid order is irrelevant" },
-              { id: "d", text: "Different sequences produce different 3D shapes" },
+              {
+                id: "d",
+                text: "Different sequences produce different 3D shapes",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -946,11 +1140,17 @@ export const lesson222b: Lesson = {
               {
                 kind: "principle",
                 name: "Sequence-shape-function",
-                statement: "Amino acid sequence determines folding and therefore function.",
+                statement:
+                  "Amino acid sequence determines folding and therefore function.",
               },
             ],
             steps: [
-              { reasoning: "Sequence differences alter tertiary/quaternary shape.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Sequence differences alter tertiary/quaternary shape.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Different sequences produce different shapes",
             commonErrors: ["Ignoring the role of folding."],
@@ -961,6 +1161,9 @@ export const lesson222b: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "How many levels of protein structure are described from primary to quaternary?",
+          figure: proteinStructureFigure(
+            "The four levels: primary → secondary → tertiary → quaternary",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 4 }],
@@ -970,11 +1173,16 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Protein structure levels",
-                statement: "Primary, secondary, tertiary and quaternary are the four levels.",
+                statement:
+                  "Primary, secondary, tertiary and quaternary are the four levels.",
               },
             ],
             steps: [
-              { reasoning: "List primary, secondary, tertiary, quaternary.", marks: 1, markCode: "M" },
+              {
+                reasoning: "List primary, secondary, tertiary, quaternary.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are four levels.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4 levels",
@@ -986,6 +1194,9 @@ export const lesson222b: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A polypeptide has 14 amino acid residues. Calculate the number of peptide bonds in the chain.",
+          figure: condensationFigure(
+            "A chain of $n$ residues has $n-1$ peptide bonds",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 13 }],
@@ -999,8 +1210,16 @@ export const lesson222b: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "There are 14 residues in one chain.", marks: 1, markCode: "M" },
-              { reasoning: "$14-1=13$ peptide bonds.", marks: 1, markCode: "A" },
+              {
+                reasoning: "There are 14 residues in one chain.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$14-1=13$ peptide bonds.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "13 peptide bonds",
             commonErrors: ["Answering 14."],
@@ -1011,6 +1230,9 @@ export const lesson222b: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Haemoglobin has four polypeptide chains. How many polypeptide chains are present in two haemoglobin molecules?",
+          figure: proteinStructureFigure(
+            "Haemoglobin — quaternary structure with four polypeptide chains",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 8 }],
@@ -1020,15 +1242,26 @@ export const lesson222b: Lesson = {
               {
                 kind: "context",
                 name: "Haemoglobin",
-                statement: "Each haemoglobin molecule contains four polypeptide chains.",
+                statement:
+                  "Each haemoglobin molecule contains four polypeptide chains.",
               },
             ],
             steps: [
-              { reasoning: "One haemoglobin molecule has four chains.", marks: 1, markCode: "M" },
-              { reasoning: "$4 \\times 2 = 8$ chains.", marks: 1, markCode: "A" },
+              {
+                reasoning: "One haemoglobin molecule has four chains.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$4 \\times 2 = 8$ chains.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "8 polypeptide chains",
-            commonErrors: ["Counting haem groups instead of polypeptide chains."],
+            commonErrors: [
+              "Counting haem groups instead of polypeptide chains.",
+            ],
           },
         },
         {
@@ -1045,15 +1278,27 @@ export const lesson222b: Lesson = {
               {
                 kind: "definition",
                 name: "Tertiary stabilising interactions",
-                statement: "Disulfide bridges, ionic bonds, hydrophobic interactions and hydrogen bonds stabilise tertiary structure.",
+                statement:
+                  "Disulfide bridges, ionic bonds, hydrophobic interactions and hydrogen bonds stabilise tertiary structure.",
               },
             ],
             steps: [
-              { reasoning: "List disulfide, ionic, hydrophobic and hydrogen-bond interactions.", marks: 1, markCode: "M" },
-              { reasoning: "The standard list contains four interaction types.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "List disulfide, ionic, hydrophobic and hydrogen-bond interactions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The standard list contains four interaction types.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4 interaction types",
-            commonErrors: ["Including peptide bonds, which determine primary structure."],
+            commonErrors: [
+              "Including peptide bonds, which determine primary structure.",
+            ],
           },
         },
         {
@@ -1070,12 +1315,22 @@ export const lesson222b: Lesson = {
               {
                 kind: "formula",
                 name: "Temperature difference",
-                statement: "Difference $=$ final temperature $-$ optimum temperature.",
+                statement:
+                  "Difference $=$ final temperature $-$ optimum temperature.",
               },
             ],
             steps: [
-              { reasoning: "The optimum is $40^\\circ\\text{C}$ and the final temperature is $70^\\circ\\text{C}$.", marks: 1, markCode: "M" },
-              { reasoning: "$70-40=30$ degrees above optimum.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The optimum is $40^\\circ\\text{C}$ and the final temperature is $70^\\circ\\text{C}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$70-40=30$ degrees above optimum.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "30 degrees above optimum",
             commonErrors: ["Adding temperatures instead of subtracting."],
@@ -1092,16 +1347,133 @@ export const lesson222b: Lesson = {
               {
                 kind: "principle",
                 name: "Structure determines function",
-                statement: "The active site shape complements the substrate, enabling specific binding and catalysis.",
+                statement:
+                  "The active site shape complements the substrate, enabling specific binding and catalysis.",
               },
             ],
             steps: [
-              { reasoning: "Folding creates a specific active site on the enzyme surface.", marks: 1, markCode: "M" },
-              { reasoning: "The substrate fits the active site because their shapes are complementary.", marks: 1, markCode: "M" },
-              { reasoning: "Correct binding allows formation of the enzyme-substrate complex and catalysis.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Folding creates a specific active site on the enzyme surface.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The substrate fits the active site because their shapes are complementary.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Correct binding allows formation of the enzyme-substrate complex and catalysis.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The 3D shape forms a complementary active site for substrate binding and catalysis.",
+            finalAnswer:
+              "The 3D shape forms a complementary active site for substrate binding and catalysis.",
             commonErrors: ["Saying enzymes work with any substrate."],
+          },
+        },
+        {
+          id: "ciealb-u2-amino-acids-protein-structure-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table summarises the four levels of protein structure.",
+          figure: acctTable(
+            ["Level", "Description", "Bonds / forces involved"],
+            [
+              ["Primary", "Linear sequence of amino acids", "Peptide bonds"],
+              [
+                "Secondary",
+                "Local α-helix or β-pleated sheet folds",
+                "Hydrogen bonds",
+              ],
+              [
+                "Tertiary",
+                "3D folding of one polypeptide chain",
+                "Disulfide bridges, ionic, hydrophobic, hydrogen bonds",
+              ],
+              [
+                "Quaternary",
+                "Several polypeptide chains assembled",
+                "Same interactions, including between chains",
+              ],
+            ],
+            { caption: "Levels of protein structure" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Name the level of structure that describes two or more polypeptide chains assembled together.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "An enzyme is heated above its optimum temperature. State which levels of structure are most directly disrupted and describe the effect on its function.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why a change in a single R-group can alter protein function even if the primary sequence length stays the same.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Structure determines function",
+                statement:
+                  "Tertiary and quaternary bonds maintain the active-site shape; changing R-groups changes folding and therefore function.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Quaternary structure = multiple polypeptide chains assembled.",
+                working: "\\text{Quaternary}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Heat breaks the bonds maintaining tertiary and quaternary structure.",
+                working: "\\text{tertiary and quaternary bonds break}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The chain unfolds, the active site deforms and the enzyme can no longer bind substrate → function lost (denaturation).",
+                working:
+                  "\\text{active site deforms} \\to \\text{function lost}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The R-group determines the bonds/interactions that fold the chain, so a changed R-group can change the 3D shape and active site.",
+                working:
+                  "\\text{R-group} \\to \\text{folding} \\to \\text{shape/function}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) quaternary (b) tertiary and quaternary bonds break — the protein unfolds, the active site deforms and function is lost (c) the R-group controls folding interactions, so a change can alter the 3D shape and hence function",
+            commonErrors: [
+              "Saying primary structure is destroyed by heat — peptide bonds are not broken.",
+            ],
           },
         },
       ],

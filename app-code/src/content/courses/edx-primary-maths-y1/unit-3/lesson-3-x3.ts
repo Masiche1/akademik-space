@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure } from "../figures.ts";
 
 export const exam33: Lesson = {
   id: "edpm1-u3-exam3",
@@ -342,6 +343,83 @@ export const exam33: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u3-x3-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line counts in 5s but one number is missing. What number is missing?",
+          figure: numberLineFigure({
+            from: 5,
+            to: 30,
+            step: 5,
+            labels: { 20: "?" },
+            caption: "5, 10, 15, ?, 25, 30",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 20 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "5 times table",
+                statement: "Counting in 5s: 15 + 5 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +5: 15, then 20, then 25.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "20",
+          },
+        },
+        {
+          id: "edpm1-u3-x3-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The pictogram shows favourite pets. The key says 1 paw = 2 children. How many children chose Cats?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite pets",
+                columns: ["Pet", "Paws"],
+                rows: [
+                  ["Cats", "5"],
+                  ["Dogs", "3"],
+                  ["Fish", "2"],
+                ],
+              },
+            ],
+            caption: "Key: 1 paw = 2 children.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Children choosing cats", answer: 10 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Pictogram key",
+                statement: "Cats have 5 paws; 5 × 2 = 10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Find Cats in the table (5 paws) and multiply by the key: 5 × 2 = 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "10 children",
           },
         },
       ],

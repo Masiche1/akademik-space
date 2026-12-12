@@ -583,7 +583,8 @@ export const lesson51: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Sceptic: exaggerated, regional differences persist.",
+                reasoning:
+                  "Sceptic: exaggerated, regional differences persist.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -618,7 +619,8 @@ export const lesson51: Lesson = {
             },
             {
               label: "d",
-              prompt: "Evaluate the claim that globalisation produces a single homogeneous world culture.",
+              prompt:
+                "Evaluate the claim that globalisation produces a single homogeneous world culture.",
               marks: 3,
             },
           ],
@@ -987,7 +989,10 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Resist corporate dominance and protect local culture" },
+              {
+                id: "a",
+                text: "Resist corporate dominance and protect local culture",
+              },
               { id: "b", text: "Increase labour migration" },
               { id: "c", text: "Promote free trade agreements" },
               { id: "d", text: "Abolish all nation-states" },
@@ -1044,8 +1049,7 @@ export const lesson51: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Transnational cultural and economic ties",
+            finalAnswer: "**(d)** Transnational cultural and economic ties",
             commonErrors: ["Thinking they sever origin ties."],
           },
         },
@@ -1101,7 +1105,11 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "45% of 800 = 0.45 x 800.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "45% of 800 = 0.45 x 800.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "= 360.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "360",
@@ -1299,7 +1307,8 @@ export const lesson51: Lesson = {
             },
             {
               label: "d",
-              prompt: "Evaluate the view that globalisation makes identities homogeneous.",
+              prompt:
+                "Evaluate the view that globalisation makes identities homogeneous.",
               marks: 2,
             },
           ],

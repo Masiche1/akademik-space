@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "myl5u1",
   code: "1",
   title: "Analysing Complex Texts",
-  description: "Analyse complex literary texts — narrative perspective, symbolism, ambiguity, intertextuality — and evaluate sophisticated authorial choices.",
+  description:
+    "Analyse complex literary texts — narrative perspective, symbolism, ambiguity, intertextuality — and evaluate sophisticated authorial choices.",
   lessons: [lesson11, lesson12, lesson13],
 };

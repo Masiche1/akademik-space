@@ -1,4 +1,8 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  graphFigure,
+  rightTriangleFigure,
+} from "../../cie-igcse-maths/figures.ts";
 
 export const lesson53: Lesson = {
   id: "aahl-u5-lesson-5-3",
@@ -48,6 +52,48 @@ export const lesson53: Lesson = {
           {
             heading: "Reducing the number of variables",
             body: "If the equation has too many variables (such as $V=\\frac13\\pi r^2h$ for a cone), eliminate one with a geometric relation, such as similar triangles, before differentiating. Signs matter: a decreasing quantity has a negative rate.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 4], y: [-0.5, 4.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [3, 0],
+                    [1.5, 4],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "segment",
+                  from: [1.5, 0],
+                  to: [1.5, 4],
+                  dashed: true,
+                  label: "$h$",
+                  labelOffset: [0.3, 0],
+                },
+                { t: "label", at: [0.7, -0.4], text: "$r$", offset: [0, 0] },
+                {
+                  t: "segment",
+                  from: [1.05, 1.2],
+                  to: [1.95, 1.2],
+                  dashed: true,
+                  label: "water",
+                  labelOffset: [0.3, 0.3],
+                },
+                {
+                  t: "label",
+                  at: [2.3, 0.6],
+                  text: "similar triangles: $\\frac{r_w}{h_w}=\\frac{r}{h}$",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Cross-section of a cone being filled: similar triangles relate the water radius $r_w$ and height $h_w$ to $r$ and $h$, eliminating one variable before differentiating.",
+            },
           },
         ],
         keyFormulas: [
@@ -1220,6 +1266,89 @@ export const lesson53: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u5-related-rates-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 5,
+          stem: "A $5$ m ladder leans against a vertical wall. The bottom of the ladder is $x$ metres from the wall and the top is $y$ metres above the ground, as shown. The bottom slides away from the wall at $\\frac{dx}{dt}=0.5$ m/s. When $x=3$, find $\\frac{dy}{dt}$.",
+          figure: rightTriangleFigure({
+            angle: "$\\theta$",
+            adjacent: "$x$",
+            opposite: "$y$",
+            hypotenuse: "$5$ m",
+            caption:
+              "Ladder as hypotenuse: $x^2+y^2=25$. Differentiate with respect to $t$ before substituting values.",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt: "Write down the equation linking $x$ and $y$.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Differentiate the equation with respect to $t$.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Find $\\frac{dy}{dt}$ when $x=3$ and $\\frac{dx}{dt}=0.5$.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Chain rule for rates",
+                statement:
+                  "$\\frac{d}{dt}(x^2)=2x\\frac{dx}{dt}$ — differentiate first, substitute second.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Pythagoras on the right triangle.",
+                working: "$x^2+y^2=25$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Differentiate both sides with respect to $t$, applying the chain rule to both variables.",
+                working: "$2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0$",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "When $x=3$, $y=4$; substitute all known values.",
+                working:
+                  "$2(3)(0.5)+2(4)\\frac{dy}{dt}=0\\Rightarrow 3+8\\frac{dy}{dt}=0$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Solve; the negative sign means the top is sliding down.",
+                working: "$\\frac{dy}{dt}=-\\frac38$ m/s",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $x^2+y^2=25$ (b) $2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0$ (c) $-\\frac38$ m/s",
+            commonErrors: [
+              "Substituting $x=3$ before differentiating, which removes the $\\frac{dx}{dt}$ term.",
+              "Dropping the negative sign — the top of the ladder moves downward.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1236,6 +1365,34 @@ export const lesson53: Lesson = {
           {
             heading: "Global optimisation and parameters",
             body: "For a problem on a restricted domain, compare the values at stationary points with the values at the endpoints. For a family such as $f_n(x)=x^ne^{-x}$ keep $n$ symbolic; your answers are expressions in $n$ that you can check with a particular value.",
+            figure: graphFigure({
+              x: [-2.5, 2.5],
+              y: [-2.5, 2.5],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-2, -2],
+                    [-1.5, -1.125],
+                    [-1, 2],
+                    [-0.5, 1.375],
+                    [0, 0],
+                    [0.5, -1.375],
+                    [1, -2],
+                    [1.5, -1.125],
+                    [2, 2],
+                  ],
+                  label: "$y=x^3-3x$",
+                },
+              ],
+              points: [
+                { at: [-1, 2], label: "maximum" },
+                { at: [1, -2], label: "minimum" },
+                { at: [0, 0], label: "point of inflection" },
+              ],
+              caption:
+                "$f'(x)=3x^2-3=0$ at $x=\\pm1$; $f''(\\pm1)=\\pm6$ classifies them, and $f''$ changes sign at the origin.",
+            }),
           },
         ],
         keyFormulas: [
@@ -2325,6 +2482,103 @@ export const lesson53: Lesson = {
             commonErrors: [
               "Differentiating $e^{-x}$ as $e^{-x}$ (missing the minus sign).",
               "Reporting $f'(2)$ instead of $f(2)$.",
+            ],
+          },
+        },
+        {
+          id: "aahl-u5-higher-optimization-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 5,
+          stem: "The graph shows the cubic function $f(x)=x^3-3x$ with its stationary points marked.",
+          figure: graphFigure({
+            x: [-2.5, 2.5],
+            y: [-2.5, 2.5],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-2, -2],
+                  [-1.5, -1.125],
+                  [-1, 2],
+                  [-0.5, 1.375],
+                  [0, 0],
+                  [0.5, -1.375],
+                  [1, -2],
+                  [1.5, -1.125],
+                  [2, 2],
+                ],
+                label: "$y=x^3-3x$",
+              },
+            ],
+            points: [
+              { at: [-1, 2], label: "local max" },
+              { at: [1, -2], label: "local min" },
+              { at: [0, 0], label: "point of inflection" },
+            ],
+            caption: "Stationary points occur where $f'(x)=3x^2-3=0$.",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Find the $x$-coordinates of the stationary points and the corresponding values of $f$.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Classify each stationary point using the second derivative test.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Second derivative test",
+                statement:
+                  "$f'(a)=0$; $f''(a)>0$ gives a minimum, $f''(a)<0$ a maximum.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Solve $f'(x)=3x^2-3=0$.",
+                working: "$x=\\pm1$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Evaluate $f$ at both points.",
+                working: "$f(-1)=2,\\quad f(1)=-2$",
+                marks: 2,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Compute $f''(x)=6x$ and evaluate at the stationary points.",
+                working: "$f''(-1)=-6<0,\\quad f''(1)=6>0$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Apply the test: negative $f''$ is a maximum, positive is a minimum.",
+                working: "$(-1,2)$ maximum; $(1,-2)$ minimum",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $x=-1$ gives $f=2$; $x=1$ gives $f=-2$ (b) $(-1,2)$ maximum, $(1,-2)$ minimum",
+            commonErrors: [
+              "Reporting the $x$-coordinates as the stationary points without the $y$-values.",
+              "Reversing the second derivative test — $f''<0$ is a maximum, not a minimum.",
             ],
           },
         },

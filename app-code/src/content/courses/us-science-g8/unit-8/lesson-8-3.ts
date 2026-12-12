@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, atomFigure, dataGraph } from "../figures.ts";
 
 export const lesson83: Lesson = {
   id: "s8-u8-lesson-8-3",
@@ -53,10 +54,12 @@ export const lesson83: Lesson = {
           {
             heading: "Resistance evolution",
             body: "Antibiotic resistance is natural selection in action:\n\n1. **Variation**: some bacteria have resistance genes (random mutation).\n2. **Selection pressure**: antibiotic kills susceptible bacteria.\n3. **Differential survival**: resistant bacteria survive.\n4. **Reproduction**: resistant bacteria multiply → resistance spreads.",
+            figure: acctTable(["Key point"], [["Variation: some bacteria have resistance genes (random mutation)."],["Selection pressure: antibiotic kills susceptible bacteria."],["Differential survival: resistant bacteria survive."],["Reproduction: resistant bacteria multiply → resistance spreads."]], { caption: "Resistance evolution" }),
           },
           {
             heading: "Implications",
             body: "- Overuse of antibiotics accelerates resistance.\n- Resistant infections are harder to treat.\n- Need for new antibiotics and better stewardship.\n- Vaccines and hygiene reduce need for antibiotics.",
+            figure: acctTable(["Key point"], [["Overuse of antibiotics accelerates resistance."],["Resistant infections are harder to treat."],["Need for new antibiotics and better stewardship."],["Vaccines and hygiene reduce need for antibiotics."]], { caption: "Implications" }),
           },
         ],
         keyFormulas: [
@@ -77,6 +80,7 @@ export const lesson83: Lesson = {
           problem: "Why do doctors tell patients to finish antibiotic courses?",
           solution:
             "Incomplete courses leave resistant bacteria that can multiply.",
+          figure: acctTable(["Key point"], [["Incomplete courses leave resistant bacteria that can multiply."]], { caption: "Why do doctors tell patients to finish antibiotic courses?" }),
         },
       },
       questions: [
@@ -264,10 +268,12 @@ export const lesson83: Lesson = {
           {
             heading: "Genetic diversity",
             body: "**Genetic diversity** is critical for population survival:\n\n- More diversity = more adaptability to change.\n- Low diversity = higher extinction risk.\n- **Inbreeding depression**: reduced fitness from related breeding.\n- **Bottleneck effect**: population crash → lost diversity.",
+            figure: acctTable(["Key point"], [["More diversity = more adaptability to change."],["Low diversity = higher extinction risk."],["Inbreeding depression: reduced fitness from related breeding."],["Bottleneck effect: population crash → lost diversity."]], { caption: "Genetic diversity" }),
           },
           {
             heading: "Conservation strategies",
             body: "- **Protected areas**: preserve habitats and gene pools.\n- **Captive breeding**: maintain genetic diversity in zoos.\n- **Corridors**: connect populations for gene flow.\n- **Reintroduction**: return species to wild.\n- **Genetic rescue**: introduce new individuals to increase diversity.",
+            figure: acctTable(["Key point"], [["Protected areas: preserve habitats and gene pools."],["Captive breeding: maintain genetic diversity in zoos."],["Corridors: connect populations for gene flow."],["Reintroduction: return species to wild."]], { caption: "Conservation strategies" }),
           },
         ],
         keyFormulas: [
@@ -288,6 +294,7 @@ export const lesson83: Lesson = {
           problem: "Why do conservationists worry about small populations?",
           solution:
             "Small populations lose genetic diversity → less adaptability → higher extinction risk.",
+          figure: acctTable(["Key point"], [["Small populations lose genetic diversity → less adaptability → higher extinctio…"]], { caption: "Why do conservationists worry about small populations?" }),
         },
       },
       questions: [
@@ -483,10 +490,12 @@ export const lesson83: Lesson = {
           {
             heading: "Evolution summary",
             body: "**Evolution** = change in allele frequencies over generations.\n\nKey mechanisms:\n- **Natural selection**: advantageous traits increase in frequency.\n- **Genetic drift**: random changes (especially in small populations).\n- **Gene flow**: movement of alleles between populations.\n- **Mutation**: source of new alleles.",
+            figure: acctTable(["Key point"], [["Natural selection: advantageous traits increase in frequency."],["Genetic drift: random changes (especially in small populations)."],["Gene flow: movement of alleles between populations."],["Mutation: source of new alleles."]], { caption: "Evolution summary" }),
           },
           {
             heading: "Evidence synthesis",
             body: "Multiple lines of evidence support evolution:\n\n- Fossil record\n- Comparative anatomy\n- Embryology\n- Biogeography\n- Molecular biology\n\nThese independent lines all point to common ancestry and descent with modification.",
+            figure: atomFigure({ caption: "Evidence synthesis" }),
           },
         ],
         keyFormulas: [
@@ -507,6 +516,7 @@ export const lesson83: Lesson = {
           problem: "Summarize how all evidence lines support evolution.",
           solution:
             "Fossils show transitions; anatomy shows homology; DNA shows relatedness — all consistent with common ancestry.",
+          figure: atomFigure({ caption: "Summarize how all evidence lines support evolution." }),
         },
       },
       questions: [
@@ -680,6 +690,43 @@ export const lesson83: Lesson = {
             finalAnswer:
               "(a) Trait increases fitness (b) Survival/reproduction (c) Compare with/without (d) Higher fitness supports.",
             commonErrors: ["Not testing fitness."],
+          },
+        },
+        {
+          id: "s8-u8-synthesis-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Applied Evolution: Antibiotic Resistance and Conservation — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

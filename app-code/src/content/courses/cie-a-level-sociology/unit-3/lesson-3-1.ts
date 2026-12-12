@@ -365,7 +365,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "It emphasises class conflict" },
               { id: "b", text: "It recognises all family diversity" },
-              { id: "c", text: "It ignores conflict and exploitation inside the family" },
+              {
+                id: "c",
+                text: "It ignores conflict and exploitation inside the family",
+              },
               { id: "d", text: "It denies the family has functions" },
             ],
             correctChoiceId: "c",
@@ -537,7 +540,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "It fully supports gender equality" },
               { id: "b", text: "It praises all family forms equally" },
-              { id: "c", text: "It ignores structural causes of poverty and blames mothers" },
+              {
+                id: "c",
+                text: "It ignores structural causes of poverty and blames mothers",
+              },
               { id: "d", text: "It ignores the nuclear family" },
             ],
             correctChoiceId: "c",
@@ -604,10 +610,15 @@ export const lesson31: Lesson = {
           totalMarks: 10,
           stem: "Functionalist and New Right views.",
           parts: [
-            { label: "a", prompt: "State Murdock's four functions of the family.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State Murdock's four functions of the family.",
+              marks: 2,
+            },
             {
               label: "b",
-              prompt: "Explain Parsons' idea that the nuclear family 'fits' industrial society.",
+              prompt:
+                "Explain Parsons' idea that the nuclear family 'fits' industrial society.",
               marks: 2,
             },
             {
@@ -617,7 +628,8 @@ export const lesson31: Lesson = {
             },
             {
               label: "d",
-              prompt: "Evaluate functionalist and New Right perspectives on the family.",
+              prompt:
+                "Evaluate functionalist and New Right perspectives on the family.",
               marks: 3,
             },
           ],
@@ -692,8 +704,7 @@ export const lesson31: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "(a) functions (b) fit (c) New Right (d) evaluation",
+            finalAnswer: "(a) functions (b) fit (c) New Right (d) evaluation",
           },
         },
       ],
@@ -998,7 +1009,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It provides free education" },
-              { id: "b", text: "It teaches children to accept hierarchy and private property" },
+              {
+                id: "b",
+                text: "It teaches children to accept hierarchy and private property",
+              },
               { id: "c", text: "It challenges all authority" },
               { id: "d", text: "It has no social function" },
             ],
@@ -1153,7 +1167,11 @@ export const lesson31: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Multiply hourly rate by hours.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Multiply hourly rate by hours.",
+                marks: 1,
+                markCode: "AO1",
+              },
               {
                 reasoning: "20 x 15 = 300 dollars per week.",
                 marks: 1,
@@ -1274,8 +1292,16 @@ export const lesson31: Lesson = {
           totalMarks: 10,
           stem: "Marxist, feminist and postmodern views.",
           parts: [
-            { label: "a", prompt: "Explain the Marxist view of the family's role.", marks: 3 },
-            { label: "b", prompt: "Explain the feminist view of the family.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Explain the Marxist view of the family's role.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Explain the feminist view of the family.",
+              marks: 3,
+            },
             {
               label: "c",
               prompt: "Explain the postmodern view of family diversity.",
@@ -1358,7 +1384,8 @@ export const lesson31: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "(a) Marxist (b) feminist (c) postmodern (d) comparison",
+            finalAnswer:
+              "(a) Marxist (b) feminist (c) postmodern (d) comparison",
           },
         },
       ],

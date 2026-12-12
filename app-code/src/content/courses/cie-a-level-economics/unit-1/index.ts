@@ -8,6 +8,7 @@ export const unit1: Unit = {
   id: "ciealecon-u1",
   code: "1",
   title: "Microeconomics",
-  description: "Demand/supply, elasticity, market failure, government intervention.",
+  description:
+    "Demand/supply, elasticity, market failure, government intervention.",
   lessons: [lesson411, lesson412, lesson413, lesson414],
 };

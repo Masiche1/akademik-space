@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Poetry, Plays and Formal Writing",
   description:
     "Year 3 extension: poetry features, types and performance; playscripts and stage directions; writing poems and formal letters; editing and peer review.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

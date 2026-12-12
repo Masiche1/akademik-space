@@ -50,6 +50,35 @@ export const lesson62: Lesson = {
           {
             heading: "The regression line",
             body: "The least-squares regression line of $y$ on $x$ is $y=a+bx$ where $b=\\frac{S_{xy}}{S_{xx}}$ and $a=\\bar{y}-b\\bar{x}$. It minimises the sum of squared vertical deviations. To predict $y$ for a new $x$, substitute into the equation — but only within or near the range of observed data (interpolation, not extrapolation).",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 8], y: [-1, 12] },
+              grid: true,
+              axes: true,
+              elements: [
+                { t: "point", at: [1, 3.4] },
+                { t: "point", at: [2, 4.2] },
+                { t: "point", at: [3, 6.1] },
+                { t: "point", at: [4, 7.3] },
+                { t: "point", at: [5, 8.9] },
+                { t: "point", at: [6, 10.2] },
+                {
+                  t: "line",
+                  through: [
+                    [0, 2],
+                    [7, 10.75],
+                  ],
+                },
+                {
+                  t: "label",
+                  at: [6.6, 10.9],
+                  text: "$y=1.25x+2$",
+                  offset: [0.4, 0.3],
+                },
+              ],
+              caption:
+                "The regression line $y=a+bx$ is the line of best fit through the scatter of data points.",
+            },
           },
           {
             heading: "Correlation is not causation",
@@ -326,6 +355,134 @@ export const lesson62: Lesson = {
               "Accept $r=0.65$; the line can be written $6y=5x+23$.",
           },
         },
+        {
+          id: "edial-maths-u6-corr-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The scatter diagram shows the data with the regression line of $y$ on $x$. Use the diagram to estimate the value of $y$ when $x=6$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 12] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [1, 3.4] },
+              { t: "point", at: [2, 4.2] },
+              { t: "point", at: [3, 6.1] },
+              { t: "point", at: [4, 7.3] },
+              { t: "point", at: [5, 8.9] },
+              { t: "point", at: [6, 10.2] },
+              {
+                t: "line",
+                through: [
+                  [0, 2],
+                  [7, 10.75],
+                ],
+              },
+              {
+                t: "label",
+                at: [6.6, 10.9],
+                text: "$y=1.25x+2$",
+                offset: [0.4, 0.3],
+              },
+              { t: "segment", from: [6, 0], to: [6, 9.5], dashed: true },
+              { t: "point", at: [6, 9.5], label: "?", labelOffset: [0.5, 0] },
+            ],
+            caption:
+              "Read the predicted value on the regression line at $x=6$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "y", answer: 9.5, tolerance: 0.2 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Regression line",
+                statement:
+                  "The predicted value of $y$ is found by substituting $x$ into $y=a+bx$ — read it off the line on the diagram.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "At $x=6$ the regression line gives $y=1.25(6)+2=7.5+2=9.5$; the dashed line on the diagram meets the curve at this height.",
+                working: "y=1.25(6)+2=9.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the predicted value.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$y\\approx9.5$",
+            commonErrors: [
+              "Reading the nearest data point ($y\\approx10.2$) instead of the regression line.",
+              "Extrapolating far beyond the data range without comment.",
+            ],
+            examinerNote:
+              "Accept values in the range $9.3$–$9.7$ read from the graph.",
+          },
+        },
+        {
+          id: "edial-maths-u6-corr-q6",
+          difficulty: "challenge",
+          totalMarks: 1,
+          stem: "The diagram shows a scatter diagram of $y$ against $x$. Which value is the most likely value of the product moment correlation coefficient $r$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4, 4], y: [-1, 9] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [-2, 4] },
+              { t: "point", at: [-1.5, 2.5] },
+              { t: "point", at: [-1, 1.2] },
+              { t: "point", at: [0, 0.2] },
+              { t: "point", at: [1, 1.1] },
+              { t: "point", at: [1.5, 2.6] },
+              { t: "point", at: [2, 4.1] },
+            ],
+            caption:
+              "The points lie close to a U-shaped curve, symmetric about the $y$-axis.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$r\\approx1$" },
+              { id: "b", text: "$r\\approx0$" },
+              { id: "c", text: "$r\\approx-1$" },
+              { id: "d", text: "$r\\approx0.8$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "PMCC",
+                statement:
+                  "$r$ measures only **linear** association; a strong curved (non-linear) relationship can have $r\\approx0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The points follow a curve, not a straight line: as $x$ increases $y$ first decreases then increases, so there is no overall linear trend and $r\\approx0$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $r\\approx0$",
+            commonErrors: [
+              "Assuming the tight clustering of points means $r\\approx1$ — $r$ only detects linear correlation.",
+              "Choosing $r\\approx-1$ because the curve falls then rises.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -346,6 +503,24 @@ export const lesson62: Lesson = {
           {
             heading: "Worked pattern",
             body: "Tabulate $x$, $P(X=x)$, $xP(X=x)$ and $x^2P(X=x)$; sum the columns to get $E(X)$ and $E(X^2)$; then $\\text{Var}(X)=E(X^2)-[E(X)]^2$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Working table for $E(X)$ and $\\text{Var}(X)$",
+                  columns: ["$x$", "$P(X=x)$", "$xP(X=x)$", "$x^2P(X=x)$"],
+                  rows: [
+                    ["$1$", "$0.3$", "$0.3$", "$0.3$"],
+                    ["$2$", "$0.5$", "$1.0$", "$2.0$"],
+                    ["$4$", "$0.2$", "$0.8$", "$3.2$"],
+                    ["sum", "$1$", "$2.1$", "$5.5$"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption:
+                "Column sums give $E(X)=2.1$ and $E(X^2)=5.5$, so $\\text{Var}(X)=5.5-2.1^2=1.09$.",
+            },
           },
         ],
         keyFormulas: [
@@ -613,6 +788,125 @@ export const lesson62: Lesson = {
             ],
             examinerNote:
               "Accept decimal forms; £ amounts to 2 d.p. if required.",
+          },
+        },
+        {
+          id: "edial-maths-u6-rv-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the probability distribution of a discrete random variable $X$. Find $E(X)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Probability distribution of $X$",
+                columns: ["$x$", "$P(X=x)$", "$xP(X=x)$"],
+                rows: [
+                  ["$1$", "$0.1$", "$0.1$"],
+                  ["$2$", "$0.3$", "$0.6$"],
+                  ["$3$", "$0.4$", "$1.2$"],
+                  ["$4$", "$0.2$", "$0.8$"],
+                  ["sum", "$1$", "$2.7$"],
+                ],
+                strongRows: [4],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "E(X)", answer: 2.7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Expectation",
+                statement:
+                  "$E(X)=\\sum xP(X=x)$ — sum the last column of the table.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the column sum $\\sum xP(X=x)$ from the table.",
+                working: "E(X)=0.1+0.6+1.2+0.8=2.7",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "State $E(X)$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$E(X)=2.7$",
+            commonErrors: [
+              "Summing the probabilities column instead of the $xP(X=x)$ column.",
+              "Using the mode or median of the table rather than the weighted mean.",
+            ],
+          },
+        },
+        {
+          id: "edial-maths-u6-rv-q6",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A discrete random variable $X$ has the probability distribution shown. Find $E(2X-1)$ and $\\text{Var}(X)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Probability distribution of $X$",
+                columns: ["$x$", "$P(X=x)$", "$x^2P(X=x)$"],
+                rows: [
+                  ["$1$", "$0.2$", "$0.2$"],
+                  ["$2$", "$0.3$", "$1.2$"],
+                  ["$3$", "$0.3$", "$2.7$"],
+                  ["$4$", "$0.2$", "$3.2$"],
+                  ["sum", "$1$", "$7.3$"],
+                ],
+                strongRows: [4],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "E(2X-1)", answer: 4 },
+              { label: "Var(X)", answer: 1.05 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Linear transformation",
+                statement:
+                  "$E(2X-1)=2E(X)-1$; $\\text{Var}(X)=E(X^2)-[E(X)]^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$E(X)=1(0.2)+2(0.3)+3(0.3)+4(0.2)=0.2+0.6+0.9+0.8=2.5$.",
+                working: "E(X)=2.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$E(2X-1)=2(2.5)-1=4$.",
+                working: "E(2X-1)=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "From the table $E(X^2)=7.3$; $\\text{Var}(X)=7.3-2.5^2=7.3-6.25=1.05$.",
+                working: "\\text{Var}(X)=1.05",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$E(2X-1)=4$, $\\text{Var}(X)=1.05$",
+            commonErrors: [
+              "Applying the $-1$ inside the variance — $\\text{Var}(2X-1)=4\\,\\text{Var}(X)$, but the question asks for $\\text{Var}(X)$.",
+              "Using $E(X)^2$ incorrectly or forgetting to subtract.",
+            ],
           },
         },
       ],

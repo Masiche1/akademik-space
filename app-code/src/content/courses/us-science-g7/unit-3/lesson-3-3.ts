@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, earthLayersFigure, forcesFigure } from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "s7-u3-lesson-3-3",
@@ -59,10 +60,12 @@ export const lesson33: Lesson = {
           {
             heading: "Why resources are in some places and not others",
             body: "Natural resources are not spread evenly over Earth because they form by specific geologic processes in specific places.\n\n- **Fossil fuels** formed from marine organisms and swamp plants buried in certain sedimentary basins over millions of years.\n- **Metal ores** such as copper and gold collect where magma, hot water or plate collisions concentrated the minerals.\n- **Fresh water** depends on climate, mountains and rivers, so it is plentiful in some regions and scarce in deserts.\n- **Fertile soil** forms from weathered rock and decayed organisms over thousands of years, and is best on flat plains and river valleys.",
+            figure: earthLayersFigure({ boundary: true, caption: "Why resources are in some places and not others" }),
           },
           {
             heading: "Effects on people",
             body: "Places with a large share of a valuable resource may become wealthy or contested, while others must trade for it. The distribution can also change with time: new technology, discovery and depletion change which resources can be used. Comparing a region's **share of a resource** with its **share of the population** shows how uneven the distribution is.\n\n$$\\text{share}=\\frac{\\text{part}}{\\text{whole}}\\times100\\%$$",
+            figure: acctTable(["Key point"], [["Places with a large share of a valuable resource may become wealthy or conteste…"],["The distribution can also change with time: new technology, discovery and deple…"],["Comparing a region's share of a resource with its share of the population shows…"],["share = part whole 100\\"]], { caption: "Effects on people" }),
           },
         ],
         keyFormulas: [
@@ -85,6 +88,7 @@ export const lesson33: Lesson = {
           problem:
             "A country has 12 million tons of a mineral. World reserves are 150 million tons. What percent of world reserves is in this country?",
           solution: "Share $=\\dfrac{12}{150}\\times100\\%=8\\%$.",
+          figure: acctTable(["Key point"], [["Share = 12 150 100\\ =8\\ ."]], { caption: "A country has 12 million tons of a mineral. World reserves are 150 mi…" }),
         },
       },
       questions: [
@@ -377,10 +381,12 @@ export const lesson33: Lesson = {
           {
             heading: "Natural hazards",
             body: "**Natural hazards** such as earthquakes, volcanic eruptions, tsunamis, hurricanes and floods can cause great harm. Some are linked to plate motion, and some to weather and water.\n\nScientists study the **patterns** of past events to make forecasts. Volcanoes and hurricanes can be forecast days or weeks ahead using data from satellites and sensors. Earthquakes can be mapped by risk, but cannot yet be predicted precisely. Forecasts help people prepare with warnings, evacuation plans and **engineering designs** such as earthquake-resistant buildings.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Natural hazards" }),
           },
           {
             heading: "Human impact and per-capita use",
             body: "Human activities change Earth's land, water, air and living things. Clearing forests, burning fossil fuels, farming and building cities all change ecosystems. As the population grows and each person uses more resources, the total impact grows.\n\n**Per-capita** means per person.\n\n$$\\text{per-capita use}=\\frac{\\text{total use}}{\\text{population}}$$\n\nTotal use equals per-capita use times population. People can reduce harm by conserving, recycling, and using renewable resources.",
+            figure: acctTable(["Key point"], [["Human activities change Earth's land, water, air and living things."],["Clearing forests, burning fossil fuels, farming and building cities all change…"],["As the population grows and each person uses more resources, the total impact g…"],["Per-capita means per person."]], { caption: "Human impact and per-capita use" }),
           },
         ],
         keyFormulas: [
@@ -405,6 +411,7 @@ export const lesson33: Lesson = {
             "A city of 50,000 people uses 15,000,000 liters of water per day. Calculate the per-capita use.",
           solution:
             "Per-capita use $=\\dfrac{15{,}000{,}000}{50{,}000}=300\\text{ L per person per day}$.",
+          figure: acctTable(["Key point"], [["Per-capita use = 15 , 000 , 000 50 , 000 =300 L per person per day ."]], { caption: "A city of 50,000 people uses 15,000,000 liters of water per day. Calc…" }),
         },
       },
       questions: [
@@ -673,6 +680,42 @@ export const lesson33: Lesson = {
             ],
             examinerNote:
               "(b) Allow 92 or 92%. Allow ecf from (a). (c) and (d) allow any valid ideas.",
+          },
+        },
+        {
+          id: "s7-u3-hazards-human-impact-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Resources and Hazards — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -32,6 +32,22 @@ export const lesson102: Lesson = {
           {
             heading: "Algebra skills",
             body: "Expand brackets, collect like terms, solve linear equations by inverse operations, substitute into formulae, and find terms of sequences.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Stage 8 algebra skills",
+                  columns: ["Skill", "Example"],
+                  rows: [
+                    ["Expand brackets", "$3(x+2) = 3x+6$"],
+                    ["Collect like terms", "$2x + 5x = 7x$"],
+                    ["Solve equation", "$3x+7=22 \Rightarrow x=5$"],
+                    ["Substitute", "$y=2x+1$ at $x=4 \Rightarrow y=9$"],
+                    ["Sequence nth term", "$a_n = a_1 + (n-1)d$"],
+                  ],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -46,9 +62,120 @@ export const lesson102: Lesson = {
             "Solve $3x + 7 = 22$ and find the 10th term of 5, 9, 13, ...",
           solution:
             "$3x = 15 \\Rightarrow x = 5$. Common difference 4: $a_{10} = 5 + 9 \\times 4 = 41$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two algebra tasks",
+                columns: ["Task", "Working", "Answer"],
+                rows: [
+                  ["Solve $3x+7=22$", "$3x = 15$", "$x = 5$"],
+                  [
+                    "$a_{10}$ of $5,9,13,\\ldots$",
+                    "$d=4$, $5+9\\times4$",
+                    "$41$",
+                  ],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s8-a-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the steps for solving an equation. Work out the value of $x$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving $5x - 4 = 21$",
+                columns: ["Step", "Equation", "Operation"],
+                rows: [
+                  ["Start", "$5x - 4 = 21$", "—"],
+                  ["Add $4$", "$5x = 25$", "+4 both sides"],
+                  ["Divide by $5$", "$x = ?$", "÷5"],
+                ],
+              },
+            ],
+          },
+          response: { type: "numeric", parts: [{ label: "x", answer: 5 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Inverse operations",
+                statement: "Undo subtraction first, then division.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$5x = 25 \\Rightarrow x = 5$.",
+                working: "x=5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $5(5) - 4 = 21$ ✓.",
+                working: "check",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "$x = 5$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$x = 5$",
+            commonErrors: ["Dividing first: $x - 4 = 21$ is wrong order."],
+          },
+        },
+        {
+          id: "cilm-u10-s8-a-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the first four terms of a sequence. Which expression gives the $n$th term?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sequence",
+                columns: ["Term", "$a_1$", "$a_2$", "$a_3$", "$a_4$"],
+                rows: [["Value", "$5$", "$9$", "$13$", "$17$"]],
+              },
+            ],
+            caption: "Common difference $d = 4$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$4n + 1$" },
+              { id: "b", text: "$4n + 5$" },
+              { id: "c", text: "$5n + 4$" },
+              { id: "d", text: "$n + 4$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Arithmetic nth term",
+                statement: "$a_n = a_1 + (n-1)d = 5 + (n-1)4 = 4n+1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$n=1$: $4(1)+1 = 5$ ✓; $n=4$: $17$ ✓.",
+                working: "4n+1",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $4n+1$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(a)** $4n + 1$",
+            commonErrors: ["Using $a_n = a_1 + nd$ gives $4n+5$."],
+          },
+        },
         {
           id: "cilm-u10-s8-a-q1",
           difficulty: "foundation",
@@ -570,6 +697,24 @@ export const lesson102: Lesson = {
           {
             heading: "Graphs",
             body: "Cartesian coordinates, plotting points, gradient $= \\frac{\\text{rise}}{\\text{run}}$, y-intercept, equation of a line $y = mx + c$.",
+            figure: {
+              kind: "graph",
+              x: [-1, 6],
+              y: [-2, 12],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 2, b: 2, c: 0 },
+                  label: "$y = 2x+2$",
+                },
+              ],
+              points: [
+                { at: [0, 2], label: "$(0,2)$ intercept" },
+                { at: [4, 10], label: "$(4,10)$" },
+              ],
+              caption:
+                "Gradient $m = \\frac{10-2}{4-0} = 2$; $y$-intercept $c = 2$.",
+            },
           },
         ],
         keyFormulas: [
@@ -580,9 +725,133 @@ export const lesson102: Lesson = {
           problem:
             "Find gradient and equation of line through (0, 2) and (4, 10).",
           solution: "$m = (10-2)/(4-0) = 2$; $c = 2$; equation $y = 2x + 2$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 6],
+            y: [-2, 12],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 2, c: 0 },
+                label: "$y = 2x+2$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 2],
+                  [4, 10],
+                ],
+              },
+            ],
+            caption:
+              "$m = \\frac{\\text{rise}}{\\text{run}} = \\frac{8}{4} = 2$.",
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s8-g-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows a straight line through $(0, 4)$ and $(2, 10)$. Which equation represents the line?",
+          figure: {
+            kind: "graph",
+            x: [-1, 5],
+            y: [-1, 12],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3, b: 4, c: 0 },
+                label: "line",
+              },
+            ],
+            points: [
+              { at: [0, 4], label: "$(0,4)$" },
+              { at: [2, 10], label: "$(2,10)$" },
+            ],
+            caption: "Find $m$ first, then read $c$ from the $y$-intercept.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$y = 3x + 4$" },
+              { id: "b", text: "$y = 4x + 3$" },
+              { id: "c", text: "$y = 3x - 4$" },
+              { id: "d", text: "$y = \\frac{1}{3}x + 4$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Line equation",
+                statement:
+                  "$y = mx + c$; $m = \\frac{10-4}{2-0} = 3$, $c = 4$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$m = 3$ and intercept $(0,4)$ gives $y = 3x+4$.",
+                working: "y=3x+4",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $y = 3x+4$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(a)** $y = 3x + 4$",
+            commonErrors: ["Swapping $m$ and $c$ — gradient is rise over run."],
+          },
+        },
+        {
+          id: "cilm-u10-s8-g-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the line through $(1, 2)$ and $(3, 8)$. Work out the gradient.",
+          figure: {
+            kind: "graph",
+            x: [0, 5],
+            y: [0, 10],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3, b: -1, c: 0 },
+                label: "line",
+              },
+            ],
+            points: [
+              { at: [1, 2], label: "$(1,2)$" },
+              { at: [3, 8], label: "$(3,8)$" },
+            ],
+            caption: "Gradient $= \\frac{\\text{rise}}{\\text{run}}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "gradient", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Gradient",
+                statement: "$m = \\frac{y_2-y_1}{x_2-x_1} = \\frac{8-2}{3-1}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$m = \\frac{6}{2} = 3$.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Gradient is $3$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$3$",
+            commonErrors: [
+              "Dividing run by rise: $\\frac{2}{6}$ is the reciprocal.",
+            ],
+          },
+        },
         {
           id: "cilm-u10-s8-g-q1",
           difficulty: "foundation",
@@ -1101,6 +1370,21 @@ export const lesson102: Lesson = {
           {
             heading: "Mixed practice",
             body: "Checkpoint questions combine solving equations, substituting into formulae and reading gradients and intercepts from $y = mx + c$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Mixed algebra & graphs",
+                  columns: ["Skill", "Key formula"],
+                  rows: [
+                    ["Solve equation", "$ax+b=c \\Rightarrow x=(c-b)/a$"],
+                    ["Substitute", "$y = mx + c$ at given $x$"],
+                    ["Gradient", "$m = \\frac{y_2-y_1}{x_2-x_1}$"],
+                    ["Intercept", "$c$ = value of $y$ at $x=0$"],
+                  ],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -1119,9 +1403,122 @@ export const lesson102: Lesson = {
           problem:
             "Find the gradient of the line through $(1, 3)$ and $(5, 11)$.",
           solution: "$m = \\frac{11 - 3}{5 - 1} = \\frac{8}{4} = 2$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 7],
+            y: [-2, 13],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 1, c: 0 },
+                label: "line",
+              },
+            ],
+            points: [
+              { at: [1, 3], label: "$(1,3)$" },
+              { at: [5, 11], label: "$(5,11)$" },
+            ],
+            caption: "Rise $= 8$, run $= 4$, so $m = 2$.",
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s8-mx-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows a line through $(0, -2)$ and $(3, 7)$. Work out the equation of the line in the form $y = mx + c$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 5],
+            y: [-3, 9],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3, b: -2, c: 0 },
+                label: "line",
+              },
+            ],
+            points: [
+              { at: [0, -2], label: "$(0,-2)$" },
+              { at: [3, 7], label: "$(3,7)$" },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Line equation",
+                statement: "$m = \\frac{7-(-2)}{3-0} = 3$; $c = -2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$m = 3$, $c = -2$ → $y = 3x - 2$.",
+                working: "y=3x-2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check $(3,7)$: $3(3)-2 = 7$ ✓.",
+                working: "check",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Equation: $y = 3x - 2$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$y = 3x - 2$",
+            commonErrors: ["Sign error on $c$ — intercept is $-2$, not $2$."],
+          },
+        },
+        {
+          id: "cilm-u10-s8-mx-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows values of $y$ for a linear relationship $y = mx + c$. Work out $m$ and $c$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Values of $y = mx + c$",
+                columns: ["$x$", "$0$", "$1$", "$2$"],
+                rows: [["$y$", "$5$", "$8$", "$11$"]],
+              },
+            ],
+            caption: "As $x$ increases by $1$, $y$ increases by $3$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "From table to equation",
+                statement:
+                  "$m = $ change in $y$ per unit $x$; $c = y$ at $x=0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$m = 3$ (from $5 \\to 8 \\to 11$); $c = 5$.",
+                working: "m=3, c=5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$y = 3x + 5$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$y = 3x + 5$",
+            commonErrors: ["Reading $c$ as the first non-zero $y$ value."],
+          },
+        },
         {
           id: "cilm-u10-s8-mx-q1",
           difficulty: "foundation",
@@ -1450,7 +1847,8 @@ export const lesson102: Lesson = {
               {
                 kind: "technique",
                 name: "Gradient sign",
-                statement: "Negative gradient means $y$ decreases as $x$ increases.",
+                statement:
+                  "Negative gradient means $y$ decreases as $x$ increases.",
               },
             ],
             steps: [

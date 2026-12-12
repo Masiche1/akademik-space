@@ -79,6 +79,20 @@ export const lesson23: Lesson = {
           problem: "Solve $2x+3y=12$ and $4x-y=10$.",
           solution:
             "From the second equation $y=4x-10$. Substitute: $2x+3(4x-10)=12$, so $14x-30=12$, $14x=42$, $x=3$. Then $y=4(3)-10=2$. Check: $2(3)+3(2)=12$ and $4(3)-2=10$. The solution is $(3,2)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Check the solution $(3,2)$",
+                columns: ["Equation", "Substitute $x=3$, $y=2$"],
+                rows: [
+                  ["$2x+3y=12$", "$2(3)+3(2)=6+6=12$"],
+                  ["$4x-y=10$", "$4(3)-2=12-2=10$"],
+                ],
+              },
+            ],
+            caption: "A solution must satisfy every equation in the system.",
+          },
         },
       },
       questions: [
@@ -353,6 +367,124 @@ export const lesson23: Lesson = {
               "Accept elimination in (b): multiply $a+c=120$ by $5$ and subtract from the second equation.",
           },
         },
+        {
+          id: "m8-u2-linear-systems-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the lines for the system $y=2x+1$ and $y=-x+7$. What is the solution of the system?",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [0, 9],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 1 },
+                label: "$y=2x+1$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -1, b: 7 },
+                label: "$y=-x+7$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$", answer: 2 },
+              { label: "$y$", answer: 5 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Solution of a system",
+                statement:
+                  "The solution is the point where the two lines intersect.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the coordinates of the intersection point on the graph.",
+                working: "(2,5)",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Check in both equations: $2(2)+1=5$ and $-(2)+7=5$.",
+                working: "x=2,\\ y=5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(2,5)$",
+            commonErrors: [
+              "Reading the intersection as $(5,2)$.",
+              "Reading a point where only one line crosses an axis.",
+            ],
+          },
+        },
+        {
+          id: "m8-u2-linear-systems-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The graph shows the lines for the system $y=3x+1$ and $y=3x-2$. How many solutions does the system have?",
+          figure: {
+            kind: "graph",
+            x: [0, 5],
+            y: [0, 20],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3, b: 1 },
+                label: "$y=3x+1$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3, b: -2 },
+                label: "$y=3x-2$",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "One solution" },
+              { id: "b", text: "No solution" },
+              { id: "c", text: "Infinitely many solutions" },
+              { id: "d", text: "Two solutions" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Parallel lines",
+                statement:
+                  "Lines with equal slopes and different $y$-intercepts never intersect, so the system has no solution.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Both lines have slope $3$ but different intercepts, so they are parallel and never meet.",
+                working: "3=3,\\ 1\\ne-2",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** No solution",
+            commonErrors: [
+              "Counting one solution because each equation has solutions by itself.",
+              "Confusing parallel lines with the same line (infinitely many solutions).",
+            ],
+          },
+        },
       ],
     },
     {
@@ -391,6 +523,32 @@ export const lesson23: Lesson = {
             "A line of best fit is $y=6x+52$ where $x$ is hours studied and $y$ is the test score. Predict the score for $2$ hours and interpret the slope.",
           solution:
             "$y=6(2)+52=64$. The slope $6$ means that each extra hour of study is associated with an increase of about $6$ points in the test score.",
+          figure: {
+            kind: "graph",
+            x: [0, 10],
+            y: [40, 120],
+            series: [
+              {
+                kind: "points",
+                label: "Scores",
+                points: [
+                  [1, 58],
+                  [2, 64],
+                  [3, 70],
+                  [4, 77],
+                  [5, 80],
+                  [6, 88],
+                  [8, 95],
+                  [9, 101],
+                ],
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 6, b: 52 },
+                label: "$y=6x+52$",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -673,6 +831,127 @@ export const lesson23: Lesson = {
             ],
             examinerNote:
               "In (e) accept any valid reason that mentions extrapolation beyond the data and a maximum possible score.",
+          },
+        },
+        {
+          id: "m8-u2-bivariate-data-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows how $60$ students get to school. What percent of Grade 7 students take the bus?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "How students get to school",
+                columns: ["", "Walk", "Bus", "Total"],
+                rows: [
+                  ["Grade 6", "$10$", "$20$", "$30$"],
+                  ["Grade 7", "$15$", "$15$", "$30$"],
+                  ["Total", "$25$", "$35$", "$60$"],
+                ],
+              },
+            ],
+            caption:
+              "Relative frequency $= \\frac{\\text{count}}{\\text{group total}}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Percent of Grade 7 students taking the bus",
+                answer: 50,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Relative frequency",
+                statement:
+                  "Divide the count in the category by the total of the group being asked about (the Grade 7 row total).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Grade 7 has $15$ bus riders out of $30$ students.",
+                working: "\\frac{15}{30}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Convert to a percent.",
+                working: "0.5=50\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$50\\%$",
+            commonErrors: [
+              "Dividing by the grand total: $\\frac{15}{60}=25\\%$.",
+              "Dividing by the bus column total: $\\frac{15}{35}$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u2-bivariate-data-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The scatter plot shows two numerical variables. Which statement describes the association?",
+          figure: {
+            kind: "graph",
+            x: [0, 8],
+            y: [0, 12],
+            series: [
+              {
+                kind: "points",
+                label: "Data points",
+                points: [
+                  [1, 9],
+                  [2, 8],
+                  [3, 7],
+                  [4, 5],
+                  [5, 4],
+                  [6, 3],
+                  [7, 1],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Positive linear association" },
+              { id: "b", text: "Negative linear association" },
+              { id: "c", text: "Positive nonlinear association" },
+              { id: "d", text: "No association" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Association",
+                statement:
+                  "Negative association means $y$ tends to decrease as $x$ increases; a linear pattern follows a straight line.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "As $x$ increases, the $y$-values fall, and the points follow a roughly straight line.",
+                working: "\\text{negative linear}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Negative linear association",
+            commonErrors: [
+              "Choosing positive because the points are ordered from left to right.",
+              "Saying there is no association because the points are not exactly on a line.",
+            ],
           },
         },
       ],

@@ -364,7 +364,11 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Barriers", statement: "Protect incumbents." },
+              {
+                kind: "fact",
+                name: "Barriers",
+                statement: "Protect incumbents.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(d)** Threat of new entrants",
@@ -729,7 +733,11 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Diversification", statement: "Highest risk." },
+              {
+                kind: "fact",
+                name: "Diversification",
+                statement: "Highest risk.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(a)** Diversification",
@@ -777,7 +785,11 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Cash cow", statement: "Share+growth axes." },
+              {
+                kind: "fact",
+                name: "Cash cow",
+                statement: "Share+growth axes.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Cash cow",
@@ -847,7 +859,11 @@ export const lesson52: Lesson = {
             ],
             steps: [
               { reasoning: "Market dev explained.", marks: 1, markCode: "M" },
-              { reasoning: "Diversification explained.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Diversification explained.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Evidence.", marks: 1, markCode: "A" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },

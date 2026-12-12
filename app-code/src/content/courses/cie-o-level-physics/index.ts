@@ -19,6 +19,18 @@ export const cieOLevelPhysics: Course = {
   framework: "Cambridge International Examinations — Physics 5054",
   description:
     "Cambridge O Level Physics (5054): motion, forces, energy, waves, light, electricity and magnetism, radioactivity, thermal physics, states of matter and space.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10, unit11],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+    unit11,
+  ],
   cie: { qualification: "o-level", subject: "physics-5054" },
 };

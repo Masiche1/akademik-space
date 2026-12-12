@@ -320,7 +320,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "(b) Mental processes like memory and thinking.",
-            commonErrors: ["Choosing 'observable behaviour only' — that describes the behaviourist approach."],
+            commonErrors: [
+              "Choosing 'observable behaviour only' — that describes the behaviourist approach.",
+            ],
           },
         },
         {
@@ -337,7 +339,8 @@ export const lesson13: Lesson = {
               {
                 kind: "context",
                 name: "Approaches compared",
-                statement: "Cognitive, psychodynamic and humanistic = three approaches.",
+                statement:
+                  "Cognitive, psychodynamic and humanistic = three approaches.",
               },
             ],
             steps: [
@@ -348,7 +351,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "3",
-            commonErrors: ["Including biological or behaviourist approaches from the previous lesson."],
+            commonErrors: [
+              "Including biological or behaviourist approaches from the previous lesson.",
+            ],
           },
         },
         {
@@ -370,8 +375,7 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "10 / 40 = 0.25 → 25%.",
+                reasoning: "10 / 40 = 0.25 → 25%.",
                 marks: 1,
                 markCode: "M",
               },
@@ -417,7 +421,9 @@ export const lesson13: Lesson = {
             ],
             finalAnswer:
               "Repression = unconsciously pushing threatening thoughts/memories into the unconscious, where they still influence behaviour.",
-            commonErrors: ["Describing repression as a conscious choice to forget."],
+            commonErrors: [
+              "Describing repression as a conscious choice to forget.",
+            ],
           },
         },
         {
@@ -453,7 +459,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "(b) Unconditional positive regard.",
-            commonErrors: ["Confusing Rogers with Freud — free association is psychodynamic."],
+            commonErrors: [
+              "Confusing Rogers with Freud — free association is psychodynamic.",
+            ],
           },
         },
         {
@@ -476,7 +484,8 @@ export const lesson13: Lesson = {
               {
                 kind: "definition",
                 name: "Superego",
-                statement: "Internalised morality — the sense of right and wrong.",
+                statement:
+                  "Internalised morality — the sense of right and wrong.",
               },
             ],
             steps: [
@@ -632,7 +641,8 @@ export const lesson13: Lesson = {
               {
                 kind: "definition",
                 name: "Schema",
-                statement: "A mental framework organising knowledge about the world.",
+                statement:
+                  "A mental framework organising knowledge about the world.",
               },
             ],
             steps: [
@@ -644,7 +654,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "(b) Schema.",
-            commonErrors: ["Confusing schema with stereotype — schemas organise knowledge broadly."],
+            commonErrors: [
+              "Confusing schema with stereotype — schemas organise knowledge broadly.",
+            ],
           },
         },
         {
@@ -741,7 +753,8 @@ export const lesson13: Lesson = {
             },
             {
               label: "b",
-              prompt: "Evaluate which view is most consistent with scientific psychology.",
+              prompt:
+                "Evaluate which view is most consistent with scientific psychology.",
               marks: 3,
             },
           ],
@@ -801,9 +814,7 @@ export const lesson13: Lesson = {
             ],
             finalAnswer:
               "(a) Humanistic=free will; psychodynamic=unconscious determinism; cognitive=processing determines behaviour. (b) Deterministic views are more testable; humanism adds subjective value.",
-            commonErrors: [
-              "Describing stances without any evaluation.",
-            ],
+            commonErrors: ["Describing stances without any evaluation."],
           },
         },
       ],

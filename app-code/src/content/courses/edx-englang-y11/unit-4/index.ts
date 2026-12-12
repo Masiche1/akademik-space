@@ -8,6 +8,7 @@ export const unit4: Unit = {
   code: "4",
   number: 4,
   title: "Register and Audience: Formal and Informal Language",
-  description: "Register and Audience: Formal and Informal Language; Language Change Over Time; Idiolect, Dialect and the Power of Context.",
+  description:
+    "Register and Audience: Formal and Informal Language; Language Change Over Time; Idiolect, Dialect and the Power of Context.",
   lessons: [lesson41, lesson42, lesson43],
 };

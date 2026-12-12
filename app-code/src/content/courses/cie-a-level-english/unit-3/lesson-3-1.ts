@@ -306,40 +306,174 @@ export const lesson231: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What is the defining feature of a sonnet?",
-          response: { type: "mcq", choices: [ { id: "a", text: "It must be a ballad" }, { id: "b", text: "It has fourteen lines and often a volta" }, { id: "c", text: "It has no stanzas" }, { id: "d", text: "It always has no rhyme" } ], correctChoiceId: "b" },
-          markscheme: { principles: [{ kind: "convention", name: "Sonnet", statement: "Fourteen lines with a possible volta." }], steps: [{ reasoning: "Line count and turn define the sonnet form.", marks: 1, markCode: "AO1" }], finalAnswer: "**(b)** Fourteen lines and often a volta", commonErrors: ["Confusing sonnet with free verse."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "It must be a ballad" },
+              { id: "b", text: "It has fourteen lines and often a volta" },
+              { id: "c", text: "It has no stanzas" },
+              { id: "d", text: "It always has no rhyme" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Sonnet",
+                statement: "Fourteen lines with a possible volta.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Line count and turn define the sonnet form.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(b)** Fourteen lines and often a volta",
+            commonErrors: ["Confusing sonnet with free verse."],
+          },
         },
         {
           id: "cial-e-u3-pf-q6",
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What does a volta signal?",
-          response: { type: "mcq", choices: [ { id: "a", text: "A turn in argument or tone" }, { id: "b", text: "A change of poet" }, { id: "c", text: "The end of rhyme" }, { id: "d", text: "A stage direction" } ], correctChoiceId: "a" },
-          markscheme: { principles: [{ kind: "technique", name: "Volta", statement: "A structural turn shifts argument or feeling." }], steps: [{ reasoning: "Volta marks a deliberate shift.", marks: 1, markCode: "AO1" }], finalAnswer: "**(a)** Turn in argument or tone", commonErrors: ["Treating the volta as decoration."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A turn in argument or tone" },
+              { id: "b", text: "A change of poet" },
+              { id: "c", text: "The end of rhyme" },
+              { id: "d", text: "A stage direction" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Volta",
+                statement: "A structural turn shifts argument or feeling.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Volta marks a deliberate shift.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(a)** Turn in argument or tone",
+            commonErrors: ["Treating the volta as decoration."],
+          },
         },
         {
           id: "cial-e-u3-pf-q7",
           difficulty: "core",
           totalMarks: 1,
           stem: "Which feature characterises a ballad?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Quatrains and narrative rhythm" }, { id: "b", text: "Only free verse" }, { id: "c", text: "Fourteen lines only" }, { id: "d", text: "No stanzas" } ], correctChoiceId: "a" },
-          markscheme: { principles: [{ kind: "convention", name: "Ballad", statement: "Narrative quatrains with song-like rhythm." }], steps: [{ reasoning: "Ballads combine stanza form with storytelling.", marks: 1, markCode: "AO1" }], finalAnswer: "**(a)** Quatrains and narrative rhythm", commonErrors: ["Confusing ballad with sonnet."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Quatrains and narrative rhythm" },
+              { id: "b", text: "Only free verse" },
+              { id: "c", text: "Fourteen lines only" },
+              { id: "d", text: "No stanzas" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Ballad",
+                statement: "Narrative quatrains with song-like rhythm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Ballads combine stanza form with storytelling.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(a)** Quatrains and narrative rhythm",
+            commonErrors: ["Confusing ballad with sonnet."],
+          },
         },
         {
           id: "cial-e-u3-pf-q8",
           difficulty: "core",
           totalMarks: 1,
           stem: "What effect does enjambment usually create?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Momentum across the line break" }, { id: "b", text: "Perfect rhyme" }, { id: "c", text: "A fixed metre" }, { id: "d", text: "A pause and closure" } ], correctChoiceId: "a" },
-          markscheme: { principles: [{ kind: "technique", name: "Enjambment", statement: "Running syntax across lines creates flow and momentum." }], steps: [{ reasoning: "Enjambment delays closure.", marks: 1, markCode: "AO2" }], finalAnswer: "**(a)** Momentum across the break", commonErrors: ["Confusing enjambment with end-stopping."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Momentum across the line break" },
+              { id: "b", text: "Perfect rhyme" },
+              { id: "c", text: "A fixed metre" },
+              { id: "d", text: "A pause and closure" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Enjambment",
+                statement:
+                  "Running syntax across lines creates flow and momentum.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Enjambment delays closure.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(a)** Momentum across the break",
+            commonErrors: ["Confusing enjambment with end-stopping."],
+          },
         },
         {
           id: "cial-e-u3-pf-q9",
           difficulty: "challenge",
           totalMarks: 1,
           stem: "Why might slant rhyme be used instead of perfect rhyme?",
-          response: { type: "mcq", choices: [ { id: "a", text: "It creates tension or unease through near-miss sound" }, { id: "b", text: "It is easier to spell" }, { id: "c", text: "It guarantees a volta" }, { id: "d", text: "It removes all rhythm" } ], correctChoiceId: "a" },
-          markscheme: { principles: [{ kind: "technique", name: "Slant rhyme", statement: "Near rhyme can unsettle or complicate musicality." }], steps: [{ reasoning: "Imperfect rhyme creates sonic tension.", marks: 1, markCode: "AO2" }], finalAnswer: "**(a)** Tension or unease", commonErrors: ["Treating slant rhyme as an error."] },
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "It creates tension or unease through near-miss sound",
+              },
+              { id: "b", text: "It is easier to spell" },
+              { id: "c", text: "It guarantees a volta" },
+              { id: "d", text: "It removes all rhythm" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Slant rhyme",
+                statement: "Near rhyme can unsettle or complicate musicality.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Imperfect rhyme creates sonic tension.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(a)** Tension or unease",
+            commonErrors: ["Treating slant rhyme as an error."],
+          },
         },
         {
           id: "cial-e-u3-pf-q10",
@@ -347,7 +481,24 @@ export const lesson231: Lesson = {
           totalMarks: 1,
           stem: "How many lines does a conventional sonnet have?",
           response: { type: "numeric", parts: [{ label: "a", answer: 14 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Sonnet length", statement: "Fourteen lines." }], steps: [{ reasoning: "A sonnet has fourteen lines.", marks: 1, markCode: "AO1" }], finalAnswer: "14", commonErrors: ["Confusing sonnet length with a stanza count."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Sonnet length",
+                statement: "Fourteen lines.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "A sonnet has fourteen lines.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "14",
+            commonErrors: ["Confusing sonnet length with a stanza count."],
+          },
         },
         {
           id: "cial-e-u3-pf-q11",
@@ -355,7 +506,24 @@ export const lesson231: Lesson = {
           totalMarks: 1,
           stem: "In the rhyme scheme ABAB, how many lines are there?",
           response: { type: "numeric", parts: [{ label: "a", answer: 4 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Rhyme scheme", statement: "Each letter marks a line's rhyme sound." }], steps: [{ reasoning: "ABAB has four line positions.", marks: 1, markCode: "AO1" }], finalAnswer: "4", commonErrors: ["Counting rhyme sounds instead of lines."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Rhyme scheme",
+                statement: "Each letter marks a line's rhyme sound.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "ABAB has four line positions.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Counting rhyme sounds instead of lines."],
+          },
         },
         {
           id: "cial-e-u3-pf-q12",
@@ -363,7 +531,24 @@ export const lesson231: Lesson = {
           totalMarks: 1,
           stem: "In ABAB, how many different end-rhyme sounds are used?",
           response: { type: "numeric", parts: [{ label: "a", answer: 2 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Rhyme sounds", statement: "A and B are two rhyme sounds." }], steps: [{ reasoning: "ABAB alternates two sounds.", marks: 1, markCode: "AO1" }], finalAnswer: "2", commonErrors: ["Counting four separate rhymes."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Rhyme sounds",
+                statement: "A and B are two rhyme sounds.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "ABAB alternates two sounds.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "2",
+            commonErrors: ["Counting four separate rhymes."],
+          },
         },
         {
           id: "cial-e-u3-pf-q13",
@@ -371,7 +556,22 @@ export const lesson231: Lesson = {
           totalMarks: 1,
           stem: "How many poetic forms are named in the lesson body: sonnet, ballad, free verse and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 4 }] },
-          markscheme: { principles: [{ kind: "definition", name: "Poetic forms", statement: "Sonnet, ballad, free verse and villanelle." }], steps: [{ reasoning: "Four forms are named.", marks: 1, markCode: "AO1" }], finalAnswer: "4", commonErrors: ["Including haiku from the vocabulary but not the lesson body."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Poetic forms",
+                statement: "Sonnet, ballad, free verse and villanelle.",
+              },
+            ],
+            steps: [
+              { reasoning: "Four forms are named.", marks: 1, markCode: "AO1" },
+            ],
+            finalAnswer: "4",
+            commonErrors: [
+              "Including haiku from the vocabulary but not the lesson body.",
+            ],
+          },
         },
         {
           id: "cial-e-u3-pf-q14",
@@ -379,7 +579,29 @@ export const lesson231: Lesson = {
           totalMarks: 2,
           stem: "Explain how a volta structures a sonnet's meaning.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Volta function", statement: "The turn separates setup from development or resolution." }], steps: [{ reasoning: "A strong answer links the volta to logical movement, such as problem to answer or question to resolution.", marks: 2, markCode: "AO2" }], finalAnswer: "The volta marks a shift that organises the poem's argument or emotional movement.", commonErrors: ["Identifying the volta without explaining its effect."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Volta function",
+                statement:
+                  "The turn separates setup from development or resolution.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer links the volta to logical movement, such as problem to answer or question to resolution.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "The volta marks a shift that organises the poem's argument or emotional movement.",
+            commonErrors: [
+              "Identifying the volta without explaining its effect.",
+            ],
+          },
         },
         {
           id: "cial-e-u3-pf-q15",
@@ -387,7 +609,26 @@ export const lesson231: Lesson = {
           totalMarks: 2,
           stem: "Compare the effects of enjambment and end-stopped lines.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "comparison", name: "Line endings", statement: "Enjambment flows; end-stopping pauses." }], steps: [{ reasoning: "A strong answer contrasts momentum and breath control with closure and emphasis.", marks: 2, markCode: "AO2" }], finalAnswer: "Enjambment creates flow and momentum; end-stopped lines create pauses, weight and closure.", commonErrors: ["Describing both as the same pause."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "comparison",
+                name: "Line endings",
+                statement: "Enjambment flows; end-stopping pauses.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer contrasts momentum and breath control with closure and emphasis.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Enjambment creates flow and momentum; end-stopped lines create pauses, weight and closure.",
+            commonErrors: ["Describing both as the same pause."],
+          },
         },
         {
           id: "cial-e-u3-pf-q16",
@@ -395,7 +636,27 @@ export const lesson231: Lesson = {
           totalMarks: 2,
           stem: "Evaluate why form should be analysed as meaningful, not decorative.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "skill", name: "Form as meaning", statement: "Structural choices shape argument, pace and feeling." }], steps: [{ reasoning: "A strong answer shows how line length, stanza breaks, rhyme and volta enact the poem's subject.", marks: 2, markCode: "AO3" }], finalAnswer: "Form is meaningful because choices of line, stanza, rhyme and turn directly shape pace, emphasis and interpretation.", commonErrors: ["Labelling form without linking it to effect."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Form as meaning",
+                statement:
+                  "Structural choices shape argument, pace and feeling.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer shows how line length, stanza breaks, rhyme and volta enact the poem's subject.",
+                marks: 2,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "Form is meaningful because choices of line, stanza, rhyme and turn directly shape pace, emphasis and interpretation.",
+            commonErrors: ["Labelling form without linking it to effect."],
+          },
         },
       ],
     },
@@ -681,40 +942,175 @@ export const lesson231: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What distinguishes a simile from a metaphor?",
-          response: { type: "mcq", choices: [ { id: "a", text: "A metaphor gives human qualities" }, { id: "b", text: "A metaphor always rhymes" }, { id: "c", text: "A simile uses 'like' or 'as'" }, { id: "d", text: "A simile is only in prose" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "definition", name: "Simile", statement: "Explicit comparison using like/as." }], steps: [{ reasoning: "Simile marks comparison openly.", marks: 1, markCode: "AO1" }], finalAnswer: "**(c)** Uses 'like' or 'as'", commonErrors: ["Confusing simile with metaphor."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A metaphor gives human qualities" },
+              { id: "b", text: "A metaphor always rhymes" },
+              { id: "c", text: "A simile uses 'like' or 'as'" },
+              { id: "d", text: "A simile is only in prose" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Simile",
+                statement: "Explicit comparison using like/as.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Simile marks comparison openly.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(c)** Uses 'like' or 'as'",
+            commonErrors: ["Confusing simile with metaphor."],
+          },
         },
         {
           id: "cial-e-u3-pl-q6",
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What does onomatopoeia do?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Marks a volta" }, { id: "b", text: "Uses words that imitate sounds" }, { id: "c", text: "Compares two unlike things" }, { id: "d", text: "Repeats vowels only" } ], correctChoiceId: "b" },
-          markscheme: { principles: [{ kind: "technique", name: "Onomatopoeia", statement: "Sound-imitating words create auditory effect." }], steps: [{ reasoning: "Onomatopoeia makes language echo sound.", marks: 1, markCode: "AO1" }], finalAnswer: "**(b)** Implies sound through words", commonErrors: ["Confusing onomatopoeia with assonance."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Marks a volta" },
+              { id: "b", text: "Uses words that imitate sounds" },
+              { id: "c", text: "Compares two unlike things" },
+              { id: "d", text: "Repeats vowels only" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Onomatopoeia",
+                statement: "Sound-imitating words create auditory effect.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Onomatopoeia makes language echo sound.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(b)** Implies sound through words",
+            commonErrors: ["Confusing onomatopoeia with assonance."],
+          },
         },
         {
           id: "cial-e-u3-pl-q7",
           difficulty: "core",
           totalMarks: 1,
           stem: "Why is the speaker not always the poet?",
-          response: { type: "mcq", choices: [ { id: "a", text: "The voice may be constructed, ironic or fictional" }, { id: "b", text: "It makes analysis unnecessary" }, { id: "c", text: "Speakers cannot have feelings" }, { id: "d", text: "Poets never use 'I'" } ], correctChoiceId: "a" },
-          markscheme: { principles: [{ kind: "skill", name: "Speaker vs poet", statement: "The poetic voice is a crafted persona." }], steps: [{ reasoning: "The 'I' is a literary construct, not autobiography by default.", marks: 1, markCode: "AO2" }], finalAnswer: "**(a)** The voice may be constructed", commonErrors: ["Assuming first person equals the poet."] },
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "The voice may be constructed, ironic or fictional",
+              },
+              { id: "b", text: "It makes analysis unnecessary" },
+              { id: "c", text: "Speakers cannot have feelings" },
+              { id: "d", text: "Poets never use 'I'" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Speaker vs poet",
+                statement: "The poetic voice is a crafted persona.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The 'I' is a literary construct, not autobiography by default.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(a)** The voice may be constructed",
+            commonErrors: ["Assuming first person equals the poet."],
+          },
         },
         {
           id: "cial-e-u3-pl-q8",
           difficulty: "core",
           totalMarks: 1,
           stem: "Which device repeats initial consonant sounds?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Alliteration" }, { id: "b", text: "Metaphor" }, { id: "c", text: "Assonance" }, { id: "d", text: "Volta" } ], correctChoiceId: "a" },
-          markscheme: { principles: [{ kind: "technique", name: "Alliteration", statement: "Repeated consonants create sonic pattern." }], steps: [{ reasoning: "Alliteration repeats consonant sounds.", marks: 1, markCode: "AO1" }], finalAnswer: "**(a)** Alliteration", commonErrors: ["Confusing with assonance."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Alliteration" },
+              { id: "b", text: "Metaphor" },
+              { id: "c", text: "Assonance" },
+              { id: "d", text: "Volta" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Alliteration",
+                statement: "Repeated consonants create sonic pattern.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Alliteration repeats consonant sounds.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(a)** Alliteration",
+            commonErrors: ["Confusing with assonance."],
+          },
         },
         {
           id: "cial-e-u3-pl-q9",
           difficulty: "challenge",
           totalMarks: 1,
           stem: "What effect can first-person voice create?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Automatic irony" }, { id: "b", text: "Objective distance only" }, { id: "c", text: "No emotional effect" }, { id: "d", text: "Intimacy and subjectivity" } ], correctChoiceId: "d" },
-          markscheme: { principles: [{ kind: "technique", name: "First-person voice", statement: "Direct subjectivity creates closeness." }], steps: [{ reasoning: "First person gives access to a personal perspective.", marks: 1, markCode: "AO2" }], finalAnswer: "**(d)** Intimacy and subjectivity", commonErrors: ["Treating voice as neutral."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Automatic irony" },
+              { id: "b", text: "Objective distance only" },
+              { id: "c", text: "No emotional effect" },
+              { id: "d", text: "Intimacy and subjectivity" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "First-person voice",
+                statement: "Direct subjectivity creates closeness.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "First person gives access to a personal perspective.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(d)** Intimacy and subjectivity",
+            commonErrors: ["Treating voice as neutral."],
+          },
         },
         {
           id: "cial-e-u3-pl-q10",
@@ -722,7 +1118,24 @@ export const lesson231: Lesson = {
           totalMarks: 1,
           stem: "How many senses are used in poetic imagery: visual, auditory, tactile, olfactory and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 5 }] },
-          markscheme: { principles: [{ kind: "technique", name: "Imagery senses", statement: "Sight, sound, touch, smell and taste." }], steps: [{ reasoning: "Five sensory modes are listed.", marks: 1, markCode: "AO1" }], finalAnswer: "5", commonErrors: ["Focusing only on visual imagery."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Imagery senses",
+                statement: "Sight, sound, touch, smell and taste.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Five sensory modes are listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Focusing only on visual imagery."],
+          },
         },
         {
           id: "cial-e-u3-pl-q11",
@@ -730,7 +1143,26 @@ export const lesson231: Lesson = {
           totalMarks: 1,
           stem: "How many figurative devices are named across the lesson: metaphor, simile, personification and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 3 }] },
-          markscheme: { principles: [{ kind: "definition", name: "Figurative devices", statement: "Metaphor, simile and personification." }], steps: [{ reasoning: "Three core figurative comparisons are listed.", marks: 1, markCode: "AO1" }], finalAnswer: "3", commonErrors: ["Including sound devices as figurative comparisons."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Figurative devices",
+                statement: "Metaphor, simile and personification.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Three core figurative comparisons are listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "3",
+            commonErrors: [
+              "Including sound devices as figurative comparisons.",
+            ],
+          },
         },
         {
           id: "cial-e-u3-pl-q12",
@@ -738,7 +1170,24 @@ export const lesson231: Lesson = {
           totalMarks: 1,
           stem: "How many sound-pattern devices are highlighted: alliteration, assonance and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 3 }] },
-          markscheme: { principles: [{ kind: "technique", name: "Sound devices", statement: "Alliteration, assonance and onomatopoeia." }], steps: [{ reasoning: "Three sound devices are named.", marks: 1, markCode: "AO1" }], finalAnswer: "3", commonErrors: ["Confusing alliteration with assonance."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Sound devices",
+                statement: "Alliteration, assonance and onomatopoeia.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Three sound devices are named.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "3",
+            commonErrors: ["Confusing alliteration with assonance."],
+          },
         },
         {
           id: "cial-e-u3-pl-q13",
@@ -746,7 +1195,24 @@ export const lesson231: Lesson = {
           totalMarks: 1,
           stem: "How many broad voice types are contrasted: first person and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 2 }] },
-          markscheme: { principles: [{ kind: "technique", name: "Poetic voice", statement: "First person intimacy; third person distance." }], steps: [{ reasoning: "Two broad voice types are contrasted.", marks: 1, markCode: "AO1" }], finalAnswer: "2", commonErrors: ["Assuming voice equals poet biography."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Poetic voice",
+                statement: "First person intimacy; third person distance.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Two broad voice types are contrasted.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "2",
+            commonErrors: ["Assuming voice equals poet biography."],
+          },
         },
         {
           id: "cial-e-u3-pl-q14",
@@ -754,7 +1220,26 @@ export const lesson231: Lesson = {
           totalMarks: 2,
           stem: "Explain how sensory imagery creates immersion in poetry.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Sensory imagery", statement: "Engaging multiple senses makes the poem felt." }], steps: [{ reasoning: "A strong answer explains that concrete sensory detail makes the reader experience rather than merely observe.", marks: 2, markCode: "AO2" }], finalAnswer: "Sensory imagery immerses the reader by activating sight, sound, touch, smell or taste, making the poem vivid.", commonErrors: ["Listing images without explaining effect."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Sensory imagery",
+                statement: "Engaging multiple senses makes the poem felt.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer explains that concrete sensory detail makes the reader experience rather than merely observe.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Sensory imagery immerses the reader by activating sight, sound, touch, smell or taste, making the poem vivid.",
+            commonErrors: ["Listing images without explaining effect."],
+          },
         },
         {
           id: "cial-e-u3-pl-q15",
@@ -762,7 +1247,27 @@ export const lesson231: Lesson = {
           totalMarks: 2,
           stem: "Distinguish between the speaker and the poet in analysis.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "skill", name: "Speaker vs poet", statement: "The voice is constructed and may be ironic or fictional." }], steps: [{ reasoning: "A strong answer treats the speaker as a persona and avoids assuming autobiography.", marks: 2, markCode: "AO3" }], finalAnswer: "The speaker is the poem's constructed voice; the poet is the creator, and the two should not be conflated.", commonErrors: ["Reading every first-person poem as autobiography."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Speaker vs poet",
+                statement:
+                  "The voice is constructed and may be ironic or fictional.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer treats the speaker as a persona and avoids assuming autobiography.",
+                marks: 2,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "The speaker is the poem's constructed voice; the poet is the creator, and the two should not be conflated.",
+            commonErrors: ["Reading every first-person poem as autobiography."],
+          },
         },
         {
           id: "cial-e-u3-pl-q16",
@@ -770,7 +1275,28 @@ export const lesson231: Lesson = {
           totalMarks: 2,
           stem: "Analyse how personification can shape meaning.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Personification", statement: "Human qualities create intimacy or suggest agency." }], steps: [{ reasoning: "A strong answer links human attributes to effects such as gentleness, menace or secretiveness.", marks: 2, markCode: "AO2" }], finalAnswer: "Personification gives non-human things human behaviour, creating intimacy and suggesting attitudes or agency.", commonErrors: ["Identifying personification without explaining effect."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Personification",
+                statement: "Human qualities create intimacy or suggest agency.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer links human attributes to effects such as gentleness, menace or secretiveness.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Personification gives non-human things human behaviour, creating intimacy and suggesting attitudes or agency.",
+            commonErrors: [
+              "Identifying personification without explaining effect.",
+            ],
+          },
         },
       ],
     },

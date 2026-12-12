@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "sci5-u7",
   code: "7",
   title: "Engineering Design",
-  description: "Engineering design process, constraints, criteria and testing solutions.",
+  description:
+    "Engineering design process, constraints, criteria and testing solutions.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

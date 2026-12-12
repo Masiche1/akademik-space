@@ -33,11 +33,15 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Heat transfer", statement: "Conduction + convection + radiation = ways heat moves." },
+          {
+            name: "Heat transfer",
+            statement: "Conduction + convection + radiation = ways heat moves.",
+          },
         ],
         workedExample: {
           problem: "How does heat transfer in a pot of boiling water?",
-          solution: "**Conduction** (pot heats water) + **convection** (hot water rises, cold sinks).",
+          solution:
+            "**Conduction** (pot heats water) + **convection** (hot water rises, cold sinks).",
         },
       },
       questions: [
@@ -47,47 +51,45 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "'Conduction' is heat transfer through...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "air"
-                    },
-                    {
-                              "id": "b",
-                              "text": "direct contact"
-                    },
-                    {
-                              "id": "c",
-                              "text": "waves"
-                    },
-                    {
-                              "id": "d",
-                              "text": "space"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "air",
+              },
+              {
+                id: "b",
+                text: "direct contact",
+              },
+              {
+                id: "c",
+                text: "waves",
+              },
+              {
+                id: "d",
+                text: "space",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Direct contact."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Direct contact.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "direct contact",
-          "commonErrors": [
-                    "Confuses with convection."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Direct contact.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Direct contact.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "direct contact",
+            commonErrors: ["Confuses with convection."],
+          },
         },
         {
           id: "sci5-u2-heat-energy-q2",
@@ -95,47 +97,45 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "'Convection' is heat transfer through...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "direct contact"
-                    },
-                    {
-                              "id": "b",
-                              "text": "fluid movement"
-                    },
-                    {
-                              "id": "c",
-                              "text": "radiation"
-                    },
-                    {
-                              "id": "d",
-                              "text": "solid"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "direct contact",
+              },
+              {
+                id: "b",
+                text: "fluid movement",
+              },
+              {
+                id: "c",
+                text: "radiation",
+              },
+              {
+                id: "d",
+                text: "solid",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Fluid movement."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Fluid movement.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "fluid movement",
-          "commonErrors": [
-                    "Confuses with conduction."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Fluid movement.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Fluid movement.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "fluid movement",
+            commonErrors: ["Confuses with conduction."],
+          },
         },
         {
           id: "sci5-u2-heat-energy-q3",
@@ -143,29 +143,27 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "Identify the heat transfer method: touching a hot stove, boiling water, feeling sunlight.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Heat",
-                              "statement": "All three identified."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Identifies all three.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "finalAnswer": "**Stove: conduction; Boiling water: convection; Sunlight: radiation.**",
-          "commonErrors": [
-                    "Wrong methods.",
-                    "Missing items."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Heat",
+                statement: "All three identified.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Identifies all three.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "**Stove: conduction; Boiling water: convection; Sunlight: radiation.**",
+            commonErrors: ["Wrong methods.", "Missing items."],
+          },
         },
         {
           id: "sci5-u2-heat-energy-q4",
@@ -173,47 +171,45 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "Heat always flows from...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "cold to hot"
-                    },
-                    {
-                              "id": "b",
-                              "text": "hot to cold"
-                    },
-                    {
-                              "id": "c",
-                              "text": "hot to hot"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nowhere"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "cold to hot",
+              },
+              {
+                id: "b",
+                text: "hot to cold",
+              },
+              {
+                id: "c",
+                text: "hot to hot",
+              },
+              {
+                id: "d",
+                text: "nowhere",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Hot to cold."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Hot to cold.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "hot to cold",
-          "commonErrors": [
-                    "Wrong direction."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Hot to cold.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Hot to cold.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "hot to cold",
+            commonErrors: ["Wrong direction."],
+          },
         },
         {
           id: "sci5-u2-heat-energy-q5",
@@ -221,178 +217,176 @@ export const lesson23: Lesson = {
           totalMarks: 2,
           stem: "Explain the three methods of heat transfer with real-world examples.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Heat",
-                              "statement": "All three explained."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Explains conduction.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Explains convection + radiation.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**Conduction: touching hot pan; Convection: boiling water; Radiation: sunlight/warm fire.**",
-          "commonErrors": [
-                    "Cannot explain.",
-                    "Missing methods."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Heat",
+                statement: "All three explained.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Explains conduction.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Explains convection + radiation.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**Conduction: touching hot pan; Convection: boiling water; Radiation: sunlight/warm fire.**",
+            commonErrors: ["Cannot explain.", "Missing methods."],
+          },
         },
         {
           id: "sci5-u2-heat-energy-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Heat\" mean?",
+          stem: 'What does the word "Heat" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "How hot/cold."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Thermal energy."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Move heat."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Through direct contact."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "How hot/cold.",
+              },
+              {
+                id: "b",
+                text: "Thermal energy.",
+              },
+              {
+                id: "c",
+                text: "Move heat.",
+              },
+              {
+                id: "d",
+                text: "Through direct contact.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Heat\" means Thermal energy."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Heat\" means Thermal energy.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Heat** = Thermal energy.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Heat" means Thermal energy.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Heat" means Thermal energy.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Heat** = Thermal energy.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u2-heat-energy-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Temperature\" mean?",
+          stem: 'What does the word "Temperature" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Move heat."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Through direct contact."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Through fluid movement."
-                    },
-                    {
-                              "id": "d",
-                              "text": "How hot/cold."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Move heat.",
+              },
+              {
+                id: "b",
+                text: "Through direct contact.",
+              },
+              {
+                id: "c",
+                text: "Through fluid movement.",
+              },
+              {
+                id: "d",
+                text: "How hot/cold.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Temperature\" means How hot/cold."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Temperature\" means How hot/cold.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Temperature** = How hot/cold.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Temperature" means How hot/cold.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Temperature" means How hot/cold.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Temperature** = How hot/cold.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u2-heat-energy-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Transfer\" mean?",
+          stem: 'What does the word "Transfer" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Through direct contact."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Move heat."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Through fluid movement."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Through waves/space."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Through direct contact.",
+              },
+              {
+                id: "b",
+                text: "Move heat.",
+              },
+              {
+                id: "c",
+                text: "Through fluid movement.",
+              },
+              {
+                id: "d",
+                text: "Through waves/space.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Transfer\" means Move heat."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Transfer\" means Move heat.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Transfer** = Move heat.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Transfer" means Move heat.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Transfer" means Move heat.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Transfer** = Move heat.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

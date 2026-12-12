@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure, tenFrameFigure } from "../figures.ts";
 
 export const lesson53: Lesson = {
   id: "edpm1-u5-lesson-5-3",
@@ -38,6 +39,10 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore quick recall and missing number problems as part of number bonds and quick recall. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: tenFrameFigure({
+              filled: 6,
+              caption: "Missing number: 6 + ? = 10. The answer is 4.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -199,6 +204,42 @@ export const lesson53: Lesson = {
             finalAnswer: "**(b)** 8",
           },
         },
+        {
+          id: "edpm1-u5-l3c1q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What is the missing number: ? + 6 = 12?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 6, label: "6" },
+              { count: 6, label: "?" },
+            ],
+            perRow: 10,
+            caption: "? + 6 = 12. The two groups are equal.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Missing numbers",
+                statement: "12 - 6 = 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "6 + 6 = 12, so the missing number is 6. Check: 6 + 6 = 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "6",
+          },
+        },
       ],
     },
     {
@@ -211,6 +252,10 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore quick recall and missing number problems as part of number bonds and quick recall. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: tenFrameFigure({
+              filled: 6,
+              caption: "Missing number: 6 + ? = 10. The answer is 4.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -375,6 +420,42 @@ export const lesson53: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Put it in order",
+          },
+        },
+        {
+          id: "edpm1-u5-l3c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What is the missing number: 20 - ? = 13?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 13, label: "13" },
+              { count: 7, label: "?" },
+            ],
+            perRow: 10,
+            caption: "13 + ? = 20, so 20 - ? = 13.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Missing numbers",
+                statement: "13 + 7 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "13 + 7 = 20, so the missing number is 7. Check: 20 - 7 = 13.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "7",
           },
         },
       ],

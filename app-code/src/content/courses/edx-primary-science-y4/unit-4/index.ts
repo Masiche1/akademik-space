@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Scientific Enquiry and Investigation",
   description:
     "Year 4 science skills: identifying variables, designing fair tests, collecting and analysing data, presenting findings, drawing conclusions, evaluating investigations and applying enquiry skills across all topics.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

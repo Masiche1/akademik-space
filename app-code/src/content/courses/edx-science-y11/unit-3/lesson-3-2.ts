@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  compareTables,
+  echoFigure,
+  labeledFigure,
+  longitudinalWaveFigure,
+  refractionFigure,
+  tirPrismFigure,
+} from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "esc11-u3-lesson-3-2",
@@ -35,9 +43,63 @@ export const lesson32: Lesson = {
           {
             heading: "Sound properties",
             body: "Sound = longitudinal wave — needs medium (no vacuum). **Pitch** = frequency (Hz); **loudness** = amplitude. Speed ~340 m/s in air (varies with medium/density). **Echoes** = reflected sound — sonar uses them underwater.\n\n**Resonance**: object vibrates at natural frequency → maximum amplitude (singing glass, bridge collapse — Tacoma Narrows). **Ultrasound** (>20 kHz): medical imaging (pregnancy scans — safe, non-ionising), lithotripsy (break kidney stones), cleaning delicate objects, flaw detection in metal, echolocation (bats, dolphins).",
+            figure: longitudinalWaveFigure({
+              caption:
+                "Sound is a longitudinal wave — particles vibrate parallel to the direction of travel; it needs a medium.",
+            }),
           },
           {
             heading: "Doppler effect",
+            figure: labeledFigure({
+              width: 340,
+              height: 190,
+              shapes: [
+                { t: "circle", cx: 70, cy: 95, r: 16, fill: "url(#g-rose)", stroke: "#be185d", strokeWidth: 2 },
+                {
+                  t: "path",
+                  d: "M 95 70 Q 140 55 190 70",
+                  fill: "none",
+                  stroke: "#2563eb",
+                  strokeWidth: 2.5,
+                },
+                {
+                  t: "path",
+                  d: "M 100 95 Q 150 85 205 95",
+                  fill: "none",
+                  stroke: "#2563eb",
+                  strokeWidth: 2.5,
+                },
+                {
+                  t: "path",
+                  d: "M 95 120 Q 135 135 185 120",
+                  fill: "none",
+                  stroke: "#2563eb",
+                  strokeWidth: 2.5,
+                },
+                {
+                  t: "path",
+                  d: "M 40 60 Q 30 95 40 130",
+                  fill: "none",
+                  stroke: "#d97706",
+                  strokeWidth: 2.5,
+                },
+                {
+                  t: "path",
+                  d: "M 30 70 Q 15 95 30 120",
+                  fill: "none",
+                  stroke: "#d97706",
+                  strokeWidth: 2.5,
+                },
+              ],
+              labels: [
+                { text: "moving source", at: [70, 125], anchor: "middle" },
+                { text: "waves compressed ahead → higher pitch", at: [160, 45], anchor: "middle" },
+                { text: "waves stretched behind → lower pitch", at: [150, 165], anchor: "middle" },
+                { text: "direction of motion", at: [60, 160], anchor: "middle" },
+              ],
+              caption:
+                "Doppler effect: approaching source compresses wavefronts (higher frequency); receding stretches them (lower frequency).",
+            }),
             body: "Source moving toward observer → waves compressed → higher frequency (higher pitch); moving away → stretched → lower frequency. Used in: speed cameras/radar guns (police), weather radar (Doppler detects rotation → tornadoes), astronomy (redshift — distant galaxies moving away → light shifted to red).\n\n**Light vs sound Doppler**: both show frequency shift but light shift reveals velocity — redshift/blueshift.",
           },
         ],
@@ -54,6 +116,10 @@ export const lesson32: Lesson = {
         workedExample: {
           problem:
             "A bat emits ultrasound and hears echo after 0.02s. Distance to insect (v=340m/s)?",
+          figure: echoFigure({
+            caption:
+              "The pulse travels to the insect and back — halve the total distance.",
+          }),
           solution: "d = v×t/2 = 340×0.02/2 = 3.4 m.",
         },
       },
@@ -256,10 +322,43 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Reflection and refraction",
+            figure: refractionFigure({
+              n1: 1,
+              n2: 1.5,
+              theta1Deg: 30,
+              caption:
+                "Light bends towards the normal entering a denser medium and away leaving it; beyond the critical angle, total internal reflection occurs.",
+            }),
             body: "**Reflection**: angle of incidence = angle of reflection (from normal). Specular (smooth) vs diffuse (rough). **Refraction**: bending at media boundary — toward normal entering denser medium, away exiting. Caused by speed change.\n\n**Total internal reflection**: light going dense→less dense at angle > critical angle → all reflected. Applications: optical fibres (endoscopes, internet), diamond sparkle, mirage. **Dispersion**: white light splits into spectrum (prism, rainbow) — different wavelengths bend differently.",
           },
           {
             heading: "Lenses and images",
+            figure: compareTables(
+              {
+                title: "Convex (converging)",
+                columns: ["Property", "Detail"],
+                rows: [
+                  ["Shape", "Thick in the middle"],
+                  ["Rays", "Brought together to a focus"],
+                  ["Image", "Real/inverted or virtual/upright"],
+                  ["Uses", "Camera, magnifying glass, eye"],
+                ],
+              },
+              {
+                title: "Concave (diverging)",
+                columns: ["Property", "Detail"],
+                rows: [
+                  ["Shape", "Thin in the middle"],
+                  ["Rays", "Spread out as if from a focus"],
+                  ["Image", "Always virtual, upright, magnified"],
+                  ["Uses", "Diverging correction, peepholes"],
+                ],
+              },
+              {
+                caption:
+                  "Convex converges light; concave diverges it.",
+              },
+            ),
             body: "**Convex (converging)**: thick middle — focuses parallel rays to focal point; forms real/inverted or virtual/upright images depending on object distance. **Concave (diverging)**: thin middle — spreads rays; always virtual/upright/magnified.\n\n**Uses**: camera (convex forms real inverted image on sensor), magnifying glass (convex close object → virtual magnified), eye (cornea+lens focus on retina), spectacles (correct long/short sight). **Light phenomena**: diffraction (spreading through gaps), interference (waves add/cancel — Young's double slit proves wave nature), polarization (filtering wave direction).",
           },
         ],
@@ -275,6 +374,10 @@ export const lesson32: Lesson = {
         ],
         workedExample: {
           problem: "Why do optical fibres work?",
+          figure: tirPrismFigure({
+            caption:
+              "Inside the fibre, light strikes the core–cladding boundary at more than the critical angle and is totally internally reflected.",
+          }),
           solution:
             "Light hits core-cladding boundary at >critical angle → total internal reflection → travels far with little loss.",
         },
@@ -456,6 +559,58 @@ export const lesson32: Lesson = {
             finalAnswer:
               "(a) dispersion (b) wavelength-dependent refraction (c) rainbow/prism/CD",
             commonErrors: ["Reflection assumed.", "No wavelength link."],
+          },
+        },
+        {
+          id: "esc11-u3-light-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The diagram shows a ray of light inside a glass block striking the boundary with air at an angle of $50^\\circ$ to the normal. The critical angle for glass to air is about $42^\\circ$. Describe what is observed and explain why.",
+          figure: refractionFigure({
+            n1: 1.5,
+            n2: 1,
+            theta1Deg: 50,
+            caption:
+              "Light inside the denser glass strikes the boundary at $50^\\circ$ — greater than the critical angle of about $42^\\circ$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Total internal reflection",
+                statement:
+                  "Light travelling from a denser to a less dense medium is totally internally reflected when the angle of incidence exceeds the critical angle.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The ray is in glass (denser) heading towards air (less dense), so refraction away from the normal would be needed — but the angle is too large.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The angle of incidence $50^\\circ$ is greater than the critical angle of about $42^\\circ$.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "All of the light is reflected back into the glass — total internal reflection — and no light emerges into the air.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "The ray undergoes total internal reflection and stays inside the glass, because $50^\\circ$ exceeds the critical angle of about $42^\\circ$.",
+            commonErrors: [
+              "Saying the ray refracts out at a smaller angle.",
+              "Not comparing the angle with the critical angle.",
+            ],
+            examinerNote:
+              "AO2 marks for applying the critical-angle condition. Accept 'bounces back / reflected' (oe).",
           },
         },
       ],

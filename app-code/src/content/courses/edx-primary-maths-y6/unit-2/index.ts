@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Fractions, Decimals, Percentages, Ratio and Algebra",
   description:
     "Fraction operations with mixed numbers, decimals and percentages, ratio and proportion, and introductory algebra.",
-  lessons: [lesson71, lesson72, lesson73, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson71,
+    lesson72,
+    lesson73,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

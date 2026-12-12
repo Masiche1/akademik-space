@@ -9,6 +9,7 @@ export const unit8: Unit = {
   id: "ela2-u8",
   code: "8",
   title: "Speaking, Listening and Review",
-  description: "Practice speaking and listening skills and review all Grade 2 ELA.",
+  description:
+    "Practice speaking and listening skills and review all Grade 2 ELA.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85],
 };

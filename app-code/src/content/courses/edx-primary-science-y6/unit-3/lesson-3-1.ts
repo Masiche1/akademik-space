@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, dissolvingFigure } from "../figures.ts";
 
 export const lesson311: Lesson = {
   id: "edps6-u3-lesson-3-1",
@@ -22,10 +23,12 @@ export const lesson311: Lesson = {
           {
             heading: "Separation methods",
             body: "**Filtration** (insoluble solid+liquid), **evaporation/crystallisation** (dissolved solid), **distillation** (purify liquid — evaporate+condense), **magnetism** (magnetic+non-magnetic), **sieving** (particle size), **decanting** (pour liquid off), **chromatography** (coloured dyes).",
+            figure: dissolvingFigure({ caption: "Separation methods" }),
           },
           {
             heading: "Choosing methods",
             body: "**Insoluble** → filter; **dissolved** → evaporate; **liquid+liquid** → separating funnel (density); **magnetic** → magnet; **dissolved liquid** → distillation.",
+            figure: dissolvingFigure({ caption: "Choosing methods" }),
           },
         ],
         keyFormulas: [
@@ -37,6 +40,7 @@ export const lesson311: Lesson = {
           problem: "How to purify salt water?",
           solution:
             "Distillation — evaporate water, condense pure water, leaving salt.",
+          figure: dissolvingFigure({ caption: "How to purify salt water?" }),
         },
       },
       questions: [
@@ -180,10 +184,12 @@ export const lesson311: Lesson = {
           {
             heading: "Dissolving",
             body: "**Solute** dissolves in **solvent** → **solution**. **Soluble** substances dissolve; **insoluble** don't. Dissolving speed affected by: **temperature** (hot = faster), **stirring**, **particle size** (smaller = faster), **surface area**.",
+            figure: dissolvingFigure({ caption: "Dissolving" }),
           },
           {
             heading: "Solutions",
             body: "Homogeneous (uniform throughout). **Saturated** = can't dissolve more; **concentrated** = lots of solute; **dilute** = little solute. Crystallisation = evaporating to get solid back.",
+            figure: dissolvingFigure({ caption: "Solutions" }),
           },
         ],
         keyFormulas: [
@@ -194,6 +200,7 @@ export const lesson311: Lesson = {
         workedExample: {
           problem: "Why does salt dissolve faster in hot water?",
           solution: "Heating increases particle energy and movement.",
+          figure: dissolvingFigure({ caption: "Why does salt dissolve faster in hot water?" }),
         },
       },
       questions: [
@@ -330,6 +337,42 @@ export const lesson311: Lesson = {
             finalAnswer:
               "Keep same sugar/water; test stirred vs unstirred; time dissolving; predict stirred = faster",
             commonErrors: ["Unfair test."],
+          },
+        },
+        {
+          id: "edps6-u3-di-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Separating Mixtures and Solutions — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

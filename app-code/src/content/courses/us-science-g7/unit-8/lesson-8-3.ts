@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph } from "../figures.ts";
 
 export const lesson83: Lesson = {
   id: "s7-u8-lesson-8-3",
@@ -61,10 +62,12 @@ export const lesson83: Lesson = {
           {
             heading: "Types of resources",
             body: "**Natural resources** provide materials and energy for human use:\n\n- **Renewable**: sunlight, wind, water, forests (if managed sustainably), geothermal energy. These can be replenished naturally.\n- **Nonrenewable**: fossil fuels (coal, oil, natural gas), minerals, metals. These take millions of years to form and cannot be replaced on human timescales.",
+            figure: acctTable(["Key point"], [["Renewable: sunlight, wind, water, forests (if managed sustainably), geothermal…"],["Nonrenewable: fossil fuels (coal, oil, natural gas), minerals, metals. These ta…"]], { caption: "Types of resources" }),
           },
           {
             heading: "Uses of resources",
             body: "- **Energy**: fossil fuels, solar, wind, hydroelectric, nuclear.\n- **Materials**: metals (construction), wood (building), plastics (from oil).\n- **Food**: agriculture, fishing, livestock.\n- **Water**: drinking, irrigation, industry.\n\nOveruse of nonrenewable resources and pollution from their use are major environmental challenges.",
+            figure: acctTable(["Key point"], [["Energy: fossil fuels, solar, wind, hydroelectric, nuclear."],["Materials: metals (construction), wood (building), plastics (from oil)."],["Food: agriculture, fishing, livestock."],["Water: drinking, irrigation, industry."]], { caption: "Uses of resources" }),
           },
         ],
         keyFormulas: [
@@ -87,6 +90,7 @@ export const lesson83: Lesson = {
           problem: "Classify: coal, solar energy, iron ore, wind.",
           solution:
             "Coal = nonrenewable; solar = renewable; iron ore = nonrenewable; wind = renewable.",
+          figure: acctTable(["Key point"], [["Coal = nonrenewable; solar = renewable; iron ore = nonrenewable; wind = renewab…"]], { caption: "Classify: coal, solar energy, iron ore, wind." }),
         },
       },
       questions: [
@@ -288,14 +292,17 @@ export const lesson83: Lesson = {
           {
             heading: "Atmosphere impacts",
             body: "Human activities affect the atmosphere through:\n\n- **Burning fossil fuels**: releases CO2 and pollutants, enhancing greenhouse effect.\n- **Industrial emissions**: sulfur dioxide, nitrogen oxides cause acid rain.\n- **Ozone depletion**: CFCs damage the ozone layer.\n- **Air pollution**: particulates and gases harm health and ecosystems.",
+            figure: acctTable(["Key point"], [["Burning fossil fuels: releases CO2 and pollutants, enhancing greenhouse effect."],["Industrial emissions: sulfur dioxide, nitrogen oxides cause acid rain."],["Ozone depletion: CFCs damage the ozone layer."],["Air pollution: particulates and gases harm health and ecosystems."]], { caption: "Atmosphere impacts" }),
           },
           {
             heading: "Hydrosphere impacts",
             body: "Water resources are affected by:\n\n- **Pollution**: industrial waste, agricultural runoff (fertilizers → algal blooms), oil spills.\n- **Overuse**: groundwater depletion, dam construction altering flows.\n- **Climate change**: sea level rise, changing precipitation patterns.",
+            figure: acctTable(["Key point"], [["Pollution: industrial waste, agricultural runoff (fertilizers → algal blooms)…"],["Overuse: groundwater depletion, dam construction altering flows."],["Climate change: sea level rise, changing precipitation patterns."]], { caption: "Hydrosphere impacts" }),
           },
           {
             heading: "Biosphere and geosphere impacts",
             body: "- **Deforestation**: habitat loss, soil erosion, reduced biodiversity.\n- **Overfishing**: depleted fish populations.\n- **Mining**: landscape destruction, water contamination.\n- **Urbanization**: habitat fragmentation, heat islands.",
+            figure: acctTable(["Key point"], [["Deforestation: habitat loss, soil erosion, reduced biodiversity."],["Overfishing: depleted fish populations."],["Mining: landscape destruction, water contamination."],["Urbanization: habitat fragmentation, heat islands."]], { caption: "Biosphere and geosphere impacts" }),
           },
         ],
         keyFormulas: [
@@ -316,6 +323,7 @@ export const lesson83: Lesson = {
           problem: "How does agricultural runoff affect the hydrosphere?",
           solution:
             "Fertilizers enter waterways, causing eutrophication — excess nutrients lead to algal blooms that deplete oxygen and kill aquatic life.",
+          figure: acctTable(["Key point"], [["Fertilizers enter waterways, causing eutrophication — excess nutrients lead to…"]], { caption: "How does agricultural runoff affect the hydrosphere?" }),
         },
       },
       questions: [
@@ -517,14 +525,17 @@ export const lesson83: Lesson = {
           {
             heading: "Sustainable practices",
             body: "Sustainability means meeting present needs without compromising future generations:\n\n- **Energy**: solar, wind, geothermal instead of fossil fuels.\n- **Agriculture**: crop rotation, organic farming, reduced pesticides.\n- **Forestry**: reforestation, selective cutting, certification.\n- **Water**: conservation, recycling, pollution prevention.\n- **Waste**: reduce, reuse, recycle.",
+            figure: acctTable(["Key point"], [["Energy: solar, wind, geothermal instead of fossil fuels."],["Agriculture: crop rotation, organic farming, reduced pesticides."],["Forestry: reforestation, selective cutting, certification."],["Water: conservation, recycling, pollution prevention."]], { caption: "Sustainable practices" }),
           },
           {
             heading: "Solutions to environmental problems",
             body: "- **Climate change**: reduce emissions, renewable energy, carbon capture.\n- **Pollution**: cleaner technologies, regulations, waste treatment.\n- **Biodiversity loss**: protected areas, habitat restoration, sustainable practices.\n- **Resource depletion**: efficiency, recycling, renewable alternatives.",
+            figure: acctTable(["Key point"], [["Climate change: reduce emissions, renewable energy, carbon capture."],["Pollution: cleaner technologies, regulations, waste treatment."],["Biodiversity loss: protected areas, habitat restoration, sustainable practices."],["Resource depletion: efficiency, recycling, renewable alternatives."]], { caption: "Solutions to environmental problems" }),
           },
           {
             heading: "Individual and collective action",
             body: "Both individuals and governments play roles:\n\n- **Individuals**: conserve energy, reduce waste, choose sustainable products.\n- **Governments**: regulations, incentives, international agreements.\n- **Businesses**: green technologies, sustainable supply chains.",
+            figure: acctTable(["Key point"], [["Individuals: conserve energy, reduce waste, choose sustainable products."],["Governments: regulations, incentives, international agreements."],["Businesses: green technologies, sustainable supply chains."]], { caption: "Individual and collective action" }),
           },
         ],
         keyFormulas: [
@@ -548,6 +559,7 @@ export const lesson83: Lesson = {
           problem: "Suggest three ways to reduce a city's carbon footprint.",
           solution:
             "Switch to renewable energy, improve public transportation, promote energy-efficient buildings.",
+          figure: acctTable(["Key point"], [["Switch to renewable energy, improve public transportation, promote energy-effic…"]], { caption: "Suggest three ways to reduce a city's carbon footprint." }),
         },
       },
       questions: [
@@ -742,6 +754,43 @@ export const lesson83: Lesson = {
             finalAnswer:
               "(a) Renewables (b) Conservation (c) Protected areas (d) Reduce/reuse/recycle.",
             commonErrors: ["Not addressing all four areas."],
+          },
+        },
+        {
+          id: "s7-u8-sustain-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Earth and Human Activity — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

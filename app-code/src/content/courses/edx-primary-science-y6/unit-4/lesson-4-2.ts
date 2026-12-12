@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure, forcesFigure, processFigure } from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "edps6-u4-lesson-4-2",
@@ -28,10 +29,12 @@ export const lesson42: Lesson = {
           {
             heading: "Choosing displays",
             body: "Bar charts compare categories. Line graphs show change over time. Scatter graphs show relationships between two variables — essential for correlation analysis. Tables give exact values. Dual-axis charts compare different units. Choose based on what story the data tells.",
+            figure: acctTable(["Key point"], [["Bar charts compare categories."],["Line graphs show change over time."],["Scatter graphs show relationships between two variables — essential for correla…"],["Tables give exact values."]], { caption: "Choosing displays" }),
           },
           {
             heading: "Critical interpretation",
             body: "Check graph integrity: Are scales even? Does the axis start at zero? Could the display mislead? A graph with a broken axis exaggerates differences. Correlation doesn't prove causation — two things may both relate to a third factor.",
+            figure: acctTable(["Key point"], [["Check graph integrity: Are scales even?"],["Does the axis start at zero?"],["Could the display mislead?"],["A graph with a broken axis exaggerates differences."]], { caption: "Critical interpretation" }),
           },
         ],
         keyFormulas: [
@@ -45,6 +48,7 @@ export const lesson42: Lesson = {
             "Which display for 'Does temperature affect dissolving time?' with data for 5 temperatures?",
           solution:
             "Scatter graph or line graph — shows relationship between temperature and time.",
+          figure: dissolvingFigure({ caption: "Which display for 'Does temperature affect dissolving time?' with dat…" }),
         },
       },
       questions: [
@@ -195,10 +199,12 @@ export const lesson42: Lesson = {
           {
             heading: "Statistical measures",
             body: "Mean = average (sum ÷ count). Range = highest - lowest. Mode = most frequent. Median = middle value when ordered. These measures summarise data — mean shows typical value, range shows spread. More repeats = more reliable statistics.",
+            figure: processFigure([{"title":"Mean = average (sum ÷ count).","icon":"arrow-right"},{"title":"Range = highest - lowest.","icon":"flask"},{"title":"Mode = most frequent.","icon":"check-circle"},{"title":"Median = middle value when ordered.","icon":"book-open"},{"title":"These measures summarise data — mea…","icon":"leaf"}], { caption: "Statistical measures" }),
           },
           {
             heading: "Interpreting results",
             body: "Compare means to find differences — but check ranges: if ranges overlap, differences may not be meaningful. A material with mean 5.2 (range 0.4) is more consistent than one with mean 5.8 (range 3.2). Consider both typical value AND reliability.",
+            figure: acctTable(["Key point"], [["Compare means to find differences — but check ranges: if ranges overlap, differ…"],["A material with mean 5."],["4) is more consistent than one with mean 5."],["Consider both typical value AND reliability."]], { caption: "Interpreting results" }),
           },
         ],
         keyFormulas: [
@@ -208,6 +214,7 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "Calculate mean and range of 8, 10, 9, 11, 7.",
           solution: "Mean = 45÷5 = 9. Range = 11-7 = 4.",
+          figure: acctTable(["Key point"], [["Mean = 45÷5 = 9."],["Range = 11-7 = 4."]], { caption: "Calculate mean and range of 8, 10, 9, 11, 7." }),
         },
       },
       questions: [
@@ -333,10 +340,12 @@ export const lesson42: Lesson = {
           {
             heading: "Evidence-based conclusions",
             body: "A strong conclusion answers the question directly, cites specific data (means, ranges, trends), links to your hypothesis, and acknowledges limitations. If results were unexpected, explain honestly — good scientists report what they found, not what they hoped.",
+            figure: acctTable(["Key point"], [["A strong conclusion answers the question directly, cites specific data (means…"],["If results were unexpected, explain honestly — good scientists report what they…"]], { caption: "Evidence-based conclusions" }),
           },
           {
             heading: "Critical evaluation",
             body: "Evaluate: Was it fair? Variables controlled? Measurements accurate? Repeats sufficient? What could be improved? Strong evaluations identify strengths AND weaknesses with specific improvements. Consider validity — did you actually test what you intended?",
+            figure: acctTable(["Key point"], [["Evaluate: Was it fair?"],["Variables controlled?"],["Measurements accurate?"],["Repeats sufficient?"]], { caption: "Critical evaluation" }),
           },
         ],
         keyFormulas: [
@@ -350,6 +359,7 @@ export const lesson42: Lesson = {
             "Write a conclusion: 'Which insulator keeps drinks coldest?' Fabric 60min, foam 90min, plastic 30min.",
           solution:
             "Foam is best — kept coldest longest (90min vs 60, 30), matching prediction.",
+          figure: acctTable(["Key point"], [["Foam is best — kept coldest longest (90min vs 60, 30), matching prediction."]], { caption: "Write a conclusion: 'Which insulator keeps drinks coldest?' Fabric 60…" }),
         },
       },
       questions: [
@@ -490,10 +500,12 @@ export const lesson42: Lesson = {
           {
             heading: "Safety in advanced investigations",
             body: "Assess risks before starting: identify hazards, plan controls, follow safety rules. Complex investigations may involve electricity, chemicals, heat or sharp objects — extra precautions needed. Always have adult supervision for risky activities. Safety is part of good science.",
+            figure: acctTable(["Key point"], [["Assess risks before starting: identify hazards, plan controls, follow safety ru…"],["Complex investigations may involve electricity, chemicals, heat or sharp object…"],["Always have adult supervision for risky activities."],["Safety is part of good science."]], { caption: "Safety in advanced investigations" }),
           },
           {
             heading: "The scientific method",
             body: "Question → hypothesis → plan → test → record → analyse → conclude → evaluate. Each step builds on the last. Skipping steps weakens your investigation. The method ensures reliable, valid results — and prepares you for secondary school science.",
+            figure: processFigure([{"title":"Question → hypothesis → plan → test…","icon":"arrow-right"},{"title":"Each step builds on the last.","icon":"flask"},{"title":"Skipping steps weakens your investi…","icon":"check-circle"},{"title":"The method ensures reliable, valid…","icon":"book-open"}], { caption: "The scientific method" }),
           },
         ],
         keyFormulas: [
@@ -506,6 +518,7 @@ export const lesson42: Lesson = {
           problem: "List the 8 steps of the scientific method.",
           solution:
             "Question, hypothesis, plan, test, record, analyse, conclude, evaluate.",
+          figure: acctTable(["Key point"], [["Question, hypothesis, plan, test, record, analyse, conclude, evaluate."]], { caption: "List the 8 steps of the scientific method." }),
         },
       },
       questions: [
@@ -642,10 +655,12 @@ export const lesson42: Lesson = {
           {
             heading: "Everyday science",
             body: "Enquiry skills apply everywhere: cooking (why does bread rise?), sport (why do balls bounce?), medicine (testing treatments), weather forecasting, engineering. The same skills — question, predict, test, measure, analyse — work in all contexts.",
+            figure: acctTable(["Key point"], [["Enquiry skills apply everywhere: cooking (why does bread rise?"],["), sport (why do balls bounce?"],["), medicine (testing treatments), weather forecasting, engineering."],["The same skills — question, predict, test, measure, analyse — work in all conte…"]], { caption: "Everyday science" }),
           },
           {
             heading: "Science careers",
             body: "Doctors, engineers, farmers, chefs, sports scientists, forensic scientists, weather forecasters — all use scientific enquiry. Understanding how to investigate properly opens many career paths and helps you evaluate claims critically.",
+            figure: processFigure([{"title":"Doctors, engineers, farmers, chefs…","icon":"arrow-right"},{"title":"Understanding how to investigate pr…","icon":"flask"}], { caption: "Science careers" }),
           },
         ],
         keyFormulas: [
@@ -658,6 +673,7 @@ export const lesson42: Lesson = {
           problem: "How is baking bread a scientific investigation?",
           solution:
             "Testing variables (yeast, temperature, time) and measuring outcomes (rise, texture).",
+          figure: acctTable(["Key point"], [["Testing variables (yeast, temperature, time) and measuring outcomes (rise, text…"]], { caption: "How is baking bread a scientific investigation?" }),
         },
       },
       questions: [
@@ -806,10 +822,12 @@ export const lesson42: Lesson = {
           {
             heading: "Putting it all together",
             body: "A complete investigation uses all skills: question, hypothesis, plan variables, control CVs, choose equipment, record data, analyse patterns, conclude with evidence, evaluate quality. Each step builds on the last — skipping steps weakens your science.",
+            figure: processFigure([{"title":"A complete investigation uses all s…","icon":"arrow-right"},{"title":"Each step builds on the last — skip…","icon":"flask"}], { caption: "Putting it all together" }),
           },
           {
             heading: "Preparing for secondary science",
             body: "These enquiry skills prepare you for secondary school science where investigations become more complex. You'll encounter more variables, more precise measurements, and more critical evaluation. Mastering these skills now gives you a strong foundation.",
+            figure: processFigure([{"title":"These enquiry skills prepare you fo…","icon":"arrow-right"},{"title":"You'll encounter more variables, mo…","icon":"flask"},{"title":"Mastering these skills now gives yo…","icon":"check-circle"}], { caption: "Preparing for secondary science" }),
           },
         ],
         keyFormulas: [
@@ -823,6 +841,7 @@ export const lesson42: Lesson = {
             "Plan a complete investigation: 'Does the type of material affect how much weight it can hold?'",
           solution:
             "Question + hypothesis + variables (material changes, weight measured) + method + data table + repeats + conclusion + evaluation.",
+          figure: forcesFigure({ forces: [{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Plan a complete investigation: 'Does the type of material affect how…" }),
         },
       },
       questions: [
@@ -954,6 +973,43 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "Complete investigation plan",
             commonErrors: ["Missing elements."],
+          },
+        },
+        {
+          id: "edps6-u4-fin-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Data Presentation and Interpretation — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

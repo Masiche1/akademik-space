@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "edm9-u2",
   code: "2",
   title: "Algebra",
-  description: "Expand double brackets, factorise quadratics, solve simultaneous equations and inequalities, rearrange formulae, and use graphs of straight lines, real-life situations and quadratics.",
+  description:
+    "Expand double brackets, factorise quadratics, solve simultaneous equations and inequalities, rearrange formulae, and use graphs of straight lines, real-life situations and quadratics.",
   lessons: [lesson21, lesson22, lesson23],
 };

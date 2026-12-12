@@ -12,17 +12,33 @@ export const lesson33: Lesson = {
     "Criterion D: Writing",
   ],
   vocabulary: [
-    { term: "Intercultural", definition: "Between different cultures — relating to more than one culture." },
-    { term: "Culture", definition: "The customs, food, music, festivals and ways of life of a group of people." },
-    { term: "Respect", definition: "To treat people and their customs as important and valuable." },
-    { term: "Mother tongue", definition: "The first language a person learns as a baby." },
+    {
+      term: "Intercultural",
+      definition:
+        "Between different cultures — relating to more than one culture.",
+    },
+    {
+      term: "Culture",
+      definition:
+        "The customs, food, music, festivals and ways of life of a group of people.",
+    },
+    {
+      term: "Respect",
+      definition:
+        "To treat people and their customs as important and valuable.",
+    },
+    {
+      term: "Mother tongue",
+      definition: "The first language a person learns as a baby.",
+    },
     { term: "Global", definition: "Relating to the whole world." },
   ],
   concepts: [
     {
       id: "mla1-u3-greetings-cultures",
       title: "Greetings around the world",
-      skill: "Recognise that greetings differ across cultures and use a few simple greetings from other languages.",
+      skill:
+        "Recognise that greetings differ across cultures and use a few simple greetings from other languages.",
       lesson: {
         sections: [
           {
@@ -39,11 +55,17 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Greeting map", statement: "English Hello | Spanish Hola | French Bonjour | German Guten Tag | Japanese Konnichiwa" },
+          {
+            name: "Greeting map",
+            statement:
+              "English Hello | Spanish Hola | French Bonjour | German Guten Tag | Japanese Konnichiwa",
+          },
         ],
         workedExample: {
-          problem: "A new classmate says 'Bonjour' to you. What does it mean and how could you reply?",
-          solution: "'Bonjour' is French for 'hello/good day'. You can reply 'Bonjour!' back, or say 'Hello!' — both are friendly.",
+          problem:
+            "A new classmate says 'Bonjour' to you. What does it mean and how could you reply?",
+          solution:
+            "'Bonjour' is French for 'hello/good day'. You can reply 'Bonjour!' back, or say 'Hello!' — both are friendly.",
         },
       },
       questions: [
@@ -64,10 +86,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "French greetings", statement: "'Bonjour' is the standard French daytime greeting meaning hello/good day." },
+              {
+                kind: "context",
+                name: "French greetings",
+                statement:
+                  "'Bonjour' is the standard French daytime greeting meaning hello/good day.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — recognise 'Bonjour' as a greeting meaning hello.", working: "hello / good day", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — recognise 'Bonjour' as a greeting meaning hello.",
+                working: "hello / good day",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Hello / good day",
             commonErrors: ["Confusing 'Bonjour' with a farewell."],
@@ -82,11 +115,27 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Greetings across languages", statement: "Hola (Spanish), Bonjour (French), Konnichiwa (Japanese), Nǐ hǎo (Mandarin)." },
+              {
+                kind: "context",
+                name: "Greetings across languages",
+                statement:
+                  "Hola (Spanish), Bonjour (French), Konnichiwa (Japanese), Nǐ hǎo (Mandarin).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — one correct non-English greeting with accurate spelling.", working: "Hola / Bonjour / Konnichiwa / Nǐ hǎo", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — a second correct greeting.", working: "...", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — one correct non-English greeting with accurate spelling.",
+                working: "Hola / Bonjour / Konnichiwa / Nǐ hǎo",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion C: Speaking — a second correct greeting.",
+                working: "...",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "e.g. Hola (Spanish), Bonjour (French)",
             commonErrors: ["Inventing words that are not real greetings."],
@@ -101,16 +150,44 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural respect", statement: "Using someone's greeting acknowledges their language and culture as valuable." },
+              {
+                kind: "context",
+                name: "Intercultural respect",
+                statement:
+                  "Using someone's greeting acknowledges their language and culture as valuable.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — greeting in someone's language shows interest in them and their culture.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — it makes the other person feel welcome and valued.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — clear, organised explanation in simple English.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — recognises that language and culture are connected.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — greeting in someone's language shows interest in them and their culture.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — it makes the other person feel welcome and valued.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — clear, organised explanation in simple English.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — recognises that language and culture are connected.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "It shows respect and interest in the person's language and culture, and makes them feel welcome.",
-            commonErrors: ["Saying only 'it is polite' without explaining why."],
+            finalAnswer:
+              "It shows respect and interest in the person's language and culture, and makes them feel welcome.",
+            commonErrors: [
+              "Saying only 'it is polite' without explaining why.",
+            ],
             examinerNote: "Must connect greeting to respect/feeling welcome.",
           },
         },
@@ -120,26 +197,90 @@ export const lesson33: Lesson = {
           totalMarks: 7,
           stem: "Your class is preparing a 'Welcome to our school' poster for new students from many countries.",
           parts: [
-            { label: "a", prompt: "Write 'Hello' in three different languages.", marks: 2 },
-            { label: "b", prompt: "Write one sentence explaining why a school should welcome students from different cultures.", marks: 2 },
-            { label: "c", prompt: "Write one rule for friendly behaviour towards a classmate who speaks a different language.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write 'Hello' in three different languages.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write one sentence explaining why a school should welcome students from different cultures.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one rule for friendly behaviour towards a classmate who speaks a different language.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural welcome", statement: "Welcoming diversity means acknowledging languages and treating everyone with respect." },
+              {
+                kind: "context",
+                name: "Intercultural welcome",
+                statement:
+                  "Welcoming diversity means acknowledging languages and treating everyone with respect.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three correct greetings in different languages.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — spellings are accurate.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — reason mentions learning, friendship or respect.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — one complete, correct sentence.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — a sensible rule, e.g. 'Be patient and kind when someone is learning English.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — correct grammar and punctuation.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — rule shows intercultural awareness, not just politeness.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — three correct greetings in different languages.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — spellings are accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — reason mentions learning, friendship or respect.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — one complete, correct sentence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — a sensible rule, e.g. 'Be patient and kind when someone is learning English.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — rule shows intercultural awareness, not just politeness.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(a) three correct greetings (b) one correct sentence on welcoming diversity (c) one sensible intercultural rule.",
-            commonErrors: ["Greetings that are not real words.", "Rule that is only 'be nice' with no intercultural link."],
+            finalAnswer:
+              "(a) three correct greetings (b) one correct sentence on welcoming diversity (c) one sensible intercultural rule.",
+            commonErrors: [
+              "Greetings that are not real words.",
+              "Rule that is only 'be nice' with no intercultural link.",
+            ],
             examinerNote: "(c) must relate to language/culture difference.",
           },
         },
@@ -160,10 +301,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Spanish greetings", statement: "'Hola' is the standard Spanish greeting meaning hello." },
+              {
+                kind: "context",
+                name: "Spanish greetings",
+                statement:
+                  "'Hola' is the standard Spanish greeting meaning hello.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Hola' = hello in Spanish.", working: "hello", marks: 1, markCode: "C" },
+              {
+                reasoning: "Criterion C: Speaking — 'Hola' = hello in Spanish.",
+                working: "hello",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** Hello (Spanish)",
             commonErrors: ["Confusing 'Hola' with a farewell."],
@@ -187,10 +338,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Greetings map", statement: "Konnichiwa = Japanese; Bonjour = French; Guten Tag = German; Hola = Spanish." },
+              {
+                kind: "context",
+                name: "Greetings map",
+                statement:
+                  "Konnichiwa = Japanese; Bonjour = French; Guten Tag = German; Hola = Spanish.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Konnichiwa' is the Japanese greeting.", working: "Konnichiwa", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Konnichiwa' is the Japanese greeting.",
+                working: "Konnichiwa",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** Konnichiwa",
             commonErrors: ["Mixing up languages in the greeting map."],
@@ -204,16 +366,24 @@ export const lesson33: Lesson = {
           stem: "How many greetings are on our poster: Hello, Hola, Bonjour, Guten Tag, Konnichiwa? Write the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Number of greetings", answer: 5 },
-            ],
+            parts: [{ label: "(a) Number of greetings", answer: 5 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting greetings", statement: "Count each greeting in the list." },
+              {
+                kind: "skill",
+                name: "Counting greetings",
+                statement: "Count each greeting in the list.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — five greetings are listed.", working: "5", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — five greetings are listed.",
+                working: "5",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "(a) 5",
             commonErrors: ["Missing one greeting in the count."],
@@ -228,11 +398,25 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Greetings across languages", statement: "Hola (Spanish), Bonjour (French), Konnichiwa (Japanese), Nǐ hǎo (Mandarin)." },
+              {
+                kind: "context",
+                name: "Greetings across languages",
+                statement:
+                  "Hola (Spanish), Bonjour (French), Konnichiwa (Japanese), Nǐ hǎo (Mandarin).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — one correct non-English greeting with accurate spelling.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — a second correct greeting.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — one correct non-English greeting with accurate spelling.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion C: Speaking — a second correct greeting.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "e.g. Hola (Spanish), Bonjour (French)",
             commonErrors: ["Inventing words that are not real greetings."],
@@ -256,13 +440,26 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural respect", statement: "Using someone's greeting acknowledges their language and culture as valuable." },
+              {
+                kind: "context",
+                name: "Intercultural respect",
+                statement:
+                  "Using someone's greeting acknowledges their language and culture as valuable.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — a greeting shows interest and respect.", working: "shows interest in them and their culture", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — a greeting shows interest and respect.",
+                working: "shows interest in them and their culture",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** It shows interest in them and their culture",
-            commonErrors: ["Thinking it is just a rule, not a sign of respect."],
+            commonErrors: [
+              "Thinking it is just a rule, not a sign of respect.",
+            ],
             examinerNote: "C1 for (a).",
           },
         },
@@ -283,10 +480,19 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Greeting map", statement: "Guten Tag = German greeting." },
+              {
+                kind: "context",
+                name: "Greeting map",
+                statement: "Guten Tag = German greeting.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Guten Tag' is German.", working: "German", marks: 1, markCode: "C" },
+              {
+                reasoning: "Criterion C: Speaking — 'Guten Tag' is German.",
+                working: "German",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** German",
             commonErrors: ["Confusing it with 'Bonjour' (French)."],
@@ -313,11 +519,28 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in intercultural texts", statement: "Quantities pair with their nouns." },
+              {
+                kind: "skill",
+                name: "Numbers in intercultural texts",
+                statement: "Quantities pair with their nouns.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'twenty-four students'.", working: "24", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'eight different countries'.", working: "8", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'twenty-four students'.",
+                working: "24",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'eight different countries'.",
+                working: "8",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 24 (b) 8",
             commonErrors: ["Swapping students and countries."],
@@ -332,16 +555,38 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Language and culture", statement: "Languages developed separately, so the same purpose has different words." },
+              {
+                kind: "context",
+                name: "Language and culture",
+                statement:
+                  "Languages developed separately, so the same purpose has different words.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — greetings differ because languages and cultures are different.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B: Reading — recognises that language and culture are connected.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — clear, organised explanation in simple English.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — greetings differ because languages and cultures are different.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — recognises that language and culture are connected.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — clear, organised explanation in simple English.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Languages and cultures developed separately, so 'hello' has different words in different languages.",
+            finalAnswer:
+              "Languages and cultures developed separately, so 'hello' has different words in different languages.",
             commonErrors: ["Saying 'one is wrong' — differences are normal."],
-            examinerNote: "Must link words to culture, not just say 'they are different'.",
+            examinerNote:
+              "Must link words to culture, not just say 'they are different'.",
           },
         },
         {
@@ -361,10 +606,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Greeting recognition", statement: "Greetings open a meeting; 'thank you' is a different polite phrase." },
+              {
+                kind: "context",
+                name: "Greeting recognition",
+                statement:
+                  "Greetings open a meeting; 'thank you' is a different polite phrase.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Thank you' is not a greeting.", working: "Thank you", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Thank you' is not a greeting.",
+                working: "Thank you",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** Thank you",
             commonErrors: ["Thinking all polite phrases are greetings."],
@@ -394,13 +650,24 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Greeting recognition", statement: "'Bonjour' is the French greeting." },
+              {
+                kind: "context",
+                name: "Greeting recognition",
+                statement: "'Bonjour' is the French greeting.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'Bonjour' = French.", working: "French", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'Bonjour' = French.",
+                working: "French",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** French",
-            commonErrors: ["Choosing English — B replied in English, but A used French."],
+            commonErrors: [
+              "Choosing English — B replied in English, but A used French.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -410,23 +677,69 @@ export const lesson33: Lesson = {
           totalMarks: 4,
           stem: "Your class is preparing a 'Welcome to our school' poster for new students from many countries.",
           parts: [
-            { label: "a", prompt: "Write 'Hello' in three different languages.", marks: 2 },
-            { label: "b", prompt: "Write one sentence explaining why a school should welcome students from different cultures.", marks: 1 },
-            { label: "c", prompt: "Write one rule for friendly behaviour towards a classmate who speaks a different language.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write 'Hello' in three different languages.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write one sentence explaining why a school should welcome students from different cultures.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one rule for friendly behaviour towards a classmate who speaks a different language.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural welcome", statement: "Welcoming diversity means acknowledging languages and treating everyone with respect." },
+              {
+                kind: "context",
+                name: "Intercultural welcome",
+                statement:
+                  "Welcoming diversity means acknowledging languages and treating everyone with respect.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three correct greetings in different languages.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — spellings are accurate.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — reason mentions learning, friendship or respect.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — a sensible rule in correct English with intercultural awareness.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — three correct greetings in different languages.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — spellings are accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — reason mentions learning, friendship or respect.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — a sensible rule in correct English with intercultural awareness.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) three correct greetings (b) one correct sentence (c) one sensible intercultural rule.",
-            commonErrors: ["Greetings that are not real words.", "Rule that is only 'be nice'."],
+            finalAnswer:
+              "(a) three correct greetings (b) one correct sentence (c) one sensible intercultural rule.",
+            commonErrors: [
+              "Greetings that are not real words.",
+              "Rule that is only 'be nice'.",
+            ],
             examinerNote: "(c) must relate to language/culture difference.",
           },
         },
@@ -451,12 +764,34 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in intercultural texts", statement: "Quantities pair with the language they describe." },
+              {
+                kind: "skill",
+                name: "Numbers in intercultural texts",
+                statement: "Quantities pair with the language they describe.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'thirty students'.", working: "30", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'ten speak Spanish'.", working: "10", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'eight speak French'.", working: "8", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'thirty students'.",
+                working: "30",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'ten speak Spanish'.",
+                working: "10",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'eight speak French'.",
+                working: "8",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 30 (b) 10 (c) 8",
             commonErrors: ["Confusing Spanish and French counts."],
@@ -468,7 +803,8 @@ export const lesson33: Lesson = {
     {
       id: "mla1-u3-respect-differences",
       title: "Respecting differences and communicating across cultures",
-      skill: "Describe simple cultural differences and choose respectful ways to communicate.",
+      skill:
+        "Describe simple cultural differences and choose respectful ways to communicate.",
       lesson: {
         sections: [
           {
@@ -485,11 +821,17 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Respect checklist", statement: "Speak slowly, listen, ask politely, be patient, avoid risky jokes" },
+          {
+            name: "Respect checklist",
+            statement:
+              "Speak slowly, listen, ask politely, be patient, avoid risky jokes",
+          },
         ],
         workedExample: {
-          problem: "A classmate eats food you have never seen and asks 'What is it?' How do you respond respectfully?",
-          solution: "'It looks interesting! Can you tell me about it?' — curious and kind, not judgemental.",
+          problem:
+            "A classmate eats food you have never seen and asks 'What is it?' How do you respond respectfully?",
+          solution:
+            "'It looks interesting! Can you tell me about it?' — curious and kind, not judgemental.",
         },
       },
       questions: [
@@ -510,13 +852,26 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural attitude", statement: "Curiosity and polite questions show respect for differences." },
+              {
+                kind: "context",
+                name: "Intercultural attitude",
+                statement:
+                  "Curiosity and polite questions show respect for differences.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — respectful response = curiosity + polite question.", working: "be curious and ask politely", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — respectful response = curiosity + polite question.",
+                working: "be curious and ask politely",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Be curious and ask politely",
-            commonErrors: ["Choosing judgement ('it is wrong') — disrespectful."],
+            commonErrors: [
+              "Choosing judgement ('it is wrong') — disrespectful.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -528,15 +883,38 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Communication rules", statement: "Speak slowly/clearly, listen, ask politely, be patient." },
+              {
+                kind: "context",
+                name: "Communication rules",
+                statement:
+                  "Speak slowly/clearly, listen, ask politely, be patient.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — speak slowly and clearly (not loudly).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — listen patiently and ask politely if unclear.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — be patient; language learning takes time.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — speak slowly and clearly (not loudly).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — listen patiently and ask politely if unclear.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — be patient; language learning takes time.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Speak slowly/clearly, listen patiently, ask politely, be patient.",
-            commonErrors: ["Listing grammar rules instead of communication behaviour."],
+            finalAnswer:
+              "Speak slowly/clearly, listen patiently, ask politely, be patient.",
+            commonErrors: [
+              "Listing grammar rules instead of communication behaviour.",
+            ],
             examinerNote: "Any three valid rules accepted.",
           },
         },
@@ -554,15 +932,41 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural action", statement: "Differences in food/customs are normal; curiosity and inclusion show respect." },
+              {
+                kind: "context",
+                name: "Intercultural action",
+                statement:
+                  "Differences in food/customs are normal; curiosity and inclusion show respect.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — sit with Yuki and ask politely about her food/lunch.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — invite her to join the group.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B: Reading — explains that different food is a cultural difference, not something to laugh at.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — explanation is clear and in correct English.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — sit with Yuki and ask politely about her food/lunch.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — invite her to join the group.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains that different food is a cultural difference, not something to laugh at.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — explanation is clear and in correct English.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Sit with Yuki, ask about her lunch politely and include her — food differences are cultural, not funny.",
+            finalAnswer:
+              "Sit with Yuki, ask about her lunch politely and include her — food differences are cultural, not funny.",
             commonErrors: ["Ignoring the situation or joining the laughter."],
             examinerNote: "Must include a concrete action plus a reason.",
           },
@@ -573,28 +977,99 @@ export const lesson33: Lesson = {
           totalMarks: 8,
           stem: "Write a short 'Welcome' message for a new student arriving from another country.",
           parts: [
-            { label: "a", prompt: "Write 3-4 sentences welcoming the student and mentioning one thing they might find different (food, language, school).", marks: 3 },
-            { label: "b", prompt: "Give one piece of practical advice for the first week (e.g. where to ask for help).", marks: 2 },
-            { label: "c", prompt: "End with a friendly question to start a conversation.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Write 3-4 sentences welcoming the student and mentioning one thing they might find different (food, language, school).",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Give one piece of practical advice for the first week (e.g. where to ask for help).",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "End with a friendly question to start a conversation.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Welcoming communication", statement: "A welcome message combines warmth, practical help and an invitation to talk." },
+              {
+                kind: "context",
+                name: "Welcoming communication",
+                statement:
+                  "A welcome message combines warmth, practical help and an invitation to talk.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — warm welcome mentioning a real possible difference.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct grammar and punctuation in all sentences.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion B: Reading — difference mentioned accurately (not exaggerated or wrong).", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion C: Speaking — practical, useful advice for week one.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — advice written clearly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — friendly question that invites a reply.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — question has correct word order and question mark.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — tone is warm and welcoming throughout.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — warm welcome mentioning a real possible difference.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and punctuation in all sentences.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — difference mentioned accurately (not exaggerated or wrong).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — practical, useful advice for week one.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — advice written clearly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — friendly question that invites a reply.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — question has correct word order and question mark.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — tone is warm and welcoming throughout.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "A warm 3-4 sentence welcome + practical advice + friendly closing question.",
-            commonErrors: ["Listing differences in a negative way.", "Question that cannot be answered ('You are happy?')."],
-            examinerNote: "Tone must be welcoming; content must be accurate and helpful.",
+            finalAnswer:
+              "A warm 3-4 sentence welcome + practical advice + friendly closing question.",
+            commonErrors: [
+              "Listing differences in a negative way.",
+              "Question that cannot be answered ('You are happy?').",
+            ],
+            examinerNote:
+              "Tone must be welcoming; content must be accurate and helpful.",
           },
         },
         {
@@ -614,10 +1089,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural attitude", statement: "Curiosity and polite questions show respect for differences." },
+              {
+                kind: "context",
+                name: "Intercultural attitude",
+                statement:
+                  "Curiosity and polite questions show respect for differences.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — respectful response = curiosity + polite question.", working: "be curious and ask politely", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — respectful response = curiosity + polite question.",
+                working: "be curious and ask politely",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** Be curious and ask politely",
             commonErrors: ["Choosing judgement — disrespectful."],
@@ -641,10 +1127,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Communication rules", statement: "Speak slowly and clearly — not loudly — so the listener can follow." },
+              {
+                kind: "context",
+                name: "Communication rules",
+                statement:
+                  "Speak slowly and clearly — not loudly — so the listener can follow.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — slow, clear speech helps a learner understand.", working: "speak slowly and clearly", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — slow, clear speech helps a learner understand.",
+                working: "speak slowly and clearly",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Speak slowly and clearly",
             commonErrors: ["Thinking louder = clearer — it is not."],
@@ -658,16 +1155,26 @@ export const lesson33: Lesson = {
           stem: "The respect checklist has five rules. Write the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Number of rules", answer: 5 },
-            ],
+            parts: [{ label: "(a) Number of rules", answer: 5 }],
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respect checklist", statement: "Speak slowly, listen, ask politely, be patient, avoid risky jokes = 5 rules." },
+              {
+                kind: "context",
+                name: "Respect checklist",
+                statement:
+                  "Speak slowly, listen, ask politely, be patient, avoid risky jokes = 5 rules.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — count the five checklist items.", working: "5", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — count the five checklist items.",
+                working: "5",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "(a) 5",
             commonErrors: ["Missing one rule in the count."],
@@ -682,14 +1189,31 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Communication rules", statement: "Speak slowly/clearly, listen patiently, ask politely, be patient." },
+              {
+                kind: "context",
+                name: "Communication rules",
+                statement:
+                  "Speak slowly/clearly, listen patiently, ask politely, be patient.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — one correct rule, e.g. 'Speak slowly and clearly.'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — a second correct rule, e.g. 'Be patient.'", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — one correct rule, e.g. 'Speak slowly and clearly.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — a second correct rule, e.g. 'Be patient.'",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "e.g. 'Speak slowly and clearly.' / 'Be patient.'",
-            commonErrors: ["Listing grammar rules instead of communication behaviour."],
+            commonErrors: [
+              "Listing grammar rules instead of communication behaviour.",
+            ],
             examinerNote: "Any two valid rules accepted.",
           },
         },
@@ -702,7 +1226,10 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Food is never different" },
-              { id: "b", text: "Differences are normal and laughing is disrespectful" },
+              {
+                id: "b",
+                text: "Differences are normal and laughing is disrespectful",
+              },
               { id: "c", text: "It is against the law" },
               { id: "d", text: "You might get in trouble" },
             ],
@@ -710,12 +1237,24 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respect for differences", statement: "Different customs are normal; laughing at them shows disrespect." },
+              {
+                kind: "context",
+                name: "Respect for differences",
+                statement:
+                  "Different customs are normal; laughing at them shows disrespect.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — differences are normal; respect means not laughing.", working: "differences are normal", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — differences are normal; respect means not laughing.",
+                working: "differences are normal",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(b)** Differences are normal and laughing is disrespectful",
+            finalAnswer:
+              "**(b)** Differences are normal and laughing is disrespectful",
             commonErrors: ["Choosing a rule-based reason instead of respect."],
             examinerNote: "C1 for (a).",
           },
@@ -737,10 +1276,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Communication rules", statement: "If someone does not understand, slow down and simplify — be patient." },
+              {
+                kind: "context",
+                name: "Communication rules",
+                statement:
+                  "If someone does not understand, slow down and simplify — be patient.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — slower, simpler speech helps understanding.", working: "speak more slowly and use simpler words", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — slower, simpler speech helps understanding.",
+                working: "speak more slowly and use simpler words",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Speak more slowly and use simpler words",
             commonErrors: ["Thinking louder helps — clarity does."],
@@ -767,11 +1317,27 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in intercultural texts", statement: "Quantities pair with family nouns." },
+              {
+                kind: "skill",
+                name: "Numbers in intercultural texts",
+                statement: "Quantities pair with family nouns.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'two sisters'.", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'one brother'.", working: "1", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'two sisters'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'one brother'.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 1",
             commonErrors: ["Swapping sisters and brothers."],
@@ -786,14 +1352,35 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural friendship", statement: "Friendliness = inclusion, patience and interest in the other person's culture." },
+              {
+                kind: "context",
+                name: "Intercultural friendship",
+                statement:
+                  "Friendliness = inclusion, patience and interest in the other person's culture.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — two concrete friendly actions, e.g. 'Sit with them at lunch.'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — patience or interest shown, e.g. 'Speak slowly and ask about their country.'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — both sentences grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — two concrete friendly actions, e.g. 'Sit with them at lunch.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — patience or interest shown, e.g. 'Speak slowly and ask about their country.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — both sentences grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Sit with them at lunch. Speak slowly and ask about their country.'",
+            finalAnswer:
+              "e.g. 'Sit with them at lunch. Speak slowly and ask about their country.'",
             commonErrors: ["Only saying 'be nice' with no concrete action."],
             examinerNote: "Both sentences must show intercultural awareness.",
           },
@@ -815,10 +1402,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural respect", statement: "Curiosity and polite questions show respect; judgement and ignoring do not." },
+              {
+                kind: "context",
+                name: "Intercultural respect",
+                statement:
+                  "Curiosity and polite questions show respect; judgement and ignoring do not.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — polite questions show respect.", working: "asking politely", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — polite questions show respect.",
+                working: "asking politely",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** Asking politely about someone's culture",
             commonErrors: ["Choosing an action that excludes or mocks."],
@@ -848,10 +1446,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural action", statement: "Different customs are normal; treat them with respect and friendliness." },
+              {
+                kind: "context",
+                name: "Intercultural action",
+                statement:
+                  "Different customs are normal; treat them with respect and friendliness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — respectful response: normal + friendly.", working: "treat it as normal and be friendly", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — respectful response: normal + friendly.",
+                working: "treat it as normal and be friendly",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Treat it as normal and be friendly",
             commonErrors: ["Choosing judgement or exclusion."],
@@ -864,23 +1473,70 @@ export const lesson33: Lesson = {
           totalMarks: 4,
           stem: "Write about communicating across cultures.",
           parts: [
-            { label: "a", prompt: "Describe one cultural difference you have noticed (food, greeting, custom).", marks: 1 },
-            { label: "b", prompt: "Give two respectful ways to respond to that difference.", marks: 2 },
-            { label: "c", prompt: "Write one sentence about your own culture that you could share with a friend.", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Describe one cultural difference you have noticed (food, greeting, custom).",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give two respectful ways to respond to that difference.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one sentence about your own culture that you could share with a friend.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural communication", statement: "Differences are normal; respect = curiosity, patience and sharing." },
+              {
+                kind: "context",
+                name: "Intercultural communication",
+                statement:
+                  "Differences are normal; respect = curiosity, patience and sharing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — one accurate, real cultural difference described.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion C: Speaking — two respectful responses such as 'ask politely' and 'be patient'.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — responses show intercultural awareness, not just politeness.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — one correct sentence sharing own culture.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — one accurate, real cultural difference described.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — two respectful responses such as 'ask politely' and 'be patient'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — responses show intercultural awareness, not just politeness.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — one correct sentence sharing own culture.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) one difference (b) two respectful responses (c) one correct sharing sentence.",
-            commonErrors: ["Describing a difference in a mocking way.", "Responses that are not respectful."],
+            finalAnswer:
+              "(a) one difference (b) two respectful responses (c) one correct sharing sentence.",
+            commonErrors: [
+              "Describing a difference in a mocking way.",
+              "Responses that are not respectful.",
+            ],
             examinerNote: "Tone must be respectful throughout.",
           },
         },
@@ -905,12 +1561,34 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in intercultural texts", statement: "Quantities pair with the language they describe." },
+              {
+                kind: "skill",
+                name: "Numbers in intercultural texts",
+                statement: "Quantities pair with the language they describe.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'twenty-five students'.", working: "25", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'Fifteen speak Spanish'.", working: "15", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'six speak French'.", working: "6", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'twenty-five students'.",
+                working: "25",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'Fifteen speak Spanish'.",
+                working: "15",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'six speak French'.",
+                working: "6",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 25 (b) 15 (c) 6",
             commonErrors: ["Confusing Spanish and French counts."],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson23: Lesson = {
   id: "cieiacct-u2-lesson-2-3",
@@ -50,10 +51,71 @@ export const lesson23: Lesson = {
           {
             heading: "What a trial balance shows",
             body: "Each ledger account's **balance** is listed — debit balances on the left, credit balances on the right. If double entry has been applied correctly, total debits equal total credits. The trial balance is checked **before** preparing financial statements.",
+            figure: acctTable(
+              ["Account", "Debit ($)", "Credit ($)"],
+              [
+                ["Cash", "1 200", ""],
+                ["Inventory", "3 400", ""],
+                ["Debtors", "800", ""],
+                ["Premises", "15 000", ""],
+                ["Creditors", "", "2 100"],
+                ["Capital", "", "18 000"],
+                ["Sales", "", "9 500"],
+                ["Purchases", "6 000", ""],
+                ["Rent", "1 400", ""],
+                ["Wages", "2 100", ""],
+                ["Total", "29 900", "29 900"],
+              ],
+              {
+                title: "Trial balance at 31 December",
+                strongRows: [10],
+                caption:
+                  "Debits = credits means the books are arithmetically consistent.",
+              },
+            ),
           },
           {
             heading: "Errors the trial balance detects",
             body: "It catches errors that make debits ≠ credits: **single-entry errors** (one side missing), **wrong-side entries**, **incorrect amounts** on one side, and **transposition errors** where digits are swapped unequally. If totals disagree, an error exists somewhere.",
+            figure: compareTables(
+              {
+                title: "Detected — debits ≠ credits",
+                columns: ["Error type", "Effect"],
+                rows: [
+                  ["Single-entry error", "One side missing entirely"],
+                  [
+                    "Wrong-side entry",
+                    "Debit posted as credit (or vice versa)",
+                  ],
+                  ["Incorrect amount", "One side entered with wrong figure"],
+                  [
+                    "Transposition error",
+                    "Digits swapped unequally, e.g. 450 for 540",
+                  ],
+                ],
+              },
+              {
+                title: "NOT detected — debits still = credits",
+                columns: ["Error type", "Why it hides"],
+                rows: [
+                  ["Error of omission", "Transaction never entered at all"],
+                  [
+                    "Error of commission",
+                    "Wrong account, but debit and credit both posted",
+                  ],
+                  [
+                    "Error of principle",
+                    "Wrong category, e.g. machine treated as expense",
+                  ],
+                  ["Compensating error", "Two errors cancel each other out"],
+                  ["Original error", "Same wrong figure entered on both sides"],
+                ],
+              },
+              {
+                caption:
+                  "The trial balance only proves arithmetic, not accuracy.",
+              },
+            ),
           },
           {
             heading: "Errors it cannot detect",
@@ -77,6 +139,19 @@ export const lesson23: Lesson = {
             "A trial balance shows debits 10 000, credits 9 800. What does this tell you?",
           solution:
             "There is an error — debits exceed credits by 200. Likely a missing credit or wrong-sided entry; check recent postings or use a suspense account while investigating.",
+          figure: acctTable(
+            ["", "Debit ($)", "Credit ($)"],
+            [
+              ["Total debits", "10 000", ""],
+              ["Total credits", "", "9 800"],
+              ["Difference", "200", ""],
+            ],
+            {
+              title: "Trial balance totals",
+              strongRows: [2],
+              caption: "Debits exceed credits by $200 — an error exists.",
+            },
+          ),
         },
       },
       questions: [
@@ -296,9 +371,15 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Only the debit side of a transaction was entered" },
+              {
+                id: "a",
+                text: "Only the debit side of a transaction was entered",
+              },
               { id: "b", text: "A transaction was never recorded at all" },
-              { id: "c", text: "A sale was posted to the wrong customer's account" },
+              {
+                id: "c",
+                text: "A sale was posted to the wrong customer's account",
+              },
               { id: "d", text: "A machine was wrongly recorded as an expense" },
             ],
             correctChoiceId: "a",
@@ -333,7 +414,10 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Only if the amount was over $100" },
               { id: "b", text: "Only at year end" },
-              { id: "c", text: "Never — no debit or credit was made, so totals still agree" },
+              {
+                id: "c",
+                text: "Never — no debit or credit was made, so totals still agree",
+              },
               { id: "d", text: "Always — every error unbalances the books" },
             ],
             correctChoiceId: "c",
@@ -491,7 +575,8 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Balance = $250 (credit side, since debits are higher).",
+                reasoning:
+                  "Balance = $250 (credit side, since debits are higher).",
                 marks: 1,
                 markCode: "A",
               },
@@ -600,7 +685,8 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Both errors push the same direction — debits higher than credits.",
+                reasoning:
+                  "Both errors push the same direction — debits higher than credits.",
                 marks: 1,
                 markCode: "M",
               },
@@ -621,14 +707,12 @@ export const lesson23: Lesson = {
           parts: [
             {
               label: "a",
-              prompt:
-                "State two errors that a trial balance CAN detect.",
+              prompt: "State two errors that a trial balance CAN detect.",
               marks: 2,
             },
             {
               label: "b",
-              prompt:
-                "State two errors that a trial balance CANNOT detect.",
+              prompt: "State two errors that a trial balance CANNOT detect.",
               marks: 2,
             },
           ],
@@ -672,8 +756,14 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A van wrongly recorded as an expense" },
-              { id: "b", text: "A receipt posted to the wrong debtor's account" },
-              { id: "c", text: "A $300 payment entered on the wrong side of an account" },
+              {
+                id: "b",
+                text: "A receipt posted to the wrong debtor's account",
+              },
+              {
+                id: "c",
+                text: "A $300 payment entered on the wrong side of an account",
+              },
               { id: "d", text: "An invoice never entered in the books" },
             ],
             correctChoiceId: "c",
@@ -782,6 +872,83 @@ export const lesson23: Lesson = {
             commonErrors: [
               "Including the suspense balance in the income statement — it must be eliminated first.",
             ],
+          },
+        },
+        {
+          id: "cieiacct-u2-tb-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "State the trial balance difference and which side is heavier.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Give two possible errors that could cause this difference.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "State where the difference is temporarily recorded.",
+              marks: 1,
+            },
+          ],
+          stem: "A business extracts its trial balance at year end and finds it does not balance.",
+          figure: acctTable(
+            ["Account", "Debit ($)", "Credit ($)"],
+            [
+              ["Bank", "4 200", ""],
+              ["Debtors", "8 500", ""],
+              ["Inventory", "3 100", ""],
+              ["Motor vehicle", "12 000", ""],
+              ["Creditors", "", "5 800"],
+              ["Capital", "", "15 000"],
+              ["Sales", "", "21 000"],
+              ["Purchases", "14 500", ""],
+              ["Expenses", "6 800", ""],
+              ["Total", "49 100", "41 800"],
+            ],
+            { title: "Trial balance — extracted figures", strongRows: [9] },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Trial balance",
+                statement:
+                  "Debits must equal credits; a difference signals a one-sided posting error.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Debits \\$49,100 exceed credits \\$41,800 → difference \\$7,300 on the debit side.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Any two: an expense/asset debit omitted, a credit-side item (income/liability) omitted, an entry posted to the wrong side, or a wrong figure.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The difference is credited to a suspense account (debts side is heavier, so suspense takes the credit) until the error is found.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Debits exceed credits by \\$7,300. (b) Any two valid one-sided errors. (c) Suspense account (credit \\$7,300).",
           },
         },
       ],

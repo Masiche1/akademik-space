@@ -227,6 +227,54 @@ export const exam15: Lesson = {
             finalAnswer: "**(a)** An organised collection of data",
           },
         },
+        {
+          id: "edpm3-u1-x5-q7",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The table shows the favourite fruit of pupils in a class. How many pupils chose apples or bananas?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite fruit",
+                columns: ["Fruit", "Number of pupils"],
+                rows: [
+                  ["Apples", "12"],
+                  ["Bananas", "15"],
+                  ["Oranges", "9"],
+                  ["Pears", "6"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Pupils", answer: 27, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Data handling",
+                statement: "Add the two rows needed: 12 + 15 = 27.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the Apples and Bananas rows and add: 12 + 15 = 27.",
+                working: "12 + 15 = 27",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 27 pupils.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "27",
+            commonErrors: [
+              "Adding all four rows to get 42 — the question asks only for apples and bananas.",
+            ],
+          },
+        },
       ],
     },
   ],

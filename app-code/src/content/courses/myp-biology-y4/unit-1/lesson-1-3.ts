@@ -11,18 +11,40 @@ export const lesson13: Lesson = {
     "Criterion A: Knowing and understanding",
   ],
   vocabulary: [
-    { term: "Mitosis", definition: "Nuclear division producing two genetically identical diploid daughter cells; used for growth and repair." },
-    { term: "Meiosis", definition: "Two-stage nuclear division producing four genetically different haploid gametes; used for sexual reproduction." },
-    { term: "Chromosome", definition: "Condensed DNA structure carrying genes; humans have 46 (23 pairs)." },
-    { term: "Diploid (2n)", definition: "Cell with two sets of chromosomes — all body cells." },
-    { term: "Haploid (n)", definition: "Cell with one set of chromosomes — gametes (sperm/egg)." },
-    { term: "Levels of organization", definition: "Cell → tissue → organ → organ system → organism." },
+    {
+      term: "Mitosis",
+      definition:
+        "Nuclear division producing two genetically identical diploid daughter cells; used for growth and repair.",
+    },
+    {
+      term: "Meiosis",
+      definition:
+        "Two-stage nuclear division producing four genetically different haploid gametes; used for sexual reproduction.",
+    },
+    {
+      term: "Chromosome",
+      definition:
+        "Condensed DNA structure carrying genes; humans have 46 (23 pairs).",
+    },
+    {
+      term: "Diploid (2n)",
+      definition: "Cell with two sets of chromosomes — all body cells.",
+    },
+    {
+      term: "Haploid (n)",
+      definition: "Cell with one set of chromosomes — gametes (sperm/egg).",
+    },
+    {
+      term: "Levels of organization",
+      definition: "Cell → tissue → organ → organ system → organism.",
+    },
   ],
   concepts: [
     {
       id: "mypb4-u1-division",
       title: "Mitosis and meiosis",
-      skill: "Distinguish mitosis and meiosis by process, products, and purpose.",
+      skill:
+        "Distinguish mitosis and meiosis by process, products, and purpose.",
       lesson: {
         sections: [
           {
@@ -39,13 +61,24 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Mitosis", statement: "1 division → 2 diploid identical cells" },
-          { name: "Meiosis", statement: "2 divisions → 4 haploid varied gametes" },
-          { name: "Chromosome number", statement: "Gametes n; body cells 2n; fertilization restores 2n" },
+          {
+            name: "Mitosis",
+            statement: "1 division → 2 diploid identical cells",
+          },
+          {
+            name: "Meiosis",
+            statement: "2 divisions → 4 haploid varied gametes",
+          },
+          {
+            name: "Chromosome number",
+            statement: "Gametes n; body cells 2n; fertilization restores 2n",
+          },
         ],
         workedExample: {
-          problem: "A human cell (46 chromosomes) undergoes mitosis. How many chromosomes in each daughter cell?",
-          solution: "46 — mitosis produces genetically identical diploid cells; chromosome number unchanged.",
+          problem:
+            "A human cell (46 chromosomes) undergoes mitosis. How many chromosomes in each daughter cell?",
+          solution:
+            "46 — mitosis produces genetically identical diploid cells; chromosome number unchanged.",
         },
       },
       questions: [
@@ -66,10 +99,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mitosis", statement: "Produces identical diploid cells for growth and repair." },
+              {
+                kind: "definition",
+                name: "Mitosis",
+                statement:
+                  "Produces identical diploid cells for growth and repair.",
+              },
             ],
             steps: [
-              { reasoning: "Mitosis creates identical cells for tissue growth and wound healing.", working: "\\text{growth/repair}", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Mitosis creates identical cells for tissue growth and wound healing.",
+                working: "\\text{growth/repair}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Growth and repair",
             commonErrors: ["Confusing with meiosis."],
@@ -93,11 +137,27 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Meiosis", statement: "Two divisions → 4 haploid genetically varied gametes." },
+              {
+                kind: "definition",
+                name: "Meiosis",
+                statement:
+                  "Two divisions → 4 haploid genetically varied gametes.",
+              },
             ],
             steps: [
-              { reasoning: "Meiosis produces 4 haploid cells — half the chromosome number of parent.", working: "4\\text{ haploid}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "4\\text{ haploid}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Meiosis produces 4 haploid cells — half the chromosome number of parent.",
+                working: "4\\text{ haploid}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "4\\text{ haploid}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4 haploid cells",
             commonErrors: ["Saying 2 cells like mitosis."],
@@ -115,18 +175,42 @@ export const lesson13: Lesson = {
               { id: "a", text: "Anaphase II — separates chromatids" },
               { id: "b", text: "Telophase — reforms nuclei" },
               { id: "c", text: "Metaphase I — lines up chromosomes" },
-              { id: "d", text: "Prophase I — exchanges genetic material between homologous chromosomes, increasing variation" },
+              {
+                id: "d",
+                text: "Prophase I — exchanges genetic material between homologous chromosomes, increasing variation",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Crossing over", statement: "Occurs in prophase I; creates new allele combinations." },
+              {
+                kind: "principle",
+                name: "Crossing over",
+                statement:
+                  "Occurs in prophase I; creates new allele combinations.",
+              },
             ],
             steps: [
-              { reasoning: "Crossing over happens in prophase I of meiosis.", working: "\\text{prophase I}", marks: 1, markCode: "M" },
-              { reasoning: "It swaps segments between homologous chromosomes → genetic variation.", working: "\\text{variation}", marks: 1, markCode: "M" },
-              { reasoning: "State significance.", working: "\\text{new combinations}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Crossing over happens in prophase I of meiosis.",
+                working: "\\text{prophase I}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It swaps segments between homologous chromosomes → genetic variation.",
+                working: "\\text{variation}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State significance.",
+                working: "\\text{new combinations}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Prophase I; increases genetic variation",
             commonErrors: ["Saying crossing over happens in mitosis."],
@@ -139,29 +223,105 @@ export const lesson13: Lesson = {
           totalMarks: 8,
           stem: "A human body cell has 46 chromosomes.",
           parts: [
-            { label: "a", prompt: "How many chromosomes in a sperm cell?", marks: 1 },
-            { label: "b", prompt: "How many chromosomes in a fertilised egg (zygote)?", marks: 1 },
-            { label: "c", prompt: "A skin cell undergoes mitosis. How many chromosomes in each daughter cell and how many divisions produce 8 cells?", marks: 3 },
-            { label: "d", prompt: "Draw/describe the sequence of events in mitosis in order.", marks: 3 },
+            {
+              label: "a",
+              prompt: "How many chromosomes in a sperm cell?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "How many chromosomes in a fertilised egg (zygote)?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "A skin cell undergoes mitosis. How many chromosomes in each daughter cell and how many divisions produce 8 cells?",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Draw/describe the sequence of events in mitosis in order.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Cell division", statement: "Meiosis halves chromosome number; mitosis preserves it." },
+              {
+                kind: "principle",
+                name: "Cell division",
+                statement:
+                  "Meiosis halves chromosome number; mitosis preserves it.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Sperm is haploid: 23 chromosomes.", working: "23", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Zygote = sperm + egg = 23+23 = 46 chromosomes.", working: "46", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Each daughter cell has 46 chromosomes (diploid maintained).", working: "46", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "To get 8 cells: 3 divisions ($2^3=8$).", working: "3\\text{ divisions}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State both answers.", working: "46,3", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Prophase → metaphase → anaphase → telophase → cytokinesis.", working: "PMAT+C", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Key events: condensation, alignment, separation, division.", working: "\\text{stages}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Complete sequence in order.", working: "\\text{ordered}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Sperm is haploid: 23 chromosomes.",
+                working: "23",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Zygote = sperm + egg = 23+23 = 46 chromosomes.",
+                working: "46",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Each daughter cell has 46 chromosomes (diploid maintained).",
+                working: "46",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "To get 8 cells: 3 divisions ($2^3=8$).",
+                working: "3\\text{ divisions}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State both answers.",
+                working: "46,3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Prophase → metaphase → anaphase → telophase → cytokinesis.",
+                working: "PMAT+C",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Key events: condensation, alignment, separation, division.",
+                working: "\\text{stages}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Complete sequence in order.",
+                working: "\\text{ordered}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 23 (b) 46 (c) 46 chromosomes; 3 divisions (d) prophase, metaphase, anaphase, telophase, cytokinesis",
+            finalAnswer:
+              "(a) 23 (b) 46 (c) 46 chromosomes; 3 divisions (d) prophase, metaphase, anaphase, telophase, cytokinesis",
             commonErrors: ["In (c), thinking mitosis halves chromosomes."],
-            examinerNote: "A1 for (a), A1 for (b), M1 M1 A1 for (c), M1 M1 A1 for (d).",
+            examinerNote:
+              "A1 for (a), A1 for (b), M1 M1 A1 for (c), M1 M1 A1 for (d).",
           },
         },
         {
@@ -181,10 +341,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mitosis stages", statement: "Prophase: condense; metaphase: align at equator; anaphase: separate; telophase: reform nuclei." },
+              {
+                kind: "definition",
+                name: "Mitosis stages",
+                statement:
+                  "Prophase: condense; metaphase: align at equator; anaphase: separate; telophase: reform nuclei.",
+              },
             ],
             steps: [
-              { reasoning: "Alignment at the equator is the defining feature of metaphase.", working: "\\text{metaphase}", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Alignment at the equator is the defining feature of metaphase.",
+                working: "\\text{metaphase}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Metaphase",
             commonErrors: ["Confusing with anaphase when chromatids separate."],
@@ -208,11 +379,27 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Meiosis", statement: "Two divisions (Meiosis I and II) → 4 genetically varied haploid gametes." },
+              {
+                kind: "definition",
+                name: "Meiosis",
+                statement:
+                  "Two divisions (Meiosis I and II) → 4 genetically varied haploid gametes.",
+              },
             ],
             steps: [
-              { reasoning: "Meiosis involves Meiosis I (homologous separation) and Meiosis II (chromatid separation).", working: "2\\text{ divisions}", marks: 1, markCode: "M" },
-              { reasoning: "Result: four haploid cells.", working: "4\\text{ haploid}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Meiosis involves Meiosis I (homologous separation) and Meiosis II (chromatid separation).",
+                working: "2\\text{ divisions}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Result: four haploid cells.",
+                working: "4\\text{ haploid}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Two divisions → four haploid gametes",
             commonErrors: ["Describing it like mitosis with one division."],
@@ -230,20 +417,47 @@ export const lesson13: Lesson = {
               { id: "a", text: "It repairs damaged DNA" },
               { id: "b", text: "It produces identical cells for growth" },
               { id: "c", text: "It increases chromosome number" },
-              { id: "d", text: "It halves the chromosome number so fertilization restores it, and creates genetic variation" },
+              {
+                id: "d",
+                text: "It halves the chromosome number so fertilization restores it, and creates genetic variation",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Meiosis significance", statement: "Reduction division prevents chromosome doubling; crossing over + independent assortment create variation." },
+              {
+                kind: "principle",
+                name: "Meiosis significance",
+                statement:
+                  "Reduction division prevents chromosome doubling; crossing over + independent assortment create variation.",
+              },
             ],
             steps: [
-              { reasoning: "Meiosis halves chromosome number — gametes are haploid.", working: "n", marks: 1, markCode: "M" },
-              { reasoning: "Fertilization of two haploid gametes restores diploid number.", working: "2n", marks: 1, markCode: "M" },
-              { reasoning: "Crossing over and random assortment produce varied gametes.", working: "\\text{variation}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Meiosis halves chromosome number — gametes are haploid.",
+                working: "n",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Fertilization of two haploid gametes restores diploid number.",
+                working: "2n",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Crossing over and random assortment produce varied gametes.",
+                working: "\\text{variation}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Halves chromosome number and creates genetic variation",
+            finalAnswer:
+              "Halves chromosome number and creates genetic variation",
             commonErrors: ["Saying meiosis produces identical cells."],
             examinerNote: "M1 M1 A1.",
           },
@@ -262,11 +476,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chromosome number", statement: "Mitosis preserves 2n; meiosis produces n = half." },
+              {
+                kind: "definition",
+                name: "Chromosome number",
+                statement: "Mitosis preserves 2n; meiosis produces n = half.",
+              },
             ],
             steps: [
-              { reasoning: "Mitosis keeps chromosome number: 20.", working: "20", marks: 1, markCode: "M" },
-              { reasoning: "Meiosis halves it: $20/2 = 10$.", working: "10", marks: 1, markCode: "A" },
+              {
+                reasoning: "Mitosis keeps chromosome number: 20.",
+                working: "20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Meiosis halves it: $20/2 = 10$.",
+                working: "10",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 20, b) 10",
             commonErrors: ["Halving the mitosis result."],
@@ -288,12 +516,32 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Human chromosome numbers", statement: "Body cells 2n = 46; gametes n = 23; zygote 2n = 46." },
+              {
+                kind: "definition",
+                name: "Human chromosome numbers",
+                statement:
+                  "Body cells 2n = 46; gametes n = 23; zygote 2n = 46.",
+              },
             ],
             steps: [
-              { reasoning: "Sperm is haploid: $46/2 = 23$.", working: "23", marks: 1, markCode: "M" },
-              { reasoning: "Egg is also haploid: 23.", working: "23", marks: 1, markCode: "M" },
-              { reasoning: "Zygote $= 23 + 23 = 46$.", working: "46", marks: 1, markCode: "A" },
+              {
+                reasoning: "Sperm is haploid: $46/2 = 23$.",
+                working: "23",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Egg is also haploid: 23.",
+                working: "23",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Zygote $= 23 + 23 = 46$.",
+                working: "46",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 23, b) 23, c) 46",
             commonErrors: ["Giving the zygote 23 chromosomes."],
@@ -316,13 +564,38 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Cell division math", statement: "n = 2n/2; mitosis doubles cells each division ($2^d$); zygote restores 2n." },
+              {
+                kind: "formula",
+                name: "Cell division math",
+                statement:
+                  "n = 2n/2; mitosis doubles cells each division ($2^d$); zygote restores 2n.",
+              },
             ],
             steps: [
-              { reasoning: "Haploid $= 48/2 = 24$.", working: "24", marks: 1, markCode: "M" },
-              { reasoning: "Meiosis produces 4 gametes.", working: "4", marks: 1, markCode: "M" },
-              { reasoning: "$2^4 = 16$ → 4 mitotic divisions.", working: "4", marks: 1, markCode: "M" },
-              { reasoning: "Zygote $= 24 + 24 = 48$.", working: "48", marks: 1, markCode: "A" },
+              {
+                reasoning: "Haploid $= 48/2 = 24$.",
+                working: "24",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Meiosis produces 4 gametes.",
+                working: "4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$2^4 = 16$ → 4 mitotic divisions.",
+                working: "4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Zygote $= 24 + 24 = 48$.",
+                working: "48",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 24, b) 4, c) 4, d) 48",
             commonErrors: ["In (c), answering 16 divisions instead of 4."],
@@ -340,10 +613,20 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mitosis stages", statement: "PMAT: prophase, metaphase, anaphase, telophase = 4 stages." },
+              {
+                kind: "definition",
+                name: "Mitosis stages",
+                statement:
+                  "PMAT: prophase, metaphase, anaphase, telophase = 4 stages.",
+              },
             ],
             steps: [
-              { reasoning: "Four named stages before cytokinesis.", working: "4", marks: 1, markCode: "B" },
+              {
+                reasoning: "Four named stages before cytokinesis.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Counting cytokinesis as a fifth stage."],
@@ -364,11 +647,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Cell doubling", statement: "Each mitosis doubles cell number: $2^d$ cells after $d$ divisions." },
+              {
+                kind: "formula",
+                name: "Cell doubling",
+                statement:
+                  "Each mitosis doubles cell number: $2^d$ cells after $d$ divisions.",
+              },
             ],
             steps: [
-              { reasoning: "$2^3 = 8$ cells after 3 divisions.", working: "2^3=8", marks: 1, markCode: "M" },
-              { reasoning: "$2^5 = 32$ → 5 divisions.", working: "2^5=32", marks: 1, markCode: "A" },
+              {
+                reasoning: "$2^3 = 8$ cells after 3 divisions.",
+                working: "2^3=8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$2^5 = 32$ → 5 divisions.",
+                working: "2^5=32",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 8, b) 5",
             commonErrors: ["Adding 2 cells per division instead of doubling."],
@@ -390,12 +688,32 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Ploidy", statement: "Haploid = diploid/2; meiosis → 4 gametes; fertilization restores diploid." },
+              {
+                kind: "definition",
+                name: "Ploidy",
+                statement:
+                  "Haploid = diploid/2; meiosis → 4 gametes; fertilization restores diploid.",
+              },
             ],
             steps: [
-              { reasoning: "Haploid $= 14/2 = 7$.", working: "7", marks: 1, markCode: "M" },
-              { reasoning: "Meiosis produces 4 gametes.", working: "4", marks: 1, markCode: "M" },
-              { reasoning: "Zygote $= 7 + 7 = 14$.", working: "14", marks: 1, markCode: "A" },
+              {
+                reasoning: "Haploid $= 14/2 = 7$.",
+                working: "7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Meiosis produces 4 gametes.",
+                working: "4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Zygote $= 7 + 7 = 14$.",
+                working: "14",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 7, b) 4, c) 14",
             commonErrors: ["In (c), giving 7 — forgetting two gametes fuse."],
@@ -410,21 +728,55 @@ export const lesson13: Lesson = {
           parts: [
             { label: "a", prompt: "Name the first two stages.", marks: 1 },
             { label: "b", prompt: "Name the last two stages.", marks: 1 },
-            { label: "c", prompt: "State what happens in metaphase.", marks: 1 },
+            {
+              label: "c",
+              prompt: "State what happens in metaphase.",
+              marks: 1,
+            },
             { label: "d", prompt: "State what happens in anaphase.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mitosis stages", statement: "Prophase → metaphase → anaphase → telophase → cytokinesis." },
+              {
+                kind: "definition",
+                name: "Mitosis stages",
+                statement:
+                  "Prophase → metaphase → anaphase → telophase → cytokinesis.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Prophase, metaphase.", working: "PM", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Anaphase, telophase.", working: "AT", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Chromosomes align at the equator.", working: "\\text{equator}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Sister chromatids separate to opposite poles.", working: "\\text{separate}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Prophase, metaphase.",
+                working: "PM",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Anaphase, telophase.",
+                working: "AT",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Chromosomes align at the equator.",
+                working: "\\text{equator}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Sister chromatids separate to opposite poles.",
+                working: "\\text{separate}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Prophase, metaphase, anaphase, telophase; metaphase=align, anaphase=separate",
+            finalAnswer:
+              "Prophase, metaphase, anaphase, telophase; metaphase=align, anaphase=separate",
             commonErrors: ["Swapping anaphase and telophase events."],
             examinerNote: "A1 for each part.",
           },
@@ -436,8 +788,16 @@ export const lesson13: Lesson = {
           stem: "Compare mitosis and meiosis.",
           parts: [
             { label: "a", prompt: "Number of divisions", marks: 1 },
-            { label: "b", prompt: "Number of daughter cells produced", marks: 1 },
-            { label: "c", prompt: "Chromosome number of products (diploid/haploid)", marks: 1 },
+            {
+              label: "b",
+              prompt: "Number of daughter cells produced",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Chromosome number of products (diploid/haploid)",
+              marks: 1,
+            },
             { label: "d", prompt: "Genetic similarity of products", marks: 1 },
             { label: "e", prompt: "Main purpose", marks: 1 },
             { label: "f", prompt: "Where it occurs in the body", marks: 1 },
@@ -445,17 +805,59 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Mitosis vs meiosis", statement: "Mitosis: 1 division, 2 diploid identical cells, growth/repair; meiosis: 2 divisions, 4 haploid varied gametes." },
+              {
+                kind: "comparison",
+                name: "Mitosis vs meiosis",
+                statement:
+                  "Mitosis: 1 division, 2 diploid identical cells, growth/repair; meiosis: 2 divisions, 4 haploid varied gametes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Mitosis 1; meiosis 2.", working: "1\\text{ vs }2", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Mitosis 2; meiosis 4.", working: "2\\text{ vs }4", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Mitosis diploid; meiosis haploid.", working: "2n\\text{ vs }n", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Mitosis identical; meiosis varied.", working: "identical\\text{ vs varied}", marks: 1, markCode: "A" },
-              { part: "e", reasoning: "Mitosis growth/repair; meiosis gametes.", working: "\\text{purpose}", marks: 1, markCode: "A" },
-              { part: "f", reasoning: "Mitosis body cells; meiosis gonads/ovaries-testes.", working: "\\text{location}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Mitosis 1; meiosis 2.",
+                working: "1\\text{ vs }2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Mitosis 2; meiosis 4.",
+                working: "2\\text{ vs }4",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Mitosis diploid; meiosis haploid.",
+                working: "2n\\text{ vs }n",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Mitosis identical; meiosis varied.",
+                working: "identical\\text{ vs varied}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "e",
+                reasoning: "Mitosis growth/repair; meiosis gametes.",
+                working: "\\text{purpose}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "f",
+                reasoning: "Mitosis body cells; meiosis gonads/ovaries-testes.",
+                working: "\\text{location}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Mitosis: 1 div, 2 diploid identical, growth; meiosis: 2 div, 4 haploid varied, gametes",
+            finalAnswer:
+              "Mitosis: 1 div, 2 diploid identical, growth; meiosis: 2 div, 4 haploid varied, gametes",
             commonErrors: ["Confusing product numbers."],
             examinerNote: "A1 for each part.",
           },
@@ -471,18 +873,44 @@ export const lesson13: Lesson = {
               { id: "a", text: "Environment changes chromosome number" },
               { id: "b", text: "Mitosis produces different cells each time" },
               { id: "c", text: "Gametes always have identical DNA" },
-              { id: "d", text: "Meiosis creates varied gametes via crossing over and independent assortment; random fertilization adds further variation" },
+              {
+                id: "d",
+                text: "Meiosis creates varied gametes via crossing over and independent assortment; random fertilization adds further variation",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Genetic variation", statement: "Crossing over (prophase I), independent assortment, and random fertilization create unique gametes." },
+              {
+                kind: "principle",
+                name: "Genetic variation",
+                statement:
+                  "Crossing over (prophase I), independent assortment, and random fertilization create unique gametes.",
+              },
             ],
             steps: [
-              { reasoning: "Crossing over swaps segments between homologous chromosomes.", working: "\\text{crossing over}", marks: 1, markCode: "M" },
-              { reasoning: "Independent assortment randomly distributes chromosomes to gametes.", working: "\\text{assortment}", marks: 1, markCode: "M" },
-              { reasoning: "Each fertilization combines different gametes randomly.", working: "\\text{fertilization}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Crossing over swaps segments between homologous chromosomes.",
+                working: "\\text{crossing over}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Independent assortment randomly distributes chromosomes to gametes.",
+                working: "\\text{assortment}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Each fertilization combines different gametes randomly.",
+                working: "\\text{fertilization}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Meiosis variation + random fertilization",
             commonErrors: ["Attributing variation to mitosis."],
@@ -494,7 +922,8 @@ export const lesson13: Lesson = {
     {
       id: "mypb4-u1-organization",
       title: "Levels of Organization",
-      skill: "Describe the hierarchy from cells to organisms and explain how specialization enables complex life.",
+      skill:
+        "Describe the hierarchy from cells to organisms and explain how specialization enables complex life.",
       lesson: {
         sections: [
           {
@@ -511,13 +940,23 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Hierarchy", statement: "Cell → tissue → organ → system → organism" },
-          { name: "Specialization", statement: "Same DNA, different gene expression" },
-          { name: "Tissue types", statement: "Epithelial, connective, muscle, nervous (animal)" },
+          {
+            name: "Hierarchy",
+            statement: "Cell → tissue → organ → system → organism",
+          },
+          {
+            name: "Specialization",
+            statement: "Same DNA, different gene expression",
+          },
+          {
+            name: "Tissue types",
+            statement: "Epithelial, connective, muscle, nervous (animal)",
+          },
         ],
         workedExample: {
           problem: "Trace the organization level of the heart.",
-          solution: "Cardiac muscle cells → cardiac muscle tissue → heart (organ) → circulatory system → human organism.",
+          solution:
+            "Cardiac muscle cells → cardiac muscle tissue → heart (organ) → circulatory system → human organism.",
         },
       },
       questions: [
@@ -532,16 +971,30 @@ export const lesson13: Lesson = {
               { id: "a", text: "Cell → organ → tissue → system → organism" },
               { id: "b", text: "Tissue → cell → organ → organism → system" },
               { id: "c", text: "Organ → tissue → cell → system → organism" },
-              { id: "d", text: "Cell → tissue → organ → organ system → organism" },
+              {
+                id: "d",
+                text: "Cell → tissue → organ → organ system → organism",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hierarchy", statement: "Cells build up through tissues, organs, systems to organism." },
+              {
+                kind: "definition",
+                name: "Hierarchy",
+                statement:
+                  "Cells build up through tissues, organs, systems to organism.",
+              },
             ],
             steps: [
-              { reasoning: "Standard order: cell, tissue, organ, system, organism.", working: "\\text{hierarchy}", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Standard order: cell, tissue, organ, system, organism.",
+                working: "\\text{hierarchy}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Cell → organism",
             commonErrors: ["Reversing levels."],
@@ -558,18 +1011,37 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "To reproduce faster" },
               { id: "b", text: "They are not living cells" },
-              { id: "c", text: "To maximize space for haemoglobin to carry oxygen" },
+              {
+                id: "c",
+                text: "To maximize space for haemoglobin to carry oxygen",
+              },
               { id: "d", text: "To store more water" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Specialization", statement: "Losing nucleus frees space for haemoglobin → more O₂ transport." },
+              {
+                kind: "principle",
+                name: "Specialization",
+                statement:
+                  "Losing nucleus frees space for haemoglobin → more O₂ transport.",
+              },
             ],
             steps: [
-              { reasoning: "No nucleus = more room for haemoglobin = better oxygen carrying.", working: "\\text{haemoglobin}", marks: 1, markCode: "M" },
-              { reasoning: "State the advantage.", working: "\\text{more O\\_2}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "No nucleus = more room for haemoglobin = better oxygen carrying.",
+                working: "\\text{haemoglobin}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the advantage.",
+                working: "\\text{more O\\_2}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Maximizes haemoglobin/oxygen capacity",
             commonErrors: ["Saying RBCs don't need DNA at all."],
@@ -584,7 +1056,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Different genes are expressed (turned on/off) in different cell types during development" },
+              {
+                id: "a",
+                text: "Different genes are expressed (turned on/off) in different cell types during development",
+              },
               { id: "b", text: "Each cell type has different DNA" },
               { id: "c", text: "Environment changes DNA sequence" },
               { id: "d", text: "Mutations change DNA in each cell" },
@@ -593,12 +1068,33 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Gene expression", statement: "All cells share genome; differential gene expression creates specialization." },
+              {
+                kind: "principle",
+                name: "Gene expression",
+                statement:
+                  "All cells share genome; differential gene expression creates specialization.",
+              },
             ],
             steps: [
-              { reasoning: "Same DNA genome in all cells (except gametes).", working: "\\text{same DNA}", marks: 1, markCode: "M" },
-              { reasoning: "Different genes active → different proteins → different functions.", working: "\\text{gene expression}", marks: 1, markCode: "M" },
-              { reasoning: "State the mechanism.", working: "\\text{differential expression}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Same DNA genome in all cells (except gametes).",
+                working: "\\text{same DNA}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Different genes active → different proteins → different functions.",
+                working: "\\text{gene expression}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the mechanism.",
+                working: "\\text{differential expression}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Differential gene expression",
             commonErrors: ["Thinking DNA differs between cell types."],
@@ -611,29 +1107,108 @@ export const lesson13: Lesson = {
           totalMarks: 8,
           stem: "Consider the human digestive system.",
           parts: [
-            { label: "a", prompt: "Name three organs in the digestive system.", marks: 1 },
-            { label: "b", prompt: "Explain how the stomach wall is adapted for its function.", marks: 3 },
-            { label: "c", prompt: "Describe the tissue layers in the stomach wall.", marks: 2 },
-            { label: "d", prompt: "Explain how cells → tissues → organ → system organization applies here.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name three organs in the digestive system.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain how the stomach wall is adapted for its function.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Describe the tissue layers in the stomach wall.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain how cells → tissues → organ → system organization applies here.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Organ systems", statement: "Organs combine tissues; systems combine organs for whole-body function." },
+              {
+                kind: "principle",
+                name: "Organ systems",
+                statement:
+                  "Organs combine tissues; systems combine organs for whole-body function.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Stomach, small intestine, liver (also large intestine, oesophagus).", working: "\\text{organs}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Muscular walls churn food (mechanical digestion).", working: "\\text{muscle}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Gastric glands secrete HCl and pepsin for chemical digestion.", working: "\\text{enzymes+HCl}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Mucus lining protects wall from acid.", working: "\\text{mucus}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Epithelial lining (mucosa), muscle layers (movement), connective tissue (support), serosa (outer covering).", working: "\\text{4 layers}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Describe layers.", working: "\\text{tissues}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Epithelial+muscle+connective cells → tissues → stomach organ → digestive system → organism.", working: "\\text{hierarchy}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Apply levels correctly.", working: "\\text{organization}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Stomach, small intestine, liver (also large intestine, oesophagus).",
+                working: "\\text{organs}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Muscular walls churn food (mechanical digestion).",
+                working: "\\text{muscle}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Gastric glands secrete HCl and pepsin for chemical digestion.",
+                working: "\\text{enzymes+HCl}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Mucus lining protects wall from acid.",
+                working: "\\text{mucus}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Epithelial lining (mucosa), muscle layers (movement), connective tissue (support), serosa (outer covering).",
+                working: "\\text{4 layers}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Describe layers.",
+                working: "\\text{tissues}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Epithelial+muscle+connective cells → tissues → stomach organ → digestive system → organism.",
+                working: "\\text{hierarchy}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Apply levels correctly.",
+                working: "\\text{organization}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) stomach, intestine, liver (b) muscle churning, acid/enzymes, mucus protection (c) mucosa, muscle, connective, serosa (d) cell→tissue→organ→system",
-            commonErrors: ["In (c), listing organelles instead of tissue types."],
-            examinerNote: "A1 for (a), M1 M1 A1 for (b), M1 A1 for (c), M1 A1 for (d).",
+            finalAnswer:
+              "(a) stomach, intestine, liver (b) muscle churning, acid/enzymes, mucus protection (c) mucosa, muscle, connective, serosa (d) cell→tissue→organ→system",
+            commonErrors: [
+              "In (c), listing organelles instead of tissue types.",
+            ],
+            examinerNote:
+              "A1 for (a), M1 M1 A1 for (b), M1 A1 for (c), M1 A1 for (d).",
           },
         },
         {
@@ -653,10 +1228,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hierarchy", statement: "Cell → tissue → organ → organ system → organism; organism is the whole." },
+              {
+                kind: "definition",
+                name: "Hierarchy",
+                statement:
+                  "Cell → tissue → organ → organ system → organism; organism is the whole.",
+              },
             ],
             steps: [
-              { reasoning: "The organism is the complete living entity — the highest level.", working: "\\text{organism}", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "The organism is the complete living entity — the highest level.",
+                working: "\\text{organism}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Organism",
             commonErrors: ["Choosing organ system."],
@@ -673,18 +1259,36 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "A single specialised cell" },
               { id: "b", text: "The basic unit of life" },
-              { id: "c", text: "A group of similar cells performing a shared function" },
+              {
+                id: "c",
+                text: "A group of similar cells performing a shared function",
+              },
               { id: "d", text: "Different tissues working together" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tissue", statement: "Group of similar specialised cells working together, e.g. muscle tissue." },
+              {
+                kind: "definition",
+                name: "Tissue",
+                statement:
+                  "Group of similar specialised cells working together, e.g. muscle tissue.",
+              },
             ],
             steps: [
-              { reasoning: "Tissue = similar cells with shared function.", working: "\\text{similar cells}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{tissue}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Tissue = similar cells with shared function.",
+                working: "\\text{similar cells}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{tissue}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Group of similar cells with a shared function",
             commonErrors: ["Confusing tissue with organ."],
@@ -702,18 +1306,43 @@ export const lesson13: Lesson = {
               { id: "a", text: "Each cell type has different DNA" },
               { id: "b", text: "The environment rewrites the DNA sequence" },
               { id: "c", text: "DNA mutates differently in each cell type" },
-              { id: "d", text: "Different genes are switched on (expressed) in different cell types during development" },
+              {
+                id: "d",
+                text: "Different genes are switched on (expressed) in different cell types during development",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Differential gene expression", statement: "Same genome; different genes active → different proteins → different functions." },
+              {
+                kind: "principle",
+                name: "Differential gene expression",
+                statement:
+                  "Same genome; different genes active → different proteins → different functions.",
+              },
             ],
             steps: [
-              { reasoning: "All body cells share the same genome.", working: "\\text{same DNA}", marks: 1, markCode: "M" },
-              { reasoning: "Different genes expressed → different proteins made.", working: "\\text{gene expression}", marks: 1, markCode: "M" },
-              { reasoning: "Different proteins → different cell structure and function.", working: "\\text{specialization}", marks: 1, markCode: "A" },
+              {
+                reasoning: "All body cells share the same genome.",
+                working: "\\text{same DNA}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Different genes expressed → different proteins made.",
+                working: "\\text{gene expression}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Different proteins → different cell structure and function.",
+                working: "\\text{specialization}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Differential gene expression",
             commonErrors: ["Claiming DNA differs between cell types."],
@@ -734,14 +1363,32 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tissue types", statement: "Animals: epithelial, connective, muscle, nervous (4); plants: meristematic and permanent (2)." },
+              {
+                kind: "definition",
+                name: "Tissue types",
+                statement:
+                  "Animals: epithelial, connective, muscle, nervous (4); plants: meristematic and permanent (2).",
+              },
             ],
             steps: [
-              { reasoning: "Animal tissues = epithelial, connective, muscle, nervous = 4.", working: "4", marks: 1, markCode: "M" },
-              { reasoning: "Plant tissues = meristematic + permanent = 2.", working: "2", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Animal tissues = epithelial, connective, muscle, nervous = 4.",
+                working: "4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Plant tissues = meristematic + permanent = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 4, b) 2",
-            commonErrors: ["Listing organelles instead of tissue types for plants."],
+            commonErrors: [
+              "Listing organelles instead of tissue types for plants.",
+            ],
             examinerNote: "M1 A1.",
           },
         },
@@ -760,12 +1407,33 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Organization levels", statement: "Tissue, organ, organ system lie between cell and organism; heart is an organ (level 3)." },
+              {
+                kind: "definition",
+                name: "Organization levels",
+                statement:
+                  "Tissue, organ, organ system lie between cell and organism; heart is an organ (level 3).",
+              },
             ],
             steps: [
-              { reasoning: "Between cell and organism: tissue, organ, organ system = 3.", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "Total levels = 5.", working: "5", marks: 1, markCode: "M" },
-              { reasoning: "Heart = organ = level 3.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Between cell and organism: tissue, organ, organ system = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total levels = 5.",
+                working: "5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Heart = organ = level 3.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 3, b) 5, c) organ (level 3)",
             commonErrors: ["In (a), counting cell and organism themselves."],
@@ -788,16 +1456,43 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Percentage of sample", statement: "Count = percentage/100 x total; muscle % = 100 - 20 - 30." },
+              {
+                kind: "formula",
+                name: "Percentage of sample",
+                statement:
+                  "Count = percentage/100 x total; muscle % = 100 - 20 - 30.",
+              },
             ],
             steps: [
-              { reasoning: "Epithelial $= 0.20 \\times 500 = 100$.", working: "100", marks: 1, markCode: "M" },
-              { reasoning: "Connective $= 0.30 \\times 500 = 150$.", working: "150", marks: 1, markCode: "M" },
-              { reasoning: "Muscle $= 500 - 100 - 150 = 250$.", working: "250", marks: 1, markCode: "M" },
-              { reasoning: "Muscle % $= \\frac{250}{500} \\times 100 = 50\\%$.", working: "50\\%", marks: 1, markCode: "A" },
+              {
+                reasoning: "Epithelial $= 0.20 \\times 500 = 100$.",
+                working: "100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Connective $= 0.30 \\times 500 = 150$.",
+                working: "150",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Muscle $= 500 - 100 - 150 = 250$.",
+                working: "250",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Muscle % $= \\frac{250}{500} \\times 100 = 50\\%$.",
+                working: "50\\%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 100, b) 150, c) 250, d) 50%",
-            commonErrors: ["In (c), using 50% of 500 = 250 directly without checking."],
+            commonErrors: [
+              "In (c), using 50% of 500 = 250 directly without checking.",
+            ],
             examinerNote: "M1 M1 M1 A1.",
           },
         },
@@ -812,13 +1507,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hierarchy", statement: "Cell, tissue, organ, organ system, organism = 5 levels." },
+              {
+                kind: "definition",
+                name: "Hierarchy",
+                statement:
+                  "Cell, tissue, organ, organ system, organism = 5 levels.",
+              },
             ],
             steps: [
-              { reasoning: "Five named levels.", working: "5", marks: 1, markCode: "B" },
+              {
+                reasoning: "Five named levels.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "5",
-            commonErrors: ["Counting 'population' or 'ecosystem' as body levels."],
+            commonErrors: [
+              "Counting 'population' or 'ecosystem' as body levels.",
+            ],
             examinerNote: "B1.",
           },
         },
@@ -836,11 +1543,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Tissue layers", statement: "Stomach wall: mucosa, muscle, connective, serosa = 4 layers." },
+              {
+                kind: "formula",
+                name: "Tissue layers",
+                statement:
+                  "Stomach wall: mucosa, muscle, connective, serosa = 4 layers.",
+              },
             ],
             steps: [
-              { reasoning: "Total $= 4 \\times 0.5 = 2$ mm.", working: "4\\times0.5=2", marks: 1, markCode: "M" },
-              { reasoning: "Four layers.", working: "4", marks: 1, markCode: "A" },
+              {
+                reasoning: "Total $= 4 \\times 0.5 = 2$ mm.",
+                working: "4\\times0.5=2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Four layers.",
+                working: "4",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 2 mm, b) 4",
             commonErrors: ["Multiplying wrong number of layers."],
@@ -862,12 +1584,32 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Percentage remainder", statement: "Remaining % = 100 - sum of known %; count = %/100 x total." },
+              {
+                kind: "formula",
+                name: "Percentage remainder",
+                statement:
+                  "Remaining % = 100 - sum of known %; count = %/100 x total.",
+              },
             ],
             steps: [
-              { reasoning: "Nervous $= 100 - 45 - 25 - 20 = 10\\%$.", working: "10\\%", marks: 1, markCode: "M" },
-              { reasoning: "Nervous cells $= 0.10 \\times 2000 = 200$.", working: "200", marks: 1, markCode: "M" },
-              { reasoning: "Epithelial $= 0.45 \\times 2000 = 900$.", working: "900", marks: 1, markCode: "A" },
+              {
+                reasoning: "Nervous $= 100 - 45 - 25 - 20 = 10\\%$.",
+                working: "10\\%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Nervous cells $= 0.10 \\times 2000 = 200$.",
+                working: "200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Epithelial $= 0.45 \\times 2000 = 900$.",
+                working: "900",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 10%, b) 200, c) 900",
             commonErrors: ["In (a), forgetting percentages must sum to 100."],
@@ -888,15 +1630,44 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Organization levels", statement: "Tissue→organ→system build from cells upward." },
+              {
+                kind: "definition",
+                name: "Organization levels",
+                statement: "Tissue→organ→system build from cells upward.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Group of similar specialised cells.", working: "\\text{cells}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Different tissues working together for a function.", working: "\\text{tissues}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Organs cooperating for a body function.", working: "\\text{organs}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "E.g. heart, stomach, lung, kidney.", working: "\\text{heart}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Group of similar specialised cells.",
+                working: "\\text{cells}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Different tissues working together for a function.",
+                working: "\\text{tissues}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Organs cooperating for a body function.",
+                working: "\\text{organs}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "E.g. heart, stomach, lung, kidney.",
+                working: "\\text{heart}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Tissue=similar cells; organ=tissues together; system=organs together; e.g. heart",
+            finalAnswer:
+              "Tissue=similar cells; organ=tissues together; system=organs together; e.g. heart",
             commonErrors: ["Defining organ as a single cell type."],
             examinerNote: "A1 for each part.",
           },
@@ -907,25 +1678,85 @@ export const lesson13: Lesson = {
           totalMarks: 6,
           stem: "Explain how cell specialization produces efficient organisms, using examples.",
           parts: [
-            { label: "a", prompt: "Explain why specialization is efficient.", marks: 2 },
-            { label: "b", prompt: "Describe the adaptation of a red blood cell.", marks: 2 },
-            { label: "c", prompt: "Describe the adaptation of a root hair cell.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Explain why specialization is efficient.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe the adaptation of a red blood cell.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Describe the adaptation of a root hair cell.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Specialization", statement: "Cells differentiated for specific roles → division of labour → efficiency." },
+              {
+                kind: "principle",
+                name: "Specialization",
+                statement:
+                  "Cells differentiated for specific roles → division of labour → efficiency.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Each cell type optimised for one job — division of labour.", working: "\\text{division of labour}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "More efficient than every cell doing everything.", working: "\\text{efficiency}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "No nucleus → more haemoglobin space → carries more O₂.", working: "\\text{haemoglobin}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Biconcave shape increases surface area for gas exchange.", working: "\\text{biconcave}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Long extension increases surface area for absorbing water/minerals.", working: "\\text{surface area}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Thin wall → short diffusion distance to xylem.", working: "\\text{thin wall}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Each cell type optimised for one job — division of labour.",
+                working: "\\text{division of labour}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "More efficient than every cell doing everything.",
+                working: "\\text{efficiency}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "No nucleus → more haemoglobin space → carries more O₂.",
+                working: "\\text{haemoglobin}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Biconcave shape increases surface area for gas exchange.",
+                working: "\\text{biconcave}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Long extension increases surface area for absorbing water/minerals.",
+                working: "\\text{surface area}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Thin wall → short diffusion distance to xylem.",
+                working: "\\text{thin wall}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) division of labour (b) no nucleus+haemoglobin (c) large surface area+thin wall",
-            commonErrors: ["Describing function without structural adaptation."],
+            finalAnswer:
+              "(a) division of labour (b) no nucleus+haemoglobin (c) large surface area+thin wall",
+            commonErrors: [
+              "Describing function without structural adaptation.",
+            ],
             examinerNote: "M1 A1 for each part.",
           },
         },
@@ -940,21 +1771,48 @@ export const lesson13: Lesson = {
               { id: "a", text: "Living cells would block the phloem" },
               { id: "b", text: "They need nuclei to transport water actively" },
               { id: "c", text: "They photosynthesise so need no contents" },
-              { id: "d", text: "Dead hollow tubes offer no obstruction to water flow and lignified walls withstand transpiration pull" },
+              {
+                id: "d",
+                text: "Dead hollow tubes offer no obstruction to water flow and lignified walls withstand transpiration pull",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Xylem adaptation", statement: "Hollow dead tubes + lignin = efficient, strong water conduction." },
+              {
+                kind: "principle",
+                name: "Xylem adaptation",
+                statement:
+                  "Hollow dead tubes + lignin = efficient, strong water conduction.",
+              },
             ],
             steps: [
-              { reasoning: "Hollow tube with no cytoplasm → unobstructed water column.", working: "\\text{hollow}", marks: 1, markCode: "M" },
-              { reasoning: "Lignified walls resist negative pressure of transpiration.", working: "\\text{lignin}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{(a)}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Hollow tube with no cytoplasm → unobstructed water column.",
+                working: "\\text{hollow}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Lignified walls resist negative pressure of transpiration.",
+                working: "\\text{lignin}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{(a)}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Hollow dead tubes for unobstructed flow",
-            commonErrors: ["Thinking xylem transports sugars — that is phloem."],
+            commonErrors: [
+              "Thinking xylem transports sugars — that is phloem.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },

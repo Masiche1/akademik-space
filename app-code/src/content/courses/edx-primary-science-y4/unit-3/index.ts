@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Materials, Electricity, Light, Sound and Space",
   description:
     "Material properties and uses, rusting, simple circuits, conductors and insulators, light properties, and Earth/Moon movements and seasons.",
-  lessons: [lesson311, lesson312, lesson313, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson311,
+    lesson312,
+    lesson313,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

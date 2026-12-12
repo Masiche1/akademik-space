@@ -311,6 +311,53 @@ export const exam12: Lesson = {
             finalAnswer: "36",
           },
         },
+        {
+          id: "edpm5-u1-x2-q10",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows four numbers. Which number is the smallest?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Numbers",
+                columns: ["Number"],
+                rows: [["72 405"], ["27 450"], ["70 245"], ["72 045"]],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "72 405" },
+              { id: "b", text: "27 450" },
+              { id: "c", text: "70 245" },
+              { id: "d", text: "72 045" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing numbers",
+                statement: "Compare from the highest place value.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "27 450 has 2 ten-thousands, fewer than the others which all have 7 ten-thousands.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 27 450",
+            commonErrors: [
+              "Comparing the last digits instead of the highest place.",
+            ],
+          },
+        },
       ],
     },
   ],

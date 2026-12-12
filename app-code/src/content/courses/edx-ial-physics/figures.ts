@@ -1,0 +1,57 @@
+export * from "../cie-igcse-physics/figures.ts";
+
+/**
+ * Edexcel IAL Physics (edx-ial-physics) re-exports the CIE IGCSE physics
+ * figure factories above. A-Level-only factories (motion graphs, SHM,
+ * fields, thermal, nuclear) are pulled from cie-a-level-physics below.
+ * Names defined in both sources (e.g. buoyancyFigure, heatTransferFigure)
+ * intentionally resolve to the IGCSE versions via the star export.
+ */
+export {
+  standingWaveFigure,
+  doubleSlitFigure,
+  singleSlitFigure,
+  gratingFigure,
+  resonanceGraph,
+  coulombFigure,
+  fieldPlatesFigure,
+  capacitorFigure,
+  rcCircuitFigure,
+  rcChargingGraph,
+  acWaveformFigure,
+  chargedParticleOrbitFigure,
+  inductionFigure,
+  annihilationFigure,
+  cloudChamberFigure,
+  bubbleChamberFigure,
+  trackCurvatureFigure,
+  particleClassificationFigure,
+  quarkCompositionFigure,
+  chainReactionFigure,
+  fissionReactorFigure,
+  motionGraph,
+  vtFromSegments,
+  projectileFigure,
+  circularMotionFigure,
+  satelliteOrbitFigure,
+  atwoodFigure,
+  connectedBlocksFigure,
+  collisionFigure,
+  forceTimeGraph,
+  energyTransferFigure,
+  shmGraph,
+  horizontalOscillatorFigure,
+  pvDiagram,
+  manometerFigure,
+  heatEngineFigure,
+  blackbodySpectrumFigure,
+  verticalCircleFigure,
+  gravitationPairFigure,
+  workAngleFigure,
+  efficiencyFigure,
+  shmEnergyGraph,
+  hydraulicPressFigure,
+  gasContainerFigure,
+  pvCycleFigure,
+  thinFilmFigure,
+} from "../cie-a-level-physics/figures.ts";

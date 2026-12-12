@@ -237,15 +237,29 @@ export const lesson534: Lesson = {
               { id: "a", text: "A single multinational company" },
               { id: "b", text: "A type of currency" },
               { id: "c", text: "A national tax system" },
-              { id: "d", text: "A group of countries with preferential trade arrangements" },
+              {
+                id: "d",
+                text: "A group of countries with preferential trade arrangements",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Trade bloc", statement: "Countries grouped through trade agreements." },
+              {
+                kind: "definition",
+                name: "Trade bloc",
+                statement: "Countries grouped through trade agreements.",
+              },
             ],
-            steps: [{ reasoning: "Trade blocs coordinate tariffs and market access among members.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Trade blocs coordinate tariffs and market access among members.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "A group of countries with preferential trade.",
           },
         },
@@ -257,14 +271,33 @@ export const lesson534: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Trade integration", statement: "Each stage removes more barriers and coordinates more policies." },
+              {
+                kind: "principle",
+                name: "Trade integration",
+                statement:
+                  "Each stage removes more barriers and coordinates more policies.",
+              },
             ],
             steps: [
-              { reasoning: "An FTA reduces tariffs among members.", marks: 1, markCode: "M" },
-              { reasoning: "A customs union adds a common external tariff.", marks: 1, markCode: "M" },
-              { reasoning: "A single market also frees movement of services, capital and labour.", marks: 1, markCode: "A" },
+              {
+                reasoning: "An FTA reduces tariffs among members.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A customs union adds a common external tariff.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A single market also frees movement of services, capital and labour.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Integration deepens from tariff reduction to common external policy and free factor movement.",
+            finalAnswer:
+              "Integration deepens from tariff reduction to common external policy and free factor movement.",
             commonErrors: ["Confusing FTA and customs union."],
           },
         },
@@ -285,9 +318,20 @@ export const lesson534: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Customs union", statement: "FTA plus common external tariff." },
+              {
+                kind: "definition",
+                name: "Customs union",
+                statement: "FTA plus common external tariff.",
+              },
             ],
-            steps: [{ reasoning: "Members share internal free trade and external tariffs.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Members share internal free trade and external tariffs.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "A common external tariff.",
           },
         },
@@ -299,15 +343,41 @@ export const lesson534: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Globalisation impacts", statement: "Global integration can create opportunities and vulnerabilities." },
+              {
+                kind: "skill",
+                name: "Globalisation impacts",
+                statement:
+                  "Global integration can create opportunities and vulnerabilities.",
+              },
             ],
             steps: [
-              { reasoning: "Access to export markets and investment can raise incomes.", marks: 1, markCode: "M" },
-              { reasoning: "Competition can harm infant industries and local producers.", marks: 1, markCode: "M" },
-              { reasoning: "Dependence on volatile global markets can increase vulnerability.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion recognises both opportunities and risks.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Access to export markets and investment can raise incomes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Competition can harm infant industries and local producers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Dependence on volatile global markets can increase vulnerability.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion recognises both opportunities and risks.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Globalisation can open markets but may also expose weak economies to competition and volatility.",
+            finalAnswer:
+              "Globalisation can open markets but may also expose weak economies to competition and volatility.",
             commonErrors: ["One-sided evaluation."],
           },
         },
@@ -328,9 +398,21 @@ export const lesson534: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Single market", statement: "Free movement of goods, services, capital and labour." },
+              {
+                kind: "definition",
+                name: "Single market",
+                statement:
+                  "Free movement of goods, services, capital and labour.",
+              },
             ],
-            steps: [{ reasoning: "The single market integrates multiple factor and product markets.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "The single market integrates multiple factor and product markets.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Goods, services, capital and labour.",
           },
         },
@@ -348,11 +430,26 @@ export const lesson534: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Tariff calculation", statement: "Tariff price = base price + tariff; removal lowers price by tariff amount." },
+              {
+                kind: "skill",
+                name: "Tariff calculation",
+                statement:
+                  "Tariff price = base price + tariff; removal lowers price by tariff amount.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "100 + (0.20 x 100) = 120 USD.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "120 - 100 = 20 USD reduction.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "100 + (0.20 x 100) = 120 USD.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "120 - 100 = 20 USD reduction.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 120 USD; b) 20 USD",
             commonErrors: ["Applying 20% twice."],
@@ -366,16 +463,45 @@ export const lesson534: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Trade policy", statement: "Protection can shield infant industries but raises prices and invites retaliation." },
+              {
+                kind: "skill",
+                name: "Trade policy",
+                statement:
+                  "Protection can shield infant industries but raises prices and invites retaliation.",
+              },
             ],
             steps: [
-              { reasoning: "Protection may help infant industries develop.", marks: 1, markCode: "M" },
-              { reasoning: "It can raise consumer prices and reduce competition.", marks: 1, markCode: "M" },
-              { reasoning: "Free trade improves efficiency and market access.", marks: 1, markCode: "M" },
-              { reasoning: "Developing countries may lack capacity to compete freely.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion favours context-specific policy rather than a universal rule.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Protection may help infant industries develop.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It can raise consumer prices and reduce competition.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Free trade improves efficiency and market access.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Developing countries may lack capacity to compete freely.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion favours context-specific policy rather than a universal rule.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Neither policy is universally superior; protection may help short-term development while free trade supports long-term efficiency.",
+            finalAnswer:
+              "Neither policy is universally superior; protection may help short-term development while free trade supports long-term efficiency.",
             commonErrors: ["Treating trade policy as one-size-fits-all."],
           },
         },
@@ -396,9 +522,20 @@ export const lesson534: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Offshoring", statement: "Relocating production abroad to reduce costs." },
+              {
+                kind: "definition",
+                name: "Offshoring",
+                statement: "Relocating production abroad to reduce costs.",
+              },
             ],
-            steps: [{ reasoning: "Offshoring shifts manufacturing or services to other countries.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Offshoring shifts manufacturing or services to other countries.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Moving production abroad.",
           },
         },
@@ -416,11 +553,27 @@ export const lesson534: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Trade balance", statement: "Trade balance = exports - imports; import share = imports / exports x 100." },
+              {
+                kind: "skill",
+                name: "Trade balance",
+                statement:
+                  "Trade balance = exports - imports; import share = imports / exports x 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "45000000000 - 30000000000 = 15000000000 USD surplus.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "30000000000 / 45000000000 x 100 = 66.7%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "45000000000 - 30000000000 = 15000000000 USD surplus.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "30000000000 / 45000000000 x 100 = 66.7%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 15000000000 USD surplus; b) 66.67%",
             commonErrors: ["Using imports minus exports for balance."],
@@ -436,16 +589,29 @@ export const lesson534: Lesson = {
             choices: [
               { id: "a", text: "No need for transport" },
               { id: "b", text: "Elimination of all taxes" },
-              { id: "c", text: "Improved market access and lower trade barriers" },
+              {
+                id: "c",
+                text: "Improved market access and lower trade barriers",
+              },
               { id: "d", text: "Guaranteed equal incomes" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Trade agreements", statement: "They expand market access and reduce barriers." },
+              {
+                kind: "principle",
+                name: "Trade agreements",
+                statement: "They expand market access and reduce barriers.",
+              },
             ],
-            steps: [{ reasoning: "Lower tariffs can increase exports and efficiency.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning: "Lower tariffs can increase exports and efficiency.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Improved market access.",
           },
         },
@@ -463,11 +629,26 @@ export const lesson534: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Offshoring cost", statement: "Unit saving = cost A - cost B; total saving = unit saving x output." },
+              {
+                kind: "skill",
+                name: "Offshoring cost",
+                statement:
+                  "Unit saving = cost A - cost B; total saving = unit saving x output.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "8 - 5 = 3 USD per unit.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "3 x 10000 = 30000 USD.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "8 - 5 = 3 USD per unit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "3 x 10000 = 30000 USD.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 3 USD; b) 30000 USD",
             commonErrors: ["Ignoring output volume."],
@@ -481,14 +662,35 @@ export const lesson534: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Globalisation inequality", statement: "Integration rewards countries with skills, infrastructure and capital." },
+              {
+                kind: "principle",
+                name: "Globalisation inequality",
+                statement:
+                  "Integration rewards countries with skills, infrastructure and capital.",
+              },
             ],
             steps: [
-              { reasoning: "Wealthier countries attract investment and high-value industries.", marks: 1, markCode: "M" },
-              { reasoning: "Poorer countries may supply low-value goods or labour.", marks: 1, markCode: "M" },
-              { reasoning: "Unequal bargaining power can widen development gaps.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Wealthier countries attract investment and high-value industries.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Poorer countries may supply low-value goods or labour.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Unequal bargaining power can widen development gaps.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Globalisation can favour countries already possessing capital, skills and market power.",
+            finalAnswer:
+              "Globalisation can favour countries already possessing capital, skills and market power.",
             commonErrors: ["Claiming globalisation always reduces inequality."],
           },
         },

@@ -38,6 +38,23 @@ export const lesson72: Lesson = {
           {
             heading: "Multi-digit × multi-digit",
             body: "For 3-digit × 2-digit, use partitioning: 234 × 26 = 234×20 + 234×6 = 4 680 + 1 404 = 6 084. Or formal grid method. Always estimate first to check.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Partitioning 234 × 26",
+                  columns: ["Part", "Calculation", "Product"],
+                  rows: [
+                    ["Tens", "$234 \\times 20$", "4 680"],
+                    ["Ones", "$234 \\times 6$", "1 404"],
+                    ["Total", "$4\\,680 + 1\\,404$", "6 084"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption:
+                "Split the multiplier by place value, then add the partial products.",
+            },
           },
         ],
         keyFormulas: [
@@ -51,6 +68,23 @@ export const lesson72: Lesson = {
           problem: "Calculate 3 456 × 4.",
           solution:
             "Ones 24→4 c2; tens 22→2 c2; hundreds 18→8 c1; thousands 13. Answer: 13 824.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Column multiplication",
+                columns: ["Place", "Digit × 4", "Write / carry"],
+                rows: [
+                  ["Ones", "$6 \\times 4 = 24$", "4, carry 2"],
+                  ["Tens", "$5 \\times 4 + 2 = 22$", "2, carry 2"],
+                  ["Hundreds", "$4 \\times 4 + 2 = 18$", "8, carry 1"],
+                  ["Thousands", "$3 \\times 4 + 1 = 13$", "13"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "$3\\,456 \\times 4 = 13\\,824$",
+          },
         },
       },
       questions: [
@@ -239,6 +273,56 @@ export const lesson72: Lesson = {
             commonErrors: ["Forgetting to double for 2 books per pupil."],
           },
         },
+        {
+          id: "edpm5-u1-mu-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the partial products when 145 is multiplied by 26 using partitioning. What is the final answer?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "145 × 26",
+                columns: ["Part", "Calculation", "Product"],
+                rows: [
+                  ["Tens", "$145 \\times 20$", "2 900"],
+                  ["Ones", "$145 \\times 6$", "870"],
+                  ["Total", "", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 3770, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Partitioning",
+                statement: "Add the two partial products: 2 900 + 870.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read both partial products from the table.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "2 900 + 870 = 3 770.",
+                working: "2900 + 870 = 3770",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "3 770",
+            commonErrors: [
+              "Adding the digits wrongly or multiplying the partial products together.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -269,6 +353,21 @@ export const lesson72: Lesson = {
         workedExample: {
           problem: "Calculate 456 ÷ 6.",
           solution: "45÷6=7 r3; 36÷6=6. Answer: 76. Check: 76×6=456.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Long division 456 ÷ 6",
+                columns: ["Step", "Calculation", "Result"],
+                rows: [
+                  ["First digits", "$45 \\div 6$", "7 remainder 3"],
+                  ["Bring down 6", "$36 \\div 6$", "6"],
+                  ["Check", "$76 \\times 6$", "456"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -451,6 +550,61 @@ export const lesson72: Lesson = {
             ],
             finalAnswer: "11 full + 12 spare; 12 in last; 12 coaches booked",
             commonErrors: ["Booking 11 — leaving 12 children behind."],
+          },
+        },
+        {
+          id: "edpm5-u1-dv-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows division calculations with remainders. One row is incorrect. Which one?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Division check",
+                columns: ["Dividend", "Divisor", "Quotient", "Remainder"],
+                rows: [
+                  ["457", "6", "76", "1"],
+                  ["455", "5", "91", "0"],
+                  ["460", "8", "57", "5"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "457 ÷ 6" },
+              { id: "b", text: "455 ÷ 5" },
+              { id: "c", text: "460 ÷ 8" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Division check",
+                statement: "quotient × divisor + remainder = dividend.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Check each row: 76×6+1 = 457 ✓; 91×5+0 = 455 ✓; 57×8+5 = 461 ≠ 460 ✗.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The 460 ÷ 8 row is wrong — 460 ÷ 8 = 57 r4.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** 460 ÷ 8",
+            commonErrors: [
+              "Not checking that quotient × divisor + remainder equals the dividend.",
+            ],
           },
         },
       ],

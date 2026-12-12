@@ -37,6 +37,26 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore square and cube numbers as part of powers, roots and large numbers. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Square and cube numbers",
+                  columns: ["n", "n² (square)", "n³ (cube)"],
+                  rows: [
+                    ["1", "1", "1"],
+                    ["2", "4", "8"],
+                    ["3", "9", "27"],
+                    ["4", "16", "64"],
+                    ["5", "25", "125"],
+                    ["6", "36", "216"],
+                    ["7", "49", "343"],
+                    ["8", "64", "512"],
+                  ],
+                },
+              ],
+              caption: "n² means n × n; n³ means n × n × n.",
+            },
           },
           {
             heading: "How to succeed",
@@ -195,6 +215,53 @@ export const lesson51: Lesson = {
             finalAnswer: "144 cm²",
           },
         },
+        {
+          id: "edpm5-u5-l1c1q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows square and cube numbers. What is 7²?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Square and cube numbers",
+                columns: ["n", "n² (square)", "n³ (cube)"],
+                rows: [
+                  ["5", "25", "125"],
+                  ["6", "36", "216"],
+                  ["7", "49", "343"],
+                  ["8", "64", "512"],
+                ],
+              },
+            ],
+            caption: "Find the row where n = 7.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "7²", answer: 49 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Square number",
+                statement: "n² = n × n; read the table or multiply.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The table shows 7² = 49 (or 7 × 7 = 49).",
+                working: "49",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "49",
+            commonErrors: [
+              "Reading the cube column (343) instead of the square column.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -206,6 +273,26 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore square and cube numbers as part of powers, roots and large numbers. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Square and cube numbers",
+                  columns: ["n", "n² (square)", "n³ (cube)"],
+                  rows: [
+                    ["1", "1", "1"],
+                    ["2", "4", "8"],
+                    ["3", "9", "27"],
+                    ["4", "16", "64"],
+                    ["5", "25", "125"],
+                    ["6", "36", "216"],
+                    ["7", "49", "343"],
+                    ["8", "64", "512"],
+                  ],
+                },
+              ],
+              caption: "n² means n × n; n³ means n × n × n.",
+            },
           },
           {
             heading: "How to succeed",
@@ -367,6 +454,60 @@ export const lesson51: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Information is data with meaning/context",
+          },
+        },
+        {
+          id: "edpm5-u5-l1c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows square and cube numbers. Which number is a cube number but NOT a square number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Square and cube numbers",
+                columns: ["n", "n² (square)", "n³ (cube)"],
+                rows: [
+                  ["1", "1", "1"],
+                  ["2", "4", "8"],
+                  ["3", "9", "27"],
+                  ["4", "16", "64"],
+                ],
+              },
+            ],
+            caption: "Compare the two columns carefully.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1" },
+              { id: "b", text: "4" },
+              { id: "c", text: "8" },
+              { id: "d", text: "16" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Square and cube numbers",
+                statement:
+                  "A cube number appears in the n³ column; check it is not also a square.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Cube numbers in the table: 1, 8, 27, 64. Of these, 1 is also a square number; 8 is a cube number (2³) but not a square number.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 8",
+            commonErrors: [
+              "Choosing 1 — it is both a square and a cube number.",
+            ],
           },
         },
       ],

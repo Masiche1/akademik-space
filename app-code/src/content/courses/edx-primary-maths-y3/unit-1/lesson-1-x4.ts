@@ -335,6 +335,58 @@ export const exam14: Lesson = {
             finalAnswer: "2/12",
           },
         },
+        {
+          id: "edpm3-u1-x4-q11",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The diagram shows a rectangle measuring 7 cm by 5 cm. What is its perimeter?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-1.5, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [7, 0],
+                  [7, 5],
+                  [0, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [3.5, -0.7], text: "7 cm", offset: [0, -0.3] },
+              { t: "label", at: [-0.9, 2.5], text: "5 cm", offset: [-0.4, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Perimeter", answer: 24, unit: "cm", tolerance: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Perimeter",
+                statement: "Perimeter = sum of all side lengths = 2 × (7 + 5).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add all four sides: 7 + 5 + 7 + 5 = 24 cm.",
+                working: "2 × (7 + 5) = 24",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Perimeter = 24 cm.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "24 cm",
+            commonErrors: [
+              "Answering 35 cm² — that is the area, not the perimeter.",
+            ],
+          },
+        },
       ],
     },
   ],

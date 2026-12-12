@@ -8,6 +8,7 @@ export const unit6: Unit = {
   code: "6",
   number: 6,
   title: "Equilibrium, Electrochemistry and Organic Chemistry",
-  description: "Explain dynamic equilibrium and apply Le Chatelier's principle and Kc calculations, balance redox half-equations and analyse electrochemical cells and electrolysis, and introduce organic hydrocarbons, functional groups, isomerism, chromatography and spectroscopy.",
+  description:
+    "Explain dynamic equilibrium and apply Le Chatelier's principle and Kc calculations, balance redox half-equations and analyse electrochemical cells and electrolysis, and introduce organic hydrocarbons, functional groups, isomerism, chromatography and spectroscopy.",
   lessons: [lesson61, lesson62, lesson63],
 };

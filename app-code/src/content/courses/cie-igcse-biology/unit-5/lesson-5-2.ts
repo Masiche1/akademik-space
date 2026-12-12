@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  alveolusFigure,
+  breathingFigure,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson52: Lesson = {
   id: "cieb-u5-lesson-5-2",
@@ -7,37 +14,83 @@ export const lesson52: Lesson = {
   goal: "I CAN describe the breathing system, the structure of alveoli, and the differences between inspired and expired air.",
   standards: ["0653 5.2"],
   vocabulary: [
-    { term: "Ventilation", definition: "Mechanical movement of air into and out of the lungs." },
-    { term: "Inspiration", definition: "Breathing in — diaphragm contracts and flattens, ribs move up/out, volume increases." },
-    { term: "Expiration", definition: "Breathing out — diaphragm relaxes and domes, ribs move down/in, volume decreases." },
-    { term: "Alveolus", definition: "Tiny air sac where gas exchange occurs between air and blood." },
-    { term: "Surfactant", definition: "Fluid reducing surface tension in alveoli, preventing collapse." },
-    { term: "Tidal volume", definition: "Volume of air moved in and out in one normal breath." },
+    {
+      term: "Ventilation",
+      definition: "Mechanical movement of air into and out of the lungs.",
+    },
+    {
+      term: "Inspiration",
+      definition:
+        "Breathing in — diaphragm contracts and flattens, ribs move up/out, volume increases.",
+    },
+    {
+      term: "Expiration",
+      definition:
+        "Breathing out — diaphragm relaxes and domes, ribs move down/in, volume decreases.",
+    },
+    {
+      term: "Alveolus",
+      definition:
+        "Tiny air sac where gas exchange occurs between air and blood.",
+    },
+    {
+      term: "Surfactant",
+      definition:
+        "Fluid reducing surface tension in alveoli, preventing collapse.",
+    },
+    {
+      term: "Tidal volume",
+      definition: "Volume of air moved in and out in one normal breath.",
+    },
   ],
   concepts: [
     {
       id: "cieb-u5-breathing",
       title: "Ventilation",
-      skill: "Describe the mechanism of inspiration and expiration and the role of the diaphragm and intercostal muscles.",
+      skill:
+        "Describe the mechanism of inspiration and expiration and the role of the diaphragm and intercostal muscles.",
       lesson: {
         sections: [
           {
             heading: "Inspiration (breathing in)",
+            figure: breathingFigure({
+              phase: "in",
+              caption:
+                "Inspiration — diaphragm contracts and flattens; ribs move up and out",
+            }),
             body: "- **External intercostal muscles contract** → ribs move up and out.\n- **Diaphragm contracts and flattens** → moves down.\n- Thoracic volume **increases** → pressure **decreases** → air flows **in** down its gradient.",
           },
           {
             heading: "Expiration (breathing out)",
+            figure: breathingFigure({
+              phase: "out",
+              caption:
+                "Expiration — diaphragm relaxes and domes up; ribs move down and in",
+            }),
             body: "- Intercostal muscles **relax** → ribs move down and in.\n- Diaphragm **relaxes** → domes upward.\n- Thoracic volume **decreases** → pressure **increases** → air flows **out**.",
           },
           {
             heading: "Pressure principle",
+            figure: acctTable(
+              ["Phase", "Volume", "Pressure", "Air flow"],
+              [
+                ["Inspiration", "increases", "decreases", "air in"],
+                ["Expiration", "decreases", "increases", "air out"],
+              ],
+              { caption: "Breathing works by pressure changes" },
+            ),
             body: "Air moves from high to low pressure. Breathing actively changes thoracic volume, which changes pressure, which moves air.",
           },
         ],
         keyFormulas: [],
         workedExample: {
           problem: "What happens to pressure in the chest during inspiration?",
-          solution: "Volume increases (diaphragm flattens, ribs up/out) so pressure decreases, drawing air in.",
+          figure: breathingFigure({
+            phase: "in",
+            caption: "Chest volume increases → pressure falls → air flows in",
+          }),
+          solution:
+            "Volume increases (diaphragm flattens, ribs up/out) so pressure decreases, drawing air in.",
         },
       },
       questions: [
@@ -58,10 +111,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Inspiration", statement: "Diaphragm contracts/flattens; volume ↑, pressure ↓." },
+              {
+                kind: "property",
+                name: "Inspiration",
+                statement:
+                  "Diaphragm contracts/flattens; volume ↑, pressure ↓.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the movement.", working: "\\text{contracts, flattens}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the movement.",
+                working: "\\text{contracts, flattens}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Contracts and flattens",
             commonErrors: ["Choosing 'relaxes' — that's expiration."],
@@ -75,14 +138,32 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Inspiration mechanics", statement: "Volume increases → pressure decreases → air flows in." },
+              {
+                kind: "property",
+                name: "Inspiration mechanics",
+                statement:
+                  "Volume increases → pressure decreases → air flows in.",
+              },
             ],
             steps: [
-              { reasoning: "State volume change.", working: "\\text{volume increases}", marks: 1, markCode: "M" },
-              { reasoning: "State pressure change and result.", working: "\\text{pressure decreases, air in}", marks: 1, markCode: "A" },
+              {
+                reasoning: "State volume change.",
+                working: "\\text{volume increases}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State pressure change and result.",
+                working: "\\text{pressure decreases, air in}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Thoracic volume increases (diaphragm/ribs move) so pressure decreases and air is drawn into the lungs.",
-            commonErrors: ["Saying pressure increases — that would push air out."],
+            finalAnswer:
+              "Thoracic volume increases (diaphragm/ribs move) so pressure decreases and air is drawn into the lungs.",
+            commonErrors: [
+              "Saying pressure increases — that would push air out.",
+            ],
           },
         },
         {
@@ -93,16 +174,43 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Diaphragm", statement: "Sheet of muscle; contracts→flattens (inspiration), relaxes→domes (expiration)." },
+              {
+                kind: "property",
+                name: "Diaphragm",
+                statement:
+                  "Sheet of muscle; contracts→flattens (inspiration), relaxes→domes (expiration).",
+              },
             ],
             steps: [
-              { reasoning: "Describe inspiration action.", working: "\\text{contract/flatten}", marks: 1, markCode: "M" },
-              { reasoning: "Describe expiration action.", working: "\\text{relax/dome}", marks: 1, markCode: "M" },
-              { reasoning: "Link to volume/pressure change.", working: "\\text{volume} \\to \\text{pressure}", marks: 1, markCode: "M" },
-              { reasoning: "Conclude: drives ventilation.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Describe inspiration action.",
+                working: "\\text{contract/flatten}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Describe expiration action.",
+                working: "\\text{relax/dome}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Link to volume/pressure change.",
+                working: "\\text{volume} \\to \\text{pressure}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Conclude: drives ventilation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The diaphragm contracts and flattens to increase thoracic volume (inspiration) and relaxes/domestically to decrease it (expiration), changing pressure to move air.",
-            commonErrors: ["Saying 'diaphragm pumps air' — it changes volume, air moves by pressure gradient."],
+            finalAnswer:
+              "The diaphragm contracts and flattens to increase thoracic volume (inspiration) and relaxes/domestically to decrease it (expiration), changing pressure to move air.",
+            commonErrors: [
+              "Saying 'diaphragm pumps air' — it changes volume, air moves by pressure gradient.",
+            ],
           },
         },
         {
@@ -111,29 +219,100 @@ export const lesson52: Lesson = {
           totalMarks: 9,
           stem: "A student investigates breathing using a spirometer or by counting breaths before and after exercise.",
           parts: [
-            { label: "a", prompt: "State the independent and dependent variables.", marks: 2 },
-            { label: "b", prompt: "Predict the change in breathing rate after exercise.", marks: 1 },
-            { label: "c", prompt: "Explain why breathing rate increases after exercise.", marks: 4 },
-            { label: "d", prompt: "Suggest one way to make the measurement more reliable.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State the independent and dependent variables.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Predict the change in breathing rate after exercise.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Explain why breathing rate increases after exercise.",
+              marks: 4,
+            },
+            {
+              label: "d",
+              prompt: "Suggest one way to make the measurement more reliable.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Exercise and breathing", statement: "Exercise ↑ CO₂/lactic acid → need more O₂ → breathing rate ↑." },
+              {
+                kind: "property",
+                name: "Exercise and breathing",
+                statement:
+                  "Exercise ↑ CO₂/lactic acid → need more O₂ → breathing rate ↑.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Independent: exercise/rest. Dependent: breathing rate.", working: "\\text{exercise vs rate}", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Independent: exercise/rest. Dependent: breathing rate.",
+                working: "\\text{exercise vs rate}",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "State both.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Rate increases.", working: "\\text{increases}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Muscles respire faster → need more O₂.", working: "\\text{more O}_2 \\text{ needed}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Produce more CO₂ which must be removed.", working: "\\text{CO}_2 \\text{ removal}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Lactic acid/oxygen debt needs repayment.", working: "\\text{oxygen debt}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Conclude: rate rises to meet demand.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Repeat measurements and average.", working: "\\text{repeat/average}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "State reliability improvement.", marks: 1, markCode: "A" },
+              {
+                part: "b",
+                reasoning: "Rate increases.",
+                working: "\\text{increases}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Muscles respire faster → need more O₂.",
+                working: "\\text{more O}_2 \\text{ needed}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Produce more CO₂ which must be removed.",
+                working: "\\text{CO}_2 \\text{ removal}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Lactic acid/oxygen debt needs repayment.",
+                working: "\\text{oxygen debt}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Conclude: rate rises to meet demand.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Repeat measurements and average.",
+                working: "\\text{repeat/average}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "State reliability improvement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) exercise/rest vs rate (b) increases (c) more O₂ needed, CO₂ removal, oxygen debt (d) repeat and average",
-            commonErrors: ["In (c) only mentioning 'more energy' without linking to gas exchange."],
+            finalAnswer:
+              "(a) exercise/rest vs rate (b) increases (c) more O₂ needed, CO₂ removal, oxygen debt (d) repeat and average",
+            commonErrors: [
+              "In (c) only mentioning 'more energy' without linking to gas exchange.",
+            ],
           },
         },
         {
@@ -153,10 +332,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Expiration", statement: "Diaphragm relaxes and domes; volume decreases, pressure increases, air flows out." },
+              {
+                kind: "property",
+                name: "Expiration",
+                statement:
+                  "Diaphragm relaxes and domes; volume decreases, pressure increases, air flows out.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the movement.", working: "\\text{relax, dome}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the movement.",
+                working: "\\text{relax, dome}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Relaxes and domes upward",
             commonErrors: ["Choosing 'contracts' — that's inspiration."],
@@ -173,14 +362,30 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Ventilation rate", statement: "Ventilation rate = tidal volume × breathing rate." },
+              {
+                kind: "property",
+                name: "Ventilation rate",
+                statement: "Ventilation rate = tidal volume × breathing rate.",
+              },
             ],
             steps: [
-              { reasoning: "Apply the formula.", working: "500 \\times 15", marks: 1, markCode: "M" },
-              { reasoning: "Compute the answer.", working: "= 7500 \\text{ cm}^3/\\text{min}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Apply the formula.",
+                working: "500 \\times 15",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute the answer.",
+                working: "= 7500 \\text{ cm}^3/\\text{min}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "7500 cm³/min",
-            commonErrors: ["Using only one breath volume or forgetting to multiply by rate."],
+            commonErrors: [
+              "Using only one breath volume or forgetting to multiply by rate.",
+            ],
           },
         },
         {
@@ -191,14 +396,32 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Expiration mechanics", statement: "Ribs move down/in; diaphragm relaxes and domes; volume decreases." },
+              {
+                kind: "property",
+                name: "Expiration mechanics",
+                statement:
+                  "Ribs move down/in; diaphragm relaxes and domes; volume decreases.",
+              },
             ],
             steps: [
-              { reasoning: "State rib movement.", working: "\\text{ribs down/in}", marks: 1, markCode: "M" },
-              { reasoning: "State diaphragm movement.", working: "\\text{diaphragm relaxes and domes}", marks: 1, markCode: "A" },
+              {
+                reasoning: "State rib movement.",
+                working: "\\text{ribs down/in}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State diaphragm movement.",
+                working: "\\text{diaphragm relaxes and domes}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The ribs move down and in while the diaphragm relaxes and domes upward, decreasing thoracic volume.",
-            commonErrors: ["Writing 'domestically' — the correct word is 'domes upward'."],
+            finalAnswer:
+              "The ribs move down and in while the diaphragm relaxes and domes upward, decreasing thoracic volume.",
+            commonErrors: [
+              "Writing 'domestically' — the correct word is 'domes upward'.",
+            ],
           },
         },
         {
@@ -210,7 +433,10 @@ export const lesson52: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Pressure inside the lungs increases" },
-              { id: "b", text: "Thoracic volume increases so the pressure decreases" },
+              {
+                id: "b",
+                text: "Thoracic volume increases so the pressure decreases",
+              },
               { id: "c", text: "Thoracic volume decreases" },
               { id: "d", text: "The diaphragm relaxes" },
             ],
@@ -218,13 +444,27 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Pressure principle", statement: "Air moves from high to low pressure; increasing volume lowers pressure, drawing air in." },
+              {
+                kind: "property",
+                name: "Pressure principle",
+                statement:
+                  "Air moves from high to low pressure; increasing volume lowers pressure, drawing air in.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the gradient.", working: "\\text{volume} \\uparrow \\to \\text{pressure} \\downarrow \\to \\text{air in}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the gradient.",
+                working:
+                  "\\text{volume} \\uparrow \\to \\text{pressure} \\downarrow \\to \\text{air in}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** Thoracic volume increases so the pressure decreases",
-            commonErrors: ["Choosing 'pressure increases' — that would push air out."],
+            finalAnswer:
+              "**(b)** Thoracic volume increases so the pressure decreases",
+            commonErrors: [
+              "Choosing 'pressure increases' — that would push air out.",
+            ],
           },
         },
         {
@@ -238,11 +478,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Ventilation rate", statement: "Ventilation rate = tidal volume × breathing rate." },
+              {
+                kind: "property",
+                name: "Ventilation rate",
+                statement: "Ventilation rate = tidal volume × breathing rate.",
+              },
             ],
             steps: [
-              { reasoning: "Apply the formula.", working: "600 \\times 12", marks: 1, markCode: "M" },
-              { reasoning: "Compute the answer.", working: "= 7200 \\text{ cm}^3/\\text{min}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Apply the formula.",
+                working: "600 \\times 12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute the answer.",
+                working: "= 7200 \\text{ cm}^3/\\text{min}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "7200 cm³/min",
             commonErrors: ["Dividing instead of multiplying."],
@@ -256,16 +510,44 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Inspiration sequence", statement: "Intercostals + diaphragm contract → volume increases → pressure decreases → air flows in." },
+              {
+                kind: "property",
+                name: "Inspiration sequence",
+                statement:
+                  "Intercostals + diaphragm contract → volume increases → pressure decreases → air flows in.",
+              },
             ],
             steps: [
-              { reasoning: "External intercostal muscles contract and diaphragm contracts/flattens.", working: "\\text{muscles contract}", marks: 1, markCode: "M" },
-              { reasoning: "Thoracic volume increases.", working: "\\text{volume} \\uparrow", marks: 1, markCode: "M" },
-              { reasoning: "Pressure inside decreases below atmospheric.", working: "\\text{pressure} \\downarrow", marks: 1, markCode: "M" },
-              { reasoning: "Air flows in down the pressure gradient.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "External intercostal muscles contract and diaphragm contracts/flattens.",
+                working: "\\text{muscles contract}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Thoracic volume increases.",
+                working: "\\text{volume} \\uparrow",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Pressure inside decreases below atmospheric.",
+                working: "\\text{pressure} \\downarrow",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Air flows in down the pressure gradient.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The external intercostal muscles contract (ribs up/out) and the diaphragm contracts and flattens, increasing thoracic volume; pressure falls below atmospheric pressure so air is drawn into the lungs.",
-            commonErrors: ["Saying muscles 'push air in' — air moves by pressure gradient, not muscular pushing."],
+            finalAnswer:
+              "The external intercostal muscles contract (ribs up/out) and the diaphragm contracts and flattens, increasing thoracic volume; pressure falls below atmospheric pressure so air is drawn into the lungs.",
+            commonErrors: [
+              "Saying muscles 'push air in' — air moves by pressure gradient, not muscular pushing.",
+            ],
           },
         },
         {
@@ -285,13 +567,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Intercostal muscles", statement: "External intercostals contract to raise ribs during inspiration." },
+              {
+                kind: "property",
+                name: "Intercostal muscles",
+                statement:
+                  "External intercostals contract to raise ribs during inspiration.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the muscles.", working: "\\text{external intercostals}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the muscles.",
+                working: "\\text{external intercostals}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** External intercostal muscles",
-            commonErrors: ["Choosing abdominal muscles — they assist forced expiration, not inspiration."],
+            commonErrors: [
+              "Choosing abdominal muscles — they assist forced expiration, not inspiration.",
+            ],
           },
         },
         {
@@ -302,16 +596,44 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Active vs passive breathing", statement: "Inspiration needs muscle contraction; expiration at rest uses elastic recoil." },
+              {
+                kind: "property",
+                name: "Active vs passive breathing",
+                statement:
+                  "Inspiration needs muscle contraction; expiration at rest uses elastic recoil.",
+              },
             ],
             steps: [
-              { reasoning: "Inspiration requires contraction of intercostal muscles and diaphragm.", working: "\\text{muscle contraction}", marks: 1, markCode: "M" },
-              { reasoning: "Contraction needs ATP/energy → active.", marks: 1, markCode: "M" },
-              { reasoning: "At rest, expiration occurs when muscles relax and elastic tissues recoil.", working: "\\text{elastic recoil}", marks: 1, markCode: "M" },
-              { reasoning: "No muscle contraction needed → passive.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Inspiration requires contraction of intercostal muscles and diaphragm.",
+                working: "\\text{muscle contraction}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Contraction needs ATP/energy → active.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "At rest, expiration occurs when muscles relax and elastic tissues recoil.",
+                working: "\\text{elastic recoil}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "No muscle contraction needed → passive.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Inspiration is active because it requires the intercostal muscles and diaphragm to contract, using energy; normal expiration at rest is passive because the muscles simply relax and the elastic recoil of the thoracic tissues pushes air out.",
-            commonErrors: ["Saying expiration always needs muscle contraction — at rest it is passive."],
+            finalAnswer:
+              "Inspiration is active because it requires the intercostal muscles and diaphragm to contract, using energy; normal expiration at rest is passive because the muscles simply relax and the elastic recoil of the thoracic tissues pushes air out.",
+            commonErrors: [
+              "Saying expiration always needs muscle contraction — at rest it is passive.",
+            ],
           },
         },
         {
@@ -331,10 +653,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Inspiration pressure", statement: "Volume increase → pressure decrease during inspiration." },
+              {
+                kind: "property",
+                name: "Inspiration pressure",
+                statement:
+                  "Volume increase → pressure decrease during inspiration.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the change.", working: "\\text{pressure} \\downarrow", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the change.",
+                working: "\\text{pressure} \\downarrow",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Decreases",
             commonErrors: ["Choosing 'increases' — that describes expiration."],
@@ -351,11 +683,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Ventilation rate", statement: "Ventilation rate = tidal volume × breathing rate." },
+              {
+                kind: "property",
+                name: "Ventilation rate",
+                statement: "Ventilation rate = tidal volume × breathing rate.",
+              },
             ],
             steps: [
-              { reasoning: "Apply the formula.", working: "400 \\times 20", marks: 1, markCode: "M" },
-              { reasoning: "Compute the answer.", working: "= 8000 \\text{ cm}^3/\\text{min}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Apply the formula.",
+                working: "400 \\times 20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute the answer.",
+                working: "= 8000 \\text{ cm}^3/\\text{min}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "8000 cm³/min",
             commonErrors: ["Adding instead of multiplying."],
@@ -367,29 +713,103 @@ export const lesson52: Lesson = {
           totalMarks: 9,
           stem: "A student investigates breathing by counting breaths per minute at rest and immediately after exercise.",
           parts: [
-            { label: "a", prompt: "State the independent and dependent variables.", marks: 2 },
-            { label: "b", prompt: "Predict how breathing rate will change after exercise.", marks: 1 },
-            { label: "c", prompt: "Explain, using gas exchange, why breathing rate changes after exercise.", marks: 4 },
-            { label: "d", prompt: "Suggest one improvement to the method for reliability.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State the independent and dependent variables.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Predict how breathing rate will change after exercise.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain, using gas exchange, why breathing rate changes after exercise.",
+              marks: 4,
+            },
+            {
+              label: "d",
+              prompt: "Suggest one improvement to the method for reliability.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Exercise and ventilation", statement: "Exercise increases O₂ demand and CO₂ production → ventilation rate rises." },
+              {
+                kind: "property",
+                name: "Exercise and ventilation",
+                statement:
+                  "Exercise increases O₂ demand and CO₂ production → ventilation rate rises.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Independent: rest vs exercise. Dependent: breathing rate.", working: "\\text{exercise vs rate}", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Independent: rest vs exercise. Dependent: breathing rate.",
+                working: "\\text{exercise vs rate}",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "State both.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Rate increases.", working: "\\text{increases}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Muscles need more O₂ for aerobic respiration.", working: "\\text{O}_2 \\text{ demand}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "More CO₂ produced must be removed.", working: "\\text{CO}_2 \\text{ removal}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Lactic acid/oxygen debt needs oxygen for clearance.", working: "\\text{oxygen debt}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Complete explanation.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Repeat several times and average, or standardise exercise.", working: "\\text{repeat/average}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "State improvement.", marks: 1, markCode: "A" },
+              {
+                part: "b",
+                reasoning: "Rate increases.",
+                working: "\\text{increases}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Muscles need more O₂ for aerobic respiration.",
+                working: "\\text{O}_2 \\text{ demand}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "More CO₂ produced must be removed.",
+                working: "\\text{CO}_2 \\text{ removal}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Lactic acid/oxygen debt needs oxygen for clearance.",
+                working: "\\text{oxygen debt}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Complete explanation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Repeat several times and average, or standardise exercise.",
+                working: "\\text{repeat/average}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "State improvement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) rest vs exercise, breathing rate (b) increases (c) more O₂ needed, CO₂ removal, oxygen debt repaid (d) repeat and average",
-            commonErrors: ["In (b) predicting no change — exercise clearly raises ventilation."],
+            finalAnswer:
+              "(a) rest vs exercise, breathing rate (b) increases (c) more O₂ needed, CO₂ removal, oxygen debt repaid (d) repeat and average",
+            commonErrors: [
+              "In (b) predicting no change — exercise clearly raises ventilation.",
+            ],
           },
         },
         {
@@ -403,14 +823,30 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Ventilation rate", statement: "Ventilation rate = tidal volume × breathing rate." },
+              {
+                kind: "property",
+                name: "Ventilation rate",
+                statement: "Ventilation rate = tidal volume × breathing rate.",
+              },
             ],
             steps: [
-              { reasoning: "Apply the formula.", working: "600 \\times 30", marks: 1, markCode: "M" },
-              { reasoning: "Compute the answer.", working: "= 18000 \\text{ cm}^3/\\text{min}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Apply the formula.",
+                working: "600 \\times 30",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute the answer.",
+                working: "= 18000 \\text{ cm}^3/\\text{min}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "18000 cm³/min",
-            commonErrors: ["Using the resting values instead of the post-exercise values given."],
+            commonErrors: [
+              "Using the resting values instead of the post-exercise values given.",
+            ],
           },
         },
       ],
@@ -418,26 +854,92 @@ export const lesson52: Lesson = {
     {
       id: "cieb-u5-alveoli",
       title: "Alveoli and gas exchange",
-      skill: "Describe alveolus adaptations for gas exchange and compare inspired and expired air.",
+      skill:
+        "Describe alveolus adaptations for gas exchange and compare inspired and expired air.",
       lesson: {
         sections: [
           {
             heading: "Alveolus adaptations",
+            figure: alveolusFigure({
+              caption:
+                "Alveolus adaptations — thin wall, moist, huge surface area, capillary network",
+            }),
             body: "- **Thin wall** (one cell thick) → short diffusion distance.\n- **Huge surface area** (millions of alveoli).\n- **Rich blood supply** → maintains concentration gradient.\n- **Moist lining + surfactant** → gases dissolve; prevents collapse.\n- **Ventilation** → constantly renews air.",
           },
           {
             heading: "Gas exchange",
+            figure: processFigure(
+              [
+                {
+                  title: "O₂ diffuses alveolus → blood",
+                  subtitle: "high → low concentration",
+                  icon: "droplets",
+                },
+                {
+                  title: "CO₂ diffuses blood → alveolus",
+                  subtitle: "down its gradient",
+                  icon: "repeat",
+                },
+                {
+                  title: "Blood carries gases",
+                  subtitle: "O₂ to tissues; CO₂ to lungs",
+                  icon: "arrow-right",
+                },
+              ],
+              { caption: "Gas exchange by diffusion" },
+            ),
             body: "O₂ diffuses from alveolar air (high) into blood (low); CO₂ diffuses from blood (high) into alveolar air (low).",
           },
           {
             heading: "Inspired vs expired air",
+            figure: compareTables(
+              {
+                title: "Inspired air",
+                columns: ["Gas", "%"],
+                rows: [
+                  ["Oxygen", "≈ 21"],
+                  ["Carbon dioxide", "≈ 0.04"],
+                  ["Nitrogen", "≈ 79"],
+                ],
+              },
+              {
+                title: "Expired air",
+                columns: ["Gas", "%"],
+                rows: [
+                  ["Oxygen", "≈ 16"],
+                  ["Carbon dioxide", "≈ 4"],
+                  ["Nitrogen", "≈ 79"],
+                ],
+              },
+              { caption: "Inspired vs expired air composition" },
+            ),
             body: "| Gas | Inspired | Expired |\n|---|---|---|\n| O₂ | ~21% | ~16% |\n| CO₂ | ~0.04% | ~4% |\n| Nitrogen | ~79% | ~79% (unchanged) |\n| Water vapour | variable | saturated |",
           },
         ],
         keyFormulas: [],
         workedExample: {
           problem: "Why does expired air have less oxygen than inspired air?",
-          solution: "Oxygen diffused from alveoli into blood during gas exchange; expired air contains residual alveolar air mixed with dead space air.",
+          figure: compareTables(
+            {
+              title: "Inspired",
+              columns: ["Gas", "%"],
+              rows: [
+                ["O₂", "21"],
+                ["CO₂", "0.04"],
+              ],
+            },
+            {
+              title: "Expired",
+              columns: ["Gas", "%"],
+              rows: [
+                ["O₂", "16"],
+                ["CO₂", "4"],
+              ],
+            },
+            { caption: "O₂ is absorbed; CO₂ is released at the alveoli" },
+          ),
+          solution:
+            "Oxygen diffused from alveoli into blood during gas exchange; expired air contains residual alveolar air mixed with dead space air.",
         },
       },
       questions: [
@@ -458,10 +960,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Expired air", statement: "CO₂ rises from ~0.04% to ~4%; O₂ falls." },
+              {
+                kind: "property",
+                name: "Expired air",
+                statement: "CO₂ rises from ~0.04% to ~4%; O₂ falls.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the composition change.", working: "\\text{CO}_2 \\uparrow", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the composition change.",
+                working: "\\text{CO}_2 \\uparrow",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Carbon dioxide",
             commonErrors: ["Choosing nitrogen — it's roughly unchanged."],
@@ -475,14 +986,27 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Alveolus adaptations", statement: "Thin wall, large surface area, rich blood supply, moist lining." },
+              {
+                kind: "property",
+                name: "Alveolus adaptations",
+                statement:
+                  "Thin wall, large surface area, rich blood supply, moist lining.",
+              },
             ],
             steps: [
-              { reasoning: "Give two adaptations.", working: "\\text{thin wall, surface area}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Give two adaptations.",
+                working: "\\text{thin wall, surface area}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State them clearly.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Thin (one-cell) walls for short diffusion distance and a huge surface area from millions of alveoli (also: rich blood supply, moist lining).",
-            commonErrors: ["Saying 'alveoli are in the trachea' — they're at the end of the bronchioles."],
+            finalAnswer:
+              "Thin (one-cell) walls for short diffusion distance and a huge surface area from millions of alveoli (also: rich blood supply, moist lining).",
+            commonErrors: [
+              "Saying 'alveoli are in the trachea' — they're at the end of the bronchioles.",
+            ],
           },
         },
         {
@@ -493,46 +1017,149 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Gas exchange", statement: "Diffusion down concentration gradients across thin alveolar wall." },
+              {
+                kind: "property",
+                name: "Gas exchange",
+                statement:
+                  "Diffusion down concentration gradients across thin alveolar wall.",
+              },
             ],
             steps: [
-              { reasoning: "O₂ diffuses from air to blood.", working: "\\text{O}_2: \\text{air} \\to \\text{blood}", marks: 1, markCode: "M" },
-              { reasoning: "CO₂ diffuses from blood to air.", working: "\\text{CO}_2: \\text{blood} \\to \\text{air}", marks: 1, markCode: "M" },
-              { reasoning: "Gradient maintained by ventilation and blood flow.", working: "\\text{gradient maintained}", marks: 1, markCode: "M" },
-              { reasoning: "Conclude: passive diffusion.", marks: 1, markCode: "A" },
+              {
+                reasoning: "O₂ diffuses from air to blood.",
+                working: "\\text{O}_2: \\text{air} \\to \\text{blood}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "CO₂ diffuses from blood to air.",
+                working: "\\text{CO}_2: \\text{blood} \\to \\text{air}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Gradient maintained by ventilation and blood flow.",
+                working: "\\text{gradient maintained}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Conclude: passive diffusion.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "O₂ diffuses from alveolar air into blood and CO₂ diffuses from blood into alveolar air, down concentration gradients across the thin alveolar wall; ventilation and blood flow maintain the gradients.",
-            commonErrors: ["Saying 'active transport' — gas exchange is passive diffusion."],
+            finalAnswer:
+              "O₂ diffuses from alveolar air into blood and CO₂ diffuses from blood into alveolar air, down concentration gradients across the thin alveolar wall; ventilation and blood flow maintain the gradients.",
+            commonErrors: [
+              "Saying 'active transport' — gas exchange is passive diffusion.",
+            ],
           },
         },
         {
           id: "cieb-u5-alveoli-q4",
+          figure: alveolusFigure({
+            caption:
+              "Gas exchange occurs across the alveolus wall into the capillary",
+          }),
           difficulty: "challenge",
           totalMarks: 9,
           stem: "Compare inspired and expired air and explain the differences.",
           parts: [
-            { label: "a", prompt: "State the approximate percentages of O₂ and CO₂ in each.", marks: 3 },
-            { label: "b", prompt: "Explain why O₂ is lower in expired air.", marks: 3 },
-            { label: "c", prompt: "Explain why CO₂ is higher in expired air.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "State the approximate percentages of O₂ and CO₂ in each.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Explain why O₂ is lower in expired air.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Explain why CO₂ is higher in expired air.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Inspired vs expired", statement: "Inspired: ~21% O₂, ~0.04% CO₂. Expired: ~16% O₂, ~4% CO₂." },
+              {
+                kind: "property",
+                name: "Inspired vs expired",
+                statement:
+                  "Inspired: ~21% O₂, ~0.04% CO₂. Expired: ~16% O₂, ~4% CO₂.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Inspired values.", working: "\\text{21\\% O}_2, 0.04\\% \\text{CO}_2", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Expired values.", working: "\\text{16\\% O}_2, 4\\% \\text{CO}_2", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State both sets.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "O₂ diffused into blood at alveoli.", working: "\\text{O}_2 \\to \\text{blood}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Taken up by haemoglobin/RBCs.", working: "\\text{haemoglobin}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Conclude: less O₂ in expired air.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "CO₂ produced by respiration in tissues.", working: "\\text{CO}_2 \\text{ from tissues}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Diffuses from blood into alveoli.", working: "\\text{CO}_2 \\to \\text{alveoli}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Conclude: more CO₂ in expired air.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Inspired values.",
+                working: "\\text{21\\% O}_2, 0.04\\% \\text{CO}_2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Expired values.",
+                working: "\\text{16\\% O}_2, 4\\% \\text{CO}_2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State both sets.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "O₂ diffused into blood at alveoli.",
+                working: "\\text{O}_2 \\to \\text{blood}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Taken up by haemoglobin/RBCs.",
+                working: "\\text{haemoglobin}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Conclude: less O₂ in expired air.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "CO₂ produced by respiration in tissues.",
+                working: "\\text{CO}_2 \\text{ from tissues}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Diffuses from blood into alveoli.",
+                working: "\\text{CO}_2 \\to \\text{alveoli}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Conclude: more CO₂ in expired air.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) inspired ~21% O₂/0.04% CO₂, expired ~16% O₂/4% CO₂ (b) O₂ absorbed by blood (c) CO₂ released by tissues",
-            commonErrors: ["In (a) giving exact values — approximations are acceptable."],
+            finalAnswer:
+              "(a) inspired ~21% O₂/0.04% CO₂, expired ~16% O₂/4% CO₂ (b) O₂ absorbed by blood (c) CO₂ released by tissues",
+            commonErrors: [
+              "In (a) giving exact values — approximations are acceptable.",
+            ],
           },
         },
         {
@@ -552,10 +1179,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Alveolar surface area", statement: "Millions of alveoli give a huge total surface area." },
+              {
+                kind: "property",
+                name: "Alveolar surface area",
+                statement:
+                  "Millions of alveoli give a huge total surface area.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the adaptation.", working: "\\text{many small sacs} \\to \\text{large area}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the adaptation.",
+                working: "\\text{many small sacs} \\to \\text{large area}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Millions of tiny air sacs",
             commonErrors: ["Choosing thick walls — walls are one cell thick."],
@@ -572,14 +1209,31 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Inspired vs expired O₂", statement: "O₂ falls from ~21% to ~16%, a decrease of ~5 percentage points." },
+              {
+                kind: "property",
+                name: "Inspired vs expired O₂",
+                statement:
+                  "O₂ falls from ~21% to ~16%, a decrease of ~5 percentage points.",
+              },
             ],
             steps: [
-              { reasoning: "Subtract expired from inspired.", working: "21 - 16", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "= 5\\%", marks: 1, markCode: "A" },
+              {
+                reasoning: "Subtract expired from inspired.",
+                working: "21 - 16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "= 5\\%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "5 percentage points",
-            commonErrors: ["Dividing instead of subtracting — this is a difference, not a ratio."],
+            commonErrors: [
+              "Dividing instead of subtracting — this is a difference, not a ratio.",
+            ],
           },
         },
         {
@@ -590,14 +1244,31 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Surfactant", statement: "Surfactant reduces surface tension and prevents alveolar collapse." },
+              {
+                kind: "property",
+                name: "Surfactant",
+                statement:
+                  "Surfactant reduces surface tension and prevents alveolar collapse.",
+              },
             ],
             steps: [
-              { reasoning: "State the function.", working: "\\text{reduces surface tension}", marks: 1, markCode: "M" },
-              { reasoning: "Complete: prevents collapse.", marks: 1, markCode: "A" },
+              {
+                reasoning: "State the function.",
+                working: "\\text{reduces surface tension}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Complete: prevents collapse.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Surfactant reduces the surface tension of the alveolar fluid, preventing the alveoli from collapsing and helping gases dissolve.",
-            commonErrors: ["Saying surfactant 'digests mucus' — it is a surface-tension reducer."],
+            finalAnswer:
+              "Surfactant reduces the surface tension of the alveolar fluid, preventing the alveoli from collapsing and helping gases dissolve.",
+            commonErrors: [
+              "Saying surfactant 'digests mucus' — it is a surface-tension reducer.",
+            ],
           },
         },
         {
@@ -617,13 +1288,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "O₂ diffusion", statement: "O₂ diffuses from alveolar air (high) into blood (low)." },
+              {
+                kind: "property",
+                name: "O₂ diffusion",
+                statement:
+                  "O₂ diffuses from alveolar air (high) into blood (low).",
+              },
             ],
             steps: [
-              { reasoning: "Recall the direction.", working: "\\text{air} \\to \\text{blood}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the direction.",
+                working: "\\text{air} \\to \\text{blood}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** From alveolar air into the blood",
-            commonErrors: ["Reversing the direction — that would describe CO₂."],
+            commonErrors: [
+              "Reversing the direction — that would describe CO₂.",
+            ],
           },
         },
         {
@@ -637,14 +1320,31 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Expired CO₂", statement: "CO₂ rises from ~0.04% to ~4%, about 100 times greater." },
+              {
+                kind: "property",
+                name: "Expired CO₂",
+                statement:
+                  "CO₂ rises from ~0.04% to ~4%, about 100 times greater.",
+              },
             ],
             steps: [
-              { reasoning: "Divide expired by inspired.", working: "\\frac{4}{0.04}", marks: 1, markCode: "M" },
-              { reasoning: "Compute the answer.", working: "= 100", marks: 1, markCode: "A" },
+              {
+                reasoning: "Divide expired by inspired.",
+                working: "\\frac{4}{0.04}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute the answer.",
+                working: "= 100",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "100 times greater",
-            commonErrors: ["Subtracting the percentages instead of finding the ratio."],
+            commonErrors: [
+              "Subtracting the percentages instead of finding the ratio.",
+            ],
           },
         },
         {
@@ -655,16 +1355,45 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Alveolar adaptations", statement: "Thin wall, large surface area, rich blood supply, moist lining, ventilation maintain diffusion gradients." },
+              {
+                kind: "property",
+                name: "Alveolar adaptations",
+                statement:
+                  "Thin wall, large surface area, rich blood supply, moist lining, ventilation maintain diffusion gradients.",
+              },
             ],
             steps: [
-              { reasoning: "Thin (one-cell) walls give a short diffusion distance.", working: "\\text{thin wall}", marks: 1, markCode: "M" },
-              { reasoning: "Millions of alveoli give a large surface area.", working: "\\text{large surface}", marks: 1, markCode: "M" },
-              { reasoning: "Rich blood supply and ventilation maintain concentration gradients.", working: "\\text{gradient maintained}", marks: 1, markCode: "M" },
-              { reasoning: "Conclude: fast diffusion of O₂ and CO₂.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Thin (one-cell) walls give a short diffusion distance.",
+                working: "\\text{thin wall}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Millions of alveoli give a large surface area.",
+                working: "\\text{large surface}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rich blood supply and ventilation maintain concentration gradients.",
+                working: "\\text{gradient maintained}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Conclude: fast diffusion of O₂ and CO₂.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Alveoli have thin one-cell walls (short diffusion distance), a huge surface area from millions of sacs, a rich blood supply and constant ventilation, all of which maintain steep concentration gradients so gases diffuse rapidly.",
-            commonErrors: ["Listing adaptations without linking them to diffusion rate."],
+            finalAnswer:
+              "Alveoli have thin one-cell walls (short diffusion distance), a huge surface area from millions of sacs, a rich blood supply and constant ventilation, all of which maintain steep concentration gradients so gases diffuse rapidly.",
+            commonErrors: [
+              "Listing adaptations without linking them to diffusion rate.",
+            ],
           },
         },
         {
@@ -677,20 +1406,36 @@ export const lesson52: Lesson = {
             choices: [
               { id: "a", text: "Nitrogen dissolves completely in blood" },
               { id: "b", text: "Nitrogen is produced in the lungs" },
-              { id: "c", text: "Nitrogen is not used in respiration or exchanged" },
+              {
+                id: "c",
+                text: "Nitrogen is not used in respiration or exchanged",
+              },
               { id: "d", text: "It is a measurement error" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Nitrogen in air", statement: "N₂ (~79%) is inert in gas exchange and passes through unchanged." },
+              {
+                kind: "property",
+                name: "Nitrogen in air",
+                statement:
+                  "N₂ (~79%) is inert in gas exchange and passes through unchanged.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the reason.", working: "\\text{N}_2 \\text{ not exchanged}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the reason.",
+                working: "\\text{N}_2 \\text{ not exchanged}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** Nitrogen is not used in respiration or exchanged",
-            commonErrors: ["Thinking nitrogen is absorbed by blood — it is essentially inert here."],
+            finalAnswer:
+              "**(c)** Nitrogen is not used in respiration or exchanged",
+            commonErrors: [
+              "Thinking nitrogen is absorbed by blood — it is essentially inert here.",
+            ],
           },
         },
         {
@@ -701,15 +1446,38 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Water vapour in air", statement: "Air is warmed and humidified as it passes through the airways." },
+              {
+                kind: "property",
+                name: "Water vapour in air",
+                statement:
+                  "Air is warmed and humidified as it passes through the airways.",
+              },
             ],
             steps: [
-              { reasoning: "Air is warmed to body temperature in the airways.", working: "\\text{air warmed}", marks: 1, markCode: "M" },
-              { reasoning: "Moist lining of airways evaporates water into the air.", working: "\\text{moist lining}", marks: 1, markCode: "M" },
-              { reasoning: "Expired air leaves saturated with water vapour.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Air is warmed to body temperature in the airways.",
+                working: "\\text{air warmed}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Moist lining of airways evaporates water into the air.",
+                working: "\\text{moist lining}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Expired air leaves saturated with water vapour.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "As air passes through the warm, moist airways it is heated to body temperature and picks up water vapour from the moist lining, so expired air is saturated with water vapour.",
-            commonErrors: ["Saying water vapour is 'exhaled from the blood' — it evaporates from the airway lining."],
+            finalAnswer:
+              "As air passes through the warm, moist airways it is heated to body temperature and picks up water vapour from the moist lining, so expired air is saturated with water vapour.",
+            commonErrors: [
+              "Saying water vapour is 'exhaled from the blood' — it evaporates from the airway lining.",
+            ],
           },
         },
         {
@@ -729,13 +1497,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Gas uptake", statement: "O₂ diffuses from alveoli into blood; CO₂ diffuses out." },
+              {
+                kind: "property",
+                name: "Gas uptake",
+                statement:
+                  "O₂ diffuses from alveoli into blood; CO₂ diffuses out.",
+              },
             ],
             steps: [
-              { reasoning: "Recall which gas enters blood.", working: "\\text{O}_2 \\to \\text{blood}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall which gas enters blood.",
+                working: "\\text{O}_2 \\to \\text{blood}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Oxygen",
-            commonErrors: ["Choosing carbon dioxide — that moves from blood into alveoli."],
+            commonErrors: [
+              "Choosing carbon dioxide — that moves from blood into alveoli.",
+            ],
           },
         },
         {
@@ -749,14 +1529,30 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Dead space", statement: "Air reaching alveoli = tidal volume − dead space." },
+              {
+                kind: "property",
+                name: "Dead space",
+                statement: "Air reaching alveoli = tidal volume − dead space.",
+              },
             ],
             steps: [
-              { reasoning: "Subtract dead space then find percentage.", working: "\\frac{500 - 150}{500} \\times 100", marks: 1, markCode: "M" },
-              { reasoning: "Compute the answer.", working: "= 70\\%", marks: 1, markCode: "A" },
+              {
+                reasoning: "Subtract dead space then find percentage.",
+                working: "\\frac{500 - 150}{500} \\times 100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute the answer.",
+                working: "= 70\\%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "70%",
-            commonErrors: ["Forgetting to convert to a percentage or subtracting in the wrong order."],
+            commonErrors: [
+              "Forgetting to convert to a percentage or subtracting in the wrong order.",
+            ],
           },
         },
         {
@@ -765,29 +1561,102 @@ export const lesson52: Lesson = {
           totalMarks: 9,
           stem: "A student investigates inspired and expired air using limewater and by measuring gas percentages.",
           parts: [
-            { label: "a", prompt: "Describe how limewater is used to test for carbon dioxide.", marks: 3 },
-            { label: "b", prompt: "State the approximate percentages of O₂ and CO₂ in inspired and expired air.", marks: 3 },
-            { label: "c", prompt: "Explain why the results differ between inspired and expired air.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Describe how limewater is used to test for carbon dioxide.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "State the approximate percentages of O₂ and CO₂ in inspired and expired air.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why the results differ between inspired and expired air.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Limewater test", statement: "CO₂ turns limewater milky; more CO₂ → faster/more milkiness." },
-              { kind: "property", name: "Air composition", statement: "Inspired ~21% O₂/0.04% CO₂; expired ~16% O₂/4% CO₂." },
+              {
+                kind: "technique",
+                name: "Limewater test",
+                statement:
+                  "CO₂ turns limewater milky; more CO₂ → faster/more milkiness.",
+              },
+              {
+                kind: "property",
+                name: "Air composition",
+                statement:
+                  "Inspired ~21% O₂/0.04% CO₂; expired ~16% O₂/4% CO₂.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Bubble expired air through limewater.", working: "\\text{bubble air}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "CO₂ reacts → limewater turns milky.", working: "\\text{milky}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "More CO₂ → stronger/faster result.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Inspired values.", working: "21\\% \\text{O}_2, 0.04\\% \\text{CO}_2", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Expired values.", working: "16\\% \\text{O}_2, 4\\% \\text{CO}_2", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State both sets.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "O₂ absorbed into blood; CO₂ released from tissues.", working: "\\text{gas exchange}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Diffusion across alveolar wall causes the changes.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Bubble expired air through limewater.",
+                working: "\\text{bubble air}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "CO₂ reacts → limewater turns milky.",
+                working: "\\text{milky}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "More CO₂ → stronger/faster result.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Inspired values.",
+                working: "21\\% \\text{O}_2, 0.04\\% \\text{CO}_2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Expired values.",
+                working: "16\\% \\text{O}_2, 4\\% \\text{CO}_2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State both sets.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "O₂ absorbed into blood; CO₂ released from tissues.",
+                working: "\\text{gas exchange}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Diffusion across alveolar wall causes the changes.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Conclude.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "(a) bubble air through limewater — CO₂ turns it milky (b) inspired ~21% O₂/0.04% CO₂, expired ~16% O₂/4% CO₂ (c) O₂ absorbed, CO₂ released by gas exchange",
-            commonErrors: ["In (a) saying limewater 'absorbs oxygen' — it detects CO₂."],
+            finalAnswer:
+              "(a) bubble air through limewater — CO₂ turns it milky (b) inspired ~21% O₂/0.04% CO₂, expired ~16% O₂/4% CO₂ (c) O₂ absorbed, CO₂ released by gas exchange",
+            commonErrors: [
+              "In (a) saying limewater 'absorbs oxygen' — it detects CO₂.",
+            ],
           },
         },
         {
@@ -801,14 +1670,116 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Percentage composition", statement: "Volume of gas = percentage × total volume." },
+              {
+                kind: "property",
+                name: "Percentage composition",
+                statement: "Volume of gas = percentage × total volume.",
+              },
             ],
             steps: [
-              { reasoning: "Apply the percentage.", working: "0.16 \\times 400", marks: 1, markCode: "M" },
-              { reasoning: "Compute the answer.", working: "= 64 \\text{ cm}^3", marks: 1, markCode: "A" },
+              {
+                reasoning: "Apply the percentage.",
+                working: "0.16 \\times 400",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute the answer.",
+                working: "= 64 \\text{ cm}^3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "64 cm³",
-            commonErrors: ["Using 21% (inspired value) instead of 16% (expired value)."],
+            commonErrors: [
+              "Using 21% (inspired value) instead of 16% (expired value).",
+            ],
+          },
+        },
+        {
+          id: "cieb-u5-alveoli-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table shows the percentage composition of inspired and expired air.",
+          figure: compareTables(
+            {
+              title: "Inspired air",
+              columns: ["Gas", "%"],
+              rows: [
+                ["Oxygen", "21"],
+                ["Carbon dioxide", "0.04"],
+                ["Nitrogen", "79"],
+              ],
+            },
+            {
+              title: "Expired air",
+              columns: ["Gas", "%"],
+              rows: [
+                ["Oxygen", "16"],
+                ["Carbon dioxide", "4"],
+                ["Nitrogen", "79"],
+              ],
+            },
+            { caption: "Inspired vs expired air" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "State which gas increases and which decreases in expired air.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain why nitrogen shows almost no change.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Gas exchange",
+                statement:
+                  "O₂ diffuses into blood; CO₂ diffuses out; N₂ is not exchanged.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "CO₂ increases (0.04% → 4%) and O₂ decreases (21% → 16%).",
+                working: "\\text{CO}_2\\uparrow,\\ O_2\\downarrow",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning: "State both changes clearly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Nitrogen is inert and not used in respiration or exchanged.",
+                working: "\\text{not exchanged}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "So its percentage stays roughly constant.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) CO₂ increases, O₂ decreases (b) nitrogen is not exchanged in respiration so its percentage is unchanged",
+            commonErrors: [
+              "Claiming nitrogen is absorbed — it passes through unchanged.",
+            ],
           },
         },
       ],
@@ -818,7 +1789,8 @@ export const lesson52: Lesson = {
     {
       id: "cieb-u5-gas-exchange-notes",
       title: "Gas exchange — revision notes",
-      summary: "Ventilation mechanics, alveolus adaptations, and inspired vs expired air.",
+      summary:
+        "Ventilation mechanics, alveolus adaptations, and inspired vs expired air.",
       sections: [
         {
           heading: "Ventilation",

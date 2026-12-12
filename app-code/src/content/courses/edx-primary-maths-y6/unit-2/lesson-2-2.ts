@@ -28,6 +28,22 @@ export const lesson72: Lesson = {
           {
             heading: "Writing and simplifying ratios",
             body: "Ratio compares quantities: 'red to blue pens = 6:4'. Simplify by dividing both by HCF: 6:4 = 3:2. Ratios can involve more than two: 2:3:5 for three colours.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Simplifying 6:4",
+                  columns: ["Step", "Ratio"],
+                  rows: [
+                    ["Start", "6 : 4"],
+                    ["Divide by HCF 2", "3 : 2"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption:
+                "Divide every part by the same number to keep the ratio equivalent.",
+            },
           },
           {
             heading: "Sharing in a ratio",
@@ -41,6 +57,23 @@ export const lesson72: Lesson = {
         workedExample: {
           problem: "Share £80 in the ratio 1:3.",
           solution: "Parts = 4; each = £20; shares = £20 and £60.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sharing £80 in ratio 1:3",
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Total parts", "1 + 3 = 4"],
+                  ["Value of one part", "£80 ÷ 4 = £20"],
+                  ["Share 1", "1 × £20 = £20"],
+                  ["Share 2", "3 × £20 = £60"],
+                ],
+                strongRows: [4],
+              },
+            ],
+            caption: "Shares must add back to the total: £20 + £60 = £80.",
+          },
         },
       },
       questions: [
@@ -231,6 +264,65 @@ export const lesson72: Lesson = {
             commonErrors: ["Using 40 as total instead of finding parts first."],
           },
         },
+        {
+          id: "edpm6-u2-ra-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows £90 shared in a ratio. How much does the larger share get?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sharing £90",
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Total parts", "2 + 3 = 5"],
+                  ["Value of one part", "£90 ÷ 5 = £18"],
+                  ["Smaller share (2 parts)", "2 × £18 = £36"],
+                  ["Larger share (3 parts)", "?"],
+                ],
+              },
+            ],
+            caption: "Complete the last row of the sharing table.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Larger share", answer: 54, unit: "£" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Sharing in a ratio",
+                statement: "Larger share = 3 × £18 = £54.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the table, one part = £18; the larger share has 3 parts.",
+                working: "3 × £18",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "3 × 18 = £54.",
+                working: "£54",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Check: £36 + £54 = £90. ✓",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£54",
+            commonErrors: [
+              "Answering £36 — that is the smaller (2-part) share.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -243,6 +335,22 @@ export const lesson72: Lesson = {
           {
             heading: "Equivalent ratios",
             body: "Proportion means ratios are equal: 2:3 = 4:6 = 6:9. To solve: scale up or down. If 3 pens cost £1.50, 9 pens cost £4.50 (×3). Find the scale factor first.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Equivalent ratios",
+                  columns: ["Pens", "Cost"],
+                  rows: [
+                    ["3", "£1.50"],
+                    ["6", "£3.00"],
+                    ["9", "£4.50"],
+                  ],
+                },
+              ],
+              caption:
+                "Doubling the pens doubles the cost — the ratio stays the same.",
+            },
           },
           {
             heading: "Scale factors and maps",
@@ -262,6 +370,21 @@ export const lesson72: Lesson = {
         workedExample: {
           problem: "If 4 cakes need 300g flour, how much for 10 cakes?",
           solution: "Scale: 10÷4 = 2.5; flour = 300 × 2.5 = 750g.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Scaling a recipe",
+                columns: ["Cakes", "Flour needed"],
+                rows: [
+                  ["4", "300 g"],
+                  ["10", "?"],
+                ],
+              },
+            ],
+            caption:
+              "Find the scale factor 10 ÷ 4 = 2.5, then multiply 300 g by 2.5.",
+          },
         },
       },
       questions: [
@@ -438,6 +561,56 @@ export const lesson72: Lesson = {
             commonErrors: [
               "For part (c): using 10/15 instead of 10/25 as denominator.",
             ],
+          },
+        },
+        {
+          id: "edpm6-u2-pr-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a recipe for 4 people. How much butter is needed for 6 people?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recipe for 4 people",
+                columns: ["Ingredient", "Amount"],
+                rows: [
+                  ["Flour", "200 g"],
+                  ["Butter", "80 g"],
+                  ["Sugar", "120 g"],
+                ],
+              },
+            ],
+            caption: "Scale every ingredient by the same factor.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Butter", answer: 120, unit: "g" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Proportion",
+                statement: "Per person: 80 ÷ 4 = 20 g; for 6 people: 20 × 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Scale factor = 6 ÷ 4 = 1.5; 80 g × 1.5 = 120 g.",
+                working: "80 × 1.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 120 g.",
+                working: "120 g",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "120 g",
+            commonErrors: ["Adding 80 g twice — scale by 1.5, not by 2."],
           },
         },
       ],

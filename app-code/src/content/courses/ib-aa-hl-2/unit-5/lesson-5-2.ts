@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson52: Lesson = {
   id: "aahl-u5-lesson-5-2",
@@ -48,6 +49,28 @@ export const lesson52: Lesson = {
           {
             heading: "Combining with the chain, product and quotient rules",
             body: "For $a^x=e^{x\\ln a}$ the derivative is $a^x\\ln a$, and $\\log_ax=\\frac{\\ln x}{\\ln a}$ gives $\\frac1{x\\ln a}$. For a composite such as $\\arctan(3x)$ multiply by the derivative of the inside: $\\frac{3}{1+9x^2}$. Simplify only after applying all rules.",
+            figure: graphFigure({
+              x: [-4, 4],
+              y: [-1.6, 1.6],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-3, -1.25],
+                    [-2, -1.1],
+                    [-1, -0.785],
+                    [0, 0],
+                    [1, 0.785],
+                    [2, 1.1],
+                    [3, 1.25],
+                  ],
+                  label: "$y=\\arctan x$",
+                },
+              ],
+              points: [{ at: [0, 0], label: "gradient $=1$ at $x=0$" }],
+              caption:
+                "The gradient of $y=\\arctan x$ at $x$ is $\\frac{1}{1+x^2}$ — largest at $0$, decreasing as $|x|$ grows.",
+            }),
           },
         ],
         keyFormulas: [
@@ -1107,6 +1130,97 @@ export const lesson52: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u5-standard-derivatives-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 5,
+          stem: "The graph shows the curve $y=\\arcsin x$ with its domain $-1\\le x\\le1$.",
+          figure: graphFigure({
+            x: [-1.6, 1.6],
+            y: [-2, 2],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-1, -1.57],
+                  [-0.5, -0.52],
+                  [0, 0],
+                  [0.5, 0.52],
+                  [1, 1.57],
+                ],
+                label: "$y=\\arcsin x$",
+              },
+            ],
+            points: [
+              { at: [-1, -1.57], label: "$x=-1$" },
+              { at: [1, 1.57], label: "$x=1$" },
+            ],
+            caption:
+              "$\\arcsin x$ is defined only for $-1\\le x\\le1$; its gradient grows without bound near the endpoints.",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt: "Write down the domain of $y=\\arcsin x$.",
+              marks: 1,
+            },
+            { label: "b", prompt: "Find $\\frac{dy}{dx}$ at $x=0$.", marks: 2 },
+            {
+              label: "c",
+              prompt:
+                "Find the gradient of the tangent to the curve at $x=\\frac{\\sqrt3}{2}$.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Derivative of arcsin",
+                statement: "$\\frac{d}{dx}\\arcsin x=\\frac{1}{\\sqrt{1-x^2}}$",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Read the domain from the graph (sine outputs $[-1,1]$).",
+                working: "$-1\\le x\\le1$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Substitute $x=0$ into $\\frac{1}{\\sqrt{1-x^2}}$.",
+                working: "$\\frac{1}{\\sqrt{1-0}}=1$",
+                marks: 2,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Substitute $x=\\frac{\\sqrt3}{2}$: $x^2=\\frac34$, so $1-x^2=\\frac14$.",
+                working: "$\\frac{1}{\\sqrt{1/4}}$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Evaluate: $\\sqrt{\\frac14}=\\frac12$.",
+                working: "$\\frac{1}{1/2}=2$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $[-1,1]$ (b) $1$ (c) $2$",
+            commonErrors: [
+              "Using $\\frac{1}{\\sqrt{1+x^2}}$ — that is the derivative of $\\arctan x$.",
+              "Forgetting to take the square root: $\\sqrt{1-x^2}=\\frac12$, not $\\frac14$, giving the gradient $2$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1123,6 +1237,44 @@ export const lesson52: Lesson = {
           {
             heading: "Tangents, normals and second derivatives",
             body: "Substitute the point into $\\frac{dy}{dx}$ for the tangent gradient; the normal has gradient $-\\frac{1}{m}$. To find $\\frac{d^2y}{dx^2}$, differentiate $\\frac{dy}{dx}$ again, still treating $y$ as a function of $x$, then substitute $\\frac{dy}{dx}$ back in.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-6, 8], y: [-1, 8] },
+              grid: true,
+              axes: true,
+              elements: [
+                { t: "circle", center: [0, 0], r: 5 },
+                { t: "segment", from: [0, 0], to: [3, 4], label: "$r$" },
+                {
+                  t: "line",
+                  through: [
+                    [0, 6.25],
+                    [8, 0.25],
+                  ],
+                },
+                {
+                  t: "label",
+                  at: [5.5, 2.1],
+                  text: "tangent: $y=-\\frac34x+\\frac{25}{4}$",
+                  offset: [0, 0],
+                },
+                { t: "rightAngle", at: [3, 4], from: [0, 0], to: [5, 2.5] },
+                {
+                  t: "point",
+                  at: [3, 4],
+                  label: "$P(3,4)$",
+                  labelOffset: [0.4, 0.3],
+                },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "$O$",
+                  labelOffset: [0.3, -0.4],
+                },
+              ],
+              caption:
+                "For $x^2+y^2=25$ at $P(3,4)$: $\\frac{dy}{dx}=-\\frac{x}{y}=-\\frac34$, so the tangent has gradient $-\\frac34$ and is perpendicular to the radius.",
+            },
           },
         ],
         keyFormulas: [
@@ -2222,6 +2374,133 @@ export const lesson52: Lesson = {
               "Differentiating $e^x+y$ as $e^x+y'$ only on one side.",
               "Sign error in $y-e^x$.",
             ],
+          },
+        },
+        {
+          id: "aahl-u5-implicit-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 6,
+          stem: "The diagram shows the circle $x^2+y^2=25$ and the tangent to it at the point $P(3,4)$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 8], y: [-1, 8] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "circle", center: [0, 0], r: 5 },
+              { t: "segment", from: [0, 0], to: [3, 4], label: "$r$" },
+              {
+                t: "line",
+                through: [
+                  [0, 6.25],
+                  [8, 0.25],
+                ],
+              },
+              { t: "label", at: [5.5, 2.1], text: "tangent", offset: [0, 0] },
+              { t: "rightAngle", at: [3, 4], from: [0, 0], to: [5, 2.5] },
+              {
+                t: "point",
+                at: [3, 4],
+                label: "$P(3,4)$",
+                labelOffset: [0.4, 0.3],
+              },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$O$",
+                labelOffset: [0.3, -0.4],
+              },
+            ],
+            caption: "The tangent at $P$ is perpendicular to the radius $OP$.",
+          },
+          parts: [
+            {
+              label: "a",
+              prompt: "Find $\\frac{dy}{dx}$ at $P(3,4)$.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Find the equation of the tangent at $P$.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Find the equation of the normal at $P$.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Implicit differentiation",
+                statement:
+                  "$2x+2y\\frac{dy}{dx}=0$, so $\\frac{dy}{dx}=-\\frac{x}{y}$.",
+              },
+              {
+                kind: "formula",
+                name: "Normal gradient",
+                statement:
+                  "$m_{\\text{normal}}=-\\frac{1}{m_{\\text{tangent}}}$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Differentiate $x^2+y^2=25$ implicitly.",
+                working: "$2x+2y\\frac{dy}{dx}=0$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Solve and substitute $(3,4)$.",
+                working: "$\\frac{dy}{dx}=-\\frac{3}{4}$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Use point-gradient form with $m=-\\frac34$ through $(3,4)$.",
+                working: "$y-4=-\\frac34(x-3)$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Simplify.",
+                working: "$y=-\\frac34x+\\frac{25}{4}$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Normal gradient is the negative reciprocal: $\\frac43$.",
+                working: "$y-4=\\frac43(x-3)$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Simplify.",
+                working: "$y=\\frac43x$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $-\\frac34$ (b) $y=-\\frac34x+\\frac{25}{4}$ (c) $y=\\frac43x$",
+            commonErrors: [
+              "Using $\\frac{dy}{dx}=\\frac{y}{x}$ — the correct rearrangement gives $-\\frac{x}{y}$.",
+              "Giving the normal the same gradient as the tangent instead of the negative reciprocal.",
+            ],
+            examinerNote:
+              "Consistency check: the normal $y=\\frac43x$ passes through the origin — it is the line $OP$ extended, as the radius must be.",
           },
         },
       ],

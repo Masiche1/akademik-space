@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "music-u3",
   code: "3",
   title: "Composing and Arranging",
-  description: "Develop compositional skills — elements, structure, melody, harmony and rhythm — and learn to arrange and produce music effectively.",
+  description:
+    "Develop compositional skills — elements, structure, melody, harmony and rhythm — and learn to arrange and produce music effectively.",
   lessons: [lesson31, lesson32, lesson33],
 };

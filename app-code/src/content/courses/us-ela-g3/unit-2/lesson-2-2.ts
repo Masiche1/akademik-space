@@ -33,11 +33,17 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Story elements", statement: "Characters + setting + events + sequence = complete story." },
+          {
+            name: "Story elements",
+            statement:
+              "Characters + setting + events + sequence = complete story.",
+          },
         ],
         workedExample: {
-          problem: "Story: 'At the park, Sam and Mia played on the swings.' Identify elements.",
-          solution: "Characters: Sam, Mia. Setting: park. Events: played on swings.",
+          problem:
+            "Story: 'At the park, Sam and Mia played on the swings.' Identify elements.",
+          solution:
+            "Characters: Sam, Mia. Setting: park. Events: played on swings.",
         },
       },
       questions: [
@@ -47,47 +53,45 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "The 'setting' of a story is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "who is in it"
-                    },
-                    {
-                              "id": "b",
-                              "text": "where and when it happens"
-                    },
-                    {
-                              "id": "c",
-                              "text": "what happens"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the ending"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "who is in it",
+              },
+              {
+                id: "b",
+                text: "where and when it happens",
+              },
+              {
+                id: "c",
+                text: "what happens",
+              },
+              {
+                id: "d",
+                text: "the ending",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Setting = where/when."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Setting = where/when.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**where and when**",
-          "commonErrors": [
-                    "Confuses with character."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Setting = where/when.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Setting = where/when.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**where and when**",
+            commonErrors: ["Confuses with character."],
+          },
         },
         {
           id: "ela3-u2-story-elements-q2",
@@ -95,47 +99,45 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "An 'event' in a story is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a character"
-                    },
-                    {
-                              "id": "b",
-                              "text": "something that happens"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a setting"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a detail only"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a character",
+              },
+              {
+                id: "b",
+                text: "something that happens",
+              },
+              {
+                id: "c",
+                text: "a setting",
+              },
+              {
+                id: "d",
+                text: "a detail only",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Event = something that happens."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Event = something that happens.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**something that happens**",
-          "commonErrors": [
-                    "Confuses with character."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Event = something that happens.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Event = something that happens.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**something that happens**",
+            commonErrors: ["Confuses with character."],
+          },
         },
         {
           id: "ela3-u2-story-elements-q3",
@@ -143,29 +145,27 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "Read a story. Identify the characters, setting and two events.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Story elements",
-                              "statement": "Characters + setting + events."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Identifies all elements.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Characters: dog; Setting: backyard; Events: ran, fetched.'**",
-          "commonErrors": [
-                    "Missing elements.",
-                    "Cannot identify."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Story elements",
+                statement: "Characters + setting + events.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Identifies all elements.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Characters: dog; Setting: backyard; Events: ran, fetched.'**",
+            commonErrors: ["Missing elements.", "Cannot identify."],
+          },
         },
         {
           id: "ela3-u2-story-elements-q4",
@@ -173,47 +173,45 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "'Sequence' means...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "the characters"
-                    },
-                    {
-                              "id": "b",
-                              "text": "the order of events"
-                    },
-                    {
-                              "id": "c",
-                              "text": "the setting"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the title"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "the characters",
+              },
+              {
+                id: "b",
+                text: "the order of events",
+              },
+              {
+                id: "c",
+                text: "the setting",
+              },
+              {
+                id: "d",
+                text: "the title",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Sequence = order of events."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Sequence = order of events.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**order of events**",
-          "commonErrors": [
-                    "Confuses with setting."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Sequence = order of events.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Sequence = order of events.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**order of events**",
+            commonErrors: ["Confuses with setting."],
+          },
         },
         {
           id: "ela3-u2-story-elements-q5",
@@ -221,178 +219,176 @@ export const lesson22: Lesson = {
           totalMarks: 2,
           stem: "Tell a story and identify its characters, setting, and sequence of events.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Story elements",
-                              "statement": "All elements."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Tells story.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Identifies all elements.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Characters: cat; Setting: house; Events: slept, ate, played.'**",
-          "commonErrors": [
-                    "No story.",
-                    "Missing elements."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Story elements",
+                statement: "All elements.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Tells story.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Identifies all elements.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Characters: cat; Setting: house; Events: slept, ate, played.'**",
+            commonErrors: ["No story.", "Missing elements."],
+          },
         },
         {
           id: "ela3-u2-story-elements-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Character\" mean?",
+          stem: 'What does the word "Character" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Where and when."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Who is in story."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Something that happens."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What happens."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Where and when.",
+              },
+              {
+                id: "b",
+                text: "Who is in story.",
+              },
+              {
+                id: "c",
+                text: "Something that happens.",
+              },
+              {
+                id: "d",
+                text: "What happens.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Character\" means Who is in story."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Character\" means Who is in story.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Character** = Who is in story.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Character" means Who is in story.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Character" means Who is in story.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Character** = Who is in story.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela3-u2-story-elements-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Setting\" mean?",
+          stem: 'What does the word "Setting" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Something that happens."
-                    },
-                    {
-                              "id": "b",
-                              "text": "What happens."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Order of events."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Where and when."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Something that happens.",
+              },
+              {
+                id: "b",
+                text: "What happens.",
+              },
+              {
+                id: "c",
+                text: "Order of events.",
+              },
+              {
+                id: "d",
+                text: "Where and when.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Setting\" means Where and when."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Setting\" means Where and when.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Setting** = Where and when.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Setting" means Where and when.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Setting" means Where and when.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Setting** = Where and when.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela3-u2-story-elements-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Event\" mean?",
+          stem: 'What does the word "Event" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "What happens."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Something that happens."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Order of events."
-                    },
-                    {
-                              "id": "d",
-                              "text": "How it starts."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "What happens.",
+              },
+              {
+                id: "b",
+                text: "Something that happens.",
+              },
+              {
+                id: "c",
+                text: "Order of events.",
+              },
+              {
+                id: "d",
+                text: "How it starts.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Event\" means Something that happens."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Event\" means Something that happens.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Event** = Something that happens.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Event" means Something that happens.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Event" means Something that happens.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Event** = Something that happens.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

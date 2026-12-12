@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "aasl-u1",
   code: "1",
   title: "Number and Algebra",
-  description: "Work with arithmetic and geometric sequences and series, laws of exponents and logarithms, compound interest and depreciation, the binomial theorem, simple proof, and scientific notation.",
+  description:
+    "Work with arithmetic and geometric sequences and series, laws of exponents and logarithms, compound interest and depreciation, the binomial theorem, simple proof, and scientific notation.",
   lessons: [lesson11, lesson12, lesson13],
 };

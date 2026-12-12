@@ -394,7 +394,11 @@ export const lesson411: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Opportunity cost = best alternative lost.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Opportunity cost = best alternative lost.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Benefit forgone by choosing one option",
             commonErrors: ["Confusing with direct costs."],
@@ -421,7 +425,8 @@ export const lesson411: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Win-win: both sides gain — e.g. emissions trading with credits.",
+                reasoning:
+                  "Win-win: both sides gain — e.g. emissions trading with credits.",
                 marks: 1,
                 markCode: "A",
               },
@@ -448,9 +453,7 @@ export const lesson411: Lesson = {
                 statement: "Gain minus forgone benefit.",
               },
             ],
-            steps: [
-              { reasoning: "8 - 5 = $3m.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "8 - 5 = $3m.", marks: 1, markCode: "A" }],
             finalAnswer: "$3 million",
             commonErrors: ["Ignoring the forgone benefit."],
           },
@@ -472,9 +475,7 @@ export const lesson411: Lesson = {
                 statement: "Groups x impacts.",
               },
             ],
-            steps: [
-              { reasoning: "3 x 2 = 6 cells.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "3 x 2 = 6 cells.", marks: 1, markCode: "A" }],
             finalAnswer: "6",
             commonErrors: ["Counting only groups."],
           },
@@ -495,7 +496,8 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "e.g. emissions trading: polluters cut emissions, others profit from credits.",
+                reasoning:
+                  "e.g. emissions trading: polluters cut emissions, others profit from credits.",
                 marks: 1,
                 markCode: "M",
               },
@@ -531,22 +533,26 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Benefit: pressures exporters to cut emissions; prevents leakage.",
+                reasoning:
+                  "Benefit: pressures exporters to cut emissions; prevents leakage.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Cost: raises prices for consumers; hurts poor exporters.",
+                reasoning:
+                  "Cost: raises prices for consumers; hurts poor exporters.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Stakeholders: domestic firms, consumers, developing exporters, climate.",
+                reasoning:
+                  "Stakeholders: domestic firms, consumers, developing exporters, climate.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: effective if exemptions for least-developed protect equity.",
+                reasoning:
+                  "Judgement: effective if exemptions for least-developed protect equity.",
                 marks: 1,
                 markCode: "A",
               },
@@ -922,10 +928,16 @@ export const lesson411: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Identify issues first before analysing.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Identify issues first before analysing.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Identify the issues",
-            commonErrors: ["Jumping to conclusions without identifying issues."],
+            commonErrors: [
+              "Jumping to conclusions without identifying issues.",
+            ],
           },
         },
         {
@@ -944,12 +956,14 @@ export const lesson411: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Description repeats what the scenario says — no added value.",
+                reasoning:
+                  "Description repeats what the scenario says — no added value.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Analysis applies frameworks, weighs evidence, reaches judgement.",
+                reasoning:
+                  "Analysis applies frameworks, weighs evidence, reaches judgement.",
                 marks: 1,
                 markCode: "A",
               },
@@ -976,9 +990,7 @@ export const lesson411: Lesson = {
                 statement: "Addressed/total x 100.",
               },
             ],
-            steps: [
-              { reasoning: "3/4 x 100 = 75%.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "3/4 x 100 = 75%.", marks: 1, markCode: "A" }],
             finalAnswer: "75%",
             commonErrors: ["Missing one issue loses significant marks."],
           },
@@ -1028,7 +1040,8 @@ export const lesson411: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Identify the issue domains (economy, environment, health).",
+                reasoning:
+                  "Identify the issue domains (economy, environment, health).",
                 marks: 1,
                 markCode: "M",
               },
@@ -1069,12 +1082,14 @@ export const lesson411: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Stakeholders: displaced communities, farmers, energy sector, downstream users.",
+                reasoning:
+                  "Stakeholders: displaced communities, farmers, energy sector, downstream users.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Recommendation: proceed only with compensation and environmental safeguards.",
+                reasoning:
+                  "Recommendation: proceed only with compensation and environmental safeguards.",
                 marks: 1,
                 markCode: "A",
               },

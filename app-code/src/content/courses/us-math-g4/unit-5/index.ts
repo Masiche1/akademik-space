@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "m4-u5",
   code: "5",
   title: "Fractions and Decimals",
-  description: "Equivalent fractions, comparing fractions, decimals and fraction-decimal conversion.",
+  description:
+    "Equivalent fractions, comparing fractions, decimals and fraction-decimal conversion.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

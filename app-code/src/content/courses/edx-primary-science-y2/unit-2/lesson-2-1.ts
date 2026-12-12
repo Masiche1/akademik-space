@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph } from "../figures.ts";
 
 export const lesson111: Lesson = {
   id: "edps2-u2-lesson-2-1",
@@ -22,10 +23,12 @@ export const lesson111: Lesson = {
           {
             heading: "Testing materials",
             body: "We can test materials: hold to light (**transparent** = see through; **opaque** = blocks light), drip water (**waterproof** = beads up; **absorbent** = soaks in), bend them (**bendy** vs **rigid**), and try to scratch (**hard** vs **soft**).",
+            figure: acctTable(["Key point"], [["We can test materials: hold to light (transparent = see through; opaque = block…"]], { caption: "Testing materials" }),
           },
           {
             heading: "Results",
             body: "Glass: transparent, waterproof, rigid. Paper: opaque, absorbent, bends. Plastic: can be transparent, waterproof, bendy. Fabric: opaque, absorbent, soft.",
+            figure: acctTable(["Key point"], [["Glass: transparent, waterproof, rigid."],["Paper: opaque, absorbent, bends."],["Plastic: can be transparent, waterproof, bendy."],["Fabric: opaque, absorbent, soft."]], { caption: "Results" }),
           },
         ],
         keyFormulas: [
@@ -37,6 +40,7 @@ export const lesson111: Lesson = {
           problem: "How would you test if a material is waterproof?",
           solution:
             "Drip water on it — if water beads up and doesn't soak in, it's waterproof.",
+          figure: acctTable(["Key point"], [["Drip water on it — if water beads up and doesn't soak in, it's waterproof."]], { caption: "How would you test if a material is waterproof?" }),
         },
       },
       questions: [
@@ -192,10 +196,12 @@ export const lesson111: Lesson = {
           {
             heading: "Matching properties to purpose",
             body: "Raincoat: **waterproof** + flexible. Window: **transparent** + rigid. Spoon: **hard** + doesn't melt + hygienic. Teddy bear: **soft** + cuddly. Umbrella: **waterproof** + strong frame.",
+            figure: acctTable(["Key point"], [["Raincoat: waterproof + flexible."],["Window: transparent + rigid."],["Spoon: hard + doesn't melt + hygienic."],["Teddy bear: soft + cuddly."]], { caption: "Matching properties to purpose" }),
           },
           {
             heading: "Trade-offs",
             body: "No material is perfect. Glass is transparent but breaks easily. Plastic is waterproof but can tear. Metal is strong but heavy. We choose the best balance of properties.",
+            figure: acctTable(["Key point"], [["No material is perfect."],["Glass is transparent but breaks easily."],["Plastic is waterproof but can tear."],["Metal is strong but heavy."]], { caption: "Trade-offs" }),
           },
         ],
         keyFormulas: [
@@ -207,6 +213,7 @@ export const lesson111: Lesson = {
           problem: "Why is a window made of glass not plastic?",
           solution:
             "Glass is transparent and rigid — doesn't scratch easily like plastic.",
+          figure: acctTable(["Key point"], [["Glass is transparent and rigid — doesn't scratch easily like plastic."]], { caption: "Why is a window made of glass not plastic?" }),
         },
       },
       questions: [
@@ -343,6 +350,43 @@ export const lesson111: Lesson = {
             finalAnswer:
               "e.g. 'Waterproof plastic — keeps rain out; though it can tear, it's light and cheap'",
             commonErrors: ["Poor choice or no reasoning."],
+          },
+        },
+        {
+          id: "edps2-u2-us-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Material Properties — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

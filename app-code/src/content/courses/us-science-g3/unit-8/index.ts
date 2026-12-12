@@ -9,6 +9,7 @@ export const unit8: Unit = {
   id: "sci3-u8",
   code: "8",
   title: "Weather and Engineering",
-  description: "Weather patterns, severe weather, and engineering design solutions.",
+  description:
+    "Weather patterns, severe weather, and engineering design solutions.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85],
 };

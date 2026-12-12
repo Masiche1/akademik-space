@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson41: Lesson = {
   id: "cipum-u4-lesson-4-1",
@@ -46,14 +47,90 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Logarithm laws",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Log laws (base $a>0$, $a\\neq1$)",
+                  columns: ["Law", "Statement"],
+                  rows: [
+                    ["Product", "$\\log_a(xy)=\\log_a x+\\log_a y$"],
+                    ["Quotient", "$\\log_a\\frac{x}{y}=\\log_a x-\\log_a y$"],
+                    ["Power", "$\\log_a x^n=n\\log_a x$"],
+                    ["Change of base", "$\\log_a x=\\frac{\\ln x}{\\ln a}$"],
+                  ],
+                },
+              ],
+            },
             body: "Three laws: logₐ(xy) = logₐx + logₐy; logₐ(x/y) = logₐx − logₐy; logₐxⁿ = n·logₐx. Also logₐa = 1, logₐ1 = 0, a^(logₐx) = x, and logₐx = ln x / ln a (change of base). The natural exponential eˣ has derivative eˣ — making it central to calculus.",
           },
           {
             heading: "Exponential equations",
+            figure: graphFigure({
+              x: [-1, 4],
+              y: [0, 20],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [1, 2],
+                    [2, 4],
+                    [3, 8],
+                    [4, 16],
+                  ],
+                  label: "$y=2^x$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 5],
+                    [4, 5],
+                  ],
+                  label: "$y=5$",
+                  dashed: true,
+                },
+              ],
+              points: [{ at: [1.32, 5], label: "$x\\approx1.32$" }],
+              caption: "Solve $2^x=5$ by finding the intersection.",
+            }),
             body: "To solve aˣ = b: take logs — x = ln b / ln a. For equations like 3ˣ = 5·2ˣ, divide to isolate then take logs. For equations like e²ˣ − 3eˣ + 2 = 0, substitute u = eˣ to get a quadratic in u. Always check that logarithm arguments are positive.",
           },
           {
             heading: "Growth and decay models",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 16],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [2, 4],
+                    [4, 7],
+                    [6, 11],
+                    [8, 15],
+                  ],
+                  label: "$N=N_0e^{kt}$ growth",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 10],
+                    [2, 8],
+                    [4, 6],
+                    [6, 4.5],
+                    [8, 3.5],
+                  ],
+                  label: "decay",
+                },
+              ],
+              caption: "Growth $k>0$ curves up; decay $k<0$ curves down.",
+            }),
             body: "Exponential growth: N = N₀eᵏᵗ (k > 0); decay: N = N₀e⁻ᵏᵗ. Doubling time T = ln2/k; half-life T½ = ln2/k. Compound interest uses A = P(1 + r/n)ⁿᵗ or continuous A = Peʳᵗ. Population, radioactivity and finance all use these models.",
           },
         ],
@@ -73,9 +150,106 @@ export const lesson41: Lesson = {
           problem: "Solve $2^{x+1} = 5$.",
           solution:
             "$(x+1)\\ln 2 = \\ln 5 \\Rightarrow x + 1 = \\frac{\\ln 5}{\\ln 2} \\approx 2.32 \\Rightarrow x \\approx 1.32$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving $2^{x+1}=5$",
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Take $\\ln$", "$(x+1)\\ln2=\\ln5$"],
+                  ["Divide", "$x+1=\\frac{\\ln5}{\\ln2}\\approx2.32$"],
+                  ["Solve", "$x\\approx1.32$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cipum-u4-exp-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Solve $3^x = 12$, giving your answer correct to 3 significant figures.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Working",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["Take $\\ln$", "$x\\ln3=\\ln12$"],
+                  ["Divide", "$x=\\frac{\\ln12}{\\ln3}$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$x$", answer: 2.26, tolerance: 0.01 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Exponential equation",
+                statement: "$x=\\frac{\\ln b}{\\ln a}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$x=\\frac{\\ln12}{\\ln3}\\approx2.26$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $x\\approx2.26$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x\\approx2.26$",
+          },
+        },
+        {
+          id: "cipum-u4-exp-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A population grows according to $N = 500e^{0.04t}$. Find the time taken for the population to double.",
+          response: {
+            type: "numeric",
+            parts: [{ label: "$t$ (years)", answer: 17.3, tolerance: 0.1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Doubling time",
+                statement: "$T=\\frac{\\ln2}{k}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Set $1000=500e^{0.04t} \\Rightarrow e^{0.04t}=2$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$0.04t=\\ln2 \\Rightarrow t=\\frac{0.693}{0.04}\\approx17.3$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $\\approx17.3$ years.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\approx17.3$ years",
+          },
+        },
         {
           id: "cipum-u4-exp-q1",
           difficulty: "foundation",
@@ -267,7 +441,8 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$x = \\frac{\\ln 64}{\\ln 4} = \\frac{\\ln(4^3)}{\\ln 4} = 3$.",
+                reasoning:
+                  "$x = \\frac{\\ln 64}{\\ln 4} = \\frac{\\ln(4^3)}{\\ln 4} = 3$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -397,7 +572,8 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$x^2 - 1 = 8 \\Rightarrow x^2 = 9 \\Rightarrow x = \\pm 3$.",
+                reasoning:
+                  "$x^2 - 1 = 8 \\Rightarrow x^2 = 9 \\Rightarrow x = \\pm 3$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -458,7 +634,8 @@ export const lesson41: Lesson = {
               {
                 kind: "technique",
                 name: "Change of base",
-                statement: "$\\log_4 x = \\frac{\\log_2 x}{\\log_2 4} = \\frac{1}{2}\\log_2 x$.",
+                statement:
+                  "$\\log_4 x = \\frac{\\log_2 x}{\\log_2 4} = \\frac{1}{2}\\log_2 x$.",
               },
             ],
             steps: [
@@ -502,7 +679,8 @@ export const lesson41: Lesson = {
               {
                 kind: "technique",
                 name: "Half-life",
-                statement: "Half-life $= \\frac{\\ln 2}{|k|}$ for $N = N_0e^{kt}$.",
+                statement:
+                  "Half-life $= \\frac{\\ln 2}{|k|}$ for $N = N_0e^{kt}$.",
               },
             ],
             steps: [
@@ -527,12 +705,14 @@ export const lesson41: Lesson = {
               {
                 kind: "technique",
                 name: "Exponential model",
-                statement: "Set $P$ equal to the target value and solve for $t$.",
+                statement:
+                  "Set $P$ equal to the target value and solve for $t$.",
               },
             ],
             steps: [
               {
-                reasoning: "$3000 = 2000e^{0.02t} \\Rightarrow e^{0.02t} = 1.5$.",
+                reasoning:
+                  "$3000 = 2000e^{0.02t} \\Rightarrow e^{0.02t} = 1.5$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -547,7 +727,8 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$t \\approx \\frac{0.4055}{0.02} \\approx 20.3$ years.",
+                reasoning:
+                  "$t \\approx \\frac{0.4055}{0.02} \\approx 20.3$ years.",
                 marks: 1,
                 markCode: "A",
               },
@@ -580,7 +761,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$e^{\\ln 4} = 4$ — exponential and natural log are inverses.",
+                reasoning:
+                  "$e^{\\ln 4} = 4$ — exponential and natural log are inverses.",
                 marks: 1,
                 markCode: "A",
               },

@@ -259,6 +259,110 @@ export const exam25: Lesson = {
             finalAnswer: "3",
           },
         },
+        {
+          id: "edpm2-u2-x5-q8",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The picture shows an array of counters: 2 rows with 3 counters in each row. Which multiplication does it show, and how many counters are there?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 5], y: [-1, 3] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0.15, 2.15],
+                  [0.85, 2.15],
+                  [0.85, 2.85],
+                  [0.15, 2.85],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [1.15, 2.15],
+                  [1.85, 2.15],
+                  [1.85, 2.85],
+                  [1.15, 2.85],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [2.15, 2.15],
+                  [2.85, 2.15],
+                  [2.85, 2.85],
+                  [2.15, 2.85],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [0.15, 1.15],
+                  [0.85, 1.15],
+                  [0.85, 1.85],
+                  [0.15, 1.85],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [1.15, 1.15],
+                  [1.85, 1.15],
+                  [1.85, 1.85],
+                  [1.15, 1.85],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [2.15, 1.15],
+                  [2.85, 1.15],
+                  [2.85, 1.85],
+                  [2.15, 1.85],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "label",
+                at: [1.5, -0.5],
+                text: "2 rows of 3",
+                anchor: "middle",
+              },
+            ],
+          },
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Arrays",
+                statement: "2 rows of 3 → 2 × 3 = 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the rows and columns: 2 rows, 3 in each.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "2 × 3 = 6 counters.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "2 × 3 = 6",
+            commonErrors: ["Counting 5 counters — missing one square."],
+          },
+        },
       ],
     },
   ],

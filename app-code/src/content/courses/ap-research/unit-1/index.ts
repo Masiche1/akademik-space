@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apr-u1",
   code: "1",
   title: "Research Design and Methodology",
-  description: "Formulating research questions, selecting methods, and designing rigorous studies.",
+  description:
+    "Formulating research questions, selecting methods, and designing rigorous studies.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -231,15 +231,30 @@ export const lesson543: Lesson = {
               { id: "a", text: "Already answered by opinion" },
               { id: "b", text: "Completely unrelated to place" },
               { id: "c", text: "Impossible to measure" },
-              { id: "d", text: "Specific, spatial and capable of being investigated" },
+              {
+                id: "d",
+                text: "Specific, spatial and capable of being investigated",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Enquiry questions", statement: "Good questions are focused, spatial and investigable." },
+              {
+                kind: "skill",
+                name: "Enquiry questions",
+                statement:
+                  "Good questions are focused, spatial and investigable.",
+              },
             ],
-            steps: [{ reasoning: "A clear geographical question can be tested with data.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "A clear geographical question can be tested with data.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Specific, spatial and investigable.",
           },
         },
@@ -251,14 +266,32 @@ export const lesson543: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "method", name: "Enquiry process", statement: "Question, hypothesis, data collection, analysis, conclusion and evaluation." },
+              {
+                kind: "method",
+                name: "Enquiry process",
+                statement:
+                  "Question, hypothesis, data collection, analysis, conclusion and evaluation.",
+              },
             ],
             steps: [
-              { reasoning: "Define the question and testable hypothesis.", marks: 1, markCode: "M" },
-              { reasoning: "Collect and analyse appropriate data.", marks: 1, markCode: "M" },
-              { reasoning: "Draw conclusions and evaluate reliability.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Define the question and testable hypothesis.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Collect and analyse appropriate data.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Draw conclusions and evaluate reliability.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Question → hypothesis → data → analysis → conclusion → evaluation.",
+            finalAnswer:
+              "Question → hypothesis → data → analysis → conclusion → evaluation.",
             commonErrors: ["Skipping hypothesis or evaluation."],
           },
         },
@@ -272,16 +305,30 @@ export const lesson543: Lesson = {
             choices: [
               { id: "a", text: "A random opinion" },
               { id: "b", text: "A type of map symbol" },
-              { id: "c", text: "A testable prediction about a geographical relationship" },
+              {
+                id: "c",
+                text: "A testable prediction about a geographical relationship",
+              },
               { id: "d", text: "The final conclusion" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hypothesis", statement: "A testable prediction." },
+              {
+                kind: "definition",
+                name: "Hypothesis",
+                statement: "A testable prediction.",
+              },
             ],
-            steps: [{ reasoning: "A hypothesis states an expected relationship that data can test.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "A hypothesis states an expected relationship that data can test.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "A testable prediction.",
           },
         },
@@ -293,14 +340,34 @@ export const lesson543: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Primary data", statement: "Field-collected data can directly answer a local geographical question." },
+              {
+                kind: "skill",
+                name: "Primary data",
+                statement:
+                  "Field-collected data can directly answer a local geographical question.",
+              },
             ],
             steps: [
-              { reasoning: "Primary data are collected specifically for the enquiry.", marks: 1, markCode: "M" },
-              { reasoning: "They can be tailored to the exact variables and location.", marks: 1, markCode: "M" },
-              { reasoning: "They may be costly or time-consuming to collect.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Primary data are collected specifically for the enquiry.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They can be tailored to the exact variables and location.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "They may be costly or time-consuming to collect.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Primary data are specific and relevant but may be costly to collect.",
+            finalAnswer:
+              "Primary data are specific and relevant but may be costly to collect.",
             commonErrors: ["Confusing primary with secondary data."],
           },
         },
@@ -321,9 +388,21 @@ export const lesson543: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Secondary data", statement: "Data collected by someone else for another purpose." },
+              {
+                kind: "definition",
+                name: "Secondary data",
+                statement:
+                  "Data collected by someone else for another purpose.",
+              },
             ],
-            steps: [{ reasoning: "Census statistics already exist and were not collected for this enquiry.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Census statistics already exist and were not collected for this enquiry.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Census statistics.",
           },
         },
@@ -341,11 +420,26 @@ export const lesson543: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sampling", statement: "Sample percentage = sample / population x 100; unsampled = population - sample." },
+              {
+                kind: "skill",
+                name: "Sampling",
+                statement:
+                  "Sample percentage = sample / population x 100; unsampled = population - sample.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "250 / 5000 x 100 = 5%.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "5000 - 250 = 4750 households.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "250 / 5000 x 100 = 5%.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "5000 - 250 = 4750 households.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 5%; b) 4750",
             commonErrors: ["Using sample size as population."],
@@ -359,16 +453,47 @@ export const lesson543: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "method", name: "Field enquiry", statement: "Plan variables, sampling, data collection, analysis and evaluation." },
+              {
+                kind: "method",
+                name: "Field enquiry",
+                statement:
+                  "Plan variables, sampling, data collection, analysis and evaluation.",
+              },
             ],
             steps: [
-              { reasoning: "Hypothesis: tree cover decreases with distance or shows another pattern.", marks: 1, markCode: "M" },
-              { reasoning: "Sample transects or quadrats at measured distances from the centre.", marks: 1, markCode: "M" },
-              { reasoning: "Record tree cover using a consistent method such as percentage canopy cover.", marks: 1, markCode: "M" },
-              { reasoning: "Plot tree cover against distance and calculate correlation.", marks: 1, markCode: "A" },
-              { reasoning: "Evaluate sampling, timing and possible confounding factors.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Hypothesis: tree cover decreases with distance or shows another pattern.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sample transects or quadrats at measured distances from the centre.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Record tree cover using a consistent method such as percentage canopy cover.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Plot tree cover against distance and calculate correlation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Evaluate sampling, timing and possible confounding factors.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "A valid plan includes hypothesis, transect sampling, consistent measurement, graphing and evaluation.",
+            finalAnswer:
+              "A valid plan includes hypothesis, transect sampling, consistent measurement, graphing and evaluation.",
             commonErrors: ["No operational variables or evaluation."],
           },
         },
@@ -382,16 +507,30 @@ export const lesson543: Lesson = {
             choices: [
               { id: "a", text: "Requires no context" },
               { id: "b", text: "Replaces all statistical analysis" },
-              { id: "c", text: "Provides detailed evidence from a real example" },
+              {
+                id: "c",
+                text: "Provides detailed evidence from a real example",
+              },
               { id: "d", text: "Proves every generalisation" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Case study", statement: "Detailed examination of a real example." },
+              {
+                kind: "definition",
+                name: "Case study",
+                statement: "Detailed examination of a real example.",
+              },
             ],
-            steps: [{ reasoning: "Case studies give depth and context to geographical processes.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Case studies give depth and context to geographical processes.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "It provides detailed real-world evidence.",
           },
         },
@@ -406,10 +545,20 @@ export const lesson543: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Map scale", statement: "Ground distance = map distance x scale denominator." },
+              {
+                kind: "skill",
+                name: "Map scale",
+                statement:
+                  "Ground distance = map distance x scale denominator.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "4 cm = 0.04 m; 0.04 x 50000 = 2000 m.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "4 cm = 0.04 m; 0.04 x 50000 = 2000 m.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "2000 m",
             commonErrors: ["Leaving answer in centimetres."],
@@ -432,9 +581,20 @@ export const lesson543: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "PEEL", statement: "Point, Evidence, Explanation, Link." },
+              {
+                kind: "technique",
+                name: "PEEL",
+                statement: "Point, Evidence, Explanation, Link.",
+              },
             ],
-            steps: [{ reasoning: "The link relates the explanation to the argument or question.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "The link relates the explanation to the argument or question.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Connect to the question.",
           },
         },
@@ -452,11 +612,25 @@ export const lesson543: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Field statistics", statement: "Range = maximum - minimum; mean = sum / number." },
+              {
+                kind: "skill",
+                name: "Field statistics",
+                statement: "Range = maximum - minimum; mean = sum / number.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "95 - 20 = 75 pedestrians.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "(20+35+50+65+80+95) / 6 = 345 / 6 = 57.5.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "95 - 20 = 75 pedestrians.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "(20+35+50+65+80+95) / 6 = 345 / 6 = 57.5.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 75; b) 57.5",
             commonErrors: ["Forgetting to divide by number of sites."],
@@ -470,14 +644,33 @@ export const lesson543: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluation", statement: "Evaluation judges reliability, validity and limitations of findings." },
+              {
+                kind: "skill",
+                name: "Evaluation",
+                statement:
+                  "Evaluation judges reliability, validity and limitations of findings.",
+              },
             ],
             steps: [
-              { reasoning: "It identifies weaknesses in sampling or measurement.", marks: 1, markCode: "M" },
-              { reasoning: "It considers whether data support the conclusion.", marks: 1, markCode: "M" },
-              { reasoning: "It suggests improvements for future enquiries.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "It identifies weaknesses in sampling or measurement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It considers whether data support the conclusion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It suggests improvements for future enquiries.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evaluation checks reliability and limitations, strengthening confidence in conclusions.",
+            finalAnswer:
+              "Evaluation checks reliability and limitations, strengthening confidence in conclusions.",
             commonErrors: ["Evaluation as mere repetition."],
           },
         },

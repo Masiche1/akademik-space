@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Fractions, Decimals and Percentages",
   description:
     "Adding and subtracting fractions with related denominators, mixed numbers and improper fractions, multiplying fractions by integers, fractions of amounts, decimal operations, and percentages.",
-  lessons: [lesson81, lesson82, lesson83, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson81,
+    lesson82,
+    lesson83,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

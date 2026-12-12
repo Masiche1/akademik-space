@@ -28,6 +28,23 @@ export const lesson82: Lesson = {
           {
             heading: "Mean, median, mode",
             body: "**Mean**: add all values, divide by count. 4,7,9 → (4+7+9)/3 = 20/3 ≈ 6.7. **Median**: order values, find middle (for even count, average two middle). **Mode**: most frequent value — can be more than one or none.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Data set",
+                  columns: ["Value", "Frequency"],
+                  rows: [
+                    ["3", "1"],
+                    ["7", "2"],
+                    ["9", "1"],
+                    ["12", "1"],
+                  ],
+                },
+              ],
+              caption:
+                "Ordered data: 3, 7, 7, 9, 12. Mean = 38 ÷ 5 = 7.6; median = 7; mode = 7; range = 9.",
+            },
           },
           {
             heading: "Range",
@@ -42,6 +59,23 @@ export const lesson82: Lesson = {
         workedExample: {
           problem: "Find mean, median, mode and range of 3, 7, 7, 9, 12.",
           solution: "Mean = 38/5 = 7.6; median = 7; mode = 7; range = 9.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Data set",
+                columns: ["Value", "Frequency"],
+                rows: [
+                  ["3", "1"],
+                  ["7", "2"],
+                  ["9", "1"],
+                  ["12", "1"],
+                ],
+              },
+            ],
+            caption:
+              "Five values in total — the median is the 3rd ordered value.",
+          },
         },
       },
       questions: [
@@ -209,6 +243,60 @@ export const lesson82: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm6-u3-st-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows how many goals 5 players scored. What is the median number of goals scored?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Goals scored",
+                columns: ["Player", "Goals"],
+                rows: [
+                  ["Amara", "4"],
+                  ["Ben", "7"],
+                  ["Chen", "7"],
+                  ["Dev", "9"],
+                  ["Eli", "12"],
+                ],
+              },
+            ],
+            caption: "Order the values before finding the median.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Median", answer: 7, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Median",
+                statement: "Ordered: 4, 7, 7, 9, 12; middle value = 7.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the goals from the table and order them: 4, 7, 7, 9, 12.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "With 5 values, the median is the 3rd value: 7.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 7 goals.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "7",
+            commonErrors: [
+              "Picking the middle row (Chen) without checking the ordered values — here they coincide, but the method must be ordering.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -224,6 +312,21 @@ export const lesson82: Lesson = {
           {
             heading: "Comparing data sets",
             body: "Compare means for typical value, ranges for spread. 'Team A mean 45, range 10; Team B mean 45, range 30' — same average but B is less consistent. Look at both centre and spread.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Two teams, same mean",
+                  columns: ["Team", "Mean score", "Range"],
+                  rows: [
+                    ["A", "45", "10"],
+                    ["B", "45", "30"],
+                  ],
+                },
+              ],
+              caption:
+                "Same centre, different spread — the smaller range means more consistent scores.",
+            },
           },
         ],
         keyFormulas: [
@@ -235,6 +338,24 @@ export const lesson82: Lesson = {
           problem:
             "Salaries: £20k, £22k, £25k, £28k, £200k. Which average best represents typical salary?",
           solution: "Median — the £200k outlier inflates the mean.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Salaries (£ thousands)",
+                columns: ["Employee", "Salary (£k)"],
+                rows: [
+                  ["A", "20"],
+                  ["B", "22"],
+                  ["C", "25"],
+                  ["D", "28"],
+                  ["E", "200"],
+                ],
+              },
+            ],
+            caption:
+              "The £200k outlier pulls the mean far above the typical salary.",
+          },
         },
       },
       questions: [
@@ -423,6 +544,67 @@ export const lesson82: Lesson = {
             finalAnswer: "£330k; £200k; median (outlier effect)",
             commonErrors: [
               "For part (c): saying mean because 'it's the average' — outliers distort it.",
+            ],
+          },
+        },
+        {
+          id: "edpm6-u3-int-q5",
+          difficulty: "challenge",
+          totalMarks: 2,
+          stem: "The table shows the salaries of five employees. Which average best represents the typical salary?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Salaries (£ thousands)",
+                columns: ["Employee", "Salary (£k)"],
+                rows: [
+                  ["A", "24"],
+                  ["B", "26"],
+                  ["C", "28"],
+                  ["D", "30"],
+                  ["E", "95"],
+                ],
+              },
+            ],
+            caption: "Look for the outlier before choosing an average.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Mean" },
+              { id: "b", text: "Median" },
+              { id: "c", text: "Mode" },
+              { id: "d", text: "Range" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Choosing averages",
+                statement:
+                  "The £95k salary is an outlier; the median (£28k) is unaffected by it.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "£95k is far above the other salaries, so the mean would be inflated.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Answer: the median best represents the typical salary.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Median",
+            commonErrors: [
+              "Choosing the mean without noticing the outlier in the table.",
             ],
           },
         },

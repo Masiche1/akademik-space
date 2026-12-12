@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Advanced Scientific Enquiry",
   description:
     "Year 6 science skills: complex variable control, designing robust investigations, statistical analysis, critical evaluation, and applying enquiry skills to real-world problems — preparing for secondary school science.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

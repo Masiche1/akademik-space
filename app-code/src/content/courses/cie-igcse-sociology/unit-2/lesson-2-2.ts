@@ -524,9 +524,7 @@ export const lesson22: Lesson = {
             ],
             finalAnswer:
               "Civil religion is shared secular ritual and belief binding a nation — e.g. national ceremonies and symbols.",
-            commonErrors: [
-              "Confusing civil religion with organised religion.",
-            ],
+            commonErrors: ["Confusing civil religion with organised religion."],
           },
         },
         {
@@ -621,7 +619,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Governments ban religious practice" },
-              { id: "b", text: "People hold religious beliefs but do not attend religious organisations" },
+              {
+                id: "b",
+                text: "People hold religious beliefs but do not attend religious organisations",
+              },
               { id: "c", text: "People leave all religions entirely" },
               { id: "d", text: "People join many churches at once" },
             ],
@@ -646,9 +647,7 @@ export const lesson22: Lesson = {
             ],
             finalAnswer:
               "(a) People hold religious beliefs but do not attend religious organisations.",
-            commonErrors: [
-              "Confusing it with complete loss of belief.",
-            ],
+            commonErrors: ["Confusing it with complete loss of belief."],
           },
         },
         {

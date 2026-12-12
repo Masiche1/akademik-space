@@ -227,6 +227,64 @@ export const exam15: Lesson = {
             finalAnswer: "**(a)** It can calculate and sort automatically",
           },
         },
+        {
+          id: "edpm6-u1-x5-q7",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the values of four expressions. One answer is wrong. Which expression has the incorrect answer?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Expressions",
+                columns: ["Expression", "Value"],
+                rows: [
+                  ["$6 + 3 \\times 4$", "18"],
+                  ["$20 - 2 \\times 5$", "10"],
+                  ["$8 + 12 \\div 3$", "12"],
+                  ["$5 \\times (7 - 3)$", "15"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$6 + 3 \\times 4$" },
+              { id: "b", text: "$20 - 2 \\times 5$" },
+              { id: "c", text: "$8 + 12 \\div 3$" },
+              { id: "d", text: "$5 \\times (7 - 3)$" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "BIDMAS",
+                statement:
+                  "Brackets first, then multiplication/division, then addition/subtraction.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "6 + 12 = 18 ✓; 20 − 10 = 10 ✓; 8 + 4 = 12 ✓.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "5 × (7 − 3) = 5 × 4 = 20, not 15 — this answer is wrong.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** $5 \\times (7 - 3)$",
+            commonErrors: [
+              "Computing 7 − 3 = 4 then 5 × 4 = 20 but not noticing the table says 15.",
+            ],
+          },
+        },
       ],
     },
   ],

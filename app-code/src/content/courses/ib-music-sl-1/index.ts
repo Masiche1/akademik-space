@@ -12,5 +12,5 @@ export const ibMusicSl1: Course = {
   description:
     "Music fundamentals and performance practice, contextual studies of Western traditions from Baroque to popular music, and composing and arranging skills for the DP music course.",
   units: [unit1, unit2, unit3],
-  ib: {"subject":"music","level":"sl","year":1},
+  ib: { subject: "music", level: "sl", year: 1 },
 };

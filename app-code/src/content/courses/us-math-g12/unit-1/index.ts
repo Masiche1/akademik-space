@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "m12-u1",
   code: "1",
   title: "Advanced Function Analysis",
-  description: "Transform parent functions, find inverses and compositions, and analyze piecewise and absolute value functions.",
+  description:
+    "Transform parent functions, find inverses and compositions, and analyze piecewise and absolute value functions.",
   lessons: [lesson11, lesson12, lesson13],
 };

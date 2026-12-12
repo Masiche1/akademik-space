@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, journal } from "../figures.ts";
 
 export const lesson35: Lesson = {
   id: "cieiacct-u3-lesson-3-5",
@@ -56,10 +57,58 @@ export const lesson35: Lesson = {
           {
             heading: "Share capital",
             body: "Companies raise capital by issuing **shares**. **Ordinary shares** carry voting rights and share in residual profit. **Preference shares** pay a fixed dividend first and usually have no voting rights. Share capital appears as a non-current liability (or equity) on the balance sheet — it is NOT an expense.",
+            figure: compareTables(
+              {
+                title: "Ordinary shares",
+                columns: ["Feature", "Treatment"],
+                rows: [
+                  ["Voting rights", "Yes — vote at AGMs"],
+                  ["Dividend", "Variable — from profit after preference"],
+                  ["On winding up", "Last — residual claim"],
+                ],
+              },
+              {
+                title: "Preference shares",
+                columns: ["Feature", "Treatment"],
+                rows: [
+                  ["Voting rights", "Usually none"],
+                  ["Dividend", "Fixed % first, before ordinary"],
+                  ["On winding up", "Before ordinary, after creditors"],
+                ],
+              },
+              {
+                caption:
+                  "Ordinary = ownership with risk; preference = fixed return with priority.",
+              },
+            ),
           },
           {
             heading: "Dividends and debentures",
             body: "**Dividends** are distributions of profit to shareholders — an appropriation, NOT an expense (deducted from profit after tax). **Debentures** are loans — the company pays fixed interest (an expense) and must repay the loan. Interest on debentures IS an expense; dividends are NOT.",
+            figure: compareTables(
+              {
+                title: "Dividend — profit distribution",
+                columns: ["Aspect", "Treatment"],
+                rows: [
+                  ["Paid to", "Shareholders (owners)"],
+                  ["In P&L?", "No — appropriation of profit"],
+                  ["Guaranteed?", "No — only if profit allows"],
+                ],
+              },
+              {
+                title: "Debenture — loan",
+                columns: ["Aspect", "Treatment"],
+                rows: [
+                  ["Paid to", "Lenders (not owners)"],
+                  ["In P&L?", "Yes — interest is an expense"],
+                  ["Repayment", "Fixed date — must be repaid"],
+                ],
+              },
+              {
+                caption:
+                  "The classic exam trap: dividend = appropriation, debenture interest = expense.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -601,7 +650,7 @@ export const lesson35: Lesson = {
               { id: "b", text: "Are a form of loan to the company" },
               {
                 id: "c",
-                text: "Receive a fixed dividend before ordinary shareholders and usually have no voting rights"
+                text: "Receive a fixed dividend before ordinary shareholders and usually have no voting rights",
               },
               { id: "d", text: "Are repaid before all other creditors" },
             ],
@@ -641,7 +690,8 @@ export const lesson35: Lesson = {
               {
                 kind: "formula",
                 name: "Dividend",
-                statement: "Total dividend = dividend per share × number of shares.",
+                statement:
+                  "Total dividend = dividend per share × number of shares.",
               },
             ],
             steps: [
@@ -815,6 +865,28 @@ export const lesson35: Lesson = {
           {
             heading: "Accounting treatment",
             body: "When declared: Dr dividends (appropriation), Cr dividends payable (liability). When paid: Dr dividends payable, Cr bank. Dividends are NOT expenses — they reduce retained profit/reserves.",
+            figure: compareTables(
+              {
+                title: "Declared",
+                columns: ["Account", "Entry"],
+                rows: [
+                  ["Dividends (appropriation)", "Debit"],
+                  ["Dividends payable", "Credit — liability"],
+                ],
+              },
+              {
+                title: "Paid",
+                columns: ["Account", "Entry"],
+                rows: [
+                  ["Dividends payable", "Debit — clears liability"],
+                  ["Bank", "Credit"],
+                ],
+              },
+              {
+                caption:
+                  "Two-step: declare creates the liability, payment clears it.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -1176,7 +1248,8 @@ export const lesson35: Lesson = {
               },
               {
                 part: "a",
-                reasoning: "Remaining for ordinary = 40,000 − 1,800 = \\$38,200.",
+                reasoning:
+                  "Remaining for ordinary = 40,000 − 1,800 = \\$38,200.",
                 working: "40000 - 1800 = 38200",
                 marks: 1,
                 markCode: "M",
@@ -1307,7 +1380,7 @@ export const lesson35: Lesson = {
               { id: "a", text: "Debit bank, credit dividends" },
               {
                 id: "b",
-                text: "Debit dividends, credit dividends payable"
+                text: "Debit dividends, credit dividends payable",
               },
               { id: "c", text: "Debit retained profit, credit bank" },
               { id: "d", text: "Debit dividends payable, credit dividends" },
@@ -1339,6 +1412,15 @@ export const lesson35: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A company has 120,000 ordinary shares of \\$1 each and declares a 12% dividend. Calculate the dividend per share and the total dividend.",
+          figure: acctTable(
+            ["Step", "Calculation", "Result"],
+            [
+              ["Dividend % × nominal value", "12% × $1", "$0.12 per share"],
+              ["Shares in issue", "120 000", ""],
+              ["Total dividend", "120 000 × $0.12", "?"],
+            ],
+            { title: "Dividend calculation", strongRows: [2] },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1357,15 +1439,13 @@ export const lesson35: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "DPS = 12% × \\$1 = \\$0.12.",
+                reasoning: "DPS = 12% × \\$1 = \\$0.12.",
                 working: "0.12 × 1 = 0.12",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Total = 120,000 × 0.12 = \\$14,400.",
+                reasoning: "Total = 120,000 × 0.12 = \\$14,400.",
                 working: "120000 × 0.12 = 14400",
                 marks: 1,
                 markCode: "A",
@@ -1549,6 +1629,18 @@ export const lesson35: Lesson = {
           {
             heading: "Issue of shares",
             body: "When shares are issued for cash: Dr bank, Cr share capital (nominal value). If issued at a premium (above nominal), the excess is credited to a **share premium** account. Shares can also be issued for non-cash consideration (e.g. assets) or as bonus shares from reserves.",
+            figure: journal(
+              [
+                ["—", "Bank", "32 000", ""],
+                ["—", "Share capital (40 000 × \\$0.50)", "", "20 000"],
+                ["—", "Share premium", "", "12 000"],
+              ],
+              {
+                title: "Issue at premium",
+                caption:
+                  "Proceeds split: nominal to share capital, excess to premium.",
+              },
+            ),
           },
           {
             heading: "Dividend entries",
@@ -1749,7 +1841,8 @@ export const lesson35: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Dr retained profit \\$5,000, Cr share capital \\$5,000.",
+            finalAnswer:
+              "Dr retained profit \\$5,000, Cr share capital \\$5,000.",
           },
         },
         {
@@ -1815,7 +1908,8 @@ export const lesson35: Lesson = {
             steps: [
               { reasoning: "Dr bank \\$15,000.", marks: 1, markCode: "M" },
               {
-                reasoning: "Cr share capital \\$12,000; Cr share premium \\$3,000.",
+                reasoning:
+                  "Cr share capital \\$12,000; Cr share premium \\$3,000.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2035,11 +2129,14 @@ export const lesson35: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Debit bank (total), credit share capital (nominal), credit share premium (excess)"
+                text: "Debit bank (total), credit share capital (nominal), credit share premium (excess)",
               },
               { id: "b", text: "Debit bank, credit retained profit" },
               { id: "c", text: "Debit share capital, credit bank" },
-              { id: "d", text: "Debit bank (nominal only), credit share capital (total)" },
+              {
+                id: "d",
+                text: "Debit bank (nominal only), credit share capital (total)",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -2060,7 +2157,8 @@ export const lesson35: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(a) Dr bank total; Cr share capital nominal + share premium excess.",
+            finalAnswer:
+              "(a) Dr bank total; Cr share capital nominal + share premium excess.",
           },
         },
         {
@@ -2153,7 +2251,7 @@ export const lesson35: Lesson = {
               { id: "b", text: "Debit dividends, credit bank" },
               {
                 id: "c",
-                text: "Debit dividends payable, credit bank"
+                text: "Debit dividends payable, credit bank",
               },
               { id: "d", text: "Debit bank, credit dividends payable" },
             ],
@@ -2257,7 +2355,8 @@ export const lesson35: Lesson = {
                 part: "a",
                 reasoning:
                   "Proceeds = 40,000 × 0.80 = \\$32,000; nominal = \\$20,000; premium = \\$12,000. Dr bank \\$32,000; Cr share capital \\$20,000; Cr share premium \\$12,000.",
-                working: "40000 × 0.80 = 32000; 40000 × 0.50 = 20000; 32000 - 20000 = 12000",
+                working:
+                  "40000 × 0.80 = 32000; 40000 × 0.50 = 20000; 32000 - 20000 = 12000",
                 marks: 2,
                 markCode: "M",
               },
@@ -2285,6 +2384,30 @@ export const lesson35: Lesson = {
           {
             heading: "What a debenture is",
             body: "A **debenture** is a long-term loan to the company — the company borrows money and pays fixed interest. Unlike shares, debentures do NOT carry ownership or voting rights. The debenture holder is a CREDITOR, not an owner.",
+            figure: compareTables(
+              {
+                title: "Shareholder — owner",
+                columns: ["Aspect", "Treatment"],
+                rows: [
+                  ["Status", "Owner of the company"],
+                  ["Return", "Dividend — variable, not guaranteed"],
+                  ["Repayment", "Never repaid while company trades"],
+                ],
+              },
+              {
+                title: "Debenture holder — creditor",
+                columns: ["Aspect", "Treatment"],
+                rows: [
+                  ["Status", "Lender to the company"],
+                  ["Return", "Interest — fixed, must be paid"],
+                  ["Repayment", "Repaid on the fixed date"],
+                ],
+              },
+              {
+                caption:
+                  "Owner vs lender — the most-tested distinction in company accounts.",
+              },
+            ),
           },
           {
             heading: "Accounting treatment",
@@ -2786,7 +2909,7 @@ export const lesson35: Lesson = {
               { id: "a", text: "A distribution of profit to shareholders" },
               {
                 id: "b",
-                text: "A long-term loan to the company that pays fixed interest"
+                text: "A long-term loan to the company that pays fixed interest",
               },
               { id: "c", text: "A share carrying voting rights" },
               { id: "d", text: "Part of the company's share capital" },
@@ -2798,8 +2921,7 @@ export const lesson35: Lesson = {
               {
                 kind: "definition",
                 name: "Debenture",
-                statement:
-                  "A loan — the holder is a creditor, not an owner.",
+                statement: "A loan — the holder is a creditor, not an owner.",
               },
             ],
             steps: [
@@ -2967,8 +3089,7 @@ export const lesson35: Lesson = {
           parts: [
             {
               label: "a",
-              prompt:
-                "State three differences between shares and debentures.",
+              prompt: "State three differences between shares and debentures.",
               marks: 3,
             },
             {
@@ -3126,7 +3247,8 @@ export const lesson35: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Dr dividends \\$9,600, Cr dividends payable \\$9,600.",
+                reasoning:
+                  "Dr dividends \\$9,600, Cr dividends payable \\$9,600.",
                 marks: 2,
                 markCode: "M",
               },
@@ -3527,8 +3649,7 @@ export const lesson35: Lesson = {
               },
               {
                 part: "b",
-                reasoning:
-                  "Dividends = 100,000 × 0.30 = \\$30,000.",
+                reasoning: "Dividends = 100,000 × 0.30 = \\$30,000.",
                 working: "100000 × 0.30 = 30000",
                 marks: 2,
                 markCode: "M",
@@ -3564,8 +3685,7 @@ export const lesson35: Lesson = {
             },
             {
               label: "c",
-              prompt:
-                "Calculate the ordinary dividend and retained profit.",
+              prompt: "Calculate the ordinary dividend and retained profit.",
               marks: 2,
             },
           ],
@@ -3583,8 +3703,7 @@ export const lesson35: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning:
-                  "Tax = 20% × 120,000 = \\$24,000; PAT = \\$96,000.",
+                reasoning: "Tax = 20% × 120,000 = \\$24,000; PAT = \\$96,000.",
                 working: "120000 × 0.20 = 24000; 120000 - 24000 = 96000",
                 marks: 2,
                 markCode: "M",
@@ -3632,8 +3751,7 @@ export const lesson35: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "DPS = 12% × \\$1 = \\$0.12.",
+                reasoning: "DPS = 12% × \\$1 = \\$0.12.",
                 working: "0.12 × 1 = 0.12",
                 marks: 1,
                 markCode: "M",
@@ -3933,8 +4051,7 @@ export const lesson35: Lesson = {
               },
               {
                 part: "b",
-                reasoning:
-                  "Dividends = 100,000 × 0.25 = \\$25,000.",
+                reasoning: "Dividends = 100,000 × 0.25 = \\$25,000.",
                 working: "100000 × 0.25 = 25000",
                 marks: 2,
                 markCode: "M",
@@ -3956,6 +4073,98 @@ export const lesson35: Lesson = {
             ],
             finalAnswer:
               "PAT \\$150,000; dividends \\$25,000; retained \\$125,000; debenture interest = expense.",
+          },
+        },
+        {
+          id: "cieiacct-u3-co-exam-q17",
+          difficulty: "core",
+          totalMarks: 6,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Calculate the dividend per share and total dividend for the ordinary shares.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "State the journal entries to record the declaration and payment of the dividend.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why the dividend does NOT appear as an expense in the income statement.",
+              marks: 2,
+            },
+          ],
+          stem: "A company has 200,000 ordinary shares of \\$1 nominal value and 50,000 8% preference shares of \\$1 nominal value. It declares an interim dividend of 15% on preference shares and a final dividend of 10% on ordinary shares.",
+          figure: compareTables(
+            {
+              title: "Preference dividend — fixed first",
+              columns: ["Step", "Calculation"],
+              rows: [
+                [
+                  "8%? No — declared 15% × $1 nominal",
+                  "15% × $1 = $0.15 per share",
+                ],
+                ["Shares", "50 000"],
+                ["Total preference dividend", "?"],
+              ],
+              strongRows: [2],
+            },
+            {
+              title: "Ordinary dividend",
+              columns: ["Step", "Calculation"],
+              rows: [
+                ["10% × $1 nominal", "$0.10 per share"],
+                ["Shares", "200 000"],
+                ["Total ordinary dividend", "?"],
+              ],
+              strongRows: [2],
+            },
+            {
+              caption:
+                "Preference shares take their fixed dividend before ordinary shares share the rest.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Dividends",
+                statement:
+                  "DPS = dividend% × nominal value; total = DPS × shares; dividends are appropriations, not expenses.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Ordinary DPS = 10% × \\$1 = \\$0.10; total = 200,000 × 0.10 = \\$20,000.",
+                working: "200000 × 0.10 = 20000",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Declare: Dr dividends \\$20,000 / Cr dividends payable \\$20,000. Pay: Dr dividends payable \\$20,000 / Cr bank \\$20,000.",
+                marks: 2,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Dividends are a distribution of profit to owners — an appropriation deducted AFTER profit is calculated, not a cost of earning revenue.",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) DPS \\$0.10; total \\$20,000. (b) Dr dividends/Cr payable; then Dr payable/Cr bank. (c) Dividends appropriate profit — they are not expenses.",
           },
         },
       ],

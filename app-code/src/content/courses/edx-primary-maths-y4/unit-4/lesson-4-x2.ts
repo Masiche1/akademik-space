@@ -305,6 +305,52 @@ export const exam42: Lesson = {
             finalAnswer: "33",
           },
         },
+        {
+          id: "edpm4-u4-x2-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a number sequence increasing by the same amount each time. What is the missing number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Number sequence",
+                columns: ["Term", "Value"],
+                rows: [
+                  ["1st", "5"],
+                  ["2nd", "8"],
+                  ["3rd", "11"],
+                  ["4th", "14"],
+                  ["5th", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 17 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Number sequences",
+                statement: "The sequence counts on in 3s: +3 each term.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "14 + 3 = 17.",
+                working: "17",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 17.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "17",
+            commonErrors: ["Answering 16 — adding 2 instead of 3."],
+          },
+        },
       ],
     },
   ],

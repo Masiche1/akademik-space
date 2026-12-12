@@ -346,6 +346,58 @@ export const exam33: Lesson = {
             commonErrors: ["Adding denominators instead of multiplying them."],
           },
         },
+        {
+          id: "edpm6-u3-x3-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the heights of five plants. What is the mean height?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Plant heights (cm)",
+                columns: ["Plant", "Height (cm)"],
+                rows: [
+                  ["A", "12"],
+                  ["B", "18"],
+                  ["C", "9"],
+                  ["D", "15"],
+                  ["E", "21"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Mean", answer: 15, unit: "cm" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Mean",
+                statement: "Mean = total ÷ number of values = 75 ÷ 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the heights: 12 + 18 + 9 + 15 + 21 = 75.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "75 ÷ 5 = 15 cm.",
+                working: "75 ÷ 5 = 15",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "15 cm",
+            commonErrors: [
+              "Dividing by 4 or forgetting to add all five heights.",
+            ],
+          },
+        },
       ],
     },
   ],

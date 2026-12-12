@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Digital Literacy",
   description:
     "Y1-Y3: Digital devices, using computers and tablets, files and folders, saving work.",
-  lessons: [lesson11, lesson12, lesson13, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson11,
+    lesson12,
+    lesson13,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

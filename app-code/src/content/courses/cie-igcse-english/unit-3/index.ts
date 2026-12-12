@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "ciege-u3",
   code: "3",
   title: "Narrative and Descriptive Writing",
-  description: "Narrative structure, descriptive writing, characterisation and dialogue for IGCSE Paper 1.",
+  description:
+    "Narrative structure, descriptive writing, characterisation and dialogue for IGCSE Paper 1.",
   lessons: [lesson31, lesson32, lesson33],
 };

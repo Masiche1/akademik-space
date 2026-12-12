@@ -35,11 +35,16 @@ export const lesson141: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Non-fiction genres", statement: "Life writing+expository+persuasive=different purposes/structures." },
+          {
+            name: "Non-fiction genres",
+            statement:
+              "Life writing+expository+persuasive=different purposes/structures.",
+          },
         ],
         workedExample: {
           problem: "Text recounts author's childhood experiences.",
-          solution: "Autobiography/memoir — personal account, subjective, reflective tone.",
+          solution:
+            "Autobiography/memoir — personal account, subjective, reflective tone.",
         },
       },
       questions: [
@@ -60,10 +65,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Autobiography vs biography", statement: "Auto=self-written; bio=written by another." },
+              {
+                kind: "definition",
+                name: "Autobiography vs biography",
+                statement: "Auto=self-written; bio=written by another.",
+              },
             ],
             steps: [
-              { reasoning: "Auto=self, bio=other.", working: "self vs other", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Auto=self, bio=other.",
+                working: "self vs other",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Author writes own life vs other's",
             commonErrors: ["Choosing (c) — both are non-fiction."],
@@ -77,10 +91,19 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Expository", statement: "Inform or explain — objective, structured." },
+              {
+                kind: "convention",
+                name: "Expository",
+                statement: "Inform or explain — objective, structured.",
+              },
             ],
             steps: [
-              { reasoning: "Inform/explain.", working: "inform", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Inform/explain.",
+                working: "inform",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Inform or explain — objective, structured.",
@@ -95,16 +118,40 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Persuasive vs expository", statement: "Persuasive=convince; expository=inform. Different techniques/tone." },
+              {
+                kind: "skill",
+                name: "Persuasive vs expository",
+                statement:
+                  "Persuasive=convince; expository=inform. Different techniques/tone.",
+              },
             ],
             steps: [
-              { reasoning: "Persuasive aims to convince.", working: "convince", marks: 1, markCode: "AO2" },
-              { reasoning: "Expository aims to inform.", working: "inform", marks: 1, markCode: "AO2" },
-              { reasoning: "Persuasive uses rhetoric/emotion; expository uses facts/logic.", working: "techniques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Persuasive aims to convince.",
+                working: "convince",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Expository aims to inform.",
+                working: "inform",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Persuasive uses rhetoric/emotion; expository uses facts/logic.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Persuasive=convince+rhetoric; expository=inform+facts.",
-            commonErrors: ["Both use facts — persuasive adds emotional appeal."],
+            finalAnswer:
+              "Persuasive=convince+rhetoric; expository=inform+facts.",
+            commonErrors: [
+              "Both use facts — persuasive adds emotional appeal.",
+            ],
           },
         },
         {
@@ -121,28 +168,83 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Genres", statement: "Auto/bio, expository, persuasive, types." },
+              {
+                kind: "skill",
+                name: "Genres",
+                statement: "Auto/bio, expository, persuasive, types.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Auto=self; bio=other.", working: "auto/bio", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Auto=self; bio=other.",
+                working: "auto/bio",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Inform or explain — objective.", working: "expository", marks: 1, markCode: "AO1" },
+              {
+                part: "b",
+                reasoning: "Inform or explain — objective.",
+                working: "expository",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Persuasive=convince; expository=inform.", working: "comparison", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Persuasive=convince; expository=inform.",
+                working: "comparison",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Autobiography, biography, essay, speech, article, report.", working: "types", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Autobiography, biography, essay, speech, article, report.",
+                working: "types",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) self vs other (b) inform/explain (c) convince vs inform (d) auto/bio/essay/speech/article",
+            finalAnswer:
+              "(a) self vs other (b) inform/explain (c) convince vs inform (d) auto/bio/essay/speech/article",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Types listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Types listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Confusing persuasive and expository."],
@@ -165,10 +267,20 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Memoir", statement: "Personal account focused on selected memories or episodes." },
+              {
+                kind: "definition",
+                name: "Memoir",
+                statement:
+                  "Personal account focused on selected memories or episodes.",
+              },
             ],
             steps: [
-              { reasoning: "Selected memories = memoir.", working: "memories", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Selected memories = memoir.",
+                working: "memories",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** A memoir",
             commonErrors: ["Choosing (b) — a report informs impartially."],
@@ -191,10 +303,20 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Persuasive genre", statement: "Speeches, editorials, letters that aim to convince." },
+              {
+                kind: "definition",
+                name: "Persuasive genre",
+                statement:
+                  "Speeches, editorials, letters that aim to convince.",
+              },
             ],
             steps: [
-              { reasoning: "Convince = persuasive.", working: "convince", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convince = persuasive.",
+                working: "convince",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** A persuasive speech",
             commonErrors: ["Choosing (b) — reports inform, not convince."],
@@ -217,10 +339,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Essay structure", statement: "Introduction, body, conclusion." },
+              {
+                kind: "convention",
+                name: "Essay structure",
+                statement: "Introduction, body, conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Intro-body-conclusion.", working: "structure", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Intro-body-conclusion.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Introduction, body paragraphs, conclusion",
             commonErrors: ["Choosing (d) — that's drama."],
@@ -234,12 +365,23 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Biography", statement: "A life story written by someone other than the subject." },
+              {
+                kind: "definition",
+                name: "Biography",
+                statement:
+                  "A life story written by someone other than the subject.",
+              },
             ],
             steps: [
-              { reasoning: "Records another person's life.", working: "life story", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Records another person's life.",
+                working: "life story",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "To present the life of a person, written by another author.",
+            finalAnswer:
+              "To present the life of a person, written by another author.",
             commonErrors: ["Confusing with autobiography."],
           },
         },
@@ -251,13 +393,29 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Editorial vs report", statement: "Editorial argues a viewpoint; report presents facts." },
+              {
+                kind: "convention",
+                name: "Editorial vs report",
+                statement:
+                  "Editorial argues a viewpoint; report presents facts.",
+              },
             ],
             steps: [
-              { reasoning: "Editorial expresses opinion/argument.", working: "opinion", marks: 1, markCode: "AO2" },
-              { reasoning: "Report aims for factual, objective coverage.", working: "facts", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Editorial expresses opinion/argument.",
+                working: "opinion",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Report aims for factual, objective coverage.",
+                working: "facts",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "An editorial argues a viewpoint; a news report presents facts objectively.",
+            finalAnswer:
+              "An editorial argues a viewpoint; a news report presents facts objectively.",
             commonErrors: ["Treating both as neutral."],
           },
         },
@@ -269,14 +427,36 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Occasion", statement: "Occasion shapes subject, tone, examples and formality." },
+              {
+                kind: "skill",
+                name: "Occasion",
+                statement:
+                  "Occasion shapes subject, tone, examples and formality.",
+              },
             ],
             steps: [
-              { reasoning: "The occasion determines the topic and purpose.", working: "topic", marks: 1, markCode: "AO2" },
-              { reasoning: "It sets the appropriate tone and formality.", working: "tone", marks: 1, markCode: "AO2" },
-              { reasoning: "Examples and appeals are chosen for that audience/moment.", working: "examples", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "The occasion determines the topic and purpose.",
+                working: "topic",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "It sets the appropriate tone and formality.",
+                working: "tone",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Examples and appeals are chosen for that audience/moment.",
+                working: "examples",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Occasion determines topic, tone, examples and formality of the speech.",
+            finalAnswer:
+              "Occasion determines topic, tone, examples and formality of the speech.",
             commonErrors: ["Ignoring the audience and setting."],
           },
         },
@@ -297,10 +477,20 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Report", statement: "Presents information/findings clearly and objectively." },
+              {
+                kind: "definition",
+                name: "Report",
+                statement:
+                  "Presents information/findings clearly and objectively.",
+              },
             ],
             steps: [
-              { reasoning: "Report = clear objective information.", working: "objective", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Report = clear objective information.",
+                working: "objective",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Present information clearly and objectively",
             commonErrors: ["Choosing (b) — that's advertising."],
@@ -314,13 +504,29 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subjective", statement: "Filtered through personal feelings, perspective and selection." },
+              {
+                kind: "definition",
+                name: "Subjective",
+                statement:
+                  "Filtered through personal feelings, perspective and selection.",
+              },
             ],
             steps: [
-              { reasoning: "It reflects one person's perspective.", working: "perspective", marks: 1, markCode: "AO2" },
-              { reasoning: "The author selects and colours events personally.", working: "selective", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "It reflects one person's perspective.",
+                working: "perspective",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "The author selects and colours events personally.",
+                working: "selective",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "It is filtered through personal feelings, perspective and the author's selection of events.",
+            finalAnswer:
+              "It is filtered through personal feelings, perspective and the author's selection of events.",
             commonErrors: ["Assuming life writing is pure fact."],
           },
         },
@@ -332,15 +538,42 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Purpose comparison", statement: "Autobiography records/reflections; speech aims to convince." },
+              {
+                kind: "skill",
+                name: "Purpose comparison",
+                statement:
+                  "Autobiography records/reflections; speech aims to convince.",
+              },
             ],
             steps: [
-              { reasoning: "Autobiography records or reflects on a life.", working: "record", marks: 1, markCode: "AO2" },
-              { reasoning: "A speech aims to persuade or move an audience.", working: "persuade", marks: 1, markCode: "AO2" },
-              { reasoning: "Autobiography is reflective/subjective; speech is rhetorical/appealing.", working: "techniques", marks: 1, markCode: "AO2" },
-              { reasoning: "Clear contrast drawn.", working: "contrast", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Autobiography records or reflects on a life.",
+                working: "record",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "A speech aims to persuade or move an audience.",
+                working: "persuade",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Autobiography is reflective/subjective; speech is rhetorical/appealing.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Clear contrast drawn.",
+                working: "contrast",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Autobiography records/reflections on a life; a speech aims to convince an audience.",
+            finalAnswer:
+              "Autobiography records/reflections on a life; a speech aims to convince an audience.",
             commonErrors: ["Treating both as simply 'telling' texts."],
           },
         },
@@ -352,10 +585,19 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Expository types", statement: "Essay, article, report — inform or explain." },
+              {
+                kind: "definition",
+                name: "Expository types",
+                statement: "Essay, article, report — inform or explain.",
+              },
             ],
             steps: [
-              { reasoning: "Any two of essay, article, report.", working: "types", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Any two of essay, article, report.",
+                working: "types",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "Essay, article, report (any two).",
             commonErrors: ["Naming persuasive genres like speeches."],
@@ -378,13 +620,24 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Persuasive letter", statement: "Argues a viewpoint to convince the reader." },
+              {
+                kind: "definition",
+                name: "Persuasive letter",
+                statement: "Argues a viewpoint to convince the reader.",
+              },
             ],
             steps: [
-              { reasoning: "Arguing a viewpoint = persuasive.", working: "persuasive", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Arguing a viewpoint = persuasive.",
+                working: "persuasive",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Persuasive writing",
-            commonErrors: ["Choosing (c) — it's opinion, not neutral reporting."],
+            commonErrors: [
+              "Choosing (c) — it's opinion, not neutral reporting.",
+            ],
           },
         },
         {
@@ -393,33 +646,112 @@ export const lesson141: Lesson = {
           totalMarks: 6,
           stem: "Non-fiction genres review.",
           parts: [
-            { label: "a", prompt: "State the purpose of a biography.", marks: 1 },
-            { label: "b", prompt: "Name two persuasive techniques used in speeches.", marks: 2 },
-            { label: "c", prompt: "Give one example of life writing.", marks: 1 },
-            { label: "d", prompt: "Outline the structure of an essay.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State the purpose of a biography.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two persuasive techniques used in speeches.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give one example of life writing.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Outline the structure of an essay.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Genres review", statement: "Purposes, techniques, examples and structures of non-fiction." },
+              {
+                kind: "skill",
+                name: "Genres review",
+                statement:
+                  "Purposes, techniques, examples and structures of non-fiction.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Presents a person's life written by another.", working: "biography", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Any two of rhetoric, repetition, emotional appeals, evidence.", working: "techniques", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Both named correctly.", working: "correct", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Autobiography, biography or memoir.", working: "life writing", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Introduction, body paragraphs, conclusion.", working: "structure", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "All three stages named.", working: "complete", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Presents a person's life written by another.",
+                working: "biography",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Any two of rhetoric, repetition, emotional appeals, evidence.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Both named correctly.",
+                working: "correct",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Autobiography, biography or memoir.",
+                working: "life writing",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Introduction, body paragraphs, conclusion.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "All three stages named.",
+                working: "complete",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) presents another's life (b) rhetoric/emotion/evidence (c) autobiography/biography/memoir (d) intro-body-conclusion",
+            finalAnswer:
+              "(a) presents another's life (b) rhetoric/emotion/evidence (c) autobiography/biography/memoir (d) intro-body-conclusion",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Confusing persuasive and expository genres."],
@@ -447,11 +779,15 @@ export const lesson141: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Life writing", statement: "Reliability+structure+voice=tone=analysis." },
+          {
+            name: "Life writing",
+            statement: "Reliability+structure+voice=tone=analysis.",
+          },
         ],
         workedExample: {
           problem: "Memoir focuses on one childhood summer.",
-          solution: "Thematic structure — explores specific period deeply rather than whole life chronologically.",
+          solution:
+            "Thematic structure — explores specific period deeply rather than whole life chronologically.",
         },
       },
       questions: [
@@ -472,10 +808,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Reliability", statement: "Memory selective — authors choose what to include." },
+              {
+                kind: "convention",
+                name: "Reliability",
+                statement: "Memory selective — authors choose what to include.",
+              },
             ],
             steps: [
-              { reasoning: "Memory selective.", working: "selective", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Memory selective.",
+                working: "selective",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Memory is selective",
             commonErrors: ["Choosing (b) — memory isn't perfect."],
@@ -489,10 +834,19 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chronological", statement: "Events in time order." },
+              {
+                kind: "definition",
+                name: "Chronological",
+                statement: "Events in time order.",
+              },
             ],
             steps: [
-              { reasoning: "Time order.", working: "time", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Time order.",
+                working: "time",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Events presented in time order.",
@@ -507,12 +861,32 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "First-person effect", statement: "Creates intimacy, subjectivity, personal perspective." },
+              {
+                kind: "skill",
+                name: "First-person effect",
+                statement:
+                  "Creates intimacy, subjectivity, personal perspective.",
+              },
             ],
             steps: [
-              { reasoning: "Intimacy — reader feels close to author.", working: "intimacy", marks: 1, markCode: "AO2" },
-              { reasoning: "Subjectivity — one perspective only.", working: "subjectivity", marks: 1, markCode: "AO2" },
-              { reasoning: "Personal perspective shapes meaning.", working: "perspective", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Intimacy — reader feels close to author.",
+                working: "intimacy",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Subjectivity — one perspective only.",
+                working: "subjectivity",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Personal perspective shapes meaning.",
+                working: "perspective",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Intimacy+subjectivity+personal perspective.",
@@ -533,28 +907,93 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Life writing", statement: "Reliability, structure, voice, types." },
+              {
+                kind: "skill",
+                name: "Life writing",
+                statement: "Reliability, structure, voice, types.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Memory is selective.", working: "reliable", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Events in time order.", working: "chronological", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Memory is selective.",
+                working: "reliable",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Events in time order.",
+                working: "chronological",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Intimacy, subjectivity, perspective.", working: "voice", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple effects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Intimacy, subjectivity, perspective.",
+                working: "voice",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple effects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Chronological, thematic, flashback, present framing.", working: "structures", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Chronological, thematic, flashback, present framing.",
+                working: "structures",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) selective memory (b) time order (c) intimacy+subjectivity (d) chronological/thematic/flashback",
+            finalAnswer:
+              "(a) selective memory (b) time order (c) intimacy+subjectivity (d) chronological/thematic/flashback",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Effects clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Types listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Effects clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Types listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Treating life writing as pure fact."],
@@ -577,10 +1016,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thematic structure", statement: "Events grouped by topic rather than time order." },
+              {
+                kind: "definition",
+                name: "Thematic structure",
+                statement: "Events grouped by topic rather than time order.",
+              },
             ],
             steps: [
-              { reasoning: "Topics = thematic.", working: "topics", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Topics = thematic.",
+                working: "topics",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Thematic",
             commonErrors: ["Choosing (b) — that's time order."],
@@ -603,10 +1051,20 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Flashback", statement: "A return to earlier events, interrupting the main time order." },
+              {
+                kind: "definition",
+                name: "Flashback",
+                statement:
+                  "A return to earlier events, interrupting the main time order.",
+              },
             ],
             steps: [
-              { reasoning: "Flashback = earlier events revisited.", working: "earlier", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Flashback = earlier events revisited.",
+                working: "earlier",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Returns to earlier events out of time order",
             commonErrors: ["Choosing (d) — that's an epilogue."],
@@ -629,10 +1087,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Nostalgic tone", statement: "Warm, longing attitude towards the past." },
+              {
+                kind: "definition",
+                name: "Nostalgic tone",
+                statement: "Warm, longing attitude towards the past.",
+              },
             ],
             steps: [
-              { reasoning: "Nostalgic = fond past feeling.", working: "fond", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Nostalgic = fond past feeling.",
+                working: "fond",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Fond remembrance of the past",
             commonErrors: ["Choosing (b) — that's bitterness or anger."],
@@ -646,12 +1113,23 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Memoir vs autobiography", statement: "Memoir focuses on selected episodes; autobiography covers a whole life." },
+              {
+                kind: "definition",
+                name: "Memoir vs autobiography",
+                statement:
+                  "Memoir focuses on selected episodes; autobiography covers a whole life.",
+              },
             ],
             steps: [
-              { reasoning: "Memoir selects episodes/memories.", working: "episodes", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Memoir selects episodes/memories.",
+                working: "episodes",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "A memoir focuses on selected memories or episodes rather than a complete life story.",
+            finalAnswer:
+              "A memoir focuses on selected memories or episodes rather than a complete life story.",
             commonErrors: ["Treating them as identical."],
           },
         },
@@ -663,13 +1141,29 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Framing", statement: "Present-day perspective contrasts with past events, adding reflection." },
+              {
+                kind: "technique",
+                name: "Framing",
+                statement:
+                  "Present-day perspective contrasts with past events, adding reflection.",
+              },
             ],
             steps: [
-              { reasoning: "It contrasts then with now.", working: "contrast", marks: 1, markCode: "AO2" },
-              { reasoning: "It adds reflective commentary and meaning.", working: "reflection", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "It contrasts then with now.",
+                working: "contrast",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "It adds reflective commentary and meaning.",
+                working: "reflection",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "It contrasts the past with the present and adds reflective commentary.",
+            finalAnswer:
+              "It contrasts the past with the present and adds reflective commentary.",
             commonErrors: ["Ignoring the effect of the framing device."],
           },
         },
@@ -681,14 +1175,37 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Tone in life writing", statement: "Tone colours events and guides the reader's response." },
+              {
+                kind: "skill",
+                name: "Tone in life writing",
+                statement:
+                  "Tone colours events and guides the reader's response.",
+              },
             ],
             steps: [
-              { reasoning: "Tone (nostalgic, critical, celebratory) colours how events are presented.", working: "colours", marks: 1, markCode: "AO2" },
-              { reasoning: "It guides the reader's emotional response.", working: "response", marks: 1, markCode: "AO2" },
-              { reasoning: "It reveals the author's attitude towards their own experience.", working: "attitude", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Tone (nostalgic, critical, celebratory) colours how events are presented.",
+                working: "colours",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "It guides the reader's emotional response.",
+                working: "response",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "It reveals the author's attitude towards their own experience.",
+                working: "attitude",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Tone colours events, guides the reader's response and reveals the author's attitude.",
+            finalAnswer:
+              "Tone colours events, guides the reader's response and reveals the author's attitude.",
             commonErrors: ["Naming tones without explaining their effect."],
           },
         },
@@ -709,10 +1226,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chronological", statement: "Events presented in time order, not by topic." },
+              {
+                kind: "definition",
+                name: "Chronological",
+                statement: "Events presented in time order, not by topic.",
+              },
             ],
             steps: [
-              { reasoning: "Grouping by topic is thematic, not chronological.", working: "topic", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Grouping by topic is thematic, not chronological.",
+                working: "topic",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Events grouped by topic",
             commonErrors: ["Choosing (b) — that IS chronological."],
@@ -726,13 +1252,31 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Biographer distance", statement: "An outside author can offer perspective, though still selects facts." },
+              {
+                kind: "skill",
+                name: "Biographer distance",
+                statement:
+                  "An outside author can offer perspective, though still selects facts.",
+              },
             ],
             steps: [
-              { reasoning: "The biographer is not the subject, so distance may reduce self-interest.", working: "distance", marks: 1, markCode: "AO2" },
-              { reasoning: "But the biographer still selects and interprets — never fully neutral.", working: "selects", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "The biographer is not the subject, so distance may reduce self-interest.",
+                working: "distance",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "But the biographer still selects and interprets — never fully neutral.",
+                working: "selects",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "An outside author may offer more distance, though the biography is still selective and interpreted.",
+            finalAnswer:
+              "An outside author may offer more distance, though the biography is still selective and interpreted.",
             commonErrors: ["Claiming biography is completely objective."],
           },
         },
@@ -744,16 +1288,48 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Structure and meaning", statement: "Chronological shows development; thematic deepens focus on selected aspects." },
+              {
+                kind: "skill",
+                name: "Structure and meaning",
+                statement:
+                  "Chronological shows development; thematic deepens focus on selected aspects.",
+              },
             ],
             steps: [
-              { reasoning: "Chronological structure shows growth and change over time.", working: "growth", marks: 1, markCode: "AO2" },
-              { reasoning: "Thematic structure deepens exploration of chosen topics.", working: "topics", marks: 1, markCode: "AO2" },
-              { reasoning: "Flashbacks and framing add reflection and contrast.", working: "flashback", marks: 1, markCode: "AO2" },
-              { reasoning: "Structure choice shapes what the reader understands.", working: "meaning", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Chronological structure shows growth and change over time.",
+                working: "growth",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Thematic structure deepens exploration of chosen topics.",
+                working: "topics",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Flashbacks and framing add reflection and contrast.",
+                working: "flashback",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Structure choice shapes what the reader understands.",
+                working: "meaning",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Chronological shows development; thematic deepens focus; framing/flashbacks add reflection.",
-            commonErrors: ["Describing structure without linking it to effect."],
+            finalAnswer:
+              "Chronological shows development; thematic deepens focus; framing/flashbacks add reflection.",
+            commonErrors: [
+              "Describing structure without linking it to effect.",
+            ],
           },
         },
         {
@@ -764,12 +1340,23 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Selective memory", statement: "The author chooses which events to remember and include." },
+              {
+                kind: "definition",
+                name: "Selective memory",
+                statement:
+                  "The author chooses which events to remember and include.",
+              },
             ],
             steps: [
-              { reasoning: "Author chooses what to include.", working: "chooses", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Author chooses what to include.",
+                working: "chooses",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "The author chooses which events to remember and include, shaping the account.",
+            finalAnswer:
+              "The author chooses which events to remember and include, shaping the account.",
             commonErrors: ["Assuming all events are recorded equally."],
           },
         },
@@ -790,10 +1377,20 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "First person", statement: "Creates intimacy but limits perspective to one view." },
+              {
+                kind: "technique",
+                name: "First person",
+                statement:
+                  "Creates intimacy but limits perspective to one view.",
+              },
             ],
             steps: [
-              { reasoning: "First person = intimacy + subjectivity.", working: "intimacy", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "First person = intimacy + subjectivity.",
+                working: "intimacy",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Intimacy and subjectivity",
             commonErrors: ["Choosing (b) — first person is subjective."],
@@ -806,32 +1403,105 @@ export const lesson141: Lesson = {
           stem: "Life writing review.",
           parts: [
             { label: "a", prompt: "Define 'thematic' structure.", marks: 1 },
-            { label: "b", prompt: "Give two reasons life writing may be unreliable.", marks: 2 },
-            { label: "c", prompt: "Name one effect of first-person voice.", marks: 1 },
-            { label: "d", prompt: "Name two structures used in life writing.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Give two reasons life writing may be unreliable.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Name one effect of first-person voice.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Name two structures used in life writing.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Life writing review", statement: "Structures, reliability, voice and effects." },
+              {
+                kind: "skill",
+                name: "Life writing review",
+                statement: "Structures, reliability, voice and effects.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Events grouped by topic, not time.", working: "thematic", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Selective memory and personal perspective.", working: "memory", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Both reasons given.", working: "both", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Intimacy or subjectivity.", working: "voice", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Chronological and thematic.", working: "structures", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Both named correctly.", working: "correct", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Events grouped by topic, not time.",
+                working: "thematic",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Selective memory and personal perspective.",
+                working: "memory",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Both reasons given.",
+                working: "both",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Intimacy or subjectivity.",
+                working: "voice",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Chronological and thematic.",
+                working: "structures",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Both named correctly.",
+                working: "correct",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) grouped by topic (b) selective memory+perspective (c) intimacy (d) chronological/thematic",
+            finalAnswer:
+              "(a) grouped by topic (b) selective memory+perspective (c) intimacy (d) chronological/thematic",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Treating life writing as pure fact."],
@@ -859,11 +1529,15 @@ export const lesson141: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Speech/article", statement: "Occasion+audience+purpose+devices+analysis." },
+          {
+            name: "Speech/article",
+            statement: "Occasion+audience+purpose+devices+analysis.",
+          },
         ],
         workedExample: {
           problem: "Speech uses 'we must act now' repeatedly.",
-          solution: "Anaphora + inclusive 'we' + urgency — creates collective responsibility and momentum.",
+          solution:
+            "Anaphora + inclusive 'we' + urgency — creates collective responsibility and momentum.",
         },
       },
       questions: [
@@ -884,10 +1558,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Anaphora", statement: "Repetition of words at sentence beginnings." },
+              {
+                kind: "definition",
+                name: "Anaphora",
+                statement: "Repetition of words at sentence beginnings.",
+              },
             ],
             steps: [
-              { reasoning: "Anaphora = repeated openings.", working: "repeated", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Anaphora = repeated openings.",
+                working: "repeated",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Repetition at sentence starts",
             commonErrors: ["Choosing (b) — that's rhetorical question."],
@@ -901,13 +1584,24 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Rhetorical question", statement: "Question not expecting answer — persuades/emphasises." },
+              {
+                kind: "definition",
+                name: "Rhetorical question",
+                statement:
+                  "Question not expecting answer — persuades/emphasises.",
+              },
             ],
             steps: [
-              { reasoning: "Question for effect, not answer.", working: "effect", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Question for effect, not answer.",
+                working: "effect",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Question not expecting answer — persuades/emphasises.",
+            finalAnswer:
+              "Question not expecting answer — persuades/emphasises.",
             commonErrors: ["Thinking it needs an answer."],
           },
         },
@@ -919,12 +1613,32 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article bias", statement: "Word choice, selection, omission, tone reveal perspective." },
+              {
+                kind: "skill",
+                name: "Article bias",
+                statement:
+                  "Word choice, selection, omission, tone reveal perspective.",
+              },
             ],
             steps: [
-              { reasoning: "Word choice — positive/negative connotations.", working: "word choice", marks: 1, markCode: "AO2" },
-              { reasoning: "Selection — what stories chosen/omitted.", working: "selection", marks: 1, markCode: "AO2" },
-              { reasoning: "Tone — objective vs subjective.", working: "tone", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Word choice — positive/negative connotations.",
+                working: "word choice",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Selection — what stories chosen/omitted.",
+                working: "selection",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Tone — objective vs subjective.",
+                working: "tone",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Word choice+selection+omission+tone=reveal bias.",
@@ -945,28 +1659,93 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Speeches/articles", statement: "Anaphora, rhetorical questions, bias, devices." },
+              {
+                kind: "skill",
+                name: "Speeches/articles",
+                statement: "Anaphora, rhetorical questions, bias, devices.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Repetition at sentence starts.", working: "anaphora", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Question for effect not answer.", working: "rhetorical", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Repetition at sentence starts.",
+                working: "anaphora",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Question for effect not answer.",
+                working: "rhetorical",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Word choice, selection, omission, tone.", working: "bias", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Word choice, selection, omission, tone.",
+                working: "bias",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Tricolon, anaphora, rhetorical questions, emotive language, 'we'.", working: "devices", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Tricolon, anaphora, rhetorical questions, emotive language, 'we'.",
+                working: "devices",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) repeated openings (b) effect not answer (c) word choice+selection+tone (d) tricolon/anaphora/emotive",
+            finalAnswer:
+              "(a) repeated openings (b) effect not answer (c) word choice+selection+tone (d) tricolon/anaphora/emotive",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Devices listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Devices listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing rhetorical devices."],
@@ -989,10 +1768,20 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tricolon", statement: "A three-part phrase or list, e.g. 'of the people, by the people, for the people'." },
+              {
+                kind: "definition",
+                name: "Tricolon",
+                statement:
+                  "A three-part phrase or list, e.g. 'of the people, by the people, for the people'.",
+              },
             ],
             steps: [
-              { reasoning: "Tricolon = three parts.", working: "three", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Tricolon = three parts.",
+                working: "three",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** A three-part structure or list",
             commonErrors: ["Choosing (c) — that's a rhetorical question."],
@@ -1015,10 +1804,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Inclusive pronouns", statement: "'We' binds speaker and audience into one group." },
+              {
+                kind: "technique",
+                name: "Inclusive pronouns",
+                statement: "'We' binds speaker and audience into one group.",
+              },
             ],
             steps: [
-              { reasoning: "'We' creates shared identity.", working: "shared", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "'We' creates shared identity.",
+                working: "shared",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Create a shared identity and responsibility",
             commonErrors: ["Choosing (b) — 'we' includes, not excludes."],
@@ -1041,10 +1839,19 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Emotive language", statement: "Words chosen to arouse feeling rather than reason." },
+              {
+                kind: "definition",
+                name: "Emotive language",
+                statement: "Words chosen to arouse feeling rather than reason.",
+              },
             ],
             steps: [
-              { reasoning: "Emotive = arouses feeling.", working: "feeling", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Emotive = arouses feeling.",
+                working: "feeling",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Trigger an emotional response in the reader",
             commonErrors: ["Choosing (b) — that's objective language."],
@@ -1058,10 +1865,19 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Speech context", statement: "Occasion, audience and purpose frame all analysis." },
+              {
+                kind: "skill",
+                name: "Speech context",
+                statement: "Occasion, audience and purpose frame all analysis.",
+              },
             ],
             steps: [
-              { reasoning: "Occasion, audience, purpose.", working: "context", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Occasion, audience, purpose.",
+                working: "context",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "Occasion, audience and purpose.",
             commonErrors: ["Starting with devices before context."],
@@ -1075,13 +1891,29 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Headline vs body", statement: "Headline attracts attention and compresses; body develops detail." },
+              {
+                kind: "convention",
+                name: "Headline vs body",
+                statement:
+                  "Headline attracts attention and compresses; body develops detail.",
+              },
             ],
             steps: [
-              { reasoning: "Headline is short, punchy, designed to attract.", working: "attract", marks: 1, markCode: "AO2" },
-              { reasoning: "Body provides detail, evidence and context.", working: "detail", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Headline is short, punchy, designed to attract.",
+                working: "attract",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Body provides detail, evidence and context.",
+                working: "detail",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "The headline attracts attention in few words; the body develops detail and evidence.",
+            finalAnswer:
+              "The headline attracts attention in few words; the body develops detail and evidence.",
             commonErrors: ["Assuming the headline is neutral."],
           },
         },
@@ -1093,14 +1925,35 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Anaphora effect", statement: "Repeated openings build rhythm, emphasis and emotional drive." },
+              {
+                kind: "technique",
+                name: "Anaphora effect",
+                statement:
+                  "Repeated openings build rhythm, emphasis and emotional drive.",
+              },
             ],
             steps: [
-              { reasoning: "Repetition creates rhythm and predictability.", working: "rhythm", marks: 1, markCode: "AO2" },
-              { reasoning: "It emphasises the repeated idea powerfully.", working: "emphasis", marks: 1, markCode: "AO2" },
-              { reasoning: "It builds emotional momentum toward a climax.", working: "momentum", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Repetition creates rhythm and predictability.",
+                working: "rhythm",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "It emphasises the repeated idea powerfully.",
+                working: "emphasis",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "It builds emotional momentum toward a climax.",
+                working: "momentum",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Repetition builds rhythm, emphasis and emotional momentum in the speech.",
+            finalAnswer:
+              "Repetition builds rhythm, emphasis and emotional momentum in the speech.",
             commonErrors: ["Defining anaphora without explaining its effect."],
           },
         },
@@ -1113,7 +1966,10 @@ export const lesson141: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Having no headline" },
-              { id: "b", text: "Presenting facts rather than arguing a viewpoint" },
+              {
+                id: "b",
+                text: "Presenting facts rather than arguing a viewpoint",
+              },
               { id: "c", text: "Being shorter" },
               { id: "d", text: "Using no evidence" },
             ],
@@ -1121,12 +1977,22 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Report vs editorial", statement: "Reports inform; editorials argue." },
+              {
+                kind: "convention",
+                name: "Report vs editorial",
+                statement: "Reports inform; editorials argue.",
+              },
             ],
             steps: [
-              { reasoning: "Report=facts, editorial=opinion.", working: "facts", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Report=facts, editorial=opinion.",
+                working: "facts",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(b)** Presenting facts rather than arguing a viewpoint",
+            finalAnswer:
+              "**(b)** Presenting facts rather than arguing a viewpoint",
             commonErrors: ["Choosing (d) — reports use evidence."],
           },
         },
@@ -1138,13 +2004,29 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sensationalism", statement: "Exaggerating or dramatising events to attract attention." },
+              {
+                kind: "definition",
+                name: "Sensationalism",
+                statement:
+                  "Exaggerating or dramatising events to attract attention.",
+              },
             ],
             steps: [
-              { reasoning: "Exaggerates/dramatises for attention.", working: "exaggerate", marks: 1, markCode: "AO2" },
-              { reasoning: "Often sacrifices accuracy or balance.", working: "accuracy", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Exaggerates/dramatises for attention.",
+                working: "exaggerate",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Often sacrifices accuracy or balance.",
+                working: "accuracy",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "Exaggerating or dramatising events to attract attention, often at the cost of accuracy.",
+            finalAnswer:
+              "Exaggerating or dramatising events to attract attention, often at the cost of accuracy.",
             commonErrors: ["Confusing with ordinary reporting."],
           },
         },
@@ -1156,15 +2038,43 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Devices serve purpose", statement: "Rhetoric persuades, emotive language moves, repetition emphasises." },
+              {
+                kind: "skill",
+                name: "Devices serve purpose",
+                statement:
+                  "Rhetoric persuades, emotive language moves, repetition emphasises.",
+              },
             ],
             steps: [
-              { reasoning: "Rhetorical devices structure and strengthen the argument.", working: "argument", marks: 1, markCode: "AO2" },
-              { reasoning: "Emotive language and inclusive 'we' create connection.", working: "connection", marks: 1, markCode: "AO2" },
-              { reasoning: "Repetition/anaphora builds momentum and emphasis.", working: "momentum", marks: 1, markCode: "AO2" },
-              { reasoning: "All serve the persuasive purpose.", working: "purpose", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Rhetorical devices structure and strengthen the argument.",
+                working: "argument",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Emotive language and inclusive 'we' create connection.",
+                working: "connection",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Repetition/anaphora builds momentum and emphasis.",
+                working: "momentum",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "All serve the persuasive purpose.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Devices structure, connect and build momentum — all serving the persuasive purpose.",
+            finalAnswer:
+              "Devices structure, connect and build momentum — all serving the persuasive purpose.",
             commonErrors: ["Listing devices without linking to purpose."],
           },
         },
@@ -1176,12 +2086,24 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Feature article", statement: "Longer, in-depth, human interest, more descriptive than news." },
+              {
+                kind: "convention",
+                name: "Feature article",
+                statement:
+                  "Longer, in-depth, human interest, more descriptive than news.",
+              },
             ],
             steps: [
-              { reasoning: "Any two of in-depth, human interest, descriptive, longer.", working: "features", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Any two of in-depth, human interest, descriptive, longer.",
+                working: "features",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "In-depth coverage and human interest (also: descriptive, longer-form).",
+            finalAnswer:
+              "In-depth coverage and human interest (also: descriptive, longer-form).",
             commonErrors: ["Describing straight news reporting."],
           },
         },
@@ -1202,10 +2124,20 @@ export const lesson141: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Direct address", statement: "'You' makes each listener feel personally involved." },
+              {
+                kind: "technique",
+                name: "Direct address",
+                statement:
+                  "'You' makes each listener feel personally involved.",
+              },
             ],
             steps: [
-              { reasoning: "'You' involves audience personally.", working: "involves", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "'You' involves audience personally.",
+                working: "involves",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Involves the audience personally",
             commonErrors: ["Choosing (b) — direct address creates closeness."],
@@ -1218,32 +2150,106 @@ export const lesson141: Lesson = {
           stem: "Speeches and articles review.",
           parts: [
             { label: "a", prompt: "Define 'tricolon'.", marks: 1 },
-            { label: "b", prompt: "Give two indicators of bias in an article.", marks: 2 },
-            { label: "c", prompt: "State the effect of a rhetorical question.", marks: 1 },
-            { label: "d", prompt: "Contrast the purpose of a speech and a report.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Give two indicators of bias in an article.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "State the effect of a rhetorical question.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Contrast the purpose of a speech and a report.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Speech/article review", statement: "Devices, bias, effects and purposes." },
+              {
+                kind: "skill",
+                name: "Speech/article review",
+                statement: "Devices, bias, effects and purposes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A three-part structure/list.", working: "tricolon", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Any two of loaded word choice, one-sided selection, omission.", working: "bias", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Both indicators given.", working: "both", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Emphasises a point without expecting an answer.", working: "emphasis", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Speech persuades; report informs.", working: "purposes", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Clear contrast stated.", working: "contrast", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "A three-part structure/list.",
+                working: "tricolon",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Any two of loaded word choice, one-sided selection, omission.",
+                working: "bias",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Both indicators given.",
+                working: "both",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Emphasises a point without expecting an answer.",
+                working: "emphasis",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Speech persuades; report informs.",
+                working: "purposes",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Clear contrast stated.",
+                working: "contrast",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) three-part list (b) loaded words+one-sided selection (c) emphasis (d) persuade vs inform",
+            finalAnswer:
+              "(a) three-part list (b) loaded words+one-sided selection (c) emphasis (d) persuade vs inform",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Missing rhetorical devices."],

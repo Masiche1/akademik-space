@@ -7,19 +7,44 @@ export const lesson133: Lesson = {
   goal: "I CAN explain homeostasis, identify positive and negative feedback loops, and describe how organisms maintain stable internal conditions.",
   standards: ["HS-LS1-3"],
   vocabulary: [
-    { term: "Homeostasis", definition: "Maintenance of stable internal conditions despite external changes." },
-    { term: "Negative feedback", definition: "Feedback that opposes change, restoring set point (most common)." },
-    { term: "Positive feedback", definition: "Feedback that amplifies change, moving away from set point." },
-    { term: "Set point", definition: "Target value for a physiological variable (e.g., 37°C body temp)." },
-    { term: "Receptor", definition: "Component detecting change in a variable." },
-    { term: "Effector", definition: "Component producing response to correct the variable." },
-    { term: "Thermoregulation", definition: "Maintaining body temperature within narrow range." },
+    {
+      term: "Homeostasis",
+      definition:
+        "Maintenance of stable internal conditions despite external changes.",
+    },
+    {
+      term: "Negative feedback",
+      definition:
+        "Feedback that opposes change, restoring set point (most common).",
+    },
+    {
+      term: "Positive feedback",
+      definition: "Feedback that amplifies change, moving away from set point.",
+    },
+    {
+      term: "Set point",
+      definition:
+        "Target value for a physiological variable (e.g., 37°C body temp).",
+    },
+    {
+      term: "Receptor",
+      definition: "Component detecting change in a variable.",
+    },
+    {
+      term: "Effector",
+      definition: "Component producing response to correct the variable.",
+    },
+    {
+      term: "Thermoregulation",
+      definition: "Maintaining body temperature within narrow range.",
+    },
   ],
   concepts: [
     {
       id: "bio10-u3-homeostasis",
       title: "Homeostasis and feedback",
-      skill: "Describe negative and positive feedback loops and their roles in maintaining homeostasis.",
+      skill:
+        "Describe negative and positive feedback loops and their roles in maintaining homeostasis.",
       lesson: {
         sections: [
           {
@@ -36,12 +61,20 @@ export const lesson133: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Negative feedback", statement: "Opposes change → restores set point" },
-          { name: "Positive feedback", statement: "Amplifies change → completes process" },
+          {
+            name: "Negative feedback",
+            statement: "Opposes change → restores set point",
+          },
+          {
+            name: "Positive feedback",
+            statement: "Amplifies change → completes process",
+          },
         ],
         workedExample: {
-          problem: "Describe the negative feedback loop for body temperature when you get too hot.",
-          solution: "Receptors in skin/hypothalamus detect high temp → hypothalamus signals sweat glands and blood vessels → sweating cools body, vasodilation increases heat loss → temp returns to 37°C.",
+          problem:
+            "Describe the negative feedback loop for body temperature when you get too hot.",
+          solution:
+            "Receptors in skin/hypothalamus detect high temp → hypothalamus signals sweat glands and blood vessels → sweating cools body, vasodilation increases heat loss → temp returns to 37°C.",
         },
       },
       questions: [
@@ -61,8 +94,21 @@ export const lesson133: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Homeostasis", statement: "Stable internal conditions despite external changes." }],
-            steps: [{ reasoning: "Homeostasis maintains stable internal environment.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Homeostasis",
+                statement:
+                  "Stable internal conditions despite external changes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Homeostasis maintains stable internal environment.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(b)** Stable internal conditions",
             commonErrors: ["Confusing with equilibrium in chemistry."],
             examinerNote: "B1 for (b).",
@@ -75,13 +121,35 @@ export const lesson133: Lesson = {
           stem: "Give one example of positive feedback and explain why it's useful.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Positive feedback", statement: "Amplifies change to complete a process quickly." }],
-            steps: [
-              { reasoning: "Example: childbirth — oxytocin stimulates contractions.", marks: 1, markCode: "B" },
-              { reasoning: "Contractions stimulate more oxytocin release → stronger contractions.", marks: 1, markCode: "R" },
-              { reasoning: "This rapidly completes delivery; stops when baby is born.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Positive feedback",
+                statement: "Amplifies change to complete a process quickly.",
+              },
             ],
-            finalAnswer: "Childbirth oxytocin loop; amplifies contractions for rapid delivery.",
+            steps: [
+              {
+                reasoning:
+                  "Example: childbirth — oxytocin stimulates contractions.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Contractions stimulate more oxytocin release → stronger contractions.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "This rapidly completes delivery; stops when baby is born.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Childbirth oxytocin loop; amplifies contractions for rapid delivery.",
             commonErrors: ["Using negative feedback example."],
             examinerNote: "B1, R1, A1.",
           },
@@ -93,14 +161,41 @@ export const lesson133: Lesson = {
           stem: "Describe the negative feedback loop for blood glucose regulation after a meal.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Negative feedback", statement: "High glucose → insulin → glucose uptake → back to normal." }],
-            steps: [
-              { reasoning: "After meal, blood glucose rises above set point (~70-100 mg/dL).", marks: 1, markCode: "B" },
-              { reasoning: "Pancreas releases insulin.", marks: 1, markCode: "B" },
-              { reasoning: "Insulin signals cells to uptake glucose and liver to store glycogen.", marks: 1, markCode: "R" },
-              { reasoning: "Glucose returns to normal; insulin secretion decreases.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Negative feedback",
+                statement:
+                  "High glucose → insulin → glucose uptake → back to normal.",
+              },
             ],
-            finalAnswer: "High glucose → insulin → uptake/storage → normal glucose.",
+            steps: [
+              {
+                reasoning:
+                  "After meal, blood glucose rises above set point (~70-100 mg/dL).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Pancreas releases insulin.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Insulin signals cells to uptake glucose and liver to store glycogen.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Glucose returns to normal; insulin secretion decreases.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "High glucose → insulin → uptake/storage → normal glucose.",
             commonErrors: ["Forgetting insulin's role."],
             examinerNote: "B2, R1, A1.",
           },
@@ -111,30 +206,110 @@ export const lesson133: Lesson = {
           totalMarks: 10,
           stem: "Your body temperature rises above 37°C on a hot day.",
           parts: [
-            { label: "a", prompt: "Identify the receptor, control center and effector in thermoregulation.", marks: 3 },
-            { label: "b", prompt: "Describe two effector responses that cool the body.", marks: 3 },
-            { label: "c", prompt: "Explain why this is negative feedback.", marks: 2 },
-            { label: "d", prompt: "What would happen if the feedback loop failed?", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the receptor, control center and effector in thermoregulation.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Describe two effector responses that cool the body.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Explain why this is negative feedback.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "What would happen if the feedback loop failed?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Thermoregulation", statement: "Negative feedback maintains ~37°C." },
-              { kind: "principle", name: "Feedback loop", statement: "Receptor → control → effector → response." },
+              {
+                kind: "principle",
+                name: "Thermoregulation",
+                statement: "Negative feedback maintains ~37°C.",
+              },
+              {
+                kind: "principle",
+                name: "Feedback loop",
+                statement: "Receptor → control → effector → response.",
+              },
             ],
             steps: [
-              { reasoning: "Receptor: temperature sensors in skin and hypothalamus.", marks: 1, markCode: "B", part: "a" },
-              { reasoning: "Control center: hypothalamus.", marks: 1, markCode: "B", part: "a" },
-              { reasoning: "Effector: sweat glands and blood vessels.", marks: 1, markCode: "B", part: "a" },
-              { reasoning: "Sweating: evaporation cools skin.", marks: 1, markCode: "R", part: "b" },
-              { reasoning: "Vasodilation: blood vessels dilate, increasing heat loss.", marks: 1, markCode: "R", part: "b" },
-              { reasoning: "Behavioral responses: seek shade, reduce activity.", marks: 1, markCode: "A", part: "b" },
-              { reasoning: "Response opposes the change (cooling when hot), restoring set point.", marks: 1, markCode: "R", part: "c" },
-              { reasoning: "This is the definition of negative feedback.", marks: 1, markCode: "B", part: "c" },
-              { reasoning: "Body temperature would rise dangerously (hyperthermia), potentially fatal.", marks: 1, markCode: "R", part: "d" },
-              { reasoning: "Enzymes denature, proteins fail, organs shut down.", marks: 1, markCode: "A", part: "d" },
+              {
+                reasoning:
+                  "Receptor: temperature sensors in skin and hypothalamus.",
+                marks: 1,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning: "Control center: hypothalamus.",
+                marks: 1,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning: "Effector: sweat glands and blood vessels.",
+                marks: 1,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning: "Sweating: evaporation cools skin.",
+                marks: 1,
+                markCode: "R",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Vasodilation: blood vessels dilate, increasing heat loss.",
+                marks: 1,
+                markCode: "R",
+                part: "b",
+              },
+              {
+                reasoning: "Behavioral responses: seek shade, reduce activity.",
+                marks: 1,
+                markCode: "A",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Response opposes the change (cooling when hot), restoring set point.",
+                marks: 1,
+                markCode: "R",
+                part: "c",
+              },
+              {
+                reasoning: "This is the definition of negative feedback.",
+                marks: 1,
+                markCode: "B",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "Body temperature would rise dangerously (hyperthermia), potentially fatal.",
+                marks: 1,
+                markCode: "R",
+                part: "d",
+              },
+              {
+                reasoning: "Enzymes denature, proteins fail, organs shut down.",
+                marks: 1,
+                markCode: "A",
+                part: "d",
+              },
             ],
-            finalAnswer: "(a) receptors/hypothalamus/sweat glands+vessels (b) sweating+vasodilation (c) opposes change (d) hyperthermia.",
+            finalAnswer:
+              "(a) receptors/hypothalamus/sweat glands+vessels (b) sweating+vasodilation (c) opposes change (d) hyperthermia.",
             commonErrors: ["Confusing positive and negative feedback."],
             examinerNote: "3+3+2+2 = 10.",
           },
@@ -161,12 +336,19 @@ export const lesson133: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Endotherm", statement: "Generates internal heat (birds, mammals)" },
-          { name: "Osmoregulation", statement: "Kidneys regulate water and solute balance" },
+          {
+            name: "Endotherm",
+            statement: "Generates internal heat (birds, mammals)",
+          },
+          {
+            name: "Osmoregulation",
+            statement: "Kidneys regulate water and solute balance",
+          },
         ],
         workedExample: {
           problem: "How does the body respond to dehydration?",
-          solution: "Low water → hypothalamus detects → ADH released → kidneys reabsorb more water → concentrated urine → water conserved.",
+          solution:
+            "Low water → hypothalamus detects → ADH released → kidneys reabsorb more water → concentrated urine → water conserved.",
         },
       },
       questions: [
@@ -179,15 +361,32 @@ export const lesson133: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Endotherms are cold-blooded" },
-              { id: "b", text: "Endotherms generate internal heat; ectotherms rely on environment" },
+              {
+                id: "b",
+                text: "Endotherms generate internal heat; ectotherms rely on environment",
+              },
               { id: "c", text: "Ectotherms are warm-blooded" },
               { id: "d", text: "No difference" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Endothermy", statement: "Endotherms generate heat internally; ectotherms use environment." }],
-            steps: [{ reasoning: "Endotherms (birds, mammals) produce their own heat; ectotherms (reptiles) depend on environment.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Endothermy",
+                statement:
+                  "Endotherms generate heat internally; ectotherms use environment.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Endotherms (birds, mammals) produce their own heat; ectotherms (reptiles) depend on environment.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(b)** Internal heat generation",
             commonErrors: ["Reversing the terms."],
             examinerNote: "B1 for (b).",
@@ -200,11 +399,30 @@ export const lesson133: Lesson = {
           stem: "Describe two mechanisms the body uses to cool down when overheated.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Cooling mechanisms", statement: "Sweating and vasodilation increase heat loss." }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Cooling mechanisms",
+                statement: "Sweating and vasodilation increase heat loss.",
+              },
+            ],
             steps: [
-              { reasoning: "Sweating: sweat evaporates from skin, cooling it.", marks: 1, markCode: "B" },
-              { reasoning: "Vasodilation: blood vessels near skin dilate, releasing heat.", marks: 1, markCode: "B" },
-              { reasoning: "Both increase heat loss to restore 37°C.", marks: 1, markCode: "R" },
+              {
+                reasoning: "Sweating: sweat evaporates from skin, cooling it.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Vasodilation: blood vessels near skin dilate, releasing heat.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Both increase heat loss to restore 37°C.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
             finalAnswer: "Sweating and vasodilation.",
             commonErrors: ["Listing warming mechanisms."],
@@ -218,14 +436,39 @@ export const lesson133: Lesson = {
           stem: "Explain how antidiuretic hormone (ADH) regulates water balance.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "ADH", statement: "Increases water reabsorption in kidneys." }],
-            steps: [
-              { reasoning: "Dehydration or high blood solute triggers ADH release from pituitary.", marks: 1, markCode: "R" },
-              { reasoning: "ADH makes kidney tubules more permeable to water.", marks: 1, markCode: "B" },
-              { reasoning: "More water reabsorbed → concentrated urine → water conserved.", marks: 1, markCode: "B" },
-              { reasoning: "When hydrated, ADH decreases → dilute urine.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "ADH",
+                statement: "Increases water reabsorption in kidneys.",
+              },
             ],
-            finalAnswer: "ADH increases water reabsorption; concentrated urine when dehydrated.",
+            steps: [
+              {
+                reasoning:
+                  "Dehydration or high blood solute triggers ADH release from pituitary.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "ADH makes kidney tubules more permeable to water.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "More water reabsorbed → concentrated urine → water conserved.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "When hydrated, ADH decreases → dilute urine.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "ADH increases water reabsorption; concentrated urine when dehydrated.",
             commonErrors: ["Thinking ADH causes water loss."],
             examinerNote: "R1, B2, A1.",
           },
@@ -236,30 +479,112 @@ export const lesson133: Lesson = {
           totalMarks: 10,
           stem: "A person exercises vigorously on a hot day.",
           parts: [
-            { label: "a", prompt: "Describe two thermoregulatory responses.", marks: 3 },
-            { label: "b", prompt: "Explain why sweating is less effective in high humidity.", marks: 3 },
-            { label: "c", prompt: "How does the body conserve water during exercise?", marks: 2 },
-            { label: "d", prompt: "What happens if thermoregulation fails completely?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe two thermoregulatory responses.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why sweating is less effective in high humidity.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "How does the body conserve water during exercise?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "What happens if thermoregulation fails completely?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Thermoregulation", statement: "Sweating, vasodilation, behavioral responses." },
-              { kind: "principle", name: "Humidity effect", statement: "High humidity reduces evaporation rate." },
+              {
+                kind: "principle",
+                name: "Thermoregulation",
+                statement: "Sweating, vasodilation, behavioral responses.",
+              },
+              {
+                kind: "principle",
+                name: "Humidity effect",
+                statement: "High humidity reduces evaporation rate.",
+              },
             ],
             steps: [
-              { reasoning: "Sweating increases for evaporative cooling.", marks: 1, markCode: "B", part: "a" },
-              { reasoning: "Vasodilation releases heat from skin.", marks: 1, markCode: "B", part: "a" },
-              { reasoning: "Behavioral: seek shade, reduce activity, hydrate.", marks: 1, markCode: "A", part: "a" },
-              { reasoning: "High humidity means air already saturated with water vapor.", marks: 1, markCode: "R", part: "b" },
-              { reasoning: "Evaporation requires water to evaporate; saturated air slows this.", marks: 1, markCode: "B", part: "b" },
-              { reasoning: "Less cooling → body temperature rises despite sweating.", marks: 1, markCode: "A", part: "b" },
-              { reasoning: "ADH increases water reabsorption; thirst triggers drinking.", marks: 1, markCode: "B", part: "c" },
-              { reasoning: "Kidneys produce concentrated urine to conserve water.", marks: 1, markCode: "A", part: "c" },
-              { reasoning: "Hyperthermia: body temp rises dangerously.", marks: 1, markCode: "R", part: "d" },
-              { reasoning: "Enzyme denaturation, organ failure, death if untreated.", marks: 1, markCode: "A", part: "d" },
+              {
+                reasoning: "Sweating increases for evaporative cooling.",
+                marks: 1,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning: "Vasodilation releases heat from skin.",
+                marks: 1,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning: "Behavioral: seek shade, reduce activity, hydrate.",
+                marks: 1,
+                markCode: "A",
+                part: "a",
+              },
+              {
+                reasoning:
+                  "High humidity means air already saturated with water vapor.",
+                marks: 1,
+                markCode: "R",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Evaporation requires water to evaporate; saturated air slows this.",
+                marks: 1,
+                markCode: "B",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Less cooling → body temperature rises despite sweating.",
+                marks: 1,
+                markCode: "A",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "ADH increases water reabsorption; thirst triggers drinking.",
+                marks: 1,
+                markCode: "B",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "Kidneys produce concentrated urine to conserve water.",
+                marks: 1,
+                markCode: "A",
+                part: "c",
+              },
+              {
+                reasoning: "Hyperthermia: body temp rises dangerously.",
+                marks: 1,
+                markCode: "R",
+                part: "d",
+              },
+              {
+                reasoning:
+                  "Enzyme denaturation, organ failure, death if untreated.",
+                marks: 1,
+                markCode: "A",
+                part: "d",
+              },
             ],
-            finalAnswer: "(a) sweating/vasodilation/behavioral (b) humidity slows evaporation (c) ADH+thirst (d) hyperthermia.",
+            finalAnswer:
+              "(a) sweating/vasodilation/behavioral (b) humidity slows evaporation (c) ADH+thirst (d) hyperthermia.",
             commonErrors: ["Thinking sweating always cools."],
             examinerNote: "3+3+2+2 = 10.",
           },

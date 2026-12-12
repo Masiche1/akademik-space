@@ -420,13 +420,19 @@ export const lesson47: Lesson = {
               {
                 kind: "definition",
                 name: "Good governance",
-                statement: "Transparent + accountable + participatory + effective.",
+                statement:
+                  "Transparent + accountable + participatory + effective.",
               },
             ],
             steps: [
-              { reasoning: "The four pillars of good governance.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The four pillars of good governance.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** Transparent, accountable, participatory, effective",
+            finalAnswer:
+              "**(d)** Transparent, accountable, participatory, effective",
             commonErrors: ["Equating governance with elections alone."],
           },
         },
@@ -446,12 +452,14 @@ export const lesson47: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Diverts public funds from services to private pockets.",
+                reasoning:
+                  "Diverts public funds from services to private pockets.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Erodes trust and deters investment; distorts markets.",
+                reasoning:
+                  "Erodes trust and deters investment; distorts markets.",
                 marks: 1,
                 markCode: "A",
               },
@@ -502,9 +510,7 @@ export const lesson47: Lesson = {
                 statement: "Mean of component scores.",
               },
             ],
-            steps: [
-              { reasoning: "(8+6)/2 = 7.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "(8+6)/2 = 7.", marks: 1, markCode: "A" }],
             finalAnswer: "7",
             commonErrors: ["Adding instead of averaging."],
           },
@@ -542,7 +548,9 @@ export const lesson47: Lesson = {
             ],
             finalAnswer:
               "Open budgets and records let citizens and media scrutinise spending, exposing corruption and building trust.",
-            commonErrors: ["Describing the law without linking to accountability."],
+            commonErrors: [
+              "Describing the law without linking to accountability.",
+            ],
           },
         },
         {
@@ -561,22 +569,26 @@ export const lesson47: Lesson = {
             ],
             steps: [
               {
-                reasoning: "For: elections provide legitimacy and can remove bad leaders.",
+                reasoning:
+                  "For: elections provide legitimacy and can remove bad leaders.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: need free media, independent courts, anti-corruption bodies.",
+                reasoning:
+                  "Against: need free media, independent courts, anti-corruption bodies.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Complicating: flawed/unfree elections can entrench elites.",
+                reasoning:
+                  "Complicating: flawed/unfree elections can entrench elites.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: elections are one pillar among several required.",
+                reasoning:
+                  "Judgement: elections are one pillar among several required.",
                 marks: 1,
                 markCode: "A",
               },
@@ -961,7 +973,11 @@ export const lesson47: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Human capital = people-based productive capacity.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Human capital = people-based productive capacity.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Skills, knowledge and health",
             commonErrors: ["Confusing with physical capital."],
@@ -978,7 +994,8 @@ export const lesson47: Lesson = {
               {
                 kind: "definition",
                 name: "UHC",
-                statement: "Access to health services without financial hardship.",
+                statement:
+                  "Access to health services without financial hardship.",
               },
             ],
             steps: [
@@ -988,7 +1005,8 @@ export const lesson47: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Key feature: no financial hardship from seeking care.",
+                reasoning:
+                  "Key feature: no financial hardship from seeking care.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1040,7 +1058,11 @@ export const lesson47: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "5,000,000/1000 = 5000 doctors.", marks: 1, markCode: "A" },
+              {
+                reasoning: "5,000,000/1000 = 5000 doctors.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "5,000",
             commonErrors: ["Inverting the ratio."],
@@ -1072,7 +1094,8 @@ export const lesson47: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Returns exceed costs, especially for girls' education.",
+                reasoning:
+                  "Returns exceed costs, especially for girls' education.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1098,22 +1121,26 @@ export const lesson47: Lesson = {
             ],
             steps: [
               {
-                reasoning: "For: access is the first barrier; schools enable enrollment.",
+                reasoning:
+                  "For: access is the first barrier; schools enable enrollment.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: quality, teachers, materials, distance and cost also matter.",
+                reasoning:
+                  "Against: quality, teachers, materials, distance and cost also matter.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Complicating: gender norms, child labour and conflict keep children out.",
+                reasoning:
+                  "Complicating: gender norms, child labour and conflict keep children out.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: buildings necessary but insufficient — need quality and access together.",
+                reasoning:
+                  "Judgement: buildings necessary but insufficient — need quality and access together.",
                 marks: 1,
                 markCode: "A",
               },

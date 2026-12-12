@@ -12,17 +12,37 @@ export const lesson31: Lesson = {
     "Criterion B: Reading",
   ],
   vocabulary: [
-    { term: "Register", definition: "The level of formality appropriate to context, audience and purpose." },
-    { term: "Hedging", definition: "Language that qualifies a claim, such as 'suggests', 'may' or 'appears'." },
-    { term: "Nominalisation", definition: "Turning a verb or adjective into a noun, e.g. 'decide' -> 'decision'." },
-    { term: "Subordination", definition: "Joining clauses where one depends on another using conjunctions or relative pronouns." },
-    { term: "Precision", definition: "Using exact words rather than vague or exaggerated terms." },
+    {
+      term: "Register",
+      definition:
+        "The level of formality appropriate to context, audience and purpose.",
+    },
+    {
+      term: "Hedging",
+      definition:
+        "Language that qualifies a claim, such as 'suggests', 'may' or 'appears'.",
+    },
+    {
+      term: "Nominalisation",
+      definition:
+        "Turning a verb or adjective into a noun, e.g. 'decide' -> 'decision'.",
+    },
+    {
+      term: "Subordination",
+      definition:
+        "Joining clauses where one depends on another using conjunctions or relative pronouns.",
+    },
+    {
+      term: "Precision",
+      definition: "Using exact words rather than vague or exaggerated terms.",
+    },
   ],
   concepts: [
     {
       id: "mla5-u3-academic-register",
       title: "Academic register and hedging",
-      skill: "Choose formal, precise and appropriately cautious language for academic contexts.",
+      skill:
+        "Choose formal, precise and appropriately cautious language for academic contexts.",
       lesson: {
         sections: [
           {
@@ -39,12 +59,21 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Hedging toolkit", statement: "may / suggests / appears / tends to / some evidence / is consistent with" },
-          { name: "Register contrast", statement: "Informal intensity -> academic precision + qualification" },
+          {
+            name: "Hedging toolkit",
+            statement:
+              "may / suggests / appears / tends to / some evidence / is consistent with",
+          },
+          {
+            name: "Register contrast",
+            statement:
+              "Informal intensity -> academic precision + qualification",
+          },
         ],
         workedExample: {
           problem: "Revise: 'Phones are destroying students' attention.'",
-          solution: "'Excessive phone use may be associated with reduced attention, although the relationship depends on context.'",
+          solution:
+            "'Excessive phone use may be associated with reduced attention, although the relationship depends on context.'",
         },
       },
       questions: [
@@ -58,19 +87,33 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "'Everyone knows social media is bad.'" },
               { id: "b", text: "'Phones are the worst thing ever.'" },
-              { id: "c", text: "'Social media may contribute to reduced attention in some adolescents.'" },
+              {
+                id: "c",
+                text: "'Social media may contribute to reduced attention in some adolescents.'",
+              },
               { id: "d", text: "'Social media is totally ruining kids.'" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Academic register", statement: "Formal, precise and hedged language." },
+              {
+                kind: "convention",
+                name: "Academic register",
+                statement: "Formal, precise and hedged language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — option b is precise, qualified and academic.", working: "hedged", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — option b is precise, qualified and academic.",
+                working: "hedged",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(c)** 'Social media may contribute to reduced attention in some adolescents.'",
+            finalAnswer:
+              "**(c)** 'Social media may contribute to reduced attention in some adolescents.'",
             commonErrors: ["Choosing dramatic but imprecise language."],
             examinerNote: "D1 for (b).",
           },
@@ -89,15 +132,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Hedging", statement: "Qualifiers make claims cautious and evidence-based." },
+              {
+                kind: "skill",
+                name: "Hedging",
+                statement:
+                  "Qualifiers make claims cautious and evidence-based.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — A is absolute and unsupported; B is qualified.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'appears', 'possibly' and 'limited' allow uncertainty.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — B offers possible explanation rather than final judgement.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — A is absolute and unsupported; B is qualified.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'appears', 'possibly' and 'limited' allow uncertainty.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — B offers possible explanation rather than final judgement.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Hedging makes the claim cautious, precise and open to evidence; it is more academic because it avoids unsupported absolutes.",
-            commonErrors: ["Thinking hedging makes writing weaker rather than more accurate."],
+            finalAnswer:
+              "Hedging makes the claim cautious, precise and open to evidence; it is more academic because it avoids unsupported absolutes.",
+            commonErrors: [
+              "Thinking hedging makes writing weaker rather than more accurate.",
+            ],
             examinerNote: "Must explain function of hedging.",
           },
         },
@@ -115,15 +181,41 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register transformation", statement: "Replace informal absolutes with precise, qualified academic language." },
+              {
+                kind: "skill",
+                name: "Register transformation",
+                statement:
+                  "Replace informal absolutes with precise, qualified academic language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — removes slang ('kids', 'glued', 'so bad').", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — replaces absolutes ('everyone knows', 'forever') with hedged claims.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — adds qualification and possible explanation.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — maintains meaning while improving precision.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — removes slang ('kids', 'glued', 'so bad').",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — replaces absolutes ('everyone knows', 'forever') with hedged claims.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — adds qualification and possible explanation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — maintains meaning while improving precision.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Academic version uses 'adolescents', 'may', 'some evidence', 'appears' and avoids absolute claims.",
+            finalAnswer:
+              "Academic version uses 'adolescents', 'may', 'some evidence', 'appears' and avoids absolute claims.",
             commonErrors: ["Changing words but keeping unsupported absolutes."],
             examinerNote: "Must identify specific register changes.",
           },
@@ -140,28 +232,95 @@ export const lesson31: Lesson = {
           },
           stem: "Complete the tasks.",
           parts: [
-            { label: "a", prompt: "Rewrite the paragraph in academic register.", marks: 4 },
-            { label: "b", prompt: "Identify two hedging devices you used.", marks: 2 },
-            { label: "c", prompt: "Explain why your version is more precise.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Rewrite the paragraph in academic register.",
+              marks: 4,
+            },
+            {
+              label: "b",
+              prompt: "Identify two hedging devices you used.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why your version is more precise.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Academic transformation", statement: "Precision, hedging and formal structure." },
+              {
+                kind: "skill",
+                name: "Academic transformation",
+                statement: "Precision, hedging and formal structure.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — removes insult and absolutes.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — replaces 'kids' with 'students' or 'adolescents'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — adds hedging and qualification.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — maintains a clear argument.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — identifies two valid hedging devices.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — identifies the second hedging device accurately.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explanation identifies replacement of vague or absolute language.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explanation links precision to evidence and qualification.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — removes insult and absolutes.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — replaces 'kids' with 'students' or 'adolescents'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — adds hedging and qualification.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — maintains a clear argument.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — identifies two valid hedging devices.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — identifies the second hedging device accurately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explanation identifies replacement of vague or absolute language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explanation links precision to evidence and qualification.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) academic rewrite (b) hedging devices (c) precision explanation.",
-            commonErrors: ["Making it formal but still unsupported or absolute."],
-            examinerNote: "Rewrite should sound academic and remain logically careful.",
+            finalAnswer:
+              "(a) academic rewrite (b) hedging devices (c) precision explanation.",
+            commonErrors: [
+              "Making it formal but still unsupported or absolute.",
+            ],
+            examinerNote:
+              "Rewrite should sound academic and remain logically careful.",
           },
         },
         {
@@ -173,20 +332,41 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Kids these days are so lazy, honestly." },
-              { id: "b", text: "Some adolescents may appear disengaged, although the causes are complex." },
-              { id: "c", text: "It's totally obvious that teachers are to blame." },
-              { id: "d", text: "Everyone knows phones are ruining everything." },
+              {
+                id: "b",
+                text: "Some adolescents may appear disengaged, although the causes are complex.",
+              },
+              {
+                id: "c",
+                text: "It's totally obvious that teachers are to blame.",
+              },
+              {
+                id: "d",
+                text: "Everyone knows phones are ruining everything.",
+              },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Academic register", statement: "Formal, precise and cautious language without slang or absolutes." },
+              {
+                kind: "convention",
+                name: "Academic register",
+                statement:
+                  "Formal, precise and cautious language without slang or absolutes.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — (b) is precise, hedged and analytical.", working: "academic", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — (b) is precise, hedged and analytical.",
+                working: "academic",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** Some adolescents may appear disengaged, although the causes are complex.",
+            finalAnswer:
+              "**(b)** Some adolescents may appear disengaged, although the causes are complex.",
             commonErrors: ["Choosing confident-sounding informal language."],
             examinerNote: "D1 for (b).",
           },
@@ -199,7 +379,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "To show awareness of uncertainty and protect accuracy" },
+              {
+                id: "a",
+                text: "To show awareness of uncertainty and protect accuracy",
+              },
               { id: "b", text: "To make the writer seem unsure and weak" },
               { id: "c", text: "To fill space in a paragraph" },
               { id: "d", text: "To avoid using evidence" },
@@ -208,12 +391,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hedging", statement: "Cautious language that reflects uncertainty accurately." },
+              {
+                kind: "definition",
+                name: "Hedging",
+                statement:
+                  "Cautious language that reflects uncertainty accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — hedging signals calibrated confidence, not weakness.", working: "accuracy", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — hedging signals calibrated confidence, not weakness.",
+                working: "accuracy",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(a)** To show awareness of uncertainty and protect accuracy",
+            finalAnswer:
+              "**(a)** To show awareness of uncertainty and protect accuracy",
             commonErrors: ["Seeing hedging as a flaw."],
             examinerNote: "D1 for (b).",
           },
@@ -233,7 +428,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It is too short" },
-              { id: "b", text: "It uses absolute claims and emotional language" },
+              {
+                id: "b",
+                text: "It uses absolute claims and emotional language",
+              },
               { id: "c", text: "It uses the word 'students'" },
               { id: "d", text: "It mentions phones" },
             ],
@@ -241,12 +439,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register diagnosis", statement: "Absolutes ('destroying') and emotion ('terrifying') break academic register." },
+              {
+                kind: "skill",
+                name: "Register diagnosis",
+                statement:
+                  "Absolutes ('destroying') and emotion ('terrifying') break academic register.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'destroying' is absolute; 'terrifying' is emotive.", working: "absolute+emotive", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'destroying' is absolute; 'terrifying' is emotive.",
+                working: "absolute+emotive",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** It uses absolute claims and emotional language",
+            finalAnswer:
+              "**(b)** It uses absolute claims and emotional language",
             commonErrors: ["Focusing on topic rather than register."],
             examinerNote: "D1 for (b).",
           },
@@ -268,10 +478,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Hedge counting", statement: "'May', 'although', 'might' and 'limited' qualify the claim." },
+              {
+                kind: "skill",
+                name: "Hedge counting",
+                statement:
+                  "'May', 'although', 'might' and 'limited' qualify the claim.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'may indicate', 'although', 'limited', 'might vary' = 4.", working: "4", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'may indicate', 'although', 'limited', 'might vary' = 4.",
+                working: "4",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Missing 'might' or 'limited'."],
@@ -286,14 +507,35 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register revision", statement: "Replace absolutes and emotion with precise, cautious claims." },
+              {
+                kind: "skill",
+                name: "Register revision",
+                statement:
+                  "Replace absolutes and emotion with precise, cautious claims.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — removes absolutes 'pointless' and 'everyone'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — replaces with hedged, precise language such as 'may be ineffective for some'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — result is analytical and appropriately cautious.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — removes absolutes 'pointless' and 'everyone'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — replaces with hedged, precise language such as 'may be ineffective for some'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — result is analytical and appropriately cautious.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Example: 'Homework may be ineffective for some students, although its value depends on design and purpose.'",
+            finalAnswer:
+              "Example: 'Homework may be ineffective for some students, although its value depends on design and purpose.'",
             commonErrors: ["Keeping the absolute claim with only minor edits."],
             examinerNote: "Must remove absolutes and add qualification.",
           },
@@ -321,10 +563,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Precision over intensity", statement: "Precise nouns and measured adjectives replace dramatic language." },
+              {
+                kind: "skill",
+                name: "Precision over intensity",
+                statement:
+                  "Precise nouns and measured adjectives replace dramatic language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — B replaces 'terrible disaster' with 'significant disruption'.", working: "precise", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — B replaces 'terrible disaster' with 'significant disruption'.",
+                working: "precise",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** Version B",
             commonErrors: ["Thinking stronger adjectives are more academic."],
@@ -345,15 +598,41 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register correction", statement: "Remove absolutes, slang and vague claims; add precision and evidence." },
+              {
+                kind: "skill",
+                name: "Register correction",
+                statement:
+                  "Remove absolutes, slang and vague claims; add precision and evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — problem 1: absolute 'destroying' and 'no doubt'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — problem 2: slang 'super bad' and vague 'studies show'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — problem 3: weak hedge 'maybe some kids use it fine'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — fix: hedged precise claims with named evidence.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — problem 1: absolute 'destroying' and 'no doubt'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — problem 2: slang 'super bad' and vague 'studies show'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — problem 3: weak hedge 'maybe some kids use it fine'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — fix: hedged precise claims with named evidence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Rewrite with hedging, precise vocabulary and specific evidence.",
+            finalAnswer:
+              "Rewrite with hedging, precise vocabulary and specific evidence.",
             commonErrors: ["Only fixing the slang, not the absolutes."],
             examinerNote: "Must identify multiple register problems.",
           },
@@ -378,11 +657,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register comparison", statement: "Count informal markers versus hedging devices." },
+              {
+                kind: "skill",
+                name: "Register comparison",
+                statement: "Count informal markers versus hedging devices.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'crazy awesome' and 'totally' = 2 informal markers.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'consistent with' and 'although replication is needed' = 2 hedges.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'crazy awesome' and 'totally' = 2 informal markers.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'consistent with' and 'although replication is needed' = 2 hedges.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2 informal; 2 hedges.",
             commonErrors: ["Counting 'the' as a hedge."],
@@ -406,10 +699,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Absolute claims", statement: "'Everyone knows' and 'good for you' are unsupported absolutes." },
+              {
+                kind: "skill",
+                name: "Absolute claims",
+                statement:
+                  "'Everyone knows' and 'good for you' are unsupported absolutes.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Everyone knows' and 'good for you' = 2 absolutes.", working: "2", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Everyone knows' and 'good for you' = 2 absolutes.",
+                working: "2",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Missing 'everyone knows'."],
@@ -433,10 +737,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Verb strength matching", statement: "'Suggest' matches correlational; 'prove' implies causation." },
+              {
+                kind: "skill",
+                name: "Verb strength matching",
+                statement:
+                  "'Suggest' matches correlational; 'prove' implies causation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correlational data support 'suggest', not 'prove'.", working: "suggest", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — correlational data support 'suggest', not 'prove'.",
+                working: "suggest",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** suggest",
             commonErrors: ["Using 'prove' for correlational data."],
@@ -455,27 +770,97 @@ export const lesson31: Lesson = {
           },
           stem: "Read the draft and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Identify three register problems.", marks: 3 },
-            { label: "b", prompt: "Rewrite the first claim academically.", marks: 2 },
-            { label: "c", prompt: "Rewrite the counter-claim academically.", marks: 2 },
-            { label: "d", prompt: "Write a hedged concluding sentence.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Identify three register problems.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Rewrite the first claim academically.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Rewrite the counter-claim academically.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a hedged concluding sentence.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register revision", statement: "Remove slang, absolutes and confrontation; add precision and hedging." },
+              {
+                kind: "skill",
+                name: "Register revision",
+                statement:
+                  "Remove slang, absolutes and confrontation; add precision and hedging.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — problem 1: slang 'kinda', 'tbh', 'fight me'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — problem 2: absolute 'are just better'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — problem 3: emotive 'amazing', 'kill creativity'.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — academic rewrite uses precise causal language.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — removes slang and absolutes.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — counter-claim hedged and precise.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — acknowledges opposing view respectfully.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion uses 'may', 'depends on' or similar hedge.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — problem 1: slang 'kinda', 'tbh', 'fight me'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — problem 2: absolute 'are just better'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — problem 3: emotive 'amazing', 'kill creativity'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — academic rewrite uses precise causal language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — removes slang and absolutes.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — counter-claim hedged and precise.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — acknowledges opposing view respectfully.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion uses 'may', 'depends on' or similar hedge.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) slang; absolute; emotive (b) academic claim (c) hedged counter (d) hedged conclusion.",
+            finalAnswer:
+              "(a) slang; absolute; emotive (b) academic claim (c) hedged counter (d) hedged conclusion.",
             commonErrors: ["Fixing only the slang."],
             examinerNote: "(d) must include hedging.",
           },
@@ -497,18 +882,32 @@ export const lesson31: Lesson = {
               { id: "a", text: "It avoids taking a position" },
               { id: "b", text: "It impresses markers" },
               { id: "c", text: "It makes sentences longer" },
-              { id: "d", text: "It shows the writer's claim matches the strength of the evidence" },
+              {
+                id: "d",
+                text: "It shows the writer's claim matches the strength of the evidence",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Hedging as rigour", statement: "Hedged claims align with evidence strength." },
+              {
+                kind: "principle",
+                name: "Hedging as rigour",
+                statement: "Hedged claims align with evidence strength.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'suggest'/'may' match correlational evidence appropriately.", working: "rigour", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'suggest'/'may' match correlational evidence appropriately.",
+                working: "rigour",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** It shows the writer's claim matches the strength of the evidence",
+            finalAnswer:
+              "**(d)** It shows the writer's claim matches the strength of the evidence",
             commonErrors: ["Seeing caution as indecision."],
             examinerNote: "D1 for (b).",
           },
@@ -518,7 +917,8 @@ export const lesson31: Lesson = {
     {
       id: "mla5-u3-complex-syntax",
       title: "Nominalisation and complex syntax",
-      skill: "Use nominalisation and complex sentences to create academic cohesion and precision.",
+      skill:
+        "Use nominalisation and complex sentences to create academic cohesion and precision.",
       lesson: {
         sections: [
           {
@@ -535,12 +935,20 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Nominalisation", statement: "decide -> decision; fail -> failure; improve -> improvement" },
-          { name: "Complex relationships", statement: "although / because / while / which / that" },
+          {
+            name: "Nominalisation",
+            statement:
+              "decide -> decision; fail -> failure; improve -> improvement",
+          },
+          {
+            name: "Complex relationships",
+            statement: "although / because / while / which / that",
+          },
         ],
         workedExample: {
           problem: "Combine: 'The study failed. The sample was small.'",
-          solution: "'The study's failure may be partly explained by its small sample.'",
+          solution:
+            "'The study's failure may be partly explained by its small sample.'",
         },
       },
       questions: [
@@ -561,10 +969,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Nominalisation", statement: "Conversion of verb/adjective to noun." },
+              {
+                kind: "definition",
+                name: "Nominalisation",
+                statement: "Conversion of verb/adjective to noun.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — nominalisation = verb/adjective to noun.", working: "noun", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — nominalisation = verb/adjective to noun.",
+                working: "noun",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Turning a verb or adjective into a noun",
             commonErrors: ["Confusing nominalisation with simplification."],
@@ -585,14 +1003,35 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Syntax analysis", statement: "Nominalisation creates abstraction; conjunctions show relationship." },
+              {
+                kind: "skill",
+                name: "Syntax analysis",
+                statement:
+                  "Nominalisation creates abstraction; conjunctions show relationship.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — nominalisation: 'failure' from 'failed'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — relationship: possible cause/explanation via 'may be explained by'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — complex sentence integrates two ideas more precisely.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — nominalisation: 'failure' from 'failed'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — relationship: possible cause/explanation via 'may be explained by'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — complex sentence integrates two ideas more precisely.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "'Failure' nominalises 'failed'; complex sentence shows possible causal relationship.",
+            finalAnswer:
+              "'Failure' nominalises 'failed'; complex sentence shows possible causal relationship.",
             commonErrors: ["Missing that 'may' adds uncertainty."],
             examinerNote: "Must identify both nominalisation and relationship.",
           },
@@ -611,15 +1050,41 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Syntactic analysis", statement: "Subordinate clauses add concession, explanation and uncertainty." },
+              {
+                kind: "skill",
+                name: "Syntactic analysis",
+                statement:
+                  "Subordinate clauses add concession, explanation and uncertainty.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Although' signals concession: design was good but effects limited.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'which suggests' adds interpretation: commitment.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'possibly because' offers hedged explanation.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — sentence conveys layered nuance rather than simple cause-effect.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Although' signals concession: design was good but effects limited.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'which suggests' adds interpretation: commitment.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'possibly because' offers hedged explanation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence conveys layered nuance rather than simple cause-effect.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "The sentence uses concession, interpretation and hedged explanation to convey a nuanced, qualified claim.",
+            finalAnswer:
+              "The sentence uses concession, interpretation and hedged explanation to convey a nuanced, qualified claim.",
             commonErrors: ["Treating it as one simple statement."],
             examinerNote: "Must identify multiple layers of meaning.",
           },
@@ -637,27 +1102,85 @@ export const lesson31: Lesson = {
           stem: "Complete the tasks.",
           parts: [
             { label: "a", prompt: "Rewrite using nominalisation.", marks: 2 },
-            { label: "b", prompt: "Add a complex sentence with a subordinate clause.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Add a complex sentence with a subordinate clause.",
+              marks: 3,
+            },
             { label: "c", prompt: "Explain two choices you made.", marks: 3 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Academic syntax production", statement: "Nominalisation and subordination for precision and cohesion." },
+              {
+                kind: "skill",
+                name: "Academic syntax production",
+                statement:
+                  "Nominalisation and subordination for precision and cohesion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — uses nominalisation e.g. 'decision', 'implementation', 'complaints'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — sentence remains clear.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — complex sentence includes subordinate clause.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — relationship between ideas is explicit.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — punctuation and grammar accurate.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains choice 1 accurately.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains choice 2 accurately.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explanation shows how syntax improves precision or flow.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — uses nominalisation e.g. 'decision', 'implementation', 'complaints'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — sentence remains clear.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — complex sentence includes subordinate clause.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — relationship between ideas is explicit.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — punctuation and grammar accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains choice 1 accurately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains choice 2 accurately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explanation shows how syntax improves precision or flow.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) nominalised rewrite (b) complex sentence (c) explanations.",
+            finalAnswer:
+              "(a) nominalised rewrite (b) complex sentence (c) explanations.",
             commonErrors: ["Overusing nominalisation and losing clarity."],
-            examinerNote: "Complexity must serve precision, not obscure meaning.",
+            examinerNote:
+              "Complexity must serve precision, not obscure meaning.",
           },
         },
         {
@@ -668,7 +1191,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Turning an action into a noun, e.g. 'decide' -> 'decision'" },
+              {
+                id: "a",
+                text: "Turning an action into a noun, e.g. 'decide' -> 'decision'",
+              },
               { id: "b", text: "Using only simple sentences" },
               { id: "c", text: "Removing all verbs from a sentence" },
               { id: "d", text: "Adding more adjectives" },
@@ -677,12 +1203,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Nominalisation", statement: "Converting verbs/actions into nouns for denser academic style." },
+              {
+                kind: "definition",
+                name: "Nominalisation",
+                statement:
+                  "Converting verbs/actions into nouns for denser academic style.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — nominalisation turns actions into concepts.", working: "verb->noun", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — nominalisation turns actions into concepts.",
+                working: "verb->noun",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(a)** Turning an action into a noun, e.g. 'decide' -> 'decision'",
+            finalAnswer:
+              "**(a)** Turning an action into a noun, e.g. 'decide' -> 'decision'",
             commonErrors: ["Confusing nominalisation with simplification."],
             examinerNote: "D1 for (a).",
           },
@@ -704,10 +1242,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Concessive connector", statement: "'Although' introduces a concession before the main point." },
+              {
+                kind: "definition",
+                name: "Concessive connector",
+                statement:
+                  "'Although' introduces a concession before the main point.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'although' concedes a point before contrast.", working: "concession", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'although' concedes a point before contrast.",
+                working: "concession",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Concession or contrast",
             commonErrors: ["Confusing concession with cause."],
@@ -737,10 +1286,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clause analysis", statement: "The main clause follows the concessive 'although' clause." },
+              {
+                kind: "skill",
+                name: "Clause analysis",
+                statement:
+                  "The main clause follows the concessive 'although' clause.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'its implementation was inconsistent' is the main claim.", working: "main clause", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'its implementation was inconsistent' is the main claim.",
+                working: "main clause",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** its implementation was inconsistent",
             commonErrors: ["Choosing the concessive clause as main."],
@@ -764,10 +1324,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sentence classification", statement: "Only S4 has a subordinate/concessive clause." },
+              {
+                kind: "skill",
+                name: "Sentence classification",
+                statement: "Only S4 has a subordinate/concessive clause.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — S4 ('Although...') is the only complex sentence = 1.", working: "1", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — S4 ('Although...') is the only complex sentence = 1.",
+                working: "1",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "1",
             commonErrors: ["Counting all four as complex."],
@@ -782,12 +1352,29 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nominalisation", statement: "decide -> decision; fail -> failure; improve -> improvement." },
+              {
+                kind: "skill",
+                name: "Nominalisation",
+                statement:
+                  "decide -> decision; fail -> failure; improve -> improvement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'decide' -> 'decision'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'fail' -> 'failure'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'improve' -> 'improvement'.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'decide' -> 'decision'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — 'fail' -> 'failure'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — 'improve' -> 'improvement'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "decision; failure; improvement",
             commonErrors: ["Using 'decidement' or other non-standard forms."],
@@ -817,13 +1404,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Complex syntax", statement: "Subordination shows causal relationship more precisely." },
+              {
+                kind: "skill",
+                name: "Complex syntax",
+                statement:
+                  "Subordination shows causal relationship more precisely.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — B links cause ('because') to effect explicitly.", working: "subordination", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — B links cause ('because') to effect explicitly.",
+                working: "subordination",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Version B",
-            commonErrors: ["Thinking more sentences always means more clarity."],
+            commonErrors: [
+              "Thinking more sentences always means more clarity.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -835,15 +1435,41 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sentence combining", statement: "Use 'although/while' to concede limitations before the main finding." },
+              {
+                kind: "skill",
+                name: "Sentence combining",
+                statement:
+                  "Use 'although/while' to concede limitations before the main finding.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — combines all three ideas into one sentence.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — uses concessive connector 'although' or 'while'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — main claim ('results were consistent') is preserved as the focus.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — sentence is grammatical and readable.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — combines all three ideas into one sentence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — uses concessive connector 'although' or 'while'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — main claim ('results were consistent') is preserved as the focus.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence is grammatical and readable.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Example: 'Although the study was small and its sample limited, the results were consistent.'",
+            finalAnswer:
+              "Example: 'Although the study was small and its sample limited, the results were consistent.'",
             commonErrors: ["Making the concession the main clause."],
             examinerNote: "Must be one grammatical complex sentence.",
           },
@@ -868,11 +1494,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sentence classification", statement: "Count sentences with subordinate clauses versus simple ones." },
+              {
+                kind: "skill",
+                name: "Sentence classification",
+                statement:
+                  "Count sentences with subordinate clauses versus simple ones.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — S2 and S4 are subordinated = 2.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — S1 and S3 are simple = 2.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — S2 and S4 are subordinated = 2.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — S1 and S3 are simple = 2.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2 subordinated; 2 simple.",
             commonErrors: ["Counting S3 as complex because it is short."],
@@ -896,10 +1536,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Nominalisation benefit", statement: "Denser style + analytical tone." },
+              {
+                kind: "definition",
+                name: "Nominalisation benefit",
+                statement: "Denser style + analytical tone.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'denser' and 'more analytical' = 2 benefits.", working: "2", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'denser' and 'more analytical' = 2 benefits.",
+                working: "2",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'academic' as a benefit."],
@@ -923,10 +1573,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Connector selection", statement: "'Although' marks concession; 'because' marks cause." },
+              {
+                kind: "skill",
+                name: "Connector selection",
+                statement:
+                  "'Although' marks concession; 'because' marks cause.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'although' introduces conceded contrast.", working: "although", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'although' introduces conceded contrast.",
+                working: "although",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** although",
             commonErrors: ["Choosing a causal connector for concession."],
@@ -945,27 +1606,97 @@ export const lesson31: Lesson = {
           },
           stem: "Read the sentences and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Combine J1 and J2 to show cause using 'because' or 'due to'.", marks: 2 },
-            { label: "b", prompt: "Combine J3 and J4 to show concession using 'although' or 'while'.", marks: 2 },
-            { label: "c", prompt: "Nominalise 'fail' and 'publish' to create a denser sentence.", marks: 2 },
-            { label: "d", prompt: "Write one sentence combining all four ideas.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Combine J1 and J2 to show cause using 'because' or 'due to'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Combine J3 and J4 to show concession using 'although' or 'while'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Nominalise 'fail' and 'publish' to create a denser sentence.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write one sentence combining all four ideas.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Syntactic transformation", statement: "Subordination, concession and nominalisation." },
+              {
+                kind: "skill",
+                name: "Syntactic transformation",
+                statement: "Subordination, concession and nominalisation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — causal connector used correctly.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — sentence is grammatical.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — concessive connector used correctly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — sentence is grammatical.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — 'failure' and 'publication' used correctly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — denser sentence is grammatical.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — all four ideas combined coherently.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — relationships (cause/concession) are clear.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — causal connector used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — sentence is grammatical.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — concessive connector used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — sentence is grammatical.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — 'failure' and 'publication' used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — denser sentence is grammatical.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — all four ideas combined coherently.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — relationships (cause/concession) are clear.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) causal combine (b) concessive combine (c) nominalised (d) full combination.",
+            finalAnswer:
+              "(a) causal combine (b) concessive combine (c) nominalised (d) full combination.",
             commonErrors: ["Losing ideas when combining."],
             examinerNote: "Each part must preserve meaning.",
           },
@@ -985,7 +1716,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It is too formal" },
-              { id: "b", text: "It is so complex the main point is hard to find" },
+              {
+                id: "b",
+                text: "It is so complex the main point is hard to find",
+              },
               { id: "c", text: "It is too short" },
               { id: "d", text: "It uses too much evidence" },
             ],
@@ -993,12 +1727,23 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Clarity over complexity", statement: "Complexity should serve meaning, not display." },
+              {
+                kind: "principle",
+                name: "Clarity over complexity",
+                statement: "Complexity should serve meaning, not display.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — nested clauses bury the main claim.", working: "clarity", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — nested clauses bury the main claim.",
+                working: "clarity",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** It is so complex the main point is hard to find",
+            finalAnswer:
+              "**(b)** It is so complex the main point is hard to find",
             commonErrors: ["Thinking longer = more academic."],
             examinerNote: "D1 for (b).",
           },

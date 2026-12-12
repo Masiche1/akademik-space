@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable } from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "cieiacct-u1-lesson-1-1",
@@ -47,14 +48,89 @@ export const lesson11: Lesson = {
           {
             heading: "From bookkeeping to accounting",
             body: "**Bookkeeping** is the mechanical recording of transactions — writing them in day books and ledgers. **Accounting** goes further: it classifies, summarises and analyses those records into financial statements that answer questions like 'Is the business profitable?' and 'Can it pay its debts?'",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                {
+                  title: "Record",
+                  detail:
+                    "Bookkeeping — enter transactions in books of prime entry",
+                  icon: "book-open",
+                },
+                {
+                  title: "Classify",
+                  detail: "Sort into ledger accounts — sales, expenses, assets",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Summarise",
+                  detail: "Total the ledgers into financial statements",
+                  icon: "calculator",
+                },
+                {
+                  title: "Analyse",
+                  detail: "Interpret figures — ratios, trends, comparisons",
+                  icon: "brain",
+                },
+                {
+                  title: "Report",
+                  detail:
+                    "Issue income statement and statement of financial position",
+                  icon: "database",
+                },
+                {
+                  title: "Decide",
+                  detail: "Owners, managers and lenders act on the information",
+                  icon: "check-circle",
+                },
+              ],
+              caption:
+                "Bookkeeping covers only the first stage; accounting runs the whole chain.",
+            },
           },
           {
             heading: "Purposes of accounting",
             body: "Accounting serves several purposes: (1) **recording** transactions systematically; (2) **measuring** profit or loss; (3) **reporting** results to stakeholders; (4) **controlling** the business by comparing actual with planned figures; and (5) **planning** future decisions such as pricing, expansion or borrowing.",
+            figure: acctTable(
+              ["Purpose", "What it means in practice"],
+              [
+                [
+                  "Recording",
+                  "Every transaction entered systematically in books of prime entry",
+                ],
+                ["Measuring", "Calculate profit or loss for the period"],
+                ["Reporting", "Produce financial statements for stakeholders"],
+                ["Controlling", "Compare actual with budgeted figures"],
+                [
+                  "Planning",
+                  "Inform pricing, expansion and borrowing decisions",
+                ],
+              ],
+              { caption: "The five purposes of accounting." },
+            ),
           },
           {
             heading: "Users of accounting information",
             body: "Different stakeholders need different information: **owners** want profit and return on investment; **managers** need data to run operations; **lenders and suppliers** want to know the business can repay debts; **employees** want job security and wage levels; the **government** needs information for tax and economic policy; **customers** may want to know a firm is viable.",
+            figure: acctTable(
+              ["User", "Main question they ask"],
+              [
+                [
+                  "Owners / shareholders",
+                  "Is it profitable? Is my investment safe?",
+                ],
+                ["Managers", "How is each part of the business performing?"],
+                ["Lenders and suppliers", "Can the business repay its debts?"],
+                [
+                  "Employees",
+                  "Is the business secure? Can we afford pay rises?",
+                ],
+                ["Government", "How much tax is due? What do statistics show?"],
+                ["Customers", "Will this firm still be trading next year?"],
+              ],
+              { caption: "One set of records, many different questions." },
+            ),
           },
         ],
         keyFormulas: [
@@ -308,7 +384,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "(b) A bank that has lent money to the business.",
-            commonErrors: ["Choosing the owner — owners focus on profit, not loan security."],
+            commonErrors: [
+              "Choosing the owner — owners focus on profit, not loan security.",
+            ],
           },
         },
         {
@@ -382,7 +460,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "Any two valid decisions, e.g. pricing, expansion, borrowing or cost control.",
-            commonErrors: ["Repeating 'to know the profit' without a decision."],
+            commonErrors: [
+              "Repeating 'to know the profit' without a decision.",
+            ],
           },
         },
         {
@@ -421,7 +501,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "(b) Assess tax liabilities and compile statistics.",
-            commonErrors: ["Thinking the government regulates prices directly from accounts."],
+            commonErrors: [
+              "Thinking the government regulates prices directly from accounts.",
+            ],
           },
         },
         {
@@ -539,7 +621,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "(a) Profit measurement, legal/tax needs, control. (b) Informal records may suffice briefly but cannot replace proper records.",
-            commonErrors: ["One-sided answers that never weigh the counter-argument."],
+            commonErrors: [
+              "One-sided answers that never weigh the counter-argument.",
+            ],
           },
         },
         {
@@ -565,8 +649,7 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Bookkeeping",
-                statement:
-                  "Bookkeeping is the recording stage of accounting.",
+                statement: "Bookkeeping is the recording stage of accounting.",
               },
             ],
             steps: [
@@ -578,7 +661,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "(a) Systematic recording of transactions.",
-            commonErrors: ["Confusing bookkeeping with the full accounting process."],
+            commonErrors: [
+              "Confusing bookkeeping with the full accounting process.",
+            ],
           },
         },
         {
@@ -618,7 +703,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "Competitors learn sales, profit and position, which can shape their own competitive strategy.",
-            commonErrors: ["Assuming accounts are confidential to the owner only."],
+            commonErrors: [
+              "Assuming accounts are confidential to the owner only.",
+            ],
           },
         },
         {
@@ -658,7 +745,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "(b) Preparing a budget for expansion.",
-            commonErrors: ["Confusing routine recording or payment with planning."],
+            commonErrors: [
+              "Confusing routine recording or payment with planning.",
+            ],
           },
         },
         {
@@ -698,7 +787,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "Accounts diagnose the difficulty, guide corrective action and support negotiations with lenders.",
-            commonErrors: ["Saying only 'it shows the business is losing money' without the response."],
+            commonErrors: [
+              "Saying only 'it shows the business is losing money' without the response.",
+            ],
           },
         },
         {
@@ -810,7 +901,79 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "Standard rules give comparability and objectivity, which users need for decisions.",
-            commonErrors: ["Saying 'it is the law' without the comparability reason."],
+            commonErrors: [
+              "Saying 'it is the law' without the comparability reason.",
+            ],
+          },
+        },
+        {
+          id: "cieiacct-u1-role-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Complete the table: state which financial statement each user relies on most.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why a bank manager would be more interested in the statement of financial position than the income statement when deciding whether to lend.",
+              marks: 2,
+            },
+          ],
+          stem: "Different stakeholders use different parts of a business's accounts.",
+          figure: acctTable(
+            ["User", "Main interest", "Report used"],
+            [
+              [
+                "Owner / manager",
+                "Is the business profitable?",
+                "Income statement",
+              ],
+              ["Bank manager", "Can debts be repaid?", "?"],
+              ["Government", "How much tax is due?", "?"],
+              ["Supplier", "Will I be paid on time?", "?"],
+            ],
+            { title: "Users and their information needs" },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "User needs",
+                statement:
+                  "Each stakeholder reads the statement that answers their question.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Bank manager → statement of financial position (liquidity/assets); government → income statement (profit for tax); supplier → statement of financial position (ability to pay).",
+                marks: 2,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Lending decisions depend on whether the business can repay — that depends on assets vs liabilities (liquidity), which the statement of financial position shows.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The income statement shows profit, not whether cash will be available to service the loan.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Bank → SOFP; government → income statement; supplier → SOFP. (b) Repayment depends on liquidity — assets vs liabilities — shown in the SOFP.",
           },
         },
       ],

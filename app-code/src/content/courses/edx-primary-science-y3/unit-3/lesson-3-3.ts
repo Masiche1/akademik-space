@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, moonPhasesFigure, plantFigure, solarSystemFigure, soundFigure } from "../figures.ts";
 
 export const lesson313: Lesson = {
   id: "edps3-u3-lesson-3-3",
@@ -22,10 +23,12 @@ export const lesson313: Lesson = {
           {
             heading: "Pitch and volume",
             body: "**Pitch** = high/low (whistle vs drum). **Volume** = loud/quiet (shout vs whisper). Faster vibrations = higher pitch; bigger vibrations = louder volume.",
+            figure: soundFigure({ caption: "Pitch and volume" }),
           },
           {
             heading: "Sound travel",
             body: "Sound needs a **medium** (air, water, solid) — it travels as vibrations. It can't travel through a vacuum (space). Sound reflects off surfaces creating echoes.",
+            figure: soundFigure({ caption: "Sound travel" }),
           },
         ],
         keyFormulas: [
@@ -37,6 +40,7 @@ export const lesson313: Lesson = {
           problem: "Why can't we hear sound in space?",
           solution:
             "Space is a vacuum — no medium for sound to travel through.",
+          figure: soundFigure({ caption: "Why can't we hear sound in space?" }),
         },
       },
       questions: [
@@ -178,10 +182,12 @@ export const lesson313: Lesson = {
           {
             heading: "Earth's movements",
             body: "Earth **rotates** (spins) on its axis → causes **day and night**. Earth **revolves** (orbits) the Sun → causes **seasons** (combined with tilted axis). Moon orbits Earth → causes **lunar phases**.",
+            figure: moonPhasesFigure({ caption: "Earth's movements" }),
           },
           {
             heading: "Solar system",
             body: "Sun at centre; 8 planets orbit it: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Earth is 3rd from Sun — the only known planet with life. Moon is Earth's natural satellite.",
+            figure: plantFigure({ caption: "Solar system" }),
           },
         ],
         keyFormulas: [
@@ -193,6 +199,7 @@ export const lesson313: Lesson = {
           problem: "What causes day and night?",
           solution:
             "Earth's rotation — the side facing the Sun has day, the other night.",
+          figure: solarSystemFigure({ caption: "What causes day and night?" }),
         },
       },
       questions: [
@@ -319,6 +326,42 @@ export const lesson313: Lesson = {
             finalAnswer:
               "As Moon orbits Earth, we see different amounts of its sunlit side — new, crescent, full, gibbous phases",
             commonErrors: ["No orbit/sunlight link."],
+          },
+        },
+        {
+          id: "edps3-u3-ea-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Sound and Earth Space — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { processFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson142: Lesson = {
   id: "cial-m-u4-lesson-4-2",
@@ -45,6 +46,22 @@ export const lesson142: Lesson = {
           {
             heading: "Substitution steps",
             body: "1) Identify u and du. 2) Rewrite integrand entirely in u. 3) Integrate. 4) Substitute back. For definite integrals, either change limits to u or revert to x before evaluating.",
+            figure: processFigure(
+              [
+                {
+                  title: "Choose $u$ and $du$",
+                  subtitle: "inner function + its derivative",
+                },
+                { title: "Rewrite in $u$", subtitle: "no $x$ left" },
+                { title: "Integrate in $u$", subtitle: "$\\int f(u)\\,du$" },
+                { title: "Substitute back", subtitle: "and fix limits" },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Substitution turns a composite integral into a simpler one.",
+              },
+            ),
           },
           {
             heading: "Common patterns",
@@ -62,6 +79,18 @@ export const lesson142: Lesson = {
           problem: "Find $\\int x(x^2+4)^5\\,dx$.",
           solution:
             "Let $u=x^2+4$, $du=2x\\,dx$. Integral $= \\frac{1}{2}\\int u^5\\,du = \\frac{u^6}{12} = \\frac{(x^2+4)^6}{12}+c$.",
+          figure: processFigure(
+            [
+              { title: "$u=x^2+4$", subtitle: "$du=2x\\,dx$" },
+              { title: "$\\frac12\\int u^5\\,du$", subtitle: "rewritten" },
+              { title: "$\\frac{u^6}{12}+c$", subtitle: "integrated" },
+              {
+                title: "$\\frac{(x^2+4)^6}{12}+c$",
+                subtitle: "back in $x$",
+              },
+            ],
+            { caption: "Substitution chain for $\\int x(x^2+4)^5\\,dx$." },
+          ),
         },
       },
       questions: [
@@ -271,18 +300,22 @@ export const lesson142: Lesson = {
               {
                 kind: "technique",
                 name: "Substitution",
-                statement: "Choose $u$ = inner function whose derivative $2x$ appears in the integrand.",
+                statement:
+                  "Choose $u$ = inner function whose derivative $2x$ appears in the integrand.",
               },
             ],
             steps: [
               {
-                reasoning: "$u = x^2 + 1$ gives $du = 2x\\,dx$, matching the $x$ factor.",
+                reasoning:
+                  "$u = x^2 + 1$ gives $du = 2x\\,dx$, matching the $x$ factor.",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "**(b)** $u = x^2 + 1$",
-            commonErrors: ["Choosing $u = x$ which leaves $(x^2+1)^5$ unhelpful."],
+            commonErrors: [
+              "Choosing $u = x$ which leaves $(x^2+1)^5$ unhelpful.",
+            ],
           },
         },
         {
@@ -321,7 +354,9 @@ export const lesson142: Lesson = {
               },
             ],
             finalAnswer: "$\\frac{(x^2+1)^4}{4} + c$",
-            commonErrors: ["Dividing by wrong power — $\\frac{u^4}{4}$, not $\\frac{u^3}{3}$."],
+            commonErrors: [
+              "Dividing by wrong power — $\\frac{u^4}{4}$, not $\\frac{u^3}{3}$.",
+            ],
           },
         },
         {
@@ -369,12 +404,14 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Write $5x^2\\,dx = \\frac{5}{3}du$: $\\frac{5}{3}\\int u^4\\,du$.",
+                reasoning:
+                  "Write $5x^2\\,dx = \\frac{5}{3}du$: $\\frac{5}{3}\\int u^4\\,du$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$= \\frac{5}{3} \\times \\frac{u^5}{5} = \\frac{u^5}{3}$.",
+                reasoning:
+                  "$= \\frac{5}{3} \\times \\frac{u^5}{5} = \\frac{u^5}{3}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -413,7 +450,8 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\frac{1}{2}\\int u^{-1/2}\\,du = u^{1/2} = \\sqrt{x^2+4} + c$.",
+                reasoning:
+                  "$\\frac{1}{2}\\int u^{-1/2}\\,du = u^{1/2} = \\sqrt{x^2+4} + c$.",
                 working: "\\sqrt{x^2+4}",
                 marks: 1,
                 markCode: "M",
@@ -425,7 +463,9 @@ export const lesson142: Lesson = {
               },
             ],
             finalAnswer: "$\\sqrt{x^2+4} + c$",
-            commonErrors: ["Forgetting the $\\frac{1}{2}$ from $du = 2x\\,dx$."],
+            commonErrors: [
+              "Forgetting the $\\frac{1}{2}$ from $du = 2x\\,dx$.",
+            ],
           },
         },
         {
@@ -482,7 +522,8 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Let $u = x^2$, $du = 2x\\,dx$ so $x\\,dx = \\frac{1}{2}du$.",
+                reasoning:
+                  "Let $u = x^2$, $du = 2x\\,dx$ so $x\\,dx = \\frac{1}{2}du$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -503,7 +544,9 @@ export const lesson142: Lesson = {
               },
             ],
             finalAnswer: "$-\\frac{1}{2}\\cos(x^2) + c$",
-            commonErrors: ["Missing the $\\frac{1}{2}$ factor or wrong trig integral."],
+            commonErrors: [
+              "Missing the $\\frac{1}{2}$ factor or wrong trig integral.",
+            ],
           },
         },
         {
@@ -531,7 +574,8 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Derivative of $\\ln|f(x)|$ is $\\frac{f'(x)}{f(x)}$.",
+                reasoning:
+                  "Derivative of $\\ln|f(x)|$ is $\\frac{f'(x)}{f(x)}$.",
                 working: "\\ln|f(x)|",
                 marks: 1,
                 markCode: "M",
@@ -560,12 +604,14 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$u = x^2 + 3$, $du = 2x\\,dx$; limits $u = 4$ to $7$.",
+                reasoning:
+                  "$u = x^2 + 3$, $du = 2x\\,dx$; limits $u = 4$ to $7$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$\\int_4^7 \\frac{du}{u} = [\\ln u]_4^7 = \\ln 7 - \\ln 4 = \\ln\\frac{7}{4}$.",
+                reasoning:
+                  "$\\int_4^7 \\frac{du}{u} = [\\ln u]_4^7 = \\ln 7 - \\ln 4 = \\ln\\frac{7}{4}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -609,7 +655,8 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$u = x^2 + 1$ gives $du = 2x\\,dx$ — matches perfectly.",
+                reasoning:
+                  "$u = x^2 + 1$ gives $du = 2x\\,dx$ — matches perfectly.",
                 working: "u = x^2 + 1",
                 marks: 1,
                 markCode: "M",
@@ -652,7 +699,8 @@ export const lesson142: Lesson = {
               {
                 kind: "technique",
                 name: "Substitution",
-                statement: "Recognise $f'(x)[f(x)]^n$ and $\\frac{f'(x)}{f(x)}$ patterns.",
+                statement:
+                  "Recognise $f'(x)[f(x)]^n$ and $\\frac{f'(x)}{f(x)}$ patterns.",
               },
             ],
             steps: [
@@ -670,7 +718,8 @@ export const lesson142: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$u = x^2 + 1$: $\\int \\frac{1}{2}u^{-2}du = -\\frac{1}{2u}$.",
+                reasoning:
+                  "$u = x^2 + 1$: $\\int \\frac{1}{2}u^{-2}du = -\\frac{1}{2u}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -735,13 +784,15 @@ export const lesson142: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "When $du$ appears (as a constant multiple) in the integrand.",
+                reasoning:
+                  "When $du$ appears (as a constant multiple) in the integrand.",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "b",
-                reasoning: "$u = x^3 - 1$, $du = 3x^2dx$: $\\int u^5du = \\frac{u^6}{6}$.",
+                reasoning:
+                  "$u = x^3 - 1$, $du = 3x^2dx$: $\\int u^5du = \\frac{u^6}{6}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -759,7 +810,8 @@ export const lesson142: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$u = x^2 + 9$: $\\frac{1}{2}\\int u^{1/2}du = \\frac{1}{3}u^{3/2}$.",
+                reasoning:
+                  "$u = x^2 + 9$: $\\frac{1}{2}\\int u^{1/2}du = \\frac{1}{3}u^{3/2}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -783,7 +835,8 @@ export const lesson142: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "$\\int_1^2 2u(u-1)du = \\left[\\frac{2u^3}{3} - u^2\\right]_1^2 = \\frac{5}{3}$.",
+                reasoning:
+                  "$\\int_1^2 2u(u-1)du = \\left[\\frac{2u^3}{3} - u^2\\right]_1^2 = \\frac{5}{3}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -796,6 +849,63 @@ export const lesson142: Lesson = {
             ],
             finalAnswer:
               "(a) du present (b) (x³−1)⁶/6+c (c) (x²+9)^{3/2}/3+c (d) 5/3",
+          },
+        },
+        {
+          id: "cial-m-u4-sub-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows values of $u = x^2 + 4$ for $x = 0, 1, 2$. For the definite integral $\\int_0^2 2x(x^2+4)^2\\,dx$, the substitution $u = x^2 + 4$ is used. Write down the lower and upper limits of the integral in terms of $u$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Values of $u = x^2 + 4$",
+                columns: ["$x$", "$u$"],
+                rows: [
+                  ["0", "4"],
+                  ["1", "5"],
+                  ["2", "8"],
+                ],
+              },
+            ],
+            caption: "Limits in $u$ come from the limits in $x$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "lower u", answer: 4 },
+              { label: "upper u", answer: 8 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Limits under substitution",
+                statement:
+                  "When $u=g(x)$, convert each $x$-limit by substituting into $u$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "At $x=0$: $u=4$; at $x=2$: $u=8$.",
+                working: "u: 4 \\to 8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "New integral: $\\int_4^8 u^2\\,du$ (since $2x\\,dx=du$).",
+                working: "\\int_4^8 u^2\\,du",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Lower limit $4$, upper limit $8$",
+            commonErrors: [
+              "Keeping the $x$-limits $0$ and $2$ in the $u$-integral.",
+            ],
           },
         },
       ],
@@ -817,6 +927,22 @@ export const lesson142: Lesson = {
           {
             heading: "Integrating the result",
             body: "$\\int \\frac{A}{x-a}dx = A\\ln|x-a|$. For $\\frac{Ax+B}{x^2+c}$, split into derivative-of-denominator part ($\\ln$) and arctan part.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title:
+                    "Cover-up values for $\\frac{1}{x^2-1}=\\frac{A}{x-1}+\\frac{B}{x+1}$",
+                  columns: ["substitute", "result"],
+                  rows: [
+                    ["$x=1$", "$A=\\frac12$"],
+                    ["$x=-1$", "$B=-\\frac12$"],
+                  ],
+                },
+              ],
+              caption:
+                "Each constant is found by substituting the root of the *other* denominator.",
+            },
           },
         ],
         keyFormulas: [
@@ -833,6 +959,20 @@ export const lesson142: Lesson = {
           problem: "Find $\\int \\frac{1}{x^2-1}\\,dx$.",
           solution:
             "$\\frac{1}{(x-1)(x+1)} = \\frac{A}{x-1} + \\frac{B}{x+1}$. A=1/2, B=-1/2. Integral = $\\frac{1}{2}\\ln|x-1| - \\frac{1}{2}\\ln|x+1| + c$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cover-up for $\\frac{1}{x^2-1}$",
+                columns: ["substitute", "constant"],
+                rows: [
+                  ["$x=1$", "$A=\\frac12$"],
+                  ["$x=-1$", "$B=-\\frac12$"],
+                ],
+              },
+            ],
+            caption: "$\\frac{1}{x^2-1}=\\frac{1/2}{x-1}-\\frac{1/2}{x+1}$.",
+          },
         },
       },
       questions: [
@@ -1068,7 +1208,8 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$x^2 - 4 = (x-2)(x+2)$ — two distinct linear factors.",
+                reasoning:
+                  "$x^2 - 4 = (x-2)(x+2)$ — two distinct linear factors.",
                 working: "\\frac{A}{x-2} + \\frac{B}{x+2}",
                 marks: 1,
                 markCode: "M",
@@ -1098,7 +1239,8 @@ export const lesson142: Lesson = {
               {
                 kind: "technique",
                 name: "Partial fractions",
-                statement: "$A = \\frac{5}{0+1} = 5$; $B = \\frac{5}{-1+0} = -5$ by cover-up.",
+                statement:
+                  "$A = \\frac{5}{0+1} = 5$; $B = \\frac{5}{-1+0} = -5$ by cover-up.",
               },
             ],
             steps: [
@@ -1116,7 +1258,9 @@ export const lesson142: Lesson = {
               },
             ],
             finalAnswer: "$\\frac{5}{x} - \\frac{5}{x+1}$",
-            commonErrors: ["Same sign on both constants — check by substituting back."],
+            commonErrors: [
+              "Same sign on both constants — check by substituting back.",
+            ],
           },
         },
         {
@@ -1133,12 +1277,14 @@ export const lesson142: Lesson = {
               {
                 kind: "technique",
                 name: "Cover-up method",
-                statement: "Set $x$ equal to each root to isolate each constant.",
+                statement:
+                  "Set $x$ equal to each root to isolate each constant.",
               },
             ],
             steps: [
               {
-                reasoning: "Set $x = 1$: $A = \\frac{7}{1+2} = \\frac{7}{3} \\approx 2.333$.",
+                reasoning:
+                  "Set $x = 1$: $A = \\frac{7}{1+2} = \\frac{7}{3} \\approx 2.333$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1163,7 +1309,8 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$x = 1$: $4A = 4 \\Rightarrow A = 1$; $x = -3$: $-4B = 4 \\Rightarrow B = -1$.",
+                reasoning:
+                  "$x = 1$: $4A = 4 \\Rightarrow A = 1$; $x = -3$: $-4B = 4 \\Rightarrow B = -1$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1173,7 +1320,8 @@ export const lesson142: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Verify: $\\frac{(x+3) - (x-1)}{(x-1)(x+3)} = \\frac{4}{(x-1)(x+3)}$.",
+                reasoning:
+                  "Verify: $\\frac{(x+3) - (x-1)}{(x-1)(x+3)} = \\frac{4}{(x-1)(x+3)}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1214,12 +1362,14 @@ export const lesson142: Lesson = {
               {
                 kind: "technique",
                 name: "Partial fractions",
-                statement: "$\\frac{1}{6(x-3)} - \\frac{1}{6(x+3)}$ integrates to $\\frac{1}{6}\\ln|\\frac{x-3}{x+3}|$.",
+                statement:
+                  "$\\frac{1}{6(x-3)} - \\frac{1}{6(x+3)}$ integrates to $\\frac{1}{6}\\ln|\\frac{x-3}{x+3}|$.",
               },
             ],
             steps: [
               {
-                reasoning: "$A = \\frac{1}{6}, B = -\\frac{1}{6}$; integrate each term.",
+                reasoning:
+                  "$A = \\frac{1}{6}, B = -\\frac{1}{6}$; integrate each term.",
                 working: "\\frac{1}{6}\\ln|\\frac{x-3}{x+3}|",
                 marks: 1,
                 markCode: "M",
@@ -1230,8 +1380,11 @@ export const lesson142: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "$\\frac{1}{6}\\ln\\left|\\frac{x-3}{x+3}\\right| + c$",
-            commonErrors: ["Dropping the $\\frac{1}{6}$ coefficient or absolute values."],
+            finalAnswer:
+              "$\\frac{1}{6}\\ln\\left|\\frac{x-3}{x+3}\\right| + c$",
+            commonErrors: [
+              "Dropping the $\\frac{1}{6}$ coefficient or absolute values.",
+            ],
           },
         },
         {
@@ -1253,12 +1406,14 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\frac{1}{(x+1)(x+2)} = \\frac{1}{x+1} - \\frac{1}{x+2}$.",
+                reasoning:
+                  "$\\frac{1}{(x+1)(x+2)} = \\frac{1}{x+1} - \\frac{1}{x+2}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$\\left[\\ln\\frac{x+1}{x+2}\\right]_0^1 = \\ln\\frac{2}{3} - \\ln\\frac{1}{2} = \\ln\\frac{4}{3}$.",
+                reasoning:
+                  "$\\left[\\ln\\frac{x+1}{x+2}\\right]_0^1 = \\ln\\frac{2}{3} - \\ln\\frac{1}{2} = \\ln\\frac{4}{3}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1288,17 +1443,20 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$A = \\frac{1}{4}, B = -\\frac{1}{4}$: $\\frac{1}{4(x-2)} - \\frac{1}{4(x+2)}$.",
+                reasoning:
+                  "$A = \\frac{1}{4}, B = -\\frac{1}{4}$: $\\frac{1}{4(x-2)} - \\frac{1}{4(x+2)}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$\\int = \\frac{1}{4}\\ln|x-2| - \\frac{1}{4}\\ln|x+2|$.",
+                reasoning:
+                  "$\\int = \\frac{1}{4}\\ln|x-2| - \\frac{1}{4}\\ln|x+2|$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$= \\frac{1}{4}\\ln\\left|\\frac{x-2}{x+2}\\right|$.",
+                reasoning:
+                  "$= \\frac{1}{4}\\ln\\left|\\frac{x-2}{x+2}\\right|$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1308,8 +1466,11 @@ export const lesson142: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "$\\frac{1}{4}\\ln\\left|\\frac{x-2}{x+2}\\right| + c$",
-            commonErrors: ["Forgetting absolute values or the $\\frac{1}{4}$ factor."],
+            finalAnswer:
+              "$\\frac{1}{4}\\ln\\left|\\frac{x-2}{x+2}\\right| + c$",
+            commonErrors: [
+              "Forgetting absolute values or the $\\frac{1}{4}$ factor.",
+            ],
           },
         },
         {
@@ -1335,7 +1496,8 @@ export const lesson142: Lesson = {
               {
                 kind: "technique",
                 name: "Proper fraction",
-                statement: "Partial fractions require a proper rational function.",
+                statement:
+                  "Partial fractions require a proper rational function.",
               },
             ],
             steps: [
@@ -1368,12 +1530,14 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\frac{1}{x(x+1)} = \\frac{1}{x} - \\frac{1}{x+1}$.",
+                reasoning:
+                  "$\\frac{1}{x(x+1)} = \\frac{1}{x} - \\frac{1}{x+1}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$\\left[\\ln\\frac{x}{x+1}\\right]_1^3 = \\ln\\frac{3}{4} - \\ln\\frac{1}{2}$.",
+                reasoning:
+                  "$\\left[\\ln\\frac{x}{x+1}\\right]_1^3 = \\ln\\frac{3}{4} - \\ln\\frac{1}{2}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1429,7 +1593,8 @@ export const lesson142: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Factor $(x-2)(x-3)$; cover-up gives $A = -1$ at $x=2$, $B = 1$ at $x=3$.",
+                reasoning:
+                  "Factor $(x-2)(x-3)$; cover-up gives $A = -1$ at $x=2$, $B = 1$ at $x=3$.",
                 working: "-\\frac{1}{x-2} + \\frac{1}{x-3}",
                 marks: 1,
                 markCode: "M",
@@ -1478,7 +1643,8 @@ export const lesson142: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "$A = 2, B = -2$: $\\frac{2}{x-1} - \\frac{2}{x+2}$.",
+                reasoning:
+                  "$A = 2, B = -2$: $\\frac{2}{x-1} - \\frac{2}{x+2}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1490,7 +1656,8 @@ export const lesson142: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$\\frac{1}{8}\\ln\\left|\\frac{x-4}{x+4}\\right| + c$.",
+                reasoning:
+                  "$\\frac{1}{8}\\ln\\left|\\frac{x-4}{x+4}\\right| + c$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1513,7 +1680,8 @@ export const lesson142: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "(a) 2/(x-1)-2/(x+2) (b) (1/8)ln|(x-4)/(x+4)|+c (c) A ln|x-a|+c",
+            finalAnswer:
+              "(a) 2/(x-1)-2/(x+2) (b) (1/8)ln|(x-4)/(x+4)|+c (c) A ln|x-a|+c",
           },
         },
         {
@@ -1549,13 +1717,15 @@ export const lesson142: Lesson = {
               {
                 kind: "technique",
                 name: "Partial fractions",
-                statement: "Decompose + integrate; check proper fraction first.",
+                statement:
+                  "Decompose + integrate; check proper fraction first.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Rational function with factorisable denominator, numerator degree < denominator.",
+                reasoning:
+                  "Rational function with factorisable denominator, numerator degree < denominator.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1579,7 +1749,8 @@ export const lesson142: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$\\frac{1}{6}\\ln\\left|\\frac{x-3}{x+3}\\right| + c$.",
+                reasoning:
+                  "$\\frac{1}{6}\\ln\\left|\\frac{x-3}{x+3}\\right| + c$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1597,13 +1768,15 @@ export const lesson142: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "$A = \\frac{3}{2}, B = \\frac{1}{2}$: $\\frac{3}{2(x-1)} + \\frac{1}{2(x+1)}$.",
+                reasoning:
+                  "$A = \\frac{3}{2}, B = \\frac{1}{2}$: $\\frac{3}{2(x-1)} + \\frac{1}{2(x+1)}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "d",
-                reasoning: "$\\int = \\frac{3}{2}\\ln|x-1| + \\frac{1}{2}\\ln|x+1| + c$.",
+                reasoning:
+                  "$\\int = \\frac{3}{2}\\ln|x-1| + \\frac{1}{2}\\ln|x+1| + c$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1616,6 +1789,61 @@ export const lesson142: Lesson = {
             ],
             finalAnswer:
               "(a) rational+factorisable (b) 4/(3(x-1))+5/(3(x+2)) (c) (1/6)ln|(x-3)/(x+3)|+c (d) (3/2)ln|x-1|+(1/2)ln|x+1|+c",
+          },
+        },
+        {
+          id: "cial-m-u4-pf-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the cover-up values used to write $\\frac{1}{x^2 - x - 2}$ as $\\frac{A}{x-2} + \\frac{B}{x+1}$. Write down the values of $A$ and $B$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cover-up for $\\frac{1}{(x-2)(x+1)}$",
+                columns: ["substitute", "constant"],
+                rows: [
+                  ["$x=2$", "$A=\\frac13$"],
+                  ["$x=-1$", "$B=-\\frac13$"],
+                ],
+              },
+            ],
+            caption: "$\\frac{1}{x^2-x-2}=\\frac{1/3}{x-2}-\\frac{1/3}{x+1}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "A", answer: 0.3333, tolerance: 0.001 },
+              { label: "B", answer: -0.3333, tolerance: 0.001 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Cover-up method",
+                statement:
+                  "For $\\frac{P(x)}{(x-a)(x-b)}$, $A=P(a)/(a-b)$ — substitute each root.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the constants from the table: $A=\\frac13$, $B=-\\frac13$.",
+                working: "A=\\frac13,\\ B=-\\frac13",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check: $\\frac{1}{3(x-2)}-\\frac{1}{3(x+1)}=\\frac{(x+1)-(x-2)}{3(x-2)(x+1)}=\\frac{1}{x^2-x-2}$.",
+                working: "\\text{verified}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$A=\\frac13$, $B=-\\frac13$",
+            commonErrors: ["Swapping the signs of $A$ and $B$."],
           },
         },
       ],

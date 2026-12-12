@@ -14,7 +14,8 @@ export const usMathPreK: Course = {
   shortTitle: "Math Pre-K",
   grade: "Pre-K",
   framework: "Head Start Early Learning Outcomes Framework (ELOF)",
-  description: "Develop early number sense: count to 20, compare quantities, add and subtract within 10, explore measurement, shapes, patterns and positional words.",
+  description:
+    "Develop early number sense: count to 20, compare quantities, add and subtract within 10, explore measurement, shapes, patterns and positional words.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "math", grade: -1 },
 };

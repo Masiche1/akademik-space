@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "el8-u3",
   code: "3",
   title: "Writing",
-  description: "Write vivid descriptions, formal letters, articles and speeches, and use accurate punctuation and varied sentences.",
+  description:
+    "Write vivid descriptions, formal letters, articles and speeches, and use accurate punctuation and varied sentences.",
   lessons: [lesson31, lesson32, lesson33],
 };

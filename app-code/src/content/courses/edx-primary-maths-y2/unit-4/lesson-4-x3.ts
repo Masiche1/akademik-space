@@ -344,6 +344,72 @@ export const exam43: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u4-x3-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 3 equal parts and 1 part is shaded. What fraction is shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.6, 3.6], y: [-0.8, 2.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [3, 0],
+                  [3, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "none",
+              },
+              ...[1, 2].map((i) => ({
+                t: "segment" as const,
+                from: [i, 0] as [number, number],
+                to: [i, 1.4] as [number, number],
+              })),
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [1, 0],
+                  [1, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "url(#g-amber)",
+              },
+            ],
+            caption: "One of three equal parts is shaded.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/3" },
+              { id: "b", text: "1/2" },
+              { id: "c", text: "2/3" },
+              { id: "d", text: "3/1" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction",
+                statement: "Shaded parts / total equal parts = 1/3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 equal parts, 1 shaded → one third.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 1/3",
+            commonErrors: ["Answering 1/2 — the parts are thirds not halves."],
+          },
+        },
       ],
     },
   ],

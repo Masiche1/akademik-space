@@ -18,6 +18,17 @@ export const cieLsMaths: Course = {
   framework: "Cambridge International Examinations — Mathematics 0862",
   description:
     "Cambridge Lower Secondary Checkpoint Mathematics 0862 covering number, ratio and proportion, algebra, graphs, geometry, measure, transformations, statistics, probability and problem solving.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
   cie: { qualification: "lower-secondary", subject: "mathematics-0862" },
 };

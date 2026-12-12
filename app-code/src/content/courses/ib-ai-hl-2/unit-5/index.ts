@@ -8,6 +8,7 @@ export const unit5: Unit = {
   id: "aihl-u5",
   code: "5",
   title: "Further Statistics and Probability",
-  description: "Combine random variables, model rare events with the Poisson distribution, estimate and test hypotheses, analyse long-term behaviour with Markov chains, and evaluate data collection design, reliability and validity.",
+  description:
+    "Combine random variables, model rare events with the Poisson distribution, estimate and test hypotheses, analyse long-term behaviour with Markov chains, and evaluate data collection design, reliability and validity.",
   lessons: [lesson51, lesson52, lesson53, lesson54],
 };

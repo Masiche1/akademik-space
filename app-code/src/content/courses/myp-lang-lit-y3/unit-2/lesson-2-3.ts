@@ -11,18 +11,41 @@ export const lesson23: Lesson = {
     "Criterion B: Organizing",
   ],
   vocabulary: [
-    { term: "Flashback", definition: "A scene that jumps back in time to show earlier events." },
-    { term: "Foreshadowing", definition: "Clues that hint at what will happen later." },
-    { term: "Pacing", definition: "The speed at which events unfold — fast action vs slow description." },
-    { term: "Frame narrative", definition: "A story within a story — an outer narrator tells an inner tale." },
-    { term: "Cliffhanger", definition: "An ending that leaves the reader in suspense at a tense moment." },
-    { term: "Circular structure", definition: "A story that ends where it began, creating a sense of completion." },
+    {
+      term: "Flashback",
+      definition: "A scene that jumps back in time to show earlier events.",
+    },
+    {
+      term: "Foreshadowing",
+      definition: "Clues that hint at what will happen later.",
+    },
+    {
+      term: "Pacing",
+      definition:
+        "The speed at which events unfold — fast action vs slow description.",
+    },
+    {
+      term: "Frame narrative",
+      definition:
+        "A story within a story — an outer narrator tells an inner tale.",
+    },
+    {
+      term: "Cliffhanger",
+      definition:
+        "An ending that leaves the reader in suspense at a tense moment.",
+    },
+    {
+      term: "Circular structure",
+      definition:
+        "A story that ends where it began, creating a sense of completion.",
+    },
   ],
   concepts: [
     {
       id: "mll3-u2-structure-techniques",
       title: "Narrative structure",
-      skill: "Identify flashbacks, foreshadowing, pacing and frame narratives and explain their effects.",
+      skill:
+        "Identify flashbacks, foreshadowing, pacing and frame narratives and explain their effects.",
       lesson: {
         sections: [
           {
@@ -39,11 +62,17 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Structure devices", statement: "Flashback = earlier events; Foreshadowing = future hints; Pacing = speed; Frame = story within story." },
+          {
+            name: "Structure devices",
+            statement:
+              "Flashback = earlier events; Foreshadowing = future hints; Pacing = speed; Frame = story within story.",
+          },
         ],
         workedExample: {
-          problem: "Why might a writer begin a story at the end and then flash back?",
-          solution: "To create intrigue — the reader knows the outcome and watches how events lead there, building tension and meaning.",
+          problem:
+            "Why might a writer begin a story at the end and then flash back?",
+          solution:
+            "To create intrigue — the reader knows the outcome and watches how events lead there, building tension and meaning.",
         },
       },
       questions: [
@@ -64,10 +93,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Foreshadowing", statement: "Foreshadowing plants clues about what will happen." },
+              {
+                kind: "definition",
+                name: "Foreshadowing",
+                statement: "Foreshadowing plants clues about what will happen.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): foreshadowing = future hints — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): foreshadowing = future hints — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Clues that hint at future events",
           },
@@ -85,13 +123,29 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Foreshadowing", statement: "Sensory details and animal behaviour hint at coming events." },
+              {
+                kind: "technique",
+                name: "Foreshadowing",
+                statement:
+                  "Sensory details and animal behaviour hint at coming events.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): a storm or disaster is foreshadowed — 'bruises' sky, vanishing birds, whimpering dog all signal danger.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the technique uses nature's signs — dark sky, fleeing birds — as omens before the event.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): a storm or disaster is foreshadowed — 'bruises' sky, vanishing birds, whimpering dog all signal danger.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the technique uses nature's signs — dark sky, fleeing birds — as omens before the event.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "A storm/disaster is foreshadowed through ominous nature details — dark sky, vanishing birds, fearful dog.",
+            finalAnswer:
+              "A storm/disaster is foreshadowed through ominous nature details — dark sky, vanishing birds, fearful dog.",
           },
         },
         {
@@ -107,14 +161,36 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Frame narrative", statement: "A story within a story adds distance, wisdom and intimacy." },
+              {
+                kind: "technique",
+                name: "Frame narrative",
+                statement:
+                  "A story within a story adds distance, wisdom and intimacy.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): the outer frame (grandpa by the fire) makes the inner story (desert crossing) feel like a remembered tale — passed down wisdom.", evidence: "Grandpa sat by the fire", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the children's reactions ('leaned closer') show the story's power — we're watching listeners, adding a layer.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the frame creates intimacy (family storytelling) and distance (it's a retelling) — we get both the tale and its telling.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the outer frame (grandpa by the fire) makes the inner story (desert crossing) feel like a remembered tale — passed down wisdom.",
+                evidence: "Grandpa sat by the fire",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the children's reactions ('leaned closer') show the story's power — we're watching listeners, adding a layer.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the frame creates intimacy (family storytelling) and distance (it's a retelling) — we get both the tale and its telling.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The frame makes it a remembered tale — wisdom passed down — while the listeners' reactions add intimacy; we experience both the story and its telling.",
+            finalAnswer:
+              "The frame makes it a remembered tale — wisdom passed down — while the listeners' reactions add intimacy; we experience both the story and its telling.",
           },
         },
         {
@@ -128,23 +204,74 @@ export const lesson23: Lesson = {
             text: "Mara found the key in her grandmother's attic, wrapped in a cloth that smelled of lavender.\n\nYears later, she would understand what it opened. But that afternoon, she only knew it was heavy — heavier than it looked — and that it was hers now.",
           },
           parts: [
-            { label: "a", prompt: "Identify the narrative technique used in 'Years later, she would understand'.", marks: 1 },
-            { label: "b", prompt: "Explain how this technique creates suspense.", marks: 2 },
-            { label: "c", prompt: "What does the final sentence suggest about the story's structure?", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the narrative technique used in 'Years later, she would understand'.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain how this technique creates suspense.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What does the final sentence suggest about the story's structure?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Flash-forward and suspense", statement: "Looking ahead to future understanding creates curiosity about the present." },
+              {
+                kind: "technique",
+                name: "Flash-forward and suspense",
+                statement:
+                  "Looking ahead to future understanding creates curiosity about the present.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): it's a flash-forward — jumping to a future moment ('Years later') before returning to the present.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'she would understand what it opened' promises a revelation — the reader wants to know what the key opens.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'But that afternoon' returns to the present, delaying the answer — classic suspense technique.", evidence: "But that afternoon", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): 'heavier than it looked' and 'hers now' suggest the key's significance will unfold — the story is set up for discovery.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the structure (find key → flash-forward → return) creates a circular feeling of destiny — the key was always meant for her.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): it's a flash-forward — jumping to a future moment ('Years later') before returning to the present.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'she would understand what it opened' promises a revelation — the reader wants to know what the key opens.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'But that afternoon' returns to the present, delaying the answer — classic suspense technique.",
+                evidence: "But that afternoon",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): 'heavier than it looked' and 'hers now' suggest the key's significance will unfold — the story is set up for discovery.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the structure (find key → flash-forward → return) creates a circular feeling of destiny — the key was always meant for her.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Flash-forward. (b) Promises future revelation, delays answer — suspense. (c) Sets up discovery; circular structure suggests destiny.",
+            finalAnswer:
+              "(a) Flash-forward. (b) Promises future revelation, delays answer — suspense. (c) Sets up discovery; circular structure suggests destiny.",
           },
         },
         {
@@ -155,7 +282,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A scene that jumps back to show earlier events" },
+              {
+                id: "a",
+                text: "A scene that jumps back to show earlier events",
+              },
               { id: "b", text: "A scene that jumps forward in time" },
               { id: "c", text: "A sudden loud noise" },
               { id: "d", text: "The story's ending" },
@@ -164,12 +294,23 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Flashback", statement: "A flashback interrupts the present to show earlier events." },
+              {
+                kind: "definition",
+                name: "Flashback",
+                statement:
+                  "A flashback interrupts the present to show earlier events.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): flashback jumps back in time — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): flashback jumps back in time — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** A scene that jumps back to show earlier events",
+            finalAnswer:
+              "**(a)** A scene that jumps back to show earlier events",
           },
         },
         {
@@ -189,10 +330,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Pacing", statement: "Pacing is the speed at which narrative events unfold." },
+              {
+                kind: "definition",
+                name: "Pacing",
+                statement:
+                  "Pacing is the speed at which narrative events unfold.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): pacing controls the speed of events — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): pacing controls the speed of events — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** The speed at which events unfold",
           },
@@ -219,10 +370,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Flashback", statement: "'Ten years earlier' jumps back to explain her present reaction." },
+              {
+                kind: "technique",
+                name: "Flashback",
+                statement:
+                  "'Ten years earlier' jumps back to explain her present reaction.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'Ten years earlier' is a flashback to past trauma — (b).", evidence: "Ten years earlier", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Ten years earlier' is a flashback to past trauma — (b).",
+                evidence: "Ten years earlier",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Flashback",
           },
@@ -240,7 +402,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The stretched pause ('stared at it for a long moment') and the unexplained bitter laugh that delays meaning" },
+              {
+                id: "a",
+                text: "The stretched pause ('stared at it for a long moment') and the unexplained bitter laugh that delays meaning",
+              },
               { id: "b", text: "Describing the detective's childhood" },
               { id: "c", text: "Listing every object in the room" },
               { id: "d", text: "Explaining the plot immediately" },
@@ -249,12 +414,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pacing and suspense", statement: "Slow pacing ('stared for a long moment') stretches tension before a reaction." },
+              {
+                kind: "technique",
+                name: "Pacing and suspense",
+                statement:
+                  "Slow pacing ('stared for a long moment') stretches tension before a reaction.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): the long stare and delayed, unexplained laugh stretch time and leave the reader guessing — suspense — (b).", evidence: "stared at it for a long moment", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the long stare and delayed, unexplained laugh stretch time and leave the reader guessing — suspense — (b).",
+                evidence: "stared at it for a long moment",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The stretched pause and unexplained bitter laugh delay meaning and build suspense",
+            finalAnswer:
+              "**(a)** The stretched pause and unexplained bitter laugh delay meaning and build suspense",
           },
         },
         {
@@ -270,14 +447,35 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Frame narrative", statement: "A story within a story adds distance, wisdom and intimacy." },
+              {
+                kind: "technique",
+                name: "Frame narrative",
+                statement:
+                  "A story within a story adds distance, wisdom and intimacy.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): the outer frame (sailor by the harbour) makes the storm tales feel like remembered wisdom — passed down through experience.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the children's reactions ('eyes wide', 'gathered at his feet') show the stories' power — we're watching listeners, adding a layer of audience.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'But we came home. Every one of us.' — the frame gives the tales a moral and a survivor's authority; we get both the adventure and its meaning.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the outer frame (sailor by the harbour) makes the storm tales feel like remembered wisdom — passed down through experience.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the children's reactions ('eyes wide', 'gathered at his feet') show the stories' power — we're watching listeners, adding a layer of audience.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'But we came home. Every one of us.' — the frame gives the tales a moral and a survivor's authority; we get both the adventure and its meaning.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The frame makes the tales feel like earned wisdom — the children's awe shows their power, and 'we came home' adds a survivor's moral to each story.",
+            finalAnswer:
+              "The frame makes the tales feel like earned wisdom — the children's awe shows their power, and 'we came home' adds a survivor's moral to each story.",
           },
         },
         {
@@ -291,23 +489,73 @@ export const lesson23: Lesson = {
             text: "Tom noticed the birds gathering on the wires, unusually still. The air smelled wrong — metallic, like something about to break. His grandmother always said that when the robins went quiet, you paid attention.\n\nThat night, the storm came.",
           },
           parts: [
-            { label: "a", prompt: "Identify the foreshadowing in the first paragraph.", marks: 2 },
-            { label: "b", prompt: "Explain how the foreshadowing builds suspense.", marks: 2 },
-            { label: "c", prompt: "What does 'That night, the storm came' reveal about the structure?", marks: 1 },
+            {
+              label: "a",
+              prompt: "Identify the foreshadowing in the first paragraph.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how the foreshadowing builds suspense.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What does 'That night, the storm came' reveal about the structure?",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Foreshadowing", statement: "Ominous details hint at coming events — subtle clues reward careful readers." },
+              {
+                kind: "technique",
+                name: "Foreshadowing",
+                statement:
+                  "Ominous details hint at coming events — subtle clues reward careful readers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'birds gathering... unusually still', 'air smelled wrong — metallic', 'grandmother's saying' — all signal approaching danger.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): these are nature's omens — subtle clues that something is wrong before it's confirmed.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): the foreshadowing makes readers anxious — we sense danger before Tom does, creating dramatic tension.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'like something about to break' is itself a foreshadowing metaphor — it warns of rupture without naming it.", evidence: "like something about to break", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): 'That night, the storm came' pays off the foreshadowing — the structure withholds confirmation until the final line, then delivers it flatly for impact.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'birds gathering... unusually still', 'air smelled wrong — metallic', 'grandmother's saying' — all signal approaching danger.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): these are nature's omens — subtle clues that something is wrong before it's confirmed.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): the foreshadowing makes readers anxious — we sense danger before Tom does, creating dramatic tension.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'like something about to break' is itself a foreshadowing metaphor — it warns of rupture without naming it.",
+                evidence: "like something about to break",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): 'That night, the storm came' pays off the foreshadowing — the structure withholds confirmation until the final line, then delivers it flatly for impact.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Still birds, metallic smell, grandmother's saying. (b) Ominous details create dread before confirmation. (c) The final line pays off the foreshadowing — suspense resolved in one flat statement.",
+            finalAnswer:
+              "(a) Still birds, metallic smell, grandmother's saying. (b) Ominous details create dread before confirmation. (c) The final line pays off the foreshadowing — suspense resolved in one flat statement.",
           },
         },
         {
@@ -322,16 +570,24 @@ export const lesson23: Lesson = {
           stem: "How many of these describe flashbacks? Enter a number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 1 },
-            ],
+            parts: [{ label: "a", answer: 1 }],
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Flashback", statement: "Only Device 1 (jumping back to childhood) is a flashback; 2 is foreshadowing, 3 is frame narrative." },
+              {
+                kind: "definition",
+                name: "Flashback",
+                statement:
+                  "Only Device 1 (jumping back to childhood) is a flashback; 2 is foreshadowing, 3 is frame narrative.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Device 1 is flashback — 1 device.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Device 1 is flashback — 1 device.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "1",
           },
@@ -344,7 +600,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A story within a story — an outer narrator tells an inner tale" },
+              {
+                id: "a",
+                text: "A story within a story — an outer narrator tells an inner tale",
+              },
               { id: "b", text: "A story that ends where it began" },
               { id: "c", text: "A cliffhanger ending" },
               { id: "d", text: "A flashback to the past" },
@@ -353,12 +612,22 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Frame narrative", statement: "A frame narrative wraps one story inside another." },
+              {
+                kind: "definition",
+                name: "Frame narrative",
+                statement: "A frame narrative wraps one story inside another.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): frame narrative = story within a story — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): frame narrative = story within a story — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** A story within a story — an outer narrator tells an inner tale",
+            finalAnswer:
+              "**(a)** A story within a story — an outer narrator tells an inner tale",
           },
         },
         {
@@ -372,7 +641,11 @@ export const lesson23: Lesson = {
           },
           stem: "Answer both parts with numbers only.",
           parts: [
-            { label: "a", prompt: "How many stories use fast pacing?", marks: 1 },
+            {
+              label: "a",
+              prompt: "How many stories use fast pacing?",
+              marks: 1,
+            },
             { label: "b", prompt: "How many use slow pacing?", marks: 1 },
           ],
           response: {
@@ -384,11 +657,28 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pacing", statement: "Story A is fast (action); Story B is slow (description)." },
+              {
+                kind: "technique",
+                name: "Pacing",
+                statement:
+                  "Story A is fast (action); Story B is slow (description).",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): Story A is fast-paced — 1.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): Story B is slow-paced — 1.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): Story A is fast-paced — 1.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): Story B is slow-paced — 1.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 1 (b) 1",
           },
@@ -404,18 +694,32 @@ export const lesson23: Lesson = {
               { id: "a", text: "To confuse the reader" },
               { id: "b", text: "To make the story longer" },
               { id: "c", text: "Because it's easier to write" },
-              { id: "d", text: "To create a sense of inevitability, timelessness or completion" },
+              {
+                id: "d",
+                text: "To create a sense of inevitability, timelessness or completion",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Circular structure", statement: "Ending where you began creates closure, fate or timelessness." },
+              {
+                kind: "technique",
+                name: "Circular structure",
+                statement:
+                  "Ending where you began creates closure, fate or timelessness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): circular structure creates inevitability/completion — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): circular structure creates inevitability/completion — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** To create a sense of inevitability, timelessness or completion",
+            finalAnswer:
+              "**(d)** To create a sense of inevitability, timelessness or completion",
           },
         },
         {
@@ -427,7 +731,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It makes the story confusing" },
-              { id: "b", text: "It hints at events without revealing them — rewarding attention while preserving suspense" },
+              {
+                id: "b",
+                text: "It hints at events without revealing them — rewarding attention while preserving suspense",
+              },
               { id: "c", text: "It tells the reader exactly what will happen" },
               { id: "d", text: "It speeds up the plot" },
             ],
@@ -435,12 +742,23 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Subtle foreshadowing", statement: "Good foreshadowing is subtle — it hints without revealing, rewarding attention." },
+              {
+                kind: "technique",
+                name: "Subtle foreshadowing",
+                statement:
+                  "Good foreshadowing is subtle — it hints without revealing, rewarding attention.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): subtle foreshadowing hints without revealing — it rewards careful readers and preserves suspense — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): subtle foreshadowing hints without revealing — it rewards careful readers and preserves suspense — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** It hints at events without revealing them — rewarding attention while preserving suspense",
+            finalAnswer:
+              "**(b)** It hints at events without revealing them — rewarding attention while preserving suspense",
           },
         },
         {
@@ -454,23 +772,73 @@ export const lesson23: Lesson = {
             text: "Years later, Ana would recognise the face in the photograph immediately. But that summer, she was too young to understand what she was looking at — the man in the doorway, the date on the back, the house she thought she'd never see again.\n\nShe tucked it into her pocket and forgot about it — until the day she knocked on that door herself.",
           },
           parts: [
-            { label: "a", prompt: "Identify the narrative technique in 'Years later, Ana would recognise'.", marks: 1 },
-            { label: "b", prompt: "Explain how this technique creates suspense.", marks: 2 },
-            { label: "c", prompt: "What does 'until the day she knocked on that door herself' suggest about the story's structure?", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the narrative technique in 'Years later, Ana would recognise'.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain how this technique creates suspense.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What does 'until the day she knocked on that door herself' suggest about the story's structure?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Flash-forward and suspense", statement: "Looking ahead creates questions about the present — the reader wants to know what happens between." },
+              {
+                kind: "technique",
+                name: "Flash-forward and suspense",
+                statement:
+                  "Looking ahead creates questions about the present — the reader wants to know what happens between.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'Years later' is a flash-forward — jumping to future knowledge before returning to the present.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'would recognise immediately' promises a revelation — the reader wants to know why the face matters.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'too young to understand' withholds the answer — suspense comes from the gap between what Ana knows now and will know later.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): 'knocked on that door herself' completes a circle — the photograph's mystery resolves when she revisits the house; circular structure suggests destiny.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the structure (photo → forget → return) shows how the past reaches forward — the story is about reconnection.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'Years later' is a flash-forward — jumping to future knowledge before returning to the present.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'would recognise immediately' promises a revelation — the reader wants to know why the face matters.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'too young to understand' withholds the answer — suspense comes from the gap between what Ana knows now and will know later.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): 'knocked on that door herself' completes a circle — the photograph's mystery resolves when she revisits the house; circular structure suggests destiny.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the structure (photo → forget → return) shows how the past reaches forward — the story is about reconnection.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Flash-forward. (b) Promises future recognition, withholds the why — suspense. (c) 'Knocked on that door' completes the circle — the past returns; circular structure suggests destiny/reconnection.",
+            finalAnswer:
+              "(a) Flash-forward. (b) Promises future recognition, withholds the why — suspense. (c) 'Knocked on that door' completes the circle — the past returns; circular structure suggests destiny/reconnection.",
           },
         },
       ],
@@ -478,7 +846,8 @@ export const lesson23: Lesson = {
     {
       id: "mll3-u2-structure-effects",
       title: "How structure creates meaning",
-      skill: "Analyse how narrative order, pacing and technique choices shape meaning and reader response.",
+      skill:
+        "Analyse how narrative order, pacing and technique choices shape meaning and reader response.",
       lesson: {
         sections: [
           {
@@ -495,11 +864,16 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Structure and meaning", statement: "Order, pacing and technique control what readers know and feel." },
+          {
+            name: "Structure and meaning",
+            statement:
+              "Order, pacing and technique control what readers know and feel.",
+          },
         ],
         workedExample: {
           problem: "Why might a writer tell a story starting with the ending?",
-          solution: "To create dramatic irony — we know the outcome and watch events unfold toward it, building tension and meaning.",
+          solution:
+            "To create dramatic irony — we know the outcome and watch events unfold toward it, building tension and meaning.",
         },
       },
       questions: [
@@ -520,10 +894,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Pacing", statement: "Pacing is the speed at which narrative events unfold." },
+              {
+                kind: "definition",
+                name: "Pacing",
+                statement:
+                  "Pacing is the speed at which narrative events unfold.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): pacing = speed of events — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): pacing = speed of events — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** The speed at which events unfold",
           },
@@ -541,13 +925,29 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pacing", statement: "Short sentences create urgency; long, descriptive sentences create calm or tension." },
+              {
+                kind: "technique",
+                name: "Pacing",
+                statement:
+                  "Short sentences create urgency; long, descriptive sentences create calm or tension.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Version A is fast-paced — short sentences, immediate action ('explosion', 'shattered', 'ran') create urgency and shock.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): Version B is slow-paced — long descriptive sentences create calm normality, making any later disruption more striking.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Version A is fast-paced — short sentences, immediate action ('explosion', 'shattered', 'ran') create urgency and shock.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Version B is slow-paced — long descriptive sentences create calm normality, making any later disruption more striking.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Version A is fast/urgent (short sentences, action); Version B is slow/calm (long description) — pacing shapes mood and expectation.",
+            finalAnswer:
+              "Version A is fast/urgent (short sentences, action); Version B is slow/calm (long description) — pacing shapes mood and expectation.",
           },
         },
         {
@@ -563,14 +963,37 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Circular structure", statement: "Ending where you began creates a sense of inevitability or timelessness." },
+              {
+                kind: "technique",
+                name: "Circular structure",
+                statement:
+                  "Ending where you began creates a sense of inevitability or timelessness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'the same room... same bed... same window' repetition suggests she's trapped in a loop or cycle.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'I've been here before' confirms she's reliving events — time is repeating.", evidence: "I've been here before", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'the exact time she'd arrived yesterday' — identical clock time proves the loop is literal, creating eeriness and suggesting fate or a curse.", evidence: "the exact time she'd arrived yesterday", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'the same room... same bed... same window' repetition suggests she's trapped in a loop or cycle.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'I've been here before' confirms she's reliving events — time is repeating.",
+                evidence: "I've been here before",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'the exact time she'd arrived yesterday' — identical clock time proves the loop is literal, creating eeriness and suggesting fate or a curse.",
+                evidence: "the exact time she'd arrived yesterday",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The circular structure suggests she's trapped in a time loop — identical details and the same clock time show events repeating, creating eeriness and fate.",
+            finalAnswer:
+              "The circular structure suggests she's trapped in a time loop — identical details and the same clock time show events repeating, creating eeriness and fate.",
           },
         },
         {
@@ -584,23 +1007,74 @@ export const lesson23: Lesson = {
             text: "The detective closed the file. The case was solved — he'd known it for weeks. But the letter in the evidence bag still sat on his desk, unopened, waiting.",
           },
           parts: [
-            { label: "a", prompt: "Why does the writer begin with the case already solved?", marks: 2 },
-            { label: "b", prompt: "What does the unopened letter suggest?", marks: 1 },
-            { label: "c", prompt: "Explain how this structure creates suspense despite knowing the outcome.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Why does the writer begin with the case already solved?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What does the unopened letter suggest?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how this structure creates suspense despite knowing the outcome.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "In medias res and suspense", statement: "Starting mid-story with a twist creates questions even when outcomes are known." },
+              {
+                kind: "technique",
+                name: "In medias res and suspense",
+                statement:
+                  "Starting mid-story with a twist creates questions even when outcomes are known.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): starting with the solved case creates a puzzle — if it's solved, why is there a letter? — mystery within certainty.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): it subverts expectations — we think 'case closed' but the unopened letter suggests it's not.", evidence: "case was solved", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): the letter suggests new evidence or a twist — it 'waited' implies it will change everything.", evidence: "unopened, waiting", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): suspense comes from the unknown letter, not the known outcome — we know the case is 'solved' but not whether it's truly solved.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the structure withholds the letter's contents, making readers desperate to know what it reveals.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): starting with the solved case creates a puzzle — if it's solved, why is there a letter? — mystery within certainty.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): it subverts expectations — we think 'case closed' but the unopened letter suggests it's not.",
+                evidence: "case was solved",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): the letter suggests new evidence or a twist — it 'waited' implies it will change everything.",
+                evidence: "unopened, waiting",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): suspense comes from the unknown letter, not the known outcome — we know the case is 'solved' but not whether it's truly solved.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the structure withholds the letter's contents, making readers desperate to know what it reveals.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Creates puzzle — solved case but unopened letter suggests twist. (b) New evidence/a revelation. (c) Suspense comes from the unknown letter, not the known outcome.",
+            finalAnswer:
+              "(a) Creates puzzle — solved case but unopened letter suggests twist. (b) New evidence/a revelation. (c) Suspense comes from the unknown letter, not the known outcome.",
           },
         },
         {
@@ -620,10 +1094,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "In medias res", statement: "Starting mid-story drops readers into action and creates immediate engagement." },
+              {
+                kind: "definition",
+                name: "In medias res",
+                statement:
+                  "Starting mid-story drops readers into action and creates immediate engagement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): in medias res = starting in the middle of action — (a).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): in medias res = starting in the middle of action — (a).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Starting a story in the middle of the action",
           },
@@ -638,19 +1122,33 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "A faster story" },
               { id: "b", text: "A boring, confusing experience" },
-              { id: "c", text: "Mystery and curiosity about how events led to the ending" },
+              {
+                id: "c",
+                text: "Mystery and curiosity about how events led to the ending",
+              },
               { id: "d", text: "No effect on the reader" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Non-linear order", statement: "Reversing time creates mystery — we know the ending and wonder how it happened." },
+              {
+                kind: "technique",
+                name: "Non-linear order",
+                statement:
+                  "Reversing time creates mystery — we know the ending and wonder how it happened.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): backwards structure creates mystery about cause — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): backwards structure creates mystery about cause — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Mystery and curiosity about how events led to the ending",
+            finalAnswer:
+              "**(c)** Mystery and curiosity about how events led to the ending",
           },
         },
         {
@@ -675,10 +1173,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "In medias res", statement: "Version A starts mid-crisis; Version B starts at the beginning of the day." },
+              {
+                kind: "technique",
+                name: "In medias res",
+                statement:
+                  "Version A starts mid-crisis; Version B starts at the beginning of the day.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Version A starts in the middle of action ('bomb was already ticking') — (a).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Version A starts in the middle of action ('bomb was already ticking') — (a).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Version A — it drops us into the crisis",
           },
@@ -697,20 +1205,38 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It rushes through the scene quickly" },
-              { id: "b", text: "It explains the character's thoughts directly" },
+              {
+                id: "b",
+                text: "It explains the character's thoughts directly",
+              },
               { id: "c", text: "It removes all description" },
-              { id: "d", text: "It stretches a small decision into an eternity — 'time seemed to slow' and 'thick and golden' silence make the reader wait in suspense" },
+              {
+                id: "d",
+                text: "It stretches a small decision into an eternity — 'time seemed to slow' and 'thick and golden' silence make the reader wait in suspense",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Slow pacing for tension", statement: "Stretching a moment makes small actions feel enormous — suspense through slowness." },
+              {
+                kind: "technique",
+                name: "Slow pacing for tension",
+                statement:
+                  "Stretching a moment makes small actions feel enormous — suspense through slowness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): slow pacing stretches a small decision — the reader waits in suspense with her — (b).", evidence: "Time seemed to slow", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): slow pacing stretches a small decision — the reader waits in suspense with her — (b).",
+                evidence: "Time seemed to slow",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** It stretches a small decision into an eternity, making the reader wait in suspense",
+            finalAnswer:
+              "**(d)** It stretches a small decision into an eternity, making the reader wait in suspense",
           },
         },
         {
@@ -726,14 +1252,36 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "In medias res and flashback", statement: "Starting with the outcome creates dramatic irony — we know what happens and watch how." },
+              {
+                kind: "technique",
+                name: "In medias res and flashback",
+                statement:
+                  "Starting with the outcome creates dramatic irony — we know what happens and watch how.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'I killed him on a Tuesday' reveals the ending first — we know the outcome before the story begins.", evidence: "I killed him on a Tuesday", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'But I'm getting ahead of myself. Let me start at the beginning' explicitly rewinds — the structure is confession-then-flashback.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): knowing the ending creates dramatic irony — we watch events unfold knowing where they lead; tension comes from 'how' and 'why', not 'what'.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'I killed him on a Tuesday' reveals the ending first — we know the outcome before the story begins.",
+                evidence: "I killed him on a Tuesday",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'But I'm getting ahead of myself. Let me start at the beginning' explicitly rewinds — the structure is confession-then-flashback.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): knowing the ending creates dramatic irony — we watch events unfold knowing where they lead; tension comes from 'how' and 'why', not 'what'.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The confession-first structure creates dramatic irony — we know the ending and watch the story build toward it; tension comes from understanding, not surprise.",
+            finalAnswer:
+              "The confession-first structure creates dramatic irony — we know the ending and watch the story build toward it; tension comes from understanding, not surprise.",
           },
         },
         {
@@ -747,23 +1295,73 @@ export const lesson23: Lesson = {
             text: "The letter arrived on her seventieth birthday — fifty years after it was written. She recognised the handwriting immediately, though she hadn't seen it since she was twenty. Inside was a single line: 'I knew you would make it. I always knew.'\n\nShe sat down on the kitchen floor and cried — not from sadness, but from the shock of being remembered.",
           },
           parts: [
-            { label: "a", prompt: "Why does the writer begin with the letter's arrival rather than the past?", marks: 2 },
-            { label: "b", prompt: "What does 'fifty years after it was written' add to the story?", marks: 1 },
-            { label: "c", prompt: "Explain how the structure creates emotional impact.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Why does the writer begin with the letter's arrival rather than the past?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "What does 'fifty years after it was written' add to the story?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Explain how the structure creates emotional impact.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Structure and emotion", statement: "Non-linear time (present first, past implied) creates mystery and emotional weight." },
+              {
+                kind: "technique",
+                name: "Structure and emotion",
+                statement:
+                  "Non-linear time (present first, past implied) creates mystery and emotional weight.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): starting with the letter's arrival creates immediate mystery — who wrote it? why now? — engaging the reader instantly.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): 'seventy years old', 'fifty years after' establish the time gap upfront — we know this is about lost time and memory.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'fifty years' makes the letter a relic — the delay itself is the emotional payload; it was written for a twenty-year-old, received by a seventy-year-old.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the structure withholds the past — we don't know who wrote it or why it took fifty years — so the revelation lands harder.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): 'cried... from the shock of being remembered' resolves the mystery with emotion — the structure builds from curiosity to feeling.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): starting with the letter's arrival creates immediate mystery — who wrote it? why now? — engaging the reader instantly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'seventy years old', 'fifty years after' establish the time gap upfront — we know this is about lost time and memory.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'fifty years' makes the letter a relic — the delay itself is the emotional payload; it was written for a twenty-year-old, received by a seventy-year-old.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the structure withholds the past — we don't know who wrote it or why it took fifty years — so the revelation lands harder.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): 'cried... from the shock of being remembered' resolves the mystery with emotion — the structure builds from curiosity to feeling.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) The letter's arrival creates mystery and the time gap frames the story. (b) 'Fifty years' makes it a relic — delay is the emotional payload. (c) Withholding the past makes the revelation land harder — curiosity becomes emotion.",
+            finalAnswer:
+              "(a) The letter's arrival creates mystery and the time gap frames the story. (b) 'Fifty years' makes it a relic — delay is the emotional payload. (c) Withholding the past makes the revelation land harder — curiosity becomes emotion.",
           },
         },
         {
@@ -778,16 +1376,24 @@ export const lesson23: Lesson = {
           stem: "How many of these are non-linear or suspense-building structures? Enter a number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 2 },
-            ],
+            parts: [{ label: "a", answer: 2 }],
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Structure and suspense", statement: "Structures 1 and 3 manipulate order/withholding for effect; Structure 2 is linear." },
+              {
+                kind: "technique",
+                name: "Structure and suspense",
+                statement:
+                  "Structures 1 and 3 manipulate order/withholding for effect; Structure 2 is linear.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Structures 1 and 3 are non-linear/suspense-building — 2; Structure 2 is straightforward linear.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Structures 1 and 3 are non-linear/suspense-building — 2; Structure 2 is straightforward linear.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2",
           },
@@ -803,18 +1409,32 @@ export const lesson23: Lesson = {
               { id: "a", text: "A story about mountains" },
               { id: "b", text: "A happy ending" },
               { id: "c", text: "A very long chapter" },
-              { id: "d", text: "An ending that leaves the reader in suspense at a tense moment" },
+              {
+                id: "d",
+                text: "An ending that leaves the reader in suspense at a tense moment",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cliffhanger", statement: "A cliffhanger ends at a tense moment, leaving the reader desperate to continue." },
+              {
+                kind: "definition",
+                name: "Cliffhanger",
+                statement:
+                  "A cliffhanger ends at a tense moment, leaving the reader desperate to continue.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): cliffhanger = tense, unresolved ending — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): cliffhanger = tense, unresolved ending — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** An ending that leaves the reader in suspense at a tense moment",
+            finalAnswer:
+              "**(d)** An ending that leaves the reader in suspense at a tense moment",
           },
         },
         {
@@ -828,8 +1448,17 @@ export const lesson23: Lesson = {
           },
           stem: "Answer both parts with numbers only.",
           parts: [
-            { label: "a", prompt: "How many stories use an unexpected revelation to create intrigue?", marks: 1 },
-            { label: "b", prompt: "How many use a mundane, linear opening?", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "How many stories use an unexpected revelation to create intrigue?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "How many use a mundane, linear opening?",
+              marks: 1,
+            },
           ],
           response: {
             type: "numeric",
@@ -840,11 +1469,28 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Intrigue vs routine", statement: "Story A hooks with the impossible; Story B is ordinary routine." },
+              {
+                kind: "technique",
+                name: "Intrigue vs routine",
+                statement:
+                  "Story A hooks with the impossible; Story B is ordinary routine.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): Story A uses revelation ('alive, impossible') — 1.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): Story B is mundane routine — 1.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): Story A uses revelation ('alive, impossible') — 1.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): Story B is mundane routine — 1.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 1 (b) 1",
           },
@@ -859,19 +1505,33 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Telling the reader everything immediately" },
               { id: "b", text: "Removing all description" },
-              { id: "c", text: "Delaying key information to build suspense or curiosity" },
+              {
+                id: "c",
+                text: "Delaying key information to build suspense or curiosity",
+              },
               { id: "d", text: "Making the story confusing on purpose" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Withholding", statement: "Delaying key information controls what readers know and when — a suspense tool." },
+              {
+                kind: "technique",
+                name: "Withholding",
+                statement:
+                  "Delaying key information controls what readers know and when — a suspense tool.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): withholding = delaying key info to build suspense — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): withholding = delaying key info to build suspense — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Delaying key information to build suspense or curiosity",
+            finalAnswer:
+              "**(c)** Delaying key information to build suspense or curiosity",
           },
         },
         {
@@ -882,7 +1542,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It delays key information to control suspense and curiosity" },
+              {
+                id: "a",
+                text: "It delays key information to control suspense and curiosity",
+              },
               { id: "b", text: "It tells the reader everything at once" },
               { id: "c", text: "It makes the story confusing" },
               { id: "d", text: "It removes all description" },
@@ -891,12 +1554,23 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Information control", statement: "Delaying key information controls what readers know and when — a suspense tool." },
+              {
+                kind: "technique",
+                name: "Information control",
+                statement:
+                  "Delaying key information controls what readers know and when — a suspense tool.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): withholding delays key information — it builds suspense by controlling what readers know — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): withholding delays key information — it builds suspense by controlling what readers know — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** It delays key information to control suspense and curiosity",
+            finalAnswer:
+              "**(a)** It delays key information to control suspense and curiosity",
           },
         },
         {
@@ -910,23 +1584,72 @@ export const lesson23: Lesson = {
             text: "She had rehearsed this moment a thousand times. The key was cold in her palm. Behind the door was everything she had left behind — the house, the garden, the version of herself that hadn't yet learned what she now knew.\n\nShe turned the key.",
           },
           parts: [
-            { label: "a", prompt: "Why does the writer slow down at the moment of turning the key?", marks: 2 },
-            { label: "b", prompt: "What does the ending withhold from the reader?", marks: 1 },
-            { label: "c", prompt: "Explain how this structure creates emotional impact.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Why does the writer slow down at the moment of turning the key?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What does the ending withhold from the reader?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Explain how this structure creates emotional impact.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Climactic pacing", statement: "Slowing at the crucial moment stretches tension and makes the action feel enormous." },
+              {
+                kind: "technique",
+                name: "Climactic pacing",
+                statement:
+                  "Slowing at the crucial moment stretches tension and makes the action feel enormous.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): slowing at the key-turn makes a small action feel monumental — the reader waits in suspense for what the door holds.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): 'rehearsed a thousand times' builds anticipation — this moment has been imagined, making its arrival charged.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): the ending withholds what's behind the door — we never see it; the story ends on the threshold.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): 'everything she had left behind' and 'the version of herself that hadn't yet learned' make the door symbolic — opening it means confronting the past.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): ending on 'She turned the key' leaves the reader at the moment of decision — impact comes from anticipation, not resolution.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): slowing at the key-turn makes a small action feel monumental — the reader waits in suspense for what the door holds.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'rehearsed a thousand times' builds anticipation — this moment has been imagined, making its arrival charged.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): the ending withholds what's behind the door — we never see it; the story ends on the threshold.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): 'everything she had left behind' and 'the version of herself that hadn't yet learned' make the door symbolic — opening it means confronting the past.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): ending on 'She turned the key' leaves the reader at the moment of decision — impact comes from anticipation, not resolution.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Slow pacing makes the key-turn monumental. (b) What's behind the door is withheld. (c) The door is symbolic — ending on the threshold leaves impact in anticipation.",
+            finalAnswer:
+              "(a) Slow pacing makes the key-turn monumental. (b) What's behind the door is withheld. (c) The door is symbolic — ending on the threshold leaves impact in anticipation.",
           },
         },
       ],

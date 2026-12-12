@@ -69,6 +69,29 @@ export const lesson12: Lesson = {
             "Simplify $\\frac{(2^3)^2 \\cdot 2^{-4}}{2^{-1}}$ and give the value.",
           solution:
             "Power law: $(2^3)^2 = 2^6$. Numerator: $2^6 \\cdot 2^{-4} = 2^{2}$. Quotient law: $\\frac{2^2}{2^{-1}} = 2^{2-(-1)} = 2^3 = 8$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Exponent laws used",
+                columns: ["Law", "Rule", "Applied"],
+                rows: [
+                  ["Power", "$(a^m)^n = a^{mn}$", "$(2^3)^2 = 2^6$"],
+                  [
+                    "Product",
+                    "$a^m \\cdot a^n = a^{m+n}$",
+                    "$2^6 \\cdot 2^{-4} = 2^2$",
+                  ],
+                  [
+                    "Quotient",
+                    "$\\frac{a^m}{a^n} = a^{m-n}$",
+                    "$\\frac{2^2}{2^{-1}} = 2^3$",
+                  ],
+                ],
+              },
+            ],
+            caption: "Apply the laws in order.",
+          },
         },
       },
       questions: [
@@ -315,6 +338,109 @@ export const lesson12: Lesson = {
             ],
           },
         },
+        {
+          id: "m8-u1-exponent-laws-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table applies exponent laws. What is the value of $\\frac{3^5 \\cdot 3^{-2}}{3}$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplification",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["Product law", "$3^5 \\cdot 3^{-2} = 3^3$"],
+                  ["Quotient law", "$\\frac{3^3}{3^1} = 3^2$"],
+                  ["Value", "$9$"],
+                ],
+              },
+            ],
+            caption:
+              "$a^m \\cdot a^n = a^{m+n}$ and $\\frac{a^m}{a^n} = a^{m-n}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: 9 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Exponent laws",
+                statement:
+                  "$a^m \\cdot a^n = a^{m+n}$; $\\frac{a^m}{a^n} = a^{m-n}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$3^{5-2} = 3^3$; $\\frac{3^3}{3} = 3^2 = 9$.",
+                working: "$9$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "$9$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$9$",
+            commonErrors: ["Adding exponents when dividing."],
+          },
+        },
+        {
+          id: "m8-u1-exponent-laws-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which law justifies $(5^2)^3 = 5^6$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Laws",
+                columns: ["Law", "Rule"],
+                rows: [
+                  ["Power", "$(a^m)^n = a^{mn}$"],
+                  ["Product", "$a^m \\cdot a^n = a^{m+n}$"],
+                  ["Quotient", "$\\frac{a^m}{a^n} = a^{m-n}$"],
+                ],
+              },
+            ],
+            caption: "Identify the correct law.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Power law" },
+              { id: "b", text: "Product law" },
+              { id: "c", text: "Quotient law" },
+              { id: "d", text: "Zero exponent law" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Power law",
+                statement: "$(a^m)^n = a^{mn}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Multiplying exponents $2 \\times 3 = 6$ uses the power law.",
+                working: "power law",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Power law",
+            commonErrors: ["Choosing the product law."],
+          },
+        },
       ],
     },
     {
@@ -357,6 +483,21 @@ export const lesson12: Lesson = {
             "A virus is $1.2 \\times 10^{-7}$ meter wide. A dust particle is $6 \\times 10^{-5}$ meter wide. How many times as wide as the virus is the dust particle?",
           solution:
             "Divide: $\\frac{6 \\times 10^{-5}}{1.2 \\times 10^{-7}} = \\frac{6}{1.2} \\times 10^{-5-(-7)} = 5 \\times 10^2 = 500$. The dust particle is $500$ times as wide.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Comparing sizes",
+                columns: ["Object", "Width"],
+                rows: [
+                  ["Virus", "$1.2 \\times 10^{-7}$ m"],
+                  ["Dust particle", "$6 \\times 10^{-5}$ m"],
+                  ["Ratio", "$500\\times$"],
+                ],
+              },
+            ],
+            caption: "Divide coefficients and subtract exponents.",
+          },
         },
       },
       questions: [
@@ -626,6 +767,108 @@ export const lesson12: Lesson = {
               "Getting $3.33 \\times 10^6$ and forgetting to adjust the coefficient to be at least $1$.",
               "Adding exponents when adding the masses.",
             ],
+          },
+        },
+        {
+          id: "m8-u1-scientific-notation-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows two quantities in scientific notation. What is their product in scientific notation?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Multiplication",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["First", "$2 \\times 10^3$"],
+                  ["Second", "$3 \\times 10^4$"],
+                  ["Product", "$6 \\times 10^7$"],
+                ],
+              },
+            ],
+            caption: "Multiply coefficients, add exponents.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Exponent", answer: 7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Scientific notation multiplication",
+                statement:
+                  "$(a \\times 10^m)(b \\times 10^n) = ab \\times 10^{m+n}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$2 \\times 3 = 6$ and $10^3 \\times 10^4 = 10^7$.",
+                working: "$10^7$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the exponent.",
+                working: "$7$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$6 \\times 10^7$",
+            commonErrors: ["Multiplying the exponents instead of adding."],
+          },
+        },
+        {
+          id: "m8-u1-scientific-notation-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which number is written correctly in scientific notation?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Scientific notation rules",
+                columns: ["Requirement", "Rule"],
+                rows: [
+                  ["Coefficient", "$1 \\le a < 10$"],
+                  ["Base", "$10$"],
+                  ["Exponent", "integer"],
+                ],
+              },
+            ],
+            caption: "Coefficient must be between $1$ and $10$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$23 \\times 10^4$" },
+              { id: "b", text: "$2.3 \\times 10^5$" },
+              { id: "c", text: "$0.23 \\times 10^6$" },
+              { id: "d", text: "$2.3 \\times 10^{-5}$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Scientific notation",
+                statement: "$a \\times 10^n$ with $1 \\le a < 10$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Only $2.3 \\times 10^5$ has coefficient in $[1, 10)$.",
+                working: "2.3 x 10^5",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $2.3 \\times 10^5$",
+            commonErrors: ["Accepting $23 \\times 10^4$ as valid."],
           },
         },
       ],

@@ -12,17 +12,37 @@ export const lesson13: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "Tone", definition: "The attitude or mood of a text — how it 'sounds' to the reader." },
-    { term: "Formal", definition: "Serious, polite language used in official or academic situations." },
-    { term: "Informal", definition: "Relaxed, casual language used with friends." },
-    { term: "Sarcasm", definition: "Saying the opposite of what you mean, often to be funny or critical." },
-    { term: "Emphasis", definition: "Words or punctuation that make something seem more important." },
+    {
+      term: "Tone",
+      definition:
+        "The attitude or mood of a text — how it 'sounds' to the reader.",
+    },
+    {
+      term: "Formal",
+      definition:
+        "Serious, polite language used in official or academic situations.",
+    },
+    {
+      term: "Informal",
+      definition: "Relaxed, casual language used with friends.",
+    },
+    {
+      term: "Sarcasm",
+      definition:
+        "Saying the opposite of what you mean, often to be funny or critical.",
+    },
+    {
+      term: "Emphasis",
+      definition:
+        "Words or punctuation that make something seem more important.",
+    },
   ],
   concepts: [
     {
       id: "mla3-u1-tone-formal-informal",
       title: "Formal versus informal tone",
-      skill: "Distinguish formal and informal language and explain how word choice creates tone.",
+      skill:
+        "Distinguish formal and informal language and explain how word choice creates tone.",
       lesson: {
         sections: [
           {
@@ -39,11 +59,17 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Tone clues", statement: "Contractions + slang + exclamation = informal; full forms + precise words + Dear Sir = formal" },
+          {
+            name: "Tone clues",
+            statement:
+              "Contractions + slang + exclamation = informal; full forms + precise words + Dear Sir = formal",
+          },
         ],
         workedExample: {
-          problem: "Which is more formal: 'I am writing to request leave' or 'Hey, I need a day off'?",
-          solution: "'I am writing to request leave' — full forms, no contractions, precise vocabulary = formal.",
+          problem:
+            "Which is more formal: 'I am writing to request leave' or 'Hey, I need a day off'?",
+          solution:
+            "'I am writing to request leave' — full forms, no contractions, precise vocabulary = formal.",
         },
       },
       questions: [
@@ -64,10 +90,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal register", statement: "Full forms, precise vocabulary and complete sentences signal formal tone." },
+              {
+                kind: "convention",
+                name: "Formal register",
+                statement:
+                  "Full forms, precise vocabulary and complete sentences signal formal tone.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'I am writing to inform you' is formal; others are slang/informal.", working: "I am writing to inform you", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'I am writing to inform you' is formal; others are slang/informal.",
+                working: "I am writing to inform you",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** I am writing to inform you...",
             commonErrors: ["Choosing slang because it sounds 'nicer'."],
@@ -88,13 +125,29 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register markers", statement: "Dear Sir/Yours sincerely/full forms = formal; Hey/Cheers/slang = informal." },
+              {
+                kind: "convention",
+                name: "Register markers",
+                statement:
+                  "Dear Sir/Yours sincerely/full forms = formal; Hey/Cheers/slang = informal.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — A is formal: 'Dear Mr Johnson', 'Yours sincerely', full forms.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — B is informal: 'Hey', 'bail', 'Cheers', contractions.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — A is formal: 'Dear Mr Johnson', 'Yours sincerely', full forms.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — B is informal: 'Hey', 'bail', 'Cheers', contractions.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "A = formal (Dear/Yours sincerely/full forms); B = informal (Hey/Cheers/slang).",
+            finalAnswer:
+              "A = formal (Dear/Yours sincerely/full forms); B = informal (Hey/Cheers/slang).",
             commonErrors: ["Identifying tone without citing features."],
             examinerNote: "Reason must cite a language feature.",
           },
@@ -107,17 +160,45 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register conversion", statement: "Formal: Dear + full forms + polite phrasing + Yours sincerely." },
+              {
+                kind: "convention",
+                name: "Register conversion",
+                statement:
+                  "Formal: Dear + full forms + polite phrasing + Yours sincerely.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — formal greeting 'Dear Sam,' or 'Dear Sam'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — full forms: 'I am unable to attend' / 'I will not be able to come'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — polite apology + sign-off.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — meaning preserved (can't attend + apology + future).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — formal greeting 'Dear Sam,' or 'Dear Sam'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — full forms: 'I am unable to attend' / 'I will not be able to come'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — polite apology + sign-off.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — meaning preserved (can't attend + apology + future).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "'Dear Sam, I am sorry but I will not be able to attend your party on Saturday. Perhaps we can meet another time. Yours sincerely, [name]'",
-            commonErrors: ["Keeping slang ('bail', 'gonna') in the formal version."],
-            examinerNote: "Must genuinely change register, not just punctuation.",
+            finalAnswer:
+              "'Dear Sam, I am sorry but I will not be able to attend your party on Saturday. Perhaps we can meet another time. Yours sincerely, [name]'",
+            commonErrors: [
+              "Keeping slang ('bail', 'gonna') in the formal version.",
+            ],
+            examinerNote:
+              "Must genuinely change register, not just punctuation.",
           },
         },
         {
@@ -126,27 +207,96 @@ export const lesson13: Lesson = {
           totalMarks: 8,
           stem: "You need to write the same message to two different people.",
           parts: [
-            { label: "a", prompt: "Write an informal version to a friend: you can't come to their party.", marks: 3 },
-            { label: "b", prompt: "Write a formal version to the party organiser (a teacher).", marks: 3 },
-            { label: "c", prompt: "Explain in two sentences what makes each version appropriate for its audience.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write an informal version to a friend: you can't come to their party.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write a formal version to the party organiser (a teacher).",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain in two sentences what makes each version appropriate for its audience.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Audience-appropriate register", statement: "Friends get informal language; teachers/officials get formal language." },
+              {
+                kind: "convention",
+                name: "Audience-appropriate register",
+                statement:
+                  "Friends get informal language; teachers/officials get formal language.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — informal version uses contractions/slang appropriately.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct informal grammar and punctuation.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — friendly tone.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — formal version uses full forms and polite phrasing.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — correct formal structure (Dear...Yours sincerely).", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — no slang or contractions.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — explains register choice: friend vs teacher audience.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion C: Speaking — explanation is clear and accurate.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — informal version uses contractions/slang appropriately.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct informal grammar and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — friendly tone.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — formal version uses full forms and polite phrasing.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct formal structure (Dear...Yours sincerely).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — no slang or contractions.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — explains register choice: friend vs teacher audience.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — explanation is clear and accurate.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "Informal + formal versions + audience explanation.",
-            commonErrors: ["Same register for both — no contrast.", "Formal version still containing slang."],
+            commonErrors: [
+              "Same register for both — no contrast.",
+              "Formal version still containing slang.",
+            ],
             examinerNote: "The contrast between versions is the key skill.",
           },
         },
@@ -167,10 +317,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Tone clues", statement: "Contractions, slang and exclamations signal informal register." },
+              {
+                kind: "convention",
+                name: "Tone clues",
+                statement:
+                  "Contractions, slang and exclamations signal informal register.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'can't'/'gonna' are informal markers.", working: "contractions + slang", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'can't'/'gonna' are informal markers.",
+                working: "contractions + slang",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Contractions like 'can't' and 'gonna'",
             commonErrors: ["Choosing formal features."],
@@ -194,10 +355,20 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal greetings", statement: "Formal letters use 'Dear [title/name],'" },
+              {
+                kind: "convention",
+                name: "Formal greetings",
+                statement: "Formal letters use 'Dear [title/name],'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Dear Mr Smith,' is the formal greeting.", working: "Dear Mr Smith,", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Dear Mr Smith,' is the formal greeting.",
+                working: "Dear Mr Smith,",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Dear Mr Smith,",
             commonErrors: ["Choosing casual greetings."],
@@ -227,10 +398,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register markers", statement: "'Hi', 'don't', 'tmrw', 'kit' = informal; 'Dear', full forms, 'Yours sincerely' = formal." },
+              {
+                kind: "convention",
+                name: "Register markers",
+                statement:
+                  "'Hi', 'don't', 'tmrw', 'kit' = informal; 'Dear', full forms, 'Yours sincerely' = formal.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Note A uses casual words and contractions.", working: "Note A", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Note A uses casual words and contractions.",
+                working: "Note A",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Note A",
             commonErrors: ["Choosing Note B because it is longer."],
@@ -260,13 +442,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal announcements", statement: "'Please be advised', 'are requested', precise times = formal." },
+              {
+                kind: "convention",
+                name: "Formal announcements",
+                statement:
+                  "'Please be advised', 'are requested', precise times = formal.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — official phrasing and no contractions = formal.", working: "formal", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — official phrasing and no contractions = formal.",
+                working: "formal",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Formal",
-            commonErrors: ["Choosing semi-formal — this is an official notice."],
+            commonErrors: [
+              "Choosing semi-formal — this is an official notice.",
+            ],
             examinerNote: "B1 for (c).",
           },
         },
@@ -286,20 +481,36 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "Neither — both are too formal" },
               { id: "b", text: "Version 1 — it is friendlier" },
-              { id: "c", text: "Version 2 — it uses polite, full forms appropriate for a teacher" },
+              {
+                id: "c",
+                text: "Version 2 — it uses polite, full forms appropriate for a teacher",
+              },
               { id: "d", text: "Either — they mean the same thing" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Audience-appropriate register", statement: "Teachers need polite full forms; 'u' and 'sec' are too casual." },
+              {
+                kind: "skill",
+                name: "Audience-appropriate register",
+                statement:
+                  "Teachers need polite full forms; 'u' and 'sec' are too casual.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Version 2 is polite and complete; Version 1 uses texting abbreviations.", working: "Version 2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Version 2 is polite and complete; Version 1 uses texting abbreviations.",
+                working: "Version 2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Version 2 — polite, full forms for a teacher",
-            commonErrors: ["Saying meaning is the same — register still matters."],
+            commonErrors: [
+              "Saying meaning is the same — register still matters.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -317,14 +528,32 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal email features", statement: "'Dear', full forms ('I am writing'), polite phrasing, 'Yours sincerely'." },
+              {
+                kind: "convention",
+                name: "Formal email features",
+                statement:
+                  "'Dear', full forms ('I am writing'), polite phrasing, 'Yours sincerely'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — feature 1: formal greeting 'Dear Ms Rao'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — feature 2: full forms and polite request / 'Yours sincerely'.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — feature 1: formal greeting 'Dear Ms Rao'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — feature 2: full forms and polite request / 'Yours sincerely'.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "e.g. 'Dear Ms Rao' + 'I am writing to ask' + 'Yours sincerely'.",
-            commonErrors: ["Listing content (homework) instead of style features."],
+            finalAnswer:
+              "e.g. 'Dear Ms Rao' + 'I am writing to ask' + 'Yours sincerely'.",
+            commonErrors: [
+              "Listing content (homework) instead of style features.",
+            ],
             examinerNote: "Two distinct formal features.",
           },
         },
@@ -336,13 +565,29 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register conversion", statement: "Remove slang, abbreviations and contractions; use full polite forms." },
+              {
+                kind: "convention",
+                name: "Register conversion",
+                statement:
+                  "Remove slang, abbreviations and contractions; use full polite forms.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — formal greeting or polite opening.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — full forms replace 'can't', 'tmrw', 'stuff on'.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — formal greeting or polite opening.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — full forms replace 'can't', 'tmrw', 'stuff on'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I am sorry, but I will not be able to attend tomorrow's meeting due to a prior commitment.'",
+            finalAnswer:
+              "e.g. 'I am sorry, but I will not be able to attend tomorrow's meeting due to a prior commitment.'",
             commonErrors: ["Keeping 'can't' or 'tmrw'."],
             examinerNote: "All informal features must go.",
           },
@@ -355,14 +600,35 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register conversion (reverse)", statement: "Informal: contractions, casual words, relaxed tone — meaning stays the same." },
+              {
+                kind: "convention",
+                name: "Register conversion (reverse)",
+                statement:
+                  "Informal: contractions, casual words, relaxed tone — meaning stays the same.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — casual phrasing introduced.", working: "Hey / sorry / can't", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — meaning preserved (requesting more time for essay).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — genuinely informal, not just shorter.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion D: Writing — casual phrasing introduced.",
+                working: "Hey / sorry / can't",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — meaning preserved (requesting more time for essay).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — genuinely informal, not just shorter.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "e.g. 'Hey, can I have a few more days for my essay? Sorry!'",
+            finalAnswer:
+              "e.g. 'Hey, can I have a few more days for my essay? Sorry!'",
             commonErrors: ["Keeping formal words like 'request an extension'."],
             examinerNote: "Must actually change register, not just shorten.",
           },
@@ -381,15 +647,41 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal to informal", statement: "WhatsApp class group = casual: 'Hi everyone', contractions, relaxed tone." },
+              {
+                kind: "convention",
+                name: "Formal to informal",
+                statement:
+                  "WhatsApp class group = casual: 'Hi everyone', contractions, relaxed tone.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — casual greeting ('Hi everyone' / 'Hey').", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — key information kept: trip moved Tuesday→Thursday, bring forms.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — contractions/casual language used appropriately.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — meaning preserved accurately.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — casual greeting ('Hi everyone' / 'Hey').",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — key information kept: trip moved Tuesday→Thursday, bring forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — contractions/casual language used appropriately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — meaning preserved accurately.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "e.g. 'Hi everyone! The school trip is now on Thursday, not Tuesday. Don't forget your permission forms on Thursday morning. Thanks!'",
+            finalAnswer:
+              "e.g. 'Hi everyone! The school trip is now on Thursday, not Tuesday. Don't forget your permission forms on Thursday morning. Thanks!'",
             commonErrors: ["Losing the Thursday change or the forms detail."],
             examinerNote: "Both facts must survive the rewrite.",
           },
@@ -402,16 +694,44 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Register and audience", statement: "The reader decides the register — wrong register can seem rude or odd." },
+              {
+                kind: "context",
+                name: "Register and audience",
+                statement:
+                  "The reader decides the register — wrong register can seem rude or odd.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — explains register matches the relationship/audience.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — gives a concrete example (friend vs teacher).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation is clear and logical.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — accurate, well-formed sentences.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains register matches the relationship/audience.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — gives a concrete example (friend vs teacher).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation is clear and logical.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — accurate, well-formed sentences.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Register fits the reader: friends get casual language, teachers/officials get polite full forms; wrong register seems rude or cold.",
-            commonErrors: ["Answering 'because it is a rule' without explaining why."],
+            finalAnswer:
+              "Register fits the reader: friends get casual language, teachers/officials get polite full forms; wrong register seems rude or cold.",
+            commonErrors: [
+              "Answering 'because it is a rule' without explaining why.",
+            ],
             examinerNote: "Needs reasoning, not just a rule statement.",
           },
         },
@@ -432,13 +752,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register identification", statement: "Slang, contractions and abbreviations mark informal lines." },
+              {
+                kind: "convention",
+                name: "Register identification",
+                statement:
+                  "Slang, contractions and abbreviations mark informal lines.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Line 1 ('Gonna', 'sorry!') and Line 3 ('5', 'k?') are informal; Line 2 is formal = 2.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Line 1 ('Gonna', 'sorry!') and Line 3 ('5', 'k?') are informal; Line 2 is formal = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Counting Line 2 as informal because it is about lateness."],
+            commonErrors: [
+              "Counting Line 2 as informal because it is about lateness.",
+            ],
             examinerNote: "Judge the language, not the message.",
           },
         },
@@ -448,22 +781,74 @@ export const lesson13: Lesson = {
           totalMarks: 6,
           stem: "Write a message about a cancelled sports day, then convert it to the other register.",
           parts: [
-            { label: "a", prompt: "Write the informal version for friends.", marks: 2 },
-            { label: "b", prompt: "Write the formal version for parents.", marks: 2 },
-            { label: "c", prompt: "List three features you changed between the versions.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write the informal version for friends.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write the formal version for parents.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "List three features you changed between the versions.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register contrast", statement: "Same content, different style: casual vs polite full forms." },
+              {
+                kind: "convention",
+                name: "Register contrast",
+                statement:
+                  "Same content, different style: casual vs polite full forms.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — informal uses contractions, casual words, friendly tone.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — message clear and correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — formal uses full forms, polite phrasing, appropriate greeting/sign-off.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — no slang or contractions remain.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — three real differences identified (greeting, contractions, sign-off etc.).", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — differences accurately described.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — informal uses contractions, casual words, friendly tone.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — message clear and correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — formal uses full forms, polite phrasing, appropriate greeting/sign-off.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — no slang or contractions remain.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — three real differences identified (greeting, contractions, sign-off etc.).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — differences accurately described.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Informal + formal versions + 3 feature changes.",
             commonErrors: ["Identical versions — no real register change."],
@@ -475,7 +860,8 @@ export const lesson13: Lesson = {
     {
       id: "mla3-u1-tone-inference",
       title: "Inferring attitude and emphasis",
-      skill: "Identify how emphasis, word choice and punctuation reveal a speaker's or writer's attitude.",
+      skill:
+        "Identify how emphasis, word choice and punctuation reveal a speaker's or writer's attitude.",
       lesson: {
         sections: [
           {
@@ -492,11 +878,17 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Attitude clues", statement: "Strong adjectives + exclamation + exaggeration = attitude; neutral facts = no attitude" },
+          {
+            name: "Attitude clues",
+            statement:
+              "Strong adjectives + exclamation + exaggeration = attitude; neutral facts = no attitude",
+          },
         ],
         workedExample: {
-          problem: "Text: 'Another assembly. How exciting.' — is the writer excited?",
-          solution: "Probably not — 'How exciting' after 'another assembly' sounds sarcastic; the writer is likely bored.",
+          problem:
+            "Text: 'Another assembly. How exciting.' — is the writer excited?",
+          solution:
+            "Probably not — 'How exciting' after 'another assembly' sounds sarcastic; the writer is likely bored.",
         },
       },
       questions: [
@@ -517,10 +909,20 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Exclamation marks", statement: "They add strong feeling or emphasis." },
+              {
+                kind: "convention",
+                name: "Exclamation marks",
+                statement: "They add strong feeling or emphasis.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — exclamation = strong feeling.", working: "strong feeling", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — exclamation = strong feeling.",
+                working: "strong feeling",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Strong feeling or emphasis",
             commonErrors: ["Thinking it marks a question."],
@@ -541,14 +943,35 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude from word choice", statement: "Strong positive adjectives = enthusiastic; 'OK/fine/nothing special' = unimpressed." },
+              {
+                kind: "skill",
+                name: "Attitude from word choice",
+                statement:
+                  "Strong positive adjectives = enthusiastic; 'OK/fine/nothing special' = unimpressed.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Review 1: very positive (amazing, delicious, wonderful).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Review 2: unimpressed/negative (OK, nothing special, won't return).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — one adjective given for each.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Review 1: very positive (amazing, delicious, wonderful).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Review 2: unimpressed/negative (OK, nothing special, won't return).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — one adjective given for each.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Review 1: enthusiastic/positive; Review 2: unimpressed/negative.",
+            finalAnswer:
+              "Review 1: enthusiastic/positive; Review 2: unimpressed/negative.",
             commonErrors: ["Missing the contrast between the two."],
             examinerNote: "Adjectives must reflect actual attitude.",
           },
@@ -561,15 +984,41 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sarcasm detection", statement: "Exaggeration + 'brilliant' after a negative event = sarcasm." },
+              {
+                kind: "skill",
+                name: "Sarcasm detection",
+                statement:
+                  "Exaggeration + 'brilliant' after a negative event = sarcasm.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — writer probably thinks cancelling is a bad idea.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — clue 1: 'brilliant' is exaggerated praise.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — clue 2: 'a little rain' minimises the reason — dismissive tone.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — sarcasm identified and explained.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — writer probably thinks cancelling is a bad idea.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — clue 1: 'brilliant' is exaggerated praise.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — clue 2: 'a little rain' minimises the reason — dismissive tone.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — sarcasm identified and explained.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "They disagree with cancelling — 'brilliant' + 'a little rain' show sarcasm/criticism.",
+            finalAnswer:
+              "They disagree with cancelling — 'brilliant' + 'a little rain' show sarcasm/criticism.",
             commonErrors: ["Taking 'brilliant' literally."],
             examinerNote: "Must identify sarcasm, not just opinion.",
           },
@@ -586,28 +1035,100 @@ export const lesson13: Lesson = {
           },
           stem: "Read the two texts and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Identify the tone of each text (informal/formal).", marks: 2 },
-            { label: "b", prompt: "Give two language clues that show Text 1's tone.", marks: 2 },
-            { label: "c", prompt: "Give two language clues that show Text 2's tone.", marks: 2 },
-            { label: "d", prompt: "Rewrite Text 1 in formal English.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the tone of each text (informal/formal).",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give two language clues that show Text 1's tone.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give two language clues that show Text 2's tone.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Rewrite Text 1 in formal English.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Tone identification", statement: "Slang/exclamation = informal; full forms/precision = formal." },
+              {
+                kind: "convention",
+                name: "Tone identification",
+                statement:
+                  "Slang/exclamation = informal; full forms/precision = formal.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — Text 1 informal; Text 2 formal.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — both correctly identified.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — clues: 'gonna', 'amazing!!', 'Don't be late!!!' exclamation, slang.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — two distinct informal features cited.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — clues: 'Dear Alex', 'I am writing to confirm', 'Kind regards', precise time.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — two distinct formal features cited.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — formal rewrite uses full forms and polite structure.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — no slang/exclamation marks remain.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — Text 1 informal; Text 2 formal.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — both correctly identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — clues: 'gonna', 'amazing!!', 'Don't be late!!!' exclamation, slang.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — two distinct informal features cited.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — clues: 'Dear Alex', 'I am writing to confirm', 'Kind regards', precise time.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — two distinct formal features cited.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — formal rewrite uses full forms and polite structure.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — no slang/exclamation marks remain.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Text 1 informal (gonna, !!), Text 2 formal (Dear, confirm, Kind regards) + formal rewrite.",
-            commonErrors: ["Not citing specific features.", "Formal rewrite still containing slang."],
+            finalAnswer:
+              "Text 1 informal (gonna, !!), Text 2 formal (Dear, confirm, Kind regards) + formal rewrite.",
+            commonErrors: [
+              "Not citing specific features.",
+              "Formal rewrite still containing slang.",
+            ],
             examinerNote: "Clues must be quoted from the texts.",
           },
         },
@@ -620,7 +1141,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Speaking very quietly" },
-              { id: "b", text: "Saying the opposite of what you mean, often to criticise" },
+              {
+                id: "b",
+                text: "Saying the opposite of what you mean, often to criticise",
+              },
               { id: "c", text: "Saying exactly what you mean" },
               { id: "d", text: "Using very formal language" },
             ],
@@ -628,12 +1152,23 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sarcasm", statement: "Saying the opposite of what is meant, often to be funny or critical." },
+              {
+                kind: "definition",
+                name: "Sarcasm",
+                statement:
+                  "Saying the opposite of what is meant, often to be funny or critical.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — sarcasm = opposite meaning.", working: "opposite of what you mean", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — sarcasm = opposite meaning.",
+                working: "opposite of what you mean",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** Saying the opposite of what you mean, often to criticise",
+            finalAnswer:
+              "**(b)** Saying the opposite of what you mean, often to criticise",
             commonErrors: ["Thinking sarcasm is just rudeness."],
             examinerNote: "B1 for (b).",
           },
@@ -655,10 +1190,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Attitude adjectives", statement: "Strong positive adjectives like 'brilliant' signal positive attitude." },
+              {
+                kind: "convention",
+                name: "Attitude adjectives",
+                statement:
+                  "Strong positive adjectives like 'brilliant' signal positive attitude.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'absolutely brilliant' + exclamation = strong positive.", working: "brilliant", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'absolutely brilliant' + exclamation = strong positive.",
+                working: "brilliant",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** The film was absolutely brilliant!",
             commonErrors: ["Choosing 'OK' — that is neutral, not positive."],
@@ -688,13 +1234,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude from word choice", statement: "'Rude', 'tasteless', 'tiny', 'would not recommend' = negative." },
+              {
+                kind: "skill",
+                name: "Attitude from word choice",
+                statement:
+                  "'Rude', 'tasteless', 'tiny', 'would not recommend' = negative.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — multiple negative adjectives + 'would not recommend'.", working: "negative", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — multiple negative adjectives + 'would not recommend'.",
+                working: "negative",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Negative",
-            commonErrors: ["Missing 'clean' and thinking the review is positive."],
+            commonErrors: [
+              "Missing 'clean' and thinking the review is positive.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -706,7 +1265,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Emphasis changes which word is stressed, changing the meaning" },
+              {
+                id: "a",
+                text: "Emphasis changes which word is stressed, changing the meaning",
+              },
               { id: "b", text: "One is formal and one informal" },
               { id: "c", text: "There is no difference" },
               { id: "d", text: "One is a question" },
@@ -715,12 +1277,23 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Emphasis", statement: "Stressing different words changes what is meant." },
+              {
+                kind: "convention",
+                name: "Emphasis",
+                statement: "Stressing different words changes what is meant.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'I DIDN'T say he was wrong' vs 'I didn't say HE was wrong' differ.", working: "emphasis changes meaning", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'I DIDN'T say he was wrong' vs 'I didn't say HE was wrong' differ.",
+                working: "emphasis changes meaning",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** Emphasis changes which word is stressed, changing the meaning",
+            finalAnswer:
+              "**(a)** Emphasis changes which word is stressed, changing the meaning",
             commonErrors: ["Thinking the sentences are identical in speech."],
             examinerNote: "B1 for (b).",
           },
@@ -748,10 +1321,20 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude inference", statement: "'Top marks', 'proud of myself' = positive." },
+              {
+                kind: "skill",
+                name: "Attitude inference",
+                statement: "'Top marks', 'proud of myself' = positive.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — positive outcome + 'proud' = happy.", working: "proud and happy", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — positive outcome + 'proud' = happy.",
+                working: "proud and happy",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Proud and happy",
             commonErrors: ["Missing the positive words."],
@@ -775,13 +1358,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Judgemental words", statement: "Strong negative adjectives judge harshly." },
+              {
+                kind: "convention",
+                name: "Judgemental words",
+                statement: "Strong negative adjectives judge harshly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'disgusting' is a harsh judgement.", working: "disgusting", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'disgusting' is a harsh judgement.",
+                working: "disgusting",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** disgusting",
-            commonErrors: ["Choosing 'delicious' — positive but still evaluative, less harsh."],
+            commonErrors: [
+              "Choosing 'delicious' — positive but still evaluative, less harsh.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -802,10 +1397,20 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Exclamation marks", statement: "They add strong feeling; count each one." },
+              {
+                kind: "convention",
+                name: "Exclamation marks",
+                statement: "They add strong feeling; count each one.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'What a game!', 'went wild!', 'talking about it!' = 3.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'What a game!', 'went wild!', 'talking about it!' = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Missing the first '!' inside 'What a game!'."],
@@ -832,11 +1437,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting attitude words", statement: "Strong evaluative words reveal attitude; count them." },
+              {
+                kind: "skill",
+                name: "Counting attitude words",
+                statement:
+                  "Strong evaluative words reveal attitude; count them.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Short 1: 'absolutely wonderful', 'amazing', 'friendly' = 3 positive markers.", working: "3", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Short 2: 'acceptable', 'Nothing special', 'fair' = 3 attitude words.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Short 1: 'absolutely wonderful', 'amazing', 'friendly' = 3 positive markers.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Short 2: 'acceptable', 'Nothing special', 'fair' = 3 attitude words.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3 in Short 1; 3 in Short 2.",
             commonErrors: ["Counting 'the', 'and' or neutral nouns."],
@@ -851,14 +1473,32 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude detection", statement: "Word choice (adjectives, exclamation, exaggeration) reveals liking/disliking." },
+              {
+                kind: "skill",
+                name: "Attitude detection",
+                statement:
+                  "Word choice (adjectives, exclamation, exaggeration) reveals liking/disliking.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — identifies word choice / adjectives as the clue.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — clear, correct single sentence.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — identifies word choice / adjectives as the clue.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — clear, correct single sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'You can tell by the adjectives and words they choose — strong positive words mean they like it.'",
-            commonErrors: ["Answering 'by reading carefully' without a method."],
+            finalAnswer:
+              "e.g. 'You can tell by the adjectives and words they choose — strong positive words mean they like it.'",
+            commonErrors: [
+              "Answering 'by reading carefully' without a method.",
+            ],
             examinerNote: "Must name a real clue.",
           },
         },
@@ -876,12 +1516,32 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude adjectives", statement: "Comment A enthusiastic; Comment B unimpressed/negative." },
+              {
+                kind: "skill",
+                name: "Attitude adjectives",
+                statement:
+                  "Comment A enthusiastic; Comment B unimpressed/negative.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Comment A: enthusiastic (best ever, paradise, delicious).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Comment B: unimpressed (OK, fine, disappointing).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — one adjective given for each.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Comment A: enthusiastic (best ever, paradise, delicious).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Comment B: unimpressed (OK, fine, disappointing).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — one adjective given for each.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "A: enthusiastic; B: unimpressed.",
             commonErrors: ["Missing the contrast."],
@@ -896,15 +1556,40 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sarcasm detection", statement: "Exaggerated praise + complaint context = sarcasm." },
+              {
+                kind: "skill",
+                name: "Sarcasm detection",
+                statement: "Exaggerated praise + complaint context = sarcasm.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — writer is unhappy about Friday homework.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — clue 1: 'brilliant' is exaggerated praise.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — clue 2: 'another homework on Friday' shows complaint.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — sarcasm identified and explained.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — writer is unhappy about Friday homework.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — clue 1: 'brilliant' is exaggerated praise.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — clue 2: 'another homework on Friday' shows complaint.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — sarcasm identified and explained.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "They dislike it — 'brilliant' is sarcastic given the complaint context.",
+            finalAnswer:
+              "They dislike it — 'brilliant' is sarcastic given the complaint context.",
             commonErrors: ["Taking 'brilliant' literally."],
             examinerNote: "Two clues required.",
           },
@@ -921,24 +1606,77 @@ export const lesson13: Lesson = {
           },
           stem: "Read the two reports and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Identify the attitude of each writer.", marks: 2 },
-            { label: "b", prompt: "Give two positive language clues from Report 1.", marks: 2 },
-            { label: "c", prompt: "Give two negative or neutral clues from Report 2.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the attitude of each writer.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give two positive language clues from Report 1.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give two negative or neutral clues from Report 2.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude analysis", statement: "Strong positive words vs lukewarm/negative words reveal attitudes." },
+              {
+                kind: "skill",
+                name: "Attitude analysis",
+                statement:
+                  "Strong positive words vs lukewarm/negative words reveal attitudes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — Report 1 positive; Report 2 neutral-to-negative.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — both correctly identified.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — clues: 'love', 'amazing', 'exciting', exclamation marks.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — two distinct positive clues cited.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — clues: 'acceptable', 'boring', 'unfriendly'.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — two distinct lukewarm/negative clues cited.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — Report 1 positive; Report 2 neutral-to-negative.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — both correctly identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — clues: 'love', 'amazing', 'exciting', exclamation marks.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — two distinct positive clues cited.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — clues: 'acceptable', 'boring', 'unfriendly'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — two distinct lukewarm/negative clues cited.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Report 1: positive (love/amazing/exciting); Report 2: lukewarm (acceptable/boring/unfriendly).",
+            finalAnswer:
+              "Report 1: positive (love/amazing/exciting); Report 2: lukewarm (acceptable/boring/unfriendly).",
             commonErrors: ["Not citing specific words."],
             examinerNote: "Clues must come from the texts.",
           },

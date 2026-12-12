@@ -368,7 +368,8 @@ export const lesson163: Lesson = {
               {
                 kind: "definition",
                 name: "Interiority",
-                statement: "Presentation of a character's inner thoughts and feelings.",
+                statement:
+                  "Presentation of a character's inner thoughts and feelings.",
               },
             ],
             steps: [
@@ -407,7 +408,8 @@ export const lesson163: Lesson = {
               {
                 kind: "technique",
                 name: "Imagery",
-                statement: "'Knees complained' gives human qualities to body parts.",
+                statement:
+                  "'Knees complained' gives human qualities to body parts.",
               },
             ],
             steps: [
@@ -526,7 +528,8 @@ export const lesson163: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "The mother's cold coffee signals stillness and thought.",
+                reasoning:
+                  "The mother's cold coffee signals stillness and thought.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -555,7 +558,10 @@ export const lesson163: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The volume of the narrator" },
-              { id: "b", text: "The perspective and style through which a story is told" },
+              {
+                id: "b",
+                text: "The perspective and style through which a story is told",
+              },
               { id: "c", text: "A list of characters" },
               { id: "d", text: "The book's title" },
             ],
@@ -577,7 +583,8 @@ export const lesson163: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(b)** The perspective and style through which a story is told",
+            finalAnswer:
+              "**(b)** The perspective and style through which a story is told",
             commonErrors: ["Confusing voice with plot or character list."],
           },
         },
@@ -643,12 +650,14 @@ export const lesson163: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Below, the village slept' — he is apart from everyone.",
+                reasoning:
+                  "'Below, the village slept' — he is apart from everyone.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "'Black water' and solitary lamp-keeping reinforce isolation.",
+                reasoning:
+                  "'Black water' and solitary lamp-keeping reinforce isolation.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -675,7 +684,8 @@ export const lesson163: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Stormy weather can echo turmoil; calm can heighten tension.",
+                reasoning:
+                  "Stormy weather can echo turmoil; calm can heighten tension.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -706,10 +716,28 @@ export const lesson163: Lesson = {
             text: "The gate had not been opened in years. Ivy had climbed its bars like fingers gripping a railing. When Ana pushed it, the hinges screamed — a sound like a memory she had almost forgotten. Beyond it, the garden was wild but not dead: seeds waited under the soil for someone to remember them.",
           },
           parts: [
-            { label: "a", prompt: "State two literal details about the gate.", marks: 2 },
-            { label: "b", prompt: "Explain the image 'ivy... like fingers gripping a railing'.", marks: 2 },
-            { label: "c", prompt: "What might 'a memory she had almost forgotten' suggest?", marks: 2 },
-            { label: "d", prompt: "What does 'seeds waited' imply about the garden's future?", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two literal details about the gate.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain the image 'ivy... like fingers gripping a railing'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What might 'a memory she had almost forgotten' suggest?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "What does 'seeds waited' imply about the garden's future?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -773,13 +801,33 @@ export const lesson163: Lesson = {
             finalAnswer:
               "(a) two details (b) ivy holds on/neglect alive (c) buried history (d) dormant renewal",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two details.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two details.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Fewer.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Image explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Image explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Suggestion given.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Suggestion given.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Interpretation given.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Interpretation given.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Quoting without analysis of effect."],
@@ -796,10 +844,26 @@ export const lesson163: Lesson = {
             text: "The ferry horn sounded once, then twice — the signal that no one boarded at the last minute. Daniel stood at the rail watching the town lights smear and fade. His bag was packed. The letter in his pocket had been read so many times the words had blurred, but he knew them by heart.",
           },
           parts: [
-            { label: "a", prompt: "State two literal details about Daniel's departure.", marks: 2 },
-            { label: "b", prompt: "Explain the effect of 'lights smear and fade'.", marks: 2 },
-            { label: "c", prompt: "What does the repeated reading of the letter suggest?", marks: 3 },
-            { label: "d", prompt: "How does the extract create a mood of departure?", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two literal details about Daniel's departure.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the effect of 'lights smear and fade'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What does the repeated reading of the letter suggest?",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "How does the extract create a mood of departure?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -855,7 +919,8 @@ export const lesson163: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Finality in horn signals, fading lights, packed bag.",
+                reasoning:
+                  "Finality in horn signals, fading lights, packed bag.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -869,14 +934,39 @@ export const lesson163: Lesson = {
             finalAnswer:
               "(a) two details (b) blur=finality (c) letter=deep feeling (d) finality details",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two details.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two details.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Fewer.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Effect explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Effect explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Inference given.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Inference given.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Mood explained.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Mood explained.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Quoting without analysis of effect."],
@@ -904,12 +994,14 @@ export const lesson163: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "A climax concentrates tension; an ending resolves or lingers.",
+                reasoning:
+                  "A climax concentrates tension; an ending resolves or lingers.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Position changes how details should be interpreted.",
+                reasoning:
+                  "Position changes how details should be interpreted.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -921,7 +1013,9 @@ export const lesson163: Lesson = {
             ],
             finalAnswer:
               "Position shapes function: openings set up, climaxes intensify, endings resolve.",
-            commonErrors: ["Analysing the extract as if it were the whole text."],
+            commonErrors: [
+              "Analysing the extract as if it were the whole text.",
+            ],
           },
         },
       ],
@@ -1293,7 +1387,10 @@ export const lesson163: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A metaphor" },
-              { id: "b", text: "Repetition of the 'soft' sound (alliteration)" },
+              {
+                id: "b",
+                text: "Repetition of the 'soft' sound (alliteration)",
+              },
               { id: "c", text: "Onomatopoeia only" },
               { id: "d", text: "Rhyme" },
             ],
@@ -1304,7 +1401,8 @@ export const lesson163: Lesson = {
               {
                 kind: "technique",
                 name: "Sound devices",
-                statement: "Repeated initial 's' sounds create a hushed, soft effect.",
+                statement:
+                  "Repeated initial 's' sounds create a hushed, soft effect.",
               },
             ],
             steps: [
@@ -1314,7 +1412,8 @@ export const lesson163: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(b)** Repetition of the 'soft' sound (alliteration)",
+            finalAnswer:
+              "**(b)** Repetition of the 'soft' sound (alliteration)",
             commonErrors: ["Missing the repeated initial sound."],
           },
         },
@@ -1341,7 +1440,8 @@ export const lesson163: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Time is compared to crumbs/sugar — small and sweet.",
+                reasoning:
+                  "Time is compared to crumbs/sugar — small and sweet.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1353,7 +1453,9 @@ export const lesson163: Lesson = {
             ],
             finalAnswer:
               "The simile makes passing time feel small, sweet and counted out.",
-            commonErrors: ["Paraphrasing without explaining the comparison's effect."],
+            commonErrors: [
+              "Paraphrasing without explaining the comparison's effect.",
+            ],
           },
         },
         {
@@ -1380,7 +1482,8 @@ export const lesson163: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Not meeting her eyes' suggests guilt or avoidance.",
+                reasoning:
+                  "'Not meeting her eyes' suggests guilt or avoidance.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1397,7 +1500,9 @@ export const lesson163: Lesson = {
             ],
             finalAnswer:
               "Marcus avoids eye contact and looks away — he is hiding something.",
-            commonErrors: ["Reading dialogue literally without the directions."],
+            commonErrors: [
+              "Reading dialogue literally without the directions.",
+            ],
           },
         },
         {
@@ -1429,12 +1534,14 @@ export const lesson163: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "'It always is' with a smile suggests she doubts his excuse.",
+                reasoning:
+                  "'It always is' with a smile suggests she doubts his excuse.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "The letter detail hints at a deeper reason for his return.",
+                reasoning:
+                  "The letter detail hints at a deeper reason for his return.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1460,7 +1567,10 @@ export const lesson163: Lesson = {
               { id: "a", text: "When a character tells a joke" },
               { id: "b", text: "A type of stage light" },
               { id: "c", text: "When the play ends happily" },
-              { id: "d", text: "When the audience knows more than a character" },
+              {
+                id: "d",
+                text: "When the audience knows more than a character",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1480,7 +1590,8 @@ export const lesson163: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** When the audience knows more than a character",
+            finalAnswer:
+              "**(d)** When the audience knows more than a character",
             commonErrors: ["Confusing with situational irony."],
           },
         },
@@ -1548,7 +1659,8 @@ export const lesson163: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Tick, tock' and 'crumbs of time' create quiet, passing time.",
+                reasoning:
+                  "'Tick, tock' and 'crumbs of time' create quiet, passing time.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1585,7 +1697,8 @@ export const lesson163: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Stanza breaks can signal a change in tone or subject.",
+                reasoning:
+                  "Stanza breaks can signal a change in tone or subject.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1612,10 +1725,26 @@ export const lesson163: Lesson = {
             lineNumbers: true,
           },
           parts: [
-            { label: "a", prompt: "State two literal details about the playing.", marks: 2 },
-            { label: "b", prompt: "Explain the personification in line 3.", marks: 2 },
-            { label: "c", prompt: "What might 'because she had to' suggest?", marks: 2 },
-            { label: "d", prompt: "What mood does the poem create? Justify.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two literal details about the playing.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the personification in line 3.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What might 'because she had to' suggest?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "What mood does the poem create? Justify.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1641,7 +1770,8 @@ export const lesson163: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "'Strings complained' gives human feeling to the instrument.",
+                reasoning:
+                  "'Strings complained' gives human feeling to the instrument.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1679,13 +1809,33 @@ export const lesson163: Lesson = {
             finalAnswer:
               "(a) two details (b) personification=wear/age (c) duty/necessity (d) poignant mood",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two details.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two details.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Fewer.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Device explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Device explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Suggestion given.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Suggestion given.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Mood justified.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Mood justified.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Paraphrasing lines without analysing effect."],
@@ -1704,10 +1854,26 @@ export const lesson163: Lesson = {
             lineNumbers: true,
           },
           parts: [
-            { label: "a", prompt: "Identify the main subtext of the exchange.", marks: 2 },
-            { label: "b", prompt: "Explain the effect of Omar's stage direction.", marks: 2 },
-            { label: "c", prompt: "How might dramatic irony operate here?", marks: 2 },
-            { label: "d", prompt: "Describe the mood of the scene and justify.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the main subtext of the exchange.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the effect of Omar's stage direction.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "How might dramatic irony operate here?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Describe the mood of the scene and justify.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1739,13 +1905,15 @@ export const lesson163: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "The direction contradicts his words, revealing feeling.",
+                reasoning:
+                  "The direction contradicts his words, revealing feeling.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
                 part: "c",
-                reasoning: "If the audience knows the letter's contents, his hesitation gains irony.",
+                reasoning:
+                  "If the audience knows the letter's contents, his hesitation gains irony.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1777,17 +1945,49 @@ export const lesson163: Lesson = {
             finalAnswer:
               "(a) avoidance around letter (b) reluctance revealed (c) audience knowledge=irony (d) tense mood",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Subtext given.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Literal only.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Direction explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Subtext given.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Literal only.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Direction explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Irony identified.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Irony identified.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Mood justified.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Mood justified.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Reading dialogue literally without considering subtext."],
+            commonErrors: [
+              "Reading dialogue literally without considering subtext.",
+            ],
           },
         },
         {

@@ -240,9 +240,20 @@ export const lesson514: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Producers", statement: "Autotrophs that convert light energy into food." },
+              {
+                kind: "definition",
+                name: "Producers",
+                statement: "Autotrophs that convert light energy into food.",
+              },
             ],
-            steps: [{ reasoning: "Producers form the base of food chains through photosynthesis.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Producers form the base of food chains through photosynthesis.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "They produce their own food by photosynthesis.",
           },
         },
@@ -260,11 +271,26 @@ export const lesson514: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Energy transfer", statement: "Only about 10% of energy passes to the next trophic level." },
+              {
+                kind: "principle",
+                name: "Energy transfer",
+                statement:
+                  "Only about 10% of energy passes to the next trophic level.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "1000 x 0.10 = 100 kcal.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "100 x 0.10 = 10 kcal.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "1000 x 0.10 = 100 kcal.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "100 x 0.10 = 10 kcal.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 100 kcal; b) 10 kcal",
             commonErrors: ["Assuming all energy is transferred."],
@@ -281,15 +307,29 @@ export const lesson514: Lesson = {
               { id: "a", text: "Contains only producers" },
               { id: "b", text: "Describes nutrient cycles only" },
               { id: "c", text: "Always has exactly four levels" },
-              { id: "d", text: "Shows many interconnected feeding relationships" },
+              {
+                id: "d",
+                text: "Shows many interconnected feeding relationships",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Food web", statement: "A network of interconnected food chains." },
+              {
+                kind: "definition",
+                name: "Food web",
+                statement: "A network of interconnected food chains.",
+              },
             ],
-            steps: [{ reasoning: "Food webs show multiple feeding links and alternative food sources.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Food webs show multiple feeding links and alternative food sources.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "It shows interconnected feeding relationships.",
           },
         },
@@ -301,14 +341,34 @@ export const lesson514: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Ecosystem flows", statement: "Energy flows one way while nutrients cycle." },
+              {
+                kind: "principle",
+                name: "Ecosystem flows",
+                statement: "Energy flows one way while nutrients cycle.",
+              },
             ],
             steps: [
-              { reasoning: "Producers capture solar energy through photosynthesis.", marks: 1, markCode: "M" },
-              { reasoning: "Consumers transfer energy by feeding, with losses at each level.", marks: 1, markCode: "M" },
-              { reasoning: "Decomposers release nutrients back into soil and water for reuse.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Producers capture solar energy through photosynthesis.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Consumers transfer energy by feeding, with losses at each level.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Decomposers release nutrients back into soil and water for reuse.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Energy flows from producers to consumers and is lost as heat; nutrients cycle through decomposers.",
+            finalAnswer:
+              "Energy flows from producers to consumers and is lost as heat; nutrients cycle through decomposers.",
             commonErrors: ["Saying nutrients flow in only one direction."],
           },
         },
@@ -323,15 +383,30 @@ export const lesson514: Lesson = {
               { id: "a", text: "Top predators only" },
               { id: "b", text: "Species dependent on mature forest shade" },
               { id: "c", text: "Large trees requiring deep soil" },
-              { id: "d", text: "Hardy organisms able to colonise bare rock or soil" },
+              {
+                id: "d",
+                text: "Hardy organisms able to colonise bare rock or soil",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Pioneer species", statement: "First colonisers of newly exposed or disturbed surfaces." },
+              {
+                kind: "definition",
+                name: "Pioneer species",
+                statement:
+                  "First colonisers of newly exposed or disturbed surfaces.",
+              },
             ],
-            steps: [{ reasoning: "Pioneers tolerate harsh conditions and begin soil formation.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Pioneers tolerate harsh conditions and begin soil formation.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Hardy colonisers of bare surfaces.",
           },
         },
@@ -349,14 +424,31 @@ export const lesson514: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Biodiversity survey", statement: "Richness counts species; percentage uses individuals." },
+              {
+                kind: "skill",
+                name: "Biodiversity survey",
+                statement:
+                  "Richness counts species; percentage uses individuals.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Species A, B and C give richness = 3.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "12 / (12 + 8 + 4) x 100 = 50%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Species A, B and C give richness = 3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "12 / (12 + 8 + 4) x 100 = 50%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 3 species; b) 50%",
-            commonErrors: ["Counting individuals instead of species for richness."],
+            commonErrors: [
+              "Counting individuals instead of species for richness.",
+            ],
           },
         },
         {
@@ -367,14 +459,34 @@ export const lesson514: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Succession", statement: "Conditions and species change as soil and biomass accumulate." },
+              {
+                kind: "principle",
+                name: "Succession",
+                statement:
+                  "Conditions and species change as soil and biomass accumulate.",
+              },
             ],
             steps: [
-              { reasoning: "Pioneer lichens and mosses colonise bare rock.", marks: 1, markCode: "M" },
-              { reasoning: "They weather rock and add organic matter, allowing grasses and shrubs.", marks: 1, markCode: "M" },
-              { reasoning: "Eventually trees establish and a more stable climax community develops.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Pioneer lichens and mosses colonise bare rock.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They weather rock and add organic matter, allowing grasses and shrubs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Eventually trees establish and a more stable climax community develops.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Lichens/mosses → grasses/shrubs → trees and climax community.",
+            finalAnswer:
+              "Lichens/mosses → grasses/shrubs → trees and climax community.",
             commonErrors: ["Starting with mature forest species."],
           },
         },
@@ -389,15 +501,29 @@ export const lesson514: Lesson = {
               { id: "a", text: "On completely bare volcanic rock only" },
               { id: "b", text: "With no previous ecosystem disturbance" },
               { id: "c", text: "After the first pioneer lichen" },
-              { id: "d", text: "On soil that already contains seeds and nutrients" },
+              {
+                id: "d",
+                text: "On soil that already contains seeds and nutrients",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Secondary succession", statement: "Recovery on disturbed land where soil remains." },
+              {
+                kind: "definition",
+                name: "Secondary succession",
+                statement: "Recovery on disturbed land where soil remains.",
+              },
             ],
-            steps: [{ reasoning: "Secondary succession starts after disturbance with existing soil and propagules.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Secondary succession starts after disturbance with existing soil and propagules.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "On existing soil after disturbance.",
           },
         },
@@ -415,14 +541,31 @@ export const lesson514: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Carrying capacity", statement: "Compare population with maximum sustainable population." },
+              {
+                kind: "skill",
+                name: "Carrying capacity",
+                statement:
+                  "Compare population with maximum sustainable population.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "160 / 200 x 100 = 80%.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "200 - 160 = 40 animals.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "160 / 200 x 100 = 80%.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "200 - 160 = 40 animals.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 80%; b) 40 animals",
-            commonErrors: ["Exceeding capacity is assumed rather than calculated."],
+            commonErrors: [
+              "Exceeding capacity is assumed rather than calculated.",
+            ],
           },
         },
         {
@@ -433,16 +576,42 @@ export const lesson514: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Conservation", statement: "Protection can preserve habitat but must be managed and resourced." },
+              {
+                kind: "principle",
+                name: "Conservation",
+                statement:
+                  "Protection can preserve habitat but must be managed and resourced.",
+              },
             ],
             steps: [
-              { reasoning: "They reduce habitat loss, hunting and disturbance.", marks: 1, markCode: "M" },
-              { reasoning: "They can support ecotourism and research.", marks: 1, markCode: "M" },
-              { reasoning: "Funding, enforcement and community support may be limited.", marks: 1, markCode: "A" },
-              { reasoning: "Effectiveness depends on location, management and surrounding land use.", marks: 1, markCode: "A" },
+              {
+                reasoning: "They reduce habitat loss, hunting and disturbance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "They can support ecotourism and research.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Funding, enforcement and community support may be limited.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Effectiveness depends on location, management and surrounding land use.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Protected areas are valuable but need effective management and community support.",
-            commonErrors: ["Assuming designation alone guarantees conservation."],
+            finalAnswer:
+              "Protected areas are valuable but need effective management and community support.",
+            commonErrors: [
+              "Assuming designation alone guarantees conservation.",
+            ],
           },
         },
         {
@@ -456,15 +625,29 @@ export const lesson514: Lesson = {
               { id: "a", text: "Capture sunlight for producers" },
               { id: "b", text: "Always occupy the top trophic level" },
               { id: "c", text: "Pollinate flowering plants" },
-              { id: "d", text: "Break down dead organic matter and release nutrients" },
+              {
+                id: "d",
+                text: "Break down dead organic matter and release nutrients",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Decomposers", statement: "Organisms that recycle nutrients from dead matter." },
+              {
+                kind: "definition",
+                name: "Decomposers",
+                statement: "Organisms that recycle nutrients from dead matter.",
+              },
             ],
-            steps: [{ reasoning: "Decomposers return nutrients to the environment for reuse.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Decomposers return nutrients to the environment for reuse.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "They recycle nutrients from dead matter.",
           },
         },
@@ -476,15 +659,37 @@ export const lesson514: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Biodiversity hotspots", statement: "Hotspots contain exceptional species richness and face major threats." },
+              {
+                kind: "skill",
+                name: "Biodiversity hotspots",
+                statement:
+                  "Hotspots contain exceptional species richness and face major threats.",
+              },
             ],
             steps: [
-              { reasoning: "Warm, stable environments support many specialised species.", marks: 1, markCode: "M" },
-              { reasoning: "Complex habitats provide many ecological niches.", marks: 1, markCode: "M" },
-              { reasoning: "High endemism and rapid habitat loss make conservation urgent.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Warm, stable environments support many specialised species.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Complex habitats provide many ecological niches.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "High endemism and rapid habitat loss make conservation urgent.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "They contain exceptional diversity and many unique species under threat.",
-            commonErrors: ["Confusing hotspots with high human population areas."],
+            finalAnswer:
+              "They contain exceptional diversity and many unique species under threat.",
+            commonErrors: [
+              "Confusing hotspots with high human population areas.",
+            ],
           },
         },
       ],

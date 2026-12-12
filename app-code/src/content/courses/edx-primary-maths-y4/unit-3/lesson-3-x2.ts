@@ -309,6 +309,51 @@ export const exam32: Lesson = {
             finalAnswer: "99",
           },
         },
+        {
+          id: "edpm4-u3-x2-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows times in both 12-hour and 24-hour clocks. What is 8:00 pm in 24-hour time?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "12-hour and 24-hour times",
+                columns: ["12-hour", "24-hour"],
+                rows: [
+                  ["9:00 am", "09:00"],
+                  ["1:00 pm", "13:00"],
+                  ["4:00 pm", "16:00"],
+                  ["8:00 pm", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "24-hour time", answer: 2000, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "24-hour clock",
+                statement: "pm times add 12 to the hour: 8 + 12 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "8:00 pm → 20:00.",
+                working: "20:00",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 20:00.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "20:00",
+            commonErrors: ["Answering 08:00 — forgetting pm adds 12 hours."],
+          },
+        },
       ],
     },
   ],

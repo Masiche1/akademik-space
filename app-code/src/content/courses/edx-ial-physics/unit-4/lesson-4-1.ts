@@ -1,4 +1,14 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  capacitorFigure,
+  compareTables,
+  coulombFigure,
+  fieldPlatesFigure,
+  gravitationPairFigure,
+  motionGraph,
+  satelliteOrbitFigure,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "edialphys-u4-lesson-4-1",
@@ -36,14 +46,37 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Gravitational field",
+            figure: gravitationPairFigure({
+              caption:
+                "Field strength $g = GM/r^2$ falls as $1/r^2$ — field lines point toward the mass.",
+            }),
             body: "g = GM/r² — field strength decreases with distance squared. Near Earth's surface g ≈ 9.81 N/kg ≈ 9.81 m/s². Field lines point toward mass. Work done moving mass in field = mgh (uniform) or involves potential energy change.",
           },
           {
             heading: "Orbital motion",
+            figure: satelliteOrbitFigure({
+              caption:
+                "Gravity supplies the centripetal force: $v = \\sqrt{GM/r}$ for a circular orbit.",
+            }),
             body: "Satellite in orbit: gravity provides centripetal force. v² = GM/r for circular orbit. Orbital period T² = 4π²r³/GM (Kepler's third law). Geostationary orbit: period = 24 h, fixed position above equator — used for communications.",
           },
           {
             heading: "Escape velocity",
+            figure: motionGraph({
+              xLabel: "r / $10^6$ m",
+              yLabel: "v / km s$^{-1}$",
+              x: [5, 30],
+              y: [0, 12],
+              points: [
+                [6.4, 11.2],
+                [10, 8.9],
+                [15, 7.3],
+                [20, 6.3],
+                [30, 5.2],
+              ],
+              caption:
+                "Escape speed $v = \\sqrt{2GM/r}$ falls as $1/\\sqrt{r}$ — Earth surface value $\\approx 11.2$ km/s.",
+            }),
             body: "Minimum speed to escape gravitational pull entirely: v = √(2GM/r). Earth: ~11.2 km/s. Independent of direction — must be achieved regardless of launch angle.",
           },
         ],
@@ -55,6 +88,17 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "Calculate g at Earth's surface using M = 6×10²⁴ kg, r = 6.4×10⁶ m, G = 6.67×10⁻¹¹.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Gravitational constant", "$G$", "$6.67 \\times 10^{-11}\\ \\text{N m}^2\\text{ kg}^{-2}$"],
+              ["Mass of Earth", "$M$", "$6 \\times 10^{24}\\ \\text{kg}$"],
+              ["Radius of Earth", "$r$", "$6.4 \\times 10^{6}\\ \\text{m}$"],
+            ],
+            {
+              caption: "Use $g = GM/r^2$ with consistent SI units.",
+            },
+          ),
           solution:
             "g = (6.67×10⁻¹¹ × 6×10²⁴)/(6.4×10⁶)² = 4×10¹⁴/4.1×10¹³ ≈ 9.8 N/kg.",
         },
@@ -171,6 +215,10 @@ export const lesson41: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "Describe the gravitational field around a planet.",
+          figure: satelliteOrbitFigure({
+            caption:
+              "Gravity supplies the centripetal force keeping the satellite in orbit.",
+          }),
           parts: [
             { label: "a", prompt: "Field strength variation.", marks: 3 },
             { label: "b", prompt: "Orbital motion.", marks: 4 },
@@ -262,14 +310,48 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Electric field",
+            figure: coulombFigure({
+              q1: "$+q$",
+              q2: "$-q$",
+              caption:
+                "Field lines radiate from $+$ to $-$; density shows strength — $E = F/q = kq/r^2$ for a point charge.",
+            }),
             body: "E = F/q = kq/r² (point charge). Field lines radiate from + to −. Uniform field between parallel plates: E = V/d. Field strength decreases with distance squared from point charge.",
           },
           {
             heading: "Potential and potential difference",
+            figure: compareTables(
+              {
+                title: "Point charge",
+                columns: ["Quantity", "Expression"],
+                rows: [
+                  ["Field strength", "$E = kq/r^2$"],
+                  ["Potential", "$V = kq/r$"],
+                  ["Equipotential", "Spheres centred on the charge"],
+                ],
+              },
+              {
+                title: "Parallel plates",
+                columns: ["Quantity", "Expression"],
+                rows: [
+                  ["Field strength", "$E = V/d$ (uniform)"],
+                  ["Potential", "$V$ falls linearly $+ \\to -$"],
+                  ["Equipotential", "Planes parallel to the plates"],
+                ],
+              },
+              {
+                caption:
+                  "Field lines are always perpendicular to equipotential surfaces; no work is done moving along one.",
+              },
+            ),
             body: "Electric potential V = work done per unit charge. Potential difference ΔV = energy per charge. For point charge: V = kq/r. Equipotential surfaces: no work moving along them. Field lines perpendicular to equipotentials.",
           },
           {
             heading: "Capacitors",
+            figure: capacitorFigure({
+              caption:
+                "$Q = CV$; parallel-plate $C = \\varepsilon_0 A/d$; energy stored $= \\tfrac{1}{2}CV^2$.",
+            }),
             body: "Store charge: Q = CV. Capacitance C in farads. Parallel plate: C = ε₀A/d. Energy stored = ½CV². Used in electronics, power supplies, camera flashes.",
           },
         ],
@@ -282,6 +364,17 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "A point charge q = 2 μC is 0.1 m away. Calculate field strength (k = 9×10⁹).",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Coulomb constant", "$k$", "$9 \\times 10^{9}\\ \\text{N m}^2\\text{ C}^{-2}$"],
+              ["Point charge", "$q$", "$2 \\times 10^{-6}\\ \\text{C}$"],
+              ["Distance", "$r$", "$0.1\\ \\text{m}$"],
+            ],
+            {
+              caption: "Use $E = kq/r^2$ — convert $\\mu$C to C first.",
+            },
+          ),
           solution: "E = kq/r² = 9×10⁹ × 2×10⁻⁶ / 0.01 = 1.8×10⁶ N/C.",
         },
       },
@@ -387,6 +480,10 @@ export const lesson41: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "Describe the electric field between two parallel plates.",
+          figure: fieldPlatesFigure({
+            caption:
+              "Uniform field between the plates: $E = V/d$, field lines perpendicular to the plates.",
+          }),
           parts: [
             { label: "a", prompt: "Field uniformity.", marks: 3 },
             { label: "b", prompt: "Field strength and potential.", marks: 4 },
@@ -466,6 +563,62 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Uniform field E = V/d between plates",
             commonErrors: ["Field varies with distance."],
+          },
+        },
+        {
+          id: "edialphys-elec-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a point charge $q$ and a test point $P$ a distance $r$ away. Use the data in the figure to calculate the electric field strength at $P$.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Point charge", "$q$", "$4 \\times 10^{-6}\\ \\text{C}$"],
+              ["Distance to $P$", "$r$", "$0.2\\ \\text{m}$"],
+              ["Coulomb constant", "$k$", "$9 \\times 10^{9}\\ \\text{N m}^2\\text{ C}^{-2}$"],
+            ],
+            {
+              caption: "Field strength of a point charge: $E = kq/r^2$.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Field strength", answer: 900000, tolerance: 5000, unit: "N C⁻¹" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Point-charge field",
+                statement: "$E = kq/r^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Substitute the values into $E = kq/r^2$.",
+                working: "E = \\frac{(9 \\times 10^{9})(4 \\times 10^{-6})}{(0.2)^2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the numerator and denominator.",
+                working: "E = \\frac{3.6 \\times 10^{4}}{0.04}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Field strength at $P$.",
+                working: "E = 9.0 \\times 10^{5}\\ \\text{N C}^{-1}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$9.0 \\times 10^{5}$ N C⁻¹",
+            commonErrors: [
+              "Forgetting to square $r$ or converting $\\mu$C incorrectly.",
+            ],
           },
         },
       ],

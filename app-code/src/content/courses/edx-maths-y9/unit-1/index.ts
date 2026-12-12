@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "edm9-u1",
   code: "1",
   title: "Number",
-  description: "Use index laws and standard form, round and estimate with confidence, find error intervals, and solve percentage and finance problems including reverse percentages, interest and depreciation.",
+  description:
+    "Use index laws and standard form, round and estimate with confidence, find error intervals, and solve percentage and finance problems including reverse percentages, interest and depreciation.",
   lessons: [lesson11, lesson12, lesson13],
 };

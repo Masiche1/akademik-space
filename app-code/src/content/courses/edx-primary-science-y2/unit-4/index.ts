@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Planning and Evaluating Investigations",
   description:
     "Year 2 science skills: planning fair tests, controlling variables, accurate measurement, recording and analysing data, drawing conclusions and communicating findings.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

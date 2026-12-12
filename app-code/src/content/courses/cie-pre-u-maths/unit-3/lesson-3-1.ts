@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson31: Lesson = {
   id: "cipum-u3-lesson-3-1",
@@ -44,10 +45,51 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Core rules",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Differentiation rules",
+                  columns: ["Function", "Derivative"],
+                  rows: [
+                    ["$x^n$", "$nx^{n-1}$"],
+                    ["$e^x$", "$e^x$"],
+                    ["$\\ln x$", "$\\frac1x$"],
+                    ["$\\sin x$", "$\\cos x$"],
+                    ["$\\cos x$", "$-\\sin x$"],
+                    ["$\\tan x$", "$\\sec^2 x$"],
+                  ],
+                },
+              ],
+            },
             body: "Basic rules: d/dx(xⁿ) = nxⁿ⁻¹, d/dx(eˣ) = eˣ, d/dx(ln x) = 1/x, d/dx(sin x) = cos x, d/dx(cos x) = −sin x, d/dx(tan x) = sec²x. **Product rule** for uv, **quotient rule** for u/v, **chain rule** for f(g(x)) — substitute u = g(x), differentiate both parts, multiply.",
           },
           {
             heading: "Stationary points",
+            figure: graphFigure({
+              x: [-2.5, 2.5],
+              y: [-3, 3],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-1.5, -0.375],
+                    [-1, 2],
+                    [0, 0],
+                    [1, -2],
+                    [1.5, 0.375],
+                  ],
+                  label: "$y=x^3-3x$",
+                },
+              ],
+              points: [
+                { at: [-1, 2], label: "max $(-1,2)$" },
+                { at: [1, -2], label: "min $(1,-2)$" },
+              ],
+              caption: "$f''>0$ → minimum; $f''<0$ → maximum.",
+            }),
             body: "Set dy/dx = 0 and solve for x. Determine the nature using the **second derivative**: d²y/dx² > 0 → minimum; < 0 → maximum; = 0 → inconclusive (use first-derivative sign test or higher derivatives). For points of inflection, check sign change of dy/dx.",
           },
         ],
@@ -66,9 +108,122 @@ export const lesson31: Lesson = {
           problem: "Find and classify the stationary points of $y = x^3 - 3x$.",
           solution:
             "$\\frac{dy}{dx} = 3x^2 - 3 = 0 \\Rightarrow x = \\pm 1$. $\\frac{d^2y}{dx^2} = 6x$: at $x=-1$, $f''=-6<0$ → maximum at $(-1, 2)$; at $x=1$, $f''=6>0$ → minimum at $(1, -2)$.",
+          figure: graphFigure({
+            x: [-2.5, 2.5],
+            y: [-3, 3],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-1.5, -0.375],
+                  [-1, 2],
+                  [0, 0],
+                  [1, -2],
+                  [1.5, 0.375],
+                ],
+                label: "$y=x^3-3x$",
+              },
+            ],
+            points: [
+              { at: [-1, 2], label: "max" },
+              { at: [1, -2], label: "min" },
+            ],
+            caption: "Maximum at $(-1,2)$, minimum at $(1,-2)$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u3-dif-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Find the coordinates of the stationary points of $y = x^2 - 4x + 1$ and classify each.",
+          figure: graphFigure({
+            x: [-1, 5],
+            y: [-3, 3],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 1],
+                  [1, -2],
+                  [2, -3],
+                  [3, -2],
+                  [4, 1],
+                ],
+                label: "$y=x^2-4x+1$",
+              },
+            ],
+            points: [{ at: [2, -3], label: "min $(2,-3)$" }],
+            caption: "Parabola vertex at $(2,-3)$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Stationary points",
+                statement: "$f'=0$; classify with $f''$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$f'=2x-4=0 \\Rightarrow x=2$; $f''=2>0$ → minimum.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$y=4-8+1=-3$ → $(2,-3)$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: minimum at $(2,-3)$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Min $(2,-3)$",
+          },
+        },
+        {
+          id: "cipum-u3-dif-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "Differentiate $y = x^2 e^x$ with respect to $x$, and find the $x$-coordinate of any stationary point.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Product rule",
+                statement: "$(uv)'=u'v+uv'$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\frac{dy}{dx}=2xe^x+x^2e^x=xe^x(2+x)$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\frac{dy}{dx}=0 \\Rightarrow x=0$ or $x=-2$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $x=0$ and $x=-2$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x=0,-2$",
+          },
+        },
         {
           id: "cipum-u3-dif-q1",
           difficulty: "foundation",
@@ -286,7 +441,8 @@ export const lesson31: Lesson = {
               {
                 kind: "technique",
                 name: "Chain rule",
-                statement: "If $y = f(u)$ and $u = g(x)$, $\\frac{dy}{dx} = \\frac{dy}{du}\\frac{du}{dx}$.",
+                statement:
+                  "If $y = f(u)$ and $u = g(x)$, $\\frac{dy}{dx} = \\frac{dy}{du}\\frac{du}{dx}$.",
               },
             ],
             steps: [
@@ -368,8 +524,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$\\frac{dy}{dx} = 2x - 6 = 0 \\Rightarrow x = 3$.",
+                reasoning: "$\\frac{dy}{dx} = 2x - 6 = 0 \\Rightarrow x = 3$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -388,7 +543,8 @@ export const lesson31: Lesson = {
               {
                 kind: "technique",
                 name: "Quotient rule",
-                statement: "$\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.",
+                statement:
+                  "$\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.",
               },
             ],
             steps: [
@@ -404,8 +560,7 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Numerator: $3x + 3 - 3x + 2 = 5$.",
+                reasoning: "Numerator: $3x + 3 - 3x + 2 = 5$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -465,7 +620,8 @@ export const lesson31: Lesson = {
               {
                 kind: "law",
                 name: "Trig derivatives",
-                statement: "d/dx($\\sin x$) = $\\cos x$; d/dx($\\cos x$) = $-\\sin x$.",
+                statement:
+                  "d/dx($\\sin x$) = $\\cos x$; d/dx($\\cos x$) = $-\\sin x$.",
               },
             ],
             steps: [
@@ -475,8 +631,7 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "At $x = \\frac{\\pi}{2}$: $0 - 1 = -1$.",
+                reasoning: "At $x = \\frac{\\pi}{2}$: $0 - 1 = -1$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -542,8 +697,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "d/dx($e^{2x}$) = $e^{2x} \\times 2 = 2e^{2x}$.",
+                reasoning: "d/dx($e^{2x}$) = $e^{2x} \\times 2 = 2e^{2x}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -595,7 +749,8 @@ export const lesson31: Lesson = {
               {
                 kind: "technique",
                 name: "Stationary points",
-                statement: "Set dy/dx = 0; classify via second derivative or sign test.",
+                statement:
+                  "Set dy/dx = 0; classify via second derivative or sign test.",
               },
             ],
             steps: [
@@ -606,7 +761,8 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$\\frac{d^2y}{dx^2} = 12x^2 - 24x$; at $x = 3$: $f'' = 36 > 0$ → minimum at $(3, -27)$.",
+                reasoning:
+                  "$\\frac{d^2y}{dx^2} = 12x^2 - 24x$; at $x = 3$: $f'' = 36 > 0$ → minimum at $(3, -27)$.",
                 marks: 1,
                 markCode: "M",
               },

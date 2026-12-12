@@ -14,7 +14,8 @@ export const usScienceG6: Course = {
   shortTitle: "Science G6",
   grade: "Grade 6",
   framework: "Next Generation Science Standards (NGSS)",
-  description: "Physical science (motion, forces, energy, waves), life science (cells, ecosystems, heredity), earth science (Earth systems, space) and engineering design.",
+  description:
+    "Physical science (motion, forces, energy, waves), life science (cells, ecosystems, heredity), earth science (Earth systems, space) and engineering design.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "science", grade: 6 },
 };

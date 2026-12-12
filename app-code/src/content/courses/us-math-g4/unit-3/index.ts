@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "m4-u3",
   code: "3",
   title: "Multiplication",
-  description: "Multiply multi-digit numbers using area models and standard algorithm.",
+  description:
+    "Multiply multi-digit numbers using area models and standard algorithm.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

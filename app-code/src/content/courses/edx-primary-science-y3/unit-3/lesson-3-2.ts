@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, magnetFigure } from "../figures.ts";
 
 export const lesson312: Lesson = {
   id: "edps3-u3-lesson-3-2",
@@ -22,10 +23,12 @@ export const lesson312: Lesson = {
           {
             heading: "Magnet properties",
             body: "Magnets attract **iron, steel, nickel, cobalt** (magnetic materials) but not most other materials. Magnets have **two poles**: north and south. Like poles **repel** (push apart); unlike poles **attract** (pull together).",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Magnet properties" }),
           },
           {
             heading: "Uses",
             body: "Fridge magnets, compass (points north), magnetic fasteners, scrapyard cranes, MRI machines. Breaking a magnet gives two smaller magnets each with two poles.",
+            figure: magnetFigure("attract", { caption: "Uses" }),
           },
         ],
         keyFormulas: [
@@ -40,6 +43,7 @@ export const lesson312: Lesson = {
           problem: "Why does a compass point north?",
           solution:
             "Earth acts like a giant magnet; compass needle aligns with its magnetic field.",
+          figure: magnetFigure("attract", { caption: "Why does a compass point north?" }),
         },
       },
       questions: [
@@ -182,10 +186,12 @@ export const lesson312: Lesson = {
           {
             heading: "Gravity and friction",
             body: "**Gravity** pulls objects towards Earth. **Friction** opposes motion when surfaces rub — rougher surfaces = more friction. **Air resistance** slows objects through air; streamlined shapes reduce it.",
+            figure: forcesFigure({ forces: [{"name":"weight","direction":"down"},{"name":"friction","direction":"left"},{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Gravity and friction" }),
           },
           {
             heading: "Uses of forces",
             body: "Friction helps walking (grip), but engineers reduce it with oil/lubricants. Parachutes use air resistance to slow falls; cars are streamlined to reduce drag.",
+            figure: acctTable(["Key point"], [["Friction helps walking (grip), but engineers reduce it with oil/lubricants."],["Parachutes use air resistance to slow falls; cars are streamlined to reduce dra…"]], { caption: "Uses of forces" }),
           },
         ],
         keyFormulas: [
@@ -196,6 +202,7 @@ export const lesson312: Lesson = {
         workedExample: {
           problem: "Why do cars have rounded shapes?",
           solution: "Streamlined shape reduces air resistance, saving fuel.",
+          figure: acctTable(["Key point"], [["Streamlined shape reduces air resistance, saving fuel."]], { caption: "Why do cars have rounded shapes?" }),
         },
       },
       questions: [
@@ -328,6 +335,43 @@ export const lesson312: Lesson = {
             finalAnswer:
               "Large canopy creates lots of air resistance that slows descent, making landing safe",
             commonErrors: ["No resistance explanation."],
+          },
+        },
+        {
+          id: "edps3-u3-fo-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Forces and Magnets — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

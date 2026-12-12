@@ -300,7 +300,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "(b) Life expectancy at birth.",
-            commonErrors: ["Choosing GDP per capita — it measures income, not health."],
+            commonErrors: [
+              "Choosing GDP per capita — it measures income, not health.",
+            ],
           },
         },
         {
@@ -416,7 +418,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "HDI misses within-country inequality and non-measured dimensions like freedoms and environment.",
-            commonErrors: ["Claiming the HDI is useless rather than incomplete."],
+            commonErrors: [
+              "Claiming the HDI is useless rather than incomplete.",
+            ],
           },
         },
         {
@@ -498,7 +502,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "Growth without equity or wellbeing gains is not development — benefits must be broadly shared.",
-            commonErrors: ["Assuming rising GDP automatically means rising development."],
+            commonErrors: [
+              "Assuming rising GDP automatically means rising development.",
+            ],
           },
         },
         {
@@ -544,7 +550,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "One index is simple but hides detail; multiple indicators are richer but less comparable — use both.",
-            commonErrors: ["Arguing one approach is always superior without weighing trade-offs."],
+            commonErrors: [
+              "Arguing one approach is always superior without weighing trade-offs.",
+            ],
           },
         },
         {
@@ -619,7 +627,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "Unsustainable development destroys the resource base that future development depends on.",
-            commonErrors: ["Treating the environment as unrelated to economic and social development."],
+            commonErrors: [
+              "Treating the environment as unrelated to economic and social development.",
+            ],
           },
         },
         {
@@ -665,7 +675,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "HDI is a better single measure than GDP but incomplete — inequality, environment and freedoms are missed.",
-            commonErrors: ["One-sided praise or condemnation of the HDI without balance."],
+            commonErrors: [
+              "One-sided praise or condemnation of the HDI without balance.",
+            ],
           },
         },
         {
@@ -717,8 +729,7 @@ export const lesson11: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Explain the limitations of GDP per capita and the HDI.",
+              prompt: "Explain the limitations of GDP per capita and the HDI.",
               marks: 2,
             },
             {
@@ -783,7 +794,9 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "(a) Health, education, freedoms, sustainability. (b) GDP ignores distribution; HDI ignores inequality/environment/freedoms. (c) No single index suffices — combine indicators.",
-            commonErrors: ["Claiming one index is perfect or that measurement is impossible."],
+            commonErrors: [
+              "Claiming one index is perfect or that measurement is impossible.",
+            ],
           },
         },
       ],

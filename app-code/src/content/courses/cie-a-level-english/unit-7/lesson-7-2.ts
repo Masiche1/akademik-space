@@ -337,8 +337,7 @@ export const lesson72: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Exploring multiple viewpoints on the issue",
+            finalAnswer: "**(d)** Exploring multiple viewpoints on the issue",
             commonErrors: ["Arguing only one side."],
           },
         },
@@ -372,8 +371,7 @@ export const lesson72: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Evaluate the degree to which a claim is true",
+            finalAnswer: "**(c)** Evaluate the degree to which a claim is true",
             commonErrors: ["Ignoring the degree aspect."],
           },
         },
@@ -960,8 +958,7 @@ export const lesson72: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** Writing them out and testing yourself",
+            finalAnswer: "**(a)** Writing them out and testing yourself",
             commonErrors: ["Passive re-reading only."],
           },
         },
@@ -995,8 +992,7 @@ export const lesson72: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** They offer the biggest mark gains",
+            finalAnswer: "**(a)** They offer the biggest mark gains",
             commonErrors: ["Only revising favourite topics."],
           },
         },
@@ -1078,7 +1074,10 @@ export const lesson72: Lesson = {
             choices: [
               { id: "a", text: "It is only for Paper 1" },
               { id: "b", text: "It replaces learning set texts" },
-              { id: "c", text: "It builds skill in weaving comparison throughout" },
+              {
+                id: "c",
+                text: "It builds skill in weaving comparison throughout",
+              },
               { id: "d", text: "It guarantees full marks" },
             ],
             correctChoiceId: "c",
@@ -1293,7 +1292,10 @@ export const lesson72: Lesson = {
               { id: "a", text: "Replacing all written notes" },
               { id: "b", text: "Memorising quotations word-for-word" },
               { id: "c", text: "Timing practice essays" },
-              { id: "d", text: "Visually organising connections between ideas" },
+              {
+                id: "d",
+                text: "Visually organising connections between ideas",
+              },
             ],
             correctChoiceId: "d",
           },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, processFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "edps5-u4-lesson-4-1",
@@ -22,10 +23,12 @@ export const lesson41: Lesson = {
           {
             heading: "Three types of variables",
             body: "Independent variable (IV): what you change — e.g. type of material. Dependent variable (DV): what you measure — e.g. temperature change. Controlled variables (CVs): everything kept the same — e.g. volume, starting temperature, timing. Identifying all three is essential for a fair test.",
+            figure: acctTable(["Key point"], [["Independent variable (IV): what you change — e."],["type of material."],["Dependent variable (DV): what you measure — e."],["temperature change."]], { caption: "Three types of variables" }),
           },
           {
             heading: "Real examples",
             body: "'Does light affect plant growth?': IV = light amount; DV = plant height; CVs = water, soil, pot size, temperature. Uncontrolled CVs make results unreliable — you can't tell if light or water caused the difference.",
+            figure: acctTable(["Key point"], [["'Does light affect plant growth?"],["': IV = light amount; DV = plant height; CVs = water, soil, pot size, temperatu…"],["Uncontrolled CVs make results unreliable — you can't tell if light or water cau…"]], { caption: "Real examples" }),
           },
         ],
         keyFormulas: [
@@ -39,6 +42,7 @@ export const lesson41: Lesson = {
             "Identify variables: 'Does the type of ramp affect how far a car rolls?'",
           solution:
             "IV = ramp surface; DV = distance; CVs = car, release height, ramp length.",
+          figure: acctTable(["Key point"], [["IV = ramp surface; DV = distance; CVs = car, release height, ramp length."]], { caption: "Identify variables: 'Does the type of ramp affect how far a car rolls…" }),
         },
       },
       questions: [
@@ -188,10 +192,12 @@ export const lesson41: Lesson = {
           {
             heading: "Complete investigation plans",
             body: "A good plan includes: question, hypothesis, variables (IV, DV, CVs), equipment list, step-by-step method, data table, repeats. Write it before starting — it keeps you organised and fair.",
+            figure: processFigure([{"title":"A good plan includes: question, hyp…","icon":"arrow-right"},{"title":"Write it before starting — it keeps…","icon":"flask"}], { caption: "Complete investigation plans" }),
           },
           {
             heading: "Predictions and hypotheses",
             body: "A hypothesis is a testable prediction with reasoning: 'I think the metal spoon will feel hottest because metals conduct heat well.' Predictions guide what you measure and let you compare expectations to results.",
+            figure: acctTable(["Key point"], [["A hypothesis is a testable prediction with reasoning: 'I think the metal spoon…"],["' Predictions guide what you measure and let you compare expectations to result…"]], { caption: "Predictions and hypotheses" }),
           },
         ],
         keyFormulas: [
@@ -205,6 +211,7 @@ export const lesson41: Lesson = {
             "Write a hypothesis for 'Does surface affect how far a ball rolls?'",
           solution:
             "'I think the ball rolls furthest on smooth surfaces because there's less friction.'",
+          figure: forcesFigure({ forces: [{"name":"friction","direction":"left"}], objectLabel: "object", caption: "Write a hypothesis for 'Does surface affect how far a ball rolls?'" }),
         },
       },
       questions: [
@@ -345,10 +352,12 @@ export const lesson41: Lesson = {
           {
             heading: "Accurate data collection",
             body: "Record results immediately in a table with clear headings and units. Repeat each test at least 3 times and calculate averages. Watch for anomalies — results that don't fit — and note possible causes. Accuracy matters: measure carefully, use appropriate tools.",
+            figure: acctTable(["Key point"], [["Record results immediately in a table with clear headings and units."],["Repeat each test at least 3 times and calculate averages."],["Watch for anomalies — results that don't fit — and note possible causes."],["Accuracy matters: measure carefully, use appropriate tools."]], { caption: "Accurate data collection" }),
           },
           {
             heading: "Analysing patterns",
             body: "Look for trends: as IV increases, does DV increase or decrease? Compare categories: which is highest/lowest? Identify anomalies and explain them. Patterns answer your question — use them in conclusions.",
+            figure: acctTable(["Key point"], [["Look for trends: as IV increases, does DV increase or decrease?"],["Compare categories: which is highest/lowest?"],["Identify anomalies and explain them."],["Patterns answer your question — use them in conclusions."]], { caption: "Analysing patterns" }),
           },
         ],
         keyFormulas: [
@@ -361,6 +370,7 @@ export const lesson41: Lesson = {
           problem:
             "Results: fabric A=8°C drop, B=15°C, C=22°C. Which insulates best?",
           solution: "Fabric A — smallest drop = best insulation.",
+          figure: acctTable(["Key point"], [["Fabric A — smallest drop = best insulation."]], { caption: "Results: fabric A=8°C drop, B=15°C, C=22°C. Which insulates best?" }),
         },
       },
       questions: [
@@ -493,10 +503,12 @@ export const lesson41: Lesson = {
           {
             heading: "Writing conclusions",
             body: "A strong conclusion answers the question directly, cites specific data, links to your hypothesis, and acknowledges limitations. If results were unexpected, explain honestly — 'The results didn't match my prediction because...' Good scientists report what they found, not what they hoped.",
+            figure: acctTable(["Key point"], [["A strong conclusion answers the question directly, cites specific data, links t…"],["If results were unexpected, explain honestly — 'The results didn't match my pre…"],["' Good scientists report what they found, not what they hoped."]], { caption: "Writing conclusions" }),
           },
           {
             heading: "Evaluating quality",
             body: "Evaluate: Was it fair? Variables controlled? Measurements accurate? Repeats done? What could be improved? Strong evaluations identify strengths AND weaknesses with specific improvements: 'More repeats would improve reliability; a digital timer would be more precise.'",
+            figure: acctTable(["Key point"], [["Evaluate: Was it fair?"],["Variables controlled?"],["Measurements accurate?"],["Repeats done?"]], { caption: "Evaluating quality" }),
           },
         ],
         keyFormulas: [
@@ -510,6 +522,7 @@ export const lesson41: Lesson = {
             "Write a conclusion: 'Which material conducts heat best?' Metal 2min, wood 8min, plastic 10min.",
           solution:
             "Metal is best — heated fastest (2min vs 8, 10), matching prediction.",
+          figure: acctTable(["Key point"], [["Metal is best — heated fastest (2min vs 8, 10), matching prediction."]], { caption: "Write a conclusion: 'Which material conducts heat best?' Metal 2min…" }),
         },
       },
       questions: [
@@ -650,10 +663,12 @@ export const lesson41: Lesson = {
           {
             heading: "Safety in investigations",
             body: "Assess risks before starting: identify hazards, plan controls, follow safety rules. Hot objects need gloves, chemicals need ventilation, electrical equipment needs care. Always have adult supervision for risky activities. Safety is part of good science.",
+            figure: acctTable(["Key point"], [["Assess risks before starting: identify hazards, plan controls, follow safety ru…"],["Hot objects need gloves, chemicals need ventilation, electrical equipment needs…"],["Always have adult supervision for risky activities."],["Safety is part of good science."]], { caption: "Safety in investigations" }),
           },
           {
             heading: "The scientific method",
             body: "Question → hypothesis → plan → test → record → analyse → conclude → evaluate. Each step builds on the last. Skipping steps weakens your investigation. The method ensures reliable, valid results.",
+            figure: processFigure([{"title":"Question → hypothesis → plan → test…","icon":"arrow-right"},{"title":"Each step builds on the last.","icon":"flask"},{"title":"Skipping steps weakens your investi…","icon":"check-circle"},{"title":"The method ensures reliable, valid…","icon":"book-open"}], { caption: "The scientific method" }),
           },
         ],
         keyFormulas: [
@@ -666,6 +681,7 @@ export const lesson41: Lesson = {
           problem: "List the 8 steps of the scientific method.",
           solution:
             "Question, hypothesis, plan, test, record, analyse, conclude, evaluate.",
+          figure: acctTable(["Key point"], [["Question, hypothesis, plan, test, record, analyse, conclude, evaluate."]], { caption: "List the 8 steps of the scientific method." }),
         },
       },
       questions: [
@@ -802,10 +818,12 @@ export const lesson41: Lesson = {
           {
             heading: "Everyday science",
             body: "Enquiry skills apply everywhere: cooking (why does bread rise?), sport (why do balls bounce?), medicine (testing treatments), weather forecasting, engineering. The same skills — question, predict, test, measure, analyse — work in all contexts.",
+            figure: acctTable(["Key point"], [["Enquiry skills apply everywhere: cooking (why does bread rise?"],["), sport (why do balls bounce?"],["), medicine (testing treatments), weather forecasting, engineering."],["The same skills — question, predict, test, measure, analyse — work in all conte…"]], { caption: "Everyday science" }),
           },
           {
             heading: "Science careers",
             body: "Doctors, engineers, farmers, chefs, sports scientists, forensic scientists, weather forecasters — all use scientific enquiry. Understanding how to investigate properly opens many career paths and helps you evaluate claims critically.",
+            figure: processFigure([{"title":"Doctors, engineers, farmers, chefs…","icon":"arrow-right"},{"title":"Understanding how to investigate pr…","icon":"flask"}], { caption: "Science careers" }),
           },
         ],
         keyFormulas: [
@@ -818,6 +836,7 @@ export const lesson41: Lesson = {
           problem: "How is baking bread a scientific investigation?",
           solution:
             "Testing variables (yeast, temperature, time) and measuring outcomes (rise, texture).",
+          figure: acctTable(["Key point"], [["Testing variables (yeast, temperature, time) and measuring outcomes (rise, text…"]], { caption: "How is baking bread a scientific investigation?" }),
         },
       },
       questions: [
@@ -953,6 +972,42 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Two everyday examples",
             commonErrors: ["Only one example."],
+          },
+        },
+        {
+          id: "edps5-u4-r-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Planning Scientific Investigations — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

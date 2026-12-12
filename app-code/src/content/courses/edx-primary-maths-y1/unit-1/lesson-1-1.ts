@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure } from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "edpm1-u1-lesson-1-1",
@@ -38,10 +39,22 @@ export const lesson11: Lesson = {
           {
             heading: "Counting forwards and backwards",
             body: "Count forwards in ones from any number up to 100: after 47 comes 48, then 49, then 50. Count backwards in ones: before 60 comes 59, then 58. Practise starting from any number, not just 1. When crossing a ten, remember the pattern: ... 58, 59, 60, 61 ...",
+            figure: numberLineFigure({
+              from: 56,
+              to: 72,
+              caption:
+                "Count forwards: 58, 59, 60, 61 ... Count backwards: 72, 71, 70, 69 ...",
+            }),
           },
           {
             heading: "Finding missing numbers",
             body: "To find a missing number, count on or count back from the numbers you know. If the numbers are 34, 35, __, 37, the missing number is 36 — count on from 35. For a missing number at the start, count back from the first number you know.",
+            figure: numberLineFigure({
+              from: 33,
+              to: 38,
+              labels: { 36: "?" },
+              caption: "34, 35, ?, 37, 38 — find the missing number.",
+            }),
           },
           {
             heading: "Ordering numbers",
@@ -62,6 +75,11 @@ export const lesson11: Lesson = {
           problem: "Count backwards from 72: what are the next three numbers?",
           solution:
             "71, 70, 69. Crossing the ten boundary: after 70 comes 69 (not 71 again).",
+          figure: numberLineFigure({
+            from: 68,
+            to: 76,
+            caption: "Counting back from 72: 71, 70, 69.",
+          }),
         },
       },
       questions: [
@@ -262,6 +280,40 @@ export const lesson11: Lesson = {
             commonErrors: ["Ordering by ones digit instead of tens."],
           },
         },
+        {
+          id: "edpm1-u1-count-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "Look at the number line. One number is missing from the counting sequence. What number should go where the ? is?",
+          figure: numberLineFigure({
+            from: 84,
+            to: 92,
+            labels: { 88: "?" },
+            caption: "84, 85, 86, 87, ?, 89, 90, 91, 92",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 88, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Missing numbers",
+                statement: "Count on from 87: the next number is 88.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count forwards: 87, then 88, then 89.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "88",
+            commonErrors: ["Writing 87 — repeating the number before the gap."],
+          },
+        },
       ],
     },
     {
@@ -274,6 +326,20 @@ export const lesson11: Lesson = {
           {
             heading: "Tens and ones",
             body: "Every two-digit number is made of tens and ones. In 63, the 6 is in the tens place so it is worth 60, and the 3 is in the ones place so it is worth 3. We write 63 = 60 + 3, or partition it as 6 tens and 3 ones.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Partitioning 63",
+                  columns: ["Digit", "Place", "Worth"],
+                  rows: [
+                    ["6", "Tens", "60"],
+                    ["3", "Ones", "3"],
+                  ],
+                },
+              ],
+              caption: "63 = 60 + 3.",
+            },
           },
           {
             heading: "Partitioning numbers",
@@ -295,6 +361,20 @@ export const lesson11: Lesson = {
           problem: "Partition 85 into tens and ones, then compare it with 78.",
           solution:
             "85 = 80 + 5, so 8 tens and 5 ones. 85 > 78 because 8 tens is more than 7 tens.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Partitioning 85",
+                columns: ["Digit", "Place", "Worth"],
+                rows: [
+                  ["8", "Tens", "80"],
+                  ["5", "Ones", "5"],
+                ],
+              },
+            ],
+            caption: "85 = 80 + 5.",
+          },
         },
       },
       questions: [
@@ -499,6 +579,54 @@ export const lesson11: Lesson = {
             commonErrors: [
               "Comparing only the ones digits (9 > 2 → wrong answer).",
             ],
+          },
+        },
+        {
+          id: "edpm1-u1-place-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows three numbers split into tens and ones. Which number is made of 7 tens and 9 ones?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number", "Tens", "Ones"],
+                rows: [
+                  ["36", "3", "6"],
+                  ["52", "5", "2"],
+                  ["79", "7", "9"],
+                ],
+              },
+            ],
+            caption: "Match the tens and ones to the number.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "36" },
+              { id: "b", text: "52" },
+              { id: "c", text: "79" },
+              { id: "d", text: "97" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Place value",
+                statement: "7 tens and 9 ones = 70 + 9 = 79.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Find the row with 7 tens and 9 ones: 79.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 79",
+            commonErrors: ["Writing 97 — putting the ones digit first."],
           },
         },
       ],

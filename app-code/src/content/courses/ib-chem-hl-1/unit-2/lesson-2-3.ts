@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  metallicFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson23: Lesson = {
   id: "chemhl-u2-lesson-2-3",
@@ -47,14 +53,51 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Bonding is a spectrum",
+            figure: acctTable(
+              ["Bond type", "ΔEN", "Example", "Electron sharing"],
+              [
+                ["Ionic", "> ~1.7", "NaCl", "Complete transfer"],
+                ["Polar covalent", "0.4–1.7", "HCl", "Unequal sharing"],
+                ["Non-polar covalent", "~0", "Cl₂", "Equal sharing"],
+                ["Metallic", "—", "Cu", "Delocalised sea"],
+              ],
+              {
+                caption:
+                  "The bonding continuum: electronegativity difference places a bond between the ionic and covalent extremes; metals are a third type.",
+              },
+            ),
             body: "Pure ionic bonding (complete electron transfer) and pure covalent bonding (equal sharing) are idealised extremes. In reality most bonds lie between them. The electronegativity difference between two atoms predicts position on the continuum: a large difference (e.g. NaCl, $\\Delta EN \\approx 2.2$) gives ionic character; a small difference (e.g. HCl, $\\approx 0.9$) gives polar covalent; identical atoms (e.g. Cl$_2$, $0$) give pure covalent. Metallic bonding is a third type where electrons are delocalised through a lattice of positive ions.",
           },
           {
             heading: "Alloys",
+            figure: acctTable(
+              ["Alloy", "Composition", "Improved property"],
+              [
+                ["Brass", "Cu + Zn", "Harder, corrosion-resistant"],
+                ["Bronze", "Cu + Sn", "Harder than pure Cu"],
+                ["Stainless steel", "Fe + Cr + Ni", "Rust-resistant"],
+              ],
+              {
+                caption:
+                  "Alloys disrupt the regular metal lattice so dislocations move less easily — increasing hardness and strength.",
+              },
+            ),
             body: "Alloys are mixtures of metals (or metal + non-metal) that often have superior properties to pure metals. Brass (Cu + Zn) is harder and more corrosion-resistant than copper; bronze (Cu + Sn) was historically harder than pure copper; stainless steel (Fe + Cr + Ni) resists rust because the chromium forms a protective oxide layer. Alloying disrupts the regular metal lattice, making dislocations harder to move — this increases hardness and strength.",
           },
           {
             heading: "Polymers — addition",
+            figure: acctTable(
+              ["Polymer", "Monomer", "Typical use"],
+              [
+                ["Poly(ethene)", "Ethene", "Packaging, bottles"],
+                ["Poly(propene)", "Propene", "Ropes, carpets"],
+                ["Poly(chloroethene) (PVC)", "Chloroethene", "Pipes, cables"],
+              ],
+              {
+                caption:
+                  "Addition polymers: monomers join across C=C double bonds with no atoms lost; properties depend on chain length and branching.",
+              },
+            ),
             body: "Addition polymers form when monomers with C=C double bonds join in a chain reaction, opening the $\\pi$ bond to form new $\\sigma$ bonds. Poly(ethene) is made from ethene; poly(propene) from propene; poly(chloroethene) (PVC) from chloroethene. The repeating unit is written in square brackets with subscripts showing the number of monomer units. Properties depend on chain length, branching and side groups — HDPE is rigid and crystalline, LDPE is flexible because of branching.",
           },
         ],
@@ -77,6 +120,10 @@ export const lesson23: Lesson = {
         ],
         workedExample: {
           problem: "Explain why brass (Cu + Zn) is harder than pure copper.",
+          figure: metallicFigure({
+            caption:
+              "Brass: Zn atoms disrupt the regular Cu lattice — dislocations are pinned and layers resist sliding, so brass is harder than pure copper.",
+          }),
           solution:
             "Zinc atoms in the copper lattice distort the regular arrangement of copper atoms. This makes it harder for layers of atoms to slide past each other (dislocations are pinned), increasing hardness and strength.",
         },
@@ -979,14 +1026,80 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Condensation polymerisation",
+            figure: processFigure(
+              [
+                {
+                  title: "Diol + dicarboxylic acid",
+                  subtitle: "monomers with –OH and –COOH groups",
+                  icon: "flask-conical",
+                },
+                {
+                  title: "Bond forms, water leaves",
+                  subtitle: "–COOH + –HO– → –COO– + H₂O",
+                  icon: "repeat",
+                },
+                {
+                  title: "Chain grows",
+                  subtitle: "polyester or polyamide repeat unit",
+                  icon: "dna",
+                },
+              ],
+              {
+                caption:
+                  "Condensation polymerisation: monomers join with elimination of H₂O — atoms ARE lost, unlike addition polymerisation.",
+              },
+            ),
             body: "Condensation polymers form when two different monomers (or a single monomer with two functional groups) react, eliminating a small molecule — usually water. Polyesters form from a dicarboxylic acid + a diol; each esterification joins monomers and releases H$_2$O. Polyamides (nylons) form from a dicarboxylic acid + a diamine, releasing water to form amide links. Unlike addition polymerisation, atoms ARE lost.",
           },
           {
             heading: "Writing repeating units",
+            figure: acctTable(
+              ["Polymer", "Monomers", "Repeating unit"],
+              [
+                [
+                  "PET (polyester)",
+                  "Ethane-1,2-diol + terephthalic acid",
+                  "–O–CH₂CH₂–O–CO–C₆H₄–CO–",
+                ],
+                [
+                  "Nylon-6,6",
+                  "Hexane-1,6-diamine + hexanedioic acid",
+                  "–NH–(CH₂)₆–NH–CO–(CH₂)₄–CO–",
+                ],
+              ],
+              {
+                caption:
+                  "Each monomer contributes its fragment to the repeat unit; the eliminated H₂O comes from –OH and –H.",
+              },
+            ),
             body: "The repeating unit shows the atoms contributed by each monomer joined by the functional group formed. For a polyester from ethane-1,2-diol and benzene-1,4-dicarboxylic acid (terephthalic acid), the repeat is –O–CH$_2$CH$_2$–O–CO–C$_6$H$_4$–CO–. For nylon-6,6 (hexanedioic acid + hexane-1,6-diamine) the repeat is –NH–(CH$_2$)$_6$–NH–CO–(CH$_2$)$_4$–CO–. The eliminated water comes from the –OH of the acid and the –H of the alcohol/amine.",
           },
           {
             heading: "Properties and uses",
+            figure: compareTables(
+              {
+                title: "PET (polyester)",
+                columns: ["Property", "Behaviour", "Use"],
+                rows: [
+                  ["Strength", "Strong, clear", "Bottles"],
+                  ["Water resistance", "Resists water", "Fibres (Terylene)"],
+                  ["Intermolecular forces", "Dipole interactions", "Clothing"],
+                ],
+              },
+              {
+                title: "Nylon (polyamide)",
+                columns: ["Property", "Behaviour", "Use"],
+                rows: [
+                  ["Toughness", "Tough, wear-resistant", "Gears, rope"],
+                  ["Intermolecular forces", "Hydrogen bonding", "Fibres"],
+                  ["Chain rigidity", "Rigid crystalline chains", "Engineering"],
+                ],
+              },
+              {
+                caption:
+                  "Both are condensation polymers, but different functional groups give different intermolecular forces and properties.",
+              },
+            ),
             body: "Polyesters (PET) are strong, clear and resistant to water — used in bottles and fibres (Terylene). Polyamides (nylon) are tough and wear-resistant — used in fibres, gears and rope. Both are condensation polymers with strong intermolecular forces (hydrogen bonding in nylons, dipole interactions in PET). Their properties can be modified by choice of monomers — e.g. Kevlar uses aromatic monomers for exceptional strength.",
           },
         ],
@@ -1010,6 +1123,17 @@ export const lesson23: Lesson = {
         workedExample: {
           problem:
             "Write the repeating unit of nylon-6,6 formed from hexanedioic acid HOOC–(CH$_2$)$_4$–COOH and hexane-1,6-diamine H$_2$N–(CH$_2$)$_6$–NH$_2$.",
+          figure: acctTable(
+            ["Monomer", "Fragment in the repeat unit"],
+            [
+              ["Hexane-1,6-diamine", "–NH–(CH₂)₆–NH–"],
+              ["Hexanedioic acid", "–CO–(CH₂)₄–CO–"],
+            ],
+            {
+              caption:
+                "Each –COOH reacts with an –NH₂, eliminating H₂O and forming an amide (–CO–NH–) link.",
+            },
+          ),
           solution:
             "The amide link forms between –COOH and –NH$_2$ with loss of H$_2$O. The repeating unit is –NH–(CH$_2$)$_6$–NH–CO–(CH$_2$)$_4$–CO–.",
         },
@@ -1391,6 +1515,18 @@ export const lesson23: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "For the nylon-6,6 repeat unit –NH–(CH$_2$)$_6$–NH–CO–(CH$_2$)$_4$–CO–, give each requested quantity.",
+          figure: acctTable(
+            ["Fragment", "Atoms contributed"],
+            [
+              ["–NH–(CH₂)₆–NH– (from hexane-1,6-diamine)", "6 C, 2 N, 14 H"],
+              ["–CO–(CH₂)₄–CO– (from hexanedioic acid)", "6 C, 2 O, 8 H"],
+              ["Joined by 2 amide links, 2 H₂O lost", "Repeat total: 10 C, 2 N, 2 O"],
+            ],
+            {
+              caption:
+                "Nylon-6,6 repeat unit broken into the fragments contributed by each monomer.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1885,6 +2021,99 @@ export const lesson23: Lesson = {
             ],
             finalAnswer: "2, 6, 2",
             commonErrors: ["Missing the O–H hydrogens when counting H atoms."],
+          },
+        },
+        {
+          id: "chemhl-u2-cp-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The table shows data for three condensation polymers. Study the figure, then answer the questions below.",
+          figure: acctTable(
+            ["Polymer", "Monomer(s)", "H₂O per repeat unit", "Linkage formed"],
+            [
+              [
+                "PET (polyester)",
+                "Ethane-1,2-diol + terephthalic acid",
+                "2",
+                "Ester",
+              ],
+              [
+                "Nylon-6,6",
+                "Hexane-1,6-diamine + hexanedioic acid",
+                "2",
+                "Amide",
+              ],
+              ["Nylon-6", "6-Aminohexanoic acid", "1", "Amide"],
+            ],
+            {
+              caption:
+                "Each condensation step eliminates one H₂O; the number of linkages equals the number of water molecules lost.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "(a) H₂O molecules per PET repeat unit",
+                answer: 2,
+              },
+              {
+                label: "(b) H₂O molecules per nylon-6 repeat unit",
+                answer: 1,
+              },
+              {
+                label: "(c) Amide linkages in one nylon-6,6 repeat unit",
+                answer: 2,
+              },
+              {
+                label: "(d) Moles of H₂O released per mole of PET repeat units formed",
+                answer: 2,
+                unit: "mol",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Condensation polymerisation",
+                statement:
+                  "Monomers join with elimination of a small molecule (H₂O); each linkage formed releases one water molecule.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) PET forms two ester linkages per repeat unit → 2 H₂O.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) Nylon-6 is made from a single monomer with one –COOH and one –NH₂ → 1 H₂O per repeat.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) The nylon-6,6 repeat contains two –CO–NH– amide links.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(d) 2 mol H₂O per 1 mol of PET repeat units.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $2$ (b) $1$ (c) $2$ (d) $2$ mol",
+            commonErrors: [
+              "Assuming one water per polymer rather than per linkage formed.",
+              "Counting only one amide link in nylon-6,6 — there are two per repeat unit.",
+            ],
           },
         },
       ],

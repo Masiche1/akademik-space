@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "mpk-u2",
   code: "2",
   title: "Numbers and Quantities",
-  description: "Connect number names to quantities 0-10 and understand zero as none.",
+  description:
+    "Connect number names to quantities 0-10 and understand zero as none.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

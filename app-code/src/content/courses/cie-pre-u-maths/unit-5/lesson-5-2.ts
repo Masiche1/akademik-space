@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson52: Lesson = {
   id: "cipum-u5-lesson-5-2",
@@ -50,14 +51,75 @@ export const lesson52: Lesson = {
         sections: [
           {
             heading: "Normal distribution",
+            figure: graphFigure({
+              x: [30, 70],
+              y: [0, 0.2],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [30, 0],
+                    [40, 0.02],
+                    [47, 0.08],
+                    [50, 0.13],
+                    [53, 0.08],
+                    [60, 0.02],
+                    [70, 0],
+                  ],
+                  label: "$X\\sim N(50,9)$",
+                },
+              ],
+              points: [
+                { at: [47, 0.05], label: "$\\mu-\\sigma$" },
+                { at: [53, 0.05], label: "$\\mu+\\sigma$" },
+              ],
+              caption:
+                "Bell curve symmetric about $\\mu$; $\\approx68\\%$ within $\\mu\\pm\\sigma$.",
+            }),
             body: "X ~ N(μ, σ²) has pdf f(x) = (1/(σ√(2π)))e^(−(x−μ)²/2σ²). Properties: symmetric about μ; P(μ−σ < X < μ+σ) ≈ 0.68, P(μ−2σ < X < μ+2σ) ≈ 0.95, P(μ−3σ < X < μ+3σ) ≈ 0.997. Standardise: z = (x−μ)/σ, then use Z ~ N(0,1) tables or calculator.",
           },
           {
             heading: "Hypothesis testing procedure",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Hypothesis test steps",
+                  columns: ["Step", "Action"],
+                  rows: [
+                    ["1", "State $H_0$ and $H_1$"],
+                    ["2", "Choose $\\alpha$ (usually $0.05$)"],
+                    ["3", "Compute test statistic"],
+                    ["4", "Compare with critical value / p-value"],
+                    ["5", "Conclude in context"],
+                  ],
+                },
+              ],
+            },
             body: "1) State H₀ and H₁ (one- or two-tailed). 2) Choose significance level α (usually 0.05). 3) Compute test statistic (z-score or t-score). 4) Find critical value or p-value. 5) Compare: if |z| > z_critical, reject H₀. 6) Conclude in context. For means with known σ: z = (x̄ − μ)/(σ/√n).",
           },
           {
             heading: "Types of errors",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Error types",
+                  columns: ["Error", "Meaning", "Probability"],
+                  rows: [
+                    ["Type I", "Reject $H_0$ when true", "$\\alpha$"],
+                    [
+                      "Type II",
+                      "Fail to reject $H_0$ when $H_1$ true",
+                      "$\\beta$",
+                    ],
+                    ["Power", "$1-\\beta$", "correct rejection rate"],
+                  ],
+                },
+              ],
+            },
             body: "Type I error: rejecting H₀ when it is true (false positive) — probability = α. Type II error: failing to reject H₀ when H₁ is true (false negative) — probability = β. Power = 1 − β = probability of correctly rejecting H₀. Increasing sample size reduces both error types.",
           },
         ],
@@ -77,9 +139,140 @@ export const lesson52: Lesson = {
           problem: "X ~ N(50, 9). Find P(X < 45).",
           solution:
             "$z = (45-50)/3 = -1.67$; $P(Z < -1.67) \\approx 0.0475$ — about 4.75%.",
+          figure: graphFigure({
+            x: [35, 65],
+            y: [0, 0.2],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [35, 0],
+                  [42, 0.03],
+                  [47, 0.08],
+                  [50, 0.13],
+                  [53, 0.08],
+                  [58, 0.03],
+                  [65, 0],
+                ],
+                label: "$X\\sim N(50,9)$",
+              },
+            ],
+            points: [{ at: [45, 0.02], label: "$z=-1.67$" }],
+            caption: "Shaded tail below $x=45$ has area $\\approx0.0475$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u5-sta-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "$X \\sim N(100, 25)$. Find $P(90 < X < 110)$ using the empirical rule.",
+          figure: graphFigure({
+            x: [70, 130],
+            y: [0, 0.1],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [70, 0],
+                  [80, 0.01],
+                  [90, 0.03],
+                  [100, 0.08],
+                  [110, 0.03],
+                  [120, 0.01],
+                  [130, 0],
+                ],
+                label: "$X\\sim N(100,25)$",
+              },
+            ],
+            points: [
+              { at: [90, 0.02], label: "$\\mu-2\\sigma$" },
+              { at: [110, 0.02], label: "$\\mu+2\\sigma$" },
+            ],
+            caption: "Central $95\\%$ lies within $\\mu\\pm2\\sigma$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "$P(90<X<110)$", answer: 0.95 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "concept",
+                name: "Empirical rule",
+                statement: "$\\mu\\pm2\\sigma$ covers $\\approx95\\%$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sigma=5$; $90=\\mu-2\\sigma$, $110=\\mu+2\\sigma$ → $\\approx0.95$.",
+                marks: 2,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $0.95$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$0.95$",
+          },
+        },
+        {
+          id: "cipum-u5-sta-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A sample of 64 observations gives $\\bar{x}=52$ from a population with $\\sigma=8$. Test $H_0: \\mu=50$ against $H_1: \\mu>50$ at the 5% level.",
+          figure: graphFigure({
+            x: [35, 65],
+            y: [0, 0.15],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [35, 0],
+                  [42, 0.03],
+                  [50, 0.13],
+                  [58, 0.03],
+                  [65, 0],
+                ],
+                label: "sampling distribution of $\\bar{x}$",
+              },
+            ],
+            points: [{ at: [62.5, 0.04], label: "critical $z=1.645$" }],
+            caption: "One-tailed test: reject for large $\\bar{x}$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "z-test",
+                statement: "$z=\\frac{\\bar{x}-\\mu}{\\sigma/\\sqrt{n}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$z=\\frac{52-50}{8/8}=\\frac{2}{1}=2$; critical $z_{0.05}=1.645$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$2>1.645$ → reject $H_0$; there is evidence $\\mu>50$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: reject $H_0$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "Reject $H_0$",
+          },
+        },
         {
           id: "cipum-u5-sta-q1",
           difficulty: "foundation",
@@ -247,7 +440,8 @@ export const lesson52: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\mu \\pm \\sigma$ contains approximately 68% of values.",
+                reasoning:
+                  "$\\mu \\pm \\sigma$ contains approximately 68% of values.",
                 marks: 1,
                 markCode: "A",
               },
@@ -269,12 +463,14 @@ export const lesson52: Lesson = {
               {
                 kind: "technique",
                 name: "Standardisation",
-                statement: "$z = \\frac{x-\\mu}{\\sigma}$, then use $Z \\sim N(0,1)$.",
+                statement:
+                  "$z = \\frac{x-\\mu}{\\sigma}$, then use $Z \\sim N(0,1)$.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\sigma = \\sqrt{25} = 5$; $z = \\frac{55-50}{5} = 1$.",
+                reasoning:
+                  "$\\sigma = \\sqrt{25} = 5$; $z = \\frac{55-50}{5} = 1$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -298,7 +494,8 @@ export const lesson52: Lesson = {
               {
                 kind: "technique",
                 name: "One-sample z-test",
-                statement: "$z = \\frac{\\bar{x}-\\mu}{\\sigma/\\sqrt{n}}$; compare with critical value.",
+                statement:
+                  "$z = \\frac{\\bar{x}-\\mu}{\\sigma/\\sqrt{n}}$; compare with critical value.",
               },
             ],
             steps: [
@@ -309,8 +506,7 @@ export const lesson52: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "One-tailed 5% critical value: $z_{0.05} = 1.645$.",
+                reasoning: "One-tailed 5% critical value: $z_{0.05} = 1.645$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -371,12 +567,14 @@ export const lesson52: Lesson = {
               {
                 kind: "technique",
                 name: "Standardisation",
-                statement: "$z = \\frac{x-\\mu}{\\sigma}$, so $x = \\mu + z\\sigma$.",
+                statement:
+                  "$z = \\frac{x-\\mu}{\\sigma}$, so $x = \\mu + z\\sigma$.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\sigma = \\sqrt{16} = 4$; $x = 70 + 1.5 \\times 4$.",
+                reasoning:
+                  "$\\sigma = \\sqrt{16} = 4$; $x = 70 + 1.5 \\times 4$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -400,7 +598,8 @@ export const lesson52: Lesson = {
               {
                 kind: "definition",
                 name: "Power",
-                statement: "Power = 1 − β = probability of correctly rejecting $H_0$ when $H_1$ is true.",
+                statement:
+                  "Power = 1 − β = probability of correctly rejecting $H_0$ when $H_1$ is true.",
               },
             ],
             steps: [
@@ -458,7 +657,8 @@ export const lesson52: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Standard error of the mean is $\\frac{\\sigma}{\\sqrt{n}}$.",
+                reasoning:
+                  "Standard error of the mean is $\\frac{\\sigma}{\\sqrt{n}}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -558,7 +758,8 @@ export const lesson52: Lesson = {
               {
                 kind: "technique",
                 name: "Power",
-                statement: "Larger samples reduce the standard error and increase power.",
+                statement:
+                  "Larger samples reduce the standard error and increase power.",
               },
             ],
             steps: [
@@ -615,7 +816,8 @@ export const lesson52: Lesson = {
               {
                 kind: "technique",
                 name: "Two-tailed z-test",
-                statement: "State hypotheses, compute z, compare with critical value, conclude in context.",
+                statement:
+                  "State hypotheses, compute z, compare with critical value, conclude in context.",
               },
             ],
             steps: [

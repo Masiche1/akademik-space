@@ -487,7 +487,11 @@ export const lesson69: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Introduction/definition.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Introduction/definition.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Arguments for.", marks: 1, markCode: "M" },
               { reasoning: "Arguments against.", marks: 1, markCode: "M" },
               { reasoning: "Judgement.", marks: 1, markCode: "A" },
@@ -512,8 +516,16 @@ export const lesson69: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Identify concepts tested.", marks: 1, markCode: "M" },
-              { reasoning: "Link each figure to theory.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Identify concepts tested.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Link each figure to theory.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Quote data accurately.", marks: 1, markCode: "M" },
               { reasoning: "Mechanism chains.", marks: 1, markCode: "A" },
               { reasoning: "Judgement/conclusion.", marks: 1, markCode: "A" },
@@ -821,7 +833,9 @@ export const lesson69: Lesson = {
                 statement: "(New−Old)/Old ×100.",
               },
             ],
-            steps: [{ reasoning: "(1.8−2.0)/2.0 = −10%.", marks: 1, markCode: "B" }],
+            steps: [
+              { reasoning: "(1.8−2.0)/2.0 = −10%.", marks: 1, markCode: "B" },
+            ],
             finalAnswer: "**(a)** −10%",
             commonErrors: ["Wrong base year."],
           },
@@ -945,7 +959,11 @@ export const lesson69: Lesson = {
             ],
             steps: [
               { reasoning: "AD effect of cut.", marks: 1, markCode: "M" },
-              { reasoning: "Unemployment/inflation context.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Unemployment/inflation context.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Data used as evidence.", marks: 1, markCode: "M" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },

@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "m12-u2",
   code: "2",
   title: "Trigonometric Functions",
-  description: "Use the unit circle, graph sine and cosine transformations, and apply trigonometric identities and equations.",
+  description:
+    "Use the unit circle, graph sine and cosine transformations, and apply trigonometric identities and equations.",
   lessons: [lesson21, lesson22, lesson23],
 };

@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "aasl-u5",
   code: "5",
   title: "Differential Calculus",
-  description: "Differentiate polynomial, trigonometric, exponential and logarithmic functions; find tangents and normals, classify stationary points, solve optimization problems, and analyse motion with kinematics.",
+  description:
+    "Differentiate polynomial, trigonometric, exponential and logarithmic functions; find tangents and normals, classify stationary points, solve optimization problems, and analyse motion with kinematics.",
   lessons: [lesson51, lesson52, lesson53],
 };

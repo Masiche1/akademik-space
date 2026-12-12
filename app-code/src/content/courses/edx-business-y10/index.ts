@@ -18,6 +18,17 @@ export const edxBusinessY10: Course = {
   framework: "Pearson Edexcel International GCSE Business (4BS0)",
   description:
     "International GCSE Business, first year: enterprise, objectives, stakeholders and CSR; marketing, market research, the marketing mix and promotion; and operations management, quality, inventory and technology.",
-  units: [ unit1, unit10, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9,],
+  units: [
+    unit1,
+    unit10,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+  ],
   edexcel: { stage: "igcse", subject: "business", year: 10 },
 };

@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Number: Place Value, Operations and Number Types",
   description:
     "Place value to 1 000 000, negative numbers, multiplication and division of larger numbers, factors, multiples, HCF, LCM and prime numbers.",
-  lessons: [lesson71, lesson72, lesson73, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson71,
+    lesson72,
+    lesson73,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure, objectGroupsFigure } from "../figures.ts";
 
 export const exam35: Lesson = {
   id: "edpm1-u3-exam5",
@@ -342,6 +343,78 @@ export const exam35: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u3-x5-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows counters in bags of 2. How many counters are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 2, label: "bag 1" },
+              { count: 2, label: "bag 2" },
+              { count: 2, label: "bag 3" },
+              { count: 2, label: "bag 4" },
+              { count: 2, label: "bag 5" },
+            ],
+            perRow: 10,
+            caption: "5 bags of 2 counters.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Altogether", answer: 10 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multiplication",
+                statement: "5 × 2 = 10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "5 groups of 2: 2 + 2 + 2 + 2 + 2 = 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "10",
+          },
+        },
+        {
+          id: "edpm1-u3-x5-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The number line counts in 2s but one number is missing. What number is missing?",
+          figure: numberLineFigure({
+            from: 2,
+            to: 14,
+            step: 2,
+            labels: { 8: "?" },
+            caption: "2, 4, 6, ?, 10, 12, 14",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "2 times table",
+                statement: "Counting in 2s: 6 + 2 = 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +2: 6, then 8, then 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "8",
           },
         },
       ],

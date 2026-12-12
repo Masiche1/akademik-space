@@ -25,6 +25,32 @@ export const lesson83: Lesson = {
           {
             heading: "Improper to mixed",
             body: "Divide numerator by denominator: 11/4 = 2 remainder 3 → 2 3/4. The quotient is the whole number, remainder is the new numerator. 17/5 = 3 remainder 2 → 3 2/5.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Improper → mixed",
+                  columns: ["Improper", "Division", "Mixed number"],
+                  rows: [
+                    [
+                      "$\\frac{11}{4}$",
+                      "$11 \\div 4 = 2$ r 3",
+                      "$2\\frac{3}{4}$",
+                    ],
+                    [
+                      "$\\frac{17}{5}$",
+                      "$17 \\div 5 = 3$ r 2",
+                      "$3\\frac{2}{5}$",
+                    ],
+                    [
+                      "$\\frac{19}{6}$",
+                      "$19 \\div 6 = 3$ r 1",
+                      "$3\\frac{1}{6}$",
+                    ],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Mixed to improper",
@@ -44,6 +70,21 @@ export const lesson83: Lesson = {
         workedExample: {
           problem: "Convert 3 1/6 to an improper fraction.",
           solution: "(3 × 6) + 1 = 19 → 19/6.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Mixed → improper",
+                columns: ["Step", "Calculation", "Result"],
+                rows: [
+                  ["Whole × denominator", "$3 \\times 6$", "18"],
+                  ["Add numerator", "$18 + 1$", "19"],
+                  ["Improper fraction", "", "$\\frac{19}{6}$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -223,6 +264,109 @@ export const lesson83: Lesson = {
             commonErrors: ["Not recognising 1 3/4 and 7/4 are the same value."],
           },
         },
+        {
+          id: "edpm5-u2-mx-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bars show the fraction $\\frac{11}{4}$ split into quarters. Which mixed number is equal to $\\frac{11}{4}$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 9], y: [-0.5, 7.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "region",
+                points: [
+                  [0, 5.2],
+                  [8, 5.2],
+                  [8, 6.2],
+                  [0, 6.2],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 3.4],
+                  [8, 3.4],
+                  [8, 4.4],
+                  [0, 4.4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 1.6],
+                  [6, 1.6],
+                  [6, 2.6],
+                  [0, 2.6],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [0, 1.6],
+                  [8, 1.6],
+                  [8, 6.2],
+                  [0, 6.2],
+                ],
+                fill: "none",
+              },
+              { t: "segment", from: [2, 1.6], to: [2, 2.6] },
+              { t: "segment", from: [4, 1.6], to: [4, 2.6] },
+              { t: "segment", from: [6, 1.6], to: [6, 2.6] },
+              { t: "segment", from: [0, 1.6], to: [8, 1.6] },
+              { t: "segment", from: [0, 2.6], to: [8, 2.6] },
+              { t: "segment", from: [0, 3.4], to: [8, 3.4] },
+              { t: "segment", from: [0, 4.4], to: [8, 4.4] },
+              { t: "segment", from: [0, 5.2], to: [8, 5.2] },
+              { t: "segment", from: [0, 6.2], to: [8, 6.2] },
+              { t: "label", at: [4, 6.7], text: "$1$", offset: [0, 0.2] },
+              { t: "label", at: [4, 4.9], text: "$1$", offset: [0, 0.2] },
+              {
+                t: "label",
+                at: [3, 2.1],
+                text: "$\\frac{3}{4}$",
+                offset: [0, 0.2],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$2\\frac{4}{3}$" },
+              { id: "b", text: "$3\\frac{3}{4}$" },
+              { id: "c", text: "$2\\frac{3}{4}$" },
+              { id: "d", text: "$2\\frac{1}{4}$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Improper to mixed",
+                statement:
+                  "$\\frac{11}{4} = 2$ whole bars + $\\frac{3}{4}$ = $2\\frac{3}{4}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The bars show 2 complete wholes and 3 of the 4 quarters shaded.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $2\\frac{3}{4}$",
+            commonErrors: [
+              "Counting 11 quarters as 3 wholes — only 8 quarters make a whole.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -238,6 +382,41 @@ export const lesson83: Lesson = {
           {
             heading: "Non-unit fractions",
             body: "Two fifths of 45 = (45 ÷ 5) × 2 = 9 × 2 = 18. Three quarters of 48 = (48 ÷ 4) × 3 = 12 × 3 = 36. For awkward amounts, find the unit fraction first then multiply.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Finding fractions of amounts",
+                  columns: [
+                    "Fraction",
+                    "Step 1: unit fraction",
+                    "Step 2: multiply",
+                    "Answer",
+                  ],
+                  rows: [
+                    [
+                      "$\\frac{2}{5}$ of 45",
+                      "$45 \\div 5 = 9$",
+                      "$9 \\times 2$",
+                      "18",
+                    ],
+                    [
+                      "$\\frac{3}{4}$ of 48",
+                      "$48 \\div 4 = 12$",
+                      "$12 \\times 3$",
+                      "36",
+                    ],
+                    [
+                      "$\\frac{5}{8}$ of 64",
+                      "$64 \\div 8 = 8$",
+                      "$8 \\times 5$",
+                      "40",
+                    ],
+                  ],
+                },
+              ],
+              caption: "Always find the unit fraction first.",
+            },
           },
         ],
         keyFormulas: [
@@ -247,6 +426,55 @@ export const lesson83: Lesson = {
         workedExample: {
           problem: "Find three eighths of 48.",
           solution: "Eighth of 48 = 6; three eighths = 6 × 3 = 18.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 9], y: [-0.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 1.4],
+                  [8, 1.4],
+                  [8, 2.6],
+                  [0, 2.6],
+                ],
+                fill: "none",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 1.4],
+                  [3, 1.4],
+                  [3, 2.6],
+                  [0, 2.6],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [1, 1.4], to: [1, 2.6] },
+              { t: "segment", from: [2, 1.4], to: [2, 2.6] },
+              { t: "segment", from: [3, 1.4], to: [3, 2.6] },
+              { t: "segment", from: [4, 1.4], to: [4, 2.6] },
+              { t: "segment", from: [5, 1.4], to: [5, 2.6] },
+              { t: "segment", from: [6, 1.4], to: [6, 2.6] },
+              { t: "segment", from: [7, 1.4], to: [7, 2.6] },
+              { t: "segment", from: [0, 1.4], to: [8, 1.4] },
+              { t: "segment", from: [0, 2.6], to: [8, 2.6] },
+              {
+                t: "label",
+                at: [1.5, 3.0],
+                text: "one eighth = 6",
+                offset: [0, 0.2],
+              },
+              {
+                t: "label",
+                at: [1.5, 0.9],
+                text: "three eighths = 18",
+                offset: [0, 0.2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -426,6 +654,59 @@ export const lesson83: Lesson = {
             finalAnswer: "64 sold; 32 kept; 16/25",
             commonErrors: [
               "For part (c): using 32/18 or forgetting to simplify.",
+            ],
+          },
+        },
+        {
+          id: "edpm5-u2-am-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows unit fractions of 60. What is five sixths of 60?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fractions of 60",
+                columns: ["Fraction of 60", "Value"],
+                rows: [
+                  ["$\\frac{1}{2}$", "30"],
+                  ["$\\frac{1}{3}$", "20"],
+                  ["$\\frac{1}{4}$", "15"],
+                  ["$\\frac{1}{5}$", "12"],
+                  ["$\\frac{1}{6}$", "10"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 50, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Non-unit fractions",
+                statement:
+                  "$\\frac{1}{6}$ of 60 = 10, so $\\frac{5}{6}$ of 60 = 10 × 5 = 50.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From the table, one sixth of 60 is 10.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Five sixths = 10 × 5 = 50.",
+                working: "10 × 5 = 50",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "50",
+            commonErrors: [
+              "Answering 10 (one sixth) or 12 (one fifth — wrong row).",
             ],
           },
         },

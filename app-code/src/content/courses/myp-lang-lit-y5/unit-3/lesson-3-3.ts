@@ -11,11 +11,30 @@ export const lesson33: Lesson = {
     "Criterion C: Producing text",
   ],
   vocabulary: [
-    { term: "Evaluation", definition: "Judging quality against criteria — purpose, audience, structure, language." },
-    { term: "Revision", definition: "Systematic improvement of a draft — content, structure, language, mechanics." },
-    { term: "Peer review", definition: "Getting feedback from others to identify strengths and weaknesses." },
-    { term: "Draft", definition: "A preliminary version of a text, subject to revision." },
-    { term: "Rubric", definition: "A set of criteria used to assess quality — often with levels." },
+    {
+      term: "Evaluation",
+      definition:
+        "Judging quality against criteria — purpose, audience, structure, language.",
+    },
+    {
+      term: "Revision",
+      definition:
+        "Systematic improvement of a draft — content, structure, language, mechanics.",
+    },
+    {
+      term: "Peer review",
+      definition:
+        "Getting feedback from others to identify strengths and weaknesses.",
+    },
+    {
+      term: "Draft",
+      definition: "A preliminary version of a text, subject to revision.",
+    },
+    {
+      term: "Rubric",
+      definition:
+        "A set of criteria used to assess quality — often with levels.",
+    },
   ],
   concepts: [
     {
@@ -38,11 +57,16 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Evaluation formula", statement: "Criteria + Evidence + Balance = credible evaluation." },
+          {
+            name: "Evaluation formula",
+            statement: "Criteria + Evidence + Balance = credible evaluation.",
+          },
         ],
         workedExample: {
-          problem: "Evaluate: 'The essay argues clearly but lacks evidence. The writing is fluent.'",
-          solution: "Strengths: clear argument, fluent writing. Weakness: insufficient evidence. Balanced evaluation identifies both.",
+          problem:
+            "Evaluate: 'The essay argues clearly but lacks evidence. The writing is fluent.'",
+          solution:
+            "Strengths: clear argument, fluent writing. Weakness: insufficient evidence. Balanced evaluation identifies both.",
         },
       },
       questions: [
@@ -62,8 +86,21 @@ export const lesson33: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Evaluation", statement: "Good evaluation = criteria + evidence." }],
-            steps: [{ reasoning: "Criterion B (Organizing): evaluation needs criteria + evidence — (b).", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Evaluation",
+                statement: "Good evaluation = criteria + evidence.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): evaluation needs criteria + evidence — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(a)** Using criteria and evidence",
           },
         },
@@ -79,12 +116,29 @@ export const lesson33: Lesson = {
           stem: "Evaluate this essay — identify one strength and one weakness.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Evaluation", statement: "Strengths and weaknesses identified with evidence." }],
-            steps: [
-              { reasoning: "Criterion B (Organizing): strength — clear position/opinion ('Social media is bad').", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B (Organizing): weakness — no evidence, anecdotal only ('My friend'), absolute claims ('makes people lazy').", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Evaluation",
+                statement: "Strengths and weaknesses identified with evidence.",
+              },
             ],
-            finalAnswer: "Strength: clear position. Weakness: no evidence, only anecdote, absolute claims.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): strength — clear position/opinion ('Social media is bad').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): weakness — no evidence, anecdotal only ('My friend'), absolute claims ('makes people lazy').",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "Strength: clear position. Weakness: no evidence, only anecdote, absolute claims.",
           },
         },
         {
@@ -99,13 +153,35 @@ export const lesson33: Lesson = {
           stem: "Which review is more credible? Analyse the difference.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Credible evaluation", statement: "Specific criteria + balanced judgment = credible." }],
-            steps: [
-              { reasoning: "Criterion B (Organizing): Review A = vague praise, no specifics — 'masterpiece', 'everyone should' — low credibility.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B (Organizing): Review B = specific criteria ('narrative structure', 'pacing', 'character development') + balanced (strengths + weakness).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B (Organizing): B more credible — evidence-based, balanced, shows critical thinking.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Credible evaluation",
+                statement: "Specific criteria + balanced judgment = credible.",
+              },
             ],
-            finalAnswer: "Review B — specific criteria + balanced judgment vs A's vague praise — more credible evaluation.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): Review A = vague praise, no specifics — 'masterpiece', 'everyone should' — low credibility.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): Review B = specific criteria ('narrative structure', 'pacing', 'character development') + balanced (strengths + weakness).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): B more credible — evidence-based, balanced, shows critical thinking.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "Review B — specific criteria + balanced judgment vs A's vague praise — more credible evaluation.",
           },
         },
         {
@@ -114,21 +190,73 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the criterion used: 'The essay is well-organized with clear paragraphs.'", marks: 1 },
-            { label: "b", prompt: "Name two other criteria you could evaluate.", marks: 1 },
-            { label: "c", prompt: "Evaluate this text on your chosen criteria: 'I think homework is bad. It's boring. We should stop it.'", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Identify the criterion used: 'The essay is well-organized with clear paragraphs.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two other criteria you could evaluate.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate this text on your chosen criteria: 'I think homework is bad. It's boring. We should stop it.'",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Multi-criteria evaluation", statement: "Evaluate on purpose, structure, language, evidence." }],
-            steps: [
-              { part: "a", reasoning: "Criterion B (Organizing): structure/organization criterion.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): two criteria — e.g. evidence, language accuracy, audience appropriateness.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B (Organizing): evaluation of text — identifies clear opinion but lacks evidence, weak language.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B (Organizing): 'boring' is subjective; 'should stop' is unsupported — weak argument.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B (Organizing): suggests improvements — add evidence, balance argument, strengthen language.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Multi-criteria evaluation",
+                statement:
+                  "Evaluate on purpose, structure, language, evidence.",
+              },
             ],
-            finalAnswer: "(a) Structure. (b) Evidence, language. (c) Clear opinion but no evidence, weak argument — needs development.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B (Organizing): structure/organization criterion.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): two criteria — e.g. evidence, language accuracy, audience appropriateness.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): evaluation of text — identifies clear opinion but lacks evidence, weak language.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): 'boring' is subjective; 'should stop' is unsupported — weak argument.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): suggests improvements — add evidence, balance argument, strengthen language.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) Structure. (b) Evidence, language. (c) Clear opinion but no evidence, weak argument — needs development.",
           },
         },
         {
@@ -141,15 +269,33 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Being very positive" },
               { id: "b", text: "Only finding faults" },
-              { id: "c", text: "Using criteria and evidence, and acknowledging strengths and weaknesses" },
+              {
+                id: "c",
+                text: "Using criteria and evidence, and acknowledging strengths and weaknesses",
+              },
               { id: "d", text: "Being very long" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Evaluation", statement: "Credible evaluation = criteria + evidence + balance." }],
-            steps: [{ reasoning: "Criterion B (Organizing): criteria + evidence + balance — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(c)** Using criteria and evidence, and acknowledging strengths and weaknesses",
+            principles: [
+              {
+                kind: "principle",
+                name: "Evaluation",
+                statement:
+                  "Credible evaluation = criteria + evidence + balance.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): criteria + evidence + balance — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Using criteria and evidence, and acknowledging strengths and weaknesses",
           },
         },
         {
@@ -167,8 +313,22 @@ export const lesson33: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Evaluation criteria", statement: "Structure, evidence, language are distinct criteria." }],
-            steps: [{ reasoning: "Criterion B (Organizing): 'well-structured', 'evidence', 'language' — 3 criteria.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Evaluation criteria",
+                statement:
+                  "Structure, evidence, language are distinct criteria.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): 'well-structured', 'evidence', 'language' — 3 criteria.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -187,14 +347,30 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "One-sided praise" },
               { id: "b", text: "Only criticism" },
-              { id: "c", text: "Balanced evaluation — strengths (clear, fluent) and weakness (thin evidence)" },
+              {
+                id: "c",
+                text: "Balanced evaluation — strengths (clear, fluent) and weakness (thin evidence)",
+              },
               { id: "d", text: "No evaluation" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Balanced evaluation", statement: "Strengths + weaknesses = credible." }],
-            steps: [{ reasoning: "Criterion B (Organizing): 'clear', 'fluent' strengths vs 'thin' weakness — balanced — (b).", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Balanced evaluation",
+                statement: "Strengths + weaknesses = credible.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): 'clear', 'fluent' strengths vs 'thin' weakness — balanced — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(c)** Balanced evaluation — strengths and weakness",
           },
         },
@@ -211,7 +387,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "No criteria or evidence — vague praise ('great', 'loved') without specific features" },
+              {
+                id: "a",
+                text: "No criteria or evidence — vague praise ('great', 'loved') without specific features",
+              },
               { id: "b", text: "It is perfectly evaluative" },
               { id: "c", text: "It is too negative" },
               { id: "d", text: "It is too detailed" },
@@ -219,9 +398,24 @@ export const lesson33: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Evidence-based evaluation", statement: "Evaluation needs criteria + evidence, not just opinion." }],
-            steps: [{ reasoning: "Criterion B (Organizing): 'great', 'loved' = opinion without evidence — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(a)** No criteria or evidence — vague praise without specific features",
+            principles: [
+              {
+                kind: "technique",
+                name: "Evidence-based evaluation",
+                statement:
+                  "Evaluation needs criteria + evidence, not just opinion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): 'great', 'loved' = opinion without evidence — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(a)** No criteria or evidence — vague praise without specific features",
           },
         },
         {
@@ -233,16 +427,34 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It is easier to write" },
-              { id: "b", text: "It acknowledges complexity — texts have strengths and weaknesses, and balance shows critical thinking" },
+              {
+                id: "b",
+                text: "It acknowledges complexity — texts have strengths and weaknesses, and balance shows critical thinking",
+              },
               { id: "c", text: "It avoids making judgments" },
               { id: "d", text: "It is shorter" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Balanced assessment", statement: "Acknowledging strengths and weaknesses shows critical thinking." }],
-            steps: [{ reasoning: "Criterion B (Organizing): balance = credibility — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(b)** It acknowledges complexity — texts have strengths and weaknesses",
+            principles: [
+              {
+                kind: "principle",
+                name: "Balanced assessment",
+                statement:
+                  "Acknowledging strengths and weaknesses shows critical thinking.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): balance = credibility — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(b)** It acknowledges complexity — texts have strengths and weaknesses",
           },
         },
         {
@@ -260,8 +472,22 @@ export const lesson33: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Evaluation criteria", statement: "Structure, pacing, character development = 3 criteria." }],
-            steps: [{ reasoning: "Criterion B (Organizing): 'structure', 'pacing', 'character development' — 3 criteria.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Evaluation criteria",
+                statement:
+                  "Structure, pacing, character development = 3 criteria.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): 'structure', 'pacing', 'character development' — 3 criteria.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -277,13 +503,36 @@ export const lesson33: Lesson = {
           stem: "Evaluate which review is more credible and explain why.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Credible evaluation", statement: "Specific criteria + balanced judgment = credibility." }],
-            steps: [
-              { reasoning: "Criterion B (Organizing): Review A = vague praise, no criteria — 'masterpiece', 'five stars' — low credibility.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B (Organizing): Review B = specific features ('opening', 'dialogue', 'second act') + balanced (strength + weakness).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B (Organizing): B more credible — evidence-based, nuanced, helps reader decide.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Credible evaluation",
+                statement:
+                  "Specific criteria + balanced judgment = credibility.",
+              },
             ],
-            finalAnswer: "Review B — specific criteria + balanced judgment vs A's vague hype — more credible.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): Review A = vague praise, no criteria — 'masterpiece', 'five stars' — low credibility.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): Review B = specific features ('opening', 'dialogue', 'second act') + balanced (strength + weakness).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): B more credible — evidence-based, nuanced, helps reader decide.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "Review B — specific criteria + balanced judgment vs A's vague hype — more credible.",
           },
         },
         {
@@ -294,7 +543,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Supporting judgments with specific features from the text" },
+              {
+                id: "a",
+                text: "Supporting judgments with specific features from the text",
+              },
               { id: "b", text: "Ignoring your own opinion" },
               { id: "c", text: "Writing very long reviews" },
               { id: "d", text: "Only using statistics" },
@@ -302,9 +554,23 @@ export const lesson33: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Evidence-based evaluation", statement: "Judgment + criteria + evidence." }],
-            steps: [{ reasoning: "Criterion B (Organizing): evidence-based = judgments backed by specific features — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(a)** Supporting judgments with specific features from the text",
+            principles: [
+              {
+                kind: "definition",
+                name: "Evidence-based evaluation",
+                statement: "Judgment + criteria + evidence.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): evidence-based = judgments backed by specific features — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(a)** Supporting judgments with specific features from the text",
           },
         },
         {
@@ -313,22 +579,75 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Evaluate this text on structure: 'The essay jumps from topic to topic with no clear organization.'", marks: 1 },
-            { label: "b", prompt: "Evaluate it on language: 'The language is simple and repetitive.'", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Evaluate this text on structure: 'The essay jumps from topic to topic with no clear organization.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Evaluate it on language: 'The language is simple and repetitive.'",
+              marks: 1,
+            },
             { label: "c", prompt: "Suggest two improvements.", marks: 1 },
-            { label: "d", prompt: "Explain why multi-criteria evaluation is stronger than a single judgment.", marks: 2 },
+            {
+              label: "d",
+              prompt:
+                "Explain why multi-criteria evaluation is stronger than a single judgment.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Multi-criteria evaluation", statement: "Different criteria reveal different strengths/weaknesses." }],
-            steps: [
-              { part: "a", reasoning: "Criterion B (Organizing): structure weak — 'jumps from topic to topic' = no organization.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): language weak — 'simple and repetitive' = limited vocabulary/variety.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B (Organizing): improvements — add topic sentences/transitions; vary vocabulary; add evidence.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B (Organizing): multi-criteria gives nuanced picture — a text can be weak in structure but strong in language.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B (Organizing): single judgment ('good'/'bad') oversimplifies — criteria + evidence = credible evaluation.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Multi-criteria evaluation",
+                statement:
+                  "Different criteria reveal different strengths/weaknesses.",
+              },
             ],
-            finalAnswer: "Structure weak, language weak; add organization + vocabulary variety; multi-criteria gives nuanced, credible evaluation.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B (Organizing): structure weak — 'jumps from topic to topic' = no organization.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): language weak — 'simple and repetitive' = limited vocabulary/variety.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): improvements — add topic sentences/transitions; vary vocabulary; add evidence.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B (Organizing): multi-criteria gives nuanced picture — a text can be weak in structure but strong in language.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B (Organizing): single judgment ('good'/'bad') oversimplifies — criteria + evidence = credible evaluation.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "Structure weak, language weak; add organization + vocabulary variety; multi-criteria gives nuanced, credible evaluation.",
           },
         },
         {
@@ -346,8 +665,22 @@ export const lesson33: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Vague evaluation", statement: "Each 'good/nice/like' is a separate but unsupported judgment." }],
-            steps: [{ reasoning: "Criterion B (Organizing): 'good', 'nice', 'like' — 3 evaluative statements, all vague.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Vague evaluation",
+                statement:
+                  "Each 'good/nice/like' is a separate but unsupported judgment.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): 'good', 'nice', 'like' — 3 evaluative statements, all vague.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -367,14 +700,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "It is very long" },
               { id: "b", text: "It is very negative" },
               { id: "c", text: "It uses big words" },
-              { id: "d", text: "It cites specific criteria — structure, evidence, conclusion — even though all are negative" },
+              {
+                id: "d",
+                text: "It cites specific criteria — structure, evidence, conclusion — even though all are negative",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Credible criticism", statement: "Specific criteria make even negative evaluations credible." }],
-            steps: [{ reasoning: "Criterion B (Organizing): cites structure, evidence, conclusion — specific criteria — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(d)** It cites specific criteria — structure, evidence, conclusion",
+            principles: [
+              {
+                kind: "technique",
+                name: "Credible criticism",
+                statement:
+                  "Specific criteria make even negative evaluations credible.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): cites structure, evidence, conclusion — specific criteria — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(d)** It cites specific criteria — structure, evidence, conclusion",
           },
         },
         {
@@ -383,22 +734,78 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the strength in: 'The argument is well-organized but the evidence is thin.'", marks: 1 },
-            { label: "b", prompt: "Identify the weakness in the same sentence.", marks: 1 },
-            { label: "c", prompt: "Explain why this evaluation is balanced.", marks: 1 },
-            { label: "d", prompt: "Suggest one specific improvement and explain which criterion it addresses.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the strength in: 'The argument is well-organized but the evidence is thin.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Identify the weakness in the same sentence.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Explain why this evaluation is balanced.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Suggest one specific improvement and explain which criterion it addresses.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Balanced evaluation", statement: "Strength + weakness + improvement = complete evaluation." }],
-            steps: [
-              { part: "a", reasoning: "Criterion B (Organizing): strength — 'well-organized' (structure criterion).", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): weakness — 'evidence is thin' (evidence criterion).", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B (Organizing): balanced — acknowledges both organization and evidence gap; 'but' signals the contrast.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B (Organizing): improvement — e.g. 'add statistical data or examples' — addresses evidence criterion.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B (Organizing): improvement is specific and tied to named criterion — actionable feedback.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Balanced evaluation",
+                statement:
+                  "Strength + weakness + improvement = complete evaluation.",
+              },
             ],
-            finalAnswer: "(a) Well-organized. (b) Thin evidence. (c) Balanced — both aspects acknowledged. (d) e.g. add evidence — addresses evidence criterion.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B (Organizing): strength — 'well-organized' (structure criterion).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): weakness — 'evidence is thin' (evidence criterion).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): balanced — acknowledges both organization and evidence gap; 'but' signals the contrast.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B (Organizing): improvement — e.g. 'add statistical data or examples' — addresses evidence criterion.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B (Organizing): improvement is specific and tied to named criterion — actionable feedback.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) Well-organized. (b) Thin evidence. (c) Balanced — both aspects acknowledged. (d) e.g. add evidence — addresses evidence criterion.",
           },
         },
       ],
@@ -406,7 +813,8 @@ export const lesson33: Lesson = {
     {
       id: "mll5-u3-revision",
       title: "Revision and refinement",
-      skill: "Revise drafts systematically — checking content, structure, language and mechanics.",
+      skill:
+        "Revise drafts systematically — checking content, structure, language and mechanics.",
       lesson: {
         sections: [
           {
@@ -423,11 +831,17 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Revision order", statement: "Content → Structure → Language → Mechanics. Big to small." },
+          {
+            name: "Revision order",
+            statement:
+              "Content → Structure → Language → Mechanics. Big to small.",
+          },
         ],
         workedExample: {
-          problem: "Draft has great ideas but confusing structure. What to fix first?",
-          solution: "Structure first — reorganize paragraphs, add transitions, clarify argument. Then polish language. Don't fix grammar before fixing logic.",
+          problem:
+            "Draft has great ideas but confusing structure. What to fix first?",
+          solution:
+            "Structure first — reorganize paragraphs, add transitions, clarify argument. Then polish language. Don't fix grammar before fixing logic.",
         },
       },
       questions: [
@@ -441,15 +855,32 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "All at once" },
               { id: "b", text: "Only at the end" },
-              { id: "c", text: "Content/structure first, then language/mechanics" },
+              {
+                id: "c",
+                text: "Content/structure first, then language/mechanics",
+              },
               { id: "d", text: "Spelling first, then ideas" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision order", statement: "Big picture first, details last." }],
-            steps: [{ reasoning: "Criterion B (Organizing): content → structure → language → mechanics — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(c)** Content/structure first, then language/mechanics",
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision order",
+                statement: "Big picture first, details last.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): content → structure → language → mechanics — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Content/structure first, then language/mechanics",
           },
         },
         {
@@ -464,12 +895,30 @@ export const lesson33: Lesson = {
           stem: "Identify two issues to fix in revision.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision targets", statement: "Evidence, language, structure, mechanics all need checking." }],
-            steps: [
-              { reasoning: "Criterion B (Organizing): evidence — 'makes people lazy' is unsupported claim; anecdote ('Sarah') is weak evidence.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D (Using language): 'Its' should be 'It's' (contraction); grammar/mechanics errors.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision targets",
+                statement:
+                  "Evidence, language, structure, mechanics all need checking.",
+              },
             ],
-            finalAnswer: "Weak evidence (anecdote only) + grammar error ('Its'→'It's') — need stronger support and mechanics fix.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): evidence — 'makes people lazy' is unsupported claim; anecdote ('Sarah') is weak evidence.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): 'Its' should be 'It's' (contraction); grammar/mechanics errors.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "Weak evidence (anecdote only) + grammar error ('Its'→'It's') — need stronger support and mechanics fix.",
           },
         },
         {
@@ -484,13 +933,36 @@ export const lesson33: Lesson = {
           stem: "Evaluate the peer review feedback — is it useful? What should the writer do?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Peer review", statement: "Good feedback asks specific questions to improve clarity." }],
-            steps: [
-              { reasoning: "Criterion B (Organizing): feedback is useful — identifies vagueness ('good'), missing specifics ('benefits'), unclear audience ('you').", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B (Organizing): 'Can you give an example?' prompts concrete evidence — improves development.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B (Organizing): writer should revise to address each point — define 'good', specify benefits, clarify audience, add example.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Peer review",
+                statement:
+                  "Good feedback asks specific questions to improve clarity.",
+              },
             ],
-            finalAnswer: "Useful feedback — identifies vagueness; writer should define terms, add specifics, clarify audience, give examples.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): feedback is useful — identifies vagueness ('good'), missing specifics ('benefits'), unclear audience ('you').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): 'Can you give an example?' prompts concrete evidence — improves development.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): writer should revise to address each point — define 'good', specify benefits, clarify audience, add example.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "Useful feedback — identifies vagueness; writer should define terms, add specifics, clarify audience, give examples.",
           },
         },
         {
@@ -499,21 +971,68 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the weakest part of this draft: 'Homework helps learning. It's boring. Students hate it. We need less.'", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Identify the weakest part of this draft: 'Homework helps learning. It's boring. Students hate it. We need less.'",
+              marks: 1,
+            },
             { label: "b", prompt: "Explain why it's weak.", marks: 2 },
-            { label: "c", prompt: "Revise it to be stronger — show what you changed.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Revise it to be stronger — show what you changed.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision", statement: "Weak = unsupported claims; strong = evidence + balance." }],
-            steps: [
-              { part: "a", reasoning: "Criterion B (Organizing): weakest — 'It's boring. Students hate it.' — unsupported generalizations.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): 'boring' and 'hate' are subjective, unverified — no evidence or nuance.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): contradicts 'helps learning' without explanation — incoherent.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion C (Producing text): revision adds evidence/balance — e.g. 'While homework can reinforce learning, excessive amounts may cause stress. Research suggests moderate homework is beneficial.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion B (Organizing): explains changes — replaced generalizations with nuance and evidence.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision",
+                statement:
+                  "Weak = unsupported claims; strong = evidence + balance.",
+              },
             ],
-            finalAnswer: "(a) 'Boring/hate' unsupported. (b) Subjective, contradicts earlier claim. (c) Added nuance + evidence — balanced argument.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B (Organizing): weakest — 'It's boring. Students hate it.' — unsupported generalizations.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): 'boring' and 'hate' are subjective, unverified — no evidence or nuance.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): contradicts 'helps learning' without explanation — incoherent.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): revision adds evidence/balance — e.g. 'While homework can reinforce learning, excessive amounts may cause stress. Research suggests moderate homework is beneficial.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): explains changes — replaced generalizations with nuance and evidence.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) 'Boring/hate' unsupported. (b) Subjective, contradicts earlier claim. (c) Added nuance + evidence — balanced argument.",
           },
         },
         {
@@ -524,7 +1043,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Content and structure first, then language and mechanics" },
+              {
+                id: "a",
+                text: "Content and structure first, then language and mechanics",
+              },
               { id: "b", text: "All at once" },
               { id: "c", text: "Only check the introduction" },
               { id: "d", text: "Spelling first, then ideas" },
@@ -532,9 +1054,23 @@ export const lesson33: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision order", statement: "Big picture first, details last." }],
-            steps: [{ reasoning: "Criterion B (Organizing): content → structure → language → mechanics — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(a)** Content and structure first, then language and mechanics",
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision order",
+                statement: "Big picture first, details last.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): content → structure → language → mechanics — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(a)** Content and structure first, then language and mechanics",
           },
         },
         {
@@ -552,8 +1088,21 @@ export const lesson33: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision targets", statement: "Unsupported evaluations need evidence." }],
-            steps: [{ reasoning: "Criterion B (Organizing): 'good', 'interesting', 'liked it a lot' — 3 unsupported evaluations.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision targets",
+                statement: "Unsupported evaluations need evidence.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): 'good', 'interesting', 'liked it a lot' — 3 unsupported evaluations.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -567,15 +1116,33 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Editing is more important" },
               { id: "b", text: "Revision is only for the title" },
-              { id: "c", text: "Revision improves content and structure; editing fixes language and mechanics" },
+              {
+                id: "c",
+                text: "Revision improves content and structure; editing fixes language and mechanics",
+              },
               { id: "d", text: "They are the same" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Revision vs editing", statement: "Revision = content/structure; editing = language/mechanics." }],
-            steps: [{ reasoning: "Criterion B (Organizing): revision = big picture, editing = details — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(c)** Revision improves content and structure; editing fixes language and mechanics",
+            principles: [
+              {
+                kind: "definition",
+                name: "Revision vs editing",
+                statement:
+                  "Revision = content/structure; editing = language/mechanics.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): revision = big picture, editing = details — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Revision improves content and structure; editing fixes language and mechanics",
           },
         },
         {
@@ -593,15 +1160,32 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "It is too long" },
               { id: "b", text: "The grammar is wrong" },
-              { id: "c", text: "Repetitive structure — 'I will talk about' repeated three times with no development or cohesion" },
+              {
+                id: "c",
+                text: "Repetitive structure — 'I will talk about' repeated three times with no development or cohesion",
+              },
               { id: "d", text: "No issue exists" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision", statement: "Repetitive, undeveloped structure needs revision." }],
-            steps: [{ reasoning: "Criterion B (Organizing): 'I will talk about' ×3 — repetitive, no substance — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(c)** Repetitive structure — 'I will talk about' repeated with no development",
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision",
+                statement: "Repetitive, undeveloped structure needs revision.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): 'I will talk about' ×3 — repetitive, no substance — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Repetitive structure — 'I will talk about' repeated with no development",
           },
         },
         {
@@ -612,7 +1196,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "To get fresh eyes and specific feedback that identify strengths and weaknesses you might miss" },
+              {
+                id: "a",
+                text: "To get fresh eyes and specific feedback that identify strengths and weaknesses you might miss",
+              },
               { id: "b", text: "To avoid revision" },
               { id: "c", text: "To copy someone's work" },
               { id: "d", text: "To get a grade" },
@@ -620,8 +1207,21 @@ export const lesson33: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Peer review", statement: "Feedback identifies what you miss." }],
-            steps: [{ reasoning: "Criterion B (Organizing): peer review = fresh perspective feedback — (b).", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Peer review",
+                statement: "Feedback identifies what you miss.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): peer review = fresh perspective feedback — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(a)** To get fresh eyes and specific feedback",
           },
         },
@@ -640,8 +1240,21 @@ export const lesson33: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Mechanics", statement: "Grammar errors need editing." }],
-            steps: [{ reasoning: "Criterion D (Using language): 'Their'→'They're', 'Its'→'It's', 'they was'→'they were' — 3 errors.", marks: 1, markCode: "D" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Mechanics",
+                statement: "Grammar errors need editing.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion D (Using language): 'Their'→'They're', 'Its'→'It's', 'they was'→'they were' — 3 errors.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -657,13 +1270,35 @@ export const lesson33: Lesson = {
           stem: "Revise this draft — identify the weakness and improve it.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision", statement: "Vague claims need specificity and evidence." }],
-            steps: [
-              { reasoning: "Criterion B (Organizing): weakness — 'good', 'healthy' are vague; 'should do it' is unsupported advice.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C (Producing text): revision — e.g. 'Regular exercise improves cardiovascular health and reduces stress.'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B (Organizing): adds specificity ('cardiovascular', 'stress') and removes unsupported 'should' — stronger, evidence-based claim.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision",
+                statement: "Vague claims need specificity and evidence.",
+              },
             ],
-            finalAnswer: "Weakness: vague claims. Revision adds specificity — 'Regular exercise improves cardiovascular health and reduces stress.'",
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): weakness — 'good', 'healthy' are vague; 'should do it' is unsupported advice.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C (Producing text): revision — e.g. 'Regular exercise improves cardiovascular health and reduces stress.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): adds specificity ('cardiovascular', 'stress') and removes unsupported 'should' — stronger, evidence-based claim.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "Weakness: vague claims. Revision adds specificity — 'Regular exercise improves cardiovascular health and reduces stress.'",
           },
         },
         {
@@ -675,16 +1310,33 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A type of pen" },
-              { id: "b", text: "A preliminary version of a text, subject to revision" },
+              {
+                id: "b",
+                text: "A preliminary version of a text, subject to revision",
+              },
               { id: "c", text: "A published book" },
               { id: "d", text: "The final version" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Draft", statement: "Preliminary version subject to revision." }],
-            steps: [{ reasoning: "Criterion B (Organizing): draft = preliminary version — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(b)** A preliminary version of a text, subject to revision",
+            principles: [
+              {
+                kind: "definition",
+                name: "Draft",
+                statement: "Preliminary version subject to revision.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): draft = preliminary version — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(b)** A preliminary version of a text, subject to revision",
           },
         },
         {
@@ -693,21 +1345,72 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify two issues in: 'This topic is interesting. It is also important. Many people agree.'", marks: 1 },
-            { label: "b", prompt: "Explain why these are revision problems.", marks: 2 },
-            { label: "c", prompt: "Revise the text to address both issues.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify two issues in: 'This topic is interesting. It is also important. Many people agree.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain why these are revision problems.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Revise the text to address both issues.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision", statement: "Vague claims and unsupported assertions need development." }],
-            steps: [
-              { part: "a", reasoning: "Criterion B (Organizing): issues — 'interesting'/'important' are vague; 'Many people agree' is unsupported claim.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): 'interesting' doesn't explain why — vague evaluation.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): 'Many people agree' — no evidence, anonymous appeal — weak argument.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion C (Producing text): revision — e.g. 'This topic matters because it affects daily life. Studies show widespread concern.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion B (Organizing): replaces vague claims with reasons + evidence — stronger argument.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision",
+                statement:
+                  "Vague claims and unsupported assertions need development.",
+              },
             ],
-            finalAnswer: "(a) Vague claims + unsupported 'many people agree'. (b) No reasons or evidence. (c) e.g. 'This topic matters because... Studies show...'",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B (Organizing): issues — 'interesting'/'important' are vague; 'Many people agree' is unsupported claim.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): 'interesting' doesn't explain why — vague evaluation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): 'Many people agree' — no evidence, anonymous appeal — weak argument.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): revision — e.g. 'This topic matters because it affects daily life. Studies show widespread concern.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): replaces vague claims with reasons + evidence — stronger argument.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) Vague claims + unsupported 'many people agree'. (b) No reasons or evidence. (c) e.g. 'This topic matters because... Studies show...'",
           },
         },
         {
@@ -725,8 +1428,21 @@ export const lesson33: Lesson = {
             parts: [{ label: "Answer", answer: 6 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision checklist", statement: "Each criterion is checked in a separate pass." }],
-            steps: [{ reasoning: "Criterion B (Organizing): purpose, audience, structure, evidence, language, conventions — 6 criteria.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision checklist",
+                statement: "Each criterion is checked in a separate pass.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): purpose, audience, structure, evidence, language, conventions — 6 criteria.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "6",
           },
         },
@@ -746,14 +1462,31 @@ export const lesson33: Lesson = {
               { id: "a", text: "The spelling" },
               { id: "b", text: "Nothing needs revision" },
               { id: "c", text: "The font" },
-              { id: "d", text: "The argument/structure — the essay has no thesis, no development, and a generic conclusion" },
+              {
+                id: "d",
+                text: "The argument/structure — the essay has no thesis, no development, and a generic conclusion",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision priority", statement: "Fix structure/argument before details." }],
-            steps: [{ reasoning: "Criterion B (Organizing): no thesis/development = structural problem — fix first — (b).", marks: 1, markCode: "B" }],
-            finalAnswer: "**(d)** The argument/structure — no thesis, no development, generic conclusion",
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision priority",
+                statement: "Fix structure/argument before details.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B (Organizing): no thesis/development = structural problem — fix first — (b).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(d)** The argument/structure — no thesis, no development, generic conclusion",
           },
         },
         {
@@ -762,21 +1495,68 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the weakest element in: 'Homework helps. It is good. Students should do it.'", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Identify the weakest element in: 'Homework helps. It is good. Students should do it.'",
+              marks: 1,
+            },
             { label: "b", prompt: "Explain why it's weak.", marks: 2 },
-            { label: "c", prompt: "Revise it to be stronger — show your changes.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Revise it to be stronger — show your changes.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Revision", statement: "Vague, repetitive claims need specificity and evidence." }],
-            steps: [
-              { part: "a", reasoning: "Criterion B (Organizing): weakest — 'It is good' — vague, adds nothing; also 'should do it' unsupported.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): 'good' is subjective — no criteria or evidence.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B (Organizing): repetition — 'helps' and 'good' say the same thing twice; no development.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion C (Producing text): revision — e.g. 'Homework reinforces learning when it is purposeful and moderate; excessive homework can cause stress.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion B (Organizing): adds nuance, conditions, and balance — stronger argument.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Revision",
+                statement:
+                  "Vague, repetitive claims need specificity and evidence.",
+              },
             ],
-            finalAnswer: "(a) 'It is good' vague. (b) Subjective, repetitive, no evidence. (c) e.g. 'Homework reinforces learning when purposeful...' — balanced revision.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B (Organizing): weakest — 'It is good' — vague, adds nothing; also 'should do it' unsupported.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): 'good' is subjective — no criteria or evidence.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): repetition — 'helps' and 'good' say the same thing twice; no development.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): revision — e.g. 'Homework reinforces learning when it is purposeful and moderate; excessive homework can cause stress.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): adds nuance, conditions, and balance — stronger argument.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) 'It is good' vague. (b) Subjective, repetitive, no evidence. (c) e.g. 'Homework reinforces learning when purposeful...' — balanced revision.",
           },
         },
       ],

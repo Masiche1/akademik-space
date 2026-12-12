@@ -235,7 +235,7 @@ export const lesson62: Lesson = {
               { id: "b", text: "Count the number of pages" },
               {
                 id: "c",
-                text: "Select a short, significant passage to analyse"
+                text: "Select a short, significant passage to analyse",
               },
               { id: "d", text: "Write the conclusion" },
             ],
@@ -341,7 +341,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "It is required by examiners" },
               {
                 id: "d",
-                text: "It retells events rather than analysing how meaning is created"
+                text: "It retells events rather than analysing how meaning is created",
               },
             ],
             correctChoiceId: "d",
@@ -378,7 +378,10 @@ export const lesson62: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A narrator who cannot be trusted to tell the whole truth" },
+              {
+                id: "a",
+                text: "A narrator who cannot be trusted to tell the whole truth",
+              },
               { id: "b", text: "A narrator who appears only once" },
               { id: "c", text: "A narrator with poor grammar" },
               { id: "d", text: "A narrator who speaks in rhyme" },
@@ -422,7 +425,7 @@ export const lesson62: Lesson = {
               { id: "c", text: "A rhyme at line endings" },
               {
                 id: "d",
-                text: "A sentence continuing across a line break without pause"
+                text: "A sentence continuing across a line break without pause",
               },
             ],
             correctChoiceId: "d",
@@ -641,7 +644,8 @@ export const lesson62: Lesson = {
               {
                 kind: "skill",
                 name: "Close reading process",
-                statement: "Select → analyse → link to theme → support elsewhere.",
+                statement:
+                  "Select → analyse → link to theme → support elsewhere.",
               },
             ],
             steps: [
@@ -651,7 +655,8 @@ export const lesson62: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Analyse word choice, imagery and structure closely.",
+                reasoning:
+                  "Analyse word choice, imagery and structure closely.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -885,7 +890,10 @@ export const lesson62: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A speech delivered to the audience by one character alone" },
+              {
+                id: "a",
+                text: "A speech delivered to the audience by one character alone",
+              },
               { id: "b", text: "A stage direction" },
               { id: "c", text: "A song sung by the chorus" },
               { id: "d", text: "A conversation between two characters" },
@@ -922,7 +930,10 @@ export const lesson62: Lesson = {
               { id: "a", text: "A written stage direction" },
               { id: "b", text: "The play's opening speech" },
               { id: "c", text: "A character's exit from the stage" },
-              { id: "d", text: "A remark heard by the audience but not by other characters" },
+              {
+                id: "d",
+                text: "A remark heard by the audience but not by other characters",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -956,7 +967,7 @@ export const lesson62: Lesson = {
               { id: "a", text: "The plot summary" },
               {
                 id: "b",
-                text: "Hidden meanings, motives and relationships beneath the words"
+                text: "Hidden meanings, motives and relationships beneath the words",
               },
               { id: "c", text: "The stage lighting" },
               { id: "d", text: "The literal meaning only" },
@@ -992,7 +1003,7 @@ export const lesson62: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "They show how the play is performed and reveal characterisation"
+                text: "They show how the play is performed and reveal characterisation",
               },
               { id: "b", text: "They are optional decoration" },
               { id: "c", text: "They only list the cast" },
@@ -1035,7 +1046,7 @@ export const lesson62: Lesson = {
               { id: "a", text: "Prose is always performed" },
               {
                 id: "b",
-                text: "Drama is performed live, so staging, timing and delivery shape meaning"
+                text: "Drama is performed live, so staging, timing and delivery shape meaning",
               },
               { id: "c", text: "Drama has no characters" },
               { id: "d", text: "There is no difference at all" },
@@ -1078,7 +1089,7 @@ export const lesson62: Lesson = {
               { id: "b", text: "Laughter only" },
               {
                 id: "c",
-                text: "Tension and a sense of superiority over the characters"
+                text: "Tension and a sense of superiority over the characters",
               },
               { id: "d", text: "Loss of interest" },
             ],
@@ -1221,7 +1232,8 @@ export const lesson62: Lesson = {
               {
                 kind: "principle",
                 name: "Theme comparison",
-                statement: "Each shared theme = one comparison across both plays.",
+                statement:
+                  "Each shared theme = one comparison across both plays.",
               },
             ],
             steps: [
@@ -1298,7 +1310,8 @@ export const lesson62: Lesson = {
               {
                 kind: "technique",
                 name: "Soliloquy",
-                statement: "Reveals inner thought; creates intimacy and tension.",
+                statement:
+                  "Reveals inner thought; creates intimacy and tension.",
               },
             ],
             steps: [
@@ -1308,7 +1321,8 @@ export const lesson62: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "It creates intimacy between character and audience.",
+                reasoning:
+                  "It creates intimacy between character and audience.",
                 marks: 1,
                 markCode: "AO2",
               },

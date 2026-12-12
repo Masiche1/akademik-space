@@ -34,6 +34,59 @@ export const lesson31: Lesson = {
           {
             heading: "2D shapes",
             body: "Learn these 2D shapes: **circle** (1 curved side, 0 vertices), **triangle** (3 sides, 3 vertices), **square** (4 equal sides, 4 right-angle vertices), **rectangle** (4 sides, opposite equal, 4 right angles), **pentagon** (5 sides), **hexagon** (6 sides), **octagon** (8 sides). Count sides and vertices to identify them.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 22], y: [-2, 6] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [3, 0],
+                    [1.5, 2.6],
+                  ],
+                  fill: "url(#g-blue)",
+                  label: "triangle",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [5, 0],
+                    [8, 0],
+                    [8, 3],
+                    [5, 3],
+                  ],
+                  fill: "url(#g-green)",
+                  label: "square",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [10, 0],
+                    [15, 0],
+                    [15, 2.2],
+                    [10, 2.2],
+                  ],
+                  fill: "url(#g-amber)",
+                  label: "rectangle",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [17, 0],
+                    [19, 0],
+                    [20.5, 1.5],
+                    [19, 3],
+                    [17, 3],
+                    [15.5, 1.5],
+                  ],
+                  fill: "url(#g-rose)",
+                  label: "hexagon",
+                },
+                { t: "circle", center: [21, 1.5], r: 1.5, label: "circle" },
+              ],
+              caption: "Name each shape by counting its sides and vertices.",
+            },
           },
           {
             heading: "3D shapes",
@@ -58,6 +111,20 @@ export const lesson31: Lesson = {
         workedExample: {
           problem: "How many faces, edges and vertices does a cube have?",
           solution: "Cube: 6 faces (all squares), 12 edges, 8 vertices.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["3D shape", "Faces", "Edges", "Vertices"],
+                rows: [
+                  ["Cube", "6", "12", "8"],
+                  ["Cuboid", "6", "12", "8"],
+                  ["Square pyramid", "5", "8", "5"],
+                ],
+              },
+            ],
+            caption: "Count faces, edges and vertices carefully.",
+          },
         },
       },
       questions: [
@@ -255,6 +322,114 @@ export const lesson31: Lesson = {
             commonErrors: ["Counting edges as vertices."],
           },
         },
+        {
+          id: "edpm2-u3-shape-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The shape has been turned around. How many sides does it have?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 7], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [5, 1],
+                  [6, 4],
+                  [3, 6],
+                  [0, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [3, 3], text: "?", anchor: "middle" },
+            ],
+            caption: "Count the sides of the shape.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "4" },
+              { id: "b", text: "5" },
+              { id: "c", text: "6" },
+              { id: "d", text: "3" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Pentagon",
+                statement: "A 5-sided shape is a pentagon.",
+              },
+            ],
+            steps: [
+              { reasoning: "Count the sides: 5.", marks: 1, markCode: "B" },
+            ],
+            finalAnswer: "**(b)** 5",
+            commonErrors: [
+              "Counting vertices instead of sides — they are equal here, but check carefully.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u3-shape-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table lists shape properties. Which shape has 4 sides that are all the same length?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Shape", "Number of sides", "Sides equal?"],
+                rows: [
+                  ["Triangle", "3", "Sometimes"],
+                  ["Rectangle", "4", "Opposite sides only"],
+                  ["Square", "4", "All 4 equal"],
+                  ["Pentagon", "5", "Sometimes"],
+                ],
+              },
+            ],
+            caption: "Find the shape with 4 equal sides.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Triangle" },
+              { id: "b", text: "Rectangle" },
+              { id: "c", text: "Square" },
+              { id: "d", text: "Pentagon" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Square",
+                statement: "A square has 4 equal sides and 4 right angles.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Only the square has 4 equal sides.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A rectangle has opposite sides equal, not all four.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** Square",
+            commonErrors: [
+              "Choosing rectangle — it has 4 sides but not all equal.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -270,6 +445,32 @@ export const lesson31: Lesson = {
           {
             heading: "Symmetry",
             body: "A shape has **symmetry** if you can fold it so both halves match exactly — the fold line is the **line of symmetry**. A square has 4 lines of symmetry, a rectangle has 2, a circle has infinite. Test by folding or mirroring mentally.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 9], y: [-3, 3] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [1, 2],
+                    [7, 2],
+                    [7, -2],
+                    [1, -2],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "segment", from: [4, -2.6], to: [4, 2.6], dashed: true },
+                { t: "segment", from: [0.4, 0], to: [7.6, 0], dashed: true },
+                {
+                  t: "label",
+                  at: [4, -3],
+                  text: "2 lines of symmetry",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "A rectangle folds in half two ways — 2 lines of symmetry.",
+            },
           },
           {
             heading: "Mirror images",
@@ -291,6 +492,31 @@ export const lesson31: Lesson = {
           problem: "How many lines of symmetry does a rectangle have?",
           solution:
             "2 — one horizontal through the middle, one vertical. (Not diagonal, unless it's a square.)",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-3, 3] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 2],
+                  [7, 2],
+                  [7, -2],
+                  [1, -2],
+                ],
+                fill: "none",
+              },
+              { t: "segment", from: [4, -2.6], to: [4, 2.6], dashed: true },
+              { t: "segment", from: [0.4, 0], to: [7.6, 0], dashed: true },
+              { t: "label", at: [4, 2.6], text: "vertical", anchor: "middle" },
+              {
+                t: "label",
+                at: [8.2, 0],
+                text: "horizontal",
+                anchor: "middle",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -487,6 +713,132 @@ export const lesson31: Lesson = {
             ],
             finalAnswer: "red-blue; 7th is red triangle; blue, blue, red",
             commonErrors: ["For part (c), not restarting the chunk correctly."],
+          },
+        },
+        {
+          id: "edpm2-u3-sp-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The pattern strip shows shapes in order. What shape comes next?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 14], y: [-1, 5] },
+            elements: [
+              { t: "circle", center: [1, 2], r: 1, fill: "url(#g-blue)" },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 1],
+                  [5.5, 1],
+                  [4.5, 3.6],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "circle", center: [7, 2], r: 1, fill: "url(#g-blue)" },
+              {
+                t: "polygon",
+                points: [
+                  [9.5, 1],
+                  [11.5, 1],
+                  [10.5, 3.6],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "circle", center: [13, 2], r: 1, fill: "url(#g-blue)" },
+              { t: "label", at: [13, 4.3], text: "?", anchor: "middle" },
+            ],
+            caption:
+              "The pattern repeats: circle, triangle, circle, triangle...",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Circle" },
+              { id: "b", text: "Square" },
+              { id: "c", text: "Triangle" },
+              { id: "d", text: "Rectangle" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Repeating pattern",
+                statement:
+                  "The chunk is circle-triangle; after a circle comes a triangle.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Pattern: circle, triangle, circle, triangle, circle, ?. Next is triangle.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Triangle",
+            commonErrors: [
+              "Repeating the last shape instead of the whole chunk.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u3-sp-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The dashed lines show possible fold lines on the shape. How many are true lines of symmetry?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-3, 3] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 2],
+                  [7, 2],
+                  [7, -2],
+                  [1, -2],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [4, -2.6], to: [4, 2.6], dashed: true },
+              { t: "segment", from: [0.4, 0], to: [7.6, 0], dashed: true },
+              { t: "segment", from: [1.4, 2.4], to: [6.6, -2.4], dashed: true },
+              { t: "segment", from: [6.6, 2.4], to: [1.4, -2.4], dashed: true },
+            ],
+            caption:
+              "Four dashed lines are drawn — only some are lines of symmetry.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Lines of symmetry", answer: 2, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Line of symmetry",
+                statement: "Both halves must match exactly when folded.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The vertical and horizontal lines work; the diagonals do not (rectangle is not a square).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 2 lines of symmetry.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "2",
+            commonErrors: [
+              "Counting all 4 dashed lines — diagonals don't fold a rectangle onto itself.",
+            ],
           },
         },
       ],

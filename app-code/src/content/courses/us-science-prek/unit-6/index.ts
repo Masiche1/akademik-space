@@ -8,6 +8,7 @@ export const unit6: Unit = {
   id: "spk-u6",
   code: "6",
   title: "Forces and Motion",
-  description: "Explore push, pull, gravity and simple machines that help us move things.",
+  description:
+    "Explore push, pull, gravity and simple machines that help us move things.",
   lessons: [lesson61, lesson62, lesson63, lesson64],
 };

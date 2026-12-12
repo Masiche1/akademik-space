@@ -11,12 +11,33 @@ export const lesson13: Lesson = {
     "PYP transdisciplinary theme: How We Express Ourselves",
   ],
   vocabulary: [
-    { term: "Sense", definition: "A way we take in information from the world: sight, hearing, smell, taste, touch." },
-    { term: "Organ", definition: "A body part that does a special job, like the heart or lungs." },
-    { term: "Skeleton", definition: "The frame of bones inside the body that gives shape and protects organs." },
-    { term: "Muscle", definition: "Body tissue that contracts to make us move." },
-    { term: "Heart", definition: "The organ that pumps blood around the body." },
-    { term: "Lungs", definition: "The organs that take in oxygen when we breathe." },
+    {
+      term: "Sense",
+      definition:
+        "A way we take in information from the world: sight, hearing, smell, taste, touch.",
+    },
+    {
+      term: "Organ",
+      definition:
+        "A body part that does a special job, like the heart or lungs.",
+    },
+    {
+      term: "Skeleton",
+      definition:
+        "The frame of bones inside the body that gives shape and protects organs.",
+    },
+    {
+      term: "Muscle",
+      definition: "Body tissue that contracts to make us move.",
+    },
+    {
+      term: "Heart",
+      definition: "The organ that pumps blood around the body.",
+    },
+    {
+      term: "Lungs",
+      definition: "The organs that take in oxygen when we breathe.",
+    },
   ],
   concepts: [
     {
@@ -35,12 +56,22 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Five senses", statement: "Sight (eyes), Hearing (ears), Smell (nose), Taste (tongue), Touch (skin)" },
-          { name: "Key organs", statement: "Heart pumps blood; lungs breathe; brain controls; stomach digests" },
+          {
+            name: "Five senses",
+            statement:
+              "Sight (eyes), Hearing (ears), Smell (nose), Taste (tongue), Touch (skin)",
+          },
+          {
+            name: "Key organs",
+            statement:
+              "Heart pumps blood; lungs breathe; brain controls; stomach digests",
+          },
         ],
         workedExample: {
-          problem: "You smell freshly baked bread. Which sense is working and which body part detects it?",
-          solution: "Smell — detected by the nose. The nose sends signals to the brain telling us it is bread.",
+          problem:
+            "You smell freshly baked bread. Which sense is working and which body part detects it?",
+          solution:
+            "Smell — detected by the nose. The nose sends signals to the brain telling us it is bread.",
         },
       },
       questions: [
@@ -61,7 +92,11 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Senses and organs", statement: "Each sense has a specific organ: hearing = ears." },
+              {
+                kind: "definition",
+                name: "Senses and organs",
+                statement: "Each sense has a specific organ: hearing = ears.",
+              },
             ],
             steps: [
               { reasoning: "Hearing uses the ears.", marks: 1, markCode: "B" },
@@ -78,14 +113,27 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Heart function", statement: "The heart pumps blood around the body, carrying oxygen and nutrients." },
+              {
+                kind: "definition",
+                name: "Heart function",
+                statement:
+                  "The heart pumps blood around the body, carrying oxygen and nutrients.",
+              },
             ],
             steps: [
               { reasoning: "The heart pumps blood.", marks: 1, markCode: "M" },
-              { reasoning: "This carries oxygen and nutrients to all body parts.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "This carries oxygen and nutrients to all body parts.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "It pumps blood around the body to deliver oxygen and nutrients.",
-            commonErrors: ["Saying 'it makes blood' — it pumps blood, does not create it."],
+            finalAnswer:
+              "It pumps blood around the body to deliver oxygen and nutrients.",
+            commonErrors: [
+              "Saying 'it makes blood' — it pumps blood, does not create it.",
+            ],
           },
         },
         {
@@ -96,15 +144,37 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Touch sense", statement: "Skin detects temperature and pressure; signals go to the brain which identifies location." },
+              {
+                kind: "principle",
+                name: "Touch sense",
+                statement:
+                  "Skin detects temperature and pressure; signals go to the brain which identifies location.",
+              },
             ],
             steps: [
-              { reasoning: "The sense is touch — skin detects cold and heat.", marks: 1, markCode: "M" },
-              { reasoning: "Different skin areas send different signals to the brain.", marks: 1, markCode: "M" },
-              { reasoning: "The brain knows which hand because each area sends its own message.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The sense is touch — skin detects cold and heat.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Different skin areas send different signals to the brain.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The brain knows which hand because each area sends its own message.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Touch; the brain knows which hand because different skin areas send separate signals.",
-            commonErrors: ["Saying 'the hand knows' — the brain interprets the signals from each area."],
+            finalAnswer:
+              "Touch; the brain knows which hand because different skin areas send separate signals.",
+            commonErrors: [
+              "Saying 'the hand knows' — the brain interprets the signals from each area.",
+            ],
           },
         },
         {
@@ -117,24 +187,70 @@ export const lesson13: Lesson = {
             { label: "b", prompt: "Lungs — what do they do?", marks: 1 },
             { label: "c", prompt: "Brain — what does it do?", marks: 1 },
             { label: "d", prompt: "Skeleton — what does it do?", marks: 2 },
-            { label: "e", prompt: "Tongue — what sense does it serve?", marks: 2 },
+            {
+              label: "e",
+              prompt: "Tongue — what sense does it serve?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Body parts and functions", statement: "Each organ has a specific job essential for life." },
+              {
+                kind: "definition",
+                name: "Body parts and functions",
+                statement: "Each organ has a specific job essential for life.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Pumps blood around the body.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Takes in oxygen when we breathe.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Controls thoughts, movements and body functions.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Gives the body shape and protects organs.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Made of bones; enables movement with muscles.", marks: 1, markCode: "A" },
-              { part: "e", reasoning: "Taste — detects sweet, salty, sour, bitter.", marks: 1, markCode: "M" },
-              { part: "e", reasoning: "It is the organ for the sense of taste.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Pumps blood around the body.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Takes in oxygen when we breathe.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Controls thoughts, movements and body functions.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Gives the body shape and protects organs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Made of bones; enables movement with muscles.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "e",
+                reasoning: "Taste — detects sweet, salty, sour, bitter.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "e",
+                reasoning: "It is the organ for the sense of taste.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) pumps blood (b) breathing/oxygen (c) controls body (d) shape+protection+movement (e) taste",
-            commonErrors: ["In (d), saying skeleton 'makes blood' — bones make blood cells but mainly give shape/protection."],
+            finalAnswer:
+              "(a) pumps blood (b) breathing/oxygen (c) controls body (d) shape+protection+movement (e) taste",
+            commonErrors: [
+              "In (d), saying skeleton 'makes blood' — bones make blood cells but mainly give shape/protection.",
+            ],
           },
         },
         {
@@ -154,10 +270,19 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Senses and organs", statement: "Taste is detected by the tongue." },
+              {
+                kind: "definition",
+                name: "Senses and organs",
+                statement: "Taste is detected by the tongue.",
+              },
             ],
             steps: [
-              { reasoning: "The tongue detects sweet, salty, sour and bitter tastes.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "The tongue detects sweet, salty, sour and bitter tastes.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Tongue",
             commonErrors: ["Choosing skin — skin is for touch, not taste."],
@@ -174,14 +299,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Five senses", statement: "Humans have five senses: sight, hearing, smell, taste and touch." },
+              {
+                kind: "definition",
+                name: "Five senses",
+                statement:
+                  "Humans have five senses: sight, hearing, smell, taste and touch.",
+              },
             ],
             steps: [
-              { reasoning: "The five senses are sight, hearing, smell, taste and touch.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "The five senses are sight, hearing, smell, taste and touch.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are five senses.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "5",
-            commonErrors: ["Counting balance as a sixth sense — the lesson focuses on the five main senses."],
+            commonErrors: [
+              "Counting balance as a sixth sense — the lesson focuses on the five main senses.",
+            ],
           },
         },
         {
@@ -192,14 +329,31 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Lung function", statement: "The lungs take in oxygen from the air when we breathe." },
+              {
+                kind: "definition",
+                name: "Lung function",
+                statement:
+                  "The lungs take in oxygen from the air when we breathe.",
+              },
             ],
             steps: [
-              { reasoning: "We breathe air into the lungs.", marks: 1, markCode: "M" },
-              { reasoning: "The lungs take in oxygen that the body needs for energy.", marks: 1, markCode: "A" },
+              {
+                reasoning: "We breathe air into the lungs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The lungs take in oxygen that the body needs for energy.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The lungs take in oxygen from the air to supply the body.",
-            commonErrors: ["Saying lungs make food — they supply oxygen for breathing."],
+            finalAnswer:
+              "The lungs take in oxygen from the air to supply the body.",
+            commonErrors: [
+              "Saying lungs make food — they supply oxygen for breathing.",
+            ],
           },
         },
         {
@@ -219,13 +373,24 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Brain function", statement: "The brain controls thoughts, movements and body functions." },
+              {
+                kind: "definition",
+                name: "Brain function",
+                statement:
+                  "The brain controls thoughts, movements and body functions.",
+              },
             ],
             steps: [
-              { reasoning: "The brain is the control organ.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The brain is the control organ.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Brain",
-            commonErrors: ["Choosing heart — the heart pumps blood but does not control thoughts."],
+            commonErrors: [
+              "Choosing heart — the heart pumps blood but does not control thoughts.",
+            ],
           },
         },
         {
@@ -239,15 +404,35 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Organ functions", statement: "Heart pumps blood, lungs take in oxygen and stomach digests food." },
+              {
+                kind: "definition",
+                name: "Organ functions",
+                statement:
+                  "Heart pumps blood, lungs take in oxygen and stomach digests food.",
+              },
             ],
             steps: [
-              { reasoning: "The heart, lungs and stomach each have a described job.", marks: 1, markCode: "M" },
-              { reasoning: "There are three jobs described.", marks: 1, markCode: "M" },
-              { reasoning: "Each organ has a different essential job.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The heart, lungs and stomach each have a described job.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "There are three jobs described.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Each organ has a different essential job.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Counting organs instead of jobs — three jobs are described."],
+            commonErrors: [
+              "Counting organs instead of jobs — three jobs are described.",
+            ],
           },
         },
         {
@@ -258,15 +443,37 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Sight and touch", statement: "Both are senses that send information to the brain but use different organs and detect different things." },
+              {
+                kind: "comparison",
+                name: "Sight and touch",
+                statement:
+                  "Both are senses that send information to the brain but use different organs and detect different things.",
+              },
             ],
             steps: [
-              { reasoning: "Both are senses that help us learn about the world.", marks: 1, markCode: "M" },
-              { reasoning: "Sight uses the eyes to detect light and colour.", marks: 1, markCode: "M" },
-              { reasoning: "Touch uses the skin to feel heat, cold, texture and pressure.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Both are senses that help us learn about the world.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sight uses the eyes to detect light and colour.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Touch uses the skin to feel heat, cold, texture and pressure.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Both are senses; sight uses eyes for light/colour, touch uses skin for temperature/texture.",
-            commonErrors: ["Saying touch only feels pain — touch also senses heat, cold, texture and pressure."],
+            finalAnswer:
+              "Both are senses; sight uses eyes for light/colour, touch uses skin for temperature/texture.",
+            commonErrors: [
+              "Saying touch only feels pain — touch also senses heat, cold, texture and pressure.",
+            ],
           },
         },
         {
@@ -286,10 +493,20 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Skeleton function", statement: "The skeleton gives the body shape and protects organs like the brain and heart." },
+              {
+                kind: "definition",
+                name: "Skeleton function",
+                statement:
+                  "The skeleton gives the body shape and protects organs like the brain and heart.",
+              },
             ],
             steps: [
-              { reasoning: "The skeleton supports the body and protects organs.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "The skeleton supports the body and protects organs.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** To give the body shape and protect organs",
             commonErrors: ["Choosing digestion — that is the stomach's job."],
@@ -306,11 +523,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sense organs", statement: "Eyes, ears, nose, tongue and skin serve the five senses." },
+              {
+                kind: "definition",
+                name: "Sense organs",
+                statement:
+                  "Eyes, ears, nose, tongue and skin serve the five senses.",
+              },
             ],
             steps: [
-              { reasoning: "The listed organs are eyes, ears, nose, tongue and skin.", marks: 1, markCode: "M" },
-              { reasoning: "There are five sense organs.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The listed organs are eyes, ears, nose, tongue and skin.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "There are five sense organs.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "5",
             commonErrors: ["Counting four by forgetting skin for touch."],
@@ -324,15 +555,37 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Movement", statement: "Muscles pull on bones; the skeleton gives the body structure for movement." },
+              {
+                kind: "principle",
+                name: "Movement",
+                statement:
+                  "Muscles pull on bones; the skeleton gives the body structure for movement.",
+              },
             ],
             steps: [
-              { reasoning: "Muscles are attached to bones and contract to pull them.", marks: 1, markCode: "M" },
-              { reasoning: "The skeleton provides the frame and joints that allow movement.", marks: 1, markCode: "M" },
-              { reasoning: "Together they let the body move in different ways.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Muscles are attached to bones and contract to pull them.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The skeleton provides the frame and joints that allow movement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Together they let the body move in different ways.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Muscles pull on bones while the skeleton gives shape and support for movement.",
-            commonErrors: ["Saying muscles move by themselves — they need bones to pull against."],
+            finalAnswer:
+              "Muscles pull on bones while the skeleton gives shape and support for movement.",
+            commonErrors: [
+              "Saying muscles move by themselves — they need bones to pull against.",
+            ],
           },
         },
         {
@@ -352,14 +605,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sight", statement: "Sight uses the eyes to detect light and colour." },
+              {
+                kind: "definition",
+                name: "Sight",
+                statement: "Sight uses the eyes to detect light and colour.",
+              },
             ],
             steps: [
-              { reasoning: "Seeing colour uses the eyes and light.", marks: 1, markCode: "M" },
-              { reasoning: "The other options use hearing, smell or touch.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Seeing colour uses the eyes and light.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The other options use hearing, smell or touch.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Seeing the colour of a leaf",
-            commonErrors: ["Choosing hearing or smell — those use different senses."],
+            commonErrors: [
+              "Choosing hearing or smell — those use different senses.",
+            ],
           },
         },
         {
@@ -373,15 +640,36 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sense-organ pairs", statement: "Eyes, ears and nose match sight, hearing and smell; feet do not detect taste." },
+              {
+                kind: "definition",
+                name: "Sense-organ pairs",
+                statement:
+                  "Eyes, ears and nose match sight, hearing and smell; feet do not detect taste.",
+              },
             ],
             steps: [
-              { reasoning: "Eyes-sight, ears-hearing and nose-smell are correct pairs.", marks: 1, markCode: "M" },
-              { reasoning: "Feet-taste is incorrect because the tongue detects taste.", marks: 1, markCode: "M" },
-              { reasoning: "Three pairs are correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Eyes-sight, ears-hearing and nose-smell are correct pairs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Feet-taste is incorrect because the tongue detects taste.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Three pairs are correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Counting feet-taste — taste is detected by the tongue."],
+            commonErrors: [
+              "Counting feet-taste — taste is detected by the tongue.",
+            ],
           },
         },
         {
@@ -392,7 +680,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The body gets less oxygen and cannot work properly" },
+              {
+                id: "a",
+                text: "The body gets less oxygen and cannot work properly",
+              },
               { id: "b", text: "The skeleton stops growing" },
               { id: "c", text: "The body makes more food" },
               { id: "d", text: "Nothing changes" },
@@ -401,14 +692,31 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Oxygen need", statement: "The body needs oxygen from the lungs to work properly." },
+              {
+                kind: "principle",
+                name: "Oxygen need",
+                statement:
+                  "The body needs oxygen from the lungs to work properly.",
+              },
             ],
             steps: [
-              { reasoning: "Without enough oxygen the body cannot get the energy it needs.", marks: 1, markCode: "M" },
-              { reasoning: "This can make a person feel weak or unwell.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Without enough oxygen the body cannot get the energy it needs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "This can make a person feel weak or unwell.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The body gets less oxygen and cannot work properly",
-            commonErrors: ["Choosing nothing changes — oxygen is essential for the body."],
+            finalAnswer:
+              "**(a)** The body gets less oxygen and cannot work properly",
+            commonErrors: [
+              "Choosing nothing changes — oxygen is essential for the body.",
+            ],
           },
         },
       ],
@@ -416,7 +724,8 @@ export const lesson13: Lesson = {
     {
       id: "pypsc-u1l3-c2-healthy-body",
       title: "Keeping the body healthy",
-      skill: "Explain how diet, exercise, sleep and hygiene keep the body healthy.",
+      skill:
+        "Explain how diet, exercise, sleep and hygiene keep the body healthy.",
       lesson: {
         sections: [
           {
@@ -429,12 +738,20 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Healthy habits", statement: "Balanced diet + water + exercise + sleep + hygiene" },
-          { name: "Why hygiene", statement: "Germs cause illness; washing hands and teeth removes them" },
+          {
+            name: "Healthy habits",
+            statement: "Balanced diet + water + exercise + sleep + hygiene",
+          },
+          {
+            name: "Why hygiene",
+            statement:
+              "Germs cause illness; washing hands and teeth removes them",
+          },
         ],
         workedExample: {
           problem: "Why should you wash your hands before eating?",
-          solution: "Hands touch many surfaces covered in germs. Washing removes germs that could enter the body through food and cause illness.",
+          solution:
+            "Hands touch many surfaces covered in germs. Washing removes germs that could enter the body through food and cause illness.",
         },
       },
       questions: [
@@ -455,13 +772,23 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Hygiene", statement: "Washing hands removes germs that cause illness." },
+              {
+                kind: "principle",
+                name: "Hygiene",
+                statement: "Washing hands removes germs that cause illness.",
+              },
             ],
             steps: [
-              { reasoning: "Hand washing is a healthy hygiene habit.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Hand washing is a healthy hygiene habit.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Washing hands before eating",
-            commonErrors: ["Choosing 'eating only sweets' — that harms health."],
+            commonErrors: [
+              "Choosing 'eating only sweets' — that harms health.",
+            ],
           },
         },
         {
@@ -472,14 +799,32 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Exercise benefits", statement: "Exercise strengthens muscles/bones, keeps heart healthy, and helps sleep." },
+              {
+                kind: "principle",
+                name: "Exercise benefits",
+                statement:
+                  "Exercise strengthens muscles/bones, keeps heart healthy, and helps sleep.",
+              },
             ],
             steps: [
-              { reasoning: "Reason 1: strengthens muscles and bones / keeps heart healthy.", marks: 1, markCode: "M" },
-              { reasoning: "Reason 2: gives energy, helps sleep, or prevents illness.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reason 1: strengthens muscles and bones / keeps heart healthy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Reason 2: gives energy, helps sleep, or prevents illness.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Any two of: strengthens muscles/bones, healthy heart, energy, better sleep, illness prevention.",
-            commonErrors: ["Saying 'exercise makes you taller' — it strengthens but does not grow bones longer after childhood."],
+            finalAnswer:
+              "Any two of: strengthens muscles/bones, healthy heart, energy, better sleep, illness prevention.",
+            commonErrors: [
+              "Saying 'exercise makes you taller' — it strengthens but does not grow bones longer after childhood.",
+            ],
           },
         },
         {
@@ -490,15 +835,37 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Nutrition", statement: "Vegetables provide vitamins and fibre needed for health; junk food lacks them." },
+              {
+                kind: "principle",
+                name: "Nutrition",
+                statement:
+                  "Vegetables provide vitamins and fibre needed for health; junk food lacks them.",
+              },
             ],
             steps: [
-              { reasoning: "Effect 1: missing vitamins and nutrients needed for growth and immune function.", marks: 1, markCode: "M" },
-              { reasoning: "Effect 2: too much fat/salt/sugar harms teeth, energy levels and can cause illness.", marks: 1, markCode: "M" },
-              { reasoning: "The body cannot stay healthy on this diet alone.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Effect 1: missing vitamins and nutrients needed for growth and immune function.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Effect 2: too much fat/salt/sugar harms teeth, energy levels and can cause illness.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The body cannot stay healthy on this diet alone.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Missing nutrients for growth/health and too much junk food harms teeth/energy — unhealthy diet.",
-            commonErrors: ["Focusing only on weight — the main issue is missing nutrients."],
+            finalAnswer:
+              "Missing nutrients for growth/health and too much junk food harms teeth/energy — unhealthy diet.",
+            commonErrors: [
+              "Focusing only on weight — the main issue is missing nutrients.",
+            ],
           },
         },
         {
@@ -507,27 +874,92 @@ export const lesson13: Lesson = {
           totalMarks: 7,
           stem: "Your class is making a 'Healthy Body' poster.",
           parts: [
-            { label: "a", prompt: "List three healthy habits for the poster.", marks: 2 },
-            { label: "b", prompt: "Explain why each habit helps the body.", marks: 2 },
-            { label: "c", prompt: "Name one illness germs can cause and one way to prevent it.", marks: 2 },
-            { label: "d", prompt: "Why is it important that children learn healthy habits early?", marks: 1 },
+            {
+              label: "a",
+              prompt: "List three healthy habits for the poster.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain why each habit helps the body.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Name one illness germs can cause and one way to prevent it.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Why is it important that children learn healthy habits early?",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Health education", statement: "Healthy habits learned young become lifelong habits." },
+              {
+                kind: "principle",
+                name: "Health education",
+                statement:
+                  "Healthy habits learned young become lifelong habits.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Three habits, e.g. wash hands, eat vegetables, exercise.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "All three are genuinely healthy.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Explanations linking habit to benefit — hand washing stops germs, vegetables give nutrients, exercise strengthens body.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Each habit has a correct reason.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "An illness (cold, flu, stomach bug) and prevention (hand washing, covering coughs, vaccines).", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Both illness and prevention correctly linked.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Early habits form lifelong health — children who learn healthy habits stay healthier.", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning:
+                  "Three habits, e.g. wash hands, eat vegetables, exercise.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning: "All three are genuinely healthy.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Explanations linking habit to benefit — hand washing stops germs, vegetables give nutrients, exercise strengthens body.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Each habit has a correct reason.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "An illness (cold, flu, stomach bug) and prevention (hand washing, covering coughs, vaccines).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Both illness and prevention correctly linked.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Early habits form lifelong health — children who learn healthy habits stay healthier.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) 3 habits (b) correct reasons (c) illness+prevention (d) lifelong habits",
-            commonErrors: ["In (b), listing habits without explaining why they help."],
+            finalAnswer:
+              "(a) 3 habits (b) correct reasons (c) illness+prevention (d) lifelong habits",
+            commonErrors: [
+              "In (b), listing habits without explaining why they help.",
+            ],
           },
         },
         {
@@ -547,10 +979,19 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Dental hygiene", statement: "Brushing teeth removes germs and food that can harm teeth." },
+              {
+                kind: "principle",
+                name: "Dental hygiene",
+                statement:
+                  "Brushing teeth removes germs and food that can harm teeth.",
+              },
             ],
             steps: [
-              { reasoning: "Brushing teeth is a healthy hygiene habit.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Brushing teeth is a healthy hygiene habit.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Brushing teeth regularly",
             commonErrors: ["Choosing sweets — sugar harms teeth."],
@@ -567,10 +1008,20 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Balanced diet", statement: "A balanced diet includes fruit, vegetables, protein, grains and dairy." },
+              {
+                kind: "definition",
+                name: "Balanced diet",
+                statement:
+                  "A balanced diet includes fruit, vegetables, protein, grains and dairy.",
+              },
             ],
             steps: [
-              { reasoning: "The food types are fruit, vegetables, protein, grains and dairy.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "The food types are fruit, vegetables, protein, grains and dairy.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are five types.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "5",
@@ -585,14 +1036,30 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Sleep function", statement: "Sleep lets the body rest, grow and repair." },
+              {
+                kind: "principle",
+                name: "Sleep function",
+                statement: "Sleep lets the body rest, grow and repair.",
+              },
             ],
             steps: [
-              { reasoning: "Sleep gives the body time to rest and repair.", marks: 1, markCode: "M" },
-              { reasoning: "It also supports growth and helps the child stay healthy and learn well.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Sleep gives the body time to rest and repair.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It also supports growth and helps the child stay healthy and learn well.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Sleep lets the body rest, grow and repair, supporting health and learning.",
-            commonErrors: ["Saying sleep is wasted time — it is essential for growth and repair."],
+            finalAnswer:
+              "Sleep lets the body rest, grow and repair, supporting health and learning.",
+            commonErrors: [
+              "Saying sleep is wasted time — it is essential for growth and repair.",
+            ],
           },
         },
         {
@@ -612,13 +1079,24 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Germs", statement: "Germs cause illness; hygiene removes or stops them spreading." },
+              {
+                kind: "definition",
+                name: "Germs",
+                statement:
+                  "Germs cause illness; hygiene removes or stops them spreading.",
+              },
             ],
             steps: [
-              { reasoning: "Germs are the cause of many illnesses.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Germs are the cause of many illnesses.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Germs",
-            commonErrors: ["Choosing water — clean water helps health, but germs cause illness."],
+            commonErrors: [
+              "Choosing water — clean water helps health, but germs cause illness.",
+            ],
           },
         },
         {
@@ -632,15 +1110,36 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Healthy habits", statement: "Washing hands, exercising and balanced diet are healthy; skipping sleep is not." },
+              {
+                kind: "definition",
+                name: "Healthy habits",
+                statement:
+                  "Washing hands, exercising and balanced diet are healthy; skipping sleep is not.",
+              },
             ],
             steps: [
-              { reasoning: "Washing hands, exercising and balanced diet are healthy habits.", marks: 1, markCode: "M" },
-              { reasoning: "Skipping sleep is unhealthy because the body needs rest.", marks: 1, markCode: "M" },
-              { reasoning: "Three healthy habits are listed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Washing hands, exercising and balanced diet are healthy habits.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Skipping sleep is unhealthy because the body needs rest.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Three healthy habits are listed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Counting skipping sleep as healthy — sleep is a need."],
+            commonErrors: [
+              "Counting skipping sleep as healthy — sleep is a need.",
+            ],
           },
         },
         {
@@ -651,15 +1150,38 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Germ spread", statement: "Germs spread through hands, coughs, sneezes and shared objects." },
+              {
+                kind: "principle",
+                name: "Germ spread",
+                statement:
+                  "Germs spread through hands, coughs, sneezes and shared objects.",
+              },
             ],
             steps: [
-              { reasoning: "Germs spread when people touch shared surfaces or each other.", marks: 1, markCode: "M" },
-              { reasoning: "Covering coughs and sneezes stops germs becoming airborne.", marks: 1, markCode: "M" },
-              { reasoning: "Washing hands removes germs before they enter the body.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Germs spread when people touch shared surfaces or each other.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Covering coughs and sneezes stops germs becoming airborne.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Washing hands removes germs before they enter the body.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Germs spread by touch and coughs; covering coughs and washing hands stops them.",
-            commonErrors: ["Saying germs only spread by magic — they spread through contact and droplets."],
+            finalAnswer:
+              "Germs spread by touch and coughs; covering coughs and washing hands stops them.",
+            commonErrors: [
+              "Saying germs only spread by magic — they spread through contact and droplets.",
+            ],
           },
         },
         {
@@ -679,13 +1201,24 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Exercise benefit", statement: "Exercise strengthens muscles and bones and supports a healthy heart." },
+              {
+                kind: "principle",
+                name: "Exercise benefit",
+                statement:
+                  "Exercise strengthens muscles and bones and supports a healthy heart.",
+              },
             ],
             steps: [
-              { reasoning: "Exercise builds strength and supports health.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Exercise builds strength and supports health.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** It makes muscles and bones stronger",
-            commonErrors: ["Choosing options that remove needs — exercise adds health but does not replace food or sleep."],
+            commonErrors: [
+              "Choosing options that remove needs — exercise adds health but does not replace food or sleep.",
+            ],
           },
         },
         {
@@ -699,14 +1232,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hygiene habits", statement: "Washing hands, brushing teeth, bathing and covering coughs are hygiene habits." },
+              {
+                kind: "definition",
+                name: "Hygiene habits",
+                statement:
+                  "Washing hands, brushing teeth, bathing and covering coughs are hygiene habits.",
+              },
             ],
             steps: [
-              { reasoning: "All four listed actions are hygiene habits.", marks: 1, markCode: "M" },
+              {
+                reasoning: "All four listed actions are hygiene habits.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are four habits.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4",
-            commonErrors: ["Counting three by forgetting covering coughs is hygiene."],
+            commonErrors: [
+              "Counting three by forgetting covering coughs is hygiene.",
+            ],
           },
         },
         {
@@ -717,15 +1261,37 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "method", name: "Anti-germ routine", statement: "Good routines remove germs and stop them spreading." },
+              {
+                kind: "method",
+                name: "Anti-germ routine",
+                statement:
+                  "Good routines remove germs and stop them spreading.",
+              },
             ],
             steps: [
-              { reasoning: "Wash hands before eating and after using shared objects.", marks: 1, markCode: "M" },
-              { reasoning: "Cover coughs and sneezes and avoid touching face with dirty hands.", marks: 1, markCode: "M" },
-              { reasoning: "Brush teeth and keep personal items clean.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Wash hands before eating and after using shared objects.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cover coughs and sneezes and avoid touching face with dirty hands.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Brush teeth and keep personal items clean.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Any routine with hand washing, covering coughs and clean habits.",
-            commonErrors: ["Listing only one action — a routine should include several hygiene steps."],
+            finalAnswer:
+              "Any routine with hand washing, covering coughs and clean habits.",
+            commonErrors: [
+              "Listing only one action — a routine should include several hygiene steps.",
+            ],
           },
         },
         {
@@ -736,7 +1302,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A child who eats vegetables has more energy than one who eats only sweets" },
+              {
+                id: "a",
+                text: "A child who eats vegetables has more energy than one who eats only sweets",
+              },
               { id: "b", text: "A child who sleeps has dreams" },
               { id: "c", text: "A child with sweets likes the taste" },
               { id: "d", text: "A child wearing red feels happy" },
@@ -745,14 +1314,32 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Diet and health", statement: "Balanced food gives nutrients and energy; poor diet can reduce health." },
+              {
+                kind: "principle",
+                name: "Diet and health",
+                statement:
+                  "Balanced food gives nutrients and energy; poor diet can reduce health.",
+              },
             ],
             steps: [
-              { reasoning: "Comparing energy after different diets shows diet affects health.", marks: 1, markCode: "M" },
-              { reasoning: "Liking taste or colour is not evidence about health.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Comparing energy after different diets shows diet affects health.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Liking taste or colour is not evidence about health.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** A child who eats vegetables has more energy than one who eats only sweets",
-            commonErrors: ["Choosing preference — health evidence comes from how the body functions."],
+            finalAnswer:
+              "**(a)** A child who eats vegetables has more energy than one who eats only sweets",
+            commonErrors: [
+              "Choosing preference — health evidence comes from how the body functions.",
+            ],
           },
         },
         {
@@ -766,15 +1353,35 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Healthy habits", statement: "Exercising and sleeping early are healthy; only sweets and all-day TV are not." },
+              {
+                kind: "definition",
+                name: "Healthy habits",
+                statement:
+                  "Exercising and sleeping early are healthy; only sweets and all-day TV are not.",
+              },
             ],
             steps: [
-              { reasoning: "Eating only sweets and watching TV all day are not healthy habits.", marks: 1, markCode: "M" },
-              { reasoning: "Exercising and sleeping early are healthy habits.", marks: 1, markCode: "M" },
-              { reasoning: "Two items are not healthy habits.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Eating only sweets and watching TV all day are not healthy habits.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Exercising and sleeping early are healthy habits.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Two items are not healthy habits.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Counting exercising as unhealthy — exercise is healthy."],
+            commonErrors: [
+              "Counting exercising as unhealthy — exercise is healthy.",
+            ],
           },
         },
         {
@@ -788,20 +1395,40 @@ export const lesson13: Lesson = {
               { id: "a", text: "Healthy habits stop working after age five" },
               { id: "b", text: "It makes school shorter" },
               { id: "c", text: "Children do not need habits later" },
-              { id: "d", text: "Early habits can become lifelong habits that keep them healthy" },
+              {
+                id: "d",
+                text: "Early habits can become lifelong habits that keep them healthy",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Early habits", statement: "Healthy habits learned young can become lifelong habits." },
+              {
+                kind: "principle",
+                name: "Early habits",
+                statement:
+                  "Healthy habits learned young can become lifelong habits.",
+              },
             ],
             steps: [
-              { reasoning: "Early learning supports lifelong health.", marks: 1, markCode: "M" },
-              { reasoning: "Habits do not expire; they continue to help if kept.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Early learning supports lifelong health.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Habits do not expire; they continue to help if kept.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Early habits can become lifelong habits that keep them healthy",
-            commonErrors: ["Choosing options that say habits stop mattering — healthy habits remain useful."],
+            finalAnswer:
+              "**(d)** Early habits can become lifelong habits that keep them healthy",
+            commonErrors: [
+              "Choosing options that say habits stop mattering — healthy habits remain useful.",
+            ],
           },
         },
       ],

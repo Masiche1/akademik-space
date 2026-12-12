@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, diffusionFigure, eclipseFigure, eyeFigure } from "../figures.ts";
 
 export const lesson63: Lesson = {
   id: "s8-u6-lesson-6-3",
@@ -52,10 +53,12 @@ export const lesson63: Lesson = {
           {
             heading: "Light and materials",
             body: "Light travels in straight lines (rays) at $3 \\times 10^8$ m/s in vacuum. Materials interact with light differently:\n\n- **Transparent** (glass, water): light passes through clearly.\n- **Translucent** (frosted glass, wax paper): light passes but scatters.\n- **Opaque** (wood, metal, walls): blocks light completely.",
+            figure: acctTable(["Key point"], [["Transparent (glass, water): light passes through clearly."],["Translucent (frosted glass, wax paper): light passes but scatters."],["Opaque (wood, metal, walls): blocks light completely."]], { caption: "Light and materials" }),
           },
           {
             heading: "Shadows and umbra",
             body: "When light hits an opaque object, it casts a shadow. The **umbra** is the darkest part (no light); the **penumbra** is the lighter edge (partial light). Shadow size depends on light source size and distance.",
+            figure: eclipseFigure({ type: "solar", caption: "Shadows and umbra" }),
           },
         ],
         keyFormulas: [
@@ -77,6 +80,7 @@ export const lesson63: Lesson = {
             "Why does a shadow get smaller as you move closer to a light source?",
           solution:
             "Closer to the light, the object blocks a larger angle of light, creating a smaller, darker shadow.",
+          figure: acctTable(["Key point"], [["Closer to the light, the object blocks a larger angle of light, creating a smal…"]], { caption: "Why does a shadow get smaller as you move closer to a light source?" }),
         },
       },
       questions: [
@@ -264,10 +268,12 @@ export const lesson63: Lesson = {
           {
             heading: "Law of reflection",
             body: "**Law of reflection**: angle of incidence = angle of reflection (measured from normal).\n\n- **Specular reflection**: smooth surface → clear image (mirror).\n- **Diffuse reflection**: rough surface → scattered light (most surfaces).",
+            figure: diffusionFigure({ caption: "Law of reflection" }),
           },
           {
             heading: "Refraction",
             body: "**Refraction** is bending of light when it passes between media of different densities. Light slows down in denser media and bends toward the normal; speeds up in less dense media and bends away.\n\nApplications: lenses (glasses, cameras), prisms (separating colors), mirages.",
+            figure: acctTable(["Key point"], [["Refraction is bending of light when it passes between media of different densit…"],["Light slows down in denser media and bends toward the normal; speeds up in less…"],["Applications: lenses (glasses, cameras), prisms (separating colors), mirages."]], { caption: "Refraction" }),
           },
         ],
         keyFormulas: [
@@ -289,6 +295,7 @@ export const lesson63: Lesson = {
           problem: "Why does a straw look bent in a glass of water?",
           solution:
             "Light from straw refracts as it passes from water to air, bending away from normal — making straw appear bent.",
+          figure: acctTable(["Key point"], [["Light from straw refracts as it passes from water to air, bending away from nor…"]], { caption: "Why does a straw look bent in a glass of water?" }),
         },
       },
       questions: [
@@ -486,10 +493,12 @@ export const lesson63: Lesson = {
           {
             heading: "Convex (converging) lenses",
             body: "**Convex lenses** are thicker in the middle and converge light rays.\n\n- Object far away → small, inverted, real image at focal point.\n- Object inside focal length → magnified, upright, virtual image (magnifying glass).\n\nApplications: cameras, telescopes, eyeglasses for farsightedness, magnifying glasses.",
+            figure: eyeFigure({ caption: "Convex (converging) lenses" }),
           },
           {
             heading: "Concave (diverging) lenses",
             body: "**Concave lenses** are thinner in the middle and diverge light rays.\n\n- Always form virtual, upright, diminished images.\n\nApplications: eyeglasses for nearsightedness, peepholes, laser beam expanders.",
+            figure: eyeFigure({ caption: "Concave (diverging) lenses" }),
           },
         ],
         keyFormulas: [
@@ -511,6 +520,7 @@ export const lesson63: Lesson = {
           problem: "Why do nearsighted people need concave lenses?",
           solution:
             "Concave lenses diverge light before it reaches the eye, helping focus images on the retina.",
+          figure: eyeFigure({ caption: "Why do nearsighted people need concave lenses?" }),
         },
       },
       questions: [
@@ -689,6 +699,43 @@ export const lesson63: Lesson = {
             finalAnswer:
               "(a) Converge vs diverge (b) Real+virtual vs virtual (c) Cameras vs nearsighted (d) Convex.",
             commonErrors: ["Reversing lens types."],
+          },
+        },
+        {
+          id: "s8-u6-lenses-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Light and Optics — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

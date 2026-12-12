@@ -344,6 +344,57 @@ export const exam31: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u3-x1-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The clock shows a time. What time is it?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4.4, 4.4], y: [-5.2, 4.4] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 3.1 },
+              { t: "label", at: [0, 3.75], text: "12", anchor: "middle" },
+              { t: "label", at: [3.75, 0], text: "3", anchor: "middle" },
+              { t: "label", at: [0, -3.75], text: "6", anchor: "middle" },
+              { t: "label", at: [-3.75, 0], text: "9", anchor: "middle" },
+              { t: "segment", from: [0, 0], to: [1.7, 0] },
+              { t: "segment", from: [0, 0], to: [0, 2.5] },
+              { t: "point", at: [0, 0] },
+            ],
+            caption:
+              "The short hand is the hour hand; the long hand is the minute hand.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "3 o'clock" },
+              { id: "b", text: "12 o'clock" },
+              { id: "c", text: "6 o'clock" },
+              { id: "d", text: "9 o'clock" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "O'clock",
+                statement:
+                  "Minute hand on 12 means o'clock; hour hand on 3 → 3 o'clock.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Minute hand points to 12; hour hand points to 3.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 3 o'clock",
+            commonErrors: ["Reading the minute hand position as the hour."],
+          },
+        },
       ],
     },
   ],

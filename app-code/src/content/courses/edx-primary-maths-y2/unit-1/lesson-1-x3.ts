@@ -344,6 +344,48 @@ export const exam13: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u1-x3-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows two numbers split into tens and ones. What is 34 + 22?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number", "Tens", "Ones"],
+                rows: [
+                  ["34", "30", "4"],
+                  ["22", "20", "2"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 56 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Addition",
+                statement: "Add tens then ones: 30 + 20 = 50, 4 + 2 = 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "50 + 6 = 56.",
+                working: "56",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 56.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "56",
+            commonErrors: ["Adding 34 + 22 as 316 — mixing digits."],
+          },
+        },
       ],
     },
   ],

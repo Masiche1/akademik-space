@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  cycleFigure,
+  flowerFigure,
+  solarSystemFigure,
+} from "../figures.ts";
 
 export const lesson15: Lesson = {
   id: "s1-u1-lesson-1-5",
@@ -25,19 +31,27 @@ export const lesson15: Lesson = {
         sections: [
           {
             heading: "All plant knowledge",
+            figure: flowerFigure({caption:"All plant knowledge"}),
             body: "Plants **need** sunlight, water, air and soil. They have **parts** (roots, stems, leaves, flowers) each with a job. They **grow** through stages in a repeating **life cycle**.",
           },
           {
             heading: "Put it together",
+            figure: cycleFigure([{title:"seed",detail:"rests in the soil"},{title:"sprout",detail:"root and shoot appear"},{title:"seedling",detail:"grows leaves"},{title:"adult plant",detail:"makes seeds"}],{caption:"Put it together"}),
             body: "Describe a plant fully: needs, parts, growth, life cycle.",
           },
         ],
         keyFormulas: [
-          { name: "Plants", statement: "Needs + parts + growth + life cycle = plant knowledge." },
+          {
+            name: "Plants",
+            statement: "Needs + parts + growth + life cycle = plant knowledge.",
+          },
         ],
         workedExample: {
-          problem: "Write everything you know about a plant: needs, parts, growth, cycle.",
-          solution: "Needs sun/water/air/soil; parts root/stem/leaf/flower; grows seed->plant->flower->seed.",
+          figure: solarSystemFigure({caption:"Worked example — Plants Review"}),
+          problem:
+            "Write everything you know about a plant: needs, parts, growth, cycle.",
+          solution:
+            "Needs sun/water/air/soil; parts root/stem/leaf/flower; grows seed->plant->flower->seed.",
         },
       },
       questions: [
@@ -47,47 +61,45 @@ export const lesson15: Lesson = {
           totalMarks: 1,
           stem: "Plant knowledge includes...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only names"
-                    },
-                    {
-                              "id": "b",
-                              "text": "needs, parts, growth, life cycle"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only colors"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only size"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only names",
+              },
+              {
+                id: "b",
+                text: "needs, parts, growth, life cycle",
+              },
+              {
+                id: "c",
+                text: "only colors",
+              },
+              {
+                id: "d",
+                text: "only size",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All plant topics."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All plant topics.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**all topics**",
-          "commonErrors": [
-                    "Lists one topic."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All plant topics.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All plant topics.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**all topics**",
+            commonErrors: ["Lists one topic."],
+          },
         },
         {
           id: "s1-u1-plants-review-q2",
@@ -95,46 +107,38 @@ export const lesson15: Lesson = {
           totalMarks: 1,
           stem: "Describe a plant completely: what it needs, its parts, how it grows, and its life cycle.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "Plants",
-                                                  "Needs + parts + growth + cycle."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "Plants",
-                                                  "Needs + parts + growth + cycle."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Covers all four aspects.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Needs sun/water; has roots/leaves; grows seed->plant; cycle repeats.'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [
+                  ["skill", "Plants", "Needs + parts + growth + cycle."],
+                ],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [
+                  ["skill", "Plants", "Needs + parts + growth + cycle."],
+                ],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Covers all four aspects.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Needs sun/water; has roots/leaves; grows seed->plant; cycle repeats.'**",
+            ],
+          },
         },
         {
           id: "s1-u1-plants-review-q3",
@@ -142,287 +146,321 @@ export const lesson15: Lesson = {
           totalMarks: 1,
           stem: "The plant life cycle repeats because...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "plants never grow"
-                    },
-                    {
-                              "id": "b",
-                              "text": "seeds grow into plants that make more seeds"
-                    },
-                    {
-                              "id": "c",
-                              "text": "flowers die"
-                    },
-                    {
-                              "id": "d",
-                              "text": "leaves fall"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "plants never grow",
+              },
+              {
+                id: "b",
+                text: "seeds grow into plants that make more seeds",
+              },
+              {
+                id: "c",
+                text: "flowers die",
+              },
+              {
+                id: "d",
+                text: "leaves fall",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Seeds -> plants -> flowers -> seeds = cycle."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Seeds -> plants -> flowers -> seeds = cycle.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**seeds grow into plants**",
-          "commonErrors": [
-                    "Thinks cycle doesn't repeat."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Seeds -> plants -> flowers -> seeds = cycle.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Seeds -> plants -> flowers -> seeds = cycle.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**seeds grow into plants**",
+            commonErrors: ["Thinks cycle doesn't repeat."],
+          },
         },
         {
           id: "s1-u1-plants-review-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Plant\" mean?",
+          stem: 'What does the word "Plant" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Required for life."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Living thing making food from sun."
-                    },
-                    {
-                              "id": "c",
-                              "text": "For food."
-                    },
-                    {
-                              "id": "d",
-                              "text": "For growth."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Required for life.",
+              },
+              {
+                id: "b",
+                text: "Living thing making food from sun.",
+              },
+              {
+                id: "c",
+                text: "For food.",
+              },
+              {
+                id: "d",
+                text: "For growth.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Plant\" means Living thing making food from sun."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Plant\" means Living thing making food from sun.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Plant** = Living thing making food from sun.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Plant" means Living thing making food from sun.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Plant" means Living thing making food from sun.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Plant** = Living thing making food from sun.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "s1-u1-plants-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Need\" mean?",
+          stem: 'What does the word "Need" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "For food."
-                    },
-                    {
-                              "id": "b",
-                              "text": "For growth."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Takes water."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Required for life."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "For food.",
+              },
+              {
+                id: "b",
+                text: "For growth.",
+              },
+              {
+                id: "c",
+                text: "Takes water.",
+              },
+              {
+                id: "d",
+                text: "Required for life.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Need\" means Required for life."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Need\" means Required for life.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Need** = Required for life.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Need" means Required for life.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Need" means Required for life.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Need** = Required for life.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "s1-u1-plants-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Sunlight\" mean?",
+          stem: 'What does the word "Sunlight" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "For growth."
-                    },
-                    {
-                              "id": "b",
-                              "text": "For food."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Takes water."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Makes food."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "For growth.",
+              },
+              {
+                id: "b",
+                text: "For food.",
+              },
+              {
+                id: "c",
+                text: "Takes water.",
+              },
+              {
+                id: "d",
+                text: "Makes food.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Sunlight\" means For food."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Sunlight\" means For food.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Sunlight** = For food.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Sunlight" means For food.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Sunlight" means For food.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Sunlight** = For food.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "s1-u1-plants-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Water\" mean?",
+          stem: 'What does the word "Water" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Takes water."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Makes food."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Makes seeds."
-                    },
-                    {
-                              "id": "d",
-                              "text": "For growth."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Takes water.",
+              },
+              {
+                id: "b",
+                text: "Makes food.",
+              },
+              {
+                id: "c",
+                text: "Makes seeds.",
+              },
+              {
+                id: "d",
+                text: "For growth.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Water\" means For growth."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Water\" means For growth.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Water** = For growth.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Water" means For growth.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Water" means For growth.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Water** = For growth.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "s1-u1-plants-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Root\" mean?",
+          stem: 'What does the word "Root" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Makes food."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Takes water."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Makes seeds."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Seed->plant->flower->seed."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Makes food.",
+              },
+              {
+                id: "b",
+                text: "Takes water.",
+              },
+              {
+                id: "c",
+                text: "Makes seeds.",
+              },
+              {
+                id: "d",
+                text: "Seed->plant->flower->seed.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Root\" means Takes water."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Root\" means Takes water.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Root** = Takes water.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Root" means Takes water.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Root" means Takes water.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Root** = Takes water.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "s1-u1-plants-review-q9",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table lists the key vocabulary for \"Plants Review\". Using the meanings given in the table, (i) state the meaning of \"Plant\"; and (ii) explain how \"Need\" is relevant to Plants review.",
+          figure: acctTable(["Term","Definition"],[["\"Plant\"","\"Living thing making food from sun.\""],["\"Need\"","\"Required for life.\""],["\"Sunlight\"","\"For food.\""],["\"Water\"","\"For growth.\""],["\"Root\"","\"Takes water.\""],["\"Leaf\"","\"Makes food.\""]],{title:"Plants Review",caption:"Key vocabulary for Plants Review"}),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Table terms",
+                statement: "Each term's meaning is given in the figure table.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Recall the definition of \"Plant\" exactly as given in the table.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Apply the meaning of \"Plant\" to explain its role in Plants review.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Use the definition of \"Need\" from the table to explain its relevance to Plants review.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "\"Plant\" and \"Need\" defined and applied using the table.",
+            commonErrors: ["Answering from memory instead of using the table.","Confusing the two terms."],
+          },
         },
       ],
     },

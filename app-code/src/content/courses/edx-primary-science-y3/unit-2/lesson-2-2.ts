@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, teethFigure } from "../figures.ts";
 
 export const lesson212: Lesson = {
   id: "edps3-u2-lesson-2-2",
@@ -22,10 +23,12 @@ export const lesson212: Lesson = {
           {
             heading: "Teeth types",
             body: "**Incisors** (front, flat — cut), **canines** (pointed — tear), **premolars/molars** (back, flat — grind). Adults have 32 teeth; children have 20 milk teeth that fall out.",
+            figure: teethFigure({ caption: "Teeth types" }),
           },
           {
             heading: "Care",
             body: "Brush twice daily, limit sugary foods/drinks (sugar feeds plaque bacteria that cause decay), see dentist regularly.",
+            figure: teethFigure({ caption: "Care" }),
           },
         ],
         keyFormulas: [
@@ -36,6 +39,7 @@ export const lesson212: Lesson = {
         workedExample: {
           problem: "Which teeth grind food?",
           solution: "Molars (back teeth).",
+          figure: teethFigure({ caption: "Which teeth grind food?" }),
         },
       },
       questions: [
@@ -169,10 +173,12 @@ export const lesson212: Lesson = {
           {
             heading: "Digestion journey",
             body: "**Mouth** (chew, saliva starts breakdown) → **oesophagus** (tube to stomach) → **stomach** (acid + churning) → **small intestine** (nutrients absorbed into blood) → **large intestine** (water absorbed, waste formed) → **rectum/anus** (waste exits).",
+            figure: acctTable(["Key point"], [["Mouth (chew, saliva starts breakdown) → oesophagus (tube to stomach) → stomach…"]], { caption: "Digestion journey" }),
           },
           {
             heading: "Key organs",
             body: "**Salivary glands** make saliva; **liver** makes bile (breaks fats); **pancreas** makes digestive juices. Villi in small intestine increase absorption surface.",
+            figure: acctTable(["Key point"], [["Salivary glands make saliva; liver makes bile (breaks fats); pancreas makes dig…"],["Villi in small intestine increase absorption surface."]], { caption: "Key organs" }),
           },
         ],
         keyFormulas: [
@@ -186,6 +192,7 @@ export const lesson212: Lesson = {
         workedExample: {
           problem: "Where are most nutrients absorbed?",
           solution: "Small intestine — its villi provide huge surface area.",
+          figure: acctTable(["Key point"], [["Small intestine — its villi provide huge surface area."]], { caption: "Where are most nutrients absorbed?" }),
         },
       },
       questions: [
@@ -325,6 +332,43 @@ export const lesson212: Lesson = {
             finalAnswer:
               "Villi are finger-like projections that massively increase surface area for absorbing nutrients into blood",
             commonErrors: ["No surface area link."],
+          },
+        },
+        {
+          id: "edps3-u2-di-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Teeth and Digestion — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

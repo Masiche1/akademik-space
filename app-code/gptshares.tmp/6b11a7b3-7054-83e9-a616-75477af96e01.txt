@@ -1,0 +1,2024 @@
+# Integers – Mathematics Practice Sets
+
+A progressive collection of integer exercises covering number recognition, ordering, operations, properties, and multi-step problem-solving. Suitable for upper primary, lower secondary, and preparation for IGCSE/CBC mathematics.
+
+## Set 1: Identifying and classifying integers
+
+1. State whether each number is an integer:  
+   a) −8  
+   b) 3.5  
+   c) 0  
+   d) −12  
+   e) ¼  
+   f) 19  
+   g) −6.0  
+   h) √16  
+   i) √7  
+   j) −√25
+
+2. List all integers between −5 and 5.
+3. Write the negative integers greater than −9.
+4. Write the positive integers less than 12.
+5. Identify the smallest integer among −15, −8, 0, 7, −21, 13.
+6. Identify the greatest integer among −17, −4, 0, 9, −2, 6.
+7. How many integers are there from −10 to 10, inclusive?
+8. Write the integer immediately before −15.
+9. Write the integer immediately after −99.
+10. Which integer is neither positive nor negative?
+
+## Set 2: Comparing integers
+
+Insert ``, ``, or `=` as appropriate.
+
+1. −5 ___ 3
+2. −12 ___ −8
+3. 0 ___ −1
+4. −15 ___ −20
+5. 7 ___ −7
+6. −100 ___ −99
+7. −3 ___ 0
+8. −18 ___ −18
+9. −25 ___ −30
+10. −1 ___ −10
+11. −45 ___ 45
+12. −101 ___ −99
+13. 12 ___ −12
+14. −6 ___ −9
+15. 0 ___ 5
+
+## Set 3: Ordering integers
+
+Arrange each group in ascending order.
+
+1. 4, −3, 0, −8, 6
+2. −12, 5, −7, 2, −15
+3. 10, −20, 15, −5, 0
+4. −1, −11, −6, −3, −9
+5. 25, −25, 10, −10, 0
+6. −100, −50, −150, 50, 0
+7. 8, −4, −12, 16, −20
+8. −31, −13, −41, −3, −23
+9. 99, −99, 9, −9, 0
+10. −125, 75, −25, 125, −75
+
+## Set 4: Addition of integers
+
+Evaluate.
+
+1. 5 + 7
+2. −4 + 9
+3. 8 + (−13)
+4. −6 + (−7)
+5. −15 + 20
+6. 17 + (−25)
+7. −18 + 12
+8. −24 + (−16)
+9. 35 + (−48)
+10. −56 + 73
+11. −125 + (−75)
+12. 240 + (−315)
+13. −450 + 275
+14. −625 + (−375)
+15. 1,250 + (−875)
+
+## Set 5: Subtraction of integers
+
+Evaluate.
+
+1. 8 − 5
+2. 6 − 12
+3. −4 − 7
+4. −9 − (−3)
+5. 15 − (−8)
+6. −12 − 15
+7. −18 − (−25)
+8. 30 − 47
+9. −45 − (−60)
+10. 72 − (−38)
+11. −125 − 75
+12. −240 − (−180)
+13. 350 − 625
+14. −500 − (−750)
+15. −1,250 − 875
+
+## Set 6: Multiplication of integers
+
+Evaluate.
+
+1. 4 × 5
+2. −3 × 6
+3. 7 × (−8)
+4. −9 × (−4)
+5. −12 × 5
+6. 15 × (−6)
+7. −11 × (−7)
+8. −14 × 9
+9. 25 × (−12)
+10. −16 × (−15)
+11. −24 × 18
+12. −35 × (−20)
+13. 125 × (−8)
+14. −75 × (−16)
+15. −125 × 24
+
+## Set 7: Division of integers
+
+Evaluate.
+
+1. 20 ÷ 5
+2. −24 ÷ 6
+3. 36 ÷ (−9)
+4. −48 ÷ (−8)
+5. 72 ÷ (−12)
+6. −100 ÷ 10
+7. −144 ÷ (−12)
+8. 225 ÷ (−15)
+9. −360 ÷ 18
+10. −420 ÷ (−21)
+11. 625 ÷ (−25)
+12. −840 ÷ (−28)
+13. 1,200 ÷ (−40)
+14. −1,500 ÷ 60
+15. −2,400 ÷ (−80)
+
+## Set 8: Mixed operations with integers
+
+Apply BIDMAS/BODMAS.
+
+1. 5 + 3 × (−2)
+2. 12 − 4 × 5
+3. −6 + 18 ÷ 3
+4. 20 − (−4 × 3)
+5. −8 × 5 + 12
+6. 36 ÷ (−6) + 15
+7. 18 − 24 ÷ (−4)
+8. −5 × (7 − 11)
+9. 40 ÷ (−8) × 6
+10. −12 + 4 × (−5)
+11. 72 ÷ [−3 × (−4)]
+12. −6 × [8 − (−2)]
+13. 45 − [6 × (−7)]
+14. [−48 ÷ 6] × [−5 + 9]
+15. −120 ÷ [5 × (−3)] + 17
+
+## Set 9: Absolute values and opposites
+
+1. Find |−8|.
+2. Find |15|.
+3. Find the opposite of −23.
+4. Find the opposite of 47.
+5. Evaluate |−12| + |−8|.
+6. Evaluate |−15| − |−6|.
+7. Find x if |x| = 9.
+8. Find all integers x if |x| = 0.
+9. Evaluate −|−14|.
+10. Evaluate |−7 + 12|.
+11. Evaluate |−20| + |15 − 25|.
+12. Find the distance between −8 and 7 on a number line.
+
+## Set 10: Integer word problems
+
+1. The temperature was −4°C in the morning and increased by 11°C. Find the new temperature.
+
+2. A submarine is 120 m below sea level. It descends another 45 m. Represent its new position as an integer.
+
+3. A bank account has a balance of −KSh 2,500. A deposit of KSh 4,000 is made. Find the new balance.
+
+4. A lift starts on floor 3 and descends 8 floors. Which floor does it reach?
+
+5. A football team loses 4 points and then gains 9 points. Find its net change in points.
+
+6. An aircraft flies at an altitude of 2,500 m. It descends 3,200 m. Represent its new altitude relative to the starting reference level.
+
+7. A diver is at −18 m and rises 7 m. What is the diver's new position?
+
+8. A company records a loss of KSh 15,000 daily for 6 days. Express the total loss as an integer.
+
+9. A temperature changes from −12°C to 8°C. Calculate the temperature increase.
+
+10. A person owes KSh 8,500 and repays KSh 3,750. Represent the remaining debt as an integer.
+
+## Set 11: Advanced integer challenges
+
+1. Find three consecutive integers whose sum is −24.
+2. Find five consecutive integers whose sum is 15.
+3. Find two integers whose product is −84 and whose sum is 5.
+4. Find three integers whose product is −120.
+5. Find the smallest integer that can be added to −37 to obtain a positive result.
+6. How many integers lie strictly between −25 and 25?
+7. Find all integer values of x satisfying −7 ≤ x less than 5.
+8. Find two negative integers whose difference is 12 and whose sum is −20.
+9. The product of four integers is negative. How many of them must be negative?
+10. Find the greatest possible product of two integers whose sum is −11.
+
+## Set 12: Olympiad-style integer reasoning
+
+1. Find all integers n such that:
+   \[
+   -3 < 2n+1 < 11
+   \]
+
+2. Three consecutive odd integers have a sum of −45. Find them.
+
+3. Find all pairs of integers (a, b) satisfying:
+   \[
+   a+b=12,\quad ab=35
+   \]
+
+4. Find the smallest positive integer that leaves a remainder of 2 when divided by 5 and a remainder of 3 when divided by 4.
+
+5. Find the number of integers between −100 and 100 that are divisible by 7.
+
+6. If a and b are negative integers, determine whether \(a \times b\) is positive or negative.
+
+7. Find all integer solutions of:
+   \[
+   |x-3|=8
+   \]
+
+8. Find the greatest integer n satisfying:
+   \[
+   3n-7 < 20
+   \]
+
+9. The sum of four consecutive integers is −14. Find the integers.
+
+10. Find the integer closest to zero that is divisible by both 12 and 18.
+
+---
+
+I can continue with **Set 13: Advanced integer properties, divisibility, factors, multiples, primes, HCF and LCM, and integer-based problem solving.**
+
+---MSG---
+
+# Integers – Advanced Mathematics Practice Sets
+
+## Set 13: Factors of integers
+
+1. List all positive factors of 24.
+2. List all positive factors of 36.
+3. List all integer factors of −18.
+4. Find the common factors of 28 and 42.
+5. Find the greatest common factor of 48 and 72.
+6. Find all negative factors of −60.
+7. How many positive factors does 100 have?
+8. Find the integer factors of −84.
+9. Determine whether 97 has any positive factors other than 1 and itself.
+10. Find the common factors of −36 and 60.
+11. Find the greatest positive factor common to 84, 126 and 210.
+12. Find all integers whose absolute value is a factor of 48.
+
+## Set 14: Multiples of integers
+
+1. List the first ten positive multiples of 7.
+2. List the first eight negative multiples of 5.
+3. Find the multiples of 9 between −50 and 50.
+4. Find the first five positive multiples common to 4 and 6.
+5. Find the smallest positive integer divisible by 8 and 12.
+6. Find the largest negative multiple of 7 greater than −50.
+7. How many multiples of 6 lie between 1 and 100?
+8. Find all multiples of 11 between −100 and 100.
+9. Find the smallest positive multiple of 15 greater than 200.
+10. Find the common multiples of 6 and 8 between 1 and 200.
+
+## Set 15: Prime and composite integers
+
+1. Identify the prime numbers: 2, 9, 11, 15, 17, 21, 23.
+2. List all prime numbers between 20 and 50.
+3. Express 60 as a product of prime factors.
+4. Express 144 as a product of prime factors.
+5. Determine whether 91 is prime or composite.
+6. Find the smallest prime number greater than 50.
+7. How many prime numbers are between 1 and 30?
+8. Express 360 as a product of prime factors.
+9. Find two prime numbers whose sum is 36.
+10. Find three distinct prime numbers whose product is 385.
+
+## Set 16: HCF and LCM
+
+1. Find the HCF of 24 and 36.
+2. Find the LCM of 15 and 20.
+3. Find the HCF of 48, 60 and 72.
+4. Find the LCM of 12, 18 and 24.
+5. Find the HCF of 84 and 126.
+6. Find the LCM of 16 and 40.
+7. Two integers have an HCF of 6 and an LCM of 180. If one integer is 30, find the other.
+8. Find the smallest positive integer divisible by 8, 10 and 15.
+9. Find the greatest integer that divides 120, 180 and 240 exactly.
+10. Two bells ring at intervals of 12 and 18 minutes. If they ring together now, after how many minutes will they ring together again?
+
+## Set 17: Divisibility rules
+
+Determine whether each number is divisible by the specified integer.
+
+1. 348 by 2.
+2. 735 by 5.
+3. 1,248 by 3.
+4. 2,340 by 6.
+5. 5,184 by 9.
+6. 7,425 by 11.
+7. 8,640 by 12.
+8. 12,375 by 25.
+9. 45,678 by 4.
+10. 123,456 by 8.
+11. 987,654 by 3 and 9.
+12. 1,234,567 by 11.
+
+## Set 18: Integer exponents and powers
+
+Evaluate.
+
+1. \((-2)^3\)
+2. \((-3)^4\)
+3. \(-2^4\)
+4. \((-5)^2\)
+5. \((-2)^5\)
+6. \(3^4-2^5\)
+7. \((-4)^3+(-2)^4\)
+8. \((-3)^2\times(-2)^3\)
+9. \((-2)^6\div(-4)^2\)
+10. \([(-3)^2-5]\times(-2)\)
+11. \((-1)^{101}\)
+12. \((-1)^{2026}\)
+13. \(0^5+(-1)^{99}+2^3\)
+14. \((-2)^4-(-3)^3\)
+15. \([(-2)^3]^2\div(-4)^2\)
+
+## Set 19: Integer inequalities
+
+Find all integer solutions.
+
+1. \(x+5>9\)
+2. \(x-7\leq -3\)
+3. \(3x<18\)
+4. \(-2x>10\)
+5. \(5x+3\geq18\)
+6. \(-3x+6<15\)
+7. \(2\leq x+4<9\)
+8. \(-10<2x\leq 8\)
+9. \(3x-5\geq -14\)
+10. \(-4\leq 2x+2\leq12\)
+11. \(-3<\frac{x}{2}\leq4\)
+12. \(7-3x\leq -8\)
+
+## Set 20: Integer sequences and patterns
+
+Find the missing terms.
+
+1. −15, −10, −5, ___, ___, ___
+2. 24, 18, 12, ___, ___, ___
+3. −2, 4, −8, 16, ___, ___
+4. 100, 50, 0, −50, ___, ___
+5. −3, −6, −12, −24, ___, ___
+6. 7, 3, −1, −5, ___, ___
+7. −1, 2, −4, 8, −16, ___
+8. 2, 6, 12, 20, 30, ___
+9. −40, −32, −24, −16, ___, ___
+10. 1, −1, 2, −2, 3, −3, ___, ___
+
+## Set 21: Advanced integer problem solving
+
+1. The product of two integers is 144. Their difference is 10. Find the integers.
+
+2. The sum of three consecutive integers is −72. Find the integers.
+
+3. The product of three consecutive integers is 210. Find all possible integer triples.
+
+4. Find two integers whose sum is −13 and whose product is 40.
+
+5. The sum of five consecutive integers is 125. Find the integers.
+
+6. A number is divisible by both 12 and 15. What is the smallest possible positive value of the number?
+
+7. The difference between two integers is 18. Their product is −135. Find the integers.
+
+8. Find all pairs of integers whose product is 48 and whose sum is −14.
+
+9. The square of an integer is 169. Find all possible values of the integer.
+
+10. Find three distinct negative integers whose sum is −18 and whose product is −210.
+
+## Set 22: Mathematical reasoning and challenges
+
+1. Is the sum of two odd integers always even? Prove your answer.
+
+2. Is the product of three negative integers positive or negative? Explain.
+
+3. Can the sum of two negative integers ever be positive? Justify.
+
+4. Prove that the product of two consecutive integers is always even.
+
+5. Find four consecutive integers whose product is 120.
+
+6. Find the smallest integer that must be added to 1,234 to make the result divisible by 9.
+
+7. Find the smallest positive integer that is divisible by 6, 8 and 10, but not divisible by 7.
+
+8. If \(a+b=-10\) and \(ab=21\), find \(a^2+b^2\).
+
+9. If \(x\) is an odd integer, determine whether \(x^2+2x+1\) is always a perfect square.
+
+10. Find all integer values of \(n\) for which \(n^2<30\).
+
+---
+
+**Next progression:** Set 23 – Advanced integer operations, modular arithmetic, remainders, congruences and Olympiad-level number theory.
+
+---MSG---
+
+# Integers – Advanced Number Theory Practice Sets
+
+## Set 23: Modular arithmetic
+
+Evaluate the following.
+
+1. Find the remainder when 47 is divided by 5.
+2. Find the remainder when −23 is divided by 7.
+3. Find the remainder when 125 is divided by 9.
+4. Find the remainder when 256 is divided by 11.
+5. Find the remainder when \(3^4\) is divided by 5.
+6. Find the remainder when \(2^8\) is divided by 7.
+7. Find the remainder when \(5^6\) is divided by 13.
+8. Find the remainder when \(7^{10}\) is divided by 6.
+9. Find the remainder when \(11^{15}\) is divided by 10.
+10. Find the remainder when \(2^{20}+3^{15}\) is divided by 7.
+11. Find the remainder when \(9^{25}\) is divided by 8.
+12. Find the remainder when \(4^{30}\) is divided by 15.
+
+## Set 24: Integer remainders and divisibility
+
+1. Find the smallest positive integer that leaves a remainder of 3 when divided by 8.
+2. Find the smallest integer greater than 100 that leaves a remainder of 5 when divided by 12.
+3. Find all integers between 1 and 100 that leave a remainder of 2 when divided by 7.
+4. Find the smallest positive integer that leaves a remainder of 1 when divided by 3, 4 and 5.
+5. Find the smallest three-digit integer divisible by 9 and 11.
+6. Find the greatest four-digit integer divisible by 12.
+7. Find the smallest positive integer that leaves a remainder of 2 when divided by 5 and a remainder of 4 when divided by 7.
+8. A number leaves a remainder of 3 when divided by 8. What remainder will twice the number leave when divided by 8?
+9. Find all possible remainders when an integer is divided by 6.
+10. Prove that the square of any odd integer leaves a remainder of 1 when divided by 8.
+
+## Set 25: Congruences
+
+Solve for the smallest non-negative integer \(x\).
+
+1. \(x\equiv 3\pmod 5\)
+2. \(x\equiv 4\pmod 7\)
+3. \(x+2\equiv 1\pmod 6\)
+4. \(2x\equiv 4\pmod 8\)
+5. \(3x\equiv 6\pmod 9\)
+6. \(5x\equiv 10\pmod {15}\)
+7. \(x\equiv 2\pmod 3\), \(x\equiv 1\pmod 4\)
+8. \(x\equiv 3\pmod 5\), \(x\equiv 2\pmod 7\)
+9. \(x\equiv 1\pmod 4\), \(x\equiv 3\pmod 5\)
+10. \(x\equiv 2\pmod 7\), \(x\equiv 4\pmod 9\)
+
+## Set 26: Integer parity
+
+Determine whether each expression is always even, always odd, or sometimes even and sometimes odd.
+
+1. \(n+1\), where \(n\) is an even integer.
+2. \(n^2\), where \(n\) is odd.
+3. \(n(n+1)\).
+4. \(n^2+n+1\).
+5. \(2n+3\).
+6. \(n^3+n\).
+7. \(n^2-1\), where \(n\) is odd.
+8. \(n(n+2)\).
+9. \(n^2+2n+2\).
+10. \(n^3+2n^2+n\).
+11. \(a+b\), where \(a\) and \(b\) are odd.
+12. \(ab+a+b\), where \(a\) and \(b\) are integers of opposite parity.
+
+## Set 27: Consecutive integer properties
+
+1. Find four consecutive integers whose sum is 46.
+2. Find six consecutive integers whose sum is 69.
+3. Find five consecutive odd integers whose sum is −75.
+4. Find four consecutive even integers whose sum is 100.
+5. The product of two consecutive positive integers is 306. Find them.
+6. The product of three consecutive integers is −336. Find all possible triples.
+7. Find three consecutive odd integers whose product is 315.
+8. Find four consecutive integers whose product is 840.
+9. Prove that the sum of three consecutive integers is divisible by 3.
+10. Prove that the product of three consecutive integers is divisible by 6.
+
+## Set 28: Integer factorisation and prime decomposition
+
+1. Express 420 as a product of prime factors.
+2. Express 756 as a product of prime factors.
+3. Express 1,260 as a product of prime factors.
+4. Find the HCF and LCM of 180 and 252 using prime factorisation.
+5. Find the number of positive factors of 360.
+6. Find the number of positive factors of 840.
+7. Find the smallest integer by which 180 must be multiplied to make a perfect square.
+8. Find the smallest integer by which 432 must be divided to obtain a perfect cube.
+9. Find the greatest perfect square that divides 1,080 exactly.
+10. Find the smallest perfect cube divisible by both 12 and 18.
+11. Find the number of integers between 1 and 500 that are divisible by 3 or 5.
+12. Find the number of positive divisors of \(2^4\times3^3\times5^2\).
+
+## Set 29: Integer-based algebraic reasoning
+
+Solve over the integers.
+
+1. \(3x+2y=17\)
+2. \(5x-3y=1\)
+3. \(2x+4y=18\)
+4. \(7x+5y=1\)
+5. \(4x-7y=9\)
+6. \(6x+9y=30\)
+7. \(xy=24,\quad x+y=11\)
+8. \(xy=-36,\quad x-y=15\)
+9. \(x^2-y^2=45\)
+10. \(x^2-5x+6=0\)
+11. \(2x^2-7x+3=0\)
+12. \(x^2+y^2=25\), where \(x,y\) are positive integers.
+
+## Set 30: Integer inequalities and absolute values
+
+Find all integer solutions.
+
+1. \(|x|<8\)
+2. \(|x|\leq 12\)
+3. \(|x-5|=9\)
+4. \(|2x+1|\leq 7\)
+5. \(|3x-2|<10\)
+6. \(-5\leq 2x-3<11\)
+7. \(4<|x|\leq 9\)
+8. \(|x+3|+|x-3|=10\)
+9. \(x^2-4x<12\)
+10. \(x^2-9\leq 0\)
+11. \(|x-2|=|x+6|\)
+12. \(|2x-3|=|x+4|\)
+
+## Set 31: Olympiad-level integer challenges
+
+1. Find all integers \(n\) such that \(n^2+3n+2\) is prime.
+
+2. Prove that the square of any integer is either of the form \(4k\) or \(4k+1\), where \(k\) is an integer.
+
+3. Find all integer pairs \((x,y)\) satisfying:
+   \[
+   x^2-y^2=24
+   \]
+
+4. Find the smallest positive integer that is divisible by 7 and leaves a remainder of 1 when divided by 2, 3, 4, 5 and 6.
+
+5. Prove that the sum of any five consecutive integers is divisible by 5 if their middle integer is divisible by 5.
+
+6. Find all integer solutions of:
+   \[
+   x^2+x=56
+   \]
+
+7. Prove that the product of any three consecutive integers is divisible by 6.
+
+8. Find all integers \(n\) for which:
+   \[
+   n^2-2n-15<0
+   \]
+
+9. Find two positive integers whose HCF is 12 and LCM is 720, given that their sum is 204.
+
+10. Prove that there are infinitely many integers of the form \(6n+5\).
+
+## Set 32: Extended mathematical investigations
+
+1. Investigate the remainders of powers of 2 when divided by 3. Establish a general pattern.
+
+2. Investigate the remainders of powers of 3 when divided by 7. Determine the repeating cycle.
+
+3. Prove that the difference between the squares of two consecutive integers is always odd.
+
+4. Determine whether the sum of four consecutive integer squares is always even.
+
+5. Find all integer values of \(n\) for which \(n^2+2n+3\) is divisible by 4.
+
+6. Prove that the product of five consecutive integers is divisible by 120.
+
+7. Find all positive integer solutions of:
+   \[
+   \frac{1}{x}+\frac{1}{y}=\frac{1}{6}
+   \]
+
+8. Find all integer pairs satisfying:
+   \[
+   x^2+y^2=65
+   \]
+
+9. Determine the smallest positive integer that is a perfect square, a perfect cube and divisible by 360.
+
+10. Prove that the square of an integer cannot end in the digit 2, 3, 7 or 8 in base 10.
+
+---
+
+**Next:** Set 33 – Diophantine equations, Euclidean algorithm, Bézout's identity, Chinese remainder theorem, prime number theory and advanced mathematical proofs.
+
+---MSG---
+
+# Integers – Advanced Number Theory and Olympiad Practice
+
+This progression moves into higher-level number theory, including Diophantine equations, the Euclidean algorithm, prime numbers, modular arithmetic, mathematical induction and proof techniques.
+
+## Set 33: Diophantine equations
+
+Find all integer solutions unless otherwise stated.
+
+1. \(3x+5y=17\)
+2. \(7x-4y=23\)
+3. \(9x+6y=45\)
+4. \(12x-8y=20\)
+5. \(15x+10y=35\)
+6. \(11x-7y=1\)
+7. \(13x+9y=100\)
+8. \(8x+12y=28\)
+9. \(17x-5y=6\)
+10. \(21x+14y=77\)
+11. \(x^2-y^2=56\)
+12. \(x^2-3y^2=1\)
+13. \(xy+x+y=11\)
+14. \(x^2+y^2=50\)
+15. \(x^3+y^3=9\)
+
+## Set 34: Euclidean algorithm
+
+Use the Euclidean algorithm to determine the HCF.
+
+1. HCF(252, 105)
+2. HCF(414, 276)
+3. HCF(1,071, 357)
+4. HCF(1,225, 525)
+5. HCF(2,016, 1,512)
+6. HCF(3,456, 2,592)
+7. HCF(4,725, 1,890)
+8. HCF(5,544, 2,772)
+9. HCF(8,316, 3,564)
+10. HCF(12,345, 5,432)
+
+**Further challenges**
+
+11. Express HCF(252, 105) as an integer linear combination of 252 and 105.
+
+12. Find integers \(x,y\) such that:
+\[
+391x+299y=23
+\]
+
+13. Find the smallest positive integer expressible as \(84x+126y\), where \(x,y\) are integers.
+
+14. Prove that the Euclidean algorithm always terminates for positive integers.
+
+15. Explain why the HCF of two consecutive integers is always 1.
+
+## Set 35: Bézout's identity and integer combinations
+
+1. Find integers \(x,y\) satisfying:
+   \[
+   18x+30y=6
+   \]
+
+2. Find integers \(a,b\) satisfying:
+   \[
+   35a+49b=7
+   \]
+
+3. Determine whether the equation below has integer solutions:
+   \[
+   14x+21y=10
+   \]
+
+4. Determine whether 100 can be expressed as \(18x+24y\), where \(x,y\) are integers.
+
+5. Express 1 as an integer combination of 35 and 64.
+
+6. Find one integer solution to:
+   \[
+   27x+18y=9
+   \]
+
+7. Find the general integer solution of:
+   \[
+   8x+12y=20
+   \]
+
+8. Find the general integer solution of:
+   \[
+   15x-25y=10
+   \]
+
+9. Prove that \(ax+by=c\) has integer solutions if and only if \(\gcd(a,b)\) divides \(c\).
+
+10. Find all integer values of \(k\) for which:
+\[
+24x+36y=k
+\]
+has integer solutions.
+
+## Set 36: Chinese remainder theorem
+
+Find the smallest positive integer satisfying each system.
+
+1. \(x\equiv 1\pmod 2\)
+   
+   \(x\equiv 2\pmod 3\)
+
+2. \(x\equiv 2\pmod 3\)
+   
+   \(x\equiv 3\pmod 5\)
+
+3. \(x\equiv 1\pmod 4\)
+   
+   \(x\equiv 2\pmod 5\)
+
+4. \(x\equiv 3\pmod 7\)
+   
+   \(x\equiv 4\pmod 9\)
+
+5. \(x\equiv 2\pmod 5\)
+   
+   \(x\equiv 3\pmod 7\)
+   
+   \(x\equiv 4\pmod 9\)
+
+6. \(x\equiv 4\pmod 7\)
+   
+   \(x\equiv 5\pmod 8\)
+
+7. \(x\equiv 1\pmod 6\)
+   
+   \(x\equiv 3\pmod 7\)
+
+8. \(x\equiv 5\pmod 8\)
+   
+   \(x\equiv 7\pmod 9\)
+
+9. \(x\equiv 2\pmod 9\)
+   
+   \(x\equiv 4\pmod {11}\)
+
+10. \(x\equiv 3\pmod 4\)
+    
+    \(x\equiv 5\pmod 6\)
+    
+    \(x\equiv 7\pmod {11}\)
+
+## Set 37: Advanced prime number theory
+
+1. Determine whether 1,009 is prime.
+2. Determine whether 1,237 is prime.
+3. Find all prime numbers between 100 and 150.
+4. Find all prime factors of 2,310.
+5. Find the smallest prime factor of 7,777.
+6. Find the number of primes less than 100.
+7. Prove that every prime number greater than 3 is of the form \(6k-1\) or \(6k+1\).
+8. Determine whether \(2^{11}-1\) is prime.
+9. Determine whether \(2^{13}-1\) is prime.
+10. Find all prime numbers \(p\) satisfying:
+\[
+p^2-1=48
+\]
+11. Find all prime pairs whose difference is 4 and whose sum is 42.
+12. Prove that there are infinitely many prime numbers.
+
+## Set 38: Modular arithmetic and Fermat's little theorem
+
+1. Find the remainder when \(2^{100}\) is divided by 7.
+2. Find the remainder when \(3^{125}\) is divided by 11.
+3. Find the remainder when \(7^{202}\) is divided by 13.
+4. Find the remainder when \(11^{100}\) is divided by 17.
+5. Find the remainder when \(5^{99}\) is divided by 13.
+6. Find the remainder when \(13^{50}\) is divided by 12.
+7. Find the remainder when \(2^{1000}\) is divided by 13.
+8. Find the remainder when \(17^{100}\) is divided by 19.
+9. Prove that:
+\[
+a^p\equiv a\pmod p
+\]
+for every integer \(a\) and prime \(p\).
+
+10. If \(p\) is prime and \(p\nmid a\), prove that:
+\[
+a^{p-1}\equiv1\pmod p
+\]
+
+## Set 39: Mathematical induction with integers
+
+Prove each statement using mathematical induction.
+
+1. \(1+2+\cdots+n=\frac{n(n+1)}2\)
+
+2. \(1+3+5+\cdots+(2n-1)=n^2\)
+
+3. \(1^3+2^3+\cdots+n^3=\left[\frac{n(n+1)}2\right]^2\)
+
+4. \(7^n-1\) is divisible by 6 for all positive integers \(n\).
+
+5. \(3^{2n}-1\) is divisible by 8.
+
+6. \(5^n-1\) is divisible by 4.
+
+7. \(n^3-n\) is divisible by 6 for every integer \(n\).
+
+8. \(n^5-n\) is divisible by 5.
+
+9. \(2^{2n}-1\) is divisible by 3.
+
+10. Prove that:
+\[
+1^2+2^2+\cdots+n^2
+=\frac{n(n+1)(2n+1)}6
+\]
+
+## Set 40: Integer inequalities and bounds
+
+Find all integer solutions.
+
+1. \(x^2-7x+10<0\)
+2. \(2x^2-5x-3\leq0\)
+3. \(x^2+4x-21\geq0\)
+4. \(3x^2-12x+9<0\)
+5. \(|2x-5|<13\)
+6. \(|3x+7|\geq11\)
+7. \(x^2+y^2<30\), where \(x,y\) are integers.
+8. \(xy=36\), where \(x,y\) are positive integers.
+9. \(x+y=20\), where \(x,y\) are positive integers and \(xy\) is maximised.
+10. Find the maximum value of \(xy\) if \(x,y\) are integers satisfying \(x+y=15\).
+
+## Set 41: Pell equations and integer squares
+
+Find all integer solutions where possible.
+
+1. \(x^2-2y^2=1\)
+2. \(x^2-3y^2=1\)
+3. \(x^2-5y^2=4\)
+4. \(x^2-7y^2=1\)
+5. \(x^2-2y^2=-1\)
+6. \(x^2-3y^2=-2\)
+7. Find the smallest positive integers \(x,y\) satisfying:
+\[
+x^2-2y^2=1
+\]
+8. Find the smallest positive integers \(x,y\) satisfying:
+\[
+x^2-3y^2=1
+\]
+9. Determine whether 1,000,001 can be expressed as the difference of two perfect squares.
+10. Find all integers \(n\) for which \(n^2+2n+1\) is a perfect square.
+
+## Set 42: International Olympiad-style challenges
+
+1. Prove that among any six integers, there are two whose difference is divisible by 5.
+
+2. Prove that the product of any three consecutive integers is divisible by 6.
+
+3. Find all positive integers \(n\) such that:
+\[
+n+1\mid n^2+1
+\]
+
+4. Find all integer solutions:
+\[
+x^2+y^2+z^2=3xyz
+\]
+
+5. Prove that if \(n\) is an odd integer, then \(n^2-1\) is divisible by 8.
+
+6. Find all integer solutions:
+\[
+x^2-5x+6=0
+\]
+
+7. Prove that the square of an integer cannot have a remainder of 2 modulo 4.
+
+8. Find all positive integer pairs satisfying:
+\[
+\frac{1}{x}+\frac{1}{y}=\frac{1}{12}
+\]
+
+9. Prove that there are infinitely many composite integers of the form:
+\[
+n^4+4
+\]
+
+10. Find the smallest positive integer \(n\) such that:
+\[
+n\equiv1\pmod2,\quad
+n\equiv2\pmod3,\quad
+n\equiv3\pmod4,\quad
+n\equiv4\pmod5
+\]
+
+---
+
+## Set 43: Advanced mathematical proof investigations
+
+1. Prove that the sum of two rational numbers is rational, but the sum of two irrational numbers need not be irrational.
+
+2. Prove that if an integer is divisible by 6, it must be divisible by both 2 and 3.
+
+3. Prove that the square of every odd integer is congruent to 1 modulo 8.
+
+4. Show that the difference of the squares of two integers of the same parity is divisible by 4.
+
+5. Prove that there is no integer \(n\) satisfying:
+\[
+n^2=2m+1
+\]
+where \(n\) is even and \(m\) is an integer.
+
+6. Prove that if \(a^2\) is divisible by a prime \(p\), then \(a\) is divisible by \(p\).
+
+7. Prove that the HCF of \(n\) and \(n+1\) is 1 for every integer \(n\).
+
+8. Prove that every integer can be expressed in exactly one of the forms:
+\[
+3k,\quad 3k+1,\quad 3k+2
+\]
+where \(k\) is an integer.
+
+9. Prove that the product of four consecutive integers is divisible by 24.
+
+10. Investigate whether there exist three consecutive positive integers that are all perfect squares.
+
+---
+
+**Next progression:** Set 44 – Advanced Diophantine analysis, quadratic residues, Legendre symbols, Wilson's theorem, Euler's theorem, multiplicative orders and advanced Olympiad number theory.
+
+---MSG---
+
+# Integers – University-Level Number Theory and Advanced Olympiad Sets
+
+This level progresses into deeper number theory, including quadratic residues, Legendre symbols, Euler's theorem, Wilson's theorem, multiplicative orders, advanced Diophantine equations and mathematical proof.
+
+## Set 44: Advanced Diophantine equations
+
+Find all integer solutions.
+
+1. \(x^2-2y^2=7\)
+2. \(x^2-3y^2=13\)
+3. \(x^2-5y^2=11\)
+4. \(x^2-7y^2=9\)
+5. \(x^2+y^2=85\)
+6. \(x^2-4y^2=36\)
+7. \(x^2+y^2=2xy+25\)
+8. \(x^3+y^3=35\)
+9. \(x^2-xy+y^2=49\)
+10. \(x^2+xy+y^2=91\)
+11. \(x^2-6y^2=10\)
+12. \(x^2-10y^2=-9\)
+
+## Set 45: Quadratic residues
+
+1. Find all quadratic residues modulo 5.
+2. Find all quadratic residues modulo 7.
+3. Find all quadratic residues modulo 11.
+4. Find all quadratic residues modulo 13.
+5. Determine whether 3 is a quadratic residue modulo 7.
+6. Determine whether 5 is a quadratic residue modulo 11.
+7. Determine whether 6 is a quadratic residue modulo 13.
+8. Solve:
+   \[
+   x^2\equiv 4\pmod 7
+   \]
+9. Solve:
+   \[
+   x^2\equiv 9\pmod {13}
+   \]
+10. Solve:
+   \[
+   x^2\equiv 1\pmod {17}
+   \]
+11. Determine whether:
+   \[
+   x^2\equiv 2\pmod 7
+   \]
+   has a solution.
+12. Prove that the number of non-zero quadratic residues modulo an odd prime \(p\) is \((p-1)/2\).
+
+## Set 46: Legendre symbols
+
+Evaluate each Legendre symbol.
+
+1. \(\left(\frac{2}{7}\right)\)
+2. \(\left(\frac{3}{11}\right)\)
+3. \(\left(\frac{5}{13}\right)\)
+4. \(\left(\frac{7}{17}\right)\)
+5. \(\left(\frac{2}{17}\right)\)
+6. \(\left(\frac{3}{19}\right)\)
+7. \(\left(\frac{5}{23}\right)\)
+8. \(\left(\frac{11}{29}\right)\)
+9. \(\left(\frac{-1}{13}\right)\)
+10. \(\left(\frac{-1}{19}\right)\)
+11. Use the law of quadratic reciprocity to evaluate:
+   \[
+   \left(\frac{11}{23}\right)
+   \]
+12. Prove that for an odd prime \(p\):
+   \[
+   \left(\frac{-1}{p}\right)=(-1)^{(p-1)/2}
+   \]
+
+## Set 47: Euler's theorem
+
+1. Find \(\phi(12)\).
+2. Find \(\phi(24)\).
+3. Find \(\phi(36)\).
+4. Find \(\phi(100)\).
+5. Find \(\phi(225)\).
+6. Find \(\phi(360)\).
+7. Evaluate \(7^{40}\pmod {15}\).
+8. Evaluate \(11^{100}\pmod {21}\).
+9. Find the remainder when \(13^{100}\) is divided by 35.
+10. Find the remainder when \(17^{120}\) is divided by 36.
+11. Prove Euler's theorem:
+   \[
+   a^{\phi(n)}\equiv1\pmod n
+   \]
+   when \(\gcd(a,n)=1\).
+12. Use Euler's theorem to find the last two digits of \(7^{100}\).
+
+## Set 48: Wilson's theorem
+
+1. Calculate \(4!\pmod 5\).
+2. Calculate \(6!\pmod 7\).
+3. Calculate \(10!\pmod {11}\).
+4. Calculate \(12!\pmod {13}\).
+5. Verify Wilson's theorem for \(p=5\).
+6. Verify Wilson's theorem for \(p=11\).
+7. Find the remainder when \(8!\) is divided by 11.
+8. Find the remainder when \(14!\) is divided by 17.
+9. Prove that if \(p\) is prime:
+   \[
+   (p-1)!\equiv-1\pmod p
+   \]
+10. Use Wilson's theorem to show that 15 is composite.
+11. Determine whether 97 is prime using Wilson's theorem.
+12. Explain why Wilson's theorem provides a necessary and sufficient condition for primality.
+
+## Set 49: Multiplicative orders
+
+1. Find the multiplicative order of 2 modulo 7.
+2. Find the multiplicative order of 3 modulo 7.
+3. Find the multiplicative order of 2 modulo 9.
+4. Find the multiplicative order of 3 modulo 10.
+5. Find the multiplicative order of 5 modulo 13.
+6. Find the multiplicative order of 7 modulo 15.
+7. Determine the smallest positive integer \(k\) such that:
+   \[
+   3^k\equiv1\pmod {17}
+   \]
+8. Determine the smallest positive integer \(k\) such that:
+   \[
+   2^k\equiv1\pmod {31}
+   \]
+9. Prove that the multiplicative order of \(a\) modulo \(n\), when it exists, divides \(\phi(n)\).
+10. Investigate the relationship between multiplicative order and the repeating decimal expansion of rational numbers.
+
+## Set 50: Advanced modular equations
+
+Solve each congruence.
+
+1. \(7x\equiv5\pmod {12}\)
+2. \(9x\equiv6\pmod {15}\)
+3. \(14x\equiv8\pmod {20}\)
+4. \(15x\equiv10\pmod {25}\)
+5. \(21x\equiv14\pmod {35}\)
+6. \(16x\equiv12\pmod {28}\)
+7. \(x^2\equiv16\pmod {21}\)
+8. \(x^2\equiv1\pmod {24}\)
+9. \(x^2\equiv25\pmod {36}\)
+10. \(x^3\equiv8\pmod {13}\)
+11. \(2x^2+3x\equiv5\pmod {11}\)
+12. \(x^2+4x+3\equiv0\pmod {17}\)
+
+## Set 51: Prime factorisation and arithmetic functions
+
+1. Find the prime factorisation of 10,080.
+2. Find the prime factorisation of 27,720.
+3. Find the number of positive divisors of 7,200.
+4. Find the sum of all positive divisors of 360.
+5. Find the product of all positive divisors of 144.
+6. Calculate \(\phi(1,000)\).
+7. Calculate \(\phi(1,260)\).
+8. Find all positive integers \(n\) satisfying:
+   \[
+   \phi(n)=8
+   \]
+9. Find all positive integers \(n\) satisfying:
+   \[
+   \phi(n)=12
+   \]
+10. Prove that:
+   \[
+   \sum_{d\mid n}\phi(d)=n
+   \]
+11. Find the smallest integer with exactly 24 positive divisors.
+12. Find the smallest integer with exactly 36 positive divisors.
+
+## Set 52: Advanced integer inequalities
+
+1. Find all integers satisfying:
+   \[
+   x^2-13x+36<0
+   \]
+
+2. Find all integer pairs satisfying:
+   \[
+   x^2+y^2\leq50
+   \]
+
+3. Find the maximum value of:
+   \[
+   xy
+   \]
+   given that \(x+y=31\) and both are positive integers.
+
+4. Find the minimum value of:
+   \[
+   x^2+y^2
+   \]
+   where \(x+y=25\) and \(x,y\) are integers.
+
+5. Find all integer values of \(n\) satisfying:
+   \[
+   n^2+3n+2\leq0
+   \]
+
+6. Find the greatest integer \(x\) satisfying:
+   \[
+   3^x<1,000
+   \]
+
+7. Find all integer solutions:
+   \[
+   |x|+|y|=12
+   \]
+
+8. Determine the minimum possible value of:
+   \[
+   |x-4|+|x+7|
+   \]
+   for integer \(x\).
+
+9. Find all integer pairs satisfying:
+   \[
+   x^2-2xy+2y^2\leq9
+   \]
+
+10. Find the maximum possible value of \(xyz\), given that \(x+y+z=15\) and \(x,y,z\) are positive integers.
+
+## Set 53: Advanced integer proofs
+
+Prove each statement rigorously.
+
+1. If \(a\) and \(b\) are integers and \(a\mid b\), then \(a\mid bc\) for every integer \(c\).
+
+2. If \(a\mid b\) and \(b\mid a\), prove that:
+   \[
+   |a|=|b|
+   \]
+   for non-zero integers.
+
+3. Prove that the square of every integer is congruent to either 0 or 1 modulo 4.
+
+4. Prove that the sum of the squares of two odd integers is congruent to 2 modulo 8.
+
+5. Prove that if a prime \(p\) divides \(a^2\), then \(p\) divides \(a\).
+
+6. Prove that there are infinitely many primes congruent to 1 modulo 4.
+
+7. Prove that there are infinitely many primes congruent to 3 modulo 4.
+
+8. Prove that no integer square can be of the form \(4k+2\).
+
+9. Prove that the product of four consecutive integers is divisible by 24.
+
+10. Prove that every integer greater than 1 has a unique prime factorisation, apart from the order of the factors.
+
+## Set 54: Research-level mathematical investigations
+
+1. Investigate the distribution of prime numbers among integers of the form \(4n+1\) and \(4n+3\).
+
+2. Investigate whether every even integer greater than 2 can be expressed as the sum of two primes. State the mathematical conjecture involved.
+
+3. Explore the Collatz sequence beginning with 27. Record the number of steps required to reach 1.
+
+4. Investigate the behaviour of:
+   \[
+   a_n=n^2+n+41
+   \]
+   for positive integers \(n\). Identify the first value of \(n\) for which the expression is composite.
+
+5. Investigate the integer solutions of:
+   \[
+   x^2+y^2=z^2
+   \]
+   and derive the primitive Pythagorean triple formula.
+
+6. Investigate the number of representations of an integer as a sum of two squares.
+
+7. Explore the relationship between perfect numbers and Mersenne primes.
+
+8. Investigate whether there are infinitely many twin primes. Explain the status of the twin prime conjecture.
+
+9. Investigate the solutions of Pell's equation:
+   \[
+   x^2-Dy^2=1
+   \]
+   for \(D=2,3,5,6,7\).
+
+10. Investigate the distribution of prime gaps and identify patterns in small prime gaps.
+
+---
+
+**Further progression:** Set 55 – Advanced abstract algebra connections, integer rings, divisibility structures, polynomial congruences, recurrence relations, generating functions and advanced number-theory proofs.
+
+---MSG---
+
+# Integers – Advanced Abstract Algebra, Number Theory and Mathematical Investigations
+
+This level extends integer mathematics into undergraduate pure mathematics, abstract algebra, recurrence relations, polynomial number theory and advanced proof techniques.
+
+## Set 55: Divisibility structures and integer rings
+
+1. Prove that divisibility on the integers is reflexive.
+2. Prove that divisibility on the integers is transitive.
+3. Determine whether divisibility is symmetric over the integers. Give a counterexample.
+4. Prove that if \(a\mid b\) and \(a\mid c\), then \(a\mid (mb+nc)\) for all integers \(m,n\).
+5. Prove that if \(a\mid b\), then \(a^k\mid b^k\) for every positive integer \(k\).
+6. Determine all integer units in \(\mathbb Z\).
+7. Prove that every non-zero integer has exactly two associates in \(\mathbb Z\).
+8. Determine whether 0 is a prime element in \(\mathbb Z\).
+9. Prove that every non-zero integer can be expressed as a product of irreducible elements, up to multiplication by a unit.
+10. Explain why every irreducible element of \(\mathbb Z\) is prime.
+11. Prove that \(\mathbb Z\) is an integral domain.
+12. Prove that \(\mathbb Z\) is a Euclidean domain.
+
+## Set 56: Polynomial congruences over integers
+
+Solve each congruence.
+
+1. \(x^2-5x+6\equiv0\pmod 7\)
+2. \(x^2+3x+2\equiv0\pmod {11}\)
+3. \(x^3-2x+1\equiv0\pmod 5\)
+4. \(x^4-1\equiv0\pmod {13}\)
+5. \(x^2+1\equiv0\pmod {17}\)
+6. \(x^3+2x^2-5\equiv0\pmod 7\)
+7. \(2x^2+5x+3\equiv0\pmod {19}\)
+8. \(x^4+x^2+1\equiv0\pmod {11}\)
+9. \(x^5-1\equiv0\pmod {31}\)
+10. \(x^6-1\equiv0\pmod {17}\)
+11. Determine the number of solutions of:
+\[
+x^2\equiv a\pmod p
+\]
+for different values of \(a\), where \(p\) is an odd prime.
+12. Investigate how polynomial congruences change when the modulus is composite rather than prime.
+
+## Set 57: Integer recurrence relations
+
+Find the required terms and derive general expressions where possible.
+
+1. \(a_1=2,\quad a_{n+1}=a_n+3\). Find \(a_{20}\).
+2. \(a_1=1,\quad a_{n+1}=2a_n+1\). Find \(a_8\).
+3. \(a_1=3,\quad a_{n+1}=3a_n-2\). Find \(a_7\).
+4. \(a_1=1,\ a_2=1,\quad a_n=a_{n-1}+a_{n-2}\). Find \(a_{15}\).
+5. \(a_1=2,\ a_2=5,\quad a_n=3a_{n-1}-2a_{n-2}\). Find \(a_8\).
+6. \(a_1=4,\quad a_{n+1}=a_n+2n\). Find \(a_{10}\).
+7. \(a_1=1,\quad a_{n+1}=a_n+n^2\). Find \(a_{10}\).
+8. \(a_1=2,\quad a_{n+1}=4a_n-3\). Find a closed-form expression.
+9. Investigate the parity pattern of the Fibonacci sequence.
+10. Prove that every third Fibonacci number is even.
+11. Investigate the last digit of successive Fibonacci numbers.
+12. Determine the period of the Fibonacci sequence modulo 7.
+
+## Set 58: Integer sequences and recurrence proofs
+
+Prove or investigate each statement.
+
+1. Prove that the sum of the first \(n\) positive integers is:
+\[
+\frac{n(n+1)}2
+\]
+
+2. Prove that:
+\[
+F_{n+2}=F_{n+1}+F_n
+\]
+generates infinitely many positive integers.
+
+3. Prove that:
+\[
+\gcd(F_n,F_{n+1})=1
+\]
+
+4. Prove that:
+\[
+F_{2n}=F_n(F_{n+1}+F_{n-1})
+\]
+
+5. Prove that:
+\[
+F_{n+1}F_{n-1}-F_n^2=(-1)^n
+\]
+
+6. Investigate whether consecutive terms in the sequence:
+\[
+a_{n+1}=3a_n+2
+\]
+are always relatively prime.
+
+7. Find all integer values of \(n\) for which \(n^2+n+41\) is prime.
+
+8. Investigate the sequence:
+\[
+a_n=2^n-1
+\]
+and determine when its terms are prime.
+
+9. Prove that if \(a\mid b\), then:
+\[
+a\mid(a+b),\quad a\mid(a-b)
+\]
+
+10. Investigate the recurrence:
+\[
+a_{n+2}=6a_{n+1}-9a_n
+\]
+for \(a_1=1,\ a_2=3\).
+
+## Set 59: Integer partitions
+
+1. List all partitions of 5.
+2. Find the number of partitions of 6.
+3. List all partitions of 7 into exactly three positive integers.
+4. Find the number of partitions of 8 into distinct positive integers.
+5. Determine the number of ways 10 can be expressed as a sum of positive integers, disregarding order.
+6. Find the number of partitions of 12 into even positive integers.
+7. Determine the number of partitions of 10 into exactly four positive integers.
+8. Find the number of partitions of 15 into distinct positive integers.
+9. Investigate the relationship between partitions into odd parts and partitions into distinct parts.
+10. Prove Euler's partition identity using generating functions.
+
+## Set 60: Generating functions and integer sequences
+
+1. Find the generating function for:
+\[
+1,1,1,1,1,\ldots
+\]
+
+2. Find the generating function for:
+\[
+1,2,3,4,5,\ldots
+\]
+
+3. Find the generating function for:
+\[
+1,4,9,16,25,\ldots
+\]
+
+4. Determine the generating function for the sequence:
+\[
+2^n,\quad n\geq0
+\]
+
+5. Find the generating function for the Fibonacci sequence.
+
+6. Determine the coefficient of \(x^8\) in:
+\[
+\frac{1}{(1-x)^3}
+\]
+
+7. Find the coefficient of \(x^{10}\) in:
+\[
+(1+x+x^2+x^3+\cdots)^2
+\]
+
+8. Find the coefficient of \(x^7\) in:
+\[
+\frac{1}{(1-x^2)(1-x^3)}
+\]
+
+9. Derive the generating function for the number of ways to partition integers into parts of size 1, 2 and 3.
+
+10. Use generating functions to derive a formula for the number of non-negative integer solutions of:
+\[
+x_1+x_2+x_3+x_4=n
+\]
+
+## Set 61: Advanced greatest common divisor problems
+
+1. Prove that:
+\[
+\gcd(a,b)=\gcd(a,b-ka)
+\]
+for integers \(a,b,k\).
+
+2. Prove that:
+\[
+\gcd(a,b)\operatorname{lcm}(a,b)=|ab|
+\]
+for non-zero integers \(a,b\).
+
+3. Find:
+\[
+\gcd(2^{100}-1,2^{60}-1)
+\]
+
+4. Find:
+\[
+\gcd(3^{80}-1,3^{48}-1)
+\]
+
+5. Find:
+\[
+\gcd(5^{120}-1,5^{72}-1)
+\]
+
+6. Prove that:
+\[
+\gcd(a^m-1,a^n-1)=a^{\gcd(m,n)}-1
+\]
+for integer \(a>1\).
+
+7. Find all positive integers \(n\) satisfying:
+\[
+\gcd(n,60)=12
+\]
+
+8. Determine all positive integer pairs satisfying:
+\[
+\gcd(a,b)=6,\quad \operatorname{lcm}(a,b)=180
+\]
+
+9. Prove that if \(\gcd(a,b)=1\), then:
+\[
+\gcd(a+b,a-b)\mid2
+\]
+
+10. Investigate the HCF of consecutive terms of the Lucas sequence.
+
+## Set 62: Advanced integer exponent problems
+
+1. Find the last digit of \(7^{2026}\).
+2. Find the last two digits of \(3^{100}\).
+3. Find the last three digits of \(2^{100}\).
+4. Find the remainder of \(11^{2025}\) when divided by 100.
+5. Find the remainder of \(17^{1000}\) when divided by 101.
+6. Determine the smallest positive integer \(n\) such that:
+\[
+2^n\equiv1\pmod {101}
+\]
+7. Find the last digit of:
+\[
+1^{100}+2^{100}+\cdots+9^{100}
+\]
+8. Find the remainder when:
+\[
+2^{100}+3^{100}+4^{100}
+\]
+is divided by 13.
+9. Prove that:
+\[
+a^{2n}-1
+\]
+is divisible by \(a^2-1\) for integers \(a\) and positive integers \(n\).
+
+10. Find the last two digits of \(7^{7^7}\).
+
+## Set 63: Advanced mathematical proof and counterexamples
+
+Determine whether each statement is true or false. Prove it or provide a counterexample.
+
+1. Every integer greater than 1 has a prime divisor.
+2. The sum of two composite integers is always composite.
+3. The product of two irrational numbers is always irrational.
+4. Every odd integer is the difference of two perfect squares.
+5. The square of an integer is never congruent to 3 modulo 4.
+6. Every integer divisible by 12 is divisible by 4 and 6.
+7. If \(a^2=b^2\), then \(a=b\).
+8. If \(a\mid bc\), then \(a\mid b\) or \(a\mid c\).
+9. There are infinitely many integers that are both perfect squares and perfect cubes.
+10. The product of any two consecutive integers is even.
+11. Every prime greater than 3 has the form \(6k\pm1\).
+12. Every integer greater than 1 can be expressed as a sum of distinct powers of 2.
+13. If \(n\) is an integer, then \(n^3-n\) is divisible by 6.
+14. The sum of any three consecutive integers is divisible by 3.
+15. There are infinitely many prime numbers of the form \(4n+1\).
+
+## Set 64: International mathematical Olympiad challenges
+
+1. Find all positive integers \(n\) for which:
+\[
+n^2+2n+12
+\]
+is a perfect square.
+
+2. Find all integer solutions of:
+\[
+x^2+y^2+z^2=xyz+2
+\]
+
+3. Prove that for every positive integer \(n\):
+\[
+n^5-n
+\]
+is divisible by 30.
+
+4. Find all positive integers \(a,b\) satisfying:
+\[
+a^2+b^2+1=3ab
+\]
+
+5. Prove that no integer square can have a final digit of 2, 3, 7 or 8.
+
+6. Find all positive integer solutions of:
+\[
+x^2+y^2=3z^2
+\]
+
+7. Prove that among any \(n+1\) integers, there are two whose difference is divisible by \(n\).
+
+8. Find all integers \(n\) for which:
+\[
+2^n+1
+\]
+is divisible by 3.
+
+9. Prove that if \(p\) is a prime greater than 3, then:
+\[
+p^2\equiv1\pmod {24}
+\]
+
+10. Investigate all integer solutions of:
+\[
+x^2+y^2+z^2=2026
+\]
+
+---
+
+## Set 65: Capstone investigations in integer theory
+
+These are extended investigations requiring conjecture formation, calculations, proof and mathematical interpretation.
+
+1. **Prime distribution:** Investigate the frequency of primes among the first 10,000 positive integers.
+
+2. **Perfect numbers:** Find all even perfect numbers below 10,000 and investigate their relationship with Mersenne primes.
+
+3. **Collatz conjecture:** Investigate the stopping times of all positive integers below 1,000.
+
+4. **Fibonacci divisibility:** Determine conditions under which \(F_m\) divides \(F_n\).
+
+5. **Pythagorean triples:** Derive and prove the general formula for primitive integer Pythagorean triples.
+
+6. **Diophantine approximation:** Investigate rational approximations to \(\sqrt2\) using consecutive convergents of its continued fraction.
+
+7. **Prime gaps:** Investigate gaps between consecutive primes and determine which even gaps occur below 1,000.
+
+8. **Integer representations:** Investigate how many ways each integer from 1 to 100 can be represented as a sum of two squares.
+
+9. **Modular cycles:** Investigate the periodicity of \(a^n\bmod m\) for different integer values of \(a\) and \(m\).
+
+10. **Unsolved problems:** Research the Goldbach conjecture, twin prime conjecture and Collatz conjecture. Explain their mathematical significance and distinguish computational evidence from proof.
+
+---
+
+**Next progression:** Set 66 – Advanced algebraic number theory, Gaussian integers, Eisenstein integers, quadratic fields, continued fractions, algebraic integers and unique factorisation domains.
+
+---MSG---
+
+# Integers – Advanced Algebraic Number Theory and Higher Mathematics
+
+This level introduces Gaussian integers, Eisenstein integers, algebraic integers, quadratic fields, continued fractions, ideals and unique factorisation. It is suitable for advanced undergraduate mathematics and mathematical Olympiad enrichment.
+
+## Set 66: Gaussian integers
+
+Gaussian integers have the form
+
+\[
+z=a+bi,\qquad a,b\in\mathbb Z,\quad i^2=-1.
+\]
+
+1. Determine whether each is a Gaussian integer:
+   - \(3+4i\)
+   - \(-5+2i\)
+   - \(\frac12+3i\)
+   - \(7-8i\)
+
+2. Calculate:
+   \[
+   (3+2i)+(5-7i)
+   \]
+
+3. Calculate:
+   \[
+   (4+3i)(2-5i)
+   \]
+
+4. Express \((3+4i)^2\) in standard form.
+
+5. Find the conjugate of:
+   \[
+   z=-7+9i
+   \]
+
+6. Calculate the norm:
+   \[
+   N(5+12i)
+   \]
+
+7. Find all Gaussian integer units.
+
+8. Determine whether \(5\) is prime in the Gaussian integers.
+
+9. Factorise \(5\) into Gaussian integer factors.
+
+10. Determine whether \(3+2i\) is a Gaussian prime.
+
+11. Find the Gaussian integer factorisation of 13.
+
+12. Prove that the norm of a product of Gaussian integers is the product of their norms.
+
+## Set 67: Gaussian integer divisibility
+
+1. Determine whether \(2+i\) divides \(5+5i\) in \(\mathbb Z[i]\).
+
+2. Determine whether \(3+i\) divides \(10+2i\).
+
+3. Find the quotient and remainder when \(7+5i\) is divided by \(2+i\), choosing a quotient that gives a valid Gaussian integer remainder.
+
+4. Find the greatest common divisor of \(5+5i\) and \(3+i\), up to multiplication by a unit.
+
+5. Use the Gaussian Euclidean algorithm to find:
+   \[
+   \gcd(7+i,5+3i).
+   \]
+
+6. Determine all Gaussian integer divisors of 10.
+
+7. Factorise \(17\) in \(\mathbb Z[i]\).
+
+8. Factorise \(29\) in \(\mathbb Z[i]\).
+
+9. Prove that a rational prime \(p\equiv3\pmod4\) remains prime in \(\mathbb Z[i]\).
+
+10. Prove that a rational prime \(p\equiv1\pmod4\) factors into two non-associate Gaussian primes.
+
+## Set 68: Eisenstein integers
+
+Eisenstein integers have the form
+
+\[
+z=a+b\omega,
+\]
+
+where
+
+\[
+\omega=\frac{-1+\sqrt{-3}}2,
+\qquad \omega^2+\omega+1=0.
+\]
+
+1. Verify that:
+   \[
+   \omega^3=1.
+   \]
+
+2. Simplify:
+   \[
+   \omega^4+\omega^5+\omega^6.
+   \]
+
+3. Calculate:
+   \[
+   (2+3\omega)+(4-5\omega).
+   \]
+
+4. Multiply:
+   \[
+   (3+2\omega)(1-4\omega).
+   \]
+
+5. Find the conjugate of \(4+3\omega\).
+
+6. Calculate the norm:
+   \[
+   N(3+4\omega).
+   \]
+
+7. Find all units in the Eisenstein integers.
+
+8. Determine whether 7 factors in the Eisenstein integers.
+
+9. Factorise 13 in the Eisenstein integers.
+
+10. Prove that:
+   \[
+   N(a+b\omega)=a^2-ab+b^2.
+   \]
+
+## Set 69: Algebraic integers
+
+1. Determine whether \(\sqrt2\) is an algebraic integer.
+
+2. Determine whether \(\sqrt3\) is an algebraic integer.
+
+3. Determine whether \(\frac12\) is an algebraic integer.
+
+4. Determine whether \(\sqrt5+1\) is an algebraic integer.
+
+5. Find a monic polynomial with integer coefficients having \(\sqrt7\) as a root.
+
+6. Find a monic polynomial with integer coefficients having \(1+\sqrt3\) as a root.
+
+7. Determine the minimal polynomial of:
+   \[
+   \alpha=2+\sqrt5.
+   \]
+
+8. Determine the minimal polynomial of:
+   \[
+   \alpha=\sqrt2+\sqrt3.
+   \]
+
+9. Prove that the sum of two algebraic integers is an algebraic integer.
+
+10. Prove that the product of two algebraic integers is an algebraic integer.
+
+## Set 70: Quadratic fields
+
+1. Determine whether \(\sqrt2\) belongs to \(\mathbb Q(\sqrt2)\).
+
+2. Express:
+   \[
+   (3+2\sqrt2)(4-\sqrt2)
+   \]
+   in simplified form.
+
+3. Find the multiplicative inverse of:
+   \[
+   3+2\sqrt5.
+   \]
+
+4. Simplify:
+   \[
+   \frac{1}{2+\sqrt3}.
+   \]
+
+5. Determine the degree of:
+   \[
+   \mathbb Q(\sqrt2,\sqrt3)
+   \]
+   over \(\mathbb Q\).
+
+6. Find the minimal polynomial of:
+   \[
+   \sqrt2+\sqrt5.
+   \]
+
+7. Determine the algebraic conjugates of:
+   \[
+   3+\sqrt7.
+   \]
+
+8. Find the norm of \(4+3\sqrt2\) in \(\mathbb Q(\sqrt2)\).
+
+9. Prove that:
+   \[
+   N(a+b\sqrt d)=a^2-db^2.
+   \]
+
+10. Determine the ring of integers of:
+   \[
+   \mathbb Q(\sqrt5).
+   \]
+
+## Set 71: Continued fractions
+
+1. Express \(\frac{17}{5}\) as a continued fraction.
+
+2. Express \(\frac{43}{12}\) as a continued fraction.
+
+3. Express \(\frac{99}{26}\) as a continued fraction.
+
+4. Find the first four convergents of:
+   \[
+   \sqrt2=[1;2,2,2,\ldots].
+   \]
+
+5. Find the first five convergents of \(\sqrt3\).
+
+6. Use continued fractions to approximate \(\sqrt5\).
+
+7. Find the continued fraction expansion of:
+   \[
+   \frac{355}{113}.
+   \]
+
+8. Prove that the convergents of a simple continued fraction are in lowest terms.
+
+9. Show that successive convergents satisfy:
+   \[
+   p_nq_{n-1}-p_{n-1}q_n=(-1)^{n-1}.
+   \]
+
+10. Use continued fractions to find small positive integer solutions of:
+   \[
+   x^2-2y^2=1.
+   \]
+
+## Set 72: Pell equations and quadratic irrationalities
+
+1. Solve:
+   \[
+   x^2-2y^2=1.
+   \]
+
+2. Find the first five positive integer solutions of:
+   \[
+   x^2-3y^2=1.
+   \]
+
+3. Find the smallest positive solution of:
+   \[
+   x^2-5y^2=-1.
+   \]
+
+4. Solve:
+   \[
+   x^2-7y^2=1.
+   \]
+
+5. Find positive integer solutions of:
+   \[
+   x^2-13y^2=1.
+   \]
+
+6. Prove that if \((x,y)\) solves:
+   \[
+   x^2-Dy^2=1,
+   \]
+   then:
+   \[
+   (x+y\sqrt D)^n
+   \]
+   generates further solutions for positive integers \(n\).
+
+7. Determine the fundamental solution of:
+   \[
+   x^2-11y^2=1.
+   \]
+
+8. Investigate the relationship between the period of the continued fraction of \(\sqrt D\) and the solvability of:
+   \[
+   x^2-Dy^2=-1.
+   \]
+
+## Set 73: Unique factorisation domains
+
+1. Define a unique factorisation domain.
+
+2. Prove that every field is a unique factorisation domain.
+
+3. Prove that \(\mathbb Z\) is a unique factorisation domain.
+
+4. Determine whether \(\mathbb Z[i]\) is a unique factorisation domain.
+
+5. Explain the difference between irreducible and prime elements in an integral domain.
+
+6. Give an example of an integral domain in which an irreducible element is not prime.
+
+7. Prove that every principal ideal domain is a unique factorisation domain.
+
+8. Determine whether:
+   \[
+   \mathbb Z[\sqrt{-5}]
+   \]
+   is a unique factorisation domain.
+
+9. Investigate the two factorisations:
+   \[
+   6=2\times3
+   \]
+   and
+   \[
+   6=(1+\sqrt{-5})(1-\sqrt{-5})
+   \]
+   in \(\mathbb Z[\sqrt{-5}]\).
+
+10. Explain why unique factorisation fails in certain algebraic integer rings.
+
+## Set 74: Ideals in integer rings
+
+1. Define an ideal of \(\mathbb Z\).
+
+2. Prove that every ideal of \(\mathbb Z\) has the form:
+   \[
+   n\mathbb Z
+   \]
+   for some non-negative integer \(n\).
+
+3. Find:
+   \[
+   (12)+(18)
+   \]
+   in \(\mathbb Z\).
+
+4. Find:
+   \[
+   (12)\cap(18)
+   \]
+   in \(\mathbb Z\).
+
+5. Find the quotient ring:
+   \[
+   \mathbb Z/12\mathbb Z.
+   \]
+
+6. Determine all units in:
+   \[
+   \mathbb Z/15\mathbb Z.
+   \]
+
+7. Determine all zero divisors in:
+   \[
+   \mathbb Z/18\mathbb Z.
+   \]
+
+8. Prove that:
+   \[
+   \mathbb Z/n\mathbb Z
+   \]
+   is a field if and only if \(n\) is prime.
+
+9. Find all ideals of:
+   \[
+   \mathbb Z/12\mathbb Z.
+   \]
+
+10. Determine whether:
+   \[
+   \mathbb Z/20\mathbb Z
+   \]
+   is an integral domain.
+
+## Set 75: Advanced algebraic number theory proofs
+
+Prove each statement.
+
+1. Every rational root of a monic polynomial with integer coefficients is an integer.
+
+2. The norm of an algebraic integer in a quadratic field is an integer.
+
+3. If \(p\) is a prime congruent to 3 modulo 4, then \(p\) cannot be expressed as a sum of two integer squares.
+
+4. If a prime \(p\) is expressible as a sum of two squares, then either \(p=2\) or \(p\equiv1\pmod4\).
+
+5. Every positive integer is expressible as a sum of four squares.
+
+6. The ring of Gaussian integers is a Euclidean domain.
+
+7. Every Euclidean domain is a principal ideal domain.
+
+8. Every principal ideal domain is an integral domain.
+
+9. Every finite integral domain is a field.
+
+10. The units of a finite field form a cyclic multiplicative group.
+
+## Set 76: Advanced research and mathematical investigations
+
+1. Investigate the distribution of primes that split in Gaussian integers.
+
+2. Explore the relationship between sums of two squares and prime factorisation.
+
+3. Investigate the class number of:
+   \[
+   \mathbb Q(\sqrt{-5}).
+   \]
+
+4. Compare unique factorisation in:
+   \[
+   \mathbb Z,\quad \mathbb Z[i],\quad \mathbb Z[\sqrt{-5}].
+   \]
+
+5. Investigate the ring of integers of:
+   \[
+   \mathbb Q(\sqrt d)
+   \]
+   for square-free integers \(d\).
+
+6. Explore the relationship between Pell equations and units in quadratic integer rings.
+
+7. Investigate how continued fractions produce optimal rational approximations to irrational numbers.
+
+8. Study the prime factorisation of integers in quadratic fields.
+
+9. Investigate the relationship between ideal factorisation and unique factorisation of elements.
+
+10. Research the class number problem for imaginary quadratic fields.
+
+---
+
+**Next progression:** Set 77 – Algebraic number theory at advanced undergraduate and graduate level: Dedekind domains, prime ideals, ideal class groups, splitting of primes, ramification, field norms, traces and Galois theory.

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, echoFigure, generatorFigure, processFigure } from "../figures.ts";
 
 export const lesson23: Lesson = {
   id: "s8-u2-lesson-2-3",
@@ -53,14 +54,17 @@ export const lesson23: Lesson = {
           {
             heading: "Analog and digital",
             body: "An **analog signal** changes smoothly and can have any value in a range, like the position of a dimmer switch or the groove of a vinyl record. A **digital signal** has only a few set values, most often two: **on (1)** and **off (0)**.\n\nWaves can carry both kinds of signal. A digital signal is a series of pulses of light, electricity or radio waves that stand for 1s and 0s. Digital signals are used by computers, phones, the internet and digital TV.",
+            figure: acctTable(["Key point"], [["An analog signal changes smoothly and can have any value in a range, like the p…"],["A digital signal has only a few set values, most often two: on (1) and off (0)."],["Waves can carry both kinds of signal."],["A digital signal is a series of pulses of light, electricity or radio waves tha…"]], { caption: "Analog and digital" }),
           },
           {
             heading: "Binary numbers",
             body: "Computers store information as **binary** numbers. Each place value is double the one to its right: $\\dots, 16, 8, 4, 2, 1$.\n\nTo convert, add the place values that have a 1. For example, $1101_2 = 8 + 4 + 0 + 1 = 13$.\n\n**n bits** can represent $2^n$ different values. 3 bits give $2^3 = 8$ values (0 to 7). One byte (8 bits) gives $2^8 = 256$ values. Text, colors, pictures and sound can all be encoded as binary numbers.",
+            figure: echoFigure({ caption: "Binary numbers" }),
           },
           {
             heading: "Digitizing an analog signal",
             body: "To store a sound digitally, a device **samples** the wave: it measures the amplitude many times per second and records each measurement as a binary number. The more often it samples, and the more bits it uses for each measurement, the closer the digital copy is to the original wave, but the larger the file.",
+            figure: echoFigure({ caption: "Digitizing an analog signal" }),
           },
         ],
         keyFormulas: [
@@ -72,6 +76,7 @@ export const lesson23: Lesson = {
           problem: "Convert the binary number $10110$ to a decimal number.",
           solution:
             "Write the place values: 16, 8, 4, 2, 1 above the digits 1, 0, 1, 1, 0. Add the places with a 1: $16 + 4 + 2 = 22$. So $10110_2 = 22$.",
+          figure: acctTable(["Key point"], [["Write the place values: 16, 8, 4, 2, 1 above the digits 1, 0, 1, 1, 0."],["Add the places with a 1: 16 + 4 + 2 = 22."],["So 10110 2 = 22."]], { caption: "Convert the binary number 10110 to a decimal number." }),
         },
       },
       questions: [
@@ -357,14 +362,17 @@ export const lesson23: Lesson = {
           {
             heading: "Noise and signal quality",
             body: "As a signal travels it gets weaker and picks up **noise**, random unwanted changes. An analog signal carries information in its exact shape, so noise changes the information, and amplifying the signal also amplifies the noise. The errors build up with distance.\n\nA digital signal only has to be recognized as 1 or 0. If noise is small the receiver can still tell which it is, and a repeater can **regenerate** a clean copy of the original pulses. So digital signals can be sent long distances and copied with little or no loss of quality.",
+            figure: generatorFigure({ caption: "Noise and signal quality" }),
           },
           {
             heading: "Error checking",
             body: "If noise is large, a bit can flip from 0 to 1. Systems add extra data to detect this. A **parity bit** is an extra bit added so that the total number of 1s is always even (or always odd). If the receiver counts the wrong number of 1s, it knows an error happened and asks for the data again.\n\nExample with even parity: the data 1011001 has four 1s, so the parity bit is 0. The data 1011101 has five 1s, so the parity bit is 1 to make six.",
+            figure: acctTable(["Key point"], [["If noise is large, a bit can flip from 0 to 1."],["Systems add extra data to detect this."],["A parity bit is an extra bit added so that the total number of 1s is always eve…"],["If the receiver counts the wrong number of 1s, it knows an error happened and a…"]], { caption: "Error checking" }),
           },
           {
             heading: "Evaluating designs",
             body: "Engineers compare ways of sending a signal using **criteria** such as speed (bits per second), range, cost, reliability, and security.\n\n- **Optical fiber** sends pulses of light: very fast, little noise, long range, higher cost to install.\n- **Copper cable** sends electrical pulses: cheaper, but more noise and signal loss over distance.\n- **Wireless** (radio or microwaves): convenient and flexible, but can suffer interference and is easier to intercept.\n\nTransmission time is $t = \\dfrac{\\text{data size}}{\\text{data rate}}$. A good evaluation uses evidence for each criterion, then reaches a justified conclusion.",
+            figure: processFigure([{"title":"Optical fiber sends pulses of light…","icon":"arrow-right"},{"title":"Copper cable sends electrical pulse…","icon":"flask"},{"title":"Wireless (radio or microwaves): con…","icon":"check-circle"}], { caption: "Evaluating designs" }),
           },
         ],
         keyFormulas: [
@@ -387,6 +395,7 @@ export const lesson23: Lesson = {
             "A file of $48\\,000\\,000$ bits is sent over a connection with a data rate of $12\\,000\\,000$ bits per second. How long does it take?",
           solution:
             "Use $t = \\dfrac{\\text{data size}}{\\text{data rate}} = \\dfrac{48\\,000\\,000}{12\\,000\\,000} = 4\\text{ s}$.",
+          figure: acctTable(["Key point"], [["Use t = data size data rate = 48\\,000\\,000 12\\,000\\,000 = 4 s ."]], { caption: "A file of 48\\,000\\,000 bits is sent over a connection with a data rat…" }),
         },
       },
       questions: [
@@ -672,6 +681,43 @@ export const lesson23: Lesson = {
             ],
             examinerNote:
               "(d) Accept any recommendation supported by data from the table. Award the final mark only if the recommendation matches the reasoning. (e) Allow checksum or sending data twice.",
+          },
+        },
+        {
+          id: "s8-u2-digital-reliability-design-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Digital Signals — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

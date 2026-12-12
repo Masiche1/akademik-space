@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, forceFigure } from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "s8-u1-lesson-1-3",
@@ -57,10 +58,12 @@ export const lesson13: Lesson = {
           {
             heading: "Kinetic energy",
             body: "**Kinetic energy** (KE) is the energy of motion. It depends on mass and on speed.\n\n$$KE=\\frac{1}{2}mv^2$$\n\n$m$ is mass in kilograms and $v$ is speed in $\\text{m/s}$. KE is measured in joules (J).\n\nSpeed is **squared**, so it has a bigger effect than mass. Doubling the mass doubles the KE, but doubling the speed makes the KE **four times** greater. This is why high-speed crashes are so dangerous.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Kinetic energy" }),
           },
           {
             heading: "Potential energy",
             body: "**Potential energy** is stored energy that depends on the position of objects or on how they are arranged. **Gravitational potential energy** (GPE) depends on mass and height.\n\n$$GPE=mgh$$\n\n$g$ is the gravitational field strength ($9.8\\text{ N/kg}$ on Earth, which we round to $10\\text{ N/kg}$ in some problems) and $h$ is the height in meters. Lifting an object higher, or lifting a more massive object, stores more GPE.\n\nStretched springs and magnets pulled apart also store potential energy. When an object falls, GPE changes into KE.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"pull","direction":"left"},{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "Potential energy" }),
           },
         ],
         keyFormulas: [
@@ -75,6 +78,7 @@ export const lesson13: Lesson = {
           problem: "A 2 kg ball moves at 3 m/s. Calculate its kinetic energy.",
           solution:
             "$KE=\\frac{1}{2}mv^2=\\frac{1}{2}\\times2\\times3^2=\\frac{1}{2}\\times2\\times9=9\\text{ J}$.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A 2 kg ball moves at 3 m/s. Calculate its kinetic energy." }),
         },
       },
       questions: [
@@ -329,10 +333,12 @@ export const lesson13: Lesson = {
           {
             heading: "Conservation of energy",
             body: "The **law of conservation of energy** says that energy cannot be created or destroyed. It can only be **transferred** from one object to another or **transformed** from one form to another. The total energy of a closed system stays the same.\n\nA swinging pendulum continuously changes GPE to KE and back again. Each swing is slightly lower, because some energy is transferred to the surroundings as thermal energy by friction at the pivot and air resistance. This energy is not destroyed, but it is spread out and hard to use again.",
+            figure: forceFigure({ forces: [{"name":"friction","direction":"left"}], blockLabel: "object", caption: "Conservation of energy" }),
           },
           {
             heading: "Thermal energy and insulation",
             body: "**Temperature** measures the average kinetic energy of the particles in a substance. **Thermal energy** depends on the temperature, the mass, and the type of material. Thermal energy always flows from a **hotter** object to a **cooler** one until the temperatures become equal.\n\nIt moves by conduction, convection and radiation. An **insulator** (such as foam, wool or trapped air) slows the transfer. To design a container that keeps drinks hot:\n\n- use a poor conductor for the walls,\n- trap air or use a vacuum layer,\n- use a lid and a shiny inner surface to reduce losses.\n\nTo test a design, change only one variable, such as the material, and measure the temperature drop in the same time.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Thermal energy and insulation" }),
           },
         ],
         keyFormulas: [
@@ -354,6 +360,7 @@ export const lesson13: Lesson = {
             "A ball at the top of a ramp has 12 J of GPE. At the bottom it has 10 J of KE. Account for the missing energy.",
           solution:
             "Total energy is conserved, so the missing energy is $12-10=2\\text{ J}$. It was transferred to the surroundings as thermal energy (and sound) by friction and air resistance.",
+          figure: forceFigure({ forces: [{"name":"friction","direction":"left"}], blockLabel: "object", caption: "A ball at the top of a ramp has 12 J of GPE. At the bottom it has 10…" }),
         },
       },
       questions: [
@@ -608,6 +615,42 @@ export const lesson13: Lesson = {
             ],
             examinerNote:
               "(a) A1 for each. (c) Reject 'a vacuum is a good insulator' without particles. (e) Allow any sensible design change and any valid control variable.",
+          },
+        },
+        {
+          id: "s8-u1-energy-transfer-thermal-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Energy — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

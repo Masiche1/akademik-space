@@ -26,6 +26,23 @@ export const lesson22: Lesson = {
           {
             heading: "Facts to know",
             body: "Know all multiplication facts through **10 x 10**. Special facts: anything x **0** = 0, anything x **1** = itself, **squares** (same number x itself).",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Multiplication facts",
+                  columns: ["×", "1", "2", "3", "4", "5"],
+                  rows: [
+                    ["6", "6", "12", "18", "24", "30"],
+                    ["7", "7", "14", "21", "28", "35"],
+                    ["8", "8", "16", "24", "32", "40"],
+                    ["9", "9", "18", "27", "36", "45"],
+                    ["10", "10", "20", "30", "40", "50"],
+                  ],
+                },
+              ],
+              caption: "Facts to know — extend each row to 10.",
+            },
           },
           {
             heading: "Commutative property",
@@ -40,6 +57,634 @@ export const lesson22: Lesson = {
         workedExample: {
           problem: "What is $7 \\times 8$? Use commutative property if needed.",
           solution: "$7 \\times 8 = 56$ (or $8 \\times 7 = 56$).",
+          figure: {
+            kind: "labeled",
+            view: { width: 386, height: 316 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "7 rows", at: [8, 156], anchor: "middle" },
+              { text: "8 columns", at: [198, 298], anchor: "middle" },
+            ],
+            caption:
+              "$7 \\times 8 = 56$ — also $8 \\times 7$ by the commutative property.",
+          },
         },
       },
       questions: [
@@ -49,47 +694,45 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "$9 \\times 9$ equals...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "72"
-                    },
-                    {
-                              "id": "b",
-                              "text": "81"
-                    },
-                    {
-                              "id": "c",
-                              "text": "90"
-                    },
-                    {
-                              "id": "d",
-                              "text": "99"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "72",
+              },
+              {
+                id: "b",
+                text: "81",
+              },
+              {
+                id: "c",
+                text: "90",
+              },
+              {
+                id: "d",
+                text: "99",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "9 x 9 = 81."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "9 x 9 = 81.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "81",
-          "commonErrors": [
-                    "Wrong product."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "9 x 9 = 81.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "9 x 9 = 81.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "81",
+            commonErrors: ["Wrong product."],
+          },
         },
         {
           id: "m3-u2-multiply-facts-q2",
@@ -97,47 +740,45 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "$5 \\times 6$ equals $6 \\times 5$ because...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "they are different"
-                    },
-                    {
-                              "id": "b",
-                              "text": "multiplication is commutative"
-                    },
-                    {
-                              "id": "c",
-                              "text": "they are both 30"
-                    },
-                    {
-                              "id": "d",
-                              "text": "zero property"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "they are different",
+              },
+              {
+                id: "b",
+                text: "multiplication is commutative",
+              },
+              {
+                id: "c",
+                text: "they are both 30",
+              },
+              {
+                id: "d",
+                text: "zero property",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Commutative: order doesn't matter."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Commutative: order doesn't matter.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "commutative",
-          "commonErrors": [
-                    "Thinks different."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Commutative: order doesn't matter.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Commutative: order doesn't matter.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "commutative",
+            commonErrors: ["Thinks different."],
+          },
         },
         {
           id: "m3-u2-multiply-facts-q3",
@@ -145,34 +786,32 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "Solve $8 \\times 8$.",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Answer",
-                              "answer": 64
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Answer",
+                answer: 64,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "reasoning",
-                              "statement": "8 x 8 = 64."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "64",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "64",
-          "commonErrors": [
-                    "Wrong product."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "reasoning",
+                statement: "8 x 8 = 64.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "64",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "64",
+            commonErrors: ["Wrong product."],
+          },
         },
         {
           id: "m3-u2-multiply-facts-q4",
@@ -180,34 +819,32 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "Solve $10 \\times 7$.",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Answer",
-                              "answer": 70
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Answer",
+                answer: 70,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "reasoning",
-                              "statement": "10 x 7 = 70."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "70",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "70",
-          "commonErrors": [
-                    "Wrong product."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "reasoning",
+                statement: "10 x 7 = 70.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "70",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "70",
+            commonErrors: ["Wrong product."],
+          },
         },
         {
           id: "m3-u2-multiply-facts-q5",
@@ -215,178 +852,626 @@ export const lesson22: Lesson = {
           totalMarks: 2,
           stem: "Solve $6 \\times 9$ and $9 \\times 6$. Why are they the same?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Facts",
-                              "statement": "6 x 9 = 54 = 9 x 6."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Solves both.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    },
-                    {
-                              "reasoning": "Explains commutative.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    }
-          ],
-          "finalAnswer": "**54 both; commutative**",
-          "commonErrors": [
-                    "Wrong answer.",
-                    "No explanation."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Facts",
+                statement: "6 x 9 = 54 = 9 x 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Solves both.",
+                marks: 1,
+                markCode: "M1",
+              },
+              {
+                reasoning: "Explains commutative.",
+                marks: 1,
+                markCode: "M1",
+              },
+            ],
+            finalAnswer: "**54 both; commutative**",
+            commonErrors: ["Wrong answer.", "No explanation."],
+          },
         },
         {
           id: "m3-u2-multiply-facts-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Fact\" mean?",
+          stem: 'What does the word "Fact" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Answer."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Multiplication equation."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Numbers multiplied."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Order doesn't matter."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Answer.",
+              },
+              {
+                id: "b",
+                text: "Multiplication equation.",
+              },
+              {
+                id: "c",
+                text: "Numbers multiplied.",
+              },
+              {
+                id: "d",
+                text: "Order doesn't matter.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Fact\" means Multiplication equation."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Fact\" means Multiplication equation.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Fact** = Multiplication equation.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Fact" means Multiplication equation.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Fact" means Multiplication equation.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Fact** = Multiplication equation.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u2-multiply-facts-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Product\" mean?",
+          stem: 'What does the word "Product" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Numbers multiplied."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Order doesn't matter."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Anything x 0 = 0."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Answer."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Numbers multiplied.",
+              },
+              {
+                id: "b",
+                text: "Order doesn't matter.",
+              },
+              {
+                id: "c",
+                text: "Anything x 0 = 0.",
+              },
+              {
+                id: "d",
+                text: "Answer.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Product\" means Answer."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Product\" means Answer.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Product** = Answer.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Product" means Answer.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Product" means Answer.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Product** = Answer.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u2-multiply-facts-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Factor\" mean?",
+          stem: 'What does the word "Factor" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Order doesn't matter."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Numbers multiplied."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Anything x 0 = 0."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Anything x 1 = itself."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Order doesn't matter.",
+              },
+              {
+                id: "b",
+                text: "Numbers multiplied.",
+              },
+              {
+                id: "c",
+                text: "Anything x 0 = 0.",
+              },
+              {
+                id: "d",
+                text: "Anything x 1 = itself.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Factor\" means Numbers multiplied."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Factor\" means Numbers multiplied.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Factor** = Numbers multiplied.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Factor" means Numbers multiplied.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Factor" means Numbers multiplied.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Factor** = Numbers multiplied.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m3-u2-multiply-facts-qf1",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows part of the 9 times table. What is $9 \\times 7$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "9 times table",
+                columns: ["Fact", "Product"],
+                rows: [
+                  ["$9 \\times 1$", "9"],
+                  ["$9 \\times 2$", "18"],
+                  ["$9 \\times 3$", "27"],
+                  ["$9 \\times 4$", "36"],
+                  ["$9 \\times 5$", "45"],
+                  ["$9 \\times 6$", "54"],
+                  ["$9 \\times 7$", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "63" },
+              { id: "b", text: "72" },
+              { id: "c", text: "56" },
+              { id: "d", text: "61" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Skip counting",
+                statement:
+                  "The 9 times table counts up in nines: 9, 18, 27, ...",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "After $9 \\times 6 = 54$ comes $54 + 9 = 63$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 63",
+            commonErrors: ["Using the 8 times table or adding incorrectly."],
+          },
+        },
+        {
+          id: "m3-u2-multiply-facts-qf2",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The array shows 8 rows of 4 stars. Which fact gives the total number of stars?",
+          figure: {
+            kind: "labeled",
+            view: { width: 218, height: 352 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "8 rows", at: [8, 174], anchor: "middle" },
+              { text: "4 columns", at: [114, 334], anchor: "middle" },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$8 \\times 4 = 32$" },
+              { id: "b", text: "$8 + 4 = 12$" },
+              { id: "c", text: "$4 \\times 4 = 16$" },
+              { id: "d", text: "$8 \\times 8 = 64$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Array model",
+                statement: "Rows $\\times$ columns = total.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "8 rows of 4 is $8 \\times 4 = 32$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $8 \\times 4 = 32$",
+            commonErrors: [
+              "Counting only one row or adding instead of multiplying.",
+            ],
+          },
         },
       ],
     },

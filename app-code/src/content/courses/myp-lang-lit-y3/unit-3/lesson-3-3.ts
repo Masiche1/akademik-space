@@ -12,17 +12,37 @@ export const lesson33: Lesson = {
     "Criterion D: Using language",
   ],
   vocabulary: [
-    { term: "Speech", definition: "A spoken text designed to inform, persuade or inspire an audience." },
-    { term: "Rhetorical question", definition: "A question asked for effect, not to be answered — 'What kind of future do we want?'" },
-    { term: "Call to action", definition: "The ending that tells the audience what to do — 'Join us', 'Stand up', 'Act now'." },
-    { term: "Direct address", definition: "Speaking directly to the audience — 'you', 'we', 'my friends'." },
-    { term: "Oral delivery", definition: "How a speech sounds when spoken — pace, pauses, emphasis." },
+    {
+      term: "Speech",
+      definition:
+        "A spoken text designed to inform, persuade or inspire an audience.",
+    },
+    {
+      term: "Rhetorical question",
+      definition:
+        "A question asked for effect, not to be answered — 'What kind of future do we want?'",
+    },
+    {
+      term: "Call to action",
+      definition:
+        "The ending that tells the audience what to do — 'Join us', 'Stand up', 'Act now'.",
+    },
+    {
+      term: "Direct address",
+      definition:
+        "Speaking directly to the audience — 'you', 'we', 'my friends'.",
+    },
+    {
+      term: "Oral delivery",
+      definition: "How a speech sounds when spoken — pace, pauses, emphasis.",
+    },
   ],
   concepts: [
     {
       id: "mll3-u3-speech-structure",
       title: "Speech structure",
-      skill: "Write speeches with hook, body and call to action using rhetorical devices.",
+      skill:
+        "Write speeches with hook, body and call to action using rhetorical devices.",
       lesson: {
         sections: [
           {
@@ -39,11 +59,16 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Speech formula", statement: "Hook → Body (points + evidence) → Call to action. Use repetition, questions, direct address." },
+          {
+            name: "Speech formula",
+            statement:
+              "Hook → Body (points + evidence) → Call to action. Use repetition, questions, direct address.",
+          },
         ],
         workedExample: {
           problem: "Write a hook for a speech about saving the school garden.",
-          solution: "'Every morning, our school garden feeds the birds — but next month, it might feed the bulldozers. Will you let that happen?'",
+          solution:
+            "'Every morning, our school garden feeds the birds — but next month, it might feed the bulldozers. Will you let that happen?'",
         },
       },
       questions: [
@@ -57,19 +82,33 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "The speech title" },
               { id: "b", text: "The first sentence" },
-              { id: "c", text: "The ending that tells the audience what to do" },
+              {
+                id: "c",
+                text: "The ending that tells the audience what to do",
+              },
               { id: "d", text: "A type of question" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Call to action", statement: "The call to action tells the audience what to do next." },
+              {
+                kind: "convention",
+                name: "Call to action",
+                statement:
+                  "The call to action tells the audience what to do next.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B (Organizing): call to action = ending telling audience what to do — (b).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B (Organizing): call to action = ending telling audience what to do — (b).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** The ending that tells the audience what to do",
+            finalAnswer:
+              "**(c)** The ending that tells the audience what to do",
           },
         },
         {
@@ -85,13 +124,29 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Rhetorical devices", statement: "Repetition, triads and calls to action make speeches persuasive." },
+              {
+                kind: "technique",
+                name: "Rhetorical devices",
+                statement:
+                  "Repetition, triads and calls to action make speeches persuasive.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'We can. We have the power. We have the will.' — repetition of 'We' creates momentum.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'sign the petition, speak to your neighbours, and make this town listen' — triad + call to action.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'We can. We have the power. We have the will.' — repetition of 'We' creates momentum.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'sign the petition, speak to your neighbours, and make this town listen' — triad + call to action.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Repetition ('We can. We have...') and triad/call to action ('sign... speak... make this town listen').",
+            finalAnswer:
+              "Repetition ('We can. We have...') and triad/call to action ('sign... speak... make this town listen').",
           },
         },
         {
@@ -102,14 +157,35 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Oral rhetoric", statement: "Speeches must hold attention — repetition aids memory, questions engage listeners." },
+              {
+                kind: "technique",
+                name: "Oral rhetoric",
+                statement:
+                  "Speeches must hold attention — repetition aids memory, questions engage listeners.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): repetition aids memory and builds emotional momentum — listeners can't re-read, so key phrases must stick.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): rhetorical questions engage listeners directly — 'What kind of future do we want?' makes them think.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion B (Organizing): unlike essays, speeches need shorter sentences, pauses and direct address — they're heard, not read.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): repetition aids memory and builds emotional momentum — listeners can't re-read, so key phrases must stick.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): rhetorical questions engage listeners directly — 'What kind of future do we want?' makes them think.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): unlike essays, speeches need shorter sentences, pauses and direct address — they're heard, not read.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Repetition aids memory and builds momentum; rhetorical questions engage listeners — speeches are heard so they need shorter, punchier, more repetitive language than essays.",
+            finalAnswer:
+              "Repetition aids memory and builds momentum; rhetorical questions engage listeners — speeches are heard so they need shorter, punchier, more repetitive language than essays.",
           },
         },
         {
@@ -118,24 +194,74 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Write a hook for a speech about protecting the school garden.", marks: 2 },
-            { label: "b", prompt: "Write one body point with evidence (why the garden matters).", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Write a hook for a speech about protecting the school garden.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write one body point with evidence (why the garden matters).",
+              marks: 1,
+            },
             { label: "c", prompt: "Write a call to action ending.", marks: 1 },
-            { label: "d", prompt: "Explain how your speech is written 'for the ear'.", marks: 1 },
+            {
+              label: "d",
+              prompt: "Explain how your speech is written 'for the ear'.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Speech writing", statement: "Hook → evidence → call to action; short sentences and direct address for the ear." },
+              {
+                kind: "technique",
+                name: "Speech writing",
+                statement:
+                  "Hook → evidence → call to action; short sentences and direct address for the ear.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C (Producing text): a hook — question, story or surprising fact about the garden.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D (Using language): attention-grabbing language, not a flat statement.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion A (Analysing): a body point with evidence, e.g. 'The garden provides food for wildlife (evidence: 15 bird species recorded).'", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion B (Organizing): a call to action, e.g. 'Sign the petition today — let's save our garden.'", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D (Using language): short sentences, direct address ('you', 'we'), no complex clauses — written to be spoken.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C (Producing text): a hook — question, story or surprising fact about the garden.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D (Using language): attention-grabbing language, not a flat statement.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): a body point with evidence, e.g. 'The garden provides food for wildlife (evidence: 15 bird species recorded).'",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): a call to action, e.g. 'Sign the petition today — let's save our garden.'",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D (Using language): short sentences, direct address ('you', 'we'), no complex clauses — written to be spoken.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) Hook. (b) Evidence-backed point. (c) Call to action. (d) Short sentences, direct address — for the ear.",
+            finalAnswer:
+              "(a) Hook. (b) Evidence-backed point. (c) Call to action. (d) Short sentences, direct address — for the ear.",
           },
         },
         {
@@ -148,19 +274,33 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "A type of question" },
               { id: "b", text: "The main argument" },
-              { id: "c", text: "The opening that grabs the audience's attention" },
+              {
+                id: "c",
+                text: "The opening that grabs the audience's attention",
+              },
               { id: "d", text: "The ending" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Speech hook", statement: "The hook grabs attention — a question, story or surprising fact." },
+              {
+                kind: "convention",
+                name: "Speech hook",
+                statement:
+                  "The hook grabs attention — a question, story or surprising fact.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B (Organizing): hook = attention-grabbing opening — (b).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B (Organizing): hook = attention-grabbing opening — (b).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** The opening that grabs the audience's attention",
+            finalAnswer:
+              "**(c)** The opening that grabs the audience's attention",
           },
         },
         {
@@ -174,18 +314,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "A question with no answer" },
               { id: "b", text: "A question in a textbook" },
               { id: "c", text: "A question expecting a factual answer" },
-              { id: "d", text: "A question asked for effect, not to be answered" },
+              {
+                id: "d",
+                text: "A question asked for effect, not to be answered",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Rhetorical question", statement: "A rhetorical question is asked for effect, not to be answered." },
+              {
+                kind: "definition",
+                name: "Rhetorical question",
+                statement:
+                  "A rhetorical question is asked for effect, not to be answered.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): rhetorical question = asked for effect — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): rhetorical question = asked for effect — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** A question asked for effect, not to be answered",
+            finalAnswer:
+              "**(d)** A question asked for effect, not to be answered",
           },
         },
         {
@@ -210,10 +364,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Triad", statement: "A triad is a three-part parallel structure — 'to build, to lead, to be'." },
+              {
+                kind: "technique",
+                name: "Triad",
+                statement:
+                  "A triad is a three-part parallel structure — 'to build, to lead, to be'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'to build, to lead, to be' is a triad — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'to build, to lead, to be' is a triad — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** A triad — a three-part list",
           },
@@ -226,7 +390,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "'What if I told you the playground you play on every day could be gone by September?'" },
+              {
+                id: "a",
+                text: "'What if I told you the playground you play on every day could be gone by September?'",
+              },
               { id: "b", text: "'Good morning everyone, my name is...'" },
               { id: "c", text: "'Thank you for having me.'" },
               { id: "d", text: "'Today I will discuss parking.'" },
@@ -235,12 +402,23 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Speech hook", statement: "Hooks use questions, stories, surprising facts or direct address to grab attention." },
+              {
+                kind: "technique",
+                name: "Speech hook",
+                statement:
+                  "Hooks use questions, stories, surprising facts or direct address to grab attention.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C (Producing text): (b) is a vivid question that creates urgency; the others are flat openings — (b).", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C (Producing text): (b) is a vivid question that creates urgency; the others are flat openings — (b).",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** 'What if I told you the playground you play on every day could be gone by September?'",
+            finalAnswer:
+              "**(a)** 'What if I told you the playground you play on every day could be gone by September?'",
           },
         },
         {
@@ -256,14 +434,36 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Rhetorical momentum", statement: "Repetition and triads build rhythm and emotional force in speeches." },
+              {
+                kind: "technique",
+                name: "Rhetorical momentum",
+                statement:
+                  "Repetition and triads build rhythm and emotional force in speeches.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'too high, too long, too small' is a triad of obstacles — the parallel structure makes the doubt feel overwhelming.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'breathing the same air, dreaming the same dreams' uses repetition of 'same' — it unites speaker and audience.", evidence: "same air ... same dreams", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the contrast between 'They said' (doubt) and 'look at us now' (triumph) creates momentum — the speech builds from obstacle to achievement.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'too high, too long, too small' is a triad of obstacles — the parallel structure makes the doubt feel overwhelming.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'breathing the same air, dreaming the same dreams' uses repetition of 'same' — it unites speaker and audience.",
+                evidence: "same air ... same dreams",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the contrast between 'They said' (doubt) and 'look at us now' (triumph) creates momentum — the speech builds from obstacle to achievement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The triad of obstacles builds rhythmic doubt; 'same air, same dreams' unites the audience; the 'They said' → 'look at us' contrast creates triumphant momentum.",
+            finalAnswer:
+              "The triad of obstacles builds rhythmic doubt; 'same air, same dreams' unites the audience; the 'They said' → 'look at us' contrast creates triumphant momentum.",
           },
         },
         {
@@ -272,24 +472,73 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Write a hook for a speech about protecting the school garden.", marks: 2 },
-            { label: "b", prompt: "Write one body point with evidence.", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Write a hook for a speech about protecting the school garden.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write one body point with evidence.",
+              marks: 1,
+            },
             { label: "c", prompt: "Write a call to action.", marks: 1 },
-            { label: "d", prompt: "Explain one way your speech is 'written for the ear'.", marks: 1 },
+            {
+              label: "d",
+              prompt: "Explain one way your speech is 'written for the ear'.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Speech writing", statement: "Hook → evidence → call to action; short sentences and direct address for the ear." },
+              {
+                kind: "technique",
+                name: "Speech writing",
+                statement:
+                  "Hook → evidence → call to action; short sentences and direct address for the ear.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C (Producing text): a hook — question, story or surprising fact about the garden.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D (Using language): attention-grabbing, spoken-style language.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion A (Analysing): a body point with evidence, e.g. 'The garden feeds 20 bird species (evidence: wildlife survey).'", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion B (Organizing): a call to action, e.g. 'Sign the petition — let's save our garden.'", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D (Using language): short sentences, direct address ('you', 'we'), no complex clauses — written to be spoken.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C (Producing text): a hook — question, story or surprising fact about the garden.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D (Using language): attention-grabbing, spoken-style language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): a body point with evidence, e.g. 'The garden feeds 20 bird species (evidence: wildlife survey).'",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): a call to action, e.g. 'Sign the petition — let's save our garden.'",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D (Using language): short sentences, direct address ('you', 'we'), no complex clauses — written to be spoken.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) Hook. (b) Evidence-backed point. (c) Call to action. (d) Short sentences/direct address — for the ear.",
+            finalAnswer:
+              "(a) Hook. (b) Evidence-backed point. (c) Call to action. (d) Short sentences/direct address — for the ear.",
           },
         },
         {
@@ -304,16 +553,24 @@ export const lesson33: Lesson = {
           stem: "How many rhetorical devices can you identify in this speech? Enter a number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 3 },
-            ],
+            parts: [{ label: "a", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Rhetorical devices", statement: "Repetition ('We can. We have...'), triad ('sign... speak... make'), and call to action." },
+              {
+                kind: "technique",
+                name: "Rhetorical devices",
+                statement:
+                  "Repetition ('We can. We have...'), triad ('sign... speak... make'), and call to action.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): repetition, triad and call to action — 3 devices.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): repetition, triad and call to action — 3 devices.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3",
           },
@@ -328,19 +585,33 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Using long sentences" },
               { id: "b", text: "Reading from a script" },
-              { id: "c", text: "Using 'you', 'we', 'my friends' to speak directly to the audience" },
+              {
+                id: "c",
+                text: "Using 'you', 'we', 'my friends' to speak directly to the audience",
+              },
               { id: "d", text: "Speaking only to the front row" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Direct address", statement: "Direct address speaks to the audience using 'you', 'we', 'my friends'." },
+              {
+                kind: "definition",
+                name: "Direct address",
+                statement:
+                  "Direct address speaks to the audience using 'you', 'we', 'my friends'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): direct address = 'you'/'we' to the audience — (b).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): direct address = 'you'/'we' to the audience — (b).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(c)** Using 'you', 'we', 'my friends' to speak directly to the audience",
+            finalAnswer:
+              "**(c)** Using 'you', 'we', 'my friends' to speak directly to the audience",
           },
         },
         {
@@ -354,8 +625,17 @@ export const lesson33: Lesson = {
           },
           stem: "Answer both parts with numbers only.",
           parts: [
-            { label: "a", prompt: "How many rhetorical questions appear in the speech?", marks: 1 },
-            { label: "b", prompt: "How many times does the speaker address the audience directly?", marks: 1 },
+            {
+              label: "a",
+              prompt: "How many rhetorical questions appear in the speech?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "How many times does the speaker address the audience directly?",
+              marks: 1,
+            },
           ],
           response: {
             type: "numeric",
@@ -366,11 +646,28 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Rhetorical questions", statement: "Two questions asked for effect — 'What kind of future?', 'What kind of town?'" },
+              {
+                kind: "technique",
+                name: "Rhetorical questions",
+                statement:
+                  "Two questions asked for effect — 'What kind of future?', 'What kind of town?'",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): two rhetorical questions — 2.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion D (Using language): no direct 'you'/'we' address — 0.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): two rhetorical questions — 2.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): no direct 'you'/'we' address — 0.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "(a) 2 (b) 0",
           },
@@ -385,19 +682,33 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Because repetition is easier" },
               { id: "b", text: "There's no difference" },
-              { id: "c", text: "Because listeners can't re-read — repetition aids memory and builds momentum" },
+              {
+                id: "c",
+                text: "Because listeners can't re-read — repetition aids memory and builds momentum",
+              },
               { id: "d", text: "Because speeches are always shorter" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Oral rhetoric", statement: "Speeches are heard, not read — repetition makes key phrases stick." },
+              {
+                kind: "technique",
+                name: "Oral rhetoric",
+                statement:
+                  "Speeches are heard, not read — repetition makes key phrases stick.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): listeners can't re-read — repetition aids memory — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): listeners can't re-read — repetition aids memory — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Because listeners can't re-read — repetition aids memory and builds momentum",
+            finalAnswer:
+              "**(c)** Because listeners can't re-read — repetition aids memory and builds momentum",
           },
         },
         {
@@ -411,18 +722,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "Essays are always shorter" },
               { id: "b", text: "Speeches are read; essays are spoken" },
               { id: "c", text: "There is no difference" },
-              { id: "d", text: "Speeches are heard — they need repetition, direct address and shorter sentences; essays can be scanned" },
+              {
+                id: "d",
+                text: "Speeches are heard — they need repetition, direct address and shorter sentences; essays can be scanned",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Speech vs essay", statement: "Speeches are heard, not read — they need repetition, direct address and punchy sentences." },
+              {
+                kind: "technique",
+                name: "Speech vs essay",
+                statement:
+                  "Speeches are heard, not read — they need repetition, direct address and punchy sentences.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B (Organizing): speeches are heard — repetition, direct address and short sentences suit the ear; essays can be more complex — (b).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B (Organizing): speeches are heard — repetition, direct address and short sentences suit the ear; essays can be more complex — (b).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** Speeches are heard — they need repetition, direct address and shorter sentences; essays can be scanned",
+            finalAnswer:
+              "**(d)** Speeches are heard — they need repetition, direct address and shorter sentences; essays can be scanned",
           },
         },
         {
@@ -436,23 +761,67 @@ export const lesson33: Lesson = {
             text: "Friends, we did it. We built this school together — parents, teachers, students. Tonight we celebrate not just bricks and mortar, but the thousands of small choices that made it possible.",
           },
           parts: [
-            { label: "a", prompt: "Identify two rhetorical techniques.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two rhetorical techniques.",
+              marks: 2,
+            },
             { label: "b", prompt: "Explain the effect of each.", marks: 2 },
-            { label: "c", prompt: "Why is this suitable for a speech but not an essay?", marks: 1 },
+            {
+              label: "c",
+              prompt: "Why is this suitable for a speech but not an essay?",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Rhetorical devices", statement: "Inclusive 'we' and contrast ('not just... but') unite and elevate." },
+              {
+                kind: "technique",
+                name: "Rhetorical devices",
+                statement:
+                  "Inclusive 'we' and contrast ('not just... but') unite and elevate.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'We built this school together' — inclusive 'we' unites the audience.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): 'not just bricks and mortar, but...' — contrast/metaphor elevates human effort over physical building.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'we' makes everyone feel part of the success — shared ownership.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'bricks and mortar' vs 'small choices' contrasts physical vs human achievement — makes it feel deeper.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion D (Using language): the emotional, inclusive language is designed to be heard and felt — an essay would be more formal and analytical.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'We built this school together' — inclusive 'we' unites the audience.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'not just bricks and mortar, but...' — contrast/metaphor elevates human effort over physical building.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'we' makes everyone feel part of the success — shared ownership.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'bricks and mortar' vs 'small choices' contrasts physical vs human achievement — makes it feel deeper.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): the emotional, inclusive language is designed to be heard and felt — an essay would be more formal and analytical.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) Inclusive 'we', contrast ('not just... but'). (b) 'We' unites; contrast elevates human effort. (c) Emotional, inclusive language suits hearing; essays are more formal.",
+            finalAnswer:
+              "(a) Inclusive 'we', contrast ('not just... but'). (b) 'We' unites; contrast elevates human effort. (c) Emotional, inclusive language suits hearing; essays are more formal.",
           },
         },
       ],
@@ -460,7 +829,8 @@ export const lesson33: Lesson = {
     {
       id: "mll3-u3-delivery",
       title: "Delivering and presenting",
-      skill: "Prepare and deliver a speech or presentation with confidence, pace and appropriate body language.",
+      skill:
+        "Prepare and deliver a speech or presentation with confidence, pace and appropriate body language.",
       lesson: {
         sections: [
           {
@@ -477,11 +847,16 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Delivery checklist", statement: "Practice aloud → notes not script → pace + pauses → eye contact → adapt to audience." },
+          {
+            name: "Delivery checklist",
+            statement:
+              "Practice aloud → notes not script → pace + pauses → eye contact → adapt to audience.",
+          },
         ],
         workedExample: {
           problem: "You're nervous before a presentation. What helps?",
-          solution: "Practice aloud several times, prepare brief notes, breathe deeply, make eye contact with friendly faces, and remember the audience wants you to succeed.",
+          solution:
+            "Practice aloud several times, prepare brief notes, breathe deeply, make eye contact with friendly faces, and remember the audience wants you to succeed.",
         },
       },
       questions: [
@@ -496,18 +871,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "It's faster" },
               { id: "b", text: "It makes the speech shorter" },
               { id: "c", text: "It uses less paper" },
-              { id: "d", text: "You catch awkward phrasing and timing issues that silent reading misses" },
+              {
+                id: "d",
+                text: "You catch awkward phrasing and timing issues that silent reading misses",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Oral practice", statement: "Speaking aloud reveals rhythm, timing and awkwardness." },
+              {
+                kind: "technique",
+                name: "Oral practice",
+                statement:
+                  "Speaking aloud reveals rhythm, timing and awkwardness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): aloud practice catches spoken problems — (b).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): aloud practice catches spoken problems — (b).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** You catch awkward phrasing and timing issues that silent reading misses",
+            finalAnswer:
+              "**(d)** You catch awkward phrasing and timing issues that silent reading misses",
           },
         },
         {
@@ -518,13 +907,29 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Delivery skills", statement: "Pace, pauses, eye contact and preparation reduce nervousness." },
+              {
+                kind: "skill",
+                name: "Delivery skills",
+                statement:
+                  "Pace, pauses, eye contact and preparation reduce nervousness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): e.g. 'practice aloud', 'make eye contact', 'pause for emphasis', 'breathe deeply'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D (Using language): a second valid tip, e.g. 'prepare brief notes not full text' or 'focus on friendly faces'.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): e.g. 'practice aloud', 'make eye contact', 'pause for emphasis', 'breathe deeply'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): a second valid tip, e.g. 'prepare brief notes not full text' or 'focus on friendly faces'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. practice aloud, make eye contact, pause for emphasis, prepare notes not a full script.",
+            finalAnswer:
+              "e.g. practice aloud, make eye contact, pause for emphasis, prepare notes not a full script.",
           },
         },
         {
@@ -540,14 +945,36 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Confidence in delivery", statement: "Acknowledging nervousness and focusing on message builds connection." },
+              {
+                kind: "technique",
+                name: "Confidence in delivery",
+                statement:
+                  "Acknowledging nervousness and focusing on message builds connection.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): she admits nervousness openly — 'I'm still nervous' — which humanizes her and connects with the audience.", evidence: "I'm still nervous", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'what I have to say matters more' reframes the focus from self to message — a confidence technique.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): her preparation ('practiced a hundred times') and eye contact show professionalism despite nerves.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): she admits nervousness openly — 'I'm still nervous' — which humanizes her and connects with the audience.",
+                evidence: "I'm still nervous",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'what I have to say matters more' reframes the focus from self to message — a confidence technique.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): her preparation ('practiced a hundred times') and eye contact show professionalism despite nerves.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "She admits nerves openly, reframes focus to the message, and relies on preparation — acknowledging vulnerability builds connection and confidence.",
+            finalAnswer:
+              "She admits nerves openly, reframes focus to the message, and relies on preparation — acknowledging vulnerability builds connection and confidence.",
           },
         },
         {
@@ -556,23 +983,73 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Write a 3-sentence opening for a speech to your class about a topic you care about.", marks: 2 },
-            { label: "b", prompt: "Describe two delivery techniques you would use.", marks: 2 },
-            { label: "c", prompt: "Explain how you would adapt your delivery if the audience seemed bored.", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Write a 3-sentence opening for a speech to your class about a topic you care about.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe two delivery techniques you would use.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how you would adapt your delivery if the audience seemed bored.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Speech delivery", statement: "Preparation, pacing, eye contact and audience awareness." },
+              {
+                kind: "technique",
+                name: "Speech delivery",
+                statement:
+                  "Preparation, pacing, eye contact and audience awareness.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C (Producing text): an engaging opening — hook, direct address or question.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D (Using language): appropriate for oral delivery — conversational, not written-style.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D (Using language): two techniques — e.g. 'pause before key points', 'make eye contact', 'vary my pace'.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B (Organizing): techniques are specific and purposeful.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion A (Analysing): adapt by changing pace, adding energy, asking a question, or telling a story to re-engage.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C (Producing text): an engaging opening — hook, direct address or question.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D (Using language): appropriate for oral delivery — conversational, not written-style.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): two techniques — e.g. 'pause before key points', 'make eye contact', 'vary my pace'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): techniques are specific and purposeful.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): adapt by changing pace, adding energy, asking a question, or telling a story to re-engage.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Engaging opening. (b) Two delivery techniques. (c) Adapt by changing pace/energy or asking a question.",
+            finalAnswer:
+              "(a) Engaging opening. (b) Two delivery techniques. (c) Adapt by changing pace/energy or asking a question.",
           },
         },
         {
@@ -586,18 +1063,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "It's faster than silent reading" },
               { id: "b", text: "It makes the speech shorter" },
               { id: "c", text: "It uses less paper" },
-              { id: "d", text: "You catch awkward phrasing, timing and rhythm issues silent reading misses" },
+              {
+                id: "d",
+                text: "You catch awkward phrasing, timing and rhythm issues silent reading misses",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Oral practice", statement: "Speaking aloud reveals rhythm, timing and awkwardness." },
+              {
+                kind: "technique",
+                name: "Oral practice",
+                statement:
+                  "Speaking aloud reveals rhythm, timing and awkwardness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): aloud practice catches spoken problems — (b).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): aloud practice catches spoken problems — (b).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** You catch awkward phrasing, timing and rhythm issues silent reading misses",
+            finalAnswer:
+              "**(d)** You catch awkward phrasing, timing and rhythm issues silent reading misses",
           },
         },
         {
@@ -611,18 +1102,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "Scripts are not allowed" },
               { id: "b", text: "Notes make the speech shorter" },
               { id: "c", text: "Notes are easier to carry" },
-              { id: "d", text: "Notes let you make eye contact and speak naturally instead of reading" },
+              {
+                id: "d",
+                text: "Notes let you make eye contact and speak naturally instead of reading",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Delivery skills", statement: "Brief notes allow natural delivery and eye contact; full scripts create distance." },
+              {
+                kind: "skill",
+                name: "Delivery skills",
+                statement:
+                  "Brief notes allow natural delivery and eye contact; full scripts create distance.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): notes free you from reading — eye contact and natural speech — (b).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): notes free you from reading — eye contact and natural speech — (b).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** Notes let you make eye contact and speak naturally instead of reading",
+            finalAnswer:
+              "**(d)** Notes let you make eye contact and speak naturally instead of reading",
           },
         },
         {
@@ -647,10 +1152,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pauses", statement: "Pauses before speaking help compose yourself and add emphasis." },
+              {
+                kind: "skill",
+                name: "Pauses",
+                statement:
+                  "Pauses before speaking help compose yourself and add emphasis.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): 'took a breath' is a deliberate pause to compose — (b).", evidence: "took a breath", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): 'took a breath' is a deliberate pause to compose — (b).",
+                evidence: "took a breath",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Pausing to compose herself before speaking",
           },
@@ -663,21 +1179,38 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Memorise every word and read from a full script" },
+              {
+                id: "a",
+                text: "Memorise every word and read from a full script",
+              },
               { id: "b", text: "Skip practice and improvise entirely" },
               { id: "c", text: "Avoid eye contact with everyone" },
-              { id: "d", text: "Practise aloud several times and breathe deeply before starting" },
+              {
+                id: "d",
+                text: "Practise aloud several times and breathe deeply before starting",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nervousness management", statement: "Preparation, practice and reframing reduce nervousness." },
+              {
+                kind: "skill",
+                name: "Nervousness management",
+                statement:
+                  "Preparation, practice and reframing reduce nervousness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): practice and breathing are proven nervousness managers; scripts and avoidance undermine delivery — (b).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): practice and breathing are proven nervousness managers; scripts and avoidance undermine delivery — (b).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** Practise aloud several times and breathe deeply before starting",
+            finalAnswer:
+              "**(d)** Practise aloud several times and breathe deeply before starting",
           },
         },
         {
@@ -693,14 +1226,37 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Body language and delivery", statement: "Stance, voice and gestures reinforce or undercut the spoken message." },
+              {
+                kind: "technique",
+                name: "Body language and delivery",
+                statement:
+                  "Stance, voice and gestures reinforce or undercut the spoken message.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'strode', 'face set', 'voice ringing' — forceful body language and volume reinforce her defiant message.", evidence: "voice ringing", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'We will not be bullied' — absolutist, confrontational language matches her aggressive delivery.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'arms crossed' in the audience undercuts her claimed unity — her confident delivery doesn't convince everyone; body language reveals the gap between message and reception.", evidence: "arms crossed", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'strode', 'face set', 'voice ringing' — forceful body language and volume reinforce her defiant message.",
+                evidence: "voice ringing",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'We will not be bullied' — absolutist, confrontational language matches her aggressive delivery.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'arms crossed' in the audience undercuts her claimed unity — her confident delivery doesn't convince everyone; body language reveals the gap between message and reception.",
+                evidence: "arms crossed",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Forceful delivery ('strode', 'voice ringing') reinforces her defiance, but 'arms crossed' reveals some residents disagree — delivery can't fully hide resistance.",
+            finalAnswer:
+              "Forceful delivery ('strode', 'voice ringing') reinforces her defiance, but 'arms crossed' reveals some residents disagree — delivery can't fully hide resistance.",
           },
         },
         {
@@ -709,23 +1265,72 @@ export const lesson33: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Write a 3-sentence opening for a speech to your class.", marks: 2 },
-            { label: "b", prompt: "Describe two delivery techniques you would use.", marks: 2 },
-            { label: "c", prompt: "Explain how you would adapt if the audience seemed bored.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write a 3-sentence opening for a speech to your class.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe two delivery techniques you would use.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how you would adapt if the audience seemed bored.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Speech delivery", statement: "Engaging opening, purposeful delivery techniques, audience adaptation." },
+              {
+                kind: "technique",
+                name: "Speech delivery",
+                statement:
+                  "Engaging opening, purposeful delivery techniques, audience adaptation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C (Producing text): an engaging opening — hook, direct address or question.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D (Using language): conversational, spoken-style language.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D (Using language): two techniques — e.g. 'pause before key points', 'make eye contact', 'vary my pace', 'use gestures'.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B (Organizing): techniques are specific and purposeful.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion A (Analysing): adapt by changing pace, adding energy, asking a question, or telling a story to re-engage.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C (Producing text): an engaging opening — hook, direct address or question.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D (Using language): conversational, spoken-style language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): two techniques — e.g. 'pause before key points', 'make eye contact', 'vary my pace', 'use gestures'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B (Organizing): techniques are specific and purposeful.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): adapt by changing pace, adding energy, asking a question, or telling a story to re-engage.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Engaging opening. (b) Two delivery techniques. (c) Adapt by changing pace/energy or asking a question.",
+            finalAnswer:
+              "(a) Engaging opening. (b) Two delivery techniques. (c) Adapt by changing pace/energy or asking a question.",
           },
         },
         {
@@ -740,16 +1345,24 @@ export const lesson33: Lesson = {
           stem: "How many items are on this delivery checklist? Enter a number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 5 },
-            ],
+            parts: [{ label: "a", answer: 5 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Delivery checklist", statement: "Practice, notes, eye contact, pauses, adaptation — 5 items." },
+              {
+                kind: "skill",
+                name: "Delivery checklist",
+                statement:
+                  "Practice, notes, eye contact, pauses, adaptation — 5 items.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): five numbered items — 5.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): five numbered items — 5.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "5",
           },
@@ -765,18 +1378,31 @@ export const lesson33: Lesson = {
               { id: "a", text: "Ignore the audience" },
               { id: "b", text: "Avoid practicing" },
               { id: "c", text: "Read the speech as fast as possible" },
-              { id: "d", text: "Practice thoroughly and remember the audience wants you to succeed" },
+              {
+                id: "d",
+                text: "Practice thoroughly and remember the audience wants you to succeed",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Confidence", statement: "Preparation and reframing reduce nervousness." },
+              {
+                kind: "skill",
+                name: "Confidence",
+                statement: "Preparation and reframing reduce nervousness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): thorough practice + audience support — (b).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): thorough practice + audience support — (b).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** Practice thoroughly and remember the audience wants you to succeed",
+            finalAnswer:
+              "**(d)** Practice thoroughly and remember the audience wants you to succeed",
           },
         },
         {
@@ -790,7 +1416,11 @@ export const lesson33: Lesson = {
           },
           stem: "Answer both parts with numbers only.",
           parts: [
-            { label: "a", prompt: "How many speeches use informal language?", marks: 1 },
+            {
+              label: "a",
+              prompt: "How many speeches use informal language?",
+              marks: 1,
+            },
             { label: "b", prompt: "How many use formal language?", marks: 1 },
           ],
           response: {
@@ -802,11 +1432,28 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Audience adaptation", statement: "Informal for classmates; formal for the board — tone matches audience." },
+              {
+                kind: "skill",
+                name: "Audience adaptation",
+                statement:
+                  "Informal for classmates; formal for the board — tone matches audience.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D (Using language): Speech A is informal ('Hey', 'like', 'totally') — 1.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D (Using language): Speech B is formal ('I would like to present') — 1.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D (Using language): Speech A is informal ('Hey', 'like', 'totally') — 1.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): Speech B is formal ('I would like to present') — 1.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "(a) 1 (b) 1",
           },
@@ -822,18 +1469,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "It makes the speech shorter" },
               { id: "b", text: "It helps you read faster" },
               { id: "c", text: "It's required by law" },
-              { id: "d", text: "It connects you with the audience and shows confidence" },
+              {
+                id: "d",
+                text: "It connects you with the audience and shows confidence",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Eye contact", statement: "Eye contact connects speaker and audience — it builds trust and engagement." },
+              {
+                kind: "skill",
+                name: "Eye contact",
+                statement:
+                  "Eye contact connects speaker and audience — it builds trust and engagement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): eye contact connects and shows confidence — (b).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): eye contact connects and shows confidence — (b).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** It connects you with the audience and shows confidence",
+            finalAnswer:
+              "**(d)** It connects you with the audience and shows confidence",
           },
         },
         {
@@ -844,13 +1505,29 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Audience adaptation", statement: "Good speakers read the room and adjust pace, energy or content." },
+              {
+                kind: "technique",
+                name: "Audience adaptation",
+                statement:
+                  "Good speakers read the room and adjust pace, energy or content.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): adapt — change pace, add energy, ask a question, tell a story, or shorten remaining points to re-engage.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion D (Using language): e.g. 'speed up slightly', 'make eye contact with different sections', 'ask a direct question to wake them up'.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): adapt — change pace, add energy, ask a question, tell a story, or shorten remaining points to re-engage.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): e.g. 'speed up slightly', 'make eye contact with different sections', 'ask a direct question to wake them up'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Adapt — change pace, add energy, ask a question or tell a story to re-engage; a good speaker reads the room and adjusts.",
+            finalAnswer:
+              "Adapt — change pace, add energy, ask a question or tell a story to re-engage; a good speaker reads the room and adjusts.",
           },
         },
         {
@@ -864,23 +1541,67 @@ export const lesson33: Lesson = {
             text: "He'd rehearsed perfectly — in his head. Now, facing thirty pairs of eyes, his mind went blank. 'Um,' he said, staring at his notes. A few people shifted uncomfortably. He took a breath, looked up, and said, 'Let me try that again.'",
           },
           parts: [
-            { label: "a", prompt: "Identify two delivery problems the speaker faces.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two delivery problems the speaker faces.",
+              marks: 2,
+            },
             { label: "b", prompt: "Explain how he recovers.", marks: 2 },
-            { label: "c", prompt: "What lesson does this offer about preparation?", marks: 1 },
+            {
+              label: "c",
+              prompt: "What lesson does this offer about preparation?",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Delivery recovery", statement: "Mental rehearsal isn't enough — practice aloud; recovery through composure rebuilds confidence." },
+              {
+                kind: "technique",
+                name: "Delivery recovery",
+                statement:
+                  "Mental rehearsal isn't enough — practice aloud; recovery through composure rebuilds confidence.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'rehearsed perfectly — in his head' — he didn't practice aloud, so the words failed live; 'mind went blank' shows unpreparedness for pressure.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion D (Using language): 'Um', 'staring at notes' — visible nervousness and dependence on script undermine confidence.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'took a breath' — pause to compose; 'looked up' — re-engaged the audience; 'Let me try that again' — acknowledged the stumble honestly.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion D (Using language): his recovery shows composure — audiences forgive mistakes when the speaker stays calm and connected.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion A (Analysing): mental rehearsal isn't enough — you must practice aloud to build the muscle memory and confidence for live delivery.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'rehearsed perfectly — in his head' — he didn't practice aloud, so the words failed live; 'mind went blank' shows unpreparedness for pressure.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D (Using language): 'Um', 'staring at notes' — visible nervousness and dependence on script undermine confidence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'took a breath' — pause to compose; 'looked up' — re-engaged the audience; 'Let me try that again' — acknowledged the stumble honestly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): his recovery shows composure — audiences forgive mistakes when the speaker stays calm and connected.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): mental rehearsal isn't enough — you must practice aloud to build the muscle memory and confidence for live delivery.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Mental-only rehearsal, visible nervousness. (b) Pauses, looks up, honest recovery. (c) Practice aloud — mental rehearsal isn't enough for live delivery.",
+            finalAnswer:
+              "(a) Mental-only rehearsal, visible nervousness. (b) Pauses, looks up, honest recovery. (c) Practice aloud — mental rehearsal isn't enough for live delivery.",
           },
         },
       ],

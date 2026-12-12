@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "m9-u3",
   code: "3",
   title: "Systems of Equations and Exponents",
-  description: "Solve systems by substitution and elimination, and apply exponent laws to simplify expressions and model exponential growth.",
+  description:
+    "Solve systems by substitution and elimination, and apply exponent laws to simplify expressions and model exponential growth.",
   lessons: [lesson31, lesson32, lesson33],
 };

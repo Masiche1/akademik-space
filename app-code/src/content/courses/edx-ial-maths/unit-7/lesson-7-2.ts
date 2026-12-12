@@ -48,6 +48,28 @@ export const lesson72: Lesson = {
           {
             heading: "Objective and constraints",
             body: "The **objective** is the quantity to optimise (profit, cost, output). **Constraints** come from limited resources: each resource use is a linear expression bounded above (or below). Write each as an inequality.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Resource usage per unit",
+                  columns: [
+                    "Resource",
+                    "Table ($x$)",
+                    "Chair ($y$)",
+                    "Available",
+                  ],
+                  rows: [
+                    ["Labour (hours)", "$4$", "$3$", "$120$"],
+                    ["Wood (kg)", "$3$", "$2$", "$70$"],
+                    ["Profit (£)", "$30$", "$20$", "maximise"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption:
+                "Each row gives one linear constraint: $4x+3y\\le120$ and $3x+2y\\le70$; the profit row gives $Z=30x+20y$.",
+            },
           },
           {
             heading: "Checking the model",
@@ -66,6 +88,64 @@ export const lesson72: Lesson = {
             "A company makes tables ($x$) and chairs ($y$). Each table needs 4 hours labour and 3 kg wood; each chair needs 3 hours and 2 kg. Available: 120 hours, 70 kg. Profit £30 per table, £20 per chair. Formulate the LP.",
           solution:
             "Maximise $Z=30x+20y$ subject to $4x+3y\\le120$, $3x+2y\\le70$, $x,y\\ge0$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 26], y: [-1, 42] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [23.33, 0],
+                  [0, 35],
+                ],
+                fill: "url(#g-blue)",
+                label: "feasible region",
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 40],
+                  [30, 0],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 35],
+                  [23.33, 0],
+                ],
+              },
+              {
+                t: "label",
+                at: [29, 2],
+                text: "$4x+3y=120$",
+                offset: [0.5, -0.5],
+              },
+              {
+                t: "label",
+                at: [22, 37],
+                text: "$3x+2y=70$",
+                offset: [-1.5, 0.5],
+              },
+              {
+                t: "point",
+                at: [23.33, 0],
+                label: "$(\\frac{70}{3},0)$",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [0, 35],
+                label: "$(0,35)$",
+                labelOffset: [-1.8, 0],
+              },
+            ],
+            caption:
+              "The feasible region (shaded) is bounded by the axes and the labour/wood constraints; here $3x+2y=70$ is the binding constraint.",
+          },
         },
       },
       questions: [
@@ -315,6 +395,155 @@ export const lesson72: Lesson = {
               "Integer solution: check $(4,4)$: eggs $16\\le18$, oven $20\\le24$, $Z=14$; $(5,3)$: eggs $18$, oven $19$, $Z=14.5$; $(4,5)$: eggs $17$, oven $23$, $Z=15.5$; $(3,6)$: eggs $15$, oven $24$, $Z=15$; $(5,4)$: eggs $19$ ✗. Best integer near optimum is $(4,5)$ with $Z=15.5$.",
           },
         },
+        {
+          id: "edial-maths-u7-lpf-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the resource usage for two products $x$ and $y$ and the available resources. Which inequality represents the wood constraint?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Resource usage",
+                columns: [
+                  "Resource",
+                  "Product $x$",
+                  "Product $y$",
+                  "Available",
+                ],
+                rows: [
+                  ["Labour (hours)", "$2$", "$1$", "$20$"],
+                  ["Wood (kg)", "$3$", "$4$", "$24$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$2x+y\\le20$" },
+              { id: "b", text: "$3x+4y\\le24$" },
+              { id: "c", text: "$2x+3y\\le20$" },
+              { id: "d", text: "$x+4y\\le24$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Constraint",
+                statement:
+                  "Each resource row gives a linear inequality: usage $=$ coefficient $\\times$ variable, summed, bounded by availability.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The wood row gives $3$ kg per $x$ and $4$ kg per $y$, limited to $24$ kg: $3x+4y\\le24$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $3x+4y\\le24$",
+            commonErrors: [
+              "Using the labour row ($2x+y\\le20$) instead of the wood row.",
+              "Swapping the coefficients of $x$ and $y$.",
+            ],
+          },
+        },
+        {
+          id: "edial-maths-u7-lpf-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The diagram shows the feasible region for an LP in the first quadrant bounded by $x+y=4$. Which point is NOT in the feasible region?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [0, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 4],
+                  [4, 0],
+                ],
+              },
+              {
+                t: "label",
+                at: [3.4, 3.4],
+                text: "$x+y=4$",
+                offset: [0.3, 0.3],
+              },
+              {
+                t: "point",
+                at: [1, 2],
+                label: "$(1,2)$",
+                labelOffset: [0.5, 0.4],
+              },
+              {
+                t: "point",
+                at: [3, 2],
+                label: "$(3,2)$",
+                labelOffset: [0.5, -0.6],
+              },
+              {
+                t: "point",
+                at: [2, 1],
+                label: "$(2,1)$",
+                labelOffset: [0.5, -0.6],
+              },
+              {
+                t: "point",
+                at: [0.5, 3],
+                label: "$(0.5,3)$",
+                labelOffset: [-1.2, 0.3],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$(1,2)$" },
+              { id: "b", text: "$(3,2)$" },
+              { id: "c", text: "$(2,1)$" },
+              { id: "d", text: "$(0.5,3)$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Feasible region",
+                statement:
+                  "A point is feasible only if it satisfies every constraint, including $x+y\\le4$ and $x,y\\ge0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Check $x+y\\le4$: $(1,2)\\to3$ ok; $(3,2)\\to5$ violates; $(2,1)\\to3$ ok; $(0.5,3)\\to3.5$ ok.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $(3,2)$",
+            commonErrors: [
+              "Assuming any point in the first quadrant is feasible — it must also satisfy $x+y\\le4$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -327,6 +556,71 @@ export const lesson72: Lesson = {
           {
             heading: "Plotting constraints",
             body: "For each inequality, draw the boundary line (using intercepts), then shade the feasible side. The feasible region is the intersection of all half-planes plus the first quadrant ($x,y\\ge0$).",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 8], y: [-1, 6] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [6, 0],
+                    [4.5, 1.5],
+                    [0, 3],
+                  ],
+                  fill: "url(#g-blue)",
+                  label: "feasible",
+                },
+                {
+                  t: "line",
+                  through: [
+                    [0, 6],
+                    [6, 0],
+                  ],
+                },
+                {
+                  t: "line",
+                  through: [
+                    [0, 3],
+                    [6, 1],
+                  ],
+                },
+                {
+                  t: "label",
+                  at: [5.2, 4.6],
+                  text: "$x+y=6$",
+                  offset: [0.3, 0.3],
+                },
+                {
+                  t: "label",
+                  at: [6.2, 1.4],
+                  text: "$x+3y=9$",
+                  offset: [0.3, 0],
+                },
+                {
+                  t: "point",
+                  at: [6, 0],
+                  label: "$(6,0)$",
+                  labelOffset: [0, -0.8],
+                },
+                {
+                  t: "point",
+                  at: [0, 3],
+                  label: "$(0,3)$",
+                  labelOffset: [-1.6, 0],
+                },
+                {
+                  t: "point",
+                  at: [4.5, 1.5],
+                  label: "$(4.5,1.5)$",
+                  labelOffset: [0.4, 0.6],
+                },
+              ],
+              caption:
+                "Boundary lines $x+y=6$ and $x+3y=9$ with the feasible region shaded below them in the first quadrant.",
+            },
           },
           {
             heading: "Objective function lines",
@@ -348,6 +642,58 @@ export const lesson72: Lesson = {
             "Maximise $Z=x+2y$ subject to $x+y\\le6$, $x+3y\\le9$, $x,y\\ge0$. Find the optimum.",
           solution:
             "Vertices: $(0,0)$, $(6,0)$, $(0,3)$, and intersection of $x+y=6$, $x+3y=9$: subtract gives $2y=3$, $y=1.5$, $x=4.5$. $Z$ values: $0$, $6$, $6$, $4.5+3=7.5$. Optimum $(4.5,1.5)$, $Z=7.5$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [4.5, 1.5],
+                  [0, 3],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 6],
+                  [6, 0],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 3],
+                  [6, 1],
+                ],
+              },
+              {
+                t: "label",
+                at: [5.2, 4.6],
+                text: "$x+y=6$",
+                offset: [0.3, 0.3],
+              },
+              {
+                t: "label",
+                at: [6.2, 1.4],
+                text: "$x+3y=9$",
+                offset: [0.3, 0],
+              },
+              {
+                t: "point",
+                at: [4.5, 1.5],
+                label: "optimum",
+                labelOffset: [0.4, -0.8],
+              },
+            ],
+            caption:
+              "Sliding $x+2y=Z$ up-right, the last contact with the feasible region is the vertex $(4.5,1.5)$.",
+          },
         },
       },
       questions: [
@@ -581,6 +927,202 @@ export const lesson72: Lesson = {
             ],
             examinerNote:
               "Accept fractional LP answer; mention integer refinement for full marks.",
+          },
+        },
+        {
+          id: "edial-maths-u7-lps-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows the feasible region for maximising $Z=x+2y$ subject to $x+y\\le6$, $x+3y\\le9$, $x,y\\ge0$. Find the maximum value of $Z$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [4.5, 1.5],
+                  [0, 3],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 6],
+                  [6, 0],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 3],
+                  [6, 1],
+                ],
+              },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$(0,0)$",
+                labelOffset: [-1.4, -0.9],
+              },
+              {
+                t: "point",
+                at: [6, 0],
+                label: "$(6,0)$",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [0, 3],
+                label: "$(0,3)$",
+                labelOffset: [-1.7, 0.4],
+              },
+              {
+                t: "point",
+                at: [4.5, 1.5],
+                label: "$(4.5,1.5)$",
+                labelOffset: [0.4, 0.7],
+              },
+            ],
+            caption: "The feasible region with its four vertices labelled.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Z max", answer: 7.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "theorem",
+                name: "Vertex optimum",
+                statement:
+                  "The optimum of a linear objective over a polygonal region occurs at a vertex.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Evaluate $Z=x+2y$ at each vertex: $(0,0)\\to0$, $(6,0)\\to6$, $(0,3)\\to6$, $(4.5,1.5)\\to4.5+3=7.5$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The largest value is $7.5$ at the vertex $(4.5,1.5)$.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Verify $(4.5,1.5)$ satisfies both constraints: $4.5+1.5=6$ and $4.5+4.5=9$ — both tight.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$Z_{\\max}=7.5$",
+            commonErrors: [
+              "Evaluating $Z$ only at the origin.",
+              "Forgetting the interior intersection vertex $(4.5,1.5)$ which gives the maximum.",
+            ],
+          },
+        },
+        {
+          id: "edial-maths-u7-lps-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Using the same feasible region shown in the diagram, find the minimum value of $Z=2x+y$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [4.5, 1.5],
+                  [0, 3],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 6],
+                  [6, 0],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 3],
+                  [6, 1],
+                ],
+              },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$(0,0)$",
+                labelOffset: [-1.4, -0.9],
+              },
+              {
+                t: "point",
+                at: [6, 0],
+                label: "$(6,0)$",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [0, 3],
+                label: "$(0,3)$",
+                labelOffset: [-1.7, 0.4],
+              },
+              {
+                t: "point",
+                at: [4.5, 1.5],
+                label: "$(4.5,1.5)$",
+                labelOffset: [0.4, 0.7],
+              },
+            ],
+            caption:
+              "Sliding $2x+y=Z$ down towards the origin, the first vertex reached is $(0,0)$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Z min", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "theorem",
+                name: "Vertex optimum",
+                statement: "Minimum of a linear objective occurs at a vertex.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Evaluate $Z=2x+y$: $(0,0)\\to0$ is smallest? Check: $(0,0)\\to0$, $(6,0)\\to12$, $(0,3)\\to3$, $(4.5,1.5)\\to10.5$. Minimum is $0$ at $(0,0)$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Minimum $Z=0$ at $(0,0)$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$Z_{\\min}=0$",
+            commonErrors: [
+              "Assuming the minimum must be positive — $(0,0)$ is feasible and gives $Z=0$.",
+            ],
           },
         },
       ],

@@ -48,14 +48,17 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Allopatric and sympatric speciation",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Speciation requires **reproductive isolation** plus genetic divergence. In **allopatric speciation** a physical barrier — a river, mountain range or sea — splits a population; isolated gene pools diverge under different selection pressures and drift until hybrids are inviable or infertile. Island faunas are classic examples. In **sympatric speciation** populations diverge without geographic separation: most famously by **polyploidy** in plants, where chromosome doubling instantly creates a reproductively isolated form, and by host shifts in insects.",
           },
           {
             heading: "Prezygotic and postzygotic barriers",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Prezygotic barriers** prevent fertilisation: *temporal* (different breeding seasons), *behavioural* (different courtship displays), *mechanical* (incompatible genitalia) and *gametic* (sperm cannot fertilise eggs). **Postzygotic barriers** act after fertilisation: hybrid inviability (embryo dies), hybrid infertility (the mule, sterile because parents have different chromosome numbers) and hybrid breakdown (F2 generation fails).",
           },
           {
             heading: "Evidence and timescale",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Ring species such as the Ensatina salamanders show a gradient of populations where neighbouring forms interbreed but the ends of the ring cannot — a living snapshot of speciation in progress. Speciation is usually gradual but can be rapid after environmental change or colonisation of empty niches.",
           },
         ],
@@ -79,6 +82,7 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "A mainland bird population is split by a new river. After thousands of years the two populations differ in song and plumage and produce infertile hybrids when artificially crossed. Identify the speciation type and the isolating barriers.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "This is **allopatric speciation**: the river provided geographic isolation, allowing the populations to diverge. Differences in song act as a **behavioural (prezygotic) barrier** in the wild, while hybrid infertility is a **postzygotic barrier** — together they maintain the species boundary.",
         },
@@ -1190,14 +1194,17 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Adaptive radiation",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Adaptive radiation** is the rapid evolution of many species from one ancestor when new niches become available. Darwin's finches of the Galápagos diversified into seed-eaters, insect-eaters and tool-users with differently shaped beaks after colonising an island with empty niches. Hawaiian honeycreepers and African cichlid fishes show the same pattern, producing hundreds of species in isolated lakes or islands.",
           },
           {
             heading: "Convergent and divergent evolution",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Divergent evolution** is the splitting of related lineages into different forms — the opposite of convergence. **Convergent evolution** produces similar adaptations in unrelated lineages facing similar pressures: the wings of bats and birds, the streamlined bodies of sharks and dolphins, and marsupial versus placental wolves are classic cases. Convergent traits arise because similar environments impose similar selective solutions, not because of shared ancestry — a key distinction from homologous structures.",
           },
           {
             heading: "Extinction",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Background extinction** is the steady low rate of species loss. **Mass extinctions** remove a large fraction of species in a short time — the end-Permian event (about 252 million years ago) killed about $95\\%$ of marine species, and the end-Cretaceous event (about 66 million years ago) ended the non-avian dinosaurs. Extinctions empty niches that survivors radiate into; some groups such as mammals expanded dramatically after the Cretaceous extinction.",
           },
         ],
@@ -1220,6 +1227,7 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "After a mass extinction removed most large herbivores, the few surviving mammal lineages rapidly diversified into grazers, browsers and burrowers filling different plant niches. Name the process and explain it.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "This is **adaptive radiation**: the extinction emptied ecological niches, and surviving lineages diversified to exploit them. With reduced competition and abundant resources, selection favoured different feeding and locomotor adaptations, producing many new species from few ancestors.",
         },
@@ -2321,6 +2329,76 @@ export const lesson42: Lesson = {
               "Inferring close relatedness from similar appearance — convergence is precisely the exception that proves ancestry must be tested, not assumed.",
             ],
             examinerNote: "M1 A1 (a), M1 A1 (b), M1 A1 (c), R1 A1 (d).",
+          },
+        },
+        {
+          id: "biohl-u4-adaptive-radiation-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Speciation and Adaptive Radiation, the figure tabulates four recorded sample counts. Calculate the range, the mean count, and the percentage decrease from the first to the last sample.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded biological values",
+                columns: ["Sample", "Count", "Unit"],
+                rows: [
+                  ["Sample 1", "120", "individuals"],
+                  ["Sample 2", "80", "individuals"],
+                  ["Sample 3", "60", "individuals"],
+                  ["Sample 4", "40", "individuals"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Range of counts", answer: 80, unit: "individuals" },
+              { label: "Mean count", answer: 75, unit: "individuals" },
+              {
+                label: "Percentage decrease from first to last sample",
+                answer: 66.7,
+                tolerance: 0.1,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest count is $120$ and the smallest is $40$, so the range is $120 - 40 = 80$.",
+                working: "120 - 40 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(120 + 80 + 60 + 40)/4 = 300/4 = 75$.",
+                working: "\\frac{120+80+60+40}{4} = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(120 - 40)/120 \\times 100 = 66.7\\%$.",
+                working: "\\frac{120-40}{120} \\times 100 = 66.7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80$ individuals; $75$ individuals; $66.7\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

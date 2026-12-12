@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson44: Lesson = {
   id: "ciecs-u4-lesson-4-4",
@@ -37,10 +38,50 @@ export const lesson44: Lesson = {
         sections: [
           {
             heading: "Paper 1 strategy",
+            figure: acctTable(
+              ["Marks", "Expected answer depth"],
+              [
+                ["1", "One fact or keyword"],
+                ["2–3", "Two facts, or one fact with a short explanation"],
+                ["4+", "Two explained points, each with a because-reason"],
+              ],
+              {
+                caption:
+                  "Mark allocation tells you the depth required — match points to marks.",
+              },
+            ),
             body: "Multiple-choice: eliminate obviously wrong options first, then verify. Structured questions: answer in order, match depth to marks (1 mark = one fact; 4+ marks = explained points). Definitions must be precise — 'a computer that...' answers lose marks.",
           },
           {
             heading: "Paper 2 strategy",
+            figure: processFigure(
+              [
+                {
+                  title: "Read whole task",
+                  subtitle: "Understand all requirements first",
+                  icon: "book-open",
+                },
+                {
+                  title: "Pseudocode",
+                  subtitle: "Secure method marks with the design",
+                  icon: "code",
+                },
+                {
+                  title: "Write code",
+                  subtitle: "Implement in the required language",
+                  icon: "cpu",
+                },
+                {
+                  title: "Trace & check",
+                  subtitle: "Verify against sample data and indentation",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Paper 2 order: read all → pseudocode → code → trace before time runs out.",
+              },
+            ),
             body: "Read the whole task before coding. Write pseudocode for complex tasks to secure method marks. Check indentation in Python answers. Leave time to trace your code against the sample data given in the question.",
           },
         ],
@@ -59,6 +100,17 @@ export const lesson44: Lesson = {
             "A 4-mark question asks 'Explain two benefits of encryption'.",
           solution:
             "Two points, each with a because-reason: confidentiality (only key holders read data) and integrity (tampering detectable).",
+          figure: acctTable(
+            ["Point", "Because-reason"],
+            [
+              ["Confidentiality", "Only holders of the key can read the data"],
+              ["Integrity", "Tampering with the data can be detected"],
+            ],
+            {
+              caption:
+                "A 4-mark 'explain two benefits' answer: two points each justified.",
+            },
+          ),
         },
       },
       questions: [
@@ -233,7 +285,8 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Reading the full task first prevents building the wrong solution.",
+                reasoning:
+                  "Reading the full task first prevents building the wrong solution.",
                 marks: 1,
                 markCode: "A",
               },
@@ -251,7 +304,10 @@ export const lesson44: Lesson = {
             choices: [
               { id: "a", text: "Rewrite the whole program neatly" },
               { id: "b", text: "Move on to another question" },
-              { id: "c", text: "Trace your code against the sample data and check indentation" },
+              {
+                id: "c",
+                text: "Trace your code against the sample data and check indentation",
+              },
               { id: "d", text: "Add more features" },
             ],
             correctChoiceId: "c",
@@ -266,17 +322,20 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Tracing against given sample data catches logic slips; indentation errors break Python.",
+                reasoning:
+                  "Tracing against given sample data catches logic slips; indentation errors break Python.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "These checks protect marks already earned rather than risking new errors.",
+                reasoning:
+                  "These checks protect marks already earned rather than risking new errors.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(c)** Trace your code against the sample data and check indentation",
+            finalAnswer:
+              "**(c)** Trace your code against the sample data and check indentation",
           },
         },
         {
@@ -295,22 +354,26 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "1-mark questions need one fact only; extra padding does not earn more.",
+                reasoning:
+                  "1-mark questions need one fact only; extra padding does not earn more.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Higher-mark questions need multiple explained points, e.g. 4 marks ≈ two points with reasons.",
+                reasoning:
+                  "Higher-mark questions need multiple explained points, e.g. 4 marks ≈ two points with reasons.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Example: 'one benefit of encryption' at 1 mark vs 'explain two benefits' at 4 marks needs depth and justification.",
+                reasoning:
+                  "Example: 'one benefit of encryption' at 1 mark vs 'explain two benefits' at 4 marks needs depth and justification.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Match depth to marks: 1 mark = fact, 4+ marks = explained points",
+            finalAnswer:
+              "Match depth to marks: 1 mark = fact, 4+ marks = explained points",
           },
         },
         {
@@ -351,7 +414,10 @@ export const lesson44: Lesson = {
               { id: "a", text: "Skip all MCQs" },
               { id: "b", text: "Guess first, then check the answer" },
               { id: "c", text: "Answer every question randomly" },
-              { id: "d", text: "Remove obviously wrong options, then verify the remaining ones" },
+              {
+                id: "d",
+                text: "Remove obviously wrong options, then verify the remaining ones",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -365,12 +431,14 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Removing clearly wrong options narrows the choice before careful verification.",
+                reasoning:
+                  "Removing clearly wrong options narrows the choice before careful verification.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(d)** Remove obviously wrong options, then verify the remaining ones",
+            finalAnswer:
+              "**(d)** Remove obviously wrong options, then verify the remaining ones",
           },
         },
         {
@@ -389,22 +457,26 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Step 1: review the topic and identify gaps (diagnose).",
+                reasoning:
+                  "Step 1: review the topic and identify gaps (diagnose).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Step 2: study/revise the weak areas and key definitions.",
+                reasoning:
+                  "Step 2: study/revise the weak areas and key definitions.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Step 3: test with past-paper questions and review errors.",
+                reasoning:
+                  "Step 3: test with past-paper questions and review errors.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Diagnose gaps → revise weak areas → practice and review errors",
+            finalAnswer:
+              "Diagnose gaps → revise weak areas → practice and review errors",
           },
         },
         {
@@ -423,27 +495,32 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Trace the program line by line against the sample data given in the question.",
+                reasoning:
+                  "Trace the program line by line against the sample data given in the question.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Check every indented block belongs to the correct loop or if statement.",
+                reasoning:
+                  "Check every indented block belongs to the correct loop or if statement.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Verify outputs match what the question requires, e.g. format and order.",
+                reasoning:
+                  "Verify outputs match what the question requires, e.g. format and order.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Fix only confirmed errors; avoid risky last-minute rewrites.",
+                reasoning:
+                  "Fix only confirmed errors; avoid risky last-minute rewrites.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Trace against sample data → check indentation → verify output → fix confirmed errors only",
+            finalAnswer:
+              "Trace against sample data → check indentation → verify output → fix confirmed errors only",
           },
         },
         {
@@ -457,7 +534,10 @@ export const lesson44: Lesson = {
               { id: "a", text: "They are too short to count" },
               { id: "b", text: "Paper 1 does not test definitions" },
               { id: "c", text: "They use the wrong language" },
-              { id: "d", text: "They are not precise enough to show understanding" },
+              {
+                id: "d",
+                text: "They are not precise enough to show understanding",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -471,12 +551,14 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Examiner markschemes require specific, accurate statements of what something does.",
+                reasoning:
+                  "Examiner markschemes require specific, accurate statements of what something does.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(d)** They are not precise enough to show understanding",
+            finalAnswer:
+              "**(d)** They are not precise enough to show understanding",
           },
         },
         {
@@ -490,32 +572,38 @@ export const lesson44: Lesson = {
               {
                 kind: "technique",
                 name: "Time management",
-                statement: "Secure marks in order; hardest-first risks unfinished easy marks.",
+                statement:
+                  "Secure marks in order; hardest-first risks unfinished easy marks.",
               },
             ],
             steps: [
               {
-                reasoning: "Problem: difficult questions consume time, leaving easy marks unanswered at the end.",
+                reasoning:
+                  "Problem: difficult questions consume time, leaving easy marks unanswered at the end.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Problem: running out of time means later questions get no attempt at all.",
+                reasoning:
+                  "Problem: running out of time means later questions get no attempt at all.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Strategy: answer questions in order or by confidence, securing marks steadily.",
+                reasoning:
+                  "Strategy: answer questions in order or by confidence, securing marks steadily.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Strategy: flag difficult questions, return to them with remaining time.",
+                reasoning:
+                  "Strategy: flag difficult questions, return to them with remaining time.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Hardest-first risks unanswered easy marks; answer in order, flag and return",
+            finalAnswer:
+              "Hardest-first risks unanswered easy marks; answer in order, flag and return",
           },
         },
         {
@@ -528,7 +616,10 @@ export const lesson44: Lesson = {
             choices: [
               { id: "a", text: "It makes the code look neat" },
               { id: "b", text: "It is not important" },
-              { id: "c", text: "Python uses indentation to define code blocks" },
+              {
+                id: "c",
+                text: "Python uses indentation to define code blocks",
+              },
               { id: "d", text: "Examiners only award marks for neat code" },
             ],
             correctChoiceId: "c",
@@ -543,12 +634,14 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Wrong indentation changes which statements belong to a loop or if block — it can break the program's logic.",
+                reasoning:
+                  "Wrong indentation changes which statements belong to a loop or if block — it can break the program's logic.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(c)** Python uses indentation to define code blocks",
+            finalAnswer:
+              "**(c)** Python uses indentation to define code blocks",
           },
         },
         {
@@ -593,7 +686,10 @@ export const lesson44: Lesson = {
             choices: [
               { id: "a", text: "Copy the model answers into your notes" },
               { id: "b", text: "Memorise the mark scheme word for word" },
-              { id: "c", text: "Compare your answer point-by-point to see which marks you missed and why" },
+              {
+                id: "c",
+                text: "Compare your answer point-by-point to see which marks you missed and why",
+              },
               { id: "d", text: "Ignore them — they only help examiners" },
             ],
             correctChoiceId: "c",
@@ -608,12 +704,70 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Point-by-point comparison reveals exactly which knowledge or technique cost marks.",
+                reasoning:
+                  "Point-by-point comparison reveals exactly which knowledge or technique cost marks.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(c)** Compare your answer point-by-point to see which marks you missed and why",
+            finalAnswer:
+              "**(c)** Compare your answer point-by-point to see which marks you missed and why",
+          },
+        },
+        {
+          id: "ciecs-u4-ex-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows the mark allocation for one Paper 1 question. Plan how many points you would write for each part and what each point must contain to gain full marks.",
+          figure: acctTable(
+            ["Part", "Question", "Marks"],
+            [
+              ["(a)", "State what an operating system does", "2"],
+              ["(b)", "Explain two benefits of a firewall", "4"],
+              ["(c)", "Compare RAM and ROM", "6"],
+            ],
+            {
+              caption:
+                "Marks = depth: (a) two facts, (b) two explained points, (c) a balanced comparison.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Marks = depth",
+                statement: "Match the number and depth of points to the marks.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) 2 marks: two facts, e.g. 'manages hardware resources' and 'provides a user interface'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) 4 marks: two benefits each with a because-reason, e.g. blocks unauthorised access because it filters traffic.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) 6 marks: a comparison covering both similarities and differences of RAM and ROM, e.g. volatile vs non-volatile, read-write vs read-only.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Overall: each part's answer depth is scaled to its mark allocation rather than padding short answers.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Scale points to marks: (a) two facts, (b) two explained points, (c) a balanced comparison",
           },
         },
       ],

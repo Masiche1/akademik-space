@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "ech10-u2",
   code: "2",
   title: "Moles and Bonding",
-  description: "Use the mole to calculate reacting masses, formulae, yields, concentrations, gas volumes and titrations, then explain ionic, covalent and metallic bonding and properties.",
+  description:
+    "Use the mole to calculate reacting masses, formulae, yields, concentrations, gas volumes and titrations, then explain ionic, covalent and metallic bonding and properties.",
   lessons: [lesson21, lesson22, lesson23],
 };

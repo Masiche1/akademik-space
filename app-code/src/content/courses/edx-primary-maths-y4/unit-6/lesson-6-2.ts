@@ -37,6 +37,22 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore decimals, percentages and angles as part of fractions, decimals and geometry. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Fractions, decimals and percentages",
+                  columns: ["Fraction", "Decimal", "Percentage"],
+                  rows: [
+                    ["1/2", "0.5", "50%"],
+                    ["1/4", "0.25", "25%"],
+                    ["3/4", "0.75", "75%"],
+                    ["1/10", "0.1", "10%"],
+                  ],
+                },
+              ],
+              caption: "The same value in three different forms.",
+            },
           },
           {
             heading: "How to succeed",
@@ -193,6 +209,54 @@ export const lesson62: Lesson = {
             finalAnswer: "64 cm",
           },
         },
+        {
+          id: "edpm4-u6-l2c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows equivalent forms of some values. Following the pattern, what is 0.6 written as a percentage?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fractions, decimals and percentages",
+                columns: ["Decimal", "Percentage"],
+                rows: [
+                  ["0.5", "50%"],
+                  ["0.25", "25%"],
+                  ["0.6", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "6%" },
+              { id: "b", text: "60%" },
+              { id: "c", text: "600%" },
+              { id: "d", text: "0.6%" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Percentages",
+                statement: "Multiply the decimal by 100.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "0.6 × 100 = 60%.",
+                working: "60%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** 60%",
+          },
+        },
       ],
     },
     {
@@ -204,6 +268,23 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore decimals, percentages and angles as part of fractions, decimals and geometry. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Types of angles",
+                  columns: ["Angle", "Size"],
+                  rows: [
+                    ["Acute", "less than 90°"],
+                    ["Right", "exactly 90°"],
+                    ["Obtuse", "between 90° and 180°"],
+                    ["Straight", "exactly 180°"],
+                    ["Reflex", "more than 180°"],
+                  ],
+                },
+              ],
+              caption: "Angles are measured in degrees.",
+            },
           },
           {
             heading: "How to succeed",
@@ -359,6 +440,55 @@ export const lesson62: Lesson = {
               { reasoning: "Filter = select subset.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** Shows only matching items",
+          },
+        },
+        {
+          id: "edpm4-u6-l2c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the types of angles. An angle measures 95°. Which type of angle is it?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Types of angles",
+                columns: ["Angle", "Size"],
+                rows: [
+                  ["Acute", "less than 90°"],
+                  ["Right", "exactly 90°"],
+                  ["Obtuse", "between 90° and 180°"],
+                  ["Straight", "exactly 180°"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Acute" },
+              { id: "b", text: "Right" },
+              { id: "c", text: "Obtuse" },
+              { id: "d", text: "Straight" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Angle types",
+                statement: "95° is between 90° and 180° → obtuse.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "95 is bigger than 90 but less than 180.",
+                working: "obtuse",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** Obtuse",
           },
         },
       ],

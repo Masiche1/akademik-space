@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson33: Lesson = {
   id: "cipum-u3-lesson-3-3",
@@ -41,14 +42,70 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Rates of change",
+            figure: graphFigure({
+              x: [0, 6],
+              y: [0, 25],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 20],
+                    [1, 18],
+                    [2, 14],
+                    [3, 9],
+                    [4, 5],
+                  ],
+                  label: "$v(t)=20-10t$",
+                },
+              ],
+              points: [{ at: [2, 0], label: "$t=2$" }],
+              caption:
+                "Gradient of $s(t)$ = velocity; gradient of $v(t)$ = acceleration.",
+            }),
             body: "The derivative gives instantaneous rate of change: if s(t) is position, v = ds/dt is velocity and a = dv/dt = d²s/dt² is acceleration. In economics, marginal cost/revenue are derivatives; in science, rates of reaction or growth. Chain rule handles composite rates — e.g. dV/dt where V depends on r and r depends on t.",
           },
           {
             heading: "Optimisation",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Optimisation checklist",
+                  columns: ["Step", "Action"],
+                  rows: [
+                    ["1", "Write target as one variable using constraint"],
+                    ["2", "Differentiate"],
+                    ["3", "Solve $\\frac{dy}{dx}=0$"],
+                    ["4", "Verify max/min via $f''$ or endpoints"],
+                  ],
+                },
+              ],
+            },
             body: "To maximise/minimise: express the target quantity as a function of one variable (use constraints to eliminate others), differentiate, set = 0, verify with second derivative or endpoints. Classic problems: maximum area with fixed perimeter, minimum material for a volume, maximum profit.",
           },
           {
             heading: "Kinematics with integrals",
+            figure: graphFigure({
+              x: [0, 3],
+              y: [0, 25],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 20],
+                    [2, 0],
+                  ],
+                  label: "$v=20-10t$",
+                },
+              ],
+              points: [{ at: [1, 10], label: "area = displacement" }],
+              caption:
+                "Area under $v$–$t$ graph from $0$ to $2$ = displacement $=20$ m.",
+            }),
             body: "Displacement s = ∫v dt; velocity v = ∫a dt. Definite integrals give displacement over a time interval: s(t₂) − s(t₁) = ∫ₜ₁ᵗ² v dt. Area under a velocity-time graph gives displacement; area under acceleration-time gives change in velocity.",
           },
         ],
@@ -69,9 +126,110 @@ export const lesson33: Lesson = {
             "A ball is thrown with velocity v(t) = 20 − 10t m/s. Find its displacement after 2 seconds (from rest at origin).",
           solution:
             "$s = \\int_0^2 (20 - 10t)\\,dt = [20t - 5t^2]_0^2 = 40 - 20 = 20$ m. Displacement is 20 m.",
+          figure: graphFigure({
+            x: [0, 3],
+            y: [0, 25],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 20],
+                  [2, 0],
+                ],
+                label: "$v=20-10t$",
+              },
+            ],
+            points: [
+              {
+                at: [1, 10],
+                label: "triangle area $=\\frac12\\times2\\times20=20$",
+              },
+            ],
+            caption: "Displacement = area under velocity-time graph.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u3-app-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "A rectangle has perimeter 20 cm. Using calculus, find the dimensions that maximise its area.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Optimisation setup",
+                columns: ["Quantity", "Expression"],
+                rows: [
+                  ["Perimeter", "$2(l+w)=20 \\Rightarrow w=10-l$"],
+                  ["Area", "$A=l(10-l)=10l-l^2$"],
+                  ["Maximise", "$\\frac{dA}{dl}=10-2l=0$"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Optimisation",
+                statement: "One variable → differentiate → $f'=0$ → verify.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$A=10l-l^2$; $\\frac{dA}{dl}=10-2l=0 \\Rightarrow l=5$; $w=5$; $f''=-2<0$ → maximum.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $5\\times5$ cm (a square).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$5\\times5$ cm",
+          },
+        },
+        {
+          id: "cipum-u3-app-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A particle has acceleration $a(t)=6t-4$ m/s² and initial velocity $v(0)=1$ m/s. Find its velocity at $t=3$ s.",
+          response: {
+            type: "numeric",
+            parts: [{ label: "$v(3)$", answer: 16 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Kinematics",
+                statement: "$v=\\int a\\,dt$; use initial condition.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$v(t)=\\int(6t-4)dt=3t^2-4t+C$; $v(0)=1 \\Rightarrow C=1$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "$v(3)=3(9)-12+1=16$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $16$ m/s.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$16$ m/s",
+          },
+        },
         {
           id: "cipum-u3-app-q1",
           difficulty: "foundation",
@@ -241,7 +399,8 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Acceleration is the second derivative of displacement.",
+                reasoning:
+                  "Acceleration is the second derivative of displacement.",
                 marks: 1,
                 markCode: "A",
               },
@@ -292,7 +451,8 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Optimisation",
-                statement: "Express area in one variable, differentiate, set = 0.",
+                statement:
+                  "Express area in one variable, differentiate, set = 0.",
               },
             ],
             steps: [
@@ -394,7 +554,8 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Optimisation",
-                statement: "Build the volume function, differentiate, set = 0, verify.",
+                statement:
+                  "Build the volume function, differentiate, set = 0, verify.",
               },
             ],
             steps: [
@@ -435,7 +596,10 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Displacement" },
               { id: "b", text: "Acceleration" },
-              { id: "c", text: "Distance travelled only if velocity is constant" },
+              {
+                id: "c",
+                text: "Distance travelled only if velocity is constant",
+              },
               { id: "d", text: "Speed" },
             ],
             correctChoiceId: "a",
@@ -445,7 +609,8 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Kinematics",
-                statement: "s = ∫v dt; area under v–t graph gives displacement.",
+                statement:
+                  "s = ∫v dt; area under v–t graph gives displacement.",
               },
             ],
             steps: [
@@ -477,12 +642,14 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$v = \\int 3t\\,dt = \\frac{3t^2}{2} + C$; $v(0) = 2 \\Rightarrow C = 2$.",
+                reasoning:
+                  "$v = \\int 3t\\,dt = \\frac{3t^2}{2} + C$; $v(0) = 2 \\Rightarrow C = 2$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$v(3) = \\frac{3(9)}{2} + 2 = 13.5 + 2 = 15.5$ m/s.",
+                reasoning:
+                  "$v(3) = \\frac{3(9)}{2} + 2 = 13.5 + 2 = 15.5$ m/s.",
                 marks: 1,
                 markCode: "A",
               },
@@ -544,7 +711,8 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Kinematics",
-                statement: "Maximum height occurs when vertical velocity changes sign.",
+                statement:
+                  "Maximum height occurs when vertical velocity changes sign.",
               },
             ],
             steps: [
@@ -572,7 +740,8 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Related rates",
-                statement: "Apply the chain rule: $\\frac{dV}{dt} = \\frac{dV}{dr}\\frac{dr}{dt}$.",
+                statement:
+                  "Apply the chain rule: $\\frac{dV}{dt} = \\frac{dV}{dr}\\frac{dr}{dt}$.",
               },
             ],
             steps: [
@@ -606,17 +775,20 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Kinematics",
-                statement: "Integrate twice: $v = \\int a\\,dt$, then $s = \\int v\\,dt$.",
+                statement:
+                  "Integrate twice: $v = \\int a\\,dt$, then $s = \\int v\\,dt$.",
               },
             ],
             steps: [
               {
-                reasoning: "$v = \\int (2t-4)dt = t^2 - 4t + C$; $v(0) = 6 \\Rightarrow C = 6$.",
+                reasoning:
+                  "$v = \\int (2t-4)dt = t^2 - 4t + C$; $v(0) = 6 \\Rightarrow C = 6$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$s = \\int_0^3 (t^2 - 4t + 6)\\,dt = \\left[\\frac{t^3}{3} - 2t^2 + 6t\\right]_0^3$.",
+                reasoning:
+                  "$s = \\int_0^3 (t^2 - 4t + 6)\\,dt = \\left[\\frac{t^3}{3} - 2t^2 + 6t\\right]_0^3$.",
                 marks: 1,
                 markCode: "M",
               },

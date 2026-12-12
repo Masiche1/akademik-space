@@ -43,10 +43,49 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "The characteristic equation",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$A-\\lambda I$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$a-\\lambda$", "$b$"],
+                    ["row 2", "$c$", "$d-\\lambda$"],
+                  ],
+                },
+              ],
+              caption:
+                "$\\det(A-\\lambda I)=0$ gives the characteristic equation $\\lambda^2-(a+d)\\lambda+(ad-bc)=0$.",
+            },
             body: "An eigenvector satisfies $A\\boldsymbol{v}=\\lambda\\boldsymbol{v}$, so $(A-\\lambda I)\\boldsymbol{v}=\\boldsymbol{0}$ with $\\boldsymbol{v}\\ne\\boldsymbol{0}$. This requires $A-\\lambda I$ to be singular, so $\\det(A-\\lambda I)=0$. For a $2\\times2$ matrix this is $\\lambda^2-(\\text{trace})\\lambda+\\det A=0$. The GDC can solve it.",
           },
           {
             heading: "Finding eigenvectors",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 6], y: [-1, 6] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [1, 1],
+                  arrow: true,
+                  label: "$\\boldsymbol v$",
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [2.5, 2.5],
+                  dashed: true,
+                  label: "$A\\boldsymbol v=\\lambda\\boldsymbol v$",
+                },
+              ],
+              caption:
+                "An eigenvector keeps its direction under $A$; it is only scaled by $\\lambda$.",
+            },
             body: "For each eigenvalue, solve $(A-\\lambda I)\\boldsymbol{v}=\\boldsymbol{0}$. The two equations are multiples of each other, so you obtain one direction; any non-zero multiple is also an eigenvector. A matrix transformation leaves the line through an eigenvector in the same direction, only stretching it by $\\lambda$.",
           },
         ],
@@ -65,6 +104,29 @@ export const lesson13: Lesson = {
             "Find the eigenvalues and an eigenvector for the larger eigenvalue of $A=\\begin{pmatrix} 4 & 1 \\\\ 2 & 3 \\end{pmatrix}$.",
           solution:
             "Trace $=7$, $\\det A=10$, so $\\lambda^2-7\\lambda+10=0$ and $\\lambda=2$ or $5$. For $\\lambda=5$: $\\begin{pmatrix} -1 & 1 \\\\ 2 & -2 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix}=\\boldsymbol 0$ gives $y=x$, so an eigenvector is $\\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [1, 1],
+                arrow: true,
+                label: "$\\boldsymbol v$",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [2, 2],
+                dashed: true,
+                label: "$A\\boldsymbol v=5\\boldsymbol v$",
+              },
+            ],
+            caption: "For $\\lambda=5$, $A\\boldsymbol v=5\\boldsymbol v$.",
+          },
         },
       },
       questions: [
@@ -977,6 +1039,132 @@ export const lesson13: Lesson = {
             ],
           },
         },
+        {
+          id: "aihl-u1-eigenvalues-q15",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The table shows the matrix $A$. Write down the characteristic equation of $A$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$A$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$4$", "$1$"],
+                  ["row 2", "$2$", "$3$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\lambda^2-7\\lambda+10=0$" },
+              { id: "b", text: "$\\lambda^2-7\\lambda-10=0$" },
+              { id: "c", text: "$\\lambda^2+7\\lambda+10=0$" },
+              { id: "d", text: "$\\lambda^2-5\\lambda+6=0$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "$2\\times2$ characteristic equation",
+                statement: "$\\lambda^2-(a+d)\\lambda+(ad-bc)=0$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Trace $=4+3=7$ and $\\det A=4\\times3-1\\times2=10$.",
+                working: "\\lambda^2-7\\lambda+10=0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Match the equation to the choices.",
+                working: "\\lambda^2-7\\lambda+10=0",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $\\lambda^2-7\\lambda+10=0$",
+            commonErrors: [
+              "Using $\\det A$ with the wrong sign or forgetting the trace term.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-eigenvalues-q16",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The table shows the matrix $A$ and a vector $\\boldsymbol v$. Find the value of $\\lambda$ for which $A\\boldsymbol v=\\lambda\\boldsymbol v$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$A$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$4$", "$1$"],
+                  ["row 2", "$2$", "$3$"],
+                ],
+              },
+              {
+                title: "$\\boldsymbol v$",
+                columns: ["", "value"],
+                rows: [
+                  ["row 1", "$1$"],
+                  ["row 2", "$1$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$\\lambda$", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Eigenpair",
+                statement:
+                  "$A\\boldsymbol v=\\lambda\\boldsymbol v$ with $\\boldsymbol v\\ne\\boldsymbol 0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compute $A\\boldsymbol v$ from the table.",
+                working:
+                  "A\\boldsymbol v=\\begin{pmatrix} 4&1\\\\2&3 \\end{pmatrix}\\begin{pmatrix}1\\\\1\\end{pmatrix}=\\begin{pmatrix}5\\\\5\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Compare with $\\lambda\\boldsymbol v=\\begin{pmatrix}\\lambda\\\\\\lambda\\end{pmatrix}$; both entries equal 5.",
+                working: "\\lambda=5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the eigenvalue.",
+                working: "\\lambda=5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\lambda=5$",
+            commonErrors: [
+              "Computing $\\boldsymbol v^T A$ instead of $A\\boldsymbol v$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -988,10 +1176,47 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "Diagonalizing",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$D$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$\\lambda_1$", "$0$"],
+                    ["row 2", "$0$", "$\\lambda_2$"],
+                  ],
+                },
+              ],
+              caption:
+                "$A=PDP^{-1}$ where the columns of $P$ are the eigenvectors and $D$ holds the eigenvalues.",
+            },
             body: "If $A$ has eigenvalues $\\lambda_1,\\lambda_2$ with eigenvectors forming the columns of $P$, then $A=PDP^{-1}$ where $D=\\begin{pmatrix} \\lambda_1 & 0 \\\\ 0 & \\lambda_2 \\end{pmatrix}$. The order of the columns of $P$ must match the order of the eigenvalues in $D$.",
           },
           {
             heading: "Powers and long-term behaviour",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$D$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$\\lambda_1$", "$0$"],
+                    ["row 2", "$0$", "$\\lambda_2$"],
+                  ],
+                },
+                {
+                  title: "$D^n$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$\\lambda_1^n$", "$0$"],
+                    ["row 2", "$0$", "$\\lambda_2^n$"],
+                  ],
+                },
+              ],
+              caption: "$A^n=PD^nP^{-1}$ — powers are easy in the eigenbasis.",
+            },
             body: "Because the inner factors cancel, $A^n=PD^nP^{-1}$, and $D^n$ simply raises each diagonal entry to the power $n$. In a population or migration model with $\\boldsymbol{x}_{n}=A^n\\boldsymbol{x}_0$, writing $\\boldsymbol{x}_0$ as a combination of eigenvectors shows that terms with $|\\lambda|<1$ die away, so the long-term state is governed by the eigenvalue with the largest modulus.",
           },
         ],
@@ -1004,6 +1229,28 @@ export const lesson13: Lesson = {
             "Given $A=PDP^{-1}$ with $D=\\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}$, write $D^4$.",
           solution:
             "Raise each diagonal entry to the power 4: $D^4=\\begin{pmatrix} 16 & 0 \\\\ 0 & 81 \\end{pmatrix}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$D$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$2$", "$0$"],
+                  ["row 2", "$0$", "$3$"],
+                ],
+              },
+              {
+                title: "$D^4$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$16$", "$0$"],
+                  ["row 2", "$0$", "$81$"],
+                ],
+              },
+            ],
+            caption: "Each diagonal entry is raised to the power 4.",
+          },
         },
       },
       questions: [
@@ -1892,6 +2139,120 @@ export const lesson13: Lesson = {
               "$A^{10}=\\begin{pmatrix} 524800 & 524776 \\\\ 524776 & 524800 \\end{pmatrix}$",
             commonErrors: [
               "Swapping the eigenvalue order between $P$ and $D$.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-diagonalization-q15",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The table shows the diagonal matrix $D$ in $A=PDP^{-1}$. Find $D^3$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$D$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$2$", "$0$"],
+                  ["row 2", "$0$", "$3$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Entry $(1,1)$ of $D^3$", answer: 8 },
+              { label: "Entry $(2,2)$ of $D^3$", answer: 27 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Diagonal powers",
+                statement:
+                  "If $D$ is diagonal, $D^n$ is obtained by raising each diagonal entry to the power $n$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Raise each diagonal entry to the power 3.",
+                working: "2^3=8,\\quad 3^3=27",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The off-diagonal entries remain zero.",
+                working: "D^3=\\begin{pmatrix}8&0\\\\0&27\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$D^3=\\begin{pmatrix}8&0\\\\0&27\\end{pmatrix}$",
+            commonErrors: [
+              "Multiplying the eigenvalues together instead of raising each to the power $n$.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-diagonalization-q16",
+          difficulty: "challenge",
+          paper: "2",
+          totalMarks: 2,
+          stem: "A population model is $\\boldsymbol x_{n+1}=A\\boldsymbol x_n$, where $A$ has eigenvalues $3$ and $0.5$. As $n$ becomes large, the state is governed by which eigenvalue and why?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Eigenvalues of $A$",
+                columns: ["eigenvalue", "eigenvector column of $P$"],
+                rows: [
+                  ["$3$", "first"],
+                  ["$0.5$", "second"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$0.5$, because it is smaller" },
+              { id: "b", text: "$3$, because it has the largest modulus" },
+              { id: "c", text: "neither, the state oscillates" },
+              { id: "d", text: "$0.5$, because $|0.5|<1$ decays" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Long-term behaviour",
+                statement:
+                  "In $\\boldsymbol x_n=A^n\\boldsymbol x_0$, terms with $|\\lambda|<1$ die away and the eigenvalue with the largest modulus dominates.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Since $|3|>1$ and $|0.5|<1$, the $0.5$ component decays while the $3$ component grows.",
+                working: "|3|>|0.5|",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The state is therefore governed by $\\lambda=3$.",
+                working: "\\lambda=3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** $3$, the eigenvalue with the largest modulus",
+            commonErrors: [
+              "Choosing the eigenvalue with modulus less than 1 — that component vanishes.",
             ],
           },
         },

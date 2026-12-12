@@ -1,0 +1,357 @@
+== ib-bio-hl-1/unit-1/lesson-1-1.ts
+  biohl-u1-replication-q2 [numeric m3 p1] A single replication fork copies a stretch of DNA 48 000 base pairs long. Okazaki fragments on the lagging strand average 160 nucleotides, and each fragment is 
+  biohl-u1-replication-q3 [open m4 p2] Explain why DNA polymerase cannot begin synthesis of a new DNA strand without a primer, and describe how the cell deals with the discontinuity this creates on t
+  biohl-u1-replication-q4 [open m8 p3] A linear DNA molecule is replicated. On the lagging strand, Okazaki fragments have a mean length of 250 nucleotides, and each RNA primer is 12 nucleotides long.
+  biohl-u1-replication-q10 [numeric m4 p1] A single replication fork copies a stretch of DNA 96 000 base pairs long. The mean length of each Okazaki fragment on the lagging strand is 160 nucleotides, and
+  biohl-u1-replication-q11 [numeric m4 p2] A lagging strand 75 000 nucleotides long is copied using Okazaki fragments of mean length 250 nucleotides. Each fragment requires one RNA primer 12 nucleotides 
+  biohl-u1-replication-q12 [numeric m4 p2] A circular bacterial chromosome of 4 800 000 base pairs is replicated bidirectionally from a single origin of replication. The two replication forks move in opp
+  biohl-u1-replication-q13 [numeric m2 p1] Okazaki fragments on a lagging strand average 200 nucleotides in length. How many fragments are required to copy a lagging strand 40 000 nucleotides long?
+  biohl-u1-replication-q14 [open m5 p2] Explain why the lagging strand must be synthesised discontinuously as Okazaki fragments while the leading strand is synthesised continuously.
+  biohl-u1-replication-q15 [open m8 p3] A replication fork copies a stretch of DNA 120 000 base pairs long. Okazaki fragments on the lagging strand average 240 nucleotides, and each RNA primer is 10 n
+  biohl-u1-replication-q16 [numeric m4 p2] Bacteria are grown for many generations in a $^{15}$N medium and then transferred to a $^{14}$N medium. After each round of replication, the fraction of hybrid-
+  biohl-u1-fidelity-q2 [numeric m2 p2] A chromosome contains 2.4 million base pairs. A DNA polymerase copies it with an error rate of $1 \\times 10^{-7}$ per nucleotide incorporated. Calculate the ex
+  biohl-u1-fidelity-q3 [open m4 p2] Explain the end-replication problem and why it causes chromosome ends to become progressively shorter in cells that lack telomerase.
+  biohl-u1-fidelity-q4 [open m8 p2] Telomerase activity is high in many cancer cells but low in most normal somatic cells. A normal human cell begins life with telomeres of about 8 000 base pairs 
+  biohl-u1-fidelity-q10 [numeric m3 p2] A DNA polymerase copies a chromosome containing $5 \\times 10^{6}$ base pairs. Its error rate is $2 \\times 10^{-8}$ per nucleotide incorporated. Calculate the 
+  biohl-u1-fidelity-q11 [numeric m4 p2] A eukaryotic cell begins with telomeres 9 000 base pairs long. Each division without telomerase activity removes 75 base pairs. Calculate (i) the telomere lengt
+  biohl-u1-fidelity-q12 [numeric m4 p2] Before proofreading, DNA polymerase III inserts bases with an error rate of $1 \\times 10^{-5}$. Proofreading improves fidelity about 100-fold. A genome of $3 \
+  biohl-u1-fidelity-q13 [numeric m3 p2] A chromosome end has telomeric repeats six base pairs long. The telomere region is 7 200 base pairs long. Calculate the number of complete telomeric repeats pre
+  biohl-u1-fidelity-q14 [numeric m4 p2] Telomeres are initially 10 000 base pairs long and lose 120 base pairs per division. Calculate (i) the telomere length after 25 divisions, and (ii) the percenta
+  biohl-u1-fidelity-q15 [open m6 p2] Explain how DNA polymerase proofreading and mismatch repair work together to keep the mutation rate low during DNA replication.
+  biohl-u1-fidelity-q16 [open m8 p3] A cell line has telomeres 8 500 base pairs long and loses 50 base pairs per division. A second cell line expresses telomerase and maintains a constant telomere 
+== ib-bio-hl-1/unit-1/lesson-1-2.ts
+  biohl-u1-transcription-q2 [numeric m3 p1] A polypeptide contains 180 amino acids. The coding region of its mRNA includes one stop codon. Calculate the number of codons in the coding region, and the numb
+  biohl-u1-transcription-q3 [open m4 p2] Explain why a eukaryotic primary transcript must be processed before it can be translated, and state the three main processing steps involved.
+  biohl-u1-transcription-q4 [open m8 p3] A eukaryotic gene contains 6 exons separated by introns. In different tissues, different combinations of these exons are retained in the mature mRNA.
+  biohl-u1-transcription-q10 [numeric m4 p2] A polypeptide contains 240 amino acids. Its coding mRNA region includes one stop codon. Calculate the number of codons in the coding region and the number of nu
+  biohl-u1-transcription-q11 [numeric m4 p2] A primary transcript is 12 000 nucleotides long. Introns account for 4 500 nucleotides of the transcript. Calculate (i) the length of the mature mRNA after spli
+  biohl-u1-transcription-q12 [numeric m4 p2] A eukaryotic gene has 9 exons and all are included in the mature mRNA. The introns between consecutive exons each average 600 nucleotides. Calculate (i) the num
+  biohl-u1-transcription-q13 [numeric m4 p2] A mature mRNA has 180 nucleotides of untranslated regions and a coding region specifying a polypeptide of 95 amino acids plus one stop codon. Calculate (i) the 
+  biohl-u1-transcription-q14 [numeric m2 p2] Leucine is specified by 6 codons, arginine by 6 codons and serine by 6 codons. Calculate the total number of codons that specify these three amino acids.
+  biohl-u1-transcription-q15 [open m6 p2] Describe the processing of a eukaryotic primary transcript into mature mRNA, including the role of the spliceosome and the functions of the $5'$ cap and poly-A 
+  biohl-u1-transcription-q16 [open m8 p3] A gene has 8 exons. In one tissue all exons are included; in another tissue exon 4 is skipped.
+  biohl-u1-translation-q2 [numeric m3 p2] A polypeptide contains 220 amino acids. Its coding mRNA region includes one stop codon and begins with a start codon. Calculate the number of codons in the codi
+  biohl-u1-translation-q3 [open m4 p2] Explain why the polypeptide released from a ribosome is usually not yet functional, and describe three types of post-translational modification that can occur.
+  biohl-u1-translation-q4 [open m8 p2] An mRNA strand has the sequence 5'-AUG-CCU-GGU-UAA-3' written as codons separated by hyphens.
+  biohl-u1-translation-q10 [numeric m4 p2] An mRNA coding region is written as codons: $5'-AUG\\ UUU\\ CCC\\ GGG\\ UAA-3'$. Calculate (i) the number of amino acids in the polypeptide and (ii) the number 
+  biohl-u1-translation-q11 [numeric m4 p2] A polypeptide contains 64 amino acids. Its coding mRNA includes one start codon and one stop codon. Calculate (i) the number of codons in the coding region and 
+  biohl-u1-translation-q12 [numeric m3 p2] The genetic code has 64 codons: 61 sense codons and 3 stop codons. These sense codons specify 20 amino acids. Calculate the mean number of codons per amino acid
+  biohl-u1-translation-q13 [numeric m3 p2] During elongation, translation uses approximately 2 GTP molecules per amino acid added. Estimate the number of GTP molecules used to synthesise a polypeptide of
+  biohl-u1-translation-q14 [numeric m4 p2] A coding mRNA region contains 90 nucleotides, including one start codon and one stop codon. Calculate (i) the number of codons and (ii) the number of amino acid
+  biohl-u1-translation-q15 [open m6 p2] Describe the cycle of events by which one amino acid is added to a growing polypeptide chain during translation elongation.
+  biohl-u1-translation-q16 [open m8 p3] A gene is mutated so that the mRNA sequence changes from $5'-AUG\\ AAA\\ CCC\\ GGG\\ UAA-3'$ to $5'-AUG\\ AAC\\ CCC\\ GGG\\ UAA-3'$.
+== ib-bio-hl-1/unit-1/lesson-1-3.ts
+  biohl-u1-tf-q2 [open m3 p1] A particular gene is transcribed only when activator protein X is bound at its enhancer and repressor protein Y is absent. In cell type A, protein X is present 
+  biohl-u1-tf-q3 [open m4 p2] Explain how two genetically identical cells can express different sets of genes and therefore differentiate into different cell types.
+  biohl-u1-tf-q4 [open m8 p3] A gene $G$ has an enhancer located 80 000 bp away from its promoter. Activator protein $A$ binds the enhancer; repressor protein $R$ can bind a silencer near th
+  biohl-u1-tf-q10 [numeric m4 p2] A gene is controlled by 4 activator binding sites and 2 repressor binding sites. Each site is either bound or unbound. Calculate (i) the total number of possibl
+  biohl-u1-tf-q11 [numeric m4 p2] A gene has a basal transcription rate of 2 units per minute. Binding of an activator at an enhancer increases transcription 8-fold. A repressor can then reduce 
+  biohl-u1-tf-q12 [numeric m2 p2] Three genes can each be either switched on or off in a cell. Assuming all combinations are possible, calculate the number of possible gene-expression patterns.
+  biohl-u1-tf-q13 [numeric m4 p2] Without repression, a gene is transcribed at 500 units per minute. A silencer-bound repressor reduces transcription by 60%. Calculate (i) the percentage of tran
+  biohl-u1-tf-q14 [numeric m4 p2] A gene requires at least 2 of 4 different activators to be bound for full expression. Calculate (i) the number of ways exactly 2 activators can be bound, and (i
+  biohl-u1-tf-q15 [open m6 p2] Explain how transcription factors, enhancers and silencers cooperate to regulate the expression of a eukaryotic gene.
+  biohl-u1-tf-q16 [open m8 p3] Gene $H$ has an enhancer 60 000 bp upstream and a silencer 5 000 bp downstream of its promoter. Activator $A$ is produced only in liver cells; repressor $R$ is 
+  biohl-u1-epigenetic-q2 [numeric m3 p1] A sample of genomic DNA is found to have 30% of its cytosine bases methylated. A particular gene promoter contains 400 cytosine bases in its CpG island. Assumin
+  biohl-u1-epigenetic-q3 [open m4 p2] Compare and contrast DNA methylation and histone acetylation as mechanisms of epigenetic gene regulation.
+  biohl-u1-epigenetic-q4 [open m8 p2] A researcher introduces small interfering RNAs (siRNAs) that are perfectly complementary to the mRNA of gene $X$ into a cell culture.
+  biohl-u1-epigenetic-q10 [numeric m3 p2] A genome contains 2 500 cytosine bases. If 18% of cytosines are methylated, calculate the expected number of methylated cytosines.
+  biohl-u1-epigenetic-q11 [numeric m4 p2] Histone acetylation increases transcription of gene $P$ from 40 units to three times its basal level. Separately, promoter methylation reduces gene $Q$ from 200
+  biohl-u1-epigenetic-q12 [numeric m4 p2] A 10 000 bp region contains one CpG site every 200 bp. If 20% of CpG sites are methylated, calculate (i) the number of CpG sites and (ii) the number of methylat
+  biohl-u1-epigenetic-q13 [numeric m4 p2] A cell contains 500 molecules of target mRNA. Treatment with siRNA reduces the mRNA level to 30% of the original amount. Calculate (i) the number of mRNA molecu
+  biohl-u1-epigenetic-q14 [numeric m4 p2] A drug increases histone acetylation, raising gene $R$ transcription four-fold from 25 units per minute. Promoter methylation can then reduce the rate to 60% of
+  biohl-u1-epigenetic-q15 [open m6 p2] Compare DNA methylation and histone modification as epigenetic mechanisms that control gene expression without altering the DNA sequence.
+  biohl-u1-epigenetic-q16 [open m8 p3] A promoter CpG island has 200 cytosine bases. Normally 25% are methylated. A drug reduces methylation so only 5% are methylated.
+== ib-bio-hl-1/unit-2/lesson-2-1.ts
+  biohl-u2-glycolysis-q2 [numeric m3 p1] Glycolysis acts on 5 molecules of glucose. Calculate the total number of pyruvate molecules, net ATP molecules and NADH molecules produced.
+  biohl-u2-glycolysis-q3 [open m4 p2] Explain why $NAD^+$ must be regenerated during anaerobic respiration, and describe what happens to pyruvate in lactic acid fermentation.
+  biohl-u2-glycolysis-q4 [open m8 p3] This question investigates the energy bookkeeping of glycolysis. Recall that glycolysis has an investment phase (2 ATP consumed) and a payoff phase (4 ATP produ
+  biohl-u2-glycolysis-q10 [numeric m2 p1] Glycolysis acts on 7 molecules of glucose. Calculate the number of pyruvate molecules and the net number of ATP molecules produced.
+  biohl-u2-glycolysis-q11 [numeric m3 p1] Glycolysis acts on 8 molecules of glucose. Calculate the total ATP consumed in the investment phase, the total ATP produced in the payoff phase and the net ATP 
+  biohl-u2-glycolysis-q12 [numeric m3 p2] Yeast cells ferment the products of glycolysis anaerobically. If glycolysis acts on 5 molecules of glucose, calculate the number of ethanol molecules and carbon
+  biohl-u2-glycolysis-q13 [numeric m4 p2] Glycolysis acts on 4 molecules of glucose under anaerobic conditions in muscle. Calculate the net ATP produced, the pyruvate produced, the NADH produced in glyc
+  biohl-u2-glycolysis-q14 [numeric m5 p2] Glycolysis acts on 10 molecules of glucose. Calculate the ATP invested, the ATP produced before investment is subtracted, the net ATP, the pyruvate molecules an
+  biohl-u2-glycolysis-q15 [numeric m2 p1] Glycolysis acts on 9 molecules of glucose. Calculate the number of NADH molecules and the number of pyruvate molecules produced.
+  biohl-u2-glycolysis-q16 [open m6 p2] A cell is deprived of oxygen for several minutes. Using your knowledge of glycolysis and fermentation, explain the metabolic consequences and why the ATP yield 
+  biohl-u2-etc-q2 [numeric m3 p2] Complete aerobic respiration of one glucose produces 10 NADH, 2 FADH2 and 4 ATP by substrate-level phosphorylation. Using P/O ratios of 2.5 ATP per NADH and 1.5
+  biohl-u2-etc-q3 [open m4 p2] Explain the mechanism of chemiosmosis in the mitochondrion, including the role of the proton gradient and ATP synthase.
+  biohl-u2-etc-q4 [open m8 p2] A eukaryotic cell respires glucose aerobically. The P/O ratios are 2.5 for NADH and 1.5 for FADH2.
+  biohl-u2-etc-q11 [numeric m3 p2] Complete aerobic respiration of 3 molecules of glucose occurs. Calculate the total $CO_2$ released by the link reaction and Krebs cycle and the total NADH produ
+  biohl-u2-etc-q12 [numeric m4 p2] One glucose yields 10 NADH, 2 FADH2 and 4 substrate-level ATP. Using P/O ratios of 2.5 for NADH and 1.5 for FADH2, calculate the ATP from NADH, the ATP from FAD
+  biohl-u2-etc-q13 [numeric m4 p2] Complete aerobic respiration of 5 molecules of glucose occurs. Using P/O ratios of 2.5 for NADH and 1.5 for FADH2, calculate the total NADH produced, the total 
+  biohl-u2-etc-q14 [numeric m2 p2] Complete aerobic respiration of 2 molecules of glucose occurs. Using the overall equation $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O$, calculate the number
+  biohl-u2-etc-q15 [open m6 p2] Describe the sequence of events from pyruvate entry into the mitochondrion to ATP production by oxidative phosphorylation.
+  biohl-u2-etc-q16 [open m8 p3] A researcher adds two inhibitors to isolated mitochondria: cyanide, which blocks electron transfer at complex IV, and oligomycin, which blocks ATP synthase. Pre
+== ib-bio-hl-1/unit-2/lesson-2-2.ts
+  biohl-u2-photosystems-q2 [numeric m3 p1] Photolysis of water in photosystem II releases electrons, protons and oxygen. Calculate the number of electrons and the number of NADPH molecules that can be pr
+  biohl-u2-photosystems-q3 [open m4 p2] Explain why the light reactions of photosynthesis are described as a Z-scheme, and identify the roles of photosystem II and photosystem I in electron flow.
+  biohl-u2-photosystems-q4 [open m8 p3] In the light reactions of photosynthesis, water is photolysed and electrons flow through photosystem II, the electron transport chain and photosystem I to reduc
+  biohl-u2-photosystems-q10 [numeric m2 p2] Photolysis of 6 molecules of water occurs in photosystem II. Calculate the number of oxygen molecules and the number of electrons released.
+  biohl-u2-photosystems-q11 [numeric m3 p2] Photolysis of 10 molecules of water supplies electrons for NADPH formation. Calculate the electrons released, the NADPH molecules formed and the oxygen molecule
+  biohl-u2-photosystems-q12 [numeric m3 p2] Photolysis of 8 moles of water occurs. Calculate the moles of electrons released, the moles of NADPH formed and the volume of oxygen produced at RTP, where mola
+  biohl-u2-photosystems-q13 [numeric m4 p2] Photolysis of 12 molecules of water occurs and all electrons are used to reduce $NADP^+$. Calculate the oxygen molecules produced, the electrons released, the N
+  biohl-u2-photosystems-q14 [numeric m5 p2] Photolysis of 14 molecules of water supplies electrons for NADPH formation, and the NADPH is used by the Calvin cycle. Calculate the oxygen molecules produced, 
+  biohl-u2-photosystems-q15 [numeric m2 p2] Photolysis of 2 moles of water occurs at RTP. Calculate the moles of oxygen produced and the volume of oxygen produced.
+  biohl-u2-photosystems-q16 [numeric m5 p2] Photolysis of 20 moles of water occurs during non-cyclic photophosphorylation. Calculate the moles of oxygen produced, the moles of electrons released, the mole
+  biohl-u2-cyclic-q2 [open m3 p2] In cyclic photophosphorylation, electrons are returned from ferredoxin to the electron transport chain. Explain why this process produces ATP but no NADPH and n
+  biohl-u2-cyclic-q3 [open m4 p2] Explain how the chloroplast balances cyclic and non-cyclic photophosphorylation to match the ATP and NADPH demands of the Calvin cycle.
+  biohl-u2-cyclic-q4 [open m8 p2] A mutant alga cannot perform cyclic photophosphorylation but can still carry out non-cyclic photophosphorylation and the Calvin cycle.
+  biohl-u2-cyclic-q11 [numeric m2 p2] Assume the light reactions supply ATP and NADPH in a ratio of 3 ATP to 2 NADPH. Calculate the ATP produced when 8 NADPH are formed.
+  biohl-u2-cyclic-q12 [numeric m3 p2] Non-cyclic photophosphorylation supplies 6 NADPH and 9 ATP, while cyclic photophosphorylation adds a further 5 ATP. Calculate the total ATP, the total NADPH and
+  biohl-u2-cyclic-q13 [numeric m3 p2] Non-cyclic photophosphorylation follows photolysis of 10 molecules of water. Calculate the oxygen molecules produced, the NADPH molecules formed and the ATP mol
+  biohl-u2-cyclic-q14 [numeric m4 p2] Photolysis of 12 molecules of water occurs during non-cyclic photophosphorylation. Calculate the oxygen molecules, the NADPH molecules, the $CO_2$ molecules tha
+  biohl-u2-cyclic-q15 [open m6 p2] Explain how chemiosmosis produces ATP in the chloroplast thylakoid membrane, including the role of the proton gradient and ATP synthase.
+  biohl-u2-cyclic-q16 [open m8 p3] A mutant alga can perform non-cyclic photophosphorylation but cannot perform cyclic photophosphorylation. Predict the effects on ATP supply, NADPH supply and Ca
+== ib-bio-hl-1/unit-2/lesson-2-3.ts
+  biohl-u2-calvin-q2 [numeric m3 p1] The Calvin cycle fixes 12 molecules of $CO_2$. Each $CO_2$ fixed consumes 3 ATP and 2 NADPH. Calculate the total ATP and total NADPH required.
+  biohl-u2-calvin-q3 [open m4 p2] Explain how the Calvin cycle regenerates RuBP and why this regeneration is essential for continuous carbon fixation.
+  biohl-u2-calvin-q4 [open m8 p3] The Calvin cycle fixes carbon dioxide into carbohydrate in the stroma of chloroplasts. Each $CO_2$ fixed requires 3 ATP and 2 NADPH.
+  biohl-u2-calvin-q10 [numeric m2 p2] The Calvin cycle fixes 5 molecules of $CO_2$. Calculate the total ATP and total NADPH required.
+  biohl-u2-calvin-q11 [numeric m3 p2] One molecule of glucose requires fixation of 6 molecules of $CO_2$. Calculate the number of Calvin-cycle turns, the ATP required and the NADPH required.
+  biohl-u2-calvin-q12 [numeric m4 p2] The Calvin cycle fixes 9 molecules of $CO_2$. Calculate the total ATP required, the total NADPH required, the total 3-PGA molecules produced and the total G3P m
+  biohl-u2-calvin-q13 [numeric m3 p2] The Calvin cycle fixes 15 molecules of $CO_2$. Calculate the total ATP, the total NADPH and the number of G3P molecules produced before allocation.
+  biohl-u2-calvin-q14 [numeric m4 p2] For every 3 molecules of $CO_2$ fixed, the Calvin cycle produces 6 G3P molecules, of which 5 are used to regenerate 3 RuBP and 1 is exported. If 9 molecules of 
+  biohl-u2-calvin-q15 [numeric m5 p2] The Calvin cycle fixes 18 molecules of $CO_2$. Calculate the total ATP required, the total NADPH required, the total G3P produced, the G3P exported and the RuBP
+  biohl-u2-calvin-q16 [numeric m5 p2] The Calvin cycle fixes 24 molecules of $CO_2$. Calculate the total ATP required, the total NADPH required, the total G3P produced, the G3P exported for carbohyd
+  biohl-u2-limiting-q2 [open m3 p2] A plant is kept at a constant temperature and $CO_2$ concentration well above saturation while light intensity is increased. The rate of photosynthesis rises li
+  biohl-u2-limiting-q3 [open m4 p2] Explain why the rate of photosynthesis falls at very high temperatures, even when light and $CO_2$ are in excess.
+  biohl-u2-limiting-q4 [open m8 p2] A student measures the net rate of carbon exchange of a leaf at different light intensities. At 50 units the net exchange is $-2$ units per hour (carbon loss); 
+  biohl-u2-limiting-q10 [numeric m2 p2] A leaf fixes $CO_2$ at 12 units per hour while respiration releases 5 units per hour. Calculate the net rate of carbon exchange.
+  biohl-u2-limiting-q11 [numeric m3 p2] At one light intensity a leaf has net carbon exchange $+8$ units per hour and respiration releases 4 units per hour. At a higher intensity the net exchange is $
+  biohl-u2-limiting-q12 [numeric m3 p2] A leaf shows net carbon exchange of $-3$ units per hour at a light intensity of 30 units, $0$ at 60 units and $+6$ at 90 units. The respiratory rate is 5 units 
+  biohl-u2-limiting-q13 [numeric m4 p2] A leaf at ambient $CO_2$ has photosynthetic rate 8 units per hour and respiration 3 units per hour. When $CO_2$ is raised, photosynthesis becomes 12 units per h
+  biohl-u2-limiting-q14 [numeric m5 p2] A plant's photosynthetic rate is $0.05$ times light intensity up to 200 units, after which it is capped at 10 units per hour. Respiration is constant at 2 units
+  biohl-u2-limiting-q15 [open m6 p2] Explain how light intensity, carbon dioxide concentration and temperature interact as limiting factors of photosynthesis.
+  biohl-u2-limiting-q16 [numeric m5 p2] A leaf's net carbon exchange was measured at different light intensities. At 20 units the net exchange is $-1$ unit per hour; at 40 units it is $0$; at 60 units
+== ib-bio-hl-1/unit-3/lesson-3-1.ts
+  biohl-u3-chromosome-q2 [numeric m3 p1] In humans, a gamete is fertilised by a sperm carrying an extra copy of chromosome 21. State the chromosome number of the resulting zygote and name the condition
+  biohl-u3-chromosome-q3 [open m4 p2] Explain how nondisjunction during meiosis can produce a gamete with an abnormal chromosome number, and describe one consequence for the offspring.
+  biohl-u3-chromosome-q4 [open m8 p3] Two genes, $A$ and $B$, are located on the same chromosome. In a test cross, 1 000 offspring are produced: 420 show both dominant phenotypes, 430 show both rece
+  biohl-u3-chromosome-q11 [numeric m4 p1] In a test cross, 800 offspring are produced and 120 show recombinant phenotypes. Calculate the recombination frequency and the map distance between the two gene
+  biohl-u3-chromosome-q12 [numeric m3 p1] A species has a diploid chromosome number $2n = 20$. A gamete produced by nondisjunction carries one extra chromosome. If this gamete is fertilised by a normal 
+  biohl-u3-chromosome-q13 [numeric m4 p1] A test cross produces 500 offspring, of which 60 show recombinant phenotypes. Calculate the recombination frequency and the map distance between the genes.
+  biohl-u3-chromosome-q14 [numeric m3 p1] Genes $C$ and $D$ are 8 cM apart on the same chromosome. In a test cross producing 600 offspring, how many offspring are expected to show recombinant phenotypes
+  biohl-u3-chromosome-q15 [numeric m3 p1] Three genes lie on the same chromosome. The map distance $A$–$B$ is 10 cM and the map distance $B$–$C$ is 15 cM. Assuming there is no interference, estimate the
+  biohl-u3-chromosome-q16 [numeric m3 p1] In a species with $2n = 14$, a gamete carrying $n + 1$ chromosomes is fertilised by a gamete carrying $n - 1$ chromosomes. How many chromosomes will the zygote 
+  biohl-u3-chromosome-q17 [numeric m3 p1] Two genes $G$ and $H$ are linked. In a test cross of 750 offspring, 120 show recombinant phenotypes. Calculate the recombination frequency and state the map dis
+  biohl-u3-chromosome-q18 [open m5 p2] Describe the difference between sister chromatids and homologous chromosomes, and state when each pair separates during meiosis.
+  biohl-u3-chromosome-q19 [open m6 p2] Explain how meiosis generates genetic variation in the gametes it produces.
+  biohl-u3-chromosome-q20 [open m10 p3] In a test cross, a doubly heterozygous parent ($AaBb$) is crossed with a double recessive ($aabb$). Of 1 000 offspring: 410 show the $AB$ phenotype, 390 show th
+  biohl-u3-inheritance-q2 [numeric m3 p1] In the ABO blood group system, alleles $I^A$ and $I^B$ are codominant and both are dominant to $i$. A cross between two people of blood group AB ($I^AI^B \\time
+  biohl-u3-inheritance-q3 [open m4 p2] Haemophilia is caused by a recessive allele on the X chromosome. A carrier woman ($X^HX^h$) has children with an unaffected man ($X^HY$). Explain the expected p
+  biohl-u3-inheritance-q4 [open m8 p2] In sweet peas, flower colour shows codominance: allele $R$ produces red pigment and allele $W$ produces white pigment; heterozygotes $RW$ produce pink flowers.
+  biohl-u3-inheritance-q9 [numeric m3 p1] In the ABO blood group system, $I^A$ and $I^B$ are codominant and both are dominant to $i$. A cross between individuals of genotypes $I^A i$ and $I^B i$ is carr
+  biohl-u3-inheritance-q10 [numeric m3 p1] Haemophilia is caused by a recessive allele on the X chromosome. A carrier woman ($X^H X^h$) has a daughter with an unaffected man ($X^H Y$). What is the probab
+  biohl-u3-inheritance-q11 [numeric m4 p1] Two linked genes are 20 cM apart on the same chromosome. In a test cross producing 400 offspring, calculate the expected number of offspring showing recombinant
+  biohl-u3-inheritance-q12 [numeric m3 p1] Two genes assort independently. In a test cross of a double heterozygote ($AaBb \\times aabb$), what proportion of offspring are expected to show the dominant p
+  biohl-u3-inheritance-q13 [numeric m4 p1] In a test cross, 800 offspring are produced and 96 show recombinant phenotypes. Calculate the recombination frequency and the map distance between the two genes
+  biohl-u3-inheritance-q14 [open m5 p2] Explain why X-linked recessive traits are expressed far more frequently in males than in females.
+  biohl-u3-inheritance-q15 [open m8 p3] Genes $C$ and $D$ are investigated using a test cross of a double heterozygote. Of 500 offspring: 210 show both dominant phenotypes, 200 show both recessive phe
+== ib-bio-hl-1/unit-3/lesson-3-2.ts
+  biohl-u3-gene-pool-q2 [numeric m3 p1] A population of 800 individuals contains 320 $AA$, 400 $Aa$ and 80 $aa$ individuals. Calculate the frequency of allele $A$ in the gene pool.
+  biohl-u3-gene-pool-q3 [open m4 p2] In a population of 1 000 individuals, the frequency of allele $a$ is found to be $q = 0.4$. Without assuming Hardy-Weinberg equilibrium, state what additional i
+  biohl-u3-gene-pool-q4 [open m8 p2] A population of 2 000 deer contains three genotypes at a locus: 800 are $AA$, 800 are $Aa$ and 400 are $aa$.
+  biohl-u3-gene-pool-q9 [numeric m3 p1] A population of 400 plants contains 160 $AA$, 160 $Aa$ and 80 $aa$ individuals. Calculate the frequency of allele $A$ in the gene pool.
+  biohl-u3-gene-pool-q10 [numeric m3 p1] A population of 600 individuals contains 330 $AA$, 180 $Aa$ and 90 $aa$ individuals. Calculate the frequency of allele $a$ in the gene pool.
+  biohl-u3-gene-pool-q11 [numeric m4 p1] A population of 1 000 individuals contains 250 $AA$, 500 $Aa$ and 250 $aa$ individuals. Calculate the frequency of allele $A$ and the genotype frequency of hete
+  biohl-u3-gene-pool-q12 [numeric m3 p1] In a population of 100 individuals, 40 are $AA$, 40 are $Aa$ and 20 are $aa$. Calculate the frequency of allele $A$ in the gene pool.
+  biohl-u3-gene-pool-q13 [open m5 p2] Explain why heterozygous individuals must be counted carefully when calculating allele frequencies in a population.
+  biohl-u3-gene-pool-q14 [open m6 p2] Distinguish between allele frequency and genotype frequency, and explain why knowing the allele frequency of a gene does not necessarily determine the genotype 
+  biohl-u3-gene-pool-q15 [open m8 p3] A population of 2 000 insects contains three genotypes at a locus: 500 are $AA$, 1 000 are $Aa$ and 500 are $aa$.
+  biohl-u3-hw-q2 [numeric m3 p2] In a population in Hardy-Weinberg equilibrium, the frequency of the recessive homozygote is $q^2 = 0.16$. Calculate the frequency of heterozygous carriers of th
+  biohl-u3-hw-q3 [open m4 p2] A population shows genotype frequencies of $AA = 0.49$, $Aa = 0.42$ and $aa = 0.09$ in one generation. Test whether these frequencies are consistent with Hardy-
+  biohl-u3-hw-q4 [open m8 p3] A recessive genetic disease affects 1 in 10 000 individuals in a large population that is assumed to be in Hardy-Weinberg equilibrium.
+  biohl-u3-hw-q9 [numeric m3 p1] In a population in Hardy-Weinberg equilibrium, the frequency of allele $A$ is $p = 0.8$ and the frequency of allele $a$ is $q = 0.2$. Calculate the expected fre
+  biohl-u3-hw-q10 [numeric m4 p1] A recessive genetic disease affects 1 in 2 500 individuals in a large population assumed to be in Hardy-Weinberg equilibrium. Calculate the frequency of the dis
+  biohl-u3-hw-q11 [numeric m4 p1] In a population in Hardy-Weinberg equilibrium, the frequency of the homozygous dominant genotype is $p^2 = 0.36$. Calculate the frequency of the homozygous rece
+  biohl-u3-hw-q12 [numeric m4 p1] A population of 2 000 individuals is in Hardy-Weinberg equilibrium with allele frequency $p = 0.7$. Calculate the expected number of individuals with the homozy
+  biohl-u3-hw-q13 [open m5 p2] State the five conditions that must be met for a population to remain in Hardy-Weinberg equilibrium.
+  biohl-u3-hw-q14 [open m6 p2] Explain how natural selection causes a population to depart from Hardy-Weinberg equilibrium.
+  biohl-u3-hw-q15 [open m8 p3] A recessive disorder affects 1 in 4 000 individuals in a large population that is assumed to be in Hardy-Weinberg equilibrium.
+== ib-bio-hl-1/unit-3/lesson-3-3.ts
+  biohl-u3-pcr-q2 [numeric m3 p1] A PCR reaction starts with 4 copies of the target DNA and is run for 15 cycles. Assuming 100% efficiency, calculate the number of DNA molecules at the end.
+  biohl-u3-pcr-q3 [open m4 p2] Explain why Taq polymerase, rather than a typical DNA polymerase, is used in PCR, and describe what happens to the DNA during the denaturation step.
+  biohl-u3-pcr-q4 [open m8 p3] A student analyses a PCR product by gel electrophoresis. The gel shows three bands in lane 2: one near the well, one in the middle, and one near the bottom. A D
+  biohl-u3-pcr-q9 [numeric m2 p1] A PCR reaction starts with a single copy of the target DNA and is run for 10 cycles with 100% efficiency. How many copies of the target are produced?
+  biohl-u3-pcr-q10 [numeric m3 p1] A PCR reaction begins with 3 copies of the target DNA and is run for 8 cycles at 100% efficiency. Calculate the number of DNA molecules at the end.
+  biohl-u3-pcr-q11 [numeric m4 p1] A PCR reaction starts with a single target molecule. Assuming 100% efficiency, what is the minimum number of cycles needed to produce more than 1 000 000 copies
+  biohl-u3-pcr-q12 [numeric m4 p1] A PCR reaction begins with 8 copies of the target DNA and is run for 10 cycles at 100% efficiency. Calculate the number of DNA molecules produced.
+  biohl-u3-pcr-q13 [open m5 p2] Describe the three steps of a single PCR cycle, naming the approximate temperature of each and what happens to the DNA.
+  biohl-u3-pcr-q14 [open m6 p2] Explain how gel electrophoresis can be used to distinguish between different genotypes at a genetic locus.
+  biohl-u3-pcr-q15 [open m8 p3] A forensic sample contains only trace amounts of DNA. PCR is run for 25 cycles starting from 2 target molecules, and the product is then analysed by gel electro
+  biohl-u3-gm-q2 [numeric m3 p2] A circular plasmid is cut by a restriction enzyme at 2 sites. How many DNA fragments are produced?
+  biohl-u3-gm-q3 [open m4 p2] Explain why the same restriction enzyme is used to cut both the plasmid vector and the foreign DNA fragment during construction of a recombinant plasmid.
+  biohl-u3-gm-q4 [open m8 p2] A scientist wants to produce bacteria that synthesise human insulin. She cuts a plasmid and a human insulin gene with the same restriction enzyme, ligates them 
+  biohl-u3-gm-q9 [numeric m2 p1] A linear DNA molecule is completely digested by a restriction enzyme that cuts at 5 recognition sites. How many DNA fragments are produced?
+  biohl-u3-gm-q10 [numeric m2 p1] A circular plasmid is cut by a restriction enzyme at 3 sites. How many linear DNA fragments are produced?
+  biohl-u3-gm-q11 [numeric m4 p1] A restriction enzyme cuts at 6 sites. Calculate the number of fragments produced when it completely digests (a) a linear DNA molecule and (b) a circular plasmid
+  biohl-u3-gm-q12 [numeric m4 p1] After transformation, 2 000 bacteria are plated on medium containing an antibiotic. Only 50 colonies grow. Calculate the transformation efficiency as a percenta
+  biohl-u3-gm-q13 [open m5 p2] Describe the steps involved in constructing a recombinant plasmid containing a foreign gene.
+  biohl-u3-gm-q14 [open m6 p2] Explain how a selectable marker and antibiotic selection are used to identify bacteria that have taken up a recombinant plasmid.
+  biohl-u3-gm-q15 [open m8 p3] A scientist inserts a human insulin gene into a bacterial plasmid to produce insulin in E. coli.
+== ib-bio-hl-2/unit-4/lesson-4-1.ts
+  biohl-u4-selection-modes-q4 [open m8 p3] A hospital reports rising resistance to a commonly used antibiotic in a bacterial pathogen. Initially $2\\%$ of isolates were resistant; after five years of hea
+  biohl-u4-selection-modes-q8 [numeric m3 p2] A diploid population of $500$ beetles has recessive allele frequency $q = 0.30$. After one generation of selection, $q$ has risen to $0.45$. Calculate the numbe
+  biohl-u4-selection-modes-q9 [numeric m2 p1] Genotype frequencies are $AA = 0.25$, $Aa = 0.50$, $aa = 0.25$ with fitnesses $w_{AA} = 1.00$, $w_{Aa} = 0.90$, $w_{aa} = 0.80$. Calculate the mean fitness $\\b
+  biohl-u4-selection-modes-q10 [numeric m3 p2] In a moth population, pale morphs produce on average $120$ offspring per female per generation and dark morphs produce $84$, with equal survival to adulthood. C
+  biohl-u4-selection-modes-q12 [numeric m3 p2] In a soot-darkened wood, $360$ of $400$ moths are the dark morph; in a nearby unpolluted wood, $10$ of $200$ moths are dark. Calculate the frequency of the dark
+  biohl-u4-selection-modes-q13 [open m8 p3] During a drought on the Galápagos Islands, small soft seeds become scarce while large hard seeds remain available. Finches with larger, deeper beaks can crack t
+  biohl-u4-selection-modes-q14 [numeric m2 p1] A recessive lethal allele $a$ is lethal when homozygous. In a large population in Hardy-Weinberg proportions, the frequency of allele $a$ is $q = 0.20$. What pr
+  biohl-u4-selection-modes-q15 [numeric m4 p2] Under directional selection, the frequency of allele $a$ in a population falls from $0.40$ to $0.30$ in one generation. Calculate the change in allele frequency
+  biohl-u4-selection-modes-q16 [open m8 p2] A population of snails shows a continuous distribution of shell thickness. Thick shells resist predation by crabs but are costly to produce; thin shells are che
+  biohl-u4-sexual-balancing-q4 [open m8 p2] On a remote island, a species of bird has males with two tail types: long ornamental tails and short plain tails. Females prefer long-tailed males, but long tai
+  biohl-u4-sexual-balancing-q8 [numeric m3 p2] In a malaria-endemic region in Hardy-Weinberg proportions, the frequency of the sickle-cell allele $HbS$ is $q = 0.10$. Calculate the frequency of heterozygous 
+  biohl-u4-sexual-balancing-q9 [numeric m2 p1] A sample of $250$ cichlid fish from a lake contains $200$ left-mouthed and $50$ right-mouthed individuals. Calculate the frequency of each mouth morph.
+  biohl-u4-sexual-balancing-q10 [numeric m3 p2] Male birds carrying an ornament allele have $90\\%$ of the survival of unornamented males because predators target them more often, but ornamented males achieve
+  biohl-u4-sexual-balancing-q12 [numeric m3 p2] In a population with heterozygote advantage, genotype frequencies are $AA = 0.25$, $Aa = 0.50$, $aa = 0.25$ and fitnesses are $w_{AA} = 0.80$, $w_{Aa} = 1.00$, 
+  biohl-u4-sexual-balancing-q13 [open m8 p3] Male swordtail fish carry a long 'sword' extension of the tail fin. Females preferentially mate with long-sworded males, but the sword reduces swimming speed an
+  biohl-u4-sexual-balancing-q14 [numeric m3 p1] In a population of $200$ birds, $180$ carry the common colour morph and $20$ carry a rare morph. Predators have a search image for the common morph: about $40\\
+  biohl-u4-sexual-balancing-q15 [numeric m2 p2] In a population of ungulates, adult males have a mean mass of $45\\text{ kg}$ and adult females a mean mass of $30\\text{ kg}$. Calculate the absolute differenc
+  biohl-u4-sexual-balancing-q16 [open m6 p2] Peacocks grow long, brightly coloured tails that are attractive to females but make the birds conspicuous to predators and reduce flight efficiency. The tail pe
+== ib-bio-hl-2/unit-4/lesson-4-2.ts
+  biohl-u4-speciation-mechanisms-q4 [open m8 p3] A population of fish lives in a large lake. A volcanic eruption raises a lava flow that splits the lake into two separate basins with different water temperatur
+  biohl-u4-speciation-mechanisms-q8 [numeric m3 p2] When two diverged populations are crossed, $400$ hybrid embryos are produced. Of these, $25\\%$ die during development (inviable), $60\\%$ develop but are steri
+  biohl-u4-speciation-mechanisms-q9 [numeric m2 p1] In a ring species of salamanders, neighbouring populations interbreed freely but the two populations at the ends of the ring cannot interbreed. In a survey, $23
+  biohl-u4-speciation-mechanisms-q10 [numeric m3 p2] Species A has a diploid chromosome number of $2n = 46$ and species B has $2n = 44$. Calculate the haploid chromosome number ($n$) of each species and the chromo
+  biohl-u4-speciation-mechanisms-q12 [numeric m3 p2] In a garden containing $300$ plants, $270$ are diploid and $30$ are tetraploid, and mating is random. Calculate the frequency of tetraploid plants, the probabil
+  biohl-u4-speciation-mechanisms-q13 [open m8 p3] Ten finches colonise a remote volcanic island. Three million years later the island supports fifteen finch species with different beak shapes, while the mainlan
+  biohl-u4-speciation-mechanisms-q14 [numeric m2 p1] Two populations of a fish species attempt to interbreed, but gametic incompatibility prevents fertilisation: only $12$ of $500$ attempted fertilisations succeed
+  biohl-u4-speciation-mechanisms-q15 [numeric m3 p2] Hybrids between two bird species have relative fitness $w = 0.60$ compared with pure-bred parents ($w = 1$). If $500$ hybrid offspring are produced in a breedin
+  biohl-u4-speciation-mechanisms-q16 [open m8 p2] A butterfly species is split by the Alps into northern and southern populations. The two populations look nearly identical but have different wing patterns and 
+  biohl-u4-adaptive-radiation-q4 [open m8 p2] A volcanic island emerges in the Pacific. Within 10 000 years, a single ancestral finch-like bird has given rise to 14 species with beaks specialised for seeds,
+  biohl-u4-adaptive-radiation-q8 [numeric m3 p2] A mass extinction reduced a marine group from $100$ species to $25$ survivors. Calculate the number of species lost, the fraction of species surviving, and the 
+  biohl-u4-adaptive-radiation-q9 [numeric m2 p1] The end-Permian mass extinction killed about $95\\%$ of marine species. If a marine group contained $200$ species before the event, how many are expected to hav
+  biohl-u4-adaptive-radiation-q10 [numeric m3 p2] On one Galápagos island, a sample of $100$ Darwin's finches contains $60$ seed-eaters, $25$ insect-eaters and $15$ nectar-feeders. Calculate the proportion of t
+  biohl-u4-adaptive-radiation-q12 [numeric m3 p2] After a mass extinction emptied many niches, four surviving mammal lineages diversified into $60$ species over $10$ million years. Calculate the average number 
+  biohl-u4-adaptive-radiation-q13 [open m8 p3] Hawaiian honeycreepers descended from a single finch-like ancestor that colonised the islands millions of years ago. About $50$ species now exist, with beaks sp
+  biohl-u4-adaptive-radiation-q14 [numeric m2 p1] The beak depths of five finch species on an island are $8$, $9$, $10$, $11$ and $12\\text{ mm}$. Calculate the range and the mean beak depth.
+  biohl-u4-adaptive-radiation-q15 [numeric m3 p2] Two islands are colonised by finches. Island X is founded by $3$ individuals and later supports $9$ species; Island Y is founded by $30$ individuals and later s
+  biohl-u4-adaptive-radiation-q16 [open m8 p2] Thylacines (marsupial wolves) and grey wolves (placental mammals) share similar body plans, skull shapes and dentition adapted for hunting, yet their lineages s
+== ib-bio-hl-2/unit-4/lesson-4-3.ts
+  biohl-u4-hardy-weinberg-q4 [open m8 p3] Cystic fibrosis is caused by a recessive allele. In a large European population assumed to be in Hardy-Weinberg equilibrium, the frequency of affected individua
+  biohl-u4-hardy-weinberg-q8 [numeric m2 p1] In a population in Hardy-Weinberg equilibrium, the recessive allele frequency is $q = 0.25$. Calculate the frequency of heterozygotes and the frequency of the d
+  biohl-u4-hardy-weinberg-q9 [numeric m3 p2] In a population in Hardy-Weinberg equilibrium, $36\\%$ of individuals are homozygous dominant ($AA$) for a locus. Calculate the frequency of allele $A$, allele 
+  biohl-u4-hardy-weinberg-q10 [numeric m4 p2] Phenylketonuria (PKU) is caused by a recessive allele. In a large population in Hardy-Weinberg equilibrium, approximately $1$ in $10\\,000$ individuals is affec
+  biohl-u4-hardy-weinberg-q12 [numeric m3 p2] Two sub-populations with different allele frequencies are merged into one breeding population (the Wahlund effect). The combined allele frequency is $q = 0.30$,
+  biohl-u4-hardy-weinberg-q13 [open m8 p3] Phenylketonuria (PKU) is caused by a recessive allele. In a large European population assumed to be in Hardy-Weinberg equilibrium, about $1$ in $10\\,000$ newbo
+  biohl-u4-hardy-weinberg-q14 [numeric m2 p1] In a population in Hardy-Weinberg equilibrium, the dominant allele frequency is $p = 0.90$ and the recessive allele frequency is $q = 0.10$. What is the frequen
+  biohl-u4-hardy-weinberg-q15 [numeric m3 p2] A population is NOT in Hardy-Weinberg equilibrium. The observed genotype frequencies are $AA = 0.50$, $Aa = 0.30$, $aa = 0.20$. Calculate the observed allele fr
+  biohl-u4-hardy-weinberg-q16 [open m6 p2] The Hardy-Weinberg principle is often described as a 'null model' of evolution.
+  biohl-u4-evolutionary-forces-q4 [open m8 p2] Two populations of the same freshwater fish species live in neighbouring lakes connected by a stream. Lake A is large with stable conditions; Lake B is small an
+  biohl-u4-evolutionary-forces-q8 [numeric m3 p2] A mainland population has allele $A$ at frequency $0.80$. Exactly $25$ individuals found a new island population. Calculate the expected number of copies of all
+  biohl-u4-evolutionary-forces-q9 [numeric m2 p1] A deer population crashes from $50\\,000$ individuals to $500$ during a severe winter. By what factor did the population size decrease, and what percentage of t
+  biohl-u4-evolutionary-forces-q10 [numeric m3 p2] Two islands of equal size exchange migrants at a rate of $10\\%$ per generation. Population A has allele frequency $q = 0.60$ and population B has $q = 0.20$. A
+  biohl-u4-evolutionary-forces-q12 [numeric m3 p2] In a small population, the frequency of a neutral allele fluctuates over four generations: $0.50$, $0.70$, $0.40$, $0.90$. Calculate the range of the fluctuatio
+  biohl-u4-evolutionary-forces-q13 [open m8 p3] An island fox population was founded by just $20$ individuals escaping from the mainland a century ago. The population has since grown to $500$ but shows much l
+  biohl-u4-evolutionary-forces-q14 [numeric m2 p1] The mutation rate at a particular locus is $10^{-6}$ per generation, and a population contains $1\\,000\\,000$ individuals. Assuming each individual carries two
+  biohl-u4-evolutionary-forces-q15 [numeric m3 p2] Population A has allele frequency $q = 0.80$. Each generation, $5\\%$ of population B's individuals are migrants from A, while the resident B population has $q 
+  biohl-u4-evolutionary-forces-q16 [open m8 p2] Evolutionary biologists debate which force — natural selection, genetic drift or gene flow — is most important in shaping genetic diversity. Consider two scenar
+== ib-bio-hl-2/unit-5/lesson-5-1.ts
+  biohl-u5-population-growth-q4 [open m8 p3] A population of fish in a lake has intrinsic rate of increase $r = 0.5\\ \\text{yr}^{-1}$ and carrying capacity $K = 10\\,000$. At the start of the year the pop
+  biohl-u5-population-growth-q9 [numeric m3 p1] A fish population has intrinsic rate of increase $r = 0.5\\ \\text{yr}^{-1}$ and carrying capacity $K = 1600$. Calculate the instantaneous growth rate $\\frac{d
+  biohl-u5-population-growth-q10 [numeric m4 p2] A colony of bacteria starts at $N_0 = 50$ individuals with intrinsic rate of increase $r = 0.2\\ \\text{hr}^{-1}$. Assuming unlimited resources, calculate the p
+  biohl-u5-population-growth-q11 [numeric m5 p2] A population of mice has $N_0 = 100$, intrinsic rate of increase $r = 0.25\\ \\text{yr}^{-1}$ and carrying capacity $K = 2000$. (a) Calculate the population siz
+  biohl-u5-population-growth-q12 [numeric m2 p2] A population of seals has $N_0 = 80$, $r = 0.3\\ \\text{yr}^{-1}$. Calculate the population size after $t = 2$ years assuming unlimited resources ($N = N_0 e^{r
+  biohl-u5-population-growth-q13 [numeric m5 p3] A yeast culture initially contains $100$ cells and grows exponentially according to $N = N_0 e^{rt}$. After $6$ hours the culture contains $800$ cells.
+  biohl-u5-population-growth-q14 [numeric m3 p2] A population has $r = 0.6\\ \\text{yr}^{-1}$ and $K = 10\\,000$. When the population is still small ($N = 50$), calculate the instantaneous growth rate $\\frac{
+  biohl-u5-population-growth-q15 [open m8 p2] A population of Soay sheep introduced to an island grows rapidly for several years, levels off, then oscillates mildly around a relatively stable size. A studen
+  biohl-u5-population-growth-q16 [open m6 p3] Conservationists plan to reintroduce a species of eagle to a region where it was extinct. They must choose between modelling future numbers with $N = N_0 e^{rt}
+  biohl-u5-population-factors-q4 [open m8 p2] A national park monitors a deer population through a year with three events: a harsh winter with deep snow, an outbreak of tick-borne disease, and a drought tha
+  biohl-u5-population-factors-q9 [numeric m3 p1] A fish species lays 2000 eggs in a season. Monitoring shows that 150 of these eggs develop into adults. Calculate the percentage survival from egg to adult.
+  biohl-u5-population-factors-q10 [numeric m4 p2] A country has a population of $12\\,000$. Age data show $3000$ people aged $0-14$ and $2000$ aged $65+$; the remainder are aged $15-64$. Calculate (a) the numbe
+  biohl-u5-population-factors-q11 [numeric m3 p2] A population of $5000$ rabbits at the start of a year experiences $1200$ births, $800$ deaths, $150$ immigrants and $100$ emigrants. Calculate the population si
+  biohl-u5-population-factors-q12 [numeric m4 p2] A sea turtle lays a clutch of $2000$ eggs. Only $50$ hatchlings survive to adulthood. Calculate (a) the percentage survival and (b) the percentage mortality fro
+  biohl-u5-population-factors-q13 [numeric m5 p3] A population of $2000$ voles experiences an annual mortality rate of $8\\%$ and $300$ births during the year. There is no migration.
+  biohl-u5-population-factors-q14 [numeric m2 p1] A species with a Type II survivorship curve has a constant annual mortality of $50\\%$. Starting with a cohort of $1000$ newborns, how many individuals survive 
+  biohl-u5-population-factors-q15 [open m8 p2] Three survivorship curves are compared: Species A (elephants), Species B (songbirds), Species C (oysters).
+  biohl-u5-population-factors-q16 [open m6 p3] A human population pyramid shows a broad base of children under 15, a moderate working-age bulge and very few people over 65. The country's total population is 
+== ib-bio-hl-2/unit-5/lesson-5-2.ts
+  biohl-u5-energy-flow-q4 [open m8 p3] In a marine ecosystem, phytoplankton fix $50\\ 000\\ \\text{kJ m}^{-2}$ per year (GPP), of which $20\\ 000\\ \\text{kJ m}^{-2}$ is lost to phytoplankton respira
+  biohl-u5-energy-flow-q9 [numeric m3 p1] Producers in an ecosystem fix $25\\,000\\ \\text{kJ m}^{-2}$ per year (GPP) and respire $10\\,000\\ \\text{kJ m}^{-2}$ per year. Calculate the net primary produ
+  biohl-u5-energy-flow-q10 [numeric m4 p2] An ecosystem has NPP of $15\\,000\\ \\text{kJ m}^{-2}$ per year. Assuming a $10\\%$ transfer efficiency at each trophic level, calculate the energy received by 
+  biohl-u5-energy-flow-q11 [numeric m4 p2] Producers in a grassland fix $40\\,000\\ \\text{kJ m}^{-2}$ per year. Using a $10\\%$ transfer efficiency at each trophic level, calculate the energy received b
+  biohl-u5-energy-flow-q12 [numeric m5 p3] In a lake, phytoplankton fix $60\\,000\\ \\text{kJ m}^{-2}$ per year (GPP) and respire $20\\,000\\ \\text{kJ m}^{-2}$ per year. Energy transfer between trophic 
+  biohl-u5-energy-flow-q13 [numeric m2 p1] Producers fix $50\\,000\\ \\text{kJ m}^{-2}$ per year. Using the ten per cent rule, how much energy reaches secondary consumers each year?
+  biohl-u5-energy-flow-q14 [numeric m3 p2] Field measurements show that herbivores in a meadow actually transfer only $8\\%$ of the available NPP upward. If NPP is $25\\,000\\ \\text{kJ m}^{-2}$ per year
+  biohl-u5-energy-flow-q15 [open m8 p2] A grassland food web includes grasses, grasshoppers, mice, snakes, hawks and decomposers. Producers fix $50\\,000\\ \\text{kJ m}^{-2}$ per year.
+  biohl-u5-energy-flow-q16 [open m6 p3] A food chain runs: phytoplankton $\\rightarrow$ zooplankton $\\rightarrow$ small fish $\\rightarrow$ tuna. Phytoplankton NPP is $30\\,000\\ \\text{kJ m}^{-2}$ p
+  biohl-u5-community-interactions-q4 [open m8 p2] A kelp forest ecosystem supports sea otters, sea urchins, kelp and the fish that shelter in kelp. Fisheries data show otter numbers have fallen by 80% over a de
+  biohl-u5-community-interactions-q9 [numeric m2 p1] A food web study records 30 feeding interactions: 7 are predator–prey, 3 are herbivory, 1 is parasitism and the remaining 19 include 18 mutualisms and 1 commens
+  biohl-u5-community-interactions-q10 [numeric m3 p2] After wolves were reintroduced to a region, the local elk population — previously at $400$ animals — rose to $640$ within five years. Calculate the percentage i
+  biohl-u5-community-interactions-q11 [numeric m4 p2] A quadrat survey of a meadow community records $20$ individual organisms belonging to $5$ species, with counts of $8$, $6$, $4$, $1$ and $1$ individuals respect
+  biohl-u5-community-interactions-q12 [numeric m4 p3] Along a coastline, sea otter numbers fell from $500$ to $100$ over a decade. Sea urchin density rose from $10\\ \\text{m}^{-2}$ to $40\\ \\text{m}^{-2}$ in the 
+  biohl-u5-community-interactions-q13 [numeric m2 p1] In a survey of 30 interspecific interactions in a rockpool community, 12 are classified as +/−, 15 as +/+, and 3 as +/0. What percentage of interactions are +/−
+  biohl-u5-community-interactions-q14 [numeric m3 p2] In Gause's classic experiment, Paramecium caudatum alone reached a population of $400$ individuals. When grown with the superior competitor P. aurelia, only $20
+  biohl-u5-community-interactions-q15 [open m8 p2] A coral reef community contains corals, algae, parrotfish (herbivores), sharks (carnivores), cleaner wrasse (mutualists) and a parasitic copepod.
+  biohl-u5-community-interactions-q16 [open m6 p3] A farmer wants to control an aphid pest on his crop. He can introduce a parasitic wasp that attacks only aphids, or spray a broad-spectrum insecticide that kill
+== ib-bio-hl-2/unit-5/lesson-5-3.ts
+  biohl-u5-nutrient-cycles-q4 [open m8 p3] A temperate lake receives agricultural runoff containing nitrogen and phosphorus fertilisers. Over two summers the lake shows: declining water clarity, dense al
+  biohl-u5-nutrient-cycles-q9 [numeric m3 p1] Carbon dioxide makes up about $0.04\\%$ of air. Calculate the volume of $\\text{CO}_2$ in a $2500\\ \\text{L}$ sample of air.
+  biohl-u5-nutrient-cycles-q10 [numeric m4 p2] A legume-Rhizobium symbiosis fixes nitrogen at a rate of about $200\\ \\text{kg N ha}^{-1}\\ \\text{yr}^{-1}$. A farmer plants this legume on a $6\\ \\text{ha}$
+  biohl-u5-nutrient-cycles-q11 [numeric m4 p2] A lake receives $8\\ \\text{kg of phosphorus per hectare}$ in fertiliser runoff each year. Experiments show an algal bloom is triggered once phosphorus exceeds 
+  biohl-u5-nutrient-cycles-q12 [numeric m5 p3] A forest ecosystem receives nitrogen inputs of $150\\ \\text{kg ha}^{-1}\\ \\text{yr}^{-1}$ from biological fixation and $100\\ \\text{kg ha}^{-1}\\ \\text{yr}^
+  biohl-u5-nutrient-cycles-q13 [numeric m2 p1] Nitrogen gas makes up about $78\\%$ of the atmosphere. Calculate the volume of $\\text{N}_2$ in a $500\\ \\text{L}$ sample of air.
+  biohl-u5-nutrient-cycles-q14 [numeric m4 p2] During eutrophication, dissolved oxygen in a lake falls from $9.0\\ \\text{mg L}^{-1}$ to $3.0\\ \\text{mg L}^{-1}$. Calculate (a) the absolute decrease in diss
+  biohl-u5-nutrient-cycles-q15 [open m8 p2] A farmer rotates clover (a legume) with wheat on the same field and also adds nitrogen fertiliser to neighbouring fields.
+  biohl-u5-nutrient-cycles-q16 [open m6 p3] Burning fossil fuels has raised atmospheric $\\text{CO}_2$ from about $280\\ \\text{ppm}$ to over $420\\ \\text{ppm}$. Oceans, forests and soils absorb part of 
+  biohl-u5-succession-q4 [open m8 p2] A coastal dune system is being restored after tourist damage. Managers must choose between planting marram grass immediately or first adding topsoil and plantin
+  biohl-u5-succession-q9 [numeric m2 p1] A typical primary succession sequence on sand dunes runs: annual plants $\\rightarrow$ perennial grasses $\\rightarrow$ shrubs $\\rightarrow$ trees. How many se
+  biohl-u5-succession-q10 [numeric m4 p2] On comparable sites, primary succession to a shrub community takes about $100$ years while secondary succession takes about $25$ years. Calculate (a) secondary 
+  biohl-u5-succession-q11 [numeric m4 p2] Species richness is recorded at four seral stages of a dune succession: pioneer stage $3$ species, grassland stage $9$ species, shrubland stage $15$ species and
+  biohl-u5-succession-q12 [numeric m5 p3] On a newly formed volcanic island, soil depth increases by $0.5\\ \\text{cm yr}^{-1}$ during the first $20$ years while lichens and mosses dominate. Once shrubs
+  biohl-u5-succession-q13 [numeric m2 p1] A dune succession sequence passes through $5$ seral stages over a total of $60$ years. Assuming each stage lasts the same time, calculate the average duration o
+  biohl-u5-succession-q14 [numeric m4 p2] Vegetation cover on a restored dune is recorded as $20\\%$ at year $5$, $55\\%$ at year $15$ and $90\\%$ at year $30$. Calculate (a) the increase in cover betwe
+  biohl-u5-succession-q15 [open m8 p2] A wetland is restored after drainage. Managers must decide whether to plant fast-growing reeds immediately or first re-flood the area and let natural colonisati
+  biohl-u5-succession-q16 [open m6 p3] A forest reserve is managed by periodic controlled burns every 10 years. Fire-adapted pines and grasses dominate, while fire-sensitive broadleaf saplings keep d
+== ib-bio-hl-2/unit-6/lesson-6-1.ts
+  biohl-u6-neuronal-signalling-q4 [open m8 p3] Researchers study a spinal reflex. They apply a weak electrical stimulus to a sensory neuron and record postsynaptic potentials in the motor neuron. Single stim
+  biohl-u6-neuronal-signalling-q5 [numeric m2 p1] A neuron's resting potential is $-70\\ \\text{mV}$ and the threshold for firing an action potential is $-55\\ \\text{mV}$. By how much must the membrane depolar
+  biohl-u6-neuronal-signalling-q6 [numeric m3 p1] During an action potential the membrane potential changes from $-70\\ \\text{mV}$ (resting) to $+40\\ \\text{mV}$ (peak). Calculate the total depolarisation.
+  biohl-u6-neuronal-signalling-q7 [numeric m2 p1] The $\\text{Na}^+/\\text{K}^+$ pump exports 3 Na$^+$ ions for every ATP hydrolysed. How many ATP molecules are needed to export 150 Na$^+$ ions?
+  biohl-u6-neuronal-signalling-q9 [numeric m3 p2] Each excitatory postsynaptic potential (EPSP) from a single synapse depolarises a motor neuron's membrane by $12\\ \\text{mV}$. The neuron must depolarise by $2
+  biohl-u6-neuronal-signalling-q10 [open m5 p2] Describe the sequence of events at a chemical synapse from the arrival of an action potential at the presynaptic terminal to the restoration of the resting stat
+  biohl-u6-neuronal-signalling-q12 [numeric m2 p1] A neuron's refractory period lasts $4\\ \\text{ms}$ and sets the minimum time between action potentials. What is the maximum firing frequency?
+  biohl-u6-neuronal-signalling-q13 [numeric m3 p2] Each EPSP from a single synapse depolarises the postsynaptic membrane by $8\\ \\text{mV}$. Threshold requires a total depolarisation of $30\\ \\text{mV}$. What 
+  biohl-u6-neuronal-signalling-q14 [open m8 p3] Neuroscientists use two drugs on isolated neurons: tetrodotoxin (TTX), which blocks voltage-gated Na$^+$ channels, and tetraethylammonium (TEA), which blocks vo
+  biohl-u6-neuronal-signalling-q15 [numeric m2 p1] The $\\text{Na}^+/\\text{K}^+$ pump moves 3 Na$^+$ out and 2 K$^+$ in per ATP — a net export of one positive charge. If a neuron hydrolyses $4000$ ATP per secon
+  biohl-u6-neuronal-signalling-q16 [open m4 p2] Multiple sclerosis is an autoimmune disease in which the immune system attacks the myelin sheaths of motor neurons. Explain how this affects nerve impulse condu
+  biohl-u6-endocrine-control-q4 [open m8 p2] A public health study compares two populations: one with rising type 2 diabetes rates linked to obesity and inactivity, and another where a chemical contaminant
+  biohl-u6-endocrine-control-q6 [numeric m2 p1] A patient's fasting blood glucose is $5.0\\ \\text{mmol/L}$. Thirty minutes after a carbohydrate meal it rises to $7.5\\ \\text{mmol/L}$. By how much did blood 
+  biohl-u6-endocrine-control-q8 [numeric m3 p1] Antidiuretic hormone (ADH) release is triggered when plasma osmolarity exceeds $295\\ \\text{mOsm/kg}$. A dehydrated patient's osmolarity rises from $280\\ \\te
+  biohl-u6-endocrine-control-q9 [open m5 p2] Explain how the body returns blood glucose to its set point after a high-carbohydrate meal, naming the hormones involved and describing the feedback.
+  biohl-u6-endocrine-control-q11 [numeric m3 p2] The human liver stores about $100\\ \\text{g}$ of glycogen, which yields about $4\\ \\text{kcal}$ per gram when fully oxidised. Approximately how many kilocalor
+  biohl-u6-endocrine-control-q12 [numeric m2 p1] Antidiuretic hormone (ADH) release begins when plasma osmolarity exceeds $295\\ \\text{mOsm/kg}$. A patient's osmolarity is $322\\ \\text{mOsm/kg}$. By how much
+  biohl-u6-endocrine-control-q13 [open m8 p3] Researchers investigate feedback control of blood glucose using an intravenous glucose infusion in healthy volunteers. Blood glucose is clamped (held constant) 
+  biohl-u6-endocrine-control-q14 [numeric m2 p1] A patient's blood glucose set point is $5.0\\ \\text{mmol/L}$. Two measurements are $4.6\\ \\text{mmol/L}$ and $5.4\\ \\text{mmol/L}$. What is the maximum devia
+== ib-bio-hl-2/unit-6/lesson-6-2.ts
+  biohl-u6-gas-exchange-q4 [open m8 p3] A patient with chronic obstructive pulmonary disease (COPD) has damaged alveoli, thickened alveolar membranes and reduced surface area. Arterial blood gas analy
+  biohl-u6-gas-exchange-q6 [numeric m3 p1] Using Fick's law, calculate the relative diffusion rate for a membrane with surface area $80$ units, partial pressure gradient $6$ units and thickness $4$ units
+  biohl-u6-gas-exchange-q8 [numeric m2 p1] Haemoglobin binds about $1.34\\ \\text{mL}$ of oxygen per gram. If blood contains $15\\ \\text{g}$ of haemoglobin per $100\\ \\text{mL}$, what is the oxygen-car
+  biohl-u6-gas-exchange-q9 [open m5 p2] Describe the pathway by which most carbon dioxide is transported from metabolising tissues to the lungs, including the enzyme involved and the 'chloride shift'.
+  biohl-u6-gas-exchange-q11 [numeric m3 p2] A tissue produces $500\\ \\text{mL}$ of CO$_2$ that is carried to the lungs in venous blood. Given that about 70% travels as bicarbonate and about 10% is dissol
+  biohl-u6-gas-exchange-q13 [open m8 p3] Students investigate haemoglobin's oxygen affinity. They measure the partial pressure of oxygen at which haemoglobin is 50% saturated (p50) in blood samples tak
+  biohl-u6-gas-exchange-q14 [numeric m2 p1] By Fick's law, gas diffusion rate is proportional to $1/\\text{thickness}$. If the alveolar membrane thickness decreases from $1.0\\ \\mu\\text{m}$ to $0.5\\ \\
+  biohl-u6-gas-exchange-q16 [numeric m2 p1] A blood sample has a p50 of $26.6\\ \\text{mmHg}$ at rest, rising to $30.0\\ \\text{mmHg}$ during exercise. By how much does p50 increase, and what does this in
+  biohl-u6-reproduction-contraception-q4 [open m8 p2] A clinic advises a 19-year-old requesting contraception. She wants a method she can forget about, is not in a mutually monogamous relationship, and has no contr
+  biohl-u6-reproduction-contraception-q6 [numeric m2 p1] In a 28-day menstrual cycle, ovulation occurs on day 14 and the fertile window begins 5 days before ovulation. On which day of the cycle does the fertile window
+  biohl-u6-reproduction-contraception-q8 [numeric m3 p2] A clinical comparison reports typical-use failure rates of $9$ pregnancies per 100 woman-years for the combined oral contraceptive pill and $0.1$ per 100 woman-
+  biohl-u6-reproduction-contraception-q9 [open m5 p2] Trace the hormonal control of the menstrual cycle from the start of menstruation to the next menstruation, naming each hormone and its effect.
+  biohl-u6-reproduction-contraception-q11 [numeric m2 p1] Emergency contraception with a copper IUD can be inserted up to 5 days (120 hours) after unprotected intercourse. How many hours is the 5-day window?
+  biohl-u6-reproduction-contraception-q13 [open m8 p3] A fertility clinic tracks hormone levels across a patient's 28-day cycle. Daily urine tests show: LH is low through days 1-12, rises sharply to a peak on day 14
+  biohl-u6-reproduction-contraception-q14 [numeric m2 p1] A woman's average menstrual cycle is 30 days long, and ovulation occurs about 14 days before the start of the next period. On which day of her cycle does ovulat
+== ib-bio-hl-2/unit-6/lesson-6-3.ts
+  biohl-u6-immunology-q4 [open m8 p2] A hospital treats a patient with a bacterial toxin poisoning using antiserum (antibodies against the toxin). Separately, the hospital uses monoclonal antibodies
+  biohl-u6-immunology-q6 [numeric m2 p1] About $1$ in $100\\,000$ lymphocytes carries receptors specific for a particular antigen. In a sample of $2 \\times 10^{9}$ lymphocytes, how many are specific f
+  biohl-u6-immunology-q7 [numeric m2 p1] IgM is a pentamer — it consists of 5 identical subunits, each with 2 antigen-binding sites. How many antigen-binding sites does one IgM molecule have?
+  biohl-u6-immunology-q8 [numeric m3 p1] In a textbook antibody-response graph, the primary response peaks at day $10$ after first antigen exposure, while the secondary response peaks at day $3$. How m
+  biohl-u6-immunology-q9 [open m5 p2] Explain clonal selection from the moment an antigen enters the body to the formation of memory cells, naming the key cell types involved.
+  biohl-u6-immunology-q11 [numeric m3 p2] In a vaccine trial, $500$ vaccinated participants had $6$ cases of disease while $500$ unvaccinated participants had $60$ cases. Calculate the vaccine efficacy 
+  biohl-u6-immunology-q13 [open m8 p3] Students measure antibody titre (arbitrary units) in serum on days 0, 7, 14, 21 and 28 after a first antigen injection, then again after a second identical inje
+  biohl-u6-immunology-q14 [numeric m2 p1] In a second vaccine trial, $500$ vaccinated participants had $4$ cases of disease while $500$ unvaccinated participants had $80$ cases. Calculate the vaccine ef
+  biohl-u6-biotech-conservation-q4 [open m8 p3] A country must conserve its last population of an endemic parrot (about 200 birds) while also managing a commercial fishery that employs 5 000 people. The parro
+  biohl-u6-biotech-conservation-q6 [numeric m3 p1] PCR doubles the amount of target DNA each cycle. Starting with $1$ copy of a DNA fragment, approximately how many copies are present after $10$ cycles?
+  biohl-u6-biotech-conservation-q7 [numeric m3 p1] In gel electrophoresis, DNA fragments of $500\\ \\text{bp}$ and $2000\\ \\text{bp}$ are run in the same gel. The $500\\ \\text{bp}$ fragment migrates $8.0\\ \\t
+  biohl-u6-biotech-conservation-q8 [numeric m2 p1] A plasmid vector of $5000\\ \\text{bp}$ is cut and ligated with a gene insert of $3000\\ \\text{bp}$. What is the total length of the recombinant DNA molecule?
+  biohl-u6-biotech-conservation-q9 [open m5 p2] Describe the steps involved in producing a recombinant DNA molecule and introducing it into a host cell.
+  biohl-u6-biotech-conservation-q11 [numeric m3 p2] A fish stock assessment finds a population of $10\\,000$ fish. Each year $800$ new fish recruit to the population (births minus natural deaths). The current ann
+  biohl-u6-biotech-conservation-q13 [open m8 p3] Ecology students estimate the population of woodlice in a garden using mark-recapture. They capture $60$ woodlice, mark them with a harmless dot, and release th
+  biohl-u6-biotech-conservation-q14 [numeric m2 p1] In a mark-recapture study, $50$ mice are captured and marked. A second sample of $250$ mice contains $10$ marked individuals. Estimate the population size using

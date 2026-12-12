@@ -412,12 +412,14 @@ export const lesson54: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Private costs/benefits accrue to producer/consumer.",
+                reasoning:
+                  "Private costs/benefits accrue to producer/consumer.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Social = private + external costs/benefits on third parties.",
+                reasoning:
+                  "Social = private + external costs/benefits on third parties.",
                 marks: 1,
                 markCode: "M",
               },
@@ -479,12 +481,14 @@ export const lesson54: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Coase requires clearly defined, enforceable property rights.",
+                reasoning:
+                  "Coase requires clearly defined, enforceable property rights.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Transaction costs are often prohibitive (many affected parties).",
+                reasoning:
+                  "Transaction costs are often prohibitive (many affected parties).",
                 marks: 1,
                 markCode: "M",
               },
@@ -494,7 +498,8 @@ export const lesson54: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning: "Cases for taxes, permits and regulation remain strong.",
+                reasoning:
+                  "Cases for taxes, permits and regulation remain strong.",
                 marks: 1,
                 markCode: "A",
               },
@@ -800,7 +805,10 @@ export const lesson54: Lesson = {
               },
               { id: "b", text: "Only government can produce it" },
               { id: "c", text: "The good is always free" },
-              { id: "d", text: "One person's consumption reduces availability" },
+              {
+                id: "d",
+                text: "One person's consumption reduces availability",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -891,7 +899,8 @@ export const lesson54: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Non-excludability → free-rider problem → no private provision.",
+                reasoning:
+                  "Non-excludability → free-rider problem → no private provision.",
                 marks: 1,
                 markCode: "M",
               },
@@ -958,17 +967,20 @@ export const lesson54: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Case for: positive externalities, equity, information failure.",
+                reasoning:
+                  "Case for: positive externalities, equity, information failure.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Case against: paternalism, fiscal cost, targeting problems.",
+                reasoning:
+                  "Case against: paternalism, fiscal cost, targeting problems.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Alternatives: subsidies, vouchers, information campaigns.",
+                reasoning:
+                  "Alternatives: subsidies, vouchers, information campaigns.",
                 marks: 1,
                 markCode: "A",
               },

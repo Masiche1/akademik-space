@@ -281,7 +281,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The variable that is measured" },
-              { id: "b", text: "The variable deliberately changed by the researcher" },
+              {
+                id: "b",
+                text: "The variable deliberately changed by the researcher",
+              },
               { id: "c", text: "The control group" },
               { id: "d", text: "A variable kept constant" },
             ],
@@ -292,7 +295,8 @@ export const lesson21: Lesson = {
               {
                 kind: "definition",
                 name: "Independent variable",
-                statement: "The variable deliberately changed by the researcher.",
+                statement:
+                  "The variable deliberately changed by the researcher.",
               },
             ],
             steps: [
@@ -303,7 +307,8 @@ export const lesson21: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(b) The variable deliberately changed by the researcher.",
+            finalAnswer:
+              "(b) The variable deliberately changed by the researcher.",
             commonErrors: ["Swapping IV and DV."],
           },
         },
@@ -416,7 +421,10 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "Case study — no experiment" },
               { id: "b", text: "Natural experiment — no control at all" },
-              { id: "c", text: "Field experiment — real setting with some control" },
+              {
+                id: "c",
+                text: "Field experiment — real setting with some control",
+              },
               { id: "d", text: "Lab experiment — maximum control" },
             ],
             correctChoiceId: "c",
@@ -496,7 +504,7 @@ export const lesson21: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Provide a comparison baseline without the treatment"
+                text: "Provide a comparison baseline without the treatment",
               },
               { id: "b", text: "Reduce ethical issues" },
               { id: "c", text: "Receive the experimental treatment" },
@@ -521,8 +529,11 @@ export const lesson21: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(b) Provide a comparison baseline without the treatment.",
-            commonErrors: ["Thinking the control group receives the treatment."],
+            finalAnswer:
+              "(b) Provide a comparison baseline without the treatment.",
+            commonErrors: [
+              "Thinking the control group receives the treatment.",
+            ],
           },
         },
         {
@@ -682,7 +693,9 @@ export const lesson21: Lesson = {
               },
             ],
             finalAnswer: "(b) Response bias.",
-            commonErrors: ["Calling it low reliability — it is a validity/bias problem in self-report."],
+            commonErrors: [
+              "Calling it low reliability — it is a validity/bias problem in self-report.",
+            ],
           },
         },
         {
@@ -697,7 +710,7 @@ export const lesson21: Lesson = {
               { id: "b", text: "How consistent results are when repeated" },
               {
                 id: "c",
-                text: "How well results generalise to real-life settings"
+                text: "How well results generalise to real-life settings",
               },
               { id: "d", text: "The size of the sample" },
             ],
@@ -720,7 +733,8 @@ export const lesson21: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(b) How well results generalise to real-life settings.",
+            finalAnswer:
+              "(b) How well results generalise to real-life settings.",
             commonErrors: ["Confusing ecological validity with reliability."],
           },
         },

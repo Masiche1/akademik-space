@@ -305,7 +305,8 @@ export const lesson13: Lesson = {
               {
                 kind: "definition",
                 name: "Demographic transition",
-                statement: "Stage 2: deaths fall while births remain high, causing rapid growth.",
+                statement:
+                  "Stage 2: deaths fall while births remain high, causing rapid growth.",
               },
             ],
             steps: [
@@ -317,7 +318,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "**(d)** Stage 2.",
-            commonErrors: ["Confusing stage 2 with stage 3, when birth rates begin to fall."],
+            commonErrors: [
+              "Confusing stage 2 with stage 3, when birth rates begin to fall.",
+            ],
           },
         },
         {
@@ -328,7 +331,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A large working-age population is employed productively" },
+              {
+                id: "a",
+                text: "A large working-age population is employed productively",
+              },
               { id: "b", text: "Death rates remain high" },
               { id: "c", text: "Birth rates rise rapidly" },
               { id: "d", text: "Most people live in rural areas" },
@@ -340,7 +346,8 @@ export const lesson13: Lesson = {
               {
                 kind: "definition",
                 name: "Demographic dividend",
-                statement: "Growth boost from a large employed working-age population.",
+                statement:
+                  "Growth boost from a large employed working-age population.",
               },
             ],
             steps: [
@@ -351,8 +358,11 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "**(a)** A large working-age population is employed productively.",
-            commonErrors: ["Thinking population growth automatically creates a dividend."],
+            finalAnswer:
+              "**(a)** A large working-age population is employed productively.",
+            commonErrors: [
+              "Thinking population growth automatically creates a dividend.",
+            ],
           },
         },
         {
@@ -375,7 +385,8 @@ export const lesson13: Lesson = {
               {
                 kind: "context",
                 name: "Urbanisation",
-                statement: "Rural-urban migration concentrates demand for urban services.",
+                statement:
+                  "Rural-urban migration concentrates demand for urban services.",
               },
             ],
             steps: [
@@ -387,7 +398,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "**(b)** Housing, water, transport and jobs.",
-            commonErrors: ["Ignoring that urbanisation can also concentrate economic activity."],
+            commonErrors: [
+              "Ignoring that urbanisation can also concentrate economic activity.",
+            ],
           },
         },
         {
@@ -410,7 +423,8 @@ export const lesson13: Lesson = {
               {
                 kind: "principle",
                 name: "Youth bulge",
-                statement: "A large young population helps only if skills and employment exist.",
+                statement:
+                  "A large young population helps only if skills and employment exist.",
               },
             ],
             steps: [
@@ -434,7 +448,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It lowers birth rates immediately" },
-              { id: "b", text: "Fewer workers support more dependants, reducing savings" },
+              {
+                id: "b",
+                text: "Fewer workers support more dependants, reducing savings",
+              },
               { id: "c", text: "It guarantees higher GDP per capita" },
               { id: "d", text: "It increases the working-age population" },
             ],
@@ -456,8 +473,11 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "**(b)** Fewer workers support more dependants, reducing savings.",
-            commonErrors: ["Confusing a high dependency ratio with a large workforce."],
+            finalAnswer:
+              "**(b)** Fewer workers support more dependants, reducing savings.",
+            commonErrors: [
+              "Confusing a high dependency ratio with a large workforce.",
+            ],
           },
         },
         {
@@ -480,7 +500,8 @@ export const lesson13: Lesson = {
               {
                 kind: "definition",
                 name: "Population pressure",
-                statement: "Growth exceeds the economy's ability to provide jobs and services.",
+                statement:
+                  "Growth exceeds the economy's ability to provide jobs and services.",
               },
             ],
             steps: [
@@ -491,8 +512,11 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "**(c)** Population growth outpaces jobs and services.",
-            commonErrors: ["Treating any population growth as automatic pressure."],
+            finalAnswer:
+              "**(c)** Population growth outpaces jobs and services.",
+            commonErrors: [
+              "Treating any population growth as automatic pressure.",
+            ],
           },
         },
         {
@@ -502,7 +526,14 @@ export const lesson13: Lesson = {
           stem: "A country has $180000$ dependants and $420000$ working-age people. Calculate the dependency ratio.",
           response: {
             type: "numeric",
-            parts: [{ label: "Dependency ratio", answer: 0.4286, tolerance: 0.001, unit: "ratio" }],
+            parts: [
+              {
+                label: "Dependency ratio",
+                answer: 0.4286,
+                tolerance: 0.001,
+                unit: "ratio",
+              },
+            ],
           },
           markscheme: {
             principles: [
@@ -520,14 +551,15 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Calculate: $180000 / 420000 = 0.4286$.",
+                reasoning: "Calculate: $180000 / 420000 = 0.4286$.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "0.4286",
-            commonErrors: ["Dividing working-age population by dependants instead."],
+            commonErrors: [
+              "Dividing working-age population by dependants instead.",
+            ],
           },
         },
         {
@@ -544,25 +576,26 @@ export const lesson13: Lesson = {
               {
                 kind: "formula",
                 name: "Population growth rate",
-                statement: "Growth rate = population increase ÷ initial population × 100.",
+                statement:
+                  "Growth rate = population increase ÷ initial population × 100.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "Find the increase first: $42 - 40 = 2$ million.",
+                reasoning: "Find the increase first: $42 - 40 = 2$ million.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Calculate the rate: $2 / 40 \\times 100 = 5$%.",
+                reasoning: "Calculate the rate: $2 / 40 \\times 100 = 5$%.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "5%",
-            commonErrors: ["Using the final population instead of the initial population as the denominator."],
+            commonErrors: [
+              "Using the final population instead of the initial population as the denominator.",
+            ],
           },
         },
         {
@@ -572,7 +605,9 @@ export const lesson13: Lesson = {
           stem: "In one year, a country records $38$ births and $12$ deaths per $1000$ people. Calculate the natural increase per $1000$ people.",
           response: {
             type: "numeric",
-            parts: [{ label: "Natural increase", answer: 26, unit: "per 1000" }],
+            parts: [
+              { label: "Natural increase", answer: 26, unit: "per 1000" },
+            ],
           },
           markscheme: {
             principles: [
@@ -590,14 +625,15 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Calculate: $38 - 12 = 26$ per $1000$ people.",
+                reasoning: "Calculate: $38 - 12 = 26$ per $1000$ people.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "26 per 1000",
-            commonErrors: ["Adding birth and death rates instead of subtracting."],
+            commonErrors: [
+              "Adding birth and death rates instead of subtracting.",
+            ],
           },
         },
         {
@@ -619,20 +655,20 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Convert $30$% to a decimal: $0.30$.",
+                reasoning: "Convert $30$% to a decimal: $0.30$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Calculate: $20 \\times 0.30 = 6$ million.",
+                reasoning: "Calculate: $20 \\times 0.30 = 6$ million.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "6 million",
-            commonErrors: ["Calculating $30$% of $100$ instead of the given population."],
+            commonErrors: [
+              "Calculating $30$% of $100$ instead of the given population.",
+            ],
           },
         },
         {
@@ -649,7 +685,8 @@ export const lesson13: Lesson = {
               {
                 kind: "definition",
                 name: "Dependants",
-                statement: "People under 15 or over 65 relative to working-age population.",
+                statement:
+                  "People under 15 or over 65 relative to working-age population.",
               },
             ],
             steps: [
@@ -673,7 +710,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "36 million",
-            commonErrors: ["Including only children under 15 and forgetting the over-65 group."],
+            commonErrors: [
+              "Including only children under 15 and forgetting the over-65 group.",
+            ],
           },
         },
         {
@@ -689,7 +728,8 @@ export const lesson13: Lesson = {
             },
             {
               label: "b",
-              prompt: "Evaluate the conditions under which it becomes a burden.",
+              prompt:
+                "Evaluate the conditions under which it becomes a burden.",
               marks: 3,
             },
           ],

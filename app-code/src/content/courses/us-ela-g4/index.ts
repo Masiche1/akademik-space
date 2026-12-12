@@ -14,7 +14,8 @@ export const usElaG4: Course = {
   shortTitle: "ELA G4",
   grade: "Grade 4",
   framework: "Common Core State Standards for English Language Arts",
-  description: "Read literature and informational texts with deeper understanding, write argument/narrative/informative pieces, and build conventions and vocabulary.",
+  description:
+    "Read literature and informational texts with deeper understanding, write argument/narrative/informative pieces, and build conventions and vocabulary.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "ela", grade: 4 },
 };

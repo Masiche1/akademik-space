@@ -342,7 +342,10 @@ export const lesson63: Lesson = {
               { id: "a", text: "Free next-day delivery" },
               { id: "b", text: "Product review features" },
               { id: "c", text: "A second website" },
-              { id: "d", text: "An extra verification step with the card issuer" },
+              {
+                id: "d",
+                text: "An extra verification step with the card issuer",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -393,7 +396,10 @@ export const lesson63: Lesson = {
             choices: [
               { id: "a", text: "A type of delivery service" },
               { id: "b", text: "An e-commerce platform" },
-              { id: "c", text: "A security standard for handling card payment data" },
+              {
+                id: "c",
+                text: "A security standard for handling card payment data",
+              },
               { id: "d", text: "A tax regulation" },
             ],
             correctChoiceId: "c",
@@ -724,7 +730,10 @@ export const lesson63: Lesson = {
               { id: "a", text: "Give your personal opinion only" },
               { id: "b", text: "Perform a calculation" },
               { id: "c", text: "Compare two items" },
-              { id: "d", text: "Give a full account of the features or characteristics" },
+              {
+                id: "d",
+                text: "Give a full account of the features or characteristics",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -749,7 +758,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Spending roughly equal time for each mark available" },
+              {
+                id: "a",
+                text: "Spending roughly equal time for each mark available",
+              },
               { id: "b", text: "Spending all time on part (a)" },
               { id: "c", text: "Ignoring the clock entirely" },
               { id: "d", text: "Answering only the highest-mark questions" },
@@ -778,9 +790,15 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Start writing immediately without planning" },
-              { id: "b", text: "Identify the stakeholders and technologies mentioned in the scenario" },
+              {
+                id: "b",
+                text: "Identify the stakeholders and technologies mentioned in the scenario",
+              },
               { id: "c", text: "Define every ICT term you know" },
-              { id: "d", text: "Write a general essay unrelated to the scenario" },
+              {
+                id: "d",
+                text: "Write a general essay unrelated to the scenario",
+              },
             ],
             correctChoiceId: "b",
           },

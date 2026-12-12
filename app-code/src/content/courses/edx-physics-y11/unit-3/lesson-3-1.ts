@@ -7,19 +7,48 @@ export const lesson31: Lesson = {
   goal: "I CAN describe atomic structure and isotopes, compare alpha, beta and gamma radiation, balance nuclear equations and use half-life.",
   standards: ["4PH1 7.1", "4PH1 7.4", "4PH1 7.7", "4PH1 7.9", "4PH1 7.11"],
   vocabulary: [
-    { term: "Isotopes", definition: "Atoms of the same element with the same number of protons but different numbers of neutrons, so the same atomic number but different mass numbers." },
-    { term: "Ionising radiation", definition: "Radiation that can remove electrons from atoms, producing ions. Alpha, beta and gamma radiation are all ionising." },
-    { term: "Background radiation", definition: "Low-level radiation that is always present, from rocks (such as radon gas), cosmic rays, food and medical sources." },
-    { term: "Activity", definition: "The number of nuclei of a radioactive source that decay each second, measured in becquerel ($\\text{Bq}$)." },
-    { term: "Half-life", definition: "The time taken for the activity of a source (or the number of undecayed nuclei) to fall to half of its starting value." },
-    { term: "Alpha particle", definition: "A helium nucleus, $^{4}_{2}\\alpha$, made of 2 protons and 2 neutrons." },
-    { term: "Beta particle", definition: "A fast-moving electron, $^{0}_{-1}\\beta$, emitted from the nucleus when a neutron changes into a proton." },
+    {
+      term: "Isotopes",
+      definition:
+        "Atoms of the same element with the same number of protons but different numbers of neutrons, so the same atomic number but different mass numbers.",
+    },
+    {
+      term: "Ionising radiation",
+      definition:
+        "Radiation that can remove electrons from atoms, producing ions. Alpha, beta and gamma radiation are all ionising.",
+    },
+    {
+      term: "Background radiation",
+      definition:
+        "Low-level radiation that is always present, from rocks (such as radon gas), cosmic rays, food and medical sources.",
+    },
+    {
+      term: "Activity",
+      definition:
+        "The number of nuclei of a radioactive source that decay each second, measured in becquerel ($\\text{Bq}$).",
+    },
+    {
+      term: "Half-life",
+      definition:
+        "The time taken for the activity of a source (or the number of undecayed nuclei) to fall to half of its starting value.",
+    },
+    {
+      term: "Alpha particle",
+      definition:
+        "A helium nucleus, $^{4}_{2}\\alpha$, made of 2 protons and 2 neutrons.",
+    },
+    {
+      term: "Beta particle",
+      definition:
+        "A fast-moving electron, $^{0}_{-1}\\beta$, emitted from the nucleus when a neutron changes into a proton.",
+    },
   ],
   concepts: [
     {
       id: "eph11-u3-atomic-structure-radiation",
       title: "Atomic structure, isotopes and alpha, beta, gamma",
-      skill: "Use atomic and mass numbers, define isotopes, and compare the nature, penetration and ionising power of alpha, beta and gamma radiation.",
+      skill:
+        "Use atomic and mass numbers, define isotopes, and compare the nature, penetration and ionising power of alpha, beta and gamma radiation.",
       lesson: {
         sections: [
           {
@@ -34,11 +63,17 @@ export const lesson31: Lesson = {
         keyFormulas: [
           { name: "Neutron number", statement: "$\\text{neutrons} = A - Z$" },
           { name: "Isotopes", statement: "same $Z$, different $A$" },
-          { name: "Corrected count rate", statement: "$\\text{corrected} = \\text{measured} - \\text{background}$" },
+          {
+            name: "Corrected count rate",
+            statement:
+              "$\\text{corrected} = \\text{measured} - \\text{background}$",
+          },
         ],
         workedExample: {
-          problem: "State the numbers of protons, neutrons and electrons in a neutral atom of $^{14}_{6}\\text{C}$.",
-          solution: "Protons = atomic number = **6**. Neutrons = $A - Z = 14 - 6 = $ **8**. A neutral atom has as many electrons as protons, so **6** electrons.",
+          problem:
+            "State the numbers of protons, neutrons and electrons in a neutral atom of $^{14}_{6}\\text{C}$.",
+          solution:
+            "Protons = atomic number = **6**. Neutrons = $A - Z = 14 - 6 = $ **8**. A neutral atom has as many electrons as protons, so **6** electrons.",
         },
       },
       questions: [
@@ -59,13 +94,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Ionising power", statement: "Alpha is the most ionising and the least penetrating; gamma is the least ionising and the most penetrating." },
+              {
+                kind: "property",
+                name: "Ionising power",
+                statement:
+                  "Alpha is the most ionising and the least penetrating; gamma is the least ionising and the most penetrating.",
+              },
             ],
             steps: [
-              { reasoning: "Alpha particles are large and doubly charged, so they ionise strongly and lose their energy in a few centimetres of air.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Alpha particles are large and doubly charged, so they ionise strongly and lose their energy in a few centimetres of air.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Alpha",
-            commonErrors: ["Choosing gamma because it has the most energy; it penetrates most but ionises least."],
+            commonErrors: [
+              "Choosing gamma because it has the most energy; it penetrates most but ionises least.",
+            ],
             examinerNote: "B1 for (a).",
           },
         },
@@ -84,18 +131,55 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Atomic and mass number", statement: "Atomic number $Z$ = number of protons. Mass number $A$ = protons + neutrons." },
-              { kind: "property", name: "Neutral atom", statement: "A neutral atom has equal numbers of protons and electrons." },
+              {
+                kind: "definition",
+                name: "Atomic and mass number",
+                statement:
+                  "Atomic number $Z$ = number of protons. Mass number $A$ = protons + neutrons.",
+              },
+              {
+                kind: "property",
+                name: "Neutral atom",
+                statement:
+                  "A neutral atom has equal numbers of protons and electrons.",
+              },
             ],
             steps: [
-              { reasoning: "The number of protons is the atomic number, the lower number.", working: "92", marks: 1, markCode: "B" },
-              { reasoning: "Neutrons are the mass number minus the atomic number.", working: "235 - 92", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate.", working: "143", marks: 1, markCode: "A" },
-              { reasoning: "The atom is neutral, so the electrons balance the protons.", working: "92", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "The number of protons is the atomic number, the lower number.",
+                working: "92",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Neutrons are the mass number minus the atomic number.",
+                working: "235 - 92",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "143",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "The atom is neutral, so the electrons balance the protons.",
+                working: "92",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "92 protons, 143 neutrons, 92 electrons",
-            commonErrors: ["Giving 235 neutrons (using the mass number).", "Giving 143 electrons by confusing neutrons and electrons."],
-            examinerNote: "Allow ecf for the electron mark only if equal to the protons stated.",
+            commonErrors: [
+              "Giving 235 neutrons (using the mass number).",
+              "Giving 143 electrons by confusing neutrons and electrons.",
+            ],
+            examinerNote:
+              "Allow ecf for the electron mark only if equal to the protons stated.",
           },
         },
         {
@@ -106,18 +190,52 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Penetration", statement: "Alpha is stopped by paper, beta by a few millimetres of aluminium, gamma is reduced by thick lead or concrete." },
-              { kind: "property", name: "Ionisation", statement: "Ionising power decreases from alpha to beta to gamma." },
+              {
+                kind: "property",
+                name: "Penetration",
+                statement:
+                  "Alpha is stopped by paper, beta by a few millimetres of aluminium, gamma is reduced by thick lead or concrete.",
+              },
+              {
+                kind: "property",
+                name: "Ionisation",
+                statement:
+                  "Ionising power decreases from alpha to beta to gamma.",
+              },
             ],
             steps: [
-              { reasoning: "Alpha is stopped by paper (or a few centimetres of air).", marks: 1, markCode: "B" },
-              { reasoning: "Beta is stopped by a few millimetres of aluminium (or thin metal).", marks: 1, markCode: "B" },
-              { reasoning: "Gamma is only reduced by thick lead or concrete.", marks: 1, markCode: "B" },
-              { reasoning: "Alpha is the most ionising, beta is intermediate and gamma is the least ionising.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Alpha is stopped by paper (or a few centimetres of air).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Beta is stopped by a few millimetres of aluminium (or thin metal).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Gamma is only reduced by thick lead or concrete.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Alpha is the most ionising, beta is intermediate and gamma is the least ionising.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Alpha: paper, most ionising. Beta: thin aluminium, medium. Gamma: thick lead or concrete, least ionising.",
-            commonErrors: ["Saying that gamma is 'stopped' by lead; it is only reduced in intensity.", "Reversing the order of ionising power."],
-            examinerNote: "Allow 'a few cm of air' for alpha. Reject 'thin lead' for gamma.",
+            finalAnswer:
+              "Alpha: paper, most ionising. Beta: thin aluminium, medium. Gamma: thick lead or concrete, least ionising.",
+            commonErrors: [
+              "Saying that gamma is 'stopped' by lead; it is only reduced in intensity.",
+              "Reversing the order of ionising power.",
+            ],
+            examinerNote:
+              "Allow 'a few cm of air' for alpha. Reject 'thin lead' for gamma.",
           },
         },
         {
@@ -126,33 +244,132 @@ export const lesson31: Lesson = {
           totalMarks: 9,
           stem: "A student places a radioactive source at a fixed distance from a Geiger-Muller (GM) tube. The background count rate is $20$ counts per minute. The student measures the count rate with different absorbers between the source and the tube.\n\n| Absorber | Count rate (counts per minute) |\n| --- | --- |\n| none | 860 |\n| sheet of paper | 858 |\n| $3\\text{ mm}$ of aluminium | 140 |\n| $5\\text{ cm}$ of lead | 24 |",
           parts: [
-            { label: "a", prompt: "Name the instrument that is used with the GM tube to display the count rate.", marks: 1 },
-            { label: "b", prompt: "Calculate the corrected count rate with no absorber.", marks: 2 },
-            { label: "c", prompt: "Use the results to state which types of radiation the source emits. Explain your answer.", marks: 3 },
-            { label: "d", prompt: "Calculate the percentage of the corrected count rate removed by the $3\\text{ mm}$ of aluminium. Give your answer to 2 significant figures.", marks: 2 },
-            { label: "e", prompt: "State one safety precaution when handling the source.", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Name the instrument that is used with the GM tube to display the count rate.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the corrected count rate with no absorber.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Use the results to state which types of radiation the source emits. Explain your answer.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Calculate the percentage of the corrected count rate removed by the $3\\text{ mm}$ of aluminium. Give your answer to 2 significant figures.",
+              marks: 2,
+            },
+            {
+              label: "e",
+              prompt: "State one safety precaution when handling the source.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Corrected count rate", statement: "$\\text{corrected} = \\text{measured} - \\text{background}$" },
-              { kind: "property", name: "Penetration", statement: "Alpha is stopped by paper, beta by thin aluminium, gamma is reduced only by thick lead." },
-              { kind: "formula", name: "Percentage", statement: "$\\text{percentage} = \\frac{\\text{change}}{\\text{original}} \\times 100$" },
+              {
+                kind: "formula",
+                name: "Corrected count rate",
+                statement:
+                  "$\\text{corrected} = \\text{measured} - \\text{background}$",
+              },
+              {
+                kind: "property",
+                name: "Penetration",
+                statement:
+                  "Alpha is stopped by paper, beta by thin aluminium, gamma is reduced only by thick lead.",
+              },
+              {
+                kind: "formula",
+                name: "Percentage",
+                statement:
+                  "$\\text{percentage} = \\frac{\\text{change}}{\\text{original}} \\times 100$",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "The tube is connected to a counter (a ratemeter or scaler).", working: "\\text{counter / ratemeter}", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Subtract the background count rate.", working: "860 - 20", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Evaluate.", working: "840\\text{ counts per minute}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Paper makes almost no difference (860 to 858), so there is no alpha emitted.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Aluminium cuts the count rate sharply (860 to 140), so the source emits beta.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "The count rate stays well above background with aluminium, and only thick lead brings it near background, so gamma is also emitted.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "With aluminium the corrected rate is $140 - 20 = 120$, so $840 - 120 = 720$ is removed. Express this as a percentage of 840.", working: "\\frac{720}{840} \\times 100", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Evaluate and round to 2 significant figures.", working: "85.7\\% \\approx 86\\%", marks: 1, markCode: "A" },
-              { part: "e", reasoning: "For example: handle the source with tongs, keep it pointing away from the body, or store it in a lead-lined box when not in use.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "The tube is connected to a counter (a ratemeter or scaler).",
+                working: "\\text{counter / ratemeter}",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Subtract the background count rate.",
+                working: "860 - 20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Evaluate.",
+                working: "840\\text{ counts per minute}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Paper makes almost no difference (860 to 858), so there is no alpha emitted.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Aluminium cuts the count rate sharply (860 to 140), so the source emits beta.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The count rate stays well above background with aluminium, and only thick lead brings it near background, so gamma is also emitted.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "With aluminium the corrected rate is $140 - 20 = 120$, so $840 - 120 = 720$ is removed. Express this as a percentage of 840.",
+                working: "\\frac{720}{840} \\times 100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Evaluate and round to 2 significant figures.",
+                working: "85.7\\% \\approx 86\\%",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "For example: handle the source with tongs, keep it pointing away from the body, or store it in a lead-lined box when not in use.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(a) counter or ratemeter (b) $840$ counts per minute (c) beta and gamma, no alpha (d) $86\\%$ (e) use tongs, or store in a lead-lined box",
-            commonErrors: ["Forgetting to subtract the background in (d) and getting $\\frac{720}{860}$.", "Concluding that the source emits alpha because the count rate falls with the lead."],
-            examinerNote: "In (c) all three marks need a reason linked to the data. In (d) allow ecf from (b).",
+            finalAnswer:
+              "(a) counter or ratemeter (b) $840$ counts per minute (c) beta and gamma, no alpha (d) $86\\%$ (e) use tongs, or store in a lead-lined box",
+            commonErrors: [
+              "Forgetting to subtract the background in (d) and getting $\\frac{720}{860}$.",
+              "Concluding that the source emits alpha because the count rate falls with the lead.",
+            ],
+            examinerNote:
+              "In (c) all three marks need a reason linked to the data. In (d) allow ecf from (b).",
           },
         },
       ],
@@ -160,7 +377,8 @@ export const lesson31: Lesson = {
     {
       id: "eph11-u3-nuclear-equations-half-life",
       title: "Nuclear equations and half-life",
-      skill: "Complete balanced nuclear equations for alpha and beta decay and calculate remaining activity using half-life.",
+      skill:
+        "Complete balanced nuclear equations for alpha and beta decay and calculate remaining activity using half-life.",
       lesson: {
         sections: [
           {
@@ -173,13 +391,27 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Alpha decay", statement: "$^{A}_{Z}\\text{X} \\rightarrow ^{A-4}_{Z-2}\\text{Y} + ^{4}_{2}\\alpha$" },
-          { name: "Beta decay", statement: "$^{A}_{Z}\\text{X} \\rightarrow ^{A}_{Z+1}\\text{Y} + ^{0}_{-1}\\beta$" },
-          { name: "Activity after $n$ half-lives", statement: "$A = \\frac{A_0}{2^n}$, where $n = \\frac{\\text{time}}{\\text{half-life}}$" },
+          {
+            name: "Alpha decay",
+            statement:
+              "$^{A}_{Z}\\text{X} \\rightarrow ^{A-4}_{Z-2}\\text{Y} + ^{4}_{2}\\alpha$",
+          },
+          {
+            name: "Beta decay",
+            statement:
+              "$^{A}_{Z}\\text{X} \\rightarrow ^{A}_{Z+1}\\text{Y} + ^{0}_{-1}\\beta$",
+          },
+          {
+            name: "Activity after $n$ half-lives",
+            statement:
+              "$A = \\frac{A_0}{2^n}$, where $n = \\frac{\\text{time}}{\\text{half-life}}$",
+          },
         ],
         workedExample: {
-          problem: "A source has an activity of $640\\text{ Bq}$ and a half-life of 3 days. Calculate its activity after 9 days.",
-          solution: "Number of half-lives $= \\frac{9}{3} = 3$. Activity: $640 \\rightarrow 320 \\rightarrow 160 \\rightarrow 80$. So the activity is **80 Bq**. Check: $\\frac{640}{2^3} = \\frac{640}{8} = 80$.",
+          problem:
+            "A source has an activity of $640\\text{ Bq}$ and a half-life of 3 days. Calculate its activity after 9 days.",
+          solution:
+            "Number of half-lives $= \\frac{9}{3} = 3$. Activity: $640 \\rightarrow 320 \\rightarrow 160 \\rightarrow 80$. So the activity is **80 Bq**. Check: $\\frac{640}{2^3} = \\frac{640}{8} = 80$.",
         },
       },
       questions: [
@@ -191,22 +423,47 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Mass number decreases by 4 and atomic number decreases by 2" },
-              { id: "b", text: "Mass number decreases by 2 and atomic number decreases by 4" },
-              { id: "c", text: "Mass number decreases by 4 and atomic number decreases by 4" },
-              { id: "d", text: "Mass number is unchanged and atomic number increases by 1" },
+              {
+                id: "a",
+                text: "Mass number decreases by 4 and atomic number decreases by 2",
+              },
+              {
+                id: "b",
+                text: "Mass number decreases by 2 and atomic number decreases by 4",
+              },
+              {
+                id: "c",
+                text: "Mass number decreases by 4 and atomic number decreases by 4",
+              },
+              {
+                id: "d",
+                text: "Mass number is unchanged and atomic number increases by 1",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Balancing nuclear equations", statement: "Alpha emission removes $^{4}_{2}\\alpha$, so $A$ falls by 4 and $Z$ falls by 2." },
+              {
+                kind: "law",
+                name: "Balancing nuclear equations",
+                statement:
+                  "Alpha emission removes $^{4}_{2}\\alpha$, so $A$ falls by 4 and $Z$ falls by 2.",
+              },
             ],
             steps: [
-              { reasoning: "An alpha particle has mass number 4 and atomic number 2, so the nucleus loses 4 from $A$ and 2 from $Z$.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "An alpha particle has mass number 4 and atomic number 2, so the nucleus loses 4 from $A$ and 2 from $Z$.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)**",
-            commonErrors: ["Choosing (c), which describes beta decay.", "Choosing (a) by losing 4 from both numbers."],
+            commonErrors: [
+              "Choosing (c), which describes beta decay.",
+              "Choosing (a) by losing 4 from both numbers.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -224,14 +481,34 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Balancing nuclear equations", statement: "Total mass number and total atomic number are the same on both sides." },
+              {
+                kind: "law",
+                name: "Balancing nuclear equations",
+                statement:
+                  "Total mass number and total atomic number are the same on both sides.",
+              },
             ],
             steps: [
-              { reasoning: "The beta particle has mass number 0, so $A + 0 = 14$.", working: "A = 14", marks: 1, markCode: "B" },
-              { reasoning: "Atomic numbers must balance: $Z + (-1) = 6$.", working: "Z = 6 + 1 = 7", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "The beta particle has mass number 0, so $A + 0 = 14$.",
+                working: "A = 14",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Atomic numbers must balance: $Z + (-1) = 6$.",
+                working: "Z = 6 + 1 = 7",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "$A = 14$, $Z = 7$. The equation is $^{14}_{6}\\text{C} \\rightarrow ^{14}_{7}\\text{N} + ^{0}_{-1}\\beta$.",
-            commonErrors: ["Giving $Z = 5$ by subtracting 1 instead of adding it.", "Giving $A = 13$ or $A = 10$ as if an alpha particle had been emitted."],
+            finalAnswer:
+              "$A = 14$, $Z = 7$. The equation is $^{14}_{6}\\text{C} \\rightarrow ^{14}_{7}\\text{N} + ^{0}_{-1}\\beta$.",
+            commonErrors: [
+              "Giving $Z = 5$ by subtracting 1 instead of adding it.",
+              "Giving $A = 13$ or $A = 10$ as if an alpha particle had been emitted.",
+            ],
             examinerNote: "B1 for each correct value.",
           },
         },
@@ -242,21 +519,51 @@ export const lesson31: Lesson = {
           stem: "A radioactive source has a half-life of 6 hours. Its activity is $480\\text{ Bq}$ at the start. Calculate its activity after 24 hours.",
           response: {
             type: "numeric",
-            parts: [{ label: "Activity after 24 hours", answer: 30, unit: "Bq" }],
+            parts: [
+              { label: "Activity after 24 hours", answer: 30, unit: "Bq" },
+            ],
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Half-life", statement: "The activity halves in each half-life." },
-              { kind: "formula", name: "Activity after n half-lives", statement: "$A = \\frac{A_0}{2^n}$" },
+              {
+                kind: "definition",
+                name: "Half-life",
+                statement: "The activity halves in each half-life.",
+              },
+              {
+                kind: "formula",
+                name: "Activity after n half-lives",
+                statement: "$A = \\frac{A_0}{2^n}$",
+              },
             ],
             steps: [
-              { reasoning: "Find the number of half-lives in 24 hours.", working: "n = \\frac{24}{6} = 4", marks: 1, markCode: "M" },
-              { reasoning: "Halve the activity four times.", working: "480 \\rightarrow 240 \\rightarrow 120 \\rightarrow 60 \\rightarrow 30", marks: 1, markCode: "M" },
-              { reasoning: "State the final activity with its unit.", working: "30\\text{ Bq}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Find the number of half-lives in 24 hours.",
+                working: "n = \\frac{24}{6} = 4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Halve the activity four times.",
+                working:
+                  "480 \\rightarrow 240 \\rightarrow 120 \\rightarrow 60 \\rightarrow 30",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the final activity with its unit.",
+                working: "30\\text{ Bq}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$30\\text{ Bq}$",
-            commonErrors: ["Dividing 480 by 4 instead of by $2^4 = 16$, giving $120\\text{ Bq}$.", "Halving only once or twice."],
-            examinerNote: "A1 cao 30. Allow ecf for the final mark from a wrong number of half-lives.",
+            commonErrors: [
+              "Dividing 480 by 4 instead of by $2^4 = 16$, giving $120\\text{ Bq}$.",
+              "Halving only once or twice.",
+            ],
+            examinerNote:
+              "A1 cao 30. Allow ecf for the final mark from a wrong number of half-lives.",
           },
         },
         {
@@ -265,36 +572,150 @@ export const lesson31: Lesson = {
           totalMarks: 11,
           stem: "A student measures the corrected count rate from a radioactive sample over time.\n\n| Time (minutes) | Count rate (counts per minute) |\n| --- | --- |\n| 0 | 800 |\n| 20 | 400 |\n| 40 | 200 |\n| 60 | 100 |",
           parts: [
-            { label: "a", prompt: "State what is meant by the half-life of a radioactive source.", marks: 2 },
-            { label: "b", prompt: "Determine the half-life of the sample.", marks: 2 },
-            { label: "c", prompt: "Calculate the count rate that you expect at 100 minutes.", marks: 3 },
-            { label: "d", prompt: "Radon-222 decays by alpha emission to an isotope of polonium: $^{222}_{86}\\text{Rn} \\rightarrow ^{A}_{Z}\\text{Po} + ^{4}_{2}\\alpha$. Give the values of $A$ and $Z$.", marks: 2 },
-            { label: "e", prompt: "A student heats the sample, hoping to make it decay faster. Explain why this does not change the half-life.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "State what is meant by the half-life of a radioactive source.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Determine the half-life of the sample.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Calculate the count rate that you expect at 100 minutes.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Radon-222 decays by alpha emission to an isotope of polonium: $^{222}_{86}\\text{Rn} \\rightarrow ^{A}_{Z}\\text{Po} + ^{4}_{2}\\alpha$. Give the values of $A$ and $Z$.",
+              marks: 2,
+            },
+            {
+              label: "e",
+              prompt:
+                "A student heats the sample, hoping to make it decay faster. Explain why this does not change the half-life.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Half-life", statement: "The time taken for the activity (or the number of undecayed nuclei) to halve." },
-              { kind: "formula", name: "Activity after n half-lives", statement: "$A = \\frac{A_0}{2^n}$" },
-              { kind: "law", name: "Balancing nuclear equations", statement: "Mass number and atomic number are conserved." },
-              { kind: "principle", name: "Random decay", statement: "Radioactive decay is random and spontaneous and is not affected by temperature or chemical state." },
+              {
+                kind: "definition",
+                name: "Half-life",
+                statement:
+                  "The time taken for the activity (or the number of undecayed nuclei) to halve.",
+              },
+              {
+                kind: "formula",
+                name: "Activity after n half-lives",
+                statement: "$A = \\frac{A_0}{2^n}$",
+              },
+              {
+                kind: "law",
+                name: "Balancing nuclear equations",
+                statement: "Mass number and atomic number are conserved.",
+              },
+              {
+                kind: "principle",
+                name: "Random decay",
+                statement:
+                  "Radioactive decay is random and spontaneous and is not affected by temperature or chemical state.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "It is the time taken.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "For the activity (count rate) of the source, or the number of undecayed nuclei, to fall to half its value.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Find the time for the count rate to fall from 800 to 400 (half).", working: "20 - 0", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the half-life with its unit. The same value comes from 400 to 200 and 200 to 100.", working: "20\\text{ minutes}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Number of half-lives in 100 minutes.", working: "n = \\frac{100}{20} = 5", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Divide the starting count rate by $2^5 = 32$.", working: "\\frac{800}{32}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluate.", working: "25\\text{ counts per minute}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Mass number: $222 = A + 4$.", working: "A = 218", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Atomic number: $86 = Z + 2$.", working: "Z = 84", marks: 1, markCode: "B" },
-              { part: "e", reasoning: "Radioactive decay is random and spontaneous.", marks: 1, markCode: "B" },
-              { part: "e", reasoning: "It depends only on the nucleus, so temperature (or any chemical or physical change) has no effect on the half-life.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "It is the time taken.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "For the activity (count rate) of the source, or the number of undecayed nuclei, to fall to half its value.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Find the time for the count rate to fall from 800 to 400 (half).",
+                working: "20 - 0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "State the half-life with its unit. The same value comes from 400 to 200 and 200 to 100.",
+                working: "20\\text{ minutes}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Number of half-lives in 100 minutes.",
+                working: "n = \\frac{100}{20} = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Divide the starting count rate by $2^5 = 32$.",
+                working: "\\frac{800}{32}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Evaluate.",
+                working: "25\\text{ counts per minute}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Mass number: $222 = A + 4$.",
+                working: "A = 218",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning: "Atomic number: $86 = Z + 2$.",
+                working: "Z = 84",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "e",
+                reasoning: "Radioactive decay is random and spontaneous.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "It depends only on the nucleus, so temperature (or any chemical or physical change) has no effect on the half-life.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(a) time for activity to halve (b) $20\\text{ minutes}$ (c) $25$ counts per minute (d) $A = 218$, $Z = 84$ (e) decay is random and spontaneous, depending only on the nucleus",
-            commonErrors: ["Giving 40 minutes by using 800 to 200.", "Calculating $800 - 5 \\times 400$ or dividing by 5 in (c).", "Giving $A = 226$ or $Z = 88$ by adding the alpha particle instead of subtracting it."],
-            examinerNote: "In (c) allow ecf from the half-life in (b). Reject 'half of the atoms' without 'undecayed' or 'activity'.",
+            finalAnswer:
+              "(a) time for activity to halve (b) $20\\text{ minutes}$ (c) $25$ counts per minute (d) $A = 218$, $Z = 84$ (e) decay is random and spontaneous, depending only on the nucleus",
+            commonErrors: [
+              "Giving 40 minutes by using 800 to 200.",
+              "Calculating $800 - 5 \\times 400$ or dividing by 5 in (c).",
+              "Giving $A = 226$ or $Z = 88$ by adding the alpha particle instead of subtracting it.",
+            ],
+            examinerNote:
+              "In (c) allow ecf from the half-life in (b). Reject 'half of the atoms' without 'undecayed' or 'activity'.",
           },
         },
       ],

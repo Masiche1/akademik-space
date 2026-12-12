@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "chem10-u1",
   code: "1",
   title: "Atomic Structure and the Periodic Table",
-  description: "Explore the structure of the atom, isotopes and average atomic mass, electron configurations and emission spectra, periodic trends explained from atomic structure, and nuclear chemistry including decay, fission, fusion and half-life.",
+  description:
+    "Explore the structure of the atom, isotopes and average atomic mass, electron configurations and emission spectra, periodic trends explained from atomic structure, and nuclear chemistry including decay, fission, fusion and half-life.",
   lessons: [lesson11, lesson12, lesson13],
 };

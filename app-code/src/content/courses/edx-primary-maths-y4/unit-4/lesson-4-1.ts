@@ -32,6 +32,21 @@ export const lesson41: Lesson = {
           {
             heading: "Expressions and equations",
             body: "An expression like '3x + 5' means 3 times a number plus 5. An equation sets it equal to something: 3x + 5 = 20. To solve, undo operations in reverse order: subtract 5 → 3x = 15; divide by 3 → x = 5. Check: 3(5) + 5 = 20.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "From words to equation",
+                  columns: ["Words", "Equation"],
+                  rows: [
+                    ["3 times a number, plus 5", "3x + 5"],
+                    ["equals 20", "3x + 5 = 20"],
+                    ["undo +5, then ÷3", "x = 5"],
+                  ],
+                },
+              ],
+              caption: "Solve by undoing operations in reverse order.",
+            },
           },
           {
             heading: "Writing equations from problems",
@@ -44,6 +59,20 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Solve: 2x + 8 = 24",
           solution: "2x = 16, x = 8.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving 2x + 8 = 24",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Subtract 8", "24 − 8", "2x = 16"],
+                  ["Divide by 2", "16 ÷ 2", "x = 8"],
+                  ["Check", "2(8) + 8", "24 ✓"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -149,6 +178,48 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong setup."],
           },
         },
+        {
+          id: "edpm4-u4-al-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the first steps of solving an equation. What is the value of 3x?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving 3x + 9 = 30",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Subtract 9", "30 − 9", "3x = 21"],
+                  ["Divide by 3", "21 ÷ 3", "x = 7"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "3x", answer: 21 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Equations",
+                statement: "30 − 9 = 21, so 3x = 21.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Subtract 9 from both sides: 30 − 9 = 21.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 3x = 21.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "21",
+            commonErrors: ["Answering 7 — that's x, not 3x."],
+          },
+        },
       ],
     },
     {
@@ -160,6 +231,22 @@ export const lesson41: Lesson = {
           {
             heading: "Sequence rules",
             body: "Sequences follow rules: add/subtract a constant (4, 8, 12, 16 — add 4), multiply (3, 6, 12, 24 — double), square numbers (1, 4, 9, 16), or Fibonacci-style (1, 1, 2, 3, 5 — add previous two). Describe the rule in words.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Sequence rules",
+                  columns: ["Sequence", "Rule"],
+                  rows: [
+                    ["4, 8, 12, 16", "add 4"],
+                    ["3, 6, 12, 24", "double"],
+                    ["1, 4, 9, 16", "square numbers"],
+                    ["1, 1, 2, 3, 5", "add previous two"],
+                  ],
+                },
+              ],
+              caption: "Test the rule on every step before using it.",
+            },
           },
           {
             heading: "Finding rules",
@@ -170,6 +257,22 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Find the rule and next term: 7, 14, 21, 28, ?",
           solution: "Rule = add 7. Next = 35.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rule: add 7",
+                columns: ["Term", "Value"],
+                rows: [
+                  ["1st", "7"],
+                  ["2nd", "14"],
+                  ["3rd", "21"],
+                  ["4th", "28"],
+                  ["Next", "?"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -281,6 +384,56 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong rule."],
           },
         },
+        {
+          id: "edpm4-u4-sq-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a sequence with one missing term. What is the missing number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sequence",
+                columns: ["Position", "Value"],
+                rows: [
+                  ["1st", "9"],
+                  ["2nd", "18"],
+                  ["3rd", "27"],
+                  ["4th", "?"],
+                  ["5th", "45"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing term", answer: 36 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Sequences",
+                statement:
+                  "Rule = add 9 (or multiply by growing amount): 27 + 9 = 36.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each term increases by 9: 18−9=9, 27−18=9.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "27 + 9 = 36 (check: 36 + 9 = 45).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "36",
+            commonErrors: ["Answering 54 — using the wrong step."],
+          },
+        },
       ],
     },
     {
@@ -292,6 +445,22 @@ export const lesson41: Lesson = {
           {
             heading: "Equivalent fractions",
             body: "Fractions that look different but are the same size: 1/2 = 2/4 = 3/6. Multiply or divide both numerator and denominator by the same number to find equivalents. Simplify by dividing by the highest common factor.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Equivalent to 1/2",
+                  columns: ["Fraction", "× top and bottom by"],
+                  rows: [
+                    ["1/2", "1"],
+                    ["2/4", "2"],
+                    ["3/6", "3"],
+                    ["4/8", "4"],
+                  ],
+                },
+              ],
+              caption: "The shaded amount never changes.",
+            },
           },
           {
             heading: "Ordering fractions",
@@ -304,6 +473,20 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Order from smallest: 1/4, 3/8, 1/2",
           solution: "1/4 = 2/8, 3/8, 1/2 = 4/8. Order: 1/4, 3/8, 1/2.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "All as eighths",
+                columns: ["Fraction", "As eighths"],
+                rows: [
+                  ["1/4", "2/8"],
+                  ["3/8", "3/8"],
+                  ["1/2", "4/8"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -413,6 +596,73 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong fraction."],
           },
         },
+        {
+          id: "edpm4-u4-fr-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar is split into 8 equal parts and 5 parts are shaded. What fraction is shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.6, 8.6], y: [-0.8, 2.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [8, 0],
+                  [8, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "none",
+              },
+              ...[1, 2, 3, 4, 5, 6, 7].map((i) => ({
+                t: "segment" as const,
+                from: [i, 0] as [number, number],
+                to: [i, 1.4] as [number, number],
+              })),
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [5, 0],
+                  [5, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "url(#g-blue)",
+              },
+            ],
+            caption: "Five of eight equal parts are shaded.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "3/8" },
+              { id: "b", text: "5/8" },
+              { id: "c", text: "5/3" },
+              { id: "d", text: "1/2" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fractions",
+                statement: "5 shaded out of 8 equal parts = 5/8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count shaded parts and total parts.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 5/8.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(b)** 5/8",
+            commonErrors: ["Choosing 3/8 — that's the unshaded part."],
+          },
+        },
       ],
     },
     {
@@ -424,6 +674,33 @@ export const lesson41: Lesson = {
           {
             heading: "Multi-step strategy",
             body: "Break problems into steps: read carefully, identify what's given and what's asked, plan the steps, calculate each step, check the final answer. For money problems convert to pence first; for time problems work in minutes.",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                {
+                  title: "Read",
+                  detail: "What is given and asked?",
+                  icon: "book-open",
+                },
+                {
+                  title: "Plan",
+                  detail: "Which steps and operations?",
+                  icon: "calculator",
+                },
+                {
+                  title: "Calculate",
+                  detail: "Work each step.",
+                  icon: "ruler",
+                },
+                {
+                  title: "Check",
+                  detail: "Is the answer reasonable?",
+                  icon: "check-circle",
+                },
+              ],
+              caption: "Solve multi-step problems one stage at a time.",
+            },
           },
           {
             heading: "Common problem types",
@@ -435,6 +712,19 @@ export const lesson41: Lesson = {
           problem:
             "A shop sells 4 boxes of 12 pencils each. 15 are sold. How many left?",
           solution: "4 × 12 = 48. 48 - 15 = 33 left.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pencils problem",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Total", "4 × 12", "48"],
+                  ["Sold", "48 − 15", "33 left"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -552,6 +842,57 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong time calc."],
           },
         },
+        {
+          id: "edpm4-u4-mp-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows the steps of a money problem. Using the table, what change is given from a £5 note?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Buying a book",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Book price", "£3.40", "340p"],
+                  ["Paid", "£5.00", "500p"],
+                  ["Change", "500 − 340", "?"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Money problems",
+                statement: "500 − 340 = 160p = £1.60.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Change = paid − price = 500 − 340.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: £1.60 (160p).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Unit included.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£1.60",
+            commonErrors: [
+              "Answering £3.40 — that's the price, not the change.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -563,6 +904,22 @@ export const lesson41: Lesson = {
           {
             heading: "Charts and graphs",
             body: "Data can be shown as tables, tally charts, pictograms, block graphs, and line graphs. Each shows data differently — tables organise, pictograms visualise, block graphs compare, line graphs show change over time.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Ways to show data",
+                  columns: ["Display", "Best for"],
+                  rows: [
+                    ["Table", "Organising raw data"],
+                    ["Tally chart", "Counting quickly"],
+                    ["Pictogram", "Visual counts with a key"],
+                    ["Block graph", "Comparing categories"],
+                    ["Line graph", "Change over time"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Analysing data",
@@ -573,6 +930,20 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "A block graph shows A=6, B=9, C=4. What is the total?",
           solution: "6 + 9 + 4 = 19.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Block graph values",
+                columns: ["Category", "Count"],
+                rows: [
+                  ["A", "6"],
+                  ["B", "9"],
+                  ["C", "4"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -698,6 +1069,56 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Question+method+display",
             commonErrors: ["Incomplete."],
+          },
+        },
+        {
+          id: "edpm4-u4-st-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows survey results. Which category has the fewest votes?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite after-school club",
+                columns: ["Club", "Votes"],
+                rows: [
+                  ["Art", "14"],
+                  ["Chess", "9"],
+                  ["Drama", "17"],
+                  ["Coding", "11"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Art" },
+              { id: "b", text: "Chess" },
+              { id: "c", text: "Drama" },
+              { id: "d", text: "Coding" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Data analysis",
+                statement: "Lowest count is Chess with 9 votes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compare: 9 is the smallest number.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: Chess.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(b)** Chess",
+            commonErrors: ["Picking Drama because 17 is the largest."],
           },
         },
       ],

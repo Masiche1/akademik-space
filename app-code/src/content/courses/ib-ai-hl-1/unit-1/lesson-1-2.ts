@@ -43,10 +43,48 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "Multiplying matrices",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$A$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$a$", "$b$"],
+                    ["row 2", "$c$", "$d$"],
+                  ],
+                },
+                {
+                  title: "$B$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$e$", "$f$"],
+                    ["row 2", "$g$", "$h$"],
+                  ],
+                },
+              ],
+              caption:
+                "Each entry of $AB$ is a row of $A$ multiplied by a column of $B$: $c_{ij}=\\sum_k a_{ik}b_{kj}$.",
+            },
             body: "A product $AB$ exists when the number of columns of $A$ equals the number of rows of $B$. Each entry is a row of $A$ times a column of $B$. In general $AB\\ne BA$. In applications, a quantity matrix multiplied by a column of prices gives total costs.",
           },
           {
             heading: "Determinant and inverse",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$A=\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$a$", "$b$"],
+                    ["row 2", "$c$", "$d$"],
+                  ],
+                },
+              ],
+              caption:
+                "$\\det A=ad-bc$; $A^{-1}=\\frac{1}{\\det A}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$.",
+            },
             body: "For a $2\\times2$ matrix $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ the determinant is $ad-bc$ and the inverse is $\\frac{1}{ad-bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$. If the determinant is zero the matrix is singular. For larger matrices use the GDC. Also $\\det(AB)=\\det A\\times\\det B$.",
           },
         ],
@@ -67,6 +105,20 @@ export const lesson12: Lesson = {
             "Find the inverse of $A=\\begin{pmatrix} 4 & 3 \\\\ 2 & 2 \\end{pmatrix}$.",
           solution:
             "$\\det A=8-6=2$. Swap the diagonal entries and negate the others: $A^{-1}=\\frac12\\begin{pmatrix} 2 & -3 \\\\ -2 & 4 \\end{pmatrix}=\\begin{pmatrix} 1 & -1.5 \\\\ -1 & 2 \\end{pmatrix}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$A$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$4$", "$3$"],
+                  ["row 2", "$2$", "$2$"],
+                ],
+              },
+            ],
+            caption: "$\\det A=4\\times2-3\\times2=2$.",
+          },
         },
       },
       questions: [
@@ -804,6 +856,126 @@ export const lesson12: Lesson = {
             ],
           },
         },
+        {
+          id: "aihl-u1-matrix-operations-q13",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 3,
+          stem: "The table shows matrices $A$ and $B$. Find the first row of the product $AB$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$A$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$1$", "$2$"],
+                  ["row 2", "$3$", "$4$"],
+                ],
+              },
+              {
+                title: "$B$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$2$", "$0$"],
+                  ["row 2", "$1$", "$3$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Entry $(AB)_{11}$", answer: 4 },
+              { label: "Entry $(AB)_{12}$", answer: 6 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Matrix product",
+                statement:
+                  "Each entry of $AB$ is a row of $A$ times a column of $B$: $c_{ij}=\\sum_k a_{ik}b_{kj}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Entry $(1,1)$: row 1 of $A$ times column 1 of $B$.",
+                working: "1\\times2+2\\times1=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Entry $(1,2)$: row 1 of $A$ times column 2 of $B$.",
+                working: "1\\times0+2\\times3=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the first row of $AB$.",
+                working: "\\begin{pmatrix} 4 & 6 \\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "First row of $AB$ is $\\begin{pmatrix} 4 & 6 \\end{pmatrix}$.",
+            commonErrors: [
+              "Multiplying entries position-by-position instead of row by column.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-matrix-operations-q14",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The table shows the matrix $A$. Find $\\det A$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$A$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$2$", "$1$"],
+                  ["row 2", "$1$", "$3$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$\\det A$", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Determinant",
+                statement:
+                  "$\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}=ad-bc$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Apply the determinant formula to the entries.",
+                working: "\\det A=2\\times3-1\\times1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "\\det A=6-1=5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\det A=5$",
+            commonErrors: ["Adding $ad+bc$ instead of subtracting."],
+          },
+        },
       ],
     },
     {
@@ -815,10 +987,55 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "Matrix form",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$A$",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$a$", "$b$"],
+                    ["row 2", "$c$", "$d$"],
+                  ],
+                },
+                {
+                  title: "$X$",
+                  columns: ["", "value"],
+                  rows: [
+                    ["row 1", "$x$"],
+                    ["row 2", "$y$"],
+                  ],
+                },
+                {
+                  title: "$B$",
+                  columns: ["", "value"],
+                  rows: [
+                    ["row 1", "$e$"],
+                    ["row 2", "$f$"],
+                  ],
+                },
+              ],
+              caption: "The system $AX=B$ solved by $X=A^{-1}B$.",
+            },
             body: "The system $ax+by=e$, $cx+dy=f$ is written $AX=B$ with $A=\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, $X=\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and $B=\\begin{pmatrix} e \\\\ f \\end{pmatrix}$. If $\\det A\\ne0$ then $X=A^{-1}B$. The order matters: multiply by $A^{-1}$ on the left. For three or more unknowns use the GDC.",
           },
           {
             heading: "When $\\det A=0$",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Singular example",
+                  columns: ["", "col 1", "col 2"],
+                  rows: [
+                    ["row 1", "$1$", "$2$"],
+                    ["row 2", "$2$", "$4$"],
+                  ],
+                },
+              ],
+              caption:
+                "$\\det A=1\\times4-2\\times2=0$, so $A$ has no inverse and the system may have no solution or infinitely many.",
+            },
             body: "If $\\det A=0$ there is no inverse. The system has either no solution (parallel lines or planes) or infinitely many (the same line). Which one occurs depends on the right-hand side $B$.",
           },
         ],
@@ -832,6 +1049,28 @@ export const lesson12: Lesson = {
           problem: "Solve $3x+y=10$, $x+2y=5$.",
           solution:
             "$A=\\begin{pmatrix} 3 & 1 \\\\ 1 & 2 \\end{pmatrix}$, $\\det A=5$, so $A^{-1}=\\frac15\\begin{pmatrix} 2 & -1 \\\\ -1 & 3 \\end{pmatrix}$. Then $X=\\frac15\\begin{pmatrix} 20-5 \\\\ -10+15 \\end{pmatrix}=\\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$A$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$3$", "$1$"],
+                  ["row 2", "$1$", "$2$"],
+                ],
+              },
+              {
+                title: "$B$",
+                columns: ["", "value"],
+                rows: [
+                  ["row 1", "$10$"],
+                  ["row 2", "$5$"],
+                ],
+              },
+            ],
+            caption: "$AX=B$ for $3x+y=10$, $x+2y=5$.",
+          },
         },
       },
       questions: [
@@ -1651,6 +1890,136 @@ export const lesson12: Lesson = {
             commonErrors: [
               "Assuming $\\det A=0$ always means no solution.",
               "Forgetting that the second equation is $2\\times$ the first when finding $c$.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-matrix-systems-q13",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 3,
+          stem: "The table shows a system of equations written as $AX=B$. Solve for $x$ and $y$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$A$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$2$", "$1$"],
+                  ["row 2", "$1$", "$-1$"],
+                ],
+              },
+              {
+                title: "$B$",
+                columns: ["", "value"],
+                rows: [
+                  ["row 1", "$5$"],
+                  ["row 2", "$1$"],
+                ],
+              },
+            ],
+            caption: "The system $2x+y=5$, $x-y=1$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$", answer: 2 },
+              { label: "$y$", answer: 1 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Matrix solution",
+                statement: "$X=A^{-1}B$ when $\\det A\\ne0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Compute the determinant of $A$; it is non-zero so the system has a unique solution.",
+                working: "\\det A=2(-1)-1(1)=-3\\ne0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Solve the two equations (e.g. by elimination or $X=A^{-1}B$).",
+                working: "2x+y=5,\\ x-y=1 \\Rightarrow 3x=6,\\ x=2,\\ y=1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Verify: $2(2)+1=5$ and $2-1=1$.",
+                working: "x=2,\\ y=1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x=2$, $y=1$",
+            commonErrors: [
+              "Multiplying $B$ by $A^{-1}$ on the right instead of the left.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-matrix-systems-q14",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The table shows a coefficient matrix $A$. Find $\\det A$ and state what it implies about the system.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$A$",
+                columns: ["", "col 1", "col 2"],
+                rows: [
+                  ["row 1", "$1$", "$2$"],
+                  ["row 2", "$2$", "$4$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$0$ — $A$ is singular, no inverse" },
+              { id: "b", text: "$0$ — $A$ is singular, two solutions" },
+              { id: "c", text: "$8$ — $A$ is non-singular" },
+              { id: "d", text: "$-4$ — $A$ is non-singular" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Singular systems",
+                statement:
+                  "If $\\det A=0$, $A$ has no inverse and the system has no solution or infinitely many solutions.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Apply the determinant formula.",
+                working: "\\det A=1\\times4-2\\times2=0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\det A=0$ means $A$ is singular and has no inverse (choice a).",
+                working: "\\det A=0",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $\\det A=0$ — $A$ is singular",
+            commonErrors: [
+              "Claiming a singular matrix always gives no solution — it can also give infinitely many.",
             ],
           },
         },

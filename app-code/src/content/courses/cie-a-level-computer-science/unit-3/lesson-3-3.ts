@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsClassFigure,
+  aLevelCsInheritanceFigure,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson143: Lesson = {
   id: "ciealc-u3-lesson-3-3",
@@ -36,10 +41,29 @@ export const lesson143: Lesson = {
         sections: [
           {
             heading: "Core concepts",
+            figure: aLevelCsClassFigure({
+              name: "Vehicle",
+              attributes: ["- make", "- model", "- topSpeed"],
+              methods: ["+ accelerate()", "+ brake()", "+ honk()"],
+              caption:
+                "UML-style class box: attributes (data) and methods (operations) define the blueprint.",
+            }),
             body: "Class=blueprint; Object=instance. Attributes=data; Methods=functions. Encapsulation=hiding internal state. Inheritance=child class gets parent's properties. Polymorphism=same method name, different behaviour.",
           },
           {
             heading: "Why OOP?",
+            figure: acctTable(
+              ["Principle", "Meaning", "Benefit"],
+              [
+                ["Modularity", "Code grouped into classes", "Reuse and manage complexity"],
+                ["Maintainability", "Change a class once", "All objects update automatically"],
+                ["Abstraction", "Hide internal details", "Users need only the interface"],
+              ],
+              {
+                caption:
+                  "OOP principles make large systems easier to build, reuse and maintain.",
+              },
+            ),
             body: "Modularity: reuse code via classes. Maintainability: change one class, affects all objects. Abstraction: hide complexity. Suitable for large, complex systems.",
           },
         ],
@@ -55,6 +79,11 @@ export const lesson143: Lesson = {
           problem: "Design a Vehicle class hierarchy.",
           solution:
             "class Vehicle {speed, colour} → class Car extends Vehicle {doors} → class ElectricCar extends Car {battery}. Each inherits parent properties.",
+          figure: aLevelCsInheritanceFigure({
+            nodes: ["Vehicle", "Car", "Bike", "", "ElectricCar"],
+            caption:
+              "Vehicle hierarchy: Car and Bike inherit from Vehicle; ElectricCar inherits from Car.",
+          }),
         },
       },
       questions: [
@@ -636,6 +665,57 @@ export const lesson143: Lesson = {
               },
             ],
             finalAnswer: "**(d)** Creating an object from a class",
+          },
+        },
+        {
+          id: "ciealc-u3-oop-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The class diagram shows BankAccount. Referring to it, state (a) two attributes, (b) two methods, and (c) which OOP principle is demonstrated by making 'balance' private with only deposit() and withdraw() able to change it.",
+          figure: aLevelCsClassFigure({
+            name: "BankAccount",
+            attributes: ["- accountNumber", "- balance (private)"],
+            methods: ["+ deposit(amount)", "+ withdraw(amount)", "+ getBalance()"],
+            caption:
+              "BankAccount class: private data, public methods control access.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Class components",
+                statement: "Attributes = data, methods = operations.",
+              },
+              {
+                kind: "definition",
+                name: "Encapsulation",
+                statement: "Internal state hidden; access via methods.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Attributes: accountNumber and balance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Methods: deposit, withdraw, getBalance (any two).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Encapsulation — balance is hidden and can only change through controlled methods.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) accountNumber, balance  (b) deposit, withdraw  (c) encapsulation",
           },
         },
       ],

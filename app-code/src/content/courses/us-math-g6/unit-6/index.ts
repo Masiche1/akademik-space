@@ -11,6 +11,15 @@ export const unit6: Unit = {
   id: "m6-u6",
   code: "6",
   title: "Fractions and Decimals",
-  description: "Divide fractions, compute with decimals, and fluency with multi-digit operations.",
-  lessons: [lesson61, lesson62, lesson63, lesson64, lesson65, lesson66, lesson67],
+  description:
+    "Divide fractions, compute with decimals, and fluency with multi-digit operations.",
+  lessons: [
+    lesson61,
+    lesson62,
+    lesson63,
+    lesson64,
+    lesson65,
+    lesson66,
+    lesson67,
+  ],
 };

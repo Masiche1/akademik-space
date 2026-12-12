@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, flowerFigure, plantFigure } from "../figures.ts";
 
 export const lesson122: Lesson = {
   id: "edps1-u3-lesson-3-2",
@@ -34,10 +35,12 @@ export const lesson122: Lesson = {
           {
             heading: "Plant parts",
             body: "**Roots**: underground, absorb water and anchor plant. **Stem**: supports plant, carries water. **Leaves**: green, make food from sunlight. **Flowers**: produce seeds for new plants.",
+            figure: flowerFigure({ caption: "Plant parts" }),
           },
           {
             heading: "What plants need",
             body: "Plants need: **sunlight** (to make food), **water** (from roots), **air** (carbon dioxide), **soil/nutrients**. Without these, plants die or don't grow.",
+            figure: plantFigure({ caption: "What plants need" }),
           },
         ],
         keyFormulas: [
@@ -48,6 +51,7 @@ export const lesson122: Lesson = {
         workedExample: {
           problem: "Why do plants need sunlight?",
           solution: "Leaves use sunlight to make food (photosynthesis).",
+          figure: plantFigure({ caption: "Why do plants need sunlight?" }),
         },
       },
       questions: [
@@ -192,10 +196,12 @@ export const lesson122: Lesson = {
           {
             heading: "From seed to plant",
             body: "A seed is planted in soil → it absorbs water → a root grows down → a shoot grows up → leaves appear → plant grows bigger → flowers and seeds form → cycle repeats.",
+            figure: flowerFigure({ caption: "From seed to plant" }),
           },
           {
             heading: "What affects growth",
             body: "Plants grow best with: enough sunlight, regular watering, good soil, and space. Without these, growth is slow or stops. We can observe growth by measuring plants over time.",
+            figure: plantFigure({ caption: "What affects growth" }),
           },
         ],
         keyFormulas: [
@@ -206,6 +212,7 @@ export const lesson122: Lesson = {
         workedExample: {
           problem: "What happens first when a seed is planted?",
           solution: "It absorbs water and a root starts to grow.",
+          figure: plantFigure({ caption: "What happens first when a seed is planted?" }),
         },
       },
       questions: [
@@ -338,6 +345,42 @@ export const lesson122: Lesson = {
             finalAnswer:
               "No sunlight means leaves can't make food, so the plant weakens and dies",
             commonErrors: ["Incomplete explanation."],
+          },
+        },
+        {
+          id: "edps1-u3-gr-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Plants and What They Need — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

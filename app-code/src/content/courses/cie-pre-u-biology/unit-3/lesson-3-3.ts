@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  chloroplastFigure,
+  compareTables,
+  enzymeFigure,
+  enzymeTemperatureFigure,
+  proteinStructureFigure,
+  respirationFigure,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "cipub-u3-lesson-3-3",
@@ -69,14 +78,19 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Enzyme structure and action",
+            figure: enzymeFigure(),
             body: "**Enzymes** are protein catalysts — speed up reactions without being consumed. **Active site**: specific shape complementary to substrate. **Lock and key**: rigid fit model. **Induced fit**: enzyme adjusts shape to substrate — more accurate model. **Catalysis**: enzyme lowers activation energy — reaction proceeds faster.",
           },
           {
             heading: "Factors affecting enzyme activity",
+            figure: enzymeTemperatureFigure(),
             body: "**Temperature**: increases activity up to optimum, then denatures. **pH**: optimum pH for each enzyme — extremes denature. **Substrate concentration**: increases rate until saturation (Vmax). **Enzyme concentration**: more enzyme = faster rate. **Inhibitors**: competitive (compete for active site) and non-competitive (bind elsewhere).",
           },
           {
             heading: "Denaturation and significance",
+            figure: proteinStructureFigure(
+              "Denaturation — loss of tertiary structure destroys the active site",
+            ),
             body: "**Denaturation**: loss of 3D shape — active site destroyed — enzyme permanently inactive. Caused by extreme temperature/pH. **Significance**: enzymes enable metabolism at body temperature — digestion, respiration, synthesis. Enzyme specificity ensures precise control of reactions.",
           },
         ],
@@ -101,6 +115,7 @@ export const lesson33: Lesson = {
         workedExample: {
           problem:
             "Why does enzyme activity increase then decrease with temperature?",
+          figure: enzymeTemperatureFigure(),
           solution:
             "Increases: more kinetic energy, more collisions. Decreases: denaturation at high temp destroys active site.",
         },
@@ -793,6 +808,7 @@ export const lesson33: Lesson = {
         },
         {
           id: "cipub-u3-enz-q23",
+          figure: enzymeTemperatureFigure(),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A reaction has low rate at low temperature. Explain why heating initially increases rate.",
@@ -1049,6 +1065,54 @@ export const lesson33: Lesson = {
             finalAnswer: "Enzyme-linked reaction sequence.",
           },
         },
+        {
+          id: "cipub-u3-enz-q31",
+          figure: enzymeTemperatureFigure(
+            "Enzyme activity vs temperature — optimum then denaturation",
+          ),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows how enzyme activity changes with temperature. (a) Describe the shape of the curve and explain why activity falls at high temperatures. (b) Explain why enzymes have an optimum temperature rather than working equally well at all temperatures. (c) State two ways in which an enzyme's active site is specific to its substrate.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Enzyme kinetics",
+                statement:
+                  "Rate rises with temperature (more kinetic energy) until the enzyme denatures.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Activity increases to an optimum then falls steeply; beyond the optimum, high temperature breaks bonds maintaining the tertiary structure, denaturing the enzyme and destroying the active site.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Below optimum, low kinetic energy means fewer enzyme–substrate collisions; above optimum, denaturation destroys the active site — so there is a temperature of maximum efficiency.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Complementary shape to the substrate and complementary charge/chemical groups allow specific binding (lock and key / induced fit).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) optimum then denaturation; (b) collision rate vs denaturation trade-off; (c) shape + chemical complementarity.",
+            commonErrors: [
+              "Saying the enzyme is 'used up' at high temperature — it is denatured, not consumed.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1060,14 +1124,37 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Aerobic respiration",
+            figure: respirationFigure(),
             body: "**Aerobic respiration**: glucose + oxygen → carbon dioxide + water + ATP. **Stages**: glycolysis (cytoplasm) → link reaction → Krebs cycle (mitochondria) → oxidative phosphorylation (electron transport chain). Produces ~36-38 ATP per glucose. Requires oxygen — efficient energy release.",
           },
           {
             heading: "Anaerobic respiration",
+            figure: compareTables(
+              {
+                title: "Lactic acid fermentation (animals)",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Equation", "Glucose → lactic acid"],
+                  ["ATP yield", "2 ATP per glucose"],
+                  ["Oxygen needed", "No"],
+                ],
+              },
+              {
+                title: "Alcoholic fermentation (yeast/plants)",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Equation", "Glucose → ethanol + CO₂"],
+                  ["ATP yield", "2 ATP per glucose"],
+                  ["Oxygen needed", "No"],
+                ],
+              },
+              { caption: "Types of anaerobic respiration" },
+            ),
             body: "**Anaerobic respiration**: without oxygen. **Lactic acid fermentation** (animals): glucose → lactic acid + 2 ATP. **Alcoholic fermentation** (yeast/plants): glucose → ethanol + CO2 + 2 ATP. Much less efficient than aerobic but allows survival without oxygen.",
           },
           {
             heading: "Photosynthesis",
+            figure: chloroplastFigure(),
             body: "**Photosynthesis**: 6CO2 + 6H2O + light → C6H12O6 + 6O2. **Light-dependent reactions** (thylakoid): water splitting produces O2, ATP, NADPH. **Calvin cycle** (stroma): CO2 fixed into glucose using ATP and NADPH. Occurs in chloroplasts — captures solar energy.",
           },
         ],
@@ -1091,6 +1178,27 @@ export const lesson33: Lesson = {
         ],
         workedExample: {
           problem: "Why is aerobic respiration more efficient than anaerobic?",
+          figure: compareTables(
+            {
+              title: "Aerobic respiration",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Products", "CO₂ + H₂O"],
+                ["ATP yield", "~36–38 ATP"],
+                ["Oxygen", "Required"],
+              ],
+            },
+            {
+              title: "Anaerobic respiration",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Products", "Lactate or ethanol + CO₂"],
+                ["ATP yield", "2 ATP"],
+                ["Oxygen", "Not required"],
+              ],
+            },
+            { caption: "Aerobic vs anaerobic respiration" },
+          ),
           solution:
             "Complete oxidation of glucose releases much more energy — ~36-38 ATP vs ~2 ATP.",
         },
@@ -1375,6 +1483,14 @@ export const lesson33: Lesson = {
         },
         {
           id: "cipub-u3-met-q10",
+          figure: acctTable(
+            ["Process", "ATP yield per glucose"],
+            [
+              ["Aerobic respiration", "~36–38 ATP"],
+              ["Anaerobic respiration", "2 ATP"],
+            ],
+            { caption: "ATP yields of respiration types" },
+          ),
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Aerobic respiration produces approximately:",
@@ -1404,6 +1520,14 @@ export const lesson33: Lesson = {
         },
         {
           id: "cipub-u3-met-q11",
+          figure: acctTable(
+            ["Process", "ATP yield per glucose"],
+            [
+              ["Aerobic respiration", "~36–38 ATP"],
+              ["Anaerobic respiration", "2 ATP"],
+            ],
+            { caption: "ATP yields of respiration types" },
+          ),
           difficulty: "core",
           totalMarks: 1,
           stem: "Anaerobic respiration produces approximately:",
@@ -1767,6 +1891,27 @@ export const lesson33: Lesson = {
         },
         {
           id: "cipub-u3-met-q23",
+          figure: compareTables(
+            {
+              title: "Aerobic respiration",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Products", "CO₂ + H₂O"],
+                ["ATP yield", "~36–38 ATP"],
+                ["Lactate", "None"],
+              ],
+            },
+            {
+              title: "Anaerobic (lactic acid) respiration",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Products", "Lactic acid"],
+                ["ATP yield", "2 ATP"],
+                ["Occurrence", "Muscle during sprinting"],
+              ],
+            },
+            { caption: "Why sprinting causes muscle fatigue" },
+          ),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A sprinter experiences muscle fatigue. Explain the role of anaerobic respiration.",
@@ -2027,6 +2172,66 @@ export const lesson33: Lesson = {
               },
             ],
             finalAnswer: "→ Acetyl-CoA → Krebs cycle.",
+          },
+        },
+        {
+          id: "cipub-u3-met-q31",
+          figure: acctTable(
+            ["Process", "Location", "ATP yield per glucose"],
+            [
+              ["Glycolysis", "Cytoplasm", "2 ATP (net)"],
+              [
+                "Link reaction + Krebs + oxidative phosphorylation",
+                "Mitochondria",
+                "~34 ATP",
+              ],
+              ["Anaerobic respiration (lactate)", "Cytoplasm", "2 ATP"],
+            ],
+            { caption: "Where and how much ATP each stage produces" },
+          ),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table summarises ATP production in aerobic and anaerobic respiration. (a) Calculate the total ATP yield of complete aerobic oxidation of one glucose molecule and the percentage contributed by oxidative phosphorylation. (b) Explain why anaerobic respiration yields so much less ATP even though glycolysis still occurs.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "ATP yield",
+                statement:
+                  "Aerobic ~36 ATP per glucose; only glycolysis (2 ATP) is shared with anaerobic respiration.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Total = 2 + 34 = 36 ATP; oxidative phosphorylation contributes $\\frac{34}{36} \\times 100 = 94.4\\%$.",
+                working:
+                  "2 + 34 = 36\\ \\text{ATP};\\ \\frac{34}{36} \\times 100 \\approx 94\\%",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Without oxygen the electron transport chain cannot run — NADH/FADH₂ cannot be reoxidised and oxidative phosphorylation stops.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Only the 2 ATP from glycolysis is produced; the remaining energy stays trapped in lactate/ethanol — hence the low yield.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) ~36 ATP, ~94% from oxidative phosphorylation; (b) no O₂ → no ETC → only 2 ATP.",
+            commonErrors: [
+              "Saying anaerobic respiration makes no ATP — glycolysis still yields 2 ATP.",
+            ],
           },
         },
       ],

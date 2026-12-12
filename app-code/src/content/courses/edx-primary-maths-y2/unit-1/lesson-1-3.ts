@@ -44,6 +44,48 @@ export const lesson13: Lesson = {
           {
             heading: "Crossing ten (borrowing)",
             body: "When the ones digit of the first number is smaller, borrow a ten. 52 − 8: you can't do 2 − 8, so break a ten — 52 becomes 40 + 12. Then 12 − 8 = 4 and 40 − 0 = 40, answer 44. Or use bonds: 52 − 2 = 50, 50 − 6 = 44.",
+            figure: {
+              kind: "geometry",
+              view: { x: [40, 56], y: [-2, 3] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [40, 0],
+                    [55, 0],
+                  ],
+                },
+                { t: "point", at: [52, 0] },
+                { t: "point", at: [50, 0] },
+                { t: "point", at: [44, 0] },
+                {
+                  t: "label",
+                  at: [52, 0],
+                  text: "52",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [50, 0],
+                  text: "50",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [44, 0],
+                  text: "44",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                { t: "segment", from: [52, 0.5], to: [50, 0.5], arrow: true },
+                { t: "label", at: [51, 0.9], text: "−2", anchor: "middle" },
+                { t: "segment", from: [50, 0.5], to: [44, 0.5], arrow: true },
+                { t: "label", at: [47, 0.9], text: "−6", anchor: "middle" },
+              ],
+              caption: "52 − 8: hop back 2 to 50, then back 6 more.",
+            },
           },
           {
             heading: "Using inverse to check",
@@ -64,6 +106,23 @@ export const lesson13: Lesson = {
           problem: "Work out 73 − 28.",
           solution:
             "Borrow: 73 = 60 + 13. 13 − 8 = 5, 60 − 20 = 40. Answer: 45. Check: 45 + 28 = 73.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["", "Tens", "Ones"],
+                rows: [
+                  ["73", "70", "3"],
+                  ["Borrow", "−10", "+10"],
+                  ["73 after borrow", "60", "13"],
+                  ["28", "20", "8"],
+                  ["Answer", "40", "5"],
+                ],
+                strongRows: [4],
+              },
+            ],
+            caption: "Break a ten into ten ones: 3 ones become 13 ones.",
+          },
         },
       },
       questions: [
@@ -255,6 +314,125 @@ export const lesson13: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm2-u1-sub-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line shows 61 − 7 by hopping back. What is the answer?",
+          figure: {
+            kind: "geometry",
+            view: { x: [50, 65], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [50, 0],
+                  [64, 0],
+                ],
+              },
+              { t: "point", at: [61, 0] },
+              { t: "point", at: [60, 0] },
+              { t: "point", at: [54, 0] },
+              {
+                t: "label",
+                at: [61, 0],
+                text: "61",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [60, 0],
+                text: "60",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [54, 0],
+                text: "?",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              { t: "segment", from: [61, 0.5], to: [60, 0.5], arrow: true },
+              { t: "label", at: [60.5, 0.9], text: "−1", anchor: "middle" },
+              { t: "segment", from: [60, 0.5], to: [54, 0.5], arrow: true },
+              { t: "label", at: [57, 0.9], text: "−6", anchor: "middle" },
+            ],
+            caption: "61 − 7: hop back 1 to 60, then back 6 more.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "54" },
+              { id: "b", text: "55" },
+              { id: "c", text: "56" },
+              { id: "d", text: "60" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Crossing ten",
+                statement: "61 − 1 = 60, 60 − 6 = 54.",
+              },
+            ],
+            steps: [{ reasoning: "61 − 7 = 54.", marks: 1, markCode: "B" }],
+            finalAnswer: "**(a)** 54",
+            commonErrors: ["Stopping at 60 — forgetting the remaining −6."],
+          },
+        },
+        {
+          id: "edpm2-u1-sub-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a borrowing subtraction. What is the answer?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["", "Tens", "Ones"],
+                rows: [
+                  ["58", "50", "8"],
+                  ["Borrow", "−10", "+10"],
+                  ["58 after borrow", "40", "18"],
+                  ["25", "20", "5"],
+                  ["Answer", "20", "13"],
+                ],
+                strongRows: [4],
+              },
+            ],
+            caption:
+              "After borrowing, subtract column by column: $20 + 13 = 33$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 33, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Borrowing",
+                statement: "40 − 20 = 20 and 18 − 5 = 13, so 20 + 13 = 33.",
+              },
+            ],
+            steps: [
+              { reasoning: "58 − 25 = 33.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Check: 33 + 25 = 58. Correct.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "33",
+            commonErrors: [
+              "Answering 43 — subtracting 8 − 5 in the ones without borrowing.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -284,6 +462,48 @@ export const lesson13: Lesson = {
           problem: "Work out 100 − 64.",
           solution:
             "64 + 36 = 100? Check: 64 + 30 = 94, 94 + 6 = 100. So 100 − 64 = 36.",
+          figure: {
+            kind: "geometry",
+            view: { x: [60, 106], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [60, 0],
+                  [104, 0],
+                ],
+              },
+              { t: "point", at: [64, 0] },
+              { t: "point", at: [94, 0] },
+              { t: "point", at: [100, 0] },
+              {
+                t: "label",
+                at: [64, 0],
+                text: "64",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [94, 0],
+                text: "94",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [100, 0],
+                text: "100",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              { t: "segment", from: [64, 0.5], to: [94, 0.5], arrow: true },
+              { t: "label", at: [79, 0.9], text: "+30", anchor: "middle" },
+              { t: "segment", from: [94, 0.5], to: [100, 0.5], arrow: true },
+              { t: "label", at: [97, 0.9], text: "+6", anchor: "middle" },
+            ],
+            caption: "Count up from 64 to 100: 30 + 6 = 36.",
+          },
         },
       },
       questions: [
@@ -480,6 +700,138 @@ export const lesson13: Lesson = {
             finalAnswer: "37; 38; 26 more",
             commonErrors: [
               "Adding 25 to 63 instead of subtracting for part (b).",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u1-sm-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line shows 90 − 35 by counting up to 100. What is the answer?",
+          figure: {
+            kind: "geometry",
+            view: { x: [30, 105], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [30, 0],
+                  [103, 0],
+                ],
+              },
+              { t: "point", at: [35, 0] },
+              { t: "point", at: [90, 0] },
+              { t: "point", at: [100, 0] },
+              {
+                t: "label",
+                at: [35, 0],
+                text: "35",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [90, 0],
+                text: "90",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [100, 0],
+                text: "100",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              { t: "segment", from: [35, 0.5], to: [90, 0.5], arrow: true },
+              { t: "label", at: [62.5, 0.9], text: "+55", anchor: "middle" },
+              { t: "segment", from: [90, 0.5], to: [100, 0.5], arrow: true },
+              { t: "label", at: [95, 0.9], text: "+10", anchor: "middle" },
+              {
+                t: "label",
+                at: [90, 1.8],
+                text: "90 − 35 = 55: count up from 35 to 100",
+                anchor: "middle",
+              },
+            ],
+            caption: "35 + 55 = 90, so 90 − 35 = 55.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "45" },
+              { id: "b", text: "55" },
+              { id: "c", text: "65" },
+              { id: "d", text: "125" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Inverse check",
+                statement: "35 + 55 = 90, so 90 − 35 = 55.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count up: 35 → 90 is 55.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 55",
+            commonErrors: [
+              "Answering 125 — adding instead of finding the difference.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u1-sm-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table compares two teams' scores. What is the difference between them?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Team", "Goals"],
+                rows: [
+                  ["Reds", "78"],
+                  ["Blues", "45"],
+                  ["Difference", "$78 - 45$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "How many more goals did the Reds score?",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Difference", answer: 33, tolerance: 0, unit: "goals" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Difference",
+                statement: "Difference = larger − smaller = 78 − 45.",
+              },
+            ],
+            steps: [
+              { reasoning: "78 − 45 = 33.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Check: 33 + 45 = 78. Correct.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "33 goals",
+            commonErrors: [
+              "Subtracting the smaller from the larger the wrong way round gives a negative — always larger − smaller.",
             ],
           },
         },

@@ -491,7 +491,11 @@ export const lesson66: Lesson = {
             steps: [
               { reasoning: "Efficiency case.", marks: 1, markCode: "M" },
               { reasoning: "Vulnerability case.", marks: 1, markCode: "M" },
-              { reasoning: "Strategic considerations.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Strategic considerations.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
@@ -807,7 +811,11 @@ export const lesson66: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Quota", statement: "Quantity limit." },
+              {
+                kind: "definition",
+                name: "Quota",
+                statement: "Quantity limit.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Physical limit on imports",

@@ -8,6 +8,7 @@ export const unit7: Unit = {
   code: "7",
   number: 7,
   title: "Grammar and Punctuation",
-  description: "Identify word classes and sentence structure, punctuate accurately, edit for common errors, and choose an appropriate register for the audience.",
+  description:
+    "Identify word classes and sentence structure, punctuate accurately, edit for common errors, and choose an appropriate register for the audience.",
   lessons: [lesson71, lesson72, lesson73],
 };

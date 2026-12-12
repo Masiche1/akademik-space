@@ -312,40 +312,181 @@ export const lesson222: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What is the strongest form of support in an argumentative essay?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Repeated opinion" }, { id: "b", text: "Evidence such as statistics, examples or expert opinion" }, { id: "c", text: "A longer introduction" }, { id: "d", text: "Bare assertion" } ], correctChoiceId: "b" },
-          markscheme: { principles: [{ kind: "technique", name: "Evidence", statement: "Reasoned support is stronger than assertion." }], steps: [{ reasoning: "Evidence gives the argument credibility.", marks: 1, markCode: "AO2" }], finalAnswer: "**(b)** Statistics, examples or expert opinion", commonErrors: ["Relying on unsupported claims."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Repeated opinion" },
+              {
+                id: "b",
+                text: "Evidence such as statistics, examples or expert opinion",
+              },
+              { id: "c", text: "A longer introduction" },
+              { id: "d", text: "Bare assertion" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Evidence",
+                statement: "Reasoned support is stronger than assertion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Evidence gives the argument credibility.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(b)** Statistics, examples or expert opinion",
+            commonErrors: ["Relying on unsupported claims."],
+          },
         },
         {
           id: "cial-e-u2-di-q6",
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Why acknowledge a counter-argument?",
-          response: { type: "mcq", choices: [ { id: "a", text: "It replaces evidence" }, { id: "b", text: "It shows fairness and lets you refute opposition" }, { id: "c", text: "It shortens the essay" }, { id: "d", text: "It weakens your conclusion" } ], correctChoiceId: "b" },
-          markscheme: { principles: [{ kind: "technique", name: "Counter-argument", statement: "Addressing opposition strengthens credibility." }], steps: [{ reasoning: "Fair treatment of opposition makes the case more convincing.", marks: 1, markCode: "AO2" }], finalAnswer: "**(b)** Shows fairness and refutes opposition", commonErrors: ["Ignoring the opposing view."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "It replaces evidence" },
+              {
+                id: "b",
+                text: "It shows fairness and lets you refute opposition",
+              },
+              { id: "c", text: "It shortens the essay" },
+              { id: "d", text: "It weakens your conclusion" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Counter-argument",
+                statement: "Addressing opposition strengthens credibility.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Fair treatment of opposition makes the case more convincing.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(b)** Shows fairness and refutes opposition",
+            commonErrors: ["Ignoring the opposing view."],
+          },
         },
         {
           id: "cial-e-u2-di-q7",
           difficulty: "core",
           totalMarks: 1,
           stem: "Which tone is most persuasive in discursive writing?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Confused and vague" }, { id: "b", text: "Measured and reasonable" }, { id: "c", text: "Aggressive and insulting" }, { id: "d", text: "Dismissive and jokey" } ], correctChoiceId: "b" },
-          markscheme: { principles: [{ kind: "skill", name: "Persuasive tone", statement: "Reasonableness persuades; extremity alienates." }], steps: [{ reasoning: "A measured tone maintains credibility.", marks: 1, markCode: "AO2" }], finalAnswer: "**(b)** Measured and reasonable", commonErrors: ["Thinking emotional intensity equals persuasion."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Confused and vague" },
+              { id: "b", text: "Measured and reasonable" },
+              { id: "c", text: "Aggressive and insulting" },
+              { id: "d", text: "Dismissive and jokey" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Persuasive tone",
+                statement: "Reasonableness persuades; extremity alienates.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "A measured tone maintains credibility.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(b)** Measured and reasonable",
+            commonErrors: ["Thinking emotional intensity equals persuasion."],
+          },
         },
         {
           id: "cial-e-u2-di-q8",
           difficulty: "core",
           totalMarks: 1,
           stem: "What should a discursive conclusion do?",
-          response: { type: "mcq", choices: [ { id: "a", text: "List every argument again" }, { id: "b", text: "Repeat the introduction word for word" }, { id: "c", text: "Offer a reasoned position after weighing viewpoints" }, { id: "d", text: "Introduce a new topic" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "convention", name: "Discursive conclusion", statement: "A reasoned position synthesises the discussion." }], steps: [{ reasoning: "The conclusion should judge the balance of views.", marks: 1, markCode: "AO3" }], finalAnswer: "**(c)** Reasoned position", commonErrors: ["Summarising without taking a position."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "List every argument again" },
+              { id: "b", text: "Repeat the introduction word for word" },
+              {
+                id: "c",
+                text: "Offer a reasoned position after weighing viewpoints",
+              },
+              { id: "d", text: "Introduce a new topic" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Discursive conclusion",
+                statement: "A reasoned position synthesises the discussion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The conclusion should judge the balance of views.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer: "**(c)** Reasoned position",
+            commonErrors: ["Summarising without taking a position."],
+          },
         },
         {
           id: "cial-e-u2-di-q9",
           difficulty: "challenge",
           totalMarks: 1,
           stem: "Which phrase best shows nuanced discursive balance?",
-          response: { type: "mcq", choices: [ { id: "a", text: "This is obviously stupid" }, { id: "b", text: "Everyone agrees" }, { id: "c", text: "While X has force, Y must also be considered" }, { id: "d", text: "I do not care" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "technique", name: "Nuance", statement: "Concessive phrasing acknowledges complexity." }], steps: [{ reasoning: "The concessive structure balances competing claims.", marks: 1, markCode: "AO2" }], finalAnswer: "**(c)** While X has force, Y must also be considered", commonErrors: ["Using absolute claims that ignore complexity."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "This is obviously stupid" },
+              { id: "b", text: "Everyone agrees" },
+              { id: "c", text: "While X has force, Y must also be considered" },
+              { id: "d", text: "I do not care" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Nuance",
+                statement: "Concessive phrasing acknowledges complexity.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The concessive structure balances competing claims.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(c)** While X has force, Y must also be considered",
+            commonErrors: ["Using absolute claims that ignore complexity."],
+          },
         },
         {
           id: "cial-e-u2-di-q10",
@@ -353,7 +494,24 @@ export const lesson222: Lesson = {
           totalMarks: 1,
           stem: "How many broad viewpoints should a balanced discursive essay present?",
           response: { type: "numeric", parts: [{ label: "a", answer: 2 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Discursive balance", statement: "For and against viewpoints." }], steps: [{ reasoning: "Two broad viewpoints are balanced.", marks: 1, markCode: "AO1" }], finalAnswer: "2", commonErrors: ["Presenting only one side."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Discursive balance",
+                statement: "For and against viewpoints.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Two broad viewpoints are balanced.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "2",
+            commonErrors: ["Presenting only one side."],
+          },
         },
         {
           id: "cial-e-u2-di-q11",
@@ -361,7 +519,25 @@ export const lesson222: Lesson = {
           totalMarks: 1,
           stem: "How many main rhetorical techniques are highlighted: rhetorical questions, tricolon and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 3 }] },
-          markscheme: { principles: [{ kind: "technique", name: "Rhetorical techniques", statement: "Rhetorical questions, tricolon and inclusive language." }], steps: [{ reasoning: "Three techniques are listed.", marks: 1, markCode: "AO1" }], finalAnswer: "3", commonErrors: ["Forgetting inclusive language."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Rhetorical techniques",
+                statement:
+                  "Rhetorical questions, tricolon and inclusive language.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Three techniques are listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "3",
+            commonErrors: ["Forgetting inclusive language."],
+          },
         },
         {
           id: "cial-e-u2-di-q12",
@@ -369,7 +545,24 @@ export const lesson222: Lesson = {
           totalMarks: 1,
           stem: "How many main stages are needed in discursive structure: introduce, present viewpoints, weigh and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 4 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Discursive structure", statement: "Introduction, viewpoints, weighing and conclusion." }], steps: [{ reasoning: "Four stages are identified.", marks: 1, markCode: "AO1" }], finalAnswer: "4", commonErrors: ["Omitting the weighing stage."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Discursive structure",
+                statement: "Introduction, viewpoints, weighing and conclusion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Four stages are identified.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Omitting the weighing stage."],
+          },
         },
         {
           id: "cial-e-u2-di-q13",
@@ -377,7 +570,24 @@ export const lesson222: Lesson = {
           totalMarks: 1,
           stem: "How many types of support are recommended: statistics, examples and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 3 }] },
-          markscheme: { principles: [{ kind: "technique", name: "Evidence types", statement: "Statistics, examples and expert opinion." }], steps: [{ reasoning: "Three evidence types are named.", marks: 1, markCode: "AO1" }], finalAnswer: "3", commonErrors: ["Using unsupported personal opinion only."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Evidence types",
+                statement: "Statistics, examples and expert opinion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Three evidence types are named.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "3",
+            commonErrors: ["Using unsupported personal opinion only."],
+          },
         },
         {
           id: "cial-e-u2-di-q14",
@@ -385,7 +595,27 @@ export const lesson222: Lesson = {
           totalMarks: 2,
           stem: "Explain why evidence is stronger than bare assertion.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Evidence vs assertion", statement: "Evidence can be checked and persuades sceptical readers." }], steps: [{ reasoning: "A strong answer explains that evidence gives reasons others can verify, while assertion only states a view.", marks: 2, markCode: "AO2" }], finalAnswer: "Evidence supports claims with checkable material, making the argument more credible than unsupported opinion.", commonErrors: ["Repeating the claim instead of supporting it."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Evidence vs assertion",
+                statement:
+                  "Evidence can be checked and persuades sceptical readers.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer explains that evidence gives reasons others can verify, while assertion only states a view.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Evidence supports claims with checkable material, making the argument more credible than unsupported opinion.",
+            commonErrors: ["Repeating the claim instead of supporting it."],
+          },
         },
         {
           id: "cial-e-u2-di-q15",
@@ -393,7 +623,27 @@ export const lesson222: Lesson = {
           totalMarks: 2,
           stem: "How does measured tone make an argument more persuasive?",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "skill", name: "Measured tone", statement: "Reasonableness invites agreement; extremity provokes resistance." }], steps: [{ reasoning: "A strong answer links calm, balanced phrasing to fairness and credibility.", marks: 2, markCode: "AO2" }], finalAnswer: "A measured tone sounds fair and reasonable, so readers are more likely to trust and accept the argument.", commonErrors: ["Confusing passion with credibility."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Measured tone",
+                statement:
+                  "Reasonableness invites agreement; extremity provokes resistance.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer links calm, balanced phrasing to fairness and credibility.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "A measured tone sounds fair and reasonable, so readers are more likely to trust and accept the argument.",
+            commonErrors: ["Confusing passion with credibility."],
+          },
         },
         {
           id: "cial-e-u2-di-q16",
@@ -401,7 +651,27 @@ export const lesson222: Lesson = {
           totalMarks: 2,
           stem: "Plan an essay structure for 'Should homework be abolished?'",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "skill", name: "Discursive plan", statement: "Issue, viewpoints, evidence, counter-argument and conclusion." }], steps: [{ reasoning: "A strong plan introduces the issue, presents for and against views, adds evidence and ends with a reasoned position.", marks: 2, markCode: "AO2" }], finalAnswer: "Introduce homework's importance; present abolition and retention arguments; weigh evidence; conclude with a modified policy.", commonErrors: ["Planning only one side or a plot-like sequence."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Discursive plan",
+                statement:
+                  "Issue, viewpoints, evidence, counter-argument and conclusion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong plan introduces the issue, presents for and against views, adds evidence and ends with a reasoned position.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Introduce homework's importance; present abolition and retention arguments; weigh evidence; conclude with a modified policy.",
+            commonErrors: ["Planning only one side or a plot-like sequence."],
+          },
         },
       ],
     },
@@ -692,40 +962,178 @@ export const lesson222: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which salutation is appropriate when the recipient's name is unknown?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Hi there" }, { id: "b", text: "Yo" }, { id: "c", text: "To whom it may not concern" }, { id: "d", text: "Dear Sir or Madam" } ], correctChoiceId: "d" },
-          markscheme: { principles: [{ kind: "convention", name: "Formal salutation", statement: "Unknown recipient uses 'Dear Sir or Madam'." }], steps: [{ reasoning: "Formal unknown-recipient letters use the standard salutation.", marks: 1, markCode: "AO1" }], finalAnswer: "**(d)** Dear Sir or Madam", commonErrors: ["Using an informal greeting."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Hi there" },
+              { id: "b", text: "Yo" },
+              { id: "c", text: "To whom it may not concern" },
+              { id: "d", text: "Dear Sir or Madam" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Formal salutation",
+                statement: "Unknown recipient uses 'Dear Sir or Madam'.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Formal unknown-recipient letters use the standard salutation.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(d)** Dear Sir or Madam",
+            commonErrors: ["Using an informal greeting."],
+          },
         },
         {
           id: "cial-e-u2-tx-q6",
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which closing pairs with 'Dear Mr Smith'?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Yours faithfully" }, { id: "b", text: "See you" }, { id: "c", text: "Yours sincerely" }, { id: "d", text: "TTYL" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "convention", name: "Letter closings", statement: "Named recipient pairs with 'Yours sincerely'." }], steps: [{ reasoning: "Named recipient requires 'Yours sincerely'.", marks: 1, markCode: "AO1" }], finalAnswer: "**(c)** Yours sincerely", commonErrors: ["Mixing named and unnamed conventions."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Yours faithfully" },
+              { id: "b", text: "See you" },
+              { id: "c", text: "Yours sincerely" },
+              { id: "d", text: "TTYL" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Letter closings",
+                statement: "Named recipient pairs with 'Yours sincerely'.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Named recipient requires 'Yours sincerely'.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(c)** Yours sincerely",
+            commonErrors: ["Mixing named and unnamed conventions."],
+          },
         },
         {
           id: "cial-e-u2-tx-q7",
           difficulty: "core",
           totalMarks: 1,
           stem: "What is the main purpose of headings in a report?",
-          response: { type: "mcq", choices: [ { id: "a", text: "To replace evidence" }, { id: "b", text: "To organise findings and guide the reader" }, { id: "c", text: "To decorate the page" }, { id: "d", text: "To make the report longer" } ], correctChoiceId: "b" },
-          markscheme: { principles: [{ kind: "convention", name: "Report headings", statement: "Headings structure factual information." }], steps: [{ reasoning: "Headings organise and signpost findings.", marks: 1, markCode: "AO1" }], finalAnswer: "**(b)** Organise findings", commonErrors: ["Using headings decoratively without structure."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "To replace evidence" },
+              { id: "b", text: "To organise findings and guide the reader" },
+              { id: "c", text: "To decorate the page" },
+              { id: "d", text: "To make the report longer" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Report headings",
+                statement: "Headings structure factual information.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Headings organise and signpost findings.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(b)** Organise findings",
+            commonErrors: ["Using headings decoratively without structure."],
+          },
         },
         {
           id: "cial-e-u2-tx-q8",
           difficulty: "core",
           totalMarks: 1,
           stem: "Which feature most distinguishes a proposal from a report?",
-          response: { type: "mcq", choices: [ { id: "a", text: "A proposal is longer" }, { id: "b", text: "A proposal has no audience" }, { id: "c", text: "A proposal avoids headings" }, { id: "d", text: "A proposal argues for a solution and its benefits" } ], correctChoiceId: "d" },
-          markscheme: { principles: [{ kind: "convention", name: "Proposal", statement: "Problem, solution, benefits and costs." }], steps: [{ reasoning: "Proposals persuade toward a recommended action.", marks: 1, markCode: "AO2" }], finalAnswer: "**(d)** It argues for a solution", commonErrors: ["Treating a proposal as purely factual."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A proposal is longer" },
+              { id: "b", text: "A proposal has no audience" },
+              { id: "c", text: "A proposal avoids headings" },
+              {
+                id: "d",
+                text: "A proposal argues for a solution and its benefits",
+              },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Proposal",
+                statement: "Problem, solution, benefits and costs.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Proposals persuade toward a recommended action.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(d)** It argues for a solution",
+            commonErrors: ["Treating a proposal as purely factual."],
+          },
         },
         {
           id: "cial-e-u2-tx-q9",
           difficulty: "challenge",
           totalMarks: 1,
           stem: "Why should the purpose of a formal letter appear early?",
-          response: { type: "mcq", choices: [ { id: "a", text: "It allows casual language" }, { id: "b", text: "It makes the letter look longer" }, { id: "c", text: "It saves the reader time and frames the request" }, { id: "d", text: "It hides the complaint" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "convention", name: "Purpose early", statement: "Clear early purpose suits transactional efficiency." }], steps: [{ reasoning: "Early purpose lets the reader act quickly.", marks: 1, markCode: "AO2" }], finalAnswer: "**(c)** Saves time and frames request", commonErrors: ["Burying the purpose in the final paragraph."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "It allows casual language" },
+              { id: "b", text: "It makes the letter look longer" },
+              {
+                id: "c",
+                text: "It saves the reader time and frames the request",
+              },
+              { id: "d", text: "It hides the complaint" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Purpose early",
+                statement:
+                  "Clear early purpose suits transactional efficiency.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Early purpose lets the reader act quickly.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(c)** Saves time and frames request",
+            commonErrors: ["Burying the purpose in the final paragraph."],
+          },
         },
         {
           id: "cial-e-u2-tx-q10",
@@ -733,7 +1141,24 @@ export const lesson222: Lesson = {
           totalMarks: 1,
           stem: "How many standard elements does a formal letter include: addresses, date, salutation and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 4 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Formal letter elements", statement: "Addresses, date, salutation and formal close." }], steps: [{ reasoning: "Four standard elements are counted.", marks: 1, markCode: "AO1" }], finalAnswer: "4", commonErrors: ["Omitting the recipient's address."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Formal letter elements",
+                statement: "Addresses, date, salutation and formal close.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Four standard elements are counted.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Omitting the recipient's address."],
+          },
         },
         {
           id: "cial-e-u2-tx-q11",
@@ -741,7 +1166,24 @@ export const lesson222: Lesson = {
           totalMarks: 1,
           stem: "How many main sections does a simple report contain: title, introduction, findings and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 4 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Report structure", statement: "Title, introduction, findings and conclusion." }], steps: [{ reasoning: "Four sections are identified.", marks: 1, markCode: "AO1" }], finalAnswer: "4", commonErrors: ["Forgetting the conclusion or recommendations."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Report structure",
+                statement: "Title, introduction, findings and conclusion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Four sections are identified.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Forgetting the conclusion or recommendations."],
+          },
         },
         {
           id: "cial-e-u2-tx-q12",
@@ -749,7 +1191,24 @@ export const lesson222: Lesson = {
           totalMarks: 1,
           stem: "How many formal closings are paired with the two main salutations discussed?",
           response: { type: "numeric", parts: [{ label: "a", answer: 2 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Closing pairs", statement: "Yours faithfully and Yours sincerely." }], steps: [{ reasoning: "Two formal closings are matched to recipients.", marks: 1, markCode: "AO1" }], finalAnswer: "2", commonErrors: ["Mixing the two closings."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Closing pairs",
+                statement: "Yours faithfully and Yours sincerely.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Two formal closings are matched to recipients.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "2",
+            commonErrors: ["Mixing the two closings."],
+          },
         },
         {
           id: "cial-e-u2-tx-q13",
@@ -757,7 +1216,24 @@ export const lesson222: Lesson = {
           totalMarks: 1,
           stem: "How many components are typically needed in a proposal: problem, solution, benefits and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 4 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Proposal components", statement: "Problem, proposed solution, benefits and costs." }], steps: [{ reasoning: "Four components are identified.", marks: 1, markCode: "AO1" }], finalAnswer: "4", commonErrors: ["Omitting costs or benefits."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Proposal components",
+                statement: "Problem, proposed solution, benefits and costs.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Four components are identified.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Omitting costs or benefits."],
+          },
         },
         {
           id: "cial-e-u2-tx-q14",
@@ -765,7 +1241,26 @@ export const lesson222: Lesson = {
           totalMarks: 2,
           stem: "Explain the difference between 'Yours faithfully' and 'Yours sincerely'.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "convention", name: "Closing choice", statement: "Recipient known or unknown determines the close." }], steps: [{ reasoning: "A strong answer links 'faithfully' to unnamed recipients and 'sincerely' to named recipients.", marks: 2, markCode: "AO1" }], finalAnswer: "Use 'Yours faithfully' with 'Dear Sir or Madam'; use 'Yours sincerely' with a named recipient.", commonErrors: ["Choosing closings randomly."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Closing choice",
+                statement: "Recipient known or unknown determines the close.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer links 'faithfully' to unnamed recipients and 'sincerely' to named recipients.",
+                marks: 2,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "Use 'Yours faithfully' with 'Dear Sir or Madam'; use 'Yours sincerely' with a named recipient.",
+            commonErrors: ["Choosing closings randomly."],
+          },
         },
         {
           id: "cial-e-u2-tx-q15",
@@ -773,7 +1268,26 @@ export const lesson222: Lesson = {
           totalMarks: 2,
           stem: "Why does a report need objective rather than persuasive language?",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "skill", name: "Objective report tone", statement: "Factual findings require neutral presentation." }], steps: [{ reasoning: "A strong answer explains that objectivity supports credibility and lets recommendations rest on evidence.", marks: 2, markCode: "AO2" }], finalAnswer: "Objective language makes findings trustworthy and separates evidence from argument.", commonErrors: ["Writing a report like a persuasive essay."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Objective report tone",
+                statement: "Factual findings require neutral presentation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer explains that objectivity supports credibility and lets recommendations rest on evidence.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Objective language makes findings trustworthy and separates evidence from argument.",
+            commonErrors: ["Writing a report like a persuasive essay."],
+          },
         },
         {
           id: "cial-e-u2-tx-q16",
@@ -781,7 +1295,27 @@ export const lesson222: Lesson = {
           totalMarks: 2,
           stem: "Rewrite this casual sentence formally: 'I just wanna tell u it broke.'",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "skill", name: "Register control", statement: "Formal transactional writing avoids contractions, slang and abbreviations." }], steps: [{ reasoning: "A strong rewrite uses standard English and precise wording, e.g. 'I am writing to inform you that it is broken.'", marks: 2, markCode: "AO2" }], finalAnswer: "Example: 'I am writing to inform you that the item is damaged.'", commonErrors: ["Keeping slang or letter abbreviations."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Register control",
+                statement:
+                  "Formal transactional writing avoids contractions, slang and abbreviations.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong rewrite uses standard English and precise wording, e.g. 'I am writing to inform you that it is broken.'",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Example: 'I am writing to inform you that the item is damaged.'",
+            commonErrors: ["Keeping slang or letter abbreviations."],
+          },
         },
       ],
     },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, circuitFigure, dataGraph, forcesFigure, processFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "edps4-u4-lesson-4-1",
@@ -34,10 +35,12 @@ export const lesson41: Lesson = {
           {
             heading: "Three types of variables",
             body: "Independent variable (IV): what you change — e.g. type of material. Dependent variable (DV): what you measure — e.g. temperature change. Controlled variables (CVs): everything kept the same — e.g. volume of water, starting temperature, timing. Identifying all three is essential for a fair test.",
+            figure: acctTable(["Key point"], [["Independent variable (IV): what you change — e."],["type of material."],["Dependent variable (DV): what you measure — e."],["temperature change."]], { caption: "Three types of variables" }),
           },
           {
             heading: "Real examples",
             body: "Investigating 'Does light affect plant growth?': IV = amount of light; DV = plant height; CVs = water amount, soil type, pot size, temperature. If CVs aren't controlled, results are unreliable.",
+            figure: acctTable(["Key point"], [["Investigating 'Does light affect plant growth?"],["': IV = amount of light; DV = plant height; CVs = water amount, soil type, pot…"],["If CVs aren't controlled, results are unreliable."]], { caption: "Real examples" }),
           },
         ],
         keyFormulas: [
@@ -51,6 +54,7 @@ export const lesson41: Lesson = {
             "Identify variables: 'Does the type of ramp affect how far a car rolls?'",
           solution:
             "IV = ramp type/surface; DV = distance rolled; CVs = car, release height, ramp length.",
+          figure: acctTable(["Key point"], [["IV = ramp type/surface; DV = distance rolled; CVs = car, release height, ramp l…"]], { caption: "Identify variables: 'Does the type of ramp affect how far a car rolls…" }),
         },
       },
       questions: [
@@ -200,10 +204,12 @@ export const lesson41: Lesson = {
           {
             heading: "Complete investigation plans",
             body: "A good plan includes: question, hypothesis (prediction with reasoning), variables (IV, DV, CVs), equipment list, step-by-step method, data table, repeats. Write it before starting — it keeps you organised and fair.",
+            figure: processFigure([{"title":"A good plan includes: question, hyp…","icon":"arrow-right"},{"title":"Write it before starting — it keeps…","icon":"flask"}], { caption: "Complete investigation plans" }),
           },
           {
             heading: "Predictions and hypotheses",
             body: "A hypothesis is a testable prediction with reasoning: 'I think the metal spoon will feel hottest because metals conduct heat well.' Predictions guide what you measure and let you compare expectations to results.",
+            figure: acctTable(["Key point"], [["A hypothesis is a testable prediction with reasoning: 'I think the metal spoon…"],["' Predictions guide what you measure and let you compare expectations to result…"]], { caption: "Predictions and hypotheses" }),
           },
         ],
         keyFormulas: [
@@ -218,6 +224,7 @@ export const lesson41: Lesson = {
             "Write a hypothesis for 'Does surface affect how far a ball rolls?'",
           solution:
             "'I think the ball will roll furthest on smooth surfaces because there's less friction.'",
+          figure: forcesFigure({ forces: [{"name":"friction","direction":"left"}], objectLabel: "object", caption: "Write a hypothesis for 'Does surface affect how far a ball rolls?'" }),
         },
       },
       questions: [
@@ -364,10 +371,12 @@ export const lesson41: Lesson = {
           {
             heading: "Accurate data collection",
             body: "Record results immediately in a table with clear headings and units. Repeat each test at least 3 times and calculate averages. Watch for anomalies — results that don't fit the pattern — and note possible causes. Accuracy matters: measure carefully, use appropriate tools.",
+            figure: acctTable(["Key point"], [["Record results immediately in a table with clear headings and units."],["Repeat each test at least 3 times and calculate averages."],["Watch for anomalies — results that don't fit the pattern — and note possible ca…"],["Accuracy matters: measure carefully, use appropriate tools."]], { caption: "Accurate data collection" }),
           },
           {
             heading: "Analysing patterns",
             body: "Look for trends: as IV increases, does DV increase or decrease? Compare categories: which is highest/lowest? Identify anomalies and explain them. Patterns in data answer your question — use them in conclusions.",
+            figure: acctTable(["Key point"], [["Look for trends: as IV increases, does DV increase or decrease?"],["Compare categories: which is highest/lowest?"],["Identify anomalies and explain them."],["Patterns in data answer your question — use them in conclusions."]], { caption: "Analysing patterns" }),
           },
         ],
         keyFormulas: [
@@ -381,6 +390,7 @@ export const lesson41: Lesson = {
             "Results: fabric A=8°C drop, B=15°C, C=22°C. Which insulates best?",
           solution:
             "Fabric A — smallest temperature drop means best insulation.",
+          figure: acctTable(["Key point"], [["Fabric A — smallest temperature drop means best insulation."]], { caption: "Results: fabric A=8°C drop, B=15°C, C=22°C. Which insulates best?" }),
         },
       },
       questions: [
@@ -522,10 +532,12 @@ export const lesson41: Lesson = {
           {
             heading: "Writing conclusions",
             body: "A strong conclusion: answers the question directly, cites specific data as evidence, links to your hypothesis, and acknowledges limitations. 'The fabric insulator kept ice coldest longest (60min vs 45, 30), so it's the best insulator — matching my prediction.' If results were unexpected, explain honestly.",
+            figure: acctTable(["Key point"], [["A strong conclusion: answers the question directly, cites specific data as evid…"],["'The fabric insulator kept ice coldest longest (60min vs 45, 30), so it's the b…"],["' If results were unexpected, explain honestly."]], { caption: "Writing conclusions" }),
           },
           {
             heading: "Evaluating investigations",
             body: "Evaluate: Was it fair? Variables controlled? Measurements accurate? Repeats done? What could be improved? 'More repeats would improve reliability; a digital timer would be more precise; testing in different conditions would check robustness.'",
+            figure: acctTable(["Key point"], [["Evaluate: Was it fair?"],["Variables controlled?"],["Measurements accurate?"],["Repeats done?"]], { caption: "Evaluating investigations" }),
           },
         ],
         keyFormulas: [
@@ -539,6 +551,7 @@ export const lesson41: Lesson = {
             "Write a conclusion: 'Which material conducts heat best?' Results: metal 2min, wood 8min, plastic 10min.",
           solution:
             "Metal is the best conductor — it heated fastest (2min vs 8, 10), supporting my prediction.",
+          figure: acctTable(["Key point"], [["Metal is the best conductor — it heated fastest (2min vs 8, 10), supporting my…"]], { caption: "Write a conclusion: 'Which material conducts heat best?' Results: met…" }),
         },
       },
       questions: [
@@ -687,10 +700,12 @@ export const lesson41: Lesson = {
           {
             heading: "Science skills everywhere",
             body: "Enquiry skills work across all science topics: living things, materials, physical processes, Earth and space. Whether testing which material is strongest, which liquid freezes fastest, or which circuit works best, the same skills apply — question, predict, plan, test, record, analyse, conclude, evaluate.",
+            figure: circuitFigure({ open: false, caption: "Science skills everywhere" }),
           },
           {
             heading: "Real-world applications",
             body: "Scientists, engineers, doctors, farmers and cooks all use enquiry skills. Understanding how to investigate properly helps you evaluate claims, solve problems and make informed decisions — from 'Does this supplement work?' to 'Which phone has the best battery?'",
+            figure: processFigure([{"title":"Scientists, engineers, doctors, far…","icon":"arrow-right"},{"title":"Understanding how to investigate pr…","icon":"flask"},{"title":"' to 'Which phone has the best batt…","icon":"check-circle"}], { caption: "Real-world applications" }),
           },
         ],
         keyFormulas: [
@@ -704,6 +719,7 @@ export const lesson41: Lesson = {
             "How would you investigate 'Does the type of battery affect how long a torch lasts?'",
           solution:
             "IV=battery type, DV=torch time, CVs=same torch, same bulb, same starting charge.",
+          figure: circuitFigure({ open: false, caption: "How would you investigate 'Does the type of battery affect how long a…" }),
         },
       },
       questions: [
@@ -844,6 +860,42 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Complete investigation plan",
             commonErrors: ["Missing elements."],
+          },
+        },
+        {
+          id: "edx-primary-science-y4-lesson-4-1-q-q1",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Planning Investigations — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

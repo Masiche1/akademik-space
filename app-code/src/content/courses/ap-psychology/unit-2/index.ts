@@ -6,6 +6,7 @@ export const unit2: Unit = {
   id: "appsych-u2",
   code: "2",
   title: "Development and Cognition",
-  description: "Piaget's stages, attachment, moral development, and cognitive processes.",
+  description:
+    "Piaget's stages, attachment, moral development, and cognitive processes.",
   lessons: [lesson21, lesson22],
 };

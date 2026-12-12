@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  atomFigure,
+  bohrFigure,
+  compareTables,
+  ionicLatticeFigure,
+  periodicTableFigure,
+} from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "esc10-u2-lesson-2-1",
@@ -30,10 +38,22 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Subatomic particles",
+            figure: atomFigure({
+              protons: 11,
+              neutrons: 12,
+              electrons: 11,
+              symbol: "Na-23",
+              caption: "Sodium-23: 11 protons, 12 neutrons, 11 electrons.",
+            }),
             body: "**Protons**: positive, in nucleus, define element (atomic number). **Neutrons**: neutral, in nucleus, contribute mass. **Electrons**: negative, orbit nucleus in shells, tiny mass. Atom is neutral — protons = electrons.\n\n**Isotopes**: same element, different neutron counts — same chemical properties, different mass. Carbon-12 vs carbon-14. **Ions**: atoms that gained/lost electrons — positive (lost e⁻) or negative (gained e⁻).",
           },
           {
             heading: "Electron arrangement",
+            figure: bohrFigure({
+              symbol: "Na",
+              shells: [2, 8, 1],
+              caption: "Sodium: electron arrangement 2,8,1 — one outer electron.",
+            }),
             body: "Electrons fill shells in order: **2, 8, 8** rule for first three shells. Sodium (11): 2,8,1; Chlorine (17): 2,8,7; Argon (18): 2,8,8 (full = noble gas).\n\n**Valency**: outer electrons determine bonding — Group 1 lose 1 e⁻, Group 7 gain 1 e⁻, Group 0 full shell (unreactive). Electron arrangement predicts how atoms bond.",
           },
         ],
@@ -51,6 +71,15 @@ export const lesson21: Lesson = {
         workedExample: {
           problem:
             "How many protons, neutrons, electrons in sodium-23 (atomic number 11)?",
+          figure: acctTable(
+            ["Particle", "Count", "How found"],
+            [
+              ["Protons", "11", "= atomic number"],
+              ["Neutrons", "12", "= mass number − atomic number (23 − 11)"],
+              ["Electrons", "11", "= protons (neutral atom)"],
+            ],
+            { caption: "Particle counts for sodium-23." },
+          ),
           solution: "11 protons, 12 neutrons (23-11), 11 electrons.",
         },
       },
@@ -90,6 +119,15 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "An atom has 17 protons and 18 neutrons. Give its atomic number, mass number and electron count.",
+          figure: acctTable(
+            ["Particle", "Count", "Charge"],
+            [
+              ["Protons", "17", "+1"],
+              ["Neutrons", "18", "0"],
+              ["Electrons", "17 (neutral atom)", "−1"],
+            ],
+            { caption: "Subatomic particle counts for the atom." },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -251,10 +289,38 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Ionic bonding",
+            figure: compareTables(
+              {
+                title: "Ionic bonding",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Formed by", "Metal + non-metal"],
+                  ["Process", "Electron transfer → ions"],
+                  ["Example", "NaCl (Na⁺, Cl⁻)"],
+                  ["Properties", "High m.p.; conducts when molten/dissolved"],
+                ],
+              },
+              {
+                title: "Covalent bonding",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Formed by", "Non-metal + non-metal"],
+                  ["Process", "Electron sharing → molecules"],
+                  ["Example", "H₂O, CO₂, CH₄"],
+                  ["Properties", "Low m.p.; does not conduct"],
+                ],
+              },
+              { caption: "Ionic vs covalent bonding." },
+            ),
             body: "Metal + non-metal → **electron transfer** → ions → electrostatic attraction. NaCl: Na loses e⁻ → Na⁺, Cl gains → Cl⁻. Properties: high melting points (strong ionic lattice), conduct electricity when molten/dissolved (mobile ions), hard but brittle.\n\n**Covalent bonding**: non-metal + non-metal → **electron sharing** → molecules. H₂O, CO₂, O₂, CH₄. Properties: low melting points (weak intermolecular forces), don't conduct (no ions/charged particles), often gases/liquids at room temp.",
           },
           {
             heading: "Periodic table patterns",
+            figure: periodicTableFigure({
+              highlight: ["H", "Li", "Na", "F", "Cl"],
+              caption:
+                "Highlighted: Group 1 (H, Li, Na) and Group 7 halogens (F, Cl) — same group = same outer electrons.",
+            }),
             body: "**Groups** (columns): same outer electrons → similar properties. Group 1 alkali metals (reactive metals), Group 7 halogens (reactive non-metals), Group 0 noble gases (unreactive). **Periods** (rows): across = metallic → non-metallic trend.\n\n**Reactivity trends**: Group 1 increases down (easier electron loss); Group 7 decreases down (harder electron gain); Group 0 stable throughout. Atomic radius decreases across period, increases down group.",
           },
         ],
@@ -272,6 +338,11 @@ export const lesson21: Lesson = {
         ],
         workedExample: {
           problem: "Predict the bond type and properties of MgO.",
+          figure: ionicLatticeFigure({
+            cation: "Mg²⁺",
+            anion: "O²⁻",
+            caption: "MgO: ionic lattice of Mg²⁺ and O²⁻ ions.",
+          }),
           solution:
             "Magnesium (metal) + oxygen (non-metal) → ionic; high m.p., conducts when molten.",
         },
@@ -316,6 +387,27 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Why do ionic compounds conduct electricity when dissolved but not as solids?",
+          figure: compareTables(
+            {
+              title: "Solid ionic compound",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Ion positions", "Fixed in lattice"],
+                ["Charge carriers", "None mobile"],
+                ["Conducts?", "No"],
+              ],
+            },
+            {
+              title: "Dissolved / molten",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Ion positions", "Free to move"],
+                ["Charge carriers", "Mobile ions"],
+                ["Conducts?", "Yes"],
+              ],
+            },
+            { caption: "Ions must be mobile to carry charge." },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -446,6 +538,69 @@ export const lesson21: Lesson = {
             finalAnswer:
               "(a) ionic vs covalent (b) NaCl high/conducts, CO₂ low/non-conductor (c) structure explains",
             commonErrors: ["Properties swapped.", "No structure link."],
+          },
+        },
+        {
+          id: "esc10-u2-bonding-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table shows data for four elements. Use it to answer the questions.",
+          figure: acctTable(
+            ["Element", "Atomic number", "Electron arrangement"],
+            [
+              ["Magnesium", "12", "2,8,2"],
+              ["Oxygen", "8", "2,6"],
+              ["Sodium", "11", "2,8,1"],
+              ["Chlorine", "17", "2,8,7"],
+            ],
+            { caption: "Atomic and electron-arrangement data for four elements." },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Explain, using the table, why magnesium and oxygen form an ionic bond.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Predict the formula of the compound formed by magnesium and oxygen, explaining the charge balance.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Ionic bond formation",
+                statement:
+                  "Metal loses electrons, non-metal gains them — charges balance in the compound.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Magnesium is a metal (loses its 2 outer electrons) and oxygen is a non-metal (needs 2 electrons to fill its outer shell), so electrons are transferred and ions form.",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Mg loses 2 electrons → Mg²⁺; O gains 2 electrons → O²⁻. Charges balance 1:1, so the formula is MgO.",
+                working: "\\text{Mg}^{2+} + \\text{O}^{2-} \\rightarrow \\text{MgO}",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "(a) Mg metal + O non-metal → electron transfer (b) MgO",
+            commonErrors: [
+              "Predicting MgO₂ or Mg₂O without checking charge balance.",
+              "Describing covalent sharing instead of transfer.",
+            ],
           },
         },
       ],

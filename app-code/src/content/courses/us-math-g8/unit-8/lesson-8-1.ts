@@ -58,6 +58,28 @@ export const lesson81: Lesson = {
         workedExample: {
           problem: "Find hypotenuse of right triangle with legs $6$ and $8$.",
           solution: "$c = \\sqrt{36 + 64} = \\sqrt{100} = 10$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 10] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [6, 8],
+                ],
+                fill: "none",
+              },
+              { t: "rightAngle", at: [6, 0], from: [0, 0], to: [6, 8] },
+              { t: "label", at: [3, -0.8], text: "6" },
+              { t: "label", at: [6.5, 4], text: "8" },
+              { t: "label", at: [2.2, 4.8], text: "10" },
+            ],
+            caption: "$c = \\sqrt{6^2 + 8^2} = 10$.",
+          },
         },
       },
       questions: [
@@ -264,6 +286,127 @@ export const lesson81: Lesson = {
             commonErrors: ["In (d), arithmetic error."],
           },
         },
+        {
+          id: "m8-u8-pythagorean-basic-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows a right triangle with legs $5$ and $12$ and hypotenuse $c$. Find $c$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 7], y: [-1, 14] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [5, 0],
+                  [5, 12],
+                ],
+                fill: "none",
+              },
+              { t: "rightAngle", at: [5, 0], from: [0, 0], to: [5, 12] },
+              { t: "label", at: [2.5, -0.8], text: "5" },
+              { t: "label", at: [5.5, 6], text: "12" },
+              { t: "label", at: [2, 6.8], text: "c" },
+            ],
+            caption: "Use $c = \\sqrt{a^2 + b^2}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$c$", answer: 13 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Pythagorean Theorem",
+                statement: "$c = \\sqrt{a^2 + b^2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$c = \\sqrt{25 + 144} = \\sqrt{169} = 13$.",
+                working: "\\sqrt{169} = 13",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "13",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$c = 13$",
+            commonErrors: ["Adding $5 + 12$ instead of using squares."],
+          },
+        },
+        {
+          id: "m8-u8-pythagorean-basic-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a right triangle with hypotenuse $17$ and one leg $8$. Find the length of the other leg $b$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-1, 17] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [8, 0],
+                  [8, 15],
+                ],
+                fill: "none",
+              },
+              { t: "rightAngle", at: [8, 0], from: [0, 0], to: [8, 15] },
+              { t: "label", at: [4, -0.8], text: "8" },
+              { t: "label", at: [8.5, 7.5], text: "b" },
+              { t: "label", at: [2.4, 8.6], text: "17" },
+            ],
+            caption: "$b = \\sqrt{c^2 - a^2}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$b$", answer: 15 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Pythagorean Theorem",
+                statement: "$b = \\sqrt{c^2 - a^2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$b = \\sqrt{17^2 - 8^2} = \\sqrt{289 - 64} = \\sqrt{225} = 15$.",
+                working: "\\sqrt{225} = 15",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "15",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Check: $8^2 + 15^2 = 64 + 225 = 289 = 17^2$ ✓.",
+                working: "289 = 289",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "$b = 15$",
+            commonErrors: ["Adding $17^2 + 8^2$ instead of subtracting."],
+          },
+        },
       ],
     },
     {
@@ -301,6 +444,44 @@ export const lesson81: Lesson = {
           problem: "Find distance between $(1, 2)$ and $(4, 6)$.",
           solution:
             "$d = \\sqrt{(4-1)^2 + (6-2)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 6], y: [0, 8] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [1, 2], label: "A(1, 2)" },
+              { t: "point", at: [4, 6], label: "B(4, 6)" },
+              {
+                t: "segment",
+                from: [1, 2],
+                to: [4, 2],
+                label: "3",
+                labelOffset: [0, -8],
+              },
+              {
+                t: "segment",
+                from: [4, 2],
+                to: [4, 6],
+                label: "4",
+                labelOffset: [8, 0],
+              },
+              {
+                t: "segment",
+                from: [1, 2],
+                to: [4, 6],
+                dashed: true,
+                label: "d",
+              },
+              {
+                t: "rightAngle",
+                at: [4, 2],
+                from: [1, 2],
+                to: [4, 6],
+              },
+            ],
+            caption: "$d = \\sqrt{3^2 + 4^2} = 5$.",
+          },
         },
       },
       questions: [
@@ -515,6 +696,152 @@ export const lesson81: Lesson = {
             commonErrors: ["In (d), not identifying right triangle."],
           },
         },
+        {
+          id: "m8-u8-pythagorean-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows a $10$ ft ladder leaning against a wall, with its base $6$ ft from the wall. How high up the wall does the ladder reach?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 10] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [6, 0],
+                label: "6 ft",
+                labelOffset: [0, -10],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, 8],
+                label: "h",
+                labelOffset: [-14, 0],
+              },
+              {
+                t: "segment",
+                from: [6, 0],
+                to: [0, 8],
+                label: "10 ft",
+                labelOffset: [10, 8],
+              },
+              { t: "rightAngle", at: [0, 0], from: [6, 0], to: [0, 8] },
+            ],
+            caption: "The wall and ground form a right angle.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$8$ ft" },
+              { id: "b", text: "$4$ ft" },
+              { id: "c", text: "$16$ ft" },
+              { id: "d", text: "$\\sqrt{136}$ ft" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Pythagorean Theorem",
+                statement: "$h = \\sqrt{10^2 - 6^2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$h = \\sqrt{100 - 36} = \\sqrt{64} = 8$ ft.",
+                evidence: "8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                evidence: "8 ft",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $8$ ft",
+            commonErrors: ["Subtracting $10 - 6$ instead of using squares."],
+          },
+        },
+        {
+          id: "m8-u8-pythagorean-applications-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows two points $A$ and $B$ on a coordinate grid. What is the distance between them?",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 8], y: [0, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [2, 1], label: "A(2, 1)" },
+              { t: "point", at: [6, 4], label: "B(6, 4)" },
+              {
+                t: "segment",
+                from: [2, 1],
+                to: [6, 1],
+                label: "4",
+                labelOffset: [0, -8],
+              },
+              {
+                t: "segment",
+                from: [6, 1],
+                to: [6, 4],
+                label: "3",
+                labelOffset: [8, 0],
+              },
+              {
+                t: "segment",
+                from: [2, 1],
+                to: [6, 4],
+                dashed: true,
+                label: "d",
+              },
+              {
+                t: "rightAngle",
+                at: [6, 1],
+                from: [2, 1],
+                to: [6, 4],
+              },
+            ],
+            caption: "$d = \\sqrt{4^2 + 3^2}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Distance", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Distance formula",
+                statement: "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$d = \\sqrt{16 + 9} = \\sqrt{25} = 5$.",
+                working: "\\sqrt{25} = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$5$",
+            commonErrors: ["Subtracting coordinates without squaring."],
+          },
+        },
       ],
     },
     {
@@ -547,6 +874,28 @@ export const lesson81: Lesson = {
         workedExample: {
           problem: "Find hypotenuse of right triangle with legs $1$ and $1$.",
           solution: "$c = \\sqrt{1 + 1} = \\sqrt{2}$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 1.6], y: [-0.5, 1.6] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [1, 0],
+                  [0, 1],
+                ],
+                fill: "none",
+              },
+              { t: "rightAngle", at: [0, 0], from: [1, 0], to: [0, 1] },
+              { t: "label", at: [0.5, -0.2], text: "1" },
+              { t: "label", at: [-0.3, 0.5], text: "1" },
+              { t: "label", at: [0.6, 0.75], text: "c" },
+            ],
+            caption: "$c = \\sqrt{1^2 + 1^2} = \\sqrt{2}$.",
+          },
         },
       },
       questions: [
@@ -743,6 +1092,132 @@ export const lesson81: Lesson = {
             commonErrors: ["In (b), not using ratio correctly."],
           },
         },
+        {
+          id: "m8-u8-pythagorean-reverse-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows a triangle with side lengths $4$, $5$, and $6$. According to the converse of the Pythagorean theorem, is it a right triangle?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 5], y: [-1, 6] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [0.63, 4.98],
+                ],
+                fill: "none",
+              },
+              { t: "label", at: [2, -0.6], text: "4" },
+              { t: "label", at: [-0.5, 2.5], text: "5" },
+              { t: "label", at: [2.6, 2.6], text: "6" },
+            ],
+            caption: "Check whether $4^2 + 5^2 = 6^2$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Yes, it is a right triangle" },
+              { id: "b", text: "No, it is not a right triangle" },
+              { id: "c", text: "Cannot determine" },
+              { id: "d", text: "It is an equilateral triangle" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Converse of Pythagorean Theorem",
+                statement: "$a^2 + b^2 = c^2$ only if the triangle is right.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$4^2 + 5^2 = 16 + 25 = 41$, but $6^2 = 36$; since $41 \\ne 36$, the triangle is not right.",
+                evidence: "no",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State conclusion.",
+                evidence: "not right",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** No, it is not a right triangle",
+            commonErrors: ["Assuming the largest side is automatically the hypotenuse without checking."],
+          },
+        },
+        {
+          id: "m8-u8-pythagorean-reverse-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a right triangle with two equal legs of length $6$. Find the length of the hypotenuse, giving your answer to two decimal places.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 8] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [0, 6],
+                ],
+                fill: "none",
+              },
+              { t: "rightAngle", at: [0, 0], from: [6, 0], to: [0, 6] },
+              { t: "label", at: [3, -0.7], text: "6" },
+              { t: "label", at: [-0.6, 3], text: "6" },
+              { t: "label", at: [3.3, 3.3], text: "c" },
+            ],
+            caption: "A 45-45-90 triangle: $c = \\text{leg} \\times \\sqrt{2}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Hypotenuse", answer: 8.49 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "45-45-90 triangle",
+                statement: "$c = a\\sqrt{2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$c = 6\\sqrt{2}$.",
+                working: "6\\sqrt{2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$6\\sqrt{2} \\approx 8.49$.",
+                working: "8.49",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Or by Pythagoras: $\\sqrt{36 + 36} = \\sqrt{72} = 6\\sqrt{2}$.",
+                working: "\\sqrt{72}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "$6\\sqrt{2} \\approx 8.49$",
+            commonErrors: ["Doubling the leg instead of multiplying by $\\sqrt{2}$."],
+          },
+        },
       ],
     },
     {
@@ -774,6 +1249,21 @@ export const lesson81: Lesson = {
           problem:
             "Find volume of cylinder with radius $5$ cm and height $12$ cm.",
           solution: "$V = \\pi(25)(12) = 300\\pi \\approx 942.5$ cm³.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cylinder dimensions",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Radius $r$", "$5$ cm"],
+                  ["Height $h$", "$12$ cm"],
+                  ["$V = \\pi r^2 h$", "$300\\pi$ cm$^3$"],
+                ],
+              },
+            ],
+            caption: "$V = \\pi(5^2)(12) = 300\\pi$.",
+          },
         },
       },
       questions: [
@@ -977,6 +1467,113 @@ export const lesson81: Lesson = {
             commonErrors: ["In (c), arithmetic error."],
           },
         },
+        {
+          id: "m8-u8-volume-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table gives the dimensions of a cylinder. According to the table, what is its volume? Give the coefficient of $\\pi$ in cubic units.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cylinder dimensions",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Radius $r$", "$4$ cm"],
+                  ["Height $h$", "$7$ cm"],
+                  ["Volume $V = \\pi r^2 h$", "?"],
+                ],
+              },
+            ],
+            caption: "Use $V = \\pi r^2 h$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Volume (multiple of $\\pi$ cm$^3$)", answer: 112 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Cylinder volume",
+                statement: "$V = \\pi r^2 h$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$V = \\pi(16)(7) = 112\\pi$ cm³.",
+                working: "\\pi(4^2)(7) = 112\\pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the coefficient of $\\pi$.",
+                working: "112",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$112\\pi$ cm³",
+            commonErrors: ["Using $r = 8$ (the diameter) instead of $r = 4$."],
+          },
+        },
+        {
+          id: "m8-u8-volume-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table gives the dimensions of a cone. According to the table, what is its volume?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cone dimensions",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Radius $r$", "$6$ cm"],
+                  ["Height $h$", "$5$ cm"],
+                  ["Volume $V = \\frac{1}{3}\\pi r^2 h$", "?"],
+                ],
+              },
+            ],
+            caption: "Do not forget the $\\frac{1}{3}$ factor.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$180\\pi$ cm³" },
+              { id: "b", text: "$60\\pi$ cm³" },
+              { id: "c", text: "$30\\pi$ cm³" },
+              { id: "d", text: "$360\\pi$ cm³" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Cone volume",
+                statement: "$V = \\frac{1}{3}\\pi r^2 h$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$V = \\frac{1}{3}\\pi(36)(5) = \\frac{1}{3}(180\\pi) = 60\\pi$ cm³.",
+                evidence: "60pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                evidence: "60π",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** $60\\pi$ cm³",
+            commonErrors: ["Using the cylinder formula and forgetting $\\frac{1}{3}$."],
+          },
+        },
       ],
     },
     {
@@ -1008,6 +1605,21 @@ export const lesson81: Lesson = {
           problem:
             "A water tank is a cylinder with radius $3$ m and height $5$ m. Find capacity.",
           solution: "$V = \\pi(9)(5) = 45\\pi \\approx 141.4$ m³.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Water tank dimensions",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Radius $r$", "$3$ m"],
+                  ["Height $h$", "$5$ m"],
+                  ["Capacity $V = \\pi r^2 h$", "$45\\pi$ m$^3$"],
+                ],
+              },
+            ],
+            caption: "$V = \\pi(3^2)(5) = 45\\pi$ m³.",
+          },
         },
       },
       questions: [
@@ -1183,7 +1795,7 @@ export const lesson81: Lesson = {
               { label: "(a) Volume (m³)", answer: 603.19 },
               { label: "(b) Volume ($\\pi$ cm³)", answer: 4188.79 },
               { label: "(c) Volume ($\\pi$ cm³)", answer: 32 },
-              { label: "(d) Volume ($\\pi$)", answer: 96 },
+              { label: "(d) Volume ($\\pi$)", answer: 84 },
             ],
           },
           markscheme: {
@@ -1244,6 +1856,117 @@ export const lesson81: Lesson = {
             finalAnswer:
               "(a) $192\\pi \\approx 603.19$ m³ (b) $\\frac{4000}{3}\\pi \\approx 4188.79$ cm³ (c) $32\\pi$ cm³ (d) $84\\pi$",
             commonErrors: ["In (d), forgetting cone factor."],
+          },
+        },
+        {
+          id: "m8-u8-volume-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table describes a cylindrical fuel tank. According to the table, what is its volume? Give the coefficient of $\\pi$ in cubic meters.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fuel tank dimensions",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Radius $r$", "$2$ m"],
+                  ["Height $h$", "$9$ m"],
+                  ["Volume $V = \\pi r^2 h$", "?"],
+                ],
+              },
+            ],
+            caption: "Capacity is the volume of the cylinder.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Volume (multiple of $\\pi$ m$^3$)", answer: 36 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Cylinder volume",
+                statement: "$V = \\pi r^2 h$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$V = \\pi(4)(9) = 36\\pi$ m³.",
+                working: "\\pi(2^2)(9) = 36\\pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the coefficient of $\\pi$.",
+                working: "36",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$36\\pi$ m³",
+            commonErrors: ["Using $2r = 4$ as the radius."],
+          },
+        },
+        {
+          id: "m8-u8-volume-applications-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table describes a spherical water balloon. According to the table, what is its volume? Choose the correct expression.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Balloon dimensions",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Radius $r$", "$3$ cm"],
+                  ["Volume $V = \\frac{4}{3}\\pi r^3$", "?"],
+                ],
+              },
+            ],
+            caption: "Sphere volume uses $r^3$, not $r^2$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$36\\pi$ cm³" },
+              { id: "b", text: "$12\\pi$ cm³" },
+              { id: "c", text: "$108\\pi$ cm³" },
+              { id: "d", text: "$9\\pi$ cm³" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Sphere volume",
+                statement: "$V = \\frac{4}{3}\\pi r^3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$V = \\frac{4}{3}\\pi(27) = 36\\pi$ cm³.",
+                evidence: "36pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$108\\pi$ is the cylinder value $\\pi r^2 h$ with $h = r$; check the $\\frac{4}{3}$ factor.",
+                evidence: "factor",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State answer.",
+                evidence: "36π",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $36\\pi$ cm³",
+            commonErrors: ["Using $r^2$ or forgetting $\\frac{4}{3}$."],
           },
         },
       ],

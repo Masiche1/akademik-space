@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "edm8-u1",
   code: "1",
   title: "Number",
-  description: "Calculate with negative numbers, powers, roots, HCF and LCM, fractions and percentages, and solve problems involving ratio and proportion.",
+  description:
+    "Calculate with negative numbers, powers, roots, HCF and LCM, fractions and percentages, and solve problems involving ratio and proportion.",
   lessons: [lesson11, lesson12, lesson13],
 };

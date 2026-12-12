@@ -8,6 +8,7 @@ export const unit5: Unit = {
   code: "5",
   number: 5,
   title: "Energetics and Kinetics",
-  description: "Apply enthalpy changes and Hess's law to reaction calculations, measure enthalpy changes by calorimetry, estimate enthalpy from bond enthalpies, and explain reaction rates using collision theory and rate graphs.",
+  description:
+    "Apply enthalpy changes and Hess's law to reaction calculations, measure enthalpy changes by calorimetry, estimate enthalpy from bond enthalpies, and explain reaction rates using collision theory and rate graphs.",
   lessons: [lesson51, lesson52, lesson53],
 };

@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apel-u1",
   code: "1",
   title: "Rhetorical Analysis",
-  description: "Identify and analyze claims, evidence, appeals, and stylistic choices in nonfiction texts.",
+  description:
+    "Identify and analyze claims, evidence, appeals, and stylistic choices in nonfiction texts.",
   lessons: [lesson11, lesson12, lesson13],
 };

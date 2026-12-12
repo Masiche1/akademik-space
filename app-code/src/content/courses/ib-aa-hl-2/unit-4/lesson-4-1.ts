@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { probTree, vennFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson41: Lesson = {
   id: "aahl-u4-lesson-4-1",
@@ -53,6 +54,28 @@ export const lesson41: Lesson = {
           {
             heading: "Building the denominator",
             body: "If $B$ and $B'$ partition the sample space, $\\mathrm{P}(A)=\\mathrm{P}(A \\mid B)\\mathrm{P}(B)+\\mathrm{P}(A \\mid B')\\mathrm{P}(B')$. For three events $B_1, B_2, B_3$ forming a partition there are three terms. A tree diagram makes this visible: multiply along each branch, then add the branches that end in $A$.",
+            figure: probTree({
+              branches: [
+                {
+                  label: "$B$",
+                  p: "$0.3$",
+                  children: [
+                    { label: "$A$", p: "$0.6$" },
+                    { label: "$A'$", p: "$0.4$" },
+                  ],
+                },
+                {
+                  label: "$B'$",
+                  p: "$0.7$",
+                  children: [
+                    { label: "$A$", p: "$0.1$" },
+                    { label: "$A'$", p: "$0.9$" },
+                  ],
+                },
+              ],
+              caption:
+                "$\\mathrm{P}(A)=0.6(0.3)+0.1(0.7)$ — add the branch probabilities that end in $A$.",
+            }),
           },
           {
             heading: "Interpreting the result",
@@ -1196,6 +1219,98 @@ export const lesson41: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u4-bayes-theorem-q15",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 4,
+          stem: "The diagram shows a probability tree for a medical test. A patient has disease $D$ with probability $0.01$. If they have $D$, the test is positive with probability $0.95$; if they do not have $D$, the test is positive with probability $0.02$.",
+          figure: probTree({
+            branches: [
+              {
+                label: "$D$",
+                p: "$0.01$",
+                children: [
+                  { label: "$+$", p: "$0.95$" },
+                  { label: "$-$", p: "$0.05$" },
+                ],
+              },
+              {
+                label: "$D'$",
+                p: "$0.99$",
+                children: [
+                  { label: "$+$", p: "$0.02$" },
+                  { label: "$-$", p: "$0.98$" },
+                ],
+              },
+            ],
+            caption:
+              "Two-stage tree: first whether the patient has $D$, then the test result.",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Find the probability that a randomly chosen patient tests positive.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Find the probability that a patient who tests positive actually has $D$.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Bayes' theorem",
+                statement:
+                  "$\\mathrm{P}(D\\mid +)=\\frac{\\mathrm{P}(+\\mid D)\\mathrm{P}(D)}{\\mathrm{P}(+\\mid D)\\mathrm{P}(D)+\\mathrm{P}(+\\mid D')\\mathrm{P}(D')}$",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Add the two branches ending in $+$: $0.95\\times0.01$ and $0.02\\times0.99$.",
+                working: "0.0095+0.0198",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Evaluate.",
+                working: "$\\mathrm{P}(+)=0.0293$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Apply Bayes: numerator is the $D$ branch.",
+                working: "$\\mathrm{P}(D\\mid+)=\\frac{0.0095}{0.0293}$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Evaluate.",
+                working: "$\\approx0.324$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $0.0293$ (b) $0.324$",
+            commonErrors: [
+              "Answering $0.95$ for part (b) — that is $\\mathrm{P}(+\\mid D)$, not the posterior.",
+              "Dividing by $0.01$ instead of $\\mathrm{P}(+)=0.0293$.",
+            ],
+            examinerNote:
+              "The posterior is only about $32\\%$ despite $95\\%$ sensitivity, because the prior $0.01$ is small — false positives dominate.",
+          },
+        },
       ],
     },
     {
@@ -1208,6 +1323,19 @@ export const lesson41: Lesson = {
           {
             heading: "Equally likely outcomes",
             body: "When all outcomes are equally likely, $\\mathrm{P}(A)=\\frac{n(A)}{n(U)}$. Conditioning on $B$ restricts the sample space to $B$, so $\\mathrm{P}(A \\mid B)=\\frac{n(A \\cap B)}{n(B)}$. The total size of the sample space cancels, so you may count only within $B$.",
+            figure: vennFigure({
+              aLabel: "$A$",
+              bLabel: "$B$",
+              regions: {
+                aOnly: "$n(A\\cap B')$",
+                both: "$n(A\\cap B)$",
+                bOnly: "$n(A'\\cap B)$",
+                neither: "$n(A'\\cap B')$",
+              },
+              universe: "$U$",
+              caption:
+                "Conditioning on $B$ restricts the sample space to the circle $B$: $\\mathrm{P}(A\\mid B)=\\frac{n(A\\cap B)}{n(B)}$.",
+            }),
           },
           {
             heading: "Choosing the counting tool",
@@ -2221,6 +2349,102 @@ export const lesson41: Lesson = {
             commonErrors: [
               "Using $\\binom85$ (choosing 5 men) or $\\binom63$ (wrong split of the 5 places).",
               "Forgetting that exactly 3 men means exactly 2 women.",
+            ],
+          },
+        },
+        {
+          id: "aahl-u4-conditional-counting-q15",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 5,
+          stem: "The table shows letter tiles in a bag. The vowels are $A$ and $E$. Two tiles are drawn at random without replacement.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Tiles in the bag",
+                columns: ["Letter", "Number of tiles"],
+                rows: [
+                  ["$A$", "$3$"],
+                  ["$E$", "$2$"],
+                  ["$B$", "$2$"],
+                  ["$C$", "$2$"],
+                  ["$D$", "$1$"],
+                ],
+              },
+            ],
+            caption:
+              "There are $10$ tiles in total; $5$ are vowels ($A$, $E$) and $5$ are consonants.",
+          },
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Find the probability that at least one of the two tiles is a vowel.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Find the probability that both tiles are vowels, given that at least one is a vowel.",
+              marks: 3,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conditional probability by counting",
+                statement:
+                  "$\\mathrm{P}(X\\mid Y)=\\frac{n(X\\cap Y)}{n(Y)}$ when outcomes are equally likely.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Complement: both consonants. $n(\\text{both consonants})=\\binom52=10$ out of $\\binom{10}{2}=45$.",
+                working: "1-\\frac{10}{45}=\\frac{35}{45}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Simplify.",
+                working: "$\\mathrm{P}(\\geq1\\text{ vowel})=\\frac79$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Both vowels: $n=\\binom52=10$; at least one vowel: $n=45-10=35$.",
+                working: "$\\mathrm{P}=\\frac{10}{35}$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Restrict to the conditional sample space (count only within the conditioning event).",
+                working:
+                  "\\frac{n(\\text{both vowels})}{n(\\geq1\\text{ vowel})}=\\frac{10}{35}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Simplify.",
+                working: "$\\frac27$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $\\frac79$ (b) $\\frac27$",
+            commonErrors: [
+              "Dividing $\\frac{10}{45}$ by $\\frac79$ incorrectly — use counts $10$ and $35$, or equivalently $\\frac{2/9}{7/9}$.",
+              "Counting ordered pairs for part (a) but unordered for part (b) inconsistently.",
             ],
           },
         },

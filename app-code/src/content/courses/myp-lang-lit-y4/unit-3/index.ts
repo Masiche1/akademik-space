@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "myl4u3",
   code: "3",
   title: "Producing Texts",
-  description: "Plan, draft and refine texts across genres — understanding purpose, audience, structure and language conventions for effective writing.",
+  description:
+    "Plan, draft and refine texts across genres — understanding purpose, audience, structure and language conventions for effective writing.",
   lessons: [lesson31, lesson32, lesson33],
 };

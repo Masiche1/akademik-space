@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "eph11-u1",
   code: "1",
   title: "Energy and Solids, Liquids and Gases",
-  description: "Study energy stores, transfers and efficiency, work, power and energy equations, thermal energy transfer, density and pressure, specific heat capacity, changes of state and the gas laws.",
+  description:
+    "Study energy stores, transfers and efficiency, work, power and energy equations, thermal energy transfer, density and pressure, specific heat capacity, changes of state and the gas laws.",
   lessons: [lesson11, lesson12, lesson13],
 };

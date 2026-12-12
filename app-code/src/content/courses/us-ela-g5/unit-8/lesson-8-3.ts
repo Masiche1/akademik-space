@@ -20,7 +20,8 @@ export const lesson83: Lesson = {
     {
       id: "ela5-u8-collaborative-discussion",
       title: "Collaborative discussion",
-      skill: "Participate in group discussions by building on ideas and respecting others.",
+      skill:
+        "Participate in group discussions by building on ideas and respecting others.",
       lesson: {
         sections: [
           {
@@ -33,11 +34,16 @@ export const lesson83: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Discussion", statement: "Turns + build + questions + respect = good discussion." },
+          {
+            name: "Discussion",
+            statement: "Turns + build + questions + respect = good discussion.",
+          },
         ],
         workedExample: {
-          problem: "In a group discussion about a book, how can you contribute effectively?",
-          solution: "**Share your ideas, ask questions about others' views, build on their points, and cite evidence from the text.**",
+          problem:
+            "In a group discussion about a book, how can you contribute effectively?",
+          solution:
+            "**Share your ideas, ask questions about others' views, build on their points, and cite evidence from the text.**",
         },
       },
       questions: [
@@ -47,47 +53,45 @@ export const lesson83: Lesson = {
           totalMarks: 1,
           stem: "In a collaborative discussion, you should...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "dominate the talk"
-                    },
-                    {
-                              "id": "b",
-                              "text": "take turns, build on ideas, ask questions"
-                    },
-                    {
-                              "id": "c",
-                              "text": "stay silent"
-                    },
-                    {
-                              "id": "d",
-                              "text": "disagree always"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "dominate the talk",
+              },
+              {
+                id: "b",
+                text: "take turns, build on ideas, ask questions",
+              },
+              {
+                id: "c",
+                text: "stay silent",
+              },
+              {
+                id: "d",
+                text: "disagree always",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Turns + build + questions."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Turns + build + questions.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "take turns, build on ideas, ask questions",
-          "commonErrors": [
-                    "Poor participation."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Turns + build + questions.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Turns + build + questions.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "take turns, build on ideas, ask questions",
+            commonErrors: ["Poor participation."],
+          },
         },
         {
           id: "ela5-u8-collaborative-discussion-q2",
@@ -95,47 +99,45 @@ export const lesson83: Lesson = {
           totalMarks: 1,
           stem: "'Building on' someone's idea means...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "ignoring it"
-                    },
-                    {
-                              "id": "b",
-                              "text": "adding to or extending it"
-                    },
-                    {
-                              "id": "c",
-                              "text": "changing the subject"
-                    },
-                    {
-                              "id": "d",
-                              "text": "disagreeing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "ignoring it",
+              },
+              {
+                id: "b",
+                text: "adding to or extending it",
+              },
+              {
+                id: "c",
+                text: "changing the subject",
+              },
+              {
+                id: "d",
+                text: "disagreeing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Adding/extending."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Adding/extending.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "adding to or extending it",
-          "commonErrors": [
-                    "Wrong meaning."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Adding/extending.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Adding/extending.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "adding to or extending it",
+            commonErrors: ["Wrong meaning."],
+          },
         },
         {
           id: "ela5-u8-collaborative-discussion-q3",
@@ -143,34 +145,32 @@ export const lesson83: Lesson = {
           totalMarks: 2,
           stem: "Participate in a group discussion. Describe how you built on someone's idea and asked a clarifying question.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Discussion",
-                              "statement": "Contribution + question."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Builds on idea.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Asks question.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'I added to [name]'s point by [idea]; I asked: [question].'**",
-          "commonErrors": [
-                    "Cannot contribute.",
-                    "No question."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Discussion",
+                statement: "Contribution + question.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Builds on idea.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Asks question.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'I added to [name]'s point by [idea]; I asked: [question].'**",
+            commonErrors: ["Cannot contribute.", "No question."],
+          },
         },
         {
           id: "ela5-u8-collaborative-discussion-q4",
@@ -178,47 +178,45 @@ export const lesson83: Lesson = {
           totalMarks: 1,
           stem: "Respecting others in discussion means...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "always agreeing"
-                    },
-                    {
-                              "id": "b",
-                              "text": "valuing different views even if you disagree"
-                    },
-                    {
-                              "id": "c",
-                              "text": "ignoring others"
-                    },
-                    {
-                              "id": "d",
-                              "text": "arguing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "always agreeing",
+              },
+              {
+                id: "b",
+                text: "valuing different views even if you disagree",
+              },
+              {
+                id: "c",
+                text: "ignoring others",
+              },
+              {
+                id: "d",
+                text: "arguing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Value different views."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Value different views.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "valuing different views even if you disagree",
-          "commonErrors": [
-                    "Thinks respect = agreeing."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Value different views.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Value different views.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "valuing different views even if you disagree",
+            commonErrors: ["Thinks respect = agreeing."],
+          },
         },
         {
           id: "ela5-u8-collaborative-discussion-q5",
@@ -226,178 +224,176 @@ export const lesson83: Lesson = {
           totalMarks: 2,
           stem: "Explain how collaborative discussions help groups learn better than individual work.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Discussion",
-                              "statement": "Benefit explained."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Explains benefit.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Gives reasoning.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**Different perspectives, shared ideas, questions clarify understanding — richer learning.**",
-          "commonErrors": [
-                    "Cannot explain.",
-                    "No reasoning."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Discussion",
+                statement: "Benefit explained.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Explains benefit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Gives reasoning.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**Different perspectives, shared ideas, questions clarify understanding — richer learning.**",
+            commonErrors: ["Cannot explain.", "No reasoning."],
+          },
         },
         {
           id: "ela5-u8-collaborative-discussion-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Discussion\" mean?",
+          stem: 'What does the word "Discussion" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Working together."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Talk together."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Add to ideas."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Value others' views."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Working together.",
+              },
+              {
+                id: "b",
+                text: "Talk together.",
+              },
+              {
+                id: "c",
+                text: "Add to ideas.",
+              },
+              {
+                id: "d",
+                text: "Value others' views.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Discussion\" means Talk together."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Discussion\" means Talk together.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Discussion** = Talk together.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Discussion" means Talk together.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Discussion" means Talk together.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Discussion** = Talk together.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela5-u8-collaborative-discussion-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Collaborative\" mean?",
+          stem: 'What does the word "Collaborative" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Add to ideas."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Value others' views."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Support with details."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Working together."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Add to ideas.",
+              },
+              {
+                id: "b",
+                text: "Value others' views.",
+              },
+              {
+                id: "c",
+                text: "Support with details.",
+              },
+              {
+                id: "d",
+                text: "Working together.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Collaborative\" means Working together."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Collaborative\" means Working together.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Collaborative** = Working together.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Collaborative" means Working together.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Collaborative" means Working together.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Collaborative** = Working together.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela5-u8-collaborative-discussion-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Build on\" mean?",
+          stem: 'What does the word "Build on" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Value others' views."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Add to ideas."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Support with details."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Take a turn."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Value others' views.",
+              },
+              {
+                id: "b",
+                text: "Add to ideas.",
+              },
+              {
+                id: "c",
+                text: "Support with details.",
+              },
+              {
+                id: "d",
+                text: "Take a turn.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Build on\" means Add to ideas."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Build on\" means Add to ideas.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Build on** = Add to ideas.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Build on" means Add to ideas.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Build on" means Add to ideas.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Build on** = Add to ideas.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

@@ -430,7 +430,9 @@ export const lesson73: Lesson = {
               },
             ],
             finalAnswer: "2.5m → 3m people in poverty",
-            commonErrors: ["Reporting percentages instead of numbers of people."],
+            commonErrors: [
+              "Reporting percentages instead of numbers of people.",
+            ],
           },
         },
         {
@@ -442,7 +444,10 @@ export const lesson73: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "GDP per capita" },
-              { id: "b", text: "absolute poverty based on minimum basic needs" },
+              {
+                id: "b",
+                text: "absolute poverty based on minimum basic needs",
+              },
               { id: "c", text: "relative poverty within a society" },
               { id: "d", text: "income inequality" },
             ],
@@ -834,7 +839,10 @@ export const lesson73: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "focusing on manufactured exports" },
-              { id: "b", text: "protecting domestic industry to produce goods previously imported" },
+              {
+                id: "b",
+                text: "protecting domestic industry to produce goods previously imported",
+              },
               { id: "c", text: "relying on foreign aid" },
               { id: "d", text: "unrestricted free trade" },
             ],
@@ -886,7 +894,9 @@ export const lesson73: Lesson = {
               },
             ],
             finalAnswer: "$133.1bn (33.1% total growth)",
-            commonErrors: ["Using 10×3=30% simple growth instead of compounding."],
+            commonErrors: [
+              "Using 10×3=30% simple growth instead of compounding.",
+            ],
           },
         },
         {
@@ -897,7 +907,10 @@ export const lesson73: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "growth benefits eventually reach the poor through jobs and higher wages" },
+              {
+                id: "a",
+                text: "growth benefits eventually reach the poor through jobs and higher wages",
+              },
               { id: "b", text: "redistribution is always harmful" },
               { id: "c", text: "poverty is inevitable" },
               { id: "d", text: "growth only helps the rich" },

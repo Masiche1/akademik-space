@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "langab-u3",
   code: "3",
   title: "Simple Interaction",
-  description: "Listen for key information, respond appropriately in conversation and develop basic intercultural awareness.",
+  description:
+    "Listen for key information, respond appropriately in conversation and develop basic intercultural awareness.",
   lessons: [lesson31, lesson32, lesson33],
 };

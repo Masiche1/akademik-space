@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, plantFigure } from "../figures.ts";
 
 export const lesson212: Lesson = {
   id: "edps5-u2-lesson-2-2",
@@ -25,10 +26,12 @@ export const lesson212: Lesson = {
           {
             heading: "Skeletal system",
             body: "206 bones in adult. **Axial skeleton** (skull, spine, ribs) protects organs; **appendicular** (arms, legs) enables movement. Vertebrae protect spinal cord; ribs protect heart/lungs; skull protects brain.",
+            figure: plantFigure({ caption: "Skeletal system" }),
           },
           {
             heading: "Muscle types",
             body: "**Skeletal** (voluntary — move bones), **cardiac** (heart — involuntary), **smooth** (involuntary — organs, blood vessels). Muscles work in antagonistic pairs; only contract.",
+            figure: acctTable(["Key point"], [["Skeletal (voluntary — move bones), cardiac (heart — involuntary), smooth (invol…"],["Muscles work in antagonistic pairs; only contract."]], { caption: "Muscle types" }),
           },
         ],
         keyFormulas: [
@@ -39,6 +42,7 @@ export const lesson212: Lesson = {
         workedExample: {
           problem: "Why can't you control your heartbeat?",
           solution: "Cardiac muscle is involuntary — works automatically.",
+          figure: acctTable(["Key point"], [["Cardiac muscle is involuntary — works automatically."]], { caption: "Why can't you control your heartbeat?" }),
         },
       },
       questions: [
@@ -178,10 +182,12 @@ export const lesson212: Lesson = {
           {
             heading: "Circulation",
             body: "Heart pumps blood through **arteries** (away, oxygenated), **capillaries** (exchange), **veins** (back, deoxygenated). **Pulmonary** circulation: heart→lungs→heart. **Systemic**: heart→body→heart. Double circulation = oxygenated and deoxygenated blood separate.",
+            figure: acctTable(["Key point"], [["Heart pumps blood through arteries (away, oxygenated), capillaries (exchange)…"],["Pulmonary circulation: heart→lungs→heart."],["Systemic: heart→body→heart."],["Double circulation = oxygenated and deoxygenated blood separate."]], { caption: "Circulation" }),
           },
           {
             heading: "Blood components",
             body: "**Red blood cells** (carry oxygen via haemoglobin), **white blood cells** (fight infection), **platelets** (clotting), **plasma** (transports nutrients/waste/hormones).",
+            figure: acctTable(["Key point"], [["Red blood cells (carry oxygen via haemoglobin), white blood cells (fight infect…"]], { caption: "Blood components" }),
           },
         ],
         keyFormulas: [
@@ -192,6 +198,7 @@ export const lesson212: Lesson = {
         workedExample: {
           problem: "Why is blood bright red in arteries?",
           solution: "Oxygenated haemoglobin makes blood bright red.",
+          figure: acctTable(["Key point"], [["Oxygenated haemoglobin makes blood bright red."]], { caption: "Why is blood bright red in arteries?" }),
         },
       },
       questions: [
@@ -326,6 +333,43 @@ export const lesson212: Lesson = {
             finalAnswer:
               "Blood goes heart→lungs→heart (pulmonary) then heart→body→heart (systemic) — separate circuits keep oxygenated blood efficient",
             commonErrors: ["No two circuits."],
+          },
+        },
+        {
+          id: "edps5-u2-ci-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Skeleton, Muscles and Circulation — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -9,7 +9,8 @@ export const mypLangLitY5: Course = {
   shortTitle: "Lang & Lit MYP 5",
   grade: "MYP 5",
   framework: "IB Middle Years Programme — Language and Literature",
-  description: "Advanced MYP Language and Literature: analyse complex literary and non-literary texts, examine how language constructs meaning, power and identity, and produce sophisticated texts across genres.",
+  description:
+    "Advanced MYP Language and Literature: analyse complex literary and non-literary texts, examine how language constructs meaning, power and identity, and produce sophisticated texts across genres.",
   myp: { subject: "language-lit", year: 5 },
   units: [unit1, unit2, unit3],
 };

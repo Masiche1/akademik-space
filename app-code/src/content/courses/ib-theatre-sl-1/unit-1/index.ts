@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "theatre-u1",
   code: "1",
   title: "Theatre Making and Performance",
-  description: "Develop performance skills across physical theatre, voice and speech, ensemble work and improvisation.",
+  description:
+    "Develop performance skills across physical theatre, voice and speech, ensemble work and improvisation.",
   lessons: [lesson11, lesson12, lesson13],
 };

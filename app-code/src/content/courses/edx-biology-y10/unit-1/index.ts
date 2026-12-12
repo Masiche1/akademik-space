@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "ebi10-u1",
   code: "1",
   title: "Organisms and Life Processes",
-  description: "Study the characteristics and variety of living organisms, cell structure and stem cells, biological molecules and enzymes, and how substances move by diffusion, osmosis and active transport.",
+  description:
+    "Study the characteristics and variety of living organisms, cell structure and stem cells, biological molecules and enzymes, and how substances move by diffusion, osmosis and active transport.",
   lessons: [lesson11, lesson12, lesson13],
 };

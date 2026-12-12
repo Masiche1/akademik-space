@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson91: Lesson = {
   id: "cial-m-u9-lesson-9-1",
@@ -7,10 +8,22 @@ export const lesson91: Lesson = {
   goal: "I CAN solve kinematics problems using differentiation and integration.",
   standards: ["Cambridge A Level Mathematics 9709: kinematics"],
   vocabulary: [
-    { term: "Displacement", definition: "Change in position; a vector quantity." },
-    { term: "Velocity", definition: "$v = \\frac{ds}{dt}$; rate of change of displacement." },
-    { term: "Acceleration", definition: "$a = \\frac{dv}{dt} = \\frac{d^2s}{dt^2}$." },
-    { term: "Initial conditions", definition: "Given values of v and s at t = 0 used to find constants." },
+    {
+      term: "Displacement",
+      definition: "Change in position; a vector quantity.",
+    },
+    {
+      term: "Velocity",
+      definition: "$v = \\frac{ds}{dt}$; rate of change of displacement.",
+    },
+    {
+      term: "Acceleration",
+      definition: "$a = \\frac{dv}{dt} = \\frac{d^2s}{dt^2}$.",
+    },
+    {
+      term: "Initial conditions",
+      definition: "Given values of v and s at t = 0 used to find constants.",
+    },
   ],
   concepts: [
     {
@@ -31,6 +44,23 @@ export const lesson91: Lesson = {
           {
             heading: "Variable acceleration",
             body: "When a is not constant, calculus is essential: $v = \\int a\\,dt + c_1$, $s = \\int v\\,dt + c_2$. Find when v = 0 for maximum displacement; integrate |v| for total distance.",
+            figure: graphFigure({
+              x: [0, 4],
+              y: [-1.5, 4],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: -4, c: 3 },
+                  label: "$v=t^2-4t+3$",
+                },
+              ],
+              points: [
+                { at: [1, 0], label: "$(1,0)$", labelOffset: [0.4, -0.5] },
+                { at: [3, 0], label: "$(3,0)$", labelOffset: [0.4, -0.5] },
+              ],
+              caption:
+                "A $v$–$t$ curve crossing the $t$-axis: $v$ changes sign at $t=1$ and $t=3$, so displacement and distance differ.",
+            }),
           },
         ],
         keyFormulas: [
@@ -46,6 +76,22 @@ export const lesson91: Lesson = {
             "A particle has $a = 12t - 6$. Given $v(0)=0$ and $s(0)=0$, find v and s.",
           solution:
             "$v = \\int(12t-6)dt = 6t^2 - 6t$. $s = \\int(6t^2-6t)dt = 2t^3 - 3t^2$.",
+          figure: graphFigure({
+            x: [0, 2],
+            y: [-1.5, 13],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 6, b: -6, c: 0 },
+                label: "$v=6t^2-6t$",
+              },
+            ],
+            points: [
+              { at: [2, 12], label: "$(2,12)$", labelOffset: [0.6, -0.6] },
+            ],
+            caption:
+              "$v=6t^2-6t$ is negative for $0<t<1$, so the particle first moves backwards.",
+          }),
         },
       },
       questions: [
@@ -253,7 +299,8 @@ export const lesson91: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$v = \\int 4t\\,dt + 1 = 2t^2 + 1$; $v(2) = 8 + 1 = 9$ m/s.",
+                reasoning:
+                  "$v = \\int 4t\\,dt + 1 = 2t^2 + 1$; $v(2) = 8 + 1 = 9$ m/s.",
                 marks: 1,
                 markCode: "M",
               },
@@ -284,12 +331,14 @@ export const lesson91: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$v = \\int 3t^2\\,dt - 2 = t^3 - 2$; $v(2) = 8 - 2 = 6$ m/s.",
+                reasoning:
+                  "$v = \\int 3t^2\\,dt - 2 = t^3 - 2$; $v(2) = 8 - 2 = 6$ m/s.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$t^3 - 2 = 0 \\Rightarrow t = \\sqrt[3]{2} \\approx 1.26$ s.",
+                reasoning:
+                  "$t^3 - 2 = 0 \\Rightarrow t = \\sqrt[3]{2} \\approx 1.26$ s.",
                 marks: 1,
                 markCode: "A",
               },
@@ -314,12 +363,14 @@ export const lesson91: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$v = 2(t-1)(t-3) = 0 \\Rightarrow t = 1$ or $t = 3$.",
+                reasoning:
+                  "$v = 2(t-1)(t-3) = 0 \\Rightarrow t = 1$ or $t = 3$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$s = \\int(2t^2-8t+6)dt = \\frac{2}{3}t^3 - 4t^2 + 6t$.",
+                reasoning:
+                  "$s = \\int(2t^2-8t+6)dt = \\frac{2}{3}t^3 - 4t^2 + 6t$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -364,13 +415,16 @@ export const lesson91: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$v = 3t^2 - 6t = 3t(t-2) = 0 \\Rightarrow t = 0$ or $t = 2$; positive nonzero value is $t = 2$.",
+                reasoning:
+                  "$v = 3t^2 - 6t = 3t(t-2) = 0 \\Rightarrow t = 0$ or $t = 2$; positive nonzero value is $t = 2$.",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "**(a)** $t = 2$",
-            commonErrors: ["Answering t = 0 when a positive value is required."],
+            commonErrors: [
+              "Answering t = 0 when a positive value is required.",
+            ],
           },
         },
         {
@@ -423,12 +477,14 @@ export const lesson91: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$v = (t-1)(t-3) = 0 \\Rightarrow t = 1$ or $t = 3$.",
+                reasoning:
+                  "$v = (t-1)(t-3) = 0 \\Rightarrow t = 1$ or $t = 3$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$s = \\int(t^2-4t+3)dt = \\frac{t^3}{3} - 2t^2 + 3t$.",
+                reasoning:
+                  "$s = \\int(t^2-4t+3)dt = \\frac{t^3}{3} - 2t^2 + 3t$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -438,12 +494,14 @@ export const lesson91: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$s(3) = 9 - 18 + 9 = 0$ m, so the particle returns to the origin at $t = 3$ s.",
+                reasoning:
+                  "$s(3) = 9 - 18 + 9 = 0$ m, so the particle returns to the origin at $t = 3$ s.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Both rest times and displacements stated correctly.",
+                reasoning:
+                  "Both rest times and displacements stated correctly.",
                 marks: 1,
                 markCode: "A",
               },
@@ -463,7 +521,10 @@ export const lesson91: Lesson = {
             choices: [
               { id: "a", text: "Using $v = u + at$ only" },
               { id: "b", text: "Integrating $v\\,dt$ over the whole interval" },
-              { id: "c", text: "Integrating $|v|\\,dt$, or summing the magnitudes of the signed areas under the $v$–$t$ graph" },
+              {
+                id: "c",
+                text: "Integrating $|v|\\,dt$, or summing the magnitudes of the signed areas under the $v$–$t$ graph",
+              },
               { id: "d", text: "Differentiating $s$ once" },
             ],
             correctChoiceId: "c",
@@ -473,12 +534,14 @@ export const lesson91: Lesson = {
               {
                 kind: "technique",
                 name: "Distance vs displacement",
-                statement: "Distance = integral of |v|; displacement = integral of v.",
+                statement:
+                  "Distance = integral of |v|; displacement = integral of v.",
               },
             ],
             steps: [
               {
-                reasoning: "Integrating $v$ gives displacement; where v changes sign, areas must be taken as positive to get distance.",
+                reasoning:
+                  "Integrating $v$ gives displacement; where v changes sign, areas must be taken as positive to get distance.",
                 marks: 1,
                 markCode: "M",
               },
@@ -538,7 +601,8 @@ export const lesson91: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$18 - 2t^2 = 0 \\Rightarrow t^2 = 9 \\Rightarrow t = 3$ s (positive).",
+                reasoning:
+                  "$18 - 2t^2 = 0 \\Rightarrow t^2 = 9 \\Rightarrow t = 3$ s (positive).",
                 marks: 1,
                 markCode: "M",
               },
@@ -563,8 +627,7 @@ export const lesson91: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Rest at $t=3$ s, $s=36$ m; $s(1)=\\frac{52}{3}$ m",
+            finalAnswer: "Rest at $t=3$ s, $s=36$ m; $s(1)=\\frac{52}{3}$ m",
             commonErrors: ["Forgetting to take the positive root only."],
           },
         },
@@ -593,7 +656,8 @@ export const lesson91: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Substituting $t = 0$ gives $c = v(0)$, the initial velocity.",
+                reasoning:
+                  "Substituting $t = 0$ gives $c = v(0)$, the initial velocity.",
                 marks: 1,
                 markCode: "M",
               },
@@ -665,7 +729,8 @@ export const lesson91: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$12t^2 - 6t = 6t(2t-1) = 0 \\Rightarrow t = 0$ or $t = \\frac{1}{2}$ s.",
+                reasoning:
+                  "$12t^2 - 6t = 6t(2t-1) = 0 \\Rightarrow t = 0$ or $t = \\frac{1}{2}$ s.",
                 marks: 1,
                 markCode: "M",
               },
@@ -685,6 +750,139 @@ export const lesson91: Lesson = {
             commonErrors: ["Dropping the t = 0 solution without comment."],
           },
         },
+        {
+          id: "cial-m-u9-kin-q17",
+          difficulty: "challenge",
+          totalMarks: 5,
+          stem: "The $v$–$t$ graph shows a particle with velocity $v = t^2 - 4t + 3$ for $0 \\leq t \\leq 4$ and $s(0) = 0$. Find the total distance travelled between $t = 0$ and $t = 4$.",
+          figure: graphFigure({
+            x: [0, 4],
+            y: [-1.5, 4],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: -4, c: 3 },
+                label: "$v=t^2-4t+3$",
+              },
+            ],
+            points: [
+              { at: [1, 0], label: "$(1,0)$", labelOffset: [0.4, -0.5] },
+              { at: [3, 0], label: "$(3,0)$", labelOffset: [0.4, -0.5] },
+            ],
+            caption:
+              "$v$ is negative between $t=1$ and $t=3$, so distance needs $\\int|v|\\,dt$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Distance vs displacement",
+                statement:
+                  "Distance = $\\int |v|\\,dt$; split at the zeros of $v$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$s(t) = \\int (t^2-4t+3)\\,dt = \\frac{t^3}{3} - 2t^2 + 3t$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Zeros of $v$ at $t=1$ and $t=3$ split the interval into three parts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$s(1)=\\frac43$, $s(3)=0$, $s(4)=\\frac43$; signed areas $\\frac43$, $-\\frac43$, $\\frac43$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Distance $= \\frac43+\\frac43+\\frac43 = 4$ m.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Answer: $4$ m (note displacement is only $\\frac43$ m).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "4 m",
+            commonErrors: [
+              "Answering $\\frac43$ m — that is the displacement, not the distance.",
+            ],
+          },
+        },
+        {
+          id: "cial-m-u9-kin-q18",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows the velocity of a particle: it increases linearly from $0$ to $6$ m/s in $3$ s, then decreases linearly back to $0$ in a further $3$ s. Find the displacement at $t = 6$ and the acceleration during the first $3$ s.",
+          figure: graphFigure({
+            x: [0, 7],
+            y: [0, 8],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [3, 6],
+                  [6, 0],
+                ],
+                label: "$v$ (m/s)",
+              },
+            ],
+            points: [{ at: [3, 6], label: "$(3,6)$", labelOffset: [0.5, 0.4] }],
+            caption:
+              "Displacement = area of the triangle; acceleration = gradient of each straight section.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "s(6)", answer: 18, unit: "m" },
+              { label: "a", answer: 2, unit: "m/s²" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Motion graphs",
+                statement:
+                  "Area under $v$–$t$ = displacement; gradient = acceleration.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Area of triangle $= \\frac12 \\times 6 \\times 6 = 18$ m, so $s(6) = 18$ m.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Gradient on $[0,3]$: $\\frac{6-0}{3-0} = 2$ m/s².",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Answers: $s(6) = 18$ m; $a = 2$ m/s² for $0 \\leq t < 3$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$s(6) = 18$ m; $a = 2$ m/s²",
+            commonErrors: [
+              "Using the whole $6$ s base with height $6$ (giving $36$ m) instead of the triangle area.",
+            ],
+          },
+        },
       ],
     },
   ],
@@ -694,8 +892,14 @@ export const lesson91: Lesson = {
       title: "Kinematics — revision notes",
       summary: "Calculus approach to kinematics.",
       sections: [
-        { heading: "Kinematics", body: "$a=dv/dt$, $v=ds/dt$. Integrate a→v→s with constants from initial conditions. SUVAT for constant acceleration." },
-        { heading: "Exam checklist", body: "Find intersections before area. Check which curve is on top. Include units. Use initial conditions for constants." },
+        {
+          heading: "Kinematics",
+          body: "$a=dv/dt$, $v=ds/dt$. Integrate a→v→s with constants from initial conditions. SUVAT for constant acceleration.",
+        },
+        {
+          heading: "Exam checklist",
+          body: "Find intersections before area. Check which curve is on top. Include units. Use initial conditions for constants.",
+        },
       ],
     },
   ],

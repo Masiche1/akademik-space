@@ -6,6 +6,7 @@ export const unit4: Unit = {
   id: "apgov-u4",
   code: "4",
   title: "Civil Rights, Civil Liberties, and Public Policy",
-  description: "Civil rights movements, policy processes, and contemporary issues.",
+  description:
+    "Civil rights movements, policy processes, and contemporary issues.",
   lessons: [lesson41, lesson42],
 };

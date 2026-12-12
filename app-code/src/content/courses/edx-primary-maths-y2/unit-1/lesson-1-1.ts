@@ -41,6 +41,74 @@ export const lesson11: Lesson = {
           {
             heading: "Counting in 3s and 4s",
             body: "In 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 — the times tables of 3. In 4s: 4, 8, 12, 16, 20, 24, 28, 32. Look for the pattern: each step adds the same amount. A number sequence like 12, 16, 20, 24 counts in 4s.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 26], y: [-2, 2] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-1, 0],
+                    [25, 0],
+                  ],
+                },
+                { t: "point", at: [4, 0] },
+                { t: "point", at: [8, 0] },
+                { t: "point", at: [12, 0] },
+                { t: "point", at: [16, 0] },
+                { t: "point", at: [20, 0] },
+                { t: "point", at: [24, 0] },
+                {
+                  t: "label",
+                  at: [4, 0],
+                  text: "4",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [8, 0],
+                  text: "8",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [12, 0],
+                  text: "12",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [16, 0],
+                  text: "16",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [20, 0],
+                  text: "20",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [24, 0],
+                  text: "24",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [14, 0.4],
+                  text: "each jump is +4",
+                  anchor: "middle",
+                },
+              ],
+              caption: "Counting in 4s — every step adds 4.",
+            },
           },
           {
             heading: "Finding the step",
@@ -60,6 +128,59 @@ export const lesson11: Lesson = {
         workedExample: {
           problem: "Continue the sequence: 15, 20, 25, __, 35.",
           solution: "Step is +5 (counting in 5s). Missing number = 30.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 37], y: [-2, 2] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-1, 0],
+                  [36, 0],
+                ],
+              },
+              { t: "point", at: [15, 0] },
+              { t: "point", at: [20, 0] },
+              { t: "point", at: [25, 0] },
+              { t: "point", at: [30, 0] },
+              { t: "point", at: [35, 0] },
+              {
+                t: "label",
+                at: [15, 0],
+                text: "15",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [20, 0],
+                text: "20",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [25, 0],
+                text: "25",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [30, 0],
+                text: "?",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [35, 0],
+                text: "35",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -233,6 +354,151 @@ export const lesson11: Lesson = {
             commonErrors: ["Miscounting which term is the 8th."],
           },
         },
+        {
+          id: "edpm2-u1-count-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line shows a sequence counting in steps. What number is missing at the dot marked ?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 31], y: [-2, 2] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-1, 0],
+                  [30, 0],
+                ],
+              },
+              { t: "point", at: [6, 0] },
+              { t: "point", at: [10, 0] },
+              { t: "point", at: [14, 0] },
+              { t: "point", at: [18, 0] },
+              { t: "point", at: [22, 0] },
+              { t: "point", at: [26, 0] },
+              {
+                t: "label",
+                at: [6, 0],
+                text: "6",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [10, 0],
+                text: "10",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [14, 0],
+                text: "?",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [18, 0],
+                text: "18",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [22, 0],
+                text: "22",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [26, 0],
+                text: "26",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "15" },
+              { id: "b", text: "16" },
+              { id: "c", text: "17" },
+              { id: "d", text: "14" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Counting in steps",
+                statement: "The sequence 6, 10, ?, 18, 22, 26 counts in 4s.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "6 → 10 → ? → 18: step is +4, so ? = 14.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** 14",
+            commonErrors: ["Counting from the wrong end of the sequence."],
+          },
+        },
+        {
+          id: "edpm2-u1-count-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows a number sequence. What is the next term after 24?",
+          figure: {
+            kind: "graph",
+            x: [0, 7],
+            y: [0, 30],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 4],
+                  [2, 8],
+                  [3, 12],
+                  [4, 16],
+                  [5, 20],
+                  [6, 24],
+                ],
+                color: "#2563eb",
+                label: "sequence",
+              },
+            ],
+            caption: "Each point is one term of the sequence.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Next term", answer: 28, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Number sequences",
+                statement: "The sequence counts in 4s.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each term is 4 more than the last: 24 + 4 = 28.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 28.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "28",
+            commonErrors: ["Adding 2 or 5 instead of spotting the +4 rule."],
+          },
+        },
       ],
     },
     {
@@ -249,6 +515,22 @@ export const lesson11: Lesson = {
           {
             heading: "Partitioning in different ways",
             body: "You can partition a number in many ways: 67 = 60 + 7, but also 67 = 50 + 17 or 40 + 27. For place value work, always use tens and ones: 67 = 60 + 7. To make a number, combine tens and ones: 4 tens and 6 ones = 46.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Partitioning 67",
+                  columns: ["Tens", "Ones", "Partition"],
+                  rows: [
+                    ["6", "7", "$67 = 60 + 7$"],
+                    ["5", "17", "$67 = 50 + 17$"],
+                    ["4", "27", "$67 = 40 + 27$"],
+                  ],
+                },
+              ],
+              caption:
+                "The same number can be split in different ways — tens and ones is the place value way.",
+            },
           },
           {
             heading: "Comparing numbers to 100",
@@ -265,6 +547,18 @@ export const lesson11: Lesson = {
         workedExample: {
           problem: "Partition 74 and compare it with 47.",
           solution: "74 = 70 + 4. 74 > 47 because 7 tens > 4 tens.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number", "Tens", "Ones", "Partition"],
+                rows: [
+                  ["74", "7", "4", "$74 = 70 + 4$"],
+                  ["47", "4", "7", "$47 = 40 + 7$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -449,6 +743,94 @@ export const lesson11: Lesson = {
             finalAnswer:
               "70 + 4; last season by 27; 4 tens 7 ones and 7 tens 4 ones",
             commonErrors: ["Swapping tens and ones when writing in words."],
+          },
+        },
+        {
+          id: "edpm2-u1-pv-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows how numbers are made of tens and ones. Which number is made of 8 tens and 5 ones?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number", "Tens", "Ones"],
+                rows: [
+                  ["58", "5", "8"],
+                  ["85", "8", "5"],
+                  ["80", "8", "0"],
+                  ["805", "8", "5"],
+                ],
+              },
+            ],
+            caption: "Find the row with 8 tens and 5 ones.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "58" },
+              { id: "b", text: "85" },
+              { id: "c", text: "80" },
+              { id: "d", text: "805" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Place value",
+                statement: "8 tens = 80 and 5 ones = 5, so the number is 85.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "8 tens and 5 ones make 85.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 85",
+            commonErrors: ["Choosing 58 — swapping tens and ones."],
+          },
+        },
+        {
+          id: "edpm2-u1-pv-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The chart shows the tens and ones of a mystery number. Write the number.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Tens", "Ones"],
+                rows: [["3", "9"]],
+              },
+            ],
+            caption: "3 tens and 9 ones.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number", answer: 39, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Partition",
+                statement: "Number = tens × 10 + ones = 30 + 9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 tens = 30, plus 9 ones = 39.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 39.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "39",
+            commonErrors: ["Writing 93 — putting ones first."],
           },
         },
       ],

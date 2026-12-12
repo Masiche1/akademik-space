@@ -8,6 +8,7 @@ export const unit5: Unit = {
   code: "5",
   number: 5,
   title: "Ecology",
-  description: "Model population growth with exponential and logistic equations, analyse limiting factors and community interactions including trophic structure, and quantify nutrient cycling and the processes of ecological succession.",
+  description:
+    "Model population growth with exponential and logistic equations, analyse limiting factors and community interactions including trophic structure, and quantify nutrient cycling and the processes of ecological succession.",
   lessons: [lesson51, lesson52, lesson53],
 };

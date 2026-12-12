@@ -422,7 +422,11 @@ export const lesson410: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "The five-part extended answer frame.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The five-part extended answer frame.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Define→for→against→complicating→judgement",
             commonErrors: ["Omitting the complicating-factors paragraph."],
@@ -444,12 +448,14 @@ export const lesson410: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Each claim is followed by 'for example…' linking it to reasoning.",
+                reasoning:
+                  "Each claim is followed by 'for example…' linking it to reasoning.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Avoids detached evidence lists that don't support points.",
+                reasoning:
+                  "Avoids detached evidence lists that don't support points.",
                 marks: 1,
                 markCode: "A",
               },
@@ -476,9 +482,7 @@ export const lesson410: Lesson = {
                 statement: "Evidence paragraphs/total.",
               },
             ],
-            steps: [
-              { reasoning: "3/5 x 100 = 60%.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "3/5 x 100 = 60%.", marks: 1, markCode: "A" }],
             finalAnswer: "60%",
             commonErrors: ["Treating judgement-only paragraphs as evidence."],
           },
@@ -500,9 +504,7 @@ export const lesson410: Lesson = {
                 statement: "Elements covered/required.",
               },
             ],
-            steps: [
-              { reasoning: "4/5 x 100 = 80%.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "4/5 x 100 = 80%.", marks: 1, markCode: "A" }],
             finalAnswer: "80%",
             commonErrors: ["Missing the judgement paragraph."],
           },
@@ -528,7 +530,8 @@ export const lesson410: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Links the example directly to the claim being made.",
+                reasoning:
+                  "Links the example directly to the claim being made.",
                 marks: 1,
                 markCode: "M",
               },
@@ -564,12 +567,14 @@ export const lesson410: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "P2-3: evidence for sanctions and for engagement with cases.",
+                reasoning:
+                  "P2-3: evidence for sanctions and for engagement with cases.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "P4: complicating factors — regime type, multilateral vs unilateral.",
+                reasoning:
+                  "P4: complicating factors — regime type, multilateral vs unilateral.",
                 marks: 1,
                 markCode: "M",
               },
@@ -581,7 +586,9 @@ export const lesson410: Lesson = {
             ],
             finalAnswer:
               "Five-paragraph plan covering both instruments' mechanisms, counter-evidence and a qualified combination judgement.",
-            commonErrors: ["Planning only one paragraph per side without evaluation."],
+            commonErrors: [
+              "Planning only one paragraph per side without evaluation.",
+            ],
           },
         },
       ],
@@ -947,7 +954,11 @@ export const lesson410: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Completing all parts maximises marks.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Completing all parts maximises marks.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Complete all parts over perfecting one",
             commonErrors: ["Over-investing time in a single question."],
@@ -974,7 +985,8 @@ export const lesson410: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Ensure every sub-part of multi-part questions is addressed.",
+                reasoning:
+                  "Ensure every sub-part of multi-part questions is addressed.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1026,7 +1038,11 @@ export const lesson410: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "150/6 = 25 words per mark.", marks: 1, markCode: "A" },
+              {
+                reasoning: "150/6 = 25 words per mark.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "25 words per mark",
             commonErrors: ["Dividing marks by words instead."],
@@ -1048,17 +1064,20 @@ export const lesson410: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Structure guarantees each required element is present.",
+                reasoning:
+                  "Structure guarantees each required element is present.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Polish wastes time that could earn more marks elsewhere.",
+                reasoning:
+                  "Polish wastes time that could earn more marks elsewhere.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Markers reward coverage and evaluation, not prose style.",
+                reasoning:
+                  "Markers reward coverage and evaluation, not prose style.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1084,22 +1103,26 @@ export const lesson410: Lesson = {
             ],
             steps: [
               {
-                reasoning: "For: jobs, services, economies of scale, innovation.",
+                reasoning:
+                  "For: jobs, services, economies of scale, innovation.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: slums, congestion, inequality, environmental costs.",
+                reasoning:
+                  "Against: slums, congestion, inequality, environmental costs.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Complicating: managed vs unplanned urbanisation differs.",
+                reasoning:
+                  "Complicating: managed vs unplanned urbanisation differs.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Qualified judgement: positive only with planning/infrastructure.",
+                reasoning:
+                  "Qualified judgement: positive only with planning/infrastructure.",
                 marks: 1,
                 markCode: "A",
               },

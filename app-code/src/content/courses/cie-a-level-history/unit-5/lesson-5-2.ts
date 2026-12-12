@@ -354,9 +354,22 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Economic exhaustion — war costs drained resources.", marks: 1, markCode: "M" },
-              { reasoning: "Military overstretch — forces committed globally.", marks: 1, markCode: "M" },
-              { reasoning: "Political pressure — independence movement too strong to suppress.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Economic exhaustion — war costs drained resources.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Military overstretch — forces committed globally.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Political pressure — independence movement too strong to suppress.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "War bankruptcy, military overstretch and an ungovernable nationalist movement forced Britain to accept transfer of power in 1947.",
@@ -378,10 +391,30 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "East Pakistan grievances — distance, language, economic neglect.", marks: 1, markCode: "M" },
-              { reasoning: "Indian intervention supported Bengali independence struggle.", marks: 1, markCode: "M" },
-              { reasoning: "Result: East Pakistan became independent Bangladesh.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: showed 1947 partition remained unfinished business.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "East Pakistan grievances — distance, language, economic neglect.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Indian intervention supported Bengali independence struggle.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Result: East Pakistan became independent Bangladesh.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: showed 1947 partition remained unfinished business.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "1971 war proved partition's borders were unstable — East Pakistan seceded as Bangladesh, showing the 1947 settlement was incomplete.",
@@ -403,10 +436,30 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Gandhi: mass non-violent mobilisation for united India.", marks: 1, markCode: "M" },
-              { reasoning: "Jinnah: led Muslim League demanding separate Pakistan.", marks: 1, markCode: "M" },
-              { reasoning: "Both weakened British control but pulled in opposite directions.", marks: 1, markCode: "M" },
-              { reasoning: "Outcome: independence achieved but at cost of partition.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Gandhi: mass non-violent mobilisation for united India.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Jinnah: led Muslim League demanding separate Pakistan.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both weakened British control but pulled in opposite directions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Outcome: independence achieved but at cost of partition.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Gandhi united Indians against colonialism; Jinnah divided them over religion — together they won independence but also partition.",
@@ -428,9 +481,24 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Inevitability case: rising Hindu-Muslim tensions and Muslim League strength.", marks: 1, markCode: "M" },
-              { reasoning: "Alternative case: united India was possible; partition was a political choice.", marks: 1, markCode: "M" },
-              { reasoning: "Historiography: scholars debate how much was inevitable vs contingent.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Inevitability case: rising Hindu-Muslim tensions and Muslim League strength.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Alternative case: united India was possible; partition was a political choice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Historiography: scholars debate how much was inevitable vs contingent.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
@@ -708,7 +776,10 @@ export const lesson52: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A trade union" },
-              { id: "b", text: "The National Liberation Front — the independence movement" },
+              {
+                id: "b",
+                text: "The National Liberation Front — the independence movement",
+              },
               { id: "c", text: "A colonial militia" },
               { id: "d", text: "A French political party" },
             ],
@@ -731,7 +802,11 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Pieds-noirs", statement: "French settlers." },
+              {
+                kind: "definition",
+                name: "Pieds-noirs",
+                statement: "French settlers.",
+              },
             ],
             steps: [
               { reasoning: "Definition correct.", marks: 1, markCode: "M" },
@@ -757,9 +832,22 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Large settler population with political power.", marks: 1, markCode: "M" },
-              { reasoning: "Mau Mau uprising met brutal suppression.", marks: 1, markCode: "M" },
-              { reasoning: "Negotiated transfer came only after prolonged conflict.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Large settler population with political power.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Mau Mau uprising met brutal suppression.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Negotiated transfer came only after prolonged conflict.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Kenya's large European settler community resisted fiercely; the Mau Mau uprising was suppressed violently before independence in 1963.",
@@ -781,10 +869,29 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "First sub-Saharan independence 1957 — proof it was possible.", marks: 1, markCode: "M" },
-              { reasoning: "Achieved without war — 'positive action' then negotiation.", marks: 1, markCode: "M" },
-              { reasoning: "Nkrumah's pan-African leadership inspired other movements.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: demonstrated viable path to freedom.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "First sub-Saharan independence 1957 — proof it was possible.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Achieved without war — 'positive action' then negotiation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Nkrumah's pan-African leadership inspired other movements.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Conclusion: demonstrated viable path to freedom.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Ghana showed independence could be won peacefully and quickly — Nkrumah's success made him a pan-African icon and inspired movements across the continent.",
@@ -806,10 +913,30 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Ghana: negotiated transfer 1957 with minimal violence.", marks: 1, markCode: "M" },
-              { reasoning: "Algeria: eight-year guerrilla war 1954-62 against French settlers.", marks: 1, markCode: "M" },
-              { reasoning: "Key difference: settler population size and colonial status.", marks: 1, markCode: "M" },
-              { reasoning: "Outcome: Algeria's war left deeper scars and a larger death toll.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ghana: negotiated transfer 1957 with minimal violence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Algeria: eight-year guerrilla war 1954-62 against French settlers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Key difference: settler population size and colonial status.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Outcome: Algeria's war left deeper scars and a larger death toll.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Ghana won independence through negotiation; Algeria through an eight-year war — settler colonies always meant bloodier decolonisation.",
@@ -831,9 +958,24 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Political success: almost all colonies gained independence within two decades.", marks: 1, markCode: "M" },
-              { reasoning: "Economic failure: neocolonial dependence and underdevelopment persisted.", marks: 1, markCode: "M" },
-              { reasoning: "Conflict: coups, civil wars and resource struggles followed independence.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Political success: almost all colonies gained independence within two decades.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Economic failure: neocolonial dependence and underdevelopment persisted.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conflict: coups, civil wars and resource struggles followed independence.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson51: Lesson = {
   id: "cipum-u5-lesson-5-1",
@@ -47,14 +48,64 @@ export const lesson51: Lesson = {
         sections: [
           {
             heading: "Conditional probability and Bayes",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Bayes setup",
+                  columns: ["Quantity", "Meaning"],
+                  rows: [
+                    ["$P(A|B)$", "probability of $A$ given $B$"],
+                    ["$P(B|A)$", "probability of $B$ given $A$"],
+                    ["Bayes", "$P(A|B)=\\frac{P(B|A)P(A)}{P(B)}$"],
+                  ],
+                },
+              ],
+            },
             body: "P(A|B) = P(A∩B)/P(B). For independent events, P(A|B) = P(A). Bayes' theorem reverses conditioning: P(A|B) = P(B|A)P(A)/P(B). Use a tree diagram or table to organise multi-stage probabilities — always check that probabilities sum to 1.",
           },
           {
             heading: "Discrete distributions",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Probability distribution of $X$",
+                  columns: ["$x$", "$P(X=x)$", "$xP(X=x)$"],
+                  rows: [
+                    ["$0$", "$0.2$", "$0$"],
+                    ["$1$", "$0.3$", "$0.3$"],
+                    ["$2$", "$0.5$", "$1.0$"],
+                    ["Total", "$1.0$", "$E(X)=1.3$"],
+                  ],
+                },
+              ],
+            },
             body: "For discrete random variable X with P(X = x): E(X) = Σx·P(x); Var(X) = Σx²·P(x) − E(X)²; E(aX + b) = aE(X) + b; Var(aX + b) = a²Var(X). Check that ΣP(x) = 1 before computing — an invalid distribution is a common error.",
           },
           {
             heading: "Continuous distributions",
+            figure: graphFigure({
+              x: [-1, 5],
+              y: [0, 1.2],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-1, 0],
+                    [0, 0],
+                    [1, 0.8],
+                    [2, 0.8],
+                    [3, 0],
+                    [5, 0],
+                  ],
+                  label: "pdf $f(x)$",
+                },
+              ],
+              caption: "$P(a<X<b)=\\int_a^b f(x)\\,dx$ — area under the pdf.",
+            }),
             body: "For continuous X with pdf f(x): P(a < X < b) = ∫ₐᵇ f(x)dx; ∫₋∞^∞ f(x)dx = 1; E(X) = ∫x·f(x)dx; Var(X) = ∫x²f(x)dx − E(X)². The pdf can exceed 1 — it is a density, not a probability. Normal distribution N(μ,σ²) is the most important continuous distribution.",
           },
         ],
@@ -74,9 +125,115 @@ export const lesson51: Lesson = {
             "A factory produces 60% good, 40% defective items. A test detects defects with 90% accuracy but gives 5% false positives on good items. What is P(defective | test positive)?",
           solution:
             "$P(D|+) = \\frac{0.9 \\times 0.4}{0.9 \\times 0.4 + 0.05 \\times 0.6} = \\frac{0.36}{0.39} \\approx 0.923$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Bayes calculation",
+                columns: ["Term", "Value"],
+                rows: [
+                  ["$P(D)$", "$0.4$"],
+                  ["$P(+|D)$", "$0.9$"],
+                  ["$P(+|\\text{good})$", "$0.05$"],
+                  ["$P(D|+)$", "$\\frac{0.36}{0.39}\\approx0.923$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cipum-u5-prb-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The discrete random variable $X$ has the probability distribution shown. Find $E(X)$ and $Var(X)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Distribution of $X$",
+                columns: ["$x$", "$P(X=x)$"],
+                rows: [
+                  ["$1$", "$0.3$"],
+                  ["$2$", "$0.4$"],
+                  ["$3$", "$0.3$"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "E(X) and Var(X)",
+                statement: "$E(X)=\\sum xP(x)$; $Var=E(X^2)-E(X)^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$E(X)=1(0.3)+2(0.4)+3(0.3)=2.0$; $E(X^2)=1(0.3)+4(0.4)+9(0.3)=4.6$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$Var=4.6-4.0=0.6$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $E(X)=2$; $Var(X)=0.6$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$E(X)=2$; $Var=0.6$",
+          },
+        },
+        {
+          id: "cipum-u5-prb-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The continuous random variable $X$ has pdf $f(x)=kx$ for $0\\le x\\le 2$. Find the value of $k$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pdf condition",
+                columns: ["Quantity", "Equation"],
+                rows: [
+                  ["Total probability", "$\\int_0^2 kx\\,dx=1$"],
+                  ["Solve", "$k\\left[\\frac{x^2}{2}\\right]_0^2=1$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$k$", answer: 0.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "concept",
+                name: "Pdf",
+                statement: "$\\int f(x)dx=1$ over the domain.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$k\\cdot\\frac{4}{2}=1 \\Rightarrow 2k=1$.",
+                marks: 2,
+                markCode: "M",
+              },
+              { reasoning: "$k=\\frac12$.", marks: 1, markCode: "M" },
+              { reasoning: "Answer: $k=0.5$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$k=0.5$",
+          },
+        },
         {
           id: "cipum-u5-prb-q1",
           difficulty: "foundation",
@@ -238,8 +395,7 @@ export const lesson51: Lesson = {
               {
                 kind: "definition",
                 name: "Addition rule",
-                statement:
-                  "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+                statement: "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
               },
             ],
             steps: [
@@ -514,8 +670,7 @@ export const lesson51: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$E(X) = \\sum x \\cdot \\frac{c}{x} = 4c = 1.92$.",
+                reasoning: "$E(X) = \\sum x \\cdot \\frac{c}{x} = 4c = 1.92$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -643,8 +798,7 @@ export const lesson51: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "$P(A \\cup B) = 0.7$; not independent; $P(A|B) = 0$",
+            finalAnswer: "$P(A \\cup B) = 0.7$; not independent; $P(A|B) = 0$",
           },
         },
       ],

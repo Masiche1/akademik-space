@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "et9-u1",
   code: "1",
   title: "Gothic Fiction",
-  description: "Explore the conventions of gothic writing through Frankenstein, Jekyll and Hyde, Poe and Dracula-style extracts, and learn to analyse atmosphere, narration, doubles and Victorian context.",
+  description:
+    "Explore the conventions of gothic writing through Frankenstein, Jekyll and Hyde, Poe and Dracula-style extracts, and learn to analyse atmosphere, narration, doubles and Victorian context.",
   lessons: [lesson11, lesson12, lesson13],
 };

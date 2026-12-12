@@ -776,7 +776,11 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Poverty", statement: "Lack of basics." },
+              {
+                kind: "definition",
+                name: "Poverty",
+                statement: "Lack of basics.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Basics",

@@ -246,15 +246,30 @@ export const lesson532: Lesson = {
               { id: "a", text: "A decline in all economic activity" },
               { id: "b", text: "A type of population policy" },
               { id: "c", text: "A return to subsistence farming" },
-              { id: "d", text: "A shift from agriculture toward manufacturing and industry" },
+              {
+                id: "d",
+                text: "A shift from agriculture toward manufacturing and industry",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Industrialisation", statement: "Structural shift toward manufacturing and industry." },
+              {
+                kind: "definition",
+                name: "Industrialisation",
+                statement:
+                  "Structural shift toward manufacturing and industry.",
+              },
             ],
-            steps: [{ reasoning: "Industrialisation increases the share of industry in the economy.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Industrialisation increases the share of industry in the economy.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Shift toward manufacturing and industry.",
           },
         },
@@ -272,11 +287,25 @@ export const lesson532: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Employment calculation", statement: "Sector employment = percentage x total workers." },
+              {
+                kind: "skill",
+                name: "Employment calculation",
+                statement: "Sector employment = percentage x total workers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "0.20 x 500000 = 100000 workers.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "0.40 x 500000 - 100000 = 100000 workers.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "0.20 x 500000 = 100000 workers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "0.40 x 500000 - 100000 = 100000 workers.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 100000; b) 100000",
             commonErrors: ["Using percentages rather than worker numbers."],
@@ -299,9 +328,20 @@ export const lesson532: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Footloose industry", statement: "Location is flexible and cost-sensitive." },
+              {
+                kind: "definition",
+                name: "Footloose industry",
+                statement: "Location is flexible and cost-sensitive.",
+              },
             ],
-            steps: [{ reasoning: "Footloose industries seek low costs, skilled labour and incentives.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Footloose industries seek low costs, skilled labour and incentives.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Where costs and incentives are favourable.",
           },
         },
@@ -313,15 +353,40 @@ export const lesson532: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Deindustrialisation", statement: "Manufacturing decline creates both losses and restructuring opportunities." },
+              {
+                kind: "skill",
+                name: "Deindustrialisation",
+                statement:
+                  "Manufacturing decline creates both losses and restructuring opportunities.",
+              },
             ],
             steps: [
-              { reasoning: "Job losses and unemployment can rise, especially among older workers.", marks: 1, markCode: "M" },
-              { reasoning: "Tax revenue and local services may decline.", marks: 1, markCode: "M" },
-              { reasoning: "New service and technology jobs may emerge over time.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion recognises short-term hardship and long-term restructuring.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Job losses and unemployment can rise, especially among older workers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Tax revenue and local services may decline.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "New service and technology jobs may emerge over time.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion recognises short-term hardship and long-term restructuring.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Deindustrialisation causes job and income losses but may be followed by service-sector growth.",
+            finalAnswer:
+              "Deindustrialisation causes job and income losses but may be followed by service-sector growth.",
             commonErrors: ["Ignoring adjustment and recovery."],
           },
         },
@@ -333,7 +398,10 @@ export const lesson532: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Clustering near suppliers, workers and markets" },
+              {
+                id: "a",
+                text: "Clustering near suppliers, workers and markets",
+              },
               { id: "b", text: "Locating only in rural areas" },
               { id: "c", text: "Avoiding all transport links" },
               { id: "d", text: "Operating in complete isolation" },
@@ -342,9 +410,21 @@ export const lesson532: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Agglomeration", statement: "Clustering creates shared labour, suppliers and knowledge benefits." },
+              {
+                kind: "definition",
+                name: "Agglomeration",
+                statement:
+                  "Clustering creates shared labour, suppliers and knowledge benefits.",
+              },
             ],
-            steps: [{ reasoning: "Proximity reduces costs and improves access to inputs and markets.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Proximity reduces costs and improves access to inputs and markets.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Clustering near suppliers, workers and markets.",
           },
         },
@@ -362,11 +442,26 @@ export const lesson532: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sector GDP", statement: "Sector contribution = percentage x total GDP." },
+              {
+                kind: "skill",
+                name: "Sector GDP",
+                statement: "Sector contribution = percentage x total GDP.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "0.25 x 800000000000 = 200000000000 USD.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "0.60 x 800000000000 - 200000000000 = 280000000000 USD.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "0.25 x 800000000000 = 200000000000 USD.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "0.60 x 800000000000 - 200000000000 = 280000000000 USD.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 200000000000 USD; b) 280000000000 USD",
             commonErrors: ["Reporting percentages rather than GDP values."],
@@ -380,16 +475,46 @@ export const lesson532: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Offshoring", statement: "Production relocation creates efficiency gains but also job and ethical trade-offs." },
+              {
+                kind: "skill",
+                name: "Offshoring",
+                statement:
+                  "Production relocation creates efficiency gains but also job and ethical trade-offs.",
+              },
             ],
             steps: [
-              { reasoning: "Lower labour and production costs can improve competitiveness.", marks: 1, markCode: "M" },
-              { reasoning: "Home-country manufacturing jobs may be lost.", marks: 1, markCode: "M" },
-              { reasoning: "Host countries may gain jobs but face weak labour or environmental standards.", marks: 1, markCode: "A" },
-              { reasoning: "Supply-chain distance can increase transport and disruption risks.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion weighs efficiency against equity and resilience.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Lower labour and production costs can improve competitiveness.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Home-country manufacturing jobs may be lost.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Host countries may gain jobs but face weak labour or environmental standards.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Supply-chain distance can increase transport and disruption risks.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion weighs efficiency against equity and resilience.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Offshoring improves cost efficiency but can cause job losses, inequality and supply-chain risks.",
+            finalAnswer:
+              "Offshoring improves cost efficiency but can cause job losses, inequality and supply-chain risks.",
             commonErrors: ["One-sided cost-benefit assessment."],
           },
         },
@@ -401,7 +526,10 @@ export const lesson532: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Automation, low-cost competition and growth of services" },
+              {
+                id: "a",
+                text: "Automation, low-cost competition and growth of services",
+              },
               { id: "b", text: "Rising demand for coal only" },
               { id: "c", text: "Universal increases in tariffs" },
               { id: "d", text: "A complete ban on services" },
@@ -410,9 +538,21 @@ export const lesson532: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Deindustrialisation causes", statement: "Automation, competition and sectoral change reduce manufacturing share." },
+              {
+                kind: "principle",
+                name: "Deindustrialisation causes",
+                statement:
+                  "Automation, competition and sectoral change reduce manufacturing share.",
+              },
             ],
-            steps: [{ reasoning: "Manufacturing declines as technology and services expand.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Manufacturing declines as technology and services expand.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Automation, competition and service growth.",
           },
         },
@@ -430,11 +570,26 @@ export const lesson532: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Labour productivity", statement: "Output per worker = total output / number of workers." },
+              {
+                kind: "skill",
+                name: "Labour productivity",
+                statement:
+                  "Output per worker = total output / number of workers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "100000 / 500 = 200 units per worker.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "120000 / 500 = 240 units per worker.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "100000 / 500 = 200 units per worker.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "120000 / 500 = 240 units per worker.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 200; b) 240 units/worker",
             commonErrors: ["Dividing workers by output."],
@@ -457,9 +612,21 @@ export const lesson532: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Post-industrial economy", statement: "Service sector becomes dominant after industrial decline." },
+              {
+                kind: "definition",
+                name: "Post-industrial economy",
+                statement:
+                  "Service sector becomes dominant after industrial decline.",
+              },
             ],
-            steps: [{ reasoning: "Services replace manufacturing as the leading sector.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Services replace manufacturing as the leading sector.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Service-dominated economy.",
           },
         },
@@ -471,14 +638,35 @@ export const lesson532: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Globalised production", statement: "Firms locate stages of production across countries to reduce costs." },
+              {
+                kind: "principle",
+                name: "Globalised production",
+                statement:
+                  "Firms locate stages of production across countries to reduce costs.",
+              },
             ],
             steps: [
-              { reasoning: "Production is fragmented into supply chains across borders.", marks: 1, markCode: "M" },
-              { reasoning: "Firms seek low-cost labour, inputs and favourable regulations.", marks: 1, markCode: "M" },
-              { reasoning: "This increases efficiency but also creates dependency and vulnerability.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Production is fragmented into supply chains across borders.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Firms seek low-cost labour, inputs and favourable regulations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This increases efficiency but also creates dependency and vulnerability.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Globalisation spreads production stages internationally, lowering costs but increasing interdependence.",
+            finalAnswer:
+              "Globalisation spreads production stages internationally, lowering costs but increasing interdependence.",
             commonErrors: ["Treating production as confined to one country."],
           },
         },
@@ -499,9 +687,21 @@ export const lesson532: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Location factors", statement: "Footloose firms prioritise labour, transport, markets and incentives." },
+              {
+                kind: "principle",
+                name: "Location factors",
+                statement:
+                  "Footloose firms prioritise labour, transport, markets and incentives.",
+              },
             ],
-            steps: [{ reasoning: "Electronics production needs skilled workers and efficient distribution.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Electronics production needs skilled workers and efficient distribution.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Skilled labour and transport links.",
           },
         },

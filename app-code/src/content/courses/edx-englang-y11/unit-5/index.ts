@@ -8,6 +8,7 @@ export const unit5: Unit = {
   code: "5",
   number: 5,
   title: "Bias and Loaded Language in Media Texts",
-  description: "Bias and Loaded Language in Media Texts; Representation: How Texts Present People and Places; Comparing Accounts and Evaluating Sources.",
+  description:
+    "Bias and Loaded Language in Media Texts; Representation: How Texts Present People and Places; Comparing Accounts and Evaluating Sources.",
   lessons: [lesson51, lesson52, lesson53],
 };

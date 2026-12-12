@@ -8,6 +8,7 @@ export const unit2: Unit = {
   id: "satrw-u2",
   code: "2",
   title: "Craft and Structure",
-  description: "Words in context, text structure, and analyzing how authors build meaning through organization.",
+  description:
+    "Words in context, text structure, and analyzing how authors build meaning through organization.",
   lessons: [lesson21, lesson22, lesson23, lesson24],
 };

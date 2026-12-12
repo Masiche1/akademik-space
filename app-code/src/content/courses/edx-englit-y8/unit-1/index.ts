@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "et8-u1",
   code: "1",
   title: "Poetry",
-  description: "Explore speaker, tone, imagery, sound and form in poetry, compare two poems, and write analytical paragraphs with embedded quotations.",
+  description:
+    "Explore speaker, tone, imagery, sound and form in poetry, compare two poems, and write analytical paragraphs with embedded quotations.",
   lessons: [lesson11, lesson12, lesson13],
 };

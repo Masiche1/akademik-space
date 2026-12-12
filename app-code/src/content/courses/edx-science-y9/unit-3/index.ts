@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "esc9-u3",
   code: "3",
   title: "Physics: Waves, Pressure and Space",
-  description: "Describe and calculate with waves, sound and light, work out pressure and moments, and explain weight, the solar system and magnetism.",
+  description:
+    "Describe and calculate with waves, sound and light, work out pressure and moments, and explain weight, the solar system and magnetism.",
   lessons: [lesson31, lesson32, lesson33],
 };

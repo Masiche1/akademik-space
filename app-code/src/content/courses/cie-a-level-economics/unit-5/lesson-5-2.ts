@@ -379,8 +379,18 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Adverse selection: risky borrowers more likely to apply.", marks: 1, markCode: "M" },
-              { reasoning: "Moral hazard: borrowers may misuse funds after lending.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Adverse selection: risky borrowers more likely to apply.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Moral hazard: borrowers may misuse funds after lending.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Lenders face adverse selection (high-risk borrowers self-select) and moral hazard (borrowers change behaviour) → higher interest rates or credit rationing.",
@@ -430,9 +440,24 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Buyers can't distinguish quality → won't pay full price.", marks: 1, markCode: "M" },
-              { reasoning: "Sellers of good products exit → only low-quality remain.", marks: 1, markCode: "M" },
-              { reasoning: "Trades that would benefit both parties don't occur → allocative inefficiency.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Buyers can't distinguish quality → won't pay full price.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sellers of good products exit → only low-quality remain.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Trades that would benefit both parties don't occur → allocative inefficiency.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Asymmetric information prevents mutually beneficial trades — good sellers leave, market shrinks or collapses → market failure.",
@@ -450,7 +475,10 @@ export const lesson52: Lesson = {
               { id: "a", text: "Fixed interest rates" },
               { id: "b", text: "Removing all banking regulation" },
               { id: "c", text: "Unlimited government bailouts" },
-              { id: "d", text: "Capital requirements and deposit insurance limits" },
+              {
+                id: "d",
+                text: "Capital requirements and deposit insurance limits",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -482,10 +510,29 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Reputation signals quality over repeated transactions.", marks: 1, markCode: "M" },
-              { reasoning: "Long-term relationships and repeat purchase make cheating costly.", marks: 1, markCode: "M" },
-              { reasoning: "Limits: one-off transactions, new entrants, short horizons.", marks: 1, markCode: "A" },
-              { reasoning: "Interaction with formal signalling.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reputation signals quality over repeated transactions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Long-term relationships and repeat purchase make cheating costly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Limits: one-off transactions, new entrants, short horizons.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Interaction with formal signalling.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
             finalAnswer:
@@ -840,7 +887,11 @@ export const lesson52: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Contrast with allocative.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Contrast with allocative.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Producing at the lowest possible average cost — distinct from allocative efficiency (P = MC).",
@@ -903,7 +954,11 @@ export const lesson52: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Hence Kaldor-Hicks used instead.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Hence Kaldor-Hicks used instead.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Pareto improvements are rare because policies almost always make someone worse off — hence the need for weaker criteria like Kaldor-Hicks.",
@@ -956,10 +1011,29 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Requires interpersonal utility comparisons.", marks: 1, markCode: "M" },
-              { reasoning: "Choice of ethical criterion is subjective (utilitarian vs Rawlsian).", marks: 1, markCode: "M" },
-              { reasoning: "Measuring individual utilities is practically impossible.", marks: 1, markCode: "A" },
-              { reasoning: "Arrow's impossibility-type problems in aggregation.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Requires interpersonal utility comparisons.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Choice of ethical criterion is subjective (utilitarian vs Rawlsian).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Measuring individual utilities is practically impossible.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Arrow's impossibility-type problems in aggregation.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
             finalAnswer:

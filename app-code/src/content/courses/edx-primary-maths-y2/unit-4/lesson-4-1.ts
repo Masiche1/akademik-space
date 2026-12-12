@@ -29,6 +29,58 @@ export const lesson41: Lesson = {
           {
             heading: "Sides and corners",
             body: "Every shape has sides and corners (vertices). A triangle has 3 sides and 3 corners. A square has 4 equal sides and 4 corners. A rectangle has 2 long sides and 2 short sides. A pentagon has 5 sides; a hexagon has 6.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 16], y: [-1, 6] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [3, 0],
+                    [1.5, 2.8],
+                  ],
+                  fill: "url(#g-blue)",
+                  label: "triangle (3)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [5, 0],
+                    [8, 0],
+                    [8, 3],
+                    [5, 3],
+                  ],
+                  fill: "url(#g-green)",
+                  label: "square (4)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [10, 0.6],
+                    [14, 0.6],
+                    [14, 2.4],
+                    [10, 2.4],
+                  ],
+                  fill: "url(#g-amber)",
+                  label: "rectangle (4)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [15.5, 0.6],
+                    [17.5, 0.6],
+                    [18.5, 1.7],
+                    [17, 3.2],
+                    [15.5, 3.2],
+                    [14.5, 1.7],
+                  ],
+                  fill: "url(#g-rose)",
+                  label: "hexagon (6)",
+                },
+              ],
+              caption: "Count the sides (in brackets) to name each shape.",
+            },
           },
           {
             heading: "Symmetry",
@@ -42,6 +94,29 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "How many sides and corners does a pentagon have?",
           solution: "5 sides, 5 corners.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 7], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [5, 0.6],
+                  [6.5, 3.5],
+                  [4.5, 6],
+                  [1.5, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "label",
+                at: [3.8, 3.2],
+                text: "pentagon",
+                anchor: "middle",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -163,6 +238,116 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong shape."],
           },
         },
+        {
+          id: "edpm2-u4-sh-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The shape has been turned. How many corners does it have?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [6, 1],
+                  [6, 4],
+                  [3.5, 6],
+                  [1, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [3.5, 3], text: "?", anchor: "middle" },
+            ],
+            caption: "Count the corners (vertices) of the shape.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "4" },
+              { id: "b", text: "5" },
+              { id: "c", text: "6" },
+              { id: "d", text: "3" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Vertices",
+                statement: "Count the corners.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The shape has 5 corners.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 5",
+            commonErrors: [
+              "Counting sides instead of corners — here they match, but check carefully.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u4-sh-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table describes four shapes. Which one has exactly 2 lines of symmetry?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Shape", "Sides", "Lines of symmetry"],
+                rows: [
+                  ["Square", "4 equal", "4"],
+                  ["Rectangle", "4 (2 long, 2 short)", "2"],
+                  ["Equilateral triangle", "3 equal", "3"],
+                  ["Circle", "curved", "many"],
+                ],
+              },
+            ],
+            caption: "Find the shape with 2 lines of symmetry.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Square" },
+              { id: "b", text: "Rectangle" },
+              { id: "c", text: "Equilateral triangle" },
+              { id: "d", text: "Circle" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Symmetry",
+                statement: "Rectangle has 2 lines of symmetry.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Rectangle = 2 lines (horizontal and vertical through the middle).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Square has 4, equilateral triangle 3, circle many.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Rectangle",
+            commonErrors: ["Choosing square — it has 4 lines, not 2."],
+          },
+        },
       ],
     },
     {
@@ -174,6 +359,29 @@ export const lesson41: Lesson = {
           {
             heading: "Position words",
             body: "Position words tell where things are: above, below, next to, between, left, right, in front of, behind, inside, outside. On a grid, position is given by coordinates — column (across) then row (up/down).",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 7], y: [-1, 6] },
+              grid: true,
+              elements: [
+                { t: "point", at: [2, 1], label: "A", labelOffset: [0.4, 0.4] },
+                { t: "point", at: [4, 3], label: "B", labelOffset: [0.4, 0.4] },
+                {
+                  t: "label",
+                  at: [0.5, -0.6],
+                  text: "columns →",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [-0.8, 2.5],
+                  text: "rows ↑",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Point A is at column 2, row 1; point B is at column 4, row 3.",
+            },
           },
           {
             heading: "Directions",
@@ -188,6 +396,30 @@ export const lesson41: Lesson = {
           problem:
             "A shape is facing North. After a quarter turn clockwise, which way does it face?",
           solution: "East.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5, 5], y: [-5, 5] },
+            elements: [
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0, -0.8] },
+              { t: "ray", from: [0, 0], through: [0, 3] },
+              { t: "label", at: [0, 3.6], text: "N", anchor: "middle" },
+              { t: "ray", from: [0, 0], through: [3, 0] },
+              { t: "label", at: [3.6, 0], text: "E", anchor: "middle" },
+              { t: "ray", from: [0, 0], through: [0, -3] },
+              { t: "label", at: [0, -3.6], text: "S", anchor: "middle" },
+              { t: "ray", from: [0, 0], through: [-3, 0] },
+              { t: "label", at: [-3.6, 0], text: "W", anchor: "middle" },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [0, 3],
+                to: [3, 0],
+                radius: 1.6,
+                label: "90°",
+              },
+            ],
+            caption: "A quarter turn clockwise from North faces East.",
+          },
         },
       },
       questions: [
@@ -309,6 +541,113 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong direction math."],
           },
         },
+        {
+          id: "edpm2-u4-pos-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "On the grid, which point is at column 3, row 4?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1, 6] },
+            grid: true,
+            elements: [
+              { t: "point", at: [1, 2], label: "A", labelOffset: [0.3, 0.3] },
+              { t: "point", at: [3, 4], label: "B", labelOffset: [0.3, 0.3] },
+              { t: "point", at: [5, 1], label: "C", labelOffset: [0.3, 0.3] },
+            ],
+            caption: "Read column first, then row.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A" },
+              { id: "b", text: "B" },
+              { id: "c", text: "C" },
+              { id: "d", text: "None" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Coordinates",
+                statement: "(column, row): B is at column 3, row 4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Column 3, row 4 is point B.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** B",
+            commonErrors: [
+              "Reading row first — (3,4) means column 3 then row 4.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u4-pos-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The arrow starts facing North (up). After the turn shown, which way does it face?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4, 4], y: [-4, 4] },
+            elements: [
+              { t: "ray", from: [0, 0], through: [0, 3] },
+              { t: "ray", from: [0, 0], through: [3, 0] },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "start",
+                labelOffset: [-1, -0.6],
+              },
+              { t: "label", at: [0, 3.6], text: "N", anchor: "middle" },
+              { t: "label", at: [3.6, 0], text: "E", anchor: "middle" },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [0, 3],
+                to: [3, 0],
+                radius: 1.5,
+                label: "quarter turn",
+              },
+            ],
+            caption: "A quarter turn clockwise from North.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "East" },
+              { id: "b", text: "South" },
+              { id: "c", text: "West" },
+              { id: "d", text: "Still North" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Turns",
+                statement: "Quarter turn clockwise from North = East.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Clockwise quarter turn: N → E.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: East.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(a)** East",
+            commonErrors: ["Turning anticlockwise — that would give West."],
+          },
+        },
       ],
     },
     {
@@ -333,6 +672,24 @@ export const lesson41: Lesson = {
           problem:
             "There are 15 red and 12 blue balloons. 9 pop. How many are left?",
           solution: "15 + 12 = 27. 27 - 9 = 18 left.",
+          figure: {
+            kind: "process",
+            layout: "row",
+            stages: [
+              {
+                title: "15 red + 12 blue",
+                detail: "15 + 12 = 27",
+                icon: "calculator",
+              },
+              { title: "− 9 popped", detail: "27 − 9", icon: "x-circle" },
+              {
+                title: "= 18 left",
+                detail: "Balloons remaining",
+                icon: "check-circle",
+              },
+            ],
+            caption: "Add first, then subtract — two steps.",
+          },
         },
       },
       questions: [
@@ -434,6 +791,90 @@ export const lesson41: Lesson = {
             commonErrors: ["Only one step."],
           },
         },
+        {
+          id: "edpm2-u4-mp-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the steps of a two-step problem. What is the final answer?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Start", "30 stickers"],
+                  ["Given away", "$30 - 12 = 18$"],
+                  ["Bought more", "$18 + 5 = ?$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "Follow each step in order.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "13" },
+              { id: "b", text: "23" },
+              { id: "c", text: "35" },
+              { id: "d", text: "18" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Two-step problems",
+                statement: "30 − 12 = 18, then 18 + 5 = 23.",
+              },
+            ],
+            steps: [
+              { reasoning: "18 + 5 = 23 stickers.", marks: 1, markCode: "B" },
+            ],
+            finalAnswer: "**(b)** 23",
+            commonErrors: ["Stopping after the first step (18)."],
+          },
+        },
+        {
+          id: "edpm2-u4-mp-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The flow chart shows how to solve the problem. What is the answer to '4 bags of 5 pears, 3 pears eaten'?",
+          figure: {
+            kind: "process",
+            layout: "row",
+            stages: [
+              { title: "4 × 5", detail: "= 20 pears", icon: "calculator" },
+              { title: "− 3 eaten", detail: "20 − 3", icon: "arrow-right" },
+              {
+                title: "= 17 left",
+                detail: "Pears remaining",
+                icon: "check-circle",
+              },
+            ],
+            caption: "Multiply for equal groups, then subtract.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Pears left", answer: 17, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Two-step problems",
+                statement: "4 × 5 = 20, 20 − 3 = 17.",
+              },
+            ],
+            steps: [
+              { reasoning: "Total pears = 20.", marks: 1, markCode: "M" },
+              { reasoning: "20 − 3 = 17 left.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "17",
+            commonErrors: ["Subtracting 3 from 4 or 5 instead of the total."],
+          },
+        },
       ],
     },
     {
@@ -456,6 +897,20 @@ export const lesson41: Lesson = {
           problem:
             "A pictogram shows 5 stars for apples (each star = 2). How many apples?",
           solution: "5 × 2 = 10 apples.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite fruit",
+                columns: ["Fruit", "Stars", "Children"],
+                rows: [
+                  ["Apples", "★★★★★", "$5 \\times 2 = 10$"],
+                  ["Pears", "★★★", "$3 \\times 2 = 6$"],
+                ],
+              },
+            ],
+            caption: "Key: 1 star = 2 children.",
+          },
         },
       },
       questions: [
@@ -575,6 +1030,132 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Question+record+display",
             commonErrors: ["Incomplete."],
+          },
+        },
+        {
+          id: "edpm2-u4-dh-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The block graph shows books read this week. How many books were read on Wednesday?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 9] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 8] },
+              { t: "segment", from: [0, 0], to: [7.5, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 4],
+                  [1, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [3, 0],
+                  [4, 0],
+                  [4, 6],
+                  [3, 6],
+                ],
+                fill: "url(#g-green)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [5, 0],
+                  [6, 0],
+                  [6, 5],
+                  [5, 5],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [1.5, -0.6], text: "Mon", anchor: "middle" },
+              { t: "label", at: [3.5, -0.6], text: "Tue", anchor: "middle" },
+              { t: "label", at: [5.5, -0.6], text: "Wed", anchor: "middle" },
+              { t: "label", at: [0, 8.6], text: "books", anchor: "middle" },
+              { t: "label", at: [-0.7, 4], text: "4", anchor: "end" },
+              { t: "label", at: [-0.7, 6], text: "6", anchor: "end" },
+              { t: "label", at: [-0.7, 5], text: "5", anchor: "end" },
+            ],
+            caption:
+              "Each block stands for 1 book. Read the height of the Wednesday bar.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "4" },
+              { id: "b", text: "5" },
+              { id: "c", text: "6" },
+              { id: "d", text: "15" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Graph reading",
+                statement: "Wednesday bar reaches 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The Wednesday bar is 5 blocks high = 5 books.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 5",
+            commonErrors: ["Reading Tuesday's bar (6) instead of Wednesday's."],
+          },
+        },
+        {
+          id: "edpm2-u4-dh-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The tally chart shows favourite colours. How many more children chose blue than green?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Colour", "Tally", "Total"],
+                rows: [
+                  ["Red", "||||| ||", "7"],
+                  ["Blue", "||||| |||||", "10"],
+                  ["Green", "||||| |||", "8"],
+                ],
+              },
+            ],
+            caption: "Blue = 10, Green = 8. Find the difference.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Difference", answer: 2, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Data comparison",
+                statement: "10 − 8 = 2 more chose blue.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Blue total = 10, Green total = 8.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "10 − 8 = 2.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "2",
+            commonErrors: [
+              "Subtracting the tally marks instead of the totals.",
+            ],
           },
         },
       ],

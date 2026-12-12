@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  alveolusFigure,
+  brainFigure,
+  breathingFigure,
+  compareTables,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson413: Lesson = {
   id: "cial-b-u4-lesson-4-3",
@@ -41,14 +50,42 @@ export const lesson413: Lesson = {
         sections: [
           {
             heading: "Alveolar adaptations",
+            figure: alveolusFigure({
+              caption: "Alveolus — thin walls, moist lining, capillary network",
+            }),
             body: "Alveoli are optimised for gas exchange: huge surface area (millions of tiny sacs), thin walls (one cell thick — short diffusion distance), moist lining (gases dissolve), rich capillary network, surfactant prevents collapse.",
           },
           {
             heading: "Gas exchange mechanism",
+            figure: processFigure(
+              [
+                {
+                  title: "O₂ diffuses alveolus → blood",
+                  subtitle: "high → low partial pressure",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "CO₂ diffuses blood → alveolus",
+                  subtitle: "down its gradient",
+                  icon: "repeat",
+                },
+                {
+                  title: "Blood carries gases",
+                  subtitle: "O₂ to tissues; CO₂ to lungs",
+                  icon: "droplets",
+                },
+              ],
+              { caption: "Gas exchange driven by partial pressure gradients" },
+            ),
             body: "O₂ diffuses from alveoli (high partial pressure) into blood (low) across thin walls. CO₂ diffuses opposite direction. Partial pressure gradients drive diffusion — maintained by ventilation and circulation.",
           },
           {
             heading: "Ventilation",
+            figure: breathingFigure({
+              phase: "in",
+              caption:
+                "Inspiration — diaphragm contracts, thoracic volume rises, air flows in",
+            }),
             body: "Inspiration: diaphragm contracts + external intercostal muscles contract → volume increases, pressure decreases → air flows in. Expiration: muscles relax → volume decreases, pressure increases → air flows out.",
           },
         ],
@@ -60,6 +97,9 @@ export const lesson413: Lesson = {
           },
         ],
         workedExample: {
+          figure: alveolusFigure({
+            caption: "One-cell-thick wall = short diffusion distance",
+          }),
           problem: "Why are alveolar walls only one cell thick?",
           solution:
             "Short diffusion distance — gases cross quickly via diffusion.",
@@ -265,11 +305,16 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Alveolus",
-                statement: "Alveoli are tiny air sacs where gas exchange occurs.",
+                statement:
+                  "Alveoli are tiny air sacs where gas exchange occurs.",
               },
             ],
             steps: [
-              { reasoning: "Gas exchange occurs across alveolar walls.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Gas exchange occurs across alveolar walls.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Alveolus",
             commonErrors: ["Choosing an airway rather than an air sac."],
@@ -295,11 +340,16 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Diffusion distance",
-                statement: "Shorter diffusion distance increases diffusion rate.",
+                statement:
+                  "Shorter diffusion distance increases diffusion rate.",
               },
             ],
             steps: [
-              { reasoning: "One-cell-thick walls minimise diffusion distance.", marks: 1, markCode: "B" },
+              {
+                reasoning: "One-cell-thick walls minimise diffusion distance.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** One-cell-thick walls",
             commonErrors: ["Focusing only on surface area."],
@@ -325,11 +375,17 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Gas exchange",
-                statement: "Oxygen diffuses down its partial pressure gradient into blood.",
+                statement:
+                  "Oxygen diffuses down its partial pressure gradient into blood.",
               },
             ],
             steps: [
-              { reasoning: "Alveolar oxygen partial pressure is higher than blood.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Alveolar oxygen partial pressure is higher than blood.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Alveolar air to blood",
             commonErrors: ["Reversing oxygen and carbon dioxide movement."],
@@ -346,7 +402,10 @@ export const lesson413: Lesson = {
               { id: "a", text: "It contracts the diaphragm" },
               { id: "b", text: "It digests mucus" },
               { id: "c", text: "It carries oxygen" },
-              { id: "d", text: "It reduces surface tension and prevents alveolar collapse" },
+              {
+                id: "d",
+                text: "It reduces surface tension and prevents alveolar collapse",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -355,11 +414,16 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Surfactant",
-                statement: "Surfactant lowers surface tension, keeping alveoli open.",
+                statement:
+                  "Surfactant lowers surface tension, keeping alveoli open.",
               },
             ],
             steps: [
-              { reasoning: "Surfactant prevents collapse during breathing.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Surfactant prevents collapse during breathing.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Reduces surface tension",
             commonErrors: ["Saying surfactant transports gases."],
@@ -374,7 +438,10 @@ export const lesson413: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It makes walls thicker" },
-              { id: "b", text: "Gases dissolve in the moisture before diffusing" },
+              {
+                id: "b",
+                text: "Gases dissolve in the moisture before diffusing",
+              },
               { id: "c", text: "It produces oxygen" },
               { id: "d", text: "It prevents all gas exchange" },
             ],
@@ -385,11 +452,16 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Moist lining",
-                statement: "Moisture allows respiratory gases to dissolve for diffusion.",
+                statement:
+                  "Moisture allows respiratory gases to dissolve for diffusion.",
               },
             ],
             steps: [
-              { reasoning: "Gases must dissolve to diffuse across membranes.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Gases must dissolve to diffuse across membranes.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Gases dissolve in moisture",
             commonErrors: ["Thinking moisture blocks diffusion."],
@@ -415,11 +487,16 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Gradient maintenance",
-                statement: "Breathing renews alveolar air and circulation removes blood gases.",
+                statement:
+                  "Breathing renews alveolar air and circulation removes blood gases.",
               },
             ],
             steps: [
-              { reasoning: "Ventilation and perfusion maintain gradients.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Ventilation and perfusion maintain gradients.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Ventilation and circulation",
             commonErrors: ["Thinking gradients are maintained automatically."],
@@ -443,8 +520,17 @@ export const lesson413: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Each lung has about 300 million alveoli.", marks: 1, markCode: "M" },
-              { reasoning: "$300{,}000{,}000 \\times 2 = 600{,}000{,}000$ alveoli.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Each lung has about 300 million alveoli.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$300{,}000{,}000 \\times 2 = 600{,}000{,}000$ alveoli.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "600 million alveoli",
             commonErrors: ["Leaving the answer as one lung's number."],
@@ -464,12 +550,21 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Alveolar wall",
-                statement: "Alveolar walls are one cell thick to minimise diffusion distance.",
+                statement:
+                  "Alveolar walls are one cell thick to minimise diffusion distance.",
               },
             ],
             steps: [
-              { reasoning: "The wall is described as one cell thick.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore the answer is 1 layer.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The wall is described as one cell thick.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore the answer is 1 layer.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "1 cell layer",
             commonErrors: ["Answering two because two cell types are present."],
@@ -493,8 +588,17 @@ export const lesson413: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$70-35=35\\ \\text{m}^2$.", marks: 1, markCode: "M" },
-              { reasoning: "The second lung also contributes $35\\ \\text{m}^2$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$70-35=35\\ \\text{m}^2$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The second lung also contributes $35\\ \\text{m}^2$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$35\\ \\text{m}^2$",
             commonErrors: ["Assuming surface areas are unequal."],
@@ -514,12 +618,21 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "Partial pressure gradient",
-                statement: "Gradient $=$ alveolar partial pressure $-$ blood partial pressure.",
+                statement:
+                  "Gradient $=$ alveolar partial pressure $-$ blood partial pressure.",
               },
             ],
             steps: [
-              { reasoning: "$75-40=35\\ \\text{mmHg}$.", marks: 1, markCode: "M" },
-              { reasoning: "Oxygen diffuses down a 35 mmHg gradient.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$75-40=35\\ \\text{mmHg}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Oxygen diffuses down a 35 mmHg gradient.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "35 mmHg",
             commonErrors: ["Subtracting in the wrong direction."],
@@ -539,12 +652,21 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "Partial pressure gradient",
-                statement: "Gradient $=$ blood partial pressure $-$ alveolar partial pressure for $CO_2$ diffusion out.",
+                statement:
+                  "Gradient $=$ blood partial pressure $-$ alveolar partial pressure for $CO_2$ diffusion out.",
               },
             ],
             steps: [
-              { reasoning: "$45-40=5\\ \\text{mmHg}$.", marks: 1, markCode: "M" },
-              { reasoning: "Carbon dioxide diffuses down a 5 mmHg gradient.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$45-40=5\\ \\text{mmHg}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Carbon dioxide diffuses down a 5 mmHg gradient.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "5 mmHg",
             commonErrors: ["Using oxygen values instead of carbon dioxide."],
@@ -561,15 +683,32 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Alveolar adaptations",
-                statement: "Large surface area, thin walls, moist lining, capillary network and surfactant optimise diffusion.",
+                statement:
+                  "Large surface area, thin walls, moist lining, capillary network and surfactant optimise diffusion.",
               },
             ],
             steps: [
-              { reasoning: "Millions of alveoli provide a very large surface area.", marks: 1, markCode: "M" },
-              { reasoning: "One-cell-thick walls and capillaries give a short diffusion distance.", marks: 1, markCode: "M" },
-              { reasoning: "Moist lining and surfactant maintain conditions for gas dissolution and prevent collapse.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Millions of alveoli provide a very large surface area.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "One-cell-thick walls and capillaries give a short diffusion distance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Moist lining and surfactant maintain conditions for gas dissolution and prevent collapse.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Large surface area, thin walls, moisture, capillaries and surfactant maximise diffusion.",
+            finalAnswer:
+              "Large surface area, thin walls, moisture, capillaries and surfactant maximise diffusion.",
             commonErrors: ["Listing features without explaining diffusion."],
           },
         },
@@ -583,14 +722,63 @@ export const lesson413: Lesson = {
         sections: [
           {
             heading: "Inspiration and expiration",
+            figure: compareTables(
+              {
+                title: "Inspiration",
+                columns: ["Event", "Effect"],
+                rows: [
+                  ["Diaphragm contracts", "Flattens / moves down"],
+                  ["External intercostals contract", "Ribs move up and out"],
+                  ["Thoracic volume", "Increases"],
+                  ["Air pressure", "Decreases → air flows in"],
+                ],
+              },
+              {
+                title: "Expiration",
+                columns: ["Event", "Effect"],
+                rows: [
+                  ["Diaphragm relaxes", "Domes upward"],
+                  ["Intercostal muscles relax", "Ribs move down and in"],
+                  ["Thoracic volume", "Decreases"],
+                  ["Air pressure", "Increases → air flows out"],
+                ],
+              },
+              { caption: "Inspiration vs expiration mechanics" },
+            ),
             body: "Inspiration: diaphragm contracts (flattens), external intercostal muscles contract (ribs up/out) → thoracic volume increases → pressure decreases → air flows in. Expiration: muscles relax → volume decreases → pressure increases → air flows out. Forced expiration uses internal intercostals and abdominal muscles.",
           },
           {
             heading: "Lung volumes",
+            figure: acctTable(
+              ["Volume", "Definition", "Typical value"],
+              [
+                ["Tidal volume", "Air per normal breath", "≈ 500 cm³"],
+                [
+                  "Inspiratory reserve volume",
+                  "Extra air forcefully inhaled",
+                  "≈ 1500 cm³",
+                ],
+                [
+                  "Expiratory reserve volume",
+                  "Extra air forcefully exhaled",
+                  "≈ 1200 cm³",
+                ],
+                ["Vital capacity", "TV + IRV + ERV", "≈ 3200 cm³"],
+                [
+                  "Residual volume",
+                  "Air remaining after forced expiration",
+                  "≈ 1200 cm³",
+                ],
+              ],
+              { caption: "Lung volumes" },
+            ),
             body: "Tidal volume: air per normal breath (~500 cm³). Inspiratory reserve: extra inhaled. Expiratory reserve: extra exhaled. Vital capacity = tidal + inspiratory + expiratory reserves. Residual volume: air remaining after forced expiration.",
           },
           {
             heading: "Breathing control",
+            figure: brainFigure(
+              "Medulla oblongata (brainstem) — respiratory control centre",
+            ),
             body: "Medulla oblongata in brainstem controls breathing rate via CO₂ levels (not O₂ directly). Chemoreceptors detect CO₂/H⁺ in blood → signal diaphragm/intercostals to adjust rate.",
           },
         ],
@@ -602,6 +790,39 @@ export const lesson413: Lesson = {
           },
         ],
         workedExample: {
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 60],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 12],
+                  [2, 12],
+                  [3, 40],
+                  [8, 42],
+                  [9, 12],
+                ],
+                color: "#be123c",
+                label: "breathing rate (breaths min⁻¹)",
+              },
+            ],
+            points: [
+              {
+                at: [3, 40],
+                label: "exercise starts",
+                labelOffset: [0, -14],
+              },
+              {
+                at: [9, 12],
+                label: "exercise ends",
+                labelOffset: [0, 14],
+              },
+            ],
+            caption: "Breathing rate rises with exercise as CO₂ accumulates",
+          }),
           problem: "Why does breathing rate increase during exercise?",
           solution:
             "CO₂ levels rise → chemoreceptors detect → brain increases breathing rate to remove CO₂ and supply O₂.",
@@ -813,11 +1034,16 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Inspiration",
-                statement: "Diaphragm and external intercostals contract to increase thoracic volume.",
+                statement:
+                  "Diaphragm and external intercostals contract to increase thoracic volume.",
               },
             ],
             steps: [
-              { reasoning: "These muscles expand the thoracic cavity.", marks: 1, markCode: "B" },
+              {
+                reasoning: "These muscles expand the thoracic cavity.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Diaphragm and external intercostals",
             commonErrors: ["Naming muscles used in forced expiration."],
@@ -843,11 +1069,17 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Pressure change",
-                statement: "Increased volume lowers pressure, drawing air inward.",
+                statement:
+                  "Increased volume lowers pressure, drawing air inward.",
               },
             ],
             steps: [
-              { reasoning: "Pressure falls below atmospheric pressure during inspiration.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Pressure falls below atmospheric pressure during inspiration.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Pressure decreases",
             commonErrors: ["Saying pressure rises during inspiration."],
@@ -863,7 +1095,10 @@ export const lesson413: Lesson = {
             choices: [
               { id: "a", text: "External intercostals lift ribs upward" },
               { id: "b", text: "Lung volume increases" },
-              { id: "c", text: "Respiratory muscles relax and thoracic volume decreases" },
+              {
+                id: "c",
+                text: "Respiratory muscles relax and thoracic volume decreases",
+              },
               { id: "d", text: "Diaphragm contracts forcefully" },
             ],
             correctChoiceId: "c",
@@ -873,14 +1108,22 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Expiration",
-                statement: "Normal expiration is passive as muscles relax and volume falls.",
+                statement:
+                  "Normal expiration is passive as muscles relax and volume falls.",
               },
             ],
             steps: [
-              { reasoning: "Relaxation reduces thoracic volume and raises pressure.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Relaxation reduces thoracic volume and raises pressure.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Muscles relax; volume decreases",
-            commonErrors: ["Thinking expiration always requires muscle contraction."],
+            commonErrors: [
+              "Thinking expiration always requires muscle contraction.",
+            ],
           },
         },
         {
@@ -903,11 +1146,17 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Forced expiration",
-                statement: "Internal intercostals and abdominal muscles actively reduce thoracic volume.",
+                statement:
+                  "Internal intercostals and abdominal muscles actively reduce thoracic volume.",
               },
             ],
             steps: [
-              { reasoning: "These muscles increase pressure to expel air forcefully.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "These muscles increase pressure to expel air forcefully.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Internal intercostals and abdominals",
             commonErrors: ["Naming inspiratory muscles."],
@@ -924,7 +1173,10 @@ export const lesson413: Lesson = {
               { id: "a", text: "Residual volume only" },
               { id: "b", text: "Tidal volume + residual volume" },
               { id: "c", text: "Inspiratory reserve only" },
-              { id: "d", text: "Tidal volume + inspiratory reserve + expiratory reserve" },
+              {
+                id: "d",
+                text: "Tidal volume + inspiratory reserve + expiratory reserve",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -933,11 +1185,16 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Vital capacity",
-                statement: "Vital capacity is the sum of tidal and reserve volumes.",
+                statement:
+                  "Vital capacity is the sum of tidal and reserve volumes.",
               },
             ],
             steps: [
-              { reasoning: "Vital capacity excludes residual volume.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Vital capacity excludes residual volume.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Tidal + inspiratory + expiratory reserves",
             commonErrors: ["Including residual volume."],
@@ -953,7 +1210,10 @@ export const lesson413: Lesson = {
             choices: [
               { id: "a", text: "Lung colour" },
               { id: "b", text: "Blood oxygen level alone" },
-              { id: "c", text: "Blood carbon dioxide level detected by chemoreceptors" },
+              {
+                id: "c",
+                text: "Blood carbon dioxide level detected by chemoreceptors",
+              },
               { id: "d", text: "Time of day" },
             ],
             correctChoiceId: "c",
@@ -963,11 +1223,16 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Breathing control",
-                statement: "Chemoreceptors respond mainly to $CO_2$/$H^+$ changes and adjust breathing rate.",
+                statement:
+                  "Chemoreceptors respond mainly to $CO_2$/$H^+$ changes and adjust breathing rate.",
               },
             ],
             steps: [
-              { reasoning: "$CO_2$ is the main stimulus for breathing rate.", marks: 1, markCode: "B" },
+              {
+                reasoning: "$CO_2$ is the main stimulus for breathing rate.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Carbon dioxide level",
             commonErrors: ["Saying oxygen alone controls breathing."],
@@ -978,6 +1243,16 @@ export const lesson413: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Tidal volume is $500\\ \\text{cm}^3$, inspiratory reserve volume is $1500\\ \\text{cm}^3$ and expiratory reserve volume is $1200\\ \\text{cm}^3$. Calculate vital capacity.",
+          figure: acctTable(
+            ["Volume", "Value (cm³)", "Included in vital capacity?"],
+            [
+              ["Tidal volume", "500", "Yes"],
+              ["Inspiratory reserve volume", "1500", "Yes"],
+              ["Expiratory reserve volume", "1200", "Yes"],
+              ["Residual volume", "1200", "No"],
+            ],
+            { caption: "Lung volume measurements" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3200 }],
@@ -987,12 +1262,21 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "Vital capacity",
-                statement: "Vital capacity $=$ tidal volume $+$ inspiratory reserve $+$ expiratory reserve.",
+                statement:
+                  "Vital capacity $=$ tidal volume $+$ inspiratory reserve $+$ expiratory reserve.",
               },
             ],
             steps: [
-              { reasoning: "$500+1500+1200=3200\\ \\text{cm}^3$.", marks: 1, markCode: "M" },
-              { reasoning: "Vital capacity is 3200 cm³.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$500+1500+1200=3200\\ \\text{cm}^3$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Vital capacity is 3200 cm³.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3200 cm³",
             commonErrors: ["Including residual volume."],
@@ -1012,12 +1296,21 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "Total lung capacity",
-                statement: "Total lung capacity $=$ vital capacity $+$ residual volume.",
+                statement:
+                  "Total lung capacity $=$ vital capacity $+$ residual volume.",
               },
             ],
             steps: [
-              { reasoning: "$3200+1200=4400\\ \\text{cm}^3$.", marks: 1, markCode: "M" },
-              { reasoning: "Total lung capacity is 4400 cm³.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$3200+1200=4400\\ \\text{cm}^3$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total lung capacity is 4400 cm³.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4400 cm³",
             commonErrors: ["Subtracting residual volume."],
@@ -1037,12 +1330,21 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "Volume change",
-                statement: "Increase $=$ exercise tidal volume $-$ resting tidal volume.",
+                statement:
+                  "Increase $=$ exercise tidal volume $-$ resting tidal volume.",
               },
             ],
             steps: [
-              { reasoning: "$800-500=300\\ \\text{cm}^3$.", marks: 1, markCode: "M" },
-              { reasoning: "Tidal volume increases by 300 cm³.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$800-500=300\\ \\text{cm}^3$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Tidal volume increases by 300 cm³.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "300 cm³",
             commonErrors: ["Adding volumes instead of subtracting."],
@@ -1062,12 +1364,21 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "Ventilation rate",
-                statement: "Ventilation rate $=$ breathing rate $\\times$ tidal volume.",
+                statement:
+                  "Ventilation rate $=$ breathing rate $\\times$ tidal volume.",
               },
             ],
             steps: [
-              { reasoning: "$12 \\times 0.5 = 6$ dm³ min$^{-1}$.", marks: 1, markCode: "M" },
-              { reasoning: "The ventilation rate is 6 dm³ min$^{-1}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$12 \\times 0.5 = 6$ dm³ min$^{-1}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The ventilation rate is 6 dm³ min$^{-1}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "6 dm³ min$^{-1}$",
             commonErrors: ["Multiplying by residual volume."],
@@ -1078,6 +1389,24 @@ export const lesson413: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "Tidal volume is $500\\ \\text{cm}^3$ and inspiratory reserve volume is $1500\\ \\text{cm}^3$. Calculate the maximum volume of air that can be inhaled in one breath.",
+          figure: acctTable(
+            ["Volume", "Value (cm³)", "Inhaled?"],
+            [
+              ["Tidal volume", "500", "Yes — normal breath"],
+              [
+                "Inspiratory reserve volume",
+                "1500",
+                "Yes — extra forceful inhale",
+              ],
+              [
+                "Expiratory reserve volume",
+                "1200",
+                "No — exhaled, not inhaled",
+              ],
+              ["Residual volume", "1200", "No — cannot be exhaled"],
+            ],
+            { caption: "Which volumes contribute to a maximum breath?" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 2000 }],
@@ -1087,12 +1416,21 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "Maximum inhalation",
-                statement: "Maximum inhaled volume $=$ tidal volume $+$ inspiratory reserve volume.",
+                statement:
+                  "Maximum inhaled volume $=$ tidal volume $+$ inspiratory reserve volume.",
               },
             ],
             steps: [
-              { reasoning: "$500+1500=2000\\ \\text{cm}^3$.", marks: 1, markCode: "M" },
-              { reasoning: "The maximum inhaled volume is 2000 cm³.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$500+1500=2000\\ \\text{cm}^3$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The maximum inhaled volume is 2000 cm³.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2000 cm³",
             commonErrors: ["Including expiratory reserve volume."],
@@ -1109,16 +1447,92 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Breathing control",
-                statement: "Chemoreceptors detect $CO_2$/$H^+$ changes and signal the respiratory centres to alter breathing rate.",
+                statement:
+                  "Chemoreceptors detect $CO_2$/$H^+$ changes and signal the respiratory centres to alter breathing rate.",
               },
             ],
             steps: [
-              { reasoning: "Rising $CO_2$ lowers blood pH and stimulates chemoreceptors.", marks: 1, markCode: "M" },
-              { reasoning: "Signals go to the medulla to increase breathing rate and depth.", marks: 1, markCode: "M" },
-              { reasoning: "Faster ventilation removes $CO_2$ and restores normal pH.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Rising $CO_2$ lowers blood pH and stimulates chemoreceptors.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Signals go to the medulla to increase breathing rate and depth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Faster ventilation removes $CO_2$ and restores normal pH.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "$CO_2$ stimulates chemoreceptors, increasing ventilation to remove carbon dioxide.",
+            finalAnswer:
+              "$CO_2$ stimulates chemoreceptors, increasing ventilation to remove carbon dioxide.",
             commonErrors: ["Saying oxygen directly controls breathing rate."],
+          },
+        },
+        {
+          id: "ciealb-u4-ventilation-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows ventilation measurements for a person at rest and during exercise. Explain the changes in breathing rate and depth with reference to the data.",
+          figure: acctTable(
+            ["Measurement", "At rest", "During exercise"],
+            [
+              ["Breathing rate (breaths min⁻¹)", "12", "35"],
+              ["Tidal volume (dm³)", "0.5", "1.5"],
+              ["Expired air CO₂ (%)", "4.0", "5.5"],
+              ["Expired air O₂ (%)", "16.0", "14.5"],
+            ],
+            { caption: "Ventilation at rest vs during exercise" },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Breathing control",
+                statement:
+                  "Chemoreceptors detect blood CO₂ / H⁺; the medulla raises rate and depth to remove CO₂.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Exercise raises CO₂ production → expired CO₂ rises from 4.0% to 5.5% and blood CO₂ / H⁺ rises.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Chemoreceptors in medulla / blood vessels detect the change and signal respiratory muscles.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rate rises 12 → 35 breaths min⁻¹ and tidal volume 0.5 → 1.5 dm³, increasing ventilation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Greater ventilation removes more CO₂ (and supplies O₂, fallen to 14.5%) restoring homeostasis.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Exercise raises blood CO₂ → chemoreceptors → faster, deeper breathing removes more CO₂ and supplies O₂.",
+            commonErrors: [
+              "Saying oxygen (not CO₂) directly triggers the increase.",
+              "Describing the data without explaining the control mechanism.",
+            ],
           },
         },
       ],

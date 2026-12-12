@@ -48,14 +48,17 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Beyond protons",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Brønsted–Lowry theory defines acids as proton donors and bases as proton acceptors — it only covers reactions involving H$^+$. Lewis theory is broader: a Lewis acid is ANY electron-pair acceptor and a Lewis base is ANY electron-pair donor. Every Brønsted acid is also a Lewis acid (H$^+$ accepts a lone pair), but many Lewis acids contain no hydrogen at all — BF$_3$, AlCl$_3$, and transition metal ions are all Lewis acids.",
           },
           {
             heading: "Why species are Lewis acidic/basic",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Lewis acids have either an incomplete octet (BF$_3$: B has 6 electrons), an empty orbital (metal cations), or a polarisable centre (CO$_2$ carbon). Lewis bases have lone pairs available for donation — NH$_3$ (N lone pair), H$_2$O (two lone pairs), halide ions, and virtually all ligands. The reaction forms a coordinate (dative) bond where both electrons come from the base.",
           },
           {
             heading: "Examples",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "$BF_3 + F^- \\to BF_4^-$ (BF$_3$ accepts F$^-$'s lone pair); $AlCl_3 + Cl^- \\to AlCl_4^-$; $Cu^{2+} + 4NH_3 \\to [Cu(NH_3)_4]^{2+}$; $H^+ + NH_3 \\to NH_4^+$ (the simplest Lewis reaction — H$^+$ is a Lewis acid, NH$_3$ a Lewis base).",
           },
         ],
@@ -77,6 +80,7 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "Classify each species as Lewis acid or Lewis base: BF$_3$, NH$_3$, Al$^{3+}$, H$_2$O, Cl$^-$, CO$_2$.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Lewis acids: BF$_3$ (incomplete octet), Al$^{3+}$ (empty orbitals), CO$_2$ (electrophilic carbon). Lewis bases: NH$_3$, H$_2$O, Cl$^-$ (all have lone pairs).",
         },
@@ -910,14 +914,17 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Three theories",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Arrhenius: acid produces H$^+$ in water, base produces OH$^-$ — limited to aqueous solutions. Brønsted–Lowry: acid donates H$^+$, base accepts H$^+$ — covers proton transfer in any solvent. Lewis: acid accepts electron pair, base donates electron pair — most general, includes reactions with no H$^+$ at all. Every Arrhenius acid is a Brønsted acid; every Brønsted acid is a Lewis acid (H$^+$ is a Lewis acid).",
           },
           {
             heading: "Amphoteric species",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Some species can act as both acid and base depending on the partner. Water: accepts H$^+$ (base) from strong acids, donates H$^+$ (acid) to strong bases — this is why it has pH 7 (equal H$^+$ and OH$^-$ from autoionisation). HCO$_3^-$: accepts H$^+$ to form H$_2$CO$_3$ or donates H$^+$ to form CO$_3^{2-}$. Al$_2$O$_3$ and Al(OH)$_3$ dissolve in both acids and bases — classic amphoteric oxides/hydroxides.",
           },
           {
             heading: "Metal cation acidity",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Small, highly charged metal cations like Al$^{3+}$ and Fe$^{3+}$ are Lewis acids — they polarise coordinated water molecules, weakening the O–H bond so water donates H$^+$ more easily: $[Al(H_2O)_6]^{3+} + H_2O \\rightleftharpoons [Al(H_2O)_5(OH)]^{2+} + H_3O^+$. This is why solutions of AlCl$_3$, FeCl$_3$ and NH$_4$Cl are acidic.",
           },
         ],
@@ -940,6 +947,7 @@ export const lesson43: Lesson = {
         ],
         workedExample: {
           problem: "Explain why a solution of FeCl$_3$ is acidic.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Fe$^{3+}$ is a Lewis acid — it accepts electron density from water molecules, polarising the O–H bonds. The coordinated water loses H$^+$ more easily, making the solution acidic: $[Fe(H_2O)_6]^{3+} + H_2O \\rightleftharpoons [Fe(H_2O)_5(OH)]^{2+} + H_3O^+$.",
         },
@@ -1782,6 +1790,84 @@ export const lesson43: Lesson = {
             commonErrors: [
               "Choosing HCl — it donates H$^+$ so it IS a Brønsted acid too.",
             ],
+          },
+        },
+        {
+          id: "chemhl-u4-acid-theories-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Lewis Acids and Bases, the figure tabulates four recorded concentrations. Calculate the range, the mean concentration, and the percentage decrease from the first to the last measurement.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded chemical values",
+                columns: ["Measurement", "Concentration", "Unit"],
+                rows: [
+                  ["Measurement 1", "0.200", "mol dm⁻³"],
+                  ["Measurement 2", "0.150", "mol dm⁻³"],
+                  ["Measurement 3", "0.100", "mol dm⁻³"],
+                  ["Measurement 4", "0.050", "mol dm⁻³"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Range of concentrations",
+                answer: 0.15,
+                unit: "mol dm⁻³",
+              },
+              {
+                label: "Mean concentration",
+                answer: 0.125,
+                tolerance: 0.001,
+                unit: "mol dm⁻³",
+              },
+              {
+                label: "Percentage decrease from first to last measurement",
+                answer: 75,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The highest concentration is $0.200$ and the lowest is $0.050$, so the range is $0.150$ mol dm$^{-3}$.",
+                working: "0.200 - 0.050 = 0.150",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(0.200 + 0.150 + 0.100 + 0.050)/4 = 0.500/4 = 0.125$ mol dm$^{-3}$.",
+                working: "\\frac{0.200+0.150+0.100+0.050}{4} = 0.125",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(0.200 - 0.050)/0.200 \\times 100 = 75.0\\%$.",
+                working: "\\frac{0.200-0.050}{0.200} \\times 100 = 75.0",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.150$ mol dm$^{-3}$; $0.125$ mol dm$^{-3}$; $75.0\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

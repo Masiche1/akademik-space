@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson64: Lesson = {
   id: "cipum-u6-lesson-6-4",
@@ -51,14 +52,55 @@ export const lesson64: Lesson = {
         sections: [
           {
             heading: "Arithmetic series",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Arithmetic series",
+                  columns: ["Quantity", "Formula"],
+                  rows: [
+                    ["nth term", "$a_n=a+(n-1)d$"],
+                    ["Sum", "$S_n=\\frac{n}{2}(2a+(n-1)d)=\\frac{n}{2}(a+l)$"],
+                  ],
+                },
+              ],
+            },
             body: "**nth term**: a_n = a + (n−1)d. **Sum**: S_n = n/2(2a + (n−1)d) = n/2(a + l). d = common difference. Used for linear growth.",
           },
           {
             heading: "Geometric series",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Geometric series",
+                  columns: ["Quantity", "Formula"],
+                  rows: [
+                    ["nth term", "$a_n=ar^{n-1}$"],
+                    ["Sum", "$S_n=\\frac{a(1-r^n)}{1-r}$"],
+                    ["Infinite", "$S_\\infty=\\frac{a}{1-r}$ if $|r|<1$"],
+                  ],
+                },
+              ],
+            },
             body: "**nth term**: a_n = ar^(n−1). **Sum**: S_n = a(1−r^n)/(1−r). **Infinite**: S_∞ = a/(1−r) if |r| < 1. Used for exponential growth/decay, repeating decimals.",
           },
           {
             heading: "Sigma notation",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Sigma properties",
+                  columns: ["Rule", "Statement"],
+                  rows: [
+                    ["Scalar", "$\\sum ca_k=c\\sum a_k$"],
+                    ["Split", "$\\sum(a_k+b_k)=\\sum a_k+\\sum b_k$"],
+                    ["Example", "$\\sum_{k=1}^4 k = 1+2+3+4=10$"],
+                  ],
+                },
+              ],
+            },
             body: "Σ_{k=1}^{n} a_k = a_1 + a_2 + ... + a_n. Properties: Σ(ca_k) = cΣa_k; Σ(a_k + b_k) = Σa_k + Σb_k. Useful for compact sums.",
           },
         ],
@@ -71,9 +113,96 @@ export const lesson64: Lesson = {
         workedExample: {
           problem: "Sum of 1 + 2 + 4 + ... + 256 (geometric, r=2).",
           solution: "a=1, r=2, n=9 (256 = 2^8). S_9 = (2^9−1)/(2−1) = 511.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Series 1 + 2 + 4 + … + 256",
+                columns: ["Term", "Value", "Running total"],
+                rows: [
+                  ["$a$", "$1$", "$1$"],
+                  ["$r$", "$2$", ""],
+                  ["$n$", "$9$ (since $256=2^8$)", ""],
+                  ["$S_9$", "$\\frac{2^9-1}{2-1}$", "$511$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cipum-u6-s1-q31",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Find the sum to infinity of $18 + 6 + 2 + \\frac{2}{3} + \\cdots$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Geometric series",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["$a$", "$18$"],
+                  ["$r$", "$\\frac13$"],
+                  ["$|r|<1$?", "yes"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$S_\\infty$", answer: 27 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Infinite sum",
+                statement: "$S_\\infty=\\frac{a}{1-r}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$S_\\infty=\\frac{18}{1-1/3}=\\frac{18}{2/3}=27$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $27$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$27$",
+          },
+        },
+        {
+          id: "cipum-u6-s1-q32",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Evaluate $\\sum_{k=1}^{10} (3k - 1)$.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Sigma",
+                statement: "Split into $3\\sum k - \\sum 1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\sum_{k=1}^{10}k=55$; $\\sum_{k=1}^{10}1=10$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$3(55)-10=155$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $155$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$155$",
+          },
+        },
         {
           id: "cipum-u6-s1-q1",
           difficulty: "foundation",
@@ -87,7 +216,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Constant ratio" },
               { id: "d", text: "Random terms" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -116,7 +245,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Constant ratio between terms" },
               { id: "d", text: "No pattern" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -143,7 +272,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "ar^(n−1)" },
               { id: "d", text: "a·r^n" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -170,7 +299,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "a+r^n" },
               { id: "d", text: "a+(n−1)d" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -197,7 +326,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "r = 1" },
               { id: "d", text: "|r| < 1" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -220,7 +349,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "a/(1+r)" },
               { id: "d", text: "ar/(1−r)" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -247,7 +376,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Derivative" },
               { id: "d", text: "Product" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -270,7 +399,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Neither" },
               { id: "d", text: "Constant" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -293,7 +422,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Arithmetic" },
               { id: "d", text: "Neither" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -316,7 +445,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "n(n+1)/2" },
               { id: "d", text: "2^n" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -343,7 +472,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "210" },
               { id: "d", text: "100" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -370,7 +499,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "19" },
               { id: "d", text: "17" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -397,7 +526,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "2" },
               { id: "d", text: "4" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -424,7 +553,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "5(2^10 − 1) = 5115" },
               { id: "d", text: "2047" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -451,7 +580,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "1/3" },
               { id: "d", text: "1/2" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -478,7 +607,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "36" },
               { id: "d", text: "14" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -501,7 +630,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "10" },
               { id: "d", text: "7" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -524,7 +653,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "6" },
               { id: "d", text: "2" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -547,7 +676,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "3" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -689,7 +818,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "n + 3" },
               { id: "d", text: "5n + 4" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -767,7 +896,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "n(a+l)" },
               { id: "d", text: "a(1−r^n)/(1−r)" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -878,14 +1007,57 @@ export const lesson64: Lesson = {
         sections: [
           {
             heading: "Proof by induction",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Induction steps",
+                  columns: ["Step", "What to do"],
+                  rows: [
+                    ["1. Base", "Verify for $n=1$"],
+                    ["2. Hypothesis", "Assume true for $n=k$"],
+                    ["3. Step", "Prove for $n=k+1$"],
+                    ["4. Conclusion", "True for all $n\\ge1$"],
+                  ],
+                },
+              ],
+            },
             body: "**Steps**: (1) Base case n=1 — verify. (2) Inductive hypothesis: assume true for n=k. (3) Prove for n=k+1 using hypothesis. (4) Conclude true for all n ≥ 1 by induction.",
           },
           {
             heading: "Proof by contradiction",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Contradiction structure",
+                  columns: ["Step", "Statement"],
+                  rows: [
+                    ["Assume", "$\\neg P$ is true"],
+                    ["Derive", "a contradiction"],
+                    ["Conclude", "$P$ must be true"],
+                  ],
+                },
+              ],
+            },
             body: "Assume the negation of what you want to prove → derive contradiction → original must be true. Classic for √2 irrational, infinite primes.",
           },
           {
             heading: "Direct proof",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Proof methods",
+                  columns: ["Method", "When to use"],
+                  rows: [
+                    ["Direct", "Prove 'if $P$ then $Q$' by logic chain"],
+                    ["Contradiction", "Irrationality, infinitude"],
+                    ["Counterexample", "Disprove a universal claim"],
+                  ],
+                },
+              ],
+            },
             body: "Assume hypothesis → chain of logical steps → conclude result. Used for 'if P then Q' statements. Also proof by counterexample (disprove with one example) and disproof.",
           },
         ],
@@ -899,9 +1071,100 @@ export const lesson64: Lesson = {
           problem: "Prove 1+2+...+n = n(n+1)/2 by induction.",
           solution:
             "n=1: 1 = 1·2/2 ✓. Assume for n=k: sum = k(k+1)/2. For k+1: k(k+1)/2 + (k+1) = (k+1)(k/2+1) = (k+1)(k+2)/2 ✓.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Induction steps",
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Base $n=1$", "$1=\\frac{1\\cdot2}{2}$ ✓"],
+                  ["Hypothesis $n=k$", "$S_k=\\frac{k(k+1)}{2}$"],
+                  [
+                    "Step $n=k+1$",
+                    "$S_{k+1}=\\frac{k(k+1)}{2}+(k+1)=\\frac{(k+1)(k+2)}{2}$",
+                  ],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cipum-u6-p1-q31",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Prove by induction that $1 + 3 + 5 + \\cdots + (2n-1) = n^2$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Induction plan",
+                columns: ["Step", "Check"],
+                rows: [
+                  ["Base $n=1$", "$1=1^2$ ✓"],
+                  ["Hypothesis", "$\\sum_{k=1}^n(2k-1)=n^2$"],
+                  ["Step", "add $(2k+1)$, get $(k+1)^2$"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Induction",
+                statement: "Base + hypothesis + k+1 step.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$n=1$: $1=1^2$ ✓; assume $\\sum=k^2$; then sum $=k^2+(2k+1)=(k+1)^2$ ✓.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: proven for all $n\\ge1$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Proof complete",
+          },
+        },
+        {
+          id: "cipum-u6-p1-q32",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Prove by contradiction that there is no rational number $x$ such that $x^2 = 2$.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Contradiction",
+                statement: "Assume $\\sqrt2=\\frac{p}{q}$ in lowest terms.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$p^2=2q^2$ → $p$ even, $p=2m$ → $q^2=2m^2$ → $q$ even → contradiction.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $\\sqrt2$ is irrational.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Proven",
+          },
+        },
         {
           id: "cipum-u6-p1-q1",
           difficulty: "foundation",
@@ -915,7 +1178,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Only step" },
               { id: "d", text: "Base case + inductive step" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -944,7 +1207,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Prove for n=1" },
               { id: "d", text: "Base case" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -971,7 +1234,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Induction" },
               { id: "d", text: "Base case" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -998,7 +1261,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "No effect" },
               { id: "d", text: "Prove it" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1025,7 +1288,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "P and derives Q" },
               { id: "d", text: "¬P" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1052,7 +1315,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "All numbers" },
               { id: "d", text: "Integers n ≥ 1" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1079,7 +1342,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "n = 1" },
               { id: "d", text: "n = ∞" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1102,7 +1365,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Counterexample" },
               { id: "d", text: "Induction" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1129,7 +1392,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Unknown" },
               { id: "d", text: "Original statement is true" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1158,7 +1421,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Intuitive" },
               { id: "d", text: "Logically valid for all cases" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1185,7 +1448,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Induction" },
               { id: "d", text: "Contradiction" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1214,7 +1477,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "n=1" },
               { id: "d", text: "Nothing" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1244,7 +1507,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "No reason" },
               { id: "d", text: "One example" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1273,7 +1536,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Proof" },
               { id: "d", text: "Nothing" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1300,7 +1563,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "if P then ¬Q" },
               { id: "d", text: "if ¬Q then ¬P" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1327,7 +1590,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Negations" },
               { id: "d", text: "Unrelated" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1354,7 +1617,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "p, q even" },
               { id: "d", text: "√2 irrational" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1381,7 +1644,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "n=1" },
               { id: "d", text: "Nothing" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1408,7 +1671,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "All possible cases" },
               { id: "d", text: "Most cases" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1564,7 +1827,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Direct" },
               { id: "d", text: "Induction" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1650,7 +1913,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Statement splits into cases" },
               { id: "d", text: "Never" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1773,14 +2036,67 @@ export const lesson64: Lesson = {
         sections: [
           {
             heading: "Separable equations",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Separation steps",
+                  columns: ["Step", "Working"],
+                  rows: [
+                    ["Separate", "$\\frac{dy}{g(y)}=f(x)\\,dx$"],
+                    ["Integrate", "$\\int\\frac{dy}{g(y)}=\\int f(x)dx$"],
+                    ["Condition", "apply initial value to find $C$"],
+                  ],
+                },
+              ],
+            },
             body: "Write dy/dx = f(x)g(y) → separate: dy/g(y) = f(x)dx → integrate both sides. Gives implicit solution. Example: dy/dx = x/y → y dy = x dx → y²/2 = x²/2 + C.",
           },
           {
             heading: "Linear equations",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Integrating factor method",
+                  columns: ["Step", "Action"],
+                  rows: [
+                    ["Form", "$\\frac{dy}{dx}+P(x)y=Q(x)$"],
+                    ["IF", "$\\mu=e^{\\int P\\,dx}$"],
+                    [
+                      "Solve",
+                      "$(\\mu y)'=\\mu Q \\Rightarrow y=\\frac1\\mu\\int\\mu Q\\,dx$",
+                    ],
+                  ],
+                },
+              ],
+            },
             body: "Form: dy/dx + P(x)y = Q(x). **Integrating factor**: μ = e^(∫P dx). Multiply through: (μy)′ = μQ → integrate → y = (1/μ)∫μQ dx.",
           },
           {
             heading: "Applications",
+            figure: graphFigure({
+              x: [0, 5],
+              y: [0, 8],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [1, 1.6],
+                    [2, 2.7],
+                    [3, 4.5],
+                    [4, 7.4],
+                    [5, 12],
+                  ],
+                  label: "$y=e^x$ growth",
+                },
+              ],
+              caption:
+                "$\\frac{dy}{dx}=ky$ gives exponential growth $y=Ae^{kx}$.",
+            }),
             body: "Growth/decay: dy/dx = ky → y = Ae^(kx). Newton's cooling, population models, mixing problems. Initial conditions determine constant.",
           },
         ],
@@ -1794,9 +2110,114 @@ export const lesson64: Lesson = {
           problem: "Solve dy/dx = 2x with y(0) = 1.",
           solution:
             "Separable: dy = 2x dx → y = x² + C. y(0)=1 → C=1. y = x² + 1.",
+          figure: graphFigure({
+            x: [-2.5, 2.5],
+            y: [-0.5, 7],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-2, 5],
+                  [-1, 2],
+                  [0, 1],
+                  [1, 2],
+                  [2, 5],
+                ],
+                label: "$y=x^2+1$",
+              },
+            ],
+            points: [{ at: [0, 1], label: "$y(0)=1$" }],
+            caption: "Solution curve satisfies the initial condition.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u6-d1-q31",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Solve $\\frac{dy}{dx} = \\frac{y}{x}$ with $y(1) = 2$, for $x > 0$.",
+          figure: graphFigure({
+            x: [0.5, 4],
+            y: [0, 8],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 2],
+                  [2, 4],
+                  [3, 6],
+                  [4, 8],
+                ],
+                label: "$y=2x$",
+              },
+            ],
+            points: [{ at: [1, 2], label: "$y(1)=2$" }],
+            caption: "Solution passes through $(1,2)$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Separable",
+                statement:
+                  "$\\frac{dy}{y}=\\frac{dx}{x} \\Rightarrow \\ln y=\\ln x+C$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Integrate: $\\ln y=\\ln x+C \\Rightarrow y=Ax$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$y(1)=2 \\Rightarrow A=2$, so $y=2x$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $y=2x$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$y=2x$",
+          },
+        },
+        {
+          id: "cipum-u6-d1-q32",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A population satisfies $\\frac{dN}{dt} = 0.1N$, $N(0)=500$. Find $N$ when $t=10$.",
+          response: {
+            type: "numeric",
+            parts: [{ label: "$N(10)$", answer: 1359 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Exponential model",
+                statement: "$N=Ae^{kt}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$A=500$ from initial condition; $N=500e^{0.1t}$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "$N(10)=500e^{1}\\approx1359$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $\\approx1359$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$N(10)\\approx1359$",
+          },
+        },
         {
           id: "cipum-u6-d1-q1",
           difficulty: "foundation",
@@ -1810,7 +2231,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "No function" },
               { id: "d", text: "Only function" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1843,7 +2264,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "dy/dx = f(x)+g(y)" },
               { id: "d", text: "dy/dx = f(x)g(y)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1868,7 +2289,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "dy/dx = f(y)" },
               { id: "d", text: "No form" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1895,7 +2316,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "e^(∫Q dx)" },
               { id: "d", text: "Q(x)" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1922,7 +2343,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "y = kx" },
               { id: "d", text: "y = Ae^(kx)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1949,7 +2370,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Differentiate" },
               { id: "d", text: "Find the constant of integration" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1976,7 +2397,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Separable" },
               { id: "d", text: "Neither" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2003,7 +2424,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Only linear" },
               { id: "d", text: "Only separable" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2026,7 +2447,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Zero" },
               { id: "d", text: "Third" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2053,7 +2474,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Integrating factor" },
               { id: "d", text: "Separating variables" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2078,7 +2499,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "y = 3x³ + C" },
               { id: "d", text: "y = 6x + C" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2101,7 +2522,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "y = x² + 1" },
               { id: "d", text: "y² = x²" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2128,7 +2549,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "y = Ae^(−x)" },
               { id: "d", text: "y = e^x" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2151,7 +2572,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Decay" },
               { id: "d", text: "Exponential growth" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2174,7 +2595,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Constant" },
               { id: "d", text: "Exponential decay" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2197,7 +2618,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "y = e^x + C" },
               { id: "d", text: "y = x + C" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2220,7 +2641,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "dy/dx = y²" },
               { id: "d", text: "dy/dx = −k(y − T_env)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2243,7 +2664,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Separable" },
               { id: "d", text: "Second order" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2266,7 +2687,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Particular only" },
               { id: "d", text: "General solution with constant determined" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2419,7 +2840,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "y = x²/2 + C" },
               { id: "d", text: "y = ln|x| + C" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2501,7 +2922,7 @@ export const lesson64: Lesson = {
               { id: "c", text: "Neither" },
               { id: "d", text: "Separable and linear" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [

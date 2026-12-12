@@ -12,17 +12,37 @@ export const lesson13: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Subtext", definition: "The underlying meaning or attitude beneath the surface text." },
-    { term: "Cultural assumption", definition: "A belief or value treated as normal within a particular culture or context." },
-    { term: "Perspective", definition: "The viewpoint shaped by culture, experience, position or purpose." },
-    { term: "Irony", definition: "A contrast between what is said and what is meant, often used critically." },
-    { term: "Representation", definition: "The way people, groups or ideas are portrayed in media." },
+    {
+      term: "Subtext",
+      definition:
+        "The underlying meaning or attitude beneath the surface text.",
+    },
+    {
+      term: "Cultural assumption",
+      definition:
+        "A belief or value treated as normal within a particular culture or context.",
+    },
+    {
+      term: "Perspective",
+      definition:
+        "The viewpoint shaped by culture, experience, position or purpose.",
+    },
+    {
+      term: "Irony",
+      definition:
+        "A contrast between what is said and what is meant, often used critically.",
+    },
+    {
+      term: "Representation",
+      definition: "The way people, groups or ideas are portrayed in media.",
+    },
   ],
   concepts: [
     {
       id: "mla5-u1-media-nuance",
       title: "Nuance in media texts",
-      skill: "Detect subtext, irony, framing and cultural assumptions in complex media.",
+      skill:
+        "Detect subtext, irony, framing and cultural assumptions in complex media.",
       lesson: {
         sections: [
           {
@@ -39,12 +59,22 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Nuance signals", statement: "Included vs omitted / literal vs implied / labelled vs framed" },
-          { name: "Framing cues", statement: "riot vs demonstration / crisis vs challenge / victims vs participants" },
+          {
+            name: "Nuance signals",
+            statement:
+              "Included vs omitted / literal vs implied / labelled vs framed",
+          },
+          {
+            name: "Framing cues",
+            statement:
+              "riot vs demonstration / crisis vs challenge / victims vs participants",
+          },
         ],
         workedExample: {
-          problem: "Headline: 'Officials welcome 'spontaneous' festival crowds'. What might 'spontaneous' imply?",
-          solution: "It may imply the crowd was not fully authorised or that the writer is questioning the official account.",
+          problem:
+            "Headline: 'Officials welcome 'spontaneous' festival crowds'. What might 'spontaneous' imply?",
+          solution:
+            "It may imply the crowd was not fully authorised or that the writer is questioning the official account.",
         },
       },
       questions: [
@@ -57,7 +87,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The technical quality of a video" },
-              { id: "b", text: "The angle or perspective through which an event is presented" },
+              {
+                id: "b",
+                text: "The angle or perspective through which an event is presented",
+              },
               { id: "c", text: "The length of a headline" },
               { id: "d", text: "The number of facts included" },
             ],
@@ -65,12 +98,23 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Framing", statement: "The perspective or angle used to present an event." },
+              {
+                kind: "definition",
+                name: "Framing",
+                statement: "The perspective or angle used to present an event.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — framing = angle/perspective.", working: "perspective", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — framing = angle/perspective.",
+                working: "perspective",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** The angle or perspective through which an event is presented",
+            finalAnswer:
+              "**(b)** The angle or perspective through which an event is presented",
             commonErrors: ["Confusing framing with factual accuracy."],
             examinerNote: "B1 for (b).",
           },
@@ -89,15 +133,38 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Headline framing", statement: "Word choice foregrounds purpose in A and disruption in B." },
+              {
+                kind: "skill",
+                name: "Headline framing",
+                statement:
+                  "Word choice foregrounds purpose in A and disruption in B.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — A frames students by purpose: safer crossings.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — B frames event by impact: traffic disrupted.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — different labels ('march' vs 'block') carry different values.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — A frames students by purpose: safer crossings.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — B frames event by impact: traffic disrupted.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — different labels ('march' vs 'block') carry different values.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "A emphasises the students' purpose; B emphasises disruption and uses more negative wording.",
-            commonErrors: ["Saying one headline is false rather than differently framed."],
+            finalAnswer:
+              "A emphasises the students' purpose; B emphasises disruption and uses more negative wording.",
+            commonErrors: [
+              "Saying one headline is false rather than differently framed.",
+            ],
             examinerNote: "Must explain framing, not truth value.",
           },
         },
@@ -115,16 +182,44 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media analysis", statement: "Reported claims, labels and balance must be evaluated." },
+              {
+                kind: "skill",
+                name: "Media analysis",
+                statement:
+                  "Reported claims, labels and balance must be evaluated.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'largely peaceful' conflicts with reported clashes, creating ambiguity.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'patriotic energy' is evaluative; 'organisers insisted' signals dispute.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — equal space is given but context and witnesses are omitted.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — apparent balance may mask missing verification.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'largely peaceful' conflicts with reported clashes, creating ambiguity.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'patriotic energy' is evaluative; 'organisers insisted' signals dispute.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — equal space is given but context and witnesses are omitted.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — apparent balance may mask missing verification.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "The article appears balanced but relies on disputed claims and omits independent verification and context.",
-            commonErrors: ["Assuming equal space automatically means balanced reporting."],
+            finalAnswer:
+              "The article appears balanced but relies on disputed claims and omits independent verification and context.",
+            commonErrors: [
+              "Assuming equal space automatically means balanced reporting.",
+            ],
             examinerNote: "Must assess balance through evidence quality.",
           },
         },
@@ -140,28 +235,103 @@ export const lesson13: Lesson = {
           },
           stem: "Read the item and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Identify two different purposes or perspectives on the festival.", marks: 2 },
-            { label: "b", prompt: "What does the phrase 'colourful spectacle' omit?", marks: 2 },
-            { label: "c", prompt: "Explain the local journalist's warning about public display.", marks: 2 },
-            { label: "d", prompt: "Write a 80-100 word response showing cultural awareness.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify two different purposes or perspectives on the festival.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What does the phrase 'colourful spectacle' omit?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain the local journalist's warning about public display.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 80-100 word response showing cultural awareness.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural media interpretation", statement: "Recognise representation, omission and respectful participation." },
+              {
+                kind: "skill",
+                name: "Intercultural media interpretation",
+                statement:
+                  "Recognise representation, omission and respectful participation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — local purpose: heritage/hospitality; international frame: spectacle.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — identifies both insider and outsider perspectives.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — omits religious significance and deeper meanings.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — focuses on surface aesthetics rather than context.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — public display can be mistaken for full understanding.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — respectful participation requires learning meanings.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — response is culturally sensitive, accurate and respectful.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — response avoids appropriation and remains within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — local purpose: heritage/hospitality; international frame: spectacle.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — identifies both insider and outsider perspectives.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — omits religious significance and deeper meanings.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — focuses on surface aesthetics rather than context.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — public display can be mistaken for full understanding.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — respectful participation requires learning meanings.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — response is culturally sensitive, accurate and respectful.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — response avoids appropriation and remains within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) heritage celebration vs spectacle (b) religious significance/context (c) display is not understanding (d) culturally aware response.",
-            commonErrors: ["Treating all cultural representation as equivalent."],
+            finalAnswer:
+              "(a) heritage celebration vs spectacle (b) religious significance/context (c) display is not understanding (d) culturally aware response.",
+            commonErrors: [
+              "Treating all cultural representation as equivalent.",
+            ],
             examinerNote: "(d) should avoid appropriation or stereotypes.",
           },
         },
@@ -173,7 +343,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The underlying meaning or attitude beneath the surface text" },
+              {
+                id: "a",
+                text: "The underlying meaning or attitude beneath the surface text",
+              },
               { id: "b", text: "The font size used in a headline" },
               { id: "c", text: "The literal meaning of every word" },
               { id: "d", text: "A direct quotation from a source" },
@@ -182,12 +355,23 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subtext", statement: "Meaning implied beneath the surface text." },
+              {
+                kind: "definition",
+                name: "Subtext",
+                statement: "Meaning implied beneath the surface text.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — subtext is implied, not literal.", working: "implied", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — subtext is implied, not literal.",
+                working: "implied",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** The underlying meaning or attitude beneath the surface text",
+            finalAnswer:
+              "**(a)** The underlying meaning or attitude beneath the surface text",
             commonErrors: ["Confusing subtext with literal content."],
             examinerNote: "B1 for (b).",
           },
@@ -209,10 +393,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Understatement", statement: "Minimising language that makes something seem smaller than it is." },
+              {
+                kind: "technique",
+                name: "Understatement",
+                statement:
+                  "Minimising language that makes something seem smaller than it is.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'minor hiccup' minimises a serious problem.", working: "understatement", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'minor hiccup' minimises a serious problem.",
+                working: "understatement",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Understatement",
             commonErrors: ["Reading 'hiccup' literally as a small event."],
@@ -242,10 +437,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Headline framing", statement: "Words like 'chaos' and 'gridlock' carry negative evaluation." },
+              {
+                kind: "skill",
+                name: "Headline framing",
+                statement:
+                  "Words like 'chaos' and 'gridlock' carry negative evaluation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'chaos' and 'gridlock' frame disruption negatively.", working: "negative frame", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'chaos' and 'gridlock' frame disruption negatively.",
+                working: "negative frame",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Headline B",
             commonErrors: ["Assuming both headlines are equally neutral."],
@@ -269,10 +475,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Framing labels", statement: "Different labels for one event reveal different frames." },
+              {
+                kind: "skill",
+                name: "Framing labels",
+                statement:
+                  "Different labels for one event reveal different frames.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'riot', 'demonstration', 'crisis' = 3 labels.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'riot', 'demonstration', 'crisis' = 3 labels.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Missing that all three describe the same event."],
@@ -293,16 +510,40 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Subtext detection", statement: "Official positive language can contrast sharply with participant accounts." },
+              {
+                kind: "skill",
+                name: "Subtext detection",
+                statement:
+                  "Official positive language can contrast sharply with participant accounts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — subtext: 'warmly welcomed' and 'frank and productive' present an official positive frame.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — contrast: delegates say 'tense' and left early.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — implication: official account may downplay conflict.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — subtext: 'warmly welcomed' and 'frank and productive' present an official positive frame.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — contrast: delegates say 'tense' and left early.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — implication: official account may downplay conflict.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Official warmth contrasts with delegates' 'tense' account; subtext suggests a rosier official frame.",
-            commonErrors: ["Accepting the minister's description as the full truth."],
-            examinerNote: "Must identify both accounts and the implied discrepancy.",
+            finalAnswer:
+              "Official warmth contrasts with delegates' 'tense' account; subtext suggests a rosier official frame.",
+            commonErrors: [
+              "Accepting the minister's description as the full truth.",
+            ],
+            examinerNote:
+              "Must identify both accounts and the implied discrepancy.",
           },
         },
         {
@@ -328,10 +569,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Irony", statement: "Excessive praise in a critical context signals the opposite." },
+              {
+                kind: "technique",
+                name: "Irony",
+                statement:
+                  "Excessive praise in a critical context signals the opposite.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'wonderfully convenient' is ironic given 'excuse'.", working: "irony", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'wonderfully convenient' is ironic given 'excuse'.",
+                working: "irony",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Ironic criticism of the excuse",
             commonErrors: ["Reading the praise literally."],
@@ -352,16 +604,44 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media analysis", statement: "Evaluate labels, balance of voices and omitted context." },
+              {
+                kind: "skill",
+                name: "Media analysis",
+                statement:
+                  "Evaluate labels, balance of voices and omitted context.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'reluctantly' and 'consultation' are company-framed labels; residents call it a 'formality'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — imbalance: company statement quoted at length; residents get one paragraph.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — omission: no alternative sites were offered.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — conclusion: framing favours the company's account.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'reluctantly' and 'consultation' are company-framed labels; residents call it a 'formality'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — imbalance: company statement quoted at length; residents get one paragraph.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — omission: no alternative sites were offered.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion: framing favours the company's account.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "The article frames the closure through company language, gives it more space, and omits that no alternatives were offered.",
-            commonErrors: ["Assuming quoting both sides equals balanced reporting."],
+            finalAnswer:
+              "The article frames the closure through company language, gives it more space, and omits that no alternatives were offered.",
+            commonErrors: [
+              "Assuming quoting both sides equals balanced reporting.",
+            ],
             examinerNote: "Must address framing, balance and omission.",
           },
         },
@@ -385,11 +665,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Loaded language", statement: "'Victims' and 'heroic' carry emotion; 'affected residents' is more neutral." },
+              {
+                kind: "skill",
+                name: "Loaded language",
+                statement:
+                  "'Victims' and 'heroic' carry emotion; 'affected residents' is more neutral.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'victims' and 'heroic' = 2 loaded words.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'affected residents' and 'response effort' = 2 neutral phrases.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'victims' and 'heroic' = 2 loaded words.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'affected residents' and 'response effort' = 2 neutral phrases.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2 loaded; 2 neutral.",
             commonErrors: ["Counting 'flood' or 'rescue' as loaded."],
@@ -413,10 +708,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Framing comparison", statement: "'Protesters' vs 'troublemakers' and 'demand' vs 'disrupt' frame differently." },
+              {
+                kind: "skill",
+                name: "Framing comparison",
+                statement:
+                  "'Protesters' vs 'troublemakers' and 'demand' vs 'disrupt' frame differently.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'Protesters'/'Troublemakers' and 'demand'/'disrupt' = 3 contrasted pairs.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'Protesters'/'Troublemakers' and 'demand'/'disrupt' = 3 contrasted pairs.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'action' or 'downtown' as evaluative."],
@@ -431,7 +737,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The framing may privilege official or perpetrator perspectives" },
+              {
+                id: "a",
+                text: "The framing may privilege official or perpetrator perspectives",
+              },
               { id: "b", text: "The victims had nothing to say" },
               { id: "c", text: "The report is guaranteed to be false" },
               { id: "d", text: "Nothing — omissions are always accidental" },
@@ -440,12 +749,24 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Omission analysis", statement: "What is left out reveals whose perspective the text privileges." },
+              {
+                kind: "skill",
+                name: "Omission analysis",
+                statement:
+                  "What is left out reveals whose perspective the text privileges.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — omitting victims' voices privileges other perspectives.", working: "perspective", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — omitting victims' voices privileges other perspectives.",
+                working: "perspective",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** The framing may privilege official or perpetrator perspectives",
+            finalAnswer:
+              "**(a)** The framing may privilege official or perpetrator perspectives",
             commonErrors: ["Assuming omissions carry no meaning."],
             examinerNote: "B1 for (b).",
           },
@@ -462,28 +783,103 @@ export const lesson13: Lesson = {
           },
           stem: "Read the item and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Identify two different frames used for the same decision.", marks: 2 },
-            { label: "b", prompt: "What does 'streamline resources' omit or soften?", marks: 2 },
-            { label: "c", prompt: "Explain how 'efficient' and 'false economy' interpret the same figures differently.", marks: 2 },
-            { label: "d", prompt: "Write a 80-100 word media response showing awareness of framing.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify two different frames used for the same decision.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What does 'streamline resources' omit or soften?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how 'efficient' and 'false economy' interpret the same figures differently.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 80-100 word media response showing awareness of framing.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Framing analysis", statement: "Identify frames, omissions and competing interpretations of the same facts." },
+              {
+                kind: "skill",
+                name: "Framing analysis",
+                statement:
+                  "Identify frames, omissions and competing interpretations of the same facts.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — frame 1: 'modernises learning' (positive); frame 2: 'silences readers' (negative).", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — both frames identified with their sources.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'streamline' softens the loss of a valued space.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — omits student attachment to the library.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'efficient' frames savings positively; 'false economy' frames them as short-sighted.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — same figures, opposite evaluations.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — response identifies framing explicitly and stays balanced.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — response is clear, accurate and within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — frame 1: 'modernises learning' (positive); frame 2: 'silences readers' (negative).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — both frames identified with their sources.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'streamline' softens the loss of a valued space.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — omits student attachment to the library.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'efficient' frames savings positively; 'false economy' frames them as short-sighted.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — same figures, opposite evaluations.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — response identifies framing explicitly and stays balanced.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — response is clear, accurate and within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) modernises vs silences (b) softens loss (c) positive vs negative reading of savings (d) framing-aware response.",
-            commonErrors: ["Treating the two reports as simply contradictory facts."],
+            finalAnswer:
+              "(a) modernises vs silences (b) softens loss (c) positive vs negative reading of savings (d) framing-aware response.",
+            commonErrors: [
+              "Treating the two reports as simply contradictory facts.",
+            ],
             examinerNote: "(d) should name the framing, not just pick a side.",
           },
         },
@@ -504,19 +900,36 @@ export const lesson13: Lesson = {
               { id: "a", text: "The editorial is neutral reporting" },
               { id: "b", text: "The plan is definitely flawless" },
               { id: "c", text: "The praise is fully independent" },
-              { id: "d", text: "The praise may be compromised by a conflict of interest" },
+              {
+                id: "d",
+                text: "The praise may be compromised by a conflict of interest",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conflict of interest", statement: "Source authorship by interested parties undermines apparent praise." },
+              {
+                kind: "skill",
+                name: "Conflict of interest",
+                statement:
+                  "Source authorship by interested parties undermines apparent praise.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the praising agency designed the plan, so praise is suspect.", working: "conflict", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the praising agency designed the plan, so praise is suspect.",
+                working: "conflict",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** The praise may be compromised by a conflict of interest",
-            commonErrors: ["Accepting superlative praise without checking the source."],
+            finalAnswer:
+              "**(d)** The praise may be compromised by a conflict of interest",
+            commonErrors: [
+              "Accepting superlative praise without checking the source.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -525,7 +938,8 @@ export const lesson13: Lesson = {
     {
       id: "mla5-u1-cultural-texts",
       title: "Comparing cultural perspectives",
-      skill: "Compare how cultural context shapes interpretation and produce nuanced cross-cultural comparisons.",
+      skill:
+        "Compare how cultural context shapes interpretation and produce nuanced cross-cultural comparisons.",
       lesson: {
         sections: [
           {
@@ -542,12 +956,21 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Cultural caution", statement: "In some contexts / may vary / specific practice rather than whole culture" },
-          { name: "Comparison structure", statement: "Similarity + difference + reason + limit" },
+          {
+            name: "Cultural caution",
+            statement:
+              "In some contexts / may vary / specific practice rather than whole culture",
+          },
+          {
+            name: "Comparison structure",
+            statement: "Similarity + difference + reason + limit",
+          },
         ],
         workedExample: {
-          problem: "Compare gift-giving in two cultures where one avoids opening gifts immediately.",
-          solution: "Similarity: gift-giving expresses respect. Difference: timing of opening. Possible reason: modesty or privacy norms. Limit: practice may vary by region and relationship.",
+          problem:
+            "Compare gift-giving in two cultures where one avoids opening gifts immediately.",
+          solution:
+            "Similarity: gift-giving expresses respect. Difference: timing of opening. Possible reason: modesty or privacy norms. Limit: practice may vary by region and relationship.",
         },
       },
       questions: [
@@ -559,7 +982,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Because culture, history and social norms shape interpretation" },
+              {
+                id: "a",
+                text: "Because culture, history and social norms shape interpretation",
+              },
               { id: "b", text: "Because gestures cannot be observed" },
               { id: "c", text: "Because language is irrelevant" },
               { id: "d", text: "Because gestures are always random" },
@@ -568,12 +994,23 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Cultural context", statement: "Interpretation depends on cultural and social context." },
+              {
+                kind: "principle",
+                name: "Cultural context",
+                statement:
+                  "Interpretation depends on cultural and social context.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — context shapes meaning.", working: "context", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — context shapes meaning.",
+                working: "context",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** Because culture, history and social norms shape interpretation",
+            finalAnswer:
+              "**(a)** Because culture, history and social norms shape interpretation",
             commonErrors: ["Assuming gestures have universal meaning."],
             examinerNote: "B1 for (b).",
           },
@@ -592,14 +1029,35 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Contextual inference", statement: "Smile may signal politeness or conceal disagreement; context matters." },
+              {
+                kind: "skill",
+                name: "Contextual inference",
+                statement:
+                  "Smile may signal politeness or conceal disagreement; context matters.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — in A, smile plus no objection may signal polite restraint.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — in B, smile may mask disagreement later revealed privately.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — reader should not assume smile = agreement.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — in A, smile plus no objection may signal polite restraint.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — in B, smile may mask disagreement later revealed privately.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — reader should not assume smile = agreement.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "The smile may be polite or conceal disagreement; context shows it is not necessarily agreement.",
+            finalAnswer:
+              "The smile may be polite or conceal disagreement; context shows it is not necessarily agreement.",
             commonErrors: ["Reading the smile as straightforward approval."],
             examinerNote: "Must be cautious and context-based.",
           },
@@ -618,17 +1076,44 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural communication", statement: "Different norms for authority and participation cause misreading." },
+              {
+                kind: "skill",
+                name: "Intercultural communication",
+                statement:
+                  "Different norms for authority and participation cause misreading.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — student from X may see open questioning as disrespectful.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — teachers from Y may see silence as uncertainty rather than respect.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — cause: different norms for authority and classroom participation.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — solution requires explicit norms and mutual explanation.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — student from X may see open questioning as disrespectful.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — teachers from Y may see silence as uncertainty rather than respect.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — cause: different norms for authority and classroom participation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — solution requires explicit norms and mutual explanation.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Miscommunication arises from different norms: questioning may seem disrespectful to one side and silence may seem uncertain to the other.",
+            finalAnswer:
+              "Miscommunication arises from different norms: questioning may seem disrespectful to one side and silence may seem uncertain to the other.",
             commonErrors: ["Labeling one culture as correct."],
-            examinerNote: "Must explain both interpretations without stereotyping.",
+            examinerNote:
+              "Must explain both interpretations without stereotyping.",
           },
         },
         {
@@ -643,28 +1128,101 @@ export const lesson13: Lesson = {
           },
           stem: "Read the text and complete the tasks.",
           parts: [
-            { label: "a", prompt: "State one similarity and one difference between the two practices.", marks: 2 },
-            { label: "b", prompt: "Why might a visitor cause offence?", marks: 2 },
-            { label: "c", prompt: "Write a cautious comparison sentence using 'may' or 'can'.", marks: 2 },
-            { label: "d", prompt: "Write a 70-90 word response advising a visitor.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "State one similarity and one difference between the two practices.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Why might a visitor cause offence?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write a cautious comparison sentence using 'may' or 'can'.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a 70-90 word response advising a visitor.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nuanced cross-cultural comparison", statement: "Compare practices while avoiding generalisation." },
+              {
+                kind: "skill",
+                name: "Nuanced cross-cultural comparison",
+                statement: "Compare practices while avoiding generalisation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — similarity: both value hospitality; difference: public/open vs family/formal.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — similarity and difference both clearly stated.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — offence can arise from assuming one model applies everywhere.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — different norms about invitation and participation explain risk.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion D: Writing — comparison uses cautious modal language.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — sentence is accurate and specific.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — advice is respectful, practical and culturally aware.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — advice avoids stereotyping and remains within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — similarity: both value hospitality; difference: public/open vs family/formal.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — similarity and difference both clearly stated.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — offence can arise from assuming one model applies everywhere.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — different norms about invitation and participation explain risk.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — comparison uses cautious modal language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — sentence is accurate and specific.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — advice is respectful, practical and culturally aware.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — advice avoids stereotyping and remains within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) hospitality shared; openness differs (b) wrong assumptions about invitation (c) cautious comparison (d) respectful advice.",
-            commonErrors: ["Using absolute statements like 'In this culture everyone...'."],
+            finalAnswer:
+              "(a) hospitality shared; openness differs (b) wrong assumptions about invitation (c) cautious comparison (d) respectful advice.",
+            commonErrors: [
+              "Using absolute statements like 'In this culture everyone...'.",
+            ],
             examinerNote: "(c) and (d) should avoid stereotyping.",
           },
         },
@@ -678,20 +1236,36 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "Because it overgeneralises a diverse group" },
               { id: "b", text: "Because cultures have no differences" },
-              { id: "c", text: "Because 'everyone' is always grammatically wrong" },
+              {
+                id: "c",
+                text: "Because 'everyone' is always grammatically wrong",
+              },
               { id: "d", text: "Because Japanese culture cannot be discussed" },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Avoiding generalisation", statement: "Cultures are diverse; avoid 'all/always/every' claims about whole groups." },
+              {
+                kind: "principle",
+                name: "Avoiding generalisation",
+                statement:
+                  "Cultures are diverse; avoid 'all/always/every' claims about whole groups.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'everyone' treats a diverse group as uniform.", working: "overgeneralisation", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'everyone' treats a diverse group as uniform.",
+                working: "overgeneralisation",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Because it overgeneralises a diverse group",
-            commonErrors: ["Thinking cultural description itself is forbidden."],
+            commonErrors: [
+              "Thinking cultural description itself is forbidden.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -712,10 +1286,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cautious language", statement: "'In some contexts' and 'may' avoid essentialising cultures." },
+              {
+                kind: "skill",
+                name: "Cautious language",
+                statement:
+                  "'In some contexts' and 'may' avoid essentialising cultures.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'in some contexts' and 'may' limit the claim appropriately.", working: "cautious", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'in some contexts' and 'may' limit the claim appropriately.",
+                working: "cautious",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** In some contexts, people may do X.",
             commonErrors: ["Choosing absolute phrasing."],
@@ -737,7 +1322,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The teacher asked no question" },
-              { id: "b", text: "The students were following the norm of waiting to be invited" },
+              {
+                id: "b",
+                text: "The students were following the norm of waiting to be invited",
+              },
               { id: "c", text: "The students were deliberately rude" },
               { id: "d", text: "The students did not understand the language" },
             ],
@@ -745,12 +1333,24 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Contextual inference", statement: "Behaviour should be interpreted through the stated cultural norm." },
+              {
+                kind: "skill",
+                name: "Contextual inference",
+                statement:
+                  "Behaviour should be interpreted through the stated cultural norm.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — silence matches the stated norm of waiting for invitation.", working: "norm", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — silence matches the stated norm of waiting for invitation.",
+                working: "norm",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** The students were following the norm of waiting to be invited",
+            finalAnswer:
+              "**(b)** The students were following the norm of waiting to be invited",
             commonErrors: ["Interpreting silence as rudeness without context."],
             examinerNote: "B1 for (b).",
           },
@@ -772,14 +1372,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Hedged comparison", statement: "'May', 'can', 'some' and 'vary' limit cultural claims." },
+              {
+                kind: "skill",
+                name: "Hedged comparison",
+                statement:
+                  "'May', 'can', 'some' and 'vary' limit cultural claims.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'some', 'may', 'while' is structural; count 'may', 'can', 'some', 'can', 'vary' = accept 4-5.", working: "4-5", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'some', 'may', 'while' is structural; count 'may', 'can', 'some', 'can', 'vary' = accept 4-5.",
+                working: "4-5",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4 or 5",
             commonErrors: ["Counting 'the' or 'in' as limiting expressions."],
-            examinerNote: "Accept 4 or 5 depending on whether 'some' and 'vary' are counted.",
+            examinerNote:
+              "Accept 4 or 5 depending on whether 'some' and 'vary' are counted.",
           },
         },
         {
@@ -796,14 +1408,35 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural inference", statement: "Gestures and hedged words carry context-dependent meaning." },
+              {
+                kind: "skill",
+                name: "Intercultural inference",
+                statement:
+                  "Gestures and hedged words carry context-dependent meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'that may be difficult' is a hedged refusal, not agreement.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — the explanation states smile plus hesitation signals polite disagreement.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — conclusion: he is declining politely rather than accepting.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'that may be difficult' is a hedged refusal, not agreement.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — the explanation states smile plus hesitation signals polite disagreement.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — conclusion: he is declining politely rather than accepting.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Mr Ito is politely disagreeing; the smile masks hesitation, not consent.",
+            finalAnswer:
+              "Mr Ito is politely disagreeing; the smile masks hesitation, not consent.",
             commonErrors: ["Reading the smile as agreement."],
             examinerNote: "Must use the stated context, not stereotypes.",
           },
@@ -831,10 +1464,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Specificity over generalisation", statement: "Specific practices with cautious language beat whole-culture claims." },
+              {
+                kind: "principle",
+                name: "Specificity over generalisation",
+                statement:
+                  "Specific practices with cautious language beat whole-culture claims.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — B limits to 'some settings' and uses 'may'.", working: "specific/cautious", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — B limits to 'some settings' and uses 'may'.",
+                working: "specific/cautious",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Statement B",
             commonErrors: ["Choosing the simpler absolute statement."],
@@ -855,17 +1499,46 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural communication", statement: "Different norms for directness cause mutual misreading." },
+              {
+                kind: "skill",
+                name: "Intercultural communication",
+                statement:
+                  "Different norms for directness cause mutual misreading.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — speaker intended honest, direct feedback on the idea.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — listener heard attack on the person, not the idea.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — cause: different norms for directness and face-saving.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — solution: explicit norms and clarification, not assumption.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — speaker intended honest, direct feedback on the idea.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — listener heard attack on the person, not the idea.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — cause: different norms for directness and face-saving.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — solution: explicit norms and clarification, not assumption.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Directness norms clashed: one meant idea-feedback, the other heard personal attack; clarification was missing.",
-            commonErrors: ["Labeling one culture as rude or the other as oversensitive."],
-            examinerNote: "Must explain both interpretations without stereotyping.",
+            finalAnswer:
+              "Directness norms clashed: one meant idea-feedback, the other heard personal attack; clarification was missing.",
+            commonErrors: [
+              "Labeling one culture as rude or the other as oversensitive.",
+            ],
+            examinerNote:
+              "Must explain both interpretations without stereotyping.",
           },
         },
         {
@@ -888,11 +1561,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparison counting", statement: "Track stated similarities and differences precisely." },
+              {
+                kind: "skill",
+                name: "Comparison counting",
+                statement:
+                  "Track stated similarities and differences precisely.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — one similarity: hospitality.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — two differences: scale/openness and invitation norms.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — one similarity: hospitality.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — two differences: scale/openness and invitation norms.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "1 similarity; 2 differences.",
             commonErrors: ["Counting hospitality itself as a difference."],
@@ -916,10 +1604,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cultural assumption", statement: "A belief treated as normal within a particular context." },
+              {
+                kind: "definition",
+                name: "Cultural assumption",
+                statement:
+                  "A belief treated as normal within a particular context.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — elements: a belief + treated as normal in a context = 2.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — elements: a belief + treated as normal in a context = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'particular' as an element."],
@@ -937,19 +1636,36 @@ export const lesson13: Lesson = {
               { id: "a", text: "A single sentence about one culture only" },
               { id: "b", text: "A list of stereotypes about each culture" },
               { id: "c", text: "Culture A is formal; Culture B is warm." },
-              { id: "d", text: "Similarity + difference + possible reason + limit" },
+              {
+                id: "d",
+                text: "Similarity + difference + possible reason + limit",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparison structure", statement: "Similarity, difference, reason and limit produce nuanced comparison." },
+              {
+                kind: "skill",
+                name: "Comparison structure",
+                statement:
+                  "Similarity, difference, reason and limit produce nuanced comparison.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the four-part structure is the most precise and cautious.", working: "4-part", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the four-part structure is the most precise and cautious.",
+                working: "4-part",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** Similarity + difference + possible reason + limit",
-            commonErrors: ["Choosing the simplest contrast without qualification."],
+            finalAnswer:
+              "**(d)** Similarity + difference + possible reason + limit",
+            commonErrors: [
+              "Choosing the simplest contrast without qualification.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -965,27 +1681,94 @@ export const lesson13: Lesson = {
           },
           stem: "Read the text and complete the tasks.",
           parts: [
-            { label: "a", prompt: "State one similarity and one difference between the practices.", marks: 2 },
-            { label: "b", prompt: "Why might a visitor cause offence?", marks: 2 },
-            { label: "c", prompt: "Write one cautious comparison sentence using 'may' or 'can'.", marks: 2 },
-            { label: "d", prompt: "Write a 70-90 word response advising a visitor.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "State one similarity and one difference between the practices.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Why might a visitor cause offence?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one cautious comparison sentence using 'may' or 'can'.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a 70-90 word response advising a visitor.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nuanced cross-cultural comparison", statement: "Compare practices while avoiding generalisation." },
+              {
+                kind: "skill",
+                name: "Nuanced cross-cultural comparison",
+                statement: "Compare practices while avoiding generalisation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — similarity: both express respect; difference: immediate public opening vs private later opening.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — similarity and difference both clearly stated.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — offence arises from applying home norms (e.g., expecting immediate opening or no refusal ritual).", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — different rules about timing and refusal explain the risk.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion D: Writing — sentence uses 'may'/'can' and is accurate and specific.", marks: 2, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — advice is respectful, practical and culturally aware.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — advice avoids stereotyping and stays within range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — similarity: both express respect; difference: immediate public opening vs private later opening.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — similarity and difference both clearly stated.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — offence arises from applying home norms (e.g., expecting immediate opening or no refusal ritual).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — different rules about timing and refusal explain the risk.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — sentence uses 'may'/'can' and is accurate and specific.",
+                marks: 2,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — advice is respectful, practical and culturally aware.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — advice avoids stereotyping and stays within range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) respect shared; timing/opening differs (b) wrong assumptions about norms (c) cautious sentence (d) respectful advice.",
-            commonErrors: ["Using absolute statements like 'In this culture everyone...'."],
+            finalAnswer:
+              "(a) respect shared; timing/opening differs (b) wrong assumptions about norms (c) cautious sentence (d) respectful advice.",
+            commonErrors: [
+              "Using absolute statements like 'In this culture everyone...'.",
+            ],
             examinerNote: "(c) and (d) should avoid stereotyping.",
           },
         },
@@ -1006,19 +1789,36 @@ export const lesson13: Lesson = {
               { id: "a", text: "It uses more difficult vocabulary" },
               { id: "b", text: "It agrees with every reader" },
               { id: "c", text: "It is longer" },
-              { id: "d", text: "It avoids an absolute generalisation about a whole country" },
+              {
+                id: "d",
+                text: "It avoids an absolute generalisation about a whole country",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Nuanced description", statement: "Hedged, variable language respects internal diversity." },
+              {
+                kind: "principle",
+                name: "Nuanced description",
+                statement:
+                  "Hedged, variable language respects internal diversity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'may vary' acknowledges diversity; 'always' essentialises.", working: "nuance", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'may vary' acknowledges diversity; 'always' essentialises.",
+                working: "nuance",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** It avoids an absolute generalisation about a whole country",
-            commonErrors: ["Thinking longer sentences are automatically better."],
+            finalAnswer:
+              "**(d)** It avoids an absolute generalisation about a whole country",
+            commonErrors: [
+              "Thinking longer sentences are automatically better.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },

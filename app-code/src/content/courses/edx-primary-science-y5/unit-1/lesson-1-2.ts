@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cycleFigure, dataGraph } from "../figures.ts";
 
 export const lesson152: Lesson = {
   id: "edps5-u1-lesson-1-2",
@@ -22,10 +23,34 @@ export const lesson152: Lesson = {
           {
             heading: "Fungi reproduction",
             body: "Fungi (mushrooms, mould, yeast) reproduce via **spores** — tiny cells that germinate into new fungi. **Mushroom**: spore → mycelium (network of hyphae) → fruiting body (mushroom) → releases spores. **Yeast**: budding reproduction.",
+            figure: cycleFigure(
+              [
+                { title: "Spore", detail: "tiny reproductive cell" },
+                { title: "Germination", detail: "spore starts to grow" },
+                { title: "Mycelium", detail: "network of hyphae" },
+                { title: "Fruiting body", detail: "mushroom releases spores" },
+              ],
+              {
+                caption:
+                  "The fungal life cycle is a loop — each mushroom releases spores that start the cycle again.",
+              },
+            ),
           },
           {
             heading: "Fungi roles",
             body: "**Decomposers**: break down dead matter. **Symbiotic**: mycorrhizal fungi help plants absorb water/nutrients; lichens (fungi+algae) survive harsh environments.",
+            figure: acctTable(
+              ["Fungal role", "How it works", "Example"],
+              [
+                ["Decomposer", "Breaks down dead matter, returns nutrients to soil", "Mushrooms on a log"],
+                ["Symbiotic (mycorrhiza)", "Fungus trades soil nutrients for plant sugars", "Fungus on plant roots"],
+                ["Symbiotic (lichen)", "Fungus + alga share food and shelter", "Crusty growth on rocks"],
+              ],
+              {
+                title: "Roles of fungi",
+                caption: "Fungi are not just decomposers — many live in partnership.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -37,6 +62,20 @@ export const lesson152: Lesson = {
           problem: "How does a mushroom reproduce?",
           solution:
             "Releases spores from its gills that grow into new mycelium.",
+          figure: acctTable(
+            ["Stage", "What happens"],
+            [
+              ["Spore released", "Tiny cell lands on suitable material"],
+              ["Germination", "Spore grows a thread (hypha)"],
+              ["Mycelium forms", "Hyphae spread through the food source"],
+              ["Fruiting body", "Mushroom grows and releases new spores"],
+            ],
+            {
+              title: "Mushroom reproduction",
+              caption:
+                "The visible mushroom is only the fruiting body — most of the fungus is the hidden mycelium.",
+            },
+          ),
         },
       },
       questions: [
@@ -185,10 +224,39 @@ export const lesson152: Lesson = {
           {
             heading: "Complete cycle",
             body: "**Seed → germination → seedling → mature plant → flower → pollination → fertilisation → fruit/seed → dispersal → new plant**. Some plants reproduce asexually (runners, tubers, bulbs) without seeds.",
+            figure: cycleFigure(
+              [
+                { title: "Seed", detail: "dry and dormant" },
+                { title: "Germination", detail: "water + warmth + oxygen" },
+                { title: "Seedling", detail: "first leaves grow" },
+                { title: "Mature plant", detail: "flowers and fruit form" },
+                { title: "Dispersal", detail: "seeds spread to new places" },
+              ],
+              {
+                caption:
+                  "A complete plant life cycle loops from seed back to seed.",
+              },
+            ),
           },
           {
             heading: "Growth requirements",
             body: "Plants need **light** (photosynthesis), **water** (transport + photosynthesis), **carbon dioxide**, **minerals** (nitrates for protein, phosphates for roots, potassium for flowers), **warmth**. Lack of any limits growth.",
+            figure: acctTable(
+              ["Requirement", "What it is used for"],
+              [
+                ["Light", "Photosynthesis — making food"],
+                ["Water", "Photosynthesis and transporting minerals"],
+                ["Carbon dioxide", "Raw material for photosynthesis"],
+                ["Nitrates", "Making protein for growth"],
+                ["Phosphates", "Healthy roots and flowers"],
+                ["Potassium", "Strong stems and disease resistance"],
+                ["Warmth", "Speed of growth and germination"],
+              ],
+              {
+                title: "What plants need to grow",
+                caption: "Missing any one requirement limits how well a plant grows.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -200,6 +268,19 @@ export const lesson152: Lesson = {
           problem: "Why do plants need nitrates?",
           solution:
             "For protein production — needed for growth and leaf development.",
+          figure: acctTable(
+            ["Mineral", "Job in the plant"],
+            [
+              ["Nitrates", "Make protein — needed for growth and new leaves"],
+              ["Phosphates", "Support root growth and flowers"],
+              ["Potassium", "Help the plant resist disease"],
+            ],
+            {
+              title: "Plant minerals",
+              caption:
+                "Each mineral has a different job — a shortage shows as a specific problem.",
+            },
+          ),
         },
       },
       questions: [
@@ -332,6 +413,73 @@ export const lesson152: Lesson = {
             finalAnswer:
               "Plant becomes pale (etiolated) then dies — no light means no photosynthesis to make food",
             commonErrors: ["No photosynthesis link."],
+          },
+        },
+        {
+          id: "edps5-u1-pl-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "Two identical bean seedlings were grown for four weeks: one in normal light and one kept in a dark cupboard. The graph shows their heights each week. Use the graph to answer the questions.",
+          figure: dataGraph(
+            [
+              [0, 2],
+              [1, 3],
+              [2, 3],
+              [3, 2],
+              [4, 1],
+            ],
+            {
+              x: [0, 5],
+              y: [0, 10],
+              label: "dark cupboard height (cm)",
+              caption:
+                "Height of the seedling in the dark cupboard over four weeks; the lit seedling reached 12 cm.",
+            },
+          ),
+          parts: [
+            { label: "a", prompt: "Describe what happened to the dark seedling's height", marks: 1 },
+            { label: "b", prompt: "Compare it with the lit seedling", marks: 1 },
+            { label: "c", prompt: "Explain the difference using photosynthesis", marks: 1 },
+            { label: "d", prompt: "Predict the dark seedling's height in week 5", marks: 1 },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Light and growth",
+                statement: "No light → no photosynthesis → little or no growth.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Height stayed around 2–3 cm then fell to 1 cm.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Lit seedling grew to 12 cm; dark one stayed small.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "No light means no photosynthesis, so no food to grow.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "d",
+                reasoning: "e.g. below 1 cm or zero — it cannot keep growing without light.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "The dark seedling barely grew then shrank, while the lit one reached 12 cm — no light means no photosynthesis to make food",
+            commonErrors: ["No photosynthesis link.", "Trend misread."],
           },
         },
       ],

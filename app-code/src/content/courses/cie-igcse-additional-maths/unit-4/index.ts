@@ -6,6 +6,7 @@ export const unit4: Unit = {
   id: "ciam-u4",
   code: "4",
   title: "Series and Sequences",
-  description: "Arithmetic and geometric series, recurrence relations and convergence.",
+  description:
+    "Arithmetic and geometric series, recurrence relations and convergence.",
   lessons: [lesson41, lesson46],
 };

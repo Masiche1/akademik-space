@@ -440,7 +440,8 @@ export const lesson67: Lesson = {
               {
                 kind: "principle",
                 name: "Interest rate effect",
-                statement: "Price level → real money demand → rates → spending.",
+                statement:
+                  "Price level → real money demand → rates → spending.",
               },
             ],
             steps: [
@@ -472,8 +473,16 @@ export const lesson67: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "AS shift and price effect.", marks: 1, markCode: "M" },
-              { reasoning: "Output/unemployment effect.", marks: 1, markCode: "M" },
+              {
+                reasoning: "AS shift and price effect.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Output/unemployment effect.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "SR vs LR distinction.", marks: 1, markCode: "M" },
               { reasoning: "Weighs factors.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
@@ -778,7 +787,10 @@ export const lesson67: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Fluctuations of output between boom and recession" },
+              {
+                id: "a",
+                text: "Fluctuations of output between boom and recession",
+              },
               { id: "b", text: "Steady economic growth" },
               { id: "c", text: "Changes in interest rates" },
               { id: "d", text: "Trade between countries" },
@@ -919,8 +931,16 @@ export const lesson67: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Inflation targeting case.", marks: 1, markCode: "M" },
-              { reasoning: "Employment targeting case.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Inflation targeting case.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Employment targeting case.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Conflict/compatibility.", marks: 1, markCode: "A" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },

@@ -330,7 +330,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "total tax revenue collected" },
-              { id: "b", text: "the change in national income from a change in government spending or another injection" },
+              {
+                id: "b",
+                text: "the change in national income from a change in government spending or another injection",
+              },
               { id: "c", text: "the level of government debt" },
               { id: "d", text: "the central bank's policy rate" },
             ],
@@ -386,7 +389,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Tariffs on imports" },
-              { id: "b", text: "Progressive income tax and unemployment benefits" },
+              {
+                id: "b",
+                text: "Progressive income tax and unemployment benefits",
+              },
               { id: "c", text: "Central bank quantitative easing" },
               { id: "d", text: "Discretionary government spending cuts" },
             ],
@@ -450,7 +456,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "private saving rising during booms" },
-              { id: "b", text: "government borrowing raising interest rates and reducing private investment" },
+              {
+                id: "b",
+                text: "government borrowing raising interest rates and reducing private investment",
+              },
               { id: "c", text: "tax cuts increasing consumption" },
               { id: "d", text: "inflation eroding real wages" },
             ],
@@ -793,7 +802,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "the rate it sets to steer monetary conditions and influence market rates" },
+              {
+                id: "a",
+                text: "the rate it sets to steer monetary conditions and influence market rates",
+              },
               { id: "b", text: "the current inflation rate" },
               { id: "c", text: "the rate banks always charge each other" },
               { id: "d", text: "the standard mortgage rate" },
@@ -851,7 +863,10 @@ export const lesson63: Lesson = {
             choices: [
               { id: "a", text: "banks refuse to lend at any rate" },
               { id: "b", text: "the government runs a budget surplus" },
-              { id: "c", text: "interest rates are near zero and people hoard cash, so monetary policy loses traction" },
+              {
+                id: "c",
+                text: "interest rates are near zero and people hoard cash, so monetary policy loses traction",
+              },
               { id: "d", text: "inflation is too high for policy" },
             ],
             correctChoiceId: "c",

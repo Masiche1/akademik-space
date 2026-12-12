@@ -201,7 +201,10 @@ export const lesson1031: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Writing without punctuation" },
-              { id: "b", text: "Links between sentences and paragraphs that hold the text together" },
+              {
+                id: "b",
+                text: "Links between sentences and paragraphs that hold the text together",
+              },
               { id: "c", text: "Using the longest words possible" },
               { id: "d", text: "Repeating the same sentence" },
             ],
@@ -212,17 +215,20 @@ export const lesson1031: Lesson = {
               {
                 kind: "definition",
                 name: "Cohesion",
-                statement: "Links — linking words, pronouns, repeated key terms — connect ideas.",
+                statement:
+                  "Links — linking words, pronouns, repeated key terms — connect ideas.",
               },
             ],
             steps: [
               {
-                reasoning: "Cohesion is how sentences and paragraphs connect logically.",
+                reasoning:
+                  "Cohesion is how sentences and paragraphs connect logically.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(b)** Links between sentences and paragraphs that hold the text together",
+            finalAnswer:
+              "**(b)** Links between sentences and paragraphs that hold the text together",
           },
         },
         {
@@ -236,7 +242,10 @@ export const lesson1031: Lesson = {
               { id: "a", text: "There are many things to say." },
               { id: "b", text: "Food is nice." },
               { id: "c", text: "I ate lunch today." },
-              { id: "d", text: "Healthy school meals improve students' concentration and behaviour." },
+              {
+                id: "d",
+                text: "Healthy school meals improve students' concentration and behaviour.",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -245,17 +254,20 @@ export const lesson1031: Lesson = {
               {
                 kind: "convention",
                 name: "Topic sentence",
-                statement: "States the paragraph's main idea clearly and specifically.",
+                statement:
+                  "States the paragraph's main idea clearly and specifically.",
               },
             ],
             steps: [
               {
-                reasoning: "A topic sentence names the idea the paragraph will develop — (b) does this precisely.",
+                reasoning:
+                  "A topic sentence names the idea the paragraph will develop — (b) does this precisely.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(d)** Healthy school meals improve students' concentration and behaviour.",
+            finalAnswer:
+              "**(d)** Healthy school meals improve students' concentration and behaviour.",
           },
         },
         {
@@ -278,12 +290,14 @@ export const lesson1031: Lesson = {
               {
                 kind: "technique",
                 name: "Sentence variety",
-                statement: "Mix short and long sentences for pace and emphasis.",
+                statement:
+                  "Mix short and long sentences for pace and emphasis.",
               },
             ],
             steps: [
               {
-                reasoning: "Varying sentence length creates rhythm — short for impact, long for detail.",
+                reasoning:
+                  "Varying sentence length creates rhythm — short for impact, long for detail.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -300,7 +314,10 @@ export const lesson1031: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Casual — 'Hey, listen up'" },
-              { id: "b", text: "Formal — 'Dear Headteacher, I am writing to...'" },
+              {
+                id: "b",
+                text: "Formal — 'Dear Headteacher, I am writing to...'",
+              },
               { id: "c", text: "Text-speak — 'pls cn we hav fones'" },
               { id: "d", text: "Slang — 'Yo, this is about phones'" },
             ],
@@ -316,12 +333,14 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A headteacher expects respectful, formal language — no slang or text-speak.",
+                reasoning:
+                  "A headteacher expects respectful, formal language — no slang or text-speak.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(b)** Formal — 'Dear Headteacher, I am writing to...'",
+            finalAnswer:
+              "**(b)** Formal — 'Dear Headteacher, I am writing to...'",
           },
         },
         {
@@ -335,7 +354,10 @@ export const lesson1031: Lesson = {
               { id: "a", text: "The number of words required" },
               { id: "b", text: "The font you choose" },
               { id: "c", text: "The deadline" },
-              { id: "d", text: "Why you are writing — inform, persuade or entertain" },
+              {
+                id: "d",
+                text: "Why you are writing — inform, persuade or entertain",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -349,12 +371,14 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Purpose = inform, persuade or entertain — it guides every choice.",
+                reasoning:
+                  "Purpose = inform, persuade or entertain — it guides every choice.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(d)** Why you are writing — inform, persuade or entertain",
+            finalAnswer:
+              "**(d)** Why you are writing — inform, persuade or entertain",
           },
         },
         {
@@ -376,7 +400,8 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Introduction (1) + conclusion (1) = 2 fixed paragraphs.",
+                reasoning:
+                  "Introduction (1) + conclusion (1) = 2 fixed paragraphs.",
                 working: "4-2",
                 marks: 1,
                 markCode: "AO5",
@@ -407,7 +432,8 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Paragraph and budget",
-                statement: "Paragraph = one idea fully developed; divide word count evenly.",
+                statement:
+                  "Paragraph = one idea fully developed; divide word count evenly.",
               },
             ],
             steps: [
@@ -443,7 +469,8 @@ export const lesson1031: Lesson = {
               {
                 kind: "technique",
                 name: "Narrative plan",
-                statement: "Hook + setting + character + tension = complete opening plan.",
+                statement:
+                  "Hook + setting + character + tension = complete opening plan.",
               },
             ],
             steps: [
@@ -454,7 +481,8 @@ export const lesson1031: Lesson = {
                 markCode: "AO5",
               },
               {
-                reasoning: "Each element serves a different narrative function.",
+                reasoning:
+                  "Each element serves a different narrative function.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -480,7 +508,8 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Writing toolkit",
-                statement: "Letters have parts; context has three factors; sentences vary in two lengths.",
+                statement:
+                  "Letters have parts; context has three factors; sentences vary in two lengths.",
               },
             ],
             steps: [
@@ -503,7 +532,8 @@ export const lesson1031: Lesson = {
                 markCode: "AO5",
               },
               {
-                reasoning: "All three counts verified against the writing conventions.",
+                reasoning:
+                  "All three counts verified against the writing conventions.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -522,18 +552,21 @@ export const lesson1031: Lesson = {
               {
                 kind: "technique",
                 name: "Sentence variety",
-                statement: "Short sentences give pace and emphasis; long sentences give detail.",
+                statement:
+                  "Short sentences give pace and emphasis; long sentences give detail.",
               },
             ],
             steps: [
               {
-                reasoning: "Uniform sentences become monotonous — the reader disengages.",
+                reasoning:
+                  "Uniform sentences become monotonous — the reader disengages.",
                 working: "\\text{monotonous}",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Short sentences punch key points; long ones develop ideas — variety controls rhythm.",
+                reasoning:
+                  "Short sentences punch key points; long ones develop ideas — variety controls rhythm.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -553,23 +586,27 @@ export const lesson1031: Lesson = {
               {
                 kind: "technique",
                 name: "Precise vocabulary",
-                statement: "Replace vague words with specific, interesting ones.",
+                statement:
+                  "Replace vague words with specific, interesting ones.",
               },
             ],
             steps: [
               {
-                reasoning: "Problem: 'nice' and 'has books' are vague and dull.",
+                reasoning:
+                  "Problem: 'nice' and 'has books' are vague and dull.",
                 working: "\\text{vague}",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Fix: precise adjectives and verbs — 'The library shelters thousands of books' or similar.",
+                reasoning:
+                  "Fix: precise adjectives and verbs — 'The library shelters thousands of books' or similar.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Any improved version with specific vocabulary earns the mark.",
+                reasoning:
+                  "Any improved version with specific vocabulary earns the mark.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -599,12 +636,14 @@ export const lesson1031: Lesson = {
                 markCode: "AO5",
               },
               {
-                reasoning: "Point 2: reason — phones help students stay connected with family.",
+                reasoning:
+                  "Point 2: reason — phones help students stay connected with family.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Point 3: reason — reasonable phone rules can address safety concerns.",
+                reasoning:
+                  "Point 3: reason — reasonable phone rules can address safety concerns.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -806,7 +845,8 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Reading the whole paper first shows what is required and how to budget time.",
+                reasoning:
+                  "Reading the whole paper first shows what is required and how to budget time.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -824,7 +864,10 @@ export const lesson1031: Lesson = {
             choices: [
               { id: "a", text: "Examiners prefer it" },
               { id: "b", text: "It avoids reading the hard questions" },
-              { id: "c", text: "It secures marks quickly and leaves more time for hard questions" },
+              {
+                id: "c",
+                text: "It secures marks quickly and leaves more time for hard questions",
+              },
               { id: "d", text: "It uses up time that could be wasted" },
             ],
             correctChoiceId: "c",
@@ -834,17 +877,20 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Time management",
-                statement: "Easy questions = quick marks; hard questions get the remaining time.",
+                statement:
+                  "Easy questions = quick marks; hard questions get the remaining time.",
               },
             ],
             steps: [
               {
-                reasoning: "Securing easy marks early reduces pressure and maximises score.",
+                reasoning:
+                  "Securing easy marks early reduces pressure and maximises score.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(c)** It secures marks quickly and leaves more time for hard questions",
+            finalAnswer:
+              "**(c)** It secures marks quickly and leaves more time for hard questions",
           },
         },
         {
@@ -867,12 +913,14 @@ export const lesson1031: Lesson = {
               {
                 kind: "convention",
                 name: "Accuracy",
-                statement: "Spelling and punctuation are part of writing accuracy marks.",
+                statement:
+                  "Spelling and punctuation are part of writing accuracy marks.",
               },
             ],
             steps: [
               {
-                reasoning: "Errors in spelling/punctuation lose accuracy marks — checking prevents this.",
+                reasoning:
+                  "Errors in spelling/punctuation lose accuracy marks — checking prevents this.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -891,7 +939,10 @@ export const lesson1031: Lesson = {
               { id: "a", text: "How many marks the question is worth" },
               { id: "b", text: "Who wrote the question" },
               { id: "c", text: "How long your answer should be in words" },
-              { id: "d", text: "What kind of answer is required — describe, explain, evaluate" },
+              {
+                id: "d",
+                text: "What kind of answer is required — describe, explain, evaluate",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -905,12 +956,14 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Command words like 'analyse' or 'describe' define what the answer must do.",
+                reasoning:
+                  "Command words like 'analyse' or 'describe' define what the answer must do.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(d)** What kind of answer is required — describe, explain, evaluate",
+            finalAnswer:
+              "**(d)** What kind of answer is required — describe, explain, evaluate",
           },
         },
         {
@@ -922,7 +975,10 @@ export const lesson1031: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "To read the questions twice" },
-              { id: "b", text: "To allow for checking and unexpected slow questions" },
+              {
+                id: "b",
+                text: "To allow for checking and unexpected slow questions",
+              },
               { id: "c", text: "It is unnecessary" },
               { id: "d", text: "To finish early and leave" },
             ],
@@ -933,17 +989,20 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Buffer time",
-                statement: "Reserve minutes for review and slower-than-expected questions.",
+                statement:
+                  "Reserve minutes for review and slower-than-expected questions.",
               },
             ],
             steps: [
               {
-                reasoning: "Buffer time covers slow questions and final checking — prevents running out mid-answer.",
+                reasoning:
+                  "Buffer time covers slow questions and final checking — prevents running out mid-answer.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(b)** To allow for checking and unexpected slow questions",
+            finalAnswer:
+              "**(b)** To allow for checking and unexpected slow questions",
           },
         },
         {
@@ -996,7 +1055,8 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Time allocation",
-                statement: "Write the split times; convert fraction to percentage.",
+                statement:
+                  "Write the split times; convert fraction to percentage.",
               },
             ],
             steps: [
@@ -1035,7 +1095,8 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Exam maths",
-                statement: "Total = questions x marks; minutes = time / questions.",
+                statement:
+                  "Total = questions x marks; minutes = time / questions.",
               },
             ],
             steps: [
@@ -1082,12 +1143,14 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Checking",
-                statement: "Completeness, accuracy and relevance — three checks.",
+                statement:
+                  "Completeness, accuracy and relevance — three checks.",
               },
             ],
             steps: [
               {
-                reasoning: "Count: all answered + spelling/punctuation + answers match question words.",
+                reasoning:
+                  "Count: all answered + spelling/punctuation + answers match question words.",
                 working: "\\text{3}",
                 marks: 1,
                 markCode: "AO5",
@@ -1117,13 +1180,15 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Checking catches spelling, punctuation and incomplete answers — errors that cost marks.",
+                reasoning:
+                  "Checking catches spelling, punctuation and incomplete answers — errors that cost marks.",
                 working: "\\text{errors}",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "It ensures every question part is attempted — no marks left on the table.",
+                reasoning:
+                  "It ensures every question part is attempted — no marks left on the table.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -1143,22 +1208,26 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Difficult questions",
-                statement: "Don't stall — attempt what you can, move on, return if time allows.",
+                statement:
+                  "Don't stall — attempt what you can, move on, return if time allows.",
               },
             ],
             steps: [
               {
-                reasoning: "Write what you can — a partial structured answer beats a blank.",
+                reasoning:
+                  "Write what you can — a partial structured answer beats a blank.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Move to the next question — easier marks may be available there.",
+                reasoning:
+                  "Move to the next question — easier marks may be available there.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Return to the hard question only if time remains after others are done.",
+                reasoning:
+                  "Return to the hard question only if time remains after others are done.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -1178,27 +1247,32 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Exam routine",
-                statement: "Read → plan → write → check, with time allocated by marks.",
+                statement:
+                  "Read → plan → write → check, with time allocated by marks.",
               },
             ],
             steps: [
               {
-                reasoning: "Read all questions first; underline command words and check mark allocations.",
+                reasoning:
+                  "Read all questions first; underline command words and check mark allocations.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Plan each answer briefly — 2 minutes per major question.",
+                reasoning:
+                  "Plan each answer briefly — 2 minutes per major question.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Write answers allocating time by marks; answer easier questions first.",
+                reasoning:
+                  "Write answers allocating time by marks; answer easier questions first.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Reserve final 5-10 minutes to check spelling, completeness and question coverage.",
+                reasoning:
+                  "Reserve final 5-10 minutes to check spelling, completeness and question coverage.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -1406,12 +1480,14 @@ export const lesson1031: Lesson = {
               {
                 kind: "convention",
                 name: "Cohesion toolkit",
-                statement: "Linking words connect ideas — pronouns and repeated terms also help.",
+                statement:
+                  "Linking words connect ideas — pronouns and repeated terms also help.",
               },
             ],
             steps: [
               {
-                reasoning: "'However', 'therefore', 'firstly' are linking (connective) words.",
+                reasoning:
+                  "'However', 'therefore', 'firstly' are linking (connective) words.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -1429,7 +1505,10 @@ export const lesson1031: Lesson = {
             choices: [
               { id: "a", text: "It is very short" },
               { id: "b", text: "It repeats the previous paragraph" },
-              { id: "c", text: "It has a topic sentence fully supported with detail and a link" },
+              {
+                id: "c",
+                text: "It has a topic sentence fully supported with detail and a link",
+              },
               { id: "d", text: "It contains only questions" },
             ],
             correctChoiceId: "c",
@@ -1444,12 +1523,14 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Development = topic sentence + supporting detail + linking close.",
+                reasoning:
+                  "Development = topic sentence + supporting detail + linking close.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(c)** It has a topic sentence fully supported with detail and a link",
+            finalAnswer:
+              "**(c)** It has a topic sentence fully supported with detail and a link",
           },
         },
         {
@@ -1463,7 +1544,10 @@ export const lesson1031: Lesson = {
               { id: "a", text: "Your spelling mistakes" },
               { id: "b", text: "How many pages are left" },
               { id: "c", text: "The examiner's name" },
-              { id: "d", text: "The structure — introduction, paragraphs, conclusion" },
+              {
+                id: "d",
+                text: "The structure — introduction, paragraphs, conclusion",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1477,12 +1561,14 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Planning the paragraph structure ensures coverage and coherence.",
+                reasoning:
+                  "Planning the paragraph structure ensures coverage and coherence.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(d)** The structure — introduction, paragraphs, conclusion",
+            finalAnswer:
+              "**(d)** The structure — introduction, paragraphs, conclusion",
           },
         },
         {
@@ -1505,12 +1591,14 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Audience",
-                statement: "Simpler language for younger or less specialist readers.",
+                statement:
+                  "Simpler language for younger or less specialist readers.",
               },
             ],
             steps: [
               {
-                reasoning: "Younger students need simple words and examples they relate to.",
+                reasoning:
+                  "Younger students need simple words and examples they relate to.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -1526,7 +1614,10 @@ export const lesson1031: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The level of formality appropriate to audience and purpose" },
+              {
+                id: "a",
+                text: "The level of formality appropriate to audience and purpose",
+              },
               { id: "b", text: "The speed of your typing" },
               { id: "c", text: "The order of paragraphs" },
               { id: "d", text: "The number of words used" },
@@ -1538,17 +1629,20 @@ export const lesson1031: Lesson = {
               {
                 kind: "definition",
                 name: "Register",
-                statement: "Formality level — casual, neutral or formal — matched to context.",
+                statement:
+                  "Formality level — casual, neutral or formal — matched to context.",
               },
             ],
             steps: [
               {
-                reasoning: "Register is about matching language formality to the situation.",
+                reasoning:
+                  "Register is about matching language formality to the situation.",
                 marks: 1,
                 markCode: "AO5",
               },
             ],
-            finalAnswer: "**(a)** The level of formality appropriate to audience and purpose",
+            finalAnswer:
+              "**(a)** The level of formality appropriate to audience and purpose",
           },
         },
         {
@@ -1565,7 +1659,8 @@ export const lesson1031: Lesson = {
               {
                 kind: "convention",
                 name: "Cohesion toolkit",
-                statement: "Three tools: linking words, pronouns, repeated key terms.",
+                statement:
+                  "Three tools: linking words, pronouns, repeated key terms.",
               },
             ],
             steps: [
@@ -1602,7 +1697,8 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Mixed counting",
-                statement: "Paragraph features, exam steps and sentence types — count each set.",
+                statement:
+                  "Paragraph features, exam steps and sentence types — count each set.",
               },
             ],
             steps: [
@@ -1724,18 +1820,21 @@ export const lesson1031: Lesson = {
               {
                 kind: "convention",
                 name: "Pronoun cohesion",
-                statement: "Pronouns link back to earlier nouns without repeating them.",
+                statement:
+                  "Pronouns link back to earlier nouns without repeating them.",
               },
             ],
             steps: [
               {
-                reasoning: "Pronouns (it, they, this) refer back to ideas already mentioned — smooth links.",
+                reasoning:
+                  "Pronouns (it, they, this) refer back to ideas already mentioned — smooth links.",
                 working: "\\text{reference}",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Example: 'The chess club meets weekly. It helps students concentrate.' — 'It' links to the club.",
+                reasoning:
+                  "Example: 'The chess club meets weekly. It helps students concentrate.' — 'It' links to the club.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -1760,18 +1859,21 @@ export const lesson1031: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Problem: three short sentences feel choppy and repetitive.",
+                reasoning:
+                  "Problem: three short sentences feel choppy and repetitive.",
                 working: "\\text{choppy}",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Fix: combine and link — 'Our school garden grows vegetables, which students eat at lunch.'",
+                reasoning:
+                  "Fix: combine and link — 'Our school garden grows vegetables, which students eat at lunch.'",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Any cohesive rewrite with linking words or pronouns earns the mark.",
+                reasoning:
+                  "Any cohesive rewrite with linking words or pronouns earns the mark.",
                 marks: 1,
                 markCode: "AO5",
               },
@@ -1791,27 +1893,32 @@ export const lesson1031: Lesson = {
               {
                 kind: "skill",
                 name: "Audience adaptation",
-                statement: "Same facts, different register, detail and structure.",
+                statement:
+                  "Same facts, different register, detail and structure.",
               },
             ],
             steps: [
               {
-                reasoning: "Younger students: simple words, friendly tone, examples they relate to.",
+                reasoning:
+                  "Younger students: simple words, friendly tone, examples they relate to.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "School council: formal register, evidence of benefits and logistics.",
+                reasoning:
+                  "School council: formal register, evidence of benefits and logistics.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Structure differs: short engaging paragraphs vs formal sections with details.",
+                reasoning:
+                  "Structure differs: short engaging paragraphs vs formal sections with details.",
                 marks: 1,
                 markCode: "AO5",
               },
               {
-                reasoning: "Purpose differs: inform students, persuade the council.",
+                reasoning:
+                  "Purpose differs: inform students, persuade the council.",
                 marks: 1,
                 markCode: "AO5",
               },

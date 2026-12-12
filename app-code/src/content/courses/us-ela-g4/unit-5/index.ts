@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "ela4-u5",
   code: "5",
   title: "Writing Argument",
-  description: "Introduce topics, state claims, support with reasons and evidence, use linking words.",
+  description:
+    "Introduce topics, state claims, support with reasons and evidence, use linking words.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

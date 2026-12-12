@@ -15,9 +15,21 @@ export const cieOLevelAdditionalMaths: Course = {
   title: "Cambridge O Level Additional Mathematics 4037",
   shortTitle: "O Level Add Maths",
   grade: "Cambridge O Level",
-  framework: "Cambridge International Examinations — Additional Mathematics 4037",
+  framework:
+    "Cambridge International Examinations — Additional Mathematics 4037",
   description:
     "Cambridge O Level Additional Mathematics 4037: functions, quadratic functions, coordinate geometry of the circle, circular measure, trigonometry, series, permutations and combinations, vectors in two dimensions, calculus, factors of polynomials and simultaneous equations.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
   cie: { qualification: "o-level", subject: "additional-mathematics-4037" },
 };

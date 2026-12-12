@@ -348,6 +348,52 @@ export const exam22: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u2-x2-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows equal groups of counters. How many counters are there altogether?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Group", "Counters"],
+                rows: [
+                  ["Group 1", "5"],
+                  ["Group 2", "5"],
+                  ["Group 3", "5"],
+                  ["Group 4", "5"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 20 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multiplication",
+                statement: "4 groups of 5 → 4 × 5 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the groups: 5 + 5 + 5 + 5 = 20.",
+                working: "20",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 20.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "20",
+            commonErrors: [
+              "Answering 9 — adding the group number instead of counting counters.",
+            ],
+          },
+        },
       ],
     },
   ],

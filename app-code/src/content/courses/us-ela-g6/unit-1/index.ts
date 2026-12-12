@@ -9,6 +9,7 @@ export const unit1: Unit = {
   id: "ela6-u1",
   code: "1",
   title: "Literature: Theme and Central Ideas",
-  description: "Determine central ideas, analyze how themes develop, and compare themes across texts.",
+  description:
+    "Determine central ideas, analyze how themes develop, and compare themes across texts.",
   lessons: [lesson11, lesson12, lesson13, lesson14, lesson15],
 };

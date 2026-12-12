@@ -6,6 +6,7 @@ export const unit7: Unit = {
   id: "olam-u7",
   code: "7",
   title: "Factors of Polynomials",
-  description: "Remainder and factor theorems, factorising cubics and solving polynomial equations.",
+  description:
+    "Remainder and factor theorems, factorising cubics and solving polynomial equations.",
   lessons: [lesson71, lesson72],
 };

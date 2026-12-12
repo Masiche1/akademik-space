@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "mla2-u1",
   code: "1",
   title: "Receptive Skills: Listening and Reading",
-  description: "Understand longer spoken announcements and dialogues, read short articles and stories about everyday topics, and infer meaning from context.",
+  description:
+    "Understand longer spoken announcements and dialogues, read short articles and stories about everyday topics, and infer meaning from context.",
   lessons: [lesson11, lesson12, lesson13],
 };

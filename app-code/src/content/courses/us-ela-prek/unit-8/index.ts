@@ -9,6 +9,7 @@ export const unit8: Unit = {
   id: "epk-u8",
   code: "8",
   title: "Integrated Review",
-  description: "Mixed review of print awareness, phonological awareness, alphabet, vocabulary, reading, writing and speaking.",
+  description:
+    "Mixed review of print awareness, phonological awareness, alphabet, vocabulary, reading, writing and speaking.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85],
 };

@@ -50,6 +50,41 @@ export const lesson53: Lesson = {
           },
           {
             heading: "Distance between two points",
+            figure: {
+              kind: "geometry",
+              view: { x: [-10, 8], y: [-2, 2] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "segment", from: [-9, 0], to: [7, 0] },
+                {
+                  t: "point",
+                  at: [-8, 0],
+                  label: "$-8$",
+                  labelOffset: [0, -0.7],
+                },
+                {
+                  t: "point",
+                  at: [3, 0],
+                  label: "$3$",
+                  labelOffset: [0, -0.7],
+                },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "$0$",
+                  labelOffset: [0, 0.6],
+                },
+                {
+                  t: "label",
+                  at: [-2.5, 0.9],
+                  text: "$11$ units",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "The distance between $-8$ and $3$ is $|-8-3|=|-11|=11$ units.",
+            },
             body: "The distance between two numbers $a$ and $b$ is $|a - b|$. For example, the distance between $-3$ and $5$ is $|-3 - 5| = |-8| = 8$. Note that $|a - b| = |b - a|$ — distance is symmetric. On a number line, count the units between the two points.",
           },
           {
@@ -67,6 +102,45 @@ export const lesson53: Lesson = {
         ],
         workedExample: {
           problem: "Find the distance between $-8$ and $3$ on the number line.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-10, 8], y: [-2, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-9, 0], to: [7, 0] },
+              {
+                t: "point",
+                at: [-8, 0],
+                label: "$-8$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [3, 0],
+                label: "$3$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$0$",
+                labelOffset: [0, 0.6],
+              },
+              {
+                t: "segment",
+                from: [-8, 0.35],
+                to: [3, 0.35],
+              },
+              {
+                t: "label",
+                at: [-2.5, 0.9],
+                text: "$d=?$",
+                offset: [0, 0],
+              },
+            ],
+            caption: "Count the units between $-8$ and $3$.",
+          },
           solution:
             "$d = |-8 - 3| = |-11| = 11$ units. Alternatively, count from $-8$ to $0$ ($8$ units) plus from $0$ to $3$ ($3$ units) = $11$ units.",
         },
@@ -306,6 +380,75 @@ export const lesson53: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u5-absolute-value-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows the positions of two hikers relative to a checkpoint at $0$. How far apart are the hikers?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-9, 12], y: [-2, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-8, 0], to: [11, 0] },
+              {
+                t: "point",
+                at: [-6, 0],
+                label: "Hiker A: $-6$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [9, 0],
+                label: "Hiker B: $9$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$0$",
+                labelOffset: [0, 0.6],
+              },
+            ],
+            caption:
+              "Positions are measured in kilometers from the checkpoint.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Distance apart (km)", answer: 15 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Distance between points",
+                statement: "$d = |a - b|$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the positions from the number line: $-6$ and $9$.",
+                working: "a=-6,\\quad b=9",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Distance = $|-6 - 9| = |-15| = 15$ km (or count $6+9$ units on the line).",
+                working: "|-6-9|=15",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$15$ km",
+            commonErrors: [
+              "Subtracting $9 - (-6) = 15$ correctly but reporting $-15$.",
+              "Adding the positions as $-6 + 9 = 3$ instead of taking the distance.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -317,6 +460,53 @@ export const lesson53: Lesson = {
         sections: [
           {
             heading: "Ordering rational numbers",
+            figure: {
+              kind: "geometry",
+              view: { x: [-2.2, 1.2], y: [-2, 2] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "segment", from: [-2, 0], to: [1, 0] },
+                {
+                  t: "point",
+                  at: [-1.5, 0],
+                  label: "$-1.5$",
+                  labelOffset: [0, -0.7],
+                },
+                {
+                  t: "point",
+                  at: [-0.75, 0],
+                  label: "$-\\frac34$",
+                  labelOffset: [0, -0.7],
+                },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "$0$",
+                  labelOffset: [0, 0.6],
+                },
+                {
+                  t: "point",
+                  at: [0.5, 0],
+                  label: "$\\frac12$",
+                  labelOffset: [0, -0.7],
+                },
+                {
+                  t: "label",
+                  at: [-0.6, 1.2],
+                  text: "least",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [0.9, 1.2],
+                  text: "greatest",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "On the number line, numbers increase from left to right: $-1.5 < -\\frac34 < 0 < \\frac12$.",
+            },
             body: "On the number line, numbers increase from left to right. Negative numbers are to the left of zero, positive to the right. To compare two rational numbers, convert to the same form (all decimals or all fractions) and locate them. $-0.5 > -1$ because $-0.5$ is closer to zero. $\\frac{3}{4} = 0.75 > \\frac{2}{3} \\approx 0.67$.",
           },
           {
@@ -343,6 +533,40 @@ export const lesson53: Lesson = {
         workedExample: {
           problem:
             "Order from least to greatest: $-1.5$, $\\frac{1}{2}$, $-\\frac{3}{4}$, $0$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2.2, 1.2], y: [-2, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-2, 0], to: [1, 0] },
+              {
+                t: "point",
+                at: [-1.5, 0],
+                label: "$-1.5$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [-0.75, 0],
+                label: "$-\\frac34$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$0$",
+                labelOffset: [0, 0.6],
+              },
+              {
+                t: "point",
+                at: [0.5, 0],
+                label: "$\\frac12$",
+                labelOffset: [0, -0.7],
+              },
+            ],
+            caption: "Plot each value, then read the order left to right.",
+          },
           solution:
             "Convert to decimals: $-1.5$, $0.5$, $-0.75$, $0$. Ordered: $-1.5 < -0.75 < 0 < 0.5$, so $-1.5 < -\\frac{3}{4} < 0 < \\frac{1}{2}$.",
         },
@@ -590,6 +814,86 @@ export const lesson53: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u5-number-line-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows four values plotted at $-2$, $-\\frac{1}{2}$, $1.5$ and $3$. How far apart are the leftmost and rightmost points?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3, 4], y: [-2, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-2.6, 0], to: [3.6, 0] },
+              {
+                t: "point",
+                at: [-2, 0],
+                label: "$-2$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [-0.5, 0],
+                label: "$-\\frac12$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [1.5, 0],
+                label: "$1.5$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [3, 0],
+                label: "$3$",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$0$",
+                labelOffset: [0, 0.6],
+              },
+            ],
+            caption: "Values increase from left to right.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Distance", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Distance between points",
+                statement: "$d = |a - b|$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The leftmost point is $-2$ and the rightmost is $3$.",
+                working: "a=-2,\\quad b=3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Distance $= |-2 - 3| = |-5| = 5$ (or count $2+3$ units on the line).",
+                working: "|-2-3|=5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$5$ units",
+            commonErrors: [
+              "Computing $3 - (-2) = 5$ but reporting $-5$.",
+              "Measuring only from $0$ to $3$ and forgetting the negative side.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -605,6 +909,21 @@ export const lesson53: Lesson = {
           },
           {
             heading: "Error and tolerance",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Measurement error",
+                  columns: ["Quantity", "Value"],
+                  rows: [
+                    ["Actual mass", "$2.0$ kg"],
+                    ["Scale reading", "$2.3$ kg"],
+                    ["Error", "$|2.3-2.0|=0.3$ kg"],
+                  ],
+                },
+              ],
+              caption: "Error is the absolute value of measured minus actual.",
+            },
             body: "Measurement error is the absolute value of the difference between measured and actual values. If a scale reads $2.3$ kg when the actual mass is $2.0$ kg, the error is $|2.3 - 2.0| = 0.3$ kg. Tolerance is the maximum acceptable error — values within the tolerance range are acceptable.",
           },
           {
@@ -629,6 +948,20 @@ export const lesson53: Lesson = {
         workedExample: {
           problem:
             "A thermometer reads $-4^\\circ$C at 6 a.m. and $9^\\circ$C at noon. What is the absolute value of the temperature change?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Thermometer readings",
+                columns: ["Time", "Reading", "Change so far"],
+                rows: [
+                  ["6 a.m.", "$-4^\\circ$C", "—"],
+                  ["Noon", "$9^\\circ$C", "$9-(-4)=13^\\circ$C"],
+                ],
+              },
+            ],
+            caption: "The change is $13^\\circ$C; its absolute value is $13$.",
+          },
           solution:
             "Change = $9 - (-4) = 13^\\circ$C; absolute value = $|13| = 13^\\circ$C.",
         },
@@ -866,6 +1199,60 @@ export const lesson53: Lesson = {
             ],
             finalAnswer:
               "(a) $25$ miles (b) $10^\\circ\\text{C}$ (c) $0.4$ cm (d) $10$ floors",
+          },
+        },
+        {
+          id: "m7-u5-absolute-contexts-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a freezer's temperature at two times. What is the absolute value of the temperature change?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Freezer temperature",
+                columns: ["Time", "Temperature"],
+                rows: [
+                  ["6 p.m.", "$-2^\\circ$C"],
+                  ["Midnight", "$-9^\\circ$C"],
+                ],
+              },
+            ],
+            caption: "The freezer cools overnight.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Absolute change ($^\\circ$C)", answer: 7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Absolute value in context",
+                statement:
+                  "The change is final minus initial; take its absolute value.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Change = $-9 - (-2) = -9 + 2 = -7^\\circ$C.",
+                working: "-9-(-2)=-7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Absolute value of the change.",
+                working: "|-7|=7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$7^\\circ$C$ (the temperature dropped by $7$ degrees)",
+            commonErrors: [
+              "Reporting $-7$ without taking the absolute value.",
+              "Computing $-2 - (-9) = 7$ and then doubting the sign.",
+            ],
           },
         },
       ],

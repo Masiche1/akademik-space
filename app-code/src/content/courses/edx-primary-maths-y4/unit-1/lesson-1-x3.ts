@@ -305,6 +305,57 @@ export const exam13: Lesson = {
             finalAnswer: "16",
           },
         },
+        {
+          id: "edpm4-u1-x3-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table lists all the factors of 24. How many factors does 24 have?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Factors of 24",
+                columns: ["Factor", "24 ÷ factor"],
+                rows: [
+                  ["1", "24"],
+                  ["2", "12"],
+                  ["3", "8"],
+                  ["4", "6"],
+                  ["6", "4"],
+                  ["8", "3"],
+                  ["12", "2"],
+                  ["24", "1"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number of factors", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Factor",
+                statement: "A factor divides exactly into the number.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the rows in the table: 8 factors.",
+                working: "8",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 8.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "8",
+            commonErrors: [
+              "Counting only up to 12 — forgetting 24 itself is a factor.",
+            ],
+          },
+        },
       ],
     },
   ],

@@ -309,6 +309,51 @@ export const exam11: Lesson = {
             finalAnswer: "3",
           },
         },
+        {
+          id: "edpm4-u1-x1-q10",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the value of each digit in a four-digit number. What is the number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Digit", "Place", "Value"],
+                rows: [
+                  ["7", "Thousands", "7000"],
+                  ["0", "Hundreds", "0"],
+                  ["3", "Tens", "30"],
+                  ["5", "Ones", "5"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number", answer: 7035, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Place value",
+                statement: "7000 + 0 + 30 + 5 = 7035.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the place values: 7000 + 30 + 5 = 7035.",
+                working: "7035",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "7035",
+            commonErrors: [
+              "Writing 7350 — putting the 3 in the hundreds place.",
+            ],
+          },
+        },
       ],
     },
   ],

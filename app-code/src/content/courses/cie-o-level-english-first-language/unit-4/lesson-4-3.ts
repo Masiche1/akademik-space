@@ -35,11 +35,15 @@ export const lesson143: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Non-fiction analysis", statement: "Purpose+audience+tone+techniques=analysis." },
+          {
+            name: "Non-fiction analysis",
+            statement: "Purpose+audience+tone+techniques=analysis.",
+          },
         ],
         workedExample: {
           problem: "Editorial uses emotional language and statistics.",
-          solution: "Persuasive purpose — emotion+data combine to convince; analyse balance of appeal vs evidence.",
+          solution:
+            "Persuasive purpose — emotion+data combine to convince; analyse balance of appeal vs evidence.",
         },
       },
       questions: [
@@ -60,10 +64,20 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Purpose", statement: "Why text was written — inform, persuade, entertain." },
+              {
+                kind: "definition",
+                name: "Purpose",
+                statement:
+                  "Why text was written — inform, persuade, entertain.",
+              },
             ],
             steps: [
-              { reasoning: "Purpose = why written.", working: "why", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Purpose = why written.",
+                working: "why",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Why text was written",
             commonErrors: ["Choosing (d) — that's metadata."],
@@ -77,10 +91,19 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Register", statement: "Level of formality — formal/informal." },
+              {
+                kind: "definition",
+                name: "Register",
+                statement: "Level of formality — formal/informal.",
+              },
             ],
             steps: [
-              { reasoning: "Formality level.", working: "formality", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Formality level.",
+                working: "formality",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Level of formality — formal/informal.",
@@ -95,12 +118,31 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Audience", statement: "Determines register, examples, complexity, appeal." },
+              {
+                kind: "skill",
+                name: "Audience",
+                statement: "Determines register, examples, complexity, appeal.",
+              },
             ],
             steps: [
-              { reasoning: "Audience determines register.", working: "register", marks: 1, markCode: "AO2" },
-              { reasoning: "Examples chosen for relevance.", working: "examples", marks: 1, markCode: "AO2" },
-              { reasoning: "Complexity matches knowledge level.", working: "complexity", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Audience determines register.",
+                working: "register",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Examples chosen for relevance.",
+                working: "examples",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Complexity matches knowledge level.",
+                working: "complexity",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Register+examples+complexity+appeal=audience-shaped.",
@@ -121,28 +163,92 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Non-fiction", statement: "Purpose, register, audience, techniques." },
+              {
+                kind: "skill",
+                name: "Non-fiction",
+                statement: "Purpose, register, audience, techniques.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Why text was written.", working: "purpose", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Level of formality.", working: "register", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Why text was written.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Level of formality.",
+                working: "register",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Register, examples, complexity, appeal.", working: "audience", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Register, examples, complexity, appeal.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Rhetoric, evidence, structure, imagery.", working: "techniques", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Rhetoric, evidence, structure, imagery.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) why written (b) formality level (c) register+examples+complexity (d) rhetoric+evidence+structure",
+            finalAnswer:
+              "(a) why written (b) formality level (c) register+examples+complexity (d) rhetoric+evidence+structure",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Techniques listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Techniques listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing audience consideration."],
@@ -165,10 +271,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tone", statement: "Writer's attitude — formal, serious, humorous." },
+              {
+                kind: "definition",
+                name: "Tone",
+                statement: "Writer's attitude — formal, serious, humorous.",
+              },
             ],
             steps: [
-              { reasoning: "Tone = attitude.", working: "attitude", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Tone = attitude.",
+                working: "attitude",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** The writer's attitude",
             commonErrors: ["Confusing tone with mood."],
@@ -182,10 +297,19 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Tone vs mood", statement: "Tone=writer's attitude; mood=reader's feeling." },
+              {
+                kind: "convention",
+                name: "Tone vs mood",
+                statement: "Tone=writer's attitude; mood=reader's feeling.",
+              },
             ],
             steps: [
-              { reasoning: "Tone vs mood distinction.", working: "distinction", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Tone vs mood distinction.",
+                working: "distinction",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Tone=writer's attitude; mood=reader's feeling.",
@@ -209,10 +333,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Objective", statement: "Facts without personal bias." },
+              {
+                kind: "convention",
+                name: "Objective",
+                statement: "Facts without personal bias.",
+              },
             ],
             steps: [
-              { reasoning: "Objective = unbiased.", working: "unbiased", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Objective = unbiased.",
+                working: "unbiased",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Presents facts without personal feeling",
             commonErrors: ["Objective as boring."],
@@ -226,10 +359,19 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Rhetorical question", statement: "Engages reader, implies obvious answer." },
+              {
+                kind: "convention",
+                name: "Rhetorical question",
+                statement: "Engages reader, implies obvious answer.",
+              },
             ],
             steps: [
-              { reasoning: "Engages+implies answer.", working: "engages", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Engages+implies answer.",
+                working: "engages",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Engages reader and implies an obvious answer.",
@@ -244,12 +386,31 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Persuasive techniques", statement: "Emotion, evidence, rhetoric, repetition." },
+              {
+                kind: "skill",
+                name: "Persuasive techniques",
+                statement: "Emotion, evidence, rhetoric, repetition.",
+              },
             ],
             steps: [
-              { reasoning: "Emotional appeals engage.", working: "emotion", marks: 1, markCode: "AO2" },
-              { reasoning: "Evidence lends authority.", working: "evidence", marks: 1, markCode: "AO2" },
-              { reasoning: "Rhetorical devices persuade.", working: "rhetoric", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Emotional appeals engage.",
+                working: "emotion",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Evidence lends authority.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Rhetorical devices persuade.",
+                working: "rhetoric",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Emotion+evidence+rhetoric=persuasion.",
@@ -273,10 +434,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Statistics", statement: "Provide evidence." },
+              {
+                kind: "convention",
+                name: "Statistics",
+                statement: "Provide evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Stats = evidence.", working: "evidence", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Stats = evidence.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Evidence to support claims",
             commonErrors: ["Stats as decoration."],
@@ -290,13 +460,23 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Structure", statement: "Organises information for clarity/effect." },
+              {
+                kind: "convention",
+                name: "Structure",
+                statement: "Organises information for clarity/effect.",
+              },
             ],
             steps: [
-              { reasoning: "Structure organises.", working: "organises", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Structure organises.",
+                working: "organises",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Organises information for clarity or persuasive effect.",
+            finalAnswer:
+              "Organises information for clarity or persuasive effect.",
             commonErrors: ["Structure as arbitrary."],
           },
         },
@@ -317,10 +497,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Appeal to authority", statement: "Expert opinion persuades." },
+              {
+                kind: "convention",
+                name: "Appeal to authority",
+                statement: "Expert opinion persuades.",
+              },
             ],
             steps: [
-              { reasoning: "Authority persuades.", working: "authority", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Authority persuades.",
+                working: "authority",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Expert opinion to persuade",
             commonErrors: ["Authority as irrelevant."],
@@ -334,12 +523,32 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Imagery", statement: "Creates vivid emotional response supporting argument." },
+              {
+                kind: "skill",
+                name: "Imagery",
+                statement:
+                  "Creates vivid emotional response supporting argument.",
+              },
             ],
             steps: [
-              { reasoning: "Imagery creates vividness.", working: "vivid", marks: 1, markCode: "AO2" },
-              { reasoning: "Evokes emotion supporting argument.", working: "emotion", marks: 1, markCode: "AO2" },
-              { reasoning: "Makes abstract ideas concrete.", working: "concrete", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Imagery creates vividness.",
+                working: "vivid",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Evokes emotion supporting argument.",
+                working: "emotion",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Makes abstract ideas concrete.",
+                working: "concrete",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Vivid+emotion+concrete=supports persuasion.",
@@ -363,10 +572,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register", statement: "Formality matching audience/purpose." },
+              {
+                kind: "convention",
+                name: "Register",
+                statement: "Formality matching audience/purpose.",
+              },
             ],
             steps: [
-              { reasoning: "Register matches.", working: "matches", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Register matches.",
+                working: "matches",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Audience and purpose",
             commonErrors: ["Register as fixed."],
@@ -380,10 +598,19 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Content + style", statement: "What is said and how it is said both matter." },
+              {
+                kind: "skill",
+                name: "Content + style",
+                statement: "What is said and how it is said both matter.",
+              },
             ],
             steps: [
-              { reasoning: "Both matter.", working: "both", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Both matter.",
+                working: "both",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "What is said and how it is said both matter.",
@@ -404,28 +631,92 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Non-fiction", statement: "Purpose, register, audience, techniques." },
+              {
+                kind: "skill",
+                name: "Non-fiction",
+                statement: "Purpose, register, audience, techniques.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Why text was written.", working: "purpose", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Level of formality.", working: "register", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Why text was written.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Level of formality.",
+                working: "register",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Register, examples, complexity, appeal.", working: "audience", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Register, examples, complexity, appeal.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Rhetoric, evidence, structure, imagery.", working: "techniques", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Rhetoric, evidence, structure, imagery.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) why written (b) formality level (c) register+examples+complexity (d) rhetoric+evidence+structure",
+            finalAnswer:
+              "(a) why written (b) formality level (c) register+examples+complexity (d) rhetoric+evidence+structure",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Techniques listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Techniques listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing audience consideration."],
@@ -453,11 +744,15 @@ export const lesson143: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Argument analysis", statement: "Claim+evidence+reasoning+assumptions=fallbacks." },
+          {
+            name: "Argument analysis",
+            statement: "Claim+evidence+reasoning+assumptions=fallbacks.",
+          },
         ],
         workedExample: {
           problem: "Argument says 'everyone agrees' without evidence.",
-          solution: "Appeal to consensus fallacy — 'everyone agrees' isn't evidence; check if claim is actually supported.",
+          solution:
+            "Appeal to consensus fallacy — 'everyone agrees' isn't evidence; check if claim is actually supported.",
         },
       },
       questions: [
@@ -478,10 +773,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Ad hominem", statement: "Attacking person instead of argument." },
+              {
+                kind: "definition",
+                name: "Ad hominem",
+                statement: "Attacking person instead of argument.",
+              },
             ],
             steps: [
-              { reasoning: "Ad hominem = attack person.", working: "person", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Ad hominem = attack person.",
+                working: "person",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Attacking person not argument",
             commonErrors: ["Choosing (b) — that's valid evidence."],
@@ -495,13 +799,24 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Straw man", statement: "Misrepresenting opponent's argument to attack easily." },
+              {
+                kind: "definition",
+                name: "Straw man",
+                statement:
+                  "Misrepresenting opponent's argument to attack easily.",
+              },
             ],
             steps: [
-              { reasoning: "Misrepresent then attack.", working: "misrepresent", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Misrepresent then attack.",
+                working: "misrepresent",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Misrepresenting opponent's argument to attack easily.",
+            finalAnswer:
+              "Misrepresenting opponent's argument to attack easily.",
             commonErrors: ["Thinking it's a weak argument."],
           },
         },
@@ -513,12 +828,31 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence quality", statement: "Relevance, reliability, sufficiency, source." },
+              {
+                kind: "skill",
+                name: "Evidence quality",
+                statement: "Relevance, reliability, sufficiency, source.",
+              },
             ],
             steps: [
-              { reasoning: "Is evidence relevant to claim?", working: "relevant", marks: 1, markCode: "AO2" },
-              { reasoning: "Is source reliable?", working: "reliable", marks: 1, markCode: "AO2" },
-              { reasoning: "Is there enough evidence?", working: "sufficient", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Is evidence relevant to claim?",
+                working: "relevant",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Is source reliable?",
+                working: "reliable",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Is there enough evidence?",
+                working: "sufficient",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Criteria clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Relevant+reliable+sufficient+source quality.",
@@ -539,28 +873,93 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Arguments", statement: "Ad hominem, straw man, evidence, fallacies." },
+              {
+                kind: "skill",
+                name: "Arguments",
+                statement: "Ad hominem, straw man, evidence, fallacies.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Attack person not argument.", working: "ad hominem", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Misrepresent opponent's argument.", working: "straw man", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Attack person not argument.",
+                working: "ad hominem",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Misrepresent opponent's argument.",
+                working: "straw man",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Relevant, reliable, sufficient, source.", working: "evidence", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple criteria.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Relevant, reliable, sufficient, source.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple criteria.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Ad hominem, straw man, false dilemma, appeal to emotion.", working: "fallacies", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Ad hominem, straw man, false dilemma, appeal to emotion.",
+                working: "fallacies",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) attack person (b) misrepresent (c) relevant+reliable+sufficient (d) ad hominem/straw man/false dilemma",
+            finalAnswer:
+              "(a) attack person (b) misrepresent (c) relevant+reliable+sufficient (d) ad hominem/straw man/false dilemma",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Criteria clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Fallacies listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Criteria clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Fallacies listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing logical fallacies."],
@@ -583,10 +982,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Claim", statement: "Main assertion being argued." },
+              {
+                kind: "definition",
+                name: "Claim",
+                statement: "Main assertion being argued.",
+              },
             ],
             steps: [
-              { reasoning: "Claim = assertion.", working: "assertion", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Claim = assertion.",
+                working: "assertion",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** The main assertion being argued",
             commonErrors: ["Claim as evidence."],
@@ -600,10 +1008,19 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "False dilemma", statement: "Presenting only two options when more exist." },
+              {
+                kind: "definition",
+                name: "False dilemma",
+                statement: "Presenting only two options when more exist.",
+              },
             ],
             steps: [
-              { reasoning: "Only two options offered.", working: "two", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Only two options offered.",
+                working: "two",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Presenting only two options when more exist.",
@@ -627,10 +1044,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Anecdotal evidence", statement: "Personal story — limited reliability." },
+              {
+                kind: "convention",
+                name: "Anecdotal evidence",
+                statement: "Personal story — limited reliability.",
+              },
             ],
             steps: [
-              { reasoning: "Anecdote = story.", working: "story", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Anecdote = story.",
+                working: "story",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** A personal story used as proof",
             commonErrors: ["Anecdote as strong evidence."],
@@ -644,13 +1070,23 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Appeal to emotion", statement: "Substitutes feeling for reasoning." },
+              {
+                kind: "skill",
+                name: "Appeal to emotion",
+                statement: "Substitutes feeling for reasoning.",
+              },
             ],
             steps: [
-              { reasoning: "Feeling replaces reasoning.", working: "feeling", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Feeling replaces reasoning.",
+                working: "feeling",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Substitutes emotional reaction for logical reasoning.",
+            finalAnswer:
+              "Substitutes emotional reaction for logical reasoning.",
             commonErrors: ["Emotion as valid proof."],
           },
         },
@@ -662,12 +1098,31 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Assumptions", statement: "Unstated beliefs the argument depends on." },
+              {
+                kind: "skill",
+                name: "Assumptions",
+                statement: "Unstated beliefs the argument depends on.",
+              },
             ],
             steps: [
-              { reasoning: "Identify unstated beliefs.", working: "unstated", marks: 1, markCode: "AO2" },
-              { reasoning: "Test if assumptions hold.", working: "test", marks: 1, markCode: "AO2" },
-              { reasoning: "Weak assumptions weaken argument.", working: "weak", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Identify unstated beliefs.",
+                working: "unstated",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Test if assumptions hold.",
+                working: "test",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Weak assumptions weaken argument.",
+                working: "weak",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Unstated beliefs+testing=assumption analysis.",
@@ -691,10 +1146,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Appeal to consensus", statement: "'Everyone agrees' isn't evidence." },
+              {
+                kind: "definition",
+                name: "Appeal to consensus",
+                statement: "'Everyone agrees' isn't evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Consensus ≠ evidence.", working: "consensus", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Consensus ≠ evidence.",
+                working: "consensus",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Appeal to consensus",
             commonErrors: ["Accepting popularity as proof."],
@@ -708,13 +1172,23 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Correlation vs causation", statement: "Two things occurring together ≠ one causing other." },
+              {
+                kind: "skill",
+                name: "Correlation vs causation",
+                statement: "Two things occurring together ≠ one causing other.",
+              },
             ],
             steps: [
-              { reasoning: "Together ≠ cause.", working: "cause", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Together ≠ cause.",
+                working: "cause",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Two things occurring together doesn't prove one causes the other.",
+            finalAnswer:
+              "Two things occurring together doesn't prove one causes the other.",
             commonErrors: ["Correlation as proof of cause."],
           },
         },
@@ -735,10 +1209,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Expert testimony", statement: "Qualified + relevant = strong." },
+              {
+                kind: "convention",
+                name: "Expert testimony",
+                statement: "Qualified + relevant = strong.",
+              },
             ],
             steps: [
-              { reasoning: "Qualified+relevant.", working: "qualified", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Qualified+relevant.",
+                working: "qualified",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Qualified and relevant to the claim",
             commonErrors: ["Fame as qualification."],
@@ -752,12 +1235,31 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Slippery slope", statement: "Claims small step leads inevitably to extreme." },
+              {
+                kind: "skill",
+                name: "Slippery slope",
+                statement: "Claims small step leads inevitably to extreme.",
+              },
             ],
             steps: [
-              { reasoning: "Small step → extreme claim.", working: "extreme", marks: 1, markCode: "AO2" },
-              { reasoning: "No evidence for chain.", working: "chain", marks: 1, markCode: "AO2" },
-              { reasoning: "Each step needs justification.", working: "justification", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Small step → extreme claim.",
+                working: "extreme",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "No evidence for chain.",
+                working: "chain",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Each step needs justification.",
+                working: "justification",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Small step→extreme+no evidence=slippery slope.",
@@ -781,10 +1283,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Reasoning", statement: "Links claim to evidence." },
+              {
+                kind: "convention",
+                name: "Reasoning",
+                statement: "Links claim to evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Reasoning = link.", working: "link", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Reasoning = link.",
+                working: "link",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** The claim to the evidence",
             commonErrors: ["Evidence without reasoning."],
@@ -798,13 +1309,23 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sufficiency", statement: "Enough evidence to support the claim." },
+              {
+                kind: "skill",
+                name: "Sufficiency",
+                statement: "Enough evidence to support the claim.",
+              },
             ],
             steps: [
-              { reasoning: "Enough to support.", working: "enough", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Enough to support.",
+                working: "enough",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Enough evidence is needed to adequately support the claim.",
+            finalAnswer:
+              "Enough evidence is needed to adequately support the claim.",
             commonErrors: ["One example = proof."],
           },
         },
@@ -822,28 +1343,93 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Arguments", statement: "Ad hominem, straw man, evidence, fallacies." },
+              {
+                kind: "skill",
+                name: "Arguments",
+                statement: "Ad hominem, straw man, evidence, fallacies.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Attack person not argument.", working: "ad hominem", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Misrepresent opponent's argument.", working: "straw man", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Attack person not argument.",
+                working: "ad hominem",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Misrepresent opponent's argument.",
+                working: "straw man",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Relevant, reliable, sufficient, source.", working: "evidence", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple criteria.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Relevant, reliable, sufficient, source.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple criteria.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Ad hominem, straw man, false dilemma, appeal to emotion.", working: "fallacies", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Ad hominem, straw man, false dilemma, appeal to emotion.",
+                working: "fallacies",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) attack person (b) misrepresent (c) relevant+reliable+sufficient (d) ad hominem/straw man/false dilemma",
+            finalAnswer:
+              "(a) attack person (b) misrepresent (c) relevant+reliable+sufficient (d) ad hominem/straw man/false dilemma",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Criteria clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Fallacies listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Criteria clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Fallacies listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing logical fallacies."],
@@ -871,11 +1457,15 @@ export const lesson143: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Non-fiction essay", statement: "Intro+thesis→evidence+analysis→conclusion+assessment." },
+          {
+            name: "Non-fiction essay",
+            statement: "Intro+thesis→evidence+analysis→conclusion+assessment.",
+          },
         ],
         workedExample: {
           problem: "Write essay on effectiveness of a speech.",
-          solution: "Intro: thesis on persuasiveness. Body: rhetoric, evidence, audience appeal. Conclusion: overall effectiveness.",
+          solution:
+            "Intro: thesis on persuasiveness. Body: rhetoric, evidence, audience appeal. Conclusion: overall effectiveness.",
         },
       },
       questions: [
@@ -896,10 +1486,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis", statement: "Main argument/central claim." },
+              {
+                kind: "definition",
+                name: "Thesis",
+                statement: "Main argument/central claim.",
+              },
             ],
             steps: [
-              { reasoning: "Thesis = main argument.", working: "argument", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Thesis = main argument.",
+                working: "argument",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Main argument",
             commonErrors: ["Choosing (d) — that's summary."],
@@ -913,10 +1512,20 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Evidence integration", statement: "Quote briefly, explain significance, link to argument." },
+              {
+                kind: "convention",
+                name: "Evidence integration",
+                statement:
+                  "Quote briefly, explain significance, link to argument.",
+              },
             ],
             steps: [
-              { reasoning: "Brief quotes + explanation.", working: "brief", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Brief quotes + explanation.",
+                working: "brief",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Brief quotes+explain significance+link to argument.",
@@ -931,15 +1540,36 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Analysis vs summary", statement: "Analyse how/why — techniques, effectiveness, purpose." },
+              {
+                kind: "skill",
+                name: "Analysis vs summary",
+                statement:
+                  "Analyse how/why — techniques, effectiveness, purpose.",
+              },
             ],
             steps: [
-              { reasoning: "Ask 'how' and 'why' not 'what'.", working: "how/why", marks: 1, markCode: "AO2" },
-              { reasoning: "Analyse techniques and effectiveness.", working: "techniques", marks: 1, markCode: "AO2" },
-              { reasoning: "Link to purpose/audience.", working: "purpose", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Ask 'how' and 'why' not 'what'.",
+                working: "how/why",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Analyse techniques and effectiveness.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Link to purpose/audience.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "How/why+techniques+effectiveness+purpose — not summary.",
+            finalAnswer:
+              "How/why+techniques+effectiveness+purpose — not summary.",
             commonErrors: ["Retelling text instead of analysing."],
           },
         },
@@ -957,29 +1587,98 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Essay", statement: "Thesis, evidence, analysis, structure." },
+              {
+                kind: "skill",
+                name: "Essay",
+                statement: "Thesis, evidence, analysis, structure.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Main argument.", working: "thesis", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Brief quotes+explain+link.", working: "evidence", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Main argument.",
+                working: "thesis",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Brief quotes+explain+link.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "How/why+techniques+effectiveness+purpose.", working: "analysis", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple aspects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "How/why+techniques+effectiveness+purpose.",
+                working: "analysis",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple aspects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Intro+thesis→evidence→conclusion+assessment.", working: "structure", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple parts.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Intro+thesis→evidence→conclusion+assessment.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple parts.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) main argument (b) brief+explain+link (c) how/why not what (d) intro-body-conclusion",
+            finalAnswer:
+              "(a) main argument (b) brief+explain+link (c) how/why not what (d) intro-body-conclusion",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Analysis clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Structure clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Analysis clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Structure clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Summary instead of analysis."],
           },
@@ -1001,13 +1700,25 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Introduction", statement: "Context+thesis orient the reader and state the argument." },
+              {
+                kind: "convention",
+                name: "Introduction",
+                statement:
+                  "Context+thesis orient the reader and state the argument.",
+              },
             ],
             steps: [
-              { reasoning: "Intro gives context then thesis.", working: "context+thesis", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Intro gives context then thesis.",
+                working: "context+thesis",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Context and a clear thesis statement",
-            commonErrors: ["Choosing (b) — summary belongs in the body at most."],
+            commonErrors: [
+              "Choosing (b) — summary belongs in the body at most.",
+            ],
           },
         },
         {
@@ -1020,20 +1731,35 @@ export const lesson143: Lesson = {
             choices: [
               { id: "a", text: "I liked the story." },
               { id: "b", text: "First the man walked home. Then he slept." },
-              { id: "c", text: "The writer's short sentences quicken the pace, mirroring the character's panic." },
+              {
+                id: "c",
+                text: "The writer's short sentences quicken the pace, mirroring the character's panic.",
+              },
               { id: "d", text: "The story is about a man." },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Analysis vs summary", statement: "Analysis explains how and why, not what happens." },
+              {
+                kind: "skill",
+                name: "Analysis vs summary",
+                statement: "Analysis explains how and why, not what happens.",
+              },
             ],
             steps: [
-              { reasoning: "(a) links technique to effect.", working: "technique+effect", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "(a) links technique to effect.",
+                working: "technique+effect",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** The writer's short sentences quicken the pace, mirroring the character's panic.",
-            commonErrors: ["Choosing (c) — it states content without analysis."],
+            finalAnswer:
+              "**(c)** The writer's short sentences quicken the pace, mirroring the character's panic.",
+            commonErrors: [
+              "Choosing (c) — it states content without analysis.",
+            ],
           },
         },
         {
@@ -1053,10 +1779,19 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Topic sentence", statement: "States the paragraph's point or analytical focus." },
+              {
+                kind: "convention",
+                name: "Topic sentence",
+                statement: "States the paragraph's point or analytical focus.",
+              },
             ],
             steps: [
-              { reasoning: "Topic sentence = paragraph's focus.", working: "focus", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Topic sentence = paragraph's focus.",
+                working: "focus",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** It states the paragraph's analytical focus",
             commonErrors: ["Confusing topic sentence with summary."],
@@ -1070,14 +1805,35 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence integration", statement: "Brief quote+introduction+significance+link=integrated evidence." },
+              {
+                kind: "skill",
+                name: "Evidence integration",
+                statement:
+                  "Brief quote+introduction+significance+link=integrated evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Introduce the quotation with a signal phrase.", working: "signal", marks: 1, markCode: "AO2" },
-              { reasoning: "Keep the quotation brief and relevant.", working: "brief", marks: 1, markCode: "AO2" },
-              { reasoning: "Explain significance and link to the argument.", working: "link", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Introduce the quotation with a signal phrase.",
+                working: "signal",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Keep the quotation brief and relevant.",
+                working: "brief",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Explain significance and link to the argument.",
+                working: "link",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Introduce+brief quote+explain significance+link to argument.",
+            finalAnswer:
+              "Introduce+brief quote+explain significance+link to argument.",
             commonErrors: ["Dropping quotations without explanation."],
           },
         },
@@ -1089,16 +1845,44 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluation", statement: "Judge how well techniques serve purpose; support with evidence." },
+              {
+                kind: "skill",
+                name: "Evaluation",
+                statement:
+                  "Judge how well techniques serve purpose; support with evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Restate the text's purpose and audience.", working: "purpose", marks: 1, markCode: "AO2" },
-              { reasoning: "Judge how well techniques serve that purpose.", working: "effectiveness", marks: 1, markCode: "AO2" },
-              { reasoning: "Support the judgement with specific evidence.", working: "evidence", marks: 1, markCode: "AO2" },
-              { reasoning: "Clear overall assessment.", working: "assessment", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Restate the text's purpose and audience.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Judge how well techniques serve that purpose.",
+                working: "effectiveness",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Support the judgement with specific evidence.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Clear overall assessment.",
+                working: "assessment",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Purpose+technique judgement+evidence+overall assessment.",
-            commonErrors: ["Repeating the introduction without judging effectiveness."],
+            finalAnswer:
+              "Purpose+technique judgement+evidence+overall assessment.",
+            commonErrors: [
+              "Repeating the introduction without judging effectiveness.",
+            ],
           },
         },
         {
@@ -1110,7 +1894,10 @@ export const lesson143: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "I saw an advert on TV." },
-              { id: "b", text: "The advert persuades through emotive language and direct address aimed at young parents." },
+              {
+                id: "b",
+                text: "The advert persuades through emotive language and direct address aimed at young parents.",
+              },
               { id: "c", text: "This essay will discuss advertising." },
               { id: "d", text: "Adverts are everywhere." },
             ],
@@ -1118,12 +1905,22 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis", statement: "A specific, arguable claim about the text." },
+              {
+                kind: "definition",
+                name: "Thesis",
+                statement: "A specific, arguable claim about the text.",
+              },
             ],
             steps: [
-              { reasoning: "(a) is specific and arguable.", working: "arguable", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "(a) is specific and arguable.",
+                working: "arguable",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(b)** The advert persuades through emotive language and direct address aimed at young parents.",
+            finalAnswer:
+              "**(b)** The advert persuades through emotive language and direct address aimed at young parents.",
             commonErrors: ["Choosing a statement that is not arguable."],
           },
         },
@@ -1136,7 +1933,10 @@ export const lesson143: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Listing every technique in the text" },
-              { id: "b", text: "Explaining how and why techniques create effects" },
+              {
+                id: "b",
+                text: "Explaining how and why techniques create effects",
+              },
               { id: "c", text: "Using long quotations" },
               { id: "d", text: "Retelling the text in order" },
             ],
@@ -1144,12 +1944,22 @@ export const lesson143: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Analytical focus", statement: "How/why techniques work, not what happens." },
+              {
+                kind: "skill",
+                name: "Analytical focus",
+                statement: "How/why techniques work, not what happens.",
+              },
             ],
             steps: [
-              { reasoning: "Focus = how and why, not what.", working: "how/why", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Focus = how and why, not what.",
+                working: "how/why",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(b)** Explaining how and why techniques create effects",
+            finalAnswer:
+              "**(b)** Explaining how and why techniques create effects",
             commonErrors: ["Confusing listing techniques with analysing them."],
           },
         },
@@ -1161,11 +1971,26 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Avoiding summary", statement: "Analyse technique+effect+purpose instead of retelling." },
+              {
+                kind: "skill",
+                name: "Avoiding summary",
+                statement:
+                  "Analyse technique+effect+purpose instead of retelling.",
+              },
             ],
             steps: [
-              { reasoning: "Ask how/why, not what.", working: "how/why", marks: 1, markCode: "AO2" },
-              { reasoning: "Link details to purpose and audience.", working: "purpose", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Ask how/why, not what.",
+                working: "how/why",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Link details to purpose and audience.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "Analyse how/why and link to purpose — do not retell.",
             commonErrors: ["Quoting without explaining effect."],
@@ -1179,12 +2004,32 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Balanced judgement", statement: "Acknowledge strengths and weaknesses, then weigh them." },
+              {
+                kind: "skill",
+                name: "Balanced judgement",
+                statement:
+                  "Acknowledge strengths and weaknesses, then weigh them.",
+              },
             ],
             steps: [
-              { reasoning: "Acknowledge effective elements.", working: "strengths", marks: 1, markCode: "AO2" },
-              { reasoning: "Acknowledge less effective elements.", working: "weaknesses", marks: 1, markCode: "AO2" },
-              { reasoning: "Weigh them into an overall assessment.", working: "weigh", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Acknowledge effective elements.",
+                working: "strengths",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Acknowledge less effective elements.",
+                working: "weaknesses",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Weigh them into an overall assessment.",
+                working: "weigh",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "Strengths+weaknesses+weighed overall assessment.",
             commonErrors: ["Giving a one-sided verdict."],
@@ -1197,36 +2042,131 @@ export const lesson143: Lesson = {
           stem: "Planning a non-fiction essay on a charity poster.",
           parts: [
             { label: "a", prompt: "Define 'thesis'.", marks: 1 },
-            { label: "b", prompt: "Give two pieces of evidence to analyse.", marks: 2 },
-            { label: "c", prompt: "Explain how to analyse one technique.", marks: 3 },
-            { label: "d", prompt: "Draft an opening sentence containing a thesis.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Give two pieces of evidence to analyse.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how to analyse one technique.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Draft an opening sentence containing a thesis.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Essay planning", statement: "Thesis+evidence+technique analysis+introduction." },
+              {
+                kind: "skill",
+                name: "Essay planning",
+                statement: "Thesis+evidence+technique analysis+introduction.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Main argument of the essay.", working: "thesis", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "First piece of evidence.", working: "evidence", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Second piece of evidence.", working: "evidence", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Name the technique.", working: "technique", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Explain its effect.", working: "effect", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Link to purpose or audience.", working: "link", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Context plus arguable claim.", working: "intro", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Grammatically controlled.", working: "control", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Main argument of the essay.",
+                working: "thesis",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "First piece of evidence.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Second piece of evidence.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Name the technique.",
+                working: "technique",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Explain its effect.",
+                working: "effect",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Link to purpose or audience.",
+                working: "link",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "Context plus arguable claim.",
+                working: "intro",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Grammatically controlled.",
+                working: "control",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) main argument (b) two evidence points (c) technique+effect+link (d) context+thesis",
+            finalAnswer:
+              "(a) main argument (b) two evidence points (c) technique+effect+link (d) context+thesis",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two valid points.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two valid points.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Technique analysed.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Named only.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Technique analysed.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Named only.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Context+claim.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "No thesis.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Context+claim.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No thesis.",
+                part: "d",
+              },
             ],
             commonErrors: ["Listing evidence without analysing it."],
           },
@@ -1237,37 +2177,142 @@ export const lesson143: Lesson = {
           totalMarks: 9,
           stem: "Non-fiction essay skills.",
           parts: [
-            { label: "a", prompt: "State two elements of an effective introduction.", marks: 2 },
-            { label: "b", prompt: "Explain how to link paragraphs coherently.", marks: 2 },
-            { label: "c", prompt: "How do you evaluate the quality of evidence?", marks: 3 },
-            { label: "d", prompt: "Write a one-sentence conclusion.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two elements of an effective introduction.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how to link paragraphs coherently.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "How do you evaluate the quality of evidence?",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Write a one-sentence conclusion.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Essay skills", statement: "Introduction+links+evidence+conclusion." },
+              {
+                kind: "skill",
+                name: "Essay skills",
+                statement: "Introduction+links+evidence+conclusion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Context plus a clear thesis.", working: "intro", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Both elements identified.", working: "both", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Use connectives and refer back to earlier points.", working: "links", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear explanation of coherence.", working: "coherent", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Ask if evidence is relevant to the claim.", working: "relevant", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Ask if the source is reliable.", working: "reliable", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Criteria clearly applied.", working: "criteria", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "A concluding sentence assessing the text.", working: "conclusion", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Controlled and concise.", working: "control", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Context plus a clear thesis.",
+                working: "intro",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Both elements identified.",
+                working: "both",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Use connectives and refer back to earlier points.",
+                working: "links",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear explanation of coherence.",
+                working: "coherent",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Ask if evidence is relevant to the claim.",
+                working: "relevant",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Ask if the source is reliable.",
+                working: "reliable",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Criteria clearly applied.",
+                working: "criteria",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "A concluding sentence assessing the text.",
+                working: "conclusion",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Controlled and concise.",
+                working: "control",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) context+thesis (b) connectives+back-reference (c) relevant+reliable+applied (d) assessment sentence",
+            finalAnswer:
+              "(a) context+thesis (b) connectives+back-reference (c) relevant+reliable+applied (d) assessment sentence",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Both elements.", part: "a" },
-              { level: "Level 1", marks: "0-1", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Linking explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Both elements.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Linking explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Criteria applied.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Criteria applied.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Conclusion given.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Conclusion given.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Criteria listed without being applied."],
@@ -1281,15 +2326,41 @@ export const lesson143: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Purpose and audience", statement: "Purpose+audience determine which techniques matter and how to judge them." },
+              {
+                kind: "skill",
+                name: "Purpose and audience",
+                statement:
+                  "Purpose+audience determine which techniques matter and how to judge them.",
+              },
             ],
             steps: [
-              { reasoning: "Purpose explains why techniques were chosen.", working: "purpose", marks: 1, markCode: "AO2" },
-              { reasoning: "Audience explains the register and appeal used.", working: "audience", marks: 1, markCode: "AO2" },
-              { reasoning: "Judgements of effectiveness depend on both.", working: "judgement", marks: 1, markCode: "AO2" },
-              { reasoning: "Clear discussion.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Purpose explains why techniques were chosen.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Audience explains the register and appeal used.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Judgements of effectiveness depend on both.",
+                working: "judgement",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Clear discussion.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Purpose+audience shape which techniques matter and how effectiveness is judged.",
+            finalAnswer:
+              "Purpose+audience shape which techniques matter and how effectiveness is judged.",
             commonErrors: ["Analysing techniques without linking to purpose."],
           },
         },

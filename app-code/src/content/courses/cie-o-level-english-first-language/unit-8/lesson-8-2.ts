@@ -392,8 +392,7 @@ export const lesson182: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a",
-                text: "This essay will discuss tension in the text" },
+              { id: "a", text: "This essay will discuss tension in the text" },
               { id: "b", text: "Tension is important in literature" },
               {
                 id: "c",
@@ -423,13 +422,16 @@ export const lesson182: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "B–D are vague or generic and cannot guide paragraphs.",
+                reasoning:
+                  "B–D are vague or generic and cannot guide paragraphs.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer: "**(c)** Specific, arguable thesis naming techniques",
-            commonErrors: ["Choosing a thesis that merely restates the question."],
+            commonErrors: [
+              "Choosing a thesis that merely restates the question.",
+            ],
           },
         },
         {
@@ -461,12 +463,14 @@ export const lesson182: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Synthesis shows how the points combine to answer the question.",
+                reasoning:
+                  "Synthesis shows how the points combine to answer the question.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "New arguments or summary waste the conclusion's function.",
+                reasoning:
+                  "New arguments or summary waste the conclusion's function.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -552,7 +556,8 @@ export const lesson182: Lesson = {
               {
                 kind: "skill",
                 name: "Paragraph structure",
-                statement: "Each paragraph = topic sentence + supporting sentences.",
+                statement:
+                  "Each paragraph = topic sentence + supporting sentences.",
               },
             ],
             steps: [
@@ -638,7 +643,9 @@ export const lesson182: Lesson = {
               },
             ],
             finalAnswer: "Frame question + define terms + state thesis.",
-            commonErrors: ["Retelling the plot instead of framing the argument."],
+            commonErrors: [
+              "Retelling the plot instead of framing the argument.",
+            ],
           },
         },
         {
@@ -681,7 +688,9 @@ export const lesson182: Lesson = {
             ],
             finalAnswer:
               "E.g. 'The character's change from fearful to resolute is driven by loss and revealed through three key moments.'",
-            commonErrors: ["Keeping the thesis vague or merely restating the question."],
+            commonErrors: [
+              "Keeping the thesis vague or merely restating the question.",
+            ],
           },
         },
         {
@@ -753,7 +762,8 @@ export const lesson182: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Link returns to the thesis, preventing drift into summary.",
+                reasoning:
+                  "Link returns to the thesis, preventing drift into summary.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1084,7 +1094,8 @@ export const lesson182: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Integration means the quote sits inside your sentence.",
+                reasoning:
+                  "Integration means the quote sits inside your sentence.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1200,7 +1211,8 @@ export const lesson182: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Evaluation weighs how well techniques achieve effect.",
+                reasoning:
+                  "Evaluation weighs how well techniques achieve effect.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1210,7 +1222,8 @@ export const lesson182: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "**(c)** Judging how effectively the writer achieves purpose",
+            finalAnswer:
+              "**(c)** Judging how effectively the writer achieves purpose",
             commonErrors: ["Describing techniques without judging them."],
           },
         },
@@ -1268,7 +1281,8 @@ export const lesson182: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "The majority of the paragraph should analyse, not quote.",
+                reasoning:
+                  "The majority of the paragraph should analyse, not quote.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1291,7 +1305,8 @@ export const lesson182: Lesson = {
               {
                 kind: "skill",
                 name: "Analysis weighting",
-                statement: "Most marks reward analysis, not description or summary.",
+                statement:
+                  "Most marks reward analysis, not description or summary.",
               },
             ],
             steps: [
@@ -1361,12 +1376,14 @@ export const lesson182: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Description names the device: 'the writer uses a metaphor'.",
+                reasoning:
+                  "Description names the device: 'the writer uses a metaphor'.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Analysis explains effect on meaning or reader response.",
+                reasoning:
+                  "Analysis explains effect on meaning or reader response.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1500,7 +1517,9 @@ export const lesson182: Lesson = {
             ],
             finalAnswer:
               "Ambiguity and weighed interpretations signal critical, evaluative engagement — the top-band mark.",
-            commonErrors: ["Forcing a single simple reading of a complex text."],
+            commonErrors: [
+              "Forcing a single simple reading of a complex text.",
+            ],
           },
         },
       ],

@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  processFigure,
+  titrationApparatusFigure,
+  titrationCurveFigure,
+} from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "chemsl-u4-lesson-4-2",
@@ -48,14 +55,50 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Setting up the calculation",
+            figure: titrationApparatusFigure({
+              caption:
+                "Burette delivers the titrant; the titre is read where the indicator changes colour.",
+            }),
             body: "At the equivalence point the acid and base have reacted in the mole ratio of the balanced equation. For a monoprotic pair such as $\\mathrm{NaOH} + \\mathrm{HCl} \\rightarrow \\mathrm{NaCl} + \\mathrm{H}_2\\mathrm{O}$ the ratio is $1:1$, but for $2\\mathrm{NaOH} + \\mathrm{H}_2\\mathrm{SO}_4 \\rightarrow \\mathrm{Na}_2\\mathrm{SO}_4 + 2\\mathrm{H}_2\\mathrm{O}$ it is $2:1$. Always convert volumes from cm$^3$ to dm$^3$ before using $n = cV$.",
           },
           {
             heading: "The titration calculation chain",
+            figure: processFigure(
+              [
+                {
+                  title: "titre V",
+                  subtitle: "burette reading / cm³",
+                  icon: "ruler",
+                },
+                {
+                  title: "n = cV",
+                  subtitle: "moles of titrant",
+                  icon: "calculator",
+                },
+                {
+                  title: "mole ratio",
+                  subtitle: "from balanced equation",
+                  icon: "repeat",
+                },
+                {
+                  title: "c of analyte",
+                  subtitle: "n / V flask",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "The four-step chain that converts a titre into the concentration of the unknown.",
+              },
+            ),
             body: "Work in this order: (1) moles of the known solution $= c_{\\text{known}} \\times V_{\\text{known}}$; (2) use the mole ratio to get moles of the unknown; (3) divide by the unknown volume to get its concentration. The same chain in reverse gives the titre volume needed for a stated amount of titrant: $V = \\frac{n}{c}$.",
           },
           {
             heading: "Choosing an indicator",
+            figure: titrationCurveFigure({
+              caption:
+                "The indicator must change colour within the steep part of the pH curve at the equivalence point.",
+            }),
             body: "The indicator must change colour near the pH at the equivalence point. For strong acid vs strong base (equivalence near pH $7$) phenolphthalein or methyl orange both work; for weak acid vs strong base phenolphthalein is preferred because its colour change lies in the alkaline region; for weak base vs strong acid methyl orange is preferred.",
           },
         ],

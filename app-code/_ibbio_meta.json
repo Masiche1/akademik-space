@@ -1,0 +1,1929 @@
+{
+ "ib-bio-hl-1/unit-1/lesson-1-1.ts": [
+  {
+   "id": "biohl-u1-replication-fork",
+   "title": "The replication fork and its enzymes",
+   "headings": [
+    "Unwinding the helix",
+    "Primers, polymerases and Okazaki fragments",
+    "Semiconservative and bidirectional"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    4,
+    2,
+    5,
+    8,
+    4
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "2",
+    "3",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u1-fidelity-telomeres",
+   "title": "Fidelity, proofreading and telomeres",
+   "headings": [
+    "Keeping errors rare",
+    "The end-replication problem",
+    "The Hayflick limit"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    2,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4,
+    3,
+    4,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-1/unit-1/lesson-1-2.ts": [
+  {
+   "id": "biohl-u1-transcription",
+   "title": "Transcription: promoters, splicing and mRNA processing",
+   "headings": [
+    "Initiation and elongation",
+    "Processing: cap, tail and splicing",
+    "From nucleus to cytoplasm"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    4,
+    4,
+    2,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "biohl-u1-translation",
+   "title": "Translation: ribosomes, tRNA and protein maturation",
+   "headings": [
+    "The ribosome and tRNA",
+    "Post-translational modification",
+    "The degeneracy of the code"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    3,
+    3,
+    4,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-1/unit-1/lesson-1-3.ts": [
+  {
+   "id": "biohl-u1-transcriptional-control",
+   "title": "Transcriptional control: factors, enhancers and silencers",
+   "headings": [
+    "Transcription factors and the promoter",
+    "Enhancers and silencers",
+    "Combinatorial control"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    2,
+    4,
+    4,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "biohl-u1-epigenetic-control",
+   "title": "Epigenetic and post-transcriptional control",
+   "headings": [
+    "Epigenetic marks",
+    "RNA interference",
+    "Epigenetic inheritance"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4,
+    4,
+    4,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-1/unit-2/lesson-2-1.ts": [
+  {
+   "id": "biohl-u2-glycolysis",
+   "title": "Glycolysis in detail",
+   "headings": [
+    "Investment and payoff",
+    "Pyruvate and $NAD^+$ regeneration",
+    "Control of glycolysis"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    2,
+    6
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u2-krebs-etc",
+   "title": "Krebs cycle, electron transport chain and chemiosmosis",
+   "headings": [
+    "Link reaction and Krebs cycle",
+    "Electron transport chain and chemiosmosis",
+    "The electron transport chain in detail"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4,
+    2,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-1/unit-2/lesson-2-2.ts": [
+  {
+   "id": "biohl-u2-photosystems",
+   "title": "Photosystems, photolysis and the Z-scheme",
+   "headings": [
+    "Photosystem II and photolysis",
+    "Photosystem I and NADPH",
+    "Accessory pigments and light harvesting"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    2,
+    5
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u2-photophosphorylation",
+   "title": "Cyclic and non-cyclic photophosphorylation",
+   "headings": [
+    "Non-cyclic electron flow",
+    "Cyclic electron flow",
+    "Chemiosmosis in the chloroplast"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-1/unit-2/lesson-2-3.ts": [
+  {
+   "id": "biohl-u2-calvin-cycle",
+   "title": "The Calvin cycle in detail",
+   "headings": [
+    "Carboxylation and reduction",
+    "Stoichiometry of carbon fixation",
+    "Photorespiration"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u2-limiting-factors",
+   "title": "Limiting factors and the compensation point",
+   "headings": [
+    "Factors that limit the rate",
+    "Compensation point and data analysis",
+    "Interactions between factors"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6,
+    5
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  }
+ ],
+ "ib-bio-hl-1/unit-3/lesson-3-1.ts": [
+  {
+   "id": "biohl-u3-chromosome-meiosis",
+   "title": "Chromosome structure, meiosis and nondisjunction",
+   "headings": [
+    "Chromosome structure",
+    "Meiosis and nondisjunction",
+    "The stages of meiosis"
+   ],
+   "weProblem": null,
+   "qCount": 20,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    5,
+    6,
+    10
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "biohl-u3-inheritance",
+   "title": "Linkage, codominance and sex-linked inheritance",
+   "headings": [
+    "Linkage and recombination",
+    "Codominance and sex linkage",
+    "Multiple alleles and polygenic traits"
+   ],
+   "weProblem": null,
+   "qCount": 15,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    8
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-1/unit-3/lesson-3-2.ts": [
+  {
+   "id": "biohl-u3-gene-pools",
+   "title": "Gene pools and allele frequencies",
+   "headings": [
+    "The gene pool",
+    "Calculating frequencies",
+    "Why allele frequencies matter"
+   ],
+   "weProblem": null,
+   "qCount": 15,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    3,
+    5,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "biohl-u3-hardy-weinberg",
+   "title": "Hardy-Weinberg equilibrium",
+   "headings": [
+    "The equilibrium",
+    "Using the equation",
+    "Conditions and departures from equilibrium"
+   ],
+   "weProblem": null,
+   "qCount": 15,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4,
+    4,
+    5,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-1/unit-3/lesson-3-3.ts": [
+  {
+   "id": "biohl-u3-pcr-gel",
+   "title": "PCR amplification and gel electrophoresis",
+   "headings": [
+    "The PCR cycle",
+    "Gel electrophoresis",
+    "Applications of PCR and electrophoresis"
+   ],
+   "weProblem": null,
+   "qCount": 15,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "biohl-u3-gm-mechanisms",
+   "title": "Genetic modification mechanisms",
+   "headings": [
+    "Cutting and joining DNA",
+    "Transformation and selection",
+    "From bacteria to crops"
+   ],
+   "weProblem": null,
+   "qCount": 15,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    5,
+    6,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-4/lesson-4-1.ts": [
+  {
+   "id": "biohl-u4-selection-modes",
+   "title": "Directional, stabilising and disruptive selection",
+   "headings": [
+    "The three modes of phenotypic selection",
+    "Fitness and the response to selection",
+    "Industrial melanism and antibiotic resistance"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    3,
+    3,
+    8,
+    2,
+    4,
+    8
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u4-sexual-balancing",
+   "title": "Sexual and balancing selection",
+   "headings": [
+    "Sexual selection",
+    "Balancing selection",
+    "Sexual selection versus natural selection"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    8,
+    3,
+    2,
+    6
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-4/lesson-4-2.ts": [
+  {
+   "id": "biohl-u4-speciation-mechanisms",
+   "title": "Mechanisms of speciation",
+   "headings": [
+    "Allopatric and sympatric speciation",
+    "Prezygotic and postzygotic barriers",
+    "Evidence and timescale"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    8,
+    2,
+    3,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u4-adaptive-radiation",
+   "title": "Adaptive radiation, convergence and extinction",
+   "headings": [
+    "Adaptive radiation",
+    "Convergent and divergent evolution",
+    "Extinction"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    8,
+    2,
+    3,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-4/lesson-4-3.ts": [
+  {
+   "id": "biohl-u4-hardy-weinberg",
+   "title": "The Hardy-Weinberg principle",
+   "headings": [
+    "The equation",
+    "Assumptions of equilibrium",
+    "Why it matters"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    2,
+    3,
+    4,
+    2,
+    3,
+    8,
+    2,
+    3,
+    6
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u4-evolutionary-forces",
+   "title": "Evolutionary forces changing allele frequencies",
+   "headings": [
+    "Genetic drift and small populations",
+    "Gene flow, mutation and non-random mating",
+    "Comparing the forces"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    8,
+    2,
+    3,
+    8
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-5/lesson-5-1.ts": [
+  {
+   "id": "biohl-u5-population-growth",
+   "title": "Exponential and logistic growth",
+   "headings": [
+    "Exponential growth",
+    "Logistic growth",
+    "Overshoot and limitations"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    2,
+    3,
+    4,
+    5,
+    2,
+    5,
+    3,
+    8,
+    6
+   ],
+   "papers": [
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "2",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "biohl-u5-population-factors",
+   "title": "Limiting factors, survivorship and age structure",
+   "headings": [
+    "Density-dependent and density-independent factors",
+    "Survivorship curves",
+    "Age structure and population prediction"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    2,
+    3,
+    4,
+    3,
+    4,
+    5,
+    2,
+    8,
+    6
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-5/lesson-5-2.ts": [
+  {
+   "id": "biohl-u5-energy-flow",
+   "title": "Trophic structure and energy flow",
+   "headings": [
+    "Trophic levels and the food web",
+    "The ten per cent rule",
+    "Ecological pyramids"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    2,
+    3,
+    4,
+    4,
+    5,
+    2,
+    3,
+    8,
+    6
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "biohl-u5-community-interactions",
+   "title": "Interspecific interactions and community structure",
+   "headings": [
+    "Types of interaction",
+    "Keystone species and trophic cascades",
+    "Community structure"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    4,
+    4,
+    2,
+    3,
+    8,
+    6
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-5/lesson-5-3.ts": [
+  {
+   "id": "biohl-u5-nutrient-cycles",
+   "title": "Carbon, nitrogen and phosphorus cycles",
+   "headings": [
+    "The carbon cycle",
+    "The nitrogen cycle",
+    "The phosphorus cycle and eutrophication"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    2,
+    3,
+    4,
+    4,
+    5,
+    2,
+    4,
+    8,
+    6
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "biohl-u5-succession",
+   "title": "Primary and secondary succession",
+   "headings": [
+    "Primary and secondary succession",
+    "Pioneer species and mechanisms",
+    "Climax and modern views"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    2,
+    2,
+    4,
+    4,
+    5,
+    2,
+    4,
+    8,
+    6
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "2",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-6/lesson-6-1.ts": [
+  {
+   "id": "biohl-u6-neuronal-signalling",
+   "title": "Neuronal signalling in depth",
+   "headings": [
+    "Resting and action potentials",
+    "Conduction speed and synapses",
+    "Synaptic plasticity"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    3,
+    2,
+    3,
+    3,
+    5,
+    4,
+    2,
+    3,
+    8,
+    2,
+    4
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "1",
+    "2",
+    "3",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u6-endocrine-control",
+   "title": "Endocrine control and feedback",
+   "headings": [
+    "Negative feedback axes",
+    "Glucose homeostasis and diabetes",
+    "Positive feedback, osmoregulation and disruptors"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    3,
+    5,
+    4,
+    3,
+    2,
+    8,
+    2,
+    3,
+    2
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-6/lesson-6-2.ts": [
+  {
+   "id": "biohl-u6-gas-exchange",
+   "title": "Gas exchange and transport in depth",
+   "headings": [
+    "Fick's law and alveolar adaptations",
+    "The oxygen dissociation curve and Bohr effect",
+    "Carbon dioxide transport"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    3,
+    3,
+    2,
+    5,
+    4,
+    3,
+    2,
+    8,
+    2,
+    3,
+    2
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "3",
+    "1",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "id": "biohl-u6-reproduction-contraception",
+   "title": "Reproduction and contraception",
+   "headings": [
+    "The menstrual cycle",
+    "Contraceptive methods",
+    "Effectiveness and evaluation"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    3,
+    3,
+    5,
+    4,
+    2,
+    2,
+    8,
+    2,
+    3,
+    2
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  }
+ ],
+ "ib-bio-hl-2/unit-6/lesson-6-3.ts": [
+  {
+   "id": "biohl-u6-immunology",
+   "title": "Adaptive immunity in detail",
+   "headings": [
+    "Clonal selection and antibody classes",
+    "Primary, secondary and vaccination",
+    "Immune disorders and monoclonal antibodies"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    2,
+    2,
+    3,
+    5,
+    4,
+    3,
+    2,
+    8,
+    2,
+    3,
+    2
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "id": "biohl-u6-biotech-conservation",
+   "title": "Biotechnology and conservation evaluation",
+   "headings": [
+    "Recombinant DNA and GMOs",
+    "Gene therapy, cloning and stem cells",
+    "Conservation and sustainability"
+   ],
+   "weProblem": null,
+   "qCount": 16,
+   "qTypes": [
+    "open",
+    "open",
+    "open"
+   ],
+   "qMarks": [
+    2,
+    3,
+    4,
+    8,
+    2,
+    3,
+    3,
+    2,
+    5,
+    4,
+    3,
+    2,
+    8,
+    2,
+    3,
+    2
+   ],
+   "papers": [
+    "1",
+    "2",
+    "2",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "3",
+    "1",
+    "2",
+    "2"
+   ]
+  }
+ ]
+}

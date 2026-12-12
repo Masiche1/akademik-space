@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  bilayerFigure,
+  cieAlbLabeled,
+  graphFigure,
+  membraneTransportFigure,
+  osmosisFigure,
+  processFigure,
+  redBloodCellFigure,
+} from "../figures.ts";
 
 export const lesson112: Lesson = {
   id: "cial-b-u1-lesson-1-2",
@@ -46,14 +55,25 @@ export const lesson112: Lesson = {
         sections: [
           {
             heading: "The bilayer",
+            figure: bilayerFigure({
+              caption: "Phospholipid bilayer — heads out, tails in",
+            }),
             body: "Phospholipids have hydrophilic (water-loving) heads and hydrophobic (water-fearing) tails. In water they self-assemble into a bilayer: heads face water, tails face each other inside. This forms the basic membrane barrier.",
           },
           {
             heading: "The mosaic proteins",
+            figure: bilayerFigure({
+              proteins: true,
+              caption: "Integral and peripheral proteins in the bilayer",
+            }),
             body: "Proteins are embedded in the bilayer: integral (span the membrane) and peripheral (attached to surface). Channel proteins form pores; carrier proteins bind and move specific molecules; glycoproteins handle recognition; cholesterol regulates fluidity.",
           },
           {
             heading: "Fluidity",
+            figure: bilayerFigure({
+              cholesterol: true,
+              caption: "Cholesterol buffers membrane fluidity",
+            }),
             body: "The membrane is fluid — components drift laterally. Cholesterol buffers temperature effects: prevents tight packing when cold, prevents excessive fluidity when warm. Unsaturated fatty acid tails increase fluidity.",
           },
         ],
@@ -66,6 +86,10 @@ export const lesson112: Lesson = {
         ],
         workedExample: {
           problem: "Why does the membrane self-assemble in water?",
+          figure: bilayerFigure({
+            caption:
+              "Self-assembly — hydrophilic heads out, hydrophobic tails in",
+          }),
           solution:
             "Hydrophilic heads face water; hydrophobic tails cluster inside — energetically favourable arrangement forms the bilayer.",
         },
@@ -304,7 +328,10 @@ export const lesson112: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Heads facing the water on both sides, tails inside" },
+              {
+                id: "a",
+                text: "Heads facing the water on both sides, tails inside",
+              },
               { id: "b", text: "Tails facing outward on both sides" },
               { id: "c", text: "Heads facing inward, tails facing water" },
               { id: "d", text: "Random arrangement" },
@@ -342,7 +369,10 @@ export const lesson112: Lesson = {
               { id: "a", text: "They span the phospholipid bilayer" },
               { id: "b", text: "They are made of carbohydrates" },
               { id: "c", text: "They float freely outside the cell" },
-              { id: "d", text: "They are attached only to the membrane surface" },
+              {
+                id: "d",
+                text: "They are attached only to the membrane surface",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -387,7 +417,8 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Peripheral proteins attach to the membrane surface only.",
+                reasoning:
+                  "Peripheral proteins attach to the membrane surface only.",
                 marks: 1,
                 markCode: "A",
               },
@@ -402,6 +433,47 @@ export const lesson112: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A small spherical vesicle has radius 2 $\\mu$m. Calculate its surface area : volume ratio. (Take $\\pi = 3.14$.)",
+          figure: cieAlbLabeled(
+            { width: 320, height: 280 },
+            [
+              {
+                t: "circle",
+                cx: 160,
+                cy: 130,
+                r: 100,
+                fill: "url(#g-cyan)",
+                stroke: "#0e7490",
+                strokeWidth: 3,
+              },
+              {
+                t: "line",
+                x1: 160,
+                y1: 30,
+                x2: 160,
+                y2: 60,
+                stroke: "#0e7490",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 60,
+                y1: 130,
+                x2: 90,
+                y2: 130,
+                stroke: "#0e7490",
+                strokeWidth: 2,
+              },
+            ],
+            [
+              { text: "r = 2 µm", at: [220, 50], target: [160, 32] },
+              {
+                text: "SA = 4πr²;  V = (4/3)πr³",
+                at: [220, 240],
+                target: [160, 200],
+              },
+            ],
+            { caption: "Spherical vesicle" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 1.5, unit: "$\\mu$m$^{-1}$" }],
@@ -417,7 +489,8 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "SA $= 4 \\times 3.14 \\times 2^2 = 50.24\\ \\mu\\text{m}^2$; V $= \\frac{4}{3} \\times 3.14 \\times 2^3 = 33.49\\ \\mu\\text{m}^3$.",
+                reasoning:
+                  "SA $= 4 \\times 3.14 \\times 2^2 = 50.24\\ \\mu\\text{m}^2$; V $= \\frac{4}{3} \\times 3.14 \\times 2^3 = 33.49\\ \\mu\\text{m}^3$.",
                 working: "SA = 50.24,\\ V = 33.49",
                 marks: 1,
                 markCode: "M",
@@ -464,7 +537,11 @@ export const lesson112: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Therefore membrane is more fluid.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Therefore membrane is more fluid.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Kinks from C=C bonds prevent tight packing — increased fluidity.",
@@ -493,7 +570,8 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "They act as receptors for hormones/signalling molecules.",
+                reasoning:
+                  "They act as receptors for hormones/signalling molecules.",
                 marks: 1,
                 markCode: "M",
               },
@@ -502,11 +580,17 @@ export const lesson112: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Functions stated accurately.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Functions stated accurately.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Carbohydrate chains for cell recognition, adhesion and signalling.",
-            commonErrors: ["Saying they transport molecules across the membrane."],
+            commonErrors: [
+              "Saying they transport molecules across the membrane.",
+            ],
           },
         },
         {
@@ -553,7 +637,10 @@ export const lesson112: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Phospholipids and proteins move laterally within the membrane" },
+              {
+                id: "a",
+                text: "Phospholipids and proteins move laterally within the membrane",
+              },
               { id: "b", text: "Water moves through the bilayer" },
               { id: "c", text: "The membrane can flow like water" },
               { id: "d", text: "The membrane is dissolved in cytoplasm" },
@@ -565,7 +652,8 @@ export const lesson112: Lesson = {
               {
                 kind: "definition",
                 name: "Fluidity",
-                statement: "Membrane components drift laterally — membrane is fluid.",
+                statement:
+                  "Membrane components drift laterally — membrane is fluid.",
               },
             ],
             steps: [
@@ -628,8 +716,7 @@ export const lesson112: Lesson = {
               {
                 kind: "formula",
                 name: "Temperature change",
-                statement:
-                  "A change of 1 $^{\\circ}$C equals a change of 1 K.",
+                statement: "A change of 1 $^{\\circ}$C equals a change of 1 K.",
               },
             ],
             steps: [
@@ -645,10 +732,16 @@ export const lesson112: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Correct change in kelvin.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Correct change in kelvin.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "20 K",
-            commonErrors: ["Adding 273 — only needed for absolute temperature, not changes."],
+            commonErrors: [
+              "Adding 273 — only needed for absolute temperature, not changes.",
+            ],
           },
         },
         {
@@ -664,7 +757,8 @@ export const lesson112: Lesson = {
             },
             {
               label: "b",
-              prompt: "Describe the orientation of phospholipids in the bilayer.",
+              prompt:
+                "Describe the orientation of phospholipids in the bilayer.",
               marks: 2,
             },
             {
@@ -709,7 +803,8 @@ export const lesson112: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Any two of transport, enzymes, receptors, adhesion.",
+                reasoning:
+                  "Any two of transport, enzymes, receptors, adhesion.",
                 marks: 1,
                 markCode: "M",
               },
@@ -758,14 +853,38 @@ export const lesson112: Lesson = {
         sections: [
           {
             heading: "Selective permeability",
+            figure: membraneTransportFigure(),
             body: "The membrane controls what enters and leaves: small non-polar molecules (O₂, CO₂) diffuse through the bilayer directly; polar molecules need channels or carriers; large molecules need vesicles (endocytosis/exocytosis).",
           },
           {
             heading: "Factors affecting permeability",
+            figure: processFigure(
+              [
+                {
+                  title: "Temperature rises",
+                  subtitle: "More kinetic energy",
+                  icon: "thermometer",
+                },
+                {
+                  title: "Membrane more fluid",
+                  subtitle: "Lipids and proteins move faster",
+                  icon: "repeat",
+                },
+                {
+                  title: "Permeability increases",
+                  subtitle: "Faster diffusion of substances",
+                  icon: "droplets",
+                },
+              ],
+              { caption: "Temperature → fluidity → permeability" },
+            ),
             body: "Temperature: higher = more fluid = faster diffusion. Cholesterol content affects fluidity. Membrane damage (heat, chemicals, osmotic shock) increases permeability — cells burst or shrivel.",
           },
           {
             heading: "Osmosis and tonicity",
+            figure: osmosisFigure(
+              "Osmosis — water moves toward higher solute concentration",
+            ),
             body: "Water moves across membranes toward higher solute concentration. Hypotonic (dilute) solution → cell swells; hypertonic (concentrated) → shrivels; isotonic → no net movement. Plant cells have cell walls preventing bursting (turgor).",
           },
         ],
@@ -779,6 +898,9 @@ export const lesson112: Lesson = {
         workedExample: {
           problem:
             "A red blood cell placed in distilled water swells and bursts. Why?",
+          figure: redBloodCellFigure(
+            "Hypotonic solution — water enters by osmosis and the cell lyses",
+          ),
           solution:
             "Distilled water is hypotonic — water enters by osmosis faster than ions leave, cell swells and lyses (haemolysis).",
         },
@@ -980,10 +1102,16 @@ export const lesson112: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Movement of water across a partially permeable membrane" },
+              {
+                id: "a",
+                text: "Movement of water across a partially permeable membrane",
+              },
               { id: "b", text: "Movement of ions against their gradient" },
               { id: "c", text: "Movement of large molecules by vesicles" },
-              { id: "d", text: "Movement of solute down its concentration gradient" },
+              {
+                id: "d",
+                text: "Movement of solute down its concentration gradient",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -998,7 +1126,8 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Osmosis = water movement across a partially permeable membrane.",
+                reasoning:
+                  "Osmosis = water movement across a partially permeable membrane.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1094,12 +1223,14 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Simple diffusion passes directly through the bilayer.",
+                reasoning:
+                  "Simple diffusion passes directly through the bilayer.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Facilitated uses a membrane protein; both move down the gradient.",
+                reasoning:
+                  "Facilitated uses a membrane protein; both move down the gradient.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1140,7 +1271,11 @@ export const lesson112: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Negative sign shows mass loss.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Negative sign shows mass loss.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "-20%",
             commonErrors: ["Ignoring the negative sign — mass decreased."],
@@ -1173,15 +1308,22 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Exocytosis: vesicle fuses with membrane, releases contents out.",
+                reasoning:
+                  "Exocytosis: vesicle fuses with membrane, releases contents out.",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Both described accurately.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Both described accurately.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Endocytosis=membrane engulfs inward; exocytosis=vesicles release outward.",
-            commonErrors: ["Saying large molecules diffuse through the bilayer."],
+            commonErrors: [
+              "Saying large molecules diffuse through the bilayer.",
+            ],
           },
         },
         {
@@ -1201,12 +1343,14 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Distilled water = hypotonic; water enters both cells by osmosis.",
+                reasoning:
+                  "Distilled water = hypotonic; water enters both cells by osmosis.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "RBC has no cell wall — membrane cannot resist pressure.",
+                reasoning:
+                  "RBC has no cell wall — membrane cannot resist pressure.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1216,7 +1360,8 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Plant cell wall resists — turgor instead of bursting.",
+                reasoning:
+                  "Plant cell wall resists — turgor instead of bursting.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1257,7 +1402,11 @@ export const lesson112: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Positive sign shows mass gain.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Positive sign shows mass gain.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "+15%",
             commonErrors: ["Reporting -15% — mass increased."],
@@ -1357,7 +1506,11 @@ export const lesson112: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Correct new mass with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Correct new mass with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2.4 g",
             commonErrors: ["Subtracting instead of adding the water gained."],
@@ -1376,7 +1529,8 @@ export const lesson112: Lesson = {
             },
             {
               label: "b",
-              prompt: "What happens to an animal cell in a hypertonic solution?",
+              prompt:
+                "What happens to an animal cell in a hypertonic solution?",
               marks: 2,
             },
             {
@@ -1386,7 +1540,8 @@ export const lesson112: Lesson = {
             },
             {
               label: "d",
-              prompt: "Distinguish diffusion, facilitated diffusion and active transport.",
+              prompt:
+                "Distinguish diffusion, facilitated diffusion and active transport.",
               marks: 3,
             },
           ],
@@ -1439,7 +1594,8 @@ export const lesson112: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Diffusion = through bilayer, down gradient, no protein.",
+                reasoning:
+                  "Diffusion = through bilayer, down gradient, no protein.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1451,13 +1607,134 @@ export const lesson112: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Active = via pump protein, against gradient, uses ATP.",
+                reasoning:
+                  "Active = via pump protein, against gradient, uses ATP.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "(a) non-polar (b) shrivel (c) wall=turgor (d) diff/facilitated/active",
+          },
+        },
+        {
+          id: "ciealb-u1-cell-membrane-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A potato cylinder is placed in each of three solutions, A, B and C. The graph shows its mass as a percentage of the initial mass over 4 hours.",
+          figure: graphFigure({
+            x: [0, 4],
+            y: [85, 115],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 100],
+                  [1, 105],
+                  [2, 110],
+                  [3, 111],
+                  [4, 112],
+                ],
+                color: "#1d4ed8",
+                label: "solution A",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 100],
+                  [1, 100],
+                  [2, 100],
+                  [3, 100],
+                  [4, 100],
+                ],
+                color: "#16a34a",
+                label: "solution B",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 100],
+                  [1, 97],
+                  [2, 94],
+                  [3, 92],
+                  [4, 91],
+                ],
+                color: "#be123c",
+                label: "solution C",
+              },
+            ],
+            caption:
+              "Potato cylinder mass (% of initial) vs time in solutions A, B and C",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt: "State what happens to the potato tissue in solution A.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Deduce the tonicity of solutions B and C relative to the potato cells.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain the mass changes in terms of osmosis across the cell membrane.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Osmosis",
+                statement:
+                  "Water moves across a partially permeable membrane from high to low water potential; mass rises in hypotonic, falls in hypertonic, stays constant in isotonic.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Mass rises from 100% to 112% — the potato gains water and swells (becomes turgid).",
+                working: "100 \\to 112\\%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Solution B shows no mass change → isotonic.",
+                working: "\\text{B isotonic}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Solution C shows mass loss → hypertonic (water leaves the cells).",
+                working: "\\text{C hypertonic}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Water moves by osmosis down the water-potential gradient: into cells in A, balanced in B, out of cells in C.",
+                working: "\\text{osmosis down water-potential gradient}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) gains water / swells (b) B isotonic, C hypertonic (c) osmosis — water enters in A, leaves in C",
+            commonErrors: [
+              "Reversing tonicity — mass gain means the external solution is hypotonic.",
+            ],
           },
         },
       ],

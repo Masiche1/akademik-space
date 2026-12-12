@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "epk-u6",
   code: "6",
   title: "Writing and Fine Motor",
-  description: "Develop pre-writing skills: name writing, letter formation and drawing to convey ideas.",
+  description:
+    "Develop pre-writing skills: name writing, letter formation and drawing to convey ideas.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

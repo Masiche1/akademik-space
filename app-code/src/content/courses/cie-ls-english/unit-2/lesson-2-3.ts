@@ -28,18 +28,40 @@ export const lesson23: Lesson = {
   goal: "I CAN analyse how the overall structure of a text — chronological, problem-solution, flashback, frame — shapes meaning.",
   standards: ["0861 Reading: whole-text structure"],
   vocabulary: [
-    { term: "Chronological order", definition: "Events told in the order they happened." },
-    { term: "Flashback", definition: "A scene that jumps back in time to reveal earlier events." },
-    { term: "Problem–solution structure", definition: "A text organised around a problem and its resolution." },
-    { term: "Frame narrative", definition: "A story within a story — an outer narrative frames an inner one." },
-    { term: "Climax", definition: "The point of highest tension or turning point in a narrative." },
-    { term: "Circular structure", definition: "A text that ends by returning to its beginning or central image." },
+    {
+      term: "Chronological order",
+      definition: "Events told in the order they happened.",
+    },
+    {
+      term: "Flashback",
+      definition: "A scene that jumps back in time to reveal earlier events.",
+    },
+    {
+      term: "Problem–solution structure",
+      definition: "A text organised around a problem and its resolution.",
+    },
+    {
+      term: "Frame narrative",
+      definition:
+        "A story within a story — an outer narrative frames an inner one.",
+    },
+    {
+      term: "Climax",
+      definition:
+        "The point of highest tension or turning point in a narrative.",
+    },
+    {
+      term: "Circular structure",
+      definition:
+        "A text that ends by returning to its beginning or central image.",
+    },
   ],
   concepts: [
     {
       id: "cile-u2-text-structure",
       title: "Analysing text structure",
-      skill: "Identify the organising structure of a text and explain how it shapes meaning and reader response.",
+      skill:
+        "Identify the organising structure of a text and explain how it shapes meaning and reader response.",
       lesson: {
         sections: [
           {
@@ -56,11 +78,17 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Structure → meaning", statement: "The order in which information is released shapes what the reader understands and feels." },
+          {
+            name: "Structure → meaning",
+            statement:
+              "The order in which information is released shapes what the reader understands and feels.",
+          },
         ],
         workedExample: {
-          problem: "The film review: 'not because it is perfect, but because it is honest' — how does the opening structure the review?",
-          solution: "The concession ('not perfect') before the claim ('honest') creates a balanced, credible judgement — the structure signals this is a thoughtful review, not a fan piece.",
+          problem:
+            "The film review: 'not because it is perfect, but because it is honest' — how does the opening structure the review?",
+          solution:
+            "The concession ('not perfect') before the claim ('honest') creates a balanced, credible judgement — the structure signals this is a thoughtful review, not a fan piece.",
         },
       },
       questions: [
@@ -82,13 +110,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chronological structure", statement: "The review follows the film's narrative order: setup, journey, climax, verdict." },
+              {
+                kind: "definition",
+                name: "Chronological structure",
+                statement:
+                  "The review follows the film's narrative order: setup, journey, climax, verdict.",
+              },
             ],
             steps: [
-              { reasoning: "The review describes the story in order before giving a verdict.", working: "\\text{plot order}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The review describes the story in order before giving a verdict.",
+                working: "\\text{plot order}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Chronological summary of the plot",
-            commonErrors: ["Choosing (a) — there is no problem being solved for the reader."],
+            commonErrors: [
+              "Choosing (a) — there is no problem being solved for the reader.",
+            ],
           },
         },
         {
@@ -100,14 +141,33 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Problem–solution", statement: "The speech establishes a problem (broken toilets) and demands a solution (repairs and a date)." },
+              {
+                kind: "definition",
+                name: "Problem–solution",
+                statement:
+                  "The speech establishes a problem (broken toilets) and demands a solution (repairs and a date).",
+              },
             ],
             steps: [
-              { reasoning: "Structure: problem established, evidence presented, demand made.", working: "\\text{problem → evidence → demand}", marks: 1, markCode: "AO2" },
-              { reasoning: "Purpose: to persuade the council to act on the toilet repairs.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Structure: problem established, evidence presented, demand made.",
+                working: "\\text{problem → evidence → demand}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Purpose: to persuade the council to act on the toilet repairs.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Problem–solution structure: it establishes the broken-toilet problem, backs it with evidence, and demands repairs — designed to persuade the council.",
-            commonErrors: ["Describing content without identifying the organising structure."],
+            finalAnswer:
+              "Problem–solution structure: it establishes the broken-toilet problem, backs it with evidence, and demands repairs — designed to persuade the council.",
+            commonErrors: [
+              "Describing content without identifying the organising structure.",
+            ],
           },
         },
         {
@@ -119,16 +179,47 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Delayed verdict", statement: "Holding the recommendation until after balanced analysis builds trust." },
+              {
+                kind: "technique",
+                name: "Delayed verdict",
+                statement:
+                  "Holding the recommendation until after balanced analysis builds trust.",
+              },
             ],
             steps: [
-              { reasoning: "Opening praise ('stays with you', 'honest') establishes credibility.", working: "\\text{early praise}", marks: 1, markCode: "AO2" },
-              { reasoning: "Middle admits weakness ('middle hour drags') — balanced judgement.", working: "\\text{admits flaw}", marks: 1, markCode: "AO2" },
-              { reasoning: "Final verdict ('Recommended for...') lands after trust is built.", working: "\\text{delayed verdict}", marks: 1, markCode: "AO2" },
-              { reasoning: "Structure makes the recommendation feel earned, not hyped.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Opening praise ('stays with you', 'honest') establishes credibility.",
+                working: "\\text{early praise}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Middle admits weakness ('middle hour drags') — balanced judgement.",
+                working: "\\text{admits flaw}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Final verdict ('Recommended for...') lands after trust is built.",
+                working: "\\text{delayed verdict}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Structure makes the recommendation feel earned, not hyped.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The balanced structure — praise, then honest flaw, then verdict — builds trust so the final recommendation feels credible rather than promotional.",
-            commonErrors: ["Saying the structure is 'good' without explaining how it affects the reader."],
+            finalAnswer:
+              "The balanced structure — praise, then honest flaw, then verdict — builds trust so the final recommendation feels credible rather than promotional.",
+            commonErrors: [
+              "Saying the structure is 'good' without explaining how it affects the reader.",
+            ],
           },
         },
         {
@@ -138,39 +229,149 @@ export const lesson23: Lesson = {
           extract: speechExtract,
           stem: "The speech uses a deliberate structure to persuade the council.",
           parts: [
-            { label: "a", prompt: "Identify the opening hook and its effect.", marks: 2 },
-            { label: "b", prompt: "How does the speaker anticipate and counter the council's likely reaction?", marks: 2 },
-            { label: "c", prompt: "Explain the effect of the evidence list ('four hundred signatures... photographs... list').", marks: 2 },
-            { label: "d", prompt: "Why does the speaker end with 'We are not asking for the moon'?", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the opening hook and its effect.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "How does the speaker anticipate and counter the council's likely reaction?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain the effect of the evidence list ('four hundred signatures... photographs... list').",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Why does the speaker end with 'We are not asking for the moon'?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Persuasive structure", statement: "Hook → anticipated objection → evidence → modest demand → memorable close." },
+              {
+                kind: "technique",
+                name: "Persuasive structure",
+                statement:
+                  "Hook → anticipated objection → evidence → modest demand → memorable close.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Hook: 'the state of our toilets' — deliberately mundane subject made serious.", working: "\\text{mundane made serious}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Effect: disarms mockery by owning it ('How charming').", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "She voices the objection: 'A student is talking about toilets.'", working: "\\text{voices objection}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Then reframes: 'not about vanity — it is about dignity.'", working: "\\text{reframes as dignity}", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "List of three concrete proofs — signatures, photos, dates — makes the claim undeniable.", working: "\\text{signatures/photos/dates}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Specificity signals preparation and seriousness.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "'Not asking for the moon' minimises the demand — repairs are basic rights.", working: "\\text{minimal demand}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "It makes refusal seem unreasonable — who denies the basics?", working: "\\text{refusal unreasonable}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "The idiom gives a memorable, quotable ending.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Hook: 'the state of our toilets' — deliberately mundane subject made serious.",
+                working: "\\text{mundane made serious}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Effect: disarms mockery by owning it ('How charming').",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "She voices the objection: 'A student is talking about toilets.'",
+                working: "\\text{voices objection}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Then reframes: 'not about vanity — it is about dignity.'",
+                working: "\\text{reframes as dignity}",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "List of three concrete proofs — signatures, photos, dates — makes the claim undeniable.",
+                working: "\\text{signatures/photos/dates}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Specificity signals preparation and seriousness.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "'Not asking for the moon' minimises the demand — repairs are basic rights.",
+                working: "\\text{minimal demand}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "It makes refusal seem unreasonable — who denies the basics?",
+                working: "\\text{refusal unreasonable}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "The idiom gives a memorable, quotable ending.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) mundane subject made serious; owns the mockery (b) voices then reframes the objection as dignity (c) concrete evidence proves preparedness (d) minimises demand so refusal seems unreasonable; quotable close",
+            finalAnswer:
+              "(a) mundane subject made serious; owns the mockery (b) voices then reframes the objection as dignity (c) concrete evidence proves preparedness (d) minimises demand so refusal seems unreasonable; quotable close",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Hook identified with effect explained.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Hook identified with effect explained.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Objection handling accurately described.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Objection handling accurately described.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Evidence list's effect explained.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Evidence list's effect explained.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Closing strategy explained convincingly.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Closing strategy explained convincingly.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (d) saying 'it sounds nice' without explaining the persuasive logic."],
+            commonErrors: [
+              "In (d) saying 'it sounds nice' without explaining the persuasive logic.",
+            ],
           },
         },
         {
@@ -179,16 +380,32 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           extract: reviewExtract,
           stem: "How many of these describe the film review's overall structure? 'Chronological summary leading to a verdict.' 'Problem-solution.' 'Flashback narrative.' 'Circular structure.'",
-          response: { type: "numeric", parts: [{ label: "Correct structures", answer: 1 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Correct structures", answer: 1 }],
+          },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chronological structure", statement: "The review follows the film's events in order before delivering a verdict." },
+              {
+                kind: "definition",
+                name: "Chronological structure",
+                statement:
+                  "The review follows the film's events in order before delivering a verdict.",
+              },
             ],
             steps: [
-              { reasoning: "Only 'chronological summary leading to a verdict' fits — the review summarises plot in order then judges.", working: "1", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Only 'chronological summary leading to a verdict' fits — the review summarises plot in order then judges.",
+                working: "1",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1",
-            commonErrors: ["Choosing 'problem-solution' — no problem is being solved for the reader."],
+            commonErrors: [
+              "Choosing 'problem-solution' — no problem is being solved for the reader.",
+            ],
           },
         },
         {
@@ -197,16 +414,32 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           extract: speechExtract,
           stem: "How many of these texts would most likely use a PROBLEM–SOLUTION structure? 'A petition speech about broken school toilets.' 'A film review.' 'A diary entry about a bad day.' 'An advert for a scooter.'",
-          response: { type: "numeric", parts: [{ label: "Problem-solution texts", answer: 2 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Problem-solution texts", answer: 2 }],
+          },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Problem–solution", statement: "A difficulty is established, evidenced, and a resolution demanded." },
+              {
+                kind: "definition",
+                name: "Problem–solution",
+                statement:
+                  "A difficulty is established, evidenced, and a resolution demanded.",
+              },
             ],
             steps: [
-              { reasoning: "The petition speech and the advert both set up a problem then offer a resolution = 2.", working: "2", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The petition speech and the advert both set up a problem then offer a resolution = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Counting the film review — it summarises plot, it does not solve a reader's problem."],
+            commonErrors: [
+              "Counting the film review — it summarises plot, it does not solve a reader's problem.",
+            ],
           },
         },
         {
@@ -218,14 +451,33 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Verdict", statement: "The closing paragraph delivers the reviewer's judgement and defines the audience." },
+              {
+                kind: "definition",
+                name: "Verdict",
+                statement:
+                  "The closing paragraph delivers the reviewer's judgement and defines the audience.",
+              },
             ],
             steps: [
-              { reasoning: "It states who should see the film and who should not — a clear verdict.", working: "\\text{who should/shouldn't see}", marks: 1, markCode: "AO2" },
-              { reasoning: "Placed last, it rewards the reader who read the whole balanced analysis.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "It states who should see the film and who should not — a clear verdict.",
+                working: "\\text{who should/shouldn't see}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Placed last, it rewards the reader who read the whole balanced analysis.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The final paragraph delivers the verdict — who the film is for and who it is not for — placed last so it concludes the balanced analysis.",
-            commonErrors: ["Saying it 'summarises' — it judges and targets an audience."],
+            finalAnswer:
+              "The final paragraph delivers the verdict — who the film is for and who it is not for — placed last so it concludes the balanced analysis.",
+            commonErrors: [
+              "Saying it 'summarises' — it judges and targets an audience.",
+            ],
           },
         },
         {
@@ -237,14 +489,33 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Structure and expectation", statement: "Naming a problem makes the audience await its solution." },
+              {
+                kind: "technique",
+                name: "Structure and expectation",
+                statement:
+                  "Naming a problem makes the audience await its solution.",
+              },
             ],
             steps: [
-              { reasoning: "The problem is established vividly — six weeks out of order, missed lessons.", working: "\\text{problem established}", marks: 1, markCode: "AO2" },
-              { reasoning: "This creates pressure for a resolution — the council must respond or seem uncaring.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "The problem is established vividly — six weeks out of order, missed lessons.",
+                working: "\\text{problem established}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "This creates pressure for a resolution — the council must respond or seem uncaring.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "By vividly establishing the problem and its human cost, the structure makes the council's response feel inevitable — they must offer a solution or appear indifferent.",
-            commonErrors: ["Describing the problem without explaining the structural expectation it creates."],
+            finalAnswer:
+              "By vividly establishing the problem and its human cost, the structure makes the council's response feel inevitable — they must offer a solution or appear indifferent.",
+            commonErrors: [
+              "Describing the problem without explaining the structural expectation it creates.",
+            ],
           },
         },
         {
@@ -265,13 +536,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Balanced structure", statement: "Praise first, honest weakness in the middle, verdict last." },
+              {
+                kind: "definition",
+                name: "Balanced structure",
+                statement:
+                  "Praise first, honest weakness in the middle, verdict last.",
+              },
             ],
             steps: [
-              { reasoning: "'The film's weakness is its middle hour' sits between praise and the final verdict.", working: "\\text{middle position}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "'The film's weakness is its middle hour' sits between praise and the final verdict.",
+                working: "\\text{middle position}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** In the middle, between praise and verdict",
-            commonErrors: ["Choosing (a) — the opening is praise, not weakness."],
+            commonErrors: [
+              "Choosing (a) — the opening is praise, not weakness.",
+            ],
           },
         },
         {
@@ -283,15 +567,39 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Structural placement", statement: "Evidence follows the problem and precedes the demand — it bridges grievance to action." },
+              {
+                kind: "technique",
+                name: "Structural placement",
+                statement:
+                  "Evidence follows the problem and precedes the demand — it bridges grievance to action.",
+              },
             ],
             steps: [
-              { reasoning: "The problem (broken toilets) is established first, creating the need.", working: "\\text{problem first}", marks: 1, markCode: "AO2" },
-              { reasoning: "Evidence then proves the problem is real and organised — not a complaint.", marks: 1, markCode: "AO2" },
-              { reasoning: "It leads directly into the demand ('I am not asking you to fix them today'), making the ask feel justified.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "The problem (broken toilets) is established first, creating the need.",
+                working: "\\text{problem first}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Evidence then proves the problem is real and organised — not a complaint.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "It leads directly into the demand ('I am not asking you to fix them today'), making the ask feel justified.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The evidence sits between problem and demand: it proves the grievance is organised and serious, so the request for action feels justified rather than emotional.",
-            commonErrors: ["Saying the evidence 'supports the argument' without explaining its structural position."],
+            finalAnswer:
+              "The evidence sits between problem and demand: it proves the grievance is organised and serious, so the request for action feels justified rather than emotional.",
+            commonErrors: [
+              "Saying the evidence 'supports the argument' without explaining its structural position.",
+            ],
           },
         },
         {
@@ -303,15 +611,39 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Balanced judgement", statement: "Admitting flaws before praising makes the verdict seem honest, not promotional." },
+              {
+                kind: "technique",
+                name: "Balanced judgement",
+                statement:
+                  "Admitting flaws before praising makes the verdict seem honest, not promotional.",
+              },
             ],
             steps: [
-              { reasoning: "The reviewer admits 'the middle hour drags' — a real criticism.", working: "\\text{admits flaw}", marks: 1, markCode: "AO2" },
-              { reasoning: "Because the flaw is admitted, the later praise ('the final scene... is worth the wait') feels earned.", marks: 1, markCode: "AO2" },
-              { reasoning: "The reader trusts a reviewer who is willing to criticise — the recommendation becomes credible.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "The reviewer admits 'the middle hour drags' — a real criticism.",
+                working: "\\text{admits flaw}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Because the flaw is admitted, the later praise ('the final scene... is worth the wait') feels earned.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The reader trusts a reviewer who is willing to criticise — the recommendation becomes credible.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Admitting the weakness first makes the reviewer seem honest; the reader trusts the praise that follows because it survives a real criticism — the recommendation feels earned, not hyped.",
-            commonErrors: ["Saying the review is 'balanced' without explaining the credibility effect."],
+            finalAnswer:
+              "Admitting the weakness first makes the reviewer seem honest; the reader trusts the praise that follows because it survives a real criticism — the recommendation feels earned, not hyped.",
+            commonErrors: [
+              "Saying the review is 'balanced' without explaining the credibility effect.",
+            ],
           },
         },
         {
@@ -332,13 +664,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Demand", statement: "The request for action — here, a date for repairs, not immediate fixes." },
+              {
+                kind: "definition",
+                name: "Demand",
+                statement:
+                  "The request for action — here, a date for repairs, not immediate fixes.",
+              },
             ],
             steps: [
-              { reasoning: "It states what the speaker wants the council to do — the solution request.", working: "\\text{request for action}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "It states what the speaker wants the council to do — the solution request.",
+                working: "\\text{request for action}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** The demand/solution request",
-            commonErrors: ["Choosing (a) — it is not describing the problem; it is asking for action."],
+            commonErrors: [
+              "Choosing (a) — it is not describing the problem; it is asking for action.",
+            ],
           },
         },
         {
@@ -347,16 +692,32 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           extract: lighthouseExtract,
           stem: "How many of these best describe the structure of 'The Lighthouse Keeper'? 'Chronological narrative.' 'Flashback.' 'Circular poem.' 'Problem–solution speech.'",
-          response: { type: "numeric", parts: [{ label: "Correct structures", answer: 1 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Correct structures", answer: 1 }],
+          },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chronological narrative", statement: "Events unfold in time order — routine, then the letters, then the final climb." },
+              {
+                kind: "definition",
+                name: "Chronological narrative",
+                statement:
+                  "Events unfold in time order — routine, then the letters, then the final climb.",
+              },
             ],
             steps: [
-              { reasoning: "Nineteen years of routine, letters arrive, final climb — chronological = 1.", working: "1", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Nineteen years of routine, letters arrive, final climb — chronological = 1.",
+                working: "1",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1",
-            commonErrors: ["Choosing 'problem-solution' — it is a story, not a speech with a problem to solve."],
+            commonErrors: [
+              "Choosing 'problem-solution' — it is a story, not a speech with a problem to solve.",
+            ],
           },
         },
         {
@@ -368,16 +729,45 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Structural order", statement: "Problem-first creates emotional investment; evidence-first feels like a report." },
+              {
+                kind: "technique",
+                name: "Structural order",
+                statement:
+                  "Problem-first creates emotional investment; evidence-first feels like a report.",
+              },
             ],
             steps: [
-              { reasoning: "Currently the problem is felt before it is proven — emotion leads.", working: "\\text{emotion first}", marks: 1, markCode: "AO2" },
-              { reasoning: "Evidence-first would feel bureaucratic — numbers before the human cost.", marks: 1, markCode: "AO2" },
-              { reasoning: "The council might see it as a complaint rather than a moral claim.", marks: 1, markCode: "AO2" },
-              { reasoning: "Conclusion: the current order maximises pressure by making the council feel the problem first.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Currently the problem is felt before it is proven — emotion leads.",
+                working: "\\text{emotion first}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Evidence-first would feel bureaucratic — numbers before the human cost.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The council might see it as a complaint rather than a moral claim.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Conclusion: the current order maximises pressure by making the council feel the problem first.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Evidence-first would feel like a report, not a moral claim — the council would respond to data rather than feel the human cost. Problem-first makes the demand feel inevitable.",
-            commonErrors: ["Saying 'it would be the same' — order fundamentally changes emotional response."],
+            finalAnswer:
+              "Evidence-first would feel like a report, not a moral claim — the council would respond to data rather than feel the human cost. Problem-first makes the demand feel inevitable.",
+            commonErrors: [
+              "Saying 'it would be the same' — order fundamentally changes emotional response.",
+            ],
           },
         },
         {
@@ -387,39 +777,152 @@ export const lesson23: Lesson = {
           extract: reviewExtract,
           stem: "You are analysing the structure of the film review.",
           parts: [
-            { label: "a", prompt: "Identify the review's overall structure.", marks: 2 },
-            { label: "b", prompt: "Explain the effect of the opening concession ('not because it is perfect, but because it is honest').", marks: 2 },
-            { label: "c", prompt: "What role does the 'weakness' paragraph play in the structure?", marks: 2 },
-            { label: "d", prompt: "Why does the review end with 'Recommended for anyone...' rather than a summary?", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the review's overall structure.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain the effect of the opening concession ('not because it is perfect, but because it is honest').",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What role does the 'weakness' paragraph play in the structure?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Why does the review end with 'Recommended for anyone...' rather than a summary?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Review structure", statement: "Hook → balanced analysis → weakness → verdict; the ending judges, not summarises." },
+              {
+                kind: "definition",
+                name: "Review structure",
+                statement:
+                  "Hook → balanced analysis → weakness → verdict; the ending judges, not summarises.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Chronological plot summary leading to a final verdict.", working: "\\text{chronological → verdict}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Accurately identified.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Concession ('not perfect') before claim ('honest') creates balanced credibility.", working: "\\text{concession → claim}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Signals a thoughtful review, not a fan piece.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "The weakness paragraph balances the praise — prevents the review sounding promotional.", working: "\\text{balances praise}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "It earns the reader's trust before the verdict.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "A verdict tells the reader what to do; a summary would just repeat.", working: "\\text{verdict vs summary}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "'Recommended for...' defines the audience — actionable guidance.", working: "\\text{audience defined}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Conclusion: ending with judgement is the review's purpose.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Chronological plot summary leading to a final verdict.",
+                working: "\\text{chronological → verdict}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Accurately identified.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Concession ('not perfect') before claim ('honest') creates balanced credibility.",
+                working: "\\text{concession → claim}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Signals a thoughtful review, not a fan piece.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The weakness paragraph balances the praise — prevents the review sounding promotional.",
+                working: "\\text{balances praise}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "It earns the reader's trust before the verdict.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "A verdict tells the reader what to do; a summary would just repeat.",
+                working: "\\text{verdict vs summary}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "'Recommended for...' defines the audience — actionable guidance.",
+                working: "\\text{audience defined}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Conclusion: ending with judgement is the review's purpose.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) chronological summary → verdict (b) concession-then-claim builds credibility (c) the weakness balances praise and earns trust (d) a verdict guides the reader; a summary would add nothing",
+            finalAnswer:
+              "(a) chronological summary → verdict (b) concession-then-claim builds credibility (c) the weakness balances praise and earns trust (d) a verdict guides the reader; a summary would add nothing",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Structure accurately identified.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Wrong or vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Concession effect explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Structure accurately identified.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Wrong or vague.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Concession effect explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Weakness paragraph's role explained.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Weakness paragraph's role explained.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Verdict-vs-summary distinction argued.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Verdict-vs-summary distinction argued.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (d) saying 'it is a good ending' without explaining why verdict beats summary."],
+            commonErrors: [
+              "In (d) saying 'it is a good ending' without explaining why verdict beats summary.",
+            ],
           },
         },
         {
@@ -429,38 +932,141 @@ export const lesson23: Lesson = {
           extract: lighthouseExtract,
           stem: "You are analysing the structure of 'The Lighthouse Keeper'.",
           parts: [
-            { label: "a", prompt: "Identify the structure and explain how the repeated 'hundred and twelve steps' shapes it.", marks: 2 },
-            { label: "b", prompt: "How does the arrival of the automation letters function structurally?", marks: 2 },
-            { label: "c", prompt: "Explain the effect of ending with Elias's understanding rather than his death or departure.", marks: 2 },
-            { label: "d", prompt: "Why does this order of events suit the extract's theme?", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the structure and explain how the repeated 'hundred and twelve steps' shapes it.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "How does the arrival of the automation letters function structurally?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain the effect of ending with Elias's understanding rather than his death or departure.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Why does this order of events suit the extract's theme?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chronological with echo", statement: "Time order is marked by the repeated climb; the ending resolves rather than concludes." },
+              {
+                kind: "definition",
+                name: "Chronological with echo",
+                statement:
+                  "Time order is marked by the repeated climb; the ending resolves rather than concludes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Chronological; 'hundred and twelve steps' repeats, marking routine and its end.", working: "\\text{112 steps x2}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "The repetition ties the opening routine to the final climb — circular echo.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "The letters are the turning point — routine interrupted, conflict introduced.", working: "\\text{turning point}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "They force the climax: one last climb, acceptance.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Ending on understanding, not death, keeps the focus on dignity.", working: "\\text{dignity}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "The light continues — his work outlives him, which is the point.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Time order lets routine be felt before it is lost — loss needs prior stability.", working: "\\text{stability then loss}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Suit theme: quiet duty is valued only because we see it first as routine.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Chronological; 'hundred and twelve steps' repeats, marking routine and its end.",
+                working: "\\text{112 steps x2}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The repetition ties the opening routine to the final climb — circular echo.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The letters are the turning point — routine interrupted, conflict introduced.",
+                working: "\\text{turning point}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "They force the climax: one last climb, acceptance.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Ending on understanding, not death, keeps the focus on dignity.",
+                working: "\\text{dignity}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The light continues — his work outlives him, which is the point.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Time order lets routine be felt before it is lost — loss needs prior stability.",
+                working: "\\text{stability then loss}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Suit theme: quiet duty is valued only because we see it first as routine.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) chronological; the repeated '112 steps' ties routine to its end (b) the letters are the turning point forcing the final climb (c) ending on understanding keeps dignity and shows work outliving the worker (d) routine-then-loss makes quiet duty meaningful",
+            finalAnswer:
+              "(a) chronological; the repeated '112 steps' ties routine to its end (b) the letters are the turning point forcing the final climb (c) ending on understanding keeps dignity and shows work outliving the worker (d) routine-then-loss makes quiet duty meaningful",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Structure and repetition effect explained.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Structure and repetition effect explained.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Letters' structural role explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Letters' structural role explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Ending choice explained.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Ending choice explained.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Theme-structure link explained.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "No valid link.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Theme-structure link explained.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No valid link.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (a) calling it 'circular' — the repetition echoes but the narrative does not literally return to its start."],
+            commonErrors: [
+              "In (a) calling it 'circular' — the repetition echoes but the narrative does not literally return to its start.",
+            ],
           },
         },
       ],
@@ -468,7 +1074,8 @@ export const lesson23: Lesson = {
     {
       id: "cile-u2-narrative-structure",
       title: "Narrative structure",
-      skill: "Analyse how narrative structure — opening, build-up, climax, resolution — creates tension and meaning.",
+      skill:
+        "Analyse how narrative structure — opening, build-up, climax, resolution — creates tension and meaning.",
       lesson: {
         sections: [
           {
@@ -485,11 +1092,16 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Narrative arc", statement: "Opening (status quo) → build-up (conflict) → climax (turning point) → resolution (aftermath)." },
+          {
+            name: "Narrative arc",
+            statement:
+              "Opening (status quo) → build-up (conflict) → climax (turning point) → resolution (aftermath).",
+          },
         ],
         workedExample: {
           problem: "In the lighthouse extract, where is the climax?",
-          solution: "The climax is Elias climbing the steps one last time and accepting the automation — the moment he lets go of his life's work. The resolution is his understanding that the light will 'still need' to be lit.",
+          solution:
+            "The climax is Elias climbing the steps one last time and accepting the automation — the moment he lets go of his life's work. The resolution is his understanding that the light will 'still need' to be lit.",
         },
       },
       questions: [
@@ -499,16 +1111,32 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           extract: lighthouseExtract,
           stem: "How many of these events belong to the BUILD-UP stage of the narrative? 'The automation letters finally arrived.' 'Nineteen years of routine established.' 'Elias read the letters twice.' 'The lamp turned without him.'",
-          response: { type: "numeric", parts: [{ label: "Build-up events", answer: 2 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Build-up events", answer: 2 }],
+          },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Build-up", statement: "The complication that raises tension before the climax." },
+              {
+                kind: "definition",
+                name: "Build-up",
+                statement:
+                  "The complication that raises tension before the climax.",
+              },
             ],
             steps: [
-              { reasoning: "The letters arriving and Elias reading them twice introduce and develop the conflict = 2; routine is the opening and the lamp turning is the resolution.", working: "2", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The letters arriving and Elias reading them twice introduce and develop the conflict = 2; routine is the opening and the lamp turning is the resolution.",
+                working: "2",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Counting the routine — that is the opening/status quo, not the build-up."],
+            commonErrors: [
+              "Counting the routine — that is the opening/status quo, not the build-up.",
+            ],
           },
         },
         {
@@ -520,14 +1148,33 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Climax", statement: "The turning point of highest tension where the central conflict peaks." },
+              {
+                kind: "definition",
+                name: "Climax",
+                statement:
+                  "The turning point of highest tension where the central conflict peaks.",
+              },
             ],
             steps: [
-              { reasoning: "Climax: Elias climbing the steps 'one last time' and accepting automation.", working: "\\text{final climb}", marks: 1, markCode: "AO2" },
-              { reasoning: "Why: it is the moment he confronts and accepts the end of his life's work — maximum emotional tension.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Climax: Elias climbing the steps 'one last time' and accepting automation.",
+                working: "\\text{final climb}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Why: it is the moment he confronts and accepts the end of his life's work — maximum emotional tension.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The climax is Elias's final climb up the 112 steps and his acceptance that the lamp will turn without him — the peak of his emotional conflict.",
-            commonErrors: ["Choosing the opening (introducing Elias) — that is the status quo, not the turning point."],
+            finalAnswer:
+              "The climax is Elias's final climb up the 112 steps and his acceptance that the lamp will turn without him — the peak of his emotional conflict.",
+            commonErrors: [
+              "Choosing the opening (introducing Elias) — that is the status quo, not the turning point.",
+            ],
           },
         },
         {
@@ -539,16 +1186,46 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pacing", statement: "Sentence and paragraph length control tension; longer build-up, shorter climax." },
+              {
+                kind: "technique",
+                name: "Pacing",
+                statement:
+                  "Sentence and paragraph length control tension; longer build-up, shorter climax.",
+              },
             ],
             steps: [
-              { reasoning: "Evidence: early paragraphs are descriptive and steady — routine established.", working: "\\text{steady routine}", marks: 1, markCode: "AO2" },
-              { reasoning: "The automation letters introduce disruption — pace quickens slightly.", working: "\\text{disruption}", marks: 1, markCode: "AO2" },
-              { reasoning: "Final paragraph: short, decisive sentences — 'The lamp, he knew, would keep turning without him.'", working: "\\text{short decisive}", marks: 1, markCode: "AO2" },
-              { reasoning: "The acceleration mirrors Elias's emotional climax.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Evidence: early paragraphs are descriptive and steady — routine established.",
+                working: "\\text{steady routine}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The automation letters introduce disruption — pace quickens slightly.",
+                working: "\\text{disruption}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Final paragraph: short, decisive sentences — 'The lamp, he knew, would keep turning without him.'",
+                working: "\\text{short decisive}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "The acceleration mirrors Elias's emotional climax.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Steady descriptive pacing establishes routine; the letters disrupt it; the final paragraph's short, decisive sentences accelerate into the climax, mirroring Elias's emotional peak.",
-            commonErrors: ["Describing events without linking pacing to tension."],
+            finalAnswer:
+              "Steady descriptive pacing establishes routine; the letters disrupt it; the final paragraph's short, decisive sentences accelerate into the climax, mirroring Elias's emotional peak.",
+            commonErrors: [
+              "Describing events without linking pacing to tension.",
+            ],
           },
         },
         {
@@ -558,39 +1235,151 @@ export const lesson23: Lesson = {
           extract: lighthouseExtract,
           stem: "The extract is a short narrative about Elias, the lighthouse keeper.",
           parts: [
-            { label: "a", prompt: "Identify the opening's function in establishing character and setting.", marks: 2 },
-            { label: "b", prompt: "How does the build-up create the central conflict?", marks: 2 },
-            { label: "c", prompt: "Explain the climax and its emotional impact.", marks: 2 },
-            { label: "d", prompt: "What does the resolution suggest about the value of quiet, unnoticed work?", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Identify the opening's function in establishing character and setting.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "How does the build-up create the central conflict?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain the climax and its emotional impact.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "What does the resolution suggest about the value of quiet, unnoticed work?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Narrative arc", statement: "Opening establishes status quo; build-up creates conflict; climax resolves it; resolution shows aftermath." },
+              {
+                kind: "definition",
+                name: "Narrative arc",
+                statement:
+                  "Opening establishes status quo; build-up creates conflict; climax resolves it; resolution shows aftermath.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Opening: 'nineteen years... never once let it go dark' — establishes dedication.", working: "\\text{dedication}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Setting: isolated rock, 112 steps — physical and emotional remoteness.", working: "\\text{isolation}", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Build-up: routine detailed, then automation letters arrive.", working: "\\text{routine → letters}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Conflict: his life's work vs inevitable technological change.", working: "\\text{work vs change}", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Climax: final climb, acceptance that the lamp continues without him.", working: "\\text{final climb}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Impact: grief transformed into understanding — he lets go with dignity.", working: "\\text{grief → dignity}", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Resolution: 'Someone, somewhere, would still need it to' — purpose outlives the person.", working: "\\text{purpose outlives}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Suggests quiet work matters even when unseen and unthanked.", working: "\\text{unseen matters}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Conclusion linking structure to theme.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Opening: 'nineteen years... never once let it go dark' — establishes dedication.",
+                working: "\\text{dedication}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Setting: isolated rock, 112 steps — physical and emotional remoteness.",
+                working: "\\text{isolation}",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Build-up: routine detailed, then automation letters arrive.",
+                working: "\\text{routine → letters}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Conflict: his life's work vs inevitable technological change.",
+                working: "\\text{work vs change}",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Climax: final climb, acceptance that the lamp continues without him.",
+                working: "\\text{final climb}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Impact: grief transformed into understanding — he lets go with dignity.",
+                working: "\\text{grief → dignity}",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Resolution: 'Someone, somewhere, would still need it to' — purpose outlives the person.",
+                working: "\\text{purpose outlives}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Suggests quiet work matters even when unseen and unthanked.",
+                working: "\\text{unseen matters}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Conclusion linking structure to theme.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) dedication and isolation established (b) routine disrupted by automation letters (c) final climb = letting go with dignity (d) unseen work still matters — purpose outlives the person",
+            finalAnswer:
+              "(a) dedication and isolation established (b) routine disrupted by automation letters (c) final climb = letting go with dignity (d) unseen work still matters — purpose outlives the person",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Opening function accurately identified.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Opening function accurately identified.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Conflict accurately described.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Conflict accurately described.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Climax identified with impact explained.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Climax identified with impact explained.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Theme argued convincingly through resolution.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Theme argued convincingly through resolution.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (d) saying 'the lighthouse is important' without linking to the theme of unseen work."],
+            commonErrors: [
+              "In (d) saying 'the lighthouse is important' without linking to the theme of unseen work.",
+            ],
           },
         },
         {
@@ -599,16 +1388,32 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           extract: lighthouseExtract,
           stem: "For how many years has Elias kept the lighthouse, according to the extract?",
-          response: { type: "numeric", parts: [{ label: "Years of service", answer: 19 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Years of service", answer: 19 }],
+          },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Resolution", statement: "The aftermath — how the conflict settles; here, acceptance." },
+              {
+                kind: "definition",
+                name: "Resolution",
+                statement:
+                  "The aftermath — how the conflict settles; here, acceptance.",
+              },
             ],
             steps: [
-              { reasoning: "The opening states 'nineteen years' of unbroken duty at the lighthouse.", working: "19", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The opening states 'nineteen years' of unbroken duty at the lighthouse.",
+                working: "19",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "19",
-            commonErrors: ["Answering 112 — that is the number of steps, not years."],
+            commonErrors: [
+              "Answering 112 — that is the number of steps, not years.",
+            ],
           },
         },
         {
@@ -622,20 +1427,40 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Mara reads her grandmother's letters" },
               { id: "b", text: "Mara drives the van across the country" },
-              { id: "c", text: "Mara is alone at the cliff edge, finally letting go" },
-              { id: "d", text: "Mara cannot throw the ashes until she has driven past every place" },
+              {
+                id: "c",
+                text: "Mara is alone at the cliff edge, finally letting go",
+              },
+              {
+                id: "d",
+                text: "Mara cannot throw the ashes until she has driven past every place",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Climax", statement: "The turning point of highest tension — here, finally letting go." },
+              {
+                kind: "definition",
+                name: "Climax",
+                statement:
+                  "The turning point of highest tension — here, finally letting go.",
+              },
             ],
             steps: [
-              { reasoning: "The review calls the cliff-edge scene 'the final scene' and the emotional payoff.", working: "\\text{cliff edge, letting go}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The review calls the cliff-edge scene 'the final scene' and the emotional payoff.",
+                working: "\\text{cliff edge, letting go}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(c)** Mara is alone at the cliff edge, finally letting go",
-            commonErrors: ["Choosing (a) — the journey is the build-up, not the climax."],
+            finalAnswer:
+              "**(c)** Mara is alone at the cliff edge, finally letting go",
+            commonErrors: [
+              "Choosing (a) — the journey is the build-up, not the climax.",
+            ],
           },
         },
         {
@@ -647,14 +1472,33 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Opening/status quo", statement: "The opening establishes routine and dedication before conflict arrives." },
+              {
+                kind: "definition",
+                name: "Opening/status quo",
+                statement:
+                  "The opening establishes routine and dedication before conflict arrives.",
+              },
             ],
             steps: [
-              { reasoning: "'Nineteen years... never once let it go dark' establishes unbroken routine.", working: "\\text{19 years, never dark}", marks: 1, markCode: "AO2" },
-              { reasoning: "Function: we need the stable routine first so its loss feels significant.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "'Nineteen years... never once let it go dark' establishes unbroken routine.",
+                working: "\\text{19 years, never dark}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Function: we need the stable routine first so its loss feels significant.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The opening establishes nineteen years of unbroken duty — the status quo — so the reader feels the weight of what is about to change.",
-            commonErrors: ["Saying it 'introduces the character' without explaining the status-quo function."],
+            finalAnswer:
+              "The opening establishes nineteen years of unbroken duty — the status quo — so the reader feels the weight of what is about to change.",
+            commonErrors: [
+              "Saying it 'introduces the character' without explaining the status-quo function.",
+            ],
           },
         },
         {
@@ -666,14 +1510,33 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Build-up", statement: "A ritualised obstacle prolongs tension before the climax." },
+              {
+                kind: "technique",
+                name: "Build-up",
+                statement:
+                  "A ritualised obstacle prolongs tension before the climax.",
+              },
             ],
             steps: [
-              { reasoning: "It creates a rule the character must fulfil — delay before release.", working: "\\text{rule/delay}", marks: 1, markCode: "AO2" },
-              { reasoning: "It shows grief working 'slowly, awkwardly' — matching the film's theme.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "It creates a rule the character must fulfil — delay before release.",
+                working: "\\text{rule/delay}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "It shows grief working 'slowly, awkwardly' — matching the film's theme.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The rule delays the release of the ashes, stretching the grief — the journey becomes a ritual that mirrors how real grief works slowly.",
-            commonErrors: ["Saying it 'moves the plot' without linking it to grief's slowness."],
+            finalAnswer:
+              "The rule delays the release of the ashes, stretching the grief — the journey becomes a ritual that mirrors how real grief works slowly.",
+            commonErrors: [
+              "Saying it 'moves the plot' without linking it to grief's slowness.",
+            ],
           },
         },
         {
@@ -687,20 +1550,37 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "The first (introducing Elias)" },
               { id: "b", text: "All paragraphs are equally paced" },
-              { id: "c", text: "The final paragraph (the letters and last climb)" },
+              {
+                id: "c",
+                text: "The final paragraph (the letters and last climb)",
+              },
               { id: "d", text: "The second (the routine climb)" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pacing", statement: "Shorter sentences and decisive actions speed the climax." },
+              {
+                kind: "technique",
+                name: "Pacing",
+                statement:
+                  "Shorter sentences and decisive actions speed the climax.",
+              },
             ],
             steps: [
-              { reasoning: "The final paragraph uses short, decisive sentences — 'read them twice, then walked'.", working: "\\text{short, decisive}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The final paragraph uses short, decisive sentences — 'read them twice, then walked'.",
+                working: "\\text{short, decisive}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(c)** The final paragraph (the letters and last climb)",
-            commonErrors: ["Choosing (b) — the routine climb is described slowly and steadily."],
+            finalAnswer:
+              "**(c)** The final paragraph (the letters and last climb)",
+            commonErrors: [
+              "Choosing (b) — the routine climb is described slowly and steadily.",
+            ],
           },
         },
         {
@@ -712,15 +1592,39 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Structure mirrors theme", statement: "The film's slow build and delayed climax enact grief's own rhythm." },
+              {
+                kind: "technique",
+                name: "Structure mirrors theme",
+                statement:
+                  "The film's slow build and delayed climax enact grief's own rhythm.",
+              },
             ],
             steps: [
-              { reasoning: "The middle hour 'drags' — grief is not streamlined or efficient.", working: "\\text{dragging middle}", marks: 1, markCode: "AO2" },
-              { reasoning: "The release comes only at the cliff edge — late, like real grief.", marks: 1, markCode: "AO2" },
-              { reasoning: "So the narrative form itself performs the theme: grief is slow, awkward, unresolved until it isn't.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "The middle hour 'drags' — grief is not streamlined or efficient.",
+                working: "\\text{dragging middle}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The release comes only at the cliff edge — late, like real grief.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "So the narrative form itself performs the theme: grief is slow, awkward, unresolved until it isn't.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The film's dragging middle and delayed release mirror grief's own rhythm — slow, awkward, without ceremony — so the structure enacts the theme rather than just stating it.",
-            commonErrors: ["Saying the film 'is about grief' without linking structure to theme."],
+            finalAnswer:
+              "The film's dragging middle and delayed release mirror grief's own rhythm — slow, awkward, without ceremony — so the structure enacts the theme rather than just stating it.",
+            commonErrors: [
+              "Saying the film 'is about grief' without linking structure to theme.",
+            ],
           },
         },
         {
@@ -729,16 +1633,32 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           extract: lighthouseExtract,
           stem: "How many steps does Elias climb on his final ascent?",
-          response: { type: "numeric", parts: [{ label: "Steps", answer: 112 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Steps", answer: 112 }],
+          },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Repetition and climax", statement: "Repeating the ritual climb marks it as the final, climactic act." },
+              {
+                kind: "technique",
+                name: "Repetition and climax",
+                statement:
+                  "Repeating the ritual climb marks it as the final, climactic act.",
+              },
             ],
             steps: [
-              { reasoning: "The extract states 'the hundred and twelve steps one last time'.", working: "112", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The extract states 'the hundred and twelve steps one last time'.",
+                working: "112",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "112",
-            commonErrors: ["Answering 19 — that is his years of service, not the steps."],
+            commonErrors: [
+              "Answering 19 — that is his years of service, not the steps.",
+            ],
           },
         },
         {
@@ -750,8 +1670,14 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Recommended for anyone who has ever lost someone" },
-              { id: "b", text: "It is a film about how grief works in real life" },
+              {
+                id: "a",
+                text: "Recommended for anyone who has ever lost someone",
+              },
+              {
+                id: "b",
+                text: "It is a film about how grief works in real life",
+              },
               { id: "c", text: "The film's weakness is its middle hour" },
               { id: "d", text: "The story follows a teenager, Mara" },
             ],
@@ -759,13 +1685,27 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Resolution/verdict", statement: "The closing recommendation resolves the review's purpose." },
+              {
+                kind: "definition",
+                name: "Resolution/verdict",
+                statement:
+                  "The closing recommendation resolves the review's purpose.",
+              },
             ],
             steps: [
-              { reasoning: "'Recommended for...' is the verdict — who should see it.", working: "\\text{verdict}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "'Recommended for...' is the verdict — who should see it.",
+                working: "\\text{verdict}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(a)** Recommended for anyone who has ever lost someone",
-            commonErrors: ["Choosing (c) — it interprets the film but does not resolve the review's purpose."],
+            finalAnswer:
+              "**(a)** Recommended for anyone who has ever lost someone",
+            commonErrors: [
+              "Choosing (c) — it interprets the film but does not resolve the review's purpose.",
+            ],
           },
         },
         {
@@ -780,19 +1720,36 @@ export const lesson23: Lesson = {
               { id: "a", text: "The letters are confusing" },
               { id: "b", text: "He cannot read well" },
               { id: "c", text: "He is excited about the offer" },
-              { id: "d", text: "He is hesitant — the letters force a decision he is not ready for" },
+              {
+                id: "d",
+                text: "He is hesitant — the letters force a decision he is not ready for",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Hesitation before climax", statement: "A small pause before the turning point heightens tension." },
+              {
+                kind: "technique",
+                name: "Hesitation before climax",
+                statement:
+                  "A small pause before the turning point heightens tension.",
+              },
             ],
             steps: [
-              { reasoning: "Reading twice signals reluctance — he must process the end of his work.", working: "\\text{reluctance}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Reading twice signals reluctance — he must process the end of his work.",
+                working: "\\text{reluctance}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** He is hesitant — the letters force a decision he is not ready for",
-            commonErrors: ["Choosing (a) — excitement would not require reading twice."],
+            finalAnswer:
+              "**(d)** He is hesitant — the letters force a decision he is not ready for",
+            commonErrors: [
+              "Choosing (a) — excitement would not require reading twice.",
+            ],
           },
         },
         {
@@ -804,16 +1761,45 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Narrative arc and pathos", statement: "Routine → loss → acceptance builds sympathy for quiet, unseen lives." },
+              {
+                kind: "technique",
+                name: "Narrative arc and pathos",
+                statement:
+                  "Routine → loss → acceptance builds sympathy for quiet, unseen lives.",
+              },
             ],
             steps: [
-              { reasoning: "Opening establishes routine and dedication — we know his life first.", working: "\\text{routine first}", marks: 1, markCode: "AO2" },
-              { reasoning: "Build-up introduces the threat — automation, an impersonal force.", marks: 1, markCode: "AO2" },
-              { reasoning: "Climax: the last climb — he accepts without bitterness.", marks: 1, markCode: "AO2" },
-              { reasoning: "Resolution dignifies him — pathos comes from his quiet endurance, not melodrama.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Opening establishes routine and dedication — we know his life first.",
+                working: "\\text{routine first}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Build-up introduces the threat — automation, an impersonal force.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Climax: the last climb — he accepts without bitterness.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Resolution dignifies him — pathos comes from his quiet endurance, not melodrama.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The arc — routine, threat, quiet acceptance — builds pathos through accumulation: we know his life, watch it threatened, and see him let go with dignity.",
-            commonErrors: ["Saying 'it is sad' without tracing the arc's emotional build."],
+            finalAnswer:
+              "The arc — routine, threat, quiet acceptance — builds pathos through accumulation: we know his life, watch it threatened, and see him let go with dignity.",
+            commonErrors: [
+              "Saying 'it is sad' without tracing the arc's emotional build.",
+            ],
           },
         },
         {
@@ -823,39 +1809,147 @@ export const lesson23: Lesson = {
           extract: lighthouseExtract,
           stem: "You are analysing the narrative structure of 'The Lighthouse Keeper'.",
           parts: [
-            { label: "a", prompt: "Identify the function of the opening paragraph.", marks: 2 },
-            { label: "b", prompt: "How does the second paragraph build the status quo?", marks: 2 },
-            { label: "c", prompt: "Identify and explain the climax.", marks: 2 },
-            { label: "d", prompt: "What does the resolution suggest about the meaning of Elias's work?", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the function of the opening paragraph.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "How does the second paragraph build the status quo?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Identify and explain the climax.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "What does the resolution suggest about the meaning of Elias's work?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Narrative arc", statement: "Opening → status quo → conflict → climax → resolution." },
+              {
+                kind: "definition",
+                name: "Narrative arc",
+                statement:
+                  "Opening → status quo → conflict → climax → resolution.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Opening establishes nineteen years of unbroken duty.", working: "\\text{19 years}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Function: status quo that makes later loss significant.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Second paragraph details the routine — steps, lamp, isolation.", working: "\\text{routine detail}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Deepens the status quo so its disruption hurts more.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Climax: the automation letters and the final climb.", working: "\\text{letters + last climb}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "It is the moment he accepts the end of his life's work.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Resolution: 'Someone, somewhere, would still need it to' — purpose outlives person.", working: "\\text{purpose outlives}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "His work mattered even though unseen — quiet duty has value.", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Conclusion: the resolution reframes loss as legacy.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Opening establishes nineteen years of unbroken duty.",
+                working: "\\text{19 years}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Function: status quo that makes later loss significant.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Second paragraph details the routine — steps, lamp, isolation.",
+                working: "\\text{routine detail}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Deepens the status quo so its disruption hurts more.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Climax: the automation letters and the final climb.",
+                working: "\\text{letters + last climb}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It is the moment he accepts the end of his life's work.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Resolution: 'Someone, somewhere, would still need it to' — purpose outlives person.",
+                working: "\\text{purpose outlives}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "His work mattered even though unseen — quiet duty has value.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Conclusion: the resolution reframes loss as legacy.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) establishes status quo/dedication (b) deepens routine so disruption hurts (c) letters + final climb = accepting the end of his work (d) purpose outlives the person — quiet unseen work still matters",
+            finalAnswer:
+              "(a) establishes status quo/dedication (b) deepens routine so disruption hurts (c) letters + final climb = accepting the end of his work (d) purpose outlives the person — quiet unseen work still matters",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Opening function accurately identified.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Opening function accurately identified.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Build-up function explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Build-up function explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Climax identified and explained.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Climax identified and explained.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Resolution meaning argued convincingly.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Resolution meaning argued convincingly.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (d) saying 'he is sad' without the theme of unseen work."],
+            commonErrors: [
+              "In (d) saying 'he is sad' without the theme of unseen work.",
+            ],
           },
         },
         {
@@ -865,38 +1959,143 @@ export const lesson23: Lesson = {
           extract: lighthouseExtract,
           stem: "You are analysing the narrative structure of 'The Lighthouse Keeper'.",
           parts: [
-            { label: "a", prompt: "Identify the opening, build-up, climax and resolution.", marks: 2 },
-            { label: "b", prompt: "Explain how the pacing accelerates toward the climax.", marks: 2 },
-            { label: "c", prompt: "What is the function of 'A light did not need to be thanked; it needed to be lit.'?", marks: 2 },
-            { label: "d", prompt: "How does the structure support the theme of quiet duty?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the opening, build-up, climax and resolution.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how the pacing accelerates toward the climax.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What is the function of 'A light did not need to be thanked; it needed to be lit.'?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "How does the structure support the theme of quiet duty?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Narrative arc", statement: "Routine → conflict → acceptance; pacing and motif support the theme." },
+              {
+                kind: "definition",
+                name: "Narrative arc",
+                statement:
+                  "Routine → conflict → acceptance; pacing and motif support the theme.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Opening: nineteen years of duty; build-up: automation letters; climax: final climb; resolution: acceptance.", working: "\\text{arc identified}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "All four stages accurately labelled.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Early paragraphs are descriptive and steady; final paragraph is short and decisive.", working: "\\text{steady → decisive}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Acceleration mirrors Elias's emotional peak.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "It states his philosophy — duty needs no recognition.", working: "\\text{duty no thanks}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "It explains why he kept the light — the theme in his own words.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Routine-then-loss structure makes quiet duty visible only by threatening it.", working: "\\text{threat reveals value}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "The theme is that unseen work matters — structure enacts this by showing what is lost.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Opening: nineteen years of duty; build-up: automation letters; climax: final climb; resolution: acceptance.",
+                working: "\\text{arc identified}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "All four stages accurately labelled.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Early paragraphs are descriptive and steady; final paragraph is short and decisive.",
+                working: "\\text{steady → decisive}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Acceleration mirrors Elias's emotional peak.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It states his philosophy — duty needs no recognition.",
+                working: "\\text{duty no thanks}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It explains why he kept the light — the theme in his own words.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Routine-then-loss structure makes quiet duty visible only by threatening it.",
+                working: "\\text{threat reveals value}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "The theme is that unseen work matters — structure enacts this by showing what is lost.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) opening=19yr duty; build-up=letters; climax=last climb; resolution=acceptance (b) steady→decisive pacing mirrors emotion (c) 'needed to be lit' states his duty philosophy (d) threatening routine reveals the value of quiet unseen work",
+            finalAnswer:
+              "(a) opening=19yr duty; build-up=letters; climax=last climb; resolution=acceptance (b) steady→decisive pacing mirrors emotion (c) 'needed to be lit' states his duty philosophy (d) threatening routine reveals the value of quiet unseen work",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "All four arc stages identified.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Missing stages.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Pacing acceleration explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "All four arc stages identified.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing stages.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Pacing acceleration explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Quote's function explained.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Quote's function explained.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Theme-structure link explained.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "No valid link.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Theme-structure link explained.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No valid link.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (d) treating the theme as 'sadness' rather than 'value of unseen duty'."],
+            commonErrors: [
+              "In (d) treating the theme as 'sadness' rather than 'value of unseen duty'.",
+            ],
           },
         },
       ],
@@ -906,7 +2105,8 @@ export const lesson23: Lesson = {
     {
       id: "cile-u2-structure-notes",
       title: "Text and narrative structure — revision notes",
-      summary: "Chronological, problem–solution, flashback, frame; narrative arc and pacing.",
+      summary:
+        "Chronological, problem–solution, flashback, frame; narrative arc and pacing.",
       sections: [
         {
           heading: "Text structures",

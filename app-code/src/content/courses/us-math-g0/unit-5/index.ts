@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "m0-u5",
   code: "5",
   title: "Numbers to 20 and Teen Numbers",
-  description: "Work with numbers 11-20, decompose teen numbers, and count on within 20.",
+  description:
+    "Work with numbers 11-20, decompose teen numbers, and count on within 20.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

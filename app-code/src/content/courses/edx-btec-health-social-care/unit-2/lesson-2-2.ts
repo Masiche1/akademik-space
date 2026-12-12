@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson202: Lesson = {
   id: "edxbtechsc-u2-lesson-2-2",
@@ -40,10 +41,12 @@ export const lesson202: Lesson = {
           {
             heading: "Diet and nutrition",
             body: "A balanced diet provides energy, protein for growth/repair, carbohydrates for fuel, fats for hormones/cell membranes, vitamins and minerals for metabolic processes, and fibre/water for digestive health.\n\nDiet-related conditions: obesity (excess energy intake), malnutrition (deficiency), type 2 diabetes, cardiovascular disease, some cancers. Portion sizes, food processing and sugar/fat/salt content matter — not just food groups.",
+            figure: processFigure([{"title":"A balanced diet provides energy, pr…","icon":"arrow-right"},{"title":"Diet-related conditions: obesity (e…","icon":"flask"},{"title":"Portion sizes, food processing and…","icon":"check-circle"}], { caption: "Diet and nutrition" }),
           },
           {
             heading: "Exercise, sleep and stress",
             body: "Regular physical activity strengthens cardiovascular and musculoskeletal systems, improves mood (endorphins), regulates weight and reduces chronic disease risk. The UK guideline is ~150 minutes moderate activity weekly.\n\nSleep is restorative — during deep sleep the body repairs tissue and consolidates memory; chronic sleep deprivation impairs immunity and cognition. Stress activates the fight-or-flight response; chronic stress elevates cortisol, contributing to hypertension, poor immunity and mental health problems.",
+            figure: processFigure([{"title":"Regular physical activity strengthe…","icon":"arrow-right"},{"title":"The UK guideline is ~150 minutes mo…","icon":"flask"},{"title":"Sleep is restorative — during deep…","icon":"check-circle"},{"title":"Stress activates the fight-or-fligh…","icon":"book-open"}], { caption: "Exercise, sleep and stress" }),
           },
         ],
         keyFormulas: [
@@ -62,6 +65,7 @@ export const lesson202: Lesson = {
             "Explain why two people eating similar calories can have different health outcomes.",
           solution:
             "Calorie count ignores quality — nutrient-dense foods (fruit, veg, whole grains) vs energy-dense processed foods affect health differently; exercise, genetics and sleep also mediate outcomes.",
+          figure: acctTable(["Key point"], [["Calorie count ignores quality — nutrient-dense foods (fruit, veg, whole grains)…"]], { caption: "Explain why two people eating similar calories can have different hea…" }),
         },
       },
       questions: [
@@ -280,10 +284,12 @@ export const lesson202: Lesson = {
           {
             heading: "Smoking and alcohol",
             body: "**Smoking** introduces tar, nicotine and carbon monoxide — causing lung cancer, COPD, cardiovascular disease, stroke and numerous cancers; there is no safe level of smoking. Nicotine is highly addictive; smoking is a leading preventable cause of death.\n\n**Alcohol** is a depressant affecting the liver (cirrhosis), brain (dependence, Wernicke-Korsakoff), heart (hypertension, cardiomyopathy) and increasing cancer risk. 'Low-risk' guidelines exist (14 units/week UK) because dose determines harm; binge drinking and dependence are distinct problems.",
+            figure: acctTable(["Key point"], [["Smoking introduces tar, nicotine and carbon monoxide — causing lung cancer, COP…"],["Nicotine is highly addictive; smoking is a leading preventable cause of death."],["Alcohol is a depressant affecting the liver (cirrhosis), brain (dependence, Wer…"],["'Low-risk' guidelines exist (14 units/week UK) because dose determines harm; bi…"]], { caption: "Smoking and alcohol" }),
           },
           {
             heading: "Other substances and addiction",
             body: "**Recreational drugs** vary: cannabis (mental health risk, dependence), cocaine/amphetamines (cardiovascular, addiction), opioids (overdose risk), novel psychoactive substances (unpredictable). Injection drug use adds infection risks (HIV, hepatitis).\n\n**Addiction** is a brain disorder involving compulsive use despite harm — treated via detoxification, replacement therapy (e.g. methadone), behavioural therapies and harm reduction (needle exchanges, supervised consumption). Recovery is possible but relapse is common; treatment works best combined.",
+            figure: processFigure([{"title":"Recreational drugs vary: cannabis (…","icon":"arrow-right"},{"title":"Injection drug use adds infection r…","icon":"flask"},{"title":"Addiction is a brain disorder invol…","icon":"check-circle"},{"title":"methadone), behavioural therapies a…","icon":"book-open"},{"title":"Recovery is possible but relapse is…","icon":"leaf"}], { caption: "Other substances and addiction" }),
           },
         ],
         keyFormulas: [
@@ -302,6 +308,7 @@ export const lesson202: Lesson = {
           problem: "Compare the risks of occasional vs dependent alcohol use.",
           solution:
             "Occasional within guidelines: low risk. Dependent use: liver disease, withdrawal, accidents, mental health problems — dose and pattern determine harm, not just the substance.",
+          figure: acctTable(["Key point"], [["Occasional within guidelines: low risk."],["Dependent use: liver disease, withdrawal, accidents, mental health problems — d…"]], { caption: "Compare the risks of occasional vs dependent alcohol use." }),
         },
       },
       questions: [
@@ -520,6 +527,42 @@ export const lesson202: Lesson = {
               "Effects not alcohol-specific.",
               "No policy evaluation.",
             ],
+          },
+        },
+        {
+          id: "edxbtechsc-u2-l2-substances-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Lifestyle Factors and Health — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -1,0 +1,912 @@
+
+===== [user] =====
+###
+
+Reverse causation means the true cause-and-effect direction is the opposite of what seems obvious at first.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">True</badge>
+
+**Explanation:** Reverse causation occurs when the assumed cause-and-effect relationship is actually reversed. The apparent effect may be causing the apparent cause.
+
+===== [user] =====
+###
+
+What should you check first when evaluating a published report?
+
+Only how many people shared the article
+
+Its source, its design, and whether the analysis actually supports the conclusion
+
+Only whether the chart looks professional
+
+Only whether the headline sounds believable
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2</badge>
+
+**Its source, its design, and whether the analysis actually supports the conclusion.**
+
+===== [user] =====
+###
+
+An r² value of 0.60 means what?
+
+The model is 60% accurate on every prediction
+
+The correlation coefficient is 60
+
+The model explains 60% of the variation in the data
+
+60% of the data points fit the model exactly
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 3</badge>
+
+**The model explains 60% of the variation in the data.**
+
+===== [user] =====
+###
+
+A symmetric shape looks similar on both sides of the center.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">True</badge>
+
+===== [user] =====
+###
+
+A dataset is 10, 12, 11, 13, 50. How does adding the outlier (50) affect the mean compared to the median?
+
+Neither changes at all
+
+The mean barely changes; the median increases a lot
+
+Both change by about the same amount
+
+The mean increases a lot; the median barely changes
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 4</badge>
+
+**The mean increases a lot; the median barely changes.**
+
+===== [user] =====
+###
+
+A linear model gives r² = 0.85, and an exponential model gives r² = 0.55 for the same data. Which model fits better?
+
+Cannot be determined from r² alone
+
+Exponential
+
+They fit equally well
+
+Linear
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 4</badge>
+
+**Linear.**
+
+A higher \(r^2\) value (0.85 compared to 0.55) indicates that the linear model explains a greater proportion of the variation in the data.
+
+===== [user] =====
+###
+
+A truncated axis is fixed by starting the y-axis at zero.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">True</badge>
+
+===== [user] =====
+###
+
+Statistical control means researchers ignore a known confounding variable.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 1 — False</badge>
+
+**Explanation:** Statistical control means accounting for a known confounding variable, not ignoring it.
+
+===== [user] =====
+###
+
+Ice cream sales and shark attacks both rise in summer. What best explains this?
+
+Ice cream sales cause shark attacks
+
+A confounding variable — warm weather drives both
+
+Shark attacks cause ice cream sales
+
+A spurious correlation with no real connection
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2</badge>
+
+**A confounding variable — warm weather drives both.**
+
+===== [user] =====
+**Using the same bars (60 and 63), if the y-axis starts at 58, find the visual height ratio between the two bars.**
+
+===== [assistant] =====
+Visual height ratio:
+
+\[
+\frac{63-58}{60-58}=\frac{5}{2}=2.5
+\]
+
+**Answer: 2.5 : 1**
+
+The bar representing 63 appears **2.5 times taller** than the bar representing 60.
+
+===== [user] =====
+**Two bars show values of 60 and 63. Find the real percent difference between them.**
+
+===== [assistant] =====
+\[
+\frac{63-60}{60}\times100
+=\frac{3}{60}\times100
+=5\%
+\]
+
+**Answer: 5%**
+
+===== [user] =====
+###
+
+Which of these measures spread, not center?
+
+Standard deviation
+
+Mode
+
+Mean
+
+Median
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 1</badge>
+
+**Standard deviation** — measures how spread out values are from the mean.
+
+===== [user] =====
+###
+
+A survey finds an association between two habits. A headline claims one is "proven to cause" the other. What's wrong here?
+
+Nothing is wrong — surveys can prove causation
+
+The survey should have been an observational study instead
+
+The association itself is definitely false
+
+The headline overstates what a survey can actually prove
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 4</badge>
+
+**The headline overstates what a survey can actually prove.**
+
+A survey can identify an association or correlation, but it cannot establish causation on its own.
+
+===== [user] =====
+###
+
+Match type to its fix.
+
+**Drag the correct answers infront of the prompts to match the following**
+
+Prompts
+
+Answers
+
+Truncated axis
+
+show the full time range
+
+svg
+
+Misleading scale
+
+start the axis at zero
+
+svg
+
+3D distortion
+
+use a flat 2D chart
+
+svg
+
+Cherry-picked interval
+
+use consistent, evenly spaced intervals
+
+svg
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 49m 12s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+===== [assistant] =====
+**Correct matches:**
+
+1. **Truncated axis** → Start the axis at zero.
+2. **Misleading scale** → Use consistent, evenly spaced intervals.
+3. **3D distortion** → Use a flat 2D chart.
+4. **Cherry-picked interval** → Show the full time range.
+
+===== [user] =====
+###
+
+Which sample space representation shows a sequence of choices as branching paths?
+
+A tree diagram
+
+A two-way table
+
+A list
+
+A Venn diagram
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 1</badge>
+
+**A tree diagram.**
+
+===== [user] =====
+**Drag the correct answers infront of the prompts to match the following**
+
+Prompts
+
+Answers
+
+List
+
+branching paths showing a sequence of choices
+
+svg
+
+Two-way table
+
+rows and columns crossing two categories
+
+svg
+
+Tree diagram
+
+every outcome written out directly
+
+svg
+
+Venn diagram
+
+overlapping circles showing relationships between sets
+
+svg
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 58m 55s
+
+**1**
+
+svg
+
+===== [assistant] =====
+**Correct matches:**
+
+1. **List** → Every outcome written out directly.
+2. **Two-way table** → Rows and columns crossing two categories.
+3. **Tree diagram** → Branching paths showing a sequence of choices.
+4. **Venn diagram** → Overlapping circles showing relationships between sets.
+
+===== [user] =====
+**6 runners compete in a race. Medals are awarded for 1st, 2nd, and 3rd place. How many different ways can the medals be awarded?**
+
+===== [assistant] =====
+Since the medals are distinct (1st, 2nd, and 3rd), order matters.
+
+Use permutations:
+
+\[
+{}^6P_3=\frac{6!}{(6-3)!}
+\]
+
+\[
+=6\times5\times4
+\]
+
+\[
+=\boxed{120}
+\]
+
+**Answer: 120 different ways.**
+
+===== [user] =====
+**200 raffle tickets are sold at $2 each. One ticket wins a $300 prize. Find the expected value of one ticket.**
+
+===== [assistant] =====
+There are two possible outcomes:
+
+- **Win:** Net gain = $300 − $2 = $298
+- **Lose:** Net loss = −$2
+
+Probabilities:
+
+\[
+P(\text{win})=\frac{1}{200},\quad P(\text{lose})=\frac{199}{200}
+\]
+
+Expected value:
+
+\[
+E(X)=\frac{1}{200}(298)+\frac{199}{200}(-2)
+\]
+
+\[
+=1.49-1.99
+\]
+
+\[
+\boxed{-\$0.50}
+\]
+
+<badge color="success">Final answer: −$0.50</badge>
+
+On average, you lose **50 cents per ticket**.
+
+===== [user] =====
+**A student picks an outfit from 4 shirts, 3 pairs of pants, and 2 hats. How many different outfits are possible?**
+
+===== [assistant] =====
+Using the multiplication principle:
+
+\[
+4\times3\times2=24
+\]
+
+<badge color="success">Answer: 24 different outfits</badge>
+
+===== [user] =====
+**Using the same residence-and-pet-ownership table as the previous question, find P(owns a pet or lives in a house).**
+
+
+
+| **&#xA0;** |   |
+| ---------- | - |
+
+**Owns a Pet**
+
+|   |
+| - |
+
+**No Pet**
+
+|   |
+| - |
+
+**Total**
+
+|   |
+| - |
+
+Apartment
+
+|   |
+| - |
+
+20
+
+|   |
+| - |
+
+30
+
+|   |
+| - |
+
+50
+
+|   |
+| - |
+
+House
+
+|   |
+| - |
+
+45
+
+|   |
+| - |
+
+5
+
+|   |
+| - |
+
+50
+
+|   |
+| - |
+
+Total
+
+|   |
+| - |
+
+65
+
+|   |
+| - |
+
+35
+
+|   |
+| - |
+
+100
+
+===== [assistant] =====
+We use the addition rule:
+
+\[
+P(A\cup B)=P(A)+P(B)-P(A\cap B)
+\]
+
+Where:
+- Owns a pet = 65
+- Lives in a house = 50
+- Owns a pet and lives in a house = 45
+- Total = 100
+
+\[
+P(A\cup B)=\frac{65+50-45}{100}
+\]
+
+\[
+=\frac{70}{100}=0.70
+\]
+
+<badge color="success">Final answer: 0.70 or 70%</badge>
+
+===== [user] =====
+###
+
+In a permutation, order matters.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">True</badge>
+
+===== [user] =====
+**A student picks an outfit from 4 shirts, 3 pairs of pants, and 2 hats. How many different outfits are possible?**
+
+===== [assistant] =====
+\[
+4\times3\times2=\boxed{24}
+\]
+
+**Answer: 24 different outfits.**
+
+===== [user] =====
+###
+
+Which situation calls for a combination, not a permutation?
+
+Arranging 5 books in order on a shelf
+
+Assigning students to numbered seats
+
+Assigning 1st, 2nd, and 3rd place in a race
+
+Choosing 4 people for a committee, with no distinct roles
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 4</badge>
+
+**Choosing 4 people for a committee, with no distinct roles.**
+
+A combination is used when **order does not matter**.
+
+===== [user] =====
+**Data from a recent survey of 100 people by residence type and pet ownership is shown below. Find P(lives in a house).**
+
+| **&#xA0;** |   |
+| ---------- | - |
+
+**Owns a Pet**
+
+|   |
+| - |
+
+**No Pet**
+
+|   |
+| - |
+
+**Total**
+
+|   |
+| - |
+
+Apartment
+
+|   |
+| - |
+
+20
+
+|   |
+| - |
+
+30
+
+|   |
+| - |
+
+50
+
+|   |
+| - |
+
+House
+
+|   |
+| - |
+
+45
+
+|   |
+| - |
+
+5
+
+|   |
+| - |
+
+50
+
+|   |
+| - |
+
+Total
+
+|   |
+| - |
+
+65
+
+|   |
+| - |
+
+35
+
+|   |
+| - |
+
+100
+
+===== [assistant] =====
+Number living in a house = 50
+
+Total people = 100
+
+\[
+P(\text{House})=\frac{50}{100}=0.5
+\]
+
+<badge color="success">Answer: 0.5 or 50%</badge>
+
+===== [user] =====
+###
+
+In a combination, order matters.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">False</badge>
+
+===== [user] =====
+accessibility_new
+
+# Module 9 Quiz: Probability — Counting, Sample Spaces & Conditional Probability
+
+###### Algebra 2 EHS B
+
+###### Question 13
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Using the same residence-and-pet-ownership table as the previous questions, is pet ownership independent of residence type?
+
+
+
+|   |   |
+| - | - |
+
+**Owns a Pet**
+
+|   |
+| - |
+
+**No Pet**
+
+|   |
+| - |
+
+**Total**
+
+|   |
+| - |
+
+Apartment
+
+|   |
+| - |
+
+20
+
+|   |
+| - |
+
+30
+
+|   |
+| - |
+
+50
+
+|   |
+| - |
+
+House
+
+|   |
+| - |
+
+45
+
+|   |
+| - |
+
+5
+
+|   |
+| - |
+
+50
+
+|   |
+| - |
+
+Total
+
+|   |
+| - |
+
+65
+
+|   |
+| - |
+
+35
+
+|   |
+| - |
+
+100
+
+Yes, pet ownership and residence type are unrelated
+
+No, P(pet | apartment) = 0.4 and P(pet | house) = 0.9 are both different from the overall P(pet) = 0.65
+
+Yes, since every apartment and house has some pet owners
+
+Cannot be determined from a two-way table
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 53m 33s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+**5**
+
+svg
+
+**6**
+
+svg
+
+**7**
+
+svg
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+svg
+
+**12**
+
+svg
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 2</badge>
+
+**No, P(pet | apartment) = 0.4 and P(pet | house) = 0.9 are both different from the overall P(pet) = 0.65.**
+
+Since the conditional probabilities are different, pet ownership and residence type are **not independent**.
+
+===== [user] =====
+###
+
+Two events are independent if P(B|A) equals the overall P(B).
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">True</badge>
+
+===== [user] =====
+###
+
+Experimental probability from very few trials always exactly matches theoretical probability.
+
+False
+
+True
+
+===== [assistant] =====
+<badge color="success">False</badge>
+
+===== [user] =====
+###
+
+As the number of workers on a fixed job increases, the time to finish decreases, with workers times time always equal to the same value. Which model fits?
+
+Rational (inverse proportion)
+
+Linear
+
+Quadratic
+
+Exponential
+
+===== [assistant] =====
+<badge color="success">Correct answer: Option 1</badge>
+
+**Rational (inverse proportion).**
+
+The number of workers × time taken remains constant:
+
+\[
+xy=k
+\]
+
+===== [user] =====
+###
+
+Using the same f(x) and g(x) from the previous question (f(x) = x^2 - 2 and g(x) = sqrt(x + 3)), what is the domain of f(g(x))?
+
+x > -3
+
+x >= -1
+
+All real numbers, since the simplified expression has no restrictions
+
+x >= -3
+
+===== [assistant] =====
+**Option 4: \(x \geq -3\)**
+
+Since \(g(x)=\sqrt{x+3}\), the expression requires:
+
+\[
+x+3\geq 0 \implies x\geq -3
+\]
+
+Therefore, the domain is \(\boxed{[-3,\infty)}\).
+
+---
+
+If you want, I can:
+
+- Explain pet ownership independence
+- Calculate visual height ratio example
+- Explain rational model from worker-time problem

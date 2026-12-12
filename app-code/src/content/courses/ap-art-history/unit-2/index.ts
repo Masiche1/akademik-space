@@ -6,6 +6,7 @@ export const unit2: Unit = {
   id: "apah-u2",
   code: "2",
   title: "Medieval and Renaissance Art",
-  description: "Christian medieval art and Renaissance naturalism — faith, humanism, and technique.",
+  description:
+    "Christian medieval art and Renaissance naturalism — faith, humanism, and technique.",
   lessons: [lesson21, lesson22],
 };

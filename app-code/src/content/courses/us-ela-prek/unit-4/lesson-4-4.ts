@@ -30,10 +30,14 @@ export const lesson44: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Question words", statement: "Who=person, What=thing/action, Where=place, When=time." },
+          {
+            name: "Question words",
+            statement: "Who=person, What=thing/action, Where=place, When=time.",
+          },
         ],
         workedExample: {
-          problem: "Story: 'A cat sleeps on the mat.' Question: 'Where is the cat?'",
+          problem:
+            "Story: 'A cat sleeps on the mat.' Question: 'Where is the cat?'",
           solution: "The cat is **on the mat** — that answers 'where'.",
         },
       },
@@ -44,47 +48,45 @@ export const lesson44: Lesson = {
           totalMarks: 1,
           stem: "'Who' questions ask about...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a place"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a person or animal"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a time"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a thing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a place",
+              },
+              {
+                id: "b",
+                text: "a person or animal",
+              },
+              {
+                id: "c",
+                text: "a time",
+              },
+              {
+                id: "d",
+                text: "a thing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "'Who' asks about a person or animal."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Who' asks about a person or animal.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Person or animal**",
-          "commonErrors": [
-                    "Confuses with 'where'."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "'Who' asks about a person or animal.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Who' asks about a person or animal.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Person or animal**",
+            commonErrors: ["Confuses with 'where'."],
+          },
         },
         {
           id: "epk-u4-answer-questions-q2",
@@ -92,47 +94,45 @@ export const lesson44: Lesson = {
           totalMarks: 1,
           stem: "'Where' questions ask about...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a person"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a place"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a time"
-                    },
-                    {
-                              "id": "d",
-                              "text": "an action"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a person",
+              },
+              {
+                id: "b",
+                text: "a place",
+              },
+              {
+                id: "c",
+                text: "a time",
+              },
+              {
+                id: "d",
+                text: "an action",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "'Where' asks about a place."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Where' asks about a place.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**A place**",
-          "commonErrors": [
-                    "Confuses with 'who'."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "'Where' asks about a place.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Where' asks about a place.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**A place**",
+            commonErrors: ["Confuses with 'who'."],
+          },
         },
         {
           id: "epk-u4-answer-questions-q3",
@@ -140,29 +140,26 @@ export const lesson44: Lesson = {
           totalMarks: 1,
           stem: "Story: 'The dog runs in the park.' Answer: 'Where does the dog run?'",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Answer questions",
-                              "statement": "Where = place: in the park."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Answers 'in the park'.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**In the park**",
-          "commonErrors": [
-                    "Wrong answer.",
-                    "Cannot answer."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Answer questions",
+                statement: "Where = place: in the park.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Answers 'in the park'.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**In the park**",
+            commonErrors: ["Wrong answer.", "Cannot answer."],
+          },
         },
         {
           id: "epk-u4-answer-questions-q4",
@@ -170,47 +167,45 @@ export const lesson44: Lesson = {
           totalMarks: 1,
           stem: "'When' questions ask about...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a place"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a person"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a time"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a thing"
-                    }
-          ],
-          "correctChoiceId": "c"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a place",
+              },
+              {
+                id: "b",
+                text: "a person",
+              },
+              {
+                id: "c",
+                text: "a time",
+              },
+              {
+                id: "d",
+                text: "a thing",
+              },
+            ],
+            correctChoiceId: "c",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "'When' asks about a time."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'When' asks about a time.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**A time**",
-          "commonErrors": [
-                    "Confuses with 'where'."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "'When' asks about a time.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'When' asks about a time.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**A time**",
+            commonErrors: ["Confuses with 'where'."],
+          },
         },
         {
           id: "epk-u4-answer-questions-q5",
@@ -218,178 +213,175 @@ export const lesson44: Lesson = {
           totalMarks: 2,
           stem: "Story: 'A girl named Mia finds a red ball in the yard.' Answer: Who? What? Where?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Answer questions",
-                              "statement": "Who=Mia, What=red ball, Where=yard."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Answers 'who' = Mia.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Answers 'what' = red ball and 'where' = yard.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Who: Mia; What: red ball; Where: yard**",
-          "commonErrors": [
-                    "Wrong answers.",
-                    "Cannot answer."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Answer questions",
+                statement: "Who=Mia, What=red ball, Where=yard.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Answers 'who' = Mia.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Answers 'what' = red ball and 'where' = yard.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Who: Mia; What: red ball; Where: yard**",
+            commonErrors: ["Wrong answers.", "Cannot answer."],
+          },
         },
         {
           id: "epk-u4-answer-questions-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Question\" mean?",
+          stem: 'What does the word "Question" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Asks about a person or animal."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Something you ask to find out."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Asks about a thing or action."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Asks about a place."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Asks about a person or animal.",
+              },
+              {
+                id: "b",
+                text: "Something you ask to find out.",
+              },
+              {
+                id: "c",
+                text: "Asks about a thing or action.",
+              },
+              {
+                id: "d",
+                text: "Asks about a place.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Question\" means Something you ask to find out."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Question\" means Something you ask to find out.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Question** = Something you ask to find out.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Question" means Something you ask to find out.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Question" means Something you ask to find out.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Question** = Something you ask to find out.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "epk-u4-answer-questions-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Who\" mean?",
+          stem: 'What does the word "Who" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Asks about a thing or action."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Asks about a place."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Asks about a time."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Asks about a person or animal."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Asks about a thing or action.",
+              },
+              {
+                id: "b",
+                text: "Asks about a place.",
+              },
+              {
+                id: "c",
+                text: "Asks about a time.",
+              },
+              {
+                id: "d",
+                text: "Asks about a person or animal.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Who\" means Asks about a person or animal."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Who\" means Asks about a person or animal.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Who** = Asks about a person or animal.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Who" means Asks about a person or animal.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Who" means Asks about a person or animal.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Who** = Asks about a person or animal.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "epk-u4-answer-questions-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"What\" mean?",
+          stem: 'What does the word "What" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Asks about a place."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Asks about a thing or action."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Asks about a time."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Something you ask to find out."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Asks about a place.",
+              },
+              {
+                id: "b",
+                text: "Asks about a thing or action.",
+              },
+              {
+                id: "c",
+                text: "Asks about a time.",
+              },
+              {
+                id: "d",
+                text: "Something you ask to find out.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"What\" means Asks about a thing or action."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"What\" means Asks about a thing or action.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**What** = Asks about a thing or action.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"What" means Asks about a thing or action.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"What" means Asks about a thing or action.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**What** = Asks about a thing or action.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

@@ -1,4 +1,8 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "bio9-u4-lesson-4-2",
@@ -59,14 +63,40 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Adaptation and speciation",
+            figure: processFigure(
+              [
+                { title: "Variation", subtitle: "Population differs in traits", icon: "dna" },
+                { title: "Selection", subtitle: "Environment favors some variants", icon: "zap" },
+                { title: "Adaptation", subtitle: "Average trait shifts over generations", icon: "leaf" },
+                { title: "Speciation", subtitle: "Populations become reproductively isolated", icon: "globe" },
+              ],
+              { caption: "From variation to adaptation to speciation" },
+            ),
             body: "An **adaptation** is a heritable trait that has been favored by natural selection because it improves survival or reproduction in a given environment. Adaptations can be structural (a thick coat), behavioral (migration) or physiological (venom).\n\nA **species** is often defined as a group of organisms that can interbreed and produce fertile offspring. **Speciation** happens when populations become **reproductively isolated**:\n\n1. A population is split by a barrier (a mountain range, a river, an island). This is **geographic isolation**, and the process is **allopatric speciation**.\n2. Gene flow between the groups stops. Different environments favor different traits, and different mutations occur in each group.\n3. Over many generations the groups diverge so much that they can no longer interbreed successfully. Differences in mating time, courtship, or chromosomes keep them separate even if the barrier disappears.",
           },
           {
             heading: "Genetic drift",
+            figure: processFigure(
+              [
+                { title: "Large population", subtitle: "Allele frequencies stable", icon: "network" },
+                { title: "Bottleneck / founder event", subtitle: "Sudden drop in numbers", icon: "repeat" },
+                { title: "Chance changes", subtitle: "Frequencies shift by luck, not selection", icon: "zap" },
+                { title: "Drift", subtitle: "Strongest in small populations", icon: "check-circle" },
+              ],
+              { caption: "Genetic drift: random change in allele frequencies, especially in small populations" },
+            ),
             body: "**Genetic drift** is a change in allele frequencies caused by **chance** events, not by fitness. Drift is much stronger in **small** populations because random sampling of alleles has a bigger effect.\n\n- **Bottleneck effect**: a disaster sharply reduces a population. The survivors' alleles may not represent the original population, and some alleles can be lost.\n- **Founder effect**: a few individuals start a new population, carrying only a sample of the original alleles.\n\nDrift can make a harmful allele common or remove a useful one, and it reduces genetic variation.",
           },
           {
             heading: "Gene flow",
+            figure: processFigure(
+              [
+                { title: "Migration", subtitle: "Individuals move between populations", icon: "globe" },
+                { title: "Gametes spread", subtitle: "New alleles enter the gene pool", icon: "dna" },
+                { title: "Frequencies change", subtitle: "Populations become more similar", icon: "repeat" },
+              ],
+              { caption: "Gene flow mixes alleles between populations" },
+            ),
             body: "**Gene flow** is the movement of alleles between populations through migration and breeding. It makes populations **more similar** and adds new alleles to a population. Barriers that stop gene flow allow populations to diverge. Other sources of change are mutation, natural selection and non-random mating.",
           },
         ],
@@ -90,6 +120,14 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "A population of 50 diploid lizards has 40 copies of allele $R$ out of 100 gene copies. A storm leaves 5 survivors with 6 copies of $R$ out of 10 gene copies. Calculate the allele frequency before and after, and name the effect.",
+          figure: acctTable(
+            ["Stage", "Copies of R", "Total copies", "Frequency"],
+            [
+              ["Before storm", "40", "100", "0.40"],
+              ["After storm", "6", "10", "0.60"],
+            ],
+            { caption: "Allele frequency = copies of allele / total gene copies" },
+          ),
           solution:
             "Before: $\\dfrac{40}{100}=0.40$. After: $\\dfrac{6}{10}=0.60$. The frequency changed by chance because the population shrank suddenly, which is the bottleneck effect (a form of genetic drift).",
         },
@@ -378,14 +416,41 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "The Hardy-Weinberg equations",
+            figure: acctTable(
+              ["Genotype", "Frequency", "Meaning"],
+              [
+                ["AA", "p^2", "Homozygous dominant"],
+                ["Aa", "2pq", "Heterozygous carriers"],
+                ["aa", "q^2", "Homozygous recessive"],
+                ["Total", "p^2 + 2pq + q^2 = 1", "p + q = 1"],
+              ],
+              { caption: "Hardy-Weinberg genotype frequencies at equilibrium" },
+            ),
             body: "For a gene with two alleles, let $p$ be the frequency of the dominant allele and $q$ the frequency of the recessive allele.\n\n$$p+q=1$$\n\n$$p^2+2pq+q^2=1$$\n\nHere $p^2$ is the frequency of the homozygous dominant genotype, $2pq$ the heterozygous genotype and $q^2$ the homozygous recessive genotype. The equations describe a population **not evolving** (equilibrium). This requires: a very large population, random mating, no mutation, no migration (gene flow) and no natural selection. Real populations rarely meet all five, so a **change** in allele frequencies from one generation to the next shows that evolution is occurring.",
           },
           {
             heading: "Solving problems",
+            figure: processFigure(
+              [
+                { title: "Find q^2", subtitle: "q^2 = frequency of recessive homozygotes", icon: "calculator" },
+                { title: "Take roots", subtitle: "q = sqrt(q^2); p = 1 - q", icon: "zap" },
+                { title: "Compute 2pq", subtitle: "Heterozygote frequency = 2 x p x q", icon: "check-circle" },
+              ],
+              { caption: "Steps for a Hardy-Weinberg calculation" },
+            ),
             body: "Start from what you can observe. Recessive individuals show the recessive phenotype, and they are the only ones whose genotype is known, so their frequency equals $q^2$.\n\n1. Find $q^2$ (the proportion showing the recessive trait).\n2. Take the square root to get $q$.\n3. Find $p=1-q$.\n4. Calculate $2pq$ for carriers, or $p^2$ for homozygous dominant.\n5. Multiply a frequency by the population size to get a number of individuals.\n\nGive frequencies as decimals between 0 and 1 (or as percents if asked).",
           },
           {
             heading: "Antibiotic resistance",
+            figure: processFigure(
+              [
+                { title: "Variation", subtitle: "A few bacteria carry resistance alleles", icon: "dna" },
+                { title: "Antibiotic applied", subtitle: "Susceptible bacteria killed", icon: "zap" },
+                { title: "Resistant survive", subtitle: "They reproduce and pass on alleles", icon: "repeat" },
+                { title: "Resistance spreads", subtitle: "Frequency of resistance rises", icon: "check-circle" },
+              ],
+              { caption: "Antibiotic resistance is natural selection in bacteria" },
+            ),
             body: "Bacteria reproduce quickly, and mutations sometimes produce an allele that makes a bacterium resistant to an antibiotic. This is natural selection:\n\n- Variation: a few bacteria in a large population carry a resistance allele.\n- Selection: the antibiotic kills the susceptible bacteria, but resistant ones survive.\n- Inheritance: the survivors reproduce, and bacteria can also pass resistance genes to others.\n- Result: the **resistance allele frequency rises** in the population.\n\nThe antibiotic does not cause the mutation. It only selects for resistant bacteria that were already present. Misuse, such as not finishing a course or using antibiotics for viral infections, increases selection pressure.",
           },
         ],
@@ -401,6 +466,16 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "In a population at Hardy-Weinberg equilibrium, 9% of the flowers are white (recessive, $aa$). Find $q$, $p$, and the percent of flowers that are heterozygous.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Frequency of aa (q^2)", "0.09"],
+              ["q = sqrt(q^2)", "0.3"],
+              ["p = 1 - q", "0.7"],
+              ["2pq (heterozygotes)", "0.42 = 42%"],
+            ],
+            { caption: "Hardy-Weinberg worked calculation" },
+          ),
           solution:
             "$q^2=0.09$, so $q=\\sqrt{0.09}=0.3$. Then $p=1-0.3=0.7$. Heterozygous frequency $=2pq=2\\times0.7\\times0.3=0.42$, so 42% of the flowers are heterozygous. Check: $p^2=0.49$, and $0.49+0.42+0.09=1$.",
         },
@@ -680,6 +755,62 @@ export const lesson42: Lesson = {
             ],
             examinerNote:
               "(a) 120/400 oe. (b) Allow ecf from (a). (c) B1 each; reject 'no evolution'. (d) Reject 'bacteria adapt / build up immunity'.",
+          },
+        },
+        {
+          id: "bio9-u4-hardy-weinberg-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows genotype frequencies in a population at Hardy-Weinberg equilibrium.\n\nUsing the figure, calculate the frequency of the recessive allele (q) in the population.",
+          figure: acctTable(
+            ["Genotype", "Frequency"],
+            [
+              ["AA", "0.36"],
+              ["Aa", "0.48"],
+              ["aa", "0.16"],
+            ],
+            { caption: "Genotype frequencies: aa frequency = q^2" },
+          ),
+          response: {
+            type: "numeric",
+            parts: [{ label: "q", answer: 0.4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Hardy-Weinberg",
+                statement:
+                  "At equilibrium, genotype frequencies are p^2 + 2pq + q^2 = 1, where q^2 is the frequency of the recessive homozygote aa.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the aa frequency from the figure; this equals q^2.",
+                working: "q^2=0.16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Take the square root to find q.",
+                working: "q=\\sqrt{0.16}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "q=0.4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "q = 0.4",
+            commonErrors: [
+              "Giving 0.16 (the aa frequency) instead of its square root.",
+              "Counting aa alleles wrongly (each aa plant has two copies).",
+            ],
+            examinerNote: "M1 q^2 = 0.16. M1 sqrt. A1 0.4. Allow 0.40.",
           },
         },
       ],

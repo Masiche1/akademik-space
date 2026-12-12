@@ -10,6 +10,7 @@ export const unit1: Unit = {
   id: "satp-u1",
   code: "1",
   title: "Test-Day Strategy",
-  description: "Time management, question order, guessing strategy, and exam-day preparation.",
+  description:
+    "Time management, question order, guessing strategy, and exam-day preparation.",
   lessons: [lesson11, lesson12, lesson13, lesson14, lesson15, lesson16],
 };

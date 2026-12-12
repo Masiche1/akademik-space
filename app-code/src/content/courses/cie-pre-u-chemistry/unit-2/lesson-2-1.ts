@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure, labeledFigure, sRect } from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "cipuc-u2-lesson-2-1",
@@ -48,14 +49,79 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Classification and isomerism",
+            figure: acctTable(
+              ["Series", "General formula", "Functional group", "Example"],
+              [
+                ["Alkane", "CₙH₂ₙ₊₂", "C–C single bonds", "methane"],
+                ["Alkene", "CₙH₂ₙ", "C=C", "ethene"],
+                ["Alcohol", "CₙH₂ₙ₊₁OH", "–OH", "ethanol"],
+                ["Carboxylic acid", "CₙH₂ₙO₂", "–COOH", "ethanoic acid"],
+                ["Ester", "CₙH₂ₙO₂", "–COO–", "ethyl ethanoate"],
+                ["Aldehyde/ketone", "CₙH₂ₙO", "C=O", "ethanal/propanone"],
+                ["Amine", "CₙH₂ₙ₊₃N", "–NH₂", "ethylamine"],
+              ],
+              {
+                title: "Homologous series",
+                caption:
+                  "Each series shares a functional group and general formula, differing by CH₂ units. Isomers share a molecular formula but differ in structure.",
+              },
+            ),
             body: "Organic compounds are classified by functional group: **alkanes** (C–C single bonds, general formula CₙH₂ₙ₊₂ — unreactive, free-radical substitution with halogens in UV), **alkenes** (C=C, CₙH₂ₙ — addition reactions: bromine water decolourises, hydrogenation, hydration), **alcohols** (–OH), **carboxylic acids** (–COOH), **esters** (–COO–), **aldehydes/ketones** (C=O), **amines** (–NH₂). Isomerism: structural (different connectivity — butane vs 2-methylpropane), positional (functional group position differs — propan-1-ol vs propan-2-ol), E/Z (restricted C=C rotation), optical (chiral centres — non-superimposable mirror images).",
           },
           {
             heading: "Characteristic reactions",
+            figure: processFigure(
+              [
+                {
+                  title: "Alkene + Br₂",
+                  subtitle: "addition → dibromoalkane",
+                  icon: "flask",
+                },
+                {
+                  title: "1° alcohol",
+                  subtitle: "→ aldehyde → carboxylic acid",
+                  icon: "flask-conical",
+                },
+                {
+                  title: "Acid + alcohol",
+                  subtitle: "→ ester + water",
+                  icon: "atom",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Characteristic reactions by functional group: alkenes undergo addition, primary alcohols oxidise stepwise, acids esterify with alcohols.",
+              },
+            ),
             body: "Alkenes: electrophilic addition — Br₂ adds across C=C (bromine water test), H₂/Ni → alkane, steam/H₃PO₄ → alcohol. Alcohols: primary → aldehyde → carboxylic acid on oxidation (K₂Cr₂O₇/H₂SO₄); secondary → ketone; tertiary resistant. Carboxylic acids: react with carbonates → CO₂, with alcohols → esters (conc. H₂SO₄ catalyst), with bases → salts. Aldehydes: reduce to primary alcohols (NaBH₄), oxidise to acids; Tollens' and Fehling's tests distinguish aldehydes from ketones. Amines: basic — react with acids to form salts.",
           },
           {
             heading: "Reaction mechanisms",
+            figure: processFigure(
+              [
+                {
+                  title: "H⁺ attacks π bond",
+                  subtitle: "electrophile adds to CH₂ end",
+                  icon: "atom",
+                },
+                {
+                  title: "Carbocation",
+                  subtitle: "secondary C⁺ — more stable",
+                  icon: "atom",
+                },
+                {
+                  title: "Br⁻ attacks",
+                  subtitle: "→ 2-bromopropane",
+                  icon: "flask",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Electrophilic addition to propene: H⁺ adds first to give the more stable carbocation (Markovnikov), then the nucleophile attacks.",
+              },
+            ),
             body: "Electrophilic addition (alkenes): electrophile (δ+ end of H–Br or Br₂) attacks π bond → carbocation intermediate → nucleophile attacks → product. Markovnikov's rule: H adds to carbon with more H's, giving more stable carbocation. Nucleophilic substitution (halogenoalkanes): OH⁻/NH₃ attack δ+ carbon, displacing halide — SN1 (via carbocation, tertiary favoured) vs SN2 (concerted backside attack, primary favoured). Elimination competes with substitution with alcoholic KOH.",
           },
         ],
@@ -73,6 +139,25 @@ export const lesson21: Lesson = {
         ],
         workedExample: {
           problem: "What happens when propene reacts with bromine water?",
+          figure: processFigure(
+            [
+              {
+                title: "CH₃CH=CH₂ + Br₂",
+                subtitle: "orange bromine water",
+                icon: "flask",
+              },
+              {
+                title: "CH₃CHBrCH₂Br",
+                subtitle: "1,2-dibromopropane — colourless",
+                icon: "flask-conical",
+              },
+            ],
+            {
+              layout: "row",
+              caption:
+                "Electrophilic addition across the C=C bond decolourises bromine water.",
+            },
+          ),
           solution:
             "Electrophilic addition: Br₂ adds across the C=C → 1,2-dibromopropane; orange bromine water is decolourised.",
         },
@@ -187,6 +272,30 @@ export const lesson21: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Describe the mechanism of the reaction between propene and HBr, naming the product.",
+          figure: processFigure(
+            [
+              {
+                title: "CH₂=CHCH₃ + HBr",
+                subtitle: "H⁺ (δ+) adds to CH₂ end",
+                icon: "atom",
+              },
+              {
+                title: "CH₃–C⁺H–CH₃",
+                subtitle: "secondary carbocation",
+                icon: "atom",
+              },
+              {
+                title: "CH₃CHBrCH₃",
+                subtitle: "2-bromopropane (Br⁻ attack)",
+                icon: "flask",
+              },
+            ],
+            {
+              layout: "row",
+              caption:
+                "Markovnikov addition: H goes to the carbon with more H atoms, giving the more stable secondary carbocation.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -274,8 +383,7 @@ export const lesson21: Lesson = {
               {
                 kind: "formula",
                 name: "Relative molecular mass",
-                statement:
-                  "$M_r = \\sum (A_r \\times \\text{atom count})$.",
+                statement: "$M_r = \\sum (A_r \\times \\text{atom count})$.",
               },
             ],
             steps: [
@@ -367,6 +475,18 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "How many structural isomers have the molecular formula C₄H₁₀?",
+          figure: acctTable(
+            ["Isomer", "Condensed structure", "Skeleton"],
+            [
+              ["Butane", "CH₃CH₂CH₂CH₃", "unbranched chain"],
+              ["2-methylpropane", "CH₃CH(CH₃)CH₃", "branched chain"],
+            ],
+            {
+              title: "C₄H₁₀ isomers",
+              caption:
+                "Same molecular formula, different carbon skeletons — count every distinct connectivity.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Isomers", answer: 2 }],
@@ -476,6 +596,18 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "0.10 mol of ethene reacts completely with bromine to form 1,2-dibromoethane, C₂H₄Br₂. Calculate the mass of product formed. ($M_r(C_2H_4Br_2) = 188$)",
+          figure: acctTable(
+            ["Step", "Calculation", "Result"],
+            [
+              ["Mole ratio C₂H₄ : C₂H₄Br₂", "1 : 1 (addition)", "—"],
+              ["n(product)", "0.10 mol", "0.10 mol"],
+              ["m = n × M_r", "0.10 × 188", "18.8 g"],
+            ],
+            {
+              title: "Mole calculation",
+              caption: "One mole of alkene gives one mole of dibromoalkane.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Mass", answer: 18.8, unit: "g" }],
@@ -548,7 +680,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The molecule must contain an –OH group" },
-              { id: "b", text: "The molecule must have a branched carbon chain" },
+              {
+                id: "b",
+                text: "The molecule must have a branched carbon chain",
+              },
               {
                 id: "c",
                 text: "The molecule must contain at least one C–C single bond",
@@ -594,8 +729,7 @@ export const lesson21: Lesson = {
               {
                 kind: "formula",
                 name: "Relative molecular mass",
-                statement:
-                  "$M_r = 2(12) + 6(1) + 16 = 46$ for C$_2$H$_6$O.",
+                statement: "$M_r = 2(12) + 6(1) + 16 = 46$ for C$_2$H$_6$O.",
               },
             ],
             steps: [
@@ -639,6 +773,100 @@ export const lesson21: Lesson = {
               },
             ],
             finalAnswer: "44 g",
+          },
+        },
+        {
+          id: "ciepuc-u2-org-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows three compounds, all with molecular formula C₃H₈O. (a) Confirm that all three are isomers of each other. (b) Name each compound. (c) State which compound is a functional group isomer of the other two, and name its functional group.",
+          figure: labeledFigure({
+            width: 540,
+            height: 130,
+            shapes: [
+              sRect(15, 35, 150, 60, {
+                fill: "#f1f5f9",
+                stroke: "#334155",
+                strokeWidth: 2,
+                rx: 8,
+              }),
+              sRect(195, 35, 150, 60, {
+                fill: "#f1f5f9",
+                stroke: "#334155",
+                strokeWidth: 2,
+                rx: 8,
+              }),
+              sRect(375, 35, 150, 60, {
+                fill: "#f1f5f9",
+                stroke: "#334155",
+                strokeWidth: 2,
+                rx: 8,
+              }),
+            ],
+            labels: [
+              { text: "CH₃CH₂CH₂OH", at: [90, 60], anchor: "middle" },
+              { text: "CH₃CH(OH)CH₃", at: [270, 60], anchor: "middle" },
+              { text: "CH₃OCH₂CH₃", at: [450, 60], anchor: "middle" },
+              {
+                text: "Compound A",
+                at: [90, 22],
+                anchor: "middle",
+              },
+              {
+                text: "Compound B",
+                at: [270, 22],
+                anchor: "middle",
+              },
+              {
+                text: "Compound C",
+                at: [450, 22],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Three different structures, all C₃H₈O — read the condensed formulae from the figure.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Isomerism",
+                statement:
+                  "Isomers share a molecular formula but differ in structure — structural (chain, positional) or functional group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) All three have the same molecular formula C₃H₈O but different connectivities → they are isomers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) A = propan-1-ol (primary alcohol); B = propan-2-ol (secondary alcohol); C = methoxyethane (an ether).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A and B are positional isomers — same –OH group on different carbons; C contains an ether linkage (C–O–C) instead.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) C (methoxyethane) is the functional group isomer — it has an ether group while A and B have the alcohol –OH group.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Yes — same formula, different structures (b) propan-1-ol, propan-2-ol, methoxyethane (c) methoxyethane — ether vs alcohol",
+            commonErrors: [
+              "Calling A and B functional group isomers — they are positional isomers because both contain –OH.",
+            ],
           },
         },
       ],

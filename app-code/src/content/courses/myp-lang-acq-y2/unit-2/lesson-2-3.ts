@@ -12,17 +12,35 @@ export const lesson23: Lesson = {
     "Criterion B: Reading",
   ],
   vocabulary: [
-    { term: "Past simple", definition: "The tense for finished actions: 'I played football yesterday.'" },
-    { term: "Going to", definition: "Used for plans and intentions: 'I am going to visit my grandma.'" },
-    { term: "Yesterday", definition: "The day before today — used with past simple." },
-    { term: "Tomorrow", definition: "The day after today — used with future plans." },
-    { term: "Last week", definition: "The week before this one — used with past simple." },
+    {
+      term: "Past simple",
+      definition:
+        "The tense for finished actions: 'I played football yesterday.'",
+    },
+    {
+      term: "Going to",
+      definition:
+        "Used for plans and intentions: 'I am going to visit my grandma.'",
+    },
+    {
+      term: "Yesterday",
+      definition: "The day before today — used with past simple.",
+    },
+    {
+      term: "Tomorrow",
+      definition: "The day after today — used with future plans.",
+    },
+    {
+      term: "Last week",
+      definition: "The week before this one — used with past simple.",
+    },
   ],
   concepts: [
     {
       id: "mla2-u2-past-simple-speaking",
       title: "Talking about the past",
-      skill: "Use the past simple to talk about what you did yesterday, last week or at the weekend.",
+      skill:
+        "Use the past simple to talk about what you did yesterday, last week or at the weekend.",
       lesson: {
         sections: [
           {
@@ -39,11 +57,17 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Past simple", statement: "Verb + ed (regular) / irregular form; did for questions; didn't for negatives" },
+          {
+            name: "Past simple",
+            statement:
+              "Verb + ed (regular) / irregular form; did for questions; didn't for negatives",
+          },
         ],
         workedExample: {
-          problem: "Write about your last weekend in two sentences using past simple.",
-          solution: "'On Saturday I went to the beach with my family. We ate ice cream and played in the sand.'",
+          problem:
+            "Write about your last weekend in two sentences using past simple.",
+          solution:
+            "'On Saturday I went to the beach with my family. We ate ice cream and played in the sand.'",
         },
       },
       questions: [
@@ -64,10 +88,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular past forms", statement: "'Go' is irregular: go → went." },
+              {
+                kind: "convention",
+                name: "Irregular past forms",
+                statement: "'Go' is irregular: go → went.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'go' past simple is 'went'.", working: "went", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'go' past simple is 'went'.",
+                working: "went",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** went",
             commonErrors: ["Choosing 'goed' — 'go' is irregular."],
@@ -82,14 +115,32 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past simple questions", statement: "Did + subject + base verb; main verb returns to base form." },
+              {
+                kind: "convention",
+                name: "Past simple questions",
+                statement:
+                  "Did + subject + base verb; main verb returns to base form.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Did you go to the park yesterday?'", working: "Did you go to the park yesterday?", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct punctuation and 'did' auxiliary.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Did you go to the park yesterday?'",
+                working: "Did you go to the park yesterday?",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct punctuation and 'did' auxiliary.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Did you go to the park yesterday?",
-            commonErrors: ["'Did you went' — main verb must be base form 'go'."],
+            commonErrors: [
+              "'Did you went' — main verb must be base form 'go'.",
+            ],
             examinerNote: "Did + base verb is essential.",
           },
         },
@@ -101,16 +152,44 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Past narrative", statement: "Past simple verbs + time expressions + sequence." },
+              {
+                kind: "skill",
+                name: "Past narrative",
+                statement: "Past simple verbs + time expressions + sequence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — three sentences about real weekend activities.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — past simple forms correct (regular -ed and irregulars).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — time words used (yesterday/last/on Saturday).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct punctuation and spelling.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — three sentences about real weekend activities.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — past simple forms correct (regular -ed and irregulars).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — time words used (yesterday/last/on Saturday).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct punctuation and spelling.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Three correct past-simple sentences about the weekend.",
-            commonErrors: ["Mixing present and past ('I play... then I went').", "'I goed' errors."],
+            finalAnswer:
+              "Three correct past-simple sentences about the weekend.",
+            commonErrors: [
+              "Mixing present and past ('I play... then I went').",
+              "'I goed' errors.",
+            ],
             examinerNote: "Must be consistently past tense.",
           },
         },
@@ -120,27 +199,97 @@ export const lesson23: Lesson = {
           totalMarks: 8,
           stem: "Write and then 'perform' a short talk about your last holiday or a special day.",
           parts: [
-            { label: "a", prompt: "Write 4-5 sentences in past simple about what happened.", marks: 3 },
-            { label: "b", prompt: "Use at least two irregular past verbs (went, ate, saw, had, etc.).", marks: 2 },
-            { label: "c", prompt: "Check: all verbs in past form, correct irregulars, capitals and full stops.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write 4-5 sentences in past simple about what happened.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Use at least two irregular past verbs (went, ate, saw, had, etc.).",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check: all verbs in past form, correct irregulars, capitals and full stops.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past narrative accuracy", statement: "Consistent past simple, correct irregulars, time expressions." },
+              {
+                kind: "convention",
+                name: "Past narrative accuracy",
+                statement:
+                  "Consistent past simple, correct irregulars, time expressions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — 4-5 sentences telling a real event.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — all verbs in correct past form.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — clear sequence of events.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — at least two correct irregular past forms.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — irregulars spelled correctly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check for tense consistency completed.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final version has correct capitals/full stops.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — reads like a natural spoken recount.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — 4-5 sentences telling a real event.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — all verbs in correct past form.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — clear sequence of events.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — at least two correct irregular past forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — irregulars spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check for tense consistency completed.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final version has correct capitals/full stops.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — reads like a natural spoken recount.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "4-5 sentence past recount + two irregulars + correct check.",
-            commonErrors: ["Tense slips into present.", "Wrong irregular forms ('eated', 'goed')."],
+            finalAnswer:
+              "4-5 sentence past recount + two irregulars + correct check.",
+            commonErrors: [
+              "Tense slips into present.",
+              "Wrong irregular forms ('eated', 'goed').",
+            ],
             examinerNote: "Irregular verbs must be correct, not just present.",
           },
         },
@@ -161,10 +310,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular past forms", statement: "'Eat' is irregular: eat → ate." },
+              {
+                kind: "convention",
+                name: "Irregular past forms",
+                statement: "'Eat' is irregular: eat → ate.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — past simple of 'eat' is 'ate'.", working: "ate", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — past simple of 'eat' is 'ate'.",
+                working: "ate",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** ate",
             commonErrors: ["Choosing 'eated' — 'eat' is irregular."],
@@ -188,10 +347,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past simple", statement: "Past simple = finished actions with -ed or irregular forms + past time words." },
+              {
+                kind: "convention",
+                name: "Past simple",
+                statement:
+                  "Past simple = finished actions with -ed or irregular forms + past time words.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'played' + 'yesterday' = past simple.", working: "I played football yesterday.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'played' + 'yesterday' = past simple.",
+                working: "I played football yesterday.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** I played football yesterday.",
             commonErrors: ["Choosing present or future forms."],
@@ -215,10 +385,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "did + base form", statement: "After 'did' the main verb returns to base form: 'Did you go?'" },
+              {
+                kind: "convention",
+                name: "did + base form",
+                statement:
+                  "After 'did' the main verb returns to base form: 'Did you go?'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'did you go' uses base form correctly.", working: "Did you go to school?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'did you go' uses base form correctly.",
+                working: "Did you go to school?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Did you go to school?",
             commonErrors: ["'Did you went' — keeping the past form after did."],
@@ -233,11 +414,26 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular past", statement: "see → saw (irregular)." },
+              {
+                kind: "convention",
+                name: "Irregular past",
+                statement: "see → saw (irregular).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct past form 'saw'.", working: "saw", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — complete sentence with past time word.", working: "I saw ... yesterday.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — correct past form 'saw'.",
+                working: "saw",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — complete sentence with past time word.",
+                working: "I saw ... yesterday.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'I saw a great film yesterday.'",
             commonErrors: ["'I seed' or 'I sawed' — see is irregular."],
@@ -264,11 +460,27 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in spoken texts", statement: "Times and durations are key details in spoken English." },
+              {
+                kind: "skill",
+                name: "Numbers in spoken texts",
+                statement:
+                  "Times and durations are key details in spoken English.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'stayed for three hours'.", working: "3", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — 'walked ... for one hour'.", working: "1", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — 'stayed for three hours'.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'walked ... for one hour'.",
+                working: "1",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 3 (b) 1",
             commonErrors: ["Swapping Saturday and Sunday details."],
@@ -289,16 +501,43 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Past narrative comprehension", statement: "Events, details and feelings are tracked through a past recount." },
+              {
+                kind: "skill",
+                name: "Past narrative comprehension",
+                statement:
+                  "Events, details and feelings are tracked through a past recount.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — bought a book and flowers.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — party at 'our house'.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — 'best party ever' = very happy/proud.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion C: Speaking — all three answers given clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — bought a book and flowers.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Criterion A: Listening — party at 'our house'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'best party ever' = very happy/proud.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — all three answers given clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "A book and flowers; at their house; very happy ('best party ever').",
-            commonErrors: ["Saying 'a cake' was bought — cake was at the party, not bought by writer."],
+            finalAnswer:
+              "A book and flowers; at their house; very happy ('best party ever').",
+            commonErrors: [
+              "Saying 'a cake' was bought — cake was at the party, not bought by writer.",
+            ],
             examinerNote: "All three parts needed.",
           },
         },
@@ -308,25 +547,84 @@ export const lesson23: Lesson = {
           totalMarks: 6,
           stem: "Write about your last birthday or a special family day for a class 'Memory Book'.",
           parts: [
-            { label: "a", prompt: "Write three sentences in past simple about what happened.", marks: 2 },
-            { label: "b", prompt: "Use at least one irregular past verb (went, ate, saw, had, etc.).", marks: 2 },
-            { label: "c", prompt: "Check: all verbs in past form, correct irregulars, capitals and full stops.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write three sentences in past simple about what happened.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Use at least one irregular past verb (went, ate, saw, had, etc.).",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check: all verbs in past form, correct irregulars, capitals and full stops.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past narrative accuracy", statement: "Consistent past simple, correct irregulars, time expressions." },
+              {
+                kind: "convention",
+                name: "Past narrative accuracy",
+                statement:
+                  "Consistent past simple, correct irregulars, time expressions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three real sentences about the event.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — clear sequence of events.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — at least one correct irregular past form.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — irregular spelled correctly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check for tense consistency.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — final version reads clearly.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — three real sentences about the event.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — clear sequence of events.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — at least one correct irregular past form.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — irregular spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check for tense consistency.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — final version reads clearly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Three past-simple sentences + one irregular + correct check.",
-            commonErrors: ["Tense slips into present.", "'eated'/'goed' errors."],
+            finalAnswer:
+              "Three past-simple sentences + one irregular + correct check.",
+            commonErrors: [
+              "Tense slips into present.",
+              "'eated'/'goed' errors.",
+            ],
             examinerNote: "Irregular verbs must be correct.",
           },
         },
@@ -347,10 +645,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past time words", statement: "Past simple pairs with yesterday, last night/week, ago." },
+              {
+                kind: "convention",
+                name: "Past time words",
+                statement:
+                  "Past simple pairs with yesterday, last night/week, ago.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'yesterday' is a past time marker.", working: "yesterday", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'yesterday' is a past time marker.",
+                working: "yesterday",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** yesterday",
             commonErrors: ["Choosing future or habitual time words."],
@@ -377,14 +686,32 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in spoken texts", statement: "Times and counts are key details in spoken English." },
+              {
+                kind: "skill",
+                name: "Numbers in spoken texts",
+                statement:
+                  "Times and counts are key details in spoken English.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'stayed for four hours'.", working: "4", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — 'visited three exhibitions'.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — 'stayed for four hours'.",
+                working: "4",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'visited three exhibitions'.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 4 (b) 3",
-            commonErrors: ["Answering 10 — that is arrival time, not hours stayed."],
+            commonErrors: [
+              "Answering 10 — that is arrival time, not hours stayed.",
+            ],
             examinerNote: "Accept 4 and 3.",
           },
         },
@@ -405,10 +732,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "didn't + base form", statement: "After 'didn't' the verb returns to base form." },
+              {
+                kind: "convention",
+                name: "didn't + base form",
+                statement: "After 'didn't' the verb returns to base form.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'didn't go' is correct.", working: "didn't go", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'didn't go' is correct.",
+                working: "didn't go",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** I didn't go to the party.",
             commonErrors: ["Keeping the past form after didn't."],
@@ -428,16 +764,23 @@ export const lesson23: Lesson = {
           stem: "For how many years did Grandpa work in the bakery? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 2 },
-            ],
+            parts: [{ label: "a", answer: 2 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in spoken texts", statement: "Durations are key details in spoken English." },
+              {
+                kind: "skill",
+                name: "Numbers in spoken texts",
+                statement: "Durations are key details in spoken English.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'for two years'.", working: "2", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — 'for two years'.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Answering 4 — that is his waking time."],
@@ -450,25 +793,87 @@ export const lesson23: Lesson = {
           totalMarks: 7,
           stem: "Write and then 'perform' a short talk about something interesting that happened to you last month.",
           parts: [
-            { label: "a", prompt: "Write four sentences in past simple about what happened.", marks: 2 },
-            { label: "b", prompt: "Use at least two irregular past verbs and one time expression (last week/month, on Saturday).", marks: 2 },
-            { label: "c", prompt: "Check: all verbs in past form, correct irregulars, capitals and full stops.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Write four sentences in past simple about what happened.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Use at least two irregular past verbs and one time expression (last week/month, on Saturday).",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check: all verbs in past form, correct irregulars, capitals and full stops.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past recount accuracy", statement: "Consistent past simple + irregulars + time expressions." },
+              {
+                kind: "convention",
+                name: "Past recount accuracy",
+                statement:
+                  "Consistent past simple + irregulars + time expressions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — four real sentences telling an event.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — all verbs in past form.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — two correct irregular past forms.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — time expression used correctly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check for tense consistency.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — capitals and full stops correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — reads like a natural spoken recount.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — four real sentences telling an event.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — all verbs in past form.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — two correct irregular past forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — time expression used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check for tense consistency.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — capitals and full stops correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — reads like a natural spoken recount.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Four past-simple sentences + two irregulars + time expression + correct check.",
+            finalAnswer:
+              "Four past-simple sentences + two irregulars + time expression + correct check.",
             commonErrors: ["Tense slips.", "Wrong irregulars."],
             examinerNote: "Irregular verbs must be correct.",
           },
@@ -478,7 +883,8 @@ export const lesson23: Lesson = {
     {
       id: "mla2-u2-going-to-plans",
       title: "Talking about plans with 'going to'",
-      skill: "Use 'going to' to talk about plans and intentions for the future.",
+      skill:
+        "Use 'going to' to talk about plans and intentions for the future.",
       lesson: {
         sections: [
           {
@@ -495,12 +901,19 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Going to", statement: "am/is/are going to + verb = plan/intention" },
-          { name: "Will", statement: "will + verb = quick decision/prediction" },
+          {
+            name: "Going to",
+            statement: "am/is/are going to + verb = plan/intention",
+          },
+          {
+            name: "Will",
+            statement: "will + verb = quick decision/prediction",
+          },
         ],
         workedExample: {
           problem: "Talk about your plan for this evening.",
-          solution: "'I am going to do my homework after dinner. Then I am going to watch a film.'",
+          solution:
+            "'I am going to do my homework after dinner. Then I am going to watch a film.'",
         },
       },
       questions: [
@@ -521,10 +934,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Going to form", statement: "am/is/are + going to + base verb." },
+              {
+                kind: "convention",
+                name: "Going to form",
+                statement: "am/is/are + going to + base verb.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I am going to visit' is correct.", working: "I am going to visit", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I am going to visit' is correct.",
+                working: "I am going to visit",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** I am going to visit my aunt.",
             commonErrors: ["Missing 'am' or adding '-ed' to the main verb."],
@@ -539,11 +962,24 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Future plans", statement: "am/is/are going to + verb + time expression." },
+              {
+                kind: "skill",
+                name: "Future plans",
+                statement: "am/is/are going to + verb + time expression.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — a real plan stated.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct going-to form and punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion C: Speaking — a real plan stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct going-to form and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'I am going to play football tomorrow.'",
             commonErrors: ["'I going to play' — missing 'am'."],
@@ -558,15 +994,40 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Going to agreement", statement: "I/we → am/are going to; he/she/it → is going to." },
+              {
+                kind: "convention",
+                name: "Going to agreement",
+                statement: "I/we → am/are going to; he/she/it → is going to.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I am going to visit my grandparents on Sunday.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'We are going to play football at the weekend.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — both sentences preserve the original meaning.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — correct punctuation and spelling.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I am going to visit my grandparents on Sunday.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'We are going to play football at the weekend.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — both sentences preserve the original meaning.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct punctuation and spelling.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(1) I am going to visit my grandparents on Sunday. (2) We are going to play football at the weekend.",
+            finalAnswer:
+              "(1) I am going to visit my grandparents on Sunday. (2) We are going to play football at the weekend.",
             commonErrors: ["'I are going' or 'we is going' — wrong agreement."],
             examinerNote: "Both sentences required for full marks.",
           },
@@ -577,27 +1038,95 @@ export const lesson23: Lesson = {
           totalMarks: 8,
           stem: "Make weekend plans with a partner — write the conversation.",
           parts: [
-            { label: "a", prompt: "Write two questions asking about plans (e.g. 'What are you going to do...?').", marks: 2 },
-            { label: "b", prompt: "Write two answers using 'going to' with correct agreement.", marks: 3 },
-            { label: "c", prompt: "Add one suggestion for something to do together using 'Let's...' or 'Why don't we...?'.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Write two questions asking about plans (e.g. 'What are you going to do...?').",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write two answers using 'going to' with correct agreement.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Add one suggestion for something to do together using 'Let's...' or 'Why don't we...?'.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Making plans", statement: "Questions + going-to answers + suggestion phrases." },
+              {
+                kind: "skill",
+                name: "Making plans",
+                statement: "Questions + going-to answers + suggestion phrases.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two correct going-to questions.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct question word order and question marks.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — two answers with real plans.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — am/is/are agreement correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct punctuation.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — natural suggestion ('Let's play football' / 'Why don't we go...?').", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — suggestion grammatically correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — the exchange sounds like a real plan-making conversation.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — two correct going-to questions.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct question word order and question marks.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — two answers with real plans.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — am/is/are agreement correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — correct punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — natural suggestion ('Let's play football' / 'Why don't we go...?').",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — suggestion grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — the exchange sounds like a real plan-making conversation.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "2 questions + 2 going-to answers + 1 suggestion.",
-            commonErrors: ["Questions without inversion ('You are going to...?')."],
+            commonErrors: [
+              "Questions without inversion ('You are going to...?').",
+            ],
             examinerNote: "Must read like a real conversation.",
           },
         },
@@ -618,10 +1147,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Going to form", statement: "am/is/are + going to + base verb." },
+              {
+                kind: "convention",
+                name: "Going to form",
+                statement: "am/is/are + going to + base verb.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'am going to visit' is correct.", working: "I am going to visit", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'am going to visit' is correct.",
+                working: "I am going to visit",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** I am going to visit my grandma.",
             commonErrors: ["Missing 'am' or adding -ed to the main verb."],
@@ -636,7 +1175,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "'Going to' = a plan; 'will' = a quick decision or prediction" },
+              {
+                id: "a",
+                text: "'Going to' = a plan; 'will' = a quick decision or prediction",
+              },
               { id: "b", text: "'Will' is only for hobbies" },
               { id: "c", text: "'Going to' is only for the past" },
               { id: "d", text: "They mean exactly the same thing" },
@@ -645,12 +1187,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Going to vs will", statement: "Going to = decided plan; will = quick decision/prediction." },
+              {
+                kind: "convention",
+                name: "Going to vs will",
+                statement:
+                  "Going to = decided plan; will = quick decision/prediction.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — the two forms have different uses.", working: "plan vs decision/prediction", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — the two forms have different uses.",
+                working: "plan vs decision/prediction",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** 'Going to' = a plan; 'will' = a quick decision or prediction",
+            finalAnswer:
+              "**(a)** 'Going to' = a plan; 'will' = a quick decision or prediction",
             commonErrors: ["Thinking they are interchangeable at all times."],
             examinerNote: "C1 for (b).",
           },
@@ -672,10 +1226,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Going to agreement", statement: "he/she/it → is going to; I → am; we/you/they → are." },
+              {
+                kind: "convention",
+                name: "Going to agreement",
+                statement:
+                  "he/she/it → is going to; I → am; we/you/they → are.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she is going to' is correct.", working: "She is going to", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'she is going to' is correct.",
+                working: "She is going to",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** She is going to study tonight.",
             commonErrors: ["'She are' — wrong agreement."],
@@ -690,13 +1255,27 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Future plans", statement: "am/is/are going to + verb + time expression." },
+              {
+                kind: "skill",
+                name: "Future plans",
+                statement: "am/is/are going to + verb + time expression.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — a real plan stated.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct going-to form and punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion C: Speaking — a real plan stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct going-to form and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I am going to visit my cousins at the weekend.'",
+            finalAnswer:
+              "e.g. 'I am going to visit my cousins at the weekend.'",
             commonErrors: ["'I going to visit' — missing 'am'."],
             examinerNote: "Must use going to for a plan.",
           },
@@ -721,14 +1300,31 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in spoken texts", statement: "Quantities are key details in spoken English." },
+              {
+                kind: "skill",
+                name: "Numbers in spoken texts",
+                statement: "Quantities are key details in spoken English.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'two weeks'.", working: "2", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — writer + 'my brother' = two people with named plans.", working: "2", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — 'two weeks'.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — writer + 'my brother' = two people with named plans.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 2 (b) 2",
-            commonErrors: ["Answering 3 for (b) — only writer and brother have named plans."],
+            commonErrors: [
+              "Answering 3 for (b) — only writer and brother have named plans.",
+            ],
             examinerNote: "Accept 2 and 2 (writer + brother).",
           },
         },
@@ -746,15 +1342,40 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Plans comprehension", statement: "Going-to statements for each day must be attributed to the right speaker." },
+              {
+                kind: "skill",
+                name: "Plans comprehension",
+                statement:
+                  "Going-to statements for each day must be attributed to the right speaker.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Tom: grandparents Saturday, football Sunday.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — Mia: homework Saturday, Tom's match Sunday.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — both days covered for both speakers.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion C: Speaking — plans explained clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Tom: grandparents Saturday, football Sunday.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — Mia: homework Saturday, Tom's match Sunday.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — both days covered for both speakers.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Criterion C: Speaking — plans explained clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Tom: grandparents Sat, football Sun. Mia: homework Sat, Tom's match Sun.",
+            finalAnswer:
+              "Tom: grandparents Sat, football Sun. Mia: homework Sat, Tom's match Sun.",
             commonErrors: ["Swapping the two speakers' plans."],
             examinerNote: "Speaker attribution must be correct.",
           },
@@ -765,25 +1386,82 @@ export const lesson23: Lesson = {
           totalMarks: 6,
           stem: "Write a short 'My Plans' poster text for your bedroom about what you are going to do this month.",
           parts: [
-            { label: "a", prompt: "Write three sentences about your plans using 'going to'.", marks: 2 },
-            { label: "b", prompt: "Use correct am/is/are agreement and at least one time expression.", marks: 2 },
-            { label: "c", prompt: "Check: correct forms, capitals, full stops and spelling.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write three sentences about your plans using 'going to'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Use correct am/is/are agreement and at least one time expression.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check: correct forms, capitals, full stops and spelling.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Plans writing", statement: "going to + base verb + time expressions with correct agreement." },
+              {
+                kind: "convention",
+                name: "Plans writing",
+                statement:
+                  "going to + base verb + time expressions with correct agreement.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three real plans stated.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — 'going to' used in every sentence.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — am/is/are agreement correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — time expression used.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check completed.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — final version reads clearly.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — three real plans stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'going to' used in every sentence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — am/is/are agreement correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — time expression used.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — self-check completed.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — final version reads clearly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Three going-to sentences + correct agreement + time expression + check.",
-            commonErrors: ["'I going to' missing 'am'.", "'I am going to visited' — past form used."],
+            finalAnswer:
+              "Three going-to sentences + correct agreement + time expression + check.",
+            commonErrors: [
+              "'I going to' missing 'am'.",
+              "'I am going to visited' — past form used.",
+            ],
             examinerNote: "All sentences must be future plans.",
           },
         },
@@ -804,10 +1482,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Going to questions", statement: "Questions invert: 'Are you going to...?'" },
+              {
+                kind: "convention",
+                name: "Going to questions",
+                statement: "Questions invert: 'Are you going to...?'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'are you going to' is correct inversion.", working: "Are you going to come?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'are you going to' is correct inversion.",
+                working: "Are you going to come?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** Are you going to come?",
             commonErrors: ["No inversion — statement order in a question."],
@@ -834,11 +1522,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in spoken texts", statement: "Counts and quantities are key details in spoken English." },
+              {
+                kind: "skill",
+                name: "Numbers in spoken texts",
+                statement:
+                  "Counts and quantities are key details in spoken English.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'three big plans'.", working: "3", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — 'twenty books'.", working: "20", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — 'three big plans'.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Criterion A: Listening — 'twenty books'.",
+                working: "20",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 3 (b) 20",
             commonErrors: ["Counting January and May as separate plans."],
@@ -862,13 +1565,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Suggestions", statement: "'Let's + verb' suggests doing something together." },
+              {
+                kind: "convention",
+                name: "Suggestions",
+                statement: "'Let's + verb' suggests doing something together.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Let's play football together' is a natural suggestion.", working: "Let's + verb", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Let's play football together' is a natural suggestion.",
+                working: "Let's + verb",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Let's play football together.",
-            commonErrors: ["Choosing a phrase that does not invite togetherness."],
+            commonErrors: [
+              "Choosing a phrase that does not invite togetherness.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -885,19 +1600,28 @@ export const lesson23: Lesson = {
           stem: "How many days will the students hike? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 2 },
-            ],
+            parts: [{ label: "a", answer: 2 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in spoken texts", statement: "Durations are key details in spoken English." },
+              {
+                kind: "skill",
+                name: "Numbers in spoken texts",
+                statement: "Durations are key details in spoken English.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'hike for two days'.", working: "2", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — 'hike for two days'.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Answering 10 or 2 teachers — question asks about hiking days."],
+            commonErrors: [
+              "Answering 10 or 2 teachers — question asks about hiking days.",
+            ],
             examinerNote: "Accept 2 only.",
           },
         },
@@ -907,27 +1631,93 @@ export const lesson23: Lesson = {
           totalMarks: 7,
           stem: "Write a short dialogue making weekend plans with a friend (4 turns).",
           parts: [
-            { label: "a", prompt: "Write two questions asking about plans using 'going to'.", marks: 2 },
-            { label: "b", prompt: "Write two answers with 'going to' and correct agreement.", marks: 2 },
-            { label: "c", prompt: "Add one suggestion using 'Let's...' or 'Why don't we...'.", marks: 1 },
-            { label: "d", prompt: "Check: question inversion, agreement, punctuation.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write two questions asking about plans using 'going to'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write two answers with 'going to' and correct agreement.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Add one suggestion using 'Let's...' or 'Why don't we...'.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Check: question inversion, agreement, punctuation.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Plan-making dialogue", statement: "Inverted questions + going-to answers + suggestion phrases." },
+              {
+                kind: "convention",
+                name: "Plan-making dialogue",
+                statement:
+                  "Inverted questions + going-to answers + suggestion phrases.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two real plan questions.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct question inversion.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — two answers with real plans.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — am/is/are agreement correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — natural suggestion phrase used.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — self-check completed.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion B: Reading — dialogue reads naturally.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — two real plan questions.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — correct question inversion.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — two answers with real plans.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — am/is/are agreement correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — natural suggestion phrase used.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion D: Writing — self-check completed.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion B: Reading — dialogue reads naturally.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "2 questions + 2 going-to answers + 1 suggestion + check.",
-            commonErrors: ["Questions without inversion.", "'I are going' agreement errors."],
+            finalAnswer:
+              "2 questions + 2 going-to answers + 1 suggestion + check.",
+            commonErrors: [
+              "Questions without inversion.",
+              "'I are going' agreement errors.",
+            ],
             examinerNote: "Must read like a real plan-making conversation.",
           },
         },

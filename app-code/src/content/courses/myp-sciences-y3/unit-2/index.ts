@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "myps3-u2",
   code: "2",
   title: "Living Things Extended",
-  description: "Use classification systems and dichotomous keys, describe variation and natural selection, explain photosynthesis and aerobic respiration with limiting factors and gas exchange, and describe organ systems, homeostasis and health impacts.",
+  description:
+    "Use classification systems and dichotomous keys, describe variation and natural selection, explain photosynthesis and aerobic respiration with limiting factors and gas exchange, and describe organ systems, homeostasis and health impacts.",
   lessons: [lesson21, lesson22, lesson23],
 };

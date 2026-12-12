@@ -8,6 +8,7 @@ export const unit2: Unit = {
   id: "ciealpsy-u2",
   code: "2",
   title: "Approaches and Psychopathology",
-  description: "Biological, behaviourist, cognitive, psychodynamic approaches; phobias, OCD, depression.",
+  description:
+    "Biological, behaviourist, cognitive, psychodynamic approaches; phobias, OCD, depression.",
   lessons: [lesson721, lesson722, lesson723, lesson724],
 };

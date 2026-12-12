@@ -66,6 +66,20 @@ export const lesson93: Lesson = {
         ],
         workedExample: {
           problem: "What is $15\\%$ of $60$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percent equation",
+                columns: ["Part", "Rate", "Base"],
+                rows: [
+                  ["$p$", "$0.15$", "$60$"],
+                  ["?", "$15\\%$", "$60$"],
+                ],
+              },
+            ],
+            caption: "$p = r \\times b$.",
+          },
           solution: "Part = rate × base = $0.15 \\times 60 = 9$.",
         },
       },
@@ -271,6 +285,102 @@ export const lesson93: Lesson = {
             commonErrors: ["In (c), multiplying instead of dividing."],
           },
         },
+        {
+          id: "m7-u9-percent-equation-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a percent equation. What is the value of $p$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percent equation",
+                columns: ["Part", "Rate", "Base"],
+                rows: [["$p$", "$25\\%$", "$80$"]],
+              },
+            ],
+            caption: "$p = r \\times b$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$p$", answer: 20 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent equation",
+                statement: "$p = r \\times b$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$p = 0.25 \\times 80 = 20$.",
+                working: "$20$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "$20$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$20$",
+            commonErrors: ["Using $25$ instead of $0.25$."],
+          },
+        },
+        {
+          id: "m7-u9-percent-equation-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "In the equation $p = r \\times b$, what does $b$ represent?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percent equation parts",
+                columns: ["Symbol", "Meaning"],
+                rows: [
+                  ["$p$", "part"],
+                  ["$r$", "rate (decimal)"],
+                  ["$b$", "base (whole)"],
+                ],
+              },
+            ],
+            caption: "Three quantities in every percent problem.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The part" },
+              { id: "b", text: "The rate" },
+              { id: "c", text: "The whole (base)" },
+              { id: "d", text: "The percent" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Percent equation",
+                statement: "$b$ is the base or whole.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$b$ represents the whole quantity.",
+                working: "base",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** The whole (base)",
+            commonErrors: ["Confusing $b$ with the part $p$."],
+          },
+        },
       ],
     },
     {
@@ -307,6 +417,17 @@ export const lesson93: Lesson = {
         ],
         workedExample: {
           problem: "What is $40\\%$ of $75$ using proportion method?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Proportion",
+                columns: ["Part", "Whole", "Percent"],
+                rows: [["$x$", "$75$", "$40\\%$"]],
+              },
+            ],
+            caption: "$\\frac{x}{75} = \\frac{40}{100}$.",
+          },
           solution:
             "$\\frac{x}{75} = \\frac{40}{100}$ → $100x = 3000$ → $x = 30$.",
         },
@@ -514,6 +635,99 @@ export const lesson93: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u9-percent-proportion-method-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Using the proportion in the figure, what is $x$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Proportion",
+                columns: ["Part", "Whole", "Percent"],
+                rows: [["$x$", "$60$", "$35\\%$"]],
+              },
+            ],
+            caption: "$\\frac{x}{60} = \\frac{35}{100}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$x$", answer: 21 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent proportion",
+                statement: "$\\frac{x}{60} = \\frac{35}{100}$ → $x = 21$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$x = \\frac{35}{100} \\times 60 = 21$.",
+                working: "$21$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "$21$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$21$",
+            commonErrors: ["Cross-multiplying incorrectly."],
+          },
+        },
+        {
+          id: "m7-u9-percent-proportion-method-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which proportion correctly represents '$p$ is $r\\%$ of $b$'?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Proportion setup",
+                columns: ["Part", "Whole", "Percent"],
+                rows: [["$p$", "$b$", "$r\\%$"]],
+              },
+            ],
+            caption: "Match part to part, whole to whole.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{p}{b} = \\frac{r}{100}$" },
+              { id: "b", text: "$\\frac{b}{p} = \\frac{r}{100}$" },
+              { id: "c", text: "$\\frac{p}{r} = \\frac{b}{100}$" },
+              { id: "d", text: "$\\frac{r}{p} = \\frac{b}{100}$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent proportion",
+                statement:
+                  "$\\frac{\\text{part}}{\\text{whole}} = \\frac{\\text{percent}}{100}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Part over whole equals percent over 100.",
+                working: "p/b = r/100",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $\\frac{p}{b} = \\frac{r}{100}$",
+            commonErrors: ["Inverting the proportion."],
+          },
+        },
       ],
     },
     {
@@ -544,6 +758,19 @@ export const lesson93: Lesson = {
         workedExample: {
           problem:
             "A student calculates $20\\%$ of $50$ as $10$. Is this correct?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Check",
+                columns: ["Claim", "Actual"],
+                rows: [
+                  ["$20\\%$ of $50$ claimed $= 10$", "$0.20 \\times 50 = 10$"],
+                ],
+              },
+            ],
+            caption: "Verify by recomputing.",
+          },
           solution: "Yes: $0.20 \\times 50 = 10$. Correct.",
         },
       },
@@ -749,6 +976,107 @@ export const lesson93: Lesson = {
             commonErrors: [
               "Not recognizing successive percent changes multiply.",
             ],
+          },
+        },
+        {
+          id: "m7-u9-percent-error-analysis-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A student says '$10\\%$ off then $20\\%$ off is $30\\%$ off total.' Using the figure, what is the actual total discount?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Successive discounts",
+                columns: ["Step", "Factor"],
+                rows: [
+                  ["Start", "$1.00$"],
+                  ["After $10\\%$ off", "$0.90$"],
+                  ["After $20\\%$ off", "$0.90 \\times 0.80 = 0.72$"],
+                ],
+              },
+            ],
+            caption: "Total discount $= 1 - 0.72 = 28\\%$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total discount (%)", answer: 28 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Successive percents",
+                statement: "Multiply factors: $0.90 \\times 0.80 = 0.72$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Total discount $= 1 - 0.72 = 0.28 = 28\\%$.",
+                working: "28\\%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "28\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$28\\%$",
+            commonErrors: ["Adding $10\\% + 20\\% = 30\\%$."],
+          },
+        },
+        {
+          id: "m7-u9-percent-error-analysis-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which calculation in the table is correct?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Error check",
+                columns: ["Claim", "Correct value"],
+                rows: [
+                  ["$5\\%$ of $200$ is $5$", "$10$"],
+                  ["$20\\%$ of $150$ is $30$", "$30$"],
+                  ["$50\\%$ of $80$ is $60$", "$40$"],
+                ],
+              },
+            ],
+            caption: "Verify each with $p = rb$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Row 1" },
+              { id: "b", text: "Row 2" },
+              { id: "c", text: "Row 3" },
+              { id: "d", text: "None are correct" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent equation",
+                statement: "$p = r \\times b$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Row 2: $0.20 \\times 150 = 30$ ✓; rows 1 and 3 are wrong.",
+                working: "$30$",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Row 2",
+            commonErrors: ["Not checking every row."],
           },
         },
       ],

@@ -10,6 +10,7 @@ export const unit3: Unit = {
   id: "spk-u3",
   code: "3",
   title: "Plants and Animals",
-  description: "Explore living things: what makes something alive, plant parts, animal needs and habitats.",
+  description:
+    "Explore living things: what makes something alive, plant parts, animal needs and habitats.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35, lesson36],
 };

@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "sci2-u7",
   code: "7",
   title: "Earth's Resources",
-  description: "Natural resources, conservation and human use of Earth's materials.",
+  description:
+    "Natural resources, conservation and human use of Earth's materials.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

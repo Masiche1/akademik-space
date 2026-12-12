@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "mla4-u1",
   code: "1",
   title: "Receptive Skills: Listening and Reading",
-  description: "Understand discussions, media reports and longer texts on global topics; identify bias, tone and implied meaning.",
+  description:
+    "Understand discussions, media reports and longer texts on global topics; identify bias, tone and implied meaning.",
   lessons: [lesson11, lesson12, lesson13],
 };

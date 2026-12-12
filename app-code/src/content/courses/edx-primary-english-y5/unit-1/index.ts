@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Vocabulary and Word Study",
   description:
     "Homophones, precise vocabulary, prefixes and suffixes, Greek and Latin roots, idioms, similes and metaphors.",
-  lessons: [lesson101, lesson102, lesson103, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson101,
+    lesson102,
+    lesson103,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

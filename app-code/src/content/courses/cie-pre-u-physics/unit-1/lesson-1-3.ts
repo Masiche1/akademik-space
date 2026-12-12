@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  electromagnetFigure,
+  generatorFigure,
+  labeledFigure,
+  motorEffectFigure,
+  parallelCircuit,
+  seriesCircuit,
+  transformerFigure,
+} from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "cipup-u1-lesson-1-3",
@@ -48,14 +57,31 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "DC circuits",
+            figure: parallelCircuit({
+              branches: [
+                { type: "resistor", label: "R₁" },
+                { type: "lamp", label: "lamp" },
+                { type: "resistor", label: "R₂" },
+              ],
+              caption:
+                "Parallel branches share the same voltage; series elements share the same current.",
+            }),
             body: "Ohm's law V = IR defines resistance. Series: same current, voltages add, R_total = ΣR. Parallel: same voltage, currents add, 1/R_total = Σ(1/R). Power P = VI = I²R = V²/R — total energy in resistor converts to heat. Kirchhoff's laws: junction rule (charge conserved — currents sum to zero), loop rule (energy conserved — pds around loop sum to zero). Cells: emf ε = V + Ir where V is terminal pd; internal resistance r dissipates power I²r. Potentiometer measures emf by balancing lengths. Wheatstone bridge: balanced when R₁/R₂ = R₃/R₄.",
           },
           {
             heading: "Magnetic fields and forces",
+            figure: electromagnetFigure({
+              caption:
+                "A current-carrying coil magnetises an iron core: $B = \\mu_0 nI$ inside a solenoid; a straight conductor feels $F = BIL\\sin\\theta$.",
+            }),
             body: "Current-carrying conductor in field: F = BIL sinθ (θ between current and field). Direction by Fleming's left-hand rule. Force between parallel wires: F/L = μ₀I₁I₂/(2πd) — attractive if currents same direction. Solenoid field inside: B = μ₀nI (uniform); outside ≈ 0. Moving charge in field: F = qvB sinθ — circular path radius r = mv/(qB). Magnetic flux Φ = BA cosθ through area A at angle θ. Flux linkage = NΦ for coils.",
           },
           {
             heading: "Electromagnetic induction",
+            figure: transformerFigure({
+              caption:
+                "Mutual induction: $\\varepsilon = -N\\,d\\Phi/dt$; an ideal transformer has $V_s/V_p = N_s/N_p$ and $P_{in} = P_{out}$.",
+            }),
             body: "Faraday's law: induced emf = −rate of change of flux linkage = −N dΦ/dt. Lenz's law: induced current opposes the change (energy conservation). AC generator: rotating coil in field produces sinusoidal emf ε = NBAω sin(ωt) — peak ε₀ = NBAω. Transformer: V_s/V_p = N_s/N_p (ideal); power in = power out for 100% efficient. Step-up increases voltage, decreases current — reduces transmission losses (I²R). Self-inductance: coil opposes change in its own current (back emf = −L dI/dt).",
           },
         ],
@@ -78,6 +104,13 @@ export const lesson13: Lesson = {
         workedExample: {
           problem:
             "A 6.0 V cell with internal resistance 0.50 Ω drives a 2.0 Ω resistor. Find the current and terminal pd.",
+          figure: seriesCircuit({
+            top: [{ type: "resistor", label: "R = 2.0 Ω" }],
+            cells: 1,
+            ammeter: true,
+            caption:
+              "Cell of emf $\\varepsilon = 6.0$ V and internal resistance $r = 0.50$ Ω in series with the load: $I = \\varepsilon/(R+r)$, terminal pd $V = \\varepsilon - Ir$.",
+          }),
           solution:
             "I = ε/(R+r) = 6.0/(2.0+0.5) = 2.4 A; V = ε − Ir = 6.0 − 2.4(0.5) = 4.8 V.",
         },
@@ -88,6 +121,13 @@ export const lesson13: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Two 4.0 Ω resistors are connected in parallel. What is the total resistance?",
+          figure: parallelCircuit({
+            branches: [
+              { type: "resistor", label: "4.0 Ω" },
+              { type: "resistor", label: "4.0 Ω" },
+            ],
+            caption: "Equal resistors in parallel: $R = R_1/2$.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "Resistance", answer: 2, unit: "Ω" }],
@@ -144,6 +184,10 @@ export const lesson13: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A coil of 200 turns and area 0.050 m² rotates at 50 rev/s in a 0.20 T field. Calculate the peak emf.",
+          figure: generatorFigure({
+            caption:
+              "AC generator: $\\varepsilon_0 = NBA\\omega$ with $N = 200$, $B = 0.20$ T, $A = 0.050$ m², $f = 50$ rev/s.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -179,6 +223,10 @@ export const lesson13: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A transformer steps 240 V down to 12 V. The secondary coil has 60 turns. Calculate the primary turns and the secondary current if the primary current is 0.50 A (assume 100% efficiency).",
+          figure: transformerFigure({
+            caption:
+              "Step-down transformer: $V_s = 12$ V, $V_p = 240$ V, $N_s = 60$ turns, $I_p = 0.50$ A, 100% efficient.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -309,6 +357,10 @@ export const lesson13: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A straight wire carrying a current of 5.0 A is placed perpendicular to a magnetic field of flux density 0.20 T. What is the force per unit length on the wire?",
+          figure: motorEffectFigure({
+            caption:
+              "Wire perpendicular to $B$: $F/L = BI = 0.20 \\times 5.0$ N/m.",
+          }),
           response: {
             type: "mcq",
             choices: [
@@ -324,7 +376,8 @@ export const lesson13: Lesson = {
               {
                 kind: "formula",
                 name: "Force on a conductor",
-                statement: "$F = BIL\\sin\\theta$ → $F/L = BI$ when $\\theta = 90^\\circ$.",
+                statement:
+                  "$F = BIL\\sin\\theta$ → $F/L = BI$ when $\\theta = 90^\\circ$.",
               },
             ],
             steps: [
@@ -371,7 +424,8 @@ export const lesson13: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "V = ε − Ir; larger current → larger voltage drop inside the cell.",
+            finalAnswer:
+              "V = ε − Ir; larger current → larger voltage drop inside the cell.",
           },
         },
         {
@@ -393,8 +447,7 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Vs = Vp × Ns/Np = 120 × 800/200 = 120 × 4.",
+                reasoning: "Vs = Vp × Ns/Np = 120 × 800/200 = 120 × 4.",
                 marks: 1,
                 markCode: "M",
               },
@@ -447,6 +500,65 @@ export const lesson13: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A coil of 400 turns experiences a change of magnetic flux from 0.050 Wb to zero in 0.20 s. Calculate the magnitude of the induced emf.",
+          figure: labeledFigure({
+            width: 440,
+            height: 240,
+            shapes: [
+              {
+                t: "rect",
+                x: 130,
+                y: 60,
+                w: 180,
+                h: 120,
+                rx: 10,
+                fill: "none",
+                stroke: "#334155",
+                strokeWidth: 3,
+              },
+              {
+                t: "path",
+                d: "M 140 75 q 10 -12 20 0 q 10 12 20 0 q 10 -12 20 0 q 10 12 20 0 q 10 -12 20 0 q 10 12 20 0 q 10 -12 20 0 q 10 12 20 0",
+                stroke: "#7c3aed",
+                strokeWidth: 2.5,
+                fill: "none",
+              },
+              {
+                t: "rect",
+                x: 330,
+                y: 95,
+                w: 80,
+                h: 50,
+                rx: 8,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              {
+                text: "coil, $N = 400$ turns",
+                at: [220, 45],
+                anchor: "middle",
+              },
+              {
+                text: "$\\Delta\\Phi = 0.050$ Wb → 0",
+                at: [220, 200],
+                anchor: "middle",
+              },
+              {
+                text: "$\\Delta t = 0.20$ s",
+                at: [370, 165],
+                target: [370, 148],
+              },
+              {
+                text: "bar magnet withdrawn",
+                at: [390, 70],
+                target: [395, 95],
+              },
+            ],
+            caption:
+              "Faraday's law: $\\varepsilon = N\\,\\Delta\\Phi/\\Delta t$.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "Emf", answer: 100, unit: "V" }],
@@ -461,8 +573,7 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "ε = N ΔΦ/Δt = 400 × 0.050/0.20 = 400 × 0.25.",
+                reasoning: "ε = N ΔΦ/Δt = 400 × 0.050/0.20 = 400 × 0.25.",
                 marks: 1,
                 markCode: "M",
               },
@@ -533,7 +644,8 @@ export const lesson13: Lesson = {
               {
                 kind: "formula",
                 name: "Circular motion in a field",
-                statement: "$r = mv/(qB)$ — radius is inversely proportional to B.",
+                statement:
+                  "$r = mv/(qB)$ — radius is inversely proportional to B.",
               },
             ],
             steps: [
@@ -552,10 +664,19 @@ export const lesson13: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A long solenoid has 1500 turns per metre and carries a current of 2.0 A. Calculate the magnetic flux density at its centre (μ₀ = 4π × 10⁻⁷ T m/A).",
+          figure: electromagnetFigure({
+            caption:
+              "Long solenoid: $B = \\mu_0 nI$ with $n = 1500$ turns/m, $I = 2.0$ A — field uniform inside, ≈ 0 outside.",
+          }),
           response: {
             type: "numeric",
             parts: [
-              { label: "Flux density", answer: 0.0038, unit: "T", tolerance: 0.0001 },
+              {
+                label: "Flux density",
+                answer: 0.0038,
+                unit: "T",
+                tolerance: 0.0001,
+              },
             ],
           },
           markscheme: {
@@ -587,6 +708,10 @@ export const lesson13: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "An alternating current generator consists of a coil rotating in a magnetic field. Explain how a sinusoidal emf is generated, and state what determines its frequency and its peak value.",
+          figure: generatorFigure({
+            caption:
+              "Rotating coil in a uniform field: flux linkage varies as $\\cos\\omega t$, so $\\varepsilon = -N\\,d\\Phi/dt$ is sinusoidal with peak $\\varepsilon_0 = NBA\\omega$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -625,6 +750,125 @@ export const lesson13: Lesson = {
             ],
             finalAnswer:
               "Rotating flux linkage → sinusoidal emf; frequency = rotation rate; ε₀ = NBAω.",
+          },
+        },
+        {
+          id: "cipup-u1-elec-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "An ideal step-down transformer has the turns shown. The primary is connected to a 240 V supply and draws a current of 0.50 A. Calculate the secondary voltage, the secondary current and the secondary turns ratio $N_s/N_p$.",
+          figure: labeledFigure({
+            width: 440,
+            height: 260,
+            shapes: [
+              {
+                t: "rect",
+                x: 110,
+                y: 50,
+                w: 220,
+                h: 160,
+                fill: "none",
+                stroke: "#64748b",
+                strokeWidth: 5,
+              },
+              {
+                t: "rect",
+                x: 140,
+                y: 70,
+                w: 24,
+                h: 120,
+                fill: "none",
+                stroke: "#b45309",
+                strokeWidth: 4,
+              },
+              {
+                t: "rect",
+                x: 276,
+                y: 90,
+                w: 24,
+                h: 80,
+                fill: "none",
+                stroke: "#1d4ed8",
+                strokeWidth: 4,
+              },
+              {
+                t: "path",
+                d: "M 120 80 l 8 12 l 8 -12 l 8 12 l 8 -12 l 8 12 l 8 -12 l 8 12 l 8 -12 l 8 12",
+                stroke: "#b45309",
+                strokeWidth: 2,
+                fill: "none",
+              },
+              {
+                t: "path",
+                d: "M 284 100 l 8 10 l 8 -10 l 8 10 l 8 -10 l 8 10",
+                stroke: "#1d4ed8",
+                strokeWidth: 2,
+                fill: "none",
+              },
+            ],
+            labels: [
+              {
+                text: "primary: $N_p = 400$ turns, $V_p = 240$ V, $I_p = 0.50$ A",
+                at: [70, 60],
+                anchor: "start",
+              },
+              {
+                text: "secondary: $N_s = 40$ turns",
+                at: [330, 60],
+                anchor: "start",
+              },
+              {
+                text: "laminated iron core",
+                at: [220, 235],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Ideal transformer: $V_s/V_p = N_s/N_p$ and $V_pI_p = V_sI_s$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Ideal transformer",
+                statement:
+                  "$V_s/V_p = N_s/N_p$; power conserved $V_pI_p = V_sI_s$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$V_s = V_p \\times N_s/N_p = 240 \\times 40/400 = 24$ V.",
+                working: "V_s = 240 \\times \\frac{40}{400}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Turns ratio $N_s/N_p = 40/400 = 0.10$ (step-down).",
+                working: "\\frac{N_s}{N_p} = 0.10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Power in = power out: $I_s = V_pI_p/V_s = 240 \\times 0.50/24 = 5.0$ A.",
+                working: "I_s = \\frac{240 \\times 0.50}{24}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Step-down: voltage falls by factor 10, current rises by factor 10.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$V_s = 24$ V; $I_s = 5.0$ A; $N_s/N_p = 0.10$",
+            commonErrors: [
+              "Inverting the turns ratio (using $N_p/N_s$ for voltage).",
+              "Forgetting that current transforms inversely to voltage.",
+            ],
           },
         },
       ],

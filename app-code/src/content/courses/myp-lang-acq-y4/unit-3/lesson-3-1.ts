@@ -12,17 +12,37 @@ export const lesson31: Lesson = {
     "Criterion C: Speaking",
   ],
   vocabulary: [
-    { term: "Passive voice", definition: "A sentence structure where the subject receives the action, e.g. 'The letter was written.'" },
-    { term: "Conditional", definition: "A sentence that describes a possible result depending on a condition." },
-    { term: "If-clause", definition: "The part of a conditional sentence that states the condition." },
-    { term: "Main clause", definition: "The part of a conditional sentence that states the result." },
-    { term: "Real possibility", definition: "A situation that may happen, expressed with present tense in the if-clause." },
+    {
+      term: "Passive voice",
+      definition:
+        "A sentence structure where the subject receives the action, e.g. 'The letter was written.'",
+    },
+    {
+      term: "Conditional",
+      definition:
+        "A sentence that describes a possible result depending on a condition.",
+    },
+    {
+      term: "If-clause",
+      definition:
+        "The part of a conditional sentence that states the condition.",
+    },
+    {
+      term: "Main clause",
+      definition: "The part of a conditional sentence that states the result.",
+    },
+    {
+      term: "Real possibility",
+      definition:
+        "A situation that may happen, expressed with present tense in the if-clause.",
+    },
   ],
   concepts: [
     {
       id: "mla4-u3-passive-voice",
       title: "Using the passive voice",
-      skill: "Form and use the passive voice to describe processes and actions where the doer is unknown or unimportant.",
+      skill:
+        "Form and use the passive voice to describe processes and actions where the doer is unknown or unimportant.",
       lesson: {
         sections: [
           {
@@ -40,7 +60,11 @@ export const lesson31: Lesson = {
         ],
         keyFormulas: [
           { name: "Passive formula", statement: "be + past participle" },
-          { name: "Examples", statement: "is made / was built / will be tested / has been completed" },
+          {
+            name: "Examples",
+            statement:
+              "is made / was built / will be tested / has been completed",
+          },
         ],
         workedExample: {
           problem: "Change to passive: 'The teacher marked the tests.'",
@@ -64,8 +88,22 @@ export const lesson31: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Passive voice", statement: "Subject receives action; uses be + past participle." }],
-            steps: [{ reasoning: "Criterion B: Reading — option b is passive.", working: "passive", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Passive voice",
+                statement:
+                  "Subject receives action; uses be + past participle.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Criterion B: Reading — option b is passive.",
+                working: "passive",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(a)** 'The report was written by the students.'",
             commonErrors: ["Choosing active sentences."],
             examinerNote: "B1 for (b).",
@@ -84,13 +122,35 @@ export const lesson31: Lesson = {
           stem: "Identify the passive verbs and explain why passive is used.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Passive recognition", statement: "Passive describes process steps where the doer is not important." }],
-            steps: [
-              { reasoning: "Criterion B: Reading — passive verbs: are mixed, is heated, is baked.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — passive focuses on process, not the person doing it.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — explanation is clear.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Passive recognition",
+                statement:
+                  "Passive describes process steps where the doer is not important.",
+              },
             ],
-            finalAnswer: "Passive verbs: are mixed, is heated, is baked; used because the process matters more than the doer.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion B: Reading — passive verbs: are mixed, is heated, is baked.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — passive focuses on process, not the person doing it.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion D: Writing — explanation is clear.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "Passive verbs: are mixed, is heated, is baked; used because the process matters more than the doer.",
             commonErrors: ["Missing that passive focuses on process."],
             examinerNote: "Must identify verbs and function.",
           },
@@ -108,14 +168,41 @@ export const lesson31: Lesson = {
           stem: "Rewrite the sentences in passive voice.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Passive formation", statement: "Use be + past participle correctly." }],
-            steps: [
-              { reasoning: "Criterion D: Writing — sentence 1: 'The experiment was conducted by the scientists.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — sentence 2: 'The mural was painted by a famous artist.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — sentence 3: 'The results will be announced by the committee tomorrow.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — all forms grammatically correct.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Passive formation",
+                statement: "Use be + past participle correctly.",
+              },
             ],
-            finalAnswer: "1. The experiment was conducted by the scientists. 2. The mural was painted by a famous artist. 3. The results will be announced by the committee tomorrow.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence 1: 'The experiment was conducted by the scientists.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence 2: 'The mural was painted by a famous artist.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence 3: 'The results will be announced by the committee tomorrow.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — all forms grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "1. The experiment was conducted by the scientists. 2. The mural was painted by a famous artist. 3. The results will be announced by the committee tomorrow.",
             commonErrors: ["Using wrong tense or past participle."],
             examinerNote: "All three sentences must be correct.",
           },
@@ -132,25 +219,93 @@ export const lesson31: Lesson = {
           },
           stem: "Write the process description.",
           parts: [
-            { label: "a", prompt: "Write one passive sentence describing the first step.", marks: 1 },
-            { label: "b", prompt: "Write two passive sentences describing middle steps.", marks: 2 },
-            { label: "c", prompt: "Write one passive sentence describing the final step.", marks: 2 },
-            { label: "d", prompt: "Write a concluding sentence in active or passive voice.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write one passive sentence describing the first step.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write two passive sentences describing middle steps.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one passive sentence describing the final step.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a concluding sentence in active or passive voice.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Process writing", statement: "Passive voice for process steps." }],
-            steps: [
-              { part: "a", reasoning: "Criterion D: Writing — first step uses correct passive.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — middle step 1 uses passive.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — middle step 2 uses passive.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final step uses passive.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final step is clear and relevant.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion is accurate and appropriate.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — language is clear and grammatical.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — process is logical and easy to follow.", marks: 1, markCode: "C" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Process writing",
+                statement: "Passive voice for process steps.",
+              },
             ],
-            finalAnswer: "(a) first passive step (b) two middle steps (c) final step (d) conclusion.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — first step uses correct passive.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — middle step 1 uses passive.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — middle step 2 uses passive.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — final step uses passive.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final step is clear and relevant.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion is accurate and appropriate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — language is clear and grammatical.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — process is logical and easy to follow.",
+                marks: 1,
+                markCode: "C",
+              },
+            ],
+            finalAnswer:
+              "(a) first passive step (b) two middle steps (c) final step (d) conclusion.",
             commonErrors: ["Mixing active and passive unnecessarily."],
             examinerNote: "Passive should be used consistently for process.",
           },
@@ -172,10 +327,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Passive voice", statement: "be + past participle; subject receives action." },
+              {
+                kind: "definition",
+                name: "Passive voice",
+                statement: "be + past participle; subject receives action.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'was cooked' is passive.", working: "passive", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'was cooked' is passive.",
+                working: "passive",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** 'The meal was cooked by the chef.'",
             commonErrors: ["Choosing active sentences."],
@@ -199,10 +363,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Passive formation", statement: "Object becomes subject + be + past participle." },
+              {
+                kind: "technique",
+                name: "Passive formation",
+                statement: "Object becomes subject + be + past participle.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'project' becomes subject; 'was completed' is passive.", working: "was completed", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'project' becomes subject; 'was completed' is passive.",
+                working: "was completed",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** 'The project was completed by the students.'",
             commonErrors: ["Wrong past participle or tense."],
@@ -223,11 +397,25 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Passive recognition", statement: "be + past participle forms passive." },
+              {
+                kind: "skill",
+                name: "Passive recognition",
+                statement: "be + past participle forms passive.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — passive verbs: is boiled, are added, is poured.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — all three correctly identified.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — passive verbs: is boiled, are added, is poured.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — all three correctly identified.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "is boiled, are added, is poured",
             commonErrors: ["Missing one verb."],
@@ -247,16 +435,24 @@ export const lesson31: Lesson = {
           stem: "How many words form the passive verb phrase 'was written'?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "words", answer: 2 },
-            ],
+            parts: [{ label: "words", answer: 2 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Passive structure", statement: "Passive = auxiliary 'be' + past participle." },
+              {
+                kind: "skill",
+                name: "Passive structure",
+                statement: "Passive = auxiliary 'be' + past participle.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'was written' = 2 words (be + participle).", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'was written' = 2 words (be + participle).",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**2** words",
             commonErrors: ["Counting the whole sentence."],
@@ -286,11 +482,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Passive recognition", statement: "be + past participle = passive." },
+              {
+                kind: "skill",
+                name: "Passive recognition",
+                statement: "be + past participle = passive.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 1: 'were cleaned' passive; 2: 'students cleaned' active; 3: 'are being cleaned' passive.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — correct pair identified.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 1: 'were cleaned' passive; 2: 'students cleaned' active; 3: 'are being cleaned' passive.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — correct pair identified.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Sentences 1 and 3",
             commonErrors: ["Missing the continuous passive in 3."],
@@ -311,12 +520,31 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Passive formation", statement: "be + past participle with correct tense." },
+              {
+                kind: "skill",
+                name: "Passive formation",
+                statement: "be + past participle with correct tense.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'cars' becomes subject: 'Cars are produced...'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct present passive: 'are produced'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — optional 'by the factory' included correctly.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'cars' becomes subject: 'Cars are produced...'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct present passive: 'are produced'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — optional 'by the factory' included correctly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "'Cars are produced by the factory.'",
             commonErrors: ["Wrong tense or missing 'be'."],
@@ -337,14 +565,34 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Passive in reports", statement: "Passive focuses on process, not the doer." },
+              {
+                kind: "principle",
+                name: "Passive in reports",
+                statement: "Passive focuses on process, not the doer.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'The solution was heated' is better for formal reports.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — passive focuses on the process/result, not 'we'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — explanation is clear and accurate.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'The solution was heated' is better for formal reports.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — passive focuses on the process/result, not 'we'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explanation is clear and accurate.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "'The solution was heated' — passive is standard in formal/scientific reports.",
+            finalAnswer:
+              "'The solution was heated' — passive is standard in formal/scientific reports.",
             commonErrors: ["Choosing active without justification."],
             examinerNote: "Must link to report conventions.",
           },
@@ -366,10 +614,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Future passive", statement: "will be + past participle." },
+              {
+                kind: "technique",
+                name: "Future passive",
+                statement: "will be + past participle.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — future passive: 'will be tested'.", working: "will be tested", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — future passive: 'will be tested'.",
+                working: "will be tested",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** 'The new drug will be tested.'",
             commonErrors: ["Wrong tense."],
@@ -399,11 +657,27 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Passive tenses", statement: "have/has been + participle = present perfect passive." },
+              {
+                kind: "technique",
+                name: "Passive tenses",
+                statement:
+                  "have/has been + participle = present perfect passive.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'have been analysed' = present perfect passive.", working: "present perfect", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'been' + participle signals perfect aspect.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'have been analysed' = present perfect passive.",
+                working: "present perfect",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'been' + participle signals perfect aspect.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Present perfect",
             commonErrors: ["Confusing with past simple."],
@@ -424,15 +698,40 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Passive production", statement: "Correct tense + participle for each." },
+              {
+                kind: "skill",
+                name: "Passive production",
+                statement: "Correct tense + participle for each.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 1: 'New rules were introduced (by the government).'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 2: 'The window was broken last night.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 3: 'A new branch will be opened (by the company).'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — all forms grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 1: 'New rules were introduced (by the government).'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 2: 'The window was broken last night.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 3: 'A new branch will be opened (by the company).'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — all forms grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "1. New rules were introduced. 2. The window was broken. 3. A new branch will be opened.",
+            finalAnswer:
+              "1. New rules were introduced. 2. The window was broken. 3. A new branch will be opened.",
             commonErrors: ["Wrong tense or participle."],
             examinerNote: "All three must be correct.",
           },
@@ -452,7 +751,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "To hide who ate the cake" },
-              { id: "b", text: "To emphasise the cake rather than the children" },
+              {
+                id: "b",
+                text: "To emphasise the cake rather than the children",
+              },
               { id: "c", text: "Because it is shorter" },
               { id: "d", text: "Because active is impossible" },
             ],
@@ -460,12 +762,23 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Passive purpose", statement: "Passive shifts focus to the receiver." },
+              {
+                kind: "principle",
+                name: "Passive purpose",
+                statement: "Passive shifts focus to the receiver.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — passive makes 'the cake' the focus.", working: "focus", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — passive makes 'the cake' the focus.",
+                working: "focus",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** To emphasise the cake rather than the children",
+            finalAnswer:
+              "**(b)** To emphasise the cake rather than the children",
             commonErrors: ["Thinking passive is only for hiding the doer."],
             examinerNote: "B1 for (a).",
           },
@@ -482,25 +795,75 @@ export const lesson31: Lesson = {
           },
           stem: "Write the process description.",
           parts: [
-            { label: "a", prompt: "Write one passive sentence for the first step.", marks: 1 },
-            { label: "b", prompt: "Write two passive sentences for middle steps.", marks: 2 },
-            { label: "c", prompt: "Write one passive sentence for the final step.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write one passive sentence for the first step.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write two passive sentences for middle steps.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one passive sentence for the final step.",
+              marks: 1,
+            },
             { label: "d", prompt: "Write a concluding sentence.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Process writing", statement: "Passive for process steps." },
+              {
+                kind: "skill",
+                name: "Process writing",
+                statement: "Passive for process steps.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — first step uses correct passive.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — middle step 1 passive.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — middle step 2 passive.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final step passive.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion is clear and accurate.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — process is logical and easy to follow.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — first step uses correct passive.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — middle step 1 passive.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — middle step 2 passive.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — final step passive.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion is clear and accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — process is logical and easy to follow.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) first step (b) two middle (c) final (d) conclusion.",
+            finalAnswer:
+              "(a) first step (b) two middle (c) final (d) conclusion.",
             commonErrors: ["Mixing active and passive."],
             examinerNote: "Passive should be used consistently.",
           },
@@ -510,7 +873,8 @@ export const lesson31: Lesson = {
     {
       id: "mla4-u3-conditionals",
       title: "First and second conditionals",
-      skill: "Use first and second conditionals to talk about real and unreal situations.",
+      skill:
+        "Use first and second conditionals to talk about real and unreal situations.",
       lesson: {
         sections: [
           {
@@ -527,11 +891,18 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "First conditional", statement: "If + present simple, will + base verb" },
-          { name: "Second conditional", statement: "If + past simple, would + base verb" },
+          {
+            name: "First conditional",
+            statement: "If + present simple, will + base verb",
+          },
+          {
+            name: "Second conditional",
+            statement: "If + past simple, would + base verb",
+          },
         ],
         workedExample: {
-          problem: "Complete: 'If she ___ (study) more, she ___ (pass) the exam.' (real possibility)",
+          problem:
+            "Complete: 'If she ___ (study) more, she ___ (pass) the exam.' (real possibility)",
           solution: "'If she studies more, she will pass the exam.'",
         },
       },
@@ -552,8 +923,22 @@ export const lesson31: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "First conditional", statement: "If + present, will + base for real possibilities." }],
-            steps: [{ reasoning: "Criterion B: Reading — option b is first conditional.", working: "first", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "First conditional",
+                statement: "If + present, will + base for real possibilities.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion B: Reading — option b is first conditional.",
+                working: "first",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(a)** 'If it rains, we will cancel the trip.'",
             commonErrors: ["Choosing second conditional sentences."],
             examinerNote: "B1 for (b).",
@@ -572,11 +957,32 @@ export const lesson31: Lesson = {
           stem: "Identify which sentences are first conditional and which are second conditional.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Conditional recognition", statement: "First = real; second = unreal." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Conditional recognition",
+                statement: "First = real; second = unreal.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion B: Reading — sentence 1 is first conditional (will).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — sentence 2 is second conditional (were/would).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — sentence 3 is first conditional (will).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — sentence 1 is first conditional (will).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — sentence 2 is second conditional (were/would).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — sentence 3 is first conditional (will).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "First conditional: 1 and 3; second conditional: 2.",
             commonErrors: ["Misclassifying sentence 2."],
@@ -596,15 +1002,44 @@ export const lesson31: Lesson = {
           stem: "Complete the sentences with the correct verb forms.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Conditional production", statement: "Choose correct tense and modal." }],
-            steps: [
-              { reasoning: "Criterion D: Writing — sentence 1: studies / will be (first conditional).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — sentence 2: had / would buy (second conditional).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — sentence 3: don't hurry / will miss (first conditional).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — all forms grammatically correct.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Conditional production",
+                statement: "Choose correct tense and modal.",
+              },
             ],
-            finalAnswer: "1. studies / will be 2. had / would buy 3. don't hurry / will miss",
-            commonErrors: ["Using would in first conditional or will in second."],
+            steps: [
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence 1: studies / will be (first conditional).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence 2: had / would buy (second conditional).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence 3: don't hurry / will miss (first conditional).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — all forms grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "1. studies / will be 2. had / would buy 3. don't hurry / will miss",
+            commonErrors: [
+              "Using would in first conditional or will in second.",
+            ],
             examinerNote: "Verb forms must match conditional type.",
           },
         },
@@ -620,25 +1055,96 @@ export const lesson31: Lesson = {
           },
           stem: "Write the conditional sentences.",
           parts: [
-            { label: "a", prompt: "Write a first conditional sentence about a real plan.", marks: 1 },
-            { label: "b", prompt: "Write a second conditional sentence about an imaginary situation.", marks: 2 },
-            { label: "c", prompt: "Explain why each sentence uses that conditional.", marks: 2 },
-            { label: "d", prompt: "Write a third conditional sentence and explain it.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write a first conditional sentence about a real plan.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write a second conditional sentence about an imaginary situation.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why each sentence uses that conditional.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a third conditional sentence and explain it.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Conditional production", statement: "Correct structure and explanation." }],
-            steps: [
-              { part: "a", reasoning: "Criterion D: Writing — first conditional is grammatically correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — second conditional uses past + would.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — situation is clearly imaginary.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains first conditional as real/likely.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains second conditional as unreal.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — third sentence uses a conditional correctly.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — explanation is accurate.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — examples are relevant and clear.", marks: 1, markCode: "C" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Conditional production",
+                statement: "Correct structure and explanation.",
+              },
             ],
-            finalAnswer: "(a) first conditional (b) second conditional (c) explanations (d) third sentence+explanation.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — first conditional is grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — second conditional uses past + would.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — situation is clearly imaginary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains first conditional as real/likely.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains second conditional as unreal.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — third sentence uses a conditional correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion D: Writing — explanation is accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — examples are relevant and clear.",
+                marks: 1,
+                markCode: "C",
+              },
+            ],
+            finalAnswer:
+              "(a) first conditional (b) second conditional (c) explanations (d) third sentence+explanation.",
             commonErrors: ["Mixing conditional structures."],
             examinerNote: "All sentences must be grammatically correct.",
           },
@@ -660,10 +1166,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Second conditional", statement: "If + past simple, would + base for unreal situations." },
+              {
+                kind: "definition",
+                name: "Second conditional",
+                statement:
+                  "If + past simple, would + base for unreal situations.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'had... would' = second conditional.", working: "second", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'had... would' = second conditional.",
+                working: "second",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** 'If I had more time, I would study more.'",
             commonErrors: ["Choosing first conditional sentences."],
@@ -687,10 +1204,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "First conditional form", statement: "If + present simple for real possibility." },
+              {
+                kind: "technique",
+                name: "First conditional form",
+                statement: "If + present simple for real possibility.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — first conditional needs present simple 'studies'.", working: "studies", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — first conditional needs present simple 'studies'.",
+                working: "studies",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** studies",
             commonErrors: ["Using past or future in if-clause."],
@@ -711,11 +1238,25 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conditional recognition", statement: "First = real (will); second = unreal (would)." },
+              {
+                kind: "skill",
+                name: "Conditional recognition",
+                statement: "First = real (will); second = unreal (would).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — sentence 1 is first conditional (will improve).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — sentence 2 is second conditional (were/would).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — sentence 1 is first conditional (will improve).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — sentence 2 is second conditional (were/would).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "First: 1; second: 2.",
             commonErrors: ["Misclassifying sentence 2."],
@@ -735,16 +1276,24 @@ export const lesson31: Lesson = {
           stem: "How many clauses does this conditional sentence have?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "clauses", answer: 2 },
-            ],
+            parts: [{ label: "clauses", answer: 2 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clause counting", statement: "Conditional = if-clause + main clause." },
+              {
+                kind: "skill",
+                name: "Clause counting",
+                statement: "Conditional = if-clause + main clause.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'If it rains' + 'we will cancel' = 2 clauses.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'If it rains' + 'we will cancel' = 2 clauses.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**2** clauses",
             commonErrors: ["Counting phrases instead."],
@@ -774,14 +1323,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conditional production", statement: "First = present; second = past." },
+              {
+                kind: "skill",
+                name: "Conditional production",
+                statement: "First = present; second = past.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 1: 'studies' (first conditional, present); 2: 'had' (second conditional, past).", working: "studies/had", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — both correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 1: 'studies' (first conditional, present); 2: 'had' (second conditional, past).",
+                working: "studies/had",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — both correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** 1. studies; 2. had",
-            commonErrors: ["Using 'will' in if-clause or 'have' in second conditional."],
+            commonErrors: [
+              "Using 'will' in if-clause or 'have' in second conditional.",
+            ],
             examinerNote: "D2 for (c).",
           },
         },
@@ -799,12 +1364,31 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conditional production", statement: "First conditional: present + will." },
+              {
+                kind: "skill",
+                name: "Conditional production",
+                statement: "First conditional: present + will.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'leave' (present simple in if-clause).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'will arrive' (will + base in main clause).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — sentence is grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'leave' (present simple in if-clause).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'will arrive' (will + base in main clause).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence is grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "'If we leave now, we will arrive on time.'",
             commonErrors: ["Using 'will leave' in if-clause."],
@@ -825,12 +1409,31 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Second conditional", statement: "If + past simple, would + base for unreal." },
+              {
+                kind: "skill",
+                name: "Second conditional",
+                statement: "If + past simple, would + base for unreal.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'If I had a car' (past simple for unreal).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'I would drive' (would + base).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — full sentence is correct and clear.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'If I had a car' (past simple for unreal).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I would drive' (would + base).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — full sentence is correct and clear.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "'If I had a car, I would drive to school.'",
             commonErrors: ["Using 'will' instead of 'would'."],
@@ -854,10 +1457,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Second conditional 'be'", statement: "Use 'were' for all persons in second conditional." },
+              {
+                kind: "technique",
+                name: "Second conditional 'be'",
+                statement: "Use 'were' for all persons in second conditional.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — second conditional uses 'were' (not 'was') for hypothetical.", working: "were", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — second conditional uses 'were' (not 'was') for hypothetical.",
+                working: "were",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** were",
             commonErrors: ["Using 'was' or 'am'."],
@@ -881,19 +1494,37 @@ export const lesson31: Lesson = {
               { id: "a", text: "Because it is a command" },
               { id: "b", text: "Because it is a question" },
               { id: "c", text: "Because it describes a real future plan" },
-              { id: "d", text: "Because it describes an unreal or hypothetical past situation" },
+              {
+                id: "d",
+                text: "Because it describes an unreal or hypothetical past situation",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Conditional meaning", statement: "Second conditional = unreal/hypothetical." },
+              {
+                kind: "principle",
+                name: "Conditional meaning",
+                statement: "Second conditional = unreal/hypothetical.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'would have passed' implies the exam is past and unreal.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — hypothetical situation → second conditional.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'would have passed' implies the exam is past and unreal.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — hypothetical situation → second conditional.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** Because it describes an unreal or hypothetical past situation",
+            finalAnswer:
+              "**(d)** Because it describes an unreal or hypothetical past situation",
             commonErrors: ["Thinking second conditional is only for future."],
             examinerNote: "B2 for (b).",
           },
@@ -912,13 +1543,37 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conditional production", statement: "Match tense to conditional type." },
+              {
+                kind: "skill",
+                name: "Conditional production",
+                statement: "Match tense to conditional type.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 1: 'don't hurry' (present, first conditional).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 2: 'won' (past, second conditional).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 3: 'had' (past, second conditional — already correct).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — all forms grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 1: 'don't hurry' (present, first conditional).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 2: 'won' (past, second conditional).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 3: 'had' (past, second conditional — already correct).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — all forms grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "1. don't hurry 2. won 3. had",
             commonErrors: ["Using 'will' in if-clause."],
@@ -942,18 +1597,32 @@ export const lesson31: Lesson = {
               { id: "a", text: "It uses the first conditional" },
               { id: "b", text: "It is grammatically wrong" },
               { id: "c", text: "It is a question" },
-              { id: "d", text: "It uses the second conditional for a past unreal situation" },
+              {
+                id: "d",
+                text: "It uses the second conditional for a past unreal situation",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conditional nuance", statement: "Second conditional can refer to unreal past." },
+              {
+                kind: "skill",
+                name: "Conditional nuance",
+                statement: "Second conditional can refer to unreal past.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'had studied / would have passed' = unreal past (second conditional used for past).", working: "unreal past", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'had studied / would have passed' = unreal past (second conditional used for past).",
+                working: "unreal past",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** It uses the second conditional for a past unreal situation",
+            finalAnswer:
+              "**(d)** It uses the second conditional for a past unreal situation",
             commonErrors: ["Thinking it must be third conditional."],
             examinerNote: "B1 for (a).",
           },
@@ -970,25 +1639,81 @@ export const lesson31: Lesson = {
           },
           stem: "Write the conditional sentences and explanations.",
           parts: [
-            { label: "a", prompt: "Write a first conditional sentence.", marks: 1 },
-            { label: "b", prompt: "Write a second conditional sentence.", marks: 1 },
-            { label: "c", prompt: "Explain why the first is correct.", marks: 2 },
-            { label: "d", prompt: "Explain why the second is correct.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write a first conditional sentence.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write a second conditional sentence.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Explain why the first is correct.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain why the second is correct.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conditional production + explanation", statement: "Correct structure and reasoning." },
+              {
+                kind: "skill",
+                name: "Conditional production + explanation",
+                statement: "Correct structure and reasoning.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — first conditional grammatically correct (present + will).", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — second conditional grammatically correct (past + would).", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains first conditional as real/likely.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explanation is accurate.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — explains second conditional as unreal.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — examples are clear and relevant.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — first conditional grammatically correct (present + will).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — second conditional grammatically correct (past + would).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains first conditional as real/likely.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — explanation is accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — explains second conditional as unreal.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — examples are clear and relevant.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) first conditional (b) second conditional (c) real explanation (d) unreal explanation.",
+            finalAnswer:
+              "(a) first conditional (b) second conditional (c) real explanation (d) unreal explanation.",
             commonErrors: ["Mixing conditional structures."],
             examinerNote: "All sentences must be correct.",
           },

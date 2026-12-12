@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cycleFigure, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson101: Lesson = {
   id: "edps2-u1-lesson-1-1",
@@ -34,10 +35,12 @@ export const lesson101: Lesson = {
           {
             heading: "Animal groups",
             body: "**Mammals**: fur/hair, feed milk (dog, whale, bat). **Birds**: feathers, wings, beak, lay eggs (eagle, penguin). **Reptiles**: scales, cold-blooded (snake, turtle). **Amphibians**: moist skin, live in water then land (frog). **Fish**: scales, gills, live in water.",
+            figure: processFigure([{"title":"Mammals: fur/hair, feed milk (dog…","icon":"arrow-right"},{"title":"Birds: feathers, wings, beak, lay e…","icon":"flask"},{"title":"Reptiles: scales, cold-blooded (sna…","icon":"check-circle"},{"title":"Amphibians: moist skin, live in wat…","icon":"book-open"},{"title":"Fish: scales, gills, live in water.","icon":"leaf"}], { caption: "Animal groups" }),
           },
           {
             heading: "Key features",
             body: "We classify by: body covering (fur, feathers, scales), how they are born (live birth vs eggs), where they live (land, water, air), and what they eat.",
+            figure: acctTable(["Key point"], [["We classify by: body covering (fur, feathers, scales), how they are born (live…"]], { caption: "Key features" }),
           },
         ],
         keyFormulas: [
@@ -49,6 +52,7 @@ export const lesson101: Lesson = {
           problem: "Is a penguin a bird or a mammal?",
           solution:
             "A bird — it has feathers, a beak and lays eggs, even though it can't fly.",
+          figure: acctTable(["Key point"], [["A bird — it has feathers, a beak and lays eggs, even though it can't fly."]], { caption: "Is a penguin a bird or a mammal?" }),
         },
       },
       questions: [
@@ -193,10 +197,12 @@ export const lesson101: Lesson = {
           {
             heading: "Animal life cycles",
             body: "**Frog**: egg → tadpole → froglet → adult frog. **Butterfly**: egg → caterpillar → chrysalis → butterfly. **Bird**: egg → chick → adult.",
+            figure: cycleFigure([{"title":"Egg"},{"title":"Larva"},{"title":"Pupa"},{"title":"Adult"}], { caption: "Animal life cycles" }),
           },
           {
             heading: "Plant life cycle",
             body: "**Seed** → germination → seedling → adult plant → flower → seeds → new plants. The cycle repeats.",
+            figure: cycleFigure([{"title":"Seed"},{"title":"Seedling"},{"title":"Adult plant"},{"title":"Flower and seed"}], { caption: "Plant life cycle" }),
           },
         ],
         keyFormulas: [
@@ -210,6 +216,7 @@ export const lesson101: Lesson = {
         workedExample: {
           problem: "Order the frog life cycle.",
           solution: "Egg → tadpole → froglet → adult frog.",
+          figure: cycleFigure([{"title":"Egg"},{"title":"Tadpole"},{"title":"Froglet"},{"title":"Adult frog"}], { caption: "Order the frog life cycle." }),
         },
       },
       questions: [
@@ -349,10 +356,12 @@ export const lesson101: Lesson = {
           {
             heading: "Habitats",
             body: "**Forest**: trees, shade, many animals. **Desert**: hot, dry, few plants. **Ocean**: salty water, fish/corals. **Pond**: fresh water, frogs/insects. **Polar**: cold, ice, penguins/polar bears.",
+            figure: acctTable(["Key point"], [["Forest: trees, shade, many animals."],["Desert: hot, dry, few plants."],["Ocean: salty water, fish/corals."],["Pond: fresh water, frogs/insects."]], { caption: "Habitats" }),
           },
           {
             heading: "Adaptations",
             body: "Animals are adapted to their habitat: camel has humps for fat storage in desert; penguin has feathers for warmth in cold; fish has gills for breathing underwater. Adaptations help survival.",
+            figure: acctTable(["Key point"], [["Animals are adapted to their habitat: camel has humps for fat storage in desert…"],["Adaptations help survival."]], { caption: "Adaptations" }),
           },
         ],
         keyFormulas: [
@@ -364,6 +373,7 @@ export const lesson101: Lesson = {
           problem: "How is a camel adapted to the desert?",
           solution:
             "Humps store fat for energy; wide feet for walking on sand; can go long without water.",
+          figure: acctTable(["Key point"], [["Humps store fat for energy; wide feet for walking on sand; can go long without…"]], { caption: "How is a camel adapted to the desert?" }),
         },
       },
       questions: [
@@ -495,6 +505,43 @@ export const lesson101: Lesson = {
             finalAnswer:
               "Camouflage blends animal with surroundings, hiding it from predators; e.g. chameleon changes colour",
             commonErrors: ["Incomplete or no example."],
+          },
+        },
+        {
+          id: "edps2-u1-ha-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Classifying Living Things — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

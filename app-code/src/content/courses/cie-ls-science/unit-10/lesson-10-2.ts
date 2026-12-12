@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson1022: Lesson = {
   id: "cils-u10-lesson-10-2",
@@ -27,6 +28,36 @@ export const lesson1022: Lesson = {
           {
             heading: "Materials",
             body: "Elements = one atom type; compounds = chemically joined elements; mixtures = physically combined (can be separated). Reactions: combustion needs fuel + oxygen → CO₂ + water + energy.",
+            figure: compareTables(
+              {
+                title: "Pure substances",
+                columns: ["Type", "Example", "Separable?"],
+                rows: [
+                  ["Element", "Oxygen, iron", "No — one atom type"],
+                  [
+                    "Compound",
+                    "Water, carbon dioxide",
+                    "Only by chemical reaction",
+                  ],
+                ],
+              },
+              {
+                title: "Mixtures",
+                columns: ["Type", "Example", "Separable?"],
+                rows: [
+                  ["Mixture", "Salt water, air, alloys", "Yes — physically"],
+                  [
+                    "Separation",
+                    "Filter, evaporate, distil, magnet",
+                    "Each part keeps its own properties",
+                  ],
+                ],
+              },
+              {
+                caption:
+                  "Element + compound = pure; mixture = physically combined parts.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -45,6 +76,24 @@ export const lesson1022: Lesson = {
             "Salt dissolved in water — element, compound or mixture? How separated?",
           solution:
             "Mixture (salt + water not chemically joined). Evaporate water to recover salt.",
+          figure: processFigure(
+            [
+              {
+                title: "Salt solution",
+                subtitle: "Salt dissolved in water — a mixture",
+              },
+              {
+                title: "Heat gently",
+                subtitle: "Water evaporates; salt stays behind",
+              },
+              { title: "Recover salt", subtitle: "Pure crystals remain" },
+            ],
+            {
+              layout: "row",
+              caption:
+                "Evaporation separates a dissolved solid from its solvent.",
+            },
+          ),
         },
       },
       questions: [
@@ -327,8 +376,7 @@ export const lesson1022: Lesson = {
               {
                 kind: "principle",
                 name: "Combustion",
-                statement:
-                  "Limited O₂ → incomplete combustion → soot and CO.",
+                statement: "Limited O₂ → incomplete combustion → soot and CO.",
               },
             ],
             steps: [
@@ -339,7 +387,8 @@ export const lesson1022: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Incomplete combustion produces soot (unburnt carbon).",
+                reasoning:
+                  "Incomplete combustion produces soot (unburnt carbon).",
                 marks: 1,
                 markCode: "M",
               },
@@ -432,6 +481,18 @@ export const lesson1022: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A solution contains 20 g of salt dissolved in 80 g of water. What is the percentage by mass of salt in the solution? Enter the number only.",
+          figure: acctTable(
+            ["Component", "Mass (g)", "% of solution"],
+            [
+              ["Salt (solute)", "20", "?"],
+              ["Water (solvent)", "80", "?"],
+              ["Total solution", "100", "100%"],
+            ],
+            {
+              caption:
+                "Percentage by mass = solute $\\div$ solution $\\times\\ 100\\%$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Percentage", answer: 20, unit: "%" }],
@@ -510,8 +571,7 @@ export const lesson1022: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Salt dissolves in water; sand remains undissolved.",
+                reasoning: "Salt dissolves in water; sand remains undissolved.",
                 marks: 1,
                 markCode: "M",
               },
@@ -613,6 +673,27 @@ export const lesson1022: Lesson = {
           {
             heading: "Forces and energy",
             body: "Forces change motion (push/pull, newtons); energy transfers: kinetic (moving), potential (height), thermal, sound, light. Circuits need a complete loop; current flows from + to − conventionally.",
+            figure: acctTable(
+              ["Form of energy", "Example", "Stored in / moving?"],
+              [
+                ["Kinetic", "A rolling ball", "Moving objects"],
+                [
+                  "Gravitational potential",
+                  "A book on a shelf",
+                  "Height above ground",
+                ],
+                ["Elastic potential", "Stretched band", "Deformed material"],
+                [
+                  "Thermal / sound / light",
+                  "Hot soup, drum, torch beam",
+                  "Transferred to surroundings",
+                ],
+              ],
+              {
+                caption:
+                  "Energy changes form but is never created or destroyed.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -630,6 +711,22 @@ export const lesson1022: Lesson = {
             "A torch bulb doesn't light. Name two possible circuit problems.",
           solution:
             "Broken connection (incomplete circuit) or flat battery (no power source).",
+          figure: acctTable(
+            ["Possible fault", "Why the bulb stays off"],
+            [
+              [
+                "Broken wire / loose connection",
+                "Circuit is incomplete — no current flows",
+              ],
+              ["Flat or missing battery", "No power source — no current"],
+              ["Bulb filament broken", "Path through the bulb is broken"],
+              ["Switch left open", "Circuit incomplete at the switch"],
+            ],
+            {
+              caption:
+                "A bulb lights only with a complete circuit AND a power source.",
+            },
+          ),
         },
       },
       questions: [
@@ -951,12 +1048,14 @@ export const lesson1022: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Kinetic energy depends on both mass and speed squared.",
+                reasoning:
+                  "Kinetic energy depends on both mass and speed squared.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Both vehicles have the same speed, so $v^2$ is the same.",
+                reasoning:
+                  "Both vehicles have the same speed, so $v^2$ is the same.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1173,7 +1272,8 @@ export const lesson1022: Lesson = {
               {
                 kind: "law",
                 name: "Energy",
-                statement: "$E = Pt$ — energy in kWh when power is in kW and time in hours.",
+                statement:
+                  "$E = Pt$ — energy in kWh when power is in kW and time in hours.",
               },
             ],
             steps: [
@@ -1202,6 +1302,23 @@ export const lesson1022: Lesson = {
           {
             heading: "Mixed practice",
             body: "Checkpoint questions combine materials science, forces and motion, electricity and waves. Show formula substitutions and units.",
+            figure: acctTable(
+              ["Topic", "Key formula / idea"],
+              [
+                ["Speed", "$v = \\frac{s}{t}$ — m/s"],
+                ["Ohm's law", "$V = IR$ — volts, amps, ohms"],
+                ["Electrical energy", "$E = Pt$ — joules or kWh"],
+                ["Separation", "Filter → evaporate → distil → magnetise"],
+                [
+                  "States of matter",
+                  "Fixed shape/volume = solid; particles explain all",
+                ],
+              ],
+              {
+                caption:
+                  "Mixed questions test several topics at once — pick the right formula.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -1211,6 +1328,18 @@ export const lesson1022: Lesson = {
         workedExample: {
           problem: "A car travels $150\\ m$ in $30\\ s$. Find its speed.",
           solution: "$v = \\frac{150}{30} = 5\\ m\\,s^{-1}$.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value", "Unit"],
+            [
+              ["Distance", "$s$", "150", "m"],
+              ["Time", "$t$", "30", "s"],
+              ["Speed", "$v = \\frac{s}{t}$", "5", "$\\text{m s}^{-1}$"],
+            ],
+            {
+              caption:
+                "Substitute into $v = \\frac{s}{t}$ and include the unit.",
+            },
+          ),
         },
       },
       questions: [
@@ -1307,6 +1436,18 @@ export const lesson1022: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Two $6\\ \\Omega$ resistors are connected in series to a $12\\ V$ battery. Find the total resistance and the current in the circuit.",
+          figure: acctTable(
+            ["Component", "Resistance", "Note"],
+            [
+              ["Resistor 1", "$6\\ \\Omega$", "In series"],
+              ["Resistor 2", "$6\\ \\Omega$", "In series"],
+              ["Battery", "$12\\ V$", "Total voltage"],
+            ],
+            {
+              caption:
+                "Series circuit: resistances add; $V = IR$ applies to the whole circuit.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1485,7 +1626,8 @@ export const lesson1022: Lesson = {
               {
                 kind: "law",
                 name: "Energy",
-                statement: "$E = Pt$ — energy in kWh = power in kW × time in hours.",
+                statement:
+                  "$E = Pt$ — energy in kWh = power in kW × time in hours.",
               },
             ],
             steps: [
@@ -1526,7 +1668,8 @@ export const lesson1022: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "This lets current flow along the cable with little energy loss.",
+                reasoning:
+                  "This lets current flow along the cable with little energy loss.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1556,7 +1699,10 @@ export const lesson1022: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "are fixed in position" },
-              { id: "b", text: "slide past each other but stay close together" },
+              {
+                id: "b",
+                text: "slide past each other but stay close together",
+              },
               { id: "c", text: "do not move at all" },
               { id: "d", text: "are far apart and move freely" },
             ],
@@ -1592,7 +1738,11 @@ export const lesson1022: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Ohm's law", statement: "$R = \\frac{V}{I}$." },
+              {
+                kind: "law",
+                name: "Ohm's law",
+                statement: "$R = \\frac{V}{I}$.",
+              },
             ],
             steps: [
               {
@@ -1629,7 +1779,8 @@ export const lesson1022: Lesson = {
               {
                 kind: "property",
                 name: "Energy transfer",
-                statement: "Electrical energy in a bulb becomes light and heat.",
+                statement:
+                  "Electrical energy in a bulb becomes light and heat.",
               },
             ],
             steps: [
@@ -1654,7 +1805,8 @@ export const lesson1022: Lesson = {
               {
                 kind: "principle",
                 name: "Series circuit",
-                statement: "In series the voltage is shared between components.",
+                statement:
+                  "In series the voltage is shared between components.",
               },
             ],
             steps: [
@@ -1723,7 +1875,8 @@ export const lesson1022: Lesson = {
               {
                 kind: "principle",
                 name: "Energy transfer",
-                statement: "Chemical energy in fuel is released as thermal and light energy.",
+                statement:
+                  "Chemical energy in fuel is released as thermal and light energy.",
               },
             ],
             steps: [
@@ -1734,8 +1887,7 @@ export const lesson1022: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Burning the wax releases this energy as heat.",
+                reasoning: "Burning the wax releases this energy as heat.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1754,6 +1906,61 @@ export const lesson1022: Lesson = {
             ],
             finalAnswer:
               "Chemical energy in wax → thermal + light energy → dissipated to surroundings.",
+          },
+        },
+        {
+          id: "cils-u10-s8-mx-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows three bulbs connected in series to a $12\\ V$ battery. (a) Calculate the total resistance of the circuit. (b) Calculate the current flowing through each bulb. (c) Calculate the voltage across bulb B. (d) Explain why all three bulbs go out if bulb B's filament breaks.",
+          figure: acctTable(
+            ["Component", "Resistance", "Note"],
+            [
+              ["Bulb A", "$4\\ \\Omega$", "In series"],
+              ["Bulb B", "$6\\ \\Omega$", "In series"],
+              ["Bulb C", "$2\\ \\Omega$", "In series"],
+              ["Battery", "$12\\ V$", "Total voltage"],
+            ],
+            {
+              caption: "Series circuit: one path for current, resistances add.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Series circuit",
+                statement:
+                  "Resistances add in series; $V = IR$; one break stops all current.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$R_{total} = 4 + 6 + 2 = 12\\ \\Omega$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$I = \\frac{V}{R} = \\frac{12}{12} = 1\\ A$ — same current through every bulb.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$V_B = IR = 1 \\times 6 = 6\\ V$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "In series there is only one path — a break in bulb B makes the circuit incomplete so current stops everywhere.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$12\\ \\Omega$; $1\\ A$; $6\\ V$; single path — break stops all current",
           },
         },
       ],

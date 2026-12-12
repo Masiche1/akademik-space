@@ -1,4 +1,38 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  ibChemHlOrbitalFigure,
+  ibChemHlSubshellEnergyFigure,
+  processFigure,
+} from "../figures.ts";
+import type { DiagramSpecInput } from "../figures.ts";
+
+/** Octahedral crystal-field splitting diagram: $t_{2g}$ lower, $e_g$ higher, gap $\Delta_o$. */
+function octahedralSplittingFigure(caption?: string): DiagramSpecInput {
+  return {
+    kind: "geometry",
+    view: { x: [-0.5, 7.4], y: [0.4, 5.8] },
+    grid: false,
+    axes: false,
+    elements: [
+      { t: "segment", from: [0.8, 1.6], to: [3.0, 1.6] },
+      { t: "segment", from: [0.8, 2.0], to: [3.0, 2.0] },
+      { t: "segment", from: [0.8, 2.4], to: [3.0, 2.4] },
+      { t: "segment", from: [3.8, 4.2], to: [6.0, 4.2] },
+      { t: "segment", from: [3.8, 4.6], to: [6.0, 4.6] },
+      { t: "segment", from: [3.4, 2.4], to: [3.4, 4.2], arrow: true, dashed: true },
+      { t: "label", at: [3.1, 3.35], text: "$\\Delta_o$" },
+      { t: "label", at: [7.0, 2.0], text: "$t_{2g}$ (lower)", anchor: "end" },
+      { t: "label", at: [7.0, 4.4], text: "$e_g$ (higher)", anchor: "end" },
+      { t: "label", at: [1.9, 1.0], text: "d-orbitals split by ligands" },
+    ],
+    caption:
+      caption ??
+      "Octahedral crystal field: the five d orbitals split into a lower $t_{2g}$ set and a higher $e_g$ set separated by $\\Delta_o$.",
+  };
+}
 
 export const lesson13: Lesson = {
   id: "chemhl-u1-lesson-1-3",
@@ -48,14 +82,66 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "Why transition metals are special",
+            figure: ibChemHlSubshellEnergyFigure({
+              caption:
+                "For transition metals the $4s$ and $3d$ subshells lie very close in energy, so electrons can be lost from both — giving variable oxidation states.",
+            }),
             body: "In the first-row d-block, the $4s$ and $3d$ subshells have very similar energies. This means transition metals can lose electrons from both subshells, giving a range of oxidation states — e.g. Mn shows $+2$ to $+7$. The similar energies also allow d electrons to participate in bonding, making the metals hard, dense, high-melting and excellent conductors of heat and electricity.",
           },
           {
             heading: "Catalysis and complex formation",
+            figure: processFigure(
+              [
+                {
+                  title: "Reactants adsorb",
+                  subtitle: "Molecules bind to the metal surface or complex ion",
+                  icon: "flask-conical",
+                },
+                {
+                  title: "Metal cycles oxidation state",
+                  subtitle: "Variable OS provides an alternative pathway with lower Ea",
+                  icon: "repeat",
+                },
+                {
+                  title: "Products desorb",
+                  subtitle: "Products leave, freeing the active site",
+                  icon: "zap",
+                },
+                {
+                  title: "Catalyst regenerated",
+                  subtitle: "Metal returns to its original state for reuse",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption:
+                  "Heterogeneous/homogeneous catalysis: the transition metal cycles between oxidation states, lowering the activation energy without being consumed.",
+              },
+            ),
             body: "Transition metals and their compounds are effective catalysts because they can adopt variable oxidation states and provide surfaces or ions that bind and activate reactants. Their ions readily accept lone pairs from ligands (water, ammonia, chloride, cyanide) to form coordination complexes — this is why aqueous transition metal solutions are coloured and why ligands can be substituted in reactions.",
           },
           {
             heading: "Oxidation states and compounds",
+            figure: acctTable(
+              ["Element", "Common oxidation states", "Example compound / ion"],
+              [
+                ["Ti", "$+2, +3, +4$", "TiO$_2$ (+4)"],
+                ["V", "$+2$ to $+5$", "VO$_2^+$ (+5)"],
+                ["Cr", "$+3, +6$", "Cr$_2$O$_7^{2-}$ (+6)"],
+                ["Mn", "$+2$ to $+7$", "MnO$_4^-$ (+7)"],
+                ["Fe", "$+2, +3$", "Fe$^{3+}$ aq"],
+                ["Co", "$+2, +3$", "[Co(CN)$_6$]$^{3-}$"],
+                ["Cu", "$+1, +2$", "[Cu(H$_2$O)$_6$]$^{2+}$"],
+                ["Zn", "$+2$ only", "Zn$^{2+}$"],
+              ],
+              {
+                title: "Oxidation states across the first-row d-block",
+                caption:
+                  "Variable oxidation states are most common in the middle of the series; Zn shows only +2 (fixed d¹⁰ configuration).",
+              },
+            ),
             body: "Common oxidation states include $+2$ and $+3$ for most of the series; higher states appear toward the middle (Mn $+7$ in permanganate, Cr $+6$ in dichromate). The stability of a given state depends on the metal's position — earlier metals favour lower states, later metals higher ones. Many transition metal compounds are coloured because of d-d transitions, and several oxides and hydroxides are amphoteric.",
           },
         ],
@@ -79,6 +165,14 @@ export const lesson13: Lesson = {
         workedExample: {
           problem:
             "Iron forms both Fe$^{2+}$ and Fe$^{3+}$ ions. Explain why iron can show these two oxidation states using electron configuration arguments.",
+          figure: ibChemHlOrbitalFigure({
+            rows: [
+              { label: "4s", boxes: ["↑↓"] },
+              { label: "3d", boxes: ["↑↓", "↑", "↑", "↑", "↑"] },
+            ],
+            caption:
+              "Fe is $[Ar]\\,4s^2 3d^6$: losing the two $4s$ electrons gives Fe$^{2+}$ ($3d^6$); removing one more $3d$ electron gives the half-filled, stable Fe$^{3+}$ ($3d^5$).",
+          }),
           solution:
             "Fe is $[Ar]\\,4s^2 3d^6$. The $4s$ electrons are removed first, and then one or more $3d$ electrons can also be removed because $4s$ and $3d$ energies are similar. Losing two electrons gives Fe$^{2+}$ ($3d^6$); losing a third gives Fe$^{3+}$ ($3d^5$), which has a stable half-filled subshell.",
         },
@@ -229,6 +323,30 @@ export const lesson13: Lesson = {
           paper: "3",
           totalMarks: 8,
           stem: "Hydrated copper(II) ions, $[Cu(H_2O)_6]^{2+}$, are pale blue. Adding concentrated ammonia turns the solution deep blue-violet as $[Cu(NH_3)_4(H_2O)_2]^{2+}$ forms.",
+          figure: compareTables(
+            {
+              title: "$[Cu(H_2O)_6]^{2+}$",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Ligand", "H$_2$O — weak field"],
+                ["$\\Delta_o$", "small"],
+                ["Colour", "pale blue"],
+              ],
+            },
+            {
+              title: "$[Cu(NH_3)_4(H_2O)_2]^{2+}$",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Ligand", "NH$_3$ — stronger field"],
+                ["$\\Delta_o$", "larger"],
+                ["Colour", "deep blue-violet"],
+              ],
+            },
+            {
+              caption:
+                "Ligand substitution changes $\\Delta_o$, shifting the absorbed wavelength and hence the observed colour.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -412,9 +530,7 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "**(a)** $+7$",
-            commonErrors: [
-              "Forgetting the overall $-1$ charge of the ion.",
-            ],
+            commonErrors: ["Forgetting the overall $-1$ charge of the ion."],
           },
         },
         {
@@ -476,8 +592,7 @@ export const lesson13: Lesson = {
               {
                 kind: "formula",
                 name: "Oxidation state calculation",
-                statement:
-                  "$2x + 7(-2) = -2$, so $x = +6$.",
+                statement: "$2x + 7(-2) = -2$, so $x = +6$.",
               },
             ],
             steps: [
@@ -495,9 +610,7 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "$+6$",
-            commonErrors: [
-              "Using only one Cr atom in the calculation.",
-            ],
+            commonErrors: ["Using only one Cr atom in the calculation."],
           },
         },
         {
@@ -508,9 +621,7 @@ export const lesson13: Lesson = {
           stem: "Calculate the number of d electrons in the Fe$^{3+}$ ion.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "d electrons", answer: 5 },
-            ],
+            parts: [{ label: "d electrons", answer: 5 }],
           },
           markscheme: {
             principles: [
@@ -554,9 +665,7 @@ export const lesson13: Lesson = {
           stem: "Calculate the number of d electrons in the Ni$^{2+}$ ion.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "d electrons", answer: 8 },
-            ],
+            parts: [{ label: "d electrons", answer: 8 }],
           },
           markscheme: {
             principles: [
@@ -569,14 +678,12 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Remove the two $4s$ electrons to form Ni$^{2+}$.",
+                reasoning: "Remove the two $4s$ electrons to form Ni$^{2+}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "The remaining configuration is $[Ar]\\,3d^8$.",
+                reasoning: "The remaining configuration is $[Ar]\\,3d^8$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -617,8 +724,7 @@ export const lesson13: Lesson = {
             steps: [
               {
                 part: "V in VO$_2^+$",
-                reasoning:
-                  "Set up the charge balance: $x + 2(-2) = +1$.",
+                reasoning: "Set up the charge balance: $x + 2(-2) = +1$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -630,8 +736,7 @@ export const lesson13: Lesson = {
               },
               {
                 part: "Cr in CrO$_4^{2-}$",
-                reasoning:
-                  "Set up the charge balance: $y + 4(-2) = -2$.",
+                reasoning: "Set up the charge balance: $y + 4(-2) = -2$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -642,8 +747,7 @@ export const lesson13: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "V is $+5$ in VO$_2^+$; Cr is $+6$ in CrO$_4^{2-}$.",
+            finalAnswer: "V is $+5$ in VO$_2^+$; Cr is $+6$ in CrO$_4^{2-}$.",
             commonErrors: [
               "Ignoring the sign of the ion charge when solving for $x$.",
             ],
@@ -841,8 +945,7 @@ export const lesson13: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Explain why both ions are coloured in aqueous solution.",
+              prompt: "Explain why both ions are coloured in aqueous solution.",
               marks: 3,
             },
             {
@@ -871,7 +974,8 @@ export const lesson13: Lesson = {
               },
               {
                 part: "a",
-                reasoning: "Fe$^{2+}$ loses the two $4s$ electrons: $[Ar]\\,3d^6$.",
+                reasoning:
+                  "Fe$^{2+}$ loses the two $4s$ electrons: $[Ar]\\,3d^6$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1004,14 +1108,59 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "The crystal field",
+            figure: octahedralSplittingFigure(
+              "Ligands split the five degenerate d orbitals into lower $t_{2g}$ and higher $e_g$ sets — the spectrochemical series orders ligands by the size of $\\Delta_o$ they produce.",
+            ),
             body: "In a free transition metal ion all five d orbitals are degenerate (equal energy). When ligands surround the ion they create an electrostatic field — the crystal field — that splits the d orbitals into a lower-energy set and a higher-energy set. For octahedral complexes the $t_{2g}$ set ($d_{xy}, d_{xz}, d_{yz}$) is lower and the $e_g$ set ($d_{z^2}, d_{x^2-y^2}$) is higher; the energy gap is $\\Delta_o$. Different ligands produce different $\\Delta_o$: the spectrochemical series runs I$^-$ < Br$^-$ < Cl$^-$ < F$^-$ < H$_2$O < NH$_3$ < en < CN$^-$ < CO, with CN$^-$ and CO strongest.",
           },
           {
             heading: "From splitting to colour",
+            figure: acctTable(
+              ["Absorbed light", "Observed (complementary) colour"],
+              [
+                ["red", "green"],
+                ["orange", "blue"],
+                ["yellow", "violet"],
+                ["green", "red"],
+                ["blue", "orange"],
+                ["violet", "yellow"],
+              ],
+              {
+                title: "Absorbed vs observed colour",
+                caption:
+                  "A d-d transition absorbs the complementary colour; $\\Delta_o = hf = hc/\\lambda$ links the absorbed wavelength to the splitting energy.",
+              },
+            ),
             body: "A d-d transition promotes an electron from a lower to a higher d orbital, absorbing a photon of energy $\\Delta_o = hf = \\frac{hc}{\\lambda}$. The colour seen is the complement of the absorbed wavelength: a complex absorbing orange light appears blue. Strong-field ligands give large $\\Delta_o$ (absorb high-energy/blue-violet light → appear yellow/red); weak-field ligands give small $\\Delta_o$ (absorb red/orange → appear blue/green).",
           },
           {
             heading: "Spin states",
+            figure: compareTables(
+              {
+                title: "Low-spin complex",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["$\\Delta_o$ vs pairing energy", "large $\\Delta_o$ — pairing is cheaper"],
+                  ["Electron arrangement", "pairs fill $t_{2g}$ before $e_g$ is used"],
+                  ["Unpaired electrons", "few or none"],
+                  ["Magnetism", "diamagnetic or weakly paramagnetic"],
+                ],
+              },
+              {
+                title: "High-spin complex",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["$\\Delta_o$ vs pairing energy", "small $\\Delta_o$ — promotion is cheaper"],
+                  ["Electron arrangement", "electrons spread singly across all d orbitals"],
+                  ["Unpaired electrons", "many"],
+                  ["Magnetism", "strongly paramagnetic"],
+                ],
+              },
+              {
+                caption:
+                  "Spin state is decided by comparing $\\Delta_o$ with the electron-pairing energy; strong-field ligands favour low spin.",
+              },
+            ),
             body: "If $\\Delta_o$ is large compared with the electron-pairing energy, electrons pair up in the lower orbitals before occupying the higher set — a low-spin complex. If $\\Delta_o$ is small, electrons spread singly across all d orbitals first — a high-spin complex. Spin state affects magnetism: low-spin complexes are often diamagnetic or weakly paramagnetic, high-spin ones strongly paramagnetic.",
           },
         ],
@@ -1035,6 +1184,9 @@ export const lesson13: Lesson = {
         workedExample: {
           problem:
             "A complex absorbs light of wavelength $500$ nm. Calculate the splitting energy $\\Delta_o$ in kJ mol$^{-1}$.",
+          figure: octahedralSplittingFigure(
+            "The absorbed photon energy equals the d–d splitting: $\\Delta_o = hf = hc/\\lambda$.",
+          ),
           solution:
             "$\\Delta_o = \\frac{hc}{\\lambda} = \\frac{(6.626 \\times 10^{-34})(3.00 \\times 10^8)}{500 \\times 10^{-9}} = 3.98 \\times 10^{-19}$ J per photon; per mole $= 3.98 \\times 10^{-19} \\times 6.022 \\times 10^{23} = 239$ kJ mol$^{-1}$.",
         },
@@ -1403,8 +1555,7 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Orange's complementary colour is blue.",
+                reasoning: "Orange's complementary colour is blue.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1426,10 +1577,18 @@ export const lesson13: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "A complex absorbs light of wavelength $450$ nm. Calculate the crystal field splitting energy $\\Delta_o$ in kJ mol$^{-1}$.",
+          figure: octahedralSplittingFigure(
+            "The d–d transition absorbs a $450$ nm photon, so $\\Delta_o = hc/\\lambda$ for this complex.",
+          ),
           response: {
             type: "numeric",
             parts: [
-              { label: "Splitting energy", answer: 266, tolerance: 1, unit: "kJ mol$^{-1}$" },
+              {
+                label: "Splitting energy",
+                answer: 266,
+                tolerance: 1,
+                unit: "kJ mol$^{-1}$",
+              },
             ],
           },
           markscheme: {
@@ -1443,8 +1602,7 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Calculate the photon energy and scale to one mole.",
+                reasoning: "Calculate the photon energy and scale to one mole.",
                 working:
                   "\\frac{6.626 \\times 10^{-34} \\times 3.00 \\times 10^8}{450 \\times 10^{-9}} \\times 6.022 \\times 10^{23} \\div 1000",
                 marks: 1,
@@ -1476,6 +1634,9 @@ export const lesson13: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "A complex has a crystal field splitting energy of $200$ kJ mol$^{-1}$. Calculate the wavelength of light absorbed in the d-d transition.",
+          figure: octahedralSplittingFigure(
+            "Here $\\Delta_o = 200$ kJ mol$^{-1}$ is known; rearrange $\\Delta_o = hc/\\lambda$ to find the absorbed wavelength.",
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1533,12 +1694,48 @@ export const lesson13: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "Calculate the energy, in kJ mol$^{-1}$, of photons of wavelength $400$ nm and of photons of wavelength $700$ nm, and hence the difference between them.",
+          figure: graphFigure({
+            x: [350, 750],
+            y: [0, 350],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [400, 299],
+                  [450, 266],
+                  [500, 239],
+                  [550, 218],
+                  [600, 199],
+                  [650, 184],
+                  [700, 171],
+                ],
+                label: "photon energy / kJ mol⁻¹",
+              },
+            ],
+            caption:
+              "Photon energy $E = hc/\\lambda$ falls as wavelength increases across the visible region.",
+          }),
           response: {
             type: "numeric",
             parts: [
-              { label: "400 nm photons", answer: 299, tolerance: 1, unit: "kJ mol$^{-1}$" },
-              { label: "700 nm photons", answer: 103, tolerance: 1, unit: "kJ mol$^{-1}$" },
-              { label: "Difference", answer: 196, tolerance: 1, unit: "kJ mol$^{-1}$" },
+              {
+                label: "400 nm photons",
+                answer: 299,
+                tolerance: 1,
+                unit: "kJ mol$^{-1}$",
+              },
+              {
+                label: "700 nm photons",
+                answer: 103,
+                tolerance: 1,
+                unit: "kJ mol$^{-1}$",
+              },
+              {
+                label: "Difference",
+                answer: 196,
+                tolerance: 1,
+                unit: "kJ mol$^{-1}$",
+              },
             ],
           },
           markscheme: {
@@ -1553,8 +1750,7 @@ export const lesson13: Lesson = {
             steps: [
               {
                 part: "400 nm photons",
-                reasoning:
-                  "Calculate molar photon energy at $400$ nm.",
+                reasoning: "Calculate molar photon energy at $400$ nm.",
                 working:
                   "\\frac{6.626 \\times 10^{-34} \\times 3.00 \\times 10^8}{400 \\times 10^{-9}} \\times 6.022 \\times 10^{23} \\div 1000",
                 marks: 1,
@@ -1569,8 +1765,7 @@ export const lesson13: Lesson = {
               },
               {
                 part: "700 nm photons",
-                reasoning:
-                  "Calculate molar photon energy at $700$ nm.",
+                reasoning: "Calculate molar photon energy at $700$ nm.",
                 working:
                   "\\frac{6.626 \\times 10^{-34} \\times 3.00 \\times 10^8}{700 \\times 10^{-9}} \\times 6.022 \\times 10^{23} \\div 1000",
                 marks: 1,
@@ -1812,6 +2007,32 @@ export const lesson13: Lesson = {
           paper: "3",
           totalMarks: 9,
           stem: "Two cobalt(III) complexes are compared: $[CoF_6]^{3-}$ (weak field) and $[Co(CN)_6]^{3-}$ (strong field).",
+          figure: compareTables(
+            {
+              title: "$[CoF_6]^{3-}$ — weak field",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Ligand", "F$^-$ — weak field"],
+                ["$\\Delta_o$", "small"],
+                ["Spin state (Co$^{3+}$, d$^6$)", "high spin — 4 unpaired"],
+                ["Magnetism", "paramagnetic"],
+              ],
+            },
+            {
+              title: "$[Co(CN)_6]^{3-}$ — strong field",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Ligand", "CN$^-$ — strong field"],
+                ["$\\Delta_o$", "large"],
+                ["Spin state (Co$^{3+}$, d$^6$)", "low spin — 0 unpaired"],
+                ["Magnetism", "diamagnetic"],
+              ],
+            },
+            {
+              caption:
+                "The same d$^6$ metal gives different spin states and magnetism depending on ligand field strength.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -1966,6 +2187,75 @@ export const lesson13: Lesson = {
               "Zn$^{2+}$ is d$^{10}$ (full, no d-d transition → colourless); Cu$^{2+}$ is d$^9$ (partially filled → coloured).",
             commonErrors: [
               "Saying Zn$^{2+}$ has no d electrons — it has ten, but the subshell is full.",
+            ],
+          },
+        },
+        {
+          id: "chemhl-u1-cc-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The table shows the wavelengths absorbed by four octahedral complexes in their d–d transitions. Calculate the crystal field splitting energy $\\Delta_o$, in kJ mol$^{-1}$, for complex D, which absorbs at $620$ nm.",
+          figure: acctTable(
+            ["Complex", "Absorbed wavelength / nm"],
+            [
+              ["A", "450"],
+              ["B", "520"],
+              ["C", "580"],
+              ["D", "620"],
+            ],
+            {
+              title: "d–d absorption wavelengths",
+              caption:
+                "Each complex's $\\Delta_o$ equals the energy of the photon it absorbs: $\\Delta_o = hc/\\lambda$.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Splitting energy",
+                answer: 193,
+                tolerance: 1,
+                unit: "kJ mol$^{-1}$",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Splitting energy",
+                statement:
+                  "$\\Delta_o = \\frac{hc}{\\lambda}$ per photon; multiply by $N_A$ for the molar value.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Calculate the photon energy at $620$ nm and scale to one mole.",
+                working:
+                  "\\frac{6.626 \\times 10^{-34} \\times 3.00 \\times 10^8}{620 \\times 10^{-9}} \\times 6.022 \\times 10^{23} \\div 1000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the per-photon energy.",
+                working: "3.21 \\times 10^{-19} \\text{ J}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the molar splitting energy.",
+                working: "193 \\text{ kJ mol}^{-1}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$193$ kJ mol$^{-1}$",
+            commonErrors: [
+              "Forgetting to convert nm to m in the wavelength.",
+              "Reporting the per-photon energy rather than the molar value.",
             ],
           },
         },

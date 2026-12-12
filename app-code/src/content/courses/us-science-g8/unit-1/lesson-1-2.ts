@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forceFigure } from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "s8-u1-lesson-1-2",
@@ -59,10 +60,12 @@ export const lesson12: Lesson = {
           {
             heading: "Gravity is always attractive",
             body: "Every object with mass pulls on every other object with mass. This force is **gravity**. It is always **attractive** and acts without contact, so it is a **non-contact force** acting through a gravitational **field**.\n\nThe strength of the gravitational force depends on two things:\n\n- **Mass:** the larger the masses of the objects, the stronger the force.\n- **Distance:** the farther apart the objects are, the weaker the force.\n\nYou do not notice the pull between everyday objects because their masses are tiny. You notice Earth's pull because Earth's mass is enormous. The Sun's huge mass is why it keeps the planets in orbit.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"},{"name":"pull","direction":"left"}], blockLabel: "object", caption: "Gravity is always attractive" }),
           },
           {
             heading: "Mass and weight",
             body: "**Mass** is the amount of matter in an object, in kilograms. It does not change with location. **Weight** is the force of gravity on the object, in newtons.\n\n$$W=mg$$\n\n$g$ is the gravitational field strength, in $\\text{N/kg}$. On Earth $g\\approx9.8\\text{ N/kg}$, on the Moon $g\\approx1.6\\text{ N/kg}$ and on Jupiter $g\\approx24.8\\text{ N/kg}$. An astronaut has the same mass everywhere but weighs less on the Moon, because the Moon has less mass than Earth.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Mass and weight" }),
           },
         ],
         keyFormulas: [
@@ -81,6 +84,7 @@ export const lesson12: Lesson = {
             "A rover has a mass of 90 kg. Calculate its weight on Mars, where $g=3.7\\text{ N/kg}$.",
           solution:
             "$W=mg=90\\times3.7=333\\text{ N}$. Its mass is still 90 kg.",
+          figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A rover has a mass of 90 kg. Calculate its weight on Mars, where g=3…" }),
         },
       },
       questions: [
@@ -362,10 +366,12 @@ export const lesson12: Lesson = {
           {
             heading: "Electric and magnetic forces",
             body: "**Electric forces** act between charged objects. **Like charges repel** and **opposite charges attract**. The force is stronger when the charges are larger and when they are closer together.\n\n**Magnetic forces** act between magnets. **Like poles repel** and **opposite poles attract**. A magnet is surrounded by a **magnetic field**, drawn with field lines that point from north to south outside the magnet. Where the lines are closer together, the field is stronger.\n\nElectric and magnetic forces are both non-contact forces that act through fields. They can attract or repel, unlike gravity, which only attracts.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Electric and magnetic forces" }),
           },
           {
             heading: "Electromagnets",
             body: "A current in a wire produces a magnetic field. Coiling the wire into a **solenoid** and adding an **iron core** makes a strong **electromagnet**.\n\nThe strength of an electromagnet increases when you:\n\n- increase the **current** (use more batteries or a higher voltage),\n- increase the **number of turns** of wire in the coil,\n- add an **iron core**.\n\nUnlike a permanent magnet, an electromagnet can be switched on and off, and its strength can be controlled. This makes it useful in scrapyard cranes, doorbells, motors and speakers.",
+            figure: acctTable(["Key point"], [["increase the current (use more batteries or a higher voltage),"],["increase the number of turns of wire in the coil,"],["add an iron core."]], { caption: "Electromagnets" }),
           },
         ],
         keyFormulas: [
@@ -387,6 +393,7 @@ export const lesson12: Lesson = {
             "A student builds an electromagnet that picks up 4 paper clips. Suggest two changes that will let it pick up more.",
           solution:
             "Increase the current by adding a second battery, and wind more turns of wire into the coil (or add an iron core if there is none). Each change makes the magnetic field stronger.",
+          figure: acctTable(["Key point"], [["Increase the current by adding a second battery, and wind more turns of wire in…"],["Each change makes the magnetic field stronger."]], { caption: "A student builds an electromagnet that picks up 4 paper clips. Sugges…" }),
         },
       },
       questions: [
@@ -635,6 +642,43 @@ export const lesson12: Lesson = {
             ],
             examinerNote:
               "(b) Allow 'field is stronger near the poles'. (d) Allow ecf for the explanation if a different number is given with a valid pattern. (e) Allow 'can be turned on and off' oe.",
+          },
+        },
+        {
+          id: "s8-u1-electric-magnetic-forces-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Gravity, Electricity and Magnetism — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

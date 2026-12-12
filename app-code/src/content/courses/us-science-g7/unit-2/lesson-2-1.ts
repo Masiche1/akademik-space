@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { atomFigure, dataGraph, particleFigure, soundFigure } from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "s7-u2-lesson-2-1",
@@ -58,14 +59,21 @@ export const lesson21: Lesson = {
           {
             heading: "Atoms and elements",
             body: "All matter is made of tiny particles called **atoms**. An **element** is a pure substance made of only one kind of atom. Gold, aluminum, oxygen and carbon are elements. There are about 118 known elements, and each has its own symbol, such as $\\text{Au}$ for gold and $\\text{O}$ for oxygen.\n\nAtoms can join together. Two or more atoms bonded together form a **molecule**. Oxygen gas is made of molecules with two oxygen atoms, written $\\text{O}_2$. It is still an element because both atoms are the same kind.",
+            figure: atomFigure({
+              symbol: "O\\text{ atom}",
+              caption:
+                "An atom — the smallest unit of an element. Two bonded oxygen atoms still make an element, $\\text{O}_2$.",
+            }),
           },
           {
             heading: "Compounds",
             body: "A **compound** is made of atoms of two or more different elements that are chemically bonded in a fixed ratio. Water, $\\text{H}_2\\text{O}$, always has 2 hydrogen atoms for every 1 oxygen atom. Carbon dioxide, $\\text{CO}_2$, always has 1 carbon atom for every 2 oxygen atoms.\n\nA compound has properties that are different from the elements it is made from. Hydrogen is a flammable gas and oxygen helps things burn, but water is a liquid that can put out a fire. A compound can only be broken down by a chemical change.",
+            figure: particleFigure("liquid", { caption: "Compounds" }),
           },
           {
             heading: "Mixtures",
             body: "A **mixture** is two or more substances that are only physically combined. Air is a mixture of nitrogen, oxygen and other gases. The parts keep their own properties, can be present in any amounts, and can be separated by physical methods such as filtering, evaporating or using a magnet.\n\nTo classify a particle model, ask two questions. Are all the particles the same? If yes, it is a pure substance. If the pure substance has only one kind of atom it is an element; if it has more than one kind it is a compound. If the model shows different kinds of particles that are not bonded in a set pattern, it is a mixture.",
+            figure: particleFigure("gas", { caption: "Mixtures" }),
           },
         ],
         keyFormulas: [
@@ -90,6 +98,7 @@ export const lesson21: Lesson = {
             "A model of sample Q shows many identical particles. Each particle is made of 1 sodium atom joined to 1 chlorine atom. A model of sample R shows sodium atoms and chlorine atoms mixed together but not joined. Classify Q and R.",
           solution:
             "In Q all the particles are identical, so it is a pure substance. Each particle contains two different kinds of atoms bonded together in a 1:1 ratio, so Q is a **compound** (sodium chloride, $\\text{NaCl}$). In R the atoms are not bonded and are simply mixed, so R is a **mixture**.",
+          figure: particleFigure("solid", { caption: "A model of sample Q shows many identical particles. Each particle is…" }),
         },
       },
       questions: [
@@ -366,14 +375,17 @@ export const lesson21: Lesson = {
           {
             heading: "What is density?",
             body: "**Density** tells you how much mass is packed into a given volume. A block of lead and a block of wood can be the same size, but the lead block has far more mass, so lead has a higher density.\n\n$$\\rho=\\frac{m}{V}$$\n\nHere $\\rho$ (the Greek letter rho) is density, $m$ is mass and $V$ is volume. Mass is measured in grams (g) or kilograms (kg). Volume is measured in cubic centimeters ($\\text{cm}^3$) or milliliters (mL). Density is then in $\\text{g/cm}^3$. Note that $1\\text{ mL}=1\\text{ cm}^3$.",
+            figure: soundFigure({ caption: "What is density?" }),
           },
           {
             heading: "Finding mass and volume",
             body: "Mass is measured with a balance. The volume of a regular solid is found with a formula: for a rectangular block, $V=\\text{length}\\times\\text{width}\\times\\text{height}$. The volume of an irregular solid, like a stone, is found by **displacement**: place it in a measuring cylinder of water and subtract the starting water level from the new level.",
+            figure: particleFigure("solid", { caption: "Finding mass and volume" }),
           },
           {
             heading: "Density as a characteristic property",
             body: "Density is a **characteristic property**: it is the same for any sample of a pure substance, whatever its size. Cutting an iron block in half halves its mass and its volume, but the density stays $7.9\\text{ g/cm}^3$. This lets scientists identify unknown substances by comparing a calculated density to a table of known values.\n\nDensity also predicts floating and sinking. Water has a density of $1.0\\text{ g/cm}^3$. An object with a lower density than the liquid floats; one with a higher density sinks.",
+            figure: soundFigure({ caption: "Density as a characteristic property" }),
           },
         ],
         keyFormulas: [
@@ -389,6 +401,7 @@ export const lesson21: Lesson = {
             "A metal cube has sides of 3.0 cm and a mass of 243 g. Calculate its density and decide whether it could be aluminum (density $2.7\\text{ g/cm}^3$) or iron (density $7.9\\text{ g/cm}^3$).",
           solution:
             "Volume: $V=3.0\\times3.0\\times3.0=27\\text{ cm}^3$. Density: $\\rho=\\dfrac{m}{V}=\\dfrac{243}{27}=9.0\\text{ g/cm}^3$. This matches neither aluminum nor iron, so the cube is a different metal. (Copper has a density of about $9.0\\text{ g/cm}^3$.)",
+          figure: soundFigure({ caption: "A metal cube has sides of 3.0 cm and a mass of 243 g. Calculate its d…" }),
         },
       },
       questions: [
@@ -650,6 +663,43 @@ export const lesson21: Lesson = {
             ],
             examinerNote:
               "(b) Allow ecf from (a). (c) Mark the explanation only if the identification is consistent with the calculated density (ecf). (d) Need both the prediction and the comparison of densities for full marks.",
+          },
+        },
+        {
+          id: "s7-u2-density-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Structure of Matter — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

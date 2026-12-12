@@ -9,6 +9,7 @@ export const unit4: Unit = {
   id: "m5-u4",
   code: "4",
   title: "Decimals",
-  description: "Add, subtract, multiply and divide decimals; place value with decimals.",
+  description:
+    "Add, subtract, multiply and divide decimals; place value with decimals.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45],
 };

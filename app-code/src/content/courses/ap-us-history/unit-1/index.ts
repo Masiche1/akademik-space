@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apush-u1",
   code: "1",
   title: "Foundations to the Early Republic",
-  description: "Colonial societies, the Revolution, the Constitution, and the early national period.",
+  description:
+    "Colonial societies, the Revolution, the Constitution, and the early national period.",
   lessons: [lesson11, lesson12, lesson13],
 };

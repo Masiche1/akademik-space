@@ -226,7 +226,10 @@ export const lesson33: Lesson = {
                 id: "b",
                 text: "Question → method → findings → evaluation → recommendation",
               },
-              { id: "c", text: "Method → question → recommendation → findings" },
+              {
+                id: "c",
+                text: "Method → question → recommendation → findings",
+              },
               { id: "d", text: "Findings → question → evaluation → method" },
             ],
             correctChoiceId: "b",
@@ -236,7 +239,8 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Presentation flow",
-                statement: "Question→method→findings→evaluation→recommendation.",
+                statement:
+                  "Question→method→findings→evaluation→recommendation.",
               },
             ],
             steps: [

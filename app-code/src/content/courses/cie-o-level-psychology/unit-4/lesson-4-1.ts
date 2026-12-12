@@ -249,7 +249,10 @@ export const lesson41: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "admiring and copying a group you respect" },
-              { id: "b", text: "agreeing publicly while privately disagreeing" },
+              {
+                id: "b",
+                text: "agreeing publicly while privately disagreeing",
+              },
               { id: "c", text: "obeying a direct order" },
               { id: "d", text: "genuinely adopting the group's beliefs" },
             ],
@@ -282,10 +285,16 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "a person conforms to a group they admire or want to be like" },
+              {
+                id: "a",
+                text: "a person conforms to a group they admire or want to be like",
+              },
               { id: "b", text: "a person disagrees with everyone" },
               { id: "c", text: "a person agrees only to avoid punishment" },
-              { id: "d", text: "a person copies without any attachment to the group" },
+              {
+                id: "d",
+                text: "a person copies without any attachment to the group",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -304,8 +313,7 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** Conforming to an admired group",
+            finalAnswer: "**(a)** Conforming to an admired group",
             commonErrors: ["Confusing with compliance."],
           },
         },
@@ -318,7 +326,10 @@ export const lesson41: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "agreeing only when watched" },
-              { id: "b", text: "genuinely adopting the group's beliefs as your own" },
+              {
+                id: "b",
+                text: "genuinely adopting the group's beliefs as your own",
+              },
               { id: "c", text: "copying a celebrity" },
               { id: "d", text: "following orders" },
             ],
@@ -353,7 +364,10 @@ export const lesson41: Lesson = {
             choices: [
               { id: "a", text: "people always obeyed authority" },
               { id: "b", text: "conformity only happens with obvious answers" },
-              { id: "c", text: "people's estimates of a moving light converged to a group norm in an ambiguous situation" },
+              {
+                id: "c",
+                text: "people's estimates of a moving light converged to a group norm in an ambiguous situation",
+              },
               { id: "d", text: "groups never influence judgement" },
             ],
             correctChoiceId: "c",
@@ -373,8 +387,7 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Estimates converged to group norm",
+            finalAnswer: "**(c)** Estimates converged to group norm",
             commonErrors: ["Confusing with Asch's study."],
           },
         },
@@ -403,7 +416,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Asch found substantial but not universal conformity.",
+                reasoning:
+                  "Asch found substantial but not universal conformity.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -533,7 +547,11 @@ export const lesson41: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Answer = 32 percentage points.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Answer = 32 percentage points.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "32 percentage points",
           },
@@ -559,7 +577,8 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Identification: admired group; internalisation: genuine belief.",
+                reasoning:
+                  "Identification: admired group; internalisation: genuine belief.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -620,7 +639,11 @@ export const lesson41: Lesson = {
             { label: "b", prompt: "Three types of conformity?", marks: 2 },
             { label: "c", prompt: "What did Sherif find?", marks: 2 },
             { label: "d", prompt: "What did Asch find?", marks: 2 },
-            { label: "e", prompt: "One factor affecting conformity?", marks: 2 },
+            {
+              label: "e",
+              prompt: "One factor affecting conformity?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -895,7 +918,10 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "administering real electric shocks to a learner" },
+              {
+                id: "a",
+                text: "administering real electric shocks to a learner",
+              },
               { id: "b", text: "testing memory" },
               { id: "c", text: "giving advice only" },
               { id: "d", text: "watching a video of shocks" },
@@ -917,8 +943,7 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** Administering real shocks (they believed)",
+            finalAnswer: "**(a)** Administering real shocks (they believed)",
             commonErrors: ["Saying shocks were real."],
           },
         },
@@ -967,7 +992,10 @@ export const lesson41: Lesson = {
               { id: "a", text: "always disobey" },
               { id: "b", text: "lose all memory of events" },
               { id: "c", text: "act completely autonomously" },
-              { id: "d", text: "see themselves as agents of authority and not personally responsible" },
+              {
+                id: "d",
+                text: "see themselves as agents of authority and not personally responsible",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -986,8 +1014,7 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** See self as agent of authority",
+            finalAnswer: "**(d)** See self as agent of authority",
             commonErrors: ["Saying people act freely."],
           },
         },
@@ -1000,7 +1027,10 @@ export const lesson41: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The experimenter wore a lab coat" },
-              { id: "b", text: "The learner was in a different room and could not be seen or heard" },
+              {
+                id: "b",
+                text: "The learner was in a different room and could not be seen or heard",
+              },
               { id: "c", text: "The study was at Yale University" },
               { id: "d", text: "The learner was close and visible" },
             ],
@@ -1021,9 +1051,10 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** Learner remote — less obedience",
-            commonErrors: ["Choosing uniform/university (these increase obedience)."],
+            finalAnswer: "**(b)** Learner remote — less obedience",
+            commonErrors: [
+              "Choosing uniform/university (these increase obedience).",
+            ],
           },
         },
         {
@@ -1035,7 +1066,10 @@ export const lesson41: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "it removes all responsibility" },
-              { id: "b", text: "starting with small requests escalates commitment to larger ones" },
+              {
+                id: "b",
+                text: "starting with small requests escalates commitment to larger ones",
+              },
               { id: "c", text: "people always refuse large requests first" },
               { id: "d", text: "authority figures never escalate demands" },
             ],
@@ -1061,8 +1095,7 @@ export const lesson41: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(b)** Gradual escalation increases obedience",
+            finalAnswer: "**(b)** Gradual escalation increases obedience",
             commonErrors: ["Saying large requests come first."],
           },
         },
@@ -1213,7 +1246,8 @@ export const lesson41: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "Following direct orders from a legitimate authority figure.",
+            finalAnswer:
+              "Following direct orders from a legitimate authority figure.",
             commonErrors: ["Confusing with conformity."],
           },
         },
@@ -1233,7 +1267,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Agentic state = viewing self as instrument of authority.",
+                reasoning:
+                  "Agentic state = viewing self as instrument of authority.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1243,7 +1278,8 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Autonomous state overridden by legitimate authority.",
+                reasoning:
+                  "Autonomous state overridden by legitimate authority.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1286,7 +1322,12 @@ export const lesson41: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { part: "b", reasoning: "65% to 450V.", marks: 1, markCode: "AO1" },
+              {
+                part: "b",
+                reasoning: "65% to 450V.",
+                marks: 1,
+                markCode: "AO1",
+              },
               {
                 part: "c",
                 reasoning: "Self as agent of authority.",
@@ -1319,7 +1360,8 @@ export const lesson41: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "Ordinary people obey harmful orders (Holocaust/Nazi Germany).",
+                reasoning:
+                  "Ordinary people obey harmful orders (Holocaust/Nazi Germany).",
                 marks: 1,
                 markCode: "AO1",
               },

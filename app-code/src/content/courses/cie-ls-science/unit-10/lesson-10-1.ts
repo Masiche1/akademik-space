@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson1012: Lesson = {
   id: "cils-u10-lesson-10-1",
@@ -33,6 +34,20 @@ export const lesson1012: Lesson = {
           {
             heading: "Core biology",
             body: "Cells are the basic unit of life; plants photosynthesise; the human body has organ systems (digestive, circulatory, respiratory) working together.",
+            figure: processFigure(
+              [
+                { title: "Cell", subtitle: "Basic unit of life" },
+                { title: "Tissue", subtitle: "Group of similar cells" },
+                { title: "Organ", subtitle: "Tissues working together" },
+                { title: "System", subtitle: "Organs cooperating" },
+                { title: "Organism", subtitle: "Complete living thing" },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Levels of organisation: cell → tissue → organ → system → organism.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -51,6 +66,29 @@ export const lesson1012: Lesson = {
             "Where does photosynthesis mainly occur and what does it produce?",
           solution:
             "In chloroplasts (leaf cells); produces glucose and oxygen.",
+          figure: compareTables(
+            {
+              title: "Photosynthesis",
+              columns: ["Aspect", "Detail"],
+              rows: [
+                ["Where", "Chloroplasts in leaf cells"],
+                ["Needs", "Light, $CO_2$, water"],
+                ["Makes", "Glucose + oxygen"],
+              ],
+            },
+            {
+              title: "Respiration",
+              columns: ["Aspect", "Detail"],
+              rows: [
+                ["Where", "Mitochondria in all cells"],
+                ["Needs", "Glucose + oxygen"],
+                ["Makes", "Energy + $CO_2$ + water"],
+              ],
+            },
+            {
+              caption: "Photosynthesis stores energy; respiration releases it.",
+            },
+          ),
         },
       },
       questions: [
@@ -280,8 +318,7 @@ export const lesson1012: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Plants take in CO₂ and water to make glucose.",
+                reasoning: "Plants take in CO₂ and water to make glucose.",
                 marks: 1,
                 markCode: "A",
               },
@@ -309,7 +346,8 @@ export const lesson1012: Lesson = {
               {
                 kind: "definition",
                 name: "Photosynthesis",
-                statement: "Occurs mainly in leaf cells containing chloroplasts.",
+                statement:
+                  "Occurs mainly in leaf cells containing chloroplasts.",
               },
             ],
             steps: [
@@ -345,7 +383,8 @@ export const lesson1012: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Thin leaves give a short diffusion distance for gases.",
+                reasoning:
+                  "Thin leaves give a short diffusion distance for gases.",
                 marks: 1,
                 markCode: "M",
               },
@@ -451,8 +490,7 @@ export const lesson1012: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Each process supplies the gases the other needs.",
+                reasoning: "Each process supplies the gases the other needs.",
                 marks: 1,
                 markCode: "M",
               },
@@ -618,6 +656,23 @@ export const lesson1012: Lesson = {
           {
             heading: "Body systems",
             body: "Skeleton supports and protects; muscles move; heart pumps blood; brain controls; kidneys filter. Systems cooperate — e.g. muscles need oxygen from blood.",
+            figure: acctTable(
+              ["System", "Main job"],
+              [
+                ["Skeletal", "Supports body and protects organs"],
+                ["Muscular", "Moves the skeleton"],
+                [
+                  "Circulatory",
+                  "Heart + blood vessels transport oxygen and nutrients",
+                ],
+                ["Nervous", "Brain + nerves coordinate responses"],
+                ["Excretory (kidneys)", "Filter waste from blood into urine"],
+              ],
+              {
+                caption:
+                  "Body systems cooperate — muscles need oxygen delivered by blood.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -629,6 +684,18 @@ export const lesson1012: Lesson = {
         workedExample: {
           problem: "Put these in order: organ, cell, system, tissue.",
           solution: "Cell → tissue → organ → system.",
+          figure: processFigure(
+            [
+              { title: "Cell", subtitle: "Smallest unit" },
+              { title: "Tissue", subtitle: "Similar cells together" },
+              { title: "Organ", subtitle: "Tissues with one job" },
+              { title: "System", subtitle: "Organs working together" },
+            ],
+            {
+              layout: "row",
+              caption: "Increasing complexity: cell → tissue → organ → system.",
+            },
+          ),
         },
       },
       questions: [
@@ -822,7 +889,11 @@ export const lesson1012: Lesson = {
                 marks: 1,
                 markCode: "A",
               },
-              { reasoning: "Two correct functions named.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Two correct functions named.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Controls body functions + processes information/thought",
@@ -853,7 +924,8 @@ export const lesson1012: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The heart is made of tissues working together = organ.",
+                reasoning:
+                  "The heart is made of tissues working together = organ.",
                 marks: 1,
                 markCode: "A",
               },
@@ -877,8 +949,7 @@ export const lesson1012: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Cell first, then tissue, organ and finally system.",
+                reasoning: "Cell first, then tissue, organ and finally system.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1005,14 +1076,12 @@ export const lesson1012: Lesson = {
               {
                 kind: "definition",
                 name: "Respiratory system",
-                statement:
-                  "Nose, trachea, bronchi, lungs — gas exchange.",
+                statement: "Nose, trachea, bronchi, lungs — gas exchange.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "Three organs named: nose/trachea/bronchi/lungs.",
+                reasoning: "Three organs named: nose/trachea/bronchi/lungs.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1083,8 +1152,7 @@ export const lesson1012: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Left ventricle pumps blood to the whole body.",
+                reasoning: "Left ventricle pumps blood to the whole body.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1189,6 +1257,24 @@ export const lesson1012: Lesson = {
           {
             heading: "Mixed practice",
             body: "Checkpoint questions combine cell biology, plant processes and human body systems. Link structure to function in your answers.",
+            figure: acctTable(
+              ["Topic mix", "Link structure → function"],
+              [
+                [
+                  "Cell biology",
+                  "Organelles like mitochondria and chloroplasts have specific jobs",
+                ],
+                [
+                  "Plant processes",
+                  "Leaf shape and xylem tubes are adapted for photosynthesis and transport",
+                ],
+                [
+                  "Human body",
+                  "Heart chambers and alveoli are shaped for their roles",
+                ],
+              ],
+              { caption: "In biology, structure always reveals function." },
+            ),
           },
         ],
         keyFormulas: [
@@ -1206,6 +1292,21 @@ export const lesson1012: Lesson = {
           problem: "Name two adaptations of alveoli for gas exchange.",
           solution:
             "Thin walls (one cell thick) for short diffusion distance; large surface area from many alveoli.",
+          figure: acctTable(
+            ["Adaptation", "Why it helps"],
+            [
+              ["Many alveoli", "Huge total surface area for gas exchange"],
+              [
+                "One-cell-thick walls",
+                "Very short diffusion distance for gases",
+              ],
+              [
+                "Dense capillary network",
+                "Maintains a steep concentration gradient",
+              ],
+            ],
+            { caption: "Alveoli are perfectly designed for rapid diffusion." },
+          ),
         },
       },
       questions: [
@@ -1380,8 +1481,7 @@ export const lesson1012: Lesson = {
               {
                 kind: "definition",
                 name: "Nucleus",
-                statement:
-                  "Contains DNA and controls cell activities.",
+                statement: "Contains DNA and controls cell activities.",
               },
             ],
             steps: [
@@ -1466,6 +1566,15 @@ export const lesson1012: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A food chain contains grass, rabbit and fox. 1000 kJ of energy is stored in the grass and 100 kJ reaches the fox. What percentage of the grass's energy reaches the fox? Enter the number only.",
+          figure: acctTable(
+            ["Trophic level", "Energy (kJ)"],
+            [
+              ["Grass (producer)", "1000"],
+              ["Rabbit (herbivore)", "100"],
+              ["Fox (carnivore)", "100"],
+            ],
+            { caption: "Energy stored at each level of the food chain." },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Percentage", answer: 10, unit: "%" }],
@@ -1499,14 +1608,29 @@ export const lesson1012: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Describe the route a red blood cell takes as it carries oxygen from the lungs to a muscle in the leg.",
+          figure: processFigure(
+            [
+              { title: "Lungs", subtitle: "Picks up oxygen" },
+              { title: "Heart", subtitle: "Pumps blood out through arteries" },
+              { title: "Arteries", subtitle: "Carry blood to the leg" },
+              {
+                title: "Capillaries",
+                subtitle: "Oxygen diffuses into muscle cells",
+              },
+            ],
+            {
+              layout: "row",
+              caption:
+                "Oxygenated blood path: lungs → heart → arteries → capillaries.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
               {
                 kind: "principle",
                 name: "Circulation",
-                statement:
-                  "Lungs → heart → arteries → capillaries at tissues.",
+                statement: "Lungs → heart → arteries → capillaries at tissues.",
               },
             ],
             steps: [
@@ -1517,8 +1641,7 @@ export const lesson1012: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Heart pumps oxygenated blood out through arteries.",
+                reasoning: "Heart pumps oxygenated blood out through arteries.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1622,17 +1745,20 @@ export const lesson1012: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Plants convert sunlight into chemical energy (glucose).",
+                reasoning:
+                  "Plants convert sunlight into chemical energy (glucose).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Herbivores eat plants, passing energy up the food chain.",
+                reasoning:
+                  "Herbivores eat plants, passing energy up the food chain.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Photosynthesis releases the oxygen animals need to respire.",
+                reasoning:
+                  "Photosynthesis releases the oxygen animals need to respire.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1763,8 +1889,7 @@ export const lesson1012: Lesson = {
               {
                 kind: "definition",
                 name: "Excretion",
-                statement:
-                  "CO₂ via lungs, urea via kidneys, sweat via skin.",
+                statement: "CO₂ via lungs, urea via kidneys, sweat via skin.",
               },
             ],
             steps: [
@@ -1780,8 +1905,60 @@ export const lesson1012: Lesson = {
                 markCode: "A",
               },
             ],
+            finalAnswer: "CO₂ via lungs + urea via kidneys (or sweat via skin)",
+          },
+        },
+        {
+          id: "cils-u10-s7-mx-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows the composition of inspired and expired air. (a) Calculate the percentage decrease in oxygen from inspired to expired air. (b) Name the two gases exchanged in the alveoli and state the direction each diffuses. (c) Explain one way the alveoli are adapted for fast gas exchange. (d) Predict how the composition of expired air changes during exercise.",
+          figure: acctTable(
+            ["Gas", "Inspired air (%)", "Expired air (%)"],
+            [
+              ["Oxygen", "21", "16"],
+              ["Carbon dioxide", "0.04", "4"],
+              ["Nitrogen", "79", "80"],
+            ],
+            { caption: "Composition of inspired and expired air." },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Gas exchange",
+                statement:
+                  "Oxygen diffuses into the blood; carbon dioxide diffuses out, down concentration gradients.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Oxygen falls from 21% to 16% — a drop of 5 percentage points; $\\frac{5}{21} \\times 100 \\approx 24\\%$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct percentage decrease with method shown.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Oxygen diffuses from alveoli into the blood; carbon dioxide diffuses from the blood into the alveoli.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Any one: huge surface area / one-cell-thick walls / rich capillary network maintaining a steep gradient. During exercise, expired air contains less oxygen and more carbon dioxide because muscles respire faster.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer:
-              "CO₂ via lungs + urea via kidneys (or sweat via skin)",
+              "$\\approx 24\\%$; O₂ into blood, CO₂ out; adaptations + exercise raises CO₂ and lowers O₂ in expired air",
           },
         },
       ],

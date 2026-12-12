@@ -358,7 +358,10 @@ export const lesson62: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Encrypt files and demand payment" },
-              { id: "b", text: "Overwhelm a server with traffic so it cannot provide service" },
+              {
+                id: "b",
+                text: "Overwhelm a server with traffic so it cannot provide service",
+              },
               { id: "c", text: "Steal passwords directly" },
               { id: "d", text: "Spread itself via email attachments" },
             ],
@@ -412,7 +415,10 @@ export const lesson62: Lesson = {
               { id: "a", text: "Encrypting files for ransom" },
               { id: "b", text: "A self-replicating computer worm" },
               { id: "c", text: "A firewall blocking traffic" },
-              { id: "d", text: "Pretending to be IT support to obtain a password" },
+              {
+                id: "d",
+                text: "Pretending to be IT support to obtain a password",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -733,7 +739,10 @@ export const lesson62: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Encrypting all files on the computer" },
-              { id: "b", text: "Filtering network traffic according to security rules" },
+              {
+                id: "b",
+                text: "Filtering network traffic according to security rules",
+              },
               { id: "c", text: "Automatically deleting viruses" },
               { id: "d", text: "Backing up data regularly" },
             ],
@@ -786,7 +795,10 @@ export const lesson62: Lesson = {
               { id: "a", text: "Hiding the website's address" },
               { id: "b", text: "Speeding up downloads" },
               { id: "c", text: "Blocking all cookies" },
-              { id: "d", text: "Encrypting the connection between browser and server" },
+              {
+                id: "d",
+                text: "Encrypting the connection between browser and server",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -838,7 +850,10 @@ export const lesson62: Lesson = {
               { id: "a", text: "Paying the ransom immediately" },
               { id: "b", text: "Ignoring minor security incidents" },
               { id: "c", text: "Deleting all system logs" },
-              { id: "d", text: "Predefined steps to detect, contain and recover from a breach" },
+              {
+                id: "d",
+                text: "Predefined steps to detect, contain and recover from a breach",
+              },
             ],
             correctChoiceId: "d",
           },

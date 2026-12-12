@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "app1-u2",
   code: "2",
   title: "Energy, Momentum, and Rotation",
-  description: "Work and energy, momentum conservation, rotational motion, and simple harmonic motion.",
+  description:
+    "Work and energy, momentum conservation, rotational motion, and simple harmonic motion.",
   lessons: [lesson21, lesson22, lesson23],
 };

@@ -8,6 +8,7 @@ export const unit6: Unit = {
   code: "6",
   number: 6,
   title: "Biological Molecules and Enzymes",
-  description: "Study carbohydrates, proteins and lipids, food tests, enzyme action and specificity, effects of temperature and pH, and enzyme investigations.",
+  description:
+    "Study carbohydrates, proteins and lipids, food tests, enzyme action and specificity, effects of temperature and pH, and enzyme investigations.",
   lessons: [lesson61, lesson62, lesson63],
 };

@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "m7-u3",
   code: "3",
   title: "Geometry, Statistics and Probability",
-  description: "Work with circles and angles, find area, surface area and volume, draw triangles and slice solids, make inferences from random samples, and find probabilities of simple and compound events.",
+  description:
+    "Work with circles and angles, find area, surface area and volume, draw triangles and slice solids, make inferences from random samples, and find probabilities of simple and compound events.",
   lessons: [lesson31, lesson32, lesson33],
 };

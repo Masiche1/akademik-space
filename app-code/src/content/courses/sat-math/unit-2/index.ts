@@ -8,6 +8,7 @@ export const unit2: Unit = {
   id: "satm-u2",
   code: "2",
   title: "Advanced Math",
-  description: "Quadratics, exponentials, polynomials, and nonlinear functions — the Advanced Math domain.",
+  description:
+    "Quadratics, exponentials, polynomials, and nonlinear functions — the Advanced Math domain.",
   lessons: [lesson21, lesson22, lesson23, lesson24],
 };

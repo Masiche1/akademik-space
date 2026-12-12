@@ -10,7 +10,8 @@ export const apPsychology: Course = {
   shortTitle: "AP Psychology",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Scientific study of mind and behavior — neuroscience, development, cognition, motivation, personality, disorders, and treatment.",
+  description:
+    "Scientific study of mind and behavior — neuroscience, development, cognition, motivation, personality, disorders, and treatment.",
   units: [unit1, unit2, unit3, unit4],
   ap: { exam: "psychology" },
 };

@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "mypm1-u2",
   code: "2",
   title: "Algebra",
-  description: "Write, simplify and expand algebraic expressions, substitute into formulae, solve and form linear equations, investigate number patterns and nth terms, and use ratio and proportion to solve real-life problems.",
+  description:
+    "Write, simplify and expand algebraic expressions, substitute into formulae, solve and form linear equations, investigate number patterns and nth terms, and use ratio and proportion to solve real-life problems.",
   lessons: [lesson21, lesson22, lesson23],
 };

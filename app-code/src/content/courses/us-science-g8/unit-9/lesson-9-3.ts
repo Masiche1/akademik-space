@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, echoFigure, forceFigure, galaxyFigure, particleFigure, solarSystemFigure } from "../figures.ts";
 
 export const lesson93: Lesson = {
   id: "s8-u9-lesson-9-3",
@@ -46,10 +47,12 @@ export const lesson93: Lesson = {
           {
             heading: "Habitable zone",
             body: "The **habitable zone** (Goldilocks zone) is the region around a star where liquid water can exist on a planet's surface:\n\n- Too close: too hot → water evaporates.\n- Too far: too cold → water freezes.\n- Just right: liquid water possible.\n\nEarth is in the Sun's habitable zone.",
+            figure: particleFigure("liquid", { caption: "Habitable zone" }),
           },
           {
             heading: "Exoplanets",
             body: "**Exoplanets** are planets orbiting other stars. Thousands discovered:\n\n- Detected by transit method (dimming) or radial velocity (wobble).\n- Some may be in habitable zones.\n- Search for life focuses on Earth-like planets.",
+            figure: solarSystemFigure({ caption: "Exoplanets" }),
           },
         ],
         keyFormulas: [
@@ -70,6 +73,7 @@ export const lesson93: Lesson = {
           problem: "Why is Earth habitable but Venus and Mars not?",
           solution:
             "Earth is in habitable zone with liquid water; Venus too hot, Mars too cold.",
+          figure: acctTable(["Key point"], [["Earth is in habitable zone with liquid water; Venus too hot, Mars too cold."]], { caption: "Why is Earth habitable but Venus and Mars not?" }),
         },
       },
       questions: [
@@ -260,10 +264,12 @@ export const lesson93: Lesson = {
           {
             heading: "Scale of the universe",
             body: "The universe is unimaginably vast:\n\n- **Earth**: ~12,700 km diameter.\n- **Sun**: ~1.4 million km diameter (109 Earths).\n- **Solar system**: extends ~4.5 billion km (Neptune).\n- **Milky Way**: ~100,000 light-years across.\n- **Observable universe**: ~93 billion light-years across.",
+            figure: solarSystemFigure({ caption: "Scale of the universe" }),
           },
           {
             heading: "Cosmic perspective",
             body: "Understanding our place:\n\n- Earth is a tiny planet around an average star.\n- Sun is one of ~100 billion stars in Milky Way.\n- Milky Way is one of ~100 billion+ galaxies.\n- This perspective emphasizes how special (and isolated) Earth is.",
+            figure: solarSystemFigure({ caption: "Cosmic perspective" }),
           },
         ],
         keyFormulas: [
@@ -283,6 +289,7 @@ export const lesson93: Lesson = {
         workedExample: {
           problem: "How many Earths could fit inside the Sun?",
           solution: "~1.3 million Earths could fit inside the Sun's volume.",
+          figure: echoFigure({ caption: "How many Earths could fit inside the Sun?" }),
         },
       },
       questions: [
@@ -437,7 +444,7 @@ export const lesson93: Lesson = {
               {
                 part: "b",
                 reasoning:
-                  "$150 \times 10^6 / 384,000 \approx 390$ times farther.",
+                  "$150 \\times 10^6 / 384,000 \\approx 390$ times farther.",
                 marks: 3,
                 markCode: "M",
               },
@@ -472,10 +479,12 @@ export const lesson93: Lesson = {
           {
             heading: "Review summary",
             body: "Earth's place in universe:\n\n- **Gravity**: governs orbits and falls.\n- **Orbits**: planets orbit Sun; Moon orbits Earth.\n- **Seasons**: axial tilt causes seasons.\n- **Solar system**: 8 planets + asteroids/Kuiper belt.\n- **Stars/galaxies**: Sun is average star in Milky Way.\n- **Cosmic scale**: universe is vast; Earth is tiny.",
+            figure: acctTable(["Key point"], [["Gravity: governs orbits and falls."],["Orbits: planets orbit Sun; Moon orbits Earth."],["Seasons: axial tilt causes seasons."],["Solar system: 8 planets + asteroids/Kuiper belt."]], { caption: "Review summary" }),
           },
           {
             heading: "Key relationships",
             body: "- Gravity + inertia → orbits.\n- Axial tilt → seasons.\n- Distance from Sun → temperature.\n- Planet type → characteristics.\n- Galaxy type → structure.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Key relationships" }),
           },
         ],
         keyFormulas: [
@@ -494,6 +503,7 @@ export const lesson93: Lesson = {
           problem: "Explain Earth's special place in the universe.",
           solution:
             "Right distance from Sun, right size, right conditions for life — rare in universe.",
+          figure: galaxyFigure({ caption: "Explain Earth's special place in the universe." }),
         },
       },
       questions: [
@@ -656,6 +666,42 @@ export const lesson93: Lesson = {
             ],
             finalAnswer: "(a) ~1.1 m (b) ~28,000 km (c) Vast distances.",
             commonErrors: ["Not using consistent scale."],
+          },
+        },
+        {
+          id: "s8-u9-review-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Earth's Place in the Universe: Synthesis — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

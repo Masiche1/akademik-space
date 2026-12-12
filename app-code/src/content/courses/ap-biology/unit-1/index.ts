@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apbio-u1",
   code: "1",
   title: "Cells, Chemistry of Life, and Energy",
-  description: "Macromolecules, cell structure, membrane transport, photosynthesis, and cellular respiration.",
+  description:
+    "Macromolecules, cell structure, membrane transport, photosynthesis, and cellular respiration.",
   lessons: [lesson11, lesson12, lesson13],
 };

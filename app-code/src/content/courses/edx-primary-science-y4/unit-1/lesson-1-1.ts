@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, cycleFigure, dataGraph, flowerFigure } from "../figures.ts";
 
 export const lesson141: Lesson = {
   id: "edps4-u1-lesson-1-1",
@@ -25,10 +26,12 @@ export const lesson141: Lesson = {
           {
             heading: "Diet types",
             body: "**Herbivores** eat only plants (rabbit, cow). **Carnivores** eat only meat (lion, shark). **Omnivores** eat both (human, bear, crow). **Scavengers** feed on dead matter (vulture, maggot).",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Diet types", arrowLabel: "energy" }),
           },
           {
             heading: "Teeth for diet",
             body: "Herbivores have flat grinding teeth; carnivores have sharp tearing teeth; omnivores have a mix. Teeth shape matches diet.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Teeth for diet", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -40,6 +43,7 @@ export const lesson141: Lesson = {
           problem: "Is a panda a carnivore?",
           solution:
             "Omnivore — mainly eats bamboo (plant) but is a bear (mammal that can eat meat).",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Is a panda a carnivore?", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -187,10 +191,12 @@ export const lesson141: Lesson = {
           {
             heading: "Insect cycles",
             body: "**Complete metamorphosis**: egg → larva → pupa → adult (butterfly, beetle, mosquito). **Incomplete metamorphosis**: egg → nymph → adult (grasshopper, dragonfly) — nymph looks like small adult, grows by molting.",
+            figure: cycleFigure([{"title":"Egg"},{"title":"Larva"},{"title":"Pupa"},{"title":"Adult"}], { caption: "Insect cycles" }),
           },
           {
             heading: "Plant and frog cycles",
             body: "Plants: seed → germination → seedling → mature → flower → pollination → seed/fruit. Frogs: egg → tadpole (gills, tail) → froglet (legs, loses tail) → adult.",
+            figure: flowerFigure({ caption: "Plant and frog cycles" }),
           },
         ],
         keyFormulas: [
@@ -201,6 +207,7 @@ export const lesson141: Lesson = {
         workedExample: {
           problem: "Does a grasshopper have a pupa stage?",
           solution: "No — incomplete metamorphosis: egg → nymph → adult.",
+          figure: acctTable(["Key point"], [["No — incomplete metamorphosis: egg → nymph → adult."]], { caption: "Does a grasshopper have a pupa stage?" }),
         },
       },
       questions: [
@@ -332,6 +339,42 @@ export const lesson141: Lesson = {
             finalAnswer:
               "Incomplete metamorphosis — young (nymph) resembles adult, no pupa stage",
             commonErrors: ["Wrong type."],
+          },
+        },
+        {
+          id: "edps4-u1-lc-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Living Things: Classification and Life Cycles — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

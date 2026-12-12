@@ -838,11 +838,31 @@ export const lesson112: Lesson = {
               },
             ],
             levels: [
-            { level: "Level 4", marks: "8-9", descriptor: "Thorough, precise response that is well supported by carefully chosen textual evidence and explains clearly how the evidence supports the point." },
-            { level: "Level 3", marks: "5-7", descriptor: "Clear, adequate response with relevant evidence and some explanation of how it supports the point." },
-            { level: "Level 2", marks: "3-4", descriptor: "Partial, general response with some evidence but little explanation." },
-            { level: "Level 1", marks: "1-2", descriptor: "Minimal response with little or no evidence from the text." },
-          ],
+              {
+                level: "Level 4",
+                marks: "8-9",
+                descriptor:
+                  "Thorough, precise response that is well supported by carefully chosen textual evidence and explains clearly how the evidence supports the point.",
+              },
+              {
+                level: "Level 3",
+                marks: "5-7",
+                descriptor:
+                  "Clear, adequate response with relevant evidence and some explanation of how it supports the point.",
+              },
+              {
+                level: "Level 2",
+                marks: "3-4",
+                descriptor:
+                  "Partial, general response with some evidence but little explanation.",
+              },
+              {
+                level: "Level 1",
+                marks: "1-2",
+                descriptor:
+                  "Minimal response with little or no evidence from the text.",
+              },
+            ],
             steps: [
               {
                 reasoning:

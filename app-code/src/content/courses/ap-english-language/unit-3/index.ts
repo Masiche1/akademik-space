@@ -6,6 +6,7 @@ export const unit3: Unit = {
   id: "apel-u3",
   code: "3",
   title: "Style, Voice, and Exam Mastery",
-  description: "Developing a distinctive style, using rhetorical questions and irony, and exam strategies.",
+  description:
+    "Developing a distinctive style, using rhetorical questions and irony, and exam strategies.",
   lessons: [lesson31, lesson32],
 };

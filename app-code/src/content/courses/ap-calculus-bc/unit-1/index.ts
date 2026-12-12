@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apcbc-u1",
   code: "1",
   title: "Infinite Sequences and Series",
-  description: "Analyze convergence of sequences and series, apply convergence tests, and work with Taylor and power series.",
+  description:
+    "Analyze convergence of sequences and series, apply convergence tests, and work with Taylor and power series.",
   lessons: [lesson11, lesson12, lesson13],
 };

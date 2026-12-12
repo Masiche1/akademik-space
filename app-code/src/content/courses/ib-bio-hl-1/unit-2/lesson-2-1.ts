@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "biohl-u2-lesson-2-1",
@@ -49,14 +54,51 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Investment and payoff",
+            figure: processFigure(
+              [
+                { title: "Glucose enters glycolysis", subtitle: "6-carbon sugar in cytoplasm", icon: "leaf" },
+                { title: "Investment phase", subtitle: "2 ATP consumed, split into 2 triose-P", icon: "zap" },
+                { title: "Payoff phase", subtitle: "4 ATP + 2 NADH produced", icon: "battery" },
+                { title: "2 pyruvate + 2 net ATP", subtitle: "Net yield per glucose", icon: "arrow-right" },
+              ],
+              { caption: "Glycolysis — investment and payoff phases" },
+            ),
             body: "Glycolysis occurs in the cytoplasm and converts one glucose (6 carbons) into two pyruvate molecules (3 carbons each) in ten enzyme-catalysed steps. In the investment phase the cell spends 2 ATP to phosphorylate glucose and split it into two triose phosphates. In the payoff phase each triose is oxidised, generating 2 NADH and 4 ATP by substrate-level phosphorylation, giving a net yield of 2 ATP and 2 NADH per glucose. No oxygen is required.",
           },
           {
             heading: "Pyruvate and $NAD^+$ regeneration",
+            figure: compareTables(
+              {
+                title: "Aerobic conditions",
+                columns: ["Product of pyruvate", "Further fate"],
+                rows: [
+                  ["Acetyl CoA (via link reaction)", "Krebs cycle + ETC"],
+                  ["NADH reoxidised by ETC", "$\\sim$32 ATP per glucose"],
+                ],
+              },
+              {
+                title: "Anaerobic conditions",
+                columns: ["Product of pyruvate", "Further fate"],
+                rows: [
+                  ["Lactate (animals)", "Regenerates NADH → NAD+"],
+                  ["Ethanol + CO2 (yeast)", "Regenerates NADH → NAD+"],
+                ],
+              },
+              { caption: "Pyruvate fate depends on oxygen availability" },
+            ),
             body: "Glycolysis can only continue while $NAD^+$ is available to accept electrons. Under aerobic conditions pyruvate enters the mitochondria for the link reaction and Krebs cycle. Under anaerobic conditions pyruvate is reduced — to lactate in animals or ethanol and $CO_2$ in yeast — regenerating $NAD^+$ so glycolysis can continue, but producing no further ATP.",
           },
           {
             heading: "Control of glycolysis",
+            figure: acctTable(
+              ["Enzyme", "Activated by", "Inhibited by"],
+              [
+                ["PFK-1 (main control point)", "AMP, fructose-2,6-bisphosphate", "ATP"],
+                ["Hexokinase", "Glucose-6-phosphate demand", "Glucose-6-phosphate (product)"],
+                ["Pyruvate kinase", "Fructose-1,6-bisphosphate", "ATP"],
+              ],
+              { caption: "Regulatory control points of glycolysis" },
+            ),
             body: "Glycolysis is regulated mainly at the phosphofructokinase-1 (PFK-1) step, which is inhibited by high ATP and activated by AMP and fructose-2,6-bisphosphate. This control point ensures glycolysis slows when the cell has ample energy and speeds up when ATP demand is high. Hexokinase and pyruvate kinase provide additional control points.",
           },
         ],
@@ -79,6 +121,16 @@ export const lesson21: Lesson = {
         workedExample: {
           problem:
             "Glycolysis acts on 3 molecules of glucose. Calculate the total yield of pyruvate, ATP and NADH.",
+          figure: acctTable(
+            ["Per glucose", "Yield"],
+            [
+              ["Glucose molecules", "3"],
+              ["Pyruvate", "2 per glucose"],
+              ["Net ATP", "2 per glucose"],
+              ["NADH", "2 per glucose"],
+            ],
+            { caption: "Data for the glycolysis yield calculation" },
+          ),
           solution:
             "Each glucose gives $2$ pyruvate, $2$ net ATP and $2$ NADH, so $3$ glucose give $6$ pyruvate, $6$ ATP and $6$ NADH.",
         },
@@ -134,6 +186,16 @@ export const lesson21: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "Glycolysis acts on 5 molecules of glucose. Calculate the total number of pyruvate molecules, net ATP molecules and NADH molecules produced.",
+          figure: acctTable(
+            ["Per glucose", "Yield"],
+            [
+              ["Glucose molecules", "5"],
+              ["Pyruvate", "2"],
+              ["Net ATP", "2"],
+              ["NADH", "2"],
+            ],
+            { caption: "Glycolysis yield per glucose" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1004,14 +1066,42 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Link reaction and Krebs cycle",
+            figure: processFigure(
+              [
+                { title: "2 pyruvate enter matrix", subtitle: "Link reaction: 2 CO2 + 2 NADH", icon: "flask" },
+                { title: "2 acetyl CoA", subtitle: "2-carbon units ready", icon: "repeat" },
+                { title: "2 Krebs turns", subtitle: "Per turn: 3 NADH, 1 FADH2, 1 ATP, 2 CO2", icon: "repeat" },
+                { title: "Outputs", subtitle: "6 NADH, 2 FADH2, 2 ATP, 4 CO2", icon: "check-circle" },
+              ],
+              { caption: "Link reaction and Krebs cycle per glucose", layout: "row" },
+            ),
             body: "Each of the two pyruvate molecules is decarboxylated and oxidised to acetyl CoA in the mitochondrial matrix, producing 1 $CO_2$ and 1 NADH per pyruvate. Each acetyl CoA then enters the Krebs cycle, which yields per turn: 3 NADH, 1 FADH2, 1 ATP (via GTP) and 2 $CO_2$. Per glucose, the two turns give 6 NADH, 2 FADH2, 2 ATP and 4 $CO_2$ in addition to the link-reaction products.",
           },
           {
             heading: "Electron transport chain and chemiosmosis",
+            figure: processFigure(
+              [
+                { title: "NADH and FADH2 donate electrons", subtitle: "Complexes I and II of inner membrane", icon: "zap" },
+                { title: "Protons pumped to intermembrane space", subtitle: "Proton motive force builds", icon: "droplets" },
+                { title: "Protons flow through ATP synthase", subtitle: "Chemiosmosis drives phosphorylation", icon: "battery" },
+                { title: "Oxygen accepts electrons", subtitle: "Forms water — chain keeps running", icon: "check-circle" },
+              ],
+              { caption: "Electron transport chain and chemiosmosis" },
+            ),
             body: "NADH and FADH2 donate electrons to complexes in the inner mitochondrial membrane. Energy released pumps protons into the intermembrane space, creating an electrochemical gradient (the proton motive force). Protons flow back through ATP synthase, driving phosphorylation of ADP — this is chemiosmosis. Oxygen is the final electron acceptor, forming water. Theoretical P/O ratios are about 2.5 ATP per NADH and 1.5 per FADH2, giving a modern estimate of about 30-32 ATP per glucose.",
           },
           {
             heading: "The electron transport chain in detail",
+            figure: acctTable(
+              ["Complex", "Electron entry", "Proton pumping"],
+              [
+                ["I (NADH dehydrogenase)", "From NADH", "Yes"],
+                ["II (succinate dehydrogenase)", "From FADH2", "No"],
+                ["III (cytochrome bc1)", "Via coenzyme Q", "Yes"],
+                ["IV (cytochrome c oxidase)", "Via cytochrome c", "Yes — O2 → H2O"],
+              ],
+              { caption: "The four complexes of the electron transport chain" },
+            ),
             body: "The chain consists of four complexes (I to IV) embedded in the inner membrane. NADH reduces complex I and FADH2 reduces complex II; electrons then pass through coenzyme Q and cytochrome c to complex IV, which reduces oxygen to water. At complexes I, III and IV the energy released pumps protons into the intermembrane space, building the gradient that ATP synthase exploits.",
           },
         ],
@@ -1035,6 +1125,15 @@ export const lesson21: Lesson = {
         workedExample: {
           problem:
             "Using P/O ratios of 2.5 for NADH and 1.5 for FADH2, calculate the total ATP yield from the complete aerobic respiration of one glucose.",
+          figure: acctTable(
+            ["Source", "Amount per glucose", "ATP per molecule"],
+            [
+              ["Substrate-level phosphorylation", "4 ATP", "1"],
+              ["NADH", "10", "2.5"],
+              ["FADH2", "2", "1.5"],
+            ],
+            { caption: "ATP sources for the yield calculation" },
+          ),
           solution:
             "Substrate-level ATP $= 4$; NADH contribution $= 10 \\times 2.5 = 25$; FADH2 contribution $= 2 \\times 1.5 = 3$. Total $= 4 + 25 + 3 = 32$ ATP.",
         },
@@ -1662,6 +1761,15 @@ export const lesson21: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "One glucose yields 10 NADH, 2 FADH2 and 4 substrate-level ATP. Using P/O ratios of 2.5 for NADH and 1.5 for FADH2, calculate the ATP from NADH, the ATP from FADH2, the substrate-level ATP and the total ATP yield.",
+          figure: acctTable(
+            ["Source", "Amount", "P/O or yield"],
+            [
+              ["NADH", "10", "2.5 ATP each"],
+              ["FADH2", "2", "1.5 ATP each"],
+              ["Substrate-level ATP", "4", "1 ATP each"],
+            ],
+            { caption: "Data for the ATP yield calculation" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1948,6 +2056,98 @@ export const lesson21: Lesson = {
             commonErrors: [
               "Claiming oligomycin blocks oxygen reduction — it blocks ATP synthase, not the electron transport chain directly.",
             ],
+          },
+        },
+        {
+          id: "biohl-u2-etc-q17",
+          difficulty: "challenge",
+          paper: "3",
+          totalMarks: 4,
+          stem: "The table shows the reduced coenzymes and substrate-level ATP produced per glucose in a eukaryotic cell, together with the ATP yield of each coenzyme.",
+          figure: acctTable(
+            ["Energy source", "Amount per glucose", "ATP per molecule"],
+            [
+              ["NADH (glycolysis + link + Krebs)", "10", "2.5"],
+              ["FADH2 (Krebs only)", "2", "1.5"],
+              ["Substrate-level phosphorylation", "4 ATP", "1"],
+            ],
+            { caption: "ATP yield data for one glucose" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Calculate the ATP produced by oxidative phosphorylation alone and the total ATP yield per glucose.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Use the table to explain why FADH2 produces fewer ATP per molecule than NADH.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "A mutant cell has a P/O ratio of only 2.0 for NADH. Recalculate the total ATP yield per glucose.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "ATP total",
+                statement:
+                  "$ATP = 4 + 10\\,p_{NADH} + 2\\,p_{FADH_2}$ with $p$ the ATP yield per coenzyme.",
+              },
+              {
+                kind: "principle",
+                name: "FADH2 entry point",
+                statement:
+                  "FADH2 enters at complex II, downstream of complex I, so it pumps fewer protons per electron pair.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Oxidative phosphorylation ATP is $10 \\times 2.5 + 2 \\times 1.5 = 25 + 3 = 28$.",
+                working: "10 \\times 2.5 + 2 \\times 1.5 = 28",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Total ATP adds the 4 substrate-level ATP: $28 + 4 = 32$.",
+                working: "28 + 4 = 32",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "FADH2 enters the chain at complex II, bypassing complex I, so fewer protons are pumped and only 1.5 ATP are made per FADH2 versus 2.5 per NADH.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "New total $= 4 + 10 \\times 2.0 + 2 \\times 1.5 = 4 + 20 + 3 = 27$ ATP.",
+                working: "4 + 20 + 3 = 27",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $28$ ATP by oxidative phosphorylation; $32$ ATP total. (b) FADH2 enters at complex II, pumping fewer protons. (c) $27$ ATP.",
+            commonErrors: [
+              "In (a), forgetting the 4 substrate-level ATP when giving the total.",
+              "In (c), changing the FADH2 contribution as well — only the NADH P/O ratio changed.",
+            ],
+            examinerNote: "M1 for the coenzyme products, A1 for the 32 total in (a).",
           },
         },
       ],

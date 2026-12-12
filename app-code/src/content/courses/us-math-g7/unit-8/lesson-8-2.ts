@@ -46,10 +46,49 @@ export const lesson82: Lesson = {
         sections: [
           {
             heading: "Basic probability",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Rolling a fair die",
+                  columns: ["Event", "Favorable rolls", "Probability"],
+                  rows: [
+                    [
+                      "Even number",
+                      "$2, 4, 6$",
+                      "$\\frac{3}{6} = \\frac{1}{2}$",
+                    ],
+                    [
+                      "Odd number",
+                      "$1, 3, 5$",
+                      "$\\frac{3}{6} = \\frac{1}{2}$",
+                    ],
+                    ["Rolling a $3$", "$3$", "$\\frac{1}{6}$"],
+                  ],
+                },
+              ],
+              caption: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+            },
             body: "Probability ranges from $0$ (impossible) to $1$ (certain). $P(E) = \\frac{\\text{favorable outcomes}}{\\text{total outcomes}}$. For a fair die, $P(rolling\\ a\\ 3) = \\frac{1}{6}$; $P(rolling\\ an\\ even\\ number) = \\frac{3}{6} = \\frac{1}{2}$.",
           },
           {
             heading: "Sample spaces",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Flipping two coins",
+                  columns: ["Outcome 1", "Outcome 2", "Result"],
+                  rows: [
+                    ["Heads", "Heads", "$HH$"],
+                    ["Heads", "Tails", "$HT$"],
+                    ["Tails", "Heads", "$TH$"],
+                    ["Tails", "Tails", "$TT$"],
+                  ],
+                },
+              ],
+              caption: "The sample space has $4$ equally likely outcomes.",
+            },
             body: "List all possible outcomes systematically. For two coins: $HH, HT, TH, TT$ (4 outcomes). For a die and coin: $6 \\times 2 = 12$ outcomes. For two dice: $6 \\times 6 = 36$ outcomes. Count favorable outcomes carefully.",
           },
           {
@@ -71,6 +110,19 @@ export const lesson82: Lesson = {
         workedExample: {
           problem:
             "What is the probability of rolling a sum of $7$ with two dice?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two dice showing a sum of $7$",
+                columns: ["First die", "1", "2", "3", "4", "5", "6"],
+                rows: [
+                  ["Second die", "$6$", "$5$", "$4$", "$3$", "$2$", "$1$"],
+                ],
+              },
+            ],
+            caption: "$6$ favorable outcomes out of $36$ total.",
+          },
           solution:
             "Favorable outcomes: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$ = $6$ outcomes; total = $36$; $P = \\frac{6}{36} = \\frac{1}{6}$.",
         },
@@ -290,6 +342,113 @@ export const lesson82: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u8-theoretical-probability-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the result of rolling a fair die. What is the probability of rolling a number greater than $4$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "One roll of a fair die",
+                columns: ["Roll", "1", "2", "3", "4", "5", "6"],
+                rows: [
+                  [
+                    "Greater than $4$?",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "$\\checkmark$",
+                    "$\\checkmark$",
+                  ],
+                ],
+              },
+            ],
+            caption: "$2$ of the $6$ faces are greater than $4$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{1}{3}$" },
+              { id: "b", text: "$\\frac{1}{2}$" },
+              { id: "c", text: "$\\frac{1}{6}$" },
+              { id: "d", text: "$\\frac{2}{3}$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Favorable rolls: $5$ and $6$ = $2$; total = $6$; $P = \\frac{2}{6} = \\frac{1}{3}$.",
+                working: "\\frac{2}{6}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $\\frac{1}{3}$",
+            commonErrors: ["Counting $4$ as greater than $4$."],
+          },
+        },
+        {
+          id: "m7-u8-theoretical-probability-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table lists all outcomes of flipping two coins. What is the probability of getting exactly one head?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two coins",
+                columns: ["Outcome", "$HH$", "$HT$", "$TH$", "$TT$"],
+                rows: [["Exactly one head?", "No", "Yes", "Yes", "No"]],
+              },
+            ],
+            caption: "$2$ of the $4$ outcomes have exactly one head.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Favorable outcomes: $HT$ and $TH$ = $2$; total = $4$; $P = \\frac{2}{4} = \\frac{1}{2} = 0.5$.",
+                working: "\\frac{2}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "0.5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.5$",
+            commonErrors: [
+              "Including $HH$ as exactly one head.",
+              "Using $\\frac{1}{4}$ instead of $\\frac{2}{4}$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -301,10 +460,41 @@ export const lesson82: Lesson = {
         sections: [
           {
             heading: "Calculating experimental probability",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Coin flipped $100$ times",
+                  columns: ["Result", "Count"],
+                  rows: [
+                    ["Heads", "$55$"],
+                    ["Tails", "$45$"],
+                    ["Total trials", "$100$"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption: "$P(\\text{heads}) = \\frac{55}{100} = 0.55$.",
+            },
             body: "Experimental probability = favorable trials $\\div$ total trials. If you flip a coin $100$ times and get $55$ heads: $P(\\text{heads}) = \\frac{55}{100} = 0.55$. More trials give more reliable estimates.",
           },
           {
             heading: "Theoretical vs experimental",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Coin flip estimates",
+                  columns: ["Type", "Trials", "$P(\\text{heads})$"],
+                  rows: [
+                    ["Theoretical", "—", "$0.50$"],
+                    ["Experimental", "$100$", "$0.55$"],
+                    ["Experimental", "$1000$", "$0.48$"],
+                  ],
+                },
+              ],
+              caption: "More trials bring the estimate closer to $0.50$.",
+            },
             body: "Theoretical probability is exact; experimental is an estimate that approaches theoretical as trials increase. For a fair coin, theoretical $P(\\text{heads}) = 0.5$; experimental might be $0.48$ or $0.52$ depending on trials. With few trials, experimental can differ significantly.",
           },
           {
@@ -330,6 +520,22 @@ export const lesson82: Lesson = {
         workedExample: {
           problem:
             "A spinner is spun $200$ times and lands on red $87$ times. What is the experimental probability of landing on red?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Spinner results",
+                columns: ["Color", "Times landed"],
+                rows: [
+                  ["Red", "$87$"],
+                  ["Blue", "$63$"],
+                  ["Green", "$50$"],
+                  ["Total", "$200$"],
+                ],
+              },
+            ],
+            caption: "$87$ of $200$ spins landed on red.",
+          },
           solution: "$P(\\text{red}) = \\frac{87}{200} = 0.435$.",
         },
       },
@@ -554,6 +760,109 @@ export const lesson82: Lesson = {
             commonErrors: ["Drawing conclusions from too few trials."],
           },
         },
+        {
+          id: "m7-u8-experimental-probability-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A coin is flipped and the results are shown in the table. What is the experimental probability of landing on heads?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Coin flip experiment",
+                columns: ["Result", "Count"],
+                rows: [
+                  ["Heads", "$22$"],
+                  ["Tails", "$18$"],
+                  ["Total", "$40$"],
+                ],
+              },
+            ],
+            caption: "$22$ heads out of $40$ flips.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.55 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Experimental probability",
+                statement:
+                  "$P(E) = \\frac{\\text{favorable trials}}{\\text{total trials}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$P(\\text{heads}) = \\frac{22}{40} = 0.55$.",
+                working: "\\frac{22}{40}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "0.55",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.55$",
+            commonErrors: ["Dividing by $22$ instead of $40$."],
+          },
+        },
+        {
+          id: "m7-u8-experimental-probability-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Two experiments estimate the probability of the same event. Based on the table, which experiment gives the more reliable estimate?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two experiments",
+                columns: ["Experiment", "Trials", "Estimate"],
+                rows: [
+                  ["A", "$50$", "$0.54$"],
+                  ["B", "$500$", "$0.51$"],
+                ],
+              },
+            ],
+            caption: "More trials give a more reliable estimate.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Experiment A" },
+              { id: "b", text: "Experiment B" },
+              { id: "c", text: "Both are equally reliable" },
+              { id: "d", text: "Neither is reliable" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Law of large numbers",
+                statement: "More trials give a more reliable estimate.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Experiment B used $500$ trials versus $50$ for A; more trials is more reliable.",
+                working: "500 > 50",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**Experiment B**",
+            commonErrors: [
+              "Picking the experiment whose estimate looks closer to $0.5$ without considering trial count.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -565,10 +874,40 @@ export const lesson82: Lesson = {
         sections: [
           {
             heading: "Games and chance",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Bag of marbles",
+                  columns: ["Marble", "Count"],
+                  rows: [
+                    ["Red", "$5$"],
+                    ["Blue", "$15$"],
+                    ["Total", "$20$"],
+                  ],
+                },
+              ],
+              caption: "$P(\\text{red}) = \\frac{5}{20} = \\frac{1}{4}$.",
+            },
             body: "Probability helps analyze games: 'What is the chance of winning?' 'Is this game fair?' For board games, card games, and lotteries, calculate theoretical probabilities to assess fairness and expected outcomes.",
           },
           {
             heading: "Statistical prediction",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Quality control",
+                  columns: ["Item", "Value"],
+                  rows: [
+                    ["Defect rate", "$2\\%$"],
+                    ["Batch size", "$500$"],
+                    ["Expected defects", "$0.02 \\times 500 = 10$"],
+                  ],
+                },
+              ],
+              caption: "Expected defects = probability $\\times$ total.",
+            },
             body: "Experimental probability informs predictions: 'If $35\\%$ of items are defective, how many in a batch of $1000$?' Use experimental probability to estimate expected outcomes in real situations.",
           },
           {
@@ -594,6 +933,21 @@ export const lesson82: Lesson = {
         workedExample: {
           problem:
             "A game costs $\\$5$ to play. You win $\\$12$ with probability $0.3$ and nothing otherwise. What is the expected value?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Game outcomes",
+                columns: ["Outcome", "Value", "Probability"],
+                rows: [
+                  ["Win", "$\\$12$", "$0.3$"],
+                  ["Lose", "$\\$0$", "$0.7$"],
+                  ["Cost to play", "$-\\$5$", "$1$"],
+                ],
+              },
+            ],
+            caption: "$E = 0.3(12) + 0.7(0) - 5 = -1.4$.",
+          },
           solution:
             "$E = 0.3(12) + 0.7(0) - 5 = 3.6 - 5 = -1.4$. Expected loss of $\\$1.40$ per game.",
         },
@@ -810,6 +1164,107 @@ export const lesson82: Lesson = {
             commonErrors: ["Not subtracting cost in expected value."],
           },
         },
+        {
+          id: "m7-u8-probability-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A bag contains the marbles shown in the table. One marble is drawn at random. What is the probability of drawing a red marble?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Bag of marbles",
+                columns: ["Color", "Count"],
+                rows: [
+                  ["Red", "$6$"],
+                  ["Blue", "$14$"],
+                  ["Total", "$20$"],
+                ],
+              },
+            ],
+            caption: "$6$ red marbles out of $20$ total.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$P(\\text{red}) = \\frac{6}{20} = 0.3$.",
+                working: "\\frac{6}{20}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "0.3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.3$",
+            commonErrors: ["Using $6/14$ instead of $6/20$."],
+          },
+        },
+        {
+          id: "m7-u8-probability-applications-q6",
+          difficulty: "challenge",
+          totalMarks: 2,
+          stem: "A spinner game is shown in the table. You pay $\\$2$ to spin once and win $\\$5$ if it lands on gold. What is the expected value of one spin?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Spinner game",
+                columns: ["Outcome", "Value", "Probability"],
+                rows: [
+                  ["Gold", "$\\$5$", "$0.4$"],
+                  ["Other", "$\\$0$", "$0.6$"],
+                  ["Cost to spin", "$-\\$2$", "$1$"],
+                ],
+              },
+            ],
+            caption: "$E = 0.4(5) + 0.6(0) - 2$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Expected value ($)", answer: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement:
+                  "$E = \\sum (\\text{outcome} \\times \\text{probability})$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$E = 0.4(5) + 0.6(0) - 2 = 2 - 2 = 0$.",
+                working: "0.4 \\times 5 - 2 = 0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer: expected value is $\\$0$.",
+                working: "0",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$0$ (the game is fair)",
+            commonErrors: ["Forgetting to subtract the $\\$2$ cost."],
+          },
+        },
       ],
     },
     {
@@ -821,6 +1276,28 @@ export const lesson82: Lesson = {
         sections: [
           {
             heading: "Simulation methods",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Simulating two dice",
+                  columns: ["Measure", "Value"],
+                  rows: [
+                    ["Trials run", "$1000$"],
+                    ["Sums greater than $9$", "$167$"],
+                    [
+                      "Simulated probability",
+                      "$\\frac{167}{1000} \\approx 0.167$",
+                    ],
+                    [
+                      "Theoretical probability",
+                      "$\\frac{6}{36} = \\frac{1}{6} \\approx 0.167$",
+                    ],
+                  ],
+                },
+              ],
+              caption: "Simulation closely matches the theoretical value.",
+            },
             body: "Simulate probability using random number generators, dice, coins, or computer simulations. For 'probability of rolling sum > 9 with two dice', simulate by rolling two dice many times and counting. Simulation approximates theoretical probability.",
           },
           {
@@ -829,6 +1306,23 @@ export const lesson82: Lesson = {
           },
           {
             heading: "Designing simulations",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Steps to design a simulation",
+                  columns: ["Step", "What to do"],
+                  rows: [
+                    ["1", "Identify the experiment"],
+                    ["2", "Represent the outcomes"],
+                    ["3", "Choose the number of trials"],
+                    ["4", "Collect and analyze data"],
+                    ["5", "Compare to theoretical probability"],
+                  ],
+                },
+              ],
+              caption: "Follow the five steps in order.",
+            },
             body: "To design a simulation: (1) identify the experiment, (2) determine how to represent outcomes, (3) decide number of trials, (4) collect and analyze data, (5) compare to theoretical probability.",
           },
         ],
@@ -846,6 +1340,31 @@ export const lesson82: Lesson = {
         workedExample: {
           problem:
             "Simulate flipping a coin 100 times using random numbers 0-9 (even = heads, odd = tails). Estimate P(heads).",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Random digits 0-9",
+                columns: [
+                  "Digit",
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5",
+                  "6",
+                  "7",
+                  "8",
+                  "9",
+                ],
+                rows: [
+                  ["Result", "H", "T", "H", "T", "H", "T", "H", "T", "H", "T"],
+                ],
+              },
+            ],
+            caption: "Even digits count as heads; odd digits as tails.",
+          },
           solution:
             "Generate 100 random digits; count even digits; P(heads) ≈ (even count)/100 ≈ 0.5.",
         },
@@ -1046,6 +1565,108 @@ export const lesson82: Lesson = {
             commonErrors: [
               "Too few trials; not recording data systematically.",
             ],
+          },
+        },
+        {
+          id: "m7-u8-probability-simulation-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A simulation of an event is summarized in the table. What is the simulated (experimental) probability of the event?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simulation results",
+                columns: ["Measure", "Value"],
+                rows: [
+                  ["Total trials", "$2000$"],
+                  ["Event occurred", "$950$"],
+                  ["Simulated probability", "$\\frac{950}{2000}$"],
+                ],
+              },
+            ],
+            caption: "$950$ occurrences in $2000$ trials.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.475 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Experimental probability",
+                statement:
+                  "$P(E) = \\frac{\\text{occurrences}}{\\text{trials}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$P(E) = \\frac{950}{2000} = 0.475$.",
+                working: "\\frac{950}{2000}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "0.475",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.475$",
+            commonErrors: ["Dividing by $950$ instead of $2000$."],
+          },
+        },
+        {
+          id: "m7-u8-probability-simulation-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table compares the theoretical probability of heads on a fair coin with a simulation result. Is the simulation result consistent with theory?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Coin simulation",
+                columns: ["Measure", "$P(\\text{heads})$", "Trials"],
+                rows: [
+                  ["Theoretical", "$0.50$", "—"],
+                  ["Simulated", "$0.49$", "$5000$"],
+                ],
+              },
+            ],
+            caption: "Difference is only $0.01$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "No — simulation must match exactly" },
+              { id: "b", text: "Yes — $0.49$ is close to $0.50$" },
+              { id: "c", text: "No — the coin must be biased" },
+              { id: "d", text: "Cannot tell without more information" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Law of large numbers",
+                statement:
+                  "Experimental approaches theoretical as trials increase.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Difference = $0.50 - 0.49 = 0.01$; with $5000$ trials this is well within expected variation, so it is consistent.",
+                working: "0.01",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**Yes — consistent**",
+            commonErrors: ["Expecting the simulation to match theory exactly."],
           },
         },
       ],

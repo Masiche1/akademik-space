@@ -289,7 +289,10 @@ export const lesson62: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Subtle, coded representations of ethnic groups" },
+              {
+                id: "a",
+                text: "Subtle, coded representations of ethnic groups",
+              },
               { id: "b", text: "Positive portrayals of minorities" },
               { id: "c", text: "Racial statistics in reports" },
               { id: "d", text: "Openly racist language in headlines" },
@@ -346,8 +349,7 @@ export const lesson62: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** News reporting and leadership roles",
+            finalAnswer: "**(d)** News reporting and leadership roles",
             commonErrors: ["Confusing with advertising."],
           },
         },
@@ -394,9 +396,15 @@ export const lesson62: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Reporting a specific crime accurately" },
-              { id: "b", text: "Portraying all teenagers as lazy and antisocial" },
+              {
+                id: "b",
+                text: "Portraying all teenagers as lazy and antisocial",
+              },
               { id: "c", text: "Showing a diverse range of families" },
-              { id: "d", text: "Interviewing people from different backgrounds" },
+              {
+                id: "d",
+                text: "Interviewing people from different backgrounds",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -588,7 +596,8 @@ export const lesson62: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Some improvement in gender/minority representation.",
+                reasoning:
+                  "Some improvement in gender/minority representation.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -701,8 +710,7 @@ export const lesson62: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "(a) class (b) gender (c) ethnicity (d) importance",
+            finalAnswer: "(a) class (b) gender (c) ethnicity (d) importance",
           },
         },
       ],
@@ -919,7 +927,10 @@ export const lesson62: Lesson = {
             choices: [
               { id: "a", text: "A calm public debate" },
               { id: "b", text: "A government budget crisis" },
-              { id: "c", text: "An exaggerated public fear about a social issue" },
+              {
+                id: "c",
+                text: "An exaggerated public fear about a social issue",
+              },
               { id: "d", text: "Accurate crime statistics" },
             ],
             correctChoiceId: "c",
@@ -987,7 +998,10 @@ export const lesson62: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Reducing coverage of crime" },
-              { id: "b", text: "Exaggerating the scale and threat of an issue" },
+              {
+                id: "b",
+                text: "Exaggerating the scale and threat of an issue",
+              },
               { id: "c", text: "Ignoring the story entirely" },
               { id: "d", text: "Publishing accurate statistics" },
             ],
@@ -1021,7 +1035,10 @@ export const lesson62: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Calls for stricter social control and policing" },
+              {
+                id: "a",
+                text: "Calls for stricter social control and policing",
+              },
               { id: "b", text: "Public indifference" },
               { id: "c", text: "Immediate reduction in crime" },
               { id: "d", text: "Media ignoring the issue" },

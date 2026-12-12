@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "mypms5-u1",
   code: "1",
   title: "Number and Algebra Foundations",
-  description: "Manipulate surds including conjugates, apply all index laws, solve compound and absolute value inequalities, calculate in standard form, and classify rational and irrational numbers.",
+  description:
+    "Manipulate surds including conjugates, apply all index laws, solve compound and absolute value inequalities, calculate in standard form, and classify rational and irrational numbers.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "m5-u2",
   code: "2",
   title: "Fractions: Addition and Subtraction",
-  description: "Add and subtract fractions with unlike denominators and mixed numbers.",
+  description:
+    "Add and subtract fractions with unlike denominators and mixed numbers.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

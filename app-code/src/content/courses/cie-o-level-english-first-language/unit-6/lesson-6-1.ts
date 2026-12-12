@@ -386,7 +386,10 @@ export const lesson161: Lesson = {
             choices: [
               { id: "a", text: "Read only the title" },
               { id: "b", text: "Guess the answers" },
-              { id: "c", text: "Skim the text to grasp its purpose and structure" },
+              {
+                id: "c",
+                text: "Skim the text to grasp its purpose and structure",
+              },
               { id: "d", text: "Write the essay immediately" },
             ],
             correctChoiceId: "c",
@@ -407,7 +410,8 @@ export const lesson161: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** Skim the text to grasp its purpose and structure",
+            finalAnswer:
+              "**(c)** Skim the text to grasp its purpose and structure",
             commonErrors: ["Jumping to questions without reading the text."],
           },
         },
@@ -476,14 +480,17 @@ export const lesson161: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "By noon the last loaf was gone and helpers were smiling.",
+                reasoning:
+                  "By noon the last loaf was gone and helpers were smiling.",
                 marks: 1,
                 markCode: "AO1",
               },
             ],
             finalAnswer:
               "Weekly Saturday event in the school hall; everything sold out by noon.",
-            commonErrors: ["Inferring details not stated, e.g. the sale's purpose."],
+            commonErrors: [
+              "Inferring details not stated, e.g. the sale's purpose.",
+            ],
           },
         },
         {
@@ -514,8 +521,7 @@ export const lesson161: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning:
-                  "'Untethered' suggests losing connection or anchor.",
+                reasoning: "'Untethered' suggests losing connection or anchor.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -527,7 +533,9 @@ export const lesson161: Lesson = {
             ],
             finalAnswer:
               "'Untethered' means cut loose or unanchored — the town lost its reliable sense of time.",
-            commonErrors: ["Giving a dictionary definition without using the context."],
+            commonErrors: [
+              "Giving a dictionary definition without using the context.",
+            ],
           },
         },
         {
@@ -546,8 +554,7 @@ export const lesson161: Lesson = {
               {
                 kind: "skill",
                 name: "Inference-lite",
-                statement:
-                  "A supported suggestion drawn from stated details.",
+                statement: "A supported suggestion drawn from stated details.",
               },
             ],
             steps: [
@@ -644,13 +651,16 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The text says the boy who threw his ball moved away.",
+                reasoning:
+                  "The text says the boy who threw his ball moved away.",
                 marks: 1,
                 markCode: "AO1",
               },
             ],
             finalAnswer: "**(b)** The boy who used to play with her",
-            commonErrors: ["Answering from inference rather than the stated text."],
+            commonErrors: [
+              "Answering from inference rather than the stated text.",
+            ],
           },
         },
         {
@@ -669,7 +679,8 @@ export const lesson161: Lesson = {
               {
                 kind: "skill",
                 name: "Literal detail",
-                statement: "Details show the helpers worked hard and were happy.",
+                statement:
+                  "Details show the helpers worked hard and were happy.",
               },
             ],
             steps: [
@@ -679,7 +690,8 @@ export const lesson161: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Combined with 'smiling', it shows tired but happy helpers.",
+                reasoning:
+                  "Combined with 'smiling', it shows tired but happy helpers.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -706,7 +718,8 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Skimming reveals whether a text argues, informs or narrates.",
+                reasoning:
+                  "Skimming reveals whether a text argues, informs or narrates.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -716,7 +729,8 @@ export const lesson161: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Prevents treating an argument as neutral information.",
+                reasoning:
+                  "Prevents treating an argument as neutral information.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -737,10 +751,26 @@ export const lesson161: Lesson = {
             text: "Nadia checked her bag three times before leaving the house. The keys were not there. She retraced her steps to the bakery, where the owner remembered a girl with a red scarf asking for directions that morning.",
           },
           parts: [
-            { label: "a", prompt: "State two literal details about Nadia.", marks: 2 },
-            { label: "b", prompt: "Explain what 'retraced her steps' means.", marks: 2 },
-            { label: "c", prompt: "What might the red scarf detail suggest?", marks: 2 },
-            { label: "d", prompt: "Predict what might happen next and justify.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two literal details about Nadia.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain what 'retraced her steps' means.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What might the red scarf detail suggest?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Predict what might happen next and justify.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -754,7 +784,8 @@ export const lesson161: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "She checked her bag three times; keys were missing.",
+                reasoning:
+                  "She checked her bag three times; keys were missing.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -778,7 +809,8 @@ export const lesson161: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "A possible clue identifying the girl who took them.",
+                reasoning:
+                  "A possible clue identifying the girl who took them.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -790,7 +822,8 @@ export const lesson161: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "A plausible prediction, e.g. finding the keys or the girl.",
+                reasoning:
+                  "A plausible prediction, e.g. finding the keys or the girl.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -804,16 +837,43 @@ export const lesson161: Lesson = {
             finalAnswer:
               "(a) two details (b) retraced=went back (c) possible clue (d) justified prediction",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two details.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two details.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Fewer.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Meaning given.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Meaning given.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Suggestion given.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Suggestion given.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Prediction justified.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "Unsupported.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Prediction justified.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Unsupported.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Answering from general knowledge instead of the text."],
+            commonErrors: [
+              "Answering from general knowledge instead of the text.",
+            ],
           },
         },
         {
@@ -827,10 +887,26 @@ export const lesson161: Lesson = {
             text: "The weather forecast warned of severe storms from midnight. Residents boarded windows and moved cars into garages. By one o'clock the first lightning split the sky, and the wind began to peel tiles from rooftops across the valley.",
           },
           parts: [
-            { label: "a", prompt: "State two literal details about the storm preparations.", marks: 2 },
-            { label: "b", prompt: "Explain what 'peel tiles' suggests about the wind.", marks: 2 },
-            { label: "c", prompt: "How would scanning help answer a question about timing?", marks: 2 },
-            { label: "d", prompt: "What is the main purpose of this text? Justify.", marks: 3 },
+            {
+              label: "a",
+              prompt: "State two literal details about the storm preparations.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain what 'peel tiles' suggests about the wind.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "How would scanning help answer a question about timing?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "What is the main purpose of this text? Justify.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -868,7 +944,8 @@ export const lesson161: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Scan for time words like 'midnight' and 'one o'clock'.",
+                reasoning:
+                  "Scan for time words like 'midnight' and 'one o'clock'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -900,17 +977,44 @@ export const lesson161: Lesson = {
             finalAnswer:
               "(a) two preparations (b) wind is violent (c) scan time words (d) to inform/narrate",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two details.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two details.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Fewer.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Effect explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Effect explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Strategy explained.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Strategy explained.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Purpose justified.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Purpose justified.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Answering from general knowledge instead of the text."],
+            commonErrors: [
+              "Answering from general knowledge instead of the text.",
+            ],
           },
         },
         {
@@ -930,7 +1034,8 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The answer must match what the text says, not interpretation.",
+                reasoning:
+                  "The answer must match what the text says, not interpretation.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -940,7 +1045,8 @@ export const lesson161: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Distractors often state true-but-unstated information.",
+                reasoning:
+                  "Distractors often state true-but-unstated information.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1299,7 +1405,10 @@ export const lesson161: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Drawing a conclusion from evidence in the text" },
+              {
+                id: "a",
+                text: "Drawing a conclusion from evidence in the text",
+              },
               { id: "b", text: "Guessing randomly" },
               { id: "c", text: "Ignoring the text" },
               { id: "d", text: "Copying sentences exactly" },
@@ -1322,7 +1431,8 @@ export const lesson161: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** Drawing a conclusion from evidence in the text",
+            finalAnswer:
+              "**(a)** Drawing a conclusion from evidence in the text",
             commonErrors: ["Confusing deduction with guessing."],
           },
         },
@@ -1342,7 +1452,10 @@ export const lesson161: Lesson = {
               { id: "a", text: "She wants to punish the recipient" },
               { id: "b", text: "She feels completely indifferent" },
               { id: "c", text: "She has forgotten the offence" },
-              { id: "d", text: "She wants to mend things without causing more hurt" },
+              {
+                id: "d",
+                text: "She wants to mend things without causing more hurt",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1357,13 +1470,17 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Firm, but not cruel' and 'better left unsaid' show restraint.",
+                reasoning:
+                  "'Firm, but not cruel' and 'better left unsaid' show restraint.",
                 marks: 1,
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(d)** She wants to mend things without causing more hurt",
-            commonErrors: ["Inferring she doesn't care — the effort shows she does."],
+            finalAnswer:
+              "**(d)** She wants to mend things without causing more hurt",
+            commonErrors: [
+              "Inferring she doesn't care — the effort shows she does.",
+            ],
           },
         },
         {
@@ -1387,12 +1504,14 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Eyes on shoes = avoiding contact, a sign of nerves.",
+                reasoning:
+                  "Eyes on shoes = avoiding contact, a sign of nerves.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Answering so quietly only the front row heard shows shyness.",
+                reasoning:
+                  "Answering so quietly only the front row heard shows shyness.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1424,12 +1543,14 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Its own kind of ritual' implies the waiting has meaning for her.",
+                reasoning:
+                  "'Its own kind of ritual' implies the waiting has meaning for her.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "It leans toward loyalty over confusion, supporting the owner.",
+                reasoning:
+                  "It leans toward loyalty over confusion, supporting the owner.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1466,7 +1587,8 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "She seals the letter — an act of sending or finality.",
+                reasoning:
+                  "She seals the letter — an act of sending or finality.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1476,7 +1598,8 @@ export const lesson161: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "The gap suggests conflict between wanting to apologise and fearing consequences.",
+                reasoning:
+                  "The gap suggests conflict between wanting to apologise and fearing consequences.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1522,7 +1645,9 @@ export const lesson161: Lesson = {
               },
             ],
             finalAnswer: "**(c)** Evidence from the text",
-            commonErrors: ["Choosing 'personal opinion' — inference is text-based."],
+            commonErrors: [
+              "Choosing 'personal opinion' — inference is text-based.",
+            ],
           },
         },
         {
@@ -1538,7 +1663,10 @@ export const lesson161: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "She is beginning to settle in and make friends" },
+              {
+                id: "a",
+                text: "She is beginning to settle in and make friends",
+              },
               { id: "b", text: "She dislikes the school food" },
               { id: "c", text: "She still refuses to speak" },
               { id: "d", text: "She is being bullied" },
@@ -1560,7 +1688,8 @@ export const lesson161: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(a)** She is beginning to settle in and make friends",
+            finalAnswer:
+              "**(a)** She is beginning to settle in and make friends",
             commonErrors: ["Ignoring the positive change by Friday."],
           },
         },
@@ -1585,12 +1714,14 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Loyal' is a positive judgement of the dog's behaviour.",
+                reasoning:
+                  "'Loyal' is a positive judgement of the dog's behaviour.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "It contrasts with neighbours' 'confused' — she admires rather than dismisses.",
+                reasoning:
+                  "It contrasts with neighbours' 'confused' — she admires rather than dismisses.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1617,17 +1748,20 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Connotation of adjectives and verbs changes over the passage.",
+                reasoning:
+                  "Connotation of adjectives and verbs changes over the passage.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Punctuation and sentence structure can mark the turn.",
+                reasoning:
+                  "Punctuation and sentence structure can mark the turn.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Track the shift to describe the writer's changing stance.",
+                reasoning:
+                  "Track the shift to describe the writer's changing stance.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1648,10 +1782,27 @@ export const lesson161: Lesson = {
             text: "The library's reading room was the only place where Tom felt the noise of the world could not reach him. He came every Thursday, same chair, same corner. The librarian never asked what he was reading — only stamped his card and nodded. Some rituals, he thought, needed no explanation.",
           },
           parts: [
-            { label: "a", prompt: "State two literal details about Tom's routine.", marks: 2 },
-            { label: "b", prompt: "What does 'the noise of the world could not reach him' suggest?", marks: 2 },
-            { label: "c", prompt: "Infer Tom's relationship with the librarian.", marks: 2 },
-            { label: "d", prompt: "What might 'rituals needed no explanation' mean?", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two literal details about Tom's routine.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "What does 'the noise of the world could not reach him' suggest?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Infer Tom's relationship with the librarian.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "What might 'rituals needed no explanation' mean?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1715,13 +1866,33 @@ export const lesson161: Lesson = {
             finalAnswer:
               "(a) Thursday/same chair (b) refuge from pressure (c) respectful routine (d) habits need no words",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two details.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two details.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Fewer.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Suggestion given.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Suggestion given.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Relationship inferred.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Relationship inferred.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Interpretation given.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Interpretation given.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Retelling the passage instead of inferring."],
@@ -1738,10 +1909,27 @@ export const lesson161: Lesson = {
             text: "The photograph had faded to the colour of weak tea. In it, her father stood at the edge of the pier, one hand shielding his eyes from the sun, the other holding a fish too small to keep. She had asked him once why he let it go. He had smiled and said, 'Some things are better returned.'",
           },
           parts: [
-            { label: "a", prompt: "State two literal details about the photograph.", marks: 2 },
-            { label: "b", prompt: "What does the faded colour suggest?", marks: 2 },
-            { label: "c", prompt: "Infer what 'some things are better returned' might mean.", marks: 3 },
-            { label: "d", prompt: "What might the photograph represent for the narrator?", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two literal details about the photograph.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What does the faded colour suggest?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Infer what 'some things are better returned' might mean.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "What might the photograph represent for the narrator?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1755,7 +1943,8 @@ export const lesson161: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Faded to weak-tea colour; father on a pier holding a small fish.",
+                reasoning:
+                  "Faded to weak-tea colour; father on a pier holding a small fish.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1797,7 +1986,8 @@ export const lesson161: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "A link to her father and a lesson about letting go.",
+                reasoning:
+                  "A link to her father and a lesson about letting go.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1811,17 +2001,44 @@ export const lesson161: Lesson = {
             finalAnswer:
               "(a) two details (b) fading=time (c) letting go can be wise (d) link to father+lesson",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two details.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two details.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Fewer.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Suggestion given.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Suggestion given.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Interpretation given.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Interpretation given.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Representation given.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Representation given.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Describing the photograph without interpreting its meaning."],
+            commonErrors: [
+              "Describing the photograph without interpreting its meaning.",
+            ],
           },
         },
         {
@@ -1841,17 +2058,20 @@ export const lesson161: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'The text suggests' signals evidence-based reasoning.",
+                reasoning:
+                  "'The text suggests' signals evidence-based reasoning.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "'I think' presents opinion without textual support.",
+                reasoning:
+                  "'I think' presents opinion without textual support.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Exam marking rewards justified, text-linked inference.",
+                reasoning:
+                  "Exam marking rewards justified, text-linked inference.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1863,7 +2083,9 @@ export const lesson161: Lesson = {
             ],
             finalAnswer:
               "'The text suggests' shows evidence-based reasoning; 'I think' is unsupported opinion.",
-            commonErrors: ["Writing opinions instead of text-linked inferences."],
+            commonErrors: [
+              "Writing opinions instead of text-linked inferences.",
+            ],
           },
         },
       ],

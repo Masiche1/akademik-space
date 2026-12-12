@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "edps2-u4-lesson-4-3",
@@ -28,10 +29,12 @@ export const lesson43: Lesson = {
           {
             heading: "Writing conclusions",
             body: "A good conclusion: (1) Answers the question directly, (2) Cites evidence from results, (3) Links back to prediction, (4) Notes limitations. 'The cotton towel absorbed most water (50ml vs 30ml, 20ml), so it is the best absorber. My prediction was correct.'",
+            figure: acctTable(["Key point"], [["A good conclusion: (1) Answers the question directly, (2) Cites evidence from r…"],["'The cotton towel absorbed most water (50ml vs 30ml, 20ml), so it is the best a…"],["My prediction was correct."]], { caption: "Writing conclusions" }),
           },
           {
             heading: "Using evidence",
             body: "Always back conclusions with data: 'As shown in the results, steeper ramps produced faster cars.' Don't just state opinions — show where the evidence is. If results are mixed, say so honestly.",
+            figure: acctTable(["Key point"], [["Always back conclusions with data: 'As shown in the results, steeper ramps prod…"],["' Don't just state opinions — show where the evidence is."],["If results are mixed, say so honestly."]], { caption: "Using evidence" }),
           },
         ],
         keyFormulas: [
@@ -45,6 +48,7 @@ export const lesson43: Lesson = {
             "Write a conclusion: 'Which insulator kept ice longest?' Plastic won at 45min, foil 30min, cloth 15min.",
           solution:
             "Plastic was the best insulator — it kept ice frozen longest (45 min vs 30, 15).",
+          figure: acctTable(["Key point"], [["Plastic was the best insulator — it kept ice frozen longest (45 min vs 30, 15)."]], { caption: "Write a conclusion: 'Which insulator kept ice longest?' Plastic won a…" }),
         },
       },
       questions: [
@@ -189,10 +193,12 @@ export const lesson43: Lesson = {
           {
             heading: "Presenting results",
             body: "Choose the right display: tables for exact numbers, bar charts for comparisons, line graphs for changes over time. Label axes, title, and units. A good display lets someone understand results without reading the whole report.",
+            figure: acctTable(["Key point"], [["Choose the right display: tables for exact numbers, bar charts for comparisons…"],["Label axes, title, and units."],["A good display lets someone understand results without reading the whole report."]], { caption: "Presenting results" }),
           },
           {
             heading: "Explaining findings",
             body: "Explain in simple terms: what you did, what you found, what it means. Use 'because' to link cause and effect. A good explanation helps others understand and trust your science — clarity is as important as accuracy.",
+            figure: acctTable(["Key point"], [["Explain in simple terms: what you did, what you found, what it means."],["Use 'because' to link cause and effect."],["A good explanation helps others understand and trust your science — clarity is…"]], { caption: "Explaining findings" }),
           },
         ],
         keyFormulas: [
@@ -205,6 +211,7 @@ export const lesson43: Lesson = {
           problem:
             "Which display for 'temperature vs ice melting time' over 5 trials?",
           solution: "Line graph or table — shows relationship over trials.",
+          figure: acctTable(["Key point"], [["Line graph or table — shows relationship over trials."]], { caption: "Which display for 'temperature vs ice melting time' over 5 trials?" }),
         },
       },
       questions: [
@@ -340,6 +347,43 @@ export const lesson43: Lesson = {
             ],
             finalAnswer: "Verification + knowledge building",
             commonErrors: ["One reason only."],
+          },
+        },
+        {
+          id: "edps2-u4-cm-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Conclusions and Communication — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

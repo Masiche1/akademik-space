@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Poetry, Descriptive Writing and Arguments",
   description:
     "Year 4 extension: poetry analysis and personal response; comparing text types; descriptive and narrative writing; character development; non-fiction reports; balanced arguments; complex sentences and punctuation.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure, teethFigure } from "../figures.ts";
 
 export const lesson53: Lesson = {
   id: "s7-u5-lesson-5-3",
@@ -57,10 +58,12 @@ export const lesson53: Lesson = {
           {
             heading: "The digestive tract",
             body: "Food travels through a long tube called the **alimentary canal**:\n\n- **Mouth**: teeth grind food (mechanical); saliva contains amylase enzyme that begins starch digestion (chemical).\n- **Esophagus**: muscular tube that pushes food to the stomach by peristalsis.\n- **Stomach**: churning mixes food with gastric juice (HCl and pepsin) to form chyme.\n- **Small intestine**: most digestion and absorption occurs here; bile and pancreatic enzymes break down fats, proteins and carbohydrates.\n- **Large intestine**: absorbs water; forms feces.\n- **Rectum/anus**: waste exits.",
+            figure: teethFigure({ caption: "The digestive tract" }),
           },
           {
             heading: "Absorption in the small intestine",
             body: "The small intestine has **villi** and microvilli that increase surface area enormously. Nutrients pass through villi into capillaries and lymph vessels.\n\n- Simple sugars and amino acids → absorbed into blood.\n- Fatty acids and glycerol → absorbed into lymph, then blood.\n\nThe liver processes absorbed nutrients, storing glucose as glycogen and detoxifying harmful substances.",
+            figure: processFigure([{"title":"Simple sugars and amino acids → abs…","icon":"arrow-right"},{"title":"Fatty acids and glycerol → absorbed…","icon":"flask"}], { caption: "Absorption in the small intestine" }),
           },
         ],
         keyFormulas: [
@@ -84,6 +87,7 @@ export const lesson53: Lesson = {
           problem: "Why does the small intestine have villi?",
           solution:
             "Villi increase surface area, allowing more nutrients to be absorbed into the blood and lymph.",
+          figure: acctTable(["Key point"], [["Villi increase surface area, allowing more nutrients to be absorbed into the bl…"]], { caption: "Why does the small intestine have villi?" }),
         },
       },
       questions: [
@@ -309,14 +313,17 @@ export const lesson53: Lesson = {
           {
             heading: "First line of defense: barriers",
             body: "The body prevents infection through physical and chemical barriers:\n\n- **Skin**: waterproof barrier that blocks most pathogens.\n- **Mucus**: traps pathogens in airways and digestive tract.\n- **Stomach acid**: kills many swallowed bacteria.\n- **Cilia**: hair-like cells that sweep mucus and trapped particles out of airways.",
+            figure: processFigure([{"title":"Skin: waterproof barrier that block…","icon":"arrow-right"},{"title":"Mucus: traps pathogens in airways a…","icon":"flask"},{"title":"Stomach acid: kills many swallowed…","icon":"check-circle"},{"title":"Cilia: hair-like cells that sweep m…","icon":"book-open"}], { caption: "First line of defense: barriers" }),
           },
           {
             heading: "Second line: white blood cells",
             body: "If pathogens break through barriers, **white blood cells** respond:\n\n- **Phagocytes** engulf and digest pathogens.\n- **Lymphocytes** (B cells and T cells) produce **antibodies** that bind to specific pathogens, marking them for destruction.\n- **Memory cells** remember previous infections, enabling faster response on re-exposure (the basis of vaccination).",
+            figure: acctTable(["Key point"], [["Phagocytes engulf and digest pathogens."],["Lymphocytes (B cells and T cells) produce antibodies that bind to specific path…"],["Memory cells remember previous infections, enabling faster response on re-expos…"]], { caption: "Second line: white blood cells" }),
           },
           {
             heading: "Active vs passive immunity",
             body: "- **Active immunity**: the body produces its own antibodies after infection or vaccination; lasts long.\n- **Passive immunity**: antibodies are transferred from another source (e.g., mother's milk or antivenom); short-lived.",
+            figure: acctTable(["Key point"], [["Active immunity: the body produces its own antibodies after infection or vaccin…"],["Passive immunity: antibodies are transferred from another source (e.g., mother'…"]], { caption: "Active vs passive immunity" }),
           },
         ],
         keyFormulas: [
@@ -338,6 +345,7 @@ export const lesson53: Lesson = {
           problem: "Why does a vaccine protect against disease?",
           solution:
             "The vaccine introduces weakened or dead pathogens, triggering antibody production and memory cells without causing disease.",
+          figure: acctTable(["Key point"], [["The vaccine introduces weakened or dead pathogens, triggering antibody producti…"]], { caption: "Why does a vaccine protect against disease?" }),
         },
       },
       questions: [
@@ -550,6 +558,42 @@ export const lesson53: Lesson = {
             finalAnswer:
               "(a) Memory cells enable faster antibody response (b) Memory B and T cells (c) Rapid vs slow antibody production (d) Slow response, no lasting immunity.",
             commonErrors: ["Saying the virus is different the second time."],
+          },
+        },
+        {
+          id: "s7-u5-immune-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Digestive and Immune Systems — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

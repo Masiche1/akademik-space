@@ -5,13 +5,22 @@ export const lesson15: Lesson = {
   code: "1-5",
   title: "Stage 2 — Tricky Words, Syllables and Punctuation",
   goal: "I CAN read tricky words, split syllables and use basic punctuation.",
-  standards: ["Cambridge Primary English 0058 Stage 2: reading and writing",
-  "Cambridge Primary English 0058 framework substrands: 2Rw, 2Ww, 2Wg"],
+  standards: [
+    "Cambridge Primary English 0058 Stage 2: reading and writing",
+    "Cambridge Primary English 0058 framework substrands: 2Rw, 2Ww, 2Wg",
+  ],
   stage: 2,
   vocabulary: [
-    { term: "Tricky word", definition: "A word that cannot be sounded out easily and must be learned." },
+    {
+      term: "Tricky word",
+      definition:
+        "A word that cannot be sounded out easily and must be learned.",
+    },
     { term: "Syllable", definition: "A beat in a word; clap to find them." },
-    { term: "Capital letter", definition: "Big letter used at the start of sentences and names." },
+    {
+      term: "Capital letter",
+      definition: "Big letter used at the start of sentences and names.",
+    },
     { term: "Full stop", definition: "Mark . that ends a sentence." },
     { term: "Question mark", definition: "Mark ? that ends a question." },
   ],
@@ -19,7 +28,8 @@ export const lesson15: Lesson = {
     {
       id: "cipe-u1-s5-tricky-punct",
       title: "Tricky words, syllables and punctuation",
-      skill: "Recognise common tricky words, count syllables and punctuate simple sentences.",
+      skill:
+        "Recognise common tricky words, count syllables and punctuate simple sentences.",
       lesson: {
         sections: [
           {
@@ -33,11 +43,15 @@ export const lesson15: Lesson = {
         ],
         keyFormulas: [
           { name: "Syllables", statement: "Clap each beat in the word" },
-          { name: "Sentence", statement: "Capital start + full stop or question mark" },
+          {
+            name: "Sentence",
+            statement: "Capital start + full stop or question mark",
+          },
         ],
         workedExample: {
           problem: "Add the missing punctuation: 'where is my hat'",
-          solution: "It is a question: 'Where is my hat?' — capital W and question mark.",
+          solution:
+            "It is a question: 'Where is my hat?' — capital W and question mark.",
         },
       },
       questions: [
@@ -46,15 +60,31 @@ export const lesson15: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which word is a tricky word?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "cat" },
-            { id: "b", text: "run" },
-            { id: "c", text: "hop" },
-            { id: "d", text: "said" },
-          ], correctChoiceId: "d" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "cat" },
+              { id: "b", text: "run" },
+              { id: "c", text: "hop" },
+              { id: "d", text: "said" },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Tricky word", statement: "Cannot be sounded out; learned by sight." }],
-            steps: [{ reasoning: "'said' is a common tricky word.", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Tricky word",
+                statement: "Cannot be sounded out; learned by sight.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'said' is a common tricky word.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "said",
           },
         },
@@ -65,9 +95,19 @@ export const lesson15: Lesson = {
           stem: "How many syllables does 'banana' have? Clap it out.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Syllables", statement: "Count the beats in the word." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Syllables",
+                statement: "Count the beats in the word.",
+              },
+            ],
             steps: [
-              { reasoning: "ba-na-na — three beats.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "ba-na-na — three beats.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Answer: 3 syllables.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "3",
@@ -80,11 +120,26 @@ export const lesson15: Lesson = {
           stem: "Write this sentence correctly: 'my dog is called rex'",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Capital letters and full stops", statement: "Start with capital; names need capitals; end with . or ?." }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Capital letters and full stops",
+                statement:
+                  "Start with capital; names need capitals; end with . or ?.",
+              },
+            ],
             steps: [
               { reasoning: "Start with capital M.", marks: 1, markCode: "AO2" },
-              { reasoning: "Name 'Rex' needs a capital R.", marks: 1, markCode: "AO2" },
-              { reasoning: "End with full stop: 'My dog is called Rex.'", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Name 'Rex' needs a capital R.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "End with full stop: 'My dog is called Rex.'",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "My dog is called Rex.",
           },
@@ -96,12 +151,34 @@ export const lesson15: Lesson = {
           stem: "Add a capital letter and the correct end mark: 'can i have a biscuit'",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Question punctuation", statement: "Questions start with capital and end with ?" }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Question punctuation",
+                statement: "Questions start with capital and end with ?",
+              },
+            ],
             steps: [
-              { reasoning: "It asks for something — it is a question.", marks: 1, markCode: "AO2" },
-              { reasoning: "Capital C at the start.", marks: 1, markCode: "AO2" },
-              { reasoning: "Question mark at the end.", marks: 1, markCode: "AO2" },
-              { reasoning: "Answer: 'Can I have a biscuit?'", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "It asks for something — it is a question.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Capital C at the start.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Question mark at the end.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Answer: 'Can I have a biscuit?'",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "Can I have a biscuit?",
           },
@@ -111,15 +188,31 @@ export const lesson15: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which of these is a tricky word?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "was" },
-            { id: "b", text: "cat" },
-            { id: "c", text: "map" },
-            { id: "d", text: "sit" },
-          ], correctChoiceId: "a" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "was" },
+              { id: "b", text: "cat" },
+              { id: "c", text: "map" },
+              { id: "d", text: "sit" },
+            ],
+            correctChoiceId: "a",
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Tricky word", statement: "Cannot be sounded out; learned by sight." }],
-            steps: [{ reasoning: "'was' is a common tricky word.", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Tricky word",
+                statement: "Cannot be sounded out; learned by sight.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'was' is a common tricky word.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "was",
           },
         },
@@ -130,8 +223,16 @@ export const lesson15: Lesson = {
           stem: "How many syllables does the word 'cat' have?",
           response: { type: "numeric", parts: [{ label: "a", answer: 1 }] },
           markscheme: {
-            principles: [{ kind: "skill", name: "Syllables", statement: "Count the beats in the word." }],
-            steps: [{ reasoning: "cat = one beat.", marks: 1, markCode: "AO2" }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Syllables",
+                statement: "Count the beats in the word.",
+              },
+            ],
+            steps: [
+              { reasoning: "cat = one beat.", marks: 1, markCode: "AO2" },
+            ],
             finalAnswer: "1",
           },
         },
@@ -140,15 +241,27 @@ export const lesson15: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "How many syllables does the word 'elephant' have?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "2" },
-            { id: "b", text: "4" },
-            { id: "c", text: "5" },
-            { id: "d", text: "3" },
-          ], correctChoiceId: "d" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "2" },
+              { id: "b", text: "4" },
+              { id: "c", text: "5" },
+              { id: "d", text: "3" },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-            principles: [{ kind: "skill", name: "Syllables", statement: "Clap each beat: el-e-phant." }],
-            steps: [{ reasoning: "el-e-phant = 3 beats.", marks: 1, markCode: "AO2" }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Syllables",
+                statement: "Clap each beat: el-e-phant.",
+              },
+            ],
+            steps: [
+              { reasoning: "el-e-phant = 3 beats.", marks: 1, markCode: "AO2" },
+            ],
             finalAnswer: "3",
           },
         },
@@ -157,15 +270,31 @@ export const lesson15: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "Which sentence needs a question mark at the end?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "Where is my bag?" },
-            { id: "b", text: "She is happy." },
-            { id: "c", text: "I like cake." },
-            { id: "d", text: "The dog ran." },
-          ], correctChoiceId: "a" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Where is my bag?" },
+              { id: "b", text: "She is happy." },
+              { id: "c", text: "I like cake." },
+              { id: "d", text: "The dog ran." },
+            ],
+            correctChoiceId: "a",
+          },
           markscheme: {
-            principles: [{ kind: "convention", name: "Question mark", statement: "Questions end with ?." }],
-            steps: [{ reasoning: "Only the question sentence ends with ?. ", marks: 1, markCode: "AO2" }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Question mark",
+                statement: "Questions end with ?.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Only the question sentence ends with ?. ",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
             finalAnswer: "Where is my bag?",
           },
         },
@@ -174,15 +303,27 @@ export const lesson15: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "How many syllables does 'computer' have?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "3" },
-            { id: "b", text: "5" },
-            { id: "c", text: "4" },
-            { id: "d", text: "2" },
-          ], correctChoiceId: "a" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "3" },
+              { id: "b", text: "5" },
+              { id: "c", text: "4" },
+              { id: "d", text: "2" },
+            ],
+            correctChoiceId: "a",
+          },
           markscheme: {
-            principles: [{ kind: "skill", name: "Syllables", statement: "Clap each beat: com-pu-ter." }],
-            steps: [{ reasoning: "com-pu-ter = 3 beats.", marks: 1, markCode: "AO2" }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Syllables",
+                statement: "Clap each beat: com-pu-ter.",
+              },
+            ],
+            steps: [
+              { reasoning: "com-pu-ter = 3 beats.", marks: 1, markCode: "AO2" },
+            ],
             finalAnswer: "3",
           },
         },
@@ -193,10 +334,24 @@ export const lesson15: Lesson = {
           stem: "Add the missing punctuation: 'where are you'",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Question punctuation", statement: "Capital start + question mark." }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Question punctuation",
+                statement: "Capital start + question mark.",
+              },
+            ],
             steps: [
-              { reasoning: "It is a question — needs a question mark.", marks: 1, markCode: "AO2" },
-              { reasoning: "'Where are you?' with capital W.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "It is a question — needs a question mark.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "'Where are you?' with capital W.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "Where are you?",
           },
@@ -208,7 +363,13 @@ export const lesson15: Lesson = {
           stem: "How many syllables does 'hospital' have? Write the number.",
           response: { type: "numeric", parts: [{ label: "a", answer: 3 }] },
           markscheme: {
-            principles: [{ kind: "skill", name: "Syllables", statement: "Clap each beat: hos-pi-tal." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Syllables",
+                statement: "Clap each beat: hos-pi-tal.",
+              },
+            ],
             steps: [
               { reasoning: "hos-pi-tal = 3 beats.", marks: 1, markCode: "AO2" },
               { reasoning: "Answer: 3.", marks: 1, markCode: "AO1" },
@@ -223,11 +384,26 @@ export const lesson15: Lesson = {
           stem: "Write this sentence correctly: 'my friend sam is nice'",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Capital letters and full stops", statement: "Start with capital; names need capitals; end with ." }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Capital letters and full stops",
+                statement:
+                  "Start with capital; names need capitals; end with .",
+              },
+            ],
             steps: [
               { reasoning: "Start with capital M.", marks: 1, markCode: "AO2" },
-              { reasoning: "Name 'Sam' needs a capital S.", marks: 1, markCode: "AO2" },
-              { reasoning: "End with full stop: 'My friend Sam is nice.'", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Name 'Sam' needs a capital S.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "End with full stop: 'My friend Sam is nice.'",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "My friend Sam is nice.",
           },
@@ -237,15 +413,32 @@ export const lesson15: Lesson = {
           difficulty: "challenge",
           totalMarks: 1,
           stem: "Why do we learn tricky words 'by sight'?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "Because they are very long" },
-            { id: "b", text: "Because they rhyme" },
-            { id: "c", text: "Because they cannot be sounded out easily" },
-            { id: "d", text: "Because they are numbers" },
-          ], correctChoiceId: "c" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Because they are very long" },
+              { id: "b", text: "Because they rhyme" },
+              { id: "c", text: "Because they cannot be sounded out easily" },
+              { id: "d", text: "Because they are numbers" },
+            ],
+            correctChoiceId: "c",
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Tricky word", statement: "Breaks letter-sound rules; learned by sight." }],
-            steps: [{ reasoning: "Tricky words break the usual rules so they are memorised.", marks: 1, markCode: "AO2" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Tricky word",
+                statement: "Breaks letter-sound rules; learned by sight.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Tricky words break the usual rules so they are memorised.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
             finalAnswer: "They cannot be sounded out easily",
           },
         },
@@ -256,9 +449,19 @@ export const lesson15: Lesson = {
           stem: "How many syllables does 'hippopotamus' have? Write the number.",
           response: { type: "numeric", parts: [{ label: "a", answer: 5 }] },
           markscheme: {
-            principles: [{ kind: "skill", name: "Syllables", statement: "Clap each beat: hip-po-po-ta-mus." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Syllables",
+                statement: "Clap each beat: hip-po-po-ta-mus.",
+              },
+            ],
             steps: [
-              { reasoning: "hip-po-po-ta-mus = 5 beats.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "hip-po-po-ta-mus = 5 beats.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Answer: 5.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "5",
@@ -271,14 +474,40 @@ export const lesson15: Lesson = {
           stem: "Write three sentences about your day. Use the tricky words 'the', 'was' and 'they' correctly, each ending with the right punctuation mark.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Tricky words and punctuation", statement: "Correct spelling of tricky words; capital + end mark." }],
-            steps: [
-              { reasoning: "Three complete sentences written.", marks: 1, markCode: "AO2" },
-              { reasoning: "Tricky words 'the', 'was', 'they' spelled correctly.", marks: 1, markCode: "AO2" },
-              { reasoning: "Each sentence starts with a capital and ends with . or ?.", marks: 1, markCode: "AO2" },
-              { reasoning: "Spelling is otherwise accurate.", marks: 1, markCode: "AO2" },
+            principles: [
+              {
+                kind: "convention",
+                name: "Tricky words and punctuation",
+                statement:
+                  "Correct spelling of tricky words; capital + end mark.",
+              },
             ],
-            finalAnswer: "e.g. 'The sun was hot. They played outside. Was it fun?'",
+            steps: [
+              {
+                reasoning: "Three complete sentences written.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Tricky words 'the', 'was', 'they' spelled correctly.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Each sentence starts with a capital and ends with . or ?.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Spelling is otherwise accurate.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "e.g. 'The sun was hot. They played outside. Was it fun?'",
           },
         },
         {
@@ -288,12 +517,27 @@ export const lesson15: Lesson = {
           stem: "Explain how you would count the syllables in the word 'dinosaur', and give the answer.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Syllable counting", statement: "Clap each beat in the word." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Syllable counting",
+                statement: "Clap each beat in the word.",
+              },
+            ],
             steps: [
-              { reasoning: "Method explained: clap or say the word slowly, counting beats.", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Method explained: clap or say the word slowly, counting beats.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "di-no-saur = 3 beats.", marks: 1, markCode: "AO2" },
               { reasoning: "Answer: 3 syllables.", marks: 1, markCode: "AO1" },
-              { reasoning: "Clear, complete explanation.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Clear, complete explanation.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "Say it slowly and clap: di-no-saur = 3 syllables.",
           },
@@ -305,10 +549,17 @@ export const lesson15: Lesson = {
     {
       id: "cipe-u1-tp-notes",
       title: "Tricky words and punctuation — revision notes",
-      summary: "Learn tricky words by sight; clap syllables; capital + end mark.",
+      summary:
+        "Learn tricky words by sight; clap syllables; capital + end mark.",
       sections: [
-        { heading: "Tricky words", body: "the, said, was, they, come — practise reading them in sentences." },
-        { heading: "Punctuation", body: "Capital to start; full stop for statements; ? for questions." },
+        {
+          heading: "Tricky words",
+          body: "the, said, was, they, come — practise reading them in sentences.",
+        },
+        {
+          heading: "Punctuation",
+          body: "Capital to start; full stop for statements; ? for questions.",
+        },
       ],
     },
   ],

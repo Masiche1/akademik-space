@@ -74,6 +74,22 @@ export const lesson52: Lesson = {
           problem: "Convert $0.\\overline{12}$ to a fraction.",
           solution:
             "Let $x = 0.\\overline{12}$. Multiply by $100$: $100x = 12.\\overline{12}$. Subtract: $99x = 12$ → $x = \\frac{12}{99} = \\frac{4}{33}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Algebraic method for $0.\\overline{12}$",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Let $x$", "$x = 0.121212\\ldots$"],
+                  ["Multiply by $100$", "$100x = 12.121212\\ldots$"],
+                  ["Subtract", "$99x = 12$"],
+                  ["Solve", "$x = \\frac{12}{99} = \\frac{4}{33}$"],
+                ],
+              },
+            ],
+            caption: "Two repeating digits → multiply by $100$.",
+          },
         },
       },
       questions: [
@@ -294,6 +310,125 @@ export const lesson52: Lesson = {
             commonErrors: ["In (d), not handling mixed decimal correctly."],
           },
         },
+        {
+          id: "m8-u5-repeating-decimals-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the algebraic method applied to a repeating decimal. What is the decimal being converted?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Algebraic method",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Let $x$", "$x = 0.454545\\ldots$"],
+                  ["Multiply by $100$", "$100x = 45.454545\\ldots$"],
+                  ["Subtract", "$99x = 45$"],
+                  ["Solve", "$x = \\frac{45}{99}$"],
+                ],
+              },
+            ],
+            caption: "Read the decimal from the first row.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$0.\\overline{45}$" },
+              { id: "b", text: "$0.\\overline{5}$" },
+              { id: "c", text: "$0.4\\overline{5}$" },
+              { id: "d", text: "$0.\\overline{54}$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Algebraic method",
+                statement:
+                  "Multiply by $10^n$ where $n$ is the number of repeating digits, then subtract.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The first row shows $x = 0.454545\\ldots$, which is $0.\\overline{45}$; two digits repeat, matching the multiply-by-$100$ step.",
+                working: "0.\\overline{45}",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Confirm: $99x = 45$ gives $x = \\frac{45}{99} = \\frac{5}{11} \\approx 0.4545\\ldots$.",
+                working: "\\frac{45}{99} = \\frac{5}{11}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $0.\\overline{45}$",
+            commonErrors: [
+              "Choosing $0.\\overline{5}$, which would use multiplication by $10$, not $100$.",
+              "Choosing $0.\\overline{54}$, which is a different repeating block.",
+            ],
+          },
+        },
+        {
+          id: "m8-u5-repeating-decimals-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the algebraic method applied to a mixed repeating decimal. According to the table, what is the value of $x$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Mixed repeating decimal",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Let $x$", "$x = 0.1666\\ldots$"],
+                  ["$10x$", "$10x = 1.666\\ldots$"],
+                  ["$100x$", "$100x = 16.666\\ldots$"],
+                  ["Subtract", "$90x = 15$"],
+                  ["Solve", "$x = ?$"],
+                ],
+              },
+            ],
+            caption: "$90x = 15$ → $x = \\frac{15}{90}$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{1}{6}$" },
+              { id: "b", text: "$\\frac{1}{9}$" },
+              { id: "c", text: "$\\frac{2}{3}$" },
+              { id: "d", text: "$\\frac{1}{60}$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Algebraic method for mixed decimals",
+                statement:
+                  "Multiply by $10^a$ and $10^{a+b}$ and subtract so the repeating parts cancel.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Solve $90x = 15$: $x = \\frac{15}{90} = \\frac{1}{6}$, which matches $0.1\\overline{6} \\approx 0.1667$.",
+                working: "x = \\frac{15}{90} = \\frac{1}{6}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $x = \\frac{1}{6}$",
+            commonErrors: [
+              "Forgetting to simplify $\\frac{15}{90}$ to lowest terms.",
+              "Stopping at $x = 0.16$ instead of solving the equation.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -335,6 +470,22 @@ export const lesson52: Lesson = {
             "Does $\\frac{7}{20}$ produce a terminating or repeating decimal?",
           solution:
             "$20 = 2^2 \\times 5$, only factors $2$ and $5$ → terminating. $\\frac{7}{20} = 0.35$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Denominator test",
+                columns: ["Fraction", "Denominator factors", "Decimal type"],
+                rows: [
+                  ["$\\frac{7}{20}$", "$20 = 2^2 \\times 5$", "Terminating: $0.35$"],
+                  ["$\\frac{1}{6}$", "$6 = 2 \\times 3$", "Repeating: $0.1\\overline{6}$"],
+                  ["$\\frac{3}{40}$", "$40 = 2^3 \\times 5$", "Terminating: $0.075$"],
+                ],
+              },
+            ],
+            caption:
+              "Only factors $2$ and $5$ in the denominator → terminating decimal.",
+          },
         },
       },
       questions: [
@@ -541,6 +692,119 @@ export const lesson52: Lesson = {
             finalAnswer:
               "(a) $\\frac{3}{8}$ (b) Terminates (c) $\\frac{2}{3}$ (d) Terminates",
             commonErrors: ["In (d), not factoring completely."],
+          },
+        },
+        {
+          id: "m8-u5-decimal-types-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows five fractions in lowest terms. How many of them produce terminating decimals?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Denominator test",
+                columns: ["Fraction", "Denominator", "Prime factors"],
+                rows: [
+                  ["$\\frac{3}{8}$", "$8$", "$2^3$"],
+                  ["$\\frac{5}{12}$", "$12$", "$2^2 \\times 3$"],
+                  ["$\\frac{7}{25}$", "$25$", "$5^2$"],
+                  ["$\\frac{9}{40}$", "$40$", "$2^3 \\times 5$"],
+                  ["$\\frac{11}{30}$", "$30$", "$2 \\times 3 \\times 5$"],
+                ],
+              },
+            ],
+            caption:
+              "Terminating only when the denominator's prime factors are $2$ and $5$ alone.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number terminating", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Decimal types",
+                statement:
+                  "A fraction in lowest terms has a terminating decimal iff its denominator has only $2$ and $5$ as prime factors.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\frac{3}{8}$, $\\frac{7}{25}$ and $\\frac{9}{40}$ have denominators with only $2$ and $5$ factors → terminate. $\\frac{5}{12}$ has a factor $3$ and $\\frac{11}{30}$ has a factor $3$ → repeat.",
+                working: "3, 25, 40 terminate",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Count them.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$3$",
+            commonErrors: [
+              "Counting $\\frac{5}{12}$ because $12$ is even; it has a factor $3$.",
+              "Counting $\\frac{11}{30}$ because $30$ ends in $0$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u5-decimal-types-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the decimal expansions of four fractions. According to the table, which decimal terminates?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Decimal expansions",
+                columns: ["Fraction", "Decimal"],
+                rows: [
+                  ["$\\frac{3}{8}$", "$0.375$"],
+                  ["$\\frac{1}{6}$", "$0.1\\overline{6}$"],
+                  ["$\\frac{1}{11}$", "$0.\\overline{09}$"],
+                  ["$\\frac{5}{12}$", "$0.41\\overline{6}$"],
+                ],
+              },
+            ],
+            caption: "A terminating decimal ends; a repeating decimal has a repeating block.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$0.375$" },
+              { id: "b", text: "$0.1\\overline{6}$" },
+              { id: "c", text: "$0.\\overline{09}$" },
+              { id: "d", text: "$0.41\\overline{6}$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Terminating decimal",
+                statement: "A decimal that ends, such as $0.375$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$0.375$ ends after three places; the others have repeating blocks marked with bars.",
+                working: "0.375",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $0.375$",
+            commonErrors: [
+              "Thinking $0.1\\overline{6}$ terminates because it 'starts' like a terminating decimal.",
+              "Confusing a long decimal with a terminating one.",
+            ],
           },
         },
       ],

@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  INK,
+  labeledFigure,
+  sCircle,
+  sLine,
+} from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "chemhl-u1-lesson-2-1",
@@ -48,14 +57,85 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Counting domains",
+            figure: acctTable(
+              ["Electron domains", "Electron-domain geometry", "Ideal bond angle"],
+              [
+                ["2", "linear", "$180°$"],
+                ["3", "trigonal planar", "$120°$"],
+                ["4", "tetrahedral", "$109.5°$"],
+                ["5", "trigonal bipyramidal", "$120°$ / $90°$"],
+                ["6", "octahedral", "$90°$ / $180°$"],
+              ],
+              {
+                title: "VSEPR: domain count → geometry",
+                caption:
+                  "Each bond (single, double or triple) counts as one domain; each lone pair counts as one domain.",
+              },
+            ),
             body: "Draw the Lewis structure and count electron domains on the central atom: each single, double or triple bond counts as ONE domain, and each lone pair counts as one domain. The number of domains gives the electron-domain geometry: 2 → linear, 3 → trigonal planar, 4 → tetrahedral, 5 → trigonal bipyramidal, 6 → octahedral. The molecular geometry is then found by ignoring the lone pairs — e.g. four domains with one lone pair gives a trigonal pyramidal molecule (like NH$_3$), and three domains with one lone pair gives bent (like H$_2$O).",
           },
           {
             heading: "Lone pairs distort angles",
+            figure: acctTable(
+              ["Molecule", "Bonding domains", "Lone pairs", "Shape", "Bond angle"],
+              [
+                ["CH$_4$", "4", "0", "tetrahedral", "$109.5°$ (ideal)"],
+                ["NH$_3$", "3", "1", "trigonal pyramidal", "$\approx 107°$"],
+                ["H$_2$O", "2", "2", "bent", "$\approx 104.5°$"],
+              ],
+              {
+                title: "Lone pairs compress bond angles",
+                caption:
+                  "Repulsion order: lone pair–lone pair $>$ lone pair–bond pair $>$ bond pair–bond pair.",
+              },
+            ),
             body: "Repulsion strength decreases in the order: lone pair–lone pair > lone pair–bond pair > bond pair–bond pair, because a lone pair is held by only one nucleus and spreads out more. Lone pairs therefore compress adjacent bond angles below the ideal values: NH$_3$ has angles of about $107°$ (vs $109.5°$ in CH$_4$) and H$_2$O about $104.5°$. In trigonal bipyramidal molecules lone pairs always occupy equatorial positions where repulsion is minimised.",
           },
           {
             heading: "Multiple bonds and shape",
+            figure: labeledFigure({
+              width: 340,
+              height: 220,
+              shapes: [
+                sLine(95, 80, 160, 120, { stroke: "#64748b", strokeWidth: 4 }),
+                sLine(95, 160, 160, 120, { stroke: "#64748b", strokeWidth: 4 }),
+                sLine(160, 120, 250, 120, { stroke: "#64748b", strokeWidth: 4 }),
+                sLine(160, 132, 250, 132, { stroke: "#64748b", strokeWidth: 2 }),
+                sCircle(160, 120, 20, {
+                  fill: "url(#g-slate)",
+                  stroke: INK,
+                  strokeWidth: 2,
+                }),
+                sCircle(250, 126, 18, {
+                  fill: "url(#g-rose)",
+                  stroke: "#be123c",
+                  strokeWidth: 2,
+                }),
+                sCircle(80, 80, 15, {
+                  fill: "url(#g-cyan)",
+                  stroke: "#0e7490",
+                  strokeWidth: 1.5,
+                }),
+                sCircle(80, 160, 15, {
+                  fill: "url(#g-cyan)",
+                  stroke: "#0e7490",
+                  strokeWidth: 1.5,
+                }),
+              ],
+              labels: [
+                { text: "C", at: [160, 124], anchor: "middle" },
+                { text: "O", at: [250, 126], anchor: "middle" },
+                { text: "H", at: [80, 80], anchor: "middle" },
+                { text: "H", at: [80, 160], anchor: "middle" },
+                {
+                  text: "C=O double bond repels more strongly than C–H bonds",
+                  at: [170, 200],
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Formaldehyde H$_2$CO: the double bond counts as one domain but repels more strongly, widening H–C=O angles ($\\approx 122°$) and narrowing H–C–H ($\\approx 116°$).",
+            }),
             body: "Double and triple bonds count as single domains but exert greater repulsion than single bonds, compressing adjacent angles slightly — e.g. in formaldehyde H$_2$CO the H–C–H angle is about $116°$, wider than the H–C=O angles of about $122°$. VSEPR works best for main-group molecules; transition-metal complexes often need crystal field theory instead.",
           },
         ],
@@ -79,6 +159,69 @@ export const lesson21: Lesson = {
         workedExample: {
           problem:
             "Predict the shape and bond angle of SF$_4$ (sulfur has 6 valence electrons).",
+          figure: labeledFigure({
+            width: 340,
+            height: 250,
+            shapes: [
+              sLine(170, 40, 170, 210, { stroke: "#64748b", strokeWidth: 4 }),
+              sLine(60, 125, 280, 125, { stroke: "#64748b", strokeWidth: 4 }),
+              sCircle(170, 125, 22, {
+                fill: "url(#g-amber)",
+                stroke: "#b45309",
+                strokeWidth: 2,
+              }),
+              sCircle(170, 40, 17, {
+                fill: "url(#g-green)",
+                stroke: "#15803d",
+                strokeWidth: 2,
+              }),
+              sCircle(170, 210, 17, {
+                fill: "url(#g-green)",
+                stroke: "#15803d",
+                strokeWidth: 2,
+              }),
+              sCircle(60, 125, 17, {
+                fill: "url(#g-green)",
+                stroke: "#15803d",
+                strokeWidth: 2,
+              }),
+              sCircle(280, 125, 17, {
+                fill: "url(#g-green)",
+                stroke: "#15803d",
+                strokeWidth: 2,
+              }),
+              sCircle(250, 60, 13, {
+                fill: "none",
+                stroke: "#dc2626",
+                strokeWidth: 2,
+              }),
+              sLine(240, 55, 260, 65, {
+                stroke: "#dc2626",
+                strokeWidth: 1.5,
+                dashed: true,
+              }),
+              sLine(240, 65, 260, 55, {
+                stroke: "#dc2626",
+                strokeWidth: 1.5,
+                dashed: true,
+              }),
+            ],
+            labels: [
+              { text: "S", at: [170, 129], anchor: "middle" },
+              { text: "F", at: [170, 40], anchor: "middle" },
+              { text: "F", at: [170, 210], anchor: "middle" },
+              { text: "F", at: [60, 125], anchor: "middle" },
+              { text: "F", at: [280, 125], anchor: "middle" },
+              { text: "lone pair", at: [255, 45], target: [250, 60] },
+              {
+                text: "seesaw shape (lone pair equatorial)",
+                at: [170, 240],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "SF$_4$: 5 electron domains → trigonal bipyramidal; the lone pair occupies an equatorial position, giving a seesaw molecular shape.",
+          }),
           solution:
             "S has 4 bonding domains and 1 lone pair (10 electrons around S: 4 bonds + 1 lone pair = 5 domains). Electron-domain geometry is trigonal bipyramidal; the lone pair takes an equatorial position, giving a seesaw molecular shape. The lone pair compresses the angles to slightly less than $90°$ and $120°$.",
         },
@@ -415,6 +558,19 @@ export const lesson21: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "State the number of electron domains around the central atom in each molecule.",
+          figure: acctTable(
+            ["Molecule", "Bonds on central atom", "Lone pairs on central atom"],
+            [
+              ["BF$_3$", "3 B–F", "0 on B"],
+              ["SF$_4$", "4 S–F", "1 on S"],
+              ["XeF$_2$", "2 Xe–F", "3 on Xe"],
+            ],
+            {
+              title: "Lewis-structure summary",
+              caption:
+                "Electron domains = bonding domains + lone pairs on the central atom.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -649,6 +805,20 @@ export const lesson21: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "For each species, give the requested quantity.",
+          figure: acctTable(
+            ["Species", "Central atom valence e⁻", "Bonds", "Lone pairs"],
+            [
+              ["SF$_4$", "6 (S)", "4 S–F", "1"],
+              ["ClF$_3$", "7 (Cl)", "3 Cl–F", "1"],
+              ["XeF$_2$", "8 (Xe)", "2 Xe–F", "3"],
+              ["PCl$_5$", "5 (P)", "5 P–Cl", "0"],
+            ],
+            {
+              title: "Valence-electron count per species",
+              caption:
+                "Count bonding domains plus lone pairs to get the electron-domain geometry.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -974,14 +1144,90 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Polarity and intermolecular forces",
+            figure: compareTables(
+              {
+                title: "Polar molecule",
+                columns: ["Feature", "Example / consequence"],
+                rows: [
+                  ["Bond dipoles", "do not cancel — net dipole"],
+                  ["IMF", "dipole–dipole + dispersion"],
+                  ["Boiling point", "higher for similar molar mass (acetone $56°$C)"],
+                  ["Example", "H$_2$O, NH$_3$, acetone"],
+                ],
+              },
+              {
+                title: "Non-polar molecule",
+                columns: ["Feature", "Example / consequence"],
+                rows: [
+                  ["Bond dipoles", "cancel by symmetry — no net dipole"],
+                  ["IMF", "London dispersion only"],
+                  ["Boiling point", "lower for similar molar mass (propane $-42°$C)"],
+                  ["Example", "CH$_4$, CO$_2$, CCl$_4$"],
+                ],
+              },
+              {
+                caption:
+                  "Shape decides whether bond dipoles cancel; polar molecules have stronger intermolecular forces and higher boiling points.",
+              },
+            ),
             body: "Molecular shape determines whether a molecule is polar. Polar molecules have permanent dipole–dipole attractions between them; non-polar molecules rely only on weaker London dispersion forces. This is why acetone (polar, bent C=O) boils at $56°$C while propane (non-polar, tetrahedral-ish) boils at $-42°$C despite similar molar masses — the polar molecule has stronger intermolecular attractions.",
           },
           {
             heading: "Shape and solubility",
+            figure: compareTables(
+              {
+                title: "Polar solvent (e.g. water)",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Dissolves", "polar and ionic solutes"],
+                  ["Interactions", "dipole–dipole, H-bonds, ion–dipole"],
+                  ["Examples", "salts, sugars, alcohols"],
+                ],
+              },
+              {
+                title: "Non-polar solvent (e.g. hexane)",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Dissolves", "non-polar solutes only"],
+                  ["Interactions", "dispersion forces"],
+                  ["Examples", "oils, waxes, hydrocarbons"],
+                ],
+              },
+              {
+                caption:
+                  "'Like dissolves like': molecular shape controls polarity, which controls which solvent a substance mixes with.",
+              },
+            ),
             body: "'Like dissolves like': polar solvents (water, ethanol) dissolve polar and ionic substances; non-polar solvents (hexane, oils) dissolve non-polar substances. Molecular shape affects polarity — e.g. cis- and trans-dichloroethene have the same atoms but different shapes and different dipole moments. Biological recognition (enzyme–substrate, receptor–ligand binding) depends on precise 3D shape complementarity.",
           },
           {
             heading: "Beyond simple VSEPR",
+            figure: compareTables(
+              {
+                title: "VSEPR theory",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Basis", "electron-pair repulsion"],
+                  ["Applies to", "main-group molecules"],
+                  ["Gives", "molecular geometry + bond angles"],
+                  ["Limitation", "no bond energies; fails for many complexes"],
+                ],
+              },
+              {
+                title: "Crystal field theory",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Basis", "ligand electrostatic field splits d orbitals"],
+                  ["Applies to", "transition-metal complexes"],
+                  ["Gives", "splitting $\\Delta$, colour, spin state"],
+                  ["Used with", "magnetism and spectroscopy data"],
+                ],
+              },
+              {
+                caption:
+                  "VSEPR predicts shapes of main-group molecules; crystal field theory explains the properties of d-block complexes.",
+              },
+            ),
             body: "VSEPR assumes electron pairs repel and gives correct shapes for most main-group molecules. It does not explain bond energies or why some molecules distort further (Jahn–Teller distortion in Cu$^{2+}$ complexes). For transition metals, crystal field theory and ligand field theory give a better description of geometry and magnetism.",
           },
         ],
@@ -1005,6 +1251,30 @@ export const lesson21: Lesson = {
         workedExample: {
           problem:
             "Explain why H$_2$O (b.p. $100°$C) has a much higher boiling point than H$_2$S (b.p. $-60°$C) despite H$_2$S having a larger molar mass.",
+          figure: graphFigure({
+            x: [14, 18],
+            y: [-80, 130],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [16, 100],
+                  [34, -60],
+                  [52, -41],
+                  [84, -2],
+                ],
+                label: "boiling point / °C",
+              },
+            ],
+            points: [
+              { at: [16, 100], label: "H₂O" },
+              { at: [34, -60], label: "H₂S" },
+              { at: [52, -41], label: "H₂Se" },
+              { at: [84, -2], label: "H₂Te" },
+            ],
+            caption:
+              "Group 16 hydride boiling points: H$_2$O is anomalously high because of hydrogen bonding; the trend then rises down the group via dispersion forces.",
+          }),
           solution:
             "Both are bent polar molecules, but water forms extensive hydrogen bonds (O is small and highly electronegative). Hydrogen bonding is much stronger than the dipole–dipole and dispersion forces in H$_2$S, so much more energy is needed to separate water molecules.",
         },
@@ -1724,6 +1994,19 @@ export const lesson21: Lesson = {
           paper: "3",
           totalMarks: 8,
           stem: "A student compares three group hydrides: CH$_4$, NH$_3$ and H$_2$O.",
+          figure: acctTable(
+            ["Hydride", "Shape", "Polar?", "Boiling point / °C"],
+            [
+              ["CH$_4$", "tetrahedral", "no", "$-161$"],
+              ["NH$_3$", "trigonal pyramidal", "yes", "$-33$"],
+              ["H$_2$O", "bent", "yes", "$100$"],
+            ],
+            {
+              title: "Group hydrides compared",
+              caption:
+                "Polarity and hydrogen bonding — not molar mass — drive the boiling-point trend.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -1906,6 +2189,73 @@ export const lesson21: Lesson = {
             ],
             finalAnswer: "2, 4, 4",
             commonErrors: ["Ignoring the O–O bond or miscounting lone pairs."],
+          },
+        },
+        {
+          id: "chemhl-u2-spp-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The graph shows the boiling points of the group 16 hydrides. Calculate the difference between the boiling points of H$_2$O and H$_2$Se.",
+          figure: graphFigure({
+            x: [14, 55],
+            y: [-80, 130],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [16, 100],
+                  [34, -60],
+                  [52, -41],
+                ],
+                label: "boiling point / °C",
+              },
+            ],
+            points: [
+              { at: [16, 100], label: "H₂O" },
+              { at: [34, -60], label: "H₂S" },
+              { at: [52, -41], label: "H₂Se" },
+            ],
+            caption:
+              "Group 16 hydride boiling points: water's hydrogen bonding makes it anomalously high; the heavier hydrides rise via dispersion forces.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Difference", answer: 141, unit: "°C" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Reading a graph",
+                statement:
+                  "Read each boiling point from the graph, then take the difference.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the graph, b.p.(H$_2$O) $= 100°$C and b.p.(H$_2$Se) $= -41°$C.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Difference $= 100 - (-41)$.",
+                working: "100 - (-41)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Difference is $141°$C.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$141°$C",
+            commonErrors: [
+              "Subtracting in the wrong order or ignoring the negative sign on H$_2$Se's boiling point.",
+            ],
           },
         },
       ],

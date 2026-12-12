@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsLogicGate,
+  aLevelCsTruthTable,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson124: Lesson = {
   id: "ciealc-u1-lesson-1-4",
@@ -36,10 +41,27 @@ export const lesson124: Lesson = {
         sections: [
           {
             heading: "Boolean operators",
+            figure: aLevelCsTruthTable(
+              ["A", "B", "A AND B", "A OR B", "A XOR B"],
+              [
+                ["0", "0", "0", "0", "0"],
+                ["0", "1", "0", "1", "1"],
+                ["1", "0", "0", "1", "1"],
+                ["1", "1", "1", "1", "0"],
+              ],
+              {
+                title: "Two-input gate truth tables",
+                caption: "XOR outputs 1 only when inputs differ",
+              },
+            ),
             body: "AND: output 1 only if all inputs 1. OR: output 1 if any input 1. NOT: output is inverse. NAND = NOT AND, NOR = NOT OR, XOR = exclusive OR (1 if inputs differ).",
           },
           {
             heading: "Logic circuits",
+            figure: aLevelCsLogicGate("nand", {
+              caption:
+                "NAND = NOT(AND) — output 0 only when all inputs are 1; a universal gate",
+            }),
             body: "Gates combine: AND/OR/NOT/NAND/NOR/XOR. Build truth tables to verify circuits. Simplify using Boolean algebra: A AND 0 = 0, A OR 1 = 1, A AND A = A.",
           },
         ],
@@ -51,6 +73,9 @@ export const lesson124: Lesson = {
         ],
         workedExample: {
           problem: "Draw truth table for XOR gate and simplify A XOR 0.",
+          figure: aLevelCsLogicGate("xor", {
+            caption: "XOR gate symbol — output 1 when inputs differ",
+          }),
           solution: "XOR: 0⊕0=0, 0⊕1=1, 1⊕0=1, 1⊕1=0. A XOR 0 = A.",
         },
       },
@@ -389,6 +414,19 @@ export const lesson124: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Draw (describe) the truth table for a 2-input NAND gate: list the output for each input combination.",
+          figure: aLevelCsTruthTable(
+            ["A", "B", "A NAND B"],
+            [
+              ["0", "0", "?"],
+              ["0", "1", "?"],
+              ["1", "0", "?"],
+              ["1", "1", "?"],
+            ],
+            {
+              title: "NAND gate — complete the output column",
+              caption: "NAND = NOT(AND)",
+            },
+          ),
           response: {
             type: "open",
           },
@@ -454,6 +492,15 @@ export const lesson124: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "Given A = 1, B = 0 and C = 1, evaluate (A OR B) AND NOT C. Give your answer as a number.",
+          figure: acctTable(
+            ["Step", "Sub-expression", "Value"],
+            [
+              ["1", "$A \\lor B$", "1"],
+              ["2", "$\\lnot C$", "0"],
+              ["3", "$1 \\land 0$", "?"],
+            ],
+            { caption: "Evaluation order: inner gates first" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 0 }],
@@ -575,6 +622,10 @@ export const lesson124: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Construct a logic circuit that outputs 1 only when exactly one of two inputs A and B is 1. State which single gate performs this function and justify your answer.",
+          figure: aLevelCsLogicGate("xor", {
+            inputLabels: ["A", "B"],
+            caption: "Candidate gate for 'exactly one input is 1'",
+          }),
           response: {
             type: "open",
           },
@@ -605,6 +656,71 @@ export const lesson124: Lesson = {
               },
             ],
             finalAnswer: "XOR gate",
+          },
+        },
+        {
+          id: "ciealc-u1-bl-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows the truth table of an unknown 2-input logic gate G. (a) Name the gate. (b) Write its Boolean expression using NOT and AND/OR. (c) State the output of G when A = 1 and B = 0. (d) Simplify the expression NOT(A XOR B) and state whether it is equivalent to G.",
+          figure: aLevelCsTruthTable(
+            ["A", "B", "G output"],
+            [
+              ["0", "0", "1"],
+              ["0", "1", "0"],
+              ["1", "0", "0"],
+              ["1", "1", "1"],
+            ],
+            {
+              title: "Unknown gate G",
+              caption: "Output is 1 when the inputs are equal",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "XNOR gate",
+                statement: "Inverse of XOR — 1 when inputs are equal.",
+              },
+              {
+                kind: "skill",
+                name: "Boolean equivalence",
+                statement: "NOT(A XOR B) = XNOR.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Output 1 for 00 and 11, 0 for 01 and 10 → XNOR (NOT XOR).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "G = NOT(A XOR B) = (NOT A AND NOT B) OR (A AND B).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "A = 1, B = 0 → inputs differ → output 0.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "NOT(A XOR B) is exactly the XNOR definition → equivalent to G.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "XNOR; NOT(A XOR B); 0; equivalent",
           },
         },
       ],

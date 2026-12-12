@@ -11,6 +11,15 @@ export const unit1: Unit = {
   id: "satrw-u1",
   code: "1",
   title: "Information and Ideas",
-  description: "Central ideas, command of evidence, inferences, and analyzing quantitative information in passages.",
-  lessons: [lesson11, lesson12, lesson13, lesson14, lesson15, lesson16, lesson17],
+  description:
+    "Central ideas, command of evidence, inferences, and analyzing quantitative information in passages.",
+  lessons: [
+    lesson11,
+    lesson12,
+    lesson13,
+    lesson14,
+    lesson15,
+    lesson16,
+    lesson17,
+  ],
 };

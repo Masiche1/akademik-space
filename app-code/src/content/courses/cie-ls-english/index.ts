@@ -18,6 +18,17 @@ export const cieLsEnglish: Course = {
   framework: "Cambridge International Examinations — English 0861",
   description:
     "Cambridge Lower Secondary Checkpoint English 0861 covering reading comprehension, literary response, non-fiction and media analysis, narrative, expository, persuasive and transactional writing, grammar, punctuation, speaking, listening and exam skills.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
   cie: { qualification: "lower-secondary", subject: "english-0861" },
 };

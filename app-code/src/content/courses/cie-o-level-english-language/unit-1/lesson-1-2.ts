@@ -7,10 +7,19 @@ export const lesson12: Lesson = {
   goal: "I CAN write accurate summaries that capture key points concisely.",
   standards: ["1123 Writing: summary"],
   vocabulary: [
-    { term: "Summary", definition: "Brief statement of main points — own words, no detail." },
+    {
+      term: "Summary",
+      definition: "Brief statement of main points — own words, no detail.",
+    },
     { term: "Main point", definition: "Most important idea in a passage." },
-    { term: "Key detail", definition: "Supporting information for main point." },
-    { term: "Condense", definition: "Express in fewer words without losing meaning." },
+    {
+      term: "Key detail",
+      definition: "Supporting information for main point.",
+    },
+    {
+      term: "Condense",
+      definition: "Express in fewer words without losing meaning.",
+    },
     { term: "Paraphrase", definition: "Rewrite in own words — not copy." },
     { term: "Objective", definition: "Factual, no personal opinion." },
   ],
@@ -35,11 +44,16 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Summary", statement: "Main points only, own words, concise, objective, word limit." },
+          {
+            name: "Summary",
+            statement:
+              "Main points only, own words, concise, objective, word limit.",
+          },
         ],
         workedExample: {
           problem: "How to summarise a passage about climate change?",
-          solution: "Identify main points: causes, effects, solutions — condense each into one sentence in own words.",
+          solution:
+            "Identify main points: causes, effects, solutions — condense each into one sentence in own words.",
         },
       },
       questions: [
@@ -60,10 +74,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Summary", statement: "Main points only — no minor details." },
+              {
+                kind: "definition",
+                name: "Summary",
+                statement: "Main points only — no minor details.",
+              },
             ],
             steps: [
-              { reasoning: "Summary = main points condensed.", working: "main points", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Summary = main points condensed.",
+                working: "main points",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Main points only",
             commonErrors: ["Choosing (b) — that's copying, not summarising."],
@@ -77,13 +100,23 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Summary language", statement: "Own words — paraphrase, not copy." },
+              {
+                kind: "convention",
+                name: "Summary language",
+                statement: "Own words — paraphrase, not copy.",
+              },
             ],
             steps: [
-              { reasoning: "Paraphrase — own words, not copied sentences.", working: "paraphrase", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Paraphrase — own words, not copied sentences.",
+                working: "paraphrase",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Own words — paraphrase the text, don't copy sentences.",
+            finalAnswer:
+              "Own words — paraphrase the text, don't copy sentences.",
             commonErrors: ["Copying verbatim — must paraphrase."],
           },
         },
@@ -95,16 +128,39 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summary process", statement: "Read→identify main points→paraphrase→check word limit→edit." },
+              {
+                kind: "skill",
+                name: "Summary process",
+                statement:
+                  "Read→identify main points→paraphrase→check word limit→edit.",
+              },
             ],
             steps: [
-              { reasoning: "Read text carefully, identify main points.", working: "read+identify", marks: 1, markCode: "AO2" },
-              { reasoning: "Paraphrase in own words — condense each point.", working: "paraphrase", marks: 1, markCode: "AO2" },
-              { reasoning: "Check word limit, edit for conciseness.", working: "check+edit", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Read text carefully, identify main points.",
+                working: "read+identify",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Paraphrase in own words — condense each point.",
+                working: "paraphrase",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Check word limit, edit for conciseness.",
+                working: "check+edit",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Process clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Read→identify main points→paraphrase→check word limit→edit.",
-            commonErrors: ["Skipping identification — need to find main points first."],
+            finalAnswer:
+              "Read→identify main points→paraphrase→check word limit→edit.",
+            commonErrors: [
+              "Skipping identification — need to find main points first.",
+            ],
           },
         },
         {
@@ -114,36 +170,112 @@ export const lesson12: Lesson = {
           stem: "Write and evaluate a summary.",
           parts: [
             { label: "a", prompt: "What is a summary?", marks: 1 },
-            { label: "b", prompt: "List three summary requirements.", marks: 2 },
+            {
+              label: "b",
+              prompt: "List three summary requirements.",
+              marks: 2,
+            },
             { label: "c", prompt: "Describe the process.", marks: 3 },
             { label: "d", prompt: "What are common mistakes?", marks: 3 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summary", statement: "Main points, own words, concise, objective, word limit." },
+              {
+                kind: "skill",
+                name: "Summary",
+                statement:
+                  "Main points, own words, concise, objective, word limit.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Brief statement of main points in own words.", working: "definition", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Own words, main points only, concise, objective, word limit.", working: "requirements", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Three+ valid.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Read→identify→paraphrase→check→edit.", working: "process", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "Brief statement of main points in own words.",
+                working: "definition",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Own words, main points only, concise, objective, word limit.",
+                working: "requirements",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Three+ valid.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Read→identify→paraphrase→check→edit.",
+                working: "process",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO2" },
               { part: "c", reasoning: "Clear.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Copying, minor details, missing points, word limit, opinions.", working: "mistakes", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Copying, minor details, missing points, word limit, opinions.",
+                working: "mistakes",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) brief main points (b) own words/main points/concise (c) read→identify→paraphrase→check (d) copying/details/opinions",
+            finalAnswer:
+              "(a) brief main points (b) own words/main points/concise (c) read→identify→paraphrase→check (d) copying/details/opinions",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Three+ requirements.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Three+ requirements.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Process clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Multiple mistakes.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Process clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Multiple mistakes.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "d",
+              },
             ],
             commonErrors: ["Summary as opinion piece — must be objective."],
           },
@@ -165,10 +297,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Summary length", statement: "Usually 1/4 to 1/3 of original." },
+              {
+                kind: "convention",
+                name: "Summary length",
+                statement: "Usually 1/4 to 1/3 of original.",
+              },
             ],
             steps: [
-              { reasoning: "Summary is condensed — much shorter than original.", working: "1/4-1/3", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Summary is condensed — much shorter than original.",
+                working: "1/4-1/3",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** About one-quarter to one-third",
             commonErrors: ["Choosing (b) — that's copying, not summarising."],
@@ -188,11 +329,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summary length calculation", statement: "Divide word count by the allowed fraction." },
+              {
+                kind: "skill",
+                name: "Summary length calculation",
+                statement: "Divide word count by the allowed fraction.",
+              },
             ],
             steps: [
-              { reasoning: "480 divided by 3 gives 160 words.", working: "480 / 3 = 160", marks: 1, markCode: "AO2" },
-              { reasoning: "900 divided by 4 gives 225 words.", working: "900 / 4 = 225", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "480 divided by 3 gives 160 words.",
+                working: "480 / 3 = 160",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "900 divided by 4 gives 225 words.",
+                working: "900 / 4 = 225",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 160 words; (b) 225 words",
             commonErrors: ["Multiplying instead of dividing by the fraction."],
@@ -215,13 +370,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Summary content", statement: "Main points only — omit minor details." },
+              {
+                kind: "convention",
+                name: "Summary content",
+                statement: "Main points only — omit minor details.",
+              },
             ],
             steps: [
-              { reasoning: "Minor examples are supporting details, not main points.", working: "minor example", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Minor examples are supporting details, not main points.",
+                working: "minor example",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** A minor example",
-            commonErrors: ["Choosing (d) — key statistics may support main points."],
+            commonErrors: [
+              "Choosing (d) — key statistics may support main points.",
+            ],
           },
         },
         {
@@ -232,14 +399,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Objective summary", statement: "Summary reports the text's main points, not the writer's views." },
+              {
+                kind: "convention",
+                name: "Objective summary",
+                statement:
+                  "Summary reports the text's main points, not the writer's views.",
+              },
             ],
             steps: [
-              { reasoning: "A summary must be objective — it reports what the text says, not what the writer thinks.", working: "objective", marks: 1, markCode: "AO2" },
-              { reasoning: "Opinions belong to the summariser, not the source text, and would distort the content.", working: "no opinion", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "A summary must be objective — it reports what the text says, not what the writer thinks.",
+                working: "objective",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Opinions belong to the summariser, not the source text, and would distort the content.",
+                working: "no opinion",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Because a summary must be objective — it reports the text's main points, not personal views.",
-            commonErrors: ["Thinking opinions add value — they make the summary inaccurate."],
+            finalAnswer:
+              "Because a summary must be objective — it reports the text's main points, not personal views.",
+            commonErrors: [
+              "Thinking opinions add value — they make the summary inaccurate.",
+            ],
           },
         },
         {
@@ -257,15 +444,39 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summary planning", statement: "Identify main points; condense each into a short phrase." },
+              {
+                kind: "skill",
+                name: "Summary planning",
+                statement:
+                  "Identify main points; condense each into a short phrase.",
+              },
             ],
             steps: [
-              { reasoning: "The 4 main-point sentences are what the summary must cover.", working: "4 main points", marks: 1, markCode: "AO2" },
-              { reasoning: "8 of the 12 sentences are supporting details to be omitted.", working: "8 details", marks: 1, markCode: "AO2" },
-              { reasoning: "4 points times 15 words each gives 60 words.", working: "4 x 15 = 60", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "The 4 main-point sentences are what the summary must cover.",
+                working: "4 main points",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "8 of the 12 sentences are supporting details to be omitted.",
+                working: "8 details",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "4 points times 15 words each gives 60 words.",
+                working: "4 x 15 = 60",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 4; (b) 8; (c) 60 words",
-            commonErrors: ["Including all 12 sentences — details must be omitted."],
+            commonErrors: [
+              "Including all 12 sentences — details must be omitted.",
+            ],
           },
         },
         {
@@ -285,13 +496,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Paraphrase", statement: "Rewrite the meaning in your own words." },
+              {
+                kind: "definition",
+                name: "Paraphrase",
+                statement: "Rewrite the meaning in your own words.",
+              },
             ],
             steps: [
-              { reasoning: "Paraphrase = own words, same meaning.", working: "own words", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Paraphrase = own words, same meaning.",
+                working: "own words",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Rewrite in your own words",
-            commonErrors: ["Choosing (b) — copying is plagiarism, not paraphrasing."],
+            commonErrors: [
+              "Choosing (b) — copying is plagiarism, not paraphrasing.",
+            ],
           },
         },
         {
@@ -302,16 +524,46 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summary checking", statement: "Check word limit, coverage of main points, own words, objectivity." },
+              {
+                kind: "skill",
+                name: "Summary checking",
+                statement:
+                  "Check word limit, coverage of main points, own words, objectivity.",
+              },
             ],
             steps: [
-              { reasoning: "Check the word count is within the limit.", working: "word limit", marks: 1, markCode: "AO2" },
-              { reasoning: "Check all main points are covered and no minor details remain.", working: "coverage", marks: 1, markCode: "AO2" },
-              { reasoning: "Check the language is your own — no copied sentences.", working: "own words", marks: 1, markCode: "AO2" },
-              { reasoning: "Check it is objective and concise.", working: "objective", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Check the word count is within the limit.",
+                working: "word limit",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Check all main points are covered and no minor details remain.",
+                working: "coverage",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Check the language is your own — no copied sentences.",
+                working: "own words",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Check it is objective and concise.",
+                working: "objective",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Check word limit, main-point coverage, own words, and objectivity.",
-            commonErrors: ["Skipping the check — errors in length or copying lose marks."],
+            finalAnswer:
+              "Check word limit, main-point coverage, own words, and objectivity.",
+            commonErrors: [
+              "Skipping the check — errors in length or copying lose marks.",
+            ],
           },
         },
         {
@@ -331,13 +583,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word limits", statement: "Answers must stay within the stated word limit." },
+              {
+                kind: "convention",
+                name: "Word limits",
+                statement: "Answers must stay within the stated word limit.",
+              },
             ],
             steps: [
-              { reasoning: "250 words far exceeds the 100-word limit — must condense.", working: "cut to 100", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "250 words far exceeds the 100-word limit — must condense.",
+                working: "cut to 100",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Cut it down to about 100 words",
-            commonErrors: ["Choosing (b) — exceeding the word limit loses marks."],
+            commonErrors: [
+              "Choosing (b) — exceeding the word limit loses marks.",
+            ],
           },
         },
         {
@@ -354,11 +618,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word limit calculation", statement: "Cut excess words; divide by fraction for allowed length." },
+              {
+                kind: "skill",
+                name: "Word limit calculation",
+                statement:
+                  "Cut excess words; divide by fraction for allowed length.",
+              },
             ],
             steps: [
-              { reasoning: "120 minus 80 equals 40 words to cut.", working: "120 - 80 = 40", marks: 1, markCode: "AO2" },
-              { reasoning: "640 divided by 8 equals 80 words.", working: "640 / 8 = 80", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "120 minus 80 equals 40 words to cut.",
+                working: "120 - 80 = 40",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "640 divided by 8 equals 80 words.",
+                working: "640 / 8 = 80",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 40 words; (b) 80 words",
             commonErrors: ["Adding instead of subtracting the excess."],
@@ -370,33 +649,111 @@ export const lesson12: Lesson = {
           totalMarks: 6,
           stem: "Apply summary technique.",
           parts: [
-            { label: "a", prompt: "State two requirements of a good summary.", marks: 2 },
-            { label: "b", prompt: "Explain why copying sentences is penalised.", marks: 2 },
-            { label: "c", prompt: "Describe how to order a summary logically.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two requirements of a good summary.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain why copying sentences is penalised.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Describe how to order a summary logically.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summary technique", statement: "Requirements, originality, logical order." },
+              {
+                kind: "skill",
+                name: "Summary technique",
+                statement: "Requirements, originality, logical order.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Own words, main points only, concise, objective, word limit — any two.", working: "requirements", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Both valid.", working: "two valid", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Copying is plagiarism and shows no understanding — must paraphrase.", working: "plagiarism", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Follow the text's order — causes then effects then conclusion.", working: "order", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Logical.", working: "logical", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Own words, main points only, concise, objective, word limit — any two.",
+                working: "requirements",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Both valid.",
+                working: "two valid",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Copying is plagiarism and shows no understanding — must paraphrase.",
+                working: "plagiarism",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Follow the text's order — causes then effects then conclusion.",
+                working: "order",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Logical.",
+                working: "logical",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) own words/main points (b) plagiarism/shows no understanding (c) follow text order",
+            finalAnswer:
+              "(a) own words/main points (b) plagiarism/shows no understanding (c) follow text order",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two valid.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "One or vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two valid.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "One or vague.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Logical.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Logical.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
-            commonErrors: ["Reordering randomly — follow the text's logical order."],
+            commonErrors: [
+              "Reordering randomly — follow the text's logical order.",
+            ],
           },
         },
         {
@@ -407,22 +764,40 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Plastic pollution harms oceans and affects marine life." },
+              {
+                id: "a",
+                text: "Plastic pollution harms oceans and affects marine life.",
+              },
               { id: "b", text: "On Tuesday I went to the beach." },
-              { id: "c", text: "The author uses a metaphor in paragraph three." },
+              {
+                id: "c",
+                text: "The author uses a metaphor in paragraph three.",
+              },
               { id: "d", text: "I think plastic is absolutely terrible." },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Summary content", statement: "Main points only, objective, no opinions." },
+              {
+                kind: "convention",
+                name: "Summary content",
+                statement: "Main points only, objective, no opinions.",
+              },
             ],
             steps: [
-              { reasoning: "(a) states a main point objectively.", working: "main point", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "(a) states a main point objectively.",
+                working: "main point",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(a)** Plastic pollution harms oceans and affects marine life.",
-            commonErrors: ["Choosing (b) — that's an opinion, not a summary point."],
+            finalAnswer:
+              "**(a)** Plastic pollution harms oceans and affects marine life.",
+            commonErrors: [
+              "Choosing (b) — that's an opinion, not a summary point.",
+            ],
           },
         },
         {
@@ -439,11 +814,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Summary word calculation", statement: "Sum the parts; subtract limit from draft." },
+              {
+                kind: "skill",
+                name: "Summary word calculation",
+                statement: "Sum the parts; subtract limit from draft.",
+              },
             ],
             steps: [
-              { reasoning: "3 times 20 plus 10 equals 70 words.", working: "3 x 20 + 10 = 70", marks: 1, markCode: "AO2" },
-              { reasoning: "110 minus 90 equals 20 words over.", working: "110 - 90 = 20", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 times 20 plus 10 equals 70 words.",
+                working: "3 x 20 + 10 = 70",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "110 minus 90 equals 20 words over.",
+                working: "110 - 90 = 20",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 70 words; (b) 20 words",
             commonErrors: ["Forgetting the introduction words in (a)."],
@@ -471,11 +860,16 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Directed writing", statement: "Purpose+audience+format+content — adapt register and follow conventions." },
+          {
+            name: "Directed writing",
+            statement:
+              "Purpose+audience+format+content — adapt register and follow conventions.",
+          },
         ],
         workedExample: {
           problem: "Write a complaint letter to a shop about faulty goods.",
-          solution: "Formal register, letter format, state problem clearly, request remedy, polite but firm tone.",
+          solution:
+            "Formal register, letter format, state problem clearly, request remedy, polite but firm tone.",
         },
       },
       questions: [
@@ -496,10 +890,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Directed writing", statement: "Writing to specific purpose/audience/format." },
+              {
+                kind: "definition",
+                name: "Directed writing",
+                statement: "Writing to specific purpose/audience/format.",
+              },
             ],
             steps: [
-              { reasoning: "Directed = given instructions.", working: "instructions", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Directed = given instructions.",
+                working: "instructions",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Writing with specific instructions",
             commonErrors: ["Choosing (b) — it's guided, not free."],
@@ -513,10 +916,19 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Elements", statement: "Purpose, audience, format, content." },
+              {
+                kind: "convention",
+                name: "Elements",
+                statement: "Purpose, audience, format, content.",
+              },
             ],
             steps: [
-              { reasoning: "Any three valid.", working: "elements", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any three valid.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Purpose, audience, format, content (any three).",
@@ -531,15 +943,39 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register", statement: "Formal for official, informal for friends; vocabulary/sentence structure varies." },
+              {
+                kind: "skill",
+                name: "Register",
+                statement:
+                  "Formal for official, informal for friends; vocabulary/sentence structure varies.",
+              },
             ],
             steps: [
-              { reasoning: "Formal: official letters, reports — polite, standard English.", working: "formal", marks: 1, markCode: "AO2" },
-              { reasoning: "Informal: friends, casual emails — contractions, slang OK.", working: "informal", marks: 1, markCode: "AO2" },
-              { reasoning: "Adjust vocabulary, sentence length, tone to audience.", working: "adapt", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Formal: official letters, reports — polite, standard English.",
+                working: "formal",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Informal: friends, casual emails — contractions, slang OK.",
+                working: "informal",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Adjust vocabulary, sentence length, tone to audience.",
+                working: "adapt",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Register explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Formal for official (polite, standard); informal for friends (contractions, casual).",
+            finalAnswer:
+              "Formal for official (polite, standard); informal for friends (contractions, casual).",
             commonErrors: ["Same register for all — must adapt."],
           },
         },
@@ -557,29 +993,97 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Directed writing", statement: "Purpose/audience/format; register adapts; conventions followed." },
+              {
+                kind: "skill",
+                name: "Directed writing",
+                statement:
+                  "Purpose/audience/format; register adapts; conventions followed.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Writing to specific instructions — purpose, audience, format.", working: "definition", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Purpose, audience, format, content.", working: "elements", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning:
+                  "Writing to specific instructions — purpose, audience, format.",
+                working: "definition",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Purpose, audience, format, content.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "All four.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Sender's address, date, recipient, greeting, body, closing, signature.", working: "format", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning:
+                  "Sender's address, date, recipient, greeting, body, closing, signature.",
+                working: "format",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO2" },
               { part: "c", reasoning: "Complete.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Formal for official, informal for friends — adjust vocabulary/tone.", working: "audience", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Clear distinction.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Formal for official, informal for friends — adjust vocabulary/tone.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Clear distinction.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) specific instructions (b) purpose/audience/format/content (c) letter format (d) register adapts",
+            finalAnswer:
+              "(a) specific instructions (b) purpose/audience/format/content (c) letter format (d) register adapts",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "All four.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "All four.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Format complete.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Adaptation clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Format complete.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Adaptation clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Ignoring format conventions."],
           },
@@ -601,10 +1105,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Audience", statement: "The specific group the writing is addressed to." },
+              {
+                kind: "definition",
+                name: "Audience",
+                statement: "The specific group the writing is addressed to.",
+              },
             ],
             steps: [
-              { reasoning: "Audience = who reads it.", working: "audience", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Audience = who reads it.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Audience",
             commonErrors: ["Choosing (b) — purpose is WHY you write."],
@@ -624,14 +1137,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Directed writing checklist", statement: "Include all format elements; meet word minimum." },
+              {
+                kind: "skill",
+                name: "Directed writing checklist",
+                statement: "Include all format elements; meet word minimum.",
+              },
             ],
             steps: [
-              { reasoning: "8 required minus 5 included equals 3 missing.", working: "8 - 5 = 3", marks: 1, markCode: "AO2" },
-              { reasoning: "60 minus 45 equals 15 more words needed.", working: "60 - 45 = 15", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "8 required minus 5 included equals 3 missing.",
+                working: "8 - 5 = 3",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "60 minus 45 equals 15 more words needed.",
+                working: "60 - 45 = 15",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3; (b) 15 words",
-            commonErrors: ["Counting wrong elements — check against the format list."],
+            commonErrors: [
+              "Counting wrong elements — check against the format list.",
+            ],
           },
         },
         {
@@ -651,13 +1180,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Format", statement: "The required structure — letter, email, report conventions." },
+              {
+                kind: "convention",
+                name: "Format",
+                statement:
+                  "The required structure — letter, email, report conventions.",
+              },
             ],
             steps: [
-              { reasoning: "Format = the required structure and conventions.", working: "structure", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Format = the required structure and conventions.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** To show how the text should be organised",
-            commonErrors: ["Thinking format is decoration — it is required structure."],
+            commonErrors: [
+              "Thinking format is decoration — it is required structure.",
+            ],
           },
         },
         {
@@ -668,13 +1209,30 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Format conventions", statement: "Examiners award marks for correct structure." },
+              {
+                kind: "convention",
+                name: "Format conventions",
+                statement: "Examiners award marks for correct structure.",
+              },
             ],
             steps: [
-              { reasoning: "Format conventions are part of the assessment — ignoring them loses marks.", working: "marks", marks: 1, markCode: "AO2" },
-              { reasoning: "Correct format also shows the writing suits its real-world purpose.", working: "purpose", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Format conventions are part of the assessment — ignoring them loses marks.",
+                working: "marks",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Correct format also shows the writing suits its real-world purpose.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Because format conventions are assessed and show the writing suits its purpose.",
+            finalAnswer:
+              "Because format conventions are assessed and show the writing suits its purpose.",
             commonErrors: ["Treating format as optional — it carries marks."],
           },
         },
@@ -693,15 +1251,37 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter planning", statement: "Include all required content elements; check word count." },
+              {
+                kind: "skill",
+                name: "Letter planning",
+                statement:
+                  "Include all required content elements; check word count.",
+              },
             ],
             steps: [
-              { reasoning: "40 plus 60 plus 50 equals 150 words.", working: "40 + 60 + 50 = 150", marks: 1, markCode: "AO2" },
-              { reasoning: "150 divided by 3 equals 50 words per paragraph.", working: "150 / 3 = 50", marks: 1, markCode: "AO2" },
-              { reasoning: "Problem, details, remedy — 3 elements.", working: "3 elements", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "40 plus 60 plus 50 equals 150 words.",
+                working: "40 + 60 + 50 = 150",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "150 divided by 3 equals 50 words per paragraph.",
+                working: "150 / 3 = 50",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Problem, details, remedy — 3 elements.",
+                working: "3 elements",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 150 words; (b) 50 words; (c) 3",
-            commonErrors: ["Forgetting one required element — check the task list."],
+            commonErrors: [
+              "Forgetting one required element — check the task list.",
+            ],
           },
         },
         {
@@ -721,13 +1301,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register choice", statement: "Official recipients require formal register." },
+              {
+                kind: "convention",
+                name: "Register choice",
+                statement: "Official recipients require formal register.",
+              },
             ],
             steps: [
-              { reasoning: "A headteacher is an official recipient — formal register.", working: "formal", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "A headteacher is an official recipient — formal register.",
+                working: "formal",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Formal",
-            commonErrors: ["Choosing (b) — teachers are not friends; use formal."],
+            commonErrors: [
+              "Choosing (b) — teachers are not friends; use formal.",
+            ],
           },
         },
         {
@@ -738,15 +1330,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Purpose and content", statement: "Purpose determines what must be included and how." },
+              {
+                kind: "skill",
+                name: "Purpose and content",
+                statement: "Purpose determines what must be included and how.",
+              },
             ],
             steps: [
-              { reasoning: "To inform: facts and clear information are needed.", working: "inform", marks: 1, markCode: "AO2" },
-              { reasoning: "To persuade: arguments and evidence are needed.", working: "persuade", marks: 1, markCode: "AO2" },
-              { reasoning: "To complain: problem, details and remedy request are needed.", working: "complain", marks: 1, markCode: "AO2" },
-              { reasoning: "To request: a clear, polite request is needed.", working: "request", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "To inform: facts and clear information are needed.",
+                working: "inform",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "To persuade: arguments and evidence are needed.",
+                working: "persuade",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "To complain: problem, details and remedy request are needed.",
+                working: "complain",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "To request: a clear, polite request is needed.",
+                working: "request",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Purpose determines content: inform=facts, persuade=arguments, complain=problem+remedy, request=clear ask.",
+            finalAnswer:
+              "Purpose determines content: inform=facts, persuade=arguments, complain=problem+remedy, request=clear ask.",
             commonErrors: ["Writing the same content regardless of purpose."],
           },
         },
@@ -767,10 +1385,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Informal register", statement: "Contractions, casual tone for friends." },
+              {
+                kind: "convention",
+                name: "Informal register",
+                statement: "Contractions, casual tone for friends.",
+              },
             ],
             steps: [
-              { reasoning: "Informal letters use contractions and relaxed language.", working: "contractions", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Informal letters use contractions and relaxed language.",
+                working: "contractions",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Contractions and casual tone",
             commonErrors: ["Choosing (b)/(c) — those are formal features."],
@@ -790,14 +1418,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word count checking", statement: "Check minimum and maximum limits." },
+              {
+                kind: "skill",
+                name: "Word count checking",
+                statement: "Check minimum and maximum limits.",
+              },
             ],
             steps: [
-              { reasoning: "200 minus 180 equals 20 more words needed.", working: "200 - 180 = 20", marks: 1, markCode: "AO2" },
-              { reasoning: "350 minus 320 equals 30 spare words.", working: "350 - 320 = 30", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "200 minus 180 equals 20 more words needed.",
+                working: "200 - 180 = 20",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "350 minus 320 equals 30 spare words.",
+                working: "350 - 320 = 30",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 20 words; (b) 30 words",
-            commonErrors: ["Exceeding the maximum or falling below the minimum."],
+            commonErrors: [
+              "Exceeding the maximum or falling below the minimum.",
+            ],
           },
         },
         {
@@ -806,30 +1450,97 @@ export const lesson12: Lesson = {
           totalMarks: 6,
           stem: "Apply directed writing principles.",
           parts: [
-            { label: "a", prompt: "Name the four elements of directed writing.", marks: 2 },
-            { label: "b", prompt: "Explain the difference between formal and informal register.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name the four elements of directed writing.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain the difference between formal and informal register.",
+              marks: 2,
+            },
             { label: "c", prompt: "Why does the audience matter?", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Directed writing", statement: "Elements, register, audience." },
+              {
+                kind: "skill",
+                name: "Directed writing",
+                statement: "Elements, register, audience.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Purpose, audience, format, content — any listed.", working: "elements", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "All four or most named.", working: "four", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Formal: standard English, no contractions; informal: casual, contractions.", working: "registers", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Audience determines register and content — must suit the reader.", working: "audience", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Purpose, audience, format, content — any listed.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "All four or most named.",
+                working: "four",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Formal: standard English, no contractions; informal: casual, contractions.",
+                working: "registers",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Audience determines register and content — must suit the reader.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) purpose/audience/format/content (b) formal vs informal features (c) determines register/content",
+            finalAnswer:
+              "(a) purpose/audience/format/content (b) formal vs informal features (c) determines register/content",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Elements named.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Elements named.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Ignoring the audience — register must match."],
@@ -852,10 +1563,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Valediction", statement: "Formal letters use 'Yours faithfully' with 'Dear Sir/Madam'." },
+              {
+                kind: "convention",
+                name: "Valediction",
+                statement:
+                  "Formal letters use 'Yours faithfully' with 'Dear Sir/Madam'.",
+              },
             ],
             steps: [
-              { reasoning: "Unknown recipient + formal = 'Yours faithfully'.", working: "faithfully", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Unknown recipient + formal = 'Yours faithfully'.",
+                working: "faithfully",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Yours faithfully",
             commonErrors: ["Choosing (b) — that's informal."],
@@ -875,11 +1596,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Format completeness", statement: "Check all required elements are present." },
+              {
+                kind: "skill",
+                name: "Format completeness",
+                statement: "Check all required elements are present.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 report sections missing.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "7 minus 4 equals 3 letter elements missing.", working: "7 - 4 = 3", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 report sections missing.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "7 minus 4 equals 3 letter elements missing.",
+                working: "7 - 4 = 3",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 3",
             commonErrors: ["Not checking format requirements against a list."],
@@ -907,11 +1642,16 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Narrative", statement: "Structure: opening→rising→climax→resolution; sensory details; show don't tell." },
+          {
+            name: "Narrative",
+            statement:
+              "Structure: opening→rising→climax→resolution; sensory details; show don't tell.",
+          },
         ],
         workedExample: {
           problem: "How to write an engaging opening?",
-          solution: "Hook: question, surprising fact, vivid description, or dialogue — draw reader in immediately.",
+          solution:
+            "Hook: question, surprising fact, vivid description, or dialogue — draw reader in immediately.",
         },
       },
       questions: [
@@ -932,13 +1672,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Show don't tell", statement: "Use details/action instead of stating directly." },
+              {
+                kind: "definition",
+                name: "Show don't tell",
+                statement: "Use details/action instead of stating directly.",
+              },
             ],
             steps: [
-              { reasoning: "Show = demonstrate through details, not state.", working: "demonstrate", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Show = demonstrate through details, not state.",
+                working: "demonstrate",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Use action/details instead of stating",
-            commonErrors: ["Choosing (d) — adjectives still used, just not alone."],
+            commonErrors: [
+              "Choosing (d) — adjectives still used, just not alone.",
+            ],
           },
         },
         {
@@ -949,13 +1700,23 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Structure", statement: "Opening, rising action, climax, resolution." },
+              {
+                kind: "convention",
+                name: "Structure",
+                statement: "Opening, rising action, climax, resolution.",
+              },
             ],
             steps: [
-              { reasoning: "Any three valid.", working: "elements", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any three valid.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Opening, rising action, climax, resolution (any three).",
+            finalAnswer:
+              "Opening, rising action, climax, resolution (any three).",
             commonErrors: ["Missing climax — key element."],
           },
         },
@@ -967,15 +1728,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Description", statement: "Sensory details, imagery, figurative language, varied sentences." },
+              {
+                kind: "skill",
+                name: "Description",
+                statement:
+                  "Sensory details, imagery, figurative language, varied sentences.",
+              },
             ],
             steps: [
-              { reasoning: "Use all five senses — sight, sound, smell, touch, taste.", working: "senses", marks: 1, markCode: "AO2" },
-              { reasoning: "Figurative language: similes, metaphors, personification.", working: "figurative", marks: 1, markCode: "AO2" },
-              { reasoning: "Vary sentence length and structure for rhythm.", working: "variety", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Use all five senses — sight, sound, smell, touch, taste.",
+                working: "senses",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Figurative language: similes, metaphors, personification.",
+                working: "figurative",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Vary sentence length and structure for rhythm.",
+                working: "variety",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Techniques explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Sensory details + figurative language + varied sentences = vivid description.",
+            finalAnswer:
+              "Sensory details + figurative language + varied sentences = vivid description.",
             commonErrors: ["Only adjectives — need sensory and figurative."],
           },
         },
@@ -993,28 +1777,92 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Narrative", statement: "Structure, show don't tell, sensory details, engaging opening." },
+              {
+                kind: "skill",
+                name: "Narrative",
+                statement:
+                  "Structure, show don't tell, sensory details, engaging opening.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Opening→rising action→climax→resolution→conclusion.", working: "structure", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning:
+                  "Opening→rising action→climax→resolution→conclusion.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Use action/details instead of stating — 'her hands trembled' vs 'she was nervous'.", working: "show", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning:
+                  "Use action/details instead of stating — 'her hands trembled' vs 'she was nervous'.",
+                working: "show",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Clear.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Sensory details, imagery, figurative language, varied sentences.", working: "techniques", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Three+ valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning:
+                  "Sensory details, imagery, figurative language, varied sentences.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Three+ valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Hook: question, fact, vivid description, or dialogue.", working: "opening", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Hook: question, fact, vivid description, or dialogue.",
+                working: "opening",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Valid.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) structure (b) show don't tell (c) sensory/figurative/varied (d) hook",
+            finalAnswer:
+              "(a) structure (b) show don't tell (c) sensory/figurative/varied (d) hook",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Three+ techniques.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Valid.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Three+ techniques.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Valid.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Telling not showing — state feelings directly."],
@@ -1037,10 +1885,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Climax", statement: "Highest point of tension or action in a story." },
+              {
+                kind: "definition",
+                name: "Climax",
+                statement: "Highest point of tension or action in a story.",
+              },
             ],
             steps: [
-              { reasoning: "Climax = peak tension.", working: "peak", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Climax = peak tension.",
+                working: "peak",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** The highest point of tension",
             commonErrors: ["Choosing (c) — that's the resolution."],
@@ -1060,14 +1917,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story structure", statement: "Opening→rising→climax→falling→resolution." },
+              {
+                kind: "skill",
+                name: "Story structure",
+                statement: "Opening→rising→climax→falling→resolution.",
+              },
             ],
             steps: [
-              { reasoning: "Five stages are listed.", working: "5 stages", marks: 1, markCode: "AO1" },
-              { reasoning: "12 minus 8 equals 4 paragraphs after the climax.", working: "12 - 8 = 4", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Five stages are listed.",
+                working: "5 stages",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "12 minus 8 equals 4 paragraphs after the climax.",
+                working: "12 - 8 = 4",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 5; (b) 4",
-            commonErrors: ["Counting the climax paragraph itself — ask what comes AFTER it."],
+            commonErrors: [
+              "Counting the climax paragraph itself — ask what comes AFTER it.",
+            ],
           },
         },
         {
@@ -1087,10 +1960,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Show don't tell", statement: "Use action and detail instead of stating emotions." },
+              {
+                kind: "technique",
+                name: "Show don't tell",
+                statement: "Use action and detail instead of stating emotions.",
+              },
             ],
             steps: [
-              { reasoning: "Physical action demonstrates fear without stating it.", working: "action", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Physical action demonstrates fear without stating it.",
+                working: "action",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Show don't tell",
             commonErrors: ["Missing that the emotion is shown, not stated."],
@@ -1104,13 +1987,29 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sensory detail", statement: "Use sight, sound, smell, touch, taste." },
+              {
+                kind: "skill",
+                name: "Sensory detail",
+                statement: "Use sight, sound, smell, touch, taste.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid sensory details — e.g. sound of waves, smell of salt.", working: "details", marks: 1, markCode: "AO2" },
-              { reasoning: "Both appropriate to a beach.", working: "appropriate", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Any two valid sensory details — e.g. sound of waves, smell of salt.",
+                working: "details",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Both appropriate to a beach.",
+                working: "appropriate",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "E.g. sound of waves crashing; smell of salt spray; feel of warm sand.",
+            finalAnswer:
+              "E.g. sound of waves crashing; smell of salt spray; feel of warm sand.",
             commonErrors: ["Abstract details — must appeal to a sense."],
           },
         },
@@ -1129,15 +2028,38 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting techniques", statement: "Similes and metaphors are figurative devices; senses are counted separately." },
+              {
+                kind: "skill",
+                name: "Counting techniques",
+                statement:
+                  "Similes and metaphors are figurative devices; senses are counted separately.",
+              },
             ],
             steps: [
-              { reasoning: "4 similes plus 2 metaphors equals 6 figurative devices.", working: "4 + 2 = 6", marks: 1, markCode: "AO2" },
-              { reasoning: "Sight, sound and smell are 3 senses.", working: "3 senses", marks: 1, markCode: "AO2" },
-              { reasoning: "6 plus 1 equals 7 figurative devices.", working: "6 + 1 = 7", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "4 similes plus 2 metaphors equals 6 figurative devices.",
+                working: "4 + 2 = 6",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Sight, sound and smell are 3 senses.",
+                working: "3 senses",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "6 plus 1 equals 7 figurative devices.",
+                working: "6 + 1 = 7",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 6; (b) 3; (c) 7",
-            commonErrors: ["Counting adjectives as figurative devices — they are not."],
+            commonErrors: [
+              "Counting adjectives as figurative devices — they are not.",
+            ],
           },
         },
         {
@@ -1157,13 +2079,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Show don't tell", statement: "Physical reactions demonstrate emotion." },
+              {
+                kind: "technique",
+                name: "Show don't tell",
+                statement: "Physical reactions demonstrate emotion.",
+              },
             ],
             steps: [
-              { reasoning: "(a) uses physical action to show fear.", working: "physical reaction", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "(a) uses physical action to show fear.",
+                working: "physical reaction",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Her breath caught and she froze.",
-            commonErrors: ["Choosing (b)/(c) — those state the emotion directly."],
+            commonErrors: [
+              "Choosing (b)/(c) — those state the emotion directly.",
+            ],
           },
         },
         {
@@ -1174,16 +2107,46 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story openings", statement: "Use a hook — question, fact, description or dialogue." },
+              {
+                kind: "skill",
+                name: "Story openings",
+                statement:
+                  "Use a hook — question, fact, description or dialogue.",
+              },
             ],
             steps: [
-              { reasoning: "Start with a hook that grabs attention immediately.", working: "hook", marks: 1, markCode: "AO2" },
-              { reasoning: "Hooks can be a question, surprising fact, vivid description or dialogue.", working: "hook types", marks: 1, markCode: "AO2" },
-              { reasoning: "Introduce the main character or situation early.", working: "character", marks: 1, markCode: "AO2" },
-              { reasoning: "Keep it concise — draw the reader in fast.", working: "concise", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Start with a hook that grabs attention immediately.",
+                working: "hook",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Hooks can be a question, surprising fact, vivid description or dialogue.",
+                working: "hook types",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Introduce the main character or situation early.",
+                working: "character",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Keep it concise — draw the reader in fast.",
+                working: "concise",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Use a hook (question/fact/description/dialogue), introduce character early, stay concise.",
-            commonErrors: ["Slow openings with background info — lose the reader."],
+            finalAnswer:
+              "Use a hook (question/fact/description/dialogue), introduce character early, stay concise.",
+            commonErrors: [
+              "Slow openings with background info — lose the reader.",
+            ],
           },
         },
         {
@@ -1203,10 +2166,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Flashback", statement: "Scene set in past time." },
+              {
+                kind: "definition",
+                name: "Flashback",
+                statement: "Scene set in past time.",
+              },
             ],
             steps: [
-              { reasoning: "Flashback = past events.", working: "past", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Flashback = past events.",
+                working: "past",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Flashback",
             commonErrors: ["Choosing (b) — foreshadowing hints at the future."],
@@ -1226,14 +2198,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story planning", statement: "Allocate word count proportionally to structure." },
+              {
+                kind: "skill",
+                name: "Story planning",
+                statement: "Allocate word count proportionally to structure.",
+              },
             ],
             steps: [
-              { reasoning: "40% of 500 equals 200 words for rising action.", working: "0.4 x 500 = 200", marks: 1, markCode: "AO2" },
-              { reasoning: "10% of 500 equals 50 words for the resolution.", working: "0.1 x 500 = 50", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "40% of 500 equals 200 words for rising action.",
+                working: "0.4 x 500 = 200",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "10% of 500 equals 50 words for the resolution.",
+                working: "0.1 x 500 = 50",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 200 words; (b) 50 words",
-            commonErrors: ["Misreading percentages — check the fraction of total."],
+            commonErrors: [
+              "Misreading percentages — check the fraction of total.",
+            ],
           },
         },
         {
@@ -1242,30 +2230,101 @@ export const lesson12: Lesson = {
           totalMarks: 6,
           stem: "Apply narrative writing skills.",
           parts: [
-            { label: "a", prompt: "Describe the stages of narrative structure.", marks: 2 },
-            { label: "b", prompt: "Give an example of 'show don't tell'.", marks: 2 },
-            { label: "c", prompt: "What is the role of sensory detail?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the stages of narrative structure.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give an example of 'show don't tell'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What is the role of sensory detail?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Narrative writing", statement: "Structure, show don't tell, sensory detail." },
+              {
+                kind: "skill",
+                name: "Narrative writing",
+                statement: "Structure, show don't tell, sensory detail.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Opening→rising action→climax→falling action→resolution.", working: "stages", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "All or most stages.", working: "complete", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Action/detail instead of stating, e.g. 'her hands trembled'.", working: "example", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Valid example.", working: "valid", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Engages the senses — makes scenes vivid and immersive.", working: "sensory", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Opening→rising action→climax→falling action→resolution.",
+                working: "stages",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "All or most stages.",
+                working: "complete",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Action/detail instead of stating, e.g. 'her hands trembled'.",
+                working: "example",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Valid example.",
+                working: "valid",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Engages the senses — makes scenes vivid and immersive.",
+                working: "sensory",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) structure stages (b) action example (c) vivid immersion",
+            finalAnswer:
+              "(a) structure stages (b) action example (c) vivid immersion",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Stages named.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Stages named.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Valid example.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Valid example.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Telling emotions directly instead of showing."],
@@ -1281,20 +2340,36 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "Letters are pieces of paper." },
               { id: "b", text: "I will now describe a letter." },
-              { id: "c", text: "The letter arrived on the morning everything changed." },
+              {
+                id: "c",
+                text: "The letter arrived on the morning everything changed.",
+              },
               { id: "d", text: "This is a story about a letter." },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Hooks", statement: "Openings should intrigue immediately." },
+              {
+                kind: "skill",
+                name: "Hooks",
+                statement: "Openings should intrigue immediately.",
+              },
             ],
             steps: [
-              { reasoning: "(a) creates intrigue and hints at change — an effective hook.", working: "intrigue", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "(a) creates intrigue and hints at change — an effective hook.",
+                working: "intrigue",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(c)** The letter arrived on the morning everything changed.",
-            commonErrors: ["Choosing (b) — announcing the story is not a hook."],
+            finalAnswer:
+              "**(c)** The letter arrived on the morning everything changed.",
+            commonErrors: [
+              "Choosing (b) — announcing the story is not a hook.",
+            ],
           },
         },
         {
@@ -1311,11 +2386,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story planning maths", statement: "Count scenes; calculate percentages of word count." },
+              {
+                kind: "skill",
+                name: "Story planning maths",
+                statement: "Count scenes; calculate percentages of word count.",
+              },
             ],
             steps: [
-              { reasoning: "3 plus 1 equals 4 action scenes.", working: "3 + 1 = 4", marks: 1, markCode: "AO2" },
-              { reasoning: "50 divided by 800 times 100 equals 6.25%.", working: "50/800 x 100 = 6.25", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 plus 1 equals 4 action scenes.",
+                working: "3 + 1 = 4",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "50 divided by 800 times 100 equals 6.25%.",
+                working: "50/800 x 100 = 6.25",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 4; (b) 6.25%",
             commonErrors: ["Forgetting the climax counts as an action scene."],
@@ -1343,11 +2432,16 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Persuasion", statement: "Thesis→points+evidence→counterarguments→conclusion; persuasive techniques." },
+          {
+            name: "Persuasion",
+            statement:
+              "Thesis→points+evidence→counterarguments→conclusion; persuasive techniques.",
+          },
         ],
         workedExample: {
           problem: "How to structure an argument for school uniforms?",
-          solution: "Thesis: uniforms beneficial. Points: equality, focus, safety. Evidence: studies, examples. Address counterarguments. Conclude strongly.",
+          solution:
+            "Thesis: uniforms beneficial. Points: equality, focus, safety. Evidence: studies, examples. Address counterarguments. Conclude strongly.",
         },
       },
       questions: [
@@ -1368,10 +2462,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis", statement: "Main argument stated in introduction." },
+              {
+                kind: "definition",
+                name: "Thesis",
+                statement: "Main argument stated in introduction.",
+              },
             ],
             steps: [
-              { reasoning: "Thesis = main argument.", working: "main argument", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Thesis = main argument.",
+                working: "main argument",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Main argument in introduction",
             commonErrors: ["Choosing (c) — that's evidence/support."],
@@ -1385,13 +2488,24 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Techniques", statement: "Rhetorical questions, emotive language, statistics, expert opinions." },
+              {
+                kind: "convention",
+                name: "Techniques",
+                statement:
+                  "Rhetorical questions, emotive language, statistics, expert opinions.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "techniques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Rhetorical questions, emotive language, statistics, expert opinions (any two).",
+            finalAnswer:
+              "Rhetorical questions, emotive language, statistics, expert opinions (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -1403,12 +2517,32 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument structure", statement: "Thesis→points+evidence→counterarguments→conclusion." },
+              {
+                kind: "skill",
+                name: "Argument structure",
+                statement:
+                  "Thesis→points+evidence→counterarguments→conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Introduction states thesis clearly.", working: "introduction", marks: 1, markCode: "AO2" },
-              { reasoning: "Main points each with evidence.", working: "points", marks: 1, markCode: "AO2" },
-              { reasoning: "Address counterarguments, conclude strongly.", working: "conclusion", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Introduction states thesis clearly.",
+                working: "introduction",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Main points each with evidence.",
+                working: "points",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Address counterarguments, conclude strongly.",
+                working: "conclusion",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Structure clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Thesis→points+evidence→counterarguments→conclusion.",
@@ -1424,33 +2558,100 @@ export const lesson12: Lesson = {
             { label: "a", prompt: "Describe argument structure.", marks: 2 },
             { label: "b", prompt: "Name persuasive techniques.", marks: 3 },
             { label: "c", prompt: "Explain tone/register.", marks: 2 },
-            { label: "d", prompt: "How to address counterarguments?", marks: 2 },
+            {
+              label: "d",
+              prompt: "How to address counterarguments?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Persuasion", statement: "Structure+techniques+tone+counterarguments." },
+              {
+                kind: "skill",
+                name: "Persuasion",
+                statement: "Structure+techniques+tone+counterarguments.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Thesis→points+evidence→counterarguments→conclusion.", working: "structure", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning:
+                  "Thesis→points+evidence→counterarguments→conclusion.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Rhetorical Q, emotive, statistics, expert, inclusive, direct address.", working: "techniques", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Three+ valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning:
+                  "Rhetorical Q, emotive, statistics, expert, inclusive, direct address.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Three+ valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Formal for serious issues, passionate for causes — firm but respectful.", working: "tone", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning:
+                  "Formal for serious issues, passionate for causes — firm but respectful.",
+                working: "tone",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Acknowledge opposing view, refute with evidence, show why yours is stronger.", working: "counter", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Acknowledge opposing view, refute with evidence, show why yours is stronger.",
+                working: "counter",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) structure (b) techniques (c) tone/register (d) acknowledge+refute",
+            finalAnswer:
+              "(a) structure (b) techniques (c) tone/register (d) acknowledge+refute",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Three+ techniques.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Three+ techniques.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Ignoring counterarguments — weakens argument."],
@@ -1473,10 +2674,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis", statement: "Main argument stated in the introduction." },
+              {
+                kind: "definition",
+                name: "Thesis",
+                statement: "Main argument stated in the introduction.",
+              },
             ],
             steps: [
-              { reasoning: "Thesis = main argument.", working: "main argument", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Thesis = main argument.",
+                working: "main argument",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** The main argument",
             commonErrors: ["Choosing (b) — that's evidence."],
@@ -1496,14 +2706,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument planning", statement: "Each main point needs supporting evidence." },
+              {
+                kind: "skill",
+                name: "Argument planning",
+                statement: "Each main point needs supporting evidence.",
+              },
             ],
             steps: [
-              { reasoning: "3 points times 2 evidence each equals 6.", working: "3 x 2 = 6", marks: 1, markCode: "AO2" },
-              { reasoning: "3 times 50 equals 150 words.", working: "3 x 50 = 150", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 points times 2 evidence each equals 6.",
+                working: "3 x 2 = 6",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "3 times 50 equals 150 words.",
+                working: "3 x 50 = 150",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 6; (b) 150 words",
-            commonErrors: ["Giving evidence for only some points — every point needs support."],
+            commonErrors: [
+              "Giving evidence for only some points — every point needs support.",
+            ],
           },
         },
         {
@@ -1523,10 +2749,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Emotive language", statement: "Words that appeal to feelings." },
+              {
+                kind: "technique",
+                name: "Emotive language",
+                statement: "Words that appeal to feelings.",
+              },
             ],
             steps: [
-              { reasoning: "'Save our children from danger' appeals to emotion.", working: "emotion", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "'Save our children from danger' appeals to emotion.",
+                working: "emotion",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Save our children from danger!",
             commonErrors: ["Choosing (b)/(d) — those are logical appeals."],
@@ -1540,13 +2776,24 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Persuasive techniques", statement: "Rhetorical questions, emotive language, statistics, expert opinions, inclusive language." },
+              {
+                kind: "convention",
+                name: "Persuasive techniques",
+                statement:
+                  "Rhetorical questions, emotive language, statistics, expert opinions, inclusive language.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "techniques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Rhetorical questions, emotive language, statistics, expert opinions, inclusive language (any two).",
+            finalAnswer:
+              "Rhetorical questions, emotive language, statistics, expert opinions, inclusive language (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -1565,12 +2812,31 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting techniques", statement: "Count each persuasive device occurrence." },
+              {
+                kind: "skill",
+                name: "Counting techniques",
+                statement: "Count each persuasive device occurrence.",
+              },
             ],
             steps: [
-              { reasoning: "4 plus 3 plus 2 equals 9 devices.", working: "4 + 3 + 2 = 9", marks: 1, markCode: "AO2" },
-              { reasoning: "3 statistics are given.", working: "3 statistics", marks: 1, markCode: "AO2" },
-              { reasoning: "2 expert quotes are given.", working: "2 quotes", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 plus 3 plus 2 equals 9 devices.",
+                working: "4 + 3 + 2 = 9",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "3 statistics are given.",
+                working: "3 statistics",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "2 expert quotes are given.",
+                working: "2 quotes",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 9; (b) 3; (c) 2",
             commonErrors: ["Counting types instead of occurrences."],
@@ -1593,13 +2859,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Inclusive + emotive", statement: "'We' includes the reader; 'children's future' appeals to emotion." },
+              {
+                kind: "technique",
+                name: "Inclusive + emotive",
+                statement:
+                  "'We' includes the reader; 'children's future' appeals to emotion.",
+              },
             ],
             steps: [
-              { reasoning: "'We' is inclusive; 'children's future' is emotive.", working: "inclusive+emotive", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "'We' is inclusive; 'children's future' is emotive.",
+                working: "inclusive+emotive",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Inclusive language and emotive language",
-            commonErrors: ["Missing the inclusive 'we' — it binds reader and writer."],
+            commonErrors: [
+              "Missing the inclusive 'we' — it binds reader and writer.",
+            ],
           },
         },
         {
@@ -1610,13 +2888,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument structure", statement: "Thesis→points+evidence→counterarguments→conclusion." },
+              {
+                kind: "skill",
+                name: "Argument structure",
+                statement:
+                  "Thesis→points+evidence→counterarguments→conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Introduction states the thesis clearly.", working: "thesis", marks: 1, markCode: "AO2" },
-              { reasoning: "Each main point is supported by evidence.", working: "evidence", marks: 1, markCode: "AO2" },
-              { reasoning: "Opposing views are acknowledged and refuted.", working: "counterarguments", marks: 1, markCode: "AO2" },
-              { reasoning: "Conclusion restates the position strongly.", working: "conclusion", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Introduction states the thesis clearly.",
+                working: "thesis",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Each main point is supported by evidence.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Opposing views are acknowledged and refuted.",
+                working: "counterarguments",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Conclusion restates the position strongly.",
+                working: "conclusion",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "Thesis→points+evidence→counterarguments→conclusion.",
             commonErrors: ["Points without evidence — claims need support."],
@@ -1631,7 +2934,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It wastes space" },
-              { id: "b", text: "It shows fairness and strengthens your position" },
+              {
+                id: "b",
+                text: "It shows fairness and strengthens your position",
+              },
               { id: "c", text: "It is legally required" },
               { id: "d", text: "It confuses the reader" },
             ],
@@ -1639,12 +2945,23 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counterarguments", statement: "Addressing opposing views strengthens credibility." },
+              {
+                kind: "skill",
+                name: "Counterarguments",
+                statement: "Addressing opposing views strengthens credibility.",
+              },
             ],
             steps: [
-              { reasoning: "Counterarguments show balance and let you refute them.", working: "fairness", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Counterarguments show balance and let you refute them.",
+                working: "fairness",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(b)** It shows fairness and strengthens your position",
+            finalAnswer:
+              "**(b)** It shows fairness and strengthens your position",
             commonErrors: ["Ignoring them — one-sided arguments are weaker."],
           },
         },
@@ -1662,11 +2979,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument word planning", statement: "Sum planned sections; check against limit." },
+              {
+                kind: "skill",
+                name: "Argument word planning",
+                statement: "Sum planned sections; check against limit.",
+              },
             ],
             steps: [
-              { reasoning: "80 plus 3 times 60 plus 40 equals 300 words.", working: "80 + 180 + 40 = 300", marks: 1, markCode: "AO2" },
-              { reasoning: "350 minus 300 equals 50 spare words.", working: "350 - 300 = 50", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "80 plus 3 times 60 plus 40 equals 300 words.",
+                working: "80 + 180 + 40 = 300",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "350 minus 300 equals 50 spare words.",
+                working: "350 - 300 = 50",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 300 words; (b) 50 words",
             commonErrors: ["Forgetting to multiply points by 60."],
@@ -1678,30 +3009,99 @@ export const lesson12: Lesson = {
           totalMarks: 6,
           stem: "Apply persuasive writing skills.",
           parts: [
-            { label: "a", prompt: "Name three persuasive techniques.", marks: 2 },
-            { label: "b", prompt: "Explain the effect of a rhetorical question.", marks: 2 },
-            { label: "c", prompt: "How should you refute a counterargument?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name three persuasive techniques.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the effect of a rhetorical question.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "How should you refute a counterargument?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Persuasion", statement: "Techniques, rhetorical questions, refutation." },
+              {
+                kind: "skill",
+                name: "Persuasion",
+                statement: "Techniques, rhetorical questions, refutation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Rhetorical Q, emotive, statistics, expert, inclusive, direct address — any three.", working: "techniques", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Three valid.", working: "three", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Engages reader, implies answer, creates emphasis.", working: "rhetorical Q", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Acknowledge the view, then refute with evidence.", working: "refute", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Rhetorical Q, emotive, statistics, expert, inclusive, direct address — any three.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Three valid.",
+                working: "three",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Engages reader, implies answer, creates emphasis.",
+                working: "rhetorical Q",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Acknowledge the view, then refute with evidence.",
+                working: "refute",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) techniques (b) engages/implies answer (c) acknowledge+refute",
+            finalAnswer:
+              "(a) techniques (b) engages/implies answer (c) acknowledge+refute",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Three valid.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Three valid.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Dismissing counterarguments without evidence."],
@@ -1718,18 +3118,31 @@ export const lesson12: Lesson = {
               { id: "a", text: "So that's my argument." },
               { id: "b", text: "I hope you maybe agree." },
               { id: "c", text: "The end." },
-              { id: "d", text: "Together, we can build a safer, fairer future — act today." },
+              {
+                id: "d",
+                text: "Together, we can build a safer, fairer future — act today.",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Strong conclusions", statement: "Restate position, summarise, call to action." },
+              {
+                kind: "skill",
+                name: "Strong conclusions",
+                statement: "Restate position, summarise, call to action.",
+              },
             ],
             steps: [
-              { reasoning: "(a) summarises and calls to action — strong close.", working: "strong close", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "(a) summarises and calls to action — strong close.",
+                working: "strong close",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** Together, we can build a safer, fairer future — act today.",
+            finalAnswer:
+              "**(d)** Together, we can build a safer, fairer future — act today.",
             commonErrors: ["Choosing (b)/(d) — weak, apologetic endings."],
           },
         },
@@ -1747,11 +3160,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence checking", statement: "Every point needs adequate evidence." },
+              {
+                kind: "skill",
+                name: "Evidence checking",
+                statement: "Every point needs adequate evidence.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 more needed.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "8 minus 5 equals 3 missing.", working: "8 - 5 = 3", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 more needed.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "8 minus 5 equals 3 missing.",
+                working: "8 - 5 = 3",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 3",
             commonErrors: ["Unsupported points weaken the whole argument."],

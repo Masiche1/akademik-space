@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, seeingFigure } from "../figures.ts";
 
 export const lesson123: Lesson = {
   id: "edps1-u3-lesson-3-3",
@@ -25,10 +26,12 @@ export const lesson123: Lesson = {
           {
             heading: "Staying healthy",
             body: "Healthy habits: **eat** healthy food (fruit, vegetables, protein), **drink** water, **exercise** (play, run, swim), **sleep** enough, **wash hands** before eating and after toilet.",
+            figure: acctTable(["Key point"], [["Healthy habits: eat healthy food (fruit, vegetables, protein), drink water, exe…"]], { caption: "Staying healthy" }),
           },
           {
             heading: "Fighting germs",
             body: "Germs cause illness. We fight them by: washing hands, covering mouth when coughing, cleaning surfaces, not sharing drinks, and seeing a doctor when sick.",
+            figure: seeingFigure({ caption: "Fighting germs" }),
           },
         ],
         keyFormulas: [
@@ -39,6 +42,7 @@ export const lesson123: Lesson = {
         workedExample: {
           problem: "Why do we wash hands before eating?",
           solution: "To remove germs that could make us ill.",
+          figure: acctTable(["Key point"], [["To remove germs that could make us ill."]], { caption: "Why do we wash hands before eating?" }),
         },
       },
       questions: [
@@ -191,10 +195,12 @@ export const lesson123: Lesson = {
           {
             heading: "What are simple machines?",
             body: "Simple machines make work easier: **lever** (see-saw, scissors), **pulley** (flagpole, crane), **wheel and axle** (bicycle, doorknob), **inclined plane** (ramp, slide), **wedge** (knife, doorstop), **screw** (screwdriver, bolt).",
+            figure: forcesFigure({ forces: [{"name":"pull","direction":"left"}], objectLabel: "object", caption: "What are simple machines?" }),
           },
           {
             heading: "How they help",
             body: "Simple machines change the direction or amount of force needed. A ramp lets us push heavy things up with less effort. A lever multiplies force.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"upward force","direction":"up"}], objectLabel: "object", caption: "How they help" }),
           },
         ],
         keyFormulas: [
@@ -206,6 +212,7 @@ export const lesson123: Lesson = {
           problem: "Why is a ramp easier than lifting?",
           solution:
             "Ramp spreads the work over distance — less force needed at once.",
+          figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"upward force","direction":"up"}], objectLabel: "object", caption: "Why is a ramp easier than lifting?" }),
         },
       },
       questions: [
@@ -342,6 +349,43 @@ export const lesson123: Lesson = {
             finalAnswer:
               "lever=see-saw, pulley=flagpole, plane=ramp, wheel=bicycle",
             commonErrors: ["Mismatched examples."],
+          },
+        },
+        {
+          id: "edps1-u3-sm-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Keeping Healthy — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

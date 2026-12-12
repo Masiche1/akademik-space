@@ -12,17 +12,38 @@ export const lesson23: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Salutation", definition: "The greeting that opens a letter or email, such as 'Dear Ms Rahman'." },
-    { term: "Register", definition: "The level of formality appropriate to the context and relationship." },
-    { term: "Request", definition: "A polite but clear statement asking someone to do something." },
-    { term: "Acknowledgement", definition: "A statement confirming receipt or understanding of information." },
-    { term: "Closing", definition: "The courteous ending of a letter, such as 'Yours sincerely'." },
+    {
+      term: "Salutation",
+      definition:
+        "The greeting that opens a letter or email, such as 'Dear Ms Rahman'.",
+    },
+    {
+      term: "Register",
+      definition:
+        "The level of formality appropriate to the context and relationship.",
+    },
+    {
+      term: "Request",
+      definition:
+        "A polite but clear statement asking someone to do something.",
+    },
+    {
+      term: "Acknowledgement",
+      definition:
+        "A statement confirming receipt or understanding of information.",
+    },
+    {
+      term: "Closing",
+      definition:
+        "The courteous ending of a letter, such as 'Yours sincerely'.",
+    },
   ],
   concepts: [
     {
       id: "mla5-u2-formal-correspondence",
       title: "Formal letters and requests",
-      skill: "Write formal correspondence with correct structure, tone, purpose and polite request language.",
+      skill:
+        "Write formal correspondence with correct structure, tone, purpose and polite request language.",
       lesson: {
         sections: [
           {
@@ -39,12 +60,21 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Opening purpose", statement: "I am writing to / I am writing in response to / I would like to request" },
-          { name: "Polite request", statement: "I would be grateful if / Would it be possible / I would appreciate" },
+          {
+            name: "Opening purpose",
+            statement:
+              "I am writing to / I am writing in response to / I would like to request",
+          },
+          {
+            name: "Polite request",
+            statement:
+              "I would be grateful if / Would it be possible / I would appreciate",
+          },
         ],
         workedExample: {
           problem: "Write an opening sentence requesting a reference letter.",
-          solution: "'I am writing to request a reference letter for my university application, which is due on 15 March.'",
+          solution:
+            "'I am writing to request a reference letter for my university application, which is due on 15 March.'",
         },
       },
       questions: [
@@ -58,19 +88,33 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Apologise for writing at all" },
               { id: "b", text: "Include every detail of the sender's life" },
-              { id: "c", text: "State the purpose of writing clearly and early" },
+              {
+                id: "c",
+                text: "State the purpose of writing clearly and early",
+              },
               { id: "d", text: "Tell a long personal story" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Letter opening", statement: "Purpose should be stated early and clearly." },
+              {
+                kind: "convention",
+                name: "Letter opening",
+                statement: "Purpose should be stated early and clearly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — opening states purpose early.", working: "purpose", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — opening states purpose early.",
+                working: "purpose",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(c)** State the purpose of writing clearly and early",
+            finalAnswer:
+              "**(c)** State the purpose of writing clearly and early",
             commonErrors: ["Burying the request until the end."],
             examinerNote: "D1 for (b).",
           },
@@ -89,14 +133,34 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register revision", statement: "Formal register uses precise, courteous language." },
+              {
+                kind: "skill",
+                name: "Register revision",
+                statement: "Formal register uses precise, courteous language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — salutation becomes 'Dear Ms Lee' or 'Dear Ms Lee,'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — request is clear: 'I would be grateful if you could send me the reading list.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — removes excessive informality ('maybe', 'no rush', 'so much').", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — salutation becomes 'Dear Ms Lee' or 'Dear Ms Lee,'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — request is clear: 'I would be grateful if you could send me the reading list.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — removes excessive informality ('maybe', 'no rush', 'so much').",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Dear Ms Lee, I would be grateful if you could send me the reading list. Thank you for your time. Kind regards, Sam",
+            finalAnswer:
+              "Dear Ms Lee, I would be grateful if you could send me the reading list. Thank you for your time. Kind regards, Sam",
             commonErrors: ["Keeping slang or making request too vague."],
             examinerNote: "Must balance formality and clarity.",
           },
@@ -115,16 +179,44 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Formal email writing", statement: "Structure, polite request, clear purpose and deadline." },
+              {
+                kind: "skill",
+                name: "Formal email writing",
+                statement:
+                  "Structure, polite request, clear purpose and deadline.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — salutation and opening identify sender and purpose.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — request is polite and specific: permission to photograph for school project.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — deadline and reason are clear.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — formal closing and accurate language throughout.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — salutation and opening identify sender and purpose.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — request is polite and specific: permission to photograph for school project.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — deadline and reason are clear.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — formal closing and accurate language throughout.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Formal email with salutation, purpose, polite request, deadline and courteous close.",
-            commonErrors: ["Demanding permission rather than requesting it politely."],
+            finalAnswer:
+              "Formal email with salutation, purpose, polite request, deadline and courteous close.",
+            commonErrors: [
+              "Demanding permission rather than requesting it politely.",
+            ],
             examinerNote: "Must include all required elements.",
           },
         },
@@ -140,29 +232,96 @@ export const lesson23: Lesson = {
           },
           stem: "Write the email and explain your intercultural choices.",
           parts: [
-            { label: "a", prompt: "Write the salutation and opening paragraph.", marks: 2 },
-            { label: "b", prompt: "Write the main request paragraph.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write the salutation and opening paragraph.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write the main request paragraph.",
+              marks: 3,
+            },
             { label: "c", prompt: "Write the closing paragraph.", marks: 1 },
-            { label: "d", prompt: "Explain two intercultural choices in your email.", marks: 2 },
+            {
+              label: "d",
+              prompt: "Explain two intercultural choices in your email.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural correspondence", statement: "Respectful, clear and adaptable register." },
+              {
+                kind: "skill",
+                name: "Intercultural correspondence",
+                statement: "Respectful, clear and adaptable register.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — salutation is respectful and not overly familiar.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — opening states purpose clearly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — request is polite and specific.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — offers flexibility about timing/format.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — language is clear and courteous.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — closing is warm but formal.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — explains cultural choice 1: respectful formality.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion C: Speaking — explains cultural choice 2: flexibility or clarity.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — salutation is respectful and not overly familiar.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — opening states purpose clearly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — request is polite and specific.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — offers flexibility about timing/format.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — language is clear and courteous.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — closing is warm but formal.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — explains cultural choice 1: respectful formality.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — explains cultural choice 2: flexibility or clarity.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) respectful opening (b) polite flexible request (c) courteous close (d) intercultural explanations.",
-            commonErrors: ["Assuming one culture's email norms apply universally."],
-            examinerNote: "(d) should show awareness of uncertainty and adaptability.",
+            finalAnswer:
+              "(a) respectful opening (b) polite flexible request (c) courteous close (d) intercultural explanations.",
+            commonErrors: [
+              "Assuming one culture's email norms apply universally.",
+            ],
+            examinerNote:
+              "(d) should show awareness of uncertainty and adaptability.",
           },
         },
         {
@@ -175,19 +334,33 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Tell a long personal story" },
               { id: "b", text: "Thank the recipient excessively" },
-              { id: "c", text: "State the purpose of writing within the first two sentences" },
+              {
+                id: "c",
+                text: "State the purpose of writing within the first two sentences",
+              },
               { id: "d", text: "Repeat the address block" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Letter structure", statement: "Purpose is stated early and clearly." },
+              {
+                kind: "convention",
+                name: "Letter structure",
+                statement: "Purpose is stated early and clearly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — purpose belongs in the first two sentences.", working: "early purpose", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — purpose belongs in the first two sentences.",
+                working: "early purpose",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(c)** State the purpose of writing within the first two sentences",
+            finalAnswer:
+              "**(c)** State the purpose of writing within the first two sentences",
             commonErrors: ["Burying the request at the end."],
             examinerNote: "D1 for (b).",
           },
@@ -201,7 +374,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "You need to send the file." },
-              { id: "b", text: "I would be grateful if you could send me the file." },
+              {
+                id: "b",
+                text: "I would be grateful if you could send me the file.",
+              },
               { id: "c", text: "Send me the file now." },
               { id: "d", text: "File. Now." },
             ],
@@ -209,12 +385,23 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite requests", statement: "Modals and softeners make requests courteous." },
+              {
+                kind: "convention",
+                name: "Polite requests",
+                statement: "Modals and softeners make requests courteous.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'would be grateful if you could' is a standard polite request.", working: "polite modal", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'would be grateful if you could' is a standard polite request.",
+                working: "polite modal",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** I would be grateful if you could send me the file.",
+            finalAnswer:
+              "**(b)** I would be grateful if you could send me the file.",
             commonErrors: ["Choosing direct demands."],
             examinerNote: "D1 for (b).",
           },
@@ -242,13 +429,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Letter elements", statement: "Date, addresses, salutation, body, close and name are standard." },
+              {
+                kind: "convention",
+                name: "Letter elements",
+                statement:
+                  "Date, addresses, salutation, body, close and name are standard.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — salutation, body and close are present; date is absent.", working: "date", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — salutation, body and close are present; date is absent.",
+                working: "date",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** The date",
-            commonErrors: ["Missing that 'Best regards' is the close, not the date."],
+            commonErrors: [
+              "Missing that 'Best regards' is the close, not the date.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -269,10 +469,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Request softeners", statement: "'Would be grateful', 'Would it be possible', 'would appreciate' soften requests." },
+              {
+                kind: "skill",
+                name: "Request softeners",
+                statement:
+                  "'Would be grateful', 'Would it be possible', 'would appreciate' soften requests.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — three polite request phrases = 3.", working: "3", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — three polite request phrases = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'the' or 'you' instead of phrases."],
@@ -287,14 +498,34 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Request softening", statement: "Replace commands with modal-based polite requests." },
+              {
+                kind: "skill",
+                name: "Request softening",
+                statement: "Replace commands with modal-based polite requests.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — removes the command 'You must'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — adds a softener such as 'would be grateful if' or 'would it be possible'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — retains the deadline clearly.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — removes the command 'You must'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — adds a softener such as 'would be grateful if' or 'would it be possible'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — retains the deadline clearly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Example: 'I would be grateful if you could send me the results by Friday.'",
+            finalAnswer:
+              "Example: 'I would be grateful if you could send me the results by Friday.'",
             commonErrors: ["Keeping 'must' or 'need to' without softening."],
             examinerNote: "Must remain polite while staying clear.",
           },
@@ -322,10 +553,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register matching", statement: "Slang and abbreviations are inappropriate in formal correspondence." },
+              {
+                kind: "skill",
+                name: "Register matching",
+                statement:
+                  "Slang and abbreviations are inappropriate in formal correspondence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Hey', 'thx' and vague 'need' are informal.", working: "informal", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Hey', 'thx' and vague 'need' are informal.",
+                working: "informal",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Sentence B",
             commonErrors: ["Missing the slang markers."],
@@ -346,13 +588,37 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter evaluation", statement: "Purpose, polite request, courteous close." },
+              {
+                kind: "skill",
+                name: "Letter evaluation",
+                statement: "Purpose, polite request, courteous close.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — structure: salutation, purpose, request, close, name present.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — purpose stated early: 'I am writing to apply'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — polite request 'would be grateful if you could'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — courteous offer 'welcome the opportunity to discuss'.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — structure: salutation, purpose, request, close, name present.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — purpose stated early: 'I am writing to apply'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — polite request 'would be grateful if you could'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — courteous offer 'welcome the opportunity to discuss'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Well-structured, polite and clear formal letter.",
             commonErrors: ["Missing the early purpose statement."],
@@ -376,10 +642,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Letter elements", statement: "The standard sequence of formal letter parts." },
+              {
+                kind: "convention",
+                name: "Letter elements",
+                statement: "The standard sequence of formal letter parts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — count the listed elements: 8.", working: "8", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — count the listed elements: 8.",
+                working: "8",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "8",
             commonErrors: ["Merging 'body' and 'closing paragraph' into one."],
@@ -403,10 +679,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Modal softeners", statement: "Would/could/might make requests less direct." },
+              {
+                kind: "skill",
+                name: "Modal softeners",
+                statement: "Would/could/might make requests less direct.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'would', 'could', 'might' = 3.", working: "3", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'would', 'could', 'might' = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'such as' as a verb."],
@@ -430,10 +716,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Complimentary close", statement: "'Yours sincerely' or 'Yours faithfully' close formal letters." },
+              {
+                kind: "convention",
+                name: "Complimentary close",
+                statement:
+                  "'Yours sincerely' or 'Yours faithfully' close formal letters.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — standard formal closes are 'Yours sincerely/faithfully'.", working: "formal close", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — standard formal closes are 'Yours sincerely/faithfully'.",
+                working: "formal close",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Yours sincerely / Yours faithfully",
             commonErrors: ["Choosing informal closings."],
@@ -452,27 +749,92 @@ export const lesson23: Lesson = {
           },
           stem: "Read the draft and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Identify two informal or abrupt features.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two informal or abrupt features.",
+              marks: 2,
+            },
             { label: "b", prompt: "Rewrite the request politely.", marks: 2 },
-            { label: "c", prompt: "State what additional element a complete letter would need.", marks: 2 },
-            { label: "d", prompt: "Write a corrected opening paragraph (50-70 words).", marks: 2 },
+            {
+              label: "c",
+              prompt:
+                "State what additional element a complete letter would need.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a corrected opening paragraph (50-70 words).",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Letter revision", statement: "Politeness, clarity and complete structure." },
+              {
+                kind: "skill",
+                name: "Letter revision",
+                statement: "Politeness, clarity and complete structure.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — informal feature 1: 'ASAP' and 'Thanks'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — informal feature 2: abrupt command 'Send me'.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — polite rewrite uses 'would be grateful if you could'.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — deadline retained clearly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — missing element identified, e.g., date or complimentary close.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — element is genuinely missing from the draft.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — corrected paragraph is formal and polite.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — within word range and states purpose clearly.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — informal feature 1: 'ASAP' and 'Thanks'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — informal feature 2: abrupt command 'Send me'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — polite rewrite uses 'would be grateful if you could'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — deadline retained clearly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — missing element identified, e.g., date or complimentary close.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — element is genuinely missing from the draft.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — corrected paragraph is formal and polite.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — within word range and states purpose clearly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) ASAP/Thanks; abrupt command (b) polite request (c) missing element (d) corrected paragraph.",
+            finalAnswer:
+              "(a) ASAP/Thanks; abrupt command (b) polite request (c) missing element (d) corrected paragraph.",
             commonErrors: ["Only fixing spelling, not tone."],
             examinerNote: "(d) must be a complete opening paragraph.",
           },
@@ -491,7 +853,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It preserves politeness without weakening clarity" },
+              {
+                id: "a",
+                text: "It preserves politeness without weakening clarity",
+              },
               { id: "b", text: "It is required by law" },
               { id: "c", text: "It confuses the reader" },
               { id: "d", text: "It makes the letter longer" },
@@ -500,12 +865,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Tone balance", statement: "Politeness should support, not replace, clear requests." },
+              {
+                kind: "skill",
+                name: "Tone balance",
+                statement:
+                  "Politeness should support, not replace, clear requests.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — overusing 'please' weakens directness; strategic use stays clear.", working: "balance", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — overusing 'please' weakens directness; strategic use stays clear.",
+                working: "balance",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(a)** It preserves politeness without weakening clarity",
+            finalAnswer:
+              "**(a)** It preserves politeness without weakening clarity",
             commonErrors: ["Thinking more 'please' equals more politeness."],
             examinerNote: "D1 for (b).",
           },
@@ -515,7 +892,8 @@ export const lesson23: Lesson = {
     {
       id: "mla5-u2-intercultural-writing",
       title: "Audience and cultural adaptation",
-      skill: "Adapt written communication for different audiences and cultural contexts while maintaining clarity and respect.",
+      skill:
+        "Adapt written communication for different audiences and cultural contexts while maintaining clarity and respect.",
       lesson: {
         sections: [
           {
@@ -532,11 +910,20 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Audience adaptation", statement: "Register + purpose + relationship = appropriate language" },
-          { name: "Cultural safety", statement: "Literal language + polite check + no risky idiom/humour" },
+          {
+            name: "Audience adaptation",
+            statement:
+              "Register + purpose + relationship = appropriate language",
+          },
+          {
+            name: "Cultural safety",
+            statement:
+              "Literal language + polite check + no risky idiom/humour",
+          },
         ],
         workedExample: {
-          problem: "Rewrite 'Break a leg!' for a formal email to a partner school.",
+          problem:
+            "Rewrite 'Break a leg!' for a formal email to a partner school.",
           solution: "'We wish you every success with the presentation.'",
         },
       },
@@ -551,20 +938,36 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Using the longest possible words" },
               { id: "b", text: "Writing for as many people as possible" },
-              { id: "c", text: "Choosing language appropriate to the reader and purpose" },
+              {
+                id: "c",
+                text: "Choosing language appropriate to the reader and purpose",
+              },
               { id: "d", text: "Avoiding all personal references" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Audience awareness", statement: "Adapting language to reader and purpose." },
+              {
+                kind: "definition",
+                name: "Audience awareness",
+                statement: "Adapting language to reader and purpose.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — audience awareness = appropriate language.", working: "appropriate", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — audience awareness = appropriate language.",
+                working: "appropriate",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(c)** Choosing language appropriate to the reader and purpose",
-            commonErrors: ["Confusing audience awareness with length or complexity."],
+            finalAnswer:
+              "**(c)** Choosing language appropriate to the reader and purpose",
+            commonErrors: [
+              "Confusing audience awareness with length or complexity.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -582,15 +985,37 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register adaptation", statement: "Friend = informal; partner = formal and explicit." },
+              {
+                kind: "skill",
+                name: "Register adaptation",
+                statement: "Friend = informal; partner = formal and explicit.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — Message A uses informal greeting and contractions.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — Message B uses formal salutation and precise request.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — difference is justified by relationship and purpose.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — Message A uses informal greeting and contractions.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — Message B uses formal salutation and precise request.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — difference is justified by relationship and purpose.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "A is informal for a friend; B is formal for an exchange partner due to relationship and purpose.",
-            commonErrors: ["Describing difference without explaining audience."],
+            finalAnswer:
+              "A is informal for a friend; B is formal for an exchange partner due to relationship and purpose.",
+            commonErrors: [
+              "Describing difference without explaining audience.",
+            ],
             examinerNote: "Must link register to audience.",
           },
         },
@@ -608,15 +1033,41 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sensitive intercultural writing", statement: "Explain constraint, apologise appropriately, offer alternative." },
+              {
+                kind: "skill",
+                name: "Sensitive intercultural writing",
+                statement:
+                  "Explain constraint, apologise appropriately, offer alternative.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — clearly states reason: national holiday prevents attendance.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — apologises or expresses regret appropriately.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — offers alternative date or asks for their availability.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — tone is respectful and not dismissive.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — clearly states reason: national holiday prevents attendance.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — apologises or expresses regret appropriately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — offers alternative date or asks for their availability.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — tone is respectful and not dismissive.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Message explains holiday constraint, expresses regret, proposes rescheduling and remains respectful.",
+            finalAnswer:
+              "Message explains holiday constraint, expresses regret, proposes rescheduling and remains respectful.",
             commonErrors: ["Giving no reason or sounding entitled."],
             examinerNote: "Must balance honesty with courtesy.",
           },
@@ -633,27 +1084,92 @@ export const lesson23: Lesson = {
           },
           stem: "Rewrite the message for each audience and explain the changes.",
           parts: [
-            { label: "a", prompt: "Rewrite for the close classmate.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Rewrite for the close classmate.",
+              marks: 2,
+            },
             { label: "b", prompt: "Rewrite for the teacher.", marks: 3 },
-            { label: "c", prompt: "Explain two differences in tone or register.", marks: 2 },
-            { label: "d", prompt: "Explain why the teacher version avoids blame.", marks: 1 },
+            {
+              label: "c",
+              prompt: "Explain two differences in tone or register.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain why the teacher version avoids blame.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Audience-specific rewriting", statement: "Same content, different register and politeness." },
+              {
+                kind: "skill",
+                name: "Audience-specific rewriting",
+                statement: "Same content, different register and politeness.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — classmate version is informal but still clear.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — retains friendly tone and directness.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — teacher version is polite and precise.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — states issue and deadline without blame.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — formal salutation and courteous close.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains register difference.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains politeness/directness difference.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — avoids accusatory 'fix your part'.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — classmate version is informal but still clear.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — retains friendly tone and directness.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — teacher version is polite and precise.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — states issue and deadline without blame.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — formal salutation and courteous close.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains register difference.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains politeness/directness difference.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — avoids accusatory 'fix your part'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) informal classmate version (b) formal teacher version (c) register/politeness differences (d) blame avoided.",
+            finalAnswer:
+              "(a) informal classmate version (b) formal teacher version (c) register/politeness differences (d) blame avoided.",
             commonErrors: ["Using identical language for both audiences."],
             examinerNote: "Both versions must convey the same information.",
           },
@@ -669,18 +1185,33 @@ export const lesson23: Lesson = {
               { id: "a", text: "Avoiding all politeness" },
               { id: "b", text: "Using the longest possible sentences" },
               { id: "c", text: "Writing the same message to everyone" },
-              { id: "d", text: "Adjusting language to the relationship, purpose and expectations of the reader" },
+              {
+                id: "d",
+                text: "Adjusting language to the relationship, purpose and expectations of the reader",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Audience awareness", statement: "Choose register that fits relationship, purpose and context." },
+              {
+                kind: "definition",
+                name: "Audience awareness",
+                statement:
+                  "Choose register that fits relationship, purpose and context.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — register adapts to audience.", working: "adaptation", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — register adapts to audience.",
+                working: "adaptation",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** Adjusting language to the relationship, purpose and expectations of the reader",
+            finalAnswer:
+              "**(d)** Adjusting language to the relationship, purpose and expectations of the reader",
             commonErrors: ["Using one register for all audiences."],
             examinerNote: "D1 for (b).",
           },
@@ -696,18 +1227,33 @@ export const lesson23: Lesson = {
               { id: "a", text: "They are too formal" },
               { id: "b", text: "They make messages too short" },
               { id: "c", text: "They are always grammatically incorrect" },
-              { id: "d", text: "They often fail to translate and may confuse or offend" },
+              {
+                id: "d",
+                text: "They often fail to translate and may confuse or offend",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Cultural safety", statement: "Idioms and humour often fail across cultures; prefer literal language." },
+              {
+                kind: "principle",
+                name: "Cultural safety",
+                statement:
+                  "Idioms and humour often fail across cultures; prefer literal language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — idioms rely on shared cultural knowledge.", working: "untranslatable", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — idioms rely on shared cultural knowledge.",
+                working: "untranslatable",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** They often fail to translate and may confuse or offend",
+            finalAnswer:
+              "**(d)** They often fail to translate and may confuse or offend",
             commonErrors: ["Assuming idioms are universally understood."],
             examinerNote: "D1 for (b).",
           },
@@ -735,10 +1281,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register matching", statement: "Formal inter-school communication requires formal register." },
+              {
+                kind: "skill",
+                name: "Register matching",
+                statement:
+                  "Formal inter-school communication requires formal register.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — B uses salutation, precise dates and polite request.", working: "formal", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — B uses salutation, precise dates and polite request.",
+                working: "formal",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Message B",
             commonErrors: ["Thinking informal warmth suits all contexts."],
@@ -762,10 +1319,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register identification", statement: "Slang, abbreviations and casual greetings mark informal register." },
+              {
+                kind: "skill",
+                name: "Register identification",
+                statement:
+                  "Slang, abbreviations and casual greetings mark informal register.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Hey', 'Wanna', 'tmrw', 'lit/no cap' = at least 4 informal markers.", working: "4", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Hey', 'Wanna', 'tmrw', 'lit/no cap' = at least 4 informal markers.",
+                working: "4",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Missing 'tmrw' or 'lit'."],
@@ -780,14 +1348,34 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register transformation", statement: "Replace slang and demands with formal polite language." },
+              {
+                kind: "skill",
+                name: "Register transformation",
+                statement:
+                  "Replace slang and demands with formal polite language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — removes 'Hey', 'u', 'asap'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — uses formal greeting and 'I would be grateful if you could'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — states the request clearly and politely.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — removes 'Hey', 'u', 'asap'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — uses formal greeting and 'I would be grateful if you could'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — states the request clearly and politely.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Example: 'Dear Admissions Office, I would be grateful if you could send me the application form at your earliest convenience.'",
+            finalAnswer:
+              "Example: 'Dear Admissions Office, I would be grateful if you could send me the application form at your earliest convenience.'",
             commonErrors: ["Keeping abbreviations while adding 'please'."],
             examinerNote: "Must transform register fully.",
           },
@@ -807,7 +1395,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It is too formal" },
-              { id: "b", text: "It uses idioms ('break a leg', 'fingers crossed') that may not translate" },
+              {
+                id: "b",
+                text: "It uses idioms ('break a leg', 'fingers crossed') that may not translate",
+              },
               { id: "c", text: "It is too short" },
               { id: "d", text: "It contains no greeting" },
             ],
@@ -815,12 +1406,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Avoiding risky idiom", statement: "Idioms rely on shared cultural knowledge and may confuse." },
+              {
+                kind: "principle",
+                name: "Avoiding risky idiom",
+                statement:
+                  "Idioms rely on shared cultural knowledge and may confuse.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'break a leg' and 'fingers crossed' are culture-specific idioms.", working: "idioms", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'break a leg' and 'fingers crossed' are culture-specific idioms.",
+                working: "idioms",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** It uses idioms ('break a leg', 'fingers crossed') that may not translate",
+            finalAnswer:
+              "**(b)** It uses idioms ('break a leg', 'fingers crossed') that may not translate",
             commonErrors: ["Missing the idiomatic expressions."],
             examinerNote: "D1 for (b).",
           },
@@ -839,16 +1442,44 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Audience adaptation", statement: "Register, detail and politeness adjust to relationship and context." },
+              {
+                kind: "skill",
+                name: "Audience adaptation",
+                statement:
+                  "Register, detail and politeness adjust to relationship and context.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — Draft A: informal ('Yo', 'don't be late') suits a friend.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — Draft B: salutation, precise time, polite check suits a visitor.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — Draft B adds explicit time and an offer to help ('let me know').", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — conclusion: adaptation is appropriate in both cases.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — Draft A: informal ('Yo', 'don't be late') suits a friend.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — Draft B: salutation, precise time, polite check suits a visitor.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — Draft B adds explicit time and an offer to help ('let me know').",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — conclusion: adaptation is appropriate in both cases.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Both drafts fit their audiences; B adds precision, formality and a courteous check.",
-            commonErrors: ["Claiming one draft is simply better without context."],
+            finalAnswer:
+              "Both drafts fit their audiences; B adds precision, formality and a courteous check.",
+            commonErrors: [
+              "Claiming one draft is simply better without context.",
+            ],
             examinerNote: "Must compare audience fit, not absolute quality.",
           },
         },
@@ -869,10 +1500,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Politeness counting", statement: "'Would be grateful', 'at your earliest convenience', 'do not hesitate' soften requests." },
+              {
+                kind: "skill",
+                name: "Politeness counting",
+                statement:
+                  "'Would be grateful', 'at your earliest convenience', 'do not hesitate' soften requests.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — count the three softening phrases.", working: "3", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — count the three softening phrases.",
+                working: "3",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'the' or 'please' alone."],
@@ -896,10 +1538,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Register selection", statement: "Relationship and purpose determine register." },
+              {
+                kind: "definition",
+                name: "Register selection",
+                statement: "Relationship and purpose determine register.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — relationship + purpose = 2 factors.", working: "2", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — relationship + purpose = 2 factors.",
+                working: "2",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'writers' as a factor."],
@@ -916,19 +1568,37 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "Assume all cultures share your norms" },
               { id: "b", text: "Use heavy slang to seem friendly" },
-              { id: "c", text: "Send the message in your strongest language only" },
-              { id: "d", text: "Use neutral polite language, avoid idioms, and offer to clarify" },
+              {
+                id: "c",
+                text: "Send the message in your strongest language only",
+              },
+              {
+                id: "d",
+                text: "Use neutral polite language, avoid idioms, and offer to clarify",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cultural safety", statement: "Neutral politeness plus an offer to clarify reduces miscommunication." },
+              {
+                kind: "skill",
+                name: "Cultural safety",
+                statement:
+                  "Neutral politeness plus an offer to clarify reduces miscommunication.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — neutral polite language is the lowest-risk option.", working: "neutral+clarify", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — neutral polite language is the lowest-risk option.",
+                working: "neutral+clarify",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** Use neutral polite language, avoid idioms, and offer to clarify",
+            finalAnswer:
+              "**(d)** Use neutral polite language, avoid idioms, and offer to clarify",
             commonErrors: ["Choosing familiarity over safety."],
             examinerNote: "D1 for (b).",
           },
@@ -945,28 +1615,102 @@ export const lesson23: Lesson = {
           },
           stem: "Read the two messages and complete the tasks.",
           parts: [
-            { label: "a", prompt: "State the shared purpose of both messages.", marks: 1 },
-            { label: "b", prompt: "Give two register differences between the messages.", marks: 2 },
-            { label: "c", prompt: "Why is the teacher's version more appropriate for that audience?", marks: 2 },
-            { label: "d", prompt: "Write a 60-80 word message to a partner school about the same change.", marks: 3 },
+            {
+              label: "a",
+              prompt: "State the shared purpose of both messages.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give two register differences between the messages.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Why is the teacher's version more appropriate for that audience?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 60-80 word message to a partner school about the same change.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Audience adaptation", statement: "Same information, different register for different audiences." },
+              {
+                kind: "skill",
+                name: "Audience adaptation",
+                statement:
+                  "Same information, different register for different audiences.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — inform that the test moved to Friday.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — difference 1: informal slang vs formal salutation.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — difference 2: casual 'you in?' vs polite offer of information.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — teacher version is precise, respectful and complete.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — matches the formal teacher-student relationship.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — message is formal, clear and culturally safe.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — includes greeting, purpose and courteous close.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — within word range and appropriate for partner school.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — inform that the test moved to Friday.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — difference 1: informal slang vs formal salutation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — difference 2: casual 'you in?' vs polite offer of information.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — teacher version is precise, respectful and complete.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — matches the formal teacher-student relationship.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — message is formal, clear and culturally safe.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — includes greeting, purpose and courteous close.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — within word range and appropriate for partner school.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) test rescheduled to Friday (b) slang vs formal; casual vs courteous (c) fits formal relationship (d) appropriate partner-school message.",
-            commonErrors: ["Using the classmate's casual tone for the teacher."],
+            finalAnswer:
+              "(a) test rescheduled to Friday (b) slang vs formal; casual vs courteous (c) fits formal relationship (d) appropriate partner-school message.",
+            commonErrors: [
+              "Using the classmate's casual tone for the teacher.",
+            ],
             examinerNote: "(d) must match a formal intercultural audience.",
           },
         },
@@ -985,7 +1729,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It uses more slang" },
-              { id: "b", text: "It replaces harsh judgement with respectful, precise language" },
+              {
+                id: "b",
+                text: "It replaces harsh judgement with respectful, precise language",
+              },
               { id: "c", text: "It is shorter" },
               { id: "d", text: "It avoids giving any feedback" },
             ],
@@ -993,12 +1740,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Respectful feedback", statement: "Criticism should be precise and courteous, not emotive." },
+              {
+                kind: "skill",
+                name: "Respectful feedback",
+                statement:
+                  "Criticism should be precise and courteous, not emotive.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'disaster' becomes 'may have been unclear'; tone stays respectful.", working: "respectful", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'disaster' becomes 'may have been unclear'; tone stays respectful.",
+                working: "respectful",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** It replaces harsh judgement with respectful, precise language",
+            finalAnswer:
+              "**(b)** It replaces harsh judgement with respectful, precise language",
             commonErrors: ["Thinking blunt honesty is always better."],
             examinerNote: "D1 for (b).",
           },

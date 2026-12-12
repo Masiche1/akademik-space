@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure } from "../figures.ts";
 
 export const lesson52: Lesson = {
   id: "edpm2-u5-lesson-5-2",
@@ -37,6 +38,25 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore division facts and sharing problems as part of multiplication and division facts. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Division facts from the 3 times table",
+                  columns: ["Division", "Answer"],
+                  rows: [
+                    ["3 ÷ 3", "1"],
+                    ["6 ÷ 3", "2"],
+                    ["9 ÷ 3", "3"],
+                    ["12 ÷ 3", "4"],
+                    ["15 ÷ 3", "5"],
+                    ["18 ÷ 3", "6"],
+                  ],
+                },
+              ],
+              caption:
+                "Every division fact is a times-table fact read backwards.",
+            },
           },
           {
             heading: "How to succeed",
@@ -198,6 +218,51 @@ export const lesson52: Lesson = {
             finalAnswer: "**(c)** 5",
           },
         },
+        {
+          id: "edpm2-u5-l2c1q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The picture shows 12 counters shared equally into 3 bags. How many counters are in each bag?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 4, label: "Bag 1" },
+              { count: 4, label: "Bag 2" },
+              { count: 4, label: "Bag 3" },
+            ],
+            perRow: 4,
+            caption: "12 counters shared equally into 3 bags.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters per bag", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Sharing",
+                statement: "12 ÷ 3 = 4 — deal one to each bag in turn.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the counters in one bag: 4.",
+                working: "4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: 4 + 4 + 4 = 12. Answer: 4.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: [
+              "Answering 3 — confusing the number of bags with the share.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -209,6 +274,25 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore division facts and sharing problems as part of multiplication and division facts. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Division facts from the 5 times table",
+                  columns: ["Division", "Answer"],
+                  rows: [
+                    ["10 ÷ 5", "2"],
+                    ["15 ÷ 5", "3"],
+                    ["20 ÷ 5", "4"],
+                    ["25 ÷ 5", "5"],
+                    ["30 ÷ 5", "6"],
+                    ["35 ÷ 5", "7"],
+                  ],
+                },
+              ],
+              caption:
+                "Sharing into equal groups is the same as dividing by the group size.",
+            },
           },
           {
             heading: "How to succeed",
@@ -373,6 +457,52 @@ export const lesson52: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Put it in order",
+          },
+        },
+        {
+          id: "edpm2-u5-l2c2q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows division facts. What is the missing answer?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Division facts",
+                columns: ["Division", "Answer"],
+                rows: [
+                  ["14 ÷ 2", "7"],
+                  ["16 ÷ 2", "8"],
+                  ["18 ÷ 2", "?"],
+                  ["20 ÷ 2", "10"],
+                  ["22 ÷ 2", "11"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing answer", answer: 9 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Division facts",
+                statement: "18 ÷ 2 = 9; answers count up in 1s.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "8 + 1 = 9, or 2 × 9 = 18.",
+                working: "9",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 9.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "9",
+            commonErrors: ["Answering 18 — repeating the dividend."],
           },
         },
       ],

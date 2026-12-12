@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Working Scientifically: Enquiry and Safety",
   description:
     "Year 1 science skills: observing and comparing, measuring and recording data, fair testing, predictions and conclusions, safety, and what scientists do.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

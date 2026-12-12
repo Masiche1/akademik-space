@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "myl5u3",
   code: "3",
   title: "Creating and Evaluating Texts",
-  description: "Produce sophisticated texts across genres — controlling style, structure and voice — and critically evaluate writing using advanced criteria.",
+  description:
+    "Produce sophisticated texts across genres — controlling style, structure and voice — and critically evaluate writing using advanced criteria.",
   lessons: [lesson31, lesson32, lesson33],
 };

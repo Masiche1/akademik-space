@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, punnettFigure } from "../figures.ts";
 
 export const lesson34: Lesson = {
   id: "cipub-u3-lesson-3-4",
@@ -69,14 +70,38 @@ export const lesson34: Lesson = {
         sections: [
           {
             heading: "Basic genetics",
+            figure: acctTable(
+              ["Term", "Meaning"],
+              [
+                ["Genotype", "Genetic makeup, e.g. AA, Aa, aa"],
+                ["Phenotype", "Observable trait"],
+                ["Homozygous", "Two identical alleles"],
+                ["Heterozygous", "Two different alleles"],
+                ["Carrier", "Heterozygote for recessive allele"],
+              ],
+              { caption: "Core genetic terminology" },
+            ),
             body: "**Allele**: alternative form of gene. **Genotype**: genetic makeup (AA, Aa, aa). **Phenotype**: observable trait. **Homozygous**: identical alleles; **heterozygous**: different alleles. **Dominant**: expressed in heterozygote; **recessive**: only in homozygote. **Carrier**: heterozygote for recessive — doesn't show trait but can pass on.",
           },
           {
             heading: "Monohybrid cross",
+            figure: punnettFigure(),
             body: "Cross involving one gene. **Example**: Aa × Aa → 1 AA : 2 Aa : 1 aa (genotypic ratio 1:2:1). Phenotypic ratio 3:1 if A dominant. **Punnett square**: grid showing possible offspring genotypes. **Test cross**: unknown genotype crossed with homozygous recessive to determine genotype.",
           },
           {
             heading: "Dihybrid cross",
+            figure: acctTable(
+              ["Phenotype category", "Number out of 16", "Ratio"],
+              [
+                ["Both dominant traits", "9", "9"],
+                ["Dominant trait A only", "3", "3"],
+                ["Dominant trait B only", "3", "3"],
+                ["Both recessive", "1", "1"],
+              ],
+              {
+                caption: "Dihybrid cross AaBb × AaBb phenotypic ratio 9:3:3:1",
+              },
+            ),
             body: "Cross involving two genes. **Example**: AaBb × AaBb → 9:3:3:1 phenotypic ratio (if both dominant). Independent assortment — genes on different chromosomes assort independently. **Linked genes**: on same chromosome — don't assort independently, closer together = less likely to recombine.",
           },
         ],
@@ -100,6 +125,7 @@ export const lesson34: Lesson = {
         ],
         workedExample: {
           problem: "Aa × Aa — what's the phenotypic ratio?",
+          figure: punnettFigure(),
           solution:
             "1 AA : 2 Aa : 1 aa genotypically. Phenotypically 3 dominant : 1 recessive = 3:1.",
         },
@@ -434,6 +460,7 @@ export const lesson34: Lesson = {
         },
         {
           id: "cipub-u3-inh-q12",
+          figure: punnettFigure(),
           difficulty: "core",
           totalMarks: 1,
           stem: "In Aa × Aa, the genotypic ratio is:",
@@ -461,6 +488,7 @@ export const lesson34: Lesson = {
         },
         {
           id: "cipub-u3-inh-q13",
+          figure: punnettFigure(),
           difficulty: "core",
           totalMarks: 1,
           stem: "In Aa × Aa (A dominant), phenotypic ratio is:",
@@ -619,6 +647,16 @@ export const lesson34: Lesson = {
         },
         {
           id: "cipub-u3-inh-q18",
+          figure: acctTable(
+            ["Phenotype category", "Number out of 16", "Ratio"],
+            [
+              ["Both dominant traits", "9", "9"],
+              ["Dominant trait A only", "3", "3"],
+              ["Dominant trait B only", "3", "3"],
+              ["Both recessive", "1", "1"],
+            ],
+            { caption: "AaBb × AaBb dihybrid phenotypic ratio" },
+          ),
           difficulty: "core",
           totalMarks: 1,
           stem: "In a dihybrid cross AaBb × AaBb, phenotypic ratio is:",
@@ -773,6 +811,7 @@ export const lesson34: Lesson = {
         },
         {
           id: "cipub-u3-inh-q23",
+          figure: punnettFigure(),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Two heterozygous parents (Aa × Aa) have a child. What's the probability of homozygous recessive child?",
@@ -968,6 +1007,18 @@ export const lesson34: Lesson = {
         },
         {
           id: "cipub-u3-inh-q29",
+          figure: acctTable(
+            ["Offspring", "Genotype", "Phenotype"],
+            [
+              ["Son (50% of sons)", "XᴴY", "Unaffected"],
+              ["Son (50% of sons)", "XʰY", "Affected — haemophilia"],
+              ["Daughter (50%)", "XᴴXᴴ or XᴴXʰ", "Carrier or unaffected"],
+            ],
+            {
+              caption:
+                "X-linked recessive cross: carrier mother × unaffected father",
+            },
+          ),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A woman is a carrier for haemophilia (X-linked recessive). Her partner is unaffected. What's the probability of an affected son?",
@@ -1034,6 +1085,53 @@ export const lesson34: Lesson = {
             finalAnswer: "One gene masks another — alters ratios.",
           },
         },
+        {
+          id: "cipub-u3-inh-q31",
+          figure: punnettFigure(),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The Punnett square shows a monohybrid cross between two heterozygotes (Aa × Aa) for an autosomal gene where A is dominant. (a) State the genotypic ratio of the offspring. (b) State the phenotypic ratio. (c) Two heterozygous parents have four children — calculate the probability that exactly two of the four children are homozygous recessive (aa).",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Mendelian ratios",
+                statement:
+                  "Aa × Aa → genotypes 1 AA : 2 Aa : 1 aa; phenotypes 3 dominant : 1 recessive.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Offspring genotypes: 1 AA : 2 Aa : 1 aa.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Phenotypically 3 show dominant trait : 1 recessive = 3:1.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "P(aa) per child = $\\frac{1}{4}$; exactly 2 of 4 = $\\binom{4}{2}(\\frac{1}{4})^2(\\frac{3}{4})^2 = 6 \\times \\frac{1}{16} \\times \\frac{9}{16} = \\frac{54}{256} \\approx 0.21$ (21%).",
+                working:
+                  "\\binom{4}{2} \\times (0.25)^2 \\times (0.75)^2 = 0.211",
+                marks: 2,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "(a) 1:2:1; (b) 3:1; (c) ≈ 0.21 (about 21%).",
+            commonErrors: [
+              "Using 1/2 instead of 1/4 for P(aa) per child.",
+              "Forgetting the binomial coefficient $\\binom{4}{2}$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1044,14 +1142,68 @@ export const lesson34: Lesson = {
         sections: [
           {
             heading: "Gene interactions",
+            figure: acctTable(
+              ["Interaction", "Description", "Example"],
+              [
+                ["Epistasis", "One gene masks another", "Coat colour in mice"],
+                [
+                  "Polygenic",
+                  "Multiple genes → one trait",
+                  "Height, skin colour",
+                ],
+                ["Pleiotropy", "One gene → multiple traits", "PKU"],
+                ["Codominance", "Both alleles expressed", "ABO blood groups"],
+              ],
+              { caption: "Types of gene interaction" },
+            ),
             body: "**Epistasis**: one gene masks another — e.g., coat colour in mice. **Polygenic inheritance**: multiple genes control one trait — e.g., height, skin colour — produces continuous variation. **Pleiotropy**: one gene affects multiple traits — e.g., PKU affects multiple systems. **Codominance**: both alleles expressed — e.g., ABO blood groups.",
           },
           {
             heading: "Types of mutations",
+            figure: acctTable(
+              ["Mutation type", "Cause", "Effect"],
+              [
+                ["Silent", "Base change, same amino acid", "No change"],
+                [
+                  "Missense",
+                  "Base change, different amino acid",
+                  "Altered protein",
+                ],
+                ["Nonsense", "Base change → stop codon", "Truncated protein"],
+                [
+                  "Frameshift",
+                  "Insertion/deletion",
+                  "All downstream codons shifted",
+                ],
+                ["Chromosomal", "Large-scale change", "Affects many genes"],
+              ],
+              { caption: "Classification of mutations" },
+            ),
             body: "**Point mutations**: single base change — silent, missense, nonsense. **Frameshift**: insertion/deletion — shifts reading frame. **Chromosomal mutations**: deletions, duplications, translocations, inversions. **Gene mutations**: affect single gene. **Chromosomal mutations**: affect large DNA segments.",
           },
           {
             heading: "Mutation consequences",
+            figure: compareTables(
+              {
+                title: "Germline mutation",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Location", "Gametes / germ cells"],
+                  ["Inheritance", "Passed to offspring"],
+                  ["Examples", "Inherited disorders"],
+                ],
+              },
+              {
+                title: "Somatic mutation",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Location", "Body cells only"],
+                  ["Inheritance", "Not inherited"],
+                  ["Examples", "Some cancers"],
+                ],
+              },
+              { caption: "Germline vs somatic mutations" },
+            ),
             body: "Mutations can be: **beneficial** (rare — e.g., antibiotic resistance), **neutral** (no effect — silent mutations), **harmful** (disease — cystic fibrosis, sickle cell). **Germline mutations**: inherited — passed to offspring. **Somatic mutations**: body cells only — not inherited. Mutations drive evolution — raw material for natural selection.",
           },
         ],
@@ -1076,6 +1228,18 @@ export const lesson34: Lesson = {
         workedExample: {
           problem:
             "What's the difference between a silent and missense mutation?",
+          figure: acctTable(
+            ["Mutation", "Codon change", "Protein effect"],
+            [
+              ["Silent", "GAA → GAG", "Same amino acid (Glu) — no change"],
+              [
+                "Missense",
+                "GAA → AAA",
+                "Different amino acid (Lys) — altered protein",
+              ],
+            ],
+            { caption: "Silent vs missense point mutations" },
+          ),
           solution:
             "Silent: no amino acid change. Missense: changes one amino acid.",
         },
@@ -1748,6 +1912,19 @@ export const lesson34: Lesson = {
         },
         {
           id: "cipub-u3-gint-q23",
+          figure: acctTable(
+            ["Codon", "Amino acid coded", "Mutation type"],
+            [
+              ["GAA (original)", "Glutamate", "—"],
+              ["GAG (mutant)", "Glutamate", "Silent — same amino acid"],
+              [
+                "AAA (alternative)",
+                "Lysine",
+                "Missense — different amino acid",
+              ],
+            ],
+            { caption: "Why GAA → GAG is a silent mutation" },
+          ),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A point mutation changes codon from GAA to GAG. Explain why this might be silent.",
@@ -2005,6 +2182,65 @@ export const lesson34: Lesson = {
               },
             ],
             finalAnswer: "More than two alleles per gene.",
+          },
+        },
+        {
+          id: "cipub-u3-gint-q31",
+          figure: acctTable(
+            ["DNA change", "Type", "Consequence"],
+            [
+              ["GAA → GAG", "Point (silent)", "Same amino acid — no effect"],
+              ["GAA → AAA", "Point (missense)", "Glutamate → lysine"],
+              ["GAA → TAA", "Point (nonsense)", "Premature stop codon"],
+              [
+                "Extra base inserted",
+                "Frameshift",
+                "All downstream codons altered",
+              ],
+            ],
+            { caption: "Consequences of different mutation types" },
+          ),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table summarises mutations in a gene. (a) Explain why a silent point mutation has no effect on the protein produced. (b) Explain why a nonsense mutation is likely to be more harmful than a missense mutation. (c) State two ways in which a chromosomal mutation differs from a point mutation.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Codon degeneracy",
+                statement:
+                  "Multiple codons can code for the same amino acid, so some base changes are silent.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Silent mutations change the codon but not the amino acid coded (e.g. GAA and GAG both code glutamate), so the protein is unchanged.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "A nonsense mutation creates a premature stop codon, truncating the protein; a missense mutation only changes one amino acid, so the protein may retain partial function.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Chromosomal mutations involve large-scale changes (deletion, duplication, translocation, inversion) affecting many genes, whereas point mutations change a single base.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Same amino acid coded; (b) premature stop truncates protein; (c) scale — many genes vs single base.",
+            commonErrors: [
+              "Claiming all point mutations are harmful — silent mutations have no effect.",
+            ],
           },
         },
       ],

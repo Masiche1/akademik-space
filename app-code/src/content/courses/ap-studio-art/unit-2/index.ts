@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "apsa-u2",
   code: "2",
   title: "Sustained Investigation and Portfolio",
-  description: "Developing sustained investigations and building a cohesive portfolio.",
+  description:
+    "Developing sustained investigations and building a cohesive portfolio.",
   lessons: [lesson21, lesson22, lesson23],
 };

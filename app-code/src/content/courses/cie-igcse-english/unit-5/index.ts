@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "ciege-u5",
   code: "5",
   title: "Transactional and Non-fiction Writing",
-  description: "Formal and informal correspondence, reports, articles, reviews, speeches and instructions for IGCSE Paper 1.",
+  description:
+    "Formal and informal correspondence, reports, articles, reviews, speeches and instructions for IGCSE Paper 1.",
   lessons: [lesson51, lesson52, lesson53],
 };

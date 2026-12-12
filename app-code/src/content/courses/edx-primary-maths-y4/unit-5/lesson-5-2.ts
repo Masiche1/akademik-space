@@ -37,6 +37,61 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore negative numbers and roman numerals as part of number, factors and multiples. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-6.4, 6.4], y: [-1.8, 1.6] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-5, 0],
+                    [5, 0],
+                  ],
+                },
+                ...[-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5].map((x) => ({
+                  t: "segment" as const,
+                  from: [x, -0.18] as [number, number],
+                  to: [x, 0.18] as [number, number],
+                })),
+                {
+                  t: "label",
+                  at: [-5, -0.55],
+                  text: "−5",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [-3, -0.55],
+                  text: "−3",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [-1, -0.55],
+                  text: "−1",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [0, -0.55],
+                  text: "0",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [2, -0.55],
+                  text: "2",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [5, -0.55],
+                  text: "5",
+                  anchor: "middle",
+                },
+              ],
+              caption: "Negative numbers sit to the left of zero.",
+            },
           },
           {
             heading: "How to succeed",
@@ -193,6 +248,49 @@ export const lesson52: Lesson = {
             finalAnswer: "44 cm",
           },
         },
+        {
+          id: "edpm4-u5-l2c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the temperature each morning. What is the lowest temperature recorded?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Morning temperatures",
+                columns: ["Day", "Temperature"],
+                rows: [
+                  ["Monday", "−2°C"],
+                  ["Tuesday", "−5°C"],
+                  ["Wednesday", "0°C"],
+                  ["Thursday", "3°C"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Lowest", answer: -5, unit: "°C" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Negative numbers",
+                statement: "More negative = colder.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compare: −5 < −2 < 0 < 3.",
+                working: "-5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "−5°C",
+          },
+        },
       ],
     },
     {
@@ -204,6 +302,23 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore negative numbers and roman numerals as part of number, factors and multiples. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Roman numerals",
+                  columns: ["Roman", "Value"],
+                  rows: [
+                    ["IV", "4"],
+                    ["IX", "9"],
+                    ["XIV", "14"],
+                    ["XL", "40"],
+                    ["XC", "90"],
+                  ],
+                },
+              ],
+              caption: "A smaller numeral before a larger one subtracts.",
+            },
           },
           {
             heading: "How to succeed",
@@ -359,6 +474,49 @@ export const lesson52: Lesson = {
               { reasoning: "Filter = select subset.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** Shows only matching items",
+          },
+        },
+        {
+          id: "edpm4-u5-l2c2q6",
+          difficulty: "challenge",
+          totalMarks: 1,
+          stem: "The table shows some Roman numerals and their values. What number does the Roman numeral in the missing row represent?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Roman numerals",
+                columns: ["Roman", "Value"],
+                rows: [
+                  ["VI", "6"],
+                  ["IX", "9"],
+                  ["XIV", "14"],
+                  ["XIX", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: 19 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Roman numerals",
+                statement: "XIX = 10 + 9 = 19.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "X = 10 and IX = 9, so XIX = 19.",
+                working: "19",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "19",
           },
         },
       ],

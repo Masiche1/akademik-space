@@ -5,23 +5,42 @@ export const lesson13: Lesson = {
   code: "1-3",
   title: "Ensemble Performance and Improvisation",
   goal: "I CAN perform collaboratively in ensemble and improvise spontaneously while supporting the group's creative work.",
-  standards: [
-    "Performance",
-    "Ensemble",
-  ],
+  standards: ["Performance", "Ensemble"],
   vocabulary: [
-    { term: "Ensemble", definition: "A group of performers working together as a company." },
-    { term: "Improvisation", definition: "Creating performance spontaneously without script." },
-    { term: "Ensemble awareness", definition: "The ability to respond to and support other performers in real time." },
-    { term: "Status", definition: "The relative power or social position a performer projects." },
-    { term: "Game", definition: "An improvisational exercise with rules that generate performance material." },
-    { term: "Ensemble building", definition: "Exercises that develop trust, communication and group cohesion." },
+    {
+      term: "Ensemble",
+      definition: "A group of performers working together as a company.",
+    },
+    {
+      term: "Improvisation",
+      definition: "Creating performance spontaneously without script.",
+    },
+    {
+      term: "Ensemble awareness",
+      definition:
+        "The ability to respond to and support other performers in real time.",
+    },
+    {
+      term: "Status",
+      definition: "The relative power or social position a performer projects.",
+    },
+    {
+      term: "Game",
+      definition:
+        "An improvisational exercise with rules that generate performance material.",
+    },
+    {
+      term: "Ensemble building",
+      definition:
+        "Exercises that develop trust, communication and group cohesion.",
+    },
   ],
   concepts: [
     {
       id: "theatre-u1-ensemble-work",
       title: "Ensemble collaboration",
-      skill: "Develop ensemble awareness and collaborative skills for group performance.",
+      skill:
+        "Develop ensemble awareness and collaborative skills for group performance.",
       lesson: {
         sections: [
           {
@@ -38,12 +57,22 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Ensemble skills", statement: "Awareness + status + trust + support = cohesive ensemble" },
-          { name: "Status dynamics", statement: "High status dominates; low status submits; shifts create drama" },
+          {
+            name: "Ensemble skills",
+            statement:
+              "Awareness + status + trust + support = cohesive ensemble",
+          },
+          {
+            name: "Status dynamics",
+            statement:
+              "High status dominates; low status submits; shifts create drama",
+          },
         ],
         workedExample: {
-          problem: "In a group scene, one performer dominates all the focus while others fade. How should they rebalance?",
-          solution: "The dominant performer should reduce their physical presence and vocal volume; supporting performers should take clearer focus moments; establish clear status relationships — who leads, who follows; rehearse with awareness of the whole stage picture, not just individual parts.",
+          problem:
+            "In a group scene, one performer dominates all the focus while others fade. How should they rebalance?",
+          solution:
+            "The dominant performer should reduce their physical presence and vocal volume; supporting performers should take clearer focus moments; establish clear status relationships — who leads, who follows; rehearse with awareness of the whole stage picture, not just individual parts.",
         },
       },
       questions: [
@@ -55,7 +84,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Awareness of the whole group and responding to other performers" },
+              {
+                id: "a",
+                text: "Awareness of the whole group and responding to other performers",
+              },
               { id: "b", text: "Standing in the centre of stage" },
               { id: "c", text: "Knowing your lines perfectly" },
               { id: "d", text: "Wearing matching costumes" },
@@ -64,13 +96,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Ensemble awareness", statement: "The ability to respond to and support other performers in real time." },
+              {
+                kind: "definition",
+                name: "Ensemble awareness",
+                statement:
+                  "The ability to respond to and support other performers in real time.",
+              },
             ],
             steps: [
-              { reasoning: "Ensemble awareness is responding to and supporting the whole group in real time.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ensemble awareness is responding to and supporting the whole group in real time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Awareness of the whole group and responding to other performers",
+            finalAnswer:
+              "**(a)** Awareness of the whole group and responding to other performers",
             commonErrors: [
               "Confusing ensemble awareness with individual line knowledge.",
             ],
@@ -84,14 +131,35 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Ensemble support", statement: "Active listening, making partners look good, sharing focus." },
+              {
+                kind: "technique",
+                name: "Ensemble support",
+                statement:
+                  "Active listening, making partners look good, sharing focus.",
+              },
             ],
             steps: [
-              { reasoning: "Listen actively — respond to what others are doing in the moment.", marks: 1, markCode: "M" },
-              { reasoning: "Make partners look good — support their choices rather than competing.", marks: 1, markCode: "M" },
-              { reasoning: "Share focus — ensure the whole stage picture is balanced.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Listen actively — respond to what others are doing in the moment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Make partners look good — support their choices rather than competing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Share focus — ensure the whole stage picture is balanced.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Active listening, partner support and focus sharing build ensemble.",
+            finalAnswer:
+              "Active listening, partner support and focus sharing build ensemble.",
             commonErrors: [
               "Competing for focus rather than supporting the group.",
             ],
@@ -105,18 +173,42 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Status dynamics", statement: "Clear status relationships create conflict, comedy and narrative tension." },
+              {
+                kind: "principle",
+                name: "Status dynamics",
+                statement:
+                  "Clear status relationships create conflict, comedy and narrative tension.",
+              },
             ],
             steps: [
-              { reasoning: "Status differences create natural conflict — who dominates, who submits.", marks: 1, markCode: "M" },
-              { reasoning: "Status shifts create dramatic moments — the servant who outsmarts the master.", marks: 1, markCode: "M" },
-              { reasoning: "Clear status choices make scenes readable for the audience.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: status is the invisible architecture of ensemble drama.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Status differences create natural conflict — who dominates, who submits.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Status shifts create dramatic moments — the servant who outsmarts the master.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Clear status choices make scenes readable for the audience.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: status is the invisible architecture of ensemble drama.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Status relationships create conflict and dramatic tension in ensemble scenes.",
-            commonErrors: [
-              "Playing all characters at the same status level.",
-            ],
+            finalAnswer:
+              "Status relationships create conflict and dramatic tension in ensemble scenes.",
+            commonErrors: ["Playing all characters at the same status level."],
           },
         },
         {
@@ -126,23 +218,66 @@ export const lesson13: Lesson = {
           stem: "Evaluate an ensemble's collaborative performance.",
           parts: [
             { label: "a", prompt: "Identify two strengths.", marks: 2 },
-            { label: "b", prompt: "Identify two weaknesses and explain their effect.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Identify two weaknesses and explain their effect.",
+              marks: 2,
+            },
             { label: "c", prompt: "Suggest improvements.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluating ensemble", statement: "Assess awareness, support, status clarity and group cohesion." },
+              {
+                kind: "skill",
+                name: "Evaluating ensemble",
+                statement:
+                  "Assess awareness, support, status clarity and group cohesion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Strengths, e.g. good communication, balanced focus, clear status.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two strengths correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Weaknesses, e.g. focus stealing, unclear status, no listening — each with effect.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Each weakness explained with ensemble effect.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Suggests establishing status relationships, practising awareness exercises, balancing focus.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Concrete improvements suggested.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Strengths, e.g. good communication, balanced focus, clear status.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two strengths correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Weaknesses, e.g. focus stealing, unclear status, no listening — each with effect.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Each weakness explained with ensemble effect.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Suggests establishing status relationships, practising awareness exercises, balancing focus.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Concrete improvements suggested.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evaluate ensemble by awareness, support, status clarity and cohesion.",
+            finalAnswer:
+              "Evaluate ensemble by awareness, support, status clarity and cohesion.",
             commonErrors: [
               "Judging ensemble only by individual performances, not group dynamics.",
             ],
@@ -156,7 +291,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A group of performers working together as a company" },
+              {
+                id: "a",
+                text: "A group of performers working together as a company",
+              },
               { id: "b", text: "The stage crew" },
               { id: "c", text: "The audience" },
               { id: "d", text: "A single star performer" },
@@ -165,13 +303,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Ensemble", statement: "A group of performers working together as a company." },
+              {
+                kind: "definition",
+                name: "Ensemble",
+                statement:
+                  "A group of performers working together as a company.",
+              },
             ],
             steps: [
-              { reasoning: "An ensemble is the company of performers who create the performance collaboratively.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "An ensemble is the company of performers who create the performance collaboratively.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** A group of performers working together as a company",
+            finalAnswer:
+              "**(a)** A group of performers working together as a company",
             commonErrors: [
               "Thinking ensemble refers to one performer rather than the group.",
             ],
@@ -186,7 +339,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The stage position only" },
-              { id: "b", text: "The relative power or social position a performer projects" },
+              {
+                id: "b",
+                text: "The relative power or social position a performer projects",
+              },
               { id: "c", text: "The volume of the voice" },
               { id: "d", text: "The performer's costume rank" },
             ],
@@ -194,13 +350,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Status", statement: "The relative power or social position a performer projects." },
+              {
+                kind: "definition",
+                name: "Status",
+                statement:
+                  "The relative power or social position a performer projects.",
+              },
             ],
             steps: [
-              { reasoning: "Status is the social power a character projects through physical and vocal choices.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Status is the social power a character projects through physical and vocal choices.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** The relative power or social position a performer projects",
+            finalAnswer:
+              "**(b)** The relative power or social position a performer projects",
             commonErrors: [
               "Confusing status (projected power) with physical position alone.",
             ],
@@ -214,7 +385,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The relative power between characters reverses — e.g. a servant outsmarts the master" },
+              {
+                id: "a",
+                text: "The relative power between characters reverses — e.g. a servant outsmarts the master",
+              },
               { id: "b", text: "A performer exits" },
               { id: "c", text: "The music changes" },
               { id: "d", text: "The lights change" },
@@ -223,13 +397,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Status shifts", statement: "Reversals of power create the strongest dramatic moments in ensemble work." },
+              {
+                kind: "principle",
+                name: "Status shifts",
+                statement:
+                  "Reversals of power create the strongest dramatic moments in ensemble work.",
+              },
             ],
             steps: [
-              { reasoning: "A status shift reverses who dominates — a key source of dramatic tension and comedy.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A status shift reverses who dominates — a key source of dramatic tension and comedy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The relative power between characters reverses — e.g. a servant outsmarts the master",
+            finalAnswer:
+              "**(a)** The relative power between characters reverses — e.g. a servant outsmarts the master",
             commonErrors: [
               "Thinking status is fixed for a whole scene rather than capable of shifting.",
             ],
@@ -245,20 +434,38 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "Individual line memorisation" },
               { id: "b", text: "Costume care" },
-              { id: "c", text: "The group's trust, communication and cohesion" },
+              {
+                id: "c",
+                text: "The group's trust, communication and cohesion",
+              },
               { id: "d", text: "Stage fighting skills" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Ensemble building", statement: "Trust exercises develop group cohesion and mutual reliance." },
+              {
+                kind: "technique",
+                name: "Ensemble building",
+                statement:
+                  "Trust exercises develop group cohesion and mutual reliance.",
+              },
             ],
             steps: [
-              { reasoning: "Trust falls and similar exercises build the safety and reliance a cohesive ensemble needs.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Trust falls and similar exercises build the safety and reliance a cohesive ensemble needs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** The group's trust, communication and cohesion",
+            finalAnswer:
+              "**(c)** The group's trust, communication and cohesion",
             commonErrors: [
               "Seeing ensemble exercises as separate from actual performance skill.",
             ],
@@ -272,7 +479,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The group image becomes unbalanced and the scene loses clarity" },
+              {
+                id: "a",
+                text: "The group image becomes unbalanced and the scene loses clarity",
+              },
               { id: "b", text: "Nothing changes" },
               { id: "c", text: "The other performers benefit" },
               { id: "d", text: "The scene becomes more exciting" },
@@ -281,13 +491,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Focus balance", statement: "The audience reads the whole stage picture; imbalance confuses." },
+              {
+                kind: "principle",
+                name: "Focus balance",
+                statement:
+                  "The audience reads the whole stage picture; imbalance confuses.",
+              },
             ],
             steps: [
-              { reasoning: "Focus stealing unbalances the stage picture and undermines the ensemble's shared storytelling.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Focus stealing unbalances the stage picture and undermines the ensemble's shared storytelling.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The group image becomes unbalanced and the scene loses clarity",
+            finalAnswer:
+              "**(a)** The group image becomes unbalanced and the scene loses clarity",
             commonErrors: [
               "Judging ensemble scenes by individual star power rather than group balance.",
             ],
@@ -303,20 +528,38 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "Standing still" },
               { id: "b", text: "Individual choreography" },
-              { id: "c", text: "Matching a partner's movement in real time to build awareness and responsiveness" },
+              {
+                id: "c",
+                text: "Matching a partner's movement in real time to build awareness and responsiveness",
+              },
               { id: "d", text: "Copying lines exactly" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Mirror exercise", statement: "Matching a partner's movement builds real-time awareness and ensemble responsiveness." },
+              {
+                kind: "technique",
+                name: "Mirror exercise",
+                statement:
+                  "Matching a partner's movement builds real-time awareness and ensemble responsiveness.",
+              },
             ],
             steps: [
-              { reasoning: "Mirroring trains performers to watch and respond to partners instantaneously.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Mirroring trains performers to watch and respond to partners instantaneously.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Matching a partner's movement in real time to build awareness and responsiveness",
+            finalAnswer:
+              "**(c)** Matching a partner's movement in real time to build awareness and responsiveness",
             commonErrors: [
               "Seeing mirroring as an individual exercise rather than a relational one.",
             ],
@@ -330,14 +573,35 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Ensemble skills", statement: "Awareness, status clarity, trust and support create cohesion." },
+              {
+                kind: "skill",
+                name: "Ensemble skills",
+                statement:
+                  "Awareness, status clarity, trust and support create cohesion.",
+              },
             ],
             steps: [
-              { reasoning: "Awareness — reading and responding to the whole group's action and focus.", marks: 1, markCode: "M" },
-              { reasoning: "Trust and support — making partners look good and sharing focus.", marks: 1, markCode: "M" },
-              { reasoning: "Status clarity — clear, consistent power relationships that may shift dramatically.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Awareness — reading and responding to the whole group's action and focus.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Trust and support — making partners look good and sharing focus.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Status clarity — clear, consistent power relationships that may shift dramatically.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Awareness, trust/support and clear status relationships build ensemble cohesion.",
+            finalAnswer:
+              "Awareness, trust/support and clear status relationships build ensemble cohesion.",
             commonErrors: [
               "Listing individual skills like projection instead of group skills.",
             ],
@@ -351,15 +615,41 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Status dynamics", statement: "Status differences generate conflict, comedy and narrative tension." },
+              {
+                kind: "principle",
+                name: "Status dynamics",
+                statement:
+                  "Status differences generate conflict, comedy and narrative tension.",
+              },
             ],
             steps: [
-              { reasoning: "Status differences create natural conflict — who commands, who obeys, who resists.", marks: 1, markCode: "M" },
-              { reasoning: "Every status interaction is a negotiation; tension rises when the balance is challenged.", marks: 1, markCode: "M" },
-              { reasoning: "Status shifts — the moment power reverses — produce the scene's dramatic peak.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: status is the invisible architecture that makes ensemble scenes readable and tense.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Status differences create natural conflict — who commands, who obeys, who resists.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Every status interaction is a negotiation; tension rises when the balance is challenged.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Status shifts — the moment power reverses — produce the scene's dramatic peak.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: status is the invisible architecture that makes ensemble scenes readable and tense.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Clear status creates conflict and tension; status shifts create dramatic peaks.",
+            finalAnswer:
+              "Clear status creates conflict and tension; status shifts create dramatic peaks.",
             commonErrors: [
               "Playing all characters at the same status level, flattening the scene.",
             ],
@@ -377,23 +667,65 @@ export const lesson13: Lesson = {
           },
           stem: "Analyse a described ensemble scene.",
           parts: [
-            { label: "a", prompt: "Identify the status relationships shown.", marks: 2 },
-            { label: "b", prompt: "Explain how focus and spacing support them.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the status relationships shown.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how focus and spacing support them.",
+              marks: 2,
+            },
             { label: "c", prompt: "Suggest one improvement.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Status and spacing", statement: "Physical dominance, distance and waiting communicate hierarchy." },
+              {
+                kind: "principle",
+                name: "Status and spacing",
+                statement:
+                  "Physical dominance, distance and waiting communicate hierarchy.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Manager = high status (standing, folded arms, raised chin); employee = low status (seated, hunched); newcomer = uncertain/lower status (waiting at door).", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Hierarchy correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Central position and height give the manager command; desk and door distances separate the others; the newcomer's frozen waiting shows deference.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Focus/spacing linked to status convincingly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Could add eye contact dynamics or a deliberate status test — e.g. the employee's hands tightening — to create tension.", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning:
+                  "Manager = high status (standing, folded arms, raised chin); employee = low status (seated, hunched); newcomer = uncertain/lower status (waiting at door).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Hierarchy correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Central position and height give the manager command; desk and door distances separate the others; the newcomer's frozen waiting shows deference.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Focus/spacing linked to status convincingly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Could add eye contact dynamics or a deliberate status test — e.g. the employee's hands tightening — to create tension.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) Clear hierarchy manager > employee/newcomer. (b) Height, position and distance reinforce status. (c) Add a status test or eye-line detail.",
+            finalAnswer:
+              "(a) Clear hierarchy manager > employee/newcomer. (b) Height, position and distance reinforce status. (c) Add a status test or eye-line detail.",
             commonErrors: [
               "Describing positions without connecting them to status meaning.",
             ],
@@ -407,18 +739,42 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Partner support", statement: "Ensemble scenes succeed when performers elevate each other rather than compete." },
+              {
+                kind: "principle",
+                name: "Partner support",
+                statement:
+                  "Ensemble scenes succeed when performers elevate each other rather than compete.",
+              },
             ],
             steps: [
-              { reasoning: "Supporting a partner's choices gives their moments clarity and confidence.", marks: 1, markCode: "M" },
-              { reasoning: "Competing for focus fragments the stage picture and weakens both performances.", marks: 1, markCode: "M" },
-              { reasoning: "Reacting genuinely to partners makes their actions land — support is also responsiveness.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: the ensemble is only as strong as its weakest-supported member.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Supporting a partner's choices gives their moments clarity and confidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Competing for focus fragments the stage picture and weakens both performances.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Reacting genuinely to partners makes their actions land — support is also responsiveness.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: the ensemble is only as strong as its weakest-supported member.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Making partners look good strengthens the whole stage picture; competing weakens it.",
-            commonErrors: [
-              "Treating ensemble scenes as individual showcases.",
-            ],
+            finalAnswer:
+              "Making partners look good strengthens the whole stage picture; competing weakens it.",
+            commonErrors: ["Treating ensemble scenes as individual showcases."],
           },
         },
         {
@@ -427,24 +783,78 @@ export const lesson13: Lesson = {
           totalMarks: 6,
           stem: "A four-person ensemble must perform a scene where a family argues about money. Outline a rehearsal approach for the group dynamics.",
           parts: [
-            { label: "a", prompt: "Describe how to establish each character's status.", marks: 2 },
-            { label: "b", prompt: "Describe how to build ensemble awareness in rehearsal.", marks: 2 },
-            { label: "c", prompt: "Explain how to keep the stage picture balanced.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe how to establish each character's status.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe how to build ensemble awareness in rehearsal.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how to keep the stage picture balanced.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Ensemble rehearsal", statement: "Status, awareness and focus balance must be deliberately rehearsed." },
+              {
+                kind: "technique",
+                name: "Ensemble rehearsal",
+                statement:
+                  "Status, awareness and focus balance must be deliberately rehearsed.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Assign clear status per character (e.g. earner, dependent, mediator, rebel) and physicalise it consistently.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Ensure statuses can shift during the argument to create dramatic peaks.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Practise listening and reacting in the moment; run the scene watching the whole group, not individual lines.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Use awareness exercises (mirror, freeze) to sharpen real-time response.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Track focus: ensure each performer gets clear moments; adjust positions so no one is hidden or dominating unintentionally.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Balance convincingly explained with reference to stage picture.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Assign clear status per character (e.g. earner, dependent, mediator, rebel) and physicalise it consistently.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Ensure statuses can shift during the argument to create dramatic peaks.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Practise listening and reacting in the moment; run the scene watching the whole group, not individual lines.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Use awareness exercises (mirror, freeze) to sharpen real-time response.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Track focus: ensure each performer gets clear moments; adjust positions so no one is hidden or dominating unintentionally.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Balance convincingly explained with reference to stage picture.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Establish statuses, rehearse whole-group awareness, and actively balance focus across the stage picture.",
+            finalAnswer:
+              "Establish statuses, rehearse whole-group awareness, and actively balance focus across the stage picture.",
             commonErrors: [
               "Rehearsing lines individually rather than the group's dynamics.",
             ],
@@ -458,16 +868,47 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Focus distribution", statement: "Ensemble strength is measured by group balance, not individual dominance." },
+              {
+                kind: "principle",
+                name: "Focus distribution",
+                statement:
+                  "Ensemble strength is measured by group balance, not individual dominance.",
+              },
             ],
             steps: [
-              { reasoning: "A performer taking most focus unbalances the stage picture and sidelines the ensemble.", marks: 1, markCode: "M" },
-              { reasoning: "Scenes need distributed focus so the audience reads relationships and group action.", marks: 1, markCode: "M" },
-              { reasoning: "Strong performers elevate others by giving them clear moments rather than hogging attention.", marks: 1, markCode: "R" },
-              { reasoning: "The claim confuses individual brilliance with ensemble quality.", marks: 1, markCode: "A" },
-              { reasoning: "Conclusion: the claim is false — focus should follow the drama, not the ego.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A performer taking most focus unbalances the stage picture and sidelines the ensemble.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Scenes need distributed focus so the audience reads relationships and group action.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Strong performers elevate others by giving them clear moments rather than hogging attention.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "The claim confuses individual brilliance with ensemble quality.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Conclusion: the claim is false — focus should follow the drama, not the ego.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "False — focus should serve the scene's story and group balance, not individual prominence.",
+            finalAnswer:
+              "False — focus should serve the scene's story and group balance, not individual prominence.",
             commonErrors: [
               "Valuing star performance over ensemble storytelling.",
             ],
@@ -478,7 +919,8 @@ export const lesson13: Lesson = {
     {
       id: "theatre-u1-improvisation",
       title: "Improvisation skills",
-      skill: "Develop improvisation skills — spontaneity, listening and collaborative creation — for performance.",
+      skill:
+        "Develop improvisation skills — spontaneity, listening and collaborative creation — for performance.",
       lesson: {
         sections: [
           {
@@ -495,12 +937,22 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Improv toolkit", statement: "Listening + commitment + yes-and + awareness = improviser" },
-          { name: "Improvisation value", statement: "Spontaneity + collaboration = creative material and actor skill" },
+          {
+            name: "Improv toolkit",
+            statement:
+              "Listening + commitment + yes-and + awareness = improviser",
+          },
+          {
+            name: "Improvisation value",
+            statement:
+              "Spontaneity + collaboration = creative material and actor skill",
+          },
         ],
         workedExample: {
-          problem: "In an improvisation, a partner says 'I brought you flowers' while holding nothing. How should you respond?",
-          solution: "Accept the offer ('yes') and build on it ('and') — reach for the imaginary flowers, smell them, perhaps arrange them in a vase. Don't break character by saying 'there are no flowers'. The imaginary object exists because you commit to it.",
+          problem:
+            "In an improvisation, a partner says 'I brought you flowers' while holding nothing. How should you respond?",
+          solution:
+            "Accept the offer ('yes') and build on it ('and') — reach for the imaginary flowers, smell them, perhaps arrange them in a vase. Don't break character by saying 'there are no flowers'. The imaginary object exists because you commit to it.",
         },
       },
       questions: [
@@ -521,11 +973,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Yes, and", statement: "Accepting and building on partners' offers rather than blocking them." },
+              {
+                kind: "technique",
+                name: "Yes, and",
+                statement:
+                  "Accepting and building on partners' offers rather than blocking them.",
+              },
             ],
             steps: [
-              { reasoning: "Yes, and means accepting offers and building on them rather than blocking.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Yes, and means accepting offers and building on them rather than blocking.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Accept offers and build on them",
             commonErrors: [
@@ -541,14 +1007,33 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Improvisation skills", statement: "Listening, commitment and yes-and collaboration." },
+              {
+                kind: "skill",
+                name: "Improvisation skills",
+                statement: "Listening, commitment and yes-and collaboration.",
+              },
             ],
             steps: [
-              { reasoning: "Listening — respond to what's happening, not your plan.", marks: 1, markCode: "M" },
-              { reasoning: "Commitment — go with choices fully without hesitation.", marks: 1, markCode: "M" },
-              { reasoning: "Yes, and — accept and build on partners' offers.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Listening — respond to what's happening, not your plan.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Commitment — go with choices fully without hesitation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Yes, and — accept and build on partners' offers.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Listening, commitment and yes-and are essential improvisation skills.",
+            finalAnswer:
+              "Listening, commitment and yes-and are essential improvisation skills.",
             commonErrors: [
               "Planning your response instead of responding to the moment.",
             ],
@@ -562,15 +1047,41 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Improv transfer", statement: "Listening, spontaneity and responsiveness improve scripted acting." },
+              {
+                kind: "principle",
+                name: "Improv transfer",
+                statement:
+                  "Listening, spontaneity and responsiveness improve scripted acting.",
+              },
             ],
             steps: [
-              { reasoning: "Improvisers learn to listen actively — essential for reacting to partners.", marks: 1, markCode: "M" },
-              { reasoning: "They learn spontaneity — being present rather than mechanical.", marks: 1, markCode: "M" },
-              { reasoning: "These skills make scripted work more alive and responsive.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: improv is training for all performance.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Improvisers learn to listen actively — essential for reacting to partners.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They learn spontaneity — being present rather than mechanical.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "These skills make scripted work more alive and responsive.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: improv is training for all performance.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Improvisation skills — listening, spontaneity, responsiveness — improve scripted acting.",
+            finalAnswer:
+              "Improvisation skills — listening, spontaneity, responsiveness — improve scripted acting.",
             commonErrors: [
               "Treating improvisation as separate from scripted performance.",
             ],
@@ -583,23 +1094,66 @@ export const lesson13: Lesson = {
           stem: "Evaluate an improvisation session.",
           parts: [
             { label: "a", prompt: "Identify two strengths.", marks: 2 },
-            { label: "b", prompt: "Identify two weaknesses and explain their effect.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Identify two weaknesses and explain their effect.",
+              marks: 2,
+            },
             { label: "c", prompt: "Suggest improvements.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluating improv", statement: "Assess listening, commitment, yes-and and group energy." },
+              {
+                kind: "skill",
+                name: "Evaluating improv",
+                statement:
+                  "Assess listening, commitment, yes-and and group energy.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Strengths, e.g. good listening, committed choices, yes-and collaboration.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two strengths correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Weaknesses, e.g. blocking offers, no listening, hesitant choices — each with effect.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Each weakness explained with improv effect.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Suggests practising yes-and, commitment exercises, listening games.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Concrete improvements suggested.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Strengths, e.g. good listening, committed choices, yes-and collaboration.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two strengths correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Weaknesses, e.g. blocking offers, no listening, hesitant choices — each with effect.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Each weakness explained with improv effect.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Suggests practising yes-and, commitment exercises, listening games.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Concrete improvements suggested.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evaluate improv by listening, commitment, yes-and and group energy.",
+            finalAnswer:
+              "Evaluate improv by listening, commitment, yes-and and group energy.",
             commonErrors: [
               "Judging improv only by humour, not collaborative skill.",
             ],
@@ -613,22 +1167,43 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Accepting and building on a partner's suggestion" },
+              {
+                id: "a",
+                text: "Accepting and building on a partner's suggestion",
+              },
               { id: "b", text: "Speaking louder than your partner" },
               { id: "c", text: "Standing in the centre of the stage" },
-              { id: "d", text: "Rejecting or negating a partner's suggestion, which stalls the scene" },
+              {
+                id: "d",
+                text: "Rejecting or negating a partner's suggestion, which stalls the scene",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Blocking vs yes-and", statement: "Blocking rejects offers and kills momentum; yes-and builds." },
+              {
+                kind: "technique",
+                name: "Blocking vs yes-and",
+                statement:
+                  "Blocking rejects offers and kills momentum; yes-and builds.",
+              },
             ],
             steps: [
-              { reasoning: "Blocking negates a partner's offer ('there's no door here'), stopping the scene's forward motion.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Blocking negates a partner's offer ('there's no door here'), stopping the scene's forward motion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Rejecting or negating a partner's suggestion, which stalls the scene",
+            finalAnswer:
+              "**(d)** Rejecting or negating a partner's suggestion, which stalls the scene",
             commonErrors: [
               "Confusing blocking (negating) with yes-and (accepting).",
             ],
@@ -642,7 +1217,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Responding to what is actually happening in the moment rather than your planned response" },
+              {
+                id: "a",
+                text: "Responding to what is actually happening in the moment rather than your planned response",
+              },
               { id: "b", text: "Memorising your partner's lines" },
               { id: "c", text: "Standing near the speaker" },
               { id: "d", text: "Waiting silently for your turn to speak" },
@@ -651,13 +1229,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Improvisational listening", statement: "Responding to the present moment, not a pre-planned response." },
+              {
+                kind: "skill",
+                name: "Improvisational listening",
+                statement:
+                  "Responding to the present moment, not a pre-planned response.",
+              },
             ],
             steps: [
-              { reasoning: "True listening means reacting to what partners actually do and say right now.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "True listening means reacting to what partners actually do and say right now.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Responding to what is actually happening in the moment rather than your planned response",
+            finalAnswer:
+              "**(a)** Responding to what is actually happening in the moment rather than your planned response",
             commonErrors: [
               "Planning your response instead of listening to your partner.",
             ],
@@ -671,7 +1264,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Move across the space as a character or emotional state" },
+              {
+                id: "a",
+                text: "Move across the space as a character or emotional state",
+              },
               { id: "b", text: "Repeat lines" },
               { id: "c", text: "Face the wall" },
               { id: "d", text: "Walk to music" },
@@ -680,13 +1276,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Emotion walk", statement: "Moving as a character externalises emotion physically." },
+              {
+                kind: "technique",
+                name: "Emotion walk",
+                statement:
+                  "Moving as a character externalises emotion physically.",
+              },
             ],
             steps: [
-              { reasoning: "Emotion walks let performers explore how feelings translate into movement and posture.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Emotion walks let performers explore how feelings translate into movement and posture.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Move across the space as a character or emotional state",
+            finalAnswer:
+              "**(a)** Move across the space as a character or emotional state",
             commonErrors: [
               "Thinking improv games only produce spoken material.",
             ],
@@ -703,19 +1314,37 @@ export const lesson13: Lesson = {
               { id: "a", text: "A punishment for mistakes" },
               { id: "b", text: "Only for comedy" },
               { id: "c", text: "A warm-up only" },
-              { id: "d", text: "The primary creative process from which material is shaped" },
+              {
+                id: "d",
+                text: "The primary creative process from which material is shaped",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Devised theatre", statement: "Improvisation generates and shapes the performance material itself." },
+              {
+                kind: "principle",
+                name: "Devised theatre",
+                statement:
+                  "Improvisation generates and shapes the performance material itself.",
+              },
             ],
             steps: [
-              { reasoning: "Devised theatre builds performances from improvisation rather than starting with a script.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Devised theatre builds performances from improvisation rather than starting with a script.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** The primary creative process from which material is shaped",
+            finalAnswer:
+              "**(d)** The primary creative process from which material is shaped",
             commonErrors: [
               "Seeing improvisation as separate from serious theatre-making.",
             ],
@@ -730,7 +1359,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Costume awareness" },
-              { id: "b", text: "Real-time responsiveness and partnership awareness" },
+              {
+                id: "b",
+                text: "Real-time responsiveness and partnership awareness",
+              },
               { id: "c", text: "Line memorisation" },
               { id: "d", text: "Vocal projection" },
             ],
@@ -738,13 +1370,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Mirror game", statement: "Matching a partner instantly builds listening and responsiveness." },
+              {
+                kind: "technique",
+                name: "Mirror game",
+                statement:
+                  "Matching a partner instantly builds listening and responsiveness.",
+              },
             ],
             steps: [
-              { reasoning: "Mirroring forces performers to watch and match partners without planning — core improv skills.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Mirroring forces performers to watch and match partners without planning — core improv skills.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Real-time responsiveness and partnership awareness",
+            finalAnswer:
+              "**(b)** Real-time responsiveness and partnership awareness",
             commonErrors: [
               "Underestimating physical games as improv training.",
             ],
@@ -761,22 +1408,38 @@ export const lesson13: Lesson = {
               { id: "a", text: "Repeating the same bit" },
               { id: "b", text: "Agreeing with the director" },
               { id: "c", text: "Following the planned scene" },
-              { id: "d", text: "Going with each choice fully without hesitation or half-measures" },
+              {
+                id: "d",
+                text: "Going with each choice fully without hesitation or half-measures",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Improvisational commitment", statement: "Full commitment makes choices believable and gives partners something to work with." },
+              {
+                kind: "principle",
+                name: "Improvisational commitment",
+                statement:
+                  "Full commitment makes choices believable and gives partners something to work with.",
+              },
             ],
             steps: [
-              { reasoning: "Hesitant or half-committed choices give partners nothing solid to build on.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Hesitant or half-committed choices give partners nothing solid to build on.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Going with each choice fully without hesitation or half-measures",
-            commonErrors: [
-              "Playing choices tentatively 'to stay safe'.",
-            ],
+            finalAnswer:
+              "**(d)** Going with each choice fully without hesitation or half-measures",
+            commonErrors: ["Playing choices tentatively 'to stay safe'."],
           },
         },
         {
@@ -787,14 +1450,35 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Improvisation games", statement: "Rule-based games generate material and build specific improv skills." },
+              {
+                kind: "technique",
+                name: "Improvisation games",
+                statement:
+                  "Rule-based games generate material and build specific improv skills.",
+              },
             ],
             steps: [
-              { reasoning: "Yes, and — builds acceptance and collaborative building.", marks: 1, markCode: "M" },
-              { reasoning: "Status games — develop clear power dynamics and status awareness.", marks: 1, markCode: "M" },
-              { reasoning: "Mirror or emotion walk — builds responsiveness and physical expression (any two games with matching skills).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Yes, and — builds acceptance and collaborative building.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Status games — develop clear power dynamics and status awareness.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Mirror or emotion walk — builds responsiveness and physical expression (any two games with matching skills).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Games like yes-and, status games and mirror each target specific improv skills.",
+            finalAnswer:
+              "Games like yes-and, status games and mirror each target specific improv skills.",
             commonErrors: [
               "Naming games without identifying the skill each develops.",
             ],
@@ -808,15 +1492,41 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Improvisation constraints", statement: "Rules remove the burden of infinite choice and force creative invention." },
+              {
+                kind: "principle",
+                name: "Improvisation constraints",
+                statement:
+                  "Rules remove the burden of infinite choice and force creative invention.",
+              },
             ],
             steps: [
-              { reasoning: "Unlimited freedom can paralyse performers; rules narrow the field of choice.", marks: 1, markCode: "M" },
-              { reasoning: "Constraints force inventive solutions — creativity thrives under limitation.", marks: 1, markCode: "M" },
-              { reasoning: "Rules also make scenes comparable and skills measurable in rehearsal.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: constraints are a tool for focus, not a restriction of art.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Unlimited freedom can paralyse performers; rules narrow the field of choice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Constraints force inventive solutions — creativity thrives under limitation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rules also make scenes comparable and skills measurable in rehearsal.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: constraints are a tool for focus, not a restriction of art.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Rules focus choice and force creative invention — constraints spark rather than limit improvisation.",
+            finalAnswer:
+              "Rules focus choice and force creative invention — constraints spark rather than limit improvisation.",
             commonErrors: [
               "Seeing rules as obstacles rather than creative tools.",
             ],
@@ -834,23 +1544,69 @@ export const lesson13: Lesson = {
           },
           stem: "Analyse a described improvisation.",
           parts: [
-            { label: "a", prompt: "Identify two improv skills demonstrated.", marks: 2 },
-            { label: "b", prompt: "Explain how the scene builds collaboratively.", marks: 2 },
-            { label: "c", prompt: "Suggest one way the scene could escalate further.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Identify two improv skills demonstrated.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how the scene builds collaboratively.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Suggest one way the scene could escalate further.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Improvisational analysis", statement: "Yes-and building, commitment and physical commitment create collaborative scenes." },
+              {
+                kind: "principle",
+                name: "Improvisational analysis",
+                statement:
+                  "Yes-and building, commitment and physical commitment create collaborative scenes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Yes-and (building on the helicopter offer), commitment (full physical commitment to the mime), listening (responding to each offer).", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two skills correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Each performer accepts and escalates the other's offers; the mime is shared and physical, so both co-create the imaginary object.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Collaborative building explained convincingly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Could escalate with a new complication — e.g. the helicopter's engine fails, or a third 'passenger' is revealed.", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning:
+                  "Yes-and (building on the helicopter offer), commitment (full physical commitment to the mime), listening (responding to each offer).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two skills correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Each performer accepts and escalates the other's offers; the mime is shared and physical, so both co-create the imaginary object.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Collaborative building explained convincingly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Could escalate with a new complication — e.g. the helicopter's engine fails, or a third 'passenger' is revealed.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) Yes-and and commitment. (b) Offers accepted and escalated into shared physical mime. (c) Add a complication or new character.",
+            finalAnswer:
+              "(a) Yes-and and commitment. (b) Offers accepted and escalated into shared physical mime. (c) Add a complication or new character.",
             commonErrors: [
               "Analysing the joke rather than the collaborative skills.",
             ],
@@ -864,15 +1620,41 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Blocking effect", statement: "Blocking denies partners material to build on, stalling and frustrating the scene." },
+              {
+                kind: "principle",
+                name: "Blocking effect",
+                statement:
+                  "Blocking denies partners material to build on, stalling and frustrating the scene.",
+              },
             ],
             steps: [
-              { reasoning: "Each block removes an offer, leaving the partner with nothing to respond to.", marks: 1, markCode: "M" },
-              { reasoning: "Repeated blocking drains energy — the scene stalls, repeats itself or dies.", marks: 1, markCode: "M" },
-              { reasoning: "It also breaks trust: partners stop offering because their contributions are rejected.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: blocking is the fastest way to kill an improvisation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Each block removes an offer, leaving the partner with nothing to respond to.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Repeated blocking drains energy — the scene stalls, repeats itself or dies.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It also breaks trust: partners stop offering because their contributions are rejected.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: blocking is the fastest way to kill an improvisation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Blocking stalls scenes, drains energy and breaks the trust that improvisation depends on.",
+            finalAnswer:
+              "Blocking stalls scenes, drains energy and breaks the trust that improvisation depends on.",
             commonErrors: [
               "Thinking blocking is a legitimate way to add conflict in improv.",
             ],
@@ -884,24 +1666,78 @@ export const lesson13: Lesson = {
           totalMarks: 6,
           stem: "A theatre company wants to create a new play through improvisation. Outline the process from first session to performance.",
           parts: [
-            { label: "a", prompt: "Describe the initial improvisation phase.", marks: 2 },
-            { label: "b", prompt: "Describe how material is selected and shaped.", marks: 2 },
-            { label: "c", prompt: "Explain how the piece becomes performance-ready.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the initial improvisation phase.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe how material is selected and shaped.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how the piece becomes performance-ready.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Improv-to-script process", statement: "Improvisation generates raw material that is then selected, structured and rehearsed." },
+              {
+                kind: "technique",
+                name: "Improv-to-script process",
+                statement:
+                  "Improvisation generates raw material that is then selected, structured and rehearsed.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Generate material through games and scenes exploring themes, characters and situations.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Ensemble builds shared vocabulary and trust during this exploratory phase.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Identify the strongest moments, relationships and themes; discard weaker material.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Structure the material into scenes with a dramatic arc, then fix the text.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Rehearse as a scripted piece — blocking, voice, design — while keeping improvisational responsiveness.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Performance-ready means the devised material now has the precision of a script with the life of improv.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Generate material through games and scenes exploring themes, characters and situations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Ensemble builds shared vocabulary and trust during this exploratory phase.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Identify the strongest moments, relationships and themes; discard weaker material.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Structure the material into scenes with a dramatic arc, then fix the text.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Rehearse as a scripted piece — blocking, voice, design — while keeping improvisational responsiveness.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Performance-ready means the devised material now has the precision of a script with the life of improv.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Improv generates material, selection and structuring shape it, then scripted rehearsal polishes it for performance.",
+            finalAnswer:
+              "Improv generates material, selection and structuring shape it, then scripted rehearsal polishes it for performance.",
             commonErrors: [
               "Leaving the piece unstructured or performing raw improvisation as the final show.",
             ],
@@ -915,16 +1751,47 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Improvisational recovery", statement: "Stalled scenes need new offers, physical commitment or a reset." },
+              {
+                kind: "skill",
+                name: "Improvisational recovery",
+                statement:
+                  "Stalled scenes need new offers, physical commitment or a reset.",
+              },
             ],
             steps: [
-              { reasoning: "Introduce a new offer — a new character, object, location or complication — to restart the forward motion.", marks: 1, markCode: "M" },
-              { reasoning: "Change the physical picture — move to a new level, space or gesture — to reset the audience's attention.", marks: 1, markCode: "M" },
-              { reasoning: "Heighten or heighten-and-switch: exaggerate an existing element or deliberately reverse it to shock the scene forward.", marks: 1, markCode: "R" },
-              { reasoning: "As a last resort, restart the scene from the last strong moment.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: stalled scenes are restarted with new offers, physical change or a reset.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Introduce a new offer — a new character, object, location or complication — to restart the forward motion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Change the physical picture — move to a new level, space or gesture — to reset the audience's attention.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Heighten or heighten-and-switch: exaggerate an existing element or deliberately reverse it to shock the scene forward.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "As a last resort, restart the scene from the last strong moment.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: stalled scenes are restarted with new offers, physical change or a reset.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Restart with a new offer, a physical change, a heightening reversal, or a scene reset.",
+            finalAnswer:
+              "Restart with a new offer, a physical change, a heightening reversal, or a scene reset.",
             commonErrors: [
               "Repeating the same energy instead of introducing change.",
             ],

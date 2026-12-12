@@ -301,7 +301,10 @@ export const lesson61: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Share data freely with partners" },
-              { id: "b", text: "Collect only data that is adequate, relevant and necessary" },
+              {
+                id: "b",
+                text: "Collect only data that is adequate, relevant and necessary",
+              },
               { id: "c", text: "Collect as much data as possible" },
               { id: "d", text: "Keep all data indefinitely" },
             ],
@@ -351,7 +354,10 @@ export const lesson61: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The right to erasure ('right to be forgotten')" },
+              {
+                id: "a",
+                text: "The right to erasure ('right to be forgotten')",
+              },
               { id: "b", text: "The right of access" },
               { id: "c", text: "The right to data portability" },
               { id: "d", text: "The right to rectification" },
@@ -360,7 +366,11 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Erasure", statement: "Right to be forgotten." },
+              {
+                kind: "fact",
+                name: "Erasure",
+                statement: "Right to be forgotten.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(a)** Right to erasure",
@@ -711,7 +721,10 @@ export const lesson61: Lesson = {
             choices: [
               { id: "a", text: "A security guard" },
               { id: "b", text: "A type of firewall" },
-              { id: "c", text: "A company that collects and sells personal data" },
+              {
+                id: "c",
+                text: "A company that collects and sells personal data",
+              },
               { id: "d", text: "A password manager" },
             ],
             correctChoiceId: "c",
@@ -812,7 +825,10 @@ export const lesson61: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Requires a second verification factor beyond the password" },
+              {
+                id: "a",
+                text: "Requires a second verification factor beyond the password",
+              },
               { id: "b", text: "Encrypts all files on the device" },
               { id: "c", text: "Makes passwords longer" },
               { id: "d", text: "Blocks all phishing attempts" },
@@ -843,7 +859,11 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Personalisation benefits.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Personalisation benefits.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Privacy costs.", marks: 1, markCode: "M" },
               { reasoning: "Evidence.", marks: 1, markCode: "A" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },

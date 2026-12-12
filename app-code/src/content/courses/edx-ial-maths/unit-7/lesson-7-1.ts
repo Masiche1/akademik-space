@@ -48,6 +48,65 @@ export const lesson71: Lesson = {
           {
             heading: "Minimum spanning trees",
             body: "**Prim's algorithm**: start at any vertex, repeatedly add the cheapest arc connecting the tree to a new vertex until all vertices are included. **Kruskal's algorithm**: sort all arcs by weight, add the cheapest arc that does not form a cycle, until $n-1$ arcs are chosen. Both give a minimum spanning tree.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 4.5], y: [-1.5, 4.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "point", at: [0, 3], label: "1", labelOffset: [-0.4, 0] },
+                { t: "point", at: [0, 0], label: "2", labelOffset: [-0.4, 0] },
+                { t: "point", at: [3, 3], label: "3", labelOffset: [0.4, 0] },
+                { t: "point", at: [3, 0], label: "4", labelOffset: [0.4, 0] },
+                {
+                  t: "segment",
+                  from: [0, 3],
+                  to: [3, 3],
+                  label: "4",
+                  labelOffset: [0, 0.4],
+                },
+                {
+                  t: "segment",
+                  from: [0, 3],
+                  to: [0, 0],
+                  label: "5",
+                  labelOffset: [-0.4, 1.5],
+                },
+                {
+                  t: "segment",
+                  from: [0, 3],
+                  to: [3, 0],
+                  dashed: true,
+                  label: "6",
+                  labelOffset: [1.5, 1.8],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [3, 3],
+                  dashed: true,
+                  label: "7",
+                  labelOffset: [1.5, 1.2],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [3, 0],
+                  label: "3",
+                  labelOffset: [1.5, -0.4],
+                },
+                {
+                  t: "segment",
+                  from: [3, 3],
+                  to: [3, 0],
+                  dashed: true,
+                  label: "8",
+                  labelOffset: [0.4, 1.5],
+                },
+              ],
+              caption:
+                "Kruskal's method: solid arcs are the spanning-tree arcs chosen in weight order ($24$, $13$, $12$); dashed arcs were rejected or never needed.",
+            },
           },
           {
             heading: "Reading the result",
@@ -70,6 +129,75 @@ export const lesson71: Lesson = {
             "A network has vertices $A,B,C,D$ with arcs $AB=3$, $AC=6$, $BC=2$, $BD=5$, $CD=1$. Use Dijkstra from $A$ to find shortest distances.",
           solution:
             "$A=0$ permanent; update $B=3$, $C=6$. Next permanent $B=3$; update $C=\\min(6,3+2)=5$, $D=3+5=8$. Next permanent $C=5$; update $D=\\min(8,5+1)=6$. Distances: $B=3$, $C=5$, $D=6$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 6.5], y: [-1.5, 4.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "point",
+                at: [0, 2.5],
+                label: "$A$",
+                labelOffset: [-0.4, 0.3],
+              },
+              {
+                t: "point",
+                at: [2, 0.5],
+                label: "$B$",
+                labelOffset: [0, -0.5],
+              },
+              {
+                t: "point",
+                at: [3.5, 3.5],
+                label: "$C$",
+                labelOffset: [0.4, 0.3],
+              },
+              {
+                t: "point",
+                at: [5.5, 1.5],
+                label: "$D$",
+                labelOffset: [0.4, 0.3],
+              },
+              {
+                t: "segment",
+                from: [0, 2.5],
+                to: [2, 0.5],
+                label: "3",
+                labelOffset: [0.9, -0.3],
+              },
+              {
+                t: "segment",
+                from: [0, 2.5],
+                to: [3.5, 3.5],
+                label: "6",
+                labelOffset: [1.3, 0.5],
+              },
+              {
+                t: "segment",
+                from: [2, 0.5],
+                to: [3.5, 3.5],
+                label: "2",
+                labelOffset: [2.5, 1.6],
+              },
+              {
+                t: "segment",
+                from: [2, 0.5],
+                to: [5.5, 1.5],
+                label: "5",
+                labelOffset: [3.8, 0.9],
+              },
+              {
+                t: "segment",
+                from: [3.5, 3.5],
+                to: [5.5, 1.5],
+                label: "1",
+                labelOffset: [4.6, 2.4],
+              },
+            ],
+            caption:
+              "The network: arcs $AB=3$, $AC=6$, $BC=2$, $BD=5$, $CD=1$. Shortest distances from $A$: $B=3$, $C=5$, $D=6$.",
+          },
         },
       },
       questions: [
@@ -318,6 +446,212 @@ export const lesson71: Lesson = {
               "The network is undirected? Assume directed as stated; accept either interpretation if consistent.",
           },
         },
+        {
+          id: "edial-maths-u7-net-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows a weighted network. Use Dijkstra's algorithm starting from $S$ to find the shortest distance from $S$ to $T$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-2, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "point",
+                at: [0, 1.5],
+                label: "$S$",
+                labelOffset: [-0.5, 0.3],
+              },
+              { t: "point", at: [2, 3], label: "$A$", labelOffset: [0, 0.4] },
+              { t: "point", at: [2, 0], label: "$B$", labelOffset: [0, -0.5] },
+              {
+                t: "point",
+                at: [4, 1.5],
+                label: "$T$",
+                labelOffset: [0.5, 0.3],
+              },
+              {
+                t: "segment",
+                from: [0, 1.5],
+                to: [2, 3],
+                label: "5",
+                labelOffset: [0.6, 0.4],
+              },
+              {
+                t: "segment",
+                from: [0, 1.5],
+                to: [2, 0],
+                label: "7",
+                labelOffset: [0.6, -0.4],
+              },
+              {
+                t: "segment",
+                from: [2, 3],
+                to: [2, 0],
+                label: "1",
+                labelOffset: [0.5, 1.5],
+              },
+              {
+                t: "segment",
+                from: [2, 3],
+                to: [4, 1.5],
+                label: "4",
+                labelOffset: [3.2, 2.3],
+              },
+              {
+                t: "segment",
+                from: [2, 0],
+                to: [4, 1.5],
+                label: "3",
+                labelOffset: [3.2, 0.6],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "shortest distance", answer: 9 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Dijkstra",
+                statement:
+                  "Make the smallest label permanent, then update neighbours' labels.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$S=0$ permanent; update $A=5$, $B=7$.",
+                working: "A=5,\\ B=7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$A=5$ permanent; update $B=\\min(7,5+1)=6$ and $T=5+4=9$.",
+                working: "B=6,\\ T=9",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$B=6$ permanent; update $T=\\min(9,6+3)=9$ — unchanged. Shortest distance is $9$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$9$",
+            commonErrors: [
+              "Stopping when $B$ becomes permanent without checking whether $T$ already has a smaller label.",
+              "Using path $S\\to B\\to T=10$ and missing the shorter route through $A$ and $B$.",
+            ],
+          },
+        },
+        {
+          id: "edial-maths-u7-net-q6",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The diagram shows a complete network on four vertices. Use Kruskal's algorithm to find a minimum spanning tree. State the arcs chosen and the total weight.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 4.5], y: [-1.5, 4.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "point", at: [0, 3], label: "1", labelOffset: [-0.4, 0] },
+              { t: "point", at: [0, 0], label: "2", labelOffset: [-0.4, 0] },
+              { t: "point", at: [3, 3], label: "3", labelOffset: [0.4, 0] },
+              { t: "point", at: [3, 0], label: "4", labelOffset: [0.4, 0] },
+              {
+                t: "segment",
+                from: [0, 3],
+                to: [3, 3],
+                label: "4",
+                labelOffset: [0, 0.4],
+              },
+              {
+                t: "segment",
+                from: [0, 3],
+                to: [0, 0],
+                label: "5",
+                labelOffset: [-0.4, 1.5],
+              },
+              {
+                t: "segment",
+                from: [0, 3],
+                to: [3, 0],
+                label: "6",
+                labelOffset: [1.5, 1.8],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [3, 3],
+                label: "7",
+                labelOffset: [1.5, 1.2],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [3, 0],
+                label: "3",
+                labelOffset: [1.5, -0.4],
+              },
+              {
+                t: "segment",
+                from: [3, 3],
+                to: [3, 0],
+                label: "8",
+                labelOffset: [0.4, 1.5],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Kruskal",
+                statement:
+                  "Add arcs in increasing weight order, skipping any that form a cycle, until $n-1$ arcs are chosen.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Sort the arcs: $24=3$, $13=4$, $12=5$, $14=6$, $23=7$, $34=8$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Take $24=3$ (components $\\{2,4\\}$) and $13=4$ (components $\\{1,3\\}$); $12=5$ merges the two components into one spanning tree — stop at $n-1=3$ arcs.",
+                working: "24,\\ 13,\\ 12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check no arc forms a cycle: the three chosen arcs connect all four vertices with no loop.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total weight $=3+4+5=12$.",
+                working: "3+4+5=12",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Arcs $24$, $13$, $12$; total weight $12$",
+            commonErrors: [
+              "Taking $14=6$ instead of $12=5$ — Kruskal always takes arcs in weight order.",
+              "Continuing past $n-1$ arcs and creating a cycle.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -338,6 +672,77 @@ export const lesson71: Lesson = {
           {
             heading: "Finding cuts",
             body: "A cut partitions vertices into two sets $S\\ni s$ and $T\\ni t$; its capacity is the sum of capacities of arcs from $S$ to $T$. Check candidate cuts systematically.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 5.5], y: [-1, 4] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "point",
+                  at: [0, 1.5],
+                  label: "$s$",
+                  labelOffset: [-0.4, 0.3],
+                },
+                { t: "point", at: [2, 3], label: "$A$", labelOffset: [0, 0.4] },
+                {
+                  t: "point",
+                  at: [2, 0],
+                  label: "$B$",
+                  labelOffset: [0, -0.5],
+                },
+                {
+                  t: "point",
+                  at: [4, 1.5],
+                  label: "$t$",
+                  labelOffset: [0.5, 0.3],
+                },
+                {
+                  t: "segment",
+                  from: [0, 1.5],
+                  to: [2, 3],
+                  arrow: true,
+                  label: "5",
+                  labelOffset: [0.6, 0.4],
+                },
+                {
+                  t: "segment",
+                  from: [0, 1.5],
+                  to: [2, 0],
+                  arrow: true,
+                  label: "3",
+                  labelOffset: [0.6, -0.4],
+                },
+                {
+                  t: "segment",
+                  from: [2, 3],
+                  to: [2, 0],
+                  arrow: true,
+                  label: "2",
+                  labelOffset: [0.5, 1.5],
+                },
+                {
+                  t: "segment",
+                  from: [2, 3],
+                  to: [4, 1.5],
+                  arrow: true,
+                  label: "4",
+                  labelOffset: [3.2, 2.3],
+                },
+                {
+                  t: "segment",
+                  from: [2, 0],
+                  to: [4, 1.5],
+                  arrow: true,
+                  label: "4",
+                  labelOffset: [3.2, 0.6],
+                },
+                { t: "segment", from: [1, -0.8], to: [1, 3.8], dashed: true },
+                { t: "label", at: [1, 4.0], text: "cut", anchor: "middle" },
+              ],
+              caption:
+                "The dashed line is a cut separating $s$ from $t$; its capacity is the sum of capacities of arcs crossing it.",
+            },
           },
         ],
         keyFormulas: [
@@ -356,6 +761,70 @@ export const lesson71: Lesson = {
             "Network: $S\\to A$ cap $5$, $S\\to B$ cap $3$, $A\\to T$ cap $4$, $B\\to T$ cap $4$, $A\\to B$ cap $2$. Find the maximum flow.",
           solution:
             "Send $4$ along $S\\to A\\to T$ (limited by $A\\to T=4$). $A$ still has $1$ unit of unused supply but no spare outlet capacity. Send $3$ along $S\\to B\\to T$ (limited by $S\\to B=3$; $B\\to T$ has spare capacity). Total flow $=4+3=7$. The cut $\\{S,A\\}|\\{B,T\\}$ has capacity $S\\to B+ A\\to T=3+4=7$, confirming by max-flow min-cut that $7$ is maximal.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-1, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "point",
+                at: [0, 1.5],
+                label: "$S$",
+                labelOffset: [-0.4, 0.3],
+              },
+              { t: "point", at: [2, 3], label: "$A$", labelOffset: [0, 0.4] },
+              { t: "point", at: [2, 0], label: "$B$", labelOffset: [0, -0.5] },
+              {
+                t: "point",
+                at: [4, 1.5],
+                label: "$T$",
+                labelOffset: [0.5, 0.3],
+              },
+              {
+                t: "segment",
+                from: [0, 1.5],
+                to: [2, 3],
+                arrow: true,
+                label: "5",
+                labelOffset: [0.6, 0.4],
+              },
+              {
+                t: "segment",
+                from: [0, 1.5],
+                to: [2, 0],
+                arrow: true,
+                label: "3",
+                labelOffset: [0.6, -0.4],
+              },
+              {
+                t: "segment",
+                from: [2, 3],
+                to: [2, 0],
+                arrow: true,
+                label: "2",
+                labelOffset: [0.5, 1.5],
+              },
+              {
+                t: "segment",
+                from: [2, 3],
+                to: [4, 1.5],
+                arrow: true,
+                label: "4",
+                labelOffset: [3.2, 2.3],
+              },
+              {
+                t: "segment",
+                from: [2, 0],
+                to: [4, 1.5],
+                arrow: true,
+                label: "4",
+                labelOffset: [3.2, 0.6],
+              },
+            ],
+            caption:
+              "Arc labels are capacities. Flow of $4$ uses $S\\to A\\to T$ and flow of $3$ uses $S\\to B\\to T$.",
+          },
         },
       },
       questions: [
@@ -595,6 +1064,228 @@ export const lesson71: Lesson = {
               "Inter-depot arcs are unused in this solution; accept alternative max flows using them if conservation holds.",
           },
         },
+        {
+          id: "edial-maths-u7-flow-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows a flow network with arc capacities. Find the maximum flow from $S$ to $T$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-1, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "point",
+                at: [0, 1.5],
+                label: "$S$",
+                labelOffset: [-0.4, 0.3],
+              },
+              { t: "point", at: [2, 3], label: "$A$", labelOffset: [0, 0.4] },
+              { t: "point", at: [2, 0], label: "$B$", labelOffset: [0, -0.5] },
+              {
+                t: "point",
+                at: [4, 1.5],
+                label: "$T$",
+                labelOffset: [0.5, 0.3],
+              },
+              {
+                t: "segment",
+                from: [0, 1.5],
+                to: [2, 3],
+                arrow: true,
+                label: "5",
+                labelOffset: [0.6, 0.4],
+              },
+              {
+                t: "segment",
+                from: [0, 1.5],
+                to: [2, 0],
+                arrow: true,
+                label: "4",
+                labelOffset: [0.6, -0.4],
+              },
+              {
+                t: "segment",
+                from: [2, 3],
+                to: [2, 0],
+                arrow: true,
+                label: "1",
+                labelOffset: [0.5, 1.5],
+              },
+              {
+                t: "segment",
+                from: [2, 3],
+                to: [4, 1.5],
+                arrow: true,
+                label: "4",
+                labelOffset: [3.2, 2.3],
+              },
+              {
+                t: "segment",
+                from: [2, 0],
+                to: [4, 1.5],
+                arrow: true,
+                label: "6",
+                labelOffset: [3.2, 0.6],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "max flow", answer: 9 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "theorem",
+                name: "Max-flow min-cut",
+                statement:
+                  "The maximum flow equals the capacity of the minimum cut.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Push $4$ along $S\\to A\\to T$ (limited by $A\\to T=4$); $A$ has $1$ unit of spare supply, push it along $A\\to B\\to T$ (capacity $1$ then $6$).",
+                working: "f(SA)=5,\\ f(SB)=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check conservation: $A$ receives $5$, sends $4+1=5$; $B$ receives $4+1=5$, sends $5$ to $T$. Total into $T$ is $4+5=9$ — all source arcs saturated.",
+                working: "4+5=9",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The cut $\\{S\\}|\\{A,B,T\\}$ has capacity $5+4=9$, confirming by max-flow min-cut that $9$ is maximal.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$9$",
+            commonErrors: [
+              "Sending only $4+4=8$ and missing the extra unit rerouted through $A\\to B$.",
+              "Ignoring arc $A\\to B$ which allows redistribution of supply.",
+            ],
+          },
+        },
+        {
+          id: "edial-maths-u7-flow-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The diagram shows a flow network. The dashed line marks a cut separating $S$ from the rest of the network. Find the capacity of this cut, and state whether it is a minimum cut.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-1, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "point",
+                at: [0, 1.5],
+                label: "$S$",
+                labelOffset: [-0.4, 0.3],
+              },
+              { t: "point", at: [2, 3], label: "$A$", labelOffset: [0, 0.4] },
+              { t: "point", at: [2, 0], label: "$B$", labelOffset: [0, -0.5] },
+              {
+                t: "point",
+                at: [4, 1.5],
+                label: "$T$",
+                labelOffset: [0.5, 0.3],
+              },
+              {
+                t: "segment",
+                from: [0, 1.5],
+                to: [2, 3],
+                arrow: true,
+                label: "6",
+                labelOffset: [0.6, 0.4],
+              },
+              {
+                t: "segment",
+                from: [0, 1.5],
+                to: [2, 0],
+                arrow: true,
+                label: "3",
+                labelOffset: [0.6, -0.4],
+              },
+              {
+                t: "segment",
+                from: [2, 3],
+                to: [2, 0],
+                arrow: true,
+                label: "2",
+                labelOffset: [0.5, 1.5],
+              },
+              {
+                t: "segment",
+                from: [2, 3],
+                to: [4, 1.5],
+                arrow: true,
+                label: "4",
+                labelOffset: [3.2, 2.3],
+              },
+              {
+                t: "segment",
+                from: [2, 0],
+                to: [4, 1.5],
+                arrow: true,
+                label: "6",
+                labelOffset: [3.2, 0.6],
+              },
+              { t: "segment", from: [1, -0.8], to: [1, 3.8], dashed: true },
+              { t: "label", at: [1, 4.0], text: "cut", anchor: "middle" },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Cut capacity",
+                statement:
+                  "The capacity of a cut is the sum of capacities of arcs directed from the source side to the sink side.",
+              },
+              {
+                kind: "theorem",
+                name: "Max-flow min-cut",
+                statement:
+                  "Maximum flow $=$ minimum cut capacity; the maximum flow here is $9$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Only arcs $S\\to A$ ($6$) and $S\\to B$ ($3$) cross the cut; capacity $=6+3=9$.",
+                working: "6+3=9",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Other candidate cuts have capacity at least $9$ (e.g. $\\{S,A\\}|\\{B,T\\}$ gives $3+4+2=9$ and $\\{S,A,B\\}|\\{T\\}$ gives $4+6=10$), so no cut is smaller.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Since the cut capacity equals the maximum flow value $9$, it is a minimum cut.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Capacity $=9$; it is a minimum cut",
+            commonErrors: [
+              "Including arcs $A\\to B$, $A\\to T$ or $B\\to T$ — they do not cross this cut.",
+              "Counting arcs in both directions — only arcs from the $S$ side to the $T$ side count.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -607,6 +1298,86 @@ export const lesson71: Lesson = {
           {
             heading: "Activity networks",
             body: "Represent a project as nodes (events) and arcs (activities with durations). The **forward pass** finds earliest start times; the **backward pass** finds latest start times. **Float** = latest start − earliest start; zero float identifies the critical path.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 9.5], y: [-1.5, 4.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "point",
+                  at: [0, 1.5],
+                  label: "start",
+                  labelOffset: [-0.9, 0.3],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [0, 1.5],
+                    [1.5, 3.4],
+                    [3, 1.5],
+                  ],
+                  smooth: true,
+                  arrow: true,
+                  label: "$A$",
+                  labelOffset: [1.5, 3.8],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [0, 1.5],
+                    [1.5, -0.4],
+                    [3, 1.5],
+                  ],
+                  smooth: true,
+                  arrow: true,
+                  label: "$B$",
+                  labelOffset: [1.5, -0.9],
+                },
+                { t: "point", at: [3, 1.5], labelOffset: [0, 0.5] },
+                {
+                  t: "curve",
+                  points: [
+                    [3, 1.5],
+                    [4.5, 3.4],
+                    [6, 1.5],
+                  ],
+                  smooth: true,
+                  arrow: true,
+                  label: "$C$",
+                  labelOffset: [4.5, 3.8],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [3, 1.5],
+                    [4.5, -0.4],
+                    [6, 1.5],
+                  ],
+                  smooth: true,
+                  arrow: true,
+                  label: "$D$",
+                  labelOffset: [4.5, -0.9],
+                },
+                { t: "point", at: [6, 1.5], labelOffset: [0, 0.5] },
+                {
+                  t: "segment",
+                  from: [6, 1.5],
+                  to: [8.5, 1.5],
+                  arrow: true,
+                  label: "$E$",
+                  labelOffset: [0, 0.5],
+                },
+                {
+                  t: "point",
+                  at: [8.5, 1.5],
+                  label: "end",
+                  labelOffset: [0.7, 0.3],
+                },
+              ],
+              caption:
+                "An activity network: arcs are activities labelled with their durations; nodes are events. Activities $A$ and $B$ run in parallel into the first event.",
+            },
           },
           {
             heading: "Critical path",
@@ -633,6 +1404,73 @@ export const lesson71: Lesson = {
             "Activities: $A=3$, $B=2$, $C=4$ (after $A$), $D=1$ (after $B$ and $C$). Find the critical path.",
           solution:
             "Path via $A,C,D$: $3+4+1=8$; via $B,D$: $2+1=3$ but $D$ waits for $C$ so total still $8$. Critical path $A\\to C\\to D$, duration $8$ days.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-1.5, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "point",
+                at: [0, 1.5],
+                label: "start",
+                labelOffset: [-0.9, 0.3],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 1.5],
+                  [1.3, 3.2],
+                  [2.6, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$A=3$",
+                labelOffset: [1.3, 3.6],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 1.5],
+                  [1.3, -0.2],
+                  [2.6, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$B=2$",
+                labelOffset: [1.3, -0.7],
+              },
+              { t: "point", at: [2.6, 1.5], labelOffset: [0, 0.5] },
+              {
+                t: "curve",
+                points: [
+                  [2.6, 1.5],
+                  [3.9, 3.2],
+                  [5.2, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$C=4$",
+                labelOffset: [3.9, 3.6],
+              },
+              {
+                t: "segment",
+                from: [5.2, 1.5],
+                to: [5.2, 0],
+                arrow: true,
+                label: "$D=1$",
+                labelOffset: [0.6, -0.5],
+              },
+              {
+                t: "point",
+                at: [5.2, 0],
+                label: "end",
+                labelOffset: [0.7, -0.2],
+              },
+            ],
+            caption:
+              "The longest route is $A\\to C\\to D$ with total duration $3+4+1=8$ days — the critical path.",
+          },
         },
       },
       questions: [
@@ -866,6 +1704,225 @@ export const lesson71: Lesson = {
             ],
             examinerNote:
               "Accept any reasonable simulation; the theoretical probability is $\\frac13$.",
+          },
+        },
+        {
+          id: "edial-maths-u7-cp-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows an activity network. The numbers on the arcs are the activity durations in days. Find the minimum time needed to complete the project.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-1.5, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "point",
+                at: [0, 1.5],
+                label: "start",
+                labelOffset: [-0.9, 0.3],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 1.5],
+                  [1.3, 3.2],
+                  [2.6, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$A=3$",
+                labelOffset: [1.3, 3.6],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 1.5],
+                  [1.3, -0.2],
+                  [2.6, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$B=6$",
+                labelOffset: [1.3, -0.7],
+              },
+              { t: "point", at: [2.6, 1.5], labelOffset: [0, 0.5] },
+              {
+                t: "curve",
+                points: [
+                  [2.6, 1.5],
+                  [3.9, 3.2],
+                  [5.2, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$C=4$",
+                labelOffset: [3.9, 3.6],
+              },
+              {
+                t: "curve",
+                points: [
+                  [2.6, 1.5],
+                  [3.9, -0.2],
+                  [5.2, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$D=2$",
+                labelOffset: [3.9, -0.7],
+              },
+              {
+                t: "point",
+                at: [5.2, 1.5],
+                label: "end",
+                labelOffset: [0.7, 0.3],
+              },
+            ],
+            caption:
+              "Activities $A$ and $B$ must both finish before $C$ and $D$ can begin; the project ends when the longest route finishes.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "duration", answer: 10, unit: "days" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Project duration",
+                statement:
+                  "The project duration is the length of the longest path through the network (the critical path).",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The first stage takes $\\max(3,6)=6$ days (activity $B$); the second stage takes $\\max(4,2)=4$ days (activity $C$).",
+                working: "6+4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Project duration $=6+4=10$ days via $B$ then $C$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$10$ days",
+            commonErrors: [
+              "Adding all durations $3+6+4+2=15$ — only the longest route counts.",
+              "Adding $3+4=7$, using the shorter first-stage activity instead of the maximum.",
+            ],
+          },
+        },
+        {
+          id: "edial-maths-u7-cp-q6",
+          difficulty: "challenge",
+          totalMarks: 1,
+          stem: "The diagram shows an activity network with durations in days. Which route is the critical path?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-1.5, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "point",
+                at: [0, 1.5],
+                label: "start",
+                labelOffset: [-0.9, 0.3],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 1.5],
+                  [1.3, 3.2],
+                  [2.6, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$A=2$",
+                labelOffset: [1.3, 3.6],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 1.5],
+                  [1.3, -0.2],
+                  [2.6, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$B=6$",
+                labelOffset: [1.3, -0.7],
+              },
+              { t: "point", at: [2.6, 1.5], labelOffset: [0, 0.5] },
+              {
+                t: "curve",
+                points: [
+                  [2.6, 1.5],
+                  [3.9, 3.2],
+                  [5.2, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$C=3$",
+                labelOffset: [3.9, 3.6],
+              },
+              {
+                t: "curve",
+                points: [
+                  [2.6, 1.5],
+                  [3.9, -0.2],
+                  [5.2, 1.5],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "$D=1$",
+                labelOffset: [3.9, -0.7],
+              },
+              {
+                t: "point",
+                at: [5.2, 1.5],
+                label: "end",
+                labelOffset: [0.7, 0.3],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$A$ then $C$" },
+              { id: "b", text: "$B$ then $C$" },
+              { id: "c", text: "$B$ then $D$" },
+              { id: "d", text: "$A$ then $D$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Critical path",
+                statement:
+                  "The critical path is the longest route through the network: $\\max(2,6)+\\max(3,1)=6+3=9$ days via $B$ then $C$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Compare the four routes: $A+C=5$, $B+C=9$, $B+D=7$, $A+D=3$ days.",
+                working: "5,\\ 9,\\ 7,\\ 3",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $B$ then $C$ ($9$ days)",
+            commonErrors: [
+              "Choosing $B$ then $D$ — $D$ is shorter than $C$.",
+              "Choosing $A$ because it comes first — its duration is shorter than $B$'s.",
+            ],
           },
         },
       ],

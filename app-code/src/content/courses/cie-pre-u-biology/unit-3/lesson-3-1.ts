@@ -1,4 +1,14 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  activeTransportFigure,
+  cellCycleFigure,
+  diffusionFigure,
+  membraneFigure,
+  osmosisFigure,
+  processFigure,
+  replicatedChromosomeFigure,
+} from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "cipub-u3-lesson-3-1",
@@ -71,14 +81,17 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Membrane structure",
+            figure: membraneFigure(),
             body: "**Fluid mosaic model**: phospholipid bilayer with embedded proteins — membrane is fluid (components move) and mosaic (proteins scattered). **Phospholipids**: hydrophilic heads, hydrophobic tails — form bilayer. **Proteins**: channel proteins (pores), carrier proteins (transport), glycoproteins (recognition). **Cholesterol**: stabilises membrane, affects fluidity.",
           },
           {
             heading: "Passive transport",
+            figure: diffusionFigure(),
             body: "**Diffusion**: net movement from high to low concentration — no energy needed. Factors: concentration gradient, temperature, surface area, distance. **Osmosis**: diffusion of water across partially permeable membrane — from high water potential to low. **Facilitated diffusion**: uses channel/carrier proteins — still passive (no ATP).",
           },
           {
             heading: "Active and bulk transport",
+            figure: activeTransportFigure(),
             body: "**Active transport**: movement against concentration gradient — needs ATP and carrier proteins. Example: sodium-potassium pump, mineral uptake in roots. **Endocytosis**: membrane engulfs material — phagocytosis (solids), pinocytosis (liquids). **Exocytosis**: vesicle fuses with membrane to release contents — secretion, neurotransmitters.",
           },
         ],
@@ -102,6 +115,9 @@ export const lesson31: Lesson = {
         ],
         workedExample: {
           problem: "Why does active transport need ATP?",
+          figure: activeTransportFigure(
+            "Carrier protein pumps solute against its gradient using ATP",
+          ),
           solution:
             "Moving against concentration gradient requires energy — ATP powers carrier proteins.",
         },
@@ -1048,6 +1064,9 @@ export const lesson31: Lesson = {
         },
         {
           id: "cipub-u3-mem-q29",
+          figure: osmosisFigure(
+            "Red blood cell in distilled water — water enters by osmosis",
+          ),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A red blood cell is placed in distilled water. Predict and explain what happens.",
@@ -1117,6 +1136,53 @@ export const lesson31: Lesson = {
             finalAnswer: "Phago = solids; pino = liquids.",
           },
         },
+        {
+          id: "cipub-u3-mem-q31",
+          figure: membraneFigure({
+            caption:
+              "Fluid mosaic membrane — transport proteins span the bilayer",
+          }),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The diagram shows the fluid mosaic model of the plasma membrane. (a) Label the phospholipid bilayer, a channel protein and a carrier protein. (b) Explain why the membrane is described as 'fluid'. (c) A red blood cell is placed in distilled water and bursts. Identify which transport process occurred and explain the mechanism.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fluid mosaic model",
+                statement:
+                  "Phospholipid bilayer with embedded proteins; lipids and proteins can move laterally.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Phospholipid bilayer = two layers of phospholipids; channel protein = pore allowing passive diffusion; carrier protein = binds and translocates specific molecules.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Phospholipids and proteins move laterally within the bilayer (fluidity), influenced by temperature and cholesterol content.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Osmosis — water moved by osmosis down its water potential gradient into the hypotonic cell, causing it to swell and burst (haemolysis).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) bilayer/channel/carrier labelled; (b) lateral movement of components; (c) osmosis → haemolysis.",
+            commonErrors: ["Saying 'diffusion of water' instead of osmosis."],
+          },
+        },
       ],
     },
     {
@@ -1127,14 +1193,43 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "The cell cycle",
+            figure: cellCycleFigure(),
             body: "**Interphase**: G1 (growth), S (DNA replication), G2 (preparation). **Mitosis**: nuclear division — prophase, metaphase, anaphase, telophase. **Cytokinesis**: cytoplasm divides. Cell cycle is tightly controlled — checkpoints prevent errors.",
           },
           {
             heading: "Mitosis stages",
+            figure: replicatedChromosomeFigure(
+              "Replicated chromosome — sister chromatids joined at the centromere",
+            ),
             body: "**Prophase**: chromosomes condense, nuclear envelope breaks, spindle forms. **Metaphase**: chromosomes align at equator (metaphase plate), spindle fibres attach to centromeres. **Anaphase**: sister chromatids separate, pulled to opposite poles. **Telophase**: nuclear envelopes reform, chromosomes decondense. **Cytokinesis**: cell splits into two identical daughter cells.",
           },
           {
             heading: "Meiosis and significance",
+            figure: processFigure(
+              [
+                {
+                  title: "Prophase I",
+                  subtitle: "crossing over between homologous chromatids",
+                  icon: "repeat",
+                },
+                {
+                  title: "Metaphase I",
+                  subtitle: "homologous pairs align randomly",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Anaphase I",
+                  subtitle: "homologous chromosomes separate",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Meiosis II",
+                  subtitle: "sister chromatids separate → 4 haploid cells",
+                  icon: "check-circle",
+                },
+              ],
+              { caption: "Meiosis I and II generate variation" },
+            ),
             body: "**Meiosis**: two divisions (Meiosis I and II) producing four haploid cells. **Meiosis I**: homologous chromosomes separate — crossing over creates variation. **Meiosis II**: sister chromatids separate — like mitosis. Significance: produces gametes for sexual reproduction — genetic variation through independent assortment and crossing over.",
           },
         ],
@@ -1158,6 +1253,26 @@ export const lesson31: Lesson = {
         ],
         workedExample: {
           problem: "Why does meiosis produce variation?",
+          figure: processFigure(
+            [
+              {
+                title: "Crossing over",
+                subtitle: "prophase I — segments exchanged",
+                icon: "repeat",
+              },
+              {
+                title: "Independent assortment",
+                subtitle: "metaphase I — random orientation",
+                icon: "git-branch",
+              },
+              {
+                title: "Random fertilisation",
+                subtitle: "unique gamete combinations",
+                icon: "check-circle",
+              },
+            ],
+            { caption: "Sources of variation in meiosis" },
+          ),
           solution:
             "Crossing over exchanges genetic material; independent assortment shuffles chromosomes — produces unique gametes.",
         },
@@ -1898,6 +2013,14 @@ export const lesson31: Lesson = {
         },
         {
           id: "cipub-u3-div-q23",
+          figure: acctTable(
+            ["Cell type", "Chromosome number"],
+            [
+              ["Body cell (diploid, 2n)", "8"],
+              ["Gamete (haploid, n)", "?"],
+            ],
+            { caption: "Chromosome numbers before and after meiosis" },
+          ),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A species has 2n=8. How many chromosomes in gametes? Explain.",
@@ -2166,6 +2289,67 @@ export const lesson31: Lesson = {
               },
             ],
             finalAnswer: "Abnormal chromosome numbers → genetic disorders.",
+          },
+        },
+        {
+          id: "cipub-u3-div-q31",
+          figure: acctTable(
+            ["Organism", "Diploid number 2n", "Gamete number n"],
+            [
+              ["Fruit fly", "8", "4"],
+              ["Human", "46", "23"],
+              ["Bread wheat", "42", "21"],
+            ],
+            { caption: "Diploid and haploid chromosome numbers" },
+          ),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table lists the diploid chromosome number (2n) of three species. (a) State the haploid chromosome number (n) in the gametes of each species. (b) Explain why gametes must be haploid for sexual reproduction to maintain the species' chromosome number. (c) State one way meiosis generates genetic variation between gametes of the same individual.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Haploid gametes",
+                statement:
+                  "Meiosis halves the chromosome number so fertilisation restores the diploid number.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Gametes are haploid: n = 2n ÷ 2 → fruit fly n = 4, human n = 23, wheat n = 21.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Two haploid gametes fuse at fertilisation, restoring the diploid (2n) chromosome number in the zygote.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "If gametes were diploid, each generation would double the chromosome number — the species' karyotype would not be maintained.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Independent assortment of chromosomes at metaphase I or crossing over during prophase I produces genetically different gametes.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) n = 4, 23, 21; (b) fertilisation restores 2n; (c) independent assortment / crossing over.",
+            commonErrors: [
+              "Quoting 2n as the gamete number — meiosis halves the chromosome number.",
+            ],
           },
         },
       ],

@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  annihilationFigure,
+  compareTables,
+  gasContainerFigure,
+  heatEngineFigure,
+  pvDiagram,
+} from "../figures.ts";
 
 export const lesson51: Lesson = {
   id: "edialphys-u5-lesson-5-1",
@@ -47,14 +55,26 @@ export const lesson51: Lesson = {
         sections: [
           {
             heading: "Ideal gas and gas laws",
+            figure: gasContainerFigure({
+              caption:
+                "Gas particles collide elastically with the walls; $p$ is the force per unit area they exert.",
+            }),
             body: "For an ideal gas, pV = nRT where p is pressure, V is volume, n is amount of substance, T is absolute temperature and R = 8.31 J K⁻¹ mol⁻¹. At constant temperature pV is constant (Boyle's law); at constant pressure V/T is constant; at constant volume p/T is constant. Temperature must be in kelvin.",
           },
           {
             heading: "First law of thermodynamics",
+            figure: pvDiagram({
+              caption:
+                "On a p–V diagram the area under the curve is the work done by the gas; $\\Delta U = Q - W$.",
+            }),
             body: "ΔU = Q − W, where ΔU is change in internal energy, Q is heat supplied to the system and W is work done by the system. In an isothermal process ΔU = 0 so Q = W. In an adiabatic process Q = 0 so ΔU = −W. On a p–V diagram the area under the curve gives work done.",
           },
           {
             heading: "Heat engines and entropy",
+            figure: heatEngineFigure({
+              caption:
+                "A heat engine takes heat $Q_H$ from a hot reservoir, does work $W$ and rejects heat $Q_C$ to a cold reservoir.",
+            }),
             body: "A heat engine converts internal energy into mechanical work but cannot be 100% efficient; some heat is always rejected to a cold reservoir. Entropy is a measure of disorder: processes that spread energy are irreversible.",
           },
         ],
@@ -66,6 +86,18 @@ export const lesson51: Lesson = {
         workedExample: {
           problem:
             "Calculate the pressure of 2.0 mol of ideal gas at 300 K occupying 0.050 m³.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Amount of gas", "$n$", "$2.0\\ \\text{mol}$"],
+              ["Temperature", "$T$", "$300\\ \\text{K}$"],
+              ["Volume", "$V$", "$0.050\\ \\text{m}^3$"],
+              ["Gas constant", "$R$", "$8.31\\ \\text{J K}^{-1}\\text{mol}^{-1}$"],
+            ],
+            {
+              caption: "$p = \\dfrac{nRT}{V}$",
+            },
+          ),
           solution:
             "p = nRT/V = (2.0 × 8.31 × 300)/0.050 = 99720 Pa ≈ 1.0 × 10⁵ Pa.",
         },
@@ -106,6 +138,18 @@ export const lesson51: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Calculate the pressure exerted by 0.50 mol of ideal gas at 288 K in a volume of 0.020 m³.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Amount of gas", "$n$", "$0.50\\ \\text{mol}$"],
+              ["Temperature", "$T$", "$288\\ \\text{K}$"],
+              ["Volume", "$V$", "$0.020\\ \\text{m}^3$"],
+              ["Gas constant", "$R$", "$8.31\\ \\text{J K}^{-1}\\text{mol}^{-1}$"],
+            ],
+            {
+              caption: "$p = \\dfrac{nRT}{V}$",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -303,14 +347,54 @@ export const lesson51: Lesson = {
         sections: [
           {
             heading: "Photons and the photoelectric effect",
+            figure: acctTable(
+              ["Quantity", "Relation"],
+              [
+                ["Photon energy", "$E = hf = hc/\\lambda$"],
+                ["Work function", "$\\phi$ — minimum energy to release an electron"],
+                ["Maximum KE", "$KE_{max} = hf - \\phi$"],
+                ["Threshold", "$hf = \\phi$ at the threshold frequency"],
+              ],
+              {
+                caption:
+                  "One photon ejects at most one electron; intensity changes photon count, not energy.",
+              },
+            ),
             body: "Light behaves as photons of energy E = hf = hc/λ. In the photoelectric effect a photon ejects an electron only if its energy exceeds the work function φ; the maximum kinetic energy is KE_max = hf − φ. Increasing intensity adds more photons but does not change the maximum KE or the threshold frequency.",
           },
           {
             heading: "Wave–particle duality",
+            figure: annihilationFigure({
+              caption:
+                "Pair production: a photon of at least 1.02 MeV creates an electron–positron pair; they later annihilate into photons.",
+            }),
             body: "Electrons and other particles have wavelength λ = h/mv (de Broglie). Pair production creates an electron–positron pair from a photon of at least 1.02 MeV; annihilation produces two photons.",
           },
           {
             heading: "Evidence for the photon model",
+            figure: compareTables(
+              {
+                title: "Wave evidence",
+                columns: ["Phenomenon", "Shows"],
+                rows: [
+                  ["Interference", "Light combines like waves"],
+                  ["Diffraction", "Light spreads around edges"],
+                ],
+              },
+              {
+                title: "Particle evidence",
+                columns: ["Phenomenon", "Shows"],
+                rows: [
+                  ["Photoelectric effect", "Energy arrives in quanta $hf$"],
+                  ["Pair production", "Photon converts to $e^- + e^+$"],
+                  ["Compton scattering", "Photon scatters like a particle"],
+                ],
+              },
+              {
+                caption:
+                  "Light shows both wave and particle behaviour — wave–particle duality.",
+              },
+            ),
             body: "The photoelectric effect, Compton scattering and pair production support the particle nature of light, while interference and diffraction support its wave nature.",
           },
         ],
@@ -321,6 +405,17 @@ export const lesson51: Lesson = {
         ],
         workedExample: {
           problem: "Calculate the energy of a photon of wavelength 500 nm.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Wavelength", "$\\lambda$", "$500\\ \\text{nm} = 5.00 \\times 10^{-7}\\ \\text{m}$"],
+              ["Planck constant", "$h$", "$6.63 \\times 10^{-34}\\ \\text{J s}$"],
+              ["Speed of light", "$c$", "$3.00 \\times 10^{8}\\ \\text{m/s}$"],
+            ],
+            {
+              caption: "$E = \\dfrac{hc}{\\lambda}$",
+            },
+          ),
           solution:
             "E = hc/λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸)/(500 × 10⁻⁹) = 3.98 × 10⁻¹⁹ J.",
         },
@@ -365,6 +460,17 @@ export const lesson51: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Calculate the energy of a photon of wavelength 400 nm.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Wavelength", "$\\lambda$", "$400\\ \\text{nm} = 4.00 \\times 10^{-7}\\ \\text{m}$"],
+              ["Planck constant", "$h$", "$6.63 \\times 10^{-34}\\ \\text{J s}$"],
+              ["Speed of light", "$c$", "$3.00 \\times 10^{8}\\ \\text{m/s}$"],
+            ],
+            {
+              caption: "$E = \\dfrac{hc}{\\lambda}$",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -449,6 +555,18 @@ export const lesson51: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "A gamma-ray photon interacts with matter near a heavy nucleus.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Photon energy", "$E$", "$1.5\\ \\text{MeV}$"],
+              ["Electron rest energy", "$m_ec^2$", "$0.511\\ \\text{MeV}$"],
+              ["Planck constant", "$h$", "$6.63 \\times 10^{-34}\\ \\text{J s}$"],
+              ["Speed of light", "$c$", "$3.00 \\times 10^{8}\\ \\text{m/s}$"],
+            ],
+            {
+              caption: "Pair production needs $E \\geq 2m_ec^2 \\approx 1.02\\ \\text{MeV}$.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -549,6 +667,80 @@ export const lesson51: Lesson = {
             finalAnswer:
               "1.02 MeV; λ ≈ 8.3 × 10⁻¹³ m; λ = h/mv with diffraction evidence",
             commonErrors: ["Using 0.511 MeV as the pair-production threshold."],
+          },
+        },
+        {
+          id: "edialphys-u5-radiation-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows data for a metal surface in the photoelectric effect. (a) Calculate the maximum kinetic energy of the emitted electrons when light of wavelength $250\\ \\text{nm}$ is incident on the metal. (b) Calculate the threshold frequency of the metal.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Work function", "$\\phi$", "$2.30\\ \\text{eV}$"],
+              ["Incident wavelength", "$\\lambda$", "$250\\ \\text{nm}$"],
+              ["Planck constant", "$h$", "$6.63 \\times 10^{-34}\\ \\text{J s}$"],
+              ["Speed of light", "$c$", "$3.00 \\times 10^{8}\\ \\text{m/s}$"],
+              ["Electron charge", "$e$", "$1.60 \\times 10^{-19}\\ \\text{C}$"],
+            ],
+            {
+              caption:
+                "$KE_{max} = hf - \\phi$ and threshold frequency $f_0 = \\phi/h$.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "(a) Maximum KE", answer: 2.67, tolerance: 0.05, unit: "eV" },
+              { label: "(b) Threshold frequency", answer: 5.55e14, tolerance: 0.05e14, unit: "Hz" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Photoelectric equation",
+                statement: "$KE_{max} = hf - \\phi$; $f_0 = \\phi/h$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Photon energy: $E = hc/\\lambda = 6.63\\times10^{-34} \\times 3.00\\times10^{8} / 2.50\\times10^{-7} = 7.96\\times10^{-19}$ J $= 4.97$ eV.",
+                working:
+                  "E = \\frac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{2.50 \\times 10^{-7}} = 7.96 \\times 10^{-19}\\ \\text{J} = 4.97\\ \\text{eV}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Maximum kinetic energy = photon energy − work function.",
+                working: "KE_{max} = 4.97 - 2.30 = 2.67\\ \\text{eV}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "At threshold $hf_0 = \\phi$, so $f_0 = \\phi/h$ with $\\phi = 2.30 \\times 1.60 \\times 10^{-19}$ J.",
+                working:
+                  "f_0 = \\frac{2.30 \\times 1.60 \\times 10^{-19}}{6.63 \\times 10^{-34}}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Threshold frequency.",
+                working: "f_0 = 5.55 \\times 10^{14}\\ \\text{Hz}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) 2.67 eV (b) 5.55 × 10¹⁴ Hz",
+            commonErrors: [
+              "Adding the work function instead of subtracting it.",
+            ],
           },
         },
       ],

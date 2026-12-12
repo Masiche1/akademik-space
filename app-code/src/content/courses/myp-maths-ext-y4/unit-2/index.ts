@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "mypme4-u2",
   code: "2",
   title: "Functions",
-  description: "Apply transformations of function graphs, find composite and inverse functions, and use functions to model real-life situations.",
+  description:
+    "Apply transformations of function graphs, find composite and inverse functions, and use functions to model real-life situations.",
   lessons: [lesson21, lesson22, lesson23],
 };

@@ -347,6 +347,58 @@ export const exam22: Lesson = {
             commonErrors: ["Adding denominators instead of multiplying them."],
           },
         },
+        {
+          id: "edpm6-u2-x2-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows distances on a map and the real distances they represent. A town is 5 cm from the city on the map. What is the real distance?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Map scale",
+                columns: ["Map distance (cm)", "Real distance (km)"],
+                rows: [
+                  ["1", "4"],
+                  ["2", "8"],
+                  ["3", "12"],
+                  ["4", "16"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Distance", answer: 20, unit: "km" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Scale",
+                statement: "Real distance = map distance × 4 km per cm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the table, each cm on the map represents 4 km.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "5 cm × 4 km = 20 km.",
+                working: "5 × 4 = 20",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "20 km",
+            commonErrors: [
+              "Multiplying 5 × 5 (using the map distance as the scale) — the scale is 4 km per cm.",
+            ],
+          },
+        },
       ],
     },
   ],

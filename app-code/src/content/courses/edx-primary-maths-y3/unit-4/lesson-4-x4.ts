@@ -337,6 +337,86 @@ export const exam44: Lesson = {
             finalAnswer: "4/10",
           },
         },
+        {
+          id: "edpm3-u4-x4-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The timeline shows when a bus leaves and arrives. How long is the journey?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 13], y: [-2, 4] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [12, 0],
+                ],
+              },
+              { t: "label", at: [0, -0.8], text: "9:00", offset: [0, -0.3] },
+              { t: "label", at: [6, -0.8], text: "10:00", offset: [0, -0.3] },
+              { t: "label", at: [12, -0.8], text: "11:00", offset: [0, -0.3] },
+              {
+                t: "point",
+                at: [1.5, 0],
+                label: "9:15",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [10, 0],
+                label: "10:40",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [1.5, 0.5],
+                  [5.75, 1.5],
+                  [10, 0.5],
+                ],
+                label: "?",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1 hour 25 minutes" },
+              { id: "b", text: "1 hour 45 minutes" },
+              { id: "c", text: "2 hours 5 minutes" },
+              { id: "d", text: "85 minutes" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Duration",
+                statement:
+                  "9:15 → 10:00 is 45 min; 10:00 → 10:40 is 40 min; total 85 min.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "45 + 40 = 85 minutes = 1 hour 25 minutes.",
+                working: "1h 25min",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 1 hour 25 minutes.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** 1 hour 25 minutes",
+            commonErrors: [
+              "Reading the clock positions directly instead of finding the difference.",
+            ],
+          },
+        },
       ],
     },
   ],

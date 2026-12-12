@@ -9,7 +9,8 @@ export const satPracticeStrategy: Course = {
   shortTitle: "SAT Prep",
   grade: "11-12",
   framework: "College Board SAT",
-  description: "Test-day strategy, time management, question-type tactics, and score interpretation for the digital SAT — Reading & Writing and Math.",
+  description:
+    "Test-day strategy, time management, question-type tactics, and score interpretation for the digital SAT — Reading & Writing and Math.",
   units: [unit1, unit2, unit3],
   sat: { section: "practice" },
 };

@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "pyppe-u1",
   code: "1",
   title: "Identity, Interactions and Wellbeing",
-  description: "Develop self-awareness, emotional literacy, respectful relationships, intercultural understanding and everyday wellbeing.",
+  description:
+    "Develop self-awareness, emotional literacy, respectful relationships, intercultural understanding and everyday wellbeing.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -14,7 +14,8 @@ export const usMathG2: Course = {
   shortTitle: "Math G2",
   grade: "Grade 2",
   framework: "Common Core State Standards for Mathematics",
-  description: "Understand place value to 1000, add and subtract within 1000, solve word problems, measure and estimate length, work with time and money, and explore shapes.",
+  description:
+    "Understand place value to 1000, add and subtract within 1000, solve word problems, measure and estimate length, work with time and money, and explore shapes.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "math", grade: 2 },
 };

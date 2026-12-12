@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  bohrFigure,
+  ionicLatticeFigure,
+  ballStickFigure,
+  metallicFigure,
+  diamondFigure,
+  compareTables,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "cipuc-u3-lesson-3-1",
@@ -69,14 +78,46 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Atomic structure",
+            figure: bohrFigure({
+              symbol: "Na",
+              shells: [2, 8, 1],
+              caption:
+                "Sodium atom: 11 protons in the nucleus, 11 electrons in shells (2,8,1). Atomic number Z = protons; mass number A = protons + neutrons.",
+            }),
             body: "**Atom**: nucleus (protons + neutrons) surrounded by electrons. **Proton**: positive, mass 1, in nucleus. **Neutron**: neutral, mass 1, in nucleus. **Electron**: negative, mass ~0, in shells. **Atomic number (Z)**: number of protons — defines element. **Mass number (A)**: protons + neutrons.",
           },
           {
             heading: "Electron configuration",
+            figure: acctTable(
+              ["Shell", "Name", "Max electrons", "Subshells"],
+              [
+                ["K (n=1)", "first", "2", "s²"],
+                ["L (n=2)", "second", "8", "s²p⁶"],
+                ["M (n=3)", "third", "8 or 18", "s²p⁶d¹⁰"],
+                ["N (n=4)", "fourth", "18 or 32", "s²p⁶d¹⁰f¹⁴"],
+              ],
+              {
+                title: "Electron shells and subshells",
+                caption:
+                  "Shell capacities 2,8,8,18 give the 2,8,1 notation — e.g. Na = 2,8,1 has one valence electron.",
+              },
+            ),
             body: "Electrons fill shells: 2, 8, 8, 18... **Shells**: K(2), L(8), M(8 or 18), N(18 or 32). **Valence electrons**: outer shell — determines chemical properties. **Subshells**: s(2), p(6), d(10), f(14). Configuration written as e.g., Na: 1s² 2s² 2p⁶ 3s¹ or 2,8,1.",
           },
           {
             heading: "Isotopes and relative atomic mass",
+            figure: acctTable(
+              ["Isotope", "Mass number", "Abundance (%)"],
+              [
+                ["³⁵Cl", "35", "75"],
+                ["³⁷Cl", "37", "25"],
+              ],
+              {
+                title: "Chlorine isotopes",
+                caption:
+                  "RAM = Σ(mass × abundance)/100 = (35×75 + 37×25)/100 = 35.5 — same Z, different A.",
+              },
+            ),
             body: "**Isotopes**: same protons, different neutrons — same chemical properties, different mass. **RAM**: weighted average of isotope masses. Calculation: (isotope1% × mass1 + isotope2% × mass2) / 100. Isotopes have same atomic number but different mass numbers.",
           },
         ],
@@ -100,6 +141,17 @@ export const lesson31: Lesson = {
         ],
         workedExample: {
           problem: "Calculate RAM of chlorine: 75% ³⁵Cl, 25% ³⁷Cl.",
+          figure: acctTable(
+            ["Isotope", "Mass", "Abundance (%)", "Contribution"],
+            [
+              ["³⁵Cl", "35", "75", "2625"],
+              ["³⁷Cl", "37", "25", "925"],
+            ],
+            {
+              title: "RAM calculation",
+              caption: "RAM = (2625 + 925)/100 = 35.5.",
+            },
+          ),
           solution: "(75 × 35 + 25 × 37) / 100 = (2625 + 925) / 100 = 35.5.",
         },
       },
@@ -751,6 +803,17 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate RAM of boron: 20% ¹⁰B, 80% ¹¹B.",
+          figure: acctTable(
+            ["Isotope", "Mass number", "Abundance (%)"],
+            [
+              ["¹⁰B", "10", "20"],
+              ["¹¹B", "11", "80"],
+            ],
+            {
+              title: "Boron isotopes",
+              caption: "RAM = Σ(mass × abundance)/100.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1003,14 +1066,39 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Ionic bonding",
+            figure: ionicLatticeFigure({
+              cation: "Na⁺",
+              anion: "Cl⁻",
+              caption:
+                "Ionic lattice: Na⁺ and Cl⁻ ions held by electrostatic attraction in all directions — explains high mp and conduction when ions are mobile (molten/aqueous).",
+            }),
             body: "**Ionic bond**: electrostatic attraction between oppositely charged ions. **Formation**: metal loses electrons (cation), non-metal gains (anion). **Properties**: high melting points, conduct electricity when molten/dissolved, brittle, soluble in water. **Examples**: NaCl, MgO, CaCO₃.",
           },
           {
             heading: "Covalent bonding",
+            figure: ballStickFigure({
+              atoms: [
+                { x: 160, y: 120, label: "O", fill: "#f43f5e", r: 18 },
+                { x: 110, y: 80, label: "H", fill: "#38bdf8", r: 12 },
+                { x: 210, y: 80, label: "H", fill: "#38bdf8", r: 12 },
+              ],
+              bonds: [
+                [0, 1],
+                [0, 2],
+              ],
+              width: 320,
+              height: 210,
+              caption:
+                "Covalent bonding: shared electron pairs — single (H–O–H), double or triple bonds. Simple molecules have low mp and do not conduct.",
+            }),
             body: "**Covalent bond**: shared electron pair between atoms. **Types**: single (1 pair), double (2 pairs), triple (3 pairs). **Properties**: low melting points, don't conduct electricity, insoluble in water (mostly), molecular substances. **Examples**: H₂, O₂, N₂, CO₂, CH₄.",
           },
           {
             heading: "Metallic bonding",
+            figure: metallicFigure({
+              caption:
+                "Metallic bonding: positive metal ions in a sea of delocalised electrons — the free electrons carry charge (conduction) and let ion layers slide (malleability).",
+            }),
             body: "**Metallic bond**: attraction between metal cations and delocalised electrons. **Properties**: conducts electricity/heat, malleable, ductile, high melting points. **Delocalised electrons**: free to move — allow conduction. **Examples**: all metals — Fe, Cu, Al, Na.",
           },
         ],
@@ -1035,6 +1123,30 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "Why does NaCl conduct electricity when dissolved but not solid?",
+          figure: compareTables(
+            {
+              title: "Solid NaCl",
+              columns: ["Feature", "Description"],
+              rows: [
+                ["Ion arrangement", "fixed lattice"],
+                ["Ion mobility", "none — ions cannot move"],
+                ["Conducts?", "No"],
+              ],
+            },
+            {
+              title: "Aqueous NaCl",
+              columns: ["Feature", "Description"],
+              rows: [
+                ["Ion arrangement", "ions free to move"],
+                ["Ion mobility", "mobile in solution"],
+                ["Conducts?", "Yes"],
+              ],
+            },
+            {
+              caption:
+                "Conduction needs mobile charge carriers — solid lattice ions are fixed; dissolved ions move freely.",
+            },
+          ),
           solution:
             "Ions can't move in solid — fixed lattice. Dissolved: ions free to move — conduct.",
         },
@@ -1720,6 +1832,30 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain why NaCl conducts electricity when dissolved but not solid.",
+          figure: compareTables(
+            {
+              title: "Solid NaCl",
+              columns: ["Feature", "Description"],
+              rows: [
+                ["Ion arrangement", "fixed lattice"],
+                ["Ion mobility", "none"],
+                ["Conducts?", "No"],
+              ],
+            },
+            {
+              title: "Dissolved NaCl",
+              columns: ["Feature", "Description"],
+              rows: [
+                ["Ion arrangement", "ions free to move"],
+                ["Ion mobility", "mobile in solution"],
+                ["Conducts?", "Yes"],
+              ],
+            },
+            {
+              caption:
+                "Mobile ions are needed to carry charge through the circuit.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1916,6 +2052,10 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain why diamond is hard but graphite is soft, despite both being carbon.",
+          figure: diamondFigure({
+            caption:
+              "Diamond: each carbon bonded to four others in a giant 3D covalent network — contrast with graphite's weakly held hexagonal layers.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1978,6 +2118,88 @@ export const lesson31: Lesson = {
               },
             ],
             finalAnswer: "Weak intermolecular attraction.",
+          },
+        },
+        {
+          id: "ciepuc-u3-bon-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure summarises the three types of bonding. (a) State which type has the lowest melting points and which type conducts electricity in the solid state. (b) Explain, in terms of particle arrangement, why ionic compounds are brittle while metals are malleable.",
+          figure: acctTable(
+            [
+              "Bonding type",
+              "Particles involved",
+              "Typical melting point",
+              "Conducts when?",
+            ],
+            [
+              [
+                "Ionic",
+                "oppositely charged ions",
+                "high",
+                "molten or aqueous only",
+              ],
+              ["Covalent (molecular)", "molecules", "low", "never"],
+              [
+                "Metallic",
+                "metal cations + delocalised electrons",
+                "high",
+                "solid and liquid",
+              ],
+            ],
+            {
+              title: "Bonding types compared",
+              caption:
+                "Read the table to answer part (a), then explain the properties using particle arrangement.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Bonding comparison",
+                statement:
+                  "Covalent molecular = lowest mp; metallic conducts in solid state (delocalised electrons).",
+              },
+              {
+                kind: "principle",
+                name: "Brittle vs malleable",
+                statement:
+                  "Ionic layers repel when shifted; metal electron sea lets layers slide without breaking attraction.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) Covalent molecular substances have the lowest melting points (weak intermolecular forces); only metallic bonding conducts in the solid state.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Ionic compounds are brittle: sliding one layer of ions over another brings like charges into alignment — strong repulsion splits the crystal.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "In metals the delocalised electron sea is not tied to particular ions, so layers of cations can slide past each other while remaining attracted — malleable and ductile.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclude: brittleness vs malleability follows from whether the bonding is directional/ion-specific or a mobile electron sea.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) covalent molecular lowest mp; metallic conducts solid (b) ionic layers repel when shifted → brittle; electron sea lets metal layers slide → malleable",
+            commonErrors: [
+              "Saying metals conduct because of ions — it is the delocalised electrons that carry charge.",
+            ],
           },
         },
       ],

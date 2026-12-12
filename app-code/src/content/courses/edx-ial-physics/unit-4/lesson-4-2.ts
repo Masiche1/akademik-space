@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  circularMotionFigure,
+  collisionFigure,
+  compareTables,
+  forceTimeGraph,
+  workAngleFigure,
+} from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "edialphys-u4-lesson-4-2",
@@ -38,14 +46,46 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Momentum and impulse",
+            figure: forceTimeGraph({
+              caption:
+                "The area under a force–time graph equals the impulse $F\\Delta t = \\Delta p$.",
+            }),
             body: "Momentum p = mv (kg m/s). Newton's second law in momentum form: F = Δp/Δt, so impulse FΔt equals change in momentum. An impulse–time graph's area gives impulse; a force–time graph's area also gives impulse. For a constant force F acting for time t on mass m from rest, final momentum p = Ft and v = Ft/m.",
           },
           {
             heading: "Conservation of momentum",
+            figure: collisionFigure({
+              caption:
+                "With no external force, total momentum before equals total momentum after — a vector sum.",
+            }),
             body: "In any interaction between two objects with no external force, total momentum is conserved: p_before = p_after. This applies to explosions (one object becomes two) and collisions alike. Momentum is a vector, so direction matters — use signs for opposite directions.",
           },
           {
             heading: "Collisions and energy",
+            figure: compareTables(
+              {
+                title: "Elastic collision",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Kinetic energy", "Conserved"],
+                  ["Momentum", "Conserved"],
+                  ["Examples", "Billiard balls, gas molecules"],
+                ],
+              },
+              {
+                title: "Inelastic collision",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Kinetic energy", "Some lost to heat, sound, deformation"],
+                  ["Momentum", "Always conserved"],
+                  ["Maximum KE loss", "Objects stick together"],
+                ],
+              },
+              {
+                caption:
+                  "Momentum is conserved in every collision; kinetic energy only in elastic ones.",
+              },
+            ),
             body: "In an elastic collision total kinetic energy is also conserved (billiard balls, gas molecules). In an inelastic collision some KE becomes heat, sound and deformation — maximum KE loss occurs when objects stick together (perfectly inelastic).",
           },
         ],
@@ -60,6 +100,18 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "A 0.50 kg trolley moving at 3.0 m/s collides with a stationary 0.25 kg trolley and they move together. Find the common velocity.",
+          figure: acctTable(
+            ["Object", "Mass / kg", "Velocity / m s⁻¹"],
+            [
+              ["Trolley 1 (before)", "0.50", "3.0"],
+              ["Trolley 2 (before)", "0.25", "0"],
+              ["Combined (after)", "0.75", "$v$"],
+            ],
+            {
+              caption:
+                "Conservation of momentum: $0.50 \\times 3.0 = 0.75v$.",
+            },
+          ),
           solution:
             "Conservation of momentum: 0.50 × 3.0 = (0.50 + 0.25)v, so v = 1.5/0.75 = 2.0 m/s.",
         },
@@ -100,6 +152,17 @@ export const lesson42: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A constant force of 60 N acts on a 1.5 kg mass initially at rest for 0.40 s. Calculate the final momentum of the mass.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Force", "$F$", "$60\\ \\text{N}$"],
+              ["Time for which it acts", "$\\Delta t$", "$0.40\\ \\text{s}$"],
+              ["Mass", "$m$", "$1.5\\ \\text{kg}$ (initially at rest)"],
+            ],
+            {
+              caption: "Impulse $F\\Delta t = \\Delta p$ — area under a force–time graph.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -185,6 +248,10 @@ export const lesson42: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "A 0.30 kg trolley moving at 4.0 m/s collides with a stationary 0.60 kg trolley. After the collision they move together at 1.33 m/s.",
+          figure: collisionFigure({
+            caption:
+              "Momentum is conserved: $0.30 \\times 4.0 = 0.90 \\times 1.33$.",
+          }),
           parts: [
             {
               label: "a",
@@ -296,14 +363,36 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Kinetic energy, work and power",
+            figure: workAngleFigure({
+              angleDeg: 30,
+              caption:
+                "Work done $W = Fs\\cos\\theta$; by the work–energy theorem $W = \\Delta KE$, and $KE = \\tfrac{1}{2}mv^2$.",
+            }),
             body: "Translational KE = ½mv². Work done by a force W = Fs cosθ; for motion along the force W = Fs. The work–energy theorem states net work done equals change in KE: W = ΔKE. Power P = W/t = Fv for constant force. Because KE ∝ v², doubling speed quadruples KE — so braking distance roughly quadruples.",
           },
           {
             heading: "Circular motion",
+            figure: circularMotionFigure({
+              caption:
+                "Centripetal force $F = mv^2/r$ points to the centre; velocity direction changes continuously.",
+            }),
             body: "An object in uniform circular motion has constant speed but changing velocity, so it accelerates toward the centre. The required centripetal force is F = mv²/r, provided by tension, friction, gravity or the normal reaction depending on the situation. No outward 'centrifugal force' acts on the object itself.",
           },
           {
             heading: "Banked tracks",
+            figure: acctTable(
+              ["Quantity", "Symbol", "Relation"],
+              [
+                ["Banking angle", "$\\theta$", "Angle of the track surface"],
+                ["Design speed", "$v$", "Speed needing no friction"],
+                ["Curve radius", "$r$", "Radius of the bend"],
+                ["Field relation", "—", "$\\tan\\theta = v^2/(rg)$"],
+              ],
+              {
+                caption:
+                  "Too slow → car slides down the bank; too fast → slides up.",
+              },
+            ),
             body: "On a banked curve the horizontal component of the normal reaction alone can supply the centripetal force, so no friction is needed at the design speed: tanθ = v²/(rg). If the car is too slow it slides down the bank; too fast and it slides up.",
           },
         ],
@@ -317,6 +406,17 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "A car of mass 900 kg travels around a bend of radius 60 m at 15 m/s. Calculate the centripetal force required.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Mass of car", "$m$", "$900\\ \\text{kg}$"],
+              ["Speed", "$v$", "$15\\ \\text{m/s}$"],
+              ["Radius of bend", "$r$", "$60\\ \\text{m}$"],
+            ],
+            {
+              caption: "Centripetal force $F = mv^2/r$.",
+            },
+          ),
           solution: "F = mv²/r = 900 × 15²/60 = 900 × 225/60 = 3375 N.",
         },
       },
@@ -356,6 +456,16 @@ export const lesson42: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Calculate the kinetic energy of a 1500 kg car travelling at 20 m/s.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Mass", "$m$", "$1500\\ \\text{kg}$"],
+              ["Speed", "$v$", "$20\\ \\text{m/s}$"],
+            ],
+            {
+              caption: "Kinetic energy $KE = \\tfrac{1}{2}mv^2$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "KE", answer: 300000, tolerance: 1, unit: "J" }],
@@ -435,6 +545,10 @@ export const lesson42: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "A car travels around a horizontal bend of radius 200 m.",
+          figure: circularMotionFigure({
+            caption:
+              "The required centripetal force is $F = mv^2/r$, supplied by friction or the banked normal reaction.",
+          }),
           parts: [
             {
               label: "a",
@@ -527,6 +641,63 @@ export const lesson42: Lesson = {
             finalAnswer:
               "F ≈ 3.1 × 10³ N; θ ≈ 17.7°; banking lets the normal reaction supply centripetal force",
             commonErrors: ["Using degrees inside tanθ without converting."],
+          },
+        },
+        {
+          id: "edialphys-u4-energy-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a banked bend of radius $r$ designed so that no friction is needed at speed $v$. Calculate the banking angle $\\theta$.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Design speed", "$v$", "$20\\ \\text{m/s}$"],
+              ["Radius of bend", "$r$", "$80\\ \\text{m}$"],
+              ["Gravitational field strength", "$g$", "$9.81\\ \\text{m/s}^2$"],
+            ],
+            {
+              caption:
+                "For the frictionless design speed, $\\tan\\theta = v^2/(rg)$.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Banking angle", answer: 27, tolerance: 0.5, unit: "°" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Banked track",
+                statement: "$\\tan\\theta = v^2/(rg)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Substitute into $\\tan\\theta = v^2/(rg)$.",
+                working: "\\tan\\theta = \\frac{20^2}{9.81 \\times 80} = \\frac{400}{784.8}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the tangent.",
+                working: "\\tan\\theta = 0.510",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Take the inverse tangent.",
+                working: "\\theta = \\tan^{-1}(0.510) = 27.0^\\circ",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\theta \\approx 27^\\circ$",
+            commonErrors: [
+              "Forgetting the inverse tangent — reporting $\\tan\\theta$ as $\\theta$.",
+            ],
           },
         },
       ],

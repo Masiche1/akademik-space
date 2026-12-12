@@ -420,8 +420,7 @@ export const lesson111: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Open-ended answers reveal reasoning and nuance.",
+                reasoning: "Open-ended answers reveal reasoning and nuance.",
                 marks: 1,
                 markCode: "M",
               },
@@ -472,7 +471,8 @@ export const lesson111: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Neutral wording, piloting, representative sample, triangulation",
+            finalAnswer:
+              "Neutral wording, piloting, representative sample, triangulation",
           },
         },
         {
@@ -603,12 +603,14 @@ export const lesson111: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Mixed method: survey all year group + few interviews.",
+                reasoning:
+                  "Mixed method: survey all year group + few interviews.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Representative random sample; clear neutral questions.",
+                reasoning:
+                  "Representative random sample; clear neutral questions.",
                 marks: 1,
                 markCode: "M",
               },

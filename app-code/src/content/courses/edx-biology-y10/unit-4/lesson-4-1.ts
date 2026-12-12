@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "ebi10-u4-lesson-4-1",
@@ -35,10 +40,34 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Preparing slides",
+            figure: processFigure(
+              [
+                { title: "Place thin specimen on slide", subtitle: "Thin sections let light pass through", icon: "microscope" },
+                { title: "Add stain", subtitle: "Methylene blue for cells; iodine for starch", icon: "flask" },
+                { title: "Lower coverslip at 45°", subtitle: "Pushes air out to avoid bubbles", icon: "check-circle" },
+                { title: "Focus: low power → fine → high power → fine only", subtitle: "Never coarse focus on high power", icon: "arrow-right" },
+              ],
+              {
+                caption: "Correct order for preparing a slide and focusing the microscope",
+              },
+            ),
             body: "Place thin specimen on slide → add stain (methylene blue for cells, iodine for starch) → lower coverslip at 45° to avoid air bubbles → blot excess liquid. **Thin sections** essential — thick specimens block light.\n\n**Focus order**: low power first (×4-×10) → centre specimen → fine focus → switch to high power (×40) → fine focus ONLY (coarse damages slide). Never use coarse focus on high power.",
           },
           {
             heading: "Measurements and drawing",
+            figure: acctTable(
+              ["Problem seen", "Likely cause", "How to fix it"],
+              [
+                ["Air bubbles under coverslip", "Coverslip lowered too quickly or flat", "Lower at 45° slowly; add stain first"],
+                ["Specimen too dark / no detail", "Section too thick", "Cut a thinner section"],
+                ["Poor contrast", "Wrong or no stain", "Choose an appropriate stain"],
+                ["Blurry image after objective change", "Used coarse focus on high power", "Use fine focus only on high power"],
+              ],
+              {
+                title: "Common microscopy problems and their fixes",
+                caption: "Magnification = image size ÷ actual size",
+              },
+            ),
             body: "**Magnification** = image size ÷ actual size. Measure with eyepiece graticule calibrated against stage micrometer. **Scale drawings**: measure specimen, multiply by magnification, draw proportional diagram with labels and scale bar.\n\n**Errors**: bubbles (lower coverslip slowly), thick specimens (section thinner), wrong stain (choose appropriate), dirty lens (use lens paper only). Store microscope with lowest power objective engaged.",
           },
         ],
@@ -56,6 +85,18 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "Cell measures 0.05 mm actual, image is 5 mm. Magnification?",
+          figure: acctTable(
+            ["Measurement", "Value"],
+            [
+              ["Actual size of cell", "0.05 mm"],
+              ["Image size", "5 mm"],
+              ["Formula", "Magnification = image size ÷ actual size"],
+            ],
+            {
+              title: "Cell measurement",
+              caption: "Magnification compares the image size with the actual size",
+            },
+          ),
           solution: "5 ÷ 0.05 = ×100.",
         },
       },
@@ -242,6 +283,29 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Starch and reducing sugars",
+            figure: compareTables(
+              {
+                title: "Iodine test — starch",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Reagent", "Iodine solution"],
+                  ["Heating needed?", "No"],
+                  ["Positive result", "Blue-black colour"],
+                  ["Negative result", "Brown / orange colour"],
+                ],
+              },
+              {
+                title: "Benedict's test — reducing sugar",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Reagent", "Benedict's solution"],
+                  ["Heating needed?", "Yes — water bath"],
+                  ["Positive result", "Blue → green → yellow → orange → brick red (more sugar = redder)"],
+                  ["Negative result", "Stays blue"],
+                ],
+              },
+              { caption: "Two standard food tests and their results" },
+            ),
             body: "**Iodine test**: add iodine solution → blue-black = starch present; brown/orange = absent. No heating needed.\n\n**Benedict's test**: add Benedict's solution → heat in water bath → blue → green → yellow → orange → brick red = reducing sugar present (more sugar = redder). Must heat — reaction needs energy. **Non-reducing sugars** (sucrose) need acid hydrolysis first.",
           },
           {

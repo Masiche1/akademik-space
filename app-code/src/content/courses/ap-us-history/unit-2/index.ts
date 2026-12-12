@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "apush-u2",
   code: "2",
   title: "Antebellum America and the Civil War",
-  description: "Slavery, expansion, reform movements, and the Civil War and Reconstruction.",
+  description:
+    "Slavery, expansion, reform movements, and the Civil War and Reconstruction.",
   lessons: [lesson21, lesson22, lesson23],
 };

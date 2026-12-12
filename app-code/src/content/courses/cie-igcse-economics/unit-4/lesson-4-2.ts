@@ -265,7 +265,8 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Counter-argument presents the other side before judging.",
+                reasoning:
+                  "Counter-argument presents the other side before judging.",
                 marks: 1,
                 markCode: "A",
               },
@@ -298,7 +299,8 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Evaluate demands a supported judgement, not just description.",
+                reasoning:
+                  "Evaluate demands a supported judgement, not just description.",
                 marks: 1,
                 markCode: "A",
               },
@@ -315,9 +317,18 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Definition → example → definition → example" },
-              { id: "b", text: "All the arguments for, ignoring arguments against" },
-              { id: "c", text: "A long list of statistics with no explanation" },
-              { id: "d", text: "Thesis → developed points with reasoning → counter-argument → judgement" },
+              {
+                id: "b",
+                text: "All the arguments for, ignoring arguments against",
+              },
+              {
+                id: "c",
+                text: "A long list of statistics with no explanation",
+              },
+              {
+                id: "d",
+                text: "Thesis → developed points with reasoning → counter-argument → judgement",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -354,9 +365,14 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Judgement = final supported position.", marks: 1, markCode: "M" },
               {
-                reasoning: "It answers 'to what extent' and caps the mark band without it.",
+                reasoning: "Judgement = final supported position.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It answers 'to what extent' and caps the mark band without it.",
                 marks: 1,
                 markCode: "A",
               },
@@ -415,17 +431,20 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Add mechanism: a wage floor above equilibrium reduces labour demand.",
+                reasoning:
+                  "Add mechanism: a wage floor above equilibrium reduces labour demand.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Add consequence: firms hire fewer low-skilled workers -> unemployment.",
+                reasoning:
+                  "Add consequence: firms hire fewer low-skilled workers -> unemployment.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Add nuance: effect depends on level of minimum wage and labour market conditions.",
+                reasoning:
+                  "Add nuance: effect depends on level of minimum wage and labour market conditions.",
                 marks: 1,
                 markCode: "A",
               },
@@ -450,22 +469,26 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Intro: thesis — competition policy helps consumers but has limits.",
+                reasoning:
+                  "Intro: thesis — competition policy helps consumers but has limits.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "P1-P2: benefits — lower prices, more choice, prevents monopoly exploitation.",
+                reasoning:
+                  "P1-P2: benefits — lower prices, more choice, prevents monopoly exploitation.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "P3-P4: limits/counter — enforcement costs, may stifle efficiency, imperfect information.",
+                reasoning:
+                  "P3-P4: limits/counter — enforcement costs, may stifle efficiency, imperfect information.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Conclusion: 'largely beneficial where markets are concentrated — depends on design'.",
+                reasoning:
+                  "Conclusion: 'largely beneficial where markets are concentrated — depends on design'.",
                 marks: 1,
                 markCode: "A",
               },
@@ -489,17 +512,20 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Technique: structure, chains of reasoning and judgement unlock marks.",
+                reasoning:
+                  "Technique: structure, chains of reasoning and judgement unlock marks.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "But technique without knowledge produces empty argument.",
+                reasoning:
+                  "But technique without knowledge produces empty argument.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Knowledge without technique caps marks at mid-band.",
+                reasoning:
+                  "Knowledge without technique caps marks at mid-band.",
                 marks: 1,
                 markCode: "M",
               },
@@ -538,12 +564,14 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Marks reward application/analysis, not just recall of facts.",
+                reasoning:
+                  "Marks reward application/analysis, not just recall of facts.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Facts alone demonstrate only description (AO1-level).",
+                reasoning:
+                  "Facts alone demonstrate only description (AO1-level).",
                 marks: 1,
                 markCode: "A",
               },
@@ -596,22 +624,26 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Benefit: charge raises cost of driving -> fewer cars -> less congestion and pollution.",
+                reasoning:
+                  "Benefit: charge raises cost of driving -> fewer cars -> less congestion and pollution.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Mechanism developed: higher price reduces quantity demanded (PED).",
+                reasoning:
+                  "Mechanism developed: higher price reduces quantity demanded (PED).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Drawback: regressive — hits low-income drivers; may just shift congestion elsewhere.",
+                reasoning:
+                  "Drawback: regressive — hits low-income drivers; may just shift congestion elsewhere.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Revenue can fund public transport — a mitigating benefit.",
+                reasoning:
+                  "Revenue can fund public transport — a mitigating benefit.",
                 marks: 1,
                 markCode: "A",
               },

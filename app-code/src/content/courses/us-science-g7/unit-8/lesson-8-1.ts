@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, moonPhasesFigure, particleFigure, processFigure, solarSystemFigure } from "../figures.ts";
 
 export const lesson81: Lesson = {
   id: "s7-u8-lesson-8-1",
@@ -60,10 +61,12 @@ export const lesson81: Lesson = {
           {
             heading: "The Sun and planets",
             body: "The **solar system** is centered on the **Sun**, a star containing 99.8% of the system's mass. Eight planets orbit the Sun in elliptical paths:\n\n- **Terrestrial planets** (rocky, small, close to Sun): Mercury, Venus, Earth, Mars\n- **Gas giants** (large, gaseous, far from Sun): Jupiter, Saturn, Uranus, Neptune\n\nPlanets farther from the Sun take longer to orbit (longer years) and are colder on average.",
+            figure: solarSystemFigure({ caption: "The Sun and planets" }),
           },
           {
             heading: "Other objects",
             body: "- **Moons**: natural satellites orbiting planets (Earth has one).\n- **Asteroids**: rocky fragments, mostly in the asteroid belt between Mars and Jupiter.\n- **Comets**: icy bodies that develop tails when near the Sun.\n- **Dwarf planets**: objects like Pluto that orbit the Sun but haven't cleared their paths.",
+            figure: moonPhasesFigure({ caption: "Other objects" }),
           },
         ],
         keyFormulas: [
@@ -84,6 +87,7 @@ export const lesson81: Lesson = {
           problem: "Order the planets from the Sun.",
           solution:
             "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+          figure: solarSystemFigure({ caption: "Order the planets from the Sun." }),
         },
       },
       questions: [
@@ -284,10 +288,12 @@ export const lesson81: Lesson = {
           {
             heading: "Conditions for life",
             body: "Earth supports life because of several factors:\n\n- **Distance from Sun**: in the habitable zone where liquid water can exist.\n- **Atmosphere**: contains oxygen, nitrogen and greenhouse gases that regulate temperature.\n- **Magnetic field**: protects from solar wind and radiation.\n- **Liquid water**: essential for all known life.\n- **Stable climate**: not too hot or cold.",
+            figure: particleFigure("liquid", { caption: "Conditions for life" }),
           },
           {
             heading: "Comparison to other planets",
             body: "- **Mercury**: too close, no atmosphere, extreme temperatures.\n- **Venus**: runaway greenhouse effect, surface ~460°C.\n- **Mars**: thin atmosphere, cold, but may have had water.\n- **Jupiter and beyond**: gas giants, no solid surface, extremely cold.",
+            figure: particleFigure("gas", { caption: "Comparison to other planets" }),
           },
         ],
         keyFormulas: [
@@ -310,6 +316,7 @@ export const lesson81: Lesson = {
           problem: "Why is Venus too hot for life?",
           solution:
             "Venus's thick CO2 atmosphere creates a runaway greenhouse effect, trapping heat and raising surface temperature to ~460°C.",
+          figure: acctTable(["Key point"], [["Venus's thick CO2 atmosphere creates a runaway greenhouse effect, trapping heat…"]], { caption: "Why is Venus too hot for life?" }),
         },
       },
       questions: [
@@ -513,14 +520,17 @@ export const lesson81: Lesson = {
           {
             heading: "Formation of Earth",
             body: "Earth formed about **4.54 billion years ago** from the solar nebula — a rotating cloud of gas and dust. Gravity pulled material together, forming a hot, molten planet. Over time, it cooled and differentiated into core, mantle and crust.",
+            figure: forcesFigure({ forces: [{"name":"weight","direction":"down"},{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Formation of Earth" }),
           },
           {
             heading: "Early atmosphere and life",
             body: "The early atmosphere was mostly **carbon dioxide, water vapor and nitrogen** — no free oxygen. As the planet cooled, water condensed to form oceans. Life appeared about 3.5 billion years ago as simple bacteria; photosynthetic organisms later added oxygen to the atmosphere, enabling complex life.",
+            figure: solarSystemFigure({ caption: "Early atmosphere and life" }),
           },
           {
             heading: "Major events",
             body: "- **Heavy bombardment**: early asteroid impacts shaped the surface.\n- **First oceans**: formed ~4 billion years ago.\n- **First life**: ~3.5 billion years ago (prokaryotes).\n- **Great Oxidation Event**: ~2.4 billion years ago, oxygen rose.\n- **Complex life**: multicellular organisms ~600 million years ago.",
+            figure: processFigure([{"title":"Heavy bombardment: early asteroid i…","icon":"arrow-right"},{"title":"First oceans: formed ~4 billion yea…","icon":"flask"},{"title":"First life: ~3.5 billion years ago…","icon":"check-circle"},{"title":"Great Oxidation Event: ~2.4 billion…","icon":"book-open"},{"title":"Complex life: multicellular organis…","icon":"leaf"}], { caption: "Major events" }),
           },
         ],
         keyFormulas: [
@@ -538,6 +548,7 @@ export const lesson81: Lesson = {
           problem: "How did oxygen first appear in Earth's atmosphere?",
           solution:
             "Photosynthetic bacteria (cyanobacteria) produced oxygen as a byproduct, gradually changing the atmosphere.",
+          figure: acctTable(["Key point"], [["Photosynthetic bacteria (cyanobacteria) produced oxygen as a byproduct, gradual…"]], { caption: "How did oxygen first appear in Earth's atmosphere?" }),
         },
       },
       questions: [
@@ -708,6 +719,43 @@ export const lesson81: Lesson = {
             ],
             finalAnswer: "(a) 4.54 bya (b) ~4 bya (c) ~3.5 bya (d) ~2.4 bya.",
             commonErrors: ["Putting oxygen before life."],
+          },
+        },
+        {
+          id: "s7-u8-history-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "The Solar System and Earth's Place — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

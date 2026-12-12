@@ -12,5 +12,5 @@ export const ibVaSl2: Course = {
   description:
     "Advanced comparative analysis across cultures and history, curatorial and installation practice for the exhibition component, and research and structuring skills for the critical essay and reflective commentary.",
   units: [unit4, unit5, unit6],
-  ib: {"subject":"visual-arts","level":"sl","year":2},
+  ib: { subject: "visual-arts", level: "sl", year: 2 },
 };

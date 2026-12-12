@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "s0-u7",
   code: "7",
   title: "Habitats",
-  description: "Explore where animals and plants live and what habitats provide.",
+  description:
+    "Explore where animals and plants live and what habitats provide.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

@@ -367,8 +367,7 @@ export const lesson13: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Respondents give socially acceptable answers",
+            finalAnswer: "**(c)** Respondents give socially acceptable answers",
             commonErrors: ["Confusing with interviewer effect."],
           },
         },
@@ -515,7 +514,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "30",
-            commonErrors: ["Answering 15 (the percentage-point change) instead of the number of responses."],
+            commonErrors: [
+              "Answering 15 (the percentage-point change) instead of the number of responses.",
+            ],
           },
         },
         {
@@ -589,7 +590,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "When in-depth probing of individual responses is needed" },
+              {
+                id: "a",
+                text: "When in-depth probing of individual responses is needed",
+              },
               { id: "b", text: "When rapport with respondents is essential" },
               { id: "c", text: "When non-verbal cues must be observed" },
               {
@@ -634,11 +638,20 @@ export const lesson13: Lesson = {
               prompt: "Explain what is meant by social desirability bias.",
               marks: 2,
             },
-            { label: "c", prompt: "Give two strengths of questionnaires.", marks: 2 },
-            { label: "d", prompt: "Give two weaknesses of interviews.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Give two strengths of questionnaires.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Give two weaknesses of interviews.",
+              marks: 2,
+            },
             {
               label: "e",
-              prompt: "Suggest when a researcher should choose a questionnaire over an interview.",
+              prompt:
+                "Suggest when a researcher should choose a questionnaire over an interview.",
               marks: 3,
             },
           ],
@@ -1190,7 +1203,8 @@ export const lesson13: Lesson = {
               {
                 kind: "principle",
                 name: "Comparing counts",
-                statement: "Lab: 0.6 x 200 = 120; field: 0.4 x 150 = 60; difference = 60.",
+                statement:
+                  "Lab: 0.6 x 200 = 120; field: 0.4 x 150 = 60; difference = 60.",
               },
             ],
             steps: [
@@ -1341,7 +1355,8 @@ export const lesson13: Lesson = {
             },
             {
               label: "e",
-              prompt: "Suggest when a laboratory experiment is the best choice.",
+              prompt:
+                "Suggest when a laboratory experiment is the best choice.",
               marks: 3,
             },
           ],

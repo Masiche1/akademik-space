@@ -305,6 +305,52 @@ export const exam24: Lesson = {
             finalAnswer: "11",
           },
         },
+        {
+          id: "edpm4-u2-x4-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows fractions and their decimal equivalents. What is the decimal for 3/4?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Fraction", "Decimal"],
+                rows: [
+                  ["1/2", "0.5"],
+                  ["1/4", "0.25"],
+                  ["3/4", "?"],
+                  ["1/5", "0.2"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Decimal", answer: 0.75 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Fractions and decimals",
+                statement: "3/4 = 0.75.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3/4 of 1 = 0.75 (or 3 ÷ 4 = 0.75).",
+                working: "0.75",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 0.75.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "0.75",
+            commonErrors: [
+              "Answering 0.34 — reading the digits instead of dividing.",
+            ],
+          },
+        },
       ],
     },
   ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure, processFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "edps3-u4-lesson-4-1",
@@ -31,10 +32,12 @@ export const lesson41: Lesson = {
           {
             heading: "From observation to question",
             body: "Scientists notice things and ask 'why?' or 'what if?' 'Leaves fall in autumn — why?' becomes 'What triggers leaf colour change?' Good questions are specific and testable, not vague like 'Why is nature beautiful?'",
+            figure: acctTable(["Key point"], [["Scientists notice things and ask 'why?"],["' or 'what if?"],["' 'Leaves fall in autumn — why?"],["' becomes 'What triggers leaf colour change?"]], { caption: "From observation to question" }),
           },
           {
             heading: "Testable vs untestable",
             body: "Testable: 'Does salt dissolve faster in hot or cold water?' Untestable: 'Which is better, cats or dogs?' (opinion). Testable questions name what you'll change and what you'll measure — they can be answered with evidence.",
+            figure: dissolvingFigure({ caption: "Testable vs untestable" }),
           },
         ],
         keyFormulas: [
@@ -47,6 +50,7 @@ export const lesson41: Lesson = {
           problem:
             "Turn 'Ice melts faster on the pavement' into a testable question.",
           solution: "'Does the surface temperature affect how fast ice melts?'",
+          figure: acctTable(["Key point"], [["'Does the surface temperature affect how fast ice melts?"]], { caption: "Turn 'Ice melts faster on the pavement' into a testable question." }),
         },
       },
       questions: [
@@ -197,10 +201,12 @@ export const lesson41: Lesson = {
           {
             heading: "Designing fair tests",
             body: "A fair test changes ONE variable (independent), measures ONE outcome (dependent), and keeps everything else the same (controlled). List all variables before starting. Repeat tests for reliability. Predict first — 'I think X will happen because...'",
+            figure: processFigure([{"title":"A fair test changes ONE variable (i…","icon":"arrow-right"},{"title":"List all variables before starting.","icon":"flask"},{"title":"Repeat tests for reliability.","icon":"check-circle"},{"title":"Predict first — 'I think X will hap…","icon":"book-open"}], { caption: "Designing fair tests" }),
           },
           {
             heading: "Common pitfalls",
             body: "Unfair tests change multiple things: testing which paper towel is best while also changing water amount. Or forgetting controls: different plants get different light. Check your plan: 'Did I only change what I meant to?'",
+            figure: acctTable(["Key point"], [["Unfair tests change multiple things: testing which paper towel is best while al…"],["Or forgetting controls: different plants get different light."],["Check your plan: 'Did I only change what I meant to?"]], { caption: "Common pitfalls" }),
           },
         ],
         keyFormulas: [
@@ -213,6 +219,7 @@ export const lesson41: Lesson = {
           problem: "Plan: Does temperature affect how fast sugar dissolves?",
           solution:
             "Change: water temperature. Measure: dissolving time. Same: sugar amount, water volume, stirring.",
+          figure: dissolvingFigure({ caption: "Plan: Does temperature affect how fast sugar dissolves?" }),
         },
       },
       questions: [
@@ -357,10 +364,12 @@ export const lesson41: Lesson = {
           {
             heading: "Accurate data collection",
             body: "Record results as you go — don't rely on memory. Use tables with clear headings. Repeat measurements and calculate averages if needed. Note anomalies (odd results) and possible causes. Label units every time.",
+            figure: acctTable(["Key point"], [["Record results as you go — don't rely on memory."],["Use tables with clear headings."],["Repeat measurements and calculate averages if needed."],["Note anomalies (odd results) and possible causes."]], { caption: "Accurate data collection" }),
           },
           {
             heading: "Finding patterns",
             body: "Look for: trends (as X increases, Y increases/decreases), comparisons (which is highest/lowest), anomalies. Patterns answer your question. 'As temperature increased, dissolving time decreased' is a clear pattern — use it in your conclusion.",
+            figure: dissolvingFigure({ caption: "Finding patterns" }),
           },
         ],
         keyFormulas: [
@@ -373,6 +382,7 @@ export const lesson41: Lesson = {
           problem: "Results: 20°C→60s, 40°C→45s, 60°C→30s, 80°C→15s. Pattern?",
           solution:
             "Higher temperature = faster dissolving — negative relationship.",
+          figure: dissolvingFigure({ caption: "Results: 20°C→60s, 40°C→45s, 60°C→30s, 80°C→15s. Pattern?" }),
         },
       },
       questions: [
@@ -509,10 +519,12 @@ export const lesson41: Lesson = {
           {
             heading: "Writing conclusions",
             body: "A good conclusion answers the question directly, cites evidence, and links to prediction. 'The fabric insulator kept ice longest (60min vs 45, 30), so it is the best insulator. My prediction was correct.' If results were unexpected, explain honestly.",
+            figure: acctTable(["Key point"], [["A good conclusion answers the question directly, cites evidence, and links to p…"],["'The fabric insulator kept ice longest (60min vs 45, 30), so it is the best ins…"],["My prediction was correct."],["' If results were unexpected, explain honestly."]], { caption: "Writing conclusions" }),
           },
           {
             heading: "Evaluating investigations",
             body: "Ask: Was it fair? Were variables controlled? Were measurements accurate? Were tests repeated? What could be improved? 'If I did it again, I would repeat more times and use a digital timer.' Evaluation shows scientific maturity.",
+            figure: acctTable(["Key point"], [["Ask: Was it fair?"],["Were variables controlled?"],["Were measurements accurate?"],["Were tests repeated?"]], { caption: "Evaluating investigations" }),
           },
         ],
         keyFormulas: [
@@ -526,6 +538,7 @@ export const lesson41: Lesson = {
             "Write a conclusion: 'Which material is the best conductor of heat?' Metal won (fastest heating).",
           solution:
             "Metal is the best conductor — it heated fastest in my test, matching my prediction.",
+          figure: acctTable(["Key point"], [["Metal is the best conductor — it heated fastest in my test, matching my predict…"]], { caption: "Write a conclusion: 'Which material is the best conductor of heat?' M…" }),
         },
       },
       questions: [
@@ -661,6 +674,42 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Two improvements with reasons",
             commonErrors: ["No reasons."],
+          },
+        },
+        {
+          id: "edps3-u4-co-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Asking Scientific Questions — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

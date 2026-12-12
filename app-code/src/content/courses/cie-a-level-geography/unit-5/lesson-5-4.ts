@@ -312,14 +312,21 @@ export const lesson54: Lesson = {
             choices: [
               { id: "a", text: "The calm centre of the storm" },
               { id: "b", text: "The dissipating trailing edge" },
-              { id: "c", text: "The ring of most violent winds and heaviest rain" },
+              {
+                id: "c",
+                text: "The ring of most violent winds and heaviest rain",
+              },
               { id: "d", text: "The outermost rainband" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Eyewall", statement: "Violent core ring." },
+              {
+                kind: "fact",
+                name: "Eyewall",
+                statement: "Violent core ring.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Violent wind ring",
@@ -732,7 +739,10 @@ export const lesson54: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Depletion of surface water and groundwater stores" },
+              {
+                id: "a",
+                text: "Depletion of surface water and groundwater stores",
+              },
               { id: "b", text: "Soil moisture loss for crops" },
               { id: "c", text: "Rainfall below average only" },
               { id: "d", text: "Water rationing by authorities" },

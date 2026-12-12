@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "myl3u2",
   code: "2",
   title: "Style and Devices",
-  description: "Analyse figurative language, tone, mood and narrative structure in literary texts, and explain how each shapes meaning.",
+  description:
+    "Analyse figurative language, tone, mood and narrative structure in literary texts, and explain how each shapes meaning.",
   lessons: [lesson21, lesson22, lesson23],
 };

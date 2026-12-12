@@ -37,6 +37,43 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore shape properties and coordinates as part of fractions, decimals and geometry. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.8, 6.2], y: [-0.8, 6.2] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [1, 1],
+                    [4, 1],
+                    [2, 4],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [1, 0.6],
+                  text: "A(1, 1)",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [4, 0.6],
+                  text: "B(4, 1)",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [2, 4.4],
+                  text: "C(2, 4)",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Coordinates are written (x, y) — across first, then up.",
+            },
           },
           {
             heading: "How to succeed",
@@ -193,6 +230,54 @@ export const lesson63: Lesson = {
             finalAnswer: "32 cm",
           },
         },
+        {
+          id: "edpm4-u6-l3c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The grid shows point P. What are the coordinates of P?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.8, 6.2], y: [-0.8, 5.2] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "point",
+                at: [3, 2],
+                label: "P",
+                labelOffset: [0.4, 0.4],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "(3, 2)" },
+              { id: "b", text: "(2, 3)" },
+              { id: "c", text: "(3, 3)" },
+              { id: "d", text: "(2, 2)" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Coordinates",
+                statement: "(x, y): across first, then up.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "P is 3 across and 2 up → (3, 2).",
+                working: "(3, 2)",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** (3, 2)",
+          },
+        },
       ],
     },
     {
@@ -204,6 +289,24 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore shape properties and coordinates as part of fractions, decimals and geometry. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Polygons and their sides",
+                  columns: ["Shape", "Sides", "Vertices"],
+                  rows: [
+                    ["Triangle", "3", "3"],
+                    ["Quadrilateral", "4", "4"],
+                    ["Pentagon", "5", "5"],
+                    ["Hexagon", "6", "6"],
+                    ["Octagon", "8", "8"],
+                  ],
+                },
+              ],
+              caption:
+                "Every polygon has the same number of sides and vertices.",
+            },
           },
           {
             heading: "How to succeed",
@@ -363,6 +466,50 @@ export const lesson63: Lesson = {
               },
             ],
             finalAnswer: "**(a)** An organised collection of data",
+          },
+        },
+        {
+          id: "edpm4-u6-l3c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows polygons and their number of sides. A shape has 9 vertices. How many sides does it have?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Polygons and their sides",
+                columns: ["Shape", "Sides", "Vertices"],
+                rows: [
+                  ["Pentagon", "5", "5"],
+                  ["Hexagon", "6", "6"],
+                  ["Octagon", "8", "8"],
+                  ["?", "?", "9"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Sides", answer: 9 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Polygons",
+                statement: "Sides = vertices in any polygon.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A polygon has the same number of sides and vertices.",
+                working: "9",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "9",
           },
         },
       ],

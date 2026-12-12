@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "langa-u6",
   code: "6",
   title: "Oral and Reflective Practice",
-  description: "Develop oral presentation skills, practise guided literary analysis through structured commentary, and build reflective habits for independent learning.",
+  description:
+    "Develop oral presentation skills, practise guided literary analysis through structured commentary, and build reflective habits for independent learning.",
   lessons: [lesson61, lesson62, lesson63],
 };

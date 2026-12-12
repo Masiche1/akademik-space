@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsErFigure,
+  acctTable,
+  compareTables,
+} from "../figures.ts";
 
 export const lesson153: Lesson = {
   id: "ciealc-u4-lesson-4-3",
@@ -32,10 +37,29 @@ export const lesson153: Lesson = {
           {
             heading: "Relational databases",
             body: "Tables with rows (records) and columns (fields). Primary key uniquely identifies records. Foreign key links tables. Normalisation reduces redundancy. Relationships: one-to-one, one-to-many, many-to-many.",
+            figure: aLevelCsErFigure({
+              caption:
+                "ER model: STUDENT and COURSE are linked many-to-many through the ENROLMENT linking table.",
+            }),
           },
           {
             heading: "SQL",
             body: "SELECT — retrieve data. FROM — specify table. WHERE — filter. INSERT — add records. UPDATE — modify. DELETE — remove. JOIN — combine tables. ORDER BY — sort results.",
+            figure: acctTable(
+              ["Clause", "Purpose", "Example fragment"],
+              [
+                ["SELECT", "Choose columns", "SELECT name, grade"],
+                ["FROM", "Name the table", "FROM Students"],
+                ["WHERE", "Filter rows", "WHERE grade = 'A'"],
+                ["JOIN", "Combine tables", "JOIN Grades ON ..."],
+                ["ORDER BY", "Sort results", "ORDER BY name ASC"],
+                ["INSERT / UPDATE / DELETE", "Add / modify / remove", "INSERT INTO ... VALUES ..."],
+              ],
+              {
+                title: "Core SQL clauses",
+                caption: "Clauses combine to form a complete query.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -47,6 +71,20 @@ export const lesson153: Lesson = {
           problem:
             "Write SQL to find all students with grade 'A' in table 'students'.",
           solution: "SELECT * FROM students WHERE grade = 'A';",
+          figure: acctTable(
+            ["studentID", "name", "grade"],
+            [
+              ["S01", "Amara", "A"],
+              ["S02", "Budi", "B"],
+              ["S03", "Chen", "A"],
+              ["S04", "Dewi", "C"],
+            ],
+            {
+              title: "students",
+              caption:
+                "The WHERE clause keeps only rows where grade = 'A' (rows S01 and S03).",
+            },
+          ),
         },
       },
       questions: [
@@ -547,6 +585,30 @@ export const lesson153: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "A school database has tables Students(studentID, name, class) and Grades(studentID, subject, grade). Write an SQL query that returns the names of all students in class '10B' who achieved grade 'A' in any subject.",
+          figure: compareTables(
+            {
+              title: "Students",
+              columns: ["studentID", "name", "class"],
+              rows: [
+                ["S01", "Amara", "10B"],
+                ["S02", "Budi", "10A"],
+                ["S03", "Chen", "10B"],
+              ],
+            },
+            {
+              title: "Grades",
+              columns: ["studentID", "subject", "grade"],
+              rows: [
+                ["S01", "Maths", "A"],
+                ["S02", "Maths", "B"],
+                ["S03", "Physics", "A"],
+              ],
+            },
+            {
+              caption:
+                "Join on studentID, then filter class = '10B' AND grade = 'A'.",
+            },
+          ),
           response: {
             type: "open",
           },
@@ -615,6 +677,75 @@ export const lesson153: Lesson = {
               },
             ],
             finalAnswer: "**(b)** Students and courses",
+          },
+        },
+        {
+          id: "ciealc-u4-db-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows sample records in two tables of a library database: Books(bookID, title) and Loans(bookID, memberID, dueDate). (a) Which column in Loans is the foreign key, and which primary key does it reference? (b) Write an SQL query returning the titles of all books currently on loan (any row in Loans). (c) Explain why bookID appears in both tables. (d) State one advantage of storing loans in a separate table rather than adding a memberID column to Books.",
+          figure: compareTables(
+            {
+              title: "Books",
+              columns: ["bookID", "title"],
+              rows: [
+                ["B01", "Algorithms"],
+                ["B02", "Databases"],
+                ["B03", "Networks"],
+              ],
+            },
+            {
+              title: "Loans",
+              columns: ["bookID", "memberID", "dueDate"],
+              rows: [
+                ["B01", "M11", "2025-06-01"],
+                ["B03", "M07", "2025-05-20"],
+              ],
+            },
+            {
+              caption:
+                "Books and Loans are linked by bookID — one book can have many loans.",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Relational design",
+                statement: "Keys link tables; separate tables avoid redundancy.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) bookID in Loans is the foreign key; it references the bookID primary key in Books.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) SELECT Books.title FROM Books JOIN Loans ON Books.bookID = Loans.bookID; (or equivalent).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) bookID identifies which book each loan record belongs to, maintaining the one-to-many relationship.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(d) A separate Loans table allows many loans per book and avoids repeating book data / update anomalies.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "bookID FK→Books.bookID; JOIN query; links records; avoids redundancy",
           },
         },
       ],

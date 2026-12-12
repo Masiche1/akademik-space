@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "mypme5-u1",
   code: "1",
   title: "Number and Algebra Foundations",
-  description: "Extended logarithms and exponential equations, upper and lower bounds, sigma notation and infinite series, financial mathematics, proofs by contradiction, and set theory with Venn diagrams.",
+  description:
+    "Extended logarithms and exponential equations, upper and lower bounds, sigma notation and infinite series, financial mathematics, proofs by contradiction, and set theory with Venn diagrams.",
   lessons: [lesson11, lesson12, lesson13],
 };

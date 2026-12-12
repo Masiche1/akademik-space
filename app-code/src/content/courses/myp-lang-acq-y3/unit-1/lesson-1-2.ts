@@ -12,17 +12,34 @@ export const lesson12: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "Attitude", definition: "The writer's or speaker's feeling or position towards a topic." },
-    { term: "Evidence", definition: "Facts or examples used to support an opinion." },
-    { term: "Bias", definition: "A preference that affects how something is presented." },
-    { term: "Persuasive", definition: "Trying to convince the reader of an opinion." },
-    { term: "Column", definition: "A regular article in a newspaper giving an opinion." },
+    {
+      term: "Attitude",
+      definition:
+        "The writer's or speaker's feeling or position towards a topic.",
+    },
+    {
+      term: "Evidence",
+      definition: "Facts or examples used to support an opinion.",
+    },
+    {
+      term: "Bias",
+      definition: "A preference that affects how something is presented.",
+    },
+    {
+      term: "Persuasive",
+      definition: "Trying to convince the reader of an opinion.",
+    },
+    {
+      term: "Column",
+      definition: "A regular article in a newspaper giving an opinion.",
+    },
   ],
   concepts: [
     {
       id: "mla3-u1-article-analysis",
       title: "Analysing articles: facts, opinions and attitudes",
-      skill: "Identify the writer's attitude and separate facts from opinions in an article.",
+      skill:
+        "Identify the writer's attitude and separate facts from opinions in an article.",
       lesson: {
         sections: [
           {
@@ -39,12 +56,21 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Attitude signals", statement: "amazing/best/should/must = positive; terrible/unfair/disappointing = negative" },
-          { name: "Fact test", statement: "Can it be proved true/false? Yes = fact; No = opinion" },
+          {
+            name: "Attitude signals",
+            statement:
+              "amazing/best/should/must = positive; terrible/unfair/disappointing = negative",
+          },
+          {
+            name: "Fact test",
+            statement: "Can it be proved true/false? Yes = fact; No = opinion",
+          },
         ],
         workedExample: {
-          problem: "Article: 'Homework is a waste of time. Students already work hard all day at school.' What is the writer's attitude?",
-          solution: "Negative — 'waste of time' criticises homework; the second sentence supports the opinion with a reason.",
+          problem:
+            "Article: 'Homework is a waste of time. Students already work hard all day at school.' What is the writer's attitude?",
+          solution:
+            "Negative — 'waste of time' criticises homework; the second sentence supports the opinion with a reason.",
         },
       },
       questions: [
@@ -57,7 +83,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The writer's spelling" },
-              { id: "b", text: "The writer's feeling or position towards the topic" },
+              {
+                id: "b",
+                text: "The writer's feeling or position towards the topic",
+              },
               { id: "c", text: "The headline size" },
               { id: "d", text: "The number of paragraphs" },
             ],
@@ -65,12 +94,23 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Attitude", statement: "The writer's feeling or stance towards a topic." },
+              {
+                kind: "definition",
+                name: "Attitude",
+                statement: "The writer's feeling or stance towards a topic.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — attitude = feeling/position.", working: "feeling or position", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — attitude = feeling/position.",
+                working: "feeling or position",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** The writer's feeling or position towards the topic",
+            finalAnswer:
+              "**(b)** The writer's feeling or position towards the topic",
             commonErrors: ["Confusing attitude with structure."],
             examinerNote: "B1 for (b).",
           },
@@ -89,15 +129,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude + evidence", statement: "Attitude = negative here; evidence = the study about anxiety and sleep." },
+              {
+                kind: "skill",
+                name: "Attitude + evidence",
+                statement:
+                  "Attitude = negative here; evidence = the study about anxiety and sleep.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — attitude: negative towards social media ('more harm than good').", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — evidence: studies show anxiety and poor sleep in heavy users.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — both attitude and evidence correctly identified.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — attitude: negative towards social media ('more harm than good').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — evidence: studies show anxiety and poor sleep in heavy users.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — both attitude and evidence correctly identified.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Negative attitude; evidence: studies link heavy use to anxiety and bad sleep.",
-            commonErrors: ["Identifying opinion without the supporting evidence."],
+            finalAnswer:
+              "Negative attitude; evidence: studies link heavy use to anxiety and bad sleep.",
+            commonErrors: [
+              "Identifying opinion without the supporting evidence.",
+            ],
             examinerNote: "Both parts required.",
           },
         },
@@ -115,15 +178,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparing viewpoints", statement: "Each columnist has a stance + reason; compare both sides." },
+              {
+                kind: "skill",
+                name: "Comparing viewpoints",
+                statement:
+                  "Each columnist has a stance + reason; compare both sides.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — A: more homework; reasons: discipline, responsibility, exam prep.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — B: less homework; reasons: stress, family time, little benefit.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — comparison shows opposing views fairly.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation is balanced and clear.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — A: more homework; reasons: discipline, responsibility, exam prep.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — B: less homework; reasons: stress, family time, little benefit.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — comparison shows opposing views fairly.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation is balanced and clear.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "A wants more homework (discipline/exams); B wants less (stress/family time/little benefit).",
+            finalAnswer:
+              "A wants more homework (discipline/exams); B wants less (stress/family time/little benefit).",
             commonErrors: ["Favouring one side without representing both."],
             examinerNote: "Must present BOTH views accurately.",
           },
@@ -140,28 +229,101 @@ export const lesson12: Lesson = {
           },
           stem: "Read the article and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the main topic of the article?", marks: 1 },
-            { label: "b", prompt: "Give one fact and one opinion from the article.", marks: 2 },
-            { label: "c", prompt: "What is the writer's attitude towards the phone ban?", marks: 2 },
-            { label: "d", prompt: "Write your own opinion in three sentences: do you agree phones should be banned in class? Give two reasons.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What is the main topic of the article?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give one fact and one opinion from the article.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What is the writer's attitude towards the phone ban?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write your own opinion in three sentences: do you agree phones should be banned in class? Give two reasons.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Article analysis + opinion writing", statement: "Extract topic, fact/opinion, attitude; produce own reasoned opinion." },
+              {
+                kind: "skill",
+                name: "Article analysis + opinion writing",
+                statement:
+                  "Extract topic, fact/opinion, attitude; produce own reasoned opinion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — phones banned in class / the phone ban debate.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — fact: grades improved / phones banned last month.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — opinion: 'best decision we ever made' or students' complaints.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — mostly positive (reports improvements, 'best decision').", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — attitude explained with evidence.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — clear personal opinion stated.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — two reasons given in correct English.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — three accurate sentences with good punctuation.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — phones banned in class / the phone ban debate.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — fact: grades improved / phones banned last month.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — opinion: 'best decision we ever made' or students' complaints.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — mostly positive (reports improvements, 'best decision').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — attitude explained with evidence.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — clear personal opinion stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — two reasons given in correct English.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — three accurate sentences with good punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) phone ban in class (b) fact: grades improved; opinion: 'best decision' (c) positive (d) reasoned personal opinion.",
-            commonErrors: ["Confusing the students' complaints with the writer's view."],
+            finalAnswer:
+              "(a) phone ban in class (b) fact: grades improved; opinion: 'best decision' (c) positive (d) reasoned personal opinion.",
+            commonErrors: [
+              "Confusing the students' complaints with the writer's view.",
+            ],
             examinerNote: "(c) must be justified, not just labelled.",
           },
         },
@@ -182,10 +344,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Attitude signals", statement: "Negative adjectives like 'disappointing', 'unfair', 'terrible' signal a negative attitude." },
+              {
+                kind: "convention",
+                name: "Attitude signals",
+                statement:
+                  "Negative adjectives like 'disappointing', 'unfair', 'terrible' signal a negative attitude.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'disappointing' is negative; the others are positive.", working: "disappointing", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'disappointing' is negative; the others are positive.",
+                working: "disappointing",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** disappointing",
             commonErrors: ["Choosing a positive adjective."],
@@ -209,10 +382,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Fact test", statement: "A fact can be proved true or false; an opinion is a judgement." },
+              {
+                kind: "definition",
+                name: "Fact test",
+                statement:
+                  "A fact can be proved true or false; an opinion is a judgement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — '400 students' can be counted; the rest are judgements.", working: "400 students", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — '400 students' can be counted; the rest are judgements.",
+                working: "400 students",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** The school has 400 students.",
             commonErrors: ["Choosing a sentence with a strong feeling word."],
@@ -242,13 +426,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Writer's purpose", statement: "Facts + neutral language = inform; strong words + 'should' = persuade." },
+              {
+                kind: "skill",
+                name: "Writer's purpose",
+                statement:
+                  "Facts + neutral language = inform; strong words + 'should' = persuade.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the text gives facts about opening, facilities and hours.", working: "inform", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the text gives facts about opening, facilities and hours.",
+                working: "inform",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** To inform readers about the new centre",
-            commonErrors: ["Saying it persuades — there is no opinion language."],
+            commonErrors: [
+              "Saying it persuades — there is no opinion language.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -275,13 +472,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Persuasive language", statement: "Modal verbs like 'must' and emotional words push the reader to agree." },
+              {
+                kind: "technique",
+                name: "Persuasive language",
+                statement:
+                  "Modal verbs like 'must' and emotional words push the reader to agree.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'must act now' is a strong modal demand = persuasion.", working: "must act now", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'must act now' is a strong modal demand = persuasion.",
+                working: "must act now",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** must act now",
-            commonErrors: ["Choosing a factual phrase instead of persuasive one."],
+            commonErrors: [
+              "Choosing a factual phrase instead of persuasive one.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -308,10 +518,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Fact + opinion mix", statement: "'Should' marks opinion; numbers and attendance are facts supporting it." },
+              {
+                kind: "skill",
+                name: "Fact + opinion mix",
+                statement:
+                  "'Should' marks opinion; numbers and attendance are facts supporting it.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'should offer' is the opinion; '20%' is the supporting fact.", working: "should offer free breakfast", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'should offer' is the opinion; '20%' is the supporting fact.",
+                working: "should offer free breakfast",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Every school should offer free breakfast.",
             commonErrors: ["Choosing a pure fact without the opinion."],
@@ -335,11 +556,27 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting evidence", statement: "Each verifiable detail counts as one piece of evidence." },
+              {
+                kind: "skill",
+                name: "Counting evidence",
+                statement:
+                  "Each verifiable detail counts as one piece of evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — fact 1: missed the bus three times; fact 2: journey takes twice as long.", working: "3 times / twice as long", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'please review' is a request, not a fact.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — fact 1: missed the bus three times; fact 2: journey takes twice as long.",
+                working: "3 times / twice as long",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'please review' is a request, not a fact.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting the request 'Please review' as a fact."],
@@ -354,13 +591,29 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Opinion signals", statement: "Start with 'I think', 'In my opinion' or 'I believe'." },
+              {
+                kind: "convention",
+                name: "Opinion signals",
+                statement:
+                  "Start with 'I think', 'In my opinion' or 'I believe'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — clear opinion about school dinners.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — opinion signal phrase + correct sentence.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — clear opinion about school dinners.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — opinion signal phrase + correct sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'In my opinion, school dinners should have more healthy options.'",
+            finalAnswer:
+              "e.g. 'In my opinion, school dinners should have more healthy options.'",
             commonErrors: ["Fact instead of opinion."],
             examinerNote: "Must be an opinion, not a fact.",
           },
@@ -379,14 +632,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Balanced reading", statement: "Texts often mix positive facts with complaints." },
+              {
+                kind: "skill",
+                name: "Balanced reading",
+                statement: "Texts often mix positive facts with complaints.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — positive fact: over 2,000 journeys in first month.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — negative detail: bikes broken or left in wrong places.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — both correctly identified and quoted or paraphrased.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — positive fact: over 2,000 journeys in first month.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — negative detail: bikes broken or left in wrong places.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — both correctly identified and quoted or paraphrased.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Positive: 2,000 journeys; negative: bikes broken/misplaced.",
+            finalAnswer:
+              "Positive: 2,000 journeys; negative: bikes broken/misplaced.",
             commonErrors: ["Missing the contrast — only finding one side."],
             examinerNote: "One of each required.",
           },
@@ -399,14 +672,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion identification + combining", statement: "Find opinion sentences, then join them logically." },
+              {
+                kind: "skill",
+                name: "Opinion identification + combining",
+                statement: "Find opinion sentences, then join them logically.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — identifies 'homework is pointless' as opinion 1.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — identifies 'school day too long' as opinion 2.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — combines into one correct balanced sentence.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — identifies 'homework is pointless' as opinion 1.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — identifies 'school day too long' as opinion 2.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — combines into one correct balanced sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I think homework is pointless and the school day is too long.'",
+            finalAnswer:
+              "e.g. 'I think homework is pointless and the school day is too long.'",
             commonErrors: ["Treating opinions as facts."],
             examinerNote: "Both opinions must be found.",
           },
@@ -425,15 +718,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparing viewpoints", statement: "Each writer has a stance + reasons; compare fairly." },
+              {
+                kind: "skill",
+                name: "Comparing viewpoints",
+                statement:
+                  "Each writer has a stance + reasons; compare fairly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Letter 1 positive: safe, colourful, children love it.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Letter 2 negative: too hard, not enough swings.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — comparison shows opposing views fairly.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation is balanced and clear.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Letter 1 positive: safe, colourful, children love it.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Letter 2 negative: too hard, not enough swings.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — comparison shows opposing views fairly.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation is balanced and clear.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Letter 1 praises (safe/colourful); Letter 2 complains (hard surface/few swings).",
+            finalAnswer:
+              "Letter 1 praises (safe/colourful); Letter 2 complains (hard surface/few swings).",
             commonErrors: ["Favouring one letter without representing both."],
             examinerNote: "Both views with reasons required.",
           },
@@ -455,11 +774,27 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Careful reading", statement: "Repeated key words show the topic; count each occurrence." },
+              {
+                kind: "skill",
+                name: "Careful reading",
+                statement:
+                  "Repeated key words show the topic; count each occurrence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'homework' appears in sentences 1, 3 and 4 = 3 times.", working: "3", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — sentence 2 uses 'it' instead, so it does not count.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'homework' appears in sentences 1, 3 and 4 = 3 times.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — sentence 2 uses 'it' instead, so it does not count.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'it' in sentence 2 as homework."],
@@ -478,27 +813,88 @@ export const lesson12: Lesson = {
           },
           stem: "Read the debate and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the topic of the debate?", marks: 1 },
+            {
+              label: "a",
+              prompt: "What is the topic of the debate?",
+              marks: 1,
+            },
             { label: "b", prompt: "Give one reason FOR the ban.", marks: 1 },
-            { label: "c", prompt: "Give one reason AGAINST the ban.", marks: 1 },
-            { label: "d", prompt: "Identify one fact used as evidence.", marks: 1 },
-            { label: "e", prompt: "State your own opinion in two sentences with a reason.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Give one reason AGAINST the ban.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Identify one fact used as evidence.",
+              marks: 1,
+            },
+            {
+              label: "e",
+              prompt: "State your own opinion in two sentences with a reason.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Debate analysis + opinion", statement: "Extract topic, both sides, evidence and produce own opinion." },
+              {
+                kind: "skill",
+                name: "Debate analysis + opinion",
+                statement:
+                  "Extract topic, both sides, evidence and produce own opinion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — junk food ban in school canteen.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — junk food unhealthy / students should eat healthy food.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — freedom to choose / unfair / cost.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — 'studies show children who eat well concentrate better'.", marks: 1, markCode: "B" },
-              { part: "e", reasoning: "Criterion C: Speaking — clear personal opinion stated.", marks: 1, markCode: "C" },
-              { part: "e", reasoning: "Criterion D: Writing — two accurate sentences with reason.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — junk food ban in school canteen.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — junk food unhealthy / students should eat healthy food.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — freedom to choose / unfair / cost.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — 'studies show children who eat well concentrate better'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "Criterion C: Speaking — clear personal opinion stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "Criterion D: Writing — two accurate sentences with reason.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) junk food ban (b) unhealthy (c) freedom/unfair (d) studies on concentration (e) own opinion + reason.",
-            commonErrors: ["Confusing the two sides.", "Opinion in (e) without reason."],
+            finalAnswer:
+              "(a) junk food ban (b) unhealthy (c) freedom/unfair (d) studies on concentration (e) own opinion + reason.",
+            commonErrors: [
+              "Confusing the two sides.",
+              "Opinion in (e) without reason.",
+            ],
             examinerNote: "All five parts required.",
           },
         },
@@ -507,7 +903,8 @@ export const lesson12: Lesson = {
     {
       id: "mla3-u1-reading-topics",
       title: "Reading on familiar topics: health, environment, technology",
-      skill: "Read texts about common MYP topics and extract main ideas, details and vocabulary in context.",
+      skill:
+        "Read texts about common MYP topics and extract main ideas, details and vocabulary in context.",
       lesson: {
         sections: [
           {
@@ -524,11 +921,16 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Topic reading", statement: "What/Who/Writer's purpose → then details" },
+          {
+            name: "Topic reading",
+            statement: "What/Who/Writer's purpose → then details",
+          },
         ],
         workedExample: {
-          problem: "Text about recycling repeats 'recycle', 'bin', 'waste'. What is the topic?",
-          solution: "The environment / recycling — the repeated topic words reveal the subject.",
+          problem:
+            "Text about recycling repeats 'recycle', 'bin', 'waste'. What is the topic?",
+          solution:
+            "The environment / recycling — the repeated topic words reveal the subject.",
         },
       },
       questions: [
@@ -549,13 +951,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "MYP topics", statement: "Health, environment, technology, friendship and school life are core topics." },
+              {
+                kind: "context",
+                name: "MYP topics",
+                statement:
+                  "Health, environment, technology, friendship and school life are core topics.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — environment is a core MYP topic.", working: "environment", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — environment is a core MYP topic.",
+                working: "environment",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** The environment",
-            commonErrors: ["Choosing an adult/academic topic not typical at this level."],
+            commonErrors: [
+              "Choosing an adult/academic topic not typical at this level.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -573,15 +988,37 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail extraction", statement: "Three habits: eating fruit/veg, sleeping 8-9 hours, exercising." },
+              {
+                kind: "skill",
+                name: "Detail extraction",
+                statement:
+                  "Three habits: eating fruit/veg, sleeping 8-9 hours, exercising.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — habit 1: eating fruit and vegetables daily.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — habit 2: sleeping eight to nine hours.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — habit 3: moving/exercising (walking, cycling, sport).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — habit 1: eating fruit and vegetables daily.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — habit 2: sleeping eight to nine hours.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — habit 3: moving/exercising (walking, cycling, sport).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Eat fruit/veg; sleep 8-9 hours; exercise/move daily.",
-            commonErrors: ["Listing 'vitamins' or 'heart' as habits — they are benefits, not habits."],
+            commonErrors: [
+              "Listing 'vitamins' or 'heart' as habits — they are benefits, not habits.",
+            ],
             examinerNote: "Three habits needed.",
           },
         },
@@ -599,16 +1036,44 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea + detail + instruction", statement: "Main idea = new recycling programme; detail = 50kg paper; request = use right bin." },
+              {
+                kind: "skill",
+                name: "Main idea + detail + instruction",
+                statement:
+                  "Main idea = new recycling programme; detail = 50kg paper; request = use right bin.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main idea: school started a recycling programme.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — supporting detail: 50 kg paper recycled this term.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — head teacher wants students to use the right bin.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — all three parts answered clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main idea: school started a recycling programme.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — supporting detail: 50 kg paper recycled this term.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — head teacher wants students to use the right bin.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — all three parts answered clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Recycling programme; 50kg paper detail; use the right bin.",
-            commonErrors: ["Saying the programme 'failed' — it is working well."],
+            finalAnswer:
+              "Recycling programme; 50kg paper detail; use the right bin.",
+            commonErrors: [
+              "Saying the programme 'failed' — it is working well.",
+            ],
             examinerNote: "All three components needed.",
           },
         },
@@ -624,30 +1089,107 @@ export const lesson12: Lesson = {
           },
           stem: "Read the text and complete the tasks.",
           parts: [
-            { label: "a", prompt: "How much screen time do many teenagers have?", marks: 1 },
-            { label: "b", prompt: "Name two problems doctors warn about.", marks: 2 },
-            { label: "c", prompt: "What is one benefit of technology mentioned?", marks: 1 },
-            { label: "d", prompt: "What solution do the experts suggest? Write it in your own words.", marks: 2 },
-            { label: "e", prompt: "Do you agree? Write one sentence with your opinion and reason.", marks: 2 },
+            {
+              label: "a",
+              prompt: "How much screen time do many teenagers have?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two problems doctors warn about.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What is one benefit of technology mentioned?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "What solution do the experts suggest? Write it in your own words.",
+              marks: 2,
+            },
+            {
+              label: "e",
+              prompt:
+                "Do you agree? Write one sentence with your opinion and reason.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Balanced topic reading", statement: "Extract facts, benefits and the writer's balanced conclusion." },
+              {
+                kind: "skill",
+                name: "Balanced topic reading",
+                statement:
+                  "Extract facts, benefits and the writer's balanced conclusion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — more than four hours a day.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — damage to sleep and eyesight.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — both problems named.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — connects friends / helps learning.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — balance: use screens wisely + time outside.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — expressed in own words, not copied.", marks: 1, markCode: "C" },
-              { part: "e", reasoning: "Criterion C: Speaking — clear personal opinion.", marks: 1, markCode: "C" },
-              { part: "e", reasoning: "Criterion D: Writing — reason given + correct sentence.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — more than four hours a day.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — damage to sleep and eyesight.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — both problems named.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — connects friends / helps learning.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — balance: use screens wisely + time outside.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — expressed in own words, not copied.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "e",
+                reasoning: "Criterion C: Speaking — clear personal opinion.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "Criterion D: Writing — reason given + correct sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) 4+ hours (b) sleep + eyesight (c) connects/learns (d) balance (e) own opinion + reason.",
-            commonErrors: ["Copying the text verbatim in (d).", "Opinion without reason in (e)."],
-            examinerNote: "(d) must be paraphrased; (e) needs opinion + reason.",
+            finalAnswer:
+              "(a) 4+ hours (b) sleep + eyesight (c) connects/learns (d) balance (e) own opinion + reason.",
+            commonErrors: [
+              "Copying the text verbatim in (d).",
+              "Opinion without reason in (e).",
+            ],
+            examinerNote:
+              "(d) must be paraphrased; (e) needs opinion + reason.",
           },
         },
         {
@@ -667,10 +1209,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Topic vocabulary", statement: "Learn topic words as groups — environment words cluster together." },
+              {
+                kind: "context",
+                name: "Topic vocabulary",
+                statement:
+                  "Learn topic words as groups — environment words cluster together.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — recycle/pollution/waste are all environment words.", working: "recycle, pollution, waste", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — recycle/pollution/waste are all environment words.",
+                working: "recycle, pollution, waste",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** recycle, pollution, waste",
             commonErrors: ["Mixing topic groups."],
@@ -686,7 +1239,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The punctuation" },
-              { id: "b", text: "What the text is about, who it is for, and the writer's purpose" },
+              {
+                id: "b",
+                text: "What the text is about, who it is for, and the writer's purpose",
+              },
               { id: "c", text: "The number of paragraphs" },
               { id: "d", text: "Every single word" },
             ],
@@ -694,12 +1250,23 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "method", name: "Reading the situation first", statement: "Topic + audience + purpose guide detail reading." },
+              {
+                kind: "method",
+                name: "Reading the situation first",
+                statement: "Topic + audience + purpose guide detail reading.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the 'big picture' comes first.", working: "what/who/purpose", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the 'big picture' comes first.",
+                working: "what/who/purpose",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** What the text is about, who it is for, and the writer's purpose",
+            finalAnswer:
+              "**(b)** What the text is about, who it is for, and the writer's purpose",
             commonErrors: ["Starting with word-by-word reading."],
             examinerNote: "B1 for (b).",
           },
@@ -727,13 +1294,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Topic identification", statement: "Repeated topic words (sports hall, pool, courts, gym) reveal the subject." },
+              {
+                kind: "skill",
+                name: "Topic identification",
+                statement:
+                  "Repeated topic words (sports hall, pool, courts, gym) reveal the subject.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — sports vocabulary clusters around the new facility.", working: "sports hall", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — sports vocabulary clusters around the new facility.",
+                working: "sports hall",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** A new sports facility",
-            commonErrors: ["Choosing 'school' because PE lessons are mentioned — that is a detail."],
+            commonErrors: [
+              "Choosing 'school' because PE lessons are mentioned — that is a detail.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -754,10 +1334,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cognate", statement: "A word similar in your language and English — 'technology', 'environment', 'download'." },
+              {
+                kind: "definition",
+                name: "Cognate",
+                statement:
+                  "A word similar in your language and English — 'technology', 'environment', 'download'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — same word in both languages = cognate.", working: "cognate", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — same word in both languages = cognate.",
+                working: "cognate",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** A cognate",
             commonErrors: ["Confusing cognates with synonyms."],
@@ -779,7 +1370,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Food and water are important." },
-              { id: "b", text: "Sleep is essential for health, and many children do not get enough." },
+              {
+                id: "b",
+                text: "Sleep is essential for health, and many children do not get enough.",
+              },
               { id: "c", text: "Children should watch less television." },
               { id: "d", text: "Scientists study the brain." },
             ],
@@ -787,12 +1381,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea", statement: "The main idea covers the whole text, not just one detail." },
+              {
+                kind: "skill",
+                name: "Main idea",
+                statement:
+                  "The main idea covers the whole text, not just one detail.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — combines sleep's importance + children's lack of sleep.", working: "sleep essential + not enough", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — combines sleep's importance + children's lack of sleep.",
+                working: "sleep essential + not enough",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** Sleep is essential for health, and many children do not get enough.",
+            finalAnswer:
+              "**(b)** Sleep is essential for health, and many children do not get enough.",
             commonErrors: ["Choosing a single detail like 'screens'."],
             examinerNote: "B1 for (b).",
           },
@@ -820,13 +1426,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Persuasive purpose", statement: "'Tragedy', 'must', 'before it is too late' signal persuasion." },
+              {
+                kind: "technique",
+                name: "Persuasive purpose",
+                statement:
+                  "'Tragedy', 'must', 'before it is too late' signal persuasion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — emotional words + 'must stop' = trying to convince.", working: "persuade", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — emotional words + 'must stop' = trying to convince.",
+                working: "persuade",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** To persuade readers to protect forests",
-            commonErrors: ["Saying 'inform' — the strong language shows persuasion."],
+            commonErrors: [
+              "Saying 'inform' — the strong language shows persuasion.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -847,10 +1466,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail counting", statement: "The text explicitly numbers its habits: three." },
+              {
+                kind: "skill",
+                name: "Detail counting",
+                statement: "The text explicitly numbers its habits: three.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'three simple habits' followed by eat/sleep/move = 3.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'three simple habits' followed by eat/sleep/move = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'drink water' as a fourth main habit."],
@@ -877,14 +1506,31 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Extracting numbers", statement: "Numbers in texts give precise details to locate." },
+              {
+                kind: "skill",
+                name: "Extracting numbers",
+                statement: "Numbers in texts give precise details to locate.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'three bins' = 3.", working: "3", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — '50 kilograms of paper' = 50.", working: "50", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'three bins' = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — '50 kilograms of paper' = 50.",
+                working: "50",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3 bins; 50 kilograms.",
-            commonErrors: ["Reading 'three bins' as three types only — it matches the number."],
+            commonErrors: [
+              "Reading 'three bins' as three types only — it matches the number.",
+            ],
             examinerNote: "Exact figures required.",
           },
         },
@@ -896,13 +1542,28 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Technology vocabulary", statement: "screen, download, internet, app, device, password." },
+              {
+                kind: "context",
+                name: "Technology vocabulary",
+                statement: "screen, download, internet, app, device, password.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — first valid technology topic word.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — second valid technology topic word.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — first valid technology topic word.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — second valid technology topic word.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "e.g. 'screen', 'internet', 'app', 'download', 'password', 'device'.",
+            finalAnswer:
+              "e.g. 'screen', 'internet', 'app', 'download', 'password', 'device'.",
             commonErrors: ["Words from other topics like 'homework'."],
             examinerNote: "Any two valid technology words.",
           },
@@ -921,15 +1582,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea + benefit", statement: "Main idea: more students walk/cycle; benefit: health or less traffic." },
+              {
+                kind: "skill",
+                name: "Main idea + benefit",
+                statement:
+                  "Main idea: more students walk/cycle; benefit: health or less traffic.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main idea: more students walking/cycling to school.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — benefit: better health / less traffic.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — both parts answered clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main idea: more students walking/cycling to school.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — benefit: better health / less traffic.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — both parts answered clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "More students walk/cycle; benefits: health + less traffic.",
-            commonErrors: ["Choosing 'walking buses' as the main idea — it is a detail."],
+            finalAnswer:
+              "More students walk/cycle; benefits: health + less traffic.",
+            commonErrors: [
+              "Choosing 'walking buses' as the main idea — it is a detail.",
+            ],
             examinerNote: "Both parts required.",
           },
         },
@@ -947,15 +1631,39 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cross-text comparison", statement: "Same topic, different attitudes — compare both." },
+              {
+                kind: "skill",
+                name: "Cross-text comparison",
+                statement: "Same topic, different attitudes — compare both.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — shared topic: homework.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Text A positive: discipline, responsibility, exam prep.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Text B negative: stress, family time, little benefit.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — comparison explained clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning: "Criterion B: Reading — shared topic: homework.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Text A positive: discipline, responsibility, exam prep.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Text B negative: stress, family time, little benefit.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — comparison explained clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Topic: homework. A: positive (discipline); B: negative (stress/family time).",
+            finalAnswer:
+              "Topic: homework. A: positive (discipline); B: negative (stress/family time).",
             commonErrors: ["Missing that the topic is the same."],
             examinerNote: "Both views needed.",
           },
@@ -973,24 +1681,75 @@ export const lesson12: Lesson = {
           stem: "Read the text and complete the tasks.",
           parts: [
             { label: "a", prompt: "What is the topic of the text?", marks: 1 },
-            { label: "b", prompt: "Give one reason supporters give for banning phones.", marks: 1 },
-            { label: "c", prompt: "Give two reasons opponents give against the ban.", marks: 2 },
-            { label: "d", prompt: "What is your own opinion? Write two sentences with a reason.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Give one reason supporters give for banning phones.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Give two reasons opponents give against the ban.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "What is your own opinion? Write two sentences with a reason.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Balanced topic reading", statement: "Extract both sides + produce own reasoned view." },
+              {
+                kind: "skill",
+                name: "Balanced topic reading",
+                statement: "Extract both sides + produce own reasoned view.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — phone bans at school.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — distract students / damage concentration.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — useful tool: look up facts, photos, contact parents.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — two distinct reasons given.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — clear personal opinion.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — two sentences with reason, correct English.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — phone bans at school.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — distract students / damage concentration.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — useful tool: look up facts, photos, contact parents.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — two distinct reasons given.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion C: Speaking — clear personal opinion.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — two sentences with reason, correct English.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) phone ban (b) distraction/concentration (c) lookup/photos/parents (d) own opinion + reason.",
+            finalAnswer:
+              "(a) phone ban (b) distraction/concentration (c) lookup/photos/parents (d) own opinion + reason.",
             commonErrors: ["Only finding one side of the argument."],
             examinerNote: "(c) needs two reasons; (d) needs opinion + reason.",
           },

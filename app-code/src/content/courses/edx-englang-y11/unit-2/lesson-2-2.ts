@@ -25,16 +25,14 @@ const SOURCE: TextExtract = {
   author: "Written for Akademik Space",
   source: "Original news report",
   lineNumbers: true,
-  text:
-    "Pupils at Marlow Park Academy will attend lessons for only four days a week from January, under a one-year trial announced yesterday by headteacher Dr Helen Okafor.\n\nThe school day will be extended by 55 minutes, with Fridays set aside for independent study, clubs and work experience. Dr Okafor said the change would 'give young people room to breathe' and cut the 12 per cent of lessons currently lost to teacher absence.\n\nParents have responded with mixed feelings. A survey of 400 families found that 46 per cent supported the plan, 38 per cent opposed it and 16 per cent were undecided. Several parents said they could not afford childcare on Fridays. 'I work shifts,' said one mother. 'Who looks after a fifteen-year-old on a day off?'\n\nThe trial will be reviewed in December. If results show no fall in attainment, the school hopes to make the pattern permanent.",
+  text: "Pupils at Marlow Park Academy will attend lessons for only four days a week from January, under a one-year trial announced yesterday by headteacher Dr Helen Okafor.\n\nThe school day will be extended by 55 minutes, with Fridays set aside for independent study, clubs and work experience. Dr Okafor said the change would 'give young people room to breathe' and cut the 12 per cent of lessons currently lost to teacher absence.\n\nParents have responded with mixed feelings. A survey of 400 families found that 46 per cent supported the plan, 38 per cent opposed it and 16 per cent were undecided. Several parents said they could not afford childcare on Fridays. 'I work shifts,' said one mother. 'Who looks after a fifteen-year-old on a day off?'\n\nThe trial will be reviewed in December. If results show no fall in attainment, the school hopes to make the pattern permanent.",
 };
 
 const SAMPLE_REVIEW: TextExtract = {
   title: "Review: The Lantern Cafe",
   author: "Written for Akademik Space",
   source: "Original review",
-  text:
-    "There is a moment, as you step out of the drizzle into The Lantern Cafe, when the world quietens: steam curls above the counter, a record crackles, and someone nearby laughs without self-consciousness. It is a promising start, and for the most part the cafe delivers.\n\nThe coffee is expertly made, though the flat white arrived slightly too hot to drink. The lemon cake, by contrast, was a revelation: moist, sharp and absurdly generous. Service was warm but slow; we waited twenty minutes for a sandwich that, when it finally came, was merely ordinary.\n\nAt around six pounds for a light lunch, The Lantern is not cheap, yet it is the atmosphere you are paying for. Recommended for a long afternoon, less so for a quick bite.",
+  text: "There is a moment, as you step out of the drizzle into The Lantern Cafe, when the world quietens: steam curls above the counter, a record crackles, and someone nearby laughs without self-consciousness. It is a promising start, and for the most part the cafe delivers.\n\nThe coffee is expertly made, though the flat white arrived slightly too hot to drink. The lemon cake, by contrast, was a revelation: moist, sharp and absurdly generous. Service was warm but slow; we waited twenty minutes for a sandwich that, when it finally came, was merely ordinary.\n\nAt around six pounds for a light lunch, The Lantern is not cheap, yet it is the atmosphere you are paying for. Recommended for a long afternoon, less so for a quick bite.",
 };
 
 export const lesson22: Lesson = {
@@ -44,18 +42,43 @@ export const lesson22: Lesson = {
   goal: "I CAN write effectively in response to a source text, and shape a report or review for its audience and purpose.",
   standards: ["4EA1 Paper 1 Section B", "4EA1 AO4", "4EA1 AO5"],
   vocabulary: [
-    { term: "Source text", definition: "A provided piece of writing that you may use as a basis for your own response." },
-    { term: "Synthesis", definition: "Selecting and combining information from a source into your own coherent argument." },
-    { term: "Report", definition: "A formal text that presents findings in an organised way, often with headings and recommendations." },
-    { term: "Review", definition: "A text that evaluates something, giving opinions supported by reasons and evidence." },
-    { term: "Formal register", definition: "Language that is objective, precise and avoids slang, contractions and chatty phrases." },
-    { term: "Recommendation", definition: "A suggested course of action at the end of a report, based on the evidence presented." },
+    {
+      term: "Source text",
+      definition:
+        "A provided piece of writing that you may use as a basis for your own response.",
+    },
+    {
+      term: "Synthesis",
+      definition:
+        "Selecting and combining information from a source into your own coherent argument.",
+    },
+    {
+      term: "Report",
+      definition:
+        "A formal text that presents findings in an organised way, often with headings and recommendations.",
+    },
+    {
+      term: "Review",
+      definition:
+        "A text that evaluates something, giving opinions supported by reasons and evidence.",
+    },
+    {
+      term: "Formal register",
+      definition:
+        "Language that is objective, precise and avoids slang, contractions and chatty phrases.",
+    },
+    {
+      term: "Recommendation",
+      definition:
+        "A suggested course of action at the end of a report, based on the evidence presented.",
+    },
   ],
   concepts: [
     {
       id: "el11-u2-writing-from-source",
       title: "Writing in response to a source text",
-      skill: "Use information from a source selectively and critically, adding your own voice and viewpoint.",
+      skill:
+        "Use information from a source selectively and critically, adding your own voice and viewpoint.",
       lesson: {
         sections: [
           {
@@ -72,13 +95,27 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Select-challenge-extend", statement: "Choose facts, question their meaning, and add your own reasoning or example." },
-          { name: "Paraphrase", statement: "Restate a source detail in your own words, keeping the meaning but changing structure and vocabulary." },
-          { name: "Quotation use", statement: "Quote only short, powerful phrases and always comment on them." },
+          {
+            name: "Select-challenge-extend",
+            statement:
+              "Choose facts, question their meaning, and add your own reasoning or example.",
+          },
+          {
+            name: "Paraphrase",
+            statement:
+              "Restate a source detail in your own words, keeping the meaning but changing structure and vocabulary.",
+          },
+          {
+            name: "Quotation use",
+            statement:
+              "Quote only short, powerful phrases and always comment on them.",
+          },
         ],
         workedExample: {
-          problem: "Using the news report, write two paragraphs of a letter to Dr Okafor opposing the trial.",
-          solution: "Model: 'Dear Dr Okafor, I write as a parent who admires the ambition of the four-day proposal but cannot support it as it stands. You describe Fridays as time for pupils to \"breathe\"; for the many families who work shifts, however, an unsupervised Friday is not breathing space but a gap in the safety net. Your own survey makes the point: more than half of the 400 families did not support the plan, and several said plainly that they cannot afford childcare. A policy that works best for families with flexible jobs risks widening the very inequalities a school should narrow.' The letter paraphrases, interprets a statistic, quotes briefly and keeps a respectful formal register.",
+          problem:
+            "Using the news report, write two paragraphs of a letter to Dr Okafor opposing the trial.",
+          solution:
+            "Model: 'Dear Dr Okafor, I write as a parent who admires the ambition of the four-day proposal but cannot support it as it stands. You describe Fridays as time for pupils to \"breathe\"; for the many families who work shifts, however, an unsupervised Friday is not breathing space but a gap in the safety net. Your own survey makes the point: more than half of the 400 families did not support the plan, and several said plainly that they cannot afford childcare. A policy that works best for families with flexible jobs risks widening the very inequalities a school should narrow.' The letter paraphrases, interprets a statistic, quotes briefly and keeps a respectful formal register.",
         },
       },
       questions: [
@@ -91,18 +128,49 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Ignore the statistic because it comes from the source." },
-              { id: "b", text: "Point out that 54 per cent of families did not back the plan, and comment on what that suggests." },
-              { id: "c", text: "Say that 46 per cent is a high figure and everyone agrees." },
-              { id: "d", text: "Copy the whole sentence into your answer without comment." },
+              {
+                id: "a",
+                text: "Ignore the statistic because it comes from the source.",
+              },
+              {
+                id: "b",
+                text: "Point out that 54 per cent of families did not back the plan, and comment on what that suggests.",
+              },
+              {
+                id: "c",
+                text: "Say that 46 per cent is a high figure and everyone agrees.",
+              },
+              {
+                id: "d",
+                text: "Copy the whole sentence into your answer without comment.",
+              },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "skill", name: "Interpreting evidence", statement: "Turn a statistic into an argument by interpreting what it shows." }],
-            steps: [{ reasoning: "Reinterpreting 46 per cent as less than half supports the opposing argument and shows critical use of the source.", evidence: "46 per cent supported the plan", marks: 1, markCode: "AO4" }],
-            finalAnswer: "**(b)** Reframe it to show a majority did not back the plan.",
-            commonErrors: ["Copying without comment (b).", "Misreading 46 per cent as a majority (d)."],
+            principles: [
+              {
+                kind: "skill",
+                name: "Interpreting evidence",
+                statement:
+                  "Turn a statistic into an argument by interpreting what it shows.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Reinterpreting 46 per cent as less than half supports the opposing argument and shows critical use of the source.",
+                evidence: "46 per cent supported the plan",
+                marks: 1,
+                markCode: "AO4",
+              },
+            ],
+            finalAnswer:
+              "**(b)** Reframe it to show a majority did not back the plan.",
+            commonErrors: [
+              "Copying without comment (b).",
+              "Misreading 46 per cent as a majority (d).",
+            ],
           },
         },
         {
@@ -113,15 +181,45 @@ export const lesson22: Lesson = {
           stem: "Write one paragraph (about 80 words) for a speech to parents supporting the trial. Use at least one detail from the report, in your own words.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Paraphrase and respond", statement: "Use a source detail in your own words and add your reasoning." }],
-            steps: [
-              { reasoning: "Uses at least one detail from the report accurately and selectively, such as the 12 per cent of lessons lost.", marks: 1, markCode: "AO4" },
-              { reasoning: "Paraphrases rather than copies and comments on the detail.", marks: 1, markCode: "AO4" },
-              { reasoning: "Uses direct address and an appropriate spoken register, with rhetorical features.", marks: 1, markCode: "AO4" },
-              { reasoning: "Accurate and controlled sentences and punctuation.", marks: 1, markCode: "AO5" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Paraphrase and respond",
+                statement:
+                  "Use a source detail in your own words and add your reasoning.",
+              },
             ],
-            finalAnswer: "Model: 'Friends, imagine a school where one lesson in eight is lost to cover and chaos. That is our reality, and it is why I welcome a trial that gives teachers a day to prepare and pupils a day to grow. Change always feels risky; standing still costs more.'",
-            commonErrors: ["Copying a sentence from the report.", "Ignoring the audience of parents."],
+            steps: [
+              {
+                reasoning:
+                  "Uses at least one detail from the report accurately and selectively, such as the 12 per cent of lessons lost.",
+                marks: 1,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Paraphrases rather than copies and comments on the detail.",
+                marks: 1,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Uses direct address and an appropriate spoken register, with rhetorical features.",
+                marks: 1,
+                markCode: "AO4",
+              },
+              {
+                reasoning: "Accurate and controlled sentences and punctuation.",
+                marks: 1,
+                markCode: "AO5",
+              },
+            ],
+            finalAnswer:
+              "Model: 'Friends, imagine a school where one lesson in eight is lost to cover and chaos. That is our reality, and it is why I welcome a trial that gives teachers a day to prepare and pupils a day to grow. Change always feels risky; standing still costs more.'",
+            commonErrors: [
+              "Copying a sentence from the report.",
+              "Ignoring the audience of parents.",
+            ],
           },
         },
         {
@@ -133,18 +231,52 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Select-challenge-extend", statement: "Use the source as a springboard, not a script." },
-              { kind: "convention", name: "Newsletter article", statement: "Headline, clear viewpoint, structure, an engaged voice for a school audience." },
+              {
+                kind: "skill",
+                name: "Select-challenge-extend",
+                statement: "Use the source as a springboard, not a script.",
+              },
+              {
+                kind: "convention",
+                name: "Newsletter article",
+                statement:
+                  "Headline, clear viewpoint, structure, an engaged voice for a school audience.",
+              },
             ],
             steps: [
-              { reasoning: "Selects and interprets source details with a clear viewpoint, without copying.", marks: 4, markCode: "AO4" },
-              { reasoning: "Adds original examples or reasoning, and includes a counter-argument.", marks: 3, markCode: "AO4" },
-              { reasoning: "Sustained voice and register for the audience, with a strong opening and ending.", marks: 3, markCode: "AO4" },
-              { reasoning: "Technical accuracy, sentence variety and vocabulary.", marks: 2, markCode: "AO5" },
+              {
+                reasoning:
+                  "Selects and interprets source details with a clear viewpoint, without copying.",
+                marks: 4,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Adds original examples or reasoning, and includes a counter-argument.",
+                marks: 3,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Sustained voice and register for the audience, with a strong opening and ending.",
+                marks: 3,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Technical accuracy, sentence variety and vocabulary.",
+                marks: 2,
+                markCode: "AO5",
+              },
             ],
-            finalAnswer: "A top-band article treats the report as evidence to be weighed, adds personal examples, concedes the childcare concern, and ends with a memorable and balanced judgement.",
+            finalAnswer:
+              "A top-band article treats the report as evidence to be weighed, adds personal examples, concedes the childcare concern, and ends with a memorable and balanced judgement.",
             levels: levels(12, "writing from a source"),
-            commonErrors: ["Retelling the report.", "A viewpoint that disappears halfway.", "No original ideas."],
+            commonErrors: [
+              "Retelling the report.",
+              "A viewpoint that disappears halfway.",
+              "No original ideas.",
+            ],
           },
         },
         {
@@ -154,32 +286,129 @@ export const lesson22: Lesson = {
           extract: SOURCE,
           stem: "Read the news report on the four-day school week.",
           parts: [
-            { label: "a", prompt: "Give two reasons the headteacher gives for the trial.", marks: 2 },
-            { label: "b", prompt: "Explain why the parent's question 'Who looks after a fifteen-year-old on a day off?' is effective in the report.", marks: 4 },
-            { label: "c", prompt: "Write a formal letter (about 450 words) to Dr Okafor giving your view of the proposal. Use details from the report where relevant.", marks: 22 },
+            {
+              label: "a",
+              prompt: "Give two reasons the headteacher gives for the trial.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why the parent's question 'Who looks after a fifteen-year-old on a day off?' is effective in the report.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write a formal letter (about 450 words) to Dr Okafor giving your view of the proposal. Use details from the report where relevant.",
+              marks: 22,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Retrieval", statement: "Select two accurate reasons from the text." },
-              { kind: "technique", name: "Rhetorical question", statement: "A question that exposes a practical problem and invites sympathy." },
-              { kind: "convention", name: "Formal letter", statement: "Address, salutation, clear purpose, formal register and correct sign-off." },
+              {
+                kind: "skill",
+                name: "Retrieval",
+                statement: "Select two accurate reasons from the text.",
+              },
+              {
+                kind: "technique",
+                name: "Rhetorical question",
+                statement:
+                  "A question that exposes a practical problem and invites sympathy.",
+              },
+              {
+                kind: "convention",
+                name: "Formal letter",
+                statement:
+                  "Address, salutation, clear purpose, formal register and correct sign-off.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "It would give young people room to breathe.", evidence: "give young people room to breathe", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "It would reduce the 12 per cent of lessons lost to teacher absence.", evidence: "12 per cent of lessons currently lost", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "It puts a real, personal worry in the report, giving a human voice to the statistics.", evidence: "I work shifts", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "The rhetorical question makes the reader consider the answer for themselves, creating sympathy.", evidence: "Who looks after a fifteen-year-old on a day off?", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "'a day off' contrasts with the school's idea of purposeful study, hinting that families see Fridays as empty time.", evidence: "a day off", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "The mother's quoted speech adds credibility and balance to the news report.", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Clear purpose and viewpoint, with details from the report used selectively and interpreted, not copied.", marks: 7, markCode: "AO4" },
-              { part: "c", reasoning: "A fair counter-argument and a rebuttal, with developed reasoning and original examples.", marks: 5, markCode: "AO4" },
-              { part: "c", reasoning: "Formal register, correct letter conventions, tone fitted to a headteacher, convincing opening and ending.", marks: 4, markCode: "AO4" },
-              { part: "c", reasoning: "Technical accuracy: varied punctuation, sentence structures, spelling and ambitious vocabulary.", marks: 6, markCode: "AO5" },
+              {
+                part: "a",
+                reasoning: "It would give young people room to breathe.",
+                evidence: "give young people room to breathe",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "It would reduce the 12 per cent of lessons lost to teacher absence.",
+                evidence: "12 per cent of lessons currently lost",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "It puts a real, personal worry in the report, giving a human voice to the statistics.",
+                evidence: "I work shifts",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The rhetorical question makes the reader consider the answer for themselves, creating sympathy.",
+                evidence: "Who looks after a fifteen-year-old on a day off?",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'a day off' contrasts with the school's idea of purposeful study, hinting that families see Fridays as empty time.",
+                evidence: "a day off",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The mother's quoted speech adds credibility and balance to the news report.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Clear purpose and viewpoint, with details from the report used selectively and interpreted, not copied.",
+                marks: 7,
+                markCode: "AO4",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A fair counter-argument and a rebuttal, with developed reasoning and original examples.",
+                marks: 5,
+                markCode: "AO4",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Formal register, correct letter conventions, tone fitted to a headteacher, convincing opening and ending.",
+                marks: 4,
+                markCode: "AO4",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Technical accuracy: varied punctuation, sentence structures, spelling and ambitious vocabulary.",
+                marks: 6,
+                markCode: "AO5",
+              },
             ],
-            finalAnswer: "(a) To give young people room to breathe; to cut the 12 per cent of lessons lost to absence. (b) The question gives a worried parent a voice and makes readers think of the practical problem for working families. (c) A top-band letter is formal, builds a reasoned case using the report's evidence critically, concedes and rebuts, and ends with a constructive proposal.",
+            finalAnswer:
+              "(a) To give young people room to breathe; to cut the 12 per cent of lessons lost to absence. (b) The question gives a worried parent a voice and makes readers think of the practical problem for working families. (c) A top-band letter is formal, builds a reasoned case using the report's evidence critically, concedes and rebuts, and ends with a constructive proposal.",
             levels: levels(22, "writing a formal letter", "c"),
-            commonErrors: ["Informal register in a letter to a headteacher.", "Forgetting 'Yours sincerely' or 'Yours faithfully' conventions.", "Copying details wholesale."],
+            commonErrors: [
+              "Informal register in a letter to a headteacher.",
+              "Forgetting 'Yours sincerely' or 'Yours faithfully' conventions.",
+              "Copying details wholesale.",
+            ],
           },
         },
       ],
@@ -187,7 +416,8 @@ export const lesson22: Lesson = {
     {
       id: "el11-u2-reports-reviews",
       title: "Reports and reviews",
-      skill: "Structure a report with headings and recommendations, and a review with balanced, evidenced judgements.",
+      skill:
+        "Structure a report with headings and recommendations, and a review with balanced, evidenced judgements.",
       lesson: {
         sections: [
           {
@@ -204,13 +434,27 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Report structure", statement: "Title, introduction, headed findings, conclusion and recommendation." },
-          { name: "Review structure", statement: "First impression, specific strengths, specific weaknesses, value, verdict." },
-          { name: "Balanced judgement", statement: "'Although X, the real strength is Y' keeps a review fair and sophisticated." },
+          {
+            name: "Report structure",
+            statement:
+              "Title, introduction, headed findings, conclusion and recommendation.",
+          },
+          {
+            name: "Review structure",
+            statement:
+              "First impression, specific strengths, specific weaknesses, value, verdict.",
+          },
+          {
+            name: "Balanced judgement",
+            statement:
+              "'Although X, the real strength is Y' keeps a review fair and sophisticated.",
+          },
         ],
         workedExample: {
-          problem: "Write the opening paragraph and recommendation of a report to the headteacher on litter at school.",
-          solution: "Model: 'Report on Litter in the Lower School Yard. Purpose: This report examines the quantity and causes of litter in the Lower School yard and recommends action. Findings were gathered through observation at three break times and a survey of 60 pupils. ... Recommendation: It is recommended that two additional bins be placed near the canteen door and that form groups take weekly responsibility for a zone of the yard, with the position reviewed after one term.' This uses a clear title, a purpose statement, impersonal verbs and a practical, evidence-linked recommendation.",
+          problem:
+            "Write the opening paragraph and recommendation of a report to the headteacher on litter at school.",
+          solution:
+            "Model: 'Report on Litter in the Lower School Yard. Purpose: This report examines the quantity and causes of litter in the Lower School yard and recommends action. Findings were gathered through observation at three break times and a survey of 60 pupils. ... Recommendation: It is recommended that two additional bins be placed near the canteen door and that form groups take weekly responsibility for a zone of the yard, with the position reviewed after one term.' This uses a clear title, a purpose statement, impersonal verbs and a practical, evidence-linked recommendation.",
         },
       },
       questions: [
@@ -224,16 +468,34 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Direct address such as 'Hello, readers!'" },
               { id: "b", text: "A cliffhanger ending" },
-              { id: "c", text: "Headed sections and a recommendation at the end" },
+              {
+                id: "c",
+                text: "Headed sections and a recommendation at the end",
+              },
               { id: "d", text: "Slang and chatty humour" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "convention", name: "Report conventions", statement: "Headings, objective language and recommendations." }],
-            steps: [{ reasoning: "Reports use headings and recommendations to help decision-makers.", marks: 1, markCode: "AO4" }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Report conventions",
+                statement: "Headings, objective language and recommendations.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Reports use headings and recommendations to help decision-makers.",
+                marks: 1,
+                markCode: "AO4",
+              },
+            ],
             finalAnswer: "**(c)** Headed sections and a recommendation.",
-            commonErrors: ["Choosing (d), confusing a report with a blog or speech."],
+            commonErrors: [
+              "Choosing (d), confusing a report with a blog or speech.",
+            ],
           },
         },
         {
@@ -244,14 +506,41 @@ export const lesson22: Lesson = {
           stem: "Explain how the writer of the review keeps the judgement of The Lantern Cafe balanced. Use quotations.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Balanced review", statement: "Strengths and weaknesses are both given specific evidence." }],
-            steps: [
-              { reasoning: "Praises with specific detail.", evidence: "moist, sharp and absurdly generous", marks: 1, markCode: "AO2" },
-              { reasoning: "Criticises with specific detail.", evidence: "merely ordinary", marks: 1, markCode: "AO2" },
-              { reasoning: "Uses contrast connectives ('though', 'by contrast', 'yet') to weigh them and reaches a qualified verdict.", evidence: "Recommended for a long afternoon, less so for a quick bite", marks: 1, markCode: "AO2" },
+            principles: [
+              {
+                kind: "convention",
+                name: "Balanced review",
+                statement:
+                  "Strengths and weaknesses are both given specific evidence.",
+              },
             ],
-            finalAnswer: "The writer praises the lemon cake as 'moist, sharp and absurdly generous' but calls the sandwich 'merely ordinary', using connectives like 'by contrast' and 'yet' and a qualified verdict.",
-            commonErrors: ["Saying 'it has good and bad points' without evidence."],
+            steps: [
+              {
+                reasoning: "Praises with specific detail.",
+                evidence: "moist, sharp and absurdly generous",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Criticises with specific detail.",
+                evidence: "merely ordinary",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Uses contrast connectives ('though', 'by contrast', 'yet') to weigh them and reaches a qualified verdict.",
+                evidence:
+                  "Recommended for a long afternoon, less so for a quick bite",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "The writer praises the lemon cake as 'moist, sharp and absurdly generous' but calls the sandwich 'merely ordinary', using connectives like 'by contrast' and 'yet' and a qualified verdict.",
+            commonErrors: [
+              "Saying 'it has good and bad points' without evidence.",
+            ],
           },
         },
         {
@@ -262,18 +551,51 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Review structure", statement: "Scene, specific detail, contrast, verdict." },
-              { kind: "technique", name: "Sensory detail", statement: "Precise sensory vocabulary brings a review alive." },
+              {
+                kind: "convention",
+                name: "Review structure",
+                statement: "Scene, specific detail, contrast, verdict.",
+              },
+              {
+                kind: "technique",
+                name: "Sensory detail",
+                statement: "Precise sensory vocabulary brings a review alive.",
+              },
             ],
             steps: [
-              { reasoning: "Engaging opening that sets the scene and establishes an authoritative voice.", marks: 3, markCode: "AO4" },
-              { reasoning: "Specific, evidenced strengths and weaknesses with sensory detail.", marks: 3, markCode: "AO4" },
-              { reasoning: "A balanced, qualified verdict and sense of audience.", marks: 2, markCode: "AO4" },
-              { reasoning: "Accurate, varied sentences and ambitious vocabulary.", marks: 2, markCode: "AO5" },
+              {
+                reasoning:
+                  "Engaging opening that sets the scene and establishes an authoritative voice.",
+                marks: 3,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Specific, evidenced strengths and weaknesses with sensory detail.",
+                marks: 3,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "A balanced, qualified verdict and sense of audience.",
+                marks: 2,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Accurate, varied sentences and ambitious vocabulary.",
+                marks: 2,
+                markCode: "AO5",
+              },
             ],
-            finalAnswer: "A top-band review has a vivid opening, precise details of both praise and criticism, a controlled witty voice and a qualified verdict that says who the place suits.",
+            finalAnswer:
+              "A top-band review has a vivid opening, precise details of both praise and criticism, a controlled witty voice and a qualified verdict that says who the place suits.",
             levels: levels(10, "review writing"),
-            commonErrors: ["Vague adjectives such as 'nice' and 'good'.", "No criticism at all.", "Ending without a verdict."],
+            commonErrors: [
+              "Vague adjectives such as 'nice' and 'good'.",
+              "No criticism at all.",
+              "Ending without a verdict.",
+            ],
           },
         },
         {
@@ -282,31 +604,116 @@ export const lesson22: Lesson = {
           totalMarks: 24,
           stem: "Your school council has asked you to investigate whether the school library should open on Saturday mornings.",
           parts: [
-            { label: "a", prompt: "Write a suitable title and a three-sentence introduction stating the purpose of a report.", marks: 4 },
-            { label: "b", prompt: "Write the Findings section (about 150 words) with at least two sub-headings and specific, realistic evidence.", marks: 8 },
-            { label: "c", prompt: "Write the Conclusion and Recommendation (about 100 words), and then explain in two sentences how your report differs in tone from a magazine review.", marks: 12 },
+            {
+              label: "a",
+              prompt:
+                "Write a suitable title and a three-sentence introduction stating the purpose of a report.",
+              marks: 4,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write the Findings section (about 150 words) with at least two sub-headings and specific, realistic evidence.",
+              marks: 8,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write the Conclusion and Recommendation (about 100 words), and then explain in two sentences how your report differs in tone from a magazine review.",
+              marks: 12,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Report structure", statement: "Title, purpose, headed findings, recommendation." },
-              { kind: "convention", name: "Formal register", statement: "Impersonal, objective language." },
-              { kind: "skill", name: "Evidence", statement: "Precise, plausible evidence supports every claim." },
+              {
+                kind: "convention",
+                name: "Report structure",
+                statement: "Title, purpose, headed findings, recommendation.",
+              },
+              {
+                kind: "convention",
+                name: "Formal register",
+                statement: "Impersonal, objective language.",
+              },
+              {
+                kind: "skill",
+                name: "Evidence",
+                statement: "Precise, plausible evidence supports every claim.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Appropriate, specific title.", marks: 1, markCode: "AO4" },
-              { part: "a", reasoning: "A clear statement of purpose and method in formal, accurate prose.", marks: 3, markCode: "AO4" },
-              { part: "b", reasoning: "At least two sub-headings and logically organised findings.", marks: 3, markCode: "AO4" },
-              { part: "b", reasoning: "Specific evidence such as survey numbers, usage figures or costs.", marks: 3, markCode: "AO4" },
-              { part: "b", reasoning: "Formal register and accurate expression.", marks: 2, markCode: "AO5" },
-              { part: "c", reasoning: "A clear conclusion that follows from the findings.", marks: 4, markCode: "AO4" },
-              { part: "c", reasoning: "A practical, justified recommendation with a review date or conditions.", marks: 4, markCode: "AO4" },
-              { part: "c", reasoning: "Correctly identifies the difference in tone: reports are objective and impersonal whereas reviews are subjective and voice-led.", marks: 2, markCode: "AO4" },
-              { part: "c", reasoning: "Technical accuracy and formal vocabulary.", marks: 2, markCode: "AO5" },
+              {
+                part: "a",
+                reasoning: "Appropriate, specific title.",
+                marks: 1,
+                markCode: "AO4",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "A clear statement of purpose and method in formal, accurate prose.",
+                marks: 3,
+                markCode: "AO4",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "At least two sub-headings and logically organised findings.",
+                marks: 3,
+                markCode: "AO4",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Specific evidence such as survey numbers, usage figures or costs.",
+                marks: 3,
+                markCode: "AO4",
+              },
+              {
+                part: "b",
+                reasoning: "Formal register and accurate expression.",
+                marks: 2,
+                markCode: "AO5",
+              },
+              {
+                part: "c",
+                reasoning: "A clear conclusion that follows from the findings.",
+                marks: 4,
+                markCode: "AO4",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A practical, justified recommendation with a review date or conditions.",
+                marks: 4,
+                markCode: "AO4",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Correctly identifies the difference in tone: reports are objective and impersonal whereas reviews are subjective and voice-led.",
+                marks: 2,
+                markCode: "AO4",
+              },
+              {
+                part: "c",
+                reasoning: "Technical accuracy and formal vocabulary.",
+                marks: 2,
+                markCode: "AO5",
+              },
             ],
-            finalAnswer: "A top response gives a precise title and purpose, organised and evidenced findings under sub-headings, and a conclusion and recommendation that follow logically. It notes that a report uses impersonal, objective language, while a review uses a personal voice and opinion.",
-            levels: [...levels(8, "report findings", "b"), ...levels(12, "conclusion and recommendation", "c")],
-            commonErrors: ["No headings.", "Opinions with no evidence.", "Chatty register."],
+            finalAnswer:
+              "A top response gives a precise title and purpose, organised and evidenced findings under sub-headings, and a conclusion and recommendation that follow logically. It notes that a report uses impersonal, objective language, while a review uses a personal voice and opinion.",
+            levels: [
+              ...levels(8, "report findings", "b"),
+              ...levels(12, "conclusion and recommendation", "c"),
+            ],
+            commonErrors: [
+              "No headings.",
+              "Opinions with no evidence.",
+              "Chatty register.",
+            ],
           },
         },
       ],

@@ -48,14 +48,17 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Resting and action potentials",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "At rest the neuron's membrane is about $-70\\ \\text{mV}$ inside relative to outside, maintained by the **$\\text{Na}^+/\\text{K}^+$ pump** (3 Na$^+$ out, 2 K$^+$ in per ATP) and by leak channels. When a stimulus depolarises the membrane past the **threshold** (about $-55\\ \\text{mV}$), voltage-gated $\\text{Na}^+$ channels open and Na$^+$ floods in — the membrane depolarises to about $+40\\ \\text{mV}$. Voltage-gated K$^+$ channels then open, K$^+$ leaves and the membrane **repolarises**. The **refractory period** prevents immediate re-firing, so impulses travel one way.",
           },
           {
             heading: "Conduction speed and synapses",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Myelin** insulates axons, forcing the impulse to jump between **nodes of Ranvier** — **saltatory conduction** is much faster. At a synapse, depolarisation opens voltage-gated $\\text{Ca}^{2+}$ channels; Ca$^{2+}$ influx triggers exocytosis of neurotransmitter vesicles (e.g. acetylcholine or glutamate), which diffuses across the cleft and binds receptors on the postsynaptic membrane. Signals are terminated by enzymatic breakdown or reuptake. **Spatial summation** (many simultaneous inputs) and **temporal summation** (repeated inputs) determine whether the threshold is reached.",
           },
           {
             heading: "Synaptic plasticity",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Synapses can strengthen or weaken with use — **long-term potentiation (LTP)** underlies learning and memory. Repeated stimulation increases neurotransmitter release and receptor numbers. Plasticity declines with age and is impaired in neurodegenerative diseases; it is also hijacked in addiction, where drug-driven dopamine signals strengthen drug-associated pathways.",
           },
         ],
@@ -79,6 +82,7 @@ export const lesson61: Lesson = {
         workedExample: {
           problem:
             "A neuron receives two weak stimuli 5 ms apart. Each alone is below threshold, but together they trigger an action potential. Explain the mechanism.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "This is **temporal summation**: each sub-threshold stimulus produces a small graded depolarisation that persists briefly; the second arrives before the first decays, so their effects add, depolarising the membrane past threshold and triggering an action potential.",
         },
@@ -1078,14 +1082,17 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Negative feedback axes",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Endocrine control relies on **negative feedback**: the hormone's effect reduces the stimulus that triggered it. The **hypothalamus-pituitary-thyroid axis** works this way — TRH releases TSH, TSH releases thyroxine, and high thyroxine inhibits TRH and TSH. Similarly, high blood glucose triggers insulin release, which lowers glucose and thereby reduces further insulin secretion.",
           },
           {
             heading: "Glucose homeostasis and diabetes",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "After a meal, blood glucose rises; pancreatic $\\beta$-cells secrete **insulin**, which increases cellular glucose uptake and glycogen storage in liver and muscle. Between meals, low glucose triggers $\\alpha$-cells to release **glucagon**, stimulating glycogen breakdown and gluconeogenesis. **Type 1 diabetes** is autoimmune destruction of $\\beta$-cells — insulin-dependent. **Type 2 diabetes** involves insulin resistance — cells respond poorly despite normal or high insulin; linked to obesity and sedentary lifestyle.",
           },
           {
             heading: "Positive feedback, osmoregulation and disruptors",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Positive feedback** amplifies its stimulus until completion: oxytocin in childbirth (contractions → more oxytocin) and clotting cascade are examples. **ADH** controls water balance via negative feedback on osmoreceptors. **Endocrine disruptors** — chemicals mimicking or blocking hormones, such as BPA or some pesticides — can alter development and reproduction at low doses, raising concerns about environmental health.",
           },
         ],
@@ -1109,6 +1116,7 @@ export const lesson61: Lesson = {
         workedExample: {
           problem:
             "Blood glucose rises after a carbohydrate meal. Trace the hormonal response that returns it to normal.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Glucose rises → pancreatic $\\beta$-cells detect it and secrete insulin → insulin binds receptors on muscle, liver and fat cells → glucose uptake increases and excess is stored as glycogen → blood glucose falls → insulin secretion decreases (negative feedback restores the set point).",
         },
@@ -2128,6 +2136,76 @@ export const lesson61: Lesson = {
               "Reversing the feedback direction — cortisol SUPPRESSES the axis once levels are adequate.",
             ],
             examinerNote: "M1 A1.",
+          },
+        },
+        {
+          id: "biohl-u6-endocrine-control-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Nervous and Endocrine Coordination, the figure tabulates four recorded sample counts. Calculate the range, the mean count, and the percentage decrease from the first to the last sample.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded biological values",
+                columns: ["Sample", "Count", "Unit"],
+                rows: [
+                  ["Sample 1", "120", "individuals"],
+                  ["Sample 2", "80", "individuals"],
+                  ["Sample 3", "60", "individuals"],
+                  ["Sample 4", "40", "individuals"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Range of counts", answer: 80, unit: "individuals" },
+              { label: "Mean count", answer: 75, unit: "individuals" },
+              {
+                label: "Percentage decrease from first to last sample",
+                answer: 66.7,
+                tolerance: 0.1,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest count is $120$ and the smallest is $40$, so the range is $120 - 40 = 80$.",
+                working: "120 - 40 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(120 + 80 + 60 + 40)/4 = 300/4 = 75$.",
+                working: "\\frac{120+80+60+40}{4} = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(120 - 40)/120 \\times 100 = 66.7\\%$.",
+                working: "\\frac{120-40}{120} \\times 100 = 66.7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80$ individuals; $75$ individuals; $66.7\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

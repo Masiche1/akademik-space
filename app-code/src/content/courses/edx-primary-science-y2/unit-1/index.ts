@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Living Things",
   description:
     "Classifying animals, life cycles, habitats and adaptations, the human body, plants and seasonal change.",
-  lessons: [lesson101, lesson102, lesson103, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson101,
+    lesson102,
+    lesson103,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

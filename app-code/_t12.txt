@@ -1,0 +1,102 @@
+========================= T1: Basic Probability and Probability Notation
+[1] A fair six-sided die is rolled once. Find the probability of obtaining a 4.
+[2] A fair coin is tossed once. Find the probability of obtaining a head.
+[3] A card is selected randomly from a standard deck of 52 cards. Find the probability of selecting a king.
+[4] A bag contains 5 red balls, 3 blue balls and 2 green balls. One ball is selected randomly. Find the probability that it is blue.
+[5] A fair six-sided die is rolled. Find the probability of obtaining an even number.
+[6] A number is selected randomly from the integers 1 to 20 inclusive. Find the probability that the number is a multiple of 5.
+[7] A letter is selected randomly from the word PROBABILITY. Find the probability of selecting the letter B.
+[8] A spinner is divided into 8 equal sections numbered 1 to 8. Find the probability of obtaining a number greater than 5.
+[9] A box contains 12 identical tickets numbered 1 to 12. One ticket is selected randomly. Find the probability that its number is prime.
+[10] A class has 18 boys and 22 girls. One student is selected randomly. Find the probability that the selected student is a girl.
+[11] A fair die is rolled once. Find the probability of obtaining a number less than 5.
+[12] Two coins are tossed simultaneously. Find the probability of obtaining exactly one head.
+[13] A card is selected randomly from a standard deck. Find the probability of selecting a red card.
+[14] A bag contains 7 white balls, 5 black balls and 8 yellow balls. One ball is selected randomly. Find the probability that it is neither white nor black.
+[15] An integer is selected randomly from 1 to 30 inclusive. Find the probability that it is divisible by either 3 or 5.
+[16] A fair six-sided die is rolled twice. Find the probability that the sum of the two scores is 7.
+[17] A number is selected randomly from the integers 1 to 50 inclusive. Find the probability that it is a perfect square.
+[18] A password consists of one randomly selected digit from 0 to 9. Find the probability that the digit is odd or zero.
+[19] A bag contains 4 red, 6 blue and 10 green balls. One ball is selected randomly. Calculate the probability that it is not green.
+[20] A school has 120 students, of whom 48 study Biology. A student is selected randomly. Find the probability that the student does not study Biology.
+[21] A fair die is rolled once. Let \(A\) represent obtaining an even number and \(B\) represent obtaining a number greater than 3. Find: /  /    a. \(P(A)\) /  /    b. \(P(B)\) /  /    c. \(P(A\cap B)\)
+[22] Two fair dice are rolled. Find the probability that the product of their scores is even.
+[23] A card is selected randomly from a standard deck of 52 cards. Find the probability that it is either a queen or a heart.
+[24] An integer is selected randomly from 1 to 100 inclusive. Find the probability that it is divisible by 4 but not by 8.
+[25] A bag contains 5 red, 4 blue and 3 yellow balls. Two balls are selected simultaneously without replacement. Find the probability that both balls are red.
+[26] A fair coin is tossed four times. Find the probability of obtaining exactly three heads.
+[27] A number is selected randomly from 1 to 60 inclusive. Find the probability that it is divisible by 2, 3 or both.
+[28] A class contains 15 students who study Mathematics, 12 who study Physics and 5 who study both subjects. If there are 30 students altogether, find the probability that a randomly selected student studies at least one of the two subjects.
+[29] A fair die is rolled three times. Find the probability of obtaining no sixes.
+[30] A box contains 6 defective and 24 non-defective electronic components. One component is selected randomly. Find the probability that it is defective.
+[31] A fair six-sided die is rolled twice. Find the probability that the sum of the scores is greater than 9.
+[32] A standard deck of 52 cards is shuffled. Two cards are selected without replacement. Find the probability that both are aces.
+[33] A bag contains 8 red balls and 12 blue balls. Three balls are selected simultaneously. Find the probability that exactly two are red.
+[34] An integer is selected randomly from 1 to 120 inclusive. Find the probability that it is divisible by exactly one of 2 and 3.
+[35] Two fair dice are rolled. Find the probability that: /  /    a. Both scores are equal. /  /    b. The scores differ by exactly 2. /  /    c. The sum is a prime number.
+[36] A company manufactures light bulbs. The probability that a randomly selected bulb is defective is 0.04. If 5 bulbs are independently selected, find the probability that none is defective.
+[37] A school randomly selects one student from 40 students. The probability that the student studies Mathematics is 0.65, while the probability that the student studies Physics is 0.45. If 0.25 study both subjects, find the probability that the student studies neither subject.
+[38] A fair spinner has 10 equally sized sections numbered 1 to 10. It is spun twice. Find the probability that the product of the two outcomes is a multiple of 10.
+[39] A committee of 3 students is selected from 5 boys and 4 girls. Find the probability that the committee contains at least one girl.
+[40] A box contains 10 numbered balls, labelled 1 to 10. Two balls are selected without replacement. Find the probability that their sum is an odd number.
+[41] Two fair six-sided dice are rolled simultaneously. Find the probability that the absolute difference between their scores is less than 2.
+[42] A bag contains 5 red, 6 blue and 4 green balls. Three balls are selected without replacement. Find the probability that all three selected balls are different colours.
+[43] A number is selected randomly from the integers 1 to 200 inclusive. Find the probability that it is divisible by 6 or 10 but not by 15.
+[44] Three fair coins are tossed simultaneously. Define the random variable \(X\) as the number of heads obtained. Find the probability distribution of \(X\).
+[45] A fair six-sided die is rolled repeatedly until a 6 is obtained. Find the probability that the first 6 occurs on the fourth roll.
+[46] A student answers 8 multiple-choice questions, each having 4 possible answers, of which only one is correct. Assuming random guessing, find the probability of obtaining exactly 5 correct answers.
+[47] A manufacturing process produces components with a 3% defect rate. A sample of 10 components is selected independently. Find the probability that at most one component is defective.
+[48] A fair die is rolled four times. Find the probability that at least two of the outcomes are identical.
+[49] A company has three production machines, A, B and C, producing 40%, 35% and 25% of its total output respectively. Their respective defect rates are 2%, 3% and 5%. Calculate the probability that a randomly selected component is defective.
+[50] A game involves rolling two fair six-sided dice. A player wins Ksh 500 if the sum is 7, Ksh 200 if the sum is 11, and loses Ksh 100 for any other outcome. /  /    a. Construct the probability distribution of the player's net gain \(X\). /  /    b. Calculate \(E(X)\). /  /    c. Determine whether the game is fair. /  /    d. Calculate the minimum entry fee required for the organiser to make an expected profit of Ksh 30 per game. /  / --- /  / **Next:** The separate fully worked solutions for Topic 1, including probabili
+========================= T2: Sample Spaces and Events
+[1] A fair coin is tossed once. List the sample space and determine the number of possible outcomes.
+[2] A fair six-sided die is rolled once. Write down the sample space.
+[3] Two coins are tossed simultaneously. List all possible outcomes.
+[4] A fair die is rolled twice. Determine the total number of possible ordered outcomes.
+[5] A spinner has five equal sections numbered 1, 2, 3, 4 and 5. Write down the sample space.
+[6] A bag contains three balls labelled A, B and C. Two balls are selected one after another without replacement. List the possible ordered outcomes.
+[7] A fair coin is tossed three times. Determine the number of possible outcomes.
+[8] A die is rolled once. Let event \(A\) represent obtaining an odd number. Write event \(A\) as a subset of the sample space.
+[9] A number is selected randomly from 1 to 10 inclusive. Let event \(B\) represent selecting a prime number. List the elements of \(B\).
+[10] Two fair dice are rolled. Describe the event \(C\) in which the sum of the scores is 8 by listing all possible ordered outcomes.
+[11] A fair coin is tossed twice. Define: /    - \(A\): obtaining exactly one head. /    - \(B\): obtaining at least one tail. /  /    List the elements of \(A\) and \(B\).
+[12] A die is rolled once. Define \(A\) as obtaining a prime number and \(B\) as obtaining an even number. Determine \(A\cap B\) and \(A\cup B\).
+[13] Two fair dice are rolled. Determine the number of outcomes for which the sum is: /    a. 5   /    b. 9   /    c. Greater than 10.
+[14] A three-digit number is formed using the digits 1, 2 and 3 without repetition. List the sample space.
+[15] A family has three children. Assuming each child is equally likely to be a boy or girl, construct the sample space using B and G.
+[16] A fair die is rolled twice. Let \(A\) represent obtaining a total of 7 and \(B\) represent obtaining a double. Determine whether \(A\) and \(B\) have any common outcomes.
+[17] A card is selected from a standard deck. Define event \(A\) as selecting a heart and event \(B\) as selecting a face card. Describe \(A\cap B\).
+[18] A number is selected randomly from 1 to 20. Define: /    - \(A\): multiples of 2. /    - \(B\): multiples of 3. /  /    List \(A\), \(B\), \(A\cap B\) and \(A\cup B\).
+[19] Two coins are tossed and a die is rolled. Determine the total number of outcomes in the sample space.
+[20] A bag contains four balls labelled 1, 2, 3 and 4. Two balls are selected without replacement. Construct the sample space for ordered selections.
+[21] Two fair dice are rolled. Let: /    - \(A\): the sum is even. /    - \(B\): the product is odd. /  /    Determine \(P(A)\), \(P(B)\) and \(P(A\cap B)\).
+[22] A fair die is rolled three times. Determine the number of outcomes in which exactly two rolls produce a 6.
+[23] A password consists of two different letters selected from A, B, C and D, followed by one digit from 0 to 2. Determine the size of the sample space.
+[24] A family has four children. Determine the number of possible gender arrangements and the number containing exactly two boys.
+[25] Two fair dice are rolled. Define event \(A\) as obtaining a sum less than 6 and event \(B\) as obtaining a difference of 2. List the outcomes in \(A\cap B\).
+[26] A number is selected randomly from 1 to 50. Define: /    - \(A\): perfect squares. /    - \(B\): multiples of 5. /    - \(C\): prime numbers. /  /    Determine \(A\cap B\), \(B\cap C\) and \(A\cup C\).
+[27] A fair coin is tossed four times. Determine the number of possible outcomes containing: /    a. No heads.   /    b. Exactly one head.   /    c. At least three heads.
+[28] A box contains cards numbered 1 to 8. Two cards are selected without replacement. Determine the number of possible unordered selections.
+[29] A fair die is rolled twice. Let \(A\) represent obtaining a sum greater than 8 and \(B\) represent obtaining at least one 5. Determine the number of outcomes in \(A\cup B\).
+[30] A restaurant offers 4 starters, 5 main courses and 3 desserts. A customer selects one item from each category. Construct the sample-space size and determine the probability of selecting a particular combination if all combinations are equally likely.
+[31] Three fair dice are rolled simultaneously. Determine the number of outcomes for which: /    a. All three scores are equal.   /    b. All three scores are different.   /    c. Exactly two scores are equal.
+[32] A four-digit PIN is formed using digits 0–9, with no repeated digits. Determine the total number of possible PINs and the number beginning with zero.
+[33] Two fair dice are rolled. Let \(A\) represent a sum that is prime and \(B\) represent a product that is divisible by 3. Determine the outcomes in \(A\cap B\).
+[34] A committee of 3 people is selected from 5 teachers and 4 students. Determine the sample-space size and the number of committees containing exactly two teachers.
+[35] A fair coin is tossed five times. Determine the number of outcomes in which: /    a. Exactly two heads occur.   /    b. At least four heads occur.   /    c. The first and last tosses are different.
+[36] A bag contains 5 red, 4 blue and 3 green balls. Three balls are selected simultaneously. Determine the number of possible selections and the number containing one ball of each colour.
+[37] Two integers are independently selected from 1 to 10 inclusive. Determine the probability that their sum is greater than 12.
+[38] A six-sided die and an eight-sided die are rolled simultaneously. Determine the sample space size and the probability that the sum is 10.
+[39] A three-letter arrangement is formed from the letters A, B, C, D and E without repetition. Determine the probability that the arrangement contains the letter A.
+[40] Two cards are drawn simultaneously from a standard deck. Determine the probability that both cards belong to the same suit.
+[41] Three fair six-sided dice are rolled. Determine the probability that the sum of the scores is exactly 10.
+[42] Four coins are tossed simultaneously. Determine the probability that the number of heads is greater than the number of tails.
+[43] A five-digit number is formed using the digits 0, 1, 2, 3, 4 and 5 without repetition. Determine the probability that the number is even.
+[44] Two integers \(x\) and \(y\) are independently selected from the set \(\{1,2,3,4,5,6\}\). Determine the probability that \(x^2+y^2\) is a perfect square.
+[45] A fair die is rolled four times. Determine the probability that the maximum score obtained is exactly 5.
+[46] A committee of four people is selected from 6 men and 5 women. Determine the probability that the committee contains at least two women.
+[47] Two cards are selected simultaneously from a standard deck. Determine the probability that their numerical values differ by exactly 2. Treat ace as 1 and jack, queen and king as 11, 12 and 13 respectively.
+[48] A fair coin is tossed six times. Determine the probability that no two consecutive tosses produce heads.
+[49] A three-digit integer is formed using digits 1, 2, 3, 4, 5 and 6 without repetition. Determine the probability that the number is divisible by 3.
+[50] Three fair dice are rolled simultaneously. Let \(A\) be the event that the sum is even, \(B\) the event that all three scores are different, and \(C\) the event that at least one die shows a 6. /  /    a. Determine \(P(A)\). /  /    b. Determine \(P(B)\). /  /    c. Determine \(P(C)\). /  /    d. Determine \(P(A\cap B)\). /  /    e. Determine \(P(A\cup C)\). /  /    f. Determine whether \(B\) and \(C\) are mutually exclusive. /  / --- /  /  /  / ### user / Next /  / ### assistant

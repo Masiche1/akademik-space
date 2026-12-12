@@ -7,40 +7,136 @@ export const lesson32: Lesson = {
   goal: "I CAN build a comprehensive CAS portfolio with evidence and reflections.",
   standards: ["CAS", "Portfolio", "Evidence"],
   vocabulary: [
-    { term: "CAS portfolio", definition: "The complete collection of evidence and reflections submitted for CAS assessment." },
-    { term: "Evidence", definition: "Artifacts proving participation: photos, logs, certificates, reflections." },
-    { term: "Learning outcomes", definition: "Skills and insights gained through CAS, documented in reflections." },
-    { term: "CAS project", definition: "A sustained initiative combining all three strands." },
-    { term: "Supervisor", definition: "Teacher who reviews portfolio and conducts interviews." },
-    { term: "Completion", definition: "Meeting all CAS requirements: hours, strands, reflection, project." },
+    {
+      term: "CAS portfolio",
+      definition:
+        "The complete collection of evidence and reflections submitted for CAS assessment.",
+    },
+    {
+      term: "Evidence",
+      definition:
+        "Artifacts proving participation: photos, logs, certificates, reflections.",
+    },
+    {
+      term: "Learning outcomes",
+      definition:
+        "Skills and insights gained through CAS, documented in reflections.",
+    },
+    {
+      term: "CAS project",
+      definition: "A sustained initiative combining all three strands.",
+    },
+    {
+      term: "Supervisor",
+      definition: "Teacher who reviews portfolio and conducts interviews.",
+    },
+    {
+      term: "Completion",
+      definition:
+        "Meeting all CAS requirements: hours, strands, reflection, project.",
+    },
   ],
   concepts: [
     {
       id: "cas-u3-portfolio-building",
       title: "Building the CAS portfolio",
-      skill: "Organise evidence and reflections into a coherent portfolio demonstrating CAS completion.",
+      skill:
+        "Organise evidence and reflections into a coherent portfolio demonstrating CAS completion.",
       lesson: {
         sections: [
           {
             heading: "Portfolio structure",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Suggested portfolio structure",
+                  columns: ["Section", "Contents"],
+                  rows: [
+                    ["Creativity", "Project photos + reflections"],
+                    ["Activity", "Sport logs + certificates"],
+                    ["Service", "Volunteering records + testimonials"],
+                    ["Project", "Long-term project documentation"],
+                  ],
+                },
+              ],
+              caption: "Organise evidence by strand for easy navigation.",
+            },
             body: "The portfolio should show: regular engagement in all three strands; at least one CAS project; evidence of activities (photos, logs, certificates); and reflections demonstrating learning. Organise by strand or chronologically — consistency aids review.",
           },
           {
             heading: "What makes a strong portfolio",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Strong vs weak portfolios",
+                  columns: ["Strong", "Weak"],
+                  rows: [
+                    ["Shows growth over time", "Random dump of files"],
+                    ["Balanced across strands", "One strand only"],
+                    [
+                      "Evidence + reflection linked",
+                      "Artefacts without context",
+                    ],
+                  ],
+                },
+              ],
+              caption:
+                "Assessors look for growth, balance and genuine engagement.",
+            },
             body: "A strong portfolio demonstrates: genuine engagement (not tokenism); growth over time (skills and perspectives developing); balance across strands; and thoughtful reflection. It should tell a story of your CAS journey, not just list activities.",
           },
           {
             heading: "Digital vs physical",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Digital vs physical portfolio",
+                  columns: ["Digital", "Physical"],
+                  rows: [
+                    ["Easy to update and share", "Tangible, personal"],
+                    ["Can embed video/audio", "No technical issues"],
+                    ["Backup essential", "Can be lost or damaged"],
+                  ],
+                },
+              ],
+              caption: "Many students use digital with a physical backup.",
+            },
             body: "Many schools use digital portfolios (Google Sites, dedicated platforms) for easy updating and sharing. Others use physical folders. Either works — the key is organisation, completeness and regular updating. Do not leave it until the last week.",
           },
         ],
         keyFormulas: [
-          { name: "Portfolio contents", statement: "Strand evidence + project + reflections + learning outcomes" },
-          { name: "Portfolio story", statement: "Shows growth, balance and genuine engagement" },
+          {
+            name: "Portfolio contents",
+            statement:
+              "Strand evidence + project + reflections + learning outcomes",
+          },
+          {
+            name: "Portfolio story",
+            statement: "Shows growth, balance and genuine engagement",
+          },
         ],
         workedExample: {
-          problem: "Organise a CAS portfolio for a student with varied activities.",
-          solution: "Create sections: Creativity (art project photos + reflections), Activity (sport logs + certificates), Service (volunteering records + testimonials), Project (community garden documentation). Add overall reflection summarising growth.",
+          problem:
+            "Organise a CAS portfolio for a student with varied activities.",
+          solution:
+            "Create sections: Creativity (art project photos + reflections), Activity (sport logs + certificates), Service (volunteering records + testimonials), Project (community garden documentation). Add overall reflection summarising growth.",
+          figure: {
+            kind: "process",
+            layout: "column",
+            stages: [
+              { title: "Creativity section", detail: "Photos + reflections" },
+              { title: "Activity section", detail: "Logs + certificates" },
+              { title: "Service section", detail: "Records + testimonials" },
+              {
+                title: "Project + summary",
+                detail: "Project docs + overall reflection",
+              },
+            ],
+            caption: "Each strand gets its own evidence section.",
+          },
         },
       },
       questions: [
@@ -52,7 +148,10 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Regular engagement across all strands with reflection" },
+              {
+                id: "a",
+                text: "Regular engagement across all strands with reflection",
+              },
               { id: "b", text: "Only the most expensive activities" },
               { id: "c", text: "Nothing — it's optional" },
               { id: "d", text: "Only certificates" },
@@ -61,14 +160,31 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio purpose", statement: "Portfolio demonstrates balanced engagement and learning." },
+              {
+                kind: "principle",
+                name: "Portfolio purpose",
+                statement:
+                  "Portfolio demonstrates balanced engagement and learning.",
+              },
             ],
             steps: [
-              { reasoning: "Portfolio shows balanced engagement with reflection.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Portfolio shows balanced engagement with reflection.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Regular engagement across all strands with reflection",
-            commonErrors: ["Thinking portfolio is just a collection of certificates."],
+            finalAnswer:
+              "**(a)** Regular engagement across all strands with reflection",
+            commonErrors: [
+              "Thinking portfolio is just a collection of certificates.",
+            ],
           },
         },
         {
@@ -79,15 +195,38 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio quality", statement: "Strong portfolios show genuine engagement, growth and reflection." },
+              {
+                kind: "principle",
+                name: "Portfolio quality",
+                statement:
+                  "Strong portfolios show genuine engagement, growth and reflection.",
+              },
             ],
             steps: [
-              { reasoning: "Genuine engagement: meaningful participation, not tokenism.", marks: 1, markCode: "M" },
-              { reasoning: "Growth: skills and perspectives developing over time.", marks: 1, markCode: "M" },
-              { reasoning: "Thoughtful reflection: learning outcomes clearly articulated.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Genuine engagement: meaningful participation, not tokenism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Growth: skills and perspectives developing over time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Thoughtful reflection: learning outcomes clearly articulated.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Strong portfolios show genuine engagement, growth over time and thoughtful reflection.",
-            commonErrors: ["Including activities without demonstrating learning."],
+            finalAnswer:
+              "Strong portfolios show genuine engagement, growth over time and thoughtful reflection.",
+            commonErrors: [
+              "Including activities without demonstrating learning.",
+            ],
           },
         },
         {
@@ -98,16 +237,44 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio purpose", statement: "Portfolio is evidence of genuine engagement and learning." },
+              {
+                kind: "principle",
+                name: "Portfolio purpose",
+                statement:
+                  "Portfolio is evidence of genuine engagement and learning.",
+              },
             ],
             steps: [
-              { reasoning: "Against 'formality': portfolio is assessed and demonstrates real engagement.", marks: 1, markCode: "M" },
-              { reasoning: "For caution: portfolio without genuine engagement is hollow.", marks: 1, markCode: "M" },
-              { reasoning: "The portfolio should reflect actual learning, not just documentation.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: portfolio matters when backed by genuine engagement and reflection.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Against 'formality': portfolio is assessed and demonstrates real engagement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "For caution: portfolio without genuine engagement is hollow.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The portfolio should reflect actual learning, not just documentation.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: portfolio matters when backed by genuine engagement and reflection.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Portfolio is assessed evidence of engagement — meaningful only when backed by genuine participation and reflection.",
-            commonErrors: ["Treating portfolio as paperwork rather than evidence of learning."],
+            finalAnswer:
+              "Portfolio is assessed evidence of engagement — meaningful only when backed by genuine participation and reflection.",
+            commonErrors: [
+              "Treating portfolio as paperwork rather than evidence of learning.",
+            ],
           },
         },
         {
@@ -116,26 +283,85 @@ export const lesson32: Lesson = {
           totalMarks: 8,
           stem: "Examine how to build an effective CAS portfolio.",
           parts: [
-            { label: "a", prompt: "Describe what a CAS portfolio contains.", marks: 2 },
-            { label: "b", prompt: "Explain what makes a portfolio strong.", marks: 3 },
-            { label: "c", prompt: "Evaluate digital vs physical portfolios.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Describe what a CAS portfolio contains.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain what makes a portfolio strong.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate digital vs physical portfolios.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio building", statement: "Portfolio demonstrates balanced engagement, growth and learning." },
+              {
+                kind: "principle",
+                name: "Portfolio building",
+                statement:
+                  "Portfolio demonstrates balanced engagement, growth and learning.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Evidence of all strands + project + reflections.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Shows learning outcomes and growth.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Genuine engagement, not tokenism.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Growth over time — skills developing.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Thoughtful reflection on learning.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Digital: easy updating, sharing, multimedia.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Physical: tangible, traditional, some prefer it.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Judgement: format matters less than content quality.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Evidence of all strands + project + reflections.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Shows learning outcomes and growth.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Genuine engagement, not tokenism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Growth over time — skills developing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Thoughtful reflection on learning.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Digital: easy updating, sharing, multimedia.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Physical: tangible, traditional, some prefer it.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: format matters less than content quality.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Evidence + reflections + project. (b) Genuine engagement, growth, reflection. (c) Format secondary to content.",
+            finalAnswer:
+              "(a) Evidence + reflections + project. (b) Genuine engagement, growth, reflection. (c) Format secondary to content.",
             commonErrors: ["Building portfolio at the last minute."],
           },
         },
@@ -156,11 +382,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Evidence", statement: "Artifacts proving participation: photos, logs, certificates, reflections." },
+              {
+                kind: "definition",
+                name: "Evidence",
+                statement:
+                  "Artifacts proving participation: photos, logs, certificates, reflections.",
+              },
             ],
             steps: [
-              { reasoning: "Evidence includes multiple artifact types.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Evidence includes multiple artifact types.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Photos, logs, certificates and reflections",
             commonErrors: ["Thinking only certificates count as evidence."],
@@ -183,11 +422,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Organise by strand or chronologically with consistency." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement:
+                  "Organise by strand or chronologically with consistency.",
+              },
             ],
             steps: [
-              { reasoning: "Consistent organisation aids review.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Consistent organisation aids review.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** By strand or chronologically, consistently",
             commonErrors: ["Disorganised portfolios that are hard to review."],
@@ -210,14 +462,29 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio quality", statement: "Strong portfolios show growth over time." },
+              {
+                kind: "principle",
+                name: "Portfolio quality",
+                statement: "Strong portfolios show growth over time.",
+              },
             ],
             steps: [
-              { reasoning: "Growth means skills and perspectives develop over time.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Growth means skills and perspectives develop over time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Skills and perspectives developing over time",
-            commonErrors: ["Showing only isolated activities without a development arc."],
+            commonErrors: [
+              "Showing only isolated activities without a development arc.",
+            ],
           },
         },
         {
@@ -230,20 +497,38 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "They cannot include reflections" },
               { id: "b", text: "They are always required" },
-              { id: "c", text: "They allow easy updating, sharing and multimedia" },
+              {
+                id: "c",
+                text: "They allow easy updating, sharing and multimedia",
+              },
               { id: "d", text: "They are not accepted for CAS" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Digital portfolios", statement: "Digital portfolios allow easy updating, sharing and multimedia evidence." },
+              {
+                kind: "principle",
+                name: "Digital portfolios",
+                statement:
+                  "Digital portfolios allow easy updating, sharing and multimedia evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Digital formats support updating, sharing and media.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Digital formats support updating, sharing and media.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** They allow easy updating, sharing and multimedia",
+            finalAnswer:
+              "**(c)** They allow easy updating, sharing and multimedia",
             commonErrors: ["Assuming digital portfolios are not accepted."],
           },
         },
@@ -264,14 +549,29 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio quality", statement: "Activities without reflection demonstrate box-ticking, not learning." },
+              {
+                kind: "principle",
+                name: "Portfolio quality",
+                statement:
+                  "Activities without reflection demonstrate box-ticking, not learning.",
+              },
             ],
             steps: [
-              { reasoning: "Quantity without reflection shows tokenism.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Quantity without reflection shows tokenism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Box-ticking rather than learning",
-            commonErrors: ["Equating number of activities with quality of engagement."],
+            commonErrors: [
+              "Equating number of activities with quality of engagement.",
+            ],
           },
         },
         {
@@ -282,7 +582,10 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Combines all three strands over several months" },
+              {
+                id: "a",
+                text: "Combines all three strands over several months",
+              },
               { id: "b", text: "Is optional for all students" },
               { id: "c", text: "Requires no reflection" },
               { id: "d", text: "Lasts only one day" },
@@ -291,14 +594,30 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "CAS project", statement: "A sustained initiative over several months combining all three strands." },
+              {
+                kind: "definition",
+                name: "CAS project",
+                statement:
+                  "A sustained initiative over several months combining all three strands.",
+              },
             ],
             steps: [
-              { reasoning: "The project combines all strands over months.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The project combines all strands over months.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Combines all three strands over several months",
-            commonErrors: ["Confusing the project with regular strand activities."],
+            finalAnswer:
+              "**(a)** Combines all three strands over several months",
+            commonErrors: [
+              "Confusing the project with regular strand activities.",
+            ],
           },
         },
         {
@@ -312,19 +631,37 @@ export const lesson32: Lesson = {
               { id: "a", text: "Only the CAS project documentation" },
               { id: "b", text: "A list of activities with no commentary" },
               { id: "c", text: "Only certificates sorted by date" },
-              { id: "d", text: "Evidence plus reflections showing growth over time" },
+              {
+                id: "d",
+                text: "Evidence plus reflections showing growth over time",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio story", statement: "Portfolio should tell a story of growth, balance and engagement." },
+              {
+                kind: "principle",
+                name: "Portfolio story",
+                statement:
+                  "Portfolio should tell a story of growth, balance and engagement.",
+              },
             ],
             steps: [
-              { reasoning: "Evidence plus reflections shows the learning journey.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Evidence plus reflections shows the learning journey.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Evidence plus reflections showing growth over time",
+            finalAnswer:
+              "**(d)** Evidence plus reflections showing growth over time",
             commonErrors: ["Treating the portfolio as a mere activity list."],
           },
         },
@@ -336,14 +673,32 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Evidence", statement: "Artifacts proving participation and learning." },
+              {
+                kind: "definition",
+                name: "Evidence",
+                statement: "Artifacts proving participation and learning.",
+              },
             ],
             steps: [
-              { reasoning: "Visual artifacts such as photos or artwork.", marks: 1, markCode: "M" },
-              { reasoning: "Records such as logs, certificates or attendance sheets.", marks: 1, markCode: "M" },
-              { reasoning: "Written reflections documenting learning outcomes.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Visual artifacts such as photos or artwork.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Records such as logs, certificates or attendance sheets.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Written reflections documenting learning outcomes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Photos/artifacts, logs/certificates and reflections are valid evidence.",
+            finalAnswer:
+              "Photos/artifacts, logs/certificates and reflections are valid evidence.",
             commonErrors: ["Listing only certificates as evidence."],
           },
         },
@@ -355,14 +710,34 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio balance", statement: "CAS requires engagement across creativity, activity and service." },
+              {
+                kind: "principle",
+                name: "Portfolio balance",
+                statement:
+                  "CAS requires engagement across creativity, activity and service.",
+              },
             ],
             steps: [
-              { reasoning: "CAS requires regular engagement in all three strands.", marks: 1, markCode: "M" },
-              { reasoning: "An unbalanced portfolio suggests neglect of a strand.", marks: 1, markCode: "M" },
-              { reasoning: "Balance demonstrates whole-person development.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "CAS requires regular engagement in all three strands.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "An unbalanced portfolio suggests neglect of a strand.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Balance demonstrates whole-person development.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Balance shows all strands were engaged — required for genuine CAS completion.",
+            finalAnswer:
+              "Balance shows all strands were engaged — required for genuine CAS completion.",
             commonErrors: ["Over-representing the easiest strand."],
           },
         },
@@ -374,15 +749,41 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Choose a consistent structure and sort evidence into it." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement:
+                  "Choose a consistent structure and sort evidence into it.",
+              },
             ],
             steps: [
-              { reasoning: "Choose an organisation method: by strand or chronologically.", marks: 1, markCode: "M" },
-              { reasoning: "Create sections for creativity, activity, service and project.", marks: 1, markCode: "M" },
-              { reasoning: "Sort existing evidence into the appropriate sections.", marks: 1, markCode: "M" },
-              { reasoning: "Add brief descriptions and reflections to each entry.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Choose an organisation method: by strand or chronologically.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Create sections for creativity, activity, service and project.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sort existing evidence into the appropriate sections.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Add brief descriptions and reflections to each entry.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Choose a method, create strand sections, sort evidence and add reflections.",
+            finalAnswer:
+              "Choose a method, create strand sections, sort evidence and add reflections.",
             commonErrors: ["Mixing organisation methods inconsistently."],
           },
         },
@@ -394,16 +795,47 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence curation", statement: "Quality representative evidence beats exhaustive documentation." },
+              {
+                kind: "principle",
+                name: "Evidence curation",
+                statement:
+                  "Quality representative evidence beats exhaustive documentation.",
+              },
             ],
             steps: [
-              { reasoning: "More evidence can overwhelm reviewers and hide key learning.", marks: 1, markCode: "M" },
-              { reasoning: "Curated evidence demonstrates judgement and quality.", marks: 1, markCode: "M" },
-              { reasoning: "However, all strands and the project must be covered.", marks: 1, markCode: "R" },
-              { reasoning: "Quantity cannot compensate for missing strands or reflections.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: quality and coverage matter more than raw quantity.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "More evidence can overwhelm reviewers and hide key learning.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Curated evidence demonstrates judgement and quality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "However, all strands and the project must be covered.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Quantity cannot compensate for missing strands or reflections.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: quality and coverage matter more than raw quantity.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "More is not always better — curated, representative evidence covering all strands is superior.",
+            finalAnswer:
+              "More is not always better — curated, representative evidence covering all strands is superior.",
             commonErrors: ["Including everything without selection."],
           },
         },
@@ -415,17 +847,49 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regular updating", statement: "Regular updates prevent gaps and reduce last-minute stress." },
+              {
+                kind: "principle",
+                name: "Regular updating",
+                statement:
+                  "Regular updates prevent gaps and reduce last-minute stress.",
+              },
             ],
             steps: [
-              { reasoning: "Last-minute building leads to gaps and poor quality.", marks: 1, markCode: "M" },
-              { reasoning: "It risks missing evidence that was never recorded.", marks: 1, markCode: "M" },
-              { reasoning: "Regular updating allows tracking progress and identifying gaps early.", marks: 1, markCode: "M" },
-              { reasoning: "Reflections written months later lack authenticity.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: build the portfolio continuously throughout the programme.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Last-minute building leads to gaps and poor quality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It risks missing evidence that was never recorded.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Regular updating allows tracking progress and identifying gaps early.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Reflections written months later lack authenticity.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: build the portfolio continuously throughout the programme.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Last-minute building risks gaps and inauthentic reflections — update regularly instead.",
-            commonErrors: ["Underestimating the time needed to compile evidence."],
+            finalAnswer:
+              "Last-minute building risks gaps and inauthentic reflections — update regularly instead.",
+            commonErrors: [
+              "Underestimating the time needed to compile evidence.",
+            ],
           },
         },
         {
@@ -434,24 +898,76 @@ export const lesson32: Lesson = {
           totalMarks: 6,
           stem: "Compare digital and physical CAS portfolios.",
           parts: [
-            { label: "a", prompt: "Describe two advantages of a digital portfolio.", marks: 2 },
-            { label: "b", prompt: "Describe one advantage of a physical portfolio.", marks: 2 },
-            { label: "c", prompt: "Evaluate which format is better for CAS.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe two advantages of a digital portfolio.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe one advantage of a physical portfolio.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate which format is better for CAS.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio format", statement: "Format matters less than content quality and organisation." },
+              {
+                kind: "principle",
+                name: "Portfolio format",
+                statement:
+                  "Format matters less than content quality and organisation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Easy updating and sharing with supervisor.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Supports multimedia evidence such as video and links.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Tangible, traditional and some reviewers prefer it.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Physical artifacts can be included directly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Digital offers flexibility; physical offers tangibility.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Judgement: either works — content quality is decisive.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Easy updating and sharing with supervisor.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Supports multimedia evidence such as video and links.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Tangible, traditional and some reviewers prefer it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Physical artifacts can be included directly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Digital offers flexibility; physical offers tangibility.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: either works — content quality is decisive.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Easy updates, multimedia. (b) Tangible artifacts. (c) Format secondary to content.",
+            finalAnswer:
+              "(a) Easy updates, multimedia. (b) Tangible artifacts. (c) Format secondary to content.",
             commonErrors: ["Arguing format is more important than content."],
           },
         },
@@ -463,18 +979,54 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio purpose", statement: "Portfolio is assessed evidence of genuine engagement and learning." },
+              {
+                kind: "principle",
+                name: "Portfolio purpose",
+                statement:
+                  "Portfolio is assessed evidence of genuine engagement and learning.",
+              },
             ],
             steps: [
-              { reasoning: "Against 'formality': it is formally assessed by supervisors.", marks: 1, markCode: "M" },
-              { reasoning: "It documents sustained engagement over months.", marks: 1, markCode: "M" },
-              { reasoning: "For caution: a portfolio without genuine engagement is hollow.", marks: 1, markCode: "R" },
-              { reasoning: "The portfolio must reflect actual learning, not just paperwork.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: portfolio is meaningful when backed by genuine participation.", marks: 1, markCode: "A" },
-              { reasoning: "It is evidence, not bureaucracy.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Against 'formality': it is formally assessed by supervisors.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It documents sustained engagement over months.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "For caution: a portfolio without genuine engagement is hollow.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "The portfolio must reflect actual learning, not just paperwork.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: portfolio is meaningful when backed by genuine participation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "It is evidence, not bureaucracy.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The portfolio is assessed evidence — meaningful only when backed by genuine engagement.",
-            commonErrors: ["Treating the portfolio as paperwork rather than evidence."],
+            finalAnswer:
+              "The portfolio is assessed evidence — meaningful only when backed by genuine engagement.",
+            commonErrors: [
+              "Treating the portfolio as paperwork rather than evidence.",
+            ],
           },
         },
         {
@@ -483,25 +1035,81 @@ export const lesson32: Lesson = {
           totalMarks: 7,
           stem: "Examine how to build an effective CAS portfolio.",
           parts: [
-            { label: "a", prompt: "Describe what a CAS portfolio contains.", marks: 2 },
-            { label: "b", prompt: "Explain what makes a portfolio strong.", marks: 2 },
-            { label: "c", prompt: "Evaluate how often the portfolio should be updated.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Describe what a CAS portfolio contains.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain what makes a portfolio strong.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate how often the portfolio should be updated.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio building", statement: "Portfolio demonstrates balanced engagement, growth and learning." },
+              {
+                kind: "principle",
+                name: "Portfolio building",
+                statement:
+                  "Portfolio demonstrates balanced engagement, growth and learning.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Evidence of all strands, project documentation and reflections.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Learning outcomes clearly articulated.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Genuine engagement, not tokenism.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Growth over time and thoughtful reflection.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Update after each activity or at least monthly.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Regular updates prevent gaps and last-minute stress.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Judgement: continuous updating produces the strongest portfolio.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Evidence of all strands, project documentation and reflections.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Learning outcomes clearly articulated.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Genuine engagement, not tokenism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Growth over time and thoughtful reflection.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Update after each activity or at least monthly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Regular updates prevent gaps and last-minute stress.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: continuous updating produces the strongest portfolio.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Evidence + project + reflections. (b) Genuine engagement, growth. (c) Update regularly.",
+            finalAnswer:
+              "(a) Evidence + project + reflections. (b) Genuine engagement, growth. (c) Update regularly.",
             commonErrors: ["Building the portfolio only at the end."],
           },
         },
@@ -511,27 +1119,158 @@ export const lesson32: Lesson = {
           totalMarks: 8,
           stem: "Examine the role of the CAS portfolio in demonstrating completion.",
           parts: [
-            { label: "a", prompt: "Describe what the portfolio must show for completion.", marks: 2 },
-            { label: "b", prompt: "Explain how evidence supports reflections.", marks: 3 },
-            { label: "c", prompt: "Evaluate how supervisors use the portfolio in assessment.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Describe what the portfolio must show for completion.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how evidence supports reflections.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate how supervisors use the portfolio in assessment.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio as evidence", statement: "Portfolio documents engagement, learning and completion for supervisor review." },
+              {
+                kind: "principle",
+                name: "Portfolio as evidence",
+                statement:
+                  "Portfolio documents engagement, learning and completion for supervisor review.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "All strands engaged, project completed, reflections present.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Learning outcomes documented.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Evidence authenticates that activities occurred.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Reflections interpret the evidence into learning.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Together they demonstrate genuine engagement.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Supervisors review portfolio before the interview.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "It informs their judgement of engagement and reflection quality.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Judgement: portfolio quality directly affects assessment outcome.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "All strands engaged, project completed, reflections present.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Learning outcomes documented.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Evidence authenticates that activities occurred.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Reflections interpret the evidence into learning.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Together they demonstrate genuine engagement.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Supervisors review portfolio before the interview.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It informs their judgement of engagement and reflection quality.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: portfolio quality directly affects assessment outcome.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) All elements documented. (b) Evidence authenticates, reflections interpret. (c) Central to supervisor assessment.",
-            commonErrors: ["Submitting evidence without reflections or vice versa."],
+            finalAnswer:
+              "(a) All elements documented. (b) Evidence authenticates, reflections interpret. (c) Central to supervisor assessment.",
+            commonErrors: [
+              "Submitting evidence without reflections or vice versa.",
+            ],
+          },
+        },
+        {
+          id: "cas-u3-l32c1q21",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Two portfolio structures are shown. Which is better organised for an assessor?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two structures",
+                columns: ["Structure", "Layout", "Assessment"],
+                rows: [
+                  ["A", "Files named IMG_001–IMG_200 in one folder", "Poor"],
+                  [
+                    "B",
+                    "Strand folders, dated filenames, index page",
+                    "Strong",
+                  ],
+                ],
+              },
+            ],
+            caption:
+              "Assessors navigate portfolios quickly — structure matters.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Structure A" },
+              { id: "b", text: "Structure B" },
+              { id: "c", text: "Both equal" },
+              { id: "d", text: "Neither" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Portfolio organisation",
+                statement:
+                  "Strand-based folders, meaningful names and an index aid navigation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A's generic filenames give no context — assessor cannot navigate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "B is organised by strand with an index — select (b).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Relate structure to ease of verification.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**Structure B** — strand folders, dated names, index page.",
+            commonErrors: ["Assuming more files means a better portfolio."],
           },
         },
       ],
@@ -544,24 +1283,109 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Organisation strategies",
+            figure: {
+              kind: "process",
+              layout: "column",
+              stages: [
+                {
+                  title: "Folder per strand",
+                  detail: "Or per activity within strands",
+                },
+                { title: "Consistent naming", detail: "Date_activity_type" },
+                {
+                  title: "Index page",
+                  detail: "Table of contents linking everything",
+                },
+              ],
+              caption:
+                "A predictable structure lets assessors navigate quickly.",
+            },
             body: "Organise by strand (creativity, activity, service sections) or chronologically (timeline of activities). Either works — consistency is key. Within each section, arrange evidence logically: activity description, photos/artifacts, reflection. Make it easy for reviewers to navigate.",
           },
           {
             heading: "Curation",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Curate ruthlessly",
+                  columns: ["Keep", "Remove"],
+                  rows: [
+                    [
+                      "Best representative artefacts",
+                      "Duplicates and near-identical shots",
+                    ],
+                    [
+                      "Items linked to reflections",
+                      "Orphan files with no context",
+                    ],
+                    ["Evidence of growth", "Outdated or embarrassing material"],
+                  ],
+                },
+              ],
+              caption: "Every item should earn its place in the portfolio.",
+            },
             body: "Not everything needs to be included. Curate: select evidence that best represents your engagement. A few strong reflections and meaningful artifacts beat exhaustive documentation. Quality over quantity — but ensure all strands and the project are covered.",
           },
           {
             heading: "Regular updating",
+            figure: {
+              kind: "process",
+              layout: "cycle",
+              loop: true,
+              stages: [
+                {
+                  title: "After each activity",
+                  detail: "File evidence immediately",
+                },
+                {
+                  title: "Monthly review",
+                  detail: "Check completeness and gaps",
+                },
+                {
+                  title: "Term reflection",
+                  detail: "Update summary and goals",
+                },
+              ],
+              caption: "Regular small updates beat end-of-year panic.",
+            },
             body: "Update the portfolio regularly — after each activity or monthly. Last-minute building leads to gaps and stress. Regular updating also helps you track progress and identify areas needing more engagement.",
           },
         ],
         keyFormulas: [
-          { name: "Organisation", statement: "By strand or chronologically — consistency is key" },
-          { name: "Curation rule", statement: "Quality over quantity; cover all strands" },
+          {
+            name: "Organisation",
+            statement: "By strand or chronologically — consistency is key",
+          },
+          {
+            name: "Curation rule",
+            statement: "Quality over quantity; cover all strands",
+          },
         ],
         workedExample: {
           problem: "Your portfolio is disorganised. How to fix it?",
-          solution: "Choose one organisation method (by strand). Create sections for each strand and project. Move evidence into appropriate sections. Add brief descriptions and reflections. Review for gaps — ensure all strands have adequate evidence.",
+          figure: {
+            kind: "process",
+            layout: "column",
+            stages: [
+              {
+                title: "Dump everything",
+                detail: "Gather all files in one place",
+              },
+              {
+                title: "Sort by strand",
+                detail: "Creativity / activity / service / project",
+              },
+              {
+                title: "Rename & link",
+                detail: "Descriptive names tied to reflections",
+              },
+              { title: "Prune", detail: "Delete duplicates and weak items" },
+            ],
+            caption: "Rebuilding once properly beats endless patching.",
+          },
+          solution:
+            "Choose one organisation method (by strand). Create sections for each strand and project. Move evidence into appropriate sections. Add brief descriptions and reflections. Review for gaps — ensure all strands have adequate evidence.",
         },
       },
       questions: [
@@ -582,11 +1406,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Organise by strand or chronologically with consistency." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement:
+                  "Organise by strand or chronologically with consistency.",
+              },
             ],
             steps: [
-              { reasoning: "Consistent organisation aids review and clarity.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Consistent organisation aids review and clarity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** By strand or chronologically, consistently",
             commonErrors: ["Disorganised portfolios that are hard to review."],
@@ -600,15 +1437,38 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence curation", statement: "Selecting representative evidence demonstrates judgement and quality." },
+              {
+                kind: "principle",
+                name: "Evidence curation",
+                statement:
+                  "Selecting representative evidence demonstrates judgement and quality.",
+              },
             ],
             steps: [
-              { reasoning: "Curation shows you can identify meaningful evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Quality evidence demonstrates engagement better than quantity.", marks: 1, markCode: "M" },
-              { reasoning: "But ensure all strands and project are represented.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Curation shows you can identify meaningful evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Quality evidence demonstrates engagement better than quantity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "But ensure all strands and project are represented.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Curation demonstrates judgement — select representative evidence covering all strands.",
-            commonErrors: ["Including everything rather than curating meaningfully."],
+            finalAnswer:
+              "Curation demonstrates judgement — select representative evidence covering all strands.",
+            commonErrors: [
+              "Including everything rather than curating meaningfully.",
+            ],
           },
         },
         {
@@ -619,15 +1479,40 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regular updating", statement: "Regular updates prevent gaps and reduce last-minute stress." },
+              {
+                kind: "principle",
+                name: "Regular updating",
+                statement:
+                  "Regular updates prevent gaps and reduce last-minute stress.",
+              },
             ],
             steps: [
-              { reasoning: "Against end-only: last-minute building leads to gaps and poor quality.", marks: 1, markCode: "M" },
-              { reasoning: "For limited truth: end review can identify gaps.", marks: 1, markCode: "M" },
-              { reasoning: "Regular updating tracks progress and ensures completeness.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: update regularly throughout the programme.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Against end-only: last-minute building leads to gaps and poor quality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "For limited truth: end review can identify gaps.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Regular updating tracks progress and ensures completeness.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: update regularly throughout the programme.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Portfolios should be updated regularly — end-only updating leads to gaps and stress.",
+            finalAnswer:
+              "Portfolios should be updated regularly — end-only updating leads to gaps and stress.",
             commonErrors: ["Leaving portfolio until the deadline."],
           },
         },
@@ -637,26 +1522,86 @@ export const lesson32: Lesson = {
           totalMarks: 8,
           stem: "Examine how to organise a CAS portfolio effectively.",
           parts: [
-            { label: "a", prompt: "Describe two organisation methods.", marks: 2 },
-            { label: "b", prompt: "Explain what evidence to include.", marks: 3 },
-            { label: "c", prompt: "Evaluate how often to update the portfolio.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Describe two organisation methods.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain what evidence to include.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate how often to update the portfolio.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio organisation", statement: "Organise consistently, curate quality evidence, update regularly." },
+              {
+                kind: "principle",
+                name: "Portfolio organisation",
+                statement:
+                  "Organise consistently, curate quality evidence, update regularly.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "By strand: sections for creativity, activity, service, project.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Chronologically: timeline of all activities.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Include evidence covering all three strands.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Include project documentation and reflections.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Curate for quality — representative not exhaustive.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Regular updating prevents gaps and stress.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Tracks progress and identifies gaps early.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Judgement: update after each activity or monthly.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "By strand: sections for creativity, activity, service, project.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Chronologically: timeline of all activities.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Include evidence covering all three strands.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Include project documentation and reflections.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Curate for quality — representative not exhaustive.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Regular updating prevents gaps and stress.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Tracks progress and identifies gaps early.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Judgement: update after each activity or monthly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) By strand or chronology. (b) All strands, project, reflections, curated. (c) Regular updates essential.",
+            finalAnswer:
+              "(a) By strand or chronology. (b) All strands, project, reflections, curated. (c) Regular updates essential.",
             commonErrors: ["Disorganised portfolios missing strands."],
           },
         },
@@ -677,11 +1622,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Organise by strand or chronologically with consistency." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement:
+                  "Organise by strand or chronologically with consistency.",
+              },
             ],
             steps: [
-              { reasoning: "Strand or chronological organisation are both valid.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Strand or chronological organisation are both valid.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** By strand or chronologically",
             commonErrors: ["Mixing methods without consistency."],
@@ -704,11 +1663,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Curation", statement: "Selecting evidence that best represents engagement." },
+              {
+                kind: "definition",
+                name: "Curation",
+                statement:
+                  "Selecting evidence that best represents engagement.",
+              },
             ],
             steps: [
-              { reasoning: "Curation means selecting representative evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Curation means selecting representative evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Selecting the most representative evidence",
             commonErrors: ["Confusing curation with exhaustive inclusion."],
@@ -724,20 +1696,37 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "It eliminates the need for reflections" },
               { id: "b", text: "It impresses classmates" },
-              { id: "c", text: "Regular updates prevent gaps and reduce stress" },
+              {
+                id: "c",
+                text: "Regular updates prevent gaps and reduce stress",
+              },
               { id: "d", text: "It is required by law" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regular updating", statement: "Regular updates prevent gaps and last-minute stress." },
+              {
+                kind: "principle",
+                name: "Regular updating",
+                statement:
+                  "Regular updates prevent gaps and last-minute stress.",
+              },
             ],
             steps: [
-              { reasoning: "Regular updating prevents gaps and stress.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Regular updating prevents gaps and stress.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Regular updates prevent gaps and reduce stress",
+            finalAnswer:
+              "**(c)** Regular updates prevent gaps and reduce stress",
             commonErrors: ["Leaving all portfolio work to the deadline."],
           },
         },
@@ -750,7 +1739,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Alphabetically by file name" },
-              { id: "b", text: "Logically: description, artifacts, reflection" },
+              {
+                id: "b",
+                text: "Logically: description, artifacts, reflection",
+              },
               { id: "c", text: "Randomly" },
               { id: "d", text: "Only by photo size" },
             ],
@@ -758,13 +1750,27 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Arrange evidence logically so reviewers can navigate easily." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement:
+                  "Arrange evidence logically so reviewers can navigate easily.",
+              },
             ],
             steps: [
-              { reasoning: "Logical arrangement aids reviewer navigation.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Logical arrangement aids reviewer navigation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Logically: description, artifacts, reflection",
+            finalAnswer:
+              "**(b)** Logically: description, artifacts, reflection",
             commonErrors: ["Arranging evidence without logical flow."],
           },
         },
@@ -785,11 +1791,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio coverage", statement: "All strands must be represented for genuine completion." },
+              {
+                kind: "principle",
+                name: "Portfolio coverage",
+                statement:
+                  "All strands must be represented for genuine completion.",
+              },
             ],
             steps: [
-              { reasoning: "Missing a strand means incomplete engagement.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Missing a strand means incomplete engagement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** All strands must be covered for completion",
             commonErrors: ["Over-representing preferred strands."],
@@ -803,7 +1822,10 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Selecting evidence that best shows engagement and learning" },
+              {
+                id: "a",
+                text: "Selecting evidence that best shows engagement and learning",
+              },
               { id: "b", text: "Including every photo ever taken" },
               { id: "c", text: "Including only the cheapest activities" },
               { id: "d", text: "Removing all written reflections" },
@@ -812,13 +1834,28 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence curation", statement: "Select representative evidence showing engagement and learning." },
+              {
+                kind: "skill",
+                name: "Evidence curation",
+                statement:
+                  "Select representative evidence showing engagement and learning.",
+              },
             ],
             steps: [
-              { reasoning: "Curation selects evidence showing engagement and learning.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Curation selects evidence showing engagement and learning.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Selecting evidence that best shows engagement and learning",
+            finalAnswer:
+              "**(a)** Selecting evidence that best shows engagement and learning",
             commonErrors: ["Including everything rather than curating."],
           },
         },
@@ -832,20 +1869,37 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "Is required by the IB" },
               { id: "b", text: "Makes the portfolio longer" },
-              { id: "c", text: "Reveals missing strands or thin evidence early" },
+              {
+                id: "c",
+                text: "Reveals missing strands or thin evidence early",
+              },
               { id: "d", text: "Eliminates the need for a supervisor" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regular updating", statement: "Regular updates track progress and reveal gaps early." },
+              {
+                kind: "principle",
+                name: "Regular updating",
+                statement:
+                  "Regular updates track progress and reveal gaps early.",
+              },
             ],
             steps: [
-              { reasoning: "Regular updates reveal gaps early.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Regular updates reveal gaps early.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Reveals missing strands or thin evidence early",
+            finalAnswer:
+              "**(c)** Reveals missing strands or thin evidence early",
             commonErrors: ["Discovering gaps only at the deadline."],
           },
         },
@@ -857,15 +1911,34 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Arrange evidence logically for easy review." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement: "Arrange evidence logically for easy review.",
+              },
             ],
             steps: [
-              { reasoning: "Start with a brief description of the activity.", marks: 1, markCode: "M" },
-              { reasoning: "Follow with artifacts such as photos or certificates.", marks: 1, markCode: "M" },
-              { reasoning: "End with the reflection documenting learning.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Start with a brief description of the activity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Follow with artifacts such as photos or certificates.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "End with the reflection documenting learning.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Description → artifacts → reflection.",
-            commonErrors: ["Presenting artifacts without context or reflection."],
+            commonErrors: [
+              "Presenting artifacts without context or reflection.",
+            ],
           },
         },
         {
@@ -876,14 +1949,33 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Two valid methods: by strand or by timeline." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement: "Two valid methods: by strand or by timeline.",
+              },
             ],
             steps: [
-              { reasoning: "By strand: sections for creativity, activity, service, project.", marks: 1, markCode: "M" },
-              { reasoning: "Chronologically: a timeline of all activities in order.", marks: 1, markCode: "M" },
-              { reasoning: "Both work — consistency matters more than method.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "By strand: sections for creativity, activity, service, project.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Chronologically: a timeline of all activities in order.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Both work — consistency matters more than method.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "By strand groups activities by type; chronological shows a timeline — both are valid if consistent.",
+            finalAnswer:
+              "By strand groups activities by type; chronological shows a timeline — both are valid if consistent.",
             commonErrors: ["Mixing both methods inconsistently."],
           },
         },
@@ -895,15 +1987,39 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Gather scattered evidence into one organised structure." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement:
+                  "Gather scattered evidence into one organised structure.",
+              },
             ],
             steps: [
-              { reasoning: "Decide on digital or physical format first.", marks: 1, markCode: "M" },
-              { reasoning: "Collect all evidence from notebooks, phones and email into one place.", marks: 1, markCode: "M" },
-              { reasoning: "Sort into strand or chronological sections.", marks: 1, markCode: "M" },
-              { reasoning: "Curate: select representative items and add reflections.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Decide on digital or physical format first.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Collect all evidence from notebooks, phones and email into one place.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sort into strand or chronological sections.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Curate: select representative items and add reflections.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Choose format, gather all evidence, sort into sections, curate and add reflections.",
+            finalAnswer:
+              "Choose format, gather all evidence, sort into sections, curate and add reflections.",
             commonErrors: ["Leaving evidence scattered across devices."],
           },
         },
@@ -915,16 +2031,46 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence curation", statement: "Quality representative evidence beats exhaustive documentation." },
+              {
+                kind: "principle",
+                name: "Evidence curation",
+                statement:
+                  "Quality representative evidence beats exhaustive documentation.",
+              },
             ],
             steps: [
-              { reasoning: "Including everything overwhelms reviewers.", marks: 1, markCode: "M" },
-              { reasoning: "Curation demonstrates judgement about what matters.", marks: 1, markCode: "M" },
-              { reasoning: "However, all strands and the project must still appear.", marks: 1, markCode: "R" },
-              { reasoning: "Exhaustive inclusion can bury meaningful reflections.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: curate for quality while ensuring full coverage.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Including everything overwhelms reviewers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Curation demonstrates judgement about what matters.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "However, all strands and the project must still appear.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Exhaustive inclusion can bury meaningful reflections.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: curate for quality while ensuring full coverage.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Not everything should be included — curate representative evidence covering all strands.",
+            finalAnswer:
+              "Not everything should be included — curate representative evidence covering all strands.",
             commonErrors: ["Assuming quantity demonstrates thoroughness."],
           },
         },
@@ -936,17 +2082,47 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regular updating", statement: "Regular updates prevent gaps and track progress." },
+              {
+                kind: "principle",
+                name: "Regular updating",
+                statement: "Regular updates prevent gaps and track progress.",
+              },
             ],
             steps: [
-              { reasoning: "Termly updates are better than end-only but still infrequent.", marks: 1, markCode: "M" },
-              { reasoning: "Gaps may go unnoticed for months.", marks: 1, markCode: "M" },
-              { reasoning: "Reflections written long after events lose authenticity.", marks: 1, markCode: "R" },
-              { reasoning: "Monthly or per-activity updating is recommended.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: update more frequently — after each activity or monthly.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Termly updates are better than end-only but still infrequent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Gaps may go unnoticed for months.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Reflections written long after events lose authenticity.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Monthly or per-activity updating is recommended.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: update more frequently — after each activity or monthly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Termly updating is insufficient — update after each activity or monthly.",
-            commonErrors: ["Underestimating how quickly evidence and reflections fade."],
+            finalAnswer:
+              "Termly updating is insufficient — update after each activity or monthly.",
+            commonErrors: [
+              "Underestimating how quickly evidence and reflections fade.",
+            ],
           },
         },
         {
@@ -956,23 +2132,69 @@ export const lesson32: Lesson = {
           stem: "Compare organising a portfolio by strand versus chronologically.",
           parts: [
             { label: "a", prompt: "Describe the by-strand method.", marks: 2 },
-            { label: "b", prompt: "Describe the chronological method.", marks: 2 },
-            { label: "c", prompt: "Evaluate which method is better for reviewers.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Describe the chronological method.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate which method is better for reviewers.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Portfolio organisation", statement: "Both methods are valid; consistency is key." },
+              {
+                kind: "skill",
+                name: "Portfolio organisation",
+                statement: "Both methods are valid; consistency is key.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Sections for creativity, activity, service and project.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Each strand's evidence grouped together.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Timeline showing activities in date order.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Shows progression and sustained engagement.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "By-strand makes coverage easy to verify; chronological shows journey.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Judgement: either works — clarity and consistency matter most.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Sections for creativity, activity, service and project.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Each strand's evidence grouped together.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Timeline showing activities in date order.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Shows progression and sustained engagement.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "By-strand makes coverage easy to verify; chronological shows journey.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: either works — clarity and consistency matter most.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Grouped by strand. (b) Timeline order. (c) Both valid — consistency matters.",
+            finalAnswer:
+              "(a) Grouped by strand. (b) Timeline order. (c) Both valid — consistency matters.",
             commonErrors: ["Choosing a method then abandoning it halfway."],
           },
         },
@@ -984,18 +2206,54 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence curation", statement: "Curation selects representative evidence; it is not deception." },
+              {
+                kind: "principle",
+                name: "Evidence curation",
+                statement:
+                  "Curation selects representative evidence; it is not deception.",
+              },
             ],
             steps: [
-              { reasoning: "Curation is selection, not concealment.", marks: 1, markCode: "M" },
-              { reasoning: "All strands and the project must still be represented.", marks: 1, markCode: "M" },
-              { reasoning: "Removing evidence of genuine engagement would be misleading.", marks: 1, markCode: "R" },
-              { reasoning: "Choosing the best representatives is legitimate judgement.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: curate for clarity and representativeness, not to hide reality.", marks: 1, markCode: "A" },
-              { reasoning: "Honesty underpins CAS assessment.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Curation is selection, not concealment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "All strands and the project must still be represented.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Removing evidence of genuine engagement would be misleading.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Choosing the best representatives is legitimate judgement.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: curate for clarity and representativeness, not to hide reality.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Honesty underpins CAS assessment.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Curation selects representative evidence — it must not hide genuine engagement.",
-            commonErrors: ["Using curation as an excuse to omit inconvenient evidence."],
+            finalAnswer:
+              "Curation selects representative evidence — it must not hide genuine engagement.",
+            commonErrors: [
+              "Using curation as an excuse to omit inconvenient evidence.",
+            ],
           },
         },
         {
@@ -1004,25 +2262,81 @@ export const lesson32: Lesson = {
           totalMarks: 7,
           stem: "Examine how to organise a CAS portfolio effectively.",
           parts: [
-            { label: "a", prompt: "Describe two organisation methods.", marks: 2 },
-            { label: "b", prompt: "Explain what evidence to include.", marks: 2 },
-            { label: "c", prompt: "Evaluate how often to update the portfolio.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Describe two organisation methods.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain what evidence to include.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate how often to update the portfolio.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio organisation", statement: "Organise consistently, curate quality evidence, update regularly." },
+              {
+                kind: "principle",
+                name: "Portfolio organisation",
+                statement:
+                  "Organise consistently, curate quality evidence, update regularly.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "By strand: sections per strand and project.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Chronologically: timeline of all activities.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Evidence covering all strands, project and reflections.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Curate for quality — representative not exhaustive.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Update after each activity or monthly.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Regular updates prevent gaps and stress.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Judgement: continuous updating produces the strongest portfolio.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "By strand: sections per strand and project.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Chronologically: timeline of all activities.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Evidence covering all strands, project and reflections.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Curate for quality — representative not exhaustive.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Update after each activity or monthly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Regular updates prevent gaps and stress.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: continuous updating produces the strongest portfolio.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) By strand or chronology. (b) All strands, project, reflections, curated. (c) Update regularly.",
+            finalAnswer:
+              "(a) By strand or chronology. (b) All strands, project, reflections, curated. (c) Update regularly.",
             commonErrors: ["Disorganised portfolios missing strands."],
           },
         },
@@ -1032,27 +2346,167 @@ export const lesson32: Lesson = {
           totalMarks: 8,
           stem: "Examine the impact of portfolio organisation and curation on CAS assessment.",
           parts: [
-            { label: "a", prompt: "Explain why organisation matters to reviewers.", marks: 2 },
-            { label: "b", prompt: "Describe how curation demonstrates judgement.", marks: 3 },
-            { label: "c", prompt: "Evaluate the consequences of a disorganised portfolio.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Explain why organisation matters to reviewers.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe how curation demonstrates judgement.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate the consequences of a disorganised portfolio.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Portfolio quality", statement: "Organisation and curation directly affect how engagement is perceived." },
+              {
+                kind: "principle",
+                name: "Portfolio quality",
+                statement:
+                  "Organisation and curation directly affect how engagement is perceived.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Clear organisation lets reviewers verify coverage quickly.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "It signals care and professionalism.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Selecting representative evidence shows discernment.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "It demonstrates understanding of what matters most.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Quality over quantity reflects genuine engagement.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Disorganisation can hide gaps or missing strands.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "It may lead supervisors to underestimate engagement.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Judgement: a well-organised portfolio is essential for fair assessment.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Clear organisation lets reviewers verify coverage quickly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "It signals care and professionalism.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Selecting representative evidence shows discernment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "It demonstrates understanding of what matters most.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Quality over quantity reflects genuine engagement.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Disorganisation can hide gaps or missing strands.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It may lead supervisors to underestimate engagement.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Judgement: a well-organised portfolio is essential for fair assessment.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Aids review, signals care. (b) Shows discernment. (c) Disorganisation can misrepresent engagement.",
-            commonErrors: ["Assuming supervisors will untangle a messy portfolio."],
+            finalAnswer:
+              "(a) Aids review, signals care. (b) Shows discernment. (c) Disorganisation can misrepresent engagement.",
+            commonErrors: [
+              "Assuming supervisors will untangle a messy portfolio.",
+            ],
+          },
+        },
+        {
+          id: "cas-u3-l32c2q21",
+          difficulty: "challenge",
+          totalMarks: 5,
+          stem: "A student has not updated their portfolio for four months. Using the figure, describe a recovery plan.",
+          figure: {
+            kind: "process",
+            layout: "column",
+            stages: [
+              {
+                title: "Gather backlog",
+                detail: "Collect evidence from the gap period",
+              },
+              {
+                title: "Batch-update",
+                detail: "File and label everything in one session",
+              },
+              {
+                title: "Write catch-up reflections",
+                detail: "Journal entries for missed months",
+              },
+              {
+                title: "Set reminders",
+                detail: "Monthly review so it never recurs",
+              },
+            ],
+            caption: "Recovery is possible — the key is preventing recurrence.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Regular updating",
+                statement:
+                  "Frequent small updates prevent backlog and lost evidence.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Retrieve evidence from the gap — photos, logs, certificates still exist.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Update in one focused batch rather than dribbling over weeks.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Write retrospective reflections honestly — gaps happen.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Install a recurring reminder / review habit.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Overall coherent plan.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Recover the backlog in one batch, write catch-up reflections, then set a monthly review habit.",
+            commonErrors: [
+              "Trying to reconstruct months of detail perfectly instead of summarising honestly.",
+            ],
           },
         },
       ],

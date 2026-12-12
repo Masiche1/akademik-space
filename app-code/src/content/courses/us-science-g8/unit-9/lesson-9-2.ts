@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { atomFigure, dataGraph, galaxyFigure, processFigure, solarSystemFigure, starFigure } from "../figures.ts";
 
 export const lesson92: Lesson = {
   id: "s8-u9-lesson-9-2",
@@ -52,10 +53,12 @@ export const lesson92: Lesson = {
           {
             heading: "Planetary order",
             body: "Inner to outer:\n\n1. Mercury (smallest, closest)\n2. Venus (hottest, thick atmosphere)\n3. Earth (only known life)\n4. Mars (red, thin atmosphere)\n5. Jupiter (largest)\n6. Saturn (rings)\n7. Uranus (rotates on side)\n8. Neptune (farthest, windiest)",
+            figure: processFigure([{"title":"Mercury (smallest, closest)","icon":"arrow-right"},{"title":"Venus (hottest, thick atmosphere)","icon":"flask"},{"title":"Earth (only known life)","icon":"check-circle"},{"title":"Mars (red, thin atmosphere)","icon":"book-open"},{"title":"Jupiter (largest)","icon":"leaf"}], { caption: "Planetary order" }),
           },
           {
             heading: "Comparing planets",
             body: "- **Terrestrial**: rocky, small, dense, few/no moons.\n- **Gas giants**: gaseous, large, low density, many moons, rings.\n- **Asteroid belt**: between Mars and Jupiter.\n- **Kuiper belt**: icy objects beyond Neptune (Pluto).",
+            figure: solarSystemFigure({ caption: "Comparing planets" }),
           },
         ],
         keyFormulas: [
@@ -71,6 +74,7 @@ export const lesson92: Lesson = {
             "Why is Venus hotter than Mercury despite being farther from Sun?",
           solution:
             "Venus has thick CO2 atmosphere causing runaway greenhouse effect.",
+          figure: starFigure({ caption: "Why is Venus hotter than Mercury despite being farther from Sun?" }),
         },
       },
       questions: [
@@ -251,10 +255,12 @@ export const lesson92: Lesson = {
           {
             heading: "Stars",
             body: "Stars are luminous spheres of plasma powered by nuclear fusion:\n\n- **Sun**: main-sequence star, G-type, ~4.6 billion years old.\n- **Star colors**: blue = hot, yellow = medium, red = cool.\n- **Magnitude**: brightness scale (lower = brighter).\n- **Distance**: measured in light-years.",
+            figure: starFigure({ caption: "Stars" }),
           },
           {
             heading: "Stellar evolution",
             body: "Stars evolve through stages:\n\n- **Birth**: nebula collapses → protostar.\n- **Main sequence**: hydrogen fusion (most stars).\n- **Red giant**: hydrogen depleted → expands/cools.\n- **Death**: white dwarf, neutron star, or black hole.",
+            figure: atomFigure({ caption: "Stellar evolution" }),
           },
         ],
         keyFormulas: [
@@ -272,6 +278,7 @@ export const lesson92: Lesson = {
           problem: "Why do stars appear to twinkle?",
           solution:
             "Earth's atmosphere refracts light unevenly, causing apparent brightness changes.",
+          figure: starFigure({ caption: "Why do stars appear to twinkle?" }),
         },
       },
       questions: [
@@ -464,10 +471,12 @@ export const lesson92: Lesson = {
           {
             heading: "Galaxy types",
             body: "**Spiral galaxies**: flat disk with spiral arms (Milky Way).\n**Elliptical galaxies**: oval/spherical, little gas/dust.\n**Irregular galaxies**: no defined shape.\n\nThe **Milky Way** is a barred spiral galaxy ~100,000 light-years across.",
+            figure: galaxyFigure({ caption: "Galaxy types" }),
           },
           {
             heading: "Expanding universe",
             body: "**Hubble's law**: galaxies move away from us; farther = faster.\n\n- **Redshift**: light stretched to longer wavelengths as galaxies recede.\n- **Big Bang**: universe began ~13.8 billion years ago.\n- **Dark matter/energy**: invisible components affecting expansion.",
+            figure: galaxyFigure({ caption: "Expanding universe" }),
           },
         ],
         keyFormulas: [
@@ -484,6 +493,7 @@ export const lesson92: Lesson = {
         workedExample: {
           problem: "Why is light from distant galaxies redshifted?",
           solution: "Universe expanding → wavelengths stretched → redshift.",
+          figure: galaxyFigure({ caption: "Why is light from distant galaxies redshifted?" }),
         },
       },
       questions: [
@@ -661,6 +671,43 @@ export const lesson92: Lesson = {
             finalAnswer:
               "(a) ~23,800 (b) Galaxies far apart (c) Vast universe (d) ~100 billion.",
             commonErrors: ["Calculation errors."],
+          },
+        },
+        {
+          id: "s8-u9-galaxies-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "The Solar System and Beyond — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

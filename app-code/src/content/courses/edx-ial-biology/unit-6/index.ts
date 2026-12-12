@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "edialbio-u6",
   code: "6",
   title: "Practical Skills in Biology II",
-  description: "WBI16: advanced planning, measurement, data handling and evaluation for the Unit 4 and Unit 5 biology core practicals.",
+  description:
+    "WBI16: advanced planning, measurement, data handling and evaluation for the Unit 4 and Unit 5 biology core practicals.",
   lessons: [lesson61, lesson62, lesson63],
 };

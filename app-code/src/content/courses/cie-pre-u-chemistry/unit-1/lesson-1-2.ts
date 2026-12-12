@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  moleConceptFigure,
+  energyProfileFigure,
+  calorimeterFigure,
+  limitingReactantFigure,
+  processFigure,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "cipuc-u1-lesson-1-2",
@@ -51,14 +59,48 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "The mole and stoichiometry",
+            figure: moleConceptFigure({
+              caption:
+                "The mole links mass, amount and particle count: n = m/Mr; 1 mol = 6.02 × 10²³ particles; at RTP 1 mol of gas occupies 24 dm³.",
+            }),
             body: "One mole contains $6.02 \\times 10^{23}$ particles (Avogadro constant). Key relationships: $n = m/M_r$, $n = V/24$ dm³ for gases at RTP, $PV = nRT$ for ideal gases. In balanced equations, mole ratios come directly from coefficients — e.g. $2H_2 + O_2 \\rightarrow 2H_2O$ means 2 mol H₂ : 1 mol O₂ : 2 mol H₂O. The **limiting reagent** is found by comparing available moles to required ratio; product yield is based on it. Percentage yield = (actual/theoretical) × 100; atom economy = (mass of desired product/mass of all products) × 100.",
           },
           {
             heading: "States and enthalpy",
+            figure: energyProfileFigure({
+              exo: true,
+              caption:
+                "Exothermic enthalpy profile: products lie below reactants (ΔH < 0); the peak above reactants is the activation energy. Bond breaking is endothermic, bond forming exothermic.",
+            }),
             body: "Standard enthalpy changes: **ΔHf°** — forming 1 mol compound from elements in standard states; **ΔHc°** — complete combustion of 1 mol in excess O₂; **ΔHneut** — neutralisation of 1 mol H⁺ by 1 mol OH⁻ (always ≈ −57 kJ mol⁻¹). Exothermic reactions have negative ΔH — energy released often breaks/form bonds: breaking bonds is endothermic, forming bonds is exothermic; net ΔH = bonds broken − bonds formed. Enthalpy profile diagrams show the energy pathway — activation energy is the peak above reactants.",
           },
           {
             heading: "Hess's law and cycles",
+            figure: processFigure(
+              [
+                {
+                  title: "Elements (standard states)",
+                  subtitle: "ΔHf° = 0 reference",
+                  icon: "atom",
+                },
+                {
+                  title: "CH₄(g) + 2O₂(g)",
+                  subtitle: "ΔHf°(CH₄) = −74.8 kJ mol⁻¹",
+                  icon: "flask",
+                },
+                {
+                  title: "CO₂(g) + 2H₂O(l)",
+                  subtitle: "ΣΔHf°(products) = −965.1",
+                  icon: "flask-conical",
+                },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption:
+                  "Hess cycle for CH₄ combustion: ΔH = ΣΔHf°(products) − ΣΔHf°(reactants) — independent of the route taken.",
+              },
+            ),
             body: "Hess's law: ΔH for a reaction is the same regardless of route — enables calculation via cycles: ΔH(target) = ΣΔH(steps along path). Standard application: ΔHf values let you compute ΔH = ΣΔHf(products) − ΣΔHf(reactants). Bond enthalpy calculations: ΔH ≈ Σ(bonds broken) − Σ(bonds formed). Calorimetry measures q = mcΔT, then ΔH = q/n. Always convert units: kJ → J where needed, dm³ ↔ cm³ (÷1000), °C ↔ K (for gas laws, +273).",
           },
         ],
@@ -81,6 +123,19 @@ export const lesson12: Lesson = {
         workedExample: {
           problem:
             "What mass of water is produced when 2.0 g of hydrogen burns completely in oxygen? (H₂ + ½O₂ → H₂O)",
+          figure: acctTable(
+            ["Step", "Calculation", "Result"],
+            [
+              ["n(H₂)", "2.0 / M_r(H₂) = 2.0 / 2.0", "1.0 mol"],
+              ["n(H₂O)", "mole ratio H₂ : H₂O = 1 : 1", "1.0 mol"],
+              ["m(H₂O)", "1.0 × M_r(H₂O) = 1.0 × 18", "18 g"],
+            ],
+            {
+              title: "Mole calculation",
+              caption:
+                "Convert mass → moles, apply the balanced-equation ratio, then convert back to mass.",
+            },
+          ),
           solution:
             "$n(H_2) = 2.0/2.0 = 1.0$ mol → $n(H_2O) = 1.0$ mol → $m = 1.0 \\times 18 = 18$ g.",
         },
@@ -283,6 +338,15 @@ export const lesson12: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "For 2H₂ + O₂ → 2H₂O, 4.0 mol of H₂ and 1.0 mol of O₂ are mixed. Which reactant is in excess?",
+          figure: limitingReactantFigure({
+            a: "H₂",
+            b: "O₂",
+            product: "H₂O",
+            aCount: 8,
+            bCount: 2,
+            caption:
+              "Particle model of the mixture (counts ∝ moles): the reaction needs H₂ : O₂ = 2 : 1, but the mixture is richer in H₂ — O₂ runs out first.",
+          }),
           response: {
             type: "mcq",
             choices: [
@@ -340,7 +404,8 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$n(CO_2)=0.25$ mol, so $V=0.25 \\times 24 = 6$ dm³.",
+                reasoning:
+                  "$n(CO_2)=0.25$ mol, so $V=0.25 \\times 24 = 6$ dm³.",
                 marks: 1,
                 markCode: "A",
               },
@@ -391,10 +456,19 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It is zero because combustion is a physical change" },
-              { id: "b", text: "It is negative because energy is released to the surroundings" },
+              {
+                id: "a",
+                text: "It is zero because combustion is a physical change",
+              },
+              {
+                id: "b",
+                text: "It is negative because energy is released to the surroundings",
+              },
               { id: "c", text: "It depends on the mass of methane burned" },
-              { id: "d", text: "It is positive because energy is absorbed from the surroundings" },
+              {
+                id: "d",
+                text: "It is positive because energy is absorbed from the surroundings",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -423,6 +497,10 @@ export const lesson12: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "In a calorimetry experiment, 100 cm³ of water warms from 20.0 °C to 26.0 °C when 0.046 g of ethanol burns completely. Calculate ΔHc of ethanol in kJ mol⁻¹. (c = 4.18 J g⁻¹ °C⁻¹, $M_r$ ethanol = 46)",
+          figure: calorimeterFigure({
+            caption:
+              "Coffee-cup calorimeter: the heat released warms the water — q = mcΔT with m = 100 g, ΔT = 6.0 °C.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "ΔHc", answer: -2508, unit: "kJ mol⁻¹" }],
@@ -432,7 +510,8 @@ export const lesson12: Lesson = {
               {
                 kind: "formula",
                 name: "Calorimetry",
-                statement: "$q = mcΔT$; convert J to kJ before dividing by moles.",
+                statement:
+                  "$q = mcΔT$; convert J to kJ before dividing by moles.",
               },
             ],
             steps: [
@@ -464,10 +543,19 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Elements always have positive enthalpies of formation" },
+              {
+                id: "a",
+                text: "Elements always have positive enthalpies of formation",
+              },
               { id: "b", text: "Standard states are only used for gases" },
-              { id: "c", text: "Elements never participate in chemical reactions" },
-              { id: "d", text: "Elements in standard states are the reference level for formation enthalpies" },
+              {
+                id: "c",
+                text: "Elements never participate in chemical reactions",
+              },
+              {
+                id: "d",
+                text: "Elements in standard states are the reference level for formation enthalpies",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -517,7 +605,8 @@ export const lesson12: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Bromine is a red-brown liquid at room temperature and pressure.",
+                reasoning:
+                  "Bromine is a red-brown liquid at room temperature and pressure.",
                 marks: 1,
                 markCode: "A",
               },
@@ -563,6 +652,18 @@ export const lesson12: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "For H₂ + Cl₂ → 2HCl, bond enthalpies are H–H = 436, Cl–Cl = 243 and H–Cl = 431 kJ mol⁻¹. Which calculation gives ΔH for the reaction?",
+          figure: acctTable(
+            ["Bond", "Type", "Enthalpy / kJ mol⁻¹"],
+            [
+              ["H–H", "broken", "436"],
+              ["Cl–Cl", "broken", "243"],
+              ["H–Cl", "formed ×2", "431 each"],
+            ],
+            {
+              title: "Bond enthalpy data",
+              caption: "ΔH ≈ Σ(bonds broken) − Σ(bonds formed).",
+            },
+          ),
           response: {
             type: "mcq",
             choices: [
@@ -598,6 +699,20 @@ export const lesson12: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Use the data below to calculate ΔH for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). ΔHf° values: CH₄(g) = −74.8, CO₂(g) = −393.5, H₂O(l) = −285.8 kJ mol⁻¹.",
+          figure: acctTable(
+            ["Species", "ΔHf° / kJ mol⁻¹", "In calculation?"],
+            [
+              ["CH₄(g)", "−74.8", "reactant"],
+              ["O₂(g)", "0", "element — standard state"],
+              ["CO₂(g)", "−393.5", "product ×1"],
+              ["H₂O(l)", "−285.8", "product ×2"],
+            ],
+            {
+              title: "Standard enthalpies of formation",
+              caption:
+                "ΔH = ΣΔHf°(products) − ΣΔHf°(reactants); O₂ contributes zero.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -610,7 +725,8 @@ export const lesson12: Lesson = {
             ],
             steps: [
               {
-                reasoning: "O₂(g) is an element in its standard state, so its ΔHf° contribution is zero.",
+                reasoning:
+                  "O₂(g) is an element in its standard state, so its ΔHf° contribution is zero.",
                 marks: 1,
                 markCode: "M",
               },
@@ -633,6 +749,64 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "−890.3 kJ mol⁻¹",
+          },
+        },
+        {
+          id: "ciepuc-u1-stoich-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "Use the ΔHf° data in the figure to calculate ΔH for the reaction 2CO(g) + O₂(g) → 2CO₂(g).",
+          figure: acctTable(
+            ["Species", "ΔHf° / kJ mol⁻¹"],
+            [
+              ["CO(g)", "−110.5"],
+              ["O₂(g)", "0"],
+              ["CO₂(g)", "−393.5"],
+            ],
+            {
+              title: "Standard enthalpies of formation",
+              caption:
+                "O₂(g) is an element in its standard state, so ΔHf°(O₂) = 0.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Enthalpy from formation",
+                statement:
+                  "$\\Delta H = \\sum \\Delta H_f^\\circ(\\text{products}) - \\sum \\Delta H_f^\\circ(\\text{reactants})$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "ΣΔHf°(products) = 2 × (−393.5) = −787.0 kJ mol⁻¹.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "ΣΔHf°(reactants) = 2 × (−110.5) + 0 = −221.0 kJ mol⁻¹.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "ΔH = −787.0 − (−221.0) = −566.0 kJ mol⁻¹.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The negative sign shows the reaction is exothermic — CO burns readily in oxygen.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "−566 kJ mol⁻¹ (exothermic)",
+            commonErrors: [
+              "Forgetting the coefficient 2 on CO₂ and CO — multiply each ΔHf° by its stoichiometric coefficient.",
+            ],
           },
         },
       ],

@@ -12,18 +12,41 @@ export const lesson33: Lesson = {
     "Criterion D: Applying mathematics in real-life contexts",
   ],
   vocabulary: [
-    { term: "Interquartile range", definition: "$Q_3-Q_1$, the spread of the middle 50% of data." },
-    { term: "Standard deviation", definition: "A measure of how spread out data is from the mean." },
-    { term: "Regression line", definition: "The line of best fit for a scatter graph, used to predict values." },
-    { term: "Residual", definition: "The difference between an actual value and the value predicted by the regression line." },
-    { term: "Conditional probability", definition: "The probability of an event given that another event has occurred." },
-    { term: "Expected value", definition: "$E=\\sum(\\text{outcome}\\times\\text{probability})$ — the long-run average." },
+    {
+      term: "Interquartile range",
+      definition: "$Q_3-Q_1$, the spread of the middle 50% of data.",
+    },
+    {
+      term: "Standard deviation",
+      definition: "A measure of how spread out data is from the mean.",
+    },
+    {
+      term: "Regression line",
+      definition:
+        "The line of best fit for a scatter graph, used to predict values.",
+    },
+    {
+      term: "Residual",
+      definition:
+        "The difference between an actual value and the value predicted by the regression line.",
+    },
+    {
+      term: "Conditional probability",
+      definition:
+        "The probability of an event given that another event has occurred.",
+    },
+    {
+      term: "Expected value",
+      definition:
+        "$E=\\sum(\\text{outcome}\\times\\text{probability})$ — the long-run average.",
+    },
   ],
   concepts: [
     {
       id: "mypme4-u3-stats-ext",
       title: "Measures of spread and regression",
-      skill: "Calculate quartiles and IQR from cumulative frequency, and interpret regression lines and residuals.",
+      skill:
+        "Calculate quartiles and IQR from cumulative frequency, and interpret regression lines and residuals.",
       lesson: {
         sections: [
           {
@@ -32,6 +55,35 @@ export const lesson33: Lesson = {
           },
           {
             heading: "Regression lines",
+            figure: {
+              kind: "graph",
+              x: [0, 6],
+              y: [0, 14],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 2, b: 1 },
+                  label: "$y=2x+1$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [1, 3],
+                    [2, 5],
+                    [3, 7],
+                    [4, 9],
+                    [5, 12],
+                  ],
+                  label: "data",
+                },
+              ],
+              points: [
+                { at: [5, 12], label: "$(5,12)$" },
+                { at: [5, 11], label: "" },
+              ],
+              caption:
+                "The regression line $y=2x+1$ best fits the data points.",
+            },
             body: "The **line of best fit** (regression line) summarises the trend in a scatter graph. It can be used to **interpolate** (predict within the data range) but **extrapolation** (predicting beyond) is unreliable. The equation has the form $y=mx+c$.",
           },
           {
@@ -41,12 +93,38 @@ export const lesson33: Lesson = {
         ],
         keyFormulas: [
           { name: "IQR", statement: "$Q_3-Q_1$" },
-          { name: "Quartile positions", statement: "$Q_1$ at $\\frac{n}{4}$, median at $\\frac{n}{2}$, $Q_3$ at $\\frac{3n}{4}$" },
-          { name: "Residual", statement: "$y_{\\text{actual}}-y_{\\text{predicted}}$" },
+          {
+            name: "Quartile positions",
+            statement:
+              "$Q_1$ at $\\frac{n}{4}$, median at $\\frac{n}{2}$, $Q_3$ at $\\frac{3n}{4}$",
+          },
+          {
+            name: "Residual",
+            statement: "$y_{\\text{actual}}-y_{\\text{predicted}}$",
+          },
         ],
         workedExample: {
-          problem: "A regression line is $y=2x+1$. For a data point $(5,12)$, find the residual.",
+          problem:
+            "A regression line is $y=2x+1$. For a data point $(5,12)$, find the residual.",
           solution: "Predicted $y=2(5)+1=11$; residual $=12-11=1$.",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [0, 14],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 1 },
+                label: "$y=2x+1$",
+              },
+            ],
+            points: [
+              { at: [5, 12], label: "$(5,12)$ data" },
+              { at: [5, 11], label: "$(5,11)$ predicted" },
+            ],
+            caption:
+              "Residual $=$ actual $-$ predicted $=12-11=1$ (vertical gap).",
+          },
         },
       },
       questions: [
@@ -67,10 +145,19 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "IQR", statement: "$IQR=Q_3-Q_1=22-10=12$." },
+              {
+                kind: "formula",
+                name: "IQR",
+                statement: "$IQR=Q_3-Q_1=22-10=12$.",
+              },
             ],
             steps: [
-              { reasoning: "IQR = $22-10=12$.", working: "12", marks: 1, markCode: "B" },
+              {
+                reasoning: "IQR = $22-10=12$.",
+                working: "12",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** 12",
             commonErrors: ["Adding instead of subtracting."],
@@ -94,11 +181,26 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Residual", statement: "$y_{\\text{actual}}-y_{\\text{predicted}}=10-(3\\times4-2)=10-10=0$." },
+              {
+                kind: "formula",
+                name: "Residual",
+                statement:
+                  "$y_{\\text{actual}}-y_{\\text{predicted}}=10-(3\\times4-2)=10-10=0$.",
+              },
             ],
             steps: [
-              { reasoning: "Predicted: $3(4)-2=10$.", working: "10", marks: 1, markCode: "M" },
-              { reasoning: "Residual = $10-10=0$ — point lies on line.", working: "0", marks: 1, markCode: "A" },
+              {
+                reasoning: "Predicted: $3(4)-2=10$.",
+                working: "10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Residual = $10-10=0$ — point lies on line.",
+                working: "0",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$0$",
             commonErrors: ["Subtracting in wrong order."],
@@ -115,21 +217,48 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "The regression line is always accurate" },
               { id: "b", text: "50° is too hot for ice cream" },
-              { id: "c", text: "Extrapolation beyond the data range is unreliable" },
-              { id: "d", text: "Positive correlation means negative prediction" },
+              {
+                id: "c",
+                text: "Extrapolation beyond the data range is unreliable",
+              },
+              {
+                id: "d",
+                text: "Positive correlation means negative prediction",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Extrapolation", statement: "Predicting beyond data range assumes the trend continues." },
+              {
+                kind: "principle",
+                name: "Extrapolation",
+                statement:
+                  "Predicting beyond data range assumes the trend continues.",
+              },
             ],
             steps: [
-              { reasoning: "50° is outside the data range (extrapolation).", working: "\\text{extrapolation}", marks: 1, markCode: "M" },
-              { reasoning: "Trend may not continue beyond observed data.", working: "\\text{unreliable}", marks: 1, markCode: "M" },
-              { reasoning: "State the limitation.", working: "\\text{unreliable}", marks: 1, markCode: "R" },
+              {
+                reasoning: "50° is outside the data range (extrapolation).",
+                working: "\\text{extrapolation}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Trend may not continue beyond observed data.",
+                working: "\\text{unreliable}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the limitation.",
+                working: "\\text{unreliable}",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "**(c)** Extrapolation beyond data range is unreliable",
+            finalAnswer:
+              "**(c)** Extrapolation beyond data range is unreliable",
             commonErrors: ["Thinking regression lines are always accurate."],
             examinerNote: "M1 M1 R1.",
           },
@@ -140,30 +269,111 @@ export const lesson33: Lesson = {
           totalMarks: 8,
           stem: "The regression line for study time vs test score is $y=4x+30$ where $x$ is hours studied and $y$ is score.",
           parts: [
-            { label: "a", prompt: "Predict the score for 5 hours of study.", marks: 1 },
-            { label: "b", prompt: "If a student scored 70, estimate their study time.", marks: 2 },
-            { label: "c", prompt: "Interpret the gradient 4 in context.", marks: 2 },
-            { label: "d", prompt: "Interpret the y-intercept 30 in context.", marks: 2 },
-            { label: "e", prompt: "Give one reason why the regression line might not be reliable for predicting scores.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Predict the score for 5 hours of study.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "If a student scored 70, estimate their study time.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Interpret the gradient 4 in context.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Interpret the y-intercept 30 in context.",
+              marks: 2,
+            },
+            {
+              label: "e",
+              prompt:
+                "Give one reason why the regression line might not be reliable for predicting scores.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regression", statement: "$y=mx+c$: $m$ = rate of change, $c$ = baseline." },
+              {
+                kind: "principle",
+                name: "Regression",
+                statement: "$y=mx+c$: $m$ = rate of change, $c$ = baseline.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$y=4(5)+30=50$.", working: "50", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "$70=4x+30 \\Rightarrow 4x=40 \\Rightarrow x=10$ hours.", working: "x=10\\text{ hours}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the estimate.", working: "10\\text{ hours}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Each additional hour of study adds 4 marks on average.", working: "\\text{4 marks per hour}", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Interpret the gradient.", working: "\\text{rate of change}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "A student who studies 0 hours is predicted to score 30.", working: "\\text{baseline score}", marks: 1, markCode: "R" },
-              { part: "d", reasoning: "Interpret the intercept.", working: "\\text{y-intercept}", marks: 1, markCode: "A" },
-              { part: "e", reasoning: "E.g. relationship may not be linear; other factors affect scores.", working: "\\text{non-linear or other factors}", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning: "$y=4(5)+30=50$.",
+                working: "50",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$70=4x+30 \\Rightarrow 4x=40 \\Rightarrow x=10$ hours.",
+                working: "x=10\\text{ hours}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the estimate.",
+                working: "10\\text{ hours}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Each additional hour of study adds 4 marks on average.",
+                working: "\\text{4 marks per hour}",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Interpret the gradient.",
+                working: "\\text{rate of change}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "A student who studies 0 hours is predicted to score 30.",
+                working: "\\text{baseline score}",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "d",
+                reasoning: "Interpret the intercept.",
+                working: "\\text{y-intercept}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "E.g. relationship may not be linear; other factors affect scores.",
+                working: "\\text{non-linear or other factors}",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) 50 (b) 10 hours (c) each hour adds ~4 marks (d) predicted score with 0 hours study (e) relationship may not be linear",
-            commonErrors: ["Interpreting gradient as total change rather than rate."],
-            examinerNote: "M1 for (a), M1 A1 for (b), R1 A1 for (c), R1 A1 for (d), R1 for (e).",
+            finalAnswer:
+              "(a) 50 (b) 10 hours (c) each hour adds ~4 marks (d) predicted score with 0 hours study (e) relationship may not be linear",
+            commonErrors: [
+              "Interpreting gradient as total change rather than rate.",
+            ],
+            examinerNote:
+              "M1 for (a), M1 A1 for (b), R1 A1 for (c), R1 A1 for (d), R1 for (e).",
           },
         },
         {
@@ -183,10 +393,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Quartiles", statement: "Median at $\\frac{n}{2}$, $Q_1$ at $\\frac{n}{4}$, $Q_3$ at $\\frac{3n}{4}$." },
+              {
+                kind: "formula",
+                name: "Quartiles",
+                statement:
+                  "Median at $\\frac{n}{2}$, $Q_1$ at $\\frac{n}{4}$, $Q_3$ at $\\frac{3n}{4}$.",
+              },
             ],
             steps: [
-              { reasoning: "Median is at half the cumulative frequency.", working: "\\frac{n}{2}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Median is at half the cumulative frequency.",
+                working: "\\frac{n}{2}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** $\\frac{n}{2}$",
             commonErrors: ["Confusing with $Q_1$ or $Q_3$ positions."],
@@ -201,10 +421,19 @@ export const lesson33: Lesson = {
           response: { type: "numeric", parts: [{ label: "IQR", answer: 12 }] },
           markscheme: {
             principles: [
-              { kind: "formula", name: "IQR", statement: "$IQR=Q_3-Q_1=20-8=12$." },
+              {
+                kind: "formula",
+                name: "IQR",
+                statement: "$IQR=Q_3-Q_1=20-8=12$.",
+              },
             ],
             steps: [
-              { reasoning: "$20-8=12$.", working: "12", marks: 1, markCode: "B" },
+              {
+                reasoning: "$20-8=12$.",
+                working: "12",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "$12$",
             commonErrors: ["Adding instead of subtracting."],
@@ -227,11 +456,25 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regression", statement: "Substitute $x=4$: $y=2(4)+3=11$." },
+              {
+                kind: "principle",
+                name: "Regression",
+                statement: "Substitute $x=4$: $y=2(4)+3=11$.",
+              },
             ],
             steps: [
-              { reasoning: "$y=8+3=11$.", working: "11", marks: 1, markCode: "M" },
-              { reasoning: "State the prediction.", working: "11", marks: 1, markCode: "A" },
+              {
+                reasoning: "$y=8+3=11$.",
+                working: "11",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the prediction.",
+                working: "11",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$11$",
             commonErrors: ["Computing $2+3=5$ ignoring $x$."],
@@ -243,14 +486,32 @@ export const lesson33: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A regression line is $y=x+1$. For a data point $(3,5)$, find the residual.",
-          response: { type: "numeric", parts: [{ label: "Residual", answer: 1 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Residual", answer: 1 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Residual", statement: "$\\text{residual}=y_{\\text{actual}}-y_{\\text{predicted}}$." },
+              {
+                kind: "formula",
+                name: "Residual",
+                statement:
+                  "$\\text{residual}=y_{\\text{actual}}-y_{\\text{predicted}}$.",
+              },
             ],
             steps: [
-              { reasoning: "Predicted $y=3+1=4$; residual $=5-4=1$.", working: "1", marks: 1, markCode: "M" },
-              { reasoning: "State the residual.", working: "1", marks: 1, markCode: "A" },
+              {
+                reasoning: "Predicted $y=3+1=4$; residual $=5-4=1$.",
+                working: "1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the residual.",
+                working: "1",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$1$",
             commonErrors: ["Subtracting in the wrong order: $4-5=-1$."],
@@ -273,11 +534,26 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Interpolation", statement: "Predicting within the data range is reliable; outside is extrapolation." },
+              {
+                kind: "principle",
+                name: "Interpolation",
+                statement:
+                  "Predicting within the data range is reliable; outside is extrapolation.",
+              },
             ],
             steps: [
-              { reasoning: "$x=10$ lies inside $[2,20]$ — interpolation.", working: "\\text{interpolation}", marks: 1, markCode: "M" },
-              { reasoning: "State the reliable prediction.", working: "x=10", marks: 1, markCode: "A" },
+              {
+                reasoning: "$x=10$ lies inside $[2,20]$ — interpolation.",
+                working: "\\text{interpolation}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the reliable prediction.",
+                working: "x=10",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Predicting at $x=10$",
             commonErrors: ["Thinking extrapolation is equally reliable."],
@@ -292,11 +568,25 @@ export const lesson33: Lesson = {
           response: { type: "numeric", parts: [{ label: "$y$", answer: 19 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regression", statement: "$y=1.5(6)+10=9+10=19$." },
+              {
+                kind: "principle",
+                name: "Regression",
+                statement: "$y=1.5(6)+10=9+10=19$.",
+              },
             ],
             steps: [
-              { reasoning: "$1.5\\times6=9$; $9+10=19$.", working: "19", marks: 1, markCode: "M" },
-              { reasoning: "State the prediction.", working: "19", marks: 1, markCode: "A" },
+              {
+                reasoning: "$1.5\\times6=9$; $9+10=19$.",
+                working: "19",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the prediction.",
+                working: "19",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$19$",
             commonErrors: ["Decimal error in $1.5\\times6$."],
@@ -319,15 +609,37 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Residuals", statement: "Large residuals indicate outliers or poor fit." },
+              {
+                kind: "principle",
+                name: "Residuals",
+                statement: "Large residuals indicate outliers or poor fit.",
+              },
             ],
             steps: [
-              { reasoning: "Residual measures vertical distance from the line.", working: "\\text{residual}", marks: 1, markCode: "M" },
-              { reasoning: "Largest absolute residual → farthest from the trend → outlier.", working: "\\text{largest }|\\text{residual}|", marks: 1, markCode: "M" },
-              { reasoning: "Select the correct option.", working: "\\text{outlier}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Residual measures vertical distance from the line.",
+                working: "\\text{residual}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Largest absolute residual → farthest from the trend → outlier.",
+                working: "\\text{largest }|\\text{residual}|",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Select the correct option.",
+                working: "\\text{outlier}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Largest absolute residual",
-            commonErrors: ["Confusing position on the graph with distance from the line."],
+            commonErrors: [
+              "Confusing position on the graph with distance from the line.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -336,14 +648,31 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A cumulative frequency graph has $n=40$ values. At what cumulative frequency is $Q_1$ found?",
-          response: { type: "numeric", parts: [{ label: "Cumulative frequency", answer: 10 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Cumulative frequency", answer: 10 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Quartiles", statement: "$Q_1$ is at $\\frac{n}{4}=\\frac{40}{4}=10$." },
+              {
+                kind: "formula",
+                name: "Quartiles",
+                statement: "$Q_1$ is at $\\frac{n}{4}=\\frac{40}{4}=10$.",
+              },
             ],
             steps: [
-              { reasoning: "$\\frac{40}{4}=10$.", working: "10", marks: 1, markCode: "M" },
-              { reasoning: "State the position.", working: "10", marks: 1, markCode: "A" },
+              {
+                reasoning: "$\\frac{40}{4}=10$.",
+                working: "10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the position.",
+                working: "10",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$10$",
             commonErrors: ["Using $\\frac{n}{2}=20$ (median position)."],
@@ -355,26 +684,82 @@ export const lesson33: Lesson = {
           totalMarks: 6,
           stem: "Summary statistics and regression.",
           parts: [
-            { label: "a", prompt: "Find the interquartile range for data with $Q_1=12$ and $Q_3=30$.", marks: 2 },
-            { label: "b", prompt: "Find the median of 2, 4, 6, 8, 10.", marks: 2 },
-            { label: "c", prompt: "A regression line is $y=3x-2$. Find the predicted $y$ when $x=5$.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Find the interquartile range for data with $Q_1=12$ and $Q_3=30$.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Find the median of 2, 4, 6, 8, 10.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "A regression line is $y=3x-2$. Find the predicted $y$ when $x=5$.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
               { kind: "formula", name: "IQR", statement: "$IQR=Q_3-Q_1$." },
-              { kind: "principle", name: "Median", statement: "Middle value of ordered data." },
+              {
+                kind: "principle",
+                name: "Median",
+                statement: "Middle value of ordered data.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$IQR=30-12=18$.", working: "18", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the IQR.", working: "18", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Middle value is 6.", working: "6", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the median.", working: "6", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "$y=3(5)-2=13$.", working: "13", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the prediction.", working: "13", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "$IQR=30-12=18$.",
+                working: "18",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the IQR.",
+                working: "18",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Middle value is 6.",
+                working: "6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the median.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "$y=3(5)-2=13$.",
+                working: "13",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the prediction.",
+                working: "13",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 18 (b) 6 (c) 13",
-            commonErrors: ["In (b), averaging 6 and 8 — odd count means a single middle value."],
+            commonErrors: [
+              "In (b), averaging 6 and 8 — odd count means a single middle value.",
+            ],
             examinerNote: "M1 A1 for each part.",
           },
         },
@@ -385,27 +770,92 @@ export const lesson33: Lesson = {
           stem: "The regression line for a data set is $y=2x+5$.",
           parts: [
             { label: "a", prompt: "Predict $y$ when $x=3$.", marks: 2 },
-            { label: "b", prompt: "Find the value of $x$ that gives a predicted $y$ of 20.", marks: 2 },
-            { label: "c", prompt: "Find the residual for the data point $(4,15)$.", marks: 2 },
-            { label: "d", prompt: "Explain why using this line to predict at $x=100$ is unreliable.", marks: 1 },
+            {
+              label: "b",
+              prompt: "Find the value of $x$ that gives a predicted $y$ of 20.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Find the residual for the data point $(4,15)$.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain why using this line to predict at $x=100$ is unreliable.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Regression", statement: "$y=mx+c$; residual $=y_{\\text{actual}}-y_{\\text{predicted}}$." },
+              {
+                kind: "principle",
+                name: "Regression",
+                statement:
+                  "$y=mx+c$; residual $=y_{\\text{actual}}-y_{\\text{predicted}}$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$y=2(3)+5=11$.", working: "11", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the prediction.", working: "11", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "$20=2x+5 \\Rightarrow 2x=15 \\Rightarrow x=7.5$.", working: "x=7.5", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the value.", working: "7.5", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Predicted $y=2(4)+5=13$; residual $=15-13=2$.", working: "2", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the residual.", working: "2", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "$x=100$ is far outside the data range — extrapolation assumes the linear trend continues.", working: "\\text{extrapolation}", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning: "$y=2(3)+5=11$.",
+                working: "11",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the prediction.",
+                working: "11",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "$20=2x+5 \\Rightarrow 2x=15 \\Rightarrow x=7.5$.",
+                working: "x=7.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the value.",
+                working: "7.5",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Predicted $y=2(4)+5=13$; residual $=15-13=2$.",
+                working: "2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the residual.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "$x=100$ is far outside the data range — extrapolation assumes the linear trend continues.",
+                working: "\\text{extrapolation}",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) 11 (b) $x=7.5$ (c) 2 (d) extrapolation beyond data range is unreliable",
-            commonErrors: ["In (b), forgetting to subtract 5 before dividing by 2."],
-            examinerNote: "M1 A1 for (a), M1 A1 for (b), M1 A1 for (c), R1 for (d).",
+            finalAnswer:
+              "(a) 11 (b) $x=7.5$ (c) 2 (d) extrapolation beyond data range is unreliable",
+            commonErrors: [
+              "In (b), forgetting to subtract 5 before dividing by 2.",
+            ],
+            examinerNote:
+              "M1 A1 for (a), M1 A1 for (b), M1 A1 for (c), R1 for (d).",
           },
         },
         {
@@ -415,29 +865,102 @@ export const lesson33: Lesson = {
           stem: "Data has $Q_1=15$ and $Q_3=35$; a regression line is $y=-x+20$.",
           parts: [
             { label: "a", prompt: "Find the interquartile range.", marks: 2 },
-            { label: "b", prompt: "Explain why the IQR is more robust than the range for this data.", marks: 2 },
-            { label: "c", prompt: "Find the predicted $y$ when $x=8$.", marks: 2 },
-            { label: "d", prompt: "Find the residual for the data point $(8,14)$.", marks: 2 },
+            {
+              label: "b",
+              prompt:
+                "Explain why the IQR is more robust than the range for this data.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Find the predicted $y$ when $x=8$.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Find the residual for the data point $(8,14)$.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "IQR", statement: "$IQR=Q_3-Q_1=35-15=20$." },
-              { kind: "formula", name: "Residual", statement: "$y_{\\text{actual}}-y_{\\text{predicted}}$." },
+              {
+                kind: "formula",
+                name: "IQR",
+                statement: "$IQR=Q_3-Q_1=35-15=20$.",
+              },
+              {
+                kind: "formula",
+                name: "Residual",
+                statement: "$y_{\\text{actual}}-y_{\\text{predicted}}$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$35-15=20$.", working: "20", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the IQR.", working: "20", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "IQR uses only the middle 50%, so extreme values/outliers don't affect it.", working: "\\text{robust}", marks: 1, markCode: "R" },
-              { part: "b", reasoning: "Explain clearly.", working: "\\text{middle 50\\%}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "$y=-8+20=12$.", working: "12", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the prediction.", working: "12", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Predicted $y=12$; residual $=14-12=2$.", working: "2", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "State the residual.", working: "2", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "$35-15=20$.",
+                working: "20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the IQR.",
+                working: "20",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "IQR uses only the middle 50%, so extreme values/outliers don't affect it.",
+                working: "\\text{robust}",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "b",
+                reasoning: "Explain clearly.",
+                working: "\\text{middle 50\\%}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "$y=-8+20=12$.",
+                working: "12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the prediction.",
+                working: "12",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Predicted $y=12$; residual $=14-12=2$.",
+                working: "2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "State the residual.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 20 (b) IQR ignores extreme values (c) 12 (d) 2",
-            commonErrors: ["In (d), computing $12-14=-2$ — residual is actual minus predicted."],
-            examinerNote: "M1 A1 for (a), R1 A1 for (b), M1 A1 for (c), M1 A1 for (d).",
+            commonErrors: [
+              "In (d), computing $12-14=-2$ — residual is actual minus predicted.",
+            ],
+            examinerNote:
+              "M1 A1 for (a), R1 A1 for (b), M1 A1 for (c), M1 A1 for (d).",
           },
         },
         {
@@ -457,16 +980,95 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Correlation", statement: "Positive gradient → positive correlation." },
+              {
+                kind: "principle",
+                name: "Correlation",
+                statement: "Positive gradient → positive correlation.",
+              },
             ],
             steps: [
-              { reasoning: "Positive slope means $y$ increases with $x$ on average.", working: "\\text{positive}", marks: 1, markCode: "M" },
-              { reasoning: "State the interpretation.", working: "\\text{increases}", marks: 1, markCode: "M" },
-              { reasoning: "Select the correct option.", working: "\\text{positive correlation}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Positive slope means $y$ increases with $x$ on average.",
+                working: "\\text{positive}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the interpretation.",
+                working: "\\text{increases}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Select the correct option.",
+                working: "\\text{positive correlation}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** As $x$ increases, $y$ tends to increase",
-            commonErrors: ["Confusing positive gradient with negative correlation."],
+            commonErrors: [
+              "Confusing positive gradient with negative correlation.",
+            ],
             examinerNote: "M1 M1 A1.",
+          },
+        },
+        {
+          id: "mypme4-u3-statsx-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows a regression line $y=1.5x+1$ and a data point $(6,11)$. Find the residual for this data point.",
+          figure: {
+            kind: "graph",
+            x: [0, 8],
+            y: [0, 14],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1.5, b: 1 },
+                label: "$y=1.5x+1$",
+              },
+            ],
+            points: [
+              { at: [6, 11], label: "$(6,11)$ data" },
+              { at: [6, 10], label: "$(6,10)$ predicted" },
+            ],
+            caption:
+              "Residual is the vertical distance from the point to the line.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Residual", answer: 1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Residual",
+                statement:
+                  "Residual $=$ actual $y-$ predicted $y$; predicted from the regression line.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Predicted $y=1.5(6)+1=10$; residual $=11-10=1$.",
+                working: "11-10=1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the residual.",
+                working: "1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$1$",
+            commonErrors: [
+              "Computing predicted $-$ actual ($-1$) or using $x$-distance instead of $y$-distance.",
+            ],
+            examinerNote: "M1 A1.",
           },
         },
       ],
@@ -474,7 +1076,8 @@ export const lesson33: Lesson = {
     {
       id: "mypme4-u3-probext",
       title: "Probability and expected value",
-      skill: "Calculate probabilities of combined events, use conditional probability, and compute expected values.",
+      skill:
+        "Calculate probabilities of combined events, use conditional probability, and compute expected values.",
       lesson: {
         sections: [
           {
@@ -487,17 +1090,58 @@ export const lesson33: Lesson = {
           },
           {
             heading: "Expected value",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Game payout distribution",
+                  columns: [
+                    "Outcome $x$",
+                    "Probability $P(x)$",
+                    "$x\\cdot P(x)$",
+                  ],
+                  rows: [
+                    ["4", "0.25", "1"],
+                    ["2", "0.5", "1"],
+                    ["0", "0.25", "0"],
+                    ["Expected value $E(X)$", "", "2"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption:
+                "$E(X)=\\sum x\\cdot P(x)$ — the long-run average payout.",
+            },
             body: "$E=\\sum(\\text{outcome}\\times\\text{probability})$. For a raffle: ticket costs 2, prizes are 10 (prob 0.1), 5 (prob 0.2), 0 (prob 0.7): $E=10(0.1)+5(0.2)+0(0.7)-2=1+1+0-2=0$ — break-even.",
           },
         ],
         keyFormulas: [
           { name: "Independent", statement: "$P(A\\text{ and }B)=P(A)P(B)$" },
-          { name: "Conditional", statement: "$P(A|B)=\\frac{P(A\\text{ and }B)}{P(B)}$" },
+          {
+            name: "Conditional",
+            statement: "$P(A|B)=\\frac{P(A\\text{ and }B)}{P(B)}$",
+          },
           { name: "Expected value", statement: "$E=\\sum x_ip_i$" },
         ],
         workedExample: {
-          problem: "A game pays 4 with probability 0.25, 2 with probability 0.5, and 0 otherwise. Find the expected payout.",
+          problem:
+            "A game pays 4 with probability 0.25, 2 with probability 0.5, and 0 otherwise. Find the expected payout.",
           solution: "$E=4(0.25)+2(0.5)+0(0.25)=1+1+0=2$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Expected payout",
+                columns: ["Payout", "Probability", "Contribution"],
+                rows: [
+                  ["4", "0.25", "1.0"],
+                  ["2", "0.5", "1.0"],
+                  ["0", "0.25", "0"],
+                ],
+              },
+            ],
+            caption: "$E=1.0+1.0+0=2$.",
+          },
         },
       },
       questions: [
@@ -518,10 +1162,19 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Independent", statement: "Multiply probabilities." },
+              {
+                kind: "formula",
+                name: "Independent",
+                statement: "Multiply probabilities.",
+              },
             ],
             steps: [
-              { reasoning: "$0.3\\times0.4=0.12$.", working: "0.12", marks: 1, markCode: "B" },
+              {
+                reasoning: "$0.3\\times0.4=0.12$.",
+                working: "0.12",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** 0.12",
             commonErrors: ["Adding probabilities."],
@@ -545,11 +1198,26 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Complement", statement: "$P(\\text{not red})=1-P(\\text{red})=1-\\frac{4}{9}=\\frac{5}{9}$." },
+              {
+                kind: "principle",
+                name: "Complement",
+                statement:
+                  "$P(\\text{not red})=1-P(\\text{red})=1-\\frac{4}{9}=\\frac{5}{9}$.",
+              },
             ],
             steps: [
-              { reasoning: "Not red = blue + green = 5 marbles; total 9.", working: "\\frac{5}{9}", marks: 1, markCode: "M" },
-              { reasoning: "State the probability.", working: "\\frac{5}{9}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Not red = blue + green = 5 marbles; total 9.",
+                working: "\\frac{5}{9}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the probability.",
+                working: "\\frac{5}{9}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\frac{5}{9}$",
             commonErrors: ["Using only blue or only green."],
@@ -573,12 +1241,32 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Conditional probability", statement: "$P(A|B)=\\frac{P(A\\text{ and }B)}{P(B)}$." },
+              {
+                kind: "formula",
+                name: "Conditional probability",
+                statement: "$P(A|B)=\\frac{P(A\\text{ and }B)}{P(B)}$.",
+              },
             ],
             steps: [
-              { reasoning: "$P(F|B)=\\frac{P(F\\text{ and }B)}{P(B)}=\\frac{0.10}{0.25}=0.4$.", working: "0.4", marks: 1, markCode: "M" },
-              { reasoning: "State the probability.", working: "0.4", marks: 1, markCode: "M" },
-              { reasoning: "Confirm as fraction.", working: "\\frac{10}{25}=\\frac{2}{5}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$P(F|B)=\\frac{P(F\\text{ and }B)}{P(B)}=\\frac{0.10}{0.25}=0.4$.",
+                working: "0.4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the probability.",
+                working: "0.4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Confirm as fraction.",
+                working: "\\frac{10}{25}=\\frac{2}{5}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$0.4$ or $\\frac{2}{5}$",
             commonErrors: ["Dividing by the wrong probability."],
@@ -591,29 +1279,98 @@ export const lesson33: Lesson = {
           totalMarks: 8,
           stem: "A charity raffle sells tickets at 3 each. Prizes: 1st = 20 (prob 0.02), 2nd = 10 (prob 0.05), 3rd = 5 (prob 0.13), no prize (prob 0.80).",
           parts: [
-            { label: "a", prompt: "Calculate the expected prize value per ticket.", marks: 3 },
-            { label: "b", prompt: "Calculate the expected net gain or loss per ticket.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Calculate the expected prize value per ticket.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the expected net gain or loss per ticket.",
+              marks: 2,
+            },
             { label: "c", prompt: "Is the raffle fair? Justify.", marks: 1 },
-            { label: "d", prompt: "If the charity wants expected profit of 1 per ticket, what should the ticket price be?", marks: 2 },
+            {
+              label: "d",
+              prompt:
+                "If the charity wants expected profit of 1 per ticket, what should the ticket price be?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Expected value", statement: "$E=\\sum(\\text{prize}\\times\\text{probability})$." },
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement:
+                  "$E=\\sum(\\text{prize}\\times\\text{probability})$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$E=20(0.02)+10(0.05)+5(0.13)+0(0.80)=0.4+0.5+0.65+0=1.55$.", working: "1.55", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Multiply each prize by probability.", working: "0.4+0.5+0.65", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State expected prize value.", working: "1.55", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Net = prize − cost = $1.55-3=-1.45$ per ticket.", working: "-1.45", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State net loss.", working: "-1.45", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Not fair — expected loss of 1.45 per ticket.", working: "\\text{not fair}", marks: 1, markCode: "R" },
-              { part: "d", reasoning: "Need $E(\\text{prize})-\\text{price}=1 \\Rightarrow 1.55-\\text{price}=1 \\Rightarrow$ price $=0.55$.", working: "0.55", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "State the price.", working: "0.55\\text{ per ticket}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "$E=20(0.02)+10(0.05)+5(0.13)+0(0.80)=0.4+0.5+0.65+0=1.55$.",
+                working: "1.55",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Multiply each prize by probability.",
+                working: "0.4+0.5+0.65",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State expected prize value.",
+                working: "1.55",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Net = prize − cost = $1.55-3=-1.45$ per ticket.",
+                working: "-1.45",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State net loss.",
+                working: "-1.45",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Not fair — expected loss of 1.45 per ticket.",
+                working: "\\text{not fair}",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Need $E(\\text{prize})-\\text{price}=1 \\Rightarrow 1.55-\\text{price}=1 \\Rightarrow$ price $=0.55$.",
+                working: "0.55",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "State the price.",
+                working: "0.55\\text{ per ticket}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 1.55 (b) -1.45 (c) not fair (d) 0.55 per ticket",
             commonErrors: ["Forgetting to subtract ticket cost."],
-            examinerNote: "M1 M1 A1 for (a), M1 A1 for (b), R1 for (c), M1 A1 for (d).",
+            examinerNote:
+              "M1 M1 A1 for (a), M1 A1 for (b), R1 for (c), M1 A1 for (d).",
           },
         },
         {
@@ -621,13 +1378,26 @@ export const lesson33: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Events $A$ and $B$ are independent with $P(A)=0.5$ and $P(B)=0.2$. Find $P(A \\cap B)$.",
-          response: { type: "numeric", parts: [{ label: "$P(A \\cap B)$", answer: 0.1 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$P(A \\cap B)$", answer: 0.1 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Independent events", statement: "For independent events, $P(A\\cap B)=P(A)\\times P(B)$." },
+              {
+                kind: "formula",
+                name: "Independent events",
+                statement:
+                  "For independent events, $P(A\\cap B)=P(A)\\times P(B)$.",
+              },
             ],
             steps: [
-              { reasoning: "$0.5\\times0.2=0.1$.", working: "0.1", marks: 1, markCode: "B" },
+              {
+                reasoning: "$0.5\\times0.2=0.1$.",
+                working: "0.1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "$0.1$",
             commonErrors: ["Adding instead of multiplying."],
@@ -638,13 +1408,25 @@ export const lesson33: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "A bag contains 3 red and 5 blue balls. One ball is drawn at random. Find the probability it is not red.",
-          response: { type: "numeric", parts: [{ label: "Probability", answer: 0.625 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.625 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Complementary probability", statement: "$P(\\text{not red})=\\frac{5}{8}=0.625$." },
+              {
+                kind: "formula",
+                name: "Complementary probability",
+                statement: "$P(\\text{not red})=\\frac{5}{8}=0.625$.",
+              },
             ],
             steps: [
-              { reasoning: "$\\frac{5}{8}=0.625$.", working: "0.625", marks: 1, markCode: "B" },
+              {
+                reasoning: "$\\frac{5}{8}=0.625$.",
+                working: "0.625",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "$0.625$",
             commonErrors: ["Giving $\\frac{3}{8}$ for red instead."],
@@ -655,14 +1437,31 @@ export const lesson33: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Events $A$ and $B$ are mutually exclusive with $P(A)=0.3$ and $P(B)=0.4$. Find $P(A \\cup B)$.",
-          response: { type: "numeric", parts: [{ label: "$P(A \\cup B)$", answer: 0.7 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$P(A \\cup B)$", answer: 0.7 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Mutually exclusive", statement: "$P(A\\cup B)=P(A)+P(B)=0.3+0.4=0.7$." },
+              {
+                kind: "formula",
+                name: "Mutually exclusive",
+                statement: "$P(A\\cup B)=P(A)+P(B)=0.3+0.4=0.7$.",
+              },
             ],
             steps: [
-              { reasoning: "$0.3+0.4=0.7$.", working: "0.7", marks: 1, markCode: "M" },
-              { reasoning: "State the probability.", working: "0.7", marks: 1, markCode: "A" },
+              {
+                reasoning: "$0.3+0.4=0.7$.",
+                working: "0.7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the probability.",
+                working: "0.7",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$0.7$",
             commonErrors: ["Multiplying probabilities."],
@@ -674,17 +1473,37 @@ export const lesson33: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A game pays 10 with probability 0.1, 5 with probability 0.3, and 0 otherwise. Calculate the expected payout.",
-          response: { type: "numeric", parts: [{ label: "Expected payout", answer: 2.5 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Expected payout", answer: 2.5 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Expected value", statement: "$E=\\sum(\\text{payout}\\times\\text{probability})=10(0.1)+5(0.3)+0(0.6)$." },
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement:
+                  "$E=\\sum(\\text{payout}\\times\\text{probability})=10(0.1)+5(0.3)+0(0.6)$.",
+              },
             ],
             steps: [
-              { reasoning: "$1+1.5=2.5$.", working: "2.5", marks: 1, markCode: "M" },
-              { reasoning: "State the expected value.", working: "2.5", marks: 1, markCode: "A" },
+              {
+                reasoning: "$1+1.5=2.5$.",
+                working: "2.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the expected value.",
+                working: "2.5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$2.5$",
-            commonErrors: ["Forgetting the zero payout term or using wrong probabilities."],
+            commonErrors: [
+              "Forgetting the zero payout term or using wrong probabilities.",
+            ],
           },
         },
         {
@@ -704,11 +1523,26 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Conditional probability", statement: "$P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}$." },
+              {
+                kind: "formula",
+                name: "Conditional probability",
+                statement: "$P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}$.",
+              },
             ],
             steps: [
-              { reasoning: "Conditional probability divides by the condition's probability.", working: "\\frac{P(A\\cap B)}{P(B)}", marks: 1, markCode: "M" },
-              { reasoning: "State the formula.", working: "P(A\\mid B)", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Conditional probability divides by the condition's probability.",
+                working: "\\frac{P(A\\cap B)}{P(B)}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the formula.",
+                working: "P(A\\mid B)",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** $P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}$",
             commonErrors: ["Inverting the fraction."],
@@ -720,17 +1554,38 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A fair die is rolled. Find the probability that the result is even OR greater than 4.",
-          response: { type: "numeric", parts: [{ label: "Probability", answer: 0.667, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.667, tolerance: 0.001 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Addition rule", statement: "$P(E\\cup G)=P(E)+P(G)-P(E\\cap G)=\\frac{3}{6}+\\frac{2}{6}-\\frac{1}{6}=\\frac{4}{6}$." },
+              {
+                kind: "formula",
+                name: "Addition rule",
+                statement:
+                  "$P(E\\cup G)=P(E)+P(G)-P(E\\cap G)=\\frac{3}{6}+\\frac{2}{6}-\\frac{1}{6}=\\frac{4}{6}$.",
+              },
             ],
             steps: [
-              { reasoning: "Even: 2,4,6; $>4$: 5,6; overlap: 6 → $4/6\\approx0.667$.", working: "0.667", marks: 1, markCode: "M" },
-              { reasoning: "State the probability.", working: "0.667", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Even: 2,4,6; $>4$: 5,6; overlap: 6 → $4/6\\approx0.667$.",
+                working: "0.667",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the probability.",
+                working: "0.667",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\frac{2}{3}\\approx0.667$",
-            commonErrors: ["Forgetting to subtract the overlap (6 is both even and >4)."],
+            commonErrors: [
+              "Forgetting to subtract the overlap (6 is both even and >4).",
+            ],
           },
         },
         {
@@ -750,12 +1605,32 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Conditional probability", statement: "$P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}=\\frac{0.2}{0.5}=0.4$." },
+              {
+                kind: "formula",
+                name: "Conditional probability",
+                statement:
+                  "$P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}=\\frac{0.2}{0.5}=0.4$.",
+              },
             ],
             steps: [
-              { reasoning: "Substitute: $\\frac{0.2}{0.5}$.", working: "0.2/0.5", marks: 1, markCode: "M" },
-              { reasoning: "Compute: $0.4$.", working: "0.4", marks: 1, markCode: "M" },
-              { reasoning: "Select the correct option.", working: "0.4", marks: 1, markCode: "A" },
+              {
+                reasoning: "Substitute: $\\frac{0.2}{0.5}$.",
+                working: "0.2/0.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute: $0.4$.",
+                working: "0.4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Select the correct option.",
+                working: "0.4",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$0.4$",
             commonErrors: ["Multiplying instead of dividing."],
@@ -767,18 +1642,44 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "A game pays 12 with probability $\\frac{1}{6}$, 3 with probability $\\frac{1}{3}$, and 0 otherwise. Calculate the expected payout.",
-          response: { type: "numeric", parts: [{ label: "Expected payout", answer: 3 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Expected payout", answer: 3 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Expected value", statement: "$E=12(\\frac{1}{6})+3(\\frac{1}{3})+0(\\frac{1}{2})=2+1=3$." },
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement:
+                  "$E=12(\\frac{1}{6})+3(\\frac{1}{3})+0(\\frac{1}{2})=2+1=3$.",
+              },
             ],
             steps: [
-              { reasoning: "$12\\times\\frac{1}{6}=2$; $3\\times\\frac{1}{3}=1$.", working: "2+1", marks: 1, markCode: "M" },
-              { reasoning: "Sum: $2+1=3$.", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "State the expected value.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$12\\times\\frac{1}{6}=2$; $3\\times\\frac{1}{3}=1$.",
+                working: "2+1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sum: $2+1=3$.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the expected value.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$3$",
-            commonErrors: ["Forgetting probabilities sum to 1 check: $\\frac{1}{6}+\\frac{1}{3}=\\frac{1}{2}$."],
+            commonErrors: [
+              "Forgetting probabilities sum to 1 check: $\\frac{1}{6}+\\frac{1}{3}=\\frac{1}{2}$.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -790,21 +1691,71 @@ export const lesson33: Lesson = {
           parts: [
             { label: "a", prompt: "Find $P(A \\cup B)$.", marks: 2 },
             { label: "b", prompt: "Find $P(A \\cap B)$.", marks: 2 },
-            { label: "c", prompt: "If $P(A \\cap B)=0.12$, find $P(A \\mid B)$.", marks: 2 },
+            {
+              label: "c",
+              prompt: "If $P(A \\cap B)=0.12$, find $P(A \\mid B)$.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Independent events", statement: "$P(A\\cap B)=P(A)P(B)$; $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$." },
-              { kind: "formula", name: "Conditional probability", statement: "$P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}$." },
+              {
+                kind: "formula",
+                name: "Independent events",
+                statement:
+                  "$P(A\\cap B)=P(A)P(B)$; $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.",
+              },
+              {
+                kind: "formula",
+                name: "Conditional probability",
+                statement: "$P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$P(A\\cap B)=0.3\\times0.4=0.12$; $P(A\\cup B)=0.3+0.4-0.12=0.58$.", working: "0.58", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the union probability.", working: "0.58", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "$P(A\\cap B)=0.3\\times0.4=0.12$.", working: "0.12", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the intersection probability.", working: "0.12", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "$P(A\\mid B)=\\frac{0.12}{0.4}=0.3$.", working: "0.3", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the conditional probability.", working: "0.3", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "$P(A\\cap B)=0.3\\times0.4=0.12$; $P(A\\cup B)=0.3+0.4-0.12=0.58$.",
+                working: "0.58",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the union probability.",
+                working: "0.58",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "$P(A\\cap B)=0.3\\times0.4=0.12$.",
+                working: "0.12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the intersection probability.",
+                working: "0.12",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "$P(A\\mid B)=\\frac{0.12}{0.4}=0.3$.",
+                working: "0.3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the conditional probability.",
+                working: "0.3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 0.58 (b) 0.12 (c) 0.3",
             commonErrors: ["In (a), forgetting to subtract the intersection."],
@@ -817,26 +1768,89 @@ export const lesson33: Lesson = {
           totalMarks: 7,
           stem: "A raffle ticket costs 2. Prizes: 20 with probability 0.02, 8 with probability 0.08, and nothing otherwise.",
           parts: [
-            { label: "a", prompt: "Calculate the expected prize value.", marks: 3 },
-            { label: "b", prompt: "Calculate the expected net gain or loss per ticket.", marks: 2 },
-            { label: "c", prompt: "What ticket price would make the raffle fair (expected profit zero)?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Calculate the expected prize value.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the expected net gain or loss per ticket.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What ticket price would make the raffle fair (expected profit zero)?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Expected value", statement: "$E=\\sum(\\text{prize}\\times\\text{probability})$." },
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement:
+                  "$E=\\sum(\\text{prize}\\times\\text{probability})$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$E=20(0.02)+8(0.08)+0(0.90)=0.4+0.64=1.04$.", working: "1.04", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Multiply each prize by its probability.", working: "0.4+0.64", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the expected value.", working: "1.04", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Net $=1.04-2=-0.96$ per ticket.", working: "-0.96", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the net loss.", working: "-0.96", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Fair means $E(\\text{prize})=\\text{price}$, so price $=1.04$.", working: "1.04", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the price.", working: "1.04\\text{ per ticket}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "$E=20(0.02)+8(0.08)+0(0.90)=0.4+0.64=1.04$.",
+                working: "1.04",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Multiply each prize by its probability.",
+                working: "0.4+0.64",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the expected value.",
+                working: "1.04",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Net $=1.04-2=-0.96$ per ticket.",
+                working: "-0.96",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the net loss.",
+                working: "-0.96",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Fair means $E(\\text{prize})=\\text{price}$, so price $=1.04$.",
+                working: "1.04",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the price.",
+                working: "1.04\\text{ per ticket}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 1.04 (b) -0.96 (c) 1.04 per ticket",
-            commonErrors: ["In (c), setting price to expected net rather than expected prize."],
+            commonErrors: [
+              "In (c), setting price to expected net rather than expected prize.",
+            ],
             examinerNote: "M1 M1 A1 for (a), M1 A1 for (b), M1 A1 for (c).",
           },
         },
@@ -857,12 +1871,32 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Sample space", statement: "36 outcomes; sum 7 from (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) → 6 outcomes." },
+              {
+                kind: "principle",
+                name: "Sample space",
+                statement:
+                  "36 outcomes; sum 7 from (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) → 6 outcomes.",
+              },
             ],
             steps: [
-              { reasoning: "Count favourable outcomes: 6.", working: "6", marks: 1, markCode: "M" },
-              { reasoning: "$\\frac{6}{36}=\\frac{1}{6}$.", working: "1/6", marks: 1, markCode: "M" },
-              { reasoning: "Select the correct option.", working: "\\frac{1}{6}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Count favourable outcomes: 6.",
+                working: "6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\frac{6}{36}=\\frac{1}{6}$.",
+                working: "1/6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Select the correct option.",
+                working: "\\frac{1}{6}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** $\\frac{1}{6}$",
             commonErrors: ["Dividing by 12 instead of 36."],
@@ -886,16 +1920,87 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Expected value", statement: "$E=5(0.2)+2(0.5)+(-1)(0.3)=1+1-0.3=1.7$." },
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement: "$E=5(0.2)+2(0.5)+(-1)(0.3)=1+1-0.3=1.7$.",
+              },
             ],
             steps: [
-              { reasoning: "$1+1-0.3=1.7$.", working: "1.7", marks: 1, markCode: "M" },
-              { reasoning: "Check probabilities sum to 1: $0.2+0.5+0.3=1$. ✓", working: "\\text{sum}=1", marks: 1, markCode: "M" },
-              { reasoning: "Select the correct option.", working: "1.7", marks: 1, markCode: "A" },
+              {
+                reasoning: "$1+1-0.3=1.7$.",
+                working: "1.7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check probabilities sum to 1: $0.2+0.5+0.3=1$. ✓",
+                working: "\\text{sum}=1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Select the correct option.",
+                working: "1.7",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$1.7$",
             commonErrors: ["Forgetting the negative payout contributes -0.3."],
             examinerNote: "M1 M1 A1.",
+          },
+        },
+        {
+          id: "mypme4-u3-probx-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the probability distribution for the score on a spinner. Find the expected score $E(X)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Spinner score distribution",
+                columns: ["Score $x$", "10", "5", "0"],
+                rows: [
+                  ["Probability $P(x)$", "0.2", "0.3", "0.5"],
+                  ["$x\\cdot P(x)$", "2", "1.5", "0"],
+                ],
+              },
+            ],
+            caption: "$E(X)=\\sum x\\cdot P(x)$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$E(X)$", answer: 3.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Expected value",
+                statement: "$E(X)=\\sum x\\cdot P(x)$ over all outcomes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$E=10(0.2)+5(0.3)+0(0.5)=2+1.5+0=3.5$.",
+                working: "2+1.5+0=3.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the expected score.",
+                working: "3.5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$E(X)=3.5$",
+            commonErrors: [
+              "Multiplying probabilities together instead of weighting each score, or forgetting the zero-score term still counts in the distribution.",
+            ],
+            examinerNote: "M1 A1.",
           },
         },
       ],

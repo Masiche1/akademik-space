@@ -12,17 +12,36 @@ export const lesson32: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Register", definition: "The level of formality in language, chosen to fit the audience." },
-    { term: "Formal", definition: "Polite, complete language for official or academic situations." },
-    { term: "Informal", definition: "Casual language for friends and familiar situations." },
-    { term: "Semi-formal", definition: "Middle ground — polite but not stiff, for clubs or acquaintances." },
-    { term: "Audience", definition: "The person or people you are communicating with." },
+    {
+      term: "Register",
+      definition:
+        "The level of formality in language, chosen to fit the audience.",
+    },
+    {
+      term: "Formal",
+      definition:
+        "Polite, complete language for official or academic situations.",
+    },
+    {
+      term: "Informal",
+      definition: "Casual language for friends and familiar situations.",
+    },
+    {
+      term: "Semi-formal",
+      definition:
+        "Middle ground — polite but not stiff, for clubs or acquaintances.",
+    },
+    {
+      term: "Audience",
+      definition: "The person or people you are communicating with.",
+    },
   ],
   concepts: [
     {
       id: "mla3-u3-register-choices",
       title: "Choosing the right register",
-      skill: "Match language formality to the audience and purpose of communication.",
+      skill:
+        "Match language formality to the audience and purpose of communication.",
       lesson: {
         sections: [
           {
@@ -39,11 +58,17 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Register scale", statement: "Informal (friends) → Semi-formal (acquaintances/clubs) → Formal (teachers/officials)" },
+          {
+            name: "Register scale",
+            statement:
+              "Informal (friends) → Semi-formal (acquaintances/clubs) → Formal (teachers/officials)",
+          },
         ],
         workedExample: {
-          problem: "You must write to your head teacher about a school trip problem. Which register?",
-          solution: "Formal — head teacher is an authority figure; use 'Dear...', full forms, 'Yours sincerely'.",
+          problem:
+            "You must write to your head teacher about a school trip problem. Which register?",
+          solution:
+            "Formal — head teacher is an authority figure; use 'Dear...', full forms, 'Yours sincerely'.",
         },
       },
       questions: [
@@ -64,10 +89,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal greetings", statement: "Formal letters use 'Dear [title/name],' not casual greetings." },
+              {
+                kind: "convention",
+                name: "Formal greetings",
+                statement:
+                  "Formal letters use 'Dear [title/name],' not casual greetings.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Dear Head Teacher,' is the formal choice.", working: "Dear Head Teacher,", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Dear Head Teacher,' is the formal choice.",
+                working: "Dear Head Teacher,",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Dear Head Teacher,",
             commonErrors: ["Using casual greetings for authority figures."],
@@ -88,15 +124,38 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register features", statement: "Formal: full forms, precise words, complete sentences, formal greeting/sign-off." },
+              {
+                kind: "convention",
+                name: "Register features",
+                statement:
+                  "Formal: full forms, precise words, complete sentences, formal greeting/sign-off.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — full forms ('I am afraid', 'will not') vs contractions ('can't').", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — precise vocabulary ('prior commitment', 'inconvenience') vs casual ('sorry', 'maybe').", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — formal greeting/sign-off ('Dear Ms Patel', 'Yours sincerely') vs ('Hey', none).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — full forms ('I am afraid', 'will not') vs contractions ('can't').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — precise vocabulary ('prior commitment', 'inconvenience') vs casual ('sorry', 'maybe').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — formal greeting/sign-off ('Dear Ms Patel', 'Yours sincerely') vs ('Hey', none).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Full forms, precise vocabulary, formal greeting/sign-off.",
-            commonErrors: ["Listing content differences instead of style differences."],
+            finalAnswer:
+              "Full forms, precise vocabulary, formal greeting/sign-off.",
+            commonErrors: [
+              "Listing content differences instead of style differences.",
+            ],
             examinerNote: "Three distinct register features needed.",
           },
         },
@@ -108,15 +167,41 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register conversion", statement: "Semi-formal: polite full forms, no slang, but not overly stiff." },
+              {
+                kind: "convention",
+                name: "Register conversion",
+                statement:
+                  "Semi-formal: polite full forms, no slang, but not overly stiff.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — greeting 'Hello' or 'Hi [name],' (not 'Hey').", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — full forms: 'I will not be able to attend' instead of 'can't make'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — no slang ('tmrw', 'stuff on') — use 'tomorrow', 'a prior commitment'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — meaning preserved (absence + apology).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — greeting 'Hello' or 'Hi [name],' (not 'Hey').",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — full forms: 'I will not be able to attend' instead of 'can't make'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — no slang ('tmrw', 'stuff on') — use 'tomorrow', 'a prior commitment'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — meaning preserved (absence + apology).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "'Hello, I am sorry but I will not be able to attend tomorrow's meeting due to a prior commitment. Kind regards, [name]'",
+            finalAnswer:
+              "'Hello, I am sorry but I will not be able to attend tomorrow's meeting due to a prior commitment. Kind regards, [name]'",
             commonErrors: ["Keeping abbreviations or slang."],
             examinerNote: "Must remove all informal features.",
           },
@@ -127,27 +212,92 @@ export const lesson32: Lesson = {
           totalMarks: 8,
           stem: "Write the same message (apologising for missing an event) in three registers.",
           parts: [
-            { label: "a", prompt: "Informal version for a close friend.", marks: 2 },
-            { label: "b", prompt: "Semi-formal version for a club acquaintance.", marks: 3 },
-            { label: "c", prompt: "Formal version for a teacher or official.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Informal version for a close friend.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Semi-formal version for a club acquaintance.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Formal version for a teacher or official.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register spectrum", statement: "Same content, three different styles." },
+              {
+                kind: "convention",
+                name: "Register spectrum",
+                statement: "Same content, three different styles.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — informal uses contractions/slang appropriately.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — casual but correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — semi-formal polite but not stiff.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — full forms, appropriate greeting/sign-off.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — no slang or contractions.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — formal uses complete structure.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — 'Dear...Yours sincerely' + precise vocabulary.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — all three convey the same meaning.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — informal uses contractions/slang appropriately.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — casual but correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — semi-formal polite but not stiff.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — full forms, appropriate greeting/sign-off.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — no slang or contractions.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — formal uses complete structure.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — 'Dear...Yours sincerely' + precise vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — all three convey the same meaning.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Three register versions of the same apology.",
-            commonErrors: ["Same register for all three.", "Formal version with contractions."],
+            commonErrors: [
+              "Same register for all three.",
+              "Formal version with contractions.",
+            ],
             examinerNote: "Clear register contrast is essential.",
           },
         },
@@ -159,7 +309,10 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Formal — 'Dear Sir/Madam ... Yours faithfully'" },
+              {
+                id: "a",
+                text: "Formal — 'Dear Sir/Madam ... Yours faithfully'",
+              },
               { id: "b", text: "Informal — 'Hey guys!!" },
               { id: "c", text: "Semi-formal — 'Hello, ... Kind regards'" },
               { id: "d", text: "Any register is fine" },
@@ -168,10 +321,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register scale", statement: "Clubs/acquaintances = semi-formal." },
+              {
+                kind: "convention",
+                name: "Register scale",
+                statement: "Clubs/acquaintances = semi-formal.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — clubs need polite but not stiff = semi-formal.", working: "semi-formal", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — clubs need polite but not stiff = semi-formal.",
+                working: "semi-formal",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** Semi-formal — 'Hello, ... Kind regards'",
             commonErrors: ["Choosing informal for an organised group."],
@@ -195,10 +358,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Informal greetings", statement: "Friends get 'Hey', 'Hi', casual openers." },
+              {
+                kind: "convention",
+                name: "Informal greetings",
+                statement: "Friends get 'Hey', 'Hi', casual openers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Hey!' is informal for friends.", working: "Hey!", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Hey!' is informal for friends.",
+                working: "Hey!",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Hey!",
             commonErrors: ["Using formal greetings with friends."],
@@ -228,10 +401,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Semi-formal features", statement: "Polite full forms + friendly but not stiff." },
+              {
+                kind: "convention",
+                name: "Semi-formal features",
+                statement: "Polite full forms + friendly but not stiff.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — M2 is polite and complete but not overly official.", working: "M2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — M2 is polite and complete but not overly official.",
+                working: "M2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** M2",
             commonErrors: ["Confusing M2 with fully formal."],
@@ -255,10 +438,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Register conversion", statement: "Content stays; style changes." },
+              {
+                kind: "principle",
+                name: "Register conversion",
+                statement: "Content stays; style changes.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — meaning preserved; only style changes.", working: "meaning stays", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — meaning preserved; only style changes.",
+                working: "meaning stays",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** The meaning and content",
             commonErrors: ["Thinking the message must change meaning."],
@@ -282,18 +475,32 @@ export const lesson32: Lesson = {
               { id: "a", text: "It is too long" },
               { id: "b", text: "It uses too many full forms" },
               { id: "c", text: "It has no meaning" },
-              { id: "d", text: "The register is wrong — too casual for a head teacher" },
+              {
+                id: "d",
+                text: "The register is wrong — too casual for a head teacher",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register mismatch", statement: "Authority figures need formal language." },
+              {
+                kind: "skill",
+                name: "Register mismatch",
+                statement: "Authority figures need formal language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'Hey', 'can't', 'tmrw', 'Bye' too casual for head teacher.", working: "wrong register", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'Hey', 'can't', 'tmrw', 'Bye' too casual for head teacher.",
+                working: "wrong register",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** The register is wrong — too casual for a head teacher",
+            finalAnswer:
+              "**(d)** The register is wrong — too casual for a head teacher",
             commonErrors: ["Not connecting register to audience."],
             examinerNote: "B1 for (b).",
           },
@@ -308,19 +515,33 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "I will be late, sorry!" },
               { id: "b", text: "I'm gonna be late, sorry!" },
-              { id: "c", text: "I am afraid I will be delayed. I apologise for any inconvenience." },
+              {
+                id: "c",
+                text: "I am afraid I will be delayed. I apologise for any inconvenience.",
+              },
               { id: "d", text: "Late sorry!" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal conversion", statement: "Full forms + polite phrasing replace slang." },
+              {
+                kind: "convention",
+                name: "Formal conversion",
+                statement: "Full forms + polite phrasing replace slang.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — C removes all informal features.", working: "formal version", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — C removes all informal features.",
+                working: "formal version",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(c)** I am afraid I will be delayed. I apologise for any inconvenience.",
+            finalAnswer:
+              "**(c)** I am afraid I will be delayed. I apologise for any inconvenience.",
             commonErrors: ["Keeping 'sorry' or exclamation."],
             examinerNote: "D1 for (c).",
           },
@@ -342,10 +563,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Formal features", statement: "Dear + title, full forms, precise details, Yours sincerely." },
+              {
+                kind: "convention",
+                name: "Formal features",
+                statement:
+                  "Dear + title, full forms, precise details, Yours sincerely.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Dear Mr Jones, I am writing (full form), 14:00 (precise), Yours sincerely = 4.", working: "4", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Dear Mr Jones, I am writing (full form), 14:00 (precise), Yours sincerely = 4.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Counting each sentence as a feature."],
@@ -369,11 +601,26 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Informal features", statement: "Hey, can't, tmrw, stuff on, See ya = informal markers." },
+              {
+                kind: "convention",
+                name: "Informal features",
+                statement:
+                  "Hey, can't, tmrw, stuff on, See ya = informal markers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'Hey', 'can't', 'tmrw'/'stuff on', 'See ya' = 4 informal features.", working: "4", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — no formal features present.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'Hey', 'can't', 'tmrw'/'stuff on', 'See ya' = 4 informal features.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — no formal features present.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Counting 'Maybe' as informal — it is neutral."],
@@ -388,11 +635,24 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Semi-formal markers", statement: "'Hello'/'Hi [name]' + 'Kind regards'/'Best wishes'." },
+              {
+                kind: "convention",
+                name: "Semi-formal markers",
+                statement:
+                  "'Hello'/'Hi [name]' + 'Kind regards'/'Best wishes'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — semi-formal greeting used.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — semi-formal sign-off used.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — semi-formal greeting used.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — semi-formal sign-off used.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Hello,' + 'Kind regards,'",
             commonErrors: ["Using 'Hey' or 'Yours faithfully'."],
@@ -407,14 +667,35 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register conversion", statement: "Semi-formal: polite full forms, no slang, friendly but not stiff." },
+              {
+                kind: "convention",
+                name: "Register conversion",
+                statement:
+                  "Semi-formal: polite full forms, no slang, friendly but not stiff.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — greeting changed from 'Hey' to 'Hello'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — full forms replace 'can't', 'tmrw', 'stuff on'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — meaning preserved (absence + apology).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — greeting changed from 'Hey' to 'Hello'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — full forms replace 'can't', 'tmrw', 'stuff on'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — meaning preserved (absence + apology).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "'Hello, I am sorry but I will not be able to attend tomorrow's meeting due to a prior commitment. Kind regards, [name]'",
+            finalAnswer:
+              "'Hello, I am sorry but I will not be able to attend tomorrow's meeting due to a prior commitment. Kind regards, [name]'",
             commonErrors: ["Keeping abbreviations."],
             examinerNote: "All informal features removed.",
           },
@@ -433,15 +714,40 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Register for purpose", statement: "Authority figure + complaint = formal register." },
+              {
+                kind: "context",
+                name: "Register for purpose",
+                statement: "Authority figure + complaint = formal register.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — formal register chosen (head teacher = authority).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — reason given (respect + appropriate for complaint).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — three formal features listed (Dear, full forms, Yours sincerely).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion C: Speaking — explanation clear and logical.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — formal register chosen (head teacher = authority).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — reason given (respect + appropriate for complaint).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — three formal features listed (Dear, full forms, Yours sincerely).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation clear and logical.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Formal — head teacher needs respect; features: Dear, full forms, Yours sincerely.",
+            finalAnswer:
+              "Formal — head teacher needs respect; features: Dear, full forms, Yours sincerely.",
             commonErrors: ["Choosing informal 'because it is easier'."],
             examinerNote: "Must justify + list features.",
           },
@@ -452,22 +758,72 @@ export const lesson32: Lesson = {
           totalMarks: 6,
           stem: "Write the same message (you cannot attend a club event) in three registers.",
           parts: [
-            { label: "a", prompt: "Informal version for a close friend.", marks: 2 },
-            { label: "b", prompt: "Semi-formal version for a club acquaintance.", marks: 2 },
-            { label: "c", prompt: "Formal version for the event organiser.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Informal version for a close friend.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Semi-formal version for a club acquaintance.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Formal version for the event organiser.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register spectrum", statement: "Same content, three different styles." },
+              {
+                kind: "convention",
+                name: "Register spectrum",
+                statement: "Same content, three different styles.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — informal uses contractions/slang.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — casual but correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — semi-formal polite but not stiff.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — full forms + appropriate greeting/sign-off.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — formal complete structure.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — Dear...Yours sincerely + precise vocabulary.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — informal uses contractions/slang.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — casual but correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — semi-formal polite but not stiff.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — full forms + appropriate greeting/sign-off.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — formal complete structure.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — Dear...Yours sincerely + precise vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Three register versions of the same message.",
             commonErrors: ["Same register for all three."],
@@ -479,7 +835,8 @@ export const lesson32: Lesson = {
     {
       id: "mla3-u3-intercultural-empathy",
       title: "Intercultural empathy and stereotypes",
-      skill: "Recognise stereotypes, practise empathy and communicate respectfully across cultures.",
+      skill:
+        "Recognise stereotypes, practise empathy and communicate respectfully across cultures.",
       lesson: {
         sections: [
           {
@@ -496,11 +853,17 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Empathy practices", statement: "Listen, ask politely, avoid assumptions, don't judge differences" },
+          {
+            name: "Empathy practices",
+            statement:
+              "Listen, ask politely, avoid assumptions, don't judge differences",
+          },
         ],
         workedExample: {
-          problem: "A classmate says 'All students from Japan are good at maths.' Is this a stereotype? Why?",
-          solution: "Yes — it generalises a whole group. Some Japanese students may be good at maths, but not all, and individual ability varies.",
+          problem:
+            "A classmate says 'All students from Japan are good at maths.' Is this a stereotype? Why?",
+          solution:
+            "Yes — it generalises a whole group. Some Japanese students may be good at maths, but not all, and individual ability varies.",
         },
       },
       questions: [
@@ -515,18 +878,33 @@ export const lesson32: Lesson = {
               { id: "a", text: "A language learning method" },
               { id: "b", text: "A true fact about a culture" },
               { id: "c", text: "A type of festival" },
-              { id: "d", text: "A fixed, often wrong generalisation about a group" },
+              {
+                id: "d",
+                text: "A fixed, often wrong generalisation about a group",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stereotype", statement: "A fixed generalisation about a group, often inaccurate." },
+              {
+                kind: "definition",
+                name: "Stereotype",
+                statement:
+                  "A fixed generalisation about a group, often inaccurate.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — stereotype = fixed generalisation.", working: "fixed generalisation", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — stereotype = fixed generalisation.",
+                working: "fixed generalisation",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** A fixed, often wrong generalisation about a group",
+            finalAnswer:
+              "**(d)** A fixed, often wrong generalisation about a group",
             commonErrors: ["Thinking stereotypes are always accurate."],
             examinerNote: "B1 for (b).",
           },
@@ -539,14 +917,34 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Stereotype awareness", statement: "Stereotypes generalise groups; individuals vary." },
+              {
+                kind: "context",
+                name: "Stereotype awareness",
+                statement: "Stereotypes generalise groups; individuals vary.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — gives a real stereotype example.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explains it generalises and ignores individual differences.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — clear, accurate explanation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — gives a real stereotype example.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explains it generalises and ignores individual differences.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — clear, accurate explanation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'All British people love tea' — wrong because individuals vary; many don't drink tea.",
+            finalAnswer:
+              "e.g. 'All British people love tea' — wrong because individuals vary; many don't drink tea.",
             commonErrors: ["Example that is actually true for everyone."],
             examinerNote: "Must show why the generalisation fails.",
           },
@@ -565,15 +963,41 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural empathy", statement: "Differences are normal; staring/judging hurts; inclusion helps." },
+              {
+                kind: "context",
+                name: "Intercultural empathy",
+                statement:
+                  "Differences are normal; staring/judging hurts; inclusion helps.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — classmates are reacting negatively to cultural differences.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — sit with Priya, be friendly, ask about her culture politely.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — explain that sari and vegetarian food are normal cultural practices.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — clear, empathetic explanation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — classmates are reacting negatively to cultural differences.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — sit with Priya, be friendly, ask about her culture politely.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explain that sari and vegetarian food are normal cultural practices.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — clear, empathetic explanation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Classmates are judging differences; you should include Priya, ask politely, and explain these are normal customs.",
+            finalAnswer:
+              "Classmates are judging differences; you should include Priya, ask politely, and explain these are normal customs.",
             commonErrors: ["Ignoring the situation or joining the whispers."],
             examinerNote: "Must include a concrete action + reason.",
           },
@@ -584,24 +1008,88 @@ export const lesson32: Lesson = {
           totalMarks: 8,
           stem: "Write a short 'Respect Guide' for new students about communicating across cultures.",
           parts: [
-            { label: "a", prompt: "Write two things NOT to do (stereotyping, assuming).", marks: 2 },
-            { label: "b", prompt: "Write three things TO do (listen, ask, include).", marks: 3 },
-            { label: "c", prompt: "Write one sentence explaining why cultural differences should be respected.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write two things NOT to do (stereotyping, assuming).",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write three things TO do (listen, ask, include).",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one sentence explaining why cultural differences should be respected.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural guide", statement: "Avoid stereotypes/assumptions; practise empathy and inclusion." },
+              {
+                kind: "context",
+                name: "Intercultural guide",
+                statement:
+                  "Avoid stereotypes/assumptions; practise empathy and inclusion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two valid 'don'ts' (don't stereotype, don't assume).", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — clear, correct sentences.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — three valid 'do's' (listen, ask, include).", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — each advice item clear.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct grammar and punctuation.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — sentence shows genuine understanding of respect.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — well-formed, accurate sentence.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — sentence is clear and appropriate for a guide.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — two valid 'don'ts' (don't stereotype, don't assume).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — clear, correct sentences.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — three valid 'do's' (listen, ask, include).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — each advice item clear.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — sentence shows genuine understanding of respect.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — well-formed, accurate sentence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — sentence is clear and appropriate for a guide.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2 don'ts + 3 do's + 1 respect sentence.",
             commonErrors: ["Vague advice ('be nice') without specifics."],
@@ -625,10 +1113,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stereotype", statement: "Fixed generalisation about a whole group." },
+              {
+                kind: "definition",
+                name: "Stereotype",
+                statement: "Fixed generalisation about a whole group.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'All Spanish people are lazy' generalises a group.", working: "all Spanish people", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'All Spanish people are lazy' generalises a group.",
+                working: "all Spanish people",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** All Spanish people are lazy.",
             commonErrors: ["Choosing a fact about one person."],
@@ -652,10 +1150,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Empathy", statement: "Understanding another person's feelings and perspective." },
+              {
+                kind: "definition",
+                name: "Empathy",
+                statement:
+                  "Understanding another person's feelings and perspective.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — empathy = understanding others' feelings.", working: "understand feelings", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — empathy = understanding others' feelings.",
+                working: "understand feelings",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Trying to understand how someone else feels",
             commonErrors: ["Confusing empathy with agreement."],
@@ -679,10 +1188,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Empathetic responses", statement: "'That's interesting, tell me more' respects and learns." },
+              {
+                kind: "context",
+                name: "Empathetic responses",
+                statement:
+                  "'That's interesting, tell me more' respects and learns.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — B shows curiosity and respect.", working: "tell me more", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — B shows curiosity and respect.",
+                working: "tell me more",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** That's interesting — tell me more about it.",
             commonErrors: ["Choosing a judgemental response."],
@@ -706,10 +1226,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Polite cultural questions", statement: "Ask politely: 'Is it OK to...?'" },
+              {
+                kind: "context",
+                name: "Polite cultural questions",
+                statement: "Ask politely: 'Is it OK to...?'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — polite permission question respects the custom.", working: "Is it OK if I...?", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — polite permission question respects the custom.",
+                working: "Is it OK if I...?",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** Is it OK if I...?",
             commonErrors: ["Choosing a demanding or judgemental option."],
@@ -731,7 +1261,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Nothing — it is a fact" },
-              { id: "b", text: "It is a stereotype — it generalises a whole group and ignores individual differences" },
+              {
+                id: "b",
+                text: "It is a stereotype — it generalises a whole group and ignores individual differences",
+              },
               { id: "c", text: "It uses the wrong tense" },
               { id: "d", text: "It is too polite" },
             ],
@@ -739,12 +1272,23 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Stereotype recognition", statement: "'All [group] are...' generalises and stereotypes." },
+              {
+                kind: "context",
+                name: "Stereotype recognition",
+                statement: "'All [group] are...' generalises and stereotypes.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'All kids from Japan' is a generalisation.", working: "stereotype", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'All kids from Japan' is a generalisation.",
+                working: "stereotype",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** It is a stereotype — it generalises a whole group and ignores individual differences",
+            finalAnswer:
+              "**(b)** It is a stereotype — it generalises a whole group and ignores individual differences",
             commonErrors: ["Not recognising 'all' as a generalisation marker."],
             examinerNote: "B1 for (b).",
           },
@@ -758,7 +1302,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Assume you already know" },
-              { id: "b", text: "Ask people from that culture politely and listen" },
+              {
+                id: "b",
+                text: "Ask people from that culture politely and listen",
+              },
               { id: "c", text: "Judge by one example" },
               { id: "d", text: "Read stereotypes online" },
             ],
@@ -766,12 +1313,23 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Learning about cultures", statement: "Ask + listen beats assuming or judging." },
+              {
+                kind: "context",
+                name: "Learning about cultures",
+                statement: "Ask + listen beats assuming or judging.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — asking and listening gives real knowledge.", working: "ask + listen", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — asking and listening gives real knowledge.",
+                working: "ask + listen",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(b)** Ask people from that culture politely and listen",
+            finalAnswer:
+              "**(b)** Ask people from that culture politely and listen",
             commonErrors: ["Choosing assumption over curiosity."],
             examinerNote: "C1 for (c).",
           },
@@ -793,10 +1351,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Stereotype counting", statement: "Each 'All [group]...' generalisation is a stereotype." },
+              {
+                kind: "skill",
+                name: "Stereotype counting",
+                statement:
+                  "Each 'All [group]...' generalisation is a stereotype.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'All British people drink tea' + 'All Americans are loud' = 2.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'All British people drink tea' + 'All Americans are loud' = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'Culture is complex' as a stereotype."],
@@ -823,11 +1392,27 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting advice", statement: "Count items under each heading." },
+              {
+                kind: "skill",
+                name: "Counting advice",
+                statement: "Count items under each heading.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Don't: stereotype + assume = 2.", working: "2", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Do: listen + ask + invite = 3.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Don't: stereotype + assume = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Do: listen + ask + invite = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2 don'ts; 3 do's.",
             commonErrors: ["Merging 'don't' items with 'do' items."],
@@ -842,13 +1427,28 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Empathy", statement: "Understanding and respecting the other person's feelings and customs." },
+              {
+                kind: "context",
+                name: "Empathy",
+                statement:
+                  "Understanding and respecting the other person's feelings and customs.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — explains empathy correctly.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — clear, correct sentence.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explains empathy correctly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion D: Writing — clear, correct sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Empathy means trying to understand how they feel and respecting their customs.'",
+            finalAnswer:
+              "e.g. 'Empathy means trying to understand how they feel and respecting their customs.'",
             commonErrors: ["Defining it as agreement or copying."],
             examinerNote: "Must relate to cultural context.",
           },
@@ -861,14 +1461,35 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respectful response", statement: "Correct 'weird' politely; share positively; invite curiosity." },
+              {
+                kind: "context",
+                name: "Respectful response",
+                statement:
+                  "Correct 'weird' politely; share positively; invite curiosity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — polite correction of 'weird'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — positive framing / invitation to try.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — both responses grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — polite correction of 'weird'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — positive framing / invitation to try.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — both responses grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'It's not weird — it's just different! It's delicious. Would you like to try some?'",
+            finalAnswer:
+              "e.g. 'It's not weird — it's just different! It's delicious. Would you like to try some?'",
             commonErrors: ["Agreeing it is weird or getting angry."],
             examinerNote: "Two distinct respectful responses.",
           },
@@ -887,15 +1508,41 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural empathy", statement: "Dietary rules are religious/cultural; laughing hurts; inclusion helps." },
+              {
+                kind: "context",
+                name: "Intercultural empathy",
+                statement:
+                  "Dietary rules are religious/cultural; laughing hurts; inclusion helps.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — identifies the issue: religious dietary rule + students laughing.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — suggests action: sit with her, explain to others, don't laugh.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — explains why laughing is wrong (respect).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — clear, empathetic explanation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — identifies the issue: religious dietary rule + students laughing.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — suggests action: sit with her, explain to others, don't laugh.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explains why laughing is wrong (respect).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — clear, empathetic explanation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "She's following a religious rule; you should include her, stop the laughing, and explain it is normal.",
+            finalAnswer:
+              "She's following a religious rule; you should include her, stop the laughing, and explain it is normal.",
             commonErrors: ["Ignoring the situation."],
             examinerNote: "Must include action + reason.",
           },
@@ -906,22 +1553,72 @@ export const lesson32: Lesson = {
           totalMarks: 6,
           stem: "Write a short 'Respect Guide' for new students about communicating across cultures.",
           parts: [
-            { label: "a", prompt: "Write two things NOT to do (stereotyping, assuming).", marks: 2 },
-            { label: "b", prompt: "Write three things TO do (listen, ask, include).", marks: 2 },
-            { label: "c", prompt: "Write one sentence explaining why cultural differences should be respected.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write two things NOT to do (stereotyping, assuming).",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write three things TO do (listen, ask, include).",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one sentence explaining why cultural differences should be respected.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Intercultural guide", statement: "Avoid stereotypes/assumptions; practise empathy and inclusion." },
+              {
+                kind: "context",
+                name: "Intercultural guide",
+                statement:
+                  "Avoid stereotypes/assumptions; practise empathy and inclusion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two valid 'don'ts'.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — clear, correct sentences.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — three valid 'do's'.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — each advice item clear.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — genuine understanding of respect.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — well-formed, appropriate sentence.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — two valid 'don'ts'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — clear, correct sentences.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — three valid 'do's'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — each advice item clear.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — genuine understanding of respect.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — well-formed, appropriate sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2 don'ts + 3 do's + 1 respect sentence.",
             commonErrors: ["Vague advice without specifics."],

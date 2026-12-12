@@ -32,11 +32,16 @@ export const lesson42: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "State opinion", statement: "Use 'I like', 'I think', 'my favorite is' + clear subject." },
+          {
+            name: "State opinion",
+            statement:
+              "Use 'I like', 'I think', 'my favorite is' + clear subject.",
+          },
         ],
         workedExample: {
           problem: "Write an opinion sentence about your favorite animal.",
-          solution: "'My favorite animal is the **dog** because it is friendly and playful.'",
+          solution:
+            "'My favorite animal is the **dog** because it is friendly and playful.'",
         },
       },
       questions: [
@@ -46,47 +51,45 @@ export const lesson42: Lesson = {
           totalMarks: 1,
           stem: "Which sentence states an opinion?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Dogs have four legs"
-                    },
-                    {
-                              "id": "b",
-                              "text": "I like dogs because they are friendly"
-                    },
-                    {
-                              "id": "c",
-                              "text": "The sky is blue"
-                    },
-                    {
-                              "id": "d",
-                              "text": "Water boils at 100 degrees"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Dogs have four legs",
+              },
+              {
+                id: "b",
+                text: "I like dogs because they are friendly",
+              },
+              {
+                id: "c",
+                text: "The sky is blue",
+              },
+              {
+                id: "d",
+                text: "Water boils at 100 degrees",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "'I like dogs' states an opinion/preference."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'I like dogs' states an opinion/preference.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**I like dogs**",
-          "commonErrors": [
-                    "Picks a fact."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "'I like dogs' states an opinion/preference.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'I like dogs' states an opinion/preference.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**I like dogs**",
+            commonErrors: ["Picks a fact."],
+          },
         },
         {
           id: "ela0-u4-state-opinion-q2",
@@ -94,47 +97,45 @@ export const lesson42: Lesson = {
           totalMarks: 1,
           stem: "Words like 'I like', 'I think', 'my favorite' are used to...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "state facts"
-                    },
-                    {
-                              "id": "b",
-                              "text": "state opinions"
-                    },
-                    {
-                              "id": "c",
-                              "text": "ask questions"
-                    },
-                    {
-                              "id": "d",
-                              "text": "describe things"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "state facts",
+              },
+              {
+                id: "b",
+                text: "state opinions",
+              },
+              {
+                id: "c",
+                text: "ask questions",
+              },
+              {
+                id: "d",
+                text: "describe things",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "These words signal opinions."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "These words signal opinions.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**state opinions**",
-          "commonErrors": [
-                    "Confuses with facts."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "These words signal opinions.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "These words signal opinions.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**state opinions**",
+            commonErrors: ["Confuses with facts."],
+          },
         },
         {
           id: "ela0-u4-state-opinion-q3",
@@ -142,29 +143,26 @@ export const lesson42: Lesson = {
           totalMarks: 1,
           stem: "Write an opinion sentence about something you like (food, animal, activity, book).",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "State opinion",
-                              "statement": "Use 'I like/think/favorite' + clear subject."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Writes a clear opinion sentence.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'My favorite food is pizza.'**",
-          "commonErrors": [
-                    "States a fact.",
-                    "Unclear subject."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "State opinion",
+                statement: "Use 'I like/think/favorite' + clear subject.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Writes a clear opinion sentence.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**e.g., 'My favorite food is pizza.'**",
+            commonErrors: ["States a fact.", "Unclear subject."],
+          },
         },
         {
           id: "ela0-u4-state-opinion-q4",
@@ -172,47 +170,45 @@ export const lesson42: Lesson = {
           totalMarks: 1,
           stem: "A clear opinion sentence should...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "be confusing"
-                    },
-                    {
-                              "id": "b",
-                              "text": "name what you like or think clearly"
-                    },
-                    {
-                              "id": "c",
-                              "text": "be very long"
-                    },
-                    {
-                              "id": "d",
-                              "text": "have no subject"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "be confusing",
+              },
+              {
+                id: "b",
+                text: "name what you like or think clearly",
+              },
+              {
+                id: "c",
+                text: "be very long",
+              },
+              {
+                id: "d",
+                text: "have no subject",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Clear = names what you like/think."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Clear = names what you like/think.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**clear subject**",
-          "commonErrors": [
-                    "Thinks vague is fine."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Clear = names what you like/think.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Clear = names what you like/think.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**clear subject**",
+            commonErrors: ["Thinks vague is fine."],
+          },
         },
         {
           id: "ela0-u4-state-opinion-q5",
@@ -220,178 +216,176 @@ export const lesson42: Lesson = {
           totalMarks: 2,
           stem: "Write two opinion sentences: one about food and one about an animal. Use 'I like' or 'my favorite'.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "State opinion",
-                              "statement": "Two clear opinion sentences."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Writes two opinion sentences.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Both are clear and about different topics.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'I like pizza. My favorite animal is the dog.'**",
-          "commonErrors": [
-                    "Only one sentence.",
-                    "States facts."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "State opinion",
+                statement: "Two clear opinion sentences.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Writes two opinion sentences.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Both are clear and about different topics.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'I like pizza. My favorite animal is the dog.'**",
+            commonErrors: ["Only one sentence.", "States facts."],
+          },
         },
         {
           id: "ela0-u4-state-opinion-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"State\" mean?",
+          stem: 'What does the word "State" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "What we think or like."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Say clearly."
-                    },
-                    {
-                              "id": "c",
-                              "text": "A complete thought."
-                    },
-                    {
-                              "id": "d",
-                              "text": "States a preference."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "What we think or like.",
+              },
+              {
+                id: "b",
+                text: "Say clearly.",
+              },
+              {
+                id: "c",
+                text: "A complete thought.",
+              },
+              {
+                id: "d",
+                text: "States a preference.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"State\" means Say clearly."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"State\" means Say clearly.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**State** = Say clearly.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"State" means Say clearly.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"State" means Say clearly.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**State** = Say clearly.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela0-u4-state-opinion-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Opinion\" mean?",
+          stem: 'What does the word "Opinion" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "A complete thought."
-                    },
-                    {
-                              "id": "b",
-                              "text": "States a preference."
-                    },
-                    {
-                              "id": "c",
-                              "text": "States a belief."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What we think or like."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "A complete thought.",
+              },
+              {
+                id: "b",
+                text: "States a preference.",
+              },
+              {
+                id: "c",
+                text: "States a belief.",
+              },
+              {
+                id: "d",
+                text: "What we think or like.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Opinion\" means What we think or like."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Opinion\" means What we think or like.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Opinion** = What we think or like.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Opinion" means What we think or like.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Opinion" means What we think or like.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Opinion** = What we think or like.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela0-u4-state-opinion-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Sentence\" mean?",
+          stem: 'What does the word "Sentence" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "States a preference."
-                    },
-                    {
-                              "id": "b",
-                              "text": "A complete thought."
-                    },
-                    {
-                              "id": "c",
-                              "text": "States a belief."
-                    },
-                    {
-                              "id": "d",
-                              "text": "States a top choice."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "States a preference.",
+              },
+              {
+                id: "b",
+                text: "A complete thought.",
+              },
+              {
+                id: "c",
+                text: "States a belief.",
+              },
+              {
+                id: "d",
+                text: "States a top choice.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Sentence\" means A complete thought."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Sentence\" means A complete thought.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Sentence** = A complete thought.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Sentence" means A complete thought.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Sentence" means A complete thought.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Sentence** = A complete thought.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

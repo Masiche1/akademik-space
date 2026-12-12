@@ -1,4 +1,8 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  seasonsFigure,
+} from "../figures.ts";
 
 export const lesson65: Lesson = {
   id: "sci2-u6-lesson-6-5",
@@ -20,23 +24,32 @@ export const lesson65: Lesson = {
     {
       id: "sci2-u6-weather-review",
       title: "Weather and seasons review",
-      skill: "Combine weather types, seasons, patterns and effects on living things.",
+      skill:
+        "Combine weather types, seasons, patterns and effects on living things.",
       lesson: {
         sections: [
           {
             heading: "All weather skills",
+            figure: seasonsFigure({caption:"All weather skills"}),
             body: "Weather has **types** (sunny, rainy, etc.), **seasons** (spring-summer-fall-winter), **patterns** (water cycle), and **effects** on living things.",
           },
           {
             heading: "Put it together",
+            figure: seasonsFigure({caption:"Put it together"}),
             body: "Describe weather, seasons, patterns, and how they affect life.",
           },
         ],
         keyFormulas: [
-          { name: "Weather review", statement: "Types + seasons + patterns + effects = all weather skills." },
+          {
+            name: "Weather review",
+            statement:
+              "Types + seasons + patterns + effects = all weather skills.",
+          },
         ],
         workedExample: {
-          problem: "Describe the four seasons and how they affect plants/animals.",
+          figure: seasonsFigure({caption:"Worked example — Weather and Seasons Review"}),
+          problem:
+            "Describe the four seasons and how they affect plants/animals.",
           solution: "All weather skills = complete understanding.",
         },
       },
@@ -47,47 +60,45 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "Weather skills include...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only rain"
-                    },
-                    {
-                              "id": "b",
-                              "text": "types, seasons, patterns, effects"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only seasons"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only effects"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only rain",
+              },
+              {
+                id: "b",
+                text: "types, seasons, patterns, effects",
+              },
+              {
+                id: "c",
+                text: "only seasons",
+              },
+              {
+                id: "d",
+                text: "only effects",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All weather skills."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All weather skills.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**all skills**",
-          "commonErrors": [
-                    "Lists one skill."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All weather skills.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All weather skills.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**all skills**",
+            commonErrors: ["Lists one skill."],
+          },
         },
         {
           id: "sci2-u6-weather-review-q2",
@@ -95,46 +106,46 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "Describe weather types, the four seasons, one weather pattern, and one effect on living things.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "All weather",
-                                                  "Types + seasons + pattern + effect."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "All weather",
-                                                  "Types + seasons + pattern + effect."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Describes all four.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Types: sunny/rainy. Seasons: 4. Pattern: water cycle. Effect: winter -> hibernate.'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [
+                  [
+                    "skill",
+                    "All weather",
+                    "Types + seasons + pattern + effect.",
+                  ],
+                ],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [
+                  [
+                    "skill",
+                    "All weather",
+                    "Types + seasons + pattern + effect.",
+                  ],
+                ],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Describes all four.",
+                marks: 1,
+                markCode: "M1",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Types: sunny/rainy. Seasons: 4. Pattern: water cycle. Effect: winter -> hibernate.'**",
+            ],
+          },
         },
         {
           id: "sci2-u6-weather-review-q3",
@@ -142,287 +153,321 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "Seasons repeat because...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "they don't"
-                    },
-                    {
-                              "id": "b",
-                              "text": "Earth's orbit creates a yearly pattern"
-                    },
-                    {
-                              "id": "c",
-                              "text": "it's random"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the sun moves"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "they don't",
+              },
+              {
+                id: "b",
+                text: "Earth's orbit creates a yearly pattern",
+              },
+              {
+                id: "c",
+                text: "it's random",
+              },
+              {
+                id: "d",
+                text: "the sun moves",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Yearly pattern from Earth's orbit."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Yearly pattern from Earth's orbit.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**yearly pattern**",
-          "commonErrors": [
-                    "Thinks random."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Yearly pattern from Earth's orbit.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Yearly pattern from Earth's orbit.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**yearly pattern**",
+            commonErrors: ["Thinks random."],
+          },
         },
         {
           id: "sci2-u6-weather-review-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Weather\" mean?",
+          stem: 'What does the word "Weather" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Time of year."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Daily conditions."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Repeats."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Rain/snow."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Time of year.",
+              },
+              {
+                id: "b",
+                text: "Daily conditions.",
+              },
+              {
+                id: "c",
+                text: "Repeats.",
+              },
+              {
+                id: "d",
+                text: "Rain/snow.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Weather\" means Daily conditions."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Weather\" means Daily conditions.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Weather** = Daily conditions.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Weather" means Daily conditions.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Weather" means Daily conditions.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Weather** = Daily conditions.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci2-u6-weather-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Season\" mean?",
+          stem: 'What does the word "Season" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Repeats."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Rain/snow."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Hot/cold."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Time of year."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Repeats.",
+              },
+              {
+                id: "b",
+                text: "Rain/snow.",
+              },
+              {
+                id: "c",
+                text: "Hot/cold.",
+              },
+              {
+                id: "d",
+                text: "Time of year.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Season\" means Time of year."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Season\" means Time of year.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Season** = Time of year.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Season" means Time of year.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Season" means Time of year.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Season** = Time of year.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci2-u6-weather-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Pattern\" mean?",
+          stem: 'What does the word "Pattern" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Rain/snow."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Repeats."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Hot/cold."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Influence."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Rain/snow.",
+              },
+              {
+                id: "b",
+                text: "Repeats.",
+              },
+              {
+                id: "c",
+                text: "Hot/cold.",
+              },
+              {
+                id: "d",
+                text: "Influence.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Pattern\" means Repeats."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Pattern\" means Repeats.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Pattern** = Repeats.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Pattern" means Repeats.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Pattern" means Repeats.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Pattern** = Repeats.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci2-u6-weather-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Precipitation\" mean?",
+          stem: 'What does the word "Precipitation" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Hot/cold."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Influence."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Change to survive."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Rain/snow."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Hot/cold.",
+              },
+              {
+                id: "b",
+                text: "Influence.",
+              },
+              {
+                id: "c",
+                text: "Change to survive.",
+              },
+              {
+                id: "d",
+                text: "Rain/snow.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Precipitation\" means Rain/snow."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Precipitation\" means Rain/snow.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Precipitation** = Rain/snow.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Precipitation" means Rain/snow.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Precipitation" means Rain/snow.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Precipitation** = Rain/snow.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci2-u6-weather-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Temperature\" mean?",
+          stem: 'What does the word "Temperature" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Influence."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Hot/cold."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Change to survive."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Prediction."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Influence.",
+              },
+              {
+                id: "b",
+                text: "Hot/cold.",
+              },
+              {
+                id: "c",
+                text: "Change to survive.",
+              },
+              {
+                id: "d",
+                text: "Prediction.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Temperature\" means Hot/cold."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Temperature\" means Hot/cold.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Temperature** = Hot/cold.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Temperature" means Hot/cold.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Temperature" means Hot/cold.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Temperature** = Hot/cold.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "sci2-u6-weather-review-q9",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table lists the key vocabulary for \"Weather and Seasons Review\". Using the meanings given in the table, (i) state the meaning of \"Weather\"; and (ii) explain how \"Season\" is relevant to Weather and seasons review.",
+          figure: acctTable(["Term","Definition"],[["\"Weather\"","\"Daily conditions.\""],["\"Season\"","\"Time of year.\""],["\"Pattern\"","\"Repeats.\""],["\"Precipitation\"","\"Rain/snow.\""],["\"Temperature\"","\"Hot/cold.\""],["\"Affect\"","\"Influence.\""]],{title:"Weather and Seasons Review",caption:"Key vocabulary for Weather and Seasons Review"}),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Table terms",
+                statement: "Each term's meaning is given in the figure table.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Recall the definition of \"Weather\" exactly as given in the table.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Apply the meaning of \"Weather\" to explain its role in Weather and seasons review.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Use the definition of \"Season\" from the table to explain its relevance to Weather and seasons review.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "\"Weather\" and \"Season\" defined and applied using the table.",
+            commonErrors: ["Answering from memory instead of using the table.","Confusing the two terms."],
+          },
         },
       ],
     },

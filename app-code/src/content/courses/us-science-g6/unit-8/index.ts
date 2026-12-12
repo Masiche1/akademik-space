@@ -8,6 +8,7 @@ export const unit8: Unit = {
   id: "sci6-u8",
   code: "8",
   title: "Engineering Design and Final Review",
-  description: "Engineering design process and comprehensive Grade 6 science review.",
+  description:
+    "Engineering design process and comprehensive Grade 6 science review.",
   lessons: [lesson81, lesson82, lesson83, lesson84],
 };

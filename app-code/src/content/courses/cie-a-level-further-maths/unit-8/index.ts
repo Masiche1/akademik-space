@@ -7,6 +7,7 @@ export const unit8: Unit = {
   id: "cialfm-u8",
   code: "8",
   title: "Probability and Statistics",
-  description: "Continuous random variables, expectation and variance, chi-squared tests, regression and correlation — Paper 5.",
+  description:
+    "Continuous random variables, expectation and variance, chi-squared tests, regression and correlation — Paper 5.",
   lessons: [lesson81, lesson82, lesson83],
 };

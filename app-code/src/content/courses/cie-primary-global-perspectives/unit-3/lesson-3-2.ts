@@ -309,7 +309,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The number of doctors" },
-              { id: "b", text: "The average number of years people are expected to live" },
+              {
+                id: "b",
+                text: "The average number of years people are expected to live",
+              },
               { id: "c", text: "How long hospitals are open" },
               { id: "d", text: "The age of the oldest person" },
             ],

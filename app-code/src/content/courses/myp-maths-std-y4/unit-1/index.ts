@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "mypms4-u1",
   code: "1",
   title: "Number and Algebra Foundations",
-  description: "Simplify surds and apply index laws including negative powers, solve linear and compound inequalities with integer solutions, calculate in standard form, and solve direct and inverse proportion and compound measure problems.",
+  description:
+    "Simplify surds and apply index laws including negative powers, solve linear and compound inequalities with integer solutions, calculate in standard form, and solve direct and inverse proportion and compound measure problems.",
   lessons: [lesson11, lesson12, lesson13],
 };

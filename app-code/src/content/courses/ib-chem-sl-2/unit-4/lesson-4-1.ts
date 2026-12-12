@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  limitingReactantFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "chemsl-u4-lesson-4-1",
@@ -48,14 +54,56 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Mole ratios from balanced equations",
+            figure: processFigure(
+              [
+                { title: "mass m / g", subtitle: "m = nM", icon: "calculator" },
+                { title: "amount n / mol", subtitle: "n = m/M", icon: "atom" },
+                {
+                  title: "mole ratio",
+                  subtitle: "scale by coefficients",
+                  icon: "repeat",
+                },
+                {
+                  title: "mass of product",
+                  subtitle: "m = nM",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Every stoichiometric calculation converts mass → moles, scales by the mole ratio, then converts back to mass.",
+              },
+            ),
             body: "A balanced equation gives the **mole ratio** of reactants to products. For example, in $2\\mathrm{Na} + \\mathrm{Cl}_2 \\rightarrow 2\\mathrm{NaCl}$, $2$ mol of sodium react with $1$ mol of chlorine to give $2$ mol of sodium chloride. To use this quantitatively, convert every mass to moles with $n = \\frac{m}{M_r}$, then scale by the mole ratio.",
           },
           {
             heading: "Identifying the limiting reagent",
+            figure: limitingReactantFigure({
+              a: "Na",
+              b: "Cl₂",
+              product: "NaCl",
+              aCount: 6,
+              bCount: 4,
+              caption:
+                "The reactant present in the smaller mole ratio is completely consumed; the excess reactant remains.",
+            }),
             body: "The limiting reagent is the reactant that runs out first. For each reactant, work out how much of the *other* reactant would be needed to consume it completely; the reactant for which the required amount of partner exceeds what is available is limiting. Equivalently, compare the ratio of moles available with the ratio required by the equation — the smallest relative amount is limiting. The excess reagent is left over after the reaction.",
           },
           {
             heading: "Theoretical yield",
+            figure: acctTable(
+              ["Species", "Coefficient", "Role"],
+              [
+                ["Na", "2", "reactant"],
+                ["Cl₂", "1", "reactant"],
+                ["NaCl", "2", "product"],
+              ],
+              {
+                title: "Mole ratio from 2Na + Cl₂ → 2NaCl",
+                caption:
+                  "The coefficients give the mole ratio used to find the theoretical yield.",
+              },
+            ),
             body: "Once the limiting reagent is known, the **theoretical yield** follows from the mole ratio: multiply the moles of the limiting reagent by the product-to-reactant ratio, then convert back to mass with $m = n \\times M_r$. This is the maximum possible; the actual yield is usually lower because of side reactions, incomplete reaction or losses during separation.",
           },
         ],
@@ -79,6 +127,19 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "A mixture of $4.6$ g of sodium ($A_r = 23.0$) and $7.1$ g of chlorine ($A_r = 35.5$) is allowed to react: $2\\mathrm{Na} + \\mathrm{Cl}_2 \\rightarrow 2\\mathrm{NaCl}$. Identify the limiting reagent and calculate the theoretical mass of NaCl formed.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["n(Na)", "0.20 mol"],
+              ["n(Cl₂)", "0.10 mol"],
+              ["n(NaCl) theoretical", "0.20 mol"],
+              ["m(NaCl) theoretical", "11.7 g"],
+            ],
+            {
+              strongRows: [3],
+              caption: "Stoichiometric calculation for the Na + Cl₂ reaction.",
+            },
+          ),
           solution:
             "$n(\\mathrm{Na}) = \\frac{4.6}{23.0} = 0.20$ mol and $n(\\mathrm{Cl}_2) = \\frac{7.1}{71.0} = 0.10$ mol. The equation requires $2$ mol Na per $1$ mol $\\mathrm{Cl}_2$: $0.20$ mol Na needs exactly $0.10$ mol $\\mathrm{Cl}_2$ and $0.10$ mol $\\mathrm{Cl}_2$ needs exactly $0.20$ mol Na. The reactants are in the exact mole ratio $2:1$, so both are fully consumed. From the $2:2$ ratio, $n(\\mathrm{NaCl}) = 0.20$ mol, giving $m = 0.20 \\times 58.5 = 11.7$ g.",
         },
@@ -1171,14 +1232,65 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Percentage yield",
+            figure: acctTable(
+              ["Quantity", "Mass / g"],
+              [
+                ["Theoretical yield", "10.0"],
+                ["Actual yield", "8.5"],
+                ["Percentage yield", "85.0%"],
+              ],
+              {
+                strongRows: [2],
+                caption:
+                  "Percentage yield = actual / theoretical × 100; losses make it below 100%.",
+              },
+            ),
             body: "The **percentage yield** measures how efficiently a reaction converts reactants into the desired product: $100 \\times \\text{actual yield} / \\text{theoretical yield}$. It is always $100\\%$ or less. Yields below $100\\%$ arise from side reactions, incomplete reaction, losses when transferring or purifying the product, and impurities in the reactants.",
           },
           {
             heading: "Atom economy",
+            figure: acctTable(
+              ["Species", "M_r", "In product?"],
+              [
+                ["CH₄", "16.0", "yes"],
+                ["Cl₂", "71.0", "partly (one Cl)"],
+                ["CH₃Cl", "50.5", "desired product"],
+                ["HCl", "36.5", "by-product"],
+              ],
+              {
+                title: "CH₄ + Cl₂ → CH₃Cl + HCl",
+                caption:
+                  "Atom economy = M_r(product) / ΣM_r(reactants) = 50.5 / 87.0 = 58.0%.",
+              },
+            ),
             body: "**Atom economy** asks a different question: what fraction of the total mass of reactants ends up in the desired product? It is calculated from the balanced equation alone — $100 \\times M_r(\\text{desired product}) / \\sum M_r(\\text{reactants})$ — so it does not depend on how much product is actually obtained. Addition reactions have an atom economy of $100\\%$ because no atoms are wasted; reactions with by-products such as combustion or substitution have lower atom economies.",
           },
           {
             heading: "Why both matter",
+            figure: compareTables(
+              {
+                title: "Percentage yield",
+                columns: ["Aspect", "Meaning"],
+                rows: [
+                  ["Depends on", "how much product is actually obtained"],
+                  ["Always", "≤ 100%"],
+                  ["Causes of loss", "side reactions, incomplete reaction, purification losses"],
+                ],
+              },
+              {
+                title: "Atom economy",
+                columns: ["Aspect", "Meaning"],
+                rows: [
+                  ["Depends on", "the balanced equation only"],
+                  ["Maximum", "100% for addition reactions"],
+                  ["Waste", "by-products such as CO₂ or HCl"],
+                ],
+              },
+              {
+                caption:
+                  "A process can score well on one measure and poorly on the other.",
+              },
+            ),
             body: "A process can have a high atom economy but a low percentage yield (much reactant wasted as unreacted material), or vice versa. Green chemistry prefers processes with high atom economy because they generate less waste. For example, the hydration of ethene, $\\mathrm{C}_2\\mathrm{H}_4 + \\mathrm{H}_2\\mathrm{O} \\rightarrow \\mathrm{C}_2\\mathrm{H}_5\\mathrm{OH}$, incorporates every atom of reactant into ethanol (atom economy $100\\%$), whereas fermentation of glucose produces carbon dioxide as a by-product (atom economy about $51\\%$).",
           },
         ],
@@ -1202,6 +1314,20 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "In the reaction $\\mathrm{CH}_4 + \\mathrm{Cl}_2 \\rightarrow \\mathrm{CH}_3\\mathrm{Cl} + \\mathrm{HCl}$, calculate the atom economy for the production of chloromethane ($M_r(\\mathrm{CH}_4) = 16.0$, $M_r(\\mathrm{Cl}_2) = 71.0$, $M_r(\\mathrm{CH}_3\\mathrm{Cl}) = 50.5$).",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["M_r(CH₄)", "16.0"],
+              ["M_r(Cl₂)", "71.0"],
+              ["Σ M_r(reactants)", "87.0"],
+              ["M_r(CH₃Cl)", "50.5"],
+              ["Atom economy", "58.0%"],
+            ],
+            {
+              strongRows: [4],
+              caption: "Atom economy for CH₄ + Cl₂ → CH₃Cl + HCl.",
+            },
+          ),
           solution:
             "Total mass of reactants $= 16.0 + 71.0 = 87.0$. Atom economy $= \\frac{50.5}{87.0} \\times 100 = 58.0\\%$. The remaining $42.0\\%$ of the mass ends up as hydrogen chloride, a by-product.",
         },
@@ -2349,6 +2475,58 @@ export const lesson41: Lesson = {
             ],
             examinerNote:
               "Award M1 for a correct balanced equation and B1 for identifying ammonia as limiting in (a); M1 for the mole chain and A1 for 80.0 g in (b); M1 for the yield method and A1 for 50.0% in (c); M1 for the AE calculation and A1 for 100% in (d); award B1 for a valid green-chemistry point in (e).",
+          },
+        },
+        {
+          id: "chemsl-u4-yield-q17",
+          difficulty: "challenge",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The table shows data for three industrial processes. For each process, the theoretical yield assumes complete conversion of the limiting reagent.",
+          figure: acctTable(
+            ["Process", "Theoretical yield / g", "Actual yield / g"],
+            [
+              ["Hydration of ethene", "120", "108"],
+              ["Fermentation of glucose", "95", "71"],
+              ["Chlorination of methane", "200", "150"],
+            ],
+            {
+              title: "Yield data for three processes",
+              caption: "Calculate the percentage yield of each process.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percentage yield",
+                statement:
+                  "$\\%\\ \\text{yield} = \\dfrac{\\text{actual yield}}{\\text{theoretical yield}} \\times 100$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Apply the percentage yield formula to each row of the table.",
+                working:
+                  "\\text{ethene: } \\frac{108}{120} \\times 100 = 90.0\\%;\\quad \\text{fermentation: } \\frac{71}{95} \\times 100 = 74.7\\%;\\quad \\text{chlorination: } \\frac{150}{200} \\times 100 = 75.0\\%",
+                marks: 3,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Comment on the results: all yields are below 100% because of side reactions, incomplete reaction or losses during purification; fermentation and chlorination lose the most.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Ethene hydration 90.0%, fermentation 74.7%, chlorination 75.0%; all below 100% due to losses/side reactions.",
+            commonErrors: [
+              "Dividing theoretical by actual instead of actual by theoretical.",
+              "Forgetting to multiply by 100.",
+            ],
           },
         },
       ],

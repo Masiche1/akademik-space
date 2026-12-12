@@ -266,7 +266,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "A type of weapon" },
               { id: "b", text: "An economic policy" },
               { id: "c", text: "A military alliance" },
-              { id: "d", text: "German view that Versailles was dictated to them" },
+              {
+                id: "d",
+                text: "German view that Versailles was dictated to them",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -285,7 +288,8 @@ export const lesson31: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** German view that Versailles was dictated to them",
+            finalAnswer:
+              "**(d)** German view that Versailles was dictated to them",
             commonErrors: ["Thinking it was a negotiation."],
           },
         },
@@ -307,7 +311,11 @@ export const lesson31: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Versailles signed 1919.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Versailles signed 1919.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1919",
           },
@@ -606,7 +614,8 @@ export const lesson31: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "War guilt, reparations, territorial loss, military limits.",
+                reasoning:
+                  "War guilt, reparations, territorial loss, military limits.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -618,7 +627,8 @@ export const lesson31: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Italy 'mutilated victory'; Japan's racial equality rejected.",
+                reasoning:
+                  "Italy 'mutilated victory'; Japan's racial equality rejected.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -659,7 +669,8 @@ export const lesson31: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "(a) German grievances (b) others (c) unresolved (d) consequences",
+            finalAnswer:
+              "(a) German grievances (b) others (c) unresolved (d) consequences",
           },
         },
       ],
@@ -935,7 +946,11 @@ export const lesson31: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Manchuria invaded 1931.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Manchuria invaded 1931.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1931",
           },
@@ -1070,7 +1085,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "The League had its own army" },
               { id: "b", text: "Italy had League support" },
-              { id: "c", text: "No oil ban and members prioritised self-interest" },
+              {
+                id: "c",
+                text: "No oil ban and members prioritised self-interest",
+              },
               { id: "d", text: "Abyssinia was not a member" },
             ],
             correctChoiceId: "c",
@@ -1090,7 +1108,8 @@ export const lesson31: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** No oil ban and members prioritised self-interest",
+            finalAnswer:
+              "**(c)** No oil ban and members prioritised self-interest",
             commonErrors: ["Blaming only Italy."],
           },
         },
@@ -1281,7 +1300,8 @@ export const lesson31: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Mixed: succeeded in minor cases, failed against aggression.",
+                reasoning:
+                  "Mixed: succeeded in minor cases, failed against aggression.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1590,7 +1610,11 @@ export const lesson31: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Invasion September 1939.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Invasion September 1939.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1939",
           },
@@ -1616,7 +1640,8 @@ export const lesson31: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Also divided spheres of influence in Eastern Europe.",
+                reasoning:
+                  "Also divided spheres of influence in Eastern Europe.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1671,7 +1696,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Appeasement failure",
-                statement: "Encouraged further aggression; delayed not prevented.",
+                statement:
+                  "Encouraged further aggression; delayed not prevented.",
               },
             ],
             steps: [
@@ -1715,7 +1741,11 @@ export const lesson31: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Munich Agreement 1938.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Munich Agreement 1938.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1938",
           },
@@ -1778,7 +1808,11 @@ export const lesson31: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Japan invaded China 1937.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Japan invaded China 1937.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** China",
             commonErrors: ["Confusing with Manchuria 1931."],
@@ -1873,7 +1907,11 @@ export const lesson31: Lesson = {
           totalMarks: 9,
           stem: "Explain the causes of World War II.",
           parts: [
-            { label: "a", prompt: "Appeasement — policy and failure?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Appeasement — policy and failure?",
+              marks: 2,
+            },
             { label: "b", prompt: "Axis aggression?", marks: 2 },
             { label: "c", prompt: "Nazi-Soviet Pact?", marks: 2 },
             { label: "d", prompt: "Outbreak of war?", marks: 3 },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure } from "../figures.ts";
 
 export const exam32: Lesson = {
   id: "edpm1-u3-exam2",
@@ -346,6 +347,79 @@ export const exam32: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u3-x2-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows counters in bags of 5. How many bags are there?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 5, label: "bag 1" },
+              { count: 5, label: "bag 2" },
+              { count: 5, label: "bag 3" },
+              { count: 5, label: "bag 4" },
+            ],
+            perRow: 10,
+            caption: "Counters in bags of 5.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number of bags", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Grouping",
+                statement: "20 ÷ 5 = 4 bags.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the bags in the picture: 4.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "4 bags",
+          },
+        },
+        {
+          id: "edpm1-u3-x2-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The picture shows counters shared equally between children. How many counters does each child get?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 6, label: "child 1" },
+              { count: 6, label: "child 2" },
+              { count: 6, label: "child 3" },
+            ],
+            perRow: 10,
+            caption: "18 counters shared equally.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters each", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Sharing",
+                statement: "18 ÷ 3 = 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count one child's counters in the picture: 6.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "6 counters",
           },
         },
       ],

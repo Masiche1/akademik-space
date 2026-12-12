@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, forcesFigure, solarSystemFigure, soundFigure, teethFigure } from "../figures.ts";
 
 export const lesson102: Lesson = {
   id: "edps2-u1-lesson-1-2",
@@ -25,10 +26,12 @@ export const lesson102: Lesson = {
           {
             heading: "Skeleton and muscles",
             body: "The **skeleton** is made of bones — it supports the body and protects organs. **Muscles** attach to bones and pull them to make movement. Muscles only pull, never push — they work in pairs.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Skeleton and muscles" }),
           },
           {
             heading: "Keeping bones healthy",
             body: "Bones need calcium (from milk, cheese, green vegetables) and exercise. Weight-bearing exercise (running, jumping) makes bones stronger.",
+            figure: forcesFigure({ forces: [{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Keeping bones healthy" }),
           },
         ],
         keyFormulas: [
@@ -40,6 +43,7 @@ export const lesson102: Lesson = {
           problem: "How do muscles help us move?",
           solution:
             "Muscles contract (squeeze) and pull on bones, making them move at joints.",
+          figure: forcesFigure({ forces: [{"name":"pull","direction":"left"}], objectLabel: "object", caption: "How do muscles help us move?" }),
         },
       },
       questions: [
@@ -175,10 +179,12 @@ export const lesson102: Lesson = {
           {
             heading: "Teeth types",
             body: "**Incisors** (front): cut food. **Canines** (pointy): tear food. **Premolars/molars** (back): grind and crush food. We have 20 baby teeth, then 32 adult teeth.",
+            figure: teethFigure({ caption: "Teeth types" }),
           },
           {
             heading: "Digestion",
             body: "Food journey: **mouth** (chew with teeth, saliva starts breaking down) → **oesophagus** (tube to stomach) → **stomach** (churns with acid) → **small intestine** (nutrients absorbed) → waste out. Teeth must be cleaned to stay healthy.",
+            figure: teethFigure({ caption: "Digestion" }),
           },
         ],
         keyFormulas: [
@@ -190,6 +196,7 @@ export const lesson102: Lesson = {
           problem: "Which teeth grind food?",
           solution:
             "Molars (back teeth) — they have flat surfaces for grinding.",
+          figure: teethFigure({ caption: "Which teeth grind food?" }),
         },
       },
       questions: [
@@ -336,10 +343,12 @@ export const lesson102: Lesson = {
           {
             heading: "Sense organs",
             body: "**Eyes** (sight): detect light. **Ears** (hearing): detect sound vibrations. **Nose** (smell): detect chemicals in air. **Tongue** (taste): detect sweet, salty, sour, bitter. **Skin** (touch): detect pressure, temperature, texture.",
+            figure: soundFigure({ caption: "Sense organs" }),
           },
           {
             heading: "Keeping senses safe",
             body: "Don't stare at the sun (eyes). Don't listen to loud music for long (ears). Wash hands before touching face. Skin protects us — keep it clean and covered in sun.",
+            figure: solarSystemFigure({ caption: "Keeping senses safe" }),
           },
         ],
         keyFormulas: [
@@ -351,6 +360,7 @@ export const lesson102: Lesson = {
           problem: "Why shouldn't we stare at the sun?",
           solution:
             "Bright light can damage the eyes — the retina is very sensitive.",
+          figure: solarSystemFigure({ caption: "Why shouldn't we stare at the sun?" }),
         },
       },
       questions: [
@@ -471,6 +481,42 @@ export const lesson102: Lesson = {
             finalAnswer:
               "eyes=light, nose=smells, skin=touch/temp; protect from damage",
             commonErrors: ["Mismatched or no reason."],
+          },
+        },
+        {
+          id: "edps2-u1-se-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "The Human Body — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

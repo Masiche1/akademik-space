@@ -18,6 +18,17 @@ export const cieOLevelComputerScience: Course = {
   framework: "Cambridge International Examinations — Computer Science 2210",
   description:
     "Cambridge O Level Computer Science 2210 covering data representation, data transmission, hardware, software, the internet and its uses, automated and emerging technologies, algorithm design, programming, databases and Boolean logic.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
   cie: { qualification: "o-level", subject: "computer-science-2210" },
 };

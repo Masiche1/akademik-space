@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "m5-u6",
   code: "6",
   title: "Geometry: Classifying Shapes",
-  description: "Classify 2D shapes by properties, coordinate geometry and symmetry.",
+  description:
+    "Classify 2D shapes by properties, coordinate geometry and symmetry.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

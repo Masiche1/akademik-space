@@ -7,12 +7,24 @@ export const lesson17: Lesson = {
   goal: "I CAN analyze why an author writes and how tone reveals attitude.",
   standards: ["SAT RW 5.x"],
   vocabulary: [
-    { term: "Author's purpose", definition: "Why the text exists — inform, persuade, entertain, explain." },
-    { term: "Tone", definition: "Attitude toward subject — formal, casual, ironic, urgent." },
-    { term: "Point of view", definition: "First/second/third person perspective." },
+    {
+      term: "Author's purpose",
+      definition: "Why the text exists — inform, persuade, entertain, explain.",
+    },
+    {
+      term: "Tone",
+      definition: "Attitude toward subject — formal, casual, ironic, urgent.",
+    },
+    {
+      term: "Point of view",
+      definition: "First/second/third person perspective.",
+    },
     { term: "Bias", definition: "Slant toward a position." },
     { term: "Rhetorical choices", definition: "Devices revealing purpose." },
-    { term: "Audience awareness", definition: "How text is shaped for readers." },
+    {
+      term: "Audience awareness",
+      definition: "How text is shaped for readers.",
+    },
   ],
   concepts: [
     {
@@ -31,12 +43,20 @@ export const lesson17: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Purpose", statement: "Inform / persuade / explain / entertain" },
-          { name: "Tone", statement: "Word choice + emphasis → attitude toward subject" },
+          {
+            name: "Purpose",
+            statement: "Inform / persuade / explain / entertain",
+          },
+          {
+            name: "Tone",
+            statement: "Word choice + emphasis → attitude toward subject",
+          },
         ],
         workedExample: {
-          problem: "Compare: 'The experiment yielded results' vs 'The experiment was a triumph' vs 'The experiment failed miserably.' Same event, three tones.",
-          solution: "Neutral (informative), celebratory (positive/persuasive), critical (negative/evaluative) — word choice carries the attitude; 'yielded', 'triumph', 'failed miserably' signal different purposes and tones for the same content.",
+          problem:
+            "Compare: 'The experiment yielded results' vs 'The experiment was a triumph' vs 'The experiment failed miserably.' Same event, three tones.",
+          solution:
+            "Neutral (informative), celebratory (positive/persuasive), critical (negative/evaluative) — word choice carries the attitude; 'yielded', 'triumph', 'failed miserably' signal different purposes and tones for the same content.",
         },
       },
       questions: [
@@ -46,47 +66,46 @@ export const lesson17: Lesson = {
           totalMarks: 1,
           stem: "An author's purpose is ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "the topic"
-                    },
-                    {
-                              "id": "b",
-                              "text": "what they're trying to accomplish"
-                    },
-                    {
-                              "id": "c",
-                              "text": "their biography"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the genre"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "the topic",
+              },
+              {
+                id: "b",
+                text: "what they're trying to accomplish",
+              },
+              {
+                id: "c",
+                text: "their biography",
+              },
+              {
+                id: "d",
+                text: "the genre",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Purpose",
-                              "statement": "Intent behind text."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Purpose = what the author wants to DO — inform, persuade, explain — not just what the text is about.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "Intent",
-          "commonErrors": [
-                    "Confusing purpose with topic."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Purpose",
+                statement: "Intent behind text.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Purpose = what the author wants to DO — inform, persuade, explain — not just what the text is about.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "Intent",
+            commonErrors: ["Confusing purpose with topic."],
+          },
         },
         {
           id: "satrw-u1-author-purpose-q2",
@@ -94,47 +113,46 @@ export const lesson17: Lesson = {
           totalMarks: 1,
           stem: "'The policy failed miserably' signals a tone of ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "neutral"
-                    },
-                    {
-                              "id": "b",
-                              "text": "critical/negative"
-                    },
-                    {
-                              "id": "c",
-                              "text": "hopeful"
-                    },
-                    {
-                              "id": "d",
-                              "text": "uncertain"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "neutral",
+              },
+              {
+                id: "b",
+                text: "critical/negative",
+              },
+              {
+                id: "c",
+                text: "hopeful",
+              },
+              {
+                id: "d",
+                text: "uncertain",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "context",
-                              "name": "Tone through word choice",
-                              "statement": "'Failed miserably' = judgment."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Failed miserably' is strongly negative — evaluative language signals critical tone toward the subject.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    }
-          ],
-          "finalAnswer": "Critical/negative",
-          "commonErrors": [
-                    "Missing the evaluative language."
-          ]
-},
+            principles: [
+              {
+                kind: "context",
+                name: "Tone through word choice",
+                statement: "'Failed miserably' = judgment.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "'Failed miserably' is strongly negative — evaluative language signals critical tone toward the subject.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "Critical/negative",
+            commonErrors: ["Missing the evaluative language."],
+          },
         },
         {
           id: "satrw-u1-author-purpose-q3",
@@ -142,38 +160,39 @@ export const lesson17: Lesson = {
           totalMarks: 3,
           stem: "Explain how word choice reveals tone, using 'challenging' vs 'disastrous' for the same event.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "context",
-                              "name": "Connotation",
-                              "statement": "Words carry attitude."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Challenging' is measured — acknowledges difficulty without judgment; 'disastrous' is catastrophizing — assigns blame and magnitude; the word choice IS the tone.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Same event, different words = different attitudes — connotation carries emotional/evaluative weight beyond denotation.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "SAT tone questions test connotation — 'challenging' vs 'nightmarish' vs 'instructive' all describe difficulty but with different attitudes.",
-                              "marks": 1,
-                              "markCode": "AO3"
-                    }
-          ],
-          "finalAnswer": "Word choice carries attitude — connotation = tone",
-          "commonErrors": [
-                    "Thinking tone is separate from word choice."
-          ]
-},
+            principles: [
+              {
+                kind: "context",
+                name: "Connotation",
+                statement: "Words carry attitude.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "'Challenging' is measured — acknowledges difficulty without judgment; 'disastrous' is catastrophizing — assigns blame and magnitude; the word choice IS the tone.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Same event, different words = different attitudes — connotation carries emotional/evaluative weight beyond denotation.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "SAT tone questions test connotation — 'challenging' vs 'nightmarish' vs 'instructive' all describe difficulty but with different attitudes.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer: "Word choice carries attitude — connotation = tone",
+            commonErrors: ["Thinking tone is separate from word choice."],
+          },
         },
         {
           id: "satrw-u1-author-purpose-q4",
@@ -181,38 +200,40 @@ export const lesson17: Lesson = {
           totalMarks: 3,
           stem: "A passage argues FOR a policy but uses only positive examples and ignores counterarguments. What does this reveal about purpose and possible bias?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Purpose-bias analysis",
-                              "statement": "One-sided evidence signals persuasion."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "The one-sided evidence reveals PERSUASIVE purpose — the author is arguing, not neutrally informing; ignoring counterarguments suggests either bias or rhetorical strategy (pre-empting objections by omission).",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Possible bias: the author may genuinely believe the policy is good and selected supporting evidence; or they may be advocating for a stakeholder — either way, the text is persuasion, not neutral exposition.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Recognizing persuasive intent helps evaluate claims — a persuasive text's evidence should be weighed against its purpose.",
-                              "marks": 1,
-                              "markCode": "AO3"
-                    }
-          ],
-          "finalAnswer": "One-sided evidence = persuasive purpose, possible bias",
-          "commonErrors": [
-                    "Treating persuasive text as neutral information."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Purpose-bias analysis",
+                statement: "One-sided evidence signals persuasion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The one-sided evidence reveals PERSUASIVE purpose — the author is arguing, not neutrally informing; ignoring counterarguments suggests either bias or rhetorical strategy (pre-empting objections by omission).",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Possible bias: the author may genuinely believe the policy is good and selected supporting evidence; or they may be advocating for a stakeholder — either way, the text is persuasion, not neutral exposition.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Recognizing persuasive intent helps evaluate claims — a persuasive text's evidence should be weighed against its purpose.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "One-sided evidence = persuasive purpose, possible bias",
+            commonErrors: ["Treating persuasive text as neutral information."],
+          },
         },
       ],
     },

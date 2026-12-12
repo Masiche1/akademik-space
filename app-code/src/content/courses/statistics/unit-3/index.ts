@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "stats-u3",
   code: "3",
   title: "Probability for Decision-Making",
-  description: "Use probability to evaluate decisions, risks and expected outcomes.",
+  description:
+    "Use probability to evaluate decisions, risks and expected outcomes.",
   lessons: [lesson31, lesson32, lesson33],
 };

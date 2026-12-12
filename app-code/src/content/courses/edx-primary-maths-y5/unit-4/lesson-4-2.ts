@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { solidFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson42: Lesson = {
   id: "edpm5-u4-lesson-4-2",
@@ -28,6 +29,22 @@ export const lesson42: Lesson = {
           {
             heading: "Key conversions",
             body: "1/2 = 0.5 = 50%; 1/4 = 0.25 = 25%; 3/4 = 0.75 = 75%; 1/5 = 0.2 = 20%; 1/10 = 0.1 = 10%; 1/8 = 0.125 = 12.5%. To convert a fraction to a percentage, divide numerator by denominator then multiply by 100. 3/5 = 0.6 = 60%.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Key conversions",
+                  columns: ["Fraction", "Decimal", "Percentage"],
+                  rows: [
+                    ["$\\frac{1}{2}$", "0.5", "50%"],
+                    ["$\\frac{1}{4}$", "0.25", "25%"],
+                    ["$\\frac{3}{4}$", "0.75", "75%"],
+                    ["$\\frac{1}{5}$", "0.2", "20%"],
+                    ["$\\frac{1}{8}$", "0.125", "12.5%"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Percentage problems",
@@ -44,6 +61,20 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "Write 7/20 as a percentage",
           solution: "7 ÷ 20 = 0.35 = 35%.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Converting $\\frac{7}{20}$",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Divide", "$7 \\div 20$", "0.35"],
+                  ["Multiply by 100", "$0.35 \\times 100$", "35%"],
+                ],
+                strongRows: [1],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -173,6 +204,60 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong calculation."],
           },
         },
+        {
+          id: "edpm5-u4-cv-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows equivalent fractions, decimals and percentages. What percentage is missing from the $\\frac{7}{20}$ row?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Equivalent values",
+                columns: ["Fraction", "Decimal", "Percentage"],
+                rows: [
+                  ["$\\frac{1}{2}$", "0.5", "50%"],
+                  ["$\\frac{3}{5}$", "0.6", "60%"],
+                  ["$\\frac{7}{20}$", "0.35", "?"],
+                  ["$\\frac{1}{8}$", "0.125", "12.5%"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Percentage", answer: 35, tolerance: 0, unit: "%" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Decimal to percentage",
+                statement:
+                  "Multiply the decimal by 100: $0.35 \\times 100 = 35\\%$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the decimal in the $\\frac{7}{20}$ row: 0.35.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "$0.35 \\times 100 = 35\\%$.",
+                working: "0.35 × 100 = 35",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "35%",
+            commonErrors: [
+              "Writing 3.5% or 0.35% instead of multiplying by 100.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -184,6 +269,64 @@ export const lesson42: Lesson = {
           {
             heading: "Adding and subtracting fractions",
             body: "Same denominator: add/subtract numerators (3/8 + 2/8 = 5/8). Different denominators: find equivalent fractions with a common denominator first. Mixed numbers: convert to improper fractions or handle whole parts and fractions separately.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 13], y: [-1, 4] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "region",
+                  points: [
+                    [0, 2],
+                    [6, 2],
+                    [6, 3],
+                    [0, 3],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [6, 2],
+                    [10, 2],
+                    [10, 3],
+                    [6, 3],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                { t: "segment", from: [2, 2], to: [2, 3] },
+                { t: "segment", from: [4, 2], to: [4, 3] },
+                { t: "segment", from: [6, 2], to: [6, 3] },
+                { t: "segment", from: [8, 2], to: [8, 3] },
+                {
+                  t: "label",
+                  at: [3, 1.4],
+                  text: "$\\frac{1}{2} = \\frac{3}{6}$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [8, 1.4],
+                  text: "$\\frac{1}{3} = \\frac{2}{6}$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [11, 2.5],
+                  text: "$\\frac{1}{6}$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [5.5, 3.6],
+                  text: "$\\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Using sixths: $\\frac{1}{2} = \\frac{3}{6}$ and $\\frac{1}{3} = \\frac{2}{6}$, so the sum is $\\frac{5}{6}$.",
+            },
           },
           {
             heading: "Multiplying and dividing",
@@ -200,6 +343,29 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "Calculate 2/5 + 1/4",
           solution: "Common denominator 20: 8/20 + 5/20 = 13/20.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Adding $\\frac{2}{5} + \\frac{1}{4}$",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Common denominator", "multiples of 5 and 4", "20"],
+                  [
+                    "Convert",
+                    "$\\frac{2}{5} = \\frac{8}{20}$; $\\frac{1}{4} = \\frac{5}{20}$",
+                    "",
+                  ],
+                  [
+                    "Add",
+                    "$\\frac{8}{20} + \\frac{5}{20}$",
+                    "$\\frac{13}{20}$",
+                  ],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -315,6 +481,100 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong method."],
           },
         },
+        {
+          id: "edpm5-u4-fd-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar model shows $\\frac{1}{2} + \\frac{1}{4}$ using eighths. How many of the 8 equal parts are shaded in total?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 17], y: [-1, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "region",
+                points: [
+                  [0, 2],
+                  [8, 2],
+                  [8, 3],
+                  [0, 3],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "region",
+                points: [
+                  [8, 2],
+                  [12, 2],
+                  [12, 3],
+                  [8, 3],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "segment", from: [2, 2], to: [2, 3] },
+              { t: "segment", from: [4, 2], to: [4, 3] },
+              { t: "segment", from: [6, 2], to: [6, 3] },
+              { t: "segment", from: [8, 2], to: [8, 3] },
+              { t: "segment", from: [10, 2], to: [10, 3] },
+              { t: "segment", from: [12, 2], to: [12, 3] },
+              { t: "segment", from: [14, 2], to: [14, 3] },
+              {
+                t: "label",
+                at: [4, 1.4],
+                text: "$\\frac{1}{2} = \\frac{4}{8}$",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [10, 1.4],
+                text: "$\\frac{1}{4} = \\frac{2}{8}$",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [8.5, 3.6],
+                text: "$\\frac{1}{2} + \\frac{1}{4} = \\frac{6}{8} = \\frac{3}{4}$",
+                offset: [0, 0],
+              },
+            ],
+            caption:
+              "Each of the 8 parts is the same size: $\\frac{1}{2}$ needs 4 parts and $\\frac{1}{4}$ needs 2 parts.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Parts shaded", answer: 6, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Common denominator",
+                statement:
+                  "$\\frac{1}{2} = \\frac{4}{8}$ and $\\frac{1}{4} = \\frac{2}{8}$; total shaded $= 4 + 2 = 6$ parts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the bar model, $\\frac{1}{2}$ shades 4 of the 8 parts and $\\frac{1}{4}$ shades 2 parts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Total shaded $= 4 + 2 = 6$ parts ($\\frac{6}{8} = \\frac{3}{4}$).",
+                working: "4 + 2 = 6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "6 parts",
+            commonErrors: [
+              "Counting only the blue parts (2) or adding numerators without converting (1 + 1 = 2).",
+            ],
+          },
+        },
       ],
     },
     {
@@ -330,6 +590,11 @@ export const lesson42: Lesson = {
           {
             heading: "Volume",
             body: "Volume = space inside, in cubic units (cm³, m³). Rectangular prism: V = l × w × h. Year 5 may also meet volume by counting cubes. 1 cm³ = 1 ml; 1 litre = 1000 cm³ = 1000 ml.",
+            figure: solidFigure({
+              shape: "cuboid",
+              dims: { w: "4 cm", d: "3 cm", h: "2 cm" },
+              caption: "$V = 4 \\times 3 \\times 2 = 24\\ \\text{cm}^3$",
+            }),
           },
         ],
         keyFormulas: [
@@ -340,6 +605,40 @@ export const lesson42: Lesson = {
           problem:
             "Find the area of a triangle with base 10 cm and height 6 cm",
           solution: "A = ½ × 10 × 6 = 30 cm².",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 12], y: [-1, 9] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [11, 1],
+                  [1, 7],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "segment",
+                from: [1, 1],
+                to: [11, 1],
+                label: "base = 10 cm",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "segment",
+                from: [1, 1],
+                to: [1, 7],
+                label: "height = 6 cm",
+                labelOffset: [-1.6, 0],
+              },
+              { t: "rightAngle", at: [1, 1], from: [11, 1], to: [1, 7] },
+            ],
+            caption:
+              "$A = \\frac{1}{2} \\times 10 \\times 6 = 30\\ \\text{cm}^2$",
+          },
         },
       },
       questions: [
@@ -459,6 +758,78 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong decomposition."],
           },
         },
+        {
+          id: "edpm5-u4-pa-q5",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The diagram shows a rectangle. What is its perimeter?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 12], y: [-1, 7] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [10, 1],
+                  [10, 5],
+                  [1, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "segment",
+                from: [1, 1],
+                to: [10, 1],
+                label: "9 cm",
+                labelOffset: [0, -0.7],
+              },
+              {
+                t: "segment",
+                from: [10, 1],
+                to: [10, 5],
+                label: "4 cm",
+                labelOffset: [0.8, 0],
+              },
+            ],
+            caption: "A rectangle 9 cm by 4 cm.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Perimeter", answer: 26, tolerance: 0, unit: "cm" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Perimeter of a rectangle",
+                statement: "$P = 2(l + w) = 2(9 + 4) = 26$ cm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the dimensions from the diagram: length 9 cm, width 4 cm.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$P = 2(9 + 4) = 2 \\times 13 = 26$ cm.",
+                working: "2(9 + 4) = 26",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "26 cm",
+            commonErrors: [
+              "Finding the area (36 cm²) instead of the perimeter.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -481,6 +852,21 @@ export const lesson42: Lesson = {
           problem:
             "A jacket costs £80. It is reduced by 25%. What is the sale price?",
           solution: "25% of £80 = £20. Sale price = £80 - £20 = £60.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Jacket discount",
+                columns: ["Step", "Working", "Amount"],
+                rows: [
+                  ["Original price", "", "£80"],
+                  ["25% off", "$25\\% \\text{ of } £80 = £20$", "−£20"],
+                  ["Sale price", "$80 - 20$", "£60"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -602,6 +988,59 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "90 and 150 litres",
             commonErrors: ["Wrong fraction."],
+          },
+        },
+        {
+          id: "edpm5-u4-ps-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the prices of four books. How much do all four books cost altogether?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Book prices",
+                columns: ["Book", "Price"],
+                rows: [
+                  ["Story book", "£6.50"],
+                  ["Activity book", "£4.25"],
+                  ["Picture book", "£5.75"],
+                  ["Poetry book", "£3.50"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 20, tolerance: 0, unit: "£" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Multi-step addition",
+                statement:
+                  "Add all four prices: $6.50 + 4.25 + 5.75 + 3.50 = £20$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Add the prices in pairs: $6.50 + 4.25 = 10.75$ and $5.75 + 3.50 = 9.25$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$10.75 + 9.25 = £20$.",
+                working: "10.75 + 9.25 = 20",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£20",
+            commonErrors: [
+              "Adding only some of the prices or misaligning decimal places.",
+            ],
           },
         },
       ],

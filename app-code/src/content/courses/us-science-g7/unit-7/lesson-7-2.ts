@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure } from "../figures.ts";
 
 export const lesson72: Lesson = {
   id: "s7-u7-lesson-7-2",
@@ -55,10 +56,12 @@ export const lesson72: Lesson = {
           {
             heading: "Homogeneous mixtures",
             body: "A **homogeneous mixture** has the same composition throughout — you cannot see the different components. Examples:\n\n- **Solutions**: salt water, sugar water, air (gases mixed)\n- **Alloys**: brass (copper + zinc), steel (iron + carbon)\n\nThese are also called **solutions** when one substance is dissolved in another.",
+            figure: dissolvingFigure({ caption: "Homogeneous mixtures" }),
           },
           {
             heading: "Heterogeneous mixtures",
             body: "A **heterogeneous mixture** has visibly different parts or non-uniform composition. Examples:\n\n- **Suspensions**: muddy water, salad dressing (particles settle)\n- **Colloids**: milk, fog (particles dispersed but not dissolved)\n- **Mechanical mixtures**: granite, trail mix, soil\n\nYou can usually see the different components or they separate over time.",
+            figure: dissolvingFigure({ caption: "Heterogeneous mixtures" }),
           },
         ],
         keyFormulas: [
@@ -79,6 +82,7 @@ export const lesson72: Lesson = {
           problem: "Classify: (a) salt water, (b) granite, (c) milk, (d) air.",
           solution:
             "(a) Homogeneous solution (b) Heterogeneous mechanical mixture (c) Colloid (heterogeneous) (d) Homogeneous gas mixture.",
+          figure: dissolvingFigure({ caption: "Classify: (a) salt water, (b) granite, (c) milk, (d) air." }),
         },
       },
       questions: [
@@ -287,10 +291,12 @@ export const lesson72: Lesson = {
           {
             heading: "Solution components",
             body: "A **solution** is a homogeneous mixture where a **solute** is dissolved in a **solvent**. The solvent is usually the larger amount (often water). The solute can be solid, liquid or gas.\n\n- **Concentration**: amount of solute per amount of solvent.\n- **Saturated solution**: contains the maximum solute at that temperature.\n- **Unsaturated solution**: can dissolve more solute.\n- **Supersaturated**: contains more than normally possible (unstable).",
+            figure: dissolvingFigure({ caption: "Solution components" }),
           },
           {
             heading: "Solubility and temperature",
             body: "**Solubility** is the maximum amount of solute that dissolves in a given amount of solvent at a given temperature.\n\n- Most solids are **more soluble in hot water** than cold.\n- Gases are **less soluble in hot water** than cold (why soda goes flat when warm).\n- Solubility is a physical property — it does not change the solute's chemical identity.",
+            figure: dissolvingFigure({ caption: "Solubility and temperature" }),
           },
         ],
         keyFormulas: [
@@ -311,6 +317,7 @@ export const lesson72: Lesson = {
           problem: "Why does sugar dissolve faster in hot water?",
           solution:
             "Hot water has more kinetic energy; sugar molecules move faster and collide more with water molecules, dissolving faster.",
+          figure: dissolvingFigure({ caption: "Why does sugar dissolve faster in hot water?" }),
         },
       },
       questions: [
@@ -503,10 +510,12 @@ export const lesson72: Lesson = {
           {
             heading: "Physical vs chemical properties",
             body: "A **physical property** can be observed or measured without changing the substance's chemical identity. Examples: color, density, melting point, boiling point, solubility, hardness, conductivity.\n\nA **chemical property** describes how a substance reacts with other substances (e.g., flammability, reactivity).",
+            figure: acctTable(["Key point"], [["A physical property can be observed or measured without changing the substance'…"],["Examples: color, density, melting point, boiling point, solubility, hardness, c…"],["A chemical property describes how a substance reacts with other substances (e."],[", flammability, reactivity)."]], { caption: "Physical vs chemical properties" }),
           },
           {
             heading: "Separation techniques",
             body: "Mixtures are separated using physical properties:\n\n- **Filtration**: separates solids from liquids (particle size).\n- **Evaporation**: separates dissolved solids from liquids.\n- **Distillation**: separates liquids by boiling point.\n- **Magnetism**: separates magnetic materials.\n- **Chromatography**: separates dissolved substances by how they move through a medium.",
+            figure: dissolvingFigure({ caption: "Separation techniques" }),
           },
         ],
         keyFormulas: [
@@ -530,6 +539,7 @@ export const lesson72: Lesson = {
             "How would you separate a mixture of iron filings, sand and salt?",
           solution:
             "Use a magnet to remove iron filings; dissolve salt in water and filter off sand; evaporate water to recover salt.",
+          figure: dissolvingFigure({ caption: "How would you separate a mixture of iron filings, sand and salt?" }),
         },
       },
       questions: [
@@ -724,6 +734,43 @@ export const lesson72: Lesson = {
             finalAnswer:
               "(a) Boiling point (b) Distillation — A vaporizes first (c) Different intermolecular forces (d) Physical.",
             commonErrors: ["Saying boiling changes the substance chemically."],
+          },
+        },
+        {
+          id: "s7-u7-phys-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Mixtures, Solutions and Physical Properties — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

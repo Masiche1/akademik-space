@@ -5,23 +5,42 @@ export const lesson22: Lesson = {
   code: "2-2",
   title: "Representation in Texts",
   goal: "I CAN analyse how texts represent different groups and perspectives, and evaluate the implications of these representations.",
-  standards: [
-    "MYP Language and Literature",
-    "Criterion A: Analysing",
-  ],
+  standards: ["MYP Language and Literature", "Criterion A: Analysing"],
   vocabulary: [
-    { term: "Representation", definition: "How groups or individuals are portrayed in texts." },
-    { term: "Stereotype", definition: "Oversimplified, fixed idea about a group — often negative." },
-    { term: "Tokenism", definition: "Including one representative of a group to appear inclusive without real representation." },
-    { term: "Perspective", definition: "The viewpoint from which events are narrated." },
-    { term: "Agency", definition: "The capacity to act and make choices — often denied to marginalized groups in texts." },
-    { term: "Othering", definition: "Representing a group as fundamentally different or inferior." },
+    {
+      term: "Representation",
+      definition: "How groups or individuals are portrayed in texts.",
+    },
+    {
+      term: "Stereotype",
+      definition: "Oversimplified, fixed idea about a group — often negative.",
+    },
+    {
+      term: "Tokenism",
+      definition:
+        "Including one representative of a group to appear inclusive without real representation.",
+    },
+    {
+      term: "Perspective",
+      definition: "The viewpoint from which events are narrated.",
+    },
+    {
+      term: "Agency",
+      definition:
+        "The capacity to act and make choices — often denied to marginalized groups in texts.",
+    },
+    {
+      term: "Othering",
+      definition:
+        "Representing a group as fundamentally different or inferior.",
+    },
   ],
   concepts: [
     {
       id: "mll5-u2-representation",
       title: "How texts represent groups",
-      skill: "Analyse representations of groups and identify stereotypes, tokenism and othering.",
+      skill:
+        "Analyse representations of groups and identify stereotypes, tokenism and othering.",
       lesson: {
         sections: [
           {
@@ -38,11 +57,17 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Representation analysis", statement: "Who is represented + How + With what agency = power dynamics." },
+          {
+            name: "Representation analysis",
+            statement:
+              "Who is represented + How + With what agency = power dynamics.",
+          },
         ],
         workedExample: {
-          problem: "A film has one gay character who is only defined by being gay — is this good representation?",
-          solution: "No — tokenism. The character exists to represent a group but has no independent identity or agency.",
+          problem:
+            "A film has one gay character who is only defined by being gay — is this good representation?",
+          solution:
+            "No — tokenism. The character exists to represent a group but has no independent identity or agency.",
         },
       },
       questions: [
@@ -56,15 +81,33 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Using tokens as currency" },
               { id: "b", text: "A type of voting" },
-              { id: "c", text: "Including one representative to appear inclusive without real representation" },
+              {
+                id: "c",
+                text: "Including one representative to appear inclusive without real representation",
+              },
               { id: "d", text: "Including many diverse characters" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Tokenism", statement: "One representative included superficially, not real representation." }],
-            steps: [{ reasoning: "Criterion A (Analysing): tokenism = superficial inclusion — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(c)** Including one representative to appear inclusive without real representation",
+            principles: [
+              {
+                kind: "definition",
+                name: "Tokenism",
+                statement:
+                  "One representative included superficially, not real representation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): tokenism = superficial inclusion — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Including one representative to appear inclusive without real representation",
           },
         },
         {
@@ -79,12 +122,30 @@ export const lesson22: Lesson = {
           stem: "Identify two representation problems in this novel.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Representation problems", statement: "Stereotypes, lack of agency, tokenism = poor representation." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): female character = stereotype (love interest, cries, needs rescue) — lacks agency, defined by male needs.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): character of colour = 'broken English' stereotype — villain's sidekick, othered through language.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Representation problems",
+                statement:
+                  "Stereotypes, lack of agency, tokenism = poor representation.",
+              },
             ],
-            finalAnswer: "Female = passive stereotype; character of colour = 'broken English' stereotype — both lack agency, reinforce stereotypes.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): female character = stereotype (love interest, cries, needs rescue) — lacks agency, defined by male needs.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): character of colour = 'broken English' stereotype — villain's sidekick, othered through language.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Female = passive stereotype; character of colour = 'broken English' stereotype — both lack agency, reinforce stereotypes.",
           },
         },
         {
@@ -99,13 +160,36 @@ export const lesson22: Lesson = {
           stem: "Compare the representation in these two films — which is better and why?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Representation quality", statement: "Complex, agentic characters = good representation; stereotyped, passive = poor." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): Film A's gay character = tokenism — comic relief, no independent storyline, defined by sexuality.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): Film B's character = protagonist with agency — complex arc, own choices, real representation.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): B is better — represents a person, not a stereotype; A reduces character to label.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Representation quality",
+                statement:
+                  "Complex, agentic characters = good representation; stereotyped, passive = poor.",
+              },
             ],
-            finalAnswer: "Film B better — protagonist with agency vs Film A's tokenistic comic relief character.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): Film A's gay character = tokenism — comic relief, no independent storyline, defined by sexuality.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Film B's character = protagonist with agency — complex arc, own choices, real representation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): B is better — represents a person, not a stereotype; A reduces character to label.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Film B better — protagonist with agency vs Film A's tokenistic comic relief character.",
           },
         },
         {
@@ -114,21 +198,72 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the 'othering' in: 'Those people are so different — they don't even speak our language.'", marks: 1 },
-            { label: "b", prompt: "Explain how this language constructs 'us vs them'.", marks: 2 },
-            { label: "c", prompt: "Rewrite it to represent the same group more fairly.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the 'othering' in: 'Those people are so different — they don't even speak our language.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain how this language constructs 'us vs them'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Rewrite it to represent the same group more fairly.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Othering", statement: "Language that emphasizes difference creates 'us vs them'." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'those people', 'different', 'our language' — 'us vs them' language, othering.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'those' vs 'our' creates in-group/out-group; 'different' emphasizes alienness.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'don't even speak our language' implies inferiority — they fail our standard.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): fair rewrite — e.g. 'They speak a different language, but they're still people with the same hopes and fears.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): removes 'othering' language, emphasizes shared humanity.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Othering",
+                statement:
+                  "Language that emphasizes difference creates 'us vs them'.",
+              },
             ],
-            finalAnswer: "(a) 'Those people', 'different', 'our' = othering. (b) Us-vs-them, inferiority implied. (c) e.g. 'They speak a different language, but share the same hopes.'",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'those people', 'different', 'our language' — 'us vs them' language, othering.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'those' vs 'our' creates in-group/out-group; 'different' emphasizes alienness.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'don't even speak our language' implies inferiority — they fail our standard.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): fair rewrite — e.g. 'They speak a different language, but they're still people with the same hopes and fears.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): removes 'othering' language, emphasizes shared humanity.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) 'Those people', 'different', 'our' = othering. (b) Us-vs-them, inferiority implied. (c) e.g. 'They speak a different language, but share the same hopes.'",
           },
         },
         {
@@ -147,8 +282,21 @@ export const lesson22: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Stereotype", statement: "Oversimplified, fixed idea about a group." }],
-            steps: [{ reasoning: "Criterion A (Analysing): stereotype = oversimplified fixed idea — (b).", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Stereotype",
+                statement: "Oversimplified, fixed idea about a group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): stereotype = oversimplified fixed idea — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "**(a)** An oversimplified, fixed idea about a group",
           },
         },
@@ -167,8 +315,21 @@ export const lesson22: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Stereotype", statement: "Fixed, oversimplified group images." }],
-            steps: [{ reasoning: "Criterion A (Analysing): nagging mother, confused elderly, criminal teenager — 3 stereotypes.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Stereotype",
+                statement: "Fixed, oversimplified group images.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): nagging mother, confused elderly, criminal teenager — 3 stereotypes.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -187,15 +348,36 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "No problem at all" },
               { id: "b", text: "A spelling error" },
-              { id: "c", text: "Tokenism — the character exists to serve another's narrative, not as a full person" },
-              { id: "d", text: "Excellent representation — disability is shown positively" },
+              {
+                id: "c",
+                text: "Tokenism — the character exists to serve another's narrative, not as a full person",
+              },
+              {
+                id: "d",
+                text: "Excellent representation — disability is shown positively",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Tokenism", statement: "Inclusion that serves others' narratives, not the character's own." }],
-            steps: [{ reasoning: "Criterion A (Analysing): character defined by inspiring others = tokenism — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(c)** Tokenism — the character exists to serve another's narrative",
+            principles: [
+              {
+                kind: "technique",
+                name: "Tokenism",
+                statement:
+                  "Inclusion that serves others' narratives, not the character's own.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): character defined by inspiring others = tokenism — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Tokenism — the character exists to serve another's narrative",
           },
         },
         {
@@ -213,15 +395,32 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "It shows too many people" },
               { id: "b", text: "It represents all genders equally" },
-              { id: "c", text: "It reinforces the stereotype that cleaning is women's work — gendered representation" },
+              {
+                id: "c",
+                text: "It reinforces the stereotype that cleaning is women's work — gendered representation",
+              },
               { id: "d", text: "It is perfectly neutral" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Stereotyped representation", statement: "Texts reinforce assumptions about who does what." }],
-            steps: [{ reasoning: "Criterion A (Analysing): only women + aprons + smiling = gender stereotype — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(c)** It reinforces the stereotype that cleaning is women's work",
+            principles: [
+              {
+                kind: "technique",
+                name: "Stereotyped representation",
+                statement: "Texts reinforce assumptions about who does what.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): only women + aprons + smiling = gender stereotype — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** It reinforces the stereotype that cleaning is women's work",
           },
         },
         {
@@ -235,14 +434,31 @@ export const lesson22: Lesson = {
               { id: "a", text: "How famous a character is" },
               { id: "b", text: "The size of a character's role" },
               { id: "c", text: "The author's agency" },
-              { id: "d", text: "The capacity of characters to act and make choices — often denied to marginalised groups" },
+              {
+                id: "d",
+                text: "The capacity of characters to act and make choices — often denied to marginalised groups",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Agency", statement: "Capacity to act and make choices." }],
-            steps: [{ reasoning: "Criterion A (Analysing): agency = capacity to act — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(d)** The capacity of characters to act and make choices",
+            principles: [
+              {
+                kind: "definition",
+                name: "Agency",
+                statement: "Capacity to act and make choices.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): agency = capacity to act — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** The capacity of characters to act and make choices",
           },
         },
         {
@@ -260,8 +476,21 @@ export const lesson22: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Agency", statement: "Characters with agency make their own choices." }],
-            steps: [{ reasoning: "Criterion A (Analysing): child 'decides', worker 'argues', grandmother 'chooses' — 3 agents.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Agency",
+                statement: "Characters with agency make their own choices.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): child 'decides', worker 'argues', grandmother 'chooses' — 3 agents.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -277,13 +506,36 @@ export const lesson22: Lesson = {
           stem: "Analyse how this language 'others' a group — what assumptions does it reveal?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Othering", statement: "Language that emphasizes difference creates 'us vs them'." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'those people', 'they' vs 'we', 'our' — in-group/out-group pronouns.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'different', 'don't fit in' — frames the group as inherently incompatible; 'we tried to help' claims moral superiority.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'just don't fit in' implies the group is the problem, not the society — shifts blame onto the marginalised.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Othering",
+                statement:
+                  "Language that emphasizes difference creates 'us vs them'.",
+              },
             ],
-            finalAnswer: "Pronouns + 'different'/'don't fit' construct 'us vs them'; group blamed for not fitting rather than society for excluding.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'those people', 'they' vs 'we', 'our' — in-group/out-group pronouns.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'different', 'don't fit in' — frames the group as inherently incompatible; 'we tried to help' claims moral superiority.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'just don't fit in' implies the group is the problem, not the society — shifts blame onto the marginalised.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Pronouns + 'different'/'don't fit' construct 'us vs them'; group blamed for not fitting rather than society for excluding.",
           },
         },
         {
@@ -296,15 +548,33 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Giving a character a nickname" },
               { id: "b", text: "Using a different font" },
-              { id: "c", text: "Representing a group as fundamentally different or inferior" },
+              {
+                id: "c",
+                text: "Representing a group as fundamentally different or inferior",
+              },
               { id: "d", text: "Showing a group accurately" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Othering", statement: "Representing a group as different/inferior — 'them' vs 'us'." }],
-            steps: [{ reasoning: "Criterion A (Analysing): othering = 'them' vs 'us' — (a).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(c)** Representing a group as fundamentally different or inferior",
+            principles: [
+              {
+                kind: "definition",
+                name: "Othering",
+                statement:
+                  "Representing a group as different/inferior — 'them' vs 'us'.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): othering = 'them' vs 'us' — (a).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Representing a group as fundamentally different or inferior",
           },
         },
         {
@@ -313,21 +583,72 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the representation problem in: 'The only Asian character is the convenience store owner who speaks broken English.'", marks: 1 },
-            { label: "b", prompt: "Name two specific issues in this representation.", marks: 2 },
-            { label: "c", prompt: "Suggest a fairer way to represent this character.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the representation problem in: 'The only Asian character is the convenience store owner who speaks broken English.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two specific issues in this representation.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Suggest a fairer way to represent this character.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Stereotype and othering", statement: "Single-function, linguistically mocked characters = poor representation." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): stereotyping + othering — Asian character reduced to accent joke and service role.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): issue 1 — 'convenience store owner' = occupational stereotype; issue 2 — 'broken English' = linguistic othering.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): also tokenism — 'the only Asian character' exists as a stereotype marker, not a person.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): fairer version — e.g. 'Mr. Chen ran the store; he'd worked there for twenty years and knew every customer's order by heart.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion A (Analysing): gives character history, skill and individuality — agency restored.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Stereotype and othering",
+                statement:
+                  "Single-function, linguistically mocked characters = poor representation.",
+              },
             ],
-            finalAnswer: "(a) Stereotype + othering. (b) Occupational stereotype, 'broken English' mockery, tokenism. (c) e.g. character with history and skill.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): stereotyping + othering — Asian character reduced to accent joke and service role.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): issue 1 — 'convenience store owner' = occupational stereotype; issue 2 — 'broken English' = linguistic othering.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): also tokenism — 'the only Asian character' exists as a stereotype marker, not a person.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): fairer version — e.g. 'Mr. Chen ran the store; he'd worked there for twenty years and knew every customer's order by heart.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): gives character history, skill and individuality — agency restored.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Stereotype + othering. (b) Occupational stereotype, 'broken English' mockery, tokenism. (c) e.g. character with history and skill.",
           },
         },
         {
@@ -345,8 +666,22 @@ export const lesson22: Lesson = {
             parts: [{ label: "Answer", answer: 4 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Representation", statement: "Each occupation/group counts as a represented group." }],
-            steps: [{ reasoning: "Criterion A (Analysing): farmer, teacher, nurse, street vendor — 4 groups.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Representation",
+                statement:
+                  "Each occupation/group counts as a represented group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): farmer, teacher, nurse, street vendor — 4 groups.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "4",
           },
         },
@@ -366,14 +701,32 @@ export const lesson22: Lesson = {
               { id: "a", text: "Because deaf people cannot act" },
               { id: "b", text: "Because one line is too many" },
               { id: "c", text: "It isn't poor — any inclusion is good" },
-              { id: "d", text: "Because it is tokenism — inclusion without real representation, agency or complexity" },
+              {
+                id: "d",
+                text: "Because it is tokenism — inclusion without real representation, agency or complexity",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Tokenism", statement: "Inclusion without agency/complexity is superficial." }],
-            steps: [{ reasoning: "Criterion A (Analysing): one line, no storyline = tokenism — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(d)** Because it is tokenism — inclusion without real representation",
+            principles: [
+              {
+                kind: "technique",
+                name: "Tokenism",
+                statement:
+                  "Inclusion without agency/complexity is superficial.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): one line, no storyline = tokenism — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Because it is tokenism — inclusion without real representation",
           },
         },
         {
@@ -382,21 +735,73 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the representation issue: 'The villain is the only character of colour, and he is corrupt and violent.'", marks: 1 },
-            { label: "b", prompt: "Explain how this reinforces a harmful association.", marks: 2 },
-            { label: "c", prompt: "Rewrite the scenario to avoid the stereotype while keeping a villain.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the representation issue: 'The villain is the only character of colour, and he is corrupt and violent.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain how this reinforces a harmful association.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite the scenario to avoid the stereotype while keeping a villain.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Stereotype", statement: "Linking a group to villainy reinforces harmful associations." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): racial stereotyping — villainy assigned to a racial group.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'only character of colour' + villain = text links race to corruption/violence — reinforces racist association.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): if the group is otherwise absent, the stereotype goes unchallenged — no counter-representation.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): e.g. 'The villain is a wealthy white businessman who embezzles from the community; characters of all backgrounds oppose him.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion A (Analysing): decouples race from villainy; diverse characters share moral agency.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Stereotype",
+                statement:
+                  "Linking a group to villainy reinforces harmful associations.",
+              },
             ],
-            finalAnswer: "(a) Racial stereotype linking group to villainy. (b) Reinforces racist association, unchallenged. (c) Decouple race from villainy; diversify cast.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): racial stereotyping — villainy assigned to a racial group.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'only character of colour' + villain = text links race to corruption/violence — reinforces racist association.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): if the group is otherwise absent, the stereotype goes unchallenged — no counter-representation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): e.g. 'The villain is a wealthy white businessman who embezzles from the community; characters of all backgrounds oppose him.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): decouples race from villainy; diverse characters share moral agency.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Racial stereotype linking group to villainy. (b) Reinforces racist association, unchallenged. (c) Decouple race from villainy; diversify cast.",
           },
         },
       ],
@@ -421,11 +826,16 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Perspective and representation", statement: "Narrator's position = whose reality is centred." },
+          {
+            name: "Perspective and representation",
+            statement: "Narrator's position = whose reality is centred.",
+          },
         ],
         workedExample: {
-          problem: "A novel about slavery is narrated by the slave owner, not the enslaved. What's the problem?",
-          solution: "Centres the oppressor's perspective — enslaved people become objects, not subjects; their experience is filtered through the owner's eyes.",
+          problem:
+            "A novel about slavery is narrated by the slave owner, not the enslaved. What's the problem?",
+          solution:
+            "Centres the oppressor's perspective — enslaved people become objects, not subjects; their experience is filtered through the owner's eyes.",
         },
       },
       questions: [
@@ -437,7 +847,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It determines whose reality is centred and whose is marginalised" },
+              {
+                id: "a",
+                text: "It determines whose reality is centred and whose is marginalised",
+              },
               { id: "b", text: "It doesn't — stories are stories" },
               { id: "c", text: "It only affects the plot" },
               { id: "d", text: "It makes the story longer" },
@@ -445,8 +858,21 @@ export const lesson22: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Perspective and representation", statement: "Perspective determines whose voice is centred." }],
-            steps: [{ reasoning: "Criterion A (Analysing): perspective determines representation — (b).", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Perspective and representation",
+                statement: "Perspective determines whose voice is centred.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): perspective determines representation — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "**(a)** It determines whose reality is centred",
           },
         },
@@ -462,12 +888,30 @@ export const lesson22: Lesson = {
           stem: "Compare these perspectives — how does each represent the refugee experience?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective and representation", statement: "Whose voice narrates determines how experience is represented." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A centres citizen's view — refugees as 'they', 'different' — objectified, othered.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): B centres refugee's experience — 'we fled', 'we arrived' — subjective, empathetic, complex.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective and representation",
+                statement:
+                  "Whose voice narrates determines how experience is represented.",
+              },
             ],
-            finalAnswer: "A = citizen's view (refugees as 'other'); B = refugee's view (subjective, empathetic) — perspective determines representation.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A centres citizen's view — refugees as 'they', 'different' — objectified, othered.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): B centres refugee's experience — 'we fled', 'we arrived' — subjective, empathetic, complex.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "A = citizen's view (refugees as 'other'); B = refugee's view (subjective, empathetic) — perspective determines representation.",
           },
         },
         {
@@ -482,13 +926,36 @@ export const lesson22: Lesson = {
           stem: "Analyse the perspective and representation — whose voice is missing?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Colonial perspective", statement: "Colonial texts centre the colonizer and marginalize the colonized." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'natives', 'simple', 'content' — colonized people represented as primitive, passive, satisfied.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'explorers brought civilization' — colonizer as hero, colonized as recipient — agency denied.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'natives' own voice completely absent — we only see through colonizer's eyes; their perspective is silenced.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Colonial perspective",
+                statement:
+                  "Colonial texts centre the colonizer and marginalize the colonized.",
+              },
             ],
-            finalAnswer: "Colonizer's perspective — 'natives' stereotyped as simple/passive; their voice absent; agency denied.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'natives', 'simple', 'content' — colonized people represented as primitive, passive, satisfied.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'explorers brought civilization' — colonizer as hero, colonized as recipient — agency denied.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'natives' own voice completely absent — we only see through colonizer's eyes; their perspective is silenced.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Colonizer's perspective — 'natives' stereotyped as simple/passive; their voice absent; agency denied.",
           },
         },
         {
@@ -497,21 +964,72 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify whose perspective dominates in: 'The soldiers liberated the town. The grateful citizens cheered.'", marks: 1 },
-            { label: "b", prompt: "How are the citizens represented?", marks: 2 },
-            { label: "c", prompt: "Rewrite from the citizens' perspective.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify whose perspective dominates in: 'The soldiers liberated the town. The grateful citizens cheered.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "How are the citizens represented?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Rewrite from the citizens' perspective.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Dominant perspective", statement: "Text centres liberators; citizens are passive objects of liberation." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): soldiers'/liberators' perspective — they act, citizens react.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): citizens = 'grateful', 'cheered' — passive recipients, no agency or voice.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'liberated' frames soldiers as heroes — citizens' own experience of war absent.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): citizen perspective — e.g. 'We hid in cellars as the fighting raged. When the soldiers came, we didn't know if they were friends or enemies. Slowly, we dared to hope.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion A (Analysing): gives citizens agency, fear, complexity — different representation.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Dominant perspective",
+                statement:
+                  "Text centres liberators; citizens are passive objects of liberation.",
+              },
             ],
-            finalAnswer: "(a) Soldiers'. (b) Citizens passive, grateful, no voice. (c) Citizen perspective — fear, uncertainty, hope — agency restored.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): soldiers'/liberators' perspective — they act, citizens react.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): citizens = 'grateful', 'cheered' — passive recipients, no agency or voice.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'liberated' frames soldiers as heroes — citizens' own experience of war absent.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): citizen perspective — e.g. 'We hid in cellars as the fighting raged. When the soldiers came, we didn't know if they were friends or enemies. Slowly, we dared to hope.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): gives citizens agency, fear, complexity — different representation.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Soldiers'. (b) Citizens passive, grateful, no voice. (c) Citizen perspective — fear, uncertainty, hope — agency restored.",
           },
         },
         {
@@ -522,7 +1040,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It determines whose reality is centred and whose is marginalised" },
+              {
+                id: "a",
+                text: "It determines whose reality is centred and whose is marginalised",
+              },
               { id: "b", text: "It doesn't affect meaning" },
               { id: "c", text: "It only affects the ending" },
               { id: "d", text: "It only matters in poetry" },
@@ -530,9 +1051,23 @@ export const lesson22: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Perspective and representation", statement: "Perspective determines whose voice is centred." }],
-            steps: [{ reasoning: "Criterion A (Analysing): perspective determines centred vs marginalised reality — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(a)** It determines whose reality is centred and whose is marginalised",
+            principles: [
+              {
+                kind: "principle",
+                name: "Perspective and representation",
+                statement: "Perspective determines whose voice is centred.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): perspective determines centred vs marginalised reality — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(a)** It determines whose reality is centred and whose is marginalised",
           },
         },
         {
@@ -550,8 +1085,21 @@ export const lesson22: Lesson = {
             parts: [{ label: "Answer", answer: 2 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective", statement: "Each telling centres a different viewpoint." }],
-            steps: [{ reasoning: "Criterion A (Analysing): coloniser's diary + colonised family's letters — 2 perspectives.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective",
+                statement: "Each telling centres a different viewpoint.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): coloniser's diary + colonised family's letters — 2 perspectives.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "2",
           },
         },
@@ -565,15 +1113,33 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Only reading the ending" },
               { id: "b", text: "Skimming quickly" },
-              { id: "c", text: "Questioning the text's assumptions and imagining silenced perspectives" },
+              {
+                id: "c",
+                text: "Questioning the text's assumptions and imagining silenced perspectives",
+              },
               { id: "d", text: "Reading the text backwards" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Reading against the grain", statement: "Critical reading questions assumptions and finds silences." }],
-            steps: [{ reasoning: "Criterion A (Analysing): against the grain = questioning dominant perspective — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(c)** Questioning the text's assumptions and imagining silenced perspectives",
+            principles: [
+              {
+                kind: "technique",
+                name: "Reading against the grain",
+                statement:
+                  "Critical reading questions assumptions and finds silences.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): against the grain = questioning dominant perspective — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Questioning the text's assumptions and imagining silenced perspectives",
           },
         },
         {
@@ -592,14 +1158,32 @@ export const lesson22: Lesson = {
               { id: "a", text: "There is no problem" },
               { id: "b", text: "The owner's son is underrepresented" },
               { id: "c", text: "The fire is described too briefly" },
-              { id: "d", text: "The workers have no voice — the dead are reduced to 'casualties', centring the privileged perspective" },
+              {
+                id: "d",
+                text: "The workers have no voice — the dead are reduced to 'casualties', centring the privileged perspective",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Centred perspective", statement: "Privileged narrator centres own view; victims become statistics." }],
-            steps: [{ reasoning: "Criterion A (Analysing): workers = 'casualties' — voiceless; owner's son narrates — (a).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(d)** The workers have no voice — reduced to 'casualties'",
+            principles: [
+              {
+                kind: "technique",
+                name: "Centred perspective",
+                statement:
+                  "Privileged narrator centres own view; victims become statistics.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): workers = 'casualties' — voiceless; owner's son narrates — (a).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** The workers have no voice — reduced to 'casualties'",
           },
         },
         {
@@ -618,14 +1202,31 @@ export const lesson22: Lesson = {
               { id: "a", text: "Nothing — the text is objective" },
               { id: "b", text: "The expedition failed" },
               { id: "c", text: "The guide was the true discoverer" },
-              { id: "d", text: "The valley was already known — 'discovered' is colonial language erasing prior knowledge" },
+              {
+                id: "d",
+                text: "The valley was already known — 'discovered' is colonial language erasing prior knowledge",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Colonial discourse", statement: "'Discovery' language erases indigenous knowledge." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'discovered' implies prior emptiness — erases that locals knew the valley; unnamed guide = silenced labour — (a).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(d)** 'Discovered' is colonial language erasing prior knowledge and the unnamed guide's role",
+            principles: [
+              {
+                kind: "technique",
+                name: "Colonial discourse",
+                statement: "'Discovery' language erases indigenous knowledge.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'discovered' implies prior emptiness — erases that locals knew the valley; unnamed guide = silenced labour — (a).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** 'Discovered' is colonial language erasing prior knowledge and the unnamed guide's role",
           },
         },
         {
@@ -643,8 +1244,21 @@ export const lesson22: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective and voice", statement: "Count whose voices actually appear." }],
-            steps: [{ reasoning: "Criterion A (Analysing): mayor + police chief + shopkeeper = 3 quoted perspectives; residents silenced.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective and voice",
+                statement: "Count whose voices actually appear.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): mayor + police chief + shopkeeper = 3 quoted perspectives; residents silenced.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -660,13 +1274,36 @@ export const lesson22: Lesson = {
           stem: "Analyse the perspective — whose voice is centred and whose is missing?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Colonial perspective", statement: "Settler-centred text frames indigenous people as passive recipients." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): centred voice = settlers — 'built', 'given' — settlers are agents of generosity.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): indigenous children = 'finally given' — passive recipients; their own education systems and voices absent.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'finally' implies prior deprivation — settler narrative of benevolence; missing perspective = indigenous experience of schooling.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Colonial perspective",
+                statement:
+                  "Settler-centred text frames indigenous people as passive recipients.",
+              },
             ],
-            finalAnswer: "Settler voice centred (agents of generosity); indigenous voice absent — children passive recipients of 'given' education.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): centred voice = settlers — 'built', 'given' — settlers are agents of generosity.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): indigenous children = 'finally given' — passive recipients; their own education systems and voices absent.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'finally' implies prior deprivation — settler narrative of benevolence; missing perspective = indigenous experience of schooling.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Settler voice centred (agents of generosity); indigenous voice absent — children passive recipients of 'given' education.",
           },
         },
         {
@@ -677,17 +1314,37 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "To put the perspective in the middle of the page" },
-              { id: "b", text: "To make one viewpoint the main focus while others are marginalised" },
+              {
+                id: "a",
+                text: "To put the perspective in the middle of the page",
+              },
+              {
+                id: "b",
+                text: "To make one viewpoint the main focus while others are marginalised",
+              },
               { id: "c", text: "To avoid all perspectives" },
               { id: "d", text: "To give all perspectives equal space" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Centred perspective", statement: "One viewpoint dominates; others are backgrounded." }],
-            steps: [{ reasoning: "Criterion A (Analysing): centred = main focus, others marginalised — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(b)** To make one viewpoint the main focus while others are marginalised",
+            principles: [
+              {
+                kind: "definition",
+                name: "Centred perspective",
+                statement: "One viewpoint dominates; others are backgrounded.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): centred = main focus, others marginalised — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(b)** To make one viewpoint the main focus while others are marginalised",
           },
         },
         {
@@ -696,21 +1353,73 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify whose perspective dominates: 'The volunteers saved the village. The grateful villagers wept with joy.'", marks: 1 },
-            { label: "b", prompt: "How are the villagers represented — with agency or as objects?", marks: 2 },
-            { label: "c", prompt: "Rewrite from the villagers' perspective.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify whose perspective dominates: 'The volunteers saved the village. The grateful villagers wept with joy.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "How are the villagers represented — with agency or as objects?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Rewrite from the villagers' perspective.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Dominant perspective", statement: "Saviour narrative centres helpers; recipients become passive." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): volunteers'/saviours' perspective — they act, villagers react.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): villagers = 'grateful', 'wept' — passive emotional objects; no voice, no choices shown.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'saved' frames volunteers as heroes — villagers' own survival efforts absent.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): e.g. 'We dug out our own wells while the outsiders filmed. When the volunteers arrived, we were already rebuilding.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion A (Analysing): restores villager agency — they acted first; volunteers become secondary.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Dominant perspective",
+                statement:
+                  "Saviour narrative centres helpers; recipients become passive.",
+              },
             ],
-            finalAnswer: "(a) Volunteers'. (b) Villagers passive objects. (c) Villager perspective — they acted first, volunteers secondary.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): volunteers'/saviours' perspective — they act, villagers react.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): villagers = 'grateful', 'wept' — passive emotional objects; no voice, no choices shown.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'saved' frames volunteers as heroes — villagers' own survival efforts absent.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): e.g. 'We dug out our own wells while the outsiders filmed. When the volunteers arrived, we were already rebuilding.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): restores villager agency — they acted first; volunteers become secondary.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Volunteers'. (b) Villagers passive objects. (c) Villager perspective — they acted first, volunteers secondary.",
           },
         },
         {
@@ -728,8 +1437,22 @@ export const lesson22: Lesson = {
             parts: [{ label: "Answer", answer: 5 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Pronouns and othering", statement: "In-group vs out-group pronouns construct 'us vs them'." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'We', 'our', 'us' (in-group) + 'them', 'They' (out-group) — 5 division-marking pronouns.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Pronouns and othering",
+                statement:
+                  "In-group vs out-group pronouns construct 'us vs them'.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'We', 'our', 'us' (in-group) + 'them', 'They' (out-group) — 5 division-marking pronouns.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "5",
           },
         },
@@ -748,15 +1471,33 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "No perspective is centred" },
               { id: "b", text: "The prisoners' — we see their inner lives" },
-              { id: "c", text: "The guard's — the prisoners' inner lives, voices and individuality are lost" },
+              {
+                id: "c",
+                text: "The guard's — the prisoners' inner lives, voices and individuality are lost",
+              },
               { id: "d", text: "The director's" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective and representation", statement: "Whose eyes we see through determines whose humanity is visible." }],
-            steps: [{ reasoning: "Criterion A (Analysing): guard's POV; prisoners = silent, uniform objects — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(c)** The guard's — the prisoners' inner lives, voices and individuality are lost",
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective and representation",
+                statement:
+                  "Whose eyes we see through determines whose humanity is visible.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): guard's POV; prisoners = silent, uniform objects — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** The guard's — the prisoners' inner lives, voices and individuality are lost",
           },
         },
         {
@@ -765,21 +1506,73 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the centred perspective in: 'The empire expanded its borders. The conquered peoples submitted.'", marks: 1 },
-            { label: "b", prompt: "Explain how the conquered peoples are represented.", marks: 2 },
-            { label: "c", prompt: "Write one sentence from the conquered people's perspective.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the centred perspective in: 'The empire expanded its borders. The conquered peoples submitted.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain how the conquered peoples are represented.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one sentence from the conquered people's perspective.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Imperial perspective", statement: "Imperial texts centre expansion; conquered become passive objects." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): empire's/imperial perspective — 'expanded' centres the empire's agency.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'conquered peoples submitted' — passive verb, no voice, defined entirely by empire's action.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'submitted' implies consent/weakness — erases resistance and their own historical narrative.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): e.g. 'We did not submit — we survived what they could not hold.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion A (Analysing): restores agency and counters 'submitted' — different representation.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Imperial perspective",
+                statement:
+                  "Imperial texts centre expansion; conquered become passive objects.",
+              },
             ],
-            finalAnswer: "(a) Imperial. (b) Passive, voiceless, 'submitted' erases resistance. (c) e.g. 'We did not submit — we survived.'",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): empire's/imperial perspective — 'expanded' centres the empire's agency.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'conquered peoples submitted' — passive verb, no voice, defined entirely by empire's action.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'submitted' implies consent/weakness — erases resistance and their own historical narrative.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): e.g. 'We did not submit — we survived what they could not hold.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): restores agency and counters 'submitted' — different representation.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Imperial. (b) Passive, voiceless, 'submitted' erases resistance. (c) e.g. 'We did not submit — we survived.'",
           },
         },
       ],

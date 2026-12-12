@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  cellFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "esc7-u1-lesson-1-1",
@@ -36,10 +41,40 @@ export const lesson11: Lesson = {
           {
             heading: "Basic cell structure",
             body: "All cells share common features: **cell membrane** (controls entry/exit), **cytoplasm** (where reactions happen), **nucleus** (contains DNA, controls activities). Plant cells additionally have a **cell wall** (rigidity), **chloroplasts** (photosynthesis), and a large **vacuole** (storage).\n\n**Specialised cells**: red blood cells (carry oxygen, no nucleus), nerve cells (long fibres for signals), muscle cells (contract for movement), root hair cells (large surface area for absorption). Specialisation lets cells perform specific jobs efficiently.",
+            figure: cellFigure("plant", {
+              caption:
+                "A plant cell — the cell wall, large vacuole and chloroplasts are only found in plant cells.",
+            }),
           },
           {
             heading: "Unicellular vs multicellular",
             body: "**Unicellular** organisms (bacteria, amoeba) are single cells doing all life processes themselves. **Multicellular** organisms (plants, animals, fungi) have cells specialised for different jobs, organised into tissues → organs → systems.\n\n**Levels of organisation**: cell → tissue (similar cells, e.g. muscle tissue) → organ (e.g. heart) → system (e.g. circulatory) → organism. Each level builds on the one below.",
+            figure: acctTable(
+              ["Level", "Made of", "Example"],
+              [
+                ["Cell", "One living unit", "Red blood cell"],
+                [
+                  "Tissue",
+                  "Group of similar cells",
+                  "Muscle tissue",
+                ],
+                [
+                  "Organ",
+                  "Tissues working together",
+                  "Heart, leaf",
+                ],
+                [
+                  "System",
+                  "Organs working together",
+                  "Circulatory system",
+                ],
+                ["Organism", "All systems together", "Human, oak tree"],
+              ],
+              {
+                caption:
+                  "Levels of organisation: each level is built from the level below.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -58,6 +93,10 @@ export const lesson11: Lesson = {
             "Why do plant cells have a cell wall but animal cells don't?",
           solution:
             "Cell wall provides rigidity and support — plants need structure without a skeleton; animals have skeletons instead.",
+          figure: cellFigure("plant", {
+            caption:
+              "The thick outer cell wall gives plant cells their rigid shape.",
+          }),
         },
       },
       questions: [
@@ -251,10 +290,55 @@ export const lesson11: Lesson = {
           {
             heading: "Classification systems",
             body: "Organisms are classified into **kingdoms** (animals, plants, fungi, protists, bacteria) based on fundamental characteristics. Within kingdoms, further groups: **phylum → class → order → family → genus → species**.\n\n**Species** is the most specific level — organisms that can interbreed and produce fertile offspring. Scientific names use binomial nomenclature: genus + species (e.g. *Homo sapiens*), always italicised.",
+            figure: acctTable(
+              ["Level", "Example (humans)"],
+              [
+                ["Kingdom", "Animalia"],
+                ["Phylum", "Chordata"],
+                ["Class", "Mammalia"],
+                ["Order", "Primates"],
+                ["Family", "Hominidae"],
+                ["Genus", "Homo"],
+                ["Species", "Homo sapiens"],
+              ],
+              {
+                title: "Taxonomic hierarchy",
+                caption:
+                  "Each level groups organisms with more in common — species is the most specific.",
+              },
+            ),
           },
           {
             heading: "Classification keys",
             body: "**Dichotomous keys** classify organisms through paired statements: 'Has wings / Does not have wings' → follow the path. Keys use observable features: body covering, number of legs, habitat.\n\n**Why classify?** Naming hundreds of species requires order; classification reveals evolutionary relationships; helps scientists communicate unambiguously; aids conservation (identifying endangered species).",
+            figure: processFigure(
+              [
+                {
+                  title: "Start at couplet 1",
+                  subtitle: "Read the two statements",
+                  icon: "book-open",
+                },
+                {
+                  title: "Match a feature",
+                  subtitle: "Choose the statement that fits",
+                  icon: "circle-dot",
+                },
+                {
+                  title: "Follow the arrow",
+                  subtitle: "Go to the next couplet",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Name reached",
+                  subtitle: "Organism identified",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Using a dichotomous key: each choice leads to a new couplet until the organism is named.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -272,6 +356,19 @@ export const lesson11: Lesson = {
           problem:
             "A key: 1a Has feathers → bird; 1b No feathers → 2. 2a Has fur → mammal; 2b Has scales → reptile. Classify a sparrow.",
           solution: "Sparrow has feathers → bird.",
+          figure: acctTable(
+            ["Couplet", "Statement a", "Goes to"],
+            [
+              ["1a", "Has feathers", "Bird"],
+              ["1b", "No feathers", "Couplet 2"],
+              ["2a", "Has fur", "Mammal"],
+              ["2b", "Has scales", "Reptile"],
+            ],
+            {
+              title: "Dichotomous key",
+              caption: "Sparrow has feathers, so couplet 1a leads straight to bird.",
+            },
+          ),
         },
       },
       questions: [
@@ -392,6 +489,19 @@ export const lesson11: Lesson = {
           difficulty: "challenge",
           totalMarks: 8,
           stem: "Use this key: 1a Has six legs → insect; 1b Has eight legs → arachnid. 2a Body in three parts → insect; 2b Body in two parts → arachnid.",
+          figure: acctTable(
+            ["Couplet", "Statement", "Result"],
+            [
+              ["1a", "Has six legs", "Insect"],
+              ["1b", "Has eight legs", "Arachnid"],
+              ["2a", "Body in three parts", "Insect"],
+              ["2b", "Body in two parts", "Arachnid"],
+            ],
+            {
+              title: "Dichotomous key",
+              caption: "Start at couplet 1 and follow the matching statement.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -453,6 +563,69 @@ export const lesson11: Lesson = {
             finalAnswer:
               "(a) insect (b) arachnid (c) features are verifiable and don't require dissection",
             commonErrors: ["Wrong key path.", "No reason for observability."],
+          },
+        },
+        {
+          id: "esc7-u1-classification-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows observable features of four minibeasts. Use the features to classify each organism as an insect or a non-insect, giving a reason for each.",
+          figure: acctTable(
+            ["Organism", "Number of legs", "Body parts", "Wings"],
+            [
+              ["Ant", "6", "3 (head, thorax, abdomen)", "No"],
+              ["Spider", "8", "2 (cephalothorax, abdomen)", "No"],
+              ["Butterfly", "6", "3 (head, thorax, abdomen)", "Yes (2 pairs)"],
+              ["Snail", "0", "1 (unsegmented)", "No"],
+            ],
+            {
+              title: "Minibeast features",
+              caption:
+                "Insects have 6 legs, three body parts and (usually) wings.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Classification by features",
+                statement:
+                  "Insects: 6 legs, three body parts, often wings — other groups lack these.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Ant: 6 legs, 3 body parts → insect.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Butterfly: 6 legs, 3 body parts, 2 wing pairs → insect.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Spider: 8 legs, 2 body parts → non-insect (arachnid).",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Snail: no legs, unsegmented body → non-insect (mollusc).",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Insects: ant and butterfly (6 legs, three body parts). Non-insects: spider (8 legs, two body parts) and snail (no legs, unsegmented).",
+            commonErrors: [
+              "Classifying by size or habitat instead of features.",
+              "Forgetting to give a reason for each organism.",
+            ],
           },
         },
       ],

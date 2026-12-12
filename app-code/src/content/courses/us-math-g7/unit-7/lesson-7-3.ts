@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { solidFigure } from "../../cie-igcse-maths/unit-4/figures.ts";
 
 export const lesson73: Lesson = {
   id: "m7-u7-lesson-7-3",
@@ -51,6 +52,30 @@ export const lesson73: Lesson = {
           },
           {
             heading: "Composite figure problems",
+            figure: {
+              kind: "geometry",
+              view: { x: [-6, 6], y: [-6, 6] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "circle", center: [0, 0], r: 4 },
+                { t: "circle", center: [0, 0], r: 2.5, dashed: true },
+                {
+                  t: "label",
+                  at: [0, 4.9],
+                  text: "outer $r = 4$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [0, -3.2],
+                  text: "path $=$ outer $-$ inner",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "A path around a circle: subtract the inner circle's area from the outer circle's area.",
+            },
             body: "For figures made of multiple shapes, break them into simpler parts. 'A yard is a rectangle with a circular garden in the center' → area = rectangle area - circle area. 'A room has a rectangular floor and a semicircular alcove' → area = rectangle + half circle.",
           },
           {
@@ -70,6 +95,29 @@ export const lesson73: Lesson = {
         workedExample: {
           problem:
             "A circular fountain has radius $3$ m. A path surrounds it with width $1$ m. What is the area of the path?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-6, 6] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 4 },
+              { t: "circle", center: [0, 0], r: 3 },
+              {
+                t: "label",
+                at: [0, 4.9],
+                text: "$r_{outer} = 4$ m",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [0, -3.6],
+                text: "$r_{inner} = 3$ m",
+                offset: [0, 0],
+              },
+            ],
+            caption: "Path area $= \\pi(4^2) - \\pi(3^2) = 7\\pi$ m².",
+          },
           solution:
             "Inner area = $\\pi(9)$; outer area = $\\pi(16)$; path = $7\\pi \\approx 22$ m².",
         },
@@ -302,6 +350,68 @@ export const lesson73: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u7-area-problems-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a circular running track: a ring of uniform width around a field. The inner radius is $6$ m and the outer radius is $9$ m. What is the area of the track?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-11, 11], y: [-11, 11] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 9 },
+              { t: "circle", center: [0, 0], r: 6 },
+              {
+                t: "label",
+                at: [0, 10.2],
+                text: "$r_{outer} = 9$ m",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [0, -7.2],
+                text: "$r_{inner} = 6$ m",
+                offset: [0, 0],
+              },
+            ],
+            caption: "Track area $=$ outer circle $-$ inner circle.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Track area ($\\pi$ m²)", answer: 45 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Composite area",
+                statement: "Ring area = $\\pi R^2 - \\pi r^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Outer area $= \\pi(81)$, inner area $= \\pi(36)$; track $= 81\\pi - 36\\pi = 45\\pi$ m².",
+                working: "\\pi(81-36)=45\\pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "45\\pi\\text{ m}^2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$45\\pi$ m²",
+            commonErrors: [
+              "Subtracting radii ($9 - 6 = 3$) before squaring.",
+              "Adding the two circle areas instead of subtracting.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -313,6 +423,11 @@ export const lesson73: Lesson = {
         sections: [
           {
             heading: "Container problems",
+            figure: solidFigure({
+              shape: "cylinder",
+              dims: { r: "$r$", h: "$h$" },
+              caption: "Capacity $=$ volume $= \\pi r^2 h$.",
+            }),
             body: "'How much water fills a cylindrical tank?' 'How many boxes fit in a shipping container?' 'What is the capacity of a conical funnel?' Use volume formulas; for containers, remember that volume = capacity.",
           },
           {
@@ -333,6 +448,11 @@ export const lesson73: Lesson = {
         workedExample: {
           problem:
             "A cylindrical tank has radius $2$ m and height $5$ m. How many liters does it hold? (1 m³ = 1000 liters)",
+          figure: solidFigure({
+            shape: "cylinder",
+            dims: { r: "$r = 2$ m", h: "$h = 5$ m" },
+            caption: "$V = \\pi r^2 h = 20\\pi$ m³.",
+          }),
           solution:
             "$V = \\pi(4)(5) = 20\\pi \\approx 62.8$ m³ = $62,800$ liters.",
         },
@@ -544,6 +664,48 @@ export const lesson73: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u7-volume-problems-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a cylindrical storage tank with radius $r = 3$ m and height $h = 7$ m. What is its volume?",
+          figure: solidFigure({
+            shape: "cylinder",
+            dims: { r: "$r = 3$ m", h: "$h = 7$ m" },
+            caption: "$V = \\pi r^2 h$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Volume ($\\pi$ m³)", answer: 63 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Cylinder volume",
+                statement: "$V = \\pi r^2 h$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$V = \\pi(3^2)(7) = \\pi(9)(7) = 63\\pi$ m³.",
+                working: "9 \\times 7 = 63",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "63\\pi\\text{ m}^3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$63\\pi$ m³",
+            commonErrors: [
+              "Using $2\\pi rh$ (lateral surface area) instead of volume.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -559,6 +721,26 @@ export const lesson73: Lesson = {
           },
           {
             heading: "Estimation techniques",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Estimating with $\\pi$",
+                  columns: [
+                    "Quantity",
+                    "$\\pi \\approx 3$",
+                    "$\\pi \\approx 3.14$",
+                  ],
+                  rows: [
+                    ["Circle area $r = 10$", "$300$", "$314$"],
+                    ["Circumference $r = 10$", "$60$", "$62.8$"],
+                    ["Sphere volume $r = 5$", "$500$", "$523.6$"],
+                  ],
+                },
+              ],
+              caption:
+                "Use $\\pi \\approx 3$ for quick estimates; $3.14$ for precision.",
+            },
             body: "Use $\\pi \\approx 3$ for quick estimates: circle area $\\approx 3r^2$, circumference $\\approx 6r$. For more precise answers, use $\\pi \\approx 3.14$. Round intermediate values to avoid rounding errors; round only the final answer.",
           },
           {
@@ -583,6 +765,11 @@ export const lesson73: Lesson = {
         workedExample: {
           problem:
             "Estimate the volume of a sphere with radius $10$ cm using $\\pi \\approx 3$.",
+          figure: solidFigure({
+            shape: "sphere",
+            dims: { r: "$r = 10$ cm" },
+            caption: "$V \\approx \\frac{4}{3}(3)(10^3) = 4000$ cm³.",
+          }),
           solution: "$V \\approx \\frac{4}{3}(3)(1000) = 4000$ cm³.",
         },
       },
@@ -792,6 +979,55 @@ export const lesson73: Lesson = {
               "(a) $500$ m³ (b) $48\\pi$ cm³ (c) $108\\pi$ m³ (d) Cube larger by $95.22$ cm³",
             commonErrors: [
               "In (d), comparing surface areas instead of volumes.",
+            ],
+          },
+        },
+        {
+          id: "m7-u7-geometry-modeling-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a spherical water tank with radius $r = 4$ m. Estimate its volume using $\\pi \\approx 3$.",
+          figure: solidFigure({
+            shape: "sphere",
+            dims: { r: "$r = 4$ m" },
+            caption: "Estimate with $\\pi \\approx 3$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Estimated volume (m³)", answer: 256 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Sphere volume",
+                statement: "$V = \\frac{4}{3}\\pi r^3$.",
+              },
+              {
+                kind: "skill",
+                name: "Estimation",
+                statement: "Use $\\pi \\approx 3$ for a quick estimate.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$V \\approx \\frac{4}{3}(3)(4^3) = 4 \\times 64 = 256$ m³.",
+                working: "\\frac{4}{3} \\times 3 = 4;\\ 4 \\times 64 = 256",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the estimate.",
+                working: "256\\text{ m}^3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$256$ m³",
+            commonErrors: [
+              "Using $r^2$ instead of $r^3$.",
+              "Forgetting that $\\frac{4}{3} \\times 3 = 4$ (not $\\frac{4}{3}$).",
             ],
           },
         },

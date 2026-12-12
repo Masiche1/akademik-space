@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  controlAccount,
+  journal,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "cieiacct-u3-lesson-3-3",
@@ -55,6 +61,30 @@ export const lesson33: Lesson = {
           {
             heading: "FIFO",
             body: "List purchases chronologically. The units remaining in closing inventory are taken from the MOST RECENT purchases. Older purchases are deemed sold first. FIFO usually gives higher inventory value and lower cost of sales in rising prices.",
+            figure: compareTables(
+              {
+                title: "FIFO — remaining stock = most recent purchases",
+                columns: ["Layer", "Units", "Price", "In closing inv?"],
+                rows: [
+                  ["Opening", "100", "10", "Sold first"],
+                  ["Purchase 1", "200", "12", "Sold first"],
+                  ["Purchase 2", "150", "14", "Remaining"],
+                ],
+              },
+              {
+                title: "AVCO — everything at average cost",
+                columns: ["Step", "Calculation"],
+                rows: [
+                  ["Total cost", "100×10 + 200×12 + 150×14 = 5 500"],
+                  ["Total units", "450"],
+                  ["Average cost", "5 500 ÷ 450 = 12.22"],
+                ],
+              },
+              {
+                caption:
+                  "Same stock, different valuation — FIFO uses latest prices, AVCO uses the average.",
+              },
+            ),
           },
           {
             heading: "AVCO",
@@ -185,6 +215,19 @@ export const lesson33: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Opening inventory 50 units @ \\$8. Purchases: 100 @ \\$10, 80 @ \\$12. 120 units sold. Calculate closing inventory value using FIFO.",
+          figure: acctTable(
+            ["Layer", "Units", "Price", "Sold?", "Remaining?"],
+            [
+              ["Opening inventory", "50", "$8", "Yes (first)", "—"],
+              ["Purchase 1", "100", "$10", "Yes (next 70)", "30 left"],
+              ["Purchase 2", "80", "$12", "No", "All 80 remain"],
+            ],
+            {
+              title: "FIFO layers — 120 sold of 230 total",
+              caption:
+                "FIFO sells oldest first: all opening + 70 of purchase 1 gone.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -231,6 +274,17 @@ export const lesson33: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Using the same data (opening 50 @ \\$8; purchases 100 @ \\$10, 80 @ \\$12; 120 sold), calculate closing inventory using AVCO.",
+          figure: acctTable(
+            ["Step", "Value"],
+            [
+              ["Opening 50 × $8", "$400"],
+              ["Purchase 1: 100 × $10", "$1 000"],
+              ["Purchase 2: 80 × $12", "$960"],
+              ["Total cost ÷ 230 units", "avg $10.26"],
+              ["110 units remain × avg", "?"],
+            ],
+            { title: "AVCO — all units at average cost", strongRows: [4] },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -441,7 +495,8 @@ export const lesson33: Lesson = {
               },
               {
                 part: "a",
-                reasoning: "FIFO: 200 units all from latest @ \\$14 = \\$2,800.",
+                reasoning:
+                  "FIFO: 200 units all from latest @ \\$14 = \\$2,800.",
                 working: "200 * 14 = 2800",
                 marks: 1,
                 markCode: "M",
@@ -643,8 +698,7 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Closing inventory = 250 − 120 = 130 units.",
+                reasoning: "Closing inventory = 250 − 120 = 130 units.",
                 working: "50 + 100 + 100 - 120 = 130",
                 marks: 1,
                 markCode: "M",
@@ -718,7 +772,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "Matches physical flow of goods exactly" },
               {
                 id: "d",
-                text: "Smooths out the effect of price fluctuations"
+                text: "Smooths out the effect of price fluctuations",
               },
             ],
             correctChoiceId: "d",
@@ -805,10 +859,38 @@ export const lesson33: Lesson = {
           {
             heading: "Periodic inventory",
             body: "Inventory is counted physically at period end only. Purchases are recorded in total; cost of sales is calculated at year end: opening inventory + purchases − closing inventory. Simple but stock levels unknown during the year.",
+            figure: acctTable(
+              ["Step", "When"],
+              [
+                ["Record purchases in total", "Throughout the year"],
+                ["Count inventory physically", "Year end only"],
+                [
+                  "CoS = opening inv + purchases − closing inv",
+                  "Year end calculation",
+                ],
+              ],
+              {
+                title: "Periodic system",
+                caption: "Stock on hand is unknown between counts.",
+              },
+            ),
           },
           {
             heading: "Perpetual inventory",
             body: "Records are updated continuously — every receipt and issue is entered immediately. The inventory account always shows current stock value. Requires more administration but enables better control and detects losses quickly.",
+            figure: acctTable(
+              ["Event", "Book entry"],
+              [
+                ["Goods received", "Dr Inventory / Cr Supplier — immediately"],
+                ["Goods sold", "Dr Cost of sales / Cr Inventory — immediately"],
+                ["Stock check", "Inventory account always current"],
+              ],
+              {
+                title: "Perpetual system",
+                caption:
+                  "Every movement hits the inventory ledger account at once.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -1406,7 +1488,7 @@ export const lesson33: Lesson = {
               { id: "a", text: "Ignored until the stocktake" },
               {
                 id: "b",
-                text: "Updated with every receipt and issue of stock"
+                text: "Updated with every receipt and issue of stock",
               },
               { id: "c", text: "Only totalled at year end" },
               { id: "d", text: "Replaced by the purchases account" },
@@ -1453,15 +1535,13 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Goods available = 10,000 + 45,000 = \\$55,000.",
+                reasoning: "Goods available = 10,000 + 45,000 = \\$55,000.",
                 working: "10000 + 45000 = 55000",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Closing inventory = goods available − CoS.",
+                reasoning: "Closing inventory = goods available − CoS.",
                 working: "55000 - 40000",
                 marks: 1,
                 markCode: "M",
@@ -1536,10 +1616,30 @@ export const lesson33: Lesson = {
           {
             heading: "Accruals",
             body: "An **accrual** is an expense incurred but not yet paid (e.g. electricity used in December, paid in January). Adjustments: Dr expense account, Cr accrued expense (liability) — or directly adjust the expense. In the trial balance the expense is understated and liabilities understated.",
+            figure: journal(
+              [
+                ["31 Dec", "Accrued electricity", "500", ""],
+                ["31 Dec", "Electricity a/c", "", "500"],
+              ],
+              {
+                title: "Accrued expense adjustment",
+                caption: "Expense used but unpaid → Dr expense, Cr liability.",
+              },
+            ),
           },
           {
             heading: "Prepayments",
             body: "A **prepayment** is an expense paid in advance (e.g. insurance paid for 12 months but only 3 months used). The unused portion is a current asset. Adjustments: Dr prepayment (asset), Cr expense — reducing the expense to the amount used.",
+            figure: journal(
+              [
+                ["31 Dec", "Prepaid insurance", "800", ""],
+                ["31 Dec", "Insurance a/c", "", "800"],
+              ],
+              {
+                title: "Prepaid expense adjustment",
+                caption: "Paid but unused → Dr asset, Cr expense.",
+              },
+            ),
           },
           {
             heading: "Revenue side",
@@ -1649,7 +1749,8 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Dr electricity expense \\$900 (recognise the cost).",
+                reasoning:
+                  "Dr electricity expense \\$900 (recognise the cost).",
                 marks: 1,
                 markCode: "M",
               },
@@ -1745,7 +1846,8 @@ export const lesson33: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Prepayment \\$3,000; rent expense reduced by \\$3,000.",
+            finalAnswer:
+              "Prepayment \\$3,000; rent expense reduced by \\$3,000.",
           },
         },
         {
@@ -1790,6 +1892,31 @@ export const lesson33: Lesson = {
           difficulty: "core",
           totalMarks: 4,
           stem: "At year end: rent paid \\$18,000 covering 12 months but only 10 months relate to this year; electricity accrued \\$600; insurance paid \\$3,000 covering 15 months with 3 months relating to next year. Calculate the adjusted rent expense and insurance expense.",
+          figure: compareTables(
+            {
+              title: "Rent — prepaid portion",
+              columns: ["Step", "$"],
+              rows: [
+                ["Paid (12 months)", "18 000"],
+                ["Belongs to this year (10/12)", "15 000"],
+                ["Prepayment (next year)", "3 000"],
+              ],
+            },
+            {
+              title: "Insurance — prepaid portion",
+              columns: ["Step", "$"],
+              rows: [
+                ["Paid (15 months)", "3 000"],
+                ["Per month", "200"],
+                ["Used this year (12 months)", "2 400"],
+                ["Prepayment (3 months)", "600"],
+              ],
+            },
+            {
+              caption:
+                "Prepayments: only the months used this year stay in expenses.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -2040,7 +2167,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "An expense paid in advance for next year" },
               {
                 id: "d",
-                text: "An expense incurred but not yet paid at period end"
+                text: "An expense incurred but not yet paid at period end",
               },
             ],
             correctChoiceId: "d",
@@ -2088,8 +2215,7 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Expense for 9 months = 2,400 × 9/12 = \\$1,800.",
+                reasoning: "Expense for 9 months = 2,400 × 9/12 = \\$1,800.",
                 working: "2400 × 9/12 = 1800",
                 marks: 1,
                 markCode: "M",
@@ -2265,6 +2391,80 @@ export const lesson33: Lesson = {
             ],
           },
         },
+        {
+          id: "cieiacct-u3-adjustments-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Insurance paid \\$2,400 covers 12 months; only 8 months relate to this year. Calculate the insurance expense for the year and the prepayment.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Rates of \\$900 were incurred but not paid at year end. State the adjusting journal entry.",
+              marks: 2,
+            },
+          ],
+          stem: "A business prepares its year-end statement of financial position adjustments.",
+          figure: compareTables(
+            {
+              title: "Insurance — 12 months paid, 8 used",
+              columns: ["Period", "$"],
+              rows: [
+                ["Paid", "2 400"],
+                ["Per month", "200"],
+                ["Used this year (8 months)", "?"],
+                ["Prepayment (4 months)", "?"],
+              ],
+            },
+            {
+              title: "Rates — incurred, unpaid",
+              columns: ["Step", "Entry"],
+              rows: [
+                ["Expense side", "Dr Rates expense $900"],
+                ["Liability side", "Cr Accrued rates $900"],
+              ],
+            },
+            { caption: "Part (a) is a prepayment — part (b) is an accrual." },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Adjustments",
+                statement:
+                  "Prepayments: Dr prepayment / Cr expense. Accruals: Dr expense / Cr accrued liability.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Monthly = 2,400 ÷ 12 = \\$200. Expense = 8 × 200 = \\$1,600; prepayment = 4 × 200 = \\$800.",
+                working: "2400/12=200; 8×200=1600; 4×200=800",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Dr rates expense \\$900 / Cr accrued rates (liability) \\$900 — expense used but not yet paid.",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Expense \\$1,600; prepayment \\$800. (b) Dr rates \\$900 / Cr accrued rates \\$900.",
+            commonErrors: [
+              "Using 4 months as the expense instead of 8 — the majority of the year is used.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -2281,10 +2481,38 @@ export const lesson33: Lesson = {
           {
             heading: "Straight line",
             body: "Depreciation = (cost − residual value) ÷ useful life. Equal charge each year. Simple and common for IGCSE.",
+            figure: acctTable(
+              ["Year", "Charge", "Accumulated", "Book value"],
+              [
+                ["1", "3 000", "3 000", "12 000"],
+                ["2", "3 000", "6 000", "9 000"],
+                ["3", "3 000", "9 000", "6 000"],
+                ["4", "3 000", "12 000", "3 000"],
+              ],
+              {
+                title:
+                  "Straight line — cost \\$15 000, residual \\$3 000, 4 years",
+                caption:
+                  "Equal charge each year; book value falls steadily to residual.",
+              },
+            ),
           },
           {
             heading: "Reducing balance",
             body: "Depreciation = (book value at start of year) × rate%. Higher charges early, lower later. The asset never falls below residual value.",
+            figure: acctTable(
+              ["Year", "Opening BV", "Rate", "Charge", "Closing BV"],
+              [
+                ["1", "15 000", "20%", "3 000", "12 000"],
+                ["2", "12 000", "20%", "2 400", "9 600"],
+                ["3", "9 600", "20%", "1 920", "7 680"],
+              ],
+              {
+                title: "Reducing balance — \\$15 000 at 20% p.a.",
+                caption:
+                  "Each charge is % of the shrinking book value — front-loaded.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -2351,6 +2579,17 @@ export const lesson33: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "A machine costs \\$8,000, residual value \\$1,000, useful life 5 years. Calculate annual straight-line depreciation.",
+          figure: acctTable(
+            ["Component", "$"],
+            [
+              ["Cost", "8 000"],
+              ["− Residual value", "1 000"],
+              ["= Depreciable amount", "7 000"],
+              ["÷ Useful life (years)", "5"],
+              ["= Annual depreciation", "?"],
+            ],
+            { title: "Straight-line depreciation", strongRows: [4] },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Annual depreciation", answer: 1400, unit: "$" }],
@@ -2792,7 +3031,7 @@ export const lesson33: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "(Cost − residual value) ÷ useful life"
+                text: "(Cost − residual value) ÷ useful life",
               },
               { id: "b", text: "Book value × depreciation rate" },
               { id: "c", text: "Cost ÷ number of units produced" },
@@ -2811,8 +3050,7 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Straight line charges an equal amount each year.",
+                reasoning: "Straight line charges an equal amount each year.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2942,8 +3180,7 @@ export const lesson33: Lesson = {
               {
                 kind: "formula",
                 name: "Book value",
-                statement:
-                  "Book value = cost − accumulated depreciation.",
+                statement: "Book value = cost − accumulated depreciation.",
               },
             ],
             steps: [
@@ -3033,10 +3270,32 @@ export const lesson33: Lesson = {
           {
             heading: "Irrecoverable debts",
             body: "An **irrecoverable debt** is a debt that will never be paid — written off completely. Journal: Dr irrecoverable debts (expense), Cr debtor's account. It reduces both the asset (receivables) and profit.",
+            figure: journal(
+              [
+                ["—", "Irrecoverable debts", "400", ""],
+                ["—", "R. Singh (debtor)", "", "400"],
+              ],
+              {
+                title: "Write-off journal",
+                caption:
+                  "Expense up, receivable down — a specific debtor is removed.",
+              },
+            ),
           },
           {
             heading: "Allowance for doubtful debts",
             body: "An **allowance** is an estimate of debts unlikely to be paid — made BEFORE they become irrecoverable (prudence concept). It's not a specific debtor; it's a general provision. Journal: Dr allowance expense (P&L), Cr allowance for doubtful debts (contra-asset).",
+            figure: journal(
+              [
+                ["—", "Allowance for doubtful debts exp.", "600", ""],
+                ["—", "Allowance for doubtful debts", "", "600"],
+              ],
+              {
+                title: "Provision journal",
+                caption:
+                  "A general estimate — reduces trade receivables without naming a debtor.",
+              },
+            ),
           },
           {
             heading: "Adjusting the allowance",
@@ -3558,13 +3817,22 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Debit allowance for doubtful debts, credit the debtor" },
+              {
+                id: "a",
+                text: "Debit allowance for doubtful debts, credit the debtor",
+              },
               {
                 id: "b",
-                text: "Debit irrecoverable debts, credit the debtor's account"
+                text: "Debit irrecoverable debts, credit the debtor's account",
               },
-              { id: "c", text: "Debit sales returns, credit the debtor's account" },
-              { id: "d", text: "Debit the debtor's account, credit irrecoverable debts" },
+              {
+                id: "c",
+                text: "Debit sales returns, credit the debtor's account",
+              },
+              {
+                id: "d",
+                text: "Debit the debtor's account, credit irrecoverable debts",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -3602,7 +3870,8 @@ export const lesson33: Lesson = {
               {
                 kind: "formula",
                 name: "Allowance",
-                statement: "Required allowance = percentage × trade receivables.",
+                statement:
+                  "Required allowance = percentage × trade receivables.",
               },
             ],
             steps: [
@@ -3709,7 +3978,7 @@ export const lesson33: Lesson = {
               { id: "c", text: "A liability owed to suppliers" },
               {
                 id: "d",
-                text: "A general provision against specific debtors, shown as a deduction from receivables"
+                text: "A general provision against specific debtors, shown as a deduction from receivables",
               },
             ],
             correctChoiceId: "d",

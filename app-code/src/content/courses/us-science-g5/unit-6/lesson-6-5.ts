@@ -33,7 +33,10 @@ export const lesson65: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Earth history", statement: "Fossils + layers + rocks + selection = all skills." },
+          {
+            name: "Earth history",
+            statement: "Fossils + layers + rocks + selection = all skills.",
+          },
         ],
         workedExample: {
           problem: "Use all Earth's history skills.",
@@ -47,47 +50,45 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "Earth's history skills include...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only fossils"
-                    },
-                    {
-                              "id": "b",
-                              "text": "fossils, layers, rocks, natural selection"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only rocks"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only selection"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only fossils",
+              },
+              {
+                id: "b",
+                text: "fossils, layers, rocks, natural selection",
+              },
+              {
+                id: "c",
+                text: "only rocks",
+              },
+              {
+                id: "d",
+                text: "only selection",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All skills."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All skills.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "fossils, layers, rocks, natural selection",
-          "commonErrors": [
-                    "Lists one skill."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All skills.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All skills.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "fossils, layers, rocks, natural selection",
+            commonErrors: ["Lists one skill."],
+          },
         },
         {
           id: "sci5-u6-earth-history-review-q2",
@@ -95,46 +96,34 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "Describe a fossil, name Earth's layers, classify a rock, and explain natural selection.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "All Earth history",
-                                                  "All four skills."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "All Earth history",
-                                                  "All four skills."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Does all four.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Fossil: preserved remains; Layers: crust/mantle/core; Rock: igneous; Selection: best adapted survive.'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [["skill", "All Earth history", "All four skills."]],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [["skill", "All Earth history", "All four skills."]],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Does all four.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Fossil: preserved remains; Layers: crust/mantle/core; Rock: igneous; Selection: best adapted survive.'**",
+            ],
+          },
         },
         {
           id: "sci5-u6-earth-history-review-q3",
@@ -142,287 +131,285 @@ export const lesson65: Lesson = {
           totalMarks: 1,
           stem: "Understanding Earth's history helps us...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only memorize"
-                    },
-                    {
-                              "id": "b",
-                              "text": "understand how Earth and life evolved"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only test"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nothing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only memorize",
+              },
+              {
+                id: "b",
+                text: "understand how Earth and life evolved",
+              },
+              {
+                id: "c",
+                text: "only test",
+              },
+              {
+                id: "d",
+                text: "nothing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Understand evolution."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Understand evolution.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "understand how Earth and life evolved",
-          "commonErrors": [
-                    "Thinks it's useless."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Understand evolution.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Understand evolution.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "understand how Earth and life evolved",
+            commonErrors: ["Thinks it's useless."],
+          },
         },
         {
           id: "sci5-u6-earth-history-review-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Fossil\" mean?",
+          stem: 'What does the word "Fossil" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Earth level."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Preserved remains."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Solid material."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Natural substance."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Earth level.",
+              },
+              {
+                id: "b",
+                text: "Preserved remains.",
+              },
+              {
+                id: "c",
+                text: "Solid material.",
+              },
+              {
+                id: "d",
+                text: "Natural substance.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Fossil\" means Preserved remains."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Fossil\" means Preserved remains.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Fossil** = Preserved remains.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Fossil" means Preserved remains.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Fossil" means Preserved remains.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Fossil** = Preserved remains.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u6-earth-history-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Layer\" mean?",
+          stem: 'What does the word "Layer" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Solid material."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Natural substance."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Survival of best."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Earth level."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Solid material.",
+              },
+              {
+                id: "b",
+                text: "Natural substance.",
+              },
+              {
+                id: "c",
+                text: "Survival of best.",
+              },
+              {
+                id: "d",
+                text: "Earth level.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Layer\" means Earth level."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Layer\" means Earth level.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Layer** = Earth level.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Layer" means Earth level.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Layer" means Earth level.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Layer** = Earth level.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u6-earth-history-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Rock\" mean?",
+          stem: 'What does the word "Rock" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Natural substance."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Solid material."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Survival of best."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Helpful feature."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Natural substance.",
+              },
+              {
+                id: "b",
+                text: "Solid material.",
+              },
+              {
+                id: "c",
+                text: "Survival of best.",
+              },
+              {
+                id: "d",
+                text: "Helpful feature.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Rock\" means Solid material."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Rock\" means Solid material.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Rock** = Solid material.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Rock" means Solid material.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Rock" means Solid material.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Rock** = Solid material.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u6-earth-history-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Mineral\" mean?",
+          stem: 'What does the word "Mineral" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Survival of best."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Helpful feature."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Change over time."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Natural substance."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Survival of best.",
+              },
+              {
+                id: "b",
+                text: "Helpful feature.",
+              },
+              {
+                id: "c",
+                text: "Change over time.",
+              },
+              {
+                id: "d",
+                text: "Natural substance.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Mineral\" means Natural substance."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Mineral\" means Natural substance.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Mineral** = Natural substance.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Mineral" means Natural substance.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Mineral" means Natural substance.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Mineral** = Natural substance.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u6-earth-history-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Natural selection\" mean?",
+          stem: 'What does the word "Natural selection" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Helpful feature."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Survival of best."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Change over time."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Proof."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Helpful feature.",
+              },
+              {
+                id: "b",
+                text: "Survival of best.",
+              },
+              {
+                id: "c",
+                text: "Change over time.",
+              },
+              {
+                id: "d",
+                text: "Proof.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Natural selection\" means Survival of best."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Natural selection\" means Survival of best.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Natural selection** = Survival of best.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Natural selection" means Survival of best.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Natural selection" means Survival of best.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Natural selection** = Survival of best.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

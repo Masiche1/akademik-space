@@ -7,18 +7,36 @@ export const lesson92: Lesson = {
   goal: "I CAN listen actively, take useful notes and respond accurately to spoken information.",
   standards: ["0861 Listening: comprehension and response"],
   vocabulary: [
-    { term: "Active listening", definition: "Fully concentrating on what is being said — not just hearing." },
-    { term: "Note-taking", definition: "Recording key information while listening." },
+    {
+      term: "Active listening",
+      definition:
+        "Fully concentrating on what is being said — not just hearing.",
+    },
+    {
+      term: "Note-taking",
+      definition: "Recording key information while listening.",
+    },
     { term: "Main idea", definition: "The central point of a spoken text." },
-    { term: "Supporting detail", definition: "Facts, examples or explanations that back up the main idea." },
-    { term: "Speaker's purpose", definition: "Why the speaker is communicating — inform, persuade, entertain." },
-    { term: "Inference", definition: "Reading between the lines — what is implied but not stated." },
+    {
+      term: "Supporting detail",
+      definition: "Facts, examples or explanations that back up the main idea.",
+    },
+    {
+      term: "Speaker's purpose",
+      definition:
+        "Why the speaker is communicating — inform, persuade, entertain.",
+    },
+    {
+      term: "Inference",
+      definition: "Reading between the lines — what is implied but not stated.",
+    },
   ],
   concepts: [
     {
       id: "cile-u9-active-listening",
       title: "Active listening",
-      skill: "Identify main ideas, supporting details, speaker's purpose and implied meanings in spoken texts.",
+      skill:
+        "Identify main ideas, supporting details, speaker's purpose and implied meanings in spoken texts.",
       lesson: {
         sections: [
           {
@@ -35,11 +53,17 @@ export const lesson92: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Listening formula", statement: "Focus → predict → question → connect → summarise = active listening." },
+          {
+            name: "Listening formula",
+            statement:
+              "Focus → predict → question → connect → summarise = active listening.",
+          },
         ],
         workedExample: {
-          problem: "Speaker: 'Well, that was certainly an ambitious plan.' Tone suggests doubt. What is the implied meaning?",
-          solution: "The speaker is sceptical — 'ambitious' and the hesitant 'well' suggest they doubt the plan will succeed. Implied meaning differs from literal words.",
+          problem:
+            "Speaker: 'Well, that was certainly an ambitious plan.' Tone suggests doubt. What is the implied meaning?",
+          solution:
+            "The speaker is sceptical — 'ambitious' and the hesitant 'well' suggest they doubt the plan will succeed. Implied meaning differs from literal words.",
         },
       },
       questions: [
@@ -60,13 +84,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Active listening", statement: "Full concentration and engagement with spoken content." },
+              {
+                kind: "definition",
+                name: "Active listening",
+                statement:
+                  "Full concentration and engagement with spoken content.",
+              },
             ],
             steps: [
-              { reasoning: "Active listening = engaged processing, not passive hearing.", working: "\\text{engaged}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Active listening = engaged processing, not passive hearing.",
+                working: "\\text{engaged}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Fully concentrating on what is being said",
-            commonErrors: ["Choosing (a) — hearing without processing is passive listening."],
+            commonErrors: [
+              "Choosing (a) — hearing without processing is passive listening.",
+            ],
           },
         },
         {
@@ -77,14 +114,33 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inference", statement: "Implied meaning often differs from literal words — tone and context matter." },
+              {
+                kind: "skill",
+                name: "Inference",
+                statement:
+                  "Implied meaning often differs from literal words — tone and context matter.",
+              },
             ],
             steps: [
-              { reasoning: "'Certainly' and 'ambitious' suggest the speaker doubts feasibility.", working: "\\text{doubt}", marks: 1, markCode: "AO2" },
-              { reasoning: "Likely implied meaning: the plan seems unrealistic or unlikely to succeed.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "'Certainly' and 'ambitious' suggest the speaker doubts feasibility.",
+                working: "\\text{doubt}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Likely implied meaning: the plan seems unrealistic or unlikely to succeed.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The speaker is expressing scepticism — the plan seems too ambitious or unrealistic. 'Certainly' is often used ironically to signal doubt.",
-            commonErrors: ["Taking 'ambitious' literally as praise — the tone suggests the opposite."],
+            finalAnswer:
+              "The speaker is expressing scepticism — the plan seems too ambitious or unrealistic. 'Certainly' is often used ironically to signal doubt.",
+            commonErrors: [
+              "Taking 'ambitious' literally as praise — the tone suggests the opposite.",
+            ],
           },
         },
         {
@@ -95,16 +151,44 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Note-taking", statement: "Capture main ideas and key details, not everything verbatim." },
+              {
+                kind: "skill",
+                name: "Note-taking",
+                statement:
+                  "Capture main ideas and key details, not everything verbatim.",
+              },
             ],
             steps: [
-              { reasoning: "Main idea: speaker rejects the 'too late' argument — action is still possible.", working: "\\text{main idea}", marks: 1, markCode: "AO2" },
-              { reasoning: "Note-taking: write the main point briefly, then add supporting details as they come.", marks: 1, markCode: "AO2" },
-              { reasoning: "Don't write every word — use keywords and symbols.", working: "\\text{keywords}", marks: 1, markCode: "AO2" },
-              { reasoning: "Organise notes by main point for easy review.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Main idea: speaker rejects the 'too late' argument — action is still possible.",
+                working: "\\text{main idea}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Note-taking: write the main point briefly, then add supporting details as they come.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Don't write every word — use keywords and symbols.",
+                working: "\\text{keywords}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Organise notes by main point for easy review.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Main idea: action on climate change is still worthwhile. Notes: 'Climate change — NOT too late; action needed' + supporting details as keywords.",
-            commonErrors: ["Writing verbatim — notes should capture meaning, not transcribe."],
+            finalAnswer:
+              "Main idea: action on climate change is still worthwhile. Notes: 'Climate change — NOT too late; action needed' + supporting details as keywords.",
+            commonErrors: [
+              "Writing verbatim — notes should capture meaning, not transcribe.",
+            ],
           },
         },
         {
@@ -113,39 +197,145 @@ export const lesson92: Lesson = {
           totalMarks: 9,
           stem: "You are listening to a 2-minute spoken text and need to respond to questions.",
           parts: [
-            { label: "a", prompt: "State the speaker's main purpose (inform/persuade/entertain/instruct).", marks: 2 },
-            { label: "b", prompt: "Identify two supporting details you heard.", marks: 2 },
-            { label: "c", prompt: "Identify one implied meaning (what was suggested but not stated).", marks: 2 },
-            { label: "d", prompt: "Explain how note-taking would help you answer questions accurately.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "State the speaker's main purpose (inform/persuade/entertain/instruct).",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Identify two supporting details you heard.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Identify one implied meaning (what was suggested but not stated).",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain how note-taking would help you answer questions accurately.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening comprehension", statement: "Purpose + details + inference = full comprehension." },
+              {
+                kind: "skill",
+                name: "Listening comprehension",
+                statement:
+                  "Purpose + details + inference = full comprehension.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Purpose correctly identified with justification.", working: "\\text{purpose}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Justification is accurate.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Two accurate details identified.", working: "\\text{details}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Details are relevant.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Implied meaning identified accurately.", working: "\\text{inference}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Evidence from tone/context given.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Note-taking benefits explained.", working: "\\text{notes}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Links to accuracy.", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Clear explanation.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Purpose correctly identified with justification.",
+                working: "\\text{purpose}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Justification is accurate.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Two accurate details identified.",
+                working: "\\text{details}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Details are relevant.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Implied meaning identified accurately.",
+                working: "\\text{inference}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Evidence from tone/context given.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "Note-taking benefits explained.",
+                working: "\\text{notes}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Links to accuracy.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Clear explanation.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) purpose + justification (b) two details (c) inference + evidence (d) note-taking explanation",
+            finalAnswer:
+              "(a) purpose + justification (b) two details (c) inference + evidence (d) note-taking explanation",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Purpose identified accurately.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Purpose identified accurately.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two accurate details.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two accurate details.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Inference with evidence.", part: "c" },
-              { level: "Level 1", marks: "0", descriptor: "Literal only.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Note-taking convincingly explained.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Inference with evidence.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Literal only.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Note-taking convincingly explained.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (c) stating the literal meaning instead of the implied meaning."],
+            commonErrors: [
+              "In (c) stating the literal meaning instead of the implied meaning.",
+            ],
           },
         },
         {
@@ -165,13 +355,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Active listening", statement: "Focus, predict, question, connect, summarise — engaged processing." },
+              {
+                kind: "definition",
+                name: "Active listening",
+                statement:
+                  "Focus, predict, question, connect, summarise — engaged processing.",
+              },
             ],
             steps: [
-              { reasoning: "Predicting what comes next is one of the five active-listening strategies.", working: "\\text{predict}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Predicting what comes next is one of the five active-listening strategies.",
+                working: "\\text{predict}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Predicting what the speaker will say next",
-            commonErrors: ["Choosing (a) — waiting to speak is passive, not active."],
+            commonErrors: [
+              "Choosing (a) — waiting to speak is passive, not active.",
+            ],
           },
         },
         {
@@ -191,13 +394,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Purpose", statement: "Inform (facts), persuade (opinions), entertain (stories), instruct (directions)." },
+              {
+                kind: "definition",
+                name: "Purpose",
+                statement:
+                  "Inform (facts), persuade (opinions), entertain (stories), instruct (directions).",
+              },
             ],
             steps: [
-              { reasoning: "'We must act' and emotional appeals aim to change the audience's view — persuasion.", working: "\\text{persuade}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "'We must act' and emotional appeals aim to change the audience's view — persuasion.",
+                working: "\\text{persuade}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(b)** To persuade",
-            commonErrors: ["Choosing (c) — there are no step-by-step directions given."],
+            commonErrors: [
+              "Choosing (c) — there are no step-by-step directions given.",
+            ],
           },
         },
         {
@@ -217,10 +433,20 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Main idea", statement: "The central, most important point of the text." },
+              {
+                kind: "definition",
+                name: "Main idea",
+                statement: "The central, most important point of the text.",
+              },
             ],
             steps: [
-              { reasoning: "The main idea is the big point; details support it.", working: "\\text{central}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The main idea is the big point; details support it.",
+                working: "\\text{central}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** The single most important point",
             commonErrors: ["Choosing (a) — details are not the main idea."],
@@ -243,13 +469,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Supporting detail", statement: "Facts, examples or explanations that back up the main idea." },
+              {
+                kind: "definition",
+                name: "Supporting detail",
+                statement:
+                  "Facts, examples or explanations that back up the main idea.",
+              },
             ],
             steps: [
-              { reasoning: "An example backs up a claim — it supports rather than states the main idea.", working: "\\text{example}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "An example backs up a claim — it supports rather than states the main idea.",
+                working: "\\text{example}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(d)** An example the speaker gives",
-            commonErrors: ["Choosing (b) — the central claim IS the main idea."],
+            commonErrors: [
+              "Choosing (b) — the central claim IS the main idea.",
+            ],
           },
         },
         {
@@ -269,10 +508,21 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tone", statement: "The speaker's attitude — formal, serious, humorous, sarcastic." },
+              {
+                kind: "definition",
+                name: "Tone",
+                statement:
+                  "The speaker's attitude — formal, serious, humorous, sarcastic.",
+              },
             ],
             steps: [
-              { reasoning: "Tone conveys attitude, not volume, speed or accent.", working: "\\text{attitude}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Tone conveys attitude, not volume, speed or accent.",
+                working: "\\text{attitude}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(d)** Their attitude towards the subject",
             commonErrors: ["Choosing (a) — volume is delivery, not tone."],
@@ -289,11 +539,21 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening strategies", statement: "Focus, predict, question, connect, summarise = 5 strategies." },
+              {
+                kind: "skill",
+                name: "Listening strategies",
+                statement:
+                  "Focus, predict, question, connect, summarise = 5 strategies.",
+              },
             ],
             steps: [
               { reasoning: "Total strategies = 5.", marks: 1, markCode: "AO1" },
-              { reasoning: "Unused = 5 - 3 = 2.", working: "5-3=2", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Unused = 5 - 3 = 2.",
+                working: "5-3=2",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Answering 3 — that counts the used strategies."],
@@ -313,15 +573,41 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Exam timing", statement: "Divide total time by number of questions for average time each." },
+              {
+                kind: "skill",
+                name: "Exam timing",
+                statement:
+                  "Divide total time by number of questions for average time each.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Four purposes: inform, persuade, entertain, instruct.", working: "\\text{4}", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "6 x 60 = 360 seconds total.", working: "6 \\times 60 = 360", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "360 / 4 = 90 seconds per question.", working: "360 \\div 4 = 90", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning:
+                  "Four purposes: inform, persuade, entertain, instruct.",
+                working: "\\text{4}",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "6 x 60 = 360 seconds total.",
+                working: "6 \\times 60 = 360",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "360 / 4 = 90 seconds per question.",
+                working: "360 \\div 4 = 90",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 4 (b) 90 s",
-            commonErrors: ["Forgetting to convert minutes to seconds for part (b)."],
+            commonErrors: [
+              "Forgetting to convert minutes to seconds for part (b).",
+            ],
           },
         },
         {
@@ -338,16 +624,44 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Mark awareness", statement: "Read the mark allocation — it tells you how much detail is expected." },
+              {
+                kind: "skill",
+                name: "Mark awareness",
+                statement:
+                  "Read the mark allocation — it tells you how much detail is expected.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Extended response carries 3 marks.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Purpose plus inference = 2 + 2 = 4 marks.", working: "2+2=4", marks: 1, markCode: "AO2" },
-              { reasoning: "Check: 2+2+2+3 = 9, matching the total.", working: "2+2+2+3=9", marks: 1, markCode: "AO3" },
-              { reasoning: "Higher marks signal the need for developed answers.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Extended response carries 3 marks.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Purpose plus inference = 2 + 2 = 4 marks.",
+                working: "2+2=4",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Check: 2+2+2+3 = 9, matching the total.",
+                working: "2+2+2+3=9",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Higher marks signal the need for developed answers.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3 (b) 4",
-            commonErrors: ["Assuming equal marks per question — allocations vary."],
+            commonErrors: [
+              "Assuming equal marks per question — allocations vary.",
+            ],
           },
         },
         {
@@ -361,11 +675,25 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Listening formula", statement: "Five strategies in sequence." },
+              {
+                kind: "definition",
+                name: "Listening formula",
+                statement: "Five strategies in sequence.",
+              },
             ],
             steps: [
-              { reasoning: "Count the steps: focus, predict, question, connect, summarise.", working: "\\text{5}", marks: 1, markCode: "AO1" },
-              { reasoning: "There are 5 strategies.", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Count the steps: focus, predict, question, connect, summarise.",
+                working: "\\text{5}",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "There are 5 strategies.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "5",
             commonErrors: ["Answering 4 — missing one of the five steps."],
@@ -379,14 +707,33 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Active vs passive", statement: "Hearing is passive; active listening processes, predicts and summarises." },
+              {
+                kind: "definition",
+                name: "Active vs passive",
+                statement:
+                  "Hearing is passive; active listening processes, predicts and summarises.",
+              },
             ],
             steps: [
-              { reasoning: "Hearing = sound reaches your ears; active listening = full concentration and processing.", working: "\\text{process}", marks: 1, markCode: "AO2" },
-              { reasoning: "Active listening involves predicting, questioning and mentally summarising.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Hearing = sound reaches your ears; active listening = full concentration and processing.",
+                working: "\\text{process}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Active listening involves predicting, questioning and mentally summarising.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Hearing is passive — words reach your ears. Active listening fully concentrates, predicts, questions and summarises what is said.",
-            commonErrors: ["Treating them as the same — the key is engaged processing."],
+            finalAnswer:
+              "Hearing is passive — words reach your ears. Active listening fully concentrates, predicts, questions and summarises what is said.",
+            commonErrors: [
+              "Treating them as the same — the key is engaged processing.",
+            ],
           },
         },
         {
@@ -397,15 +744,39 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inference", statement: "Implied meaning differs from literal words — tone and hesitation signal it." },
+              {
+                kind: "skill",
+                name: "Inference",
+                statement:
+                  "Implied meaning differs from literal words — tone and hesitation signal it.",
+              },
             ],
             steps: [
-              { reasoning: "'Certainly' and the pause before 'interesting' suggest the speaker doubts it was good.", working: "\\text{hesitation}", marks: 1, markCode: "AO2" },
-              { reasoning: "Implied meaning: the speaker is being sarcastic or unimpressed.", marks: 1, markCode: "AO2" },
-              { reasoning: "Tone evidence: flat delivery and 'well' opening signal reluctance.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "'Certainly' and the pause before 'interesting' suggest the speaker doubts it was good.",
+                working: "\\text{hesitation}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Implied meaning: the speaker is being sarcastic or unimpressed.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Tone evidence: flat delivery and 'well' opening signal reluctance.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The speaker is unimpressed or sarcastic — 'certainly' and the hesitation before 'interesting' signal the opposite of literal praise.",
-            commonErrors: ["Taking 'interesting' at face value as genuine praise."],
+            finalAnswer:
+              "The speaker is unimpressed or sarcastic — 'certainly' and the hesitation before 'interesting' signal the opposite of literal praise.",
+            commonErrors: [
+              "Taking 'interesting' at face value as genuine praise.",
+            ],
           },
         },
         {
@@ -416,16 +787,45 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inference from tone", statement: "Mismatch between words and delivery reveals true attitude." },
+              {
+                kind: "skill",
+                name: "Inference from tone",
+                statement:
+                  "Mismatch between words and delivery reveals true attitude.",
+              },
             ],
             steps: [
-              { reasoning: "Inference: the speaker is not genuinely positive — likely disappointed or resigned.", working: "\\text{inference}", marks: 1, markCode: "AO2" },
-              { reasoning: "Evidence 1: flat tone contradicts the word 'successful'.", marks: 1, markCode: "AO2" },
-              { reasoning: "Evidence 2: long pauses suggest reluctance or sadness.", marks: 1, markCode: "AO2" },
-              { reasoning: "Conclusion: implied meaning differs from literal words.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Inference: the speaker is not genuinely positive — likely disappointed or resigned.",
+                working: "\\text{inference}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Evidence 1: flat tone contradicts the word 'successful'.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Evidence 2: long pauses suggest reluctance or sadness.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Conclusion: implied meaning differs from literal words.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The speaker is probably disappointed despite saying 'successful' — the flat tone and pauses contradict the positive words.",
-            commonErrors: ["Accepting 'successful' literally — tone reveals the true attitude."],
+            finalAnswer:
+              "The speaker is probably disappointed despite saying 'successful' — the flat tone and pauses contradict the positive words.",
+            commonErrors: [
+              "Accepting 'successful' literally — tone reveals the true attitude.",
+            ],
           },
         },
       ],
@@ -433,7 +833,8 @@ export const lesson92: Lesson = {
     {
       id: "cile-u9-note-taking",
       title: "Note-taking methods",
-      skill: "Use Cornell notes, mind maps and bullet points to capture spoken information effectively.",
+      skill:
+        "Use Cornell notes, mind maps and bullet points to capture spoken information effectively.",
       lesson: {
         sections: [
           {
@@ -450,11 +851,17 @@ export const lesson92: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Note-taking rule", statement: "Keywords + main ideas + relationships = effective notes. Skip filler and repetition." },
+          {
+            name: "Note-taking rule",
+            statement:
+              "Keywords + main ideas + relationships = effective notes. Skip filler and repetition.",
+          },
         ],
         workedExample: {
-          problem: "Speaker says: 'Well, um, the main thing is that climate change is real, you know, and we need to act now, like, urgently.' Take notes.",
-          solution: "Skip 'um', 'you know', 'like'. Note: 'Climate change real — action needed urgently.'",
+          problem:
+            "Speaker says: 'Well, um, the main thing is that climate change is real, you know, and we need to act now, like, urgently.' Take notes.",
+          solution:
+            "Skip 'um', 'you know', 'like'. Note: 'Climate change real — action needed urgently.'",
         },
       },
       questions: [
@@ -475,13 +882,24 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mind map", statement: "Central idea with branches — visual organisation." },
+              {
+                kind: "definition",
+                name: "Mind map",
+                statement: "Central idea with branches — visual organisation.",
+              },
             ],
             steps: [
-              { reasoning: "Mind maps are radial — centre with branches.", working: "\\text{radial}", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Mind maps are radial — centre with branches.",
+                working: "\\text{radial}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Mind map",
-            commonErrors: ["Choosing (a) — Cornell uses columns, not branches."],
+            commonErrors: [
+              "Choosing (a) — Cornell uses columns, not branches.",
+            ],
           },
         },
         {
@@ -492,14 +910,32 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Note-taking selectivity", statement: "Skip filler, repetition and minor details — capture meaning." },
+              {
+                kind: "technique",
+                name: "Note-taking selectivity",
+                statement:
+                  "Skip filler, repetition and minor details — capture meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Don't record filler: 'um', 'you know', 'like'.", working: "\\text{filler}", marks: 1, markCode: "AO2" },
-              { reasoning: "Don't record repeated or minor details that don't support main ideas.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Don't record filler: 'um', 'you know', 'like'.",
+                working: "\\text{filler}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Don't record repeated or minor details that don't support main ideas.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Don't record filler words ('um', 'you know') or repeated/minor details — focus on main ideas and key facts.",
-            commonErrors: ["Saying 'don't take notes' — the point is selectivity, not abstinence."],
+            finalAnswer:
+              "Don't record filler words ('um', 'you know') or repeated/minor details — focus on main ideas and key facts.",
+            commonErrors: [
+              "Saying 'don't take notes' — the point is selectivity, not abstinence.",
+            ],
           },
         },
         {
@@ -510,16 +946,45 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Method selection", statement: "Different methods suit different content — visual relationships vs factual lists." },
+              {
+                kind: "skill",
+                name: "Method selection",
+                statement:
+                  "Different methods suit different content — visual relationships vs factual lists.",
+              },
             ],
             steps: [
-              { reasoning: "Mind maps: good for showing relationships, cause-effect, comparisons.", working: "\\text{relationships}", marks: 1, markCode: "AO2" },
-              { reasoning: "Bullet points: good for facts, lists, sequential information.", working: "\\text{facts}", marks: 1, markCode: "AO2" },
-              { reasoning: "Mind maps slower to create but show structure; bullets faster but linear.", marks: 1, markCode: "AO2" },
-              { reasoning: "Choose based on content type and speed needed.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Mind maps: good for showing relationships, cause-effect, comparisons.",
+                working: "\\text{relationships}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Bullet points: good for facts, lists, sequential information.",
+                working: "\\text{facts}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Mind maps slower to create but show structure; bullets faster but linear.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Choose based on content type and speed needed.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Mind maps excel at showing relationships and structure (cause-effect, comparisons) but are slower. Bullet points are faster for facts and lists but don't show relationships. Choose based on content and speed.",
-            commonErrors: ["Saying one is always better — each has situational advantages."],
+            finalAnswer:
+              "Mind maps excel at showing relationships and structure (cause-effect, comparisons) but are slower. Bullet points are faster for facts and lists but don't show relationships. Choose based on content and speed.",
+            commonErrors: [
+              "Saying one is always better — each has situational advantages.",
+            ],
           },
         },
         {
@@ -528,39 +993,138 @@ export const lesson92: Lesson = {
           totalMarks: 9,
           stem: "You are taking notes during a spoken presentation.",
           parts: [
-            { label: "a", prompt: "Choose a note-taking method and justify it.", marks: 2 },
-            { label: "b", prompt: "Record the main idea in your chosen format.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Choose a note-taking method and justify it.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Record the main idea in your chosen format.",
+              marks: 3,
+            },
             { label: "c", prompt: "Record two supporting details.", marks: 2 },
-            { label: "d", prompt: "Explain what you chose to skip and why.", marks: 2 },
+            {
+              label: "d",
+              prompt: "Explain what you chose to skip and why.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Effective note-taking", statement: "Right method + main idea + details + selectivity = useful notes." },
+              {
+                kind: "skill",
+                name: "Effective note-taking",
+                statement:
+                  "Right method + main idea + details + selectivity = useful notes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Method chosen and justified appropriately.", working: "\\text{method}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Justification is accurate.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Main idea captured accurately in chosen format.", working: "\\text{main}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Format used correctly.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear and concise.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Two details recorded accurately.", working: "\\text{details}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Details are relevant.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Skipped elements identified.", working: "\\text{skip}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Justification is sound.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Method chosen and justified appropriately.",
+                working: "\\text{method}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Justification is accurate.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Main idea captured accurately in chosen format.",
+                working: "\\text{main}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Format used correctly.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear and concise.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Two details recorded accurately.",
+                working: "\\text{details}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Details are relevant.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "Skipped elements identified.",
+                working: "\\text{skip}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Justification is sound.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) justified method (b) main idea in format (c) two details (d) skipped elements explained",
+            finalAnswer:
+              "(a) justified method (b) main idea in format (c) two details (d) skipped elements explained",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Method justified.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Method justified.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Weak.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Main idea captured clearly.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two accurate details.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Main idea captured clearly.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two accurate details.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Skip justified.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Skip justified.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Recording everything verbatim — notes should be selective."],
+            commonErrors: [
+              "Recording everything verbatim — notes should be selective.",
+            ],
           },
         },
         {
@@ -580,13 +1144,25 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cornell method", statement: "Columns for cues and notes plus a bottom summary." },
+              {
+                kind: "definition",
+                name: "Cornell method",
+                statement: "Columns for cues and notes plus a bottom summary.",
+              },
             ],
             steps: [
-              { reasoning: "The column layout is the defining feature of Cornell notes.", working: "\\text{columns}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "The column layout is the defining feature of Cornell notes.",
+                working: "\\text{columns}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Cornell notes",
-            commonErrors: ["Choosing (a) — mind maps branch from a centre, not columns."],
+            commonErrors: [
+              "Choosing (a) — mind maps branch from a centre, not columns.",
+            ],
           },
         },
         {
@@ -606,13 +1182,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Method selection", statement: "Mind maps show relationships visually through branches." },
+              {
+                kind: "skill",
+                name: "Method selection",
+                statement:
+                  "Mind maps show relationships visually through branches.",
+              },
             ],
             steps: [
-              { reasoning: "Branches visually link ideas — ideal for cause-effect and comparisons.", working: "\\text{branches}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Branches visually link ideas — ideal for cause-effect and comparisons.",
+                working: "\\text{branches}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(c)** Mind map",
-            commonErrors: ["Choosing (a) — linear notes show sequence, not relationships."],
+            commonErrors: [
+              "Choosing (a) — linear notes show sequence, not relationships.",
+            ],
           },
         },
         {
@@ -632,13 +1221,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Selectivity", statement: "Keywords and main ideas — never verbatim transcription." },
+              {
+                kind: "technique",
+                name: "Selectivity",
+                statement:
+                  "Keywords and main ideas — never verbatim transcription.",
+              },
             ],
             steps: [
-              { reasoning: "Effective notes capture meaning selectively, not every word.", working: "\\text{keywords}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Effective notes capture meaning selectively, not every word.",
+                working: "\\text{keywords}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Keywords, main ideas and key facts",
-            commonErrors: ["Choosing (a) — verbatim notes are too slow to write."],
+            commonErrors: [
+              "Choosing (a) — verbatim notes are too slow to write.",
+            ],
           },
         },
         {
@@ -658,13 +1260,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cues column", statement: "Keywords/questions on the left that prompt recall of the notes." },
+              {
+                kind: "definition",
+                name: "Cues column",
+                statement:
+                  "Keywords/questions on the left that prompt recall of the notes.",
+              },
             ],
             steps: [
-              { reasoning: "Cues are short prompts that help you recall the fuller notes.", working: "\\text{prompts}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Cues are short prompts that help you recall the fuller notes.",
+                working: "\\text{prompts}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(c)** Short questions and prompts for review",
-            commonErrors: ["Choosing (a) — the cues column holds short prompts, not sentences."],
+            commonErrors: [
+              "Choosing (a) — the cues column holds short prompts, not sentences.",
+            ],
           },
         },
         {
@@ -675,7 +1290,10 @@ export const lesson92: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "When maximum detail and accuracy are needed and time allows" },
+              {
+                id: "a",
+                text: "When maximum detail and accuracy are needed and time allows",
+              },
               { id: "b", text: "When speed matters most" },
               { id: "c", text: "When the speaker talks very fast" },
               { id: "d", text: "Never — it is always worse" },
@@ -684,13 +1302,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Method trade-offs", statement: "Linear notes are slowest but most detailed." },
+              {
+                kind: "skill",
+                name: "Method trade-offs",
+                statement: "Linear notes are slowest but most detailed.",
+              },
             ],
             steps: [
-              { reasoning: "Full sentences capture nuance but take longest — choose when detail matters more than speed.", working: "\\text{detail}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Full sentences capture nuance but take longest — choose when detail matters more than speed.",
+                working: "\\text{detail}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** When maximum detail and accuracy are needed and time allows",
-            commonErrors: ["Choosing (c) — linear notes are the worst choice for fast speech."],
+            finalAnswer:
+              "**(a)** When maximum detail and accuracy are needed and time allows",
+            commonErrors: [
+              "Choosing (c) — linear notes are the worst choice for fast speech.",
+            ],
           },
         },
         {
@@ -704,10 +1335,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mind map", statement: "One central idea plus branches for details." },
+              {
+                kind: "definition",
+                name: "Mind map",
+                statement: "One central idea plus branches for details.",
+              },
             ],
             steps: [
-              { reasoning: "Total = 1 central node + 4 branches.", working: "1+4=5", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Total = 1 central node + 4 branches.",
+                working: "1+4=5",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "There are 5 nodes.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "5",
@@ -725,15 +1365,36 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Skipping filler", statement: "Filler words carry no meaning — leave them out of notes." },
+              {
+                kind: "technique",
+                name: "Skipping filler",
+                statement:
+                  "Filler words carry no meaning — leave them out of notes.",
+              },
             ],
             steps: [
-              { reasoning: "Total words = 150, filler = 12.", working: "150-12", marks: 1, markCode: "AO2" },
-              { reasoning: "Remaining = 150 - 12 = 138.", marks: 1, markCode: "AO2" },
-              { reasoning: "In practice you would still select keywords, not all 138 words.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Total words = 150, filler = 12.",
+                working: "150-12",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Remaining = 150 - 12 = 138.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "In practice you would still select keywords, not all 138 words.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "138",
-            commonErrors: ["Answering 150 — forgetting to subtract filler words."],
+            commonErrors: [
+              "Answering 150 — forgetting to subtract filler words.",
+            ],
           },
         },
         {
@@ -750,13 +1411,39 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Mark awareness", statement: "Check mark allocations — they show where the most credit lies." },
+              {
+                kind: "skill",
+                name: "Mark awareness",
+                statement:
+                  "Check mark allocations — they show where the most credit lies.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Main idea recording carries 3 marks.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Details plus skip explanation = 2 + 2 = 4 marks.", working: "2+2=4", marks: 1, markCode: "AO2" },
-              { reasoning: "Check: 2+3+2+2 = 9 — matches the total.", working: "2+3+2+2=9", marks: 1, markCode: "AO3" },
-              { reasoning: "The main idea earns the most marks — prioritise it.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Main idea recording carries 3 marks.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Details plus skip explanation = 2 + 2 = 4 marks.",
+                working: "2+2=4",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Check: 2+3+2+2 = 9 — matches the total.",
+                working: "2+3+2+2=9",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The main idea earns the most marks — prioritise it.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3 (b) 4",
             commonErrors: ["Assuming equal marks across all four parts."],
@@ -773,14 +1460,29 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cornell layout", statement: "Cues column, notes column, summary section." },
+              {
+                kind: "definition",
+                name: "Cornell layout",
+                statement: "Cues column, notes column, summary section.",
+              },
             ],
             steps: [
-              { reasoning: "Cues + notes + summary = 3 sections.", working: "\\text{3}", marks: 1, markCode: "AO1" },
-              { reasoning: "The summary sits at the bottom of the page.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Cues + notes + summary = 3 sections.",
+                working: "\\text{3}",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "The summary sits at the bottom of the page.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Answering 2 — the summary section is a third part."],
+            commonErrors: [
+              "Answering 2 — the summary section is a third part.",
+            ],
           },
         },
         {
@@ -791,14 +1493,33 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Keyword notes", statement: "Short forms are faster to write and easier to review." },
+              {
+                kind: "technique",
+                name: "Keyword notes",
+                statement:
+                  "Short forms are faster to write and easier to review.",
+              },
             ],
             steps: [
-              { reasoning: "Keywords are quicker to write — you keep up with fast speech.", working: "\\text{speed}", marks: 1, markCode: "AO2" },
-              { reasoning: "They force you to identify meaning, and are easier to scan during review.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Keywords are quicker to write — you keep up with fast speech.",
+                working: "\\text{speed}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "They force you to identify meaning, and are easier to scan during review.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Keywords are faster to write (keeping pace with speech) and easier to review — you capture meaning rather than transcribing.",
-            commonErrors: ["Saying full sentences are 'clearer' — they are too slow for live listening."],
+            finalAnswer:
+              "Keywords are faster to write (keeping pace with speech) and easier to review — you capture meaning rather than transcribing.",
+            commonErrors: [
+              "Saying full sentences are 'clearer' — they are too slow for live listening.",
+            ],
           },
         },
         {
@@ -809,15 +1530,36 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Note conversion", statement: "Drop filler, keep keywords that carry meaning." },
+              {
+                kind: "technique",
+                name: "Note conversion",
+                statement: "Drop filler, keep keywords that carry meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Remove filler: 'um', 'you know', 'like', 'the thing is'.", working: "\\text{filler removed}", marks: 1, markCode: "AO2" },
-              { reasoning: "Keep keywords: exams, stressful, most students.", marks: 1, markCode: "AO2" },
-              { reasoning: "Result is a short note capturing the meaning.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Remove filler: 'um', 'you know', 'like', 'the thing is'.",
+                working: "\\text{filler removed}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Keep keywords: exams, stressful, most students.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Result is a short note capturing the meaning.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "'Exams — very stressful for most students.' or similar keyword note.",
-            commonErrors: ["Keeping filler words or writing the full sentence verbatim."],
+            finalAnswer:
+              "'Exams — very stressful for most students.' or similar keyword note.",
+            commonErrors: [
+              "Keeping filler words or writing the full sentence verbatim.",
+            ],
           },
         },
         {
@@ -828,16 +1570,45 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Method selection", statement: "Match the method to the content — facts favour speed and accuracy." },
+              {
+                kind: "skill",
+                name: "Method selection",
+                statement:
+                  "Match the method to the content — facts favour speed and accuracy.",
+              },
             ],
             steps: [
-              { reasoning: "Bullet points: fastest for lists of facts, figures and dates.", working: "\\text{bullets}", marks: 1, markCode: "AO2" },
-              { reasoning: "Cornell: structured review via cues and summary, but slower to write during the lecture.", marks: 1, markCode: "AO2" },
-              { reasoning: "Recommendation: bullet points during the lecture for speed and accuracy.", marks: 1, markCode: "AO2" },
-              { reasoning: "Alternatively Cornell if review is the priority — justification is what matters.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Bullet points: fastest for lists of facts, figures and dates.",
+                working: "\\text{bullets}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Cornell: structured review via cues and summary, but slower to write during the lecture.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Recommendation: bullet points during the lecture for speed and accuracy.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Alternatively Cornell if review is the priority — justification is what matters.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Bullet points recommended — statistics and dates are factual lists best captured quickly; Cornell is slower but offers better review structure.",
-            commonErrors: ["Recommending mind maps — they suit relationships, not lists of facts."],
+            finalAnswer:
+              "Bullet points recommended — statistics and dates are factual lists best captured quickly; Cornell is slower but offers better review structure.",
+            commonErrors: [
+              "Recommending mind maps — they suit relationships, not lists of facts.",
+            ],
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { sectorFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson121: Lesson = {
   id: "cial-m-u2-lesson-2-1",
@@ -42,6 +43,59 @@ export const lesson121: Lesson = {
           {
             heading: "Why radians",
             body: "Radians measure angles by arc length: one radian is the angle where the arc equals the radius. A full circle is $2\\pi$ radians. Radians make calculus and physics formulas simpler — always convert before using trig formulae in calculus.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 5.5], y: [-1.5, 4.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "circle", center: [0, 0], r: 4, dashed: true },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "O",
+                  labelOffset: [0.3, -0.4],
+                },
+                { t: "segment", from: [0, 0], to: [4, 0] },
+                { t: "segment", from: [0, 0], to: [2.16, 3.37] },
+                {
+                  t: "curve",
+                  points: [
+                    [4, 0],
+                    [3.97, 0.5],
+                    [3.88, 0.99],
+                    [3.72, 1.47],
+                    [3.51, 1.92],
+                    [3.26, 2.34],
+                    [2.96, 2.72],
+                    [2.63, 3.06],
+                    [2.16, 3.37],
+                  ],
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [4, 0],
+                  to: [2.16, 3.37],
+                  radius: 1.2,
+                  label: "1 rad",
+                },
+                {
+                  t: "label",
+                  at: [3.4, 2.2],
+                  text: "$s=r$",
+                  offset: [0.3, 0.2],
+                },
+                { t: "label", at: [2, -0.5], text: "$r$", offset: [0, -0.2] },
+                {
+                  t: "point",
+                  at: [2.16, 3.37],
+                  label: "A",
+                  labelOffset: [0.4, 0.3],
+                },
+              ],
+              caption: "One radian: the arc length $s$ equals the radius $r$.",
+            },
           },
           {
             heading: "Conversion",
@@ -63,6 +117,9 @@ export const lesson121: Lesson = {
           problem: "Convert $135^\\circ$ to radians.",
           solution:
             "$135 \\times \\frac{\\pi}{180} = \\frac{135\\pi}{180} = \\frac{3\\pi}{4}$ rad.",
+          figure: sectorFigure(6, 135, {
+            caption: "$135^\\circ = \\frac{3\\pi}{4}$ rad.",
+          }),
         },
       },
       questions: [
@@ -335,9 +392,7 @@ export const lesson121: Lesson = {
           stem: "Convert $45^\\circ$ to radians, giving your answer to 3 significant figures.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "radians", answer: 0.785, tolerance: 0.001 },
-            ],
+            parts: [{ label: "radians", answer: 0.785, tolerance: 0.001 }],
           },
           markscheme: {
             principles: [
@@ -397,7 +452,9 @@ export const lesson121: Lesson = {
               },
             ],
             finalAnswer: "$30^\\circ$",
-            commonErrors: ["Multiplying by $\\frac{\\pi}{180}$ instead of $\\frac{180}{\\pi}$."],
+            commonErrors: [
+              "Multiplying by $\\frac{\\pi}{180}$ instead of $\\frac{180}{\\pi}$.",
+            ],
           },
         },
         {
@@ -425,7 +482,8 @@ export const lesson121: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$240 \\times \\frac{\\pi}{180} = \\frac{240\\pi}{180}$.",
+                reasoning:
+                  "$240 \\times \\frac{\\pi}{180} = \\frac{240\\pi}{180}$.",
                 working: "\\frac{240\\pi}{180}",
                 marks: 1,
                 markCode: "M",
@@ -438,7 +496,9 @@ export const lesson121: Lesson = {
               },
             ],
             finalAnswer: "$\\frac{4\\pi}{3}$ rad",
-            commonErrors: ["Simplifying incorrectly or inverting the fraction."],
+            commonErrors: [
+              "Simplifying incorrectly or inverting the fraction.",
+            ],
           },
         },
         {
@@ -460,7 +520,8 @@ export const lesson121: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\frac{5\\pi}{4} \\times \\frac{180}{\\pi} = \\frac{5 \\times 180}{4}$.",
+                reasoning:
+                  "$\\frac{5\\pi}{4} \\times \\frac{180}{\\pi} = \\frac{5 \\times 180}{4}$.",
                 working: "\\frac{5 \\times 180}{4}",
                 marks: 1,
                 markCode: "M",
@@ -501,7 +562,8 @@ export const lesson121: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$330 \\times \\frac{\\pi}{180} = \\frac{330\\pi}{180}$.",
+                reasoning:
+                  "$330 \\times \\frac{\\pi}{180} = \\frac{330\\pi}{180}$.",
                 working: "\\frac{330\\pi}{180}",
                 marks: 1,
                 markCode: "M",
@@ -583,7 +645,9 @@ export const lesson121: Lesson = {
               },
             ],
             finalAnswer: "$6.28$ rad",
-            commonErrors: ["Leaving the answer as $2\\pi$ when a decimal is requested."],
+            commonErrors: [
+              "Leaving the answer as $2\\pi$ when a decimal is requested.",
+            ],
           },
         },
         {
@@ -647,7 +711,8 @@ export const lesson121: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$100 \\times \\frac{\\pi}{180} = \\frac{5\\pi}{9}$.",
+                reasoning:
+                  "$100 \\times \\frac{\\pi}{180} = \\frac{5\\pi}{9}$.",
                 working: "\\frac{5\\pi}{9}",
                 marks: 1,
                 markCode: "M",
@@ -660,7 +725,9 @@ export const lesson121: Lesson = {
               },
             ],
             finalAnswer: "$1.75$ rad",
-            commonErrors: ["Arithmetic slip in simplifying $\\frac{100\\pi}{180}$."],
+            commonErrors: [
+              "Arithmetic slip in simplifying $\\frac{100\\pi}{180}$.",
+            ],
           },
         },
         {
@@ -812,6 +879,100 @@ export const lesson121: Lesson = {
             finalAnswer: "(a) π (b) 5π/12 (c) 240° (d) 7π/4",
           },
         },
+        {
+          id: "cial-m-u2-ra-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows an arc of a circle of radius $4$ cm. The length of the arc is $6$ cm. Find the angle $\\theta$ subtended at the centre, in radians.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 5.5], y: [-1.5, 4.8] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 4, dashed: true },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.4] },
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              { t: "segment", from: [0, 0], to: [0.283, 3.99] },
+              {
+                t: "curve",
+                points: [
+                  [4, 0],
+                  [3.97, 0.5],
+                  [3.88, 0.99],
+                  [3.72, 1.47],
+                  [3.51, 1.92],
+                  [3.24, 2.34],
+                  [2.93, 2.73],
+                  [2.57, 3.07],
+                  [2.16, 3.37],
+                  [1.73, 3.61],
+                  [1.26, 3.8],
+                  [0.78, 3.92],
+                  [0.283, 3.99],
+                ],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4, 0],
+                to: [0.283, 3.99],
+                radius: 1.1,
+                label: "$\\theta$",
+              },
+              {
+                t: "label",
+                at: [3.1, 2.7],
+                text: "$s=6$ cm",
+                offset: [0.4, 0.2],
+              },
+              {
+                t: "label",
+                at: [2, -0.5],
+                text: "$r=4$ cm",
+                offset: [0, -0.2],
+              },
+              {
+                t: "point",
+                at: [0.283, 3.99],
+                label: "A",
+                labelOffset: [-0.9, 0.4],
+              },
+            ],
+            caption: "Arc length $s = r\\theta$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "theta", answer: 1.5, unit: "rad" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Arc length",
+                statement: "$s = r\\theta$ with $\\theta$ in radians.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Use $s = r\\theta$: $6 = 4\\theta$.",
+                working: "6 = 4\\theta",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\theta = \\frac{6}{4} = 1.5$ rad.",
+                working: "\\theta = 1.5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\theta = 1.5$ rad",
+            commonErrors: [
+              "Converting to degrees — the formula requires radians.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -828,6 +989,10 @@ export const lesson121: Lesson = {
           {
             heading: "Sector area",
             body: "$A = \\frac{1}{2}r^2\\theta$ — the sector is the fraction $\\frac{\\theta}{2\\pi}$ of the full circle's area $\\pi r^2$. For $\\theta = \\frac{\\pi}{2}$ (quarter turn): $A = \\frac{1}{2}r^2 \\cdot \\frac{\\pi}{2} = \\frac{\\pi r^2}{4}$.",
+            figure: sectorFigure(5, 120, {
+              caption:
+                "$\\theta=\\frac{2\\pi}{3}$ rad ($120^\\circ$): $A=\\frac12 r^2\\theta$.",
+            }),
           },
           {
             heading: "Perimeter of a sector",
@@ -850,6 +1015,9 @@ export const lesson121: Lesson = {
             "A sector has radius 8 cm and angle $\\frac{\\pi}{4}$ rad. Find its arc length and area.",
           solution:
             "$s = 8 \\times \\frac{\\pi}{4} = 2\\pi$ cm. $A = \\frac{1}{2} \\times 64 \\times \\frac{\\pi}{4} = 8\\pi$ cm$^2$.",
+          figure: sectorFigure(8, 45, {
+            caption: "$r=8$ cm, $\\theta=\\frac{\\pi}{4}$ rad ($45^\\circ$).",
+          }),
         },
       },
       questions: [
@@ -1094,7 +1262,8 @@ export const lesson121: Lesson = {
               {
                 kind: "law",
                 name: "Sector area",
-                statement: "$A = \\frac{1}{2}r^2\\theta$ with $\\theta$ in radians.",
+                statement:
+                  "$A = \\frac{1}{2}r^2\\theta$ with $\\theta$ in radians.",
               },
             ],
             steps: [
@@ -1197,7 +1366,8 @@ export const lesson121: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$A = \\frac{1}{2} \\times 10^2 \\times \\frac{\\pi}{5}$.",
+                reasoning:
+                  "$A = \\frac{1}{2} \\times 10^2 \\times \\frac{\\pi}{5}$.",
                 working: "\\frac{1}{2} \\times 100 \\times \\frac{\\pi}{5}",
                 marks: 1,
                 markCode: "M",
@@ -1216,7 +1386,9 @@ export const lesson121: Lesson = {
               },
             ],
             finalAnswer: "$10\\pi$ cm$^2$",
-            commonErrors: ["Forgetting the $\\frac{1}{2}$ or squaring incorrectly."],
+            commonErrors: [
+              "Forgetting the $\\frac{1}{2}$ or squaring incorrectly.",
+            ],
           },
         },
         {
@@ -1328,7 +1500,8 @@ export const lesson121: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Area: $A = \\frac{1}{2} \\times 144 \\times \\frac{\\pi}{6}$.",
+                reasoning:
+                  "Area: $A = \\frac{1}{2} \\times 144 \\times \\frac{\\pi}{6}$.",
                 working: "\\frac{1}{2} \\times 144 \\times \\frac{\\pi}{6}",
                 marks: 1,
                 markCode: "M",
@@ -1397,7 +1570,8 @@ export const lesson121: Lesson = {
               {
                 kind: "law",
                 name: "Arc/sector",
-                statement: "$\\theta = \\frac{s}{r}$; $A = \\frac{1}{2}r^2\\theta$.",
+                statement:
+                  "$\\theta = \\frac{s}{r}$; $A = \\frac{1}{2}r^2\\theta$.",
               },
             ],
             steps: [
@@ -1414,7 +1588,8 @@ export const lesson121: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$A = \\frac{1}{2} \\times 16 \\times 2 = 16$ cm$^2$.",
+                reasoning:
+                  "$A = \\frac{1}{2} \\times 16 \\times 2 = 16$ cm$^2$.",
                 working: "16 \\text{ cm}^2",
                 marks: 1,
                 markCode: "M",
@@ -1426,7 +1601,9 @@ export const lesson121: Lesson = {
               },
             ],
             finalAnswer: "$\\theta = 2$ rad, $A = 16$ cm$^2$",
-            commonErrors: ["Using $s = r\\theta$ incorrectly to find $\\theta$."],
+            commonErrors: [
+              "Using $s = r\\theta$ incorrectly to find $\\theta$.",
+            ],
           },
         },
         {
@@ -1454,7 +1631,8 @@ export const lesson121: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$30 = 10(\\theta + 2) \\Rightarrow \\theta + 2 = 3$.",
+                reasoning:
+                  "$30 = 10(\\theta + 2) \\Rightarrow \\theta + 2 = 3$.",
                 working: "\\theta + 2 = 3",
                 marks: 1,
                 markCode: "M",
@@ -1498,7 +1676,8 @@ export const lesson121: Lesson = {
               {
                 kind: "law",
                 name: "Arc/sector",
-                statement: "$s = r\\theta$; $A = \\frac{1}{2}r^2\\theta$; $P = r(\\theta + 2)$.",
+                statement:
+                  "$s = r\\theta$; $A = \\frac{1}{2}r^2\\theta$; $P = r(\\theta + 2)$.",
               },
             ],
             steps: [
@@ -1567,7 +1746,8 @@ export const lesson121: Lesson = {
             },
             {
               label: "c",
-              prompt: "Perimeter of a sector with $r = 10$, $\\theta = 0.8$ rad.",
+              prompt:
+                "Perimeter of a sector with $r = 10$, $\\theta = 0.8$ rad.",
               marks: 2,
             },
             {
@@ -1583,7 +1763,8 @@ export const lesson121: Lesson = {
               {
                 kind: "law",
                 name: "Arc/sector",
-                statement: "$s = r\\theta$; $A = \\frac{1}{2}r^2\\theta$; $P = r(\\theta + 2)$.",
+                statement:
+                  "$s = r\\theta$; $A = \\frac{1}{2}r^2\\theta$; $P = r(\\theta + 2)$.",
               },
             ],
             steps: [
@@ -1603,7 +1784,8 @@ export const lesson121: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$A = \\frac{1}{2} \\times 64 \\times \\frac{\\pi}{4}$.",
+                reasoning:
+                  "$A = \\frac{1}{2} \\times 64 \\times \\frac{\\pi}{4}$.",
                 working: "\\frac{1}{2} \\times 64 \\times \\frac{\\pi}{4}",
                 marks: 1,
                 markCode: "M",
@@ -1637,7 +1819,8 @@ export const lesson121: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Distance $=$ arc length $= r\\theta = 0.5 \\times \\frac{\\pi}{2}$.",
+                reasoning:
+                  "Distance $=$ arc length $= r\\theta = 0.5 \\times \\frac{\\pi}{2}$.",
                 working: "0.5 \\times \\frac{\\pi}{2}",
                 marks: 1,
                 markCode: "M",
@@ -1657,6 +1840,55 @@ export const lesson121: Lesson = {
               },
             ],
             finalAnswer: "(a) 2π (b) 8π (c) 28 (d) π/4 ≈ 0.785 m",
+          },
+        },
+        {
+          id: "cial-m-u2-as-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows a sector of a circle of radius $10$ cm. The angle at the centre is $\\frac{\\pi}{5}$ rad. Find the area of the sector.",
+          figure: sectorFigure(10, 36, {
+            caption: "$r=10$ cm, $\\theta=\\frac{\\pi}{5}$ rad ($36^\\circ$).",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "area", answer: 31.4159, tolerance: 0.01, unit: "cm²" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Sector area",
+                statement:
+                  "$A = \\frac{1}{2}r^2\\theta$ with $\\theta$ in radians.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Substitute $r=10$ and $\\theta=\\frac{\\pi}{5}$.",
+                working: "A = \\frac{1}{2} \\times 100 \\times \\frac{\\pi}{5}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$A = 10\\pi$.",
+                working: "A = 10\\pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$A \\approx 31.42$ cm$^2$.",
+                working: "10\\pi \\approx 31.42",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$10\\pi \\approx 31.42$ cm$^2$",
+            commonErrors: [
+              "Using $\\theta$ in degrees inside $\\frac12 r^2\\theta$.",
+            ],
           },
         },
       ],

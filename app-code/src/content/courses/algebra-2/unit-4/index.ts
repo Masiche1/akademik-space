@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "alg2-u4",
   code: "4",
   title: "Quadratic Functions and Equations",
-  description: "Analyze quadratic functions in standard and vertex form, solve quadratic equations over the real and complex numbers, and apply quadratic models to projectile motion.",
+  description:
+    "Analyze quadratic functions in standard and vertex form, solve quadratic equations over the real and complex numbers, and apply quadratic models to projectile motion.",
   lessons: [lesson41, lesson42, lesson43],
 };

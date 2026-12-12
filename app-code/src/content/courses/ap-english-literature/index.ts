@@ -9,7 +9,8 @@ export const apEnglishLiterature: Course = {
   shortTitle: "AP Lit",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Close reading, literary analysis of prose, poetry and drama, and evidence-based essay writing — the AP English Literature exam in exam-style questions.",
+  description:
+    "Close reading, literary analysis of prose, poetry and drama, and evidence-based essay writing — the AP English Literature exam in exam-style questions.",
   units: [unit1, unit2, unit3],
   ap: { exam: "english-literature" },
 };

@@ -283,6 +283,59 @@ export const exam45: Lesson = {
             finalAnswer: "1216",
           },
         },
+        {
+          id: "edpm5-u4-x5-q9",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows values of y for different values of x. What is the value of y when x = 5?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "y values",
+                columns: ["x", "y"],
+                rows: [
+                  ["1", "2"],
+                  ["2", "5"],
+                  ["3", "8"],
+                  ["4", "11"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "y", answer: 14 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Number sequences",
+                statement:
+                  "y increases by 3 each time x increases by 1, so y = 3x − 1.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Find the rule: 2, 5, 8, 11 is +3 each step, so y = 3x − 1.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "When x = 5: y = 3 × 5 − 1 = 14.",
+                working: "y = 3(5) - 1 = 14",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "14",
+            commonErrors: [
+              "Adding 3 to 11 without checking it matches x = 5 (gives 14 by luck but wrong reasoning for x = 6).",
+            ],
+          },
+        },
       ],
     },
   ],

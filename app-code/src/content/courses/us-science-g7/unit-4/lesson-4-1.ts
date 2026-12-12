@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, atomFigure, cellFigure, chainFigure, cycleFigure, dataGraph, particleFigure, plantFigure, volcanoFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "s7-u4-lesson-4-1",
@@ -63,14 +64,17 @@ export const lesson41: Lesson = {
           {
             heading: "Homeostasis mechanisms",
             body: "Body systems maintain stable conditions through negative feedback: temperature regulation (sweating/shivering), blood glucose control (insulin/glucagon), blood pressure regulation. When a variable deviates from set point, the body responds to restore it.",
+            figure: acctTable(["Key point"], [["Body systems maintain stable conditions through negative feedback: temperature…"],["When a variable deviates from set point, the body responds to restore it."]], { caption: "Homeostasis mechanisms" }),
           },
           {
             heading: "System interdependence",
             body: "The digestive system provides nutrients for cellular respiration; the circulatory system transports them; the respiratory system supplies oxygen; the excretory system removes wastes. Each system depends on others — disruption cascades.",
+            figure: plantFigure({ caption: "System interdependence" }),
           },
           {
             heading: "Cell to organism",
             body: "Cells perform specialized functions (muscle cells contract, nerve cells transmit, gland cells secrete). Tissues combine cells, organs combine tissues, systems combine organs — each level enables more complex functions.",
+            figure: cellFigure("animal", { caption: "Cell to organism" }),
           },
         ],
         keyFormulas: [
@@ -88,6 +92,7 @@ export const lesson41: Lesson = {
             "Explain how sweating maintains homeostasis during exercise.",
           solution:
             "Exercise raises body temperature; sweat glands release sweat; evaporation cools skin; temperature returns toward normal.",
+          figure: acctTable(["Key point"], [["Exercise raises body temperature; sweat glands release sweat; evaporation cools…"]], { caption: "Explain how sweating maintains homeostasis during exercise." }),
         },
       },
       questions: [
@@ -355,14 +360,17 @@ export const lesson41: Lesson = {
           {
             heading: "Energy flow",
             body: "Energy enters ecosystems as sunlight, captured by producers (plants) via photosynthesis. Energy flows through trophic levels: producers → primary consumers → secondary consumers → decomposers. Only ~10% transfers between levels — most is lost as heat.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Energy flow", arrowLabel: "energy" }),
           },
           {
             heading: "Nutrient cycling",
             body: "Unlike energy (flows through), nutrients cycle. Carbon: photosynthesis removes CO₂, respiration returns it. Nitrogen: bacteria fix atmospheric N₂ into usable forms, decomposition returns it. Phosphorus: rocks weather, organisms absorb, decomposers recycle.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Nutrient cycling", arrowLabel: "energy" }),
           },
           {
             heading: "Biodiversity and stability",
             body: "More diverse ecosystems are more stable — multiple species can fill similar roles, so loss of one has less impact. Monocultures are vulnerable to pests and disease. Biodiversity also provides resilience to environmental changes.",
+            figure: acctTable(["Key point"], [["More diverse ecosystems are more stable — multiple species can fill similar rol…"],["Monocultures are vulnerable to pests and disease."],["Biodiversity also provides resilience to environmental changes."]], { caption: "Biodiversity and stability" }),
           },
         ],
         keyFormulas: [
@@ -379,6 +387,7 @@ export const lesson41: Lesson = {
           problem: "Why are there fewer eagles than rabbits in an ecosystem?",
           solution:
             "Eagles are higher trophic level — only ~10% of energy reaches them, so fewer can be supported.",
+          figure: plantFigure({ caption: "Why are there fewer eagles than rabbits in an ecosystem?" }),
         },
       },
       questions: [
@@ -626,14 +635,17 @@ export const lesson41: Lesson = {
           {
             heading: "From atoms to properties",
             body: "Atoms combine to form molecules and compounds. The arrangement and bonding determine properties: ionic compounds form crystals, covalent molecules can be gases/liquids/solids. Density = mass/volume — depends on atomic packing.",
+            figure: particleFigure("liquid", { caption: "From atoms to properties" }),
           },
           {
             heading: "Chemical reactions",
             body: "Atoms are rearranged, never created or destroyed (conservation of matter). Evidence: color change, gas production, temperature change, precipitate formation. Reactants → products with new properties.",
+            figure: atomFigure({ caption: "Chemical reactions" }),
           },
           {
             heading: "Energy in reactions",
             body: "Exothermic reactions release energy (combustion, rusting). Endothermic absorb energy (photosynthesis, cold packs). Activation energy needed to start; catalysts lower it without being consumed.",
+            figure: acctTable(["Key point"], [["Exothermic reactions release energy (combustion, rusting)."],["Endothermic absorb energy (photosynthesis, cold packs)."],["Activation energy needed to start; catalysts lower it without being consumed."]], { caption: "Energy in reactions" }),
           },
         ],
         keyFormulas: [
@@ -647,6 +659,7 @@ export const lesson41: Lesson = {
           problem:
             "A 50 cm³ object has mass 150 g. What is its density? Does it float in water (1 g/cm³)?",
           solution: "$D = 150/50 = 3$ g/cm³ — denser than water, sinks.",
+          figure: acctTable(["Key point"], [["D = 150/50 = 3 g/cm³ — denser than water, sinks."]], { caption: "A 50 cm³ object has mass 150 g. What is its density? Does it float in…" }),
         },
       },
       questions: [
@@ -886,14 +899,17 @@ export const lesson41: Lesson = {
           {
             heading: "Earth system interactions",
             body: "Geosphere (rocks, plates), hydrosphere (water), atmosphere (air), biosphere (life) — all interconnected. Plate movement drives mountain building, volcanoes, earthquakes. Water cycle connects atmosphere, oceans, land. Weather affects ecosystems and resources.",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "Earth system interactions" }),
           },
           {
             heading: "Water and weather",
             body: "Water cycle: evaporation → condensation → precipitation → runoff/infiltration. Weather patterns driven by solar heating, Coriolis effect, pressure systems. Climate = long-term weather patterns; climate change = shifts in these patterns.",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "Water and weather" }),
           },
           {
             heading: "Resource management",
             body: "Renewable resources (solar, wind, water) replenish naturally. Non-renewable (fossil fuels, minerals) deplete. Sustainable use balances current needs with future availability. Pollution affects all Earth systems — air, water, soil, and life.",
+            figure: acctTable(["Key point"], [["Renewable resources (solar, wind, water) replenish naturally."],["Non-renewable (fossil fuels, minerals) deplete."],["Sustainable use balances current needs with future availability."],["Pollution affects all Earth systems — air, water, soil, and life."]], { caption: "Resource management" }),
           },
         ],
         keyFormulas: [
@@ -907,6 +923,7 @@ export const lesson41: Lesson = {
           problem: "How does plate tectonics affect weather and resources?",
           solution:
             "Plate movement creates mountains affecting rainfall patterns; volcanic activity creates mineral deposits; earthquakes affect infrastructure.",
+          figure: volcanoFigure({ caption: "How does plate tectonics affect weather and resources?" }),
         },
       },
       questions: [
@@ -1155,6 +1172,43 @@ export const lesson41: Lesson = {
               "(a) thermal expansion + ice melt (b) flooding + saltwater (c) sea walls + wetlands (d) atmosphere→ocean→land.",
             commonErrors: ["Only mentioning one cause or impact."],
             examinerNote: "3+3+2+2 = 10.",
+          },
+        },
+        {
+          id: "s7-u4-earth-science-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Capstone: Cells, Systems, and Ecosystems — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

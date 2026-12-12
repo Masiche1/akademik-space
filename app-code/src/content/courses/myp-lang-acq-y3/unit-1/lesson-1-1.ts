@@ -12,17 +12,36 @@ export const lesson11: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Interview", definition: "A conversation where one person asks questions and another answers, often for information or a show." },
-    { term: "Speaker's opinion", definition: "What the person thinks or feels about a topic." },
-    { term: "Turn-taking", definition: "The way speakers take turns to speak in a conversation." },
-    { term: "Reason", definition: "The explanation for an opinion: 'because...', 'the reason is...'" },
-    { term: "Follow-up question", definition: "A question that asks for more detail about an earlier answer." },
+    {
+      term: "Interview",
+      definition:
+        "A conversation where one person asks questions and another answers, often for information or a show.",
+    },
+    {
+      term: "Speaker's opinion",
+      definition: "What the person thinks or feels about a topic.",
+    },
+    {
+      term: "Turn-taking",
+      definition: "The way speakers take turns to speak in a conversation.",
+    },
+    {
+      term: "Reason",
+      definition:
+        "The explanation for an opinion: 'because...', 'the reason is...'",
+    },
+    {
+      term: "Follow-up question",
+      definition:
+        "A question that asks for more detail about an earlier answer.",
+    },
   ],
   concepts: [
     {
       id: "mla3-u1-interviews",
       title: "Listening to interviews",
-      skill: "Identify who is speaking, what questions are asked, and what opinions are expressed.",
+      skill:
+        "Identify who is speaking, what questions are asked, and what opinions are expressed.",
       lesson: {
         sections: [
           {
@@ -39,11 +58,17 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Opinion signals", statement: "I think / In my opinion / I believe / For me / I don't think" },
+          {
+            name: "Opinion signals",
+            statement:
+              "I think / In my opinion / I believe / For me / I don't think",
+          },
         ],
         workedExample: {
-          problem: "Interview: Q: 'Do you like your school?' A: 'Yes, I think it's great because the teachers are kind.' What is the interviewee's opinion and reason?",
-          solution: "Opinion: the school is great. Reason: the teachers are kind.",
+          problem:
+            "Interview: Q: 'Do you like your school?' A: 'Yes, I think it's great because the teachers are kind.' What is the interviewee's opinion and reason?",
+          solution:
+            "Opinion: the school is great. Reason: the teachers are kind.",
         },
       },
       questions: [
@@ -64,10 +89,19 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Interview roles", statement: "The interviewer asks; the interviewee answers." },
+              {
+                kind: "definition",
+                name: "Interview roles",
+                statement: "The interviewer asks; the interviewee answers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — interviewer = questioner.", working: "interviewer", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — interviewer = questioner.",
+                working: "interviewer",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** The interviewer",
             commonErrors: ["Confusing interviewer and interviewee."],
@@ -88,15 +122,37 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Interview comprehension", statement: "Answers locate reasons and opinions in the interviewee's turns." },
+              {
+                kind: "skill",
+                name: "Interview comprehension",
+                statement:
+                  "Answers locate reasons and opinions in the interviewee's turns.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — grandmother taught him when he was six.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — favourite dish: pasta.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — reason: simple but delicious / makes it weekly.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — grandmother taught him when he was six.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Criterion A: Listening — favourite dish: pasta.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — reason: simple but delicious / makes it weekly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Grandmother taught him at six; pasta — simple but delicious.",
-            commonErrors: ["Saying he learned at school — it was his grandmother."],
+            finalAnswer:
+              "Grandmother taught him at six; pasta — simple but delicious.",
+            commonErrors: [
+              "Saying he learned at school — it was his grandmother.",
+            ],
             examinerNote: "Reason for pasta must be included.",
           },
         },
@@ -114,15 +170,40 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparing spoken opinions", statement: "Track each speaker's stance and reason separately." },
+              {
+                kind: "skill",
+                name: "Comparing spoken opinions",
+                statement: "Track each speaker's stance and reason separately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Student A agrees: uniforms stop worrying about clothes.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — Student B disagrees: students should choose clothes / express themselves.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion B: Reading — correctly contrasts the two stances.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — clear, organised comparison.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Student A agrees: uniforms stop worrying about clothes.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — Student B disagrees: students should choose clothes / express themselves.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — correctly contrasts the two stances.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — clear, organised comparison.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "A: for uniforms (no clothes worry). B: against (self-expression).",
+            finalAnswer:
+              "A: for uniforms (no clothes worry). B: against (self-expression).",
             commonErrors: ["Mixing up which student holds which opinion."],
             examinerNote: "Both opinions with reasons required.",
           },
@@ -139,29 +220,102 @@ export const lesson11: Lesson = {
           },
           stem: "Read the interview and complete the tasks.",
           parts: [
-            { label: "a", prompt: "How did Lena feel in her first week?", marks: 1 },
-            { label: "b", prompt: "Name two things that helped her.", marks: 2 },
-            { label: "c", prompt: "What advice does she give new students?", marks: 1 },
-            { label: "d", prompt: "Write three interview questions you would ask Lena about her experience.", marks: 4 },
+            {
+              label: "a",
+              prompt: "How did Lena feel in her first week?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two things that helped her.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What advice does she give new students?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write three interview questions you would ask Lena about her experience.",
+              marks: 4,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Interview analysis + production", statement: "Extract feelings, help factors and advice; produce own questions." },
+              {
+                kind: "skill",
+                name: "Interview analysis + production",
+                statement:
+                  "Extract feelings, help factors and advice; produce own questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A: Listening — 'exciting but also difficult'.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — host family + football team.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — both factors named.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A: Listening — don't fear mistakes; keep talking.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Criterion C: Speaking — three relevant interview questions.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — correct question word order and question marks.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — questions use appropriate wh-words (what/how/why).", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — questions would naturally continue the interview.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A: Listening — 'exciting but also difficult'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A: Listening — host family + football team.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion A: Listening — both factors named.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A: Listening — don't fear mistakes; keep talking.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — three relevant interview questions.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — correct question word order and question marks.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — questions use appropriate wh-words (what/how/why).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — questions would naturally continue the interview.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) exciting but difficult (b) host family, football team (c) don't fear mistakes, keep talking (d) three correct questions.",
-            commonErrors: ["Questions that duplicate what she already answered."],
-            examinerNote: "(d) questions must be new, not repeated from the text.",
+            finalAnswer:
+              "(a) exciting but difficult (b) host family, football team (c) don't fear mistakes, keep talking (d) three correct questions.",
+            commonErrors: [
+              "Questions that duplicate what she already answered.",
+            ],
+            examinerNote:
+              "(d) questions must be new, not repeated from the text.",
           },
         },
         {
@@ -181,10 +335,20 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Interview roles", statement: "The interviewee is the person being interviewed — they answer." },
+              {
+                kind: "definition",
+                name: "Interview roles",
+                statement:
+                  "The interviewee is the person being interviewed — they answer.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — the interviewee answers.", working: "answers", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — the interviewee answers.",
+                working: "answers",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Answers the questions",
             commonErrors: ["Confusing interviewer and interviewee again."],
@@ -208,10 +372,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Opinion signals", statement: "'I think', 'In my opinion', 'I believe' introduce opinions." },
+              {
+                kind: "convention",
+                name: "Opinion signals",
+                statement:
+                  "'I think', 'In my opinion', 'I believe' introduce opinions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'I think' signals an opinion; the others state facts.", working: "I think", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'I think' signals an opinion; the others state facts.",
+                working: "I think",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** I think homework helps students learn.",
             commonErrors: ["Choosing a fact because it 'sounds important'."],
@@ -235,10 +410,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Answering why-questions", statement: "'Why' questions need a reason — often introduced by 'because'." },
+              {
+                kind: "convention",
+                name: "Answering why-questions",
+                statement:
+                  "'Why' questions need a reason — often introduced by 'because'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'Because...' directly answers 'Why'.", working: "Because I love helping people", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'Because...' directly answers 'Why'.",
+                working: "Because I love helping people",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Because I love helping people.",
             commonErrors: ["Choosing a time or yes/no answer."],
@@ -262,10 +448,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Follow-up question", statement: "A question asking for more detail about an earlier answer." },
+              {
+                kind: "definition",
+                name: "Follow-up question",
+                statement:
+                  "A question asking for more detail about an earlier answer.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — follow-ups deepen an earlier answer.", working: "more detail", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — follow-ups deepen an earlier answer.",
+                working: "more detail",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** To get more detail about an earlier answer",
             commonErrors: ["Thinking follow-ups change the topic."],
@@ -295,13 +492,25 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail in interviews", statement: "Negative details often follow 'although' or 'but'." },
+              {
+                kind: "skill",
+                name: "Detail in interviews",
+                statement: "Negative details often follow 'although' or 'but'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'the lunch is always cold' is Tom's complaint.", working: "always cold", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'the lunch is always cold' is Tom's complaint.",
+                working: "always cold",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** It is always cold",
-            commonErrors: ["Missing the 'although' contrast and choosing positive."],
+            commonErrors: [
+              "Missing the 'although' contrast and choosing positive.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -322,10 +531,20 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting interview turns", statement: "Each interviewer turn is a question to count." },
+              {
+                kind: "skill",
+                name: "Counting interview turns",
+                statement: "Each interviewer turn is a question to count.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — count the interviewer turns: 'Where are you from?', 'What do you do?', 'Why music?'", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — count the interviewer turns: 'Where are you from?', 'What do you do?', 'Why music?'",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting the guest's answers as questions."],
@@ -340,11 +559,27 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Interview question form", statement: "Questions use correct word order and a question mark." },
+              {
+                kind: "convention",
+                name: "Interview question form",
+                statement:
+                  "Questions use correct word order and a question mark.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — question is about favourite food.", working: "What is your favourite food?", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct question form and punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — question is about favourite food.",
+                working: "What is your favourite food?",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct question form and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'What is your favourite food?'",
             commonErrors: ["Statement form instead of a question."],
@@ -365,15 +600,36 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Interview detail", statement: "Extract the topic and the time detail from the answers." },
+              {
+                kind: "skill",
+                name: "Interview detail",
+                statement:
+                  "Extract the topic and the time detail from the answers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — book topic: a boy who travels alone.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — publication: next month.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion C: Speaking — both answers given clearly and concisely.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — book topic: a boy who travels alone.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Criterion A: Listening — publication: next month.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — both answers given clearly and concisely.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "A boy who travels alone; next month.",
-            commonErrors: ["Saying it was written last month — publication is next month."],
+            commonErrors: [
+              "Saying it was written last month — publication is next month.",
+            ],
             examinerNote: "Both parts required.",
           },
         },
@@ -385,14 +641,37 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Follow-up production", statement: "Good follow-ups ask about details in the answer: where parents moved from, whether she likes living here." },
+              {
+                kind: "skill",
+                name: "Follow-up production",
+                statement:
+                  "Good follow-ups ask about details in the answer: where parents moved from, whether she likes living here.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — first follow-up question relevant to the answer.", working: "Where did your parents move from?", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — second follow-up question relevant to the answer.", working: "Do you like living here?", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — both are grammatically correct questions.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — first follow-up question relevant to the answer.",
+                working: "Where did your parents move from?",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — second follow-up question relevant to the answer.",
+                working: "Do you like living here?",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — both are grammatically correct questions.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Where did your parents move from?' / 'Do you like living here?'",
+            finalAnswer:
+              "e.g. 'Where did your parents move from?' / 'Do you like living here?'",
             commonErrors: ["Questions unrelated to the answer given."],
             examinerNote: "Follow-ups must connect to the detail.",
           },
@@ -411,13 +690,37 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparing spoken opinions", statement: "Track each speaker's stance and reason separately." },
+              {
+                kind: "skill",
+                name: "Comparing spoken opinions",
+                statement: "Track each speaker's stance and reason separately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Student A: ban homework; reason: free time to relax.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — Student B: keep homework; reason: practise learning.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion B: Reading — comparison clearly contrasts the two stances.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation is balanced and clear.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Student A: ban homework; reason: free time to relax.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — Student B: keep homework; reason: practise learning.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — comparison clearly contrasts the two stances.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation is balanced and clear.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "A: ban (free time); B: keep (practise).",
             commonErrors: ["Mixing up which student holds which view."],
@@ -444,14 +747,33 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Topic tracking", statement: "Topic-shift phrases introduce new subjects to count." },
+              {
+                kind: "skill",
+                name: "Topic tracking",
+                statement:
+                  "Topic-shift phrases introduce new subjects to count.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — topics: the report, the meeting, the game = 3.", working: "3", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — speakers: Sara and Ben = 2.", working: "2", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — topics: the report, the meeting, the game = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — speakers: Sara and Ben = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 topics; 2 speakers.",
-            commonErrors: ["Counting 'the report' and 'the game' as one topic."],
+            commonErrors: [
+              "Counting 'the report' and 'the game' as one topic.",
+            ],
             examinerNote: "Each topic-shift adds a topic.",
           },
         },
@@ -467,26 +789,86 @@ export const lesson11: Lesson = {
           },
           stem: "Read the interview and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Why did the owner open the cafe?", marks: 1 },
-            { label: "b", prompt: "Name two things she says about the job.", marks: 2 },
-            { label: "c", prompt: "What is her favourite part and her reason?", marks: 1 },
-            { label: "d", prompt: "Write two new interview questions for the owner.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Why did the owner open the cafe?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two things she says about the job.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What is her favourite part and her reason?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Write two new interview questions for the owner.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Interview analysis + production", statement: "Extract reasons and opinions; produce own questions." },
+              {
+                kind: "skill",
+                name: "Interview analysis + production",
+                statement:
+                  "Extract reasons and opinions; produce own questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A: Listening — she loves coffee and wanted a meeting place.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — first detail: it opened last year / customers have interesting stories.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — second detail correctly identified.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A: Listening — favourite part: meeting customers; reason: interesting stories.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Criterion C: Speaking — two relevant new interview questions.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — correct question forms and question marks.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A: Listening — she loves coffee and wanted a meeting place.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A: Listening — first detail: it opened last year / customers have interesting stories.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A: Listening — second detail correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A: Listening — favourite part: meeting customers; reason: interesting stories.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — two relevant new interview questions.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — correct question forms and question marks.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) loves coffee + meeting place (b) opened last year / interesting stories (c) meeting customers — stories (d) two correct questions.",
-            commonErrors: ["(d) questions that repeat what she already answered."],
+            finalAnswer:
+              "(a) loves coffee + meeting place (b) opened last year / interesting stories (c) meeting customers — stories (d) two correct questions.",
+            commonErrors: [
+              "(d) questions that repeat what she already answered.",
+            ],
             examinerNote: "(d) must be new questions, not repeats.",
           },
         },
@@ -495,7 +877,8 @@ export const lesson11: Lesson = {
     {
       id: "mla3-u1-dialogues-talking",
       title: "Following natural conversations",
-      skill: "Track topics and opinions in a natural dialogue with several speakers and topic changes.",
+      skill:
+        "Track topics and opinions in a natural dialogue with several speakers and topic changes.",
       lesson: {
         sections: [
           {
@@ -512,12 +895,20 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Topic shift", statement: "By the way / Speaking of which / Anyway / Oh, and..." },
-          { name: "Responses", statement: "Really? / I agree / Me too / How about you?" },
+          {
+            name: "Topic shift",
+            statement: "By the way / Speaking of which / Anyway / Oh, and...",
+          },
+          {
+            name: "Responses",
+            statement: "Really? / I agree / Me too / How about you?",
+          },
         ],
         workedExample: {
-          problem: "Speaker A: 'The test was hard.' Speaker B: 'Really? I thought it was easy.' What is Speaker B's opinion?",
-          solution: "Speaker B disagrees — they thought the test was easy, opposite to A.",
+          problem:
+            "Speaker A: 'The test was hard.' Speaker B: 'Really? I thought it was easy.' What is Speaker B's opinion?",
+          solution:
+            "Speaker B disagrees — they thought the test was easy, opposite to A.",
         },
       },
       questions: [
@@ -538,13 +929,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Topic-shift phrases", statement: "'By the way', 'Anyway', 'Speaking of which' introduce new topics." },
+              {
+                kind: "convention",
+                name: "Topic-shift phrases",
+                statement:
+                  "'By the way', 'Anyway', 'Speaking of which' introduce new topics.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'By the way' signals topic change.", working: "by the way", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'By the way' signals topic change.",
+                working: "by the way",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** By the way...",
-            commonErrors: ["Choosing an opinion phrase instead of a topic-shift phrase."],
+            commonErrors: [
+              "Choosing an opinion phrase instead of a topic-shift phrase.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -562,12 +966,32 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Topic tracking", statement: "Each topic-shift introduces a new subject to track." },
+              {
+                kind: "skill",
+                name: "Topic tracking",
+                statement:
+                  "Each topic-shift introduces a new subject to track.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — topic 1: maths homework (hard, question 5).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — topic 2: cinema plans on Friday.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — both topics identified distinctly.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — topic 1: maths homework (hard, question 5).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — topic 2: cinema plans on Friday.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — both topics identified distinctly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Two topics: maths homework and cinema plans.",
             commonErrors: ["Merging both topics into one."],
@@ -588,15 +1012,41 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion tracking + compromise", statement: "Each speaker holds a view; a compromise combines both." },
+              {
+                kind: "skill",
+                name: "Opinion tracking + compromise",
+                statement:
+                  "Each speaker holds a view; a compromise combines both.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Anna prefers the coast; Ben prefers the mountains.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — Anna's reason: better beaches for swimming.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — compromise: coast for a week + mountains for a weekend.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion C: Speaking — explanation of the resolution is clear.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Anna prefers the coast; Ben prefers the mountains.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — Anna's reason: better beaches for swimming.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — compromise: coast for a week + mountains for a weekend.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explanation of the resolution is clear.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Anna: coast; Ben: mountains. Compromise: visit both — coast a week, mountains a weekend.",
+            finalAnswer:
+              "Anna: coast; Ben: mountains. Compromise: visit both — coast a week, mountains a weekend.",
             commonErrors: ["Saying one person 'won' — they compromised."],
             examinerNote: "Must show both opinions AND the compromise.",
           },
@@ -613,28 +1063,102 @@ export const lesson11: Lesson = {
           },
           stem: "Read the dialogue and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the main plan being made?", marks: 1 },
-            { label: "b", prompt: "Why does Leo want to start early?", marks: 1 },
-            { label: "c", prompt: "Why can't Nina come on Saturday? What day is finally chosen?", marks: 2 },
-            { label: "d", prompt: "Write a 4-6 line dialogue where three friends plan something else (e.g. a study session or a trip). Include one problem and its solution.", marks: 4 },
+            {
+              label: "a",
+              prompt: "What is the main plan being made?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Why does Leo want to start early?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Why can't Nina come on Saturday? What day is finally chosen?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 4-6 line dialogue where three friends plan something else (e.g. a study session or a trip). Include one problem and its solution.",
+              marks: 4,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dialogue comprehension + production", statement: "Extract plan, reasons and changes; produce a plan dialogue with a problem/solution." },
+              {
+                kind: "skill",
+                name: "Dialogue comprehension + production",
+                statement:
+                  "Extract plan, reasons and changes; produce a plan dialogue with a problem/solution.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A: Listening — friends plan a hike on the weekend.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — it gets hot in the afternoon.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A: Listening — family lunch on Saturday; Sunday chosen.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A: Listening — both facts correct.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Criterion C: Speaking — 4-6 line dialogue with named speakers taking turns.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — includes a problem and its solution.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — correct question forms and punctuation.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — sounds like a natural planning conversation.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A: Listening — friends plan a hike on the weekend.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A: Listening — it gets hot in the afternoon.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A: Listening — family lunch on Saturday; Sunday chosen.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion A: Listening — both facts correct.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — 4-6 line dialogue with named speakers taking turns.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — includes a problem and its solution.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — correct question forms and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — sounds like a natural planning conversation.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) hike (b) afternoon heat (c) family lunch; Sunday (d) correct planning dialogue.",
-            commonErrors: ["Missing the day change to Sunday.", "Dialogue without a problem/solution."],
+            finalAnswer:
+              "(a) hike (b) afternoon heat (c) family lunch; Sunday (d) correct planning dialogue.",
+            commonErrors: [
+              "Missing the day change to Sunday.",
+              "Dialogue without a problem/solution.",
+            ],
             examinerNote: "(d) must contain both a problem and a resolution.",
           },
         },
@@ -655,10 +1179,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Conversation responses", statement: "'Me too', 'I agree', 'Really?' respond to what was said." },
+              {
+                kind: "convention",
+                name: "Conversation responses",
+                statement:
+                  "'Me too', 'I agree', 'Really?' respond to what was said.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Me too' agrees with the previous speaker.", working: "Me too", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Me too' agrees with the previous speaker.",
+                working: "Me too",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** Me too.",
             commonErrors: ["Choosing a dismissive phrase."],
@@ -682,10 +1217,20 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Turn-taking", statement: "Speakers alternate who speaks when." },
+              {
+                kind: "definition",
+                name: "Turn-taking",
+                statement: "Speakers alternate who speaks when.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — turn-taking = alternating speakers.", working: "turns to speak", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — turn-taking = alternating speakers.",
+                working: "turns to speak",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Taking turns to speak",
             commonErrors: ["Confusing it with topic changes."],
@@ -715,13 +1260,25 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Speaker tracking", statement: "Names and pronouns show who says what." },
+              {
+                kind: "skill",
+                name: "Speaker tracking",
+                statement: "Names and pronouns show who says what.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Jo says 'we could go to the new sports centre'.", working: "Jo", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Jo says 'we could go to the new sports centre'.",
+                working: "Jo",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Jo",
-            commonErrors: ["Attributing the suggestion to Kim, who only agrees."],
+            commonErrors: [
+              "Attributing the suggestion to Kim, who only agrees.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -733,7 +1290,10 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Focus on the content words and keep listening" },
+              {
+                id: "a",
+                text: "Focus on the content words and keep listening",
+              },
               { id: "b", text: "Ask the speaker to repeat everything" },
               { id: "c", text: "Guess the topic and leave" },
               { id: "d", text: "Stop listening completely" },
@@ -742,12 +1302,24 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening strategies", statement: "Content words carry the main ideas; small words can be missed safely." },
+              {
+                kind: "skill",
+                name: "Listening strategies",
+                statement:
+                  "Content words carry the main ideas; small words can be missed safely.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — content words preserve the main ideas.", working: "content words", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — content words preserve the main ideas.",
+                working: "content words",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Focus on the content words and keep listening",
+            finalAnswer:
+              "**(a)** Focus on the content words and keep listening",
             commonErrors: ["Thinking one missed word ruins comprehension."],
             examinerNote: "A1 for (b).",
           },
@@ -775,10 +1347,20 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion tracking", statement: "Track each speaker's stance separately." },
+              {
+                kind: "skill",
+                name: "Opinion tracking",
+                statement: "Track each speaker's stance separately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Ruby says phones 'help us learn'.", working: "help us learn", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Ruby says phones 'help us learn'.",
+                working: "help us learn",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** They help students learn.",
             commonErrors: ["Attributing Max's view to Ruby."],
@@ -802,10 +1384,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite disagreement", statement: "'I see your point, but...' disagrees without being rude." },
+              {
+                kind: "convention",
+                name: "Polite disagreement",
+                statement:
+                  "'I see your point, but...' disagrees without being rude.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — polite disagreement keeps the conversation friendly.", working: "I see your point, but", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — polite disagreement keeps the conversation friendly.",
+                working: "I see your point, but",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** I see your point, but I found it difficult.",
             commonErrors: ["Choosing a rude or dismissive response."],
@@ -829,10 +1422,20 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Speaker counting", statement: "Each named speaker is one participant." },
+              {
+                kind: "skill",
+                name: "Speaker counting",
+                statement: "Each named speaker is one participant.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Nina, Omar and Lena = 3 speakers.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Nina, Omar and Lena = 3 speakers.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting turns instead of speakers."],
@@ -859,11 +1462,27 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Topic-shift phrases", statement: "'By the way' and 'Anyway' signal new topics." },
+              {
+                kind: "convention",
+                name: "Topic-shift phrases",
+                statement: "'By the way' and 'Anyway' signal new topics.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'By the way' and 'Anyway' = 2 shift phrases.", working: "2", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — homework, cinema, new teacher = 3 topics.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'By the way' and 'Anyway' = 2 shift phrases.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — homework, cinema, new teacher = 3 topics.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2 topic-shift phrases; 3 topics.",
             commonErrors: ["Counting 'Yeah' as a topic shift."],
@@ -878,13 +1497,30 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite disagreement", statement: "Acknowledge the other view, then give yours: 'I see your point, but...'" },
+              {
+                kind: "convention",
+                name: "Polite disagreement",
+                statement:
+                  "Acknowledge the other view, then give yours: 'I see your point, but...'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — phrase politely signals disagreement.", working: "I see your point, but...", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — phrase is grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — phrase politely signals disagreement.",
+                working: "I see your point, but...",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — phrase is grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I see your point, but...' / 'I'm not sure I agree...'",
+            finalAnswer:
+              "e.g. 'I see your point, but...' / 'I'm not sure I agree...'",
             commonErrors: ["Rude phrases like 'You're wrong'."],
             examinerNote: "Must be polite, not just negative.",
           },
@@ -903,14 +1539,34 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion + resolution tracking", statement: "Track each speaker's view and the final decision." },
+              {
+                kind: "skill",
+                name: "Opinion + resolution tracking",
+                statement: "Track each speaker's view and the final decision.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Priya likes the Italian place; Sam thinks it is expensive.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — final decision: the Chinese restaurant (cheaper, Sam likes it).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion C: Speaking — both parts answered clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Priya likes the Italian place; Sam thinks it is expensive.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — final decision: the Chinese restaurant (cheaper, Sam likes it).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — both parts answered clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Priya: good food worth the price; Sam: too expensive. They choose the Chinese restaurant.",
+            finalAnswer:
+              "Priya: good food worth the price; Sam: too expensive. They choose the Chinese restaurant.",
             commonErrors: ["Missing the final decision change to Chinese."],
             examinerNote: "Must include the final choice.",
           },
@@ -929,15 +1585,41 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Problem-solution tracking", statement: "Identify the problem, the compromise and the task split." },
+              {
+                kind: "skill",
+                name: "Problem-solution tracking",
+                statement:
+                  "Identify the problem, the compromise and the task split.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — problem: poster due Friday but Tom and Ana can't work Saturday.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — solution: Ben works Saturday morning and Sunday evening.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — task split: Tom writing; Ana and Ben pictures.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion C: Speaking — all three parts explained clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — problem: poster due Friday but Tom and Ana can't work Saturday.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — solution: Ben works Saturday morning and Sunday evening.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — task split: Tom writing; Ana and Ben pictures.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — all three parts explained clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Problem: Saturday clash. Solution: Ben + split tasks. Tom = writing; Ana/Ben = pictures.",
+            finalAnswer:
+              "Problem: Saturday clash. Solution: Ben + split tasks. Tom = writing; Ana/Ben = pictures.",
             commonErrors: ["Missing the task split detail."],
             examinerNote: "All three elements needed.",
           },
@@ -948,25 +1630,82 @@ export const lesson11: Lesson = {
           totalMarks: 6,
           stem: "Write a short dialogue where three friends plan a surprise party for a classmate.",
           parts: [
-            { label: "a", prompt: "Write an opening where the plan is suggested.", marks: 1 },
-            { label: "b", prompt: "Include one problem and its solution.", marks: 2 },
-            { label: "c", prompt: "End with a clear final decision or arrangement.", marks: 1 },
-            { label: "d", prompt: "Use natural responses like 'Really?', 'Me too', 'How about...?'.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write an opening where the plan is suggested.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Include one problem and its solution.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "End with a clear final decision or arrangement.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Use natural responses like 'Really?', 'Me too', 'How about...?'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Dialogue production", statement: "Natural turn-taking, responses and a problem/solution structure." },
+              {
+                kind: "convention",
+                name: "Dialogue production",
+                statement:
+                  "Natural turn-taking, responses and a problem/solution structure.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — clear suggestion opens the dialogue.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — a real problem is raised.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — the problem is resolved.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion B: Reading — dialogue ends with a clear decision.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — natural response phrases used.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — correct punctuation and turn format.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — clear suggestion opens the dialogue.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — a real problem is raised.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — the problem is resolved.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — dialogue ends with a clear decision.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — natural response phrases used.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — correct punctuation and turn format.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Dialogue with suggestion + problem + solution + decision + natural responses.",
+            finalAnswer:
+              "Dialogue with suggestion + problem + solution + decision + natural responses.",
             commonErrors: ["No problem/solution.", "Speakers talking at once."],
             examinerNote: "Must sound like a real conversation.",
           },

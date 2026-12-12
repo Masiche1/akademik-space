@@ -219,7 +219,10 @@ export const lesson41: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Writing about a different economy" },
-              { id: "b", text: "Using the stimulus material to support your answer" },
+              {
+                id: "b",
+                text: "Using the stimulus material to support your answer",
+              },
               { id: "c", text: "Listing all definitions" },
               { id: "d", text: "Rewriting the question" },
             ],
@@ -235,13 +238,13 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Application means using the given data, not generic theory.",
+                reasoning:
+                  "Application means using the given data, not generic theory.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Using the stimulus material to support your answer",
+            finalAnswer: "Using the stimulus material to support your answer",
           },
         },
         {
@@ -368,7 +371,10 @@ export const lesson41: Lesson = {
             choices: [
               { id: "a", text: "To replace all theory questions" },
               { id: "b", text: "To give the answers away" },
-              { id: "c", text: "To provide context and data for the questions" },
+              {
+                id: "c",
+                text: "To provide context and data for the questions",
+              },
               { id: "d", text: "To test spelling" },
             ],
             correctChoiceId: "c",
@@ -383,13 +389,13 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The extract supplies the case material the questions refer to.",
+                reasoning:
+                  "The extract supplies the case material the questions refer to.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "To provide context and data for the questions",
+            finalAnswer: "To provide context and data for the questions",
           },
         },
         {

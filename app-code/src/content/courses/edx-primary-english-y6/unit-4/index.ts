@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Critical Analysis, Formal Writing and Advanced Narrative",
   description:
     "Year 6 extension: critical evaluation, purpose/audience and text structure; speeches and formal correspondence; advanced narrative craft and style editing.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

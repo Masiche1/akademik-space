@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  chainFigure,
+  labeledFigure,
+} from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "esc7-u1-lesson-1-2",
@@ -37,10 +42,35 @@ export const lesson12: Lesson = {
           {
             heading: "Food chains",
             body: "**Producers** (plants, algae) capture sunlight via photosynthesis — the ultimate energy source for almost all ecosystems. **Primary consumers** (herbivores) eat producers; **secondary consumers** (carnivores) eat herbivores; **tertiary consumers** eat secondary consumers. **Decomposers** (bacteria, fungi) break down dead matter, recycling nutrients.\n\nArrows in food chains point **toward the eater** — showing energy flow: grass → rabbit → fox means energy flows grass→rabbit→fox. Only ~10% of energy transfers between levels; the rest is lost as heat.",
+            figure: chainFigure(["Grass", "Rabbit", "Fox"], {
+              subs: ["producer", "herbivore", "carnivore"],
+              arrowLabel: "energy",
+              caption:
+                "Arrows point toward the eater — energy flows grass → rabbit → fox.",
+            }),
           },
           {
             heading: "Food webs and balance",
             body: "Real ecosystems are **food webs** — interconnected chains. Removing one species affects many: fewer foxes → more rabbits → less grass → soil erosion. **Keystone species** have disproportionate impact (e.g. sea otters controlling urchins).\n\n**Abiotic factors**: temperature, light, water, pH, soil — non-living components affecting all organisms. **Biotic factors**: living components — competition, predation, disease. Ecosystems are dynamic balances, not static states.",
+            figure: acctTable(
+              ["Factor type", "Examples", "Effect on organisms"],
+              [
+                [
+                  "Abiotic (non-living)",
+                  "Temperature, light, water, pH, soil",
+                  "Limits where organisms can live",
+                ],
+                [
+                  "Biotic (living)",
+                  "Competition, predation, disease",
+                  "Affects population sizes",
+                ],
+              ],
+              {
+                caption:
+                  "Ecosystems balance abiotic and biotic factors — change one and the balance shifts.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -59,6 +89,15 @@ export const lesson12: Lesson = {
             "Draw a food chain: grass is eaten by rabbits, rabbits by foxes, dead organisms by bacteria.",
           solution:
             "Grass → rabbit → fox; dead matter → bacteria (decomposer).",
+          figure: chainFigure(
+            ["Grass", "Rabbit", "Fox", "Decomposers"],
+            {
+              subs: ["producer", "herbivore", "carnivore", "recycle nutrients"],
+              arrowLabel: "energy",
+              caption:
+                "The grazing chain plus decomposers breaking down dead matter.",
+            },
+          ),
         },
       },
       questions: [
@@ -138,6 +177,19 @@ export const lesson12: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain why only about 10% of energy transfers between trophic levels.",
+          figure: acctTable(
+            ["Trophic level", "Example", "Energy available"],
+            [
+              ["Producer", "Grass", "100% (from sunlight)"],
+              ["Primary consumer", "Rabbit", "~10%"],
+              ["Secondary consumer", "Fox", "~1%"],
+              ["Tertiary consumer", "Eagle", "~0.1%"],
+            ],
+            {
+              title: "Energy pyramid",
+              caption: "Only ~10% of the energy at one level reaches the next.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -260,10 +312,58 @@ export const lesson12: Lesson = {
           {
             heading: "Adaptations",
             body: "**Structural adaptations**: physical features — camel's hump (fat storage), polar bear's thick fur, cactus spines (reduce water loss). **Behavioural adaptations**: actions — hibernation, migration, nocturnal hunting. **Physiological adaptations**: internal processes — venom production, antifreeze proteins in fish.\n\nAdaptations arise through **natural selection** over generations: individuals with advantageous traits survive and reproduce more. An adaptation is 'fit for purpose' — it improves survival in a specific environment.",
+            figure: acctTable(
+              ["Type", "What changes", "Examples"],
+              [
+                [
+                  "Structural",
+                  "Body features",
+                  "Camel's hump, polar bear fur, cactus spines",
+                ],
+                [
+                  "Behavioural",
+                  "Actions",
+                  "Hibernation, migration, nocturnal hunting",
+                ],
+                [
+                  "Physiological",
+                  "Internal processes",
+                  "Venom production, antifreeze proteins",
+                ],
+              ],
+              {
+                caption:
+                  "Adaptations come in three types: structural, behavioural and physiological.",
+              },
+            ),
           },
           {
             heading: "Interdependence",
             body: "Species depend on each other: **pollinators** (bees) and **flowers** (mutualism — both benefit); **predator-prey** relationships keep populations balanced; **decomposers** recycle nutrients for producers. Remove one partner and both suffer.\n\n**Habitat destruction** breaks these relationships — deforestation removes pollinators, fragmenting ecosystems. Conservation means protecting whole ecosystems, not just individual species. Biodiversity (variety of life) makes ecosystems resilient — diverse systems recover better from disturbances.",
+            figure: acctTable(
+              ["Relationship", "Partners", "How they depend"],
+              [
+                [
+                  "Mutualism",
+                  "Bees and flowers",
+                  "Bees get nectar; flowers get pollinated",
+                ],
+                [
+                  "Predator–prey",
+                  "Fox and rabbit",
+                  "Fox eats rabbit; rabbit numbers control fox numbers",
+                ],
+                [
+                  "Decomposition",
+                  "Bacteria/fungi and dead matter",
+                  "Decomposers recycle nutrients back to producers",
+                ],
+              ],
+              {
+                caption:
+                  "Species rely on each other — remove one partner and both suffer.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -282,6 +382,146 @@ export const lesson12: Lesson = {
           problem: "Why do cacti have spines instead of leaves?",
           solution:
             "Spines reduce surface area for water loss — adaptation to arid environments; leaves would lose too much water through transpiration.",
+          figure: labeledFigure({
+            width: 340,
+            height: 250,
+            shapes: [
+              {
+                t: "line",
+                x1: 20,
+                y1: 190,
+                x2: 320,
+                y2: 190,
+                stroke: "#94a3b8",
+                strokeWidth: 3,
+              },
+              {
+                t: "path",
+                d: "M160 190 Q 150 215 130 225",
+                fill: "none",
+                stroke: "#92400e",
+                strokeWidth: 4,
+              },
+              {
+                t: "path",
+                d: "M180 190 Q 190 215 210 225",
+                fill: "none",
+                stroke: "#92400e",
+                strokeWidth: 4,
+              },
+              {
+                t: "path",
+                d: "M170 190 L 170 230",
+                fill: "none",
+                stroke: "#92400e",
+                strokeWidth: 4,
+              },
+              {
+                t: "rect",
+                x: 145,
+                y: 90,
+                w: 50,
+                h: 100,
+                rx: 25,
+                fill: "url(#g-green)",
+                stroke: "#4d7c0f",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 105,
+                y: 115,
+                w: 24,
+                h: 60,
+                rx: 12,
+                fill: "url(#g-green)",
+                stroke: "#4d7c0f",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 120,
+                y: 135,
+                w: 30,
+                h: 20,
+                rx: 10,
+                fill: "url(#g-green)",
+                stroke: "#4d7c0f",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 215,
+                y: 100,
+                w: 24,
+                h: 70,
+                rx: 12,
+                fill: "url(#g-green)",
+                stroke: "#4d7c0f",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 195,
+                y: 130,
+                w: 30,
+                h: 20,
+                rx: 10,
+                fill: "url(#g-green)",
+                stroke: "#4d7c0f",
+                strokeWidth: 2,
+              },
+              {
+                t: "circle",
+                cx: 170,
+                cy: 80,
+                r: 10,
+                fill: "url(#g-rose)",
+                stroke: "#be185d",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 150,
+                y1: 115,
+                x2: 142,
+                y2: 105,
+                stroke: "#475569",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 185,
+                y1: 140,
+                x2: 195,
+                y2: 132,
+                stroke: "#475569",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              {
+                text: "spines — reduce water loss",
+                at: [30, 100],
+                target: [148, 125],
+                anchor: "end",
+              },
+              {
+                text: "stem — stores water",
+                at: [300, 140],
+                target: [195, 150],
+                anchor: "start",
+              },
+              {
+                text: "wide shallow roots — absorb rain fast",
+                at: [55, 232],
+                target: [160, 218],
+                anchor: "end",
+              },
+            ],
+            caption:
+              "Cactus adaptations: spines instead of leaves, water-storing stem, shallow wide roots.",
+          }),
         },
       },
       questions: [
@@ -471,6 +711,69 @@ export const lesson12: Lesson = {
             commonErrors: [
               "Adaptations not desert-specific.",
               "No necessity link.",
+            ],
+          },
+        },
+        {
+          id: "esc7-u1-adaptation-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table lists four features of different organisms. For each feature, state whether it is a structural, behavioural or physiological adaptation, and explain how it helps the organism survive.",
+          figure: acctTable(
+            ["Organism", "Feature", "Environment"],
+            [
+              ["Arctic fox", "Thick white fur", "Cold, snowy tundra"],
+              ["Salmon", "Returns upstream to spawn", "Cold rivers and sea"],
+              ["Venomous snake", "Produces venom", "Temperate forests"],
+              ["Camel", "Stores fat in its hump", "Hot desert"],
+            ],
+            {
+              title: "Adaptation examples",
+              caption:
+                "Each feature must be matched to its adaptation type and survival benefit.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Adaptation types",
+                statement:
+                  "Structural=body features; behavioural=actions; physiological=internal processes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "White fur = structural; camouflage + insulation in snow.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Spawning migration = behavioural; reaches breeding grounds.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Venom production = physiological; internal process for defence/hunting.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Fat-storing hump = structural; energy/water reserve in desert.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Thick white fur = structural (camouflage/insulation); upstream spawning = behavioural; venom = physiological; hump fat = structural (energy reserve).",
+            commonErrors: [
+              "Mixing up behavioural and physiological adaptations.",
+              "Naming the type but not the survival benefit.",
             ],
           },
         },

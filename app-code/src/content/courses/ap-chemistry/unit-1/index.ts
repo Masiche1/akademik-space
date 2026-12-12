@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apch-u1",
   code: "1",
   title: "Atomic Structure and Periodicity",
-  description: "Subatomic particles, electron configuration, periodic trends, and intermolecular forces.",
+  description:
+    "Subatomic particles, electron configuration, periodic trends, and intermolecular forces.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -8,6 +8,7 @@ export const unit6: Unit = {
   code: "6",
   number: 6,
   title: "Punctuation for Clarity and Effect",
-  description: "Punctuation for Clarity and Effect; Grammar and Sentence Control; Spelling and Proofreading.",
+  description:
+    "Punctuation for Clarity and Effect; Grammar and Sentence Control; Spelling and Proofreading.",
   lessons: [lesson61, lesson62, lesson63],
 };

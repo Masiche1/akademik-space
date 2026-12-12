@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Multiplication, Division and Fractions",
   description:
     "Multiplication and division facts for 2, 5 and 10, halves, quarters and thirds of shapes and amounts, and solving word problems.",
-  lessons: [lesson21, lesson22, lesson23, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson21,
+    lesson22,
+    lesson23,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

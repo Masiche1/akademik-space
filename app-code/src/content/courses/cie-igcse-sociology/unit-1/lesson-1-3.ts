@@ -559,7 +559,9 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "(c) Marxism.",
-            commonErrors: ["Confusing Marxist conflict theory with functionalist consensus theory."],
+            commonErrors: [
+              "Confusing Marxist conflict theory with functionalist consensus theory.",
+            ],
           },
         },
         {
@@ -616,7 +618,10 @@ export const lesson13: Lesson = {
                 id: "a",
                 text: "Explain society through large-scale forces like institutions and class",
               },
-              { id: "b", text: "Reject the idea that society shapes individuals" },
+              {
+                id: "b",
+                text: "Reject the idea that society shapes individuals",
+              },
               { id: "c", text: "Study only small face-to-face interactions" },
               {
                 id: "d",
@@ -746,8 +751,7 @@ export const lesson13: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Compare with Marxism and reach a justified judgement.",
+              prompt: "Compare with Marxism and reach a justified judgement.",
               marks: 3,
             },
           ],

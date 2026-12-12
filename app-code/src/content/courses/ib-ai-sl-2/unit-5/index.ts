@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "aisl-u5",
   code: "5",
   title: "Probability",
-  description: "Work with theoretical and experimental probability, conditional probability, discrete random variables, the binomial distribution and the normal distribution.",
+  description:
+    "Work with theoretical and experimental probability, conditional probability, discrete random variables, the binomial distribution and the normal distribution.",
   lessons: [lesson51, lesson52, lesson53],
 };

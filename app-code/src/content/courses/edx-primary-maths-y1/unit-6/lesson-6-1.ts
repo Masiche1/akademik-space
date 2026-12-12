@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { polygonFigure } from "../figures.ts";
 
 export const lesson61: Lesson = {
   id: "edpm1-u6-lesson-6-1",
@@ -37,6 +38,15 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore describing and sorting shapes as part of shape, measure and real-life problems. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: polygonFigure({
+              points: [
+                [0, 0],
+                [4, 0],
+                [4, 4],
+                [0, 4],
+              ],
+              caption: "A square: 4 equal sides and 4 corners.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -198,6 +208,47 @@ export const lesson61: Lesson = {
             finalAnswer: "**(c)** 5",
           },
         },
+        {
+          id: "edpm1-u6-l1c1q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows a shape. How many sides does it have?",
+          figure: polygonFigure({
+            points: [
+              [0, 0],
+              [4, 0],
+              [2, 3.5],
+            ],
+            caption: "A triangle.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "3" },
+              { id: "b", text: "4" },
+              { id: "c", text: "5" },
+              { id: "d", text: "6" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Triangle",
+                statement: "3 straight sides.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the sides of the triangle: 3.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 3",
+          },
+        },
       ],
     },
     {
@@ -209,6 +260,15 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore describing and sorting shapes as part of shape, measure and real-life problems. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: polygonFigure({
+              points: [
+                [0, 0],
+                [4, 0],
+                [4, 4],
+                [0, 4],
+              ],
+              caption: "A square: 4 equal sides and 4 corners.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -369,6 +429,42 @@ export const lesson61: Lesson = {
               { reasoning: "Data = information.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** A list of names",
+          },
+        },
+        {
+          id: "edpm1-u6-l1c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows a rectangle. How many corners does it have?",
+          figure: polygonFigure({
+            points: [
+              [0, 0],
+              [5, 0],
+              [5, 3],
+              [0, 3],
+            ],
+            caption: "A rectangle.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number of corners", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Rectangle",
+                statement: "4 corners (vertices).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the corners of the rectangle: 4.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "4 corners",
           },
         },
       ],

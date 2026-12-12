@@ -419,7 +419,11 @@ export const lesson52: Lesson = {
             ],
             steps: [
               { reasoning: "Concept.", marks: 1, markCode: "M" },
-              { reasoning: "Benefits for management.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Benefits for management.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Limitations.", marks: 1, markCode: "A" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
@@ -737,7 +741,10 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "An isolated pillar of rock separated from the headland" },
+              {
+                id: "a",
+                text: "An isolated pillar of rock separated from the headland",
+              },
               { id: "b", text: "A collapsed arch section" },
               { id: "c", text: "A ridge of sand across a bay" },
               { id: "d", text: "A submerged rock shelf" },
@@ -746,7 +753,11 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stack", statement: "Isolated pillar." },
+              {
+                kind: "definition",
+                name: "Stack",
+                statement: "Isolated pillar.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(a)** Isolated pillar",
@@ -814,8 +825,16 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Groynes: function/effects.", marks: 1, markCode: "M" },
-              { reasoning: "Breakwaters: function/effects.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Groynes: function/effects.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Breakwaters: function/effects.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Comparison.", marks: 1, markCode: "M" },
               { reasoning: "Conclusion.", marks: 1, markCode: "A" },
             ],

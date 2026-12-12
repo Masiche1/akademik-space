@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson34: Lesson = {
   id: "cieibs-u3-lesson-3-4",
@@ -42,10 +43,43 @@ export const lesson34: Lesson = {
           {
             heading: "Profitability ratios",
             body: "Gross profit margin = gross profit / revenue × 100 — shows how much is left after direct costs. Net profit margin = net profit / revenue × 100 — shows overall efficiency after all costs. Higher margins mean better performance, but compare against industry averages.",
+            figure: acctTable(
+              ["Ratio", "Formula", "What it measures"],
+              [
+                [
+                  "Gross profit margin",
+                  "Gross profit ÷ revenue × 100",
+                  "Profit after direct costs",
+                ],
+                [
+                  "Net profit margin",
+                  "Net profit ÷ revenue × 100",
+                  "Profit after ALL costs",
+                ],
+              ],
+              { title: "Profitability ratios" },
+            ),
           },
           {
             heading: "Liquidity ratios",
             body: "Current ratio = current assets / current liabilities — above 1 means short-term debts can be covered; below 1 signals liquidity risk. Ratios matter more than raw profit figures because they show performance relative to size.",
+            figure: acctTable(
+              ["Current ratio", "Reading", "Signal"],
+              [
+                [
+                  "Below 1",
+                  "Assets < liabilities",
+                  "Liquidity risk — can't cover debts",
+                ],
+                ["Around 1.5–2", "Comfortable cover", "Healthy"],
+                [
+                  "Above 3",
+                  "Too much idle cash/stock",
+                  "Inefficient — money not working",
+                ],
+              ],
+              { title: "Interpreting the current ratio" },
+            ),
           },
         ],
         keyFormulas: [
@@ -61,6 +95,15 @@ export const lesson34: Lesson = {
             "Revenue $100,000; gross profit $40,000; net profit $10,000; current assets $25,000; current liabilities $20,000. Calculate margins and current ratio.",
           solution:
             "Gross margin = 40%; net margin = 10%; current ratio = 25/20 = 1.25.",
+          figure: acctTable(
+            ["Ratio", "Calculation", "Result"],
+            [
+              ["Gross margin", "40,000 ÷ 100,000", "40%"],
+              ["Net margin", "10,000 ÷ 100,000", "10%"],
+              ["Current ratio", "25,000 ÷ 20,000", "1.25 : 1"],
+            ],
+            { title: "Ratio calculations" },
+          ),
         },
       },
       questions: [
@@ -69,6 +112,14 @@ export const lesson34: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Revenue is $50,000 and net profit is $5,000. What is the net profit margin?",
+          figure: acctTable(
+            ["Item", "Amount"],
+            [
+              ["Revenue", "$50,000"],
+              ["Net profit", "$5,000"],
+            ],
+            { title: "Given data" },
+          ),
           response: {
             type: "mcq",
             choices: [
@@ -103,6 +154,14 @@ export const lesson34: Lesson = {
           totalMarks: 2,
           stem: "Current assets are $30,000 and current liabilities are $15,000. Calculate and interpret the current ratio.",
           response: { type: "open" },
+          figure: acctTable(
+            ["Item", "Amount"],
+            [
+              ["Current assets", "$30,000"],
+              ["Current liabilities", "$15,000"],
+            ],
+            { title: "Given data" },
+          ),
           markscheme: {
             principles: [
               {
@@ -279,6 +338,15 @@ export const lesson34: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Revenue is $80,000, gross profit is $32,000 and net profit is $8,000. (a) Calculate the gross profit margin. (b) Calculate the net profit margin.",
+          figure: acctTable(
+            ["Item", "Amount"],
+            [
+              ["Revenue", "$80,000"],
+              ["Gross profit", "$32,000"],
+              ["Net profit", "$8,000"],
+            ],
+            { title: "Given data" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -379,6 +447,14 @@ export const lesson34: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Current assets are $60,000 and current liabilities are $40,000. (a) Calculate the current ratio. (b) If current assets fall to $30,000 while liabilities stay at $40,000, recalculate the ratio.",
+          figure: acctTable(
+            ["Scenario", "Current assets", "Current liabilities"],
+            [
+              ["Year 1", "$60,000", "$40,000"],
+              ["Year 2", "$30,000", "$40,000"],
+            ],
+            { title: "Given data" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -485,6 +561,15 @@ export const lesson34: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "Revenue is $250,000; cost of goods sold is $150,000; other expenses are $60,000. (a) Calculate the gross profit margin. (b) Calculate the net profit margin.",
+          figure: acctTable(
+            ["Item", "Amount"],
+            [
+              ["Revenue", "$250,000"],
+              ["Cost of goods sold", "$150,000"],
+              ["Other expenses", "$60,000"],
+            ],
+            { title: "Given data" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -601,6 +686,17 @@ export const lesson34: Lesson = {
           difficulty: "challenge",
           totalMarks: 8,
           stem: "(a) Define gross profit margin, net profit margin, current ratio. (b) What is gross profit margin? (c) What is the current ratio? (d) What does a current ratio above 1 mean? (e) Revenue $120,000, gross profit $48,000 — calculate gross margin. (f) Net profit $12,000 — calculate net margin. (g) Current assets $35,000, liabilities $28,000 — calculate current ratio. (h) Evaluate the firm's performance using all three ratios.",
+          figure: acctTable(
+            ["Item", "Amount"],
+            [
+              ["Revenue", "$120,000"],
+              ["Gross profit", "$48,000"],
+              ["Net profit", "$12,000"],
+              ["Current assets", "$35,000"],
+              ["Current liabilities", "$28,000"],
+            ],
+            { title: "Given data" },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -655,6 +751,80 @@ export const lesson34: Lesson = {
               },
             ],
             finalAnswer: "Ratio calculations and evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u3-rat-q17",
+          difficulty: "challenge",
+          totalMarks: 5,
+          stem: "The table shows Biz A's figures for two years. (a) Calculate gross margin, net margin and current ratio for BOTH years. (b) Has the business improved? Justify.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Item", "Year 1", "Year 2"],
+            [
+              ["Revenue", "$200,000", "$250,000"],
+              ["Gross profit", "$80,000", "$112,500"],
+              ["Net profit", "$20,000", "$37,500"],
+              ["Current assets", "$45,000", "$50,000"],
+              ["Current liabilities", "$30,000", "$25,000"],
+            ],
+            { title: "Biz A — two-year figures" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Gross margin",
+                statement: "Gross profit ÷ revenue × 100.",
+              },
+              {
+                kind: "formula",
+                name: "Net margin",
+                statement: "Net profit ÷ revenue × 100.",
+              },
+              {
+                kind: "formula",
+                name: "Current ratio",
+                statement: "Current assets ÷ current liabilities.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Year 1: gross margin = 80/200 = 40%; net margin = 20/200 = 10%; current ratio = 45/30 = 1.5.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Year 2: gross margin = 112.5/250 = 45%; net margin = 37.5/250 = 15%; current ratio = 50/25 = 2.0.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "All three ratios improved: margins up 5 and 5 points, liquidity strengthened from 1.5 to 2.0.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Higher margins mean each dollar of revenue keeps more profit; the stronger current ratio means short-term debts are better covered.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: yes, the business has clearly improved across profitability and liquidity — though a current ratio of 2.0 is healthy, not excessive.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Y1: 40%/10%/1.5 → Y2: 45%/15%/2.0 — improved on all measures.",
+            commonErrors: [
+              "Forgetting ×100 on margins, or comparing raw profit instead of ratios.",
+            ],
           },
         },
       ],

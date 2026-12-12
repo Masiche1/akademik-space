@@ -8,6 +8,7 @@ export const unit5: Unit = {
   id: "geo-u5",
   code: "5",
   title: "Food and Agriculture",
-  description: "Food systems and production, agricultural systems and intensification including GMOs, and food security, sustainability and future challenges.",
+  description:
+    "Food systems and production, agricultural systems and intensification including GMOs, and food security, sustainability and future challenges.",
   lessons: [lesson51, lesson52, lesson53, lesson54],
 };

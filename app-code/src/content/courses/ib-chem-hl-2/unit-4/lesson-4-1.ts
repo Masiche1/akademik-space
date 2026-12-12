@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "chemhl-u4-lesson-4-1",
@@ -48,14 +49,72 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Writing Kc",
+            figure: acctTable(
+              ["Species", "Role", "Power in Kc"],
+              [
+                ["SO₃", "product", "2"],
+                ["SO₂", "reactant", "2"],
+                ["O₂", "reactant", "1"],
+              ],
+              {
+                title: "Building Kc for 2SO₂ + O₂ ⇌ 2SO₃",
+                caption:
+                  "Products over reactants, each raised to its stoichiometric coefficient: $K_c = \\frac{[SO_3]^2}{[SO_2]^2[O_2]}$",
+              },
+            ),
             body: "For a general reaction $aA + bB \\rightleftharpoons cC + dD$, the equilibrium constant is $K_c = \\frac{[C]^c[D]^d}{[A]^a[B]^b}$ using equilibrium concentrations. Pure solids and pure liquids are omitted (their 'concentrations' are constant). The value of $K_c$ is constant at a given temperature — it does not change with concentration or pressure, only with temperature.",
           },
           {
             heading: "Kp for gas reactions",
+            figure: compareTables(
+              {
+                title: "Kc — solution or gas",
+                columns: ["Quantity", "Form"],
+                rows: [
+                  ["Concentrations", "$[\\,]$ in mol dm$^{-3}$"],
+                  ["Expression", "products over reactants, powers = coefficients"],
+                ],
+              },
+              {
+                title: "Kp — gas phase only",
+                columns: ["Quantity", "Form"],
+                rows: [
+                  ["Partial pressures", "$p$ in atm or Pa"],
+                  ["Expression", "same powers, pressure units"],
+                ],
+              },
+              {
+                caption:
+                  "$K_p = K_c(RT)^{\\Delta n}$ links the two; for $\\Delta n = 0$ they are numerically equal.",
+              },
+            ),
             body: "For gas-phase reactions the equilibrium constant can be written in terms of partial pressures: $K_p = \\frac{p_C^c p_D^d}{p_A^a p_B^b}$. The relationship between $K_p$ and $K_c$ is $K_p = K_c(RT)^{\\Delta n}$ where $\\Delta n$ is the change in moles of gas. For reactions with $\\Delta n = 0$ (e.g. $H_2 + I_2 \\rightleftharpoons 2HI$), $K_p = K_c$.",
           },
           {
             heading: "Reaction quotient",
+            figure: processFigure(
+              [
+                {
+                  title: "$Q < K_c$",
+                  subtitle: "too little product — forward",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "$Q = K_c$",
+                  subtitle: "at equilibrium",
+                  icon: "check-circle",
+                },
+                {
+                  title: "$Q > K_c$",
+                  subtitle: "too much product — reverse",
+                  icon: "repeat",
+                },
+              ],
+              {
+                caption:
+                  "The reaction quotient tells you which way the reaction must move to reach equilibrium.",
+              },
+            ),
             body: "The reaction quotient $Q$ has the same form as $K_c$ but uses concentrations at any moment, not just equilibrium. If $Q < K_c$ the reaction proceeds forward; if $Q > K_c$ it proceeds backward; if $Q = K_c$ the system is at equilibrium. This is the quantitative version of Le Chatelier's principle.",
           },
         ],
@@ -79,6 +138,19 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "For $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, write $K_c$ and $K_p$ expressions and state the relationship.",
+          figure: acctTable(
+            ["Species", "State", "Coefficient"],
+            [
+              ["N₂", "gas (reactant)", "1"],
+              ["H₂", "gas (reactant)", "3"],
+              ["NH₃", "gas (product)", "2"],
+            ],
+            {
+              title: "N₂ + 3H₂ ⇌ 2NH₃",
+              caption:
+                "$\\Delta n = 2 - 4 = -2$, so $K_p = K_c(RT)^{-2}$.",
+            },
+          ),
           solution:
             "$K_c = \\frac{[NH_3]^2}{[N_2][H_2]^3}$; $K_p = \\frac{p_{NH_3}^2}{p_{N_2}p_{H_2}^3}$; $K_p = K_c(RT)^{-2}$ since $\\Delta n = 2 - 4 = -2$.",
         },
@@ -172,6 +244,18 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "For $PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)$, $K_p = 0.80$ at $500$ K. Calculate $K_c$ ($R = 8.31$ J K$^{-1}$ mol$^{-1}$).",
+          figure: acctTable(
+            ["", "Gas moles"],
+            [
+              ["Reactants (PCl₅)", "1"],
+              ["Products (PCl₃ + Cl₂)", "2"],
+              ["Δn", "+1"],
+            ],
+            {
+              title: "Finding Δn",
+              caption: "$K_p = K_c(RT)^{+1}$, so $K_c = K_p/(RT)$.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -582,6 +666,19 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "For $CO(g) + 2H_2(g) \\rightleftharpoons CH_3OH(g)$, $K_c = 10.5$ mol$^{-2}$ dm$^6$ at $400$ K. A mixture contains $[CO] = 0.10$, $[H_2] = 0.20$ and $[CH_3OH] = 0.050$ mol dm$^{-3}$.",
+          figure: acctTable(
+            ["Species", "Role", "[ ] / mol dm⁻³"],
+            [
+              ["CO", "reactant", "0.10"],
+              ["H₂", "reactant", "0.20"],
+              ["CH₃OH", "product", "0.050"],
+            ],
+            {
+              title: "Current concentrations",
+              caption:
+                "Substitute into $Q = \\frac{[CH_3OH]}{[CO][H_2]^2}$ and compare with $K_c$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "$Q$", answer: 12.5 }],
@@ -961,14 +1058,64 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Setting up the ICE table",
+            figure: acctTable(
+              ["", "H₂(g)", "I₂(g)", "HI(g)"],
+              [
+                ["Initial / mol dm⁻³", "0.10", "0.10", "0"],
+                ["Change", "−x", "−x", "+2x"],
+                ["Equilibrium", "0.10 − x", "0.10 − x", "2x"],
+              ],
+              {
+                title: "ICE table — H₂ + I₂ ⇌ 2HI",
+                caption:
+                  "Each equilibrium concentration is initial + change; the stoichiometric coefficients scale the change row.",
+              },
+            ),
             body: "For a reaction $aA + bB \\rightleftharpoons cC + dD$ with initial concentrations known, make a table: Initial concentrations, Change (in terms of $x$ multiplied by stoichiometric coefficients), and Equilibrium (initial + change). For reactants the change is $-ax$, $-bx$; for products $+cx$, $+dx$. The equilibrium concentrations are then substituted into the $K_c$ expression.",
           },
           {
             heading: "Solving the quadratic",
+            figure: processFigure(
+              [
+                {
+                  title: "Substitute",
+                  subtitle: "equilibrium row → Kc expression",
+                  icon: "calculator",
+                },
+                {
+                  title: "Quadratic in x",
+                  subtitle: "$ax^2+bx+c=0$",
+                  icon: "ruler",
+                },
+                {
+                  title: "Pick valid root",
+                  subtitle: "all concentrations ≥ 0",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Two roots usually appear — only the one giving non-negative concentrations is physical.",
+              },
+            ),
             body: "Substituting equilibrium expressions into $K_c$ usually gives a quadratic in $x$: $ax^2 + bx + c = 0$. Solve with the quadratic formula or by inspection if one root is physically meaningless (negative concentration). The physically valid root is the one giving all equilibrium concentrations $\\geq 0$ and not exceeding initial amounts. For small $K$ values, the approximation $[A]_{eq} \\approx [A]_0 - ax$ may simplify the algebra.",
           },
           {
             heading: "Worked pattern",
+            figure: acctTable(
+              ["", "[H₂]", "[I₂]", "[HI]"],
+              [
+                ["Initial", "0.10", "0.10", "0"],
+                ["Change", "−x", "−x", "+2x"],
+                ["Equilibrium", "0.10 − x", "0.10 − x", "2x"],
+              ],
+              {
+                title: "ICE — H₂ + I₂ ⇌ 2HI, Kc = 50",
+                strongRows: [2],
+                caption:
+                  "Equal initial reactant concentrations give $\\frac{4x^2}{(0.10-x)^2}=50$, a perfect-square root.",
+              },
+            ),
             body: "Example: $H_2 + I_2 \\rightleftharpoons 2HI$, start with $[H_2] = [I_2] = 0.10$, $K_c = 50$. ICE gives equilibrium $[H_2] = [I_2] = 0.10 - x$, $[HI] = 2x$. Substitute: $\\frac{(2x)^2}{(0.10-x)^2} = 50$ → $\\frac{2x}{0.10-x} = \\sqrt{50} = 7.07$ → solve for $x = 0.088$. This pattern (equal initial concentrations of reactants) often gives a perfect-square root.",
           },
         ],
@@ -992,6 +1139,19 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "For $A \\rightleftharpoons B + C$ with $K_c = 0.25$, starting with $[A] = 1.0$ M only, find equilibrium concentrations.",
+          figure: acctTable(
+            ["", "[A]", "[B]", "[C]"],
+            [
+              ["Initial / mol dm⁻³", "1.0", "0", "0"],
+              ["Change", "−x", "+x", "+x"],
+              ["Equilibrium", "1 − x", "x", "x"],
+            ],
+            {
+              title: "ICE — A ⇌ B + C",
+              caption:
+                "$K_c = \\frac{x^2}{1-x} = 0.25$ gives $x^2 + 0.25x - 0.25 = 0$.",
+            },
+          ),
           solution:
             "ICE: Initial [A]=1.0, [B]=[C]=0; Change −x, +x, +x; Equilibrium [A]=1−x, [B]=[C]=x. $K_c = \\frac{x^2}{1-x} = 0.25$ → $x^2 = 0.25 - 0.25x$ → $x^2 + 0.25x - 0.25 = 0$ → $x = 0.39$. So [A]=0.61, [B]=[C]=0.39 M.",
         },
@@ -1086,6 +1246,19 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "For $H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$ with $K_c = 50$, starting with $[H_2] = [I_2] = 0.10$ M, find the equilibrium concentration of HI.",
+          figure: acctTable(
+            ["", "[H₂]", "[I₂]", "[HI]"],
+            [
+              ["Initial / mol dm⁻³", "0.10", "0.10", "0"],
+              ["Change", "−x", "−x", "+2x"],
+              ["Equilibrium", "0.10 − x", "0.10 − x", "2x"],
+            ],
+            {
+              title: "ICE table",
+              caption:
+                "$\\frac{(2x)^2}{(0.10-x)^2} = 50$ — solve for x, then [HI] = 2x.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1355,6 +1528,18 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "For $A \\rightleftharpoons B + C$ with $K_c = 0.25$, starting with $[A] = 1.0$ mol dm$^{-3}$ only, solve the ICE equation $\\frac{x^2}{1-x} = 0.25$ for $x$.",
+          figure: acctTable(
+            ["", "[A]", "[B]", "[C]"],
+            [
+              ["Initial / mol dm⁻³", "1.0", "0", "0"],
+              ["Change", "−x", "+x", "+x"],
+              ["Equilibrium", "1 − x", "x", "x"],
+            ],
+            {
+              title: "ICE table — A ⇌ B + C",
+              caption: "The equilibrium row gives $\\frac{x \\cdot x}{1-x} = 0.25$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1592,6 +1777,19 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "For $A \\rightleftharpoons B + C$ with $K_c = 0.25$, starting with $[A] = 0.50$ and $[B] = 0.10$ mol dm$^{-3}$ (and $[C] = 0$), find the equilibrium concentration of C.",
+          figure: acctTable(
+            ["", "[A]", "[B]", "[C]"],
+            [
+              ["Initial / mol dm⁻³", "0.50", "0.10", "0"],
+              ["Change", "−x", "+x", "+x"],
+              ["Equilibrium", "0.50 − x", "0.10 + x", "x"],
+            ],
+            {
+              title: "ICE table — A ⇌ B + C",
+              caption:
+                "The non-zero initial [B] matters: $\\frac{x(0.10+x)}{0.50-x} = 0.25$.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1827,6 +2025,101 @@ export const lesson41: Lesson = {
             finalAnswer: "**(c)** The extent of reaction",
             commonErrors: [
               "Confusing x with a concentration — it is the extent, multiplied by coefficients.",
+            ],
+          },
+        },
+        {
+          id: "chemhl-u4-ice-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "For $H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$, $K_c = 8.0$ mol$^{-1}$ dm$^3$ at $700$ K. The table shows the ICE data for a mixture initially containing only $H_2$ and $I_2$. Study the figure, then answer the questions below.",
+          figure: acctTable(
+            ["", "[H₂]", "[I₂]", "[HI]"],
+            [
+              ["Initial / mol dm⁻³", "0.15", "0.20", "0"],
+              ["Change", "−x", "−x", "+2x"],
+              ["Equilibrium", "0.15 − x", "0.20 − x", "2x"],
+            ],
+            {
+              title: "ICE table — H₂ + I₂ ⇌ 2HI",
+              caption:
+                "Substitute the equilibrium row into $K_c = \\frac{[HI]^2}{[H_2][I_2]} = 8.0$ and solve for x.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "(a) $[HI]_{eq}$ / mol dm$^{-3}$",
+                answer: 0.2,
+                tolerance: 0.001,
+                unit: "mol dm⁻³",
+              },
+              {
+                label: "(b) $[H_2]_{eq}$ / mol dm$^{-3}$",
+                answer: 0.05,
+                tolerance: 0.001,
+                unit: "mol dm⁻³",
+              },
+              {
+                label: "(c) $[I_2]_{eq}$ / mol dm$^{-3}$",
+                answer: 0.1,
+                tolerance: 0.001,
+                unit: "mol dm⁻³",
+              },
+              {
+                label: "(d) percentage of I₂ that reacted",
+                answer: 50,
+                tolerance: 0.5,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "ICE method",
+                statement:
+                  "Equilibrium row into $K_c$, solve the quadratic, take the physical root.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) Set up $\\frac{(2x)^2}{(0.15-x)(0.20-x)} = 8.0$; the physical root is $x = 0.10$, so $[HI]_{eq} = 2x = 0.20$ mol dm$^{-3}$.",
+                working: "4x^2-2.8x+0.24=0, x=0.10, [HI]=0.20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) $[H_2]_{eq} = 0.15 - x = 0.15 - 0.10 = 0.05$ mol dm$^{-3}$.",
+                working: "[H2]=0.15-0.10=0.05",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(c) $[I_2]_{eq} = 0.20 - x = 0.20 - 0.10 = 0.10$ mol dm$^{-3}$.",
+                working: "[I2]=0.20-0.10=0.10",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(d) Fraction of I$_2$ reacted $= \\frac{x}{0.20} = \\frac{0.10}{0.20}$, i.e. $50\\%$.",
+                working: "0.10/0.20 \\times 100 = 50",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $0.20$ mol dm$^{-3}$ (b) $0.05$ mol dm$^{-3}$ (c) $0.10$ mol dm$^{-3}$ (d) $50\\%$",
+            commonErrors: [
+              "Choosing the root $x = 0.60$ — it exceeds the initial [I$_2$] and gives negative concentrations.",
+              "Reporting $x$ instead of $2x$ for [HI].",
             ],
           },
         },

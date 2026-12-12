@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { measureFigure, numberLineFigure } from "../figures.ts";
 
 export const exam24: Lesson = {
   id: "edpm1-u2-exam4",
@@ -285,6 +286,72 @@ export const exam24: Lesson = {
               },
             ],
             finalAnswer: "29",
+          },
+        },
+        {
+          id: "edpm1-u2-x4-q9",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line counts in 2s but one number is missing. What number is missing?",
+          figure: numberLineFigure({
+            from: 2,
+            to: 12,
+            step: 2,
+            labels: { 8: "?" },
+            caption: "2, 4, 6, ?, 10, 12",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Number sequence",
+                statement: "Counting in 2s: 6 + 2 = 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +2: 6, then 8, then 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "8",
+          },
+        },
+        {
+          id: "edpm1-u2-x4-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The picture shows a ribbon measured with paperclips. How many paperclips long is the ribbon?",
+          figure: measureFigure([5], {
+            unit: "paperclip",
+            labels: ["ribbon"],
+            caption: "Count the paperclips end to end.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Paperclips", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Non-standard measure",
+                statement: "Length = number of same-size units end to end.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the paperclips in the figure: 5.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "5 paperclips",
           },
         },
       ],

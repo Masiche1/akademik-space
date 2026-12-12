@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  particleFigure,
+  processFigure,
+  statesFigure,
+} from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "esc7-u2-lesson-2-1",
@@ -39,10 +46,38 @@ export const lesson21: Lesson = {
           {
             heading: "Particle arrangement",
             body: "**Solids**: particles tightly packed in fixed positions, vibrating in place — gives fixed shape and volume. **Liquids**: particles close together but can slide past each other — fixed volume but takes container's shape. **Gases**: particles far apart, moving rapidly in all directions — fills any container.\n\n**Temperature effect**: heating gives particles energy → they move faster → spread further apart. Cooling → less energy → particles slow → pack closer. This explains all changes of state.",
+            figure: statesFigure({
+              caption:
+                "The three states of matter — particle spacing and movement differ in each.",
+            }),
           },
           {
             heading: "Changes of state",
             body: "**Melting** (solid→liquid), **evaporation/boiling** (liquid→gas), **condensation** (gas→liquid), **freezing** (liquid→solid), **sublimation** (solid→gas, e.g. dry ice).\n\n**During state changes**: particles gain/lose energy but temperature stays constant — energy breaks/form bonds between particles, not increases kinetic energy. Water at 0°C is ice and water simultaneously during melting.",
+            figure: processFigure(
+              [
+                {
+                  title: "Solid",
+                  subtitle: "Particles fixed, vibrating",
+                },
+                {
+                  title: "Liquid",
+                  subtitle: "Particles slide past each other",
+                  icon: "droplets",
+                },
+                {
+                  title: "Gas",
+                  subtitle: "Particles move freely",
+                  icon: "zap",
+                },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption:
+                  "Changes of state link the three states in a cycle — heating moves clockwise, cooling anticlockwise.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -60,6 +95,10 @@ export const lesson21: Lesson = {
           problem: "Why does a puddle disappear on a warm day?",
           solution:
             "Water molecules gain energy → evaporate → become water vapour gas — invisible but still present in air.",
+          figure: particleFigure("gas", {
+            caption:
+              "Evaporated water is now gas — particles far apart, moving freely through the air.",
+          }),
         },
       },
       questions: [
@@ -265,10 +304,48 @@ export const lesson21: Lesson = {
           {
             heading: "Mixtures vs compounds",
             body: "**Mixture**: two or more substances physically combined — each retains its properties, no chemical change, can be separated by physical means. **Compound**: elements chemically bonded — new substance with different properties, requires chemical reaction to separate.\n\nExamples: air (mixture of gases), salt water (mixture), steel (alloy mixture) vs water H₂O (compound), table salt NaCl (compound), CO₂ (compound).",
+            figure: compareTables(
+              {
+                title: "Mixture",
+                columns: ["Property", "Example"],
+                rows: [
+                  ["Physically combined", "Air, salt water, steel"],
+                  ["Each part keeps its properties", "Yes"],
+                  ["Separated physically", "Filtration, evaporation"],
+                ],
+              },
+              {
+                title: "Compound",
+                columns: ["Property", "Example"],
+                rows: [
+                  ["Chemically bonded", "H₂O, NaCl, CO₂"],
+                  ["New substance, new properties", "Yes"],
+                  ["Separated by chemical change", "Electrolysis, heating"],
+                ],
+              },
+              {
+                caption:
+                  "Mixtures keep their parts' properties; compounds form a new substance.",
+              },
+            ),
           },
           {
             heading: "Separation techniques",
             body: "**Filtration**: separates insoluble solid from liquid (sand from water). **Evaporation**: recovers dissolved solid (salt from water). **Distillation**: separates by boiling point — simple (solvent from dissolved solid), fractional (two miscible liquids). **Chromatography**: separates dissolved substances by different movement rates. **Magnetic separation**: separates magnetic materials. **Decanting**: pouring off liquid from settled solid.\n\nChoosing the right technique depends on the properties being exploited: solubility, boiling point, magnetism, particle size.",
+            figure: acctTable(
+              ["Technique", "Property exploited", "Example"],
+              [
+                ["Filtration", "Particle size", "Sand from water"],
+                ["Evaporation", "Boiling point", "Salt from water"],
+                ["Distillation", "Boiling point", "Ethanol from water"],
+                ["Chromatography", "Solubility", "Ink pigments"],
+                ["Magnetic separation", "Magnetism", "Iron filings"],
+              ],
+              {
+                caption:
+                  "Each separation technique exploits a different physical property.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -287,6 +364,33 @@ export const lesson21: Lesson = {
           problem: "Separate a mixture of iron filings, sand and salt.",
           solution:
             "Magnet removes iron → dissolve salt in water → filter sand → evaporate water to recover salt.",
+          figure: processFigure(
+            [
+              {
+                title: "Magnet",
+                subtitle: "Remove iron filings",
+                icon: "magnet",
+              },
+              {
+                title: "Dissolve",
+                subtitle: "Salt dissolves in water",
+                icon: "droplets",
+              },
+              {
+                title: "Filter",
+                subtitle: "Sand caught on filter paper",
+              },
+              {
+                title: "Evaporate",
+                subtitle: "Recover dry salt",
+                icon: "thermometer",
+              },
+            ],
+            {
+              caption:
+                "Four stages separate iron, salt, sand and water using different properties.",
+            },
+          ),
         },
       },
       questions: [
@@ -480,6 +584,86 @@ export const lesson21: Lesson = {
             finalAnswer:
               "Magnet→iron; dissolve+filter→sand; evaporate→salt; water collected separately",
             commonErrors: ["Wrong sequence.", "Missing component."],
+          },
+        },
+        {
+          id: "esc7-u2-mixtures-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table matches each separation technique to the physical property it exploits.",
+          figure: acctTable(
+            ["Technique", "Property exploited", "Best for"],
+            [
+              ["Filtration", "Particle size", "Insoluble solid in liquid"],
+              ["Evaporation", "Boiling point of solvent", "Dissolved solid"],
+              ["Distillation", "Boiling points of both liquids", "Two miscible liquids"],
+              ["Chromatography", "Solubility in solvent", "Dissolved pigments"],
+            ],
+            {
+              caption:
+                "Use the property exploited to choose the correct technique.",
+            },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "A dye is dissolved in ethanol along with salt crystals that will not dissolve. Using the table, which single technique could begin the separation? Justify your choice.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "A student wants pure water from salty water. Using the table, name the best technique and justify your choice.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Choosing a separation technique",
+                statement:
+                  "Match the technique to the property that differs between the components.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Filtration separates the undissolved salt crystals (insoluble solid) from the ethanol containing the dissolved dye.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Justification links particle size/insolubility to filtration from the table.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Distillation (or simple distillation) is best because water and salt have very different behaviour on heating — water evaporates, salt does not.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Justification uses the boiling-point property from the table; evaporation alone would leave the salt behind, not give pure water.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "(a) Filtration — removes the undissolved salt crystals (b) Distillation — separates water from dissolved salt by boiling point",
+            commonErrors: [
+              "Choosing evaporation for part (b) — it recovers the salt, not pure water.",
+              "Not linking the choice to the property in the table.",
+            ],
           },
         },
       ],

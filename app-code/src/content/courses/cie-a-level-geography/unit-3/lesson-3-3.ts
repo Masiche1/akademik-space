@@ -238,16 +238,30 @@ export const lesson533: Lesson = {
             choices: [
               { id: "a", text: "Travel without any infrastructure" },
               { id: "b", text: "A type of migration" },
-              { id: "c", text: "Large-scale tourism development with high visitor numbers" },
+              {
+                id: "c",
+                text: "Large-scale tourism development with high visitor numbers",
+              },
               { id: "d", text: "Tourism restricted to scientists" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mass tourism", statement: "High-volume, large-scale tourism development." },
+              {
+                kind: "definition",
+                name: "Mass tourism",
+                statement: "High-volume, large-scale tourism development.",
+              },
             ],
-            steps: [{ reasoning: "Mass tourism involves large numbers of visitors and concentrated infrastructure.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Mass tourism involves large numbers of visitors and concentrated infrastructure.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Large-scale tourism development.",
           },
         },
@@ -265,11 +279,26 @@ export const lesson533: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Tourism leakage", statement: "Leakage = revenue lost abroad; local retention = local amount / total x 100." },
+              {
+                kind: "skill",
+                name: "Tourism leakage",
+                statement:
+                  "Leakage = revenue lost abroad; local retention = local amount / total x 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "10000000 - 4000000 = 6000000 USD lost abroad.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "4000000 / 10000000 x 100 = 40%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "10000000 - 4000000 = 6000000 USD lost abroad.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "4000000 / 10000000 x 100 = 40%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 6000000 USD; b) 40%",
             commonErrors: ["Treating leakage as money spent locally."],
@@ -292,9 +321,21 @@ export const lesson533: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Eco-tourism", statement: "Responsible tourism that conserves environment and supports communities." },
+              {
+                kind: "definition",
+                name: "Eco-tourism",
+                statement:
+                  "Responsible tourism that conserves environment and supports communities.",
+              },
             ],
-            steps: [{ reasoning: "Eco-tourism emphasises low impact and sustainability.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Eco-tourism emphasises low impact and sustainability.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Minimising harm.",
           },
         },
@@ -306,14 +347,35 @@ export const lesson533: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Tourism social impacts", statement: "Tourism can diversify culture but also create tension and change identity." },
+              {
+                kind: "principle",
+                name: "Tourism social impacts",
+                statement:
+                  "Tourism can diversify culture but also create tension and change identity.",
+              },
             ],
             steps: [
-              { reasoning: "Positive: cultural exchange, jobs and improved services.", marks: 1, markCode: "M" },
-              { reasoning: "Negative: commodification, crowding, crime or loss of traditions.", marks: 1, markCode: "M" },
-              { reasoning: "Impacts depend on management and community involvement.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Positive: cultural exchange, jobs and improved services.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Negative: commodification, crowding, crime or loss of traditions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Impacts depend on management and community involvement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Tourism can enrich culture and services but may also commodify traditions and create social tension.",
+            finalAnswer:
+              "Tourism can enrich culture and services but may also commodify traditions and create social tension.",
             commonErrors: ["Only listing positive impacts."],
           },
         },
@@ -334,9 +396,21 @@ export const lesson533: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Seasonality", statement: "Tourism demand varies by season, climate or holidays." },
+              {
+                kind: "definition",
+                name: "Seasonality",
+                statement:
+                  "Tourism demand varies by season, climate or holidays.",
+              },
             ],
-            steps: [{ reasoning: "Seasonality creates peaks and troughs in tourism activity.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Seasonality creates peaks and troughs in tourism activity.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Seasonal variation in demand.",
           },
         },
@@ -354,11 +428,25 @@ export const lesson533: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Occupancy calculation", statement: "Occupied rooms = total rooms x occupancy rate." },
+              {
+                kind: "skill",
+                name: "Occupancy calculation",
+                statement: "Occupied rooms = total rooms x occupancy rate.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "200 x 0.70 = 140 rooms.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "100% - 70% = 30% empty.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "200 x 0.70 = 140 rooms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "100% - 70% = 30% empty.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 140 rooms; b) 30%",
             commonErrors: ["Multiplying occupied rooms by 200 again."],
@@ -372,17 +460,48 @@ export const lesson533: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sustainable tourism", statement: "Management must balance visitor numbers, environment, community benefit and economy." },
+              {
+                kind: "skill",
+                name: "Sustainable tourism",
+                statement:
+                  "Management must balance visitor numbers, environment, community benefit and economy.",
+              },
             ],
             steps: [
-              { reasoning: "Enforce carrying-capacity limits and visitor dispersal.", marks: 1, markCode: "M" },
-              { reasoning: "Promote local ownership to reduce leakage.", marks: 1, markCode: "M" },
-              { reasoning: "Invest in infrastructure and conservation funding.", marks: 1, markCode: "M" },
-              { reasoning: "Seasonal pricing and eco-certification can reduce pressure.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion recognises trade-offs between growth and sustainability.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Enforce carrying-capacity limits and visitor dispersal.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Promote local ownership to reduce leakage.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Invest in infrastructure and conservation funding.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Seasonal pricing and eco-certification can reduce pressure.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion recognises trade-offs between growth and sustainability.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Sustainable mass tourism requires limits, local benefit and environmental investment.",
-            commonErrors: ["Assuming eco-tourism alone solves mass-tourism problems."],
+            finalAnswer:
+              "Sustainable mass tourism requires limits, local benefit and environmental investment.",
+            commonErrors: [
+              "Assuming eco-tourism alone solves mass-tourism problems.",
+            ],
           },
         },
         {
@@ -394,7 +513,10 @@ export const lesson533: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Visitors pay no taxes" },
-              { id: "b", text: "Tourism revenue leaves the destination for foreign firms or imports" },
+              {
+                id: "b",
+                text: "Tourism revenue leaves the destination for foreign firms or imports",
+              },
               { id: "c", text: "Local hotels always profit" },
               { id: "d", text: "Airports close" },
             ],
@@ -402,9 +524,21 @@ export const lesson533: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Leakage", statement: "Revenue lost from the local economy to external owners or imports." },
+              {
+                kind: "definition",
+                name: "Leakage",
+                statement:
+                  "Revenue lost from the local economy to external owners or imports.",
+              },
             ],
-            steps: [{ reasoning: "Leakage reduces the local economic benefit of tourism.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Leakage reduces the local economic benefit of tourism.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Revenue leaves the destination.",
           },
         },
@@ -419,10 +553,20 @@ export const lesson533: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Carrying capacity", statement: "Monthly capacity = daily limit x days." },
+              {
+                kind: "skill",
+                name: "Carrying capacity",
+                statement: "Monthly capacity = daily limit x days.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Monthly capacity = 50000 x 30 = 1500000; excess = 1800000 - 1500000 = 300000 visitors.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Monthly capacity = 50000 x 30 = 1500000; excess = 1800000 - 1500000 = 300000 visitors.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "300000 visitors",
           },
@@ -437,16 +581,31 @@ export const lesson533: Lesson = {
             choices: [
               { id: "a", text: "Tourism ending after one day" },
               { id: "b", text: "One visitor causing another visitor to leave" },
-              { id: "c", text: "Tourist spending generating wider benefits throughout the local economy" },
+              {
+                id: "c",
+                text: "Tourist spending generating wider benefits throughout the local economy",
+              },
               { id: "d", text: "Prices doubling every season" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Multiplier effect", statement: "Initial tourist spending circulates through linked businesses." },
+              {
+                kind: "definition",
+                name: "Multiplier effect",
+                statement:
+                  "Initial tourist spending circulates through linked businesses.",
+              },
             ],
-            steps: [{ reasoning: "Spending creates jobs and income beyond the original transaction.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Spending creates jobs and income beyond the original transaction.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Wider economic benefits from tourist spending.",
           },
         },
@@ -458,16 +617,46 @@ export const lesson533: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Tourism evaluation", statement: "Tourism creates revenue and jobs but can degrade environments." },
+              {
+                kind: "skill",
+                name: "Tourism evaluation",
+                statement:
+                  "Tourism creates revenue and jobs but can degrade environments.",
+              },
             ],
             steps: [
-              { reasoning: "Benefits include jobs, foreign exchange and infrastructure.", marks: 1, markCode: "M" },
-              { reasoning: "Costs include pollution, habitat loss and resource pressure.", marks: 1, markCode: "M" },
-              { reasoning: "Tourism revenue can fund conservation if managed well.", marks: 1, markCode: "A" },
-              { reasoning: "Seasonality and leakage reduce net benefits.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion supports sustainable management.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Benefits include jobs, foreign exchange and infrastructure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Costs include pollution, habitat loss and resource pressure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Tourism revenue can fund conservation if managed well.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Seasonality and leakage reduce net benefits.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion supports sustainable management.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Tourism can benefit economies but must be managed to avoid environmental damage and leakage.",
+            finalAnswer:
+              "Tourism can benefit economies but must be managed to avoid environmental damage and leakage.",
             commonErrors: ["One-sided judgement."],
           },
         },
@@ -479,14 +668,35 @@ export const lesson533: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Carrying capacity", statement: "Visitor numbers must remain within environmental and social limits." },
+              {
+                kind: "principle",
+                name: "Carrying capacity",
+                statement:
+                  "Visitor numbers must remain within environmental and social limits.",
+              },
             ],
             steps: [
-              { reasoning: "Too many visitors can damage ecosystems and heritage sites.", marks: 1, markCode: "M" },
-              { reasoning: "Overcrowding reduces visitor experience and community wellbeing.", marks: 1, markCode: "M" },
-              { reasoning: "Limits help preserve the resource on which tourism depends.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Too many visitors can damage ecosystems and heritage sites.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Overcrowding reduces visitor experience and community wellbeing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Limits help preserve the resource on which tourism depends.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Carrying capacity prevents environmental degradation and preserves long-term tourism viability.",
+            finalAnswer:
+              "Carrying capacity prevents environmental degradation and preserves long-term tourism viability.",
             commonErrors: ["Treating more visitors as always better."],
           },
         },

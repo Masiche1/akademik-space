@@ -290,7 +290,10 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "remembering everything said at a party" },
               { id: "b", text: "being unable to hear any conversation" },
-              { id: "c", text: "noticing little from unattended conversations, yet instantly detecting your own name" },
+              {
+                id: "c",
+                text: "noticing little from unattended conversations, yet instantly detecting your own name",
+              },
               { id: "d", text: "dividing attention equally between two tasks" },
             ],
             correctChoiceId: "c",
@@ -300,7 +303,8 @@ export const lesson23: Lesson = {
               {
                 kind: "definition",
                 name: "Cocktail party effect",
-                statement: "Unattended input mostly filtered, own name detected.",
+                statement:
+                  "Unattended input mostly filtered, own name detected.",
               },
             ],
             steps: [
@@ -325,7 +329,10 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "automatic processing without effort" },
               { id: "b", text: "paying attention to everything equally well" },
-              { id: "c", text: "attempting multiple tasks at once, with performance usually dropping" },
+              {
+                id: "c",
+                text: "attempting multiple tasks at once, with performance usually dropping",
+              },
               { id: "d", text: "focusing on one stimulus and ignoring others" },
             ],
             correctChoiceId: "c",
@@ -345,8 +352,7 @@ export const lesson23: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Multiple tasks with reduced performance",
+            finalAnswer: "**(c)** Multiple tasks with reduced performance",
             commonErrors: ["Confusing with selective attention."],
           },
         },
@@ -358,9 +364,18 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Attention is unlimited so it cannot be the cause" },
-              { id: "b", text: "Phone use causes automatic processing of road signs" },
-              { id: "c", text: "Both tasks compete for limited attentional capacity, so driving performance drops" },
+              {
+                id: "a",
+                text: "Attention is unlimited so it cannot be the cause",
+              },
+              {
+                id: "b",
+                text: "Phone use causes automatic processing of road signs",
+              },
+              {
+                id: "c",
+                text: "Both tasks compete for limited attentional capacity, so driving performance drops",
+              },
               { id: "d", text: "Phones emit radiation that impairs vision" },
             ],
             correctChoiceId: "c",
@@ -385,8 +400,7 @@ export const lesson23: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(c)** Tasks compete for limited attention",
+            finalAnswer: "**(c)** Tasks compete for limited attention",
             commonErrors: ["Ignoring limited capacity."],
           },
         },
@@ -400,7 +414,10 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "a type of reinforcement" },
               { id: "b", text: "a physical barrier in the ear" },
-              { id: "c", text: "a mechanism that selects which information enters conscious awareness" },
+              {
+                id: "c",
+                text: "a mechanism that selects which information enters conscious awareness",
+              },
               { id: "d", text: "a memory store for all input" },
             ],
             correctChoiceId: "c",
@@ -425,9 +442,10 @@ export const lesson23: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(c)** Selects which input reaches awareness",
-            commonErrors: ["Thinking it blocks all unattended input permanently."],
+            finalAnswer: "**(c)** Selects which input reaches awareness",
+            commonErrors: [
+              "Thinking it blocks all unattended input permanently.",
+            ],
           },
         },
         {
@@ -513,7 +531,11 @@ export const lesson23: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Answer = 50 percentage points.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Answer = 50 percentage points.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "50 percentage points",
           },
@@ -546,7 +568,11 @@ export const lesson23: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Answer = 60 percentage points.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Answer = 60 percentage points.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "60 percentage points",
           },
@@ -577,8 +603,7 @@ export const lesson23: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "Focusing on one stimulus while filtering out others.",
+            finalAnswer: "Focusing on one stimulus while filtering out others.",
             commonErrors: ["Confusing with divided attention."],
           },
         },
@@ -608,7 +633,8 @@ export const lesson23: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Own name still detected — some processing continues.",
+                reasoning:
+                  "Own name still detected — some processing continues.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -620,7 +646,9 @@ export const lesson23: Lesson = {
             ],
             finalAnswer:
               "Unattended conversations are mostly filtered, but personally significant input (own name) still breaks through — evidence for a selective filter.",
-            commonErrors: ["Saying nothing from unattended input is processed."],
+            commonErrors: [
+              "Saying nothing from unattended input is processed.",
+            ],
           },
         },
         {
@@ -633,7 +661,11 @@ export const lesson23: Lesson = {
             { label: "b", prompt: "What did Cherry study?", marks: 2 },
             { label: "c", prompt: "Define divided attention.", marks: 2 },
             { label: "d", prompt: "Explain cocktail party effect.", marks: 2 },
-            { label: "e", prompt: "Why is driving while phoning dangerous?", marks: 2 },
+            {
+              label: "e",
+              prompt: "Why is driving while phoning dangerous?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1055,8 +1087,14 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "the behaviour is punished immediately" },
-              { id: "b", text: "the reinforcer is withheld and the behaviour gradually disappears" },
-              { id: "c", text: "the animal is removed from the situation permanently" },
+              {
+                id: "b",
+                text: "the reinforcer is withheld and the behaviour gradually disappears",
+              },
+              {
+                id: "c",
+                text: "the animal is removed from the situation permanently",
+              },
               { id: "d", text: "a new stimulus is paired with the old one" },
             ],
             correctChoiceId: "b",
@@ -1081,8 +1119,7 @@ export const lesson23: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(b)** Reinforcement withheld → behaviour fades",
+            finalAnswer: "**(b)** Reinforcement withheld → behaviour fades",
             commonErrors: ["Confusing with punishment."],
           },
         },
@@ -1289,7 +1326,11 @@ export const lesson23: Lesson = {
             { label: "b", prompt: "Define operant conditioning.", marks: 2 },
             { label: "c", prompt: "Define insight learning.", marks: 2 },
             { label: "d", prompt: "Define observational learning.", marks: 2 },
-            { label: "e", prompt: "Give one example of learning by observation.", marks: 2 },
+            {
+              label: "e",
+              prompt: "Give one example of learning by observation.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {

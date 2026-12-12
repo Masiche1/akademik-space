@@ -622,7 +622,8 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Any two of structure, objectivity, factual tone, purpose.",
+                reasoning:
+                  "Any two of structure, objectivity, factual tone, purpose.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -632,8 +633,11 @@ export const lesson153: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "Structured headings, factual objectivity, practical purpose.",
-            commonErrors: ["Saying reports are 'shorter' — the difference is purpose and style."],
+            finalAnswer:
+              "Structured headings, factual objectivity, practical purpose.",
+            commonErrors: [
+              "Saying reports are 'shorter' — the difference is purpose and style.",
+            ],
           },
         },
         {
@@ -653,12 +657,14 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Use factual, neutral language without emotive words.",
+                reasoning:
+                  "Use factual, neutral language without emotive words.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Present findings fairly, including unflattering ones.",
+                reasoning:
+                  "Present findings fairly, including unflattering ones.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -679,10 +685,26 @@ export const lesson153: Lesson = {
           totalMarks: 8,
           stem: "Writing a letter of application.",
           parts: [
-            { label: "a", prompt: "Give the salutation and closing for a named recipient.", marks: 2 },
-            { label: "b", prompt: "State the purpose in an opening sentence.", marks: 2 },
-            { label: "c", prompt: "Give two formal phrases you would use.", marks: 2 },
-            { label: "d", prompt: "Plan the three paragraphs of the letter.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Give the salutation and closing for a named recipient.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "State the purpose in an opening sentence.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give two formal phrases you would use.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Plan the three paragraphs of the letter.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -726,7 +748,8 @@ export const lesson153: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Second formal phrase, e.g. 'I look forward to hearing from you'.",
+                reasoning:
+                  "Second formal phrase, e.g. 'I look forward to hearing from you'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -746,13 +769,33 @@ export const lesson153: Lesson = {
             finalAnswer:
               "(a) Dear [Name]/Yours sincerely (b) early purpose (c) two formal phrases (d) three-paragraph plan",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct pairings.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct pairings.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Purpose stated.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Purpose stated.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two formal phrases.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two formal phrases.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Coherent plan.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Coherent plan.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Casual register slipping into a formal letter."],
@@ -764,10 +807,27 @@ export const lesson153: Lesson = {
           totalMarks: 9,
           stem: "Report writing.",
           parts: [
-            { label: "a", prompt: "State the main purpose of a report.", marks: 1 },
-            { label: "b", prompt: "List two structural features of a report.", marks: 2 },
-            { label: "c", prompt: "Explain how to keep a report objective.", marks: 3 },
-            { label: "d", prompt: "Draft a title and introduction for a report on a school trip.", marks: 3 },
+            {
+              label: "a",
+              prompt: "State the main purpose of a report.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "List two structural features of a report.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how to keep a report objective.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Draft a title and introduction for a report on a school trip.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -781,13 +841,15 @@ export const lesson153: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "To present factual findings for a practical purpose.",
+                reasoning:
+                  "To present factual findings for a practical purpose.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
                 part: "b",
-                reasoning: "Any two of headings, numbered sections, conclusion, title.",
+                reasoning:
+                  "Any two of headings, numbered sections, conclusion, title.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -837,15 +899,45 @@ export const lesson153: Lesson = {
             finalAnswer:
               "(a) factual findings (b) two structures (c) neutral+balanced+evidence (d) title+intro",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two features.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two features.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Objectivity explained.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Objectivity explained.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Clear draft.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Attempted.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Clear draft.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Attempted.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Persuasive rather than factual language."],
@@ -873,7 +965,8 @@ export const lesson153: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Vocabulary and sentence length adapt to the reader.",
+                reasoning:
+                  "Vocabulary and sentence length adapt to the reader.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1211,7 +1304,10 @@ export const lesson153: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Reading from a script" },
-              { id: "b", text: "Speaking to the audience using 'you' and 'we'" },
+              {
+                id: "b",
+                text: "Speaking to the audience using 'you' and 'we'",
+              },
               { id: "c", text: "Writing a formal letter" },
               { id: "d", text: "Describing scenery" },
             ],
@@ -1228,12 +1324,14 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Direct address involves the audience with 'you'/'we'.",
+                reasoning:
+                  "Direct address involves the audience with 'you'/'we'.",
                 marks: 1,
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(b)** Speaking to the audience using 'you' and 'we'",
+            finalAnswer:
+              "**(b)** Speaking to the audience using 'you' and 'we'",
             commonErrors: ["Confusing with narration or description."],
           },
         },
@@ -1289,7 +1387,8 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "They make the audience think rather than just listen.",
+                reasoning:
+                  "They make the audience think rather than just listen.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1321,7 +1420,8 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Identify genuine strengths with evaluative language.",
+                reasoning:
+                  "Identify genuine strengths with evaluative language.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1392,7 +1492,10 @@ export const lesson153: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The speech's ending" },
-              { id: "b", text: "An opening that grabs the audience's attention" },
+              {
+                id: "b",
+                text: "An opening that grabs the audience's attention",
+              },
               { id: "c", text: "A type of microphone" },
               { id: "d", text: "A stage prop" },
             ],
@@ -1414,7 +1517,8 @@ export const lesson153: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(b)** An opening that grabs the audience's attention",
+            finalAnswer:
+              "**(b)** An opening that grabs the audience's attention",
             commonErrors: ["Confusing hook with conclusion."],
           },
         },
@@ -1429,7 +1533,10 @@ export const lesson153: Lesson = {
               { id: "a", text: "To confuse the audience" },
               { id: "b", text: "There is no reason" },
               { id: "c", text: "To fill time" },
-              { id: "d", text: "Short lines land punchily while longer ones build rhythm" },
+              {
+                id: "d",
+                text: "Short lines land punchily while longer ones build rhythm",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1444,13 +1551,17 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Variety controls emphasis and rhythm for listeners.",
+                reasoning:
+                  "Variety controls emphasis and rhythm for listeners.",
                 marks: 1,
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(d)** Short lines land punchily while longer ones build rhythm",
-            commonErrors: ["Writing speeches like essays with uniform sentences."],
+            finalAnswer:
+              "**(d)** Short lines land punchily while longer ones build rhythm",
+            commonErrors: [
+              "Writing speeches like essays with uniform sentences.",
+            ],
           },
         },
         {
@@ -1470,7 +1581,8 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Any two evaluative adjectives or judgement phrases.",
+                reasoning:
+                  "Any two evaluative adjectives or judgement phrases.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1480,7 +1592,8 @@ export const lesson153: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "Judgement adjectives/phrases like 'gripping', 'thoroughly enjoyable'.",
+            finalAnswer:
+              "Judgement adjectives/phrases like 'gripping', 'thoroughly enjoyable'.",
             commonErrors: ["Listing factual details instead of judgements."],
           },
         },
@@ -1527,10 +1640,26 @@ export const lesson153: Lesson = {
           totalMarks: 8,
           stem: "Planning a speech on keeping fit.",
           parts: [
-            { label: "a", prompt: "Give a hook idea for the opening.", marks: 1 },
-            { label: "b", prompt: "Name two rhetorical devices you would use.", marks: 2 },
-            { label: "c", prompt: "Give an example of direct address.", marks: 2 },
-            { label: "d", prompt: "Write a closing line that lands punchily.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Give a hook idea for the opening.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two rhetorical devices you would use.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give an example of direct address.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a closing line that lands punchily.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1538,7 +1667,8 @@ export const lesson153: Lesson = {
               {
                 kind: "skill",
                 name: "Speech planning",
-                statement: "Hook+devices+direct address+closing=effective speech.",
+                statement:
+                  "Hook+devices+direct address+closing=effective speech.",
               },
             ],
             steps: [
@@ -1550,7 +1680,8 @@ export const lesson153: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "First device, e.g. rhetorical question or rule of three.",
+                reasoning:
+                  "First device, e.g. rhetorical question or rule of three.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1594,17 +1725,44 @@ export const lesson153: Lesson = {
             finalAnswer:
               "(a) hook (b) two devices (c) direct-address line (d) punchy close",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Hook given.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Hook given.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two devices.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two devices.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Direct address.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Direct address.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Punchy close.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Attempted.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Punchy close.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Attempted.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Speech written like an essay, without spoken devices."],
+            commonErrors: [
+              "Speech written like an essay, without spoken devices.",
+            ],
           },
         },
         {
@@ -1614,9 +1772,21 @@ export const lesson153: Lesson = {
           stem: "Writing a review.",
           parts: [
             { label: "a", prompt: "Define what a review does.", marks: 1 },
-            { label: "b", prompt: "Give two evaluative adjectives for a film.", marks: 2 },
-            { label: "c", prompt: "Explain what a balanced judgement means.", marks: 3 },
-            { label: "d", prompt: "Plan the structure of a short review.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Give two evaluative adjectives for a film.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain what a balanced judgement means.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Plan the structure of a short review.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1686,16 +1856,51 @@ export const lesson153: Lesson = {
             finalAnswer:
               "(a) evaluates+judges (b) two adjectives (c) strengths+weaknesses weighed (d) intro+points+verdict",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two adjectives.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two adjectives.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Balance explained.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Balance explained.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Coherent plan.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Some plan.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "No plan.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Coherent plan.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Some plan.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No plan.",
+                part: "d",
+              },
             ],
             commonErrors: ["A plot summary instead of an evaluation."],
           },
@@ -1727,7 +1932,8 @@ export const lesson153: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Tone is built through word choice and sentence style.",
+                reasoning:
+                  "Tone is built through word choice and sentence style.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1739,7 +1945,9 @@ export const lesson153: Lesson = {
             ],
             finalAnswer:
               "Purpose sets the attitude; audience sets the formality; together they shape tone.",
-            commonErrors: ["Choosing a tone without considering purpose or audience."],
+            commonErrors: [
+              "Choosing a tone without considering purpose or audience.",
+            ],
           },
         },
       ],

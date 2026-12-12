@@ -12,17 +12,34 @@ export const lesson33: Lesson = {
     "Criterion D: Writing",
   ],
   vocabulary: [
-    { term: "Festival", definition: "A special celebration or event that happens at a particular time, like Christmas or Eid." },
-    { term: "Custom", definition: "A traditional way of doing something in a culture." },
-    { term: "Traditional", definition: "Belonging to a culture's long-established ways." },
-    { term: "Celebration", definition: "An event for enjoying something special." },
-    { term: "Hospitality", definition: "The friendly way people treat guests." },
+    {
+      term: "Festival",
+      definition:
+        "A special celebration or event that happens at a particular time, like Christmas or Eid.",
+    },
+    {
+      term: "Custom",
+      definition: "A traditional way of doing something in a culture.",
+    },
+    {
+      term: "Traditional",
+      definition: "Belonging to a culture's long-established ways.",
+    },
+    {
+      term: "Celebration",
+      definition: "An event for enjoying something special.",
+    },
+    {
+      term: "Hospitality",
+      definition: "The friendly way people treat guests.",
+    },
   ],
   concepts: [
     {
       id: "mla2-u3-festivals-world",
       title: "Festivals and celebrations around the world",
-      skill: "Describe festivals in different cultures using simple English and compare them.",
+      skill:
+        "Describe festivals in different cultures using simple English and compare them.",
       lesson: {
         sections: [
           {
@@ -39,12 +56,20 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Festival description", statement: "When + what people do + why it matters" },
-          { name: "Comparison", statement: "X is similar to Y; both involve...; X is in..., but Y is in..." },
+          {
+            name: "Festival description",
+            statement: "When + what people do + why it matters",
+          },
+          {
+            name: "Comparison",
+            statement:
+              "X is similar to Y; both involve...; X is in..., but Y is in...",
+          },
         ],
         workedExample: {
           problem: "Describe Diwali in two sentences.",
-          solution: "'Diwali is the Hindu festival of lights, usually in autumn. People light lamps, share sweets and spend time with family.'",
+          solution:
+            "'Diwali is the Hindu festival of lights, usually in autumn. People light lamps, share sweets and spend time with family.'",
         },
       },
       questions: [
@@ -65,13 +90,25 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "World festivals", statement: "Diwali is the Hindu festival of lights." },
+              {
+                kind: "context",
+                name: "World festivals",
+                statement: "Diwali is the Hindu festival of lights.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — Diwali = festival of lights.", working: "Diwali", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Diwali = festival of lights.",
+                working: "Diwali",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** Diwali",
-            commonErrors: ["Confusing Diwali with Hanukkah (also lights, but different)."],
+            commonErrors: [
+              "Confusing Diwali with Hanukkah (also lights, but different).",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -83,12 +120,30 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Festival description", statement: "When + activities + significance." },
+              {
+                kind: "skill",
+                name: "Festival description",
+                statement: "When + activities + significance.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — names the festival and when it happens.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — describes what people do.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — explains why it matters + correct grammar.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — names the festival and when it happens.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion C: Speaking — describes what people do.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — explains why it matters + correct grammar.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Three correct sentences covering when/what/why.",
             commonErrors: ["Only naming the festival with no description."],
@@ -103,15 +158,40 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cultural comparison", statement: "Compare with linkers; describe differences and similarities respectfully." },
+              {
+                kind: "skill",
+                name: "Cultural comparison",
+                statement:
+                  "Compare with linkers; describe differences and similarities respectfully.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — names two real festivals from different cultures.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — states a similarity or difference accurately.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — uses but/both/similar correctly.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — respectful, accurate tone.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — names two real festivals from different cultures.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — states a similarity or difference accurately.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — uses but/both/similar correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — respectful, accurate tone.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Two-festival comparison with correct linkers and respectful tone.",
+            finalAnswer:
+              "Two-festival comparison with correct linkers and respectful tone.",
             commonErrors: ["Judging one festival as 'better'."],
             examinerNote: "Must use at least one comparison linker.",
           },
@@ -122,28 +202,97 @@ export const lesson33: Lesson = {
           totalMarks: 8,
           stem: "Create a 'Festival Passport' page for a festival from a culture different from your own.",
           parts: [
-            { label: "a", prompt: "Name the festival, the country/culture, and when it happens.", marks: 2 },
-            { label: "b", prompt: "Describe three things people do during the festival.", marks: 3 },
-            { label: "c", prompt: "Write one sentence comparing it to a festival you know.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Name the festival, the country/culture, and when it happens.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe three things people do during the festival.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Write one sentence comparing it to a festival you know.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural description", statement: "Accurate cultural facts + respectful comparison." },
+              {
+                kind: "skill",
+                name: "Intercultural description",
+                statement: "Accurate cultural facts + respectful comparison.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — festival, culture and timing all correct.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion D: Writing — names spelled correctly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — three accurate festival activities.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion C: Speaking — activities described clearly.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — correct grammar and vocabulary.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — comparison is accurate and respectful.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — comparison uses correct linkers.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — comparison reflects real knowledge of both festivals.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — festival, culture and timing all correct.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — names spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — three accurate festival activities.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — activities described clearly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — comparison is accurate and respectful.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — comparison uses correct linkers.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — comparison reflects real knowledge of both festivals.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Correct festival facts + 3 activities + accurate respectful comparison.",
-            commonErrors: ["Invented festival facts.", "Comparison that is inaccurate or disrespectful."],
-            examinerNote: "Cultural accuracy matters — do not invent traditions.",
+            finalAnswer:
+              "Correct festival facts + 3 activities + accurate respectful comparison.",
+            commonErrors: [
+              "Invented festival facts.",
+              "Comparison that is inaccurate or disrespectful.",
+            ],
+            examinerNote:
+              "Cultural accuracy matters — do not invent traditions.",
           },
         },
         {
@@ -163,10 +312,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "World festivals", statement: "Eid is the major festival of Muslim communities." },
+              {
+                kind: "context",
+                name: "World festivals",
+                statement: "Eid is the major festival of Muslim communities.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — Eid is the Muslim festival.", working: "Eid", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Eid is the Muslim festival.",
+                working: "Eid",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** Eid",
             commonErrors: ["Confusing Eid with Diwali."],
@@ -183,19 +342,34 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "A normal school day" },
               { id: "b", text: "A sport" },
-              { id: "c", text: "A special celebration or event at a particular time" },
+              {
+                id: "c",
+                text: "A special celebration or event at a particular time",
+              },
               { id: "d", text: "A kind of food" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Festival", statement: "A festival is a special celebration that happens at a particular time." },
+              {
+                kind: "definition",
+                name: "Festival",
+                statement:
+                  "A festival is a special celebration that happens at a particular time.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — festival = special celebration/event.", working: "special celebration", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — festival = special celebration/event.",
+                working: "special celebration",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** A special celebration or event at a particular time",
+            finalAnswer:
+              "**(c)** A special celebration or event at a particular time",
             commonErrors: ["Thinking a festival is everyday life."],
             examinerNote: "B1 for (b).",
           },
@@ -217,10 +391,19 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "similar to", statement: "'Similar to' is the correct comparison phrase." },
+              {
+                kind: "convention",
+                name: "similar to",
+                statement: "'Similar to' is the correct comparison phrase.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'similar to' is correct.", working: "similar to", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'similar to' is correct.",
+                working: "similar to",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** Christmas is similar to Diwali.",
             commonErrors: ["'similar like/of' — not correct English."],
@@ -235,14 +418,34 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Festival description", statement: "When + activities + significance." },
+              {
+                kind: "skill",
+                name: "Festival description",
+                statement: "When + activities + significance.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — states when it happens (January/February, lunar new year).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — describes activities (red decorations, family meals, fireworks).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — explains significance (new beginnings, family) + correct grammar.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — states when it happens (January/February, lunar new year).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — describes activities (red decorations, family meals, fireworks).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — explains significance (new beginnings, family) + correct grammar.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Three sentences: when (Jan/Feb), activities (red, family, fireworks), significance (new year).",
+            finalAnswer:
+              "Three sentences: when (Jan/Feb), activities (red, family, fireworks), significance (new year).",
             commonErrors: ["Only naming the festival with no description."],
             examinerNote: "All three elements needed.",
           },
@@ -267,14 +470,32 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Quantities in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Quantities in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'lasts about sixteen days'.", working: "16", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'September and October' = two months.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'lasts about sixteen days'.",
+                working: "16",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'September and October' = two months.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 16 (b) 2",
-            commonErrors: ["Answering 'Munich' for a numeric part — the question asks for numbers."],
+            commonErrors: [
+              "Answering 'Munich' for a numeric part — the question asks for numbers.",
+            ],
             examinerNote: "Accept 16 and 2.",
           },
         },
@@ -292,15 +513,40 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cultural comparison", statement: "Compare with 'both', 'but', 'similar to' — describe, don't judge." },
+              {
+                kind: "skill",
+                name: "Cultural comparison",
+                statement:
+                  "Compare with 'both', 'but', 'similar to' — describe, don't judge.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — states accurate facts about both festivals.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — identifies a similarity (light, family) or difference (season, culture).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — uses but/both/similar correctly.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — respectful, accurate tone.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — states accurate facts about both festivals.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — identifies a similarity (light, family) or difference (season, culture).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — uses but/both/similar correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — respectful, accurate tone.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Comparison covering when/what/why for both + linkers + respectful tone.",
+            finalAnswer:
+              "Comparison covering when/what/why for both + linkers + respectful tone.",
             commonErrors: ["Judging one festival as 'better'."],
             examinerNote: "Must use at least one comparison linker.",
           },
@@ -311,26 +557,82 @@ export const lesson33: Lesson = {
           totalMarks: 6,
           stem: "Create a 'Festival Facts' card about a festival from a culture different from your own.",
           parts: [
-            { label: "a", prompt: "Name the festival, country and when it happens.", marks: 2 },
-            { label: "b", prompt: "Describe three things people do during it.", marks: 2 },
-            { label: "c", prompt: "Write one sentence comparing it to a festival you know, using 'but' or 'similar to'.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name the festival, country and when it happens.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe three things people do during it.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one sentence comparing it to a festival you know, using 'but' or 'similar to'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural description", statement: "Accurate cultural facts + respectful comparison." },
+              {
+                kind: "skill",
+                name: "Intercultural description",
+                statement: "Accurate cultural facts + respectful comparison.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — festival, country and timing all correct.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion D: Writing — names spelled correctly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — three accurate activities.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion C: Speaking — activities described clearly.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — accurate respectful comparison.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — comparison linker used correctly.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — festival, country and timing all correct.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — names spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — three accurate activities.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — activities described clearly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — accurate respectful comparison.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — comparison linker used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Correct festival facts + 3 activities + accurate comparison.",
-            commonErrors: ["Invented festival facts.", "Disrespectful comparison."],
-            examinerNote: "Cultural accuracy matters — do not invent traditions.",
+            finalAnswer:
+              "Correct festival facts + 3 activities + accurate comparison.",
+            commonErrors: [
+              "Invented festival facts.",
+              "Disrespectful comparison.",
+            ],
+            examinerNote:
+              "Cultural accuracy matters — do not invent traditions.",
           },
         },
         {
@@ -350,10 +652,19 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "World festivals", statement: "Oktoberfest is Germany's famous beer festival." },
+              {
+                kind: "context",
+                name: "World festivals",
+                statement: "Oktoberfest is Germany's famous beer festival.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — Oktoberfest = Germany.", working: "Germany", marks: 1, markCode: "C" },
+              {
+                reasoning: "Criterion C: Speaking — Oktoberfest = Germany.",
+                working: "Germany",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** Germany",
             commonErrors: ["Confusing it with other European festivals."],
@@ -380,14 +691,31 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Quantities in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Quantities in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'eight nights'.", working: "8", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'nine candles in total'.", working: "9", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'eight nights'.",
+                working: "8",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'nine candles in total'.",
+                working: "9",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 8 (b) 9",
-            commonErrors: ["Answering 8 for (b) — the menorah has nine candles (eight plus the helper)."],
+            commonErrors: [
+              "Answering 8 for (b) — the menorah has nine candles (eight plus the helper).",
+            ],
             examinerNote: "Accept 8 and 9.",
           },
         },
@@ -399,7 +727,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Their festival is interesting because it celebrates family." },
+              {
+                id: "a",
+                text: "Their festival is interesting because it celebrates family.",
+              },
               { id: "b", text: "Their festival is not as good as ours." },
               { id: "c", text: "Their festival is strange and wrong." },
               { id: "d", text: "Their festival is boring compared to ours." },
@@ -408,13 +739,27 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respectful comparison", statement: "Describe festivals accurately; interest is respectful, judgement is not." },
+              {
+                kind: "context",
+                name: "Respectful comparison",
+                statement:
+                  "Describe festivals accurately; interest is respectful, judgement is not.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'interesting because...' describes without judging.", working: "interesting because", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'interesting because...' describes without judging.",
+                working: "interesting because",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** Their festival is interesting because it celebrates family.",
-            commonErrors: ["Choosing a judging phrase ('boring', 'wrong', 'not as good')."],
+            finalAnswer:
+              "**(a)** Their festival is interesting because it celebrates family.",
+            commonErrors: [
+              "Choosing a judging phrase ('boring', 'wrong', 'not as good').",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -431,16 +776,24 @@ export const lesson33: Lesson = {
           stem: "How many different festivals are mentioned in the text? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 3 },
-            ],
+            parts: [{ label: "a", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Counts are key details in texts." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement: "Counts are key details in texts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Diwali, Christmas, Eid = three festivals.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Diwali, Christmas, Eid = three festivals.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting the foods instead of festivals."],
@@ -453,27 +806,89 @@ export const lesson33: Lesson = {
           totalMarks: 7,
           stem: "Write a 'Festival Passport' entry — a page about a festival from another culture, as if collecting stamps from around the world.",
           parts: [
-            { label: "a", prompt: "Name the festival, the country/culture, and when it happens.", marks: 2 },
-            { label: "b", prompt: "Describe three things people do during the festival.", marks: 2 },
-            { label: "c", prompt: "Write one sentence comparing it to a festival you know.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Name the festival, the country/culture, and when it happens.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe three things people do during the festival.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one sentence comparing it to a festival you know.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural writing", statement: "Accurate cultural facts + respectful comparison." },
+              {
+                kind: "skill",
+                name: "Intercultural writing",
+                statement: "Accurate cultural facts + respectful comparison.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — festival, culture and timing all correct.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion D: Writing — names spelled correctly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — three accurate activities.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion C: Speaking — activities described clearly.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — comparison accurate and respectful.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — comparison uses correct linkers.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — reflects real knowledge of both festivals.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — festival, culture and timing all correct.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — names spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — three accurate activities.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — activities described clearly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — comparison accurate and respectful.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — comparison uses correct linkers.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — reflects real knowledge of both festivals.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Correct facts + 3 activities + accurate respectful comparison.",
-            commonErrors: ["Invented facts.", "Inaccurate or disrespectful comparison."],
-            examinerNote: "Cultural accuracy matters — do not invent traditions.",
+            finalAnswer:
+              "Correct facts + 3 activities + accurate respectful comparison.",
+            commonErrors: [
+              "Invented facts.",
+              "Inaccurate or disrespectful comparison.",
+            ],
+            examinerNote:
+              "Cultural accuracy matters — do not invent traditions.",
           },
         },
       ],
@@ -481,7 +896,8 @@ export const lesson33: Lesson = {
     {
       id: "mla2-u3-food-customs",
       title: "Food, manners and customs",
-      skill: "Talk about food and table manners in different cultures and explain customs politely.",
+      skill:
+        "Talk about food and table manners in different cultures and explain customs politely.",
       lesson: {
         sections: [
           {
@@ -498,11 +914,16 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Guest rules", statement: "Watch → ask politely → try new food → thank the host" },
+          {
+            name: "Guest rules",
+            statement: "Watch → ask politely → try new food → thank the host",
+          },
         ],
         workedExample: {
-          problem: "You are invited to dinner at a friend's house from another country. What should you do first?",
-          solution: "Watch how they eat — do they use chopsticks, hands or cutlery? Then follow their example and ask politely if unsure.",
+          problem:
+            "You are invited to dinner at a friend's house from another country. What should you do first?",
+          solution:
+            "Watch how they eat — do they use chopsticks, hands or cutlery? Then follow their example and ask politely if unsure.",
         },
       },
       questions: [
@@ -523,10 +944,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Guest etiquette", statement: "Watch the host's example before following your own habits." },
+              {
+                kind: "context",
+                name: "Guest etiquette",
+                statement:
+                  "Watch the host's example before following your own habits.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — observing others first is the respectful approach.", working: "watch what others do", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — observing others first is the respectful approach.",
+                working: "watch what others do",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Watch what others do first",
             commonErrors: ["Imposing your own customs without observing."],
@@ -541,14 +973,34 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "World cuisines", statement: "Foods are linked to cultures: sushi/Japan, curry/India, tacos/Mexico, pasta/Italy." },
+              {
+                kind: "context",
+                name: "World cuisines",
+                statement:
+                  "Foods are linked to cultures: sushi/Japan, curry/India, tacos/Mexico, pasta/Italy.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — first correct food-country pair.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — second correct food-country pair.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — names spelled correctly.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — first correct food-country pair.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — second correct food-country pair.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion D: Writing — names spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. sushi — Japan; curry — India; tacos — Mexico; pasta — Italy.",
+            finalAnswer:
+              "e.g. sushi — Japan; curry — India; tacos — Mexico; pasta — Italy.",
             commonErrors: ["Pairing food with the wrong country."],
             examinerNote: "Any two accurate pairs accepted.",
           },
@@ -567,15 +1019,40 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Cultural observation", statement: "Removing shoes, floor seating and waiting phrases are Japanese dining customs." },
+              {
+                kind: "context",
+                name: "Cultural observation",
+                statement:
+                  "Removing shoes, floor seating and waiting phrases are Japanese dining customs.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — notices three customs: shoes off, floor seating, waiting phrase.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — polite guest removes shoes, sits as invited, waits to eat.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — explains respect for host's customs.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — clear, accurate English.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — notices three customs: shoes off, floor seating, waiting phrase.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — polite guest removes shoes, sits as invited, waits to eat.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explains respect for host's customs.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion D: Writing — clear, accurate English.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Customs: shoes removed, floor seating, wait phrase; polite guest follows host's lead.",
+            finalAnswer:
+              "Customs: shoes removed, floor seating, wait phrase; polite guest follows host's lead.",
             commonErrors: ["Ignoring the customs or calling them 'strange'."],
             examinerNote: "Must describe, not judge.",
           },
@@ -586,28 +1063,99 @@ export const lesson33: Lesson = {
           totalMarks: 8,
           stem: "Write a short 'Cultural Guide' page about food or a custom in a culture you want to learn about.",
           parts: [
-            { label: "a", prompt: "Name the culture and the food/custom.", marks: 1 },
-            { label: "b", prompt: "Describe what people do — three facts.", marks: 3 },
-            { label: "c", prompt: "Explain one thing a visitor should do or avoid, and why.", marks: 2 },
-            { label: "d", prompt: "Write one sentence showing respect for this culture.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name the culture and the food/custom.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Describe what people do — three facts.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain one thing a visitor should do or avoid, and why.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write one sentence showing respect for this culture.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Cultural guide writing", statement: "Accurate facts + practical advice + respectful tone." },
+              {
+                kind: "context",
+                name: "Cultural guide writing",
+                statement:
+                  "Accurate facts + practical advice + respectful tone.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — culture and custom correctly identified.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — three accurate facts about the custom.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion C: Speaking — facts described clearly.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — correct grammar and vocabulary.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — practical, correct advice.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — reason for advice is clear.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — sentence shows genuine respect/interest.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — correct, well-formed sentence.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — culture and custom correctly identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — three accurate facts about the custom.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — facts described clearly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — practical, correct advice.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — reason for advice is clear.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — sentence shows genuine respect/interest.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — correct, well-formed sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Correct culture + 3 facts + advice + respectful sentence.",
-            commonErrors: ["Invented customs.", "Advice that is rude or inaccurate."],
+            finalAnswer:
+              "Correct culture + 3 facts + advice + respectful sentence.",
+            commonErrors: [
+              "Invented customs.",
+              "Advice that is rude or inaccurate.",
+            ],
             examinerNote: "Cultural facts must be accurate.",
           },
         },
@@ -628,10 +1176,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hospitality", statement: "Hospitality is the friendly way people treat guests." },
+              {
+                kind: "definition",
+                name: "Hospitality",
+                statement:
+                  "Hospitality is the friendly way people treat guests.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — hospitality = friendly treatment of guests.", working: "friendly treatment of guests", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — hospitality = friendly treatment of guests.",
+                working: "friendly treatment of guests",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** The friendly way people treat guests",
             commonErrors: ["Confusing it with 'hospital' (the building)."],
@@ -649,18 +1208,33 @@ export const lesson33: Lesson = {
               { id: "a", text: "A kind of restaurant" },
               { id: "b", text: "A new invention" },
               { id: "c", text: "A modern phone" },
-              { id: "d", text: "A traditional way of doing something in a culture" },
+              {
+                id: "d",
+                text: "A traditional way of doing something in a culture",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Custom", statement: "A custom is a traditional way of doing something in a culture." },
+              {
+                kind: "definition",
+                name: "Custom",
+                statement:
+                  "A custom is a traditional way of doing something in a culture.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — custom = traditional cultural practice.", working: "traditional way", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — custom = traditional cultural practice.",
+                working: "traditional way",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** A traditional way of doing something in a culture",
+            finalAnswer:
+              "**(d)** A traditional way of doing something in a culture",
             commonErrors: ["Thinking customs are modern rules."],
             examinerNote: "B1 for (b).",
           },
@@ -682,13 +1256,25 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Table manners", statement: "Many Asian cultures eat with chopsticks." },
+              {
+                kind: "context",
+                name: "Table manners",
+                statement: "Many Asian cultures eat with chopsticks.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — chopsticks are the common utensil.", working: "chopsticks", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — chopsticks are the common utensil.",
+                working: "chopsticks",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** Chopsticks",
-            commonErrors: ["Answering 'hands' — some cultures do, but chopsticks is the standard answer."],
+            commonErrors: [
+              "Answering 'hands' — some cultures do, but chopsticks is the standard answer.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -700,14 +1286,34 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "World cuisines", statement: "Foods are linked to cultures: sushi/Japan, tacos/Mexico, curry/India, pasta/Italy." },
+              {
+                kind: "context",
+                name: "World cuisines",
+                statement:
+                  "Foods are linked to cultures: sushi/Japan, tacos/Mexico, curry/India, pasta/Italy.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — first correct food-country pair.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — second correct food-country pair.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — names spelled correctly.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — first correct food-country pair.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — second correct food-country pair.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion D: Writing — names spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. sushi — Japan; tacos — Mexico; curry — India; pasta — Italy.",
+            finalAnswer:
+              "e.g. sushi — Japan; tacos — Mexico; curry — India; pasta — Italy.",
             commonErrors: ["Pairing food with the wrong country."],
             examinerNote: "Any two accurate pairs accepted.",
           },
@@ -732,14 +1338,30 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Times and counts are key details in texts." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement: "Times and counts are key details in texts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'six o'clock'.", working: "6", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'eight guests'.", working: "8", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'six o'clock'.",
+                working: "6",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'eight guests'.",
+                working: "8",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 6 (b) 8",
-            commonErrors: ["Answering Friday's date — question asks for time and guests."],
+            commonErrors: [
+              "Answering Friday's date — question asks for time and guests.",
+            ],
             examinerNote: "Accept 6 and 8.",
           },
         },
@@ -757,15 +1379,40 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Cultural observation", statement: "Greeting customs, food and waiting for the host are Italian dining traditions." },
+              {
+                kind: "context",
+                name: "Cultural observation",
+                statement:
+                  "Greeting customs, food and waiting for the host are Italian dining traditions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — notices three customs: kiss greeting, pasta/pizza meal, waiting for nonna.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — polite guest returns greeting, tries the food, waits for host.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — explains respect for host's customs.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — clear, accurate English.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — notices three customs: kiss greeting, pasta/pizza meal, waiting for nonna.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — polite guest returns greeting, tries the food, waits for host.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explains respect for host's customs.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion D: Writing — clear, accurate English.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Customs: kiss greeting, Italian food, wait for host; polite guest follows host's lead.",
+            finalAnswer:
+              "Customs: kiss greeting, Italian food, wait for host; polite guest follows host's lead.",
             commonErrors: ["Ignoring the customs or calling them 'strange'."],
             examinerNote: "Must describe, not judge.",
           },
@@ -776,24 +1423,78 @@ export const lesson33: Lesson = {
           totalMarks: 6,
           stem: "Write a short 'Table Manners Guide' for a visitor coming to your country or culture.",
           parts: [
-            { label: "a", prompt: "Name one or two table customs in your culture.", marks: 2 },
-            { label: "b", prompt: "Describe what a guest should do — three pieces of advice.", marks: 2 },
-            { label: "c", prompt: "Write one sentence showing hospitality or respect.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name one or two table customs in your culture.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Describe what a guest should do — three pieces of advice.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one sentence showing hospitality or respect.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Table manners guide", statement: "Accurate customs + practical advice + respectful tone." },
+              {
+                kind: "context",
+                name: "Table manners guide",
+                statement:
+                  "Accurate customs + practical advice + respectful tone.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — customs named are accurate for the culture.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion D: Writing — customs described clearly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — three pieces of practical advice.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — advice is correct and polite.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — sentence shows genuine respect.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — correct, well-formed sentence.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — customs named are accurate for the culture.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — customs described clearly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — three pieces of practical advice.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — advice is correct and polite.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — sentence shows genuine respect.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — correct, well-formed sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Accurate customs + 3 advice points + respectful sentence.",
+            finalAnswer:
+              "Accurate customs + 3 advice points + respectful sentence.",
             commonErrors: ["Invented customs.", "Rude or inaccurate advice."],
             examinerNote: "Cultural facts must be accurate.",
           },
@@ -815,10 +1516,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Guest etiquette", statement: "Ask politely if unsure — politeness is respected everywhere." },
+              {
+                kind: "context",
+                name: "Guest etiquette",
+                statement:
+                  "Ask politely if unsure — politeness is respected everywhere.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — a polite question shows respect.", working: "ask politely", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — a polite question shows respect.",
+                working: "ask politely",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Ask politely, e.g. 'Is it OK to...?'",
             commonErrors: ["Imposing your own habits or refusing rudely."],
@@ -845,11 +1557,27 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Counts are key details in texts." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement: "Counts are key details in texts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Thailand, Mexico, India, Britain = four countries.", working: "4", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — pad thai, tacos, samosas, fish and chips = four foods.", working: "4", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Thailand, Mexico, India, Britain = four countries.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — pad thai, tacos, samosas, fish and chips = four foods.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 4 (b) 4",
             commonErrors: ["Counting Britain twice or missing a food."],
@@ -864,7 +1592,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "I am not used to this flavour, but it is interesting." },
+              {
+                id: "a",
+                text: "I am not used to this flavour, but it is interesting.",
+              },
               { id: "b", text: "This food is disgusting." },
               { id: "c", text: "This food is wrong." },
               { id: "d", text: "I hate everything here." },
@@ -873,12 +1604,24 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Respectful description", statement: "Honest but polite: 'not used to it' respects the host's culture." },
+              {
+                kind: "context",
+                name: "Respectful description",
+                statement:
+                  "Honest but polite: 'not used to it' respects the host's culture.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'not used to' is honest and respectful.", working: "not used to", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'not used to' is honest and respectful.",
+                working: "not used to",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** I am not used to this flavour, but it is interesting.",
+            finalAnswer:
+              "**(a)** I am not used to this flavour, but it is interesting.",
             commonErrors: ["Choosing a rude or dismissive phrase."],
             examinerNote: "C1 for (b).",
           },
@@ -896,19 +1639,30 @@ export const lesson33: Lesson = {
           stem: "In Spain, at roughly what time do families often eat lunch? Give the hour.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 3 },
-            ],
+            parts: [{ label: "a", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Times in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Times in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'two or three o'clock' → hour 3 (accept 2 or 3).", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'two or three o'clock' → hour 3 (accept 2 or 3).",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Answering 'evening' — that is Germany's dinner time."],
+            commonErrors: [
+              "Answering 'evening' — that is Germany's dinner time.",
+            ],
             examinerNote: "Accept 3 (or 2 — 'two or three o'clock').",
           },
         },
@@ -918,26 +1672,88 @@ export const lesson33: Lesson = {
           totalMarks: 7,
           stem: "Write a short 'Cultural Food Guide' page about a dish or food custom from a culture you want to learn about.",
           parts: [
-            { label: "a", prompt: "Name the culture and the food/custom.", marks: 1 },
-            { label: "b", prompt: "Describe what people do — three facts.", marks: 2 },
-            { label: "c", prompt: "Explain one thing a visitor should do or avoid, and why.", marks: 2 },
-            { label: "d", prompt: "Write one sentence showing respect for this culture.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name the culture and the food/custom.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Describe what people do — three facts.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain one thing a visitor should do or avoid, and why.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write one sentence showing respect for this culture.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Cultural guide writing", statement: "Accurate facts + practical advice + respectful tone." },
+              {
+                kind: "context",
+                name: "Cultural guide writing",
+                statement:
+                  "Accurate facts + practical advice + respectful tone.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — culture and custom correctly identified.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — two or three accurate facts.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion C: Speaking — facts described clearly.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — practical, correct advice.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — reason for advice is clear.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — sentence shows genuine respect.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — correct, well-formed sentence.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — culture and custom correctly identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — two or three accurate facts.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — facts described clearly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — practical, correct advice.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — reason for advice is clear.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — sentence shows genuine respect.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — correct, well-formed sentence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Correct culture + facts + advice + respectful sentence.",
+            finalAnswer:
+              "Correct culture + facts + advice + respectful sentence.",
             commonErrors: ["Invented customs.", "Rude or inaccurate advice."],
             examinerNote: "Cultural facts must be accurate.",
           },

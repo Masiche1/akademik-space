@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "esc9-u1",
   code: "1",
   title: "Biology: Body Systems and Inheritance",
-  description: "Investigate nutrition and digestion, gas exchange and respiration, and how DNA, variation and natural selection explain inheritance and evolution.",
+  description:
+    "Investigate nutrition and digestion, gas exchange and respiration, and how DNA, variation and natural selection explain inheritance and evolution.",
   lessons: [lesson11, lesson12, lesson13],
 };

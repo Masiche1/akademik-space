@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "mla5-u2",
   code: "2",
   title: "Productive Skills: Academic Speaking and Formal Writing",
-  description: "Participate in formal discussions, presentations and debates; write analytical essays, reports and formal letters with precise register, cohesion and critical evaluation.",
+  description:
+    "Participate in formal discussions, presentations and debates; write analytical essays, reports and formal letters with precise register, cohesion and critical evaluation.",
   lessons: [lesson21, lesson22, lesson23],
 };

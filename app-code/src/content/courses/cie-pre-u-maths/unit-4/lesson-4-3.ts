@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson43: Lesson = {
   id: "cipum-u4-lesson-4-3",
@@ -47,14 +48,105 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Finance",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Interest formulas",
+                  columns: ["Type", "Formula", "When used"],
+                  rows: [
+                    [
+                      "Discrete",
+                      "$A=P(1+\\frac{r}{n})^{nt}$",
+                      "$n$ compounding periods",
+                    ],
+                    [
+                      "Continuous",
+                      "$A=Pe^{rt}$",
+                      "idealised continuous growth",
+                    ],
+                    [
+                      "Present value",
+                      "$PV=FV\\cdot e^{-rt}$",
+                      "future sum discounted",
+                    ],
+                  ],
+                },
+              ],
+            },
             body: "Compound interest: A = P(1 + r/n)^(nt) for n compounding periods; continuous: A = Peʳᵗ. Present value: PV = FV/(1+r)ⁿ. Loan repayments use annuity formulas. The choice between discrete and continuous compounding depends on the problem — continuous is the mathematical idealisation.",
           },
           {
             heading: "Physics: cooling and decay",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 100],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 90],
+                    [2, 70],
+                    [4, 55],
+                    [6, 45],
+                    [8, 38],
+                    [10, 33],
+                  ],
+                  label: "$T=T_{env}+(T_0-T_{env})e^{-kt}$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 20],
+                    [10, 20],
+                  ],
+                  label: "$T_{env}$",
+                  dashed: true,
+                },
+              ],
+              caption: "Temperature decays exponentially toward ambient.",
+            }),
             body: "Newton's cooling: dT/dt = −k(T − T_env) → T = T_env + (T₀ − T_env)e⁻ᵏᵗ. Radioactive decay: N = N₀e⁻λᵗ, half-life = ln2/λ. Both approach an equilibrium — temperature reaches ambient, substance decays to zero. The rate constant determines the timescale.",
           },
           {
             heading: "Population models",
+            figure: graphFigure({
+              x: [0, 20],
+              y: [0, 12],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0.5],
+                    [2, 1],
+                    [4, 2],
+                    [6, 3.5],
+                    [8, 5],
+                    [10, 6.5],
+                    [12, 7.5],
+                    [14, 8.3],
+                    [16, 8.8],
+                    [18, 9.2],
+                    [20, 9.4],
+                  ],
+                  label: "logistic growth",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 10],
+                    [20, 10],
+                  ],
+                  label: "$K$ carrying capacity",
+                  dashed: true,
+                },
+              ],
+              caption: "Logistic growth is S-shaped, approaching $K$.",
+            }),
             body: "Exponential growth P = P₀eᵏᵗ assumes unlimited resources. Logistic growth dP/dt = kP(1 − P/K) produces S-shaped curve approaching carrying capacity K. Real populations often start exponential then slow as resources limit — logistic is more realistic but harder to solve analytically.",
           },
         ],
@@ -74,9 +166,103 @@ export const lesson43: Lesson = {
             "A £1000 investment earns 5% continuously compounded interest. Find its value after 10 years.",
           solution:
             "$A = 1000e^{0.05 \\times 10} = 1000e^{0.5} \\approx 1000 \\times 1.6487 = £1649$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Continuous compounding",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["$P$", "$1000$"],
+                  ["$r$", "$0.05$"],
+                  ["$t$", "$10$"],
+                  ["$A=Pe^{rt}$", "$1000e^{0.5}\\approx1649$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cipum-u4-apl-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "A £500 deposit earns 4% per year compounded continuously. Find its value after 5 years, correct to the nearest pound.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Compounding data",
+                columns: ["Symbol", "Value"],
+                rows: [
+                  ["$P$", "$500$"],
+                  ["$r$", "$0.04$"],
+                  ["$t$", "$5$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$A$ (£)", answer: 611, tolerance: 1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Continuous compounding",
+                statement: "$A=Pe^{rt}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$A=500e^{0.2}\\approx500\\times1.2214=610.7\\approx611$.",
+                marks: 2,
+                markCode: "M",
+              },
+              { reasoning: "Answer: £611.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "£611",
+          },
+        },
+        {
+          id: "cipum-u4-apl-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A metal rod cools according to Newton's law with $T_{env}=15°C$. Given $T=75°C$ at $t=0$ and $T=35°C$ at $t=10$, find $k$ and the temperature after 20 minutes.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Newton's cooling",
+                statement: "$T=T_{env}+(T_0-T_{env})e^{-kt}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$35=15+60e^{-10k} \\Rightarrow e^{-10k}=\\frac13 \\Rightarrow k=\\frac{\\ln3}{10}\\approx0.1099$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$T(20)=15+60e^{-2\\ln3}=15+\\frac{60}{9}\\approx21.7°C$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $k\\approx0.11$; $T\\approx21.7°C$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$k\\approx0.11$; $\\approx21.7°C$",
+          },
+        },
         {
           id: "cipum-u4-apl-q1",
           difficulty: "foundation",
@@ -243,7 +429,8 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$A = Pe^{rt}$ is the continuous compounding formula.",
+                reasoning:
+                  "$A = Pe^{rt}$ is the continuous compounding formula.",
                 marks: 1,
                 markCode: "A",
               },
@@ -271,7 +458,8 @@ export const lesson43: Lesson = {
               {
                 kind: "technique",
                 name: "Half-life",
-                statement: "Half-life $= \\frac{\\ln 2}{\\lambda}$ for $N = N_0e^{-\\lambda t}$.",
+                statement:
+                  "Half-life $= \\frac{\\ln 2}{\\lambda}$ for $N = N_0e^{-\\lambda t}$.",
               },
             ],
             steps: [
@@ -309,7 +497,8 @@ export const lesson43: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$e^{0.48} \\approx 1.6161 \\Rightarrow A \\approx £808$.",
+                reasoning:
+                  "$e^{0.48} \\approx 1.6161 \\Rightarrow A \\approx £808$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -389,9 +578,7 @@ export const lesson43: Lesson = {
           stem: "A drink at 80°C cools in a room at 15°C with $k = 0.08$ per minute. Find its temperature after 10 minutes.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 44.2, tolerance: 0.1, unit: "°C" },
-            ],
+            parts: [{ label: "a", answer: 44.2, tolerance: 0.1, unit: "°C" }],
           },
           markscheme: {
             principles: [
@@ -502,16 +689,15 @@ export const lesson43: Lesson = {
           stem: "Find the present value of £1000 received in 4 years with continuous discounting at 5% per year.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 818.7, tolerance: 0.1, unit: "£" },
-            ],
+            parts: [{ label: "a", answer: 818.7, tolerance: 0.1, unit: "£" }],
           },
           markscheme: {
             principles: [
               {
                 kind: "technique",
                 name: "Present value",
-                statement: "$PV = FV \\cdot e^{-rt}$ for continuous discounting.",
+                statement:
+                  "$PV = FV \\cdot e^{-rt}$ for continuous discounting.",
               },
             ],
             steps: [
@@ -521,7 +707,8 @@ export const lesson43: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$e^{-0.2} \\approx 0.8187 \\Rightarrow PV \\approx £818.7$.",
+                reasoning:
+                  "$e^{-0.2} \\approx 0.8187 \\Rightarrow PV \\approx £818.7$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -575,13 +762,13 @@ export const lesson43: Lesson = {
               {
                 kind: "technique",
                 name: "Exponential model",
-                statement: "Set $P$ equal to the target value and solve for $t$.",
+                statement:
+                  "Set $P$ equal to the target value and solve for $t$.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "$1500 = 500e^{0.03t} \\Rightarrow e^{0.03t} = 3$.",
+                reasoning: "$1500 = 500e^{0.03t} \\Rightarrow e^{0.03t} = 3$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -591,7 +778,8 @@ export const lesson43: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$t = \\frac{\\ln 3}{0.03} \\approx \\frac{1.0986}{0.03} \\approx 36.6$.",
+                reasoning:
+                  "$t = \\frac{\\ln 3}{0.03} \\approx \\frac{1.0986}{0.03} \\approx 36.6$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -606,9 +794,7 @@ export const lesson43: Lesson = {
           stem: "A radioactive sample follows $N = 500e^{-0.05t}$. Find the time at which $N = 50$.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 46.05, tolerance: 0.01 },
-            ],
+            parts: [{ label: "a", answer: 46.05, tolerance: 0.01 }],
           },
           markscheme: {
             principles: [
@@ -620,7 +806,8 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$50 = 500e^{-0.05t} \\Rightarrow e^{-0.05t} = 0.1$.",
+                reasoning:
+                  "$50 = 500e^{-0.05t} \\Rightarrow e^{-0.05t} = 0.1$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -630,7 +817,8 @@ export const lesson43: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$t = \\frac{\\ln 10}{0.05} \\approx \\frac{2.3026}{0.05} \\approx 46.05$.",
+                reasoning:
+                  "$t = \\frac{\\ln 10}{0.05} \\approx \\frac{2.3026}{0.05} \\approx 46.05$.",
                 marks: 1,
                 markCode: "A",
               },

@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "pypss-u2",
   code: "2",
   title: "Places and Environments",
-  description: "Explore local places through maps and symbols, investigate natural and built environments, and consider how people use and care for resources.",
+  description:
+    "Explore local places through maps and symbols, investigate natural and built environments, and consider how people use and care for resources.",
   lessons: [lesson21, lesson22, lesson23],
 };

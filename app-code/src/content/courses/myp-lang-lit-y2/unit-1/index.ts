@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "myl2u1",
   code: "1",
   title: "Reading Deeper",
-  description: "Analyse narrative perspective, character change and theme in short stories, and support opinions with evidence from the text.",
+  description:
+    "Analyse narrative perspective, character change and theme in short stories, and support opinions with evidence from the text.",
   lessons: [lesson11, lesson12, lesson13],
 };

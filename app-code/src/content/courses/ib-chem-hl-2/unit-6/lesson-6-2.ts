@@ -48,14 +48,17 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Chiral centres",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "A carbon atom is chiral if it is bonded to four DIFFERENT groups. The four groups must be arranged tetrahedrally — a chiral centre has two non-superimposable mirror images called enantiomers. Example: lactic acid CH$_3$CH(OH)COOH — the central C has H, OH, CH$_3$, and COOH (all different) → chiral. Molecules with multiple chiral centres have multiple stereoisomers (2$^n$ where n = number of chiral centres, unless meso compounds exist).",
           },
           {
             heading: "Optical activity",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Enantiomers rotate plane-polarised light in opposite directions: one (+) rotates clockwise, the other (−) anticlockwise. A racemic mixture (50:50) is optically inactive — rotations cancel. Optical activity is measured with a polarimeter. Only chiral molecules are optically active; achiral molecules do not rotate plane-polarised light.",
           },
           {
             heading: "Fischer projections",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Fischer projections show a molecule in 2D: vertical bonds project away from viewer, horizontal bonds project toward viewer. To test chirality: identify the chiral centre, assign priorities (Cahn-Ingold-Prelog rules), trace 1→2→3 — clockwise = R, anticlockwise = S (if lowest priority points away). Fischer projections are particularly useful for sugars and amino acids.",
           },
         ],
@@ -78,6 +81,7 @@ export const lesson62: Lesson = {
         workedExample: {
           problem:
             "Identify whether CH$_3$CH(OH)CH$_2$CH$_3$ (butan-2-ol) is chiral and draw its enantiomers.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "C2 has H, OH, CH$_3$, C$_2$H$_5$ — all different → chiral. Two enantiomers: (R)-butan-2-ol and (S)-butan-2-ol, non-superimposable mirror images.",
         },
@@ -831,14 +835,17 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Conditions for E/Z isomerism",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "E/Z isomerism (geometric isomerism) occurs in alkenes where each carbon of the C=C double bond has two DIFFERENT groups attached. The restricted rotation about the double bond means the groups can be on the same side (Z — zusammen, together) or opposite sides (E — entgegen, opposite). Example: but-2-ene has E and Z forms; propene does NOT (one carbon has two H atoms).",
           },
           {
             heading: "Cahn-Ingold-Prelog rules",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "To assign E or Z: assign priority to the two groups on each alkene carbon — the group with the higher atomic number at the first point of difference gets higher priority. If the two higher-priority groups are on the SAME side → Z; OPPOSITE sides → E. Example: in 2-bromo-but-2-ene, Br > CH$_3$ on C2; C$_2$H$_5$ > H on C3.",
           },
           {
             heading: "Physical and chemical differences",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "E and Z isomers have different physical properties (melting point, boiling point, density) because of different packing and dipole moments. They also have different chemical reactivity — e.g. in E-but-2-enedioic acid (fumaric acid) vs Z (maleic acid): maleic acid forms an anhydride easily because the two COOH groups are close (cis/Z), while fumaric acid cannot. Cis/trans isomers are diastereomers — not mirror images, different physical properties.",
           },
         ],
@@ -860,6 +867,7 @@ export const lesson62: Lesson = {
         workedExample: {
           problem:
             "Assign E/Z to (E)-1-bromo-1-chloroprop-1-ene and draw both isomers.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "On C1: Br > Cl. On C2: C$_2$H$_5$ > H. E-isomer: Br and C$_2$H$_5$ on opposite sides. Z-isomer: Br and C$_2$H$_5$ on same side.",
         },
@@ -1606,6 +1614,26 @@ export const lesson62: Lesson = {
             commonErrors: [
               "Giving 2 for 2-methylpent-2-ene — check both carbons for identical groups.",
             ],
+          },
+        },
+        {
+          id: "chemhl-u6-ez-isomerism-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Stereoisomerism: Chirality and E/Z Isomerism, the figure tabulates four recorded concentrations. Calculate the range, the mean concentration, and the percentage decrease from the first to the last measurement.",
+          figure: { kind: "table", panels: [{ title: "Recorded chemical values", columns: ["Measurement", "Concentration", "Unit"], rows: [["Measurement 1", "0.200", "mol dm⁻³"], ["Measurement 2", "0.150", "mol dm⁻³"], ["Measurement 3", "0.100", "mol dm⁻³"], ["Measurement 4", "0.050", "mol dm⁻³"]] }] },
+          response: { type: "numeric", parts: [{ label: "Range of concentrations", answer: 0.15, unit: "mol dm⁻³" }, { label: "Mean concentration", answer: 0.125, tolerance: 0.001, unit: "mol dm⁻³" }, { label: "Percentage decrease from first to last measurement", answer: 75, unit: "%" }] },
+          markscheme: {
+            principles: [{ kind: "definition", name: "Descriptive statistics", statement: "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base." }],
+            steps: [
+              { reasoning: "The highest concentration is $0.200$ and the lowest is $0.050$, so the range is $0.150$ mol dm$^{-3}$.", working: "0.200 - 0.050 = 0.150", marks: 1, markCode: "M" },
+              { reasoning: "The mean is $(0.200 + 0.150 + 0.100 + 0.050)/4 = 0.125$ mol dm$^{-3}$.", working: "\\frac{0.200+0.150+0.100+0.050}{4} = 0.125", marks: 1, markCode: "M" },
+              { reasoning: "The decrease is $(0.200 - 0.050)/0.200 \\times 100 = 75.0\\%$.", working: "\\frac{0.200-0.050}{0.200} \\times 100 = 75.0", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$0.150$ mol dm$^{-3}$; $0.125$ mol dm$^{-3}$; $75.0\\%$",
+            commonErrors: ["Using the last value as the base for percentage decrease instead of the first value."],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

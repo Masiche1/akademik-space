@@ -868,7 +868,8 @@ export const lesson62: Lesson = {
               {
                 kind: "method",
                 name: "Index calculation",
-                statement: "Inflation = (new − old) ÷ old × 100; rebase × 100/120.",
+                statement:
+                  "Inflation = (new − old) ÷ old × 100; rebase × 100/120.",
               },
             ],
             steps: [
@@ -901,7 +902,10 @@ export const lesson62: Lesson = {
                 text: "Consumers switch to cheaper goods but the fixed basket ignores this",
               },
               { id: "c", text: "The basket is updated monthly" },
-              { id: "d", text: "Consumers substitute imports for domestic goods" },
+              {
+                id: "d",
+                text: "Consumers substitute imports for domestic goods",
+              },
             ],
             correctChoiceId: "b",
           },

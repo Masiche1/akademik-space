@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure, starFigure } from "../figures.ts";
 
 export const lesson81: Lesson = {
   id: "s8-u8-lesson-8-1",
@@ -53,10 +54,12 @@ export const lesson81: Lesson = {
           {
             heading: "Natural selection steps",
             body: "**Natural selection** occurs when:\n\n1. **Variation**: population has genetic variation.\n2. **Selection pressure**: environment favors certain traits.\n3. **Differential survival**: individuals with advantageous traits survive/reproduce more.\n4. **Allele frequency change**: advantageous alleles become more common over generations.",
+            figure: processFigure([{"title":"Variation: population has genetic v…","icon":"arrow-right"},{"title":"Selection pressure: environment fav…","icon":"flask"},{"title":"Differential survival: individuals…","icon":"check-circle"},{"title":"Allele frequency change: advantageo…","icon":"book-open"}], { caption: "Natural selection steps" }),
           },
           {
             heading: "Key points",
             body: "- Natural selection acts on **populations**, not individuals.\n- It doesn't 'try' to create perfect organisms — just better-adapted ones.\n- Selection pressure can change (e.g., climate change, new predators).\n- Evolution = change in allele frequencies over time.",
+            figure: acctTable(["Key point"], [["Natural selection acts on populations, not individuals."],["It doesn't 'try' to create perfect organisms — just better-adapted ones."],["Selection pressure can change (e.g., climate change, new predators)."],["Evolution = change in allele frequencies over time."]], { caption: "Key points" }),
           },
         ],
         keyFormulas: [
@@ -79,6 +82,7 @@ export const lesson81: Lesson = {
             "Describe how natural selection would act on moth color during industrialization.",
           solution:
             "Light moths on dark trees are eaten; dark moths survive → dark allele frequency increases.",
+          figure: acctTable(["Key point"], [["Light moths on dark trees are eaten; dark moths survive → dark allele frequency…"]], { caption: "Describe how natural selection would act on moth color during industr…" }),
         },
       },
       questions: [
@@ -268,10 +272,12 @@ export const lesson81: Lesson = {
           {
             heading: "Types of adaptations",
             body: "**Structural adaptations**: physical features (beak shape, fur color, camouflage).\n**Behavioral adaptations**: actions (migration, hibernation, tool use).\n**Physiological adaptations**: internal processes (venom production, antifreeze proteins).",
+            figure: processFigure([{"title":"Structural adaptations: physical fe…","icon":"arrow-right"},{"title":"Behavioral adaptations: actions (mi…","icon":"flask"},{"title":"Physiological adaptations: internal…","icon":"check-circle"}], { caption: "Types of adaptations" }),
           },
           {
             heading: "Camouflage and mimicry",
             body: "- **Camouflage**: blending into environment (chameleon, leaf insects).\n- **Mimicry**: resembling another species (harmless fly mimics wasp).\n- **Warning coloration**: bright colors signal danger (poison dart frog).\n- **Deimatic behavior**: startling displays to deter predators.",
+            figure: starFigure({ caption: "Camouflage and mimicry" }),
           },
         ],
         keyFormulas: [
@@ -286,6 +292,7 @@ export const lesson81: Lesson = {
           problem: "Classify a bird's migration as an adaptation.",
           solution:
             "Behavioral adaptation — helps avoid harsh conditions and find food.",
+          figure: acctTable(["Key point"], [["Behavioral adaptation — helps avoid harsh conditions and find food."]], { caption: "Classify a bird's migration as an adaptation." }),
         },
       },
       questions: [
@@ -477,10 +484,12 @@ export const lesson81: Lesson = {
           {
             heading: "Types of evidence",
             body: "**Fossil record**: shows transitional forms and extinction events.\n**Comparative anatomy**: homologous structures (same bones, different functions).\n**Embryology**: similar early development (gill slits, tails).\n**Biogeography**: species distribution matches evolutionary history.\n**Molecular biology**: DNA similarities show relatedness.",
+            figure: acctTable(["Key point"], [["Fossil record: shows transitional forms and extinction events."],["Comparative anatomy: homologous structures (same bones, different functions)."],["Embryology: similar early development (gill slits, tails)."],["Biogeography: species distribution matches evolutionary history."]], { caption: "Types of evidence" }),
           },
           {
             heading: "Homologous structures",
             body: "Homologous structures have same basic structure but different functions — evidence of common ancestry:\n\n- Human arm, bat wing, whale flipper, bird wing — all have same bone pattern.\n- This suggests they evolved from a common ancestor.",
+            figure: acctTable(["Key point"], [["Human arm, bat wing, whale flipper, bird wing — all have same bone pattern."],["This suggests they evolved from a common ancestor."]], { caption: "Homologous structures" }),
           },
         ],
         keyFormulas: [
@@ -502,6 +511,7 @@ export const lesson81: Lesson = {
           problem: "Why are homologous structures evidence for evolution?",
           solution:
             "Same bone pattern in different species suggests common ancestor with that structure.",
+          figure: acctTable(["Key point"], [["Same bone pattern in different species suggests common ancestor with that struc…"]], { caption: "Why are homologous structures evidence for evolution?" }),
         },
       },
       questions: [
@@ -679,6 +689,43 @@ export const lesson81: Lesson = {
             finalAnswer:
               "(a) Same structure vs same function (b) Arm/wing vs bird/insect wing (c) Common ancestry vs convergent (d) Homologous.",
             commonErrors: ["Confusing the two."],
+          },
+        },
+        {
+          id: "s8-u8-evidence-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Natural Selection and Adaptation — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

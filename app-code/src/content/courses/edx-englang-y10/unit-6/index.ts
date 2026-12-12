@@ -8,6 +8,7 @@ export const unit6: Unit = {
   code: "6",
   number: 6,
   title: "Comparing Writers' Methods",
-  description: "Comparing Writers' Methods; Evaluating Texts and Writers' Intentions; Exam Technique for Comparison Questions.",
+  description:
+    "Comparing Writers' Methods; Evaluating Texts and Writers' Intentions; Exam Technique for Comparison Questions.",
   lessons: [lesson61, lesson62, lesson63],
 };

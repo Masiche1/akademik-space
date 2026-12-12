@@ -314,7 +314,11 @@ export const lesson53: Lesson = {
             ],
             steps: [
               { reasoning: "Correct list tags.", marks: 1, markCode: "M" },
-              { reasoning: "Both items nested correctly.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Both items nested correctly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "<ul><li>Red</li><li>Blue</li></ul>",
             commonErrors: ["Missing closing tags."],
@@ -328,10 +332,10 @@ export const lesson53: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "target=\"_blank\"" },
-              { id: "b", text: "alt=\"_blank\"" },
-              { id: "c", text: "src=\"_blank\"" },
-              { id: "d", text: "href=\"_blank\"" },
+              { id: "a", text: 'target="_blank"' },
+              { id: "b", text: 'alt="_blank"' },
+              { id: "c", text: 'src="_blank"' },
+              { id: "d", text: 'href="_blank"' },
             ],
             correctChoiceId: "a",
           },
@@ -344,7 +348,7 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
-            finalAnswer: "**(a)** target=\"_blank\"",
+            finalAnswer: '**(a)** target="_blank"',
             commonErrors: ["href confused."],
           },
         },
@@ -737,7 +741,11 @@ export const lesson53: Lesson = {
             ],
             steps: [
               { reasoning: "Correct class selector.", marks: 1, markCode: "M" },
-              { reasoning: "Valid property and value.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Valid property and value.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: ".warning { background-color: yellow; }",
             commonErrors: ["Missing dot or braces."],
@@ -802,7 +810,10 @@ export const lesson53: Lesson = {
               { id: "a", text: "The server's IP address only" },
               { id: "b", text: "The file size of the page" },
               { id: "c", text: "The website's colour scheme" },
-              { id: "d", text: "The protocol and the path to a specific resource" },
+              {
+                id: "d",
+                text: "The protocol and the path to a specific resource",
+              },
             ],
             correctChoiceId: "d",
           },

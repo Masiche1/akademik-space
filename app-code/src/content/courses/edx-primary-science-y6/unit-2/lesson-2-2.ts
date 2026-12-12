@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, plantFigure } from "../figures.ts";
 
 export const lesson212: Lesson = {
   id: "edps6-u2-lesson-2-2",
@@ -22,10 +23,12 @@ export const lesson212: Lesson = {
           {
             heading: "Heart and vessels",
             body: "Heart has **4 chambers** (2 atria, 2 ventricles). **Arteries** carry oxygenated blood away (except pulmonary); **veins** carry deoxygenated back (except pulmonary); **capillaries** exchange materials. **Double circulation**: pulmonary (heart→lungs→heart) + systemic (heart→body→heart).",
+            figure: acctTable(["Key point"], [["Heart has 4 chambers (2 atria, 2 ventricles)."],["Arteries carry oxygenated blood away (except pulmonary); veins carry deoxygenat…"],["Double circulation: pulmonary (heart→lungs→heart) + systemic (heart→body→heart)."]], { caption: "Heart and vessels" }),
           },
           {
             heading: "Blood",
             body: "**Red cells** (haemoglobin carries O₂), **white cells** (immunity), **platelets** (clotting), **plasma** (transports). Blood pressure = force on artery walls; pulse = heartbeat.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Blood" }),
           },
         ],
         keyFormulas: [
@@ -36,6 +39,7 @@ export const lesson212: Lesson = {
         workedExample: {
           problem: "Why are arteries thick-walled?",
           solution: "They carry high-pressure blood away from heart.",
+          figure: acctTable(["Key point"], [["They carry high-pressure blood away from heart."]], { caption: "Why are arteries thick-walled?" }),
         },
       },
       questions: [
@@ -175,10 +179,12 @@ export const lesson212: Lesson = {
           {
             heading: "Breathing system",
             body: "Air enters **nose/mouth** → **trachea** → **bronchi** → **lungs** → **alveoli** (gas exchange). **Diaphragm** + rib muscles control breathing. **Alveoli** have thin walls + huge surface area + blood capillaries for efficient O₂/CO₂ exchange.",
+            figure: plantFigure({ caption: "Breathing system" }),
           },
           {
             heading: "Gas exchange",
             body: "Oxygen diffuses from alveoli (high) into blood (low); CO₂ diffuses out. Breathing rate increases with exercise to supply more O₂. **Smoking** damages cilia and alveoli → lung disease.",
+            figure: acctTable(["Key point"], [["Oxygen diffuses from alveoli (high) into blood (low); CO₂ diffuses out."],["Breathing rate increases with exercise to supply more O₂."],["Smoking damages cilia and alveoli → lung disease."]], { caption: "Gas exchange" }),
           },
         ],
         keyFormulas: [
@@ -189,6 +195,7 @@ export const lesson212: Lesson = {
         workedExample: {
           problem: "Why do alveoli have thin walls?",
           solution: "Short diffusion distance for fast gas exchange.",
+          figure: acctTable(["Key point"], [["Short diffusion distance for fast gas exchange."]], { caption: "Why do alveoli have thin walls?" }),
         },
       },
       questions: [
@@ -319,6 +326,43 @@ export const lesson212: Lesson = {
             finalAnswer:
               "Smoke paralyzes cilia (can't clear mucus) and damages alveoli walls, reducing gas exchange and causing disease",
             commonErrors: ["Incomplete damage."],
+          },
+        },
+        {
+          id: "edps6-u2-br-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Circulation and Breathing — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

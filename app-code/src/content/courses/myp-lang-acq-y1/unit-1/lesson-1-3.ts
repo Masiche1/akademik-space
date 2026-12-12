@@ -12,17 +12,34 @@ export const lesson13: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Dialogue", definition: "A conversation between two or more people in a story or play." },
-    { term: "Main idea", definition: "What a text is mostly about — the most important message." },
-    { term: "Detail", definition: "A smaller fact or example that supports the main idea." },
-    { term: "Speaker", definition: "The person who says a line in a dialogue or talk." },
-    { term: "Comprehension question", definition: "A question that checks whether you understood a text." },
+    {
+      term: "Dialogue",
+      definition:
+        "A conversation between two or more people in a story or play.",
+    },
+    {
+      term: "Main idea",
+      definition: "What a text is mostly about — the most important message.",
+    },
+    {
+      term: "Detail",
+      definition: "A smaller fact or example that supports the main idea.",
+    },
+    {
+      term: "Speaker",
+      definition: "The person who says a line in a dialogue or talk.",
+    },
+    {
+      term: "Comprehension question",
+      definition: "A question that checks whether you understood a text.",
+    },
   ],
   concepts: [
     {
       id: "mla1-u1-dialogue-listening",
       title: "Following a short dialogue",
-      skill: "Understand who is speaking, what each person says and what the conversation is about.",
+      skill:
+        "Understand who is speaking, what each person says and what the conversation is about.",
       lesson: {
         sections: [
           {
@@ -39,8 +56,10 @@ export const lesson13: Lesson = {
           },
         ],
         workedExample: {
-          problem: "Dialogue: A: 'Can I help you?' B: 'Yes, I want to buy two tickets, please.' What does B want?",
-          solution: "Person B wants to buy two tickets — they are a customer in a ticket office or similar place.",
+          problem:
+            "Dialogue: A: 'Can I help you?' B: 'Yes, I want to buy two tickets, please.' What does B want?",
+          solution:
+            "Person B wants to buy two tickets — they are a customer in a ticket office or similar place.",
         },
       },
       questions: [
@@ -61,13 +80,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Dialogue format", statement: "Each speaker's name is written before their words, often followed by a colon." },
+              {
+                kind: "convention",
+                name: "Dialogue format",
+                statement:
+                  "Each speaker's name is written before their words, often followed by a colon.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the speaker label/name identifies who is talking.", working: "name before the speech", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the speaker label/name identifies who is talking.",
+                working: "name before the speech",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** The name before the speech",
-            commonErrors: ["Choosing punctuation — punctuation marks the speech, not the speaker."],
+            commonErrors: [
+              "Choosing punctuation — punctuation marks the speech, not the speaker.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -85,15 +117,40 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dialogue comprehension", statement: "Each turn answers who/what/where questions about the exchange." },
+              {
+                kind: "skill",
+                name: "Dialogue comprehension",
+                statement:
+                  "Each turn answers who/what/where questions about the exchange.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Anna is a customer buying something.", working: "a customer / a shopper", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — she wants to buy a birthday card.", working: "a birthday card", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'It is five euros.'", working: "five euros", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Anna is a customer buying something.",
+                working: "a customer / a shopper",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — she wants to buy a birthday card.",
+                working: "a birthday card",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'It is five euros.'",
+                working: "five euros",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Anna is a customer; she buys a birthday card; it costs five euros.",
-            commonErrors: ["Saying the assistant buys the card — Anna is the buyer."],
+            finalAnswer:
+              "Anna is a customer; she buys a birthday card; it costs five euros.",
+            commonErrors: [
+              "Saying the assistant buys the card — Anna is the buyer.",
+            ],
             examinerNote: "Accept 'shopper' or 'customer' for Anna.",
           },
         },
@@ -111,16 +168,45 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea and details", statement: "Main idea = what the conversation is about; details = the facts that support it." },
+              {
+                kind: "skill",
+                name: "Main idea and details",
+                statement:
+                  "Main idea = what the conversation is about; details = the facts that support it.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A/B: Comprehension — the dialogue is about a party invitation.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — detail: the party is at Ben's house on Saturday.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — detail: it starts at three o'clock and Leo should bring music.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — answer is expressed in a complete, clear sentence.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A/B: Comprehension — the dialogue is about a party invitation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — detail: the party is at Ben's house on Saturday.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — detail: it starts at three o'clock and Leo should bring music.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — answer is expressed in a complete, clear sentence.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Ben invites Leo to his party on Saturday at three o'clock; Leo should bring music.",
-            commonErrors: ["Answering only 'party' with no supporting details.", "Saying the party is at Leo's house — it is Ben's."],
+            finalAnswer:
+              "Ben invites Leo to his party on Saturday at three o'clock; Leo should bring music.",
+            commonErrors: [
+              "Answering only 'party' with no supporting details.",
+              "Saying the party is at Leo's house — it is Ben's.",
+            ],
             examinerNote: "Two correct details required for the full 4 marks.",
           },
         },
@@ -137,28 +223,94 @@ export const lesson13: Lesson = {
           stem: "Read the dialogue and complete the tasks.",
           parts: [
             { label: "a", prompt: "Where is Ben's bus card?", marks: 1 },
-            { label: "b", prompt: "What does Mum give Ben, and why?", marks: 2 },
+            {
+              label: "b",
+              prompt: "What does Mum give Ben, and why?",
+              marks: 2,
+            },
             { label: "c", prompt: "What time does the bus come?", marks: 1 },
-            { label: "d", prompt: "Write a short dialogue (4-6 lines) between two friends planning to meet after school. Use at least three questions.", marks: 4 },
+            {
+              label: "d",
+              prompt:
+                "Write a short dialogue (4-6 lines) between two friends planning to meet after school. Use at least three questions.",
+              marks: 4,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Dialogue writing", statement: "Speaker names, punctuation and question marks organise a written dialogue." },
+              {
+                kind: "convention",
+                name: "Dialogue writing",
+                statement:
+                  "Speaker names, punctuation and question marks organise a written dialogue.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'It is in my bag.'", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — Mum gives him money ('take some money').", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — because he needs the bus card / in case he needs it.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'The bus is at eight thirty.'", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — dialogue has two named speakers taking turns.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — at least three question sentences with correct question marks.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — accurate simple present tense and punctuation throughout.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — the plan (meeting after school) is communicated clearly.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'It is in my bag.'",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — Mum gives him money ('take some money').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — because he needs the bus card / in case he needs it.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'The bus is at eight thirty.'",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — dialogue has two named speakers taking turns.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — at least three question sentences with correct question marks.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — accurate simple present tense and punctuation throughout.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — the plan (meeting after school) is communicated clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) in his bag (b) money, in case he needs it (c) eight thirty (d) a correct 4-6 line dialogue with 3+ questions.",
-            commonErrors: ["Writing the dialogue as a paragraph without speaker labels.", "Fewer than three questions in part (d)."],
-            examinerNote: "(d) must be a real exchange — both speakers contribute.",
+            finalAnswer:
+              "(a) in his bag (b) money, in case he needs it (c) eight thirty (d) a correct 4-6 line dialogue with 3+ questions.",
+            commonErrors: [
+              "Writing the dialogue as a paragraph without speaker labels.",
+              "Fewer than three questions in part (d).",
+            ],
+            examinerNote:
+              "(d) must be a real exchange — both speakers contribute.",
           },
         },
         {
@@ -178,10 +330,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Turn-taking", statement: "In a dialogue each speaker takes a turn; turn-taking is sharing the speaking time." },
+              {
+                kind: "definition",
+                name: "Turn-taking",
+                statement:
+                  "In a dialogue each speaker takes a turn; turn-taking is sharing the speaking time.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — a turn is one person's speaking time.", working: "each person's chance to speak", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — a turn is one person's speaking time.",
+                working: "each person's chance to speak",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Each person's chance to speak",
             commonErrors: ["Confusing a turn with a question."],
@@ -205,10 +368,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Guessing the setting", statement: "Key words like 'sandwich' and 'Can I help you?' suggest a food place." },
+              {
+                kind: "skill",
+                name: "Guessing the setting",
+                statement:
+                  "Key words like 'sandwich' and 'Can I help you?' suggest a food place.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'sandwich' + 'Can I help you?' = food shop or café.", working: "café or food shop", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'sandwich' + 'Can I help you?' = food shop or café.",
+                working: "café or food shop",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** At a café or food shop",
             commonErrors: ["Choosing the library — no books are mentioned."],
@@ -235,14 +409,34 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in dialogues", statement: "Quantities and prices in dialogues answer how-many and how-much questions." },
+              {
+                kind: "skill",
+                name: "Numbers in dialogues",
+                statement:
+                  "Quantities and prices in dialogues answer how-many and how-much questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Two, please.' answers 'How many tickets?'", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'That is six euros.'", working: "6", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — 'Two, please.' answers 'How many tickets?'",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'That is six euros.'",
+                working: "6",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 6",
-            commonErrors: ["Writing the answer to 'how many' as a word — digits expected."],
+            commonErrors: [
+              "Writing the answer to 'how many' as a word — digits expected.",
+            ],
             examinerNote: "Accept number words.",
           },
         },
@@ -254,14 +448,31 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Service language", statement: "Shop assistants use polite offers and questions: 'Can I help you?', 'That is five euros.'" },
+              {
+                kind: "convention",
+                name: "Service language",
+                statement:
+                  "Shop assistants use polite offers and questions: 'Can I help you?', 'That is five euros.'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — a natural assistant line such as 'Can I help you?' or 'Anything else?'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — a second correct line with a capital letter and full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — a natural assistant line such as 'Can I help you?' or 'Anything else?'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — a second correct line with a capital letter and full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Can I help you?' / 'That is five euros.'",
-            commonErrors: ["Writing a customer line instead of an assistant line."],
+            commonErrors: [
+              "Writing a customer line instead of an assistant line.",
+            ],
             examinerNote: "Any two correct assistant sentences accepted.",
           },
         },
@@ -282,10 +493,20 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Dialogue format", statement: "The speaker label before each line shows who speaks and in what order." },
+              {
+                kind: "convention",
+                name: "Dialogue format",
+                statement:
+                  "The speaker label before each line shows who speaks and in what order.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the first label is 'Mia'.", working: "Mia", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — the first label is 'Mia'.",
+                working: "Mia",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Mia",
             commonErrors: ["Reading the dialogue backwards."],
@@ -309,13 +530,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Purpose of dialogues", statement: "Simple conversations usually have a purpose: shopping, planning, asking for help." },
+              {
+                kind: "skill",
+                name: "Purpose of dialogues",
+                statement:
+                  "Simple conversations usually have a purpose: shopping, planning, asking for help.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — identify what each speaker wants.", working: "buy something or make a plan", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — identify what each speaker wants.",
+                working: "buy something or make a plan",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** To buy something or make a plan",
-            commonErrors: ["Thinking dialogues are just for fun — they have a purpose."],
+            commonErrors: [
+              "Thinking dialogues are just for fun — they have a purpose.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -339,11 +573,28 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in dialogues", statement: "Times and quantities in dialogues are key details." },
+              {
+                kind: "skill",
+                name: "Numbers in dialogues",
+                statement: "Times and quantities in dialogues are key details.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'At three o'clock.'", working: "3", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'Bring two friends with you.'", working: "2", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'At three o'clock.'",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'Bring two friends with you.'",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 3 (b) 2",
             commonErrors: ["Writing the place instead of the time for (a)."],
@@ -364,14 +615,36 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dialogue comprehension", statement: "Answers come turn by turn; 'have got' expresses symptoms." },
+              {
+                kind: "skill",
+                name: "Dialogue comprehension",
+                statement:
+                  "Answers come turn by turn; 'have got' expresses symptoms.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Ben has got a headache.", working: "a headache", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'No' to the temperature question; he thinks he is just tired.", working: "No — just tired", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — answers are clear, complete sentences.", marks: 1, markCode: "C" },
+              {
+                reasoning: "Criterion B: Reading — Ben has got a headache.",
+                working: "a headache",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'No' to the temperature question; he thinks he is just tired.",
+                working: "No — just tired",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — answers are clear, complete sentences.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Ben has got a headache; no, he does not have a temperature — he is just tired.",
+            finalAnswer:
+              "Ben has got a headache; no, he does not have a temperature — he is just tired.",
             commonErrors: ["Saying Ben has a temperature — he answers 'No'."],
             examinerNote: "Both answers required.",
           },
@@ -393,10 +666,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Speaker's purpose", statement: "'Can you come?' after an invitation shows the speaker wants an answer about attending." },
+              {
+                kind: "skill",
+                name: "Speaker's purpose",
+                statement:
+                  "'Can you come?' after an invitation shows the speaker wants an answer about attending.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'I'm having a party... Can you come?' is an invitation.", working: "invite to a party", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'I'm having a party... Can you come?' is an invitation.",
+                working: "invite to a party",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** To invite someone to a party",
             commonErrors: ["Choosing (d) — nothing here is a farewell."],
@@ -426,13 +710,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Mixed feelings", statement: "'Yes, but...' shows a positive answer with a complaint." },
+              {
+                kind: "skill",
+                name: "Mixed feelings",
+                statement:
+                  "'Yes, but...' shows a positive answer with a complaint.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'Yes, but it was too long' = enjoyed it, but it was too long.", working: "enjoyed but too long", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'Yes, but it was too long' = enjoyed it, but it was too long.",
+                working: "enjoyed but too long",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Enjoyed it but thought it was too long",
-            commonErrors: ["Ignoring 'but' and choosing the fully positive option."],
+            commonErrors: [
+              "Ignoring 'but' and choosing the fully positive option.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -456,15 +753,45 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dialogue details", statement: "Each detail (day, place, time, item) is stated in one turn of the dialogue." },
+              {
+                kind: "skill",
+                name: "Dialogue details",
+                statement:
+                  "Each detail (day, place, time, item) is stated in one turn of the dialogue.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Are you free on Sunday?'", working: "Sunday", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'How about the beach?'", working: "the beach", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'At ten o'clock.'", working: "ten o'clock", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — 'Bring your towel.'", working: "a towel", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'Are you free on Sunday?'",
+                working: "Sunday",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'How about the beach?'",
+                working: "the beach",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'At ten o'clock.'",
+                working: "ten o'clock",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion B: Reading — 'Bring your towel.'",
+                working: "a towel",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(a) Sunday (b) the beach (c) ten o'clock (d) his towel",
+            finalAnswer:
+              "(a) Sunday (b) the beach (c) ten o'clock (d) his towel",
             commonErrors: ["Answering 'the sea' — the text says 'the beach'."],
             examinerNote: "All four details must be correct.",
           },
@@ -490,15 +817,40 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in dialogues", statement: "Quantities and prices in a dialogue give exact numbers." },
+              {
+                kind: "skill",
+                name: "Numbers in dialogues",
+                statement:
+                  "Quantities and prices in a dialogue give exact numbers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Three pizzas, please.'", working: "3", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'Two large and one small.'", working: "2", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'That is twenty-one euros.'", working: "21", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'Three pizzas, please.'",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'Two large and one small.'",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'That is twenty-one euros.'",
+                working: "21",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 3 (b) 2 (c) 21",
-            commonErrors: ["Writing 'one' for large — that is the small pizza."],
+            commonErrors: [
+              "Writing 'one' for large — that is the small pizza.",
+            ],
             examinerNote: "Accept number words.",
           },
         },
@@ -507,7 +859,8 @@ export const lesson13: Lesson = {
     {
       id: "mla1-u1-main-idea-details",
       title: "Main idea and details in short texts",
-      skill: "Tell the difference between the main idea of a text and its supporting details.",
+      skill:
+        "Tell the difference between the main idea of a text and its supporting details.",
       lesson: {
         sections: [
           {
@@ -524,11 +877,17 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Main idea test", statement: "One sentence for the whole text; most other sentences support it" },
+          {
+            name: "Main idea test",
+            statement:
+              "One sentence for the whole text; most other sentences support it",
+          },
         ],
         workedExample: {
-          problem: "Text: 'Our school has a big garden. Students grow tomatoes and flowers there. The garden makes our school beautiful.' What is the main idea?",
-          solution: "The school garden makes the school beautiful — the details (big garden, tomatoes, flowers) support this idea.",
+          problem:
+            "Text: 'Our school has a big garden. Students grow tomatoes and flowers there. The garden makes our school beautiful.' What is the main idea?",
+          solution:
+            "The school garden makes the school beautiful — the details (big garden, tomatoes, flowers) support this idea.",
         },
       },
       questions: [
@@ -549,10 +908,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Detail", statement: "A specific fact or example that supports the main idea." },
+              {
+                kind: "definition",
+                name: "Detail",
+                statement:
+                  "A specific fact or example that supports the main idea.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — a detail supports the main idea; it is not the main idea itself.", working: "detail = small fact", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — a detail supports the main idea; it is not the main idea itself.",
+                working: "detail = small fact",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** A small fact that supports the main idea",
             commonErrors: ["Confusing detail with main idea."],
@@ -573,15 +943,39 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea extraction", statement: "The main idea summarises the whole text; details are the supporting facts." },
+              {
+                kind: "skill",
+                name: "Main idea extraction",
+                statement:
+                  "The main idea summarises the whole text; details are the supporting facts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main idea: the school has a new playground that children love.", working: "new playground / children love it", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — a supporting detail, e.g. 'big slide, swings, sandbox' or 'always full at break'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — idea and detail are expressed clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main idea: the school has a new playground that children love.",
+                working: "new playground / children love it",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — a supporting detail, e.g. 'big slide, swings, sandbox' or 'always full at break'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — idea and detail are expressed clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "The school has a new playground children love; detail e.g. it has a slide, swings and sandbox.",
-            commonErrors: ["Giving only a detail ('there is a slide') as the main idea."],
+            finalAnswer:
+              "The school has a new playground children love; detail e.g. it has a slide, swings and sandbox.",
+            commonErrors: [
+              "Giving only a detail ('there is a slide') as the main idea.",
+            ],
             examinerNote: "Main idea must cover the whole text.",
           },
         },
@@ -599,17 +993,47 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparison from text", statement: "Comparing texts means stating how two things are different or similar using text details." },
+              {
+                kind: "skill",
+                name: "Comparison from text",
+                statement:
+                  "Comparing texts means stating how two things are different or similar using text details.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — old market: small, quiet, sells fruit and vegetables.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — new market: big, busy, sells clothes, toys and food from many countries.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — first sentence is grammatically correct.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — second sentence is grammatically correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — old market: small, quiet, sells fruit and vegetables.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — new market: big, busy, sells clothes, toys and food from many countries.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — first sentence is grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — second sentence is grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Old market: small and quiet, sells fruit and vegetables. New market: big and busy, sells many kinds of goods.",
-            commonErrors: ["Mixing up which market is which.", "Copying the whole text instead of comparing."],
-            examinerNote: "Sentences must be the student's own but faithful to the text.",
+            finalAnswer:
+              "Old market: small and quiet, sells fruit and vegetables. New market: big and busy, sells many kinds of goods.",
+            commonErrors: [
+              "Mixing up which market is which.",
+              "Copying the whole text instead of comparing.",
+            ],
+            examinerNote:
+              "Sentences must be the student's own but faithful to the text.",
           },
         },
         {
@@ -624,29 +1048,104 @@ export const lesson13: Lesson = {
           },
           stem: "Read the text and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the main idea of the text? Write one sentence.", marks: 2 },
-            { label: "b", prompt: "Name the two colours of the recycling boxes and what each one is for.", marks: 2 },
-            { label: "c", prompt: "How much paper did the school recycle?", marks: 1 },
-            { label: "d", prompt: "Write two sentences telling a friend why recycling at school is important, using information from the text.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What is the main idea of the text? Write one sentence.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Name the two colours of the recycling boxes and what each one is for.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "How much paper did the school recycle?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write two sentences telling a friend why recycling at school is important, using information from the text.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Text-based writing", statement: "Ideas for writing tasks come from text details, expressed in the student's own correct English." },
+              {
+                kind: "skill",
+                name: "Text-based writing",
+                statement:
+                  "Ideas for writing tasks come from text details, expressed in the student's own correct English.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — main idea: the school runs a successful recycling project.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion D: Writing — expressed in one complete sentence.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — blue box = paper, green box = plastic.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — both colours and materials correct.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 200 kilograms.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — two sentences giving reasons linked to the text.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — accurate simple present/past tense and vocabulary.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — punctuation and spelling mostly correct.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — main idea: the school runs a successful recycling project.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — expressed in one complete sentence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — blue box = paper, green box = plastic.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — both colours and materials correct.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 200 kilograms.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — two sentences giving reasons linked to the text.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — accurate simple present/past tense and vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — punctuation and spelling mostly correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) The school has a successful recycling project. (b) blue = paper, green = plastic (c) 200 kilograms (d) two correct, text-linked sentences.",
-            commonErrors: ["Swapping blue and green.", "Writing about recycling in general with no link to the text."],
-            examinerNote: "(d) must reference the text (boxes, weights, success) to gain full marks.",
+            finalAnswer:
+              "(a) The school has a successful recycling project. (b) blue = paper, green = plastic (c) 200 kilograms (d) two correct, text-linked sentences.",
+            commonErrors: [
+              "Swapping blue and green.",
+              "Writing about recycling in general with no link to the text.",
+            ],
+            examinerNote:
+              "(d) must reference the text (boxes, weights, success) to gain full marks.",
           },
         },
         {
@@ -666,10 +1165,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Main idea", statement: "The main idea is what the whole text is mostly about — the most important message." },
+              {
+                kind: "definition",
+                name: "Main idea",
+                statement:
+                  "The main idea is what the whole text is mostly about — the most important message.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main idea = what the whole text is about.", working: "what the whole text is about", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main idea = what the whole text is about.",
+                working: "what the whole text is about",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** What the whole text is about",
             commonErrors: ["Confusing main idea with a detail."],
@@ -693,10 +1203,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea vs detail", statement: "The main idea is the big point ('I have got a dog'); 'called Rex' is a supporting detail." },
+              {
+                kind: "skill",
+                name: "Main idea vs detail",
+                statement:
+                  "The main idea is the big point ('I have got a dog'); 'called Rex' is a supporting detail.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'It is called Rex' supports the main idea; it is a detail.", working: "It is called Rex.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'It is called Rex' supports the main idea; it is a detail.",
+                working: "It is called Rex.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** It is called Rex.",
             commonErrors: ["Choosing (a) — that is the main idea itself."],
@@ -723,11 +1244,27 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in texts", statement: "Numbers pair with the noun that follows them." },
+              {
+                kind: "skill",
+                name: "Numbers in texts",
+                statement: "Numbers pair with the noun that follows them.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'two parks'.", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'three schools'.", working: "3", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'two parks'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'three schools'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 3",
             commonErrors: ["Swapping parks and schools."],
@@ -748,14 +1285,32 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea extraction", statement: "The main idea covers the whole text, not just one detail." },
+              {
+                kind: "skill",
+                name: "Main idea extraction",
+                statement:
+                  "The main idea covers the whole text, not just one detail.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main idea: the school garden is beautiful/good (tomatoes, flowers, daily watering support it).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — expressed in one complete sentence with a full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main idea: the school garden is beautiful/good (tomatoes, flowers, daily watering support it).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — expressed in one complete sentence with a full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Our school garden is beautiful and well looked after.'",
-            commonErrors: ["Giving only a detail like 'students water the plants'."],
+            finalAnswer:
+              "e.g. 'Our school garden is beautiful and well looked after.'",
+            commonErrors: [
+              "Giving only a detail like 'students water the plants'.",
+            ],
             examinerNote: "Main idea must cover the whole text.",
           },
         },
@@ -776,13 +1331,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Details as evidence", statement: "Details are the facts that prove or explain the main idea." },
+              {
+                kind: "skill",
+                name: "Details as evidence",
+                statement:
+                  "Details are the facts that prove or explain the main idea.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'a lake and swings' are the reasons/details, not the main idea.", working: "details", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'a lake and swings' are the reasons/details, not the main idea.",
+                working: "details",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Details that support the idea",
-            commonErrors: ["Choosing 'main idea' — the main idea is 'the park is popular'."],
+            commonErrors: [
+              "Choosing 'main idea' — the main idea is 'the park is popular'.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -803,13 +1371,26 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea strategy", statement: "Asking 'what is this mostly about?' summarises the whole text in a few words." },
+              {
+                kind: "skill",
+                name: "Main idea strategy",
+                statement:
+                  "Asking 'what is this mostly about?' summarises the whole text in a few words.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'mostly about' asks for the whole-text idea.", working: "what is this text mostly about?", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'mostly about' asks for the whole-text idea.",
+                working: "what is this text mostly about?",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** What is this text mostly about?",
-            commonErrors: ["Choosing questions about surface features, not meaning."],
+            commonErrors: [
+              "Choosing questions about surface features, not meaning.",
+            ],
             examinerNote: "B1 for (a).",
           },
         },
@@ -827,21 +1408,43 @@ export const lesson13: Lesson = {
           response: {
             type: "numeric",
             parts: [
-              { label: "(a) Race length (metres)", answer: 100, unit: "metres" },
+              {
+                label: "(a) Race length (metres)",
+                answer: 100,
+                unit: "metres",
+              },
               { label: "(b) Ben's position", answer: 2 },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Details in results", statement: "Results texts give positions and measurements as key details." },
+              {
+                kind: "skill",
+                name: "Details in results",
+                statement:
+                  "Results texts give positions and measurements as key details.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'one hundred metres long'.", working: "100", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'Ben came second.'", working: "2", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'one hundred metres long'.",
+                working: "100",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'Ben came second.'",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 100 (b) 2",
             commonErrors: ["Writing 1 for Ben — that is Kim."],
-            examinerNote: "Accept 'second' written as a word? Numeric answer required: 2.",
+            examinerNote:
+              "Accept 'second' written as a word? Numeric answer required: 2.",
           },
         },
         {
@@ -858,15 +1461,39 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea and details", statement: "The main idea is the big point; details are the supporting facts." },
+              {
+                kind: "skill",
+                name: "Main idea and details",
+                statement:
+                  "The main idea is the big point; details are the supporting facts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main idea: although it rained, Sunday was still fun.", working: "still a fun day", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — detail: they could not play football because of the rain.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — detail: they played board games at home instead.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main idea: although it rained, Sunday was still fun.",
+                working: "still a fun day",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — detail: they could not play football because of the rain.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — detail: they played board games at home instead.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "It rained but Sunday was still fun; details: no football, played board games at home.",
-            commonErrors: ["Main idea 'it rained' — that is only the setting, not the message."],
+            finalAnswer:
+              "It rained but Sunday was still fun; details: no football, played board games at home.",
+            commonErrors: [
+              "Main idea 'it rained' — that is only the setting, not the message.",
+            ],
             examinerNote: "Details must come from the text.",
           },
         },
@@ -887,10 +1514,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea in short texts", statement: "The main idea covers all sentences; 'sixteen hours' is a supporting detail." },
+              {
+                kind: "skill",
+                name: "Main idea in short texts",
+                statement:
+                  "The main idea covers all sentences; 'sixteen hours' is a supporting detail.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — both sentences support 'cats sleep a lot'.", working: "cats sleep a lot", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — both sentences support 'cats sleep a lot'.",
+                working: "cats sleep a lot",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Cats sleep a lot",
             commonErrors: ["Choosing a detail or a too-general option."],
@@ -920,10 +1558,21 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sequence of events", statement: "Events connect across sentences: seeds planted -> watered -> flowers." },
+              {
+                kind: "skill",
+                name: "Sequence of events",
+                statement:
+                  "Events connect across sentences: seeds planted -> watered -> flowers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — planted seeds in April, flowers in June: the seeds grew.", working: "seeds grew into flowers", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — planted seeds in April, flowers in June: the seeds grew.",
+                working: "seeds grew into flowers",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** The seeds grew into flowers",
             commonErrors: ["Choosing an event not in the text."],
@@ -942,23 +1591,61 @@ export const lesson13: Lesson = {
           },
           stem: "Read the text and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the main idea? Write one sentence.", marks: 1 },
+            {
+              label: "a",
+              prompt: "What is the main idea? Write one sentence.",
+              marks: 1,
+            },
             { label: "b", prompt: "Write one detail about summer.", marks: 1 },
             { label: "c", prompt: "Write one detail about winter.", marks: 1 },
-            { label: "d", prompt: "Write one sentence comparing summer and winter.", marks: 1 },
+            {
+              label: "d",
+              prompt: "Write one sentence comparing summer and winter.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparing details", statement: "The text compares two seasons; details for each side come straight from the text." },
+              {
+                kind: "skill",
+                name: "Comparing details",
+                statement:
+                  "The text compares two seasons; details for each side come straight from the text.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — main idea: summer and winter are different (activities and weather differ).", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — summer detail: hot and sunny; swim in the sea.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — winter detail: cold and rainy; stay at home and read.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — comparison sentence such as 'Summer is hot and we swim, but winter is cold and we stay at home.'", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — main idea: summer and winter are different (activities and weather differ).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — summer detail: hot and sunny; swim in the sea.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — winter detail: cold and rainy; stay at home and read.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — comparison sentence such as 'Summer is hot and we swim, but winter is cold and we stay at home.'",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) summer and winter are different (b) hot/sunny, swim in the sea (c) cold/rainy, read at home (d) a correct comparison sentence.",
+            finalAnswer:
+              "(a) summer and winter are different (b) hot/sunny, swim in the sea (c) cold/rainy, read at home (d) a correct comparison sentence.",
             commonErrors: ["Mixing up which detail belongs to which season."],
             examinerNote: "(d) must link both seasons in one sentence.",
           },
@@ -984,15 +1671,42 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "'The rest' = total minus those already counted: 20 - (8 + 5 + 3)." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "'The rest' = total minus those already counted: 20 - (8 + 5 + 3).",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'We asked twenty students.'", working: "20", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'five have got a cat'.", working: "5", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — with pets: 8 + 5 + 3 = 16, so the rest = 20 - 16.", working: "4", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'We asked twenty students.'",
+                working: "20",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'five have got a cat'.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — with pets: 8 + 5 + 3 = 16, so the rest = 20 - 16.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 20 (b) 5 (c) 4",
-            commonErrors: ["Writing 'three' for (c) — that is the fish count.", "Forgetting to subtract all pet owners."],
+            commonErrors: [
+              "Writing 'three' for (c) — that is the fish count.",
+              "Forgetting to subtract all pet owners.",
+            ],
             examinerNote: "(c) requires 20 - 16 = 4.",
           },
         },

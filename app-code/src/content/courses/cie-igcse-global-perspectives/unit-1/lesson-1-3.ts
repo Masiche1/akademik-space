@@ -293,12 +293,14 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "They often bear the costs of decisions made by others.",
+                reasoning:
+                  "They often bear the costs of decisions made by others.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Ignoring them gives an incomplete, biased picture of the issue.",
+                reasoning:
+                  "Ignoring them gives an incomplete, biased picture of the issue.",
                 marks: 1,
                 markCode: "M",
               },
@@ -343,7 +345,8 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Will increase' is the conclusion drawn, not the fact stated.",
+                reasoning:
+                  "'Will increase' is the conclusion drawn, not the fact stated.",
                 marks: 1,
                 markCode: "M",
               },
@@ -374,12 +377,14 @@ export const lesson103: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Assumes all children can access/use laptops equally.",
+                reasoning:
+                  "Assumes all children can access/use laptops equally.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Ignores alternative explanations like teacher quality or home support.",
+                reasoning:
+                  "Ignores alternative explanations like teacher quality or home support.",
                 marks: 1,
                 markCode: "A",
               },
@@ -424,7 +429,8 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Sufficient evidence covers the claim from reliable, corroborated sources.",
+                reasoning:
+                  "Sufficient evidence covers the claim from reliable, corroborated sources.",
                 marks: 1,
                 markCode: "M",
               },
@@ -486,12 +492,14 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Facts can be verified with evidence; opinions are subjective views.",
+                reasoning:
+                  "Facts can be verified with evidence; opinions are subjective views.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Both may appear in sources — distinguish before using as evidence.",
+                reasoning:
+                  "Both may appear in sources — distinguish before using as evidence.",
                 marks: 1,
                 markCode: "M",
               },
@@ -517,22 +525,26 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Supporters: poverty reduction, dignity — pilot programme results.",
+                reasoning:
+                  "Supporters: poverty reduction, dignity — pilot programme results.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Critics: cost, work incentive, inflation — fiscal studies.",
+                reasoning:
+                  "Critics: cost, work incentive, inflation — fiscal studies.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Both perspectives must be fairly represented without judgement yet.",
+                reasoning:
+                  "Both perspectives must be fairly represented without judgement yet.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Evidence quality differs — weigh reliability of each source type.",
+                reasoning:
+                  "Evidence quality differs — weigh reliability of each source type.",
                 marks: 1,
                 markCode: "A",
               },
@@ -603,17 +615,20 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Different positions, interests and experiences shape interpretation.",
+                reasoning:
+                  "Different positions, interests and experiences shape interpretation.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. a factory closure seen as 'job losses' by workers vs 'pollution reduction' by residents.",
+                reasoning:
+                  "e.g. a factory closure seen as 'job losses' by workers vs 'pollution reduction' by residents.",
                 marks: 1,
                 markCode: "M",
               },
             ],
-            finalAnswer: "Position/interests shape interpretation — example given",
+            finalAnswer:
+              "Position/interests shape interpretation — example given",
           },
         },
         {
@@ -653,7 +668,8 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Affected workers and communities are typically excluded from company-authored reports.",
+                reasoning:
+                  "Affected workers and communities are typically excluded from company-authored reports.",
                 marks: 1,
                 markCode: "M",
               },
@@ -679,32 +695,38 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The claim ignores structural causes: food environments, pricing, marketing.",
+                reasoning:
+                  "The claim ignores structural causes: food environments, pricing, marketing.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Ignores economic constraints — healthy food often costs more.",
+                reasoning:
+                  "Ignores economic constraints — healthy food often costs more.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Missing viewpoint: low-income communities' access to fresh food.",
+                reasoning:
+                  "Missing viewpoint: low-income communities' access to fresh food.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Missing viewpoint: food industry marketing and regulation influence.",
+                reasoning:
+                  "Missing viewpoint: food industry marketing and regulation influence.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Balanced conclusion: individual choice exists but is constrained by systems.",
+                reasoning:
+                  "Balanced conclusion: individual choice exists but is constrained by systems.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Structural causes + food industry + access perspectives missing",
+            finalAnswer:
+              "Structural causes + food industry + access perspectives missing",
           },
         },
       ],

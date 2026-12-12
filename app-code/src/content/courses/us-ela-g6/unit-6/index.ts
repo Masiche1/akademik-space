@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "ela6-u6",
   code: "6",
   title: "Writing: Narrative and Informative",
-  description: "Write narratives with developed events and informative/explanatory texts with clear organization.",
+  description:
+    "Write narratives with developed events and informative/explanatory texts with clear organization.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

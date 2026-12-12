@@ -38,6 +38,25 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore times tables to 12 and division facts as part of times tables and written methods. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "The 12 times table",
+                  columns: ["n", "12 × n"],
+                  rows: [
+                    ["1", "12"],
+                    ["2", "24"],
+                    ["3", "36"],
+                    ["4", "48"],
+                    ["5", "60"],
+                    ["6", "72"],
+                  ],
+                },
+              ],
+              caption:
+                "Multiplying by 12 adds 12 each time — division facts are the same table read backwards.",
+            },
           },
           {
             heading: "How to succeed",
@@ -170,6 +189,24 @@ export const lesson51: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A pentagon has sides of length 12 cm each. Work out its perimeter.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [7, 2.9],
+                  [5.7, 6.5],
+                  [1.3, 6.5],
+                  [0, 2.9],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [3.5, -0.7], text: "12 cm", offset: [0, -0.3] },
+            ],
+          },
           response: {
             type: "numeric",
             parts: [{ label: "Answer", answer: 60, unit: "cm" }],
@@ -194,6 +231,52 @@ export const lesson51: Lesson = {
             finalAnswer: "60 cm",
           },
         },
+        {
+          id: "edpm3-u5-l1c1q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows part of the 12 times table. What is the missing value?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "12 times table",
+                columns: ["n", "12 × n"],
+                rows: [
+                  ["7", "84"],
+                  ["8", "96"],
+                  ["9", "?"],
+                  ["10", "120"],
+                  ["11", "132"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing value", answer: 108 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Times tables",
+                statement: "12 × 9 = 108; each step adds 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "96 + 12 = 108.",
+                working: "108",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 108.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "108",
+            commonErrors: ["Adding 9 instead of 12 to the previous term."],
+          },
+        },
       ],
     },
     {
@@ -206,6 +289,24 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore times tables to 12 and division facts as part of times tables and written methods. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Division facts from the 9 times table",
+                  columns: ["Division", "Answer"],
+                  rows: [
+                    ["18 ÷ 9", "2"],
+                    ["27 ÷ 9", "3"],
+                    ["36 ÷ 9", "4"],
+                    ["45 ÷ 9", "5"],
+                    ["54 ÷ 9", "6"],
+                  ],
+                },
+              ],
+              caption:
+                "Every division fact is a times-table fact read backwards.",
+            },
           },
           {
             heading: "How to succeed",
@@ -310,6 +411,25 @@ export const lesson51: Lesson = {
           difficulty: "challenge",
           totalMarks: 1,
           stem: "A octagon has sides of length 10 cm each. Work out its perimeter.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [2, 0],
+                  [6, 0],
+                  [7.5, 2.9],
+                  [6.2, 6],
+                  [3.8, 6],
+                  [2.5, 2.9],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [4, -0.7], text: "10 cm", offset: [0, -0.3] },
+            ],
+          },
           response: {
             type: "numeric",
             parts: [{ label: "Answer", answer: 80, unit: "cm" }],
@@ -335,7 +455,91 @@ export const lesson51: Lesson = {
           },
         },
         {
-          id: "edpm3-u5-l1c2q5",
+          id: "edpm3-u5-l1c2q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows how many goals four teams scored. How many goals were scored altogether?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-2, 9] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 8] },
+              { t: "segment", from: [0, 0], to: [8, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 8], text: "8", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 5],
+                  [1, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 5.6], text: "A 5", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 7],
+                  [3.5, 7],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 7.6], text: "B 7", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 3],
+                  [6, 3],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [6.5, 3.6], text: "C 3", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [8, 0],
+                  [9, 0],
+                  [9, 6],
+                  [8, 6],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "label", at: [8.5, 6.6], text: "D 6", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total goals", answer: 21 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Data totals",
+                statement: "5 + 7 + 3 + 6 = 21.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add all four bar values.",
+                working: "5+7+3+6=21",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 21 goals.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "21",
+            commonErrors: ["Missing one bar when adding."],
+          },
+        },
+        {
+          id: "edpm3-u5-l1c2q7",
           difficulty: "challenge",
           totalMarks: 1,
           stem: "What does 'filter' do to data?",

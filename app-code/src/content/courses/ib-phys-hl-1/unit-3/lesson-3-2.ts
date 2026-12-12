@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  gratingFigure,
+  singleSlitFigure,
+} from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "physhl-u3-lesson-3-2",
@@ -48,14 +54,44 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "The pattern",
+            figure: singleSlitFigure({
+              caption:
+                "Single-slit diffraction: wide central maximum flanked by weaker secondary maxima; first minimum at $a\\sin\\theta = \\lambda$.",
+            }),
             body: "Light passing through a single narrow slit diffracts and forms a pattern on a screen: a wide, intense **central maximum** flanked by weaker secondary maxima separated by minima. The first minimum occurs at angle $\\theta$ where $a\\sin\\theta = \\lambda$ (for small angles $\\theta \\approx \\lambda/a$), where $a$ is the slit width and $\\lambda$ the wavelength.",
           },
           {
             heading: "Dependence on slit width",
+            figure: compareTables(
+              {
+                title: "Wide slit",
+                columns: ["Slit", "Pattern"],
+                rows: [
+                  ["$a$ large", "narrow central maximum"],
+                  ["$\\theta \\approx \\lambda/a$ small", "minima close to centre"],
+                ],
+              },
+              {
+                title: "Narrow slit",
+                columns: ["Slit", "Pattern"],
+                rows: [
+                  ["$a$ small", "wide central maximum"],
+                  ["$\\theta \\approx \\lambda/a$ large", "minima far from centre"],
+                ],
+              },
+              {
+                caption:
+                  "Pattern width is inversely proportional to slit width — the central maximum spans $2\\theta$.",
+              },
+            ),
             body: "Narrower slit → wider diffraction pattern (smaller $a$ → larger $\\theta$). Wider slit → narrower pattern. This is why light diffracts significantly through narrow gaps but not through wide openings. The central maximum width is twice the angle to the first minimum: $2\\theta$.",
           },
           {
             heading: "Why it happens",
+            figure: singleSlitFigure({
+              caption:
+                "Huygens' wavelets across the aperture interfere: at the first minimum, top and bottom halves arrive $\\pi$ out of phase.",
+            }),
             body: "Each point across the slit acts as a source (Huygens' principle). At the first minimum, wavelets from the top and bottom halves of the slit arrive exactly out of phase — destructive interference everywhere. The pattern results from the superposition of all wavelets across the slit aperture.",
           },
         ],
@@ -75,6 +111,11 @@ export const lesson32: Lesson = {
           },
         ],
         workedExample: {
+          figure: singleSlitFigure({
+            slitWidth: "$a = 0.10$ mm",
+            caption:
+              "First minimum: $\\sin\\theta = \\lambda/a = 500\\times10^{-9}/0.10\\times10^{-3} = 5.0\\times10^{-3}$, so $\\theta = 0.29°$.",
+          }),
           problem:
             "Light of wavelength 500 nm passes through a slit of width 0.10 mm. Find the angle to the first minimum.",
           solution:
@@ -911,14 +952,45 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "The grating equation",
+            figure: gratingFigure({
+              orders: [0, 1, -1, 2, -2],
+              caption:
+                "Principal maxima where $d\\sin\\theta = n\\lambda$; the $n = 0$ order is always undeviated.",
+            }),
             body: "A diffraction grating has many equally spaced slits separated by distance $d$. Constructive interference (principal maxima) occurs when $d\\sin\\theta = n\\lambda$ where $n = 0, 1, 2, ...$ is the order. The $n=0$ maximum is always at $\\theta = 0$ (undeviated). Higher orders appear at larger angles.",
           },
           {
             heading: "Grating spacing",
+            figure: acctTable(
+              ["Lines per unit length $N$", "Spacing $d = 1/N$"],
+              [
+                ["500 lines/mm", "$2.0 \\times 10^{-6}$ m"],
+                ["600 lines/mm", "$1.67 \\times 10^{-6}$ m"],
+                ["1000 lines/mm", "$1.0 \\times 10^{-6}$ m"],
+              ],
+              {
+                title: "From line density to spacing",
+                caption:
+                  "Smaller $d$ pushes orders to larger angles — better wavelength separation.",
+              },
+            ),
             body: "If a grating has $N$ lines per unit length, the spacing is $d = 1/N$. For example, 500 lines/mm → $d = 1/500\\text{ mm} = 2.0\\times10^{-3}$ mm $= 2.0\\times10^{-6}$ m. Smaller $d$ (more lines) → larger angles between orders → better separation of wavelengths.",
           },
           {
             heading: "Resolving power",
+            figure: acctTable(
+              ["Factor", "Effect on pattern", "Effect on resolution"],
+              [
+                ["more slits $N$", "sharper, narrower maxima", "$R = nN$ increases"],
+                ["higher order $n$", "maxima further apart", "$R = nN$ increases"],
+                ["single slit", "broad maxima", "poor — cannot separate close $\\lambda$"],
+              ],
+              {
+                title: "Resolving power $R = \\lambda/\\Delta\\lambda = nN$",
+                caption:
+                  "Sharp maxima let the spectrometer distinguish wavelengths differing by $\\Delta\\lambda$.",
+              },
+            ),
             body: "More slits → sharper maxima → better ability to distinguish close wavelengths (higher resolving power). The resolving power is $R = \\lambda/\\Delta\\lambda = nN$ where $n$ is order and $N$ is total number of slits. This is why gratings are used in spectrometers instead of prisms.",
           },
         ],
@@ -937,6 +1009,11 @@ export const lesson32: Lesson = {
           },
         ],
         workedExample: {
+          figure: gratingFigure({
+            orders: [0, 1, -1, 2, -2],
+            caption:
+              "600 lines/mm → $d = 1.67 \\times 10^{-6}$ m; first order at $\\sin\\theta = 589\\times10^{-9}/d = 0.353$, $\\theta = 20.7°$.",
+          }),
           problem:
             "A grating with 600 lines/mm is illuminated with 589 nm light. Find the angle for the first order maximum.",
           solution:
@@ -1766,6 +1843,77 @@ export const lesson32: Lesson = {
               "(a) 417 nm. (b) 14.5°. (c) 48.6°. (d) No — $\\sin\\theta = 1$ at best.",
             commonErrors: [
               "Forgetting to convert 600 lines/mm to lines/m when finding $d$.",
+            ],
+          },
+        },
+        {
+          id: "physhl-u3-gr-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The figure gives data for a diffraction grating used in a spectrometer. Monochromatic light of wavelength 546 nm is incident normally. (a) Calculate the grating spacing $d$. (b) Calculate the angle of the first-order principal maximum. (c) State the highest order that can be observed.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["lines per millimetre", "500 lines/mm"],
+              ["wavelength $\\lambda$", "546 nm"],
+              ["incidence", "normal to grating", "$\\theta_i = 0$"],
+              ["grating equation", "$d\\sin\\theta = n\\lambda$", ""],
+            ],
+            {
+              title: "Spectrometer grating data",
+              caption: "Convert lines/mm to spacing in metres before applying $d\\sin\\theta = n\\lambda$.",
+            },
+          ),
+          parts: [
+            { label: "a", prompt: "Calculate the grating spacing $d$.", marks: 1 },
+            {
+              label: "b",
+              prompt: "Calculate the angle of the first-order principal maximum.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "State the highest order that can be observed.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Grating",
+                statement: "$d = 1/N$; $d\\sin\\theta = n\\lambda$; observable only if $\\sin\\theta \\leq 1$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "$d = 1/N = 1/(500 \\times 10^3\\ \\text{m}^{-1}) = 2.0 \\times 10^{-6}$ m.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$\\sin\\theta = \\lambda/d = 546\\times10^{-9}/2.0\\times10^{-6} = 0.273$ → $\\theta = 15.8°$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Need $n\\lambda/d \\leq 1$: $n \\leq d/\\lambda = 2.0\\times10^{-6}/546\\times10^{-9} = 3.66$, so highest order is $n = 3$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $d = 2.0 \\times 10^{-6}$ m. (b) $\\theta = 15.8°$. (c) $n_{max} = 3$.",
+            commonErrors: [
+              "Forgetting the 500 lines/mm → lines/m conversion, or allowing $n = 4$ when $\\sin\\theta > 1$.",
             ],
           },
         },

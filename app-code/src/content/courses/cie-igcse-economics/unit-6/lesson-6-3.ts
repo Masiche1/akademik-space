@@ -416,7 +416,11 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Possible cause explained.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Possible cause explained.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Consequence.", marks: 1, markCode: "A" },
             ],
             finalAnswer:
@@ -463,9 +467,17 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Short-term stimulus effect.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Short-term stimulus effect.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Debt accumulation.", marks: 1, markCode: "M" },
-              { reasoning: "Crowding out / interest burden.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Crowding out / interest burden.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Weighs factors.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
@@ -804,7 +816,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Private firms borrow more than the government" },
+              {
+                id: "a",
+                text: "Private firms borrow more than the government",
+              },
               {
                 id: "b",
                 text: "Government borrowing raises interest rates, cutting private investment",
@@ -819,7 +834,8 @@ export const lesson63: Lesson = {
               {
                 kind: "definition",
                 name: "Crowding out",
-                statement: "Govt borrowing → higher rates → less private investment.",
+                statement:
+                  "Govt borrowing → higher rates → less private investment.",
               },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
@@ -922,9 +938,17 @@ export const lesson63: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Redistribution mechanism.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Redistribution mechanism.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Incentive costs.", marks: 1, markCode: "M" },
-              { reasoning: "Effectiveness conditions.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Effectiveness conditions.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],

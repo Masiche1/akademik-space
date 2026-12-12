@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  barMagnetFigure,
+  halfLifeGraph,
+  nuclearProcessFigure,
+  solarSystemFigure,
+  transformerFigure,
+} from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "esc11-u3-lesson-3-1",
@@ -31,10 +39,37 @@ export const lesson31: Lesson = {
           {
             heading: "Power calculations",
             body: "**Power** P = VI (watts = volts × amps). Also P = I²R and P = V²/R (Ohm's law rearranged). **Energy** = P × t (joules = watts × seconds). **Kilowatt-hour** = kW × hours — electricity billed in kWh (1 kWh = 3.6×10⁶ J).\n\n**Cost** = kWh used × price per kWh. Example: 2 kW heater × 3 h = 6 kWh; at £0.30/kWh = £1.80. **Efficiency** = useful output ÷ total input × 100% — LED vs filament bulbs, motors.",
+            figure: acctTable(
+              ["Quantity", "Formula", "Unit / example"],
+              [
+                ["Power", "$P = VI$", "watts — 230 V × 2 A = 460 W"],
+                ["Power (Ohm's law)", "$P = I^2R = \\frac{V^2}{R}$", "same result, different variables"],
+                ["Energy", "$E = Pt$", "joules = watts × seconds"],
+                ["Kilowatt-hour", "kWh = kW × hours", "1 kWh = 3.6 × 10⁶ J"],
+                ["Cost", "kWh × price per kWh", "6 kWh at £0.30 = £1.80"],
+                ["Efficiency", "useful output ÷ input × 100%", "LED ~90% vs filament ~10%"],
+              ],
+              {
+                caption:
+                  "Electrical power links voltage, current, energy, cost and efficiency.",
+              },
+            ),
           },
           {
             heading: "Domestic circuits",
             body: "**Mains supply**: live wire carries 230V AC, neutral returns, earth = safety. **Fuse/circuit breaker**: cuts power on overload (fuse melts, breaker trips). **Earth wire**: connects metal case to ground — fault current flows to earth, trips breaker.\n\n**Parallel sockets**: each appliance gets full 230V independently. **Wiring colours** (UK): brown=live, blue=neutral, green/yellow=earth. **Safety**: RCD trips on earth leakage; don't overload sockets; check cable insulation.",
+            figure: acctTable(
+              ["Wire", "Colour (UK)", "Role", "Safety feature"],
+              [
+                ["Live", "Brown", "Carries 230 V to appliance", "Fuse/breaker cuts it on overload"],
+                ["Neutral", "Blue", "Returns current to supply", "Completes the circuit"],
+                ["Earth", "Green/yellow", "Safety path to ground", "Fault current trips breaker/RCD"],
+              ],
+              {
+                caption:
+                  "Mains wiring: three wires, three colours — earth is the safety wire.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -44,6 +79,18 @@ export const lesson31: Lesson = {
         workedExample: {
           problem: "A 100W bulb runs 5 hours. Energy in kWh?",
           solution: "100W = 0.1kW × 5h = 0.5 kWh.",
+          figure: acctTable(
+            ["Step", "Calculation", "Result"],
+            [
+              ["Convert power", "100 W ÷ 1000", "0.1 kW"],
+              ["Energy = kW × h", "0.1 × 5", "0.5 kWh"],
+              ["In joules", "0.5 × 3.6 × 10⁶", "1.8 × 10⁶ J"],
+            ],
+            {
+              caption:
+                "Energy = power × time — convert W to kW before using hours.",
+            },
+          ),
         },
       },
       questions: [
@@ -76,6 +123,17 @@ export const lesson31: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A 230V appliance draws 2A. Calculate power.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Voltage V", "230 V"],
+              ["Current I", "2 A"],
+              ["P = VI", "? W"],
+            ],
+            {
+              caption: "Power = voltage × current.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Power (W)", answer: 460 }],
@@ -212,10 +270,18 @@ export const lesson31: Lesson = {
           {
             heading: "Magnets and fields",
             body: "**Magnets**: north and south poles — like repel, unlike attract. **Magnetic field**: region around magnet — field lines go N→S externally; closer lines = stronger field. Earth is a magnet — compass needle aligns N-S.\n\n**Electromagnets**: current through wire → magnetic field. Solenoid (coil) + iron core = strong electromagnet — strength increases with more turns, more current, iron core. Used in: cranes (lift scrap metal), relays, doorbells, MRI scanners, maglev trains.",
+            figure: barMagnetFigure({
+              caption:
+                "Field lines run N → S outside the magnet; closer lines = stronger field.",
+            }),
           },
           {
             heading: "Electromagnetic induction",
             body: "**Faraday's law**: changing magnetic field near conductor → induces voltage (EMF). Need: relative motion between magnet and coil OR changing current. **AC generator**: rotating coil in magnetic field → alternating current — power stations use this. **Transformer**: changes voltage via electromagnetic induction — step-up (power transmission, less current loss) and step-down (safe domestic use).\n\n**DC motor**: current in magnetic field → force on wire → rotation (split-ring commutator reverses current each half-turn). Applications: fans, drills, electric vehicles.",
+            figure: transformerFigure({
+              caption:
+                "Transformer: AC in the primary coil induces a voltage in the secondary — the turns ratio sets the voltage ratio.",
+            }),
           },
         ],
         keyFormulas: [
@@ -232,6 +298,18 @@ export const lesson31: Lesson = {
           problem: "Why do power lines use high voltage?",
           solution:
             "High V → low current → less energy lost as heat in cables (P = I²R).",
+          figure: acctTable(
+            ["Factor", "High voltage transmission", "Low voltage local supply"],
+            [
+              ["Voltage", "Stepped up by transformer", "Stepped down for safety"],
+              ["Current (same power)", "Low", "High"],
+              ["Cable heat loss (I²R)", "Small", "Large"],
+            ],
+            {
+              caption:
+                "High voltage keeps current (and I²R heat loss) low over long distances.",
+            },
+          ),
         },
       },
       questions: [
@@ -412,10 +490,19 @@ export const lesson31: Lesson = {
           {
             heading: "Nuclear fission and fusion",
             body: "**Fission**: heavy nucleus (U-235) splits when hit by neutron → lighter nuclei + more neutrons + huge energy. Chain reaction if enough neutrons hit other nuclei — controlled in reactors (control rods absorb neutrons), uncontrolled in bombs.\n\n**Fusion**: light nuclei combine → heavier + energy — powers stars, needs extreme temp/pressure (hydrogen → helium in Sun). **Uses**: nuclear power stations (fission → heat → steam → turbines), nuclear weapons, medical isotopes, smoke detectors.\n\n**Radiation safety**: shielding (lead/concrete), distance (inverse square law), limited exposure time. Ionising radiation damages DNA → cancer/mutation.",
+            figure: nuclearProcessFigure({
+              type: "fission",
+              caption:
+                "Fission: a heavy nucleus (e.g. U-235) absorbs a neutron and splits into lighter nuclei, releasing energy and more neutrons.",
+            }),
           },
           {
             heading: "Astronomy basics",
             body: "**Solar system**: Sun (star — fusion reactor) + 8 planets (Mercury→Neptune) + moons/asteroids/comets. Terrestrial (rocky — Mercury, Venus, Earth, Mars) vs gas giants (Jupiter, Saturn, Uranus, Neptune).\n\n**Orbits**: planets orbit Sun in ellipses — gravity provides centripetal force. **Seasons**: axial tilt (23.5°) → varying sunlight angles. **Moon phases**: sunlight on Moon seen from Earth changes — new→crescent→full→gibbous cycle ~29.5 days. **Eclipses**: solar (Moon blocks Sun), lunar (Earth shadows Moon). **Telescopes**: refracting (lenses) vs reflecting (mirrors) — see distant objects.",
+            figure: solarSystemFigure({
+              caption:
+                "The solar system — the Sun at the centre with eight planets in orbit.",
+            }),
           },
         ],
         keyFormulas: [
@@ -433,6 +520,20 @@ export const lesson31: Lesson = {
           problem: "Why does the Moon have phases?",
           solution:
             "We see different portions of sunlit half as Moon orbits Earth.",
+          figure: acctTable(
+            ["Phase", "Appearance from Earth", "Cause"],
+            [
+              ["New moon", "Dark disc", "Sunlit side faces away from Earth"],
+              ["Crescent", "Thin sliver lit", "Small sunlit portion visible"],
+              ["First quarter", "Right half lit", "Half the visible face lit"],
+              ["Gibbous", "More than half lit", "Approaching full"],
+              ["Full moon", "Fully lit disc", "Sunlit face fully toward Earth"],
+            ],
+            {
+              caption:
+                "Phases cycle over ~29.5 days as the Moon orbits Earth.",
+            },
+          ),
         },
       },
       questions: [
@@ -624,6 +725,96 @@ export const lesson31: Lesson = {
             finalAnswer:
               "(a) gravity (b) sunlight angle changes (c) solar=Moon blocks Sun, lunar=Earth shadows Moon",
             commonErrors: ["Phases = Earth's shadow.", "Eclipses confused."],
+          },
+        },
+        {
+          id: "esc11-u3-nuclear-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows the activity of a radioactive source falling over time, with time measured in half-lives. Initial activity = 800 Bq. Use the graph to answer the questions.",
+          figure: halfLifeGraph(
+            4,
+            800,
+            "Radioactive decay: activity halves every half-life — 800 → 400 → 200 → 100 → 50 Bq.",
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "Read the activity after 1 half-life.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Read the activity after 2 half-lives.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Calculate the activity after 3 half-lives.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Calculate the fraction of activity remaining after 4 half-lives.",
+              marks: 1,
+            },
+          ],
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 400, unit: "Bq" },
+              { label: "b", answer: 200, unit: "Bq" },
+              { label: "c", answer: 100, unit: "Bq" },
+              { label: "d", answer: 0.0625 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a graph",
+                statement: "Read activity at each half-life mark on the curve.",
+              },
+              {
+                kind: "principle",
+                name: "Half-life",
+                statement: "Activity halves every half-life: A = A₀ × (½)ⁿ.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "After 1 half-life activity = 800 ÷ 2 = 400 Bq.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "After 2 half-lives = 200 Bq.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "After 3 half-lives = 800 × (½)³ = 100 Bq.",
+                working: "800\\times0.5^3 = 100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Fraction = (½)⁴ = 1/16 = 0.0625 (6.25%).",
+                working: "0.5^4 = 0.0625",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "(a) 400 Bq (b) 200 Bq (c) 100 Bq (d) 0.0625",
+            commonErrors: [
+              "Subtracting instead of halving.",
+              "Using percentage instead of fraction for (d).",
+            ],
           },
         },
       ],

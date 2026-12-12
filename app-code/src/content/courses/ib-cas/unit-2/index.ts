@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "cas-u2",
   code: "2",
   title: "Planning and Documenting",
-  description: "Plan CAS activities and projects effectively, document participation and gather evidence, and develop collaboration and initiative.",
+  description:
+    "Plan CAS activities and projects effectively, document participation and gather evidence, and develop collaboration and initiative.",
   lessons: [lesson21, lesson22, lesson23],
 };

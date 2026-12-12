@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "m7-u4",
   code: "4",
   title: "Capstone: Applying Grade 7 Math",
-  description: "Apply proportional reasoning, rational numbers, expressions, geometry, statistics, and probability to real-world problems and review key course concepts.",
+  description:
+    "Apply proportional reasoning, rational numbers, expressions, geometry, statistics, and probability to real-world problems and review key course concepts.",
   lessons: [lesson41, lesson42, lesson43],
 };

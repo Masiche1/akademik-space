@@ -9,7 +9,8 @@ export const usMathG12: Course = {
   shortTitle: "Math G12",
   grade: "Grade 12",
   framework: "Common Core State Standards for Mathematics + Precalculus",
-  description: "Analyze function transformations, inverses and composition, work with trigonometric functions and identities, explore sequences and series, and introduce limits and rates of change.",
+  description:
+    "Analyze function transformations, inverses and composition, work with trigonometric functions and identities, explore sequences and series, and introduce limits and rates of change.",
   units: [unit1, unit2, unit3],
   us: { subject: "math", grade: 12 },
 };

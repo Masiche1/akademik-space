@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure, teethFigure } from "../figures.ts";
 
 export const lesson211: Lesson = {
   id: "edps5-u2-lesson-2-1",
@@ -25,10 +26,12 @@ export const lesson211: Lesson = {
           {
             heading: "Nutrient roles",
             body: "**Carbohydrates**: quick energy (bread, rice). **Proteins**: growth/repair (meat, fish, eggs, beans). **Fats**: energy store + insulation (oils, nuts). **Vitamins/minerals**: small amounts for health — vitamin C (fruit), calcium (dairy→bones), iron (meat→blood).",
+            figure: acctTable(["Key point"], [["Carbohydrates: quick energy (bread, rice)."],["Proteins: growth/repair (meat, fish, eggs, beans)."],["Fats: energy store + insulation (oils, nuts)."],["Vitamins/minerals: small amounts for health — vitamin C (fruit), calcium (dairy…"]], { caption: "Nutrient roles" }),
           },
           {
             heading: "Balanced diet",
             body: "Eat a variety: **5 portions fruit/veg** daily, protein, carbohydrates, dairy, limited sugar/fat/salt. Too much → obesity; too little → malnutrition. Water essential — ~2 litres daily.",
+            figure: dissolvingFigure({ caption: "Balanced diet" }),
           },
         ],
         keyFormulas: [
@@ -39,6 +42,7 @@ export const lesson211: Lesson = {
         workedExample: {
           problem: "Why do athletes need more protein?",
           solution: "Protein repairs and builds muscle after exercise.",
+          figure: acctTable(["Key point"], [["Protein repairs and builds muscle after exercise."]], { caption: "Why do athletes need more protein?" }),
         },
       },
       questions: [
@@ -182,10 +186,12 @@ export const lesson211: Lesson = {
           {
             heading: "Teeth types",
             body: "**Incisors** (cut), **canines** (tear), **premolars** (crush), **molars** (grind). Adults have 32 teeth; children have 20 milk teeth. Enamel is hardest substance in body — protects teeth.",
+            figure: teethFigure({ caption: "Teeth types" }),
           },
           {
             heading: "Digestion",
             body: "**Mechanical** (chewing) + **chemical** (enzymes) breakdown. Mouth→oesophagus→stomach (acid+churn)→small intestine (absorption via villi)→large intestine (water absorption)→anus. Accessory organs: liver (bile), pancreas (enzymes), gallbladder (stores bile).",
+            figure: acctTable(["Key point"], [["Mechanical (chewing) + chemical (enzymes) breakdown."],["Mouth→oesophagus→stomach (acid+churn)→small intestine (absorption via villi)→la…"],["Accessory organs: liver (bile), pancreas (enzymes), gallbladder (stores bile)."]], { caption: "Digestion" }),
           },
         ],
         keyFormulas: [
@@ -197,6 +203,7 @@ export const lesson211: Lesson = {
           problem: "Why are molars at the back?",
           solution:
             "Grinding needs force — back teeth are larger and stronger.",
+          figure: teethFigure({ caption: "Why are molars at the back?" }),
         },
       },
       questions: [
@@ -324,6 +331,42 @@ export const lesson211: Lesson = {
             finalAnswer:
               "Liver makes bile; gallbladder stores/releases it; bile emulsifies fats for digestion",
             commonErrors: ["Incomplete roles."],
+          },
+        },
+        {
+          id: "edps5-u2-te-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Balanced Diet and Nutrition — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

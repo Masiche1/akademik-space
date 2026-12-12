@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "m7-u1",
   code: "1",
   title: "Ratios and Proportional Relationships",
-  description: "Compute unit rates with fractions, identify proportional relationships, and solve percent, scale drawing, simple interest and commission problems.",
+  description:
+    "Compute unit rates with fractions, identify proportional relationships, and solve percent, scale drawing, simple interest and commission problems.",
   lessons: [lesson11, lesson12, lesson13],
 };

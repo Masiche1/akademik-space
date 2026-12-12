@@ -7,19 +7,48 @@ export const lesson113: Lesson = {
   goal: "I CAN apply intermolecular force theory to predict and explain trends in boiling points, solubility, surface tension and viscosity, and connect these properties to molecular structure.",
   standards: ["HS-PS1-3", "HS-PS2-6", "SEP: Analyzing and Interpreting Data"],
   vocabulary: [
-    { term: "Boiling point", definition: "The temperature at which a liquid's vapor pressure equals atmospheric pressure; stronger IMF raise it." },
-    { term: "Vapor pressure", definition: "The pressure exerted by a vapor in equilibrium with its liquid; higher IMF lower vapor pressure." },
-    { term: "Surface tension", definition: "The tendency of a liquid's surface to resist stretching, caused by unbalanced cohesive forces at the surface." },
-    { term: "Viscosity", definition: "A liquid's resistance to flow; stronger IMF and larger molecules increase viscosity." },
-    { term: "Miscibility", definition: "The ability of two liquids to mix in all proportions; governed by whether their IMF are compatible." },
-    { term: "Hydration", definition: "The attraction of polar water molecules to ions or polar solute molecules, stabilizing them in solution." },
-    { term: "Capillary action", definition: "The movement of liquid through narrow spaces due to adhesion to the walls competing with cohesion." },
+    {
+      term: "Boiling point",
+      definition:
+        "The temperature at which a liquid's vapor pressure equals atmospheric pressure; stronger IMF raise it.",
+    },
+    {
+      term: "Vapor pressure",
+      definition:
+        "The pressure exerted by a vapor in equilibrium with its liquid; higher IMF lower vapor pressure.",
+    },
+    {
+      term: "Surface tension",
+      definition:
+        "The tendency of a liquid's surface to resist stretching, caused by unbalanced cohesive forces at the surface.",
+    },
+    {
+      term: "Viscosity",
+      definition:
+        "A liquid's resistance to flow; stronger IMF and larger molecules increase viscosity.",
+    },
+    {
+      term: "Miscibility",
+      definition:
+        "The ability of two liquids to mix in all proportions; governed by whether their IMF are compatible.",
+    },
+    {
+      term: "Hydration",
+      definition:
+        "The attraction of polar water molecules to ions or polar solute molecules, stabilizing them in solution.",
+    },
+    {
+      term: "Capillary action",
+      definition:
+        "The movement of liquid through narrow spaces due to adhesion to the walls competing with cohesion.",
+    },
   ],
   concepts: [
     {
       id: "chem11-u1-imf-trends",
       title: "Boiling points and IMF trends",
-      skill: "Predict boiling point order from molecular structure using IMF strength, molar mass and hydrogen bonding.",
+      skill:
+        "Predict boiling point order from molecular structure using IMF strength, molar mass and hydrogen bonding.",
       lesson: {
         sections: [
           {
@@ -36,12 +65,21 @@ export const lesson113: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Boiling point order", statement: "Stronger IMF $\\rightarrow$ higher boiling point; within a series, larger molar mass $\\rightarrow$ higher boiling point" },
-          { name: "Hydrogen bond condition", statement: "H covalently bonded to N, O or F" },
+          {
+            name: "Boiling point order",
+            statement:
+              "Stronger IMF $\\rightarrow$ higher boiling point; within a series, larger molar mass $\\rightarrow$ higher boiling point",
+          },
+          {
+            name: "Hydrogen bond condition",
+            statement: "H covalently bonded to N, O or F",
+          },
         ],
         workedExample: {
-          problem: "Rank these by boiling point from lowest to highest: $\\text{CH}_4$ (16 g/mol), $\\text{H}_2\\text{O}$ (18 g/mol), $\\text{HF}$ (20 g/mol), $\\text{C}_2\\text{H}_6$ (30 g/mol).",
-          solution: "$\\text{CH}_4$ (nonpolar, weak London, b.p. $-161^\\circ\\text{C}$) is lowest. $\\text{H}_2\\text{O}$ and $\\text{HF}$ both hydrogen bond; HF's H-F bond gives slightly stronger H-bonds per bond but water forms more H-bonds per molecule, so $\\text{H}_2\\text{O}$ (b.p. $100^\\circ\\text{C}$) > $\\text{HF}$ ($19.5^\\circ\\text{C}$). $\\text{C}_2\\text{H}_6$ is nonpolar London only but heavier; its b.p. is $-89^\\circ\\text{C}$, still below HF because hydrogen bonding beats London forces at these sizes. Order: $\\text{CH}_4 < \\text{C}_2\\text{H}_6 < \\text{HF} < \\text{H}_2\\text{O}$.",
+          problem:
+            "Rank these by boiling point from lowest to highest: $\\text{CH}_4$ (16 g/mol), $\\text{H}_2\\text{O}$ (18 g/mol), $\\text{HF}$ (20 g/mol), $\\text{C}_2\\text{H}_6$ (30 g/mol).",
+          solution:
+            "$\\text{CH}_4$ (nonpolar, weak London, b.p. $-161^\\circ\\text{C}$) is lowest. $\\text{H}_2\\text{O}$ and $\\text{HF}$ both hydrogen bond; HF's H-F bond gives slightly stronger H-bonds per bond but water forms more H-bonds per molecule, so $\\text{H}_2\\text{O}$ (b.p. $100^\\circ\\text{C}$) > $\\text{HF}$ ($19.5^\\circ\\text{C}$). $\\text{C}_2\\text{H}_6$ is nonpolar London only but heavier; its b.p. is $-89^\\circ\\text{C}$, still below HF because hydrogen bonding beats London forces at these sizes. Order: $\\text{CH}_4 < \\text{C}_2\\text{H}_6 < \\text{HF} < \\text{H}_2\\text{O}$.",
         },
       },
       questions: [
@@ -61,10 +99,27 @@ export const lesson113: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "comparison", name: "H-bonding", statement: "Water hydrogen bonds strongly and forms multiple H-bonds per molecule, giving it the highest boiling point of the group." }],
-            steps: [{ reasoning: "$\\text{H}_2\\text{O}$ boils at $100^\\circ\\text{C}$; the others cannot hydrogen bond (S and Cl are not N/O/F acceptors with H in the same way) and have much lower boiling points.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "comparison",
+                name: "H-bonding",
+                statement:
+                  "Water hydrogen bonds strongly and forms multiple H-bonds per molecule, giving it the highest boiling point of the group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\text{H}_2\\text{O}$ boils at $100^\\circ\\text{C}$; the others cannot hydrogen bond (S and Cl are not N/O/F acceptors with H in the same way) and have much lower boiling points.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(b)** $\\text{H}_2\\text{O}$",
-            commonErrors: ["Choosing HF; HF hydrogen bonds but water's network is stronger overall.", "Ranking by molar mass alone."],
+            commonErrors: [
+              "Choosing HF; HF hydrogen bonds but water's network is stronger overall.",
+              "Ranking by molar mass alone.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -75,13 +130,34 @@ export const lesson113: Lesson = {
           stem: "The boiling points of the noble gases are: He $-269^\\circ\\text{C}$, Ne $-246^\\circ\\text{C}$, Ar $-186^\\circ\\text{C}$, Kr $-153^\\circ\\text{C}$. Explain the trend.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "London dispersion scaling", statement: "London forces increase with the number of electrons and molar mass, which increase down the group." }],
-            steps: [
-              { reasoning: "Noble gases have only London dispersion forces; going down the group each atom has more electrons and larger molar mass.", marks: 1, markCode: "B" },
-              { reasoning: "Stronger London forces need more energy to overcome, so boiling points rise from He to Kr.", marks: 1, markCode: "R" },
+            principles: [
+              {
+                kind: "principle",
+                name: "London dispersion scaling",
+                statement:
+                  "London forces increase with the number of electrons and molar mass, which increase down the group.",
+              },
             ],
-            finalAnswer: "Boiling points increase down the group because London dispersion forces strengthen with increasing electron count and molar mass.",
-            commonErrors: ["Invoking hydrogen bonding or dipole forces; noble gases are nonpolar monatomics.", "Saying atoms 'attract more' without linking to electron cloud size."],
+            steps: [
+              {
+                reasoning:
+                  "Noble gases have only London dispersion forces; going down the group each atom has more electrons and larger molar mass.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Stronger London forces need more energy to overcome, so boiling points rise from He to Kr.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer:
+              "Boiling points increase down the group because London dispersion forces strengthen with increasing electron count and molar mass.",
+            commonErrors: [
+              "Invoking hydrogen bonding or dipole forces; noble gases are nonpolar monatomics.",
+              "Saying atoms 'attract more' without linking to electron cloud size.",
+            ],
             examinerNote: "B1 trend explanation, R1 link to electron count.",
           },
         },
@@ -93,17 +169,51 @@ export const lesson113: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Isomers and IMF", statement: "Isomers have the same formula and molar mass but different structures, so their IMF (and boiling points) differ." },
-              { kind: "principle", name: "H-bonding", statement: "O-H bonds enable hydrogen bonding, greatly raising boiling points." },
+              {
+                kind: "principle",
+                name: "Isomers and IMF",
+                statement:
+                  "Isomers have the same formula and molar mass but different structures, so their IMF (and boiling points) differ.",
+              },
+              {
+                kind: "principle",
+                name: "H-bonding",
+                statement:
+                  "O-H bonds enable hydrogen bonding, greatly raising boiling points.",
+              },
             ],
             steps: [
-              { reasoning: "Methane is smallest and nonpolar: weakest London forces, lowest b.p.", marks: 1, markCode: "B" },
-              { reasoning: "Ethane is heavier but still nonpolar London only: b.p. rises to $-89^\\circ\\text{C}$.", marks: 1, markCode: "B" },
-              { reasoning: "Dimethyl ether is polar (asymmetric) so it has dipole-dipole forces in addition to London: b.p. $-24^\\circ\\text{C}$, higher than ethane despite similar mass.", marks: 1, markCode: "B" },
-              { reasoning: "Methanol has an O-H bond, so it hydrogen bonds: b.p. $65^\\circ\\text{C}$, far above its isomer dimethyl ether ($-24^\\circ\\text{C}$) — same formula $\\text{C}_2\\text{H}_6\\text{O}$, different IMF.", marks: 1, markCode: "R" },
+              {
+                reasoning:
+                  "Methane is smallest and nonpolar: weakest London forces, lowest b.p.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Ethane is heavier but still nonpolar London only: b.p. rises to $-89^\\circ\\text{C}$.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Dimethyl ether is polar (asymmetric) so it has dipole-dipole forces in addition to London: b.p. $-24^\\circ\\text{C}$, higher than ethane despite similar mass.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Methanol has an O-H bond, so it hydrogen bonds: b.p. $65^\\circ\\text{C}$, far above its isomer dimethyl ether ($-24^\\circ\\text{C}$) — same formula $\\text{C}_2\\text{H}_6\\text{O}$, different IMF.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "$\\text{CH}_4 < \\text{C}_2\\text{H}_6 < \\text{CH}_3\\text{OCH}_3 < \\text{CH}_3\\text{OH}$; hydrogen bonding in methanol and dipole forces in the ether raise their boiling points over the nonpolar hydrocarbons.",
-            commonErrors: ["Assuming isomers have identical properties.", "Forgetting dimethyl ether is polar and has dipole-dipole forces."],
+            finalAnswer:
+              "$\\text{CH}_4 < \\text{C}_2\\text{H}_6 < \\text{CH}_3\\text{OCH}_3 < \\text{CH}_3\\text{OH}$; hydrogen bonding in methanol and dipole forces in the ether raise their boiling points over the nonpolar hydrocarbons.",
+            commonErrors: [
+              "Assuming isomers have identical properties.",
+              "Forgetting dimethyl ether is polar and has dipole-dipole forces.",
+            ],
             examinerNote: "B3 data interpretation, R1 isomer explanation.",
           },
         },
@@ -113,27 +223,92 @@ export const lesson113: Lesson = {
           totalMarks: 9,
           stem: "A student measures the surface tension and viscosity of four liquids: water, ethanol, hexane ($\\text{C}_6\\text{H}_{14}$) and glycerol ($\\text{C}_3\\text{H}_8\\text{O}_3$, three O-H groups).",
           parts: [
-            { label: "a", prompt: "Rank the four liquids by expected surface tension from highest to lowest, justifying with IMF.", marks: 3 },
-            { label: "b", prompt: "Rank them by expected viscosity from highest to lowest, justifying.", marks: 3 },
-            { label: "c", prompt: "Explain why hexane floats on water and does not mix with it, but ethanol mixes completely with both.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Rank the four liquids by expected surface tension from highest to lowest, justifying with IMF.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Rank them by expected viscosity from highest to lowest, justifying.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why hexane floats on water and does not mix with it, but ethanol mixes completely with both.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Surface tension", statement: "Surface tension reflects cohesive IMF strength at the surface." },
-              { kind: "principle", name: "Viscosity", statement: "Viscosity increases with IMF strength and molecular size/shape." },
-              { kind: "principle", name: "Miscibility", statement: "Miscibility depends on IMF compatibility: polar with polar, nonpolar with nonpolar; some amphiphilic molecules bridge both." },
+              {
+                kind: "principle",
+                name: "Surface tension",
+                statement:
+                  "Surface tension reflects cohesive IMF strength at the surface.",
+              },
+              {
+                kind: "principle",
+                name: "Viscosity",
+                statement:
+                  "Viscosity increases with IMF strength and molecular size/shape.",
+              },
+              {
+                kind: "principle",
+                name: "Miscibility",
+                statement:
+                  "Miscibility depends on IMF compatibility: polar with polar, nonpolar with nonpolar; some amphiphilic molecules bridge both.",
+              },
             ],
             steps: [
-              { reasoning: "Surface tension: glycerol highest (3 O-H groups, many H-bonds), then water (strong H-bond network), then ethanol (one O-H, weaker H-bonds), then hexane lowest (nonpolar London only).", marks: 3, markCode: "R", part: "a" },
-              { reasoning: "Viscosity: glycerol highest (large polar molecule, strong H-bonding), water next, ethanol next, hexane lowest (small nonpolar, weakest IMF).", marks: 3, markCode: "R", part: "b" },
-              { reasoning: "Hexane is nonpolar and less dense, so it floats; its London-only IMF are incompatible with water's H-bonds, so they don't mix.", marks: 1, markCode: "B", part: "c" },
-              { reasoning: "Ethanol has both a nonpolar hydrocarbon part and a polar O-H group; it can interact with both water (H-bonding) and hexane (London), making it miscible with each.", marks: 1, markCode: "R", part: "c" },
-              { reasoning: "Like dissolves like: ethanol is amphiphilic, bridging polar and nonpolar phases.", marks: 1, markCode: "B", part: "c" },
+              {
+                reasoning:
+                  "Surface tension: glycerol highest (3 O-H groups, many H-bonds), then water (strong H-bond network), then ethanol (one O-H, weaker H-bonds), then hexane lowest (nonpolar London only).",
+                marks: 3,
+                markCode: "R",
+                part: "a",
+              },
+              {
+                reasoning:
+                  "Viscosity: glycerol highest (large polar molecule, strong H-bonding), water next, ethanol next, hexane lowest (small nonpolar, weakest IMF).",
+                marks: 3,
+                markCode: "R",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Hexane is nonpolar and less dense, so it floats; its London-only IMF are incompatible with water's H-bonds, so they don't mix.",
+                marks: 1,
+                markCode: "B",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "Ethanol has both a nonpolar hydrocarbon part and a polar O-H group; it can interact with both water (H-bonding) and hexane (London), making it miscible with each.",
+                marks: 1,
+                markCode: "R",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "Like dissolves like: ethanol is amphiphilic, bridging polar and nonpolar phases.",
+                marks: 1,
+                markCode: "B",
+                part: "c",
+              },
             ],
-            finalAnswer: "(a) glycerol > water > ethanol > hexane (b) glycerol > water > ethanol > hexane (c) hexane is nonpolar and floats; ethanol is amphiphilic and miscible with both.",
-            commonErrors: ["Ranking water above glycerol for viscosity; glycerol's three -OH groups make it more viscous.", "Saying ethanol 'dissolves' hexane chemically; it's an IMF compatibility effect."],
-            examinerNote: "3+3+3 = 9. Accept reasonable orderings with correct IMF justification.",
+            finalAnswer:
+              "(a) glycerol > water > ethanol > hexane (b) glycerol > water > ethanol > hexane (c) hexane is nonpolar and floats; ethanol is amphiphilic and miscible with both.",
+            commonErrors: [
+              "Ranking water above glycerol for viscosity; glycerol's three -OH groups make it more viscous.",
+              "Saying ethanol 'dissolves' hexane chemically; it's an IMF compatibility effect.",
+            ],
+            examinerNote:
+              "3+3+3 = 9. Accept reasonable orderings with correct IMF justification.",
           },
         },
       ],
@@ -141,7 +316,8 @@ export const lesson113: Lesson = {
     {
       id: "chem11-u1-solutions-imf",
       title: "Solutions and solubility",
-      skill: "Explain solubility using IMF, distinguish hydration from dissolution of nonpolar solutes, and predict miscibility.",
+      skill:
+        "Explain solubility using IMF, distinguish hydration from dissolution of nonpolar solutes, and predict miscibility.",
       lesson: {
         sections: [
           {
@@ -158,12 +334,22 @@ export const lesson113: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Like dissolves like", statement: "Polar/ionic $\\leftrightarrow$ polar solvent; nonpolar $\\leftrightarrow$ nonpolar solvent" },
-          { name: "Hydration", statement: "Polar water molecules orient around ions: $\\text{O}^{\\delta-}$ toward cations, $\\text{H}^{\\delta+}$ toward anions" },
+          {
+            name: "Like dissolves like",
+            statement:
+              "Polar/ionic $\\leftrightarrow$ polar solvent; nonpolar $\\leftrightarrow$ nonpolar solvent",
+          },
+          {
+            name: "Hydration",
+            statement:
+              "Polar water molecules orient around ions: $\\text{O}^{\\delta-}$ toward cations, $\\text{H}^{\\delta+}$ toward anions",
+          },
         ],
         workedExample: {
-          problem: "Explain why table salt dissolves in water but cooking oil does not, and why salt does not dissolve in gasoline.",
-          solution: "Salt is ionic; water's polar molecules hydrate the Na+ and Cl- ions, releasing enough energy to overcome the lattice. Oil is nonpolar; water's H-bond network excludes it. Gasoline is nonpolar; it cannot hydrate ions, so the strong ionic lattice of salt is not overcome.",
+          problem:
+            "Explain why table salt dissolves in water but cooking oil does not, and why salt does not dissolve in gasoline.",
+          solution:
+            "Salt is ionic; water's polar molecules hydrate the Na+ and Cl- ions, releasing enough energy to overcome the lattice. Oil is nonpolar; water's H-bond network excludes it. Gasoline is nonpolar; it cannot hydrate ions, so the strong ionic lattice of salt is not overcome.",
         },
       },
       questions: [
@@ -176,17 +362,36 @@ export const lesson113: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Vegetable oil" },
-              { id: "b", text: "Sugar ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$)" },
+              {
+                id: "b",
+                text: "Sugar ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$)",
+              },
               { id: "c", text: "Wax" },
               { id: "d", text: "$\\text{I}_2$ crystals" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Like dissolves like", statement: "Polar solutes dissolve in polar solvents like water." }],
-            steps: [{ reasoning: "Sugar is polar (many O-H groups) and hydrogen bonds with water; oil, wax and $\\text{I}_2$ are nonpolar.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Like dissolves like",
+                statement:
+                  "Polar solutes dissolve in polar solvents like water.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Sugar is polar (many O-H groups) and hydrogen bonds with water; oil, wax and $\\text{I}_2$ are nonpolar.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(b)** Sugar",
-            commonErrors: ["Choosing iodine because it is a solid; nonpolar $\\text{I}_2$ does not dissolve in water."],
+            commonErrors: [
+              "Choosing iodine because it is a solid; nonpolar $\\text{I}_2$ does not dissolve in water.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -197,13 +402,34 @@ export const lesson113: Lesson = {
           stem: "Describe how water molecules arrange around a sodium ion ($\\text{Na}^+$) in solution.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "definition", name: "Hydration", statement: "Polar water molecules orient their partial charges toward ions: the negative (oxygen) end toward cations." }],
-            steps: [
-              { reasoning: "Water is polar: oxygen carries $\\delta^-$, hydrogens carry $\\delta^+$.", marks: 1, markCode: "B" },
-              { reasoning: "Around $\\text{Na}^+$, the $\\delta^-$ oxygen ends of several water molecules point toward the ion, forming a hydration shell.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "definition",
+                name: "Hydration",
+                statement:
+                  "Polar water molecules orient their partial charges toward ions: the negative (oxygen) end toward cations.",
+              },
             ],
-            finalAnswer: "Water molecules orient with their partially negative oxygen atoms facing the $\\text{Na}^+$ ion, forming a hydration shell.",
-            commonErrors: ["Saying hydrogens point toward the cation; the positive ends would be repelled.", "Describing covalent bonding to the ion instead of ion-dipole attraction."],
+            steps: [
+              {
+                reasoning:
+                  "Water is polar: oxygen carries $\\delta^-$, hydrogens carry $\\delta^+$.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Around $\\text{Na}^+$, the $\\delta^-$ oxygen ends of several water molecules point toward the ion, forming a hydration shell.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "Water molecules orient with their partially negative oxygen atoms facing the $\\text{Na}^+$ ion, forming a hydration shell.",
+            commonErrors: [
+              "Saying hydrogens point toward the cation; the positive ends would be repelled.",
+              "Describing covalent bonding to the ion instead of ion-dipole attraction.",
+            ],
             examinerNote: "B1 polarity, B1 orientation.",
           },
         },
@@ -215,15 +441,39 @@ export const lesson113: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Energy balance in dissolving", statement: "Dissolving involves breaking solute-solute and solvent-solvent IMF (endothermic) and forming solute-solvent interactions (exothermic); net sign depends on which dominates." },
-              { kind: "principle", name: "Lattice vs hydration energy", statement: "If hydration energy exceeds lattice energy, dissolving is exothermic; if less, endothermic." },
+              {
+                kind: "principle",
+                name: "Energy balance in dissolving",
+                statement:
+                  "Dissolving involves breaking solute-solute and solvent-solvent IMF (endothermic) and forming solute-solvent interactions (exothermic); net sign depends on which dominates.",
+              },
+              {
+                kind: "principle",
+                name: "Lattice vs hydration energy",
+                statement:
+                  "If hydration energy exceeds lattice energy, dissolving is exothermic; if less, endothermic.",
+              },
             ],
             steps: [
-              { reasoning: "For NaCl, the energy released when water hydrates the ions is greater than the energy needed to separate the ions from the lattice, so the net process releases heat.", marks: 2, markCode: "B" },
-              { reasoning: "For $\\text{NH}_4\\text{NO}_3$, separating the ions from the crystal and breaking water's H-bonds costs more energy than hydration releases, so heat is absorbed from surroundings.", marks: 2, markCode: "R" },
+              {
+                reasoning:
+                  "For NaCl, the energy released when water hydrates the ions is greater than the energy needed to separate the ions from the lattice, so the net process releases heat.",
+                marks: 2,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "For $\\text{NH}_4\\text{NO}_3$, separating the ions from the crystal and breaking water's H-bonds costs more energy than hydration releases, so heat is absorbed from surroundings.",
+                marks: 2,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "NaCl dissolving is exothermic because hydration energy exceeds lattice energy; ammonium nitrate dissolving is endothermic because the energy cost of separating ions exceeds hydration energy.",
-            commonErrors: ["Saying all dissolving is exothermic or all endothermic.", "Ignoring that both lattice breaking and solvent separation cost energy."],
+            finalAnswer:
+              "NaCl dissolving is exothermic because hydration energy exceeds lattice energy; ammonium nitrate dissolving is endothermic because the energy cost of separating ions exceeds hydration energy.",
+            commonErrors: [
+              "Saying all dissolving is exothermic or all endothermic.",
+              "Ignoring that both lattice breaking and solvent separation cost energy.",
+            ],
             examinerNote: "B2 energy comparison each, R1 net sign reasoning.",
           },
         },
@@ -233,28 +483,104 @@ export const lesson113: Lesson = {
           totalMarks: 10,
           stem: "Consider four solute-solvent pairs: (1) ethanol in water, (2) ethanol in hexane, (3) sodium chloride in water, (4) sodium chloride in hexane.",
           parts: [
-            { label: "a", prompt: "Predict which pairs form homogeneous solutions and which do not. Justify each using IMF.", marks: 4 },
-            { label: "b", prompt: "Explain why ethanol dissolves in both water and hexane while NaCl dissolves only in water.", marks: 3 },
-            { label: "c", prompt: "A detergent molecule has a negatively charged head and a long hydrocarbon tail. Explain, in terms of micelles, how it removes grease from fabric in water.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Predict which pairs form homogeneous solutions and which do not. Justify each using IMF.",
+              marks: 4,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why ethanol dissolves in both water and hexane while NaCl dissolves only in water.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "A detergent molecule has a negatively charged head and a long hydrocarbon tail. Explain, in terms of micelles, how it removes grease from fabric in water.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Like dissolves like", statement: "Miscibility requires compatible IMF between solute and solvent." },
-              { kind: "principle", name: "Amphiphilic molecules", statement: "Molecules with both polar and nonpolar regions can interact with both polar and nonpolar solvents." },
-              { kind: "context", name: "Micelles", statement: "Surfactants form spherical aggregates with tails inward and heads outward in water." },
+              {
+                kind: "principle",
+                name: "Like dissolves like",
+                statement:
+                  "Miscibility requires compatible IMF between solute and solvent.",
+              },
+              {
+                kind: "principle",
+                name: "Amphiphilic molecules",
+                statement:
+                  "Molecules with both polar and nonpolar regions can interact with both polar and nonpolar solvents.",
+              },
+              {
+                kind: "context",
+                name: "Micelles",
+                statement:
+                  "Surfactants form spherical aggregates with tails inward and heads outward in water.",
+              },
             ],
             steps: [
-              { reasoning: "Ethanol in water: yes — ethanol's O-H hydrogen bonds with water. Ethanol in hexane: yes — ethanol's hydrocarbon part has London interactions with hexane.", marks: 2, markCode: "B", part: "a" },
-              { reasoning: "NaCl in water: yes — ions are hydrated. NaCl in hexane: no — hexane cannot hydrate ions and cannot overcome the ionic lattice.", marks: 2, markCode: "B", part: "a" },
-              { reasoning: "Ethanol is amphiphilic: polar -OH group plus nonpolar ethyl group, so it interacts with both polar water and nonpolar hexane.", marks: 1, markCode: "R", part: "b" },
-              { reasoning: "NaCl is ionic; only a polar solvent like water can supply hydration energy to overcome the lattice.", marks: 1, markCode: "B", part: "b" },
-              { reasoning: "Hexane is nonpolar; ion-dipole attractions are absent, so the lattice energy is not compensated.", marks: 1, markCode: "R", part: "b" },
-              { reasoning: "Detergent heads face outward into water (ion-dipole/H-bonding) while hydrocarbon tails point inward, surrounding and trapping nonpolar grease inside the micelle so it can be rinsed away.", marks: 2, markCode: "B", part: "c" },
-              { reasoning: "The micelle is water-soluble outside and grease-soluble inside, emulsifying the oil.", marks: 1, markCode: "R", part: "c" },
+              {
+                reasoning:
+                  "Ethanol in water: yes — ethanol's O-H hydrogen bonds with water. Ethanol in hexane: yes — ethanol's hydrocarbon part has London interactions with hexane.",
+                marks: 2,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning:
+                  "NaCl in water: yes — ions are hydrated. NaCl in hexane: no — hexane cannot hydrate ions and cannot overcome the ionic lattice.",
+                marks: 2,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning:
+                  "Ethanol is amphiphilic: polar -OH group plus nonpolar ethyl group, so it interacts with both polar water and nonpolar hexane.",
+                marks: 1,
+                markCode: "R",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "NaCl is ionic; only a polar solvent like water can supply hydration energy to overcome the lattice.",
+                marks: 1,
+                markCode: "B",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Hexane is nonpolar; ion-dipole attractions are absent, so the lattice energy is not compensated.",
+                marks: 1,
+                markCode: "R",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Detergent heads face outward into water (ion-dipole/H-bonding) while hydrocarbon tails point inward, surrounding and trapping nonpolar grease inside the micelle so it can be rinsed away.",
+                marks: 2,
+                markCode: "B",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "The micelle is water-soluble outside and grease-soluble inside, emulsifying the oil.",
+                marks: 1,
+                markCode: "R",
+                part: "c",
+              },
             ],
-            finalAnswer: "(a) Pairs 1, 2, 3 form solutions; pair 4 does not (b) ethanol is amphiphilic; NaCl needs a polar solvent to hydrate ions (c) micelles trap grease with tails inside and polar heads outside.",
-            commonErrors: ["Saying ethanol is 'both polar and nonpolar' as a whole rather than having both regions.", "Forgetting detergent heads are charged/polar and tails nonpolar."],
+            finalAnswer:
+              "(a) Pairs 1, 2, 3 form solutions; pair 4 does not (b) ethanol is amphiphilic; NaCl needs a polar solvent to hydrate ions (c) micelles trap grease with tails inside and polar heads outside.",
+            commonErrors: [
+              "Saying ethanol is 'both polar and nonpolar' as a whole rather than having both regions.",
+              "Forgetting detergent heads are charged/polar and tails nonpolar.",
+            ],
             examinerNote: "4+3+3 = 10.",
           },
         },

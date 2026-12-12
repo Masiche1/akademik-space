@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph } from "../figures.ts";
 
 export const lesson301: Lesson = {
   id: "edxbtechsc-u3-lesson-3-1",
@@ -41,10 +42,12 @@ export const lesson301: Lesson = {
           {
             heading: "Person-centred care",
             body: "Person-centred care (PCC) places the individual's values, preferences, needs and choices at the centre — not the task or the system. Key elements: **respect** for the person, **choice and control**, **partnership working**, and treating people with **dignity**.\n\nModels like the **TIDE** (Time, Individual, Dignity, Environment) or Kitwood's **VIP** (Value, Individualised, Perspective) operationalise it. PCC improves outcomes: better adherence, higher satisfaction, reduced anxiety and improved dignity.",
+            figure: acctTable(["Key point"], [["Person-centred care (PCC) places the individual's values, preferences, needs an…"],["Key elements: respect for the person, choice and control, partnership working…"],["Models like the TIDE (Time, Individual, Dignity, Environment) or Kitwood's VIP…"],["PCC improves outcomes: better adherence, higher satisfaction, reduced anxiety a…"]], { caption: "Person-centred care" }),
           },
           {
             heading: "Dignity in practice",
             body: "Dignity means privacy (closing doors, covering bodies), autonomy (asking before touching, offering choices), respect (not speaking about people as if absent), and worth (valuing each person regardless of condition).\n\nDignity violations are common in care: rushed care, talking over residents, ignoring preferences, institutional routines overriding individuality. The **Six Cs** — care, compassion, competence, communication, courage, commitment — underpin dignified practice.",
+            figure: acctTable(["Key point"], [["Dignity means privacy (closing doors, covering bodies), autonomy (asking before…"],["Dignity violations are common in care: rushed care, talking over residents, ign…"],["The Six Cs — care, compassion, competence, communication, courage, commitment —…"]], { caption: "Dignity in practice" }),
           },
         ],
         keyFormulas: [
@@ -63,6 +66,7 @@ export const lesson301: Lesson = {
             "A resident prefers to wash at 8am rather than the scheduled 7am routine. Apply PCC.",
           solution:
             "Person-centred approach: respect the resident's preference where possible, negotiate timing, avoid institutional routine overriding individual choice — dignity through choice.",
+          figure: acctTable(["Key point"], [["Person-centred approach: respect the resident's preference where possible, nego…"]], { caption: "A resident prefers to wash at 8am rather than the scheduled 7am routi…" }),
         },
       },
       questions: [
@@ -284,10 +288,12 @@ export const lesson301: Lesson = {
           {
             heading: "Equality and diversity",
             body: "**Equality** means ensuring fair access to opportunities and services — treating people according to their needs rather than identically. The **Equality Act 2010** protects against discrimination based on nine characteristics: age, disability, gender reassignment, marriage/civil partnership, pregnancy/maternity, race, religion/belief, sex, sexual orientation.\n\n**Diversity** is the range of human differences. Valuing diversity means recognising and respecting these differences — not tolerating them, but actively welcoming them as enriching.",
+            figure: acctTable(["Key point"], [["Equality means ensuring fair access to opportunities and services — treating pe…"],["The Equality Act 2010 protects against discrimination based on nine characteris…"],["Diversity is the range of human differences."],["Valuing diversity means recognising and respecting these differences — not tole…"]], { caption: "Equality and diversity" }),
           },
           {
             heading: "Anti-discriminatory practice",
             body: "**Discrimination** can be direct (treating someone less favourably), indirect (policies that disadvantage a group), harassment or victimisation. **Anti-discriminatory practice** actively challenges discrimination — through policies, training, language and behaviour.\n\nIn care, this means: accessible services for disabled people, culturally competent care, challenging stereotypical assumptions, and ensuring equal access regardless of background. The **Care Certificate** and CQC standards require services to promote equality and human rights.",
+            figure: acctTable(["Key point"], [["Discrimination can be direct (treating someone less favourably), indirect (poli…"],["Anti-discriminatory practice actively challenges discrimination — through polic…"],["In care, this means: accessible services for disabled people, culturally compet…"],["The Care Certificate and CQC standards require services to promote equality and…"]], { caption: "Anti-discriminatory practice" }),
           },
         ],
         keyFormulas: [
@@ -307,6 +313,7 @@ export const lesson301: Lesson = {
             "A care home's policy requires all residents to attend a Christian prayer service. Identify the issue.",
           solution:
             "Indirect discrimination — a neutral-looking policy disadvantages residents of other faiths or none; violates Equality Act duty to advance equality and respect diversity.",
+          figure: acctTable(["Key point"], [["Indirect discrimination — a neutral-looking policy disadvantages residents of o…"]], { caption: "A care home's policy requires all residents to attend a Christian pra…" }),
         },
       },
       questions: [
@@ -516,6 +523,42 @@ export const lesson301: Lesson = {
               "Tolerance and valuing conflated.",
               "Generic strategies.",
             ],
+          },
+        },
+        {
+          id: "edxbtechsc-u3-l1-equality-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Values and Person-Centred Care — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "esc11-u2-lesson-2-2",
@@ -37,10 +38,36 @@ export const lesson22: Lesson = {
           {
             heading: "Collision theory",
             body: "Reactions need particles to **collide** with energy ≥ activation energy. More collisions = faster rate. **Frequency** of collisions depends on: concentration (more particles per volume), temperature (particles move faster → more frequent + more energetic collisions), surface area (smaller pieces = more exposed surface).\n\n**Catalysts** provide alternative pathway with lower activation energy — more collisions succeed. Enzymes are biological catalysts. Catalysts speed BOTH forward and reverse equally — don't change equilibrium position.",
+            figure: acctTable(
+              ["Factor", "Effect on rate", "Why (collision theory)"],
+              [
+                ["Concentration ↑", "Rate increases", "More particles per volume → more collisions"],
+                ["Temperature ↑", "Rate increases", "Faster particles → more frequent + more energetic collisions"],
+                ["Surface area ↑", "Rate increases", "More particles exposed → more collisions per second"],
+                ["Catalyst added", "Rate increases", "Lower activation energy → more collisions succeed"],
+              ],
+              {
+                caption:
+                  "All four factors increase the frequency or success of effective collisions.",
+              },
+            ),
           },
           {
             heading: "Measuring rate",
             body: "**Methods**: gas syringe (volume vs time — steepest = fastest), mass loss (carbonate + acid → CO₂ escapes), colour change (disappearing cross/timing), precipitation/cloudiness.\n\n**Rate calculations**: rate = change in quantity ÷ time. Graphs: steep gradient = fast; horizontal = finished. Arrhenius equation links temperature to rate (advanced). Practical factors: control variables — same mass, same concentration, same temperature.",
+            figure: acctTable(
+              ["Method", "What is measured", "Rate from graph"],
+              [
+                ["Gas syringe", "Volume of gas vs time", "Steepest gradient = fastest"],
+                ["Mass loss", "Mass decrease as gas escapes", "Steepest mass drop = fastest"],
+                ["Colour change", "Time for cross to disappear", "Shortest time = fastest"],
+                ["Precipitation", "Time until cloudiness appears", "Shortest time = fastest"],
+              ],
+              {
+                caption:
+                  "Rate = change in quantity ÷ time — the steepest part of the graph is the fastest rate.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -59,6 +86,17 @@ export const lesson22: Lesson = {
           problem: "Why does powdered CaCO₃ react faster with acid than lumps?",
           solution:
             "Powder = larger surface area → more collisions per second → faster rate.",
+          figure: acctTable(
+            ["Form", "Surface area", "Collisions per second", "Rate"],
+            [
+              ["Lumps", "Small — only outer surface", "Fewer", "Slower"],
+              ["Powder", "Large — all particles exposed", "Many more", "Faster"],
+            ],
+            {
+              caption:
+                "Powdering a solid increases surface area — more acid particles can collide at once.",
+            },
+          ),
         },
       },
       questions: [
@@ -245,10 +283,47 @@ export const lesson22: Lesson = {
           {
             heading: "Enzyme action",
             body: "**Enzymes**: protein catalysts — lower activation energy like chemical catalysts but highly specific. **Active site**: region where substrate binds — lock-and-key or induced-fit model. Enzyme-substrate complex → products released, enzyme unchanged/reusable.\n\n**Specificity**: each enzyme one substrate type — amylase→starch, lactase→lactose, catalase→H₂O₂. Shape determines function. **Naming**: -ase suffix (lipase, protease, DNA polymerase).",
+            figure: processFigure(
+              [
+                {
+                  title: "Substrate binds",
+                  subtitle: "fits the active site",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Enzyme–substrate complex",
+                  subtitle: "reaction takes place",
+                  icon: "flask-conical",
+                },
+                {
+                  title: "Products released",
+                  subtitle: "enzyme unchanged, reusable",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Lock-and-key: only the matching substrate fits the active site.",
+              },
+            ),
           },
           {
             heading: "Factors affecting enzymes",
             body: "**Temperature**: rate increases to optimum (~37°C human) then denatures — shape changes permanently. **pH**: optimum varies — pepsin ~2 (stomach), trypsin ~8 (small intestine). Extreme pH denatures.\n\n**Substrate concentration**: rate rises then plateaus — all active sites occupied (saturation). **Inhibitors**: competitive (block active site), non-competitive (change shape). Industrial uses: pectinase juice, protease/lipase detergents, lactase lactose-free milk.",
+            figure: acctTable(
+              ["Factor", "Effect", "Explanation"],
+              [
+                ["Temperature", "Rises to optimum ~37 °C, then falls to zero", "More collisions, then permanent denaturation"],
+                ["pH", "Optimum varies — pepsin ~2, trypsin ~8", "Extreme pH changes active site shape"],
+                ["Substrate concentration", "Rises then plateaus", "All active sites saturated"],
+                ["Inhibitors", "Competitive block site; non-competitive deforms enzyme", "Reduce effective enzyme concentration"],
+              ],
+              {
+                caption:
+                  "Enzyme activity peaks at optimum conditions — extremes denature permanently.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -266,6 +341,25 @@ export const lesson22: Lesson = {
           problem: "Why does enzyme activity stop at high temperature?",
           solution:
             "Heat breaks bonds holding shape → active site deforms → substrate can't bind → denatured permanently.",
+          figure: dataGraph(
+            [
+              [10, 20],
+              [20, 50],
+              [30, 85],
+              [37, 100],
+              [45, 40],
+              [55, 10],
+              [65, 0],
+              [80, 0],
+            ],
+            {
+              x: [0, 90],
+              y: [0, 110],
+              label: "rate (%)",
+              caption:
+                "Enzyme rate vs temperature: peaks near 37 °C, then falls to zero as the enzyme denatures.",
+            },
+          ),
         },
       },
       questions: [
@@ -444,6 +538,109 @@ export const lesson22: Lesson = {
             finalAnswer:
               "(a) rise-optimum-fall-to-zero (b) collisions speed then denaturation stops",
             commonErrors: ["Linear increase assumed.", "No denaturation."],
+          },
+        },
+        {
+          id: "esc11-u2-enzyme-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows amylase activity (rate %) at different temperatures. Use the graph to answer the questions.",
+          figure: dataGraph(
+            [
+              [5, 10],
+              [20, 55],
+              [30, 90],
+              [37, 100],
+              [45, 60],
+              [55, 10],
+              [65, 0],
+            ],
+            {
+              x: [0, 70],
+              y: [0, 110],
+              label: "rate (%)",
+              caption:
+                "Amylase activity vs temperature — maximum near body temperature, then denaturation.",
+            },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "Read the temperature of maximum activity and its rate.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Read the rate at 20 °C.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Calculate the percentage-point drop from optimum to 55 °C.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "State the rate at 65 °C and what has happened to the enzyme.",
+              marks: 1,
+            },
+          ],
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 37, unit: "°C" },
+              { label: "b", answer: 55, unit: "%" },
+              { label: "c", answer: 90, unit: "percentage points" },
+              { label: "d", answer: 0, unit: "%" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a graph",
+                statement: "Read values at the correct temperature on each axis.",
+              },
+              {
+                kind: "principle",
+                name: "Denaturation",
+                statement: "Beyond the optimum the active site deforms permanently.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Peak = 100% at 37 °C.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "At 20 °C the rate is 55%.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Drop = 100 − 10 = 90 percentage points.",
+                working: "100-10 = 90",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Rate = 0% — the enzyme is fully denatured (active site destroyed).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 37 °C, 100% (b) 55% (c) 90 points (d) 0% — denatured",
+            commonErrors: [
+              "Reading °C axis as rate.",
+              "Confusing % drop with % of original.",
+            ],
           },
         },
       ],

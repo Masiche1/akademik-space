@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  compareTables,
+  geo,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "physhl-u1-lesson-1-1",
@@ -48,14 +54,99 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "Frames of reference",
+            figure: geo({
+              view: { x: [-1, 12], y: [-1, 4] },
+              elements: [
+                { t: "line", through: [[-0.5, 0], [11.5, 0]] },
+                { t: "label", at: [10.8, -0.5], text: "ground frame $S$" },
+                {
+                  t: "polygon",
+                  points: [
+                    [4, 0.6],
+                    [7.5, 0.6],
+                    [7.5, 1.8],
+                    [4, 1.8],
+                  ],
+                  fill: "url(#g-blue)",
+                  label: "train $S'$",
+                },
+                { t: "segment", from: [8.2, 1.2], to: [10.6, 1.2], arrow: true },
+                { t: "label", at: [9.4, 1.6], text: "$V$" },
+                { t: "segment", from: [1, 2.8], to: [3, 2.8], arrow: true },
+                {
+                  t: "label",
+                  at: [2, 3.2],
+                  text: "inertial: constant $V$, no acceleration",
+                },
+              ],
+              caption:
+                "Frame $S'$ moves at constant velocity $V$ relative to frame $S$; both are inertial.",
+            }),
             body: "A **frame of reference** is a coordinate system with synchronised clocks. An **inertial frame** moves at constant velocity (no acceleration) — Newton's first law holds in every inertial frame. A non-inertial frame accelerates, so fictitious forces appear. Classical (Galilean) relativity says the laws of physics are the same in all inertial frames, and velocities transform simply: if frame $S'$ moves at velocity $V$ relative to $S$, then $v' = v - V$.",
           },
           {
             heading: "The two postulates",
+            figure: processFigure(
+              [
+                {
+                  title: "Postulate 1 — relativity principle",
+                  subtitle:
+                    "The laws of physics are identical in all inertial frames",
+                  icon: "compass",
+                },
+                {
+                  title: "Postulate 2 — constancy of c",
+                  subtitle:
+                    "Light speed in vacuum is the same in every inertial frame",
+                  icon: "zap",
+                },
+                {
+                  title: "Consequences",
+                  subtitle:
+                    "Time dilation, length contraction, relativity of simultaneity",
+                  icon: "clock",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Einstein's two postulates of special relativity and what they force.",
+              },
+            ),
             body: "Einstein's special relativity rests on two postulates:\n\n1. **The relativity principle** — the laws of physics are identical in all inertial frames.\n2. **The constancy of the speed of light** — light travels at $c = 3.00 \\times 10^8$ m/s in a vacuum in ALL inertial frames, no matter how fast the source or observer moves.\n\nPostulate 2 contradicts Galilean velocity addition — if you move towards a light beam at $0.5c$, classical physics predicts you measure $1.5c$, but experiment (and Maxwell's equations) demands you still measure exactly $c$. Resolving this contradiction forces time and space themselves to change.",
           },
           {
             heading: "Consequences",
+            figure: graphFigure({
+              x: [0, 1],
+              y: [1, 8],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [0.2, 1.02],
+                    [0.4, 1.09],
+                    [0.6, 1.25],
+                    [0.7, 1.4],
+                    [0.8, 1.67],
+                    [0.9, 2.29],
+                    [0.95, 3.2],
+                    [0.99, 7.09],
+                  ],
+                  color: "#2563eb",
+                  label: "$\\gamma = 1/\\sqrt{1-v^2/c^2}$",
+                },
+              ],
+              points: [
+                { at: [0.6, 1.25], label: "$v = 0.6c \\Rightarrow \\gamma = 1.25$" },
+                { at: [0.9, 2.29], label: "$v = 0.9c \\Rightarrow \\gamma \\approx 2.3$" },
+              ],
+              caption:
+                "$\\gamma$ stays near 1 at everyday speeds but diverges as $v \\to c$.",
+            }),
             body: "Because $c$ is invariant, different inertial observers disagree about **simultaneity** (events simultaneous in one frame need not be in another), **time intervals** (moving clocks run slow — time dilation) and **lengths** (moving objects contract — length contraction). These effects are negligible at everyday speeds but become large as $v$ approaches $c$.",
           },
         ],
@@ -74,6 +165,28 @@ export const lesson11: Lesson = {
           },
         ],
         workedExample: {
+          figure: geo({
+            view: { x: [-1, 12], y: [-1, 5] },
+            elements: [
+              { t: "line", through: [[-0.5, 0], [11.5, 0]] },
+              { t: "line", through: [[-0.5, 2.6], [11.5, 2.6]] },
+              { t: "label", at: [10.9, -0.5], text: "ground frame $S$" },
+              { t: "label", at: [10.9, 3.1], text: "train frame $S'$" },
+              { t: "segment", from: [0.5, 0], to: [3.0, 0], arrow: true },
+              { t: "label", at: [1.6, 0.5], text: "$v = 31.5$ m/s" },
+              { t: "segment", from: [5.0, 2.6], to: [6.4, 2.6], arrow: true },
+              { t: "label", at: [5.6, 3.1], text: "$v' = 1.5$ m/s" },
+              { t: "segment", from: [8.0, 2.6], to: [10.4, 2.6], arrow: true },
+              { t: "label", at: [9.0, 3.1], text: "$V = 30$ m/s" },
+              {
+                t: "label",
+                at: [6.0, 1.2],
+                text: "$v = v' + V = 1.5 + 30 = 31.5$ m/s",
+              },
+            ],
+            caption:
+              "Galilean addition: velocities measured in different inertial frames add linearly.",
+          }),
           problem:
             "A train moves at 30 m/s. A passenger walks at 1.5 m/s towards the front of the train. What is the passenger's velocity relative to the ground (Galilean)?",
           solution:
@@ -221,6 +334,40 @@ export const lesson11: Lesson = {
           paper: "3",
           totalMarks: 8,
           stem: "Two spaceships, each travelling at 0.6c in opposite directions, pass each other.",
+          figure: geo({
+            view: { x: [-6, 6], y: [-2, 3] },
+            elements: [
+              {
+                t: "label",
+                at: [-5.2, 1.6],
+                text: "ship A — $0.6c$",
+              },
+              {
+                t: "segment",
+                from: [-5.0, 1.2],
+                to: [-0.8, 1.2],
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [5.2, 1.6],
+                text: "ship B — $0.6c$",
+              },
+              {
+                t: "segment",
+                from: [5.0, 1.2],
+                to: [0.8, 1.2],
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [0, -1.2],
+                text: "head-on: Galilean gives $1.2c$ — impossible; relativistic $u < c$",
+              },
+            ],
+            caption:
+              "Two ships approaching head-on — velocities must be combined relativistically.",
+          }),
           parts: [
             {
               label: "a",
@@ -560,6 +707,48 @@ export const lesson11: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "A car travels at $20$ m/s along a straight road. A passenger walks at $2.0$ m/s towards the rear of the car. Using Galilean velocity addition, determine the passenger's velocity relative to the ground.",
+          figure: geo({
+            view: { x: [-1, 12], y: [-1, 4] },
+            elements: [
+              { t: "line", through: [[-0.5, 0], [11.5, 0]] },
+              { t: "label", at: [10.8, -0.5], text: "ground" },
+              {
+                t: "polygon",
+                points: [
+                  [2, 0.6],
+                  [6, 0.6],
+                  [6, 1.8],
+                  [2, 1.8],
+                ],
+                fill: "url(#g-blue)",
+                label: "car $V = 20$ m/s",
+              },
+              {
+                t: "segment",
+                from: [0.5, 3.0],
+                to: [3.0, 3.0],
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [1.6, 3.4],
+                text: "passenger $v' = -2.0$ m/s (towards rear)",
+              },
+              {
+                t: "segment",
+                from: [7.0, 3.0],
+                to: [9.5, 3.0],
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [8.2, 3.4],
+                text: "ground velocity $v$",
+              },
+            ],
+            caption:
+              "Galilean frames: car moves at $V$; passenger walks at $v'$ relative to the car.",
+          }),
           parts: [
             {
               label: "a",
@@ -614,6 +803,34 @@ export const lesson11: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "Two spaceships travel in the same direction. Ship A moves at $0.8c$ and ship B at $0.5c$ relative to Earth. Calculate the speed of A as measured by an observer on B.",
+          figure: geo({
+            view: { x: [-1, 12], y: [-1, 4] },
+            elements: [
+              { t: "line", through: [[-0.5, 0], [11.5, 0]] },
+              { t: "label", at: [10.8, -0.5], text: "Earth frame" },
+              {
+                t: "segment",
+                from: [0.5, 1.0],
+                to: [4.5, 1.0],
+                arrow: true,
+              },
+              { t: "label", at: [2.4, 1.5], text: "B: $0.5c$" },
+              {
+                t: "segment",
+                from: [6.5, 1.0],
+                to: [9.5, 1.0],
+                arrow: true,
+              },
+              { t: "label", at: [8.0, 1.5], text: "A: $0.8c$" },
+              {
+                t: "label",
+                at: [5.5, -0.6],
+                text: "same direction — find $u$ of A measured by B",
+              },
+            ],
+            caption:
+              "Ship A ($0.8c$) overtakes ship B ($0.5c$); B measures A's speed relativistically.",
+          }),
           parts: [
             { label: "a", prompt: "Speed of A relative to B.", marks: 3 },
           ],
@@ -823,6 +1040,37 @@ export const lesson11: Lesson = {
           paper: "2",
           totalMarks: 6,
           stem: "Light is emitted from the midpoint of a long carriage on a train moving at relativistic speed. An observer on the train sees the light reach both ends of the carriage simultaneously. Explain why an observer on the ground may not agree that the two arrivals are simultaneous.",
+          figure: geo({
+            view: { x: [-1, 13], y: [-1, 4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 0.8],
+                  [9, 0.8],
+                  [9, 2.2],
+                  [1, 2.2],
+                ],
+                fill: "url(#g-blue)",
+                label: "carriage (moving)",
+              },
+              { t: "point", at: [5, 1.5], label: "flash" },
+              { t: "segment", from: [5, 1.5], to: [1.1, 1.5], dashed: true },
+              { t: "segment", from: [5, 1.5], to: [8.9, 1.5], dashed: true },
+              {
+                t: "label",
+                at: [5, -0.5],
+                text: "train frame: equal paths $\\Rightarrow$ simultaneous arrival",
+              },
+              {
+                t: "label",
+                at: [5, 3.0],
+                text: "ground frame: carriage moves — paths unequal $\\Rightarrow$ not simultaneous",
+              },
+            ],
+            caption:
+              "Light from the carriage midpoint reaches both ends simultaneously only in the carriage frame.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -993,14 +1241,97 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "Time dilation",
+            figure: geo({
+              view: { x: [-4, 7], y: [-1, 5] },
+              elements: [
+                { t: "segment", from: [-1.5, 0], to: [-1.5, 4] },
+                { t: "segment", from: [1.5, 0], to: [1.5, 4] },
+                { t: "label", at: [-1.5, -0.6], text: "mirror" },
+                { t: "label", at: [1.5, -0.6], text: "mirror" },
+                {
+                  t: "curve",
+                  points: [
+                    [-1.3, 3.7],
+                    [1.3, 0.3],
+                    [-1.3, 3.7],
+                    [1.3, 0.3],
+                  ],
+                  arrow: true,
+                },
+                {
+                  t: "label",
+                  at: [3.2, 2.0],
+                  text: "light zigzags at $c$ — one tick $= 2L/c$",
+                },
+                {
+                  t: "label",
+                  at: [3.4, 3.5],
+                  text: "moving clock: longer path $\\Rightarrow$ slower ticks, $\\Delta t = \\gamma\\Delta t_0$",
+                },
+              ],
+              caption:
+                "Light clock: the photon always travels at $c$, so a moving clock's ticks take longer.",
+            }),
             body: "A clock moving at velocity $v$ relative to an observer ticks SLOWER than a clock at rest in the observer's frame. The relationship is $\\Delta t = \\gamma \\Delta t_0$, where $\\Delta t_0$ is the **proper time** — the time interval measured in the frame where the two events occur at the same place — and $\\Delta t$ is the dilated time measured by the moving observer. $\\gamma = \\frac{1}{\\sqrt{1-v^2/c^2}} \\geq 1$, so $\\Delta t \\geq \\Delta t_0$: moving clocks always run slow.",
           },
           {
             heading: "Length contraction",
+            figure: geo({
+              view: { x: [-1, 12], y: [-1, 5] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [8, 0], arrow: true },
+                {
+                  t: "label",
+                  at: [4, 0.5],
+                  text: "rest frame: proper length $L_0$",
+                },
+                { t: "segment", from: [0, 2.6], to: [5.6, 2.6], arrow: true },
+                {
+                  t: "label",
+                  at: [2.8, 3.1],
+                  text: "moving frame: $L = L_0/\\gamma$ — contracted",
+                },
+                { t: "segment", from: [5.9, 2.6], to: [8.4, 2.6], dashed: true },
+                {
+                  t: "label",
+                  at: [7.0, 3.1],
+                  text: "missing length $L_0 - L$",
+                },
+                {
+                  t: "label",
+                  at: [9.5, 1.3],
+                  text: "only along direction of motion",
+                },
+              ],
+              caption:
+                "Length contraction: $L = L_0/\\gamma$ applies only to dimensions parallel to the motion.",
+            }),
             body: "An object moving at velocity $v$ is SHORTER in its direction of motion as measured by a stationary observer: $L = \\frac{L_0}{\\gamma}$, where $L_0$ is the **proper length** — measured in the frame where the object is at rest. Only lengths parallel to the motion contract; perpendicular dimensions are unchanged. As $v \\to c$, $\\gamma \\to \\infty$ and $L \\to 0$.",
           },
           {
             heading: "Identifying proper quantities",
+            figure: compareTables(
+              {
+                title: "Proper quantities (rest frame)",
+                columns: ["Quantity", "Measured when"],
+                rows: [
+                  ["proper time $\\Delta t_0$", "events at the same place"],
+                  ["proper length $L_0$", "object is at rest"],
+                ],
+              },
+              {
+                title: "Moving-frame measurements",
+                columns: ["Quantity", "Relation"],
+                rows: [
+                  ["dilated time $\\Delta t$", "$\\Delta t = \\gamma\\Delta t_0$"],
+                  ["contracted length $L$", "$L = L_0/\\gamma$"],
+                ],
+              },
+              {
+                caption:
+                  "Proper quantities are measured in the frame where the clock or object is at rest.",
+              },
+            ),
             body: "The key skill is identifying which measurement is 'proper': **proper time** is measured in the frame where the events happen at the same location (e.g. the astronaut's own clock); **proper length** is measured in the frame where the object is at rest (e.g. the rod's own length). The moving observer always measures dilated time and contracted length.",
           },
         ],
@@ -1021,6 +1352,43 @@ export const lesson11: Lesson = {
           },
         ],
         workedExample: {
+          figure: graphFigure({
+            x: [0, 9],
+            y: [0, 15],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [5, 5],
+                  [8, 8],
+                ],
+                color: "#94a3b8",
+                dashed: true,
+                label: "ship time $=$ Earth time",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [5, 8.33],
+                  [8, 13.3],
+                ],
+                color: "#2563eb",
+                label: "Earth time $= \\gamma \\times$ ship time",
+              },
+            ],
+            points: [
+              {
+                at: [5, 8.33],
+                label: "$\\Delta t = 1.67 \\times 5.0 = 8.3$ yr",
+              },
+            ],
+            caption:
+              "Earth measures a longer interval: $\\Delta t = \\gamma\\Delta t_0$ with $\\gamma = 1.67$.",
+          }),
           problem:
             "A spaceship travels at 0.8c. Its crew measures a trip taking 5.0 years. How long does the trip take as measured from Earth?",
           solution:
@@ -1114,6 +1482,32 @@ export const lesson11: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "A muon created in the upper atmosphere travels at 0.995c. In its own rest frame its lifetime is 2.2 $\\mu$s. (a) Calculate $\\gamma$. (b) Calculate its lifetime as measured from Earth. (c) Explain how this allows muons to reach the ground.",
+          figure: geo({
+            view: { x: [-1, 10], y: [-1, 5] },
+            elements: [
+              { t: "line", through: [[-0.5, 0], [9.5, 0]] },
+              { t: "label", at: [9.0, -0.5], text: "ground" },
+              { t: "label", at: [0.5, 4.2], text: "upper atmosphere" },
+              {
+                t: "segment",
+                from: [0.8, 4.0],
+                to: [7.5, 0.6],
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [4.0, 2.8],
+                text: "muon at $0.995c$ — $\\gamma \\approx 10$",
+              },
+              {
+                t: "label",
+                at: [4.0, -0.7],
+                text: "time dilation lets it reach the ground",
+              },
+            ],
+            caption:
+              "Muon lifetime is 2.2 $\\mu$s in its rest frame, but Earth-frame observers measure about 10× longer.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1682,6 +2076,25 @@ export const lesson11: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "A rod of proper length 20 m is carried on a spaceship moving at $0.8c$ ($\\gamma = 1.67$).",
+          figure: geo({
+            view: { x: [-1, 12], y: [-1, 5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [9.0, 0], arrow: true },
+              {
+                t: "label",
+                at: [4.5, 0.5],
+                text: "proper length $L_0 = 20$ m (ship frame)",
+              },
+              { t: "segment", from: [0, 2.4], to: [5.4, 2.4], arrow: true },
+              {
+                t: "label",
+                at: [2.7, 2.9],
+                text: "Earth frame: $L = 20/1.67 \\approx 12$ m",
+              },
+            ],
+            caption:
+              "The rod contracts only along its direction of motion: $L = L_0/\\gamma$.",
+          }),
           parts: [
             {
               label: "a",
@@ -1866,6 +2279,22 @@ export const lesson11: Lesson = {
           paper: "3",
           totalMarks: 8,
           stem: "A spaceship travels to a star 8.0 light-years away at $0.8c$ relative to Earth ($\\gamma = 1.67$).",
+          figure: geo({
+            view: { x: [-1, 13], y: [-1, 4] },
+            elements: [
+              { t: "point", at: [1.5, 1.5], label: "Earth" },
+              { t: "point", at: [11.5, 1.5], label: "star — 8.0 ly" },
+              { t: "segment", from: [2.3, 1.5], to: [9.5, 1.5], arrow: true },
+              { t: "label", at: [6.0, 2.3], text: "ship at $0.8c$" },
+              {
+                t: "label",
+                at: [6.0, 0.6],
+                text: "Earth: 10 yr; crew: 6.0 yr ($\\gamma = 1.67$)",
+              },
+            ],
+            caption:
+              "Earth–star distance 8.0 ly; ship speed $0.8c$ gives $\\gamma = 1.67$.",
+          }),
           parts: [
             {
               label: "a",
@@ -1952,6 +2381,103 @@ export const lesson11: Lesson = {
               "(a) $\\gamma = 1.67$. (b) 6.0 yr. (c) Contracted distance 4.8 ly / 0.8c = 6.0 yr.",
             commonErrors: [
               "Using the Earth-frame distance in the ship frame — distances contract too.",
+            ],
+          },
+        },
+        {
+          id: "physhl-u1-tl-q17",
+          difficulty: "challenge",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The graph shows the Lorentz factor $\\gamma$ as a function of $v/c$. A particle has $\\gamma = 2.0$.",
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Use the graph to estimate the speed of the particle as a fraction of $c$.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "The particle's clock ticks once per 1.0 s in its rest frame. Calculate the period of the clock as measured in the laboratory frame.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          figure: graphFigure({
+            x: [0, 1],
+            y: [1, 8],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 1],
+                  [0.2, 1.02],
+                  [0.4, 1.09],
+                  [0.6, 1.25],
+                  [0.7, 1.4],
+                  [0.8, 1.67],
+                  [0.86, 1.96],
+                  [0.9, 2.29],
+                  [0.95, 3.2],
+                  [0.99, 7.09],
+                ],
+                color: "#2563eb",
+                label: "$\\gamma = 1/\\sqrt{1-v^2/c^2}$",
+              },
+            ],
+            points: [
+              { at: [0.87, 2.0], label: "read across: $\\gamma = 2.0$" },
+              { at: [0.87, 1.15], label: "$v/c \\approx 0.87$" },
+            ],
+            caption:
+              "$\\gamma$ against $v/c$ — read the speed off the curve, then apply $\\Delta t = \\gamma\\Delta t_0$.",
+          }),
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Lorentz factor & time dilation",
+                statement:
+                  "$\\gamma = 1/\\sqrt{1-v^2/c^2}$ and $\\Delta t = \\gamma\\Delta t_0$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Read across from $\\gamma = 2.0$ on the graph to the $v/c$ axis.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "$v/c \\approx 0.87$ (consistent with $\\sqrt{1-1/4} = 0.866$).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Apply time dilation: $\\Delta t = \\gamma\\Delta t_0 = 2.0 \\times 1.0$.",
+                working: "\\Delta t = 2.0 \\times 1.0 = 2.0 s",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "The laboratory measures a period of 2.0 s.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $v \\approx 0.87c$. (b) $\\Delta t = 2.0$ s.",
+            commonErrors: [
+              "Reading $v/c$ as 0.5 (that would give $\\gamma = 1.15$, not 2.0) — check the curve carefully.",
             ],
           },
         },

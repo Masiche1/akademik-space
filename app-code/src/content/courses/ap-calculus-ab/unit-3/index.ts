@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "apcab-u3",
   code: "3",
   title: "Applications of Derivatives and Intro to Integration",
-  description: "Apply the Mean Value Theorem, find extrema, sketch curves, optimize, and connect derivatives to accumulation.",
+  description:
+    "Apply the Mean Value Theorem, find extrema, sketch curves, optimize, and connect derivatives to accumulation.",
   lessons: [lesson31, lesson32, lesson33],
 };

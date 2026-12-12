@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  enzymeFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson62: Lesson = {
   id: "bio9-u6-lesson-6-2",
@@ -53,10 +58,21 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Enzyme catalysis",
+            figure: enzymeFigure({
+              caption: "Enzyme-substrate complex: the substrate binds the active site",
+            }),
             body: "Enzymes are protein catalysts that lower **activation energy**, speeding up reactions without being consumed.\n\n**Lock-and-key vs induced-fit**: the induced-fit model is accepted — the active site changes shape slightly to better fit the substrate.\n\nA chain of $n$ monomers... not relevant here. Enzyme reaction rate depends on:\n- **Substrate concentration**: rate increases until enzyme saturation (Vmax).\n- **Temperature**: increases rate up to optimum, then denaturation drops it.\n- **pH**: each enzyme has optimal pH; extremes denature it.",
           },
           {
             heading: "Denaturation",
+            figure: processFigure(
+              [
+                { title: "Normal enzyme", subtitle: "Active site fits substrate", icon: "check-circle" },
+                { title: "Heat or extreme pH", subtitle: "Bonds holding shape break", icon: "zap" },
+                { title: "Denatured", subtitle: "Shape lost; function destroyed", icon: "x-circle" },
+              ],
+              { caption: "Denaturation: loss of enzyme shape and function" },
+            ),
             body: "**Denaturation** is the loss of a protein's 3D shape (and thus function), caused by high temperature or extreme pH. Hydrogen bonds and other weak interactions holding the shape break; the active site deforms. Denaturation is usually irreversible for enzymes.",
           },
         ],
@@ -78,6 +94,14 @@ export const lesson62: Lesson = {
         workedExample: {
           problem:
             "Pepsin works best at pH 2 (stomach). What happens if it enters the small intestine (pH ~8)?",
+          figure: acctTable(
+            ["Location", "pH", "Effect on pepsin"],
+            [
+              ["Stomach", "about 2", "Active — optimum pH"],
+              ["Small intestine", "about 8", "Denatured — inactive"],
+            ],
+            { caption: "pH optimum and denaturation of pepsin" },
+          ),
           solution:
             "pH change denatures pepsin — active site deforms, enzyme stops working.",
         },
@@ -285,10 +309,27 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Metabolic pathways",
+            figure: processFigure(
+              [
+                { title: "Substrate", subtitle: "Starting molecule", icon: "atom" },
+                { title: "Enzyme 1", subtitle: "First reaction step", icon: "zap" },
+                { title: "Intermediate", subtitle: "Passed to next enzyme", icon: "arrow-right" },
+                { title: "End product", subtitle: "Final molecule of the pathway", icon: "check-circle" },
+              ],
+              { caption: "A metabolic pathway is a chain of enzyme-catalyzed steps" },
+            ),
             body: "**Catabolism** breaks molecules down (e.g., cellular respiration: glucose → CO₂ + H₂O + ATP) releasing energy.\n\n**Anabolism** builds molecules (e.g., photosynthesis: CO₂ + H₂O → glucose) requiring energy.\n\nPathways are sequences of enzyme-catalyzed steps; each step's product is the next step's substrate.",
           },
           {
             heading: "Feedback regulation",
+            figure: processFigure(
+              [
+                { title: "End product builds up", subtitle: "Concentration rises", icon: "droplets" },
+                { title: "Inhibits early enzyme", subtitle: "Allosteric binding slows pathway", icon: "zap" },
+                { title: "Production slows", subtitle: "Less end product made", icon: "repeat" },
+              ],
+              { layout: "cycle", loop: true, caption: "Negative feedback: the end product slows its own production" },
+            ),
             body: "Metabolism is regulated by **feedback inhibition**: the end product inhibits an early enzyme in its own pathway.\n\n- **Negative feedback**: product slows the pathway (e.g., isoleucine inhibits threonine deaminase).\n- **Positive feedback**: product activates the pathway (rare; e.g., blood clotting).\n\nThis prevents overproduction and waste of resources.",
           },
         ],
@@ -309,6 +350,14 @@ export const lesson62: Lesson = {
         ],
         workedExample: {
           problem: "Why does adding end product to a pathway slow its rate?",
+          figure: processFigure(
+            [
+              { title: "End product added", subtitle: "Concentration rises", icon: "droplets" },
+              { title: "Binds early enzyme", subtitle: "Shape change reduces activity", icon: "zap" },
+              { title: "Pathway slows", subtitle: "Less product made", icon: "repeat" },
+            ],
+            { caption: "End-product inhibition: negative feedback on the pathway" },
+          ),
           solution:
             "The product binds allosterically to an early enzyme, changing its shape and reducing activity — negative feedback.",
         },
@@ -501,10 +550,26 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Homeostasis",
+            figure: processFigure(
+              [
+                { title: "Set point", subtitle: "Target value, e.g. 37 °C", icon: "compass" },
+                { title: "Receptors detect", subtitle: "Sensors monitor the variable", icon: "microscope" },
+                { title: "Effectors respond", subtitle: "Restore the set point", icon: "zap" },
+              ],
+              { caption: "Homeostasis: keeping internal conditions near a set point" },
+            ),
             body: "**Homeostasis** is the maintenance of stable internal conditions despite external changes. Examples:\n\n- **Thermoregulation**: body temperature ~37 °C.\n- **Osmoregulation**: water and solute balance.\n- **Blood glucose**: maintained ~70–100 mg/dL.\n- **Blood pH**: ~7.35–7.45.\n\nA **set point** is the target value; **receptors** detect deviation; **effectors** respond.",
           },
           {
             heading: "Negative feedback",
+            figure: processFigure(
+              [
+                { title: "Level rises above set point", subtitle: "Stimulus detected", icon: "droplets" },
+                { title: "Response opposes change", subtitle: "Effectors reduce the level", icon: "arrow-right" },
+                { title: "Back to set point", subtitle: "Feedback loop closes", icon: "check-circle" },
+              ],
+              { layout: "cycle", loop: true, caption: "Negative feedback returns a variable to its set point" },
+            ),
             body: "Most homeostatic mechanisms use **negative feedback**: the response opposes the stimulus, returning the variable to set point.\n\nExample — body temperature:\n1. Temperature rises above set point.\n2. Hypothalamus detects change.\n3. Effectors (sweat glands, blood vessels) activated.\n4. Sweating + vasodilation cool the body.\n5. Temperature returns to set point.",
           },
         ],
@@ -521,6 +586,15 @@ export const lesson62: Lesson = {
         ],
         workedExample: {
           problem: "Describe negative feedback in blood glucose regulation.",
+          figure: processFigure(
+            [
+              { title: "Glucose rises", subtitle: "After a meal", icon: "droplets" },
+              { title: "Insulin released", subtitle: "Pancreas responds", icon: "zap" },
+              { title: "Cells take up glucose", subtitle: "Level returns to set point", icon: "check-circle" },
+              { title: "Glucagon (if low)", subtitle: "Liver releases stored glucose", icon: "repeat" },
+            ],
+            { caption: "Negative feedback keeps blood glucose near its set point" },
+          ),
           solution:
             "High glucose → insulin released → cells take up glucose → glucose drops → insulin stops. Low glucose → glucagon → liver releases glucose.",
         },
@@ -713,6 +787,72 @@ export const lesson62: Lesson = {
             finalAnswer:
               "(a) Insulin (b) Uptake/storage (c) Returns to set point (d) Glucagon.",
             commonErrors: ["Reversing insulin and glucagon."],
+          },
+        },
+        {
+          id: "bio9-u6-homeostasis-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows blood glucose readings (mg/dL) for a patient. The set point for fasting blood glucose is 90 mg/dL.\n\nUsing the figure, calculate the mean of the three readings and the percentage by which it exceeds the set point.",
+          figure: acctTable(
+            ["Reading", "Blood glucose (mg/dL)"],
+            [
+              ["Morning", "126"],
+              ["Midday", "144"],
+              ["Evening", "108"],
+            ],
+            { caption: "Blood glucose readings against a set point of 90 mg/dL" },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Mean glucose", answer: 126, unit: "mg/dL" },
+              {
+                label: "Percent above set point",
+                answer: 40,
+                unit: "%",
+                tolerance: 0.5,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Mean and percent change",
+                statement:
+                  "mean = sum of values / number of values; percent above set point = (mean - set point) / set point x 100%",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Find the mean of the three readings.",
+                working: "\\frac{126+144+108}{3}=126\\text{ mg/dL}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Find how far the mean is above the 90 mg/dL set point.",
+                working: "126-90=36",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Divide by the set point and convert to a percentage.",
+                working: "\\frac{36}{90}\\times100=40\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Mean = 126 mg/dL, which is 40% above the set point",
+            commonErrors: [
+              "Dividing by the mean instead of the set point.",
+              "Adding only two of the three readings.",
+            ],
+            examinerNote: "M1 126. M1 36. A1 40%.",
           },
         },
       ],

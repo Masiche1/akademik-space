@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "pypa-u1",
   code: "1",
   title: "Creating and Performing",
-  description: "Explore elements and techniques in visual arts, music, drama and dance while making and presenting artworks.",
+  description:
+    "Explore elements and techniques in visual arts, music, drama and dance while making and presenting artworks.",
   lessons: [lesson11, lesson12, lesson13],
 };

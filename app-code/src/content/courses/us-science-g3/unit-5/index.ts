@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "sci3-u5",
   code: "5",
   title: "Forces and Motion",
-  description: "Pushes, pulls, gravity, friction, balanced and unbalanced forces.",
+  description:
+    "Pushes, pulls, gravity, friction, balanced and unbalanced forces.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

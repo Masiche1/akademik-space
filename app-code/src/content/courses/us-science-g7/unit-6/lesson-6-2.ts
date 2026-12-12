@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, cycleFigure, dataGraph, particleFigure, plantFigure } from "../figures.ts";
 
 export const lesson62: Lesson = {
   id: "s7-u6-lesson-6-2",
@@ -59,10 +60,12 @@ export const lesson62: Lesson = {
           {
             heading: "Carbon in the atmosphere",
             body: "Carbon exists in the atmosphere as **carbon dioxide (CO2)** and in organisms as organic molecules (carbohydrates, proteins, fats). The carbon cycle moves carbon between these reservoirs.",
+            figure: cycleFigure([{"title":"Taken in by plants"},{"title":"Passed along food chains"},{"title":"Released by respiration"},{"title":"Returns to the atmosphere"}], { caption: "Carbon in the atmosphere" }),
           },
           {
             heading: "Key processes",
             body: "- **Photosynthesis**: plants take in CO2 and use light energy to make glucose, storing carbon in organic molecules and releasing oxygen.\n- **Cellular respiration**: all organisms (including plants) break down glucose, releasing CO2 back to the atmosphere.\n- **Decomposition**: decomposers break down dead matter, releasing CO2 and returning carbon to soil.\n- **Combustion**: burning fossil fuels and biomass releases stored carbon as CO2.\n\nThese processes keep carbon cycling between atmosphere, organisms and Earth.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Key processes", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -87,6 +90,7 @@ export const lesson62: Lesson = {
             "A plant grows, then is eaten by a rabbit, which respires. Trace the carbon.",
           solution:
             "CO2 enters plant via photosynthesis → stored as glucose → rabbit eats plant → rabbit respires, releasing CO2 back to atmosphere.",
+          figure: plantFigure({ caption: "A plant grows, then is eaten by a rabbit, which respires. Trace the c…" }),
         },
       },
       questions: [
@@ -296,10 +300,12 @@ export const lesson62: Lesson = {
           {
             heading: "Nitrogen in the environment",
             body: "Nitrogen makes up about 78% of the atmosphere as **N2** gas, but most organisms cannot use it directly. Nitrogen must be 'fixed' into forms like ammonia (NH3), nitrate (NO3-) and nitrite (NO2-) that plants and animals can use.",
+            figure: acctTable(["Key point"], [["Nitrogen makes up about 78 of the atmosphere as N2 gas, but most organisms cann…"],["Nitrogen must be 'fixed' into forms like ammonia (NH3), nitrate (NO3-) and nitr…"]], { caption: "Nitrogen in the environment" }),
           },
           {
             heading: "Key processes",
             body: "- **Nitrogen fixation**: bacteria (in roots of legumes or free-living) convert N2 to ammonia. Lightning also fixes nitrogen.\n- **Nitrification**: bacteria convert ammonia to nitrite, then nitrate — forms plants can absorb.\n- **Assimilation**: plants take up nitrate/ammonia to build proteins; animals get nitrogen by eating plants or other animals.\n- **Denitrification**: bacteria convert nitrate back to N2 gas, returning it to the atmosphere.\n\nThis cycle keeps nitrogen available for life while preventing toxic buildup.",
+            figure: plantFigure({ caption: "Key processes" }),
           },
         ],
         keyFormulas: [
@@ -320,6 +326,7 @@ export const lesson62: Lesson = {
           problem: "Why do farmers plant legumes?",
           solution:
             "Legumes host nitrogen-fixing bacteria in root nodules, converting atmospheric N2 to ammonia that fertilizes the soil.",
+          figure: plantFigure({ caption: "Why do farmers plant legumes?" }),
         },
       },
       questions: [
@@ -525,10 +532,12 @@ export const lesson62: Lesson = {
           {
             heading: "The continuous cycle",
             body: "The **water cycle** moves water continuously between Earth's surface and atmosphere:\n\n- **Evaporation**: water changes from liquid to vapor, rising into the atmosphere (also **transpiration** from plants).\n- **Condensation**: water vapor cools and forms clouds (liquid droplets or ice crystals).\n- **Precipitation**: water falls as rain, snow, sleet or hail.\n- **Collection**: water gathers in oceans, lakes, rivers and groundwater, ready to evaporate again.",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "The continuous cycle" }),
           },
           {
             heading: "Energy and matter",
             body: "The water cycle is driven by **solar energy** (evaporation) and **gravity** (precipitation and runoff). Water is not created or destroyed — it cycles continuously. The same water that dinosaurs drank may be in your glass today.",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "Energy and matter" }),
           },
         ],
         keyFormulas: [
@@ -550,6 +559,7 @@ export const lesson62: Lesson = {
             "Trace a drop of water from ocean to cloud to rain to river.",
           solution:
             "Evaporation from ocean → condensation in clouds → precipitation as rain → runoff to river → back to ocean.",
+          figure: particleFigure("gas", { caption: "Trace a drop of water from ocean to cloud to rain to river." }),
         },
       },
       questions: [
@@ -743,6 +753,42 @@ export const lesson62: Lesson = {
             finalAnswer:
               "(a) Precipitation down, evaporation up (b) Less vapor for clouds (c) Plants wilt/die (d) Overuse, deforestation.",
             commonErrors: ["Saying drought only affects precipitation."],
+          },
+        },
+        {
+          id: "s7-u6-water-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Matter Cycling in Ecosystems — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

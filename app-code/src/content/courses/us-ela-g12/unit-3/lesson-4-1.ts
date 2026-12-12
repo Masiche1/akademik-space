@@ -29,12 +29,34 @@ export const lesson141: Lesson = {
   goal: "I CAN perform close reading that identifies ambiguity, tracks patterns, and evaluates competing interpretations.",
   standards: ["RL.11-12.1", "RL.11-12.2", "RL.11-12.4"],
   vocabulary: [
-    { term: "Close reading", definition: "Careful, line-by-line analysis of how a text produces meaning." },
-    { term: "Ambiguity", definition: "Deliberate openness supporting multiple valid readings." },
-    { term: "Pattern", definition: "A repeated element (image, word, structure) that carries thematic weight." },
-    { term: "Competing interpretation", definition: "Two or more defensible readings of the same text." },
-    { term: "Evidence-based claim", definition: "An interpretive statement anchored to specific textual details." },
-    { term: "Textual warrant", definition: "The specific words or details that justify an interpretation." },
+    {
+      term: "Close reading",
+      definition:
+        "Careful, line-by-line analysis of how a text produces meaning.",
+    },
+    {
+      term: "Ambiguity",
+      definition: "Deliberate openness supporting multiple valid readings.",
+    },
+    {
+      term: "Pattern",
+      definition:
+        "A repeated element (image, word, structure) that carries thematic weight.",
+    },
+    {
+      term: "Competing interpretation",
+      definition: "Two or more defensible readings of the same text.",
+    },
+    {
+      term: "Evidence-based claim",
+      definition:
+        "An interpretive statement anchored to specific textual details.",
+    },
+    {
+      term: "Textual warrant",
+      definition:
+        "The specific words or details that justify an interpretation.",
+    },
   ],
   concepts: [
     {
@@ -57,12 +79,21 @@ export const lesson141: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Close reading", statement: "Every claim anchored to a specific word, line, or pattern." },
-          { name: "Pattern", statement: "Repetition accumulates meaning across a text." },
+          {
+            name: "Close reading",
+            statement:
+              "Every claim anchored to a specific word, line, or pattern.",
+          },
+          {
+            name: "Pattern",
+            statement: "Repetition accumulates meaning across a text.",
+          },
         ],
         workedExample: {
-          problem: "Analyze Woolf's rhetorical question in 'A Room of One's Own.'",
-          solution: "The question voices the skeptical reader's objection — 'what does a room have to do with fiction?' — then Woolf answers it by building her entire argument: material conditions (money, room) produce creative freedom. The question is a structural hinge, not a digression.",
+          problem:
+            "Analyze Woolf's rhetorical question in 'A Room of One's Own.'",
+          solution:
+            "The question voices the skeptical reader's objection — 'what does a room have to do with fiction?' — then Woolf answers it by building her entire argument: material conditions (money, room) produce creative freedom. The question is a structural hinge, not a digression.",
         },
       },
       questions: [
@@ -83,10 +114,27 @@ export const lesson141: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "context", name: "Woolf's thesis", statement: "Material conditions — money and privacy — enable women's creative work." }],
-            steps: [{ reasoning: "The opening sentence states the thesis directly: 'money and a room of her own' are the conditions for writing fiction.", evidence: "money and a room of her own", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "context",
+                name: "Woolf's thesis",
+                statement:
+                  "Material conditions — money and privacy — enable women's creative work.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The opening sentence states the thesis directly: 'money and a room of her own' are the conditions for writing fiction.",
+                evidence: "money and a room of her own",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(b)** Money and private space.",
-            commonErrors: ["Reading the rhetorical question as the thesis instead of the setup."],
+            commonErrors: [
+              "Reading the rhetorical question as the thesis instead of the setup.",
+            ],
           },
         },
         {
@@ -98,17 +146,51 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Rhetorical question", statement: "The question voices the audience's objection to set up the answer." },
-              { kind: "skill", name: "Structural analysis", statement: "Identify where a device sits in the argument's architecture." },
+              {
+                kind: "technique",
+                name: "Rhetorical question",
+                statement:
+                  "The question voices the audience's objection to set up the answer.",
+              },
+              {
+                kind: "skill",
+                name: "Structural analysis",
+                statement:
+                  "Identify where a device sits in the argument's architecture.",
+              },
             ],
             steps: [
-              { reasoning: "The question 'what has that got to do with a room of one's own?' voices the skeptical reader — it anticipates the objection before raising it.", evidence: "what has that got to do with a room of one's own?", marks: 1, markCode: "AO2" },
-              { reasoning: "By voicing the objection herself, Woolf controls it — she frames the question rather than letting critics frame it for her.", marks: 1, markCode: "AO3" },
-              { reasoning: "The question marks a transition: from thesis statement to the evidence and argument that will answer it.", marks: 1, markCode: "AO3" },
-              { reasoning: "The device makes the essay feel like a conversation — Woolf argues with herself on the reader's behalf.", marks: 1, markCode: "AO4" },
+              {
+                reasoning:
+                  "The question 'what has that got to do with a room of one's own?' voices the skeptical reader — it anticipates the objection before raising it.",
+                evidence: "what has that got to do with a room of one's own?",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "By voicing the objection herself, Woolf controls it — she frames the question rather than letting critics frame it for her.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The question marks a transition: from thesis statement to the evidence and argument that will answer it.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The device makes the essay feel like a conversation — Woolf argues with herself on the reader's behalf.",
+                marks: 1,
+                markCode: "AO4",
+              },
             ],
-            finalAnswer: "The rhetorical question voices and controls the audience's objection, serving as a structural hinge into Woolf's argument.",
-            commonErrors: ["Treating the question as a digression rather than a structural device."],
+            finalAnswer:
+              "The rhetorical question voices and controls the audience's objection, serving as a structural hinge into Woolf's argument.",
+            commonErrors: [
+              "Treating the question as a digression rather than a structural device.",
+            ],
           },
         },
         {
@@ -121,19 +203,65 @@ export const lesson141: Lesson = {
           markscheme: {
             levels: levels(6),
             principles: [
-              { kind: "skill", name: "Evidence-based analysis", statement: "Each example must be tied to the claim it supports." },
-              { kind: "technique", name: "Argument by example", statement: "Specific cases (roads vs footpaths, capital vs villages) illustrate the abstract claim." },
+              {
+                kind: "skill",
+                name: "Evidence-based analysis",
+                statement:
+                  "Each example must be tied to the claim it supports.",
+              },
+              {
+                kind: "technique",
+                name: "Argument by example",
+                statement:
+                  "Specific cases (roads vs footpaths, capital vs villages) illustrate the abstract claim.",
+              },
             ],
             steps: [
-              { reasoning: "The thesis 'every map is an argument' is stated immediately — the passage is itself a mini-argument.", evidence: "Every map is an argument", marks: 1, markCode: "AO2" },
-              { reasoning: "'Leaving out is where the politics lives' locates the argument in omission, not inclusion — the cartographer's power is subtractive.", marks: 1, markCode: "AO3" },
-              { reasoning: "The roads/footpaths example shows how a map's choices encode values — cars over people.", evidence: "shows roads but not footpaths", marks: 1, markCode: "AO2" },
-              { reasoning: "The capital/villages example extends the argument to power geography — naming is an act of political recognition.", evidence: "names the capital but not the villages", marks: 1, markCode: "AO2" },
-              { reasoning: "The passage itself practices what it preaches: it omits the obvious (a map shows places) to reveal the hidden (a map argues values).", marks: 1, markCode: "AO4" },
-              { reasoning: "Concludes the passage is self-demonstrating — its argument about maps is also an argument about how language and representation work.", marks: 1, markCode: "AO4" },
+              {
+                reasoning:
+                  "The thesis 'every map is an argument' is stated immediately — the passage is itself a mini-argument.",
+                evidence: "Every map is an argument",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "'Leaving out is where the politics lives' locates the argument in omission, not inclusion — the cartographer's power is subtractive.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The roads/footpaths example shows how a map's choices encode values — cars over people.",
+                evidence: "shows roads but not footpaths",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The capital/villages example extends the argument to power geography — naming is an act of political recognition.",
+                evidence: "names the capital but not the villages",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The passage itself practices what it preaches: it omits the obvious (a map shows places) to reveal the hidden (a map argues values).",
+                marks: 1,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Concludes the passage is self-demonstrating — its argument about maps is also an argument about how language and representation work.",
+                marks: 1,
+                markCode: "AO4",
+              },
             ],
-            finalAnswer: "The passage argues maps are arguments through omission; its own structure (focusing on what's left out) demonstrates the claim.",
-            commonErrors: ["Summarizing examples without explaining how they support the thesis."],
+            finalAnswer:
+              "The passage argues maps are arguments through omission; its own structure (focusing on what's left out) demonstrates the claim.",
+            commonErrors: [
+              "Summarizing examples without explaining how they support the thesis.",
+            ],
           },
         },
       ],
@@ -141,7 +269,8 @@ export const lesson141: Lesson = {
     {
       id: "ela12-u3-ambiguity",
       title: "Competing interpretations",
-      skill: "Evaluate multiple valid readings of an ambiguous text and defend one with evidence.",
+      skill:
+        "Evaluate multiple valid readings of an ambiguous text and defend one with evidence.",
       lesson: {
         sections: [
           {
@@ -158,12 +287,21 @@ export const lesson141: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Ambiguity vs vagueness", statement: "Ambiguity is deliberate structure; vagueness is imprecision." },
-          { name: "Strongest reading", statement: "Explains the most with the least strain on the text." },
+          {
+            name: "Ambiguity vs vagueness",
+            statement:
+              "Ambiguity is deliberate structure; vagueness is imprecision.",
+          },
+          {
+            name: "Strongest reading",
+            statement: "Explains the most with the least strain on the text.",
+          },
         ],
         workedExample: {
-          problem: "Evaluate two readings of Plath's 'Daddy': literal father vs. husband/oppressor.",
-          solution: "Both readings are supported: 'Daddy' is a common term for father, but 'boot' and 'swastika' suggest a larger oppressor. The poem's ambiguity is productive — it refuses to separate the personal from the political.",
+          problem:
+            "Evaluate two readings of Plath's 'Daddy': literal father vs. husband/oppressor.",
+          solution:
+            "Both readings are supported: 'Daddy' is a common term for father, but 'boot' and 'swastika' suggest a larger oppressor. The poem's ambiguity is productive — it refuses to separate the personal from the political.",
         },
       },
       questions: [
@@ -176,16 +314,37 @@ export const lesson141: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It is written in free verse with no clear subject." },
-              { id: "b", text: "The 'Daddy' figure can be read as father, husband, or larger oppressor." },
+              {
+                id: "a",
+                text: "It is written in free verse with no clear subject.",
+              },
+              {
+                id: "b",
+                text: "The 'Daddy' figure can be read as father, husband, or larger oppressor.",
+              },
               { id: "c", text: "The poem has no coherent meaning." },
               { id: "d", text: "It uses only abstract language." },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "context", name: "Plath's ambiguity", statement: "The poem deliberately refuses to fix the 'Daddy' figure's identity." }],
-            steps: [{ reasoning: "'Daddy' can be literal father, husband (Brass Tacks), or fascist oppressor (swastika) — the poem sustains all readings.", evidence: "Daddy, I have had to kill you", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "context",
+                name: "Plath's ambiguity",
+                statement:
+                  "The poem deliberately refuses to fix the 'Daddy' figure's identity.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "'Daddy' can be literal father, husband (Brass Tacks), or fascist oppressor (swastika) — the poem sustains all readings.",
+                evidence: "Daddy, I have had to kill you",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(b)** Multiple identities for the 'Daddy' figure.",
             commonErrors: ["Reading ambiguity as lack of meaning."],
           },
@@ -199,17 +358,49 @@ export const lesson141: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pattern", statement: "Repetition accumulates meaning across the poem." },
-              { kind: "skill", name: "Multi-read", statement: "Show how a pattern supports different readings." },
+              {
+                kind: "technique",
+                name: "Pattern",
+                statement: "Repetition accumulates meaning across the poem.",
+              },
+              {
+                kind: "skill",
+                name: "Multi-read",
+                statement: "Show how a pattern supports different readings.",
+              },
             ],
             steps: [
-              { reasoning: "'Marble-heavy' describes the statue-like father — cold, lifeless, immovable.", evidence: "Marble-heavy, a bag full of God", marks: 1, markCode: "AO2" },
-              { reasoning: "'Black' recurs as a color of oppression — it could be literal hair, clothing, or the swastika's shadow.", marks: 1, markCode: "AO2" },
-              { reasoning: "The pattern of stone/death imagery supports readings of the father as both personal abuser and historical oppressor.", marks: 1, markCode: "AO3" },
-              { reasoning: "The repetition refuses to resolve which 'Daddy' dominates — the ambiguity is structural.", marks: 1, markCode: "AO4" },
+              {
+                reasoning:
+                  "'Marble-heavy' describes the statue-like father — cold, lifeless, immovable.",
+                evidence: "Marble-heavy, a bag full of God",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "'Black' recurs as a color of oppression — it could be literal hair, clothing, or the swastika's shadow.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The pattern of stone/death imagery supports readings of the father as both personal abuser and historical oppressor.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The repetition refuses to resolve which 'Daddy' dominates — the ambiguity is structural.",
+                marks: 1,
+                markCode: "AO4",
+              },
             ],
-            finalAnswer: "The stone/black pattern sustains both personal and political readings, making the poem's ambiguity productive rather than vague.",
-            commonErrors: ["Listing repeated words without explaining their cumulative effect."],
+            finalAnswer:
+              "The stone/black pattern sustains both personal and political readings, making the poem's ambiguity productive rather than vague.",
+            commonErrors: [
+              "Listing repeated words without explaining their cumulative effect.",
+            ],
           },
         },
         {
@@ -222,19 +413,62 @@ export const lesson141: Lesson = {
           markscheme: {
             levels: levels(6),
             principles: [
-              { kind: "skill", name: "Evaluation", statement: "Weigh competing readings by how well they explain the whole text." },
-              { kind: "technique", name: "Evidence-based defense", statement: "The strongest reading accounts for the most details." },
+              {
+                kind: "skill",
+                name: "Evaluation",
+                statement:
+                  "Weigh competing readings by how well they explain the whole text.",
+              },
+              {
+                kind: "technique",
+                name: "Evidence-based defense",
+                statement:
+                  "The strongest reading accounts for the most details.",
+              },
             ],
             steps: [
-              { reasoning: "States a clear thesis about which reading is strongest.", marks: 1, markCode: "AO3" },
-              { reasoning: "Provides evidence for the chosen reading (e.g., 'boot,' 'swastika,' 'vampire' for political; 'Daddy,' 'Achoo' for personal).", marks: 1, markCode: "AO2" },
-              { reasoning: "Addresses what competing readings explain but the chosen one also accounts for.", marks: 1, markCode: "AO3" },
-              { reasoning: "Acknowledges the poem's deliberate ambiguity — the strongest reading doesn't eliminate alternatives but explains their coexistence.", marks: 1, markCode: "AO4" },
-              { reasoning: "Explains how the poem's structure (villanelle-like repetition, escalating violence) supports the interpretation.", marks: 1, markCode: "AO2" },
-              { reasoning: "Concludes that the poem's power comes from refusing to separate personal trauma from historical oppression.", marks: 1, markCode: "AO4" },
+              {
+                reasoning:
+                  "States a clear thesis about which reading is strongest.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Provides evidence for the chosen reading (e.g., 'boot,' 'swastika,' 'vampire' for political; 'Daddy,' 'Achoo' for personal).",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Addresses what competing readings explain but the chosen one also accounts for.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Acknowledges the poem's deliberate ambiguity — the strongest reading doesn't eliminate alternatives but explains their coexistence.",
+                marks: 1,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Explains how the poem's structure (villanelle-like repetition, escalating violence) supports the interpretation.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Concludes that the poem's power comes from refusing to separate personal trauma from historical oppression.",
+                marks: 1,
+                markCode: "AO4",
+              },
             ],
-            finalAnswer: "The strongest reading treats 'Daddy' as both personal abuser and political oppressor — the poem's ambiguity is its meaning.",
-            commonErrors: ["Choosing a reading without addressing what alternatives explain."],
+            finalAnswer:
+              "The strongest reading treats 'Daddy' as both personal abuser and political oppressor — the poem's ambiguity is its meaning.",
+            commonErrors: [
+              "Choosing a reading without addressing what alternatives explain.",
+            ],
           },
         },
       ],

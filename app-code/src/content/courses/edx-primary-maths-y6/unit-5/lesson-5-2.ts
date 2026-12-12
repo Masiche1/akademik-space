@@ -37,6 +37,36 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore indices and order of operations as part of number theory and bidmas. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Powers of 2",
+                  columns: ["Power", "Value"],
+                  rows: [
+                    ["$2^1$", "2"],
+                    ["$2^2$", "4"],
+                    ["$2^3$", "8"],
+                    ["$2^4$", "16"],
+                    ["$2^5$", "32"],
+                    ["$2^6$", "64"],
+                    ["$2^7$", "128"],
+                  ],
+                },
+                {
+                  title: "BIDMAS order",
+                  columns: ["Step", "Operation"],
+                  rows: [
+                    ["1", "Brackets"],
+                    ["2", "Indices"],
+                    ["3", "Division and Multiplication"],
+                    ["4", "Addition and Subtraction"],
+                  ],
+                },
+              ],
+              caption:
+                "An index counts how many times a number is multiplied by itself.",
+            },
           },
           {
             heading: "How to succeed",
@@ -195,6 +225,52 @@ export const lesson52: Lesson = {
             finalAnswer: "225 cm²",
           },
         },
+        {
+          id: "edpm6-u5-l2c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows powers of 2. What is $2^8$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Powers of 2",
+                columns: ["Power", "Value"],
+                rows: [
+                  ["$2^5$", "32"],
+                  ["$2^6$", "64"],
+                  ["$2^7$", "128"],
+                ],
+              },
+            ],
+            caption: "Each step doubles the previous value.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$2^8$", answer: 256 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Indices",
+                statement:
+                  "Each increase in the power doubles the value: $2^8 = 2 \\times 128$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The table ends at $2^7 = 128$; doubling gives $2^8 = 256$.",
+                working: "256",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "256",
+            commonErrors: ["Adding 2 to 128 — powers of 2 multiply, not add."],
+          },
+        },
       ],
     },
     {
@@ -206,6 +282,36 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore indices and order of operations as part of number theory and bidmas. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Powers of 2",
+                  columns: ["Power", "Value"],
+                  rows: [
+                    ["$2^1$", "2"],
+                    ["$2^2$", "4"],
+                    ["$2^3$", "8"],
+                    ["$2^4$", "16"],
+                    ["$2^5$", "32"],
+                    ["$2^6$", "64"],
+                    ["$2^7$", "128"],
+                  ],
+                },
+                {
+                  title: "BIDMAS order",
+                  columns: ["Step", "Operation"],
+                  rows: [
+                    ["1", "Brackets"],
+                    ["2", "Indices"],
+                    ["3", "Division and Multiplication"],
+                    ["4", "Addition and Subtraction"],
+                  ],
+                },
+              ],
+              caption:
+                "An index counts how many times a number is multiplied by itself.",
+            },
           },
           {
             heading: "How to succeed",
@@ -367,6 +473,60 @@ export const lesson52: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It can calculate and sort automatically",
+          },
+        },
+        {
+          id: "edpm6-u5-l2c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the BIDMAS order. Which operations are done third?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "BIDMAS order",
+                columns: ["Step", "Operation"],
+                rows: [
+                  ["1", "Brackets"],
+                  ["2", "Indices"],
+                  ["3", "Division and Multiplication"],
+                  ["4", "Addition and Subtraction"],
+                ],
+              },
+            ],
+            caption: "Work down the steps in order.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Brackets" },
+              { id: "b", text: "Indices" },
+              { id: "c", text: "Division and Multiplication" },
+              { id: "d", text: "Addition and Subtraction" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "BIDMAS",
+                statement:
+                  "Brackets, Indices, Division/Multiplication, Addition/Subtraction.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Step 3 in the table is Division and Multiplication.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Division and Multiplication",
+            commonErrors: [
+              "Putting addition before multiplication — BIDMAS does × and ÷ first.",
+            ],
           },
         },
       ],

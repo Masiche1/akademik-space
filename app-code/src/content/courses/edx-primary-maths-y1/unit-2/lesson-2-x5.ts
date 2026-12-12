@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { fractionBarFigure, objectGroupsFigure } from "../figures.ts";
 
 export const exam25: Lesson = {
   id: "edpm1-u2-exam5",
@@ -342,6 +343,80 @@ export const exam25: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u2-x5-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows two groups of counters. How many counters are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 4, label: "group 1" },
+              { count: 4, label: "group 2" },
+            ],
+            perRow: 10,
+            caption: "Count all the counters.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Altogether", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Addition",
+                statement: "4 + 4 = 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Two groups of 4 make 8.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "8",
+          },
+        },
+        {
+          id: "edpm1-u2-x5-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 4 equal parts and 2 parts are shaded. What fraction of the bar is shaded?",
+          figure: fractionBarFigure({
+            parts: 4,
+            shaded: 2,
+            caption: "4 equal parts; 2 are shaded.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A quarter" },
+              { id: "b", text: "A half" },
+              { id: "c", text: "Three quarters" },
+              { id: "d", text: "One whole" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction of a shape",
+                statement: "2 shaded of 4 equal parts = a half.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "2 of 4 equal parts is half — shaded and unshaded are the same size.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** A half",
           },
         },
       ],

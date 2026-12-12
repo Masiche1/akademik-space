@@ -311,8 +311,7 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(b) A writer's deliberate choice of words.",
+            finalAnswer: "(b) A writer's deliberate choice of words.",
             commonErrors: [
               "Confusing diction with syntax (sentence structure).",
             ],
@@ -353,8 +352,7 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(b) Rapid pace and heightened tension.",
+            finalAnswer: "(b) Rapid pace and heightened tension.",
             commonErrors: [
               "Naming the technique without explaining its effect.",
             ],
@@ -501,8 +499,7 @@ export const lesson12: Lesson = {
               {
                 kind: "definition",
                 name: "Tone vs mood",
-                statement:
-                  "Tone = writer's attitude; mood = reader's feeling.",
+                statement: "Tone = writer's attitude; mood = reader's feeling.",
               },
             ],
             steps: [
@@ -527,9 +524,7 @@ export const lesson12: Lesson = {
             ],
             finalAnswer:
               "Tone is the writer's attitude; mood is the feeling created in the reader.",
-            commonErrors: [
-              "Using 'tone' and 'mood' interchangeably.",
-            ],
+            commonErrors: ["Using 'tone' and 'mood' interchangeably."],
           },
         },
         {
@@ -567,11 +562,8 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(a) Initial consonant sounds in nearby words.",
-            commonErrors: [
-              "Confusing alliteration with rhyme or assonance.",
-            ],
+            finalAnswer: "(a) Initial consonant sounds in nearby words.",
+            commonErrors: ["Confusing alliteration with rhyme or assonance."],
           },
         },
         {
@@ -830,8 +822,7 @@ export const lesson12: Lesson = {
           parts: [
             {
               label: "a",
-              prompt:
-                "Describe one key effect of first-person narration.",
+              prompt: "Describe one key effect of first-person narration.",
               marks: 3,
             },
             {

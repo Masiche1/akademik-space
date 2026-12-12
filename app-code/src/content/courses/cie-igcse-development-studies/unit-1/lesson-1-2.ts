@@ -314,7 +314,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "**(b)** Recurrent drought and poor soils.",
-            commonErrors: ["Confusing physical causes with economic or social causes."],
+            commonErrors: [
+              "Confusing physical causes with economic or social causes.",
+            ],
           },
         },
         {
@@ -348,7 +350,8 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "**(b)** Export prices fall relative to import prices.",
+            finalAnswer:
+              "**(b)** Export prices fall relative to import prices.",
             commonErrors: ["Reversing the direction of the price change."],
           },
         },
@@ -384,7 +387,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Human capital and productivity.",
-            commonErrors: ["Describing education and health as irrelevant to economic growth."],
+            commonErrors: [
+              "Describing education and health as irrelevant to economic growth.",
+            ],
           },
         },
         {
@@ -407,7 +412,8 @@ export const lesson12: Lesson = {
               {
                 kind: "context",
                 name: "Colonial legacy",
-                statement: "Colonial economies were organised around resource extraction and export.",
+                statement:
+                  "Colonial economies were organised around resource extraction and export.",
               },
             ],
             steps: [
@@ -419,7 +425,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "**(c)** Export-dependent economic structures.",
-            commonErrors: ["Treating colonialism as having no lasting economic effects."],
+            commonErrors: [
+              "Treating colonialism as having no lasting economic effects.",
+            ],
           },
         },
         {
@@ -433,7 +441,10 @@ export const lesson12: Lesson = {
               { id: "a", text: "Landlocked countries only" },
               { id: "b", text: "Rich countries that set global rules" },
               { id: "c", text: "Countries with no international trade" },
-              { id: "d", text: "Poor countries dependent on richer core countries" },
+              {
+                id: "d",
+                text: "Poor countries dependent on richer core countries",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -442,7 +453,8 @@ export const lesson12: Lesson = {
               {
                 kind: "definition",
                 name: "Periphery",
-                statement: "Poorer countries in a dependent relationship with richer core countries.",
+                statement:
+                  "Poorer countries in a dependent relationship with richer core countries.",
               },
             ],
             steps: [
@@ -453,8 +465,11 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "**(d)** Poor countries dependent on richer core countries.",
-            commonErrors: ["Confusing 'periphery' with geographical location rather than economic position."],
+            finalAnswer:
+              "**(d)** Poor countries dependent on richer core countries.",
+            commonErrors: [
+              "Confusing 'periphery' with geographical location rather than economic position.",
+            ],
           },
         },
         {
@@ -477,7 +492,8 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Governance",
-                statement: "Weak or corrupt governance diverts resources needed for development.",
+                statement:
+                  "Weak or corrupt governance diverts resources needed for development.",
               },
             ],
             steps: [
@@ -489,7 +505,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "**(c)** Diverting public resources from services.",
-            commonErrors: ["Claiming corruption has no effect on public service delivery."],
+            commonErrors: [
+              "Claiming corruption has no effect on public service delivery.",
+            ],
           },
         },
         {
@@ -524,7 +542,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "600000000 USD",
-            commonErrors: ["Multiplying the new price by quantity instead of finding the loss."],
+            commonErrors: [
+              "Multiplying the new price by quantity instead of finding the loss.",
+            ],
           },
         },
         {
@@ -541,7 +561,8 @@ export const lesson12: Lesson = {
               {
                 kind: "formula",
                 name: "Terms of trade index",
-                statement: "Terms of trade = (export price index ÷ import price index) × 100.",
+                statement:
+                  "Terms of trade = (export price index ÷ import price index) × 100.",
               },
             ],
             steps: [
@@ -594,7 +615,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "30%",
-            commonErrors: ["Forgetting to multiply by 100 when converting to a percentage."],
+            commonErrors: [
+              "Forgetting to multiply by 100 when converting to a percentage.",
+            ],
           },
         },
         {
@@ -629,7 +652,9 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "1.2 million people",
-            commonErrors: ["Using 2.4 instead of 0.024 as the decimal growth rate."],
+            commonErrors: [
+              "Using 2.4 instead of 0.024 as the decimal growth rate.",
+            ],
           },
         },
         {
@@ -639,7 +664,9 @@ export const lesson12: Lesson = {
           stem: "A country earns $65$% of export revenue from primary products. Total export revenue is $80$ billion. Calculate primary export earnings.",
           response: {
             type: "numeric",
-            parts: [{ label: "Primary export earnings", answer: 52, unit: "billion" }],
+            parts: [
+              { label: "Primary export earnings", answer: 52, unit: "billion" },
+            ],
           },
           markscheme: {
             principles: [
@@ -651,26 +678,25 @@ export const lesson12: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Convert $65$% to a decimal: $0.65$.",
+                reasoning: "Convert $65$% to a decimal: $0.65$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Set up the calculation: $80 \\times 0.65$.",
+                reasoning: "Set up the calculation: $80 \\times 0.65$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Calculate: $80 \\times 0.65 = 52$ billion.",
+                reasoning: "Calculate: $80 \\times 0.65 = 52$ billion.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "52 billion",
-            commonErrors: ["Calculating $65$% of $100$ instead of using total export revenue."],
+            commonErrors: [
+              "Calculating $65$% of $100$ instead of using total export revenue.",
+            ],
           },
         },
         {
@@ -746,7 +772,9 @@ export const lesson12: Lesson = {
             ],
             finalAnswer:
               "(a) Unequal trade, debt and dependence support external explanations. (b) Corruption, conflict and weak institutions show internal causes also matter.",
-            commonErrors: ["Arguing only external or only internal causes without weighing both."],
+            commonErrors: [
+              "Arguing only external or only internal causes without weighing both.",
+            ],
           },
         },
       ],

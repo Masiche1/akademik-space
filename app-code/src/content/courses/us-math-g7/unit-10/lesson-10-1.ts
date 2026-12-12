@@ -63,6 +63,21 @@ export const lesson101: Lesson = {
         ],
         workedExample: {
           problem: "Simplify $\\frac{1}{2}(6x + 4) - \\frac{1}{3}x$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplification steps",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["Distribute", "$3x + 2$"],
+                  ["Subtract", "$3x + 2 - \\frac{1}{3}x$"],
+                  ["Combine", "$\\frac{8}{3}x + 2$"],
+                ],
+              },
+            ],
+            caption: "Distribute, then combine like terms.",
+          },
           solution:
             "$3x + 2 - \\frac{1}{3}x = \\frac{9}{3}x - \\frac{1}{3}x + 2 = \\frac{8}{3}x + 2$.",
         },
@@ -255,6 +270,105 @@ export const lesson101: Lesson = {
             commonErrors: ["In (d), arithmetic error in evaluation."],
           },
         },
+        {
+          id: "m7-u10-rational-expressions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table tracks simplification steps. What is the final expression for $\\frac{1}{4}(8x - 12) + x$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplify",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["Distribute", "$2x - 3$"],
+                  ["Add $x$", "$3x - 3$"],
+                ],
+              },
+            ],
+            caption: "Distribute first, then combine like terms.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Coefficient of $x$", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Simplifying expressions",
+                statement: "Distribute then combine like terms.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$2x - 3 + x = 3x - 3$; coefficient of $x$ is $3$.",
+                working: "$3x - 3$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "$3$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$3x - 3$",
+            commonErrors: ["Forgetting to distribute to both terms."],
+          },
+        },
+        {
+          id: "m7-u10-rational-expressions-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which is the first step in simplifying $\\frac{1}{2}(6x + 4) - \\frac{1}{3}x$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Order of operations",
+                columns: ["Step", "Action"],
+                rows: [
+                  ["1", "Distribute $\\frac{1}{2}$"],
+                  ["2", "Combine like terms"],
+                  ["3", "Write final expression"],
+                ],
+              },
+            ],
+            caption: "Distribute before combining.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Distribute $\\frac{1}{2}$" },
+              { id: "b", text: "Combine all terms immediately" },
+              { id: "c", text: "Divide by $x$" },
+              { id: "d", text: "Add the fractions first" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Order of operations",
+                statement: "Distribute before combining like terms.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Distributing is the first step.",
+                working: "distribute",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Distribute $\\frac{1}{2}$",
+            commonErrors: ["Combining before distributing."],
+          },
+        },
       ],
     },
     {
@@ -286,6 +400,21 @@ export const lesson101: Lesson = {
         ],
         workedExample: {
           problem: "Solve $\\frac{1}{3}x - \\frac{1}{6} = \\frac{1}{2}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Clearing fractions",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Original", "$\\frac{1}{3}x - \\frac{1}{6} = \\frac{1}{2}$"],
+                  ["$\\times 6$", "$2x - 1 = 3$"],
+                  ["Solve", "$x = 2$"],
+                ],
+              },
+            ],
+            caption: "Multiply both sides by the LCD.",
+          },
           solution:
             "LCD = $6$: $6(\\frac{1}{3}x - \\frac{1}{6}) = 6(\\frac{1}{2})$ → $2x - 1 = 3$ → $2x = 4$ → $x = 2$.",
         },
@@ -477,6 +606,106 @@ export const lesson101: Lesson = {
             commonErrors: ["In (a), arithmetic error."],
           },
         },
+        {
+          id: "m7-u10-equations-rational-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Using the figure, solve $\\frac{1}{4}x + \\frac{1}{8} = \\frac{1}{2}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Clearing fractions",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Original", "$\\frac{1}{4}x + \\frac{1}{8} = \\frac{1}{2}$"],
+                  ["$\\times 8$", "$2x + 1 = 4$"],
+                  ["Solve", "$x = ?$"],
+                ],
+              },
+            ],
+            caption: "LCD is $8$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$x$", answer: 1.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Clearing fractions",
+                statement: "Multiply both sides by the LCD.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$2x + 1 = 4$ → $2x = 3$ → $x = 1.5$.",
+                working: "$x = 1.5$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $\\frac{1}{4}(1.5) + \\frac{1}{8} = 0.5$ ✓.",
+                working: "$1.5$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 1.5$",
+            commonErrors: ["Forgetting to multiply the constant term."],
+          },
+        },
+        {
+          id: "m7-u10-equations-rational-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "What is the LCD of $\\frac{1}{3}$, $\\frac{1}{6}$, and $\\frac{1}{2}$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Denominators",
+                columns: ["Fraction", "Denominator"],
+                rows: [
+                  ["$\\frac{1}{3}$", "$3$"],
+                  ["$\\frac{1}{6}$", "$6$"],
+                  ["$\\frac{1}{2}$", "$2$"],
+                ],
+              },
+            ],
+            caption: "LCD is the least common multiple.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$6$" },
+              { id: "b", text: "$12$" },
+              { id: "c", text: "$3$" },
+              { id: "d", text: "$18$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Least common denominator",
+                statement: "LCM of $3, 6, 2$ is $6$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "LCM of $2, 3, 6$ is $6$.",
+                working: "$6$",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $6$",
+            commonErrors: ["Multiplying all denominators."],
+          },
+        },
       ],
     },
     {
@@ -509,6 +738,21 @@ export const lesson101: Lesson = {
         workedExample: {
           problem:
             "Three circular gardens have radii $3, 4, 5$ m. Find the mean area.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Areas",
+                columns: ["Radius", "Area ($\\pi r^2$)"],
+                rows: [
+                  ["$3$", "$9\\pi$"],
+                  ["$4$", "$16\\pi$"],
+                  ["$5$", "$25\\pi$"],
+                ],
+              },
+            ],
+            caption: "Mean $= \\frac{9\\pi + 16\\pi + 25\\pi}{3}$.",
+          },
           solution:
             "Areas: $9\\pi, 16\\pi, 25\\pi$; mean = $\\frac{50\\pi}{3} \\approx 52.4$ m².",
         },
@@ -726,6 +970,107 @@ export const lesson101: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u10-geometry-statistics-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table lists circle areas. What is the mean area?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Circle areas",
+                columns: ["Radius", "Area"],
+                rows: [
+                  ["$2$", "$4\\pi$"],
+                  ["$3$", "$9\\pi$"],
+                  ["$4$", "$16\\pi$"],
+                ],
+              },
+            ],
+            caption: "Mean $= \\frac{4\\pi + 9\\pi + 16\\pi}{3}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Mean area", answer: 9.67 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Mean of areas",
+                statement: "$\\frac{29\\pi}{3} \\approx 9.67\\pi$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Mean $= \\frac{29\\pi}{3} \\approx 9.67$ (in units of $\\pi$).",
+                working: "9.67",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "9.67",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\frac{29\\pi}{3} \\approx 9.67\\pi$",
+            commonErrors: ["Averaging radii instead of areas."],
+          },
+        },
+        {
+          id: "m7-u10-geometry-statistics-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Why compute area before finding the mean in the figure?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pipeline",
+                columns: ["Step", "Operation"],
+                rows: [
+                  ["1", "Radius → Area ($\\pi r^2$)"],
+                  ["2", "Areas → Mean"],
+                ],
+              },
+            ],
+            caption: "Statistics apply to the derived quantity.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The question asks for mean area" },
+              { id: "b", text: "Areas are always smaller" },
+              { id: "c", text: "Radii cannot be averaged" },
+              { id: "d", text: "It makes the numbers integers" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Integrated problem solving",
+                statement: "Compute the requested quantity, then analyze it.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The target is mean area, so areas must be computed first.",
+                working: "mean area",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** The question asks for mean area",
+            commonErrors: ["Averaging the wrong quantity."],
+          },
+        },
       ],
     },
     {
@@ -762,6 +1107,20 @@ export const lesson101: Lesson = {
         workedExample: {
           problem:
             "If a circle's radius increases by $50\\%$, by what percent does its area increase?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Radius vs area",
+                columns: ["Radius", "Area factor"],
+                rows: [
+                  ["$r$", "$\\pi r^2$"],
+                  ["$1.5r$", "$\\pi(1.5r)^2 = 2.25\\pi r^2$"],
+                ],
+              },
+            ],
+            caption: "Area scales with the square of the radius.",
+          },
           solution:
             "New radius = $1.5r$; new area = $\\pi(1.5r)^2 = 2.25\\pi r^2$; increase = $125\\%$.",
         },
@@ -985,6 +1344,106 @@ export const lesson101: Lesson = {
             finalAnswer:
               "(a) $25\\%$ (b) $10\\%$ (c) $300\\%$ increase (d) $\\$151.20$",
             commonErrors: ["In (c), thinking volume doubles."],
+          },
+        },
+        {
+          id: "m7-u10-percent-geometry-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table compares a circle's radius and area. If the radius doubles, by what percent does the area increase?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Radius vs area",
+                columns: ["Radius", "Area"],
+                rows: [
+                  ["$r$", "$\\pi r^2$"],
+                  ["$2r$", "$\\pi(2r)^2 = 4\\pi r^2$"],
+                ],
+              },
+            ],
+            caption: "Area scales with the square.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Increase (%)", answer: 300 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Area scaling",
+                statement:
+                  "$(2r)^2 = 4r^2$, so area becomes $4\\times$ — a $300\\%$ increase.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "New area $= 4\\pi r^2$; increase $= 4 - 1 = 3 = 300\\%$.",
+                working: "300\\%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "300\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$300\\%$ increase",
+            commonErrors: ["Saying area doubles (100% increase)."],
+          },
+        },
+        {
+          id: "m7-u10-percent-geometry-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "A square's side increases by $20\\%$. Using the figure's scaling idea, what happens to its area?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Side vs area",
+                columns: ["Side", "Area factor"],
+                rows: [
+                  ["$s$", "$s^2$"],
+                  ["$1.2s$", "$(1.2s)^2 = 1.44s^2$"],
+                ],
+              },
+            ],
+            caption: "Area scales with the square of side length.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Increases by $20\\%$" },
+              { id: "b", text: "Increases by $44\\%$" },
+              { id: "c", text: "Increases by $40\\%$" },
+              { id: "d", text: "Stays the same" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Area scaling",
+                statement: "$(1.2)^2 = 1.44$, a $44\\%$ increase.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$1.44 - 1 = 0.44 = 44\\%$ increase.",
+                working: "44\\%",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Increases by $44\\%$",
+            commonErrors: ["Assuming area increases by the same $20\\%$."],
           },
         },
       ],

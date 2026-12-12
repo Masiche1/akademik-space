@@ -292,13 +292,19 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Aid that must be spent on donor-country goods" },
+              {
+                id: "a",
+                text: "Aid that must be spent on donor-country goods",
+              },
               { id: "b", text: "Money borrowed at interest and repaid later" },
               {
                 id: "c",
                 text: "Aid transferred free of charge with no repayment required",
               },
-              { id: "d", text: "Aid that requires the recipient to adopt policy changes" },
+              {
+                id: "d",
+                text: "Aid that requires the recipient to adopt policy changes",
+              },
             ],
             correctChoiceId: "c",
           },
@@ -318,7 +324,8 @@ export const lesson22: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(b) Aid transferred free of charge with no repayment required.",
+            finalAnswer:
+              "(b) Aid transferred free of charge with no repayment required.",
             commonErrors: [
               "Confusing a grant (no repayment) with a loan (repayable with interest).",
             ],
@@ -343,20 +350,20 @@ export const lesson22: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Divide debt interest by revenue: $15 / 60 = 0.25$.",
+                reasoning: "Divide debt interest by revenue: $15 / 60 = 0.25$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Convert to a percentage: $0.25 \\times 100 = 25$%.",
+                reasoning: "Convert to a percentage: $0.25 \\times 100 = 25$%.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "25%",
-            commonErrors: ["Forgetting to multiply by 100 when converting to a percentage."],
+            commonErrors: [
+              "Forgetting to multiply by 100 when converting to a percentage.",
+            ],
           },
         },
         {
@@ -405,8 +412,14 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Repaying debts using food aid" },
               { id: "b", text: "Borrowing more money to repay old debts" },
-              { id: "c", text: "Requiring richer countries to take out new loans" },
-              { id: "d", text: "Cancellation or reduction of a country's debts" },
+              {
+                id: "c",
+                text: "Requiring richer countries to take out new loans",
+              },
+              {
+                id: "d",
+                text: "Cancellation or reduction of a country's debts",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -439,7 +452,13 @@ export const lesson22: Lesson = {
           stem: "A country receives $500$ million in aid. Its government allocates $40$% to health and $25$% to education. Calculate the amount allocated to education.",
           response: {
             type: "numeric",
-            parts: [{ label: "Education allocation", answer: 125, unit: "million USD" }],
+            parts: [
+              {
+                label: "Education allocation",
+                answer: 125,
+                unit: "million USD",
+              },
+            ],
           },
           markscheme: {
             principles: [
@@ -626,9 +645,7 @@ export const lesson22: Lesson = {
             ],
             finalAnswer:
               "(b) Food, medicine or equipment donated rather than money.",
-            commonErrors: [
-              "Confusing in-kind aid (goods) with cash grants.",
-            ],
+            commonErrors: ["Confusing in-kind aid (goods) with cash grants."],
           },
         },
         {
@@ -668,9 +685,7 @@ export const lesson22: Lesson = {
             ],
             finalAnswer:
               "Corruption/embezzlement, unsuitable tied or conditional projects, and aid dependence undermining local production.",
-            commonErrors: [
-              "Only giving one reason when two are required.",
-            ],
+            commonErrors: ["Only giving one reason when two are required."],
           },
         },
         {
@@ -726,12 +741,14 @@ export const lesson22: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Give two ways in which aid can harm a developing country.",
+              prompt:
+                "Give two ways in which aid can harm a developing country.",
               marks: 3,
             },
             {
               label: "b",
-              prompt: "Evaluate the overall claim that aid does more harm than good.",
+              prompt:
+                "Evaluate the overall claim that aid does more harm than good.",
               marks: 3,
             },
           ],

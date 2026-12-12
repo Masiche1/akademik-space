@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "mla3-u2",
   code: "2",
   title: "Productive Skills: Speaking and Writing",
-  description: "Discuss experiences and opinions, give short presentations, write recounts, instructions and informal emails with greater accuracy.",
+  description:
+    "Discuss experiences and opinions, give short presentations, write recounts, instructions and informal emails with greater accuracy.",
   lessons: [lesson21, lesson22, lesson23],
 };

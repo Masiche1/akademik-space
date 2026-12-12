@@ -254,7 +254,10 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "what a child cannot do at any age" },
               { id: "b", text: "what a child can do independently" },
-              { id: "c", text: "what a child can do with guidance but not yet alone" },
+              {
+                id: "c",
+                text: "what a child can do with guidance but not yet alone",
+              },
               { id: "d", text: "the child's chronological age" },
             ],
             correctChoiceId: "c",
@@ -290,7 +293,10 @@ export const lesson33: Lesson = {
               { id: "a", text: "punishment for wrong answers" },
               { id: "b", text: "permanent help from a teacher" },
               { id: "c", text: "learning through imitation only" },
-              { id: "d", text: "support that is gradually reduced as the child masters a skill" },
+              {
+                id: "d",
+                text: "support that is gradually reduced as the child masters a skill",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -323,7 +329,10 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "the child's peers only" },
-              { id: "b", text: "anyone who knows more than the child and can guide learning" },
+              {
+                id: "b",
+                text: "anyone who knows more than the child and can guide learning",
+              },
               { id: "c", text: "only the child's parents" },
               { id: "d", text: "only teachers" },
             ],
@@ -358,9 +367,18 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They are identical theories" },
-              { id: "b", text: "Vygotsky studied only adults; Piaget only children" },
-              { id: "c", text: "Vygotsky emphasised social interaction; Piaget emphasised individual construction" },
-              { id: "d", text: "Vygotsky rejected all stages; Piaget accepted them" },
+              {
+                id: "b",
+                text: "Vygotsky studied only adults; Piaget only children",
+              },
+              {
+                id: "c",
+                text: "Vygotsky emphasised social interaction; Piaget emphasised individual construction",
+              },
+              {
+                id: "d",
+                text: "Vygotsky rejected all stages; Piaget accepted them",
+              },
             ],
             correctChoiceId: "c",
           },
@@ -920,7 +938,10 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "a stage of formal operational thought" },
               { id: "b", text: "the identity crisis only" },
-              { id: "c", text: "the period of hormonal changes leading to physical and sexual maturation" },
+              {
+                id: "c",
+                text: "the period of hormonal changes leading to physical and sexual maturation",
+              },
               { id: "d", text: "a type of social learning" },
             ],
             correctChoiceId: "c",
@@ -953,7 +974,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "breast development, voice deepening and body hair" },
+              {
+                id: "a",
+                text: "breast development, voice deepening and body hair",
+              },
               { id: "b", text: "abstract reasoning" },
               { id: "c", text: "conservation" },
               { id: "d", text: "object permanence" },
@@ -990,7 +1014,10 @@ export const lesson33: Lesson = {
               { id: "a", text: "Risk-taking is purely learned behaviour" },
               { id: "b", text: "Peer pressure is the only cause" },
               { id: "c", text: "Adolescents lack all reasoning ability" },
-              { id: "d", text: "The emotional/reward brain develops before the prefrontal cortex that controls impulses" },
+              {
+                id: "d",
+                text: "The emotional/reward brain develops before the prefrontal cortex that controls impulses",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1009,8 +1036,7 @@ export const lesson33: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Reward system matures before impulse control",
+            finalAnswer: "**(d)** Reward system matures before impulse control",
             commonErrors: ["Saying adolescents cannot reason."],
           },
         },
@@ -1024,7 +1050,10 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "conflict with parents only" },
               { id: "b", text: "a Piagetian stage" },
-              { id: "c", text: "the struggle to develop a stable sense of self and values" },
+              {
+                id: "c",
+                text: "the struggle to develop a stable sense of self and values",
+              },
               { id: "d", text: "a mental illness" },
             ],
             correctChoiceId: "c",
@@ -1044,8 +1073,7 @@ export const lesson33: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Struggle to form a stable sense of self",
+            finalAnswer: "**(c)** Struggle to form a stable sense of self",
             commonErrors: ["Confusing with mental illness."],
           },
         },
@@ -1059,7 +1087,10 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "remembering facts" },
               { id: "b", text: "physical growth" },
-              { id: "c", text: "thinking about one's own thinking and learning strategies" },
+              {
+                id: "c",
+                text: "thinking about one's own thinking and learning strategies",
+              },
               { id: "d", text: "copying peers" },
             ],
             correctChoiceId: "c",
@@ -1084,8 +1115,7 @@ export const lesson33: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(c)** Thinking about one's own thinking",
+            finalAnswer: "**(c)** Thinking about one's own thinking",
             commonErrors: ["Confusing with memory."],
           },
         },
@@ -1205,7 +1235,11 @@ export const lesson33: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Answer = 25 percentage points.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Answer = 25 percentage points.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "25 percentage points",
           },
@@ -1221,7 +1255,8 @@ export const lesson33: Lesson = {
               {
                 kind: "definition",
                 name: "Adolescence",
-                statement: "Transition period of physical/cognitive/social change.",
+                statement:
+                  "Transition period of physical/cognitive/social change.",
               },
             ],
             steps: [
@@ -1262,7 +1297,8 @@ export const lesson33: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Prefrontal cortex (impulse control) matures ~mid-20s.",
+                reasoning:
+                  "Prefrontal cortex (impulse control) matures ~mid-20s.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1312,7 +1348,8 @@ export const lesson33: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Growth spurt/secondary sexual characteristics/voice change.",
+                reasoning:
+                  "Growth spurt/secondary sexual characteristics/voice change.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1336,7 +1373,8 @@ export const lesson33: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Peer group central/identity formation/emotional volatility.",
+                reasoning:
+                  "Peer group central/identity formation/emotional volatility.",
                 marks: 1,
                 markCode: "AO1",
               },

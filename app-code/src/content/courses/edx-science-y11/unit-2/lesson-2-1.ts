@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "esc11-u2-lesson-2-1",
@@ -35,10 +36,35 @@ export const lesson21: Lesson = {
           {
             heading: "The mole concept",
             body: "**Mole** bridges particle count and mass: moles = mass ÷ molar mass (Mr). Molar mass = sum of relative atomic masses (H₂O = 18, CO₂ = 44, NaCl = 58.5). **Avogadro's number** = 6.02×10²³ particles per mole — same for atoms, molecules, ions.\n\n**Concentration** = moles ÷ volume (mol/dm³); rearrange for moles or volume. **Titrations**: moles acid = moles base at endpoint (for 1:1 reactions) → find unknown concentration. Indicator shows endpoint.",
+            figure: acctTable(
+              ["Quantity", "Formula", "Example"],
+              [
+                ["Amount (mol)", "$n = \\dfrac{mass}{M_r}$", "18 g H₂O ÷ 18 = 1 mol"],
+                ["Concentration", "$c = \\dfrac{n}{V}$  (mol/dm³)", "1 mol in 0.5 dm³ → 2 mol/dm³"],
+                ["Gas volume (RTP)", "$n = \\dfrac{V}{24}$", "48 dm³ ÷ 24 = 2 mol"],
+                ["Particles", "$N = n \\times 6.02 \\times 10^{23}$", "1 mol = Avogadro's number"],
+              ],
+              {
+                caption:
+                  "The mole links mass, volume, concentration and particle count.",
+              },
+            ),
           },
           {
             heading: "Gas volumes and formulae",
             body: "**Gas molar volume**: at RTP (room temp & pressure) 1 mole gas = 24 dm³. Moles = volume ÷ 24. Ideal gas: PV = nRT (advanced).\n\n**Empirical formula**: simplest whole-number ratio of atoms — from % composition or masses. **Molecular formula**: actual atom counts — empirical × n where n = Mr ÷ empirical Mr. **Reacting masses**: use balanced equation ratios + Mr to predict masses — e.g., 2H₂ + O₂ → 2H₂O means 4g H₂ + 32g O₂ → 36g H₂O.",
+            figure: acctTable(
+              ["Formula type", "How to find it", "Example"],
+              [
+                ["Empirical", "Simplest whole-number ratio from % or masses", "CH₂O for glucose data"],
+                ["Molecular", "Empirical × n, where $n = \\frac{M_r}{M_{r\\,empirical}}$", "C₆H₁₂O₆ = CH₂O × 6"],
+                ["Structural", "Shows atom arrangement", "CH₃CH₂OH vs CH₃OCH₃"],
+              ],
+              {
+                caption:
+                  "Empirical gives the ratio; molecular gives the actual atom counts.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -49,6 +75,18 @@ export const lesson21: Lesson = {
           problem:
             "What mass of CO₂ is produced from 12 g of carbon (Mr C=12, CO₂=44)?",
           solution: "C + O₂ → CO₂; 12g C = 1 mol → 1 mol CO₂ = 44 g.",
+          figure: acctTable(
+            ["Species", "Mass (g)", "Mᵣ", "Moles"],
+            [
+              ["C", "12", "12", "1"],
+              ["O₂", "32", "32", "1"],
+              ["CO₂", "44", "44", "1"],
+            ],
+            {
+              caption:
+                "C + O₂ → CO₂: 1 mol of each species — 12 g C makes 44 g CO₂.",
+            },
+          ),
         },
       },
       questions: [
@@ -81,6 +119,17 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "How many moles are in 0.5 dm³ of 2.0 mol/dm³ NaOH?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Concentration c", "2.0 mol/dm³"],
+              ["Volume V", "0.5 dm³"],
+              ["n = c × V", "? mol"],
+            ],
+            {
+              caption: "Concentration × volume gives amount in moles.",
+            },
+          ),
           response: { type: "numeric", parts: [{ label: "Moles", answer: 1 }] },
           markscheme: {
             principles: [
@@ -182,10 +231,39 @@ export const lesson21: Lesson = {
           {
             heading: "Hydrocarbons and series",
             body: "**Hydrocarbons**: contain only C and H. **Alkanes** (single bonds, CₙH₂ₙ₊₂): methane, ethane, propane — saturated, unreactive, fuels. **Alkenes** (double bond, CₙH₂ₙ): ethene, propene — unsaturated, reactive (test: decolourise bromine water).\n\n**Functional groups**: -OH alcohols (ethanol — fermentation/fermentation), -COOH carboxylic acids (ethanoic acid — vinegar), ester (-COO- — fruity smells), halogenoalkanes. **Polymers**: addition polymers (polyethene — monomers join, no byproduct), condensation polymers (nylon, polyester — join with water loss).",
+            figure: acctTable(
+              ["Series", "General formula", "Example", "Key feature"],
+              [
+                ["Alkanes", "CₙH₂ₙ₊₂", "Methane CH₄", "Saturated — single bonds only"],
+                ["Alkenes", "CₙH₂ₙ", "Ethene C₂H₄", "Unsaturated — C=C double bond"],
+                ["Alcohols", "CₙH₂ₙ₊₁OH", "Ethanol C₂H₅OH", "–OH functional group"],
+                ["Carboxylic acids", "CₙH₂ₙ₊₁COOH", "Ethanoic acid", "–COOH group — vinegar"],
+                ["Esters", "CₙH₂ₙ₊₁COOCₘH₂ₘ₊₁", "Ethyl ethanoate", "Fruity smells — flavourings"],
+              ],
+              {
+                caption:
+                  "Homologous series differ by CH₂; functional groups define the series.",
+              },
+            ),
           },
           {
             heading: "Organic reactions",
             body: "**Cracking**: long alkanes → shorter alkanes + alkenes (heat/catalyst — makes petrol + plastics feedstock). **Combustion**: complete → CO₂ + H₂O; incomplete → CO + soot (carbon). **Addition**: alkenes + Br₂/H₂ across double bond. **Fermentation**: glucose → ethanol + CO₂ (yeast, 30-40°C). **Esterification**: carboxylic acid + alcohol → ester + water.\n\n**Uses**: ethanol fuel/solvent, esters flavourings/fragrances, polymers packaging/textiles. Crude oil → fractional distillation separates by boiling point.",
+            figure: acctTable(
+              ["Reaction", "Word equation", "Industrial use"],
+              [
+                ["Cracking", "Long alkane → short alkane + alkene", "Petrol + plastics feedstock"],
+                ["Combustion (complete)", "Fuel + O₂ → CO₂ + H₂O", "Engines, heating"],
+                ["Combustion (incomplete)", "Fuel + limited O₂ → CO + soot", "Dangerous — CO poisoning"],
+                ["Addition", "Alkene + Br₂ → dibromoalkane", "Testing for unsaturation"],
+                ["Fermentation", "Glucose → ethanol + CO₂", "Alcohol, bread"],
+                ["Esterification", "Acid + alcohol → ester + water", "Flavourings, fragrances"],
+              ],
+              {
+                caption:
+                  "Key organic reactions — note incomplete combustion produces toxic CO.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -203,6 +281,18 @@ export const lesson21: Lesson = {
           problem: "Ethene (C₂H₄) + bromine water. What happens?",
           solution:
             "Bromine water decolourises — addition across C=C → 1,2-dibromoethane.",
+          figure: acctTable(
+            ["Substance", "Role", "Observation"],
+            [
+              ["Ethene C₂H₄", "Unsaturated reactant", "Decolourises orange bromine water"],
+              ["Br₂ (bromine water)", "Test reagent", "Orange → colourless"],
+              ["1,2-dibromoethane", "Product", "Forms by addition across C=C"],
+            ],
+            {
+              caption:
+                "The bromine test: alkenes decolourise bromine water, alkanes do not.",
+            },
+          ),
         },
       },
       questions: [
@@ -241,6 +331,17 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Why does an alkene decolourise bromine water but an alkane doesn't?",
+          figure: acctTable(
+            ["Hydrocarbon", "Bonding", "Bromine water result"],
+            [
+              ["Alkene (C=C)", "Unsaturated — double bond", "Decolourised — Br₂ adds across C=C"],
+              ["Alkane (C–C)", "Saturated — single bonds", "Stays orange — no reaction"],
+            ],
+            {
+              caption:
+                "Only unsaturated hydrocarbons react with bromine water.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -381,10 +482,49 @@ export const lesson21: Lesson = {
           {
             heading: "Metal properties and reactions",
             body: "**Reactivity**: K most reactive → Au least. **Extraction**: electrolysis (K-Na-Ca), carbon reduction (Zn-Fe), native/heat (Cu-Ag-Au). **Reactions**: metal + acid → salt + H₂ (above H only); metal + oxygen → oxide; metal carbonate + acid → salt + CO₂ + water.\n\n**Qualitative analysis**: flame tests (Li crimson, Na yellow, K lilac, Ca brick-red, Cu blue-green); precipitation (Cl⁻ + AgNO₃ → white AgCl; SO₄²⁻ + BaCl₂ → white BaSO₄; OH⁻ + Fe³⁺ → brown precipitate).",
+            figure: compareTables(
+              {
+                title: "Flame tests",
+                columns: ["Ion", "Flame colour"],
+                rows: [
+                  ["Li⁺", "Crimson"],
+                  ["Na⁺", "Yellow"],
+                  ["K⁺", "Lilac"],
+                  ["Ca²⁺", "Brick-red"],
+                  ["Cu²⁺", "Blue-green"],
+                ],
+              },
+              {
+                title: "Precipitation tests",
+                columns: ["Ion", "Reagent", "Result"],
+                rows: [
+                  ["Cl⁻", "AgNO₃", "White AgCl — dissolves in ammonia"],
+                  ["Br⁻", "AgNO₃", "Cream AgBr"],
+                  ["I⁻", "AgNO₃", "Yellow AgI"],
+                  ["SO₄²⁻", "BaCl₂", "White BaSO₄"],
+                  ["Fe³⁺ + OH⁻", "NaOH", "Brown Fe(OH)₃"],
+                ],
+              },
+              {
+                caption:
+                  "Qualitative tests identify ions by colour — flame for metals, precipitation for anions.",
+              },
+            ),
           },
           {
             heading: "Energetics and equilibrium",
             body: "**Exothermic**: releases heat (ΔH negative) — combustion, respiration, neutralisation. **Endothermic**: absorbs heat (ΔH positive) — photosynthesis, thermal decomposition. **Energy profile**: activation energy peak; catalysts lower it.\n\n**Bond energies**: breaking bonds absorbs energy, forming releases — net = reaction enthalpy. **Industrial equilibrium**: Haber (N₂+3H₂⇌2NH₃ — compromise temp), Contact (SO₂+½O₂⇌SO₃). Le Chatelier already covered Y10 — apply to industrial conditions.",
+            figure: acctTable(
+              ["Type", "ΔH sign", "Heat flow", "Examples"],
+              [
+                ["Exothermic", "ΔH < 0", "Released to surroundings", "Combustion, respiration, neutralisation"],
+                ["Endothermic", "ΔH > 0", "Absorbed from surroundings", "Photosynthesis, thermal decomposition"],
+              ],
+              {
+                caption:
+                  "Energy profiles: exothermic reactions fall in energy; endothermic rise.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -401,6 +541,18 @@ export const lesson21: Lesson = {
         workedExample: {
           problem: "A reaction releases 50 kJ heat. Exo or endothermic?",
           solution: "Exothermic — heat released to surroundings (ΔH = −50 kJ).",
+          figure: acctTable(
+            ["Quantity", "Energy (kJ)"],
+            [
+              ["Reactants", "200"],
+              ["Products", "150"],
+              ["ΔH = products − reactants", "−50"],
+            ],
+            {
+              caption:
+                "Products sit lower than reactants — the 50 kJ released heats the surroundings.",
+            },
+          ),
         },
       },
       questions: [
@@ -574,6 +726,100 @@ export const lesson21: Lesson = {
             finalAnswer:
               "(a) blue ppt, Cu²⁺+2OH⁻→Cu(OH)₂ (b) blue colour + NH₃ test (c) NH₃ dissolves it",
             commonErrors: ["Wrong colour.", "No confirmation."],
+          },
+        },
+        {
+          id: "esc11-u2-analysis-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table gives bond energies for the reaction CH₄ + 2O₂ → CO₂ + 2H₂O. Use the table to calculate the energy change.",
+          figure: acctTable(
+            ["Bonds broken", "Energy each (kJ/mol)", "Bonds formed", "Energy each (kJ/mol)"],
+            [
+              ["4 × C–H", "400", "2 × C=O", "800"],
+              ["2 × O=O", "500", "4 × O–H", "460"],
+            ],
+            {
+              caption:
+                "Bond energies: breaking absorbs energy, forming releases it — ΔH = broken − formed.",
+            },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "Calculate the total energy needed to break all bonds.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the total energy released forming all bonds.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Calculate ΔH (broken − formed).",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "State the magnitude of energy released per mole of reaction.",
+              marks: 1,
+            },
+          ],
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 2600, unit: "kJ/mol" },
+              { label: "b", answer: 3440, unit: "kJ/mol" },
+              { label: "c", answer: -840, unit: "kJ/mol" },
+              { label: "d", answer: 840, unit: "kJ/mol" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Bond energies",
+                statement: "ΔH = energy to break − energy released forming.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Broken = 4×400 + 2×500 = 1600 + 1000 = 2600 kJ/mol.",
+                working: "4\\times400+2\\times500 = 2600",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Formed = 2×800 + 4×460 = 1600 + 1840 = 3440 kJ/mol.",
+                working: "2\\times800+4\\times460 = 3440",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "ΔH = 2600 − 3440 = −840 kJ/mol.",
+                working: "2600-3440 = -840",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Magnitude = 840 kJ/mol released (exothermic).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 2600 (b) 3440 (c) −840 kJ/mol (d) 840 kJ/mol released",
+            commonErrors: [
+              "Adding instead of subtracting for ΔH.",
+              "Sign error — negative = exothermic.",
+            ],
           },
         },
       ],

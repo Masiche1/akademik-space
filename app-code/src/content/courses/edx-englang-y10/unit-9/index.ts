@@ -8,6 +8,7 @@ export const unit9: Unit = {
   code: "9",
   number: 9,
   title: "Structure: Chronology, Flashback and Juxtaposition",
-  description: "Structure: Chronology, Flashback and Juxtaposition; Narrative Voice and Tone; Integrating Analysis and Evaluating Effect.",
+  description:
+    "Structure: Chronology, Flashback and Juxtaposition; Narrative Voice and Tone; Integrating Analysis and Evaluating Effect.",
   lessons: [lesson91, lesson92, lesson93],
 };

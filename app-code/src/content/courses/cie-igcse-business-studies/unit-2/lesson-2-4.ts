@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson264: Lesson = {
   id: "cieibs-u2-lesson-2-4",
@@ -43,10 +44,57 @@ export const lesson264: Lesson = {
           {
             heading: "Government tools",
             body: "Taxation: income tax, corporation tax, VAT — raises revenue, affects behaviour. Subsidies: support specific industries. Regulation: health/safety, employment, environmental rules. Competition policy: prevent monopolies.",
+            figure: acctTable(
+              ["Tool", "How it works", "Effect on business"],
+              [
+                [
+                  "Taxation",
+                  "Take a share of income/profit",
+                  "Raises costs, changes behaviour",
+                ],
+                [
+                  "Subsidies",
+                  "Pay firms to support industry",
+                  "Lowers costs, encourages activity",
+                ],
+                [
+                  "Regulation",
+                  "Set rules firms must follow",
+                  "Compliance costs, level playing field",
+                ],
+                [
+                  "Competition policy",
+                  "Stop monopolies forming",
+                  "Protects consumers, limits dominance",
+                ],
+              ],
+              { title: "Government influence — the toolkit" },
+            ),
           },
           {
             heading: "Impact on business",
             body: "Government policies create opportunities (subsidies, infrastructure) and constraints (taxes, regulations). Businesses must comply with legal requirements.",
+            figure: compareTables(
+              {
+                title: "Opportunities from government",
+                columns: ["Policy", "Benefit"],
+                rows: [
+                  ["Subsidy", "Lower costs, encouraged investment"],
+                  ["Infrastructure", "Better roads, broadband"],
+                  ["Training grants", "Skilled workforce"],
+                ],
+              },
+              {
+                title: "Constraints from government",
+                columns: ["Policy", "Cost"],
+                rows: [
+                  ["Corporation tax", "Less profit retained"],
+                  ["Regulation", "Compliance costs"],
+                  ["Employment law", "Restrictions on firing"],
+                ],
+              },
+              { caption: "Government is both helper and hurdle." },
+            ),
           },
         ],
         keyFormulas: [
@@ -58,6 +106,25 @@ export const lesson264: Lesson = {
           problem: "How does a minimum wage affect a restaurant business?",
           solution:
             "Increases labour costs but may improve employee retention/motivation. Business must comply with legal requirement.",
+          figure: compareTables(
+            {
+              title: "Costs",
+              columns: ["Effect", "Detail"],
+              rows: [
+                ["Wage bill", "Higher — every hour costs more"],
+                ["Compliance", "Must pay at least the minimum"],
+              ],
+            },
+            {
+              title: "Possible benefits",
+              columns: ["Effect", "Detail"],
+              rows: [
+                ["Retention", "Staff stay longer — less hiring"],
+                ["Motivation", "Fairer pay → better service"],
+              ],
+            },
+            { caption: "A legal constraint that may also help the business." },
+          ),
         },
       },
       questions: [
@@ -679,6 +746,67 @@ export const lesson264: Lesson = {
               },
             ],
             finalAnswer: "Government tools and impact evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u2-gov-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The government wants to reduce carbon emissions from delivery vans. It announces: a tax on diesel fuel; grants for firms buying electric vans; and new rules banning old vans from city centres. Using the figure, classify each measure and predict which most directly cuts emissions.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Measure", "Government tool", "How it works"],
+            [
+              [
+                "Diesel fuel tax",
+                "Fiscal — taxation",
+                "Raises cost of polluting fuel",
+              ],
+              ["EV grants", "Fiscal — subsidy", "Lowers cost of clean vans"],
+              ["City-centre ban", "Legal — regulation", "Forces fleet renewal"],
+            ],
+            { title: "Government toolkit" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Government tools",
+                statement:
+                  "Fiscal (taxes, subsidies), legal (regulation), monetary.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Diesel tax is fiscal policy — taxation makes polluting fuel more expensive, discouraging its use.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "EV grants are also fiscal — subsidies make clean vans cheaper to buy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The city-centre ban is legal/regulatory — it prohibits old vans regardless of cost.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The ban most directly cuts emissions — it is enforceable and immediate; taxes and grants only incentivise change gradually.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Tax+grants = fiscal, ban = legal; the ban is most direct since it compels rather than incentivises.",
+            commonErrors: [
+              "Calling the tax 'regulation' — it is fiscal policy.",
+            ],
           },
         },
       ],

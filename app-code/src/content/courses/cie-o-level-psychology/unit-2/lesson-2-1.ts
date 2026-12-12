@@ -305,8 +305,14 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "erase information from short-term memory" },
               { id: "b", text: "move information into sensory memory" },
-              { id: "c", text: "transfer information from short-term to long-term memory" },
-              { id: "d", text: "encode information permanently without practice" },
+              {
+                id: "c",
+                text: "transfer information from short-term to long-term memory",
+              },
+              {
+                id: "d",
+                text: "encode information permanently without practice",
+              },
             ],
             correctChoiceId: "c",
           },
@@ -325,8 +331,7 @@ export const lesson21: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Transfer STM to long-term memory",
+            finalAnswer: "**(c)** Transfer STM to long-term memory",
             commonErrors: ["Saying it builds sensory memory."],
           },
         },
@@ -426,7 +431,11 @@ export const lesson21: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Answer = 8 times longer.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Answer = 8 times longer.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "8",
           },
@@ -515,7 +524,11 @@ export const lesson21: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Answer = 30 percentage points.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Answer = 30 percentage points.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "30 percentage points",
           },
@@ -621,7 +634,12 @@ export const lesson21: Lesson = {
                 markCode: "AO1",
               },
               { part: "b", reasoning: "7±2 items.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "~20-30 seconds.", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning: "~20-30 seconds.",
+                marks: 1,
+                markCode: "AO2",
+              },
               {
                 part: "c",
                 reasoning: "Auditory sensory memory ~3-4 s.",
@@ -924,7 +942,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "memories fade with time" },
-              { id: "b", text: "new learning disrupts recall of older material" },
+              {
+                id: "b",
+                text: "new learning disrupts recall of older material",
+              },
               { id: "c", text: "old learning disrupts recall of new material" },
               { id: "d", text: "information is repressed" },
             ],
@@ -945,8 +966,7 @@ export const lesson21: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** New learning disrupts older material",
+            finalAnswer: "**(b)** New learning disrupts older material",
             commonErrors: ["Reversing with proactive interference."],
           },
         },
@@ -958,10 +978,19 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Proactive — the older Spanish disrupts new French" },
-              { id: "b", text: "Retrieval failure — information cannot be accessed" },
+              {
+                id: "a",
+                text: "Proactive — the older Spanish disrupts new French",
+              },
+              {
+                id: "b",
+                text: "Retrieval failure — information cannot be accessed",
+              },
               { id: "c", text: "Decay — memories simply faded" },
-              { id: "d", text: "Retroactive — the newer French learning disrupts older Spanish recall" },
+              {
+                id: "d",
+                text: "Retroactive — the newer French learning disrupts older Spanish recall",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -985,8 +1014,7 @@ export const lesson21: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "**(d)** Retroactive — French disrupts Spanish recall",
+            finalAnswer: "**(d)** Retroactive — French disrupts Spanish recall",
             commonErrors: ["Mixing up proactive and retroactive."],
           },
         },
@@ -1000,7 +1028,10 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "sensory overload" },
               { id: "b", text: "decay — the memory has been lost forever" },
-              { id: "c", text: "retrieval failure — information is stored but temporarily inaccessible" },
+              {
+                id: "c",
+                text: "retrieval failure — information is stored but temporarily inaccessible",
+              },
               { id: "d", text: "proactive interference" },
             ],
             correctChoiceId: "c",
@@ -1020,8 +1051,7 @@ export const lesson21: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Retrieval failure — stored but inaccessible",
+            finalAnswer: "**(c)** Retrieval failure — stored but inaccessible",
             commonErrors: ["Saying the memory is lost."],
           },
         },
@@ -1048,7 +1078,11 @@ export const lesson21: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Answer = 25 percentage points.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Answer = 25 percentage points.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "25 percentage points",
           },
@@ -1255,7 +1289,12 @@ export const lesson21: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { part: "c", reasoning: "Clear contrast.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Clear contrast.",
+                marks: 1,
+                markCode: "AO2",
+              },
               {
                 part: "d",
                 reasoning: "Any two methods.",

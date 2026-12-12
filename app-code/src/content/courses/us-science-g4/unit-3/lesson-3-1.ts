@@ -33,11 +33,15 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Cell", statement: "Cells -> tissues -> organs -> systems -> organism." },
+          {
+            name: "Cell",
+            statement: "Cells -> tissues -> organs -> systems -> organism.",
+          },
         ],
         workedExample: {
           problem: "Why can't you see cells with your eyes?",
-          solution: "Cells are **microscopic** — too small to see without a microscope.",
+          solution:
+            "Cells are **microscopic** — too small to see without a microscope.",
         },
       },
       questions: [
@@ -47,47 +51,45 @@ export const lesson31: Lesson = {
           totalMarks: 1,
           stem: "A 'cell' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a tissue"
-                    },
-                    {
-                              "id": "b",
-                              "text": "the basic unit of life"
-                    },
-                    {
-                              "id": "c",
-                              "text": "an organ"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a system"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a tissue",
+              },
+              {
+                id: "b",
+                text: "the basic unit of life",
+              },
+              {
+                id: "c",
+                text: "an organ",
+              },
+              {
+                id: "d",
+                text: "a system",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Cell = basic unit."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Cell = basic unit.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "the basic unit of life",
-          "commonErrors": [
-                    "Confuses with larger structures."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Cell = basic unit.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Cell = basic unit.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "the basic unit of life",
+            commonErrors: ["Confuses with larger structures."],
+          },
         },
         {
           id: "sci4-u3-cell-basics-q2",
@@ -95,47 +97,45 @@ export const lesson31: Lesson = {
           totalMarks: 1,
           stem: "The 'nucleus' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "the boundary"
-                    },
-                    {
-                              "id": "b",
-                              "text": "the control center"
-                    },
-                    {
-                              "id": "c",
-                              "text": "the fluid"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the wall"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "the boundary",
+              },
+              {
+                id: "b",
+                text: "the control center",
+              },
+              {
+                id: "c",
+                text: "the fluid",
+              },
+              {
+                id: "d",
+                text: "the wall",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Nucleus = control center."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Nucleus = control center.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "the control center",
-          "commonErrors": [
-                    "Wrong part."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Nucleus = control center.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Nucleus = control center.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "the control center",
+            commonErrors: ["Wrong part."],
+          },
         },
         {
           id: "sci4-u3-cell-basics-q3",
@@ -143,29 +143,27 @@ export const lesson31: Lesson = {
           totalMarks: 1,
           stem: "Explain how cells are organized from smallest to largest unit.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Cells",
-                              "statement": "Organization order."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Orders correctly.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "finalAnswer": "**Cells -> tissues -> organs -> organ systems -> organism.**",
-          "commonErrors": [
-                    "Wrong order.",
-                    "Missing levels."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Cells",
+                statement: "Organization order.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Orders correctly.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "**Cells -> tissues -> organs -> organ systems -> organism.**",
+            commonErrors: ["Wrong order.", "Missing levels."],
+          },
         },
         {
           id: "sci4-u3-cell-basics-q4",
@@ -173,47 +171,45 @@ export const lesson31: Lesson = {
           totalMarks: 1,
           stem: "All living things are made of...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "rocks"
-                    },
-                    {
-                              "id": "b",
-                              "text": "cells"
-                    },
-                    {
-                              "id": "c",
-                              "text": "water"
-                    },
-                    {
-                              "id": "d",
-                              "text": "air"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "rocks",
+              },
+              {
+                id: "b",
+                text: "cells",
+              },
+              {
+                id: "c",
+                text: "water",
+              },
+              {
+                id: "d",
+                text: "air",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All living things = cells."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All living things = cells.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "cells",
-          "commonErrors": [
-                    "Thinks non-living parts."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All living things = cells.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All living things = cells.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "cells",
+            commonErrors: ["Thinks non-living parts."],
+          },
         },
         {
           id: "sci4-u3-cell-basics-q5",
@@ -221,178 +217,176 @@ export const lesson31: Lesson = {
           totalMarks: 2,
           stem: "Compare a single-celled organism (bacteria) to a multi-celled organism (human). How are they similar and different?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Cells",
-                              "statement": "Comparison."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Compares organisms.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Identifies similarities/differences.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Both made of cells; bacteria = 1 cell, humans = trillions of cells.'**",
-          "commonErrors": [
-                    "Cannot compare.",
-                    "Wrong facts."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Cells",
+                statement: "Comparison.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compares organisms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Identifies similarities/differences.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Both made of cells; bacteria = 1 cell, humans = trillions of cells.'**",
+            commonErrors: ["Cannot compare.", "Wrong facts."],
+          },
         },
         {
           id: "sci4-u3-cell-basics-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Cell\" mean?",
+          stem: 'What does the word "Cell" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Something alive."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Basic unit of life."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Living thing."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Control center."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Something alive.",
+              },
+              {
+                id: "b",
+                text: "Basic unit of life.",
+              },
+              {
+                id: "c",
+                text: "Living thing.",
+              },
+              {
+                id: "d",
+                text: "Control center.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Cell\" means Basic unit of life."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Cell\" means Basic unit of life.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Cell** = Basic unit of life.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Cell" means Basic unit of life.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Cell" means Basic unit of life.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Cell** = Basic unit of life.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci4-u3-cell-basics-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Living thing\" mean?",
+          stem: 'What does the word "Living thing" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Living thing."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Control center."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Outer boundary."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Something alive."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Living thing.",
+              },
+              {
+                id: "b",
+                text: "Control center.",
+              },
+              {
+                id: "c",
+                text: "Outer boundary.",
+              },
+              {
+                id: "d",
+                text: "Something alive.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Living thing\" means Something alive."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Living thing\" means Something alive.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Living thing** = Something alive.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Living thing" means Something alive.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Living thing" means Something alive.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Living thing** = Something alive.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci4-u3-cell-basics-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Organism\" mean?",
+          stem: 'What does the word "Organism" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Control center."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Living thing."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Outer boundary."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Inside fluid."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Control center.",
+              },
+              {
+                id: "b",
+                text: "Living thing.",
+              },
+              {
+                id: "c",
+                text: "Outer boundary.",
+              },
+              {
+                id: "d",
+                text: "Inside fluid.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Organism\" means Living thing."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Organism\" means Living thing.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Organism** = Living thing.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Organism" means Living thing.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Organism" means Living thing.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Organism** = Living thing.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

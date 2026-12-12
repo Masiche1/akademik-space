@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "mpk-u3",
   code: "3",
   title: "Adding and Taking Away",
-  description: "Join and separate groups within 10 using objects, fingers and stories.",
+  description:
+    "Join and separate groups within 10 using objects, fingers and stories.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

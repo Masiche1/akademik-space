@@ -1,4 +1,8 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson53: Lesson = {
   id: "bio9-u5-lesson-5-3",
@@ -59,14 +63,42 @@ export const lesson53: Lesson = {
         sections: [
           {
             heading: "From lab to public",
+            figure: processFigure(
+              [
+                { title: "Research", subtitle: "Peer-reviewed study", icon: "microscope" },
+                { title: "Press release", subtitle: "University or journal summary", icon: "book-open" },
+                { title: "Media report", subtitle: "Simplified for the public", icon: "globe" },
+                { title: "Public understanding", subtitle: "What people actually take away", icon: "brain" },
+              ],
+              { caption: "How scientific findings travel from lab to public" },
+            ),
             body: "Science communication bridges researchers and the public. Good communication preserves the science's uncertainty: 'The study found an association' is honest; 'X causes Y' overstates. Technical terms must be translated without losing precision.",
           },
           {
             heading: "Common distortions",
+            figure: acctTable(
+              ["Distortion", "Example"],
+              [
+                ["Overstatement", "'Proves' instead of 'suggests'"],
+                ["Cherry-picking", "Only positive results reported"],
+                ["False balance", "Giving equal weight to weak evidence"],
+                ["Correlation as cause", "Two trends shown as linked"],
+              ],
+              { caption: "Common ways science gets distorted in media" },
+            ),
             body: "- **Overstatement**: 'may be linked to' becomes 'causes'\n- **Cherry-picking**: reporting only supportive results\n- **False balance**: giving equal weight to fringe views\n- **Sensational headlines**: 'Cure found!' for preliminary findings\n- **Correlation-as-causation**: 'coffee drinkers live longer' ≠ coffee causes longevity",
           },
           {
             heading: "Evaluating health headlines",
+            figure: processFigure(
+              [
+                { title: "Read the claim", subtitle: "What exactly is being asserted?", icon: "book-open" },
+                { title: "Check the evidence", subtitle: "Sample size, method, controls", icon: "microscope" },
+                { title: "Check the source", subtitle: "Peer-reviewed? Independent?", icon: "check-circle" },
+                { title: "Judge the wording", subtitle: "Absolute vs relative risk; 'proves' vs 'suggests'", icon: "calculator" },
+              ],
+              { caption: "Steps for evaluating a health headline" },
+            ),
             body: "Ask: What was actually studied? Sample size? Was it an experiment or observation? Who funded it? Has it been replicated? Is the headline stronger than the finding? Consensus among experts matters more than single studies.",
           },
         ],
@@ -83,6 +115,16 @@ export const lesson53: Lesson = {
         workedExample: {
           problem:
             "Headline: 'New study proves chocolate prevents heart disease.' The study: 50 people ate chocolate daily for 2 weeks; cholesterol improved slightly. What's wrong?",
+          figure: acctTable(
+            ["Feature of the study", "Problem"],
+            [
+              ["Sample size", "Only 50 people"],
+              ["Duration", "Just 2 weeks"],
+              ["Design", "No control group"],
+              ["Wording", "'Proves' overstates an association"],
+            ],
+            { caption: "Why the headline overstates the evidence" },
+          ),
           solution:
             "Multiple problems: tiny sample, short duration, no control group, self-reported diet, 'proves' overstates an association. Needs replication and RCTs before any claim.",
         },
@@ -337,14 +379,41 @@ export const lesson53: Lesson = {
         sections: [
           {
             heading: "Claim-Evidence-Reasoning",
+            figure: acctTable(
+              ["Part", "Role", "Example"],
+              [
+                ["Claim", "What you are arguing", "School gardens improve nutrition"],
+                ["Evidence", "Data that supports it", "Students who garden eat more vegetables"],
+                ["Reasoning", "Why evidence supports claim", "Growing food increases willingness to eat it"],
+              ],
+              { caption: "The Claim-Evidence-Reasoning argument structure" },
+            ),
             body: "A scientific argument has three parts:\n\n1. **Claim**: what you assert (e.g., 'Wetlands reduce flooding')\n2. **Evidence**: data supporting it (e.g., 'Areas with wetlands had 40% less flood damage')\n3. **Reasoning**: why the evidence supports the claim (e.g., 'Wetland plants and soil absorb and slow floodwater')",
           },
           {
             heading: "Counterclaims",
+            figure: processFigure(
+              [
+                { title: "State claim", subtitle: "Your position", icon: "book-open" },
+                { title: "Anticipate counterclaim", subtitle: "The strongest opposing argument", icon: "repeat" },
+                { title: "Respond with evidence", subtitle: "Address it directly", icon: "check-circle" },
+              ],
+              { caption: "Strong arguments acknowledge and answer counterclaims" },
+            ),
             body: "Strong arguments address opposing views: 'Critics argue wetlands harbor mosquitoes, but the public health benefit of flood control outweighs this.' Acknowledging counterarguments makes the argument more credible.",
           },
           {
             heading: "From evidence to conclusion",
+            figure: acctTable(
+              ["Check", "Question"],
+              [
+                ["Match", "Does each piece of evidence support the claim?"],
+                ["Sufficiency", "Is there enough evidence, or is it thin?"],
+                ["Alternatives", "Could another explanation fit the data?"],
+                ["Limit", "Does the conclusion stay within what was tested?"],
+              ],
+              { caption: "Checking that a conclusion follows from the evidence" },
+            ),
             body: "The reasoning must connect evidence to claim — it's not enough to list facts. Ask: how does this evidence prove the claim? What alternative explanations exist? Does the evidence actually measure what the claim requires?",
           },
         ],
@@ -361,6 +430,15 @@ export const lesson53: Lesson = {
         workedExample: {
           problem:
             "Build a CER argument: 'School gardens improve student nutrition.'",
+          figure: acctTable(
+            ["CER part", "Content"],
+            [
+              ["Claim", "School gardens improve student nutrition"],
+              ["Evidence", "Students who garden eat more vegetables"],
+              ["Reasoning", "Hands-on growing increases willingness to try and eat vegetables"],
+            ],
+            { caption: "Claim-Evidence-Reasoning for the garden argument" },
+          ),
           solution:
             "Claim: gardens improve nutrition. Evidence: studies show students who garden eat more vegetables. Reasoning: hands-on growing increases willingness to try and eat vegetables.",
         },
@@ -600,6 +678,68 @@ export const lesson53: Lesson = {
               "Evidence that doesn't connect to claim; ignoring counterarguments.",
             ],
             examinerNote: "2+3+3+2 = 10.",
+          },
+        },
+        {
+          id: "bio9-u5-science-argument-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows mean daily vegetable servings for students in a school-garden program (Group A) and students without the program (Group B).\n\nUsing the figure, calculate the percentage difference in mean servings between the two groups, taking Group B as the baseline.",
+          figure: acctTable(
+            ["Group", "Mean daily vegetable servings"],
+            [
+              ["Group A (garden program)", "3.2"],
+              ["Group B (no program)", "2.1"],
+            ],
+            { caption: "Mean daily vegetable servings by group" },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Percent difference",
+                answer: 52,
+                unit: "%",
+                tolerance: 1,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent change",
+                statement:
+                  "percent change = (new - old) / old x 100%",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the means from the figure: 3.2 servings (A) and 2.1 servings (B baseline).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Find the difference in servings.",
+                working: "3.2-2.1=1.1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Divide by the baseline (Group B) and convert to a percentage.",
+                working: "\\frac{1.1}{2.1}\\times100=52\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "52%",
+            commonErrors: [
+              "Dividing by 3.2 instead of 2.1, giving 34%.",
+              "Giving the difference 1.1 servings as the answer.",
+            ],
+            examinerNote: "M1 correct values. M1 1.1. A1 52 (accept 52.4).",
           },
         },
       ],

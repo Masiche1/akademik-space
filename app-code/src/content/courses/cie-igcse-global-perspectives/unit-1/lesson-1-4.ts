@@ -293,17 +293,20 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Solutions that only help the wealthy or powerful widen inequality.",
+                reasoning:
+                  "Solutions that only help the wealthy or powerful widen inequality.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Fairness affects whether the solution will be accepted and last.",
+                reasoning:
+                  "Fairness affects whether the solution will be accepted and last.",
                 marks: 1,
                 markCode: "M",
               },
             ],
-            finalAnswer: "Avoid widening inequality; affects acceptance and durability",
+            finalAnswer:
+              "Avoid widening inequality; affects acceptance and durability",
           },
         },
         {
@@ -369,22 +372,26 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Effectiveness: cuts emissions and congestion but may displace traffic.",
+                reasoning:
+                  "Effectiveness: cuts emissions and congestion but may displace traffic.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Feasibility/equity: hard to enforce; hurts disabled and low-income commuters.",
+                reasoning:
+                  "Feasibility/equity: hard to enforce; hurts disabled and low-income commuters.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Unintended consequences/sustainability: needs public transport alternatives first.",
+                reasoning:
+                  "Unintended consequences/sustainability: needs public transport alternatives first.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Effective but needs enforcement + equity + alternatives",
+            finalAnswer:
+              "Effective but needs enforcement + equity + alternatives",
           },
         },
         {
@@ -424,7 +431,8 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Good recommendations follow from findings and are achievable.",
+                reasoning:
+                  "Good recommendations follow from findings and are achievable.",
                 marks: 1,
                 markCode: "M",
               },
@@ -450,7 +458,8 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Costs or resources may be unavailable in the context.",
+                reasoning:
+                  "Costs or resources may be unavailable in the context.",
                 marks: 1,
                 markCode: "M",
               },
@@ -460,12 +469,14 @@ export const lesson104: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "e.g. recycling schemes fail where no collection infrastructure exists.",
+                reasoning:
+                  "e.g. recycling schemes fail where no collection infrastructure exists.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Resource limits + stakeholder resistance — example given",
+            finalAnswer:
+              "Resource limits + stakeholder resistance — example given",
           },
         },
         {
@@ -517,27 +528,32 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Effectiveness: may raise donations but could distort motivations or exploit poor donors.",
+                reasoning:
+                  "Effectiveness: may raise donations but could distort motivations or exploit poor donors.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Equity: targets likely the poor, raising ethical concerns.",
+                reasoning:
+                  "Equity: targets likely the poor, raising ethical concerns.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Feasibility/legality: banned in many countries; hard to regulate.",
+                reasoning:
+                  "Feasibility/legality: banned in many countries; hard to regulate.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: ethically contested; alternatives like opt-out systems may be fairer.",
+                reasoning:
+                  "Judgement: ethically contested; alternatives like opt-out systems may be fairer.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Effective but ethically/legally problematic; alternatives exist",
+            finalAnswer:
+              "Effective but ethically/legally problematic; alternatives exist",
           },
         },
         {
@@ -577,7 +593,8 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Unintended consequences are unplanned effects, often harmful.",
+                reasoning:
+                  "Unintended consequences are unplanned effects, often harmful.",
                 marks: 1,
                 markCode: "M",
               },
@@ -603,12 +620,14 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Specific actions can actually be implemented and checked.",
+                reasoning:
+                  "Specific actions can actually be implemented and checked.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. 'schools should improve recycling' vs 'install labelled bins in all canteens by September'.",
+                reasoning:
+                  "e.g. 'schools should improve recycling' vs 'install labelled bins in all canteens by September'.",
                 marks: 1,
                 markCode: "M",
               },
@@ -653,12 +672,14 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The five standard criteria cover the key dimensions.",
+                reasoning:
+                  "The five standard criteria cover the key dimensions.",
                 marks: 1,
                 markCode: "M",
               },
             ],
-            finalAnswer: "Effectiveness, feasibility, cost, equity, sustainability",
+            finalAnswer:
+              "Effectiveness, feasibility, cost, equity, sustainability",
           },
         },
         {
@@ -679,32 +700,38 @@ export const lesson104: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Effectiveness: roads induce more traffic; transit reduces cars directly.",
+                reasoning:
+                  "Effectiveness: roads induce more traffic; transit reduces cars directly.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Cost: roads cheaper upfront; transit costly but long-term savings.",
+                reasoning:
+                  "Cost: roads cheaper upfront; transit costly but long-term savings.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Equity/environment: roads favour car owners; transit serves more people, cuts emissions.",
+                reasoning:
+                  "Equity/environment: roads favour car owners; transit serves more people, cuts emissions.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Sustainability: transit investment lasts; road capacity fills again.",
+                reasoning:
+                  "Sustainability: transit investment lasts; road capacity fills again.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Recommendation justified — e.g. prioritise transit with road pricing.",
+                reasoning:
+                  "Recommendation justified — e.g. prioritise transit with road pricing.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Transit wins on equity/sustainability; recommend combined approach",
+            finalAnswer:
+              "Transit wins on equity/sustainability; recommend combined approach",
           },
         },
       ],

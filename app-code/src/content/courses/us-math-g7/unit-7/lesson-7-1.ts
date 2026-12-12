@@ -46,6 +46,35 @@ export const lesson71: Lesson = {
         sections: [
           {
             heading: "Circumference",
+            figure: {
+              kind: "geometry",
+              view: { x: [-5, 5], y: [-5, 5] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "circle", center: [0, 0], r: 4 },
+                { t: "segment", from: [0, 0], to: [4, 0] },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "$O$",
+                  labelOffset: [0.4, 0.4],
+                },
+                {
+                  t: "label",
+                  at: [2, 0.7],
+                  text: "$r$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [0, 4.9],
+                  text: "$C = 2\\pi r = \\pi d$",
+                  offset: [0, 0],
+                },
+              ],
+              caption: "The circumference is the distance around the circle.",
+            },
             body: "The **circumference** is the distance around a circle: $C = 2\\pi r$ or $C = \\pi d$ (since $d = 2r$). For a circle with radius $5$ cm: $C = 2\\pi(5) = 10\\pi \\approx 31.4$ cm. For diameter $8$ m: $C = \\pi(8) = 8\\pi \\approx 25.1$ m.",
           },
           {
@@ -65,6 +94,29 @@ export const lesson71: Lesson = {
         workedExample: {
           problem:
             "Find the circumference and area of a circle with diameter $12$ cm.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-8, 8], y: [-8, 8] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 6 },
+              { t: "segment", from: [-6, 0], to: [6, 0] },
+              {
+                t: "point",
+                at: [-6, 0],
+                label: "$d = 12$ cm",
+                labelOffset: [0, -0.8],
+              },
+              {
+                t: "label",
+                at: [3.4, 0.8],
+                text: "$r = 6$",
+                offset: [0, 0],
+              },
+            ],
+            caption: "Diameter $12$ cm means radius $6$ cm.",
+          },
           solution:
             "Radius = $6$ cm. Circumference = $2\\pi(6) = 12\\pi \\approx 37.7$ cm. Area = $\\pi(6^2) = 36\\pi \\approx 113.1$ cm².",
         },
@@ -276,6 +328,74 @@ export const lesson71: Lesson = {
             commonErrors: ["In (d), using $20$ as radius instead of $10$."],
           },
         },
+        {
+          id: "m7-u7-circle-measurements-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a circle with radius $r = 7$ m. What is the area of the circle, in terms of $\\pi$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-9, 9], y: [-9, 9] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 7 },
+              { t: "segment", from: [0, 0], to: [7, 0] },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$O$",
+                labelOffset: [0.4, 0.4],
+              },
+              {
+                t: "label",
+                at: [3.6, 0.8],
+                text: "$r = 7$ m",
+                offset: [0, 0],
+              },
+            ],
+            caption: "Area $= \\pi r^2$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$14\\pi$ m²" },
+              { id: "b", text: "$49\\pi$ m²" },
+              { id: "c", text: "$98\\pi$ m²" },
+              { id: "d", text: "$7\\pi$ m²" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Area of a circle",
+                statement: "$A = \\pi r^2$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read $r = 7$ from the diagram; $A = \\pi(7^2) = 49\\pi$ m².",
+                working: "\\pi \\times 49 = 49\\pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Select the matching choice.",
+                working: "49\\pi",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** $49\\pi$ m²",
+            commonErrors: [
+              "Using $2\\pi r = 14\\pi$ (circumference formula) for area.",
+              "Using $\\pi r$ instead of $\\pi r^2$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -287,10 +407,94 @@ export const lesson71: Lesson = {
         sections: [
           {
             heading: "Central angles",
+            figure: {
+              kind: "geometry",
+              view: { x: [-5, 5], y: [-5, 5] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "circle", center: [0, 0], r: 4 },
+                { t: "segment", from: [0, 0], to: [-3.46, 2] },
+                { t: "segment", from: [0, 0], to: [3.46, 2] },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [-3.46, 2],
+                  to: [3.46, 2],
+                  radius: 1.4,
+                  label: "$120^\\circ$",
+                },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "$O$",
+                  labelOffset: [0.4, -0.5],
+                },
+                {
+                  t: "point",
+                  at: [-3.46, 2],
+                  label: "$A$",
+                  labelOffset: [-0.7, 0.4],
+                },
+                {
+                  t: "point",
+                  at: [3.46, 2],
+                  label: "$B$",
+                  labelOffset: [0.7, 0.4],
+                },
+              ],
+              caption:
+                "A central angle equals its intercepted arc: $120^\\circ$ arc $\\Rightarrow$ $120^\\circ$ angle.",
+            },
             body: "A **central angle** has its vertex at the center of the circle. Its measure equals the measure of its intercepted arc. If a central angle intercepts an arc of $120^\\circ$, the angle measures $120^\\circ$.",
           },
           {
             heading: "Inscribed angles",
+            figure: {
+              kind: "geometry",
+              view: { x: [-5, 5], y: [-5, 5] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "circle", center: [0, 0], r: 4 },
+                { t: "segment", from: [0, 4], to: [-3.4, -2.1] },
+                { t: "segment", from: [0, 4], to: [3.4, -2.1] },
+                {
+                  t: "angle",
+                  at: [0, 4],
+                  from: [-3.4, -2.1],
+                  to: [3.4, -2.1],
+                  radius: 1.2,
+                  label: "$50^\\circ$",
+                },
+                {
+                  t: "point",
+                  at: [0, 4],
+                  label: "$C$",
+                  labelOffset: [0, 0.7],
+                },
+                {
+                  t: "point",
+                  at: [-3.4, -2.1],
+                  label: "$A$",
+                  labelOffset: [-0.8, -0.4],
+                },
+                {
+                  t: "point",
+                  at: [3.4, -2.1],
+                  label: "$B$",
+                  labelOffset: [0.8, -0.4],
+                },
+                {
+                  t: "label",
+                  at: [0, -3.4],
+                  text: "arc $AB = 100^\\circ$",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "An inscribed angle is half its intercepted arc: $\\frac{100}{2} = 50^\\circ$.",
+            },
             body: "An **inscribed angle** has its vertex on the circle. Its measure is half the measure of its intercepted arc. If an inscribed angle intercepts an arc of $100^\\circ$, the angle measures $50^\\circ$. The intercepted arc is the arc 'across' from the angle, not containing the vertex.",
           },
           {
@@ -309,6 +513,38 @@ export const lesson71: Lesson = {
         workedExample: {
           problem:
             "An inscribed angle intercepts an arc of $140^\\circ$. What is the measure of the angle?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5, 5], y: [-5, 5] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 4 },
+              { t: "segment", from: [0, 4], to: [-3.4, -2.1] },
+              { t: "segment", from: [0, 4], to: [3.4, -2.1] },
+              {
+                t: "angle",
+                at: [0, 4],
+                from: [-3.4, -2.1],
+                to: [3.4, -2.1],
+                radius: 1.2,
+                label: "$x^\\circ$",
+              },
+              {
+                t: "point",
+                at: [0, 4],
+                label: "$C$",
+                labelOffset: [0, 0.7],
+              },
+              {
+                t: "label",
+                at: [0, -3.4],
+                text: "arc $AB = 140^\\circ$",
+                offset: [0, 0],
+              },
+            ],
+            caption: "The inscribed angle is half the intercepted arc.",
+          },
           solution:
             "Inscribed angle = $\\frac{1}{2} \\times 140^\\circ = 70^\\circ$.",
         },
@@ -531,6 +767,90 @@ export const lesson71: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u7-angles-circles-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "In the diagram, angle $ACB$ is inscribed in the circle and intercepts arc $AB$. What is the measure of angle $ACB$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5, 5], y: [-5, 5] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 4 },
+              { t: "segment", from: [0, 4], to: [-3.4, -2.1] },
+              { t: "segment", from: [0, 4], to: [3.4, -2.1] },
+              {
+                t: "angle",
+                at: [0, 4],
+                from: [-3.4, -2.1],
+                to: [3.4, -2.1],
+                radius: 1.2,
+                label: "$?",
+              },
+              {
+                t: "point",
+                at: [0, 4],
+                label: "$C$",
+                labelOffset: [0, 0.7],
+              },
+              {
+                t: "point",
+                at: [-3.4, -2.1],
+                label: "$A$",
+                labelOffset: [-0.8, -0.4],
+              },
+              {
+                t: "point",
+                at: [3.4, -2.1],
+                label: "$B$",
+                labelOffset: [0.8, -0.4],
+              },
+              {
+                t: "label",
+                at: [0, -3.4],
+                text: "arc $AB = 96^\\circ$",
+                offset: [0, 0],
+              },
+            ],
+            caption: "An inscribed angle is half its intercepted arc.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Angle $ACB$ ($^\\circ$)", answer: 48 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "theorem",
+                name: "Inscribed angle",
+                statement:
+                  "An inscribed angle equals half its intercepted arc.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the intercepted arc from the diagram: $96^\\circ$.",
+                working: "\\text{arc} = 96^\\circ",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Angle $= \\frac{96}{2} = 48^\\circ$.",
+                working: "48^\\circ",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$48^\\circ$",
+            commonErrors: [
+              "Using $96^\\circ$ directly without halving.",
+              "Halving twice to get $24^\\circ$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -542,6 +862,41 @@ export const lesson71: Lesson = {
         sections: [
           {
             heading: "Triangle angle sum",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 7], y: [-1, 6] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [6, 0],
+                    [2, 4.5],
+                  ],
+                },
+                {
+                  t: "label",
+                  at: [0.7, 0.6],
+                  text: "$50^\\circ$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [5.3, 0.6],
+                  text: "$70^\\circ$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [2.4, 3.6],
+                  text: "$60^\\circ$",
+                  offset: [0, 0],
+                },
+              ],
+              caption: "The three interior angles sum to $180^\\circ$.",
+            },
             body: "The sum of the interior angles of a triangle is $180^\\circ$. If two angles are $50^\\circ$ and $70^\\circ$, the third is $180 - 50 - 70 = 60^\\circ$. For a right triangle, the two acute angles sum to $90^\\circ$.",
           },
           {
@@ -560,6 +915,32 @@ export const lesson71: Lesson = {
         ],
         workedExample: {
           problem: "Find the sum of the interior angles of a hexagon.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5, 5], y: [-5, 5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [4, 0],
+                  [2, 3.46],
+                  [-2, 3.46],
+                  [-4, 0],
+                  [-2, -3.46],
+                  [2, -3.46],
+                ],
+              },
+              {
+                t: "label",
+                at: [0, 4.6],
+                text: "hexagon: $n = 6$",
+                offset: [0, 0],
+              },
+            ],
+            caption: "Sum $= (n - 2) \\times 180^\\circ$.",
+          },
           solution:
             "$(6 - 2) \\times 180^\\circ = 4 \\times 180^\\circ = 720^\\circ$.",
         },
@@ -775,6 +1156,79 @@ export const lesson71: Lesson = {
               "(a) $60^\\circ$ (b) $1440^\\circ$ (c) $120^\\circ$ (d) $70^\\circ$",
           },
         },
+        {
+          id: "m7-u7-angles-polygons-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "In the triangle shown, two angles measure $45^\\circ$ and $60^\\circ$. What is the measure of the third angle?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 7], y: [-1, 6] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [2, 4.5],
+                ],
+              },
+              {
+                t: "label",
+                at: [0.7, 0.6],
+                text: "$45^\\circ$",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [5.3, 0.6],
+                text: "$60^\\circ$",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [2.4, 3.6],
+                text: "$x$",
+                offset: [0, 0],
+              },
+            ],
+            caption: "The interior angles of a triangle sum to $180^\\circ$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$x$ ($^\\circ$)", answer: 75 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "theorem",
+                name: "Triangle angle sum",
+                statement: "The interior angles sum to $180^\\circ$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the two given angles from the diagram: $45^\\circ$ and $60^\\circ$.",
+                working: "45 + 60 = 105",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$x = 180 - 105 = 75^\\circ$.",
+                working: "x = 75",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 75^\\circ$",
+            commonErrors: [
+              "Adding $45 + 60 = 105$ and stopping without subtracting from $180$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -786,6 +1240,43 @@ export const lesson71: Lesson = {
         sections: [
           {
             heading: "Scale factor",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 11], y: [-1, 8] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [8, 0],
+                    [8, 5],
+                    [0, 5],
+                  ],
+                },
+                {
+                  t: "label",
+                  at: [4, -0.7],
+                  text: "$8$ cm",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [8.8, 2.5],
+                  text: "$5$ cm",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [4, 6.4],
+                  text: "Scale $1$ cm $: 50$ cm",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Actual length $=$ drawing length $\\times 50$: $8 \\times 50 = 400$ cm $= 4$ m.",
+            },
             body: "A **scale** is a ratio comparing the drawing to the actual object: $1 \\text{ cm} : 100 \\text{ cm}$ means $1$ cm on the drawing represents $100$ cm in reality. The **scale factor** is the ratio of corresponding lengths: $\\frac{\\text{drawing length}}{\\text{actual length}}$.",
           },
           {
@@ -808,6 +1299,40 @@ export const lesson71: Lesson = {
         workedExample: {
           problem:
             "A map has scale $1$ cm : $5$ km. Two cities are $12$ cm apart on the map. What is the actual distance?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 15], y: [-2, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [0, 1], to: [12, 1] },
+              {
+                t: "point",
+                at: [0, 1],
+                label: "City A",
+                labelOffset: [0, 0.7],
+              },
+              {
+                t: "point",
+                at: [12, 1],
+                label: "City B",
+                labelOffset: [0, 0.7],
+              },
+              {
+                t: "label",
+                at: [6, -0.4],
+                text: "$12$ cm on map",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [6, 2.6],
+                text: "Scale $1$ cm $: 5$ km",
+                offset: [0, 0],
+              },
+            ],
+            caption: "Actual distance $= 12 \\times 5 = 60$ km.",
+          },
           solution: "Actual = $12 \\times 5 = 60$ km.",
         },
       },
@@ -1013,6 +1538,79 @@ export const lesson71: Lesson = {
             finalAnswer:
               "(a) $225$ km (b) $4500$ cm ($45$ m) (c) $300$ cm $\\times$ $200$ cm (d) $7$ inches",
             commonErrors: ["In (d), multiplying instead of dividing."],
+          },
+        },
+        {
+          id: "m7-u7-scale-drawings-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows two towns on a map with scale $1$ cm : $20$ km. What is the actual distance between the towns?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-2, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [0, 1], to: [6, 1] },
+              {
+                t: "point",
+                at: [0, 1],
+                label: "Town P",
+                labelOffset: [0, 0.7],
+              },
+              {
+                t: "point",
+                at: [6, 1],
+                label: "Town Q",
+                labelOffset: [0, 0.7],
+              },
+              {
+                t: "label",
+                at: [3, -0.4],
+                text: "$6$ cm on map",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [3, 2.6],
+                text: "Scale $1$ cm $: 20$ km",
+                offset: [0, 0],
+              },
+            ],
+            caption: "Actual distance $=$ map distance $\\times 20$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Actual distance (km)", answer: 120 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Scale",
+                statement:
+                  "Actual = drawing length $\\times$ scale denominator.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the map distance from the diagram: $6$ cm.",
+                working: "6\\text{ cm}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Actual $= 6 \\times 20 = 120$ km.",
+                working: "6 \\times 20 = 120",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$120$ km",
+            commonErrors: [
+              "Dividing $6$ by $20$ instead of multiplying.",
+              "Using the scale as $1$ cm $: 20$ m instead of km.",
+            ],
           },
         },
       ],

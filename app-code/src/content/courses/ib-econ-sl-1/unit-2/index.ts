@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "econ-u2",
   code: "2",
   title: "Demand, Supply and Elasticity",
-  description: "Demand and supply theory and their determinants; price, income and cross-price elasticities; and how markets reach equilibrium.",
+  description:
+    "Demand and supply theory and their determinants; price, income and cross-price elasticities; and how markets reach equilibrium.",
   lessons: [lesson21, lesson22, lesson23],
 };

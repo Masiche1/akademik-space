@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "chem12-u1",
   code: "1",
   title: "Atomic Structure and the Periodic Table",
-  description: "Investigate atomic structure, electron configuration and periodic trends.",
+  description:
+    "Investigate atomic structure, electron configuration and periodic trends.",
   lessons: [lesson11, lesson12, lesson13],
 };

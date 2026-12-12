@@ -9,7 +9,8 @@ export const pypPspe: Course = {
   shortTitle: "PYP PSPE",
   grade: "PYP",
   framework: "IB Primary Years Programme — PSPE",
-  description: "An inquiry into personal wellbeing, relationships and intercultural understanding, healthy living, physical activity, safety and learning to learn across ages 3-12.",
+  description:
+    "An inquiry into personal wellbeing, relationships and intercultural understanding, healthy living, physical activity, safety and learning to learn across ages 3-12.",
   units: [unit1, unit2, unit3],
   pyp: { subject: "pspe" },
 };

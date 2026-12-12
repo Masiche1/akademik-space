@@ -348,6 +348,69 @@ export const exam12: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u1-x2-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows a jump of +6 starting at 8. What number does the jump land on?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 17], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [16, 0],
+                ],
+              },
+              { t: "label", at: [0, 0], text: "0", offset: [0, -0.8] },
+              { t: "label", at: [5, 0], text: "5", offset: [0, -0.8] },
+              { t: "label", at: [10, 0], text: "10", offset: [0, -0.8] },
+              { t: "label", at: [15, 0], text: "15", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [8, 0],
+                label: "8",
+                labelOffset: [0, -0.9],
+              },
+              { t: "point", at: [14, 0], label: "?", labelOffset: [0, -0.9] },
+              {
+                t: "curve",
+                points: [
+                  [8, 0.5],
+                  [11, 1.5],
+                  [14, 0.5],
+                ],
+                label: "+6",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Landing number", answer: 14, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Counting on",
+                statement: "8 + 6 = 14.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count on 6 from 8: 9, 10, 11, 12, 13, 14.",
+                working: "14",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 14.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "14",
+            commonErrors: ["Landing on 13 — miscounting the jump."],
+          },
+        },
       ],
     },
   ],

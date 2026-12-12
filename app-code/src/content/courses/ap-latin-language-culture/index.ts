@@ -7,7 +7,8 @@ export const apLatinLanguageCulture: Course = {
   shortTitle: "AP Latin",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Latin language proficiency — reading, translation, and cultural literacy for college credit.",
+  description:
+    "Latin language proficiency — reading, translation, and cultural literacy for college credit.",
   units: [unit1],
   ap: { exam: "latin-language-culture" },
 };

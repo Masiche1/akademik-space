@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  processFigure,
+  proteinStructureFigure,
+  ribosomeFigure,
+  transcriptionFigure,
+} from "../figures.ts";
 
 export const lesson312: Lesson = {
   id: "cial-b-u3-lesson-3-2",
@@ -39,14 +46,42 @@ export const lesson312: Lesson = {
         sections: [
           {
             heading: "DNA to mRNA",
+            figure: transcriptionFigure(
+              "TACGGC",
+              "AUGCCG",
+              "DNA template strand → complementary mRNA transcript",
+            ),
             body: "Transcription occurs in the nucleus. RNA polymerase binds to DNA and synthesises mRNA complementary to the template strand. mRNA carries the genetic code to ribosomes in the cytoplasm.",
           },
           {
             heading: "Codons and anticodons",
+            figure: acctTable(
+              ["mRNA codon", "tRNA anticodon", "Amino acid carried"],
+              [
+                ["AUG", "UAC", "Methionine (start)"],
+                ["UUU", "AAA", "Phenylalanine"],
+                ["GGC", "CCG", "Glycine"],
+                ["UAA", "—", "Stop codon"],
+              ],
+              { caption: "Codon–anticodon pairing" },
+            ),
             body: "mRNA is read in triplets (codons). Each codon specifies an amino acid. tRNA has an anticodon complementary to the mRNA codon — e.g. mRNA AUG pairs with tRNA anticodon UAC carrying methionine.",
           },
           {
             heading: "Start and stop codons",
+            figure: acctTable(
+              ["Codon type", "Examples", "Role"],
+              [
+                ["Start", "AUG", "Begins translation; codes methionine"],
+                [
+                  "Stop",
+                  "UAA, UAG, UGA",
+                  "Terminate translation; no amino acid",
+                ],
+                ["Sense", "All others", "Code for amino acids"],
+              ],
+              { caption: "Special codons in the genetic code" },
+            ),
             body: "AUG is the start codon (methionine). UAA, UAG, UGA are stop codons — they terminate translation. The genetic code is degenerate: multiple codons can specify the same amino acid.",
           },
         ],
@@ -58,6 +93,11 @@ export const lesson312: Lesson = {
         ],
         workedExample: {
           problem: "DNA template: TAC GGC ATT. What mRNA is produced?",
+          figure: transcriptionFigure(
+            "TACGGCATT",
+            "AUGCCGUAA",
+            "Complementary mRNA — T→A, A→U, C→G, G→C",
+          ),
           solution: "mRNA: AUG CCG UAA — complementary bases (A→U in RNA).",
         },
       },
@@ -254,11 +294,16 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "RNA polymerase",
-                statement: "RNA polymerase synthesises mRNA complementary to the DNA template.",
+                statement:
+                  "RNA polymerase synthesises mRNA complementary to the DNA template.",
               },
             ],
             steps: [
-              { reasoning: "RNA polymerase carries out transcription.", marks: 1, markCode: "B" },
+              {
+                reasoning: "RNA polymerase carries out transcription.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** RNA polymerase",
             commonErrors: ["Confusing RNA and DNA polymerase."],
@@ -288,7 +333,11 @@ export const lesson312: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Uracil pairs with adenine in RNA.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Uracil pairs with adenine in RNA.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Uracil",
             commonErrors: ["Using thymine in mRNA."],
@@ -314,7 +363,8 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Start codon",
-                statement: "AUG codes for methionine and initiates translation.",
+                statement:
+                  "AUG codes for methionine and initiates translation.",
               },
             ],
             steps: [
@@ -348,7 +398,11 @@ export const lesson312: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "The three stop codons are UAA, UAG and UGA.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The three stop codons are UAA, UAG and UGA.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** UAA, UAG, UGA",
             commonErrors: ["Confusing stop codons with sense codons."],
@@ -365,7 +419,10 @@ export const lesson312: Lesson = {
               { id: "a", text: "Codons are random" },
               { id: "b", text: "DNA changes every codon" },
               { id: "c", text: "Every amino acid has exactly one codon" },
-              { id: "d", text: "Several codons can specify the same amino acid" },
+              {
+                id: "d",
+                text: "Several codons can specify the same amino acid",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -378,7 +435,11 @@ export const lesson312: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Degeneracy means redundancy in codon assignment.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Degeneracy means redundancy in codon assignment.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Multiple codons per amino acid",
             commonErrors: ["Thinking degeneracy means inaccurate coding."],
@@ -395,7 +456,10 @@ export const lesson312: Lesson = {
               { id: "a", text: "It eliminates all mutations" },
               { id: "b", text: "It reduces the number of tRNAs to zero" },
               { id: "c", text: "It makes translation faster" },
-              { id: "d", text: "Some point mutations may not change the amino acid produced" },
+              {
+                id: "d",
+                text: "Some point mutations may not change the amino acid produced",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -404,14 +468,22 @@ export const lesson312: Lesson = {
               {
                 kind: "principle",
                 name: "Mutation buffering",
-                statement: "Degeneracy can reduce the effect of some mutations.",
+                statement:
+                  "Degeneracy can reduce the effect of some mutations.",
               },
             ],
             steps: [
-              { reasoning: "A codon change may still code for the same amino acid.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "A codon change may still code for the same amino acid.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Mutations may be silent",
-            commonErrors: ["Claiming degeneracy prevents all mutation effects."],
+            commonErrors: [
+              "Claiming degeneracy prevents all mutation effects.",
+            ],
           },
         },
         {
@@ -419,6 +491,15 @@ export const lesson312: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "How many nucleotide bases are present in one mRNA codon?",
+          figure: acctTable(
+            ["mRNA codon", "tRNA anticodon", "Amino acid carried"],
+            [
+              ["AUG", "UAC", "Methionine"],
+              ["UUU", "AAA", "Phenylalanine"],
+              ["GGC", "CCG", "Glycine"],
+            ],
+            { caption: "Each codon is a three-base triplet" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3 }],
@@ -432,8 +513,16 @@ export const lesson312: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "The genetic code is read in triplets.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore a codon has 3 bases.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The genetic code is read in triplets.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore a codon has 3 bases.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 bases",
             commonErrors: ["Counting two or four bases."],
@@ -444,6 +533,15 @@ export const lesson312: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "An mRNA molecule contains 9 nucleotide bases. How many complete codons can be read from it?",
+          figure: acctTable(
+            ["mRNA reading frame", "Bases used", "Codons"],
+            [
+              ["Codon 1", "3", "1"],
+              ["Codon 2", "3", "1"],
+              ["Codon 3", "3", "1"],
+            ],
+            { caption: "mRNA is read in non-overlapping triplets" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3 }],
@@ -453,12 +551,17 @@ export const lesson312: Lesson = {
               {
                 kind: "formula",
                 name: "Codon number",
-                statement: "Number of codons $=$ number of mRNA bases $\\div 3$.",
+                statement:
+                  "Number of codons $=$ number of mRNA bases $\\div 3$.",
               },
             ],
             steps: [
               { reasoning: "$9 \\div 3 = 3$ codons.", marks: 1, markCode: "M" },
-              { reasoning: "Three complete codons are present.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Three complete codons are present.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 codons",
             commonErrors: ["Answering 9 by counting bases."],
@@ -469,6 +572,11 @@ export const lesson312: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A DNA template strand contains 12 bases. How many bases are present in the mRNA transcribed from it?",
+          figure: transcriptionFigure(
+            "12-base DNA template",
+            "12-base mRNA transcript",
+            "mRNA is complementary and the same length",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 12 }],
@@ -478,12 +586,21 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Transcription",
-                statement: "mRNA is complementary to the DNA template and has the same number of bases in the transcribed region.",
+                statement:
+                  "mRNA is complementary to the DNA template and has the same number of bases in the transcribed region.",
               },
             ],
             steps: [
-              { reasoning: "Each template base is copied once.", marks: 1, markCode: "M" },
-              { reasoning: "The mRNA also has 12 bases.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Each template base is copied once.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mRNA also has 12 bases.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "12 bases",
             commonErrors: ["Counting codons rather than bases."],
@@ -494,6 +611,15 @@ export const lesson312: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "An mRNA contains 5 codons including one start codon and one stop codon. How many amino acids are coded by the sense codons between them?",
+          figure: acctTable(
+            ["Codon position", "Type", "Amino acid?"],
+            [
+              ["1", "Start (AUG)", "Methionine"],
+              ["2–4", "Sense", "One each"],
+              ["5", "Stop", "None"],
+            ],
+            { caption: "Reading an mRNA sequence" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3 }],
@@ -503,12 +629,23 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Coding sequence",
-                statement: "The start codon codes for methionine, stop codons code for no amino acid, and remaining codons code for amino acids.",
+                statement:
+                  "The start codon codes for methionine, stop codons code for no amino acid, and remaining codons code for amino acids.",
               },
             ],
             steps: [
-              { reasoning: "$5-2=3$ codons remain after removing start and stop.", marks: 1, markCode: "M" },
-              { reasoning: "These three sense codons code for three amino acids, excluding the stop.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$5-2=3$ codons remain after removing start and stop.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "These three sense codons code for three amino acids, excluding the stop.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 amino acids",
             commonErrors: ["Counting the stop codon as an amino acid."],
@@ -519,6 +656,11 @@ export const lesson312: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A DNA template has sequence $TAC\\,GGC$. How many mRNA bases are transcribed from this template?",
+          figure: transcriptionFigure(
+            "TACGGC",
+            "AUGCCG",
+            "Each template base produces one mRNA base",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 6 }],
@@ -528,12 +670,21 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Transcription",
-                statement: "Each DNA base in the template corresponds to one mRNA base.",
+                statement:
+                  "Each DNA base in the template corresponds to one mRNA base.",
               },
             ],
             steps: [
-              { reasoning: "The template has six bases: TACGGC.", marks: 1, markCode: "M" },
-              { reasoning: "Six mRNA bases are produced.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The template has six bases: TACGGC.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Six mRNA bases are produced.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "6 mRNA bases",
             commonErrors: ["Counting codons as two instead of bases."],
@@ -550,15 +701,32 @@ export const lesson312: Lesson = {
               {
                 kind: "principle",
                 name: "DNA to protein",
-                statement: "DNA remains in the nucleus while mRNA carries the code to ribosomes.",
+                statement:
+                  "DNA remains in the nucleus while mRNA carries the code to ribosomes.",
               },
             ],
             steps: [
-              { reasoning: "DNA is located in the nucleus and cannot leave easily.", marks: 1, markCode: "M" },
-              { reasoning: "Transcription copies the needed sequence into mRNA.", marks: 1, markCode: "M" },
-              { reasoning: "mRNA moves to ribosomes where translation produces protein.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "DNA is located in the nucleus and cannot leave easily.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Transcription copies the needed sequence into mRNA.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "mRNA moves to ribosomes where translation produces protein.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "mRNA carries the genetic code from nucleus to ribosomes for translation.",
+            finalAnswer:
+              "mRNA carries the genetic code from nucleus to ribosomes for translation.",
             commonErrors: ["Saying DNA directly leaves the nucleus."],
           },
         },
@@ -572,14 +740,40 @@ export const lesson312: Lesson = {
         sections: [
           {
             heading: "The ribosome and tRNA",
+            figure: ribosomeFigure(
+              "Ribosome with A, P and E sites; tRNA anticodon pairs with mRNA codon",
+            ),
             body: "Translation occurs at ribosomes in cytoplasm. mRNA binds to ribosome; tRNA molecules carry amino acids with anticodons complementary to mRNA codons. The ribosome has A, P and E sites for incoming, peptide-bonding and exiting tRNAs.",
           },
           {
             heading: "Translation steps",
+            figure: processFigure(
+              [
+                {
+                  title: "Initiation",
+                  subtitle: "Ribosome binds mRNA at AUG start codon",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Elongation",
+                  subtitle: "tRNA delivers amino acids; peptide bonds form",
+                  icon: "repeat",
+                },
+                {
+                  title: "Termination",
+                  subtitle: "Stop codon reached; polypeptide released",
+                  icon: "check-circle",
+                },
+              ],
+              { caption: "Stages of translation" },
+            ),
             body: "Initiation: ribosome binds mRNA at start codon (AUG). Elongation: tRNA delivers amino acids; peptide bonds form; ribosome moves along mRNA. Termination: stop codon reached; polypeptide released.",
           },
           {
             heading: "Protein folding",
+            figure: proteinStructureFigure(
+              "Polypeptide folds — primary → secondary → tertiary → quaternary",
+            ),
             body: "The polypeptide chain folds into 3D shape — primary (sequence), secondary (α-helix/β-sheet), tertiary (3D), quaternary (multiple chains). Shape determines function.",
           },
         ],
@@ -592,6 +786,9 @@ export const lesson312: Lesson = {
         ],
         workedExample: {
           problem: "What happens at a stop codon?",
+          figure: ribosomeFigure(
+            "Stop codon — release factor binds; polypeptide detaches",
+          ),
           solution:
             "Release factors bind; polypeptide detaches; translation terminates.",
         },
@@ -797,7 +994,11 @@ export const lesson312: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Translation occurs at ribosomes.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Translation occurs at ribosomes.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Ribosome",
             commonErrors: ["Confusing ribosomes with the nucleus."],
@@ -823,11 +1024,16 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "tRNA",
-                statement: "tRNA carries amino acids and has an anticodon matching the mRNA codon.",
+                statement:
+                  "tRNA carries amino acids and has an anticodon matching the mRNA codon.",
               },
             ],
             steps: [
-              { reasoning: "tRNA delivers amino acids to the ribosome.", marks: 1, markCode: "B" },
+              {
+                reasoning: "tRNA delivers amino acids to the ribosome.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** An amino acid",
             commonErrors: ["Confusing tRNA with mRNA."],
@@ -842,7 +1048,10 @@ export const lesson312: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A ribosomal protein" },
-              { id: "b", text: "The three-base sequence on tRNA complementary to an mRNA codon" },
+              {
+                id: "b",
+                text: "The three-base sequence on tRNA complementary to an mRNA codon",
+              },
               { id: "c", text: "The mRNA sequence itself" },
               { id: "d", text: "A DNA triplet" },
             ],
@@ -853,11 +1062,16 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Anticodon",
-                statement: "The anticodon on tRNA is complementary to the mRNA codon.",
+                statement:
+                  "The anticodon on tRNA is complementary to the mRNA codon.",
               },
             ],
             steps: [
-              { reasoning: "Anticodon pairs with codon during translation.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Anticodon pairs with codon during translation.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** tRNA sequence complementary to codon",
             commonErrors: ["Confusing anticodon with codon."],
@@ -887,7 +1101,11 @@ export const lesson312: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "The ribosome catalyses peptide bond formation.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The ribosome catalyses peptide bond formation.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Peptide bonds",
             commonErrors: ["Saying glycosidic bonds join amino acids."],
@@ -902,7 +1120,10 @@ export const lesson312: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A new amino acid is added" },
-              { id: "b", text: "Release factors bind and the polypeptide is released" },
+              {
+                id: "b",
+                text: "Release factors bind and the polypeptide is released",
+              },
               { id: "c", text: "Translation starts again" },
               { id: "d", text: "mRNA is destroyed immediately" },
             ],
@@ -913,11 +1134,16 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Termination",
-                statement: "Stop codons recruit release factors; no tRNA carries an amino acid for them.",
+                statement:
+                  "Stop codons recruit release factors; no tRNA carries an amino acid for them.",
               },
             ],
             steps: [
-              { reasoning: "Stop codons terminate polypeptide synthesis.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Stop codons terminate polypeptide synthesis.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Polypeptide released",
             commonErrors: ["Thinking stop codons code for an amino acid."],
@@ -932,7 +1158,10 @@ export const lesson312: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They replace tRNA" },
-              { id: "b", text: "They define where translation begins and ends" },
+              {
+                id: "b",
+                text: "They define where translation begins and ends",
+              },
               { id: "c", text: "They code for all amino acids" },
               { id: "d", text: "They proofread DNA" },
             ],
@@ -947,7 +1176,11 @@ export const lesson312: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Start and stop codons mark translation boundaries.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Start and stop codons mark translation boundaries.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Define translation boundaries",
             commonErrors: ["Thinking stop codons add amino acids."],
@@ -958,6 +1191,9 @@ export const lesson312: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "How many binding sites for tRNA are present on a ribosome in the standard A, P and E model?",
+          figure: ribosomeFigure(
+            "A site (incoming), P site (peptide bond), E site (exit)",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3 }],
@@ -972,7 +1208,11 @@ export const lesson312: Lesson = {
             ],
             steps: [
               { reasoning: "List A, P and E sites.", marks: 1, markCode: "M" },
-              { reasoning: "There are three tRNA binding sites.", marks: 1, markCode: "A" },
+              {
+                reasoning: "There are three tRNA binding sites.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 sites",
             commonErrors: ["Counting only the A and P sites."],
@@ -983,6 +1223,14 @@ export const lesson312: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "How many nucleotide bases are present in a tRNA anticodon?",
+          figure: acctTable(
+            ["mRNA codon", "tRNA anticodon", "Amino acid carried"],
+            [
+              ["AUG", "UAC", "Methionine"],
+              ["UUU", "AAA", "Phenylalanine"],
+            ],
+            { caption: "Anticodon is complementary to the codon" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3 }],
@@ -992,12 +1240,22 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Anticodon",
-                statement: "An anticodon is complementary to a three-base mRNA codon.",
+                statement:
+                  "An anticodon is complementary to a three-base mRNA codon.",
               },
             ],
             steps: [
-              { reasoning: "Codons are triplets, so anticodons are also triplets.", marks: 1, markCode: "M" },
-              { reasoning: "The anticodon has 3 bases.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Codons are triplets, so anticodons are also triplets.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The anticodon has 3 bases.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 bases",
             commonErrors: ["Thinking anticodons have one or two bases."],
@@ -1008,6 +1266,15 @@ export const lesson312: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "An mRNA contains 6 codons: one start codon, four sense codons and one stop codon. How many amino acids are incorporated into the polypeptide, including methionine from the start codon?",
+          figure: acctTable(
+            ["Codon position", "Type", "Amino acid added"],
+            [
+              ["1", "Start (AUG)", "Methionine"],
+              ["2–5", "Sense", "One each"],
+              ["6", "Stop", "None — terminates"],
+            ],
+            { caption: "Counting amino acids from codons" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 5 }],
@@ -1017,12 +1284,23 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Translation product",
-                statement: "Start codon contributes methionine; sense codons contribute amino acids; stop codon contributes none.",
+                statement:
+                  "Start codon contributes methionine; sense codons contribute amino acids; stop codon contributes none.",
               },
             ],
             steps: [
-              { reasoning: "$6-1=5$ codons can code for amino acids after removing stop.", marks: 1, markCode: "M" },
-              { reasoning: "Five amino acids are incorporated, including methionine.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$6-1=5$ codons can code for amino acids after removing stop.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Five amino acids are incorporated, including methionine.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "5 amino acids",
             commonErrors: ["Excluding methionine from the count."],
@@ -1033,6 +1311,15 @@ export const lesson312: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "An mRNA has 9 codons including one start codon and one stop codon. How many amino acids are coded by the seven non-start, non-stop codons?",
+          figure: acctTable(
+            ["Codon type", "Number", "Codes for amino acid?"],
+            [
+              ["Start", "1", "Yes — methionine"],
+              ["Stop", "1", "No"],
+              ["Sense", "7", "Yes — one each"],
+            ],
+            { caption: "Codon types in a 9-codon mRNA" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 7 }],
@@ -1042,15 +1329,27 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "Sense codons",
-                statement: "Stop codons code for no amino acid and each remaining codon specifies one amino acid.",
+                statement:
+                  "Stop codons code for no amino acid and each remaining codon specifies one amino acid.",
               },
             ],
             steps: [
-              { reasoning: "$9-2=7$ codons remain after removing start and stop codons.", marks: 1, markCode: "M" },
-              { reasoning: "Each of the seven codons specifies one amino acid.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$9-2=7$ codons remain after removing start and stop codons.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Each of the seven codons specifies one amino acid.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "7 amino acids",
-            commonErrors: ["Counting the stop codon as coding for an amino acid."],
+            commonErrors: [
+              "Counting the stop codon as coding for an amino acid.",
+            ],
           },
         },
         {
@@ -1058,6 +1357,9 @@ export const lesson312: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "Four amino acids are to be added to a growing polypeptide. How many tRNA molecules are minimally required to deliver those four amino acids, assuming one tRNA per amino acid addition?",
+          figure: ribosomeFigure(
+            "Each tRNA delivers one amino acid to the A site",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 4 }],
@@ -1067,12 +1369,21 @@ export const lesson312: Lesson = {
               {
                 kind: "definition",
                 name: "tRNA delivery",
-                statement: "Each amino acid is delivered by a tRNA molecule with a matching anticodon.",
+                statement:
+                  "Each amino acid is delivered by a tRNA molecule with a matching anticodon.",
               },
             ],
             steps: [
-              { reasoning: "Four amino acids require four delivery events.", marks: 1, markCode: "M" },
-              { reasoning: "At least 4 tRNA molecules are needed.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Four amino acids require four delivery events.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "At least 4 tRNA molecules are needed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4 tRNA molecules",
             commonErrors: ["Counting codons instead of tRNA molecules."],
@@ -1089,16 +1400,122 @@ export const lesson312: Lesson = {
               {
                 kind: "principle",
                 name: "Genetic code",
-                statement: "Each codon specifies a particular amino acid, so mRNA sequence determines protein sequence.",
+                statement:
+                  "Each codon specifies a particular amino acid, so mRNA sequence determines protein sequence.",
               },
             ],
             steps: [
-              { reasoning: "mRNA is read in three-base codons.", marks: 1, markCode: "M" },
-              { reasoning: "Each codon is matched by a tRNA anticodon carrying a specific amino acid.", marks: 1, markCode: "M" },
-              { reasoning: "The order of amino acids added therefore follows the mRNA codon order.", marks: 1, markCode: "A" },
+              {
+                reasoning: "mRNA is read in three-base codons.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Each codon is matched by a tRNA anticodon carrying a specific amino acid.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The order of amino acids added therefore follows the mRNA codon order.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Codon order determines amino acid order through complementary tRNA anticodons.",
+            finalAnswer:
+              "Codon order determines amino acid order through complementary tRNA anticodons.",
             commonErrors: ["Saying amino acids pair directly with DNA."],
+          },
+        },
+        {
+          id: "ciealb-u3-transcription-translation-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table shows part of the genetic code used in this question.",
+          figure: acctTable(
+            ["mRNA codon", "Amino acid", "Role"],
+            [
+              ["AUG", "Methionine", "Start codon"],
+              ["UUU", "Phenylalanine", "Sense codon"],
+              ["GGC", "Glycine", "Sense codon"],
+              ["UAA", "None", "Stop codon"],
+            ],
+            { caption: "Selected codons from the genetic code" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "State the start codon and the amino acid it codes for.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "An mRNA sequence is AUG UUU UAA. State how many amino acids are incorporated into the polypeptide.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Name the nucleic acid that carries the anticodon complementary to each mRNA codon.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain why the anticodon on tRNA must be complementary to the mRNA codon.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Genetic code and translation",
+                statement:
+                  "Codons specify amino acids; tRNA anticodons pair complementarily with codons to deliver the correct amino acid.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "AUG is the start codon and codes for methionine.",
+                working: "\\text{AUG} \\to \\text{methionine}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "AUG adds methionine, UUU adds phenylalanine; UAA is a stop codon — 2 amino acids.",
+                working: "2\\ \\text{amino acids}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "tRNA carries the anticodon.",
+                working: "\\text{tRNA}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Complementary base pairing (A-U, G-C) ensures only the tRNA carrying the correct amino acid binds to each codon.",
+                working:
+                  "\\text{A-U, G-C pairing} \\to \\text{correct amino acid}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) AUG → methionine (b) 2 amino acids (c) tRNA (d) complementary pairing ensures the correct amino acid is delivered",
+            commonErrors: [
+              "Counting the stop codon as coding for an amino acid.",
+            ],
           },
         },
       ],

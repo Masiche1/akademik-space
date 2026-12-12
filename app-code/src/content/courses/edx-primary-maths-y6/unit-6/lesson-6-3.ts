@@ -38,6 +38,27 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore exam-style problem solving and review as part of algebra, ratio and examination skills. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Exam-style problem plan",
+                  columns: ["Step", "What to do"],
+                  rows: [
+                    [
+                      "1",
+                      "Read the question twice and underline key information",
+                    ],
+                    ["2", "Choose the operation or formula needed"],
+                    ["3", "Show each step of your working"],
+                    ["4", "Check the answer makes sense"],
+                  ],
+                  strongRows: [4],
+                },
+              ],
+              caption:
+                "Structured working earns method marks even if the final answer is wrong.",
+            },
           },
           {
             heading: "How to succeed",
@@ -196,6 +217,60 @@ export const lesson63: Lesson = {
             finalAnswer: "144 cm²",
           },
         },
+        {
+          id: "edpm6-u6-l3c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the plan for solving an exam-style problem. According to the plan, what should you do in step 3?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Exam-style problem plan",
+                columns: ["Step", "What to do"],
+                rows: [
+                  [
+                    "1",
+                    "Read the question twice and underline key information",
+                  ],
+                  ["2", "Choose the operation or formula needed"],
+                  ["3", "Show each step of your working"],
+                  ["4", "Check the answer makes sense"],
+                ],
+              },
+            ],
+            caption: "Read the row for step 3.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Read the question twice" },
+              { id: "b", text: "Show each step of your working" },
+              { id: "c", text: "Choose the operation" },
+              { id: "d", text: "Check the answer" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Exam technique",
+                statement: "Showing working earns method marks.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Step 3 in the table is 'Show each step of your working'.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Show each step of your working",
+            commonErrors: ["Choosing 'check the answer' — that is step 4."],
+          },
+        },
       ],
     },
     {
@@ -208,6 +283,27 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore exam-style problem solving and review as part of algebra, ratio and examination skills. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Exam-style problem plan",
+                  columns: ["Step", "What to do"],
+                  rows: [
+                    [
+                      "1",
+                      "Read the question twice and underline key information",
+                    ],
+                    ["2", "Choose the operation or formula needed"],
+                    ["3", "Show each step of your working"],
+                    ["4", "Check the answer makes sense"],
+                  ],
+                  strongRows: [4],
+                },
+              ],
+              caption:
+                "Structured working earns method marks even if the final answer is wrong.",
+            },
           },
           {
             heading: "How to succeed",
@@ -369,6 +465,59 @@ export const lesson63: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It can calculate and sort automatically",
+          },
+        },
+        {
+          id: "edpm6-u6-l3c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table reviews key formulae. What is the formula for the area of a triangle?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Key formulae review",
+                columns: ["Shape", "Formula"],
+                rows: [
+                  ["Rectangle", "$A = l \\times w$"],
+                  ["Triangle", "$A = \\frac{1}{2} \\times b \\times h$"],
+                  ["Parallelogram", "$A = b \\times h$"],
+                ],
+              },
+            ],
+            caption: "Match the shape to its area formula.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$A = l \\times w$" },
+              { id: "b", text: "$A = b \\times h$" },
+              { id: "c", text: "$A = \\frac{1}{2} \\times b \\times h$" },
+              { id: "d", text: "$A = 4 \\times s$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Area of triangle",
+                statement:
+                  "$A = \\frac{1}{2} \\times b \\times h$ — half the base times the perpendicular height.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The triangle row in the table gives $A = \\frac{1}{2} \\times b \\times h$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $A = \\frac{1}{2} \\times b \\times h$",
+            commonErrors: [
+              "Choosing $A = b \\times h$ — that is the parallelogram formula.",
+            ],
           },
         },
       ],

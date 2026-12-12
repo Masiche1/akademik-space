@@ -265,7 +265,8 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'counted the remaining crates for the third time' — this is the third count.",
+                reasoning:
+                  "'counted the remaining crates for the third time' — this is the third count.",
                 working: "\\text{third time}",
                 marks: 1,
                 markCode: "AO1",
@@ -300,7 +301,8 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'a single cello wrapped in blankets' — the cello is wrapped.",
+                reasoning:
+                  "'a single cello wrapped in blankets' — the cello is wrapped.",
                 working: "\\text{a cello}",
                 marks: 1,
                 markCode: "AO1",
@@ -335,7 +337,8 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'On the far jetty, a girl in a yellow raincoat was already waving.'",
+                reasoning:
+                  "'On the far jetty, a girl in a yellow raincoat was already waving.'",
                 working: "\\text{far jetty}",
                 marks: 1,
                 markCode: "AO1",
@@ -370,7 +373,8 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'He signed the last form' comes before stamping and boarding.",
+                reasoning:
+                  "'He signed the last form' comes before stamping and boarding.",
                 working: "\\text{signed}",
                 marks: 1,
                 markCode: "AO2",
@@ -628,7 +632,8 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Sequence",
-                statement: "Order matters — follow the text's sequence of events.",
+                statement:
+                  "Order matters — follow the text's sequence of events.",
               },
             ],
             steps: [
@@ -654,7 +659,8 @@ export const lesson1011: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "Signs the last form → stamps it twice → climbs aboard the ferry as the gangway lifts.",
+            finalAnswer:
+              "Signs the last form → stamps it twice → climbs aboard the ferry as the gangway lifts.",
           },
         },
       ],
@@ -857,7 +863,8 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Repeated counting shows care — he does not trust one check.",
+                reasoning:
+                  "Repeated counting shows care — he does not trust one check.",
                 working: "\\text{careful}",
                 marks: 1,
                 markCode: "AO3",
@@ -892,7 +899,8 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Patient' personifies the horn as unhurried — nothing is rushed.",
+                reasoning:
+                  "'Patient' personifies the horn as unhurried — nothing is rushed.",
                 working: "\\text{patient}",
                 marks: 1,
                 markCode: "AO3",
@@ -922,12 +930,14 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Purpose of detail",
-                statement: "Details are chosen to build meaning — three oceans signals significance.",
+                statement:
+                  "Details are chosen to build meaning — three oceans signals significance.",
               },
             ],
             steps: [
               {
-                reasoning: "Three oceans of travel makes the cello precious — it is not ordinary cargo.",
+                reasoning:
+                  "Three oceans of travel makes the cello precious — it is not ordinary cargo.",
                 working: "\\text{value}",
                 marks: 1,
                 markCode: "AO3",
@@ -945,8 +955,14 @@ export const lesson1011: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "He will do whatever is needed to take the cello with him" },
-              { id: "b", text: "He will abandon the cello if paperwork is difficult" },
+              {
+                id: "a",
+                text: "He will do whatever is needed to take the cello with him",
+              },
+              {
+                id: "b",
+                text: "He will abandon the cello if paperwork is difficult",
+              },
               { id: "c", text: "He forgot about the cello" },
               { id: "d", text: "He dislikes signatures" },
             ],
@@ -957,18 +973,21 @@ export const lesson1011: Lesson = {
               {
                 kind: "definition",
                 name: "Inference",
-                statement: "'Not about to' signals determination despite obstacles.",
+                statement:
+                  "'Not about to' signals determination despite obstacles.",
               },
             ],
             steps: [
               {
-                reasoning: "The idiom means he refuses to leave the cello behind over a mere formality.",
+                reasoning:
+                  "The idiom means he refuses to leave the cello behind over a mere formality.",
                 working: "\\text{determined}",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "**(a)** He will do whatever is needed to take the cello with him",
+            finalAnswer:
+              "**(a)** He will do whatever is needed to take the cello with him",
           },
         },
         {
@@ -983,7 +1002,10 @@ export const lesson1011: Lesson = {
               { id: "a", text: "It will be quick and easy" },
               { id: "b", text: "It is purely dangerous and frightening" },
               { id: "c", text: "It is calm and boring" },
-              { id: "d", text: "It holds both risk and beauty — daunting but exciting" },
+              {
+                id: "d",
+                text: "It holds both risk and beauty — daunting but exciting",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -992,18 +1014,21 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Contrast inference",
-                statement: "'Dark' suggests danger; 'glittering' suggests beauty — together, ambivalence.",
+                statement:
+                  "'Dark' suggests danger; 'glittering' suggests beauty — together, ambivalence.",
               },
             ],
             steps: [
               {
-                reasoning: "The two adjectives create mixed feelings — the unknown ahead is both risky and wonderful.",
+                reasoning:
+                  "The two adjectives create mixed feelings — the unknown ahead is both risky and wonderful.",
                 working: "\\text{ambivalent}",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "**(d)** It holds both risk and beauty — daunting but exciting",
+            finalAnswer:
+              "**(d)** It holds both risk and beauty — daunting but exciting",
           },
         },
         {
@@ -1021,12 +1046,14 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Inference from wording",
-                statement: "'For the third time' means this is the third counting.",
+                statement:
+                  "'For the third time' means this is the third counting.",
               },
             ],
             steps: [
               {
-                reasoning: "'Counted ... for the third time' — the current count is number three.",
+                reasoning:
+                  "'Counted ... for the third time' — the current count is number three.",
                 working: "\\text{third}",
                 marks: 1,
                 markCode: "AO2",
@@ -1106,7 +1133,8 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Evidence counting",
-                statement: "Count carefully — distinguish people from animals and items.",
+                statement:
+                  "Count carefully — distinguish people from animals and items.",
               },
             ],
             steps: [
@@ -1130,7 +1158,8 @@ export const lesson1011: Lesson = {
                 markCode: "AO3",
               },
               {
-                reasoning: "Careful reading distinguishes the two sides of the water.",
+                reasoning:
+                  "Careful reading distinguishes the two sides of the water.",
                 marks: 1,
                 markCode: "AO4",
               },
@@ -1153,18 +1182,21 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Detail inference",
-                statement: "'The last form' — one document, signed and stamped.",
+                statement:
+                  "'The last form' — one document, signed and stamped.",
               },
             ],
             steps: [
               {
-                reasoning: "He 'signed the last form' and 'stamped it twice' — one form total.",
+                reasoning:
+                  "He 'signed the last form' and 'stamped it twice' — one form total.",
                 working: "\\text{last form}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Stamping the same form twice does not make two forms.",
+                reasoning:
+                  "Stamping the same form twice does not make two forms.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1184,18 +1216,21 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Inference",
-                statement: "'Allowed himself' implies he has been too busy to rest.",
+                statement:
+                  "'Allowed himself' implies he has been too busy to rest.",
               },
             ],
             steps: [
               {
-                reasoning: "'Allowed himself' suggests rest was a luxury he denied himself during work.",
+                reasoning:
+                  "'Allowed himself' suggests rest was a luxury he denied himself during work.",
                 working: "\\text{denied}",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "Boarding signals the work is done — he can finally relax.",
+                reasoning:
+                  "Boarding signals the work is done — he can finally relax.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1221,17 +1256,20 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "She waits on the far jetty 'already waving' — she came early to greet him.",
+                reasoning:
+                  "She waits on the far jetty 'already waving' — she came early to greet him.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Waving before he boards is familiar, not formal — she knows him well.",
+                reasoning:
+                  "Waving before he boards is familiar, not formal — she knows him well.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "With her dog, she is likely family or a close friend.",
+                reasoning:
+                  "With her dog, she is likely family or a close friend.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1252,28 +1290,33 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Mood inference",
-                statement: "Relief is signalled by completion and physical release.",
+                statement:
+                  "Relief is signalled by completion and physical release.",
               },
             ],
             steps: [
               {
-                reasoning: "Detail 1: 'the gangway lifted' — the physical act of boarding ends the departure tension.",
+                reasoning:
+                  "Detail 1: 'the gangway lifted' — the physical act of boarding ends the departure tension.",
                 working: "\\text{gangway}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Detail 2: 'for the first time in nine days' thinking of sleep — exhaustion finally lifting.",
+                reasoning:
+                  "Detail 2: 'for the first time in nine days' thinking of sleep — exhaustion finally lifting.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "The glittering sea adds freedom and possibility rather than threat.",
+                reasoning:
+                  "The glittering sea adds freedom and possibility rather than threat.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "Together the details move the reader from tension to calm resolution.",
+                reasoning:
+                  "Together the details move the reader from tension to calm resolution.",
                 marks: 1,
                 markCode: "AO4",
               },
@@ -1491,7 +1534,8 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The manifest lists 'forty-two cases of tea, eleven of coffee, and a single cello' — it is the cargo list.",
+                reasoning:
+                  "The manifest lists 'forty-two cases of tea, eleven of coffee, and a single cello' — it is the cargo list.",
                 working: "\\text{cargo list}",
                 marks: 1,
                 markCode: "AO1",
@@ -1521,12 +1565,14 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Inference",
-                statement: "'Straining at its lead' implies eager forward movement.",
+                statement:
+                  "'Straining at its lead' implies eager forward movement.",
               },
             ],
             steps: [
               {
-                reasoning: "Straining against the lead shows excitement — it wants to get to them.",
+                reasoning:
+                  "Straining against the lead shows excitement — it wants to get to them.",
                 working: "\\text{eager}",
                 marks: 1,
                 markCode: "AO3",
@@ -1579,7 +1625,10 @@ export const lesson1011: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Awe — vastness that is both beautiful and slightly frightening" },
+              {
+                id: "a",
+                text: "Awe — vastness that is both beautiful and slightly frightening",
+              },
               { id: "b", text: "Confusion and chaos" },
               { id: "c", text: "Boredom and routine" },
               { id: "d", text: "Anger and frustration" },
@@ -1596,13 +1645,15 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Stretched' and 'glittering' make the sea seem immense and beautiful, yet 'dark' hints at the unknown.",
+                reasoning:
+                  "'Stretched' and 'glittering' make the sea seem immense and beautiful, yet 'dark' hints at the unknown.",
                 working: "\\text{awe}",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "**(a)** Awe — vastness that is both beautiful and slightly frightening",
+            finalAnswer:
+              "**(a)** Awe — vastness that is both beautiful and slightly frightening",
           },
         },
         {
@@ -1614,9 +1665,15 @@ export const lesson1011: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Tomas counts crates for nine days without sleeping" },
+              {
+                id: "a",
+                text: "Tomas counts crates for nine days without sleeping",
+              },
               { id: "b", text: "Tomas loses the cello during a storm at sea" },
-              { id: "c", text: "Tomas finishes his paperwork and boards the ferry with precious cargo, greeted by someone waiting" },
+              {
+                id: "c",
+                text: "Tomas finishes his paperwork and boards the ferry with precious cargo, greeted by someone waiting",
+              },
               { id: "d", text: "The girl sails the ferry across the ocean" },
             ],
             correctChoiceId: "c",
@@ -1626,18 +1683,21 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Summary",
-                statement: "A summary captures the main events: paperwork done, boarding, precious cello, waiting girl.",
+                statement:
+                  "A summary captures the main events: paperwork done, boarding, precious cello, waiting girl.",
               },
             ],
             steps: [
               {
-                reasoning: "The extract covers signing, boarding, the cargo (incl. cello) and the girl waving — option (b) captures all.",
+                reasoning:
+                  "The extract covers signing, boarding, the cargo (incl. cello) and the girl waving — option (b) captures all.",
                 working: "\\text{main events}",
                 marks: 1,
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(c)** Tomas finishes his paperwork and boards the ferry with precious cargo, greeted by someone waiting",
+            finalAnswer:
+              "**(c)** Tomas finishes his paperwork and boards the ferry with precious cargo, greeted by someone waiting",
           },
         },
         {
@@ -1693,7 +1753,8 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Mixed retrieval",
-                statement: "Retrieve literal details from different parts of the text.",
+                statement:
+                  "Retrieve literal details from different parts of the text.",
               },
             ],
             steps: [
@@ -1742,13 +1803,15 @@ export const lesson1011: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The extract has three blocks of text separated by blank lines.",
+                reasoning:
+                  "The extract has three blocks of text separated by blank lines.",
                 working: "\\text{3}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Each block develops one stage: harbour, jetty, boarding.",
+                reasoning:
+                  "Each block develops one stage: harbour, jetty, boarding.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1821,18 +1884,21 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Detail analysis",
-                statement: "Small physical details signal transition — departure is final.",
+                statement:
+                  "Small physical details signal transition — departure is final.",
               },
             ],
             steps: [
               {
-                reasoning: "The gangway lifting is the moment of no return — the ferry is leaving.",
+                reasoning:
+                  "The gangway lifting is the moment of no return — the ferry is leaving.",
                 working: "\\text{departure}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "It marks the end of his nine days of work — transition to the journey.",
+                reasoning:
+                  "It marks the end of his nine days of work — transition to the journey.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1853,22 +1919,26 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Atmosphere",
-                statement: "Combine details: glittering sea, lifting gangway, thought of sleep.",
+                statement:
+                  "Combine details: glittering sea, lifting gangway, thought of sleep.",
               },
             ],
             steps: [
               {
-                reasoning: "The 'dark and glittering' sea creates a mood of awe and possibility.",
+                reasoning:
+                  "The 'dark and glittering' sea creates a mood of awe and possibility.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "The lifting gangway and finished paperwork give a sense of completion.",
+                reasoning:
+                  "The lifting gangway and finished paperwork give a sense of completion.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Thinking of sleep for the first time in nine days adds calm relief.",
+                reasoning:
+                  "Thinking of sleep for the first time in nine days adds calm relief.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1889,7 +1959,8 @@ export const lesson1011: Lesson = {
               {
                 kind: "skill",
                 name: "Summary",
-                statement: "Cover all four required elements in your own words, one per sentence.",
+                statement:
+                  "Cover all four required elements in your own words, one per sentence.",
               },
             ],
             steps: [
@@ -1900,17 +1971,20 @@ export const lesson1011: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Sentence 2: cargo — tea, coffee and a precious cello.",
+                reasoning:
+                  "Sentence 2: cargo — tea, coffee and a precious cello.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Sentence 3: girl waving on the far jetty with her dog.",
+                reasoning:
+                  "Sentence 3: girl waving on the far jetty with her dog.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Sentence 4: Tomas boards exhausted but relieved, thinking of sleep.",
+                reasoning:
+                  "Sentence 4: Tomas boards exhausted but relieved, thinking of sleep.",
                 marks: 1,
                 markCode: "AO3",
               },

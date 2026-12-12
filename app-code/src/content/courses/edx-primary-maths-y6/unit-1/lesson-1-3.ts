@@ -35,6 +35,23 @@ export const lesson63: Lesson = {
           {
             heading: "Any denominators",
             body: "Find the **lowest common denominator** (LCM of denominators). 2/3 + 1/4: LCM of 3,4 = 12 → 8/12 + 3/12 = 11/12. 5/6 − 1/4: LCM = 12 → 10/12 − 3/12 = 7/12.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Rewriting with denominator 12",
+                  columns: ["Fraction", "As twelfths"],
+                  rows: [
+                    ["2/3", "8/12"],
+                    ["1/4", "3/12"],
+                    ["5/6", "10/12"],
+                    ["1/3", "4/12"],
+                  ],
+                },
+              ],
+              caption:
+                "Once denominators match, add or subtract the numerators only.",
+            },
           },
           {
             heading: "Multiplying fractions",
@@ -51,6 +68,22 @@ export const lesson63: Lesson = {
         workedExample: {
           problem: "Calculate 2/3 + 1/4.",
           solution: "LCM 12: 8/12 + 3/12 = 11/12.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "2/3 + 1/4 with denominator 12",
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Common denominator", "LCM of 3 and 4 = 12"],
+                  ["Rewrite", "2/3 = 8/12; 1/4 = 3/12"],
+                  ["Add numerators", "8/12 + 3/12 = 11/12"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "Denominators stay the same when adding fractions.",
+          },
         },
       },
       questions: [
@@ -215,6 +248,60 @@ export const lesson63: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm6-u1-fr-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows fractions rewritten with denominator 12. Use it to calculate 5/6 − 1/4.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rewriting with denominator 12",
+                columns: ["Fraction", "As twelfths"],
+                rows: [
+                  ["5/6", "10/12"],
+                  ["1/4", "3/12"],
+                  ["1/3", "4/12"],
+                  ["2/3", "8/12"],
+                ],
+              },
+            ],
+            caption: "Find the twelfths for 5/6 and 1/4, then subtract.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Common denominator",
+                statement: "From the table: 5/6 = 10/12 and 1/4 = 3/12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the table: 10/12 − 3/12.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Subtract numerators: 10 − 3 = 7, denominator stays 12.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 7/12 (already in simplest form).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "7/12",
+            commonErrors: [
+              "Subtracting the denominators as well — only numerators are subtracted.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -231,6 +318,21 @@ export const lesson63: Lesson = {
           {
             heading: "Percentages",
             body: "Percentages = parts per hundred. 15% of £80 = 0.15 × 80 = £12, or 10% (£8) + 5% (£4) = £12. **Percentage change**: increase = new − old; % change = change ÷ original × 100. £80 → £92: increase £12; 12/80 = 15%.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Percentages of £80",
+                  columns: ["Percentage", "Amount"],
+                  rows: [
+                    ["10%", "£8"],
+                    ["5%", "£4"],
+                    ["15%", "£12"],
+                  ],
+                },
+              ],
+              caption: "Build harder percentages from 10% and 5% chunks.",
+            },
           },
         ],
         keyFormulas: [
@@ -243,6 +345,22 @@ export const lesson63: Lesson = {
         workedExample: {
           problem: "What is 15% of 80?",
           solution: "10% = 8; 5% = 4; 15% = 12.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "15% of 80",
+                columns: ["Part", "Working", "Amount"],
+                rows: [
+                  ["10% of 80", "80 ÷ 10", "8"],
+                  ["5% of 80", "half of 8", "4"],
+                  ["15% of 80", "8 + 4", "12"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "15% = 10% + 5%.",
+          },
         },
       },
       questions: [
@@ -420,6 +538,58 @@ export const lesson63: Lesson = {
             finalAnswer: "£40; £36; 28%",
             commonErrors: [
               "Adding 20% + 10% = 30% — successive percentages don't add.",
+            ],
+          },
+        },
+        {
+          id: "edpm6-u1-dp-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows percentages of 60. What is 20% of 60?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percentages of 60",
+                columns: ["Percentage", "Of 60"],
+                rows: [
+                  ["10%", "6"],
+                  ["25%", "15"],
+                  ["50%", "30"],
+                ],
+              },
+            ],
+            caption: "20% is double 10%.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 12 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Percentage of an amount",
+                statement: "20% = 2 × 10%; the table gives 10% of 60 = 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From the table, 10% of 60 = 6, so 20% = 2 × 6.",
+                working: "2 × 6 = 12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "20% of 60 = 12.",
+                working: "12",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "12",
+            commonErrors: [
+              "Answering 20 — confusing the percentage with the amount.",
             ],
           },
         },

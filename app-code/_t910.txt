@@ -1,0 +1,114 @@
+1638: # IB Diploma Mathematics – Topic 9: Venn Diagrams and Probability
+1640: ## Set 1: Foundation
+1642: 1. In a class of 30 students, 18 study Mathematics, 12 study Physics, and 5 study both subjects. Find the probability that a randomly selected student studies:
+1648: 2. Let \(A\) and \(B\) be two events such that \(P(A)=0.6\), \(P(B)=0.4\), and \(P(A\cap B)=0.2\). Find:
+1654: 3. In a group of 40 students, 25 play football, 16 play basketball, and 9 play both. Find the number who play:
+1660: 4. Given \(P(A)=0.7\), \(P(B)=0.5\), and \(P(A\cup B)=0.9\), calculate \(P(A\cap B)\).
+1662: 5. A survey of 50 people shows that 32 like tea, 28 like coffee, and 15 like both. Find the probability that a randomly selected person:
+1668: 6. In a Venn diagram, \(P(A\cap B)=0.15\), \(P(A\cap B')=0.25\), \(P(A'\cap B)=0.35\). Find:
+1674: 7. Given \(P(A)=0.45\), \(P(B)=0.55\), and \(P(A\cap B)=0.3\), find the probability that exactly one of \(A\) or \(B\) occurs.
+1676: 8. A school has 100 students. 60 study Biology, 45 study Chemistry, and 25 study both. Find the probability that a student selected at random studies neither subject.
+1678: 9. Given \(P(A\cup B)=0.8\), \(P(A)=0.5\), and \(P(A\cap B)=0.2\), calculate \(P(B)\).
+1680: 10. Two events \(A\) and \(B\) have probabilities \(0.3\) and \(0.6\), respectively. If they are mutually exclusive, find:
+1685: ## Set 2: Intermediate
+1687: 11. In a survey of 80 students, 42 study French, 35 study German, and 18 study both. Determine the number of students who study:
+1693: 12. In a group of 120 people, 65 own a laptop, 58 own a tablet, and 30 own both. Calculate the probability that a randomly selected person owns:
+1699: 13. Let \(A\) and \(B\) be events with \(P(A)=0.65\), \(P(B)=0.55\), and \(P(A\cup B)=0.85\). Find:
+1705: 14. A survey of 200 households finds that 110 have a television subscription, 95 have an internet subscription, and 70 have both. Find the number of households that have:
+1711: 15. In a class, 70% of students study Mathematics, 60% study Economics, and 45% study both. Find the probability that a randomly selected student studies Mathematics or Economics, but not both.
+1713: 16. Given \(P(A\cap B')=0.28\), \(P(A'\cap B)=0.32\), and \(P(A'\cap B')=0.18\), find:
+1719: 17. In a group of 150 students, 85 study Chemistry, 75 study Biology, and 40 study both. Find the probability that a randomly selected student studies Biology, given that they study Chemistry.
+1721: 18. Let \(A\) and \(B\) be events such that \(P(A)=0.4\), \(P(B)=0.7\), and \(P(A\cap B')=0.15\). Calculate:
+1727: 19. A school survey shows that 55% of students play football, 40% play volleyball, and 20% play neither. Find the probability that a randomly selected student plays both sports.
+1729: 20. Given \(P(A\cup B)=0.92\), \(P(A\cap B')=0.31\), and \(P(A'\cap B)=0.42\), determine all four regions of the Venn diagram.
+1731: ## Set 3: Upper Intermediate – Three-Set Venn Diagrams
+1733: 21. In a group of 100 students, 50 study Mathematics, 45 study Physics, and 40 study Chemistry. Also, 20 study Mathematics and Physics, 18 study Mathematics and Chemistry, 15 study Physics and Chemistry, and 8 study all three subjects. Find the number who study:
+1740: 22. Let \(A\), \(B\), and \(C\) be events. Given:
+1752: 23. In a survey of 150 people, 80 like football, 65 like basketball, and 60 like tennis. Also, 35 like football and basketball, 30 like football and tennis, 25 like basketball and tennis, and 15 like all three. Find the number who like:
+1759: 24. Three events \(A\), \(B\), and \(C\) have:
+1774: 25. In a school of 200 students, 120 study Mathematics, 100 study Physics, and 90 study Chemistry. Of these, 60 study Mathematics and Physics, 50 study Mathematics and Chemistry, 45 study Physics and Chemistry, and 30 study all three. Find the number who study exactly two subjects.
+1776: 26. Given:
+1788: 27. In a group of 300 people, 180 use social media platform \(A\), 150 use platform \(B\), and 120 use platform \(C\). Also, 90 use \(A\) and \(B\), 75 use \(A\) and \(C\), 60 use \(B\) and \(C\), and 40 use all three. Determine the number who use:
+1794: 28. Let \(A\), \(B\), and \(C\) be events such that:
+1809: 29. A survey of 240 students shows that 130 study Mathematics, 110 study Biology, and 100 study Chemistry. The numbers studying each pair are 60, 55, and 50 respectively, while 25 study all three. Find the probability that a randomly selected student studies:
+1815: 30. Given three events \(A\), \(B\), and \(C\), determine \(P(A'\cap B'\cap C')\) if:
+1820: ## Set 4: Advanced IB Applications
+1822: 31. A university survey of 500 students finds that 280 study Mathematics, 240 study Physics, and 200 study Computer Science. A total of 130 study Mathematics and Physics, 110 study Mathematics and Computer Science, and 90 study Physics and Computer Science. If 60 study all three subjects, find the p
+1824: 32. In a population, the probabilities of three events are:
+1836: 33. A survey of 400 households records ownership of three devices: smartphones, tablets, and laptops. The results show that 320 own smartphones, 240 own tablets, and 200 own laptops. Also, 190 own smartphones and tablets, 160 own smartphones and laptops, 130 own tablets and laptops, and 100 own all 
+1838: 34. Events \(A\), \(B\), and \(C\) satisfy:
+1853: 35. In a school, 65% of students study French, 55% study Spanish, and 40% study German. Also, 30% study French and Spanish, 25% study French and German, and 20% study Spanish and German. If 12% study all three languages, find the percentage who study exactly one language.
+1855: 36. A company has 1,000 employees. Of these, 600 use software \(A\), 550 use software \(B\), and 450 use software \(C\). A total of 350 use \(A\) and \(B\), 280 use \(A\) and \(C\), 250 use \(B\) and \(C\), and 180 use all three. Find the number who use at least two software packages.
+1857: 37. Let \(A\), \(B\), and \(C\) be events with:
+1873: 38. A survey of 300 people shows that 170 watch channel \(A\), 150 watch channel \(B\), and 130 watch channel \(C\). A total of 80 watch \(A\) and \(B\), 70 watch \(A\) and \(C\), 65 watch \(B\) and \(C\), and 40 watch all three. Find the probability that a person who watches channel \(A\) also watc
+1875: 39. In a group of 250 students, 140 study Mathematics, 130 study Economics, and 120 study Business Studies. The number studying Mathematics and Economics is 70, Mathematics and Business Studies is 65, and Economics and Business Studies is 60. If 35 study all three, determine the number studying none
+1877: 40. Events \(A\), \(B\), and \(C\) are such that:
+1901: ## Set 5: IB Challenge
+1903: 41. Three events \(A\), \(B\), and \(C\) satisfy:
+1915: 42. In a survey of 500 people, 280 read newspaper \(A\), 250 read newspaper \(B\), and 220 read newspaper \(C\). A total of 150 read \(A\) and \(B\), 130 read \(A\) and \(C\), and 120 read \(B\) and \(C\). If 70 read none of the newspapers, find the number who read all three newspapers.
+1917: 43. Events \(A\), \(B\), and \(C\) satisfy:
+1932: 44. In a population, \(P(A)=0.7\), \(P(B)=0.65\), and \(P(C)=0.6\). Suppose:
+1941: 45. A school has 600 students. 350 study Mathematics, 300 study Physics, and 280 study Chemistry. The number studying Mathematics and Physics is 180, Mathematics and Chemistry is 160, and Physics and Chemistry is 150. Find the minimum number of students who must study all three subjects.
+1943: 46. Let \(A\), \(B\), and \(C\) be events with:
+1953: 47. In a group of 400 students, 220 study Mathematics, 200 study Physics, and 180 study Chemistry. At least one subject is studied by 350 students. If 100 study Mathematics and Physics, 90 study Mathematics and Chemistry, and 80 study Physics and Chemistry, find the number who study all three subjec
+1955: 48. Let \(A\), \(B\), and \(C\) be events. Given:
+1968: 49. Three events \(A\), \(B\), and \(C\) satisfy:
+1977: 50. A university conducts a survey of 1,000 students to determine participation in three activities: debating, music, and sports. The results show that 520 participate in debating, 480 in music, and 450 in sports. A total of 250 participate in debating and music, 220 in debating and sports, and 200 
+1983: ### user
+1986: ### assistant
+1987: # IB Diploma Mathematics – Topic 10: Probability Trees and Tree Diagrams
+1989: ## Set 1: Foundation
+1991: 1. A bag contains 4 red balls and 6 blue balls. One ball is selected at random. Draw a probability tree diagram and find the probability of selecting:
+1995: 2. A fair coin is tossed twice. Draw a tree diagram and find the probability of obtaining:
+2000: 3. A box contains 5 green pens and 3 black pens. Two pens are selected with replacement. Find the probability that:
+2005: 4. A fair die is rolled twice. Find the probability that:
+2010: 5. A bag contains 3 red and 7 yellow counters. A counter is selected, its colour recorded, and it is replaced. A second counter is selected. Find the probability of selecting two counters of the same colour.
+2012: 6. A student has a probability of 0.7 of passing Mathematics and 0.8 of passing Physics. Assuming the results are independent, find the probability that the student:
+2017: 7. A machine produces an item that is defective with probability 0.04. Two items are selected independently. Find the probability that:
+2022: 8. A weather forecast predicts a probability of 0.6 of rain on Saturday and 0.4 of rain on Sunday. Assuming independence, calculate the probability that it rains on both days.
+2024: 9. A fair coin is tossed three times. Find the probability of obtaining:
+2030: 10. A bag contains 2 white balls and 5 black balls. Two balls are selected with replacement. Find the probability that the two balls have different colours.
+2032: ## Set 2: Intermediate – Sampling Without Replacement
+2034: 11. A bag contains 5 red balls and 4 blue balls. Two balls are selected without replacement. Find the probability that:
+2040: 12. A box contains 6 green and 4 yellow counters. Two counters are selected without replacement. Draw a tree diagram and find the probability of selecting at least one yellow counter.
+2042: 13. A class contains 12 boys and 18 girls. Two students are selected at random without replacement. Find the probability that:
+2047: 14. A bag contains 3 white, 4 black, and 5 red balls. Two balls are selected without replacement. Find the probability that both balls are of the same colour.
+2049: 15. A box contains 8 working batteries and 2 defective batteries. Two batteries are selected without replacement. Find the probability that at least one is defective.
+2051: 16. A card is selected from a standard deck of 52 cards and is not replaced. A second card is then selected. Find the probability that:
+2056: 17. A bag contains 7 red counters and 5 blue counters. Three counters are selected without replacement. Find the probability that all three are red.
+2058: 18. A committee has 5 men and 7 women. Two members are selected randomly without replacement. Find the probability that the committee selection includes at least one woman.
+2060: 19. A box contains 4 faulty and 16 non-faulty components. Two components are selected without replacement. Find the probability that:
+2065: 20. A bag contains 5 red, 3 blue, and 2 green balls. Two balls are selected without replacement. Find the probability that the second ball is green.
+2067: ## Set 3: Upper Intermediate – Conditional Branching
+2069: 21. A factory uses two machines, \(M_1\) and \(M_2\). Machine \(M_1\) produces 60% of the items, while \(M_2\) produces 40%. The probability of a defective item from \(M_1\) is 0.03 and from \(M_2\) is 0.05. Draw a tree diagram and find the probability that a randomly selected item is defective.
+2071: 22. A student travels to school by bus with probability 0.7 and by train with probability 0.3. The probability of arriving late by bus is 0.1, while the probability of arriving late by train is 0.2. Find the probability that the student arrives late.
+2073: 23. A company has two suppliers, \(A\) and \(B\). Supplier \(A\) provides 70% of its products and supplier \(B\) provides 30%. The probability of a defective product from \(A\) is 0.02 and from \(B\) is 0.06. Find the probability that a randomly selected product is:
+2078: 24. A weather model predicts that it will rain on a given day with probability 0.3. If it rains, the probability of heavy traffic is 0.8. If it does not rain, the probability of heavy traffic is 0.2. Find the probability of heavy traffic.
+2080: 25. A student can reach school using either route \(A\) or route \(B\). The student uses route \(A\) with probability 0.65 and route \(B\) with probability 0.35. The probability of being late using route \(A\) is 0.08 and using route \(B\) is 0.15. Find the probability that the student:
+2085: 26. A medical test has a probability of 0.95 of giving a positive result when a person has a disease. It has a probability of 0.08 of giving a positive result when a person does not have the disease. The probability that a randomly selected person has the disease is 0.02. Draw a tree diagram and fin
+2087: 27. A company manufactures products in two factories. Factory \(A\) produces 55% of the products and Factory \(B\) produces 45%. The probability that a product from Factory \(A\) passes inspection is 0.96, while the corresponding probability for Factory \(B\) is 0.92. Find the probability that a ran
+2089: 28. A football team wins a match with probability 0.6. If it wins, the probability that it scores more than two goals is 0.7. If it does not win, the probability that it scores more than two goals is 0.2. Find the probability that the team scores more than two goals.
+2091: 29. A bank classifies customers as low-risk or high-risk. The probability that a customer is low-risk is 0.75. The probability that a low-risk customer defaults on a loan is 0.02, while the probability that a high-risk customer defaults is 0.15. If the probability of a customer being high-risk is 0.
+2093: 30. A product is selected from one of three factories \(A\), \(B\), and \(C\), which produce 40%, 35%, and 25% of total production respectively. Their defect probabilities are 0.02, 0.04, and 0.06 respectively. Find the probability that a randomly selected product is defective.
+2095: ## Set 4: Advanced IB Applications
+2097: 31. A disease affects 3% of a population. A medical test has a sensitivity of 96% and a specificity of 92%. A randomly selected person is tested.
+2102: 32. A company receives components from three suppliers. Supplier \(A\) provides 50%, supplier \(B\) provides 30%, and supplier \(C\) provides 20% of all components. Their respective defect rates are 1%, 3%, and 5%.
+2107: 33. A student takes two independent examinations. The probability of passing the first examination is 0.8. The probability of passing the second examination is 0.7 if the student passes the first, and 0.5 if the student fails the first.
+2113: 34. A company has two production lines, \(A\) and \(B\). Line \(A\) produces 65% of all items. The probability of an item being defective is 0.04 for line \(A\) and 0.07 for line \(B\). An item is selected at random.
+2117: 35. A football team plays two matches. The probability of winning the first match is 0.65. If the team wins the first match, the probability of winning the second is 0.75. If it loses the first match, the probability of winning the second is 0.4.
+2123: 36. A box contains 4 red and 6 blue balls. Two balls are selected without replacement. If the first ball is red, a third ball is added to the box, and if the first ball is blue, no ball is added. Find the probability that the second ball is red.
+2125: 37. A medical screening programme tests a population in which 4% of people have a particular condition. The test gives a positive result for 98% of people with the condition and a negative result for 95% of people without it.
+2130: 38. A manufacturer uses two machines, \(A\) and \(B\). Machine \(A\) produces 70% of the output and machine \(B\) produces 30%. The probability that an item from \(A\) is defective is 0.02. The probability that an item from \(B\) is defective is 0.05. Two items are selected independently from the to
+2132: 39. A student answers a multiple-choice question correctly with probability 0.75. If the student answers the first question correctly, the probability of answering the second correctly is 0.9. If the student answers the first question incorrectly, the probability of answering the second correctly is
+2137: 40. A company receives 60% of its orders from online customers and 40% from in-store customers. The probability of an order being returned is 0.08 for online customers and 0.03 for in-store customers. Two orders are selected independently. Find the probability that exactly one order is returned.
+2139: ## Set 5: IB Challenge
+2141: 41. A medical condition affects 2% of a population. A test has sensitivity 97% and specificity 94%.
+2146: 42. A factory operates three machines \(A\), \(B\), and \(C\), producing 45%, 35%, and 20% of all items respectively. Their defect rates are 2%, 4%, and 7%.
+2151: 43. A student sits three examinations. The probability of passing the first is 0.8. The probability of passing the second is 0.9 if the first is passed, and 0.6 otherwise. The probability of passing the third is 0.85 if both previous examinations are passed, 0.7 if exactly one is passed, and 0.4 if 
+2157: 44. A company manufactures products at factories \(A\), \(B\), and \(C\). Their production proportions are 0.5, 0.3, and 0.2 respectively. The probabilities of a product being defective are 0.02, 0.05, and 0.08 respectively. A product is selected and found to be defective.
+2162: 45. A bag contains 5 red and 4 blue balls. Two balls are selected without replacement. If both balls are red, one blue ball is added to the bag. If both balls are blue, one red ball is added. If the balls are of different colours, no ball is added. A third ball is then selected. Find the probability
+2164: 46. A company uses two suppliers, \(A\) and \(B\), to provide components. Supplier \(A\) provides 60% of components and supplier \(B\) provides 40%. The probability of a defective component is 0.03 from \(A\) and 0.06 from \(B\). A component is tested. If it is defective, it is replaced by a compone
+2166: 47. A population is screened for two independent medical conditions, \(A\) and \(B\). The probabilities of having the conditions are 0.04 and 0.06 respectively. A test for condition \(A\) has sensitivity 0.95 and specificity 0.98. A test for condition \(B\) has sensitivity 0.9 and specificity 0.96. 
+2168: 48. A basketball player takes three free throws. The probability of scoring the first is 0.8. If the first is scored, the probability of scoring the second is 0.85; otherwise, it is 0.65. If both first and second throws are scored, the probability of scoring the third is 0.9. If exactly one of the f
+2170: 49. A company receives products from three suppliers \(A\), \(B\), and \(C\), which supply 50%, 30%, and 20% respectively. The defect probabilities are 0.02, 0.04, and 0.08. A product is selected randomly and tested. If it is defective, it is tested again using an independent test with sensitivity 0
+2172: 50. A medical condition affects 5% of a population. Two independent diagnostic tests are used. Test \(A\) has sensitivity 96% and specificity 94%. Test \(B\) has sensitivity 92% and specificity 97%. Both tests are administered to a randomly selected person.

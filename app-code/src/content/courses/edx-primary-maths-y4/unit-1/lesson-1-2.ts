@@ -36,6 +36,22 @@ export const lesson42: Lesson = {
           {
             heading: "Column addition",
             body: "Line up digits by place value. Add ones first, then tens, hundreds, thousands. If a column totals 10 or more, **exchange**: write the ones digit and carry the tens. 456 + 378: ones 6+8=14 → write 4 carry 1; tens 5+7+1=13 → write 3 carry 1; hundreds 4+3+1=8 → 834.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "456 + 378 column by column",
+                  columns: ["Place", "456", "378", "Column total"],
+                  rows: [
+                    ["Ones", "6", "8", "14 → 4, carry 1"],
+                    ["Tens", "5", "7 + 1", "13 → 3, carry 1"],
+                    ["Hundreds", "4", "3 + 1", "8"],
+                  ],
+                },
+              ],
+              caption:
+                "Each column is added right to left, carrying the extra ten.",
+            },
           },
           {
             heading: "Checking answers",
@@ -53,6 +69,21 @@ export const lesson42: Lesson = {
           problem: "Calculate 2 456 + 1 789.",
           solution:
             "Ones: 6+9=15 → 5 carry 1. Tens: 5+8+1=14 → 4 carry 1. Hundreds: 4+7+1=12 → 2 carry 1. Thousands: 2+1+1=4. Answer: 4 245.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "2 456 + 1 789 column by column",
+                columns: ["Place", "2 456", "1 789", "Column total"],
+                rows: [
+                  ["Ones", "6", "9", "15 → 5, carry 1"],
+                  ["Tens", "5", "8 + 1", "14 → 4, carry 1"],
+                  ["Hundreds", "4", "7 + 1", "12 → 2, carry 1"],
+                  ["Thousands", "2", "1 + 1", "4"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -257,6 +288,54 @@ export const lesson42: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm4-u1-add-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table lines up the digits of two numbers by place value. What is 367 + 458?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Place", "367", "458"],
+                rows: [
+                  ["Hundreds", "3", "4"],
+                  ["Tens", "6", "5"],
+                  ["Ones", "7", "8"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 825, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Column addition",
+                statement:
+                  "Ones 15 → 5 c1; tens 11+1=12 → 2 c1; hundreds 7+1=8 → 825.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "7 + 8 = 15 → write 5 carry 1.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "6 + 5 + 1 = 12 → write 2 carry 1; 3 + 4 + 1 = 8.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 825.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "825",
+            commonErrors: ["Forgetting the carried 1 in the tens column."],
+          },
+        },
       ],
     },
     {
@@ -269,6 +348,22 @@ export const lesson42: Lesson = {
           {
             heading: "Column subtraction",
             body: "Line up digits, subtract ones first. If a digit is too small, **exchange**: borrow 1 from the next column (10 of the smaller place). 523 − 178: ones 3<8 → exchange: 13−8=5; tens 1<7 → exchange: 11−7=4; hundreds 4−1=3. Answer 345.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "523 − 178 column by column",
+                  columns: ["Place", "523", "178", "Column working"],
+                  rows: [
+                    ["Ones", "3", "8", "13 − 8 = 5 (exchanged)"],
+                    ["Tens", "2", "7", "11 − 7 = 4 (exchanged)"],
+                    ["Hundreds", "5", "1", "4 − 1 = 3"],
+                  ],
+                },
+              ],
+              caption:
+                "When a digit is too small, exchange 1 from the next column.",
+            },
           },
           {
             heading: "Checking and compensating",
@@ -289,6 +384,20 @@ export const lesson42: Lesson = {
           problem: "Calculate 5 000 − 2 345.",
           solution:
             "Exchange across zeros: 5 000 → 4 999 + 1. 9−5=4, 9−4=5, 9−3=6, 4−2=2. Answer: 2 655.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "5 000 − 2 345",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Exchange", "5 000 → 4 999 + 1", "4 999 + 1"],
+                  ["Subtract", "4 999 − 2 345", "2 654"],
+                  ["Add back", "+ 1", "2 655"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -492,6 +601,79 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "2 624; check 2 624 + 1 876 = 4 500; 3 580",
             commonErrors: ["Adding returns to borrowed instead of remaining."],
+          },
+        },
+        {
+          id: "edpm4-u1-sub-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows the distance from 2 345 to 7 000. What is 7 000 − 2 345?",
+          figure: {
+            kind: "geometry",
+            view: { x: [2200, 7200], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [2300, 0],
+                  [7100, 0],
+                ],
+              },
+              { t: "label", at: [2500, 0], text: "2500", offset: [0, -0.8] },
+              { t: "label", at: [5000, 0], text: "5000", offset: [0, -0.8] },
+              { t: "label", at: [7000, 0], text: "7000", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [2345, 0],
+                label: "2345",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [7000, 0],
+                label: "7000",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [2345, 0.5],
+                  [4700, 1.6],
+                  [7000, 0.5],
+                ],
+                label: "difference?",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Difference", answer: 4655, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Subtraction",
+                statement: "7 000 − 2 345 = 4 655.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Exchange through zeros: 7 000 − 2 345 = 4 655.",
+                working: "4655",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: 4 655 + 2 345 = 7 000. Answer: 4655.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "4655",
+            commonErrors: [
+              "Answering 4545 — miscounting the exchanged digits.",
+            ],
           },
         },
       ],

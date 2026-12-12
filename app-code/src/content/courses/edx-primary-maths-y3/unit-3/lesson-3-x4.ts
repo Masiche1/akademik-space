@@ -333,6 +333,73 @@ export const exam34: Lesson = {
             finalAnswer: "12/20",
           },
         },
+        {
+          id: "edpm3-u3-x4-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A film starts at 3:40 and lasts 35 minutes. Write the time it ends.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 13], y: [-2, 4] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [12, 0],
+                ],
+              },
+              { t: "label", at: [0, -0.8], text: "3:00", offset: [0, -0.3] },
+              { t: "label", at: [6, -0.8], text: "4:00", offset: [0, -0.3] },
+              { t: "label", at: [12, -0.8], text: "5:00", offset: [0, -0.3] },
+              {
+                t: "point",
+                at: [4.8, 0],
+                label: "3:40",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [7.2, 0],
+                label: "4:15",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [4.8, 0.5],
+                  [6, 1.5],
+                  [7.2, 0.5],
+                ],
+                label: "+35 min",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "End time", answer: "4:15" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Elapsed time",
+                statement: "Count on in minutes; bridge the hour if needed.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3:40 + 20 min = 4:00, then +15 min = 4:15.",
+                working: "3:40 + 35 min = 4:15",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 4:15.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "4:15",
+            commonErrors: ["Answering 3:75 — minutes cannot exceed 60."],
+          },
+        },
       ],
     },
   ],

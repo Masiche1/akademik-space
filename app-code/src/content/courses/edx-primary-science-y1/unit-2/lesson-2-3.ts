@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, moonPhasesFigure } from "../figures.ts";
 
 export const lesson113: Lesson = {
   id: "edps1-u2-lesson-2-3",
@@ -25,10 +26,12 @@ export const lesson113: Lesson = {
           {
             heading: "Pushes and pulls",
             body: "A **push** moves things away (pushing a swing, pushing a door open). A **pull** moves things towards (pulling a door, tugging a rope). Both are forces.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Pushes and pulls" }),
           },
           {
             heading: "Effects of forces",
             body: "Forces can: start movement (kick a ball), stop movement (catch a ball), change direction (bounce a ball), change speed (push harder = faster).",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"}], objectLabel: "object", caption: "Effects of forces" }),
           },
         ],
         keyFormulas: [
@@ -42,6 +45,7 @@ export const lesson113: Lesson = {
         workedExample: {
           problem: "Is opening a drawer a push or a pull?",
           solution: "Pull — you pull the handle towards you.",
+          figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Is opening a drawer a push or a pull?" }),
         },
       },
       questions: [
@@ -176,10 +180,12 @@ export const lesson113: Lesson = {
           {
             heading: "Types of movement",
             body: "Objects move in different ways: **fast/slow**, **straight/curved**, **up/down**, **spin**, **bounce**. We can describe movement: 'The ball rolled quickly in a straight line.'",
+            figure: acctTable(["Key point"], [["Objects move in different ways: fast/slow, straight/curved, up/down, spin, boun…"],["We can describe movement: 'The ball rolled quickly in a straight line."]], { caption: "Types of movement" }),
           },
           {
             heading: "Patterns",
             body: "Some movements repeat in patterns: the sun rises and sets daily, seasons change yearly, the moon phases cycle. Patterns help us predict what happens next.",
+            figure: moonPhasesFigure({ caption: "Patterns" }),
           },
         ],
         keyFormulas: [
@@ -194,6 +200,7 @@ export const lesson113: Lesson = {
           problem: "Describe a bouncing ball's movement.",
           solution:
             "It bounces up and down, getting lower each time until it stops.",
+          figure: acctTable(["Key point"], [["It bounces up and down, getting lower each time until it stops."]], { caption: "Describe a bouncing ball's movement." }),
         },
       },
       questions: [
@@ -331,6 +338,43 @@ export const lesson113: Lesson = {
             finalAnswer:
               "Alternating; next is day; e.g. seasons also repeat yearly",
             commonErrors: ["No pattern or prediction."],
+          },
+        },
+        {
+          id: "edps1-u2-mo-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Forces and Motion — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

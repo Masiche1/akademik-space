@@ -8,6 +8,7 @@ export const unit4: Unit = {
   id: "bus-u4",
   code: "4",
   title: "Finance and Accounting",
-  description: "Sources of business finance, financial statements including the balance sheet and profit and loss account, cash-flow forecasts, ratio analysis and break-even analysis.",
+  description:
+    "Sources of business finance, financial statements including the balance sheet and profit and loss account, cash-flow forecasts, ratio analysis and break-even analysis.",
   lessons: [lesson41, lesson42, lesson43, lesson44],
 };

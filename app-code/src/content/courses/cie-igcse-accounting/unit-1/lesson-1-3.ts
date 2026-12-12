@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable } from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "cieiacct-u1-lesson-1-3",
@@ -50,10 +51,57 @@ export const lesson13: Lesson = {
           {
             heading: "Core concepts",
             body: "**Business entity**: the firm's accounts exclude the owner's personal transactions. **Going concern**: assets are valued on the assumption the business keeps trading. **Money measurement**: only items with a money value appear — the owner's reputation or staff skill are not recorded. **Accruals (matching)**: revenue is matched with the expenses that earned it in the same period.",
+            figure: acctTable(
+              ["Concept", "Rule it enforces"],
+              [
+                [
+                  "Business entity",
+                  "Only the firm's transactions enter the books — never the owner's personal ones",
+                ],
+                [
+                  "Going concern",
+                  "Assets are valued assuming the business keeps trading",
+                ],
+                [
+                  "Money measurement",
+                  "Only items measurable in money are recorded",
+                ],
+                [
+                  "Accruals (matching)",
+                  "Revenue is matched with the expenses that earned it, in the same period",
+                ],
+              ],
+              { caption: "The four core accounting concepts." },
+            ),
           },
           {
             heading: "Conventions for objectivity",
             body: "**Prudence**: do not anticipate profits, but do provide for foreseeable losses — e.g. create a provision for doubtful debts. **Consistency**: use the same methods each year so results are comparable. **Materiality**: only items significant enough to affect decisions need careful treatment. **Duality (double entry)**: every transaction has two equal effects — a debit and a credit.",
+            figure: acctTable(
+              ["Convention", "What it requires"],
+              [
+                [
+                  "Prudence",
+                  "Don't anticipate profits; do provide for foreseeable losses",
+                ],
+                [
+                  "Consistency",
+                  "Use the same methods year to year for comparability",
+                ],
+                [
+                  "Materiality",
+                  "Only items big enough to affect decisions need careful treatment",
+                ],
+                [
+                  "Duality",
+                  "Every transaction has two equal effects — a debit and a credit",
+                ],
+              ],
+              {
+                caption:
+                  "Conventions keep accounting objective and comparable.",
+              },
+            ),
           },
           {
             heading: "Why concepts matter",
@@ -293,7 +341,10 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "Rent owed to the landlord of \\$1,200" },
               { id: "b", text: "A delivery van costing \\$8,000" },
-              { id: "c", text: "The owner's reputation in the local community" },
+              {
+                id: "c",
+                text: "The owner's reputation in the local community",
+              },
               { id: "d", text: "Cash in the bank of \\$3,500" },
             ],
             correctChoiceId: "c",
@@ -315,7 +366,8 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(c) The owner's reputation cannot be measured in money.",
+            finalAnswer:
+              "(c) The owner's reputation cannot be measured in money.",
           },
         },
         {
@@ -402,9 +454,7 @@ export const lesson13: Lesson = {
           stem: "Rent of \\$18,000 is paid in advance on 1 October covering 12 months. The financial year ends on 31 December. Applying the accruals concept, calculate the prepaid rent balance at 31 December.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Prepaid rent", answer: 13500, unit: "$" },
-            ],
+            parts: [{ label: "Prepaid rent", answer: 13500, unit: "$" }],
           },
           markscheme: {
             principles: [
@@ -486,8 +536,7 @@ export const lesson13: Lesson = {
               {
                 kind: "principle",
                 name: "Entity concept",
-                statement:
-                  "Business and owner finances must be kept separate.",
+                statement: "Business and owner finances must be kept separate.",
               },
             ],
             steps: [
@@ -512,9 +561,7 @@ export const lesson13: Lesson = {
             ],
             finalAnswer:
               "Holiday = breach of business entity concept; unrecorded car use = breach of money measurement/completeness.",
-            commonErrors: [
-              "Naming the wrong concept for each situation.",
-            ],
+            commonErrors: ["Naming the wrong concept for each situation."],
           },
         },
         {
@@ -561,7 +608,8 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(a) Anticipate no profits but provide for all possible losses.",
+            finalAnswer:
+              "(a) Anticipate no profits but provide for all possible losses.",
           },
         },
         {
@@ -658,9 +706,7 @@ export const lesson13: Lesson = {
           stem: "At 31 December, electricity of \\$1,500 has been used but not yet paid. Applying the accruals concept, state the amount of accrued expense and the adjusting entry required.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Accrued expense", answer: 1500, unit: "$" },
-            ],
+            parts: [{ label: "Accrued expense", answer: 1500, unit: "$" }],
           },
           markscheme: {
             principles: [
@@ -838,6 +884,65 @@ export const lesson13: Lesson = {
             commonErrors: [
               "Confusing the two concepts — going concern affects valuation, consistency affects method choice.",
             ],
+          },
+        },
+        {
+          id: "cieiacct-u1-cnc-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "For each transaction state whether it is recorded in the business accounts: (i) owner buys groceries for the family, (ii) business buys office stationery on credit, (iii) owner invests extra \\$5,000 cash, (iv) owner takes \\$200 cash for personal use.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Name the accounting concept that justifies recording transactions (iii) and (iv) even though they involve the owner personally.",
+              marks: 2,
+            },
+          ],
+          stem: "A sole trader's records are being reviewed at year end.",
+          figure: acctTable(
+            ["Transaction", "Recorded?", "Concept applied"],
+            [
+              ["Owner buys family groceries", "No", "Business entity"],
+              ["Stationery bought on credit", "Yes", "—"],
+              ["Owner invests \\$5,000 cash", "?", "?"],
+              ["Owner takes \\$200 cash", "?", "?"],
+            ],
+            { title: "Which transactions enter the accounts?" },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Business entity",
+                statement:
+                  "The business is treated as separate from its owner — owner's personal transactions are excluded, business transactions with the owner are included.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "(i) No — personal. (ii) Yes. (iii) Yes — capital introduced. (iv) Yes — drawings.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The business entity concept — the business is a separate entity from the owner, so transactions between them ARE recorded.",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) (i) No, (ii) Yes, (iii) Yes, (iv) Yes. (b) Business entity concept — owner and business are separate.",
           },
         },
       ],

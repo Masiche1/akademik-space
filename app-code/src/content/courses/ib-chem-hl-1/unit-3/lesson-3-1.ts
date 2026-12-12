@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "chemhl-u1-lesson-3-1",
@@ -48,14 +49,75 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Building the cycle",
+            figure: processFigure(
+              [
+                {
+                  title: "Elements → gaseous atoms",
+                  subtitle: "atomisation: Na(s) + ½Cl₂(g)",
+                  icon: "atom",
+                },
+                {
+                  title: "Form gaseous ions",
+                  subtitle: "IE(Na) = +496; EA(Cl) = −349",
+                  icon: "zap",
+                },
+                {
+                  title: "Ions → ionic solid",
+                  subtitle: "lattice enthalpy released",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Born–Haber cycle for NaCl: the indirect route (atomise → ionise → electron gain → lattice) must equal the direct formation enthalpy by Hess's law.",
+              },
+            ),
             body: "For NaCl, the Born-Haber cycle connects two routes from elements in standard states to the ionic solid. Direct route: $\\Delta H_f$ (formation enthalpy). Indirect route: atomize Na ($+107$ kJ mol$^{-1}$), ionize Na ($+496$), atomize $\\frac{1}{2}$Cl$_2$ ($+121$), add electron to Cl ($-349$ electron affinity), then form the lattice ($-\\Delta H_{latt}$, exothermic). Hess's law says the two routes give the same total enthalpy, so $\\Delta H_f = \\Delta H_{atom}(Na) + IE + \\Delta H_{atom}(Cl) + EA - \\Delta H_{latt}$.",
           },
           {
             heading: "Using the cycle",
+            figure: acctTable(
+              ["Step", "ΔH / kJ mol⁻¹"],
+              [
+                ["Atomise Na(s)", "+107"],
+                ["Ionise Na(g) → Na⁺(g)", "+496"],
+                ["Atomise ½Cl₂(g)", "+121"],
+                ["Add e⁻ to Cl(g) → Cl⁻(g)", "−349"],
+                ["Form NaCl(s) lattice", "−786"],
+                ["Overall ΔH_f(NaCl)", "−411"],
+              ],
+              {
+                strongRows: [5],
+                caption:
+                  "Any unknown in the cycle is found by Hess's law: the two routes from elements to NaCl(s) have equal enthalpy.",
+              },
+            ),
             body: "The cycle can be rearranged to find any unknown: lattice enthalpy, formation enthalpy, ionization energy or electron affinity. For MgO (2+ and 2- ions) the cycle includes two ionization energies for Mg and two electron affinities considerations are avoided because O$^{2-}$ formation is handled via the Born-Haber lattice term directly. The lattice enthalpy is always large and exothermic — it is the energy released when gaseous ions pack into the solid.",
           },
           {
             heading: "Factors affecting lattice enthalpy",
+            figure: compareTables(
+              {
+                title: "Charge effect",
+                columns: ["Compound", "Ions", "Lattice enthalpy"],
+                rows: [
+                  ["MgO", "Mg²⁺, O²⁻", "very large"],
+                  ["NaCl", "Na⁺, Cl⁻", "smaller"],
+                ],
+              },
+              {
+                title: "Size effect",
+                columns: ["Compound", "Cation radius", "Lattice enthalpy"],
+                rows: [
+                  ["LiCl", "Li⁺ small", "larger"],
+                  ["KCl", "K⁺ larger", "smaller"],
+                ],
+              },
+              {
+                caption:
+                  "Lattice enthalpy grows with ionic charge (q₁q₂/r²) and shrinks as ionic radius increases.",
+              },
+            ),
             body: "Lattice enthalpy magnitude increases with ionic charge and decreases with ionic radius. MgO ($2+, 2-$) has a much larger lattice enthalpy than NaCl ($1+, 1-$) because the higher charges give stronger electrostatic attraction ($F \\propto \\frac{q_1 q_2}{r^2}$). Smaller ions also give larger lattice enthalpies — LiCl has a higher lattice enthalpy than KCl because Li$^+$ is smaller.",
           },
         ],
@@ -79,6 +141,20 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "Given: $\\Delta H_f$(NaCl) = $-411$ kJ mol$^{-1}$, $\\Delta H_{atom}$(Na) = $+107$, $IE$(Na) = $+496$, $\\Delta H_{atom}$(Cl) = $+121$, $EA$(Cl) = $-349$. Calculate the lattice enthalpy of NaCl.",
+          figure: acctTable(
+            ["Quantity", "ΔH / kJ mol⁻¹"],
+            [
+              ["ΔH_f(NaCl)", "−411"],
+              ["ΔH_atom(Na)", "+107"],
+              ["IE(Na)", "+496"],
+              ["ΔH_atom(Cl)", "+121"],
+              ["EA(Cl)", "−349"],
+            ],
+            {
+              caption:
+                "Born–Haber data for NaCl — rearrange $\\Delta H_f = 375 - \\Delta H_{latt}$ to find the lattice term.",
+            },
+          ),
           solution:
             "$\\Delta H_f = 107 + 496 + 121 - 349 - \\Delta H_{latt}$ → $-411 = 375 - \\Delta H_{latt}$ → $\\Delta H_{latt} = 375 + 411 = 786$ kJ mol$^{-1}$ exothermic, so lattice enthalpy = $-786$ kJ mol$^{-1}$.",
         },
@@ -976,14 +1052,78 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Dissolving ionic solids",
+            figure: processFigure(
+              [
+                {
+                  title: "Ionic solid",
+                  subtitle: "lattice must be broken",
+                  icon: "atom",
+                },
+                {
+                  title: "Gaseous ions",
+                  subtitle: "cost = +ΔH_latt (endothermic)",
+                  icon: "zap",
+                },
+                {
+                  title: "Hydrated ions",
+                  subtitle: "gain = ΔH_hyd (exothermic)",
+                  icon: "droplets",
+                },
+                {
+                  title: "Solution",
+                  subtitle: "ΔH_sol = ΔH_latt + ΣΔH_hyd",
+                  icon: "flask",
+                },
+              ],
+              {
+                caption:
+                  "Dissolution is a two-step energy balance: break the lattice (cost), then hydrate the ions (release).",
+              },
+            ),
             body: "When an ionic solid dissolves, two energy changes occur: (1) the lattice must be broken — this costs energy equal to the lattice enthalpy (endothermic, $+\\Delta H_{latt}$), and (2) the gaseous ions are hydrated by water — this releases energy equal to the hydration enthalpies (exothermic, $\\Delta H_{hyd}$). The solution enthalpy is $\\Delta H_{sol} = \\Delta H_{latt} + \\Delta H_{hyd}(cation) + \\Delta H_{hyd}(anion)$. Whether a salt dissolves exothermically or endothermically depends on which term dominates.",
           },
           {
             heading: "Hydration trends",
+            figure: acctTable(
+              ["Ion", "Charge", "Radius", "Hydration enthalpy"],
+              [
+                ["Al³⁺", "+3", "small", "very large (exothermic)"],
+                ["Mg²⁺", "+2", "small", "large"],
+                ["Na⁺", "+1", "medium", "moderate"],
+                ["Cs⁺", "+1", "large", "small"],
+                ["I⁻", "−1", "large", "small"],
+              ],
+              {
+                caption:
+                  "Hydration enthalpy grows with ionic charge and shrinks as ionic radius increases — small, highly charged ions bind water most strongly.",
+              },
+            ),
             body: "Hydration enthalpy magnitude decreases as ionic radius increases and increases with ionic charge. Small, highly charged ions (e.g. Mg$^{2+}$, Al$^{3+}$) are hydrated very strongly — their hydration enthalpies are large and exothermic. Large ions (e.g. Cs$^+$, I$^-$) are hydrated weakly. This is why MgSO$_4$ dissolves exothermically (hydration wins over lattice) while NaCl dissolves endothermically (lattice cost is relatively larger).",
           },
           {
             heading: "Predicting solubility",
+            figure: compareTables(
+              {
+                title: "Exothermic dissolution",
+                columns: ["Feature", "Example", "Result"],
+                rows: [
+                  ["Small, highly charged ions", "Nitrates, many sulfates", "Very soluble"],
+                  ["Hydration > lattice cost", "MgSO₄", "ΔH_sol < 0, feels hot"],
+                ],
+              },
+              {
+                title: "Endothermic / insoluble",
+                columns: ["Feature", "Example", "Result"],
+                rows: [
+                  ["Large, singly charged ions", "NaCl", "ΔH_sol > 0, feels cold"],
+                  ["Lattice > hydration gain", "Some carbonates, phosphates", "Less soluble"],
+                ],
+              },
+              {
+                caption:
+                  "Solubility and the sign of ΔH_sol are decided by the lattice–hydration balance.",
+              },
+            ),
             body: "Salts with small, highly charged ions tend to have large hydration enthalpies that can exceed lattice enthalpies → dissolve exothermically and are very soluble (e.g. nitrates, many sulfates). Salts with large ions and low charges may have lattice enthalpies exceeding hydration → dissolve endothermically or are insoluble (e.g. some carbonates, phosphates). The balance determines both solubility and whether dissolution feels hot or cold.",
           },
         ],
@@ -1007,6 +1147,29 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "Explain why anhydrous CuSO$_4$ dissolves exothermically in water while NaCl dissolves endothermically.",
+          figure: compareTables(
+            {
+              title: "CuSO₄",
+              columns: ["Factor", "CuSO₄", "NaCl"],
+              rows: [
+                ["Ions", "Cu²⁺ (small, +2), SO₄²⁻", "Na⁺, Cl⁻ (large, +1/−1)"],
+                ["Hydration", "Very strong", "Moderate"],
+                ["ΔH_sol", "Exothermic", "Endothermic"],
+              ],
+            },
+            {
+              title: "NaCl",
+              columns: ["Factor", "Value", "Consequence"],
+              rows: [
+                ["Lattice cost", "Not fully offset", "ΔH_sol > 0"],
+                ["Net effect", "Endothermic", "Absorbs heat"],
+              ],
+            },
+            {
+              caption:
+                "Doubly charged, small ions hydrate far more strongly than singly charged large ions.",
+            },
+          ),
           solution:
             "CuSO$_4$ has Cu$^{2+}$ (small, +2 charge) which is hydrated very strongly — the hydration enthalpy exceeds the lattice enthalpy, so dissolution is exothermic. NaCl has large singly charged ions with moderate hydration that doesn't fully offset the lattice cost, so dissolution is endothermic.",
         },

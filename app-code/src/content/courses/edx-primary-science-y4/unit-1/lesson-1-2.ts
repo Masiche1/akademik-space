@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, dataGraph } from "../figures.ts";
 
 export const lesson142: Lesson = {
   id: "edps4-u1-lesson-1-2",
@@ -28,10 +29,12 @@ export const lesson142: Lesson = {
           {
             heading: "Food webs",
             body: "Real ecosystems have **food webs** — many interconnected food chains. One organism eats several things and is eaten by several predators. Removing one species affects many others.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Food webs", arrowLabel: "energy" }),
           },
           {
             heading: "Trophic levels",
             body: "**Producers** (level 1) → **herbivores** (level 2) → **carnivores** (level 3+) → **top predators**. Energy decreases at each level — only ~10% passes to the next.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Trophic levels", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -43,6 +46,7 @@ export const lesson142: Lesson = {
           problem: "Why are top predators rare?",
           solution:
             "Little energy reaches the top — most is lost at each level.",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Why are top predators rare?", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -192,10 +196,12 @@ export const lesson142: Lesson = {
           {
             heading: "Habitat factors",
             body: "Habitats are shaped by **abiotic** (non-living: temperature, water, light, soil) and **biotic** (living: food, predators, competitors) factors. Different factors suit different organisms.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Habitat factors", arrowLabel: "energy" }),
           },
           {
             heading: "Microhabitats",
             body: "Small specific habitats within larger ones: under a log, in a pond, inside a tree. Many organisms live in microhabitats that offer protection or specific conditions.",
+            figure: acctTable(["Key point"], [["Small specific habitats within larger ones: under a log, in a pond, inside a tr…"],["Many organisms live in microhabitats that offer protection or specific conditio…"]], { caption: "Microhabitats" }),
           },
         ],
         keyFormulas: [
@@ -206,6 +212,7 @@ export const lesson142: Lesson = {
         workedExample: {
           problem: "Why do woodlice live under logs?",
           solution: "Microhabitat — damp, dark, protected from predators.",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Why do woodlice live under logs?", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -337,6 +344,43 @@ export const lesson142: Lesson = {
             finalAnswer:
               "Different animals need different conditions — pond for frogs, soil for worms, trees for birds — creating microhabitats",
             commonErrors: ["No habitat reasoning."],
+          },
+        },
+        {
+          id: "edps4-u1-ha-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Food Webs and Habitats — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

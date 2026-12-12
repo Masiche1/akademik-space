@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "cialfm-u6",
   code: "6",
   title: "Vectors and Probability",
-  description: "Three-dimensional vectors, lines and planes, discrete distributions, Poisson, normal and hypothesis testing.",
+  description:
+    "Three-dimensional vectors, lines and planes, discrete distributions, Poisson, normal and hypothesis testing.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

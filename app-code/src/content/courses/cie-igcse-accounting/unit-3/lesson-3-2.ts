@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  controlAccount,
+  journal,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "cieiacct-u3-lesson-3-2",
@@ -50,10 +57,46 @@ export const lesson32: Lesson = {
           {
             heading: "The eight errors",
             body: "Errors detectable by trial balance: **error of original entry** (wrong figure from document, both sides equally wrong), **error of commission** (right amount, wrong account of same type), **complete omission**, **error of principle** (wrong treatment), and **compensating errors**. Errors NOT detected by trial balance: **error of omission** (both sides), **error of commission** affecting both sides equally, **error of principle**, **error of original entry** where both postings use the wrong figure equally, and **complete reversal** of an entry.",
+            figure: acctTable(
+              ["Error type", "TB detects?", "Example"],
+              [
+                [
+                  "Error of original entry",
+                  "Yes (if one side wrong)",
+                  "Copied \$540 as \$450 — one side short \$90",
+                ],
+                [
+                  "Error of commission",
+                  "Yes (if one side wrong)",
+                  "Posted to wrong account of same type",
+                ],
+                ["Complete omission", "Yes", "Entry never posted at all"],
+                ["Error of principle", "No", "Capital item treated as revenue"],
+                ["Omission (both sides)", "No", "Whole transaction missing"],
+                ["Compensating errors", "No", "Two errors cancel out"],
+              ],
+              {
+                caption:
+                  "Only errors that unbalance the two sides show up in the trial balance.",
+              },
+            ),
           },
           {
             heading: "Suspense account",
             body: "When the correct account is unknown, the difference is temporarily placed in a **suspense account** (a real account in the general ledger). Once the error is found, journal entries transfer amounts out of suspense to the correct accounts. The suspense account must have a zero balance before final accounts are prepared.",
+            figure: controlAccount(
+              "Suspense account",
+              [
+                "Opening balance b/d (difference)",
+                "Amounts credited as errors found",
+                "Closing balance (must be nil)",
+              ],
+              ["Amounts debited as errors found", ""],
+              {
+                caption:
+                  "It is a temporary parking space — Dr and Cr entries must net to zero.",
+              },
+            ),
           },
           {
             heading: "Trial balance disagreement",
@@ -503,8 +546,14 @@ export const lesson32: Lesson = {
                 text: "A transaction was never recorded in the books at all",
               },
               { id: "b", text: "A transaction was entered on the wrong side" },
-              { id: "c", text: "A transaction was recorded in the wrong account" },
-              { id: "d", text: "A transaction was recorded with a wrong amount" },
+              {
+                id: "c",
+                text: "A transaction was recorded in the wrong account",
+              },
+              {
+                id: "d",
+                text: "A transaction was recorded with a wrong amount",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -513,7 +562,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Error of omission",
-                statement: "The transaction is completely left out of the books.",
+                statement:
+                  "The transaction is completely left out of the books.",
               },
             ],
             steps: [
@@ -754,6 +804,17 @@ export const lesson32: Lesson = {
           {
             heading: "How suspense works",
             body: "When the trial balance fails, the difference is entered to a suspense account on the side needed to make it agree. As errors are discovered, journal entries move amounts between suspense and the correct accounts. The suspense account must net to zero.",
+            figure: journal(
+              [
+                ["—", "Insurance", "300", ""],
+                ["—", "Suspense a/c", "", "300"],
+              ],
+              {
+                title: "Journal — correcting entry",
+                caption:
+                  "Each discovered error is corrected by a journal entry through suspense.",
+              },
+            ),
           },
           {
             heading: "Common corrections",
@@ -1115,7 +1176,8 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Journal: Dr suspense \\$900, Cr loan account \\$900.",
+                reasoning:
+                  "Journal: Dr suspense \\$900, Cr loan account \\$900.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1213,7 +1275,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Show a debit balance" },
-              { id: "b", text: "Be transferred to the profit and loss account" },
+              {
+                id: "b",
+                text: "Be transferred to the profit and loss account",
+              },
               { id: "c", text: "Equal the trial balance difference" },
               { id: "d", text: "Have a zero balance" },
             ],
@@ -1363,7 +1428,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Debit insurance \\$300 / Credit bank \\$300" },
-              { id: "b", text: "Debit suspense \\$300 / Credit insurance \\$300" },
+              {
+                id: "b",
+                text: "Debit suspense \\$300 / Credit insurance \\$300",
+              },
               { id: "c", text: "Debit bank \\$300 / Credit insurance \\$300" },
               {
                 id: "d",
@@ -1457,6 +1525,87 @@ export const lesson32: Lesson = {
               "(a) Dr suspense \\$500. (b) Dr rent / Cr suspense \\$500. (c) \\$0.",
           },
         },
+        {
+          id: "cieiacct-u3-suspense-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "State the suspense account entry needed to make the trial balance agree.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Error 1 is found: insurance of \\$400 was paid by cheque — the bank was credited but insurance was never debited. Give the correcting journal entry.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Error 2 is found: rent of \\$300 was paid by cheque — bank credited, rent never debited. Give the correcting journal entry.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "State the suspense account balance after both corrections.",
+              marks: 1,
+            },
+          ],
+          stem: "A trial balance fails: total credits exceed total debits by \\$700. The business later discovers two errors — (1) insurance \\$400 paid by cheque with only the bank credited, and (2) rent \\$300 paid by cheque with only the bank credited. Both errors are the same type.",
+          figure: controlAccount(
+            "Suspense account",
+            ["", "Credit corrections as errors found"],
+            ["Opening balance (TB difference) $700", ""],
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Suspense account",
+                statement:
+                  "Absorbs the trial balance difference until errors are found; must net to zero.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Credits exceed debits by \\$700 → suspense is debited \\$700 to balance the trial balance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Dr insurance \\$400 / Cr suspense \\$400.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Dr rent \\$300 / Cr suspense \\$300.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Suspense Cr balance was \\$700; credits of \\$400 + \\$300 clear it fully → \\$0.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Dr suspense \\$700. (b) Dr insurance / Cr suspense \\$400. (c) Dr rent / Cr suspense \\$300. (d) \\$0 — suspense is cleared.",
+            commonErrors: [
+              "Opening suspense on the wrong side — credits exceeding debits means a debit suspense entry.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1473,6 +1622,18 @@ export const lesson32: Lesson = {
           {
             heading: "Key relationships",
             body: "**Capital** = assets − liabilities. **Closing capital** = opening capital + profit − drawings. **Gross profit** = sales − cost of sales. **Cost of sales** = opening inventory + purchases − closing inventory. **Net profit** = gross profit − expenses. Work backwards from known figures.",
+            figure: processFigure(
+              [
+                { title: "Opening capital", subtitle: "last year end" },
+                { title: "+ Net profit", subtitle: "earned this year" },
+                { title: "− Drawings", subtitle: "owner withdrawals" },
+                { title: "= Closing capital", subtitle: "this year end" },
+              ],
+              {
+                caption:
+                  "The capital chain — rearrange to solve for any missing figure.",
+              },
+            ),
           },
           {
             heading: "Method",
@@ -1498,6 +1659,21 @@ export const lesson32: Lesson = {
           problem:
             "Opening capital \\$20,000; net profit \\$8,000; closing capital \\$24,000. Find drawings.",
           solution: "Drawings = 20,000 + 8,000 − 24,000 = \\$4,000.",
+          figure: acctTable(
+            ["Item", "$"],
+            [
+              ["Opening capital", "20 000"],
+              ["+ Net profit", "8 000"],
+              ["− Drawings (find)", "?"],
+              ["= Closing capital", "24 000"],
+            ],
+            {
+              title: "Capital statement",
+              strongRows: [3],
+              caption:
+                "Drawings is the plug figure: 20 000 + 8 000 − 24 000 = 4 000.",
+            },
+          ),
         },
       },
       questions: [
@@ -1544,6 +1720,16 @@ export const lesson32: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "Opening capital \\$15,000; net profit for the year \\$6,000; drawings \\$3,000. Calculate closing capital.",
+          figure: acctTable(
+            ["Item", "$"],
+            [
+              ["Opening capital", "15 000"],
+              ["+ Net profit", "6 000"],
+              ["− Drawings", "3 000"],
+              ["= Closing capital", "?"],
+            ],
+            { title: "Capital statement", strongRows: [3] },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Closing capital", answer: 18000, unit: "$" }],
@@ -1578,6 +1764,16 @@ export const lesson32: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "Sales \\$50,000; closing inventory \\$8,000; cost of sales \\$30,000. Opening inventory was \\$5,000. Calculate purchases.",
+          figure: acctTable(
+            ["Item", "$"],
+            [
+              ["Opening inventory", "5 000"],
+              ["+ Purchases (find)", "?"],
+              ["− Closing inventory", "8 000"],
+              ["= Cost of sales", "30 000"],
+            ],
+            { title: "Cost of sales statement", strongRows: [3] },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Purchases", answer: 33000, unit: "$" }],
@@ -2002,8 +2198,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Profit increases capital; drawings reduce it.",
+                reasoning: "Profit increases capital; drawings reduce it.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2196,14 +2391,14 @@ export const lesson32: Lesson = {
               {
                 kind: "formula",
                 name: "Drawings",
-                statement: "Drawings = opening capital + net profit − closing capital.",
+                statement:
+                  "Drawings = opening capital + net profit − closing capital.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning:
-                  "Drawings = 18,000 + 6,000 − 21,500 = \\$2,500.",
+                reasoning: "Drawings = 18,000 + 6,000 − 21,500 = \\$2,500.",
                 working: "18000 + 6000 - 21500 = 2500",
                 marks: 2,
                 markCode: "M",
@@ -2239,6 +2434,17 @@ export const lesson32: Lesson = {
           {
             heading: "Mark-up",
             body: "**Mark-up** = profit as a percentage of COST. Mark-up % = (profit ÷ cost) × 100. Selling price = cost × (1 + mark-up%). This is used when cost is known and selling price must be found, or vice versa.",
+            figure: processFigure(
+              [
+                { title: "Cost price", subtitle: "what you paid" },
+                { title: "+ Mark-up %", subtitle: "profit on cost" },
+                { title: "= Selling price", subtitle: "what customer pays" },
+              ],
+              {
+                caption:
+                  "Mark-up is always calculated on cost — not on selling price.",
+              },
+            ),
           },
           {
             heading: "Mark-down",
@@ -2747,7 +2953,8 @@ export const lesson32: Lesson = {
               {
                 part: "b",
                 reasoning: "State all figures.",
-                working: "CoS \\$40,000; GP \\$12,000; NP \\$3,000; CC \\$18,000",
+                working:
+                  "CoS \\$40,000; GP \\$12,000; NP \\$3,000; CC \\$18,000",
                 marks: 1,
                 markCode: "A",
               },
@@ -2915,8 +3122,7 @@ export const lesson32: Lesson = {
               {
                 kind: "formula",
                 name: "Mark-up",
-                statement:
-                  "GP = mark-up% × CoS; sales = CoS + GP.",
+                statement: "GP = mark-up% × CoS; sales = CoS + GP.",
               },
             ],
             steps: [
@@ -3006,6 +3212,21 @@ export const lesson32: Lesson = {
           {
             heading: "Exam technique",
             body: "Incomplete records questions give partial figures and ask for missing ones. List knowns, identify the target, and work through the chain: capital → profit → drawings; or sales → cost of sales → purchases; or mark-up → cost of sales → sales.",
+            figure: acctTable(
+              ["Chain", "Formula"],
+              [
+                ["Capital", "Closing capital = opening + NP − drawings"],
+                [
+                  "Trading",
+                  "CoS = opening inv + purchases − closing inv; GP = sales − CoS",
+                ],
+                ["Mark-up", "Sales = CoS × (1 + mark-up/100)"],
+              ],
+              {
+                caption:
+                  "Pick the chain that connects your knowns to the target.",
+              },
+            ),
           },
           {
             heading: "Common traps",
@@ -3029,6 +3250,33 @@ export const lesson32: Lesson = {
             "Opening capital \\$15,000; closing capital \\$19,000; drawings \\$4,000. Net profit? Sales \\$60,000; CoS \\$42,000; expenses \\$8,000. Check NP.",
           solution:
             "NP = 19,000 − 15,000 + 4,000 = \\$8,000. Check: GP = 60,000−42,000 = 18,000; NP = 18,000−8,000 = \\$10,000 — inconsistent, investigate.",
+          figure: compareTables(
+            {
+              title: "Capital chain",
+              columns: ["Step", "$"],
+              rows: [
+                ["Closing capital", "19 000"],
+                ["− Opening capital", "15 000"],
+                ["+ Drawings", "4 000"],
+                ["= Net profit", "8 000"],
+              ],
+            },
+            {
+              title: "Trading chain",
+              columns: ["Step", "$"],
+              rows: [
+                ["Sales", "60 000"],
+                ["− CoS", "42 000"],
+                ["= Gross profit", "18 000"],
+                ["− Expenses", "8 000"],
+                ["= Net profit", "10 000"],
+              ],
+            },
+            {
+              caption:
+                "The two chains disagree (8 000 vs 10 000) — something is misstated.",
+            },
+          ),
         },
       },
       questions: [
@@ -3254,7 +3502,8 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "CoS \\$50,000; NP \\$10,000; closing capital \\$25,000",
+            finalAnswer:
+              "CoS \\$50,000; NP \\$10,000; closing capital \\$25,000",
           },
         },
         {
@@ -3554,7 +3803,8 @@ export const lesson32: Lesson = {
               {
                 part: "b",
                 reasoning: "State all figures.",
-                working: "CoS \\$48,000; GP \\$37,000; NP \\$23,000; CC \\$36,000",
+                working:
+                  "CoS \\$48,000; GP \\$37,000; NP \\$23,000; CC \\$36,000",
                 marks: 1,
                 markCode: "A",
               },
@@ -3693,8 +3943,7 @@ export const lesson32: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Gross profit is \\$15,000. Calculate total expenses.",
+              prompt: "Gross profit is \\$15,000. Calculate total expenses.",
               marks: 2,
             },
           ],
@@ -3705,30 +3954,26 @@ export const lesson32: Lesson = {
               {
                 kind: "formula",
                 name: "Profit chain",
-                statement:
-                  "NP = CC − OC + drawings; NP = GP − expenses.",
+                statement: "NP = CC − OC + drawings; NP = GP − expenses.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning:
-                  "NP = 26,000 − 20,000 + 6,000 = \\$12,000.",
+                reasoning: "NP = 26,000 − 20,000 + 6,000 = \\$12,000.",
                 working: "26000 - 20000 + 6000 = 12000",
                 marks: 2,
                 markCode: "M",
               },
               {
                 part: "b",
-                reasoning:
-                  "Expenses = GP − NP = 15,000 − 12,000 = \\$3,000.",
+                reasoning: "Expenses = GP − NP = 15,000 − 12,000 = \\$3,000.",
                 working: "15000 - 12000 = 3000",
                 marks: 2,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) Net profit \\$12,000. (b) Expenses \\$3,000.",
+            finalAnswer: "(a) Net profit \\$12,000. (b) Expenses \\$3,000.",
           },
         },
         {
@@ -3744,8 +3989,7 @@ export const lesson32: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Expenses are \\$11,000. Calculate net profit.",
+              prompt: "Expenses are \\$11,000. Calculate net profit.",
               marks: 2,
             },
           ],
@@ -3777,8 +4021,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) GP \\$27,000; margin 30%. (b) NP \\$16,000.",
+            finalAnswer: "(a) GP \\$27,000; margin 30%. (b) NP \\$16,000.",
           },
         },
         {
@@ -3800,8 +4043,7 @@ export const lesson32: Lesson = {
             },
             {
               label: "c",
-              prompt:
-                "State one other figure needed to calculate net profit.",
+              prompt: "State one other figure needed to calculate net profit.",
               marks: 2,
             },
           ],
@@ -3819,8 +4061,7 @@ export const lesson32: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning:
-                  "CoS = 6,000 + 55,000 − 9,000 = \\$52,000.",
+                reasoning: "CoS = 6,000 + 55,000 − 9,000 = \\$52,000.",
                 working: "6000 + 55000 - 9000 = 52000",
                 marks: 2,
                 markCode: "M",

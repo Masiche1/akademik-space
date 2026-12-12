@@ -40,6 +40,21 @@ export const lesson91: Lesson = {
         sections: [
           {
             heading: "Discounts",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$20\\%$ off $\\$50$",
+                  columns: ["Step", "Calculation", "Amount"],
+                  rows: [
+                    ["Discount", "$0.20 \\times 50$", "$\\$10$"],
+                    ["Sale price", "$50 - 10$", "$\\$40$"],
+                    ["Check", "$50 \\times 0.80$", "$\\$40$"],
+                  ],
+                },
+              ],
+              caption: "Sale price = original $\\times (1 - \\text{rate})$.",
+            },
             body: "Discount = percent $\\times$ original price. Sale price = original - discount. For $20\\%$ off $\\$50$: discount = $0.20 \\times 50 = \\$10$; sale price = $50 - 10 = \\$40$. Alternatively: sale price = original $\\times (1 - \\text{discount rate}) = 50 \\times 0.80 = \\$40$.",
           },
           {
@@ -68,6 +83,21 @@ export const lesson91: Lesson = {
         workedExample: {
           problem:
             "A $\\$80$ jacket is on sale for $25\\%$ off. What is the sale price?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Jacket sale",
+                columns: ["Item", "Calculation", "Price"],
+                rows: [
+                  ["Original", "", "$\\$80$"],
+                  ["Discount", "$80 \\times 0.25$", "$-\\$20$"],
+                  ["Sale price", "$80 \\times 0.75$", "$\\$60$"],
+                ],
+              },
+            ],
+            caption: "Pay $75\\%$ of the original price.",
+          },
           solution:
             "Sale price = $80 \\times (1 - 0.25) = 80 \\times 0.75 = \\$60$.",
         },
@@ -289,6 +319,111 @@ export const lesson91: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u9-discounts-markups-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a store's price calculation. What is the sale price?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sale calculation",
+                columns: ["Step", "Calculation"],
+                rows: [
+                  ["Original price", "$\\$120$"],
+                  ["Discount rate", "$30\\%$"],
+                  ["Pay rate", "$100\\% - 30\\% = 70\\%$"],
+                  ["Sale price", "$120 \\times 0.70$"],
+                ],
+              },
+            ],
+            caption: "Sale price = original $\\times (1 - \\text{rate})$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Sale price ($)", answer: 84 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Discount",
+                statement:
+                  "Sale price = original $\\times (1 - \\text{rate})$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Sale price = $120 \\times 0.70 = \\$84$.",
+                working: "120 \\times 0.70 = 84",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "\\$84",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$84$",
+            commonErrors: ["Computing $30\\%$ of $120$ and adding it."],
+          },
+        },
+        {
+          id: "m7-u9-discounts-markups-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "An item originally costs $\\$100$. The store takes $10\\%$ off, then takes another $10\\%$ off the new price. What is the final price?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Successive discounts",
+                columns: ["Step", "Calculation", "Price"],
+                rows: [
+                  ["Original", "", "$\\$100$"],
+                  ["After $10\\%$ off", "$100 \\times 0.90$", "$\\$90$"],
+                  ["After another $10\\%$ off", "$90 \\times 0.90$", "$\\$81$"],
+                ],
+              },
+            ],
+            caption: "Total discount is $19\\%$, not $20\\%$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Final price ($)", answer: 81 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Successive changes",
+                statement: "Multiply factors: $0.90 \\times 0.90 = 0.81$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "After first discount: $100 \\times 0.90 = \\$90$; after second: $90 \\times 0.90 = \\$81$.",
+                working: "90 \\times 0.90 = 81",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "\\$81",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$81$",
+            commonErrors: [
+              "Adding the discounts: $10\\% + 10\\% = 20\\%$ off.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -299,6 +434,21 @@ export const lesson91: Lesson = {
         sections: [
           {
             heading: "Sales tax",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "$7\\%$ tax on $\\$45$",
+                  columns: ["Step", "Calculation", "Amount"],
+                  rows: [
+                    ["Price", "", "$\\$45$"],
+                    ["Tax", "$0.07 \\times 45$", "$\\$3.15$"],
+                    ["Total", "$45 \\times 1.07$", "$\\$48.15$"],
+                  ],
+                },
+              ],
+              caption: "Total = price $\\times (1 + \\text{tax rate})$.",
+            },
             body: "Sales tax = tax rate $\\times$ price. Total = price + tax. For $7\\%$ tax on $\\$45$: tax = $0.07 \\times 45 = \\$3.15$; total = $45 + 3.15 = \\$48.15$. Alternatively: total = price $\\times (1 + \\text{tax rate}) = 45 \\times 1.07 = \\$48.15$.",
           },
           {
@@ -328,6 +478,22 @@ export const lesson91: Lesson = {
         workedExample: {
           problem:
             "A meal costs $\\$60$. The tax is $8\\%$ and tip is $15\\%$. What is the total?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Meal total",
+                columns: ["Item", "Calculation", "Amount"],
+                rows: [
+                  ["Meal", "", "$\\$60$"],
+                  ["Tax $8\\%$", "$60 \\times 0.08$", "$\\$4.80$"],
+                  ["Tip $15\\%$", "$60 \\times 0.15$", "$\\$9.00$"],
+                  ["Total", "$60 + 4.80 + 9$", "$\\$73.80$"],
+                ],
+              },
+            ],
+            caption: "Both tax and tip are computed on the $\\$60$ bill.",
+          },
           solution:
             "Tax = $60 \\times 0.08 = \\$4.80$; tip = $60 \\times 0.15 = \\$9$; total = $60 + 4.80 + 9 = \\$73.80$.",
         },
@@ -550,6 +716,111 @@ export const lesson91: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u9-tax-tip-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A restaurant bill is $\\$75$ with $6\\%$ sales tax and a $18\\%$ tip. What is the total amount paid?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Bill breakdown",
+                columns: ["Item", "Calculation", "Amount"],
+                rows: [
+                  ["Bill", "", "$\\$75$"],
+                  ["Tax $6\\%$", "$75 \\times 0.06$", "$\\$4.50$"],
+                  ["Tip $18\\%$", "$75 \\times 0.18$", "$\\$13.50$"],
+                  ["Total", "$75 \\times 1.24$", "$\\$93$"],
+                ],
+              },
+            ],
+            caption: "Combined rate = $6\\% + 18\\% = 24\\%$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total ($)", answer: 93 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Sales tax and tip",
+                statement:
+                  "Total = price $\\times (1 + \\text{tax} + \\text{tip})$ when both use the same base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Tax = $4.50$, tip = $13.50$; total = $75 + 4.50 + 13.50 = \\$93$ (or $75 \\times 1.24$).",
+                working: "75 \\times 1.24 = 93",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "\\$93",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$93$",
+            commonErrors: [
+              "Computing the tip on the taxed amount instead of the bill.",
+            ],
+          },
+        },
+        {
+          id: "m7-u9-tax-tip-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the tax and tip on a $\\$40$ bill. What is the total cost?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Bill of $\\$40$",
+                columns: ["Item", "Amount"],
+                rows: [
+                  ["Bill", "$\\$40$"],
+                  ["Tax $5\\%$", "$\\$2$"],
+                  ["Tip $10\\%$", "$\\$4$"],
+                ],
+              },
+            ],
+            caption: "Add all three rows.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\$42$" },
+              { id: "b", text: "$\\$44$" },
+              { id: "c", text: "$\\$46$" },
+              { id: "d", text: "$\\$48$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Total cost",
+                statement: "Total = bill + tax + tip.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Total = $40 + 2 + 4 = \\$46$.",
+                working: "40 + 2 + 4 = 46",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**$\\$46$**",
+            commonErrors: ["Adding only the tip, forgetting the tax."],
+          },
+        },
       ],
     },
     {
@@ -561,6 +832,26 @@ export const lesson91: Lesson = {
         sections: [
           {
             heading: "Percent change formula",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Price change",
+                  columns: ["Value", "Amount"],
+                  rows: [
+                    ["Old price", "$\\$50$"],
+                    ["New price", "$\\$60$"],
+                    ["Change", "$60 - 50 = \\$10$"],
+                    [
+                      "Percent change",
+                      "$\\frac{10}{50} \\times 100\\% = 20\\%$",
+                    ],
+                  ],
+                },
+              ],
+              caption:
+                "Percent change = $\\frac{\\text{new} - \\text{old}}{\\text{old}} \\times 100\\%$.",
+            },
             body: "Percent change = $\\frac{\\text{new} - \\text{old}}{\\text{old}} \\times 100\\%$. For price increase from $\\$50$ to $\\$60$: $\\frac{10}{50} = 20\\%$ increase. For decrease from $80$ to $60$: $\\frac{-20}{80} = -25\\%$ (25% decrease).",
           },
           {
@@ -587,6 +878,22 @@ export const lesson91: Lesson = {
         workedExample: {
           problem:
             "A population grows from $50,000$ to $55,000$. What is the percent increase?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Population growth",
+                columns: ["Value", "Amount"],
+                rows: [
+                  ["Old population", "$50{,}000$"],
+                  ["New population", "$55{,}000$"],
+                  ["Increase", "$5{,}000$"],
+                  ["Percent increase", "$\\frac{5{,}000}{50{,}000} = 10\\%$"],
+                ],
+              },
+            ],
+            caption: "Percent change uses the original as the denominator.",
+          },
           solution:
             "$\\frac{55,000 - 50,000}{50,000} = \\frac{5,000}{50,000} = 10\\%$ increase.",
         },
@@ -800,6 +1107,110 @@ export const lesson91: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u9-percent-change-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a price change. What is the percent increase?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Price change",
+                columns: ["Value", "Amount"],
+                rows: [
+                  ["Old price", "$\\$45$"],
+                  ["New price", "$\\$54$"],
+                  ["Change", "$54 - 45 = \\$9$"],
+                  ["Percent change", "$\\frac{9}{45} \\times 100\\%$"],
+                ],
+              },
+            ],
+            caption:
+              "Percent change = change $\\div$ original $\\times 100\\%$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Percent increase (%)", answer: 20 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent change",
+                statement:
+                  "$\\frac{\\text{new} - \\text{old}}{\\text{old}} \\times 100\\%$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\frac{9}{45} = 0.20 = 20\\%$ increase.",
+                working: "9 \\div 45 = 0.20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "20\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$20\\%$",
+            commonErrors: ["Dividing by the new price instead of the old."],
+          },
+        },
+        {
+          id: "m7-u9-percent-change-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "After a $30\\%$ increase, a number becomes $78$. What was the original number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Reverse percent",
+                columns: ["Step", "Calculation"],
+                rows: [
+                  ["Increase factor", "$100\\% + 30\\% = 130\\% = 1.30$"],
+                  ["Equation", "$1.30 \\times x = 78$"],
+                  ["Original", "$x = 78 \\div 1.30$"],
+                ],
+              },
+            ],
+            caption: "Divide by the increase factor.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Original number", answer: 60 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reverse percent",
+                statement:
+                  "Original = final $\\div (1 + \\text{rate})$ for an increase.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$x = 78 \\div 1.30 = 60$.",
+                working: "78 \\div 1.30 = 60",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $60 \\times 1.30 = 78$ ✓. State answer.",
+                working: "60",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$60$",
+            commonErrors: ["Multiplying by $1.30$ instead of dividing."],
+          },
+        },
       ],
     },
     {
@@ -811,6 +1222,23 @@ export const lesson91: Lesson = {
         sections: [
           {
             heading: "Financial applications",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Simple interest example",
+                  columns: ["Item", "Value"],
+                  rows: [
+                    ["Principal $P$", "$\\$1000$"],
+                    ["Rate $r$", "$5\\% = 0.05$"],
+                    ["Time $t$", "$2$ years"],
+                    ["Interest", "$I = 1000 \\times 0.05 \\times 2 = \\$100$"],
+                    ["Total", "$\\$1100$"],
+                  ],
+                },
+              ],
+              caption: "$I = P \\times r \\times t$.",
+            },
             body: "Simple interest: $I = P \\times r \\times t$ where $P$ = principal, $r$ = rate, $t$ = time. For $\\$1000$ at $5\\%$ for $2$ years: $I = 1000 \\times 0.05 \\times 2 = \\$100$. Total = $\\$1100$. Percent helps compare financial options.",
           },
           {
@@ -837,6 +1265,20 @@ export const lesson91: Lesson = {
         workedExample: {
           problem:
             "Which is a better deal: $25\\%$ off $\\$80$ or $\\$20$ off $\\$70$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Deal comparison",
+                columns: ["Deal", "Calculation", "Final price"],
+                rows: [
+                  ["$25\\%$ off $\\$80$", "$80 \\times 0.75$", "$\\$60$"],
+                  ["$\\$20$ off $\\$70$", "$70 - 20$", "$\\$50$"],
+                ],
+              },
+            ],
+            caption: "Compare final prices, not discount sizes.",
+          },
           solution:
             "First: $80 \\times 0.75 = \\$60$; second: $70 - 20 = \\$50$. Second is better ($\\$50 < \\$60$).",
         },
@@ -1051,6 +1493,107 @@ export const lesson91: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u9-percent-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "What is the simple interest on $\\$800$ at $4\\%$ per year for $5$ years?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Interest calculation",
+                columns: ["Item", "Value"],
+                rows: [
+                  ["Principal $P$", "$\\$800$"],
+                  ["Rate $r$", "$4\\% = 0.04$"],
+                  ["Time $t$", "$5$ years"],
+                  ["Interest", "$800 \\times 0.04 \\times 5$"],
+                ],
+              },
+            ],
+            caption: "$I = P \\times r \\times t$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Interest ($)", answer: 160 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Simple interest",
+                statement: "$I = P \\times r \\times t$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$I = 800 \\times 0.04 \\times 5 = \\$160$.",
+                working: "800 \\times 0.20 = 160",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "\\$160",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$160$",
+            commonErrors: ["Using $4$ instead of $0.04$."],
+          },
+        },
+        {
+          id: "m7-u9-percent-applications-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Based on the table, which store offers the better price for the same item?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Store comparison",
+                columns: ["Store", "Original", "Discount", "Final price"],
+                rows: [
+                  ["A", "$\\$90$", "$20\\%$", "$\\$72$"],
+                  ["B", "$\\$100$", "$25\\%$", "$\\$75$"],
+                ],
+              },
+            ],
+            caption: "Store A: $90 \\times 0.80$; Store B: $100 \\times 0.75$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Store A" },
+              { id: "b", text: "Store B" },
+              { id: "c", text: "Both are the same" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Percent comparison",
+                statement: "Compare final prices, not percent discounts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Store A final price $\\$72$ is less than Store B's $\\$75$.",
+                working: "72 < 75",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**Store A**",
+            commonErrors: ["Choosing Store B because $25\\% > 20\\%$."],
+          },
+        },
       ],
     },
     {
@@ -1061,6 +1604,21 @@ export const lesson91: Lesson = {
         sections: [
           {
             heading: "Proportion method",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Proportion setup",
+                  columns: ["Part", "Whole", "Percent"],
+                  rows: [
+                    ["$x$", "$80$", "$25\\%$"],
+                    ["$15$", "$50$", "$p$"],
+                  ],
+                },
+              ],
+              caption:
+                "$\\frac{\\text{part}}{\\text{whole}} = \\frac{\\text{percent}}{100}$.",
+            },
             body: "Set up proportion: $\\frac{\\text{part}}{\\text{whole}} = \\frac{\\text{percent}}{100}$. For 'what is $25\\%$ of $80$?': $\\frac{x}{80} = \\frac{25}{100}$ → $x = 80 \\times 0.25 = 20$. For 'what percent of $50$ is $15$?': $\\frac{15}{50} = \\frac{p}{100}$ → $p = 30$.",
           },
           {
@@ -1090,6 +1648,17 @@ export const lesson91: Lesson = {
         ],
         workedExample: {
           problem: "What percent of $60$ is $9$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percent proportion",
+                columns: ["Part", "Whole", "Percent"],
+                rows: [["$9$", "$60$", "$p$"]],
+              },
+            ],
+            caption: "$\\frac{9}{60} = \\frac{p}{100}$.",
+          },
           solution:
             "$\\frac{9}{60} = \\frac{p}{100}$ → $p = \\frac{9}{60} \\times 100 = 15$.",
         },
@@ -1285,6 +1854,104 @@ export const lesson91: Lesson = {
             commonErrors: ["In (d), not accounting for both changes."],
           },
         },
+        {
+          id: "m7-u9-percent-proportions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "What percent of $90$ is $27$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percent proportion",
+                columns: ["Part", "Whole", "Percent"],
+                rows: [["$27$", "$90$", "$p$"]],
+              },
+            ],
+            caption: "$\\frac{27}{90} = \\frac{p}{100}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Percent", answer: 30 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent of",
+                statement:
+                  "$p = \\frac{\\text{part}}{\\text{whole}} \\times 100$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$p = \\frac{27}{90} \\times 100 = 30$.",
+                working: "27 \\div 90 = 0.30",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "30\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$30\\%$",
+            commonErrors: [
+              "Computing $\\frac{90}{27}$ instead of $\\frac{27}{90}$.",
+            ],
+          },
+        },
+        {
+          id: "m7-u9-percent-proportions-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "If $24$ is $40\\%$ of a number, what is the number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving for the whole",
+                columns: ["Step", "Calculation"],
+                rows: [
+                  ["Equation", "$0.40 \\times x = 24$"],
+                  ["Solve", "$x = 24 \\div 0.40$"],
+                ],
+              },
+            ],
+            caption: "Divide by the percent as a decimal.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number", answer: 60 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent of",
+                statement: "$0.40x = 24$ → $x = 24 \\div 0.40$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$x = 24 \\div 0.40 = 60$.",
+                working: "24 \\div 0.40 = 60",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $0.40 \\times 60 = 24$ ✓. State answer.",
+                working: "60",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$60$",
+            commonErrors: ["Multiplying by $0.40$ instead of dividing."],
+          },
+        },
       ],
     },
     {
@@ -1300,6 +1967,24 @@ export const lesson91: Lesson = {
           },
           {
             heading: "Comparing discounts",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Discount comparison",
+                  columns: ["Deal", "Calculation", "Discount"],
+                  rows: [
+                    ["$20\\%$ off $\\$100$", "$0.20 \\times 100$", "$\\$20$"],
+                    [
+                      "$15\\%$ off $\\$150$",
+                      "$0.15 \\times 150$",
+                      "$\\$22.50$",
+                    ],
+                  ],
+                },
+              ],
+              caption: "Convert percents to dollars before comparing.",
+            },
             body: "'$20\\%$ off $\\$100$' = $\\$20$ discount; '$15\\%$ off $\\$150$' = $\\$22.50$ discount. Percent and flat discounts must be converted to compare. Always compute final price for fair comparison.",
           },
           {
@@ -1326,6 +2011,20 @@ export const lesson91: Lesson = {
         workedExample: {
           problem:
             "Which is a better deal: $30\\%$ off $\\$80$ or $40\\%$ off $\\$60$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Deal comparison",
+                columns: ["Deal", "Calculation", "Final price"],
+                rows: [
+                  ["$30\\%$ off $\\$80$", "$80 \\times 0.70$", "$\\$56$"],
+                  ["$40\\%$ off $\\$60$", "$60 \\times 0.60$", "$\\$36$"],
+                ],
+              },
+            ],
+            caption: "Lower final price wins.",
+          },
           solution:
             "First: $80 \\times 0.70 = \\$56$; second: $60 \\times 0.60 = \\$36$. Second is better ($\\$36 < \\$56$).",
         },
@@ -1539,6 +2238,108 @@ export const lesson91: Lesson = {
               "(a) $30\\%$ of $150$ (b) $-1\\%$ (c) $50\\%$ off $\\$40$ (d) $10.25\\%$",
             commonErrors: [
               "In (d), adding $5\\% + 5\\% = 10\\%$ instead of compounding.",
+            ],
+          },
+        },
+        {
+          id: "m7-u9-percent-comparison-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A price is increased by $10\\%$ and then decreased by $10\\%$. What is the net percent change?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Successive changes",
+                columns: ["Step", "Factor"],
+                rows: [
+                  ["Start", "$1.00$"],
+                  ["After $+10\\%$", "$1.00 \\times 1.10 = 1.10$"],
+                  ["After $-10\\%$", "$1.10 \\times 0.90 = 0.99$"],
+                ],
+              },
+            ],
+            caption: "Multiply the factors; don't add the percents.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Net change (%)", answer: -1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Successive changes",
+                statement: "Multiply factors: $1.10 \\times 0.90 = 0.99$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$1.10 \\times 0.90 = 0.99$; net change = $-1\\%$.",
+                working: "0.99 - 1 = -0.01",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "-1\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$-1\\%$ (a $1\\%$ decrease)",
+            commonErrors: ["Assuming the changes cancel to $0\\%$."],
+          },
+        },
+        {
+          id: "m7-u9-percent-comparison-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table compares two discounts. Which gives the lower final price?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Discount comparison",
+                columns: ["Deal", "Calculation", "Final price"],
+                rows: [
+                  ["$20\\%$ off $\\$60$", "$60 \\times 0.80$", "$\\$48$"],
+                  ["$15\\%$ off $\\$50$", "$50 \\times 0.85$", "$\\$42.50$"],
+                ],
+              },
+            ],
+            caption: "Compare final prices.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$20\\%$ off $\\$60$" },
+              { id: "b", text: "$15\\%$ off $\\$50$" },
+              { id: "c", text: "Both give the same price" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Percent comparison",
+                statement: "Compare final prices, not percent rates.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$42.50 < \\$48$, so $15\\%$ off $\\$50$ gives the lower price.",
+                working: "42.50 < 48",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**$15\\%$ off $\\$50$**",
+            commonErrors: [
+              "Choosing the larger percent discount without computing prices.",
             ],
           },
         },

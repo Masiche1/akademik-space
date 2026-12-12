@@ -255,6 +255,54 @@ export const exam15: Lesson = {
             finalAnswer: "4",
           },
         },
+        {
+          id: "edpm2-u1-x5-q8",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows two numbers. Which number is greater?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number", "Tens", "Ones"],
+                rows: [
+                  ["63", "60", "3"],
+                  ["36", "30", "6"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "36" },
+              { id: "b", text: "They are equal" },
+              { id: "c", text: "63" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing",
+                statement: "Compare tens first: 60 > 30, so 63 > 36.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "63 has 6 tens, 36 has 3 tens — 63 is greater.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 63",
+            commonErrors: [
+              "Choosing 36 because 6 ones is bigger than 3 ones — tens decide first.",
+            ],
+          },
+        },
       ],
     },
   ],

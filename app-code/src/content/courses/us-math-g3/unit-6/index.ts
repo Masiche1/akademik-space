@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "m3-u6",
   code: "6",
   title: "Measurement: Time and Mass",
-  description: "Tell time to the minute and measure mass in grams and kilograms.",
+  description:
+    "Tell time to the minute and measure mass in grams and kilograms.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

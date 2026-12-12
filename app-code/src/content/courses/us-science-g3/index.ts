@@ -14,7 +14,8 @@ export const usScienceG3: Course = {
   shortTitle: "Science G3",
   grade: "Grade 3",
   framework: "NGSS K-12 Science Standards",
-  description: "Explore life cycles, states of matter, forces and motion, energy, Earth's surface, weather and engineering design.",
+  description:
+    "Explore life cycles, states of matter, forces and motion, energy, Earth's surface, weather and engineering design.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "science", grade: 3 },
 };

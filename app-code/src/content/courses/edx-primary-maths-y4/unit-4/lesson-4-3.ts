@@ -34,6 +34,22 @@ export const lesson43: Lesson = {
           {
             heading: "Money calculations",
             body: "Always work in pence to avoid errors. £1 = 100p. To find change: convert to pence, subtract, convert back. To find total: add all prices. To compare: convert both to pence first. Remember: £2.50 = 250p, £0.75 = 75p.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Pounds and pence",
+                  columns: ["In pounds", "In pence"],
+                  rows: [
+                    ["£1.00", "100p"],
+                    ["£2.50", "250p"],
+                    ["£0.75", "75p"],
+                    ["£3.75", "375p"],
+                  ],
+                },
+              ],
+              caption: "Convert everything to pence before calculating.",
+            },
           },
           {
             heading: "Money word problems",
@@ -48,6 +64,20 @@ export const lesson43: Lesson = {
           problem:
             "You buy 3 books at £4.50 each and pay £20. What is the change?",
           solution: "3 × 450p = 1350p = £13.50. Change = £20 - £13.50 = £6.50.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Finding the change",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Total cost", "3 × 450p", "1350p = £13.50"],
+                  ["Paid", "£20.00", "2000p"],
+                  ["Change", "2000 − 1350", "£6.50"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -171,6 +201,52 @@ export const lesson43: Lesson = {
             commonErrors: ["Wrong comparison."],
           },
         },
+        {
+          id: "edpm4-u4-mo-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The receipt shows what Sam bought. He pays with a £10 note. How much change does he get?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sam's shopping",
+                columns: ["Item", "Price"],
+                rows: [
+                  ["Cereal", "£2.30"],
+                  ["Juice", "£1.60"],
+                  ["Bread", "£1.10"],
+                  ["Paid with", "£10.00"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Change",
+                statement: "Total 500p; 1000 − 500 = 500p = £5.00.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Total: 230 + 160 + 110 = 500p = £5.00.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Change: £10.00 − £5.00 = £5.00.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: £5.00.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "£5.00",
+            commonErrors: ["Answering £4.50 — adding prices incorrectly."],
+          },
+        },
       ],
     },
     {
@@ -182,6 +258,22 @@ export const lesson43: Lesson = {
           {
             heading: "Reading and calculating time",
             body: "Time uses 24-hour clock in school or 12-hour with AM/PM. To find elapsed time: count minutes to the next hour, then count full hours. Example: 10:45 to 13:15 = 15 min to 11:00 + 2 hours + 15 min = 2 hours 30 minutes.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Elapsed time 10:45 → 13:15",
+                  columns: ["Part", "Time", "Minutes"],
+                  rows: [
+                    ["To next hour", "10:45 → 11:00", "15"],
+                    ["Full hours", "11:00 → 13:00", "120"],
+                    ["Remaining", "13:00 → 13:15", "15"],
+                    ["Total", "10:45 → 13:15", "150 = 2 h 30 min"],
+                  ],
+                },
+              ],
+              caption: "Break the journey into minutes, hours, minutes.",
+            },
           },
           {
             heading: "Duration problems",
@@ -196,6 +288,20 @@ export const lesson43: Lesson = {
           problem:
             "A film starts at 14:30 and lasts 1 hour 45 minutes. When does it end?",
           solution: "14:30 + 1:45 = 16:15.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Adding duration",
+                columns: ["Step", "Working", "Time"],
+                rows: [
+                  ["Start", "—", "14:30"],
+                  ["Add 1 hour", "14:30 + 1 h", "15:30"],
+                  ["Add 45 min", "15:30 + 0:45", "16:15"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -322,6 +428,53 @@ export const lesson43: Lesson = {
             commonErrors: ["Wrong duration."],
           },
         },
+        {
+          id: "edpm4-u4-ti-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The timetable shows a bus journey. How long does the bus journey take?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Bus timetable",
+                columns: ["", "Time"],
+                rows: [
+                  ["Departs", "09:20"],
+                  ["Arrives", "10:50"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Duration", answer: 90, unit: "min" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Elapsed time",
+                statement:
+                  "09:20 → 10:20 = 1 h; → 10:50 = +30 min → 1 h 30 min.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "09:20 to 10:20 is one hour; plus 30 minutes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 1 hour 30 minutes (90 minutes).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "1 h 30 min",
+            commonErrors: ["Answering 30 minutes — ignoring the hour."],
+          },
+        },
       ],
     },
     {
@@ -333,6 +486,43 @@ export const lesson43: Lesson = {
           {
             heading: "Problem-solving strategies",
             body: "Use these strategies: (1) Draw a picture or diagram; (2) Work backwards; (3) Look for patterns; (4) Break into smaller steps; (5) Estimate first; (6) Check your answer makes sense. Always read the question carefully and underline key information.",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                {
+                  title: "Read",
+                  detail: "Underline key information.",
+                  icon: "book-open",
+                },
+                {
+                  title: "Draw",
+                  detail: "Picture or diagram.",
+                  icon: "triangle",
+                },
+                {
+                  title: "Plan",
+                  detail: "Break into smaller steps.",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Estimate",
+                  detail: "Guess a sensible answer.",
+                  icon: "calculator",
+                },
+                {
+                  title: "Calculate",
+                  detail: "Work each step.",
+                  icon: "ruler",
+                },
+                {
+                  title: "Check",
+                  detail: "Does it make sense?",
+                  icon: "check-circle",
+                },
+              ],
+              caption: "Six strategies for tackling any problem.",
+            },
           },
           {
             heading: "Reasoning skills",
@@ -345,6 +535,20 @@ export const lesson43: Lesson = {
             "Tom has £10. He buys 2 toys at £3.50 each. Does he have enough money?",
           solution:
             "2 × £3.50 = £7.00. £10 > £7.00, so yes, he has enough with £3.00 left.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Tom's toys",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Cost", "2 × 350p", "700p = £7.00"],
+                  ["Money", "£10.00", "1000p"],
+                  ["Left", "1000 − 700", "£3.00"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -472,6 +676,50 @@ export const lesson43: Lesson = {
             ],
             finalAnswer: "£27.00",
             commonErrors: ["Wrong calculation."],
+          },
+        },
+        {
+          id: "edpm4-u4-re-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "A box holds pencils in rows. The table shows the layout. How many pencils are in the box altogether?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pencil box",
+                columns: ["Rows", "Pencils per row"],
+                rows: [["5", "4"]],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Pencils", answer: 20 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Arrays",
+                statement: "5 rows × 4 pencils = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Total = rows × per row = 5 × 4.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 20 pencils.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Check by adding: 4+4+4+4+4 = 20.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer: "20",
+            commonErrors: ["Answering 9 — adding instead of multiplying."],
           },
         },
       ],

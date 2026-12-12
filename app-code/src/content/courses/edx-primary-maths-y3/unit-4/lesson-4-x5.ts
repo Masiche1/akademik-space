@@ -225,6 +225,54 @@ export const exam45: Lesson = {
             finalAnswer: "**(a)** An organised collection of data",
           },
         },
+        {
+          id: "edpm3-u4-x5-q7",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The rectangle has a length of 9 cm and a width of 4 cm. Work out its perimeter.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 12], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [9, 0],
+                  [9, 4],
+                  [0, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [4.5, -0.7], text: "9 cm", offset: [0, -0.3] },
+              { t: "label", at: [9.7, 2], text: "4 cm", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Perimeter", answer: 26, unit: "cm" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Perimeter of a rectangle",
+                statement: "2 × (9 + 4) = 26 cm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "9 + 9 + 4 + 4 = 26 cm.",
+                working: "26",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 26 cm.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "26 cm",
+            commonErrors: ["Adding only length and width — that gives 13 cm."],
+          },
+        },
       ],
     },
   ],

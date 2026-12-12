@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  foodChainFigure,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson23: Lesson = {
   id: "bio9-u2-lesson-2-3",
@@ -58,14 +65,54 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Carbon moves between reservoirs",
+            figure: processFigure(
+              [
+                { title: "Atmosphere", subtitle: "CO2 reservoir", icon: "globe" },
+                { title: "Photosynthesis", subtitle: "CO2 fixed into biomass", icon: "leaf" },
+                { title: "Living organisms", subtitle: "Carbon in cells and tissues", icon: "leaf" },
+                { title: "Respiration, decay, combustion", subtitle: "CO2 returned to atmosphere", icon: "repeat" },
+              ],
+              { layout: "cycle", loop: true, caption: "Carbon cycles between the atmosphere and living and dead organic matter" },
+            ),
             body: "Carbon atoms are never created or destroyed; they are cycled between reservoirs: the **atmosphere** (as $\\text{CO}_2$), **living organisms**, **oceans**, **soil** and **fossil fuels and rock**.\n\n- **Photosynthesis** removes $\\text{CO}_2$ from the atmosphere and builds it into glucose and other organic molecules (biomass).\n- **Cellular respiration** in producers, consumers and decomposers returns carbon to the atmosphere as $\\text{CO}_2$.\n- **Feeding** passes carbon compounds along food chains.\n- **Decomposition** returns carbon from dead organisms and waste to the soil and atmosphere.\n- **Combustion** of fossil fuels and wood releases carbon stored for millions of years.",
           },
           {
             heading: "Balance and imbalance",
+            figure: acctTable(
+              ["Process", "Effect on atmospheric carbon"],
+              [
+                ["Photosynthesis", "Removes CO2"],
+                ["Respiration", "Releases CO2"],
+                ["Decomposition", "Releases CO2"],
+                ["Combustion of fossil fuels", "Releases stored CO2"],
+              ],
+              { caption: "Processes that add or remove atmospheric carbon dioxide" },
+            ),
             body: "Before the Industrial Revolution, photosynthesis and respiration were almost balanced, so atmospheric $\\text{CO}_2$ changed little. Burning fossil fuels and clearing forests now adds carbon to the atmosphere faster than natural sinks remove it, so $\\text{CO}_2$ levels rise.\n\nCarbon amounts are measured in **gigatons of carbon (GtC)**. Net change in a reservoir $=$ total input $-$ total output.",
           },
           {
             heading: "Photosynthesis and respiration are linked",
+            figure: compareTables(
+              {
+                title: "Photosynthesis",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Equation", "6CO2 + 6H2O -> C6H12O6 + 6O2"],
+                  ["Where", "Chloroplasts of producers"],
+                  ["Energy", "Stores light energy in glucose"],
+                ],
+              },
+              {
+                title: "Cellular respiration",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Equation", "C6H12O6 + 6O2 -> 6CO2 + 6H2O"],
+                  ["Where", "Cytoplasm and mitochondria"],
+                  ["Energy", "Releases energy as ATP and heat"],
+                ],
+              },
+              { caption: "Photosynthesis and respiration are near-reverse processes" },
+            ),
             body: "The products of one process are the reactants of the other.\n\n- Photosynthesis: $6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$\n- Respiration: $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\rightarrow 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$\n\nPhotosynthesis stores light energy in glucose; respiration releases that energy as ATP and heat. Matter is recycled, but energy flows through and is lost as heat.",
           },
         ],
@@ -88,6 +135,16 @@ export const lesson23: Lesson = {
         workedExample: {
           problem:
             "Each year the atmosphere gains 100 GtC from respiration and decomposition and 8 GtC from burning fossil fuels, and loses 105 GtC to photosynthesis and the oceans. Find the net change per year.",
+          figure: acctTable(
+            ["Flow", "GtC per year"],
+            [
+              ["Inputs: respiration + decomposition", "100"],
+              ["Inputs: burning fossil fuels", "8"],
+              ["Total inputs", "108"],
+              ["Outputs: photosynthesis + oceans", "105"],
+            ],
+            { caption: "Annual carbon fluxes into and out of the atmosphere" },
+          ),
           solution:
             "Inputs $=100+8=108$ GtC. Outputs $=105$ GtC. Net change $=108-105=+3$ GtC per year, so atmospheric carbon increases.",
         },
@@ -386,14 +443,37 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Energy flows one way",
+            figure: foodChainFigure({
+              chain: ["Producers", "Primary consumers", "Secondary consumers", "Tertiary consumers"],
+              caption: "Energy flows from producers up the food chain; most is lost as heat at each level",
+            }),
             body: "Producers capture only a small fraction of the sunlight that reaches them. At each trophic level, most energy is lost rather than passed on.\n\nEnergy is lost as:\n\n- **Heat** from cellular respiration (the largest loss).\n- **Waste** (feces and urine) that still contains energy.\n- **Uneaten parts** such as bones, roots and fur, which may go to decomposers.\n\nBecause energy is transferred as heat, it cannot be recycled. Matter, by contrast, cycles.",
           },
           {
             heading: "Transfer efficiency",
+            figure: acctTable(
+              ["Trophic level", "Energy (kJ) per unit area"],
+              [
+                ["Producers", "10 000"],
+                ["Primary consumers", "1000"],
+                ["Secondary consumers", "100"],
+                ["Tertiary consumers", "10"],
+              ],
+              { caption: "The 10 percent rule: about 10% of energy passes to each next level" },
+            ),
             body: "The percentage of energy passed from one trophic level to the next is\n\n$$\\text{efficiency}=\\frac{\\text{energy in the higher level}}{\\text{energy in the lower level}}\\times100\\%$$\n\nA typical value is about **10%** (the 10 percent rule). If producers contain 10 000 kJ, primary consumers receive about 1000 kJ, secondary consumers about 100 kJ and tertiary consumers about 10 kJ.",
           },
           {
             heading: "Pyramids and food chain length",
+            figure: processFigure(
+              [
+                { title: "Producers", subtitle: "Largest energy store", icon: "leaf" },
+                { title: "Herbivores", subtitle: "About 10% of producer energy", icon: "arrow-right" },
+                { title: "Carnivores", subtitle: "About 10% again", icon: "arrow-right" },
+                { title: "Top predators", subtitle: "Too little energy for more levels", icon: "arrow-right" },
+              ],
+              { caption: "An energy pyramid narrows at each trophic level" },
+            ),
             body: "A pyramid of energy gets narrower at each higher level. This is why food chains rarely have more than four or five trophic levels: too little energy remains to support more consumers. It also explains why there are fewer top predators than herbivores, and why eating lower on the food chain supports more people per area of land.",
           },
         ],
@@ -416,6 +496,14 @@ export const lesson23: Lesson = {
         workedExample: {
           problem:
             "Primary consumers in a field contain 4000 kJ and secondary consumers contain 360 kJ. Calculate the efficiency of energy transfer.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Energy in primary consumers", "4000 kJ"],
+              ["Energy in secondary consumers", "360 kJ"],
+            ],
+            { caption: "Efficiency = energy passed on / energy at the lower level" },
+          ),
           solution: "Efficiency $=\\dfrac{360}{4000}\\times100\\%=9\\%$.",
         },
       },
@@ -703,6 +791,90 @@ export const lesson23: Lesson = {
             ],
             examinerNote:
               "(a) Allow 11.25 for M1A0 only if not rounded to 3 s.f.; rounded 11.3 for A1. (c) Allow 6.6 only if truncated is shown with working; 6.7 expected. (d) Reject 'energy is used up'. Allow 'movement' as a use of energy.",
+          },
+        },
+        {
+          id: "bio9-u2-energy-flow-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows the energy available at each trophic level in a food chain where producers fix 20 000 kJ per square meter per year and each transfer follows the 10 percent rule.\n\nUsing the data in the figure, calculate the energy available to secondary consumers and to tertiary consumers, and the efficiency of the transfer from secondary to tertiary consumers.",
+          figure: graphFigure({
+            x: [1, 4],
+            y: [0, 25000],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 20000],
+                  [2, 2000],
+                  [3, 200],
+                  [4, 20],
+                ],
+                label: "energy (kJ/m2/year)",
+              },
+            ],
+            points: [
+              { at: [1, 20000], label: "producers" },
+              { at: [2, 2000], label: "primary consumers" },
+              { at: [3, 200], label: "secondary consumers" },
+              { at: [4, 20], label: "tertiary consumers" },
+            ],
+            caption: "Energy available at each trophic level (10 percent rule)",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Secondary consumers", answer: 200, unit: "kJ/m2/year" },
+              { label: "Tertiary consumers", answer: 20, unit: "kJ/m2/year" },
+              { label: "Efficiency", answer: 10, unit: "%" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "10 percent rule",
+                statement:
+                  "About 10% of the energy at one trophic level passes to the next.",
+              },
+              {
+                kind: "formula",
+                name: "Transfer efficiency",
+                statement:
+                  "efficiency = (energy at higher level / energy at lower level) x 100%",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the secondary consumer value from the graph (two transfers from producers).",
+                working: "20000\\times0.1\\times0.1=200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Read the tertiary consumer value from the graph (three transfers).",
+                working: "200\\times0.1=20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Calculate the efficiency of the secondary-to-tertiary transfer.",
+                working: "\\frac{20}{200}\\times100=10\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Secondary consumers: 200 kJ/m2/year; tertiary consumers: 20 kJ/m2/year; efficiency: 10%",
+            commonErrors: [
+              "Using three transfers for secondary consumers and getting 20.",
+              "Giving the energy values without the efficiency.",
+            ],
+            examinerNote:
+              "M1 for 200, M1 for 20, A1 for 10%. Allow reading values directly from the graph.",
           },
         },
       ],

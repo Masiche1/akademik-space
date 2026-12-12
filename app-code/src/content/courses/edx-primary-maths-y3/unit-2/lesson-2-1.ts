@@ -30,10 +30,37 @@ export const lesson21: Lesson = {
           {
             heading: "The remaining tables",
             body: "You know 2s, 5s and 10s. Now learn 3s, 4s, 6s, 7s, 8s, 9s, 11s and 12s. Counting in 3s: 3,6,9,12...36. In 4s: 4,8,12...48. In 12s: 12,24,36...144. Each table has a pattern — learn the tricky ones (7s, 8s, 9s) with songs or flashcards.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Table", "First facts", "Last fact"],
+                  rows: [
+                    ["3s", "3, 6, 9, 12, ...", "36"],
+                    ["4s", "4, 8, 12, 16, ...", "48"],
+                    ["12s", "12, 24, 36, 48, ...", "144"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Tricks for hard tables",
             body: "**9 times table**: digits add to 9 — 9×4=36 (3+6=9), 9×7=63 (6+3=9). **11 times table**: 11×n = n written twice for n<10 — 11×4=44. For two digits: 11×12=132 (12 + 12×10). **12 times table**: 12×n = 10×n + 2×n — 12×6 = 60 + 12 = 72.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "9 times table check",
+                  columns: ["9 ×", "Product", "Digit sum"],
+                  rows: [
+                    ["4", "36", "9"],
+                    ["7", "63", "9"],
+                    ["12", "108", "9"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Commutative and inverse",
@@ -49,6 +76,43 @@ export const lesson21: Lesson = {
           problem: "What is 8 × 7? Use a trick if you can.",
           solution:
             "8 × 7 = 56. Or 7 × 8: double 7 = 14, double again = 28, double again = 56.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-1.5, 9.5] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [7, 0],
+                  [7, 8],
+                  [0, 8],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [1, 0], to: [1, 8] },
+              { t: "segment", from: [2, 0], to: [2, 8] },
+              { t: "segment", from: [3, 0], to: [3, 8] },
+              { t: "segment", from: [4, 0], to: [4, 8] },
+              { t: "segment", from: [5, 0], to: [5, 8] },
+              { t: "segment", from: [6, 0], to: [6, 8] },
+              { t: "segment", from: [0, 1], to: [7, 1] },
+              { t: "segment", from: [0, 2], to: [7, 2] },
+              { t: "segment", from: [0, 3], to: [7, 3] },
+              { t: "segment", from: [0, 4], to: [7, 4] },
+              { t: "segment", from: [0, 5], to: [7, 5] },
+              { t: "segment", from: [0, 6], to: [7, 6] },
+              { t: "segment", from: [0, 7], to: [7, 7] },
+              {
+                t: "label",
+                at: [3.5, -0.7],
+                text: "7 in each row",
+                offset: [0, -0.3],
+              },
+              { t: "label", at: [-1.1, 4], text: "8 rows", offset: [-0.6, 0] },
+            ],
+            caption: "$8 \\times 7 = 56$ cells.",
+          },
         },
       },
       questions: [
@@ -235,6 +299,53 @@ export const lesson21: Lesson = {
             commonErrors: ["Confusing the 8 times table with 8 + n."],
           },
         },
+        {
+          id: "edpm3-u2-tt-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows part of the 7 times table. What is the missing product for $7 \\times 4$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "7 times table",
+                columns: ["7 × n", "Product"],
+                rows: [
+                  ["1", "7"],
+                  ["2", "14"],
+                  ["3", "21"],
+                  ["4", "?"],
+                  ["5", "35"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "7 × 4", answer: 28, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Times tables",
+                statement: "7 × 4 = 28 (the pattern increases by 7 each row).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "21 + 7 = 28, and 28 + 7 = 35 fits the pattern.",
+                working: "28",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "28",
+            commonErrors: [
+              "Answering 24 — adding 3 instead of 7 to the previous product.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -247,10 +358,39 @@ export const lesson21: Lesson = {
           {
             heading: "Multiplication in context",
             body: "'Each' and 'every' signal multiplication: 7 boxes of 6 apples = 7 × 6 = 42. 'Altogether' after equal groups also means multiply. Check groups are equal before multiplying.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "7 boxes of 6 apples",
+                  columns: ["Box", "Apples"],
+                  rows: [
+                    ["1", "6"],
+                    ["2", "6"],
+                    ["...", "..."],
+                    ["7", "6"],
+                    ["Total", "42"],
+                  ],
+                  strongRows: [4],
+                },
+              ],
+            },
           },
           {
             heading: "Division with larger numbers",
             body: "Division uses times tables: 96 ÷ 8 = 12 because 8 × 12 = 96. For remainders: 100 ÷ 8 = 12 remainder 4 (8 × 12 = 96, 100 − 96 = 4). In context, decide if you round up (need more groups) or down.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Division", "Check with ×"],
+                  rows: [
+                    ["96 ÷ 8 = 12", "8 × 12 = 96"],
+                    ["100 ÷ 8 = 12 r 4", "8 × 12 = 96, 4 left over"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Two-step problems",
@@ -272,6 +412,21 @@ export const lesson21: Lesson = {
           problem:
             "48 children need minibus seats. Each minibus holds 8. How many minibuses?",
           solution: "48 ÷ 8 = 6 minibuses exactly. Check: 6 × 8 = 48.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Minibuses", "Seats used", "Children"],
+                rows: [
+                  ["1", "8", "8"],
+                  ["2", "16", "16"],
+                  ["...", "...", "..."],
+                  ["6", "48", "48"],
+                ],
+                strongRows: [3],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -462,6 +617,91 @@ export const lesson21: Lesson = {
             ],
             finalAnswer: "10; 84; 8 rows + 4 left",
             commonErrors: ["Forgetting the remainder in part (c)."],
+          },
+        },
+        {
+          id: "edpm3-u2-mp-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The array shows marbles arranged in rows of 8. There are 9 rows. 15 marbles are then lost. How many marbles are left?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 10], y: [-1.5, 11] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [8, 0],
+                  [8, 9],
+                  [0, 9],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "segment", from: [1, 0], to: [1, 9] },
+              { t: "segment", from: [2, 0], to: [2, 9] },
+              { t: "segment", from: [3, 0], to: [3, 9] },
+              { t: "segment", from: [4, 0], to: [4, 9] },
+              { t: "segment", from: [5, 0], to: [5, 9] },
+              { t: "segment", from: [6, 0], to: [6, 9] },
+              { t: "segment", from: [7, 0], to: [7, 9] },
+              { t: "segment", from: [0, 1], to: [8, 1] },
+              { t: "segment", from: [0, 2], to: [8, 2] },
+              { t: "segment", from: [0, 3], to: [8, 3] },
+              { t: "segment", from: [0, 4], to: [8, 4] },
+              { t: "segment", from: [0, 5], to: [8, 5] },
+              { t: "segment", from: [0, 6], to: [8, 6] },
+              { t: "segment", from: [0, 7], to: [8, 7] },
+              { t: "segment", from: [0, 8], to: [8, 8] },
+              {
+                t: "label",
+                at: [4, -0.8],
+                text: "8 in each row",
+                offset: [0, -0.3],
+              },
+              {
+                t: "label",
+                at: [-1.3, 4.5],
+                text: "9 rows",
+                offset: [-0.6, 0],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Marbles left", answer: 57, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Equal groups",
+                statement: "9 × 8 = 72 marbles, then 72 − 15 = 57.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the array: 9 rows of 8 = 72 marbles.",
+                working: "9 × 8 = 72",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Subtract the lost marbles: 72 − 15 = 57.",
+                working: "72 − 15 = 57",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 57 marbles left.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "57",
+            commonErrors: [
+              "Answering 72 — forgetting to subtract the 15 lost marbles.",
+            ],
           },
         },
       ],

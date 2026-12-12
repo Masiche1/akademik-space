@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "ech11-u2",
   code: "2",
   title: "Electrolysis and Industrial Chemistry",
-  description: "Study electrolysis of molten and aqueous compounds and half equations, the extraction of aluminium and iron, fertilisers and the Contact process, the properties of metals and alloys, and how to evaluate industrial processes.",
+  description:
+    "Study electrolysis of molten and aqueous compounds and half equations, the extraction of aluminium and iron, fertilisers and the Contact process, the properties of metals and alloys, and how to evaluate industrial processes.",
   lessons: [lesson21, lesson22, lesson23],
 };

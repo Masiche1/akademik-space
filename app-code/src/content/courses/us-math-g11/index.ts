@@ -9,7 +9,8 @@ export const usMathG11: Course = {
   shortTitle: "Math G11",
   grade: "Grade 11",
   framework: "Common Core State Standards for Mathematics",
-  description: "Operate on and factor polynomials, analyze quadratic functions, and work with exponential, logarithmic and rational functions.",
+  description:
+    "Operate on and factor polynomials, analyze quadratic functions, and work with exponential, logarithmic and rational functions.",
   units: [unit1, unit2, unit3],
   us: { subject: "math", grade: 11 },
 };

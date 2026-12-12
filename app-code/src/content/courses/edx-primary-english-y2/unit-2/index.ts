@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Reading Comprehension",
   description:
     "Inference and evidence, non-fiction features and comparing texts, summarising and answering different question types.",
-  lessons: [lesson51, lesson52, lesson53, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson51,
+    lesson52,
+    lesson53,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

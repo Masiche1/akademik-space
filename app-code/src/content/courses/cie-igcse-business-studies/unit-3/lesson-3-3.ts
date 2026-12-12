@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "cieibs-u3-lesson-3-3",
@@ -46,10 +47,57 @@ export const lesson33: Lesson = {
           {
             heading: "Structure and communication",
             body: "Tall hierarchies have many layers and narrow spans of control — clear authority but slow communication. Flat structures have fewer layers and wider spans — faster decisions but heavier manager workloads. Formal communication follows official channels; informal communication spreads quickly but can distort information.",
+            figure: compareTables(
+              {
+                title: "Tall hierarchy",
+                columns: ["Feature", "Position"],
+                rows: [
+                  ["Layers", "Many — CEO to worker"],
+                  ["Span of control", "Narrow — few reports each"],
+                  ["Communication", "Slow — passes through layers"],
+                  ["Best for", "Large, complex firms"],
+                ],
+              },
+              {
+                title: "Flat structure",
+                columns: ["Feature", "Position"],
+                rows: [
+                  ["Layers", "Few — owner near workers"],
+                  ["Span of control", "Wide — many reports each"],
+                  ["Communication", "Fast — fewer handoffs"],
+                  ["Best for", "Small, agile firms"],
+                ],
+              },
+              { caption: "Height vs speed — structure is a trade-off." },
+            ),
           },
           {
             heading: "Leadership",
             body: "Autocratic leaders decide alone — fast but demotivating. Democratic leaders consult — slower but higher commitment. Laissez-faire leaders give freedom — suits skilled teams but can lack direction. The best style depends on the situation and the team.",
+            figure: acctTable(
+              ["Style", "Leader does", "Team feels", "Best when"],
+              [
+                [
+                  "Autocratic",
+                  "Decides alone, orders",
+                  "Controlled, possibly demotivated",
+                  "Crisis, unskilled team",
+                ],
+                [
+                  "Democratic",
+                  "Consults before deciding",
+                  "Valued, committed",
+                  "Skilled team, complex problems",
+                ],
+                [
+                  "Laissez-faire",
+                  "Sets goals, steps back",
+                  "Free, autonomous",
+                  "Expert self-starters",
+                ],
+              ],
+              { title: "Leadership styles compared" },
+            ),
           },
         ],
         keyFormulas: [
@@ -69,6 +117,14 @@ export const lesson33: Lesson = {
             "A 20-person startup needs quick decisions. Tall or flat structure?",
           solution:
             "Flat — few layers mean faster communication and decisions for a small team.",
+          figure: acctTable(
+            ["Structure", "Fit for 20-person startup?", "Why"],
+            [
+              ["Tall", "Poor", "Too many layers slow decisions"],
+              ["Flat", "Good", "Owner near team, fast communication"],
+            ],
+            { strongRows: [1] },
+          ),
         },
       },
       questions: [
@@ -672,6 +728,74 @@ export const lesson33: Lesson = {
               },
             ],
             finalAnswer: "Structure, communication, leadership evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u3-org-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A software team of eight senior developers must respond to fast-changing client demands. The project manager currently approves every decision personally, causing delays. Using the figure, recommend a leadership style and explain two changes to make.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Style", "How leader acts", "Fit here?"],
+            [
+              [
+                "Autocratic",
+                "Decides alone, issues orders",
+                "Poor — causes the current delays",
+              ],
+              [
+                "Democratic",
+                "Consults team before deciding",
+                "Good — uses their expertise",
+              ],
+              [
+                "Laissez-faire",
+                "Sets goals, steps back entirely",
+                "Risky — may lack direction",
+              ],
+            ],
+            { title: "Leadership styles" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Democratic leadership",
+                statement: "Consults before deciding — suits skilled teams.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Autocratic style caused the bottleneck — one person approving everything slows decisions in a fast-changing environment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Democratic leadership fits: eight senior developers have expertise worth consulting, and involvement speeds commitment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Change 1: hold brief team stand-ups so developers propose solutions directly to clients.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Change 2: delegate decision authority for routine tasks; keep sign-off only for major contracts — balances speed with control.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Democratic style — consult the skilled team and delegate routine decisions to remove the bottleneck.",
+            commonErrors: [
+              "Recommending laissez-faire — a complete hands-off approach risks losing direction.",
+            ],
           },
         },
       ],

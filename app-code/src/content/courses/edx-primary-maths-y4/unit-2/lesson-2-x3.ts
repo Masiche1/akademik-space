@@ -305,6 +305,53 @@ export const exam23: Lesson = {
             finalAnswer: "8",
           },
         },
+        {
+          id: "edpm4-u2-x3-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a division with a remainder. What is the remainder when 29 is shared into 5 equal groups?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sharing into equal groups",
+                columns: ["Division", "Groups of", "Left over"],
+                rows: [
+                  ["23 ÷ 5", "4 each", "3"],
+                  ["27 ÷ 5", "5 each", "2"],
+                  ["29 ÷ 5", "5 each", "?"],
+                  ["31 ÷ 5", "6 each", "1"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Remainder", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Division with remainders",
+                statement: "5 × 5 = 25; 29 − 25 = 4 left over.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "29 ÷ 5 = 5 remainder 4 (5 × 5 = 25, 29 − 25 = 4).",
+                working: "4",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 4.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "4",
+            commonErrors: [
+              "Answering 5 — giving the quotient not the remainder.",
+            ],
+          },
+        },
       ],
     },
   ],

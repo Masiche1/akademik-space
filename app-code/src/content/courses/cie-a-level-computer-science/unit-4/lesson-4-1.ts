@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsBinaryFigure,
+  aLevelCsTopologyFigure,
+  acctTable,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson151: Lesson = {
   id: "ciealc-u4-lesson-4-1",
@@ -40,10 +46,30 @@ export const lesson151: Lesson = {
           {
             heading: "Internet architecture",
             body: "ISP connects users to internet backbone. DNS translates domain names to IPs. HTTP/HTTPS transfers web pages. URL specifies resource location. WWW is just one internet service.",
+            figure: aLevelCsTopologyFigure({
+              type: "star",
+              nodes: 6,
+              caption:
+                "A LAN star topology: devices connect through a switch to the router and ISP, reaching the global internet backbone.",
+            }),
           },
           {
             heading: "Internet services",
             body: "Email (SMTP/IMAP/POP3), file transfer (FTP/SFTP), VoIP (voice calls), streaming (video/music), cloud services (storage/compute), social media, e-commerce.",
+            figure: acctTable(
+              ["Service", "Protocol(s)", "Typical port"],
+              [
+                ["Email (send)", "SMTP", "25"],
+                ["Web pages", "HTTP / HTTPS", "80 / 443"],
+                ["Name resolution", "DNS", "53"],
+                ["File transfer", "FTP / SFTP", "20/21 / 22"],
+              ],
+              {
+                title: "Common internet services",
+                caption:
+                  "Each service uses characteristic application-layer protocols and ports.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -56,6 +82,34 @@ export const lesson151: Lesson = {
             "Trace what happens when you type 'www.example.com' in a browser.",
           solution:
             "Browser queries DNS → gets IP address → sends HTTP request → server responds with HTML → browser renders page.",
+          figure: processFigure(
+            [
+              {
+                title: "DNS lookup",
+                subtitle: "resolve www.example.com to an IP address",
+                icon: "globe",
+              },
+              {
+                title: "Connect",
+                subtitle: "open TCP connection to port 443",
+                icon: "network",
+              },
+              {
+                title: "Request",
+                subtitle: "send HTTPS GET for the page",
+                icon: "arrow-right",
+              },
+              {
+                title: "Render",
+                subtitle: "receive HTML and display page",
+                icon: "book-open",
+              },
+            ],
+            {
+              caption:
+                "Loading a web page: name resolution, connection, request, response, render.",
+            },
+          ),
         },
       },
       questions: [
@@ -526,6 +580,11 @@ export const lesson151: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "An IPv4 address has four octets. Give the number of possible values in one octet and the total number of bits in the complete address. Give both answers as numbers.",
+          figure: aLevelCsBinaryFigure({
+            bits: "01101010",
+            caption:
+              "One octet is 8 bits; each bit is 0 or 1, giving $2^8$ combinations.",
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -602,6 +661,39 @@ export const lesson151: Lesson = {
           difficulty: "challenge",
           totalMarks: 5,
           stem: "Trace the process that occurs when a user enters https://www.example.com into a browser, from DNS resolution to displaying the page. Explain why HTTPS is used.",
+          figure: processFigure(
+            [
+              {
+                title: "DNS",
+                subtitle: "name → IP address",
+                icon: "globe",
+              },
+              {
+                title: "TCP :443",
+                subtitle: "reliable connection",
+                icon: "network",
+              },
+              {
+                title: "TLS",
+                subtitle: "encryption negotiated",
+                icon: "zap",
+              },
+              {
+                title: "HTTPS",
+                subtitle: "request / response",
+                icon: "arrow-right",
+              },
+              {
+                title: "Render",
+                subtitle: "browser displays page",
+                icon: "book-open",
+              },
+            ],
+            {
+              caption:
+                "Sequence for loading an HTTPS page — each stage depends on the previous one.",
+            },
+          ),
           response: {
             type: "open",
           },
@@ -704,6 +796,67 @@ export const lesson151: Lesson = {
             ],
             finalAnswer:
               "DNS, secure web, email, cloud storage/streaming and e-commerce",
+          },
+        },
+        {
+          id: "ciealc-u4-in-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure summarises the application-layer protocols and ports used by common internet services. A student types https://library.example.com into a browser. (a) State the protocol and default port used for the request. (b) Which service must run before the browser can connect, and what does it return? (c) Explain why HTTPS rather than HTTP is used for this request. (d) Give one example of an internet service listed in the figure that does not use HTTP or HTTPS.",
+          figure: acctTable(
+            ["Service", "Protocol", "Default port"],
+            [
+              ["Web pages (secure)", "HTTPS", "443"],
+              ["Web pages (unsecure)", "HTTP", "80"],
+              ["Domain name lookup", "DNS", "53"],
+              ["Email submission", "SMTP", "25"],
+              ["Encrypted shell", "SSH", "22"],
+            ],
+            {
+              title: "Application-layer services",
+              caption:
+                "Use the table to identify the protocol and port for each service.",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Service identification",
+                statement: "Protocol + port from table, then justification.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) HTTPS on port 443 — the table maps secure web pages to HTTPS/443.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) DNS runs first; it resolves library.example.com to an IP address.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) HTTPS encrypts the request/response with TLS, protecting data in transit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(d) Any one of DNS, SMTP or SSH — e.g. email uses SMTP on port 25.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "HTTPS/443; DNS returns the IP; TLS encryption; e.g. SMTP/DNS/SSH",
           },
         },
       ],

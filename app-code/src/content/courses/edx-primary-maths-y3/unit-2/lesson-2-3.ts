@@ -39,14 +39,129 @@ export const lesson23: Lesson = {
           {
             heading: "Splitting the line",
             body: "To place fractions on a number line from 0 to 1, split it into equal intervals. For halves: mark 0, 1/2, 1. For quarters: 0, 1/4, 2/4, 3/4, 1. For eighths: 8 equal intervals. Each interval is one unit fraction.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 9], y: [-2, 2.5] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [8, 0],
+                  ],
+                },
+                { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+                {
+                  t: "point",
+                  at: [2, 0],
+                  label: "1/4",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [4, 0],
+                  label: "1/2",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [6, 0],
+                  label: "3/4",
+                  labelOffset: [0, -0.9],
+                },
+                { t: "point", at: [8, 0], label: "1", labelOffset: [0, -0.9] },
+                { t: "segment", from: [0, -0.15], to: [0, 0.15] },
+                { t: "segment", from: [2, -0.15], to: [2, 0.15] },
+                { t: "segment", from: [4, -0.15], to: [4, 0.15] },
+                { t: "segment", from: [6, -0.15], to: [6, 0.15] },
+                { t: "segment", from: [8, -0.15], to: [8, 0.15] },
+              ],
+              caption: "Quarters: 4 equal intervals between 0 and 1.",
+            },
           },
           {
             heading: "Non-unit fractions",
             body: "Non-unit fractions like 3/4 sit further along the line. 3/4 is 3 intervals of 1/4 from 0. 5/8 is 5 intervals of 1/8. Count the intervals carefully — the denominator tells you how many equal parts the whole (0 to 1) is split into.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 9], y: [-2, 2.5] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [8, 0],
+                  ],
+                },
+                { t: "segment", from: [0, -0.15], to: [0, 0.15] },
+                { t: "segment", from: [1, -0.15], to: [1, 0.15] },
+                { t: "segment", from: [2, -0.15], to: [2, 0.15] },
+                { t: "segment", from: [3, -0.15], to: [3, 0.15] },
+                { t: "segment", from: [4, -0.15], to: [4, 0.15] },
+                { t: "segment", from: [5, -0.15], to: [5, 0.15] },
+                { t: "segment", from: [6, -0.15], to: [6, 0.15] },
+                { t: "segment", from: [7, -0.15], to: [7, 0.15] },
+                { t: "segment", from: [8, -0.15], to: [8, 0.15] },
+                { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+                {
+                  t: "point",
+                  at: [4, 0],
+                  label: "1/2",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [5, 0],
+                  label: "5/8",
+                  labelOffset: [0, -0.9],
+                },
+                { t: "point", at: [8, 0], label: "1", labelOffset: [0, -0.9] },
+              ],
+              caption: "Eighths: 8 equal intervals; 5/8 is the 5th mark.",
+            },
           },
           {
             heading: "Comparing on the line",
             body: "Fractions further right are bigger. 3/4 is to the right of 1/2, so 3/4 > 1/2. 2/3 is to the right of 1/4 but left of 1/2? Check: 2/3 ≈ 0.67, 1/2 = 0.5, so 2/3 > 1/2. Use benchmarks: 1/2 is halfway, fractions left of it are less than half.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 9], y: [-2, 2.5] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [8, 0],
+                  ],
+                },
+                { t: "segment", from: [0, -0.15], to: [0, 0.15] },
+                { t: "segment", from: [2, -0.15], to: [2, 0.15] },
+                { t: "segment", from: [4, -0.15], to: [4, 0.15] },
+                { t: "segment", from: [6, -0.15], to: [6, 0.15] },
+                { t: "segment", from: [8, -0.15], to: [8, 0.15] },
+                { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+                {
+                  t: "point",
+                  at: [2, 0],
+                  label: "1/4",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [4, 0],
+                  label: "1/2",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [6, 0],
+                  label: "3/4",
+                  labelOffset: [0, -0.9],
+                },
+                { t: "point", at: [8, 0], label: "1", labelOffset: [0, -0.9] },
+              ],
+              caption: "3/4 sits to the right of 1/2, so 3/4 > 1/2.",
+            },
           },
         ],
         keyFormulas: [
@@ -67,6 +182,29 @@ export const lesson23: Lesson = {
           problem: "Where does 3/4 sit on a number line from 0 to 1?",
           solution:
             "Split into 4 equal intervals: 0, 1/4, 2/4, 3/4, 1. 3/4 is the third mark, just before 1.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 9], y: [-2, 2.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [8, 0],
+                ],
+              },
+              { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+              { t: "point", at: [2, 0], label: "1/4", labelOffset: [0, -0.9] },
+              { t: "point", at: [4, 0], label: "2/4", labelOffset: [0, -0.9] },
+              { t: "point", at: [6, 0], label: "3/4", labelOffset: [0, -0.9] },
+              { t: "point", at: [8, 0], label: "1", labelOffset: [0, -0.9] },
+              { t: "segment", from: [0, -0.15], to: [0, 0.15] },
+              { t: "segment", from: [2, -0.15], to: [2, 0.15] },
+              { t: "segment", from: [4, -0.15], to: [4, 0.15] },
+              { t: "segment", from: [6, -0.15], to: [6, 0.15] },
+              { t: "segment", from: [8, -0.15], to: [8, 0.15] },
+            ],
+          },
         },
       },
       questions: [
@@ -267,6 +405,69 @@ export const lesson23: Lesson = {
             commonErrors: ["Labelling marks starting from 1 instead of 0."],
           },
         },
+        {
+          id: "edpm3-u2-nl-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line from 0 to 1 is split into 6 equal parts. What fraction is at the missing mark?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 7], y: [-2, 2.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [6, 0],
+                ],
+              },
+              { t: "segment", from: [0, -0.15], to: [0, 0.15] },
+              { t: "segment", from: [1, -0.15], to: [1, 0.15] },
+              { t: "segment", from: [2, -0.15], to: [2, 0.15] },
+              { t: "segment", from: [3, -0.15], to: [3, 0.15] },
+              { t: "segment", from: [4, -0.15], to: [4, 0.15] },
+              { t: "segment", from: [5, -0.15], to: [5, 0.15] },
+              { t: "segment", from: [6, -0.15], to: [6, 0.15] },
+              { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+              { t: "point", at: [1, 0], label: "1/6", labelOffset: [0, -0.9] },
+              { t: "point", at: [2, 0], label: "2/6", labelOffset: [0, -0.9] },
+              { t: "point", at: [3, 0], label: "?", labelOffset: [0, -0.9] },
+              { t: "point", at: [4, 0], label: "4/6", labelOffset: [0, -0.9] },
+              { t: "point", at: [5, 0], label: "5/6", labelOffset: [0, -0.9] },
+              { t: "point", at: [6, 0], label: "1", labelOffset: [0, -0.9] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "2/6" },
+              { id: "b", text: "4/6" },
+              { id: "c", text: "3/6" },
+              { id: "d", text: "5/6" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Intervals",
+                statement: "6 equal parts: the third mark is 3/6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Count intervals from 0: the missing mark is the third, so 3/6.",
+                working: "3/6",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 3/6",
+            commonErrors: ["Counting the marks starting at 1 instead of 0."],
+          },
+        },
       ],
     },
     {
@@ -279,14 +480,120 @@ export const lesson23: Lesson = {
           {
             heading: "Benchmark fractions",
             body: "Use 1/2 as a benchmark. Is the fraction more or less than half? 3/4 > 1/2, 1/3 < 1/2, 2/5 < 1/2? Check: 2/5 = 0.4 < 0.5. Fractions greater than 1/2 have numerator more than half the denominator.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 9], y: [-2, 2.5] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [8, 0],
+                  ],
+                },
+                { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+                {
+                  t: "point",
+                  at: [2, 0],
+                  label: "1/4",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [4, 0],
+                  label: "1/2",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [6, 0],
+                  label: "3/4",
+                  labelOffset: [0, -0.9],
+                },
+                { t: "point", at: [8, 0], label: "1", labelOffset: [0, -0.9] },
+                { t: "segment", from: [0, -0.15], to: [0, 0.15] },
+                { t: "segment", from: [2, -0.15], to: [2, 0.15] },
+                { t: "segment", from: [4, -0.15], to: [4, 0.15] },
+                { t: "segment", from: [6, -0.15], to: [6, 0.15] },
+                { t: "segment", from: [8, -0.15], to: [8, 0.15] },
+              ],
+              caption:
+                "$\\frac12$ is the halfway benchmark: right of it means bigger than half.",
+            },
           },
           {
             heading: "Equivalent fractions for comparing",
             body: "To compare fractions with different denominators, find equivalents. Compare 2/3 and 3/4: 2/3 = 8/12, 3/4 = 9/12. 9/12 > 8/12, so 3/4 > 2/3. Or use a number line to see positions.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Fraction", "= ?/12"],
+                  rows: [
+                    ["1/2", "6/12"],
+                    ["2/3", "8/12"],
+                    ["3/4", "9/12"],
+                  ],
+                },
+              ],
+              caption: "On twelfths: $9/12 > 8/12$, so $\\frac34 > \\frac23$.",
+            },
           },
           {
             heading: "Ordering fractions",
             body: "To order fractions, convert to a common denominator or use benchmarks. Order 1/2, 1/4, 3/4, 1/8: smallest to largest = 1/8, 1/4, 1/2, 3/4. Think of the number line positions.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 13], y: [-2, 2.5] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [12, 0],
+                  ],
+                },
+                { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+                {
+                  t: "point",
+                  at: [3, 0],
+                  label: "1/4",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [4, 0],
+                  label: "1/3",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [6, 0],
+                  label: "1/2",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [8, 0],
+                  label: "2/3",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [9, 0],
+                  label: "3/4",
+                  labelOffset: [0, -0.9],
+                },
+                { t: "point", at: [12, 0], label: "1", labelOffset: [0, -0.9] },
+                { t: "segment", from: [0, -0.15], to: [0, 0.15] },
+                { t: "segment", from: [3, -0.15], to: [3, 0.15] },
+                { t: "segment", from: [6, -0.15], to: [6, 0.15] },
+                { t: "segment", from: [9, -0.15], to: [9, 0.15] },
+                { t: "segment", from: [12, -0.15], to: [12, 0.15] },
+              ],
+              caption:
+                "On twelfths, order left to right: $\\frac14, \\frac13, \\frac12, \\frac23, \\frac34$.",
+            },
           },
         ],
         keyFormulas: [
@@ -300,6 +607,36 @@ export const lesson23: Lesson = {
           problem: "Order these from smallest to largest: 1/3, 1/2, 2/3, 1/4.",
           solution:
             "Use benchmarks: 1/4 < 1/3 < 1/2 < 2/3. Order: 1/4, 1/3, 1/2, 2/3.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 10], y: [-2, 2.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [9, 0],
+                ],
+              },
+              { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+              {
+                t: "point",
+                at: [2.25, 0],
+                label: "1/4",
+                labelOffset: [0, -0.9],
+              },
+              { t: "point", at: [3, 0], label: "1/3", labelOffset: [0, -0.9] },
+              {
+                t: "point",
+                at: [4.5, 0],
+                label: "1/2",
+                labelOffset: [0, -0.9],
+              },
+              { t: "point", at: [6, 0], label: "2/3", labelOffset: [0, -0.9] },
+              { t: "point", at: [9, 0], label: "1", labelOffset: [0, -0.9] },
+            ],
+            caption: "Positions on the line give the order directly.",
+          },
         },
       },
       questions: [
@@ -480,6 +817,67 @@ export const lesson23: Lesson = {
             finalAnswer:
               "Less: 1/4; more: 3/4, 2/3, 5/8; order: 1/4, 1/2, 5/8, 2/3, 3/4",
             commonErrors: ["Ordering by denominator instead of value."],
+          },
+        },
+        {
+          id: "edpm3-u2-nc-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The number line from 0 to 1 is marked in twelfths. What fraction is at the missing mark?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 13], y: [-2, 2.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [12, 0],
+                ],
+              },
+              { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.9] },
+              { t: "point", at: [3, 0], label: "1/4", labelOffset: [0, -0.9] },
+              { t: "point", at: [6, 0], label: "?", labelOffset: [0, -0.9] },
+              { t: "point", at: [9, 0], label: "3/4", labelOffset: [0, -0.9] },
+              { t: "point", at: [12, 0], label: "1", labelOffset: [0, -0.9] },
+              { t: "segment", from: [0, -0.15], to: [0, 0.15] },
+              { t: "segment", from: [3, -0.15], to: [3, 0.15] },
+              { t: "segment", from: [6, -0.15], to: [6, 0.15] },
+              { t: "segment", from: [9, -0.15], to: [9, 0.15] },
+              { t: "segment", from: [12, -0.15], to: [12, 0.15] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "5/12" },
+              { id: "b", text: "1/2" },
+              { id: "c", text: "2/3" },
+              { id: "d", text: "7/12" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Position on the line",
+                statement: "The middle of 0 to 1 is 1/2 = 6/12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The missing mark is halfway between 0 and 1, which is 6/12 = 1/2.",
+                working: "6/12 = 1/2",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 1/2",
+            commonErrors: [
+              "Answering 3/4 or 1/4 — the mark sits exactly halfway.",
+            ],
           },
         },
       ],

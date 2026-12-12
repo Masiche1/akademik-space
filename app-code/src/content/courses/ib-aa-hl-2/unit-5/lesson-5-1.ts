@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson51: Lesson = {
   id: "aahl-u5-lesson-5-1",
@@ -49,6 +50,26 @@ export const lesson51: Lesson = {
           {
             heading: "Continuity and differentiability",
             body: "For a piecewise function to be continuous at the join $x=a$, the two pieces must give the same value there. To be differentiable as well, the derivatives of the two pieces must also agree at $x=a$. Differentiability implies continuity, but not conversely: $|x|$ is continuous at 0 but has a corner.",
+            figure: graphFigure({
+              x: [-2.5, 2.5],
+              y: [-0.5, 2.5],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-2, 2],
+                    [-1, 1],
+                    [0, 0],
+                    [1, 1],
+                    [2, 2],
+                  ],
+                  label: "$|x|$",
+                },
+              ],
+              points: [{ at: [0, 0], label: "corner at $0$" }],
+              caption:
+                "$|x|$ is continuous at $0$ but the left and right gradients differ ($-1$ and $1$), so it is not differentiable there.",
+            }),
           },
           {
             heading: "L'Hopital's rule",
@@ -1122,6 +1143,109 @@ export const lesson51: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u5-continuity-lhopital-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 5,
+          stem: "The graph shows the function $f$ defined by $f(x)=x$ for $x<1$ and $f(x)=x^2$ for $x\\ge1$.",
+          figure: graphFigure({
+            x: [-1.5, 2.5],
+            y: [-1.5, 4.5],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-1, -1],
+                  [-0.5, -0.5],
+                  [0.5, 0.5],
+                  [0.9, 0.9],
+                ],
+                label: "$y=x$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [1.1, 1.21],
+                  [1.5, 2.25],
+                  [2, 4],
+                ],
+                label: "$y=x^2$",
+              },
+            ],
+            points: [{ at: [1, 1], label: "join at $(1,1)$" }],
+            caption:
+              "The two pieces meet at $(1,1)$ but with different gradients.",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt: "Show that $f$ is continuous at $x=1$.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Find the left and right derivatives of $f$ at $x=1$, and state whether $f$ is differentiable there.",
+              marks: 3,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Continuity",
+                statement: "$\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)$",
+              },
+              {
+                kind: "definition",
+                name: "Differentiability",
+                statement:
+                  "Differentiable at $a$ requires equal left and right derivatives.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Left limit: $\\lim_{x\\to1^-}x=1$; right limit and value: $\\lim_{x\\to1^+}x^2=1^2=1=f(1)$.",
+                working: "$1=1=1$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "All three agree, so $f$ is continuous (AG).",
+                working: "Continuous",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Left derivative is the gradient of $y=x$; right derivative is the gradient of $y=x^2$ at $x=1$.",
+                working: "$f'(1^-)=1,\\quad f'(1^+)=2(1)=2$",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The one-sided derivatives differ, so $f$ is not differentiable at $x=1$ (a corner).",
+                working: "Not differentiable",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) shown (b) $f'(1^-)=1$, $f'(1^+)=2$; not differentiable",
+            commonErrors: [
+              "Claiming differentiability because the function is continuous — continuity does not imply differentiability.",
+              "Using $f'(1)=2(1)=2$ for both sides, ignoring the left piece $y=x$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1134,6 +1258,57 @@ export const lesson51: Lesson = {
           {
             heading: "The definition",
             body: "The gradient of the chord from $x$ to $x+h$ is $\\frac{f(x+h)-f(x)}{h}$. As $h\\to0$ the chord becomes the tangent. Expand $f(x+h)$ fully, cancel the terms that do not contain $h$ in the numerator, divide by $h$, and only then let $h\\to0$.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 2.6], y: [-1, 4.6] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "curve",
+                  points: [
+                    [-0.4, 0.16],
+                    [0, 0],
+                    [0.4, 0.16],
+                    [0.7, 0.49],
+                    [1, 1],
+                    [1.3, 1.69],
+                    [1.6, 2.56],
+                    [1.9, 3.61],
+                    [2.2, 4.84],
+                  ],
+                  smooth: true,
+                },
+                {
+                  t: "segment",
+                  from: [1, 1],
+                  to: [2, 4],
+                  dashed: true,
+                  label: "chord $PQ$",
+                },
+                {
+                  t: "segment",
+                  from: [0.5, 0],
+                  to: [1.5, 2],
+                  label: "tangent",
+                  labelOffset: [0.3, -0.5],
+                },
+                {
+                  t: "point",
+                  at: [1, 1],
+                  label: "$P(1,1)$",
+                  labelOffset: [0.3, -0.4],
+                },
+                {
+                  t: "point",
+                  at: [2, 4],
+                  label: "$Q(1+h,(1+h)^2)$",
+                  labelOffset: [0.3, 0.3],
+                },
+              ],
+              caption:
+                "As $h\\to0$ the chord $PQ$ approaches the tangent at $P$; its gradient tends to $f'(1)$.",
+            },
           },
           {
             heading: "Useful expansions",
@@ -2210,6 +2385,117 @@ export const lesson51: Lesson = {
             ],
             finalAnswer: "$f'(2)=8$",
             commonErrors: ["Differentiating the constant $1$ as $1$."],
+          },
+        },
+        {
+          id: "aahl-u5-first-principles-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 4,
+          stem: "The diagram shows the curve $y=x^2$ with points $P(1,1)$ and $Q(1+h,(1+h)^2)$ on it, where $h>0$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 2.6], y: [-1, 4.6] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "curve",
+                points: [
+                  [-0.4, 0.16],
+                  [0, 0],
+                  [0.4, 0.16],
+                  [0.7, 0.49],
+                  [1, 1],
+                  [1.3, 1.69],
+                  [1.6, 2.56],
+                  [1.9, 3.61],
+                  [2.2, 4.84],
+                ],
+                smooth: true,
+              },
+              {
+                t: "segment",
+                from: [1, 1],
+                to: [2, 4],
+                dashed: true,
+                label: "chord $PQ$",
+              },
+              {
+                t: "point",
+                at: [1, 1],
+                label: "$P(1,1)$",
+                labelOffset: [0.3, -0.4],
+              },
+              {
+                t: "point",
+                at: [2, 4],
+                label: "$Q(1+h,(1+h)^2)$",
+                labelOffset: [0.3, 0.3],
+              },
+            ],
+            caption:
+              "The gradient of the chord $PQ$ approaches the gradient of the tangent as $h\\to0$.",
+          },
+          parts: [
+            {
+              label: "a",
+              prompt: "Show that the gradient of the chord $PQ$ is $2+h$.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Hence find $f'(1)$ for $f(x)=x^2$ using the first principles definition.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Derivative from first principles",
+                statement: "$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Gradient $=\\frac{(1+h)^2-1}{h}=\\frac{2h+h^2}{h}$.",
+                working: "$2+h\\quad\\text{(AG)}$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Divide each term by $h$ (valid since $h\\ne0$).",
+                working: "$\\frac{2h+h^2}{h}=2+h$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The gradient of the chord is exactly $\\frac{f(1+h)-f(1)}{h}$ with $f(x)=x^2$; let $h\\to0$.",
+                working: "$\\lim_{h\\to0}(2+h)$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Evaluate the limit.",
+                working: "$f'(1)=2$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) shown (b) $f'(1)=2$",
+            commonErrors: [
+              "Forgetting to divide the $h^2$ term by $h$, leaving $2+h^2$.",
+              "Setting $h=0$ in the unsimplified expression $\\frac{2h+h^2}{h}$ before cancelling.",
+            ],
           },
         },
       ],

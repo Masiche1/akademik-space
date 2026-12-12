@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { coordFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson153: Lesson = {
   id: "cial-m-u5-lesson-5-3",
@@ -42,6 +43,42 @@ export const lesson153: Lesson = {
           {
             heading: "Common loci",
             body: "Perpendicular bisector of AB: points equidistant from A and B. Circle: points at fixed distance from centre. Angle bisector: points equidistant from two lines. Parallel line at fixed distance.",
+            figure: coordFigure({
+              view: { x: [-4, 4], y: [-1, 5] },
+              elements: [
+                { t: "segment", from: [-2, 0], to: [2, 0] },
+                {
+                  t: "line",
+                  through: [
+                    [0, -1],
+                    [0, 5],
+                  ],
+                  dashed: true,
+                },
+                { t: "segment", from: [0, 3], to: [-2, 0], dashed: true },
+                { t: "segment", from: [0, 3], to: [2, 0], dashed: true },
+                {
+                  t: "point",
+                  at: [-2, 0],
+                  label: "$A(-2,0)$",
+                  labelOffset: [-0.8, -0.6],
+                },
+                {
+                  t: "point",
+                  at: [2, 0],
+                  label: "$B(2,0)$",
+                  labelOffset: [0.8, -0.6],
+                },
+                { t: "point", at: [0, 3], label: "P", labelOffset: [0.5, 0.3] },
+                {
+                  t: "label",
+                  at: [0.6, 2.2],
+                  text: "perpendicular bisector",
+                  offset: [0.3, 0.2],
+                },
+              ],
+              caption: "Every point on the bisector has $PA=PB$.",
+            }),
           },
           {
             heading: "Intersection of loci",
@@ -63,6 +100,40 @@ export const lesson153: Lesson = {
           problem: "Find the locus of points equidistant from (0,0) and (4,0).",
           solution:
             "Perpendicular bisector of segment joining them: x = 2 (vertical line).",
+          figure: coordFigure({
+            view: { x: [-1, 6], y: [-1, 5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              {
+                t: "line",
+                through: [
+                  [2, -1],
+                  [2, 5],
+                ],
+                dashed: true,
+              },
+              {
+                t: "point",
+                at: [0, 0],
+                label: "$(0,0)$",
+                labelOffset: [-0.8, -0.6],
+              },
+              {
+                t: "point",
+                at: [4, 0],
+                label: "$(4,0)$",
+                labelOffset: [0.8, -0.6],
+              },
+              { t: "point", at: [2, 3], label: "P", labelOffset: [0.5, 0.3] },
+              {
+                t: "label",
+                at: [2.5, 2.2],
+                text: "$x=2$",
+                offset: [0.3, 0.2],
+              },
+            ],
+            caption: "Midpoint $(2,0)$; the locus is $x=2$.",
+          }),
         },
       },
       questions: [
@@ -250,7 +321,8 @@ export const lesson153: Lesson = {
               {
                 kind: "definition",
                 name: "Perpendicular bisector",
-                statement: "Locus of equidistant points = perpendicular bisector.",
+                statement:
+                  "Locus of equidistant points = perpendicular bisector.",
               },
             ],
             steps: [
@@ -304,17 +376,20 @@ export const lesson153: Lesson = {
               {
                 kind: "technique",
                 name: "Perpendicular bisector",
-                statement: "Vertical segment → vertical bisector $x = \\frac{2+6}{2}$.",
+                statement:
+                  "Vertical segment → vertical bisector $x = \\frac{2+6}{2}$.",
               },
             ],
             steps: [
               {
-                reasoning: "Midpoint: $\\left(\\frac{2+6}{2}, 0\\right) = (4, 0)$.",
+                reasoning:
+                  "Midpoint: $\\left(\\frac{2+6}{2}, 0\\right) = (4, 0)$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Segment is horizontal, so bisector is vertical $x=4$.",
+                reasoning:
+                  "Segment is horizontal, so bisector is vertical $x=4$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -348,7 +423,11 @@ export const lesson153: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Midway: $y = \\frac{1+5}{2} = 3$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Midway: $y = \\frac{1+5}{2} = 3$.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(b)** $y = 3$",
             commonErrors: ["Thinking the locus is the two lines themselves."],
@@ -373,7 +452,8 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Perpendicular bisector of horizontal segment is vertical.",
+                reasoning:
+                  "Perpendicular bisector of horizontal segment is vertical.",
                 marks: 1,
                 markCode: "M",
               },
@@ -399,7 +479,8 @@ export const lesson153: Lesson = {
               {
                 kind: "definition",
                 name: "Angle bisectors",
-                statement: "Equidistant from two intersecting lines = angle bisectors.",
+                statement:
+                  "Equidistant from two intersecting lines = angle bisectors.",
               },
             ],
             steps: [
@@ -409,7 +490,8 @@ export const lesson153: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Angle bisectors of the axes are the x-axis and y-axis.",
+                reasoning:
+                  "Angle bisectors of the axes are the x-axis and y-axis.",
                 marks: 1,
                 markCode: "M",
               },
@@ -503,12 +585,14 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Equidistant from A and B → perpendicular bisector $x = 2$.",
+                reasoning:
+                  "Equidistant from A and B → perpendicular bisector $x = 2$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Equidistant from A and C → perpendicular bisector $y = 2$.",
+                reasoning:
+                  "Equidistant from A and C → perpendicular bisector $y = 2$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -579,17 +663,20 @@ export const lesson153: Lesson = {
               {
                 kind: "technique",
                 name: "Perpendicular bisector",
-                statement: "Find midpoint and perpendicular gradient, then substitute.",
+                statement:
+                  "Find midpoint and perpendicular gradient, then substitute.",
               },
             ],
             steps: [
               {
-                reasoning: "Midpoint $(4, 3)$; AB gradient $-\\frac{2}{3}$; perpendicular gradient $\\frac{3}{2}$.",
+                reasoning:
+                  "Midpoint $(4, 3)$; AB gradient $-\\frac{2}{3}$; perpendicular gradient $\\frac{3}{2}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$y - 3 = \\frac{3}{2}(x - 4) \\Rightarrow 3x - 2y = 6$.",
+                reasoning:
+                  "$y - 3 = \\frac{3}{2}(x - 4) \\Rightarrow 3x - 2y = 6$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -597,7 +684,9 @@ export const lesson153: Lesson = {
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$6$",
-            commonErrors: ["Using the AB gradient instead of the perpendicular."],
+            commonErrors: [
+              "Using the AB gradient instead of the perpendicular.",
+            ],
           },
         },
         {
@@ -614,7 +703,8 @@ export const lesson153: Lesson = {
             },
             {
               label: "c",
-              prompt: "Describe the locus of points at distance 5 from (1, -2).",
+              prompt:
+                "Describe the locus of points at distance 5 from (1, -2).",
               marks: 2,
             },
             {
@@ -624,7 +714,8 @@ export const lesson153: Lesson = {
             },
             {
               label: "e",
-              prompt: "Describe the locus equidistant from two intersecting lines.",
+              prompt:
+                "Describe the locus equidistant from two intersecting lines.",
               marks: 2,
             },
           ],
@@ -670,7 +761,12 @@ export const lesson153: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { part: "d", reasoning: "Correct point.", marks: 1, markCode: "A" },
+              {
+                part: "d",
+                reasoning: "Correct point.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "e",
                 reasoning: "The angle bisectors.",
@@ -684,7 +780,81 @@ export const lesson153: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "(a) point set (b) x=3 (c) circle r=5 (d) (2,2) (e) angle bisectors",
+            finalAnswer:
+              "(a) point set (b) x=3 (c) circle r=5 (d) (2,2) (e) angle bisectors",
+          },
+        },
+        {
+          id: "cial-m-u5-lo-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows the perpendicular bisector of $AB$, where $A(-2, 0)$ and $B(2, 0)$. The point $P(0, 3)$ lies on the bisector. Find the distance $PA$.",
+          figure: coordFigure({
+            view: { x: [-4, 4], y: [-1, 5] },
+            elements: [
+              { t: "segment", from: [-2, 0], to: [2, 0] },
+              {
+                t: "line",
+                through: [
+                  [0, -1],
+                  [0, 5],
+                ],
+                dashed: true,
+              },
+              { t: "segment", from: [0, 3], to: [-2, 0], dashed: true },
+              { t: "segment", from: [0, 3], to: [2, 0], dashed: true },
+              {
+                t: "point",
+                at: [-2, 0],
+                label: "$A(-2,0)$",
+                labelOffset: [-0.9, -0.5],
+              },
+              {
+                t: "point",
+                at: [2, 0],
+                label: "$B(2,0)$",
+                labelOffset: [0.9, -0.5],
+              },
+              { t: "point", at: [0, 3], label: "P", labelOffset: [0.5, 0.3] },
+            ],
+            caption: "$PA=PB$ since $P$ is on the perpendicular bisector.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "PA", answer: 3.6055, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Distance formula",
+                statement: "$PA=\\sqrt{(0-(-2))^2+(3-0)^2}=\\sqrt{13}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$PA=\\sqrt{2^2+3^2}=\\sqrt{4+9}=\\sqrt{13}$.",
+                working: "\\sqrt{13}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$PA\\approx3.606$.",
+                working: "3.606",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct numerical value (or exact $\\sqrt{13}$).",
+                working: "\\sqrt{13} \\approx 3.606",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\sqrt{13} \\approx 3.606$",
+            commonErrors: [
+              "Using horizontal distance $2$ only — must include the vertical change.",
+            ],
           },
         },
       ],
@@ -698,10 +868,83 @@ export const lesson153: Lesson = {
           {
             heading: "Single inequalities",
             body: "$y < mx + c$ is region below line; $y > mx+c$ above; $x < a$ left; $x > a$ right. Test a point (usually origin) to determine which side is included.",
+            figure: coordFigure({
+              view: { x: [-6, 6], y: [-6, 8] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-6, -5],
+                    [6, 7],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "region",
+                  points: [
+                    [-6, -6],
+                    [-6, -5],
+                    [6, 7],
+                    [6, -6],
+                  ],
+                  fill: "url(#g-blue)",
+                  label: "$y<x+1$",
+                  labelAt: [-4.5, -4],
+                },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "$(0,0)$",
+                  labelOffset: [-1.2, -0.6],
+                },
+                {
+                  t: "label",
+                  at: [4.5, 6.2],
+                  text: "$y=x+1$",
+                  offset: [0.3, 0.2],
+                },
+              ],
+              caption:
+                "Boundary $y=x+1$ is dashed (strict $<$); the origin satisfies $0<1$, so the region below is included.",
+            }),
           },
           {
             heading: "Boundary lines",
             body: "Solid line: boundary included ($\\le$ or $\\ge$). Dashed line: boundary excluded ($<$ or $>$). Shade the feasible region.",
+            figure: coordFigure({
+              view: { x: [-5, 5], y: [-1, 5] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-5, 2],
+                    [5, 2],
+                  ],
+                },
+                {
+                  t: "line",
+                  through: [
+                    [-5, 4],
+                    [5, 4],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "label",
+                  at: [3.6, 2.3],
+                  text: "$y \\le 2$ (solid)",
+                  offset: [0.3, 0.2],
+                },
+                {
+                  t: "label",
+                  at: [3.6, 4.3],
+                  text: "$y < 4$ (dashed)",
+                  offset: [0.3, 0.2],
+                },
+                { t: "label", at: [-4, 3], text: "$2<y<4$", offset: [0.3, 0] },
+              ],
+              caption: "Solid = boundary included; dashed = excluded.",
+            }),
           },
           {
             heading: "Multiple inequalities",
@@ -719,6 +962,47 @@ export const lesson153: Lesson = {
           problem: "Sketch region defined by $y > 2x - 1$ and $x < 3$.",
           solution:
             "Above line y=2x−1 (dashed) AND left of x=3 (dashed). Feasible region is overlap.",
+          figure: coordFigure({
+            view: { x: [-5, 6], y: [-5, 8] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-2, -5],
+                  [4, 7],
+                ],
+                dashed: true,
+              },
+              {
+                t: "line",
+                through: [
+                  [3, -5],
+                  [3, 8],
+                ],
+                dashed: true,
+              },
+              {
+                t: "region",
+                points: [
+                  [-5, -5],
+                  [3, -5],
+                  [3, 8],
+                  [-5, 8],
+                ],
+                fill: "url(#g-green)",
+                label: "$x<3$",
+                labelAt: [-4, -3],
+              },
+              { t: "label", at: [3.4, 3], text: "$x=3$", offset: [0.4, 0.2] },
+              {
+                t: "label",
+                at: [2.5, 5.6],
+                text: "$y=2x-1$",
+                offset: [0.3, 0.2],
+              },
+            ],
+            caption: "Feasible region = above $y=2x-1$ AND inside $x<3$.",
+          }),
         },
       },
       questions: [
@@ -987,7 +1271,8 @@ export const lesson153: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Triangle with vertices $(0,0)$, $(6,0)$, $(0,6)$; all boundaries solid.",
+                reasoning:
+                  "Triangle with vertices $(0,0)$, $(6,0)$, $(0,6)$; all boundaries solid.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1020,7 +1305,11 @@ export const lesson153: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$<$ excludes boundary → dashed.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$<$ excludes boundary → dashed.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(b)** Dashed",
             commonErrors: ["Reversing solid/dashed convention."],
@@ -1045,12 +1334,14 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Constraint $y \\le 10 - x \\Rightarrow x + y \\le 10$.",
+                reasoning:
+                  "Constraint $y \\le 10 - x \\Rightarrow x + y \\le 10$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Max achieved on the line $x+y=10$ within the region.",
+                reasoning:
+                  "Max achieved on the line $x+y=10$ within the region.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1076,12 +1367,14 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$y > x-1$ → above line (dashed); $y<4$ → below (dashed); $x \\ge 0$ → right of y-axis (solid).",
+                reasoning:
+                  "$y > x-1$ → above line (dashed); $y<4$ → below (dashed); $x \\ge 0$ → right of y-axis (solid).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Vertices: $(0,-1)$ where $x=0$ meets $y=x-1$; $(0,4)$; $(5,4)$ where $y=x-1$ meets $y=4$.",
+                reasoning:
+                  "Vertices: $(0,-1)$ where $x=0$ meets $y=x-1$; $(0,4)$; $(5,4)$ where $y=x-1$ meets $y=4$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1149,7 +1442,8 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "From $x+y \\le 8$: $y \\le 8 - x$; smallest $x=1$ gives largest $y$.",
+                reasoning:
+                  "From $x+y \\le 8$: $y \\le 8 - x$; smallest $x=1$ gives largest $y$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1175,7 +1469,10 @@ export const lesson153: Lesson = {
               { id: "a", text: "No — it fails $y \\ge x-1$" },
               { id: "b", text: "No — it fails $x+y \\le 6$" },
               { id: "c", text: "No — it fails $x \\ge 0$" },
-              { id: "d", text: "Yes — it satisfies all three, lying on the boundary $y = x-1$" },
+              {
+                id: "d",
+                text: "Yes — it satisfies all three, lying on the boundary $y = x-1$",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1189,7 +1486,8 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$3+2=5 \\le 6$ ✓; $2 \\ge 3-1=2$ ✓ (boundary); $3 \\ge 0$ ✓.",
+                reasoning:
+                  "$3+2=5 \\le 6$ ✓; $2 \\ge 3-1=2$ ✓ (boundary); $3 \\ge 0$ ✓.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1209,7 +1507,10 @@ export const lesson153: Lesson = {
               { id: "a", text: "The union of all the individual regions" },
               { id: "b", text: "The region above all boundary lines" },
               { id: "c", text: "The smallest single region" },
-              { id: "d", text: "The intersection of all the individual regions" },
+              {
+                id: "d",
+                text: "The intersection of all the individual regions",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1248,7 +1549,8 @@ export const lesson153: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$y \\le x$ → below $y=x$; $y \\ge -x$ → above $y=-x$; $x \\le 3$ → left of $x=3$.",
+                reasoning:
+                  "$y \\le x$ → below $y=x$; $y \\ge -x$ → above $y=-x$; $x \\le 3$ → left of $x=3$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1279,7 +1581,11 @@ export const lesson153: Lesson = {
           totalMarks: 10,
           stem: "Regions defined by inequalities.",
           parts: [
-            { label: "a", prompt: "Which side of $y < mx+c$ is included?", marks: 1 },
+            {
+              label: "a",
+              prompt: "Which side of $y < mx+c$ is included?",
+              marks: 1,
+            },
             {
               label: "b",
               prompt: "When are boundary lines solid vs dashed?",
@@ -1287,12 +1593,14 @@ export const lesson153: Lesson = {
             },
             {
               label: "c",
-              prompt: "Explain the test-point method for finding the included side.",
+              prompt:
+                "Explain the test-point method for finding the included side.",
               marks: 3,
             },
             {
               label: "d",
-              prompt: "Describe the feasible region for $x \\ge 0$, $y \\ge 0$, $2x + y \\le 8$.",
+              prompt:
+                "Describe the feasible region for $x \\ge 0$, $y \\ge 0$, $2x + y \\le 8$.",
               marks: 4,
             },
           ],
@@ -1306,14 +1614,24 @@ export const lesson153: Lesson = {
               },
             ],
             steps: [
-              { part: "a", reasoning: "Below the line.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Below the line.",
+                marks: 1,
+                markCode: "M",
+              },
               {
                 part: "b",
                 reasoning: "Solid for $\\le, \\ge$; dashed for $<,>$.",
                 marks: 1,
                 markCode: "M",
               },
-              { part: "b", reasoning: "Correct both cases.", marks: 1, markCode: "A" },
+              {
+                part: "b",
+                reasoning: "Correct both cases.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "c",
                 reasoning: "Choose a test point not on the line.",
@@ -1354,6 +1672,75 @@ export const lesson153: Lesson = {
             ],
             finalAnswer:
               "(a) below (b) solid/dashed (c) test point (d) triangle (0,0),(4,0),(0,8)",
+          },
+        },
+        {
+          id: "cial-m-u5-rg-q17",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The shaded region shows the set of points satisfying $y < x + 1$. Which of the following points lies in the region?",
+          figure: coordFigure({
+            view: { x: [-6, 6], y: [-6, 8] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-6, -5],
+                  [6, 7],
+                ],
+                dashed: true,
+              },
+              {
+                t: "region",
+                points: [
+                  [-6, -6],
+                  [-6, -5],
+                  [6, 7],
+                  [6, -6],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "label",
+                at: [4.5, 6.2],
+                text: "$y=x+1$",
+                offset: [0.3, 0.2],
+              },
+            ],
+            caption: "Test each point: is its $y$-value less than $x+1$?",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$(0, 3)$" },
+              { id: "b", text: "$(-2, 4)$" },
+              { id: "c", text: "$(2, -1)$" },
+              { id: "d", text: "$(3, 5)$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Testing a point",
+                statement:
+                  "A point is in $y<x+1$ iff its $y$-coordinate is less than $x+1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Check each: $(0,3)$: $3<1$? No. $(-2,4)$: $4<-1$? No. $(2,-1)$: $-1<3$? Yes. $(3,5)$: $5<4$? No.",
+                working: "(2,-1):\\ -1<3 \\checkmark",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "**(c)** $(2, -1)$",
+            commonErrors: [
+              "Picking a point above the line — must test $y<x+1$.",
+            ],
           },
         },
       ],

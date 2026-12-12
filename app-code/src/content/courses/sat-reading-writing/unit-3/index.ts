@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "satrw-u3",
   code: "3",
   title: "Expression of Ideas",
-  description: "Rhetorical synthesis, transitions, and standard English conventions for the SAT Writing section.",
+  description:
+    "Rhetorical synthesis, transitions, and standard English conventions for the SAT Writing section.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

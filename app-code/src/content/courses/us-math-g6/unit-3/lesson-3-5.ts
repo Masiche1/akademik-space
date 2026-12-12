@@ -26,6 +26,21 @@ export const lesson35: Lesson = {
           {
             heading: "All expression/equation skills",
             body: "Write/evaluate **expressions**, solve **equations** (one/two-step), and solve **inequalities**.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Algebra skills at a glance",
+                  columns: ["Skill", "Example", "Answer"],
+                  rows: [
+                    ["Evaluate", "$2x+3$ when $x=4$", "$11$"],
+                    ["One-step equation", "$x+7=15$", "$x=8$"],
+                    ["Two-step equation", "$2x+3=11$", "$x=4$"],
+                    ["Inequality", "$x+5>12$", "$x>7$"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Put it together",
@@ -33,7 +48,10 @@ export const lesson35: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Algebra", statement: "Expressions + equations + inequalities = all skills." },
+          {
+            name: "Algebra",
+            statement: "Expressions + equations + inequalities = all skills.",
+          },
         ],
         workedExample: {
           problem: "Use all expression/equation skills.",
@@ -47,47 +65,45 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "Expression/equation skills include...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only expressions"
-                    },
-                    {
-                              "id": "b",
-                              "text": "expressions, equations, inequalities"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only equations"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only inequalities"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only expressions",
+              },
+              {
+                id: "b",
+                text: "expressions, equations, inequalities",
+              },
+              {
+                id: "c",
+                text: "only equations",
+              },
+              {
+                id: "d",
+                text: "only inequalities",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All skills."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All skills.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "expressions, equations, inequalities",
-          "commonErrors": [
-                    "Lists one skill."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All skills.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All skills.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "expressions, equations, inequalities",
+            commonErrors: ["Lists one skill."],
+          },
         },
         {
           id: "m6-u3-expressions-equations-review-q2",
@@ -95,46 +111,34 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "Write an expression, evaluate it, solve an equation, and solve an inequality.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "All algebra",
-                                                  "All four skills."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "All algebra",
-                                                  "All four skills."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Does all four.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Expr: 2x+3; Eval: x=4 -> 11; Eq: 3x+5=20 -> x=5; Ineq: x+2>7 -> x>5.'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [["skill", "All algebra", "All four skills."]],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [["skill", "All algebra", "All four skills."]],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Does all four.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Expr: 2x+3; Eval: x=4 -> 11; Eq: 3x+5=20 -> x=5; Ineq: x+2>7 -> x>5.'**",
+            ],
+          },
         },
         {
           id: "m6-u3-expressions-equations-review-q3",
@@ -142,287 +146,330 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "Algebra is important because...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "it's math"
-                    },
-                    {
-                              "id": "b",
-                              "text": "it describes relationships and solves problems"
-                    },
-                    {
-                              "id": "c",
-                              "text": "it's required"
-                    },
-                    {
-                              "id": "d",
-                              "text": "it's easy"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "it's math",
+              },
+              {
+                id: "b",
+                text: "it describes relationships and solves problems",
+              },
+              {
+                id: "c",
+                text: "it's required",
+              },
+              {
+                id: "d",
+                text: "it's easy",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Describes relationships/solves."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Describes relationships/solves.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "it describes relationships and solves problems",
-          "commonErrors": [
-                    "Thinks it's just math."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Describes relationships/solves.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Describes relationships/solves.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "it describes relationships and solves problems",
+            commonErrors: ["Thinks it's just math."],
+          },
         },
         {
           id: "m6-u3-expressions-equations-review-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Expression\" mean?",
+          stem: 'What does the word "Expression" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Math sentence."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Math phrase."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Range."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Unknown."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Math sentence.",
+              },
+              {
+                id: "b",
+                text: "Math phrase.",
+              },
+              {
+                id: "c",
+                text: "Range.",
+              },
+              {
+                id: "d",
+                text: "Unknown.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Expression\" means Math phrase."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Expression\" means Math phrase.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Expression** = Math phrase.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Expression" means Math phrase.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Expression" means Math phrase.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Expression** = Math phrase.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m6-u3-expressions-equations-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Equation\" mean?",
+          stem: 'What does the word "Equation" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Range."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Unknown."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Find value."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Math sentence."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Range.",
+              },
+              {
+                id: "b",
+                text: "Unknown.",
+              },
+              {
+                id: "c",
+                text: "Find value.",
+              },
+              {
+                id: "d",
+                text: "Math sentence.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Equation\" means Math sentence."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Equation\" means Math sentence.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Equation** = Math sentence.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Equation" means Math sentence.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Equation" means Math sentence.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Equation** = Math sentence.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m6-u3-expressions-equations-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Inequality\" mean?",
+          stem: 'What does the word "Inequality" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Unknown."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Range."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Find value."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Opposite op."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Unknown.",
+              },
+              {
+                id: "b",
+                text: "Range.",
+              },
+              {
+                id: "c",
+                text: "Find value.",
+              },
+              {
+                id: "d",
+                text: "Opposite op.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Inequality\" means Range."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Inequality\" means Range.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Inequality** = Range.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Inequality" means Range.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Inequality" means Range.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Inequality** = Range.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m6-u3-expressions-equations-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Variable\" mean?",
+          stem: 'What does the word "Variable" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Find value."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Opposite op."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Number line."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Unknown."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Find value.",
+              },
+              {
+                id: "b",
+                text: "Opposite op.",
+              },
+              {
+                id: "c",
+                text: "Number line.",
+              },
+              {
+                id: "d",
+                text: "Unknown.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Variable\" means Unknown."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Variable\" means Unknown.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Variable** = Unknown.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Variable" means Unknown.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Variable" means Unknown.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Variable** = Unknown.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m6-u3-expressions-equations-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Solve\" mean?",
+          stem: 'What does the word "Solve" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Opposite op."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Find value."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Number line."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Math phrase."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Opposite op.",
+              },
+              {
+                id: "b",
+                text: "Find value.",
+              },
+              {
+                id: "c",
+                text: "Number line.",
+              },
+              {
+                id: "d",
+                text: "Math phrase.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Solve\" means Find value."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Solve\" means Find value.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Solve** = Find value.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Solve" means Find value.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Solve" means Find value.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Solve** = Find value.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m6-u3-expressions-equations-review-q9",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows values of $2x-1$ for several values of $x$. For which value of $x$ does $2x-1=9$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Values of $2x-1$",
+                columns: ["$x$", "$2x-1$"],
+                rows: [
+                  ["3", "5"],
+                  ["4", "7"],
+                  ["5", "9"],
+                  ["6", "11"],
+                ],
+              },
+            ],
+          },
+          response: { type: "numeric", parts: [{ label: "x", answer: 5 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Evaluate and solve",
+                statement:
+                  "Find the row where $2x-1=9$, or solve $2x-1=9$ to get $x=5$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The table shows $2x-1=9$ when $x=5$; check: $2(5)-1=9$.",
+                working: "$x=5$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x=5$",
+            commonErrors: [
+              "Reading the value column instead of the $x$ column.",
+            ],
+          },
         },
       ],
     },

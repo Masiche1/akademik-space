@@ -7,6 +7,7 @@ export const unit3a: Unit = {
   id: "alg2-3a",
   code: "3A",
   title: "Linear Functions",
-  description: "Build fluency with linear functions by analyzing their domains, rates of change, equations, and transformations.",
+  description:
+    "Build fluency with linear functions by analyzing their domains, rates of change, equations, and transformations.",
   lessons: [lesson31, lesson32, lesson33],
 };

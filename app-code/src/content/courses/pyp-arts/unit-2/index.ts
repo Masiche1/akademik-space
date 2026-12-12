@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "pypa-u2",
   code: "2",
   title: "Responding and Reflecting",
-  description: "Look closely at artworks, listen with attention, interpret meaning and use respectful language to discuss and improve creative work.",
+  description:
+    "Look closely at artworks, listen with attention, interpret meaning and use respectful language to discuss and improve creative work.",
   lessons: [lesson21, lesson22, lesson23],
 };

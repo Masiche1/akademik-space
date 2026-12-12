@@ -5,23 +5,39 @@ export const lesson51: Lesson = {
   code: "5-1",
   title: "Directorial Interpretation",
   goal: "I CAN develop and communicate a directorial interpretation that unifies all production choices.",
-  standards: [
-    "Directing",
-    "Interpretation",
-  ],
+  standards: ["Directing", "Interpretation"],
   vocabulary: [
-    { term: "Directorial interpretation", definition: "The director's vision of what the play means and how to communicate it." },
-    { term: "Concept", definition: "The unifying idea or approach that guides all production choices." },
-    { term: "Stylisation", definition: "The degree of realism or abstraction in performance and design." },
-    { term: "Given circumstances", definition: "The fixed facts of the play that must be respected." },
+    {
+      term: "Directorial interpretation",
+      definition:
+        "The director's vision of what the play means and how to communicate it.",
+    },
+    {
+      term: "Concept",
+      definition:
+        "The unifying idea or approach that guides all production choices.",
+    },
+    {
+      term: "Stylisation",
+      definition:
+        "The degree of realism or abstraction in performance and design.",
+    },
+    {
+      term: "Given circumstances",
+      definition: "The fixed facts of the play that must be respected.",
+    },
     { term: "Subtext", definition: "The meaning beneath the spoken words." },
-    { term: "Dramatic intention", definition: "What the playwright aims to achieve with a scene or moment." },
+    {
+      term: "Dramatic intention",
+      definition: "What the playwright aims to achieve with a scene or moment.",
+    },
   ],
   concepts: [
     {
       id: "theatre-u5-directorial-vision",
       title: "Developing directorial vision",
-      skill: "Develop a directorial concept and translate it into consistent production choices.",
+      skill:
+        "Develop a directorial concept and translate it into consistent production choices.",
       lesson: {
         sections: [
           {
@@ -38,12 +54,21 @@ export const lesson51: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Directorial process", statement: "Text analysis → concept → choices → communication = production" },
-          { name: "Concept consistency", statement: "Every element should serve the unifying vision" },
+          {
+            name: "Directorial process",
+            statement:
+              "Text analysis → concept → choices → communication = production",
+          },
+          {
+            name: "Concept consistency",
+            statement: "Every element should serve the unifying vision",
+          },
         ],
         workedExample: {
-          problem: "A director wants to stage a play about 'memory and forgetting'. How might this concept shape production choices?",
-          solution: "Design: fragmented, overlapping sets suggesting memory's instability. Lighting: shifting, dreamlike states. Movement: characters move between clarity and confusion. Delivery: lines sometimes repeat or contradict — memory's unreliability. Every choice serves the memory theme.",
+          problem:
+            "A director wants to stage a play about 'memory and forgetting'. How might this concept shape production choices?",
+          solution:
+            "Design: fragmented, overlapping sets suggesting memory's instability. Lighting: shifting, dreamlike states. Movement: characters move between clarity and confusion. Delivery: lines sometimes repeat or contradict — memory's unreliability. Every choice serves the memory theme.",
         },
       },
       questions: [
@@ -55,7 +80,10 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The unifying interpretation guiding all production choices" },
+              {
+                id: "a",
+                text: "The unifying interpretation guiding all production choices",
+              },
               { id: "b", text: "The play's plot summary" },
               { id: "c", text: "The actor's biography" },
               { id: "d", text: "The costume design" },
@@ -64,13 +92,28 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Directorial concept", statement: "The unifying interpretation guiding all production choices." },
+              {
+                kind: "definition",
+                name: "Directorial concept",
+                statement:
+                  "The unifying interpretation guiding all production choices.",
+              },
             ],
             steps: [
-              { reasoning: "A directorial concept is the unifying interpretation guiding all choices.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A directorial concept is the unifying interpretation guiding all choices.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The unifying interpretation guiding all production choices",
+            finalAnswer:
+              "**(a)** The unifying interpretation guiding all production choices",
             commonErrors: [
               "Confusing concept (unifying vision) with plot or design.",
             ],
@@ -84,17 +127,36 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Concept development", statement: "Text analysis → interpretation → concept → production choices." },
+              {
+                kind: "technique",
+                name: "Concept development",
+                statement:
+                  "Text analysis → interpretation → concept → production choices.",
+              },
             ],
             steps: [
-              { reasoning: "Analyse the text — themes, structure, characters, context.", marks: 1, markCode: "M" },
-              { reasoning: "Develop interpretation — what is this play about? What's the point of view?", marks: 1, markCode: "M" },
-              { reasoning: "Translate to choices — every element serves the concept.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Analyse the text — themes, structure, characters, context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Develop interpretation — what is this play about? What's the point of view?",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Translate to choices — every element serves the concept.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Text analysis → interpretation → concept → production choices.",
-            commonErrors: [
-              "Choosing a concept without deep text analysis.",
-            ],
+            finalAnswer:
+              "Text analysis → interpretation → concept → production choices.",
+            commonErrors: ["Choosing a concept without deep text analysis."],
           },
         },
         {
@@ -105,18 +167,42 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Concept consistency", statement: "Inconsistent choices undermine the vision and confuse the audience." },
+              {
+                kind: "principle",
+                name: "Concept consistency",
+                statement:
+                  "Inconsistent choices undermine the vision and confuse the audience.",
+              },
             ],
             steps: [
-              { reasoning: "Every element should serve the concept — casting, design, movement, delivery.", marks: 1, markCode: "M" },
-              { reasoning: "Inconsistency creates confusion — elements fighting each other.", marks: 1, markCode: "M" },
-              { reasoning: "Consistent vision creates a unified, believable world.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: the concept is the spine; all choices are the body.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Every element should serve the concept — casting, design, movement, delivery.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Inconsistency creates confusion — elements fighting each other.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Consistent vision creates a unified, believable world.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: the concept is the spine; all choices are the body.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Consistency ensures all elements serve the unifying vision.",
-            commonErrors: [
-              "Making choices that contradict the concept.",
-            ],
+            finalAnswer:
+              "Consistency ensures all elements serve the unifying vision.",
+            commonErrors: ["Making choices that contradict the concept."],
           },
         },
         {
@@ -126,23 +212,69 @@ export const lesson51: Lesson = {
           stem: "Evaluate a director's concept for a described play.",
           parts: [
             { label: "a", prompt: "State the directorial concept.", marks: 2 },
-            { label: "b", prompt: "Explain how it shapes two production choices.", marks: 2 },
-            { label: "c", prompt: "Evaluate whether the concept is effective.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Explain how it shapes two production choices.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate whether the concept is effective.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluating concept", statement: "Assess whether concept is clear, consistent and serves the play." },
+              {
+                kind: "skill",
+                name: "Evaluating concept",
+                statement:
+                  "Assess whether concept is clear, consistent and serves the play.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Concept clearly stated.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Concept accurately identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Two production choices explained through concept lens.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Concept-choice connections convincingly explained.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Effective if concept is clear, consistent and illuminates rather than distorts.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Effectiveness convincingly evaluated.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Concept clearly stated.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Concept accurately identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Two production choices explained through concept lens.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Concept-choice connections convincingly explained.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Effective if concept is clear, consistent and illuminates rather than distorts.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Effectiveness convincingly evaluated.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evaluate concept by clarity, consistency and service to the play.",
+            finalAnswer:
+              "Evaluate concept by clarity, consistency and service to the play.",
             commonErrors: [
               "Judging concept by novelty rather than effectiveness.",
             ],
@@ -156,8 +288,14 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The fixed facts of the play that the director must respect" },
-              { id: "b", text: "The director's personal opinions about the play" },
+              {
+                id: "a",
+                text: "The fixed facts of the play that the director must respect",
+              },
+              {
+                id: "b",
+                text: "The director's personal opinions about the play",
+              },
               { id: "c", text: "The audience's expectations" },
               { id: "d", text: "The costumes chosen by the designer" },
             ],
@@ -165,13 +303,28 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Given circumstances", statement: "The fixed facts of the play that must be respected." },
+              {
+                kind: "definition",
+                name: "Given circumstances",
+                statement:
+                  "The fixed facts of the play that must be respected.",
+              },
             ],
             steps: [
-              { reasoning: "Given circumstances are the fixed facts of the text that cannot be changed.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Given circumstances are the fixed facts of the text that cannot be changed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The fixed facts of the play that the director must respect",
+            finalAnswer:
+              "**(a)** The fixed facts of the play that the director must respect",
             commonErrors: [
               "Confusing given circumstances with the director's interpretation.",
             ],
@@ -187,20 +340,38 @@ export const lesson51: Lesson = {
             choices: [
               { id: "a", text: "Replace the playwright's text" },
               { id: "b", text: "Summarise the plot for the audience" },
-              { id: "c", text: "Guide every production choice toward a unifying interpretation" },
+              {
+                id: "c",
+                text: "Guide every production choice toward a unifying interpretation",
+              },
               { id: "d", text: "Decide only the costume design" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Concept function", statement: "The concept is the unifying idea guiding all production choices." },
+              {
+                kind: "principle",
+                name: "Concept function",
+                statement:
+                  "The concept is the unifying idea guiding all production choices.",
+              },
             ],
             steps: [
-              { reasoning: "The concept guides every element: casting, design, movement, delivery.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The concept guides every element: casting, design, movement, delivery.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Guide every production choice toward a unifying interpretation",
+            finalAnswer:
+              "**(c)** Guide every production choice toward a unifying interpretation",
             commonErrors: [
               "Thinking a concept is only a plot summary or a single design choice.",
             ],
@@ -223,11 +394,25 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Metatheatre", statement: "Performance that acknowledges its own theatricality." },
+              {
+                kind: "definition",
+                name: "Metatheatre",
+                statement:
+                  "Performance that acknowledges its own theatricality.",
+              },
             ],
             steps: [
-              { reasoning: "Addressing the audience acknowledges the theatrical frame, an abstract/metatheatrical choice.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Addressing the audience acknowledges the theatrical frame, an abstract/metatheatrical choice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Metatheatrical or abstract stylisation",
             commonErrors: [
@@ -246,19 +431,37 @@ export const lesson51: Lesson = {
               { id: "a", text: "Minimal set suggesting nothing" },
               { id: "b", text: "Light, pastel costumes suggesting innocence" },
               { id: "c", text: "Bright, open lighting suggesting freedom" },
-              { id: "d", text: "Dark, heavy, oppressive set and lighting suggesting control" },
+              {
+                id: "d",
+                text: "Dark, heavy, oppressive set and lighting suggesting control",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Concept consistency", statement: "Design choices should reflect and reinforce the unifying concept." },
+              {
+                kind: "principle",
+                name: "Concept consistency",
+                statement:
+                  "Design choices should reflect and reinforce the unifying concept.",
+              },
             ],
             steps: [
-              { reasoning: "Power and corruption are served by oppressive, heavy visual imagery.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Power and corruption are served by oppressive, heavy visual imagery.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Dark, heavy, oppressive set and lighting suggesting control",
+            finalAnswer:
+              "**(d)** Dark, heavy, oppressive set and lighting suggesting control",
             commonErrors: [
               "Choosing elements for visual appeal rather than conceptual fit.",
             ],
@@ -274,20 +477,38 @@ export const lesson51: Lesson = {
             choices: [
               { id: "a", text: "A strong vision serving the play" },
               { id: "b", text: "A necessary modernisation" },
-              { id: "c", text: "A choice serving the director's ego rather than the play" },
+              {
+                id: "c",
+                text: "A choice serving the director's ego rather than the play",
+              },
               { id: "d", text: "A technique for engaging young audiences" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Risk vs reward", statement: "Choices should serve the play's themes, not the director's agenda." },
+              {
+                kind: "principle",
+                name: "Risk vs reward",
+                statement:
+                  "Choices should serve the play's themes, not the director's agenda.",
+              },
             ],
             steps: [
-              { reasoning: "Choices contradicting the themes fail the justification test — they serve ego, not the play.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Choices contradicting the themes fail the justification test — they serve ego, not the play.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** A choice serving the director's ego rather than the play",
+            finalAnswer:
+              "**(c)** A choice serving the director's ego rather than the play",
             commonErrors: [
               "Assuming boldness automatically equals strong direction.",
             ],
@@ -310,11 +531,24 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subtext", statement: "The meaning beneath the spoken words." },
+              {
+                kind: "definition",
+                name: "Subtext",
+                statement: "The meaning beneath the spoken words.",
+              },
             ],
             steps: [
-              { reasoning: "Subtext is the unspoken meaning underlying dialogue.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Subtext is the unspoken meaning underlying dialogue.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** The meaning beneath the spoken words",
             commonErrors: [
@@ -332,20 +566,41 @@ export const lesson51: Lesson = {
             choices: [
               { id: "a", text: "Delegate all interpretation to the designers" },
               { id: "b", text: "Keep the vision secret until opening night" },
-              { id: "c", text: "Clearly and specifically explain the unifying concept and goals" },
-              { id: "d", text: "Let each member guess the vision independently" },
+              {
+                id: "c",
+                text: "Clearly and specifically explain the unifying concept and goals",
+              },
+              {
+                id: "d",
+                text: "Let each member guess the vision independently",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Communicating vision", statement: "The director must explain what world and meaning the production aims for." },
+              {
+                kind: "skill",
+                name: "Communicating vision",
+                statement:
+                  "The director must explain what world and meaning the production aims for.",
+              },
             ],
             steps: [
-              { reasoning: "Clear communication of the concept enables consistent choices across all departments.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Clear communication of the concept enables consistent choices across all departments.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Clearly and specifically explain the unifying concept and goals",
+            finalAnswer:
+              "**(c)** Clearly and specifically explain the unifying concept and goals",
             commonErrors: [
               "Assuming the team can infer an uncommunicated vision.",
             ],
@@ -359,14 +614,35 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Translating vision", statement: "Concept must become consistent production choices across all elements." },
+              {
+                kind: "technique",
+                name: "Translating vision",
+                statement:
+                  "Concept must become consistent production choices across all elements.",
+              },
             ],
             steps: [
-              { reasoning: "Translate the concept into concrete choices — casting, design, movement, delivery.", marks: 1, markCode: "M" },
-              { reasoning: "Communicate the vision clearly to designers, actors and technicians.", marks: 1, markCode: "M" },
-              { reasoning: "Ensure every choice serves the concept consistently throughout the production.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Translate the concept into concrete choices — casting, design, movement, delivery.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Communicate the vision clearly to designers, actors and technicians.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Ensure every choice serves the concept consistently throughout the production.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Translate concept to choices, communicate the vision, maintain consistency.",
+            finalAnswer:
+              "Translate concept to choices, communicate the vision, maintain consistency.",
             commonErrors: [
               "Forming a concept but leaving production choices unexamined.",
             ],
@@ -380,14 +656,35 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Concept consistency", statement: "Every production element should serve the unifying vision." },
+              {
+                kind: "principle",
+                name: "Concept consistency",
+                statement:
+                  "Every production element should serve the unifying vision.",
+              },
             ],
             steps: [
-              { reasoning: "Name one element, e.g. set design creating the concept's physical world.", marks: 1, markCode: "M" },
-              { reasoning: "Name a second element, e.g. lighting or movement expressing the concept's emotion.", marks: 1, markCode: "M" },
-              { reasoning: "Link each element explicitly to the concept's themes.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Name one element, e.g. set design creating the concept's physical world.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Name a second element, e.g. lighting or movement expressing the concept's emotion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Link each element explicitly to the concept's themes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Any two elements — set, costume, lighting, sound, movement, delivery — each linked to the concept.",
+            finalAnswer:
+              "Any two elements — set, costume, lighting, sound, movement, delivery — each linked to the concept.",
             commonErrors: [
               "Naming elements without explaining their connection to the concept.",
             ],
@@ -401,15 +698,41 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Given circumstances", statement: "The fixed facts of the play must be respected by interpretation." },
+              {
+                kind: "principle",
+                name: "Given circumstances",
+                statement:
+                  "The fixed facts of the play must be respected by interpretation.",
+              },
             ],
             steps: [
-              { reasoning: "Given circumstances are the facts the text cannot change — time, place, events.", marks: 1, markCode: "M" },
-              { reasoning: "Contradicting them produces incoherence — the production fights the text.", marks: 1, markCode: "M" },
-              { reasoning: "The audience loses trust when the world contradicts the story's logic.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: interpretation should reveal, not distort, the given circumstances.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Given circumstances are the facts the text cannot change — time, place, events.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Contradicting them produces incoherence — the production fights the text.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The audience loses trust when the world contradicts the story's logic.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: interpretation should reveal, not distort, the given circumstances.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Contradicting given circumstances creates incoherence and undermines the interpretation.",
+            finalAnswer:
+              "Contradicting given circumstances creates incoherence and undermines the interpretation.",
             commonErrors: [
               "Believing any concept can override the text's fixed facts.",
             ],
@@ -423,15 +746,41 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Maintaining consistency", statement: "Each element should be evaluated against the unifying vision." },
+              {
+                kind: "skill",
+                name: "Maintaining consistency",
+                statement:
+                  "Each element should be evaluated against the unifying vision.",
+              },
             ],
             steps: [
-              { reasoning: "State the concept explicitly so it can be tested against every choice.", marks: 1, markCode: "M" },
-              { reasoning: "Review each element — casting, set, costume, lighting, sound, movement — against it.", marks: 1, markCode: "M" },
-              { reasoning: "Identify any choices that contradict or dilute the vision.", marks: 1, markCode: "R" },
-              { reasoning: "Revise inconsistent elements so all serve the same idea.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "State the concept explicitly so it can be tested against every choice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Review each element — casting, set, costume, lighting, sound, movement — against it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Identify any choices that contradict or dilute the vision.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Revise inconsistent elements so all serve the same idea.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Test each production element against the stated concept and revise contradictions.",
+            finalAnswer:
+              "Test each production element against the stated concept and revise contradictions.",
             commonErrors: [
               "Assuming consistency is automatic rather than actively checked.",
             ],
@@ -445,15 +794,41 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluating choices", statement: "Bold choices are justified when they illuminate the play's themes." },
+              {
+                kind: "skill",
+                name: "Evaluating choices",
+                statement:
+                  "Bold choices are justified when they illuminate the play's themes.",
+              },
             ],
             steps: [
-              { reasoning: "The choice can serve the play if it highlights timeless themes — e.g. communication, conflict.", marks: 1, markCode: "M" },
-              { reasoning: "It fails if it trivialises the tragedy or distracts from the language and emotion.", marks: 1, markCode: "M" },
-              { reasoning: "Justification must come from thematic resonance, not novelty or audience appeal.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: modernisation is valid only when it deepens understanding of the play.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The choice can serve the play if it highlights timeless themes — e.g. communication, conflict.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It fails if it trivialises the tragedy or distracts from the language and emotion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Justification must come from thematic resonance, not novelty or audience appeal.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: modernisation is valid only when it deepens understanding of the play.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Justified only if the modern setting illuminates rather than distorts the play's themes.",
+            finalAnswer:
+              "Justified only if the modern setting illuminates rather than distorts the play's themes.",
             commonErrors: [
               "Judging the choice by novelty rather than thematic effect.",
             ],
@@ -464,7 +839,8 @@ export const lesson51: Lesson = {
     {
       id: "theatre-u5-interpretation-choices",
       title: "Interpretation and stylisation",
-      skill: "Make and justify interpretation and stylisation choices for performance and design.",
+      skill:
+        "Make and justify interpretation and stylisation choices for performance and design.",
       lesson: {
         sections: [
           {
@@ -481,12 +857,22 @@ export const lesson51: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Stylisation spectrum", statement: "Realistic → partially stylised → abstract/metatheatrical" },
-          { name: "Justification test", statement: "Does this choice serve the play's theme or the director's ego?" },
+          {
+            name: "Stylisation spectrum",
+            statement:
+              "Realistic → partially stylised → abstract/metatheatrical",
+          },
+          {
+            name: "Justification test",
+            statement:
+              "Does this choice serve the play's theme or the director's ego?",
+          },
         ],
         workedExample: {
-          problem: "A director wants to stage 'Romeo and Juliet' in modern dress with smartphones. What are the risks and rewards?",
-          solution: "Reward: makes the play accessible, highlights timeless themes of young love and family conflict. Risk: may trivialise the tragedy, distract from language, or feel gimmicky. Justification needed: does modern setting illuminate or distort? The choice must serve the play's themes, not just update it.",
+          problem:
+            "A director wants to stage 'Romeo and Juliet' in modern dress with smartphones. What are the risks and rewards?",
+          solution:
+            "Reward: makes the play accessible, highlights timeless themes of young love and family conflict. Risk: may trivialise the tragedy, distract from language, or feel gimmicky. Justification needed: does modern setting illuminate or distort? The choice must serve the play's themes, not just update it.",
         },
       },
       questions: [
@@ -498,7 +884,10 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Acknowledges its own theatricality — breaking the fourth wall" },
+              {
+                id: "a",
+                text: "Acknowledges its own theatricality — breaking the fourth wall",
+              },
               { id: "b", text: "Is performed outdoors" },
               { id: "c", text: "Uses realistic sets" },
               { id: "d", text: "Has no actors" },
@@ -507,16 +896,29 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Metatheatre", statement: "Performance that acknowledges its own theatricality." },
+              {
+                kind: "definition",
+                name: "Metatheatre",
+                statement:
+                  "Performance that acknowledges its own theatricality.",
+              },
             ],
             steps: [
-              { reasoning: "Metatheatre acknowledges theatricality — actors address audience, sets are constructed.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Metatheatre acknowledges theatricality — actors address audience, sets are constructed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Acknowledges its own theatricality — breaking the fourth wall",
-            commonErrors: [
-              "Confusing metatheatre with realism or naturalism.",
-            ],
+            finalAnswer:
+              "**(a)** Acknowledges its own theatricality — breaking the fourth wall",
+            commonErrors: ["Confusing metatheatre with realism or naturalism."],
           },
         },
         {
@@ -527,14 +929,35 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Stylisation levels", statement: "Realistic, partially stylised and abstract/metatheatrical." },
+              {
+                kind: "technique",
+                name: "Stylisation levels",
+                statement:
+                  "Realistic, partially stylised and abstract/metatheatrical.",
+              },
             ],
             steps: [
-              { reasoning: "Realistic — aims to convince; creates illusion of real life.", marks: 1, markCode: "M" },
-              { reasoning: "Partially stylised — mixes realism with deliberate distortion.", marks: 1, markCode: "M" },
-              { reasoning: "Abstract/metatheatrical — acknowledges theatricality; comments on the play itself.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Realistic — aims to convince; creates illusion of real life.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Partially stylised — mixes realism with deliberate distortion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Abstract/metatheatrical — acknowledges theatricality; comments on the play itself.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Realistic, partially stylised and abstract are stylisation levels.",
+            finalAnswer:
+              "Realistic, partially stylised and abstract are stylisation levels.",
             commonErrors: [
               "Thinking there's only one 'correct' level of realism.",
             ],
@@ -548,15 +971,41 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluating risk", statement: "Weigh whether bold choices illuminate the play or serve the director's ego." },
+              {
+                kind: "skill",
+                name: "Evaluating risk",
+                statement:
+                  "Weigh whether bold choices illuminate the play or serve the director's ego.",
+              },
             ],
             steps: [
-              { reasoning: "Bold interpretations can illuminate new meanings or alienate audiences.", marks: 1, markCode: "M" },
-              { reasoning: "The test: does this choice serve the play's themes or the director's agenda?", marks: 1, markCode: "M" },
-              { reasoning: "Risk is justified when it reveals the play's complexity rather than imposing a vision.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: the best interpretations illuminate; the worst impose.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Bold interpretations can illuminate new meanings or alienate audiences.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The test: does this choice serve the play's themes or the director's agenda?",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Risk is justified when it reveals the play's complexity rather than imposing a vision.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: the best interpretations illuminate; the worst impose.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Risky choices are justified when they illuminate rather than impose.",
+            finalAnswer:
+              "Risky choices are justified when they illuminate rather than impose.",
             commonErrors: [
               "Making bold choices without considering whether they serve the play.",
             ],
@@ -570,22 +1019,64 @@ export const lesson51: Lesson = {
           parts: [
             { label: "a", prompt: "Describe the choice being made.", marks: 2 },
             { label: "b", prompt: "Explain its potential effects.", marks: 2 },
-            { label: "c", prompt: "Evaluate whether the choice is justified.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Evaluate whether the choice is justified.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluating choices", statement: "Assess effects and whether choice serves the play." },
+              {
+                kind: "skill",
+                name: "Evaluating choices",
+                statement: "Assess effects and whether choice serves the play.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Choice clearly described, e.g. setting play in contemporary context.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Choice accurately identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Effects explained — accessibility, anachronism risk, thematic resonance or distortion.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Effects convincingly explained.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Justified if it illuminates themes; unjustified if it's gimmick or ego.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned evaluation of justification.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Choice clearly described, e.g. setting play in contemporary context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Choice accurately identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Effects explained — accessibility, anachronism risk, thematic resonance or distortion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Effects convincingly explained.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Justified if it illuminates themes; unjustified if it's gimmick or ego.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned evaluation of justification.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evaluate choices by effects and whether they serve the play.",
+            finalAnswer:
+              "Evaluate choices by effects and whether they serve the play.",
             commonErrors: [
               "Judging choices by novelty rather than effectiveness.",
             ],
@@ -600,7 +1091,10 @@ export const lesson51: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Comment on the play's construction" },
-              { id: "b", text: "Convince the audience they are watching real life" },
+              {
+                id: "b",
+                text: "Convince the audience they are watching real life",
+              },
               { id: "c", text: "Use only abstract movement" },
               { id: "d", text: "Avoid any set design" },
             ],
@@ -608,13 +1102,28 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Realistic stylisation", statement: "Aims to convince the audience they are watching real life." },
+              {
+                kind: "definition",
+                name: "Realistic stylisation",
+                statement:
+                  "Aims to convince the audience they are watching real life.",
+              },
             ],
             steps: [
-              { reasoning: "Realistic production seeks to create the illusion of real life.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Realistic production seeks to create the illusion of real life.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Convince the audience they are watching real life",
+            finalAnswer:
+              "**(b)** Convince the audience they are watching real life",
             commonErrors: [
               "Confusing realistic stylisation with naturalism of acting alone.",
             ],
@@ -631,22 +1140,38 @@ export const lesson51: Lesson = {
               { id: "a", text: "A production performed without a script" },
               { id: "b", text: "A production with no style at all" },
               { id: "c", text: "Only costumes are stylised" },
-              { id: "d", text: "A mix of realistic elements and deliberate distortion" },
+              {
+                id: "d",
+                text: "A mix of realistic elements and deliberate distortion",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Partially stylised", statement: "Mixes realism with deliberate distortion in performance and design." },
+              {
+                kind: "definition",
+                name: "Partially stylised",
+                statement:
+                  "Mixes realism with deliberate distortion in performance and design.",
+              },
             ],
             steps: [
-              { reasoning: "Partially stylised combines realistic elements with symbolic or distorted ones.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Partially stylised combines realistic elements with symbolic or distorted ones.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** A mix of realistic elements and deliberate distortion",
-            commonErrors: [
-              "Thinking stylisation must be total or absent.",
-            ],
+            finalAnswer:
+              "**(d)** A mix of realistic elements and deliberate distortion",
+            commonErrors: ["Thinking stylisation must be total or absent."],
           },
         },
         {
@@ -658,7 +1183,10 @@ export const lesson51: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Show that it is the most surprising option" },
-              { id: "b", text: "Articulate reasoning linking the choice to the play's themes" },
+              {
+                id: "b",
+                text: "Articulate reasoning linking the choice to the play's themes",
+              },
               { id: "c", text: "Prove it is the most expensive option" },
               { id: "d", text: "Ensure everyone on the team agrees" },
             ],
@@ -666,13 +1194,28 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Justifying choices", statement: "Choices are justified by reasoning that connects them to the play's themes." },
+              {
+                kind: "skill",
+                name: "Justifying choices",
+                statement:
+                  "Choices are justified by reasoning that connects them to the play's themes.",
+              },
             ],
             steps: [
-              { reasoning: "Justification means explaining why a choice serves the play, not why it is novel.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Justification means explaining why a choice serves the play, not why it is novel.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Articulate reasoning linking the choice to the play's themes",
+            finalAnswer:
+              "**(b)** Articulate reasoning linking the choice to the play's themes",
             commonErrors: [
               "Confusing justification with novelty or consensus.",
             ],
@@ -686,25 +1229,47 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It makes the production stand out from others" },
+              {
+                id: "a",
+                text: "It makes the production stand out from others",
+              },
               { id: "b", text: "It gives actors more to do" },
-              { id: "c", text: "It reveals the play's complexity rather than imposing the director's agenda" },
-              { id: "d", text: "It is easier to stage than a conventional production" },
+              {
+                id: "c",
+                text: "It reveals the play's complexity rather than imposing the director's agenda",
+              },
+              {
+                id: "d",
+                text: "It is easier to stage than a conventional production",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Illumination vs imposition", statement: "Strong interpretations reveal the play's complexity, not the director's ego." },
+              {
+                kind: "principle",
+                name: "Illumination vs imposition",
+                statement:
+                  "Strong interpretations reveal the play's complexity, not the director's ego.",
+              },
             ],
             steps: [
-              { reasoning: "The justification test asks whether the choice illuminates the play or serves the director.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The justification test asks whether the choice illuminates the play or serves the director.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** It reveals the play's complexity rather than imposing the director's agenda",
-            commonErrors: [
-              "Assuming boldness is self-justifying.",
-            ],
+            finalAnswer:
+              "**(c)** It reveals the play's complexity rather than imposing the director's agenda",
+            commonErrors: ["Assuming boldness is self-justifying."],
           },
         },
         {
@@ -716,7 +1281,10 @@ export const lesson51: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The size of the theatre" },
-              { id: "b", text: "The degree of realism or abstraction in performance and design" },
+              {
+                id: "b",
+                text: "The degree of realism or abstraction in performance and design",
+              },
               { id: "c", text: "The number of rehearsals" },
               { id: "d", text: "The actor's training method" },
             ],
@@ -724,13 +1292,28 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stylisation", statement: "The degree of realism or abstraction in performance and design." },
+              {
+                kind: "definition",
+                name: "Stylisation",
+                statement:
+                  "The degree of realism or abstraction in performance and design.",
+              },
             ],
             steps: [
-              { reasoning: "Stylisation describes how realistic or abstract the production's style is.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Stylisation describes how realistic or abstract the production's style is.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** The degree of realism or abstraction in performance and design",
+            finalAnswer:
+              "**(b)** The degree of realism or abstraction in performance and design",
             commonErrors: [
               "Confusing stylisation with rehearsal process or venue.",
             ],
@@ -753,16 +1336,27 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Metatheatre", statement: "Performance acknowledging its own theatricality." },
+              {
+                kind: "definition",
+                name: "Metatheatre",
+                statement: "Performance acknowledging its own theatricality.",
+              },
             ],
             steps: [
-              { reasoning: "Direct audience address comments on the theatrical frame — metatheatrical/abstract stylisation.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Direct audience address comments on the theatrical frame — metatheatrical/abstract stylisation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Metatheatrical or abstract stylisation",
-            commonErrors: [
-              "Confusing metatheatre with realism or naturalism.",
-            ],
+            commonErrors: ["Confusing metatheatre with realism or naturalism."],
           },
         },
         {
@@ -776,19 +1370,37 @@ export const lesson51: Lesson = {
               { id: "a", text: "The budget against the ticket price" },
               { id: "b", text: "The number of seats in the theatre" },
               { id: "c", text: "The critics' likely opinions" },
-              { id: "d", text: "The risk against the reward — whether the choice serves the play" },
+              {
+                id: "d",
+                text: "The risk against the reward — whether the choice serves the play",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Risk and reward", statement: "Directors weigh whether bold choices illuminate the play or distort it." },
+              {
+                kind: "principle",
+                name: "Risk and reward",
+                statement:
+                  "Directors weigh whether bold choices illuminate the play or distort it.",
+              },
             ],
             steps: [
-              { reasoning: "The key question is whether the choice serves the play's complexity, not external factors.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The key question is whether the choice serves the play's complexity, not external factors.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** The risk against the reward — whether the choice serves the play",
+            finalAnswer:
+              "**(d)** The risk against the reward — whether the choice serves the play",
             commonErrors: [
               "Weighing external factors rather than artistic justification.",
             ],
@@ -802,14 +1414,35 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Stylisation spectrum", statement: "Realistic → partially stylised → abstract/metatheatrical." },
+              {
+                kind: "technique",
+                name: "Stylisation spectrum",
+                statement:
+                  "Realistic → partially stylised → abstract/metatheatrical.",
+              },
             ],
             steps: [
-              { reasoning: "Realistic aims to convince the audience they are watching real life.", marks: 1, markCode: "M" },
-              { reasoning: "Abstract acknowledges theatricality — sets are constructed, actors may address the audience.", marks: 1, markCode: "M" },
-              { reasoning: "The difference lies in illusion versus acknowledged artifice.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Realistic aims to convince the audience they are watching real life.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Abstract acknowledges theatricality — sets are constructed, actors may address the audience.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The difference lies in illusion versus acknowledged artifice.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Realistic creates illusion of real life; abstract acknowledges theatrical artifice.",
+            finalAnswer:
+              "Realistic creates illusion of real life; abstract acknowledges theatrical artifice.",
             commonErrors: [
               "Describing both without contrast, or confusing with acting style.",
             ],
@@ -823,14 +1456,35 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Justification", statement: "Justified choices feel inevitable; unjustified ones feel arbitrary." },
+              {
+                kind: "principle",
+                name: "Justification",
+                statement:
+                  "Justified choices feel inevitable; unjustified ones feel arbitrary.",
+              },
             ],
             steps: [
-              { reasoning: "Unjustified choices appear arbitrary and can undermine the production's coherence.", marks: 1, markCode: "M" },
-              { reasoning: "Justification links each choice to the play's themes, creating a unified world.", marks: 1, markCode: "M" },
-              { reasoning: "The audience senses whether choices serve the play or the director's agenda.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Unjustified choices appear arbitrary and can undermine the production's coherence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Justification links each choice to the play's themes, creating a unified world.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The audience senses whether choices serve the play or the director's agenda.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Justified choices serve the play's themes; unjustified ones feel arbitrary.",
+            finalAnswer:
+              "Justified choices serve the play's themes; unjustified ones feel arbitrary.",
             commonErrors: [
               "Thinking justification is only needed for controversial choices.",
             ],
@@ -844,15 +1498,41 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluating risk", statement: "Weigh whether bold choices reveal the play's complexity or impose an agenda." },
+              {
+                kind: "skill",
+                name: "Evaluating risk",
+                statement:
+                  "Weigh whether bold choices reveal the play's complexity or impose an agenda.",
+              },
             ],
             steps: [
-              { reasoning: "Consider whether the interpretation reveals new meanings within the text.", marks: 1, markCode: "M" },
-              { reasoning: "Test it against the given circumstances and dramatic intention.", marks: 1, markCode: "M" },
-              { reasoning: "Ask whether the choice serves the play's themes or the director's ego.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: illuminating choices deepen understanding; distorting choices alienate.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Consider whether the interpretation reveals new meanings within the text.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Test it against the given circumstances and dramatic intention.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Ask whether the choice serves the play's themes or the director's ego.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: illuminating choices deepen understanding; distorting choices alienate.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evaluate by thematic resonance, fidelity to text, and service to the play.",
+            finalAnswer:
+              "Evaluate by thematic resonance, fidelity to text, and service to the play.",
             commonErrors: [
               "Judging bold interpretations only by audience reaction.",
             ],
@@ -866,14 +1546,35 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Choosing stylisation", statement: "Stylisation should serve the play's themes and intended audience." },
+              {
+                kind: "technique",
+                name: "Choosing stylisation",
+                statement:
+                  "Stylisation should serve the play's themes and intended audience.",
+              },
             ],
             steps: [
-              { reasoning: "The play's themes and dramatic intention — what effect does it need?", marks: 1, markCode: "M" },
-              { reasoning: "The production concept — stylisation must be consistent with the vision.", marks: 1, markCode: "M" },
-              { reasoning: "The intended audience and context — accessibility versus alienation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The play's themes and dramatic intention — what effect does it need?",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The production concept — stylisation must be consistent with the vision.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The intended audience and context — accessibility versus alienation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Themes, production concept and audience should guide stylisation choice.",
+            finalAnswer:
+              "Themes, production concept and audience should guide stylisation choice.",
             commonErrors: [
               "Choosing stylisation based on personal preference alone.",
             ],
@@ -887,15 +1588,41 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Risk and reward", statement: "Radical interpretations can illuminate new meanings or alienate audiences." },
+              {
+                kind: "principle",
+                name: "Risk and reward",
+                statement:
+                  "Radical interpretations can illuminate new meanings or alienate audiences.",
+              },
             ],
             steps: [
-              { reasoning: "Reward: can make classic themes accessible and reveal contemporary relevance.", marks: 1, markCode: "M" },
-              { reasoning: "Risk: may trivialise the play, distort themes, or alienate the audience.", marks: 1, markCode: "M" },
-              { reasoning: "The test is whether the reinterpretation serves the play's complexity.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: justified when it illuminates; unjustified when it imposes or gimmicks.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reward: can make classic themes accessible and reveal contemporary relevance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Risk: may trivialise the play, distort themes, or alienate the audience.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The test is whether the reinterpretation serves the play's complexity.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: justified when it illuminates; unjustified when it imposes or gimmicks.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Rewards are accessibility and new insight; risks are distortion and alienation — justified only if serving the play.",
+            finalAnswer:
+              "Rewards are accessibility and new insight; risks are distortion and alienation — justified only if serving the play.",
             commonErrors: [
               "Listing risks and rewards without evaluating justification.",
             ],

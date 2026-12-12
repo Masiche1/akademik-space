@@ -313,8 +313,7 @@ export const lesson11: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(b) A recurring image or idea that develops a theme.",
+            finalAnswer: "(b) A recurring image or idea that develops a theme.",
             commonErrors: ["Confusing a motif with the theme it develops."],
           },
         },
@@ -782,8 +781,7 @@ export const lesson11: Lesson = {
           parts: [
             {
               label: "a",
-              prompt:
-                "Give two language features that could convey loss.",
+              prompt: "Give two language features that could convey loss.",
               marks: 3,
             },
             {

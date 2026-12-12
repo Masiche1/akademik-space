@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsLayerStackFigure,
+  acctTable,
+  compareTables,
+} from "../figures.ts";
 
 export const lesson132: Lesson = {
   id: "ciealc-u2-lesson-2-2",
@@ -45,10 +50,46 @@ export const lesson132: Lesson = {
         sections: [
           {
             heading: "Memory hierarchy",
+            figure: aLevelCsLayerStackFigure({
+              layers: ["Registers", "Cache", "RAM", "Storage (SSD/HDD)"],
+              notes: [
+                "fastest · smallest · costliest",
+                "fast · small",
+                "medium · larger",
+                "slowest · largest · cheapest",
+              ],
+              caption:
+                "Memory hierarchy — CPU checks registers, then cache, then RAM, then storage",
+            }),
             body: "Registers (fastest, smallest) → cache (fast, small) → RAM (medium speed, larger) → storage (slowest, largest). CPU accesses registers first, then cache, then RAM, then storage. Faster = smaller = more expensive.",
           },
           {
             heading: "Storage types",
+            figure: compareTables(
+              {
+                title: "HDD",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Technology", "Magnetic platters"],
+                  ["Moving parts", "Yes — read/write heads"],
+                  ["Speed", "Slower"],
+                  ["Cost", "Cheaper per GB"],
+                  ["Capacity", "Very large"],
+                ],
+              },
+              {
+                title: "SSD",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Technology", "Flash memory"],
+                  ["Moving parts", "None"],
+                  ["Speed", "Much faster"],
+                  ["Cost", "Costlier per GB"],
+                  ["Durability", "Better (no mechanical failure)"],
+                ],
+              },
+              { caption: "HDD vs SSD comparison" },
+            ),
             body: "HDD: magnetic platters, moving read/write heads, slower, cheaper, larger capacity. SSD: flash memory, no moving parts, faster, more expensive, less durable. Cloud storage: remote servers, accessible anywhere.",
           },
         ],
@@ -62,6 +103,20 @@ export const lesson132: Lesson = {
         workedExample: {
           problem:
             "Why does adding RAM help a computer that freezes with many apps?",
+          figure: acctTable(
+            ["Item", "Memory needed"],
+            [
+              ["Web browser", "1.5 GB"],
+              ["Video editor", "3 GB"],
+              ["Game", "2 GB"],
+              ["OS + background", "1.5 GB"],
+              ["Total", "8 GB"],
+            ],
+            {
+              strongRows: [4],
+              caption: "8 GB machine running apps needing ~8 GB — RAM runs out",
+            },
+          ),
           solution:
             "More apps need more active memory. With little RAM, system swaps to slow storage → lag. More RAM = more apps run smoothly.",
         },
@@ -148,6 +203,27 @@ export const lesson132: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Compare HDD and SSD in terms of speed, cost and durability.",
+          figure: compareTables(
+            {
+              title: "HDD",
+              columns: ["Aspect", "Detail"],
+              rows: [
+                ["Speed", "Slower (moving parts)"],
+                ["Cost", "Cheaper"],
+                ["Durability", "Fragile mechanically"],
+              ],
+            },
+            {
+              title: "SSD",
+              columns: ["Aspect", "Detail"],
+              rows: [
+                ["Speed", "Much faster"],
+                ["Cost", "Costlier"],
+                ["Durability", "No moving parts — robust"],
+              ],
+            },
+            { caption: "HDD vs SSD" },
+          ),
           response: {
             type: "open",
           },
@@ -282,6 +358,15 @@ export const lesson132: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "A computer has 8 GB of RAM and applications are currently using 6 GB. How many GB of RAM remain available? Give your answer as a number.",
+          figure: acctTable(
+            ["Item", "GB"],
+            [
+              ["Total RAM", "8"],
+              ["Currently used", "6"],
+              ["Free", "$8 - 6 = ?$"],
+            ],
+            { caption: "RAM usage" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 2 }],

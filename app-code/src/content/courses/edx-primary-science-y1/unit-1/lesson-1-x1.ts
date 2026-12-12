@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, statesFigure, forcesFigure } from "../figures.ts";
 
 export const exam11: Lesson = {
   id: "edps1-u1-exam1",
@@ -38,6 +39,19 @@ export const exam11: Lesson = {
           {
             heading: "Practice technique",
             body: "These questions practise working scientifically and living things in the style of the Pearson Edexcel International Primary Curriculum. Read each question carefully, show your working where needed, and check your answer makes sense. For English answers, write in full sentences with correct punctuation; for maths, give exact answers unless told otherwise.",
+            figure: acctTable(
+              ["Step", "What to do"],
+              [
+                ["1", "Read the question carefully"],
+                ["2", "Think about what you know"],
+                ["3", "Write your answer"],
+                ["4", "Check it makes sense"],
+              ],
+              {
+                title: "Exam technique",
+                caption: "A checklist for every question.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -147,6 +161,13 @@ export const exam11: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What force pulls things towards the ground?",
+          figure: forcesFigure({
+            forces: [
+              { name: "gravity", direction: "down", color: "#2563eb" },
+            ],
+            objectLabel: "ball",
+            caption: "Gravity pulls objects towards the ground.",
+          }),
           response: {
             type: "mcq",
             choices: [
@@ -267,6 +288,9 @@ export const exam11: Lesson = {
           difficulty: "challenge",
           totalMarks: 1,
           stem: "What happens when ice warms up?",
+          figure: statesFigure({
+            caption: "Ice (solid) warms up and melts into water (liquid).",
+          }),
           response: {
             type: "mcq",
             choices: [
@@ -351,6 +375,54 @@ export const exam11: Lesson = {
               { reasoning: "The Sun is our star.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** the Sun",
+          },
+        },
+        {
+          id: "edps1-u1-x1-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Look at the table. Which two materials do NOT absorb water?",
+          figure: acctTable(
+            ["Material", "Absorbs water?"],
+            [
+              ["Plastic", "no"],
+              ["Paper", "yes"],
+              ["Cloth", "yes"],
+              ["Glass", "no"],
+            ],
+            {
+              title: "Testing materials",
+              caption: "Which materials soak up water?",
+            },
+          ),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Plastic and glass" },
+              { id: "b", text: "Paper and cloth" },
+              { id: "c", text: "Plastic and paper" },
+              { id: "d", text: "Cloth and glass" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Materials",
+                statement: "Materials that don't absorb water are waterproof.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Absorbs water? = no for plastic and glass only.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Plastic and glass",
+            commonErrors: ["Picking materials that soak up water."],
           },
         },
       ],

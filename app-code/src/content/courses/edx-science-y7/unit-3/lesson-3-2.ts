@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  labeledFigure,
+  processFigure,
+  shadowFigure,
+  soundFigure,
+} from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "esc7-u3-lesson-3-2",
@@ -38,10 +46,42 @@ export const lesson32: Lesson = {
           {
             heading: "Energy stores and transfers",
             body: "**Stores**: kinetic (moving objects), gravitational potential (height), elastic (stretched), chemical (fuel/food), thermal (temperature). **Transfers**: mechanical work, heating, sound, light, electricity. Energy is never destroyed — only transferred or dissipated as heat.\n\n**Efficiency**: no device is 100% efficient — energy lost to heat/sound/friction. A torch converts chemical→electrical→light+heat. Energy can't be created/destroyed (conservation).",
+            figure: processFigure(
+              [
+                {
+                  title: "Chemical store",
+                  subtitle: "Energy in fuel or food",
+                  icon: "flask",
+                },
+                {
+                  title: "Electrical transfer",
+                  subtitle: "Current carries energy",
+                  icon: "zap",
+                },
+                {
+                  title: "Useful output",
+                  subtitle: "Light or movement",
+                  icon: "check-circle",
+                },
+                {
+                  title: "Wasted heat",
+                  subtitle: "Dissipated energy",
+                  icon: "thermometer",
+                },
+              ],
+              {
+                caption:
+                  "Energy changes stores and transfer methods; the total amount is conserved.",
+              },
+            ),
           },
           {
             heading: "Sound waves",
             body: "Sound = **longitudinal waves** — particle vibrations parallel to wave direction, needing a medium (can't travel in vacuum). **Pitch** = frequency (high freq = high pitch); **loudness** = amplitude (large amplitude = loud); **quality** = waveform shape.\n\n**Echoes/reflection**: sound bounces off surfaces — used in sonar, ultrasound scanning. **Doppler effect**: moving source changes perceived frequency — ambulance siren sounds higher approaching, lower receding.",
+            figure: soundFigure({
+              caption:
+                "A vibrating object sends longitudinal sound waves through a medium to the ear.",
+            }),
           },
         ],
         keyFormulas: [
@@ -58,6 +98,19 @@ export const lesson32: Lesson = {
           problem: "A ball falls from height. Describe energy transfers.",
           solution:
             "Gravitational potential → kinetic (as it falls) → thermal/sound on impact.",
+          figure: acctTable(
+            ["Stage", "Energy store", "Change"],
+            [
+              ["Held at top", "Gravitational potential", "Maximum height"],
+              ["Falling", "Kinetic", "Speeds up"],
+              ["On impact", "Thermal + sound", "GPE/KE dissipated"],
+            ],
+            {
+              title: "Falling ball energy transfers",
+              caption:
+                "Energy is transferred between stores; none is destroyed.",
+            },
+          ),
         },
       },
       questions: [
@@ -246,10 +299,40 @@ export const lesson32: Lesson = {
           {
             heading: "Light properties",
             body: "Light travels in **straight lines** at ~300,000 km/s — fastest known speed. Travels through **transparent** materials (glass, air); absorbed/scattered by opaque. **Sources**: luminous objects emit light (sun, fire, LED); non-luminous reflect it (moon, books).\n\n**Shadows**: formed when light blocked — umbra (full shadow) and penumbra (partial). Shadow size depends on light source distance/size. **Eclipses**: Moon blocks sun (solar), Earth blocks moonlight (lunar).",
+            figure: shadowFigure({
+              caption:
+                "Light travels in straight lines, so an opaque object casts a shadow.",
+            }),
           },
           {
             heading: "Reflection and refraction",
             body: "**Reflection**: light bounces off surfaces — angle of incidence = angle of reflection (law of reflection). Smooth surfaces → specular reflection (mirrors); rough → diffuse (we see objects).\n\n**Refraction**: light bends passing between media of different densities — straw appears bent in water. **Dispersion**: refraction splits white light into colours (rainbow, prism). **Vision**: light enters eye → cornea/lens focus → retina → optic nerve → brain. We see objects because light reflects off them into our eyes.",
+            figure: compareTables(
+              {
+                title: "Reflection",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["What happens", "Light bounces back"],
+                  ["Angle rule", "Incidence = reflection"],
+                  ["Medium", "Stays in same material"],
+                  ["Example", "Mirror image"],
+                ],
+              },
+              {
+                title: "Refraction",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["What happens", "Light bends"],
+                  ["Cause", "Speed changes between media"],
+                  ["Medium", "Passes into a new material"],
+                  ["Example", "Bent straw in water"],
+                ],
+              },
+              {
+                caption:
+                  "Reflection returns light; refraction bends it at a boundary.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -266,6 +349,46 @@ export const lesson32: Lesson = {
           problem: "Why does a straw look bent in a glass of water?",
           solution:
             "Light refracts (bends) passing from water to air — different speeds cause the apparent bend.",
+          figure: labeledFigure({
+            width: 340,
+            height: 240,
+            shapes: [
+              {
+                t: "rect",
+                x: 120,
+                y: 35,
+                w: 120,
+                h: 165,
+                rx: 8,
+                fill: "none",
+                stroke: "#64748b",
+                strokeWidth: 3,
+              },
+              {
+                t: "rect",
+                x: 130,
+                y: 95,
+                w: 100,
+                h: 95,
+                fill: "url(#g-cyan)",
+                opacity: 0.45,
+              },
+              {
+                t: "path",
+                d: "M150 50 L178 105 M178 105 L150 175",
+                fill: "none",
+                stroke: "#16a34a",
+                strokeWidth: 8,
+              },
+            ],
+            labels: [
+              { text: "straw", at: [220, 45], target: [165, 55], anchor: "start" },
+              { text: "water", at: [245, 150], target: [210, 145], anchor: "start" },
+              { text: "glass", at: [55, 120], target: [125, 120], anchor: "end" },
+            ],
+            caption:
+              "Light changes speed at the water–air boundary, so the straw appears bent.",
+          }),
         },
       },
       questions: [
@@ -439,6 +562,68 @@ export const lesson32: Lesson = {
             finalAnswer:
               "(a) bends toward normal (b) refraction (c) speed change at interface → apparent bend",
             commonErrors: ["Bends away view.", "No speed explanation."],
+          },
+        },
+        {
+          id: "esc7-u3-light-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows what happens when light passes from air into two materials at the same angle. Use the table to identify which material bends the light most, calculate the angle of refraction in glass, and explain why the bending occurs.",
+          figure: acctTable(
+            ["Material", "Angle of incidence", "Angle of refraction"],
+            [
+              ["Water", "40°", "29°"],
+              ["Glass", "40°", "24°"],
+              ["Air", "40°", "40°"],
+            ],
+            {
+              title: "Refraction data",
+              caption:
+                "All angles are measured from the normal at the boundary.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Refraction",
+                statement:
+                  "Light bends because its speed changes between materials; a larger speed change gives more bending.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Glass bends the light most because the angle changes from 40° to 24°, an 16° bend.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The angle of refraction in glass is read directly as 24°.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Light slows in the denser material, changing direction at the boundary.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The answer links the larger angle change in glass to the greater speed change.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "Glass bends most; angle of refraction = 24°; light slows in denser glass so its direction changes more than in water.",
+            commonErrors: [
+              "Choosing water because the table lists it first.",
+              "Saying light speeds up in glass.",
+            ],
           },
         },
       ],

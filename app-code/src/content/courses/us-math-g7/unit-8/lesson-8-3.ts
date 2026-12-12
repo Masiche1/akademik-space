@@ -47,14 +47,58 @@ export const lesson83: Lesson = {
         sections: [
           {
             heading: "Building a distribution",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Two-coin distribution",
+                  columns: ["Outcome", "$HH$", "$HT$", "$TH$", "$TT$"],
+                  rows: [
+                    ["Probability", "$0.25$", "$0.25$", "$0.25$", "$0.25$"],
+                  ],
+                },
+              ],
+              caption: "Probabilities sum to $1$.",
+            },
             body: "List all possible outcomes, calculate probability for each, and verify probabilities sum to $1$. For two coins: $P(HH) = 0.25$, $P(HT) = 0.25$, $P(TH) = 0.25$, $P(TT) = 0.25$. For a spinner with 4 equal sections: each has $P = 0.25$.",
           },
           {
             heading: "Interpreting distributions",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Game payout distribution",
+                  columns: ["Prize", "Probability"],
+                  rows: [
+                    ["$\\$10$", "$0.3$"],
+                    ["$\\$5$", "$0.5$"],
+                    ["$\\$0$", "$0.2$"],
+                  ],
+                },
+              ],
+              caption: "The $\\$5$ prize is the most likely outcome.",
+            },
             body: "A probability distribution shows how likely each outcome is. For a game paying $\\$10$ with $P = 0.3$, $\\$5$ with $P = 0.5$, $\\$0$ with $P = 0.2$: most likely outcome is $\\$5$ (50% chance). The distribution reveals the 'shape' of possible results.",
           },
           {
             heading: "Expected value from distribution",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Expected value calculation",
+                  columns: ["Prize", "$x$", "$P(x)$", "$x \\times P(x)$"],
+                  rows: [
+                    ["$\\$10$", "$10$", "$0.3$", "$3$"],
+                    ["$\\$5$", "$5$", "$0.5$", "$2.5$"],
+                    ["$\\$0$", "$0$", "$0.2$", "$0$"],
+                    ["Expected value", "", "", "$5.5$"],
+                  ],
+                },
+              ],
+              caption: "$E = 3 + 2.5 + 0 = \\$5.50$.",
+            },
             body: "Expected value = sum of (value × probability) for all outcomes. For the game above: $E = 10(0.3) + 5(0.5) + 0(0.2) = 3 + 2.5 + 0 = 5.5$. The expected value is $\\$5.50$ per game.",
           },
         ],
@@ -72,6 +116,21 @@ export const lesson83: Lesson = {
         workedExample: {
           problem:
             "A game pays $\\$8$ with probability $0.25$, $\\$4$ with probability $0.5$, and $\\$0$ with probability $0.25$. Find the expected value.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Game distribution",
+                columns: ["Prize", "$x$", "$P(x)$", "$x \\times P(x)$"],
+                rows: [
+                  ["$\\$8$", "$8$", "$0.25$", "$2$"],
+                  ["$\\$4$", "$4$", "$0.5$", "$2$"],
+                  ["$\\$0$", "$0$", "$0.25$", "$0$"],
+                ],
+              },
+            ],
+            caption: "$E = 2 + 2 + 0 = \\$4$.",
+          },
           solution: "$E = 8(0.25) + 4(0.5) + 0(0.25) = 2 + 2 + 0 = 4$.",
         },
       },
@@ -279,6 +338,111 @@ export const lesson83: Lesson = {
             commonErrors: ["In (a), arithmetic error."],
           },
         },
+        {
+          id: "m7-u8-probability-distributions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the prize distribution for a game. What is the expected value of one play?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Prize distribution",
+                columns: ["Prize", "$x$", "$P(x)$", "$x \\times P(x)$"],
+                rows: [
+                  ["$\\$12$", "$12$", "$0.2$", "$2.4$"],
+                  ["$\\$6$", "$6$", "$0.3$", "$1.8$"],
+                  ["$\\$0$", "$0$", "$0.5$", "$0$"],
+                ],
+              },
+            ],
+            caption: "Add the $x \\times P(x)$ column.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Expected value ($)", answer: 4.2 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement: "$E = \\sum (x \\times P(x))$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$E = 2.4 + 1.8 + 0 = 4.2$.",
+                working: "2.4 + 1.8 = 4.2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "4.2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$4.20$",
+            commonErrors: [
+              "Adding probabilities instead of multiplying by prizes.",
+            ],
+          },
+        },
+        {
+          id: "m7-u8-probability-distributions-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which outcome in the table is the most likely?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Spinner prizes",
+                columns: ["Outcome", "Probability"],
+                rows: [
+                  ["$\\$9$", "$0.15$"],
+                  ["$\\$4$", "$0.45$"],
+                  ["$\\$1$", "$0.40$"],
+                ],
+              },
+            ],
+            caption: "Probabilities sum to $1$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\$9$" },
+              { id: "b", text: "$\\$4$" },
+              { id: "c", text: "$\\$1$" },
+              { id: "d", text: "All equally likely" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Most likely outcome",
+                statement: "The outcome with the greatest probability.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$0.45$ is the largest probability, so $\\$4$ is most likely.",
+                working: "0.45",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**$\\$4$**",
+            commonErrors: [
+              "Picking the largest prize instead of the largest probability.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -290,10 +454,38 @@ export const lesson83: Lesson = {
         sections: [
           {
             heading: "Expected value concept",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Game: win $\\$10$ with $P = 0.2$",
+                  columns: ["Outcome", "$x$", "$P(x)$", "$x \\times P(x)$"],
+                  rows: [
+                    ["Win", "$10$", "$0.2$", "$2$"],
+                    ["Lose", "$0$", "$0.8$", "$0$"],
+                  ],
+                },
+              ],
+              caption: "$E = 2 + 0 = \\$2$ per game on average.",
+            },
             body: "Expected value = long-run average outcome. For a game paying $\\$10$ with $P = 0.2$, $\\$0$ otherwise: $E = 10(0.2) + 0(0.8) = 2$. Over many games, average winnings = $\\$2$ per game. Expected value helps predict long-term outcomes.",
           },
           {
             heading: "Fair vs unfair games",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Game comparison",
+                  columns: ["Game", "Cost", "Gross $E$", "Net $E$", "Fair?"],
+                  rows: [
+                    ["A", "$\\$5$", "$\\$5$", "$\\$0$", "Yes"],
+                    ["B", "$\\$5$", "$\\$4$", "$-\\$1$", "No"],
+                  ],
+                },
+              ],
+              caption: "Game A is fair; Game B favors the house.",
+            },
             body: "Fair game: expected value = $0$ for all players (no advantage). Unfair game: expected value ≠ $0$; house or one player has advantage. For a fair game, the cost to play should equal expected winnings. If cost > expected value, game is unfair (bad for player).",
           },
           {
@@ -312,6 +504,21 @@ export const lesson83: Lesson = {
         workedExample: {
           problem:
             "A lottery ticket costs $\\$2$. You win $\\$100$ with probability $0.01$ and nothing otherwise. What is the expected value?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Lottery ticket",
+                columns: ["Outcome", "$x$", "$P(x)$", "$x \\times P(x)$"],
+                rows: [
+                  ["Win", "$\\$100$", "$0.01$", "$1$"],
+                  ["Lose", "$\\$0$", "$0.99$", "$0$"],
+                  ["Cost", "$-\\$2$", "$1$", "$-2$"],
+                ],
+              },
+            ],
+            caption: "$E = 1 - 2 = -\\$1$ per ticket.",
+          },
           solution:
             "$E = 100(0.01) + 0(0.99) - 2 = 1 - 2 = -1$. Expected loss of $\\$1$ per ticket.",
         },
@@ -514,6 +721,116 @@ export const lesson83: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u8-expected-value-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table describes a game. What is the net expected value per play?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Game details",
+                columns: ["Outcome", "$x$", "$P(x)$", "$x \\times P(x)$"],
+                rows: [
+                  ["Win", "$\\$25$", "$0.2$", "$5$"],
+                  ["Lose", "$\\$0$", "$0.8$", "$0$"],
+                  ["Cost", "$-\\$8$", "$1$", "$-8$"],
+                ],
+              },
+            ],
+            caption: "Net $E = 5 - 8$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Net EV ($)", answer: -3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement: "$E_{net} = \\sum (x \\times P(x)) - \\text{cost}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Gross $E = 25(0.2) + 0(0.8) = 5$; net $E = 5 - 8 = -3$.",
+                working: "5 - 8 = -3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "-3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$-\\$3$ (unfavorable)",
+            commonErrors: ["Not subtracting the $\\$8$ cost."],
+          },
+        },
+        {
+          id: "m7-u8-expected-value-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Based on the table, which statement about the game is true?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two games",
+                columns: [
+                  "Game",
+                  "Cost",
+                  "Win amount",
+                  "$P(\\text{win})$",
+                  "Net EV",
+                ],
+                rows: [
+                  ["A", "$\\$4$", "$\\$10$", "$0.5$", "$1$"],
+                  ["B", "$\\$4$", "$\\$12$", "$0.3$", "$-0.4$"],
+                ],
+              },
+            ],
+            caption: "Only one game has a positive expected value.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Both games are fair" },
+              { id: "b", text: "Game A is favorable; Game B is unfavorable" },
+              { id: "c", text: "Game B is favorable; Game A is unfavorable" },
+              { id: "d", text: "Both games are unfavorable" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Net expected value",
+                statement:
+                  "$E_{net} = E_{winnings} - \\text{cost}$; positive is favorable.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Game A net EV = $+1$ (favorable); Game B net EV = $-0.4$ (unfavorable).",
+                working: "+1 \\text{ vs } -0.4",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**Game A is favorable; Game B is unfavorable**",
+            commonErrors: [
+              "Comparing gross winnings without subtracting cost.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -525,10 +842,44 @@ export const lesson83: Lesson = {
         sections: [
           {
             heading: "Modeling approach",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Modeling steps",
+                  columns: ["Step", "Action"],
+                  rows: [
+                    ["1", "Identify all possible outcomes"],
+                    ["2", "Determine probabilities"],
+                    ["3", "Construct the distribution"],
+                    ["4", "Calculate expected value or key probabilities"],
+                    ["5", "Interpret the results"],
+                  ],
+                },
+              ],
+              caption: "Build the model step by step.",
+            },
             body: "To model a situation probabilistically: (1) identify all possible outcomes, (2) determine probabilities, (3) construct distribution, (4) calculate expected value or probabilities of interest, (5) interpret results.",
           },
           {
             heading: "Real-world applications",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Where probability models are used",
+                  columns: ["Field", "Model"],
+                  rows: [
+                    ["Insurance", "Accident probability and cost"],
+                    ["Weather", "Rain probability for planning"],
+                    ["Sports", "Game outcomes for predictions"],
+                    ["Manufacturing", "Defect rates for quality control"],
+                    ["Business", "Sales for inventory planning"],
+                  ],
+                },
+              ],
+              caption: "Probability models support decisions everywhere.",
+            },
             body: "Insurance: model accident probability and cost. Weather: model rain probability for planning. Sports: model game outcomes for predictions. Manufacturing: model defect rates for quality control. Business: model sales for inventory planning.",
           },
           {
@@ -553,6 +904,21 @@ export const lesson83: Lesson = {
         workedExample: {
           problem:
             "A company estimates $5\\%$ of products are defective. In a shipment of $200$ products, how many defects are expected?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Defect model",
+                columns: ["Item", "Value"],
+                rows: [
+                  ["Defect rate", "$5\\%$"],
+                  ["Shipment size", "$200$"],
+                  ["Expected defects", "$0.05 \\times 200 = 10$"],
+                ],
+              },
+            ],
+            caption: "Expected defects = rate $\\times$ total.",
+          },
           solution: "Expected defects = $0.05 \\times 200 = 10$.",
         },
       },
@@ -761,6 +1127,106 @@ export const lesson83: Lesson = {
             finalAnswer:
               "(a) $50$ (b) $15$ (c) $2\\%$ (d) Oversimplified — real investments have more outcomes",
             commonErrors: ["Not considering model limitations."],
+          },
+        },
+        {
+          id: "m7-u8-probability-modeling-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A factory's defect model is shown in the table. How many defective items are expected in a batch of $750$ items?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Defect model",
+                columns: ["Item", "Value"],
+                rows: [
+                  ["Defect rate", "$4\\%$"],
+                  ["Batch size", "$750$"],
+                  ["Expected defects", "$0.04 \\times 750$"],
+                ],
+              },
+            ],
+            caption: "Expected defects = rate $\\times$ batch size.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Expected defects", answer: 30 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Expected value",
+                statement: "Expected = probability $\\times$ total.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Expected defects = $0.04 \\times 750 = 30$.",
+                working: "0.04 \\times 750 = 30",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "30",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$30$ defective items",
+            commonErrors: ["Using $4$ instead of $0.04$."],
+          },
+        },
+        {
+          id: "m7-u8-probability-modeling-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows a weather model. What is the probability that it will NOT rain?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Weather forecast",
+                columns: ["Outcome", "Probability"],
+                rows: [
+                  ["Rain", "$0.7$"],
+                  ["No rain", "$0.3$"],
+                ],
+              },
+            ],
+            caption: "Probabilities sum to $1$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$0.7$" },
+              { id: "b", text: "$0.3$" },
+              { id: "c", text: "$1$" },
+              { id: "d", text: "$0$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Complement",
+                statement:
+                  "$P(\\text{no rain}) = 1 - P(\\text{rain}) = 1 - 0.7 = 0.3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "No rain probability = $1 - 0.7 = 0.3$.",
+                working: "1 - 0.7 = 0.3",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**$0.3$**",
+            commonErrors: ["Reporting the rain probability instead."],
           },
         },
       ],

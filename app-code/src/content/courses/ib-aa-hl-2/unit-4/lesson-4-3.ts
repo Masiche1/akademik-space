@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson43: Lesson = {
   id: "aahl-u4-lesson-4-3",
@@ -49,6 +50,27 @@ export const lesson43: Lesson = {
           {
             heading: "Chaining the models",
             body: "Many problems first use a normal distribution to find the probability $p$ that one item meets a condition. If $n$ independent items are then examined, the number meeting the condition is $\\mathrm{B}(n,p)$. Keep $p$ unrounded (or to at least 4 significant figures) between stages.",
+            figure: graphFigure({
+              x: [95, 115],
+              y: [-0.02, 0.12],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [97, 0.01],
+                    [100, 0.06],
+                    [103, 0.1],
+                    [105, 0.1],
+                    [107, 0.06],
+                    [110, 0.01],
+                  ],
+                  label: "$X\\sim\\mathrm{N}(105,\\sigma^2)$",
+                },
+              ],
+              points: [{ at: [105, 0.1], label: "$\\mu$" }],
+              caption:
+                "Stage 1: find $p=\\mathrm{P}(X>x)$ from the normal model, then feed $p$ into the binomial stage.",
+            }),
           },
           {
             heading: "Inverse problems",
@@ -1024,6 +1046,92 @@ export const lesson43: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u4-multistage-q15",
+          difficulty: "challenge",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The mass $X$ of a component is normally distributed with mean $105$ g. The graph shows the pdf of $X$. A component is classed as defective if $X>110$.",
+          figure: graphFigure({
+            x: [95, 118],
+            y: [-0.02, 0.12],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [97, 0.01],
+                  [100, 0.05],
+                  [105, 0.09],
+                  [110, 0.07],
+                  [113, 0.02],
+                  [116, 0.002],
+                ],
+                label: "$f_X$",
+              },
+            ],
+            points: [
+              { at: [105, 0.09], label: "$105$" },
+              { at: [110, 0.07], label: "$110$" },
+            ],
+            caption:
+              "The tail area to the right of $110$ is $p=\\mathrm{P}(X>110)$.",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Given $\\mathrm{P}(X>110)=0.135$, find the probability that at least one of $10$ randomly chosen components is defective. Components are independent.",
+              marks: 4,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Binomial model",
+                statement:
+                  "The number of defectives in $n$ independent trials is $\\mathrm{B}(n,p)$; $\\mathrm{P}(\\text{at least one})=1-(1-p)^n$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Identify $n=10$ and $p=0.135$; use the complement of 'no defectives'.",
+                working: "$1-(1-0.135)^{10}$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Evaluate $(0.865)^{10}$ (GDC).",
+                working: "$0.865^{10}\\approx0.2333$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Subtract from 1.",
+                working: "$1-0.2333$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the probability.",
+                working: "$\\approx0.767$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\approx0.767$",
+            commonErrors: [
+              "Computing $10p=1.35$ — probabilities cannot exceed 1; use the complement.",
+              "Using $p=0.865$ instead of the defective probability $0.135$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1040,6 +1148,26 @@ export const lesson43: Lesson = {
           {
             heading: "Spotting structure",
             body: "If $f$ is symmetric about $x=c$, then $\\mathrm{E}(X)=c$ without integrating. Rescaling the variable ($x=at$) often shows that a probability depends only on the shape, not on the scale parameter. Paper 3 questions reward this: compute a special case, conjecture a general form, then prove it.",
+            figure: graphFigure({
+              x: [-0.1, 1.1],
+              y: [-0.1, 1.2],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [0.25, 0.75],
+                    [0.5, 1],
+                    [0.75, 0.75],
+                    [1, 0],
+                  ],
+                  label: "$f(x)=6x(1-x)$",
+                },
+              ],
+              points: [{ at: [0.5, 1], label: "$x=\\frac12$" }],
+              caption:
+                "Symmetry about $x=\\frac12$ gives $\\mathrm{E}(X)=\\frac12$ without integrating; rescaling $x=at$ removes scale parameters.",
+            }),
           },
         ],
         keyFormulas: [
@@ -1923,6 +2051,107 @@ export const lesson43: Lesson = {
             ],
             examinerNote:
               "The final probability is independent of $a$ because the interval $\\mathrm{E}(X)\\pm\\sqrt{\\mathrm{Var}(X)}$ scales with $a$.",
+          },
+        },
+        {
+          id: "aahl-u4-pdf-family-q13",
+          difficulty: "challenge",
+          paper: "1",
+          totalMarks: 5,
+          stem: "The graph shows the probability density function $f(x)=k\\sin(\\pi x)$ for $0\\le x\\le1$, where $k$ is a constant, and $f(x)=0$ elsewhere.",
+          figure: graphFigure({
+            x: [-0.1, 1.1],
+            y: [-0.1, 1.2],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [0.25, 0.7],
+                  [0.5, 1],
+                  [0.75, 0.7],
+                  [1, 0],
+                ],
+                label: "$f(x)=k\\sin(\\pi x)$",
+              },
+            ],
+            points: [{ at: [0.5, 1], label: "$x=\\frac12$" }],
+            caption: "The density is symmetric about $x=\\frac12$.",
+          }),
+          parts: [
+            { label: "a", prompt: "Show that $k=\\frac{\\pi}{2}$.", marks: 2 },
+            {
+              label: "b",
+              prompt:
+                "Find $\\mathrm{P}\\left(\\frac14<X<\\frac34\\right)$, giving your answer in exact form.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write down $\\mathrm{E}(X)$, justifying your answer.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Normalising condition",
+                statement: "$\\int f(x)\\,dx=1$ over the support.",
+              },
+              {
+                kind: "property",
+                name: "Symmetric pdf",
+                statement: "If $f(c+u)=f(c-u)$ then $\\mathrm{E}(X)=c$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Integrate over $[0,1]$: $\\int_0^1 k\\sin(\\pi x)\\,dx=k\\left[-\\frac{\\cos(\\pi x)}{\\pi}\\right]_0^1$.",
+                working: "$\\frac{2k}{\\pi}$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Set equal to 1 and solve (AG).",
+                working: "$k=\\frac{\\pi}{2}$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Integrate the pdf from $\\frac14$ to $\\frac34$.",
+                working:
+                  "$\\int_{1/4}^{3/4}\\frac{\\pi}{2}\\sin(\\pi x)\\,dx=\\left[-\\frac12\\cos(\\pi x)\\right]_{1/4}^{3/4}$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Evaluate: $\\cos\\frac{3\\pi}{4}=-\\frac{\\sqrt2}{2}$, $\\cos\\frac{\\pi}{4}=\\frac{\\sqrt2}{2}$.",
+                working: "$\\frac{\\sqrt2}{2}$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "$\\sin(\\pi x)$ is symmetric about $x=\\frac12$ on $[0,1]$, so the density is symmetric about $\\frac12$.",
+                working: "$\\mathrm{E}(X)=\\frac12$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) shown (b) $\\frac{\\sqrt2}{2}$ (c) $\\frac12$",
+            commonErrors: [
+              "Using $\\cos(\\pi x)$ without the $\\frac1\\pi$ factor from integrating $\\sin(\\pi x)$.",
+              "Integrating for the mean in (c) when symmetry gives it immediately.",
+            ],
           },
         },
       ],

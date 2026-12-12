@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson81: Lesson = {
   id: "cial-m-u8-lesson-8-1",
@@ -70,6 +71,19 @@ export const lesson81: Lesson = {
           problem: "Differentiate $y = x^2(3x - 1)$.",
           solution:
             "Product rule: $u=x^2, v=3x-1$. $y' = 2x(3x-1) + x^2(3) = 6x^2 - 2x + 3x^2 = 9x^2 - 2x$.",
+          figure: graphFigure({
+            x: [-1, 2],
+            y: [-3, 22],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "cubic", a: 3, b: -1, c: 0 },
+                label: "$y=x^2(3x-1)$",
+              },
+            ],
+            points: [{ at: [1, 2], label: "$(1,2)$", labelOffset: [0.6, 0.5] }],
+            caption: "The gradient of this curve at any point is $9x^2-2x$.",
+          }),
         },
       },
       questions: [
@@ -421,8 +435,7 @@ export const lesson81: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$y' = 2x(3x+1) + 3x^2 = 6x^2+2x+3x^2 = 9x^2+2x$.",
+                reasoning: "$y' = 2x(3x+1) + 3x^2 = 6x^2+2x+3x^2 = 9x^2+2x$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -509,12 +522,14 @@ export const lesson81: Lesson = {
               {
                 kind: "technique",
                 name: "Quotient rule",
-                statement: "$\\frac{u'v - uv'}{v^2}$ with $u = x$, $v = x - 3$.",
+                statement:
+                  "$\\frac{u'v - uv'}{v^2}$ with $u = x$, $v = x - 3$.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\frac{dy}{dx} = \\frac{(x-3) - x}{(x-3)^2} = \\frac{-3}{(x-3)^2}$.",
+                reasoning:
+                  "$\\frac{dy}{dx} = \\frac{(x-3) - x}{(x-3)^2} = \\frac{-3}{(x-3)^2}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -547,8 +562,7 @@ export const lesson81: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$\\frac{dy}{dx} = 2x(2-x) - x^2 = 4x - 3x^2$.",
+                reasoning: "$\\frac{dy}{dx} = 2x(2-x) - x^2 = 4x - 3x^2$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -614,7 +628,8 @@ export const lesson81: Lesson = {
               {
                 kind: "technique",
                 name: "Product and chain rules",
-                statement: "$u'v + uv'$ with $v = (4x-3)^2$ needing chain rule.",
+                statement:
+                  "$u'v + uv'$ with $v = (4x-3)^2$ needing chain rule.",
               },
             ],
             steps: [
@@ -625,8 +640,7 @@ export const lesson81: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$= (4x-3)^2 + 8x(4x-3) = (4x-3)(12x-3)$.",
+                reasoning: "$= (4x-3)^2 + 8x(4x-3) = (4x-3)(12x-3)$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -637,7 +651,9 @@ export const lesson81: Lesson = {
               },
             ],
             finalAnswer: "$48x^2 - 48x + 9$",
-            commonErrors: ["Missing the $\\times 4$ inside the chain derivative of $v$."],
+            commonErrors: [
+              "Missing the $\\times 4$ inside the chain derivative of $v$.",
+            ],
           },
         },
         {
@@ -647,9 +663,21 @@ export const lesson81: Lesson = {
           stem: "Differentiation rules.",
           parts: [
             { label: "a", prompt: "State the chain rule.", marks: 1 },
-            { label: "b", prompt: "Differentiate $y = x^3(5 - 2x)$.", marks: 3 },
-            { label: "c", prompt: "Differentiate $y = (3 - x^2)^2$.", marks: 3 },
-            { label: "d", prompt: "Differentiate $y = \\frac{4x}{x+2}$.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Differentiate $y = x^3(5 - 2x)$.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Differentiate $y = (3 - x^2)^2$.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Differentiate $y = \\frac{4x}{x+2}$.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -726,6 +754,97 @@ export const lesson81: Lesson = {
               "(a) dy/dx = dy/du · du/dx (b) $15x^2-8x^3$ (c) $4x^3-12x$ (d) $8/(x+2)^2$",
           },
         },
+        {
+          id: "cial-m-u8-dr-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the curve $y = x^2(3x-1)$. Using the product rule, find $\\frac{dy}{dx}$ at the point $P(1,2)$ shown.",
+          figure: graphFigure({
+            x: [-1, 2],
+            y: [-3, 22],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "cubic", a: 3, b: -1, c: 0 },
+                label: "$y=x^2(3x-1)$",
+              },
+            ],
+            points: [
+              { at: [1, 2], label: "$P(1,2)$", labelOffset: [0.7, 0.5] },
+            ],
+            caption:
+              "Read $x=1$ into the derivative once $\\frac{dy}{dx}$ is found.",
+          }),
+          response: { type: "numeric", parts: [{ label: "dy/dx", answer: 7 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Product rule",
+                statement: "$(uv)' = u'v + uv'$ with $u=x^2$, $v=3x-1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\frac{dy}{dx} = 2x(3x-1) + 3x^2 = 9x^2 - 2x$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "At $x=1$: $9 - 2 = 7$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "7",
+            commonErrors: [
+              "Expanding first and forgetting the product-rule check; or substituting $y=2$ instead of $x=1$.",
+            ],
+          },
+        },
+        {
+          id: "cial-m-u8-dr-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the curve $y = x^2$ with point $P(3,9)$. Find the equation of the tangent to the curve at $P$.",
+          figure: graphFigure({
+            x: [-1, 4],
+            y: [-2, 16],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                label: "$y=x^2$",
+              },
+            ],
+            points: [
+              { at: [3, 9], label: "$P(3,9)$", labelOffset: [0.7, -0.7] },
+            ],
+            caption:
+              "Differentiate, substitute $x=3$, then use $y-y_1=m(x-x_1)$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Tangent",
+                statement:
+                  "Gradient $m = \\frac{dy}{dx}$ at the point; tangent: $y-y_1=m(x-x_1)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\frac{dy}{dx} = 2x$; at $x=3$, $m = 6$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$y - 9 = 6(x - 3) \\Rightarrow y = 6x - 9$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$y = 6x - 9$",
+            commonErrors: ["Using $m=9$ (the $y$-coordinate) as the gradient."],
+          },
+        },
       ],
     },
     {
@@ -737,6 +856,23 @@ export const lesson81: Lesson = {
           {
             heading: "Stationary points",
             body: "Set $\\frac{dy}{dx} = 0$ and solve for x. Determine max/min by second derivative test: $\\frac{d^2y}{dx^2} > 0$ → minimum; $< 0$ → maximum. Or use sign of gradient either side.",
+            figure: graphFigure({
+              x: [-2.5, 2.5],
+              y: [-3, 3],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "cubic", a: 1, b: 0, c: -3 },
+                  label: "$y=x^3-3x$",
+                },
+              ],
+              points: [
+                { at: [-1, 2], label: "max", labelOffset: [-1.1, 0.4] },
+                { at: [1, -2], label: "min", labelOffset: [0.7, -0.7] },
+              ],
+              caption:
+                "Stationary points of $y=x^3-3x$ occur where the tangent is horizontal.",
+            }),
           },
           {
             heading: "Tangents and normals",
@@ -763,6 +899,23 @@ export const lesson81: Lesson = {
           problem: "Find stationary points of $y = x^3 - 3x$.",
           solution:
             "$\\frac{dy}{dx} = 3x^2 - 3 = 0 \\Rightarrow x = \\pm 1$. $\\frac{d^2y}{dx^2} = 6x$: at x=1 positive (min), x=-1 negative (max).",
+          figure: graphFigure({
+            x: [-2.5, 2.5],
+            y: [-3, 3],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "cubic", a: 1, b: 0, c: -3 },
+                label: "$y=x^3-3x$",
+              },
+            ],
+            points: [
+              { at: [-1, 2], label: "$(-1,2)$", labelOffset: [-1.3, 0.4] },
+              { at: [1, -2], label: "$(1,-2)$", labelOffset: [0.8, -0.7] },
+            ],
+            caption:
+              "Horizontal tangents at $x=-1$ (maximum) and $x=1$ (minimum).",
+          }),
         },
       },
       questions: [
@@ -995,7 +1148,8 @@ export const lesson81: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Curves upwards at a minimum, so second derivative positive.",
+                reasoning:
+                  "Curves upwards at a minimum, so second derivative positive.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1029,7 +1183,8 @@ export const lesson81: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Normal is perpendicular to tangent; gradient $-1/m_T$.",
+                reasoning:
+                  "Normal is perpendicular to tangent; gradient $-1/m_T$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1058,7 +1213,8 @@ export const lesson81: Lesson = {
               {
                 kind: "technique",
                 name: "Stationary point",
-                statement: "Set $\\frac{dy}{dx}=0$ and find the $y$-coordinate too.",
+                statement:
+                  "Set $\\frac{dy}{dx}=0$ and find the $y$-coordinate too.",
               },
             ],
             steps: [
@@ -1127,18 +1283,22 @@ export const lesson81: Lesson = {
               {
                 kind: "technique",
                 name: "Related rates",
-                statement: "$\\frac{dy}{dt} = \\frac{dy}{dx} \\cdot \\frac{dx}{dt}$.",
+                statement:
+                  "$\\frac{dy}{dt} = \\frac{dy}{dx} \\cdot \\frac{dx}{dt}$.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\frac{dy}{dx} = 2x = 4$; $\\frac{dy}{dt} = 4 \\times 3 = 12$.",
+                reasoning:
+                  "$\\frac{dy}{dx} = 2x = 4$; $\\frac{dy}{dt} = 4 \\times 3 = 12$.",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "**(a)** $12$",
-            commonErrors: ["Stopping at $\\frac{dy}{dx}$ without multiplying by $\\frac{dx}{dt}$."],
+            commonErrors: [
+              "Stopping at $\\frac{dy}{dx}$ without multiplying by $\\frac{dx}{dt}$.",
+            ],
           },
         },
         {
@@ -1277,7 +1437,8 @@ export const lesson81: Lesson = {
               {
                 kind: "technique",
                 name: "Stationary points",
-                statement: "Set derivative to zero; use second derivative test.",
+                statement:
+                  "Set derivative to zero; use second derivative test.",
               },
             ],
             steps: [
@@ -1324,8 +1485,7 @@ export const lesson81: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Point $(1, -2)$; $\\frac{dy}{dx} = 2x - 4 = -2$.",
+                reasoning: "Point $(1, -2)$; $\\frac{dy}{dx} = 2x - 4 = -2$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1373,7 +1533,8 @@ export const lesson81: Lesson = {
             },
             {
               label: "d",
-              prompt: "Find the equation of the tangent to $y = x^3$ at $x = -2$.",
+              prompt:
+                "Find the equation of the tangent to $y = x^3$ at $x = -2$.",
               marks: 4,
             },
           ],
@@ -1448,8 +1609,121 @@ export const lesson81: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) dy/dx=0 (b) 12 (c) (0,0), (2,−4) (d) y=12x+16",
+            finalAnswer: "(a) dy/dx=0 (b) 12 (c) (0,0), (2,−4) (d) y=12x+16",
+          },
+        },
+        {
+          id: "cial-m-u8-da-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the curve $y = x^3 - 3x$. State the nature of the stationary point at $x = 1$.",
+          figure: graphFigure({
+            x: [-2.5, 2.5],
+            y: [-3, 3],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "cubic", a: 1, b: 0, c: -3 },
+                label: "$y=x^3-3x$",
+              },
+            ],
+            points: [
+              { at: [1, -2], label: "$P(1,-2)$", labelOffset: [0.8, -0.7] },
+            ],
+            caption:
+              "Use the second derivative test or the sign of the gradient either side of $P$.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Maximum" },
+              { id: "b", text: "Minimum" },
+              { id: "c", text: "Point of inflexion" },
+              { id: "d", text: "Cannot be determined" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Second derivative test",
+                statement:
+                  "$\\frac{d^2y}{dx^2} > 0$ at a stationary point $\\Rightarrow$ minimum.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\frac{d^2y}{dx^2} = 6x$; at $x=1$ it equals $6 > 0$, so $P$ is a minimum.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The curve turns upwards at $P(1,-2)$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Minimum",
+            commonErrors: [
+              "Reading the graph shape instead of testing the second derivative.",
+            ],
+          },
+        },
+        {
+          id: "cial-m-u8-da-q18",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows the curve $y = x^2$ with the point $P(2,4)$. Find the equation of the normal to the curve at $P$.",
+          figure: graphFigure({
+            x: [-1, 4],
+            y: [-4, 18],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                label: "$y=x^2$",
+              },
+            ],
+            points: [
+              { at: [2, 4], label: "$P(2,4)$", labelOffset: [0.8, -0.7] },
+            ],
+            caption: "The normal is perpendicular to the tangent at $P$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Normal",
+                statement:
+                  "Normal gradient $= -1/m$ where $m$ is the tangent gradient.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\frac{dy}{dx} = 2x$; tangent gradient at $x=2$ is $m = 4$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Normal gradient $= -\\frac{1}{4}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$y - 4 = -\\frac{1}{4}(x - 2) \\Rightarrow y = -\\frac{x}{4} + \\frac{9}{2}$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$y = -\\frac{1}{4}x + \\frac{9}{2}$",
+            commonErrors: [
+              "Using $m = 4$ for the normal instead of $-\\frac14$; or using the $y$-coordinate $4$ as the gradient.",
+            ],
           },
         },
       ],

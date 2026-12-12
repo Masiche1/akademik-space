@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "spk-u5",
   code: "5",
   title: "Materials and Properties",
-  description: "Explore materials: sort by properties like hard/soft, rough/smooth, heavy/light, and test which materials suit which jobs.",
+  description:
+    "Explore materials: sort by properties like hard/soft, rough/smooth, heavy/light, and test which materials suit which jobs.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure } from "../figures.ts";
 
 export const exam31: Lesson = {
   id: "edpm1-u3-exam1",
@@ -342,6 +343,82 @@ export const exam31: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u3-x1-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows equal groups of counters. How many counters are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 4, label: "group 1" },
+              { count: 4, label: "group 2" },
+              { count: 4, label: "group 3" },
+            ],
+            perRow: 10,
+            caption: "3 equal groups of 4.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Altogether", answer: 12 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multiplication",
+                statement: "3 × 4 = 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 groups of 4: 4 + 4 + 4 = 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "12",
+          },
+        },
+        {
+          id: "edpm1-u3-x1-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Look at the tally chart. How many children chose Red?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Colour", "Tally"],
+                rows: [
+                  ["Red", "||||| ||"],
+                  ["Blue", "||||| |||||"],
+                ],
+              },
+            ],
+            caption: "A crossed group of 5 plus extra marks.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Children choosing red", answer: 7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Tally counting",
+                statement: "Red: one group of 5 plus 2 = 7.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Red has ||||| || = 5 + 2 = 7.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "7 children",
           },
         },
       ],

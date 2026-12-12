@@ -38,6 +38,23 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore formal addition and subtraction methods as part of times tables and written methods. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Column addition: 456 + 278",
+                  columns: ["", "H", "T", "O"],
+                  rows: [
+                    ["", "4", "5", "6"],
+                    ["+", "2", "7", "8"],
+                    ["", "7", "3", "4"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption:
+                "Line up the place values, add the ones first, then carry.",
+            },
           },
           {
             heading: "How to succeed",
@@ -170,6 +187,25 @@ export const lesson53: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "A octagon has sides of length 4 cm each. Work out its perimeter.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [2, 0],
+                  [6, 0],
+                  [7.5, 2.9],
+                  [6.2, 6],
+                  [3.8, 6],
+                  [2.5, 2.9],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [4, -0.7], text: "4 cm", offset: [0, -0.3] },
+            ],
+          },
           response: {
             type: "numeric",
             parts: [{ label: "Answer", answer: 32, unit: "cm" }],
@@ -194,6 +230,70 @@ export const lesson53: Lesson = {
             finalAnswer: "32 cm",
           },
         },
+        {
+          id: "edpm3-u5-l3c1q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The timeline shows a train journey. How long does the journey take?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 13], y: [-2, 4] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [12, 0],
+                ],
+              },
+              { t: "label", at: [0, -0.8], text: "9:00", offset: [0, -0.3] },
+              { t: "label", at: [6, -0.8], text: "10:00", offset: [0, -0.3] },
+              { t: "label", at: [12, -0.8], text: "11:00", offset: [0, -0.3] },
+              { t: "point", at: [4, 0], label: "9:40", labelOffset: [0, -0.9] },
+              {
+                t: "point",
+                at: [11, 0],
+                label: "10:50",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [4, 0.5],
+                  [7.5, 1.5],
+                  [11, 0.5],
+                ],
+                label: "?",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Duration (minutes)", answer: 70 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Elapsed time",
+                statement: "9:40 → 10:00 = 20 min; 10:00 → 10:50 = 50 min.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "20 + 50 = 70 minutes.",
+                working: "70",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 70 minutes.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "70 minutes",
+            commonErrors: [
+              "Subtracting the clock readings directly without bridging the hour.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -206,6 +306,23 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore formal addition and subtraction methods as part of times tables and written methods. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Column subtraction: 503 − 178",
+                  columns: ["", "H", "T", "O"],
+                  rows: [
+                    ["", "5", "0", "3"],
+                    ["−", "1", "7", "8"],
+                    ["", "3", "2", "5"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption:
+                "Exchange across the zeros before subtracting — check by adding back.",
+            },
           },
           {
             heading: "How to succeed",
@@ -310,6 +427,24 @@ export const lesson53: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A rectangle has sides of length 5 cm each. Work out its perimeter.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [5, 0],
+                  [5, 5],
+                  [0, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [2.5, -0.7], text: "5 cm", offset: [0, -0.3] },
+              { t: "label", at: [5.6, 2.5], text: "5 cm", offset: [0, 0] },
+            ],
+          },
           response: {
             type: "numeric",
             parts: [{ label: "Answer", answer: 20, unit: "cm" }],
@@ -335,7 +470,53 @@ export const lesson53: Lesson = {
           },
         },
         {
-          id: "edpm3-u5-l3c2q5",
+          id: "edpm3-u5-l3c2q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The pictogram shows how many books four children read. Each symbol stands for 2 books. How many books did Mo read?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Books read",
+                columns: ["Child", "Symbols", "Books"],
+                rows: [
+                  ["Ali", "★★★★", "8"],
+                  ["Bo", "★★★", "6"],
+                  ["Cy", "★★½", "5"],
+                  ["Mo", "★★★★★", "?"],
+                ],
+              },
+            ],
+            caption: "Key: each ★ = 2 books.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Mo's books", answer: 10 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Pictogram scale",
+                statement: "5 symbols × 2 books = 10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Mo has 5 symbols; each is worth 2 books.",
+                working: "5 × 2 = 10",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 10 books.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "10",
+            commonErrors: ["Counting symbols without multiplying by the key."],
+          },
+        },
+        {
+          id: "edpm3-u5-l3c2q7",
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What does 'filter' do to data?",

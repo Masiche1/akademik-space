@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "alg1-u1",
   code: "1",
   title: "Equations and Inequalities",
-  description: "Build fluency with solving and interpreting linear equations, literal formulas, and inequalities. Students use properties of equality and inequalities, reason about solution sets, and interpret formulas with attention to units and context.",
+  description:
+    "Build fluency with solving and interpreting linear equations, literal formulas, and inequalities. Students use properties of equality and inequalities, reason about solution sets, and interpret formulas with attention to units and context.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -14,7 +14,8 @@ export const usMathG4: Course = {
   shortTitle: "Math G4",
   grade: "Grade 4",
   framework: "Common Core State Standards for Mathematics",
-  description: "Place value to 1,000,000, multi-digit multiplication and division, fractions and decimals, measurement, data and geometry.",
+  description:
+    "Place value to 1,000,000, multi-digit multiplication and division, fractions and decimals, measurement, data and geometry.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "math", grade: 4 },
 };

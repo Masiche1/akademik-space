@@ -250,7 +250,12 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "They connected front, support and reserve trenches.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "They connected front, support and reserve trenches.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** To connect front-line and reserve trenches",
             commonErrors: ["Thinking they were fighting trenches."],
@@ -280,7 +285,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Chlorine was introduced in 1915.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Chlorine was introduced in 1915.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Chlorine",
             commonErrors: ["Naming mustard gas as the first gas."],
@@ -310,7 +319,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "It was a mental, not physical, trench injury.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "It was a mental, not physical, trench injury.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Psychological trauma caused by bombardment",
             commonErrors: ["Confusing it with trench foot."],
@@ -336,11 +349,16 @@ export const lesson42: Lesson = {
               {
                 kind: "context",
                 name: "Battle of the Somme",
-                statement: "The first day produced about 57,000 British casualties.",
+                statement:
+                  "The first day produced about 57,000 British casualties.",
               },
             ],
             steps: [
-              { reasoning: "1 July 1916 was the Somme's first day.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "1 July 1916 was the Somme's first day.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** The Battle of the Somme",
             commonErrors: ["Confusing Somme with Verdun."],
@@ -356,7 +374,10 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "Allies refused to fire artillery" },
               { id: "b", text: "Trenches collapsed before fighting began" },
-              { id: "c", text: "Infantry crossed wire and mud under machine-gun fire" },
+              {
+                id: "c",
+                text: "Infantry crossed wire and mud under machine-gun fire",
+              },
               { id: "d", text: "Soldiers attacked by sea" },
             ],
             correctChoiceId: "c",
@@ -370,9 +391,14 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Defences made crossing extremely costly.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Defences made crossing extremely costly.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(c)** Infantry crossed wire and mud under machine-gun fire",
+            finalAnswer:
+              "**(c)** Infantry crossed wire and mud under machine-gun fire",
             commonErrors: ["Blaming only poor training."],
           },
         },
@@ -400,7 +426,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Verdun's huge casualties earned the nickname.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Verdun's huge casualties earned the nickname.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Verdun",
             commonErrors: ["Choosing the Somme instead."],
@@ -423,7 +453,13 @@ export const lesson42: Lesson = {
                 statement: "The battle began in 1916.",
               },
             ],
-            steps: [{ reasoning: "The Somme offensive began on 1 July 1916.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "The Somme offensive began on 1 July 1916.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "1916",
           },
         },
@@ -444,7 +480,13 @@ export const lesson42: Lesson = {
                 statement: "About 57,000 British casualties on day one.",
               },
             ],
-            steps: [{ reasoning: "The accepted figure is about 57,000.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "The accepted figure is about 57,000.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "57000",
           },
         },
@@ -465,7 +507,13 @@ export const lesson42: Lesson = {
                 statement: "Casualty estimates are around 700,000.",
               },
             ],
-            steps: [{ reasoning: "Verdun caused roughly 700,000 casualties.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Verdun caused roughly 700,000 casualties.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "700000",
           },
         },
@@ -486,7 +534,13 @@ export const lesson42: Lesson = {
                 statement: "The battle took place in 1917.",
               },
             ],
-            steps: [{ reasoning: "Passchendaele occurred during 1917.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Passchendaele occurred during 1917.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "1917",
           },
         },
@@ -507,7 +561,13 @@ export const lesson42: Lesson = {
                 statement: "The offensive ran from July to November 1916.",
               },
             ],
-            steps: [{ reasoning: "July 1 to November 18 is about 141 days.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "July 1 to November 18 is about 141 days.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "141",
           },
         },
@@ -527,7 +587,8 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Machine guns and artillery dominated no man's land.",
+                reasoning:
+                  "Machine guns and artillery dominated no man's land.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -541,7 +602,11 @@ export const lesson42: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Clear explanation of stalemate.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Clear explanation of stalemate.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer:
               "Defensive weapons, wire and prepared trenches made attacks suicidal, so neither side could break through.",
@@ -781,7 +846,8 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** A British passenger liner sunk by a German U-boat",
+            finalAnswer:
+              "**(a)** A British passenger liner sunk by a German U-boat",
             commonErrors: ["Thinking it was a warship."],
           },
         },
@@ -802,7 +868,9 @@ export const lesson42: Lesson = {
                 statement: "Sunk in 1915.",
               },
             ],
-            steps: [{ reasoning: "Lusitania sunk 1915.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Lusitania sunk 1915.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "1915",
           },
         },
@@ -823,7 +891,13 @@ export const lesson42: Lesson = {
                 statement: "128 Americans among the dead.",
               },
             ],
-            steps: [{ reasoning: "About 128 Americans killed.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "About 128 Americans killed.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "128",
           },
         },
@@ -845,7 +919,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Tanks first used 1916.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Tanks first used 1916.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1916",
           },
@@ -887,7 +965,10 @@ export const lesson42: Lesson = {
                 id: "c",
                 text: "Inconclusive — the German fleet stayed in port afterwards",
               },
-              { id: "d", text: "A clear British victory that destroyed the German fleet" },
+              {
+                id: "d",
+                text: "A clear British victory that destroyed the German fleet",
+              },
             ],
             correctChoiceId: "c",
           },
@@ -991,7 +1072,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It required Germany to declare war on neutrals" },
+              {
+                id: "a",
+                text: "It required Germany to declare war on neutrals",
+              },
               { id: "b", text: "It was banned by the Treaty of Versailles" },
               {
                 id: "c",
@@ -1006,7 +1090,8 @@ export const lesson42: Lesson = {
               {
                 kind: "principle",
                 name: "U-boat controversy",
-                statement: "Sinking neutral ships without warning nearly brought USA in.",
+                statement:
+                  "Sinking neutral ships without warning nearly brought USA in.",
               },
             ],
             steps: [
@@ -1032,7 +1117,8 @@ export const lesson42: Lesson = {
               {
                 kind: "principle",
                 name: "Total war",
-                statement: "Economy controlled; women in factories; propaganda.",
+                statement:
+                  "Economy controlled; women in factories; propaganda.",
               },
             ],
             steps: [
@@ -1068,7 +1154,8 @@ export const lesson42: Lesson = {
               {
                 kind: "principle",
                 name: "Naval war impact",
-                statement: "Blockade starved Germany; U-boats threatened supplies.",
+                statement:
+                  "Blockade starved Germany; U-boats threatened supplies.",
               },
             ],
             steps: [
@@ -1104,7 +1191,8 @@ export const lesson42: Lesson = {
               {
                 kind: "principle",
                 name: "New technology",
-                statement: "Machine guns/gas/tanks/aircraft/submarines changed the war.",
+                statement:
+                  "Machine guns/gas/tanks/aircraft/submarines changed the war.",
               },
             ],
             steps: [

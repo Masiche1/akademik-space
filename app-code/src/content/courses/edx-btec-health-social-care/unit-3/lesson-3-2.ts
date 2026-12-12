@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, processFigure } from "../figures.ts";
 
 export const lesson302: Lesson = {
   id: "edxbtechsc-u3-lesson-3-2",
@@ -41,10 +42,12 @@ export const lesson302: Lesson = {
           {
             heading: "Consent",
             body: "**Valid consent** requires: the person has **capacity** to decide, consent is **voluntary** (free from coercion), they have been given **sufficient information**, and they **agree** to the specific action. Consent can be withdrawn at any time.\n\nTreating without consent is **assault** — even with good intentions. Implied consent (e.g. extending an arm for a blood test) is valid for routine procedures but explicit consent is needed for significant interventions.",
+            figure: processFigure([{"title":"Valid consent requires: the person…","icon":"arrow-right"},{"title":"Consent can be withdrawn at any tim…","icon":"flask"},{"title":"Treating without consent is assault…","icon":"check-circle"},{"title":"Implied consent (e.","icon":"book-open"},{"title":"extending an arm for a blood test)…","icon":"leaf"}], { caption: "Consent" }),
           },
           {
             heading: "Mental Capacity Act 2005",
             body: "The MCA presumes capacity unless proven otherwise. If someone lacks capacity for a specific decision, the **best interests** framework applies: consider their wishes, feelings, beliefs and values; consult family/carers; use least restrictive options.\n\n**Advance decisions** and **lasting power of attorney** let people plan ahead. Deprivation of liberty requires court authorisation — the liberty protection safeguards (LPS) replaced DoLS in 2022.",
+            figure: processFigure([{"title":"The MCA presumes capacity unless pr…","icon":"arrow-right"},{"title":"If someone lacks capacity for a spe…","icon":"flask"},{"title":"Advance decisions and lasting power…","icon":"check-circle"},{"title":"Deprivation of liberty requires cou…","icon":"book-open"}], { caption: "Mental Capacity Act 2005" }),
           },
         ],
         keyFormulas: [
@@ -62,6 +65,7 @@ export const lesson302: Lesson = {
             "A resident with dementia refuses medication but family says 'just give it'. Analyse.",
           solution:
             "Assuming incapacity requires assessment. If they lack capacity, best-interests framework applies — family view is one factor; medication must be in their best interests, least restrictive. Coercion invalidates consent.",
+          figure: processFigure([{"title":"Assuming incapacity requires assess…","icon":"arrow-right"},{"title":"If they lack capacity, best-interes…","icon":"flask"},{"title":"Coercion invalidates consent.","icon":"check-circle"}], { caption: "A resident with dementia refuses medication but family says 'just giv…" }),
         },
       },
       questions: [
@@ -288,10 +292,12 @@ export const lesson302: Lesson = {
           {
             heading: "Confidentiality",
             body: "Personal information shared in care is confidential — it should only be disclosed with consent, where required by law, or where necessary to protect someone from harm. The **Data Protection Act 2018** and **UK GDPR** govern information handling: data must be accurate, secure, minimal and purpose-limited.\n\nExceptions to confidentiality: safeguarding concerns (child protection, adult abuse), court orders, serious crime, public health threats (e.g. notifiable diseases). Information should be shared on a 'need to know' basis — not blanket disclosure.",
+            figure: processFigure([{"title":"Personal information shared in care…","icon":"arrow-right"},{"title":"The Data Protection Act 2018 and UK…","icon":"flask"},{"title":"Exceptions to confidentiality: safe…","icon":"check-circle"},{"title":"notifiable diseases).","icon":"book-open"},{"title":"Information should be shared on a '…","icon":"leaf"}], { caption: "Confidentiality" }),
           },
           {
             heading: "Safeguarding",
             body: "**Safeguarding** means protecting people from abuse, neglect and exploitation — a statutory duty under the **Care Act 2014** (adults) and **Children Act 2004** (children). Abuse types: physical, emotional, sexual, financial, neglect, discriminatory, organisational, modern slavery.\n\nAll care workers have a **duty to report** concerns — failing to report is itself misconduct. Procedures: recognise signs → record accurately → report to safeguarding lead → follow local procedures → cooperate with investigations. The **six principles of adult safeguarding**: empowerment, prevention, proportionality, protection, partnership, accountability.",
+            figure: processFigure([{"title":"Safeguarding means protecting peopl…","icon":"arrow-right"},{"title":"Abuse types: physical, emotional, s…","icon":"flask"},{"title":"All care workers have a duty to rep…","icon":"check-circle"},{"title":"Procedures: recognise signs → recor…","icon":"book-open"},{"title":"The six principles of adult safegua…","icon":"leaf"}], { caption: "Safeguarding" }),
           },
         ],
         keyFormulas: [
@@ -310,6 +316,7 @@ export const lesson302: Lesson = {
             "A resident tells a carer they are being financially exploited by a family member. What should the carer do?",
           solution:
             "Recognise safeguarding concern → reassure resident → record facts accurately → report to safeguarding lead immediately → follow local safeguarding procedures. Do not confront the family member or promise secrecy.",
+          figure: processFigure([{"title":"Recognise safeguarding concern → re…","icon":"arrow-right"},{"title":"Do not confront the family member o…","icon":"flask"}], { caption: "A resident tells a carer they are being financially exploited by a fa…" }),
         },
       },
       questions: [
@@ -517,6 +524,43 @@ export const lesson302: Lesson = {
               "Sharing 'anonymised' details.",
               "No escalation for pressure.",
             ],
+          },
+        },
+        {
+          id: "edxbtechsc-u3-l2-safeguarding-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Consent, Confidentiality and Safeguarding — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

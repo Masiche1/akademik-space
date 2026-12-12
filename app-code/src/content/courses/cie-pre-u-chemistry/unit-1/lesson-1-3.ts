@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  collisionFigure,
+  processFigure,
+  phScaleFigure,
+  titrationCurveFigure,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "cipuc-u1-lesson-1-3",
@@ -51,14 +58,42 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "Reaction rates and activation energy",
+            figure: collisionFigure({
+              caption:
+                "Collision theory: rate depends on collision frequency and the fraction of collisions with energy ≥ Ea. Catalysts lower Ea via an alternative pathway; higher temperature raises the fraction of successful collisions.",
+            }),
             body: "Rate increases with: higher concentration/pressure (more frequent collisions), higher temperature (faster particles, more exceed Ea — the effect is disproportionate: ~10 °C doubles rate), larger surface area, and catalysts (provide alternative pathway with lower Ea — not consumed). Collision theory explains all factors. Rate = k[A]^m[B]^n for elementary steps; overall order = m + n. For zero-order, rate is independent of concentration; first-order rate ∝ [A]; second-order rate ∝ [A]².",
           },
           {
             heading: "Equilibrium and Le Chatelier",
+            figure: processFigure(
+              [
+                {
+                  title: "Reactants",
+                  subtitle: "forward rate",
+                  icon: "flask",
+                },
+                {
+                  title: "Products",
+                  subtitle: "reverse rate",
+                  icon: "flask-conical",
+                },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption:
+                  "Dynamic equilibrium: forward and reverse rates are equal — concentrations stay constant though reactions continue. Only temperature changes K.",
+              },
+            ),
             body: "At dynamic equilibrium, forward and reverse rates are equal — concentrations stay constant but molecules still react. Le Chatelier: (1) increase concentration of reactant → shift right (more product); (2) increase pressure (fewer gas moles side favoured); (3) increase temperature → shift in endothermic direction; (4) catalyst → speeds both directions equally, no shift in position. Kc = [products]/[reactants] for concentration equilibrium; Kp for gases. Only temperature changes K's value — concentration/pressure changes shift position but not K.",
           },
           {
             heading: "Acids, bases and pH",
+            figure: phScaleFigure({
+              caption:
+                "pH scale: below 7 acidic, 7 neutral, above 7 alkaline. pH = −log[H⁺]; strong acids fully dissociate, weak acids partially (Ka). Buffers sit near pKa; titration equivalence points depend on acid/base strength.",
+            }),
             body: "Strong acids (HCl, H₂SO₄ first proton) fully dissociate; weak acids (CH₃COOH) partially — Ka = [H⁺][A⁻]/[HA]. pH = −log[H⁺]; pOH = −log[OH⁻]; pH + pOH = 14 at 25 °C. For strong acid: [H⁺] = concentration. For weak acid: [H⁺] ≈ √(Ka × c). Buffers resist pH change — made from weak acid + its salt (or weak base + salt); Henderson–Hasselbalch: pH = pKa + log([A⁻]/[HA]). Titration curves: strong-strong steep at pH 7; weak-strong equivalence above 7.",
           },
         ],
@@ -79,6 +114,18 @@ export const lesson13: Lesson = {
         ],
         workedExample: {
           problem: "Calculate the pH of 0.001 mol dm⁻³ HCl.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["[H⁺] from HCl (strong)", "0.001 mol dm⁻³ = 10⁻³"],
+              ["pH = −log[H⁺]", "−log(10⁻³)"],
+              ["pH", "3.0"],
+            ],
+            {
+              title: "pH calculation",
+              caption: "Strong acid: [H⁺] equals the acid concentration.",
+            },
+          ),
           solution:
             "HCl is strong → [H⁺] = 0.001 = 10⁻³ → pH = −log(10⁻³) = 3.0.",
         },
@@ -124,6 +171,26 @@ export const lesson13: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "For N₂ + 3H₂ ⇌ 2NH₃ (exothermic), predict the effect of: (a) increasing pressure; (b) increasing temperature.",
+          figure: processFigure(
+            [
+              {
+                title: "N₂(g) + 3H₂(g)",
+                subtitle: "4 mol gas",
+                icon: "flask",
+              },
+              {
+                title: "2NH₃(g)",
+                subtitle: "2 mol gas · exothermic",
+                icon: "flask-conical",
+              },
+            ],
+            {
+              layout: "cycle",
+              loop: true,
+              caption:
+                "Haber process equilibrium: fewer gas moles on the right; forward reaction exothermic.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -270,7 +337,10 @@ export const lesson13: Lesson = {
               },
               { id: "b", text: "It shifts to the left, favouring reactants" },
               { id: "c", text: "It shifts to the right, favouring products" },
-              { id: "d", text: "The reaction stops because the catalyst is consumed" },
+              {
+                id: "d",
+                text: "The reaction stops because the catalyst is consumed",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -336,10 +406,19 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Ethanoic acid is stronger — it has the smaller $K_a$" },
-              { id: "b", text: "Methanoic acid is stronger — it has the larger $K_a$" },
+              {
+                id: "a",
+                text: "Ethanoic acid is stronger — it has the smaller $K_a$",
+              },
+              {
+                id: "b",
+                text: "Methanoic acid is stronger — it has the larger $K_a$",
+              },
               { id: "c", text: "They are equally strong" },
-              { id: "d", text: "Strength cannot be compared from $K_a$ values" },
+              {
+                id: "d",
+                text: "Strength cannot be compared from $K_a$ values",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -526,7 +605,8 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$[H^+] \\approx 1.34 \\times 10^{-3}$ mol dm$^{-3}$.",
+                reasoning:
+                  "$[H^+] \\approx 1.34 \\times 10^{-3}$ mol dm$^{-3}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -539,6 +619,26 @@ export const lesson13: Lesson = {
           difficulty: "challenge",
           totalMarks: 1,
           stem: "For the equilibrium N₂O₄(g) ⇌ 2NO₂(g), what happens to the position of equilibrium when the gas mixture is compressed to half its original volume at constant temperature?",
+          figure: processFigure(
+            [
+              {
+                title: "N₂O₄(g)",
+                subtitle: "1 mol gas",
+                icon: "flask",
+              },
+              {
+                title: "2NO₂(g)",
+                subtitle: "2 mol gas",
+                icon: "flask-conical",
+              },
+            ],
+            {
+              layout: "cycle",
+              loop: true,
+              caption:
+                "N₂O₄ ⇌ 2NO₂: the right side has twice as many gas moles — compression favours the left.",
+            },
+          ),
           response: {
             type: "mcq",
             choices: [
@@ -609,6 +709,20 @@ export const lesson13: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "25.0 cm³ of 0.100 mol dm⁻³ hydrochloric acid is diluted with water to a final volume of 250 cm³. Calculate the pH of the diluted solution.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["c₁", "0.100 mol dm⁻³"],
+              ["V₁", "25.0 cm³"],
+              ["V₂", "250 cm³"],
+              ["c₂ = c₁V₁/V₂", "0.0100 mol dm⁻³"],
+            ],
+            {
+              title: "Dilution data",
+              caption:
+                "c₁V₁ = c₂V₂; [H⁺] of a strong acid equals its concentration.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "pH", answer: 2, tolerance: 0.01 }],
@@ -680,6 +794,70 @@ export const lesson13: Lesson = {
               },
             ],
             finalAnswer: "Shift left, less NH₃, Kc decreases.",
+          },
+        },
+        {
+          id: "ciepuc-u1-react-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows the titration curve for 25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid titrated with 0.100 mol dm⁻³ sodium hydroxide. (a) Use the graph to state the volume of NaOH required to reach the equivalence point. (b) Explain why the pH at the equivalence point is greater than 7.",
+          figure: titrationCurveFigure({
+            startPH: 3,
+            endPH: 12,
+            eqPH: 8.7,
+            eqV: 25,
+            maxV: 40,
+            xLabel: "volume of NaOH / cm³",
+            caption:
+              "Titration of a weak acid (ethanoic acid) with a strong base (NaOH): the equivalence point is above pH 7 because the salt formed is alkaline.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Reading a titration curve",
+                statement:
+                  "The equivalence point is where the steepest section of the curve meets the volume axis; moles of acid = moles of base at this point.",
+              },
+              {
+                kind: "principle",
+                name: "Salt hydrolysis",
+                statement:
+                  "A weak acid + strong base gives an alkaline salt — the conjugate base hydrolyses to give OH⁻.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) The steepest point of the curve is at 25.0 cm³ of NaOH — the equivalence volume.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "At equivalence, moles of ethanoic acid = moles of NaOH = 0.025 × 0.100 = 0.00250 mol; all acid is converted to sodium ethanoate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) Sodium ethanoate contains the ethanoate ion, the conjugate base of a weak acid — it hydrolyses: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The solution therefore contains excess OH⁻ relative to H⁺ → pH ≈ 8.7 > 7.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 25.0 cm³ (b) the salt formed is alkaline — ethanoate hydrolyses to produce OH⁻",
+            commonErrors: [
+              "Saying equivalence is always pH 7 — that is only true for strong acid + strong base.",
+            ],
           },
         },
       ],

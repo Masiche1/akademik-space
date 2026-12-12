@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  processFigure,
+  punnettFigure,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "bio9-u3-lesson-3-3",
@@ -53,10 +59,23 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Monohybrid crosses",
+            figure: punnettFigure({
+              caption: "A monohybrid cross Tt x Tt: genotypes TT, Tt, Tt, tt in equal proportions",
+            }),
             body: "A **monohybrid cross** follows one gene. Each parent has two alleles and gives one to each gamete at random (Mendel's law of segregation). A dominant allele (capital letter) is expressed if at least one copy is present; a recessive allele (lowercase) is expressed only when two copies are present.\n\nFor a cross between two heterozygotes, $\\text{Aa} \\times \\text{Aa}$, the Punnett square gives $\\text{AA} : \\text{Aa} : \\text{aa}$ in the ratio $1 : 2 : 1$. The phenotype ratio is $3 : 1$ (dominant : recessive). Each offspring has a $\\frac{1}{4}$ chance of being $\\text{aa}$. Each birth is **independent**: earlier offspring do not change the chances of later ones.",
           },
           {
             heading: "Dihybrid crosses and probability rules",
+            figure: acctTable(
+              ["Rule", "Statement"],
+              [
+                ["Segregation", "Alleles of one gene separate into gametes"],
+                ["Independent assortment", "Genes on different chromosomes assort independently"],
+                ["Multiply probabilities", "P(two traits) = P(trait 1) x P(trait 2)"],
+                ["9:3:3:1", "Classic dihybrid phenotypic ratio"],
+              ],
+              { caption: "Probability rules for dihybrid crosses" },
+            ),
             body: "A **dihybrid cross** follows two genes at once. If the genes are on different chromosomes they are sorted into gametes independently (Mendel's law of independent assortment). A parent $\\text{RrYy}$ makes four gamete types in equal numbers: RY, Ry, rY and ry. The cross $\\text{RrYy} \\times \\text{RrYy}$ has 16 squares and gives the phenotype ratio $9 : 3 : 3 : 1$.\n\nYou can avoid drawing 16 squares with the **product rule**: the probability of two independent events both happening is the product of their probabilities. The **sum rule**: the probability of either of two mutually exclusive outcomes is the sum. For example, round and yellow (both dominant) has probability $\\frac{3}{4} \\times \\frac{3}{4} = \\frac{9}{16}$. A **test cross** with a homozygous recessive parent ($\\text{RrYy} \\times \\text{rryy}$) gives $1 : 1 : 1 : 1$.",
           },
         ],
@@ -84,6 +103,15 @@ export const lesson33: Lesson = {
         workedExample: {
           problem:
             "In pea plants, tall (T) is dominant to short (t) and green pods (G) are dominant to yellow pods (g). Two plants with genotype TtGg are crossed. What is the probability that an offspring is short with green pods?",
+          figure: acctTable(
+            ["Trait", "Genotype needed", "Probability"],
+            [
+              ["Short (tt)", "tt from Tt x Tt", "1/4"],
+              ["Green pods (G-)", "G- from Gg x Gg", "3/4"],
+              ["Short AND green", "Independent events", "1/4 x 3/4 = 3/16"],
+            ],
+            { caption: "Dihybrid probability: multiply the single-gene probabilities" },
+          ),
           solution:
             "Treat each gene separately. For height, $\\text{Tt} \\times \\text{Tt}$ gives $P(\\text{tt}) = \\frac{1}{4}$. For pod color, $\\text{Gg} \\times \\text{Gg}$ gives $P(\\text{green}) = \\frac{3}{4}$. The genes are independent, so multiply: $\\frac{1}{4} \\times \\frac{3}{4} = \\frac{3}{16}$, or $18.75\\%$.",
         },
@@ -387,10 +415,39 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Patterns that are not simple dominance",
+            figure: compareTables(
+              {
+                title: "Incomplete dominance",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Heterozygote", "Intermediate phenotype (e.g. pink flowers)"],
+                  ["Example cross", "RR x WW gives all RW (pink)"],
+                  ["Ratio", "1 : 2 : 1 phenotypes in F2"],
+                ],
+              },
+              {
+                title: "Codominance",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Heterozygote", "Both alleles expressed (e.g. speckled coat)"],
+                  ["Example cross", "RW x RW gives RR, RW, WW"],
+                  ["Ratio", "1 : 2 : 1 but heterozygote shows both traits"],
+                ],
+              },
+              { caption: "Non-dominant inheritance patterns" },
+            ),
             body: "- **Incomplete dominance:** the heterozygote shows a blend. In snapdragons, red ($\\text{C}^R\\text{C}^R$) crossed with white ($\\text{C}^W\\text{C}^W$) gives pink ($\\text{C}^R\\text{C}^W$). Two pink plants give red : pink : white in the ratio $1 : 2 : 1$.\n- **Codominance:** both alleles are fully expressed. In human ABO blood groups, $I^A$ and $I^B$ are codominant, so $I^A I^B$ gives type AB. Both $I^A$ and $I^B$ are dominant to $i$.\n- **Multiple alleles:** the gene has more than two alleles in the population (ABO has three), although each person has only two. Genotypes $I^A I^A$ or $I^A i$ give type A; $I^B I^B$ or $I^B i$ give type B; $ii$ gives type O.",
           },
           {
             heading: "Sex-linked traits and pedigrees",
+            figure: processFigure(
+              [
+                { title: "Gene on X chromosome", subtitle: "Males have one X (hemizygous)", icon: "dna" },
+                { title: "Carrier mother", subtitle: "X^C X^c can pass allele to sons", icon: "repeat" },
+                { title: "Pedigree", subtitle: "Squares = males, circles = females", icon: "book-open" },
+              ],
+              { caption: "Sex-linked traits are tracked on X or Y chromosomes" },
+            ),
             body: "Females are XX and males are XY. Many genes on the X chromosome have no matching gene on the short Y chromosome, so a male with one recessive allele on his X chromosome shows the trait. Red-green color blindness is **X-linked recessive** ($X^c$). A female needs two copies ($X^c X^c$) to be affected; a female with $X^C X^c$ is a **carrier**. A father passes his X to daughters and his Y to sons, so a son inherits an X-linked trait from his **mother**, never from his father.\n\nA **pedigree** uses squares for males and circles for females, with shaded symbols for affected people. Clues: if two unaffected parents have an affected child, the trait is **recessive** and both parents are carriers. If an affected daughter has an unaffected father, the trait cannot be X-linked recessive. Traits that appear mostly in males and skip generations suggest X-linked recessive inheritance.",
           },
         ],
@@ -414,6 +471,12 @@ export const lesson33: Lesson = {
         workedExample: {
           problem:
             "A woman who is a carrier of color blindness ($X^C X^c$) has children with a man with normal vision ($X^C Y$). What is the probability that a son is color blind?",
+          figure: punnettFigure({
+            rowHeader: ["X^C", "X^c"],
+            colHeader: ["X^C", "Y"],
+            cells: ["X^C X^C", "X^C Y", "X^c X^C", "X^c Y"],
+            caption: "Cross of a carrier mother (X^C X^c) with a normal-vision father (X^C Y)",
+          }),
           solution:
             "The mother's gametes are $X^C$ and $X^c$. The father gives $X^C$ to daughters and $Y$ to sons. A son always gets the father's Y, so his X comes from the mother. There is a $\\frac{1}{2}$ chance he gets $X^c$ and is color blind. The probability is $\\frac{1}{2}$, or $50\\%$.",
         },
@@ -693,6 +756,59 @@ export const lesson33: Lesson = {
             ],
             examinerNote:
               "(a) Reason must refer to unaffected parents having an affected child. (d) Allow 1/4. (e) Allow 0.67 or 66.7%; M1 for denominator 3.",
+          },
+        },
+        {
+          id: "bio9-u3-non-mendelian-pedigrees-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "In snapdragons, flower color shows incomplete dominance: RR is red, RW is pink and WW is white. The Punnett square shows a cross between two pink-flowered plants.\n\nUsing the figure, calculate the percentage of offspring expected to have pink flowers.",
+          figure: punnettFigure({
+            rowHeader: ["R", "W"],
+            colHeader: ["R", "W"],
+            cells: ["RR", "RW", "RW", "WW"],
+            caption: "Incomplete dominance cross RW x RW: RR red, RW pink, WW white",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Pink flowers", answer: 50, unit: "%" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Incomplete dominance",
+                statement:
+                  "The heterozygote shows an intermediate phenotype: RW gives pink flowers.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Identify which genotypes give pink flowers: only the heterozygote RW.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Count the RW cells in the square out of the four possible offspring.",
+                working: "2\\text{ of }4=\\frac{2}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Convert to a percentage.",
+                working: "\\frac{2}{4}\\times100=50\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "50%",
+            commonErrors: [
+              "Answering 25%, counting only one RW cell.",
+              "Answering 75% by including the red RR offspring.",
+            ],
+            examinerNote: "B1 RW only. M1 2/4. A1 50%.",
           },
         },
       ],

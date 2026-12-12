@@ -255,7 +255,8 @@ export const lesson115: Lesson = {
               {
                 kind: "definition",
                 name: "GP cycle",
-                statement: "select→research→analyse→evaluate→recommend→reflect→present",
+                statement:
+                  "select→research→analyse→evaluate→recommend→reflect→present",
               },
             ],
             steps: [
@@ -417,12 +418,14 @@ export const lesson115: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Recommendations must be actionable and evidence-based.",
+                reasoning:
+                  "Recommendations must be actionable and evidence-based.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Conclusion = findings; recommendation = proposed action",
+            finalAnswer:
+              "Conclusion = findings; recommendation = proposed action",
           },
         },
         {
@@ -458,7 +461,8 @@ export const lesson115: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Demonstrates rigour, self-awareness and critical thinking",
+            finalAnswer:
+              "Demonstrates rigour, self-awareness and critical thinking",
           },
         },
         {
@@ -606,12 +610,14 @@ export const lesson115: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Evaluation, recommendations and reflection included.",
+                reasoning:
+                  "Evaluation, recommendations and reflection included.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Complete cycle: question→research→analysis→evaluation→recommendation→reflection→presentation",
+            finalAnswer:
+              "Complete cycle: question→research→analysis→evaluation→recommendation→reflection→presentation",
           },
         },
         {

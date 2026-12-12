@@ -1,0 +1,116 @@
+# Topic 17: Normal Approximation to Binomial and Poisson Distributions
+
+## Set 1: Foundation
+
+1. A fair coin is tossed 100 times. Let \(X\) represent the number of heads obtained. State the distribution of \(X\), its mean and its variance.
+
+2. A biased coin has a probability of \(0.4\) of landing heads. It is tossed 200 times. Let \(X\) represent the number of heads. State the mean and standard deviation of \(X\).
+
+3. A multiple-choice examination has 50 questions, each with four options. A student guesses every answer. Find the mean and standard deviation of the number of correct answers.
+
+4. A factory produces items, each having a probability of \(0.08\) of being defective. A sample of 500 items is selected. Find the mean and standard deviation of the number of defective items.
+
+5. A basketball player has a probability of \(0.7\) of scoring a free throw. The player takes 150 independent shots. Find the mean and standard deviation of the number of successful shots.
+
+6. State the conditions under which a binomial distribution can be approximated by a normal distribution.
+
+7. A random variable \(X\) follows \(X\sim B(100,0.5)\). Explain why a normal approximation is appropriate.
+
+8. A random variable \(X\) follows \(X\sim B(200,0.03)\). Determine whether a normal approximation is appropriate, giving a reason.
+
+9. A factory produces 400 items, each with a probability of \(0.5\) of being defective. Using a normal approximation, estimate the probability that between 180 and 220 items are defective.
+
+10. A call centre receives calls according to a Poisson distribution with mean 100 calls per hour. State the mean and standard deviation of the number of calls received in one hour.
+
+## Set 2: Intermediate
+
+11. A factory produces components, each with a probability of \(0.1\) of being defective. A sample of 200 components is selected independently. Using a normal approximation, estimate the probability that fewer than 25 components are defective.
+
+12. A fair coin is tossed 300 times. Using a normal approximation, find the probability of obtaining at least 165 heads.
+
+13. A basketball player scores a free throw with probability \(0.75\). The player takes 160 independent shots. Using a normal approximation, estimate the probability that the player scores between 110 and 130 successful shots.
+
+14. A company manufactures light bulbs, each having a probability of \(0.02\) of being faulty. A batch contains 1,000 bulbs. Using a normal approximation, estimate the probability that at most 25 bulbs are faulty.
+
+15. A student answers 250 multiple-choice questions by guessing. Each question has five possible answers, with only one correct answer. Using a normal approximation, estimate the probability that the student obtains at least 60 correct answers.
+
+16. A factory produces bottles, each having a probability of \(0.95\) of meeting the required quality standard. A sample of 400 bottles is inspected. Estimate the probability that at least 370 bottles meet the standard.
+
+17. A supermarket finds that \(35\%\) of customers use its loyalty card. On a particular day, 600 customers visit the supermarket. Using a normal approximation, estimate the probability that between 190 and 230 customers use the loyalty card.
+
+18. A random variable \(X\) follows \(X\sim B(500,0.4)\). Use a normal approximation to estimate \(P(X>220)\).
+
+19. The number of emails received by a company in one hour follows a Poisson distribution with mean 80. Using a normal approximation, estimate the probability that more than 90 emails are received in an hour.
+
+20. A hospital receives an average of 120 emergency calls per day. Assuming the number of calls follows a Poisson distribution, use a normal approximation to estimate the probability that between 110 and 135 calls are received in a day.
+
+## Set 3: Upper Intermediate
+
+21. A manufacturer produces electronic components, each having a probability of \(0.06\) of being defective. A random sample of 600 components is selected. Using a normal approximation, calculate the probability that the number of defective components is between 25 and 45 inclusive.
+
+22. A coin has a probability of \(0.52\) of landing heads. It is tossed 500 times. Using a normal approximation, estimate the probability of obtaining fewer than 250 heads.
+
+23. A basketball player has a probability of \(0.8\) of scoring a successful shot. The player takes 250 independent shots. Find the probability that the number of successful shots is at least 210, using a normal approximation.
+
+24. A factory produces packets of cereal, each having a probability of \(0.04\) of being underweight. A sample of 800 packets is selected. Using a normal approximation, estimate the probability that fewer than 40 packets are underweight.
+
+25. A school finds that \(65\%\) of students prefer online learning. A random sample of 400 students is selected. Using a normal approximation, estimate the probability that more than 280 students prefer online learning.
+
+26. A company receives an average of 150 customer complaints per week. The number of complaints follows a Poisson distribution. Use a normal approximation to estimate the probability that the company receives between 135 and 165 complaints in a week.
+
+27. A call centre receives an average of 250 calls per hour. Assuming a Poisson distribution, estimate the probability that the number of calls in an hour exceeds 270.
+
+28. A hospital records an average of 400 patient visits per day. The number of visits follows a Poisson distribution. Use a normal approximation to estimate the probability that fewer than 380 patients visit the hospital.
+
+29. A factory produces items with a \(0.7\) probability of passing quality inspection. A sample of 1,000 items is inspected. Find the approximate probability that at least 720 items pass inspection.
+
+30. A random variable \(X\) follows \(X\sim B(n,0.4)\). It is known that the normal approximation gives a mean of 120. Determine \(n\), the variance and the standard deviation of \(X\).
+
+## Set 4: Advanced IB Applications
+
+31. A factory produces components, each having a probability of \(0.08\) of being defective. A random sample of 1,200 components is selected. Using a normal approximation, estimate the probability that the number of defective components is between 80 and 110 inclusive.
+
+32. A student guesses the answers to 400 multiple-choice questions. Each question has four possible answers, with only one correct answer. Using a normal approximation, find the probability that the student obtains between 90 and 120 correct answers.
+
+33. A manufacturer produces light bulbs, each having a probability of \(0.03\) of being faulty. A batch contains 2,000 bulbs. Using a normal approximation, estimate the probability that fewer than 50 bulbs are faulty.
+
+34. A company finds that \(72\%\) of its customers renew their subscriptions. A random sample of 800 customers is selected. Using a normal approximation, estimate the probability that at least 590 customers renew their subscriptions.
+
+35. A machine produces items with a probability of \(0.92\) of meeting quality standards. A sample of 1,500 items is inspected. Using a normal approximation, find the probability that between 1,350 and 1,400 items meet the standards.
+
+36. A delivery company receives an average of 225 orders per day. The number of orders follows a Poisson distribution. Using a normal approximation, estimate the probability that the company receives more than 240 orders on a particular day.
+
+37. A bank processes an average of 500 transactions per hour. The number of transactions follows a Poisson distribution. Using a normal approximation, estimate the probability that the number of transactions is between 470 and 530 in an hour.
+
+38. A hospital records an average of 625 patient visits per day. Assuming a Poisson distribution, estimate the probability that the number of visits exceeds 650 on a particular day.
+
+39. A random variable \(X\) follows \(X\sim B(n,0.25)\). Using a normal approximation, it is known that the mean is 150. Find \(n\), the variance and the standard deviation. Then estimate \(P(X>170)\).
+
+40. A factory produces components with a probability of \(0.15\) of being defective. A sample of \(n\) components is selected. The mean number of defective components is 90. Using a normal approximation, estimate the probability that fewer than 100 components are defective.
+
+## Set 5: IB Challenge
+
+41. A manufacturer produces electronic components, each having a probability of \(0.04\) of being defective. A random sample of 2,500 components is selected. Using a normal approximation, find the probability that the number of defective components differs from its expected value by at most 15.
+
+42. A football player scores a penalty with probability \(0.85\). The player takes 500 independent penalties. Using a normal approximation, calculate the probability that the number of successful penalties is at least 435.
+
+43. A company finds that \(60\%\) of its customers prefer product A. A random sample of 1,000 customers is selected. Using a normal approximation, estimate the probability that the number who prefer product A exceeds the number who prefer product B by at least 250.
+
+44. A factory produces items with a probability of \(0.05\) of being defective. A sample of 1,000 items is inspected. Using a normal approximation, estimate the probability that the number of defective items is between 40 and 60. Hence, determine the probability that the number of defective items lies outside this interval.
+
+45. A call centre receives calls according to a Poisson distribution with mean 400 calls per hour. Using a normal approximation, estimate the probability that the number of calls received in a particular hour is more than 420 or fewer than 380.
+
+46. A hospital receives an average of 900 patients per day. Assuming a Poisson distribution, use a normal approximation to estimate the probability that the number of patients received in a day is within \(5\%\) of the mean.
+
+47. A random variable \(X\) follows \(X\sim B(n,0.3)\). Its normal approximation has a standard deviation of 9. Determine the value of \(n\), the mean and the variance of \(X\). Hence, estimate \(P(X\geq 100)\).
+
+48. A company manufactures batteries, each having a probability of \(0.9\) of passing a quality test. A sample of 1,000 batteries is selected. Using a normal approximation, determine the probability that at least 920 batteries pass the test. If the company requires at least 920 batteries to pass, estimate the probability that the batch meets this requirement.
+
+49. A random variable \(X\) follows \(X\sim B(n,p)\). It is known that its normal approximation has mean 160 and variance 64. Determine \(n\) and \(p\). Hence, estimate the probability that \(X\) is between 150 and 175 inclusive.
+
+50. A factory manufactures products with a probability of \(0.08\) of being defective. A shipment contains 3,000 products. The shipment is rejected if more than 270 products are defective. Using a normal approximation, calculate the probability that the shipment is rejected.
+
+### user
+Next
+
+### assistant

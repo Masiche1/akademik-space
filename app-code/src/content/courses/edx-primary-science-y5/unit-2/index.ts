@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "The Human Body: Nutrition, Movement and Systems",
   description:
     "Balanced diet and nutrients, teeth and digestion, skeleton and muscles, circulation, breathing and the nervous system.",
-  lessons: [lesson211, lesson212, lesson213, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson211,
+    lesson212,
+    lesson213,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

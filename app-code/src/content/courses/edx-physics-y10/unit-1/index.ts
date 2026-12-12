@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "eph10-u1",
   code: "1",
   title: "Forces and Motion",
-  description: "Study speed, velocity and acceleration with motion graphs, resultant forces and Newton's laws, weight, stopping distances and terminal velocity, momentum, moments and Hooke's law.",
+  description:
+    "Study speed, velocity and acceleration with motion graphs, resultant forces and Newton's laws, weight, stopping distances and terminal velocity, momentum, moments and Hooke's law.",
   lessons: [lesson11, lesson12, lesson13],
 };

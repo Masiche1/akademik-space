@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "ediasbio-u3",
   code: "3",
   title: "Practical Skills in Biology I",
-  description: "WBI13: planning, measurement, data handling and evaluation for the Unit 1 and Unit 2 biology core practicals.",
+  description:
+    "WBI13: planning, measurement, data handling and evaluation for the Unit 1 and Unit 2 biology core practicals.",
   lessons: [lesson31, lesson32, lesson33],
 };

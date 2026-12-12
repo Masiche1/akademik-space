@@ -311,6 +311,59 @@ export const exam44: Lesson = {
             finalAnswer: "88",
           },
         },
+        {
+          id: "edpm5-u4-x4-q10",
+          difficulty: "challenge",
+          totalMarks: 2,
+          stem: "The table shows the number of tiles in square patterns. How many tiles are there in pattern number 6?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Square patterns",
+                columns: ["Pattern number", "Number of tiles"],
+                rows: [
+                  ["1", "4"],
+                  ["2", "7"],
+                  ["3", "10"],
+                  ["4", "13"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Tiles", answer: 19 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Linear sequences",
+                statement:
+                  "The number of tiles increases by 3 each pattern: 4, 7, 10, 13, ...",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Each pattern adds 3 tiles: pattern n has 3n + 1 tiles.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Pattern 6: 3 × 6 + 1 = 19 tiles.",
+                working: "3 × 6 + 1 = 19",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "19",
+            commonErrors: [
+              "Adding 3 five times from 13 (landing on 28) instead of continuing the pattern correctly.",
+            ],
+          },
+        },
       ],
     },
   ],

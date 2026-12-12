@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  fractionBarFigure,
+  objectGroupsFigure,
+  polygonFigure,
+} from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "edpm1-u2-lesson-2-1",
@@ -33,10 +38,23 @@ export const lesson21: Lesson = {
           {
             heading: "Halves and quarters of shapes",
             body: "A fraction only works when the parts are **equal**. A shape split into 2 equal parts has halves — shade one part to show a half. Split into 4 equal parts and each part is a quarter — shade one part for a quarter, two parts for a half, three parts for three quarters.",
+            figure: fractionBarFigure({
+              parts: 4,
+              shaded: 1,
+              caption: "4 equal parts, 1 shaded = a quarter.",
+            }),
           },
           {
             heading: "Halves and quarters of amounts",
             body: "To find half of an amount, split it into 2 equal groups: half of 12 = 6 because 6 + 6 = 12. To find a quarter, split into 4 equal groups: quarter of 12 = 3 because 3 + 3 + 3 + 3 = 12. Halve twice to get a quarter: half of 12 is 6, half of 6 is 3.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 6, label: "half 1" },
+                { count: 6, label: "half 2" },
+              ],
+              perRow: 10,
+              caption: "Half of 12 = 6: two equal groups of 6.",
+            }),
           },
           {
             heading: "Fractions in real life",
@@ -54,6 +72,16 @@ export const lesson21: Lesson = {
           problem: "Find a quarter of 16.",
           solution:
             "Half of 16 = 8. Half of 8 = 4. So a quarter of 16 = 4. Check: 4 + 4 + 4 + 4 = 16.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 4, label: "quarter 1" },
+              { count: 4, label: "quarter 2" },
+              { count: 4, label: "quarter 3" },
+              { count: 4, label: "quarter 4" },
+            ],
+            perRow: 10,
+            caption: "16 split into 4 equal groups of 4: a quarter of 16 = 4.",
+          }),
         },
       },
       questions: [
@@ -262,6 +290,47 @@ export const lesson21: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm1-u2-frac-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "Look at the bar. It is split into 4 equal parts and 3 parts are shaded. What fraction is shaded?",
+          figure: fractionBarFigure({
+            parts: 4,
+            shaded: 3,
+            caption: "4 equal parts; 3 are shaded.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A quarter" },
+              { id: "b", text: "A half" },
+              { id: "c", text: "Three quarters" },
+              { id: "d", text: "One whole" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction of a shape",
+                statement:
+                  "3 shaded parts out of 4 equal parts = three quarters.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Count shaded parts (3) and total equal parts (4) in the figure.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Three quarters",
+            commonErrors: ["Answering a half — not counting the shaded parts."],
+          },
+        },
       ],
     },
     {
@@ -274,6 +343,20 @@ export const lesson21: Lesson = {
           {
             heading: "2D shapes",
             body: "2D shapes are flat. Learn these names: **circle** (round, no corners), **square** (4 equal sides, 4 corners), **rectangle** (4 sides, opposite sides equal), **triangle** (3 sides), **pentagon** (5 sides), **hexagon** (6 sides). A shape's sides are the edges; its corners are called vertices.",
+            figure: polygonFigure({
+              points: [
+                [0, 0],
+                [4, 0],
+                [2, 3.2],
+              ],
+              labels: ["A", "B", "C"],
+              labelOffsets: [
+                [-0.4, -0.4],
+                [0.4, -0.4],
+                [0, 0.45],
+              ],
+              caption: "A triangle has 3 sides and 3 vertices (corners).",
+            }),
           },
           {
             heading: "3D shapes",
@@ -282,6 +365,42 @@ export const lesson21: Lesson = {
           {
             heading: "Position and direction",
             body: "Use position words to say where things are: **above, below, next to, between, in front of, behind, left, right**. For directions, learn: **forwards, backwards, left, right, clockwise, anticlockwise**. On a grid, describe position as '2 squares right and 1 square up'.",
+            figure: {
+              kind: "labeled",
+              view: { width: 420, height: 300 },
+              shapes: [
+                {
+                  t: "rect",
+                  x: 50,
+                  y: 90,
+                  w: 130,
+                  h: 130,
+                  rx: 8,
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "rect",
+                  x: 250,
+                  y: 60,
+                  w: 90,
+                  h: 170,
+                  rx: 6,
+                  fill: "url(#g-green)",
+                },
+                { t: "circle", cx: 185, cy: 200, r: 20, fill: "url(#g-amber)" },
+              ],
+              labels: [
+                { text: "box", at: [115, 155], anchor: "middle" },
+                { text: "door", at: [295, 145], anchor: "middle" },
+                {
+                  text: "toy — behind the box, left of the door",
+                  at: [185, 245],
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Position words place objects exactly: behind, left of, next to.",
+            },
           },
         ],
         keyFormulas: [
@@ -300,6 +419,36 @@ export const lesson21: Lesson = {
             "A toy is behind the box and to the left of the door. Describe its position.",
           solution:
             "Behind (relative to the box) and left of the door — two position words together give an exact location.",
+          figure: {
+            kind: "labeled",
+            view: { width: 420, height: 300 },
+            shapes: [
+              {
+                t: "rect",
+                x: 50,
+                y: 90,
+                w: 130,
+                h: 130,
+                rx: 8,
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "rect",
+                x: 250,
+                y: 60,
+                w: 90,
+                h: 170,
+                rx: 6,
+                fill: "url(#g-green)",
+              },
+              { t: "circle", cx: 185, cy: 200, r: 20, fill: "url(#g-amber)" },
+            ],
+            labels: [
+              { text: "box", at: [115, 155], anchor: "middle" },
+              { text: "door", at: [295, 145], anchor: "middle" },
+              { text: "toy", at: [185, 245], anchor: "middle" },
+            ],
+          },
         },
       },
       questions: [
@@ -513,6 +662,50 @@ export const lesson21: Lesson = {
             commonErrors: [
               "Saying 'under the book' — the pencil is under the table, not the book.",
             ],
+          },
+        },
+        {
+          id: "edpm1-u2-shape-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What is the name of the shape in the picture?",
+          figure: polygonFigure({
+            points: [
+              [0, 0],
+              [3, 0],
+              [4.6, 2.9],
+              [2.3, 4.6],
+              [-1.6, 2.6],
+            ],
+            caption: "Count the sides.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Triangle" },
+              { id: "b", text: "Square" },
+              { id: "c", text: "Hexagon" },
+              { id: "d", text: "Pentagon" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Pentagon",
+                statement: "A pentagon has 5 straight sides.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the sides in the figure: 5 sides → pentagon.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** Pentagon",
+            commonErrors: ["Answering hexagon — miscounting the sides."],
           },
         },
       ],

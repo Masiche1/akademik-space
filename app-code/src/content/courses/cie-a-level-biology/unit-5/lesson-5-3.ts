@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  cieAlbChloroplastFigure,
+  graphFigure,
+  leafSectionFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson513: Lesson = {
   id: "cial-b-u5-lesson-5-3",
@@ -44,14 +51,55 @@ export const lesson513: Lesson = {
         sections: [
           {
             heading: "Overall equation",
+            figure: cieAlbChloroplastFigure(),
             body: "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂. Occurs in chloroplasts: thylakoid membranes (light reactions) and stroma (Calvin cycle).",
           },
           {
             heading: "Light-dependent reactions",
+            figure: processFigure(
+              [
+                {
+                  title: "Light absorbed by chlorophyll",
+                  subtitle: "in thylakoid membranes",
+                  icon: "zap",
+                },
+                {
+                  title: "Photolysis of water",
+                  subtitle: "releases O₂ + electrons",
+                  icon: "droplets",
+                },
+                {
+                  title: "ATP + NADPH formed",
+                  subtitle: "photophosphorylation + electron flow",
+                  icon: "arrow-right",
+                },
+              ],
+              { layout: "row", caption: "Light-dependent reactions" },
+            ),
             body: "In thylakoid membranes. Chlorophyll absorbs light → energy for photolysis of water (releases O₂). Electrons flow through electron transport chain → produces ATP (photophosphorylation) and NADPH. Products: ATP, NADPH, O₂.",
           },
           {
             heading: "Calvin cycle (light-independent)",
+            figure: processFigure(
+              [
+                {
+                  title: "CO₂ + RuBP",
+                  subtitle: "RuBisCO fixes carbon in stroma",
+                  icon: "leaf",
+                },
+                {
+                  title: "Glycerate-3-phosphate",
+                  subtitle: "reduced by NADPH, using ATP",
+                  icon: "repeat",
+                },
+                {
+                  title: "Glucose formed",
+                  subtitle: "RuBP regenerated",
+                  icon: "check-circle",
+                },
+              ],
+              { layout: "cycle", loop: true, caption: "The Calvin cycle" },
+            ),
             body: "In stroma. CO₂ fixed by RuBisCO onto RuBP → glycerate-3-phosphate → reduced by NADPH → glucose-6-phosphate → glucose. Uses ATP and NADPH from light reactions.",
           },
         ],
@@ -62,6 +110,9 @@ export const lesson513: Lesson = {
           },
         ],
         workedExample: {
+          figure: cieAlbChloroplastFigure(
+            "O₂ comes from water splitting (photolysis), not from CO₂",
+          ),
           problem: "Where does O₂ come from in photosynthesis?",
           solution:
             "Photolysis of water in light-dependent reactions — not from CO₂.",
@@ -242,11 +293,16 @@ export const lesson513: Lesson = {
               {
                 kind: "definition",
                 name: "Chloroplast",
-                statement: "Chloroplasts contain chlorophyll and are the site of photosynthesis.",
+                statement:
+                  "Chloroplasts contain chlorophyll and are the site of photosynthesis.",
               },
             ],
             steps: [
-              { reasoning: "Photosynthesis occurs in chloroplasts.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Photosynthesis occurs in chloroplasts.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Chloroplast",
             commonErrors: ["Confusing chloroplasts with mitochondria."],
@@ -276,7 +332,12 @@ export const lesson513: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Thylakoids contain the photosynthetic pigments and electron transport components.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Thylakoids contain the photosynthetic pigments and electron transport components.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Thylakoid membranes",
             commonErrors: ["Placing light reactions in the stroma."],
@@ -302,11 +363,16 @@ export const lesson513: Lesson = {
               {
                 kind: "definition",
                 name: "Photolysis",
-                statement: "Water is split in light-dependent reactions, releasing oxygen.",
+                statement:
+                  "Water is split in light-dependent reactions, releasing oxygen.",
               },
             ],
             steps: [
-              { reasoning: "Oxygen comes from water, not carbon dioxide.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Oxygen comes from water, not carbon dioxide.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Photolysis of water",
             commonErrors: ["Saying oxygen comes from $CO_2$."],
@@ -332,11 +398,16 @@ export const lesson513: Lesson = {
               {
                 kind: "definition",
                 name: "RuBisCO",
-                statement: "RuBisCO catalyses carbon dioxide fixation onto RuBP.",
+                statement:
+                  "RuBisCO catalyses carbon dioxide fixation onto RuBP.",
               },
             ],
             steps: [
-              { reasoning: "RuBisCO is the $CO_2$-fixing enzyme.", marks: 1, markCode: "B" },
+              {
+                reasoning: "RuBisCO is the $CO_2$-fixing enzyme.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** RuBisCO",
             commonErrors: ["Confusing RuBisCO with digestive enzymes."],
@@ -366,10 +437,17 @@ export const lesson513: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "ATP and NADPH supply energy and reducing power to Calvin cycle.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "ATP and NADPH supply energy and reducing power to Calvin cycle.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** ATP and NADPH",
-            commonErrors: ["Saying glucose is produced directly in light reactions."],
+            commonErrors: [
+              "Saying glucose is produced directly in light reactions.",
+            ],
           },
         },
         {
@@ -381,7 +459,10 @@ export const lesson513: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It produces light directly" },
-              { id: "b", text: "It uses ATP and NADPH produced by light reactions" },
+              {
+                id: "b",
+                text: "It uses ATP and NADPH produced by light reactions",
+              },
               { id: "c", text: "It occurs in thylakoids" },
               { id: "d", text: "It releases oxygen" },
             ],
@@ -392,14 +473,22 @@ export const lesson513: Lesson = {
               {
                 kind: "principle",
                 name: "Calvin cycle dependence",
-                statement: "Calvin cycle requires ATP and NADPH from light-dependent reactions.",
+                statement:
+                  "Calvin cycle requires ATP and NADPH from light-dependent reactions.",
               },
             ],
             steps: [
-              { reasoning: "Light products provide energy and reducing equivalents.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Light products provide energy and reducing equivalents.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Uses ATP and NADPH",
-            commonErrors: ["Thinking Calvin cycle is independent of light reactions."],
+            commonErrors: [
+              "Thinking Calvin cycle is independent of light reactions.",
+            ],
           },
         },
         {
@@ -416,12 +505,21 @@ export const lesson513: Lesson = {
               {
                 kind: "formula",
                 name: "Photosynthesis equation",
-                statement: "Six $CO_2$ molecules are fixed per glucose produced.",
+                statement:
+                  "Six $CO_2$ molecules are fixed per glucose produced.",
               },
             ],
             steps: [
-              { reasoning: "$5 \\times 6 = 30$ $CO_2$ molecules.", marks: 1, markCode: "M" },
-              { reasoning: "Thirty carbon dioxide molecules are required.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$5 \\times 6 = 30$ $CO_2$ molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Thirty carbon dioxide molecules are required.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "30 carbon dioxide molecules",
             commonErrors: ["Using one $CO_2$ per glucose."],
@@ -441,12 +539,21 @@ export const lesson513: Lesson = {
               {
                 kind: "formula",
                 name: "Photolysis",
-                statement: "Two water molecules provide the atoms for one oxygen molecule.",
+                statement:
+                  "Two water molecules provide the atoms for one oxygen molecule.",
               },
             ],
             steps: [
-              { reasoning: "$12 \\div 2 = 6$ oxygen molecules.", marks: 1, markCode: "M" },
-              { reasoning: "Six $O_2$ molecules are released.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$12 \\div 2 = 6$ oxygen molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Six $O_2$ molecules are released.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "6 oxygen molecules",
             commonErrors: ["Answering 12 oxygen molecules."],
@@ -466,12 +573,21 @@ export const lesson513: Lesson = {
               {
                 kind: "formula",
                 name: "Carbon fixation ratio",
-                statement: "Six $CO_2$ molecules are fixed per glucose molecule.",
+                statement:
+                  "Six $CO_2$ molecules are fixed per glucose molecule.",
               },
             ],
             steps: [
-              { reasoning: "$3 \\times 6 = 18$ $CO_2$ molecules.", marks: 1, markCode: "M" },
-              { reasoning: "Eighteen carbon dioxide molecules were fixed.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$3 \\times 6 = 18$ $CO_2$ molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Eighteen carbon dioxide molecules were fixed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "18 carbon dioxide molecules",
             commonErrors: ["Dividing by 6 instead of multiplying."],
@@ -491,12 +607,21 @@ export const lesson513: Lesson = {
               {
                 kind: "formula",
                 name: "Oxygen production",
-                statement: "Six $O_2$ molecules are released per glucose produced.",
+                statement:
+                  "Six $O_2$ molecules are released per glucose produced.",
               },
             ],
             steps: [
-              { reasoning: "$4 \\times 6 = 24$ oxygen molecules.", marks: 1, markCode: "M" },
-              { reasoning: "Twenty-four oxygen molecules are released.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$4 \\times 6 = 24$ oxygen molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Twenty-four oxygen molecules are released.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "24 oxygen molecules",
             commonErrors: ["Using carbon dioxide count instead of oxygen."],
@@ -516,12 +641,21 @@ export const lesson513: Lesson = {
               {
                 kind: "definition",
                 name: "Light reaction products",
-                statement: "ATP and NADPH are the main products transferred to the Calvin cycle.",
+                statement:
+                  "ATP and NADPH are the main products transferred to the Calvin cycle.",
               },
             ],
             steps: [
-              { reasoning: "ATP and NADPH are the two transferred products.", marks: 1, markCode: "M" },
-              { reasoning: "The number is 2 product types.", marks: 1, markCode: "A" },
+              {
+                reasoning: "ATP and NADPH are the two transferred products.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The number is 2 product types.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2 product types",
             commonErrors: ["Counting oxygen as a Calvin cycle substrate."],
@@ -538,15 +672,32 @@ export const lesson513: Lesson = {
               {
                 kind: "principle",
                 name: "Photosynthesis coupling",
-                statement: "Light reactions capture energy as ATP and NADPH, which power carbon fixation in the Calvin cycle.",
+                statement:
+                  "Light reactions capture energy as ATP and NADPH, which power carbon fixation in the Calvin cycle.",
               },
             ],
             steps: [
-              { reasoning: "Light reactions in thylakoids produce ATP, NADPH and oxygen.", marks: 1, markCode: "M" },
-              { reasoning: "The Calvin cycle in stroma uses ATP and NADPH to fix $CO_2$ into carbohydrate.", marks: 1, markCode: "M" },
-              { reasoning: "Together they convert light energy into chemical energy stored in glucose.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Light reactions in thylakoids produce ATP, NADPH and oxygen.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The Calvin cycle in stroma uses ATP and NADPH to fix $CO_2$ into carbohydrate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Together they convert light energy into chemical energy stored in glucose.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Light reactions supply ATP/NADPH for the Calvin cycle to fix $CO_2$ into glucose.",
+            finalAnswer:
+              "Light reactions supply ATP/NADPH for the Calvin cycle to fix $CO_2$ into glucose.",
             commonErrors: ["Treating the two stages as independent."],
           },
         },
@@ -561,14 +712,56 @@ export const lesson513: Lesson = {
         sections: [
           {
             heading: "Leaf adaptations",
+            figure: leafSectionFigure({
+              caption: "Leaf — palisade mesophyll, stomata, vascular bundle",
+            }),
             body: "Broad flat shape maximises light capture. Palisade mesophyll near top — densely packed chloroplasts. Stomata for gas exchange. Veins transport water/minerals and sugars. Thin → short diffusion distance.",
           },
           {
             heading: "Limiting factors",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 50],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 2],
+                    [2, 12],
+                    [4, 24],
+                    [6, 34],
+                    [8, 40],
+                    [10, 42],
+                  ],
+                  color: "#1d4ed8",
+                  label: "light intensity → rate",
+                },
+              ],
+              points: [
+                {
+                  at: [6, 34],
+                  label: "plateau — another factor limiting",
+                  labelOffset: [0, 16],
+                },
+              ],
+              caption:
+                "Rate rises then plateaus when light is no longer limiting",
+            }),
             body: "Light intensity, CO₂ concentration, temperature. At low levels, rate increases with factor; at high levels, another factor becomes limiting (plateau). Temperature optimum ~25-30°C; above → enzymes denature.",
           },
           {
             heading: "Measuring rate",
+            figure: acctTable(
+              ["Method", "What it measures", "Advantage"],
+              [
+                ["Bubble counter", "O₂ production", "Simple, continuous"],
+                ["IRGA", "CO₂ uptake", "Very accurate, fast"],
+                ["Iodine test", "Starch accumulation", "Shows storage product"],
+              ],
+              { caption: "Methods for measuring photosynthesis rate" },
+            ),
             body: "Measure O₂ production, CO₂ uptake, or glucose/starch production. Bubble counter for O₂; IRGA for CO₂; iodine test for starch. Rate plateaus when a factor is limiting.",
           },
         ],
@@ -580,6 +773,35 @@ export const lesson513: Lesson = {
           },
         ],
         workedExample: {
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 50],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 2],
+                  [2, 10],
+                  [4, 20],
+                  [6, 28],
+                  [8, 32],
+                  [10, 33],
+                ],
+                color: "#4d7c0f",
+                label: "rate vs light intensity",
+              },
+            ],
+            points: [
+              {
+                at: [8, 32],
+                label: "CO₂ becomes limiting",
+                labelOffset: [0, -14],
+              },
+            ],
+            caption: "Plateau when another factor is limiting",
+          }),
           problem:
             "Why does photosynthesis rate plateau at high light intensity?",
           solution:
@@ -784,11 +1006,16 @@ export const lesson513: Lesson = {
               {
                 kind: "definition",
                 name: "Limiting factors",
-                statement: "Light intensity, $CO_2$ concentration and temperature are the main limiting factors.",
+                statement:
+                  "Light intensity, $CO_2$ concentration and temperature are the main limiting factors.",
               },
             ],
             steps: [
-              { reasoning: "Soil colour is not a standard limiting factor.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Soil colour is not a standard limiting factor.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Soil colour",
             commonErrors: ["Listing nutrients as direct limiting factors."],
@@ -814,11 +1041,16 @@ export const lesson513: Lesson = {
               {
                 kind: "definition",
                 name: "Leaf adaptation",
-                statement: "A broad flat leaf presents a large surface area to light.",
+                statement:
+                  "A broad flat leaf presents a large surface area to light.",
               },
             ],
             steps: [
-              { reasoning: "Broad leaves capture more light.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Broad leaves capture more light.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Broad flat surface",
             commonErrors: ["Focusing only on thickness."],
@@ -835,7 +1067,10 @@ export const lesson513: Lesson = {
               { id: "a", text: "They store starch" },
               { id: "b", text: "They transport water only" },
               { id: "c", text: "They produce chlorophyll" },
-              { id: "d", text: "They allow carbon dioxide to enter and oxygen to leave" },
+              {
+                id: "d",
+                text: "They allow carbon dioxide to enter and oxygen to leave",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -848,7 +1083,12 @@ export const lesson513: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$CO_2$ enters and $O_2$/water vapour leave through stomata.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "$CO_2$ enters and $O_2$/water vapour leave through stomata.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Gas exchange",
             commonErrors: ["Saying stomata absorb light."],
@@ -862,7 +1102,10 @@ export const lesson513: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Another factor such as $CO_2$ or temperature becomes limiting" },
+              {
+                id: "a",
+                text: "Another factor such as $CO_2$ or temperature becomes limiting",
+              },
               { id: "b", text: "Stomata close permanently" },
               { id: "c", text: "Chlorophyll disappears" },
               { id: "d", text: "Light stops being absorbed" },
@@ -874,11 +1117,16 @@ export const lesson513: Lesson = {
               {
                 kind: "principle",
                 name: "Limiting factor",
-                statement: "When one factor is in excess, another factor limits the rate.",
+                statement:
+                  "When one factor is in excess, another factor limits the rate.",
               },
             ],
             steps: [
-              { reasoning: "$CO_2$ or temperature may limit further increase.", marks: 1, markCode: "B" },
+              {
+                reasoning: "$CO_2$ or temperature may limit further increase.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Another factor becomes limiting",
             commonErrors: ["Thinking light has no effect above a threshold."],
@@ -904,14 +1152,21 @@ export const lesson513: Lesson = {
               {
                 kind: "principle",
                 name: "Temperature effect",
-                statement: "High temperature denatures enzymes involved in photosynthesis.",
+                statement:
+                  "High temperature denatures enzymes involved in photosynthesis.",
               },
             ],
             steps: [
-              { reasoning: "Denaturation reduces enzyme activity and rate.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Denaturation reduces enzyme activity and rate.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Enzymes denature",
-            commonErrors: ["Assuming higher temperature always increases rate."],
+            commonErrors: [
+              "Assuming higher temperature always increases rate.",
+            ],
           },
         },
         {
@@ -924,7 +1179,10 @@ export const lesson513: Lesson = {
             choices: [
               { id: "a", text: "Counting stomata only" },
               { id: "b", text: "Measuring root length only" },
-              { id: "c", text: "Measuring oxygen production or carbon dioxide uptake" },
+              {
+                id: "c",
+                text: "Measuring oxygen production or carbon dioxide uptake",
+              },
               { id: "d", text: "Measuring leaf colour only" },
             ],
             correctChoiceId: "c",
@@ -934,11 +1192,16 @@ export const lesson513: Lesson = {
               {
                 kind: "method",
                 name: "Rate measurement",
-                statement: "Rate can be measured by $O_2$ production, $CO_2$ uptake or carbohydrate production.",
+                statement:
+                  "Rate can be measured by $O_2$ production, $CO_2$ uptake or carbohydrate production.",
               },
             ],
             steps: [
-              { reasoning: "Gas exchange or product formation indicates rate.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Gas exchange or product formation indicates rate.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** $O_2$ production or $CO_2$ uptake",
             commonErrors: ["Measuring only light intensity."],
@@ -949,6 +1212,32 @@ export const lesson513: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "The rate of photosynthesis rises from 10 units min$^{-1}$ to 50 units min$^{-1}$ as light intensity increases before plateauing. Calculate the increase in rate.",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 60],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 2],
+                  [2, 8],
+                  [4, 16],
+                  [6, 25],
+                  [8, 38],
+                  [10, 50],
+                ],
+                color: "#1d4ed8",
+                label: "rate vs light intensity",
+              },
+            ],
+            points: [
+              { at: [10, 50], label: "50 units min⁻¹", labelOffset: [0, -14] },
+              { at: [2, 8], label: "low light", labelOffset: [0, 14] },
+            ],
+            caption: "Rate climbs steeply with light intensity",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 40 }],
@@ -962,11 +1251,21 @@ export const lesson513: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$50-10=40$ units min$^{-1}$.", marks: 1, markCode: "M" },
-              { reasoning: "The rate increased by 40 units min$^{-1}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$50-10=40$ units min$^{-1}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The rate increased by 40 units min$^{-1}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "40 units min$^{-1}$",
-            commonErrors: ["Answering the final rate rather than the increase."],
+            commonErrors: [
+              "Answering the final rate rather than the increase.",
+            ],
           },
         },
         {
@@ -983,7 +1282,8 @@ export const lesson513: Lesson = {
               {
                 kind: "formula",
                 name: "Concentration change",
-                statement: "Increase $=$ final concentration $-$ initial concentration.",
+                statement:
+                  "Increase $=$ final concentration $-$ initial concentration.",
               },
             ],
             steps: [
@@ -1012,8 +1312,16 @@ export const lesson513: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$50-25=25\\ \\text{cm}^2$.", marks: 1, markCode: "M" },
-              { reasoning: "The surface area increases by 25 cm$^2$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$50-25=25\\ \\text{cm}^2$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The surface area increases by 25 cm$^2$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "25 cm$^2$",
             commonErrors: ["Answering 50 instead of the increase."],
@@ -1033,12 +1341,21 @@ export const lesson513: Lesson = {
               {
                 kind: "formula",
                 name: "Rate increase",
-                statement: "Increase $=$ optimum rate $-$ lower-temperature rate.",
+                statement:
+                  "Increase $=$ optimum rate $-$ lower-temperature rate.",
               },
             ],
             steps: [
-              { reasoning: "$30-15=15$ units min$^{-1}$.", marks: 1, markCode: "M" },
-              { reasoning: "The rate increases by 15 units min$^{-1}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$30-15=15$ units min$^{-1}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The rate increases by 15 units min$^{-1}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "15 units min$^{-1}$",
             commonErrors: ["Confusing temperature with rate."],
@@ -1062,8 +1379,16 @@ export const lesson513: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$20 \\times 10 = 200$ units.", marks: 1, markCode: "M" },
-              { reasoning: "The total product formed is 200 units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$20 \\times 10 = 200$ units.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The total product formed is 200 units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "200 units",
             commonErrors: ["Dividing rate by time."],
@@ -1080,16 +1405,101 @@ export const lesson513: Lesson = {
               {
                 kind: "principle",
                 name: "Limiting factor",
-                statement: "The factor in shortest supply limits the overall rate even if other factors are increased.",
+                statement:
+                  "The factor in shortest supply limits the overall rate even if other factors are increased.",
               },
             ],
             steps: [
-              { reasoning: "At low levels, increasing light, $CO_2$ or suitable temperature raises the rate.", marks: 1, markCode: "M" },
-              { reasoning: "Eventually one factor cannot support further increase.", marks: 1, markCode: "M" },
-              { reasoning: "The rate plateaus because another factor, such as $CO_2$ or enzyme activity, becomes limiting.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "At low levels, increasing light, $CO_2$ or suitable temperature raises the rate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Eventually one factor cannot support further increase.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The rate plateaus because another factor, such as $CO_2$ or enzyme activity, becomes limiting.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The scarcest factor limits rate; increasing another factor then produces a plateau.",
+            finalAnswer:
+              "The scarcest factor limits rate; increasing another factor then produces a plateau.",
             commonErrors: ["Thinking all factors must be increased together."],
+          },
+        },
+        {
+          id: "ciealb-u5-photosynthesis-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows the rate of photosynthesis at different light intensities for two carbon dioxide concentrations. Explain the shape of each curve and identify which factor limits the rate at point P.",
+          figure: acctTable(
+            [
+              "Light intensity (arb.)",
+              "Rate at 0.04% CO₂ (units min⁻¹)",
+              "Rate at 0.10% CO₂ (units min⁻¹)",
+            ],
+            [
+              ["1", "5", "6"],
+              ["2", "10", "12"],
+              ["3", "14", "18"],
+              ["4", "16", "24"],
+              ["5", "16", "30"],
+              ["6", "16", "33"],
+            ],
+            {
+              caption:
+                "Rate vs light intensity at two CO₂ levels; point P = light 5, CO₂ 0.04%",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Limiting factors",
+                statement:
+                  "The factor in shortest supply limits the rate; curves plateau when another factor becomes limiting.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Both curves rise steeply at low light — light is the limiting factor there.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The 0.04% CO₂ curve plateaus at 16 units from light intensity 4 — CO₂ is now limiting while light is in excess.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "At point P (light 5, CO₂ 0.04%) the rate is still 16 — CO₂, not light, is limiting.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The 0.10% CO₂ curve keeps rising to ~33 — more CO₂ removes the limitation until a higher light level; confirms CO₂ was the limiting factor at P.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Curves rise while light limits, then plateau when CO₂ limits; at P, CO₂ (0.04%) is the limiting factor.",
+            commonErrors: [
+              "Saying light is limiting at point P.",
+              "Ignoring that the higher-CO₂ curve rises further.",
+            ],
           },
         },
       ],

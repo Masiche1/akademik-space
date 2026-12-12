@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson123: Lesson = {
   id: "cial-m-u2-lesson-2-3",
@@ -43,10 +44,59 @@ export const lesson123: Lesson = {
           {
             heading: "Basic graphs",
             body: "$y = \\sin x$: starts at origin, peaks at $\\frac{\\pi}{2}$, crosses at $\\pi$, trough at $\\frac{3\\pi}{2}$, returns at $2\\pi$. Period $2\\pi$, amplitude 1, range $[-1, 1]$. $y = \\cos x$ is the same shape shifted left $\\frac{\\pi}{2}$ — starts at maximum $(0, 1)$.",
+            figure: graphFigure({
+              x: [0, 6.4],
+              y: [-1.6, 1.6],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "sin", a: 1, b: 1, c: 0 },
+                  label: "$y=\\sin x$",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "cos", a: 1, b: 1, c: 0 },
+                  label: "$y=\\cos x$",
+                },
+              ],
+              caption:
+                "$y=\\sin x$ and $y=\\cos x$: period $2\\pi$, amplitude $1$, range $[-1,1]$.",
+            }),
           },
           {
             heading: "Amplitude and period",
             body: "In $y = a\\sin(bx) + c$: amplitude $= |a|$ (half peak-to-peak), period $= \\frac{2\\pi}{|b|}$, vertical shift $= c$ (range becomes $[c - |a|, c + |a|]$). For $y = 3\\sin(2x) + 1$: amplitude 3, period $\\pi$, range $[-2, 4]$.",
+            figure: graphFigure({
+              x: [0, 6.4],
+              y: [-3, 5.5],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "sin", a: 3, b: 2, c: 1 },
+                  label: "$y=3\\sin(2x)+1$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, -2],
+                    [6.4, -2],
+                  ],
+                  dashed: true,
+                  label: "$y=-2$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 4],
+                    [6.4, 4],
+                  ],
+                  dashed: true,
+                  label: "$y=4$",
+                },
+              ],
+              caption:
+                "Amplitude $3$, period $\\pi$, range $[-2,4]$: the curve oscillates between the dashed lines.",
+            }),
           },
           {
             heading: "Phase shift",
@@ -64,6 +114,36 @@ export const lesson123: Lesson = {
           problem: "State amplitude, period and range of $y = 3\\sin(2x) + 1$.",
           solution:
             "Amplitude $= 3$, period $= \\frac{2\\pi}{2} = \\pi$, range $= [1 - 3, 1 + 3] = [-2, 4]$.",
+          figure: graphFigure({
+            x: [0, 6.4],
+            y: [-3, 5.5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "sin", a: 3, b: 2, c: 1 },
+                label: "$y=3\\sin(2x)+1$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, -2],
+                  [6.4, -2],
+                ],
+                dashed: true,
+                label: "$y=-2$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 4],
+                  [6.4, 4],
+                ],
+                dashed: true,
+                label: "$y=4$",
+              },
+            ],
+            caption: "Max $4$, min $-2$: amplitude $3$, midline $y=1$.",
+          }),
         },
       },
       questions: [
@@ -330,9 +410,7 @@ export const lesson123: Lesson = {
           stem: "Find the period of $y = \\sin(3x)$, giving your answer to 3 significant figures.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "period", answer: 2.09, tolerance: 0.01 },
-            ],
+            parts: [{ label: "period", answer: 2.09, tolerance: 0.01 }],
           },
           markscheme: {
             principles: [
@@ -380,7 +458,8 @@ export const lesson123: Lesson = {
               {
                 kind: "law",
                 name: "Range",
-                statement: "Range of $y = a\\sin x + c$ is $[c - |a|, c + |a|]$.",
+                statement:
+                  "Range of $y = a\\sin x + c$ is $[c - |a|, c + |a|]$.",
               },
             ],
             steps: [
@@ -430,9 +509,10 @@ export const lesson123: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Amplitude 2, period $2\\pi$, range $[-1, 3]$.",
-            commonErrors: ["Using $a = -2$ for amplitude — amplitude is $|a|$."],
+            finalAnswer: "Amplitude 2, period $2\\pi$, range $[-1, 3]$.",
+            commonErrors: [
+              "Using $a = -2$ for amplitude — amplitude is $|a|$.",
+            ],
           },
         },
         {
@@ -455,8 +535,7 @@ export const lesson123: Lesson = {
               {
                 kind: "law",
                 name: "Maximum",
-                statement:
-                  "Max of $a\\sin(bx) + c$ is $c + |a|$.",
+                statement: "Max of $a\\sin(bx) + c$ is $c + |a|$.",
               },
             ],
             steps: [
@@ -508,13 +587,13 @@ export const lesson123: Lesson = {
               {
                 kind: "law",
                 name: "Phase shift",
-                statement:
-                  "$y = \\sin(x + \\alpha)$ shifts left by $\\alpha$.",
+                statement: "$y = \\sin(x + \\alpha)$ shifts left by $\\alpha$.",
               },
             ],
             steps: [
               {
-                reasoning: "Plus inside the argument → shift left $\\frac{\\pi}{6}$.",
+                reasoning:
+                  "Plus inside the argument → shift left $\\frac{\\pi}{6}$.",
                 working: "\\text{left }\\frac{\\pi}{6}",
                 marks: 1,
                 markCode: "M",
@@ -526,7 +605,9 @@ export const lesson123: Lesson = {
               },
             ],
             finalAnswer: "Translation $\\frac{\\pi}{6}$ to the left",
-            commonErrors: ["Shifting right — the 'minus inside' rule reverses sign."],
+            commonErrors: [
+              "Shifting right — the 'minus inside' rule reverses sign.",
+            ],
           },
         },
         {
@@ -572,7 +653,9 @@ export const lesson123: Lesson = {
             ],
             finalAnswer:
               "Amplitude 2, period $2\\pi$, shift right $\\frac{\\pi}{3}$, range $[-1, 3]$.",
-            commonErrors: ["Shifting left for $x - \\frac{\\pi}{3}$ or misplacing the range."],
+            commonErrors: [
+              "Shifting left for $x - \\frac{\\pi}{3}$ or misplacing the range.",
+            ],
           },
         },
         {
@@ -627,7 +710,8 @@ export const lesson123: Lesson = {
               {
                 kind: "law",
                 name: "Max/min",
-                statement: "Max $= c + |a|$, min $= c - |a|$ for $y = a\\sin x + c$.",
+                statement:
+                  "Max $= c + |a|$, min $= c - |a|$ for $y = a\\sin x + c$.",
               },
             ],
             steps: [
@@ -690,7 +774,9 @@ export const lesson123: Lesson = {
               },
             ],
             finalAnswer: "$\\pi$",
-            commonErrors: ["Forgetting to halve — period is $\\pi$, not $2\\pi$."],
+            commonErrors: [
+              "Forgetting to halve — period is $\\pi$, not $2\\pi$.",
+            ],
           },
         },
         {
@@ -755,7 +841,8 @@ export const lesson123: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$\\cos x = \\frac{1}{2}$: $x = \\frac{\\pi}{3}, \\frac{5\\pi}{3}$.",
+                reasoning:
+                  "$\\cos x = \\frac{1}{2}$: $x = \\frac{\\pi}{3}, \\frac{5\\pi}{3}$.",
                 working: "\\frac{\\pi}{3}, \\frac{5\\pi}{3}",
                 marks: 1,
                 markCode: "M",
@@ -789,12 +876,14 @@ export const lesson123: Lesson = {
             },
             {
               label: "c",
-              prompt: "Describe the phase shift of $y = \\sin\\left(x - \\frac{\\pi}{4}\\right)$.",
+              prompt:
+                "Describe the phase shift of $y = \\sin\\left(x - \\frac{\\pi}{4}\\right)$.",
               marks: 2,
             },
             {
               label: "d",
-              prompt: "Write down the maximum and minimum values of $y = 2\\sin x - 3$.",
+              prompt:
+                "Write down the maximum and minimum values of $y = 2\\sin x - 3$.",
               marks: 4,
             },
           ],
@@ -882,6 +971,67 @@ export const lesson123: Lesson = {
               "(a) 2π (b) 3, π, [−1,5] (c) π/4 right (d) max −1, min −5",
           },
         },
+        {
+          id: "cial-m-u2-sg-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows $y = 3\\sin(2x) + 1$ for $0 \\le x \\le 2\\pi$. Write down the coordinates of the maximum point $M$ on the graph.",
+          figure: graphFigure({
+            x: [0, 6.4],
+            y: [-3, 5.5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "sin", a: 3, b: 2, c: 1 },
+                label: "$y=3\\sin(2x)+1$",
+              },
+            ],
+            points: [
+              {
+                at: [0.7854, 4],
+                label: "$M\\left(\\frac{\\pi}{4},4\\right)$",
+                labelOffset: [0.8, 0.4],
+              },
+            ],
+            caption: "Maximum occurs where $\\sin(2x)=1$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "x", answer: 0.7854, tolerance: 0.001 },
+              { label: "y", answer: 4 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Maximum of a sin curve",
+                statement:
+                  "Max value $= c+|a|=4$ when $\\sin(2x)=1$, i.e. $2x=\\frac{\\pi}{2}$, $x=\\frac{\\pi}{4}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read $M$ from the graph: $x=\\frac{\\pi}{4}\\approx0.785$, $y=4$.",
+                working: "M=(\\pi/4,4)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $3\\sin(\\frac{\\pi}{2})+1=4$.",
+                working: "3(1)+1=4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\left(\\frac{\\pi}{4},\\,4\\right)$",
+            commonErrors: [
+              "Reading $x=\\frac{\\pi}{2}$ — must solve $2x=\\frac{\\pi}{2}$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -894,6 +1044,25 @@ export const lesson123: Lesson = {
           {
             heading: "Properties of $y = \\tan x$",
             body: "Tangent has period $\\pi$ (not $2\\pi$), range all reals, and vertical asymptotes at $x = \\frac{\\pi}{2} + k\\pi$. It passes through the origin and is odd-symmetric: $\\tan(-x) = -\\tan x$.",
+            figure: graphFigure({
+              x: [-4, 4],
+              y: [-5, 5],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "tan", a: 1, b: 1, c: 0 },
+                  label: "$y=\\tan x$",
+                },
+              ],
+              asymptotes: [
+                { axis: "x", at: -1.5708 },
+                { axis: "x", at: 1.5708 },
+                { axis: "x", at: -4.7124 },
+                { axis: "x", at: 4.7124 },
+              ],
+              caption:
+                "$y=\\tan x$: period $\\pi$, vertical asymptotes at $x=\\frac{\\pi}{2}+k\\pi$.",
+            }),
           },
           {
             heading: "Transformations",
@@ -915,6 +1084,25 @@ export const lesson123: Lesson = {
           problem: "Find the period and asymptotes of $y = \\tan(2x)$.",
           solution:
             "Period $= \\frac{\\pi}{2}$. Asymptotes where $2x = \\frac{\\pi}{2} + k\\pi$, i.e. $x = \\frac{\\pi}{4} + \\frac{k\\pi}{2}$.",
+          figure: graphFigure({
+            x: [-2.5, 2.5],
+            y: [-5, 5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "tan", a: 1, b: 2, c: 0 },
+                label: "$y=\\tan(2x)$",
+              },
+            ],
+            asymptotes: [
+              { axis: "x", at: -0.7854 },
+              { axis: "x", at: 0.7854 },
+              { axis: "x", at: -2.3562 },
+              { axis: "x", at: 2.3562 },
+            ],
+            caption:
+              "Period $\\frac{\\pi}{2}$; asymptotes at $x=\\pm\\frac{\\pi}{4},\\ \\pm\\frac{3\\pi}{4}$.",
+          }),
         },
       },
       questions: [
@@ -1179,9 +1367,7 @@ export const lesson123: Lesson = {
           stem: "Find the period of $y = \\tan(3x)$, giving your answer to 3 significant figures.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "period", answer: 1.05, tolerance: 0.01 },
-            ],
+            parts: [{ label: "period", answer: 1.05, tolerance: 0.01 }],
           },
           markscheme: {
             principles: [
@@ -1206,7 +1392,9 @@ export const lesson123: Lesson = {
               },
             ],
             finalAnswer: "$\\frac{\\pi}{3} \\approx 1.05$",
-            commonErrors: ["Using $\\frac{2\\pi}{b}$ — that's for sine/cosine."],
+            commonErrors: [
+              "Using $\\frac{2\\pi}{b}$ — that's for sine/cosine.",
+            ],
           },
         },
         {
@@ -1282,9 +1470,7 @@ export const lesson123: Lesson = {
             ],
             finalAnswer:
               "Period $2\\pi$; asymptote $x = \\pi$ in $[0, 2\\pi)$.",
-            commonErrors: [
-              "Forgetting to multiply by 2 when solving for $x$.",
-            ],
+            commonErrors: ["Forgetting to multiply by 2 when solving for $x$."],
           },
         },
         {
@@ -1387,13 +1573,15 @@ export const lesson123: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$x - \\frac{\\pi}{4}$ inside shifts the graph right $\\frac{\\pi}{4}$.",
+                reasoning:
+                  "$x - \\frac{\\pi}{4}$ inside shifts the graph right $\\frac{\\pi}{4}$.",
                 working: "\\frac{\\pi}{4} \\text{ right}",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Asymptotes: $x - \\frac{\\pi}{4} = \\frac{\\pi}{2} + k\\pi$.",
+                reasoning:
+                  "Asymptotes: $x - \\frac{\\pi}{4} = \\frac{\\pi}{2} + k\\pi$.",
                 working: "x - \\frac{\\pi}{4} = \\frac{\\pi}{2} + k\\pi",
                 marks: 1,
                 markCode: "M",
@@ -1412,7 +1600,9 @@ export const lesson123: Lesson = {
             ],
             finalAnswer:
               "Shift right $\\frac{\\pi}{4}$; asymptotes at $x = \\frac{3\\pi}{4} + k\\pi$.",
-            commonErrors: ["Shifting left or keeping asymptotes at $\\frac{\\pi}{2}$."],
+            commonErrors: [
+              "Shifting left or keeping asymptotes at $\\frac{\\pi}{2}$.",
+            ],
           },
         },
         {
@@ -1468,7 +1658,8 @@ export const lesson123: Lesson = {
               {
                 kind: "law",
                 name: "Asymptotes",
-                statement: "$3x = \\frac{\\pi}{2} + k\\pi \\Rightarrow x = \\frac{\\pi}{6} + \\frac{k\\pi}{3}$.",
+                statement:
+                  "$3x = \\frac{\\pi}{2} + k\\pi \\Rightarrow x = \\frac{\\pi}{6} + \\frac{k\\pi}{3}$.",
               },
             ],
             steps: [
@@ -1479,7 +1670,8 @@ export const lesson123: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$x = \\frac{\\pi}{6}, \\frac{\\pi}{2}, \\frac{5\\pi}{6}$.",
+                reasoning:
+                  "$x = \\frac{\\pi}{6}, \\frac{\\pi}{2}, \\frac{5\\pi}{6}$.",
                 working: "\\frac{\\pi}{6}, \\frac{\\pi}{2}, \\frac{5\\pi}{6}",
                 marks: 1,
                 markCode: "M",
@@ -1490,8 +1682,11 @@ export const lesson123: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "$x = \\frac{\\pi}{6}, \\frac{\\pi}{2}, \\frac{5\\pi}{6}$",
-            commonErrors: ["Missing asymptotes or using period $2\\pi$ spacing."],
+            finalAnswer:
+              "$x = \\frac{\\pi}{6}, \\frac{\\pi}{2}, \\frac{5\\pi}{6}$",
+            commonErrors: [
+              "Missing asymptotes or using period $2\\pi$ spacing.",
+            ],
           },
         },
         {
@@ -1514,7 +1709,8 @@ export const lesson123: Lesson = {
               {
                 kind: "definition",
                 name: "Tangent zeros",
-                statement: "$\\tan x = 0$ when $\\sin x = 0$, i.e. $x = k\\pi$.",
+                statement:
+                  "$\\tan x = 0$ when $\\sin x = 0$, i.e. $x = k\\pi$.",
               },
             ],
             steps: [
@@ -1552,7 +1748,8 @@ export const lesson123: Lesson = {
             },
             {
               label: "c",
-              prompt: "Find the period of $y = \\tan\\left(\\frac{x}{3}\\right)$.",
+              prompt:
+                "Find the period of $y = \\tan\\left(\\frac{x}{3}\\right)$.",
               marks: 2,
             },
           ],
@@ -1562,7 +1759,8 @@ export const lesson123: Lesson = {
               {
                 kind: "law",
                 name: "Tangent",
-                statement: "Period $\\frac{\\pi}{|b|}$; solutions repeat every $\\pi$.",
+                statement:
+                  "Period $\\frac{\\pi}{|b|}$; solutions repeat every $\\pi$.",
               },
             ],
             steps: [
@@ -1581,7 +1779,8 @@ export const lesson123: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$\\tan x = -\\sqrt{3}$: $\\frac{2\\pi}{3}, \\frac{5\\pi}{3}$.",
+                reasoning:
+                  "$\\tan x = -\\sqrt{3}$: $\\frac{2\\pi}{3}, \\frac{5\\pi}{3}$.",
                 working: "\\frac{2\\pi}{3}, \\frac{5\\pi}{3}",
                 marks: 1,
                 markCode: "M",
@@ -1643,7 +1842,8 @@ export const lesson123: Lesson = {
               {
                 kind: "law",
                 name: "Tangent",
-                statement: "Period $\\pi$, asymptotes at $\\frac{\\pi}{2} + k\\pi$, range all reals.",
+                statement:
+                  "Period $\\pi$, asymptotes at $\\frac{\\pi}{2} + k\\pi$, range all reals.",
               },
             ],
             steps: [
@@ -1663,7 +1863,8 @@ export const lesson123: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Asymptotes at $x = \\frac{\\pi}{4}, \\frac{3\\pi}{4}$.",
+                reasoning:
+                  "Asymptotes at $x = \\frac{\\pi}{4}, \\frac{3\\pi}{4}$.",
                 working: "\\frac{\\pi}{4},\\frac{3\\pi}{4}",
                 marks: 1,
                 markCode: "M",
@@ -1716,6 +1917,91 @@ export const lesson123: Lesson = {
             ],
             finalAnswer:
               "(a) π (b) π/2, π/4 & 3π/4 (c) 135°,315° (d) unbounded",
+          },
+        },
+        {
+          id: "cial-m-u2-tg-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows $y = \\tan x$ for $-\\pi < x < \\pi$ together with the line $y = 1$. Use the graph to solve $\\tan x = 1$ in this interval.",
+          figure: graphFigure({
+            x: [-3.5, 3.5],
+            y: [-4, 4],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "tan", a: 1, b: 1, c: 0 },
+                label: "$y=\\tan x$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-3.4, 1],
+                  [3.4, 1],
+                ],
+                dashed: true,
+                label: "$y=1$",
+              },
+            ],
+            asymptotes: [
+              { axis: "x", at: -1.5708 },
+              { axis: "x", at: 1.5708 },
+            ],
+            points: [
+              {
+                at: [0.7854, 1],
+                label: "$\\left(\\frac{\\pi}{4},1\\right)$",
+                labelOffset: [0.7, 0.4],
+              },
+              {
+                at: [-2.3562, 1],
+                label: "$\\left(-\\frac{3\\pi}{4},1\\right)$",
+                labelOffset: [-2.4, 0.4],
+              },
+            ],
+            caption: "Intersections of $y=\\tan x$ and $y=1$.",
+          }),
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x_1", answer: 0.7854, tolerance: 0.001 },
+              { label: "x_2", answer: -2.3562, tolerance: 0.001 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Tangent period",
+                statement:
+                  "$\\tan x$ has period $\\pi$, so $\\tan x=1$ repeats every $\\pi$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the two intersections in $(-\\pi,\\pi)$.",
+                working: "x=\\frac{\\pi}{4},\\ x=-\\frac{3\\pi}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Principal value $\\frac{\\pi}{4}$; subtract $\\pi$ for the second.",
+                working: "\\frac{\\pi}{4}-\\pi=-\\frac{3\\pi}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both values verified: $\\tan\\frac{\\pi}{4}=\\tan\\left(-\\frac{3\\pi}{4}\\right)=1$.",
+                working: "\\tan x = 1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x=\\frac{\\pi}{4}$ or $x=-\\frac{3\\pi}{4}$",
+            commonErrors: ["Missing the negative solution in $(-\\pi,0)$."],
           },
         },
       ],

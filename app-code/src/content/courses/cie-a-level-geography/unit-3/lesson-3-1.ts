@@ -246,9 +246,21 @@ export const lesson531: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subsistence agriculture", statement: "Production primarily meets household or local needs." },
+              {
+                kind: "definition",
+                name: "Subsistence agriculture",
+                statement:
+                  "Production primarily meets household or local needs.",
+              },
             ],
-            steps: [{ reasoning: "Subsistence farming focuses on self-sufficiency rather than profit.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Subsistence farming focuses on self-sufficiency rather than profit.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "The farming household and local community.",
           },
         },
@@ -266,11 +278,26 @@ export const lesson531: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Agricultural production", statement: "Total = yield x area; post-harvest loss reduces usable output." },
+              {
+                kind: "skill",
+                name: "Agricultural production",
+                statement:
+                  "Total = yield x area; post-harvest loss reduces usable output.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "4 x 12 = 48 tonnes.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "48 x 0.80 = 38.4 tonnes.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "4 x 12 = 48 tonnes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "48 x 0.80 = 38.4 tonnes.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 48 tonnes; b) 38.4 tonnes",
             commonErrors: ["Subtracting 20 tonnes instead of 20%."],
@@ -293,9 +320,20 @@ export const lesson531: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Commercial agriculture", statement: "Farming oriented toward market income." },
+              {
+                kind: "definition",
+                name: "Commercial agriculture",
+                statement: "Farming oriented toward market income.",
+              },
             ],
-            steps: [{ reasoning: "Commercial farms sell output rather than only feeding households.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Commercial farms sell output rather than only feeding households.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Production for profit.",
           },
         },
@@ -307,15 +345,41 @@ export const lesson531: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Intensive agriculture", statement: "High inputs can raise yields but may degrade soil and water." },
+              {
+                kind: "principle",
+                name: "Intensive agriculture",
+                statement:
+                  "High inputs can raise yields but may degrade soil and water.",
+              },
             ],
             steps: [
-              { reasoning: "Fertilisers and pesticides can pollute water and harm biodiversity.", marks: 1, markCode: "M" },
-              { reasoning: "Irrigation can deplete water and cause salinisation.", marks: 1, markCode: "M" },
-              { reasoning: "Continuous cropping can exhaust soils without management.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion recognises productivity gains alongside environmental costs.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Fertilisers and pesticides can pollute water and harm biodiversity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Irrigation can deplete water and cause salinisation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Continuous cropping can exhaust soils without management.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion recognises productivity gains alongside environmental costs.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Intensive agriculture raises output but can cause pollution, soil degradation and water stress.",
+            finalAnswer:
+              "Intensive agriculture raises output but can cause pollution, soil degradation and water stress.",
             commonErrors: ["Listing only benefits or only costs."],
           },
         },
@@ -336,9 +400,20 @@ export const lesson531: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Green Revolution", statement: "Technology-led increase in crop production." },
+              {
+                kind: "definition",
+                name: "Green Revolution",
+                statement: "Technology-led increase in crop production.",
+              },
             ],
-            steps: [{ reasoning: "HYVs were combined with fertilisers, irrigation and pesticides.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "HYVs were combined with fertilisers, irrigation and pesticides.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "High-yield crop varieties.",
           },
         },
@@ -356,11 +431,26 @@ export const lesson531: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Food availability", statement: "Surplus = supply - demand; percentage = supply / demand x 100." },
+              {
+                kind: "skill",
+                name: "Food availability",
+                statement:
+                  "Surplus = supply - demand; percentage = supply / demand x 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "2000000 - 1600000 = 400000 tonnes.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "2000000 / 1600000 x 100 = 125%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "2000000 - 1600000 = 400000 tonnes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "2000000 / 1600000 x 100 = 125%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 400000 tonnes; b) 125%",
             commonErrors: ["Treating availability as the same as access."],
@@ -374,14 +464,34 @@ export const lesson531: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Food security", statement: "Availability, access, utilisation and stability of food." },
+              {
+                kind: "definition",
+                name: "Food security",
+                statement:
+                  "Availability, access, utilisation and stability of food.",
+              },
             ],
             steps: [
-              { reasoning: "Availability means sufficient food supply exists.", marks: 1, markCode: "M" },
-              { reasoning: "Access means people can obtain food economically and physically.", marks: 1, markCode: "M" },
-              { reasoning: "Utilisation and stability concern nutrition, health and reliable supply over time.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Availability means sufficient food supply exists.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Access means people can obtain food economically and physically.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Utilisation and stability concern nutrition, health and reliable supply over time.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Food security requires availability, access, utilisation and stability.",
+            finalAnswer:
+              "Food security requires availability, access, utilisation and stability.",
             commonErrors: ["Equating food security only with food production."],
           },
         },
@@ -402,9 +512,21 @@ export const lesson531: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Extensive agriculture", statement: "Large areas with relatively low inputs per hectare." },
+              {
+                kind: "definition",
+                name: "Extensive agriculture",
+                statement:
+                  "Large areas with relatively low inputs per hectare.",
+              },
             ],
-            steps: [{ reasoning: "Extensive systems spread limited labour and capital over larger areas.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Extensive systems spread limited labour and capital over larger areas.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Low inputs over large areas.",
           },
         },
@@ -422,14 +544,31 @@ export const lesson531: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Farm profit", statement: "Profit = revenue - costs; percentage = profit / revenue x 100." },
+              {
+                kind: "skill",
+                name: "Farm profit",
+                statement:
+                  "Profit = revenue - costs; percentage = profit / revenue x 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "80000 - 30000 = 50000 USD.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "50000 / 80000 x 100 = 62.5%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "80000 - 30000 = 50000 USD.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "50000 / 80000 x 100 = 62.5%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 50000 USD; b) 62.5%",
-            commonErrors: ["Dividing profit by input costs instead of revenue."],
+            commonErrors: [
+              "Dividing profit by input costs instead of revenue.",
+            ],
           },
         },
         {
@@ -449,9 +588,21 @@ export const lesson531: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Sustainable agriculture", statement: "Practices maintain productivity while protecting soil, water and biodiversity." },
+              {
+                kind: "principle",
+                name: "Sustainable agriculture",
+                statement:
+                  "Practices maintain productivity while protecting soil, water and biodiversity.",
+              },
             ],
-            steps: [{ reasoning: "Crop rotation reduces nutrient depletion and pest buildup.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Crop rotation reduces nutrient depletion and pest buildup.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Crop rotation.",
           },
         },
@@ -463,16 +614,46 @@ export const lesson531: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Green Revolution evaluation", statement: "Assess food gains against environmental, economic and social costs." },
+              {
+                kind: "skill",
+                name: "Green Revolution evaluation",
+                statement:
+                  "Assess food gains against environmental, economic and social costs.",
+              },
             ],
             steps: [
-              { reasoning: "Benefits included higher yields and reduced famine risk.", marks: 1, markCode: "M" },
-              { reasoning: "Costs included pollution, soil depletion and dependence on inputs.", marks: 1, markCode: "M" },
-              { reasoning: "Small farmers may have been excluded by input costs.", marks: 1, markCode: "A" },
-              { reasoning: "Impacts varied by country and farming system.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion weighs production gains against sustainability and equity.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Benefits included higher yields and reduced famine risk.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Costs included pollution, soil depletion and dependence on inputs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Small farmers may have been excluded by input costs.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Impacts varied by country and farming system.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion weighs production gains against sustainability and equity.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The Green Revolution increased food production but created environmental and equity trade-offs.",
+            finalAnswer:
+              "The Green Revolution increased food production but created environmental and equity trade-offs.",
             commonErrors: ["One-sided judgement."],
           },
         },
@@ -484,15 +665,38 @@ export const lesson531: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Climate and food", statement: "Changing temperatures and rainfall affect crop yields and supply stability." },
+              {
+                kind: "principle",
+                name: "Climate and food",
+                statement:
+                  "Changing temperatures and rainfall affect crop yields and supply stability.",
+              },
             ],
             steps: [
-              { reasoning: "Altered rainfall and temperature can reduce crop yields.", marks: 1, markCode: "M" },
-              { reasoning: "More frequent droughts, floods and heatwaves destabilise production.", marks: 1, markCode: "M" },
-              { reasoning: "Rising food prices and supply shocks affect access and stability.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Altered rainfall and temperature can reduce crop yields.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "More frequent droughts, floods and heatwaves destabilise production.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rising food prices and supply shocks affect access and stability.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Climate change reduces yields and increases supply instability, threatening food security.",
-            commonErrors: ["Mentioning only crop damage without food-system impacts."],
+            finalAnswer:
+              "Climate change reduces yields and increases supply instability, threatening food security.",
+            commonErrors: [
+              "Mentioning only crop damage without food-system impacts.",
+            ],
           },
         },
       ],

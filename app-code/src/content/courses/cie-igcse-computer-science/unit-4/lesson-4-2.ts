@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "ciecs-u4-lesson-4-2",
@@ -31,10 +32,25 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Functions",
+            figure: processFigure(
+              [
+                { title: "Call", subtitle: "result = double(5)", icon: "arrow-right" },
+                { title: "Parameter", subtitle: "n is replaced by the argument 5", icon: "code" },
+                { title: "Return", subtitle: "return value sent back to caller", icon: "check-circle" },
+              ],
+              { caption: "Calling a function passes arguments in and returns a value out." },
+            ),
             body: "def name(param): ... return value. Functions must return a value to be useful in expressions. Call them like built-ins: result = double(5). Parameters are placeholders replaced by arguments at call time.",
           },
           {
             heading: "Strings and lists",
+            figure: acctTable(
+              ["Index", "0", "1", "2", "3", "4"],
+              [
+                ["scores", "45", "62", "38", "71", "—"],
+              ],
+              { title: "scores = [45, 62, 38, 71]", caption: "Lists are 0-indexed: scores[0] = 45 and scores[3] = 71." },
+            ),
             body: "Strings: len(s), s.upper(), s.lower(), s[i] for characters, s.split() for words. Lists: len(lst), lst.append(x), lst[i] indexing, lst.sort(), sum(lst). Lists are 0-indexed — lst[0] is first.",
           },
         ],
@@ -48,6 +64,17 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "Write a function that returns the number of vowels in a string.",
+          figure: acctTable(
+            ["Step", "ch", "ch in 'aeiou'?", "count"],
+            [
+              ["1", "a", "yes", "1"],
+              ["2", "p", "no", "1"],
+              ["3", "p", "no", "1"],
+              ["4", "l", "no", "1"],
+              ["5", "e", "yes", "2"],
+            ],
+            { title: "Trace of vowels('apple')", caption: "Each character is tested; count increments on vowels. Function returns 2." },
+          ),
           solution:
             "def vowels(s):\n    count = 0\n    for ch in s.lower():\n        if ch in 'aeiou':\n            count += 1\n    return count",
         },
@@ -229,7 +256,8 @@ export const lesson42: Lesson = {
               {
                 kind: "technique",
                 name: "Function call",
-                statement: "Argument replaces parameter; return gives the result.",
+                statement:
+                  "Argument replaces parameter; return gives the result.",
               },
             ],
             steps: [
@@ -275,7 +303,8 @@ export const lesson42: Lesson = {
                 part: "a",
               },
               {
-                reasoning: "(b) Indexing starts at 0, so the last item is index 3.",
+                reasoning:
+                  "(b) Indexing starts at 0, so the last item is index 3.",
                 marks: 1,
                 markCode: "A",
                 part: "b",
@@ -306,7 +335,8 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Returns True/False correctly with proper indentation.",
+                reasoning:
+                  "Returns True/False correctly with proper indentation.",
                 marks: 1,
                 markCode: "A",
               },
@@ -396,7 +426,8 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Loop through the list; if item > largest: largest = item.",
+                reasoning:
+                  "Loop through the list; if item > largest: largest = item.",
                 marks: 1,
                 markCode: "M",
               },
@@ -406,7 +437,8 @@ export const lesson42: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "def max_list(lst):\n    largest = lst[0]\n    for item in lst:\n        if item > largest:\n            largest = item\n    return largest",
+            finalAnswer:
+              "def max_list(lst):\n    largest = lst[0]\n    for item in lst:\n        if item > largest:\n            largest = item\n    return largest",
           },
         },
         {
@@ -434,7 +466,8 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "split() divides on spaces, returning a list of three strings.",
+                reasoning:
+                  "split() divides on spaces, returning a list of three strings.",
                 marks: 1,
                 markCode: "M",
               },
@@ -469,7 +502,8 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Loop through lst; if item % 2 == 0 append item to result.",
+                reasoning:
+                  "Loop through lst; if item % 2 == 0 append item to result.",
                 marks: 1,
                 markCode: "M",
               },
@@ -479,7 +513,8 @@ export const lesson42: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "def evens_only(lst):\n    result = []\n    for item in lst:\n        if item % 2 == 0:\n            result.append(item)\n    return result",
+            finalAnswer:
+              "def evens_only(lst):\n    result = []\n    for item in lst:\n        if item % 2 == 0:\n            result.append(item)\n    return result",
           },
         },
         {
@@ -507,7 +542,8 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Indexing starts at 0, so the first element is index 0.",
+                reasoning:
+                  "Indexing starts at 0, so the first element is index 0.",
                 marks: 1,
                 markCode: "A",
               },
@@ -534,7 +570,8 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "First element nums[0] = 5; last element nums[3] = 1.",
+                reasoning:
+                  "First element nums[0] = 5; last element nums[3] = 1.",
                 marks: 1,
                 markCode: "M",
               },
@@ -580,6 +617,58 @@ export const lesson42: Lesson = {
               },
             ],
             finalAnswer: "def is_palindrome(s):\n    return s == s[::-1]",
+          },
+        },
+        {
+          id: "ciecs-u4-fn-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the list temps = [18, 22, 15, 30, 19]. (a) What is temps[2]? (b) What is len(temps)? (c) After temps.sort() is called, what is temps[0]?",
+          figure: acctTable(
+            ["Index", "0", "1", "2", "3", "4"],
+            [
+              ["temps", "18", "22", "15", "30", "19"],
+            ],
+            { caption: "temps has 5 elements at indices 0-4." },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 15 },
+              { label: "b", answer: 5 },
+              { label: "c", answer: 15 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "List operations",
+                statement: "Index from 0; len counts elements; sort() orders ascending.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "temps[2] is the third element = 15.",
+                marks: 1,
+                markCode: "A",
+                part: "a",
+              },
+              {
+                reasoning: "len(temps) = 5 elements.",
+                marks: 1,
+                markCode: "A",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "sort() reorders ascending to [15, 18, 19, 22, 30], so temps[0] = 15.",
+                marks: 1,
+                markCode: "A",
+                part: "c",
+              },
+            ],
+            finalAnswer: "(a) 15; (b) 5; (c) 15",
           },
         },
       ],

@@ -73,6 +73,20 @@ export const lesson21: Lesson = {
             "Machine A packs boxes according to $y=18x$ (boxes $y$ after $x$ minutes). Machine B packs $105$ boxes in $7$ minutes at a constant rate. Which machine is faster, and by how much?",
           solution:
             "Machine A: unit rate $18$ boxes per minute. Machine B: $\\frac{105}{7}=15$ boxes per minute. Machine A is faster by $18-15=3$ boxes per minute.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Unit rates",
+                columns: ["Quantity", "Value", "Unit rate"],
+                rows: [
+                  ["Cost", "$\\$12$ for $3$ lb", "$\\$4$/lb"],
+                  ["Speed", "$150$ mi in $2.5$ h", "$60$ mi/h"],
+                ],
+              },
+            ],
+            caption: "Unit rate $= \\frac{\\text{quantity}}{\\text{units}}$.",
+          },
         },
       },
       questions: [
@@ -338,6 +352,105 @@ export const lesson21: Lesson = {
               "In (d) follow through from the faster cyclist identified in (c) only if the rate used is consistent.",
           },
         },
+        {
+          id: "m8-u2-proportional-unit-rate-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table gives prices for different quantities. What is the unit price of the pens?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Unit pricing",
+                columns: ["Item", "Total", "Amount"],
+                rows: [
+                  ["Pencils", "$\\$6$", "$12$"],
+                  ["Pens", "$\\$10$", "$8$"],
+                ],
+              },
+            ],
+            caption: "Unit rate $= \\frac{\\text{cost}}{\\text{quantity}}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Unit price ($)", answer: 1.25 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Unit rate",
+                statement: "$\\frac{\\$10}{8} = \\$1.25$ per pen.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\frac{10}{8} = 1.25$.",
+                working: "\\$1.25",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "\\$1.25",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$1.25$ per pen",
+            commonErrors: ["Dividing quantity by cost."],
+          },
+        },
+        {
+          id: "m8-u2-proportional-unit-rate-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which quantity has the greater unit rate according to the figure?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Unit rates",
+                columns: ["Option", "Rate"],
+                rows: [
+                  ["Juice A: $\\$3$ for $4$ cups", "$0.75$/cup"],
+                  ["Juice B: $\\$5$ for $6$ cups", "$0.83$/cup"],
+                ],
+              },
+            ],
+            caption: "Compare unit rates, not totals.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Juice A" },
+              { id: "b", text: "Juice B" },
+              { id: "c", text: "They are equal" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Comparing unit rates",
+                statement: "Larger unit rate means higher cost per unit.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$0.83 > 0.75$, so Juice B has the greater unit rate.",
+                working: "0.83 > 0.75",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Juice B",
+            commonErrors: ["Comparing total prices instead of unit rates."],
+          },
+        },
       ],
     },
     {
@@ -372,6 +485,20 @@ export const lesson21: Lesson = {
             "Write the equation of the line through $(1,5)$ and $(3,11)$.",
           solution:
             "Slope: $m=\\frac{11-5}{3-1}=\\frac{6}{2}=3$. Substitute $(1,5)$: $5=3(1)+b$, so $b=2$. The equation is $y=3x+2$. Check with $(3,11)$: $3(3)+2=11$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Slope triangles",
+                columns: ["Triangle", "Rise", "Run", "Ratio"],
+                rows: [
+                  ["Small", "$3$", "$4$", "$\\frac{3}{4}$"],
+                  ["Large", "$6$", "$8$", "$\\frac{6}{8} = \\frac{3}{4}$"],
+                ],
+              },
+            ],
+            caption: "Similar triangles give the same slope.",
+          },
         },
       },
       questions: [
@@ -622,6 +749,110 @@ export const lesson21: Lesson = {
             ],
             examinerNote:
               "In (b) accept AA similarity or a statement that the triangles are scaled copies of each other.",
+          },
+        },
+        {
+          id: "m8-u2-slope-similar-triangles-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows slope triangles on a line. What is the slope?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Slope triangle",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Rise", "$6$"],
+                  ["Run", "$8$"],
+                  ["Slope", "$\\frac{6}{8} = \\frac{3}{4}$"],
+                ],
+              },
+            ],
+            caption: "Slope $= \\frac{\\text{rise}}{\\text{run}}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Slope", answer: 0.75 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Slope",
+                statement: "$m = \\frac{\\text{rise}}{\\text{run}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$m = \\frac{6}{8} = \\frac{3}{4} = 0.75$.",
+                working: "$0.75$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "$0.75$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$m = \\frac{3}{4}$",
+            commonErrors: ["Inverting rise and run."],
+          },
+        },
+        {
+          id: "m8-u2-slope-similar-triangles-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Why do different slope triangles on the same line give the same slope?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Similar triangles",
+                columns: ["Triangle", "Scale factor"],
+                rows: [
+                  ["Triangle 1", "$1$"],
+                  ["Triangle 2", "$2$"],
+                ],
+              },
+            ],
+            caption:
+              "The triangles are similar, so $\\frac{\\text{rise}}{\\text{run}}$ is constant.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The triangles are similar" },
+              { id: "b", text: "The line is straight" },
+              { id: "c", text: "Rise always equals run" },
+              { id: "d", text: "The axes are perpendicular" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Slope invariance",
+                statement:
+                  "Slope triangles on a line are similar, so their ratios match.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Similarity keeps $\\frac{\\text{rise}}{\\text{run}}$ constant.",
+                working: "similar",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** The triangles are similar",
+            commonErrors: [
+              "Saying it is just because the arithmetic happens to match.",
+            ],
           },
         },
       ],

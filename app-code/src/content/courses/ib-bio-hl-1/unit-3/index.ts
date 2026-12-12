@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "biohl-u3",
   code: "3",
   title: "Genetics and Biotechnology",
-  description: "Additional higher level detail of chromosome behaviour in meiosis, non-Mendelian inheritance, population genetics and DNA technology including PCR, gel electrophoresis and genetic modification.",
+  description:
+    "Additional higher level detail of chromosome behaviour in meiosis, non-Mendelian inheritance, population genetics and DNA technology including PCR, gel electrophoresis and genetic modification.",
   lessons: [lesson31, lesson32, lesson33],
 };

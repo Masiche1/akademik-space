@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, earthLayersFigure, magnetFigure, particleFigure, plantFigure, volcanoFigure } from "../figures.ts";
 
 export const lesson92: Lesson = {
   id: "s7-u9-lesson-9-2",
@@ -58,10 +59,12 @@ export const lesson92: Lesson = {
           {
             heading: "Layers of Earth",
             body: "Earth has distinct layers:\n\n- **Crust**: thin outermost layer (5-70 km); continental (thick, granite) and oceanic (thin, basalt).\n- **Mantle**: thick layer (~2,900 km) of hot, semi-solid rock; convects like thick syrup.\n- **Outer core**: liquid iron and nickel (~2,200 km thick); generates Earth's magnetic field through convection.\n- **Inner core**: solid iron and nickel (~1,200 km radius); extremely hot (~5,500°C) but solid due to pressure.",
+            figure: particleFigure("liquid", { caption: "Layers of Earth" }),
           },
           {
             heading: "How we know",
             body: "Scientists study Earth's interior using **seismic waves** from earthquakes. These waves travel at different speeds through different materials, revealing the layered structure. Drilling and volcanoes also provide samples.",
+            figure: volcanoFigure({ caption: "How we know" }),
           },
         ],
         keyFormulas: [
@@ -79,6 +82,7 @@ export const lesson92: Lesson = {
           problem: "Which layer generates Earth's magnetic field?",
           solution:
             "The outer core — liquid iron and nickel convect, generating the magnetic field.",
+          figure: magnetFigure("attract", { caption: "Which layer generates Earth's magnetic field?" }),
         },
       },
       questions: [
@@ -269,10 +273,12 @@ export const lesson92: Lesson = {
           {
             heading: "Types of boundaries",
             body: "Tectonic plates interact at boundaries:\n\n- **Convergent**: plates collide → mountains (Himalayas), volcanoes, deep-sea trenches, earthquakes.\n- **Divergent**: plates move apart → mid-ocean ridges, rift valleys, new crust.\n- **Transform**: plates slide past each other → earthquakes (San Andreas Fault).",
+            figure: acctTable(["Key point"], [["Convergent: plates collide → mountains (Himalayas), volcanoes, deep-sea trenche…"],["Divergent: plates move apart → mid-ocean ridges, rift valleys, new crust."],["Transform: plates slide past each other → earthquakes (San Andreas Fault)."]], { caption: "Types of boundaries" }),
           },
           {
             heading: "Evidence for plate tectonics",
             body: "- **Continental drift**: continents fit together like puzzle pieces.\n- **Fossils**: same species found on separated continents.\n- **Mountain ranges**: align across oceans.\n- **Seafloor spreading**: new crust forms at mid-ocean ridges.\n- **Earthquake and volcano patterns**: follow plate boundaries.",
+            figure: earthLayersFigure({ boundary: true, caption: "Evidence for plate tectonics" }),
           },
         ],
         keyFormulas: [
@@ -291,6 +297,7 @@ export const lesson92: Lesson = {
             "The Himalayas are still growing. What type of boundary causes this?",
           solution:
             "Convergent boundary — the Indian plate collides with the Eurasian plate, pushing up the Himalayas.",
+          figure: plantFigure({ caption: "The Himalayas are still growing. What type of boundary causes this?" }),
         },
       },
       questions: [
@@ -490,10 +497,12 @@ export const lesson92: Lesson = {
           {
             heading: "Volcano formation",
             body: "Volcanoes form where magma rises to the surface:\n\n- **Subduction zones**: one plate slides under another, melting rock → magma → volcanoes (e.g., Ring of Fire).\n- **Hot spots**: plumes of hot mantle material rise through the crust (e.g., Hawaii).\n- **Divergent boundaries**: magma rises at mid-ocean ridges.\n\nTypes: **shield** (broad, gentle slopes — basalt), **composite/stratovolcano** (steep, layered — andesite), **cinder cone** (small, steep — ash).",
+            figure: earthLayersFigure({ boundary: true, caption: "Volcano formation" }),
           },
           {
             heading: "Earthquakes and measurement",
             body: "Earthquakes are measured by:\n\n- **Magnitude**: energy released (Richter scale; each whole number = 10× more energy).\n- **Intensity**: shaking felt at a location (Mercalli scale).\n\nSeismic waves: **P-waves** (primary, fastest, compressional), **S-waves** (secondary, slower, shear), **surface waves** (slowest, most destructive).",
+            figure: acctTable(["Key point"], [["Magnitude: energy released (Richter scale; each whole number = 10× more energy)."],["Intensity: shaking felt at a location (Mercalli scale)."]], { caption: "Earthquakes and measurement" }),
           },
         ],
         keyFormulas: [
@@ -515,6 +524,7 @@ export const lesson92: Lesson = {
           problem: "Why does the Ring of Fire have many volcanoes?",
           solution:
             "It's located at subduction zones where oceanic plates slide under continental plates, melting rock and creating magma.",
+          figure: volcanoFigure({ caption: "Why does the Ring of Fire have many volcanoes?" }),
         },
       },
       questions: [
@@ -706,6 +716,43 @@ export const lesson92: Lesson = {
             finalAnswer:
               "(a) P=compressional, S=shear (b) P first, faster (c) Most shaking (d) Tsunami, landslide, fire.",
             commonErrors: ["Saying S-waves arrive first."],
+          },
+        },
+        {
+          id: "s7-u9-volcano-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Plate Tectonics and Earth's Interior — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

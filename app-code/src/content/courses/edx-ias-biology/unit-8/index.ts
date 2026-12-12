@@ -8,6 +8,7 @@ export const unit8: Unit = {
   code: "8",
   number: 8,
   title: "Pathogens, Transmission and Antibiotics",
-  description: "Pathogens, Transmission and Antibiotics; The Immune Response; Vaccination and Disease Control.",
+  description:
+    "Pathogens, Transmission and Antibiotics; The Immune Response; Vaccination and Disease Control.",
   lessons: [lesson81, lesson82, lesson83],
 };

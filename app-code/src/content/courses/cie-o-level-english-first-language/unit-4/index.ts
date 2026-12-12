@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "cie-ol-fl-unit-4",
   code: "4",
   title: "Non-Fiction and Media Texts",
-  description: "Non-fiction genres, life writing, speeches, articles, media analysis, literacy, argument evaluation and essay writing.",
+  description:
+    "Non-fiction genres, life writing, speeches, articles, media analysis, literacy, argument evaluation and essay writing.",
   lessons: [lesson141, lesson142, lesson143],
 };

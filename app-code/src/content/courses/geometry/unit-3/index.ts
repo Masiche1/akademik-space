@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "geo-u3",
   code: "3",
   title: "Transformations and Similarity",
-  description: "Explore coordinate rules for rigid motions, compositions and symmetry, dilations and similarity scale effects, and triangle similarity criteria and proportionality theorems through precise diagram-based reasoning.",
+  description:
+    "Explore coordinate rules for rigid motions, compositions and symmetry, dilations and similarity scale effects, and triangle similarity criteria and proportionality theorems through precise diagram-based reasoning.",
   lessons: [lesson31, lesson32, lesson33],
 };

@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Phonics and Early Reading",
   description:
     "Letter sounds, blending and segmenting CVC words, digraphs, tricky words, initial sounds, rhyming and reading simple sentences.",
-  lessons: [lesson11, lesson12, lesson13, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson11,
+    lesson12,
+    lesson13,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

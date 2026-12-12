@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Seasons, Plants and Everyday Science",
   description:
     "The four seasons, weather, Earth and space, plant growth, keeping healthy and simple machines.",
-  lessons: [lesson121, lesson122, lesson123, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson121,
+    lesson122,
+    lesson123,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

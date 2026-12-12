@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "ess12-u2",
   code: "2",
   title: "Space Science and Earth's Place",
-  description: "Explore Earth's place in the solar system, celestial motion and space exploration.",
+  description:
+    "Explore Earth's place in the solar system, celestial motion and space exploration.",
   lessons: [lesson21, lesson22, lesson23],
 };

@@ -8,6 +8,7 @@ export const unit7: Unit = {
   id: "spk-u7",
   code: "7",
   title: "Our Bodies and Senses",
-  description: "Explore the human body: body parts, what they do, and how our senses help us explore.",
+  description:
+    "Explore the human body: body parts, what they do, and how our senses help us explore.",
   lessons: [lesson71, lesson72, lesson73, lesson74],
 };

@@ -37,7 +37,8 @@ export const lesson12: Lesson = {
         ],
         workedExample: {
           problem: "Is a single record-hot summer proof of climate change?",
-          solution: "No — weather is variable. Climate change is shown by long-term trends over decades, not single events.",
+          solution:
+            "No — weather is variable. Climate change is shown by long-term trends over decades, not single events.",
         },
       },
       questions: [
@@ -47,47 +48,46 @@ export const lesson12: Lesson = {
           totalMarks: 1,
           stem: "Climate refers to ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "today's weather"
-                    },
-                    {
-                              "id": "b",
-                              "text": "long-term atmospheric patterns"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a single storm"
-                    },
-                    {
-                              "id": "d",
-                              "text": "hourly temperature"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "today's weather",
+              },
+              {
+                id: "b",
+                text: "long-term atmospheric patterns",
+              },
+              {
+                id: "c",
+                text: "a single storm",
+              },
+              {
+                id: "d",
+                text: "hourly temperature",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Climate",
-                              "statement": "Long-term average patterns."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Climate is long-term average weather patterns over decades or more.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** long-term atmospheric patterns",
-          "commonErrors": [
-                    "Confusing with weather."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Climate",
+                statement: "Long-term average patterns.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Climate is long-term average weather patterns over decades or more.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** long-term atmospheric patterns",
+            commonErrors: ["Confusing with weather."],
+          },
         },
         {
           id: "ess12-u1-weather-climate-q2",
@@ -95,47 +95,46 @@ export const lesson12: Lesson = {
           totalMarks: 1,
           stem: "Which gas is the main driver of enhanced greenhouse effect from human activity?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "oxygen"
-                    },
-                    {
-                              "id": "b",
-                              "text": "nitrogen"
-                    },
-                    {
-                              "id": "c",
-                              "text": "carbon dioxide"
-                    },
-                    {
-                              "id": "d",
-                              "text": "hydrogen"
-                    }
-          ],
-          "correctChoiceId": "c"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "oxygen",
+              },
+              {
+                id: "b",
+                text: "nitrogen",
+              },
+              {
+                id: "c",
+                text: "carbon dioxide",
+              },
+              {
+                id: "d",
+                text: "hydrogen",
+              },
+            ],
+            correctChoiceId: "c",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "CO2",
-                              "statement": "Main anthropogenic greenhouse gas."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "CO2 from fossil fuel burning is the primary human-caused greenhouse gas.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(c)** carbon dioxide",
-          "commonErrors": [
-                    "Choosing a non-greenhouse gas."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "CO2",
+                statement: "Main anthropogenic greenhouse gas.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "CO2 from fossil fuel burning is the primary human-caused greenhouse gas.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** carbon dioxide",
+            commonErrors: ["Choosing a non-greenhouse gas."],
+          },
         },
         {
           id: "ess12-u1-weather-climate-q3",
@@ -143,34 +142,32 @@ export const lesson12: Lesson = {
           totalMarks: 1,
           stem: "Climate change evidence requires trends over how many years minimum? (decades)",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Years",
-                              "answer": 30
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Years",
+                answer: 30,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Trend",
-                              "statement": "Decades of data needed."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "30 years (WMO standard for climate normals).",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$30$",
-          "commonErrors": [
-                    "Saying 1-5 years."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Trend",
+                statement: "Decades of data needed.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "30 years (WMO standard for climate normals).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$30$",
+            commonErrors: ["Saying 1-5 years."],
+          },
         },
         {
           id: "ess12-u1-weather-climate-q4",
@@ -178,38 +175,37 @@ export const lesson12: Lesson = {
           totalMarks: 2,
           stem: "Distinguish weather from climate and explain why a single cold winter doesn't disprove global warming.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Weather",
-                              "statement": "Short-term variability."
-                    },
-                    {
-                              "kind": "definition",
-                              "name": "Climate",
-                              "statement": "Long-term trend."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Weather is day-to-day conditions (variable); climate is long-term averages. One cold winter is weather variability — climate trends are measured over decades. A single cold event doesn't reverse the multi-decade warming trend.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Correctly distinguishes and explains.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Weather ≠ climate; trend is long-term.**",
-          "commonErrors": [
-                    "Treating weather as climate."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Weather",
+                statement: "Short-term variability.",
+              },
+              {
+                kind: "definition",
+                name: "Climate",
+                statement: "Long-term trend.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Weather is day-to-day conditions (variable); climate is long-term averages. One cold winter is weather variability — climate trends are measured over decades. A single cold event doesn't reverse the multi-decade warming trend.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correctly distinguishes and explains.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Weather ≠ climate; trend is long-term.**",
+            commonErrors: ["Treating weather as climate."],
+          },
         },
       ],
     },

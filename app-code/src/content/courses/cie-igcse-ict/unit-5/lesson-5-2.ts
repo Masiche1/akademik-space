@@ -368,9 +368,17 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Identify entities/attributes.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Identify entities/attributes.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choose primary keys.", marks: 1, markCode: "M" },
-              { reasoning: "Define relationships/FKs.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Define relationships/FKs.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Normalise/justified.", marks: 1, markCode: "A" },
             ],
             finalAnswer:
@@ -800,7 +808,10 @@ export const lesson52: Lesson = {
             choices: [
               { id: "a", text: "Fields may contain lists of values" },
               { id: "b", text: "No primary key is needed" },
-              { id: "c", text: "Non-key fields depend only on the primary key" },
+              {
+                id: "c",
+                text: "Non-key fields depend only on the primary key",
+              },
               { id: "d", text: "Duplicate data is allowed" },
             ],
             correctChoiceId: "c",
@@ -829,7 +840,11 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Benefits of normalising.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Benefits of normalising.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Costs/irrelevance.", marks: 1, markCode: "M" },
               { reasoning: "Evidence.", marks: 1, markCode: "A" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },

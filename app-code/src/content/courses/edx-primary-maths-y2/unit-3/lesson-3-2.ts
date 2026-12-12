@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure } from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "edpm2-u3-lesson-3-2",
@@ -43,6 +44,10 @@ export const lesson32: Lesson = {
           {
             heading: "The clock face",
             body: "The clock has 12 numbers. The **minute hand** (long) shows minutes; the **hour hand** (short) shows hours. Minute hand on 12 = o'clock. On 3 = quarter past. On 6 = half past. On 9 = quarter to the next hour.",
+            figure: clockFigure(4, 15, {
+              caption:
+                "Minute hand on 3 and hour hand just past 4 → quarter past 4.",
+            }),
           },
           {
             heading: "Quarter past and quarter to",
@@ -69,6 +74,9 @@ export const lesson32: Lesson = {
             "The minute hand points to 9 and the hour hand is nearly at 6. What time is it?",
           solution:
             "Minute hand on 9 = quarter to. Hour hand nearly at 6 → quarter to 6 (5:45).",
+          figure: clockFigure(5, 45, {
+            caption: "The hour hand is nearly at 6 because it is 5:45.",
+          }),
         },
       },
       questions: [
@@ -265,6 +273,83 @@ export const lesson32: Lesson = {
             commonErrors: ["Adding 1:30 to 6:30 incorrectly."],
           },
         },
+        {
+          id: "edpm2-u3-time-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What time does the clock show?",
+          figure: clockFigure(7, 30, {
+            caption: "Read the minute hand first, then the hour hand.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Half past 7" },
+              { id: "b", text: "Quarter past 7" },
+              { id: "c", text: "7 o'clock" },
+              { id: "d", text: "Half past 6" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Half past",
+                statement: "Minute hand on 6 = 30 minutes after the hour.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand on 6, hour hand between 7 and 8 → half past 7.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Half past 7",
+            commonErrors: [
+              "Reading the hour as 6 — the hour hand has moved past 7.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u3-time-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "What time does the clock show? Give your answer in words.",
+          figure: clockFigure(2, 45, {
+            caption: "The minute hand is on 9.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Quarter to",
+                statement:
+                  "Minute hand on 9 = 15 minutes before the next hour.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand on 9 → quarter to; hour hand nearly at 3 → quarter to 3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: quarter to 3 (2:45).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Quarter to 3",
+            commonErrors: [
+              "Saying quarter to 2 — the hour hand shows the NEXT hour.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -297,6 +382,16 @@ export const lesson32: Lesson = {
         workedExample: {
           problem: "You pay £5 for a £3.50 toy. What change do you get?",
           solution: "£5.00 − £3.50 = £1.50. Check: £3.50 + £1.50 = £5.00.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Paid", "Price", "Change"],
+                rows: [["£5.00", "£3.50", "$£5.00 - £3.50 = £1.50$"]],
+              },
+            ],
+            caption: "Change = paid − price.",
+          },
         },
       },
       questions: [
@@ -480,6 +575,93 @@ export const lesson32: Lesson = {
             finalAnswer: "£3.50; £1.00; yes (£9 < £10)",
             commonErrors: [
               "Using change £3.50 + sweets instead of subtracting for part (b).",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u3-money-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows coins that make an amount. Which amount do they make?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Coin", "How many"],
+                rows: [
+                  ["20p", "1"],
+                  ["10p", "1"],
+                  ["5p", "2"],
+                  ["Total", "$20 + 10 + 5 + 5$"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "Add up all the coins.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "35p" },
+              { id: "b", text: "40p" },
+              { id: "c", text: "30p" },
+              { id: "d", text: "25p" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Making amounts",
+                statement: "20 + 10 + 5 + 5 = 40p.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "20 + 10 = 30, + 5 + 5 = 40p.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 40p",
+            commonErrors: ["Forgetting one of the 5p coins."],
+          },
+        },
+        {
+          id: "edpm2-u3-money-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows what Sam paid and the price of his drink. How much change should he get?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Paid", "Price", "Change"],
+                rows: [["£1.00", "60p", "$£1.00 - 60p$"]],
+              },
+            ],
+            caption: "£1 = 100p. Find 100 − 60.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Change", answer: 40, tolerance: 0, unit: "p" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Change",
+                statement: "100p − 60p = 40p.",
+              },
+            ],
+            steps: [
+              { reasoning: "Convert £1 to 100p.", marks: 1, markCode: "M" },
+              { reasoning: "100 − 60 = 40p change.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "40p",
+            commonErrors: [
+              "Answering 60p — giving the price instead of the change.",
             ],
           },
         },

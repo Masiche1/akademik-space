@@ -381,7 +381,10 @@ export const lesson162: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Words like 'we' and 'us' that include the reader" },
+              {
+                id: "a",
+                text: "Words like 'we' and 'us' that include the reader",
+              },
               { id: "b", text: "Words that describe objects" },
               { id: "c", text: "Names of famous people" },
               { id: "d", text: "Numbers and statistics" },
@@ -404,8 +407,11 @@ export const lesson162: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** Words like 'we' and 'us' that include the reader",
-            commonErrors: ["Thinking pronouns are just grammar, not persuasion."],
+            finalAnswer:
+              "**(a)** Words like 'we' and 'us' that include the reader",
+            commonErrors: [
+              "Thinking pronouns are just grammar, not persuasion.",
+            ],
           },
         },
         {
@@ -439,7 +445,8 @@ export const lesson162: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Emotive words plus 'Sign the petition' direct the reader.",
+                reasoning:
+                  "Emotive words plus 'Sign the petition' direct the reader.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -483,7 +490,9 @@ export const lesson162: Lesson = {
             ],
             finalAnswer:
               "Emotive words provoke sympathy and urgency, pushing the reader to sign.",
-            commonErrors: ["Identifying words without explaining their emotional pull."],
+            commonErrors: [
+              "Identifying words without explaining their emotional pull.",
+            ],
           },
         },
         {
@@ -513,19 +522,23 @@ export const lesson162: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "It forces the reader to reconsider 'luxury' vs 'necessity'.",
+                reasoning:
+                  "It forces the reader to reconsider 'luxury' vs 'necessity'.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "This strengthens the persuasive case for cycle lanes.",
+                reasoning:
+                  "This strengthens the persuasive case for cycle lanes.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer:
               "The contrast challenges assumptions and strengthens the argument for safer lanes.",
-            commonErrors: ["Calling it a question when it is a contrast — still persuasive."],
+            commonErrors: [
+              "Calling it a question when it is a contrast — still persuasive.",
+            ],
           },
         },
         {
@@ -555,12 +568,14 @@ export const lesson162: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "'It's yours', 'what you've been missing' are value judgements.",
+                reasoning:
+                  "'It's yours', 'what you've been missing' are value judgements.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "The poster is one-sided by design — it promotes an event.",
+                reasoning:
+                  "The poster is one-sided by design — it promotes an event.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -572,7 +587,9 @@ export const lesson162: Lesson = {
             ],
             finalAnswer:
               "It mixes a statistic with promotional opinion; one-sided because it aims to persuade, not inform neutrally.",
-            commonErrors: ["Calling everything 'fact' or everything 'opinion'."],
+            commonErrors: [
+              "Calling everything 'fact' or everything 'opinion'.",
+            ],
           },
         },
         {
@@ -584,7 +601,10 @@ export const lesson162: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A neutral report" },
-              { id: "b", text: "A one-sided presentation favouring one viewpoint" },
+              {
+                id: "b",
+                text: "A one-sided presentation favouring one viewpoint",
+              },
               { id: "c", text: "A list of statistics" },
               { id: "d", text: "A balanced argument" },
             ],
@@ -606,7 +626,8 @@ export const lesson162: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(b)** A one-sided presentation favouring one viewpoint",
+            finalAnswer:
+              "**(b)** A one-sided presentation favouring one viewpoint",
             commonErrors: ["Confusing bias with balance."],
           },
         },
@@ -620,7 +641,10 @@ export const lesson162: Lesson = {
             choices: [
               { id: "a", text: "'The meeting is on Tuesday'" },
               { id: "b", text: "'We want changes'" },
-              { id: "c", text: "'We want fair pay, safe conditions and dignity at work'" },
+              {
+                id: "c",
+                text: "'We want fair pay, safe conditions and dignity at work'",
+              },
               { id: "d", text: "'Please read the document carefully'" },
             ],
             correctChoiceId: "c",
@@ -641,7 +665,8 @@ export const lesson162: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(c)** 'We want fair pay, safe conditions and dignity at work'",
+            finalAnswer:
+              "**(c)** 'We want fair pay, safe conditions and dignity at work'",
             commonErrors: ["Choosing a single item or unrelated sentence."],
           },
         },
@@ -667,7 +692,8 @@ export const lesson162: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Any two of statistics, emotive language, contrast, inclusive 'our'.",
+                reasoning:
+                  "Any two of statistics, emotive language, contrast, inclusive 'our'.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -677,7 +703,8 @@ export const lesson162: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "Statistics ('nine out of ten') and emotive language ('healthier, happier').",
+            finalAnswer:
+              "Statistics ('nine out of ten') and emotive language ('healthier, happier').",
             commonErrors: ["Naming techniques not present in the extract."],
           },
         },
@@ -715,7 +742,9 @@ export const lesson162: Lesson = {
             ],
             finalAnswer:
               "Direct address makes the reader feel personally responsible, increasing persuasive pressure.",
-            commonErrors: ["Defining direct address without explaining its effect."],
+            commonErrors: [
+              "Defining direct address without explaining its effect.",
+            ],
           },
         },
         {
@@ -729,9 +758,21 @@ export const lesson162: Lesson = {
             text: "Don't let them take our library. Every week, thousands of residents borrow books, use the computers, and attend free events. The council wants to close it and sell the building. We can't let that happen — not while our children still need a safe place to learn and our elderly still need warmth and company. Join us at the public meeting on Thursday. Together, we can save it.",
           },
           parts: [
-            { label: "a", prompt: "State the leaflet's purpose and audience.", marks: 2 },
-            { label: "b", prompt: "Identify two persuasive techniques used.", marks: 2 },
-            { label: "c", prompt: "Explain the effect of 'Together, we can save it'.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State the leaflet's purpose and audience.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Identify two persuasive techniques used.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain the effect of 'Together, we can save it'.",
+              marks: 2,
+            },
             { label: "d", prompt: "Is the leaflet biased? Justify.", marks: 2 },
           ],
           response: { type: "open" },
@@ -746,7 +787,8 @@ export const lesson162: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Purpose: persuade residents to oppose closure/join meeting.",
+                reasoning:
+                  "Purpose: persuade residents to oppose closure/join meeting.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -758,19 +800,22 @@ export const lesson162: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "First technique, e.g. emotive language ('warmth and company').",
+                reasoning:
+                  "First technique, e.g. emotive language ('warmth and company').",
                 marks: 1,
                 markCode: "AO2",
               },
               {
                 part: "b",
-                reasoning: "Second technique, e.g. inclusive 'we' or direct address.",
+                reasoning:
+                  "Second technique, e.g. inclusive 'we' or direct address.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
                 part: "c",
-                reasoning: "Inclusive 'we' unites writer and reader against 'them'.",
+                reasoning:
+                  "Inclusive 'we' unites writer and reader against 'them'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -796,16 +841,43 @@ export const lesson162: Lesson = {
             finalAnswer:
               "(a) persuade residents (b) two techniques (c) unity+shared purpose (d) yes, one-sided",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Purpose+audience.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two techniques.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Purpose+audience.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two techniques.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Effect explained.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Effect explained.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Bias judged.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Bias judged.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Identifying techniques without linking to persuasive effect."],
+            commonErrors: [
+              "Identifying techniques without linking to persuasive effect.",
+            ],
           },
         },
         {
@@ -820,9 +892,21 @@ export const lesson162: Lesson = {
           },
           parts: [
             { label: "a", prompt: "State the writer's purpose.", marks: 1 },
-            { label: "b", prompt: "Identify two persuasive techniques.", marks: 2 },
-            { label: "c", prompt: "Explain the effect of the rhetorical question.", marks: 3 },
-            { label: "d", prompt: "Evaluate how well the argument is supported.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Identify two persuasive techniques.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain the effect of the rhetorical question.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Evaluate how well the argument is supported.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -848,13 +932,15 @@ export const lesson162: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Second technique, e.g. statistics ('three hundred') or rhetorical question.",
+                reasoning:
+                  "Second technique, e.g. statistics ('three hundred') or rhetorical question.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
                 part: "c",
-                reasoning: "'At what cost to a generation?' challenges the decision.",
+                reasoning:
+                  "'At what cost to a generation?' challenges the decision.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -878,7 +964,8 @@ export const lesson162: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "But mostly emotional appeal, limited counter-argument.",
+                reasoning:
+                  "But mostly emotional appeal, limited counter-argument.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -892,18 +979,50 @@ export const lesson162: Lesson = {
             finalAnswer:
               "(a) save youth club (b) two techniques (c) moral reframing (d) emotive+some evidence",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Purpose stated.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Purpose stated.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two techniques.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two techniques.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Effect explained.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Effect explained.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Evaluation balanced.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Evaluation balanced.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Listing techniques without linking to persuasive effect."],
+            commonErrors: [
+              "Listing techniques without linking to persuasive effect.",
+            ],
           },
         },
         {
@@ -1291,8 +1410,7 @@ export const lesson162: Lesson = {
               {
                 kind: "definition",
                 name: "Expository writing",
-                statement:
-                  "Clear, objective explanation of factual topics.",
+                statement: "Clear, objective explanation of factual topics.",
               },
             ],
             steps: [
@@ -1368,7 +1486,8 @@ export const lesson162: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Each stage is signalled ('finally', 'as the air cools').",
+                reasoning:
+                  "Each stage is signalled ('finally', 'as the air cools').",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1405,12 +1524,14 @@ export const lesson162: Lesson = {
             ],
             steps: [
               {
-                reasoning: "No 'I' or personal opinion — the process is the subject.",
+                reasoning:
+                  "No 'I' or personal opinion — the process is the subject.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Precise verbs ('convert', 'knocks loose') explain clearly.",
+                reasoning:
+                  "Precise verbs ('convert', 'knocks loose') explain clearly.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1452,7 +1573,8 @@ export const lesson162: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "It is somewhat one-sided — no mention of costs or limits.",
+                reasoning:
+                  "It is somewhat one-sided — no mention of costs or limits.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1483,7 +1605,10 @@ export const lesson162: Lesson = {
               { id: "a", text: "It tells events in time order" },
               { id: "b", text: "It lists a problem then a solution" },
               { id: "c", text: "It persuades the reader" },
-              { id: "d", text: "It shows similarities and differences between things" },
+              {
+                id: "d",
+                text: "It shows similarities and differences between things",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1503,7 +1628,8 @@ export const lesson162: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** It shows similarities and differences between things",
+            finalAnswer:
+              "**(d)** It shows similarities and differences between things",
             commonErrors: ["Confusing with sequence or problem/solution."],
           },
         },
@@ -1569,7 +1695,8 @@ export const lesson162: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Any two of chronological stages, connectors, single topic focus.",
+                reasoning:
+                  "Any two of chronological stages, connectors, single topic focus.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1579,7 +1706,8 @@ export const lesson162: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "Chronological stages with connectors like 'finally' and 'as'.",
+            finalAnswer:
+              "Chronological stages with connectors like 'finally' and 'as'.",
             commonErrors: ["Describing content without identifying structure."],
           },
         },
@@ -1600,12 +1728,14 @@ export const lesson162: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Abstract ideas are hard to picture without an instance.",
+                reasoning:
+                  "Abstract ideas are hard to picture without an instance.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Examples translate them into familiar, checkable cases.",
+                reasoning:
+                  "Examples translate them into familiar, checkable cases.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1631,10 +1761,27 @@ export const lesson162: Lesson = {
             text: "The City Museum occupies a former railway station built in 1898. Its main gallery displays local history, from the first settlers to the industrial boom. A second wing houses a working print shop where visitors can try handset type. Admission is free on the first Sunday of each month.",
           },
           parts: [
-            { label: "a", prompt: "State two literal details about the museum.", marks: 2 },
-            { label: "b", prompt: "How is the information organised?", marks: 2 },
-            { label: "c", prompt: "What tone does the text use and why?", marks: 2 },
-            { label: "d", prompt: "Suggest one improvement to make the text more informative.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State two literal details about the museum.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "How is the information organised?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What tone does the text use and why?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Suggest one improvement to make the text more informative.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1648,7 +1795,8 @@ export const lesson162: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Former railway station from 1898; free first Sunday monthly.",
+                reasoning:
+                  "Former railway station from 1898; free first Sunday monthly.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1660,7 +1808,8 @@ export const lesson162: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Organised by location/features: building, galleries, admission.",
+                reasoning:
+                  "Organised by location/features: building, galleries, admission.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1684,7 +1833,8 @@ export const lesson162: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "A plausible improvement, e.g. opening hours or directions.",
+                reasoning:
+                  "A plausible improvement, e.g. opening hours or directions.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1698,16 +1848,38 @@ export const lesson162: Lesson = {
             finalAnswer:
               "(a) two details (b) organised by feature (c) formal/factual (d) practical improvement",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two details.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two details.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Fewer.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Structure described.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Structure described.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Tone identified.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Tone identified.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Improvement given.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Improvement given.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Summarising without analysing structure or purpose."],
+            commonErrors: [
+              "Summarising without analysing structure or purpose.",
+            ],
           },
         },
         {
@@ -1722,9 +1894,21 @@ export const lesson162: Lesson = {
           },
           parts: [
             { label: "a", prompt: "State the text's purpose.", marks: 1 },
-            { label: "b", prompt: "Identify two structural features.", marks: 2 },
-            { label: "c", prompt: "Explain how the language keeps the text objective.", marks: 3 },
-            { label: "d", prompt: "Evaluate whether the instructions are complete.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Identify two structural features.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how the language keeps the text objective.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Evaluate whether the instructions are complete.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1744,19 +1928,22 @@ export const lesson162: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "First feature, e.g. sequential instructions or bullet-like listing.",
+                reasoning:
+                  "First feature, e.g. sequential instructions or bullet-like listing.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
                 part: "b",
-                reasoning: "Second feature, e.g. clear categories of materials.",
+                reasoning:
+                  "Second feature, e.g. clear categories of materials.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
                 part: "c",
-                reasoning: "Imperative, factual verbs ('choose', 'add', 'turn').",
+                reasoning:
+                  "Imperative, factual verbs ('choose', 'add', 'turn').",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1780,7 +1967,8 @@ export const lesson162: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "But lacks detail on location/size or troubleshooting.",
+                reasoning:
+                  "But lacks detail on location/size or troubleshooting.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1794,18 +1982,50 @@ export const lesson162: Lesson = {
             finalAnswer:
               "(a) instruct composting (b) two features (c) imperative+factual (d) mostly complete",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Purpose stated.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Purpose stated.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two features.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two features.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Objectivity explained.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Objectivity explained.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Evaluation balanced.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Evaluation balanced.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Summarising without analysing structure or purpose."],
+            commonErrors: [
+              "Summarising without analysing structure or purpose.",
+            ],
           },
         },
         {
@@ -1835,7 +2055,8 @@ export const lesson162: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Note whether alternative viewpoints are acknowledged.",
+                reasoning:
+                  "Note whether alternative viewpoints are acknowledged.",
                 marks: 1,
                 markCode: "AO2",
               },

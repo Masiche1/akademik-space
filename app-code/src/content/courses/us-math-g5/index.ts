@@ -14,7 +14,8 @@ export const usMathG5: Course = {
   shortTitle: "Math G5",
   grade: "Grade 5",
   framework: "Common Core State Standards for Mathematics",
-  description: "Place value to billions, multi-digit operations, fraction and decimal operations, volume, coordinate plane and data analysis.",
+  description:
+    "Place value to billions, multi-digit operations, fraction and decimal operations, volume, coordinate plane and data analysis.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "math", grade: 5 },
 };

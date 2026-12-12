@@ -8,6 +8,7 @@ export const unit5: Unit = {
   code: "5",
   number: 5,
   title: "Language Accuracy and Variation",
-  description: "Distinguish standard and non-standard English, apply accurate grammar, punctuation, vocabulary and spelling, understand language change, and edit writing for clarity and precision.",
+  description:
+    "Distinguish standard and non-standard English, apply accurate grammar, punctuation, vocabulary and spelling, understand language change, and edit writing for clarity and precision.",
   lessons: [lesson51, lesson52, lesson53],
 };

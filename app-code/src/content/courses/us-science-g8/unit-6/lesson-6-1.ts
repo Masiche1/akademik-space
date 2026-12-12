@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, echoFigure, forceFigure } from "../figures.ts";
 
 export const lesson61: Lesson = {
   id: "s8-u6-lesson-6-1",
@@ -53,10 +54,12 @@ export const lesson61: Lesson = {
           {
             heading: "Kinetic energy",
             body: "**Kinetic energy** ($KE$) is the energy of motion. It depends on mass and speed:\n\n$$KE = \\frac{1}{2}mv^2$$\n\n- More mass → more kinetic energy\n- Higher speed → much more kinetic energy (proportional to $v^2$)\n- Units: Joules (J)",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Kinetic energy" }),
           },
           {
             heading: "Potential energy",
             body: "**Gravitational potential energy** ($PE$) is stored energy due to height:\n\n$$PE = mgh$$\n\nwhere $m$ = mass, $g = 9.8$ m/s², $h$ = height.\n\n- Higher object → more potential energy\n- More mass → more potential energy\n- Units: Joules (J)\n\n**Elastic potential energy** is stored in stretched/compressed objects (rubber bands, springs).",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Potential energy" }),
           },
         ],
         keyFormulas: [
@@ -68,6 +71,7 @@ export const lesson61: Lesson = {
           problem:
             "A 2 kg ball is at rest at 10 m height. Calculate its potential energy.",
           solution: "$PE = mgh = 2 \\times 9.8 \\times 10 = 196$ J.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A 2 kg ball is at rest at 10 m height. Calculate its potential energy." }),
         },
       },
       questions: [
@@ -264,10 +268,12 @@ export const lesson61: Lesson = {
           {
             heading: "Energy transformations",
             body: "Energy constantly transforms between forms:\n\n- **Photosynthesis**: light → chemical energy (glucose).\n- **Cellular respiration**: chemical → kinetic + heat.\n- **Combustion**: chemical → heat + light.\n- **Generator**: mechanical → electrical.\n- **Battery**: chemical → electrical → light/sound.",
+            figure: echoFigure({ caption: "Energy transformations" }),
           },
           {
             heading: "Energy conservation",
             body: "The **law of conservation of energy** states energy cannot be created or destroyed, only transformed. However, some energy is always lost as **heat** (unusable form). This is why perpetual motion machines are impossible.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Energy conservation" }),
           },
         ],
         keyFormulas: [
@@ -289,6 +295,7 @@ export const lesson61: Lesson = {
           problem: "Trace energy transformations in a flashlight.",
           solution:
             "Chemical energy in battery → electrical energy → light + heat energy.",
+          figure: acctTable(["Key point"], [["Chemical energy in battery → electrical energy → light + heat energy."]], { caption: "Trace energy transformations in a flashlight." }),
         },
       },
       questions: [
@@ -487,10 +494,12 @@ export const lesson61: Lesson = {
           {
             heading: "Energy systems",
             body: "Energy systems convert and transfer energy:\n\n- **Power plants**: fossil fuels, nuclear, solar, wind, hydro → electricity.\n- **Transportation**: gasoline/diesel/electric → kinetic energy.\n- **Buildings**: heating/cooling systems → thermal energy.\n- **Food systems**: solar → chemical (photosynthesis) → chemical (food) → kinetic (movement).",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Energy systems" }),
           },
           {
             heading: "Energy efficiency",
             body: "**Energy efficiency** is the ratio of useful energy output to total energy input. Higher efficiency = less waste.\n\n- LED bulbs: ~90% efficient (vs incandescent ~10%).\n- Electric vehicles: ~90% efficient vs gasoline ~20%.\n- Improving efficiency reduces energy use and environmental impact.",
+            figure: acctTable(["Key point"], [["LED bulbs: ~90 efficient (vs incandescent ~10 )."],["Electric vehicles: ~90 efficient vs gasoline ~20 ."],["Improving efficiency reduces energy use and environmental impact."]], { caption: "Energy efficiency" }),
           },
         ],
         keyFormulas: [
@@ -513,6 +522,7 @@ export const lesson61: Lesson = {
             "Why are electric vehicles more efficient than gasoline cars?",
           solution:
             "EVs convert ~90% of electrical energy to motion; gasoline cars convert only ~20% of chemical energy.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Why are electric vehicles more efficient than gasoline cars?" }),
         },
       },
       questions: [
@@ -689,6 +699,43 @@ export const lesson61: Lesson = {
             finalAnswer:
               "(a) 50% (b) 1000 J (c) Heat (d) Insulation, CHP, better turbines.",
             commonErrors: ["Calculating efficiency incorrectly."],
+          },
+        },
+        {
+          id: "s8-u6-systems-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Kinetic and Potential Energy — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

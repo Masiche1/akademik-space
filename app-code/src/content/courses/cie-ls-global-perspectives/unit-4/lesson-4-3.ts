@@ -304,7 +304,11 @@ export const lesson43: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Primary source", statement: "First-hand." },
+              {
+                kind: "fact",
+                name: "Primary source",
+                statement: "First-hand.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(b)** Interview",
@@ -331,7 +335,11 @@ export const lesson43: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Unreliable source", statement: "Red flags." },
+              {
+                kind: "fact",
+                name: "Unreliable source",
+                statement: "Red flags.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(b)** No credentials or evidence",
@@ -356,7 +364,11 @@ export const lesson43: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "12 + 48 = 60 participants.", marks: 1, markCode: "A" },
+              {
+                reasoning: "12 + 48 = 60 participants.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "60",
             commonErrors: ["Counting only one method."],
@@ -423,7 +435,11 @@ export const lesson43: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Social media", statement: "Pros+cons." },
+              {
+                kind: "principle",
+                name: "Social media",
+                statement: "Pros+cons.",
+              },
             ],
             steps: [
               {
@@ -740,7 +756,11 @@ export const lesson43: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Project stages", statement: "Problem first." },
+              {
+                kind: "fact",
+                name: "Project stages",
+                statement: "Problem first.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Identify the problem",
@@ -770,7 +790,8 @@ export const lesson43: Lesson = {
               { kind: "fact", name: "SMART", statement: "Goal quality." },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
-            finalAnswer: "**(b)** Specific, measurable, achievable, relevant, time-bound",
+            finalAnswer:
+              "**(b)** Specific, measurable, achievable, relevant, time-bound",
             commonErrors: ["Vague goals."],
           },
         },

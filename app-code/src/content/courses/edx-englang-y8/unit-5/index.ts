@@ -8,6 +8,7 @@ export const unit5: Unit = {
   code: "5",
   number: 5,
   title: "Reading a Poem Closely",
-  description: "Reading a Poem Closely; Imagery, Sound and Rhythm; Comparing Poems.",
+  description:
+    "Reading a Poem Closely; Imagery, Sound and Rhythm; Comparing Poems.",
   lessons: [lesson51, lesson52, lesson53],
 };

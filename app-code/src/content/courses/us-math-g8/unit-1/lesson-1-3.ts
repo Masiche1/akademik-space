@@ -73,6 +73,21 @@ export const lesson13: Lesson = {
           problem: "Solve $x^2 = \\frac{9}{25}$ and $x^3 = \\frac{8}{27}$.",
           solution:
             "$x = \\pm\\sqrt{\\frac{9}{25}} = \\pm\\frac{3}{5}$. For the cube: $x = \\sqrt[3]{\\frac{8}{27}} = \\frac{2}{3}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Roots",
+                columns: ["Equation", "Solution"],
+                rows: [
+                  ["$x^2 = \\frac{9}{25}$", "$x = \\pm\\frac{3}{5}$"],
+                  ["$x^3 = \\frac{8}{27}$", "$x = \\frac{2}{3}$"],
+                ],
+              },
+            ],
+            caption:
+              "Square roots give $\\pm$; cube roots give one real value.",
+          },
         },
       },
       questions: [
@@ -334,6 +349,112 @@ export const lesson13: Lesson = {
               "In (c) follow through from the edge length in (b) (ft).",
           },
         },
+        {
+          id: "m8-u1-square-cube-roots-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows powers. What are the solutions of $x^2 = 49$ and $x^3 = -8$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Perfect powers",
+                columns: ["Equation", "Solutions"],
+                rows: [
+                  ["$x^2 = 49$", "$x = \\pm 7$"],
+                  ["$x^3 = -8$", "$x = -2$"],
+                ],
+              },
+            ],
+            caption:
+              "Square roots have two solutions; cube roots of negatives are negative.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "(a) $x$ values count", answer: 2 },
+              { label: "(b) $x$", answer: -2 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Roots",
+                statement:
+                  "$x^2 = a$ gives $x = \\pm\\sqrt{a}$; $x^3 = a$ gives $x = \\sqrt[3]{a}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$x = \\pm 7$ (two solutions); $x = \\sqrt[3]{-8} = -2$.",
+                working: "\\pm 7; -2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answers.",
+                working: "2 and -2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $x = \\pm 7$ (b) $x = -2$",
+            commonErrors: ["Giving only $x = 7$ for the square equation."],
+          },
+        },
+        {
+          id: "m8-u1-square-cube-roots-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which equation has exactly one real solution?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Number of solutions",
+                columns: ["Equation", "Real solutions"],
+                rows: [
+                  ["$x^2 = 9$", "Two ($\\pm 3$)"],
+                  ["$x^3 = 27$", "One ($3$)"],
+                  ["$x^2 = -4$", "None"],
+                ],
+              },
+            ],
+            caption: "Cube equations have exactly one real root.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$x^2 = 9$" },
+              { id: "b", text: "$x^3 = 27$" },
+              { id: "c", text: "$x^2 = -4$" },
+              { id: "d", text: "All have one" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Roots",
+                statement:
+                  "Odd powers give one real root; even powers of positives give two.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$x^3 = 27$ has only $x = 3$.",
+                working: "x = 3",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $x^3 = 27$",
+            commonErrors: ["Forgetting $x^2 = 9$ has two solutions."],
+          },
+        },
       ],
     },
     {
@@ -364,6 +485,21 @@ export const lesson13: Lesson = {
           problem: "Solve $4(x - 3) = 2x + 6$.",
           solution:
             "Distribute: $4x - 12 = 2x + 6$. Subtract $2x$: $2x - 12 = 6$. Add $12$: $2x = 18$. Divide by $2$: $x = 9$. Check: $4(9 - 3) = 24$ and $2(9) + 6 = 24$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving steps",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Distribute", "$4x - 12 = 2x + 6$"],
+                  ["Collect", "$2x = 18$"],
+                  ["Solve", "$x = 9$"],
+                ],
+              },
+            ],
+            caption: "Do the same operation to both sides.",
+          },
         },
       },
       questions: [
@@ -616,6 +752,107 @@ export const lesson13: Lesson = {
             ],
             examinerNote:
               "In (d) accept a correct table or trial-and-improvement method that reaches $n = 5$ and $\\$35$.",
+          },
+        },
+        {
+          id: "m8-u1-linear-equations-solutions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table models two gym costs. At how many visits are the costs equal?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Gym costs",
+                columns: ["Gym", "Cost model"],
+                rows: [
+                  ["Gym P", "$15 + 4n$"],
+                  ["Gym Q", "$7n$"],
+                ],
+              },
+            ],
+            caption: "Set the two expressions equal.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Visits $n$", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Cost model",
+                statement: "Total cost $=$ fixed fee $+$ rate $\\times n$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$15 + 4n = 7n$ → $15 = 3n$ → $n = 5$.",
+                working: "$n = 5$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "$5$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$n = 5$ visits",
+            commonErrors: ["Writing Gym P as $4(n + 15)$."],
+          },
+        },
+        {
+          id: "m8-u1-linear-equations-solutions-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table classifies equations by their result. Which equation has no solution?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solution types",
+                columns: ["Result", "Meaning"],
+                rows: [
+                  ["$x = 5$", "One solution"],
+                  ["$8 = 8$", "Infinitely many"],
+                  ["$-5 = 1$", "No solution"],
+                ],
+              },
+            ],
+            caption: "A false statement means no solution.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The one giving $x = 5$" },
+              { id: "b", text: "The one giving $8 = 8$" },
+              { id: "c", text: "The one giving $-5 = 1$" },
+              { id: "d", text: "All have solutions" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Number of solutions",
+                statement:
+                  "False statement → no solution; true statement → infinitely many.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$-5 = 1$ is false, so that equation has no solution.",
+                working: "no solution",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** The one giving $-5 = 1$",
+            commonErrors: ["Confusing no solution with $x = 0$."],
           },
         },
       ],

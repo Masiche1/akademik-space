@@ -48,14 +48,17 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Fick's law and alveolar adaptations",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Gas exchange rate follows **Fick's law**: rate $\\propto$ (surface area $\\times$ partial pressure gradient) $\\div$ diffusion distance. The lungs maximise this: alveoli provide a huge surface area (about 70 m$^2$), the alveolar-capillary membrane is about 0.5 $\\mu$m thick (short distance), ventilation maintains steep $\\text{O}_2$ and $\\text{CO}_2$ gradients, and pulmonary blood flow matches ventilation (**ventilation-perfusion matching**).",
           },
           {
             heading: "The oxygen dissociation curve and Bohr effect",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Haemoglobin's sigmoid **oxygen dissociation curve** shows cooperative binding: steep at low $\\text{pO}_2$ (haemoglobin loads oxygen efficiently in the lungs) and plateauing at high $\\text{pO}_2$. The **Bohr effect** shifts the curve right in tissues — high $\\text{CO}_2$, low pH and high temperature lower haemoglobin's oxygen affinity, promoting unloading where it is needed most. Fetal haemoglobin has a left-shifted curve, giving it higher oxygen affinity than maternal haemoglobin.",
           },
           {
             heading: "Carbon dioxide transport",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Most $\\text{CO}_2$ ($\\sim 70\\%$) travels as **bicarbonate**: inside red cells, carbonic anhydrase converts $\\text{CO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_2\\text{CO}_3 \\rightleftharpoons \\text{H}^+ + \\text{HCO}_3^-$. Bicarbonate diffuses out in exchange for chloride (**chloride shift**), and H$^+$ binds haemoglobin (haemoglobin buffering). About $20-25\\%$ travels bound to haemoglobin as **carbaminohaemoglobin**, and $\\sim 10\\%$ dissolved in plasma.",
           },
         ],
@@ -79,6 +82,7 @@ export const lesson62: Lesson = {
         workedExample: {
           problem:
             "During exercise, muscle $\\text{pCO}_2$ rises and pH falls. Explain using the Bohr effect how this affects oxygen delivery to the muscle.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Rising $\\text{CO}_2$ and falling pH shift the oxygen dissociation curve to the right (Bohr effect). At the same $\\text{pO}_2$, haemoglobin's oxygen affinity is lower, so more oxygen dissociates and diffuses into the muscle — matching supply to metabolic demand.",
         },
@@ -1136,14 +1140,17 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "The menstrual cycle",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "The approximately 28-day cycle is driven by the hypothalamic-pituitary-gonadal axis. **FSH** stimulates follicle development; rising **oestrogen** thickens the endometrium and triggers an **LH surge** around day 14 causing **ovulation**. The ruptured follicle becomes the **corpus luteum**, secreting **progesterone** to maintain the endometrium. If no pregnancy occurs, progesterone falls, the endometrium sheds (menstruation) and the cycle restarts.",
           },
           {
             heading: "Contraceptive methods",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Barrier methods** (condoms, diaphragm) block sperm — condoms also prevent STIs but have typical-use failure rates of about 13%. **Hormonal methods** (combined pill, progestogen-only pill, implant, injection) suppress ovulation or thicken cervical mucus — typical-use failure about 7-9% for pills, <1% for implants/IUDs. **Intrauterine devices** (copper IUD, hormonal IUS) prevent implantation/fertilisation — >99% effective. **Surgical** methods (vasectomy, tubal ligation) are permanent. **Behavioural** methods (fertility awareness) have the highest failure rates.",
           },
           {
             heading: "Effectiveness and evaluation",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Effectiveness is quoted as **perfect use** (method used exactly as directed) versus **typical use** (real-world, including user error) — the gap measures compliance. Long-acting reversible contraceptives (LARCs: IUDs, implants) have the smallest gap because user error is minimal. Choosing a method involves weighing efficacy, STI protection, side effects, reversibility, cost and cultural acceptability — there is no universally 'best' method.",
           },
         ],
@@ -1167,6 +1174,7 @@ export const lesson62: Lesson = {
         workedExample: {
           problem:
             "A couple wants reliable contraception for 5 years and is not concerned about STIs. Compare a combined pill versus an IUD in terms of mechanism and real-world effectiveness.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "The combined pill suppresses ovulation via negative feedback on FSH/LH but has typical-use failure about 7-9% because pills must be taken daily. A hormonal IUS thickens cervical mucus and thins the endometrium with typical-use failure <1% and lasts 3-8 years — better suited to their 5-year, low-maintenance need.",
         },
@@ -2164,6 +2172,76 @@ export const lesson62: Lesson = {
               "Claiming fertility is permanently affected — suppression is reversible after stopping the method.",
             ],
             examinerNote: "M1 A1.",
+          },
+        },
+        {
+          id: "biohl-u6-reproduction-contraception-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Gas Exchange Transport and Reproduction, the figure tabulates four recorded sample counts. Calculate the range, the mean count, and the percentage decrease from the first to the last sample.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded biological values",
+                columns: ["Sample", "Count", "Unit"],
+                rows: [
+                  ["Sample 1", "120", "individuals"],
+                  ["Sample 2", "80", "individuals"],
+                  ["Sample 3", "60", "individuals"],
+                  ["Sample 4", "40", "individuals"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Range of counts", answer: 80, unit: "individuals" },
+              { label: "Mean count", answer: 75, unit: "individuals" },
+              {
+                label: "Percentage decrease from first to last sample",
+                answer: 66.7,
+                tolerance: 0.1,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest count is $120$ and the smallest is $40$, so the range is $120 - 40 = 80$.",
+                working: "120 - 40 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(120 + 80 + 60 + 40)/4 = 300/4 = 75$.",
+                working: "\\frac{120+80+60+40}{4} = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(120 - 40)/120 \\times 100 = 66.7\\%$.",
+                working: "\\frac{120-40}{120} \\times 100 = 66.7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80$ individuals; $75$ individuals; $66.7\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

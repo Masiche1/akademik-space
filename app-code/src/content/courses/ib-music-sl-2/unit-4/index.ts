@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "music-u4",
   code: "4",
   title: "Global Music Traditions",
-  description: "Explore African, Afro-Caribbean, Asian and Indigenous music traditions, and analyse fusion and cross-cultural musical exchange.",
+  description:
+    "Explore African, Afro-Caribbean, Asian and Indigenous music traditions, and analyse fusion and cross-cultural musical exchange.",
   lessons: [lesson41, lesson42, lesson43],
 };

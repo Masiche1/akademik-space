@@ -281,7 +281,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The language of the source" },
-              { id: "b", text: "The origin of the source — who created it, when, why" },
+              {
+                id: "b",
+                text: "The origin of the source — who created it, when, why",
+              },
               { id: "c", text: "The spelling of the source" },
               { id: "d", text: "The length of the source" },
             ],
@@ -302,7 +305,8 @@ export const lesson23: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(b)** The origin of the source — who created it, when, why",
+            finalAnswer:
+              "**(b)** The origin of the source — who created it, when, why",
             commonErrors: ["Confusing with content."],
           },
         },
@@ -444,7 +448,8 @@ export const lesson23: Lesson = {
               {
                 kind: "definition",
                 name: "Primary sources",
-                statement: "Diary, photo, speech are primary; textbook is secondary.",
+                statement:
+                  "Diary, photo, speech are primary; textbook is secondary.",
               },
             ],
             steps: [
@@ -533,7 +538,11 @@ export const lesson23: Lesson = {
           parts: [
             { label: "a", prompt: "What is provenance?", marks: 1 },
             { label: "b", prompt: "What is purpose?", marks: 1 },
-            { label: "c", prompt: "How does bias affect reliability?", marks: 2 },
+            {
+              label: "c",
+              prompt: "How does bias affect reliability?",
+              marks: 2,
+            },
             { label: "d", prompt: "What is corroboration?", marks: 2 },
           ],
           response: { type: "open" },
@@ -583,7 +592,8 @@ export const lesson23: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "(a) provenance (b) purpose (c) bias (d) corroboration",
+            finalAnswer:
+              "(a) provenance (b) purpose (c) bias (d) corroboration",
           },
         },
         {
@@ -622,7 +632,11 @@ export const lesson23: Lesson = {
             { label: "a", prompt: "What type of source is it?", marks: 1 },
             { label: "b", prompt: "What is its likely purpose?", marks: 1 },
             { label: "c", prompt: "How does bias affect it?", marks: 2 },
-            { label: "d", prompt: "How could you test its reliability?", marks: 2 },
+            {
+              label: "d",
+              prompt: "How could you test its reliability?",
+              marks: 2,
+            },
             { label: "e", prompt: "Overall verdict?", marks: 1 },
           ],
           response: { type: "open" },
@@ -673,7 +687,8 @@ export const lesson23: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "Limited reliability — useful for government perspective only.",
+                reasoning:
+                  "Limited reliability — useful for government perspective only.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -898,7 +913,10 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "A quote from a textbook" },
               { id: "b", text: "A summary of all sources" },
-              { id: "c", text: "The central argument or answer to the question" },
+              {
+                id: "c",
+                text: "The central argument or answer to the question",
+              },
               { id: "d", text: "A list of dates" },
             ],
             correctChoiceId: "c",
@@ -918,7 +936,8 @@ export const lesson23: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** The central argument or answer to the question",
+            finalAnswer:
+              "**(c)** The central argument or answer to the question",
             commonErrors: ["Confusing with evidence."],
           },
         },
@@ -1116,7 +1135,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "List all the sources" },
-              { id: "b", text: "Summarise the argument and answer the question" },
+              {
+                id: "b",
+                text: "Summarise the argument and answer the question",
+              },
               { id: "c", text: "Introduce new evidence" },
               { id: "d", text: "Repeat the introduction word for word" },
             ],
@@ -1137,7 +1159,8 @@ export const lesson23: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(b)** Summarise the argument and answer the question",
+            finalAnswer:
+              "**(b)** Summarise the argument and answer the question",
             commonErrors: ["Adding new points at the end."],
           },
         },
@@ -1282,7 +1305,8 @@ export const lesson23: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "E.g. partly — structural factors made conflict likely.",
+                reasoning:
+                  "E.g. partly — structural factors made conflict likely.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1294,7 +1318,8 @@ export const lesson23: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Ideological opposition, power rivalry, spheres of influence.",
+                reasoning:
+                  "Ideological opposition, power rivalry, spheres of influence.",
                 marks: 1,
                 markCode: "AO1",
               },

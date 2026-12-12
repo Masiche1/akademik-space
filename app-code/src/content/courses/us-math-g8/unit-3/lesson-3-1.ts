@@ -78,6 +78,31 @@ export const lesson31: Lesson = {
             "Point $M(-3, 4)$ is reflected across the $x$-axis and then translated $5$ units right. Find the final image.",
           solution:
             "Reflection across the $x$-axis changes the sign of $y$: $(-3, 4) \\to (-3, -4)$. Translating $5$ units right adds $5$ to $x$: $(-3 + 5, -4) = (2, -4)$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5, 4], y: [-6, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [-3, 4], label: "M(-3, 4)" },
+              { t: "point", at: [-3, -4], label: "M'(-3, -4)" },
+              { t: "point", at: [2, -4], label: "M''(2, -4)" },
+              {
+                t: "segment",
+                from: [-3, 4],
+                to: [-3, -4],
+                dashed: true,
+              },
+              {
+                t: "segment",
+                from: [-3, -4],
+                to: [2, -4],
+                dashed: true,
+              },
+            ],
+            caption:
+              "Reflect across the $x$-axis, then translate $5$ units right.",
+          },
         },
       },
       questions: [
@@ -354,6 +379,120 @@ export const lesson31: Lesson = {
             ],
           },
         },
+        {
+          id: "m8-u3-rigid-motions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows point $P(4, 1)$ and its image $P'$ after a reflection across the $y$-axis. Find the coordinates of $P'$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-3, 4] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [4, 1], label: "P(4, 1)" },
+              { t: "point", at: [-4, 1], label: "P'" },
+              {
+                t: "segment",
+                from: [4, 1],
+                to: [-4, 1],
+                dashed: true,
+              },
+            ],
+            caption: "Reflection across the $y$-axis.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$-coordinate of $P'$", answer: -4 },
+              { label: "$y$-coordinate of $P'$", answer: 1 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Reflection across the y-axis",
+                statement: "$(x, y) \\to (-x, y)$. The $y$-coordinate stays and $x$ changes sign.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read $P'$ from the figure: it is $4$ units left of $P$.",
+                working: "(-4, 1)",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Check with the rule: $(4,1) \\to (-4,1)$.",
+                working: "x=-4,\\ y=1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$P' = (-4, 1)$",
+            commonErrors: [
+              "Changing the sign of $y$ instead of $x$, giving $(4, -1)$.",
+              "Reading $P'$ as $(0, 1)$ on the axis.",
+            ],
+          },
+        },
+        {
+          id: "m8-u3-rigid-motions-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The figure shows point $A(1, 2)$ and its image $A'$. Which single transformation maps $A$ to $A'$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4, 4], y: [-3, 4] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [1, 2], label: "A(1, 2)" },
+              { t: "point", at: [1, -2], label: "A'" },
+              {
+                t: "segment",
+                from: [1, 2],
+                to: [1, -2],
+                dashed: true,
+              },
+            ],
+            caption: "The segment $AA'$ crosses the $x$-axis at its midpoint.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Reflection across the $x$-axis" },
+              { id: "b", text: "Reflection across the $y$-axis" },
+              { id: "c", text: "Translation $4$ units down" },
+              { id: "d", text: "Rotation $90^\\circ$ counterclockwise about the origin" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Reflection across the x-axis",
+                statement: "$(x, y) \\to (x, -y)$; the image is the same distance on the other side of the axis.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$A'(1,-2)$ has the same $x$-coordinate and opposite $y$-coordinate, so it is the reflection across the $x$-axis.",
+                working: "(1,2)\\to(1,-2)",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Reflection across the $x$-axis",
+            commonErrors: [
+              "Choosing translation because the points are $4$ units apart vertically.",
+              "Choosing reflection across the $y$-axis, which would give $(-1, 2)$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -393,6 +532,44 @@ export const lesson31: Lesson = {
             "Triangle $ABC$ with $AB = 4$ is similar to triangle $DEF$ with $DE = 10$. If $BC = 6$, find $EF$.",
           solution:
             "The scale factor is $k = \\frac{10}{4} = 2.5$. Corresponding sides are multiplied by $2.5$, so $EF = 2.5 \\times 6 = 15$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 19], y: [-1, 17] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [4, 6],
+                ],
+                fill: "none",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [7, 0],
+                  [17, 0],
+                  [17, 15],
+                ],
+                fill: "none",
+              },
+              { t: "label", at: [0, 0], text: "A", offset: [-6, -6] },
+              { t: "label", at: [4, 0], text: "B", offset: [0, -8] },
+              { t: "label", at: [4, 6], text: "C", offset: [8, 0] },
+              { t: "label", at: [7, 0], text: "D", offset: [-6, -8] },
+              { t: "label", at: [17, 0], text: "E", offset: [0, -8] },
+              { t: "label", at: [17, 15], text: "F", offset: [8, 0] },
+              { t: "label", at: [2, -1], text: "AB = 4" },
+              { t: "label", at: [12, -1], text: "DE = 10" },
+              { t: "label", at: [4.5, 3], text: "BC = 6" },
+              { t: "label", at: [17.5, 7], text: "EF = ?" },
+            ],
+            caption:
+              "Corresponding sides are in the ratio $k = \\frac{10}{4} = 2.5$.",
+          },
         },
       },
       questions: [
@@ -653,6 +830,154 @@ export const lesson31: Lesson = {
             commonErrors: [
               "Saying the area ratio is $2$, the same as the side ratio.",
               "Thinking that the reflection or translation changes the size of the triangle.",
+            ],
+          },
+        },
+        {
+          id: "m8-u3-dilations-similarity-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows triangle $ABC$ and its image $A'B'C'$ after a dilation centered at the origin. Find the coordinates of $C'$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 6] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [3, 1],
+                  [3, 2],
+                ],
+                fill: "none",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [2, 2],
+                  [6, 2],
+                  [6, 4],
+                ],
+                dashed: true,
+                fill: "none",
+              },
+              { t: "label", at: [1, 1], text: "A", offset: [-6, -6] },
+              { t: "label", at: [3, 1], text: "B", offset: [0, -8] },
+              { t: "label", at: [3, 2], text: "C", offset: [8, 0] },
+              { t: "label", at: [2, 2], text: "A'", offset: [-8, 4] },
+              { t: "label", at: [6, 2], text: "B'", offset: [0, -8] },
+              { t: "label", at: [6, 4], text: "C'", offset: [8, 0] },
+            ],
+            caption:
+              "A dilation from the origin multiplies every coordinate by the scale factor.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$-coordinate of $C'$", answer: 6 },
+              { label: "$y$-coordinate of $C'$", answer: 4 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Dilation from the origin",
+                statement: "$(x, y) \\to (kx, ky)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read $C'$ from the figure: $(6, 4)$. The scale factor is $2$ because $A(1,1) \\to A'(2,2)$.",
+                working: "(2 \\times 3,\\; 2 \\times 2)",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Check: $C(3,2)$ doubled gives $(6,4)$.",
+                working: "x=6,\\ y=4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$C' = (6, 4)$",
+            commonErrors: [
+              "Adding the scale factor instead of multiplying: $(3+2, 2+2) = (5, 4)$.",
+              "Swapping the coordinates of $C'$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u3-dilations-similarity-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The figure shows two rectangles. What is the ratio of the area of the large rectangle to the area of the small rectangle?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 13], y: [-1, 11] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [2, 0],
+                  [2, 3],
+                  [0, 3],
+                ],
+                fill: "none",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [5, 0],
+                  [11, 0],
+                  [11, 9],
+                  [5, 9],
+                ],
+                dashed: true,
+                fill: "none",
+              },
+              { t: "label", at: [1, -1], text: "small: $2 \\times 3$" },
+              { t: "label", at: [8, -1], text: "large: $6 \\times 9$" },
+            ],
+            caption: "The large rectangle is a dilation of the small one.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$3$" },
+              { id: "b", text: "$6$" },
+              { id: "c", text: "$9$" },
+              { id: "d", text: "$27$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Area under dilation",
+                statement: "$\\text{image area} = k^2 \\times \\text{pre-image area}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The scale factor is $k=3$ (each side is $3$ times as long), so the area ratio is $k^2=9$. Check: small area $6$, large area $54$, and $54\\div6=9$.",
+                working: "3^2=9",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $9$",
+            commonErrors: [
+              "Answering $3$, the side-length ratio, instead of the area ratio.",
+              "Multiplying $2\\times3=6$ and $6\\times9=54$ but not comparing.",
             ],
           },
         },

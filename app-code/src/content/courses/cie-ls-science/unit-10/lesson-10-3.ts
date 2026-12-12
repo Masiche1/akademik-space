@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson1032: Lesson = {
   id: "cils-u10-lesson-10-3",
@@ -36,6 +37,26 @@ export const lesson1032: Lesson = {
           {
             heading: "Ecosystems",
             body: "Producers (plants) → consumers → decomposers. Food chain arrows show energy flow direction. Human impacts: deforestation, pollution, climate change threaten ecosystems.",
+            figure: acctTable(
+              ["Trophic level", "Organisms", "Energy role"],
+              [
+                [
+                  "Producers",
+                  "Plants, algae",
+                  "Capture sunlight via photosynthesis",
+                ],
+                ["Primary consumers", "Herbivores", "Eat producers"],
+                ["Secondary consumers", "Carnivores", "Eat herbivores"],
+                [
+                  "Decomposers",
+                  "Bacteria, fungi",
+                  "Break down dead matter, recycle nutrients",
+                ],
+              ],
+              {
+                caption: "Food chain arrows show the direction of energy flow.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -52,6 +73,16 @@ export const lesson1032: Lesson = {
           problem: "Why do top predators exist in smaller numbers?",
           solution:
             "Only ~10% of energy transfers up each trophic level — less energy = fewer individuals.",
+          figure: acctTable(
+            ["Trophic level", "Energy available (%)"],
+            [
+              ["Producers", "100%"],
+              ["Primary consumers", "10%"],
+              ["Secondary consumers", "1%"],
+              ["Top predators", "0.1%"],
+            ],
+            { caption: "The energy pyramid shrinks at every level." },
+          ),
         },
       },
       questions: [
@@ -226,6 +257,14 @@ export const lesson1032: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Producers capture $5000$ kJ of energy. About $10\\%$ transfers to primary consumers. Calculate the energy received by primary consumers.",
+          figure: acctTable(
+            ["Trophic level", "Energy (kJ)", "Transfer"],
+            [
+              ["Producers", "5000", "10% → primary consumers"],
+              ["Primary consumers", "?", "10% → secondary consumers"],
+            ],
+            { caption: "About 10% of energy passes to each level." },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 500, unit: "kJ" }],
@@ -235,7 +274,8 @@ export const lesson1032: Lesson = {
               {
                 kind: "principle",
                 name: "Energy transfer",
-                statement: "About 10% of energy passes to the next trophic level.",
+                statement:
+                  "About 10% of energy passes to the next trophic level.",
               },
             ],
             steps: [
@@ -282,7 +322,8 @@ export const lesson1032: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "This returns nutrients to soil for producers — completes nutrient cycling.",
+                reasoning:
+                  "This returns nutrients to soil for producers — completes nutrient cycling.",
                 marks: 1,
                 markCode: "A",
               },
@@ -311,7 +352,8 @@ export const lesson1032: Lesson = {
               {
                 kind: "property",
                 name: "Water pollution",
-                statement: "Nutrient runoff causes eutrophication and algal blooms.",
+                statement:
+                  "Nutrient runoff causes eutrophication and algal blooms.",
               },
             ],
             steps: [
@@ -365,9 +407,21 @@ export const lesson1032: Lesson = {
           totalMarks: 8,
           stem: "Describe how pollution affects an ecosystem's food chain.",
           parts: [
-            { label: "a", prompt: "Name two types of pollution that harm ecosystems.", marks: 2 },
-            { label: "b", prompt: "Explain how water pollution affects aquatic organisms.", marks: 3 },
-            { label: "c", prompt: "Explain how air pollution affects land ecosystems.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Name two types of pollution that harm ecosystems.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how water pollution affects aquatic organisms.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Explain how air pollution affects land ecosystems.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -375,13 +429,15 @@ export const lesson1032: Lesson = {
               {
                 kind: "principle",
                 name: "Pollution effects",
-                statement: "Pollution harms organisms directly and disrupts food chains.",
+                statement:
+                  "Pollution harms organisms directly and disrupts food chains.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Any two: water pollution, air pollution, soil contamination, plastic waste.",
+                reasoning:
+                  "Any two: water pollution, air pollution, soil contamination, plastic waste.",
                 marks: 1,
                 markCode: "M",
               },
@@ -431,14 +487,41 @@ export const lesson1032: Lesson = {
             finalAnswer:
               "(a) water/air pollution (b) kills organisms + depletes oxygen + bioaccumulation (c) damages plants/blocks light",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Valid.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Valid.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Mechanisms explained.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Effects explained.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Mechanisms explained.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Effects explained.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
             ],
-            commonErrors: ["Naming pollution without explaining ecosystem effects."],
+            commonErrors: [
+              "Naming pollution without explaining ecosystem effects.",
+            ],
           },
         },
         {
@@ -449,7 +532,10 @@ export const lesson1032: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Only about 10% of energy transfers up each trophic level" },
+              {
+                id: "a",
+                text: "Only about 10% of energy transfers up each trophic level",
+              },
               { id: "b", text: "They reproduce faster" },
               { id: "c", text: "They eat less food" },
               { id: "d", text: "They live longer" },
@@ -472,7 +558,8 @@ export const lesson1032: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Only about 10% of energy transfers up each trophic level",
+            finalAnswer:
+              "Only about 10% of energy transfers up each trophic level",
           },
         },
         {
@@ -526,17 +613,20 @@ export const lesson1032: Lesson = {
               {
                 kind: "principle",
                 name: "Water cycle",
-                statement: "Evaporation, condensation, precipitation cycle water for all life.",
+                statement:
+                  "Evaporation, condensation, precipitation cycle water for all life.",
               },
             ],
             steps: [
               {
-                reasoning: "Water evaporates, condenses and falls as rain — supplies fresh water.",
+                reasoning:
+                  "Water evaporates, condenses and falls as rain — supplies fresh water.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Plants need water for photosynthesis; all organisms need water to survive.",
+                reasoning:
+                  "Plants need water for photosynthesis; all organisms need water to survive.",
                 marks: 1,
                 markCode: "A",
               },
@@ -556,7 +646,10 @@ export const lesson1032: Lesson = {
               { id: "a", text: "Faster decomposition only" },
               { id: "b", text: "More rainfall" },
               { id: "c", text: "Increased biodiversity" },
-              { id: "d", text: "Reduced biodiversity and disrupted food chains" },
+              {
+                id: "d",
+                text: "Reduced biodiversity and disrupted food chains",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -565,7 +658,8 @@ export const lesson1032: Lesson = {
               {
                 kind: "principle",
                 name: "Habitat loss",
-                statement: "Loss of habitat reduces species numbers and destabilises ecosystems.",
+                statement:
+                  "Loss of habitat reduces species numbers and destabilises ecosystems.",
               },
             ],
             steps: [
@@ -597,7 +691,8 @@ export const lesson1032: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Use $\\frac{500 - 400}{500} \\times 100 = \\frac{100}{500} \\times 100$.",
+                reasoning:
+                  "Use $\\frac{500 - 400}{500} \\times 100 = \\frac{100}{500} \\times 100$.",
                 working: "100/500 \\times 100",
                 marks: 1,
                 markCode: "M",
@@ -618,10 +713,26 @@ export const lesson1032: Lesson = {
           totalMarks: 9,
           stem: "Review earth and environment science at Stage 9.",
           parts: [
-            { label: "a", prompt: "Describe the components of an ecosystem.", marks: 3 },
-            { label: "b", prompt: "Explain how energy flows through a food chain.", marks: 2 },
-            { label: "c", prompt: "Describe three threats to ecosystems.", marks: 2 },
-            { label: "d", prompt: "Explain why biodiversity matters.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the components of an ecosystem.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Explain how energy flows through a food chain.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Describe three threats to ecosystems.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain why biodiversity matters.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -629,13 +740,15 @@ export const lesson1032: Lesson = {
               {
                 kind: "skill",
                 name: "Ecosystem review",
-                statement: "Components + energy flow + threats + biodiversity value.",
+                statement:
+                  "Components + energy flow + threats + biodiversity value.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Producers, consumers (herbivores/carnivores), decomposers + abiotic factors.",
+                reasoning:
+                  "Producers, consumers (herbivores/carnivores), decomposers + abiotic factors.",
                 marks: 1,
                 markCode: "M",
               },
@@ -653,7 +766,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Energy flows sun→producers→consumers→decomposers; ~10% per level; arrows show direction.",
+                reasoning:
+                  "Energy flows sun→producers→consumers→decomposers; ~10% per level; arrows show direction.",
                 marks: 1,
                 markCode: "M",
               },
@@ -665,7 +779,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Habitat loss/deforestation, pollution, overexploitation, climate change (any three).",
+                reasoning:
+                  "Habitat loss/deforestation, pollution, overexploitation, climate change (any three).",
                 marks: 1,
                 markCode: "M",
               },
@@ -677,7 +792,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "High biodiversity = resilient ecosystems, more resources, better stability.",
+                reasoning:
+                  "High biodiversity = resilient ecosystems, more resources, better stability.",
                 marks: 1,
                 markCode: "M",
               },
@@ -691,16 +807,43 @@ export const lesson1032: Lesson = {
             finalAnswer:
               "(a) producers/consumers/decomposers+abiotic (b) ~10%/level (c) habitat loss/pollution/overexploitation (d) resilience",
             levels: [
-              { level: "Level 3", marks: "2-3", descriptor: "Components correct.", part: "a" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Components correct.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Three threats.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Three threats.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Reasoned.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Reasoned.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
-            commonErrors: ["Treating energy as cycling — it flows one way; nutrients cycle."],
+            commonErrors: [
+              "Treating energy as cycling — it flows one way; nutrients cycle.",
+            ],
           },
         },
       ],
@@ -714,6 +857,26 @@ export const lesson1032: Lesson = {
           {
             heading: "Scientific method",
             body: "Question → hypothesis → fair test → data → conclusion. Fair test: one independent variable changed, others controlled, repeats for reliability. Results must support the conclusion.",
+            figure: processFigure(
+              [
+                { title: "Question", subtitle: "What are we investigating?" },
+                { title: "Hypothesis", subtitle: "Testable prediction" },
+                {
+                  title: "Fair test",
+                  subtitle: "One variable changed, others controlled",
+                },
+                {
+                  title: "Data → Conclusion",
+                  subtitle:
+                    "Repeats for reliability; results must support the conclusion",
+                },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption: "Scientific investigations follow a reliable cycle.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -728,6 +891,18 @@ export const lesson1032: Lesson = {
             "Testing whether fertiliser affects plant growth — identify variables.",
           solution:
             "Independent: fertiliser amount; dependent: plant height; controlled: light, water, soil type.",
+          figure: acctTable(
+            ["Variable type", "In this experiment"],
+            [
+              ["Independent", "Amount of fertiliser"],
+              ["Dependent", "Plant height (measured)"],
+              ["Controlled", "Light, water, soil type, pot size"],
+            ],
+            {
+              caption:
+                "Only fertiliser changes — everything else stays constant.",
+            },
+          ),
         },
       },
       questions: [
@@ -903,6 +1078,11 @@ export const lesson1032: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Four readings are $4$, $5$, $3$ and $4$ cm. Calculate the mean.",
+          figure: acctTable(
+            ["Trial", "1", "2", "3", "4"],
+            [["Reading (cm)", "4", "5", "3", "4"]],
+            { caption: "Four repeat length readings." },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 4, unit: "cm" }],
@@ -948,12 +1128,14 @@ export const lesson1032: Lesson = {
             ],
             steps: [
               {
-                reasoning: "If other variables change, you cannot tell which caused the result.",
+                reasoning:
+                  "If other variables change, you cannot tell which caused the result.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Controlled variables make the test fair and the conclusion valid.",
+                reasoning:
+                  "Controlled variables make the test fair and the conclusion valid.",
                 marks: 1,
                 markCode: "A",
               },
@@ -987,7 +1169,8 @@ export const lesson1032: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Hypothesis must be testable — you can design an experiment for it.",
+                reasoning:
+                  "Hypothesis must be testable — you can design an experiment for it.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1035,8 +1218,16 @@ export const lesson1032: Lesson = {
           totalMarks: 8,
           stem: "Evaluate whether an experiment is a fair test.",
           parts: [
-            { label: "a", prompt: "Identify the variables in the experiment described.", marks: 3 },
-            { label: "b", prompt: "Judge whether it is a fair test.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the variables in the experiment described.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Judge whether it is a fair test.",
+              marks: 2,
+            },
             { label: "c", prompt: "Suggest improvements if needed.", marks: 3 },
           ],
           response: { type: "open" },
@@ -1045,13 +1236,15 @@ export const lesson1032: Lesson = {
               {
                 kind: "technique",
                 name: "Fair test evaluation",
-                statement: "One variable changed, others controlled, repeats for reliability.",
+                statement:
+                  "One variable changed, others controlled, repeats for reliability.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Correctly identify independent, dependent and controlled variables.",
+                reasoning:
+                  "Correctly identify independent, dependent and controlled variables.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1069,7 +1262,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Fair only if one variable changed and others controlled.",
+                reasoning:
+                  "Fair only if one variable changed and others controlled.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1081,7 +1275,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "e.g. add repeats, tighten controls, use more precise apparatus.",
+                reasoning:
+                  "e.g. add repeats, tighten controls, use more precise apparatus.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1101,11 +1296,36 @@ export const lesson1032: Lesson = {
             finalAnswer:
               "(a) IV/DV/controlled identified (b) fair if one variable only (c) repeats/better controls",
             levels: [
-              { level: "Level 3", marks: "2-3", descriptor: "All variables.", part: "a" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Justified.", part: "b" },
-              { level: "Level 1", marks: "0", descriptor: "Unjustified.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Specific.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "All variables.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Justified.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Unjustified.",
+                part: "b",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Specific.",
+                part: "c",
+              },
               { level: "Level 2", marks: "1", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Judging fairness without checking all variables."],
@@ -1119,7 +1339,10 @@ export const lesson1032: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Repeats gave consistent results — reliable, but validity still needs checking" },
+              {
+                id: "a",
+                text: "Repeats gave consistent results — reliable, but validity still needs checking",
+              },
               { id: "b", text: "The results are unreliable" },
               { id: "c", text: "No further testing is needed" },
               { id: "d", text: "The hypothesis is automatically true" },
@@ -1131,12 +1354,14 @@ export const lesson1032: Lesson = {
               {
                 kind: "technique",
                 name: "Reliability vs validity",
-                statement: "Consistency shows reliability; validity needs correct method.",
+                statement:
+                  "Consistency shows reliability; validity needs correct method.",
               },
             ],
             steps: [
               {
-                reasoning: "Consistent results = reliable; still need to check the test measures the right thing.",
+                reasoning:
+                  "Consistent results = reliable; still need to check the test measures the right thing.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1195,12 +1420,14 @@ export const lesson1032: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Observation/question → testable hypothesis → designed experiment.",
+                reasoning:
+                  "Observation/question → testable hypothesis → designed experiment.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Collect data → analyse → draw conclusion supported by data.",
+                reasoning:
+                  "Collect data → analyse → draw conclusion supported by data.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1220,7 +1447,10 @@ export const lesson1032: Lesson = {
               { id: "a", text: "Always delete it" },
               { id: "b", text: "Change it to fit the pattern" },
               { id: "c", text: "Ignore it completely" },
-              { id: "d", text: "Investigate the cause and repeat the measurement if needed" },
+              {
+                id: "d",
+                text: "Investigate the cause and repeat the measurement if needed",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1229,7 +1459,8 @@ export const lesson1032: Lesson = {
               {
                 kind: "technique",
                 name: "Anomalies",
-                statement: "Investigate cause; repeat or exclude only with justification.",
+                statement:
+                  "Investigate cause; repeat or exclude only with justification.",
               },
             ],
             steps: [
@@ -1239,7 +1470,8 @@ export const lesson1032: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Investigate the cause and repeat the measurement if needed",
+            finalAnswer:
+              "Investigate the cause and repeat the measurement if needed",
           },
         },
         {
@@ -1288,10 +1520,26 @@ export const lesson1032: Lesson = {
           totalMarks: 9,
           stem: "Review working scientifically at Stage 9 checkpoint.",
           parts: [
-            { label: "a", prompt: "Describe how to plan a fair test.", marks: 3 },
-            { label: "b", prompt: "Explain the three variable types.", marks: 2 },
-            { label: "c", prompt: "Describe how to ensure reliable results.", marks: 2 },
-            { label: "d", prompt: "Explain how conclusions must relate to data.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe how to plan a fair test.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Explain the three variable types.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Describe how to ensure reliable results.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain how conclusions must relate to data.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1299,13 +1547,15 @@ export const lesson1032: Lesson = {
               {
                 kind: "skill",
                 name: "Working scientifically",
-                statement: "Fair test→variables→reliability→conclusion follows data.",
+                statement:
+                  "Fair test→variables→reliability→conclusion follows data.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Identify variables, control others, choose apparatus, repeat trials.",
+                reasoning:
+                  "Identify variables, control others, choose apparatus, repeat trials.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1323,7 +1573,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Independent (changed), dependent (measured), controlled (kept same).",
+                reasoning:
+                  "Independent (changed), dependent (measured), controlled (kept same).",
                 marks: 1,
                 markCode: "M",
               },
@@ -1335,7 +1586,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Repeat trials, average results, control variables, precise equipment.",
+                reasoning:
+                  "Repeat trials, average results, control variables, precise equipment.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1347,7 +1599,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Conclusion must be supported by the data — cannot claim beyond evidence.",
+                reasoning:
+                  "Conclusion must be supported by the data — cannot claim beyond evidence.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1361,13 +1614,38 @@ export const lesson1032: Lesson = {
             finalAnswer:
               "(a) variables/controls/repeats (b) IV/DV/controlled (c) repeat+average (d) conclusion follows data",
             levels: [
-              { level: "Level 3", marks: "2-3", descriptor: "Complete.", part: "a" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Complete.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Reasoned.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Reasoned.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Conclusion not matching the data collected."],
@@ -1385,6 +1663,28 @@ export const lesson1032: Lesson = {
           {
             heading: "Mixed practice",
             body: "Checkpoint questions combine rocks and the water cycle, environmental change and experimental design. Support answers with evidence.",
+            figure: acctTable(
+              ["Topic mix", "Key idea"],
+              [
+                ["Rock cycle", "Igneous → sedimentary → metamorphic → magma"],
+                [
+                  "Water cycle",
+                  "Evaporation → condensation → precipitation → runoff",
+                ],
+                [
+                  "Environmental change",
+                  "Greenhouse effect; human impacts like deforestation",
+                ],
+                [
+                  "Experimental design",
+                  "Fair tests, variables, repeats, evaluation",
+                ],
+              ],
+              {
+                caption:
+                  "Mixed questions integrate earth science and working scientifically.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -1404,6 +1704,18 @@ export const lesson1032: Lesson = {
             "Why should a student repeat a measurement three times and calculate a mean?",
           solution:
             "Repeating reduces the effect of random error and makes the result more reliable.",
+          figure: acctTable(
+            ["Step", "Why it helps"],
+            [
+              ["Repeat measurement", "Random errors cancel out across trials"],
+              ["Calculate mean", "Averages the values for a best estimate"],
+              [
+                "Compare repeats",
+                "Identifies anomalies that should be excluded",
+              ],
+            ],
+            { caption: "Repeats + mean = a reliable result." },
+          ),
         },
       },
       questions: [
@@ -1570,7 +1882,8 @@ export const lesson1032: Lesson = {
               {
                 kind: "definition",
                 name: "Sedimentary rock",
-                statement: "Forms from layers of sediment compressed over time.",
+                statement:
+                  "Forms from layers of sediment compressed over time.",
               },
             ],
             steps: [
@@ -1628,7 +1941,8 @@ export const lesson1032: Lesson = {
               {
                 kind: "definition",
                 name: "Rock types",
-                statement: "Igneous (cooled magma/lava), sedimentary (compacted sediments), metamorphic (heat/pressure).",
+                statement:
+                  "Igneous (cooled magma/lava), sedimentary (compacted sediments), metamorphic (heat/pressure).",
               },
             ],
             steps: [
@@ -1638,12 +1952,14 @@ export const lesson1032: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Sedimentary: layers of sediment compressed and cemented.",
+                reasoning:
+                  "Sedimentary: layers of sediment compressed and cemented.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Metamorphic: existing rock changed by heat and pressure.",
+                reasoning:
+                  "Metamorphic: existing rock changed by heat and pressure.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1719,9 +2035,22 @@ export const lesson1032: Lesson = {
           totalMarks: 8,
           stem: "Explain the enhanced greenhouse effect and human contributions.",
           parts: [
-            { label: "a", prompt: "Explain the natural greenhouse effect.", marks: 3 },
-            { label: "b", prompt: "Describe two human activities that increase greenhouse gases.", marks: 2 },
-            { label: "c", prompt: "State two consequences of global warming.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Explain the natural greenhouse effect.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Describe two human activities that increase greenhouse gases.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "State two consequences of global warming.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1729,13 +2058,15 @@ export const lesson1032: Lesson = {
               {
                 kind: "law",
                 name: "Greenhouse effect",
-                statement: "Greenhouse gases trap infrared radiation, warming the atmosphere.",
+                statement:
+                  "Greenhouse gases trap infrared radiation, warming the atmosphere.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Sunlight warms Earth; surface emits infrared; greenhouse gases trap some heat.",
+                reasoning:
+                  "Sunlight warms Earth; surface emits infrared; greenhouse gases trap some heat.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1753,7 +2084,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Burning fossil fuels; deforestation — any two valid.",
+                reasoning:
+                  "Burning fossil fuels; deforestation — any two valid.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1765,7 +2097,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Rising sea levels, more extreme weather, habitat loss, crop changes (any two).",
+                reasoning:
+                  "Rising sea levels, more extreme weather, habitat loss, crop changes (any two).",
                 marks: 1,
                 markCode: "M",
               },
@@ -1785,11 +2118,31 @@ export const lesson1032: Lesson = {
             finalAnswer:
               "(a) gases trap IR heat (b) fossil fuels/deforestation (c) sea levels/extreme weather",
             levels: [
-              { level: "Level 3", marks: "2-3", descriptor: "Mechanism clear.", part: "a" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Mechanism clear.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Two consequences.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Two consequences.",
+                part: "c",
+              },
               { level: "Level 2", marks: "1", descriptor: "One.", part: "c" },
             ],
             commonErrors: ["Confusing greenhouse effect with ozone depletion."],
@@ -1815,12 +2168,14 @@ export const lesson1032: Lesson = {
               {
                 kind: "definition",
                 name: "Evaporation",
-                statement: "Liquid water becomes vapour and enters the atmosphere.",
+                statement:
+                  "Liquid water becomes vapour and enters the atmosphere.",
               },
             ],
             steps: [
               {
-                reasoning: "Evaporation (and transpiration) puts water vapour into air.",
+                reasoning:
+                  "Evaporation (and transpiration) puts water vapour into air.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1833,6 +2188,11 @@ export const lesson1032: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Four experiment repeats give values $9$, $11$, $10$ and $10$ cm³. Calculate the mean.",
+          figure: acctTable(
+            ["Repeat", "1", "2", "3", "4"],
+            [["Volume (cm³)", "9", "11", "10", "10"]],
+            { caption: "Four repeated gas-volume measurements." },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 10, unit: "cm³" }],
@@ -1873,12 +2233,14 @@ export const lesson1032: Lesson = {
               {
                 kind: "technique",
                 name: "Fair test",
-                statement: "One variable changed; all others controlled; repeats for reliability.",
+                statement:
+                  "One variable changed; all others controlled; repeats for reliability.",
               },
             ],
             steps: [
               {
-                reasoning: "Change only the independent variable; keep all others constant.",
+                reasoning:
+                  "Change only the independent variable; keep all others constant.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1903,7 +2265,10 @@ export const lesson1032: Lesson = {
               { id: "a", text: "Taking a single careful reading" },
               { id: "b", text: "Using rough estimates" },
               { id: "c", text: "Guessing the result" },
-              { id: "d", text: "Repeating measurements and calculating a mean" },
+              {
+                id: "d",
+                text: "Repeating measurements and calculating a mean",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1917,7 +2282,8 @@ export const lesson1032: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Multiple readings + mean cancel out random variations.",
+                reasoning:
+                  "Multiple readings + mean cancel out random variations.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1930,6 +2296,15 @@ export const lesson1032: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "Burning $100$ kg of coal releases $40$ kg of carbon dioxide. Calculate the percentage of the coal mass released as $CO_2$.",
+          figure: acctTable(
+            ["Substance", "Mass (kg)", "% of coal mass"],
+            [
+              ["Coal burned", "100", "100%"],
+              ["$CO_2$ released", "40", "?"],
+              ["Other products", "60", "?"],
+            ],
+            { caption: "Percentage = part $\\div$ whole $\\times\\ 100\\%$." },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 40, unit: "%" }],
@@ -1965,10 +2340,26 @@ export const lesson1032: Lesson = {
           totalMarks: 9,
           stem: "Mixed checkpoint: apply earth science, environment and working scientifically skills.",
           parts: [
-            { label: "a", prompt: "Describe the rock cycle briefly.", marks: 3 },
-            { label: "b", prompt: "Explain the greenhouse effect and one human impact.", marks: 2 },
-            { label: "c", prompt: "Describe how to plan a fair test.", marks: 2 },
-            { label: "d", prompt: "Explain how to evaluate experimental results.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the rock cycle briefly.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Explain the greenhouse effect and one human impact.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Describe how to plan a fair test.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain how to evaluate experimental results.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1982,7 +2373,8 @@ export const lesson1032: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Molten rock cools → igneous; weathering/erosion → sediments → sedimentary; heat/pressure → metamorphic; melting returns to magma.",
+                reasoning:
+                  "Molten rock cools → igneous; weathering/erosion → sediments → sedimentary; heat/pressure → metamorphic; melting returns to magma.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2000,7 +2392,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Greenhouse gases trap infrared → warming; human impact e.g. fossil fuel burning raises CO₂.",
+                reasoning:
+                  "Greenhouse gases trap infrared → warming; human impact e.g. fossil fuel burning raises CO₂.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2012,7 +2405,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Identify variables, control others, choose apparatus, repeat trials.",
+                reasoning:
+                  "Identify variables, control others, choose apparatus, repeat trials.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2024,7 +2418,8 @@ export const lesson1032: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Check reliability (repeats), validity (correct method), identify errors, suggest improvements.",
+                reasoning:
+                  "Check reliability (repeats), validity (correct method), identify errors, suggest improvements.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2038,16 +2433,98 @@ export const lesson1032: Lesson = {
             finalAnswer:
               "(a) igneous→sedimentary→metamorphic→magma (b) gases trap heat+CO₂ (c) variables/controls/repeats (d) reliability/validity/errors",
             levels: [
-              { level: "Level 3", marks: "2-3", descriptor: "Cycle correct.", part: "a" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Cycle correct.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Complete.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Complete.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
-            commonErrors: ["Answering topics separately — checkpoint questions integrate skills."],
+            commonErrors: [
+              "Answering topics separately — checkpoint questions integrate skills.",
+            ],
+          },
+        },
+        {
+          id: "cils-u10-s9-mx-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A student investigates how watering frequency affects seedling growth. The table shows mean heights after two weeks. (a) Identify the independent and dependent variables. (b) State the trend in the data. (c) Explain the trend. (d) Suggest one improvement to make the experiment more reliable.",
+          figure: acctTable(
+            ["Watering frequency", "Mean seedling height (cm)"],
+            [
+              ["Once per week", "4.1"],
+              ["Twice per week", "7.6"],
+              ["Daily", "9.8"],
+              ["Twice daily", "9.9"],
+            ],
+            { caption: "Seedling height vs watering frequency." },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Fair test + data",
+                statement:
+                  "Identify variables, read the trend, explain it, evaluate reliability.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Independent variable: watering frequency; dependent variable: seedling height.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Height increases with watering frequency up to daily; twice-daily gives almost no extra growth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Water is needed for photosynthesis and transport of minerals; too little water limits growth, but excess adds little benefit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "e.g. repeat each treatment several times and use the mean, or control light/soil type.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) frequency→height (b) rises then levels off (c) water needed for photosynthesis/transport (d) repeat trials / control variables",
           },
         },
       ],

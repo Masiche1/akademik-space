@@ -8,6 +8,7 @@ export const unit9: Unit = {
   id: "olm-u9",
   code: "9",
   title: "Transformations and Vectors",
-  description: "Reflections, rotations, translations, enlargements, column vectors and vector geometry.",
+  description:
+    "Reflections, rotations, translations, enlargements, column vectors and vector geometry.",
   lessons: [lesson91, lesson92, lesson93, lesson94],
 };

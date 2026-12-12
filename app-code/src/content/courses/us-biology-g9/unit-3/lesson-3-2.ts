@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  processFigure,
+  punnettFigure,
+} from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "bio9-u3-lesson-3-2",
@@ -59,10 +64,30 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "The cell cycle and mitosis",
+            figure: processFigure(
+              [
+                { title: "Interphase", subtitle: "G1, S (DNA replicates), G2", icon: "book-open" },
+                { title: "Prophase", subtitle: "Chromosomes condense", icon: "repeat" },
+                { title: "Metaphase", subtitle: "Chromosomes line up at equator", icon: "arrow-right" },
+                { title: "Anaphase", subtitle: "Sister chromatids separate", icon: "zap" },
+                { title: "Telophase + cytokinesis", subtitle: "Two identical daughter cells", icon: "check-circle" },
+              ],
+              { caption: "The stages of the cell cycle and mitosis" },
+            ),
             body: "Body cells grow and divide in the **cell cycle**. Most of the cycle is **interphase**, made up of G1 (growth), S (DNA is replicated, so each chromosome becomes two identical **sister chromatids**) and G2 (more growth and preparation). Then **mitosis** (M phase) divides the nucleus, and **cytokinesis** divides the cytoplasm.\n\nThe stages of mitosis are:\n\n- **Prophase:** chromosomes condense and become visible; the nuclear envelope breaks down.\n- **Metaphase:** chromosomes line up along the middle (equator) of the cell.\n- **Anaphase:** sister chromatids are pulled apart to opposite poles.\n- **Telophase:** two new nuclei form and the chromosomes uncoil.\n\nThe result is two **genetically identical** diploid daughter cells. Mitosis is used for growth, repair and asexual reproduction.",
           },
           {
             heading: "Control of the cycle and cancer",
+            figure: acctTable(
+              ["Checkpoint", "What is checked"],
+              [
+                ["G1 checkpoint", "Cell size, nutrients, growth signals"],
+                ["G2 checkpoint", "DNA replication complete and accurate"],
+                ["Spindle checkpoint", "All chromosomes attached to spindle"],
+                ["Cancer", "Checkpoint failure -> uncontrolled division"],
+              ],
+              { caption: "Cell-cycle checkpoints guard against uncontrolled division" },
+            ),
             body: "Checkpoints in the cell cycle, controlled by proteins, make sure DNA is undamaged and fully copied before a cell divides. **Cancer** happens when mutations in genes that control the cell cycle let cells ignore these checkpoints and divide without control. The cells form a mass called a **tumor**. A benign tumor stays in one place; a malignant tumor can invade other tissues and spread (metastasize).\n\nCarcinogens such as tobacco smoke and ultraviolet radiation raise the mutation rate. Because cancer cells divide more often, a larger proportion of them are found in mitosis in a tissue sample. If in a sample of cells counted under a microscope $m$ are in mitosis out of $N$ cells, the **mitotic index** is $\\dfrac{m}{N}$.",
           },
         ],
@@ -85,6 +110,14 @@ export const lesson32: Lesson = {
         workedExample: {
           problem:
             "A student counts 250 cells in a root tip. 40 are in mitosis. Calculate the mitotic index as a percentage.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Total cells counted", "250"],
+              ["Cells in mitosis", "40"],
+            ],
+            { caption: "Mitotic index = cells in mitosis / total cells x 100%" },
+          ),
           solution:
             "Mitotic index $= \\dfrac{40}{250} = 0.16$, which is $16\\%$.",
         },
@@ -378,10 +411,21 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Meiosis: halving the chromosome number",
+            figure: processFigure(
+              [
+                { title: "Meiosis I", subtitle: "Homologous pairs separate; 2n -> n", icon: "repeat" },
+                { title: "Meiosis II", subtitle: "Sister chromatids separate; still n", icon: "repeat" },
+                { title: "Gametes", subtitle: "Four haploid cells", icon: "check-circle" },
+              ],
+              { caption: "Meiosis halves the chromosome number and produces four haploid gametes" },
+            ),
             body: "**Meiosis** makes gametes (sperm and eggs) in the reproductive organs. A diploid cell ($2n = 46$ in humans) divides twice, after one round of DNA replication, to produce **four genetically different haploid cells** ($n = 23$).\n\n- **Meiosis I:** homologous chromosomes pair up, then are separated, so each cell receives one chromosome from each pair. This halves the chromosome number.\n- **Meiosis II:** sister chromatids are separated, like mitosis, giving four haploid cells.\n\nAt fertilization, two haploid gametes fuse to form a diploid **zygote**, which restores the chromosome number: $23 + 23 = 46$. Without meiosis, the chromosome number would double in every generation.",
           },
           {
             heading: "Sources of variation",
+            figure: punnettFigure({
+              caption: "Independent assortment and crossing over shuffle alleles, so gametes differ",
+            }),
             body: "Meiosis creates new combinations of alleles in three ways.\n\n- **Crossing over:** in prophase I, homologous chromosomes swap segments, creating chromosomes with new combinations of alleles (recombinants).\n- **Independent assortment:** each homologous pair lines up at the equator in a random orientation at metaphase I, so maternal and paternal chromosomes are shuffled into gametes. With $n$ pairs, there are $2^n$ possible combinations (ignoring crossing over). In humans $n = 23$, so $2^{23} = 8\\,388\\,608$.\n- **Random fertilization:** any sperm can fuse with any egg.\n\nErrors can occur. In **nondisjunction**, chromosomes fail to separate, giving gametes with an extra or missing chromosome. Trisomy 21 (Down syndrome) is caused by an extra copy of chromosome 21.",
           },
         ],
@@ -404,6 +448,15 @@ export const lesson32: Lesson = {
         workedExample: {
           problem:
             "A fruit fly has a diploid number of 8. How many different combinations of chromosomes are possible in its gametes from independent assortment alone?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Diploid number (2n)", "8"],
+              ["Homologous pairs (n)", "4"],
+              ["Combinations = 2^n", "16"],
+            ],
+            { caption: "Independent assortment: 2^n possible gamete combinations" },
+          ),
           solution:
             "The diploid number is 8, so there are $8 \\div 2 = 4$ homologous pairs. The number of combinations is $2^4 = 16$.",
         },
@@ -690,6 +743,58 @@ export const lesson32: Lesson = {
             ],
             examinerNote:
               "(d) Allow homologous pairs / chromosome pairs for homologous chromosomes. (e) Credit any two reasons plus the evaluative conclusion for 3 marks.",
+          },
+        },
+        {
+          id: "bio9-u3-meiosis-variation-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The Punnett square shows a cross between two heterozygous parents (Tt x Tt) for a trait where the recessive allele t produces a different phenotype.\n\nUsing the figure, calculate the percentage of offspring expected to show the recessive phenotype.",
+          figure: punnettFigure({
+            rowHeader: ["T", "t"],
+            colHeader: ["T", "t"],
+            cells: ["TT", "Tt", "Tt", "tt"],
+            caption: "Punnett square for a Tt x Tt cross",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Recessive phenotype", answer: 25, unit: "%" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Punnett square",
+                statement:
+                  "Each cell is equally likely; the recessive phenotype appears only for the tt genotype.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Identify the genotype(s) that show the recessive phenotype: only tt.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Count the tt cells out of the four possible offspring.",
+                working: "1\\text{ of }4=\\frac{1}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Convert the fraction to a percentage.",
+                working: "\\frac{1}{4}\\times100=25\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "25%",
+            commonErrors: [
+              "Answering 50% by counting all cells containing t.",
+              "Counting Tt as showing the recessive phenotype.",
+            ],
+            examinerNote: "B1 tt only. M1 1/4. A1 25%.",
           },
         },
       ],

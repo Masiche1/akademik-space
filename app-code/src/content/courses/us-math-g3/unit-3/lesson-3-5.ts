@@ -26,6 +26,29 @@ export const lesson35: Lesson = {
           {
             heading: "All division skills",
             body: "Divide using **facts**, **inverse multiplication**, **break-apart**, and **repeated subtraction**. Be **fluent** and always **check** your answer.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Division strategies",
+                  columns: ["Strategy", "Example", "Answer"],
+                  rows: [
+                    [
+                      "Multiplication fact",
+                      "$72 \\div 8$ (since $8 \\times 9 = 72$)",
+                      "9",
+                    ],
+                    [
+                      "Break apart",
+                      "$96 \\div 8 = 80 \\div 8 + 16 \\div 8$",
+                      "12",
+                    ],
+                    ["Skip count back", "$63 \\div 7$", "9"],
+                  ],
+                },
+              ],
+              caption: "Pick the strategy that fits.",
+            },
           },
           {
             heading: "Put it together",
@@ -33,11 +56,28 @@ export const lesson35: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Divide review", statement: "Facts + strategies + fluency + check = all skills." },
+          {
+            name: "Divide review",
+            statement: "Facts + strategies + fluency + check = all skills.",
+          },
         ],
         workedExample: {
-          problem: "Solve $72 \\div 8$ and $96 \\div 8$ using different strategies.",
+          problem:
+            "Solve $72 \\div 8$ and $96 \\div 8$ using different strategies.",
           solution: "9 and 12 — using facts and break-apart.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two problems",
+                columns: ["Problem", "Strategy", "Answer"],
+                rows: [
+                  ["$72 \\div 8$", "Fact: $8 \\times 9$", "9"],
+                  ["$96 \\div 8$", "Break apart: $10 + 2$", "12"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -47,47 +87,45 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "Division skills include...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only facts"
-                    },
-                    {
-                              "id": "b",
-                              "text": "facts, strategies, fluency, check"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only strategies"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only facts"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only facts",
+              },
+              {
+                id: "b",
+                text: "facts, strategies, fluency, check",
+              },
+              {
+                id: "c",
+                text: "only strategies",
+              },
+              {
+                id: "d",
+                text: "only facts",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All division skills."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All division skills.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**all skills**",
-          "commonErrors": [
-                    "Lists one skill."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All division skills.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All division skills.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**all skills**",
+            commonErrors: ["Lists one skill."],
+          },
         },
         {
           id: "m3-u3-divide-review-q2",
@@ -95,51 +133,37 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "Solve $56 \\div 7$, $84 \\div 7$, and $91 \\div 7$. Show strategy for at least one.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "All divide",
-                                                  "Facts + strategies."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "All divide",
-                                                  "Facts + strategies."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Solves all three.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    },
-                    {
-                              "reasoning": "Shows strategy.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    }
-          ],
-          "commonErrors": [
-                    "**8, 12, 13**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [["skill", "All divide", "Facts + strategies."]],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [["skill", "All divide", "Facts + strategies."]],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Solves all three.",
+                marks: 1,
+                markCode: "M1",
+              },
+              {
+                reasoning: "Shows strategy.",
+                marks: 1,
+                markCode: "M1",
+              },
+            ],
+            commonErrors: ["**8, 12, 13**"],
+          },
         },
         {
           id: "m3-u3-divide-review-q3",
@@ -147,287 +171,1170 @@ export const lesson35: Lesson = {
           totalMarks: 1,
           stem: "$77 \\div 7$ equals...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "10"
-                    },
-                    {
-                              "id": "b",
-                              "text": "11"
-                    },
-                    {
-                              "id": "c",
-                              "text": "12"
-                    },
-                    {
-                              "id": "d",
-                              "text": "13"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "10",
+              },
+              {
+                id: "b",
+                text: "11",
+              },
+              {
+                id: "c",
+                text: "12",
+              },
+              {
+                id: "d",
+                text: "13",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "7 x 11 = 77."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "7 x 11 = 77.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "11",
-          "commonErrors": [
-                    "Wrong quotient."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "7 x 11 = 77.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "7 x 11 = 77.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "11",
+            commonErrors: ["Wrong quotient."],
+          },
         },
         {
           id: "m3-u3-divide-review-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Divide\" mean?",
+          stem: 'What does the word "Divide" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Division equation."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Split into equal groups."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Answer."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Opposite of multiply."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Division equation.",
+              },
+              {
+                id: "b",
+                text: "Split into equal groups.",
+              },
+              {
+                id: "c",
+                text: "Answer.",
+              },
+              {
+                id: "d",
+                text: "Opposite of multiply.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Divide\" means Split into equal groups."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Divide\" means Split into equal groups.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Divide** = Split into equal groups.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Divide" means Split into equal groups.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Divide" means Split into equal groups.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Divide** = Split into equal groups.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u3-divide-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Fact\" mean?",
+          stem: 'What does the word "Fact" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Answer."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Opposite of multiply."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Division equation."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Answer.",
+              },
+              {
+                id: "b",
+                text: "Opposite of multiply.",
+              },
+              {
+                id: "c",
+                text: "Way to solve.",
+              },
+              {
+                id: "d",
+                text: "Division equation.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Fact\" means Division equation."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Fact\" means Division equation.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Fact** = Division equation.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Fact" means Division equation.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Fact" means Division equation.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Fact** = Division equation.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u3-divide-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Quotient\" mean?",
+          stem: 'What does the word "Quotient" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Opposite of multiply."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Answer."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Split into parts."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Opposite of multiply.",
+              },
+              {
+                id: "b",
+                text: "Answer.",
+              },
+              {
+                id: "c",
+                text: "Way to solve.",
+              },
+              {
+                id: "d",
+                text: "Split into parts.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Quotient\" means Answer."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Quotient\" means Answer.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Quotient** = Answer.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Quotient" means Answer.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Quotient" means Answer.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Quotient** = Answer.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u3-divide-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Inverse\" mean?",
+          stem: 'What does the word "Inverse" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Split into parts."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Fast recall."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Opposite of multiply."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Way to solve.",
+              },
+              {
+                id: "b",
+                text: "Split into parts.",
+              },
+              {
+                id: "c",
+                text: "Fast recall.",
+              },
+              {
+                id: "d",
+                text: "Opposite of multiply.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Inverse\" means Opposite of multiply."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Inverse\" means Opposite of multiply.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Inverse** = Opposite of multiply.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Inverse" means Opposite of multiply.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Inverse" means Opposite of multiply.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Inverse** = Opposite of multiply.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u3-divide-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Strategy\" mean?",
+          stem: 'What does the word "Strategy" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Split into parts."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Fast recall."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Verify answer."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Split into parts.",
+              },
+              {
+                id: "b",
+                text: "Way to solve.",
+              },
+              {
+                id: "c",
+                text: "Fast recall.",
+              },
+              {
+                id: "d",
+                text: "Verify answer.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Strategy\" means Way to solve."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Strategy\" means Way to solve.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Strategy** = Way to solve.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Strategy" means Way to solve.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Strategy" means Way to solve.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Strategy** = Way to solve.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m3-u3-divide-review-qf1",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows four division calculations. One answer is wrong. Which one?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Division calculations",
+                columns: ["Calculation", "Answer"],
+                rows: [
+                  ["$56 \\div 7$", "8"],
+                  ["$81 \\div 9$", "9"],
+                  ["$64 \\div 8$", "9"],
+                  ["$45 \\div 5$", "9"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$56 \\div 7$" },
+              { id: "b", text: "$81 \\div 9$" },
+              { id: "c", text: "$64 \\div 8$" },
+              { id: "d", text: "$45 \\div 5$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Checking division",
+                statement: "Multiply the quotient by the divisor to check.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$8 \\times 8 = 64$, so $64 \\div 8 = 8$, not 9 — this row is wrong. The others check: 8, 9, 9.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $64 \\div 8$",
+            commonErrors: [
+              "Assuming all quotients of 8 or 9 must be right without checking.",
+            ],
+          },
+        },
+        {
+          id: "m3-u3-divide-review-qf2",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The array shows 9 rows of 8 counters shared equally. What is $72 \\div 9$?",
+          figure: {
+            kind: "labeled",
+            view: { width: 386, height: 388 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 282,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 324,
+                y: 318,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "9 rows", at: [8, 192], anchor: "middle" },
+              { text: "8 columns", at: [198, 370], anchor: "middle" },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Division as equal groups",
+                statement: "The quotient is the size of each equal group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each row has 8 counters: $72 \\div 9 = 8$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "The answer is 8.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "8",
+            commonErrors: [
+              "Answering 9 — that is the number of groups, not the group size.",
+            ],
+          },
         },
       ],
     },

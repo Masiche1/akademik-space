@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Online Safety and Digital Citizenship",
   description:
     "Y3-Y6: Staying safe online, privacy and passwords, cyberbullying, safe searching, downloads, digital footprint, copyright.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

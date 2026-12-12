@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { coordFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson61: Lesson = {
   id: "cipum-u6-lesson-6-1",
@@ -37,14 +38,86 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Arithmetic",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Complex arithmetic",
+                  columns: ["Operation", "Rule"],
+                  rows: [
+                    ["Add", "$(x_1+iy_1)+(x_2+iy_2)=(x_1+x_2)+i(y_1+y_2)$"],
+                    ["Multiply", "$(x_1x_2-y_1y_2)+i(x_1y_2+x_2y_1)$"],
+                    ["Divide", "multiply by conjugate"],
+                    ["Powers of $i$", "$i^2=-1,\\ i^3=-i,\\ i^4=1$"],
+                  ],
+                },
+              ],
+            },
             body: "**Addition**: (x₁+iy₁) + (x₂+iy₂) = (x₁+x₂) + i(y₁+y₂). **Multiplication**: (x₁+iy₁)(x₂+iy₂) = (x₁x₂−y₁y₂) + i(x₁y₂+x₂y₁). **Division**: multiply by conjugate of denominator. **i² = −1**, i³ = −i, i⁴ = 1.",
           },
           {
             heading: "Modulus, argument, conjugate",
+            figure: coordFigure({
+              view: { x: [-1, 6], y: [-1, 6] },
+              elements: [
+                { t: "point", at: [0, 0], label: "O" },
+                {
+                  t: "point",
+                  at: [3, 4],
+                  label: "$z=3+4i$",
+                  labelOffset: [0.3, 0.3],
+                },
+                {
+                  t: "point",
+                  at: [3, -4],
+                  label: "$z^*=3-4i$",
+                  labelOffset: [0.3, -0.5],
+                },
+                { t: "segment", from: [0, 0], to: [3, 4] },
+                { t: "segment", from: [3, 4], to: [3, -4], dashed: true },
+                { t: "circle", center: [0, 0], r: 5, dashed: true },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [5, 0],
+                  to: [3, 4],
+                  radius: 1,
+                  label: "$\\arg z$",
+                },
+              ],
+              caption:
+                "$|z|=5$; conjugate $z^*$ is the reflection in the real axis.",
+            }),
             body: "**|z|** = √(x²+y²). **arg(z)** = arctan(y/x) adjusted for quadrant — principal value in (−π, π]. **Conjugate** z* = x−iy. Properties: |z|² = zz*, arg(z*) = −arg(z).",
           },
           {
             heading: "Argand diagram",
+            figure: coordFigure({
+              view: { x: [-5, 5], y: [-5, 5] },
+              elements: [
+                { t: "point", at: [0, 0], label: "O" },
+                { t: "segment", from: [-4, 0], to: [4, 0] },
+                { t: "segment", from: [0, -4], to: [0, 4] },
+                { t: "label", at: [4, -0.4], text: "Re", anchor: "start" },
+                { t: "label", at: [-0.4, 4], text: "Im", anchor: "end" },
+                {
+                  t: "point",
+                  at: [3, 1],
+                  label: "$3+i$",
+                  labelOffset: [0.3, 0.3],
+                },
+                {
+                  t: "point",
+                  at: [-1, 2],
+                  label: "$-1+2i$",
+                  labelOffset: [-0.2, 0.3],
+                },
+                { t: "segment", from: [0, 0], to: [3, 1], dashed: true },
+                { t: "segment", from: [0, 0], to: [-1, 2], dashed: true },
+              ],
+              caption:
+                "Addition is vector addition; multiplication by $i$ rotates $90°$ anticlockwise.",
+            }),
             body: "Complex numbers plotted as points (x, y) — real axis horizontal, imaginary vertical. Addition = vector addition. Multiplication by i = rotation by 90° anticlockwise.",
           },
         ],
@@ -60,9 +133,121 @@ export const lesson61: Lesson = {
         workedExample: {
           problem: "Find modulus and argument of z = 3 + 4i.",
           solution: "|z| = √(9+16) = 5. arg(z) = arctan(4/3) ≈ 0.927 rad.",
+          figure: coordFigure({
+            view: { x: [-1, 6], y: [-1, 6] },
+            elements: [
+              { t: "point", at: [0, 0], label: "O" },
+              {
+                t: "point",
+                at: [3, 4],
+                label: "$z=3+4i$",
+                labelOffset: [0.3, 0.3],
+              },
+              { t: "segment", from: [0, 0], to: [3, 4] },
+              { t: "circle", center: [0, 0], r: 5, dashed: true },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [5, 0],
+                to: [3, 4],
+                radius: 1,
+                label: "$\\arg z$",
+              },
+            ],
+            caption: "$|z|=5$; $\\arg z\\approx0.927$ rad.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u6-c1-q31",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Find the modulus and argument of $z = -2 + 2i$.",
+          figure: coordFigure({
+            view: { x: [-4, 2], y: [-1, 4] },
+            elements: [
+              { t: "point", at: [0, 0], label: "O" },
+              {
+                t: "point",
+                at: [-2, 2],
+                label: "$z$",
+                labelOffset: [-0.2, 0.3],
+              },
+              { t: "segment", from: [0, 0], to: [-2, 2] },
+              { t: "circle", center: [0, 0], r: 2.83, dashed: true },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [2.83, 0],
+                to: [-2, 2],
+                radius: 0.6,
+                label: "$\\arg z$",
+              },
+            ],
+            caption: "Second quadrant: $\\arg z=\\pi-\\arctan(1)$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Modulus & argument",
+                statement: "$|z|=\\sqrt{x^2+y^2}$; quadrant-aware $\\arg$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$|z|=\\sqrt{4+4}=2\\sqrt2\\approx2.83$; $\\arg z=\\pi-\\frac{\\pi}{4}=\\frac{3\\pi}{4}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $2\\sqrt2$; $\\frac{3\\pi}{4}$ rad.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$2\\sqrt2$; $\\frac{3\\pi}{4}$",
+          },
+        },
+        {
+          id: "cipum-u6-c1-q32",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Given $z_1 = 1 + 2i$ and $z_2 = 3 - i$, find $z_1 z_2$ and $\\frac{z_1}{z_2}$ in Cartesian form.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Complex arithmetic",
+                statement: "Multiply; divide by conjugate.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$z_1z_2=(1\\cdot3-2\\cdot(-1))+i(1\\cdot(-1)+2\\cdot3)=5+5i$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\frac{z_1}{z_2}=\\frac{(1+2i)(3+i)}{10}=\\frac{1+7i}{10}=0.1+0.7i$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $5+5i$; $0.1+0.7i$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$5+5i$; $0.1+0.7i$",
+          },
+        },
         {
           id: "cipum-u6-c1-q1",
           difficulty: "foundation",
@@ -76,7 +261,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "i" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -99,7 +284,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "3 − 4i" },
               { id: "d", text: "−3 + 4i" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -126,7 +311,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "5" },
               { id: "d", text: "7" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -149,7 +334,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "−1" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -176,7 +361,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "5" },
               { id: "d", text: "−2" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -199,7 +384,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "2" },
               { id: "d", text: "5" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -222,7 +407,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "5 − i" },
               { id: "d", text: "6 − i" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -251,7 +436,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "2" },
               { id: "d", text: "1 + 2i" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -278,7 +463,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "π" },
               { id: "d", text: "π/4" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -305,7 +490,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "Have opposite modulus" },
               { id: "d", text: "Are unrelated" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -332,7 +517,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "5 + 5i" },
               { id: "d", text: "7 − i" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -359,7 +544,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "−i" },
               { id: "d", text: "1" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -386,7 +571,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "25" },
               { id: "d", text: "7" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -409,7 +594,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "π/4" },
               { id: "d", text: "3π/4" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -436,7 +621,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "180°" },
               { id: "d", text: "No rotation" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -465,7 +650,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "0" },
               { id: "d", text: "z²" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -492,7 +677,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "4 + 3i" },
               { id: "d", text: "2 − i" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -519,7 +704,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "π − arg(z)" },
               { id: "d", text: "−arg(z)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -548,7 +733,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "π/2" },
               { id: "d", text: "0" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -689,7 +874,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "−2 − 2i" },
               { id: "d", text: "2 + 2i" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -780,7 +965,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "−1" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -899,14 +1084,103 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Polar form",
+            figure: coordFigure({
+              view: { x: [-1, 4], y: [-1, 4] },
+              elements: [
+                { t: "point", at: [0, 0], label: "O" },
+                {
+                  t: "point",
+                  at: [1, 1],
+                  label: "$z=1+i$",
+                  labelOffset: [0.3, 0.3],
+                },
+                { t: "segment", from: [0, 0], to: [1, 1] },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [1.8, 0],
+                  to: [1, 1],
+                  radius: 0.6,
+                  label: "$\\theta$",
+                },
+                {
+                  t: "label",
+                  at: [1.6, 0.5],
+                  text: "$r=\\sqrt2$",
+                  anchor: "start",
+                },
+              ],
+              caption:
+                "$z=r(\\cos\\theta+i\\sin\\theta)$ — modulus and argument.",
+            }),
             body: "**z = r(cos θ + i sin θ)** where r = |z|, θ = arg(z). Also **z = re^(iθ)** (Euler form). Conversion: x = r cos θ, y = r sin θ. r = √(x²+y²), θ = arctan(y/x).",
           },
           {
             heading: "Operations in polar form",
+            figure: coordFigure({
+              view: { x: [-5, 5], y: [-5, 5] },
+              elements: [
+                { t: "circle", center: [0, 0], r: 4.47, dashed: true },
+                { t: "circle", center: [0, 0], r: 1.41, dashed: true },
+                { t: "point", at: [0, 0], label: "O" },
+                {
+                  t: "point",
+                  at: [1, 1],
+                  label: "$z_1$",
+                  labelOffset: [0.3, 0.3],
+                },
+                {
+                  t: "point",
+                  at: [-1, -1],
+                  label: "$z_1^2$ dir.",
+                  labelOffset: [-1, -0.5],
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [4.47, 0],
+                  to: [-1, -1],
+                  radius: 1,
+                  label: "$2\\theta$",
+                },
+              ],
+              caption:
+                "Multiplication adds arguments; powers multiply the angle — De Moivre.",
+            }),
             body: "**Multiplication**: r₁r₂ cis(θ₁+θ₂). **Division**: (r₁/r₂) cis(θ₁−θ₂). **Powers**: z^n = r^n cis(nθ) — De Moivre's theorem. Much easier than Cartesian for powers.",
           },
           {
             heading: "Roots of unity",
+            figure: coordFigure({
+              view: { x: [-2.5, 2.5], y: [-2.5, 2.5] },
+              elements: [
+                { t: "circle", center: [0, 0], r: 1 },
+                { t: "point", at: [0, 0], label: "O" },
+                {
+                  t: "point",
+                  at: [1, 0],
+                  label: "$1$",
+                  labelOffset: [0, -0.5],
+                },
+                {
+                  t: "point",
+                  at: [-0.5, 0.87],
+                  label: "$\\text{cis}\\frac{2\\pi}{3}$",
+                  labelOffset: [-1.8, 0.3],
+                },
+                {
+                  t: "point",
+                  at: [-0.5, -0.87],
+                  label: "$\\text{cis}\\frac{4\\pi}{3}$",
+                  labelOffset: [-1.8, -0.6],
+                },
+                { t: "segment", from: [0, 0], to: [1, 0] },
+                { t: "segment", from: [0, 0], to: [-0.5, 0.87] },
+                { t: "segment", from: [0, 0], to: [-0.5, -0.87] },
+              ],
+              caption:
+                "Cube roots of unity: equally spaced on the unit circle.",
+            }),
             body: "z^n = 1 has n solutions: z = cis(2πk/n) for k = 0,1,...,n−1. Equally spaced on unit circle. Sum of all n-th roots of unity = 0 (for n > 1).",
           },
         ],
@@ -922,9 +1196,157 @@ export const lesson61: Lesson = {
         workedExample: {
           problem: "Express z = 1 + i in polar form and find z⁴.",
           solution: "r = √2, θ = π/4. z⁴ = (√2)⁴ cis(4·π/4) = 4 cis(π) = −4.",
+          figure: coordFigure({
+            view: { x: [-5, 5], y: [-5, 5] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 4 },
+              { t: "point", at: [0, 0], label: "O" },
+              {
+                t: "point",
+                at: [-4, 0],
+                label: "$z^4=-4$",
+                labelOffset: [0.3, 0.3],
+              },
+              {
+                t: "point",
+                at: [1.41, 1.41],
+                label: "$z=1+i$",
+                labelOffset: [0.3, 0.3],
+              },
+              { t: "segment", from: [0, 0], to: [1.41, 1.41] },
+              { t: "segment", from: [0, 0], to: [-4, 0], dashed: true },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4, 0],
+                to: [-4, 0],
+                radius: 1,
+                label: "$\\pi$",
+              },
+            ],
+            caption:
+              "$(1+i)^4$: modulus $(\\sqrt2)^4=4$, argument $4\\times\\frac{\\pi}{4}=\\pi$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u6-c2-q31",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Express $z = -\\sqrt3 + i$ in polar form.",
+          figure: coordFigure({
+            view: { x: [-3, 2], y: [-1, 3] },
+            elements: [
+              { t: "point", at: [0, 0], label: "O" },
+              {
+                t: "point",
+                at: [-1.73, 1],
+                label: "$z$",
+                labelOffset: [-0.2, 0.4],
+              },
+              { t: "segment", from: [0, 0], to: [-1.73, 1] },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [1, 0],
+                to: [-1.73, 1],
+                radius: 0.7,
+                label: "$\\theta$",
+              },
+            ],
+            caption:
+              "Second quadrant: $\\theta=\\pi-\\arctan\\frac{1}{\\sqrt3}$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Polar form",
+                statement: "$z=r(\\cos\\theta+i\\sin\\theta)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$r=\\sqrt{3+1}=2$; $\\theta=\\pi-\\frac{\\pi}{6}=\\frac{5\\pi}{6}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $2\\,\\text{cis}\\frac{5\\pi}{6}$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$2\\,\\text{cis}\\frac{5\\pi}{6}$",
+          },
+        },
+        {
+          id: "cipum-u6-c2-q32",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Use De Moivre's theorem to find the four fourth roots of $16$.",
+          figure: coordFigure({
+            view: { x: [-3, 3], y: [-3, 3] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 2 },
+              { t: "point", at: [0, 0], label: "O" },
+              { t: "point", at: [2, 0], label: "$2$", labelOffset: [0, -0.5] },
+              {
+                t: "point",
+                at: [-2, 0],
+                label: "$-2$",
+                labelOffset: [0, -0.5],
+              },
+              {
+                t: "point",
+                at: [0, 2],
+                label: "$2i$",
+                labelOffset: [-0.4, 0.3],
+              },
+              {
+                t: "point",
+                at: [0, -2],
+                label: "$-2i$",
+                labelOffset: [-0.4, -0.6],
+              },
+            ],
+            caption:
+              "Fourth roots of $16$: $2\\,\\text{cis}\\frac{k\\pi}{2}$, $k=0,1,2,3$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "theorem",
+                name: "De Moivre",
+                statement:
+                  "$z^4=16 \\Rightarrow z=2\\,\\text{cis}\\frac{k\\pi}{2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$16=16\\,\\text{cis}0$; fourth roots: $2\\,\\text{cis}\\frac{2\\pi k}{4}=2\\,\\text{cis}\\frac{k\\pi}{2}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$k=0,1,2,3$ gives $2, 2i, -2, -2i$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $\\pm2, \\pm2i$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\pm2, \\pm2i$",
+          },
+        },
         {
           id: "cipum-u6-c2-q1",
           difficulty: "foundation",
@@ -938,7 +1360,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "rθ" },
               { id: "d", text: "r cis θ" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -965,7 +1387,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "The argument" },
               { id: "d", text: "The modulus |z|" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -988,7 +1410,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "The argument arg(z)" },
               { id: "d", text: "The real part" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1011,7 +1433,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "x + iy" },
               { id: "d", text: "re^(iθ)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1034,7 +1456,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "cos θ − i sin θ" },
               { id: "d", text: "e^θ" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1067,7 +1489,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "(r cis θ)^n = rn cis θ" },
               { id: "d", text: "cis(θ^n) = nθ" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1096,7 +1518,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "π/3" },
               { id: "d", text: "2π/3" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1119,7 +1541,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "π/6" },
               { id: "d", text: "π/3" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1142,7 +1564,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "z^n = 1" },
               { id: "d", text: "z = 1" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1169,7 +1591,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "Unit circle, equally spaced" },
               { id: "d", text: "Random positions" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1202,7 +1624,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "3i" },
               { id: "d", text: "3" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1229,7 +1651,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "2i" },
               { id: "d", text: "2" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1256,7 +1678,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "√2 cis(π/2)" },
               { id: "d", text: "2 cis(π/2)" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1283,7 +1705,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "r₁r₂ cis(θ₁θ₂)" },
               { id: "d", text: "r₁r₂ cis(θ₁−θ₂)" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1316,7 +1738,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "(r₁/r₂) cis(θ₁+θ₂)" },
               { id: "d", text: "(r₁/r₂) cis(θ₁−θ₂)" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1349,7 +1771,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "cis(π) = −1" },
               { id: "d", text: "cis(π/3)" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1382,7 +1804,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "Only 1" },
               { id: "d", text: "1, i, −i" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1415,7 +1837,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "0" },
               { id: "d", text: "n" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1444,7 +1866,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "−cos θ + i sin θ" },
               { id: "d", text: "−cos θ − i sin θ" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1592,7 +2014,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "1" },
               { id: "d", text: "i" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1680,7 +2102,7 @@ export const lesson61: Lesson = {
               { id: "c", text: "i" },
               { id: "d", text: "−1" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [

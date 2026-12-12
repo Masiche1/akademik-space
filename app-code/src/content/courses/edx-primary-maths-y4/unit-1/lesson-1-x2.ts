@@ -309,6 +309,69 @@ export const exam12: Lesson = {
             finalAnswer: "3",
           },
         },
+        {
+          id: "edpm4-u1-x2-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows the numbers 47 and the nearest tens. What is 47 rounded to the nearest 10?",
+          figure: {
+            kind: "geometry",
+            view: { x: [35, 65], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [38, 0],
+                  [62, 0],
+                ],
+              },
+              { t: "label", at: [40, 0], text: "40", offset: [0, -0.8] },
+              { t: "label", at: [50, 0], text: "50", offset: [0, -0.8] },
+              { t: "label", at: [60, 0], text: "60", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [47, 0],
+                label: "47",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [47, 0.5],
+                  [48.5, 1.3],
+                  [50, 0.5],
+                ],
+                label: "nearest 10",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Rounded", answer: 50, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Rounding",
+                statement: "47 is closer to 50 than to 40 (7 ≥ 5 → round up).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "47 sits between 40 and 50, nearer to 50.",
+                working: "50",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 50.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "50",
+            commonErrors: [
+              "Rounding to 40 — 47 is above the halfway point 45.",
+            ],
+          },
+        },
       ],
     },
   ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson111: Lesson = {
   id: "cial-m-u1-lesson-1-1",
@@ -50,6 +51,31 @@ export const lesson111: Lesson = {
           {
             heading: "Functions vs relations",
             body: "A relation is any rule pairing inputs and outputs. It is only a function when each input has exactly one output — the vertical line test on a graph checks this.",
+            figure: graphFigure({
+              x: [-4, 4],
+              y: [-6, 10],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                  label: "$y=x^2$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [2, -4],
+                    [2, 12],
+                  ],
+                  dashed: true,
+                  label: "$x=2$",
+                },
+              ],
+              points: [
+                { at: [2, 4], label: "$(2,4)$", labelOffset: [0.5, 0.3] },
+              ],
+              caption:
+                "The vertical line $x=2$ meets the curve once: each input has exactly one output.",
+            }),
           },
         ],
         keyFormulas: [
@@ -66,6 +92,30 @@ export const lesson111: Lesson = {
           problem: "If $f(x) = 3x - 2$, find $f(5)$ and solve $f(x) = 13$.",
           solution:
             "$f(5) = 3(5) - 2 = 13$. For $f(x) = 13$: $3x - 2 = 13$, so $3x = 15$ and $x = 5$.",
+          figure: graphFigure({
+            x: [-1, 7],
+            y: [-6, 20],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3, b: -2 },
+                label: "$f(x)=3x-2$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-1, 13],
+                  [7, 13],
+                ],
+                dashed: true,
+                label: "$f(x)=13$",
+              },
+            ],
+            points: [
+              { at: [5, 13], label: "$(5,13)$", labelOffset: [0.6, -0.4] },
+            ],
+            caption: "$f(5)=13$: the line $f(x)=13$ meets the graph at $x=5$.",
+          }),
         },
       },
       questions: [
@@ -308,7 +358,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "**(c)** $11$",
-            commonErrors: ["Computing $4 \\times 3 = 12$ then forgetting $-1$."],
+            commonErrors: [
+              "Computing $4 \\times 3 = 12$ then forgetting $-1$.",
+            ],
           },
         },
         {
@@ -343,7 +395,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "**(d)** $4$",
-            commonErrors: ["Computing $4^2 - 3 = 13$ — must subtract $3 \\times 4$."],
+            commonErrors: [
+              "Computing $4^2 - 3 = 13$ — must subtract $3 \\times 4$.",
+            ],
           },
         },
         {
@@ -372,7 +426,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "$-3$",
-            commonErrors: ["Writing $5 - 2(4)$ as $5 - 2 = 3$ — must multiply first."],
+            commonErrors: [
+              "Writing $5 - 2(4)$ as $5 - 2 = 3$ — must multiply first.",
+            ],
           },
         },
         {
@@ -511,7 +567,8 @@ export const lesson111: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Subtract: $2a = 6 \\Rightarrow a = 3$; then $b = 2$.",
+                reasoning:
+                  "Subtract: $2a = 6 \\Rightarrow a = 3$; then $b = 2$.",
                 working: "a=3,\\ b=2",
                 marks: 1,
                 markCode: "M",
@@ -524,7 +581,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "$a = 3$, $b = 2$",
-            commonErrors: ["Subtracting in the wrong order and getting $a = -3$."],
+            commonErrors: [
+              "Subtracting in the wrong order and getting $a = -3$.",
+            ],
           },
         },
         {
@@ -641,7 +700,9 @@ export const lesson111: Lesson = {
             ],
             finalAnswer:
               "$x^3$ is one-to-one; $x^2$ is not since $(-2)^2 = 2^2$.",
-            commonErrors: ["Claiming $x^2$ is one-to-one without a counterexample."],
+            commonErrors: [
+              "Claiming $x^2$ is one-to-one without a counterexample.",
+            ],
           },
         },
         {
@@ -676,7 +737,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "**(c)** $5$",
-            commonErrors: ["Forgetting the modulus — modulus outputs are never negative."],
+            commonErrors: [
+              "Forgetting the modulus — modulus outputs are never negative.",
+            ],
           },
         },
         {
@@ -702,7 +765,8 @@ export const lesson111: Lesson = {
             },
             {
               label: "d",
-              prompt: "Explain why $f(x)=x^2$ fails the vertical line test when solved for $x$.",
+              prompt:
+                "Explain why $f(x)=x^2$ fails the vertical line test when solved for $x$.",
               marks: 3,
             },
           ],
@@ -778,6 +842,78 @@ export const lesson111: Lesson = {
             finalAnswer: "(a) 3 (b) x=4,−2 (c) 8 (d) two outputs per input",
           },
         },
+        {
+          id: "cial-m-u1-fb-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows $y = x^2 - 4$ together with the line $y = 5$. Use the graph to solve $x^2 - 4 = 5$.",
+          figure: graphFigure({
+            x: [-4, 4],
+            y: [-6, 8],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: -4 },
+                label: "$y=x^2-4$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-4, 5],
+                  [4, 5],
+                ],
+                dashed: true,
+                label: "$y=5$",
+              },
+            ],
+            points: [
+              { at: [3, 5], label: "$(3,5)$", labelOffset: [0.6, 0.3] },
+              { at: [-3, 5], label: "$(-3,5)$", labelOffset: [-1.8, 0.3] },
+            ],
+            caption: "Intersections of $y=x^2-4$ and $y=5$ give the solutions.",
+          }),
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x_1", answer: 3 },
+              { label: "x_2", answer: -3 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Graphical solution",
+                statement:
+                  "Solutions of $f(x)=k$ are the $x$-coordinates where the graph meets $y=k$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The curve meets $y=5$ at $x=3$ and $x=-3$.",
+                working: "x=3,\\ x=-3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $3^2-4=5$ and $(-3)^2-4=5$.",
+                working: "9-4=5",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Both intersection points read correctly from the graph.",
+                working: "(\\pm3,5)",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "$x=3$ or $x=-3$",
+            commonErrors: ["Giving only $x=3$ — there are two intersections."],
+          },
+        },
       ],
     },
     {
@@ -793,6 +929,21 @@ export const lesson111: Lesson = {
           {
             heading: "Finding the range",
             body: "For quadratics, complete the square to find the vertex — that gives the minimum or maximum, hence the range. For $f(x) = (x-1)^2 + 4$, the minimum is $4$, so range is $y \\ge 4$.",
+            figure: graphFigure({
+              x: [-3, 5],
+              y: [-1, 12],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: -2, c: 5 },
+                  label: "$f(x)=(x-1)^2+4$",
+                },
+              ],
+              points: [
+                { at: [1, 4], label: "$(1,4)$", labelOffset: [0.6, -0.5] },
+              ],
+              caption: "Vertex $(1,4)$ is the minimum: range $y\\ge4$.",
+            }),
           },
           {
             heading: "Notation",
@@ -815,6 +966,30 @@ export const lesson111: Lesson = {
           problem: "Find the domain and range of $f(x) = \\dfrac{1}{x-2}$.",
           solution:
             "Domain: $x \\ne 2$ (division by zero). Range: $y \\ne 0$ (numerator never zero, denominator can be any non-zero value).",
+          figure: graphFigure({
+            x: [-3, 7],
+            y: [-6, 6],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "reciprocal", a: 1, b: 1, c: -2 },
+                label: "$f(x)=\\frac{1}{x-2}$",
+              },
+            ],
+            asymptotes: [
+              { axis: "x", at: 2 },
+              { axis: "y", at: 0 },
+            ],
+            points: [
+              {
+                at: [0, -0.5],
+                label: "$(0,-\\tfrac12)$",
+                labelOffset: [0.8, 0.4],
+              },
+            ],
+            caption:
+              "Vertical asymptote $x=2$ (excluded from domain); horizontal asymptote $y=0$ (excluded from range).",
+          }),
         },
       },
       questions: [
@@ -1086,7 +1261,8 @@ export const lesson111: Lesson = {
               {
                 kind: "definition",
                 name: "Square root domain",
-                statement: "$\\sqrt{u}$ requires $u \\ge 0$, so $5 - x \\ge 0$.",
+                statement:
+                  "$\\sqrt{u}$ requires $u \\ge 0$, so $5 - x \\ge 0$.",
               },
             ],
             steps: [
@@ -1098,7 +1274,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "**(a)** $x \\le 5$",
-            commonErrors: ["Writing $x \\ge 5$ — inequality reverses when moving $x$."],
+            commonErrors: [
+              "Writing $x \\ge 5$ — inequality reverses when moving $x$.",
+            ],
           },
         },
         {
@@ -1133,7 +1311,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "**(c)** $y \\ge 1$",
-            commonErrors: ["Using $-1$ — sign of the constant term is positive."],
+            commonErrors: [
+              "Using $-1$ — sign of the constant term is positive.",
+            ],
           },
         },
         {
@@ -1162,7 +1342,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "$x = 5$",
-            commonErrors: ["Answering $0$ — the numerator, not the excluded value."],
+            commonErrors: [
+              "Answering $0$ — the numerator, not the excluded value.",
+            ],
           },
         },
         {
@@ -1194,7 +1376,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "$x > 1$",
-            commonErrors: ["Writing $x \\ge 1$ — logarithm needs strictly positive argument."],
+            commonErrors: [
+              "Writing $x \\ge 1$ — logarithm needs strictly positive argument.",
+            ],
           },
         },
         {
@@ -1208,7 +1392,8 @@ export const lesson111: Lesson = {
               {
                 kind: "law",
                 name: "Completing the square",
-                statement: "$x^2 - 6x + 10 = (x - 3)^2 + 1$; minimum value $1$.",
+                statement:
+                  "$x^2 - 6x + 10 = (x - 3)^2 + 1$; minimum value $1$.",
               },
             ],
             steps: [
@@ -1261,7 +1446,8 @@ export const lesson111: Lesson = {
               {
                 kind: "law",
                 name: "Reciprocal range",
-                statement: "$\\frac{1}{x-3}$ takes every real value except $0$; adding $2$ excludes $2$.",
+                statement:
+                  "$\\frac{1}{x-3}$ takes every real value except $0$; adding $2$ excludes $2$.",
               },
             ],
             steps: [
@@ -1273,7 +1459,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "**(d)** $y \\ne 2$",
-            commonErrors: ["Answering $y \\ne 0$ — must account for the $+2$ shift."],
+            commonErrors: [
+              "Answering $y \\ne 0$ — must account for the $+2$ shift.",
+            ],
           },
         },
         {
@@ -1308,7 +1496,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "$5$",
-            commonErrors: ["Answering $9$ — the constant term is not the minimum."],
+            commonErrors: [
+              "Answering $9$ — the constant term is not the minimum.",
+            ],
           },
         },
         {
@@ -1330,14 +1520,17 @@ export const lesson111: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$x + 7 \\ge 0 \\Rightarrow x \\ge -7$, so $a = -7$.",
+                reasoning:
+                  "$x + 7 \\ge 0 \\Rightarrow x \\ge -7$, so $a = -7$.",
                 working: "a = -7",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "$a = -7$",
-            commonErrors: ["Answering $7$ — must subtract $7$, not keep the sign."],
+            commonErrors: [
+              "Answering $7$ — must subtract $7$, not keep the sign.",
+            ],
           },
         },
         {
@@ -1360,19 +1553,23 @@ export const lesson111: Lesson = {
               {
                 kind: "definition",
                 name: "Square root domain",
-                statement: "$9 - x^2 \\ge 0 \\Rightarrow x^2 \\le 9 \\Rightarrow -3 \\le x \\le 3$.",
+                statement:
+                  "$9 - x^2 \\ge 0 \\Rightarrow x^2 \\le 9 \\Rightarrow -3 \\le x \\le 3$.",
               },
             ],
             steps: [
               {
-                reasoning: "$x^2 \\le 9$ gives both bounds: $-3 \\le x \\le 3$.",
+                reasoning:
+                  "$x^2 \\le 9$ gives both bounds: $-3 \\le x \\le 3$.",
                 working: "-3 \\le x \\le 3",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "**(d)** $-3 \\le x \\le 3$",
-            commonErrors: ["Giving only $x \\le 3$ — negative $x$ values are also valid."],
+            commonErrors: [
+              "Giving only $x \\le 3$ — negative $x$ values are also valid.",
+            ],
           },
         },
         {
@@ -1410,7 +1607,9 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "$y \\ge -3$",
-            commonErrors: ["Writing $y \\ge 3$ — must keep the negative constant."],
+            commonErrors: [
+              "Writing $y \\ge 3$ — must keep the negative constant.",
+            ],
           },
         },
         {
@@ -1474,7 +1673,8 @@ export const lesson111: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Min at vertex: $(x-2)^2 \\ge 0 \\Rightarrow h \\ge 1$.",
+                reasoning:
+                  "Min at vertex: $(x-2)^2 \\ge 0 \\Rightarrow h \\ge 1$.",
                 working: "(x-2)^2+1 \\ge 1",
                 marks: 1,
                 markCode: "M",
@@ -1516,6 +1716,64 @@ export const lesson111: Lesson = {
               },
             ],
             finalAnswer: "(a) x≠−1 (b) x≥2 (c) y≥1 (d) y≠0",
+          },
+        },
+        {
+          id: "cial-m-u1-dr-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows $y = \\dfrac{1}{x-3}$. Write down the value of $x$ for which the function is undefined, and the value of $y$ that the curve never reaches.",
+          figure: graphFigure({
+            x: [-2, 8],
+            y: [-4, 4],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "reciprocal", a: 1, b: 1, c: -3 },
+                label: "$y=\\frac{1}{x-3}$",
+              },
+            ],
+            asymptotes: [
+              { axis: "x", at: 3 },
+              { axis: "y", at: 0 },
+            ],
+            caption: "Read the asymptotes from the graph.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "undefined x", answer: 3 },
+              { label: "unreached y", answer: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Asymptote exclusions",
+                statement:
+                  "A vertical asymptote $x=a$ is excluded from the domain; a horizontal asymptote $y=b$ is excluded from the range.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The vertical asymptote is $x=3$, so $x=3$ is undefined.",
+                working: "x=3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The horizontal asymptote is $y=0$, never reached.",
+                working: "y=0",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x=3$ undefined; $y=0$ never reached",
+            commonErrors: [
+              "Swapping the answers — the vertical asymptote concerns $x$, the horizontal concerns $y$.",
+            ],
           },
         },
       ],

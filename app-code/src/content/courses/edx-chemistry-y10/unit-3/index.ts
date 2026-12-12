@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "ech10-u3",
   code: "3",
   title: "Inorganic Chemistry",
-  description: "Study Group 1 and Group 7, the gases in the atmosphere, the reactivity series, extraction of metals, rusting, acids and salts, and chemical tests for ions and gases.",
+  description:
+    "Study Group 1 and Group 7, the gases in the atmosphere, the reactivity series, extraction of metals, rusting, acids and salts, and chemical tests for ions and gases.",
   lessons: [lesson31, lesson32, lesson33],
 };

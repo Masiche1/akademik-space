@@ -541,7 +541,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "CO2 is the dominant anthropogenic GHG.", marks: 1, markCode: "B" },
+              {
+                reasoning: "CO2 is the dominant anthropogenic GHG.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Carbon dioxide",
             commonErrors: ["Choosing oxygen — not a greenhouse gas driver."],
@@ -558,12 +562,14 @@ export const lesson41: Lesson = {
               {
                 kind: "principle",
                 name: "Free-rider problem",
-                statement: "Benefits shared, costs private → under-contribution.",
+                statement:
+                  "Benefits shared, costs private → under-contribution.",
               },
             ],
             steps: [
               {
-                reasoning: "Emissions cuts cost one country but benefits are global.",
+                reasoning:
+                  "Emissions cuts cost one country but benefits are global.",
                 marks: 1,
                 markCode: "M",
               },
@@ -575,7 +581,9 @@ export const lesson41: Lesson = {
             ],
             finalAnswer:
               "Cutting emissions costs each state while cooling benefits everyone — so states under-contribute absent enforcement.",
-            commonErrors: ["Treating it as a moral failing rather than an incentive problem."],
+            commonErrors: [
+              "Treating it as a moral failing rather than an incentive problem.",
+            ],
           },
         },
         {
@@ -596,10 +604,16 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "(100 - 70)/100 x 100 = 30%.", marks: 1, markCode: "A" },
+              {
+                reasoning: "(100 - 70)/100 x 100 = 30%.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "30%",
-            commonErrors: ["Dividing by the new value instead of the original."],
+            commonErrors: [
+              "Dividing by the new value instead of the original.",
+            ],
           },
         },
         {
@@ -623,7 +637,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "40/10 = 4; 40 + 10 = 50.", marks: 1, markCode: "M" },
+              {
+                reasoning: "40/10 = 4; 40 + 10 = 50.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Both figures correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4 times; 50 million tonnes",
@@ -641,22 +659,26 @@ export const lesson41: Lesson = {
               {
                 kind: "principle",
                 name: "Carbon pricing",
-                statement: "Price signal reduces emissions but has equity and leakage issues.",
+                statement:
+                  "Price signal reduces emissions but has equity and leakage issues.",
               },
             ],
             steps: [
               {
-                reasoning: "Strength: creates incentive to cut emissions efficiently.",
+                reasoning:
+                  "Strength: creates incentive to cut emissions efficiently.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Weaknesses: regressive on poor households; firms may relocate.",
+                reasoning:
+                  "Weaknesses: regressive on poor households; firms may relocate.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: effective only with equity recycling and complementary policies.",
+                reasoning:
+                  "Judgement: effective only with equity recycling and complementary policies.",
                 marks: 1,
                 markCode: "A",
               },
@@ -694,7 +716,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Finance/tech transfer addresses the responsibility-impact mismatch.",
+                reasoning:
+                  "Finance/tech transfer addresses the responsibility-impact mismatch.",
                 marks: 1,
                 markCode: "M",
               },
@@ -705,7 +728,9 @@ export const lesson41: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Climate finance and technology transfer",
-            commonErrors: ["Assuming equal cuts are fair — they ignore historical responsibility."],
+            commonErrors: [
+              "Assuming equal cuts are fair — they ignore historical responsibility.",
+            ],
           },
         },
       ],
@@ -1136,10 +1161,16 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "HDI combines the three dimensions.", marks: 1, markCode: "B" },
+              {
+                reasoning: "HDI combines the three dimensions.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Human Development Index",
-            commonErrors: ["Confusing HDI with Gini — Gini measures inequality only."],
+            commonErrors: [
+              "Confusing HDI with Gini — Gini measures inequality only.",
+            ],
           },
         },
         {
@@ -1156,11 +1187,16 @@ export const lesson41: Lesson = {
               {
                 kind: "skill",
                 name: "Gini interpretation",
-                statement: "Higher Gini = more inequality; difference is the change.",
+                statement:
+                  "Higher Gini = more inequality; difference is the change.",
               },
             ],
             steps: [
-              { reasoning: "0.45 - 0.30 = 0.15 increase.", marks: 1, markCode: "A" },
+              {
+                reasoning: "0.45 - 0.30 = 0.15 increase.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "0.15 increase",
             commonErrors: ["Reading 0.45 as '45% inequality' without context."],
@@ -1185,7 +1221,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "20000 x 50,000,000 = $1,000,000,000,000 = $1000 billion.",
+                reasoning:
+                  "20000 x 50,000,000 = $1,000,000,000,000 = $1000 billion.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1210,7 +1247,8 @@ export const lesson41: Lesson = {
               {
                 kind: "definition",
                 name: "Inequality trap",
-                statement: "Inequality limits opportunity, reproducing inequality.",
+                statement:
+                  "Inequality limits opportunity, reproducing inequality.",
               },
             ],
             steps: [
@@ -1220,14 +1258,17 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "e.g. poor access to education → low income → poverty persists.",
+                reasoning:
+                  "e.g. poor access to education → low income → poverty persists.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Inequality restricts opportunity (education, health, capital), which reproduces inequality across generations.",
-            commonErrors: ["Describing inequality statically without the cycle."],
+            commonErrors: [
+              "Describing inequality statically without the cycle.",
+            ],
           },
         },
         {
@@ -1246,12 +1287,14 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Limits human capital: unequal access to education/health.",
+                reasoning:
+                  "Limits human capital: unequal access to education/health.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Limits demand and mobility: poor can't consume or invest.",
+                reasoning:
+                  "Limits demand and mobility: poor can't consume or invest.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1263,7 +1306,9 @@ export const lesson41: Lesson = {
             ],
             finalAnswer:
               "Wastes human capital via unequal education/health access; narrows consumer demand and mobility; risks instability.",
-            commonErrors: ["Listing inequality dimensions without linking to development."],
+            commonErrors: [
+              "Listing inequality dimensions without linking to development.",
+            ],
           },
         },
         {
@@ -1277,27 +1322,32 @@ export const lesson41: Lesson = {
               {
                 kind: "principle",
                 name: "Growth vs equity",
-                statement: "Growth can coexist with inequality; excessive inequality harms it.",
+                statement:
+                  "Growth can coexist with inequality; excessive inequality harms it.",
               },
             ],
             steps: [
               {
-                reasoning: "For: growth raises average incomes and funds services.",
+                reasoning:
+                  "For: growth raises average incomes and funds services.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: growth without redistribution can widen gaps (Gini).",
+                reasoning:
+                  "Against: growth without redistribution can widen gaps (Gini).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Evidence: some inequality may accompany growth but excessive levels harm it.",
+                reasoning:
+                  "Evidence: some inequality may accompany growth but excessive levels harm it.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: growth needed but must be paired with equity measures.",
+                reasoning:
+                  "Judgement: growth needed but must be paired with equity measures.",
                 marks: 1,
                 markCode: "A",
               },

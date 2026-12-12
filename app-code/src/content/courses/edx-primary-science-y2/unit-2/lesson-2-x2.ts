@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph } from "../figures.ts";
 
 export const exam22: Lesson = {
   id: "edps2-u2-exam2",
@@ -37,6 +38,7 @@ export const exam22: Lesson = {
           {
             heading: "Practice technique",
             body: "These questions practise materials and matter in the style of the Pearson Edexcel International Primary Curriculum. Read each question carefully, show your working where needed, and check your answer makes sense. For English answers, write in full sentences with correct punctuation; for maths, give exact answers unless told otherwise.",
+            figure: acctTable(["Key point"], [["These questions practise materials and matter in the style of the Pearson Edexc…"],["Read each question carefully, show your working where needed, and check your an…"],["For English answers, write in full sentences with correct punctuation; for math…"]], { caption: "Practice technique" }),
           },
         ],
         keyFormulas: [
@@ -348,6 +350,43 @@ export const exam22: Lesson = {
               { reasoning: "We live on Earth.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** Earth",
+          },
+        },
+        {
+          id: "edps2-u2-x2-q11",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Exam Practice 2: Materials and Matter — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

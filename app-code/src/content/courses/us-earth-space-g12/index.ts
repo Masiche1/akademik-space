@@ -10,7 +10,8 @@ export const usEarthSpaceG12: Course = {
   shortTitle: "Earth & Space G12",
   grade: "Grade 12",
   framework: "Next Generation Science Standards (NGSS)",
-  description: "Explore Earth's systems interactions, weather and climate, natural resources and hazards, and space science.",
+  description:
+    "Explore Earth's systems interactions, weather and climate, natural resources and hazards, and space science.",
   units: [unit1, unit2, unit3, unit4],
   us: { subject: "earth-space", grade: 12 },
 };

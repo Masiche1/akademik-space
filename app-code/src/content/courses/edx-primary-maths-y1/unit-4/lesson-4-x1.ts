@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure } from "../figures.ts";
 
 export const exam41: Lesson = {
   id: "edpm1-u4-exam1",
@@ -346,6 +347,80 @@ export const exam41: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u4-x1-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line counts in 5s but one number is missing. What number is missing?",
+          figure: numberLineFigure({
+            from: 5,
+            to: 30,
+            step: 5,
+            labels: { 20: "?" },
+            caption: "5, 10, 15, ?, 25, 30",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 20 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "5 times table",
+                statement: "Counting in 5s: 15 + 5 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +5: 15, then 20, then 25.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "20",
+          },
+        },
+        {
+          id: "edpm1-u4-x1-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Look at the tally chart. How many children chose Blue?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Colour", "Tally"],
+                rows: [
+                  ["Red", "||||| ||"],
+                  ["Blue", "||||| |||||"],
+                ],
+              },
+            ],
+            caption: "A crossed group of 5 plus extra marks.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Children choosing blue", answer: 10 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Tally counting",
+                statement: "Blue: two groups of 5 = 10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Blue has ||||| ||||| = 5 + 5 = 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "10 children",
           },
         },
       ],

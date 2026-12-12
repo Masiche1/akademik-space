@@ -256,7 +256,8 @@ export const lesson21: Lesson = {
               {
                 kind: "definition",
                 name: "NATO expansion",
-                statement: "Poland, Hungary, Czech Republic joined 1999; Baltics 2004.",
+                statement:
+                  "Poland, Hungary, Czech Republic joined 1999; Baltics 2004.",
               },
             ],
             steps: [
@@ -404,7 +405,8 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Russia viewed expansion as threat near its borders.",
+                reasoning:
+                  "Russia viewed expansion as threat near its borders.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -451,7 +453,10 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A new domain of conflict using computers and networks" },
+              {
+                id: "a",
+                text: "A new domain of conflict using computers and networks",
+              },
               { id: "b", text: "War fought only by drones" },
               { id: "c", text: "Naval blockade" },
               { id: "d", text: "Chemical weapons" },
@@ -473,7 +478,8 @@ export const lesson21: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** A new domain of conflict using computers and networks",
+            finalAnswer:
+              "**(a)** A new domain of conflict using computers and networks",
             commonErrors: ["Confusing with conventional warfare."],
           },
         },
@@ -588,9 +594,7 @@ export const lesson21: Lesson = {
                 statement: "Climate agreement adopted 1997.",
               },
             ],
-            steps: [
-              { reasoning: "Kyoto 1997.", marks: 1, markCode: "AO1" },
-            ],
+            steps: [{ reasoning: "Kyoto 1997.", marks: 1, markCode: "AO1" }],
             finalAnswer: "1997",
           },
         },
@@ -941,7 +945,8 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Long occupation; insurgency and sectarian violence.",
+                reasoning:
+                  "Long occupation; insurgency and sectarian violence.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1119,8 +1124,16 @@ export const lesson21: Lesson = {
           totalMarks: 6,
           stem: "Post-Cold War conflicts.",
           parts: [
-            { label: "a", prompt: "Iraq War — year and justification?", marks: 2 },
-            { label: "b", prompt: "Afghanistan War — duration and cause?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Iraq War — year and justification?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Afghanistan War — duration and cause?",
+              marks: 2,
+            },
             { label: "c", prompt: "Name one other conflict.", marks: 2 },
           ],
           response: { type: "open" },
@@ -1191,7 +1204,11 @@ export const lesson21: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Invaded 2001 after 9/11.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Invaded 2001 after 9/11.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "2001",
           },
@@ -1243,7 +1260,8 @@ export const lesson21: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Iraq: withdrawal 2011; Afghanistan: withdrawal 2021.",
+                reasoning:
+                  "Iraq: withdrawal 2011; Afghanistan: withdrawal 2021.",
                 marks: 1,
                 markCode: "AO1",
               },

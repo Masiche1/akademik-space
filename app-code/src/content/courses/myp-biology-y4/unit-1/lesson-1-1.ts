@@ -11,18 +11,43 @@ export const lesson11: Lesson = {
     "Criterion A: Knowing and understanding",
   ],
   vocabulary: [
-    { term: "Nucleus", definition: "The control centre of the cell containing DNA; surrounded by a nuclear envelope with pores." },
-    { term: "Mitochondrion", definition: "The site of aerobic respiration; has a double membrane with folded inner membrane (cristae)." },
-    { term: "Ribosome", definition: "Tiny structures that synthesise proteins; found free in cytoplasm or attached to rough ER." },
-    { term: "Chloroplast", definition: "Plant cell organelle containing chlorophyll; site of photosynthesis." },
-    { term: "Cell membrane", definition: "Partially permeable phospholipid bilayer that controls what enters and leaves the cell." },
-    { term: "Classification", definition: "The scientific grouping of organisms into kingdoms, phyla, classes, orders, families, genera and species." },
+    {
+      term: "Nucleus",
+      definition:
+        "The control centre of the cell containing DNA; surrounded by a nuclear envelope with pores.",
+    },
+    {
+      term: "Mitochondrion",
+      definition:
+        "The site of aerobic respiration; has a double membrane with folded inner membrane (cristae).",
+    },
+    {
+      term: "Ribosome",
+      definition:
+        "Tiny structures that synthesise proteins; found free in cytoplasm or attached to rough ER.",
+    },
+    {
+      term: "Chloroplast",
+      definition:
+        "Plant cell organelle containing chlorophyll; site of photosynthesis.",
+    },
+    {
+      term: "Cell membrane",
+      definition:
+        "Partially permeable phospholipid bilayer that controls what enters and leaves the cell.",
+    },
+    {
+      term: "Classification",
+      definition:
+        "The scientific grouping of organisms into kingdoms, phyla, classes, orders, families, genera and species.",
+    },
   ],
   concepts: [
     {
       id: "mypb4-u1-cell-structure",
       title: "Cell ultrastructure",
-      skill: "Identify and describe the functions of organelles in plant and animal cells.",
+      skill:
+        "Identify and describe the functions of organelles in plant and animal cells.",
       lesson: {
         sections: [
           {
@@ -39,13 +64,23 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Plant only", statement: "Cell wall, chloroplasts, large permanent vacuole" },
-          { name: "Energy organelle", statement: "Mitochondrion = site of aerobic respiration" },
-          { name: "Protein synthesis", statement: "Ribosomes + rough ER → Golgi → secretion" },
+          {
+            name: "Plant only",
+            statement: "Cell wall, chloroplasts, large permanent vacuole",
+          },
+          {
+            name: "Energy organelle",
+            statement: "Mitochondrion = site of aerobic respiration",
+          },
+          {
+            name: "Protein synthesis",
+            statement: "Ribosomes + rough ER → Golgi → secretion",
+          },
         ],
         workedExample: {
           problem: "Why do muscle cells contain many mitochondria?",
-          solution: "Muscle contraction requires lots of ATP from aerobic respiration; more mitochondria = more ATP production capacity.",
+          solution:
+            "Muscle contraction requires lots of ATP from aerobic respiration; more mitochondria = more ATP production capacity.",
         },
       },
       questions: [
@@ -66,13 +101,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Plant cell features", statement: "Chloroplasts, cell wall and large vacuole are plant-only." },
+              {
+                kind: "definition",
+                name: "Plant cell features",
+                statement:
+                  "Chloroplasts, cell wall and large vacuole are plant-only.",
+              },
             ],
             steps: [
-              { reasoning: "Chloroplasts contain chlorophyll for photosynthesis — absent in animal cells.", working: "\\text{chloroplast}", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Chloroplasts contain chlorophyll for photosynthesis — absent in animal cells.",
+                working: "\\text{chloroplast}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Chloroplast",
-            commonErrors: ["Choosing cell wall — also plant-only but chloroplast is the clearer answer."],
+            commonErrors: [
+              "Choosing cell wall — also plant-only but chloroplast is the clearer answer.",
+            ],
             examinerNote: "B1 for (c).",
           },
         },
@@ -93,11 +141,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mitochondrion", statement: "Site of aerobic respiration; produces ATP." },
+              {
+                kind: "definition",
+                name: "Mitochondrion",
+                statement: "Site of aerobic respiration; produces ATP.",
+              },
             ],
             steps: [
-              { reasoning: "Mitochondria carry out aerobic respiration releasing energy as ATP.", working: "\\text{respiration}", marks: 1, markCode: "M" },
-              { reasoning: "State the function.", working: "ATP\\text{ production}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Mitochondria carry out aerobic respiration releasing energy as ATP.",
+                working: "\\text{respiration}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the function.",
+                working: "ATP\\text{ production}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Aerobic respiration / ATP production",
             commonErrors: ["Confusing with chloroplast (photosynthesis)."],
@@ -112,7 +175,10 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Plant cell — these three structures are unique to plant cells" },
+              {
+                id: "a",
+                text: "Plant cell — these three structures are unique to plant cells",
+              },
               { id: "b", text: "Animal cell — all cells have these" },
               { id: "c", text: "Fungal cell — has a cell wall" },
               { id: "d", text: "Bacterial cell — no nucleus needed" },
@@ -121,12 +187,33 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Identification", statement: "Cell wall + chloroplasts + large vacuole = plant cell." },
+              {
+                kind: "principle",
+                name: "Identification",
+                statement:
+                  "Cell wall + chloroplasts + large vacuole = plant cell.",
+              },
             ],
             steps: [
-              { reasoning: "All three features together are diagnostic of plant cells.", working: "\\text{plant cell}", marks: 1, markCode: "M" },
-              { reasoning: "Chloroplasts indicate photosynthetic plant tissue.", working: "\\text{photosynthesis}", marks: 1, markCode: "M" },
-              { reasoning: "State conclusion.", working: "\\text{plant cell}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "All three features together are diagnostic of plant cells.",
+                working: "\\text{plant cell}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Chloroplasts indicate photosynthetic plant tissue.",
+                working: "\\text{photosynthesis}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State conclusion.",
+                working: "\\text{plant cell}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Plant cell",
             commonErrors: ["Fungal cells have walls but no chloroplasts."],
@@ -139,29 +226,104 @@ export const lesson11: Lesson = {
           totalMarks: 8,
           stem: "Compare plant and animal cells.",
           parts: [
-            { label: "a", prompt: "List three structures found only in plant cells.", marks: 2 },
-            { label: "b", prompt: "List three structures common to both cell types.", marks: 2 },
-            { label: "c", prompt: "Explain why a root hair cell has no chloroplasts.", marks: 2 },
-            { label: "d", prompt: "Suggest why muscle cells contain many mitochondria.", marks: 2 },
+            {
+              label: "a",
+              prompt: "List three structures found only in plant cells.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "List three structures common to both cell types.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why a root hair cell has no chloroplasts.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Suggest why muscle cells contain many mitochondria.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Cell biology", statement: "Structure relates to function and environment." },
+              {
+                kind: "principle",
+                name: "Cell biology",
+                statement: "Structure relates to function and environment.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Cell wall, chloroplasts, large permanent vacuole.", working: "\\text{wall,chloroplasts,vacuole}", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "All three listed.", working: "\\text{3 features}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Nucleus, mitochondria, cell membrane, cytoplasm, ribosomes.", working: "\\text{common structures}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Three or more correct.", working: "\\text{3+}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Root hairs are underground — no light for photosynthesis, so chloroplasts unnecessary.", working: "\\text{no light}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Structure-function explanation.", working: "\\text{no photosynthesis}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Muscle contraction needs large amounts of ATP from aerobic respiration.", working: "\\text{ATP demand}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Link mitochondria to energy needs.", working: "\\text{many mitochondria}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Cell wall, chloroplasts, large permanent vacuole.",
+                working: "\\text{wall,chloroplasts,vacuole}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning: "All three listed.",
+                working: "\\text{3 features}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Nucleus, mitochondria, cell membrane, cytoplasm, ribosomes.",
+                working: "\\text{common structures}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Three or more correct.",
+                working: "\\text{3+}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Root hairs are underground — no light for photosynthesis, so chloroplasts unnecessary.",
+                working: "\\text{no light}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Structure-function explanation.",
+                working: "\\text{no photosynthesis}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Muscle contraction needs large amounts of ATP from aerobic respiration.",
+                working: "\\text{ATP demand}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Link mitochondria to energy needs.",
+                working: "\\text{many mitochondria}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Plant-only: wall, chloroplasts, vacuole; common: nucleus, mitochondria, membrane; root hair: no light; muscle: high ATP demand",
-            commonErrors: ["In (c), saying chloroplasts are 'dead' — they're absent because unneeded."],
-            examinerNote: "A1 A1 for (a), A1 A1 for (b), M1 A1 for (c), M1 A1 for (d).",
+            finalAnswer:
+              "Plant-only: wall, chloroplasts, vacuole; common: nucleus, mitochondria, membrane; root hair: no light; muscle: high ATP demand",
+            commonErrors: [
+              "In (c), saying chloroplasts are 'dead' — they're absent because unneeded.",
+            ],
+            examinerNote:
+              "A1 A1 for (a), A1 A1 for (b), M1 A1 for (c), M1 A1 for (d).",
           },
         },
         {
@@ -181,13 +343,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Ribosome", statement: "Tiny structures that synthesise proteins; free in cytoplasm or on rough ER." },
+              {
+                kind: "definition",
+                name: "Ribosome",
+                statement:
+                  "Tiny structures that synthesise proteins; free in cytoplasm or on rough ER.",
+              },
             ],
             steps: [
-              { reasoning: "Ribosomes build proteins — they are the site of protein synthesis.", working: "\\text{ribosome}", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Ribosomes build proteins — they are the site of protein synthesis.",
+                working: "\\text{ribosome}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Ribosome",
-            commonErrors: ["Choosing nucleus — it stores DNA but does not synthesise protein."],
+            commonErrors: [
+              "Choosing nucleus — it stores DNA but does not synthesise protein.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -208,14 +383,32 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Plant-only structures", statement: "Cell wall, chloroplasts and large permanent vacuole are unique to plant cells." },
+              {
+                kind: "definition",
+                name: "Plant-only structures",
+                statement:
+                  "Cell wall, chloroplasts and large permanent vacuole are unique to plant cells.",
+              },
             ],
             steps: [
-              { reasoning: "Cell wall and chloroplasts are both absent from animal cells.", working: "\\text{wall+chloroplast}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{plant only}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Cell wall and chloroplasts are both absent from animal cells.",
+                working: "\\text{wall+chloroplast}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{plant only}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Cell wall and chloroplast",
-            commonErrors: ["Vacuoles exist in animal cells too — only the large permanent vacuole is plant-specific."],
+            commonErrors: [
+              "Vacuoles exist in animal cells too — only the large permanent vacuole is plant-specific.",
+            ],
             examinerNote: "M1 A1.",
           },
         },
@@ -236,15 +429,38 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Lysosome", statement: "Contains digestive enzymes that break down engulfed material and worn-out organelles." },
+              {
+                kind: "definition",
+                name: "Lysosome",
+                statement:
+                  "Contains digestive enzymes that break down engulfed material and worn-out organelles.",
+              },
             ],
             steps: [
-              { reasoning: "Lysosomes contain hydrolytic (digestive) enzymes.", working: "\\text{enzymes}", marks: 1, markCode: "M" },
-              { reasoning: "They fuse with phagosomes to digest engulfed bacteria.", working: "\\text{phagosome}", marks: 1, markCode: "M" },
-              { reasoning: "State the organelle.", working: "\\text{lysosome}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Lysosomes contain hydrolytic (digestive) enzymes.",
+                working: "\\text{enzymes}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They fuse with phagosomes to digest engulfed bacteria.",
+                working: "\\text{phagosome}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the organelle.",
+                working: "\\text{lysosome}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Lysosome",
-            commonErrors: ["Choosing mitochondrion — it releases energy, not digestion."],
+            commonErrors: [
+              "Choosing mitochondrion — it releases energy, not digestion.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -262,14 +478,33 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cell comparison", statement: "Plant-only: wall, chloroplasts, large vacuole; both: nucleus, mitochondria, membrane." },
+              {
+                kind: "definition",
+                name: "Cell comparison",
+                statement:
+                  "Plant-only: wall, chloroplasts, large vacuole; both: nucleus, mitochondria, membrane.",
+              },
             ],
             steps: [
-              { reasoning: "Cell wall, chloroplast and large vacuole = 3 plant-only structures.", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "Nucleus, mitochondrion and cell membrane = 3 shared structures.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Cell wall, chloroplast and large vacuole = 3 plant-only structures.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Nucleus, mitochondrion and cell membrane = 3 shared structures.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 3, b) 3",
-            commonErrors: ["Counting the small vacuole in animal cells as plant-only."],
+            commonErrors: [
+              "Counting the small vacuole in animal cells as plant-only.",
+            ],
             examinerNote: "M1 A1.",
           },
         },
@@ -287,15 +522,36 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Percentage", statement: "Percentage = (part / total) x 100." },
+              {
+                kind: "formula",
+                name: "Percentage",
+                statement: "Percentage = (part / total) x 100.",
+              },
             ],
             steps: [
-              { reasoning: "80 - 65 = 15 cells lacked chloroplasts.", working: "80-65=15", marks: 1, markCode: "M" },
-              { reasoning: "Percentage = $\\frac{65}{80} \\times 100$.", working: "\\frac{65}{80}\\times100", marks: 1, markCode: "M" },
-              { reasoning: "Percentage = 81.25%.", working: "81.25\\%", marks: 1, markCode: "A" },
+              {
+                reasoning: "80 - 65 = 15 cells lacked chloroplasts.",
+                working: "80-65=15",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Percentage = $\\frac{65}{80} \\times 100$.",
+                working: "\\frac{65}{80}\\times100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Percentage = 81.25%.",
+                working: "81.25\\%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 15, b) 81.25%",
-            commonErrors: ["Using 15 instead of 65 in the percentage calculation."],
+            commonErrors: [
+              "Using 15 instead of 65 in the percentage calculation.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -314,13 +570,41 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Cylinder surface area", statement: "$C = \\pi d$; lateral area $= C \\times l$; ends $= 2\\pi r^2$ each." },
+              {
+                kind: "formula",
+                name: "Cylinder surface area",
+                statement:
+                  "$C = \\pi d$; lateral area $= C \\times l$; ends $= 2\\pi r^2$ each.",
+              },
             ],
             steps: [
-              { reasoning: "Circumference $= \\pi d = 3.14 \\times 10 = 31.4\\ \\mu\\text{m}$.", working: "3.14\\times10=31.4", marks: 1, markCode: "M" },
-              { reasoning: "Lateral area $= 31.4 \\times 1000 = 31400\\ \\mu\\text{m}^2$.", working: "31.4\\times1000", marks: 1, markCode: "M" },
-              { reasoning: "Each end: $\\pi r^2 = 3.14 \\times 25 = 78.5$; two ends $= 157$.", working: "2\\times78.5=157", marks: 1, markCode: "M" },
-              { reasoning: "Total $= 31400 + 157 = 31557\\ \\mu\\text{m}^2$.", working: "31400+157=31557", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Circumference $= \\pi d = 3.14 \\times 10 = 31.4\\ \\mu\\text{m}$.",
+                working: "3.14\\times10=31.4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Lateral area $= 31.4 \\times 1000 = 31400\\ \\mu\\text{m}^2$.",
+                working: "31.4\\times1000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Each end: $\\pi r^2 = 3.14 \\times 25 = 78.5$; two ends $= 157$.",
+                working: "2\\times78.5=157",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total $= 31400 + 157 = 31557\\ \\mu\\text{m}^2$.",
+                working: "31400+157=31557",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 31.4, b) 31400, c) 31557 $\\mu\\text{m}^2$",
             commonErrors: ["Forgetting the two circular ends in part (c)."],
@@ -338,10 +622,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Shared organelles", statement: "Nucleus, mitochondria, ribosomes, cell membrane and cytoplasm occur in both cell types." },
+              {
+                kind: "definition",
+                name: "Shared organelles",
+                statement:
+                  "Nucleus, mitochondria, ribosomes, cell membrane and cytoplasm occur in both cell types.",
+              },
             ],
             steps: [
-              { reasoning: "Nucleus, mitochondrion and cell membrane are shared; chloroplast and cell wall are plant-only.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Nucleus, mitochondrion and cell membrane are shared; chloroplast and cell wall are plant-only.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting chloroplast or cell wall."],
@@ -362,11 +657,25 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Percentage of sample", statement: "Part = percentage / 100 x total." },
+              {
+                kind: "formula",
+                name: "Percentage of sample",
+                statement: "Part = percentage / 100 x total.",
+              },
             ],
             steps: [
-              { reasoning: "Palisade cells $= 0.30 \\times 400 = 120$.", working: "0.3\\times400=120", marks: 1, markCode: "M" },
-              { reasoning: "Other cells $= 400 - 120 = 280$.", working: "400-120=280", marks: 1, markCode: "A" },
+              {
+                reasoning: "Palisade cells $= 0.30 \\times 400 = 120$.",
+                working: "0.3\\times400=120",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Other cells $= 400 - 120 = 280$.",
+                working: "400-120=280",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 120, b) 280",
             commonErrors: ["Calculating 30% of 400 as 30 instead of 120."],
@@ -387,15 +696,39 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "ATP yield", statement: "ATP/min = ATP per glucose x glucose per mitochondrion x mitochondria count." },
+              {
+                kind: "formula",
+                name: "ATP yield",
+                statement:
+                  "ATP/min = ATP per glucose x glucose per mitochondrion x mitochondria count.",
+              },
             ],
             steps: [
-              { reasoning: "Per mitochondrion: $30 \\times 2 = 60$ ATP per minute.", working: "30\\times2=60", marks: 1, markCode: "M" },
-              { reasoning: "Whole cell: $60 \\times 800 = 48000$ ATP per minute.", working: "60\\times800", marks: 1, markCode: "M" },
-              { reasoning: "State the total.", working: "48000", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Per mitochondrion: $30 \\times 2 = 60$ ATP per minute.",
+                working: "30\\times2=60",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Whole cell: $60 \\times 800 = 48000$ ATP per minute.",
+                working: "60\\times800",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the total.",
+                working: "48000",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 60, b) 48000 ATP",
-            commonErrors: ["Multiplying by 800 before finding per-mitochondrion yield."],
+            commonErrors: [
+              "Multiplying by 800 before finding per-mitochondrion yield.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -405,23 +738,71 @@ export const lesson11: Lesson = {
           totalMarks: 4,
           stem: "Compare a mature red blood cell and a typical plant cell.",
           parts: [
-            { label: "a", prompt: "Name one structure found only in the plant cell.", marks: 1 },
-            { label: "b", prompt: "State one feature of a mature red blood cell.", marks: 1 },
-            { label: "c", prompt: "Name one organelle present in both cells.", marks: 1 },
-            { label: "d", prompt: "State one difference between the two cells.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Name one structure found only in the plant cell.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "State one feature of a mature red blood cell.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Name one organelle present in both cells.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "State one difference between the two cells.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cell diversity", statement: "Specialised cells differ in structure according to function." },
+              {
+                kind: "definition",
+                name: "Cell diversity",
+                statement:
+                  "Specialised cells differ in structure according to function.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Chloroplast, cell wall or large vacuole.", working: "\\text{plant only}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "No nucleus; contains haemoglobin; biconcave disc shape.", working: "\\text{no nucleus}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Cell membrane, mitochondrion or ribosome.", working: "\\text{shared}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "E.g. plant cell has nucleus and cell wall; RBC lacks both.", working: "\\text{difference}", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Chloroplast, cell wall or large vacuole.",
+                working: "\\text{plant only}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "No nucleus; contains haemoglobin; biconcave disc shape.",
+                working: "\\text{no nucleus}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Cell membrane, mitochondrion or ribosome.",
+                working: "\\text{shared}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "E.g. plant cell has nucleus and cell wall; RBC lacks both.",
+                working: "\\text{difference}",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            finalAnswer: "Plant-only: chloroplast/wall/vacuole; RBC: no nucleus; shared: membrane/mitochondria; difference: nucleus presence",
+            finalAnswer:
+              "Plant-only: chloroplast/wall/vacuole; RBC: no nucleus; shared: membrane/mitochondria; difference: nucleus presence",
             commonErrors: ["In (c), naming chloroplast which RBCs lack."],
             examinerNote: "A1 for each part.",
           },
@@ -439,18 +820,66 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Structure-function", statement: "Cell structure is adapted to its role in the organism." },
+              {
+                kind: "principle",
+                name: "Structure-function",
+                statement:
+                  "Cell structure is adapted to its role in the organism.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Packed with chloroplasts near upper surface for maximum light absorption.", working: "\\text{chloroplasts}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Column shape maximises photosynthetic area.", working: "\\text{columnar}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Dead, hollow tube with lignified walls — no obstruction to water flow.", working: "\\text{hollow tube}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Lignin strengthens walls to withstand transpiration pull.", working: "\\text{lignin}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Long axon conducts impulse over distance; myelin speeds transmission.", working: "\\text{axon+myelin}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Dendrites receive signals from other neurones.", working: "\\text{dendrites}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Packed with chloroplasts near upper surface for maximum light absorption.",
+                working: "\\text{chloroplasts}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Column shape maximises photosynthetic area.",
+                working: "\\text{columnar}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Dead, hollow tube with lignified walls — no obstruction to water flow.",
+                working: "\\text{hollow tube}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Lignin strengthens walls to withstand transpiration pull.",
+                working: "\\text{lignin}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Long axon conducts impulse over distance; myelin speeds transmission.",
+                working: "\\text{axon+myelin}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Dendrites receive signals from other neurones.",
+                working: "\\text{dendrites}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Palisade: chloroplasts+shape for photosynthesis; xylem: hollow lignified tube for water; neurone: axon+myelin for fast impulse",
-            commonErrors: ["Describing functions without linking to structure."],
+            finalAnswer:
+              "Palisade: chloroplasts+shape for photosynthesis; xylem: hollow lignified tube for water; neurone: axon+myelin for fast impulse",
+            commonErrors: [
+              "Describing functions without linking to structure.",
+            ],
             examinerNote: "M1 A1 for each part.",
           },
         },
@@ -471,15 +900,38 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Exceptions to nucleus rule", statement: "Mature mammalian red blood cells and xylem vessels lack nuclei." },
+              {
+                kind: "principle",
+                name: "Exceptions to nucleus rule",
+                statement:
+                  "Mature mammalian red blood cells and xylem vessels lack nuclei.",
+              },
             ],
             steps: [
-              { reasoning: "Enucleated RBCs carry more haemoglobin — a direct counterexample.", working: "\\text{RBC no nucleus}", marks: 1, markCode: "M" },
-              { reasoning: "Other options do not address the nucleus claim.", working: "\\text{irrelevant}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{(a)}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Enucleated RBCs carry more haemoglobin — a direct counterexample.",
+                working: "\\text{RBC no nucleus}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Other options do not address the nucleus claim.",
+                working: "\\text{irrelevant}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{(a)}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Mature red blood cells have no nucleus",
-            commonErrors: ["Choosing chloroplasts — that disproves 'all cells are animal-like', not the nucleus claim."],
+            commonErrors: [
+              "Choosing chloroplasts — that disproves 'all cells are animal-like', not the nucleus claim.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -488,7 +940,8 @@ export const lesson11: Lesson = {
     {
       id: "mypb4-u1-classification",
       title: "Classification and Dichotomous Keys",
-      skill: "Use classification hierarchy and dichotomous keys to identify and group organisms.",
+      skill:
+        "Use classification hierarchy and dichotomous keys to identify and group organisms.",
       lesson: {
         sections: [
           {
@@ -505,12 +958,19 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Hierarchy", statement: "Kingdom, Phylum, Class, Order, Family, Genus, Species" },
-          { name: "Binomial name", statement: "*Genus species* — italicised, genus capitalised" },
+          {
+            name: "Hierarchy",
+            statement: "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+          },
+          {
+            name: "Binomial name",
+            statement: "*Genus species* — italicised, genus capitalised",
+          },
           { name: "Key use", statement: "Answer paired questions in sequence" },
         ],
         workedExample: {
-          problem: "Use a key: 1a has wings → 2; 1b no wings → 3. 2a two pairs wings → butterfly; 2b one pair → fly. Identify an insect with one pair of wings.",
+          problem:
+            "Use a key: 1a has wings → 2; 1b no wings → 3. 2a two pairs wings → butterfly; 2b one pair → fly. Identify an insect with one pair of wings.",
           solution: "1a → 2; 2b → fly.",
         },
       },
@@ -523,19 +983,40 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Species, Genus, Family, Order, Class, Phylum, Kingdom" },
-              { id: "b", text: "Kingdom, Class, Phylum, Order, Family, Genus, Species" },
-              { id: "c", text: "Kingdom, Phylum, Class, Order, Family, Genus, Species" },
-              { id: "d", text: "Phylum, Kingdom, Class, Order, Family, Genus, Species" },
+              {
+                id: "a",
+                text: "Species, Genus, Family, Order, Class, Phylum, Kingdom",
+              },
+              {
+                id: "b",
+                text: "Kingdom, Class, Phylum, Order, Family, Genus, Species",
+              },
+              {
+                id: "c",
+                text: "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+              },
+              {
+                id: "d",
+                text: "Phylum, Kingdom, Class, Order, Family, Genus, Species",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hierarchy", statement: "Kingdom is broadest, Species most specific." },
+              {
+                kind: "definition",
+                name: "Hierarchy",
+                statement: "Kingdom is broadest, Species most specific.",
+              },
             ],
             steps: [
-              { reasoning: "KPCOFGS is the standard order.", working: "KPCOFGS", marks: 1, markCode: "B" },
+              {
+                reasoning: "KPCOFGS is the standard order.",
+                working: "KPCOFGS",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Kingdom → Species",
             commonErrors: ["Reversing the order."],
@@ -559,11 +1040,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Binomial nomenclature", statement: "First name = genus (capitalised), second = species." },
+              {
+                kind: "definition",
+                name: "Binomial nomenclature",
+                statement:
+                  "First name = genus (capitalised), second = species.",
+              },
             ],
             steps: [
-              { reasoning: "*Felis* is the genus; *catus* is the species.", working: "\\text{genus}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{genus}", marks: 1, markCode: "A" },
+              {
+                reasoning: "*Felis* is the genus; *catus* is the species.",
+                working: "\\text{genus}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{genus}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "The genus",
             commonErrors: ["Thinking first name is species."],
@@ -587,15 +1083,36 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Key use", statement: "No wings → 1b → 3; six legs → 3a → ant." },
+              {
+                kind: "technique",
+                name: "Key use",
+                statement: "No wings → 1b → 3; six legs → 3a → ant.",
+              },
             ],
             steps: [
-              { reasoning: "No wings → statement 1b → couplet 3.", working: "1b", marks: 1, markCode: "M" },
-              { reasoning: "Six legs → 3a → ant.", working: "3a", marks: 1, markCode: "M" },
-              { reasoning: "State the identification.", working: "\\text{ant}", marks: 1, markCode: "A" },
+              {
+                reasoning: "No wings → statement 1b → couplet 3.",
+                working: "1b",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Six legs → 3a → ant.",
+                working: "3a",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the identification.",
+                working: "\\text{ant}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Ant",
-            commonErrors: ["Spider is not an insect — key leads to ant for six-legged wingless."],
+            commonErrors: [
+              "Spider is not an insect — key leads to ant for six-legged wingless.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -606,28 +1123,102 @@ export const lesson11: Lesson = {
           stem: "Four organisms: *Panthera leo* (lion), *Panthera tigris* (tiger), *Felis catus* (cat), *Canis lupus* (wolf).",
           parts: [
             { label: "a", prompt: "Which two share the same genus?", marks: 1 },
-            { label: "b", prompt: "Which share the same family but different genus?", marks: 2 },
-            { label: "c", prompt: "Construct a simple classification tree for these four.", marks: 3 },
-            { label: "d", prompt: "Explain why *Panthera leo* and *Panthera tigris* are more closely related than *Panthera leo* and *Felis catus*.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Which share the same family but different genus?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Construct a simple classification tree for these four.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain why *Panthera leo* and *Panthera tigris* are more closely related than *Panthera leo* and *Felis catus*.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Classification", statement: "Shared genus/family indicates closer evolutionary relationship." },
+              {
+                kind: "principle",
+                name: "Classification",
+                statement:
+                  "Shared genus/family indicates closer evolutionary relationship.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "*Panthera leo* and *Panthera tigris* share genus *Panthera*.", working: "leo,tigris", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Lion/tiger (Panthera) and cat (Felis) are both felids — same family Felidae, different genera.", working: "Felidae", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Wolf (Canis) is different family (Canidae).", working: "\\text{cat vs lion/tiger}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Tree: Carnivora → Felidae (Panthera: leo,tigris; Felis: catus) and Canidae (Canis: lupus).", working: "\\text{tree}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Correct grouping by family/genus.", working: "\\text{Felidae,Canidae}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "All four placed correctly.", working: "\\text{complete}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Shared genus *Panthera* = more recent common ancestor than shared family only.", working: "\\text{shared genus}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Explain hierarchy relationship.", working: "\\text{closer relation}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "*Panthera leo* and *Panthera tigris* share genus *Panthera*.",
+                working: "leo,tigris",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Lion/tiger (Panthera) and cat (Felis) are both felids — same family Felidae, different genera.",
+                working: "Felidae",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Wolf (Canis) is different family (Canidae).",
+                working: "\\text{cat vs lion/tiger}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Tree: Carnivora → Felidae (Panthera: leo,tigris; Felis: catus) and Canidae (Canis: lupus).",
+                working: "\\text{tree}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Correct grouping by family/genus.",
+                working: "\\text{Felidae,Canidae}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "All four placed correctly.",
+                working: "\\text{complete}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Shared genus *Panthera* = more recent common ancestor than shared family only.",
+                working: "\\text{shared genus}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Explain hierarchy relationship.",
+                working: "\\text{closer relation}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) lion & tiger (b) cat with lion/tiger — Felidae (c) tree with Felidae/Canidae (d) shared genus = closer relation",
-            commonErrors: ["In (b), grouping wolf with cats — different family."],
-            examinerNote: "A1 for (a), M1 A1 for (b), M1 M1 A1 for (c), M1 A1 for (d).",
+            finalAnswer:
+              "(a) lion & tiger (b) cat with lion/tiger — Felidae (c) tree with Felidae/Canidae (d) shared genus = closer relation",
+            commonErrors: [
+              "In (b), grouping wolf with cats — different family.",
+            ],
+            examinerNote:
+              "A1 for (a), M1 A1 for (b), M1 M1 A1 for (c), M1 A1 for (d).",
           },
         },
         {
@@ -647,10 +1238,20 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hierarchy", statement: "Kingdom → Phylum → Class → Order → Family → Genus → Species; genus and species are most specific." },
+              {
+                kind: "definition",
+                name: "Hierarchy",
+                statement:
+                  "Kingdom → Phylum → Class → Order → Family → Genus → Species; genus and species are most specific.",
+              },
             ],
             steps: [
-              { reasoning: "Genus is second only to species in specificity.", working: "\\text{genus}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Genus is second only to species in specificity.",
+                working: "\\text{genus}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Genus",
             commonErrors: ["Choosing kingdom — that is the broadest level."],
@@ -674,14 +1275,31 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Binomial nomenclature", statement: "First name = genus (capitalised), second = species (lowercase)." },
+              {
+                kind: "definition",
+                name: "Binomial nomenclature",
+                statement:
+                  "First name = genus (capitalised), second = species (lowercase).",
+              },
             ],
             steps: [
-              { reasoning: "*Homo* is the genus; *sapiens* is the species.", working: "sapiens", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{species}", marks: 1, markCode: "A" },
+              {
+                reasoning: "*Homo* is the genus; *sapiens* is the species.",
+                working: "sapiens",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{species}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "*sapiens*",
-            commonErrors: ["Thinking the capitalised first word is the species."],
+            commonErrors: [
+              "Thinking the capitalised first word is the species.",
+            ],
             examinerNote: "M1 A1.",
           },
         },
@@ -702,12 +1320,32 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Key use", statement: "Follow couplets in order: no wings → 1b → 3; eight legs → 3b → spider." },
+              {
+                kind: "technique",
+                name: "Key use",
+                statement:
+                  "Follow couplets in order: no wings → 1b → 3; eight legs → 3b → spider.",
+              },
             ],
             steps: [
-              { reasoning: "No wings → statement 1b → couplet 3.", working: "1b", marks: 1, markCode: "M" },
-              { reasoning: "Eight legs → statement 3b → spider.", working: "3b", marks: 1, markCode: "M" },
-              { reasoning: "State the identification.", working: "\\text{spider}", marks: 1, markCode: "A" },
+              {
+                reasoning: "No wings → statement 1b → couplet 3.",
+                working: "1b",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Eight legs → statement 3b → spider.",
+                working: "3b",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the identification.",
+                working: "\\text{spider}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Spider",
             commonErrors: ["Stopping at 'ant' without checking leg number."],
@@ -728,11 +1366,27 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hierarchy count", statement: "Kingdom, Phylum, Class, Order, Family, Genus, Species = 7 levels." },
+              {
+                kind: "definition",
+                name: "Hierarchy count",
+                statement:
+                  "Kingdom, Phylum, Class, Order, Family, Genus, Species = 7 levels.",
+              },
             ],
             steps: [
-              { reasoning: "Below Kingdom: Phylum, Class, Order, Family, Genus, Species = 6.", working: "6", marks: 1, markCode: "M" },
-              { reasoning: "Above Species: all other 6 levels.", working: "6", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Below Kingdom: Phylum, Class, Order, Family, Genus, Species = 6.",
+                working: "6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Above Species: all other 6 levels.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 6, b) 6",
             commonErrors: ["Answering 7 by counting all levels."],
@@ -754,12 +1408,33 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Classification levels", statement: "Same genus means shared Kingdom through Genus = 6 levels; Genus is between Family and Species." },
+              {
+                kind: "definition",
+                name: "Classification levels",
+                statement:
+                  "Same genus means shared Kingdom through Genus = 6 levels; Genus is between Family and Species.",
+              },
             ],
             steps: [
-              { reasoning: "Same genus → share Kingdom, Phylum, Class, Order, Family, Genus = 6 levels.", working: "6", marks: 1, markCode: "M" },
-              { reasoning: "Only Genus lies between Family and Species = 1.", working: "1", marks: 1, markCode: "M" },
-              { reasoning: "Binomial = genus + species = 2 names.", working: "2", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Same genus → share Kingdom, Phylum, Class, Order, Family, Genus = 6 levels.",
+                working: "6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Only Genus lies between Family and Species = 1.",
+                working: "1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Binomial = genus + species = 2 names.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 6, b) 1, c) 2",
             commonErrors: ["In (b), counting Family or Species themselves."],
@@ -782,16 +1457,43 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Classification counts", statement: "Total genera = families x genera per family; total species = genera x species per genus." },
+              {
+                kind: "formula",
+                name: "Classification counts",
+                statement:
+                  "Total genera = families x genera per family; total species = genera x species per genus.",
+              },
             ],
             steps: [
-              { reasoning: "Genera $= 4 \\times 3 = 12$.", working: "4\\times3=12", marks: 1, markCode: "M" },
-              { reasoning: "Species $= 12 \\times 2 = 24$.", working: "12\\times2=24", marks: 1, markCode: "M" },
-              { reasoning: "3 genera per family (given).", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "2 species per genus (given).", working: "2", marks: 1, markCode: "A" },
+              {
+                reasoning: "Genera $= 4 \\times 3 = 12$.",
+                working: "4\\times3=12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Species $= 12 \\times 2 = 24$.",
+                working: "12\\times2=24",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "3 genera per family (given).",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "2 species per genus (given).",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 12, b) 24, c) 3, d) 2",
-            commonErrors: ["In (b), multiplying 4 x 3 only and forgetting species per genus."],
+            commonErrors: [
+              "In (b), multiplying 4 x 3 only and forgetting species per genus.",
+            ],
             examinerNote: "M1 M1 M1 A1.",
           },
         },
@@ -806,10 +1508,20 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Binomial nomenclature", statement: "Scientific name = genus + species, two italicised words." },
+              {
+                kind: "definition",
+                name: "Binomial nomenclature",
+                statement:
+                  "Scientific name = genus + species, two italicised words.",
+              },
             ],
             steps: [
-              { reasoning: "Genus name plus species name = 2 words.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning: "Genus name plus species name = 2 words.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Including the authority or family name."],
@@ -830,11 +1542,25 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Percentage", statement: "Percentage = (part / total) x 100." },
+              {
+                kind: "formula",
+                name: "Percentage",
+                statement: "Percentage = (part / total) x 100.",
+              },
             ],
             steps: [
-              { reasoning: "$\\frac{20}{80} \\times 100 = 25\\%$ for *Felis*.", working: "25\\%", marks: 1, markCode: "M" },
-              { reasoning: "Neither $= 80 - 20 - 15 = 45$.", working: "80-35=45", marks: 1, markCode: "A" },
+              {
+                reasoning: "$\\frac{20}{80} \\times 100 = 25\\%$ for *Felis*.",
+                working: "25\\%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Neither $= 80 - 20 - 15 = 45$.",
+                working: "80-35=45",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 25%, b) 45",
             commonErrors: ["Subtracting only one genus count for part (b)."],
@@ -856,15 +1582,37 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Equal division", statement: "Group size = total / number of groups at each level." },
+              {
+                kind: "formula",
+                name: "Equal division",
+                statement:
+                  "Group size = total / number of groups at each level.",
+              },
             ],
             steps: [
-              { reasoning: "Per family: $360 / 6 = 60$.", working: "360/6=60", marks: 1, markCode: "M" },
-              { reasoning: "Per genus: $60 / 3 = 20$.", working: "60/3=20", marks: 1, markCode: "M" },
-              { reasoning: "Per species: $20 / 2 = 10$.", working: "20/2=10", marks: 1, markCode: "A" },
+              {
+                reasoning: "Per family: $360 / 6 = 60$.",
+                working: "360/6=60",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Per genus: $60 / 3 = 20$.",
+                working: "60/3=20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Per species: $20 / 2 = 10$.",
+                working: "20/2=10",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 60, b) 20, c) 10",
-            commonErrors: ["Dividing 360 by 3 or 2 directly instead of stepwise."],
+            commonErrors: [
+              "Dividing 360 by 3 or 2 directly instead of stepwise.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -877,20 +1625,56 @@ export const lesson11: Lesson = {
             { label: "a", prompt: "List the seven levels in order.", marks: 1 },
             { label: "b", prompt: "Name the broadest level.", marks: 1 },
             { label: "c", prompt: "Name the most specific level.", marks: 1 },
-            { label: "d", prompt: "State one reason why organisms are classified.", marks: 1 },
+            {
+              label: "d",
+              prompt: "State one reason why organisms are classified.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Classification", statement: "Hierarchical grouping from kingdom to species; aids identification and shows relationships." },
+              {
+                kind: "definition",
+                name: "Classification",
+                statement:
+                  "Hierarchical grouping from kingdom to species; aids identification and shows relationships.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Kingdom, Phylum, Class, Order, Family, Genus, Species.", working: "KPCOFGS", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Kingdom is broadest.", working: "\\text{kingdom}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Species is most specific.", working: "\\text{species}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "E.g. universal naming, shows evolutionary relationships, organises biodiversity.", working: "\\text{naming}", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Kingdom, Phylum, Class, Order, Family, Genus, Species.",
+                working: "KPCOFGS",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Kingdom is broadest.",
+                working: "\\text{kingdom}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Species is most specific.",
+                working: "\\text{species}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "E.g. universal naming, shows evolutionary relationships, organises biodiversity.",
+                working: "\\text{naming}",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            finalAnswer: "K→P→C→O→F→G→S; kingdom broadest; species most specific; reason: naming/relationships",
+            finalAnswer:
+              "K→P→C→O→F→G→S; kingdom broadest; species most specific; reason: naming/relationships",
             commonErrors: ["Reversing the order in (a)."],
             examinerNote: "A1 for each part.",
           },
@@ -901,25 +1685,86 @@ export const lesson11: Lesson = {
           totalMarks: 6,
           stem: "A student must identify an unknown insect using a dichotomous key.",
           parts: [
-            { label: "a", prompt: "Describe how to use a dichotomous key.", marks: 2 },
-            { label: "b", prompt: "Apply the key: 1a wings → 2; 1b no wings → 3; 2a two wing pairs → butterfly; 2b one pair → housefly; 3a six legs → ant; 3b eight legs → spider. Specimen: wings present, one pair. What is it?", marks: 2 },
-            { label: "c", prompt: "Explain why keys use paired 'has / does not have' statements.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe how to use a dichotomous key.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Apply the key: 1a wings → 2; 1b no wings → 3; 2a two wing pairs → butterfly; 2b one pair → housefly; 3a six legs → ant; 3b eight legs → spider. Specimen: wings present, one pair. What is it?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why keys use paired 'has / does not have' statements.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Key use", statement: "Start at couplet 1, choose matching statement, follow to next couplet until named." },
+              {
+                kind: "technique",
+                name: "Key use",
+                statement:
+                  "Start at couplet 1, choose matching statement, follow to next couplet until named.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Begin at first couplet; choose the description matching the specimen.", working: "\\text{start}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Follow the indicated couplet; repeat until a name is reached.", working: "\\text{sequence}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Wings present → 1a → 2; one pair → 2b → housefly.", working: "1a,2b", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Identified as housefly.", working: "\\text{housefly}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Paired statements are mutually exclusive — exactly one fits any specimen.", working: "\\text{exclusive}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "This prevents ambiguity at each step.", working: "\\text{unambiguous}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Begin at first couplet; choose the description matching the specimen.",
+                working: "\\text{start}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Follow the indicated couplet; repeat until a name is reached.",
+                working: "\\text{sequence}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Wings present → 1a → 2; one pair → 2b → housefly.",
+                working: "1a,2b",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Identified as housefly.",
+                working: "\\text{housefly}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Paired statements are mutually exclusive — exactly one fits any specimen.",
+                working: "\\text{exclusive}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "This prevents ambiguity at each step.",
+                working: "\\text{unambiguous}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) follow couplets in order (b) housefly (c) paired statements are mutually exclusive",
-            commonErrors: ["In (b), choosing butterfly by ignoring wing pair count."],
+            finalAnswer:
+              "(a) follow couplets in order (b) housefly (c) paired statements are mutually exclusive",
+            commonErrors: [
+              "In (b), choosing butterfly by ignoring wing pair count.",
+            ],
             examinerNote: "M1 A1 for (a), M1 A1 for (b), M1 A1 for (c).",
           },
         },
@@ -940,15 +1785,38 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Relatedness", statement: "Shared genus indicates a more recent common ancestor than shared family or order." },
+              {
+                kind: "principle",
+                name: "Relatedness",
+                statement:
+                  "Shared genus indicates a more recent common ancestor than shared family or order.",
+              },
             ],
             steps: [
-              { reasoning: "Lion and tiger share genus *Panthera* — closest grouping.", working: "Panthera", marks: 1, markCode: "M" },
-              { reasoning: "Cat shares only family; wolf shares only order.", working: "\\text{family/order}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{(a)}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Lion and tiger share genus *Panthera* — closest grouping.",
+                working: "Panthera",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Cat shares only family; wolf shares only order.",
+                working: "\\text{family/order}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{(a)}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** *Panthera leo* and *Panthera tigris*",
-            commonErrors: ["Choosing lion and cat — same family but different genus."],
+            commonErrors: [
+              "Choosing lion and cat — same family but different genus.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },

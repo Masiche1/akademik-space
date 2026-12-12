@@ -30,10 +30,64 @@ export const lesson43: Lesson = {
           {
             heading: "Three averages",
             body: "**Mean** = sum ÷ count — uses all data, affected by outliers. **Median** = middle value when ordered — unaffected by outliers. **Mode** = most frequent — can have multiple or none.\n\n**Range** = highest − lowest — measures spread. Data: $4, 7, 7, 9, 12$ → mean $= 39 \\div 5 = 7.8$, median $= 7$, mode $= 7$, range $= 12 - 4 = 8$.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 13], y: [-1.5, 2.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [13, 0],
+                  ],
+                },
+                ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((n) => ({
+                  t: "label" as const,
+                  at: [n, 0],
+                  text: `${n}`,
+                  offset: [0, -0.6] as [number, number],
+                })),
+                { t: "point", at: [4, 0.9], label: "4", labelOffset: [0, 0.5] },
+                { t: "point", at: [7, 0.9], label: "7", labelOffset: [0, 0.5] },
+                { t: "point", at: [7, 1.4], label: "7", labelOffset: [0, 0.5] },
+                { t: "point", at: [9, 0.9], label: "9", labelOffset: [0, 0.5] },
+                {
+                  t: "point",
+                  at: [12, 0.9],
+                  label: "12",
+                  labelOffset: [0, 0.5],
+                },
+                {
+                  t: "label",
+                  at: [6.5, 2.1],
+                  text: "dot plot of $4, 7, 7, 9, 12$",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "The dot plot shows each value's position; stacked dots count repeats like $7, 7$.",
+            },
           },
           {
             heading: "Choosing the right average",
             body: "Mean best for symmetric data without outliers; median for skewed data or outliers; mode for categorical data. Salary data often uses median — one millionaire would distort the mean.\n\n**Comparing datasets**: compare averages AND range — two classes might have same mean but different spreads.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Two classes' test scores",
+                  columns: ["Class", "Mean", "Median", "Range"],
+                  rows: [
+                    ["A", "$8$", "$8$", "$4$"],
+                    ["B", "$8$", "$8$", "$8$"],
+                  ],
+                },
+              ],
+              caption:
+                "Same average, different spread — compare range as well as the mean.",
+            },
           },
         ],
         keyFormulas: [
@@ -44,6 +98,33 @@ export const lesson43: Lesson = {
           problem: "Find mean, median, mode, range of $3, 5, 5, 7, 10$.",
           solution:
             "Mean $= 30 \\div 5 = 6$; median $= 5$; mode $= 5$; range $= 10 - 3 = 7$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 12], y: [-1.5, 2.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [12, 0],
+                ],
+              },
+              ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((n) => ({
+                t: "label" as const,
+                at: [n, 0],
+                text: `${n}`,
+                offset: [0, -0.6] as [number, number],
+              })),
+              { t: "point", at: [3, 0.9], label: "3", labelOffset: [0, 0.5] },
+              { t: "point", at: [5, 0.9], label: "5", labelOffset: [0, 0.5] },
+              { t: "point", at: [5, 1.4], label: "5", labelOffset: [0, 0.5] },
+              { t: "point", at: [7, 0.9], label: "7", labelOffset: [0, 0.5] },
+              { t: "point", at: [10, 0.9], label: "10", labelOffset: [0, 0.5] },
+            ],
+            caption: "Ordered values $3, 5, 5, 7, 10$ on the number line.",
+          },
         },
       },
       questions: [
@@ -220,6 +301,123 @@ export const lesson43: Lesson = {
             commonErrors: ["Only comparing means.", "Forgetting range."],
           },
         },
+        {
+          id: "edm7-u4-averages-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The dot plot shows the number of goals a football team scored in each of 8 matches. How many matches did the team score exactly 2 goals?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1.5, 2.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [5, 0],
+                ],
+              },
+              ...[0, 1, 2, 3, 4, 5].map((n) => ({
+                t: "label" as const,
+                at: [n, 0],
+                text: `${n}`,
+                offset: [0, -0.6] as [number, number],
+              })),
+              { t: "point", at: [0, 0.9], label: "1" },
+              { t: "point", at: [1, 0.9], label: "2" },
+              { t: "point", at: [1, 1.4], label: "2" },
+              { t: "point", at: [2, 0.9], label: "3" },
+              { t: "point", at: [2, 1.4], label: "3" },
+              { t: "point", at: [2, 1.9], label: "3" },
+              { t: "point", at: [3, 0.9], label: "4" },
+              { t: "point", at: [4, 0.9], label: "5" },
+            ],
+            caption: "One dot per match; stacked dots count repeated scores.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$1$" },
+              { id: "b", text: "$2$" },
+              { id: "c", text: "$3$" },
+              { id: "d", text: "$8$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Dot plot",
+                statement:
+                  "Each dot represents one data value, stacked above its position on the scale.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "There are 3 dots stacked above 2 on the dot plot.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $3$ matches",
+            commonErrors: [
+              "Counting all dots (8) instead of the dots above 2.",
+            ],
+          },
+        },
+        {
+          id: "edm7-u4-averages-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the number of books read by five students in the holidays. What is the range of the data?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Books read",
+                columns: ["Student", "Aisha", "Ben", "Chen", "Dana", "Eli"],
+                rows: [["Books read", "$4$", "$8$", "$9$", "$6$", "$13$"]],
+              },
+            ],
+            caption: "One value per student.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Range", answer: 9 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Range",
+                statement: "Range = highest − lowest.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Highest = 13 (Eli), lowest = 4 (Aisha).",
+                working: "13 - 4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Range = $9$.",
+                working: "9",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$9$ books",
+            commonErrors: [
+              "Finding the mean instead of the range.",
+              "Subtracting in the wrong order is fine here, but forgetting to subtract at all is not.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -232,6 +430,22 @@ export const lesson43: Lesson = {
           {
             heading: "Probability basics",
             body: "Probability measures likelihood on a scale $0$ to $1$ (or $0\\%$ to $100\\%$): $0$ = impossible, $1$ = certain, $0.5$ = equally likely. **Formula**: $P(\\text{event}) = \\frac{\\text{favourable outcomes}}{\\text{total outcomes}}$.\n\nA fair die: $P(6) = \\frac{1}{6}$, $P(\\text{even}) = \\frac{3}{6} = \\frac{1}{2}$. A bag with 3 red, 2 blue: $P(\\text{red}) = \\frac{3}{5}$. Always assume equally likely outcomes unless stated.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Contents of a bag",
+                  columns: ["Colour", "Number of balls"],
+                  rows: [
+                    ["Red", "$3$"],
+                    ["Blue", "$2$"],
+                    ["Total", "$5$"],
+                  ],
+                },
+              ],
+              caption:
+                "$P(\\text{red}) = \\frac{3}{5}$ — favourable over total outcomes.",
+            },
           },
           {
             heading: "Probability rules",
@@ -251,6 +465,38 @@ export const lesson43: Lesson = {
             "A spinner has 8 equal sections: 3 red, 5 blue. Find P(red) and P(not red).",
           solution:
             "$P(\\text{red}) = \\frac{3}{8}$; $P(\\text{not red}) = 1 - \\frac{3}{8} = \\frac{5}{8}$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4.5, 4.5], y: [-4.5, 4.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 3, fill: "url(#g-violet)" },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, 0.3] },
+              { t: "segment", from: [0, 0], to: [3, 0] },
+              ...[45, 90, 135, 180, 225, 270, 315].map((deg) => {
+                const rad = (deg * Math.PI) / 180;
+                return {
+                  t: "segment" as const,
+                  from: [0, 0] as [number, number],
+                  to: [3 * Math.cos(rad), 3 * Math.sin(rad)] as [
+                    number,
+                    number,
+                  ],
+                };
+              }),
+              { t: "label", at: [2.15, 0.9], text: "R", anchor: "middle" },
+              { t: "label", at: [1.05, 2.15], text: "R", anchor: "middle" },
+              { t: "label", at: [-0.2, 2.35], text: "R", anchor: "middle" },
+              { t: "label", at: [-1.9, 1.3], text: "B", anchor: "middle" },
+              { t: "label", at: [-2.35, -0.5], text: "B", anchor: "middle" },
+              { t: "label", at: [-1.2, -2.05], text: "B", anchor: "middle" },
+              { t: "label", at: [0.9, -2.15], text: "B", anchor: "middle" },
+              { t: "label", at: [2.3, -1.2], text: "B", anchor: "middle" },
+            ],
+            caption:
+              "8 equal sections: 3 labelled R (red), 5 labelled B (blue).",
+          },
         },
       },
       questions: [
@@ -419,6 +665,134 @@ export const lesson43: Lesson = {
             finalAnswer:
               "(a) $\\frac{1}{6}$ (b) $\\frac{1}{2}$ (c) $\\frac{1}{3}$",
             commonErrors: ["Including wrong outcomes.", "Not simplifying."],
+          },
+        },
+        {
+          id: "edm7-u4-probability-q5",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The spinner shown has 6 equal sections. What is the probability that the spinner lands on blue?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4.5, 4.5], y: [-4, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [0, 0], r: 3, fill: "url(#g-violet)" },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, 0.3] },
+              { t: "segment", from: [0, 0], to: [3, 0] },
+              ...[60, 120, 180, 240, 300].map((deg) => {
+                const rad = (deg * Math.PI) / 180;
+                return {
+                  t: "segment" as const,
+                  from: [0, 0] as [number, number],
+                  to: [3 * Math.cos(rad), 3 * Math.sin(rad)] as [
+                    number,
+                    number,
+                  ],
+                };
+              }),
+              { t: "label", at: [1.56, 0.9], text: "R", anchor: "middle" },
+              { t: "label", at: [0, 1.8], text: "B", anchor: "middle" },
+              { t: "label", at: [-1.56, 0.9], text: "B", anchor: "middle" },
+              { t: "label", at: [-1.56, -0.9], text: "B", anchor: "middle" },
+              { t: "label", at: [0, -1.8], text: "B", anchor: "middle" },
+              { t: "label", at: [1.56, -0.9], text: "R", anchor: "middle" },
+            ],
+            caption:
+              "6 equal sections: 2 labelled R (red), 4 labelled B (blue).",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{1}{6}$" },
+              { id: "b", text: "$\\frac{1}{3}$" },
+              { id: "c", text: "$\\frac{2}{3}$" },
+              { id: "d", text: "$\\frac{1}{2}$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Probability",
+                statement:
+                  "$P = \\frac{\\text{favourable}}{\\text{total}} = \\frac{4}{6} = \\frac{2}{3}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "There are 4 blue sections out of 6 equal sections.",
+                working: "\\frac{4}{6}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Simplify: $\\frac{4}{6} = \\frac{2}{3}$.",
+                working: "\\frac{2}{3}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** $\\frac{2}{3}$",
+            commonErrors: [
+              "Using 2 red sections as favourable to give $\\frac{1}{3}$.",
+            ],
+          },
+        },
+        {
+          id: "edm7-u4-probability-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A biased coin is tossed 50 times. The table shows the results. What is the experimental probability of tossing heads?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Coin toss results",
+                columns: ["Outcome", "Frequency"],
+                rows: [
+                  ["Heads", "$22$"],
+                  ["Tails", "$28$"],
+                  ["Total", "$50$"],
+                ],
+              },
+            ],
+            caption: "Experimental probability = relative frequency.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.44 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Experimental probability",
+                statement:
+                  "$P(\\text{heads}) = \\frac{\\text{heads}}{\\text{total tosses}} = \\frac{22}{50} = 0.44$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Divide the frequency of heads by the total number of tosses.",
+                working: "\\frac{22}{50}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\frac{22}{50} = 0.44$ (or $44\\%$).",
+                working: "0.44",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.44$",
+            commonErrors: [
+              "Answering $\\frac{22}{28}$ — using tails instead of the total.",
+            ],
           },
         },
       ],

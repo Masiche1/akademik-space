@@ -13,7 +13,8 @@ export const cieIgcseMathsCore: Course = {
   title: "Cambridge IGCSE Mathematics 0580 (Core)",
   shortTitle: "IGCSE Maths Core",
   grade: "Cambridge IGCSE",
-  framework: "Cambridge International Examinations — Mathematics 0580, Core tier",
+  framework:
+    "Cambridge International Examinations — Mathematics 0580, Core tier",
   description:
     "Cambridge IGCSE Mathematics 0580, Core tier: number, algebra, graphs, coordinate geometry, geometry, mensuration, trigonometry, probability and statistics.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],

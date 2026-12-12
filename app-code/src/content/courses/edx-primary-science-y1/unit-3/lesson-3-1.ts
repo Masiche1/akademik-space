@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, flowerFigure, moonPhasesFigure, seasonsFigure, solarSystemFigure } from "../figures.ts";
 
 export const lesson121: Lesson = {
   id: "edps1-u3-lesson-3-1",
@@ -29,10 +30,12 @@ export const lesson121: Lesson = {
           {
             heading: "Season characteristics",
             body: "**Spring**: warm, flowers bloom, birds return. **Summer**: hot, long days, holidays. **Autumn**: cooler, leaves change colour and fall. **Winter**: cold, short days, snow (in some places).",
+            figure: flowerFigure({ caption: "Season characteristics" }),
           },
           {
             heading: "What changes",
             body: "Temperature changes (hot/cold), daylight changes (long/short days), plants change (grow/dormant), animals adapt (migrate, hibernate, grow thicker fur).",
+            figure: acctTable(["Key point"], [["Temperature changes (hot/cold), daylight changes (long/short days), plants chan…"]], { caption: "What changes" }),
           },
         ],
         keyFormulas: [
@@ -44,6 +47,7 @@ export const lesson121: Lesson = {
           problem: "What happens to leaves in autumn?",
           solution:
             "They change colour (red, orange, yellow) and fall off trees.",
+          figure: acctTable(["Key point"], [["They change colour (red, orange, yellow) and fall off trees."]], { caption: "What happens to leaves in autumn?" }),
         },
       },
       questions: [
@@ -187,10 +191,12 @@ export const lesson121: Lesson = {
           {
             heading: "Types of weather",
             body: "**Sunny**: clear sky, bright. **Cloudy**: grey sky, covered. **Rainy**: water falls from clouds. **Windy**: air moves fast. **Snowy**: ice crystals fall (cold places). **Stormy**: thunder, lightning, heavy rain.",
+            figure: acctTable(["Key point"], [["Sunny: clear sky, bright."],["Cloudy: grey sky, covered."],["Rainy: water falls from clouds."],["Windy: air moves fast."]], { caption: "Types of weather" }),
           },
           {
             heading: "Weather changes",
             body: "Weather changes daily and seasonally. We use weather to plan: umbrellas for rain, sunscreen for sun, coats for cold. Weather symbols on maps help forecast.",
+            figure: seasonsFigure({ caption: "Weather changes" }),
           },
         ],
         keyFormulas: [
@@ -201,6 +207,7 @@ export const lesson121: Lesson = {
         workedExample: {
           problem: "What should you wear on a rainy day?",
           solution: "Coat and wellies — to stay dry.",
+          figure: acctTable(["Key point"], [["Coat and wellies — to stay dry."]], { caption: "What should you wear on a rainy day?" }),
         },
       },
       questions: [
@@ -351,10 +358,12 @@ export const lesson121: Lesson = {
           {
             heading: "Earth, Sun, Moon",
             body: "**Earth**: our planet — we live here, has land, water, air. **Sun**: a star that gives us light and heat — it's very hot and far away. **Moon**: orbits Earth — reflects sunlight, has phases (full, half, new).",
+            figure: moonPhasesFigure({ caption: "Earth, Sun, Moon" }),
           },
           {
             heading: "Day and night",
             body: "Day happens when our part of Earth faces the Sun. Night happens when it's turned away. The Moon orbits Earth; Earth orbits the Sun. Stars are far away suns.",
+            figure: moonPhasesFigure({ caption: "Day and night" }),
           },
         ],
         keyFormulas: [
@@ -366,6 +375,7 @@ export const lesson121: Lesson = {
           problem: "Why do we have day and night?",
           solution:
             "Earth rotates (spins) — when we face the Sun it's day, when away it's night.",
+          figure: solarSystemFigure({ caption: "Why do we have day and night?" }),
         },
       },
       questions: [
@@ -493,6 +503,43 @@ export const lesson121: Lesson = {
             ],
             finalAnswer: "Moon → Earth → Sun → star",
             commonErrors: ["Wrong order."],
+          },
+        },
+        {
+          id: "edps1-u3-ea-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Seasons — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

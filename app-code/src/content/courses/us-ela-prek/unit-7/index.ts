@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "epk-u7",
   code: "7",
   title: "Speaking and Listening Extended",
-  description: "Expand oral language: tell stories, ask questions and express feelings.",
+  description:
+    "Expand oral language: tell stories, ask questions and express feelings.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

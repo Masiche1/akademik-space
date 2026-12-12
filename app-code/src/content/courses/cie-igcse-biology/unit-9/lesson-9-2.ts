@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, punnettFigure } from "../figures.ts";
 
 export const lesson92: Lesson = {
   id: "cieb-u9-lesson-9-2",
@@ -7,20 +8,41 @@ export const lesson92: Lesson = {
   goal: "I CAN use Punnett squares to predict monohybrid cross outcomes and interpret genotypes and phenotypes.",
   standards: ["0653 9.3"],
   vocabulary: [
-    { term: "Genotype", definition: "The alleles an organism carries for a gene (e.g. TT, Tt, tt)." },
-    { term: "Phenotype", definition: "The observable characteristic (e.g. tall, short)." },
+    {
+      term: "Genotype",
+      definition:
+        "The alleles an organism carries for a gene (e.g. TT, Tt, tt).",
+    },
+    {
+      term: "Phenotype",
+      definition: "The observable characteristic (e.g. tall, short).",
+    },
     { term: "Homozygous", definition: "Two identical alleles (TT or tt)." },
     { term: "Heterozygous", definition: "Two different alleles (Tt)." },
-    { term: "Dominant", definition: "Allele expressed even when paired with recessive (capital letter)." },
-    { term: "Recessive", definition: "Allele only expressed when homozygous (lowercase letter)." },
-    { term: "Punnett square", definition: "Grid showing possible offspring genotypes from a cross." },
-    { term: "Monohybrid cross", definition: "Cross involving one gene/characteristic." },
+    {
+      term: "Dominant",
+      definition:
+        "Allele expressed even when paired with recessive (capital letter).",
+    },
+    {
+      term: "Recessive",
+      definition: "Allele only expressed when homozygous (lowercase letter).",
+    },
+    {
+      term: "Punnett square",
+      definition: "Grid showing possible offspring genotypes from a cross.",
+    },
+    {
+      term: "Monohybrid cross",
+      definition: "Cross involving one gene/characteristic.",
+    },
   ],
   concepts: [
     {
       id: "cieb-u9-punnett",
       title: "Punnett squares and monohybrid crosses",
-      skill: "Construct Punnett squares and predict genotype and phenotype ratios.",
+      skill:
+        "Construct Punnett squares and predict genotype and phenotype ratios.",
       lesson: {
         sections: [
           {
@@ -29,16 +51,38 @@ export const lesson92: Lesson = {
           },
           {
             heading: "Example cross: Tt × Tt",
+            figure: punnettFigure({
+              rowHeader: ["T", "t"],
+              colHeader: ["T", "t"],
+              cells: ["TT", "Tt", "Tt", "tt"],
+              caption: "Tt × Tt gives 1 TT : 2 Tt : 1 tt — 3 tall : 1 short",
+            }),
             body: "```\n    T    t\nT  TT   Tt\nT  TT   Tt\nt  Tt   tt\n```\n\nGenotype ratio: 1 TT : 2 Tt : 1 tt\nPhenotype ratio: 3 tall : 1 short (if T dominant)",
           },
           {
             heading: "Other crosses",
+            figure: acctTable(
+              ["Cross", "Phenotypic ratio"],
+              [
+                ["TT × tt", "all tall"],
+                ["Tt × Tt", "3 tall : 1 short"],
+                ["tt × tt", "all short"],
+              ],
+              { caption: "Monohybrid cross outcomes" },
+            ),
             body: "- **TT × tt**: all Tt → all tall (test cross).\n- **TT × Tt**: all tall (TT or Tt).\n- **Tt × tt**: 1 tall : 1 short.",
           },
         ],
         keyFormulas: [],
         workedExample: {
-          problem: "Two heterozygous tall plants (Tt) are crossed. What proportion of offspring are short?",
+          problem:
+            "Two heterozygous tall plants (Tt) are crossed. What proportion of offspring are short?",
+          figure: punnettFigure({
+            rowHeader: ["T", "t"],
+            colHeader: ["T", "t"],
+            cells: ["TT", "Tt", "Tt", "tt"],
+            caption: "Only the tt cell is short → 1 in 4",
+          }),
           solution: "Punnett: TT, Tt, Tt, tt → 1/4 (25%) are tt = short.",
         },
       },
@@ -60,10 +104,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Tt × Tt", statement: "Genotypes TT:Tt:tt = 1:2:1; phenotypes 3:1." },
+              {
+                kind: "property",
+                name: "Tt × Tt",
+                statement: "Genotypes TT:Tt:tt = 1:2:1; phenotypes 3:1.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the ratio.", working: "\\text{3:1}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the ratio.",
+                working: "\\text{3:1}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** 3 tall : 1 short",
             commonErrors: ["Choosing 1:1 — that's Tt × tt."],
@@ -77,13 +130,23 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Heterozygous", statement: "Two different alleles for a gene (e.g. Tt)." },
+              {
+                kind: "definition",
+                name: "Heterozygous",
+                statement: "Two different alleles for a gene (e.g. Tt).",
+              },
             ],
             steps: [
-              { reasoning: "Give definition.", working: "\\text{two different alleles}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Give definition.",
+                working: "\\text{two different alleles}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Complete.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "An organism with two different alleles for a gene (e.g. Tt).",
+            finalAnswer:
+              "An organism with two different alleles for a gene (e.g. Tt).",
             commonErrors: ["Saying 'two same alleles' — that's homozygous."],
           },
         },
@@ -95,16 +158,38 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "TT × tt", statement: "All offspring Tt → all tall (if T dominant)." },
+              {
+                kind: "property",
+                name: "TT × tt",
+                statement: "All offspring Tt → all tall (if T dominant).",
+              },
             ],
             steps: [
-              { reasoning: "Gametes: T from TT, t from tt.", working: "\\text{T and t}", marks: 1, markCode: "M" },
-              { reasoning: "All offspring Tt.", working: "\\text{all Tt}", marks: 1, markCode: "M" },
-              { reasoning: "T dominant → all tall.", working: "\\text{all tall}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Gametes: T from TT, t from tt.",
+                working: "\\text{T and t}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "All offspring Tt.",
+                working: "\\text{all Tt}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "T dominant → all tall.",
+                working: "\\text{all tall}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Conclude.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "All offspring are Tt (heterozygous) and therefore all tall — this is a test cross showing T is dominant.",
-            commonErrors: ["Predicting 3:1 — that requires both parents heterozygous."],
+            finalAnswer:
+              "All offspring are Tt (heterozygous) and therefore all tall — this is a test cross showing T is dominant.",
+            commonErrors: [
+              "Predicting 3:1 — that requires both parents heterozygous.",
+            ],
           },
         },
         {
@@ -113,29 +198,93 @@ export const lesson92: Lesson = {
           totalMarks: 9,
           stem: "Two plants heterozygous for height (Tt) are crossed.",
           parts: [
-            { label: "a", prompt: "Draw a Punnett square for this cross.", marks: 3 },
-            { label: "b", prompt: "State the genotype ratio of offspring.", marks: 2 },
-            { label: "c", prompt: "State the phenotype ratio (T dominant).", marks: 2 },
-            { label: "d", prompt: "If 100 offspring are produced, predict the numbers of each phenotype.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Draw a Punnett square for this cross.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "State the genotype ratio of offspring.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "State the phenotype ratio (T dominant).",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "If 100 offspring are produced, predict the numbers of each phenotype.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Tt × Tt", statement: "Genotypes 1TT:2Tt:1tt; phenotypes 3 tall:1 short." },
+              {
+                kind: "property",
+                name: "Tt × Tt",
+                statement: "Genotypes 1TT:2Tt:1tt; phenotypes 3 tall:1 short.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Correct grid with T,t on axes.", working: "\\text{grid}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Fill in TT, Tt, Tt, tt.", working: "\\text{genotypes}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Correct layout.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Genotype ratio 1:2:1.", working: "\\text{1:2:1}", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Correct grid with T,t on axes.",
+                working: "\\text{grid}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Fill in TT, Tt, Tt, tt.",
+                working: "\\text{genotypes}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Correct layout.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Genotype ratio 1:2:1.",
+                working: "\\text{1:2:1}",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "State ratio.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Phenotype 3 tall : 1 short.", working: "\\text{3:1}", marks: 1, markCode: "M" },
+              {
+                part: "c",
+                reasoning: "Phenotype 3 tall : 1 short.",
+                working: "\\text{3:1}",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "State ratio.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "75 tall, 25 short.", working: "\\text{75:25}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "State numbers.", marks: 1, markCode: "A" },
+              {
+                part: "d",
+                reasoning: "75 tall, 25 short.",
+                working: "\\text{75:25}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "State numbers.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Punnett TT,Tt,Tt,tt (b) 1:2:1 (c) 3:1 (d) 75 tall, 25 short",
-            commonErrors: ["In (d) forgetting phenotype ≠ genotype — 75 includes TT and Tt."],
+            finalAnswer:
+              "(a) Punnett TT,Tt,Tt,tt (b) 1:2:1 (c) 3:1 (d) 75 tall, 25 short",
+            commonErrors: [
+              "In (d) forgetting phenotype ≠ genotype — 75 includes TT and Tt.",
+            ],
           },
         },
         {
@@ -155,10 +304,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Tt × Tt genotypes", statement: "Offspring genotypes: TT, Tt, Tt, tt → 1:2:1." },
+              {
+                kind: "property",
+                name: "Tt × Tt genotypes",
+                statement: "Offspring genotypes: TT, Tt, Tt, tt → 1:2:1.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the Punnett grid.", working: "\\text{1:2:1}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the Punnett grid.",
+                working: "\\text{1:2:1}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** 1 TT : 2 Tt : 1 tt",
             commonErrors: ["Confusing genotype ratio with phenotype ratio."],
@@ -181,13 +339,24 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Homozygous", statement: "Two identical alleles (TT or tt)." },
+              {
+                kind: "definition",
+                name: "Homozygous",
+                statement: "Two identical alleles (TT or tt).",
+              },
             ],
             steps: [
-              { reasoning: "Recall the definition.", working: "\\text{same alleles}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the definition.",
+                working: "\\text{same alleles}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Having two identical alleles for a gene",
-            commonErrors: ["Confusing with heterozygous — that's two DIFFERENT alleles."],
+            commonErrors: [
+              "Confusing with heterozygous — that's two DIFFERENT alleles.",
+            ],
           },
         },
         {
@@ -207,10 +376,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Tt × tt", statement: "Offspring Tt and tt → 1 tall : 1 short." },
+              {
+                kind: "property",
+                name: "Tt × tt",
+                statement: "Offspring Tt and tt → 1 tall : 1 short.",
+              },
             ],
             steps: [
-              { reasoning: "Gametes: T,t × t,t → Tt, tt.", working: "\\text{1:1}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Gametes: T,t × t,t → Tt, tt.",
+                working: "\\text{1:1}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** 1 tall : 1 short",
             commonErrors: ["Choosing 3:1 — that requires Tt × Tt."],
@@ -233,13 +411,24 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Test cross", statement: "TT × tt → all offspring Tt (heterozygous)." },
+              {
+                kind: "property",
+                name: "Test cross",
+                statement: "TT × tt → all offspring Tt (heterozygous).",
+              },
             ],
             steps: [
-              { reasoning: "Gametes T and t combine → all Tt.", working: "\\text{all Tt}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Gametes T and t combine → all Tt.",
+                working: "\\text{all Tt}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** TT × tt",
-            commonErrors: ["Choosing Tt × Tt — that gives 1:2:1 genotypes, not all heterozygous."],
+            commonErrors: [
+              "Choosing Tt × Tt — that gives 1:2:1 genotypes, not all heterozygous.",
+            ],
           },
         },
         {
@@ -253,10 +442,20 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Tt × Tt", statement: "Genotype ratio 1 TT : 2 Tt : 1 tt → 2/4 = 50% heterozygous." },
+              {
+                kind: "property",
+                name: "Tt × Tt",
+                statement:
+                  "Genotype ratio 1 TT : 2 Tt : 1 tt → 2/4 = 50% heterozygous.",
+              },
             ],
             steps: [
-              { reasoning: "2 of 4 offspring are Tt.", working: "\\frac{2}{4} \\times 100 = 50\\%", marks: 1, markCode: "M" },
+              {
+                reasoning: "2 of 4 offspring are Tt.",
+                working: "\\frac{2}{4} \\times 100 = 50\\%",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "50%",
             commonErrors: ["Answering 25% — that's the tt fraction."],
@@ -273,10 +472,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Tt × Tt phenotypes", statement: "Only tt is short: 1 in 4 = 25%." },
+              {
+                kind: "property",
+                name: "Tt × Tt phenotypes",
+                statement: "Only tt is short: 1 in 4 = 25%.",
+              },
             ],
             steps: [
-              { reasoning: "1 of 4 offspring is tt.", working: "\\frac{1}{4} \\times 100", marks: 1, markCode: "M" },
+              {
+                reasoning: "1 of 4 offspring is tt.",
+                working: "\\frac{1}{4} \\times 100",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State the percentage.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "25%",
@@ -294,10 +502,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Tt × Tt", statement: "3/4 of offspring are tall." },
+              {
+                kind: "property",
+                name: "Tt × Tt",
+                statement: "3/4 of offspring are tall.",
+              },
             ],
             steps: [
-              { reasoning: "3/4 of 400 are tall.", working: "\\frac{3}{4} \\times 400 = 300", marks: 1, markCode: "M" },
+              {
+                reasoning: "3/4 of 400 are tall.",
+                working: "\\frac{3}{4} \\times 400 = 300",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State the number.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "300",
@@ -315,14 +532,30 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Gamete types", statement: "Heterozygote Tt produces T and t gametes — 2 types." },
+              {
+                kind: "property",
+                name: "Gamete types",
+                statement:
+                  "Heterozygote Tt produces T and t gametes — 2 types.",
+              },
             ],
             steps: [
-              { reasoning: "Each allele goes to a different gamete.", working: "\\text{T or t} \\to 2", marks: 1, markCode: "M" },
-              { reasoning: "State the number of gamete types.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Each allele goes to a different gamete.",
+                working: "\\text{T or t} \\to 2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the number of gamete types.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Answering 4 — only 2 gamete types exist for one gene."],
+            commonErrors: [
+              "Answering 4 — only 2 gamete types exist for one gene.",
+            ],
           },
         },
         {
@@ -333,14 +566,32 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Genotype/phenotype", statement: "Genotype = alleles carried; phenotype = observable characteristic." },
+              {
+                kind: "definition",
+                name: "Genotype/phenotype",
+                statement:
+                  "Genotype = alleles carried; phenotype = observable characteristic.",
+              },
             ],
             steps: [
-              { reasoning: "Define genotype.", working: "\\text{genotype} = \\text{alleles}", marks: 1, markCode: "M" },
-              { reasoning: "Define phenotype.", working: "\\text{phenotype} = \\text{observable}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Define genotype.",
+                working: "\\text{genotype} = \\text{alleles}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Define phenotype.",
+                working: "\\text{phenotype} = \\text{observable}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Genotype is the combination of alleles an organism carries (e.g. Tt); phenotype is the observable characteristic produced (e.g. tall).",
-            commonErrors: ["Reversing the terms — genotype is genetic makeup, phenotype is what you see."],
+            finalAnswer:
+              "Genotype is the combination of alleles an organism carries (e.g. Tt); phenotype is the observable characteristic produced (e.g. tall).",
+            commonErrors: [
+              "Reversing the terms — genotype is genetic makeup, phenotype is what you see.",
+            ],
           },
         },
         {
@@ -351,16 +602,43 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Test cross", statement: "Cross with homozygous recessive (tt) reveals the unknown genotype." },
+              {
+                kind: "property",
+                name: "Test cross",
+                statement:
+                  "Cross with homozygous recessive (tt) reveals the unknown genotype.",
+              },
             ],
             steps: [
-              { reasoning: "Test cross = cross with homozygous recessive tt.", working: "\\times \\text{tt}", marks: 1, markCode: "M" },
-              { reasoning: "TT × tt → all offspring Tt → all tall.", working: "\\text{all tall}", marks: 1, markCode: "M" },
-              { reasoning: "Tt × tt → Tt and tt → 1 tall : 1 short.", working: "\\text{1:1}", marks: 1, markCode: "M" },
-              { reasoning: "Conclude how genotype is revealed.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Test cross = cross with homozygous recessive tt.",
+                working: "\\times \\text{tt}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "TT × tt → all offspring Tt → all tall.",
+                working: "\\text{all tall}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Tt × tt → Tt and tt → 1 tall : 1 short.",
+                working: "\\text{1:1}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Conclude how genotype is revealed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "A test cross uses a homozygous recessive (tt) parent. If the tall plant is TT, all offspring are Tt and tall; if it is Tt, offspring are 1 tall : 1 short — revealing the parent's genotype.",
-            commonErrors: ["Crossing with another tall plant — must use homozygous recessive to reveal hidden alleles."],
+            finalAnswer:
+              "A test cross uses a homozygous recessive (tt) parent. If the tall plant is TT, all offspring are Tt and tall; if it is Tt, offspring are 1 tall : 1 short — revealing the parent's genotype.",
+            commonErrors: [
+              "Crossing with another tall plant — must use homozygous recessive to reveal hidden alleles.",
+            ],
           },
         },
         {
@@ -380,13 +658,24 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Tt × Tt genotypes", statement: "Genotypes 1 TT : 2 Tt : 1 tt → TT is 1/4." },
+              {
+                kind: "property",
+                name: "Tt × Tt genotypes",
+                statement: "Genotypes 1 TT : 2 Tt : 1 tt → TT is 1/4.",
+              },
             ],
             steps: [
-              { reasoning: "Count TT in the Punnett grid.", working: "\\frac{1}{4}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Count TT in the Punnett grid.",
+                working: "\\frac{1}{4}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** 1 in 4",
-            commonErrors: ["Choosing 1 in 2 — that would be TT + Tt combined if miscounted."],
+            commonErrors: [
+              "Choosing 1 in 2 — that would be TT + Tt combined if miscounted.",
+            ],
           },
         },
         {
@@ -398,7 +687,10 @@ export const lesson92: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Only appears in gametes" },
-              { id: "b", text: "Is expressed even when paired with a recessive allele" },
+              {
+                id: "b",
+                text: "Is expressed even when paired with a recessive allele",
+              },
               { id: "c", text: "Is always lowercase" },
               { id: "d", text: "Is never expressed" },
             ],
@@ -406,13 +698,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Dominant allele", statement: "Expressed even in heterozygotes; written with a capital letter." },
+              {
+                kind: "definition",
+                name: "Dominant allele",
+                statement:
+                  "Expressed even in heterozygotes; written with a capital letter.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the definition.", working: "\\text{dominant} = \\text{expressed if present}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the definition.",
+                working: "\\text{dominant} = \\text{expressed if present}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** Is expressed even when paired with a recessive allele",
-            commonErrors: ["Saying it's never expressed — dominant alleles are expressed whenever present."],
+            finalAnswer:
+              "**(b)** Is expressed even when paired with a recessive allele",
+            commonErrors: [
+              "Saying it's never expressed — dominant alleles are expressed whenever present.",
+            ],
           },
         },
       ],
@@ -420,7 +725,8 @@ export const lesson92: Lesson = {
     {
       id: "cieb-u9-sex-determination",
       title: "Sex determination",
-      skill: "Explain how sex is determined by X and Y chromosomes and predict sex ratios.",
+      skill:
+        "Explain how sex is determined by X and Y chromosomes and predict sex ratios.",
       lesson: {
         sections: [
           {
@@ -429,6 +735,12 @@ export const lesson92: Lesson = {
           },
           {
             heading: "Punnett square",
+            figure: punnettFigure({
+              rowHeader: ["X", "Y"],
+              colHeader: ["X", "Y"],
+              cells: ["XX", "XY", "XY", "YY"],
+              caption: "Sex determination — XX female, XY male; 1:1 ratio",
+            }),
             body: "```\n    X    Y\nX  XX   XY\nX  XX   XY\n```\n\nGenotype ratio: 1 XX : 1 XY\nPhenotype (sex) ratio: 1 female : 1 male",
           },
           {
@@ -438,8 +750,16 @@ export const lesson92: Lesson = {
         ],
         keyFormulas: [],
         workedExample: {
-          problem: "A couple has two daughters. What is the probability their next child is a son?",
-          solution: "Each pregnancy is independent: 1/2 (50%) chance of XY regardless of previous children.",
+          problem:
+            "A couple has two daughters. What is the probability their next child is a son?",
+          figure: punnettFigure({
+            rowHeader: ["X", "Y"],
+            colHeader: ["X", "Y"],
+            cells: ["XX", "XY", "XY", "YY"],
+            caption: "Each pregnancy is independent — 1 in 2 chance of XY",
+          }),
+          solution:
+            "Each pregnancy is independent: 1/2 (50%) chance of XY regardless of previous children.",
         },
       },
       questions: [
@@ -460,10 +780,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex chromosomes", statement: "Male = XY; female = XX." },
+              {
+                kind: "property",
+                name: "Sex chromosomes",
+                statement: "Male = XY; female = XX.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the combination.", working: "\\text{XY}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the combination.",
+                working: "\\text{XY}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** XY",
             commonErrors: ["Choosing XX — that's female."],
@@ -477,14 +806,27 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex determination", statement: "Father — his sperm carries X or Y; mother's egg always X." },
+              {
+                kind: "property",
+                name: "Sex determination",
+                statement:
+                  "Father — his sperm carries X or Y; mother's egg always X.",
+              },
             ],
             steps: [
-              { reasoning: "Identify parent.", working: "\\text{father}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Identify parent.",
+                working: "\\text{father}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Explain: sperm X or Y.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "The father — his sperm carries either X or Y chromosome, while the mother's egg always carries X.",
-            commonErrors: ["Saying 'both parents equally' — only the father carries Y."],
+            finalAnswer:
+              "The father — his sperm carries either X or Y chromosome, while the mother's egg always carries X.",
+            commonErrors: [
+              "Saying 'both parents equally' — only the father carries Y.",
+            ],
           },
         },
         {
@@ -495,16 +837,38 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex ratio", statement: "XY × XX → 1:1 male:female." },
+              {
+                kind: "property",
+                name: "Sex ratio",
+                statement: "XY × XX → 1:1 male:female.",
+              },
             ],
             steps: [
-              { reasoning: "Male gametes: X or Y.", working: "\\text{X or Y sperm}", marks: 1, markCode: "M" },
-              { reasoning: "Female gamete: always X.", working: "\\text{X egg}", marks: 1, markCode: "M" },
-              { reasoning: "Offspring: XX or XY → 1:1.", working: "\\text{1:1}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Male gametes: X or Y.",
+                working: "\\text{X or Y sperm}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Female gamete: always X.",
+                working: "\\text{X egg}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Offspring: XX or XY → 1:1.",
+                working: "\\text{1:1}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Conclude sex ratio.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "1 female : 1 male (1:1) — equal probability of XX and XY offspring.",
-            commonErrors: ["Predicting 3:1 — sex is a single-gene trait with two outcomes."],
+            finalAnswer:
+              "1 female : 1 male (1:1) — equal probability of XX and XY offspring.",
+            commonErrors: [
+              "Predicting 3:1 — sex is a single-gene trait with two outcomes.",
+            ],
           },
         },
         {
@@ -513,29 +877,97 @@ export const lesson92: Lesson = {
           totalMarks: 9,
           stem: "Explain how sex is determined in humans.",
           parts: [
-            { label: "a", prompt: "State the sex chromosomes of males and females.", marks: 2 },
-            { label: "b", prompt: "Describe the gametes produced by each sex.", marks: 3 },
-            { label: "c", prompt: "Explain how fertilisation determines sex.", marks: 2 },
-            { label: "d", prompt: "Predict the expected sex ratio and explain why.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State the sex chromosomes of males and females.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe the gametes produced by each sex.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Explain how fertilisation determines sex.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Predict the expected sex ratio and explain why.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex determination", statement: "XX female, XY male; sperm X or Y; 1:1 ratio." },
+              {
+                kind: "property",
+                name: "Sex determination",
+                statement: "XX female, XY male; sperm X or Y; 1:1 ratio.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Male XY, female XX.", working: "\\text{XY vs XX}", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Male XY, female XX.",
+                working: "\\text{XY vs XX}",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "State both.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Males produce X and Y sperm.", working: "\\text{X or Y sperm}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Females produce only X eggs.", working: "\\text{X egg only}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State gametes.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "X sperm + X egg → female; Y sperm + X egg → male.", working: "\\text{XX vs XY}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Complete mechanism.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "1:1 ratio — equal chance of X or Y sperm.", working: "\\text{1:1}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "State ratio and reason.", marks: 1, markCode: "A" },
+              {
+                part: "b",
+                reasoning: "Males produce X and Y sperm.",
+                working: "\\text{X or Y sperm}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Females produce only X eggs.",
+                working: "\\text{X egg only}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State gametes.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "X sperm + X egg → female; Y sperm + X egg → male.",
+                working: "\\text{XX vs XY}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Complete mechanism.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "1:1 ratio — equal chance of X or Y sperm.",
+                working: "\\text{1:1}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "State ratio and reason.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) XY male, XX female (b) X/Y sperm vs X egg (c) sperm type determines sex (d) 1:1 — random sperm",
-            commonErrors: ["In (d) predicting unequal ratio — it's always ~50:50."],
+            finalAnswer:
+              "(a) XY male, XX female (b) X/Y sperm vs X egg (c) sperm type determines sex (d) 1:1 — random sperm",
+            commonErrors: [
+              "In (d) predicting unequal ratio — it's always ~50:50.",
+            ],
           },
         },
         {
@@ -555,10 +987,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex chromosomes", statement: "Female = XX; male = XY." },
+              {
+                kind: "property",
+                name: "Sex chromosomes",
+                statement: "Female = XX; male = XY.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the combination.", working: "\\text{female} = \\text{XX}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the combination.",
+                working: "\\text{female} = \\text{XX}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** XX",
             commonErrors: ["Choosing XY — that's male."],
@@ -581,10 +1022,19 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex chromosomes", statement: "Male = XY; female = XX." },
+              {
+                kind: "property",
+                name: "Sex chromosomes",
+                statement: "Male = XY; female = XX.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the combination.", working: "\\text{male} = \\text{XY}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the combination.",
+                working: "\\text{male} = \\text{XY}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** XY",
             commonErrors: ["Choosing XX — that's female."],
@@ -607,10 +1057,20 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex determination", statement: "Father's sperm carries X or Y; mother's egg always carries X." },
+              {
+                kind: "property",
+                name: "Sex determination",
+                statement:
+                  "Father's sperm carries X or Y; mother's egg always carries X.",
+              },
             ],
             steps: [
-              { reasoning: "Identify who carries Y.", working: "\\text{sperm: X or Y}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Identify who carries Y.",
+                working: "\\text{sperm: X or Y}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** The father — his sperm carries X or Y",
             commonErrors: ["Choosing mother — her eggs only carry X."],
@@ -633,10 +1093,20 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex determination", statement: "X egg + Y sperm → XY → male." },
+              {
+                kind: "property",
+                name: "Sex determination",
+                statement: "X egg + Y sperm → XY → male.",
+              },
             ],
             steps: [
-              { reasoning: "Combine gametes.", working: "\\text{X egg} + \\text{Y sperm} = \\text{XY} = \\text{male}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Combine gametes.",
+                working:
+                  "\\text{X egg} + \\text{Y sperm} = \\text{XY} = \\text{male}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Male",
             commonErrors: ["Choosing female — XX requires an X-bearing sperm."],
@@ -653,13 +1123,24 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex ratio", statement: "Equal chance of X or Y sperm → ~50% male." },
+              {
+                kind: "property",
+                name: "Sex ratio",
+                statement: "Equal chance of X or Y sperm → ~50% male.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the ratio.", working: "\\frac{1}{2} \\times 100 = 50\\%", marks: 1, markCode: "A" },
+              {
+                reasoning: "Recall the ratio.",
+                working: "\\frac{1}{2} \\times 100 = 50\\%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "50%",
-            commonErrors: ["Answering 25% — sex is determined by one chromosome pair, not two."],
+            commonErrors: [
+              "Answering 25% — sex is determined by one chromosome pair, not two.",
+            ],
           },
         },
         {
@@ -673,14 +1154,26 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex ratio", statement: "1:1 male:female ratio → half of offspring are male." },
+              {
+                kind: "property",
+                name: "Sex ratio",
+                statement:
+                  "1:1 male:female ratio → half of offspring are male.",
+              },
             ],
             steps: [
-              { reasoning: "Half of 200 is male.", working: "200 \\div 2 = 100", marks: 1, markCode: "M" },
+              {
+                reasoning: "Half of 200 is male.",
+                working: "200 \\div 2 = 100",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State the number.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "100",
-            commonErrors: ["Answering 200 — only half are expected to be male."],
+            commonErrors: [
+              "Answering 200 — only half are expected to be male.",
+            ],
           },
         },
         {
@@ -694,13 +1187,24 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Female gamete", statement: "Eggs always carry a single X chromosome." },
+              {
+                kind: "property",
+                name: "Female gamete",
+                statement: "Eggs always carry a single X chromosome.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the egg's chromosome.", working: "\\text{egg: X}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Recall the egg's chromosome.",
+                working: "\\text{egg: X}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "1",
-            commonErrors: ["Answering 2 — eggs are haploid, carrying one sex chromosome."],
+            commonErrors: [
+              "Answering 2 — eggs are haploid, carrying one sex chromosome.",
+            ],
           },
         },
         {
@@ -714,14 +1218,30 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex determination independence", statement: "Each pregnancy has an independent 1/2 chance of a son." },
+              {
+                kind: "property",
+                name: "Sex determination independence",
+                statement:
+                  "Each pregnancy has an independent 1/2 chance of a son.",
+              },
             ],
             steps: [
-              { reasoning: "Previous daughters do not affect odds.", working: "\\frac{1}{2} \\times 4 = 2", marks: 1, markCode: "M" },
-              { reasoning: "State the expected number.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Previous daughters do not affect odds.",
+                working: "\\frac{1}{2} \\times 4 = 2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the expected number.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Answering 0 or 4 — past children do not change the 50:50 odds."],
+            commonErrors: [
+              "Answering 0 or 4 — past children do not change the 50:50 odds.",
+            ],
           },
         },
         {
@@ -732,14 +1252,32 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex gametes", statement: "Males produce X- and Y-bearing sperm; females produce only X-bearing eggs." },
+              {
+                kind: "property",
+                name: "Sex gametes",
+                statement:
+                  "Males produce X- and Y-bearing sperm; females produce only X-bearing eggs.",
+              },
             ],
             steps: [
-              { reasoning: "Male gametes.", working: "\\text{sperm: X or Y}", marks: 1, markCode: "M" },
-              { reasoning: "Female gametes.", working: "\\text{egg: X only}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Male gametes.",
+                working: "\\text{sperm: X or Y}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Female gametes.",
+                working: "\\text{egg: X only}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Males produce sperm carrying either an X or a Y chromosome; females produce eggs that always carry an X chromosome.",
-            commonErrors: ["Saying females produce Y eggs — only males carry the Y chromosome."],
+            finalAnswer:
+              "Males produce sperm carrying either an X or a Y chromosome; females produce eggs that always carry an X chromosome.",
+            commonErrors: [
+              "Saying females produce Y eggs — only males carry the Y chromosome.",
+            ],
           },
         },
         {
@@ -750,16 +1288,46 @@ export const lesson92: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Independent assortment of sex", statement: "Each fertilisation is a new random event: 50% X sperm, 50% Y sperm." },
+              {
+                kind: "property",
+                name: "Independent assortment of sex",
+                statement:
+                  "Each fertilisation is a new random event: 50% X sperm, 50% Y sperm.",
+              },
             ],
             steps: [
-              { reasoning: "Each sperm has an independent 50% chance of X or Y.", working: "\\text{50\\% X, 50\\% Y}", marks: 1, markCode: "M" },
-              { reasoning: "The mother's egg always carries X.", working: "\\text{egg: X}", marks: 1, markCode: "M" },
-              { reasoning: "Previous children do not change the gamete probabilities.", working: "\\text{independent events}", marks: 1, markCode: "M" },
-              { reasoning: "Conclude sex cannot be predicted from family history.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Each sperm has an independent 50% chance of X or Y.",
+                working: "\\text{50\\% X, 50\\% Y}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mother's egg always carries X.",
+                working: "\\text{egg: X}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Previous children do not change the gamete probabilities.",
+                working: "\\text{independent events}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclude sex cannot be predicted from family history.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Each fertilisation is an independent random event — the father's sperm has a 50% chance of carrying X or Y while the mother's egg always carries X, so previous children do not influence the sex of the next child.",
-            commonErrors: ["Saying 'they've had 4 girls so a boy is due' — outcomes are independent."],
+            finalAnswer:
+              "Each fertilisation is an independent random event — the father's sperm has a 50% chance of carrying X or Y while the mother's egg always carries X, so previous children do not influence the sex of the next child.",
+            commonErrors: [
+              "Saying 'they've had 4 girls so a boy is due' — outcomes are independent.",
+            ],
           },
         },
         {
@@ -779,10 +1347,20 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex determination", statement: "Mother's egg always carries X; father's sperm carries X or Y." },
+              {
+                kind: "property",
+                name: "Sex determination",
+                statement:
+                  "Mother's egg always carries X; father's sperm carries X or Y.",
+              },
             ],
             steps: [
-              { reasoning: "Recall who supplies X always.", working: "\\text{mother: X egg}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall who supplies X always.",
+                working: "\\text{mother: X egg}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** The mother",
             commonErrors: ["Choosing father — his sperm may carry X OR Y."],
@@ -805,13 +1383,92 @@ export const lesson92: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Sex ratio", statement: "Equal probability of X and Y sperm → 1:1 ratio." },
+              {
+                kind: "property",
+                name: "Sex ratio",
+                statement: "Equal probability of X and Y sperm → 1:1 ratio.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the ratio.", working: "\\text{1:1}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the ratio.",
+                working: "\\text{1:1}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** 1 female : 1 male",
-            commonErrors: ["Choosing an unequal ratio — it's always approximately 50:50."],
+            commonErrors: [
+              "Choosing an unequal ratio — it's always approximately 50:50.",
+            ],
+          },
+        },
+        {
+          id: "cieb-u9-punnett-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "In pea plants, purple flowers (P) are dominant to white flowers (p). Two heterozygous plants are crossed (Pp × Pp).",
+          figure: punnettFigure({
+            rowHeader: ["P", "p"],
+            colHeader: ["P", "p"],
+            cells: ["PP", "Pp", "Pp", "pp"],
+            caption: "Pp × Pp — purple is dominant to white",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Give the genotypes of the offspring shown in the Punnett square.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "State the expected phenotypic ratio of the offspring.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Monohybrid ratio",
+                statement:
+                  "Heterozygous × heterozygous gives genotype 1:2:1 and phenotype 3:1.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Genotypes are PP, Pp, Pp, pp.",
+                working: "PP, Pp, Pp, pp",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning: "All four cells identified correctly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Phenotypic ratio 3 purple : 1 white.",
+                working: "3:1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Only pp shows white; PP and Pp are purple.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) PP, Pp, Pp, pp (b) 3 purple : 1 white",
+            commonErrors: [
+              "Writing a 1:1 ratio — that is for a test cross with a homozygous recessive.",
+            ],
           },
         },
       ],

@@ -300,8 +300,7 @@ export const lesson71: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** The emphasis and content of the response",
+            finalAnswer: "**(b)** The emphasis and content of the response",
             commonErrors: ["Thinking purpose only affects tone."],
           },
         },
@@ -437,8 +436,7 @@ export const lesson71: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(d)** Register and tone while keeping the meaning",
+            finalAnswer: "**(d)** Register and tone while keeping the meaning",
             commonErrors: ["Changing the factual content."],
           },
         },
@@ -973,7 +971,10 @@ export const lesson71: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Argue one side only" },
-              { id: "b", text: "Explore the topic from multiple balanced viewpoints" },
+              {
+                id: "b",
+                text: "Explore the topic from multiple balanced viewpoints",
+              },
               { id: "c", text: "Retell a story" },
               { id: "d", text: "Describe a scene" },
             ],
@@ -1076,7 +1077,10 @@ export const lesson71: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "'She had feelings'" },
-              { id: "b", text: "'She clenched the letter until the paper tore'" },
+              {
+                id: "b",
+                text: "'She clenched the letter until the paper tore'",
+              },
               { id: "c", text: "'She was upset about the news'" },
               { id: "d", text: "'She felt very angry'" },
             ],
@@ -1303,8 +1307,7 @@ export const lesson71: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** The plot tension is resolved convincingly",
+            finalAnswer: "**(a)** The plot tension is resolved convincingly",
             commonErrors: ["Confusing resolution with cliffhanger."],
           },
         },

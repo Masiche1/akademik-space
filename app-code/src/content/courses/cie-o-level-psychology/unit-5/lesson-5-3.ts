@@ -245,7 +245,10 @@ export const lesson53: Lesson = {
               { id: "a", text: "checking whether scores predict exam results" },
               { id: "b", text: "asking experts if the test looks right" },
               { id: "c", text: "giving the test once to a large sample" },
-              { id: "d", text: "giving the same test twice and comparing the scores" },
+              {
+                id: "d",
+                text: "giving the same test twice and comparing the scores",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -257,8 +260,15 @@ export const lesson53: Lesson = {
                 statement: "Consistency of scores over time.",
               },
             ],
-            steps: [{ reasoning: "Same test administered twice.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** giving the same test twice and comparing the scores",
+            steps: [
+              {
+                reasoning: "Same test administered twice.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** giving the same test twice and comparing the scores",
             commonErrors: ["Confusing with validity checks."],
           },
         },
@@ -285,7 +295,13 @@ export const lesson53: Lesson = {
                 statement: "Predicts real-world criteria.",
               },
             ],
-            steps: [{ reasoning: "Criterion = external outcome.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Criterion = external outcome.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(d)** predicts real-world outcomes or behaviours",
             commonErrors: ["Confusing with face validity."],
           },
@@ -307,7 +323,9 @@ export const lesson53: Lesson = {
                 statement: "Face, criterion, construct.",
               },
             ],
-            steps: [{ reasoning: "Three types named.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Three types named.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "3",
             commonErrors: ["Omitting one type."],
           },
@@ -333,8 +351,16 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Face, criterion, construct = 3.", marks: 1, markCode: "AO1" },
-              { reasoning: "Test-retest, inter-rater = 2.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Face, criterion, construct = 3.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Test-retest, inter-rater = 2.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 2",
             commonErrors: ["Swapping the two counts."],
@@ -349,8 +375,14 @@ export const lesson53: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "whether the test predicts exam success" },
-              { id: "b", text: "whether different scorers agree on the same responses" },
-              { id: "c", text: "whether the same person scores consistently over time" },
+              {
+                id: "b",
+                text: "whether different scorers agree on the same responses",
+              },
+              {
+                id: "c",
+                text: "whether the same person scores consistently over time",
+              },
               { id: "d", text: "whether the questions are culturally fair" },
             ],
             correctChoiceId: "b",
@@ -364,10 +396,19 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Inter-rater = between raters.", marks: 1, markCode: "AO1" },
-              { reasoning: "Used for subjective tests like projectives.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Inter-rater = between raters.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Used for subjective tests like projectives.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(b)** whether different scorers agree on the same responses",
+            finalAnswer:
+              "**(b)** whether different scorers agree on the same responses",
             commonErrors: ["Confusing with test-retest reliability."],
           },
         },
@@ -393,7 +434,11 @@ export const lesson53: Lesson = {
             ],
             steps: [
               { reasoning: "Three validity types.", marks: 1, markCode: "AO1" },
-              { reasoning: "Four bias types listed.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Four bias types listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 4",
             commonErrors: ["Missing one bias type."],
@@ -410,7 +455,10 @@ export const lesson53: Lesson = {
               { id: "a", text: "letting each examiner score freely" },
               { id: "b", text: "changing questions between sittings" },
               { id: "c", text: "different instructions for different groups" },
-              { id: "d", text: "the same instructions, conditions and scoring for all test-takers" },
+              {
+                id: "d",
+                text: "the same instructions, conditions and scoring for all test-takers",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -423,10 +471,19 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Same conditions for everyone.", marks: 1, markCode: "AO1" },
-              { reasoning: "Allows fair comparison via norms.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Same conditions for everyone.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Allows fair comparison via norms.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(d)** the same instructions, conditions and scoring for all test-takers",
+            finalAnswer:
+              "**(d)** the same instructions, conditions and scoring for all test-takers",
             commonErrors: ["Confusing with reliability."],
           },
         },
@@ -452,9 +509,22 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Face, criterion, construct.", marks: 1, markCode: "AO1" },
-              { reasoning: "Test-retest, inter-rater.", marks: 1, markCode: "AO1" },
-              { reasoning: "Cultural, self-report, social desirability, stereotype threat.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Face, criterion, construct.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Test-retest, inter-rater.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Cultural, self-report, social desirability, stereotype threat.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 2 (c) 4",
             commonErrors: ["Mixing up the categories."],
@@ -469,7 +539,10 @@ export const lesson53: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "scores are compared to cultural norms" },
-              { id: "b", text: "low expectations cause the person to perform worse, confirming the label" },
+              {
+                id: "b",
+                text: "low expectations cause the person to perform worse, confirming the label",
+              },
               { id: "c", text: "test scores accurately predict performance" },
               { id: "d", text: "the test is given twice" },
             ],
@@ -484,10 +557,19 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Labels/expectations affect behaviour.", marks: 1, markCode: "AO1" },
-              { reasoning: "Performance then confirms the expectation.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Labels/expectations affect behaviour.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Performance then confirms the expectation.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(b)** low expectations cause the person to perform worse, confirming the label",
+            finalAnswer:
+              "**(b)** low expectations cause the person to perform worse, confirming the label",
             commonErrors: ["Confusing with stereotype threat mechanics."],
           },
         },
@@ -514,11 +596,17 @@ export const lesson53: Lesson = {
             ],
             steps: [
               { reasoning: "Three validity types.", marks: 1, markCode: "AO1" },
-              { reasoning: "Informed consent and confidentiality.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Informed consent and confidentiality.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Four bias types.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "(a) 3 (b) 2 (c) 4",
-            commonErrors: ["Forgetting confidentiality as an ethical requirement."],
+            commonErrors: [
+              "Forgetting confidentiality as an ethical requirement.",
+            ],
           },
         },
         {
@@ -529,7 +617,10 @@ export const lesson53: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "it may only measure general cognitive ability, not all forms of intelligence" },
+              {
+                id: "a",
+                text: "it may only measure general cognitive ability, not all forms of intelligence",
+              },
               { id: "b", text: "it is free from cultural bias" },
               { id: "c", text: "it is too easy to administer" },
               { id: "d", text: "it is unreliable over time" },
@@ -545,10 +636,19 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "IQ tests target general ability (g).", marks: 1, markCode: "AO1" },
-              { reasoning: "Intelligence is broader (e.g., MI).", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "IQ tests target general ability (g).",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Intelligence is broader (e.g., MI).",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** it may only measure general cognitive ability, not all forms of intelligence",
+            finalAnswer:
+              "**(a)** it may only measure general cognitive ability, not all forms of intelligence",
             commonErrors: ["Confusing validity with reliability."],
           },
         },

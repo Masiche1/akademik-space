@@ -352,7 +352,10 @@ export const lesson68: Lesson = {
               { id: "a", text: "Employment by sector" },
               { id: "b", text: "Price level changes" },
               { id: "c", text: "GDP growth over time" },
-              { id: "d", text: "The distribution of income across a population" },
+              {
+                id: "d",
+                text: "The distribution of income across a population",
+              },
             ],
             correctChoiceId: "d",
           },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, forceFigure, starFigure } from "../figures.ts";
 
 export const lesson51: Lesson = {
   id: "s8-u5-lesson-5-1",
@@ -43,10 +44,12 @@ export const lesson51: Lesson = {
           {
             heading: "Speed vs velocity",
             body: "- **Speed** = distance ÷ time. It's a scalar (no direction).\n- **Velocity** = displacement ÷ time. It's a vector (has direction).\n\nSpeed tells how fast; velocity tells how fast and in which direction. Average velocity includes direction changes; instantaneous velocity is at a moment.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Speed vs velocity" }),
           },
           {
             heading: "Distance vs displacement",
             body: "- **Distance**: total path length traveled (scalar).\n- **Displacement**: straight-line change in position from start to finish (vector).\n\nExample: walking around a block — distance = 400 m; displacement = 0 m (back to start).",
+            figure: starFigure({ caption: "Distance vs displacement" }),
           },
         ],
         keyFormulas: [
@@ -64,6 +67,7 @@ export const lesson51: Lesson = {
         workedExample: {
           problem: "A car travels 150 km in 2 hours. Calculate its speed.",
           solution: "$v = \\frac{150}{2} = 75$ km/h.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A car travels 150 km in 2 hours. Calculate its speed." }),
         },
       },
       questions: [
@@ -245,10 +249,12 @@ export const lesson51: Lesson = {
           {
             heading: "Acceleration",
             body: "**Acceleration** is the rate of change of velocity: $a = \\frac{\\Delta v}{\\Delta t}$. Units: m/s².\n\n- Positive acceleration: speeding up or changing direction.\n- Negative acceleration (deceleration): slowing down.\n- Zero acceleration: constant velocity.",
+            figure: forceFigure({ forces: [{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "Acceleration" }),
           },
           {
             heading: "Motion graphs",
             body: "- **Distance-time graph**: slope = speed. Steeper = faster; horizontal = stationary.\n- **Velocity-time graph**: slope = acceleration; area under curve = displacement.\n\nThese graphs let you analyze motion without equations.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Motion graphs" }),
           },
         ],
         keyFormulas: [
@@ -267,6 +273,7 @@ export const lesson51: Lesson = {
           problem:
             "A car accelerates from 10 m/s to 30 m/s in 5 seconds. Find acceleration.",
           solution: "$a = \\frac{30 - 10}{5} = \\frac{20}{5} = 4$ m/s².",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A car accelerates from 10 m/s to 30 m/s in 5 seconds. Find accelerati…" }),
         },
       },
       questions: [
@@ -443,10 +450,12 @@ export const lesson51: Lesson = {
           {
             heading: "Newton's first law",
             body: "**Law of inertia**: An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted upon by a net force.\n\nInertia depends on mass — more massive objects resist changes in motion more.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Newton's first law" }),
           },
           {
             heading: "Newton's second and third laws",
             body: "- **Second law**: $F = ma$ — force equals mass times acceleration. More force or less mass = more acceleration.\n- **Third law**: For every action, there is an equal and opposite reaction. Forces come in pairs acting on different objects.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Newton's second and third laws" }),
           },
         ],
         keyFormulas: [
@@ -463,6 +472,7 @@ export const lesson51: Lesson = {
         workedExample: {
           problem: "A 10 kg box is pushed with 50 N. What is its acceleration?",
           solution: "$a = \\frac{F}{m} = \\frac{50}{10} = 5$ m/s².",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"}], blockLabel: "object", caption: "A 10 kg box is pushed with 50 N. What is its acceleration?" }),
         },
       },
       questions: [
@@ -661,10 +671,12 @@ export const lesson51: Lesson = {
           {
             heading: "Friction",
             body: "**Friction** is a force that opposes motion between surfaces in contact.\n\n- **Static friction**: prevents motion from starting.\n- **Kinetic friction**: opposes motion once started.\n- Friction depends on surface roughness and normal force.\n\nFriction can be useful (walking, brakes) or wasteful (engine wear, heat).",
+            figure: forceFigure({ forces: [{"name":"friction","direction":"left"}], blockLabel: "object", caption: "Friction" }),
           },
           {
             heading: "Gravity",
             body: "**Gravity** is the force of attraction between masses. Earth's gravity pulls objects toward its center with acceleration $g \\approx 9.8$ m/s².\n\n- Gravity affects weight but not mass.\n- Gravity decreases with distance but never reaches zero.\n- Gravity holds planets in orbit and objects on Earth's surface.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"},{"name":"pull","direction":"left"}], blockLabel: "object", caption: "Gravity" }),
           },
         ],
         keyFormulas: [
@@ -687,6 +699,7 @@ export const lesson51: Lesson = {
           problem: "Why do objects fall at the same rate regardless of mass?",
           solution:
             "Gravity accelerates all objects equally ($g = 9.8$ m/s²); mass cancels out in $a = F/m = mg/m = g$.",
+          figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Why do objects fall at the same rate regardless of mass?" }),
         },
       },
       questions: [
@@ -866,6 +879,42 @@ export const lesson51: Lesson = {
             finalAnswer:
               "(a) 70 N (b) 7 m/s² (c) 9 m/s² (d) Useful for grip/braking, wasteful as heat/wear.",
             commonErrors: ["Ignoring friction in net force."],
+          },
+        },
+        {
+          id: "s8-u5-friction-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Speed, Velocity and Acceleration — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

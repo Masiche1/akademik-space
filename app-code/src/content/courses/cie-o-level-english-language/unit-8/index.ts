@@ -7,6 +7,7 @@ export const unit8: Unit = {
   id: "cie-ol-el-unit-8",
   code: "8",
   title: "Exam Preparation and Practice",
-  description: "Reading/writing paper strategies, common pitfalls, time management, practice papers, error analysis, final checklist.",
+  description:
+    "Reading/writing paper strategies, common pitfalls, time management, practice papers, error analysis, final checklist.",
   lessons: [lesson81, lesson82, lesson83],
 };

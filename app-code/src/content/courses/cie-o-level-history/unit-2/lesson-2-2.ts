@@ -298,7 +298,11 @@ export const lesson22: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "P5 = USA, Russia, China, UK, France.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "P5 = USA, Russia, China, UK, France.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "5",
           },
@@ -871,7 +875,10 @@ export const lesson22: Lesson = {
               { id: "a", text: "Trade tariffs" },
               { id: "b", text: "Refugee numbers" },
               { id: "c", text: "Nuclear weapons" },
-              { id: "d", text: "Global warming to 1.5-2°C above pre-industrial levels" },
+              {
+                id: "d",
+                text: "Global warming to 1.5-2°C above pre-industrial levels",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -890,7 +897,8 @@ export const lesson22: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** Global warming to 1.5-2°C above pre-industrial levels",
+            finalAnswer:
+              "**(d)** Global warming to 1.5-2°C above pre-industrial levels",
             commonErrors: ["Confusing with Kyoto."],
           },
         },
@@ -972,7 +980,11 @@ export const lesson22: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Slavery is a violation.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Slavery is a violation.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Slavery",
             commonErrors: ["Choosing a right, not a violation."],
@@ -1048,7 +1060,10 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Solar panels" },
               { id: "b", text: "Ocean currents only" },
-              { id: "c", text: "Greenhouse gases trapping heat in the atmosphere" },
+              {
+                id: "c",
+                text: "Greenhouse gases trapping heat in the atmosphere",
+              },
               { id: "d", text: "The Moon's gravity" },
             ],
             correctChoiceId: "c",
@@ -1068,7 +1083,8 @@ export const lesson22: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** Greenhouse gases trapping heat in the atmosphere",
+            finalAnswer:
+              "**(c)** Greenhouse gases trapping heat in the atmosphere",
             commonErrors: ["Thinking it's purely natural."],
           },
         },
@@ -1112,8 +1128,16 @@ export const lesson22: Lesson = {
           totalMarks: 6,
           stem: "Global issues.",
           parts: [
-            { label: "a", prompt: "Climate change — cause and agreement?", marks: 2 },
-            { label: "b", prompt: "Human rights — declaration and violations?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Climate change — cause and agreement?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Human rights — declaration and violations?",
+              marks: 2,
+            },
             { label: "c", prompt: "Name two other global issues.", marks: 2 },
           ],
           response: { type: "open" },
@@ -1200,7 +1224,11 @@ export const lesson22: Lesson = {
           stem: "Evaluate the world's response to climate change and human rights abuses.",
           parts: [
             { label: "a", prompt: "Causes of climate change?", marks: 2 },
-            { label: "b", prompt: "International climate agreements?", marks: 2 },
+            {
+              label: "b",
+              prompt: "International climate agreements?",
+              marks: 2,
+            },
             { label: "c", prompt: "Human rights framework?", marks: 2 },
             { label: "d", prompt: "Overall assessment?", marks: 1 },
           ],

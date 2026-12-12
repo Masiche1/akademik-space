@@ -506,7 +506,9 @@ export const lesson21: Lesson = {
               },
             ],
             finalAnswer: "60",
-            commonErrors: ["Answering 15 (percentage points) not the number of respondents."],
+            commonErrors: [
+              "Answering 15 (percentage points) not the number of respondents.",
+            ],
           },
         },
         {
@@ -548,7 +550,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Socialisation is purely genetic" },
-              { id: "b", text: "Different agents transmit different norms and values" },
+              {
+                id: "b",
+                text: "Different agents transmit different norms and values",
+              },
               { id: "c", text: "All cultures socialise children identically" },
               { id: "d", text: "Only schools differ between cultures" },
             ],
@@ -582,7 +587,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It happens only in childhood" },
-              { id: "b", text: "It occurs later via school, peers, media and work, continuing lifelong" },
+              {
+                id: "b",
+                text: "It occurs later via school, peers, media and work, continuing lifelong",
+              },
               { id: "c", text: "It involves no learning" },
               { id: "d", text: "It is done only by the family" },
             ],
@@ -695,7 +703,8 @@ export const lesson21: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "Example given (e.g. individualist vs collectivist).",
+                reasoning:
+                  "Example given (e.g. individualist vs collectivist).",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1185,7 +1194,9 @@ export const lesson21: Lesson = {
               },
             ],
             finalAnswer: "30",
-            commonErrors: ["Answering 15 (percentage points) instead of respondents."],
+            commonErrors: [
+              "Answering 15 (percentage points) instead of respondents.",
+            ],
           },
         },
         {
@@ -1262,7 +1273,10 @@ export const lesson21: Lesson = {
               { id: "a", text: "Socialisation during childhood only" },
               { id: "b", text: "Unemployment benefit process" },
               { id: "c", text: "Training for a specific qualification" },
-              { id: "d", text: "Learning adult work roles through the workplace" },
+              {
+                id: "d",
+                text: "Learning adult work roles through the workplace",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1291,7 +1305,11 @@ export const lesson21: Lesson = {
           totalMarks: 10,
           stem: "Agents of socialisation.",
           parts: [
-            { label: "a", prompt: "Name three agents of socialisation.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Name three agents of socialisation.",
+              marks: 1,
+            },
             {
               label: "b",
               prompt: "Explain why the family is the most influential agent.",
@@ -1309,7 +1327,8 @@ export const lesson21: Lesson = {
             },
             {
               label: "e",
-              prompt: "Evaluate the influence of the media as an agent of socialisation.",
+              prompt:
+                "Evaluate the influence of the media as an agent of socialisation.",
               marks: 3,
             },
           ],

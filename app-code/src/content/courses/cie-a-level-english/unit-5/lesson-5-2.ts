@@ -411,7 +411,10 @@ export const lesson512: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "To provide comic relief throughout" },
-              { id: "b", text: "To introduce every character in the first scene" },
+              {
+                id: "b",
+                text: "To introduce every character in the first scene",
+              },
               {
                 id: "c",
                 text: "To build tension and complications towards the climax",
@@ -425,7 +428,8 @@ export const lesson512: Lesson = {
               {
                 kind: "technique",
                 name: "Rising action",
-                statement: "Builds tension and complications towards the climax.",
+                statement:
+                  "Builds tension and complications towards the climax.",
               },
             ],
             steps: [
@@ -994,7 +998,8 @@ export const lesson512: Lesson = {
               {
                 kind: "convention",
                 name: "Comedy of manners",
-                statement: "Satirises social conventions and upper-class behaviour.",
+                statement:
+                  "Satirises social conventions and upper-class behaviour.",
               },
             ],
             steps: [
@@ -1028,7 +1033,8 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Absurdist drama",
-                statement: "Presents existence as meaningless, with fragmented language.",
+                statement:
+                  "Presents existence as meaningless, with fragmented language.",
               },
             ],
             steps: [
@@ -1067,12 +1073,14 @@ export const lesson512: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Hamartia is a character defect, not external luck or strength.",
+                reasoning:
+                  "Hamartia is a character defect, not external luck or strength.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Macbeth's ambition is the classic example of tragic flaw.",
+                reasoning:
+                  "Macbeth's ambition is the classic example of tragic flaw.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1359,12 +1367,14 @@ export const lesson512: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Unlike comedy it retains serious or tragic concerns.",
+                reasoning:
+                  "Unlike comedy it retains serious or tragic concerns.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "The mixture itself creates tonal complexity and effect.",
+                reasoning:
+                  "The mixture itself creates tonal complexity and effect.",
                 marks: 1,
                 markCode: "AO2",
               },

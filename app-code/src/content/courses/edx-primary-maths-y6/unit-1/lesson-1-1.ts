@@ -33,6 +33,25 @@ export const lesson61: Lesson = {
           {
             heading: "Ten millions",
             body: "New place: **millions** (up to 9) and **ten-millions**. 7 452 318 = 7 million + 4 hundred-thousand + 5 ten-thousand + 2 thousand + 3 hundred + 1 ten + 8. Read in groups of three: 'seven million, four hundred and fifty-two thousand, three hundred and eighteen'.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Place values in 7 452 318",
+                  columns: ["Place", "Digit", "Value"],
+                  rows: [
+                    ["Millions", "7", "7 000 000"],
+                    ["Hundred-thousands", "4", "400 000"],
+                    ["Ten-thousands", "5", "50 000"],
+                    ["Thousands", "2", "2 000"],
+                    ["Hundreds", "3", "300"],
+                    ["Tens", "1", "10"],
+                    ["Ones", "8", "8"],
+                  ],
+                },
+              ],
+              caption: "Read the number in groups of three from the right.",
+            },
           },
           {
             heading: "Comparing and rounding",
@@ -50,6 +69,25 @@ export const lesson61: Lesson = {
           problem:
             "Write 'six million, two hundred and thirty-four thousand, five hundred' in digits.",
           solution: "6 234 500.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Building 6 234 500",
+                columns: ["In words", "Place value", "Digit"],
+                rows: [
+                  ["Six million", "Millions", "6"],
+                  [
+                    "Two hundred and thirty-four thousand",
+                    "Hundred-thousands to thousands",
+                    "234",
+                  ],
+                  ["Five hundred", "Hundreds", "5"],
+                ],
+              },
+            ],
+            caption: "Fill each group of three digits from left to right.",
+          },
         },
       },
       questions: [
@@ -239,6 +277,64 @@ export const lesson61: Lesson = {
             commonErrors: ["Ordering 10 000 000 before 9 999 999."],
           },
         },
+        {
+          id: "edpm6-u1-pv-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the place values in a number. Which digit is in the ten-thousands place?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Place values in 4 305 782",
+                columns: ["Place", "Digit"],
+                rows: [
+                  ["Millions", "4"],
+                  ["Hundred-thousands", "3"],
+                  ["Ten-thousands", "?"],
+                  ["Thousands", "5"],
+                  ["Hundreds", "7"],
+                  ["Tens", "8"],
+                  ["Ones", "2"],
+                ],
+              },
+            ],
+            caption:
+              "Count the places from the right: ones, tens, hundreds, thousands...",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "0" },
+              { id: "b", text: "5" },
+              { id: "c", text: "3" },
+              { id: "d", text: "7" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Place value",
+                statement:
+                  "In 4 305 782, the digits are 4|3|0|5|7|8|2 — the ten-thousands digit is 0.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Grouping in threes: 4 million, 305 thousand, 782. The ten-thousands digit is the 0 in 305.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 0",
+            commonErrors: [
+              "Picking 5 — that is the thousands digit, not ten-thousands.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -251,6 +347,22 @@ export const lesson61: Lesson = {
           {
             heading: "BIDMAS order",
             body: "**B**rackets first, then **I**ndices (squares/cubes), then **D**ivision and **M**ultiplication (left to right), then **A**ddition and **S**ubtraction (left to right). 2 + 3 × 4 = 14 (multiply first), not 20. (2 + 3) × 4 = 20.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "BIDMAS order",
+                  columns: ["Step", "Operation", "Example"],
+                  rows: [
+                    ["1", "Brackets", "$(2 + 3) \\times 4$"],
+                    ["2", "Indices", "$3^2 + 4$"],
+                    ["3", "Division / Multiplication", "$2 + 3 \\times 4$"],
+                    ["4", "Addition / Subtraction", "$20 - 6 \\div 2$"],
+                  ],
+                },
+              ],
+              caption: "Always work from the top of the table down.",
+            },
           },
           {
             heading: "Examples",
@@ -268,6 +380,23 @@ export const lesson61: Lesson = {
         workedExample: {
           problem: "Calculate 5 + 3 × 2².",
           solution: "2² = 4; 3 × 4 = 12; 5 + 12 = 17.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "BIDMAS steps for 5 + 3 × 2²",
+                columns: ["Order", "Operation", "Result"],
+                rows: [
+                  ["1 (Indices)", "$2^2$", "4"],
+                  ["2 (Multiplication)", "$3 \\times 4$", "12"],
+                  ["3 (Addition)", "$5 + 12$", "17"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption:
+              "Indices come before multiplication, which comes before addition.",
+          },
         },
       },
       questions: [
@@ -442,6 +571,58 @@ export const lesson61: Lesson = {
               "(a) (2 + 3) × 4; (b) (12 + 6) ÷ 3; brackets override order",
             commonErrors: [
               "Putting brackets around just one number — need whole expression.",
+            ],
+          },
+        },
+        {
+          id: "edpm6-u1-bi-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the BIDMAS steps for evaluating $4 + 3^2 \\times 2$. What is the final value?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "BIDMAS steps for 4 + 3² × 2",
+                columns: ["Order", "Operation", "Result"],
+                rows: [
+                  ["1 (Indices)", "$3^2$", "9"],
+                  ["2 (Multiplication)", "$9 \\times 2$", "18"],
+                  ["3 (Addition)", "$4 + 18$", "?"],
+                ],
+              },
+            ],
+            caption: "Complete the final step.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 22 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "BIDMAS",
+                statement: "Indices → multiplication → addition: 4 + 18.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The table leaves the last step: 4 + 18 = 22.",
+                working: "22",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 22.",
+                working: "22",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "22",
+            commonErrors: [
+              "Adding 4 + 9 first (13 × 2 = 26) — multiplication must come before addition.",
             ],
           },
         },

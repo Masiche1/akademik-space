@@ -314,7 +314,10 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "shows contradictory behaviour" },
               { id: "b", text: "ignores the caregiver completely" },
-              { id: "c", text: "explores freely, becomes distressed on separation and is comforted on reunion" },
+              {
+                id: "c",
+                text: "explores freely, becomes distressed on separation and is comforted on reunion",
+              },
               { id: "d", text: "clings angrily and cannot be comforted" },
             ],
             correctChoiceId: "c",
@@ -347,10 +350,16 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "shows little distress on separation and avoids the caregiver on return" },
+              {
+                id: "a",
+                text: "shows little distress on separation and avoids the caregiver on return",
+              },
               { id: "b", text: "explores confidently and seeks comfort" },
               { id: "c", text: "freezes or shows contradictory behaviour" },
-              { id: "d", text: "clings to the caregiver and is hard to comfort" },
+              {
+                id: "d",
+                text: "clings to the caregiver and is hard to comfort",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -369,8 +378,7 @@ export const lesson32: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** Little distress, avoids caregiver",
+            finalAnswer: "**(a)** Little distress, avoids caregiver",
             commonErrors: ["Confusing with resistant type."],
           },
         },
@@ -492,7 +500,11 @@ export const lesson32: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Answer = 40 percentage points.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Answer = 40 percentage points.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "40 percentage points",
           },
@@ -610,9 +622,17 @@ export const lesson32: Lesson = {
           parts: [
             { label: "a", prompt: "Who proposed attachment theory?", marks: 1 },
             { label: "b", prompt: "What is the Strange Situation?", marks: 2 },
-            { label: "c", prompt: "Name two insecure attachment types.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Name two insecure attachment types.",
+              marks: 2,
+            },
             { label: "d", prompt: "Secure attachment proportion?", marks: 1 },
-            { label: "e", prompt: "Long-term effect of secure attachment?", marks: 3 },
+            {
+              label: "e",
+              prompt: "Long-term effect of secure attachment?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -662,7 +682,8 @@ export const lesson32: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "Better relationships/higher self-esteem/resilience.",
+                reasoning:
+                  "Better relationships/higher self-esteem/resilience.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -924,7 +945,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Memory for drug prices" },
-              { id: "b", text: "The reasoning behind a moral choice — law vs human life" },
+              {
+                id: "b",
+                text: "The reasoning behind a moral choice — law vs human life",
+              },
               { id: "c", text: "Physical strength" },
               { id: "d", text: "Language development" },
             ],
@@ -958,7 +982,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "universal ethical principles" },
-              { id: "b", text: "avoiding punishment and obedience to authority" },
+              {
+                id: "b",
+                text: "avoiding punishment and obedience to authority",
+              },
               { id: "c", text: "self-interest only" },
               { id: "d", text: "gaining social approval" },
             ],
@@ -1026,7 +1053,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "fear of punishment" },
-              { id: "b", text: "universal ethical principles that may override laws" },
+              {
+                id: "b",
+                text: "universal ethical principles that may override laws",
+              },
               { id: "c", text: "what the majority approves" },
               { id: "d", text: "strict obedience to law" },
             ],
@@ -1052,8 +1082,7 @@ export const lesson32: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(b)** Universal ethical principles",
+            finalAnswer: "**(b)** Universal ethical principles",
             commonErrors: ["Confusing with stage 5 (social contract)."],
           },
         },
@@ -1216,7 +1245,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Criticisms",
-                statement: "Gender bias, cultural bias, reasoning-behaviour gap.",
+                statement:
+                  "Gender bias, cultural bias, reasoning-behaviour gap.",
               },
             ],
             steps: [

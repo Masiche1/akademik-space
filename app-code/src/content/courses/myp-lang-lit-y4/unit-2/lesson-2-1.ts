@@ -11,11 +11,26 @@ export const lesson21: Lesson = {
     "Criterion D: Using language",
   ],
   vocabulary: [
-    { term: "Register", definition: "The level of formality of language — formal, neutral or informal." },
-    { term: "Formality", definition: "How official or casual a text sounds — contractions, slang, sentence length." },
+    {
+      term: "Register",
+      definition:
+        "The level of formality of language — formal, neutral or informal.",
+    },
+    {
+      term: "Formality",
+      definition:
+        "How official or casual a text sounds — contractions, slang, sentence length.",
+    },
     { term: "Audience", definition: "The people a text is written for." },
-    { term: "Contraction", definition: "Shortened forms like 'don't', 'it's', 'won't' — informal markers." },
-    { term: "Jargon", definition: "Specialist vocabulary used within a profession or field." },
+    {
+      term: "Contraction",
+      definition:
+        "Shortened forms like 'don't', 'it's', 'won't' — informal markers.",
+    },
+    {
+      term: "Jargon",
+      definition: "Specialist vocabulary used within a profession or field.",
+    },
     { term: "Slang", definition: "Very informal, non-standard vocabulary." },
   ],
   concepts: [
@@ -39,11 +54,17 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Register spectrum", statement: "Formal ←→ Neutral ←→ Informal: complexity, contractions, vocabulary, directness." },
+          {
+            name: "Register spectrum",
+            statement:
+              "Formal ←→ Neutral ←→ Informal: complexity, contractions, vocabulary, directness.",
+          },
         ],
         workedExample: {
-          problem: "Classify: 'The committee regrets to inform you that your application was unsuccessful.'",
-          solution: "Formal — no contractions, passive voice, official vocabulary ('regrets', 'unsuccessful').",
+          problem:
+            "Classify: 'The committee regrets to inform you that your application was unsuccessful.'",
+          solution:
+            "Formal — no contractions, passive voice, official vocabulary ('regrets', 'unsuccessful').",
         },
       },
       questions: [
@@ -63,8 +84,21 @@ export const lesson21: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Register", statement: "Register = level of formality of language." }],
-            steps: [{ reasoning: "Criterion A (Analysing): register = formality — (b).", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Register",
+                statement: "Register = level of formality of language.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): register = formality — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "**(a)** The level of formality in language",
           },
         },
@@ -80,12 +114,30 @@ export const lesson21: Lesson = {
           stem: "Identify the register of each message and name one feature that shows it.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register features", statement: "Formality shown by contractions, vocabulary, sentence length." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): Message A is formal — 'I am writing', 'require', no contractions; Message B is informal — 'hey', 'can i', 'lol', lowercase.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion D (Using language): features — A: 'I am writing to request', 'rather than'; B: 'hey', 'lol', 'can i' — register matches audience.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register features",
+                statement:
+                  "Formality shown by contractions, vocabulary, sentence length.",
+              },
             ],
-            finalAnswer: "A = formal (complete sentences, formal vocabulary); B = informal (slang, contractions, casual).",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): Message A is formal — 'I am writing', 'require', no contractions; Message B is informal — 'hey', 'can i', 'lol', lowercase.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): features — A: 'I am writing to request', 'rather than'; B: 'hey', 'lol', 'can i' — register matches audience.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "A = formal (complete sentences, formal vocabulary); B = informal (slang, contractions, casual).",
           },
         },
         {
@@ -100,13 +152,36 @@ export const lesson21: Lesson = {
           stem: "Explain how the register of each version suits its audience. Which would be better on a station announcement screen? Why?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register and audience", statement: "Formal register suits official announcements; informal suits friendly contexts." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'Passengers', 'reminded', 'ensure', 'belongings' — formal register addresses a general public audience.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'Last train leaves', 'don't forget your stuff' — informal suits friends, not strangers on a station.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the formal version is better — it suits all passengers and maintains authority/clarity; informal 'stuff' is too casual for official announcements.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Register and audience",
+                statement:
+                  "Formal register suits official announcements; informal suits friendly contexts.",
+              },
             ],
-            finalAnswer: "Formal suits the general public; informal suits friends. The formal version is better for a station announcement.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Passengers', 'reminded', 'ensure', 'belongings' — formal register addresses a general public audience.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Last train leaves', 'don't forget your stuff' — informal suits friends, not strangers on a station.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the formal version is better — it suits all passengers and maintains authority/clarity; informal 'stuff' is too casual for official announcements.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Formal suits the general public; informal suits friends. The formal version is better for a station announcement.",
           },
         },
         {
@@ -115,21 +190,72 @@ export const lesson21: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the register of this sentence: 'Kindly be advised that the meeting has been rescheduled.'", marks: 1 },
-            { label: "b", prompt: "List two features that show this register.", marks: 2 },
-            { label: "c", prompt: "Rewrite it in informal register for a message to a friend.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the register of this sentence: 'Kindly be advised that the meeting has been rescheduled.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "List two features that show this register.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite it in informal register for a message to a friend.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register transformation", statement: "Formal → informal: contractions, simpler vocabulary, direct address." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): formal register.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion D (Using language): features — 'Kindly', 'be advised', 'rescheduled' — formal vocabulary, passive structure.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion A (Analysing): no contractions, official tone.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): informal rewrite — e.g. 'Hey, the meeting's been moved.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): uses contractions ('meeting's') and casual phrasing appropriate to a friend.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register transformation",
+                statement:
+                  "Formal → informal: contractions, simpler vocabulary, direct address.",
+              },
             ],
-            finalAnswer: "(a) Formal. (b) 'Kindly', 'be advised', 'rescheduled', no contractions. (c) e.g. 'Hey, the meeting's been moved.'",
+            steps: [
+              {
+                part: "a",
+                reasoning: "Criterion A (Analysing): formal register.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): features — 'Kindly', 'be advised', 'rescheduled' — formal vocabulary, passive structure.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): no contractions, official tone.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): informal rewrite — e.g. 'Hey, the meeting's been moved.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): uses contractions ('meeting's') and casual phrasing appropriate to a friend.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) Formal. (b) 'Kindly', 'be advised', 'rescheduled', no contractions. (c) e.g. 'Hey, the meeting's been moved.'",
           },
         },
         {
@@ -148,9 +274,21 @@ export const lesson21: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register features", statement: "Contractions, slang and short sentences signal informal register." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Register features",
+                statement:
+                  "Contractions, slang and short sentences signal informal register.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): contractions signal informality — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): contractions signal informality — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Contractions like 'don't' and 'can't'",
           },
@@ -167,12 +305,30 @@ export const lesson21: Lesson = {
           stem: "Identify the register of each message and one feature that shows it.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register features", statement: "Formality shown by contractions, vocabulary and sentence structure." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A formal — 'I am writing', 'request', 'require', no contractions; B informal — 'hey', 'can i', 'lol'.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion D (Using language): features — A: complete sentences, formal vocabulary; B: lowercase, slang, contractions.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register features",
+                statement:
+                  "Formality shown by contractions, vocabulary and sentence structure.",
+              },
             ],
-            finalAnswer: "A = formal (complete sentences, 'request', 'require'); B = informal ('hey', 'lol', lowercase).",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A formal — 'I am writing', 'request', 'require', no contractions; B informal — 'hey', 'can i', 'lol'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): features — A: complete sentences, formal vocabulary; B: lowercase, slang, contractions.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "A = formal (complete sentences, 'request', 'require'); B = informal ('hey', 'lol', lowercase).",
           },
         },
         {
@@ -191,10 +347,26 @@ export const lesson21: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Register spectrum", statement: "Formal ←→ Neutral ←→ Informal." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Register spectrum",
+                statement: "Formal ←→ Neutral ←→ Informal.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): formal, neutral, informal — (b).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): they range from official/complex to casual/simple.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): formal, neutral, informal — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): they range from official/complex to casual/simple.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Formal, neutral, informal",
           },
@@ -211,13 +383,36 @@ export const lesson21: Lesson = {
           stem: "Compare the register of these two versions. Why does each suit its audience?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register and audience", statement: "Formal suits official notices; informal suits friends." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): official notice is formal — 'Users are advised', complete sentences, no contractions — suits general public.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): friend message is informal — 'heads up', 'stuff', 'lol', contraction 'lib's' — suits casual context.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): each register matches its audience — swapping them would feel wrong in both cases.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Register and audience",
+                statement:
+                  "Formal suits official notices; informal suits friends.",
+              },
             ],
-            finalAnswer: "Formal suits official notice; informal suits friend — register must match audience.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): official notice is formal — 'Users are advised', complete sentences, no contractions — suits general public.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): friend message is informal — 'heads up', 'stuff', 'lol', contraction 'lib's' — suits casual context.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): each register matches its audience — swapping them would feel wrong in both cases.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Formal suits official notice; informal suits friend — register must match audience.",
           },
         },
         {
@@ -229,19 +424,40 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The meeting's been moved, no biggie." },
-              { id: "b", text: "I am writing to inform you that the meeting has been postponed." },
+              {
+                id: "b",
+                text: "I am writing to inform you that the meeting has been postponed.",
+              },
               { id: "c", text: "OMG the meeting got cancelled!!" },
               { id: "d", text: "Gotta go, ttyl!" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Formal register", statement: "Formal = complete sentences, no contractions, official vocabulary." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): (b) is formal — 'I am writing to inform you', no contractions — formal register.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion D (Using language): others use slang, contractions and exclamations — informal.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Formal register",
+                statement:
+                  "Formal = complete sentences, no contractions, official vocabulary.",
+              },
             ],
-            finalAnswer: "**(b)** I am writing to inform you that the meeting has been postponed.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): (b) is formal — 'I am writing to inform you', no contractions — formal register.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): others use slang, contractions and exclamations — informal.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "**(b)** I am writing to inform you that the meeting has been postponed.",
           },
         },
         {
@@ -256,14 +472,42 @@ export const lesson21: Lesson = {
           stem: "Analyse the register of this email and explain why it fails for its purpose.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register mismatch", statement: "Informal register in formal contexts undermines credibility." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): register is very informal — 'Yo', 'Prof', 'swamped', 'Cheers', no structure.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): email to a professor requires formal register — respectful, complete sentences, clear request.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'Yo Prof' is disrespectful; 'got swamped' is casual excuse; no apology structure or formal closing.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): undermines credibility — professor may see student as unprofessional; request less likely granted.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Register mismatch",
+                statement:
+                  "Informal register in formal contexts undermines credibility.",
+              },
             ],
-            finalAnswer: "Very informal register ('Yo Prof', 'Cheers') inappropriate for professor — undermines credibility and professionalism.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): register is very informal — 'Yo', 'Prof', 'swamped', 'Cheers', no structure.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): email to a professor requires formal register — respectful, complete sentences, clear request.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Yo Prof' is disrespectful; 'got swamped' is casual excuse; no apology structure or formal closing.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): undermines credibility — professor may see student as unprofessional; request less likely granted.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Very informal register ('Yo Prof', 'Cheers') inappropriate for professor — undermines credibility and professionalism.",
           },
         },
         {
@@ -277,21 +521,71 @@ export const lesson21: Lesson = {
             text: "'Attention all passengers: Due to unforeseen circumstances, the 18:30 service to Manchester has been cancelled. We apologise for any inconvenience. Passengers are advised to check alternative services.'",
           },
           parts: [
-            { label: "a", prompt: "Identify the register of this announcement.", marks: 1 },
-            { label: "b", prompt: "List three features that show this register.", marks: 2 },
-            { label: "c", prompt: "Rewrite it in informal register for a text message to a friend.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the register of this announcement.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "List three features that show this register.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite it in informal register for a text message to a friend.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register transformation", statement: "Formal → informal: contractions, casual vocabulary, direct address." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): formal register.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion D (Using language): features — 'Attention all passengers', 'unforeseen circumstances', 'apologise', 'advised' — official vocabulary.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion A (Analysing): complete sentences, passive voice ('has been cancelled'), no contractions.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): informal rewrite — e.g. 'Hey, the 6:30 to Manchester got cancelled — sorry! Check other trains.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): uses contractions, casual phrasing, direct address.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register transformation",
+                statement:
+                  "Formal → informal: contractions, casual vocabulary, direct address.",
+              },
             ],
-            finalAnswer: "(a) Formal. (b) 'Attention all', 'unforeseen circumstances', passive voice. (c) e.g. 'Hey, the 6:30 to Manchester got cancelled — check other trains.'",
+            steps: [
+              {
+                part: "a",
+                reasoning: "Criterion A (Analysing): formal register.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): features — 'Attention all passengers', 'unforeseen circumstances', 'apologise', 'advised' — official vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): complete sentences, passive voice ('has been cancelled'), no contractions.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): informal rewrite — e.g. 'Hey, the 6:30 to Manchester got cancelled — sorry! Check other trains.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): uses contractions, casual phrasing, direct address.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) Formal. (b) 'Attention all', 'unforeseen circumstances', passive voice. (c) e.g. 'Hey, the 6:30 to Manchester got cancelled — check other trains.'",
           },
         },
         {
@@ -304,17 +598,33 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "Long sentences" },
               { id: "b", text: "Very informal slang" },
-              { id: "c", text: "Specialist vocabulary used within a profession or field" },
+              {
+                id: "c",
+                text: "Specialist vocabulary used within a profession or field",
+              },
               { id: "d", text: "Foreign words" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Jargon", statement: "Specialist vocabulary within a profession or field." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): jargon = specialist vocabulary — (b).", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "definition",
+                name: "Jargon",
+                statement:
+                  "Specialist vocabulary within a profession or field.",
+              },
             ],
-            finalAnswer: "**(c)** Specialist vocabulary used within a profession or field",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): jargon = specialist vocabulary — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Specialist vocabulary used within a profession or field",
           },
         },
         {
@@ -329,12 +639,30 @@ export const lesson21: Lesson = {
           stem: "Identify the register of each text and the audience it suits.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register and jargon", statement: "Medical jargon = formal/professional; casual language = informal." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A is formal/medical — 'acute respiratory distress', 'Administer bronchodilator' — suits medical professionals.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): B is informal — 'guy's', 'struggling', 'now' — suits casual/urgent context, not clinical.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register and jargon",
+                statement:
+                  "Medical jargon = formal/professional; casual language = informal.",
+              },
             ],
-            finalAnswer: "A = formal medical jargon (professionals); B = informal/casual (non-clinical context).",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A is formal/medical — 'acute respiratory distress', 'Administer bronchodilator' — suits medical professionals.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): B is informal — 'guy's', 'struggling', 'now' — suits casual/urgent context, not clinical.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "A = formal medical jargon (professionals); B = informal/casual (non-clinical context).",
           },
         },
         {
@@ -353,10 +681,26 @@ export const lesson21: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register features", statement: "Contractions signal informality, not formality." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Register features",
+                statement: "Contractions signal informality, not formality.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): contractions are informal markers — (b) does NOT signal formal.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion D (Using language): formal uses full forms ('do not' not 'don't').", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): contractions are informal markers — (b) does NOT signal formal.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): formal uses full forms ('do not' not 'don't').",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Contractions",
           },
@@ -373,14 +717,42 @@ export const lesson21: Lesson = {
           stem: "Analyse this message's register and evaluate its effectiveness for a complaint response.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register effectiveness", statement: "Formal register suits official correspondence but may feel cold." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): formal register — 'Dear valued customer', 'processed within 28 days', 'apologise' — appropriate for official complaint.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'valued customer' is impersonal — treats complainant as transaction, not person.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): effective for clarity (timeline given) but weak for empathy — 'inconvenience caused' is passive and distant.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): appropriate register but could be warmer — balance formality with human acknowledgment.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Register effectiveness",
+                statement:
+                  "Formal register suits official correspondence but may feel cold.",
+              },
             ],
-            finalAnswer: "Formal register appropriate but impersonal — clear timeline but lacks empathy; could be warmer.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): formal register — 'Dear valued customer', 'processed within 28 days', 'apologise' — appropriate for official complaint.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'valued customer' is impersonal — treats complainant as transaction, not person.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): effective for clarity (timeline given) but weak for empathy — 'inconvenience caused' is passive and distant.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): appropriate register but could be warmer — balance formality with human acknowledgment.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Formal register appropriate but impersonal — clear timeline but lacks empathy; could be warmer.",
           },
         },
         {
@@ -394,21 +766,67 @@ export const lesson21: Lesson = {
             text: "'Gotta dash — meeting's running late. Bring the reports to the 2pm. Don't be late this time!!'",
           },
           parts: [
-            { label: "a", prompt: "Identify the register of this text.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Identify the register of this text.",
+              marks: 1,
+            },
             { label: "b", prompt: "List three informal features.", marks: 2 },
-            { label: "c", prompt: "Rewrite it in formal register for an email to a colleague.", marks: 2 },
+            {
+              label: "c",
+              prompt:
+                "Rewrite it in formal register for an email to a colleague.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register identification", statement: "Informal = contractions, slang, urgency, direct commands." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): informal register.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion D (Using language): features — 'Gotta', 'dash', 'meeting's', 'Don't be late this time!!' — slang, contractions, exclamations.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion A (Analysing): very casual tone, urgent, assumes close relationship.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): formal rewrite — e.g. 'I must leave now — the meeting is running late. Please bring the reports to the 2pm session. Punctuality is appreciated.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): complete sentences, formal vocabulary, polite tone.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register identification",
+                statement:
+                  "Informal = contractions, slang, urgency, direct commands.",
+              },
             ],
-            finalAnswer: "(a) Informal. (b) 'Gotta', contractions, exclamations. (c) e.g. 'I must leave now — the meeting is running late. Please bring the reports.'",
+            steps: [
+              {
+                part: "a",
+                reasoning: "Criterion A (Analysing): informal register.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): features — 'Gotta', 'dash', 'meeting's', 'Don't be late this time!!' — slang, contractions, exclamations.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): very casual tone, urgent, assumes close relationship.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): formal rewrite — e.g. 'I must leave now — the meeting is running late. Please bring the reports to the 2pm session. Punctuality is appreciated.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): complete sentences, formal vocabulary, polite tone.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) Informal. (b) 'Gotta', contractions, exclamations. (c) e.g. 'I must leave now — the meeting is running late. Please bring the reports.'",
           },
         },
       ],
@@ -416,7 +834,8 @@ export const lesson21: Lesson = {
     {
       id: "mll4-u2-register-audience",
       title: "Register and audience",
-      skill: "Match register to audience and explain why mismatched register weakens communication.",
+      skill:
+        "Match register to audience and explain why mismatched register weakens communication.",
       lesson: {
         sections: [
           {
@@ -433,11 +852,17 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Register fit", statement: "Formal ↔ authority/professional; Informal ↔ friends/casual; Mismatch = weakened communication." },
+          {
+            name: "Register fit",
+            statement:
+              "Formal ↔ authority/professional; Informal ↔ friends/casual; Mismatch = weakened communication.",
+          },
         ],
         workedExample: {
-          problem: "A university sends a letter to students: 'Dear valued customer, your enrolment is confirmed.' Problem?",
-          solution: "'Valued customer' treats students like shoppers — wrong register for an educational institution; should address students as learners.",
+          problem:
+            "A university sends a letter to students: 'Dear valued customer, your enrolment is confirmed.' Problem?",
+          solution:
+            "'Valued customer' treats students like shoppers — wrong register for an educational institution; should address students as learners.",
         },
       },
       questions: [
@@ -450,15 +875,32 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Nothing — it's just style" },
-              { id: "b", text: "Communication is weakened — confusion or lost credibility" },
+              {
+                id: "b",
+                text: "Communication is weakened — confusion or lost credibility",
+              },
               { id: "c", text: "The audience is flattered" },
               { id: "d", text: "The text becomes longer" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register mismatch", statement: "Mismatched register weakens communication — confusion or lost credibility." }],
-            steps: [{ reasoning: "Criterion A (Analysing): mismatch weakens communication — (b).", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Register mismatch",
+                statement:
+                  "Mismatched register weakens communication — confusion or lost credibility.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): mismatch weakens communication — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "**(b)** Communication is weakened",
           },
         },
@@ -474,12 +916,30 @@ export const lesson21: Lesson = {
           stem: "Why does this job application fail? Identify the register problem.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register mismatch", statement: "Informal register in a formal context (job application) undermines credibility." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'Yo', 'gig', 'stuff', 'hit me up' — slang register inappropriate for job application.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): undermines professionalism and credibility — employer expects formal, respectful language.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Register mismatch",
+                statement:
+                  "Informal register in a formal context (job application) undermines credibility.",
+              },
             ],
-            finalAnswer: "Informal/slang register ('Yo', 'gig', 'stuff') inappropriate for a job application — undermines professionalism.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Yo', 'gig', 'stuff', 'hit me up' — slang register inappropriate for job application.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): undermines professionalism and credibility — employer expects formal, respectful language.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Informal/slang register ('Yo', 'gig', 'stuff') inappropriate for a job application — undermines professionalism.",
           },
         },
         {
@@ -494,13 +954,36 @@ export const lesson21: Lesson = {
           stem: "Analyse how the speaker shifts register. What effect does the shift create?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register shift", statement: "Deliberate register shifts create emphasis and emotional impact." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): starts formal ('Distinguished guests, colleagues') then drops to informal ('Frankly? It's terrifying').", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the shift from formal to raw honesty creates authenticity and emotional impact — the audience connects.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): contrast between official speech and personal confession makes the message more powerful.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register shift",
+                statement:
+                  "Deliberate register shifts create emphasis and emotional impact.",
+              },
             ],
-            finalAnswer: "Formal opening → informal confession; the shift creates authenticity and emotional impact.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): starts formal ('Distinguished guests, colleagues') then drops to informal ('Frankly? It's terrifying').",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the shift from formal to raw honesty creates authenticity and emotional impact — the audience connects.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): contrast between official speech and personal confession makes the message more powerful.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Formal opening → informal confession; the shift creates authenticity and emotional impact.",
           },
         },
         {
@@ -509,21 +992,73 @@ export const lesson21: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the intended audience of this text: 'Fellow fans! The match was EPIC — that last-minute goal had me screaming!'", marks: 1 },
-            { label: "b", prompt: "Name two register features that show this audience.", marks: 2 },
-            { label: "c", prompt: "Rewrite the first sentence in formal register for a local newspaper report.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the intended audience of this text: 'Fellow fans! The match was EPIC — that last-minute goal had me screaming!'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two register features that show this audience.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite the first sentence in formal register for a local newspaper report.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register identification", statement: "Slang, direct address, excitement = informal audience." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): audience — sports fans / fellow supporters.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion D (Using language): 'Fellow fans' direct address; 'EPIC', 'had me screaming' — slang/excitement.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion A (Analysing): exclamation marks, informal vocabulary.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): formal rewrite — e.g. 'The team secured a dramatic victory with a last-minute goal.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): formal vocabulary ('secured', 'dramatic victory') and neutral tone.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register identification",
+                statement:
+                  "Slang, direct address, excitement = informal audience.",
+              },
             ],
-            finalAnswer: "(a) Sports fans. (b) 'Fellow fans', 'EPIC', exclamations. (c) e.g. 'The team secured a dramatic victory with a last-minute goal.'",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): audience — sports fans / fellow supporters.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): 'Fellow fans' direct address; 'EPIC', 'had me screaming' — slang/excitement.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): exclamation marks, informal vocabulary.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): formal rewrite — e.g. 'The team secured a dramatic victory with a last-minute goal.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): formal vocabulary ('secured', 'dramatic victory') and neutral tone.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) Sports fans. (b) 'Fellow fans', 'EPIC', exclamations. (c) e.g. 'The team secured a dramatic victory with a last-minute goal.'",
           },
         },
         {
@@ -542,9 +1077,20 @@ export const lesson21: Lesson = {
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Audience", statement: "Audience = the people a text is written for." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Audience",
+                statement: "Audience = the people a text is written for.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): audience = intended readers — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): audience = intended readers — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** The people a text is written for",
           },
@@ -561,12 +1107,30 @@ export const lesson21: Lesson = {
           stem: "Compare the register and audience of these two letters about the same news.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register and audience", statement: "Same content, different audience = different register." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A is informal — 'Hey', 'GUESS what', 'HAVE to come see' — for a friend; B is formal — 'Dear Dr Wilson', 'inform you', 'grateful' — for headteacher.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): both share content (play selection) but adapt register to relationship — casual enthusiasm vs respectful formality.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Register and audience",
+                statement:
+                  "Same content, different audience = different register.",
+              },
             ],
-            finalAnswer: "Same news, different register — A informal for friend, B formal for headteacher.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A is informal — 'Hey', 'GUESS what', 'HAVE to come see' — for a friend; B is formal — 'Dear Dr Wilson', 'inform you', 'grateful' — for headteacher.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): both share content (play selection) but adapt register to relationship — casual enthusiasm vs respectful formality.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Same news, different register — A informal for friend, B formal for headteacher.",
           },
         },
         {
@@ -578,19 +1142,40 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The text becomes longer" },
-              { id: "b", text: "Communication is weakened — seems disrespectful and loses credibility" },
+              {
+                id: "b",
+                text: "Communication is weakened — seems disrespectful and loses credibility",
+              },
               { id: "c", text: "Nothing — it's just style" },
               { id: "d", text: "The audience is impressed" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register mismatch", statement: "Mismatched register weakens credibility and communication." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): informal register with officials seems disrespectful — (b).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): undermines credibility — audience may not take message seriously.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Register mismatch",
+                statement:
+                  "Mismatched register weakens credibility and communication.",
+              },
             ],
-            finalAnswer: "**(b)** Communication is weakened — seems disrespectful and loses credibility",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): informal register with officials seems disrespectful — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): undermines credibility — audience may not take message seriously.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(b)** Communication is weakened — seems disrespectful and loses credibility",
           },
         },
         {
@@ -605,13 +1190,36 @@ export const lesson21: Lesson = {
           stem: "Analyse how each version adapts to its audience — what changes and why?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Audience adaptation", statement: "Register, vocabulary and emphasis change with audience." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): student version is informal and exciting — 'Yo guys', 'BEST day ever', exclamations — suits young audience.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): parent version is formal and informative — 'Dear Parent/Guardian', 'pleased to inform', specific details (date, payment).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): students get enthusiasm; parents get logistics — same event, different emphasis and register.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Audience adaptation",
+                statement:
+                  "Register, vocabulary and emphasis change with audience.",
+              },
             ],
-            finalAnswer: "Students = informal/exciting; parents = formal/informative — register adapted to audience.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): student version is informal and exciting — 'Yo guys', 'BEST day ever', exclamations — suits young audience.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): parent version is formal and informative — 'Dear Parent/Guardian', 'pleased to inform', specific details (date, payment).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): students get enthusiasm; parents get logistics — same event, different emphasis and register.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Students = informal/exciting; parents = formal/informative — register adapted to audience.",
           },
         },
         {
@@ -630,10 +1238,27 @@ export const lesson21: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Audience identification", statement: "Formal register + 'customers' + 'terms and conditions' = general customers." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Audience identification",
+                statement:
+                  "Formal register + 'customers' + 'terms and conditions' = general customers.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'valued customers', 'loyalty programme', 'terms and conditions' — general customers — (b).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): formal commercial register suits business audience.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'valued customers', 'loyalty programme', 'terms and conditions' — general customers — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): formal commercial register suits business audience.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** General customers",
           },
@@ -650,14 +1275,42 @@ export const lesson21: Lesson = {
           stem: "Analyse the register and audience of this review. Who is it really written for and what effect does it have?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register and audience", statement: "Informal, emotional register suits casual review platforms, not formal criticism." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): informal/emotional — 'absolute disgrace', 'honestly?', 'eat cardboard' — hyperbole and slang.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): audience — fellow diners/online reviewers, not the restaurant itself; casual platform context.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): effect — entertaining and emphatic but lacks credibility; 'disgrace' is exaggerated.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): register suits informal review context but wouldn't work for formal complaint to management.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register and audience",
+                statement:
+                  "Informal, emotional register suits casual review platforms, not formal criticism.",
+              },
             ],
-            finalAnswer: "Informal/emotional register for casual reviewers — entertaining but lacks credibility; wouldn't suit formal complaint.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): informal/emotional — 'absolute disgrace', 'honestly?', 'eat cardboard' — hyperbole and slang.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): audience — fellow diners/online reviewers, not the restaurant itself; casual platform context.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): effect — entertaining and emphatic but lacks credibility; 'disgrace' is exaggerated.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): register suits informal review context but wouldn't work for formal complaint to management.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Informal/emotional register for casual reviewers — entertaining but lacks credibility; wouldn't suit formal complaint.",
           },
         },
         {
@@ -671,21 +1324,72 @@ export const lesson21: Lesson = {
             text: "To classmates: 'Hey everyone! We're having a class party Friday after school — bring snacks and your best dance moves!!'\n\nTo parents: 'Dear Parent/Guardian, we are hosting an end-of-term celebration on Friday at 3:30pm in the school hall. Students may bring snacks; no nuts or allergens please.'",
           },
           parts: [
-            { label: "a", prompt: "Identify the intended audience of each version.", marks: 1 },
-            { label: "b", prompt: "Compare the register and what information each emphasises.", marks: 2 },
-            { label: "c", prompt: "Why does each version include different details?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the intended audience of each version.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Compare the register and what information each emphasises.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Why does each version include different details?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Audience adaptation", statement: "Different audiences need different register, detail and emphasis." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): classmates vs parents — clearly different audiences.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): classmate version informal ('Hey', 'best dance moves!!'); parent version formal ('Dear Parent/Guardian', 'allergens').", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): students get fun/excitement; parents get logistics/safety — different emphasis.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): students need enthusiasm and what to bring; parents need time, place, and safety info (allergens).", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): audience determines what details matter — students care about fun, parents care about safety/logistics.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Audience adaptation",
+                statement:
+                  "Different audiences need different register, detail and emphasis.",
+              },
             ],
-            finalAnswer: "(a) Classmates vs parents. (b) Informal vs formal; fun vs logistics. (c) Different details suit different needs — fun for students, safety for parents.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): classmates vs parents — clearly different audiences.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): classmate version informal ('Hey', 'best dance moves!!'); parent version formal ('Dear Parent/Guardian', 'allergens').",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): students get fun/excitement; parents get logistics/safety — different emphasis.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): students need enthusiasm and what to bring; parents need time, place, and safety info (allergens).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): audience determines what details matter — students care about fun, parents care about safety/logistics.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Classmates vs parents. (b) Informal vs formal; fun vs logistics. (c) Different details suit different needs — fun for students, safety for parents.",
           },
         },
         {
@@ -697,18 +1401,37 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Because audiences prefer formal language" },
-              { id: "b", text: "Because matching register impresses the reader" },
-              { id: "c", text: "Because mismatched register weakens communication and credibility" },
+              {
+                id: "b",
+                text: "Because matching register impresses the reader",
+              },
+              {
+                id: "c",
+                text: "Because mismatched register weakens communication and credibility",
+              },
               { id: "d", text: "Because it makes the text longer" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Register fit", statement: "Register must match audience for effective communication." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): mismatch weakens communication — (b).", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "principle",
+                name: "Register fit",
+                statement:
+                  "Register must match audience for effective communication.",
+              },
             ],
-            finalAnswer: "**(c)** Because mismatched register weakens communication and credibility",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): mismatch weakens communication — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Because mismatched register weakens communication and credibility",
           },
         },
         {
@@ -723,12 +1446,30 @@ export const lesson21: Lesson = {
           stem: "How does each version adapt to its audience? What changes?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Audience adaptation", statement: "Technical jargon for experts; reassurance and simplicity for patients." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): expert version uses jargon ('intravenously', 'vital signs', precise dosage); patient version uses reassurance ('might feel uncomfortable', 'will help').", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): expert needs precision; patient needs comfort and understanding — same procedure, different language.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Audience adaptation",
+                statement:
+                  "Technical jargon for experts; reassurance and simplicity for patients.",
+              },
             ],
-            finalAnswer: "Expert = technical precision; patient = reassurance and simplicity — same procedure, adapted language.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): expert version uses jargon ('intravenously', 'vital signs', precise dosage); patient version uses reassurance ('might feel uncomfortable', 'will help').",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): expert needs precision; patient needs comfort and understanding — same procedure, different language.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Expert = technical precision; patient = reassurance and simplicity — same procedure, adapted language.",
           },
         },
         {
@@ -742,17 +1483,38 @@ export const lesson21: Lesson = {
               { id: "a", text: "The text is a formal report" },
               { id: "b", text: "The audience is very distant" },
               { id: "c", text: "The audience is confused" },
-              { id: "d", text: "The writer is including themselves with the audience — inclusive tone" },
+              {
+                id: "d",
+                text: "The writer is including themselves with the audience — inclusive tone",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Pronouns and audience", statement: "'We/us' creates inclusive tone; 'you' is direct address." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'we' = inclusive — writer + audience together — (b).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): builds rapport and shared identity.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Pronouns and audience",
+                statement:
+                  "'We/us' creates inclusive tone; 'you' is direct address.",
+              },
             ],
-            finalAnswer: "**(d)** The writer is including themselves with the audience — inclusive tone",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'we' = inclusive — writer + audience together — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): builds rapport and shared identity.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** The writer is including themselves with the audience — inclusive tone",
           },
         },
         {
@@ -767,14 +1529,42 @@ export const lesson21: Lesson = {
           stem: "Analyse this text's register and audience. Evaluate its effectiveness for a council newsletter.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register and audience", statement: "Formal register suits official communication but may feel distant." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): formal register — 'Dear valued residents', 'inform you', 'proposed development', 'consultation' — appropriate for council.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): audience — general residents, mixed ages and backgrounds — formal but accessible.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): effective for clarity — gives clear action ('complete the attached survey'), polite tone.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): weakness — 'valued residents' is impersonal; could be warmer while staying formal.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Register and audience",
+                statement:
+                  "Formal register suits official communication but may feel distant.",
+              },
             ],
-            finalAnswer: "Formal register for residents — clear and appropriate; 'valued residents' slightly impersonal but acceptable.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): formal register — 'Dear valued residents', 'inform you', 'proposed development', 'consultation' — appropriate for council.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): audience — general residents, mixed ages and backgrounds — formal but accessible.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): effective for clarity — gives clear action ('complete the attached survey'), polite tone.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): weakness — 'valued residents' is impersonal; could be warmer while staying formal.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Formal register for residents — clear and appropriate; 'valued residents' slightly impersonal but acceptable.",
           },
         },
         {
@@ -788,21 +1578,71 @@ export const lesson21: Lesson = {
             text: "For professionals: 'Configure the router by accessing the admin panel at 192.168.1.1, entering credentials, and selecting WPA2-PSK encryption.'\n\nFor beginners: 'To set up your WiFi, plug in the router, wait for the lights to turn green, then open your browser and type the address on the sticker on the back.'",
           },
           parts: [
-            { label: "a", prompt: "Identify the audience of each version.", marks: 1 },
-            { label: "b", prompt: "Compare the language and register used.", marks: 2 },
-            { label: "c", prompt: "Explain why each adaptation is appropriate.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the audience of each version.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Compare the language and register used.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why each adaptation is appropriate.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Audience adaptation", statement: "Technical for experts; simple and reassuring for beginners." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): professionals vs beginners — technical vs novice audiences.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): professional version uses jargon ('admin panel', 'credentials', 'WPA2-PSK'); beginner version uses simple steps ('plug in', 'lights turn green').", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): professional = precise/technical; beginner = sequential/accessible — different registers.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): professionals need exact technical details; beginners need reassurance and physical guidance.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): beginners can't decode '192.168.1.1' or 'WPA2-PSK' — simplified language essential.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Audience adaptation",
+                statement:
+                  "Technical for experts; simple and reassuring for beginners.",
+              },
             ],
-            finalAnswer: "(a) Professionals vs beginners. (b) Jargon vs simple steps. (c) Technical precision vs accessible guidance — matched to knowledge.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): professionals vs beginners — technical vs novice audiences.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): professional version uses jargon ('admin panel', 'credentials', 'WPA2-PSK'); beginner version uses simple steps ('plug in', 'lights turn green').",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): professional = precise/technical; beginner = sequential/accessible — different registers.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): professionals need exact technical details; beginners need reassurance and physical guidance.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): beginners can't decode '192.168.1.1' or 'WPA2-PSK' — simplified language essential.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Professionals vs beginners. (b) Jargon vs simple steps. (c) Technical precision vs accessible guidance — matched to knowledge.",
           },
         },
       ],

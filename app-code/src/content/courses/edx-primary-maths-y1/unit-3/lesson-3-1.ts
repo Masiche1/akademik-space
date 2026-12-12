@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure, objectGroupsFigure } from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "edpm1-u3-lesson-3-1",
@@ -40,14 +41,38 @@ export const lesson31: Lesson = {
           {
             heading: "Equal groups",
             body: "Multiplication finds the total of **equal groups**. 3 bags with 4 apples in each = 3 × 4 = 12 apples. The groups must be equal — if one bag has 5 apples, you can't use multiplication, you must add: 4 + 4 + 5 = 13.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "bag 1" },
+                { count: 4, label: "bag 2" },
+                { count: 4, label: "bag 3" },
+              ],
+              perRow: 10,
+              caption: "3 equal groups of 4: 3 × 4 = 12.",
+            }),
           },
           {
             heading: "Counting in 2s, 5s and 10s",
             body: "Multiplication is repeated addition. 4 × 3 = 3 + 3 + 3 + 3 = 12, or count in 3s four times. For groups of 2: 5 × 2 = 10. For groups of 5: 3 × 5 = 15. For groups of 10: 4 × 10 = 40. Skip counting makes it quick.",
+            figure: numberLineFigure({
+              from: 5,
+              to: 25,
+              step: 5,
+              caption: "Counting in 5s is like counting groups of 5.",
+            }),
           },
           {
             heading: "Arrays and arrays",
             body: "Draw objects in rows and columns to see multiplication. 3 rows of 4 dots = 3 × 4 = 12 dots. The array shows both 3 × 4 and 4 × 3 give the same total — this is called the commutative property.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "row 1" },
+                { count: 4, label: "row 2" },
+                { count: 4, label: "row 3" },
+              ],
+              perRow: 4,
+              caption: "3 rows of 4 dots = 3 × 4 = 12 dots (an array).",
+            }),
           },
         ],
         keyFormulas: [
@@ -65,6 +90,16 @@ export const lesson31: Lesson = {
             "There are 4 baskets. Each basket has 5 eggs. How many eggs altogether?",
           solution:
             "4 equal groups of 5 → 4 × 5 = 20 eggs. Count in 5s: 5, 10, 15, 20.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 5, label: "basket 1" },
+              { count: 5, label: "basket 2" },
+              { count: 5, label: "basket 3" },
+              { count: 5, label: "basket 4" },
+            ],
+            perRow: 10,
+            caption: "4 groups of 5 eggs = 4 × 5 = 20.",
+          }),
         },
       },
       questions: [
@@ -257,6 +292,46 @@ export const lesson31: Lesson = {
             commonErrors: ["Adding 2 + 5 instead of 2 × 5 for part (c)."],
           },
         },
+        {
+          id: "edpm1-u3-mult-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows equal groups of counters. How many counters are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 3, label: "group 1" },
+              { count: 3, label: "group 2" },
+              { count: 3, label: "group 3" },
+              { count: 3, label: "group 4" },
+            ],
+            perRow: 10,
+            caption: "4 equal groups of 3.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Altogether", answer: 12, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Equal groups",
+                statement: "4 × 3 = 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4 groups of 3: 3 + 3 + 3 + 3 = 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "12",
+            commonErrors: [
+              "Answering 7 — adding 4 + 3 instead of multiplying.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -272,6 +347,28 @@ export const lesson31: Lesson = {
           {
             heading: "The 5 times table",
             body: "Counting in 5s: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. All end in 0 or 5. 5 × 1 = 5, 5 × 2 = 10, 5 × 3 = 15 ... 5 × 10 = 50. The 5 times table is half of the 10 times table.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "The 5 times table",
+                  columns: ["5 ×", "="],
+                  rows: [
+                    ["5 × 1", "5"],
+                    ["5 × 2", "10"],
+                    ["5 × 3", "15"],
+                    ["5 × 4", "20"],
+                    ["5 × 5", "25"],
+                    ["5 × 6", "30"],
+                    ["5 × 7", "35"],
+                    ["5 × 8", "40"],
+                    ["5 × 9", "45"],
+                    ["5 × 10", "50"],
+                  ],
+                },
+              ],
+              caption: "Every answer ends in 0 or 5.",
+            },
           },
           {
             heading: "The 10 times table",
@@ -289,6 +386,12 @@ export const lesson31: Lesson = {
         workedExample: {
           problem: "What is 5 × 6?",
           solution: "Count in 5s six times: 5, 10, 15, 20, 25, 30. Answer: 30.",
+          figure: numberLineFigure({
+            from: 5,
+            to: 30,
+            step: 5,
+            caption: "The 6th jump lands on 30: 5 × 6 = 30.",
+          }),
         },
       },
       questions: [
@@ -464,6 +567,42 @@ export const lesson31: Lesson = {
             ],
             finalAnswer: "Counting in 5s; 25, 30; 45",
             commonErrors: ["Writing 26 instead of 25 — adding 1 not 5."],
+          },
+        },
+        {
+          id: "edpm1-u3-tt-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line counts in 10s but one number is missing. What number is missing?",
+          figure: numberLineFigure({
+            from: 10,
+            to: 100,
+            step: 10,
+            labelEvery: 10,
+            labels: { 60: "?" },
+            caption: "10, 20, 30, 40, 50, ?, 70, 80, 90, 100",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 60, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "10 times table",
+                statement: "Counting in 10s: 50 + 10 = 60.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +10: 50, then 60, then 70.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "60",
+            commonErrors: ["Answering 51 — adding 1 instead of 10."],
           },
         },
       ],

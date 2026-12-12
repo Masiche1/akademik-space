@@ -337,6 +337,60 @@ export const exam41: Lesson = {
             finalAnswer: "10/20",
           },
         },
+        {
+          id: "edpm3-u4-x1-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The balance is level. Solve for x.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 10], y: [-2, 6] },
+            elements: [
+              { t: "segment", from: [-1, 3.5], to: [4, 3.5], label: "x − 5" },
+              { t: "segment", from: [6, 3.5], to: [9, 3.5], label: "12" },
+              {
+                t: "polygon",
+                points: [
+                  [4, 1],
+                  [5, 0.5],
+                  [6, 1],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [5, 0.1], text: "=", offset: [0, -0.4] },
+              { t: "segment", from: [4, 3.5], to: [5, 1], dashed: true },
+              { t: "segment", from: [6, 3.5], to: [5, 1], dashed: true },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 17 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Inverse operations",
+                statement: "Add 5 to both sides: x = 12 + 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "x − 5 = 12, so x = 12 + 5 = 17.",
+                working: "x = 17",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: 17 − 5 = 12. Correct.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "x = 17",
+            commonErrors: ["Subtracting 5 from 12 instead of adding."],
+          },
+        },
       ],
     },
   ],

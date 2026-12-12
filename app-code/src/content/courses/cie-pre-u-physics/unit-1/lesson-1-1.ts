@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { forceDiagram, geo, graphFigure } from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "cipup-u1-lesson-1-1",
@@ -48,14 +49,87 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "Kinematics",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 30],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 10],
+                    [8, 25],
+                    [10, 25],
+                  ],
+                  color: "#2563eb",
+                  label: "$v$–$t$",
+                },
+              ],
+              points: [
+                { at: [0, 10], label: "$u = 10$" },
+                { at: [8, 25], label: "$v = 25$" },
+              ],
+              caption:
+                "Velocity–time graph: gradient = acceleration, area under the line = displacement.",
+            }),
             body: "For constant acceleration, the **suvat equations** relate five variables — pick the equation containing your three knowns and one unknown: v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u+v)t; s = vt − ½at². Free fall: a = g = 9.81 m/s² downward (ignore air resistance unless stated). Projectiles split into independent horizontal (constant velocity) and vertical (constant acceleration g) components — solve separately then combine. Displacement-time graphs: gradient = velocity, area under v–t = displacement.",
           },
           {
             heading: "Newton's laws and forces",
+            figure: forceDiagram({
+              body: { w: 2.4, h: 1.6, label: "$m$" },
+              centre: true,
+              forces: [
+                { label: "$F$", deg: 0, len: 2.4 },
+                { label: "$f$", deg: 180, len: 1.8 },
+                { label: "$W = mg$", deg: 270, len: 2.0 },
+                { label: "$N$", deg: 90, len: 1.8 },
+              ],
+              caption:
+                "Free-body diagram: weight $W$ down, normal reaction $N$ up, applied force $F$ and friction $f$ opposing motion.",
+            }),
             body: "First law: object stays at rest/uniform motion unless resultant force acts. Second law: F = ma — resolve forces into perpendicular components, find resultant, then a. Third law: forces come in equal opposite pairs on different bodies. Common forces: weight mg (down), normal reaction (perpendicular to surface), tension, friction f = μN opposing motion, drag ∝ v or v². Connected objects: same tension accelerates both — use F = (m₁+m₂)a for the system then isolate. Inclined planes: resolve mg into mg sinθ (down slope) and mg cosθ (into slope).",
           },
           {
             heading: "Circular motion and momentum",
+            figure: geo({
+              view: { x: [-3.6, 3.6], y: [-3.6, 3.6] },
+              elements: [
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 2.2,
+                  dashed: true,
+                  label: "path of radius $r$",
+                },
+                { t: "point", at: [0, 2.2], label: "$m$" },
+                {
+                  t: "segment",
+                  from: [0, 2.2],
+                  to: [0, 0],
+                  arrow: true,
+                  label: "$F = mv^2/r$",
+                  labelOffset: [0.4, 0],
+                },
+                {
+                  t: "segment",
+                  from: [0, 2.2],
+                  to: [1.4, 2.9],
+                  arrow: true,
+                  label: "$v$",
+                  labelOffset: [0.2, 0.3],
+                },
+                {
+                  t: "label",
+                  at: [1.0, -2.9],
+                  text: "resultant force points to the centre — centripetal",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Constant speed in a circle still needs a resultant force $F = mv^2/r$ directed toward the centre.",
+            }),
             body: "Circular motion at constant speed has centripetal acceleration a = v²/r toward the centre — caused by resultant force F = mv²/r. Vertical circles: tension varies — minimum speed at top √(gr) for a string. Horizontal circles (conical pendulum, banked track) involve tension/normal components. **Momentum** p = mv is conserved in isolated systems — collisions: elastic (KE conserved), inelastic (KE not conserved, objects stick). Impulse Ft = Δp — safety features increase impact time to reduce force. Work done W = Fd cosθ; power P = W/t = Fv.",
           },
         ],
@@ -78,6 +152,31 @@ export const lesson11: Lesson = {
         workedExample: {
           problem:
             "A car accelerates uniformly from 10 m/s to 25 m/s in 8 s. Find displacement.",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 30],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 10],
+                  [8, 25],
+                  [10, 25],
+                ],
+                color: "#2563eb",
+                label: "$v$–$t$",
+              },
+            ],
+            points: [
+              { at: [0, 10], label: "$u = 10\\ \\text{m s}^{-1}$" },
+              { at: [8, 25], label: "$v = 25\\ \\text{m s}^{-1}$" },
+              { at: [8, 13], label: "area $= s$" },
+            ],
+            caption:
+              "The shaded trapezium under $v$–$t$ gives $s = \\tfrac{1}{2}(u+v)t$.",
+          }),
           solution: "s = ½(u+v)t = ½(10+25)(8) = 140 m.",
         },
       },
@@ -116,6 +215,17 @@ export const lesson11: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A 4.0 kg box on a rough horizontal floor is pulled by a 20 N horizontal force. The friction is 8.0 N. Calculate its acceleration.",
+          figure: forceDiagram({
+            body: { w: 2.4, h: 1.6, label: "$m = 4.0$ kg" },
+            centre: true,
+            forces: [
+              { label: "$F = 20$ N", deg: 0, len: 2.6 },
+              { label: "$f = 8.0$ N", deg: 180, len: 1.8 },
+              { label: "$W$", deg: 270, len: 1.6 },
+              { label: "$N$", deg: 90, len: 1.6 },
+            ],
+            caption: "The resultant horizontal force is $20 - 8.0 = 12$ N.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -145,6 +255,42 @@ export const lesson11: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A 0.50 kg mass on a string moves in a horizontal circle of radius 0.80 m at 4.0 m/s. Calculate the tension in the string.",
+          figure: geo({
+            view: { x: [-3.4, 3.4], y: [-3.4, 3.4] },
+            elements: [
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 2.2,
+                dashed: true,
+                label: "$r = 0.80$ m",
+              },
+              { t: "point", at: [0, 2.2], label: "$m$" },
+              {
+                t: "segment",
+                from: [0, 2.2],
+                to: [0, 0.3],
+                arrow: true,
+                label: "$T$",
+                labelOffset: [0.4, 0],
+              },
+              {
+                t: "segment",
+                from: [0, 2.2],
+                to: [1.5, 2.9],
+                arrow: true,
+                label: "$v = 4.0$ m/s",
+                labelOffset: [0.2, 0.3],
+              },
+              {
+                t: "label",
+                at: [0, -0.5],
+                text: "tension is the only horizontal force — it supplies $mv^2/r$",
+                anchor: "middle",
+              },
+            ],
+            caption: "Horizontal circle viewed from above.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -293,7 +439,8 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Component of weight down the slope = $mg\\sin 30^\\circ$.",
+                reasoning:
+                  "Component of weight down the slope = $mg\\sin 30^\\circ$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -323,18 +470,19 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Change in velocity = $20 - (-15) = 35\\ \\text{m s}^{-1}$.",
-                marks: 1,
-                markCode: "M",
-              },
-              {
-                reasoning: "$\\Delta p = 0.15 \\times 35 = 5.25\\ \\text{kg m s}^{-1}$.",
+                reasoning:
+                  "Change in velocity = $20 - (-15) = 35\\ \\text{m s}^{-1}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
                 reasoning:
-                  "$F = \\Delta p/t = 5.25/0.050 = 105\\ \\text{N}$.",
+                  "$\\Delta p = 0.15 \\times 35 = 5.25\\ \\text{kg m s}^{-1}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$F = \\Delta p/t = 5.25/0.050 = 105\\ \\text{N}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -362,7 +510,8 @@ export const lesson11: Lesson = {
               {
                 kind: "principle",
                 name: "Terminal velocity",
-                statement: "Zero resultant force → drag upward equals weight downward.",
+                statement:
+                  "Zero resultant force → drag upward equals weight downward.",
               },
             ],
             steps: [
@@ -392,7 +541,8 @@ export const lesson11: Lesson = {
               {
                 kind: "formula",
                 name: "Momentum conservation",
-                statement: "$m_1u_1 + m_2u_2 = (m_1+m_2)v$ for a perfectly inelastic collision.",
+                statement:
+                  "$m_1u_1 + m_2u_2 = (m_1+m_2)v$ for a perfectly inelastic collision.",
               },
             ],
             steps: [
@@ -416,6 +566,43 @@ export const lesson11: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A $0.20\\ \\text{kg}$ mass on a string of length $0.50\\ \\text{m}$ moves in a vertical circle with speed $4.0\\ \\text{m s}^{-1}$ at the highest point. Calculate the tension in the string at this point.",
+          figure: geo({
+            view: { x: [-3.2, 3.2], y: [-3.2, 3.6] },
+            elements: [
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 2.2,
+                dashed: true,
+                label: "$r = 0.50$ m",
+              },
+              { t: "point", at: [0, 2.2], label: "$m$" },
+              {
+                t: "segment",
+                from: [0, 2.2],
+                to: [0, 0.3],
+                arrow: true,
+                label: "$T$",
+                labelOffset: [0.4, 0],
+              },
+              {
+                t: "segment",
+                from: [0, 2.2],
+                to: [0, 1.2],
+                arrow: true,
+                dashed: true,
+                label: "$mg$",
+                labelOffset: [0.4, 0],
+              },
+              {
+                t: "label",
+                at: [0, -2.7],
+                text: "at the top both $T$ and $mg$ point to the centre: $T + mg = mv^2/r$",
+                anchor: "middle",
+              },
+            ],
+            caption: "Vertical circle at the highest point.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -427,7 +614,8 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Both tension and weight act downward toward the centre.",
+                reasoning:
+                  "Both tension and weight act downward toward the centre.",
                 marks: 1,
                 markCode: "M",
               },
@@ -442,8 +630,7 @@ export const lesson11: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$T = 6.4 - 1.96 = 4.4\\ \\text{N}$ (accept 4.44).",
+                reasoning: "$T = 6.4 - 1.96 = 4.4\\ \\text{N}$ (accept 4.44).",
                 marks: 1,
                 markCode: "A",
               },
@@ -485,6 +672,18 @@ export const lesson11: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A horizontal force of $50\\ \\text{N}$ pulls a crate $10\\ \\text{m}$ along the ground, but the rope makes an angle of $60^\\circ$ to the horizontal. Calculate the work done by the force.",
+          figure: forceDiagram({
+            body: { w: 2.4, h: 1.6, label: "crate" },
+            centre: true,
+            forces: [
+              { label: "$F = 50$ N", deg: 60, len: 2.4 },
+              { label: "$W$", deg: 270, len: 1.6 },
+              { label: "$N$", deg: 90, len: 1.6 },
+              { label: "$f$", deg: 180, len: 1.4 },
+            ],
+            caption:
+              "Only the horizontal component $F\\cos 60^\\circ$ does work over the $10$ m displacement.",
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -496,17 +695,20 @@ export const lesson11: Lesson = {
               {
                 kind: "formula",
                 name: "Work",
-                statement: "$W = Fs\\cos\\theta$ — use the component along the displacement.",
+                statement:
+                  "$W = Fs\\cos\\theta$ — use the component along the displacement.",
               },
             ],
             steps: [
               {
-                reasoning: "$W = 50 \\times 10 \\times \\cos 60^\\circ = 250\\ \\text{J}$.",
+                reasoning:
+                  "$W = 50 \\times 10 \\times \\cos 60^\\circ = 250\\ \\text{J}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Only the horizontal component of the force does work.",
+                reasoning:
+                  "Only the horizontal component of the force does work.",
                 marks: 1,
                 markCode: "A",
               },
@@ -524,8 +726,14 @@ export const lesson11: Lesson = {
             choices: [
               { id: "a", text: "Acceleration is tangential to the circle" },
               { id: "b", text: "Acceleration is directed toward the centre" },
-              { id: "c", text: "Acceleration is directed away from the centre" },
-              { id: "d", text: "Acceleration is zero because speed is constant" },
+              {
+                id: "c",
+                text: "Acceleration is directed away from the centre",
+              },
+              {
+                id: "d",
+                text: "Acceleration is zero because speed is constant",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -559,7 +767,8 @@ export const lesson11: Lesson = {
               {
                 kind: "formula",
                 name: "Connected objects",
-                statement: "$a = F/(m_1+m_2)$; tension from $F = m_2 a$ on the trailing mass.",
+                statement:
+                  "$a = F/(m_1+m_2)$; tension from $F = m_2 a$ on the trailing mass.",
               },
             ],
             steps: [
@@ -569,7 +778,8 @@ export const lesson11: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Tension accelerates only the $2.0\\ \\text{kg}$ block: $T = 2.0 \\times 2.0$.",
+                reasoning:
+                  "Tension accelerates only the $2.0\\ \\text{kg}$ block: $T = 2.0 \\times 2.0$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -587,6 +797,46 @@ export const lesson11: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A projectile is launched at $20\\ \\text{m s}^{-1}$ at $30^\\circ$ above the horizontal. Calculate its horizontal range on level ground.",
+          figure: geo({
+            view: { x: [-2, 38], y: [-1, 9] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [36, 0], dashed: true },
+              {
+                t: "curve",
+                points: [
+                  [0, 0],
+                  [4.5, 3.4],
+                  [9, 5.1],
+                  [13.5, 5.7],
+                  [18, 5.1],
+                  [22.5, 3.4],
+                  [27, 0],
+                ],
+                smooth: true,
+                arrow: true,
+                label: "trajectory",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [17.3, 10],
+                arrow: true,
+                dashed: true,
+                label: "$u = 20$ m/s",
+              },
+              { t: "label", at: [18, -0.8], text: "$R$?", anchor: "middle" },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [5, 0],
+                to: [17.3, 10],
+                radius: 1.6,
+                label: "$30^\\circ$",
+              },
+            ],
+            caption:
+              "Resolve $u$ into horizontal and vertical components; time of flight comes from the vertical motion.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -605,12 +855,14 @@ export const lesson11: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Time of flight $= 2u_y/g = 20/9.81 = 2.04\\ \\text{s}$.",
+                reasoning:
+                  "Time of flight $= 2u_y/g = 20/9.81 = 2.04\\ \\text{s}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$R = u_x \\times t = 17.3 \\times 2.04 = 35.3\\ \\text{m}$.",
+                reasoning:
+                  "$R = u_x \\times t = 17.3 \\times 2.04 = 35.3\\ \\text{m}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -622,6 +874,81 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "35 m (accept 35.3 m)",
+          },
+        },
+        {
+          id: "cipup-u1-mech-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The velocity–time graph shows a cyclist's motion. Determine the cyclist's acceleration during the first 4.0 s and the total distance travelled during the 14 s shown.",
+          figure: graphFigure({
+            x: [0, 14],
+            y: [0, 10],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [4, 8],
+                  [10, 8],
+                  [14, 0],
+                ],
+                color: "#2563eb",
+                label: "$v$–$t$",
+              },
+            ],
+            points: [
+              { at: [4, 8], label: "8 m/s" },
+              { at: [12, 4], label: "total area = distance" },
+            ],
+            caption:
+              "Gradient of each straight section gives acceleration; total area under the $v$–$t$ curve gives distance.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "v–t graph",
+                statement:
+                  "$a = \\Delta v/\\Delta t$ (gradient); distance = area under $v$–$t$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "First section: $a = (8 - 0)/(4.0 - 0) = 2.0\\ \\text{m s}^{-2}$.",
+                working: "a = \\frac{8}{4.0} = 2.0\\ \\text{m s}^{-2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Area under graph: triangle $\\tfrac{1}{2}(4)(8) = 16$ m plus rectangle $(10-4)(8) = 48$ m plus triangle $\\tfrac{1}{2}(14-10)(8) = 16$ m.",
+                working: "16 + 48 + 16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total distance $= 80$ m.",
+                working: "d = 80\\ \\text{m}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Units and interpretation correct — acceleration is $2.0\\ \\text{m s}^{-2}$ and distance is $80$ m.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$a = 2.0$ m/s²; distance $= 80$ m",
+            commonErrors: [
+              "Using the final velocity as acceleration.",
+              "Multiplying average speed by total time incorrectly, or forgetting the triangular end sections.",
+            ],
           },
         },
       ],

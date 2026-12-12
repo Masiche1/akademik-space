@@ -8,6 +8,7 @@ export const unit5: Unit = {
   code: "5",
   number: 5,
   title: "Cell Structure and Specialisation",
-  description: "Study levels of organisation, plant and animal cell structure, organelles, specialised cells, differentiation and stem cells.",
+  description:
+    "Study levels of organisation, plant and animal cell structure, organelles, specialised cells, differentiation and stem cells.",
   lessons: [lesson51, lesson52, lesson53],
 };

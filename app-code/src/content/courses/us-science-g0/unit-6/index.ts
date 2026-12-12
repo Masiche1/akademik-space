@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "s0-u6",
   code: "6",
   title: "Animals and Their Needs",
-  description: "Explore what animals need to live, their body parts and how they move.",
+  description:
+    "Explore what animals need to live, their body parts and how they move.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

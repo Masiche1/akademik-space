@@ -63,6 +63,20 @@ export const lesson33: Lesson = {
             "A cone has radius $3$ cm and height $7$ cm. Find its volume in terms of $\\pi$.",
           solution:
             "$V = \\frac{1}{3}\\pi (3)^2 (7) = \\frac{1}{3}\\pi (9)(7) = \\frac{63\\pi}{3} = 21\\pi$ cubic centimeters.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cone and matching cylinder",
+                columns: ["Solid", "Radius", "Height", "Volume"],
+                rows: [
+                  ["Cone", "$3$ cm", "$7$ cm", "$21\\pi$ cm$^3$"],
+                  ["Cylinder (same base and height)", "$3$ cm", "$7$ cm", "$63\\pi$ cm$^3$"],
+                ],
+              },
+            ],
+            caption: "A cone holds one third of the matching cylinder's volume.",
+          },
         },
       },
       questions: [
@@ -326,6 +340,114 @@ export const lesson33: Lesson = {
               "In (c) accept $\\frac{160\\pi}{3}$ (oe) or about $167.55$ ft$^3$.",
           },
         },
+        {
+          id: "m8-u3-cylinders-cones-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the dimensions of a cylinder. Find its volume as a multiple of $\\pi$ (enter the number that multiplies $\\pi$, in cubic centimeters).",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cylinder dimensions",
+                columns: ["Dimension", "Value"],
+                rows: [
+                  ["Radius", "$5$ cm"],
+                  ["Height", "$8$ cm"],
+                  ["Volume $V=\\pi r^2 h$", "$?$"],
+                ],
+              },
+            ],
+            caption: "Use the radius, not the diameter.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Volume (number of $\\pi$ cm$^3$)", answer: 200 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Volume of a cylinder",
+                statement: "$V = \\pi r^2 h$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Substitute $r = 5$ and $h = 8$.",
+                working: "V = \\pi (25)(8)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "V = 200\\pi \\text{ cm}^3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$200\\pi \\text{ cm}^3$",
+            commonErrors: [
+              "Using $2r = 10$ as the radius, giving $800\\pi$.",
+              "Multiplying $\\pi r h$ without squaring $r$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u3-cylinders-cones-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table compares a cylinder and a cone with the same base and height. What is the volume of the cone?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Same base and height",
+                columns: ["Solid", "Base radius", "Height", "Volume"],
+                rows: [
+                  ["Cylinder", "$6$ cm", "$5$ cm", "$180\\pi$ cm$^3$"],
+                  ["Cone", "$6$ cm", "$5$ cm", "$?$"],
+                ],
+              },
+            ],
+            caption:
+              "$V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h$; the cylinder is $\\pi(36)(5)=180\\pi$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$60\\pi \\text{ cm}^3$" },
+              { id: "b", text: "$90\\pi \\text{ cm}^3$" },
+              { id: "c", text: "$180\\pi \\text{ cm}^3$" },
+              { id: "d", text: "$540\\pi \\text{ cm}^3$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Volume of a cone",
+                statement:
+                  "$V = \\frac{1}{3}\\pi r^2 h$, one third of the cylinder with the same base and height.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Take one third of the cylinder's volume: $\\frac{1}{3}(180\\pi) = 60\\pi$.",
+                working: "\\tfrac{1}{3}(180) = 60",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $60\\pi \\text{ cm}^3$",
+            commonErrors: [
+              "Answering $180\\pi$, the cylinder's volume.",
+              "Multiplying by $3$ instead of dividing.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -353,6 +475,22 @@ export const lesson33: Lesson = {
             "Find the volume of a sphere with diameter $10$ cm, in terms of $\\pi$.",
           solution:
             "The radius is $5$ cm. $V = \\frac{4}{3}\\pi (5)^3 = \\frac{4}{3}\\pi (125) = \\frac{500}{3}\\pi$ cubic centimeters.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sphere with diameter $10$ cm",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Diameter", "$10$ cm"],
+                  ["Radius $r$", "$5$ cm"],
+                  ["$r^3$", "$125$"],
+                  ["Volume $\\frac{4}{3}\\pi r^3$", "$\\frac{500}{3}\\pi$ cm$^3$"],
+                ],
+              },
+            ],
+            caption: "Halve the diameter before cubing.",
+          },
         },
       },
       questions: [
@@ -622,6 +760,114 @@ export const lesson33: Lesson = {
             commonErrors: [
               "Using the full-sphere volume $36\\pi$ for the scoop.",
               "Forgetting the $\\frac{1}{3}$ in the cone.",
+            ],
+          },
+        },
+        {
+          id: "m8-u3-spheres-composites-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the radius of a hemisphere. Find its volume as a multiple of $\\pi$ (enter the number that multiplies $\\pi$, in cubic centimeters).",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Hemisphere",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Radius", "$6$ cm"],
+                  ["Volume $V=\\frac{2}{3}\\pi r^3$", "$?$"],
+                ],
+              },
+            ],
+            caption:
+              "A hemisphere is half a sphere: $V=\\frac{2}{3}\\pi r^3$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Volume (number of $\\pi$ cm$^3$)", answer: 144 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Volume of a hemisphere",
+                statement: "$V = \\frac{2}{3}\\pi r^3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Cube the radius and substitute.",
+                working: "V = \\tfrac{2}{3}\\pi (216)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "V = 144\\pi \\text{ cm}^3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$144\\pi \\text{ cm}^3$",
+            commonErrors: [
+              "Using the full-sphere formula $\\frac{4}{3}\\pi r^3$, giving $288\\pi$.",
+              "Squaring instead of cubing the radius.",
+            ],
+          },
+        },
+        {
+          id: "m8-u3-spheres-composites-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The figure shows a composite solid made of a cylinder and a hemisphere on top, both with radius $3$ m. The cylinder has height $5$ m. What is the total volume, as a multiple of $\\pi$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Composite solid",
+                columns: ["Part", "Formula", "Volume"],
+                rows: [
+                  ["Cylinder ($r=3$, $h=5$)", "$\\pi r^2 h$", "$45\\pi$ m$^3$"],
+                  ["Hemisphere ($r=3$)", "$\\frac{2}{3}\\pi r^3$", "$18\\pi$ m$^3$"],
+                  ["Total", "$\\text{add parts}$", "$?$"],
+                ],
+              },
+            ],
+            caption: "Add the volumes of the parts.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$45\\pi$ m$^3$" },
+              { id: "b", text: "$63\\pi$ m$^3$" },
+              { id: "c", text: "$81\\pi$ m$^3$" },
+              { id: "d", text: "$27\\pi$ m$^3$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Composite volume",
+                statement:
+                  "The volume of a composite solid is the sum of the volumes of its parts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Add the cylinder and hemisphere volumes: $45\\pi + 18\\pi = 63\\pi$.",
+                working: "45 + 18 = 63",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $63\\pi$ m$^3$",
+            commonErrors: [
+              "Using the full sphere $36\\pi$ for the top, giving $81\\pi$.",
+              "Answering only the cylinder's volume, $45\\pi$.",
             ],
           },
         },

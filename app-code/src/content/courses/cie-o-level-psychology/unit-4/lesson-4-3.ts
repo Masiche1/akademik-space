@@ -244,7 +244,10 @@ export const lesson43: Lesson = {
             choices: [
               { id: "a", text: "innate instincts only" },
               { id: "b", text: "genetic inheritance" },
-              { id: "c", text: "observation of others, not just direct conditioning" },
+              {
+                id: "c",
+                text: "observation of others, not just direct conditioning",
+              },
               { id: "d", text: "random trial and error" },
             ],
             correctChoiceId: "c",
@@ -264,8 +267,7 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Observation of others",
+            finalAnswer: "**(c)** Observation of others",
             commonErrors: ["Confusing with pure behaviourism."],
           },
         },
@@ -277,10 +279,22 @@ export const lesson43: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Retention, attention, reproduction, motivation" },
-              { id: "b", text: "Motivation, attention, retention, reproduction" },
-              { id: "c", text: "Reproduction, retention, attention, motivation" },
-              { id: "d", text: "Attention, retention, reproduction, motivation" },
+              {
+                id: "a",
+                text: "Retention, attention, reproduction, motivation",
+              },
+              {
+                id: "b",
+                text: "Motivation, attention, retention, reproduction",
+              },
+              {
+                id: "c",
+                text: "Reproduction, retention, attention, motivation",
+              },
+              {
+                id: "d",
+                text: "Attention, retention, reproduction, motivation",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -313,7 +327,10 @@ export const lesson43: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "the learner is directly rewarded" },
-              { id: "b", text: "a learner sees a model rewarded and becomes more likely to imitate" },
+              {
+                id: "b",
+                text: "a learner sees a model rewarded and becomes more likely to imitate",
+              },
               { id: "c", text: "the model is punished" },
               { id: "d", text: "no reinforcement occurs at all" },
             ],
@@ -334,8 +351,7 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** Seeing model rewarded increases imitation",
+            finalAnswer: "**(b)** Seeing model rewarded increases imitation",
             commonErrors: ["Confusing with direct reinforcement."],
           },
         },
@@ -348,7 +364,10 @@ export const lesson43: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "refused to play with the doll" },
-              { id: "b", text: "imitated significantly more aggression than children who watched a non-aggressive model" },
+              {
+                id: "b",
+                text: "imitated significantly more aggression than children who watched a non-aggressive model",
+              },
               { id: "c", text: "showed no difference in aggression" },
               { id: "d", text: "became less aggressive than controls" },
             ],
@@ -369,8 +388,7 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** Imitated more aggression",
+            finalAnswer: "**(b)** Imitated more aggression",
             commonErrors: ["Saying no effect was found."],
           },
         },
@@ -384,7 +402,10 @@ export const lesson43: Lesson = {
             choices: [
               { id: "a", text: "aggression is purely instinctive" },
               { id: "b", text: "media directly rewires the brain" },
-              { id: "c", text: "children may imitate aggressive behaviours they observe being rewarded in the media" },
+              {
+                id: "c",
+                text: "children may imitate aggressive behaviours they observe being rewarded in the media",
+              },
               { id: "d", text: "observation has no effect on behaviour" },
             ],
             correctChoiceId: "c",
@@ -409,8 +430,7 @@ export const lesson43: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(c)** Children imitate rewarded aggressive models",
+            finalAnswer: "**(c)** Children imitate rewarded aggressive models",
             commonErrors: ["Claiming media causes aggression directly."],
           },
         },
@@ -530,11 +550,16 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Rewarded models increase imitation; punished decrease.",
+                reasoning:
+                  "Rewarded models increase imitation; punished decrease.",
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Answer = 70 percentage points.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Answer = 70 percentage points.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "70 percentage points",
           },
@@ -601,7 +626,8 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Motivation: reason to imitate (vicarious reinforcement).",
+                reasoning:
+                  "Motivation: reason to imitate (vicarious reinforcement).",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -619,8 +645,16 @@ export const lesson43: Lesson = {
           parts: [
             { label: "a", prompt: "Define SLT.", marks: 1 },
             { label: "b", prompt: "Name the four stages.", marks: 2 },
-            { label: "c", prompt: "What is vicarious reinforcement?", marks: 2 },
-            { label: "d", prompt: "What did the Bobo doll study show?", marks: 2 },
+            {
+              label: "c",
+              prompt: "What is vicarious reinforcement?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "What did the Bobo doll study show?",
+              marks: 2,
+            },
             { label: "e", prompt: "One application of SLT?", marks: 2 },
           ],
           response: { type: "open" },
@@ -677,7 +711,8 @@ export const lesson43: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "Any application e.g. media violence, role models, language.",
+                reasoning:
+                  "Any application e.g. media violence, role models, language.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -935,8 +970,7 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Helping without expecting reward",
+            finalAnswer: "**(d)** Helping without expecting reward",
             commonErrors: ["Confusing with obedience."],
           },
         },
@@ -949,7 +983,10 @@ export const lesson43: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "bystanders calling police immediately" },
-              { id: "b", text: "people being less likely to help when others are present" },
+              {
+                id: "b",
+                text: "people being less likely to help when others are present",
+              },
               { id: "c", text: "helping only close friends" },
               { id: "d", text: "people always helping more in groups" },
             ],
@@ -970,8 +1007,7 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** Less likely to help in groups",
+            finalAnswer: "**(b)** Less likely to help in groups",
             commonErrors: ["Reversing the effect."],
           },
         },
@@ -985,7 +1021,10 @@ export const lesson43: Lesson = {
             choices: [
               { id: "a", text: "bystanders feel more responsible in groups" },
               { id: "b", text: "emergencies become clearer in groups" },
-              { id: "c", text: "each bystander assumes someone else will take responsibility to act" },
+              {
+                id: "c",
+                text: "each bystander assumes someone else will take responsibility to act",
+              },
               { id: "d", text: "groups always act immediately" },
             ],
             correctChoiceId: "c",
@@ -1005,8 +1044,7 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Each assumes someone else will act",
+            finalAnswer: "**(c)** Each assumes someone else will act",
             commonErrors: ["Saying responsibility increases."],
           },
         },
@@ -1021,7 +1059,10 @@ export const lesson43: Lesson = {
               { id: "a", text: "one person always acts first" },
               { id: "b", text: "the emergency is announced publicly" },
               { id: "c", text: "everyone clearly sees the emergency" },
-              { id: "d", text: "bystanders look to others for cues and wrongly conclude nothing is wrong" },
+              {
+                id: "d",
+                text: "bystanders look to others for cues and wrongly conclude nothing is wrong",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1040,8 +1081,7 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Misinterpret others' inaction as normality",
+            finalAnswer: "**(d)** Misinterpret others' inaction as normality",
             commonErrors: ["Confusing with diffusion of responsibility."],
           },
         },
@@ -1055,7 +1095,10 @@ export const lesson43: Lesson = {
             choices: [
               { id: "a", text: "it proved altruism is common" },
               { id: "b", text: "it showed obedience to police" },
-              { id: "c", text: "38 witnesses allegedly failed to help, inspiring bystander research" },
+              {
+                id: "c",
+                text: "38 witnesses allegedly failed to help, inspiring bystander research",
+              },
               { id: "d", text: "it demonstrated social learning" },
             ],
             correctChoiceId: "c",
@@ -1080,8 +1123,7 @@ export const lesson43: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(c)** 38 witnesses allegedly didn't help",
+            finalAnswer: "**(c)** 38 witnesses allegedly didn't help",
             commonErrors: ["Saying it proved helping is common."],
           },
         },
@@ -1266,7 +1308,8 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Alone, responsibility is clear → more likely to act.",
+                reasoning:
+                  "Alone, responsibility is clear → more likely to act.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1335,7 +1378,8 @@ export const lesson43: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Diffusion of responsibility + pluralistic ignorance.",
+                reasoning:
+                  "Diffusion of responsibility + pluralistic ignorance.",
                 marks: 1,
                 markCode: "AO1",
               },

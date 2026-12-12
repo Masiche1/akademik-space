@@ -337,6 +337,56 @@ export const exam31: Lesson = {
             finalAnswer: "14/16",
           },
         },
+        {
+          id: "edpm3-u3-x1-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The clock shows a time. What time is it?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-6, 6] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 4, fill: "url(#g-blue)" },
+              { t: "segment", from: [0, 0], to: [4, 0], label: "minute" },
+              { t: "segment", from: [0, 0], to: [-3.96, 0.52], label: "hour" },
+              { t: "point", at: [0, 0] },
+              { t: "label", at: [0, 4.7], text: "12", offset: [0, 0] },
+              { t: "label", at: [4.7, 0], text: "3", offset: [0, 0] },
+              { t: "label", at: [0, -4.9], text: "6", offset: [0, 0] },
+              { t: "label", at: [-4.7, 0], text: "9", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "9:15" },
+              { id: "b", text: "3:45" },
+              { id: "c", text: "9:03" },
+              { id: "d", text: "12:45" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Clock reading",
+                statement: "Minute hand on 3 = 15 minutes; hour hand past 9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand points at 3 → 3 × 5 = 15 minutes. Hour hand is past 9, so 9:15.",
+                working: "9:15",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 9:15",
+            commonErrors: ["Swapping the hands and reading 3:45."],
+          },
+        },
       ],
     },
   ],

@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "ediaschem-u3",
   code: "3",
   title: "Practical Skills in Chemistry I",
-  description: "WCH13: planning, measurement, data handling and evaluation for the Unit 1 and Unit 2 chemistry core practicals.",
+  description:
+    "WCH13: planning, measurement, data handling and evaluation for the Unit 1 and Unit 2 chemistry core practicals.",
   lessons: [lesson31, lesson32, lesson33],
 };

@@ -581,7 +581,11 @@ export const lesson32: Lesson = {
           stem: "Family diversity.",
           parts: [
             { label: "a", prompt: "Define family diversity.", marks: 1 },
-            { label: "b", prompt: "Name three diverse family forms.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Name three diverse family forms.",
+              marks: 2,
+            },
             {
               label: "c",
               prompt: "Explain two reasons for rising family diversity.",
@@ -594,7 +598,8 @@ export const lesson32: Lesson = {
             },
             {
               label: "e",
-              prompt: "Evaluate the view that the nuclear family is in decline.",
+              prompt:
+                "Evaluate the view that the nuclear family is in decline.",
               marks: 2,
             },
           ],
@@ -971,7 +976,10 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "Women should do all housework" },
               { id: "b", text: "Men never do housework" },
-              { id: "c", text: "Family roles are becoming more equal and shared" },
+              {
+                id: "c",
+                text: "Family roles are becoming more equal and shared",
+              },
               { id: "d", text: "The family is disappearing" },
             ],
             correctChoiceId: "c",
@@ -1155,7 +1163,11 @@ export const lesson32: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Add paid and domestic hours.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Add paid and domestic hours.",
+                marks: 1,
+                markCode: "AO1",
+              },
               {
                 reasoning: "30 + 20 = 50 hours.",
                 marks: 1,
@@ -1176,7 +1188,10 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "Because it ignores class differences" },
               { id: "b", text: "Because it was written by men only" },
-              { id: "c", text: "Because women still do most domestic labour despite paid work" },
+              {
+                id: "c",
+                text: "Because women still do most domestic labour despite paid work",
+              },
               { id: "d", text: "Because it is supported by all evidence" },
             ],
             correctChoiceId: "c",
@@ -1258,7 +1273,8 @@ export const lesson32: Lesson = {
             },
             {
               label: "e",
-              prompt: "Evaluate the view that family roles are becoming more equal.",
+              prompt:
+                "Evaluate the view that family roles are becoming more equal.",
               marks: 2,
             },
           ],

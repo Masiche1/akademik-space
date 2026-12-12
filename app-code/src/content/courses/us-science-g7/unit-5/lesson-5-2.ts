@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cellFigure, dataGraph, earthLayersFigure, forcesFigure } from "../figures.ts";
 
 export const lesson52: Lesson = {
   id: "s7-u5-lesson-5-2",
@@ -56,10 +57,12 @@ export const lesson52: Lesson = {
           {
             heading: "The four-chambered heart",
             body: "The human heart has four chambers: two **atria** (upper) and two **ventricles** (lower).\n\n- The **right side** pumps oxygen-poor blood to the lungs.\n- The **left side** pumps oxygen-rich blood to the body.\n- **Valves** between chambers prevent backflow.\n\nThe wall of the left ventricle is thicker because it must pump blood to the whole body, not just the lungs.",
+            figure: acctTable(["Key point"], [["The right side pumps oxygen-poor blood to the lungs."],["The left side pumps oxygen-rich blood to the body."],["Valves between chambers prevent backflow."]], { caption: "The four-chambered heart" }),
           },
           {
             heading: "Blood vessels",
             body: "- **Arteries** carry blood away from the heart; they have thick muscular walls to withstand high pressure.\n- **Veins** carry blood toward the heart; they have valves to prevent backflow.\n- **Capillaries** are microscopic vessels where blood exchanges oxygen, nutrients and wastes with body cells. They are so thin that red blood cells pass through one at a time.",
+            figure: acctTable(["Key point"], [["Arteries carry blood away from the heart; they have thick muscular walls to wit…"],["Veins carry blood toward the heart; they have valves to prevent backflow."],["Capillaries are microscopic vessels where blood exchanges oxygen, nutrients and…"]], { caption: "Blood vessels" }),
           },
         ],
         keyFormulas: [
@@ -82,6 +85,7 @@ export const lesson52: Lesson = {
             "Trace the path of blood from the right ventricle to the body.",
           solution:
             "Right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → left ventricle → aorta → body.",
+          figure: acctTable(["Key point"], [["Right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → lef…"]], { caption: "Trace the path of blood from the right ventricle to the body." }),
         },
       },
       questions: [
@@ -290,10 +294,12 @@ export const lesson52: Lesson = {
           {
             heading: "Components of blood",
             body: "Blood is a fluid connective tissue with four main components:\n\n- **Plasma** (about 55%): the liquid part, mostly water, carrying dissolved nutrients, hormones and wastes.\n- **Red blood cells** (erythrocytes): contain hemoglobin to carry oxygen; no nucleus.\n- **White blood cells** (leukocytes): fight infection; have a nucleus.\n- **Platelets** (thrombocytes): cell fragments that help blood clot.",
+            figure: cellFigure("animal", { caption: "Components of blood" }),
           },
           {
             heading: "What blood transports",
             body: "Blood carries oxygen from lungs to cells, carbon dioxide from cells to lungs, nutrients from digestion to cells, hormones from glands to targets, and wastes to kidneys and lungs. It also distributes heat and helps maintain body temperature.",
+            figure: acctTable(["Key point"], [["Blood carries oxygen from lungs to cells, carbon dioxide from cells to lungs, n…"],["It also distributes heat and helps maintain body temperature."]], { caption: "What blood transports" }),
           },
         ],
         keyFormulas: [
@@ -314,6 +320,7 @@ export const lesson52: Lesson = {
           problem: "Which blood component fights infection?",
           solution:
             "White blood cells (leukocytes) engulf pathogens and produce antibodies.",
+          figure: acctTable(["Key point"], [["White blood cells (leukocytes) engulf pathogens and produce antibodies."]], { caption: "Which blood component fights infection?" }),
         },
       },
       questions: [
@@ -530,14 +537,17 @@ export const lesson52: Lesson = {
           {
             heading: "Path of air",
             body: "Air enters through the **nose or mouth**, passes through the **trachea** (windpipe), which branches into two **bronchi** leading to each lung. Inside the lungs, bronchi branch into smaller **bronchioles** ending in tiny air sacs called **alveoli**. The trachea is kept open by C-shaped cartilage rings.",
+            figure: acctTable(["Key point"], [["Air enters through the nose or mouth, passes through the trachea (windpipe), wh…"],["Inside the lungs, bronchi branch into smaller bronchioles ending in tiny air sa…"],["The trachea is kept open by C-shaped cartilage rings."]], { caption: "Path of air" }),
           },
           {
             heading: "Breathing mechanics",
             body: "Breathing is driven by the **diaphragm** and rib muscles.\n\n- **Inhalation**: diaphragm contracts and flattens; rib muscles lift the ribs; chest volume increases; air pressure drops; air rushes in.\n- **Exhalation**: diaphragm relaxes and domes up; chest volume decreases; air pressure rises; air is pushed out.\n\nWe inhale about 20,000 times a day, moving roughly 10,000 liters of air.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"upward force","direction":"up"}], objectLabel: "object", caption: "Breathing mechanics" }),
           },
           {
             heading: "Gas exchange in alveoli",
             body: "Each lung contains millions of alveoli surrounded by capillaries. Oxygen diffuses from alveolar air into blood; carbon dioxide diffuses from blood into alveolar air. The alveoli provide a huge surface area (about the size of a tennis court) for efficient exchange. A thin layer of mucus and surfactant keeps alveoli moist and prevents collapse.",
+            figure: earthLayersFigure({ boundary: false, caption: "Gas exchange in alveoli" }),
           },
         ],
         keyFormulas: [
@@ -559,6 +569,7 @@ export const lesson52: Lesson = {
           problem: "Why do alveoli have thin walls?",
           solution:
             "Thin walls allow gases to diffuse quickly between air and blood, maximizing exchange efficiency.",
+          figure: acctTable(["Key point"], [["Thin walls allow gases to diffuse quickly between air and blood, maximizing exc…"]], { caption: "Why do alveoli have thin walls?" }),
         },
       },
       questions: [
@@ -761,6 +772,43 @@ export const lesson52: Lesson = {
             commonErrors: [
               "Saying breathing stops immediately when exercise stops.",
             ],
+          },
+        },
+        {
+          id: "s7-u5-respiration-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Circulatory and Respiratory Systems — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

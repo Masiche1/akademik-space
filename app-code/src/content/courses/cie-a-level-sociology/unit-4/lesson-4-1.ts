@@ -255,17 +255,32 @@ export const lesson41: Lesson = {
             choices: [
               { id: "a", text: "Training students only for manual labour" },
               { id: "b", text: "Replacing religion in every society" },
-              { id: "c", text: "Creating social solidarity through shared values" },
+              {
+                id: "c",
+                text: "Creating social solidarity through shared values",
+              },
               { id: "d", text: "Eliminating all forms of inequality" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Durkheim", statement: "Education creates social solidarity." },
+              {
+                kind: "definition",
+                name: "Durkheim",
+                statement: "Education creates social solidarity.",
+              },
             ],
-            steps: [{ reasoning: "Durkheim links school to shared values and solidarity.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(c)** Creating social solidarity through shared values",
+            steps: [
+              {
+                reasoning:
+                  "Durkheim links school to shared values and solidarity.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Creating social solidarity through shared values",
             commonErrors: ["Confusing Durkheim with a conflict theorist."],
           },
         },
@@ -277,7 +292,10 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Particularistic, ascribed roles become universalistic, achieved roles" },
+              {
+                id: "a",
+                text: "Particularistic, ascribed roles become universalistic, achieved roles",
+              },
               { id: "b", text: "All status differences disappear" },
               { id: "c", text: "Academic success becomes impossible" },
               { id: "d", text: "Family loyalties are strengthened" },
@@ -286,10 +304,22 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Parsons", statement: "School is a bridge from family to work." },
+              {
+                kind: "principle",
+                name: "Parsons",
+                statement: "School is a bridge from family to work.",
+              },
             ],
-            steps: [{ reasoning: "Parsons sees school preparing students for universalistic achievement.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(a)** Particularistic, ascribed roles become universalistic, achieved roles",
+            steps: [
+              {
+                reasoning:
+                  "Parsons sees school preparing students for universalistic achievement.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(a)** Particularistic, ascribed roles become universalistic, achieved roles",
             commonErrors: ["Reversing the direction of the transition."],
           },
         },
@@ -301,20 +331,46 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Teachers rank students without using evidence" },
-              { id: "b", text: "Education allocates people to roles according to ability" },
-              { id: "c", text: "Schools physically separate students by wealth" },
-              { id: "d", text: "Employers choose students directly from schools" },
+              {
+                id: "a",
+                text: "Teachers rank students without using evidence",
+              },
+              {
+                id: "b",
+                text: "Education allocates people to roles according to ability",
+              },
+              {
+                id: "c",
+                text: "Schools physically separate students by wealth",
+              },
+              {
+                id: "d",
+                text: "Employers choose students directly from schools",
+              },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Davis and Moore", statement: "Education sorts people into social roles." },
+              {
+                kind: "definition",
+                name: "Davis and Moore",
+                statement: "Education sorts people into social roles.",
+              },
             ],
-            steps: [{ reasoning: "The phrase describes meritocratic allocation of roles.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(b)** Education allocates people to roles according to ability",
-            commonErrors: ["Treating it as tracking only, without the role-allocation idea."],
+            steps: [
+              {
+                reasoning:
+                  "The phrase describes meritocratic allocation of roles.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(b)** Education allocates people to roles according to ability",
+            commonErrors: [
+              "Treating it as tracking only, without the role-allocation idea.",
+            ],
           },
         },
         {
@@ -328,17 +384,34 @@ export const lesson41: Lesson = {
               { id: "a", text: "Teachers sometimes work long hours" },
               { id: "b", text: "Students enjoy some school subjects" },
               { id: "c", text: "Different schools offer different facilities" },
-              { id: "d", text: "Class, ethnicity and gender still shape attainment" },
+              {
+                id: "d",
+                text: "Class, ethnicity and gender still shape attainment",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Functionalist critique", statement: "Evidence challenges meritocracy." },
+              {
+                kind: "principle",
+                name: "Functionalist critique",
+                statement: "Evidence challenges meritocracy.",
+              },
             ],
-            steps: [{ reasoning: "Persistent attainment gaps contradict rewards based only on merit.", marks: 1, markCode: "AO2" }],
-            finalAnswer: "**(d)** Class, ethnicity and gender still shape attainment",
-            commonErrors: ["Identifying a feature of schooling rather than a meritocracy critique."],
+            steps: [
+              {
+                reasoning:
+                  "Persistent attainment gaps contradict rewards based only on merit.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Class, ethnicity and gender still shape attainment",
+            commonErrors: [
+              "Identifying a feature of schooling rather than a meritocracy critique.",
+            ],
           },
         },
         {
@@ -349,20 +422,43 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It is a secret syllabus controlled by parents" },
+              {
+                id: "a",
+                text: "It is a secret syllabus controlled by parents",
+              },
               { id: "b", text: "It has no connection with future work roles" },
-              { id: "c", text: "It teaches pupils the norms needed for social cohesion" },
-              { id: "d", text: "It mainly prepares pupils for political protest" },
+              {
+                id: "c",
+                text: "It teaches pupils the norms needed for social cohesion",
+              },
+              {
+                id: "d",
+                text: "It mainly prepares pupils for political protest",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hidden curriculum", statement: "Unwritten norms and values." },
+              {
+                kind: "definition",
+                name: "Hidden curriculum",
+                statement: "Unwritten norms and values.",
+              },
             ],
-            steps: [{ reasoning: "Functionalists see these norms as supporting order and work roles.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(c)** It teaches pupils the norms needed for social cohesion",
-            commonErrors: ["Treating the hidden curriculum as intentionally secret content."],
+            steps: [
+              {
+                reasoning:
+                  "Functionalists see these norms as supporting order and work roles.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(c)** It teaches pupils the norms needed for social cohesion",
+            commonErrors: [
+              "Treating the hidden curriculum as intentionally secret content.",
+            ],
           },
         },
         {
@@ -373,20 +469,40 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Social solidarity plus meritocratic role allocation" },
+              {
+                id: "a",
+                text: "Social solidarity plus meritocratic role allocation",
+              },
               { id: "b", text: "Cultural capital plus credential inflation" },
-              { id: "c", text: "Class reproduction plus revolutionary consciousness" },
+              {
+                id: "c",
+                text: "Class reproduction plus revolutionary consciousness",
+              },
               { id: "d", text: "Gender stereotyping plus teacher labelling" },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Functionalism", statement: "Order, solidarity and meritocratic sorting." },
+              {
+                kind: "principle",
+                name: "Functionalism",
+                statement: "Order, solidarity and meritocratic sorting.",
+              },
             ],
-            steps: [{ reasoning: "The other options belong mainly to conflict or interactionist views.", marks: 1, markCode: "AO2" }],
-            finalAnswer: "**(a)** Social solidarity plus meritocratic role allocation",
-            commonErrors: ["Confusing functionalism with Marxist or interactionist theory."],
+            steps: [
+              {
+                reasoning:
+                  "The other options belong mainly to conflict or interactionist views.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "**(a)** Social solidarity plus meritocratic role allocation",
+            commonErrors: [
+              "Confusing functionalism with Marxist or interactionist theory.",
+            ],
           },
         },
         {
@@ -397,14 +513,24 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 84 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage calculation", statement: "35% of 240 = 0.35 x 240." },
+              {
+                kind: "principle",
+                name: "Percentage calculation",
+                statement: "35% of 240 = 0.35 x 240.",
+              },
             ],
             steps: [
-              { reasoning: "Convert 35% to a decimal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convert 35% to a decimal.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply 0.35 by 240.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "84",
-            commonErrors: ["Multiplying 35 by 240 without converting the percentage."],
+            commonErrors: [
+              "Multiplying 35 by 240 without converting the percentage.",
+            ],
           },
         },
         {
@@ -415,14 +541,28 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 24 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage-point gap", statement: "78 - 54 = 24." },
+              {
+                kind: "principle",
+                name: "Percentage-point gap",
+                statement: "78 - 54 = 24.",
+              },
             ],
             steps: [
-              { reasoning: "Identify the two attainment rates.", marks: 1, markCode: "AO1" },
-              { reasoning: "Subtract to find the gap in percentage points.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Identify the two attainment rates.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Subtract to find the gap in percentage points.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "24",
-            commonErrors: ["Calculating a relative percentage instead of a percentage-point difference."],
+            commonErrors: [
+              "Calculating a relative percentage instead of a percentage-point difference.",
+            ],
           },
         },
         {
@@ -433,10 +573,18 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 81 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Streaming calculation", statement: "45% of 180 = 0.45 x 180." },
+              {
+                kind: "principle",
+                name: "Streaming calculation",
+                statement: "45% of 180 = 0.45 x 180.",
+              },
             ],
             steps: [
-              { reasoning: "Convert 45% to a decimal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convert 45% to a decimal.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply 0.45 by 180.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "81",
@@ -451,10 +599,18 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 90 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Survey proportion", statement: "18% of 500 = 0.18 x 500." },
+              {
+                kind: "principle",
+                name: "Survey proportion",
+                statement: "18% of 500 = 0.18 x 500.",
+              },
             ],
             steps: [
-              { reasoning: "Convert 18% to a decimal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convert 18% to a decimal.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply 0.18 by 500.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "90",
@@ -469,11 +625,19 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 40 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage formula", statement: "(part / whole) x 100." },
+              {
+                kind: "principle",
+                name: "Percentage formula",
+                statement: "(part / whole) x 100.",
+              },
             ],
             steps: [
               { reasoning: "Divide 60 by 150.", marks: 1, markCode: "AO1" },
-              { reasoning: "Multiply by 100 to give a percentage.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Multiply by 100 to give a percentage.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "40",
             commonErrors: ["Leaving the answer as the decimal 0.4."],
@@ -487,16 +651,43 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Functionalist evaluation", statement: "Social order versus persistent inequality." },
+              {
+                kind: "principle",
+                name: "Functionalist evaluation",
+                statement: "Social order versus persistent inequality.",
+              },
             ],
             steps: [
-              { reasoning: "Durkheim and Parsons link education to shared values and preparation for work.", marks: 1, markCode: "AO1" },
-              { reasoning: "Davis and Moore argue roles are allocated by ability.", marks: 1, markCode: "AO1" },
-              { reasoning: "Evidence shows class, ethnicity and gender affect attainment, questioning meritocracy.", marks: 1, markCode: "AO2" },
-              { reasoning: "A balanced judgement recognises both functions and limitations.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Durkheim and Parsons link education to shared values and preparation for work.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Davis and Moore argue roles are allocated by ability.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Evidence shows class, ethnicity and gender affect attainment, questioning meritocracy.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "A balanced judgement recognises both functions and limitations.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Education may promote cohesion, but attainment gaps challenge the claim that rewards are purely merit-based.",
-            commonErrors: ["Repeating functionalist claims without evaluation."],
+            finalAnswer:
+              "Education may promote cohesion, but attainment gaps challenge the claim that rewards are purely merit-based.",
+            commonErrors: [
+              "Repeating functionalist claims without evaluation.",
+            ],
           },
         },
       ],
@@ -725,9 +916,20 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Correspondence principle", statement: "Bowles and Gintis." },
+              {
+                kind: "definition",
+                name: "Correspondence principle",
+                statement: "Bowles and Gintis.",
+              },
             ],
-            steps: [{ reasoning: "The principle is associated with Bowles and Gintis.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning:
+                  "The principle is associated with Bowles and Gintis.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(d)** Bowles and Gintis",
             commonErrors: ["Attributing it to functionalist theorists."],
           },
@@ -742,18 +944,38 @@ export const lesson41: Lesson = {
             choices: [
               { id: "a", text: "Religious beliefs across all classes" },
               { id: "b", text: "Cooperation without any power differences" },
-              { id: "c", text: "Independent critical thinking about capitalism" },
-              { id: "d", text: "Obedience, hierarchy and acceptance of authority" },
+              {
+                id: "c",
+                text: "Independent critical thinking about capitalism",
+              },
+              {
+                id: "d",
+                text: "Obedience, hierarchy and acceptance of authority",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Marxist hidden curriculum", statement: "It prepares compliant workers." },
+              {
+                kind: "principle",
+                name: "Marxist hidden curriculum",
+                statement: "It prepares compliant workers.",
+              },
             ],
-            steps: [{ reasoning: "Marxists link school norms to workplace discipline and class relations.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** Obedience, hierarchy and acceptance of authority",
-            commonErrors: ["Confusing the hidden curriculum with the formal syllabus."],
+            steps: [
+              {
+                reasoning:
+                  "Marxists link school norms to workplace discipline and class relations.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Obedience, hierarchy and acceptance of authority",
+            commonErrors: [
+              "Confusing the hidden curriculum with the formal syllabus.",
+            ],
           },
         },
         {
@@ -765,18 +987,36 @@ export const lesson41: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Streaming removes all achievement gaps" },
-              { id: "b", text: "Higher teacher expectations can raise student performance" },
-              { id: "c", text: "Students always achieve exactly what teachers predict" },
+              {
+                id: "b",
+                text: "Higher teacher expectations can raise student performance",
+              },
+              {
+                id: "c",
+                text: "Students always achieve exactly what teachers predict",
+              },
               { id: "d", text: "Ability tests determine every future outcome" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Pygmalion effect", statement: "Expectations shape achievement." },
+              {
+                kind: "definition",
+                name: "Pygmalion effect",
+                statement: "Expectations shape achievement.",
+              },
             ],
-            steps: [{ reasoning: "The effect describes performance responding to expectations.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(b)** Higher teacher expectations can raise student performance",
+            steps: [
+              {
+                reasoning:
+                  "The effect describes performance responding to expectations.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(b)** Higher teacher expectations can raise student performance",
             commonErrors: ["Saying expectations have no effect on outcomes."],
           },
         },
@@ -788,19 +1028,43 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Schools reinforce gender stereotypes and unequal subject choices" },
-              { id: "b", text: "Gender is irrelevant to educational achievement" },
-              { id: "c", text: "Girls are labelled as naturally better at every subject" },
-              { id: "d", text: "Schools have completely removed all gender differences" },
+              {
+                id: "a",
+                text: "Schools reinforce gender stereotypes and unequal subject choices",
+              },
+              {
+                id: "b",
+                text: "Gender is irrelevant to educational achievement",
+              },
+              {
+                id: "c",
+                text: "Girls are labelled as naturally better at every subject",
+              },
+              {
+                id: "d",
+                text: "Schools have completely removed all gender differences",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Feminist education", statement: "Gender stereotypes are reproduced." },
+              {
+                kind: "principle",
+                name: "Feminist education",
+                statement: "Gender stereotypes are reproduced.",
+              },
             ],
-            steps: [{ reasoning: "Feminists focus on how schooling reproduces gendered expectations.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(a)** Schools reinforce gender stereotypes and unequal subject choices",
+            steps: [
+              {
+                reasoning:
+                  "Feminists focus on how schooling reproduces gendered expectations.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(a)** Schools reinforce gender stereotypes and unequal subject choices",
             commonErrors: ["Confusing feminist theory with functionalism."],
           },
         },
@@ -812,19 +1076,40 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It focuses on classroom interactions, labels and interpretations" },
-              { id: "b", text: "It studies school buildings rather than behaviour" },
+              {
+                id: "a",
+                text: "It focuses on classroom interactions, labels and interpretations",
+              },
+              {
+                id: "b",
+                text: "It studies school buildings rather than behaviour",
+              },
               { id: "c", text: "It ignores teachers and pupils completely" },
-              { id: "d", text: "It examines only national economic structures" },
+              {
+                id: "d",
+                text: "It examines only national economic structures",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Interactionism", statement: "Micro-level classroom processes." },
+              {
+                kind: "principle",
+                name: "Interactionism",
+                statement: "Micro-level classroom processes.",
+              },
             ],
-            steps: [{ reasoning: "Interactionists study everyday teacher-pupil interaction.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(a)** It focuses on classroom interactions, labels and interpretations",
+            steps: [
+              {
+                reasoning:
+                  "Interactionists study everyday teacher-pupil interaction.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(a)** It focuses on classroom interactions, labels and interpretations",
             commonErrors: ["Treating interactionism as a structural theory."],
           },
         },
@@ -836,20 +1121,43 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It assumes every student responds in exactly the same way" },
-              { id: "b", text: "It underplays wider structural inequalities such as class and the economy" },
+              {
+                id: "a",
+                text: "It assumes every student responds in exactly the same way",
+              },
+              {
+                id: "b",
+                text: "It underplays wider structural inequalities such as class and the economy",
+              },
               { id: "c", text: "It only applies to university students" },
-              { id: "d", text: "It denies that teachers can ever label students" },
+              {
+                id: "d",
+                text: "It denies that teachers can ever label students",
+              },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Interactionist limitation", statement: "Micro focus may neglect macro structures." },
+              {
+                kind: "principle",
+                name: "Interactionist limitation",
+                statement: "Micro focus may neglect macro structures.",
+              },
             ],
-            steps: [{ reasoning: "Labelling theory explains classroom processes but can miss wider social forces.", marks: 1, markCode: "AO2" }],
-            finalAnswer: "**(b)** It underplays wider structural inequalities such as class and the economy",
-            commonErrors: ["Confusing a limitation with the theory's main claim."],
+            steps: [
+              {
+                reasoning:
+                  "Labelling theory explains classroom processes but can miss wider social forces.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "**(b)** It underplays wider structural inequalities such as class and the economy",
+            commonErrors: [
+              "Confusing a limitation with the theory's main claim.",
+            ],
           },
         },
         {
@@ -860,10 +1168,18 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 124 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage calculation", statement: "62% of 200 = 0.62 x 200." },
+              {
+                kind: "principle",
+                name: "Percentage calculation",
+                statement: "62% of 200 = 0.62 x 200.",
+              },
             ],
             steps: [
-              { reasoning: "Convert 62% to a decimal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convert 62% to a decimal.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply 0.62 by 200.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "124",
@@ -878,14 +1194,28 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 7 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Mean difference", statement: "68 - 61 = 7." },
+              {
+                kind: "principle",
+                name: "Mean difference",
+                statement: "68 - 61 = 7.",
+              },
             ],
             steps: [
-              { reasoning: "Identify the two mean scores.", marks: 1, markCode: "AO1" },
-              { reasoning: "Subtract the smaller score from the larger.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Identify the two mean scores.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Subtract the smaller score from the larger.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "7",
-            commonErrors: ["Dividing by the number of pupils instead of subtracting the means."],
+            commonErrors: [
+              "Dividing by the number of pupils instead of subtracting the means.",
+            ],
           },
         },
         {
@@ -896,14 +1226,28 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 2 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Rate calculation", statement: "8 / 40 x 10 = 2." },
+              {
+                kind: "principle",
+                name: "Rate calculation",
+                statement: "8 / 40 x 10 = 2.",
+              },
             ],
             steps: [
-              { reasoning: "Find interactions per minute or scale the rate.", marks: 1, markCode: "AO1" },
-              { reasoning: "Convert the rate to per 10 minutes.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Find interactions per minute or scale the rate.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Convert the rate to per 10 minutes.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Reporting 0.2 without converting to a per-10-minute rate."],
+            commonErrors: [
+              "Reporting 0.2 without converting to a per-10-minute rate.",
+            ],
           },
         },
         {
@@ -914,14 +1258,28 @@ export const lesson41: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 15 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage formula", statement: "(45 / 300) x 100 = 15." },
+              {
+                kind: "principle",
+                name: "Percentage formula",
+                statement: "(45 / 300) x 100 = 15.",
+              },
             ],
             steps: [
-              { reasoning: "Divide the number reporting by the sample size.", marks: 1, markCode: "AO1" },
-              { reasoning: "Multiply by 100 to express it as a percentage.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Divide the number reporting by the sample size.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Multiply by 100 to express it as a percentage.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "15",
-            commonErrors: ["Leaving the answer as 0.15 instead of a percentage."],
+            commonErrors: [
+              "Leaving the answer as 0.15 instead of a percentage.",
+            ],
           },
         },
         {
@@ -929,14 +1287,25 @@ export const lesson41: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A class has 24 pupils. If 5 pupils are placed in the bottom set, what percentage of the class is in the bottom set?",
-          response: { type: "numeric", parts: [{ label: "a", answer: 20.8333, tolerance: 0.01 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "a", answer: 20.8333, tolerance: 0.01 }],
+          },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage formula", statement: "(5 / 24) x 100." },
+              {
+                kind: "principle",
+                name: "Percentage formula",
+                statement: "(5 / 24) x 100.",
+              },
             ],
             steps: [
               { reasoning: "Divide 5 by 24.", marks: 1, markCode: "AO1" },
-              { reasoning: "Multiply by 100 and round appropriately.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Multiply by 100 and round appropriately.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "20.8",
             commonErrors: ["Reporting 24 as the denominator incorrectly."],
@@ -950,15 +1319,41 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Conflict and interactionist comparison", statement: "Structural reproduction, gender, labels and micro processes." },
+              {
+                kind: "principle",
+                name: "Conflict and interactionist comparison",
+                statement:
+                  "Structural reproduction, gender, labels and micro processes.",
+              },
             ],
             steps: [
-              { reasoning: "Marxists explain inequality through correspondence and reproduction of class relations.", marks: 1, markCode: "AO1" },
-              { reasoning: "Feminists emphasise gender stereotypes and unequal subject pathways.", marks: 1, markCode: "AO1" },
-              { reasoning: "Interactionists focus on teacher labels, expectations and self-fulfilling prophecy.", marks: 1, markCode: "AO1" },
-              { reasoning: "A balanced comparison notes macro structures and micro classroom processes.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Marxists explain inequality through correspondence and reproduction of class relations.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Feminists emphasise gender stereotypes and unequal subject pathways.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Interactionists focus on teacher labels, expectations and self-fulfilling prophecy.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "A balanced comparison notes macro structures and micro classroom processes.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Marxists and feminists stress structural reproduction, while interactionists explain classroom-level labelling processes.",
+            finalAnswer:
+              "Marxists and feminists stress structural reproduction, while interactionists explain classroom-level labelling processes.",
             commonErrors: ["Treating the three theories as identical."],
           },
         },

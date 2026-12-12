@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson401: Lesson = {
   id: "edxbtechsc-u4-lesson-4-1",
@@ -40,10 +41,12 @@ export const lesson401: Lesson = {
           {
             heading: "The NHS",
             body: "Founded 1948, the NHS provides healthcare free at point of use funded by taxation and National Insurance. It's divided into: **primary care** (GPs, pharmacies, dentists, opticians — first contact), **secondary care** (hospitals, specialists), **tertiary care** (specialist centres), and **community care** (district nurses, health visitors).\n\nCurrent challenges: funding pressures, waiting lists, workforce shortages, health inequalities. Policy responses include the **NHS Long Term Plan** (2020) focusing on prevention, digital care and integrated care systems.",
+            figure: processFigure([{"title":"Founded 1948, the NHS provides heal…","icon":"arrow-right"},{"title":"It's divided into: primary care (GP…","icon":"flask"},{"title":"Current challenges: funding pressur…","icon":"check-circle"},{"title":"Policy responses include the NHS Lo…","icon":"book-open"}], { caption: "The NHS" }),
           },
           {
             heading: "Key legislation",
             body: "**NHS Act 2006/2012**: restructured NHS with commissioning and foundation trusts. **Health and Social Care Act 2012**: introduced Clinical Commissioning Groups and Monitor. **Care Act 2014**: reformed adult social care — wellbeing duty, personal budgets, safeguarding duties. **Mental Health Act 1983/2007**: compulsory detention for mental disorder.\n\n**Equality Act 2010** prohibits discrimination in services. **Data Protection Act 2018** protects personal information. **Human Rights Act 1998** guarantees rights including dignity, privacy, non-discrimination.",
+            figure: processFigure([{"title":"NHS Act 2006/2012: restructured NHS…","icon":"arrow-right"},{"title":"Health and Social Care Act 2012: in…","icon":"flask"},{"title":"Care Act 2014: reformed adult socia…","icon":"check-circle"},{"title":"Mental Health Act 1983/2007: compul…","icon":"book-open"},{"title":"Equality Act 2010 prohibits discrim…","icon":"leaf"}], { caption: "Key legislation" }),
           },
         ],
         keyFormulas: [
@@ -60,6 +63,7 @@ export const lesson401: Lesson = {
           problem: "How does the NHS Long Term Plan shift healthcare focus?",
           solution:
             "From reactive treatment to prevention and early intervention — shifting resources to community care, digital services and integrated care systems.",
+          figure: acctTable(["Key point"], [["From reactive treatment to prevention and early intervention — shifting resourc…"]], { caption: "How does the NHS Long Term Plan shift healthcare focus?" }),
         },
       },
       questions: [
@@ -276,10 +280,12 @@ export const lesson401: Lesson = {
           {
             heading: "Public health",
             body: "Public health works at population level to prevent disease and promote health — through vaccination programmes, health education, screening, environmental regulation (smoke-free laws, sugar tax), and health surveillance.\n\nThe **NHS Health Check** (40-74) screens for cardiovascular and diabetes risk. **Stop Smoking Services**, **Change4Life** and **NHS Health Apps** deliver targeted health promotion. Public health England became the **Office for Health Improvement and Disparities** (2021).",
+            figure: acctTable(["Key point"], [["Public health works at population level to prevent disease and promote health —…"],["The NHS Health Check (40-74) screens for cardiovascular and diabetes risk."],["Stop Smoking Services, Change4Life and NHS Health Apps deliver targeted health…"],["Public health England became the Office for Health Improvement and Disparities…"]], { caption: "Public health" }),
           },
           {
             heading: "Health promotion models",
             body: "Health promotion operates at three levels: **primary** (prevent disease — vaccination, healthy eating campaigns), **secondary** (early detection — screening, brief interventions), **tertiary** (manage established disease — rehabilitation, self-management).\n\n**Beattie's model** distinguishes individual lifestyle changes vs socio-environmental (legislative/regulatory) approaches — effective programmes combine both (e.g. smoking ban + cessation support). The **Ottawa Charter** (1986) set principles: build healthy public policy, create supportive environments, strengthen community action, develop personal skills, reorient health services.",
+            figure: processFigure([{"title":"Health promotion operates at three…","icon":"arrow-right"},{"title":"Beattie's model distinguishes indiv…","icon":"flask"},{"title":"smoking ban + cessation support).","icon":"check-circle"},{"title":"The Ottawa Charter (1986) set princ…","icon":"book-open"}], { caption: "Health promotion models" }),
           },
         ],
         keyFormulas: [
@@ -298,6 +304,7 @@ export const lesson401: Lesson = {
             "Classify: (a) smoking ban, (b) cancer screening, (c) cardiac rehab.",
           solution:
             "(a) primary prevention (environmental), (b) secondary (early detection), (c) tertiary (disease management).",
+          figure: acctTable(["Key point"], [["(a) primary prevention (environmental), (b) secondary (early detection), (c) te…"]], { caption: "Classify: (a) smoking ban, (b) cancer screening, (c) cardiac rehab." }),
         },
       },
       questions: [
@@ -495,6 +502,43 @@ export const lesson401: Lesson = {
             finalAnswer:
               "(a) environment constrains choice (b) planning/sugar tax (c) population approach more sustainable",
             commonErrors: ["Blaming individuals.", "No structural solutions."],
+          },
+        },
+        {
+          id: "edxbtechsc-u4-l1-public-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Health Policy and Legislation — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Materials, Light, Sound and Forces",
   description:
     "Everyday materials and their properties, choosing materials, light sources and shadows, sound vibrations, pushes, pulls and movement.",
-  lessons: [lesson111, lesson112, lesson113, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson111,
+    lesson112,
+    lesson113,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

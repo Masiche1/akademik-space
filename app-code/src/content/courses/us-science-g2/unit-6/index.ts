@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "sci2-u6",
   code: "6",
   title: "Weather and Seasons",
-  description: "Weather patterns, seasons, and how weather affects living things.",
+  description:
+    "Weather patterns, seasons, and how weather affects living things.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "myl3u3",
   code: "3",
   title: "Composing Texts",
-  description: "Plan and write articles, reviews and speeches with clear structure, appropriate register and persuasive or evaluative language.",
+  description:
+    "Plan and write articles, reviews and speeches with clear structure, appropriate register and persuasive or evaluative language.",
   lessons: [lesson31, lesson32, lesson33],
 };

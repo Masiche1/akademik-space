@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  phScaleFigure,
+  processFigure,
+  titrationApparatusFigure,
+  titrationCurveFigure,
+} from "../figures.ts";
 
 export const lesson113: Lesson = {
   id: "cial-c-u1-lesson-1-3",
@@ -14,7 +21,8 @@ export const lesson113: Lesson = {
     },
     {
       term: "Endpoint",
-      definition: "Point where indicator changes colour, showing reaction completion.",
+      definition:
+        "Point where indicator changes colour, showing reaction completion.",
     },
     {
       term: "Equivalence point",
@@ -39,19 +47,38 @@ export const lesson113: Lesson = {
     {
       id: "cial-c-u1-titrations",
       title: "Titration calculations",
-      skill: "Calculate unknown concentrations and amounts from titration data.",
+      skill:
+        "Calculate unknown concentrations and amounts from titration data.",
       lesson: {
         sections: [
           {
             heading: "The calculation",
+            figure: titrationApparatusFigure({
+              caption:
+                "Standard solution in the burette; analyte + indicator in the flask.",
+            }),
             body: "At the endpoint, moles of acid $=$ moles of base (for 1:1 reactions). Use $n=cV$ for each solution with $V$ in dm$^3$. For non-1:1 reactions use the mole ratio from the equation.",
           },
           {
             heading: "Acid–base titrations",
+            figure: titrationCurveFigure({
+              startPH: 13,
+              endPH: 1,
+              eqPH: 7,
+              eqV: 25,
+              maxV: 40,
+              xLabel: "volume of acid added / cm³",
+              caption:
+                "For $H_2SO_4 + 2NaOH$ the mole ratio is 1:2 — check the balanced equation before assuming 1:1.",
+            }),
             body: "For $HCl + NaOH \\to NaCl + H_2O$ the ratio is 1:1. For $H_2SO_4 + 2NaOH \\to Na_2SO_4 + 2H_2O$ it is 1:2 — check the balanced equation before assuming 1:1.",
           },
           {
             heading: "Indicators",
+            figure: phScaleFigure({
+              caption:
+                "Pick an indicator whose colour change sits near the equivalence-point pH.",
+            }),
             body: "Choose an indicator whose colour change occurs near the pH at the equivalence point: methyl orange or phenolphthalein for strong acid–strong base; phenolphthalein for weak acid–strong base.",
           },
         ],
@@ -69,6 +96,17 @@ export const lesson113: Lesson = {
         workedExample: {
           problem:
             "$25.0$ cm$^3$ of $NaOH$ needs $20.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ $HCl$ for neutralisation. Find $c(NaOH)$.",
+          figure: acctTable(
+            ["Solution", "$c$ / mol dm⁻³", "$V$ / cm³", "$n$ / mol"],
+            [
+              ["$HCl$", "0.100", "20.0", "$0.100 \\times 0.0200 = 0.00200$"],
+              ["$NaOH$", "?", "25.0", "same (1:1)"],
+            ],
+            {
+              caption:
+                "1:1 reaction, so $c(NaOH) = \\frac{c_{HCl}V_{HCl}}{V_{NaOH}}$.",
+            },
+          ),
           solution:
             "1:1 ratio: $c(NaOH)=\\frac{0.100 \\times 20.0}{25.0}=0.080$ mol dm$^{-3}$.",
         },
@@ -94,7 +132,8 @@ export const lesson113: Lesson = {
               {
                 kind: "definition",
                 name: "Endpoint",
-                statement: "Indicator colour change approximates the equivalence point.",
+                statement:
+                  "Indicator colour change approximates the equivalence point.",
               },
             ],
             steps: [
@@ -121,8 +160,7 @@ export const lesson113: Lesson = {
               {
                 kind: "law",
                 name: "Mole ratio in titration",
-                statement:
-                  "$n(NaOH)=2n(H_2SO_4)$ from the balanced equation.",
+                statement: "$n(NaOH)=2n(H_2SO_4)$ from the balanced equation.",
               },
             ],
             steps: [
@@ -133,7 +171,8 @@ export const lesson113: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Ratio 2:1 $\\Rightarrow n(H_2SO_4)=\\frac{0.0030}{2}$.",
+                reasoning:
+                  "Ratio 2:1 $\\Rightarrow n(H_2SO_4)=\\frac{0.0030}{2}$.",
                 working: "\\frac{0.0030}{2}",
                 marks: 1,
                 markCode: "M",
@@ -154,7 +193,10 @@ export const lesson113: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "$25.0$ cm$^3$ of a $NaOH$ solution is titrated with $0.200$ mol dm$^{-3}$ $HCl$; $18.5$ cm$^3$ is required. Calculate the concentration of $NaOH$.",
-          response: { type: "numeric", parts: [{ label: "c(NaOH)", answer: 0.148, unit: "mol dm-3" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "c(NaOH)", answer: 0.148, unit: "mol dm-3" }],
+          },
           markscheme: {
             principles: [
               {
@@ -201,17 +243,20 @@ export const lesson113: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "State what is measured in a titration and the role of the indicator.",
+              prompt:
+                "State what is measured in a titration and the role of the indicator.",
               marks: 2,
             },
             {
               label: "b",
-              prompt: "$20.0$ cm$^3$ of $HCl$ is neutralised by $15.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ $NaOH$. Find $c(HCl)$.",
+              prompt:
+                "$20.0$ cm$^3$ of $HCl$ is neutralised by $15.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ $NaOH$. Find $c(HCl)$.",
               marks: 3,
             },
             {
               label: "c",
-              prompt: "A $2.50$ g sample of impure $NaOH$ is dissolved and made up to $250$ cm$^3$. $25.0$ cm$^3$ of this needs $30.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ $HCl$. Find the percentage purity of the sample ($M(NaOH)=40$).",
+              prompt:
+                "A $2.50$ g sample of impure $NaOH$ is dissolved and made up to $250$ cm$^3$. $25.0$ cm$^3$ of this needs $30.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ $HCl$. Find the percentage purity of the sample ($M(NaOH)=40$).",
               marks: 4,
             },
           ],
@@ -228,14 +273,16 @@ export const lesson113: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Volume of titrant delivered from burette until reaction complete.",
+                reasoning:
+                  "Volume of titrant delivered from burette until reaction complete.",
                 working: "\\text{titre}",
                 marks: 1,
                 markCode: "B",
               },
               {
                 part: "a",
-                reasoning: "Indicator signals the endpoint (equivalence point).",
+                reasoning:
+                  "Indicator signals the endpoint (equivalence point).",
                 working: "\\text{endpoint signal}",
                 marks: 1,
                 markCode: "B",
@@ -263,14 +310,16 @@ export const lesson113: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$n(HCl)=0.100 \\times 0.0300=0.00300$ mol in $25$ cm$^3$ aliquot.",
+                reasoning:
+                  "$n(HCl)=0.100 \\times 0.0300=0.00300$ mol in $25$ cm$^3$ aliquot.",
                 working: "0.00300",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "c",
-                reasoning: "Total $n(NaOH)$ in $250$ cm$^3$ $=0.00300 \\times 10=0.0300$ mol.",
+                reasoning:
+                  "Total $n(NaOH)$ in $250$ cm$^3$ $=0.00300 \\times 10=0.0300$ mol.",
                 working: "0.00300 \\times 10",
                 marks: 1,
                 markCode: "M",
@@ -303,14 +352,29 @@ export const lesson113: Lesson = {
             choices: [
               { id: "a", text: "The point where the burette is empty" },
               { id: "b", text: "The point where pH is always 7" },
-              { id: "c", text: "The point where moles of reactants exactly match the equation ratio" },
+              {
+                id: "c",
+                text: "The point where moles of reactants exactly match the equation ratio",
+              },
               { id: "d", text: "The first colour change of the indicator" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Equivalence point", statement: "Stoichiometric amounts have reacted." }],
-            steps: [{ reasoning: "Equivalence means the mole ratio has been reached.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Equivalence point",
+                statement: "Stoichiometric amounts have reacted.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Equivalence means the mole ratio has been reached.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Stoichiometric amounts react.",
           },
         },
@@ -319,12 +383,31 @@ export const lesson113: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "$20.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ HCl neutralises $25.0$ cm$^3$ of NaOH. Calculate the concentration of NaOH.",
-          response: { type: "numeric", parts: [{ label: "c(NaOH)", answer: 0.08, unit: "mol dm-3" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "c(NaOH)", answer: 0.08, unit: "mol dm-3" }],
+          },
           markscheme: {
-            principles: [{ kind: "formula", name: "Titration", statement: "1:1 reaction: c1V1 = c2V2." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Titration",
+                statement: "1:1 reaction: c1V1 = c2V2.",
+              },
+            ],
             steps: [
-              { reasoning: "n(HCl)=0.100*0.0200=0.00200 mol.", working: "0.100*0.0200=0.00200", marks: 1, markCode: "M" },
-              { reasoning: "1:1 ratio gives n(NaOH)=0.00200 mol in 0.0250 dm3.", working: "0.00200/0.0250", marks: 1, markCode: "M" },
+              {
+                reasoning: "n(HCl)=0.100*0.0200=0.00200 mol.",
+                working: "0.100*0.0200=0.00200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "1:1 ratio gives n(NaOH)=0.00200 mol in 0.0250 dm3.",
+                working: "0.00200/0.0250",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "c(NaOH)=0.080 mol dm-3.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$0.080$ mol dm$^{-3}$",
@@ -346,8 +429,12 @@ export const lesson113: Lesson = {
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "formula", name: "Units", statement: "c is per dm3." }],
-            steps: [{ reasoning: "n=cV requires V in dm3.", marks: 1, markCode: "A" }],
+            principles: [
+              { kind: "formula", name: "Units", statement: "c is per dm3." },
+            ],
+            steps: [
+              { reasoning: "n=cV requires V in dm3.", marks: 1, markCode: "A" },
+            ],
             finalAnswer: "dm$^3$",
           },
         },
@@ -356,14 +443,43 @@ export const lesson113: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "$20.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ H2SO4 neutralises $20.0$ cm$^3$ of NaOH. For $H_2SO_4 + 2NaOH \\rightarrow Na_2SO_4 + 2H_2O$, calculate the concentration of the NaOH solution.",
-          response: { type: "numeric", parts: [{ label: "c(NaOH)", answer: 0.2, unit: "mol dm-3" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "c(NaOH)", answer: 0.2, unit: "mol dm-3" }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "Mole ratio", statement: "1 mol H2SO4 reacts with 2 mol NaOH." }],
+            principles: [
+              {
+                kind: "law",
+                name: "Mole ratio",
+                statement: "1 mol H2SO4 reacts with 2 mol NaOH.",
+              },
+            ],
             steps: [
-              { reasoning: "n(H2SO4)=0.100*0.0200=0.00200 mol.", working: "0.00200", marks: 1, markCode: "M" },
-              { reasoning: "n(NaOH)=2*0.00200=0.00400 mol.", working: "0.00400", marks: 1, markCode: "M" },
-              { reasoning: "V(NaOH)=20.0 cm3=0.0200 dm3.", working: "0.0200", marks: 1, markCode: "M" },
-              { reasoning: "c=0.00400/0.0200=0.200 mol dm-3.", working: "0.200", marks: 1, markCode: "A" },
+              {
+                reasoning: "n(H2SO4)=0.100*0.0200=0.00200 mol.",
+                working: "0.00200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "n(NaOH)=2*0.00200=0.00400 mol.",
+                working: "0.00400",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "V(NaOH)=20.0 cm3=0.0200 dm3.",
+                working: "0.0200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "c=0.00400/0.0200=0.200 mol dm-3.",
+                working: "0.200",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$0.200$ mol dm$^{-3}$",
             commonErrors: ["Assuming a 1:1 ratio."],
@@ -385,8 +501,21 @@ export const lesson113: Lesson = {
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "convention", name: "Indicator choice", statement: "Choose a change near the equivalence point pH." }],
-            steps: [{ reasoning: "The equivalence point is alkaline, so phenolphthalein is appropriate.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Indicator choice",
+                statement: "Choose a change near the equivalence point pH.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The equivalence point is alkaline, so phenolphthalein is appropriate.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Phenolphthalein",
           },
         },
@@ -406,8 +535,21 @@ export const lesson113: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "method", name: "Titration technique", statement: "Accuracy depends on procedure." }],
-            steps: [{ reasoning: "Concordant titres show the procedure is precise and repeatable.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "method",
+                name: "Titration technique",
+                statement: "Accuracy depends on procedure.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Concordant titres show the procedure is precise and repeatable.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Concordant titres.",
           },
         },
@@ -416,13 +558,53 @@ export const lesson113: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "$25.0$ cm$^3$ of a NaOH solution is diluted from a $250$ cm$^3$ flask. The aliquot needs $20.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ HCl. Find the concentration of the original NaOH solution.",
-          response: { type: "numeric", parts: [{ label: "original c", answer: 0.8, unit: "mol dm-3" }] },
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["stock flask volume", "$250$ cm³"],
+              ["aliquot titrated", "$25.0$ cm³"],
+              ["titre of $0.100$ mol dm⁻³ HCl", "$20.0$ cm³"],
+            ],
+            {
+              caption:
+                "The aliquot concentration must be multiplied by the dilution factor $\\frac{250}{25.0}=10$.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [{ label: "original c", answer: 0.8, unit: "mol dm-3" }],
+          },
           markscheme: {
-            principles: [{ kind: "formula", name: "Titration and dilution", statement: "Calculate aliquot concentration then multiply by dilution factor." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Titration and dilution",
+                statement:
+                  "Calculate aliquot concentration then multiply by dilution factor.",
+              },
+            ],
             steps: [
-              { reasoning: "n(HCl)=0.100*0.0200=0.00200 mol; n(NaOH in aliquot)=0.00200 mol.", working: "0.00200", marks: 1, markCode: "M" },
-              { reasoning: "Aliquot concentration=0.00200/0.0250=0.080 mol dm-3.", working: "0.080", marks: 1, markCode: "M" },
-              { reasoning: "Original flask concentration is 10 times larger: 0.80 mol dm-3.", working: "0.80", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "n(HCl)=0.100*0.0200=0.00200 mol; n(NaOH in aliquot)=0.00200 mol.",
+                working: "0.00200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Aliquot concentration=0.00200/0.0250=0.080 mol dm-3.",
+                working: "0.080",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Original flask concentration is 10 times larger: 0.80 mol dm-3.",
+                working: "0.80",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$0.80$ mol dm$^{-3}$",
           },
@@ -432,13 +614,37 @@ export const lesson113: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "For $2HCl + CaCO_3 \\rightarrow CaCl_2 + H_2O + CO_2$, $25.0$ cm$^3$ of $0.20$ mol dm$^{-3}$ HCl reacts with excess CaCO3. Calculate the moles of CaCO3 reacted.",
-          response: { type: "numeric", parts: [{ label: "n(CaCO3)", answer: 0.0025, unit: "mol" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "n(CaCO3)", answer: 0.0025, unit: "mol" }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "Mole ratio", statement: "2 mol HCl react with 1 mol CaCO3." }],
+            principles: [
+              {
+                kind: "law",
+                name: "Mole ratio",
+                statement: "2 mol HCl react with 1 mol CaCO3.",
+              },
+            ],
             steps: [
-              { reasoning: "n(HCl)=0.20*0.0250=0.0050 mol.", working: "0.20*0.0250=0.0050", marks: 1, markCode: "M" },
-              { reasoning: "Ratio HCl:CaCO3=2:1.", working: "2:1", marks: 1, markCode: "M" },
-              { reasoning: "n(CaCO3)=0.0050/2=0.0025 mol.", working: "0.0025", marks: 1, markCode: "M" },
+              {
+                reasoning: "n(HCl)=0.20*0.0250=0.0050 mol.",
+                working: "0.20*0.0250=0.0050",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Ratio HCl:CaCO3=2:1.",
+                working: "2:1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "n(CaCO3)=0.0050/2=0.0025 mol.",
+                working: "0.0025",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Answer 0.0025 mol.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$0.0025$ mol",
@@ -461,8 +667,20 @@ export const lesson113: Lesson = {
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "law", name: "Coefficients", statement: "Coefficients give mole ratio." }],
-            steps: [{ reasoning: "1 mol H2SO4 reacts with 2 mol NaOH.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "law",
+                name: "Coefficients",
+                statement: "Coefficients give mole ratio.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "1 mol H2SO4 reacts with 2 mol NaOH.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$1:2$",
           },
         },
@@ -471,12 +689,32 @@ export const lesson113: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "What volume of $0.050$ mol dm$^{-3}$ NaOH is needed to neutralise $25.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ HCl?",
-          response: { type: "numeric", parts: [{ label: "V(NaOH)", answer: 50, unit: "cm3" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "V(NaOH)", answer: 50, unit: "cm3" }],
+          },
           markscheme: {
-            principles: [{ kind: "formula", name: "Titration", statement: "1:1 ratio, c1V1=c2V2." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Titration",
+                statement: "1:1 ratio, c1V1=c2V2.",
+              },
+            ],
             steps: [
-              { reasoning: "n(HCl)=0.100*0.0250=0.00250 mol, so n(NaOH)=0.00250 mol.", working: "0.00250", marks: 1, markCode: "M" },
-              { reasoning: "V(NaOH)=0.00250/0.050=0.050 dm3 = 50 cm3.", working: "50", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "n(HCl)=0.100*0.0250=0.00250 mol, so n(NaOH)=0.00250 mol.",
+                working: "0.00250",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "V(NaOH)=0.00250/0.050=0.050 dm3 = 50 cm3.",
+                working: "50",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$50$ cm$^3$",
           },
@@ -492,13 +730,29 @@ export const lesson113: Lesson = {
               { id: "a", text: "Read the meniscus from above the burette" },
               { id: "b", text: "Add all the titrant quickly in one go" },
               { id: "c", text: "Use a different indicator for every titre" },
-              { id: "d", text: "Use concordant titres and read the burette at eye level" },
+              {
+                id: "d",
+                text: "Use concordant titres and read the burette at eye level",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "method", name: "Experimental accuracy", statement: "Careful technique improves precision." }],
-            steps: [{ reasoning: "Concordant titres and eye-level reading reduce random and systematic error.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "method",
+                name: "Experimental accuracy",
+                statement: "Careful technique improves precision.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Concordant titres and eye-level reading reduce random and systematic error.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Concordant titres and careful reading.",
           },
         },
@@ -508,22 +762,88 @@ export const lesson113: Lesson = {
           totalMarks: 8,
           stem: "Titration problem.",
           parts: [
-            { label: "a", prompt: "For $H_2SO_4 + 2NaOH \\rightarrow Na_2SO_4 + 2H_2O$, state the mole ratio of acid to base.", marks: 1 },
-            { label: "b", prompt: "$25.0$ cm$^3$ of NaOH needs $18.0$ cm$^3$ of $0.200$ mol dm$^{-3}$ H2SO4. Calculate the concentration of NaOH.", marks: 4 },
-            { label: "c", prompt: "Explain why the endpoint may not equal the exact equivalence point.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "For $H_2SO_4 + 2NaOH \\rightarrow Na_2SO_4 + 2H_2O$, state the mole ratio of acid to base.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "$25.0$ cm$^3$ of NaOH needs $18.0$ cm$^3$ of $0.200$ mol dm$^{-3}$ H2SO4. Calculate the concentration of NaOH.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why the endpoint may not equal the exact equivalence point.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "formula", name: "Titration", statement: "Use mole ratio and indicator approximation." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Titration",
+                statement: "Use mole ratio and indicator approximation.",
+              },
+            ],
             steps: [
-              { part: "a", reasoning: "Ratio H2SO4:NaOH = 1:2.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "n(H2SO4)=0.200*0.0180=0.00360 mol.", working: "0.00360", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "n(NaOH)=2*0.00360=0.00720 mol.", working: "0.00720", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "c(NaOH)=0.00720/0.0250.", working: "0.00720/0.0250", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "c=0.288 mol dm-3.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "The indicator changes colour over a pH range, not at one exact pH.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The colour change may occur slightly before or after the true equivalence point.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "This gives a small systematic error in the titre.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Ratio H2SO4:NaOH = 1:2.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "n(H2SO4)=0.200*0.0180=0.00360 mol.",
+                working: "0.00360",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "n(NaOH)=2*0.00360=0.00720 mol.",
+                working: "0.00720",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "c(NaOH)=0.00720/0.0250.",
+                working: "0.00720/0.0250",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "c=0.288 mol dm-3.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The indicator changes colour over a pH range, not at one exact pH.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The colour change may occur slightly before or after the true equivalence point.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "This gives a small systematic error in the titre.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 1:2 (b) 0.288 mol dm-3 (c) indicator range",
           },
@@ -538,22 +858,68 @@ export const lesson113: Lesson = {
         sections: [
           {
             heading: "Percentage purity",
+            figure: acctTable(
+              ["Quantity", "Value"],
+              [
+                ["mass of sample", "$5.00$ g"],
+                ["mass of pure substance", "$4.00$ g"],
+                ["% purity", "$\\frac{4.00}{5.00}\\times100 = 80$"],
+              ],
+              {
+                caption:
+                  "Purity compares the pure mass with the total sample mass.",
+              },
+            ),
             body: "Purity compares the actual amount of pure substance to the total sample. From titration data: find moles of pure substance, multiply by $M_r$ for mass, divide by sample mass, $\\times 100$.",
           },
           {
             heading: "Water of crystallisation",
+            figure: processFigure(
+              [
+                {
+                  title: "CuSO₄·5H₂O",
+                  subtitle: "hydrated salt",
+                  icon: "flask",
+                },
+                { title: "heat", subtitle: "drive off water", icon: "atom" },
+                {
+                  title: "CuSO₄ + 5H₂O",
+                  subtitle: "anhydrous + water",
+                  icon: "flask-conical",
+                },
+              ],
+              {
+                caption:
+                  "Mass loss on heating $=$ water of crystallisation; mole ratio gives $x$.",
+              },
+            ),
             body: "Hydrated salts contain water: $CuSO_4 \\cdot 5H_2O$. Heating drives off water; the mass loss gives the water content. Formula: $\\frac{\\text{mass anhydrous}}{M_r(\\text{anhydrous})}$ gives moles of salt, $\\frac{\\text{mass water}}{18}$ gives moles of water — ratio gives $x$ in $\\cdot xH_2O$.",
           },
           {
             heading: "Percentage composition",
+            figure: acctTable(
+              [
+                "Element",
+                "Mass in formula / g",
+                "$M_r$ / g mol⁻¹",
+                "% by mass",
+              ],
+              [
+                ["N", "14", "17", "$\\frac{14}{17}\\times100 = 82.4$"],
+                ["H", "3", "17", "$17.6$"],
+              ],
+              {
+                caption:
+                  "Percentage composition of $NH_3$ — element mass in one mole divided by $M_r$.",
+              },
+            ),
             body: "For any compound: $\\%\\text{element}=\\frac{\\text{total mass of element in formula}}{M_r}\\times100$. Used to check formulae and analyse mixtures.",
           },
         ],
         keyFormulas: [
           {
             name: "Purity",
-            statement:
-              "$\\dfrac{m_{pure}}{m_{sample}} \\times 100\\%$",
+            statement: "$\\dfrac{m_{pure}}{m_{sample}} \\times 100\\%$",
           },
           {
             name: "Hydrate water",
@@ -564,6 +930,17 @@ export const lesson113: Lesson = {
         workedExample: {
           problem:
             "On heating, $3.99$ g of $CuSO_4 \\cdot 5H_2O$ leaves $2.55$ g anhydrous $CuSO_4$ ($M_r$: 250 and 160). Find $x$ if the formula is $CuSO_4 \\cdot xH_2O$.",
+          figure: acctTable(
+            ["Quantity", "Mass / g", "$M_r$", "Amount / mol"],
+            [
+              ["water lost", "1.44", "18", "0.080"],
+              ["anhydrous $CuSO_4$", "2.55", "160", "0.0159"],
+              ["$x = \\frac{n(H_2O)}{n(CuSO_4)}$", "—", "—", "5.03 ≈ 5"],
+            ],
+            {
+              caption: "Hydrate analysis: water mass $= 3.99 - 2.55 = 1.44$ g.",
+            },
+          ),
           solution:
             "Water mass $=1.44$ g $\\to n=0.080$ mol. $n(CuSO_4)=2.55/160=0.0159$ mol. $x=0.080/0.0159=5.03 \\approx 5$.",
         },
@@ -578,7 +955,10 @@ export const lesson113: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Percentage of water in the sample" },
-              { id: "b", text: "Mass of pure substance as a percentage of sample mass" },
+              {
+                id: "b",
+                text: "Mass of pure substance as a percentage of sample mass",
+              },
               { id: "c", text: "Purity of the solvent" },
               { id: "d", text: "Percentage of product formed" },
             ],
@@ -653,13 +1033,13 @@ export const lesson113: Lesson = {
               {
                 kind: "law",
                 name: "Hydrate analysis",
-                statement:
-                  "Moles of water / moles of anhydrous salt $=x$.",
+                statement: "Moles of water / moles of anhydrous salt $=x$.",
               },
             ],
             steps: [
               {
-                reasoning: "Water mass $=10.0-6.40=3.60$ g; $n(H_2O)=3.60/18=0.20$.",
+                reasoning:
+                  "Water mass $=10.0-6.40=3.60$ g; $n(H_2O)=3.60/18=0.20$.",
                 working: "\\frac{3.60}{18}=0.20",
                 marks: 1,
                 markCode: "M",
@@ -684,7 +1064,9 @@ export const lesson113: Lesson = {
               },
             ],
             finalAnswer: "$x=5$",
-            commonErrors: ["Using total mass instead of water mass for $n(H_2O)$."],
+            commonErrors: [
+              "Using total mass instead of water mass for $n(H_2O)$.",
+            ],
           },
         },
         {
@@ -695,17 +1077,20 @@ export const lesson113: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Explain how water of crystallisation affects the molar mass of a hydrated salt.",
+              prompt:
+                "Explain how water of crystallisation affects the molar mass of a hydrated salt.",
               marks: 2,
             },
             {
               label: "b",
-              prompt: "A hydrate loses $3.60$ g water on heating, leaving $6.40$ g anhydrous salt ($M_r=160$). Find $x$ in $salt \\cdot xH_2O$.",
+              prompt:
+                "A hydrate loses $3.60$ g water on heating, leaving $6.40$ g anhydrous salt ($M_r=160$). Find $x$ in $salt \\cdot xH_2O$.",
               marks: 4,
             },
             {
               label: "c",
-              prompt: "Calculate the percentage of water in the original hydrate.",
+              prompt:
+                "Calculate the percentage of water in the original hydrate.",
               marks: 3,
             },
           ],
@@ -722,7 +1107,8 @@ export const lesson113: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "$M_r$ of hydrate includes $x \\times 18$ for the water.",
+                reasoning:
+                  "$M_r$ of hydrate includes $x \\times 18$ for the water.",
                 working: "M_r + 18x",
                 marks: 1,
                 markCode: "B",
@@ -802,8 +1188,16 @@ export const lesson113: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "formula", name: "Purity", statement: "pure mass/sample mass * 100." }],
-            steps: [{ reasoning: "(8.0/10.0)*100 = 80%.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Purity",
+                statement: "pure mass/sample mass * 100.",
+              },
+            ],
+            steps: [
+              { reasoning: "(8.0/10.0)*100 = 80%.", marks: 1, markCode: "A" },
+            ],
             finalAnswer: "$80$%",
           },
         },
@@ -812,11 +1206,25 @@ export const lesson113: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A $4.00$ g impure sample contains $3.20$ g of pure NaOH. Calculate the percentage purity.",
-          response: { type: "numeric", parts: [{ label: "% purity", answer: 80 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "% purity", answer: 80 }],
+          },
           markscheme: {
-            principles: [{ kind: "formula", name: "Purity", statement: "m_pure/m_sample * 100." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Purity",
+                statement: "m_pure/m_sample * 100.",
+              },
+            ],
             steps: [
-              { reasoning: "% purity = (3.20/4.00)*100.", working: "3.20/4.00*100", marks: 1, markCode: "M" },
+              {
+                reasoning: "% purity = (3.20/4.00)*100.",
+                working: "3.20/4.00*100",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "% purity = 80%.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$80$%",
@@ -838,8 +1246,21 @@ export const lesson113: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Water of crystallisation", statement: "Water molecules in the lattice." }],
-            steps: [{ reasoning: "Hydrated salts contain water within the crystal structure.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Water of crystallisation",
+                statement: "Water molecules in the lattice.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Hydrated salts contain water within the crystal structure.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Water in the crystal lattice",
           },
         },
@@ -850,15 +1271,38 @@ export const lesson113: Lesson = {
           stem: "A $10.0$ g hydrate loses $1.80$ g water on heating, leaving $8.20$ g anhydrous salt with $M_r=82$. Find $x$ in $salt \\cdot xH_2O$.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "law", name: "Hydrate analysis", statement: "n(H2O)/n(salt) = x." }],
+            principles: [
+              {
+                kind: "law",
+                name: "Hydrate analysis",
+                statement: "n(H2O)/n(salt) = x.",
+              },
+            ],
             steps: [
-              { reasoning: "n(H2O)=1.80/18=0.100 mol.", working: "1.80/18=0.100", marks: 1, markCode: "M" },
-              { reasoning: "n(salt)=8.20/82=0.100 mol.", working: "8.20/82=0.100", marks: 1, markCode: "M" },
-              { reasoning: "x=0.100/0.100=1.", working: "1", marks: 1, markCode: "M" },
+              {
+                reasoning: "n(H2O)=1.80/18=0.100 mol.",
+                working: "1.80/18=0.100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "n(salt)=8.20/82=0.100 mol.",
+                working: "8.20/82=0.100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "x=0.100/0.100=1.",
+                working: "1",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Formula is salt·H2O.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$x=1$",
-            commonErrors: ["Using the original 10.0 g instead of the water mass."],
+            commonErrors: [
+              "Using the original 10.0 g instead of the water mass.",
+            ],
           },
         },
         {
@@ -877,8 +1321,20 @@ export const lesson113: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "convention", name: "Hydrate notation", statement: "Dot shows water of crystallisation." }],
-            steps: [{ reasoning: "Pentahydrate contains five waters.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Hydrate notation",
+                statement: "Dot shows water of crystallisation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Pentahydrate contains five waters.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$CuSO_4 \\cdot 5H_2O$",
           },
         },
@@ -887,13 +1343,37 @@ export const lesson113: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "Calculate the percentage of oxygen by mass in $CO_2$ ($A_r$: C=12, O=16).",
-          response: { type: "numeric", parts: [{ label: "% O", answer: 72.7, unit: "%" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "% O", answer: 72.7, unit: "%" }],
+          },
           markscheme: {
-            principles: [{ kind: "formula", name: "Percentage composition", statement: "element mass/Mr * 100." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Percentage composition",
+                statement: "element mass/Mr * 100.",
+              },
+            ],
             steps: [
-              { reasoning: "M(CO2)=12+2*16=44.", working: "44", marks: 1, markCode: "M" },
-              { reasoning: "Oxygen mass=2*16=32.", working: "32", marks: 1, markCode: "M" },
-              { reasoning: "%O=(32/44)*100=72.7%.", working: "72.7", marks: 1, markCode: "A" },
+              {
+                reasoning: "M(CO2)=12+2*16=44.",
+                working: "44",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Oxygen mass=2*16=32.",
+                working: "32",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "%O=(32/44)*100=72.7%.",
+                working: "72.7",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$72.7$%",
           },
@@ -903,12 +1383,31 @@ export const lesson113: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Calculate the percentage of nitrogen by mass in $NH_3$ ($A_r$: N=14, H=1).",
-          response: { type: "numeric", parts: [{ label: "% N", answer: 82.4 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "% N", answer: 82.4 }],
+          },
           markscheme: {
-            principles: [{ kind: "formula", name: "Composition", statement: "element mass/Mr*100." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Composition",
+                statement: "element mass/Mr*100.",
+              },
+            ],
             steps: [
-              { reasoning: "M(NH3)=14+3=17; N mass=14.", working: "17 and 14", marks: 1, markCode: "M" },
-              { reasoning: "%N=(14/17)*100=82.4%.", working: "82.4", marks: 1, markCode: "A" },
+              {
+                reasoning: "M(NH3)=14+3=17; N mass=14.",
+                working: "17 and 14",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "%N=(14/17)*100=82.4%.",
+                working: "82.4",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$82.4$%",
           },
@@ -920,15 +1419,42 @@ export const lesson113: Lesson = {
           stem: "A $10.0$ g hydrate loses $4.50$ g water on heating, leaving $5.50$ g anhydrous salt with $M_r=110$. Find $x$ in $salt \\cdot xH_2O$.",
           response: { type: "numeric", parts: [{ label: "x", answer: 5 }] },
           markscheme: {
-            principles: [{ kind: "law", name: "Hydrate analysis", statement: "n(H2O)/n(salt) = x." }],
+            principles: [
+              {
+                kind: "law",
+                name: "Hydrate analysis",
+                statement: "n(H2O)/n(salt) = x.",
+              },
+            ],
             steps: [
-              { reasoning: "n(H2O)=4.50/18=0.250 mol.", working: "4.50/18=0.250", marks: 1, markCode: "M" },
-              { reasoning: "n(salt)=5.50/110=0.0500 mol.", working: "5.50/110=0.0500", marks: 1, markCode: "M" },
-              { reasoning: "x=0.250/0.0500=5.", working: "0.250/0.0500=5", marks: 1, markCode: "M" },
-              { reasoning: "The hydrate is salt·5H2O.", marks: 1, markCode: "A" },
+              {
+                reasoning: "n(H2O)=4.50/18=0.250 mol.",
+                working: "4.50/18=0.250",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "n(salt)=5.50/110=0.0500 mol.",
+                working: "5.50/110=0.0500",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "x=0.250/0.0500=5.",
+                working: "0.250/0.0500=5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The hydrate is salt·5H2O.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$x=5$",
-            commonErrors: ["Using the original hydrate mass instead of the anhydrous mass."],
+            commonErrors: [
+              "Using the original hydrate mass instead of the anhydrous mass.",
+            ],
           },
         },
         {
@@ -940,15 +1466,30 @@ export const lesson113: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A salt that is always white" },
-              { id: "b", text: "A salt containing no water of crystallisation" },
+              {
+                id: "b",
+                text: "A salt containing no water of crystallisation",
+              },
               { id: "c", text: "A salt made without water" },
               { id: "d", text: "A salt that dissolves easily" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Anhydrous", statement: "No water of crystallisation." }],
-            steps: [{ reasoning: "Anhydrous means water-free hydrate form.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Anhydrous",
+                statement: "No water of crystallisation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Anhydrous means water-free hydrate form.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "No water of crystallisation.",
           },
         },
@@ -957,13 +1498,51 @@ export const lesson113: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A $2.00$ g sample of impure NaOH is dissolved to $250$ cm$^3$. A $25.0$ cm$^3$ aliquot needs $20.0$ cm$^3$ of $0.100$ mol dm$^{-3}$ HCl. Find the percentage purity ($M(NaOH)=40$).",
-          response: { type: "numeric", parts: [{ label: "% purity", answer: 40, unit: "%" }] },
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["mass of impure sample", "$2.00$ g"],
+              ["solution made up to", "$250$ cm³"],
+              ["aliquot titrated", "$25.0$ cm³"],
+              ["titre of $0.100$ mol dm⁻³ HCl", "$20.0$ cm³"],
+            ],
+            {
+              caption:
+                "Multiply the aliquot result by $\\frac{250}{25.0} = 10$ for the whole flask.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [{ label: "% purity", answer: 40, unit: "%" }],
+          },
           markscheme: {
-            principles: [{ kind: "formula", name: "Titration purity", statement: "Find pure mass then divide by sample mass." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Titration purity",
+                statement: "Find pure mass then divide by sample mass.",
+              },
+            ],
             steps: [
-              { reasoning: "n(HCl)=0.100*0.0200=0.00200 mol in aliquot; total n(NaOH)=0.0200 mol.", working: "0.0200", marks: 1, markCode: "M" },
-              { reasoning: "Pure mass=0.0200*40=0.80 g.", working: "0.80", marks: 1, markCode: "M" },
-              { reasoning: "% purity=(0.80/2.00)*100=40%.", working: "40", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "n(HCl)=0.100*0.0200=0.00200 mol in aliquot; total n(NaOH)=0.0200 mol.",
+                working: "0.0200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Pure mass=0.0200*40=0.80 g.",
+                working: "0.80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "% purity=(0.80/2.00)*100=40%.",
+                working: "40",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$40$%",
           },
@@ -984,10 +1563,26 @@ export const lesson113: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "formula", name: "Empirical to molecular", statement: "Molecular = empirical * n." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Empirical to molecular",
+                statement: "Molecular = empirical * n.",
+              },
+            ],
             steps: [
-              { reasoning: "Empirical Mr=30 and 180/30=6, so molecular formula is C6H12O6.", working: "180/30=6", marks: 1, markCode: "M" },
-              { reasoning: "C6H12O6 has Mr = 6*12+12+6*16 = 180.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Empirical Mr=30 and 180/30=6, so molecular formula is C6H12O6.",
+                working: "180/30=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "C6H12O6 has Mr = 6*12+12+6*16 = 180.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$C_6H_{12}O_6$",
           },
@@ -998,25 +1593,155 @@ export const lesson113: Lesson = {
           totalMarks: 8,
           stem: "Purity and composition problem.",
           parts: [
-            { label: "a", prompt: "State the formula for percentage purity.", marks: 1 },
-            { label: "b", prompt: "A $5.00$ g sample contains $4.50$ g pure NaCl. Find its purity.", marks: 2 },
-            { label: "c", prompt: "A hydrate loses $3.60$ g water leaving $6.40$ g anhydrous salt ($M_r=160$). Find x.", marks: 3 },
-            { label: "d", prompt: "Calculate the percentage of water in the original hydrate.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State the formula for percentage purity.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "A $5.00$ g sample contains $4.50$ g pure NaCl. Find its purity.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "A hydrate loses $3.60$ g water leaving $6.40$ g anhydrous salt ($M_r=160$). Find x.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Calculate the percentage of water in the original hydrate.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "formula", name: "Purity and hydrates", statement: "Use mass ratios and mole ratios." }],
+            principles: [
+              {
+                kind: "formula",
+                name: "Purity and hydrates",
+                statement: "Use mass ratios and mole ratios.",
+              },
+            ],
             steps: [
-              { part: "a", reasoning: "% purity = m_pure/m_sample * 100.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "% purity=(4.50/5.00)*100.", working: "4.50/5.00*100", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "% purity=90%.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "n(H2O)=3.60/18=0.20; n(salt)=6.40/160=0.040.", working: "0.20 and 0.040", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "x=0.20/0.040=5.", working: "5", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Formula salt·5H2O.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Total hydrate mass=6.40+3.60=10.0 g.", working: "10.0", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "%H2O=(3.60/10.0)*100=36%.", working: "36", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "% purity = m_pure/m_sample * 100.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "% purity=(4.50/5.00)*100.",
+                working: "4.50/5.00*100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "% purity=90%.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "n(H2O)=3.60/18=0.20; n(salt)=6.40/160=0.040.",
+                working: "0.20 and 0.040",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "x=0.20/0.040=5.",
+                working: "5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Formula salt·5H2O.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Total hydrate mass=6.40+3.60=10.0 g.",
+                working: "10.0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "%H2O=(3.60/10.0)*100=36%.",
+                working: "36",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) formula (b) 90% (c) x=5 (d) 36%",
+          },
+        },
+        {
+          id: "ciealc-u1-pp-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A $6.00$ g sample of a hydrated salt is heated until all the water of crystallisation is driven off. The mass readings are given in the table. Determine the formula of the hydrate as $salt \\cdot xH_2O$. ($M_r$ anhydrous salt $=128$, $M_r(H_2O)=18$)",
+          figure: acctTable(
+            ["Measurement", "Mass / g"],
+            [
+              ["hydrate before heating", "6.00"],
+              ["anhydrous residue after heating", "3.84"],
+              ["water lost", "2.16"],
+            ],
+            {
+              caption:
+                "Heating a hydrate: mass loss equals the water of crystallisation.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Hydrate analysis",
+                statement:
+                  "$x = \\frac{n(H_2O)}{n(\\text{anhydrous salt})}$ in $salt \\cdot xH_2O$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$n(H_2O)=\\frac{2.16}{18}=0.120$ mol.",
+                working: "\\frac{2.16}{18}=0.120",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$n(\\text{salt})=\\frac{3.84}{128}=0.0300$ mol.",
+                working: "\\frac{3.84}{128}=0.0300",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$x = \\frac{0.120}{0.0300} = 4$.",
+                working: "\\frac{0.120}{0.0300}=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The hydrate is $salt \\cdot 4H_2O$.",
+                working: "\\cdot 4H_2O",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$salt \\cdot 4H_2O$ ($x=4$)",
+            commonErrors: [
+              "Using the original hydrate mass (6.00 g) instead of the anhydrous residue for $n(\\text{salt})$.",
+              "Using $M_r = 18$ for the salt instead of the anhydrous $M_r$.",
+            ],
           },
         },
       ],

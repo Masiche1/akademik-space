@@ -48,6 +48,57 @@ export const lesson51: Lesson = {
         sections: [
           {
             heading: "Addition as movement",
+            figure: {
+              kind: "geometry",
+              view: { x: [-6, 6], y: [-1.5, 3.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-5, 0],
+                    [5, 0],
+                  ],
+                },
+                {
+                  t: "point",
+                  at: [-3, 0],
+                  label: "start $-3$",
+                  labelOffset: [0, -0.8],
+                },
+                {
+                  t: "point",
+                  at: [2, 0],
+                  label: "end $2$",
+                  labelOffset: [0, -0.8],
+                },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "$0$",
+                  labelOffset: [0, -0.8],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [-3, 0.4],
+                    [-0.5, 1.4],
+                    [2, 0.4],
+                  ],
+                  dashed: true,
+                  arrow: true,
+                },
+                {
+                  t: "label",
+                  at: [-0.5, 2.2],
+                  text: "add $+5$: move $5$ units right",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "$-3 + 5 = 2$ — start at $-3$ and move $5$ units to the right.",
+            },
             body: "Think of the number line: positive numbers move right, negative numbers move left. To add integers, move in the direction of the second number by its magnitude. $-3 + 5 = 2$: start at $-3$, move $5$ units right, ending at $2$. To subtract, add the opposite: $-3 - (-5) = -3 + 5 = 2$.",
           },
           {
@@ -70,6 +121,74 @@ export const lesson51: Lesson = {
         ],
         workedExample: {
           problem: "Evaluate $-12 - (-5) + (-3)$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-7, 3], y: [-1.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-6.5, 0],
+                  [2, 0],
+                ],
+              },
+              {
+                t: "point",
+                at: [-6, 0],
+                label: "$-12$",
+                labelOffset: [0, -0.8],
+              },
+              {
+                t: "point",
+                at: [-5, 0],
+                label: "$-10$",
+                labelOffset: [0, -0.8],
+              },
+              {
+                t: "point",
+                at: [-3.5, 0],
+                label: "$-7$",
+                labelOffset: [0, -0.8],
+              },
+              {
+                t: "point",
+                at: [-1.5, 0],
+                label: "$-3$",
+                labelOffset: [0, -0.8],
+              },
+              { t: "point", at: [0, 0], label: "$0$", labelOffset: [0, -0.8] },
+              {
+                t: "curve",
+                points: [
+                  [-6, 0.4],
+                  [-4.7, 1.3],
+                  [-3.5, 0.4],
+                ],
+                dashed: true,
+                arrow: true,
+              },
+              {
+                t: "curve",
+                points: [
+                  [-3.5, 0.4],
+                  [-4.2, 1.4],
+                  [-5, 0.4],
+                ],
+                dashed: true,
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [-4.5, 2.3],
+                text: "$-12 + 5 = -7$, then $-7 + (-3) = -10$",
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Rewrite as $-12 + 5 + (-3)$: move $+5$ right, then $-3$ left.",
+          },
           solution:
             "Rewrite as addition of opposites: $-12 + 5 + (-3)$. Group same signs: $-12 + (-3) = -15$, then $-15 + 5 = -10$.",
         },
@@ -305,6 +424,177 @@ export const lesson51: Lesson = {
               "Accept any equivalent order of operations as long as the sign handling is correct.",
           },
         },
+        {
+          id: "m7-u5-add-sub-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows the result of $-7 + 12$. What is the value of the expression?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-1.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-5, 0],
+                  [5, 0],
+                ],
+              },
+              {
+                t: "point",
+                at: [-3.5, 0],
+                label: "start $-7$",
+                labelOffset: [0, -0.8],
+              },
+              { t: "point", at: [2.5, 0], label: "?", labelOffset: [0, -0.8] },
+              { t: "point", at: [0, 0], label: "$0$", labelOffset: [0, -0.8] },
+              {
+                t: "curve",
+                points: [
+                  [-3.5, 0.4],
+                  [0, 1.4],
+                  [2.5, 0.4],
+                ],
+                dashed: true,
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [-0.5, 2.2],
+                text: "add $+12$",
+                anchor: "middle",
+              },
+            ],
+            caption: "Start at $-7$ and move $12$ units to the right.",
+          },
+          response: { type: "numeric", parts: [{ label: "Value", answer: 5 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Integer addition",
+                statement:
+                  "Different signs: subtract magnitudes, keep the sign of the larger magnitude.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "On the number line, $-7$ plus $12$ units right ends at $5$; equivalently $12 - 7 = 5$.",
+                working: "-7 + 12 = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the value.",
+                working: "5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$5$",
+            commonErrors: [
+              "Reading the endpoint as $-5$ instead of $5$.",
+              "Adding magnitudes to get $19$.",
+            ],
+          },
+        },
+        {
+          id: "m7-u5-add-sub-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "On the number line, point $A$ is at $-4$ and point $B$ is at $6$. What is the distance between $A$ and $B$, and what is $B - A$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 7], y: [-1.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-3, 0],
+                  [4, 0],
+                ],
+              },
+              {
+                t: "point",
+                at: [-2, 0],
+                label: "$A = -4$",
+                labelOffset: [0, -0.8],
+              },
+              {
+                t: "point",
+                at: [3, 0],
+                label: "$B = 6$",
+                labelOffset: [0, -0.8],
+              },
+              { t: "point", at: [0, 0], label: "$0$", labelOffset: [0, -0.8] },
+              {
+                t: "curve",
+                points: [
+                  [-2, 0.4],
+                  [0.5, 1.5],
+                  [3, 0.4],
+                ],
+                dashed: true,
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [0.5, 2.4],
+                text: "distance $= |6 - (-4)| = 10$",
+                anchor: "middle",
+              },
+            ],
+            caption: "Distance is always positive; $B - A$ keeps its sign.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Distance", answer: 10 },
+              { label: "B - A", answer: 10 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Absolute value",
+                statement:
+                  "Distance $= |B - A|$; subtraction keeps the sign of the result.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compute $B - A = 6 - (-4) = 6 + 4 = 10$.",
+                working: "6 - (-4) = 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Distance is the absolute value of the difference, which is also $10$ here.",
+                working: "|10| = 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State both answers.",
+                working: "\\text{distance } 10,\\quad B - A = 10",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Distance $= 10$; $B - A = 10$",
+            commonErrors: [
+              "Computing $A - B = -10$ for the distance.",
+              "Computing $6 - 4 = 2$ by ignoring the negative sign of $A$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -317,6 +607,59 @@ export const lesson51: Lesson = {
         sections: [
           {
             heading: "Fractions on the number line",
+            figure: {
+              kind: "geometry",
+              view: { x: [-2, 2], y: [-1.5, 3.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-1.6, 0],
+                    [1.6, 0],
+                  ],
+                },
+                {
+                  t: "point",
+                  at: [-0.75, 0],
+                  label: "$-\\frac34=-0.75$",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [-0.5, 0],
+                  label: "$-\\frac12=-0.5$",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "$0$",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [0.5, 0],
+                  label: "$\\frac12=0.5$",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [0.75, 0],
+                  label: "$\\frac34=0.75$",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "label",
+                  at: [0, 2.2],
+                  text: "fractions and decimals share one number line",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Each fraction has an equivalent decimal position on the same line.",
+            },
             body: "Fractions and decimals are just rational numbers placed on the same number line. $\\frac{1}{2} = 0.5$, $-\\frac{3}{4} = -0.75$, $2 = 2.0$. To add or subtract, rewrite everything with a common denominator (for fractions) or convert to decimals.",
           },
           {
@@ -325,6 +668,22 @@ export const lesson51: Lesson = {
           },
           {
             heading: "Decimals are easier",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Fraction–decimal equivalents",
+                  columns: ["Fraction", "Decimal"],
+                  rows: [
+                    ["$-\\frac{1}{2}$", "$-0.5$"],
+                    ["$\\frac{1}{4}$", "$0.25$"],
+                    ["$-\\frac{3}{4}$", "$-0.75$"],
+                    ["$\\frac{2}{3}$", "$0.\\overline{6}$"],
+                  ],
+                },
+              ],
+              caption: "Converting to decimals avoids common-denominator work.",
+            },
             body: "Decimally, $-1.25 + 0.5 = -0.75$ — just align decimal points and apply integer rules to the digits. Decimals avoid common-denominator work, which is why real-world measurement problems often use them.",
           },
         ],
@@ -347,6 +706,21 @@ export const lesson51: Lesson = {
         ],
         workedExample: {
           problem: "Evaluate $-1\\frac{1}{4} + \\frac{2}{3}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Convert to twelfths",
+                columns: ["Term", "Improper fraction", "In twelfths"],
+                rows: [
+                  ["$-1\\frac{1}{4}$", "$-\\frac{5}{4}$", "$-\\frac{15}{12}$"],
+                  ["$\\frac{2}{3}$", "$\\frac{2}{3}$", "$\\frac{8}{12}$"],
+                  ["Sum", "", "$-\\frac{7}{12}$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
           solution:
             "Convert to improper fractions with denominator $12$: $-\\frac{5}{4} = -\\frac{15}{12}$ and $\\frac{2}{3} = \\frac{8}{12}$. Then $-\\frac{15}{12} + \\frac{8}{12} = -\\frac{7}{12}$.",
         },
@@ -592,6 +966,150 @@ export const lesson51: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u5-add-sub-fractions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows the position of $-\\frac{1}{2}$ and a jump of $+\\frac{1}{4}$. What is the final value of $-\\frac{1}{2} + \\frac{1}{4}$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.6, 1.6], y: [-1.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-1.3, 0],
+                  [1.3, 0],
+                ],
+              },
+              {
+                t: "point",
+                at: [-0.5, 0],
+                label: "$-\\frac12$",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [-0.25, 0],
+                label: "?",
+                labelOffset: [0, -0.9],
+              },
+              { t: "point", at: [0, 0], label: "$0$", labelOffset: [0, -0.9] },
+              {
+                t: "curve",
+                points: [
+                  [-0.5, 0.4],
+                  [-0.38, 1.3],
+                  [-0.25, 0.4],
+                ],
+                dashed: true,
+                arrow: true,
+              },
+              {
+                t: "label",
+                at: [-0.38, 2.2],
+                text: "add $+\\frac14$",
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Starting at $-\\frac12$, move right by $\\frac14$ to reach the result.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: -0.25 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Common denominators",
+                statement:
+                  "$-\\frac{1}{2} + \\frac{1}{4} = -\\frac{2}{4} + \\frac{1}{4} = -\\frac{1}{4}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Rewrite with denominator $4$ and apply the integer sign rules.",
+                working: "-\\frac{2}{4} + \\frac{1}{4} = -\\frac{1}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the decimal value.",
+                working: "-0.25",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$-\\frac{1}{4} = -0.25$",
+            commonErrors: [
+              "Getting $+\\frac{1}{4}$ by ignoring the negative start.",
+              "Adding denominators: $-\\frac{1}{6}$.",
+            ],
+          },
+        },
+        {
+          id: "m7-u5-add-sub-fractions-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows the change in water level of a reservoir over three days, in meters. What is the net change after the three days?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Reservoir level changes",
+                columns: ["Day", "Change (m)"],
+                rows: [
+                  ["Monday", "$+0.8$"],
+                  ["Tuesday", "$-1.5$"],
+                  ["Wednesday", "$+0.6$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Net change (m)", answer: -0.1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Decimal addition",
+                statement: "Add all signed changes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Combine the positive and negative changes.",
+                working: "0.8 + 0.6 - 1.5 = 1.4 - 1.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "-0.1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State with units and interpret the sign.",
+                working: "-0.1\\text{ m (a net drop)}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$-0.1$ m (net decrease of $0.1$ m)",
+            commonErrors: [
+              "Adding magnitudes: $2.9$ m.",
+              "Dropping the negative sign.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -603,10 +1121,43 @@ export const lesson51: Lesson = {
         sections: [
           {
             heading: "Reading the situation",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Assign a sign to each change",
+                  columns: ["Event", "Sign", "Value"],
+                  rows: [
+                    ["Temperature rises $7^\\circ$C", "$+$", "$+7$"],
+                    ["Temperature falls $11^\\circ$C", "$-$", "$-11$"],
+                    ["Money deposited", "$+$", "$+$ amount"],
+                    ["Money withdrawn or fee", "$-$", "$-$ amount"],
+                    ["Stock price drops", "$-$", "$-$ change"],
+                  ],
+                },
+              ],
+              caption: "Increases are positive; decreases are negative.",
+            },
             body: "Real-world problems combine gains and losses: temperature changes, bank balances, elevation, stock prices. Assign a sign to each change first — increases are positive, decreases are negative — then add them all. $-12 + (-8) + 25 = 5$ means a net gain of $5$.",
           },
           {
             heading: "Multi-step reasoning",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Track each step",
+                  columns: ["Time", "Change", "Running total"],
+                  rows: [
+                    ["8 a.m.", "start", "$-3^\\circ$C"],
+                    ["noon", "$+7^\\circ$C", "$4^\\circ$C"],
+                    ["6 p.m.", "$-11^\\circ$C", "$-7^\\circ$C"],
+                  ],
+                },
+              ],
+              caption:
+                "Each change applies to the running total from the previous step.",
+            },
             body: "Some problems require intermediate values. Track each quantity separately or combine into one expression. For temperature: $-8 + 5 = -3$, then $-3 - 12 = -15$ is the same as $-8 + 5 - 12 = -15$. For money: a balance of $\\$120$ with a $\\$45$ withdrawal ($-45$) and a $\\$80$ deposit ($+80$) is $120 - 45 + 80 = 155$.",
           },
           {
@@ -628,6 +1179,22 @@ export const lesson51: Lesson = {
         workedExample: {
           problem:
             "A bank account starts at $\\$200$. On Monday $\\$75$ is deposited, Tuesday $\\$120$ is withdrawn, and Wednesday $\\$30$ is deposited. What is the final balance?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Account activity",
+                columns: ["Day", "Change", "Balance"],
+                rows: [
+                  ["Start", "", "$200$"],
+                  ["Monday", "$+75$", "$275$"],
+                  ["Tuesday", "$-120$", "$155$"],
+                  ["Wednesday", "$+30$", "$185$"],
+                ],
+                strongRows: [3],
+              },
+            ],
+          },
           solution:
             "Deposits are positive, withdrawals negative: $200 + 75 - 120 + 30 = 185$. The final balance is $\\$185$.",
         },
@@ -876,6 +1443,124 @@ export const lesson51: Lesson = {
             ],
             examinerNote:
               "In (d) accept $4^\\circ$C; follow through from incorrect intermediate values.",
+          },
+        },
+        {
+          id: "m7-u5-add-sub-contexts-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the transactions in an account that started the week at $-\\$40$. What is the balance at the end of Wednesday, in dollars?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Weekly transactions",
+                columns: ["Day", "Description", "Amount"],
+                rows: [
+                  ["Start", "Balance Monday", "$-\\$40.00$"],
+                  ["Monday", "Grocery purchase", "$-\\$32.50$"],
+                  ["Tuesday", "Paycheck deposit", "$+\\$180.00$"],
+                  ["Wednesday", "Utility bill", "$-\\$75.25$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Balance", answer: 32.25, unit: "dollars" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Real-world signed numbers",
+                statement:
+                  "Deposits are positive; purchases and bills are negative.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Apply each transaction in order: $-40 - 32.50 + 180 - 75.25$.",
+                working: "-72.50 + 180 - 75.25",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate step by step.",
+                working: "107.50 - 75.25 = 32.25",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$32.25$",
+            commonErrors: [
+              "Treating the starting overdraft as positive.",
+              "Adding the bill instead of subtracting it.",
+            ],
+          },
+        },
+        {
+          id: "m7-u5-add-sub-contexts-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows the temperature recorded at three times on a winter day. What was the temperature at 6 p.m., and what was the total change from 6 a.m. to 6 p.m.?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Temperature record",
+                columns: ["Time", "6 a.m.", "12 p.m.", "6 p.m."],
+                rows: [["Temperature ($^\\circ$C)", "$-8$", "$2$", "?"]],
+              },
+            ],
+            caption:
+              "Between 12 p.m. and 6 p.m. the temperature fell $14^\\circ$C.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Temperature at 6 p.m. ($^\\circ$C)", answer: -12 },
+              { label: "Total change ($^\\circ$C)", answer: -4 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Multi-step signed numbers",
+                statement:
+                  "A rise is $+$ and a fall is $-$; total change is the sum of the changes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From 12 p.m. to 6 p.m. the temperature fell $14^\\circ$C: $2 - 14$.",
+                working: "2 - 14 = -12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Total change from 6 a.m. to 6 p.m.: the change to noon is $2 - (-8) = 10$, then $-14$.",
+                working: "10 - 14 = -4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State both answers.",
+                working: "-12^\\circ\\text{C and }-4^\\circ\\text{C}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$-12^\\circ$C at 6 p.m.; total change $-4^\\circ$C (a $4^\\circ$C drop)",
+            commonErrors: [
+              "Giving $-12$ for the temperature but $+4$ for the change by dropping the sign.",
+              "Computing the change as $-8 - (-12)$ instead of final minus initial.",
+            ],
           },
         },
       ],

@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "va-u1",
   code: "1",
   title: "Studio Practice and Materials",
-  description: "Build foundational studio skills in drawing, mark-making, colour, form and mixed media, and learn to select and combine materials deliberately.",
+  description:
+    "Build foundational studio skills in drawing, mark-making, colour, form and mixed media, and learn to select and combine materials deliberately.",
   lessons: [lesson11, lesson12, lesson13],
 };

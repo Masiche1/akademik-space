@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson267: Lesson = {
   id: "cieibs-u2-lesson-2-7",
@@ -34,10 +35,50 @@ export const lesson267: Lesson = {
           {
             heading: "Economic indicators",
             body: "Inflation: rising prices reduce purchasing power. Interest rates: cost of borrowing — high rates discourage investment/consumer spending. Exchange rates: affect import/export costs. Economic growth: expansion creates opportunities; recession creates challenges.",
+            figure: acctTable(
+              ["Indicator", "What it measures", "Effect when high"],
+              [
+                [
+                  "Inflation",
+                  "Rising price level",
+                  "Costs up, demand squeezed",
+                ],
+                [
+                  "Interest rates",
+                  "Cost of borrowing",
+                  "Investment & spending fall",
+                ],
+                [
+                  "Exchange rate",
+                  "Currency value",
+                  "Exports dearer, imports cheaper",
+                ],
+                [
+                  "Growth (GDP)",
+                  "Output expansion",
+                  "Demand rises — opportunities",
+                ],
+              ],
+              { title: "Key economic indicators" },
+            ),
           },
           {
             heading: "Business cycle",
             body: "Boom: high growth, high demand, rising prices. Recession: low growth, falling demand, unemployment. Recovery: gradual improvement. Businesses must adapt to different phases.",
+            figure: processFigure(
+              [
+                { title: "Boom", subtitle: "high growth, high demand" },
+                { title: "Downturn", subtitle: "growth slows" },
+                { title: "Recession", subtitle: "falling demand, job losses" },
+                { title: "Recovery", subtitle: "gradual improvement" },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption:
+                  "The economy moves in a repeating cycle — firms must adapt to each phase.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -49,6 +90,16 @@ export const lesson267: Lesson = {
           problem: "How does high inflation affect a supermarket?",
           solution:
             "Rising costs, reduced consumer purchasing power, pressure on margins — must manage costs and pricing carefully.",
+          figure: acctTable(
+            ["Channel", "Effect on supermarket"],
+            [
+              ["Supplier costs", "Wholesale prices rise"],
+              ["Customer spending", "Real wages fall → buy less"],
+              ["Pricing", "Must raise prices or absorb losses"],
+              ["Result", "Squeezed margins either way"],
+            ],
+            { title: "Inflation's squeeze on a supermarket" },
+          ),
         },
       },
       questions: [
@@ -668,6 +719,63 @@ export const lesson267: Lesson = {
               },
             ],
             finalAnswer: "Economic indicators and recession adaptation.",
+          },
+        },
+        {
+          id: "cieibs-u2-ec-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A construction firm notices: consumer confidence is falling, unemployment is rising, orders are dropping, and interest rates are being cut. Using the figure, identify the likely business-cycle phase and recommend two responses.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Indicator", "Current reading", "Cycle signal"],
+            [
+              ["Consumer confidence", "Falling", "Weakening demand"],
+              ["Unemployment", "Rising", "Economic slowdown"],
+              ["Orders", "Dropping", "Falling output"],
+              ["Interest rates", "Being cut", "Stimulus — trough approaching"],
+            ],
+            { title: "Economic indicators" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Business cycle",
+                statement: "Boom → recession → recovery phases.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Falling confidence, rising unemployment and dropping orders all signal a recession (downturn) phase.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Falling interest rates are the central bank's stimulus response — consistent with a recession or late downturn.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Response 1: control costs — delay expansion, cut discretionary spending, protect cash reserves.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Response 2: prepare for recovery — keep key staff, maintain quality, and watch for rising orders to expand again.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Recession/downturn — respond with cost control and cash preservation while preparing for recovery.",
+            commonErrors: [
+              "Recommending expansion — the indicators clearly show downturn.",
+            ],
           },
         },
       ],

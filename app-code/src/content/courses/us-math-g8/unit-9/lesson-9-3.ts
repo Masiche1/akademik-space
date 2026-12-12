@@ -60,6 +60,17 @@ export const lesson93: Lesson = {
             "Test scores: $60, 70, 80, 90, 100$. Analyze and predict probability of scoring above 80.",
           solution:
             "Mean = $80$, median = $80$; $P(>80) = \\frac{2}{5} = 0.4$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Test scores",
+                columns: ["Score", "60", "70", "80", "90", "100"],
+                rows: [["Above 80?", "No", "No", "No", "Yes", "Yes"]],
+              },
+            ],
+            caption: "$2$ of $5$ scores exceed $80$: $P = 0.4$.",
+          },
         },
       },
       questions: [
@@ -262,6 +273,114 @@ export const lesson93: Lesson = {
             commonErrors: ["In (c), not finding quartiles correctly."],
           },
         },
+        {
+          id: "m8-u9-integrated-stats-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows an ordered data set. According to the table, what is the probability of selecting a value greater than $12$ at random?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["#", "1", "2", "3", "4", "5"],
+                rows: [["Value", "4", "8", "12", "16", "20"]],
+              },
+            ],
+            caption:
+              "Each value is equally likely: $P = \\frac{\\text{favorable}}{\\text{total}}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Probability", answer: 0.4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Values greater than $12$ are $16$ and $20$: $\\frac{2}{5} = 0.4$.",
+                working: "\\frac{2}{5} = 0.4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "0.4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.4$",
+            commonErrors: ["Including $12$ itself in the favorable count."],
+          },
+        },
+        {
+          id: "m8-u9-integrated-stats-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows an ordered data set. According to the table and the $1.5 \\times$ IQR rule, which value is an outlier?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["#", "1", "2", "3", "4", "5", "6"],
+                rows: [["Value", "5", "6", "7", "8", "9", "30"]],
+              },
+            ],
+            caption: "Q1 $= 6$, Q3 $= 9$, IQR $= 3$; upper bound $= 13.5$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$5$" },
+              { id: "b", text: "$8$" },
+              { id: "c", text: "$9$" },
+              { id: "d", text: "$30$" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Outlier rule",
+                statement: "Beyond $1.5 \\times$ IQR from quartiles.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Q1 $= 6$, Q3 $= 9$, IQR $= 3$; upper bound $= 9 + 4.5 = 13.5$.",
+                working: "13.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$30 > 13.5$, so it is an outlier; all others are within bounds.",
+                evidence: "30",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the outlier.",
+                evidence: "30",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(d)** $30$",
+            commonErrors: ["Using the range instead of the IQR rule."],
+          },
+        },
       ],
     },
     {
@@ -301,6 +420,20 @@ export const lesson93: Lesson = {
             "Of 50 students, 30 passed. If this continues, how many of 200 will pass?",
           solution:
             "$P(\\text{pass}) = \\frac{30}{50} = 0.6$; expected = $200 \\times 0.6 = 120$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Historical and predicted results",
+                columns: ["Group", "Passed", "Total", "Rate"],
+                rows: [
+                  ["Observed", "30", "50", "$0.6$"],
+                  ["Predicted", "120", "200", "$0.6$"],
+                ],
+              },
+            ],
+            caption: "The pass rate stays constant at $60\\%$.",
+          },
         },
       },
       questions: [
@@ -516,6 +649,124 @@ export const lesson93: Lesson = {
             commonErrors: ["In (d), assuming association without comparison."],
           },
         },
+        {
+          id: "m8-u9-probability-statistics-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the results of a survey. According to the table, if the pattern continues, how many of $250$ students will score above $80$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Survey results",
+                columns: ["Category", "Count", "Total"],
+                rows: [
+                  ["Scored above 80", "40", "100"],
+                  ["Scored 80 or below", "60", "100"],
+                ],
+              },
+            ],
+            caption: "$P(>80) = \\frac{40}{100} = 0.4$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Expected", answer: 100 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Historical probability",
+                statement:
+                  "$P(E) \\approx \\frac{\\text{occurrences}}{\\text{trials}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$P(>80) = 0.4$; expected $= 250 \\times 0.4 = 100$.",
+                working: "100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "100",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$100$",
+            commonErrors: [
+              "Answering $40$ instead of scaling to $250$ students.",
+            ],
+          },
+        },
+        {
+          id: "m8-u9-probability-statistics-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table summarizes student outcomes by study group. According to the table, what is $P(\\text{pass} \\mid \\text{studied})$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pass rates by group",
+                columns: ["Group", "Passed", "Failed", "Total"],
+                rows: [
+                  ["Studied", "15", "5", "20"],
+                  ["Did not study", "15", "15", "30"],
+                ],
+              },
+            ],
+            caption: "Conditional probability uses only the studied group.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$0.75$" },
+              { id: "b", text: "$0.6$" },
+              { id: "c", text: "$0.5$" },
+              { id: "d", text: "$0.3$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conditional probability",
+                statement: "$P(A|B) = \\frac{P(A \\cap B)}{P(B)}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Of the $20$ students who studied, $15$ passed: $\\frac{15}{20} = 0.75$.",
+                evidence: "0.75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Do not use all $30$ passers; restrict to the studied group.",
+                evidence: "20",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State answer.",
+                evidence: "0.75",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $0.75$",
+            commonErrors: [
+              "Dividing by all students instead of only those who studied.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -551,6 +802,22 @@ export const lesson93: Lesson = {
             "Analyze test scores and predict probability of high scores.",
           solution:
             "Calculate mean/median for center; IQR for spread; use proportions for probability.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Problem-solving strategy",
+                columns: ["Step", "Action"],
+                rows: [
+                  ["1", "Identify the problem type"],
+                  ["2", "Choose appropriate formulas"],
+                  ["3", "Calculate carefully"],
+                  ["4", "Interpret in context"],
+                ],
+              },
+            ],
+            caption: "Follow each step for comprehensive problems.",
+          },
         },
       },
       questions: [
@@ -741,6 +1008,116 @@ export const lesson93: Lesson = {
             finalAnswer:
               "(a) Mean $35$, IQR $30$ (b) $0.5$ (c) $50$ (d) No outliers",
             commonErrors: ["In (c), not applying proportion correctly."],
+          },
+        },
+        {
+          id: "m8-u9-final-review-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows an ordered data set. According to the table, what is the mean and what is the probability of selecting a value greater than $6$ at random?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["#", "1", "2", "3", "4", "5"],
+                rows: [["Value", "2", "4", "6", "8", "10"]],
+              },
+            ],
+            caption:
+              "Mean $= \\frac{\\text{sum}}{\\text{count}}$; $P = \\frac{\\text{favorable}}{\\text{total}}$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              { kind: "formula", name: "Mean", statement: "Sum / count." },
+              {
+                kind: "formula",
+                name: "Probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Mean $= \\frac{30}{5} = 6$; values above $6$ are $8$ and $10$: $\\frac{2}{5} = 0.4$.",
+                working: "6, 0.4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State both answers.",
+                working: "6, 0.4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Mean $= 6$; $P(>6) = 0.4$",
+            commonErrors: ["Including $6$ itself in the favorable count."],
+          },
+        },
+        {
+          id: "m8-u9-final-review-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows an ordered data set. According to the table, what is the probability of selecting a value greater than $30$, and how many of $100$ randomly selected values would be expected to exceed $30$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["#", "1", "2", "3", "4", "5"],
+                rows: [["Value", "10", "20", "30", "40", "50"]],
+              },
+            ],
+            caption: "Use the proportion for the prediction.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$P = 0.4$; expected $= 40$" },
+              { id: "b", text: "$P = 0.6$; expected $= 60$" },
+              { id: "c", text: "$P = 0.5$; expected $= 50$" },
+              { id: "d", text: "$P = 0.4$; expected $= 60$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Probability",
+                statement: "$P(E) = \\frac{\\text{favorable}}{\\text{total}}$.",
+              },
+              {
+                kind: "skill",
+                name: "Prediction",
+                statement: "Expected count $= n \\times P$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Values above $30$ are $40$ and $50$: $P = \\frac{2}{5} = 0.4$.",
+                evidence: "0.4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Expected $= 100 \\times 0.4 = 40$.",
+                evidence: "40",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State probability and prediction.",
+                evidence: "0.4, 40",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $P = 0.4$; expected $= 40$",
+            commonErrors: ["Including $30$ itself in the favorable count."],
           },
         },
       ],

@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "mla4-u3",
   code: "3",
   title: "Language Conventions, Accuracy and Intercultural Understanding",
-  description: "Use the passive voice and conditionals, build academic vocabulary and cohesive paragraphs, and engage with intercultural and media literacy topics.",
+  description:
+    "Use the passive voice and conditionals, build academic vocabulary and cohesive paragraphs, and engage with intercultural and media literacy topics.",
   lessons: [lesson31, lesson32, lesson33],
 };

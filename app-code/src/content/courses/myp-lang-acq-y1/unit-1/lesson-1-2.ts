@@ -12,17 +12,33 @@ export const lesson12: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "High-frequency word", definition: "A word that appears very often in English, such as 'the', 'and', 'is', 'go' or 'like'." },
-    { term: "Sentence", definition: "A group of words that expresses a complete idea and usually begins with a capital letter." },
+    {
+      term: "High-frequency word",
+      definition:
+        "A word that appears very often in English, such as 'the', 'and', 'is', 'go' or 'like'.",
+    },
+    {
+      term: "Sentence",
+      definition:
+        "A group of words that expresses a complete idea and usually begins with a capital letter.",
+    },
     { term: "Character", definition: "A person or animal in a story." },
-    { term: "Setting", definition: "The place and time where a story happens." },
-    { term: "Picture dictionary", definition: "A dictionary that shows a picture next to each word to help you remember it." },
+    {
+      term: "Setting",
+      definition: "The place and time where a story happens.",
+    },
+    {
+      term: "Picture dictionary",
+      definition:
+        "A dictionary that shows a picture next to each word to help you remember it.",
+    },
   ],
   concepts: [
     {
       id: "mla1-u1-high-frequency-reading",
       title: "High-frequency words and simple sentences",
-      skill: "Recognise and read the most common English words and simple sentence patterns.",
+      skill:
+        "Recognise and read the most common English words and simple sentence patterns.",
       lesson: {
         sections: [
           {
@@ -39,11 +55,17 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Sentence patterns", statement: "Subject + verb (+ object); Questions: Do/Does + subject + verb?" },
+          {
+            name: "Sentence patterns",
+            statement:
+              "Subject + verb (+ object); Questions: Do/Does + subject + verb?",
+          },
         ],
         workedExample: {
-          problem: "Read this sentence: 'The cat is black.' What are the subject, verb and describing word?",
-          solution: "Subject: 'The cat'. Verb: 'is'. Describing word: 'black'. The sentence means the cat has black colour.",
+          problem:
+            "Read this sentence: 'The cat is black.' What are the subject, verb and describing word?",
+          solution:
+            "Subject: 'The cat'. Verb: 'is'. Describing word: 'black'. The sentence means the cat has black colour.",
         },
       },
       questions: [
@@ -64,13 +86,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "High-frequency vocabulary", statement: "Words like 'the', 'and', 'is', 'you' appear most often in English texts." },
+              {
+                kind: "convention",
+                name: "High-frequency vocabulary",
+                statement:
+                  "Words like 'the', 'and', 'is', 'you' appear most often in English texts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'and' is a top-100 function word; the others are content words.", working: "and", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'and' is a top-100 function word; the others are content words.",
+                working: "and",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** And",
-            commonErrors: ["Choosing a long or rare word instead of a function word."],
+            commonErrors: [
+              "Choosing a long or rare word instead of a function word.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -88,14 +123,32 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail recognition", statement: "Describing words (adjectives) appear next to nouns or after 'is/has'." },
+              {
+                kind: "skill",
+                name: "Detail recognition",
+                statement:
+                  "Describing words (adjectives) appear next to nouns or after 'is/has'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'small' describes the dog.", working: "small", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — a second correct detail, e.g. 'brown', 'big' or 'likes'.", working: "brown / big / likes", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'small' describes the dog.",
+                working: "small",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — a second correct detail, e.g. 'brown', 'big' or 'likes'.",
+                working: "brown / big / likes",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "small; brown / big",
-            commonErrors: ["Writing 'dog' or 'garden' — nouns, not describing words."],
+            commonErrors: [
+              "Writing 'dog' or 'garden' — nouns, not describing words.",
+            ],
             examinerNote: "Accept any two correct describing words.",
           },
         },
@@ -107,16 +160,40 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary strategy", statement: "High-frequency words carry sentence structure, so they unlock meaning quickly." },
+              {
+                kind: "skill",
+                name: "Vocabulary strategy",
+                statement:
+                  "High-frequency words carry sentence structure, so they unlock meaning quickly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — these words appear in almost every sentence.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — knowing them helps you guess new words from context.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — they also help when you write your own sentences.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — these words appear in almost every sentence.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — knowing them helps you guess new words from context.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — they also help when you write your own sentences.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "They appear everywhere, so they unlock most sentences and help you guess unknown words.",
-            commonErrors: ["Saying only 'because they are easy' without explaining frequency."],
-            examinerNote: "Credit any answer linking frequency to comprehension.",
+            finalAnswer:
+              "They appear everywhere, so they unlock most sentences and help you guess unknown words.",
+            commonErrors: [
+              "Saying only 'because they are easy' without explaining frequency.",
+            ],
+            examinerNote:
+              "Credit any answer linking frequency to comprehension.",
           },
         },
         {
@@ -133,25 +210,82 @@ export const lesson12: Lesson = {
           parts: [
             { label: "a", prompt: "How old is Sam?", marks: 1 },
             { label: "b", prompt: "Name two things Sam likes.", marks: 2 },
-            { label: "c", prompt: "Write one true sentence about Ana using the word 'likes'.", marks: 2 },
-            { label: "d", prompt: "Write one true sentence about where Sam lives.", marks: 2 },
+            {
+              label: "c",
+              prompt:
+                "Write one true sentence about Ana using the word 'likes'.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write one true sentence about where Sam lives.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reading for detail", statement: "Answers come directly from the text; written sentences must copy correct patterns." },
+              {
+                kind: "skill",
+                name: "Reading for detail",
+                statement:
+                  "Answers come directly from the text; written sentences must copy correct patterns.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Sam is eight years old.'", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — football and swimming.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — both items given.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion D: Writing — e.g. 'Ana likes drawing pictures.' with correct subject-verb pattern.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — correct capital letter and full stop.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — e.g. 'Sam lives in a small house.' using 'lives in' correctly.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — accurate spelling and punctuation.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'Sam is eight years old.'",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — football and swimming.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — both items given.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — e.g. 'Ana likes drawing pictures.' with correct subject-verb pattern.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — correct capital letter and full stop.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — e.g. 'Sam lives in a small house.' using 'lives in' correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — accurate spelling and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) eight (b) football and swimming (c) Ana likes drawing pictures. (d) Sam lives in a small house.",
-            commonErrors: ["Giving 'five' for Sam — that is Ana's age.", "Writing 'Ana like drawing' instead of 'likes'."],
+            finalAnswer:
+              "(a) eight (b) football and swimming (c) Ana likes drawing pictures. (d) Sam lives in a small house.",
+            commonErrors: [
+              "Giving 'five' for Sam — that is Ana's age.",
+              "Writing 'Ana like drawing' instead of 'likes'.",
+            ],
             examinerNote: "(c) and (d) must be true to the text.",
           },
         },
@@ -172,13 +306,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Describing word", statement: "An adjective tells us what something is like: 'black', 'big', 'happy'." },
+              {
+                kind: "definition",
+                name: "Describing word",
+                statement:
+                  "An adjective tells us what something is like: 'black', 'big', 'happy'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'black' describes the cat's colour.", working: "black", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'black' describes the cat's colour.",
+                working: "black",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** black",
-            commonErrors: ["Choosing 'cat' — that is the thing, not the description."],
+            commonErrors: [
+              "Choosing 'cat' — that is the thing, not the description.",
+            ],
             examinerNote: "B1 for (c).",
           },
         },
@@ -199,13 +346,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sentence patterns", statement: "English statements follow Subject + Verb + Object: 'I (S) like (V) apples (O).'" },
+              {
+                kind: "convention",
+                name: "Sentence patterns",
+                statement:
+                  "English statements follow Subject + Verb + Object: 'I (S) like (V) apples (O).'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'I like apples' has subject, verb, object in order.", working: "I like apples", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'I like apples' has subject, verb, object in order.",
+                working: "I like apples",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** I like apples",
-            commonErrors: ["Keeping first-language word order like 'Apples I like'."],
+            commonErrors: [
+              "Keeping first-language word order like 'Apples I like'.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -229,11 +389,28 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in texts", statement: "Numbers appear as words or digits; match them to the right noun." },
+              {
+                kind: "skill",
+                name: "Numbers in texts",
+                statement:
+                  "Numbers appear as words or digits; match them to the right noun.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'two brothers'.", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'one sister'.", working: "1", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'two brothers'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'one sister'.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 1",
             commonErrors: ["Swapping brothers and sisters."],
@@ -248,14 +425,32 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Like + noun", statement: "'I like' + noun expresses a preference: 'I like pizza.'" },
+              {
+                kind: "convention",
+                name: "Like + noun",
+                statement:
+                  "'I like' + noun expresses a preference: 'I like pizza.'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — sentence uses 'I like' + a food with correct word order.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — capital letter and full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence uses 'I like' + a food with correct word order.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — capital letter and full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'I like pizza.'",
-            commonErrors: ["'I like am pizza' — adding an extra verb.", "Missing full stop."],
+            commonErrors: [
+              "'I like am pizza' — adding an extra verb.",
+              "Missing full stop.",
+            ],
             examinerNote: "Content must be the student's true preference.",
           },
         },
@@ -276,13 +471,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Do-questions", statement: "Yes/no questions use Do/Does + subject + base verb: 'Do you like tea?'" },
+              {
+                kind: "convention",
+                name: "Do-questions",
+                statement:
+                  "Yes/no questions use Do/Does + subject + base verb: 'Do you like tea?'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — recognise the correct question pattern.", working: "Do you like tea?", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — recognise the correct question pattern.",
+                working: "Do you like tea?",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Do you like tea?",
-            commonErrors: ["Choosing a statement with a question mark — word order is still wrong."],
+            commonErrors: [
+              "Choosing a statement with a question mark — word order is still wrong.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -296,20 +504,37 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "Skip the whole page" },
               { id: "b", text: "Ask the teacher immediately" },
-              { id: "c", text: "Guess the meaning from the picture and context" },
+              {
+                id: "c",
+                text: "Guess the meaning from the picture and context",
+              },
               { id: "d", text: "Stop and translate every word" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Guessing from context", statement: "Pictures and surrounding words give clues to a new word's meaning." },
+              {
+                kind: "skill",
+                name: "Guessing from context",
+                statement:
+                  "Pictures and surrounding words give clues to a new word's meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — guess first, then check a dictionary.", working: "guess from context", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — guess first, then check a dictionary.",
+                working: "guess from context",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** Guess the meaning from the picture and context",
-            commonErrors: ["Stopping the whole reading to translate — breaks the flow."],
+            finalAnswer:
+              "**(c)** Guess the meaning from the picture and context",
+            commonErrors: [
+              "Stopping the whole reading to translate — breaks the flow.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -334,12 +559,35 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers as words", statement: "Number words like 'seven', 'twelve', 'five' carry the values." },
+              {
+                kind: "skill",
+                name: "Numbers as words",
+                statement:
+                  "Number words like 'seven', 'twelve', 'five' carry the values.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'A week has seven days.'", working: "7", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'A year has twelve months.'", working: "12", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'five fingers on one hand'.", working: "5", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'A week has seven days.'",
+                working: "7",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'A year has twelve months.'",
+                working: "12",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'five fingers on one hand'.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 7 (b) 12 (c) 5",
             commonErrors: ["Writing 'ten' for fingers — that is toes."],
@@ -354,15 +602,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Personal sentence patterns", statement: "'I am + adjective', 'I have got + noun', 'I like + noun/-ing' are core beginner patterns." },
+              {
+                kind: "convention",
+                name: "Personal sentence patterns",
+                statement:
+                  "'I am + adjective', 'I have got + noun', 'I like + noun/-ing' are core beginner patterns.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — a correct 'I am...' sentence.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — a correct 'I have got...' sentence.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — a correct 'I like...' sentence; all with capitals and full stops.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — a correct 'I am...' sentence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — a correct 'I have got...' sentence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — a correct 'I like...' sentence; all with capitals and full stops.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I am ten years old. I have got a dog. I like football.'",
-            commonErrors: ["'I have got' missing 'got', or 'I am like' instead of 'I like'."],
+            finalAnswer:
+              "e.g. 'I am ten years old. I have got a dog. I like football.'",
+            commonErrors: [
+              "'I have got' missing 'got', or 'I am like' instead of 'I like'.",
+            ],
             examinerNote: "All three patterns must appear correctly.",
           },
         },
@@ -383,13 +654,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be agreement", statement: "'She' takes 'is': I am, he/she/it is, you/we/they are." },
+              {
+                kind: "convention",
+                name: "Be agreement",
+                statement:
+                  "'She' takes 'is': I am, he/she/it is, you/we/they are.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she' requires 'is'.", working: "She is", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'she' requires 'is'.",
+                working: "She is",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** She is my friend.",
-            commonErrors: ["Choosing 'are' or 'am' — wrong agreement for 'she'."],
+            commonErrors: [
+              "Choosing 'are' or 'am' — wrong agreement for 'she'.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -410,13 +693,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word order", statement: "English follows subject-verb-object; time words like 'yesterday' often go at the end." },
+              {
+                kind: "convention",
+                name: "Word order",
+                statement:
+                  "English follows subject-verb-object; time words like 'yesterday' often go at the end.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I went to the park yesterday' is correct SVO order.", working: "I went to the park yesterday", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I went to the park yesterday' is correct SVO order.",
+                working: "I went to the park yesterday",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** I went to the park yesterday",
-            commonErrors: ["Putting 'yesterday' in the middle — it sounds unnatural."],
+            commonErrors: [
+              "Putting 'yesterday' in the middle — it sounds unnatural.",
+            ],
             examinerNote: "D1 for (a).",
           },
         },
@@ -435,21 +731,58 @@ export const lesson12: Lesson = {
             { label: "a", prompt: "What time does Ben get up?", marks: 1 },
             { label: "b", prompt: "How does Ben travel to school?", marks: 1 },
             { label: "c", prompt: "When does school start?", marks: 1 },
-            { label: "d", prompt: "Put the day in order using 'First', 'Then' and 'At the end'.", marks: 1 },
+            {
+              label: "d",
+              prompt:
+                "Put the day in order using 'First', 'Then' and 'At the end'.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sequencing a day", statement: "Times and sequence markers organise events in order." },
+              {
+                kind: "skill",
+                name: "Sequencing a day",
+                statement:
+                  "Times and sequence markers organise events in order.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Ben gets up at seven.'", working: "seven o'clock", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'He walks to school.'", working: "walks", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'School starts at nine.'", working: "nine o'clock", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — events in order with sequence markers, e.g. 'First he gets up... Then he walks to school... At the end he has lunch.'", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'Ben gets up at seven.'",
+                working: "seven o'clock",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'He walks to school.'",
+                working: "walks",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'School starts at nine.'",
+                working: "nine o'clock",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — events in order with sequence markers, e.g. 'First he gets up... Then he walks to school... At the end he has lunch.'",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) at seven (b) he walks (c) at nine (d) ordered retelling with First/Then/At the end.",
-            commonErrors: ["Answering 'half past seven' for getting up — that is breakfast."],
+            finalAnswer:
+              "(a) at seven (b) he walks (c) at nine (d) ordered retelling with First/Then/At the end.",
+            commonErrors: [
+              "Answering 'half past seven' for getting up — that is breakfast.",
+            ],
             examinerNote: "(d) must keep events in the text's order.",
           },
         },
@@ -474,15 +807,44 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Totals are found by adding; 'the rest' means what remains." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Totals are found by adding; 'the rest' means what remains.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 12 girls + 14 boys = 26 students.", working: "26", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'Five students have got a dog.'", working: "5", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — students with pets: 5 + 3 = 8, so 'the rest' = 26 - 8.", working: "18", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — 12 girls + 14 boys = 26 students.",
+                working: "26",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'Five students have got a dog.'",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — students with pets: 5 + 3 = 8, so 'the rest' = 26 - 8.",
+                working: "18",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 26 (b) 5 (c) 18",
-            commonErrors: ["Writing 3 for (c) — that is the number with a cat.", "Forgetting to subtract pet owners from the total."],
+            commonErrors: [
+              "Writing 3 for (c) — that is the number with a cat.",
+              "Forgetting to subtract pet owners from the total.",
+            ],
             examinerNote: "(c) requires 26 - (5 + 3) = 18.",
           },
         },
@@ -491,7 +853,8 @@ export const lesson12: Lesson = {
     {
       id: "mla1-u1-short-stories",
       title: "Reading very short stories",
-      skill: "Follow a simple story: identify characters, setting, what happens and how it ends.",
+      skill:
+        "Follow a simple story: identify characters, setting, what happens and how it ends.",
       lesson: {
         sections: [
           {
@@ -508,11 +871,17 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Story elements", statement: "Who (characters) + Where (setting) + What happens (events) + Ending" },
+          {
+            name: "Story elements",
+            statement:
+              "Who (characters) + Where (setting) + What happens (events) + Ending",
+          },
         ],
         workedExample: {
-          problem: "Story: 'A little bird sat on a branch. It sang a beautiful song. A cat heard the song and ran to the tree.' What happens at the end?",
-          solution: "A cat hears the bird's song and runs toward the tree — a moment of danger or surprise.",
+          problem:
+            "Story: 'A little bird sat on a branch. It sang a beautiful song. A cat heard the song and ran to the tree.' What happens at the end?",
+          solution:
+            "A cat hears the bird's song and runs toward the tree — a moment of danger or surprise.",
         },
       },
       questions: [
@@ -533,10 +902,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Setting", statement: "The place and time in which a story happens." },
+              {
+                kind: "definition",
+                name: "Setting",
+                statement: "The place and time in which a story happens.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — setting = where/when; characters = who.", working: "setting = where and when", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — setting = where/when; characters = who.",
+                working: "setting = where and when",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Where and when the story happens",
             commonErrors: ["Confusing setting with characters."],
@@ -557,15 +936,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story comprehension", statement: "Characters, setting and ending can each be located in the text." },
+              {
+                kind: "skill",
+                name: "Story comprehension",
+                statement:
+                  "Characters, setting and ending can each be located in the text.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the main character is Tom.", working: "Tom", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — setting is the park.", working: "the park", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — ending: a boy gives Tom a new ball and Tom is happy.", working: "He gets a new ball and is happy.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — the main character is Tom.",
+                working: "Tom",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — setting is the park.",
+                working: "the park",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — ending: a boy gives Tom a new ball and Tom is happy.",
+                working: "He gets a new ball and is happy.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Tom; the park; Tom receives a new ball and is happy.",
-            commonErrors: ["Answering 'football' as the setting — it is the activity, not the place."],
+            commonErrors: [
+              "Answering 'football' as the setting — it is the activity, not the place.",
+            ],
             examinerNote: "Accept 'a boy' as the giver.",
           },
         },
@@ -583,16 +985,40 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inference from text", statement: "Reasons can be inferred by linking events: boat far away + wind strong + worried." },
+              {
+                kind: "skill",
+                name: "Inference from text",
+                statement:
+                  "Reasons can be inferred by linking events: boat far away + wind strong + worried.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the wind was strong and the boat went far away from Mia.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — a boat far away on a lake is dangerous or could be lost.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — so she was worried for the boat's safety.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the wind was strong and the boat went far away from Mia.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — a boat far away on a lake is dangerous or could be lost.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — so she was worried for the boat's safety.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "The wind was strong and her boat went far away, so she feared it was lost or in danger.",
-            commonErrors: ["Saying she was worried 'about the weather' without linking it to the boat."],
-            examinerNote: "Must connect events, not just repeat 'she was worried'.",
+            finalAnswer:
+              "The wind was strong and her boat went far away, so she feared it was lost or in danger.",
+            commonErrors: [
+              "Saying she was worried 'about the weather' without linking it to the boat.",
+            ],
+            examinerNote:
+              "Must connect events, not just repeat 'she was worried'.",
           },
         },
         {
@@ -609,25 +1035,84 @@ export const lesson12: Lesson = {
           parts: [
             { label: "a", prompt: "When does the story happen?", marks: 1 },
             { label: "b", prompt: "What is Leo's secret?", marks: 1 },
-            { label: "c", prompt: "Why does Leo put the card back in his pocket?", marks: 2 },
-            { label: "d", prompt: "Retell the story in three or four sentences using 'First', 'Then' and 'At the end'.", marks: 3 },
+            {
+              label: "c",
+              prompt: "Why does Leo put the card back in his pocket?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Retell the story in three or four sentences using 'First', 'Then' and 'At the end'.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Retelling", statement: "A retelling keeps the main events in order using simple past tense." },
+              {
+                kind: "skill",
+                name: "Retelling",
+                statement:
+                  "A retelling keeps the main events in order using simple past tense.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'It was Saturday morning.'", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — a card he made at school (a gift for his mum).", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — Aunt Rosa is coming to visit, so Leo goes to the door.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — the phone call interrupts his plan to give the card.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion C: Speaking — retelling in order: Leo makes/hides a card, wants to give it to mum, Aunt Rosa calls, Leo goes to the door.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — sequence markers 'First/Then/At the end' used.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — mostly accurate simple past tense and punctuation.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'It was Saturday morning.'",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — a card he made at school (a gift for his mum).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — Aunt Rosa is coming to visit, so Leo goes to the door.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — the phone call interrupts his plan to give the card.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — retelling in order: Leo makes/hides a card, wants to give it to mum, Aunt Rosa calls, Leo goes to the door.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — sequence markers 'First/Then/At the end' used.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — mostly accurate simple past tense and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) Saturday morning (b) a card/gift he made for his mum (c) Aunt Rosa is coming, so he goes to the door (d) ordered retelling with sequence markers.",
-            commonErrors: ["Retelling events out of order.", "Using present tense throughout."],
+            finalAnswer:
+              "(a) Saturday morning (b) a card/gift he made for his mum (c) Aunt Rosa is coming, so he goes to the door (d) ordered retelling with sequence markers.",
+            commonErrors: [
+              "Retelling events out of order.",
+              "Using present tense throughout.",
+            ],
             examinerNote: "(d) requires 3-4 sentences covering main events.",
           },
         },
@@ -648,10 +1133,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Character", statement: "Characters are the people or animals who take part in a story." },
+              {
+                kind: "definition",
+                name: "Character",
+                statement:
+                  "Characters are the people or animals who take part in a story.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — characters = who is in the story.", working: "people or animals", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — characters = who is in the story.",
+                working: "people or animals",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** The people or animals in the story",
             commonErrors: ["Confusing characters with the setting."],
@@ -675,13 +1171,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Finding the setting", statement: "The setting is the place named in the story — here, 'the park'." },
+              {
+                kind: "skill",
+                name: "Finding the setting",
+                statement:
+                  "The setting is the place named in the story — here, 'the park'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'in the park' gives the place.", working: "the park", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'in the park' gives the place.",
+                working: "the park",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** In the park",
-            commonErrors: ["Choosing 'school' — that word is not in the story."],
+            commonErrors: [
+              "Choosing 'school' — that word is not in the story.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -706,12 +1215,38 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in stories", statement: "Times and quantities in stories are key details to extract." },
+              {
+                kind: "skill",
+                name: "Numbers in stories",
+                statement:
+                  "Times and quantities in stories are key details to extract.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Ben ran the race in thirty seconds.'", working: "30", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'Kim ran in twenty-five seconds.'", working: "25", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'Ana ran in twenty-eight seconds.'", working: "28", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — 'Ben ran the race in thirty seconds.'",
+                working: "30",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'Kim ran in twenty-five seconds.'",
+                working: "25",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'Ana ran in twenty-eight seconds.'",
+                working: "28",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 30 (b) 25 (c) 28",
             commonErrors: ["Swapping Ana's and Ben's times."],
@@ -726,15 +1261,31 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Identifying the ending", statement: "The ending is how the story finishes — the last events." },
+              {
+                kind: "skill",
+                name: "Identifying the ending",
+                statement:
+                  "The ending is how the story finishes — the last events.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — sentence correctly describes the story's ending.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — complete sentence with capital letter and full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — sentence correctly describes the story's ending.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — complete sentence with capital letter and full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'At the end, the dragon saves the village.'",
             commonErrors: ["Describing the beginning instead of the ending."],
-            examinerNote: "Ending must match the student's own favourite story.",
+            examinerNote:
+              "Ending must match the student's own favourite story.",
           },
         },
         {
@@ -754,13 +1305,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pronoun reference", statement: "'It' usually refers back to the subject of the previous sentence — the dog." },
+              {
+                kind: "skill",
+                name: "Pronoun reference",
+                statement:
+                  "'It' usually refers back to the subject of the previous sentence — the dog.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'It' = the dog, the subject of the first sentence.", working: "the dog", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'It' = the dog, the subject of the first sentence.",
+                working: "the dog",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** The dog",
-            commonErrors: ["Choosing 'the gate' — that is where the dog ran, not who 'it' is."],
+            commonErrors: [
+              "Choosing 'the gate' — that is where the dog ran, not who 'it' is.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -774,19 +1338,37 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "The story was about many interesting things" },
               { id: "b", text: "Then the hero did a thing and stuff happened" },
-              { id: "c", text: "Once upon a time there was a very long and complicated tale" },
-              { id: "d", text: "First the cat sat on the mat. Then the dog ran in." },
+              {
+                id: "c",
+                text: "Once upon a time there was a very long and complicated tale",
+              },
+              {
+                id: "d",
+                text: "First the cat sat on the mat. Then the dog ran in.",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Retelling", statement: "A good retelling gives the main events in order with simple, correct sentences." },
+              {
+                kind: "skill",
+                name: "Retelling",
+                statement:
+                  "A good retelling gives the main events in order with simple, correct sentences.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — (b) has ordered events in clear simple English.", working: "First... Then...", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — (b) has ordered events in clear simple English.",
+                working: "First... Then...",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(d)** First the cat sat on the mat. Then the dog ran in.",
+            finalAnswer:
+              "**(d)** First the cat sat on the mat. Then the dog ran in.",
             commonErrors: ["Choosing a vague sentence with no real events."],
             examinerNote: "C1 for (b).",
           },
@@ -812,15 +1394,39 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in stories", statement: "Quantities in a story answer 'how many' questions." },
+              {
+                kind: "skill",
+                name: "Numbers in stories",
+                statement: "Quantities in a story answer 'how many' questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Mia had ten coins.'", working: "10", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'She bought three toys.'", working: "3", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'She had four coins left.'", working: "4", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'Mia had ten coins.'",
+                working: "10",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'She bought three toys.'",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'She had four coins left.'",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 10 (b) 3 (c) 4",
-            commonErrors: ["Writing 'two' — that is the cost of each toy, not the coins left."],
+            commonErrors: [
+              "Writing 'two' — that is the cost of each toy, not the coins left.",
+            ],
             examinerNote: "Accept number words.",
           },
         },
@@ -838,16 +1444,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story events", statement: "The main event is what happens; characters in danger are those at risk in the story." },
+              {
+                kind: "skill",
+                name: "Story events",
+                statement:
+                  "The main event is what happens; characters in danger are those at risk in the story.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main event: the cat walks towards the bird and the bird flies away.", working: "cat approaches, bird escapes", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — the bird is in danger from the hungry cat.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — answers are complete, clear sentences.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main event: the cat walks towards the bird and the bird flies away.",
+                working: "cat approaches, bird escapes",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — the bird is in danger from the hungry cat.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — answers are complete, clear sentences.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "The cat walks towards the bird and the bird flies away; the bird is in danger.",
-            commonErrors: ["Saying the cat is in danger — the cat is the hunter, not the hunted."],
-            examinerNote: "Main event must include both the threat and the escape.",
+            finalAnswer:
+              "The cat walks towards the bird and the bird flies away; the bird is in danger.",
+            commonErrors: [
+              "Saying the cat is in danger — the cat is the hunter, not the hunted.",
+            ],
+            examinerNote:
+              "Main event must include both the threat and the escape.",
           },
         },
         {
@@ -867,10 +1498,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Ending", statement: "The ending is the part where the story finishes — the final events." },
+              {
+                kind: "definition",
+                name: "Ending",
+                statement:
+                  "The ending is the part where the story finishes — the final events.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — ending = how the story finishes.", working: "how the story finishes", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — ending = how the story finishes.",
+                working: "how the story finishes",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** How the story finishes",
             commonErrors: ["Confusing ending with beginning."],
@@ -900,13 +1542,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story endings", statement: "The ending resolves the problem — here, the kite is rescued." },
+              {
+                kind: "skill",
+                name: "Story endings",
+                statement:
+                  "The ending resolves the problem — here, the kite is rescued.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — the friend helps and they get the kite down; Max is happy.", working: "friend helps, kite saved", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — the friend helps and they get the kite down; Max is happy.",
+                working: "friend helps, kite saved",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Max's friend helps him get the kite down",
-            commonErrors: ["Choosing (d) — 'sad' belongs to the middle, not the happy ending."],
+            commonErrors: [
+              "Choosing (d) — 'sad' belongs to the middle, not the happy ending.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -922,25 +1577,72 @@ export const lesson12: Lesson = {
           },
           stem: "Read the story and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Who are the characters in the story?", marks: 1 },
-            { label: "b", prompt: "What do Rina and her grandmother do every Saturday?", marks: 1 },
+            {
+              label: "a",
+              prompt: "Who are the characters in the story?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "What do Rina and her grandmother do every Saturday?",
+              marks: 1,
+            },
             { label: "c", prompt: "What did they plant last week?", marks: 1 },
-            { label: "d", prompt: "Retell the story in three sentences using 'Every week', 'Last week' and 'Now'.", marks: 1 },
+            {
+              label: "d",
+              prompt:
+                "Retell the story in three sentences using 'Every week', 'Last week' and 'Now'.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story comprehension and retelling", statement: "Characters, routine events and recent events can each be found in the text." },
+              {
+                kind: "skill",
+                name: "Story comprehension and retelling",
+                statement:
+                  "Characters, routine events and recent events can each be found in the text.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — Rina and her grandmother.", working: "Rina and her grandmother", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'help her grandmother in the garden... plant flowers and grow vegetables.'", working: "garden work: flowers and vegetables", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'they planted tomatoes.'", working: "tomatoes", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — three sentences in time order using the given markers.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — Rina and her grandmother.",
+                working: "Rina and her grandmother",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'help her grandmother in the garden... plant flowers and grow vegetables.'",
+                working: "garden work: flowers and vegetables",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'they planted tomatoes.'",
+                working: "tomatoes",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — three sentences in time order using the given markers.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) Rina and her grandmother (b) garden work — flowers and vegetables (c) tomatoes (d) ordered retelling.",
-            commonErrors: ["Answering 'flowers' for (c) — that is the usual activity; tomatoes were planted last week."],
-            examinerNote: "(d) must keep the time order: routine, last week, now.",
+            finalAnswer:
+              "(a) Rina and her grandmother (b) garden work — flowers and vegetables (c) tomatoes (d) ordered retelling.",
+            commonErrors: [
+              "Answering 'flowers' for (c) — that is the usual activity; tomatoes were planted last week.",
+            ],
+            examinerNote:
+              "(d) must keep the time order: routine, last week, now.",
           },
         },
         {
@@ -964,15 +1666,44 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in stories", statement: "Quantities answer how-many questions; 'left' means remaining." },
+              {
+                kind: "skill",
+                name: "Numbers in stories",
+                statement:
+                  "Quantities answer how-many questions; 'left' means remaining.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Sara made twenty cups of lemonade.'", working: "20", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'sold fifteen cups on Saturday'.", working: "15", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'Only one cup was left.' (20 - 15 - 4 = 1 confirms).", working: "1", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — 'Sara made twenty cups of lemonade.'",
+                working: "20",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'sold fifteen cups on Saturday'.",
+                working: "15",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'Only one cup was left.' (20 - 15 - 4 = 1 confirms).",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 20 (b) 15 (c) 1",
-            commonErrors: ["Writing 'four' for (c) — that is Sunday sales.", "Answering (c) as 19 — cups left means unsold, which is 1."],
+            commonErrors: [
+              "Writing 'four' for (c) — that is Sunday sales.",
+              "Answering (c) as 19 — cups left means unsold, which is 1.",
+            ],
             examinerNote: "Accept number words.",
           },
         },

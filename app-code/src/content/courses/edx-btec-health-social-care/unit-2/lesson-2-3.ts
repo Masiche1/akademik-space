@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson203: Lesson = {
   id: "edxbtechsc-u2-lesson-2-3",
@@ -41,10 +42,12 @@ export const lesson203: Lesson = {
           {
             heading: "Child health",
             body: "Childhood is a period of rapid growth making good nutrition, sleep, immunisation and safety critical. The **NHS childhood programme** includes developmental checks, vaccinations and health visitor support.\n\n**Immunisation** trains the immune system safely — the UK schedule protects against measles, mumps, rubella, diphtheria, tetanus, pertussis, polio, meningitis, HPV and others. Herd immunity protects those who cannot be vaccinated (infants, immunocompromised).",
+            figure: processFigure([{"title":"Childhood is a period of rapid grow…","icon":"arrow-right"},{"title":"The NHS childhood programme include…","icon":"flask"},{"title":"Immunisation trains the immune syst…","icon":"check-circle"},{"title":"Herd immunity protects those who ca…","icon":"book-open"}], { caption: "Child health" }),
           },
           {
             heading: "Adolescent health",
             body: "Adolescence brings unique challenges: mental health problems emerge (anxiety, depression, self-harm), risk-taking increases (substances, unprotected sex, dangerous driving), body image issues and eating disorders rise.\n\nHealth promotion must be youth-appropriate: confidential services, peer education, digital engagement. School-based PHSE covers puberty, relationships, drugs and mental health.",
+            figure: processFigure([{"title":"Adolescence brings unique challenge…","icon":"arrow-right"},{"title":"Health promotion must be youth-appr…","icon":"flask"},{"title":"School-based PHSE covers puberty, r…","icon":"check-circle"}], { caption: "Adolescent health" }),
           },
         ],
         keyFormulas: [
@@ -62,6 +65,7 @@ export const lesson203: Lesson = {
           problem: "Why vaccinate healthy children?",
           solution:
             "Vaccines prevent serious disease, protect vulnerable contacts via herd immunity, and are far safer than the diseases they prevent.",
+          figure: acctTable(["Key point"], [["Vaccines prevent serious disease, protect vulnerable contacts via herd immunity…"]], { caption: "Why vaccinate healthy children?" }),
         },
       },
       questions: [
@@ -282,10 +286,12 @@ export const lesson203: Lesson = {
           {
             heading: "Adult health and screening",
             body: "Adulthood health focuses on **prevention and early detection**: NHS screening programmes cover breast (mammography), cervical (smear), bowel (FOBT/home kit), abdominal aortic aneurysm and diabetic retinopathy. Screening detects disease early when treatment is most effective.\n\n**Health promotion** targets modifiable risks: smoking cessation, alcohol reduction, weight management, physical activity, mental health awareness. GP health checks (NHS Health Check, 40–74) assess cardiovascular and diabetes risk.",
+            figure: acctTable(["Key point"], [["Adulthood health focuses on prevention and early detection: NHS screening progr…"],["Screening detects disease early when treatment is most effective."],["Health promotion targets modifiable risks: smoking cessation, alcohol reduction…"],["GP health checks (NHS Health Check, 40–74) assess cardiovascular and diabetes r…"]], { caption: "Adult health and screening" }),
           },
           {
             heading: "Older adult health",
             body: "Older adulthood (65+) faces **multimorbidity** — multiple chronic conditions (arthritis, diabetes, heart disease, dementia) requiring coordinated care. Frailty — reduced physiological reserve — increases vulnerability to stressors like falls and infections.\n\nKey needs: falls prevention, medication review (polypharmacy risks), social connection (loneliness is a health risk comparable to smoking), dignity and independence. **Healthy life expectancy** — years lived in good health — is the key policy metric.",
+            figure: acctTable(["Key point"], [["Older adulthood (65+) faces multimorbidity — multiple chronic conditions (arthr…"],["Frailty — reduced physiological reserve — increases vulnerability to stressors…"],["Key needs: falls prevention, medication review (polypharmacy risks), social con…"],["Healthy life expectancy — years lived in good health — is the key policy metric."]], { caption: "Older adult health" }),
           },
         ],
         keyFormulas: [
@@ -303,6 +309,7 @@ export const lesson203: Lesson = {
           problem: "Why does screening target 'well' people?",
           solution:
             "Early detection before symptoms — treatment is more effective and less costly; screening only works if the condition is treatable at the detected stage.",
+          figure: acctTable(["Key point"], [["Early detection before symptoms — treatment is more effective and less costly…"]], { caption: "Why does screening target 'well' people?" }),
         },
       },
       questions: [
@@ -511,6 +518,43 @@ export const lesson203: Lesson = {
             finalAnswer:
               "(a) falls/social/chronic (b) exercise classes/community groups/medication review (c) extend healthy years via prevention",
             commonErrors: ["Generic elderly care.", "No HLE understanding."],
+          },
+        },
+        {
+          id: "edxbtechsc-u2-l3-adult-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Health Across the Lifespan — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { coordFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson72: Lesson = {
   id: "cial-m-u7-lesson-7-2",
@@ -41,6 +42,39 @@ export const lesson72: Lesson = {
           {
             heading: "Writing the equation",
             body: "Line through point A with position vector $\\mathbf{a}$ and direction $\\mathbf{d}$: $\\mathbf{r} = \\mathbf{a} + \\lambda\\mathbf{d}$. Component form: $x = a_1 + \\lambda d_1$, $y = a_2 + \\lambda d_2$, $z = a_3 + \\lambda d_3$.",
+            figure: coordFigure({
+              view: { x: [-1, 6], y: [-1, 5] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [1, 2],
+                    [5, 4],
+                  ],
+                },
+                {
+                  t: "point",
+                  at: [1, 2],
+                  label: "$A$",
+                  labelOffset: [-0.7, -0.5],
+                },
+                { t: "segment", from: [1, 2], to: [3, 3], arrow: true },
+                {
+                  t: "label",
+                  at: [2, 2.6],
+                  text: "$\\mathbf{d}=(2,1)$",
+                  offset: [0.3, 0.3],
+                },
+                {
+                  t: "label",
+                  at: [3, 1.6],
+                  text: "$\\lambda$",
+                  offset: [0.2, -0.3],
+                },
+              ],
+              caption:
+                "$\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$: each $\\lambda$ slides the point along the line.",
+            }),
           },
           {
             heading: "Finding intersections",
@@ -67,6 +101,39 @@ export const lesson72: Lesson = {
             "Find where $\\mathbf{r} = \\begin{pmatrix}1\\\\0\\\\2\\end{pmatrix} + \\lambda\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$ meets the x-axis.",
           solution:
             "y=0: $0 + \\lambda = 0$, λ=0 → point (1,0,2)? Check: λ=0 gives (1,0,2); y=0 requires λ=0? y = λ → λ=0; then point (1,0,2).",
+          figure: coordFigure({
+            view: { x: [-1, 6], y: [-2, 4] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [1, 0],
+                  [5, 2],
+                ],
+              },
+              {
+                t: "point",
+                at: [1, 0],
+                label: "$(1,0)$",
+                labelOffset: [-0.9, -0.6],
+              },
+              { t: "segment", from: [1, 0], to: [3, 1], arrow: true },
+              {
+                t: "label",
+                at: [2, 0.7],
+                text: "$\\mathbf{d}=(2,1)$",
+                offset: [0.3, 0.3],
+              },
+              {
+                t: "label",
+                at: [4.5, 0.2],
+                text: "$x$-axis",
+                offset: [0, -0.5],
+              },
+            ],
+            caption:
+              "2-D analogue: $\\mathbf{r}=(1,0)+\\lambda(2,1)$; the axis crossing is found by setting the other coordinate to zero.",
+          }),
         },
       },
       questions: [
@@ -279,7 +346,8 @@ export const lesson72: Lesson = {
               {
                 kind: "definition",
                 name: "Vector line",
-                statement: "The line passes through the point vector $\\mathbf{a}$.",
+                statement:
+                  "The line passes through the point vector $\\mathbf{a}$.",
               },
             ],
             steps: [
@@ -291,7 +359,9 @@ export const lesson72: Lesson = {
               },
             ],
             finalAnswer: "**(d)** $(1, 2)$",
-            commonErrors: ["Confusing the direction vector with a point on the line."],
+            commonErrors: [
+              "Confusing the direction vector with a point on the line.",
+            ],
           },
         },
         {
@@ -356,7 +426,9 @@ export const lesson72: Lesson = {
               },
             ],
             finalAnswer: "**(b)** $\\begin{pmatrix}1\\\\2\\end{pmatrix}$",
-            commonErrors: ["Adding the position vectors instead of subtracting."],
+            commonErrors: [
+              "Adding the position vectors instead of subtracting.",
+            ],
           },
         },
         {
@@ -408,12 +480,14 @@ export const lesson72: Lesson = {
               {
                 kind: "technique",
                 name: "Point on line",
-                statement: "Substitute a value of $\\lambda$ and check both components.",
+                statement:
+                  "Substitute a value of $\\lambda$ and check both components.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\lambda = 1$ gives $\\begin{pmatrix}1+2\\\\2-1\\end{pmatrix} = \\begin{pmatrix}3\\\\1\\end{pmatrix}$, i.e. $(3, 1)$.",
+                reasoning:
+                  "$\\lambda = 1$ gives $\\begin{pmatrix}1+2\\\\2-1\\end{pmatrix} = \\begin{pmatrix}3\\\\1\\end{pmatrix}$, i.e. $(3, 1)$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -497,17 +571,20 @@ export const lesson72: Lesson = {
               {
                 kind: "technique",
                 name: "Intersection",
-                statement: "Set the lines equal and solve for $\\lambda$ and $\\mu$.",
+                statement:
+                  "Set the lines equal and solve for $\\lambda$ and $\\mu$.",
               },
             ],
             steps: [
               {
-                reasoning: "$1 + \\lambda = 3 + 2\\mu$ and $1 + 2\\lambda = -1 + \\mu$.",
+                reasoning:
+                  "$1 + \\lambda = 3 + 2\\mu$ and $1 + 2\\lambda = -1 + \\mu$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "From the second: $\\mu = 2 + 2\\lambda$; substitute: $1 + \\lambda = 3 + 4 + 4\\lambda$.",
+                reasoning:
+                  "From the second: $\\mu = 2 + 2\\lambda$; substitute: $1 + \\lambda = 3 + 4 + 4\\lambda$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -546,7 +623,8 @@ export const lesson72: Lesson = {
               {
                 kind: "definition",
                 name: "Parallel lines",
-                statement: "Directions are scalar multiples: $\\begin{pmatrix}2\\\\4\\end{pmatrix} = -2\\begin{pmatrix}-1\\\\-2\\end{pmatrix}$.",
+                statement:
+                  "Directions are scalar multiples: $\\begin{pmatrix}2\\\\4\\end{pmatrix} = -2\\begin{pmatrix}-1\\\\-2\\end{pmatrix}$.",
               },
             ],
             steps: [
@@ -558,7 +636,9 @@ export const lesson72: Lesson = {
               },
             ],
             finalAnswer: "**(d)** Parallel",
-            commonErrors: ["Assuming a negative scalar multiple means perpendicular."],
+            commonErrors: [
+              "Assuming a negative scalar multiple means perpendicular.",
+            ],
           },
         },
         {
@@ -585,14 +665,21 @@ export const lesson72: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "From the second, $t = \\frac{2-\\mu}{2}$; substituting gives $\\mu = 2$, $t = 0$.",
+                reasoning:
+                  "From the second, $t = \\frac{2-\\mu}{2}$; substituting gives $\\mu = 2$, $t = 0$.",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Intersection at $\\mu = 2$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Intersection at $\\mu = 2$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$2$",
-            commonErrors: ["Forgetting to check the solution in both components."],
+            commonErrors: [
+              "Forgetting to check the solution in both components.",
+            ],
           },
         },
         {
@@ -621,13 +708,16 @@ export const lesson72: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\cos\\theta = \\frac{1}{\\sqrt{2}}$, so $\\theta = 45°$.",
+                reasoning:
+                  "$\\cos\\theta = \\frac{1}{\\sqrt{2}}$, so $\\theta = 45°$.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "**(d)** $45°$",
-            commonErrors: ["Using the angle between position vectors instead of directions."],
+            commonErrors: [
+              "Using the angle between position vectors instead of directions.",
+            ],
           },
         },
         {
@@ -636,7 +726,11 @@ export const lesson72: Lesson = {
           totalMarks: 10,
           stem: "Vector equations of lines.",
           parts: [
-            { label: "a", prompt: "State the vector equation of a line.", marks: 1 },
+            {
+              label: "a",
+              prompt: "State the vector equation of a line.",
+              marks: 1,
+            },
             {
               label: "b",
               prompt: "Line through (0, 4) with direction (1, -2)?",
@@ -696,7 +790,8 @@ export const lesson72: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "$\\begin{pmatrix}2\\\\4\\end{pmatrix} = 2\\begin{pmatrix}1\\\\2\\end{pmatrix}$.",
+                reasoning:
+                  "$\\begin{pmatrix}2\\\\4\\end{pmatrix} = 2\\begin{pmatrix}1\\\\2\\end{pmatrix}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -714,14 +809,97 @@ export const lesson72: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "$|\\mathbf{d}_1| = |\\mathbf{d}_2| = \\sqrt{2}$, so $\\cos\\theta = 0$.",
+                reasoning:
+                  "$|\\mathbf{d}_1| = |\\mathbf{d}_2| = \\sqrt{2}$, so $\\cos\\theta = 0$.",
                 marks: 1,
                 markCode: "M",
               },
-              { part: "e", reasoning: "$\\theta = 90°$.", marks: 1, markCode: "A" },
+              {
+                part: "e",
+                reasoning: "$\\theta = 90°$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "(a) r=a+λd (b) correct equation (c) set equal+solve (d) parallel (e) 90°",
+          },
+        },
+        {
+          id: "cial-m-u7-vl-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows two lines: $L_1$ through $(0,0)$ with direction $(1,1)$, and $L_2$ through $(2,0)$ with direction $(1,-1)$. Find the coordinates of their point of intersection.",
+          figure: coordFigure({
+            view: { x: [-1, 4], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-1, -1],
+                  [3, 3],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 2],
+                  [4, -2],
+                ],
+              },
+              { t: "point", at: [0, 0], label: "", labelOffset: [0.3, -0.4] },
+              {
+                t: "point",
+                at: [2, 0],
+                label: "$A(2,0)$",
+                labelOffset: [0.5, -0.6],
+              },
+              { t: "point", at: [1, 1], label: "$P$", labelOffset: [0.5, 0.3] },
+            ],
+            caption:
+              "$L_1: y=x$ and $L_2$ through $(2,0)$ with slope $-1$: solve simultaneously.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$", answer: 1, tolerance: 0.001 },
+              { label: "$y$", answer: 1, tolerance: 0.001 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Intersection of lines",
+                statement:
+                  "Set the two line equations equal and solve for the parameters.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$L_1: y=x$. $L_2$: through $(2,0)$ with direction $(1,-1)$ gives $y=-(x-2)=2-x$.",
+                working: "y=x,\\ y=2-x",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$x=2-x \\Rightarrow x=1$, so $y=1$.",
+                working: "(1,1)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Intersection point $(1,1)$.",
+                working: "P=(1,1)",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(1, 1)$",
+            commonErrors: [
+              "Solving $x=x$ style equations without using both line equations.",
+            ],
           },
         },
       ],
@@ -736,6 +914,38 @@ export const lesson72: Lesson = {
           {
             heading: "Vector equation of a plane",
             body: "Plane through point A with normal vector $\\mathbf{n}$: $\\mathbf{r} \\cdot \\mathbf{n} = \\mathbf{a} \\cdot \\mathbf{n}$. Alternatively, three points define a plane via cross product for normal.",
+            figure: coordFigure({
+              view: { x: [-1, 5], y: [-1, 5] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [1, 0.5],
+                    [4, 1.5],
+                    [3.5, 4],
+                    [0.5, 3],
+                  ],
+                  fill: "url(#g-blue)",
+                  label: "plane",
+                  labelAt: [2, 2.2],
+                },
+                { t: "segment", from: [2, 2], to: [3.4, 3.4], arrow: true },
+                {
+                  t: "point",
+                  at: [1, 0.5],
+                  label: "$A$",
+                  labelOffset: [-0.7, -0.6],
+                },
+                {
+                  t: "label",
+                  at: [3, 3.2],
+                  text: "$\\mathbf{n}$",
+                  offset: [0.3, 0.2],
+                },
+              ],
+              caption:
+                "The normal $\\mathbf{n}$ is perpendicular to every direction lying in the plane.",
+            }),
           },
           {
             heading: "Coplanarity test",
@@ -763,6 +973,39 @@ export const lesson72: Lesson = {
             "Find the equation of the plane through (1,0,0) with normal (2,1,0).",
           solution:
             "$\\mathbf{r}\\cdot\\begin{pmatrix}2\\\\1\\\\0\\end{pmatrix} = \\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}\\cdot\\begin{pmatrix}2\\\\1\\\\0\\end{pmatrix} = 2$, so $2x+y=2$.",
+          figure: coordFigure({
+            view: { x: [-1, 5], y: [-1, 5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 2],
+                  [4, -2],
+                ],
+              },
+              {
+                t: "point",
+                at: [1, 0],
+                label: "$(1,0)$",
+                labelOffset: [0.4, -0.6],
+              },
+              { t: "segment", from: [1, 0], to: [3, 1], arrow: true },
+              {
+                t: "label",
+                at: [2, 0.6],
+                text: "$\\mathbf{n}=(2,1)$",
+                offset: [0.3, 0.3],
+              },
+              {
+                t: "label",
+                at: [3.4, -1.8],
+                text: "$2x+y=2$",
+                offset: [0.3, 0.3],
+              },
+            ],
+            caption:
+              "2-D cross-section: the plane $2x+y=2$ appears as a line; $\\mathbf{n}=(2,1)$ is perpendicular to it.",
+          }),
         },
       },
       questions: [
@@ -993,7 +1236,8 @@ export const lesson72: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Normal vector is perpendicular to every direction in the plane.",
+                reasoning:
+                  "Normal vector is perpendicular to every direction in the plane.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1025,7 +1269,11 @@ export const lesson72: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Point lies on plane; value $= 6$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Point lies on plane; value $= 6$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$6$",
             commonErrors: ["Arithmetic slip in substitution."],
@@ -1042,12 +1290,14 @@ export const lesson72: Lesson = {
               {
                 kind: "technique",
                 name: "Plane",
-                statement: "$\\mathbf{r}\\cdot\\mathbf{n} = \\mathbf{a}\\cdot\\mathbf{n}$; convert to Cartesian.",
+                statement:
+                  "$\\mathbf{r}\\cdot\\mathbf{n} = \\mathbf{a}\\cdot\\mathbf{n}$; convert to Cartesian.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\mathbf{a}\\cdot\\mathbf{n} = 2(1) + 0(2) + 1(3) = 5$.",
+                reasoning:
+                  "$\\mathbf{a}\\cdot\\mathbf{n} = 2(1) + 0(2) + 1(3) = 5$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1085,7 +1335,8 @@ export const lesson72: Lesson = {
               {
                 kind: "definition",
                 name: "Coplanarity",
-                statement: "$(\\mathbf{b}-\\mathbf{a})\\cdot[(\\mathbf{c}-\\mathbf{a})\\times(\\mathbf{d}-\\mathbf{a})] = 0$.",
+                statement:
+                  "$(\\mathbf{b}-\\mathbf{a})\\cdot[(\\mathbf{c}-\\mathbf{a})\\times(\\mathbf{d}-\\mathbf{a})] = 0$.",
               },
             ],
             steps: [
@@ -1113,12 +1364,14 @@ export const lesson72: Lesson = {
               {
                 kind: "technique",
                 name: "Point-plane distance",
-                statement: "$d = \\frac{|ax_0+by_0+cz_0+d|}{\\sqrt{a^2+b^2+c^2}}$.",
+                statement:
+                  "$d = \\frac{|ax_0+by_0+cz_0+d|}{\\sqrt{a^2+b^2+c^2}}$.",
               },
             ],
             steps: [
               {
-                reasoning: "Distance $= \\frac{|0+0+0-3|}{\\sqrt{1+1+1}} = \\frac{3}{\\sqrt{3}}$.",
+                reasoning:
+                  "Distance $= \\frac{|0+0+0-3|}{\\sqrt{1+1+1}} = \\frac{3}{\\sqrt{3}}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1154,12 +1407,14 @@ export const lesson72: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\overrightarrow{AB} = \\begin{pmatrix}-1\\\\1\\\\0\\end{pmatrix}$, $\\overrightarrow{AC} = \\begin{pmatrix}-1\\\\0\\\\1\\end{pmatrix}$.",
+                reasoning:
+                  "$\\overrightarrow{AB} = \\begin{pmatrix}-1\\\\1\\\\0\\end{pmatrix}$, $\\overrightarrow{AC} = \\begin{pmatrix}-1\\\\0\\\\1\\end{pmatrix}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Normal $= \\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}$.",
+                reasoning:
+                  "Normal $= \\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1194,12 +1449,14 @@ export const lesson72: Lesson = {
               {
                 kind: "technique",
                 name: "Plane Cartesian",
-                statement: "Expand $\\mathbf{r}\\cdot\\mathbf{n}$ componentwise.",
+                statement:
+                  "Expand $\\mathbf{r}\\cdot\\mathbf{n}$ componentwise.",
               },
             ],
             steps: [
               {
-                reasoning: "$\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}\\cdot\\begin{pmatrix}a\\\\b\\\\c\\end{pmatrix} = ax+by+cz$.",
+                reasoning:
+                  "$\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}\\cdot\\begin{pmatrix}a\\\\b\\\\c\\end{pmatrix} = ax+by+cz$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1258,17 +1515,20 @@ export const lesson72: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\overrightarrow{AB} = \\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$, $\\overrightarrow{AC} = \\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}$, $\\overrightarrow{AD} = \\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}$.",
+                reasoning:
+                  "$\\overrightarrow{AB} = \\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$, $\\overrightarrow{AC} = \\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}$, $\\overrightarrow{AD} = \\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$\\overrightarrow{AC} \\times \\overrightarrow{AD} = \\begin{pmatrix}1\\\\0\\\\-1\\end{pmatrix}$.",
+                reasoning:
+                  "$\\overrightarrow{AC} \\times \\overrightarrow{AD} = \\begin{pmatrix}1\\\\0\\\\-1\\end{pmatrix}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Triple product $= \\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}\\cdot\\begin{pmatrix}1\\\\0\\\\-1\\end{pmatrix} = 1 \\ne 0$.",
+                reasoning:
+                  "Triple product $= \\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}\\cdot\\begin{pmatrix}1\\\\0\\\\-1\\end{pmatrix} = 1 \\ne 0$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1292,9 +1552,18 @@ export const lesson72: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "$|\\mathbf{a}||\\mathbf{b}||\\mathbf{c}|$" },
-              { id: "b", text: "$\\mathbf{a} \\times (\\mathbf{b} \\times \\mathbf{c})$" },
-              { id: "c", text: "$\\mathbf{a} \\cdot (\\mathbf{b} \\times \\mathbf{c})$" },
-              { id: "d", text: "$(\\mathbf{a} \\cdot \\mathbf{b}) \\times \\mathbf{c}$" },
+              {
+                id: "b",
+                text: "$\\mathbf{a} \\times (\\mathbf{b} \\times \\mathbf{c})$",
+              },
+              {
+                id: "c",
+                text: "$\\mathbf{a} \\cdot (\\mathbf{b} \\times \\mathbf{c})$",
+              },
+              {
+                id: "d",
+                text: "$(\\mathbf{a} \\cdot \\mathbf{b}) \\times \\mathbf{c}$",
+              },
             ],
             correctChoiceId: "c",
           },
@@ -1308,12 +1577,14 @@ export const lesson72: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})$.",
+                reasoning:
+                  "$\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})$.",
                 marks: 1,
                 markCode: "M",
               },
             ],
-            finalAnswer: "**(c)** $\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})$",
+            finalAnswer:
+              "**(c)** $\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})$",
             commonErrors: ["Confusing with vector triple product."],
           },
         },
@@ -1331,17 +1602,20 @@ export const lesson72: Lesson = {
               {
                 kind: "technique",
                 name: "Point-line distance",
-                statement: "Foot of perpendicular: solve $(\\mathbf{p}-\\mathbf{a}-\\lambda\\mathbf{d})\\cdot\\mathbf{d}=0$.",
+                statement:
+                  "Foot of perpendicular: solve $(\\mathbf{p}-\\mathbf{a}-\\lambda\\mathbf{d})\\cdot\\mathbf{d}=0$.",
               },
             ],
             steps: [
               {
-                reasoning: "Closest point on line is $(1, 0, 0)$ (set $\\lambda$ via perpendicularity).",
+                reasoning:
+                  "Closest point on line is $(1, 0, 0)$ (set $\\lambda$ via perpendicularity).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Vector from foot to P: $\\begin{pmatrix}-1\\\\0\\\\3\\end{pmatrix}$.",
+                reasoning:
+                  "Vector from foot to P: $\\begin{pmatrix}-1\\\\0\\\\3\\end{pmatrix}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1358,7 +1632,9 @@ export const lesson72: Lesson = {
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$\\sqrt{10} \\approx 3.162$",
-            commonErrors: ["Measuring distance to the point (1,0,0) incorrectly."],
+            commonErrors: [
+              "Measuring distance to the point (1,0,0) incorrectly.",
+            ],
           },
         },
         {
@@ -1374,7 +1650,8 @@ export const lesson72: Lesson = {
             },
             {
               label: "b",
-              prompt: "Find the Cartesian equation of the plane through (1, 2, 3) with normal (2, 0, 1).",
+              prompt:
+                "Find the Cartesian equation of the plane through (1, 2, 3) with normal (2, 0, 1).",
               marks: 3,
             },
             {
@@ -1384,7 +1661,8 @@ export const lesson72: Lesson = {
             },
             {
               label: "d",
-              prompt: "Outline the method for the shortest distance from a point to a line.",
+              prompt:
+                "Outline the method for the shortest distance from a point to a line.",
               marks: 3,
             },
           ],
@@ -1400,7 +1678,8 @@ export const lesson72: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "$\\mathbf{r}\\cdot\\mathbf{n} = \\mathbf{a}\\cdot\\mathbf{n}$.",
+                reasoning:
+                  "$\\mathbf{r}\\cdot\\mathbf{n} = \\mathbf{a}\\cdot\\mathbf{n}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1443,7 +1722,8 @@ export const lesson72: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Solve $(\\mathbf{p}-\\mathbf{a})\\cdot\\mathbf{d}=0$ for $\\lambda$.",
+                reasoning:
+                  "Solve $(\\mathbf{p}-\\mathbf{a})\\cdot\\mathbf{d}=0$ for $\\lambda$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1456,6 +1736,79 @@ export const lesson72: Lesson = {
             ],
             finalAnswer:
               "(a) r·n=a·n (b) 2x+z=5 (c) triple product=0 (d) perpendicular foot",
+          },
+        },
+        {
+          id: "cial-m-u7-va-q17",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The diagram shows the line $x + 2y = 4$ with normal direction $(1, 2)$. Which of the following points lies on the line?",
+          figure: coordFigure({
+            view: { x: [-1, 6], y: [-1, 5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 2],
+                  [4, 0],
+                ],
+              },
+              { t: "point", at: [2, 1], label: "", labelOffset: [0.5, 0.4] },
+              { t: "segment", from: [2, 1], to: [3, 3], arrow: true },
+              {
+                t: "label",
+                at: [2.6, 2.2],
+                text: "$\\mathbf{n}=(1,2)$",
+                offset: [0.3, 0.2],
+              },
+              {
+                t: "label",
+                at: [3.6, 0.6],
+                text: "$x+2y=4$",
+                offset: [0.3, 0.3],
+              },
+            ],
+            caption:
+              "Substitute each candidate point into $x+2y=4$: the point on the line gives $4$.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$(1, 1)$" },
+              { id: "b", text: "$(2, 1)$" },
+              { id: "c", text: "$(3, 2)$" },
+              { id: "d", text: "$(0, 1)$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Point on a line",
+                statement:
+                  "A point lies on $x+2y=4$ iff substituting gives $4$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Check each: $(1,1)$: $1+2=3$; $(2,1)$: $2+2=4$; $(3,2)$: $3+4=7$; $(0,1)$: $0+2=2$. Only $(2,1)$ works.",
+                working: "(2,1): 2+2=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct choice.",
+                working: "(b)",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** $(2, 1)$",
+            commonErrors: [
+              "Testing the normal direction instead of the line equation.",
+            ],
           },
         },
       ],

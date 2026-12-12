@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Working Scientifically and Living Things",
   description:
     "Observing and describing, comparing and classifying, the human body, growth, living vs non-living things, habitats and animal needs.",
-  lessons: [lesson101, lesson102, lesson103, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson101,
+    lesson102,
+    lesson103,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

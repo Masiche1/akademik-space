@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, cycleFigure, dataGraph, earthLayersFigure, plantFigure, processFigure, solarSystemFigure } from "../figures.ts";
 
 export const lesson82: Lesson = {
   id: "s7-u8-lesson-8-2",
@@ -51,10 +52,12 @@ export const lesson82: Lesson = {
           {
             heading: "The four spheres",
             body: "Earth consists of four major interacting systems:\n\n- **Geosphere**: the solid Earth — crust, mantle, core, rocks, mountains, ocean basins.\n- **Hydrosphere**: all water — oceans (~97%), ice caps, lakes, rivers, groundwater, water vapor.\n- **Atmosphere**: the gaseous envelope — ~78% nitrogen, ~21% oxygen, ~1% other gases.\n- **Biosphere**: all living organisms — from deep-sea vents to mountain tops.",
+            figure: earthLayersFigure({ boundary: false, caption: "The four spheres" }),
           },
           {
             heading: "Scale of each system",
             body: "- Geosphere: extends from surface to center (~6,371 km radius).\n- Hydrosphere: covers ~71% of surface; oceans dominate.\n- Atmosphere: extends ~100 km up (most mass in lowest 10 km).\n- Biosphere: thin layer where life exists — surface to deep ocean vents.",
+            figure: plantFigure({ caption: "Scale of each system" }),
           },
         ],
         keyFormulas: [
@@ -76,6 +79,7 @@ export const lesson82: Lesson = {
           problem: "Classify: a mountain, the ocean, air, a tree.",
           solution:
             "Mountain = geosphere; ocean = hydrosphere; air = atmosphere; tree = biosphere.",
+          figure: acctTable(["Key point"], [["Mountain = geosphere; ocean = hydrosphere; air = atmosphere; tree = biosphere."]], { caption: "Classify: a mountain, the ocean, air, a tree." }),
         },
       },
       questions: [
@@ -278,14 +282,17 @@ export const lesson82: Lesson = {
           {
             heading: "Matter cycling",
             body: "Matter moves continuously among Earth's systems:\n\n- **Carbon**: atmosphere (CO2) → biosphere (photosynthesis) → organisms → back to atmosphere (respiration).\n- **Water**: hydrosphere → atmosphere (evaporation) → hydrosphere (precipitation).\n- **Nitrogen**: atmosphere (N2) → soil (fixation) → plants → animals → decomposers → atmosphere.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Matter cycling", arrowLabel: "energy" }),
           },
           {
             heading: "Energy flow",
             body: "Energy flows one way through Earth's systems:\n\n- **Solar energy** enters atmosphere and warms Earth's surface.\n- **Producers** capture solar energy through photosynthesis.\n- **Consumers** get energy by eating producers or other consumers.\n- **Heat** is released back to atmosphere and space.\n\nUnlike matter, energy is not recycled — it flows through and is lost as heat.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Energy flow", arrowLabel: "energy" }),
           },
           {
             heading: "Human impact",
             body: "Human activities disrupt these cycles:\n\n- Burning fossil fuels adds CO2 to atmosphere.\n- Deforestation reduces photosynthesis and increases CO2.\n- Pollution contaminates hydrosphere and atmosphere.\n- Overuse of resources depletes them faster than they cycle.",
+            figure: processFigure([{"title":"Burning fossil fuels adds CO2 to at…","icon":"arrow-right"},{"title":"Deforestation reduces photosynthesi…","icon":"flask"},{"title":"Pollution contaminates hydrosphere…","icon":"check-circle"},{"title":"Overuse of resources depletes them…","icon":"book-open"}], { caption: "Human impact" }),
           },
         ],
         keyFormulas: [
@@ -306,6 +313,7 @@ export const lesson82: Lesson = {
           problem: "How does burning fossil fuels affect the carbon cycle?",
           solution:
             "It releases stored carbon as CO2 to atmosphere, increasing greenhouse gases and disrupting the natural balance.",
+          figure: cycleFigure([{"title":"Taken in by plants"},{"title":"Passed along food chains"},{"title":"Released by respiration"},{"title":"Returns to the atmosphere"}], { caption: "How does burning fossil fuels affect the carbon cycle?" }),
         },
       },
       questions: [
@@ -513,14 +521,17 @@ export const lesson82: Lesson = {
           {
             heading: "Weather vs climate",
             body: "- **Weather**: short-term atmospheric conditions (minutes to days) — temperature, precipitation, wind, humidity.\n- **Climate**: long-term average weather patterns over decades to centuries for a region.\n\nExample: 'It's raining today' = weather; 'This region has wet winters' = climate.",
+            figure: acctTable(["Key point"], [["Weather: short-term atmospheric conditions (minutes to days) — temperature, pre…"],["Climate: long-term average weather patterns over decades to centuries for a reg…"]], { caption: "Weather vs climate" }),
           },
           {
             heading: "Factors affecting climate",
             body: "Climate is influenced by:\n\n- **Latitude**: distance from equator (equator = warm, poles = cold).\n- **Altitude**: higher elevation = colder.\n- **Proximity to water**: oceans moderate temperatures.\n- **Ocean currents**: warm/cold currents affect coastal climates.\n- **Greenhouse gases**: trap heat, warming the planet.",
+            figure: solarSystemFigure({ caption: "Factors affecting climate" }),
           },
           {
             heading: "Earth's systems and climate",
             body: "The atmosphere, hydrosphere and biosphere interact to shape climate:\n\n- Ocean currents distribute heat.\n- The water cycle moves moisture and energy.\n- Vegetation affects albedo (reflectivity) and transpiration.\n- Human activities (burning fossil fuels, deforestation) are changing climate.",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "Earth's systems and climate" }),
           },
         ],
         keyFormulas: [
@@ -536,6 +547,7 @@ export const lesson82: Lesson = {
           problem: "Why is it colder at higher elevations?",
           solution:
             "Air pressure decreases with altitude; less air means less heat retention, so temperatures drop.",
+          figure: acctTable(["Key point"], [["Air pressure decreases with altitude; less air means less heat retention, so te…"]], { caption: "Why is it colder at higher elevations?" }),
         },
       },
       questions: [
@@ -724,6 +736,42 @@ export const lesson82: Lesson = {
             commonErrors: [
               "Saying greenhouse effect is only bad; it's natural but enhanced.",
             ],
+          },
+        },
+        {
+          id: "s7-u8-climate-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Earth's Systems and Interactions — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

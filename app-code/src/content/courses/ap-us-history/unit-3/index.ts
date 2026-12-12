@@ -8,6 +8,7 @@ export const unit3: Unit = {
   id: "apush-u3",
   code: "3",
   title: "The 20th Century",
-  description: "Progressivism's culmination, World Wars, the Great Depression, Cold War, and modern America.",
+  description:
+    "Progressivism's culmination, World Wars, the Great Depression, Cold War, and modern America.",
   lessons: [lesson31, lesson32, lesson33, lesson34],
 };

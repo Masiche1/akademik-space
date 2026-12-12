@@ -283,6 +283,66 @@ export const exam35: Lesson = {
             finalAnswer: "61",
           },
         },
+        {
+          id: "edpm5-u3-x5-q9",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the lengths of five pencils. What is the difference between the longest and the shortest pencil?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pencil lengths (cm)",
+                columns: ["Pencil", "Length (cm)"],
+                rows: [
+                  ["A", "14.2"],
+                  ["B", "13.8"],
+                  ["C", "14.0"],
+                  ["D", "15.1"],
+                  ["E", "13.9"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Difference",
+                answer: 1.3,
+                unit: "cm",
+                tolerance: 0.001,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Range",
+                statement: "Difference = longest − shortest = 15.1 − 13.8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Identify the longest (15.1 cm, pencil D) and shortest (13.8 cm, pencil B).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "15.1 − 13.8 = 1.3 cm.",
+                working: "15.1 - 13.8 = 1.3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "1.3 cm",
+            commonErrors: [
+              "Subtracting 15.1 − 13.9 (second shortest) instead of the shortest.",
+            ],
+          },
+        },
       ],
     },
   ],

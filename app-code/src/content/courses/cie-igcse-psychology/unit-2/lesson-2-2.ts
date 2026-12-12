@@ -300,7 +300,8 @@ export const lesson22: Lesson = {
               {
                 kind: "definition",
                 name: "Sensory memory",
-                statement: "Brief storage of sensory information before attention selects it.",
+                statement:
+                  "Brief storage of sensory information before attention selects it.",
               },
             ],
             steps: [
@@ -331,20 +332,24 @@ export const lesson22: Lesson = {
               {
                 kind: "context",
                 name: "STM capacity",
-                statement: "STM holds about 7 items for about 20 seconds without rehearsal.",
+                statement:
+                  "STM holds about 7 items for about 20 seconds without rehearsal.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "The model gives STM a capacity of approximately seven items.",
+                reasoning:
+                  "The model gives STM a capacity of approximately seven items.",
                 working: "about 7 items",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "7 items",
-            commonErrors: ["Giving unlimited capacity — that describes LTM, not STM."],
+            commonErrors: [
+              "Giving unlimited capacity — that describes LTM, not STM.",
+            ],
           },
         },
         {
@@ -370,7 +375,8 @@ export const lesson22: Lesson = {
               {
                 kind: "principle",
                 name: "STM maintenance",
-                statement: "Rehearsal maintains STM and transfers information to LTM.",
+                statement:
+                  "Rehearsal maintains STM and transfers information to LTM.",
               },
             ],
             steps: [
@@ -398,7 +404,8 @@ export const lesson22: Lesson = {
               {
                 kind: "principle",
                 name: "Attention and transfer",
-                statement: "Attention selects relevant sensory input for further processing in STM.",
+                statement:
+                  "Attention selects relevant sensory input for further processing in STM.",
               },
             ],
             steps: [
@@ -442,13 +449,15 @@ export const lesson22: Lesson = {
               {
                 kind: "technique",
                 name: "Chunking",
-                statement: "Grouping items reduces the number of units STM must hold.",
+                statement:
+                  "Grouping items reduces the number of units STM must hold.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Ten separate digits become three chunks, reducing the load by seven items.",
+                reasoning:
+                  "Ten separate digits become three chunks, reducing the load by seven items.",
                 working: "10 - 3 = 7",
                 marks: 1,
                 markCode: "M",
@@ -471,7 +480,8 @@ export const lesson22: Lesson = {
               {
                 kind: "principle",
                 name: "Reconstruction",
-                statement: "Memories are rebuilt using schemas and expectations rather than replayed exactly.",
+                statement:
+                  "Memories are rebuilt using schemas and expectations rather than replayed exactly.",
               },
             ],
             steps: [
@@ -512,7 +522,7 @@ export const lesson22: Lesson = {
               { id: "a", text: "Copying notes without thinking about meaning" },
               {
                 id: "b",
-                text: "Elaborative rehearsal linking new facts to existing knowledge"
+                text: "Elaborative rehearsal linking new facts to existing knowledge",
               },
               { id: "c", text: "Reading the notes once" },
               { id: "d", text: "Cramming all material the night before" },
@@ -524,7 +534,8 @@ export const lesson22: Lesson = {
               {
                 kind: "technique",
                 name: "Elaborative rehearsal",
-                statement: "Linking new information to existing knowledge creates deeper encoding.",
+                statement:
+                  "Linking new information to existing knowledge creates deeper encoding.",
               },
             ],
             steps: [
@@ -558,7 +569,8 @@ export const lesson22: Lesson = {
               {
                 kind: "context",
                 name: "Percentage and remainder",
-                statement: "Percentage = part / whole × 100; remainder = whole − part.",
+                statement:
+                  "Percentage = part / whole × 100; remainder = whole − part.",
               },
             ],
             steps: [
@@ -571,14 +583,17 @@ export const lesson22: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "60 − 45 = 15 participants did not remember the word.",
+                reasoning:
+                  "60 − 45 = 15 participants did not remember the word.",
                 working: "60 - 45 = 15",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "(a) 75%  (b) 15 participants",
-            commonErrors: ["Using 60 as the part instead of 45 when calculating the percentage."],
+            commonErrors: [
+              "Using 60 as the part instead of 45 when calculating the percentage.",
+            ],
           },
         },
         {
@@ -591,13 +606,13 @@ export const lesson22: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Older memories disrupt recall of newer information"
+                text: "Older memories disrupt recall of newer information",
               },
               { id: "b", text: "Memory traces fade with time" },
               { id: "c", text: "Information never enters short-term memory" },
               {
                 id: "d",
-                text: "Newer learning disrupts recall of older information"
+                text: "Newer learning disrupts recall of older information",
               },
             ],
             correctChoiceId: "a",
@@ -607,7 +622,8 @@ export const lesson22: Lesson = {
               {
                 kind: "definition",
                 name: "Proactive interference",
-                statement: "Previously learned material interferes with recall of newer material.",
+                statement:
+                  "Previously learned material interferes with recall of newer material.",
               },
             ],
             steps: [
@@ -618,7 +634,8 @@ export const lesson22: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(a) Older memories disrupt recall of newer information.",
+            finalAnswer:
+              "(a) Older memories disrupt recall of newer information.",
             commonErrors: [
               "Confusing proactive with retroactive interference.",
             ],
@@ -674,7 +691,8 @@ export const lesson22: Lesson = {
               {
                 kind: "principle",
                 name: "Reconstruction",
-                statement: "Memory is rebuilt using expectations and schemas, which can insert plausible false details.",
+                statement:
+                  "Memory is rebuilt using expectations and schemas, which can insert plausible false details.",
               },
             ],
             steps: [
@@ -701,16 +719,16 @@ export const lesson22: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Retroactive interference alone must have occurred"
+                text: "Retroactive interference alone must have occurred",
               },
               {
                 id: "b",
-                text: "The number moved automatically into long-term memory"
+                text: "The number moved automatically into long-term memory",
               },
               { id: "c", text: "Long-term memory capacity was exceeded" },
               {
                 id: "d",
-                text: "It entered STM but was not rehearsed, so it decayed or was displaced"
+                text: "It entered STM but was not rehearsed, so it decayed or was displaced",
               },
             ],
             correctChoiceId: "d",
@@ -720,7 +738,8 @@ export const lesson22: Lesson = {
               {
                 kind: "principle",
                 name: "Memory transfer",
-                statement: "Information reaches LTM mainly through rehearsal; unrehearsed STM information is lost quickly.",
+                statement:
+                  "Information reaches LTM mainly through rehearsal; unrehearsed STM information is lost quickly.",
               },
             ],
             steps: [
@@ -731,7 +750,8 @@ export const lesson22: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(b) It entered STM but was not rehearsed, so it decayed or was displaced.",
+            finalAnswer:
+              "(b) It entered STM but was not rehearsed, so it decayed or was displaced.",
             commonErrors: [
               "Assuming one exposure is enough for permanent LTM storage.",
             ],

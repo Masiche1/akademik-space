@@ -33,11 +33,16 @@ export const lesson64: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Conclusion", statement: "Resolve conflict + show aftermath + provide closure." },
+          {
+            name: "Conclusion",
+            statement: "Resolve conflict + show aftermath + provide closure.",
+          },
         ],
         workedExample: {
-          problem: "Write a conclusion for a story about losing and finding a pet.",
-          solution: "'Max licked Jake's face as if to say sorry. They were home at last, and Jake promised to always keep the gate closed.'",
+          problem:
+            "Write a conclusion for a story about losing and finding a pet.",
+          solution:
+            "'Max licked Jake's face as if to say sorry. They were home at last, and Jake promised to always keep the gate closed.'",
         },
       },
       questions: [
@@ -47,47 +52,45 @@ export const lesson64: Lesson = {
           totalMarks: 1,
           stem: "A 'conclusion' should...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "leave questions"
-                    },
-                    {
-                              "id": "b",
-                              "text": "resolve the conflict and provide closure"
-                    },
-                    {
-                              "id": "c",
-                              "text": "end abruptly"
-                    },
-                    {
-                              "id": "d",
-                              "text": "start a new story"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "leave questions",
+              },
+              {
+                id: "b",
+                text: "resolve the conflict and provide closure",
+              },
+              {
+                id: "c",
+                text: "end abruptly",
+              },
+              {
+                id: "d",
+                text: "start a new story",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Resolve + closure."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Resolve + closure.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**resolve the conflict and provide closure**",
-          "commonErrors": [
-                    "Leaves unresolved."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Resolve + closure.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Resolve + closure.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**resolve the conflict and provide closure**",
+            commonErrors: ["Leaves unresolved."],
+          },
         },
         {
           id: "ela4-u6-narrative-conclusions-q2",
@@ -95,47 +98,45 @@ export const lesson64: Lesson = {
           totalMarks: 1,
           stem: "A good ending should NOT...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "resolve conflict"
-                    },
-                    {
-                              "id": "b",
-                              "text": "leave readers wondering"
-                    },
-                    {
-                              "id": "c",
-                              "text": "show aftermath"
-                    },
-                    {
-                              "id": "d",
-                              "text": "feel finished"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "resolve conflict",
+              },
+              {
+                id: "b",
+                text: "leave readers wondering",
+              },
+              {
+                id: "c",
+                text: "show aftermath",
+              },
+              {
+                id: "d",
+                text: "feel finished",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Shouldn't leave wondering."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Shouldn't leave wondering.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**leave readers wondering**",
-          "commonErrors": [
-                    "Thinks unresolved is good."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Shouldn't leave wondering.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Shouldn't leave wondering.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**leave readers wondering**",
+            commonErrors: ["Thinks unresolved is good."],
+          },
         },
         {
           id: "ela4-u6-narrative-conclusions-q3",
@@ -143,34 +144,32 @@ export const lesson64: Lesson = {
           totalMarks: 2,
           stem: "Write a 2-sentence conclusion that resolves the conflict and shows what happens after.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Conclusion",
-                              "statement": "Resolve + aftermath."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Resolves conflict.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Shows aftermath.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Mia hugged her dog. She promised to always check the gate.'**",
-          "commonErrors": [
-                    "Unresolved.",
-                    "No aftermath."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Conclusion",
+                statement: "Resolve + aftermath.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Resolves conflict.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Shows aftermath.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Mia hugged her dog. She promised to always check the gate.'**",
+            commonErrors: ["Unresolved.", "No aftermath."],
+          },
         },
         {
           id: "ela4-u6-narrative-conclusions-q4",
@@ -178,47 +177,45 @@ export const lesson64: Lesson = {
           totalMarks: 1,
           stem: "'Closure' means...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "the beginning"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a sense that the story is finished"
-                    },
-                    {
-                              "id": "c",
-                              "text": "the conflict"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the characters"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "the beginning",
+              },
+              {
+                id: "b",
+                text: "a sense that the story is finished",
+              },
+              {
+                id: "c",
+                text: "the conflict",
+              },
+              {
+                id: "d",
+                text: "the characters",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Closure = finished feeling."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Closure = finished feeling.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**a sense that the story is finished**",
-          "commonErrors": [
-                    "Confuses with other elements."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Closure = finished feeling.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Closure = finished feeling.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**a sense that the story is finished**",
+            commonErrors: ["Confuses with other elements."],
+          },
         },
         {
           id: "ela4-u6-narrative-conclusions-q5",
@@ -226,178 +223,176 @@ export const lesson64: Lesson = {
           totalMarks: 2,
           stem: "Compare two story endings. Which provides better closure? Why?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Conclusion",
-                              "statement": "Two endings + closure comparison."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Compares endings.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Argues better closure.",
-                              "marks": 1,
-                              "markCode": "AO3"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Ending A resolves conflict clearly; Ending B is vague, leaves conflict open.'**",
-          "commonErrors": [
-                    "One ending only.",
-                    "No argument."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Conclusion",
+                statement: "Two endings + closure comparison.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compares endings.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Argues better closure.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Ending A resolves conflict clearly; Ending B is vague, leaves conflict open.'**",
+            commonErrors: ["One ending only.", "No argument."],
+          },
         },
         {
           id: "ela4-u6-narrative-conclusions-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Conclusion\" mean?",
+          stem: 'What does the word "Conclusion" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Solve the conflict."
-                    },
-                    {
-                              "id": "b",
-                              "text": "How story ends."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Finish the story."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Emotion at end."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Solve the conflict.",
+              },
+              {
+                id: "b",
+                text: "How story ends.",
+              },
+              {
+                id: "c",
+                text: "Finish the story.",
+              },
+              {
+                id: "d",
+                text: "Emotion at end.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Conclusion\" means How story ends."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Conclusion\" means How story ends.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Conclusion** = How story ends.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Conclusion" means How story ends.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Conclusion" means How story ends.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Conclusion** = How story ends.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela4-u6-narrative-conclusions-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Resolve\" mean?",
+          stem: 'What does the word "Resolve" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Finish the story."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Emotion at end."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What we learn."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Solve the conflict."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Finish the story.",
+              },
+              {
+                id: "b",
+                text: "Emotion at end.",
+              },
+              {
+                id: "c",
+                text: "What we learn.",
+              },
+              {
+                id: "d",
+                text: "Solve the conflict.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Resolve\" means Solve the conflict."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Resolve\" means Solve the conflict.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Resolve** = Solve the conflict.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Resolve" means Solve the conflict.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Resolve" means Solve the conflict.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Resolve** = Solve the conflict.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela4-u6-narrative-conclusions-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Wrap up\" mean?",
+          stem: 'What does the word "Wrap up" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Emotion at end."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Finish the story."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What we learn."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What happens after."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Emotion at end.",
+              },
+              {
+                id: "b",
+                text: "Finish the story.",
+              },
+              {
+                id: "c",
+                text: "What we learn.",
+              },
+              {
+                id: "d",
+                text: "What happens after.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Wrap up\" means Finish the story."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Wrap up\" means Finish the story.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Wrap up** = Finish the story.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Wrap up" means Finish the story.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Wrap up" means Finish the story.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Wrap up** = Finish the story.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

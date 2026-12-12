@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "myl2u2",
   code: "2",
   title: "Language Features",
-  description: "Learn word classes and sentence structure, use tenses correctly, and understand pronouns, speech and reporting verbs.",
+  description:
+    "Learn word classes and sentence structure, use tenses correctly, and understand pronouns, speech and reporting verbs.",
   lessons: [lesson21, lesson22, lesson23],
 };

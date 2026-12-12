@@ -240,16 +240,59 @@ export const lesson23: Lesson = {
                 part: "c",
               },
             ],
-                        levels: [
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "a" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "a" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "a" },
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "b" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "b" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "b" },
-                          { level: "Level 2", marks: "1-2", descriptor: "Accurate response earning full credit for this part.", part: "c" },
-                          { level: "Level 1", marks: "0", descriptor: "Partial or no credit.", part: "c" },
-                        ],
+            levels: [
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "a",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor:
+                  "Accurate response earning full credit for this part.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial or no credit.",
+                part: "c",
+              },
+            ],
             finalAnswer:
               "e.g. 'Her shoulders hunched as she edged through the door, the musty air catching in her throat.'",
             commonErrors: ["'She was nervous' stated.", "Generic description."],
@@ -466,16 +509,59 @@ export const lesson23: Lesson = {
                 part: "c",
               },
             ],
-                        levels: [
-                          { level: "Level 2", marks: "1-2", descriptor: "Accurate response earning full credit for this part.", part: "a" },
-                          { level: "Level 1", marks: "0", descriptor: "Partial or no credit.", part: "a" },
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "b" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "b" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "b" },
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "c" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "c" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "c" },
-                        ],
+            levels: [
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor:
+                  "Accurate response earning full credit for this part.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial or no credit.",
+                part: "a",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "b",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "c",
+              },
+            ],
             finalAnswer:
               "e.g. Third person limited: 'The door wasn't there yesterday. It stood between the bookcase and the wall, painted the same colour as the plaster.'",
             commonErrors: ["Weak viewpoint justification.", "No hook."],

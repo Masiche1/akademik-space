@@ -58,6 +58,22 @@ export const lesson62: Lesson = {
           },
           {
             heading: "Multiplication and division equations",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Inverse operations",
+                  columns: ["Equation", "Undo with", "Solution"],
+                  rows: [
+                    ["$5x = 20$", "Divide by $5$", "$x = 4$"],
+                    ["$\\frac{x}{3} = -2$", "Multiply by $3$", "$x = -6$"],
+                    ["$-4x = 12$", "Divide by $-4$", "$x = -3$"],
+                  ],
+                },
+              ],
+              caption:
+                "Division undoes multiplication; multiplication undoes division.",
+            },
             body: "To solve $ax = b$, divide both sides by $a$: $x = \\frac{b}{a}$. To solve $\\frac{x}{a} = b$, multiply both sides by $a$: $x = ab$. Example: $5x = 20$ → $x = 4$; $\\frac{x}{3} = -2$ → $x = -6$.",
           },
           {
@@ -81,6 +97,22 @@ export const lesson62: Lesson = {
         ],
         workedExample: {
           problem: "Solve $\\frac{x}{-4} = 6$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving steps",
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Original", "$\\frac{x}{-4} = 6$"],
+                  ["Multiply by $-4$", "$x = 6 \\times (-4)$"],
+                  ["Simplify", "$x = -24$"],
+                  ["Check", "$\\frac{-24}{-4} = 6$ ✓"],
+                ],
+              },
+            ],
+            caption: "Multiplying by $-4$ undoes division by $-4$.",
+          },
           solution:
             "Multiply both sides by $-4$: $x = 6 \\times (-4) = -24$. Check: $\\frac{-24}{-4} = 6$ ✓.",
         },
@@ -258,6 +290,68 @@ export const lesson62: Lesson = {
             commonErrors: ["In (a), treating $x - (-7)$ as $x - 7$."],
           },
         },
+        {
+          id: "m7-u6-one-step-equations-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows four equations and their solutions. Which solution is INCORRECT?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Equation and solution",
+                columns: ["Equation", "Solution"],
+                rows: [
+                  ["$x + 9 = 15$", "$x = 6$"],
+                  ["$-3x = 21$", "$x = -7$"],
+                  ["$\\frac{x}{-5} = -8$", "$x = -40$"],
+                  ["$x - (-2) = 5$", "$x = 3$"],
+                ],
+              },
+            ],
+            caption: "Check each solution by substituting back.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Row 1" },
+              { id: "b", text: "Row 2" },
+              { id: "c", text: "Row 3" },
+              { id: "d", text: "Row 4" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Checking solutions",
+                statement:
+                  "Substitute the value back into the original equation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "For $\\frac{x}{-5} = -8$, multiplying by $-5$ gives $x = (-8)(-5) = 40$, not $-40$.",
+                working: "x=(-8)(-5)=40",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rows 1, 2 and 4 are all correct: $6+9=15$, $-3(-7)=21$, $3-(-2)=5$.",
+                working: "\\text{Rows 1,2,4 correct}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** Row 3 — the solution is $x = 40$, not $-40$",
+            commonErrors: [
+              "Thinking $(-8) \\times (-5) = -40$ (same signs give positive).",
+            ],
+          },
+        },
       ],
     },
     {
@@ -269,6 +363,22 @@ export const lesson62: Lesson = {
         sections: [
           {
             heading: "Strategy",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Solving $3x + 5 = 20$",
+                  columns: ["Step", "Equation"],
+                  rows: [
+                    ["Original", "$3x + 5 = 20$"],
+                    ["Subtract $5$", "$3x = 15$"],
+                    ["Divide by $3$", "$x = 5$"],
+                  ],
+                },
+              ],
+              caption:
+                "Undo addition/subtraction first, then multiplication/division.",
+            },
             body: "To solve a two-step equation like $3x + 5 = 20$: (1) undo addition/subtraction first, (2) undo multiplication/division last. Subtract $5$ from both sides: $3x = 15$. Divide by $3$: $x = 5$. Check: $3(5) + 5 = 20$ ✓.",
           },
           {
@@ -294,6 +404,22 @@ export const lesson62: Lesson = {
         ],
         workedExample: {
           problem: "Solve $\\frac{x}{-2} - 3 = 1$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving steps",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Original", "$\\frac{x}{-2} - 3 = 1$"],
+                  ["Add $3$", "$\\frac{x}{-2} = 4$"],
+                  ["Multiply by $-2$", "$x = -8$"],
+                  ["Check", "$\\frac{-8}{-2} - 3 = 1$ ✓"],
+                ],
+              },
+            ],
+            caption: "Undo the subtraction before undoing the division.",
+          },
           solution:
             "Add $3$ to both sides: $\\frac{x}{-2} = 4$. Multiply by $-2$: $x = 4 \\times (-2) = -8$. Check: $\\frac{-8}{-2} - 3 = 4 - 3 = 1$ ✓.",
         },
@@ -473,6 +599,67 @@ export const lesson62: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u6-two-step-equations-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the first step of solving four two-step equations. In which row is the first step WRONG?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "First step of each solution",
+                columns: ["Equation", "First step"],
+                rows: [
+                  ["$4x - 7 = 9$", "$4x = 16$"],
+                  ["$\\frac{x}{-3} + 2 = 5$", "$\\frac{x}{-3} = 3$"],
+                  ["$-5x - 1 = 14$", "$-5x = 13$"],
+                  ["$2x + 6 = -4$", "$2x = -10$"],
+                ],
+              },
+            ],
+            caption: "The first step should undo the addition or subtraction.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Row 1" },
+              { id: "b", text: "Row 2" },
+              { id: "c", text: "Row 3" },
+              { id: "d", text: "Row 4" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Two-step order",
+                statement:
+                  "Undo addition/subtraction first: add $1$ to both sides of $-5x - 1 = 14$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "For $-5x - 1 = 14$, adding $1$ gives $-5x = 15$, not $-5x = 13$.",
+                working: "-5x=14+1=15",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Rows 1, 2 and 4 are correct first steps.",
+                working: "\\text{Rows 1,2,4 correct}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** Row 3 — the first step should be $-5x = 15$",
+            commonErrors: [
+              "Subtracting $1$ instead of adding $1$ to both sides.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -488,6 +675,51 @@ export const lesson62: Lesson = {
           },
           {
             heading: "Graphing solutions",
+            figure: {
+              kind: "geometry",
+              view: { x: [-6, 6], y: [-2, 2] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "segment", from: [-5.5, 0], to: [5.5, 0] },
+                {
+                  t: "point",
+                  at: [-2, 0],
+                  label: "closed $-2$",
+                  labelOffset: [0, -0.8],
+                },
+                {
+                  t: "segment",
+                  from: [-5.5, 0.4],
+                  to: [-2.1, 0.4],
+                },
+                {
+                  t: "label",
+                  at: [-4, 0.95],
+                  text: "$x \\le -2$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "point",
+                  at: [4, 0],
+                  label: "open $4$",
+                  labelOffset: [0, -0.8],
+                },
+                {
+                  t: "segment",
+                  from: [4.1, 0.4],
+                  to: [5.5, 0.4],
+                },
+                {
+                  t: "label",
+                  at: [4.8, 0.95],
+                  text: "$x > 4$",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Closed circle = endpoint included; open circle = endpoint excluded. Shading shows the solution set.",
+            },
             body: "On a number line, $x > 4$ is an open circle at $4$ with shading to the right. $x \\leq -2$ is a closed circle at $-2$ with shading to the left. Open circle = endpoint not included ($<$ or $>$); closed circle = endpoint included ($\\leq$ or $\\geq$).",
           },
           {
@@ -512,6 +744,34 @@ export const lesson62: Lesson = {
         ],
         workedExample: {
           problem: "Solve $-3x + 2 \\leq 8$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-2, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-5.5, 0], to: [5.5, 0] },
+              {
+                t: "point",
+                at: [-2, 0],
+                label: "$-2$",
+                labelOffset: [0, -0.8],
+              },
+              {
+                t: "segment",
+                from: [-1.9, 0.4],
+                to: [5.5, 0.4],
+              },
+              {
+                t: "label",
+                at: [2, 0.95],
+                text: "$x \\ge -2$",
+                offset: [0, 0],
+              },
+            ],
+            caption:
+              "Dividing by $-3$ flips $\\leq$ to $\\geq$; the endpoint $-2$ is included.",
+          },
           solution:
             "Subtract $2$: $-3x \\leq 6$. Divide by $-3$ (flip): $x \\geq -2$. Check: $-3(-2) + 2 = 8$ ✓.",
         },
@@ -686,6 +946,80 @@ export const lesson62: Lesson = {
               "(a) $x < -5$ (b) $x \\geq 8$ (c) $x \\geq -4$ (d) $x > -2$",
             commonErrors: [
               "In (a), forgetting to flip when multiplying by $-1$.",
+            ],
+          },
+        },
+        {
+          id: "m7-u6-inequalities-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows the graph of the solution set of an inequality. Which inequality does it represent?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-7, 5], y: [-2, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-6.5, 0], to: [4.5, 0] },
+              {
+                t: "point",
+                at: [-3, 0],
+                label: "$-3$",
+                labelOffset: [0, -0.8],
+              },
+              {
+                t: "segment",
+                from: [-6.5, 0.4],
+                to: [-3.1, 0.4],
+              },
+              {
+                t: "label",
+                at: [-5, 0.95],
+                text: "closed circle, shaded left",
+                offset: [0, 0],
+              },
+            ],
+            caption:
+              "The endpoint is included (closed circle) and shading goes left.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$x \\le -3$" },
+              { id: "b", text: "$x < -3$" },
+              { id: "c", text: "$x \\ge -3$" },
+              { id: "d", text: "$x > -3$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Graphing inequalities",
+                statement:
+                  "Closed circle = endpoint included; shading direction = inequality direction.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The endpoint $-3$ is included (closed circle) and the shading is to the left, so $x \\le -3$.",
+                working: "x \\le -3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Match with the correct inequality symbol.",
+                working: "\\le \\Rightarrow \\text{included}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $x \\le -3$",
+            commonErrors: [
+              "Choosing $x < -3$ and ignoring that the circle is closed.",
+              "Reading the shading direction backwards.",
             ],
           },
         },

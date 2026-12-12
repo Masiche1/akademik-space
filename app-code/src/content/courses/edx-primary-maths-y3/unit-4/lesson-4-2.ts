@@ -25,6 +25,34 @@ export const lesson42: Lesson = {
           {
             heading: "Inverse operations",
             body: "To solve an equation, undo the operation: if the equation adds, subtract; if it multiplies, divide. For x + 7 = 15, subtract 7: x = 15 - 7 = 8. For 4x = 20, divide by 4: x = 5. Always check by substituting back.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-2, 10], y: [-2, 6] },
+              elements: [
+                { t: "segment", from: [-1, 3.5], to: [4, 3.5], label: "x + 7" },
+                { t: "segment", from: [6, 3.5], to: [9, 3.5], label: "15" },
+                {
+                  t: "polygon",
+                  points: [
+                    [4, 1],
+                    [5, 0.5],
+                    [6, 1],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                { t: "label", at: [5, 0.1], text: "=", offset: [0, -0.4] },
+                { t: "segment", from: [4, 3.5], to: [5, 1], dashed: true },
+                { t: "segment", from: [6, 3.5], to: [5, 1], dashed: true },
+                {
+                  t: "label",
+                  at: [5, 4.8],
+                  text: "x = 15 − 7 = 8",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Subtract the same amount from both sides to keep the balance level.",
+            },
           },
           {
             heading: "Missing numbers",
@@ -37,6 +65,32 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "Solve: x - 9 = 4",
           solution: "x = 4 + 9 = 13.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 10], y: [-2, 6] },
+            elements: [
+              { t: "segment", from: [-1, 3.5], to: [4, 3.5], label: "x − 9" },
+              { t: "segment", from: [6, 3.5], to: [9, 3.5], label: "4" },
+              {
+                t: "polygon",
+                points: [
+                  [4, 1],
+                  [5, 0.5],
+                  [6, 1],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [5, 0.1], text: "=", offset: [0, -0.4] },
+              { t: "segment", from: [4, 3.5], to: [5, 1], dashed: true },
+              { t: "segment", from: [6, 3.5], to: [5, 1], dashed: true },
+              {
+                t: "label",
+                at: [5, 4.8],
+                text: "Add 9 to both sides: x = 13",
+                offset: [0, 0],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -144,6 +198,57 @@ export const lesson42: Lesson = {
             commonErrors: ["No check."],
           },
         },
+        {
+          id: "edpm3-u4-eq-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The balance is level. Solve for x.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 10], y: [-2, 6] },
+            elements: [
+              { t: "segment", from: [-1, 3.5], to: [4, 3.5], label: "x − 6" },
+              { t: "segment", from: [6, 3.5], to: [9, 3.5], label: "9" },
+              {
+                t: "polygon",
+                points: [
+                  [4, 1],
+                  [5, 0.5],
+                  [6, 1],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [5, 0.1], text: "=", offset: [0, -0.4] },
+              { t: "segment", from: [4, 3.5], to: [5, 1], dashed: true },
+              { t: "segment", from: [6, 3.5], to: [5, 1], dashed: true },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Equations",
+                statement: "x = 9 + 6 = 15.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "x − 6 = 9, so add 6 to both sides.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "x = 15.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Check: 15 − 6 = 9. Correct.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "x = 15",
+            commonErrors: ["Subtracting 6 from 9 instead of adding."],
+          },
+        },
       ],
     },
     {
@@ -159,12 +264,50 @@ export const lesson42: Lesson = {
           {
             heading: "Creating patterns",
             body: "To create a pattern, choose a rule and apply it repeatedly. Rule 'add 3' starting at 2: 2, 5, 8, 11, 14. Rule 'double' starting at 1: 1, 2, 4, 8, 16. The same rule can create different patterns depending on the starting number.",
+            figure: {
+              kind: "graph",
+              x: [0, 6],
+              y: [0, 25],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [1, 3],
+                    [2, 8],
+                    [3, 13],
+                    [4, 18],
+                    [5, 23],
+                  ],
+                  color: "#2563eb",
+                  label: "add 5 starting at 3",
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [],
         workedExample: {
           problem: "Create a pattern with rule 'add 5' starting at 3.",
           solution: "3, 8, 13, 18, 23.",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [0, 25],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 3],
+                  [2, 8],
+                  [3, 13],
+                  [4, 18],
+                  [5, 23],
+                ],
+                color: "#059669",
+                label: "3, 8, 13, 18, 23",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -280,6 +423,55 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong terms."],
           },
         },
+        {
+          id: "edpm3-u4-pt-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows a pattern with one term missing. What is the missing term?",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [0, 15],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 2],
+                  [2, 5],
+                  [4, 11],
+                  [5, 14],
+                ],
+                color: "#7c3aed",
+              },
+            ],
+            points: [{ at: [3, 8], label: "?", labelOffset: [0, 0.8] }],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Patterns",
+                statement: "Rule = add 3; missing = 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each term adds 3: 2, 5, 8, 11, 14.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "The missing term is 8.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Check: 5 + 3 = 8 and 8 + 3 = 11. Correct.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "8",
+            commonErrors: ["Guessing without checking the rule on both sides."],
+          },
+        },
       ],
     },
     {
@@ -291,6 +483,48 @@ export const lesson42: Lesson = {
           {
             heading: "Fraction of a number",
             body: "To find a fraction of a quantity, divide by the denominator and multiply by the numerator. Half of 20 = 20 ÷ 2 = 10. A third of 15 = 15 ÷ 3 = 5. A quarter of 24 = 24 ÷ 4 = 6. For 2/5 of 20: 20 ÷ 5 = 4, then 4 × 2 = 8.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 10.5], y: [-1.5, 3] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [4, 0],
+                    [4, 1],
+                    [0, 1],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [4, 0],
+                    [10, 0],
+                    [10, 1],
+                    [4, 1],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                { t: "segment", from: [0, 0], to: [10, 0] },
+                { t: "segment", from: [0, 1], to: [10, 1] },
+                { t: "segment", from: [2, 0], to: [2, 1] },
+                { t: "segment", from: [4, 0], to: [4, 1] },
+                { t: "segment", from: [6, 0], to: [6, 1] },
+                { t: "segment", from: [8, 0], to: [8, 1] },
+                { t: "label", at: [2, 1.6], text: "1/5", offset: [0, 0] },
+                { t: "label", at: [4, 1.6], text: "2/5", offset: [0, 0] },
+                { t: "label", at: [8, 1.6], text: "5/5", offset: [0, 0] },
+                {
+                  t: "label",
+                  at: [5, -0.8],
+                  text: "Each part = 20 ÷ 5 = 4",
+                  offset: [0, -0.3],
+                },
+              ],
+              caption: "Divide into 5 equal parts, then take 2 of them.",
+            },
           },
           {
             heading: "Fraction problems",
@@ -306,6 +540,46 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "What is 2/5 of 20?",
           solution: "20 ÷ 5 = 4; 4 × 2 = 8.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 10.5], y: [-1.5, 3] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [4, 1],
+                  [0, 1],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [4, 0],
+                  [10, 0],
+                  [10, 1],
+                  [4, 1],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "segment", from: [0, 0], to: [10, 0] },
+              { t: "segment", from: [0, 1], to: [10, 1] },
+              { t: "segment", from: [2, 0], to: [2, 1] },
+              { t: "segment", from: [4, 0], to: [4, 1] },
+              { t: "segment", from: [6, 0], to: [6, 1] },
+              { t: "segment", from: [8, 0], to: [8, 1] },
+              { t: "label", at: [2, 1.6], text: "4", offset: [0, 0] },
+              { t: "label", at: [6, 1.6], text: "4", offset: [0, 0] },
+              {
+                t: "label",
+                at: [5, -0.8],
+                text: "2 parts of 5 shaded = 8",
+                offset: [0, -0.3],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -397,6 +671,78 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong fraction method."],
           },
         },
+        {
+          id: "edpm3-u4-fr-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The bar shows 3/4 of a quantity shaded. If the whole bar is 24, how much is shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 10.5], y: [-1.5, 3] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [7.5, 0],
+                  [7.5, 1],
+                  [0, 1],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [7.5, 0],
+                  [10, 0],
+                  [10, 1],
+                  [7.5, 1],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "segment", from: [0, 0], to: [10, 0] },
+              { t: "segment", from: [0, 1], to: [10, 1] },
+              { t: "segment", from: [2.5, 0], to: [2.5, 1] },
+              { t: "segment", from: [5, 0], to: [5, 1] },
+              { t: "segment", from: [7.5, 0], to: [7.5, 1] },
+              { t: "label", at: [3.75, 1.6], text: "shaded", offset: [0, 0] },
+              { t: "label", at: [8.75, 1.6], text: "1/4", offset: [0, 0] },
+              {
+                t: "label",
+                at: [5, -0.8],
+                text: "whole = 24",
+                offset: [0, -0.3],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Fractions",
+                statement: "3/4 of 24: 24÷4=6, ×3=18.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "One quarter = 24 ÷ 4 = 6.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Three quarters = 6 × 3 = 18.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 18.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "18",
+            commonErrors: [
+              "Answering 6 (one quarter) instead of three quarters.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -474,6 +820,24 @@ export const lesson42: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A rectangle has length 12 cm and width 5 cm. What is its perimeter?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 14], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [12, 0],
+                  [12, 5],
+                  [0, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [6, -0.7], text: "12 cm", offset: [0, -0.3] },
+              { t: "label", at: [12.7, 2.5], text: "5 cm", offset: [0, 0] },
+            ],
+          },
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -517,6 +881,83 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "x = 5",
             commonErrors: ["Wrong order."],
+          },
+        },
+        {
+          id: "edpm3-u4-mx-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The bar chart shows cups of water drunk by four children. What is the mean number of cups?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-2, 9] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 8] },
+              { t: "segment", from: [0, 0], to: [8, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 8], text: "8", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 6],
+                  [1, 6],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 6.6], text: "Ana 6", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 4],
+                  [3.5, 4],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 4.6], text: "Bo 4", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 8],
+                  [6, 8],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [6.5, 8.6], text: "Cy 8", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [8, 0],
+                  [9, 0],
+                  [9, 2],
+                  [8, 2],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "label", at: [8.5, 2.6], text: "Di 2", offset: [0, 0] },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              { kind: "skill", name: "Mean", statement: "(6+4+8+2)÷4 = 5." },
+            ],
+            steps: [
+              {
+                reasoning: "Total = 6 + 4 + 8 + 2 = 20.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Mean = 20 ÷ 4 = 5.", marks: 1, markCode: "M" },
+              { reasoning: "Answer: 5 cups.", marks: 2, markCode: "A" },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Forgetting to divide by the number of children."],
           },
         },
       ],

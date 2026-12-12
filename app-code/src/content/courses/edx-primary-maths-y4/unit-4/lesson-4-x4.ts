@@ -305,6 +305,55 @@ export const exam44: Lesson = {
             finalAnswer: "99",
           },
         },
+        {
+          id: "edpm4-u4-x4-q10",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows how many apples each of three shops sold. How many more apples did Shop B sell than Shop A?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Shop", "Apples sold"],
+                rows: [
+                  ["Shop A", "24"],
+                  ["Shop B", "37"],
+                  ["Shop C", "19"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Difference", answer: 13 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Problem solving",
+                statement: "37 − 24 = 13.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Find the two values: 37 and 24.",
+                working: "37 − 24",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "37 − 24 = 13 more apples.",
+                working: "13",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 13.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "13",
+            commonErrors: ["Adding 37 + 24 instead of subtracting."],
+          },
+        },
       ],
     },
   ],

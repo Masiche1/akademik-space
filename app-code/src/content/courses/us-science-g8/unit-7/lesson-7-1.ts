@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cellFigure, dataGraph, eyeFigure } from "../figures.ts";
 
 export const lesson71: Lesson = {
   id: "s8-u7-lesson-7-1",
@@ -49,10 +50,12 @@ export const lesson71: Lesson = {
           {
             heading: "DNA structure",
             body: "DNA is a **double helix** — two strands twisted together like a ladder:\n\n- **Sugar-phosphate backbone**: forms the sides.\n- **Base pairs**: form the rungs; A-T and C-G pairings.\n- **Nucleotides**: sugar + phosphate + base (A, T, C, or G).\n\nThe double helix was discovered by Watson and Crick in 1953 using Rosalind Franklin's X-ray data.",
+            figure: acctTable(["Key point"], [["Sugar-phosphate backbone: forms the sides."],["Base pairs: form the rungs; A-T and C-G pairings."],["Nucleotides: sugar + phosphate + base (A, T, C, or G)."]], { caption: "DNA structure" }),
           },
           {
             heading: "DNA replication",
             body: "Before cell division, DNA **replicates** — each strand serves as a template for a new complementary strand. This ensures each daughter cell gets a complete copy of genetic information.",
+            figure: eyeFigure({ caption: "DNA replication" }),
           },
         ],
         keyFormulas: [
@@ -71,6 +74,7 @@ export const lesson71: Lesson = {
             "If a DNA strand has sequence ATCG, what is the complementary strand?",
           solution:
             "TACG — A pairs with T, T pairs with A, C pairs with G, G pairs with C.",
+          figure: acctTable(["Key point"], [["TACG — A pairs with T, T pairs with A, C pairs with G, G pairs with C."]], { caption: "If a DNA strand has sequence ATCG, what is the complementary strand?" }),
         },
       },
       questions: [
@@ -253,10 +257,12 @@ export const lesson71: Lesson = {
           {
             heading: "From gene to trait",
             body: "Genes code for **proteins**, which determine traits. The process:\n\n1. **Transcription**: DNA → mRNA (in nucleus).\n2. **Translation**: mRNA → protein (at ribosome).\n3. Protein determines trait (e.g., eye color, enzyme function).",
+            figure: cellFigure("animal", { caption: "From gene to trait" }),
           },
           {
             heading: "Alleles and variation",
             body: "**Alleles** are different versions of a gene. For example, the gene for eye color has alleles for brown, blue, green, etc.\n\n- **Homozygous**: two identical alleles (BB or bb).\n- **Heterozygous**: two different alleles (Bb).\n- **Dominant allele**: expressed even with one copy (B).\n- **Recessive allele**: only expressed with two copies (b).",
+            figure: eyeFigure({ caption: "Alleles and variation" }),
           },
         ],
         keyFormulas: [
@@ -274,6 +280,7 @@ export const lesson71: Lesson = {
           problem: "What does it mean if someone is heterozygous for a trait?",
           solution:
             "They have two different alleles (e.g., Bb) — one dominant, one recessive.",
+          figure: acctTable(["Key point"], [["They have two different alleles (e."],[", Bb) — one dominant, one recessive."]], { caption: "What does it mean if someone is heterozygous for a trait?" }),
         },
       },
       questions: [
@@ -470,10 +477,12 @@ export const lesson71: Lesson = {
           {
             heading: "Punnett squares",
             body: "A **Punnett square** predicts offspring genotypes:\n\n- Write parent alleles on top and side.\n- Fill in combinations in the grid.\n- Read genotypes and phenotypes from the grid.",
+            figure: acctTable(["Key point"], [["Write parent alleles on top and side."],["Fill in combinations in the grid."],["Read genotypes and phenotypes from the grid."]], { caption: "Punnett squares" }),
           },
           {
             heading: "Probability",
             body: "Probability = number of favorable outcomes ÷ total outcomes.\n\n- Monohybrid cross (one trait): 3:1 phenotypic ratio for dominant-recessive.\n- Dihybrid cross (two traits): 9:3:3:1 ratio.",
+            figure: acctTable(["Key point"], [["Monohybrid cross (one trait): 3:1 phenotypic ratio for dominant-recessive."],["Dihybrid cross (two traits): 9:3:3:1 ratio."]], { caption: "Probability" }),
           },
         ],
         keyFormulas: [
@@ -495,6 +504,7 @@ export const lesson71: Lesson = {
             "Two heterozygous parents (Bb × Bb) have children. What's the probability of a recessive phenotype?",
           solution:
             "Punnett: BB, Bb, Bb, bb → 1/4 chance of bb (recessive phenotype).",
+          figure: acctTable(["Key point"], [["Punnett: BB, Bb, Bb, bb → 1/4 chance of bb (recessive phenotype)."]], { caption: "Two heterozygous parents (Bb × Bb) have children. What's the probabil…" }),
         },
       },
       questions: [
@@ -668,6 +678,42 @@ export const lesson71: Lesson = {
             ],
             finalAnswer: "(a) Two traits (b) 9:3:3:1 (c) 9/16 (d) 1/16.",
             commonErrors: ["Using monohybrid ratio."],
+          },
+        },
+        {
+          id: "s8-u7-punnett-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "DNA and Genes — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -425,8 +425,7 @@ export const lesson73: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Multiple religious traditions coexist",
+            finalAnswer: "**(d)** Multiple religious traditions coexist",
             commonErrors: ["Confusing with tolerance."],
           },
         },
@@ -569,8 +568,7 @@ export const lesson73: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(a)** Combining elements from different traditions",
+            finalAnswer: "**(a)** Combining elements from different traditions",
             commonErrors: ["Confusing with single tradition."],
           },
         },
@@ -580,7 +578,11 @@ export const lesson73: Lesson = {
           totalMarks: 9,
           stem: "Religion in contemporary society.",
           parts: [
-            { label: "a", prompt: "Define 'spiritual but not religious'.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Define 'spiritual but not religious'.",
+              marks: 1,
+            },
             {
               label: "b",
               prompt: "Pluralism and the religious marketplace?",
@@ -691,8 +693,7 @@ export const lesson73: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(d)** It shapes values, identity and politics",
+            finalAnswer: "**(d)** It shapes values, identity and politics",
             commonErrors: ["Assuming decline = disappearance."],
           },
         },

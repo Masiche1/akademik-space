@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "esc8-u2",
   code: "2",
   title: "Chemistry: Particles and Reactions",
-  description: "Use the particle model to explain states of matter, classify elements, compounds and mixtures, separate mixtures, and describe chemical reactions, acids and neutralisation.",
+  description:
+    "Use the particle model to explain states of matter, classify elements, compounds and mixtures, separate mixtures, and describe chemical reactions, acids and neutralisation.",
   lessons: [lesson21, lesson22, lesson23],
 };

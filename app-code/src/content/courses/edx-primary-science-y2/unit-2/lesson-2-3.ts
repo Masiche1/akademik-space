@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure, statesFigure } from "../figures.ts";
 
 export const lesson113: Lesson = {
   id: "edps2-u2-lesson-2-3",
@@ -28,10 +29,12 @@ export const lesson113: Lesson = {
           {
             heading: "Three states",
             body: "**Solids**: keep their shape (rock, ice cube, book). **Liquids**: flow and take the shape of their container (water, milk, juice). **Gases**: spread out to fill any space (air, steam, oxygen).",
+            figure: statesFigure({ caption: "Three states" }),
           },
           {
             heading: "Changing state",
             body: "Solids can melt into liquids (ice → water), liquids can evaporate into gases (water → steam), gases can condense back to liquid (steam → water droplets).",
+            figure: statesFigure({ caption: "Changing state" }),
           },
         ],
         keyFormulas: [
@@ -42,6 +45,7 @@ export const lesson113: Lesson = {
         workedExample: {
           problem: "What state is steam?",
           solution: "Gas — it spreads out to fill the space around it.",
+          figure: acctTable(["Key point"], [["Gas — it spreads out to fill the space around it."]], { caption: "What state is steam?" }),
         },
       },
       questions: [
@@ -174,10 +178,12 @@ export const lesson113: Lesson = {
           {
             heading: "Mixing",
             body: "When we mix materials, they can: **stay separate** (oil + water — they don't mix), **dissolve** (sugar in water — disappears), or **form a new substance** (flour + water = dough).",
+            figure: dissolvingFigure({ caption: "Mixing" }),
           },
           {
             heading: "Dissolving",
             body: "Some solids dissolve in liquids: sugar, salt, powdered drink. The solid seems to disappear but is still there — you can taste it. Stirring and warm water help things dissolve faster.",
+            figure: dissolvingFigure({ caption: "Dissolving" }),
           },
         ],
         keyFormulas: [
@@ -189,6 +195,7 @@ export const lesson113: Lesson = {
           problem: "Does sugar disappear when dissolved in water?",
           solution:
             "It dissolves — still present but spread through the water (you can taste it).",
+          figure: dissolvingFigure({ caption: "Does sugar disappear when dissolved in water?" }),
         },
       },
       questions: [
@@ -325,6 +332,43 @@ export const lesson113: Lesson = {
             finalAnswer:
               "Keep same sugar/water; change temperature; measure dissolving time; predict warm faster",
             commonErrors: ["Unfair test or no prediction."],
+          },
+        },
+        {
+          id: "edps2-u2-mx-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "States of Matter and Mixing — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -255,6 +255,54 @@ export const exam35: Lesson = {
             finalAnswer: "6",
           },
         },
+        {
+          id: "edpm2-u3-x5-q8",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows shapes and their number of sides. Which shape has 6 sides?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Shape", "Number of sides"],
+                rows: [
+                  ["Triangle", "3"],
+                  ["Square", "4"],
+                  ["Pentagon", "5"],
+                  ["Hexagon", "6"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Triangle" },
+              { id: "b", text: "Square" },
+              { id: "c", text: "Pentagon" },
+              { id: "d", text: "Hexagon" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Shape names",
+                statement: "Hexagon = 6 sides.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Find the row with 6 sides — the hexagon.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** Hexagon",
+            commonErrors: ["Choosing pentagon — confusing 5 and 6 sides."],
+          },
+        },
       ],
     },
   ],

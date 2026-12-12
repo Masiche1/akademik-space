@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Multiplication, Division, Fractions and Decimals",
   description:
     "Formal multiplication and division methods, equivalent fractions, comparing and ordering fractions, adding and subtracting fractions, and decimals including money.",
-  lessons: [lesson51, lesson52, lesson53, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson51,
+    lesson52,
+    lesson53,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

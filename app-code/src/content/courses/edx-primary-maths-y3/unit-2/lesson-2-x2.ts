@@ -337,6 +337,64 @@ export const exam22: Lesson = {
             finalAnswer: "6/16",
           },
         },
+        {
+          id: "edpm3-u2-x2-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The diagram shows a rectangle split into 4 equal parts. One part is shaded. What fraction is shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 5.5], y: [-1, 3.5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              { t: "segment", from: [4, 0], to: [4, 1.5] },
+              { t: "segment", from: [4, 1.5], to: [0, 1.5] },
+              { t: "segment", from: [0, 1.5], to: [0, 0] },
+              { t: "segment", from: [1, 0], to: [1, 1.5] },
+              { t: "segment", from: [2, 0], to: [2, 1.5] },
+              { t: "segment", from: [3, 0], to: [3, 1.5] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [1, 0],
+                  [1, 1.5],
+                  [0, 1.5],
+                ],
+                fill: "url(#g-blue)",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "3/4" },
+              { id: "b", text: "1/4" },
+              { id: "c", text: "1/2" },
+              { id: "d", text: "4/1" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Unit fraction",
+                statement: "1 shaded out of 4 equal parts = 1/4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count shaded parts over total parts: 1/4.",
+                working: "1/4",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 1/4",
+            commonErrors: ["Writing 4/1 — putting the total on top."],
+          },
+        },
       ],
     },
   ],

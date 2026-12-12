@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, dataGraph, seasonsFigure } from "../figures.ts";
 
 export const lesson163: Lesson = {
   id: "edps6-u1-lesson-1-3",
@@ -22,10 +23,12 @@ export const lesson163: Lesson = {
           {
             heading: "Habitat needs",
             body: "Every habitat must provide: **food**, **water**, **shelter**, **space**. Missing any → organisms can't survive. Different habitats suit different organisms.",
+            figure: acctTable(["Key point"], [["Every habitat must provide: food, water, shelter, space."],["Missing any → organisms can't survive."],["Different habitats suit different organisms."]], { caption: "Habitat needs" }),
           },
           {
             heading: "Niches and competition",
             body: "**Niche** = organism's role (what it eats, where it lives, how it interacts). **Competition** for limited resources (food, space, mates) — only well-adapted survive. **Microhabitats** reduce competition by providing specific conditions.",
+            figure: acctTable(["Key point"], [["Niche = organism's role (what it eats, where it lives, how it interacts)."],["Competition for limited resources (food, space, mates) — only well-adapted surv…"],["Microhabitats reduce competition by providing specific conditions."]], { caption: "Niches and competition" }),
           },
         ],
         keyFormulas: [
@@ -36,6 +39,7 @@ export const lesson163: Lesson = {
         workedExample: {
           problem: "Why do woodlice live under logs?",
           solution: "Microhabitat — damp, dark, protected from predators.",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Why do woodlice live under logs?", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -170,10 +174,12 @@ export const lesson163: Lesson = {
           {
             heading: "Survival strategies",
             body: "**Hibernation** (winter sleep — bears, hedgehogs), **migration** (seasonal movement — birds, whales), **camouflage** (blending — chameleon, stick insect), **mimicry** (copying harmful species — hoverfly mimics wasp), **playing dead** (opossum), **herd defence** (wildebeest).",
+            figure: seasonsFigure({ caption: "Survival strategies" }),
           },
           {
             heading: "Why they work",
             body: "Strategies reduce predation, conserve energy, find food, or reproduce successfully. Each is an adaptation to environmental pressures.",
+            figure: acctTable(["Key point"], [["Strategies reduce predation, conserve energy, find food, or reproduce successfu…"],["Each is an adaptation to environmental pressures."]], { caption: "Why they work" }),
           },
         ],
         keyFormulas: [
@@ -185,6 +191,7 @@ export const lesson163: Lesson = {
           problem: "How does camouflage help survival?",
           solution:
             "Blending with environment makes animal harder for predators to spot.",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "How does camouflage help survival?", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -320,6 +327,42 @@ export const lesson163: Lesson = {
             finalAnswer:
               "Both survive winter; hibernation stays in place sleeping, migration moves to warmer areas staying active",
             commonErrors: ["No comparison."],
+          },
+        },
+        {
+          id: "edps6-u1-su-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Habitats, Adaptation and Survival — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

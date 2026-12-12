@@ -12,5 +12,5 @@ export const ibMusicSl2: Course = {
   description:
     "Global music traditions beyond the Western canon, analytical listening and aural skills, and portfolio development with collaborative performance and reflective evaluation for the DP music course.",
   units: [unit4, unit5, unit6],
-  ib: {"subject":"music","level":"sl","year":2},
+  ib: { subject: "music", level: "sl", year: 2 },
 };

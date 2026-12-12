@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Algebra, Fractions and Problem Solving",
   description:
     "Year 5 extension: algebra with expressions and equations, ratio and proportion, fraction-decimal-percentage conversion and operations, perimeter-area-volume, angles, coordinates and transformations, and statistics.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

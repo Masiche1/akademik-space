@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson113: Lesson = {
   id: "cial-m-u1-lesson-1-3",
@@ -47,6 +48,28 @@ export const lesson113: Lesson = {
           {
             heading: "Horizontal shifts",
             body: "$y = f(x - a)$ moves the graph $a$ units right (if $a > 0$). The 'minus inside' reverses intuition: $y = f(x - 2)$ shifts right 2, $y = f(x + 2)$ shifts left 2. Think: the graph takes the shape of $f$ but 'waits' until $x = a$.",
+            figure: graphFigure({
+              x: [-3, 6],
+              y: [-1, 10],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                  dashed: true,
+                  label: "$y=x^2$",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: -4, c: 4 },
+                  label: "$y=(x-2)^2$",
+                },
+              ],
+              points: [
+                { at: [0, 0], label: "$(0,0)$", labelOffset: [0.5, -0.7] },
+                { at: [2, 0], label: "$(2,0)$", labelOffset: [0.5, -0.7] },
+              ],
+              caption: "$y=(x-2)^2$ is $y=x^2$ translated 2 units right.",
+            }),
           },
           {
             heading: "Reflections",
@@ -65,6 +88,28 @@ export const lesson113: Lesson = {
             "Describe the transformation from $y = x^2$ to $y = (x - 2)^2 + 1$.",
           solution:
             "Horizontal translation right 2, then vertical translation up 1. Vertex moves from $(0,0)$ to $(2,1)$.",
+          figure: graphFigure({
+            x: [-2, 6],
+            y: [-1, 9],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                dashed: true,
+                label: "$y=x^2$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: -4, c: 5 },
+                label: "$y=(x-2)^2+1$",
+              },
+            ],
+            points: [
+              { at: [0, 0], label: "$(0,0)$", labelOffset: [0.5, -0.7] },
+              { at: [2, 1], label: "$(2,1)$", labelOffset: [0.6, -0.7] },
+            ],
+            caption: "Right 2 then up 1: vertex $(0,0)\\to(2,1)$.",
+          }),
         },
       },
       questions: [
@@ -392,8 +437,7 @@ export const lesson113: Lesson = {
               {
                 kind: "law",
                 name: "Vertical translation",
-                statement:
-                  "$f(x) - 2$ subtracts 2 from every $y$-coordinate.",
+                statement: "$f(x) - 2$ subtracts 2 from every $y$-coordinate.",
               },
             ],
             steps: [
@@ -437,15 +481,13 @@ export const lesson113: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Vertex moves from $(0, 0)$ to $(-3, -2)$.",
+                reasoning: "Vertex moves from $(0, 0)$ to $(-3, -2)$.",
                 working: "(-3,-2)",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Translate left 3, then down 2; vertex $(-3, -2)$.",
+            finalAnswer: "Translate left 3, then down 2; vertex $(-3, -2)$.",
             commonErrors: ["Shifting right 3 — sign inside is reversed."],
           },
         },
@@ -571,7 +613,8 @@ export const lesson113: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "The leading minus reflects in the $x$-axis: $y = -3$.",
+                reasoning:
+                  "The leading minus reflects in the $x$-axis: $y = -3$.",
                 working: "y = -3",
                 marks: 1,
                 markCode: "M",
@@ -628,9 +671,7 @@ export const lesson113: Lesson = {
               },
             ],
             finalAnswer: "Reflection in the $y$-axis",
-            commonErrors: [
-              "Confusing $f(-x)$ with $-f(x)$ — different axes.",
-            ],
+            commonErrors: ["Confusing $f(-x)$ with $-f(x)$ — different axes."],
           },
         },
         {
@@ -650,8 +691,7 @@ export const lesson113: Lesson = {
               {
                 kind: "law",
                 name: "Combined translation",
-                statement:
-                  "$f(x + 3)$ shifts left 3; $-4$ shifts down 4.",
+                statement: "$f(x + 3)$ shifts left 3; $-4$ shifts down 4.",
               },
             ],
             steps: [
@@ -920,9 +960,68 @@ export const lesson113: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) down 5 (b) left 4 (c) reflect y-axis (d) (-2,8)",
+            finalAnswer: "(a) down 5 (b) left 4 (c) reflect y-axis (d) (-2,8)",
             commonErrors: ["Shifting right for $f(x+4)$."],
+          },
+        },
+        {
+          id: "cial-m-u1-tr-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows $y = x^2$ and its image $y = (x-2)^2 + 1$ after a translation. The point $(3,9)$ lies on $y = x^2$. Write down the coordinates of its image on the translated curve.",
+          figure: graphFigure({
+            x: [-2, 7],
+            y: [-1, 12],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                dashed: true,
+                label: "$y=x^2$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: -4, c: 5 },
+                label: "$y=(x-2)^2+1$",
+              },
+            ],
+            points: [
+              { at: [3, 9], label: "$(3,9)$", labelOffset: [0.6, 0.3] },
+              { at: [5, 10], label: "$Q$", labelOffset: [0.6, 0.3] },
+            ],
+            caption: "Translation: right 2, up 1. Point $(3,9)$ maps to $Q$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "x", answer: 5 },
+              { label: "y", answer: 10 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Translation of points",
+                statement: "Right 2 adds 2 to $x$; up 1 adds 1 to $y$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the image point $Q$ from the graph.",
+                working: "Q=(5,10)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $3+2=5$ and $9+1=10$; also $(5-2)^2+1=10$.",
+                working: "(5-2)^2+1=10",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(5,10)$",
+            commonErrors: ["Applying only one of the two translations."],
           },
         },
       ],
@@ -937,6 +1036,28 @@ export const lesson113: Lesson = {
           {
             heading: "Vertical stretch",
             body: "$y = af(x)$ multiplies every $y$-value by $a$. For $a > 1$ the graph stretches vertically; for $0 < a < 1$ it compresses. $y = 2f(x)$ doubles heights; $y = \\frac{1}{2}f(x)$ halves them.",
+            figure: graphFigure({
+              x: [-3, 3],
+              y: [-1, 12],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                  dashed: true,
+                  label: "$y=x^2$",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 2, b: 0, c: 0 },
+                  label: "$y=2x^2$",
+                },
+              ],
+              points: [
+                { at: [2, 4], label: "$(2,4)$", labelOffset: [0.6, -0.5] },
+                { at: [2, 8], label: "$(2,8)$", labelOffset: [0.6, 0.3] },
+              ],
+              caption: "$y=2x^2$ doubles each height: $(2,4)\\to(2,8)$.",
+            }),
           },
           {
             heading: "Horizontal stretch",
@@ -958,6 +1079,28 @@ export const lesson113: Lesson = {
           problem: "Describe the transformation from $y = x^2$ to $y = 2x^2$.",
           solution:
             "Vertical stretch scale factor 2 — every $y$-coordinate doubles.",
+          figure: graphFigure({
+            x: [-3, 3],
+            y: [-1, 12],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                dashed: true,
+                label: "$y=x^2$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 2, b: 0, c: 0 },
+                label: "$y=2x^2$",
+              },
+            ],
+            points: [
+              { at: [2, 4], label: "$(2,4)$", labelOffset: [0.6, -0.5] },
+              { at: [2, 8], label: "$(2,8)$", labelOffset: [0.6, 0.3] },
+            ],
+            caption: "Vertical stretch, scale factor 2.",
+          }),
         },
       },
       questions: [
@@ -1228,9 +1371,10 @@ export const lesson113: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "Vertical compression scale factor $\\frac{1}{2}$",
-            commonErrors: ["Calling it a stretch — factor less than 1 compresses."],
+            finalAnswer: "Vertical compression scale factor $\\frac{1}{2}$",
+            commonErrors: [
+              "Calling it a stretch — factor less than 1 compresses.",
+            ],
           },
         },
         {
@@ -1324,7 +1468,8 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The factor 3 multiplies $x^2$: vertical stretch scale factor 3.",
+                reasoning:
+                  "The factor 3 multiplies $x^2$: vertical stretch scale factor 3.",
                 working: "\\times 3",
                 marks: 1,
                 markCode: "M",
@@ -1336,8 +1481,7 @@ export const lesson113: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Vertex moves from $(0, 0)$ to $(0, -2)$.",
+                reasoning: "Vertex moves from $(0, 0)$ to $(0, -2)$.",
                 working: "(0,-2)",
                 marks: 1,
                 markCode: "A",
@@ -1364,7 +1508,10 @@ export const lesson113: Lesson = {
               },
               { id: "b", text: "Vertical stretch scale factor 9 only" },
               { id: "c", text: "Horizontal stretch scale factor 3" },
-              { id: "d", text: "Horizontal compression scale factor $\\frac{1}{3}$" },
+              {
+                id: "d",
+                text: "Horizontal compression scale factor $\\frac{1}{3}$",
+              },
             ],
             correctChoiceId: "c",
           },
@@ -1553,7 +1700,8 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$f(3x)$ compresses horizontally by $\\frac{1}{3}$: $x = 9 \\div 3 = 3$.",
+                reasoning:
+                  "$f(3x)$ compresses horizontally by $\\frac{1}{3}$: $x = 9 \\div 3 = 3$.",
                 working: "9 \\div 3 = 3",
                 marks: 1,
                 markCode: "M",
@@ -1577,9 +1725,7 @@ export const lesson113: Lesson = {
               },
             ],
             finalAnswer: "$(3, 12)$",
-            commonErrors: [
-              "Multiplying $x$ by 3 instead of dividing.",
-            ],
+            commonErrors: ["Multiplying $x$ by 3 instead of dividing."],
           },
         },
         {
@@ -1680,7 +1826,8 @@ export const lesson113: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$f\\left(\\frac{x}{2}\\right)$ doubles $x$: new $x = 12$, $y = 5$.",
+                reasoning:
+                  "$f\\left(\\frac{x}{2}\\right)$ doubles $x$: new $x = 12$, $y = 5$.",
                 working: "(12,5)",
                 marks: 1,
                 markCode: "M",
@@ -1732,7 +1879,8 @@ export const lesson113: Lesson = {
             },
             {
               label: "b",
-              prompt: "Describe $y = f\\left(\\frac{x}{3}\\right)$ from $y = f(x)$.",
+              prompt:
+                "Describe $y = f\\left(\\frac{x}{3}\\right)$ from $y = f(x)$.",
               marks: 2,
             },
             {
@@ -1767,7 +1915,8 @@ export const lesson113: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$f\\left(\\frac{x}{3}\\right)$ stretches horizontally by factor 3.",
+                reasoning:
+                  "$f\\left(\\frac{x}{3}\\right)$ stretches horizontally by factor 3.",
                 working: "\\times 3",
                 marks: 1,
                 markCode: "M",
@@ -1788,7 +1937,8 @@ export const lesson113: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "The factor 3 triples $y$: new $y = 3 \\times 4 = 12$.",
+                reasoning:
+                  "The factor 3 triples $y$: new $y = 3 \\times 4 = 12$.",
                 working: "y \\times 3 = 12",
                 marks: 1,
                 markCode: "M",
@@ -1831,8 +1981,70 @@ export const lesson113: Lesson = {
             ],
             finalAnswer:
               "(a) v-stretch 5 (b) h-stretch 3 (c) (27,12) (d) compress 1/3 + down 2",
+            commonErrors: ["Dividing instead of multiplying for $f(x/3)$."],
+          },
+        },
+        {
+          id: "cial-m-u1-st-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows $y = x^2$ and $y = (2x)^2$. The point $P(2,4)$ lies on $y = x^2$. Write down the coordinates of the corresponding point on $y = (2x)^2$ obtained by halving the $x$-coordinate.",
+          figure: graphFigure({
+            x: [-2, 3],
+            y: [-1, 18],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                dashed: true,
+                label: "$y=x^2$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 4, b: 0, c: 0 },
+                label: "$y=(2x)^2$",
+              },
+            ],
+            points: [
+              { at: [2, 4], label: "$P(2,4)$", labelOffset: [-1.8, -0.6] },
+              { at: [1, 4], label: "$Q(1,4)$", labelOffset: [0.6, 0.3] },
+            ],
+            caption:
+              "$y=(2x)^2$ compresses $x$-coordinates by factor $\\frac12$: $(2,4)\\to(1,4)$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "x", answer: 1 },
+              { label: "y", answer: 4 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Horizontal stretch",
+                statement:
+                  "$y=f(2x)$ halves every $x$-coordinate; $y$-coordinates are unchanged.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read $Q$ from the graph: $(1,4)$.",
+                working: "Q=(1,4)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $(2\\cdot1)^2=4$, and $x=2/2=1$.",
+                working: "(2\\times1)^2=4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(1,4)$",
             commonErrors: [
-              "Dividing instead of multiplying for $f(x/3)$.",
+              "Halving the $y$-coordinate instead of the $x$-coordinate.",
             ],
           },
         },

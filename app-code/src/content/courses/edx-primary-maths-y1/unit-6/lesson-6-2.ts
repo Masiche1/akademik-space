@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { measureFigure } from "../figures.ts";
 
 export const lesson62: Lesson = {
   id: "edpm1-u6-lesson-6-2",
@@ -38,6 +39,11 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore comparing length, height and capacity as part of shape, measure and real-life problems. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: measureFigure([4, 6], {
+              unit: "cube",
+              labels: ["Pencil", "Crayon"],
+              caption: "Compare lengths using same-size cubes.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -199,6 +205,45 @@ export const lesson62: Lesson = {
             finalAnswer: "**(d)** 3",
           },
         },
+        {
+          id: "edpm1-u6-l2c1q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows two objects measured with same-size cubes. Which object is longer?",
+          figure: measureFigure([3, 5], {
+            unit: "cube",
+            labels: ["Ruler", "Spoon"],
+            caption: "The spoon is longer.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Ruler" },
+              { id: "b", text: "Spoon" },
+              { id: "c", text: "They are the same" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Comparing length",
+                statement: "More cubes = longer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The spoon measures 5 cubes and the ruler 3 cubes, so the spoon is longer.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Spoon",
+          },
+        },
       ],
     },
     {
@@ -211,6 +256,11 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore comparing length, height and capacity as part of shape, measure and real-life problems. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: measureFigure([4, 6], {
+              unit: "cube",
+              labels: ["Pencil", "Crayon"],
+              caption: "Compare lengths using same-size cubes.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -371,6 +421,38 @@ export const lesson62: Lesson = {
               { reasoning: "Data = information.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** A list of names",
+          },
+        },
+        {
+          id: "edpm1-u6-l2c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows two ribbons measured with same-size cubes. How many cubes longer is the first ribbon than the second?",
+          figure: measureFigure([7, 4], {
+            unit: "cube",
+            labels: ["Ribbon 1", "Ribbon 2"],
+            caption: "7 cubes and 4 cubes.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Difference in cubes", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Comparing length",
+                statement: "7 - 4 = 3 cubes longer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "7 - 4 = 3, so ribbon 1 is 3 cubes longer.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "3 cubes longer",
           },
         },
       ],

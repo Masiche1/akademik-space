@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, eyeFigure, processFigure } from "../figures.ts";
 
 export const lesson73: Lesson = {
   id: "s8-u7-lesson-7-3",
@@ -51,10 +52,12 @@ export const lesson73: Lesson = {
           {
             heading: "Meiosis overview",
             body: "**Meiosis** is a two-stage cell division that produces **gametes** (sperm and egg):\n\n- **Meiosis I**: homologous chromosomes separate → 2 haploid cells.\n- **Meiosis II**: sister chromatids separate → 4 haploid gametes.\n\nHumans: 46 chromosomes → gametes have 23 chromosomes.",
+            figure: processFigure([{"title":"Meiosis I: homologous chromosomes s…","icon":"arrow-right"},{"title":"Meiosis II: sister chromatids separ…","icon":"flask"}], { caption: "Meiosis overview" }),
           },
           {
             heading: "Key events",
             body: "- **Prophase I**: crossing over occurs between homologous chromosomes.\n- **Metaphase I**: homologous pairs align randomly (independent assortment).\n- **Anaphase I**: homologous chromosomes separate.\n- **Anaphase II**: sister chromatids separate.",
+            figure: acctTable(["Key point"], [["Prophase I: crossing over occurs between homologous chromosomes."],["Metaphase I: homologous pairs align randomly (independent assortment)."],["Anaphase I: homologous chromosomes separate."],["Anaphase II: sister chromatids separate."]], { caption: "Key events" }),
           },
         ],
         keyFormulas: [
@@ -79,6 +82,7 @@ export const lesson73: Lesson = {
         workedExample: {
           problem: "How many chromosomes does a human gamete have?",
           solution: "23 — half of the 46 in body cells (haploid).",
+          figure: acctTable(["Key point"], [["23 — half of the 46 in body cells (haploid)."]], { caption: "How many chromosomes does a human gamete have?" }),
         },
       },
       questions: [
@@ -259,10 +263,12 @@ export const lesson73: Lesson = {
           {
             heading: "Sources of variation",
             body: "Meiosis creates genetic variation through:\n\n- **Crossing over**: homologous chromosomes exchange segments in prophase I.\n- **Independent assortment**: homologous pairs align randomly in metaphase I.\n- **Random fertilization**: which gametes combine is random.",
+            figure: acctTable(["Key point"], [["Crossing over: homologous chromosomes exchange segments in prophase I."],["Independent assortment: homologous pairs align randomly in metaphase I."],["Random fertilization: which gametes combine is random."]], { caption: "Sources of variation" }),
           },
           {
             heading: "Calculation",
             body: "For a species with n chromosome pairs, possible gamete combinations = $2^n$ (from independent assortment alone).\n\nHumans: $2^{23}$ ≈ 8 million possible gamete combinations — before crossing over and fertilization!",
+            figure: acctTable(["Key point"], [["For a species with n chromosome pairs, possible gamete combinations = 2 n (from…"],["Humans: 2 23 ≈ 8 million possible gamete combinations — before crossing over an…"]], { caption: "Calculation" }),
           },
         ],
         keyFormulas: [
@@ -284,11 +290,12 @@ export const lesson73: Lesson = {
           problem:
             "How many possible gamete combinations for 3 chromosome pairs?",
           solution: "$2^3 = 8$ possible combinations.",
+          figure: acctTable(["Key point"], [["2 3 = 8 possible combinations."]], { caption: "How many possible gamete combinations for 3 chromosome pairs?" }),
         },
       },
       questions: [
         {
-          id: "s8-u7-variation-q1",
+          id: "s8-u7-meiosis-variation-q1",
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What is crossing over?",
@@ -324,7 +331,7 @@ export const lesson73: Lesson = {
           },
         },
         {
-          id: "s8-u7-variation-q2",
+          id: "s8-u7-meiosis-variation-q2",
           difficulty: "core",
           totalMarks: 3,
           stem: "How many possible gamete combinations for 4 chromosome pairs?",
@@ -351,7 +358,7 @@ export const lesson73: Lesson = {
           },
         },
         {
-          id: "s8-u7-variation-q3",
+          id: "s8-u7-meiosis-variation-q3",
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain how independent assortment creates genetic variation.",
@@ -394,7 +401,7 @@ export const lesson73: Lesson = {
           },
         },
         {
-          id: "s8-u7-variation-q4",
+          id: "s8-u7-meiosis-variation-q4",
           difficulty: "challenge",
           totalMarks: 8,
           stem: "Why do siblings (except identical twins) look different?",
@@ -473,10 +480,12 @@ export const lesson73: Lesson = {
           {
             heading: "Fertilization",
             body: "**Fertilization** is the fusion of sperm and egg gametes to form a **zygote**:\n\n- Sperm (n) + Egg (n) → Zygote (2n).\n- Restores diploid chromosome number.\n- Combines genetic material from two parents.",
+            figure: acctTable(["Key point"], [["Sperm (n) + Egg (n) → Zygote (2n)."],["Restores diploid chromosome number."],["Combines genetic material from two parents."]], { caption: "Fertilization" }),
           },
           {
             heading: "Early development",
             body: "After fertilization:\n\n- **Zygote**: single cell with 2n chromosomes.\n- **Cleavage**: rapid cell division → morula (ball of cells).\n- **Blastocyst**: hollow ball → implants in uterus.\n- **Gastrulation**: forms three germ layers (ectoderm, mesoderm, endoderm).",
+            figure: eyeFigure({ caption: "Early development" }),
           },
         ],
         keyFormulas: [
@@ -496,6 +505,7 @@ export const lesson73: Lesson = {
         workedExample: {
           problem: "What is the chromosome number of a zygote?",
           solution: "46 (diploid) — 23 from sperm + 23 from egg.",
+          figure: acctTable(["Key point"], [["46 (diploid) — 23 from sperm + 23 from egg."]], { caption: "What is the chromosome number of a zygote?" }),
         },
       },
       questions: [
@@ -660,6 +670,42 @@ export const lesson73: Lesson = {
             finalAnswer:
               "(a) Sperm+egg vs pollen+ovule (b) Internal vs flower (c) Zygote (d) Internal vs seed.",
             commonErrors: ["Saying all plants fertilize internally."],
+          },
+        },
+        {
+          id: "s8-u7-fertilization-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Meiosis and Sexual Reproduction — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

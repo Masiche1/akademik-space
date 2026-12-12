@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure, measureFigure } from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "edpm1-u2-lesson-2-2",
@@ -40,10 +41,40 @@ export const lesson22: Lesson = {
           {
             heading: "Comparing lengths",
             body: "To compare two lengths, line them up at one end — the one that sticks out further is longer. 'Longer', 'shorter', 'taller' and 'shorter' are the key words. A pencil is longer than a rubber; a ruler is longer than a pencil.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 9], y: [-0.5, 3.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "segment", from: [0, 0], to: [7, 0] },
+                {
+                  t: "label",
+                  at: [3.5, -0.5],
+                  text: "ribbon",
+                  anchor: "middle",
+                },
+                { t: "segment", from: [0, 2], to: [4.5, 2] },
+                {
+                  t: "label",
+                  at: [2.25, 2.5],
+                  text: "paper strip",
+                  anchor: "middle",
+                },
+                { t: "segment", from: [0, -0.9], to: [7, -0.9], dashed: true },
+              ],
+              caption:
+                "Lined up at one end, the ribbon sticks out further — it is longer.",
+            },
           },
           {
             heading: "Measuring with non-standard units",
             body: "You can measure length using any repeated unit: paperclips, cubes, hand spans. Count how many units fit along the object. The number of units is the length — but the units must all be the same size and must touch end to end.",
+            figure: measureFigure([7], {
+              unit: "cube",
+              labels: ["pencil"],
+              caption: "The pencil is 7 cubes long.",
+            }),
           },
           {
             heading: "Height",
@@ -65,6 +96,11 @@ export const lesson22: Lesson = {
             "A pencil is 7 cubes long. A crayon is 4 cubes long. How much longer is the pencil?",
           solution:
             "7 − 4 = 3 cubes longer. Same unit (cubes) makes the comparison valid.",
+          figure: measureFigure([7, 4], {
+            unit: "cube",
+            labels: ["pencil", "crayon"],
+            caption: "Same-size cubes, end to end: 7 − 4 = 3 cubes longer.",
+          }),
         },
       },
       questions: [
@@ -274,6 +310,40 @@ export const lesson22: Lesson = {
             commonErrors: ["Not realising hand size affects the count."],
           },
         },
+        {
+          id: "edpm1-u2-meas-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows a crayon measured with cubes. How many cubes long is the crayon?",
+          figure: measureFigure([8], {
+            unit: "cube",
+            labels: ["crayon"],
+            caption: "Count the cubes end to end.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Cubes", answer: 8, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Non-standard measure",
+                statement:
+                  "Length = number of same-size units that fit end to end.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the cubes in the figure: 8.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "8 cubes",
+            commonErrors: ["Miscounting the cubes."],
+          },
+        },
       ],
     },
     {
@@ -286,6 +356,10 @@ export const lesson22: Lesson = {
           {
             heading: "O'clock and half past",
             body: "On a clock, the short hand is the hour hand and the long hand is the minute hand. When the minute hand points to 12, it is o'clock — the hour hand tells you which hour: 3 o'clock. When the minute hand points to 6, it is half past — 30 minutes after the hour: half past 3.",
+            figure: clockFigure(3, 0, {
+              label: "3 o'clock",
+              caption: "Minute hand on 12 → o'clock.",
+            }),
           },
           {
             heading: "Reading the time",
@@ -294,6 +368,23 @@ export const lesson22: Lesson = {
           {
             heading: "Money",
             body: "Coins come in 1p, 2p, 5p, 10p, 20p, 50p, £1 and £2. To make an amount, count up the coins. 7p could be 5p + 2p, or 5p + 1p + 1p. To find change, count up from the price to the amount paid: a 10p sweet paid with 20p gives 10p change.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Coins you might use",
+                  columns: ["Coin", "Value"],
+                  rows: [
+                    ["1p coin", "1p"],
+                    ["2p coin", "2p"],
+                    ["5p coin", "5p"],
+                    ["10p coin", "10p"],
+                    ["20p coin", "20p"],
+                  ],
+                },
+              ],
+              caption: "Count up coins to make an amount like 7p = 5p + 2p.",
+            },
           },
         ],
         keyFormulas: [
@@ -311,6 +402,22 @@ export const lesson22: Lesson = {
           problem: "Make 13p using the fewest coins.",
           solution:
             "10p + 2p + 1p = 13p. That's 3 coins — fewer than 5p+5p+2p+1p (4 coins).",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Making 13p",
+                columns: ["Coin", "How many"],
+                rows: [
+                  ["10p", "1"],
+                  ["2p", "1"],
+                  ["1p", "1"],
+                  ["Total", "13p"],
+                ],
+                strongRows: [3],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -507,6 +614,43 @@ export const lesson22: Lesson = {
             commonErrors: [
               "Putting the hour hand exactly on 2 — it moves as minutes pass.",
             ],
+          },
+        },
+        {
+          id: "edpm1-u2-tm-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What time does the clock show?",
+          figure: clockFigure(5, 30, { label: "" }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "5 o'clock" },
+              { id: "b", text: "half past 5" },
+              { id: "c", text: "half past 12" },
+              { id: "d", text: "quarter past 5" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Half past",
+                statement:
+                  "Minute hand on 6 = half past; hour hand past 5 → half past 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand points to 6 (30 minutes) and hour hand is between 5 and 6 → half past 5.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** half past 5",
+            commonErrors: ["Reading only the hour hand and saying 5 o'clock."],
           },
         },
       ],

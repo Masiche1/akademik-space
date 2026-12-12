@@ -227,6 +227,57 @@ export const exam45: Lesson = {
             finalAnswer: "**(a)** It can calculate and sort automatically",
           },
         },
+        {
+          id: "edpm6-u4-x5-q7",
+          difficulty: "challenge",
+          totalMarks: 1,
+          stem: "The table shows the factors of four numbers. Which number has exactly 8 factors?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Factors",
+                columns: ["Number", "Factors"],
+                rows: [
+                  ["16", "1, 2, 4, 8, 16"],
+                  ["20", "1, 2, 4, 5, 10, 20"],
+                  ["24", "1, 2, 3, 4, 6, 8, 12, 24"],
+                  ["36", "1, 2, 3, 4, 6, 9, 12, 18, 36"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "16" },
+              { id: "b", text: "20" },
+              { id: "c", text: "24" },
+              { id: "d", text: "36" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Factors",
+                statement: "Count the factors listed for each number.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "16 has 5 factors, 20 has 6, 24 has 8, 36 has 9.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 24",
+            commonErrors: [
+              "Counting 1 and the number itself incorrectly, or miscounting the list.",
+            ],
+          },
+        },
       ],
     },
   ],

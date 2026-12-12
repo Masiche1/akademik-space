@@ -49,6 +49,23 @@ export const lesson91: Lesson = {
         workedExample: {
           problem: "Find mean, median, mode of $3, 5, 5, 7, 9$.",
           solution: "Mean = $\\frac{29}{5} = 5.8$; median = $5$; mode = $5$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Frequency table",
+                columns: ["Value", "Frequency"],
+                rows: [
+                  ["$3$", "1"],
+                  ["$5$", "2"],
+                  ["$7$", "1"],
+                  ["$9$", "1"],
+                  ["Total", "5"],
+                ],
+              },
+            ],
+            caption: "$5$ appears twice, so it is the mode.",
+          },
         },
       },
       questions: [
@@ -223,6 +240,116 @@ export const lesson91: Lesson = {
             commonErrors: ["In (d), not recognizing multiple modes."],
           },
         },
+        {
+          id: "m8-u9-measures-center-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a data set in order. According to the table, what is the median?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["Position", "1", "2", "3", "4", "5", "6"],
+                rows: [["Value", "2", "4", "6", "8", "10", "12"]],
+              },
+            ],
+            caption: "With $6$ values, average the $3$rd and $4$th.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Median", answer: 7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Median",
+                statement: "Average the two middle values for even counts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Middle values are $6$ and $8$: $\\frac{6 + 8}{2} = 7$.",
+                working: "\\frac{6+8}{2} = 7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$7$",
+            commonErrors: [
+              "Choosing only the $3$rd or $4$th value instead of averaging.",
+            ],
+          },
+        },
+        {
+          id: "m8-u9-measures-center-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "According to the frequency table, what is the mode of the data?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Frequency table",
+                columns: ["Value", "Frequency"],
+                rows: [
+                  ["$3$", "1"],
+                  ["$4$", "2"],
+                  ["$5$", "4"],
+                  ["$6$", "2"],
+                  ["$7$", "1"],
+                ],
+              },
+            ],
+            caption: "The mode has the highest frequency.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$4$" },
+              { id: "b", text: "$5$" },
+              { id: "c", text: "$6$" },
+              { id: "d", text: "There is no mode" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Mode",
+                statement: "The most frequent value.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$5$ has frequency $4$, higher than any other value.",
+                evidence: "5",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the mode.",
+                evidence: "5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** $5$",
+            commonErrors: [
+              "Picking the middle value instead of the most frequent.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -255,6 +382,17 @@ export const lesson91: Lesson = {
         workedExample: {
           problem: "Find range and IQR for $4, 8, 10, 12, 15, 20$.",
           solution: "Range = $16$; Q1 = $9$, Q3 = $17.5$, IQR = $8.5$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["#", "1", "2", "3", "4", "5", "6"],
+                rows: [["Value", "4", "8", "10", "12", "15", "20"]],
+              },
+            ],
+            caption: "Q1 is the median of $4, 8, 10$; Q3 of $12, 15, 20$.",
+          },
         },
       },
       questions: [
@@ -429,6 +567,116 @@ export const lesson91: Lesson = {
             commonErrors: ["In (d), not finding quartiles correctly."],
           },
         },
+        {
+          id: "m8-u9-measures-spread-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows an ordered data set. According to the table, what is the interquartile range?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["#", "1", "2", "3", "4", "5", "6"],
+                rows: [["Value", "3", "5", "7", "9", "11", "13"]],
+              },
+            ],
+            caption: "Q1 is the median of $3, 5, 7$; Q3 of $9, 11, 13$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "IQR", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "IQR",
+                statement: "IQR $= Q3 - Q1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Q1 $= 5$, Q3 $= 11$; IQR $= 11 - 5 = 6$.",
+                working: "11 - 5 = 6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$6$",
+            commonErrors: ["Using the range ($10$) instead of IQR."],
+          },
+        },
+        {
+          id: "m8-u9-measures-spread-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows an ordered data set. According to the table and the $1.5 \\times$ IQR rule, which value is an outlier?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["#", "1", "2", "3", "4", "5", "6", "7"],
+                rows: [["Value", "4", "5", "6", "7", "8", "9", "30"]],
+              },
+            ],
+            caption:
+              "Q1 $= 5$, Q3 $= 9$, IQR $= 4$; upper bound $= 9 + 6 = 15$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$4$" },
+              { id: "b", text: "$7$" },
+              { id: "c", text: "$9$" },
+              { id: "d", text: "$30$" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Outlier rule",
+                statement:
+                  "Values beyond $1.5 \\times$ IQR from Q1 or Q3 are outliers.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Q1 $= 5$, Q3 $= 9$, IQR $= 4$; upper bound $= 9 + 1.5(4) = 15$.",
+                working: "9 + 6 = 15",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$30 > 15$, so $30$ is an outlier; all others are within bounds.",
+                evidence: "30",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the outlier.",
+                evidence: "30",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(d)** $30$",
+            commonErrors: [
+              "Comparing to the mean instead of the quartile bounds.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -459,6 +707,22 @@ export const lesson91: Lesson = {
           problem:
             "Data set A: mean $20$, IQR $10$. Data set B: mean $18$, IQR $4$. Which is more consistent?",
           solution: "B is more consistent (smaller IQR).",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Comparing data sets",
+                columns: ["Measure", "Data set A", "Data set B"],
+                rows: [
+                  ["Mean", "$20$", "$18$"],
+                  ["Median", "$19$", "$18$"],
+                  ["IQR", "$10$", "$4$"],
+                  ["Range", "$30$", "$12$"],
+                ],
+              },
+            ],
+            caption: "Smaller IQR means more consistent data.",
+          },
         },
       },
       questions: [
@@ -665,6 +929,118 @@ export const lesson91: Lesson = {
             commonErrors: ["Not comparing correctly."],
           },
         },
+        {
+          id: "m8-u9-comparing-data-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "According to the table, what is the interquartile range of data set B?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Summary statistics",
+                columns: ["Data set", "Mean", "Median", "IQR"],
+                rows: [
+                  ["A", "$10$", "$10$", "$5$"],
+                  ["B", "$14$", "$13$", "$12$"],
+                ],
+              },
+            ],
+            caption: "Compare center and spread across sets.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "IQR of B", answer: 12 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "IQR",
+                statement: "The middle 50% of the data: Q3 - Q1.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the IQR for data set B directly from the table: $12$.",
+                evidence: "12",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State answer.",
+                working: "12",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$12$",
+            commonErrors: ["Reading the IQR for data set A instead of B."],
+          },
+        },
+        {
+          id: "m8-u9-comparing-data-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table summarizes two data sets. According to the table, which data set likely contains outliers? Explain your reasoning.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Summary statistics",
+                columns: ["Data set", "Mean", "Median", "IQR"],
+                rows: [
+                  ["X", "$50$", "$50$", "$10$"],
+                  ["Y", "$60$", "$45$", "$12$"],
+                ],
+              },
+            ],
+            caption: "For X, mean = median; for Y, mean > median.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Data set X" },
+              { id: "b", text: "Data set Y" },
+              { id: "c", text: "Both equally" },
+              { id: "d", text: "Neither" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Outliers and center",
+                statement: "Mean ≠ median suggests outliers pull the mean.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "For Y, mean $60$ exceeds median $45$, so high outliers pull the mean up; for X they are equal.",
+                evidence: "Y",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Conclude data set Y has outliers.",
+                evidence: "Y",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the answer.",
+                evidence: "Y",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Data set Y",
+            commonErrors: ["Thinking larger IQR alone means outliers."],
+          },
+        },
       ],
     },
     {
@@ -696,6 +1072,17 @@ export const lesson91: Lesson = {
           problem:
             "Test scores: $60, 70, 80, 90, 100$. Which measure best represents typical performance?",
           solution: "Median = $80$ (robust, representative).",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Test scores",
+                columns: ["Score", "60", "70", "80", "90", "100"],
+                rows: [["Count", "1", "1", "1", "1", "1"]],
+              },
+            ],
+            caption: "Symmetric data: mean $= $ median $= 80$.",
+          },
         },
       },
       questions: [
@@ -895,6 +1282,122 @@ export const lesson91: Lesson = {
             finalAnswer:
               "(a) Median $30$ (b) Unaffected by outlier (c) Mean decreases (d) Eye color example",
             commonErrors: ["In (a), not recognizing outlier effect."],
+          },
+        },
+        {
+          id: "m8-u9-statistics-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a data set that includes one very large value. According to the table, what is the median?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["#", "1", "2", "3", "4", "5"],
+                rows: [["Value", "10", "20", "30", "40", "100"]],
+              },
+            ],
+            caption: "$100$ is an outlier; the median resists it.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Median", answer: 30 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Median",
+                statement: "The middle value when data is ordered.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "With $5$ values, the median is the $3$rd value: $30$.",
+                working: "30",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State answer.",
+                working: "30",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$30$",
+            commonErrors: ["Computing the mean ($40$) instead of the median."],
+          },
+        },
+        {
+          id: "m8-u9-statistics-applications-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table compares summary statistics for two salary data sets. According to the table, which measure should be used to describe typical salary, and why?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Salary summary",
+                columns: ["Measure", "Data set A", "Data set B"],
+                rows: [
+                  ["Mean", "$45\\text{k}$", "$50\\text{k}$"],
+                  ["Median", "$42\\text{k}$", "$40\\text{k}$"],
+                  ["IQR", "$8\\text{k}$", "$6\\text{k}$"],
+                ],
+              },
+            ],
+            caption: "Salary data is typically right-skewed by high earners.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The mean, because it uses all values" },
+              {
+                id: "b",
+                text: "The median, because it resists high-income outliers",
+              },
+              { id: "c", text: "The mode, because it is always best" },
+              { id: "d", text: "Either measure gives the same answer" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Robustness",
+                statement:
+                  "Median resists outliers; salary data is right-skewed.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "For both sets mean > median, suggesting high earners pull the mean up; the median better represents typical salary.",
+                evidence: "median",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Choose the median for data set B: $40\\text{k}$.",
+                evidence: "40k",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State measure and reason.",
+                evidence: "median",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** The median — it resists high-income outliers",
+            commonErrors: [
+              "Choosing the mean, which is inflated by top salaries.",
+            ],
           },
         },
       ],

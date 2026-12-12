@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "ela6-u3",
   code: "3",
   title: "Literature: Setting, Plot and Conflict",
-  description: "Analyze setting and its effect, trace plot structure, and identify conflicts and resolutions.",
+  description:
+    "Analyze setting and its effect, trace plot structure, and identify conflicts and resolutions.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

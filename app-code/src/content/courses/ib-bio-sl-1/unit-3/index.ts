@@ -8,6 +8,7 @@ export const unit3: Unit = {
   number: 3,
   code: "3",
   title: "Unity and Diversity",
-  description: "Classification and evidence for evolution, ecosystems and nutrient cycles, biodiversity and conservation, and the impact of humans on the environment.",
+  description:
+    "Classification and evidence for evolution, ecosystems and nutrient cycles, biodiversity and conservation, and the impact of humans on the environment.",
   lessons: [lesson31, lesson32, lesson33],
 };

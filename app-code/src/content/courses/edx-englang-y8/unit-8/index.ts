@@ -8,6 +8,7 @@ export const unit8: Unit = {
   code: "8",
   number: 8,
   title: "Speaking, Listening and Presenting",
-  description: "Deliver confident spoken messages with voice and body language, listen and discuss effectively, and structure presentations and arguments.",
+  description:
+    "Deliver confident spoken messages with voice and body language, listen and discuss effectively, and structure presentations and arguments.",
   lessons: [lesson81, lesson82, lesson83],
 };

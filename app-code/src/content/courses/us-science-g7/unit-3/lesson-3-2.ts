@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, particleFigure } from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "s7-u3-lesson-3-2",
@@ -58,10 +59,12 @@ export const lesson32: Lesson = {
           {
             heading: "Energy from the Sun",
             body: "The Sun's energy warms the surface of oceans, lakes and soil. Warm liquid water **evaporates** into water vapor. Plants also release water vapor from their leaves, called **transpiration**. The warm, moist air rises and cools. The vapor then **condenses** into tiny droplets that form clouds.",
+            figure: particleFigure("liquid", { caption: "Energy from the Sun" }),
           },
           {
             heading: "The role of gravity",
             body: "When cloud droplets grow heavy enough, gravity pulls them down as **precipitation**: rain, snow, sleet or hail. Gravity also moves water downhill as **runoff** over land and as **groundwater** through soil and rock. Rivers carry the water back to the ocean, and the cycle continues.\n\nThe total amount of water on Earth stays almost the same. Water only changes its location and state.",
+            figure: forcesFigure({ forces: [{"name":"weight","direction":"down"},{"name":"pull","direction":"left"}], objectLabel: "object", caption: "The role of gravity" }),
           },
         ],
         keyFormulas: [
@@ -84,6 +87,7 @@ export const lesson32: Lesson = {
             "A region receives 80 cm of precipitation in a year. Of this, 60 cm returns to the air by evaporation and transpiration. Find the runoff and groundwater total, and the percent that returns to the air.",
           solution:
             "The remainder is $80-60=20\\text{ cm}$. Percent returned to the air: $\\dfrac{60}{80}\\times100=75\\%$.",
+          figure: acctTable(["Key point"], [["The remainder is 80-60=20 cm ."],["Percent returned to the air: 60 80 100=75\\ ."]], { caption: "A region receives 80 cm of precipitation in a year. Of this, 60 cm re…" }),
         },
       },
       questions: [
@@ -369,14 +373,17 @@ export const lesson32: Lesson = {
           {
             heading: "Air masses and pressure",
             body: "An **air mass** is a huge body of air with fairly uniform temperature and moisture. It takes on the features of the region where it forms. A **maritime** air mass forms over the ocean and is moist. A **continental** air mass forms over land and is dry. A **polar** air mass is cold and a **tropical** air mass is warm.\n\nSinking air makes **high pressure**, which brings clear, calm weather. Rising air makes **low pressure**, which brings clouds and precipitation.",
+            figure: acctTable(["Key point"], [["An air mass is a huge body of air with fairly uniform temperature and moisture."],["It takes on the features of the region where it forms."],["A maritime air mass forms over the ocean and is moist."],["A continental air mass forms over land and is dry."]], { caption: "Air masses and pressure" }),
           },
           {
             heading: "Fronts",
             body: "A **front** forms where two air masses meet. The masses do not mix easily because they differ in density.\n\n- **Cold front:** cold, dense air pushes under warm air and forces it up quickly. This brings heavy rain or thunderstorms, then cooler, clearer weather.\n- **Warm front:** warm air slides gradually over cold air. This brings light, steady rain over a longer time, then warmer weather.\n- **Stationary front:** two masses meet and neither moves much, so cloudy, wet weather can last for days.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"upward force","direction":"up"}], objectLabel: "object", caption: "Fronts" }),
           },
           {
             heading: "Predicting weather",
             body: "Meteorologists combine data from satellites, radar, weather stations and balloons into computer models. Predictions are **probabilities** rather than certainties, because the atmosphere is complex and small errors in data grow over time. Forecasts for the next 1 to 3 days are more reliable than forecasts for 10 days. Travel time of a front can be estimated: $\\text{time}=\\dfrac{\\text{distance}}{\\text{speed}}$.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Predicting weather" }),
           },
         ],
         keyFormulas: [
@@ -401,6 +408,7 @@ export const lesson32: Lesson = {
             "A cold front is 360 km west of a town and moves east at 30 km/h. Predict when it will arrive and describe the weather change.",
           solution:
             "Time $=\\dfrac{360}{30}=12\\text{ hours}$. When the front passes, the warm air is pushed upward by dense cold air, so expect heavy rain or thunderstorms, followed by cooler, clearer weather.",
+          figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"upward force","direction":"up"}], objectLabel: "object", caption: "A cold front is 360 km west of a town and moves east at 30 km/h. Pred…" }),
         },
       },
       questions: [
@@ -667,6 +675,43 @@ export const lesson32: Lesson = {
             ],
             examinerNote:
               "(a) Allow -10 degrees Celsius or a drop of 10. (b) Reasoning must link to the data. (c) Allow 'polar' or 'cooler'. (d) Allow 'less data' or 'atmosphere is chaotic' for the explanation.",
+          },
+        },
+        {
+          id: "s7-u3-air-masses-fronts-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Water and Weather — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

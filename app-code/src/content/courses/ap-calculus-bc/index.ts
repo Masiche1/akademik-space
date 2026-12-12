@@ -9,7 +9,8 @@ export const apCalculusBc: Course = {
   shortTitle: "AP Calc BC",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "The BC extension of Calculus AB: infinite sequences and series, parametric and polar functions, vector-valued functions, and advanced integration techniques.",
+  description:
+    "The BC extension of Calculus AB: infinite sequences and series, parametric and polar functions, vector-valued functions, and advanced integration techniques.",
   units: [unit1, unit2, unit3],
   ap: { exam: "calculus-bc" },
 };

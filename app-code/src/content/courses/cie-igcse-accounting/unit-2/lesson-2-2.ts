@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, tAccount } from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "cieiacct-u2-lesson-2-2",
@@ -52,14 +53,63 @@ export const lesson22: Lesson = {
           {
             heading: "The ledger",
             body: "Day books are summarised and **posted** to the ledger — a set of accounts grouped by type: personal accounts (debtors, creditors, capital), impersonal accounts (cash, inventory, sales, purchases) and nominal accounts (expenses, income). Each account has a debit (left) and credit (right) side.",
+            figure: acctTable(
+              ["Account type", "Examples", "What it records"],
+              [
+                [
+                  "Personal",
+                  "Debtors, creditors, capital",
+                  "Amounts owed to/from named people",
+                ],
+                [
+                  "Impersonal",
+                  "Cash, inventory, sales, purchases",
+                  "Assets and income/expense categories",
+                ],
+                [
+                  "Nominal",
+                  "Rent, wages, insurance",
+                  "Expenses and income for the period",
+                ],
+              ],
+              {
+                caption:
+                  "The ledger groups accounts by type; each has a debit and a credit side.",
+              },
+            ),
           },
           {
             heading: "Rules of double entry",
             body: "**Debit** what comes in and what is taken; **credit** what goes out and what is given. In account terms: debit increases assets and expenses; credit increases liabilities, capital and income. Every transaction has equal debits and credits — this is the **dual aspect** concept and it is why the trial balance must agree.",
+            figure: acctTable(
+              ["Entry", "Increases (normal balance)"],
+              [
+                ["Debit", "Assets and expenses"],
+                ["Credit", "Liabilities, capital (owners' equity) and income"],
+              ],
+              {
+                caption:
+                  "DEAD / CLOD: Debits = Expenses, Assets, Drawings; Credits = Liabilities, Owners' capital, Income.",
+              },
+            ),
           },
           {
             heading: "Common entries",
             body: "Credit sale: debit debtor, credit sales. Credit purchase: debit purchases, credit creditor. Cash sale: debit cash, credit sales. Payment to creditor: debit creditor, credit cash. Capital introduced: debit cash, credit capital. The pattern: find what is received (debit) and what is given (credit).",
+            figure: acctTable(
+              ["Transaction", "Debit account", "Credit account"],
+              [
+                ["Credit sale", "Debtor (receivable)", "Sales"],
+                ["Credit purchase", "Purchases", "Creditor (payable)"],
+                ["Cash sale", "Cash", "Sales"],
+                ["Payment to creditor", "Creditor", "Cash"],
+                ["Capital introduced", "Cash", "Capital"],
+              ],
+              {
+                caption:
+                  "Every transaction: what comes in is debited, what goes out is credited.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -78,6 +128,18 @@ export const lesson22: Lesson = {
           problem: "A business buys goods for cash 500. Show the double entry.",
           solution:
             "Debit purchases account 500 (expense/asset up); credit cash account 500 (asset down). Totals: debit 500 = credit 500.",
+          figure: compareTables(
+            {
+              title: "Purchases account",
+              columns: ["Debit", "Credit"],
+              rows: [["500", ""]],
+            },
+            {
+              title: "Cash account",
+              columns: ["Debit", "Credit"],
+              rows: [["", "500"]],
+            },
+          ),
         },
       },
       questions: [
@@ -375,8 +437,7 @@ export const lesson22: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Debit entries: cash $1,200 and rent $450.",
+                reasoning: "Debit entries: cash $1,200 and rent $450.",
                 working: "1200 + 450",
                 marks: 1,
                 markCode: "M",
@@ -408,8 +469,7 @@ export const lesson22: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "(i) Debit drawings $300; credit cash $300.",
+                reasoning: "(i) Debit drawings $300; credit cash $300.",
                 marks: 1,
                 markCode: "M",
               },
@@ -437,7 +497,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Debit purchases, credit the creditor's account" },
+              {
+                id: "a",
+                text: "Debit purchases, credit the creditor's account",
+              },
               {
                 id: "b",
                 text: "Debit sales returns, credit the debtor's account",
@@ -481,7 +544,8 @@ export const lesson22: Lesson = {
               {
                 kind: "formula",
                 name: "Debtor movement",
-                statement: "Increase in debtors = credit sales − receipts from debtors.",
+                statement:
+                  "Increase in debtors = credit sales − receipts from debtors.",
               },
             ],
             steps: [
@@ -634,7 +698,8 @@ export const lesson22: Lesson = {
             },
             {
               label: "c",
-              prompt: "State the balance on the creditor's account after both entries.",
+              prompt:
+                "State the balance on the creditor's account after both entries.",
               marks: 1,
             },
           ],
@@ -799,6 +864,68 @@ export const lesson22: Lesson = {
               "(a) Debit what is received/assets up; credit what is given/liabilities and income up. (b) See entries. (c) Debits $6,150 = credits $6,150.",
             commonErrors: [
               "Crediting the debtor for a credit sale — the customer owes more, so the debtor is debited.",
+            ],
+          },
+        },
+        {
+          id: "cieiacct-u2-ldg-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "The \\$150 'Returns inwards' credit — state the corresponding debit account and explain why the debtor is credited.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate the closing balance on T. Okafor's account and state whether it is a debit or credit balance.",
+              marks: 2,
+            },
+          ],
+          stem: "The T. Okafor account in the sales ledger is being balanced at year end.",
+          figure: tAccount(
+            "T. Okafor (debtor)",
+            ["Balance b/d $2,400", "Credit sales $5,200"],
+            [
+              "Cash received $3,800",
+              "Returns inwards $150",
+              "Discount allowed $100",
+            ],
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Double entry",
+                statement:
+                  "Receipts and returns reduce what the debtor owes — credited; sales increase it — debited.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Debit goes to sales returns (returns inwards); the debtor is credited because goods came back — they owe \\$150 less.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Debits = 2,400 + 5,200 = \\$7,600. Credits = 3,800 + 150 + 100 = \\$4,050. Closing = 7,600 − 4,050 = \\$3,550 Dr — still owed by the customer.",
+                working: "7600 - 4050 = 3550",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Dr sales returns / Cr T. Okafor — returns reduce the debt. (b) \\$3,550 Dr.",
+            commonErrors: [
+              "Putting discount allowed on the debit side — it reduces what the debtor owes, so it is credited.",
             ],
           },
         },

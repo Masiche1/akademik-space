@@ -348,6 +348,55 @@ export const exam32: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u3-x2-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the length of three objects measured in cubes. Which object is the longest?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Object", "Length (cubes)"],
+                rows: [
+                  ["Pencil", "7"],
+                  ["Crayon", "5"],
+                  ["Ruler", "12"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Pencil" },
+              { id: "b", text: "Crayon" },
+              { id: "c", text: "Ruler" },
+              { id: "d", text: "They are all the same" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing lengths",
+                statement: "12 cubes > 7 cubes > 5 cubes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The ruler measures 12 cubes — the most.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Ruler",
+            commonErrors: [
+              "Choosing the pencil — 7 is not the biggest number.",
+            ],
+          },
+        },
       ],
     },
   ],

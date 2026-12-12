@@ -352,7 +352,10 @@ export const lesson53: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "d.c. damages the primary winding" },
-              { id: "b", text: "a steady current produces no changing magnetic flux, so no e.m.f. is induced in the secondary" },
+              {
+                id: "b",
+                text: "a steady current produces no changing magnetic flux, so no e.m.f. is induced in the secondary",
+              },
               { id: "c", text: "the iron core saturates at d.c. voltages" },
               { id: "d", text: "d.c. has too low a voltage" },
             ],
@@ -477,7 +480,8 @@ export const lesson53: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Secondary voltage $= 200$ V; secondary current $= 0.50$ A",
+            finalAnswer:
+              "Secondary voltage $= 200$ V; secondary current $= 0.50$ A",
             commonErrors: [
               "Applying the voltage ratio to the current in the wrong direction.",
             ],
@@ -491,9 +495,7 @@ export const lesson53: Lesson = {
           stem: "An ideal transformer steps a $240$ V supply down to $12$ V. The primary current is $0.50$ A. Calculate the secondary current.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Secondary current", answer: 10, unit: "A" },
-            ],
+            parts: [{ label: "Secondary current", answer: 10, unit: "A" }],
           },
           markscheme: {
             principles: [
@@ -505,7 +507,8 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Input power equals output power: $I_s = V_pI_p/V_s$.",
+                reasoning:
+                  "Input power equals output power: $I_s = V_pI_p/V_s$.",
                 working: "I_s = \\frac{240 \\times 0.50}{12}",
                 marks: 1,
                 markCode: "M",
@@ -518,7 +521,9 @@ export const lesson53: Lesson = {
               },
             ],
             finalAnswer: "Secondary current $= 10$ A",
-            commonErrors: ["Assuming the current stays the same in a step-down transformer."],
+            commonErrors: [
+              "Assuming the current stays the same in a step-down transformer.",
+            ],
           },
         },
         {
@@ -556,7 +561,8 @@ export const lesson53: Lesson = {
               },
               {
                 reasoning: "Form the ratio and convert to a percentage.",
-                working: "\\text{efficiency} = \\frac{216}{240} \\times 100\\% = 90\\%",
+                working:
+                  "\\text{efficiency} = \\frac{216}{240} \\times 100\\% = 90\\%",
                 marks: 1,
                 markCode: "M",
               },
@@ -568,7 +574,10 @@ export const lesson53: Lesson = {
               },
             ],
             finalAnswer: "Efficiency $= 90\\%$",
-            commonErrors: ["Dividing output voltage by input voltage instead of powers.", "Forgetting to multiply by $100\\%$."],
+            commonErrors: [
+              "Dividing output voltage by input voltage instead of powers.",
+              "Forgetting to multiply by $100\\%$.",
+            ],
           },
         },
         {
@@ -648,13 +657,13 @@ export const lesson53: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Ohmic heating in the windings is the loss not addressed by laminating; option (c).",
+                reasoning:
+                  "Ohmic heating in the windings is the loss not addressed by laminating; option (c).",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "**(c)** ohmic heating in the windings",
+            finalAnswer: "**(c)** ohmic heating in the windings",
             commonErrors: [
               "Believing laminations eliminate all transformer losses.",
             ],
@@ -708,7 +717,8 @@ export const lesson53: Lesson = {
               {
                 part: "a",
                 reasoning: "Apply the turns ratio.",
-                working: "V_s = 11000 \\times \\frac{200}{4000} = 11000 \\times 0.05",
+                working:
+                  "V_s = 11000 \\times \\frac{200}{4000} = 11000 \\times 0.05",
                 marks: 1,
                 markCode: "M",
               },
@@ -721,7 +731,8 @@ export const lesson53: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Secondary current is output power divided by secondary voltage.",
+                reasoning:
+                  "Secondary current is output power divided by secondary voltage.",
                 working: "I_s = \\frac{2200}{550} = 4.0 \\text{ A}",
                 marks: 2,
                 markCode: "M",
@@ -759,9 +770,7 @@ export const lesson53: Lesson = {
           stem: "A transformer is $95\\%$ efficient. Its primary is connected to a $200$ V supply drawing $0.80$ A. The secondary voltage is $20$ V. Calculate the current delivered by the secondary.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Secondary current", answer: 7.6, unit: "A" },
-            ],
+            parts: [{ label: "Secondary current", answer: 7.6, unit: "A" }],
           },
           markscheme: {
             principles: [
@@ -811,9 +820,7 @@ export const lesson53: Lesson = {
           stem: "A transformer has a turns ratio $N_s/N_p = 0.25$. If the primary voltage is $400$ V, what is the secondary voltage?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Secondary voltage", answer: 100, unit: "V" },
-            ],
+            parts: [{ label: "Secondary voltage", answer: 100, unit: "V" }],
           },
           markscheme: {
             principles: [
@@ -867,13 +874,16 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Transformer A ratio: $500/100 = 5$; transformer B ratio: $800/200 = 4$.",
-                working: "\\frac{N_s}{N_p} = 5 \\text{ for A}; \\ 4 \\text{ for B}",
+                reasoning:
+                  "Transformer A ratio: $500/100 = 5$; transformer B ratio: $800/200 = 4$.",
+                working:
+                  "\\frac{N_s}{N_p} = 5 \\text{ for A}; \\ 4 \\text{ for B}",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Secondary voltages: $V_{sA} = 12 \\times 5 = 60$ V; $V_{sB} = 12 \\times 4 = 48$ V.",
+                reasoning:
+                  "Secondary voltages: $V_{sA} = 12 \\times 5 = 60$ V; $V_{sB} = 12 \\times 4 = 48$ V.",
                 working: "V_{sA} = 60 \\text{ V}; \\ V_{sB} = 48 \\text{ V}",
                 marks: 1,
                 markCode: "A",
@@ -965,14 +975,16 @@ export const lesson53: Lesson = {
               {
                 part: "b",
                 reasoning: "Current at each voltage for the same power.",
-                working: "I_{25} = \\frac{200 \\times 10^6}{25 \\times 10^3} = 8.0 \\times 10^3 \\text{ A}; \\ I_{250} = \\frac{200 \\times 10^6}{250 \\times 10^3} = 800 \\text{ A}",
+                working:
+                  "I_{25} = \\frac{200 \\times 10^6}{25 \\times 10^3} = 8.0 \\times 10^3 \\text{ A}; \\ I_{250} = \\frac{200 \\times 10^6}{250 \\times 10^3} = 800 \\text{ A}",
                 marks: 2,
                 markCode: "M",
               },
               {
                 part: "c",
                 reasoning: "Apply $P_{loss} = I^2R$ at each current.",
-                working: "P_{25} = (8.0 \\times 10^3)^2 \\times 20 = 1.28 \\times 10^9 \\text{ W}; \\ P_{250} = 800^2 \\times 20 = 1.28 \\times 10^7 \\text{ W}",
+                working:
+                  "P_{25} = (8.0 \\times 10^3)^2 \\times 20 = 1.28 \\times 10^9 \\text{ W}; \\ P_{250} = 800^2 \\times 20 = 1.28 \\times 10^7 \\text{ W}",
                 marks: 2,
                 markCode: "M",
               },
@@ -988,7 +1000,8 @@ export const lesson53: Lesson = {
                 part: "d",
                 reasoning:
                   "Much more of the generated power reaches the consumer instead of being dissipated as heat in the cables.",
-                working: "\\text{loss falls from } 1.28 \\text{ GW to } 12.8 \\text{ MW}",
+                working:
+                  "\\text{loss falls from } 1.28 \\text{ GW to } 12.8 \\text{ MW}",
                 marks: 1,
                 markCode: "A",
               },
@@ -996,7 +1009,8 @@ export const lesson53: Lesson = {
                 part: "e",
                 reasoning:
                   "Transformers require a changing magnetic flux to induce an e.m.f., which only a.c. provides; d.c. produces no changing flux so cannot be stepped up or down.",
-                working: "\\text{a.c.} \\leftrightarrow \\text{changing flux} \\leftrightarrow \\text{transformers}",
+                working:
+                  "\\text{a.c.} \\leftrightarrow \\text{changing flux} \\leftrightarrow \\text{transformers}",
                 marks: 2,
                 markCode: "A",
               },
@@ -1300,7 +1314,8 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The standard mains frequency is $50$ Hz in most of the world.",
+                reasoning:
+                  "The standard mains frequency is $50$ Hz in most of the world.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1338,7 +1353,8 @@ export const lesson53: Lesson = {
             steps: [
               {
                 reasoning: "Apply the r.m.s. formula.",
-                working: "V_{\\text{rms}} = \\frac{20}{\\sqrt{2}} = 14.1 \\text{ V}",
+                working:
+                  "V_{\\text{rms}} = \\frac{20}{\\sqrt{2}} = 14.1 \\text{ V}",
                 marks: 1,
                 markCode: "M",
               },
@@ -1440,7 +1456,8 @@ export const lesson53: Lesson = {
             steps: [
               {
                 reasoning: "Apply the r.m.s. formula to the current.",
-                working: "I_{\\text{rms}} = \\frac{5.0}{\\sqrt{2}} = 3.54 \\text{ A}",
+                working:
+                  "I_{\\text{rms}} = \\frac{5.0}{\\sqrt{2}} = 3.54 \\text{ A}",
                 marks: 1,
                 markCode: "M",
               },
@@ -1479,7 +1496,8 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Peak voltage is $\\sqrt{2}$ times the r.m.s. value.",
+                reasoning:
+                  "Peak voltage is $\\sqrt{2}$ times the r.m.s. value.",
                 working: "V_0 = \\sqrt{2} \\times 230 = 325 \\text{ V}",
                 marks: 1,
                 markCode: "M",
@@ -1519,10 +1537,16 @@ export const lesson53: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "the average of the peak positive and peak negative voltages" },
+              {
+                id: "a",
+                text: "the average of the peak positive and peak negative voltages",
+              },
               { id: "b", text: "half the peak voltage" },
               { id: "c", text: "the maximum instantaneous voltage reached" },
-              { id: "d", text: "the value of a steady d.c. voltage that would dissipate the same power in a resistor" },
+              {
+                id: "d",
+                text: "the value of a steady d.c. voltage that would dissipate the same power in a resistor",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1537,7 +1561,8 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "r.m.s. is defined by equal power dissipation, not by averaging or peak values.",
+                reasoning:
+                  "r.m.s. is defined by equal power dissipation, not by averaging or peak values.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1564,7 +1589,11 @@ export const lesson53: Lesson = {
             type: "numeric",
             parts: [
               { label: "Induced e.m.f.", answer: 36, unit: "V" },
-              { label: "Induced e.m.f. if the flux change takes $0.025$ s", answer: 72, unit: "V" },
+              {
+                label: "Induced e.m.f. if the flux change takes $0.025$ s",
+                answer: 72,
+                unit: "V",
+              },
             ],
           },
           markscheme: {
@@ -1591,7 +1620,8 @@ export const lesson53: Lesson = {
               {
                 reasoning:
                   "The e.m.f. is inversely proportional to the time of change; halving $\\Delta t$ doubles $\\varepsilon$.",
-                working: "\\varepsilon_{\\text{new}} = 36 \\times \\frac{0.050}{0.025}",
+                working:
+                  "\\varepsilon_{\\text{new}} = 36 \\times \\frac{0.050}{0.025}",
                 marks: 1,
                 markCode: "M",
               },
@@ -1602,7 +1632,8 @@ export const lesson53: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Induced e.m.f. $= 36$ V; with $\\Delta t = 0.025$ s, $\\varepsilon = 72$ V",
+            finalAnswer:
+              "Induced e.m.f. $= 36$ V; with $\\Delta t = 0.025$ s, $\\varepsilon = 72$ V",
             commonErrors: [
               "Using the flux itself rather than its rate of change.",
               "Forgetting the factor of turns.",
@@ -1656,7 +1687,8 @@ export const lesson53: Lesson = {
               {
                 part: "a",
                 reasoning: "Apply $V_{\\text{rms}} = V_0/\\sqrt{2}$.",
-                working: "V_{\\text{rms}} = \\frac{60}{\\sqrt{2}} = 42.4 \\text{ V}",
+                working:
+                  "V_{\\text{rms}} = \\frac{60}{\\sqrt{2}} = 42.4 \\text{ V}",
                 marks: 2,
                 markCode: "M",
               },
@@ -1676,8 +1708,10 @@ export const lesson53: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Power is $P = V_{\\text{rms}}^2/R$ (or $V_{\\text{rms}}I_{\\text{rms}}$).",
-                working: "P = \\frac{42.4^2}{30} = \\frac{1800}{30} = 60 \\text{ W}",
+                reasoning:
+                  "Power is $P = V_{\\text{rms}}^2/R$ (or $V_{\\text{rms}}I_{\\text{rms}}$).",
+                working:
+                  "P = \\frac{42.4^2}{30} = \\frac{1800}{30} = 60 \\text{ W}",
                 marks: 2,
                 markCode: "M",
               },
@@ -1699,7 +1733,12 @@ export const lesson53: Lesson = {
           response: {
             type: "numeric",
             parts: [
-              { label: "Resistance", answer: 882, tolerance: 2, unit: "\\Omega" },
+              {
+                label: "Resistance",
+                answer: 882,
+                tolerance: 2,
+                unit: "\\Omega",
+              },
               { label: "Current", answer: 0.26, tolerance: 0.01, unit: "A" },
             ],
           },
@@ -1758,10 +1797,22 @@ export const lesson53: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It is a straight line parallel to the time axis" },
-              { id: "b", text: "It is always positive but varies in magnitude" },
-              { id: "c", text: "It stays constant at the peak value for half of each cycle" },
-              { id: "d", text: "It alternates smoothly between positive and negative values, passing through zero twice per cycle" },
+              {
+                id: "a",
+                text: "It is a straight line parallel to the time axis",
+              },
+              {
+                id: "b",
+                text: "It is always positive but varies in magnitude",
+              },
+              {
+                id: "c",
+                text: "It stays constant at the peak value for half of each cycle",
+              },
+              {
+                id: "d",
+                text: "It alternates smoothly between positive and negative values, passing through zero twice per cycle",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1776,7 +1827,8 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A sine wave alternates sign every half-cycle and passes through zero twice per period.",
+                reasoning:
+                  "A sine wave alternates sign every half-cycle and passes through zero twice per period.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1819,8 +1871,10 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The d.c. voltage giving the same power is the r.m.s. value.",
-                working: "V_{\\text{rms}} = \\frac{24}{\\sqrt{2}} = 16.97 \\approx 17 \\text{ V}",
+                reasoning:
+                  "The d.c. voltage giving the same power is the r.m.s. value.",
+                working:
+                  "V_{\\text{rms}} = \\frac{24}{\\sqrt{2}} = 16.97 \\approx 17 \\text{ V}",
                 marks: 1,
                 markCode: "M",
               },
@@ -1866,7 +1920,8 @@ export const lesson53: Lesson = {
             },
             {
               label: "e",
-              prompt: "Explain why appliance power ratings are quoted using r.m.s. values.",
+              prompt:
+                "Explain why appliance power ratings are quoted using r.m.s. values.",
               marks: 2,
             },
           ],
@@ -1892,7 +1947,8 @@ export const lesson53: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Peak voltage is $\\sqrt{2}$ times the r.m.s. value.",
+                reasoning:
+                  "Peak voltage is $\\sqrt{2}$ times the r.m.s. value.",
                 working: "V_0 = \\sqrt{2} \\times 230 = 325 \\text{ V}",
                 marks: 2,
                 markCode: "M",

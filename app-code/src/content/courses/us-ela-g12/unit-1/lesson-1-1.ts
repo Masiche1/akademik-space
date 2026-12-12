@@ -29,19 +29,48 @@ export const lesson121: Lesson = {
   goal: "I CAN analyze how modernist writers fragment narrative and how Harlem Renaissance writers claim American identity through voice and rhythm.",
   standards: ["RL.11-12.2", "RL.11-12.4", "RL.11-12.6", "RL.11-12.9"],
   vocabulary: [
-    { term: "Modernism", definition: "Early 20th-century movement breaking with tradition through experimentation in form, voice, and subject." },
-    { term: "Stream of consciousness", definition: "Narrative technique following a character's thoughts without conventional order or punctuation." },
-    { term: "Fragmentation", definition: "Modernist technique of breaking narrative into disjointed pieces to mirror a fractured world." },
-    { term: "Harlem Renaissance", definition: "1920s-30s flowering of African American art, literature, and music centered in Harlem." },
-    { term: "Diction", definition: "A writer's choice of words, including register, slang, and dialect." },
-    { term: "Refrain", definition: "Repeated line or phrase in a poem, often carrying its theme." },
-    { term: "Voice", definition: "The distinctive personality and attitude a writer creates through style and word choice." },
+    {
+      term: "Modernism",
+      definition:
+        "Early 20th-century movement breaking with tradition through experimentation in form, voice, and subject.",
+    },
+    {
+      term: "Stream of consciousness",
+      definition:
+        "Narrative technique following a character's thoughts without conventional order or punctuation.",
+    },
+    {
+      term: "Fragmentation",
+      definition:
+        "Modernist technique of breaking narrative into disjointed pieces to mirror a fractured world.",
+    },
+    {
+      term: "Harlem Renaissance",
+      definition:
+        "1920s-30s flowering of African American art, literature, and music centered in Harlem.",
+    },
+    {
+      term: "Diction",
+      definition:
+        "A writer's choice of words, including register, slang, and dialect.",
+    },
+    {
+      term: "Refrain",
+      definition:
+        "Repeated line or phrase in a poem, often carrying its theme.",
+    },
+    {
+      term: "Voice",
+      definition:
+        "The distinctive personality and attitude a writer creates through style and word choice.",
+    },
   ],
   concepts: [
     {
       id: "ela12-u1-modernism",
       title: "Modernist form and the fractured self",
-      skill: "Explain how modernist techniques mirror a changed world and analyze diction for theme.",
+      skill:
+        "Explain how modernist techniques mirror a changed world and analyze diction for theme.",
       lesson: {
         sections: [
           {
@@ -58,12 +87,22 @@ export const lesson121: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Iceberg theory", statement: "Meaning lies mostly beneath the surface; the prose shows only one-eighth." },
-          { name: "Form as argument", statement: "Fragmented structure mirrors a world that no longer coheres." },
+          {
+            name: "Iceberg theory",
+            statement:
+              "Meaning lies mostly beneath the surface; the prose shows only one-eighth.",
+          },
+          {
+            name: "Form as argument",
+            statement:
+              "Fragmented structure mirrors a world that no longer coheres.",
+          },
         ],
         workedExample: {
-          problem: "Why does Hemingway end *The Old Man and the Sea* with the maxim 'A man can be destroyed but not defeated'?",
-          solution: "The maxim converts Santiago's physical failure into moral victory. By stating the theme outright after hundreds of pages of restraint, Hemingway makes the reader supply the reasoning — the prose has earned the abstraction through concrete detail.",
+          problem:
+            "Why does Hemingway end *The Old Man and the Sea* with the maxim 'A man can be destroyed but not defeated'?",
+          solution:
+            "The maxim converts Santiago's physical failure into moral victory. By stating the theme outright after hundreds of pages of restraint, Hemingway makes the reader supply the reasoning — the prose has earned the abstraction through concrete detail.",
         },
       },
       questions: [
@@ -77,17 +116,41 @@ export const lesson121: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "He will physically survive the shark attack." },
-              { id: "b", text: "He may lose everything external and still retain his dignity." },
-              { id: "c", text: "Defeat is impossible for anyone who tries hard." },
+              {
+                id: "b",
+                text: "He may lose everything external and still retain his dignity.",
+              },
+              {
+                id: "c",
+                text: "Defeat is impossible for anyone who tries hard.",
+              },
               { id: "d", text: "The sea cannot actually destroy a fisherman." },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "context", name: "Hemingway's code", statement: "Hemingway's heroes endure loss with dignity; 'defeated' means surrendering honor, not failing physically." }],
-            steps: [{ reasoning: "'Destroyed' covers physical loss; 'defeated' is framed as the greater, avoidable loss — so the line distinguishes bodily ruin from moral surrender.", evidence: "A man can be destroyed but not defeated", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(b)** He may lose everything external and still retain his dignity.",
-            commonErrors: ["Choosing (a): confusing physical survival with the distinction the sentence actually draws."],
+            principles: [
+              {
+                kind: "context",
+                name: "Hemingway's code",
+                statement:
+                  "Hemingway's heroes endure loss with dignity; 'defeated' means surrendering honor, not failing physically.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "'Destroyed' covers physical loss; 'defeated' is framed as the greater, avoidable loss — so the line distinguishes bodily ruin from moral surrender.",
+                evidence: "A man can be destroyed but not defeated",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(b)** He may lose everything external and still retain his dignity.",
+            commonErrors: [
+              "Choosing (a): confusing physical survival with the distinction the sentence actually draws.",
+            ],
           },
         },
         {
@@ -99,17 +162,52 @@ export const lesson121: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Syntax", statement: "Short declaratives create finality; the parallel 'can be ... but not ...' structure balances loss against endurance." },
-              { kind: "skill", name: "Implicit meaning", statement: "The maxim earns its abstraction because the prose has shown the concrete struggle." },
+              {
+                kind: "technique",
+                name: "Syntax",
+                statement:
+                  "Short declaratives create finality; the parallel 'can be ... but not ...' structure balances loss against endurance.",
+              },
+              {
+                kind: "skill",
+                name: "Implicit meaning",
+                statement:
+                  "The maxim earns its abstraction because the prose has shown the concrete struggle.",
+              },
             ],
             steps: [
-              { reasoning: "The sentence is one short declarative with a balanced 'but' construction, giving it the weight of a verdict rather than an argument.", evidence: "can be destroyed but not defeated", marks: 1, markCode: "AO2" },
-              { reasoning: "Diction is plain and absolute — 'man,' 'destroyed,' 'defeated' — so the claim reads as universal law, not personal hope.", evidence: "A man can be destroyed", marks: 1, markCode: "AO2" },
-              { reasoning: "Nothing in the sentence names the struggle; the reader must connect it to the preceding pages of failure, which is the iceberg effect.", marks: 1, markCode: "AO3" },
-              { reasoning: "The epigrammatic compression lets a single line state what a whole novel demonstrates, making it memorable and quotable.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "The sentence is one short declarative with a balanced 'but' construction, giving it the weight of a verdict rather than an argument.",
+                evidence: "can be destroyed but not defeated",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Diction is plain and absolute — 'man,' 'destroyed,' 'defeated' — so the claim reads as universal law, not personal hope.",
+                evidence: "A man can be destroyed",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Nothing in the sentence names the struggle; the reader must connect it to the preceding pages of failure, which is the iceberg effect.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The epigrammatic compression lets a single line state what a whole novel demonstrates, making it memorable and quotable.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The balanced, absolute syntax and plain diction turn a personal story into a universal code; its power comes from what the surrounding prose has already shown.",
-            commonErrors: ["Retelling the plot instead of analyzing the sentence's construction."],
+            finalAnswer:
+              "The balanced, absolute syntax and plain diction turn a personal story into a universal code; its power comes from what the surrounding prose has already shown.",
+            commonErrors: [
+              "Retelling the plot instead of analyzing the sentence's construction.",
+            ],
           },
         },
         {
@@ -121,19 +219,62 @@ export const lesson121: Lesson = {
           markscheme: {
             levels: levels(6),
             principles: [
-              { kind: "skill", name: "Form-function link", statement: "Connect a technique to what it suggests about reality." },
-              { kind: "skill", name: "Multiple examples", statement: "Use at least two techniques with specific explanation." },
+              {
+                kind: "skill",
+                name: "Form-function link",
+                statement:
+                  "Connect a technique to what it suggests about reality.",
+              },
+              {
+                kind: "skill",
+                name: "Multiple examples",
+                statement:
+                  "Use at least two techniques with specific explanation.",
+              },
             ],
             steps: [
-              { reasoning: "States that form is not neutral: fragmentation mirrors a world experienced as broken, accelerated, or ungraspable.", marks: 1, markCode: "AO3" },
-              { reasoning: "Explains stream of consciousness: unedited thought mimics how consciousness actually moves — associative, non-linear — and rejects the orderly narrator of realism.", marks: 1, markCode: "AO2" },
-              { reasoning: "Explains omission or restraint: what prose refuses to name (grief, fear) suggests modern experience exceeds language or is too painful for direct statement.", marks: 1, markCode: "AO2" },
-              { reasoning: "Explains shifting or unstable narration: unreliable or multiple viewpoints reflect the loss of a single authoritative perspective after the war.", marks: 1, markCode: "AO2" },
-              { reasoning: "Links techniques to a coherent claim about modernity (loss of certainty, speed, interiority) rather than listing them.", marks: 1, markCode: "AO3" },
-              { reasoning: "Uses specific examples or allusions to named works/authors, not just generic technique names.", marks: 1, markCode: "AO4" },
+              {
+                reasoning:
+                  "States that form is not neutral: fragmentation mirrors a world experienced as broken, accelerated, or ungraspable.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Explains stream of consciousness: unedited thought mimics how consciousness actually moves — associative, non-linear — and rejects the orderly narrator of realism.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Explains omission or restraint: what prose refuses to name (grief, fear) suggests modern experience exceeds language or is too painful for direct statement.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Explains shifting or unstable narration: unreliable or multiple viewpoints reflect the loss of a single authoritative perspective after the war.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Links techniques to a coherent claim about modernity (loss of certainty, speed, interiority) rather than listing them.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Uses specific examples or allusions to named works/authors, not just generic technique names.",
+                marks: 1,
+                markCode: "AO4",
+              },
             ],
-            finalAnswer: "Fragmented form argues that modern experience itself is fragmented; each technique enacts a different aspect — consciousness, silence, lost authority.",
-            commonErrors: ["Defining techniques without linking them to a claim about the world."],
+            finalAnswer:
+              "Fragmented form argues that modern experience itself is fragmented; each technique enacts a different aspect — consciousness, silence, lost authority.",
+            commonErrors: [
+              "Defining techniques without linking them to a claim about the world.",
+            ],
           },
         },
       ],
@@ -141,7 +282,8 @@ export const lesson121: Lesson = {
     {
       id: "ela12-u1-harlem-renaissance",
       title: "Harlem Renaissance voice",
-      skill: "Analyze how Hughes and Bambara use dialect, refrain, and voice to claim American identity.",
+      skill:
+        "Analyze how Hughes and Bambara use dialect, refrain, and voice to claim American identity.",
       lesson: {
         sections: [
           {
@@ -158,12 +300,21 @@ export const lesson121: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Voice as argument", statement: "Diction and grammar choices carry the writer's stance; vernacular can be authoritative." },
-          { name: "Refrain", statement: "Repeated lines structure poems like songs and build thematic insistence." },
+          {
+            name: "Voice as argument",
+            statement:
+              "Diction and grammar choices carry the writer's stance; vernacular can be authoritative.",
+          },
+          {
+            name: "Refrain",
+            statement:
+              "Repeated lines structure poems like songs and build thematic insistence.",
+          },
         ],
         workedExample: {
           problem: "How does the title 'I, Too' function in Hughes's poem?",
-          solution: "'Too' answers Whitman's 'I Hear America Singing' — America sings for everyone, and the excluded voice joins in. The title alone carries the argument before the poem begins.",
+          solution:
+            "'Too' answers Whitman's 'I Hear America Singing' — America sings for everyone, and the excluded voice joins in. The title alone carries the argument before the poem begins.",
         },
       },
       questions: [
@@ -177,17 +328,38 @@ export const lesson121: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "He is the only true American." },
-              { id: "b", text: "He belongs to America as fully as anyone else, despite being excluded." },
+              {
+                id: "b",
+                text: "He belongs to America as fully as anyone else, despite being excluded.",
+              },
               { id: "c", text: "America should be divided between races." },
               { id: "d", text: "He plans to leave America." },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "context", name: "Claiming identity", statement: "The poem turns exclusion into a declaration of belonging." }],
-            steps: [{ reasoning: "After the exclusion ('Eat in the kitchen'), the final line claims equal membership: 'too' means 'also, like everyone else.'", evidence: "I, too, am America", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(b)** He belongs to America as fully as anyone else.",
-            commonErrors: ["Reading 'too' as 'also' without seeing the reversal it completes."],
+            principles: [
+              {
+                kind: "context",
+                name: "Claiming identity",
+                statement:
+                  "The poem turns exclusion into a declaration of belonging.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "After the exclusion ('Eat in the kitchen'), the final line claims equal membership: 'too' means 'also, like everyone else.'",
+                evidence: "I, too, am America",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(b)** He belongs to America as fully as anyone else.",
+            commonErrors: [
+              "Reading 'too' as 'also' without seeing the reversal it completes.",
+            ],
           },
         },
         {
@@ -198,15 +370,47 @@ export const lesson121: Lesson = {
           stem: "Analyze how Hughes uses structure and repetition in 'I, Too' to build his claim.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Refrain", statement: "Repetition creates insistence; placement at the end turns a phrase into a verdict." }],
-            steps: [
-              { reasoning: "'I, too' opens and recurs, turning a small word into a rallying claim repeated like a chorus.", evidence: "I, too, sing America", marks: 1, markCode: "AO2" },
-              { reasoning: "The kitchen/table image repeats with 'Tomorrow' as a pivot — humiliation is answered by a future of equality.", evidence: "Tomorrow, I'll be at the table", marks: 1, markCode: "AO2" },
-              { reasoning: "Short lines and plain diction imitate song, giving the poem the accessibility of an anthem — fitting, since it rewrites one.", marks: 1, markCode: "AO3" },
-              { reasoning: "Ending on 'I, too, am America' places the thesis last for maximum weight; the claim is earned by the journey through exclusion.", marks: 1, markCode: "AO3" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Refrain",
+                statement:
+                  "Repetition creates insistence; placement at the end turns a phrase into a verdict.",
+              },
             ],
-            finalAnswer: "Repetition and song-like structure turn personal humiliation into a collective claim; the refrain earns its final assertion.",
-            commonErrors: ["Listing devices without explaining their effect on the claim."],
+            steps: [
+              {
+                reasoning:
+                  "'I, too' opens and recurs, turning a small word into a rallying claim repeated like a chorus.",
+                evidence: "I, too, sing America",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The kitchen/table image repeats with 'Tomorrow' as a pivot — humiliation is answered by a future of equality.",
+                evidence: "Tomorrow, I'll be at the table",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Short lines and plain diction imitate song, giving the poem the accessibility of an anthem — fitting, since it rewrites one.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Ending on 'I, too, am America' places the thesis last for maximum weight; the claim is earned by the journey through exclusion.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "Repetition and song-like structure turn personal humiliation into a collective claim; the refrain earns its final assertion.",
+            commonErrors: [
+              "Listing devices without explaining their effect on the claim.",
+            ],
           },
         },
         {
@@ -219,19 +423,63 @@ export const lesson121: Lesson = {
           markscheme: {
             levels: levels(6),
             principles: [
-              { kind: "technique", name: "Vernacular voice", statement: "Nonstandard grammar and slang are choices that build character and stance, not errors." },
-              { kind: "skill", name: "Voice and critique", statement: "Connect the narrator's language to her attitude toward the institution." },
+              {
+                kind: "technique",
+                name: "Vernacular voice",
+                statement:
+                  "Nonstandard grammar and slang are choices that build character and stance, not errors.",
+              },
+              {
+                kind: "skill",
+                name: "Voice and critique",
+                statement:
+                  "Connect the narrator's language to her attitude toward the institution.",
+              },
             ],
             steps: [
-              { reasoning: "Diction like 'creepy,' 'ain't nothing wrong with you' gives Hazel a skeptical, deflating voice that punctures adult authority.", evidence: "ain't nothing wrong with you", marks: 1, markCode: "AO2" },
-              { reasoning: "Run-on, breathless syntax mimics the speed of observation — Hazel catalogs the waiting room's wrongness faster than anyone can stop her.", marks: 1, markCode: "AO2" },
-              { reasoning: "Deadpan, comic tone ('which nobody ever goes in') keeps the critique indirect but unmistakable — the institution's absurdity is shown, not lectured.", marks: 1, markCode: "AO3" },
-              { reasoning: "The voice asserts that this child's perspective is as legitimate as the medical establishment's, which is itself a political claim.", marks: 1, markCode: "AO4" },
-              { reasoning: "Contrasts with how an adult narrator would describe the same scene; the gap shows what standard English would smooth over.", marks: 1, markCode: "AO3" },
-              { reasoning: "Explains how voice functions as both characterization (we hear a specific girl) and argument (her way of seeing exposes injustice).", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Diction like 'creepy,' 'ain't nothing wrong with you' gives Hazel a skeptical, deflating voice that punctures adult authority.",
+                evidence: "ain't nothing wrong with you",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Run-on, breathless syntax mimics the speed of observation — Hazel catalogs the waiting room's wrongness faster than anyone can stop her.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Deadpan, comic tone ('which nobody ever goes in') keeps the critique indirect but unmistakable — the institution's absurdity is shown, not lectured.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The voice asserts that this child's perspective is as legitimate as the medical establishment's, which is itself a political claim.",
+                marks: 1,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Contrasts with how an adult narrator would describe the same scene; the gap shows what standard English would smooth over.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Explains how voice functions as both characterization (we hear a specific girl) and argument (her way of seeing exposes injustice).",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Bambara's vernacular creates a sharp, funny, resistant narrator whose language itself critiques the indifference of the institution.",
-            commonErrors: ["Treating dialect as incorrect English rather than a deliberate style."],
+            finalAnswer:
+              "Bambara's vernacular creates a sharp, funny, resistant narrator whose language itself critiques the indifference of the institution.",
+            commonErrors: [
+              "Treating dialect as incorrect English rather than a deliberate style.",
+            ],
           },
         },
       ],

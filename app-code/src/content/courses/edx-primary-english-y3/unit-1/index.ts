@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Spelling and Word Knowledge",
   description:
     "Prefixes and suffixes, compound words, word families, synonyms and antonyms, spelling rules, plurals and possessive apostrophes.",
-  lessons: [lesson71, lesson72, lesson73, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson71,
+    lesson72,
+    lesson73,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

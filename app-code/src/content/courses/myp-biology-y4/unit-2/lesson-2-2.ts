@@ -11,18 +11,43 @@ export const lesson22: Lesson = {
     "Criterion A: Knowing and understanding",
   ],
   vocabulary: [
-    { term: "Alveolus", definition: "Tiny air sac in lungs where gas exchange occurs; thin walls and rich capillary supply." },
-    { term: "Ventilation", definition: "Breathing — movement of air into and out of lungs via diaphragm and intercostal muscles." },
-    { term: "Neurone", definition: "Nerve cell transmitting electrical impulses; has cell body, dendrites and axon." },
-    { term: "Synapse", definition: "Gap between neurones where neurotransmitters pass the signal." },
-    { term: "Reflex arc", definition: "Automatic response pathway: receptor → sensory neurone → relay → motor neurone → effector." },
-    { term: "Homeostasis", definition: "Maintaining stable internal conditions (temperature, glucose, water) within narrow limits." },
+    {
+      term: "Alveolus",
+      definition:
+        "Tiny air sac in lungs where gas exchange occurs; thin walls and rich capillary supply.",
+    },
+    {
+      term: "Ventilation",
+      definition:
+        "Breathing — movement of air into and out of lungs via diaphragm and intercostal muscles.",
+    },
+    {
+      term: "Neurone",
+      definition:
+        "Nerve cell transmitting electrical impulses; has cell body, dendrites and axon.",
+    },
+    {
+      term: "Synapse",
+      definition:
+        "Gap between neurones where neurotransmitters pass the signal.",
+    },
+    {
+      term: "Reflex arc",
+      definition:
+        "Automatic response pathway: receptor → sensory neurone → relay → motor neurone → effector.",
+    },
+    {
+      term: "Homeostasis",
+      definition:
+        "Maintaining stable internal conditions (temperature, glucose, water) within narrow limits.",
+    },
   ],
   concepts: [
     {
       id: "mypb4-u2-respiration",
       title: "Gas exchange and breathing",
-      skill: "Describe ventilation and gas exchange at alveoli, and explain adaptations for efficiency.",
+      skill:
+        "Describe ventilation and gas exchange at alveoli, and explain adaptations for efficiency.",
       lesson: {
         sections: [
           {
@@ -39,13 +64,24 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Inhalation", statement: "Diaphragm contracts → volume up → pressure down → air in" },
-          { name: "Gas exchange", statement: "O₂ in, CO₂ out by diffusion at alveoli" },
-          { name: "Adaptations", statement: "Large surface area, thin walls, moist lining" },
+          {
+            name: "Inhalation",
+            statement:
+              "Diaphragm contracts → volume up → pressure down → air in",
+          },
+          {
+            name: "Gas exchange",
+            statement: "O₂ in, CO₂ out by diffusion at alveoli",
+          },
+          {
+            name: "Adaptations",
+            statement: "Large surface area, thin walls, moist lining",
+          },
         ],
         workedExample: {
           problem: "Why is breathing out normally passive?",
-          solution: "During exhalation muscles relax; elastic recoil of lungs and chest wall pushes air out without muscle contraction.",
+          solution:
+            "During exhalation muscles relax; elastic recoil of lungs and chest wall pushes air out without muscle contraction.",
         },
       },
       questions: [
@@ -66,10 +102,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Alveoli", statement: "Site of gas exchange — thin walls, capillary network." },
+              {
+                kind: "definition",
+                name: "Alveoli",
+                statement:
+                  "Site of gas exchange — thin walls, capillary network.",
+              },
             ],
             steps: [
-              { reasoning: "Alveoli are the exchange surfaces.", working: "\\text{alveoli}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Alveoli are the exchange surfaces.",
+                working: "\\text{alveoli}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Alveoli",
             commonErrors: ["Choosing bronchi — conducting zone, no exchange."],
@@ -85,7 +131,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It expands outward" },
-              { id: "b", text: "It contracts and flattens, increasing thoracic volume" },
+              {
+                id: "b",
+                text: "It contracts and flattens, increasing thoracic volume",
+              },
               { id: "c", text: "It stays unchanged" },
               { id: "d", text: "It relaxes and domes upward" },
             ],
@@ -93,11 +142,26 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Breathing", statement: "Diaphragm contracts → thoracic volume increases → air in." },
+              {
+                kind: "principle",
+                name: "Breathing",
+                statement:
+                  "Diaphragm contracts → thoracic volume increases → air in.",
+              },
             ],
             steps: [
-              { reasoning: "Diaphragm contracts and flattens on inhalation.", working: "\\text{contracts}", marks: 1, markCode: "M" },
-              { reasoning: "Volume increases, pressure drops, air enters.", working: "\\text{volume up}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Diaphragm contracts and flattens on inhalation.",
+                working: "\\text{contracts}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Volume increases, pressure drops, air enters.",
+                working: "\\text{volume up}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Contracts and flattens",
             commonErrors: ["Reversing — relaxed dome = exhalation."],
@@ -113,7 +177,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They contain cilia to move air" },
-              { id: "b", text: "Thin walls, huge surface area from millions of alveoli, dense capillary network, moist lining" },
+              {
+                id: "b",
+                text: "Thin walls, huge surface area from millions of alveoli, dense capillary network, moist lining",
+              },
               { id: "c", text: "Thick walls protect them" },
               { id: "d", text: "They store oxygen" },
             ],
@@ -121,12 +188,32 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Alveolar adaptations", statement: "Structure maximizes diffusion rate." },
+              {
+                kind: "principle",
+                name: "Alveolar adaptations",
+                statement: "Structure maximizes diffusion rate.",
+              },
             ],
             steps: [
-              { reasoning: "Thin walls → short diffusion distance.", working: "\\text{thin walls}", marks: 1, markCode: "M" },
-              { reasoning: "Millions of alveoli → enormous surface area.", working: "\\text{surface area}", marks: 1, markCode: "M" },
-              { reasoning: "Capillaries maintain concentration gradient; moist lining aids diffusion.", working: "\\text{capillaries}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Thin walls → short diffusion distance.",
+                working: "\\text{thin walls}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Millions of alveoli → enormous surface area.",
+                working: "\\text{surface area}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Capillaries maintain concentration gradient; moist lining aids diffusion.",
+                working: "\\text{capillaries}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Thin walls, large surface area, capillary supply",
             commonErrors: ["Mentioning only one adaptation."],
@@ -139,29 +226,103 @@ export const lesson22: Lesson = {
           totalMarks: 8,
           stem: "Describe the pathway of air from nose to alveoli and the adaptations along the way.",
           parts: [
-            { label: "a", prompt: "List the structures air passes through in order.", marks: 2 },
-            { label: "b", prompt: "Explain the role of the trachea and bronchi.", marks: 2 },
-            { label: "c", prompt: "Explain gas exchange direction at alveoli.", marks: 2 },
-            { label: "d", prompt: "Describe what happens to CO₂ in the blood.", marks: 2 },
+            {
+              label: "a",
+              prompt: "List the structures air passes through in order.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the role of the trachea and bronchi.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain gas exchange direction at alveoli.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Describe what happens to CO₂ in the blood.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Respiratory pathway", statement: "Nose → trachea → bronchi → bronchioles → alveoli." },
+              {
+                kind: "technique",
+                name: "Respiratory pathway",
+                statement: "Nose → trachea → bronchi → bronchioles → alveoli.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Nose/mouth → trachea → bronchi → bronchioles → alveoli.", working: "\\text{pathway}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "All structures in correct order.", working: "\\text{ordered}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Cartilage rings keep airway open; cilia + mucus trap particles.", working: "\\text{cartilage,cilia}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Explain protection function.", working: "\\text{airway}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "O₂ diffuses from alveoli (high) into blood (low); CO₂ opposite direction.", working: "\\text{O\\_2 in,CO\\_2 out}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Explain gradient-driven diffusion.", working: "\\text{diffusion}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "CO₂ carried in blood (mostly as bicarbonate) → diffuses into alveoli → exhaled.", working: "\\text{CO\\_2 removal}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "State the process.", working: "\\text{exhalation}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Nose/mouth → trachea → bronchi → bronchioles → alveoli.",
+                working: "\\text{pathway}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "All structures in correct order.",
+                working: "\\text{ordered}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Cartilage rings keep airway open; cilia + mucus trap particles.",
+                working: "\\text{cartilage,cilia}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Explain protection function.",
+                working: "\\text{airway}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "O₂ diffuses from alveoli (high) into blood (low); CO₂ opposite direction.",
+                working: "\\text{O\\_2 in,CO\\_2 out}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Explain gradient-driven diffusion.",
+                working: "\\text{diffusion}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "CO₂ carried in blood (mostly as bicarbonate) → diffuses into alveoli → exhaled.",
+                working: "\\text{CO\\_2 removal}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "State the process.",
+                working: "\\text{exhalation}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) nose→trachea→bronchi→bronchioles→alveoli (b) cartilage+cilia protect airway (c) O₂ in, CO₂ out (d) CO₂ exhaled",
+            finalAnswer:
+              "(a) nose→trachea→bronchi→bronchioles→alveoli (b) cartilage+cilia protect airway (c) O₂ in, CO₂ out (d) CO₂ exhaled",
             commonErrors: ["In (c), saying O₂ goes blood→alveoli."],
-            examinerNote: "M1 A1 for (a), M1 A1 for (b), M1 A1 for (c), M1 A1 for (d).",
+            examinerNote:
+              "M1 A1 for (a), M1 A1 for (b), M1 A1 for (c), M1 A1 for (d).",
           },
         },
         {
@@ -181,10 +342,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Breathing mechanics", statement: "Diaphragm contracts and flattens → thoracic volume increases → air in." },
+              {
+                kind: "definition",
+                name: "Breathing mechanics",
+                statement:
+                  "Diaphragm contracts and flattens → thoracic volume increases → air in.",
+              },
             ],
             steps: [
-              { reasoning: "The diaphragm is the main breathing muscle.", working: "\\text{diaphragm}", marks: 1, markCode: "B" },
+              {
+                reasoning: "The diaphragm is the main breathing muscle.",
+                working: "\\text{diaphragm}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Diaphragm",
             commonErrors: ["Choosing intercostal muscles only."],
@@ -201,18 +372,37 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "It carries oxygen in blood" },
               { id: "b", text: "It digests mucus" },
-              { id: "c", text: "It reduces surface tension inside alveoli, preventing collapse" },
+              {
+                id: "c",
+                text: "It reduces surface tension inside alveoli, preventing collapse",
+              },
               { id: "d", text: "It stimulates breathing" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Surfactant", statement: "Reduces alveolar surface tension so alveoli don't collapse at end of exhalation." },
+              {
+                kind: "definition",
+                name: "Surfactant",
+                statement:
+                  "Reduces alveolar surface tension so alveoli don't collapse at end of exhalation.",
+              },
             ],
             steps: [
-              { reasoning: "Surfactant lowers surface tension of alveolar fluid lining.", working: "\\text{surface tension}", marks: 1, markCode: "M" },
-              { reasoning: "Prevents alveolar collapse.", working: "\\text{no collapse}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Surfactant lowers surface tension of alveolar fluid lining.",
+                working: "\\text{surface tension}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Prevents alveolar collapse.",
+                working: "\\text{no collapse}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Reduces surface tension, prevents collapse",
             commonErrors: ["Saying surfactant carries gases."],
@@ -230,18 +420,43 @@ export const lesson22: Lesson = {
               { id: "a", text: "O₂ is lighter so rises into blood" },
               { id: "b", text: "CO₂ dissolves in water preferentially" },
               { id: "c", text: "Active transport pumps O₂ in and CO₂ out" },
-              { id: "d", text: "O₂ concentration is higher in alveolar air than blood; CO₂ concentration is higher in blood than alveolar air — both move down gradients" },
+              {
+                id: "d",
+                text: "O₂ concentration is higher in alveolar air than blood; CO₂ concentration is higher in blood than alveolar air — both move down gradients",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Gas exchange gradients", statement: "Diffusion always moves from high to low concentration." },
+              {
+                kind: "principle",
+                name: "Gas exchange gradients",
+                statement:
+                  "Diffusion always moves from high to low concentration.",
+              },
             ],
             steps: [
-              { reasoning: "Alveolar air rich in O₂, blood poor → O₂ diffuses in.", working: "O_2\\text{ in}", marks: 1, markCode: "M" },
-              { reasoning: "Blood rich in CO₂, alveolar air poor → CO₂ diffuses out.", working: "CO_2\\text{ out}", marks: 1, markCode: "M" },
-              { reasoning: "Passive diffusion — no energy needed.", working: "\\text{diffusion}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Alveolar air rich in O₂, blood poor → O₂ diffuses in.",
+                working: "O_2\\text{ in}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Blood rich in CO₂, alveolar air poor → CO₂ diffuses out.",
+                working: "CO_2\\text{ out}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Passive diffusion — no energy needed.",
+                working: "\\text{diffusion}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Both gases diffuse down concentration gradients",
             commonErrors: ["Reversing the CO₂ direction."],
@@ -262,11 +477,26 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Lung lobes", statement: "Right lung = 3 lobes; left lung = 2 lobes (space for heart)." },
+              {
+                kind: "definition",
+                name: "Lung lobes",
+                statement:
+                  "Right lung = 3 lobes; left lung = 2 lobes (space for heart).",
+              },
             ],
             steps: [
-              { reasoning: "Right lung has 3 lobes.", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "Left lung has 2 lobes.", working: "2", marks: 1, markCode: "A" },
+              {
+                reasoning: "Right lung has 3 lobes.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Left lung has 2 lobes.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 3, b) 2",
             commonErrors: ["Giving both lungs the same lobe count."],
@@ -288,12 +518,32 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Breathing rate", statement: "Per hour = rate x 60; per day = x 24; per year = x 365." },
+              {
+                kind: "formula",
+                name: "Breathing rate",
+                statement:
+                  "Per hour = rate x 60; per day = x 24; per year = x 365.",
+              },
             ],
             steps: [
-              { reasoning: "Per hour $= 12 \\times 60 = 720$.", working: "720", marks: 1, markCode: "M" },
-              { reasoning: "Per day $= 720 \\times 24 = 17280$.", working: "17280", marks: 1, markCode: "M" },
-              { reasoning: "Per year $= 17280 \\times 365 = 6307200$.", working: "6307200", marks: 1, markCode: "A" },
+              {
+                reasoning: "Per hour $= 12 \\times 60 = 720$.",
+                working: "720",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Per day $= 720 \\times 24 = 17280$.",
+                working: "17280",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Per year $= 17280 \\times 365 = 6307200$.",
+                working: "6307200",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 720, b) 17280, c) 6307200",
             commonErrors: ["Forgetting the x60 step."],
@@ -316,13 +566,38 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Lung volumes", statement: "Vital = TV + IRV + ERV; TLC = VC + RV; IC = TV + IRV; EC = TV + ERV." },
+              {
+                kind: "formula",
+                name: "Lung volumes",
+                statement:
+                  "Vital = TV + IRV + ERV; TLC = VC + RV; IC = TV + IRV; EC = TV + ERV.",
+              },
             ],
             steps: [
-              { reasoning: "VC $= 500 + 2000 + 1200 = 3700$ mL.", working: "3700", marks: 1, markCode: "M" },
-              { reasoning: "TLC $= 3700 + 1500 = 5200$ mL.", working: "5200", marks: 1, markCode: "M" },
-              { reasoning: "IC $= 500 + 2000 = 2500$ mL.", working: "2500", marks: 1, markCode: "M" },
-              { reasoning: "EC $= 500 + 1200 = 1700$ mL.", working: "1700", marks: 1, markCode: "A" },
+              {
+                reasoning: "VC $= 500 + 2000 + 1200 = 3700$ mL.",
+                working: "3700",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "TLC $= 3700 + 1500 = 5200$ mL.",
+                working: "5200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "IC $= 500 + 2000 = 2500$ mL.",
+                working: "2500",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "EC $= 500 + 1200 = 1700$ mL.",
+                working: "1700",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 3700, b) 5200, c) 2500, d) 1700 mL",
             commonErrors: ["Including residual volume in vital capacity."],
@@ -340,10 +615,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Airway branching", statement: "Trachea → 2 primary bronchi → bronchioles → alveoli." },
+              {
+                kind: "definition",
+                name: "Airway branching",
+                statement:
+                  "Trachea → 2 primary bronchi → bronchioles → alveoli.",
+              },
             ],
             steps: [
-              { reasoning: "Two lungs → two bronchi.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning: "Two lungs → two bronchi.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting bronchioles instead."],
@@ -364,11 +649,28 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Alveolar scale", statement: "300 million = 3 hundred-million; 10 mm / 0.2 mm = 50 alveoli per cm." },
+              {
+                kind: "formula",
+                name: "Alveolar scale",
+                statement:
+                  "300 million = 3 hundred-million; 10 mm / 0.2 mm = 50 alveoli per cm.",
+              },
             ],
             steps: [
-              { reasoning: "$300\\ \\text{million} = 3 \\times 10^8$ → 3 hundred-millions.", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "$1\\ \\text{cm} = 10\\ \\text{mm}$; $10 / 0.2 = 50$.", working: "50", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$300\\ \\text{million} = 3 \\times 10^8$ → 3 hundred-millions.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$1\\ \\text{cm} = 10\\ \\text{mm}$; $10 / 0.2 = 50$.",
+                working: "50",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 3 (hundred-million), b) 50",
             commonErrors: ["Using mm directly without converting cm to mm."],
@@ -390,12 +692,32 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Gas percentage", statement: "Volume of gas = percentage/100 x breath volume; absorbed = inhaled - exhaled." },
+              {
+                kind: "formula",
+                name: "Gas percentage",
+                statement:
+                  "Volume of gas = percentage/100 x breath volume; absorbed = inhaled - exhaled.",
+              },
             ],
             steps: [
-              { reasoning: "Inhaled O₂ $= 0.21 \\times 500 = 105$ mL.", working: "105", marks: 1, markCode: "M" },
-              { reasoning: "Exhaled O₂ $= 0.16 \\times 500 = 80$ mL.", working: "80", marks: 1, markCode: "M" },
-              { reasoning: "Absorbed $= 105 - 80 = 25$ mL.", working: "25", marks: 1, markCode: "A" },
+              {
+                reasoning: "Inhaled O₂ $= 0.21 \\times 500 = 105$ mL.",
+                working: "105",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Exhaled O₂ $= 0.16 \\times 500 = 80$ mL.",
+                working: "80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Absorbed $= 105 - 80 = 25$ mL.",
+                working: "25",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 105 mL, b) 80 mL, c) 25 mL",
             commonErrors: ["Forgetting percentages apply to 500 mL breath."],
@@ -416,15 +738,45 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Respiratory terms", statement: "Ventilation=breathing; alveolus=air sac; surfactant=anti-collapse agent; gas exchange=diffusion at alveoli." },
+              {
+                kind: "definition",
+                name: "Respiratory terms",
+                statement:
+                  "Ventilation=breathing; alveolus=air sac; surfactant=anti-collapse agent; gas exchange=diffusion at alveoli.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Movement of air into and out of lungs (breathing).", working: "\\text{breathing}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Tiny air sac where gas exchange occurs.", working: "\\text{air sac}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Substance reducing surface tension in alveoli.", working: "\\text{surface tension}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Diffusion of O₂ into blood and CO₂ out at alveoli.", working: "\\text{diffusion}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Movement of air into and out of lungs (breathing).",
+                working: "\\text{breathing}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Tiny air sac where gas exchange occurs.",
+                working: "\\text{air sac}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Substance reducing surface tension in alveoli.",
+                working: "\\text{surface tension}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Diffusion of O₂ into blood and CO₂ out at alveoli.",
+                working: "\\text{diffusion}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Ventilation=breathing; alveolus=air sac; surfactant=anti-collapse; gas exchange=O₂/CO₂ diffusion",
+            finalAnswer:
+              "Ventilation=breathing; alveolus=air sac; surfactant=anti-collapse; gas exchange=O₂/CO₂ diffusion",
             commonErrors: ["Defining ventilation as cellular respiration."],
             examinerNote: "A1 for each part.",
           },
@@ -437,22 +789,72 @@ export const lesson22: Lesson = {
           parts: [
             { label: "a", prompt: "Describe inhalation.", marks: 2 },
             { label: "b", prompt: "Describe exhalation.", marks: 2 },
-            { label: "c", prompt: "State which process is passive during normal breathing.", marks: 2 },
+            {
+              label: "c",
+              prompt: "State which process is passive during normal breathing.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Breathing mechanics", statement: "Inhalation: diaphragm+intercostals contract → volume up → pressure down → air in; exhalation: relax → air out." },
+              {
+                kind: "principle",
+                name: "Breathing mechanics",
+                statement:
+                  "Inhalation: diaphragm+intercostals contract → volume up → pressure down → air in; exhalation: relax → air out.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Diaphragm contracts/flattens; intercostal muscles contract.", working: "\\text{contract}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Thoracic volume increases → pressure drops → air rushes in.", working: "\\text{air in}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Muscles relax → diaphragm domes up → volume decreases.", working: "\\text{relax}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Pressure rises → air pushed out.", working: "\\text{air out}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Exhalation is passive — elastic recoil, no muscle contraction needed.", working: "\\text{passive}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Inhalation requires muscle contraction (active).", working: "\\text{active in}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Diaphragm contracts/flattens; intercostal muscles contract.",
+                working: "\\text{contract}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Thoracic volume increases → pressure drops → air rushes in.",
+                working: "\\text{air in}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Muscles relax → diaphragm domes up → volume decreases.",
+                working: "\\text{relax}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Pressure rises → air pushed out.",
+                working: "\\text{air out}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Exhalation is passive — elastic recoil, no muscle contraction needed.",
+                working: "\\text{passive}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Inhalation requires muscle contraction (active).",
+                working: "\\text{active in}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) diaphragm contracts, volume up, air in (b) relax, volume down, air out (c) exhalation passive",
+            finalAnswer:
+              "(a) diaphragm contracts, volume up, air in (b) relax, volume down, air out (c) exhalation passive",
             commonErrors: ["Saying exhalation requires muscle contraction."],
             examinerNote: "M1 A1 for each part.",
           },
@@ -466,7 +868,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Cilia sweep gases into blood" },
-              { id: "b", text: "Thin walls give short diffusion distance; millions of alveoli give huge surface area; capillary blood flow maintains the concentration gradient" },
+              {
+                id: "b",
+                text: "Thin walls give short diffusion distance; millions of alveoli give huge surface area; capillary blood flow maintains the concentration gradient",
+              },
               { id: "c", text: "Alveoli store oxygen for later use" },
               { id: "d", text: "Thick walls protect delicate tissue" },
             ],
@@ -474,14 +879,36 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Alveolar adaptations", statement: "Rate of diffusion ∝ surface area / diffusion distance; gradient maintained by blood flow." },
+              {
+                kind: "principle",
+                name: "Alveolar adaptations",
+                statement:
+                  "Rate of diffusion ∝ surface area / diffusion distance; gradient maintained by blood flow.",
+              },
             ],
             steps: [
-              { reasoning: "One-cell-thick walls → minimal diffusion distance.", working: "\\text{thin}", marks: 1, markCode: "M" },
-              { reasoning: "Millions of alveoli → enormous surface area.", working: "\\text{area}", marks: 1, markCode: "M" },
-              { reasoning: "Constant capillary flow maintains gradient; moist lining aids diffusion.", working: "\\text{gradient}", marks: 1, markCode: "A" },
+              {
+                reasoning: "One-cell-thick walls → minimal diffusion distance.",
+                working: "\\text{thin}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Millions of alveoli → enormous surface area.",
+                working: "\\text{area}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Constant capillary flow maintains gradient; moist lining aids diffusion.",
+                working: "\\text{gradient}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Thin walls + large area + maintained gradient",
+            finalAnswer:
+              "**(b)** Thin walls + large area + maintained gradient",
             commonErrors: ["Listing only one adaptation."],
             examinerNote: "M1 M1 A1.",
           },
@@ -491,7 +918,8 @@ export const lesson22: Lesson = {
     {
       id: "mypb4-u2-nervous",
       title: "The Nervous System",
-      skill: "Describe neurone structure, nerve impulse transmission, and reflex actions.",
+      skill:
+        "Describe neurone structure, nerve impulse transmission, and reflex actions.",
       lesson: {
         sections: [
           {
@@ -509,12 +937,19 @@ export const lesson22: Lesson = {
         ],
         keyFormulas: [
           { name: "Neurone types", statement: "Sensory, motor, relay" },
-          { name: "Synapse", statement: "Neurotransmitter gap — one-way signal" },
-          { name: "Reflex arc", statement: "Receptor→sensory→relay→motor→effector" },
+          {
+            name: "Synapse",
+            statement: "Neurotransmitter gap — one-way signal",
+          },
+          {
+            name: "Reflex arc",
+            statement: "Receptor→sensory→relay→motor→effector",
+          },
         ],
         workedExample: {
           problem: "Draw the reflex arc for pulling hand from hot surface.",
-          solution: "Heat receptor in skin → sensory neurone → relay neurone in spinal cord → motor neurone → muscle effector contracts → hand withdraws.",
+          solution:
+            "Heat receptor in skin → sensory neurone → relay neurone in spinal cord → motor neurone → muscle effector contracts → hand withdraws.",
         },
       },
       questions: [
@@ -528,17 +963,31 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "The cell body of a neurone" },
               { id: "b", text: "The junction between muscle fibres" },
-              { id: "c", text: "The gap between two neurones where neurotransmitters are released" },
+              {
+                id: "c",
+                text: "The gap between two neurones where neurotransmitters are released",
+              },
               { id: "d", text: "The protective sheath around an axon" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Synapse", statement: "Gap between neurones; chemical transmission via neurotransmitters." },
+              {
+                kind: "definition",
+                name: "Synapse",
+                statement:
+                  "Gap between neurones; chemical transmission via neurotransmitters.",
+              },
             ],
             steps: [
-              { reasoning: "Synapse is the junction where signal passes chemically.", working: "\\text{synapse}", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Synapse is the junction where signal passes chemically.",
+                working: "\\text{synapse}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Gap between neurones",
             commonErrors: ["Confusing with neuromuscular junction."],
@@ -555,18 +1004,37 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Provides nutrients to neurones" },
               { id: "b", text: "Protects neurones from damage" },
-              { id: "c", text: "Speeds up nerve impulse transmission by saltatory conduction" },
+              {
+                id: "c",
+                text: "Speeds up nerve impulse transmission by saltatory conduction",
+              },
               { id: "d", text: "Stores neurotransmitters" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Myelin sheath", statement: "Insulates axon; impulse jumps between nodes = faster." },
+              {
+                kind: "principle",
+                name: "Myelin sheath",
+                statement:
+                  "Insulates axon; impulse jumps between nodes = faster.",
+              },
             ],
             steps: [
-              { reasoning: "Myelin enables saltatory conduction — impulse jumps node to node.", working: "\\text{saltatory}", marks: 1, markCode: "M" },
-              { reasoning: "Result: faster transmission.", working: "\\text{faster}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Myelin enables saltatory conduction — impulse jumps node to node.",
+                working: "\\text{saltatory}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Result: faster transmission.",
+                working: "\\text{faster}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Speeds impulse transmission",
             commonErrors: ["Saying myelin produces neurotransmitters."],
@@ -582,23 +1050,54 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Receptor → brain → motor neurone → effector" },
-              { id: "b", text: "Sensory neurone → brain → sensory neurone → effector" },
-              { id: "c", text: "Receptor → sensory neurone → relay neurone (spinal cord) → motor neurone → muscle effector" },
-              { id: "d", text: "Receptor → motor neurone → spinal cord → effector" },
+              {
+                id: "b",
+                text: "Sensory neurone → brain → sensory neurone → effector",
+              },
+              {
+                id: "c",
+                text: "Receptor → sensory neurone → relay neurone (spinal cord) → motor neurone → muscle effector",
+              },
+              {
+                id: "d",
+                text: "Receptor → motor neurone → spinal cord → effector",
+              },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Reflex arc", statement: "Automatic response via spinal cord relay — doesn't need brain." },
+              {
+                kind: "technique",
+                name: "Reflex arc",
+                statement:
+                  "Automatic response via spinal cord relay — doesn't need brain.",
+              },
             ],
             steps: [
-              { reasoning: "Heat receptor detects stimulus.", working: "\\text{receptor}", marks: 1, markCode: "M" },
-              { reasoning: "Sensory → relay in spinal cord → motor neurone.", working: "\\text{relay}", marks: 1, markCode: "M" },
-              { reasoning: "Motor neurone → muscle effector contracts.", working: "\\text{effector}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Heat receptor detects stimulus.",
+                working: "\\text{receptor}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sensory → relay in spinal cord → motor neurone.",
+                working: "\\text{relay}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Motor neurone → muscle effector contracts.",
+                working: "\\text{effector}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Receptor → sensory → relay → motor → effector",
-            commonErrors: ["Routing through brain — reflexes bypass brain for speed."],
+            commonErrors: [
+              "Routing through brain — reflexes bypass brain for speed.",
+            ],
             examinerNote: "M1 M1 A1.",
           },
         },
@@ -608,29 +1107,108 @@ export const lesson22: Lesson = {
           totalMarks: 8,
           stem: "Explain how a nerve impulse crosses a synapse.",
           parts: [
-            { label: "a", prompt: "Describe the structure of a synapse.", marks: 2 },
-            { label: "b", prompt: "Explain neurotransmitter release and binding.", marks: 3 },
-            { label: "c", prompt: "Explain why synapses are one-way.", marks: 1 },
-            { label: "d", prompt: "Describe the role of the myelin sheath in impulse speed.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the structure of a synapse.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain neurotransmitter release and binding.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Explain why synapses are one-way.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Describe the role of the myelin sheath in impulse speed.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Synaptic transmission", statement: "Electrical → chemical → electrical signal across synapse." },
+              {
+                kind: "principle",
+                name: "Synaptic transmission",
+                statement:
+                  "Electrical → chemical → electrical signal across synapse.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Gap between axon terminal and next neurone's dendrite; contains synaptic vesicles.", working: "\\text{gap+vesicles}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Describe structure.", working: "\\text{synapse}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Impulse reaches terminal → Ca²⁺ enters → vesicles fuse → neurotransmitter released.", working: "\\text{release}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Neurotransmitter diffuses across gap → binds receptors on postsynaptic membrane.", working: "\\text{binding}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Receptors trigger new impulse in next neurone.", working: "\\text{new impulse}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Receptors only on postsynaptic side; neurotransmitters only released presynaptically → one-way.", working: "\\text{one-way}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Myelin insulates axon; impulse jumps between nodes of Ranvier (saltatory conduction).", working: "\\text{saltatory}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Result: much faster transmission.", working: "\\text{faster}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Gap between axon terminal and next neurone's dendrite; contains synaptic vesicles.",
+                working: "\\text{gap+vesicles}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Describe structure.",
+                working: "\\text{synapse}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Impulse reaches terminal → Ca²⁺ enters → vesicles fuse → neurotransmitter released.",
+                working: "\\text{release}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Neurotransmitter diffuses across gap → binds receptors on postsynaptic membrane.",
+                working: "\\text{binding}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Receptors trigger new impulse in next neurone.",
+                working: "\\text{new impulse}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Receptors only on postsynaptic side; neurotransmitters only released presynaptically → one-way.",
+                working: "\\text{one-way}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Myelin insulates axon; impulse jumps between nodes of Ranvier (saltatory conduction).",
+                working: "\\text{saltatory}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Result: much faster transmission.",
+                working: "\\text{faster}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) gap + vesicles (b) release → bind → new impulse (c) receptors only postsynaptic (d) saltatory conduction speeds signal",
-            commonErrors: ["In (b), saying neurotransmitter enters the cell directly."],
-            examinerNote: "M1 A1 for (a), M1 M1 A1 for (b), M1 for (c), M1 A1 for (d).",
+            finalAnswer:
+              "(a) gap + vesicles (b) release → bind → new impulse (c) receptors only postsynaptic (d) saltatory conduction speeds signal",
+            commonErrors: [
+              "In (b), saying neurotransmitter enters the cell directly.",
+            ],
+            examinerNote:
+              "M1 A1 for (a), M1 M1 A1 for (b), M1 for (c), M1 A1 for (d).",
           },
         },
         {
@@ -650,10 +1228,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Neurone types", statement: "Sensory: receptor → CNS; motor: CNS → effector; relay: connects within CNS." },
+              {
+                kind: "definition",
+                name: "Neurone types",
+                statement:
+                  "Sensory: receptor → CNS; motor: CNS → effector; relay: connects within CNS.",
+              },
             ],
             steps: [
-              { reasoning: "Sensory neurones carry signals to the CNS.", working: "\\text{sensory}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Sensory neurones carry signals to the CNS.",
+                working: "\\text{sensory}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Sensory neurone",
             commonErrors: ["Reversing sensory and motor directions."],
@@ -677,11 +1265,26 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Synapse", statement: "Gap between neurones where neurotransmitters pass the signal." },
+              {
+                kind: "definition",
+                name: "Synapse",
+                statement:
+                  "Gap between neurones where neurotransmitters pass the signal.",
+              },
             ],
             steps: [
-              { reasoning: "The synapse is the junction/gap between neurones.", working: "\\text{synapse}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{gap}", marks: 1, markCode: "A" },
+              {
+                reasoning: "The synapse is the junction/gap between neurones.",
+                working: "\\text{synapse}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{gap}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Synapse",
             commonErrors: ["Confusing with the axon itself."],
@@ -698,19 +1301,43 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Reflexes use more neurones" },
               { id: "b", text: "Reflexes don't involve neurones" },
-              { id: "c", text: "The reflex arc uses only the spinal cord relay, bypassing the brain" },
+              {
+                id: "c",
+                text: "The reflex arc uses only the spinal cord relay, bypassing the brain",
+              },
               { id: "d", text: "The brain is slower than the spinal cord" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Reflex speed", statement: "Shorter pathway (spinal relay) = faster response; protects from harm." },
+              {
+                kind: "principle",
+                name: "Reflex speed",
+                statement:
+                  "Shorter pathway (spinal relay) = faster response; protects from harm.",
+              },
             ],
             steps: [
-              { reasoning: "Reflex arc relays through spinal cord only.", working: "\\text{spinal}", marks: 1, markCode: "M" },
-              { reasoning: "Conscious path goes to brain — longer route, slower.", working: "\\text{brain}", marks: 1, markCode: "M" },
-              { reasoning: "State the answer.", working: "\\text{(a)}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Reflex arc relays through spinal cord only.",
+                working: "\\text{spinal}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conscious path goes to brain — longer route, slower.",
+                working: "\\text{brain}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "\\text{(a)}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Bypasses the brain via spinal relay",
             commonErrors: ["Saying reflexes are 'uncontrolled'."],
@@ -731,11 +1358,26 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Neurone structure", statement: "3 types (sensory, motor, relay); parts: cell body, dendrites, axon." },
+              {
+                kind: "definition",
+                name: "Neurone structure",
+                statement:
+                  "3 types (sensory, motor, relay); parts: cell body, dendrites, axon.",
+              },
             ],
             steps: [
-              { reasoning: "Sensory, motor, relay = 3 types.", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "Cell body, dendrites, axon = 3 parts.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning: "Sensory, motor, relay = 3 types.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Cell body, dendrites, axon = 3 parts.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 3, b) 3",
             commonErrors: ["Counting myelin sheath as a separate part."],
@@ -757,12 +1399,32 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Reflex arc", statement: "5 components; 3 neurone types; relay in spinal cord (CNS)." },
+              {
+                kind: "definition",
+                name: "Reflex arc",
+                statement:
+                  "5 components; 3 neurone types; relay in spinal cord (CNS).",
+              },
             ],
             steps: [
-              { reasoning: "Receptor + 3 neurones + effector = 5 components.", working: "5", marks: 1, markCode: "M" },
-              { reasoning: "Sensory, relay, motor = 3 neurone types.", working: "3", marks: 1, markCode: "M" },
-              { reasoning: "One relay neurone connects sensory to motor.", working: "1", marks: 1, markCode: "A" },
+              {
+                reasoning: "Receptor + 3 neurones + effector = 5 components.",
+                working: "5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sensory, relay, motor = 3 neurone types.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "One relay neurone connects sensory to motor.",
+                working: "1",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 5, b) 3, c) 1 relay neurone",
             commonErrors: ["In (b), counting receptor/effector as neurones."],
@@ -785,13 +1447,38 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Conduction speed", statement: "Time = distance / speed; myelin enables saltatory conduction." },
+              {
+                kind: "formula",
+                name: "Conduction speed",
+                statement:
+                  "Time = distance / speed; myelin enables saltatory conduction.",
+              },
             ],
             steps: [
-              { reasoning: "Myelinated $t = 1/120 \\approx 0.0083$ s.", working: "0.0083", marks: 1, markCode: "M" },
-              { reasoning: "Unmyelinated $t = 1/0.5 = 2$ s.", working: "2", marks: 1, markCode: "M" },
-              { reasoning: "Ratio $= 120/0.5 = 240$ times faster.", working: "240", marks: 1, markCode: "M" },
-              { reasoning: "Time saved $= 2 - 0.0083 \\approx 1.99$ s.", working: "1.99", marks: 1, markCode: "A" },
+              {
+                reasoning: "Myelinated $t = 1/120 \\approx 0.0083$ s.",
+                working: "0.0083",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Unmyelinated $t = 1/0.5 = 2$ s.",
+                working: "2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Ratio $= 120/0.5 = 240$ times faster.",
+                working: "240",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Time saved $= 2 - 0.0083 \\approx 1.99$ s.",
+                working: "1.99",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) ~0.008 s, b) 2 s, c) 240x, d) ~1.99 s saved",
             commonErrors: ["Inverting speed and time."],
@@ -809,13 +1496,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Synaptic connections", statement: "Sensory→relay and relay→motor = 2 synapses in a simple reflex arc." },
+              {
+                kind: "definition",
+                name: "Synaptic connections",
+                statement:
+                  "Sensory→relay and relay→motor = 2 synapses in a simple reflex arc.",
+              },
             ],
             steps: [
-              { reasoning: "Two junctions between the three neurones.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning: "Two junctions between the three neurones.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Counting one synapse per neurone instead of per junction."],
+            commonErrors: [
+              "Counting one synapse per neurone instead of per junction.",
+            ],
             examinerNote: "B1.",
           },
         },
@@ -833,11 +1532,26 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "CNS", statement: "Brain + spinal cord = CNS; sensory, motor, relay neurones." },
+              {
+                kind: "definition",
+                name: "CNS",
+                statement:
+                  "Brain + spinal cord = CNS; sensory, motor, relay neurones.",
+              },
             ],
             steps: [
-              { reasoning: "Brain and spinal cord = 2 components.", working: "2", marks: 1, markCode: "M" },
-              { reasoning: "Sensory, motor, relay = 3 types.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning: "Brain and spinal cord = 2 components.",
+                working: "2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sensory, motor, relay = 3 types.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 2, b) 3",
             commonErrors: ["Including peripheral nerves in the CNS."],
@@ -859,12 +1573,32 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Response time ratio", statement: "Ratio = conscious/reflex; difference = conscious - reflex." },
+              {
+                kind: "formula",
+                name: "Response time ratio",
+                statement:
+                  "Ratio = conscious/reflex; difference = conscious - reflex.",
+              },
             ],
             steps: [
-              { reasoning: "Ratio $= 0.5 / 0.05 = 10$ times faster.", working: "10", marks: 1, markCode: "M" },
-              { reasoning: "Reflex $= 1.0 / 10 = 0.1$ s.", working: "0.1", marks: 1, markCode: "M" },
-              { reasoning: "Difference $= 0.5 - 0.05 = 0.45$ s.", working: "0.45", marks: 1, markCode: "A" },
+              {
+                reasoning: "Ratio $= 0.5 / 0.05 = 10$ times faster.",
+                working: "10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Reflex $= 1.0 / 10 = 0.1$ s.",
+                working: "0.1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Difference $= 0.5 - 0.05 = 0.45$ s.",
+                working: "0.45",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "a) 10x, b) 0.1 s, c) 0.45 s",
             commonErrors: ["Inverting the ratio (0.1 instead of 10)."],
@@ -885,15 +1619,45 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Nervous terms", statement: "Neurone=nerve cell; synapse=gap; neurotransmitter=chemical signal; reflex=automatic response." },
+              {
+                kind: "definition",
+                name: "Nervous terms",
+                statement:
+                  "Neurone=nerve cell; synapse=gap; neurotransmitter=chemical signal; reflex=automatic response.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Nerve cell transmitting electrical impulses.", working: "\\text{nerve cell}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Gap between neurones.", working: "\\text{gap}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Chemical messenger released at synapse.", working: "\\text{chemical}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Automatic rapid response to stimulus.", working: "\\text{automatic}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Nerve cell transmitting electrical impulses.",
+                working: "\\text{nerve cell}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Gap between neurones.",
+                working: "\\text{gap}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Chemical messenger released at synapse.",
+                working: "\\text{chemical}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Automatic rapid response to stimulus.",
+                working: "\\text{automatic}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Neurone=nerve cell; synapse=gap; neurotransmitter=chemical; reflex=automatic response",
+            finalAnswer:
+              "Neurone=nerve cell; synapse=gap; neurotransmitter=chemical; reflex=automatic response",
             commonErrors: ["Defining synapse as the neurone itself."],
             examinerNote: "A1 for each part.",
           },
@@ -912,19 +1676,64 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Synaptic transmission", statement: "Electrical → chemical → electrical; neurotransmitter binds postsynaptic receptors." },
+              {
+                kind: "principle",
+                name: "Synaptic transmission",
+                statement:
+                  "Electrical → chemical → electrical; neurotransmitter binds postsynaptic receptors.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Electrical impulse reaches axon terminal.", working: "\\text{impulse}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Ca²⁺ enters → synaptic vesicles fuse → neurotransmitter released into gap.", working: "\\text{release}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Neurotransmitter diffuses across synaptic cleft.", working: "\\text{diffuse}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Binds receptors on postsynaptic membrane → triggers new impulse.", working: "\\text{bind}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "New electrical impulse continues in next neurone.", working: "\\text{new impulse}", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Receptors only on postsynaptic side → one-way.", working: "\\text{one-way}", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Electrical impulse reaches axon terminal.",
+                working: "\\text{impulse}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Ca²⁺ enters → synaptic vesicles fuse → neurotransmitter released into gap.",
+                working: "\\text{release}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Neurotransmitter diffuses across synaptic cleft.",
+                working: "\\text{diffuse}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Binds receptors on postsynaptic membrane → triggers new impulse.",
+                working: "\\text{bind}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "New electrical impulse continues in next neurone.",
+                working: "\\text{new impulse}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Receptors only on postsynaptic side → one-way.",
+                working: "\\text{one-way}",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            finalAnswer: "(a) impulse (b) vesicles release neurotransmitter (c) binds receptors→new impulse (d) receptors only postsynaptic",
+            finalAnswer:
+              "(a) impulse (b) vesicles release neurotransmitter (c) binds receptors→new impulse (d) receptors only postsynaptic",
             commonErrors: ["Saying neurotransmitter enters the cell directly."],
-            examinerNote: "M1 for (a), M1 A1 for (b), M1 A1 for (c), M1 for (d).",
+            examinerNote:
+              "M1 for (a), M1 A1 for (b), M1 A1 for (c), M1 for (d).",
           },
         },
         {
@@ -935,7 +1744,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Impulse transmission would slow dramatically — saltatory conduction lost" },
+              {
+                id: "a",
+                text: "Impulse transmission would slow dramatically — saltatory conduction lost",
+              },
               { id: "b", text: "Impulses would travel faster" },
               { id: "c", text: "Neurotransmitters would increase" },
               { id: "d", text: "Nothing — myelin only insulates against cold" },
@@ -944,14 +1756,35 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Myelin function", statement: "Myelin enables saltatory conduction — impulses jump between nodes of Ranvier = much faster." },
+              {
+                kind: "principle",
+                name: "Myelin function",
+                statement:
+                  "Myelin enables saltatory conduction — impulses jump between nodes of Ranvier = much faster.",
+              },
             ],
             steps: [
-              { reasoning: "Myelin allows impulses to jump node to node.", working: "\\text{saltatory}", marks: 1, markCode: "M" },
-              { reasoning: "Damage → continuous slow conduction along axon.", working: "\\text{slow}", marks: 1, markCode: "M" },
-              { reasoning: "State the effect.", working: "\\text{(a)}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Myelin allows impulses to jump node to node.",
+                working: "\\text{saltatory}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Damage → continuous slow conduction along axon.",
+                working: "\\text{slow}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the effect.",
+                working: "\\text{(a)}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Transmission slows — saltatory conduction lost",
+            finalAnswer:
+              "**(a)** Transmission slows — saltatory conduction lost",
             commonErrors: ["Thinking myelin produces neurotransmitters."],
             examinerNote: "M1 M1 A1.",
           },

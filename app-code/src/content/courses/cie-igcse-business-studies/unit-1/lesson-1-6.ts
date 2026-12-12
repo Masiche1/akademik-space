@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, statement } from "../figures.ts";
 
 export const lesson256: Lesson = {
   id: "cieibs-u1-lesson-1-6",
@@ -37,10 +38,50 @@ export const lesson256: Lesson = {
           {
             heading: "Cash flow basics",
             body: "Cash inflow: sales receipts, loans, investments. Cash outflow: purchases, wages, rent, taxes. Net cash flow = inflows - outflows. Positive = surplus; negative = deficit.",
+            figure: statement({
+              title: "Cash flow summary",
+              columns: ["Item", "$"],
+              rows: [
+                ["Cash inflows", ""],
+                ["    Sales receipts", "40 000"],
+                ["    Loan received", "10 000"],
+                ["Total inflows", "50 000"],
+                ["Cash outflows", ""],
+                ["    Purchases", "(22 000)"],
+                ["    Wages & rent", "(15 000)"],
+                ["    Tax paid", "(8 000)"],
+                ["Total outflows", "(45 000)"],
+                ["Net cash flow", "5 000"],
+              ],
+              strongRows: [10],
+              caption: "Inflow minus outflow — positive means cash is growing.",
+            }),
           },
           {
             heading: "Cash flow problems",
             body: "Profitable businesses can still fail if cash flow negative — customers pay late, inventory ties up cash. Solutions: credit control, inventory management, overdrafts, loans.",
+            figure: acctTable(
+              ["Cause", "Effect on cash", "Fix"],
+              [
+                [
+                  "Customers pay late",
+                  "Cash stuck in receivables",
+                  "Credit control",
+                ],
+                [
+                  "Too much inventory",
+                  "Cash tied in stock",
+                  "Inventory management",
+                ],
+                [
+                  "Seasonal sales",
+                  "Cash gaps between peaks",
+                  "Overdraft / loan",
+                ],
+                ["Rapid growth", "Outflows precede inflows", "Financing plan"],
+              ],
+              { caption: "Profit on paper ≠ cash in the bank." },
+            ),
           },
         ],
         keyFormulas: [
@@ -52,6 +93,15 @@ export const lesson256: Lesson = {
             "A business has $10,000 sales but $12,000 costs. Is it profitable? Explain cash flow implications.",
           solution:
             "If costs exceed revenue, it's loss-making. But even profitable businesses can have cash flow problems if customers pay late or inventory ties up cash.",
+          figure: acctTable(
+            ["Item", "$"],
+            [
+              ["Sales (revenue)", "10 000"],
+              ["Costs", "12 000"],
+              ["Result", "Loss of 2 000"],
+            ],
+            { title: "Profit check", strongRows: [2] },
+          ),
         },
       },
       questions: [
@@ -679,6 +729,62 @@ export const lesson256: Lesson = {
               },
             ],
             finalAnswer: "Cash flow concepts, calculation and management.",
+          },
+        },
+        {
+          id: "cieibs-u1-cf-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table shows a café's forecast cash flows. (a) Calculate the net cash flow for each quarter. (b) In which quarter does the business face a cash shortfall, and what could it do about it?",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Quarter", "Inflows", "Outflows", "Opening cash"],
+            [
+              ["Q1", "$18,000", "$15,000", "$5,000"],
+              ["Q2", "$14,000", "$16,000", "$8,000"],
+              ["Q3", "$20,000", "$18,000", "$6,000"],
+            ],
+            { title: "Cash flow forecast" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Net cash flow",
+                statement: "Inflows − outflows for the period.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Q1 net = +$3,000 → closing $8,000; Q2 net = −$2,000 → closing $6,000; Q3 net = +$2,000 → closing $8,000.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "No quarter ends negative — there is NO cash shortfall; the lowest point is $6,000 after Q2.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Q2 is the tightest quarter — outflows exceed inflows by $2,000 and it draws down reserves.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Precaution: build a larger cash reserve before Q2 or arrange an overdraft facility; also try speeding up Q2 receipts.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Q1 +$3k, Q2 −$2k, Q3 +$2k — no shortfall, but Q2 is tightest; keep reserves or arrange overdraft.",
+            commonErrors: [
+              "Saying Q2 has a shortfall — net −$2k is covered by opening cash.",
+            ],
           },
         },
       ],

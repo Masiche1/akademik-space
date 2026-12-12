@@ -17,7 +17,11 @@ export const lesson93: Lesson = {
       definition:
         "Hypothesis test on event rate $\\lambda$ using Poisson counts.",
     },
-    { term: "t-test", definition: "Test for a population mean when variance unknown; statistic $t=\\frac{\\bar x-\\mu_0}{s/\\sqrt n}\\sim t_{n-1}$." },
+    {
+      term: "t-test",
+      definition:
+        "Test for a population mean when variance unknown; statistic $t=\\frac{\\bar x-\\mu_0}{s/\\sqrt n}\\sim t_{n-1}$.",
+    },
   ],
   concepts: [
     {
@@ -30,6 +34,30 @@ export const lesson93: Lesson = {
           {
             heading: "Testing a rate",
             body: "$H_0:\\lambda=\\lambda_0$ vs $H_1:\\lambda>\\lambda_0$ (or $<$, or $\\ne$). Observed count $X\\sim\\text{Po}(\\lambda_0)$ under $H_0$ (scaled for time/space). Compute p-value $P(X\\ge x_{\\text{obs}})$ etc.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Poisson probabilities, $\\lambda=3$",
+                  columns: ["$k$", "$P(X=k)$", "$P(X\\ge k)$"],
+                  rows: [
+                    ["$0$", "$0.0498$", "$1$"],
+                    ["$1$", "$0.1494$", "$0.950$"],
+                    ["$2$", "$0.2240$", "$0.801$"],
+                    ["$3$", "$0.2240$", "$0.577$"],
+                    ["$4$", "$0.1680$", "$0.353$"],
+                    ["$5$", "$0.1008$", "$0.185$"],
+                    ["$6$", "$0.0504$", "$0.084$"],
+                    ["$7$", "$0.0216$", "$0.034$"],
+                    ["$8$", "$0.0081$", "$0.012$"],
+                    ["$9$", "$0.0027$", "$0.004$"],
+                    ["$10$", "$0.0008$", "$0.001$"],
+                  ],
+                },
+              ],
+              caption:
+                "The p-value for $x_{obs}=8$ is $P(X\\ge8)\\approx0.012$.",
+            },
           },
           {
             heading: "Critical regions",
@@ -51,9 +79,91 @@ export const lesson93: Lesson = {
             "Claim mean rate $\\lambda=3$/hour; observed 8 in an hour. Test $H_1:\\lambda>3$ at $5\\%$.",
           solution:
             "$P(X\\ge8\\mid\\lambda=3)=1-P(X\\le7)\\approx1-0.988=0.012<0.05$ — reject $H_0$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Hypothesis test summary",
+                columns: ["Item", "Value"],
+                rows: [
+                  ["$H_0$", "$\\lambda=3$"],
+                  ["$H_1$", "$\\lambda>3$"],
+                  ["Observed count", "$8$"],
+                  ["p-value $P(X\\ge8)$", "$0.012$"],
+                  ["Significance level", "$0.05$"],
+                  ["Decision", "Reject $H_0$"],
+                ],
+                strongRows: [5],
+              },
+            ],
+            caption:
+              "Since $0.012<0.05$, the observed rate is significantly high.",
+          },
         },
       },
       questions: [
+        {
+          id: "edialfm-pt-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows Poisson probabilities for $\\lambda=2$. A sample gives an observed count of $X=6$. Using the table, find the p-value for a one-tailed test of $H_1:\\lambda>2$ and state whether $H_0$ is rejected at the $5\\%$ level.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Poisson probabilities, $\\lambda=2$",
+                columns: ["$k$", "$P(X=k)$"],
+                rows: [
+                  ["$0$", "$0.1353$"],
+                  ["$1$", "$0.2707$"],
+                  ["$2$", "$0.2707$"],
+                  ["$3$", "$0.1804$"],
+                  ["$4$", "$0.0902$"],
+                  ["$5$", "$0.0361$"],
+                  ["$6$", "$0.0120$"],
+                ],
+              },
+            ],
+            caption: "The p-value is $P(X\\ge6)$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "P-value",
+                statement: "$p=P(X\\ge x_{obs}\\mid H_0)$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$P(X\\ge6)=1-P(X\\le5)=1-(0.1353+0.2707+0.2707+0.1804+0.0902+0.0361)$.",
+                working: "1-0.9834",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the p-value.",
+                working: "p=0.0166 \\approx 0.017",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "$0.017<0.05$, so reject $H_0$ — there is evidence $\\lambda>2$.",
+                working: "\\text{reject }H_0",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "p-value $\\approx0.017$; reject $H_0$",
+            commonErrors: [
+              "Using $P(X=6)$ alone instead of $P(X\\ge6)$.",
+              "Summing probabilities in the wrong tail.",
+            ],
+          },
+        },
         {
           id: "edialfm-pt-q1",
           difficulty: "foundation",
@@ -256,6 +366,29 @@ export const lesson93: Lesson = {
           {
             heading: "Critical values",
             body: "Compare $|t|$ with the $n-1$ critical value for the chosen tails and significance level. Reject $H_0$ if the statistic lies beyond the critical value.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Critical values $t_{0.025}$ (two-tailed, $5\\%$)",
+                  columns: ["df", "$t_{0.025}$", "df", "$t_{0.025}$"],
+                  rows: [
+                    ["$1$", "$12.706$", "$11$", "$2.201$"],
+                    ["$2$", "$4.303$", "$12$", "$2.179$"],
+                    ["$3$", "$3.182$", "$15$", "$2.131$"],
+                    ["$4$", "$2.776$", "$20$", "$2.086$"],
+                    ["$5$", "$2.571$", "$30$", "$2.042$"],
+                    ["$6$", "$2.447$", "$40$", "$2.021$"],
+                    ["$7$", "$2.365$", "", ""],
+                    ["$8$", "$2.306$", "", ""],
+                    ["$9$", "$2.262$", "", ""],
+                    ["$10$", "$2.228$", "", ""],
+                  ],
+                },
+              ],
+              caption:
+                "Reject $H_0$ when $|t|$ exceeds the critical value for $n-1$ degrees of freedom.",
+            },
           },
           {
             heading: "Paired vs independent",
@@ -273,9 +406,93 @@ export const lesson93: Lesson = {
             "Sample $n=10$, $\\bar x=52$, $s=5$. Test $\\mu=50$ two-tailed at $5\\%$.",
           solution:
             "$t=\\frac{52-50}{5/\\sqrt{10}}=\\frac{2}{1.581}=1.26$; critical value $t_{9,0.025}=2.26$; $1.26<2.26$ — do not reject $H_0$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "t-test summary",
+                columns: ["Item", "Value"],
+                rows: [
+                  ["$n$", "$10$"],
+                  ["$\\bar x$", "$52$"],
+                  ["$s$", "$5$"],
+                  ["$\\mu_0$", "$50$"],
+                  ["test statistic $t$", "$1.26$"],
+                  ["critical value $t_{9,0.025}$", "$2.26$"],
+                  ["Decision", "Do not reject $H_0$"],
+                ],
+                strongRows: [6],
+              },
+            ],
+            caption: "$|t|=1.26<2.26$, so there is insufficient evidence.",
+          },
         },
       },
       questions: [
+        {
+          id: "edialfm-tt-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table gives summary statistics for a sample. Test $H_0:\\mu=50$ against a two-tailed alternative at the $5\\%$ level; the critical value is $t_{11,0.025}=2.201$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sample summary",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Sample size $n$", "$12$"],
+                  ["Sample mean $\\bar x$", "$48$"],
+                  ["Sample standard deviation $s$", "$4$"],
+                  ["Hypothesised mean $\\mu_0$", "$50$"],
+                ],
+              },
+            ],
+            caption:
+              "Use $t=\\frac{\\bar x-\\mu_0}{s/\\sqrt n}$ with $n-1$ df.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "t statistic",
+                statement: "$t=\\frac{\\bar x-\\mu_0}{s/\\sqrt n}$, df $=n-1$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Substitute into the t formula.",
+                working: "t=\\frac{48-50}{4/\\sqrt{12}}=\\frac{-2}{1.155}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "t=-1.73",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "$|t|=1.73<2.201$ and degrees of freedom $=11$.",
+                working: "1.73<2.201",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Do not reject $H_0$.",
+                working: "\\text{do not reject }H_0",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$t=-1.73$; do not reject $H_0$",
+            commonErrors: [
+              "Using $\\sqrt{12}$ in the numerator instead of the denominator.",
+              "Comparing $t$ rather than $|t|$ with the critical value.",
+            ],
+          },
+        },
         {
           id: "edialfm-tt-q1",
           difficulty: "foundation",

@@ -14,7 +14,8 @@ export const usMathG1: Course = {
   shortTitle: "Math G1",
   grade: "Grade 1",
   framework: "Common Core State Standards for Mathematics",
-  description: "Count to 120, add and subtract within 20 and 100, solve word problems, measure length and time, work with data, and explore 2D and 3D shapes.",
+  description:
+    "Count to 120, add and subtract within 20 and 100, solve word problems, measure length and time, work with data, and explore 2D and 3D shapes.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "math", grade: 1 },
 };

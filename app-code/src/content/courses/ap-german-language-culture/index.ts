@@ -7,7 +7,8 @@ export const apGermanLanguageCulture: Course = {
   shortTitle: "AP German",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "German language proficiency — communication skills and cultural contexts.",
+  description:
+    "German language proficiency — communication skills and cultural contexts.",
   units: [unit1],
   ap: { exam: "german-language-culture" },
 };

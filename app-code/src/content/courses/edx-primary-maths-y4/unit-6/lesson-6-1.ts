@@ -37,6 +37,21 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore adding and subtracting fractions as part of fractions, decimals and geometry. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Adding sixths",
+                  columns: ["Calculation", "Result"],
+                  rows: [
+                    ["1/6 + 1/6", "2/6"],
+                    ["1/6 + 2/6", "3/6"],
+                    ["1/6 + 3/6", "4/6 = 2/3"],
+                  ],
+                },
+              ],
+              caption: "Same denominator: add the numerators only.",
+            },
           },
           {
             heading: "How to succeed",
@@ -193,6 +208,54 @@ export const lesson61: Lesson = {
             finalAnswer: "54 cm",
           },
         },
+        {
+          id: "edpm4-u6-l1c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Following the pattern in the table, what is 3/8 + 2/8?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Adding eighths",
+                columns: ["Calculation", "Result"],
+                rows: [
+                  ["1/8 + 1/8", "2/8"],
+                  ["1/8 + 2/8", "3/8"],
+                  ["3/8 + 2/8", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "5/8" },
+              { id: "b", text: "5/16" },
+              { id: "c", text: "6/8" },
+              { id: "d", text: "1/8" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Adding fractions",
+                statement: "Same denominator: 3 + 2 = 5, keep /8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add numerators: 3 + 2 = 5.",
+                working: "5/8",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** 5/8",
+          },
+        },
       ],
     },
     {
@@ -204,6 +267,21 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore adding and subtracting fractions as part of fractions, decimals and geometry. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Subtracting quarters",
+                  columns: ["Calculation", "Result"],
+                  rows: [
+                    ["3/4 − 1/4", "2/4 = 1/2"],
+                    ["5/4 − 2/4", "3/4"],
+                    ["7/6 − 4/6", "3/6 = 1/2"],
+                  ],
+                },
+              ],
+              caption: "Same denominator: subtract the numerators only.",
+            },
           },
           {
             heading: "How to succeed",
@@ -363,6 +441,54 @@ export const lesson61: Lesson = {
               },
             ],
             finalAnswer: "**(a)** An organised collection of data",
+          },
+        },
+        {
+          id: "edpm4-u6-l1c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Following the pattern in the table, what is 7/8 − 2/8?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Subtracting eighths",
+                columns: ["Calculation", "Result"],
+                rows: [
+                  ["5/8 − 1/8", "4/8"],
+                  ["5/8 − 2/8", "3/8"],
+                  ["7/8 − 2/8", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "5/8" },
+              { id: "b", text: "5/16" },
+              { id: "c", text: "9/8" },
+              { id: "d", text: "5/6" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Subtracting fractions",
+                statement: "Same denominator: 7 − 2 = 5, keep /8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Subtract numerators: 7 − 2 = 5.",
+                working: "5/8",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** 5/8",
           },
         },
       ],

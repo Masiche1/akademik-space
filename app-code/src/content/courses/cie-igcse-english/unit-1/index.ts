@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "ciege-u1",
   code: "1",
   title: "Reading Comprehension",
-  description: "Literal and inferred comprehension, vocabulary in context, summary and sequencing for IGCSE Paper 2.",
+  description:
+    "Literal and inferred comprehension, vocabulary in context, summary and sequencing for IGCSE Paper 2.",
   lessons: [lesson11, lesson12, lesson13],
 };

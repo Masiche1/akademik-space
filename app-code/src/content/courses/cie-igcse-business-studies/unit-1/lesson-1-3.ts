@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson253: Lesson = {
   id: "cieibs-u1-lesson-1-3",
@@ -46,10 +47,45 @@ export const lesson253: Lesson = {
           {
             heading: "Business objectives",
             body: "Profit maximisation: highest profit. Survival: stay in business (especially small firms/new ventures). Market share: dominate market. Growth: expand size/reach. Social objectives: ethical/environmental goals.",
+            figure: acctTable(
+              ["Objective", "Meaning", "Typical for"],
+              [
+                [
+                  "Profit maximisation",
+                  "Highest possible profit",
+                  "Established firms",
+                ],
+                ["Survival", "Stay trading this year", "New/small firms"],
+                [
+                  "Market share",
+                  "Largest slice of market",
+                  "Competitive industries",
+                ],
+                ["Growth", "Expand size and reach", "Ambitious firms"],
+                [
+                  "Social objectives",
+                  "Ethical/environmental aims",
+                  "Ethical brands",
+                ],
+              ],
+              { title: "Common business objectives" },
+            ),
           },
           {
             heading: "Stakeholders",
             body: "Owners/shareholders want profit/dividends. Employees want job security/wages. Customers want quality/price. Suppliers want payment. Government wants tax/jobs. Local community wants employment/environment.",
+            figure: acctTable(
+              ["Stakeholder", "Main want", "Conflict with"],
+              [
+                ["Owners", "Profit / dividends", "Customers (prices)"],
+                ["Employees", "Wages, job security", "Owners (cost cuts)"],
+                ["Customers", "Low price, quality", "Owners (margins)"],
+                ["Suppliers", "Prompt payment", "Buyers (credit terms)"],
+                ["Government", "Tax, jobs", "Firms (avoidance)"],
+                ["Community", "Jobs, environment", "Polluting firms"],
+              ],
+              { caption: "Every stakeholder pulls in a different direction." },
+            ),
           },
         ],
         keyFormulas: [
@@ -66,6 +102,25 @@ export const lesson253: Lesson = {
             "A company wants to increase prices but customers complain. How do stakeholders conflict?",
           solution:
             "Shareholders want profit (higher prices OK); customers want low prices (object); employees may fear losing customers/jobs.",
+          figure: compareTables(
+            {
+              title: "Shareholders' view",
+              columns: ["Stakeholder", "Position"],
+              rows: [
+                ["Owners", "Higher prices → higher profit → dividends"],
+                ["Employees", "Fear lost sales → job risk"],
+              ],
+            },
+            {
+              title: "Customers' view",
+              columns: ["Stakeholder", "Position"],
+              rows: [
+                ["Customers", "Higher prices → shop elsewhere"],
+                ["Suppliers", "Happy if volumes hold"],
+              ],
+            },
+            { caption: "One decision, opposite stakeholder interests." },
+          ),
         },
       },
       questions: [
@@ -673,6 +728,67 @@ export const lesson253: Lesson = {
               },
             ],
             finalAnswer: "(a) 8%, (b) 12,000 dollars",
+          },
+        },
+        {
+          id: "cieibs-u1-obj-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A factory must decide between a $2m automation upgrade (maximises profit) and switching to solar power (cuts emissions, costs more). Employees want job security; the local council wants lower pollution; shareholders want returns. Using the figure, identify the stakeholders and explain whose interests conflict.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Stakeholder", "Primary interest", "Position on the choice"],
+            [
+              ["Shareholders", "Profit / returns", "Prefer automation"],
+              [
+                "Employees",
+                "Job security, conditions",
+                "Automation may cut jobs",
+              ],
+              ["Local council", "Low pollution", "Prefers solar power"],
+              ["Customers", "Quality, price", "Indirect — both affect them"],
+            ],
+            { title: "Stakeholder map" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Stakeholders",
+                statement: "Groups affected by or affecting the business.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Stakeholders identified: shareholders, employees, local council, customers — each with different interests.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Core conflict: shareholders' profit goal vs council's environmental goal; automation may also conflict with employees' job security.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Balancing requires weighing whose interests matter most and the business's stated objectives (profit vs CSR).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A strong answer notes there is no conflict-free option — management must prioritise and justify.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Shareholders (profit) vs council (environment) vs employees (jobs) — conflicting objectives require prioritisation.",
+            commonErrors: [
+              "Listing stakeholders without explaining the conflict.",
+            ],
           },
         },
       ],

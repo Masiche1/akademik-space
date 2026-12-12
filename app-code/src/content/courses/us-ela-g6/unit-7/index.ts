@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "ela6-u7",
   code: "7",
   title: "Language: Conventions, Vocabulary and Figurative Language",
-  description: "Master grammar conventions, expand vocabulary, and analyze figurative language.",
+  description:
+    "Master grammar conventions, expand vocabulary, and analyze figurative language.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

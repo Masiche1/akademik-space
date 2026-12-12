@@ -14,7 +14,8 @@ export const usScienceG4: Course = {
   shortTitle: "Science G4",
   grade: "Grade 4",
   framework: "NGSS K-12 Science Standards",
-  description: "Explore energy and waves, cells and inheritance, ecosystems, Earth's systems, weather and engineering design.",
+  description:
+    "Explore energy and waves, cells and inheritance, ecosystems, Earth's systems, weather and engineering design.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "science", grade: 4 },
 };

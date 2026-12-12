@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cycleFigure, dataGraph, dissolvingFigure, earthLayersFigure, volcanoFigure } from "../figures.ts";
 
 export const lesson91: Lesson = {
   id: "s7-u9-lesson-9-1",
@@ -56,10 +57,12 @@ export const lesson91: Lesson = {
           {
             heading: "Igneous rocks",
             body: "**Igneous rocks** form when molten rock (magma or lava) cools and solidifies.\n\n- **Intrusive** (plutonic): forms underground from slow-cooling magma → large crystals (e.g., granite, gabbro).\n- **Extrusive** (volcanic): forms from lava on the surface → small crystals or glassy texture (e.g., basalt, obsidian, pumice).\n\nCooling rate determines crystal size: slow cooling = large crystals; fast cooling = small crystals or glass.",
+            figure: volcanoFigure({ caption: "Igneous rocks" }),
           },
           {
             heading: "Sedimentary and metamorphic rocks",
             body: "**Sedimentary rocks** form from accumulated sediments (sand, mud, shells, organic matter) that are compacted and cemented over time. Examples: sandstone, limestone, shale, conglomerate. Often contain fossils.\n\n**Metamorphic rocks** form when existing rocks are changed by heat and pressure (without melting). Examples: marble (from limestone), slate (from shale), gneiss (from granite).",
+            figure: acctTable(["Key point"], [["Sedimentary rocks form from accumulated sediments (sand, mud, shells, organic m…"],["Examples: sandstone, limestone, shale, conglomerate."],["Often contain fossils."],["Metamorphic rocks form when existing rocks are changed by heat and pressure (wi…"]], { caption: "Sedimentary and metamorphic rocks" }),
           },
         ],
         keyFormulas: [
@@ -81,6 +84,7 @@ export const lesson91: Lesson = {
           problem: "Classify: granite, sandstone, marble.",
           solution:
             "Granite = igneous (intrusive); sandstone = sedimentary; marble = metamorphic (from limestone).",
+          figure: acctTable(["Key point"], [["Granite = igneous (intrusive); sandstone = sedimentary; marble = metamorphic (f…"]], { caption: "Classify: granite, sandstone, marble." }),
         },
       },
       questions: [
@@ -274,10 +278,12 @@ export const lesson91: Lesson = {
           {
             heading: "The continuous cycle",
             body: "The **rock cycle** describes how rocks transform:\n\n- **Igneous** → weathering/erosion → sediments → **sedimentary**\n- **Any rock** → heat/pressure → **metamorphic**\n- **Any rock** → melting → magma → **igneous**\n- **Sedimentary** → heat/pressure → **metamorphic**\n- **Metamorphic** → melting → magma → **igneous**\n\nRocks can change multiple times; the cycle has no beginning or end.",
+            figure: cycleFigure([{"title":"Weathering and erosion"},{"title":"Transportation"},{"title":"Deposition"},{"title":"Compaction and cementation"}], { caption: "The continuous cycle" }),
           },
           {
             heading: "Processes driving the cycle",
             body: "- **Weathering and erosion**: breaks rocks into sediments.\n- **Compaction and cementation**: forms sedimentary rocks.\n- **Heat and pressure**: forms metamorphic rocks.\n- **Melting**: forms magma, which cools into igneous rocks.",
+            figure: volcanoFigure({ caption: "Processes driving the cycle" }),
           },
         ],
         keyFormulas: [
@@ -300,6 +306,7 @@ export const lesson91: Lesson = {
             "Trace the path of a rock from igneous to sedimentary to metamorphic.",
           solution:
             "Igneous rock → weathering/erosion → sediments → compaction/cementation → sedimentary rock → heat/pressure → metamorphic rock.",
+          figure: acctTable(["Key point"], [["Igneous rock → weathering/erosion → sediments → compaction/cementation → sedime…"]], { caption: "Trace the path of a rock from igneous to sedimentary to metamorphic." }),
         },
       },
       questions: [
@@ -501,10 +508,12 @@ export const lesson91: Lesson = {
           {
             heading: "Mineral properties",
             body: "Minerals are identified by physical properties:\n\n- **Luster**: metallic, glassy, pearly, dull.\n- **Hardness**: resistance to scratching (Mohs scale 1-10; talc=1, diamond=10).\n- **Color**: can vary; not always reliable.\n- **Streak**: color of powdered mineral on porcelain.\n- **Cleavage**: tendency to break along flat planes.\n- **Specific gravity**: density relative to water.",
+            figure: dissolvingFigure({ caption: "Mineral properties" }),
           },
           {
             heading: "Important minerals",
             body: "- **Quartz** (SiO2): hard (7), glassy, used in glass and electronics.\n- **Feldspar**: most common mineral in Earth's crust; used in ceramics.\n- **Calcite** (CaCO3): soft (3), fizzes in acid, forms limestone.\n- **Hematite** (Fe2O3): iron ore, reddish streak.\n- **Diamond** (C): hardest (10), used in cutting tools.",
+            figure: earthLayersFigure({ boundary: false, caption: "Important minerals" }),
           },
         ],
         keyFormulas: [
@@ -528,6 +537,7 @@ export const lesson91: Lesson = {
             "A mineral scratches glass but not quartz. What is its hardness?",
           solution:
             "Between 5.5 and 7 — harder than glass (~5.5) but softer than quartz (7).",
+          figure: acctTable(["Key point"], [["5 and 7 — harder than glass (~5."],["5) but softer than quartz (7)."]], { caption: "A mineral scratches glass but not quartz. What is its hardness?" }),
         },
       },
       questions: [
@@ -706,6 +716,42 @@ export const lesson91: Lesson = {
             finalAnswer:
               "(a) Luster/hardness/streak (b) Magnetite/iron mineral (c) Iron ore (d) Scratch test.",
             commonErrors: ["Saying color alone identifies it."],
+          },
+        },
+        {
+          id: "s7-u9-minerals-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Rocks and Minerals — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

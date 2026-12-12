@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "theatre-u3",
   code: "3",
   title: "Devising and Scriptwork",
-  description: "Develop devising skills for original theatre and script analysis and staging techniques for performance.",
+  description:
+    "Develop devising skills for original theatre and script analysis and staging techniques for performance.",
   lessons: [lesson31, lesson32, lesson33],
 };

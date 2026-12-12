@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "cas-u1",
   code: "1",
   title: "The CAS Framework",
-  description: "Understand what creativity, activity and service mean in CAS, set meaningful personal goals, and learn how to balance the three strands.",
+  description:
+    "Understand what creativity, activity and service mean in CAS, set meaningful personal goals, and learn how to balance the three strands.",
   lessons: [lesson11, lesson12, lesson13],
 };

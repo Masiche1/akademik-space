@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Algebra, Number Theory and Problem Solving",
   description:
     "Year 6 extension: prime factorisation, HCF and LCM, fraction and percentage operations, algebra with equations and formulae, sequences, statistics, polygon angles and complex problem solving.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

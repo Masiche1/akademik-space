@@ -10,7 +10,8 @@ export const apGovernmentPolitics: Course = {
   shortTitle: "AP Gov",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "The Constitution, political behavior, parties, institutions, civil liberties, and public policy in exam-style questions.",
+  description:
+    "The Constitution, political behavior, parties, institutions, civil liberties, and public policy in exam-style questions.",
   units: [unit1, unit2, unit3, unit4],
   ap: { exam: "government-politics" },
 };

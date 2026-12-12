@@ -38,10 +38,61 @@ export const lesson11: Lesson = {
           {
             heading: "What are integers?",
             body: "**Integers** are whole numbers: $\\ldots, -3, -2, -1, 0, 1, 2, 3, \\ldots$ On a number line, numbers increase to the right. Negatives are less than zero; the further left, the smaller the number.\n\n**Comparing**: $-7 < -2$ because $-7$ is further left. A common mistake is thinking $-7 > -2$ because $7 > 2$ — the minus sign reverses the order. **Absolute value** $|n|$ gives distance from zero: $|-5| = 5$.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-6, 6], y: [-1.5, 2] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-5.6, 0],
+                    [5.6, 0],
+                  ],
+                },
+                ...[-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5].map((n) => ({
+                  t: "label" as const,
+                  at: [n, 0],
+                  text: `${n}`,
+                  offset: [0, -0.7] as [number, number],
+                })),
+                {
+                  t: "label",
+                  at: [-5, 1.1],
+                  text: "smaller",
+                  anchor: "middle",
+                },
+                { t: "label", at: [5, 1.1], text: "larger", anchor: "middle" },
+              ],
+              caption:
+                "On a number line, numbers increase to the right — further left means smaller.",
+            },
           },
           {
             heading: "Real contexts",
             body: "Negatives appear everywhere: **temperature** ($-3\\,^\\circ\\text{C}$ is colder than $2\\,^\\circ\\text{C}$), **money** (overdrawn account $-£50$), **floors** (basement level $-1$), **golf scores** relative to par.\n\nOrdering temperatures from coldest to warmest is the same as ordering the numbers: $-10 < -5 < 0 < 8$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Overnight temperatures",
+                  columns: [
+                    "City",
+                    "Night ($^\\circ\\text{C}$)",
+                    "Day ($^\\circ\\text{C}$)",
+                  ],
+                  rows: [
+                    ["Oslo", "$-10$", "$2$"],
+                    ["Paris", "$-3$", "$8$"],
+                    ["London", "$1$", "$12$"],
+                    ["Madrid", "$6$", "$18$"],
+                  ],
+                },
+              ],
+              caption:
+                "Coldest to warmest at night: Oslo $< $ Paris $< $ London $< $ Madrid.",
+            },
           },
         ],
         keyFormulas: [
@@ -58,6 +109,26 @@ export const lesson11: Lesson = {
           problem: "Order $-4, 3, -1, 0$ from smallest to largest.",
           solution:
             "Smallest to largest: $-4 < -1 < 0 < 3$. Check on a number line: $-4$ is furthest left.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-1.5, 2.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-5.5, 0],
+                  [5.5, 0],
+                ],
+              },
+              { t: "point", at: [-4, 0], label: "-4", labelOffset: [0, -0.8] },
+              { t: "point", at: [-1, 0], label: "-1", labelOffset: [0, -0.8] },
+              { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.8] },
+              { t: "point", at: [3, 0], label: "3", labelOffset: [0, -0.8] },
+            ],
+            caption: "$-4$ is furthest left, so it is the smallest.",
+          },
         },
       },
       questions: [
@@ -277,6 +348,122 @@ export const lesson11: Lesson = {
             ],
           },
         },
+        {
+          id: "edm7-u1-integers-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line shows four points. Which point represents the smallest number?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-1.5, 2.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-5.5, 0],
+                  [5.5, 0],
+                ],
+              },
+              { t: "point", at: [-4, 0], label: "A", labelOffset: [0, -0.8] },
+              { t: "point", at: [-1, 0], label: "B", labelOffset: [0, -0.8] },
+              { t: "point", at: [2, 0], label: "C", labelOffset: [0, -0.8] },
+              { t: "point", at: [5, 0], label: "D", labelOffset: [0, -0.8] },
+              { t: "label", at: [-5.2, 1.2], text: "-5", anchor: "middle" },
+              { t: "label", at: [0, 1.2], text: "0", anchor: "middle" },
+              { t: "label", at: [5.2, 1.2], text: "5", anchor: "middle" },
+            ],
+            caption: "Numbers increase to the right.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Point A" },
+              { id: "b", text: "Point B" },
+              { id: "c", text: "Point C" },
+              { id: "d", text: "Point D" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Number line order",
+                statement:
+                  "Further left on a number line means a smaller number.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Point A is furthest left, so it is the smallest.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Point A",
+            commonErrors: [
+              "Choosing point D — the largest number is furthest right.",
+            ],
+          },
+        },
+        {
+          id: "edm7-u1-integers-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Points P and Q on the number line are at $-3$ and $5$. What is the distance between them?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-1.5, 3] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-5.5, 0],
+                  [5.5, 0],
+                ],
+              },
+              { t: "point", at: [-3, 0], label: "P", labelOffset: [0, -0.8] },
+              { t: "point", at: [5, 0], label: "Q", labelOffset: [0, -0.8] },
+              { t: "segment", from: [-3, 0.9], to: [5, 0.9], arrow: true },
+              { t: "label", at: [1, 1.4], text: "distance?", anchor: "middle" },
+            ],
+            caption: "Distance is measured across zero.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Distance", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Distance across zero",
+                statement: "$|5 - (-3)| = 5 + 3 = 8$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From $-3$ to $0$ is 3 units, from $0$ to $5$ is 5 units.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$3 + 5 = 8$ units.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$8$",
+            commonErrors: [
+              "Answering $2$ by subtracting $5 - 3$ without the negative.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -289,6 +476,44 @@ export const lesson11: Lesson = {
           {
             heading: "Addition and subtraction",
             body: "**Adding**: same signs → add magnitudes, keep sign ($-3 + -4 = -7$). Different signs → subtract smaller magnitude from larger, keep the larger's sign ($-3 + 7 = 4$). Think of the number line: $-3 + 7$ moves 7 right from $-3$.\n\n**Subtracting**: $a - b = a + (-b)$ — change the sign and add. $5 - (-3) = 5 + 3 = 8$. $-4 - 6 = -4 + (-6) = -10$. The minus sign 'flips' the second number's direction.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-6, 9], y: [-1.5, 3.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-5.5, 0],
+                    [8.5, 0],
+                  ],
+                },
+                {
+                  t: "point",
+                  at: [-3, 0],
+                  label: "-3",
+                  labelOffset: [0, -0.8],
+                },
+                {
+                  t: "segment",
+                  from: [-3, 0.8],
+                  to: [4, 0.8],
+                  arrow: true,
+                  label: "+7",
+                  labelOffset: [0, 0.5],
+                },
+                { t: "point", at: [4, 0], label: "4", labelOffset: [0, -0.8] },
+                {
+                  t: "label",
+                  at: [-4.5, 1.6],
+                  text: "-3 + 7",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Adding $7$ moves $7$ units right from $-3$, landing at $4$.",
+            },
           },
           {
             heading: "Multiplication and division",
@@ -310,6 +535,32 @@ export const lesson11: Lesson = {
           problem: "Calculate $-7 + 12$ and $-5 \\times -3$.",
           solution:
             "$-7 + 12 = 5$ (different signs, larger magnitude wins). $-5 \\times -3 = 15$ (same signs → positive).",
+          figure: {
+            kind: "geometry",
+            view: { x: [-9, 14], y: [-1.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-8.5, 0],
+                  [13.5, 0],
+                ],
+              },
+              { t: "point", at: [-7, 0], label: "-7", labelOffset: [0, -0.8] },
+              {
+                t: "segment",
+                from: [-7, 0.8],
+                to: [5, 0.8],
+                arrow: true,
+                label: "+12",
+                labelOffset: [0, 0.5],
+              },
+              { t: "point", at: [5, 0], label: "5", labelOffset: [0, -0.8] },
+            ],
+            caption: "$-7 + 12$: move 12 right from $-7$ to land at $5$.",
+          },
         },
       },
       questions: [
@@ -470,6 +721,120 @@ export const lesson11: Lesson = {
             ],
             finalAnswer: "(a) $-3$ (b) $-21$ (c) $5$ (d) $-2$",
             commonErrors: ["Sign errors.", "Wrong order in (d)."],
+          },
+        },
+        {
+          id: "edm7-u1-operations-q5",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The number line shows a calculation starting at $-2$ with the jump missing. What number was added to $-2$ to reach $4$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5, 7], y: [-1.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-4.5, 0],
+                  [6.5, 0],
+                ],
+              },
+              { t: "point", at: [-2, 0], label: "-2", labelOffset: [0, -0.8] },
+              {
+                t: "segment",
+                from: [-2, 0.8],
+                to: [4, 0.8],
+                arrow: true,
+                label: "+?",
+                labelOffset: [0, 0.5],
+              },
+              { t: "point", at: [4, 0], label: "4", labelOffset: [0, -0.8] },
+            ],
+            caption: "The jump crosses zero.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number added", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Number line jumps",
+                statement:
+                  "The jump length equals the number added: $4 - (-2) = 6$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From $-2$ to $0$ is 2, from $0$ to $4$ is 4.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$2 + 4 = 6$ was added.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$6$",
+            commonErrors: [
+              "Answering $2$ by computing $4 - 2$ without the negative.",
+            ],
+          },
+        },
+        {
+          id: "edm7-u1-operations-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows five calculations. One result is incorrect. Which calculation has the wrong result?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Calculation", "Result"],
+                rows: [
+                  ["$-3 \\times 4$", "$-12$"],
+                  ["$-3 \\times -4$", "$12$"],
+                  ["$-12 \\div -3$", "$4$"],
+                  ["$6 - (-2)$", "$4$"],
+                ],
+              },
+            ],
+            caption: "Check each row against the sign rules.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$-3 \\times 4 = -12$" },
+              { id: "b", text: "$-3 \\times -4 = 12$" },
+              { id: "c", text: "$-12 \\div -3 = 4$" },
+              { id: "d", text: "$6 - (-2) = 4$" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Subtracting a negative",
+                statement: "$6 - (-2) = 6 + 2 = 8$, not $4$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The first three rows are correct; $6 - (-2) = 8$, so its result is wrong.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** $6 - (-2) = 4$",
+            commonErrors: [
+              "Choosing a multiplication row — check $6 - (-2)$ carefully.",
+            ],
           },
         },
       ],

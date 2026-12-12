@@ -7,6 +7,7 @@ export const unit7: Unit = {
   id: "cialfm-u7",
   code: "7",
   title: "Mechanics",
-  description: "Constant-acceleration and projectile kinematics, Newton's laws with friction, connected particles, momentum, energy and circular motion — Paper 4.",
+  description:
+    "Constant-acceleration and projectile kinematics, Newton's laws with friction, connected particles, momentum, energy and circular motion — Paper 4.",
   lessons: [lesson71, lesson72, lesson73],
 };

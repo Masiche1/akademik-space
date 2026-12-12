@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "bio11-u3",
   code: "3",
   title: "Evolution and Ecology",
-  description: "Explore natural selection, speciation, ecosystems and human impact.",
+  description:
+    "Explore natural selection, speciation, ecosystems and human impact.",
   lessons: [lesson31, lesson32, lesson33],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, processFigure } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "edps1-u4-lesson-4-3",
@@ -22,10 +23,12 @@ export const lesson43: Lesson = {
           {
             heading: "Hazards and risks",
             body: "A hazard is anything that could hurt you: hot things, sharp objects, chemicals, heavy items, trip hazards. Risk is how likely harm is. Scientists always check for hazards first and follow safety rules — goggles for eye protection, gloves for chemicals, careful handling of hot or sharp things.",
+            figure: processFigure([{"title":"A hazard is anything that could hur…","icon":"arrow-right"},{"title":"Risk is how likely harm is.","icon":"flask"},{"title":"Scientists always check for hazards…","icon":"check-circle"}], { caption: "Hazards and risks" }),
           },
           {
             heading: "Safety habits",
             body: "Always: listen to instructions, wear safety gear, wash hands after handling materials, tell an adult about spills or accidents, never taste or smell unknown substances, and put equipment away safely. Safety comes first in every investigation.",
+            figure: processFigure([{"title":"Always: listen to instructions, wea…","icon":"arrow-right"},{"title":"Safety comes first in every investi…","icon":"flask"}], { caption: "Safety habits" }),
           },
         ],
         keyFormulas: [
@@ -39,6 +42,7 @@ export const lesson43: Lesson = {
             "What safety rule applies when using a magnifying glass in sunlight?",
           solution:
             "Never focus sunlight through a magnifying glass — it can start fires and damage eyes.",
+          figure: acctTable(["Key point"], [["Never focus sunlight through a magnifying glass — it can start fires and damage…"]], { caption: "What safety rule applies when using a magnifying glass in sunlight?" }),
         },
       },
       questions: [
@@ -191,10 +195,12 @@ export const lesson43: Lesson = {
           {
             heading: "Scientists at work",
             body: "Scientists ask questions about the world and test answers through observation and experiments. They work in many fields: biologists study living things, chemists study materials, physicists study forces and energy, geologists study rocks and Earth. All use the same scientific method.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Scientists at work" }),
           },
           {
             heading: "Science careers",
             body: "Scientists might work in labs, hospitals, farms, weather stations, museums or space. They might discover medicines, improve crops, predict weather or explore space. Science skills — observing, measuring, analysing — are useful in many jobs.",
+            figure: acctTable(["Key point"], [["Scientists might work in labs, hospitals, farms, weather stations, museums or s…"],["They might discover medicines, improve crops, predict weather or explore space."],["Science skills — observing, measuring, analysing — are useful in many jobs."]], { caption: "Science careers" }),
           },
         ],
         keyFormulas: [
@@ -206,6 +212,7 @@ export const lesson43: Lesson = {
         workedExample: {
           problem: "What does a marine biologist study?",
           solution: "Sea creatures and ocean life — a branch of biology.",
+          figure: acctTable(["Key point"], [["Sea creatures and ocean life — a branch of biology."]], { caption: "What does a marine biologist study?" }),
         },
       },
       questions: [
@@ -333,6 +340,43 @@ export const lesson43: Lesson = {
             ],
             finalAnswer: "Verification + building knowledge",
             commonErrors: ["One reason only."],
+          },
+        },
+        {
+          id: "edps1-u4-sci-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Safety and Being a Scientist — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

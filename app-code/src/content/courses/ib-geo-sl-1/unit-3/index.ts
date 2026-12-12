@@ -8,6 +8,7 @@ export const unit3: Unit = {
   id: "geo-u3",
   code: "3",
   title: "Natural Hazards and Risk Management",
-  description: "Tectonic hazards and their prediction and management, atmospheric and climate-related hazards, and hazard risk perception, vulnerability and management strategies.",
+  description:
+    "Tectonic hazards and their prediction and management, atmospheric and climate-related hazards, and hazard risk perception, vulnerability and management strategies.",
   lessons: [lesson31, lesson32, lesson33, lesson34],
 };

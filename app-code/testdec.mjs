@@ -1,0 +1,13 @@
+import { decChainQ, fracDecQ, bodmasQ } from './src/content/courses/shared-practice-bank/unit-8/numlib2.ts';
+const show = (q) => console.log(q.id, '|', q.stem.slice(0,60), '=>', q.markscheme.finalAnswer, '| steps:', q.markscheme.steps.length);
+show(decChainQ({id:'t1',difficulty:'core',terms:['4.5','3.25','1.8'],ops:['+','-']}));
+show(decChainQ({id:'t2',difficulty:'core',terms:['2.5','1.2'],ops:['*']}));
+show(decChainQ({id:'t3',difficulty:'core',terms:['4.8','0.6'],ops:['/']}));
+show(decChainQ({id:'t4',difficulty:'core',terms:['45.6','0.001'],ops:['/']}));
+show(decChainQ({id:'t5',difficulty:'challenge',terms:['3.5','2.4','1.5'],ops:['+','*']}));
+show(decChainQ({id:'t6',difficulty:'challenge',terms:['12.6','4.85','2.75'],ops:['-','+']}));
+show(fracDecQ({id:'t7',difficulty:'core',a:{kind:'frac',n:1,d:2},b:{kind:'dec',s:'0.5'},op:'/'}));
+show(fracDecQ({id:'t8',difficulty:'core',a:{kind:'frac',n:3,d:4,w:1},b:{kind:'dec',s:'0.35'},op:'*'}));
+show(fracDecQ({id:'t9',difficulty:'core',a:{kind:'dec',s:'0.5'},b:{kind:'frac',n:1,d:2},op:'/'}));
+show(bodmasQ({id:'t10',difficulty:'challenge',expr:'(4.5+2.5)\\times 1.2',dec:true}));
+show(bodmasQ({id:'t11',difficulty:'challenge',expr:'3.5+[2.4\\times(5.6-3.1)]',dec:true}));

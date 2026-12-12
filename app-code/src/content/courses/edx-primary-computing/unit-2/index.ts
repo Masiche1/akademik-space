@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Coding Basics",
   description:
     "Y1-Y6: Algorithms, sequencing instructions, loops and repetition, decisions, debugging and testing.",
-  lessons: [lesson21, lesson22, lesson23, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson21,
+    lesson22,
+    lesson23,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

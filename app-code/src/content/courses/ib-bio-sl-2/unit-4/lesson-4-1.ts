@@ -48,14 +48,41 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Variation and heritability",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                { title: "Core idea", subtitle: "Identify the principle", icon: "book-open" },
+                { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" },
+                { title: "Application", subtitle: "Use the result", icon: "check-circle" },
+              ],
+            },
             body: "Evolution by natural selection requires three things. First, there must be **variation** in a heritable trait within a population — differences produced by mutation and sexual reproduction. Second, some variants must give a **selective advantage**, improving survival or reproduction in the current environment. Third, the advantage must be **inherited**, so offspring resemble their parents.",
           },
           {
             heading: "Differential survival and reproduction",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                { title: "Core idea", subtitle: "Identify the principle", icon: "book-open" },
+                { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" },
+                { title: "Application", subtitle: "Use the result", icon: "check-circle" },
+              ],
+            },
             body: "Organisms with advantageous variants leave more offspring, so their alleles increase in frequency over generations while less advantageous alleles decrease. The classic example is the **peppered moth**: before pollution most moths were pale and camouflaged on lichen-covered trees; after soot blackened the trees, darker moths were better camouflaged, were eaten less by birds, and increased from a minority to about 95% of the population. The selective pressure was predation by birds acting on moth colour against the background.",
           },
           {
             heading: "Artificial selection and limits",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                { title: "Core idea", subtitle: "Identify the principle", icon: "book-open" },
+                { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" },
+                { title: "Application", subtitle: "Use the result", icon: "check-circle" },
+              ],
+            },
             body: "Humans use the same process in **selective breeding**: choosing parents with desired traits produces new varieties of crops and livestock. Natural selection is not directional always — frequencies may fluctuate, and a trait that is advantageous today may become disadvantageous if the environment changes. Natural selection acts on the **phenotype**, but only changes in the **genotype** are inherited.",
           },
         ],
@@ -79,6 +106,15 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "In one generation a moth population changed from 800 pale and 200 dark moths to 100 pale and 900 dark moths. Calculate the percentage of dark moths before and after, and state the direction of the change.",
+          figure: {
+            kind: "process",
+            layout: "row",
+            stages: [
+              { title: "Given", subtitle: "Read the data", icon: "book-open" },
+              { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" },
+              { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" },
+            ],
+          },
           solution:
             "Before: 200 of 1000 moths = 20% dark. After: 900 of 1000 moths = 90% dark. The frequency of the dark allele increased because dark moths survived predation better on soot-darkened trees.",
         },
@@ -1102,14 +1138,41 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "The fossil record",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                { title: "Core idea", subtitle: "Identify the principle", icon: "book-open" },
+                { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" },
+                { title: "Application", subtitle: "Use the result", icon: "check-circle" },
+              ],
+            },
             body: "Fossils show organisms that lived in the past and, in **transitional forms**, how one group gave rise to another — for example fossil fish with features intermediate between fish and amphibians. The fossil record is incomplete because only a small fraction of organisms fossilise, but the sequence of fossils in different rock layers still supports change over time.",
           },
           {
             heading: "Comparative anatomy and biochemistry",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                { title: "Core idea", subtitle: "Identify the principle", icon: "book-open" },
+                { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" },
+                { title: "Application", subtitle: "Use the result", icon: "check-circle" },
+              ],
+            },
             body: "**Homologous structures** — such as the pentadactyl forelimb of humans, whales, bats and birds — have different functions but the same underlying bone plan, indicating descent from a common ancestor. **Analogous structures** (e.g. insect and bird wings) look similar but arose independently by convergent evolution. At the molecular level, similarities in DNA and protein sequences (e.g. haemoglobin) show how closely species are related.",
           },
           {
             heading: "Biogeography",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                { title: "Core idea", subtitle: "Identify the principle", icon: "book-open" },
+                { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" },
+                { title: "Application", subtitle: "Use the result", icon: "check-circle" },
+              ],
+            },
             body: "The distribution of species reflects evolutionary history: related species tend to occur in the same region, and island groups such as the Galápagos or Hawaii hold many **endemic** species that evolved in isolation. Continental drift explains why related marsupials are found in Australia and South America.",
           },
         ],
@@ -1133,6 +1196,15 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "The forelimb bones of a human, a whale and a bat are arranged as humerus, radius, ulna, carpals and phalanges, yet each limb does a different job. Explain what this shows about evolution.",
+          figure: {
+            kind: "process",
+            layout: "row",
+            stages: [
+              { title: "Given", subtitle: "Read the data", icon: "book-open" },
+              { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" },
+              { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" },
+            ],
+          },
           solution:
             "The shared bone plan is evidence of homologous structures inherited from a common ancestor. Different functions arose because natural selection modified the same basic structure for different uses.",
         },
@@ -2127,6 +2199,78 @@ export const lesson41: Lesson = {
             ],
             examinerNote:
               "M1 A1 (a); M1 A1 (b); M1 M1 A1 (c). Accept well-argued evaluations awarding M1 for a balanced judgement.",
+          },
+        },
+        {
+          id: "biosl-u4-evolution-evidence-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "Study the table in the figure. It summarises four lines of evidence discussed in this lesson. Calculate the percentage of the lines that give direct historical evidence, the number of comparative evidence lines, and the total number of evidence lines shown.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Evidence for evolution",
+                columns: ["Evidence line", "Type", "Supports evolution"],
+                rows: [
+                  ["Fossil record", "Historical", "Yes"],
+                  ["Comparative anatomy", "Comparative", "Yes"],
+                  ["Molecular sequences", "Comparative", "Yes"],
+                  ["Biogeography", "Comparative", "Yes"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Percentage of lines giving direct historical evidence",
+                answer: 25,
+                unit: "%",
+              },
+              { label: "Number of comparative evidence lines", answer: 3 },
+              { label: "Total number of evidence lines", answer: 4 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Lines of evidence",
+                statement:
+                  "The figure classifies each evidence line as historical or comparative; percentages use the total number of rows as the denominator.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Only the fossil record is classified as historical, so $1$ of $4$ lines gives direct historical evidence.",
+                working: "\\frac{1}{4} \\times 100 = 25",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The other three rows — comparative anatomy, molecular sequences and biogeography — are comparative evidence lines.",
+                working: "4 - 1 = 3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "The table contains four evidence lines in total.",
+                working: "1 + 3 = 4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$25\\%$; $3$; $4$",
+            commonErrors: [
+              "Counting molecular sequences as historical evidence — it is comparative because it compares sequences between species.",
+            ],
+            examinerNote: "M1 A1 A1.",
           },
         },
       ],

@@ -8,6 +8,7 @@ export const unit2: Unit = {
   number: 2,
   code: "2",
   title: "Molecular Biology and Genetics",
-  description: "DNA and RNA structure, semi-conservative replication, transcription and translation, the immune response, meiosis and inheritance, and biotechnology.",
+  description:
+    "DNA and RNA structure, semi-conservative replication, transcription and translation, the immune response, meiosis and inheritance, and biotechnology.",
   lessons: [lesson21, lesson22, lesson23],
 };

@@ -48,47 +48,45 @@ export const lesson41: Lesson = {
           totalMarks: 1,
           stem: "Which is an OPINION?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Dogs have four legs"
-                    },
-                    {
-                              "id": "b",
-                              "text": "Pizza is the best food"
-                    },
-                    {
-                              "id": "c",
-                              "text": "The sky is blue"
-                    },
-                    {
-                              "id": "d",
-                              "text": "Water is wet"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Dogs have four legs",
+              },
+              {
+                id: "b",
+                text: "Pizza is the best food",
+              },
+              {
+                id: "c",
+                text: "The sky is blue",
+              },
+              {
+                id: "d",
+                text: "Water is wet",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "'Pizza is best' is opinion."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Pizza is best' is opinion.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Pizza is best**",
-          "commonErrors": [
-                    "Picks a fact."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "'Pizza is best' is opinion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Pizza is best' is opinion.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Pizza is best**",
+            commonErrors: ["Picks a fact."],
+          },
         },
         {
           id: "ela2-u4-opinion-intro-q2",
@@ -96,47 +94,45 @@ export const lesson41: Lesson = {
           totalMarks: 1,
           stem: "Which is a FACT?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Cats are cuter than dogs"
-                    },
-                    {
-                              "id": "b",
-                              "text": "The sun is hot"
-                    },
-                    {
-                              "id": "c",
-                              "text": "Vanilla is best"
-                    },
-                    {
-                              "id": "d",
-                              "text": "Summer is best"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Cats are cuter than dogs",
+              },
+              {
+                id: "b",
+                text: "The sun is hot",
+              },
+              {
+                id: "c",
+                text: "Vanilla is best",
+              },
+              {
+                id: "d",
+                text: "Summer is best",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "'Sun is hot' is fact."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Sun is hot' is fact.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**sun is hot**",
-          "commonErrors": [
-                    "Picks an opinion."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "'Sun is hot' is fact.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Sun is hot' is fact.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**sun is hot**",
+            commonErrors: ["Picks an opinion."],
+          },
         },
         {
           id: "ela2-u4-opinion-intro-q3",
@@ -144,29 +140,27 @@ export const lesson41: Lesson = {
           totalMarks: 1,
           stem: "Give one fact and one opinion about animals.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Fact vs opinion",
-                              "statement": "Fact=true, opinion=think/like."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Gives one fact + one opinion.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Fact: birds have feathers. Opinion: birds are beautiful.'**",
-          "commonErrors": [
-                    "Both same type.",
-                    "Cannot distinguish."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Fact vs opinion",
+                statement: "Fact=true, opinion=think/like.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Gives one fact + one opinion.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Fact: birds have feathers. Opinion: birds are beautiful.'**",
+            commonErrors: ["Both same type.", "Cannot distinguish."],
+          },
         },
         {
           id: "ela2-u4-opinion-intro-q4",
@@ -174,47 +168,45 @@ export const lesson41: Lesson = {
           totalMarks: 1,
           stem: "An opinion can be...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only one answer"
-                    },
-                    {
-                              "id": "b",
-                              "text": "different for different people"
-                    },
-                    {
-                              "id": "c",
-                              "text": "always wrong"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a fact"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only one answer",
+              },
+              {
+                id: "b",
+                text: "different for different people",
+              },
+              {
+                id: "c",
+                text: "always wrong",
+              },
+              {
+                id: "d",
+                text: "a fact",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Opinions can differ."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Opinions can differ.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**different for people**",
-          "commonErrors": [
-                    "Thinks one answer."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Opinions can differ.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Opinions can differ.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**different for people**",
+            commonErrors: ["Thinks one answer."],
+          },
         },
         {
           id: "ela2-u4-opinion-intro-q5",
@@ -222,178 +214,176 @@ export const lesson41: Lesson = {
           totalMarks: 2,
           stem: "Write one fact and one opinion. Explain why the second is an opinion.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Fact vs opinion",
-                              "statement": "Fact + opinion + why."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Writes fact + opinion.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Explains why opinion.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Fact: dogs bark. Opinion: dogs are loyal — because I think so.'**",
-          "commonErrors": [
-                    "Both facts.",
-                    "Cannot explain."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Fact vs opinion",
+                statement: "Fact + opinion + why.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Writes fact + opinion.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Explains why opinion.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Fact: dogs bark. Opinion: dogs are loyal — because I think so.'**",
+            commonErrors: ["Both facts.", "Cannot explain."],
+          },
         },
         {
           id: "ela2-u4-opinion-intro-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Opinion\" mean?",
+          stem: 'What does the word "Opinion" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Something true."
-                    },
-                    {
-                              "id": "b",
-                              "text": "What we think or like."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Enjoy or prefer."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Our belief."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Something true.",
+              },
+              {
+                id: "b",
+                text: "What we think or like.",
+              },
+              {
+                id: "c",
+                text: "Enjoy or prefer.",
+              },
+              {
+                id: "d",
+                text: "Our belief.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Opinion\" means What we think or like."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Opinion\" means What we think or like.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Opinion** = What we think or like.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Opinion" means What we think or like.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Opinion" means What we think or like.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Opinion** = What we think or like.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela2-u4-opinion-intro-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Fact\" mean?",
+          stem: 'What does the word "Fact" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Enjoy or prefer."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Our belief."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Like more."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Something true."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Enjoy or prefer.",
+              },
+              {
+                id: "b",
+                text: "Our belief.",
+              },
+              {
+                id: "c",
+                text: "Like more.",
+              },
+              {
+                id: "d",
+                text: "Something true.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Fact\" means Something true."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Fact\" means Something true.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Fact** = Something true.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Fact" means Something true.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Fact" means Something true.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Fact** = Something true.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela2-u4-opinion-intro-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Like\" mean?",
+          stem: 'What does the word "Like" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Our belief."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Enjoy or prefer."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Like more."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What we think is true."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Our belief.",
+              },
+              {
+                id: "b",
+                text: "Enjoy or prefer.",
+              },
+              {
+                id: "c",
+                text: "Like more.",
+              },
+              {
+                id: "d",
+                text: "What we think is true.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Like\" means Enjoy or prefer."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Like\" means Enjoy or prefer.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Like** = Enjoy or prefer.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Like" means Enjoy or prefer.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Like" means Enjoy or prefer.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Like** = Enjoy or prefer.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "ela6-u2",
   code: "2",
   title: "Literature: Character and Point of View",
-  description: "Analyze character traits and motivations, and determine point of view.",
+  description:
+    "Analyze character traits and motivations, and determine point of view.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

@@ -7,18 +7,42 @@ export const lesson31: Lesson = {
   goal: "I CAN describe tectonic hazard processes and evaluate prediction, monitoring and management strategies.",
   standards: ["Paper 1", "Paper 2", "Hazards"],
   vocabulary: [
-    { term: "Tectonic hazard", definition: "A natural event at plate boundaries — earthquake or eruption — with potential to cause loss of life and damage." },
-    { term: "Focus", definition: "The point within the Earth where an earthquake originates." },
-    { term: "Epicentre", definition: "The point on Earth's surface directly above the earthquake focus." },
-    { term: "Seismic waves", definition: "Energy waves (P, S, surface) released by earthquakes that cause shaking." },
-    { term: "Pyroclastic flow", definition: "A fast-moving avalanche of hot ash, gas and rock fragments from a volcano." },
-    { term: "Lahar", definition: "A destructive mudflow of volcanic ash and water down a volcano's slopes." },
+    {
+      term: "Tectonic hazard",
+      definition:
+        "A natural event at plate boundaries — earthquake or eruption — with potential to cause loss of life and damage.",
+    },
+    {
+      term: "Focus",
+      definition: "The point within the Earth where an earthquake originates.",
+    },
+    {
+      term: "Epicentre",
+      definition:
+        "The point on Earth's surface directly above the earthquake focus.",
+    },
+    {
+      term: "Seismic waves",
+      definition:
+        "Energy waves (P, S, surface) released by earthquakes that cause shaking.",
+    },
+    {
+      term: "Pyroclastic flow",
+      definition:
+        "A fast-moving avalanche of hot ash, gas and rock fragments from a volcano.",
+    },
+    {
+      term: "Lahar",
+      definition:
+        "A destructive mudflow of volcanic ash and water down a volcano's slopes.",
+    },
   ],
   concepts: [
     {
       id: "geo-u3-earthquakes",
       title: "Earthquakes",
-      skill: "Describe earthquake processes, measurement and the factors controlling their impact.",
+      skill:
+        "Describe earthquake processes, measurement and the factors controlling their impact.",
       lesson: {
         sections: [
           {
@@ -35,13 +59,27 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Focus vs epicentre", statement: "Focus = underground origin; epicentre = surface point above" },
-          { name: "Magnitude vs intensity", statement: "Magnitude = energy released (one value); intensity = local effects (varies)" },
-          { name: "Risk factors", statement: "Magnitude × depth × density × building quality × vulnerability" },
+          {
+            name: "Focus vs epicentre",
+            statement:
+              "Focus = underground origin; epicentre = surface point above",
+          },
+          {
+            name: "Magnitude vs intensity",
+            statement:
+              "Magnitude = energy released (one value); intensity = local effects (varies)",
+          },
+          {
+            name: "Risk factors",
+            statement:
+              "Magnitude × depth × density × building quality × vulnerability",
+          },
         ],
         workedExample: {
-          problem: "Explain why two earthquakes of similar magnitude can cause very different death tolls.",
-          solution: "Death toll depends on vulnerability, not just magnitude: population density near the epicentre, building quality (informal housing collapses), time of day (night quakes trap sleepers), secondary hazards (tsunami, landslide) and emergency response capacity. Haiti 2010 vs Japan 2011 illustrates this starkly.",
+          problem:
+            "Explain why two earthquakes of similar magnitude can cause very different death tolls.",
+          solution:
+            "Death toll depends on vulnerability, not just magnitude: population density near the epicentre, building quality (informal housing collapses), time of day (night quakes trap sleepers), secondary hazards (tsunami, landslide) and emergency response capacity. Haiti 2010 vs Japan 2011 illustrates this starkly.",
         },
       },
       questions: [
@@ -55,7 +93,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The centre of the seismic wave path" },
-              { id: "b", text: "The point on the surface directly above the focus" },
+              {
+                id: "b",
+                text: "The point on the surface directly above the focus",
+              },
               { id: "c", text: "The point underground where rupture begins" },
               { id: "d", text: "The location of the nearest fault" },
             ],
@@ -63,14 +104,29 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Epicentre", statement: "Surface point directly above the underground focus of an earthquake." },
+              {
+                kind: "definition",
+                name: "Epicentre",
+                statement:
+                  "Surface point directly above the underground focus of an earthquake.",
+              },
             ],
             steps: [
-              { reasoning: "Epicentre is the surface projection of the focus.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Epicentre is the surface projection of the focus.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Surface point above the focus",
-            commonErrors: ["Confusing epicentre (surface) with focus (underground)."],
+            commonErrors: [
+              "Confusing epicentre (surface) with focus (underground).",
+            ],
           },
         },
         {
@@ -82,15 +138,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Damage factors", statement: "Shallow focus, high magnitude, dense population, poor building quality, secondary hazards." },
+              {
+                kind: "context",
+                name: "Damage factors",
+                statement:
+                  "Shallow focus, high magnitude, dense population, poor building quality, secondary hazards.",
+              },
             ],
             steps: [
-              { reasoning: "Shallow focus concentrates shaking energy at the surface.", marks: 1, markCode: "M" },
-              { reasoning: "High magnitude releases more energy; dense population increases exposure.", marks: 1, markCode: "M" },
-              { reasoning: "Poor building quality and secondary hazards (tsunami, liquefaction) amplify losses.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Shallow focus concentrates shaking energy at the surface.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "High magnitude releases more energy; dense population increases exposure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Poor building quality and secondary hazards (tsunami, liquefaction) amplify losses.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Shallow depth, high magnitude, dense exposure, weak buildings, secondary hazards.",
-            commonErrors: ["Listing only magnitude — depth and vulnerability matter equally."],
+            finalAnswer:
+              "Shallow depth, high magnitude, dense exposure, weak buildings, secondary hazards.",
+            commonErrors: [
+              "Listing only magnitude — depth and vulnerability matter equally.",
+            ],
           },
         },
         {
@@ -102,16 +181,44 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Prediction vs warning", statement: "Prediction forecasts where/when a quake will occur; early warning detects initial P-waves seconds before damaging S-waves arrive." },
+              {
+                kind: "principle",
+                name: "Prediction vs warning",
+                statement:
+                  "Prediction forecasts where/when a quake will occur; early warning detects initial P-waves seconds before damaging S-waves arrive.",
+              },
             ],
             steps: [
-              { reasoning: "Prediction attempts to forecast location and timing — scientifically unreliable.", marks: 1, markCode: "M" },
-              { reasoning: "Early warning detects the fast P-wave and alerts before slower S-waves arrive — seconds of lead time.", marks: 1, markCode: "M" },
-              { reasoning: "Warning is feasible; prediction is not — a key distinction in hazard management.", marks: 1, markCode: "R" },
-              { reasoning: "Japan and California operate warning systems; prediction remains impossible.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Prediction attempts to forecast location and timing — scientifically unreliable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Early warning detects the fast P-wave and alerts before slower S-waves arrive — seconds of lead time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Warning is feasible; prediction is not — a key distinction in hazard management.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Japan and California operate warning systems; prediction remains impossible.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Prediction = forecasting (impossible); early warning = seconds of alert after rupture starts.",
-            commonErrors: ["Treating early warning as prediction — it only gives seconds of notice."],
+            finalAnswer:
+              "Prediction = forecasting (impossible); early warning = seconds of alert after rupture starts.",
+            commonErrors: [
+              "Treating early warning as prediction — it only gives seconds of notice.",
+            ],
           },
         },
         {
@@ -121,27 +228,93 @@ export const lesson31: Lesson = {
           totalMarks: 8,
           stem: "Examine the management of earthquake risk in a named country or region.",
           parts: [
-            { label: "a", prompt: "Identify the named region and its seismic hazard.", marks: 2 },
-            { label: "b", prompt: "Explain two management or mitigation strategies used there.", marks: 3 },
-            { label: "c", prompt: "Evaluate the effectiveness of these strategies.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the named region and its seismic hazard.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain two management or mitigation strategies used there.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate the effectiveness of these strategies.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Earthquake management", statement: "Building codes, early warning, land-use planning and preparedness reduce risk; effectiveness depends on enforcement and resources." },
+              {
+                kind: "principle",
+                name: "Earthquake management",
+                statement:
+                  "Building codes, early warning, land-use planning and preparedness reduce risk; effectiveness depends on enforcement and resources.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Named region (e.g. Japan, California, Turkey) with plate boundary context.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Specific seismic risk or past events identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Strategy 1: engineering (seismic codes, retrofitting) with detail.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Strategy 2: warning/preparedness (early warning, drills) with detail.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Strategies linked to the region's hazard profile.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Strength: reduced casualties, protected infrastructure.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Limitation: cost, enforcement gaps, residual risk, informal housing.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned overall judgement.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Named region (e.g. Japan, California, Turkey) with plate boundary context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Specific seismic risk or past events identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Strategy 1: engineering (seismic codes, retrofitting) with detail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Strategy 2: warning/preparedness (early warning, drills) with detail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Strategies linked to the region's hazard profile.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Strength: reduced casualties, protected infrastructure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Limitation: cost, enforcement gaps, residual risk, informal housing.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned overall judgement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Named region + hazard. (b) Two strategies. (c) Effectiveness evaluated.",
-            commonErrors: ["Claiming earthquakes can be predicted — they cannot."],
+            finalAnswer:
+              "(a) Named region + hazard. (b) Two strategies. (c) Effectiveness evaluated.",
+            commonErrors: [
+              "Claiming earthquakes can be predicted — they cannot.",
+            ],
           },
         },
         {
@@ -154,22 +327,44 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The centre of the seismic wave path" },
-              { id: "b", text: "The point underground where the rupture begins" },
+              {
+                id: "b",
+                text: "The point underground where the rupture begins",
+              },
               { id: "c", text: "The nearest point on a plate boundary" },
-              { id: "d", text: "The point on Earth's surface directly above the rupture" },
+              {
+                id: "d",
+                text: "The point on Earth's surface directly above the rupture",
+              },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Focus", statement: "The point within the Earth where an earthquake originates." },
+              {
+                kind: "definition",
+                name: "Focus",
+                statement:
+                  "The point within the Earth where an earthquake originates.",
+              },
             ],
             steps: [
-              { reasoning: "The focus is the underground origin of the rupture.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The focus is the underground origin of the rupture.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Underground point where rupture begins",
-            commonErrors: ["Confusing focus with epicentre — focus is underground, epicentre is at the surface."],
+            commonErrors: [
+              "Confusing focus with epicentre — focus is underground, epicentre is at the surface.",
+            ],
           },
         },
         {
@@ -182,21 +377,47 @@ export const lesson31: Lesson = {
             type: "numeric",
             parts: [
               { label: "(a) Haiti earthquake year", answer: 2010 },
-              { label: "(b) Haiti earthquake magnitude", answer: 7, tolerance: 0.2 },
+              {
+                label: "(b) Haiti earthquake magnitude",
+                answer: 7,
+                tolerance: 0.2,
+              },
               { label: "(c) Tohoku earthquake year", answer: 2011 },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Recent earthquakes", statement: "Haiti 2010 (M7.0, ~230,000 deaths) and Tohoku 2011 (M9.0) are key case studies." },
+              {
+                kind: "context",
+                name: "Recent earthquakes",
+                statement:
+                  "Haiti 2010 (M7.0, ~230,000 deaths) and Tohoku 2011 (M9.0) are key case studies.",
+              },
             ],
             steps: [
-              { reasoning: "The Haiti earthquake struck in January 2010.", working: "2010", marks: 1, markCode: "A" },
-              { reasoning: "The Haiti earthquake had a magnitude of about 7.0.", working: "M = 7.0", marks: 1, markCode: "A" },
-              { reasoning: "The Tohoku earthquake struck Japan in March 2011.", working: "2011", marks: 1, markCode: "A" },
+              {
+                reasoning: "The Haiti earthquake struck in January 2010.",
+                working: "2010",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "The Haiti earthquake had a magnitude of about 7.0.",
+                working: "M = 7.0",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "The Tohoku earthquake struck Japan in March 2011.",
+                working: "2011",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $2010$ (b) $7.0$ (c) $2011$",
-            commonErrors: ["Mixing up the years or magnitudes of the two events."],
+            commonErrors: [
+              "Mixing up the years or magnitudes of the two events.",
+            ],
           },
         },
         {
@@ -217,14 +438,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Seismic wave speeds", statement: "P-waves are the fastest seismic waves and arrive first; surface waves arrive last but cause most damage." },
+              {
+                kind: "property",
+                name: "Seismic wave speeds",
+                statement:
+                  "P-waves are the fastest seismic waves and arrive first; surface waves arrive last but cause most damage.",
+              },
             ],
             steps: [
-              { reasoning: "P-waves travel fastest through rock and are detected first.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "P-waves travel fastest through rock and are detected first.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** P-waves",
-            commonErrors: ["Choosing surface waves — they are slowest but most destructive."],
+            commonErrors: [
+              "Choosing surface waves — they are slowest but most destructive.",
+            ],
           },
         },
         {
@@ -243,15 +480,38 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Seismic waves and intensity", statement: "P, S and surface waves are the three groups; Mercalli intensity runs I–XII." },
+              {
+                kind: "definition",
+                name: "Seismic waves and intensity",
+                statement:
+                  "P, S and surface waves are the three groups; Mercalli intensity runs I–XII.",
+              },
             ],
             steps: [
-              { reasoning: "The three groups are P-waves, S-waves and surface waves.", working: "\\text{P, S, surface} = 3", marks: 1, markCode: "A" },
-              { reasoning: "The Modified Mercalli scale runs from I to XII.", working: "XII = 12", marks: 1, markCode: "A" },
-              { reasoning: "Tohoku struck Japan in 2011.", working: "2011", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The three groups are P-waves, S-waves and surface waves.",
+                working: "\\text{P, S, surface} = 3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "The Modified Mercalli scale runs from I to XII.",
+                working: "XII = 12",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Tohoku struck Japan in 2011.",
+                working: "2011",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $3$ (b) $12$ (c) $2011$",
-            commonErrors: ["Counting individual surface wave types (Love, Rayleigh) as separate groups."],
+            commonErrors: [
+              "Counting individual surface wave types (Love, Rayleigh) as separate groups.",
+            ],
           },
         },
         {
@@ -263,23 +523,45 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "more surface damage because energy reaches the surface concentrated" },
+              {
+                id: "a",
+                text: "more surface damage because energy reaches the surface concentrated",
+              },
               { id: "b", text: "no difference in surface damage" },
-              { id: "c", text: "less surface damage because energy is absorbed" },
+              {
+                id: "c",
+                text: "less surface damage because energy is absorbed",
+              },
               { id: "d", text: "only tsunami damage" },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Focus depth and damage", statement: "Shallow-focus quakes concentrate shaking energy near the surface and are most destructive." },
+              {
+                kind: "principle",
+                name: "Focus depth and damage",
+                statement:
+                  "Shallow-focus quakes concentrate shaking energy near the surface and are most destructive.",
+              },
             ],
             steps: [
-              { reasoning: "Shallow focus means less distance for seismic energy to dissipate before reaching the surface.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Shallow focus means less distance for seismic energy to dissipate before reaching the surface.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** More surface damage",
-            commonErrors: ["Assuming magnitude alone determines damage — depth matters equally."],
+            commonErrors: [
+              "Assuming magnitude alone determines damage — depth matters equally.",
+            ],
           },
         },
         {
@@ -297,14 +579,33 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Death toll comparison", statement: "Haiti ~230,000 deaths vs Tohoku ~20,000 despite Tohoku's far greater magnitude — a vulnerability contrast." },
+              {
+                kind: "context",
+                name: "Death toll comparison",
+                statement:
+                  "Haiti ~230,000 deaths vs Tohoku ~20,000 despite Tohoku's far greater magnitude — a vulnerability contrast.",
+              },
             ],
             steps: [
-              { reasoning: "The Haiti earthquake killed approximately 230,000 people.", working: "\\approx 230{,}000", marks: 1, markCode: "A" },
-              { reasoning: "Tohoku caused roughly 20,000 deaths despite M9.0 magnitude.", working: "\\approx 20{,}000", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The Haiti earthquake killed approximately 230,000 people.",
+                working: "\\approx 230{,}000",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Tohoku caused roughly 20,000 deaths despite M9.0 magnitude.",
+                working: "\\approx 20{,}000",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $\\approx 230{,}000$ (b) $\\approx 20{,}000$",
-            commonErrors: ["Reversing the figures — the smaller quake killed far more."],
+            commonErrors: [
+              "Reversing the figures — the smaller quake killed far more.",
+            ],
           },
         },
         {
@@ -317,7 +618,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "exact prediction of location and timing" },
-              { id: "b", text: "a few seconds of alert between fast P-waves and damaging S-waves" },
+              {
+                id: "b",
+                text: "a few seconds of alert between fast P-waves and damaging S-waves",
+              },
               { id: "c", text: "no useful warning at all" },
               { id: "d", text: "days of advance notice before rupture" },
             ],
@@ -325,14 +629,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Earthquake early warning", statement: "Detection of initial P-waves alerts populations seconds before slower, damaging S-waves and surface waves arrive." },
+              {
+                kind: "technique",
+                name: "Earthquake early warning",
+                statement:
+                  "Detection of initial P-waves alerts populations seconds before slower, damaging S-waves and surface waves arrive.",
+              },
             ],
             steps: [
-              { reasoning: "P-waves travel faster than damaging waves, giving seconds of warning.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "P-waves travel faster than damaging waves, giving seconds of warning.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** A few seconds of alert",
-            commonErrors: ["Confusing early warning with prediction — it gives seconds, not days."],
+            commonErrors: [
+              "Confusing early warning with prediction — it gives seconds, not days.",
+            ],
           },
         },
         {
@@ -345,21 +665,53 @@ export const lesson31: Lesson = {
             type: "numeric",
             parts: [
               { label: "(a) Magnitude difference", answer: 2, tolerance: 0.1 },
-              { label: "(b) Shallow focus limit (km)", answer: 70, tolerance: 30 },
-              { label: "(c) Deep focus depth (km)", answer: 300, tolerance: 100 },
+              {
+                label: "(b) Shallow focus limit (km)",
+                answer: 70,
+                tolerance: 30,
+              },
+              {
+                label: "(c) Deep focus depth (km)",
+                answer: 300,
+                tolerance: 100,
+              },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Focus depth classes", statement: "Shallow focus is roughly under 70 km, intermediate to ~300 km and deep focus below that." },
+              {
+                kind: "convention",
+                name: "Focus depth classes",
+                statement:
+                  "Shallow focus is roughly under 70 km, intermediate to ~300 km and deep focus below that.",
+              },
             ],
             steps: [
-              { reasoning: "Magnitude difference: $9.0 - 7.0 = 2$.", working: "9.0 - 7.0 = 2", marks: 1, markCode: "M" },
-              { reasoning: "Shallow-focus earthquakes occur within roughly the upper 70 km of the crust.", working: "\\approx 70\\ \\text{km}", marks: 1, markCode: "A" },
-              { reasoning: "Deep-focus earthquakes originate below about 300 km, near the base of the mantle transition zone.", working: "\\approx 300\\ \\text{km}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Magnitude difference: $9.0 - 7.0 = 2$.",
+                working: "9.0 - 7.0 = 2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Shallow-focus earthquakes occur within roughly the upper 70 km of the crust.",
+                working: "\\approx 70\\ \\text{km}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Deep-focus earthquakes originate below about 300 km, near the base of the mantle transition zone.",
+                working: "\\approx 300\\ \\text{km}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $2$ (b) $\\approx 70$ km (c) $\\approx 300$ km",
-            commonErrors: ["Giving absolute magnitudes instead of the difference in part (a)."],
+            commonErrors: [
+              "Giving absolute magnitudes instead of the difference in part (a).",
+            ],
           },
         },
         {
@@ -369,27 +721,96 @@ export const lesson31: Lesson = {
           totalMarks: 8,
           stem: "Examine earthquake monitoring and early warning as risk-reduction strategies.",
           parts: [
-            { label: "a", prompt: "Describe two monitoring techniques used to study earthquakes.", marks: 2 },
-            { label: "b", prompt: "Explain how early warning systems work.", marks: 3 },
-            { label: "c", prompt: "Evaluate the effectiveness of these approaches in reducing earthquake losses.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Describe two monitoring techniques used to study earthquakes.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how early warning systems work.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate the effectiveness of these approaches in reducing earthquake losses.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "method", name: "Seismic monitoring", statement: "Seismometers, GPS strain measurement and seismic networks detect earthquakes and their precursors." },
+              {
+                kind: "method",
+                name: "Seismic monitoring",
+                statement:
+                  "Seismometers, GPS strain measurement and seismic networks detect earthquakes and their precursors.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Seismometers record seismic wave arrival times and magnitudes.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "GPS/GNSS networks measure crustal strain accumulation along faults.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Networks detect the fast, low-amplitude P-wave first.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The system estimates epicentre and magnitude within seconds.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "An alert is issued before slower, damaging S- and surface waves arrive.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Strength: seconds of warning allow trains to brake, surgery to pause and people to shelter.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Limitation: warning time is short, coverage is uneven and false alarms occur.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement on overall value versus cost.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Seismometers record seismic wave arrival times and magnitudes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "GPS/GNSS networks measure crustal strain accumulation along faults.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Networks detect the fast, low-amplitude P-wave first.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The system estimates epicentre and magnitude within seconds.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "An alert is issued before slower, damaging S- and surface waves arrive.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Strength: seconds of warning allow trains to brake, surgery to pause and people to shelter.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Limitation: warning time is short, coverage is uneven and false alarms occur.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned judgement on overall value versus cost.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Seismometers + GPS strain. (b) P-wave detection → seconds of alert. (c) Effective but limited.",
-            commonErrors: ["Claiming monitoring enables prediction of when and where quakes will occur."],
+            finalAnswer:
+              "(a) Seismometers + GPS strain. (b) P-wave detection → seconds of alert. (c) Effective but limited.",
+            commonErrors: [
+              "Claiming monitoring enables prediction of when and where quakes will occur.",
+            ],
           },
         },
         {
@@ -399,27 +820,96 @@ export const lesson31: Lesson = {
           totalMarks: 8,
           stem: "Examine the secondary hazards that can follow a major earthquake.",
           parts: [
-            { label: "a", prompt: "Identify two secondary hazards triggered by earthquakes.", marks: 2 },
-            { label: "b", prompt: "Explain the mechanisms of these secondary hazards.", marks: 3 },
-            { label: "c", prompt: "Evaluate their contribution to total losses in a named earthquake event.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Identify two secondary hazards triggered by earthquakes.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the mechanisms of these secondary hazards.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate their contribution to total losses in a named earthquake event.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Secondary hazards", statement: "Earthquakes trigger tsunamis, landslides, liquefaction and fires that can exceed primary shaking losses." },
+              {
+                kind: "principle",
+                name: "Secondary hazards",
+                statement:
+                  "Earthquakes trigger tsunamis, landslides, liquefaction and fires that can exceed primary shaking losses.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Two hazards named, e.g. tsunami and liquefaction (or landslide/fire).", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Both correctly identified as earthquake-triggered secondary hazards.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Tsunami: seafloor displacement displaces water into a wave train.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Liquefaction: shaking turns saturated sediment liquid, collapsing foundations.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Mechanism linked to specific ground conditions or coastal setting.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Named event (e.g. Tohoku 2011, Haiti 2010, San Francisco 1906) with figures.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Assessment of whether secondary losses exceeded or were minor relative to shaking.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned overall judgement.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Two hazards named, e.g. tsunami and liquefaction (or landslide/fire).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Both correctly identified as earthquake-triggered secondary hazards.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Tsunami: seafloor displacement displaces water into a wave train.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Liquefaction: shaking turns saturated sediment liquid, collapsing foundations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Mechanism linked to specific ground conditions or coastal setting.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Named event (e.g. Tohoku 2011, Haiti 2010, San Francisco 1906) with figures.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Assessment of whether secondary losses exceeded or were minor relative to shaking.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned overall judgement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Tsunami + liquefaction/landslide. (b) Mechanisms explained. (c) Case-study evaluation.",
-            commonErrors: ["Listing secondary hazards without explaining their mechanisms."],
+            finalAnswer:
+              "(a) Tsunami + liquefaction/landslide. (b) Mechanisms explained. (c) Case-study evaluation.",
+            commonErrors: [
+              "Listing secondary hazards without explaining their mechanisms.",
+            ],
           },
         },
         {
@@ -431,7 +921,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "vulnerability — population density, building quality and preparedness" },
+              {
+                id: "a",
+                text: "vulnerability — population density, building quality and preparedness",
+              },
               { id: "b", text: "the colour and composition of local rocks" },
               { id: "c", text: "the phase of the moon at the time" },
               { id: "d", text: "the number of seismometers in the region" },
@@ -440,14 +933,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Risk and vulnerability", statement: "Risk = hazard × exposure × vulnerability; identical hazards produce different losses where vulnerability differs." },
+              {
+                kind: "principle",
+                name: "Risk and vulnerability",
+                statement:
+                  "Risk = hazard × exposure × vulnerability; identical hazards produce different losses where vulnerability differs.",
+              },
             ],
             steps: [
-              { reasoning: "Death toll is driven by vulnerability factors, not hazard energy alone.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Death toll is driven by vulnerability factors, not hazard energy alone.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Vulnerability — density, building quality, preparedness",
-            commonErrors: ["Attributing differences to magnitude — the premise states magnitudes are similar."],
+            finalAnswer:
+              "**(a)** Vulnerability — density, building quality, preparedness",
+            commonErrors: [
+              "Attributing differences to magnitude — the premise states magnitudes are similar.",
+            ],
           },
         },
         {
@@ -465,14 +975,32 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Earthquake frequency", statement: "Roughly 15–20 magnitude 7+ earthquakes occur globally each year." },
+              {
+                kind: "context",
+                name: "Earthquake frequency",
+                statement:
+                  "Roughly 15–20 magnitude 7+ earthquakes occur globally each year.",
+              },
             ],
             steps: [
-              { reasoning: "About 15–20 major earthquakes occur per year; 18 is an accepted estimate.", working: "\\approx 15\\text{--}20", marks: 1, markCode: "A" },
-              { reasoning: "The Tohoku earthquake occurred in 2011.", working: "2011", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "About 15–20 major earthquakes occur per year; 18 is an accepted estimate.",
+                working: "\\approx 15\\text{--}20",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "The Tohoku earthquake occurred in 2011.",
+                working: "2011",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $\\approx 18$ (b) $2011$",
-            commonErrors: ["Confusing total earthquake numbers (hundreds of thousands) with major events."],
+            commonErrors: [
+              "Confusing total earthquake numbers (hundreds of thousands) with major events.",
+            ],
           },
         },
       ],
@@ -480,7 +1008,8 @@ export const lesson31: Lesson = {
     {
       id: "geo-u3-volcanoes",
       title: "Volcanic Eruptions",
-      skill: "Describe volcanic processes, eruption types and volcanic hazards, and evaluate monitoring and management.",
+      skill:
+        "Describe volcanic processes, eruption types and volcanic hazards, and evaluate monitoring and management.",
       lesson: {
         sections: [
           {
@@ -497,13 +1026,25 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Eruption style", statement: "Low silica → effusive; high silica → explosive" },
-          { name: "Main hazards", statement: "Lava, pyroclastic flow, lahar, ash fall" },
-          { name: "Predictability", statement: "Volcanoes give measurable precursors — more predictable than earthquakes" },
+          {
+            name: "Eruption style",
+            statement: "Low silica → effusive; high silica → explosive",
+          },
+          {
+            name: "Main hazards",
+            statement: "Lava, pyroclastic flow, lahar, ash fall",
+          },
+          {
+            name: "Predictability",
+            statement:
+              "Volcanoes give measurable precursors — more predictable than earthquakes",
+          },
         ],
         workedExample: {
-          problem: "Explain why composite volcanoes erupt explosively while shield volcanoes erupt gently.",
-          solution: "Composite volcanoes have high-silica, viscous magma that traps volcanic gases; pressure builds until it explodes, producing pyroclastic flows and ash. Shield volcanoes have low-silica, fluid basaltic magma that lets gases escape easily, producing gentle lava flows.",
+          problem:
+            "Explain why composite volcanoes erupt explosively while shield volcanoes erupt gently.",
+          solution:
+            "Composite volcanoes have high-silica, viscous magma that traps volcanic gases; pressure builds until it explodes, producing pyroclastic flows and ash. Shield volcanoes have low-silica, fluid basaltic magma that lets gases escape easily, producing gentle lava flows.",
         },
       },
       questions: [
@@ -525,14 +1066,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Lahar", statement: "Destructive mudflow of volcanic ash, debris and water down a volcano's slopes." },
+              {
+                kind: "definition",
+                name: "Lahar",
+                statement:
+                  "Destructive mudflow of volcanic ash, debris and water down a volcano's slopes.",
+              },
             ],
             steps: [
-              { reasoning: "Lahars are volcanic mudflows, often triggered by rain or melting snow/ice.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Lahars are volcanic mudflows, often triggered by rain or melting snow/ice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Volcanic mudflow",
-            commonErrors: ["Confusing lahars with pyroclastic flows — one is mud, the other is hot gas/ash."],
+            commonErrors: [
+              "Confusing lahars with pyroclastic flows — one is mud, the other is hot gas/ash.",
+            ],
           },
         },
         {
@@ -544,15 +1101,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Volcanic hazards", statement: "Lava flows, pyroclastic flows, lahars, ash fall, gases." },
+              {
+                kind: "context",
+                name: "Volcanic hazards",
+                statement:
+                  "Lava flows, pyroclastic flows, lahars, ash fall, gases.",
+              },
             ],
             steps: [
-              { reasoning: "Pyroclastic flows: fast hot avalanches that destroy everything in their path (Pompeii 79 CE).", marks: 1, markCode: "M" },
-              { reasoning: "Lahars: mudflows bury settlements years after eruption when rain remobilises ash.", marks: 1, markCode: "M" },
-              { reasoning: "Ash fall disrupts aviation, contaminates water and collapses roofs.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Pyroclastic flows: fast hot avalanches that destroy everything in their path (Pompeii 79 CE).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Lahars: mudflows bury settlements years after eruption when rain remobilises ash.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Ash fall disrupts aviation, contaminates water and collapses roofs.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Pyroclastic flows, lahars, ash fall (or lava flows/gases) with impacts.",
-            commonErrors: ["Listing hazards without explaining their specific impacts."],
+            finalAnswer:
+              "Pyroclastic flows, lahars, ash fall (or lava flows/gases) with impacts.",
+            commonErrors: [
+              "Listing hazards without explaining their specific impacts.",
+            ],
           },
         },
         {
@@ -564,16 +1144,44 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Volcano predictability", statement: "Magma movement produces measurable precursors (seismicity, deformation, gas) days to weeks before eruption." },
+              {
+                kind: "principle",
+                name: "Volcano predictability",
+                statement:
+                  "Magma movement produces measurable precursors (seismicity, deformation, gas) days to weeks before eruption.",
+              },
             ],
             steps: [
-              { reasoning: "Magma ascent causes detectable earthquakes, ground swelling and gas changes.", marks: 1, markCode: "M" },
-              { reasoning: "Monitoring networks track these precursors in near-real time.", marks: 1, markCode: "M" },
-              { reasoning: "This allows evacuation before eruption — as at Pinatubo 1991.", marks: 1, markCode: "R" },
-              { reasoning: "Earthquakes release energy suddenly with little useful warning — key contrast.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Magma ascent causes detectable earthquakes, ground swelling and gas changes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Monitoring networks track these precursors in near-real time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This allows evacuation before eruption — as at Pinatubo 1991.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Earthquakes release energy suddenly with little useful warning — key contrast.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Volcanoes show measurable precursors enabling warning; earthquakes strike without reliable warning.",
-            commonErrors: ["Claiming all natural hazards are equally unpredictable."],
+            finalAnswer:
+              "Volcanoes show measurable precursors enabling warning; earthquakes strike without reliable warning.",
+            commonErrors: [
+              "Claiming all natural hazards are equally unpredictable.",
+            ],
           },
         },
         {
@@ -583,27 +1191,93 @@ export const lesson31: Lesson = {
           totalMarks: 8,
           stem: "Examine the hazards and management of a named volcanic eruption.",
           parts: [
-            { label: "a", prompt: "Identify the named volcano/eruption and its type.", marks: 2 },
-            { label: "b", prompt: "Explain the main hazards it produced.", marks: 3 },
-            { label: "c", prompt: "Evaluate the management and response.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the named volcano/eruption and its type.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the main hazards it produced.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate the management and response.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Eruption case study", statement: "Eruption style determines hazard type; monitoring and evacuation determine casualties." },
+              {
+                kind: "principle",
+                name: "Eruption case study",
+                statement:
+                  "Eruption style determines hazard type; monitoring and evacuation determine casualties.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Named eruption (e.g. Pinatubo 1991, Vesuvius 79 CE, Eyjafjallajökull 2010).", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Correct eruption type (explosive/effusive) identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Hazard 1: pyroclastic flow/lahar/ash with mechanism.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Hazard 2: secondary hazard (climate, aviation, tsunamis).", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Hazards correctly linked to eruption style.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Management: monitoring, evacuation, exclusion zones.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluation: lives saved vs economic losses, residual risk.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned overall judgement.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Named eruption (e.g. Pinatubo 1991, Vesuvius 79 CE, Eyjafjallajökull 2010).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Correct eruption type (explosive/effusive) identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Hazard 1: pyroclastic flow/lahar/ash with mechanism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Hazard 2: secondary hazard (climate, aviation, tsunamis).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Hazards correctly linked to eruption style.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Management: monitoring, evacuation, exclusion zones.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Evaluation: lives saved vs economic losses, residual risk.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned overall judgement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Named eruption + type. (b) Hazards with mechanisms. (c) Management evaluated.",
-            commonErrors: ["Choosing a famous eruption without accurate hazard detail."],
+            finalAnswer:
+              "(a) Named eruption + type. (b) Hazards with mechanisms. (c) Management evaluated.",
+            commonErrors: [
+              "Choosing a famous eruption without accurate hazard detail.",
+            ],
           },
         },
         {
@@ -617,21 +1291,40 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "A column of ash rising into the stratosphere" },
               { id: "b", text: "A mudflow of volcanic ash and water" },
-              { id: "c", text: "A fast-moving avalanche of hot ash, gas and rock fragments" },
+              {
+                id: "c",
+                text: "A fast-moving avalanche of hot ash, gas and rock fragments",
+              },
               { id: "d", text: "A slow-moving river of molten lava" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Pyroclastic flow", statement: "A fast-moving avalanche of hot ash, gas and rock fragments that travels down volcanic slopes at high speed." },
+              {
+                kind: "definition",
+                name: "Pyroclastic flow",
+                statement:
+                  "A fast-moving avalanche of hot ash, gas and rock fragments that travels down volcanic slopes at high speed.",
+              },
             ],
             steps: [
-              { reasoning: "Pyroclastic flows are hot, fast avalanches of fragmented volcanic material.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Pyroclastic flows are hot, fast avalanches of fragmented volcanic material.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Fast hot avalanche of ash, gas and rock",
-            commonErrors: ["Confusing pyroclastic flows with lava flows — lava is molten rock, pyroclastic material is fragmented ash and gas."],
+            commonErrors: [
+              "Confusing pyroclastic flows with lava flows — lava is molten rock, pyroclastic material is fragmented ash and gas.",
+            ],
           },
         },
         {
@@ -650,12 +1343,33 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Key eruptions", statement: "Vesuvius 79 CE, Tambora 1815 and Pinatubo 1991 are standard IB case studies." },
+              {
+                kind: "context",
+                name: "Key eruptions",
+                statement:
+                  "Vesuvius 79 CE, Tambora 1815 and Pinatubo 1991 are standard IB case studies.",
+              },
             ],
             steps: [
-              { reasoning: "Pinatubo erupted in June 1991.", working: "1991", marks: 1, markCode: "A" },
-              { reasoning: "Vesuvius erupted in 79 CE, burying Pompeii and Herculaneum.", working: "79\\ \\text{CE}", marks: 1, markCode: "A" },
-              { reasoning: "Tambora erupted in 1815, causing global cooling.", working: "1815", marks: 1, markCode: "A" },
+              {
+                reasoning: "Pinatubo erupted in June 1991.",
+                working: "1991",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Vesuvius erupted in 79 CE, burying Pompeii and Herculaneum.",
+                working: "79\\ \\text{CE}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Tambora erupted in 1815, causing global cooling.",
+                working: "1815",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $1991$ (b) $79$ CE (c) $1815$",
             commonErrors: ["Confusing Tambora (1815) with Krakatoa (1883)."],
@@ -671,7 +1385,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "only water vapour and no magma" },
-              { id: "b", text: "high-silica viscous magma that traps volcanic gases" },
+              {
+                id: "b",
+                text: "high-silica viscous magma that traps volcanic gases",
+              },
               { id: "c", text: "low-silica basaltic magma that flows easily" },
               { id: "d", text: "a completely solidified magma chamber" },
             ],
@@ -679,14 +1396,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Magma composition and eruption style", statement: "High-silica magma is viscous and traps gas, building pressure until explosive eruption." },
+              {
+                kind: "property",
+                name: "Magma composition and eruption style",
+                statement:
+                  "High-silica magma is viscous and traps gas, building pressure until explosive eruption.",
+              },
             ],
             steps: [
-              { reasoning: "Viscous high-silica magma traps gas; pressure release produces explosions.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Viscous high-silica magma traps gas; pressure release produces explosions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** High-silica viscous magma trapping gas",
-            commonErrors: ["Associating explosivity with fluid basaltic magma — that produces gentle effusive eruptions."],
+            commonErrors: [
+              "Associating explosivity with fluid basaltic magma — that produces gentle effusive eruptions.",
+            ],
           },
         },
         {
@@ -705,15 +1438,39 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Volcanic hazards and eruptions", statement: "Primary hazards are lava flows, pyroclastic flows, lahars and ash fall; St Helens 1980 and Eyjafjallajökull 2010 are key examples." },
+              {
+                kind: "context",
+                name: "Volcanic hazards and eruptions",
+                statement:
+                  "Primary hazards are lava flows, pyroclastic flows, lahars and ash fall; St Helens 1980 and Eyjafjallajökull 2010 are key examples.",
+              },
             ],
             steps: [
-              { reasoning: "Four primary hazards are listed: lava, pyroclastic flows, lahars, ash fall.", working: "4", marks: 1, markCode: "A" },
-              { reasoning: "Mount St Helens erupted in May 1980.", working: "1980", marks: 1, markCode: "A" },
-              { reasoning: "Eyjafjallajökull erupted in 2010, disrupting European airspace.", working: "2010", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Four primary hazards are listed: lava, pyroclastic flows, lahars, ash fall.",
+                working: "4",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Mount St Helens erupted in May 1980.",
+                working: "1980",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Eyjafjallajökull erupted in 2010, disrupting European airspace.",
+                working: "2010",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $4$ (b) $1980$ (c) $2010$",
-            commonErrors: ["Counting volcanic gases as a fifth primary hazard — they are usually treated separately."],
+            commonErrors: [
+              "Counting volcanic gases as a fifth primary hazard — they are usually treated separately.",
+            ],
           },
         },
         {
@@ -728,20 +1485,39 @@ export const lesson31: Lesson = {
               { id: "a", text: "direct contact with lava flows" },
               { id: "b", text: "earthquake shaking alone" },
               { id: "c", text: "ocean tides reaching the volcano" },
-              { id: "d", text: "rain or melting snow and ice remobilising volcanic ash and debris" },
+              {
+                id: "d",
+                text: "rain or melting snow and ice remobilising volcanic ash and debris",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Lahar formation", statement: "Lahars form when water (rain, melted snow/ice) remobilises loose volcanic ash and debris on steep slopes." },
+              {
+                kind: "property",
+                name: "Lahar formation",
+                statement:
+                  "Lahars form when water (rain, melted snow/ice) remobilises loose volcanic ash and debris on steep slopes.",
+              },
             ],
             steps: [
-              { reasoning: "Water remobilises erupted material into fast mudflows down the volcano's slopes.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Water remobilises erupted material into fast mudflows down the volcano's slopes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Rain or melting snow/ice remobilising ash",
-            commonErrors: ["Thinking lahars only occur during the eruption — they can happen years later."],
+            commonErrors: [
+              "Thinking lahars only occur during the eruption — they can happen years later.",
+            ],
           },
         },
         {
@@ -759,14 +1535,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Eruption scales and events", statement: "The Volcanic Explosivity Index (VEI) runs 0–8; Pinatubo 1991 was about VEI 6." },
+              {
+                kind: "context",
+                name: "Eruption scales and events",
+                statement:
+                  "The Volcanic Explosivity Index (VEI) runs 0–8; Pinatubo 1991 was about VEI 6.",
+              },
             ],
             steps: [
-              { reasoning: "Pinatubo's 1991 eruption is classed around VEI 6.", working: "VEI \\approx 6", marks: 1, markCode: "A" },
-              { reasoning: "Eyjafjallajökull erupted in 2010.", working: "2010", marks: 1, markCode: "A" },
+              {
+                reasoning: "Pinatubo's 1991 eruption is classed around VEI 6.",
+                working: "VEI \\approx 6",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Eyjafjallajökull erupted in 2010.",
+                working: "2010",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $VEI \\approx 6$ (b) $2010$",
-            commonErrors: ["Confusing VEI with magnitude scales used for earthquakes."],
+            commonErrors: [
+              "Confusing VEI with magnitude scales used for earthquakes.",
+            ],
           },
         },
         {
@@ -779,22 +1572,47 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "volcanoes erupt on regular schedules" },
-              { id: "b", text: "satellites can predict all eruptions months ahead" },
-              { id: "c", text: "volcanoes are physically smaller than fault zones" },
-              { id: "d", text: "magma movement produces measurable precursors such as seismicity, ground deformation and gas changes" },
+              {
+                id: "b",
+                text: "satellites can predict all eruptions months ahead",
+              },
+              {
+                id: "c",
+                text: "volcanoes are physically smaller than fault zones",
+              },
+              {
+                id: "d",
+                text: "magma movement produces measurable precursors such as seismicity, ground deformation and gas changes",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Volcano precursors", statement: "Magma ascent generates detectable earthquakes, deformation and gas emission changes days to weeks before eruption." },
+              {
+                kind: "principle",
+                name: "Volcano precursors",
+                statement:
+                  "Magma ascent generates detectable earthquakes, deformation and gas emission changes days to weeks before eruption.",
+              },
             ],
             steps: [
-              { reasoning: "Magma movement gives measurable warning signs that earthquake faults do not.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Magma movement gives measurable warning signs that earthquake faults do not.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Measurable precursors from magma movement",
-            commonErrors: ["Claiming volcanoes erupt on a schedule — they are predictable, not periodic."],
+            commonErrors: [
+              "Claiming volcanoes erupt on a schedule — they are predictable, not periodic.",
+            ],
           },
         },
         {
@@ -813,15 +1631,40 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Monitoring and benefits", statement: "Four monitoring methods and three benefits are identified; Tambora 1815 caused the 'year without summer'." },
+              {
+                kind: "context",
+                name: "Monitoring and benefits",
+                statement:
+                  "Four monitoring methods and three benefits are identified; Tambora 1815 caused the 'year without summer'.",
+              },
             ],
             steps: [
-              { reasoning: "Seismometers, gas monitoring, deformation and satellites give four methods.", working: "4", marks: 1, markCode: "A" },
-              { reasoning: "Geothermal energy, fertile soils and minerals give three benefits.", working: "3", marks: 1, markCode: "A" },
-              { reasoning: "Tambora's 1815 eruption caused global cooling — the 'year without summer'.", working: "1815", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Seismometers, gas monitoring, deformation and satellites give four methods.",
+                working: "4",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Geothermal energy, fertile soils and minerals give three benefits.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Tambora's 1815 eruption caused global cooling — the 'year without summer'.",
+                working: "1815",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $4$ (b) $3$ (c) $1815$",
-            commonErrors: ["Attributing the 'year without summer' to Krakatoa rather than Tambora."],
+            commonErrors: [
+              "Attributing the 'year without summer' to Krakatoa rather than Tambora.",
+            ],
           },
         },
         {
@@ -831,27 +1674,96 @@ export const lesson31: Lesson = {
           totalMarks: 8,
           stem: "Examine how volcanoes are monitored and how monitoring supports management decisions.",
           parts: [
-            { label: "a", prompt: "Describe two monitoring techniques used at active volcanoes.", marks: 2 },
-            { label: "b", prompt: "Explain what the precursors of an eruption indicate.", marks: 3 },
-            { label: "c", prompt: "Evaluate the role of monitoring in a named volcanic eruption.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Describe two monitoring techniques used at active volcanoes.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain what the precursors of an eruption indicate.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate the role of monitoring in a named volcanic eruption.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "method", name: "Volcano monitoring", statement: "Seismicity, gas composition, ground deformation and thermal/satellite imagery track magma ascent and eruption likelihood." },
+              {
+                kind: "method",
+                name: "Volcano monitoring",
+                statement:
+                  "Seismicity, gas composition, ground deformation and thermal/satellite imagery track magma ascent and eruption likelihood.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Seismometers detect magma-driven earthquakes (volcano-tectonic events).", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Gas monitoring or ground-deformation (tilt/GPS/InSAR) measures magma movement.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Rising earthquake frequency and magma-type quakes signal ascent.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Ground swelling and changing gas ratios indicate pressure and magma composition.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Escalating precursors allow alert levels to be raised before eruption.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Named eruption (e.g. Pinatubo 1991) with monitoring detail.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluation: warning time gained, evacuation success, residual uncertainty.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned overall judgement.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Seismometers detect magma-driven earthquakes (volcano-tectonic events).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Gas monitoring or ground-deformation (tilt/GPS/InSAR) measures magma movement.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Rising earthquake frequency and magma-type quakes signal ascent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Ground swelling and changing gas ratios indicate pressure and magma composition.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Escalating precursors allow alert levels to be raised before eruption.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Named eruption (e.g. Pinatubo 1991) with monitoring detail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Evaluation: warning time gained, evacuation success, residual uncertainty.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned overall judgement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Seismic + gas/deformation monitoring. (b) Precursor escalation signals eruption. (c) Case-study evaluation.",
-            commonErrors: ["Claiming volcanoes can be predicted as precisely as weather forecasts."],
+            finalAnswer:
+              "(a) Seismic + gas/deformation monitoring. (b) Precursor escalation signals eruption. (c) Case-study evaluation.",
+            commonErrors: [
+              "Claiming volcanoes can be predicted as precisely as weather forecasts.",
+            ],
           },
         },
         {
@@ -861,27 +1773,95 @@ export const lesson31: Lesson = {
           totalMarks: 8,
           stem: "Examine the benefits and hazards of volcanic activity for people.",
           parts: [
-            { label: "a", prompt: "Identify two benefits that volcanoes provide to people.", marks: 2 },
-            { label: "b", prompt: "Explain two hazards produced by volcanic eruptions.", marks: 3 },
-            { label: "c", prompt: "Evaluate whether the benefits outweigh the hazards for a named region.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify two benefits that volcanoes provide to people.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain two hazards produced by volcanic eruptions.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate whether the benefits outweigh the hazards for a named region.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Volcanic benefits vs hazards", statement: "Volcanoes supply geothermal energy, fertile soils and minerals but produce lethal flows, lahars, ash and climate effects." },
+              {
+                kind: "comparison",
+                name: "Volcanic benefits vs hazards",
+                statement:
+                  "Volcanoes supply geothermal energy, fertile soils and minerals but produce lethal flows, lahars, ash and climate effects.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Two benefits named, e.g. geothermal energy and fertile volcanic soils.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Benefits explained (energy, agriculture, minerals/tourism).", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Hazard 1: pyroclastic flow or lahar with mechanism and impact.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Hazard 2: ash fall or climate cooling with mechanism and impact.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Hazards correctly described as direct or secondary effects.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Named region (e.g. Iceland, Java, Hawaii) with contextual evidence.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Weighing benefits against hazard frequency and management capacity.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned overall judgement.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Two benefits named, e.g. geothermal energy and fertile volcanic soils.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Benefits explained (energy, agriculture, minerals/tourism).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Hazard 1: pyroclastic flow or lahar with mechanism and impact.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Hazard 2: ash fall or climate cooling with mechanism and impact.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Hazards correctly described as direct or secondary effects.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Named region (e.g. Iceland, Java, Hawaii) with contextual evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Weighing benefits against hazard frequency and management capacity.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned overall judgement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Two benefits. (b) Two hazards with mechanisms. (c) Regional judgement.",
-            commonErrors: ["Listing benefits and hazards without any evaluative judgement."],
+            finalAnswer:
+              "(a) Two benefits. (b) Two hazards with mechanisms. (c) Regional judgement.",
+            commonErrors: [
+              "Listing benefits and hazards without any evaluative judgement.",
+            ],
           },
         },
         {
@@ -894,7 +1874,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "composed entirely of water vapour" },
-              { id: "b", text: "high in silica and viscous, trapping volcanic gases until pressure builds" },
+              {
+                id: "b",
+                text: "high in silica and viscous, trapping volcanic gases until pressure builds",
+              },
               { id: "c", text: "already completely solidified" },
               { id: "d", text: "low in silica and flows like water" },
             ],
@@ -902,14 +1885,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Viscosity–explosivity link", statement: "Viscous high-silica magma traps gases; pressure release produces explosive eruptions." },
+              {
+                kind: "law",
+                name: "Viscosity–explosivity link",
+                statement:
+                  "Viscous high-silica magma traps gases; pressure release produces explosive eruptions.",
+              },
             ],
             steps: [
-              { reasoning: "Viscosity traps gas; pressure builds until the eruption becomes explosive.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Viscosity traps gas; pressure builds until the eruption becomes explosive.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** High-silica viscous magma trapping gas",
-            commonErrors: ["Reversing the relationship — fluid magma erupts gently."],
+            commonErrors: [
+              "Reversing the relationship — fluid magma erupts gently.",
+            ],
           },
         },
         {
@@ -927,11 +1926,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Eruption dates and hazards", statement: "Vesuvius erupted in 79 CE; lava flows, pyroclastic flows, lahars and ash fall are the four primary hazards." },
+              {
+                kind: "context",
+                name: "Eruption dates and hazards",
+                statement:
+                  "Vesuvius erupted in 79 CE; lava flows, pyroclastic flows, lahars and ash fall are the four primary hazards.",
+              },
             ],
             steps: [
-              { reasoning: "Vesuvius erupted in 79 CE.", working: "79\\ \\text{CE}", marks: 1, markCode: "A" },
-              { reasoning: "Four primary hazard types are named.", working: "4", marks: 1, markCode: "A" },
+              {
+                reasoning: "Vesuvius erupted in 79 CE.",
+                working: "79\\ \\text{CE}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Four primary hazard types are named.",
+                working: "4",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $79$ CE (b) $4$",
             commonErrors: ["Giving 79 without noting it is CE."],

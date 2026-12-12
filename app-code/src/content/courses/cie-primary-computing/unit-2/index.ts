@@ -17,6 +17,21 @@ export const unit2: Unit = {
   id: "cipc-u2",
   code: "2",
   title: "Advanced Programming, Data and Systems",
-  description: "Variables, selection, loops, functions, spreadsheets, databases, networks, systems, binary and project design across Stages 4-6.",
-  lessons: [lesson21, lesson22, lesson23, lesson24, lesson25, lesson26, lesson27, lesson28, lesson29, lesson210, lesson211, lesson212, lesson213],
+  description:
+    "Variables, selection, loops, functions, spreadsheets, databases, networks, systems, binary and project design across Stages 4-6.",
+  lessons: [
+    lesson21,
+    lesson22,
+    lesson23,
+    lesson24,
+    lesson25,
+    lesson26,
+    lesson27,
+    lesson28,
+    lesson29,
+    lesson210,
+    lesson211,
+    lesson212,
+    lesson213,
+  ],
 };

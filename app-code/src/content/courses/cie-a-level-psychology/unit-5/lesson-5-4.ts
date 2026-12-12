@@ -880,8 +880,14 @@ export const lesson54: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Interval data meeting all parametric assumptions" },
-              { id: "b", text: "Large sample with normally distributed ratio data" },
+              {
+                id: "a",
+                text: "Interval data meeting all parametric assumptions",
+              },
+              {
+                id: "b",
+                text: "Large sample with normally distributed ratio data",
+              },
               {
                 id: "c",
                 text: "Small sample with skewed ordinal data",

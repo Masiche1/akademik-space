@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "mla2-u3",
   code: "3",
   title: "Language Conventions, Accuracy and Intercultural Understanding",
-  description: "Master past simple and going to, use comparatives and common linking words, write clear short emails, and compare festivals and customs across cultures.",
+  description:
+    "Master past simple and going to, use comparatives and common linking words, write clear short emails, and compare festivals and customs across cultures.",
   lessons: [lesson31, lesson32, lesson33],
 };

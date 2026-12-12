@@ -13,7 +13,12 @@ export function bands(top: number, focus: string, part?: string): MarkLevel[] {
     .map((descriptor, i) => {
       const hi = Math.round((top * (i + 1)) / 5);
       const lo = i === 0 ? 1 : Math.round((top * i) / 5) + 1;
-      return { level: `Level ${i + 1}`, marks: lo >= hi ? String(hi) : `${lo}-${hi}`, descriptor, ...(part ? { part } : {}) };
+      return {
+        level: `Level ${i + 1}`,
+        marks: lo >= hi ? String(hi) : `${lo}-${hi}`,
+        descriptor,
+        ...(part ? { part } : {}),
+      };
     })
     .reverse();
 }

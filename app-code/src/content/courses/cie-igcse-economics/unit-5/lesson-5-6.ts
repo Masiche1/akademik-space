@@ -917,7 +917,10 @@ export const lesson56: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A temporary recession" },
-              { id: "b", text: "Mismatch between workers' skills and available jobs" },
+              {
+                id: "b",
+                text: "Mismatch between workers' skills and available jobs",
+              },
               { id: "c", text: "Seasonal demand changes" },
               { id: "d", text: "Workers changing jobs voluntarily" },
             ],

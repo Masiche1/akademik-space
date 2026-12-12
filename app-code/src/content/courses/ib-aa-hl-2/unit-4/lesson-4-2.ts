@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson42: Lesson = {
   id: "aahl-u4-lesson-4-2",
@@ -47,6 +48,18 @@ export const lesson42: Lesson = {
           {
             heading: "Expectation and variance",
             body: "For a discrete variable, $\\mathrm{E}(X)=\\sum x p$ and $\\mathrm{E}(X^2)=\\sum x^2 p$. The computational form $\\mathrm{Var}(X)=\\mathrm{E}(X^2)-[\\mathrm{E}(X)]^2$ avoids subtracting the mean from every value. Variance cannot be negative; a negative answer signals an arithmetic slip.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Probability distribution of $X$",
+                  columns: ["$x$", "$0$", "$1$", "$2$"],
+                  rows: [["$p$", "$0.2$", "$0.3$", "$0.5$"]],
+                },
+              ],
+              caption:
+                "$\\mathrm{E}(X)=\\sum xp$ and $\\mathrm{Var}(X)=\\sum x^2p-[\\mathrm{E}(X)]^2$ — build both sums from this table.",
+            },
           },
           {
             heading: "Linear transformations",
@@ -995,6 +1008,103 @@ export const lesson42: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u4-discrete-variance-q15",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 6,
+          stem: "The table shows the probability distribution of a discrete random variable $X$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Distribution of $X$",
+                columns: ["$x$", "$0$", "$1$", "$2$", "$3$"],
+                rows: [["$p$", "$0.1$", "$0.2$", "$0.4$", "$0.3$"]],
+              },
+            ],
+            caption:
+              "Use $\\mathrm{E}(X)=\\sum xp$, $\\mathrm{E}(X^2)=\\sum x^2p$ and $\\mathrm{Var}(X)=\\mathrm{E}(X^2)-[\\mathrm{E}(X)]^2$.",
+          },
+          parts: [
+            { label: "a", prompt: "Find $\\mathrm{E}(X)$.", marks: 2 },
+            { label: "b", prompt: "Find $\\mathrm{Var}(X)$.", marks: 2 },
+            {
+              label: "c",
+              prompt:
+                "Let $Y=5-2X$. Find $\\mathrm{E}(Y)$ and $\\mathrm{Var}(Y)$.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Expectation and variance",
+                statement:
+                  "$\\mathrm{E}(X)=\\sum xp$, $\\mathrm{Var}(X)=\\mathrm{E}(X^2)-[\\mathrm{E}(X)]^2$",
+              },
+              {
+                kind: "formula",
+                name: "Linear transformation",
+                statement:
+                  "$\\mathrm{E}(aX+b)=a\\mathrm{E}(X)+b$, $\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Sum $xp$ over the table.",
+                working: "$0+0.2+0.8+0.9=1.9$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the expectation.",
+                working: "$\\mathrm{E}(X)=1.9$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Sum $x^2p$: $0+0.2+1.6+2.7=4.5$.",
+                working: "$\\mathrm{E}(X^2)=4.5$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Apply the variance formula.",
+                working: "$\\mathrm{Var}(X)=4.5-1.9^2=0.89$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Transform the mean with $a=-2$, $b=5$.",
+                working: "$\\mathrm{E}(Y)=5-2(1.9)=1.2$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Variance scales by $a^2=4$; the shift does not affect it.",
+                working: "$\\mathrm{Var}(Y)=4(0.89)=3.56$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $1.9$ (b) $0.89$ (c) $\\mathrm{E}(Y)=1.2$, $\\mathrm{Var}(Y)=3.56$",
+            commonErrors: [
+              "Multiplying the variance by $-2$ instead of $(-2)^2=4$.",
+              "Subtracting $5$ from the variance — adding a constant never changes spread.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1007,6 +1117,25 @@ export const lesson42: Lesson = {
           {
             heading: "From pdf to probability",
             body: "A pdf $f$ satisfies $f(x)\\ge0$ and total area 1. Probabilities are areas: $\\mathrm{P}(a<X<b)=\\int_a^b f(x)\\,dx$, and $\\mathrm{P}(X=a)=0$. Use the total area to find unknown constants.",
+            figure: graphFigure({
+              x: [-0.5, 2.5],
+              y: [-0.2, 1.3],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [0.5, 0.25],
+                    [1, 0.5],
+                    [1.5, 0.75],
+                    [2, 1],
+                  ],
+                  label: "$f(x)=\\frac{x}{2}$ on $[0,2]$",
+                },
+              ],
+              caption:
+                "The total area under a pdf is $1$; $\\mathrm{P}(a<X<b)$ is the area under the curve between $a$ and $b$.",
+            }),
           },
           {
             heading: "Measures of centre and spread",
@@ -1948,6 +2077,101 @@ export const lesson42: Lesson = {
             commonErrors: [
               "Integrating $f$ instead of $xf$.",
               "Using $\\frac{x^5}{20}$ evaluated incorrectly as $\\frac{32}{4}=8$.",
+            ],
+          },
+        },
+        {
+          id: "aahl-u4-continuous-rv-q15",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 6,
+          stem: "The graph shows the probability density function $f(x)=kx^2$ for $0\\le x\\le1$, where $k$ is a constant, and $f(x)=0$ elsewhere.",
+          figure: graphFigure({
+            x: [-0.3, 1.4],
+            y: [-0.2, 3.2],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [0.25, 0.19],
+                  [0.5, 0.75],
+                  [0.75, 1.69],
+                  [1, 3],
+                ],
+                label: "$f(x)=kx^2$",
+              },
+            ],
+            caption:
+              "The curve has the shape of $y=kx^2$ on $[0,1]$; the constant $k$ is determined by the total area being $1$.",
+          }),
+          parts: [
+            { label: "a", prompt: "Find the value of $k$.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Find $\\mathrm{P}\\left(0<X<\\frac12\\right)$.",
+              marks: 2,
+            },
+            { label: "c", prompt: "Find $\\mathrm{E}(X)$.", marks: 2 },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Total area",
+                statement: "$\\int f(x)\\,dx=1$ over the support of $f$.",
+              },
+              {
+                kind: "formula",
+                name: "Mean of a continuous rv",
+                statement: "$\\mathrm{E}(X)=\\int xf(x)\\,dx$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "The total area is $\\int_0^1 kx^2\\,dx=\\frac{k}{3}$.",
+                working: "\\frac{k}{3}=1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Solve for $k$.",
+                working: "$k=3$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Integrate the pdf from $0$ to $\\frac12$.",
+                working:
+                  "$\\int_0^{1/2}3x^2\\,dx=\\left[x^3\\right]_0^{1/2}=\\frac18$",
+                marks: 2,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Set up $\\mathrm{E}(X)=\\int_0^1 x(3x^2)\\,dx=\\int_0^1 3x^3\\,dx$.",
+                working: "$\\left[\\frac{3x^4}{4}\\right]_0^1$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Evaluate.",
+                working: "$\\mathrm{E}(X)=\\frac34$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $k=3$ (b) $\\frac18$ (c) $\\frac34$",
+            commonErrors: [
+              "Using $\\frac{k}{2}$ from $\\int kx^2$ — the integral of $x^2$ is $\\frac{x^3}{3}$.",
+              "Finding $\\mathrm{P}(X<\\frac12)$ by halving — probabilities are areas, not heights.",
             ],
           },
         },

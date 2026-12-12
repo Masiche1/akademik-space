@@ -394,9 +394,7 @@ export const lesson11: Lesson = {
                 statement: "USA led the Western alliance.",
               },
             ],
-            steps: [
-              { reasoning: "USA led NATO.", marks: 1, markCode: "AO1" },
-            ],
+            steps: [{ reasoning: "USA led NATO.", marks: 1, markCode: "AO1" }],
             finalAnswer: "**(b)** USA",
             commonErrors: ["Choosing USSR (Warsaw Pact)."],
           },
@@ -498,7 +496,8 @@ export const lesson11: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** Democracy, individual freedom, private ownership",
+            finalAnswer:
+              "**(a)** Democracy, individual freedom, private ownership",
             commonErrors: ["Choosing communist features."],
           },
         },
@@ -1000,7 +999,11 @@ export const lesson11: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Airlift lasted 11 months.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Airlift lasted 11 months.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "11",
           },

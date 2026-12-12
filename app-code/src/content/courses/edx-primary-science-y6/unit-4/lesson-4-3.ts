@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "edps6-u4-lesson-4-3",
@@ -28,10 +29,12 @@ export const lesson43: Lesson = {
           {
             heading: "Critical evaluation of claims",
             body: "When evaluating scientific claims: What evidence supports it? Who conducted the research? Was it fair and unbiased? Are there limitations? Is it peer-reviewed? 'This supplement makes you smarter' needs evidence — check if tests were fair, who funded them, and if results were replicated.",
+            figure: acctTable(["Key point"], [["When evaluating scientific claims: What evidence supports it?"],["Who conducted the research?"],["Was it fair and unbiased?"],["Are there limitations?"]], { caption: "Critical evaluation of claims" }),
           },
           {
             heading: "Bias and limitations",
             body: "Bias can come from researchers, funding sources, or publication bias (only positive results published). Every study has limitations — sample size, duration, generalisability. Good scientists acknowledge these and suggest improvements.",
+            figure: acctTable(["Key point"], [["Bias can come from researchers, funding sources, or publication bias (only posi…"],["Every study has limitations — sample size, duration, generalisability."],["Good scientists acknowledge these and suggest improvements."]], { caption: "Bias and limitations" }),
           },
         ],
         keyFormulas: [
@@ -45,6 +48,7 @@ export const lesson43: Lesson = {
             "Evaluate: 'This plant food makes plants grow 50% faster' — advertised on a product.",
           solution:
             "Check for independent research, fair testing, who funded the study, and if results were replicated.",
+          figure: acctTable(["Key point"], [["Check for independent research, fair testing, who funded the study, and if resu…"]], { caption: "Evaluate: 'This plant food makes plants grow 50 faster' — advertised…" }),
         },
       },
       questions: [
@@ -200,10 +204,12 @@ export const lesson43: Lesson = {
           {
             heading: "Everyday science",
             body: "Enquiry skills apply everywhere: cooking (why does bread rise?), sport (why do balls bounce?), medicine (testing treatments), weather forecasting, engineering. The same skills — question, predict, test, measure, analyse — work in all contexts.",
+            figure: acctTable(["Key point"], [["Enquiry skills apply everywhere: cooking (why does bread rise?"],["), sport (why do balls bounce?"],["), medicine (testing treatments), weather forecasting, engineering."],["The same skills — question, predict, test, measure, analyse — work in all conte…"]], { caption: "Everyday science" }),
           },
           {
             heading: "Science careers",
             body: "Doctors, engineers, farmers, chefs, sports scientists, forensic scientists, weather forecasters, data scientists — all use scientific enquiry. Understanding how to investigate properly opens many career paths and helps you evaluate claims critically.",
+            figure: processFigure([{"title":"Doctors, engineers, farmers, chefs…","icon":"arrow-right"},{"title":"Understanding how to investigate pr…","icon":"flask"}], { caption: "Science careers" }),
           },
         ],
         keyFormulas: [
@@ -216,6 +222,7 @@ export const lesson43: Lesson = {
           problem: "How is baking bread a scientific investigation?",
           solution:
             "Testing variables (yeast, temperature, time) and measuring outcomes (rise, texture).",
+          figure: acctTable(["Key point"], [["Testing variables (yeast, temperature, time) and measuring outcomes (rise, text…"]], { caption: "How is baking bread a scientific investigation?" }),
         },
       },
       questions: [
@@ -364,10 +371,12 @@ export const lesson43: Lesson = {
           {
             heading: "Mastering enquiry skills",
             body: "You've learned to: ask testable questions, form hypotheses, plan fair tests, control variables, collect accurate data, analyse patterns, present findings, draw conclusions, evaluate quality, and apply skills to real-world problems. These skills prepare you for secondary science and beyond.",
+            figure: acctTable(["Key point"], [["You've learned to: ask testable questions, form hypotheses, plan fair tests, co…"],["These skills prepare you for secondary science and beyond."]], { caption: "Mastering enquiry skills" }),
           },
           {
             heading: "Looking forward",
             body: "Secondary school science will build on these foundations with more complex topics — chemistry, physics, biology at a deeper level. Your enquiry skills will be essential for understanding new concepts and conducting more sophisticated investigations.",
+            figure: processFigure([{"title":"Secondary school science will build…","icon":"arrow-right"},{"title":"Your enquiry skills will be essenti…","icon":"flask"}], { caption: "Looking forward" }),
           },
         ],
         keyFormulas: [
@@ -381,6 +390,7 @@ export const lesson43: Lesson = {
             "Design a complete investigation: 'Does the type of liquid affect how fast it freezes?'",
           solution:
             "Question + hypothesis + variables + method + data + repeats + conclusion + evaluation — all skills applied.",
+          figure: acctTable(["Key point"], [["Question + hypothesis + variables + method + data + repeats + conclusion + eval…"]], { caption: "Design a complete investigation: 'Does the type of liquid affect how…" }),
         },
       },
       questions: [
@@ -512,6 +522,42 @@ export const lesson43: Lesson = {
             ],
             finalAnswer: "Complete investigation plan",
             commonErrors: ["Missing elements."],
+          },
+        },
+        {
+          id: "edx-primary-science-y6-lesson-4-3-q-q1",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Evaluating Science in Context — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

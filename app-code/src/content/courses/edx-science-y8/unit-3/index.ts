@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "esc8-u3",
   code: "3",
   title: "Physics: Forces, Energy and Electricity",
-  description: "Describe forces and calculate resultant force and speed, track energy stores and transfers, work out power, efficiency and energy costs, and analyse series and parallel circuits using V = IR.",
+  description:
+    "Describe forces and calculate resultant force and speed, track energy stores and transfers, work out power, efficiency and energy costs, and analyse series and parallel circuits using V = IR.",
   lessons: [lesson31, lesson32, lesson33],
 };

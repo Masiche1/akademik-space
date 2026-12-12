@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "apst-u2",
   code: "2",
   title: "Probability and Sampling Distributions",
-  description: "Probability rules, random variables, expected value, and sampling distributions of proportions and means.",
+  description:
+    "Probability rules, random variables, expected value, and sampling distributions of proportions and means.",
   lessons: [lesson21, lesson22, lesson23],
 };

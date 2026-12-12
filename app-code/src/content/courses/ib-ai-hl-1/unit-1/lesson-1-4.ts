@@ -49,6 +49,21 @@ export const lesson14: Lesson = {
           {
             heading: "Meaning of rational exponents",
             body: "The denominator of the exponent gives the root and the numerator gives the power: $a^{m/n}=\\sqrt[n]{a^m}=(\\sqrt[n]{a})^m$. So $16^{3/4}=(\\sqrt[4]{16})^3=2^3=8$. Negative rational exponents combine the reciprocal and the root: $27^{-2/3}=\\frac{1}{27^{2/3}}=\\frac{1}{(\\sqrt[3]{27})^2}=\\frac19$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Evaluating rational exponents",
+                  columns: ["Expression", "Working", "Value"],
+                  rows: [
+                    ["$16^{3/4}$", "$(\\sqrt[4]{16})^3=2^3$", "$8$"],
+                    ["$27^{-2/3}$", "$1/(\\sqrt[3]{27})^2$", "$\\frac19$"],
+                    ["$32^{3/5}$", "$(2^5)^{3/5}=2^3$", "$8$"],
+                    ["$64^{-1/2}$", "$1/\\sqrt{64}$", "$\\frac18$"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Laws still apply",
@@ -57,6 +72,38 @@ export const lesson14: Lesson = {
           {
             heading: "Equations with rational exponents",
             body: "Isolate the power term, then raise both sides to the reciprocal exponent: $x^{3/2}=8 \\Rightarrow x=8^{2/3}=4$. When the exponent is a fraction with even denominator, check for extraneous or negative solutions — for real-valued expressions take $a>0$.",
+            figure: {
+              kind: "graph",
+              x: [0, 5],
+              y: [0, 12],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [1, 1],
+                    [2, 2.83],
+                    [3, 5.2],
+                    [4, 8],
+                    [5, 11.18],
+                  ],
+                  label: "$y=x^{3/2}$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 8],
+                    [2, 8],
+                    [4, 8],
+                    [5, 8],
+                  ],
+                  label: "$y=8$",
+                },
+              ],
+              caption:
+                "Solving $x^{3/2}=8$ means finding where the curve meets $y=8$: here $x=4$.",
+            },
           },
         ],
         keyFormulas: [
@@ -74,6 +121,27 @@ export const lesson14: Lesson = {
           problem: "Simplify $\\frac{(8x^6)^{1/3}}{x^{1/2}}$ for $x>0$.",
           solution:
             "$(8x^6)^{1/3}=8^{1/3}x^{6/3}=2x^2$. Then $\\frac{2x^2}{x^{1/2}}=2x^{3/2}$.",
+          figure: {
+            kind: "graph",
+            x: [0, 4.5],
+            y: [0, 18],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 2],
+                  [2, 5.66],
+                  [3, 10.39],
+                  [4, 16],
+                ],
+                label: "$y=2x^{3/2}$",
+              },
+            ],
+            caption:
+              "The simplified expression $2x^{3/2}$ grows like the graphed curve.",
+          },
         },
       },
       questions: [
@@ -865,6 +933,128 @@ export const lesson14: Lesson = {
             ],
           },
         },
+        {
+          id: "aihl-u1-rat-q15",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The table shows values of $x^{2/3}$ for selected values of $x$. For which value of $x$ is $x^{2/3}=9$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$y=x^{2/3}$",
+                columns: ["$x$", "$y$"],
+                rows: [
+                  ["1", "1"],
+                  ["8", "4"],
+                  ["27", "9"],
+                  ["64", "16"],
+                ],
+              },
+            ],
+          },
+          response: { type: "numeric", parts: [{ label: "$x$", answer: 27 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Rational exponent",
+                statement: "$x^{2/3}=(\\sqrt[3]{x})^2$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the row of the table where $y=9$.",
+                working: "x=27",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $27^{2/3}=(\\sqrt[3]{27})^2=3^2=9$ ✓.",
+                working: "27^{2/3}=9",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x=27$",
+            commonErrors: [
+              "Reading the $y$-value instead of the matching $x$.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-rat-q16",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 3,
+          stem: "The graph shows the curve $y=x^{3/2}$ and the line $y=8$. Find the $x$-coordinate of their point of intersection.",
+          figure: {
+            kind: "graph",
+            x: [0, 5],
+            y: [0, 12],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 1],
+                  [2, 2.83],
+                  [3, 5.2],
+                  [4, 8],
+                  [5, 11.18],
+                ],
+                label: "$y=x^{3/2}$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 8],
+                  [2, 8],
+                  [4, 8],
+                  [5, 8],
+                ],
+                label: "$y=8$",
+              },
+            ],
+            caption: "The intersection occurs where $x^{3/2}=8$.",
+          },
+          response: { type: "numeric", parts: [{ label: "$x$", answer: 4 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Solving power equations",
+                statement: "$x^{3/2}=8 \\Rightarrow x=8^{2/3}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "At the intersection, $x^{3/2}=8$; raise both sides to $\\frac23$.",
+                working: "x=8^{2/3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate $8^{2/3}=(\\sqrt[3]{8})^2=2^2$.",
+                working: "x=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The graph confirms the intersection at $x=4$, $y=8$.",
+                working: "x=4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x=4$",
+            commonErrors: ["Taking $8^{3/2}$ instead of $8^{2/3}$."],
+          },
+        },
       ],
     },
     {
@@ -881,6 +1071,30 @@ export const lesson14: Lesson = {
           {
             heading: "Recurring decimals",
             body: "A recurring decimal is a geometric series in disguise: $0.\\dot{3}=0.3+0.03+0.003+\\cdots=\\frac{0.3}{1-0.1}=\\frac13$. For a two-digit repeat like $0.\\dot{4}\\dot{5}=0.454545\\ldots$, use $a=0.45$ and $r=0.01$: $S=\\frac{0.45}{0.99}=\\frac{5}{11}$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Recurring decimals as geometric series",
+                  columns: [
+                    "Decimal",
+                    "First term $a$",
+                    "Ratio $r$",
+                    "Fraction",
+                  ],
+                  rows: [
+                    ["$0.\\dot{3}$", "$0.3$", "$0.1$", "$\\frac13"],
+                    [
+                      "$0.\\dot{4}\\dot{5}$",
+                      "$0.45$",
+                      "$0.01$",
+                      "$\\frac{5}{11}$",
+                    ],
+                    ["$0.\\dot{7}$", "$0.7$", "$0.1$", "$\\frac79"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Repeated processes",
@@ -903,6 +1117,24 @@ export const lesson14: Lesson = {
           problem: "Find the sum of $3+1+\\frac13+\\frac19+\\cdots$.",
           solution:
             "$a=3$, $r=\\frac13$ and $|r|<1$, so $S_\\infty=\\frac{3}{1-\\frac13}=\\frac{3}{\\frac23}=\\frac92=4.5$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Partial sums of $3+1+\\frac13+\\cdots$",
+                columns: ["$n$", "$S_n$"],
+                rows: [
+                  ["1", "$3$"],
+                  ["2", "$4$"],
+                  ["3", "$\\frac{13}{3}\\approx4.33$"],
+                  ["4", "$\\frac{40}{9}\\approx4.44$"],
+                  ["$\\infty$", "$\\frac92=4.5$"],
+                ],
+              },
+            ],
+            caption:
+              "The partial sums $S_n$ approach the limit $S_\\infty=\\frac92$.",
+          },
         },
       },
       questions: [
@@ -1786,6 +2018,132 @@ export const lesson14: Lesson = {
             ],
             finalAnswer: "$\\frac16$",
             commonErrors: ["Using $a=0.6$ for the tail instead of $0.06$."],
+          },
+        },
+        {
+          id: "aihl-u1-inf-q15",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 3,
+          stem: "The table shows the partial sums $S_n$ of an infinite geometric series. Find the value of $S_\\infty$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Partial sums of an infinite geometric series",
+                columns: ["$n$", "$S_n$"],
+                rows: [
+                  ["1", "$2$"],
+                  ["2", "$3$"],
+                  ["3", "$3.5$"],
+                  ["4", "$3.75$"],
+                  ["5", "$3.875$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$S_\\infty$", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Infinite geometric sum",
+                statement: "$S_\\infty=\\frac{a}{1-r}$, valid for $|r|<1$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The successive terms are $2,1,0.5,0.25,\\ldots$, so $a=2$ and $r=\\frac12$; $|r|<1$ ✓.",
+                working: "a=2,\\ r=\\frac12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Apply the infinite sum formula.",
+                working: "S_\\infty=\\frac{2}{1-1/2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the denominator and divide.",
+                working: "S_\\infty=\\frac{2}{1/2}=4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$S_\\infty=4$",
+            commonErrors: [
+              "Using the last partial sum $3.875$ as the answer instead of extrapolating.",
+              "Taking $r=2$ instead of the ratio of consecutive terms.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-inf-q16",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 3,
+          stem: "The table shows the first term $a$ and common ratio $r$ of the geometric series for $0.\\dot{7}=0.7+0.07+0.007+\\cdots$. Express $0.\\dot{7}$ as a fraction in its simplest form.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Series for $0.\\dot{7}$",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["First term $a$", "$0.7$"],
+                  ["Common ratio $r$", "$0.1$"],
+                  ["$S_\\infty$", "$?$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac79$" },
+              { id: "b", text: "$\\frac{7}{10}$" },
+              { id: "c", text: "$0.7$" },
+              { id: "d", text: "$7$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Infinite geometric sum",
+                statement: "$S_\\infty=\\frac{a}{1-r}$, $|r|<1$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read $a=0.7$ and $r=0.1$ from the table; $|r|<1$ ✓.",
+                working: "S_\\infty=\\frac{0.7}{1-0.1}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate: $\\frac{0.7}{0.9}=\\frac{7}{9}$.",
+                working: "\\frac79",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $\\frac79$",
+            commonErrors: [
+              "Using $a=0.07$ instead of $0.7$ for the first term.",
+            ],
           },
         },
       ],

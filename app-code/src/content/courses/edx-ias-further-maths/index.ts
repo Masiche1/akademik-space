@@ -18,6 +18,17 @@ export const edxIasFurtherMaths: Course = {
   framework: "Pearson Edexcel International Advanced Subsidiary",
   description:
     "The full Edexcel International AS in Further Mathematics: compulsory FP1 plus all available further and applied units FP2, FP3, M1–M3, S1–S3 and D1 (IAS candidates choose two optional units in the specification; this course covers the complete unit catalogue).",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
   edexcel: { stage: "ias", subject: "further-maths", year: 1 },
 };

@@ -240,7 +240,10 @@ export const lesson61: Lesson = {
               { id: "a", text: "spiders and insects" },
               { id: "b", text: "social evaluation only" },
               { id: "c", text: "heights specifically" },
-              { id: "d", text: "open spaces, crowds and situations where escape is hard" },
+              {
+                id: "d",
+                text: "open spaces, crowds and situations where escape is hard",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -252,8 +255,15 @@ export const lesson61: Lesson = {
                 statement: "Fear of open spaces/crowds.",
               },
             ],
-            steps: [{ reasoning: "Agoraphobia = open-space fear.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** open spaces, crowds and situations where escape is hard",
+            steps: [
+              {
+                reasoning: "Agoraphobia = open-space fear.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** open spaces, crowds and situations where escape is hard",
             commonErrors: ["Confusing with specific phobias."],
           },
         },
@@ -280,7 +290,13 @@ export const lesson61: Lesson = {
                 statement: "Alarm → resistance → exhaustion.",
               },
             ],
-            steps: [{ reasoning: "Fight-or-flight occurs in alarm stage.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Fight-or-flight occurs in alarm stage.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(b)** Alarm",
             commonErrors: ["Choosing resistance or exhaustion."],
           },
@@ -328,8 +344,16 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Alarm, resistance, exhaustion.", marks: 1, markCode: "AO1" },
-              { reasoning: "GAD, panic, phobias, PTSD.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Alarm, resistance, exhaustion.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "GAD, panic, phobias, PTSD.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 4",
             commonErrors: ["Merging phobia subtypes."],
@@ -359,7 +383,11 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Hypervigilance follows trauma.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Hypervigilance follows trauma.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Core PTSD symptom.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "**(b)** post-traumatic stress disorder",
@@ -387,8 +415,16 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Alarm, resistance, exhaustion.", marks: 1, markCode: "AO1" },
-              { reasoning: "Biological, psychological, social.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Alarm, resistance, exhaustion.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Biological, psychological, social.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 3",
             commonErrors: ["Omitting a causal level."],
@@ -404,7 +440,10 @@ export const lesson61: Lesson = {
             choices: [
               { id: "a", text: "genetic factors alone determine illness" },
               { id: "b", text: "stress alone is always sufficient" },
-              { id: "c", text: "an underlying vulnerability combines with stressful life events" },
+              {
+                id: "c",
+                text: "an underlying vulnerability combines with stressful life events",
+              },
               { id: "d", text: "childhood trauma is the only cause" },
             ],
             correctChoiceId: "c",
@@ -418,10 +457,19 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Requires both vulnerability and stress.", marks: 1, markCode: "AO1" },
-              { reasoning: "Neither alone may be enough.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Requires both vulnerability and stress.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Neither alone may be enough.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** an underlying vulnerability combines with stressful life events",
+            finalAnswer:
+              "**(c)** an underlying vulnerability combines with stressful life events",
             commonErrors: ["Claiming stress alone causes disorder."],
           },
         },
@@ -448,7 +496,11 @@ export const lesson61: Lesson = {
             ],
             steps: [
               { reasoning: "Three GAS stages.", marks: 1, markCode: "AO1" },
-              { reasoning: "GAD, panic, phobias, PTSD.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "GAD, panic, phobias, PTSD.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Three causal levels.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "(a) 3 (b) 4 (c) 3",
@@ -466,7 +518,10 @@ export const lesson61: Lesson = {
               { id: "a", text: "it is always short-lived" },
               { id: "b", text: "it only affects the immune system positively" },
               { id: "c", text: "it increases serotonin levels" },
-              { id: "d", text: "prolonged activation of the stress response leads to exhaustion and illness" },
+              {
+                id: "d",
+                text: "prolonged activation of the stress response leads to exhaustion and illness",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -479,10 +534,19 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "GAS exhaustion stage is damaging.", marks: 1, markCode: "AO1" },
-              { reasoning: "Links to heart disease, immunity, mental health.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "GAS exhaustion stage is damaging.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Links to heart disease, immunity, mental health.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(d)** prolonged activation of the stress response leads to exhaustion and illness",
+            finalAnswer:
+              "**(d)** prolonged activation of the stress response leads to exhaustion and illness",
             commonErrors: ["Confusing acute and chronic stress."],
           },
         },
@@ -508,9 +572,21 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Alarm, resistance, exhaustion.", marks: 1, markCode: "AO1" },
-              { reasoning: "Life events, daily hassles, work pressure.", marks: 1, markCode: "AO1" },
-              { reasoning: "GAD, panic, phobias, PTSD.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Alarm, resistance, exhaustion.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Life events, daily hassles, work pressure.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "GAD, panic, phobias, PTSD.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 3 (c) 4",
             commonErrors: ["Missing PTSD as a disorder."],
@@ -527,7 +603,10 @@ export const lesson61: Lesson = {
               { id: "a", text: "avoiding all thoughts about danger" },
               { id: "b", text: "ignoring negative information" },
               { id: "c", text: "blaming others for problems" },
-              { id: "d", text: "expecting the worst possible outcome from situations" },
+              {
+                id: "d",
+                text: "expecting the worst possible outcome from situations",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -540,10 +619,15 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Catastrophising = worst-case thinking.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Catastrophising = worst-case thinking.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Maintains anxiety.", marks: 1, markCode: "AO2" },
             ],
-            finalAnswer: "**(d)** expecting the worst possible outcome from situations",
+            finalAnswer:
+              "**(d)** expecting the worst possible outcome from situations",
             commonErrors: ["Confusing with denial."],
           },
         },
@@ -563,7 +647,8 @@ export const lesson61: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Diathesis = biological/psychological vulnerability.",
+                reasoning:
+                  "Diathesis = biological/psychological vulnerability.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -573,7 +658,8 @@ export const lesson61: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Example: genetic vulnerability + bereavement → depression/anxiety.",
+                reasoning:
+                  "Example: genetic vulnerability + bereavement → depression/anxiety.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -824,7 +910,9 @@ export const lesson61: Lesson = {
                 statement: "Low mood ≥ 2 weeks.",
               },
             ],
-            steps: [{ reasoning: "Two-week criterion.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Two-week criterion.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "**(d)** 2 weeks",
             commonErrors: ["Confusing with brief sadness."],
           },
@@ -838,7 +926,10 @@ export const lesson61: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "hallucinated voices" },
-              { id: "b", text: "repetitive rituals performed to reduce anxiety" },
+              {
+                id: "b",
+                text: "repetitive rituals performed to reduce anxiety",
+              },
               { id: "c", text: "intrusive, unwanted thoughts or images" },
               { id: "d", text: "persistent low mood" },
             ],
@@ -852,7 +943,13 @@ export const lesson61: Lesson = {
                 statement: "Intrusive unwanted thoughts.",
               },
             ],
-            steps: [{ reasoning: "Obsessions = thoughts; compulsions = behaviours.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Obsessions = thoughts; compulsions = behaviours.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(c)** intrusive, unwanted thoughts or images",
             commonErrors: ["Confusing obsessions with compulsions."],
           },
@@ -874,7 +971,9 @@ export const lesson61: Lesson = {
                 statement: "Low mood ≥ 2 weeks.",
               },
             ],
-            steps: [{ reasoning: "Two-week minimum.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Two-week minimum.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "2",
             commonErrors: ["Saying one day or one month."],
           },
@@ -931,8 +1030,16 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Compulsions reduce anxiety temporarily.", marks: 1, markCode: "AO1" },
-              { reasoning: "Reinforced by negative reinforcement.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Compulsions reduce anxiety temporarily.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Reinforced by negative reinforcement.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(d)** reduce the anxiety caused by obsessions",
             commonErrors: ["Confusing function with cause."],
@@ -960,7 +1067,11 @@ export const lesson61: Lesson = {
             ],
             steps: [
               { reasoning: "Self, world, future.", marks: 1, markCode: "AO1" },
-              { reasoning: "Positive and negative.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Positive and negative.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 2",
             commonErrors: ["Swapping the two counts."],
@@ -990,8 +1101,16 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Negative = lost functions.", marks: 1, markCode: "AO1" },
-              { reasoning: "Hallucinations/delusions are positive.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Negative = lost functions.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Hallucinations/delusions are positive.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(b)** Flat affect and social withdrawal",
             commonErrors: ["Reversing positive and negative."],
@@ -1020,8 +1139,16 @@ export const lesson61: Lesson = {
             ],
             steps: [
               { reasoning: "Two-week criterion.", marks: 1, markCode: "AO1" },
-              { reasoning: "Three triad components.", marks: 1, markCode: "AO1" },
-              { reasoning: "Positive and negative.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Three triad components.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Positive and negative.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 2 (b) 3 (c) 2",
             commonErrors: ["Mixing disorders."],
@@ -1051,8 +1178,16 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Three negative viewpoints.", marks: 1, markCode: "AO1" },
-              { reasoning: "Core of Beck's theory.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Three negative viewpoints.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Core of Beck's theory.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** self, the world and the future",
             commonErrors: ["Naming only one element."],
@@ -1082,7 +1217,11 @@ export const lesson61: Lesson = {
             steps: [
               { reasoning: "Two weeks.", marks: 1, markCode: "AO1" },
               { reasoning: "Self, world, future.", marks: 1, markCode: "AO1" },
-              { reasoning: "Serotonin and noradrenaline.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Serotonin and noradrenaline.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 2 (b) 3 (c) 2",
             commonErrors: ["Missing noradrenaline."],
@@ -1112,8 +1251,16 @@ export const lesson61: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Schizophrenia = excess dopamine.", marks: 1, markCode: "AO1" },
-              { reasoning: "Antipsychotics block dopamine.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Schizophrenia = excess dopamine.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Antipsychotics block dopamine.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** excess dopamine activity",
             commonErrors: ["Confusing with depression's serotonin link."],
@@ -1140,7 +1287,8 @@ export const lesson61: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Psychological: Beck's negative cognitive triad/distortions.",
+                reasoning:
+                  "Psychological: Beck's negative cognitive triad/distortions.",
                 marks: 1,
                 markCode: "AO1",
               },

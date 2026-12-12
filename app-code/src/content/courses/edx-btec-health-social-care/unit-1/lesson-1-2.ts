@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { processFigure, acctTable, compareTables } from "../figures.ts";
 
 export const lesson102: Lesson = {
   id: "edxbtechsc-u1-lesson-1-2",
@@ -40,10 +41,33 @@ export const lesson102: Lesson = {
           {
             heading: "How children think",
             body: "Jean Piaget proposed children actively construct knowledge through **assimilation** (fitting new info into existing schemas) and **accommodation** (changing schemas to fit new info). Development proceeds through four stages as children mature and gain experience.\n\nKey idea: children are not 'mini-adults' — their reasoning has qualitative differences at each stage. A 4-year-old who cannot conserve quantity genuinely cannot think that way yet; they are not being difficult.",
+            figure: acctTable(
+              ["Process", "Meaning", "Example"],
+              [
+                ["Assimilation", "Fit new info into existing schema", "Calling all four-legged animals 'doggy'"],
+                ["Accommodation", "Change schema to fit new info", "Learning 'cat' is not a dog and adjusting the schema"],
+              ],
+              {
+                caption:
+                  "Children actively construct knowledge through assimilation and accommodation.",
+              },
+            ),
           },
           {
             heading: "The four stages",
             body: "**Sensorimotor (0–2):** learns through senses and actions; develops object permanence (knowing things exist when hidden). **Pre-operational (2–7):** symbolic thought and language emerge, but thinking is egocentric and lacks conservation. **Concrete operational (7–11):** logical thinking about concrete objects — conservation, classification, reversibility. **Formal operational (11+):** abstract, hypothetical and scientific reasoning.\n\nLimitations: stage ages are approximate; not all children move through stages uniformly; cultural and educational factors matter.",
+            figure: processFigure(
+              [
+                { title: "Sensorimotor", subtitle: "0–2 years", icon: "brain" },
+                { title: "Pre-operational", subtitle: "2–7 years", icon: "book-open" },
+                { title: "Concrete operational", subtitle: "7–11 years", icon: "ruler" },
+                { title: "Formal operational", subtitle: "11+ years", icon: "zap" },
+              ],
+              {
+                layout: "row",
+                caption: "Piaget's four stages of cognitive development.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -63,6 +87,17 @@ export const lesson102: Lesson = {
             "A 5-year-old says two identical rows of counters have 'more' when one is spread out. Explain via Piaget.",
           solution:
             "The child is in the pre-operational stage — cannot conserve number; appearance (spread = more) overrides logic. By concrete operational stage (~7-8), the child would conserve correctly.",
+          figure: acctTable(
+            ["Feature", "Pre-operational (age 5)", "Concrete operational (age 8)"],
+            [
+              ["Conservation of number", "Fails — judges by appearance", "Succeeds — understands number is unchanged"],
+              ["Reasoning style", "Perceptual / appearance-based", "Logical about concrete objects"],
+            ],
+            {
+              title: "Conservation task",
+              caption: "Spreading out counters does not change how many there are.",
+            },
+          ),
         },
       },
       questions: [
@@ -287,10 +322,47 @@ export const lesson102: Lesson = {
           {
             heading: "Attachment theory",
             body: "John Bowlby proposed infants form an innate **attachment** to a primary caregiver — an emotional bond providing security that underpins exploration and emotional regulation. Ainsworth identified attachment styles through the 'Strange Situation': **secure** (caregiver as safe base), **insecure-avoidant**, **insecure-ambivalent** and later **disorganised**.\n\nThe **critical/sensitive period** concept suggests early attachments have lasting effects; however, later relationships and experiences can modify attachment patterns — attachment is not destiny.",
+            figure: acctTable(
+              ["Attachment style", "Caregiver behaviour", "Child's response"],
+              [
+                ["Secure", "Consistent, responsive care", "Explores confidently; uses caregiver as safe base"],
+                ["Insecure-avoidant", "Rejecting or distant care", "Avoids caregiver; seems independent"],
+                ["Insecure-ambivalent", "Inconsistent care", "Clingy, anxious, hard to comfort"],
+                ["Disorganised", "Frightening or abusive care", "Confused, contradictory behaviour"],
+              ],
+              {
+                caption:
+                  "Ainsworth's attachment styles from the 'Strange Situation' test.",
+              },
+            ),
           },
           {
             heading: "Vygotsky and social learning",
             body: "Lev Vygotsky emphasised learning as fundamentally social: the **zone of proximal development** is what a child can achieve with guidance that they cannot yet do alone — the role of the 'more knowledgeable other'. Scaffolding is the temporary support that is gradually removed.\n\nBandura's **social learning theory** adds that children learn by observing and imitating models — explaining how aggression, prosocial behaviour and gender roles are transmitted without direct instruction.",
+            figure: compareTables(
+              {
+                title: "Vygotsky — ZPD",
+                columns: ["Element", "Description"],
+                rows: [
+                  ["ZPD", "Gap between what a child can do alone and with guidance"],
+                  ["More knowledgeable other", "Parent, teacher or peer who scaffolds learning"],
+                  ["Scaffolding", "Temporary support, faded as skill grows"],
+                ],
+              },
+              {
+                title: "Bandura — Social learning",
+                columns: ["Element", "Description"],
+                rows: [
+                  ["Observation", "Watching a model's behaviour"],
+                  ["Imitation", "Copying the observed behaviour"],
+                  ["Reinforcement", "Consequences make imitation more or less likely"],
+                ],
+              },
+              {
+                caption:
+                  "Two social theories of learning: guided support vs observed imitation.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -314,6 +386,19 @@ export const lesson102: Lesson = {
             "A toddler clings to their key worker, then explores the room, returning periodically to check. Identify the attachment pattern.",
           solution:
             "Secure attachment — the worker acts as a safe base; the child explores confidently and uses the attachment figure for emotional regulation.",
+          figure: processFigure(
+            [
+              { title: "Cling", subtitle: "checks caregiver is near", icon: "check-circle" },
+              { title: "Explore", subtitle: "uses caregiver as safe base", icon: "globe" },
+              { title: "Return", subtitle: "periodic check-ins for reassurance", icon: "repeat" },
+            ],
+            {
+              layout: "cycle",
+              loop: true,
+              caption:
+                "Secure attachment: exploration and return to the safe base.",
+            },
+          ),
         },
       },
       questions: [
@@ -533,6 +618,89 @@ export const lesson102: Lesson = {
             commonErrors: [
               "Theories applied only to children.",
               "No link to the scenario.",
+            ],
+          },
+        },
+        {
+          id: "edxbtechsc-u1-l2-attachment-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A study measured 'exploration time' (minutes) for toddlers with three attachment styles in a nursery setting. Use the bar-chart data below to answer the questions.",
+          figure: acctTable(
+            ["Attachment style", "Mean exploration time (min)", "Mean check-ins per session"],
+            [
+              ["Secure", "18", "4"],
+              ["Insecure-avoidant", "22", "1"],
+              ["Insecure-ambivalent", "9", "7"],
+            ],
+            {
+              title: "Exploration data by attachment style",
+              caption:
+                "Toddlers observed for one nursery session; higher exploration with secure or avoidant styles.",
+            },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "State the mean exploration time for securely attached toddlers.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate the difference in exploration time between secure and insecure-ambivalent toddlers.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why insecure-ambivalent toddlers might explore less, using attachment theory.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Secure base and exploration",
+                statement:
+                  "A secure attachment figure enables confident exploration; inconsistent care produces anxiety that limits it.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Secure style exploration time read from table = 18 min.",
+                marks: 1,
+                markCode: "M",
+                part: "a",
+              },
+              {
+                reasoning: "Difference = 18 − 9 = 9 minutes.",
+                marks: 1,
+                markCode: "A",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Inconsistent caregiving → child unsure caregiver will respond → anxiety reduces exploration.",
+                marks: 1,
+                markCode: "M",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "High check-in count (7) supports anxious monitoring behaviour.",
+                marks: 1,
+                markCode: "R",
+                part: "c",
+              },
+            ],
+            finalAnswer:
+              "(a) 18 min (b) 9 min (c) insecure-ambivalent children explore less because inconsistent care makes them anxious and they check in more often",
+            commonErrors: [
+              "Reading the wrong row of the table.",
+              "Describing behaviour without linking to inconsistent caregiving.",
             ],
           },
         },

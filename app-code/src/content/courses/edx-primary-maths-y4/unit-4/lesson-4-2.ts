@@ -28,10 +28,121 @@ export const lesson42: Lesson = {
           {
             heading: "Angle types",
             body: "Angles are measured in degrees (°). An acute angle is less than 90° (sharp). A right angle is exactly 90° (square corner). An obtuse angle is between 90° and 180° (wide). A straight angle is 180° (a straight line). A reflex angle is more than 180°.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 17], y: [-1.4, 4.4] },
+              elements: [
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [3, 0],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [1.5, 2.2],
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [3, 0],
+                  to: [1.5, 2.2],
+                  label: "acute",
+                },
+                {
+                  t: "segment",
+                  from: [5, 0],
+                  to: [8, 0],
+                },
+                {
+                  t: "segment",
+                  from: [5, 0],
+                  to: [5, 3],
+                },
+                {
+                  t: "rightAngle",
+                  at: [5, 0],
+                  from: [8, 0],
+                  to: [5, 3],
+                },
+                {
+                  t: "label",
+                  at: [6.5, -0.55],
+                  text: "right 90°",
+                  anchor: "middle",
+                },
+                {
+                  t: "segment",
+                  from: [10, 0],
+                  to: [13, 0],
+                },
+                {
+                  t: "segment",
+                  from: [10, 0],
+                  to: [8.2, 1.6],
+                },
+                {
+                  t: "angle",
+                  at: [10, 0],
+                  from: [13, 0],
+                  to: [8.2, 1.6],
+                  label: "obtuse",
+                },
+                {
+                  t: "segment",
+                  from: [14, 0],
+                  to: [17, 0],
+                },
+                {
+                  t: "label",
+                  at: [15.5, -0.55],
+                  text: "straight 180°",
+                  anchor: "middle",
+                },
+              ],
+              caption: "Acute, right, obtuse and straight angles.",
+            },
           },
           {
             heading: "Angles in shapes",
             body: "Triangles have 3 angles that add to 180°. Squares and rectangles have 4 right angles (90° each). Pentagons have 5 angles; hexagons have 6. Angles around a point always add to 360°. Angles on a straight line add to 180°.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-2, 6], y: [-1.6, 3.4] },
+              elements: [
+                {
+                  t: "segment",
+                  from: [-1.5, 0],
+                  to: [5.5, 0],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [2, 2],
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [2, 2],
+                  to: [5.5, 0],
+                  radius: 0.9,
+                  label: "x°",
+                },
+                {
+                  t: "label",
+                  at: [0, -1.1],
+                  text: "60°",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [5.5, -1.1],
+                  text: "120°",
+                  anchor: "middle",
+                },
+              ],
+              caption: "Angles on a straight line add to 180°.",
+            },
           },
         ],
         keyFormulas: [
@@ -43,6 +154,36 @@ export const lesson42: Lesson = {
           problem:
             "Two angles on a line are 60° and 120°. Do they add to 180°?",
           solution: "60 + 120 = 180. Yes.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 7], y: [-1.4, 2.6] },
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [6, 0],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [4.5, 1.5],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [6, 0],
+                to: [4.5, 1.5],
+                radius: 0.9,
+                label: "120°",
+              },
+              {
+                t: "label",
+                at: [1.5, -0.9],
+                text: "60°",
+                anchor: "middle",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -158,6 +299,65 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong total."],
           },
         },
+        {
+          id: "edpm4-u4-an-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows two angles on a straight line. One angle is 110°. What is the other angle x?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 7], y: [-1.4, 2.4] },
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [6, 0],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [1.9, 1.6],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [6, 0],
+                to: [1.9, 1.6],
+                radius: 0.9,
+                label: "x°",
+              },
+              {
+                t: "label",
+                at: [0.9, 0.9],
+                text: "110°",
+                anchor: "middle",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 70, unit: "°" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Angles on a line",
+                statement: "180 − 110 = 70°.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Angles on a straight line sum to 180°.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "x = 180 − 110 = 70°.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "70°",
+            commonErrors: ["Answering 110 — angles aren't equal here."],
+          },
+        },
       ],
     },
     {
@@ -169,6 +369,77 @@ export const lesson42: Lesson = {
           {
             heading: "Classifying shapes",
             body: "Shapes are classified by sides, angles and symmetry. Quadrilaterals have 4 sides; triangles have 3. Special quadrilaterals: square (4 equal sides, 4 right angles), rectangle (opposite sides equal, 4 right angles), rhombus (4 equal sides), parallelogram (opposite sides parallel).",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.6, 15.6], y: [-1.2, 3.6] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [2, 0],
+                    [2, 2],
+                    [0, 2],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [1, -0.7],
+                  text: "square",
+                  anchor: "middle",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [3, 0],
+                    [6, 0],
+                    [6, 1.5],
+                    [3, 1.5],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "label",
+                  at: [4.5, -0.7],
+                  text: "rectangle",
+                  anchor: "middle",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [7.5, 0],
+                    [10, 0],
+                    [11, 1.5],
+                    [8.5, 1.5],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "label",
+                  at: [9.25, -0.7],
+                  text: "parallelogram",
+                  anchor: "middle",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [12, 0.8],
+                    [13.4, 0],
+                    [12, -0.8],
+                    [10.6, 0],
+                  ],
+                  fill: "url(#g-rose)",
+                },
+                {
+                  t: "label",
+                  at: [12, -1.5],
+                  text: "rhombus",
+                  anchor: "middle",
+                },
+              ],
+              caption: "Special quadrilaterals.",
+            },
           },
           {
             heading: "Symmetry",
@@ -179,6 +450,46 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "How many lines of symmetry does a square have?",
           solution: "4.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2.2, 2.2], y: [-2.2, 2.2] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [-1.5, -1.5],
+                  [1.5, -1.5],
+                  [1.5, 1.5],
+                  [-1.5, 1.5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "segment",
+                from: [-1.5, 0],
+                to: [1.5, 0],
+                dashed: true,
+              },
+              {
+                t: "segment",
+                from: [0, -1.5],
+                to: [0, 1.5],
+                dashed: true,
+              },
+              {
+                t: "segment",
+                from: [-1.5, -1.5],
+                to: [1.5, 1.5],
+                dashed: true,
+              },
+              {
+                t: "segment",
+                from: [-1.5, 1.5],
+                to: [1.5, -1.5],
+                dashed: true,
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -300,6 +611,51 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong shape."],
           },
         },
+        {
+          id: "edpm4-u4-sh-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "How many sides does the shape shown have?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2.4, 2.4], y: [-2.4, 2.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 1.8],
+                  [1.7, 0.6],
+                  [1.05, -1.5],
+                  [-1.05, -1.5],
+                  [-1.7, 0.6],
+                ],
+                fill: "url(#g-green)",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Sides", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Shapes",
+                statement: "5 sides = pentagon.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the sides of the polygon: 5.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Counting vertices twice."],
+          },
+        },
       ],
     },
     {
@@ -311,6 +667,36 @@ export const lesson42: Lesson = {
           {
             heading: "Perimeter and area",
             body: "Perimeter is the distance around a shape; area is the space inside. Rectangle: perimeter = 2(l + w), area = l × w. Square: perimeter = 4s, area = s². For irregular shapes, break into rectangles or add/subtract known shapes.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.8, 7.2], y: [-0.8, 4.8] },
+              grid: true,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [6, 0],
+                    [6, 3],
+                    [0, 3],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [3, -0.45],
+                  text: "l",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [-0.55, 1.5],
+                  text: "w",
+                  anchor: "middle",
+                },
+              ],
+              caption: "Perimeter goes around the edge; area fills the inside.",
+            },
           },
           {
             heading: "Units",
@@ -324,6 +710,34 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "Find the area of a rectangle 9 cm by 6 cm.",
           solution: "9 × 6 = 54 cm².",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.8, 10.2], y: [-0.8, 7.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [9, 0],
+                  [9, 6],
+                  [0, 6],
+                ],
+                fill: "url(#g-amber)",
+              },
+              {
+                t: "label",
+                at: [4.5, -0.45],
+                text: "9 cm",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [-0.55, 3],
+                text: "6 cm",
+                anchor: "middle",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -431,6 +845,63 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "116 m²",
             commonErrors: ["Wrong dimensions."],
+          },
+        },
+        {
+          id: "edpm4-u4-ms-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "What is the perimeter of the rectangle shown?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.8, 8.2], y: [-0.8, 5.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [7, 0],
+                  [7, 4],
+                  [0, 4],
+                ],
+                fill: "none",
+              },
+              {
+                t: "label",
+                at: [3.5, -0.45],
+                text: "7 cm",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [-0.55, 2],
+                text: "4 cm",
+                anchor: "middle",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Perimeter", answer: 22, unit: "cm" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Perimeter",
+                statement: "P = 2 × (7 + 4) = 22 cm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "7 + 4 = 11; 11 × 2 = 22.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 22 cm.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "22 cm",
+            commonErrors: ["Answering 28 — that's the area (7 × 4)."],
           },
         },
       ],

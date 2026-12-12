@@ -12,17 +12,37 @@ export const lesson32: Lesson = {
     "Criterion C: Speaking",
   ],
   vocabulary: [
-    { term: "Cohesion", definition: "The way sentences and paragraphs are connected through grammar and vocabulary." },
-    { term: "Connector", definition: "A word or phrase that links ideas, such as 'however', 'furthermore' or 'as a result'." },
-    { term: "Reference", definition: "Using pronouns or phrases to point back to earlier ideas, e.g. 'this', 'such', 'these findings'." },
-    { term: "Collocation", definition: "A natural word combination, e.g. 'conduct research', 'pose a question'." },
-    { term: "Register", definition: "The level of formality appropriate to the context." },
+    {
+      term: "Cohesion",
+      definition:
+        "The way sentences and paragraphs are connected through grammar and vocabulary.",
+    },
+    {
+      term: "Connector",
+      definition:
+        "A word or phrase that links ideas, such as 'however', 'furthermore' or 'as a result'.",
+    },
+    {
+      term: "Reference",
+      definition:
+        "Using pronouns or phrases to point back to earlier ideas, e.g. 'this', 'such', 'these findings'.",
+    },
+    {
+      term: "Collocation",
+      definition:
+        "A natural word combination, e.g. 'conduct research', 'pose a question'.",
+    },
+    {
+      term: "Register",
+      definition: "The level of formality appropriate to the context.",
+    },
   ],
   concepts: [
     {
       id: "mla5-u3-cohesion",
       title: "Cohesion and connectors",
-      skill: "Use connectors and reference devices to create logical flow in academic writing and speech.",
+      skill:
+        "Use connectors and reference devices to create logical flow in academic writing and speech.",
       lesson: {
         sections: [
           {
@@ -39,12 +59,21 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Connector types", statement: "Addition / contrast / cause / example / concession" },
-          { name: "Cohesion chain", statement: "Topic sentence -> evidence -> reference -> connector -> next idea" },
+          {
+            name: "Connector types",
+            statement: "Addition / contrast / cause / example / concession",
+          },
+          {
+            name: "Cohesion chain",
+            statement:
+              "Topic sentence -> evidence -> reference -> connector -> next idea",
+          },
         ],
         workedExample: {
-          problem: "Combine: 'The study was small. It showed a trend. More research is needed.'",
-          solution: "'Although the study was small, it suggested a trend; therefore, further research is needed.'",
+          problem:
+            "Combine: 'The study was small. It showed a trend. More research is needed.'",
+          solution:
+            "'Although the study was small, it suggested a trend; therefore, further research is needed.'",
         },
       },
       questions: [
@@ -65,10 +94,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Contrast connector", statement: "'However' signals opposition or qualification." },
+              {
+                kind: "definition",
+                name: "Contrast connector",
+                statement: "'However' signals opposition or qualification.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'however' marks contrast.", working: "contrast", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'however' marks contrast.",
+                working: "contrast",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** 'However'",
             commonErrors: ["Confusing addition and contrast connectors."],
@@ -89,14 +127,35 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cohesion identification", statement: "Connectors and reference link ideas across sentences." },
+              {
+                kind: "skill",
+                name: "Cohesion identification",
+                statement:
+                  "Connectors and reference link ideas across sentences.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'First' signals sequence/addition of aims.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'However' contrasts aim with implementation variation.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'These findings' refers back to inconsistent outcomes.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'First' signals sequence/addition of aims.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'However' contrasts aim with implementation variation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'These findings' refers back to inconsistent outcomes.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "'First' adds sequence; 'However' contrasts; 'These findings' references earlier results.",
+            finalAnswer:
+              "'First' adds sequence; 'However' contrasts; 'These findings' references earlier results.",
             commonErrors: ["Listing words without explaining linkage."],
             examinerNote: "Must explain function of each device.",
           },
@@ -115,16 +174,44 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cohesive rewriting", statement: "Connect ideas logically and remove irrelevant jumps." },
+              {
+                kind: "skill",
+                name: "Cohesive rewriting",
+                statement:
+                  "Connect ideas logically and remove irrelevant jumps.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — adds cause connector: small sample may explain limited results.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — links conclusion: therefore more research needed.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — removes or bridges irrelevant jump to phones.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — explanation identifies cohesion devices.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — adds cause connector: small sample may explain limited results.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — links conclusion: therefore more research needed.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — removes or bridges irrelevant jump to phones.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — explanation identifies cohesion devices.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Rewrite uses 'because', 'therefore' and removes irrelevant topic jump; cohesion improves logical flow.",
-            commonErrors: ["Adding connectors mechanically without logical relation."],
+            finalAnswer:
+              "Rewrite uses 'because', 'therefore' and removes irrelevant topic jump; cohesion improves logical flow.",
+            commonErrors: [
+              "Adding connectors mechanically without logical relation.",
+            ],
             examinerNote: "Connectors must match actual logic.",
           },
         },
@@ -140,26 +227,90 @@ export const lesson32: Lesson = {
           },
           stem: "Complete the tasks.",
           parts: [
-            { label: "a", prompt: "Rewrite the sentences cohesively.", marks: 3 },
-            { label: "b", prompt: "Identify two connectors you added.", marks: 2 },
-            { label: "c", prompt: "Explain how reference improves clarity.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Rewrite the sentences cohesively.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Identify two connectors you added.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how reference improves clarity.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Academic cohesion production", statement: "Logical connectors and clear reference." },
+              {
+                kind: "skill",
+                name: "Academic cohesion production",
+                statement: "Logical connectors and clear reference.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — rewrite uses connectors and reference appropriately.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — sentences are grammatically accurate.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — logical flow is clear.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — identifies two valid connectors.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — identifies the second connector accurately.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains reference to earlier ideas.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explains how reference prevents repetition and ambiguity.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — explanation links cohesion to clarity.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — rewrite uses connectors and reference appropriately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — sentences are grammatically accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — logical flow is clear.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — identifies two valid connectors.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — identifies the second connector accurately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains reference to earlier ideas.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explains how reference prevents repetition and ambiguity.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — explanation links cohesion to clarity.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) cohesive rewrite (b) connectors (c) reference explanation.",
+            finalAnswer:
+              "(a) cohesive rewrite (b) connectors (c) reference explanation.",
             commonErrors: ["Using connectors without matching meaning."],
             examinerNote: "Rewrite should read as academic prose.",
           },
@@ -181,10 +332,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Contrastive connector", statement: "'However' signals opposition between ideas." },
+              {
+                kind: "definition",
+                name: "Contrastive connector",
+                statement: "'However' signals opposition between ideas.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'however' marks contrast.", working: "contrast", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'however' marks contrast.",
+                working: "contrast",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** however",
             commonErrors: ["Choosing additive 'furthermore'."],
@@ -202,18 +362,33 @@ export const lesson32: Lesson = {
               { id: "a", text: "A long list of synonyms" },
               { id: "b", text: "A random topic change" },
               { id: "c", text: "A repeated heading" },
-              { id: "d", text: "The demonstrative 'this finding' referring back to earlier evidence" },
+              {
+                id: "d",
+                text: "The demonstrative 'this finding' referring back to earlier evidence",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Reference device", statement: "Pronouns and demonstratives link back to earlier ideas." },
+              {
+                kind: "definition",
+                name: "Reference device",
+                statement:
+                  "Pronouns and demonstratives link back to earlier ideas.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'this finding' refers back, creating cohesion.", working: "reference", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'this finding' refers back, creating cohesion.",
+                working: "reference",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** The demonstrative 'this finding' referring back to earlier evidence",
+            finalAnswer:
+              "**(d)** The demonstrative 'this finding' referring back to earlier evidence",
             commonErrors: ["Confusing repetition with reference."],
             examinerNote: "D1 for (b).",
           },
@@ -241,13 +416,26 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Connector logic", statement: "'For instance' introduces an example; the sentence gives data that does not exemplify the previous claim clearly." },
+              {
+                kind: "skill",
+                name: "Connector logic",
+                statement:
+                  "'For instance' introduces an example; the sentence gives data that does not exemplify the previous claim clearly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'For instance' should introduce a clear example of the preceding claim; '20% drop' is new data, not an instance.", working: "mismatch", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'For instance' should introduce a clear example of the preceding claim; '20% drop' is new data, not an instance.",
+                working: "mismatch",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** For instance",
-            commonErrors: ["Assuming any connector is fine if a sentence follows."],
+            commonErrors: [
+              "Assuming any connector is fine if a sentence follows.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -268,10 +456,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Connector counting", statement: "Count genuine logical connectors only." },
+              {
+                kind: "skill",
+                name: "Connector counting",
+                statement: "Count genuine logical connectors only.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'however', 'as a result', 'for example' = 3.", working: "3", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'however', 'as a result', 'for example' = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'the' or 'it' as connectors."],
@@ -286,12 +484,31 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Connector selection", statement: "Match connector to logical relationship." },
+              {
+                kind: "skill",
+                name: "Connector selection",
+                statement: "Match connector to logical relationship.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — first gap needs concessive 'although/while' for contrast.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — second gap needs causal 'therefore/as a result' for consequence.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — both connectors fit grammatically and logically.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — first gap needs concessive 'although/while' for contrast.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — second gap needs causal 'therefore/as a result' for consequence.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — both connectors fit grammatically and logically.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Although/While; Therefore/As a result",
             commonErrors: ["Using 'furthermore' for contrast."],
@@ -321,10 +538,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reference clarity", statement: "Vague 'this' forces the reader to guess the referent." },
+              {
+                kind: "skill",
+                name: "Reference clarity",
+                statement:
+                  "Vague 'this' forces the reader to guess the referent.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'This' could mean the analysis or the responses.", working: "vague reference", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'This' could mean the analysis or the responses.",
+                working: "vague reference",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** The referent of 'This' is vague",
             commonErrors: ["Missing the unclear reference."],
@@ -345,15 +573,41 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cohesion improvement", statement: "Connectors and clear reference link ideas logically." },
+              {
+                kind: "skill",
+                name: "Cohesion improvement",
+                statement:
+                  "Connectors and clear reference link ideas logically.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — adds logical connector such as 'because' or 'therefore'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — uses clear reference ('this', 'these findings') instead of vague repetition.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — maintains a single topic thread (sleep and learning).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — result reads as one cohesive paragraph.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — adds logical connector such as 'because' or 'therefore'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — uses clear reference ('this', 'these findings') instead of vague repetition.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — maintains a single topic thread (sleep and learning).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — result reads as one cohesive paragraph.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Example: 'Because sleep supports memory, students who sleep poorly may struggle; therefore, adequate rest should be prioritised.'",
+            finalAnswer:
+              "Example: 'Because sleep supports memory, students who sleep poorly may struggle; therefore, adequate rest should be prioritised.'",
             commonErrors: ["Just adding connectors without fixing reference."],
             examinerNote: "Must improve logical flow, not just add words.",
           },
@@ -378,11 +632,26 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cohesion devices", statement: "Pronouns/demonstratives = reference; repeated key terms = lexical cohesion." },
+              {
+                kind: "skill",
+                name: "Cohesion devices",
+                statement:
+                  "Pronouns/demonstratives = reference; repeated key terms = lexical cohesion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'It' and 'This' = 2 reference devices.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'policy', 'controversial', 'debate' repeated/varied = 3 lexical links.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'It' and 'This' = 2 reference devices.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'policy', 'controversial', 'debate' repeated/varied = 3 lexical links.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2 reference; 3 lexical.",
             commonErrors: ["Counting 'the' as reference."],
@@ -406,10 +675,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cohesion", statement: "Logical linking of ideas for flow." },
+              {
+                kind: "definition",
+                name: "Cohesion",
+                statement: "Logical linking of ideas for flow.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'linked logically' = 1 mechanism.", working: "1", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'linked logically' = 1 mechanism.",
+                working: "1",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "1",
             commonErrors: ["Counting 'ideas' as a way."],
@@ -424,21 +703,39 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Let us now talk about something else entirely." },
+              {
+                id: "a",
+                text: "Let us now talk about something else entirely.",
+              },
               { id: "b", text: "Homework is a topic." },
               { id: "c", text: "In conclusion, homework is great." },
-              { id: "d", text: "However, these benefits are not equally available to all students." },
+              {
+                id: "d",
+                text: "However, these benefits are not equally available to all students.",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Bridging sentences", statement: "A bridge links the end of one paragraph to the start of the next." },
+              {
+                kind: "skill",
+                name: "Bridging sentences",
+                statement:
+                  "A bridge links the end of one paragraph to the start of the next.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'However...not equally available' signals the equity shift.", working: "bridge", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'However...not equally available' signals the equity shift.",
+                working: "bridge",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** However, these benefits are not equally available to all students.",
+            finalAnswer:
+              "**(d)** However, these benefits are not equally available to all students.",
             commonErrors: ["Choosing abrupt topic change."],
             examinerNote: "D1 for (a).",
           },
@@ -456,26 +753,91 @@ export const lesson32: Lesson = {
           stem: "Read the weak paragraph and complete the tasks.",
           parts: [
             { label: "a", prompt: "Identify two cohesion problems.", marks: 2 },
-            { label: "b", prompt: "Add one connector that shows cause.", marks: 2 },
-            { label: "c", prompt: "Replace one vague reference with a clear one.", marks: 2 },
-            { label: "d", prompt: "Write the paragraph as one cohesive version (40-60 words).", marks: 2 },
+            {
+              label: "b",
+              prompt: "Add one connector that shows cause.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Replace one vague reference with a clear one.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write the paragraph as one cohesive version (40-60 words).",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cohesion revision", statement: "Connectors, clear reference and logical flow." },
+              {
+                kind: "skill",
+                name: "Cohesion revision",
+                statement: "Connectors, clear reference and logical flow.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — problem 1: choppy sentences without connectors.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — problem 2: 'it'/'they' references are vague.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — causal connector 'because/as a result' used correctly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — connector fits the logic.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — clear reference replaces vague one.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — new reference is unambiguous.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — paragraph flows logically as one unit.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — within word range and preserves meaning.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — problem 1: choppy sentences without connectors.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — problem 2: 'it'/'they' references are vague.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — causal connector 'because/as a result' used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — connector fits the logic.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — clear reference replaces vague one.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — new reference is unambiguous.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — paragraph flows logically as one unit.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — within word range and preserves meaning.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) choppy; vague refs (b) causal connector (c) clear reference (d) cohesive paragraph.",
+            finalAnswer:
+              "(a) choppy; vague refs (b) causal connector (c) clear reference (d) cohesive paragraph.",
             commonErrors: ["Only adding connectors without fixing reference."],
             examinerNote: "(d) must read as a single cohesive paragraph.",
           },
@@ -496,19 +858,34 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "It shortens the text artificially" },
               { id: "b", text: "It uses more difficult words" },
-              { id: "c", text: "It maintains cohesion while avoiding monotonous repetition" },
+              {
+                id: "c",
+                text: "It maintains cohesion while avoiding monotonous repetition",
+              },
               { id: "d", text: "It confuses the reader" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Lexical cohesion", statement: "Varied reference maintains clarity without repetition." },
+              {
+                kind: "skill",
+                name: "Lexical cohesion",
+                statement:
+                  "Varied reference maintains clarity without repetition.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — variation + clear reference keeps cohesion and readability.", working: "varied reference", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — variation + clear reference keeps cohesion and readability.",
+                working: "varied reference",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(c)** It maintains cohesion while avoiding monotonous repetition",
+            finalAnswer:
+              "**(c)** It maintains cohesion while avoiding monotonous repetition",
             commonErrors: ["Thinking repetition is always clearer."],
             examinerNote: "D1 for (b).",
           },
@@ -518,7 +895,8 @@ export const lesson32: Lesson = {
     {
       id: "mla5-u3-academic-vocabulary",
       title: "Academic vocabulary and collocations",
-      skill: "Use precise academic vocabulary and natural collocations to strengthen academic expression.",
+      skill:
+        "Use precise academic vocabulary and natural collocations to strengthen academic expression.",
       lesson: {
         sections: [
           {
@@ -535,12 +913,20 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Academic verbs", statement: "analyse / evaluate / demonstrate / indicate / suggest" },
-          { name: "Collocation examples", statement: "conduct research / pose a question / reach a conclusion / have an impact" },
+          {
+            name: "Academic verbs",
+            statement: "analyse / evaluate / demonstrate / indicate / suggest",
+          },
+          {
+            name: "Collocation examples",
+            statement:
+              "conduct research / pose a question / reach a conclusion / have an impact",
+          },
         ],
         workedExample: {
           problem: "Improve: 'The study made research about phones.'",
-          solution: "'The study conducted research on phone use.' (Better: 'The study investigated phone use.')",
+          solution:
+            "'The study conducted research on phone use.' (Better: 'The study investigated phone use.')",
         },
       },
       questions: [
@@ -561,10 +947,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Collocation", statement: "'Conduct research' is the natural academic pairing." },
+              {
+                kind: "convention",
+                name: "Collocation",
+                statement:
+                  "'Conduct research' is the natural academic pairing.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'conduct research' is correct collocation.", working: "collocation", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'conduct research' is correct collocation.",
+                working: "collocation",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** 'conduct research'",
             commonErrors: ["Literal translation or wrong verb choice."],
@@ -585,15 +982,38 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Academic word choice", statement: "Precise verbs and hedging improve academic quality." },
+              {
+                kind: "skill",
+                name: "Academic word choice",
+                statement:
+                  "Precise verbs and hedging improve academic quality.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'indicates' is more precise and cautious than 'says'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'may be associated' hedges the claim.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'excessive' and 'reduced attention' are more precise than 'bad'.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'indicates' is more precise and cautious than 'says'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'may be associated' hedges the claim.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'excessive' and 'reduced attention' are more precise than 'bad'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "B uses precise verbs, hedging and specific vocabulary rather than vague or absolute claims.",
-            commonErrors: ["Focusing only on longer words rather than precision."],
+            finalAnswer:
+              "B uses precise verbs, hedging and specific vocabulary rather than vague or absolute claims.",
+            commonErrors: [
+              "Focusing only on longer words rather than precision.",
+            ],
             examinerNote: "Must explain word choice function.",
           },
         },
@@ -611,17 +1031,45 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Academic rewriting", statement: "Use precise verbs, collocations and hedging." },
+              {
+                kind: "skill",
+                name: "Academic rewriting",
+                statement: "Use precise verbs, collocations and hedging.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — replaces 'did a big study' with 'conducted a study' or 'investigated'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — replaces 'very bad' with precise qualified claim.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — uses correct collocation and academic vocabulary.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — identifies improvements accurately.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — replaces 'did a big study' with 'conducted a study' or 'investigated'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — replaces 'very bad' with precise qualified claim.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — uses correct collocation and academic vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — identifies improvements accurately.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "'The teacher conducted a study on phone use and found that it may be associated with reduced attention.'",
-            commonErrors: ["Using impressive words incorrectly or without meaning."],
-            examinerNote: "Must improve accuracy and precision, not just vocabulary size.",
+            finalAnswer:
+              "'The teacher conducted a study on phone use and found that it may be associated with reduced attention.'",
+            commonErrors: [
+              "Using impressive words incorrectly or without meaning.",
+            ],
+            examinerNote:
+              "Must improve accuracy and precision, not just vocabulary size.",
           },
         },
         {
@@ -638,15 +1086,40 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Academic vocabulary production", statement: "Precise vocabulary, collocations and hedging." },
+              {
+                kind: "skill",
+                name: "Academic vocabulary production",
+                statement: "Precise vocabulary, collocations and hedging.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — uses at least four appropriate academic terms.", marks: 2, markCode: "D" },
-              { reasoning: "Criterion D: Writing — uses at least two correct collocations.", marks: 2, markCode: "D" },
-              { reasoning: "Criterion D: Writing — claims are hedged and precise.", marks: 2, markCode: "D" },
-              { reasoning: "Criterion D: Writing — paragraph is coherent and within range.", marks: 2, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — uses at least four appropriate academic terms.",
+                marks: 2,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — uses at least two correct collocations.",
+                marks: 2,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — claims are hedged and precise.",
+                marks: 2,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — paragraph is coherent and within range.",
+                marks: 2,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Academic paragraph with vocabulary, collocations, hedging and cohesion.",
+            finalAnswer:
+              "Academic paragraph with vocabulary, collocations, hedging and cohesion.",
             commonErrors: ["Forcing rare words without accurate meaning."],
             examinerNote: "Vocabulary should be used naturally and accurately.",
           },
@@ -668,10 +1141,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collocation", statement: "Natural word pairings such as 'conduct research'." },
+              {
+                kind: "definition",
+                name: "Collocation",
+                statement: "Natural word pairings such as 'conduct research'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'conduct research' is the standard collocation.", working: "conduct", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'conduct research' is the standard collocation.",
+                working: "conduct",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** conduct research",
             commonErrors: ["Using literal translations like 'make research'."],
@@ -695,10 +1178,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Verb strength", statement: "'Prove' claims certainty; 'suggest' claims possibility." },
+              {
+                kind: "definition",
+                name: "Verb strength",
+                statement:
+                  "'Prove' claims certainty; 'suggest' claims possibility.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'prove' is the stronger claim.", working: "prove", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'prove' is the stronger claim.",
+                working: "prove",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** prove",
             commonErrors: ["Thinking 'suggest' is weaker than it is."],
@@ -728,10 +1222,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Collocation accuracy", statement: "'Conduct research' is natural; 'make research' is not." },
+              {
+                kind: "skill",
+                name: "Collocation accuracy",
+                statement:
+                  "'Conduct research' is natural; 'make research' is not.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'made research' is unnatural; should be 'conducted research'.", working: "unnatural", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'made research' is unnatural; should be 'conducted research'.",
+                working: "unnatural",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** S2",
             commonErrors: ["Missing 'make research'."],
@@ -755,10 +1260,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Collocation recognition", statement: "Recognise standard academic pairings." },
+              {
+                kind: "skill",
+                name: "Collocation recognition",
+                statement: "Recognise standard academic pairings.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — count the five listed collocations.", working: "5", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — count the five listed collocations.",
+                working: "5",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "5",
             commonErrors: ["Counting 'academic' as a collocation."],
@@ -773,14 +1288,35 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Verb precision", statement: "Use precise academic verbs and natural collocations." },
+              {
+                kind: "skill",
+                name: "Verb precision",
+                statement:
+                  "Use precise academic verbs and natural collocations.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'made research' -> 'conducted research' or 'investigated'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'said' -> 'suggested' or 'indicated' (strength-appropriate).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — both revised sentences are natural and precise.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'made research' -> 'conducted research' or 'investigated'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'said' -> 'suggested' or 'indicated' (strength-appropriate).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — both revised sentences are natural and precise.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "'The study conducted research on phones.' 'The data suggested the effect was real.'",
+            finalAnswer:
+              "'The study conducted research on phones.' 'The data suggested the effect was real.'",
             commonErrors: ["Using 'proved' where evidence is correlational."],
             examinerNote: "Verb choice must match evidence strength.",
           },
@@ -808,10 +1344,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Verb strength matching", statement: "Correlational data support 'suggest', not 'prove'." },
+              {
+                kind: "skill",
+                name: "Verb strength matching",
+                statement: "Correlational data support 'suggest', not 'prove'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — association without causation = 'suggest'.", working: "suggest", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — association without causation = 'suggest'.",
+                working: "suggest",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** suggest",
             commonErrors: ["Using 'prove' for correlational data."],
@@ -832,15 +1378,41 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary precision", statement: "Natural collocations and precise, strength-matched verbs." },
+              {
+                kind: "skill",
+                name: "Vocabulary precision",
+                statement:
+                  "Natural collocations and precise, strength-matched verbs.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — problem 1: 'made research' unnatural collocation.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — problem 2: 'very important' is vague; 'super significant' is informal and overclaims.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — revision uses 'conducted research' and precise modifiers.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — revised sentences are natural and appropriately hedged.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — problem 1: 'made research' unnatural collocation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — problem 2: 'very important' is vague; 'super significant' is informal and overclaims.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — revision uses 'conducted research' and precise modifiers.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — revised sentences are natural and appropriately hedged.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "'The study conducted research on phone use. The results were statistically significant.'",
+            finalAnswer:
+              "'The study conducted research on phone use. The results were statistically significant.'",
             commonErrors: ["Only fixing the collocation, not the overclaim."],
             examinerNote: "Must fix collocation and intensity.",
           },
@@ -865,11 +1437,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Verb precision", statement: "Analysed, evaluated, demonstrated are precise; none are vague." },
+              {
+                kind: "skill",
+                name: "Verb precision",
+                statement:
+                  "Analysed, evaluated, demonstrated are precise; none are vague.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'analysed', 'evaluated', 'demonstrated' = 3 academic verbs.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — no vague verbs present = 0.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'analysed', 'evaluated', 'demonstrated' = 3 academic verbs.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — no vague verbs present = 0.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "3 academic; 0 vague.",
             commonErrors: ["Counting 'the' or 'data' as verbs."],
@@ -893,10 +1479,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collocation", statement: "Natural word pairings expected by native speakers." },
+              {
+                kind: "definition",
+                name: "Collocation",
+                statement: "Natural word pairings expected by native speakers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — elements: natural pairing + expected together = 2.", working: "2", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — elements: natural pairing + expected together = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'words' as an element."],
@@ -920,10 +1516,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Collocation accuracy", statement: "'Have an impact' is the standard collocation." },
+              {
+                kind: "skill",
+                name: "Collocation accuracy",
+                statement: "'Have an impact' is the standard collocation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'have an impact' is the natural pairing.", working: "have", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'have an impact' is the natural pairing.",
+                working: "have",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** have an impact",
             commonErrors: ["Choosing literal 'make an impact'."],
@@ -942,27 +1548,97 @@ export const lesson32: Lesson = {
           },
           stem: "Read the draft and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Identify three vocabulary problems.", marks: 3 },
-            { label: "b", prompt: "Replace 'was about' with a precise academic verb.", marks: 1 },
-            { label: "c", prompt: "Replace 'are really bad' with a precise, hedged claim.", marks: 2 },
-            { label: "d", prompt: "Rewrite 'kinda significant' appropriately.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify three vocabulary problems.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Replace 'was about' with a precise academic verb.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Replace 'are really bad' with a precise, hedged claim.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Rewrite 'kinda significant' appropriately.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary revision", statement: "Precise verbs, natural collocations and strength-matched claims." },
+              {
+                kind: "skill",
+                name: "Vocabulary revision",
+                statement:
+                  "Precise verbs, natural collocations and strength-matched claims.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — problem 1: 'was about' is vague.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — problem 2: 'really bad' is informal and absolute.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — problem 3: 'kinda significant' is slang and overclaims.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — 'was about' -> 'investigated' or 'examined'.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — hedged precise claim such as 'may be associated with reduced attention'.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — removes absolutes and slang.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — 'kinda significant' -> 'statistically significant' or 'moderately significant'.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — result is precise and appropriately qualified.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — problem 1: 'was about' is vague.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — problem 2: 'really bad' is informal and absolute.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — problem 3: 'kinda significant' is slang and overclaims.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — 'was about' -> 'investigated' or 'examined'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — hedged precise claim such as 'may be associated with reduced attention'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — removes absolutes and slang.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — 'kinda significant' -> 'statistically significant' or 'moderately significant'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — result is precise and appropriately qualified.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) vague; informal; slang (b) investigated (c) hedged claim (d) precise modifier.",
+            finalAnswer:
+              "(a) vague; informal; slang (b) investigated (c) hedged claim (d) precise modifier.",
             commonErrors: ["Only fixing grammar, not vocabulary."],
             examinerNote: "Each revision must preserve meaning.",
           },
@@ -982,7 +1658,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Because the second study is longer" },
-              { id: "b", text: "Because 'demonstrates' implies stronger evidence than 'indicates'" },
+              {
+                id: "b",
+                text: "Because 'demonstrates' implies stronger evidence than 'indicates'",
+              },
               { id: "c", text: "To use different words for variety" },
               { id: "d", text: "Because 'indicates' is more formal" },
             ],
@@ -990,12 +1669,23 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Verb strength matching", statement: "Verb choice should match evidence strength." },
+              {
+                kind: "skill",
+                name: "Verb strength matching",
+                statement: "Verb choice should match evidence strength.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'demonstrates' > 'indicates' in claimed certainty.", working: "strength match", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'demonstrates' > 'indicates' in claimed certainty.",
+                working: "strength match",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** Because 'demonstrates' implies stronger evidence than 'indicates'",
+            finalAnswer:
+              "**(b)** Because 'demonstrates' implies stronger evidence than 'indicates'",
             commonErrors: ["Thinking verb choice is just style."],
             examinerNote: "D1 for (b).",
           },

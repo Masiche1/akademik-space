@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "cie-ol-fl-unit-3",
   code: "3",
   title: "Drama Literature",
-  description: "Dramatic structure, staging, character types, dialogue, genres, extract analysis and essay writing.",
+  description:
+    "Dramatic structure, staging, character types, dialogue, genres, extract analysis and essay writing.",
   lessons: [lesson131, lesson132, lesson133],
 };

@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "m10-u2",
   code: "2",
   title: "Similarity and Right Triangles",
-  description: "Apply similarity criteria, the Pythagorean theorem and right-triangle trigonometry to solve problems.",
+  description:
+    "Apply similarity criteria, the Pythagorean theorem and right-triangle trigonometry to solve problems.",
   lessons: [lesson21, lesson22, lesson23],
 };

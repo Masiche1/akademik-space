@@ -352,7 +352,10 @@ export const lesson51: Lesson = {
               { id: "a", text: "The channel gradient becomes steeper" },
               { id: "b", text: "Discharge reaches its maximum possible value" },
               { id: "c", text: "Sediment particles become smaller" },
-              { id: "d", text: "Velocity falls below the threshold needed to carry the load" },
+              {
+                id: "d",
+                text: "Velocity falls below the threshold needed to carry the load",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -380,13 +383,19 @@ export const lesson51: Lesson = {
               {
                 kind: "principle",
                 name: "Helicoid flow",
-                statement: "Secondary currents redistribute velocity across the channel.",
+                statement:
+                  "Secondary currents redistribute velocity across the channel.",
               },
             ],
             steps: [
-              { reasoning: "Flow is fastest on the outside of the bend.", marks: 1, markCode: "M" },
               {
-                reasoning: "Velocity is slower on the inside, reducing transport capacity.",
+                reasoning: "Flow is fastest on the outside of the bend.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Velocity is slower on the inside, reducing transport capacity.",
                 marks: 1,
                 markCode: "M",
               },
@@ -418,19 +427,22 @@ export const lesson51: Lesson = {
               {
                 kind: "method",
                 name: "Sediment statistics",
-                statement: "Mean = sum / count; median is the middle ordered value.",
+                statement:
+                  "Mean = sum / count; median is the middle ordered value.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "(12 + 18 + 25 + 30 + 45) / 5 = 130 / 5 = 26 tonnes/day.",
+                reasoning:
+                  "(12 + 18 + 25 + 30 + 45) / 5 = 130 / 5 = 26 tonnes/day.",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "b",
-                reasoning: "Ordered values are 12, 18, 25, 30, 45; middle value = 25 tonnes/day.",
+                reasoning:
+                  "Ordered values are 12, 18, 25, 30, 45; middle value = 25 tonnes/day.",
                 marks: 1,
                 markCode: "M",
               },
@@ -488,23 +500,31 @@ export const lesson51: Lesson = {
               {
                 kind: "principle",
                 name: "Flood disturbance",
-                statement: "High discharge increases energy, erosion, transport and deposition.",
+                statement:
+                  "High discharge increases energy, erosion, transport and deposition.",
               },
             ],
             steps: [
-              { reasoning: "Floodwater raises discharge and velocity.", marks: 1, markCode: "M" },
               {
-                reasoning: "Greater energy erodes banks and bed, enlarging the channel.",
+                reasoning: "Floodwater raises discharge and velocity.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Load capacity rises, moving coarse and fine sediment downstream.",
+                reasoning:
+                  "Greater energy erodes banks and bed, enlarging the channel.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Load capacity rises, moving coarse and fine sediment downstream.",
                 marks: 1,
                 markCode: "A",
               },
               {
-                reasoning: "As flow recedes, sediment is deposited on floodplains and bars.",
+                reasoning:
+                  "As flow recedes, sediment is deposited on floodplains and bars.",
                 marks: 1,
                 markCode: "A",
               },
@@ -803,8 +823,14 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Sediment deposits where a river meets the sea" },
-              { id: "b", text: "A meander neck is cut off and the loop abandoned" },
+              {
+                id: "a",
+                text: "Sediment deposits where a river meets the sea",
+              },
+              {
+                id: "b",
+                text: "A meander neck is cut off and the loop abandoned",
+              },
               { id: "c", text: "A glacier retreats leaving a meltwater lake" },
               { id: "d", text: "A waterfall collapses into a plunge pool" },
             ],
@@ -911,7 +937,11 @@ export const lesson51: Lesson = {
             steps: [
               { reasoning: "Benefits.", marks: 1, markCode: "M" },
               { reasoning: "Limitations.", marks: 1, markCode: "M" },
-              { reasoning: "Effectiveness conditions.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Effectiveness conditions.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
@@ -1238,7 +1268,10 @@ export const lesson51: Lesson = {
               { id: "a", text: "Issuing flood warnings" },
               { id: "b", text: "Restoring wetlands" },
               { id: "c", text: "Building levees on the banks" },
-              { id: "d", text: "Straightening and deepening the river channel" },
+              {
+                id: "d",
+                text: "Straightening and deepening the river channel",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1316,8 +1349,16 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Dams: mechanism/effects.", marks: 1, markCode: "M" },
-              { reasoning: "Levees: mechanism/effects.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Dams: mechanism/effects.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Levees: mechanism/effects.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Comparison.", marks: 1, markCode: "M" },
               { reasoning: "Conclusion.", marks: 1, markCode: "A" },
             ],

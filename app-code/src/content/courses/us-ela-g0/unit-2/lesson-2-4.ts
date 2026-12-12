@@ -32,11 +32,17 @@ export const lesson24: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Story parts", statement: "Characters + setting + events (plot) + problem/solution." },
+          {
+            name: "Story parts",
+            statement:
+              "Characters + setting + events (plot) + problem/solution.",
+          },
         ],
         workedExample: {
-          problem: "Story: 'The bear lost his honey in the forest and found it by following the bees.' Name the parts.",
-          solution: "Character: bear; Setting: forest; Event: lost and found honey; Problem: lost honey; Solution: followed bees.",
+          problem:
+            "Story: 'The bear lost his honey in the forest and found it by following the bees.' Name the parts.",
+          solution:
+            "Character: bear; Setting: forest; Event: lost and found honey; Problem: lost honey; Solution: followed bees.",
         },
       },
       questions: [
@@ -46,47 +52,45 @@ export const lesson24: Lesson = {
           totalMarks: 1,
           stem: "The 'setting' of a story is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "who is in it"
-                    },
-                    {
-                              "id": "b",
-                              "text": "where and when it happens"
-                    },
-                    {
-                              "id": "c",
-                              "text": "what happens"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the ending only"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "who is in it",
+              },
+              {
+                id: "b",
+                text: "where and when it happens",
+              },
+              {
+                id: "c",
+                text: "what happens",
+              },
+              {
+                id: "d",
+                text: "the ending only",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Setting = where/when."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Setting = where/when.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**where and when**",
-          "commonErrors": [
-                    "Confuses with character."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Setting = where/when.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Setting = where/when.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**where and when**",
+            commonErrors: ["Confuses with character."],
+          },
         },
         {
           id: "ela0-u2-story-parts-q2",
@@ -94,47 +98,45 @@ export const lesson24: Lesson = {
           totalMarks: 1,
           stem: "The 'plot' of a story is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "the characters"
-                    },
-                    {
-                              "id": "b",
-                              "text": "what happens in the story"
-                    },
-                    {
-                              "id": "c",
-                              "text": "the setting"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the title"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "the characters",
+              },
+              {
+                id: "b",
+                text: "what happens in the story",
+              },
+              {
+                id: "c",
+                text: "the setting",
+              },
+              {
+                id: "d",
+                text: "the title",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Plot = what happens."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Plot = what happens.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**what happens**",
-          "commonErrors": [
-                    "Confuses with setting."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Plot = what happens.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Plot = what happens.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**what happens**",
+            commonErrors: ["Confuses with setting."],
+          },
         },
         {
           id: "ela0-u2-story-parts-q3",
@@ -142,34 +144,32 @@ export const lesson24: Lesson = {
           totalMarks: 2,
           stem: "Name the parts of a story you know: characters, setting, events, problem and solution.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Story parts",
-                              "statement": "Name all story parts."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Names characters, setting, events.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Names problem and solution.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Characters: pig; Setting: house; Events: built house; Problem: wolf; Solution: brick house.'**",
-          "commonErrors": [
-                    "Missing parts.",
-                    "Cannot identify."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Story parts",
+                statement: "Name all story parts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Names characters, setting, events.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Names problem and solution.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Characters: pig; Setting: house; Events: built house; Problem: wolf; Solution: brick house.'**",
+            commonErrors: ["Missing parts.", "Cannot identify."],
+          },
         },
         {
           id: "ela0-u2-story-parts-q4",
@@ -177,47 +177,45 @@ export const lesson24: Lesson = {
           totalMarks: 1,
           stem: "A 'problem' in a story is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "the ending"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a challenge the character faces"
-                    },
-                    {
-                              "id": "c",
-                              "text": "the setting"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a character"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "the ending",
+              },
+              {
+                id: "b",
+                text: "a challenge the character faces",
+              },
+              {
+                id: "c",
+                text: "the setting",
+              },
+              {
+                id: "d",
+                text: "a character",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Problem = a challenge."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Problem = a challenge.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**a challenge**",
-          "commonErrors": [
-                    "Confuses with solution."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Problem = a challenge.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Problem = a challenge.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**a challenge**",
+            commonErrors: ["Confuses with solution."],
+          },
         },
         {
           id: "ela0-u2-story-parts-q5",
@@ -225,178 +223,176 @@ export const lesson24: Lesson = {
           totalMarks: 2,
           stem: "Tell a story and name its characters, setting, and the problem it solves.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Story parts",
-                              "statement": "Story + parts."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Tells story.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Names characters, setting, problem.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Lost puppy found its way home; characters: puppy, owner; setting: neighborhood; problem: lost; solution: found.'**",
-          "commonErrors": [
-                    "No story.",
-                    "Missing parts."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Story parts",
+                statement: "Story + parts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Tells story.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Names characters, setting, problem.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Lost puppy found its way home; characters: puppy, owner; setting: neighborhood; problem: lost; solution: found.'**",
+            commonErrors: ["No story.", "Missing parts."],
+          },
         },
         {
           id: "ela0-u2-story-parts-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Character\" mean?",
+          stem: 'What does the word "Character" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Where and when it happens."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Who is in the story."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Something that happens."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What happens in the story."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Where and when it happens.",
+              },
+              {
+                id: "b",
+                text: "Who is in the story.",
+              },
+              {
+                id: "c",
+                text: "Something that happens.",
+              },
+              {
+                id: "d",
+                text: "What happens in the story.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Character\" means Who is in the story."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Character\" means Who is in the story.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Character** = Who is in the story.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Character" means Who is in the story.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Character" means Who is in the story.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Character** = Who is in the story.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela0-u2-story-parts-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Setting\" mean?",
+          stem: 'What does the word "Setting" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Something that happens."
-                    },
-                    {
-                              "id": "b",
-                              "text": "What happens in the story."
-                    },
-                    {
-                              "id": "c",
-                              "text": "The most important character."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Where and when it happens."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Something that happens.",
+              },
+              {
+                id: "b",
+                text: "What happens in the story.",
+              },
+              {
+                id: "c",
+                text: "The most important character.",
+              },
+              {
+                id: "d",
+                text: "Where and when it happens.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Setting\" means Where and when it happens."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Setting\" means Where and when it happens.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Setting** = Where and when it happens.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Setting" means Where and when it happens.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Setting" means Where and when it happens.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Setting** = Where and when it happens.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela0-u2-story-parts-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Event\" mean?",
+          stem: 'What does the word "Event" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "What happens in the story."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Something that happens."
-                    },
-                    {
-                              "id": "c",
-                              "text": "The most important character."
-                    },
-                    {
-                              "id": "d",
-                              "text": "A challenge in the story."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "What happens in the story.",
+              },
+              {
+                id: "b",
+                text: "Something that happens.",
+              },
+              {
+                id: "c",
+                text: "The most important character.",
+              },
+              {
+                id: "d",
+                text: "A challenge in the story.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Event\" means Something that happens."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Event\" means Something that happens.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Event** = Something that happens.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Event" means Something that happens.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Event" means Something that happens.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Event** = Something that happens.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

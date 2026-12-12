@@ -11,7 +11,8 @@ export const cieIgcseEnglish: Course = {
   title: "Cambridge IGCSE First Language English 0500",
   shortTitle: "IGCSE English",
   grade: "Cambridge IGCSE",
-  framework: "Cambridge International Examinations — First Language English 0500",
+  framework:
+    "Cambridge International Examinations — First Language English 0500",
   description:
     "Cambridge IGCSE First Language English 0500 covering reading comprehension, writers' craft analysis, narrative and descriptive writing, argument and discursive essays, transactional and non-fiction writing, grammar and exam technique.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6],

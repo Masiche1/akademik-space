@@ -11,7 +11,8 @@ export const cieOLevelICT: Course = {
   title: "Cambridge O Level ICT 7014",
   shortTitle: "O Level ICT",
   grade: "Cambridge O Level",
-  framework: "Cambridge International Examinations — Information and Communication Technology 7014",
+  framework:
+    "Cambridge International Examinations — Information and Communication Technology 7014",
   description:
     "Cambridge O Level ICT 7014 covering types and components of ICT systems, input and output devices, storage, networks, network security, the internet and the World Wide Web, software applications, data handling and the effects of using ICT.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6],

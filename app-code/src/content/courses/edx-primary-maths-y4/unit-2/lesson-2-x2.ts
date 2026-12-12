@@ -305,6 +305,51 @@ export const exam22: Lesson = {
             finalAnswer: "99",
           },
         },
+        {
+          id: "edpm4-u2-x2-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows equal groups of counters. How many counters are there altogether?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Group", "Counters"],
+                rows: [
+                  ["Group 1", "6"],
+                  ["Group 2", "6"],
+                  ["Group 3", "6"],
+                  ["Group 4", "6"],
+                  ["Group 5", "6"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 30 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multiplication",
+                statement: "5 groups of 6 → 5 × 6 = 30.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the groups: 6 + 6 + 6 + 6 + 6 = 30.",
+                working: "30",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 30.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "30",
+            commonErrors: ["Answering 11 — adding the group count to 6."],
+          },
+        },
       ],
     },
   ],

@@ -45,6 +45,25 @@ export const lesson43: Lesson = {
           {
             heading: "Multiples",
             body: "**Multiples** are what you get multiplying by whole numbers. Multiples of 4: 4, 8, 12, 16, 20... (the 4 times table). Multiples of 6: 6, 12, 18, 24... Common multiples of 4 and 6: 12, 24, 36... The smallest is the **lowest common multiple (LCM)**.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Multiples of 4 and 6",
+                  columns: ["Multiple of 4", "Multiple of 6", "Common?"],
+                  rows: [
+                    ["4", "6", ""],
+                    ["8", "12", "12"],
+                    ["12", "18", ""],
+                    ["16", "24", "24"],
+                    ["20", "30", ""],
+                    ["24", "36", ""],
+                  ],
+                },
+              ],
+              caption:
+                "12 and 24 appear in both lists — the smallest is the LCM.",
+            },
           },
         ],
         keyFormulas: [
@@ -57,6 +76,21 @@ export const lesson43: Lesson = {
         workedExample: {
           problem: "List all factors of 18.",
           solution: "Pairs: 1×18, 2×9, 3×6. Factors: 1, 2, 3, 6, 9, 18.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Factor pairs of 18",
+                columns: ["Pair", "Product"],
+                rows: [
+                  ["1 × 18", "18"],
+                  ["2 × 9", "18"],
+                  ["3 × 6", "18"],
+                ],
+              },
+            ],
+            caption: "Every factor pair multiplies to give 18.",
+          },
         },
       },
       questions: [
@@ -246,6 +280,55 @@ export const lesson43: Lesson = {
             commonErrors: ["Listing 6 twice as separate factors."],
           },
         },
+        {
+          id: "edpm4-u1-fm-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table lists all the factors of 20. How many factors does 20 have?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Factors of 20",
+                columns: ["Factor", "20 ÷ factor"],
+                rows: [
+                  ["1", "20"],
+                  ["2", "10"],
+                  ["4", "5"],
+                  ["5", "4"],
+                  ["10", "2"],
+                  ["20", "1"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number of factors", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Factor",
+                statement: "Count the rows: 1, 2, 4, 5, 10, 20 → 6 factors.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the factors in the table: 6.",
+                working: "6",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 6.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "6",
+            commonErrors: [
+              "Counting only 3 — counting factor pairs not factors.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -257,6 +340,25 @@ export const lesson43: Lesson = {
           {
             heading: "Prime numbers",
             body: "**Primes** have exactly two factors: 1 and themselves. 2, 3, 5, 7, 11, 13, 17, 19 are prime. 1 is NOT prime (only one factor). 4, 6, 8, 9, 10 are not prime (more than two factors). Test: try dividing by 2, 3, 5, 7...",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Prime or not?",
+                  columns: ["Number", "Number of factors", "Prime?"],
+                  rows: [
+                    ["2", "2", "Yes"],
+                    ["4", "3", "No"],
+                    ["5", "2", "Yes"],
+                    ["7", "2", "Yes"],
+                    ["9", "3", "No"],
+                    ["11", "2", "Yes"],
+                  ],
+                },
+              ],
+              caption:
+                "Exactly two factors means prime — 1 and the number itself.",
+            },
           },
           {
             heading: "Square and cube numbers",
@@ -272,6 +374,22 @@ export const lesson43: Lesson = {
           problem: "Is 29 a prime number?",
           solution:
             "Check divisibility: not even, digit sum 11 (not ÷3), doesn't end in 0/5, 29÷7≈4.1. Only factors 1 and 29 → prime.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Testing 29",
+                columns: ["Test", "Result"],
+                rows: [
+                  ["Even (÷ 2)?", "No — odd"],
+                  ["Digit sum ÷ 3?", "11 — not divisible"],
+                  ["Ends in 0 or 5?", "No"],
+                  ["÷ 7?", "4 remainder 1 — no"],
+                ],
+              },
+            ],
+            caption: "No small factor divides 29, so it is prime.",
+          },
         },
       },
       questions: [
@@ -457,6 +575,52 @@ export const lesson43: Lesson = {
             finalAnswer:
               "23 and 29; 23 prime (2 factors), 21 = 3×7 (composite)",
             commonErrors: ["Forgetting 29 or including 21."],
+          },
+        },
+        {
+          id: "edpm4-u1-pr-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows numbers between 20 and 30 and whether they divide by 2, 3 or 5. Which TWO numbers are prime?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number", "÷ 2?", "÷ 3?", "÷ 5?"],
+                rows: [
+                  ["21", "No", "Yes", "No"],
+                  ["23", "No", "No", "No"],
+                  ["25", "No", "No", "Yes"],
+                  ["27", "No", "Yes", "No"],
+                  ["29", "No", "No", "No"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Prime",
+                statement:
+                  "Prime numbers have no factors other than 1 and themselves — 23 and 29 pass all tests.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "21, 27 ÷ 3; 25 ÷ 5 — not prime.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "23 and 29 have no small factors → prime.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "23 and 29",
+            commonErrors: ["Including 25 — it ends in 5 so ÷ 5."],
           },
         },
       ],

@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "ech11-u3",
   code: "3",
   title: "Organic Chemistry",
-  description: "Study crude oil, fuels and cracking, alkanes and alkenes with isomers and naming, alcohols, carboxylic acids and esters, and addition and condensation polymers.",
+  description:
+    "Study crude oil, fuels and cracking, alkanes and alkenes with isomers and naming, alcohols, carboxylic acids and esters, and addition and condensation polymers.",
   lessons: [lesson31, lesson32, lesson33],
 };

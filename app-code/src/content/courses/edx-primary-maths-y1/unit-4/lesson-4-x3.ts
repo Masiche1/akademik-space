@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure } from "../figures.ts";
 
 export const exam43: Lesson = {
   id: "edpm1-u4-exam3",
@@ -342,6 +343,81 @@ export const exam43: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u4-x3-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line counts in 10s but one number is missing. What number is missing?",
+          figure: numberLineFigure({
+            from: 10,
+            to: 60,
+            step: 10,
+            labels: { 40: "?" },
+            caption: "10, 20, 30, ?, 50, 60",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 40 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "10 times table",
+                statement: "Counting in 10s: 30 + 10 = 40.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +10: 30, then 40, then 50.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "40",
+          },
+        },
+        {
+          id: "edpm1-u4-x3-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Look at the table. How many more children chose Red than Blue?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Colour", "Children"],
+                rows: [
+                  ["Red", "9"],
+                  ["Blue", "6"],
+                  ["Green", "4"],
+                ],
+              },
+            ],
+            caption: "Favourite colours in the class.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "More children for red", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Data interpretation",
+                statement: "9 - 6 = 3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Red = 9, Blue = 6; 9 - 6 = 3 more chose Red.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "3 more",
           },
         },
       ],

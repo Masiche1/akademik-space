@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  titrationCurveFigure,
+} from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "chemhl-u4-lesson-4-2",
@@ -48,14 +53,63 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Weak acid pH",
+            figure: acctTable(
+              ["Quantity", "Expression / value"],
+              [
+                ["Equilibrium", "$K_a = \\frac{x^2}{c - x}$, $x = [H^+]$"],
+                ["Check", "$K_a/c < 0.01$ → approximation valid"],
+                ["Approximation", "$[H^+] \\approx \\sqrt{K_a c}$"],
+                ["pH", "$pH = -\\log[H^+]$"],
+              ],
+              {
+                title: "Weak acid calculation chain",
+                caption:
+                  "Only the first dissociation matters for pH of a polyprotic acid.",
+              },
+            ),
             body: "For a weak acid HA with concentration $c$ and $K_a$: set up $K_a = \\frac{x^2}{c - x}$ where $x = [H^+]$. If $K_a \\ll c$ (typically $K_a/c < 0.01$), the approximation $[H^+] \\approx \\sqrt{K_a c}$ is valid. Otherwise solve the quadratic. The pH is $-\\log[H^+]$. For polyprotic acids only the first dissociation matters significantly for pH.",
           },
           {
             heading: "Weak base pH",
+            figure: acctTable(
+              ["Species", "Role", "Expression"],
+              [
+                ["B", "weak base", "$K_b = \\frac{[BH^+][OH^-]}{[B]}$"],
+                ["BH⁺", "conjugate acid", "product of hydrolysis"],
+                ["OH⁻", "from water", "$[OH^-] \\approx \\sqrt{K_b c}$"],
+              ],
+              {
+                title: "B + H₂O ⇌ BH⁺ + OH⁻",
+                caption:
+                  "$pOH = -\\log[OH^-]$ then $pH = 14 - pOH$; equivalently $K_a \\cdot K_b = 10^{-14}$.",
+              },
+            ),
             body: "For a weak base B with $K_b = \\frac{[BH^+][OH^-]}{[B]}$: $[OH^-] \\approx \\sqrt{K_b c}$, then $pOH = -\\log[OH^-]$ and $pH = 14 - pOH$. Alternatively use $K_a$ of the conjugate acid: $K_a \\cdot K_b = K_w = 1.0 \\times 10^{-14}$, so $pK_a + pK_b = 14$.",
           },
           {
             heading: "Salt solutions",
+            figure: compareTables(
+              {
+                title: "Strong acid + weak base → acidic",
+                columns: ["Salt", "Ions", "pH"],
+                rows: [
+                  ["NH₄Cl", "NH₄⁺ + Cl⁻", "acidic — NH₄⁺ hydrolyses"],
+                  ["NH₄NO₃", "NH₄⁺ + NO₃⁻", "acidic"],
+                ],
+              },
+              {
+                title: "Weak acid + strong base → basic",
+                columns: ["Salt", "Ions", "pH"],
+                rows: [
+                  ["NaOAc", "Na⁺ + OAc⁻", "basic — OAc⁻ hydrolyses"],
+                  ["Na₂CO₃", "2Na⁺ + CO₃²⁻", "basic"],
+                ],
+              },
+              {
+                caption:
+                  "The ion from the WEAK parent hydrolyses water; the ion from the strong parent does not.",
+              },
+            ),
             body: "The pH of a salt solution depends on the ions: salts of strong acid + strong base (NaCl) are neutral (pH 7); salts of weak acid + strong base (NaA) are basic (A$^-$ hydrolyses); salts of strong acid + weak base (BH$^+$Cl$^-$) are acidic (BH$^+$ hydrolyses); salts of weak acid + weak base depend on relative $K_a$ and $K_b$. This explains why NH$_4$Cl solution is acidic and NaOAc solution is basic.",
           },
         ],
@@ -78,6 +132,22 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "Calculate the pH of $0.050$ M NH$_3$ solution given $K_b = 1.8 \\times 10^{-5}$.",
+          figure: acctTable(
+            ["Step", "Value"],
+            [
+              ["$K_b$", "$1.8 \\times 10^{-5}$"],
+              ["$c$ / mol dm⁻³", "0.050"],
+              ["$[OH^-] \\approx \\sqrt{K_b c}$", "$9.5 \\times 10^{-4}$"],
+              ["$pOH$", "3.02"],
+              ["$pH = 14 - pOH$", "10.98"],
+            ],
+            {
+              title: "NH₃ pH calculation",
+              strongRows: [4],
+              caption:
+                "Check $K_b/c = 3.6 \\times 10^{-4} < 0.01$ — the square-root approximation is valid.",
+            },
+          ),
           solution:
             "$[OH^-] \\approx \\sqrt{K_b c} = \\sqrt{1.8 \\times 10^{-5} \\times 0.050} = \\sqrt{9.0 \\times 10^{-7}} = 9.5 \\times 10^{-4}$ M. $pOH = 3.02$, $pH = 14 - 3.02 = 10.98$.",
         },
@@ -436,6 +506,19 @@ export const lesson42: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "Calculate the pH of a $0.10$ M ethanoic acid solution ($K_a = 1.8 \\times 10^{-5}$).",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["$K_a$", "$1.8 \\times 10^{-5}$"],
+              ["$c$ / mol dm⁻³", "0.10"],
+              ["$K_a/c$", "$1.8 \\times 10^{-4} \\ll 0.01$ → approximate"],
+              ["$[H^+] \\approx \\sqrt{K_a c}$", "$1.34 \\times 10^{-3}$ mol dm⁻³"],
+            ],
+            {
+              title: "Weak acid pH data",
+              caption: "$pH = -\\log(1.34 \\times 10^{-3})$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "pH", answer: 2.87, tolerance: 0.02 }],
@@ -558,6 +641,20 @@ export const lesson42: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "Calculate the pH of a $0.20$ M HF solution ($K_a = 6.8 \\times 10^{-4}$).",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["$K_a$", "$6.8 \\times 10^{-4}$"],
+              ["$c$ / mol dm⁻³", "0.20"],
+              ["$K_a/c$", "$3.4 \\times 10^{-3} < 0.01$ → valid"],
+              ["$[H^+] \\approx \\sqrt{K_a c}$", "$\\sqrt{1.36 \\times 10^{-4}}$"],
+            ],
+            {
+              title: "HF — check the approximation first",
+              caption:
+                "HF is the strongest common weak acid; Ka is large enough that the check matters.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "pH", answer: 1.93, tolerance: 0.02 }],
@@ -643,6 +740,19 @@ export const lesson42: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "A weak acid HA has $K_a = 0.050$ and concentration $0.10$ mol dm$^{-3}$. Calculate the pH, showing why the approximation $[H^+] \\approx \\sqrt{K_a c}$ fails here.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["$K_a$", "0.050"],
+              ["$c$ / mol dm⁻³", "0.10"],
+              ["$K_a/c$", "0.50 ≫ 0.01 → solve quadratic"],
+              ["Equation", "$\\frac{x^2}{0.10-x} = 0.050$"],
+            ],
+            {
+              title: "HA — quadratic required",
+              caption: "$x^2 + 0.050x - 0.005 = 0$ → $x = 0.050$ mol dm⁻³.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -880,14 +990,51 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Four curve types",
+            figure: acctTable(
+              ["Titration", "Start pH", "Equivalence pH", "Shape"],
+              [
+                ["strong acid–strong base", "~1", "7", "symmetric S"],
+                ["weak acid–strong base", "~3", ">7", "buffer region, smaller jump"],
+                ["strong acid–weak base", "~13", "<7", "mirror of weak acid"],
+                ["weak acid–weak base", "mid", "~7 if comparable", "gentle throughout"],
+              ],
+              {
+                title: "The four acid–base titration curves",
+                caption:
+                  "Start pH and equivalence pH identify which combination is being titrated.",
+              },
+            ),
             body: "Strong acid–strong base: starts pH ~1, equivalence at pH 7, symmetric S-curve. Weak acid–strong base: starts pH ~3, buffer region before equivalence, equivalence pH > 7, half-equivalence at pH = pKa. Strong acid–weak base: starts pH ~13, equivalence pH < 7. Weak acid–weak base: equivalence pH depends on relative strengths — near 7 if comparable.",
           },
           {
             heading: "Reading the curve",
+            figure: titrationCurveFigure({
+              startPH: 1,
+              endPH: 13,
+              eqPH: 7,
+              eqV: 25,
+              maxV: 40,
+              xLabel: "volume of NaOH / cm³",
+              caption:
+                "Steepest point = equivalence; half the equivalence volume = half-equivalence (pH = pKa for weak acids).",
+            }),
             body: "The equivalence point is where the curve is steepest (maximum slope) — found by drawing tangent lines or locating the inflection. The volume at equivalence gives moles of acid/base. For weak acid titrations, the half-equivalence point (half the equivalence volume) gives pH = pKa directly. The buffer region is where pH changes slowly — maximum buffer capacity is at half-equivalence.",
           },
           {
             heading: "Choosing indicators",
+            figure: acctTable(
+              ["Indicator", "Transition range (pH)", "Best for"],
+              [
+                ["Methyl orange", "3.1 – 4.4", "strong acid–weak base (eq. pH < 7)"],
+                ["Methyl red", "4.4 – 6.2", "strong acid–strong base near-neutral"],
+                ["Phenolphthalein", "8.3 – 10.0", "weak acid–strong base (eq. pH > 7)"],
+              ],
+              {
+                title: "Indicator transition ranges",
+                caption:
+                  "Choose an indicator whose range falls inside the steep jump at the equivalence point.",
+              },
+            ),
             body: "An indicator should change colour within the steep part of the curve near the equivalence point. For strong acid–strong base (equivalence pH 7) either methyl orange or phenolphthalein works. For weak acid–strong base (equivalence pH >7) phenolphthalein is needed. For strong acid–weak base (equivalence pH <7) methyl orange or methyl red. The indicator's transition range should match the equivalence pH ±1.",
           },
         ],
@@ -911,6 +1058,16 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "In a titration of ethanoic acid with NaOH, the equivalence point occurs at 25.0 cm³ of NaOH and the pH there is 8.7. Estimate the pKa of ethanoic acid.",
+          figure: titrationCurveFigure({
+            startPH: 3,
+            endPH: 12,
+            eqPH: 8.7,
+            eqV: 25,
+            maxV: 35,
+            xLabel: "volume of NaOH / cm³",
+            caption:
+              "Weak acid–strong base curve: the half-equivalence point at 12.5 cm³ sits on the buffer region where pH = pKa.",
+          }),
           solution:
             "At half-equivalence (12.5 cm³ NaOH), pH = pKa. From a typical curve the pH at 12.5 cm³ is ~4.7, so pKa ≈ 4.7 — consistent with ethanoic acid's known pKa of 4.74.",
         },
@@ -1009,6 +1166,16 @@ export const lesson42: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "In a titration of a weak monoprotic acid with NaOH, the equivalence point is at 20.0 cm³ and pH 9.0. The pH at 10.0 cm³ is 4.8. Determine the pKa of the acid and justify your method.",
+          figure: titrationCurveFigure({
+            startPH: 3,
+            endPH: 12,
+            eqPH: 9.0,
+            eqV: 20,
+            maxV: 30,
+            xLabel: "volume of NaOH / cm³",
+            caption:
+              "10.0 cm³ is half the equivalence volume — the half-equivalence point where pH = pKa.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1486,6 +1653,16 @@ export const lesson42: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "Explain why the titration curve for a weak acid with a strong base has (a) a less steep equivalence jump and (b) a buffer region, compared with a strong acid–strong base titration.",
+          figure: titrationCurveFigure({
+            startPH: 3,
+            endPH: 12,
+            eqPH: 9,
+            eqV: 25,
+            maxV: 40,
+            xLabel: "volume of NaOH / cm³",
+            caption:
+              "The weak-acid curve (solid) has a buffer region and a smaller equivalence jump than a strong-acid curve ending at pH 7.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1725,6 +1902,102 @@ export const lesson42: Lesson = {
             finalAnswer: "**(c)** The half-equivalence point",
             commonErrors: [
               "Choosing the equivalence point — pH changes most rapidly there.",
+            ],
+          },
+        },
+        {
+          id: "chemhl-u4-tc-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "A weak monoprotic acid is titrated with NaOH and the pH is recorded after each addition. Study the figure, then answer the questions below.",
+          figure: acctTable(
+            ["Volume of NaOH / cm³", "pH"],
+            [
+              ["0.0", "3.00"],
+              ["7.5", "4.00"],
+              ["15.0", "4.60"],
+              ["22.5", "5.40"],
+              ["30.0", "9.20"],
+              ["37.5", "12.0"],
+            ],
+            {
+              title: "Titration data — weak acid vs NaOH",
+              caption:
+                "The steep jump is centred near 30.0 cm³ — the equivalence point.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "(a) volume at the equivalence point / cm³",
+                answer: 30,
+                tolerance: 0.1,
+                unit: "cm³",
+              },
+              {
+                label: "(b) volume at the half-equivalence point / cm³",
+                answer: 15,
+                tolerance: 0.1,
+                unit: "cm³",
+              },
+              {
+                label: "(c) $pH$ at the half-equivalence point",
+                answer: 4.6,
+                tolerance: 0.01,
+              },
+              {
+                label: "(d) $K_a$ of the acid",
+                answer: 0.0000251,
+                tolerance: 0.000003,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Half-equivalence",
+                statement:
+                  "At half the equivalence volume, pH = pKa for a weak acid–strong base titration.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) The pH jumps from 5.40 to 9.20 between 22.5 and 30.0 cm³ — the equivalence volume is $30.0$ cm³.",
+                working: "V_eq = 30.0",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(b) Half-equivalence is half the equivalence volume: $30.0/2 = 15.0$ cm³.",
+                working: "V_half = 15.0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) Reading the table at 15.0 cm³ gives pH $= 4.60$.",
+                working: "pH(15.0) = 4.60",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(d) pH = pKa = 4.60, so $K_a = 10^{-4.60} = 2.5 \\times 10^{-5}$.",
+                working: "Ka = 10^{-4.60} = 2.5 \\times 10^{-5}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $30.0$ cm³ (b) $15.0$ cm³ (c) pH $= 4.60$ (d) $K_a \\approx 2.5 \\times 10^{-5}$",
+            commonErrors: [
+              "Using the equivalence pH (9.20) as pKa — pKa comes from the half-equivalence point.",
+              "Reading 4.00 (at 7.5 cm³) instead of interpolating at 15.0 cm³.",
             ],
           },
         },

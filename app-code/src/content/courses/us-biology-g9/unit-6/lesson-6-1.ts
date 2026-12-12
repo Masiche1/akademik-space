@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  activeTransportFigure,
+  cellFigure,
+  compareTables,
+  osmosisFigure,
+  processFigure,
+} from "../figures.ts";
+import { graphFigure } from "../figures.ts";
 
 export const lesson61: Lesson = {
   id: "bio9-u6-lesson-6-1",
@@ -54,10 +63,46 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Two fundamental cell types",
+            figure: compareTables(
+              {
+                title: "Prokaryotic cell",
+                columns: ["Feature", "Prokaryote"],
+                rows: [
+                  ["Nucleus", "none — nucleoid region"],
+                  ["Organelles", "few / none membrane-bound"],
+                  ["DNA", "single circular chromosome"],
+                  ["Size", "~1–5 µm"],
+                  ["Examples", "bacteria, archaea"],
+                ],
+              },
+              {
+                title: "Eukaryotic cell",
+                columns: ["Feature", "Eukaryote"],
+                rows: [
+                  ["Nucleus", "membrane-bound"],
+                  ["Organelles", "mitochondria, ER, Golgi, lysosomes"],
+                  ["DNA", "linear chromosomes"],
+                  ["Size", "~10–100 µm"],
+                  ["Examples", "protists, fungi, plants, animals"],
+                ],
+              },
+              { caption: "Prokaryotic vs eukaryotic cells" },
+            ),
             body: "**Prokaryotic cells** (bacteria, archaea): no nucleus, DNA in a nucleoid region, few organelles, smaller and simpler. They have a cell wall, plasma membrane, ribosomes, and sometimes flagella or pili.\n\n**Eukaryotic cells** (protists, fungi, plants, animals): membrane-bound nucleus and organelles — mitochondria, endoplasmic reticulum, Golgi apparatus, lysosomes (in animals), chloroplasts (in plants). Larger and more complex.",
           },
           {
             heading: "Shared features",
+            figure: acctTable(
+              ["Feature", "Role", "Both cell types?"],
+              [
+                ["Plasma membrane", "Selective barrier", "yes"],
+                ["Cytoplasm", "Reaction medium", "yes"],
+                ["Ribosomes", "Protein synthesis", "yes"],
+                ["DNA", "Genetic information", "yes"],
+                ["Cell wall", "Support/protection", "most (not animal cells)"],
+              ],
+              { caption: "Features shared by prokaryotes and eukaryotes" },
+            ),
             body: "Both cell types share:\n- Plasma membrane (selective barrier)\n- Cytoplasm\n- Ribosomes (protein synthesis)\n- DNA carrying genetic information\n- Cell wall in most cases (not animal cells)",
           },
         ],
@@ -78,6 +123,15 @@ export const lesson61: Lesson = {
         workedExample: {
           problem:
             "A cell has no nucleus but contains ribosomes and a cell wall. What type of cell is it?",
+          figure: acctTable(
+            ["Observation", "Expected if prokaryote", "Expected if eukaryote"],
+            [
+              ["Nucleus", "absent (nucleoid)", "present"],
+              ["Ribosomes", "present (70S)", "present (80S)"],
+              ["Cell wall", "often present", "plants/fungi only"],
+            ],
+            { caption: "Using observations to classify a cell" },
+          ),
           solution: "Prokaryotic — no nucleus, DNA in nucleoid region.",
         },
       },
@@ -299,11 +353,33 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Energy and protein organelles",
+            figure: acctTable(
+              ["Organelle", "Key structure", "Function"],
+              [
+                ["Mitochondrion", "Double membrane; cristae", "Cellular respiration → ATP"],
+                ["Chloroplast", "Thylakoid stacks (grana)", "Photosynthesis → glucose"],
+                ["Ribosome", "RNA + protein", "Protein synthesis"],
+                ["Rough ER", "Membrane with ribosomes", "Folds and processes proteins"],
+                ["Smooth ER", "Membrane without ribosomes", "Makes lipids; detoxifies"],
+                ["Golgi apparatus", "Stack of flattened sacs", "Modifies, sorts, packages proteins"],
+              ],
+              { caption: "Energy and protein-processing organelles" },
+            ),
             body: "- **Mitochondria**: double membrane; inner membrane folded into cristae. Site of cellular respiration → ATP.\n- **Chloroplasts**: double membrane + thylakoid stacks (grana). Site of photosynthesis → glucose.\n- **Ribosomes**: protein synthesis; free in cytoplasm or bound to ER.\n- **Endoplasmic reticulum**: rough ER (with ribosomes) folds/processes proteins; smooth ER makes lipids and detoxifies.\n- **Golgi apparatus**: modifies, sorts and packages proteins into vesicles.",
           },
           {
             heading: "Storage, digestion and support",
-            body: "- **Lysosomes**: contain hydrolytic enzymes; digest waste and pathogens.\n- **Vacuoles**: large in plants; store water, ions, waste (turgor pressure).\n- **Peroxisomes**: break down fatty acids and detoxify.\n- **Cytoskeleton**: microtubules, microfilaments, intermediate filaments — maintains shape and enables transport/division.",
+            figure: acctTable(
+              ["Organelle", "Function", "Mainly in"],
+              [
+                ["Lysosome", "Hydrolytic enzymes digest waste and pathogens", "Animal cells"],
+                ["Vacuole", "Stores water, ions and waste; maintains turgor", "Plants (large central)"],
+                ["Peroxisome", "Breaks down fatty acids; detoxifies", "All eukaryotic cells"],
+                ["Cytoskeleton", "Microtubules, filaments, intermediate filaments", "Shape, transport, division"],
+              ],
+              { caption: "Storage, digestion and structural organelles" },
+            ),
+            body: "- **Lysosomes**:", contain hydrolytic enzymes; digest waste and pathogens.\n- **Vacuoles**: large in plants; store water, ions, waste (turgor pressure).\n- **Peroxisomes**: break down fatty acids and detoxify.\n- **Cytoskeleton**: microtubules, microfilaments, intermediate filaments — maintains shape and enables transport/division.",
           },
         ],
         keyFormulas: [
@@ -329,6 +405,19 @@ export const lesson61: Lesson = {
         workedExample: {
           problem:
             "A secreted protein is made on ribosomes. Trace its path through the cell.",
+          figure: processFigure(
+            [
+              { title: "Ribosomes", subtitle: "Protein synthesis", icon: "atom" },
+              { title: "Rough ER", subtitle: "Folding and processing", icon: "dna" },
+              { title: "Golgi apparatus", subtitle: "Modification and packaging", icon: "network" },
+              { title: "Vesicle", subtitle: "Transport to membrane", icon: "droplets" },
+              { title: "Plasma membrane", subtitle: "Secretion", icon: "check-circle" },
+            ],
+            {
+              layout: "row",
+              caption: "The endomembrane pathway of a secreted protein",
+            },
+          ),
           solution:
             "Ribosome → rough ER (folding) → Golgi (modification/packaging) → vesicle → plasma membrane → secretion.",
         },
@@ -535,10 +624,40 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Transport across membranes",
+            figure: compareTables(
+              {
+                title: "Passive transport",
+                columns: ["Process", "What moves", "Energy"],
+                rows: [
+                  ["Diffusion", "Solutes down gradient", "none"],
+                  ["Osmosis", "Water across membrane", "none"],
+                  ["Facilitated diffusion", "Solutes via channel/carrier", "none"],
+                ],
+              },
+              {
+                title: "Active transport",
+                columns: ["Process", "What moves", "Energy"],
+                rows: [
+                  ["Na⁺/K⁺ pump", "Na⁺ out, K⁺ in, against gradient", "ATP"],
+                  ["Endocytosis", "Bulk material into vesicle", "ATP"],
+                  ["Exocytosis", "Material out via vesicle", "ATP"],
+                ],
+              },
+              { caption: "Passive versus active transport across the plasma membrane" },
+            ),
             body: "The plasma membrane is a **phospholipid bilayer** with embedded proteins.\n\n**Passive transport** (no energy):\n- **Diffusion**: molecules move down concentration gradient.\n- **Osmosis**: water diffusion across membrane.\n- **Facilitated diffusion**: channel/carrier proteins assist.\n\n**Active transport** (requires ATP):\n- **Sodium-potassium pump**: moves Na⁺ out, K⁺ in against gradients.\n- **Endocytosis/exocytosis**: bulk transport via vesicles.",
           },
           {
             heading: "Cell communication",
+            figure: processFigure(
+              [
+                { title: "Signaling molecule", subtitle: "Hormone or neurotransmitter", icon: "zap" },
+                { title: "Receptor", subtitle: "Specific binding on cell surface", icon: "circle-dot" },
+                { title: "Signal transduction", subtitle: "Second messengers amplify signal", icon: "network" },
+                { title: "Cellular response", subtitle: "Enzyme activation or gene expression", icon: "check-circle" },
+              ],
+              { layout: "row", caption: "Signal transduction from ligand to response" },
+            ),
             body: "Cells communicate via **signaling molecules** (hormones, neurotransmitters) that bind to **receptors**. This triggers a **signal transduction** cascade inside the cell — often involving second messengers like cAMP or calcium ions — leading to a cellular response.",
           },
         ],
@@ -560,6 +679,9 @@ export const lesson61: Lesson = {
         workedExample: {
           problem:
             "A red blood cell is placed in distilled water. What happens?",
+          figure: osmosisFigure(
+            "Osmosis: water moves into the cell down its water-potential gradient",
+          ),
           solution:
             "Water enters by osmosis; cell swells and may burst (hemolysis) — hypotonic solution.",
         },
@@ -606,6 +728,9 @@ export const lesson61: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Explain what happens to an animal cell in a hypertonic solution.",
+          figure: osmosisFigure(
+            "Hypertonic solution: net water movement is out of the cell",
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -761,6 +886,107 @@ export const lesson61: Lesson = {
             finalAnswer:
               "(a) Hormone (b) Receptor activation (c) Intracellular cascade (d) Metabolic response (e) Too large to cross.",
             commonErrors: ["Saying all hormones enter cells."],
+          },
+        },
+        {
+          id: "bio9-u6-transport-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A red blood cell is placed in distilled water and its volume is measured every minute.",
+          figure: graphFigure({
+            x: [0, 6],
+            y: [0, 140],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 100],
+                  [1, 108],
+                  [2, 118],
+                  [3, 128],
+                  [4, 135],
+                  [5, 138],
+                  [6, 139],
+                ],
+                label: "cell volume (%)",
+              },
+            ],
+            points: [{ at: [0, 100], label: "start" }],
+            caption: "Red blood cell volume in distilled water over time",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt: "Describe the change in cell volume shown by the graph.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Name the type of solution the cell is placed in and explain why water enters the cell.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why the rate of volume increase slows down over time.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Osmosis",
+                statement:
+                  "Water moves by osmosis from a region of higher water potential (lower solute concentration) to lower water potential.",
+              },
+              {
+                kind: "definition",
+                name: "Hypotonic solution",
+                statement:
+                  "A solution with a lower solute concentration than the cell cytoplasm.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "The volume rises steadily from 100% to about 139% — the cell swells.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Distilled water is hypotonic — it has a lower solute concentration than the cytoplasm.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Water therefore enters the cell by osmosis down its water-potential gradient.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "As the cell swells the solute concentration inside falls, so the water-potential gradient across the membrane becomes smaller and net water entry slows.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer:
+              "(a) Volume increases — cell swells (b) Hypotonic solution; water enters by osmosis (c) The water-potential gradient decreases as the cell fills with water, slowing net entry.",
+            commonErrors: [
+              "Saying water is 'pumped' into the cell.",
+              "Claiming the cell bursts in the graph — the curve plateaus instead.",
+            ],
+            examinerNote:
+              "Allow 'dilute' for hypotonic. For (c) accept 'the gradient is reduced' with reference to solute concentration inside the cell.",
           },
         },
       ],

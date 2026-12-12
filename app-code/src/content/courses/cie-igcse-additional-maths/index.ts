@@ -15,9 +15,21 @@ export const cieIgcseAdditionalMaths: Course = {
   title: "Cambridge IGCSE Additional Mathematics 0606",
   shortTitle: "IGCSE Add Maths",
   grade: "Cambridge IGCSE",
-  framework: "Cambridge International Examinations — Additional Mathematics 0606",
+  framework:
+    "Cambridge International Examinations — Additional Mathematics 0606",
   description:
     "Cambridge IGCSE Additional Mathematics 0606: functions, quadratic functions, coordinate geometry of the circle, circular measure, trigonometry, series, permutations and combinations, vectors in two dimensions, calculus, factors of polynomials and simultaneous equations.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
   cie: { qualification: "igcse", subject: "additional-mathematics-0606" },
 };

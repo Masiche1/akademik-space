@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "langab-u4",
   code: "4",
   title: "Expanding Vocabulary and Structures",
-  description: "Grow everyday vocabulary in themes like food, travel, family and school, use simple sentence structures and describe people, places and things.",
+  description:
+    "Grow everyday vocabulary in themes like food, travel, family and school, use simple sentence structures and describe people, places and things.",
   lessons: [lesson41, lesson42, lesson43],
 };

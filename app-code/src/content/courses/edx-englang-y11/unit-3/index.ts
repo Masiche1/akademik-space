@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "el11-u3",
   code: "3",
   title: "Mastering Paper 2",
-  description: "Respond fully to unseen poetry and prose, craft sophisticated imaginative writing with perspective, time and symbol, and rehearse complete exam questions.",
+  description:
+    "Respond fully to unseen poetry and prose, craft sophisticated imaginative writing with perspective, time and symbol, and rehearse complete exam questions.",
   lessons: [lesson31, lesson32, lesson33],
 };

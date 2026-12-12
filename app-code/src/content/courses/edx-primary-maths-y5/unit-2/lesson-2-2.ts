@@ -40,6 +40,22 @@ export const lesson82: Lesson = {
           {
             heading: "Multiplying by 10, 100, 1000",
             body: "Multiply by 10 → digits shift one place left (decimal moves right): 4.56 × 10 = 45.6. ×100 → two places: 4.56 × 100 = 456. ×1000 → three places: 4.56 × 1000 = 4 560. Whole numbers too: 23 × 100 = 2 300.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Multiplying by powers of 10",
+                  columns: ["Number", "× 10", "× 100", "× 1000"],
+                  rows: [
+                    ["4.56", "45.6", "456", "4 560"],
+                    ["23", "230", "2 300", "23 000"],
+                    ["0.7", "7", "70", "700"],
+                  ],
+                },
+              ],
+              caption:
+                "Each multiplication by 10 shifts every digit one place left.",
+            },
           },
         ],
         keyFormulas: [
@@ -52,6 +68,21 @@ export const lesson82: Lesson = {
         workedExample: {
           problem: "Calculate 4.56 × 100.",
           solution: "Shift decimal two places right: 456.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Decimal shift",
+                columns: ["Step", "Number", "Decimal point moves"],
+                rows: [
+                  ["Start", "4.56", "after the 4"],
+                  ["× 10", "45.6", "1 place right"],
+                  ["× 100", "456", "2 places right"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -236,6 +267,56 @@ export const lesson82: Lesson = {
             commonErrors: ["Multiplying £1.25 × 100 as £1.2500 incorrectly."],
           },
         },
+        {
+          id: "edpm5-u2-dec-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows numbers multiplied by 10, 100 and 1000. One value is missing. What is it?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Powers of 10",
+                columns: ["Number", "× 10", "× 100", "× 1000"],
+                rows: [
+                  ["4.56", "45.6", "456", "4 560"],
+                  ["23", "230", "2 300", "23 000"],
+                  ["0.7", "7", "70", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing value", answer: 700, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "×1000",
+                statement:
+                  "0.7 × 1000 shifts the decimal three places right: 700.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Follow the pattern in the table: each step ×10 shifts one place.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "0.7 × 10 = 7, × 100 = 70, × 1000 = 700.",
+                working: "0.7 × 1000 = 700",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "700",
+            commonErrors: ["Answering 70 — stopping at ×100 instead of ×1000."],
+          },
+        },
       ],
     },
     {
@@ -248,6 +329,58 @@ export const lesson82: Lesson = {
           {
             heading: "What is a percentage?",
             body: "**%** means 'out of 100'. 50% = 50/100 = 1/2. 25% = 1/4. 10% = 1/10. 75% = 3/4. 100% = the whole amount. 1% = 1/100.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 11.5], y: [-1.5, 11.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [5, 0],
+                    [5, 10],
+                    [0, 10],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [10, 0],
+                    [10, 10],
+                    [0, 10],
+                  ],
+                  fill: "none",
+                },
+                ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({
+                  t: "segment" as const,
+                  from: [i, 0] as [number, number],
+                  to: [i, 10] as [number, number],
+                })),
+                ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({
+                  t: "segment" as const,
+                  from: [0, i] as [number, number],
+                  to: [10, i] as [number, number],
+                })),
+                {
+                  t: "label",
+                  at: [2.5, 5],
+                  text: "50 squares",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [5, -0.9],
+                  text: "100 squares = the whole = 100%",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "A percentage counts squares out of 100: 50 shaded = $50\\%$.",
+            },
           },
           {
             heading: "Finding percentages",
@@ -267,6 +400,21 @@ export const lesson82: Lesson = {
         workedExample: {
           problem: "What is 30% of 80?",
           solution: "10% of 80 = 8; 30% = 3 × 8 = 24.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Building up to 30%",
+                columns: ["Percentage", "Calculation", "Value"],
+                rows: [
+                  ["10% of 80", "$80 \\div 10$", "8"],
+                  ["20% of 80", "$8 \\times 2$", "16"],
+                  ["30% of 80", "$8 \\times 3$", "24"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -439,6 +587,90 @@ export const lesson82: Lesson = {
             finalAnswer: "£20 off; £60; 75%",
             commonErrors: [
               "For part (c): saying 25% — that's the discount not what you pay.",
+            ],
+          },
+        },
+        {
+          id: "edpm5-u2-pc-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The grid shows 100 equal squares with some shaded. What percentage of the grid is shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 11.5], y: [-1.5, 11.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [10, 0],
+                  [10, 3],
+                  [5, 3],
+                  [5, 4],
+                  [0, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [10, 0],
+                  [10, 10],
+                  [0, 10],
+                ],
+                fill: "none",
+              },
+              ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({
+                t: "segment" as const,
+                from: [i, 0] as [number, number],
+                to: [i, 10] as [number, number],
+              })),
+              ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({
+                t: "segment" as const,
+                from: [0, i] as [number, number],
+                to: [10, i] as [number, number],
+              })),
+              {
+                t: "label",
+                at: [5, -0.9],
+                text: "100 squares",
+                offset: [0, 0],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "30%" },
+              { id: "b", text: "35%" },
+              { id: "c", text: "45%" },
+              { id: "d", text: "65%" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Percentage as parts per hundred",
+                statement:
+                  "Count the shaded squares: 3 full rows (30) + 5 squares = 35.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The shaded region covers 3 complete rows of 10 plus 5 squares: 30 + 5 = 35 squares.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 35%",
+            commonErrors: [
+              "Counting only the full rows and missing the extra 5 squares (answering 30%).",
             ],
           },
         },

@@ -229,24 +229,32 @@ export const lesson323: Lesson = {
           totalMarks: 1,
           stem: "On a map with scale 1:25 000, 1 cm represents:",
           response: {
-            "type": "mcq",
-            "choices": [
-              { "id": "a", "text": "25 m" },
-              { "id": "b", "text": "25 km" },
-              { "id": "c", "text": "2.5 km" },
-              { "id": "d", "text": "250 m" }
+            type: "mcq",
+            choices: [
+              { id: "a", text: "25 m" },
+              { id: "b", text: "25 km" },
+              { id: "c", text: "2.5 km" },
+              { id: "d", text: "250 m" },
             ],
-            "correctChoiceId": "d"
+            correctChoiceId: "d",
           },
           markscheme: {
-            "principles": [
-              { "kind": "definition", "name": "Scale", "statement": "Map distance compared with ground distance." }
+            principles: [
+              {
+                kind: "definition",
+                name: "Scale",
+                statement: "Map distance compared with ground distance.",
+              },
             ],
-            "steps": [
-              { "reasoning": "1 cm x 25 000 = 25 000 cm = 250 m.", "marks": 1, "markCode": "M" }
+            steps: [
+              {
+                reasoning: "1 cm x 25 000 = 25 000 cm = 250 m.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            "finalAnswer": "250 m"
-          }
+            finalAnswer: "250 m",
+          },
         },
         {
           id: "cieigeo-u3-mp-q6",
@@ -254,37 +262,56 @@ export const lesson323: Lesson = {
           totalMarks: 1,
           stem: "On a 1:50 000 map, two points are 3 cm apart. Calculate the real distance.",
           response: {
-            "type": "numeric",
-            "parts": [
-              { "label": "a", "answer": 1.5, "unit": "km" }
-            ]
+            type: "numeric",
+            parts: [{ label: "a", answer: 1.5, unit: "km" }],
           },
           markscheme: {
-            "principles": [
-              { "kind": "formula", "name": "Scale distance", "statement": "Ground distance = map distance x scale." }
+            principles: [
+              {
+                kind: "formula",
+                name: "Scale distance",
+                statement: "Ground distance = map distance x scale.",
+              },
             ],
-            "steps": [
-              { "reasoning": "3 x 50 000 = 150 000 cm = 1.5 km.", "working": "3 \\times 50000 = 150000", "marks": 1, "markCode": "M" }
+            steps: [
+              {
+                reasoning: "3 x 50 000 = 150 000 cm = 1.5 km.",
+                working: "3 \\times 50000 = 150000",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            "finalAnswer": "1.5 km"
-          }
+            finalAnswer: "1.5 km",
+          },
         },
         {
           id: "cieigeo-u3-mp-q7",
           difficulty: "foundation",
           totalMarks: 2,
           stem: "What is the purpose of a map legend and a compass rose?",
-          response: { "type": "open" },
+          response: { type: "open" },
           markscheme: {
-            "principles": [
-              { "kind": "definition", "name": "Map elements", "statement": "Legend explains symbols; compass shows direction." }
+            principles: [
+              {
+                kind: "definition",
+                name: "Map elements",
+                statement: "Legend explains symbols; compass shows direction.",
+              },
             ],
-            "steps": [
-              { "reasoning": "The legend explains what map symbols represent.", "marks": 1, "markCode": "M" },
-              { "reasoning": "The compass rose shows north and other directions.", "marks": 1, "markCode": "M" }
+            steps: [
+              {
+                reasoning: "The legend explains what map symbols represent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The compass rose shows north and other directions.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            "finalAnswer": "Legend explains symbols; compass shows direction"
-          }
+            finalAnswer: "Legend explains symbols; compass shows direction",
+          },
         },
         {
           id: "cieigeo-u3-mp-q8",
@@ -292,24 +319,33 @@ export const lesson323: Lesson = {
           totalMarks: 1,
           stem: "Contour lines that are close together indicate:",
           response: {
-            "type": "mcq",
-            "choices": [
-              { "id": "a", "text": "Flat land" },
-              { "id": "b", "text": "A steep slope" },
-              { "id": "c", "text": "A river" },
-              { "id": "d", "text": "A road" }
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Flat land" },
+              { id: "b", text: "A steep slope" },
+              { id: "c", text: "A river" },
+              { id: "d", text: "A road" },
             ],
-            "correctChoiceId": "b"
+            correctChoiceId: "b",
           },
           markscheme: {
-            "principles": [
-              { "kind": "skill", "name": "Contour interpretation", "statement": "Spacing shows gradient." }
+            principles: [
+              {
+                kind: "skill",
+                name: "Contour interpretation",
+                statement: "Spacing shows gradient.",
+              },
             ],
-            "steps": [
-              { "reasoning": "Close contours mean height changes rapidly over a short distance.", "marks": 1, "markCode": "M" }
+            steps: [
+              {
+                reasoning:
+                  "Close contours mean height changes rapidly over a short distance.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            "finalAnswer": "Steep slope"
-          }
+            finalAnswer: "Steep slope",
+          },
         },
         {
           id: "cieigeo-u3-mp-q9",
@@ -317,40 +353,73 @@ export const lesson323: Lesson = {
           totalMarks: 2,
           stem: "Two points are 6 cm apart on a 1:25 000 map and 2 cm apart on a 1:100 000 map. (a) Calculate the ground distance on the first map. (b) Calculate the ground distance on the second map.",
           response: {
-            "type": "numeric",
-            "parts": [
-              { "label": "(a) First map distance (km)", "answer": 1.5, "unit": "km" },
-              { "label": "(b) Second map distance (km)", "answer": 2, "unit": "km" }
-            ]
+            type: "numeric",
+            parts: [
+              { label: "(a) First map distance (km)", answer: 1.5, unit: "km" },
+              { label: "(b) Second map distance (km)", answer: 2, unit: "km" },
+            ],
           },
           markscheme: {
-            "principles": [
-              { "kind": "formula", "name": "Scale", "statement": "Ground = map distance x denominator." }
+            principles: [
+              {
+                kind: "formula",
+                name: "Scale",
+                statement: "Ground = map distance x denominator.",
+              },
             ],
-            "steps": [
-              { "reasoning": "(a) 6 x 25 000 = 150 000 cm = 1.5 km.", "working": "6 \\times 25000 = 150000", "marks": 1, "markCode": "M" },
-              { "reasoning": "(b) 2 x 100 000 = 200 000 cm = 2 km.", "working": "2 \\times 100000 = 200000", "marks": 1, "markCode": "M" }
+            steps: [
+              {
+                reasoning: "(a) 6 x 25 000 = 150 000 cm = 1.5 km.",
+                working: "6 \\times 25000 = 150000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(b) 2 x 100 000 = 200 000 cm = 2 km.",
+                working: "2 \\times 100000 = 200000",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            "finalAnswer": "(a) 1.5 km (b) 2 km"
-          }
+            finalAnswer: "(a) 1.5 km (b) 2 km",
+          },
         },
         {
           id: "cieigeo-u3-mp-q10",
           difficulty: "core",
           totalMarks: 3,
           stem: "Explain the difference between a choropleth map and a proportional symbol map.",
-          response: { "type": "open" },
+          response: { type: "open" },
           markscheme: {
-            "principles": [
-              { "kind": "definition", "name": "Thematic maps", "statement": "Maps display data using shading or symbols." }
+            principles: [
+              {
+                kind: "definition",
+                name: "Thematic maps",
+                statement: "Maps display data using shading or symbols.",
+              },
             ],
-            "steps": [
-              { "reasoning": "A choropleth shades areas by data value, such as population density.", "marks": 1, "markCode": "M" },
-              { "reasoning": "A proportional symbol map sizes symbols, such as circles, by value.", "marks": 1, "markCode": "M" },
-              { "reasoning": "Choropleths suit regional data; symbols suit point or city data.", "marks": 1, "markCode": "A" }
+            steps: [
+              {
+                reasoning:
+                  "A choropleth shades areas by data value, such as population density.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A proportional symbol map sizes symbols, such as circles, by value.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Choropleths suit regional data; symbols suit point or city data.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            "finalAnswer": "Shading versus sized symbols"
-          }
+            finalAnswer: "Shading versus sized symbols",
+          },
         },
         {
           id: "cieigeo-u3-mp-q11",
@@ -358,43 +427,75 @@ export const lesson323: Lesson = {
           totalMarks: 1,
           stem: "A choropleth map is used to show:",
           response: {
-            "type": "mcq",
-            "choices": [
-              { "id": "a", "text": "Exact building heights" },
-              { "id": "b", "text": "Data values by shading regions" },
-              { "id": "c", "text": "Only roads and rivers" },
-              { "id": "d", "text": "Weather forecasts" }
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Exact building heights" },
+              { id: "b", text: "Data values by shading regions" },
+              { id: "c", text: "Only roads and rivers" },
+              { id: "d", text: "Weather forecasts" },
             ],
-            "correctChoiceId": "b"
+            correctChoiceId: "b",
           },
           markscheme: {
-            "principles": [
-              { "kind": "definition", "name": "Choropleth", "statement": "Areas shaded according to value." }
+            principles: [
+              {
+                kind: "definition",
+                name: "Choropleth",
+                statement: "Areas shaded according to value.",
+              },
             ],
-            "steps": [
-              { "reasoning": "Different shading represents different data values.", "marks": 1, "markCode": "M" }
+            steps: [
+              {
+                reasoning:
+                  "Different shading represents different data values.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            "finalAnswer": "Data values by shaded regions"
-          }
+            finalAnswer: "Data values by shaded regions",
+          },
         },
         {
           id: "cieigeo-u3-mp-q12",
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain how contour patterns can be used to identify a valley and a steep slope.",
-          response: { "type": "open" },
+          response: { type: "open" },
           markscheme: {
-            "principles": [
-              { "kind": "skill", "name": "Contour patterns", "statement": "Contour shape and spacing reveal relief." }
+            principles: [
+              {
+                kind: "skill",
+                name: "Contour patterns",
+                statement: "Contour shape and spacing reveal relief.",
+              },
             ],
-            "steps": [
-              { "reasoning": "Contours bending upstream around a river usually indicate a valley.", "marks": 1, "markCode": "M" },
-              { "reasoning": "A V-shaped contour pattern often marks a valley or gorge.", "marks": 1, "markCode": "M" },
-              { "reasoning": "Closely spaced contours indicate a steep slope.", "marks": 1, "markCode": "M" },
-              { "reasoning": "Contour spacing and direction together describe gradient and drainage.", "marks": 1, "markCode": "A" }
+            steps: [
+              {
+                reasoning:
+                  "Contours bending upstream around a river usually indicate a valley.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A V-shaped contour pattern often marks a valley or gorge.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Closely spaced contours indicate a steep slope.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Contour spacing and direction together describe gradient and drainage.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            "finalAnswer": "Contour bends show valleys; spacing shows steepness"
-          }
+            finalAnswer: "Contour bends show valleys; spacing shows steepness",
+          },
         },
         {
           id: "cieigeo-u3-mp-q13",
@@ -402,41 +503,80 @@ export const lesson323: Lesson = {
           totalMarks: 2,
           stem: "On a 1:50 000 map, a rectangular field measures 4 cm by 2 cm. (a) Calculate the ground length. (b) Calculate the ground width.",
           response: {
-            "type": "numeric",
-            "parts": [
-              { "label": "(a) Ground length (km)", "answer": 2, "unit": "km" },
-              { "label": "(b) Ground width (km)", "answer": 1, "unit": "km" }
-            ]
+            type: "numeric",
+            parts: [
+              { label: "(a) Ground length (km)", answer: 2, unit: "km" },
+              { label: "(b) Ground width (km)", answer: 1, unit: "km" },
+            ],
           },
           markscheme: {
-            "principles": [
-              { "kind": "formula", "name": "Scale", "statement": "Ground = map x denominator." }
+            principles: [
+              {
+                kind: "formula",
+                name: "Scale",
+                statement: "Ground = map x denominator.",
+              },
             ],
-            "steps": [
-              { "reasoning": "(a) 4 x 50 000 = 200 000 cm = 2 km.", "working": "4 \\times 50000 = 200000", "marks": 1, "markCode": "M" },
-              { "reasoning": "(b) 2 x 50 000 = 100 000 cm = 1 km.", "working": "2 \\times 50000 = 100000", "marks": 1, "markCode": "M" }
+            steps: [
+              {
+                reasoning: "(a) 4 x 50 000 = 200 000 cm = 2 km.",
+                working: "4 \\times 50000 = 200000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(b) 2 x 50 000 = 100 000 cm = 1 km.",
+                working: "2 \\times 50000 = 100000",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            "finalAnswer": "(a) 2 km (b) 1 km"
-          }
+            finalAnswer: "(a) 2 km (b) 1 km",
+          },
         },
         {
           id: "cieigeo-u3-mp-q14",
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Evaluate which thematic map is better for showing population distribution: a choropleth or proportional symbols.",
-          response: { "type": "open" },
+          response: { type: "open" },
           markscheme: {
-            "principles": [
-              { "kind": "comparison", "name": "Thematic maps", "statement": "Choose according to data type and purpose." }
+            principles: [
+              {
+                kind: "comparison",
+                name: "Thematic maps",
+                statement: "Choose according to data type and purpose.",
+              },
             ],
-            "steps": [
-              { "reasoning": "Choropleth suits population density across regions or districts.", "marks": 1, "markCode": "M" },
-              { "reasoning": "Proportional symbols suit total population of cities or points.", "marks": 1, "markCode": "M" },
-              { "reasoning": "Choropleths show areal patterns; symbols show discrete urban centres.", "marks": 1, "markCode": "M" },
-              { "reasoning": "Conclusion: use density choropleth for spread and symbols for city sizes.", "marks": 1, "markCode": "A" }
+            steps: [
+              {
+                reasoning:
+                  "Choropleth suits population density across regions or districts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Proportional symbols suit total population of cities or points.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Choropleths show areal patterns; symbols show discrete urban centres.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: use density choropleth for spread and symbols for city sizes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            "finalAnswer": "Use choropleth for density and symbols for city totals"
-          }
+            finalAnswer:
+              "Use choropleth for density and symbols for city totals",
+          },
         },
         {
           id: "cieigeo-u3-mp-q15",
@@ -444,47 +584,95 @@ export const lesson323: Lesson = {
           totalMarks: 1,
           stem: "Contour lines forming a V shape pointing upstream most likely indicate:",
           response: {
-            "type": "mcq",
-            "choices": [
-              { "id": "a", "text": "A plateau" },
-              { "id": "b", "text": "A hilltop" },
-              { "id": "c", "text": "A valley" },
-              { "id": "d", "text": "A road junction" }
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A plateau" },
+              { id: "b", text: "A hilltop" },
+              { id: "c", text: "A valley" },
+              { id: "d", text: "A road junction" },
             ],
-            "correctChoiceId": "c"
+            correctChoiceId: "c",
           },
           markscheme: {
-            "principles": [
-              { "kind": "skill", "name": "Contour patterns", "statement": "V-shaped contours indicate valleys." }
+            principles: [
+              {
+                kind: "skill",
+                name: "Contour patterns",
+                statement: "V-shaped contours indicate valleys.",
+              },
             ],
-            "steps": [
-              { "reasoning": "Contours bend around valleys and ridges in characteristic ways.", "marks": 1, "markCode": "M" }
+            steps: [
+              {
+                reasoning:
+                  "Contours bend around valleys and ridges in characteristic ways.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            "finalAnswer": "A valley"
-          }
+            finalAnswer: "A valley",
+          },
         },
         {
           id: "cieigeo-u3-mp-q16",
           difficulty: "core",
           totalMarks: 8,
           stem: "(a) Define topographic map, contour line, scale and thematic map. (b) Explain what close contours show. (c) Explain what a 1:25 000 scale means. (d) Calculate ground distance for 5 cm on a 1:50 000 map. (e) Explain a grid reference. (f) Describe a choropleth map. (g) Describe proportional symbols. (h) Interpret a map showing closely spaced contours along a river valley.",
-          response: { "type": "open" },
+          response: { type: "open" },
           markscheme: {
-            "principles": [
-              { "kind": "technique", "name": "Map skills", "statement": "Elements and interpretation." }
+            principles: [
+              {
+                kind: "technique",
+                name: "Map skills",
+                statement: "Elements and interpretation.",
+              },
             ],
-            "steps": [
-              { "reasoning": "(a) Topographic = relief; contour = equal height; scale = map:ground; thematic = data theme.", "marks": 1, "markCode": "M" },
-              { "reasoning": "(b) Close contours indicate steep slopes.", "marks": 1, "markCode": "M" },
-              { "reasoning": "(c) 1 cm = 25 000 cm = 250 m.", "marks": 1, "markCode": "M" },
-              { "reasoning": "(d) 5 x 50 000 = 250 000 cm = 2.5 km.", "marks": 1, "markCode": "M" },
-              { "reasoning": "(e) A code locating a point using eastings and northings.", "marks": 1, "markCode": "M" },
-              { "reasoning": "(f) Areas shaded by data value.", "marks": 1, "markCode": "M" },
-              { "reasoning": "(g) Symbols sized by data value.", "marks": 1, "markCode": "M" },
-              { "reasoning": "(h) Steep valley sides and a flatter valley floor/drainage pattern.", "marks": 1, "markCode": "A" }
+            steps: [
+              {
+                reasoning:
+                  "(a) Topographic = relief; contour = equal height; scale = map:ground; thematic = data theme.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(b) Close contours indicate steep slopes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(c) 1 cm = 25 000 cm = 250 m.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(d) 5 x 50 000 = 250 000 cm = 2.5 km.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(e) A code locating a point using eastings and northings.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(f) Areas shaded by data value.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(g) Symbols sized by data value.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(h) Steep valley sides and a flatter valley floor/drainage pattern.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            "finalAnswer": "Map interpretation skills."
-          }
+            finalAnswer: "Map interpretation skills.",
+          },
         },
       ],
     },

@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "aisl-u6",
   code: "6",
   title: "Calculus",
-  description: "Differentiate to find rates of change, tangents and normals, optimize quantities in context, and integrate to find areas, including the trapezoidal rule.",
+  description:
+    "Differentiate to find rates of change, tangents and normals, optimize quantities in context, and integrate to find areas, including the trapezoidal rule.",
   lessons: [lesson61, lesson62, lesson63],
 };

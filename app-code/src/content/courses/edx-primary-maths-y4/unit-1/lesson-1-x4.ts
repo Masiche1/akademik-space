@@ -309,6 +309,56 @@ export const exam14: Lesson = {
             finalAnswer: "28",
           },
         },
+        {
+          id: "edpm4-u1-x4-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows four numbers rounded to the nearest 100. Which number was rounded to give 700?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rounding to the nearest 100",
+                columns: ["Number", "Rounded"],
+                rows: [
+                  ["347", "300"],
+                  ["512", "500"],
+                  ["678", "700"],
+                  ["891", "900"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "347" },
+              { id: "b", text: "512" },
+              { id: "c", text: "678" },
+              { id: "d", text: "891" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Rounding",
+                statement: "678 → 700 because the tens digit 7 ≥ 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Find the row where Rounded = 700 — it is 678.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 678.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(c)** 678",
+            commonErrors: ["Choosing 891 — it rounds to 900 not 700."],
+          },
+        },
       ],
     },
   ],

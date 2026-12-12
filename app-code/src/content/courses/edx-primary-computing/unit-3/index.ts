@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Data and Information",
   description:
     "Y3-Y6: What data is, input and output, presenting data, sorting and searching, queries, sensors.",
-  lessons: [lesson31, lesson32, lesson33, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson31,
+    lesson32,
+    lesson33,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

@@ -8,6 +8,7 @@ export const unit3: Unit = {
   id: "olm-u3",
   code: "3",
   title: "Graphs and Coordinate Geometry",
-  description: "Linear and quadratic graphs, real-life graphs and coordinate geometry.",
+  description:
+    "Linear and quadratic graphs, real-life graphs and coordinate geometry.",
   lessons: [lesson31, lesson32, lesson33, lesson34],
 };

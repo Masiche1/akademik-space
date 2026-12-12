@@ -35,6 +35,23 @@ export const lesson83: Lesson = {
           {
             heading: "The formula triangle",
             body: "**Speed = distance ÷ time**; **Distance = speed × time**; **Time = distance ÷ speed**. A car travels 150 km in 2 hours → speed = 150 ÷ 2 = 75 km/h. Always match units.",
+            figure: {
+              kind: "graph",
+              x: [0, 3],
+              y: [0, 160],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [2, 150],
+                  ],
+                  label: "Car journey",
+                },
+              ],
+              caption:
+                "Distance against time: gradient = speed = 150 ÷ 2 = 75 km/h.",
+            },
           },
           {
             heading: "Conversions",
@@ -49,6 +66,22 @@ export const lesson83: Lesson = {
         workedExample: {
           problem: "A train travels 240 km in 3 hours. What is its speed?",
           solution: "240 ÷ 3 = 80 km/h.",
+          figure: {
+            kind: "graph",
+            x: [0, 4],
+            y: [0, 260],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [3, 240],
+                ],
+                label: "Train journey",
+              },
+            ],
+            caption: "240 km in 3 hours gives a steady speed of 80 km/h.",
+          },
         },
       },
       questions: [
@@ -229,6 +262,62 @@ export const lesson83: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm6-u3-sp-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows the distance a bus travels against time. What is the bus's speed?",
+          figure: {
+            kind: "graph",
+            x: [0, 4],
+            y: [0, 140],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [3, 120],
+                ],
+                label: "Bus journey",
+              },
+            ],
+            caption: "The bus travels at a steady speed for 3 hours.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Speed", answer: 40, tolerance: 0, unit: "km/h" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Speed from graph",
+                statement: "Speed = distance ÷ time = 120 ÷ 3 = 40 km/h.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read from the graph: 120 km in 3 hours.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Speed = 120 ÷ 3 = 40 km/h.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 40 km/h.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "40 km/h",
+            commonErrors: [
+              "Multiplying 120 × 3 instead of dividing distance by time.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -241,6 +330,20 @@ export const lesson83: Lesson = {
           {
             heading: "Unit rates",
             body: "Compare prices by cost per unit: £3.60 for 6 apples = £0.60 each; £5 for 10 = £0.50 each — second is better value. Find unit price first: total ÷ quantity.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Comparing apple deals",
+                  columns: ["Deal", "Total cost", "Quantity", "Unit price"],
+                  rows: [
+                    ["Deal A", "£3.60", "6", "£0.60"],
+                    ["Deal B", "£5.00", "10", "£0.50"],
+                  ],
+                },
+              ],
+              caption: "Lower unit price means better value.",
+            },
           },
           {
             heading: "Multi-step money",
@@ -255,6 +358,20 @@ export const lesson83: Lesson = {
           problem: "Which is better value: 500g for £1.20 or 750g for £1.80?",
           solution:
             "£1.20÷500 = £0.0024/g; £1.80÷750 = £0.0024/g — same value.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Comparing packs",
+                columns: ["Pack size", "Price", "Price per gram"],
+                rows: [
+                  ["500 g", "£1.20", "£0.0024"],
+                  ["750 g", "£1.80", "£0.0024"],
+                ],
+              },
+            ],
+            caption: "Both packs cost the same per gram.",
+          },
         },
       },
       questions: [
@@ -445,6 +562,69 @@ export const lesson83: Lesson = {
             finalAnswer: "£10.40; short by £0.40; £1.80/kg",
             commonErrors: [
               "For part (b): £10 is not enough — total exceeds it.",
+            ],
+          },
+        },
+        {
+          id: "edpm6-u3-mo-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows three deals on the same juice. Which deal is the best value?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Juice deals",
+                columns: ["Deal", "Volume", "Price", "Price per litre"],
+                rows: [
+                  ["A", "1 litre", "£1.50", "£1.50"],
+                  ["B", "2 litres", "£2.60", "£1.30"],
+                  ["C", "4 litres", "£6.00", "£1.50"],
+                ],
+              },
+            ],
+            caption: "Compare the price per litre column.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Deal A — 1 litre for £1.50" },
+              { id: "b", text: "Deal B — 2 litres for £2.60" },
+              { id: "c", text: "Deal C — 4 litres for £6.00" },
+              { id: "d", text: "All the same value" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Best buy",
+                statement: "£1.30 per litre is the lowest unit price.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Compare unit prices from the table: £1.50, £1.30, £1.50 per litre.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Deal B has the lowest price per litre, so it is best value.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Answer: Deal B.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Deal B — 2 litres for £2.60",
+            commonErrors: [
+              "Choosing the largest pack assuming bigger is always better value.",
             ],
           },
         },

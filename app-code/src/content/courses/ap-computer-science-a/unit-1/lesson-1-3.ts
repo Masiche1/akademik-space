@@ -8,11 +8,23 @@ export const lesson13: Lesson = {
   standards: ["CSA-2.5"],
   vocabulary: [
     { term: "Boolean", definition: "true/false value type." },
-    { term: "Comparison operator", definition: "==, !=, <, >, <=, >= — yields boolean." },
+    {
+      term: "Comparison operator",
+      definition: "==, !=, <, >, <=, >= — yields boolean.",
+    },
     { term: "Logical operator", definition: "&& (and), || (or), ! (not)." },
-    { term: "Short-circuit", definition: "&& and || may skip evaluating the right side." },
-    { term: "Truth table", definition: "All combinations of inputs and outputs." },
-    { term: "De Morgan's laws", definition: "!(a && b) = !a || !b; !(a || b) = !a && !b." },
+    {
+      term: "Short-circuit",
+      definition: "&& and || may skip evaluating the right side.",
+    },
+    {
+      term: "Truth table",
+      definition: "All combinations of inputs and outputs.",
+    },
+    {
+      term: "De Morgan's laws",
+      definition: "!(a && b) = !a || !b; !(a || b) = !a && !b.",
+    },
   ],
   concepts: [
     {
@@ -31,12 +43,19 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Truth table", statement: "$a \\mathbin{\\&\\&} b$: true only if both true" },
-          { name: "De Morgan", statement: "$!(a \\mathbin{\\&\\&} b) = !a \\mathbin{||} !b$" },
+          {
+            name: "Truth table",
+            statement: "$a \\mathbin{\\&\\&} b$: true only if both true",
+          },
+          {
+            name: "De Morgan",
+            statement: "$!(a \\mathbin{\\&\\&} b) = !a \\mathbin{||} !b$",
+          },
         ],
         workedExample: {
           problem: "Evaluate `!(2 < 3 || 4 == 5)`.",
-          solution: "Inside: `2 < 3` is true, `4 == 5` is false; `true || false` = true; `!true` = **false**.",
+          solution:
+            "Inside: `2 < 3` is true, `4 == 5` is false; `true || false` = true; `!true` = **false**.",
         },
       },
       questions: [
@@ -46,47 +65,46 @@ export const lesson13: Lesson = {
           totalMarks: 1,
           stem: "In Java, the equality comparison operator is ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "="
-                    },
-                    {
-                              "id": "b",
-                              "text": "=="
-                    },
-                    {
-                              "id": "c",
-                              "text": "equals"
-                    },
-                    {
-                              "id": "d",
-                              "text": "==="
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "=",
+              },
+              {
+                id: "b",
+                text: "==",
+              },
+              {
+                id: "c",
+                text: "equals",
+              },
+              {
+                id: "d",
+                text: "===",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "== vs =",
-                              "statement": "== compares; = assigns."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "`==` compares values for equality; `=` assigns — using `=` in a condition is a compile error.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "==",
-          "commonErrors": [
-                    "Using = for comparison."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "== vs =",
+                statement: "== compares; = assigns.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "`==` compares values for equality; `=` assigns — using `=` in a condition is a compile error.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "==",
+            commonErrors: ["Using = for comparison."],
+          },
         },
         {
           id: "apcsa-u1-boolean-ops-q2",
@@ -94,47 +112,46 @@ export const lesson13: Lesson = {
           totalMarks: 1,
           stem: "What is `!(2 < 3 || 4 == 5)`?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "true"
-                    },
-                    {
-                              "id": "b",
-                              "text": "false"
-                    },
-                    {
-                              "id": "c",
-                              "text": "Compilation error"
-                    },
-                    {
-                              "id": "d",
-                              "text": "0"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "true",
+              },
+              {
+                id: "b",
+                text: "false",
+              },
+              {
+                id: "c",
+                text: "Compilation error",
+              },
+              {
+                id: "d",
+                text: "0",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Evaluate inside-out",
-                              "statement": "Parentheses first, then !."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "$2<3$ true, $4==5$ false → `true || false` = true → `!true` = false.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "finalAnswer": "false",
-          "commonErrors": [
-                    "Forgetting the outer negation."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Evaluate inside-out",
+                statement: "Parentheses first, then !.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$2<3$ true, $4==5$ false → `true || false` = true → `!true` = false.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "false",
+            commonErrors: ["Forgetting the outer negation."],
+          },
         },
         {
           id: "apcsa-u1-boolean-ops-q3",
@@ -142,39 +159,38 @@ export const lesson13: Lesson = {
           totalMarks: 2,
           stem: "Evaluate `true && false || true`. Enter 1 for true, 0 for false.",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Value",
-                              "answer": 1
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Value",
+                answer: 1,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Precedence: && before ||",
-                              "statement": "Compute && first."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "`true && false` = false; `false || true` = true → 1.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Answer: 1.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "1",
-          "commonErrors": [
-                    "Evaluating left-to-right ignoring precedence."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Precedence: && before ||",
+                statement: "Compute && first.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "`true && false` = false; `false || true` = true → 1.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 1.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "1",
+            commonErrors: ["Evaluating left-to-right ignoring precedence."],
+          },
         },
         {
           id: "apcsa-u1-boolean-ops-q4",
@@ -182,43 +198,45 @@ export const lesson13: Lesson = {
           totalMarks: 3,
           stem: "Explain short-circuit evaluation and why `i < arr.length && arr[i] == 0` is safer than `arr[i] == 0 && i < arr.length`.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "concept",
-                              "name": "Short-circuit",
-                              "statement": "&& stops at first false."
-                    },
-                    {
-                              "kind": "skill",
-                              "name": "Defensive programming",
-                              "statement": "Guard before access."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "`&&` evaluates left-to-right and stops at the first false — the right side may never run; this is short-circuit evaluation.",
-                              "marks": 1,
-                              "markCode": "B"
-                    },
-                    {
-                              "reasoning": "In the safe version, `i < arr.length` is checked FIRST — if false, `arr[i]` never evaluates, avoiding `ArrayIndexOutOfBoundsException`; reversed, `arr[i]` runs first and may crash.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "AP principle: always put the bounds check before the array access in a compound condition.",
-                              "marks": 1,
-                              "markCode": "R"
-                    }
-          ],
-          "finalAnswer": "Check bounds first — && short-circuits to protect arr[i]",
-          "commonErrors": [
-                    "Putting array access before the bounds check."
-          ]
-},
+            principles: [
+              {
+                kind: "concept",
+                name: "Short-circuit",
+                statement: "&& stops at first false.",
+              },
+              {
+                kind: "skill",
+                name: "Defensive programming",
+                statement: "Guard before access.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "`&&` evaluates left-to-right and stops at the first false — the right side may never run; this is short-circuit evaluation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "In the safe version, `i < arr.length` is checked FIRST — if false, `arr[i]` never evaluates, avoiding `ArrayIndexOutOfBoundsException`; reversed, `arr[i]` runs first and may crash.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "AP principle: always put the bounds check before the array access in a compound condition.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer:
+              "Check bounds first — && short-circuits to protect arr[i]",
+            commonErrors: ["Putting array access before the bounds check."],
+          },
         },
       ],
     },

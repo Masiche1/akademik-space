@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "pyppe-u2",
   code: "2",
   title: "Healthy Living and Movement",
-  description: "Explore healthy habits, nutrition, sleep, physical activity, games, adventure challenges and safety.",
+  description:
+    "Explore healthy habits, nutrition, sleep, physical activity, games, adventure challenges and safety.",
   lessons: [lesson21, lesson22, lesson23],
 };

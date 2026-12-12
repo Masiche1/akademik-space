@@ -9,6 +9,7 @@ export const unit4: Unit = {
   id: "m4-u4",
   code: "4",
   title: "Division",
-  description: "Divide multi-digit numbers using area models and standard algorithm.",
+  description:
+    "Divide multi-digit numbers using area models and standard algorithm.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45],
 };

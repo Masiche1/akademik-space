@@ -197,7 +197,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "One instruction follows the previous one without branching or repeating.",
+                reasoning:
+                  "One instruction follows the previous one without branching or repeating.",
                 marks: 1,
                 markCode: "A",
               },
@@ -251,8 +252,14 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Sequence — the instructions simply run in order" },
-              { id: "b", text: "Decomposition — the problem is split into parts" },
+              {
+                id: "a",
+                text: "Sequence — the instructions simply run in order",
+              },
+              {
+                id: "b",
+                text: "Decomposition — the problem is split into parts",
+              },
               {
                 id: "c",
                 text: "Selection — the condition chooses which branch runs",
@@ -274,7 +281,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The IF condition selects one of two output branches.",
+                reasoning:
+                  "The IF condition selects one of two output branches.",
                 marks: 1,
                 markCode: "A",
               },
@@ -302,7 +310,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Counted loop",
-                statement: "FOR ... FROM start TO end runs once for each value.",
+                statement:
+                  "FOR ... FROM start TO end runs once for each value.",
               },
             ],
             steps: [
@@ -335,7 +344,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "n becomes 4, then 8; 8 < 8 is false, so output is 8.",
+                reasoning:
+                  "n becomes 4, then 8; 8 < 8 is false, so output is 8.",
                 marks: 1,
                 markCode: "A",
               },
@@ -368,7 +378,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The IF condition chooses between two output messages.",
+                reasoning:
+                  "The IF condition chooses between two output messages.",
                 marks: 1,
                 markCode: "A",
               },
@@ -393,8 +404,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Check score >= 80 first and print A if true.",
+                reasoning: "Check score >= 80 first and print A if true.",
                 marks: 1,
                 markCode: "M",
               },
@@ -481,7 +491,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The IF statement chooses a branch using mark >= 50.",
+                reasoning:
+                  "The IF statement chooses a branch using mark >= 50.",
                 marks: 1,
                 markCode: "A",
               },
@@ -526,7 +537,8 @@ export const lesson31: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "total = 0; FOR i FROM 1 TO 10 total = total + i; OUTPUT total",
+            finalAnswer:
+              "total = 0; FOR i FROM 1 TO 10 total = total + i; OUTPUT total",
           },
         },
         {
@@ -820,14 +832,12 @@ export const lesson31: Lesson = {
               {
                 kind: "technique",
                 name: "Variable trace",
-                statement:
-                  "Each assignment uses the latest stored value.",
+                statement: "Each assignment uses the latest stored value.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "score becomes 20 + 15 = 35, then 35 + 5 = 40.",
+                reasoning: "score becomes 20 + 15 = 35, then 35 + 5 = 40.",
                 marks: 1,
                 markCode: "A",
               },
@@ -865,7 +875,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A sibling count is a whole number, so integer is appropriate.",
+                reasoning:
+                  "A sibling count is a whole number, so integer is appropriate.",
                 marks: 1,
                 markCode: "A",
               },
@@ -898,7 +909,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A, B and C are single characters, not whole numbers or true/false.",
+                reasoning:
+                  "A, B and C are single characters, not whole numbers or true/false.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1088,7 +1100,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Membership is a true/false condition, so Boolean is appropriate.",
+                reasoning:
+                  "Membership is a true/false condition, so Boolean is appropriate.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1153,8 +1166,7 @@ export const lesson31: Lesson = {
               {
                 kind: "technique",
                 name: "Variable update",
-                statement:
-                  "Assignments replace a variable's stored value.",
+                statement: "Assignments replace a variable's stored value.",
               },
             ],
             steps: [
@@ -1182,7 +1194,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Strings always use less memory than Boolean values" },
+              {
+                id: "a",
+                text: "Strings always use less memory than Boolean values",
+              },
               { id: "b", text: "The program cannot ask the user for input" },
               {
                 id: "c",
@@ -1197,8 +1212,7 @@ export const lesson31: Lesson = {
               {
                 kind: "technique",
                 name: "Data typing",
-                statement:
-                  "Boolean values support direct true/false logic.",
+                statement: "Boolean values support direct true/false logic.",
               },
             ],
             steps: [
@@ -1209,8 +1223,7 @@ export const lesson31: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Boolean checks become indirect string comparisons",
+            finalAnswer: "Boolean checks become indirect string comparisons",
           },
         },
       ],

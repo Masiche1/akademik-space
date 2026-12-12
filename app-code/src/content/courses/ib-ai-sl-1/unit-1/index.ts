@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "aisl-u1",
   code: "1",
   title: "Number and Algebra",
-  description: "Work with standard form, bounds and percentage error; apply laws of exponents and logarithms; model situations with arithmetic and geometric sequences; and solve financial problems involving compound interest, depreciation, inflation, loans and annuities using technology.",
+  description:
+    "Work with standard form, bounds and percentage error; apply laws of exponents and logarithms; model situations with arithmetic and geometric sequences; and solve financial problems involving compound interest, depreciation, inflation, loans and annuities using technology.",
   lessons: [lesson11, lesson12, lesson13],
 };

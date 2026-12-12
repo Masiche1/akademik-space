@@ -37,6 +37,37 @@ export const lesson63: Lesson = {
           {
             heading: "Parts of a line graph",
             body: "**X-axis** (horizontal): usually time — days, months, hours. **Y-axis** (vertical): the measurement — temperature, distance, rainfall. Each point shows the value at that time; lines connect them to show the trend.",
+            figure: {
+              kind: "graph",
+              x: [0, 5],
+              y: [0, 20],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 10],
+                    [1, 12],
+                    [2, 14],
+                    [3, 16],
+                    [4, 18],
+                  ],
+                  label: "Temperature (°C)",
+                },
+              ],
+              points: [
+                {
+                  at: [0, 10],
+                  label: "9 am, 10°C",
+                  labelOffset: [0, -1.5],
+                },
+                {
+                  at: [4, 18],
+                  label: "1 pm, 18°C",
+                  labelOffset: [0, 1.2],
+                },
+              ],
+              caption: "X-axis shows time, Y-axis shows the measurement.",
+            },
           },
           {
             heading: "Interpreting trends",
@@ -55,6 +86,22 @@ export const lesson63: Lesson = {
           problem:
             "A line graph shows temperature rising from 10°C at 9am to 18°C at 1pm. What is the change?",
           solution: "18 − 10 = 8°C increase.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Temperature through the morning",
+                columns: ["Time", "Temperature"],
+                rows: [
+                  ["9 am", "10°C"],
+                  ["10 am", "12°C"],
+                  ["11 am", "14°C"],
+                  ["12 pm", "16°C"],
+                  ["1 pm", "18°C"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -237,6 +284,55 @@ export const lesson63: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm4-u3-lg-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows temperature rising steadily through the morning. What was the temperature at 11 am?",
+          figure: {
+            kind: "graph",
+            x: [0, 4],
+            y: [0, 20],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 10],
+                  [2, 14],
+                  [4, 18],
+                ],
+                label: "Temperature (°C)",
+              },
+            ],
+            points: [
+              { at: [0, 10], label: "9 am", labelOffset: [0, -1] },
+              { at: [4, 18], label: "1 pm", labelOffset: [0, 1] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Temperature", answer: 14, unit: "°C" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Reading a line graph",
+                statement: "11 am is halfway: 10 → 18 passes through 14.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "11 am sits between 9 am and 1 pm on the line.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 14°C.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "14°C",
+            commonErrors: ["Reading the y-axis value at the wrong x position."],
+          },
+        },
       ],
     },
     {
@@ -248,6 +344,21 @@ export const lesson63: Lesson = {
           {
             heading: "Choosing a chart",
             body: "**Bar charts** for comparing categories (favourite sports). **Pictograms** for simple counts with pictures. **Line graphs** for change over time (temperature). **Pie charts** show parts of a whole (introduced later). Match the chart to the data type.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Matching chart to data",
+                  columns: ["Chart", "Best for"],
+                  rows: [
+                    ["Bar chart", "Comparing categories"],
+                    ["Pictogram", "Simple counts with pictures"],
+                    ["Line graph", "Change over time"],
+                    ["Pie chart", "Parts of a whole"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Asking good questions",
@@ -262,6 +373,20 @@ export const lesson63: Lesson = {
           problem:
             "You want to show how temperature changed from 6am to 6pm. Which chart?",
           solution: "Line graph — it shows continuous change over time.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Question to chart",
+                columns: ["You want to show", "Use"],
+                rows: [
+                  ["Favourite fruits", "Bar chart"],
+                  ["Temperature 6am–6pm", "Line graph"],
+                  ["Pet survey counts", "Pictogram"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -447,6 +572,141 @@ export const lesson63: Lesson = {
             commonErrors: [
               "Using 8/30 unsimplified or dividing by wrong total.",
             ],
+          },
+        },
+        {
+          id: "edpm4-u3-da-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows how many goals each player scored. Who scored the most goals?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.6, 5.6], y: [-1.2, 11.4] },
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [5, 0],
+              },
+              {
+                t: "polygon",
+                points: [
+                  [0.3, 0],
+                  [1.0, 0],
+                  [1.0, 4],
+                  [0.3, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [1.5, 0],
+                  [2.2, 0],
+                  [2.2, 9],
+                  [1.5, 9],
+                ],
+                fill: "url(#g-amber)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [2.7, 0],
+                  [3.4, 0],
+                  [3.4, 6],
+                  [2.7, 6],
+                ],
+                fill: "url(#g-green)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [3.9, 0],
+                  [4.6, 0],
+                  [4.6, 3],
+                  [3.9, 3],
+                ],
+                fill: "url(#g-rose)",
+              },
+              {
+                t: "label",
+                at: [0.65, 4.4],
+                text: "4",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [1.85, 9.4],
+                text: "9",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [3.05, 6.4],
+                text: "6",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [4.25, 3.4],
+                text: "3",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [0.65, -0.7],
+                text: "A",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [1.85, -0.7],
+                text: "B",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [3.05, -0.7],
+                text: "C",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [4.25, -0.7],
+                text: "D",
+                anchor: "middle",
+              },
+            ],
+            caption: "Goals scored by players A, B, C and D.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Player A" },
+              { id: "b", text: "Player B" },
+              { id: "c", text: "Player C" },
+              { id: "d", text: "Player D" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Reading bar charts",
+                statement: "The tallest bar is B with 9 goals.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compare bar heights: 9 is tallest.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: Player B.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(b)** Player B",
+            commonErrors: ["Picking the first bar instead of the tallest."],
           },
         },
       ],

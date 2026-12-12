@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "m0-u2",
   code: "2",
   title: "Comparing Numbers and Groups",
-  description: "Compare two groups and numbers to say which has more, fewer or the same.",
+  description:
+    "Compare two groups and numbers to say which has more, fewer or the same.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson266: Lesson = {
   id: "cieibs-u2-lesson-2-6",
@@ -31,10 +32,48 @@ export const lesson266: Lesson = {
           {
             heading: "Causes of failure",
             body: "Internal: poor management, inadequate capital, bad products, cash flow problems. External: competition, economic downturn, changing consumer preferences, regulation changes. Most failures in first 5 years.",
+            figure: compareTables(
+              {
+                title: "Internal causes — controllable",
+                columns: ["Cause", "Example"],
+                rows: [
+                  ["Poor management", "Bad decisions, no plan"],
+                  ["Inadequate capital", "Underfunded from start"],
+                  ["Cash flow problems", "Can't pay bills on time"],
+                ],
+              },
+              {
+                title: "External causes — outside control",
+                columns: ["Cause", "Example"],
+                rows: [
+                  ["Competition", "Bigger rivals undercut"],
+                  ["Economic downturn", "Customers stop spending"],
+                  ["Changing tastes", "Product becomes unfashionable"],
+                ],
+              },
+              {
+                caption:
+                  "Internal causes can be fixed; external ones must be survived.",
+              },
+            ),
           },
           {
             heading: "Failure responses",
             body: "Liquidation: close and sell assets. Administration: protect while restructuring. Turnaround: cost cutting, new management, product changes. Prevention: planning, cash flow management, market research.",
+            figure: processFigure(
+              [
+                {
+                  title: "Warning signs",
+                  subtitle: "declining sales, cash gaps",
+                },
+                { title: "Diagnose", subtitle: "internal vs external cause" },
+                { title: "Act", subtitle: "turnaround or restructure" },
+                { title: "Outcome", subtitle: "survive or exit cleanly" },
+              ],
+              {
+                caption: "Failure is a process — early action can reverse it.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -47,6 +86,19 @@ export const lesson266: Lesson = {
             "A restaurant fails after 2 years. What are likely causes and what could have prevented it?",
           solution:
             "Causes: poor location, insufficient capital, competition, cash flow. Prevention: market research, better planning, adequate funding.",
+          figure: acctTable(
+            ["Symptom", "Likely cause", "Prevention"],
+            [
+              ["Empty tables", "Poor location", "Footfall research first"],
+              ["Can't pay suppliers", "Cash flow", "Cash flow forecast"],
+              [
+                "Can't compete on price",
+                "Competition",
+                "Differentiate or niche",
+              ],
+            ],
+            { title: "Restaurant failure — cause and cure" },
+          ),
         },
       },
       questions: [
@@ -679,6 +731,68 @@ export const lesson266: Lesson = {
               },
             ],
             finalAnswer: "Failure causes, responses and evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u2-fl-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A restaurant closes. Investigators find: the owner made poor menu decisions; a new rival opened nearby; the owner had no cash reserves; and a key supplier went bankrupt. Using the figure, classify each cause as internal or external and suggest one response for each type.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Cause", "Type", "Can the business control it?"],
+            [
+              ["Poor menu decisions", "Internal", "Yes — management choices"],
+              ["New rival opened", "External", "No — market competition"],
+              ["No cash reserves", "Internal", "Yes — financial planning"],
+              [
+                "Supplier went bankrupt",
+                "External",
+                "Partly — diversify suppliers",
+              ],
+            ],
+            { title: "Classifying failure causes" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Business failure causes",
+                statement:
+                  "Internal (controllable) vs external (uncontrollable).",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Internal: poor menu decisions and no cash reserves — both are management's own choices, fully controllable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "External: rival opening and supplier bankruptcy — market and supply-chain events beyond direct control.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Internal response: better market research before menu changes, and maintain a cash reserve / cash flow forecasts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "External response: monitor competitors and diversify suppliers so one bankruptcy cannot halt operations.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Internal: menu decisions, no reserves. External: rival, supplier bankruptcy — respond with planning, reserves, diversification.",
+            commonErrors: [
+              "Calling the rival 'internal' — competition is an external market force.",
+            ],
           },
         },
       ],

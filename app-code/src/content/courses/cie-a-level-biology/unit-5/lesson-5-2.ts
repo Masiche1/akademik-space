@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  cieAlbMitochondrionFigure,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson512: Lesson = {
   id: "cial-b-u5-lesson-5-2",
@@ -44,14 +50,56 @@ export const lesson512: Lesson = {
         sections: [
           {
             heading: "Overview",
+            figure: cieAlbMitochondrionFigure(),
             body: "Aerobic respiration: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ~36 ATP. Occurs in cytoplasm (glycolysis) and mitochondria (Krebs + ETC).",
           },
           {
             heading: "Glycolysis",
+            figure: processFigure(
+              [
+                {
+                  title: "Glucose",
+                  subtitle: "phosphorylated in cytoplasm",
+                  icon: "droplets",
+                },
+                {
+                  title: "2 × triose phosphate",
+                  subtitle: "split from 6-carbon sugar",
+                  icon: "repeat",
+                },
+                {
+                  title: "2 × pyruvate",
+                  subtitle: "net 2 ATP + 2 NADH",
+                  icon: "arrow-right",
+                },
+              ],
+              { layout: "row", caption: "Glycolysis — cytoplasm" },
+            ),
             body: "Glucose → 2 pyruvate in cytoplasm. Net gain: 2 ATP + 2 NADH. Doesn't require oxygen — first stage of both aerobic and anaerobic.",
           },
           {
             heading: "Mitochondrial stages",
+            figure: acctTable(
+              ["Stage", "Location", "Products / ATP yield"],
+              [
+                [
+                  "Link reaction",
+                  "Mitochondrial matrix",
+                  "Acetyl-CoA + CO₂ + NADH",
+                ],
+                [
+                  "Krebs cycle",
+                  "Mitochondrial matrix",
+                  "CO₂, NADH, FADH₂, ~1 ATP per turn",
+                ],
+                [
+                  "Electron transport chain",
+                  "Inner membrane (cristae)",
+                  "~30 ATP via oxidative phosphorylation",
+                ],
+              ],
+              { caption: "Stages of aerobic respiration in the mitochondrion" },
+            ),
             body: "Pyruvate → acetyl-CoA (CO₂ released). Krebs cycle: produces NADH, FADH₂, CO₂, small ATP. Electron transport chain: NADH/FADH₂ donate electrons → H⁺ gradient → ATP synthase → ~30 ATP. Oxygen is final electron acceptor.",
           },
         ],
@@ -62,6 +110,16 @@ export const lesson512: Lesson = {
           },
         ],
         workedExample: {
+          figure: acctTable(
+            ["Stage", "Approx. ATP per glucose"],
+            [
+              ["Glycolysis", "2 (net)"],
+              ["Krebs cycle", "2"],
+              ["Electron transport chain", "~32"],
+              ["Total", "~36"],
+            ],
+            { caption: "Where the ~36 ATP comes from" },
+          ),
           problem: "Where does most ATP come from in aerobic respiration?",
           solution:
             "Electron transport chain (~30 of 36 ATP) via oxidative phosphorylation.",
@@ -237,8 +295,14 @@ export const lesson512: Lesson = {
             choices: [
               { id: "a", text: "$6CO_2+6H_2O\\rightarrow C_6H_{12}O_6+6O_2$" },
               { id: "b", text: "$C_6H_{12}O_6\\rightarrow2C_3H_6O_3+2ATP$" },
-              { id: "c", text: "$C_6H_{12}O_6\\rightarrow2C_2H_5OH+2CO_2+2ATP$" },
-              { id: "d", text: "$C_6H_{12}O_6+6O_2\\rightarrow6CO_2+6H_2O+ATP$" },
+              {
+                id: "c",
+                text: "$C_6H_{12}O_6\\rightarrow2C_2H_5OH+2CO_2+2ATP$",
+              },
+              {
+                id: "d",
+                text: "$C_6H_{12}O_6+6O_2\\rightarrow6CO_2+6H_2O+ATP$",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -247,13 +311,20 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Aerobic respiration",
-                statement: "Glucose is fully oxidised using oxygen to carbon dioxide, water and ATP.",
+                statement:
+                  "Glucose is fully oxidised using oxygen to carbon dioxide, water and ATP.",
               },
             ],
             steps: [
-              { reasoning: "Aerobic respiration consumes oxygen and produces $CO_2$, water and ATP.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Aerobic respiration consumes oxygen and produces $CO_2$, water and ATP.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** $C_6H_{12}O_6+6O_2\\rightarrow6CO_2+6H_2O+ATP$",
+            finalAnswer:
+              "**(d)** $C_6H_{12}O_6+6O_2\\rightarrow6CO_2+6H_2O+ATP$",
             commonErrors: ["Confusing respiration with photosynthesis."],
           },
         },
@@ -277,11 +348,16 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Krebs cycle",
-                statement: "The Krebs cycle occurs in the mitochondrial matrix.",
+                statement:
+                  "The Krebs cycle occurs in the mitochondrial matrix.",
               },
             ],
             steps: [
-              { reasoning: "Krebs cycle is a mitochondrial stage.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Krebs cycle is a mitochondrial stage.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Mitochondrial matrix",
             commonErrors: ["Placing Krebs cycle in cytoplasm."],
@@ -307,11 +383,16 @@ export const lesson512: Lesson = {
               {
                 kind: "principle",
                 name: "ATP yield",
-                statement: "Oxidative phosphorylation in the electron transport chain produces most ATP.",
+                statement:
+                  "Oxidative phosphorylation in the electron transport chain produces most ATP.",
               },
             ],
             steps: [
-              { reasoning: "The ETC generates about 30 ATP per glucose.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The ETC generates about 30 ATP per glucose.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Electron transport chain",
             commonErrors: ["Thinking glycolysis produces most ATP."],
@@ -337,11 +418,16 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Electron acceptor",
-                statement: "Oxygen accepts electrons at the end of the electron transport chain.",
+                statement:
+                  "Oxygen accepts electrons at the end of the electron transport chain.",
               },
             ],
             steps: [
-              { reasoning: "Oxygen forms water after accepting electrons.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Oxygen forms water after accepting electrons.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Oxygen",
             commonErrors: ["Confusing oxygen with carbon dioxide."],
@@ -367,11 +453,16 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Aerobic products",
-                statement: "Aerobic respiration produces $CO_2$, water and ATP.",
+                statement:
+                  "Aerobic respiration produces $CO_2$, water and ATP.",
               },
             ],
             steps: [
-              { reasoning: "Complete oxidation gives $CO_2$ and water.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Complete oxidation gives $CO_2$ and water.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** $CO_2$, water and ATP",
             commonErrors: ["Naming anaerobic products."],
@@ -387,7 +478,10 @@ export const lesson512: Lesson = {
             choices: [
               { id: "a", text: "It is converted directly to glucose" },
               { id: "b", text: "It becomes ethanol" },
-              { id: "c", text: "It is converted to acetyl-CoA with $CO_2$ release" },
+              {
+                id: "c",
+                text: "It is converted to acetyl-CoA with $CO_2$ release",
+              },
               { id: "d", text: "It is unchanged" },
             ],
             correctChoiceId: "c",
@@ -397,11 +491,16 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Pyruvate oxidation",
-                statement: "Pyruvate is converted to acetyl-CoA, releasing $CO_2$ and reducing NAD.",
+                statement:
+                  "Pyruvate is converted to acetyl-CoA, releasing $CO_2$ and reducing NAD.",
               },
             ],
             steps: [
-              { reasoning: "Acetyl-CoA enters the Krebs cycle.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Acetyl-CoA enters the Krebs cycle.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Converted to acetyl-CoA",
             commonErrors: ["Skipping the link reaction."],
@@ -412,6 +511,14 @@ export const lesson512: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Aerobic respiration yields about $36$ ATP per glucose and anaerobic respiration about $2$ ATP per glucose. Calculate the difference in ATP yield per glucose.",
+          figure: acctTable(
+            ["Pathway", "ATP yield per glucose"],
+            [
+              ["Aerobic respiration", "≈ 36"],
+              ["Anaerobic respiration", "2"],
+            ],
+            { caption: "Approximate ATP yields" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 34 }],
@@ -425,8 +532,16 @@ export const lesson512: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$36-2=34$ ATP per glucose.", marks: 1, markCode: "M" },
-              { reasoning: "The aerobic advantage is 34 ATP per glucose.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$36-2=34$ ATP per glucose.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The aerobic advantage is 34 ATP per glucose.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "34 ATP",
             commonErrors: ["Adding yields instead of subtracting."],
@@ -446,12 +561,21 @@ export const lesson512: Lesson = {
               {
                 kind: "formula",
                 name: "ATP calculation",
-                statement: "ATP $=$ number of glucose molecules $\\times$ ATP per glucose.",
+                statement:
+                  "ATP $=$ number of glucose molecules $\\times$ ATP per glucose.",
               },
             ],
             steps: [
-              { reasoning: "$5 \\times 36 = 180$ ATP.", marks: 1, markCode: "M" },
-              { reasoning: "The aerobic yield is 180 ATP.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$5 \\times 36 = 180$ ATP.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The aerobic yield is 180 ATP.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "180 ATP",
             commonErrors: ["Using the anaerobic yield."],
@@ -471,15 +595,22 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Glycolysis",
-                statement: "Glycolysis produces a net gain of 2 ATP and 2 NADH per glucose.",
+                statement:
+                  "Glycolysis produces a net gain of 2 ATP and 2 NADH per glucose.",
               },
             ],
             steps: [
-              { reasoning: "Glycolysis yields a net 2 ATP.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Glycolysis yields a net 2 ATP.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "The answer is 2 ATP.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "2 ATP",
-            commonErrors: ["Counting gross ATP without subtracting investment."],
+            commonErrors: [
+              "Counting gross ATP without subtracting investment.",
+            ],
           },
         },
         {
@@ -500,8 +631,16 @@ export const lesson512: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$6 \\times 6 = 36$ oxygen molecules.", marks: 1, markCode: "M" },
-              { reasoning: "36 $O_2$ molecules are required.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$6 \\times 6 = 36$ oxygen molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "36 $O_2$ molecules are required.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "36 oxygen molecules",
             commonErrors: ["Using 1 oxygen per glucose."],
@@ -521,12 +660,21 @@ export const lesson512: Lesson = {
               {
                 kind: "formula",
                 name: "ATP calculation",
-                statement: "Glucose molecules $=$ ATP produced $\\div$ ATP per glucose.",
+                statement:
+                  "Glucose molecules $=$ ATP produced $\\div$ ATP per glucose.",
               },
             ],
             steps: [
-              { reasoning: "$72 \\div 36 = 2$ glucose molecules.", marks: 1, markCode: "M" },
-              { reasoning: "Two glucose molecules were respired.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$72 \\div 36 = 2$ glucose molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Two glucose molecules were respired.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2 glucose molecules",
             commonErrors: ["Multiplying instead of dividing."],
@@ -543,15 +691,32 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Aerobic stages",
-                statement: "Glycolysis occurs in cytoplasm; pyruvate oxidation, Krebs cycle and electron transport occur in mitochondria.",
+                statement:
+                  "Glycolysis occurs in cytoplasm; pyruvate oxidation, Krebs cycle and electron transport occur in mitochondria.",
               },
             ],
             steps: [
-              { reasoning: "Glycolysis in cytoplasm converts glucose to pyruvate.", marks: 1, markCode: "M" },
-              { reasoning: "Pyruvate oxidation and Krebs cycle occur in mitochondria.", marks: 1, markCode: "M" },
-              { reasoning: "Electron transport chain produces most ATP using oxygen as final acceptor.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Glycolysis in cytoplasm converts glucose to pyruvate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Pyruvate oxidation and Krebs cycle occur in mitochondria.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Electron transport chain produces most ATP using oxygen as final acceptor.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Glycolysis in cytoplasm; mitochondrial stages produce most ATP.",
+            finalAnswer:
+              "Glycolysis in cytoplasm; mitochondrial stages produce most ATP.",
             commonErrors: ["Placing all stages in mitochondria."],
           },
         },
@@ -565,14 +730,77 @@ export const lesson512: Lesson = {
         sections: [
           {
             heading: "Animal anaerobic respiration",
+            figure: processFigure(
+              [
+                {
+                  title: "Glucose → 2 lactate",
+                  subtitle: "cytoplasm, no oxygen needed",
+                  icon: "repeat",
+                },
+                {
+                  title: "Net 2 ATP",
+                  subtitle: "fast but inefficient",
+                  icon: "zap",
+                },
+                {
+                  title: "Lactate → liver",
+                  subtitle: "Cori cycle converts back to glucose",
+                  icon: "arrow-right",
+                },
+              ],
+              { layout: "row", caption: "Animal anaerobic respiration" },
+            ),
             body: "Glucose → 2 lactate + 2 ATP (no oxygen). Occurs during vigorous exercise when O₂ demand exceeds supply. Lactate causes muscle fatigue and is transported to liver for conversion back to glucose (Cori cycle).",
           },
           {
             heading: "Microbial anaerobic respiration",
+            figure: processFigure(
+              [
+                {
+                  title: "Glucose → ethanol + CO₂",
+                  subtitle: "yeast fermentation",
+                  icon: "flask",
+                },
+                {
+                  title: "Net 2 ATP",
+                  subtitle: "per glucose",
+                  icon: "zap",
+                },
+                {
+                  title: "Used in brewing / bread",
+                  subtitle: "CO₂ raises dough; ethanol flavour",
+                  icon: "check-circle",
+                },
+              ],
+              { layout: "row", caption: "Yeast fermentation" },
+            ),
             body: "Yeast: glucose → ethanol + CO₂ + 2 ATP (fermentation). Bacteria: various products. Used in brewing, bread-making, yoghurt production.",
           },
           {
             heading: "Comparing aerobic and anaerobic",
+            figure: compareTables(
+              {
+                title: "Aerobic",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Oxygen", "Required (final electron acceptor)"],
+                  ["ATP yield", "~36 per glucose"],
+                  ["Products", "CO₂ + H₂O"],
+                  ["Stages", "Glycolysis → Krebs → ETC"],
+                ],
+              },
+              {
+                title: "Anaerobic",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Oxygen", "Not required"],
+                  ["ATP yield", "2 per glucose"],
+                  ["Products", "Lactate (animals) / ethanol + CO₂ (yeast)"],
+                  ["Stages", "Glycolysis only"],
+                ],
+              },
+              { caption: "Aerobic vs anaerobic respiration" },
+            ),
             body: "Both start with glycolysis (2 ATP). Aerobic continues to mitochondria for ~36 ATP; anaerobic stops at lactate/ethanol for only 2 ATP. Anaerobic is rapid but inefficient.",
           },
         ],
@@ -584,6 +812,26 @@ export const lesson512: Lesson = {
           },
         ],
         workedExample: {
+          figure: processFigure(
+            [
+              {
+                title: "Sprint — O₂ demand exceeds supply",
+                subtitle: "anaerobic respiration kicks in",
+                icon: "zap",
+              },
+              {
+                title: "Lactate accumulates",
+                subtitle: "in muscle cells",
+                icon: "droplets",
+              },
+              {
+                title: "Muscle fatigue / pain",
+                subtitle: "until oxygen debt repaid",
+                icon: "check-circle",
+              },
+            ],
+            { layout: "row", caption: "Why muscles fatigue" },
+          ),
           problem: "Why do muscles fatigue during sprinting?",
           solution:
             "O₂ demand exceeds supply → anaerobic respiration → lactate accumulates → muscle pain/fatigue.",
@@ -765,11 +1013,17 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Animal anaerobic respiration",
-                statement: "Animal cells produce lactate during anaerobic respiration.",
+                statement:
+                  "Animal cells produce lactate during anaerobic respiration.",
               },
             ],
             steps: [
-              { reasoning: "Lactate accumulates when oxygen supply is insufficient.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Lactate accumulates when oxygen supply is insufficient.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Lactate",
             commonErrors: ["Choosing ethanol, which is produced by yeast."],
@@ -795,11 +1049,16 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Yeast fermentation",
-                statement: "Yeast produces ethanol and carbon dioxide anaerobically.",
+                statement:
+                  "Yeast produces ethanol and carbon dioxide anaerobically.",
               },
             ],
             steps: [
-              { reasoning: "Alcoholic fermentation gives ethanol and $CO_2$.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Alcoholic fermentation gives ethanol and $CO_2$.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Ethanol and carbon dioxide",
             commonErrors: ["Confusing yeast with animal cells."],
@@ -825,14 +1084,21 @@ export const lesson512: Lesson = {
               {
                 kind: "principle",
                 name: "Anaerobic conditions",
-                statement: "Anaerobic respiration occurs when oxygen delivery cannot meet demand.",
+                statement:
+                  "Anaerobic respiration occurs when oxygen delivery cannot meet demand.",
               },
             ],
             steps: [
-              { reasoning: "Vigorous exercise can create oxygen deficit.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Vigorous exercise can create oxygen deficit.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Oxygen demand exceeds supply",
-            commonErrors: ["Thinking anaerobic respiration never occurs in humans."],
+            commonErrors: [
+              "Thinking anaerobic respiration never occurs in humans.",
+            ],
           },
         },
         {
@@ -846,7 +1112,10 @@ export const lesson512: Lesson = {
               { id: "a", text: "The electron transport chain runs faster" },
               { id: "b", text: "All ATP is used immediately" },
               { id: "c", text: "Glucose is not used" },
-              { id: "d", text: "Only glycolysis occurs because oxygen is absent" },
+              {
+                id: "d",
+                text: "Only glycolysis occurs because oxygen is absent",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -855,11 +1124,16 @@ export const lesson512: Lesson = {
               {
                 kind: "principle",
                 name: "Anaerobic yield",
-                statement: "Without oxygen, the electron transport chain cannot operate, leaving only glycolysis ATP.",
+                statement:
+                  "Without oxygen, the electron transport chain cannot operate, leaving only glycolysis ATP.",
               },
             ],
             steps: [
-              { reasoning: "No oxygen means no oxidative phosphorylation.", marks: 1, markCode: "B" },
+              {
+                reasoning: "No oxygen means no oxidative phosphorylation.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Only glycolysis occurs",
             commonErrors: ["Saying anaerobic respiration produces no ATP."],
@@ -873,8 +1147,14 @@ export const lesson512: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It is excreted unchanged in urine immediately" },
-              { id: "b", text: "It is transported to the liver for conversion back to glucose" },
+              {
+                id: "a",
+                text: "It is excreted unchanged in urine immediately",
+              },
+              {
+                id: "b",
+                text: "It is transported to the liver for conversion back to glucose",
+              },
               { id: "c", text: "It becomes oxygen" },
               { id: "d", text: "It remains forever in muscle" },
             ],
@@ -885,11 +1165,17 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Lactate removal",
-                statement: "Lactate is transported to the liver for conversion back to glucose.",
+                statement:
+                  "Lactate is transported to the liver for conversion back to glucose.",
               },
             ],
             steps: [
-              { reasoning: "The Cori cycle returns lactate to glucose metabolism.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "The Cori cycle returns lactate to glucose metabolism.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Converted in liver",
             commonErrors: ["Saying lactate is a permanent waste product."],
@@ -915,11 +1201,16 @@ export const lesson512: Lesson = {
               {
                 kind: "context",
                 name: "Yeast fermentation",
-                statement: "Ethanol and $CO_2$ production by yeast is used in brewing and bread-making.",
+                statement:
+                  "Ethanol and $CO_2$ production by yeast is used in brewing and bread-making.",
               },
             ],
             steps: [
-              { reasoning: "Fermentation produces gas and alcohol.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Fermentation produces gas and alcohol.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Bread-making and brewing",
             commonErrors: ["Confusing respiration with photosynthesis."],
@@ -930,6 +1221,15 @@ export const lesson512: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Anaerobic respiration yields about $2$ ATP per glucose. Calculate the total ATP produced from 10 glucose molecules.",
+          figure: acctTable(
+            ["Pathway", "ATP per glucose", "ATP from 10 glucose"],
+            [
+              ["Aerobic", "36", "360"],
+              ["Anaerobic (animals)", "2", "20"],
+              ["Anaerobic (yeast)", "2", "20"],
+            ],
+            { caption: "ATP yields compared" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 20 }],
@@ -939,12 +1239,21 @@ export const lesson512: Lesson = {
               {
                 kind: "formula",
                 name: "ATP calculation",
-                statement: "ATP $=$ glucose molecules $\\times$ ATP per glucose.",
+                statement:
+                  "ATP $=$ glucose molecules $\\times$ ATP per glucose.",
               },
             ],
             steps: [
-              { reasoning: "$10 \\times 2 = 20$ ATP.", marks: 1, markCode: "M" },
-              { reasoning: "The anaerobic yield is 20 ATP.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$10 \\times 2 = 20$ ATP.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The anaerobic yield is 20 ATP.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "20 ATP",
             commonErrors: ["Using the aerobic yield of 36."],
@@ -969,7 +1278,12 @@ export const lesson512: Lesson = {
             ],
             steps: [
               { reasoning: "$36 \\div 2 = 18$.", marks: 1, markCode: "M" },
-              { reasoning: "Aerobic respiration yields 18 times as much ATP per glucose.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Aerobic respiration yields 18 times as much ATP per glucose.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "18 times",
             commonErrors: ["Subtracting yields instead of finding the ratio."],
@@ -1014,15 +1328,27 @@ export const lesson512: Lesson = {
               {
                 kind: "definition",
                 name: "Alcoholic fermentation",
-                statement: "Glucose is converted to ethanol and one carbon dioxide molecule per glucose.",
+                statement:
+                  "Glucose is converted to ethanol and one carbon dioxide molecule per glucose.",
               },
             ],
             steps: [
-              { reasoning: "The fermentation equation has one $CO_2$ per glucose.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore the answer is 1 molecule.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The fermentation equation has one $CO_2$ per glucose.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore the answer is 1 molecule.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "1 carbon dioxide molecule",
-            commonErrors: ["Counting six $CO_2$ molecules from aerobic respiration."],
+            commonErrors: [
+              "Counting six $CO_2$ molecules from aerobic respiration.",
+            ],
           },
         },
         {
@@ -1043,8 +1369,16 @@ export const lesson512: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$4 \\times 2 = 8$ lactate molecules.", marks: 1, markCode: "M" },
-              { reasoning: "Eight lactate molecules are produced.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$4 \\times 2 = 8$ lactate molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Eight lactate molecules are produced.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "8 lactate molecules",
             commonErrors: ["Answering 4 by counting glucose molecules."],
@@ -1061,16 +1395,117 @@ export const lesson512: Lesson = {
               {
                 kind: "principle",
                 name: "Anaerobic respiration",
-                statement: "Anaerobic respiration rapidly regenerates ATP without oxygen but produces lactate.",
+                statement:
+                  "Anaerobic respiration rapidly regenerates ATP without oxygen but produces lactate.",
               },
             ],
             steps: [
-              { reasoning: "It does not require oxygen, so it can continue when oxygen supply is limited.", marks: 1, markCode: "M" },
-              { reasoning: "Glycolysis still produces ATP quickly for immediate muscle contraction.", marks: 1, markCode: "M" },
-              { reasoning: "Lactate accumulation contributes to fatigue but the ATP allows short bursts of activity.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "It does not require oxygen, so it can continue when oxygen supply is limited.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Glycolysis still produces ATP quickly for immediate muscle contraction.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Lactate accumulation contributes to fatigue but the ATP allows short bursts of activity.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Anaerobic respiration provides rapid ATP without oxygen, enabling short bursts despite lactate formation.",
-            commonErrors: ["Claiming anaerobic respiration is more efficient than aerobic."],
+            finalAnswer:
+              "Anaerobic respiration provides rapid ATP without oxygen, enabling short bursts despite lactate formation.",
+            commonErrors: [
+              "Claiming anaerobic respiration is more efficient than aerobic.",
+            ],
+          },
+        },
+        {
+          id: "ciealb-u5-anaerobic-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table summarises three respiration scenarios for the same amount of glucose. Predict the relative ATP output and the main end products for scenario C, and explain why it differs from scenario B.",
+          figure: acctTable(
+            [
+              "Scenario",
+              "Oxygen available",
+              "Organism / tissue",
+              "Expected ATP per glucose",
+              "End products",
+            ],
+            [
+              [
+                "A — full aerobic",
+                "Yes",
+                "Muscle at rest",
+                "≈ 36",
+                "CO₂ + H₂O",
+              ],
+              [
+                "B — aerobic but O₂-limited",
+                "Limited",
+                "Muscle during sprint",
+                "2 (then aerobic resumes)",
+                "Lactate initially",
+              ],
+              [
+                "C — anaerobic yeast",
+                "None",
+                "Yeast in dough",
+                "2",
+                "Ethanol + CO₂",
+              ],
+            ],
+            { caption: "Respiration scenarios and expected outputs" },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Anaerobic respiration",
+                statement:
+                  "Without oxygen only glycolysis runs → 2 ATP; products depend on organism.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Scenario C (yeast, no O₂) yields only ~2 ATP per glucose — glycolysis only.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "End products are ethanol and carbon dioxide (fermentation), not lactate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Scenario B involves animal muscle, whose anaerobic product is lactate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both B and C stop after glycolysis because without oxygen the mitochondria / Krebs cycle and ETC cannot operate — hence the same low ATP yield but different end products.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Scenario C gives ~2 ATP with ethanol + CO₂; it differs from B (lactate) only in the organism's fermentation product, not ATP yield.",
+            commonErrors: [
+              "Giving lactate as the yeast product.",
+              "Claiming anaerobic yeast yields more ATP than muscle.",
+            ],
           },
         },
       ],

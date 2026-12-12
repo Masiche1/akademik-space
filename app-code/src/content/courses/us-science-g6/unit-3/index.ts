@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "sci6-u3",
   code: "3",
   title: "Matter and Atoms",
-  description: "States of matter, atomic structure, and physical/chemical changes.",
+  description:
+    "States of matter, atomic structure, and physical/chemical changes.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

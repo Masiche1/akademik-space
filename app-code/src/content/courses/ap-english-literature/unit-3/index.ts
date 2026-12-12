@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "apelit-u3",
   code: "3",
   title: "Literary Argument and Essay Writing",
-  description: "Constructing defensible literary arguments and writing timed comparative essays.",
+  description:
+    "Constructing defensible literary arguments and writing timed comparative essays.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

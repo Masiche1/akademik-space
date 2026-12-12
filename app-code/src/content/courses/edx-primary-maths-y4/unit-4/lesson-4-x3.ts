@@ -305,6 +305,51 @@ export const exam43: Lesson = {
             finalAnswer: "81",
           },
         },
+        {
+          id: "edpm4-u4-x3-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the rule y = 3x for different values of x. What is the missing value of y when x = 7?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "y = 3x",
+                columns: ["x", "y = 3x"],
+                rows: [
+                  ["2", "6"],
+                  ["4", "12"],
+                  ["7", "?"],
+                  ["9", "27"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "y", answer: 21 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Substitution",
+                statement: "y = 3 × 7 = 21.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Multiply x by 3: 7 × 3 = 21.",
+                working: "21",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 21.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "21",
+            commonErrors: ["Answering 10 — adding 3 instead of multiplying."],
+          },
+        },
       ],
     },
   ],

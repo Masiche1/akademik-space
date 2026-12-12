@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Living Things: Classification, Life Cycles and Food Chains",
   description:
     "Classifying vertebrates and invertebrates, animal and plant life cycles, habitats, adaptations and food chains.",
-  lessons: [lesson131, lesson132, lesson133, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson131,
+    lesson132,
+    lesson133,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

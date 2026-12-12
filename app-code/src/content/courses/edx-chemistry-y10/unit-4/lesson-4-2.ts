@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  processFigure,
+  graphFigure,
+  calorimeterFigure,
+  compareTables,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "ech10-u4-lesson-4-2",
@@ -33,10 +40,40 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Rate measurement methods",
+            figure: processFigure(
+              [
+                { title: "Gas syringe", subtitle: "volume of gas vs time", icon: "flask" },
+                { title: "Mass loss", subtitle: "weigh as gas escapes", icon: "zap" },
+                { title: "Disappearing cross", subtitle: "time until hidden", icon: "check-circle" },
+                { title: "Colour change", subtitle: "time the colour fades", icon: "clock" },
+              ],
+              { caption: "Four practical methods for measuring rate." },
+            ),
             body: "**Gas syringe**: collect gas volume vs time — steepest gradient = fastest. **Mass loss**: weigh flask as gas escapes (carbonate + acid → CO₂). **Disappearing cross**: time until precipitate hides cross (thiosulfate + acid → sulfur). **Colour change**: timing colour disappearance.\n\n**Variables**: independent (concentration, temperature, surface area, catalyst); dependent (rate — volume/time or time); controls (mass, volume, temperature, same apparatus).",
           },
           {
             heading: "Interpreting rate data",
+            figure: graphFigure({
+              x: [0, 60],
+              y: [0, 40],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [10, 14],
+                    [20, 22],
+                    [30, 28],
+                    [40, 32],
+                    [50, 34],
+                    [60, 35],
+                  ],
+                  label: "gas volume / cm³",
+                },
+              ],
+              caption:
+                "Volume–time graph: steep early gradient = fast rate; curve flattens as reactants are used up.",
+            }),
             body: "**Graphs**: volume vs time — curve steepens initially then flattens (reactants depleted). Rate = gradient at point or 1/time for fixed volume. **Comparing conditions**: same method, same reactants — only independent variable differs.\n\n**Practical factors**: gas syringe leaks, timing consistency, temperature fluctuations, surface area variation (marble chips size). Repeat for reliability.",
           },
         ],
@@ -49,6 +86,22 @@ export const lesson42: Lesson = {
         ],
         workedExample: {
           problem: "Gas volume: 10 cm³ at 20s, 30 cm³ at 40s. Rate?",
+          figure: graphFigure({
+            x: [0, 50],
+            y: [0, 35],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [20, 10],
+                  [40, 30],
+                ],
+                label: "gas volume / cm³",
+              },
+            ],
+            caption: "Gas collected over time for the rate calculation.",
+          }),
           solution: "20 cm³ ÷ 20 s = 1 cm³/s.",
         },
       },
@@ -232,10 +285,34 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Coffee-cup calorimetry",
+            figure: calorimeterFigure({
+              caption:
+                "Coffee-cup calorimeter: polystyrene cup insulates, thermometer records the temperature rise.",
+            }),
             body: "**Apparatus**: polystyrene cup (insulator), thermometer, known mass water, reactants. **Method**: measure initial temp → mix reactants → record max temp → calculate heat change. **Formula**: q = mcΔT where m=mass, c=specific heat capacity (4.2 J/g°C for water), ΔT=temp change.\n\n**Limitations**: heat loss to surroundings, incomplete mixing, thermometer precision, reactant amounts. Improve: lid on cup, insulation, stir, repeat.",
           },
           {
             heading: "Types of reactions",
+            figure: compareTables(
+              {
+                title: "Exothermic (temperature rises)",
+                columns: ["Reaction", "Example"],
+                rows: [
+                  ["Neutralisation", "HCl + NaOH"],
+                  ["Combustion", "CH₄ + O₂"],
+                  ["Displacement", "Zn + CuSO₄"],
+                ],
+              },
+              {
+                title: "Endothermic (temperature falls)",
+                columns: ["Reaction", "Example"],
+                rows: [
+                  ["Thermal decomposition", "CaCO₃ → CaO + CO₂"],
+                  ["Some dissolutions", "NH₄NO₃ in water"],
+                ],
+              },
+              { caption: "Recognising exothermic and endothermic reactions." },
+            ),
             body: "**Exothermic**: temp rises — neutralisation, combustion, displacement. **Endothermic**: temp falls — thermal decomposition, some dissolutions. **Applications**: hand warmers (exothermic oxidation), instant cold packs (endothermic dissolution).\n\n**Data handling**: temperature vs time graph — peak/valley shows max change. Compare different reactant amounts — more = bigger change.",
           },
         ],
@@ -251,6 +328,15 @@ export const lesson42: Lesson = {
         ],
         workedExample: {
           problem: "50g water warms 5°C. Heat absorbed?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Mass of water, m", "50 g"],
+              ["Specific heat capacity, c", "4.2 J/g°C"],
+              ["Temperature change, ΔT", "5 °C"],
+            ],
+            { caption: "Data for q = mcΔT." },
+          ),
           solution: "q = 50 × 4.2 × 5 = 1050 J.",
         },
       },
@@ -434,6 +520,77 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "(a) 2730 J (b) exothermic (c) insulation/lid/repeat",
             commonErrors: ["Endothermic assumed.", "Wrong mass."],
+          },
+        },
+        {
+          id: "ech10-u4-calorimetry-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows temperature against time for a neutralisation carried out in a coffee-cup calorimeter containing 100 g of solution.\n\n(i) Calculate the temperature change, ΔT.\n\n(ii) Calculate the heat released, q = mcΔT, taking c = 4.2 J/g°C.",
+          figure: graphFigure({
+            x: [0, 120],
+            y: [15, 40],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 21.0],
+                  [30, 28.0],
+                  [60, 33.5],
+                  [90, 35.5],
+                  [120, 35.5],
+                ],
+                label: "temperature / °C",
+              },
+            ],
+            caption:
+              "Temperature–time graph for the neutralisation — the maximum temperature reached is the final reading.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "(i) Temperature change ΔT / °C", answer: 14.5, tolerance: 0.05 },
+              { label: "(ii) Heat released q / J", answer: 6090, tolerance: 5 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Heat change",
+                statement: "q = mcΔT — mass × specific heat capacity × temperature change.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(i) Read initial (21.0 °C) and maximum (35.5 °C) temperatures from the graph.",
+                working: "\\Delta T = 35.5 - 21.0",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "(i) Evaluate.",
+                working: "\\Delta T = 14.5\\ \\text{°C}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(ii) Substitute m = 100 g, c = 4.2 J/g°C and ΔT = 14.5 °C into q = mcΔT.",
+                working: "q = 100 \\times 4.2 \\times 14.5",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "(i) $\\Delta T = 14.5$ °C (ii) $q = 6090$ J",
+            commonErrors: [
+              "Using 35.5 °C as ΔT instead of the change from the initial temperature.",
+              "Forgetting to convert or using m = 50 g.",
+              "Reporting q as negative for an exothermic reaction — magnitude is acceptable.",
+            ],
+            examinerNote:
+              "Allow q = −6090 J for exothermic sign convention. B1 for reading both temperatures correctly.",
           },
         },
       ],

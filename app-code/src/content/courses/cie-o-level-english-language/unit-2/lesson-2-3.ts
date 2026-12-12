@@ -7,12 +7,24 @@ export const lesson23: Lesson = {
   goal: "I CAN analyse media texts including advertisements and visual communications.",
   standards: ["1123 Reading: media"],
   vocabulary: [
-    { term: "Media", definition: "Channels of communication — newspapers, TV, internet." },
-    { term: "Advertisement", definition: "Promotional text designed to persuade purchase." },
+    {
+      term: "Media",
+      definition: "Channels of communication — newspapers, TV, internet.",
+    },
+    {
+      term: "Advertisement",
+      definition: "Promotional text designed to persuade purchase.",
+    },
     { term: "Headline", definition: "Main title of article or advertisement." },
     { term: "Slogan", definition: "Catchy phrase representing product/idea." },
-    { term: "Target audience", definition: "Specific group the media targets." },
-    { term: "Call to action", definition: "Instruction prompting reader response." },
+    {
+      term: "Target audience",
+      definition: "Specific group the media targets.",
+    },
+    {
+      term: "Call to action",
+      definition: "Instruction prompting reader response.",
+    },
   ],
   concepts: [
     {
@@ -35,11 +47,16 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Media analysis", statement: "Advertisement: headline→visual→body→slogan→CTA; persuasive techniques; target audience." },
+          {
+            name: "Media analysis",
+            statement:
+              "Advertisement: headline→visual→body→slogan→CTA; persuasive techniques; target audience.",
+          },
         ],
         workedExample: {
           problem: "How to analyse a product advertisement?",
-          solution: "Check headline (grabs attention?), imagery (attractive?), language (persuasive?), target audience (who?), CTA (what action?).",
+          solution:
+            "Check headline (grabs attention?), imagery (attractive?), language (persuasive?), target audience (who?), CTA (what action?).",
         },
       },
       questions: [
@@ -60,10 +77,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Call to action", statement: "Instruction prompting reader to act." },
+              {
+                kind: "definition",
+                name: "Call to action",
+                statement: "Instruction prompting reader to act.",
+              },
             ],
             steps: [
-              { reasoning: "CTA = prompt to act.", working: "act", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "CTA = prompt to act.",
+                working: "act",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Instruction prompting response",
             commonErrors: ["Choosing (b) — that's product name."],
@@ -77,13 +103,24 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Techniques", statement: "Emotive language, expert endorsements, statistics, repetition." },
+              {
+                kind: "convention",
+                name: "Techniques",
+                statement:
+                  "Emotive language, expert endorsements, statistics, repetition.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "techniques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Emotive language, expert endorsements, statistics, repetition (any two).",
+            finalAnswer:
+              "Emotive language, expert endorsements, statistics, repetition (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -95,16 +132,41 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Target audience", statement: "Colour, imagery, language, appeals — matched to audience." },
+              {
+                kind: "skill",
+                name: "Target audience",
+                statement:
+                  "Colour, imagery, language, appeals — matched to audience.",
+              },
             ],
             steps: [
-              { reasoning: "Colours and imagery appeal to specific groups (bright for children).", working: "visuals", marks: 1, markCode: "AO2" },
-              { reasoning: "Language/tone matches audience (formal vs trendy).", working: "language", marks: 1, markCode: "AO2" },
-              { reasoning: "References, celebrities, values match target group.", working: "references", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Colours and imagery appeal to specific groups (bright for children).",
+                working: "visuals",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Language/tone matches audience (formal vs trendy).",
+                working: "language",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "References, celebrities, values match target group.",
+                working: "references",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Targeting explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Visuals, language, references matched to target audience.",
-            commonErrors: ["Thinking all ads target everyone — they target specific groups."],
+            finalAnswer:
+              "Visuals, language, references matched to target audience.",
+            commonErrors: [
+              "Thinking all ads target everyone — they target specific groups.",
+            ],
           },
         },
         {
@@ -113,36 +175,106 @@ export const lesson23: Lesson = {
           totalMarks: 9,
           stem: "Analyse media texts.",
           parts: [
-            { label: "a", prompt: "Describe advertisement structure.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe advertisement structure.",
+              marks: 2,
+            },
             { label: "b", prompt: "Name persuasive techniques.", marks: 3 },
-            { label: "c", prompt: "How to identify target audience?", marks: 2 },
+            {
+              label: "c",
+              prompt: "How to identify target audience?",
+              marks: 2,
+            },
             { label: "d", prompt: "What is a slogan?", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media analysis", statement: "Structure, techniques, audience, slogan." },
+              {
+                kind: "skill",
+                name: "Media analysis",
+                statement: "Structure, techniques, audience, slogan.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Headline→visual→body→slogan→CTA.", working: "structure", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "Headline→visual→body→slogan→CTA.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Emotive, expert, statistics, repetition, celebrity.", working: "techniques", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Three+ valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning:
+                  "Emotive, expert, statistics, repetition, celebrity.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Three+ valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Check colours, language, references — match to group.", working: "audience", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning:
+                  "Check colours, language, references — match to group.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Clear.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Catchy phrase representing product/idea — memorable.", working: "slogan", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Catchy phrase representing product/idea — memorable.",
+                working: "slogan",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) structure (b) techniques (c) audience matching (d) catchy phrase",
+            finalAnswer:
+              "(a) structure (b) techniques (c) audience matching (d) catchy phrase",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Three+ techniques.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Three+ techniques.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Missing call to action — key element."],
@@ -165,10 +297,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Slogan", statement: "Catchy phrase representing product or idea." },
+              {
+                kind: "definition",
+                name: "Slogan",
+                statement: "Catchy phrase representing product or idea.",
+              },
             ],
             steps: [
-              { reasoning: "Slogan = catchy phrase.", working: "catchy", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Slogan = catchy phrase.",
+                working: "catchy",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** A catchy phrase representing the product",
             commonErrors: ["Choosing (b) — that's price."],
@@ -188,11 +329,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Ad structure", statement: "All 5 elements needed." },
+              {
+                kind: "skill",
+                name: "Ad structure",
+                statement: "All 5 elements needed.",
+              },
             ],
             steps: [
-              { reasoning: "5 elements are required.", working: "5", marks: 1, markCode: "AO1" },
-              { reasoning: "2 elements are missing.", working: "2 missing", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "5 elements are required.",
+                working: "5",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "2 elements are missing.",
+                working: "2 missing",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 5; (b) 2",
             commonErrors: ["Forgetting the call to action."],
@@ -215,10 +370,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Target audience", statement: "Specific group the media targets." },
+              {
+                kind: "definition",
+                name: "Target audience",
+                statement: "Specific group the media targets.",
+              },
             ],
             steps: [
-              { reasoning: "Target audience = specific group.", working: "specific group", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Target audience = specific group.",
+                working: "specific group",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** The specific group the ad aims at",
             commonErrors: ["Thinking all ads target everyone."],
@@ -232,13 +396,24 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Ad techniques", statement: "Emotive language, expert endorsements, statistics, repetition." },
+              {
+                kind: "convention",
+                name: "Ad techniques",
+                statement:
+                  "Emotive language, expert endorsements, statistics, repetition.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "techniques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Emotive language, expert endorsements, statistics, repetition, celebrity association (any two).",
+            finalAnswer:
+              "Emotive language, expert endorsements, statistics, repetition, celebrity association (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -257,15 +432,36 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Ad analysis counting", statement: "Count each persuasive element." },
+              {
+                kind: "skill",
+                name: "Ad analysis counting",
+                statement: "Count each persuasive element.",
+              },
             ],
             steps: [
-              { reasoning: "3 statistics are given.", working: "3", marks: 1, markCode: "AO1" },
-              { reasoning: "2 celebrity references are given.", working: "2", marks: 1, markCode: "AO2" },
-              { reasoning: "3 plus 2 plus 1 equals 6 elements.", working: "3 + 2 + 1 = 6", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 statistics are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "2 celebrity references are given.",
+                working: "2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "3 plus 2 plus 1 equals 6 elements.",
+                working: "3 + 2 + 1 = 6",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3; (b) 2; (c) 6",
-            commonErrors: ["Counting the slogan as a separate category — it's still an element."],
+            commonErrors: [
+              "Counting the slogan as a separate category — it's still an element.",
+            ],
           },
         },
         {
@@ -285,13 +481,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Audience targeting", statement: "Visual style matches target group." },
+              {
+                kind: "skill",
+                name: "Audience targeting",
+                statement: "Visual style matches target group.",
+              },
             ],
             steps: [
-              { reasoning: "Bright colours/cartoons appeal to children.", working: "children", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Bright colours/cartoons appeal to children.",
+                working: "children",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Children",
-            commonErrors: ["Choosing (c) — business ads use professional imagery."],
+            commonErrors: [
+              "Choosing (c) — business ads use professional imagery.",
+            ],
           },
         },
         {
@@ -302,16 +509,45 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Ad analysis", statement: "Structure, techniques, audience, call to action." },
+              {
+                kind: "skill",
+                name: "Ad analysis",
+                statement: "Structure, techniques, audience, call to action.",
+              },
             ],
             steps: [
-              { reasoning: "Check the headline — does it grab attention?", working: "headline", marks: 1, markCode: "AO2" },
-              { reasoning: "Analyse the imagery and language — persuasive techniques.", working: "techniques", marks: 1, markCode: "AO2" },
-              { reasoning: "Identify the target audience from colours/references.", working: "audience", marks: 1, markCode: "AO2" },
-              { reasoning: "Find the call to action — what does it ask you to do?", working: "CTA", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Check the headline — does it grab attention?",
+                working: "headline",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Analyse the imagery and language — persuasive techniques.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Identify the target audience from colours/references.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Find the call to action — what does it ask you to do?",
+                working: "CTA",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "Headline→techniques→audience→call to action.",
-            commonErrors: ["Only describing the product — analyse the persuasion."],
+            commonErrors: [
+              "Only describing the product — analyse the persuasion.",
+            ],
           },
         },
         {
@@ -331,10 +567,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Call to action", statement: "Instruction prompting the reader to act." },
+              {
+                kind: "definition",
+                name: "Call to action",
+                statement: "Instruction prompting the reader to act.",
+              },
             ],
             steps: [
-              { reasoning: "'Buy now' prompts action.", working: "act", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "'Buy now' prompts action.",
+                working: "act",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** A call to action",
             commonErrors: ["Choosing (c) — it's an instruction, not a phrase."],
@@ -354,11 +599,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Ad checking", statement: "Include all elements; meet word limits." },
+              {
+                kind: "skill",
+                name: "Ad checking",
+                statement: "Include all elements; meet word limits.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 missing elements.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "9 minus 6 equals 3 words over.", working: "9 - 6 = 3", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 missing elements.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "9 minus 6 equals 3 words over.",
+                working: "9 - 6 = 3",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 3 words",
             commonErrors: ["Exceeding the slogan word limit."],
@@ -370,30 +629,105 @@ export const lesson23: Lesson = {
           totalMarks: 6,
           stem: "Apply media analysis skills.",
           parts: [
-            { label: "a", prompt: "Describe the structure of an advertisement.", marks: 2 },
-            { label: "b", prompt: "Name three persuasive techniques in ads.", marks: 2 },
-            { label: "c", prompt: "How do you identify the target audience?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the structure of an advertisement.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Name three persuasive techniques in ads.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "How do you identify the target audience?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media analysis", statement: "Structure, techniques, audience." },
+              {
+                kind: "skill",
+                name: "Media analysis",
+                statement: "Structure, techniques, audience.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Headline→visual→body→slogan→CTA.", working: "structure", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Complete.", working: "complete", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Emotive, expert, statistics, repetition, celebrity — any three.", working: "techniques", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Three valid.", working: "three", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Colours, language, references match to specific group.", working: "audience", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Headline→visual→body→slogan→CTA.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Complete.",
+                working: "complete",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Emotive, expert, statistics, repetition, celebrity — any three.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Three valid.",
+                working: "three",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Colours, language, references match to specific group.",
+                working: "audience",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) headline→CTA (b) three techniques (c) match to group",
+            finalAnswer:
+              "(a) headline→CTA (b) three techniques (c) match to group",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Complete.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Three valid.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Complete.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Three valid.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Missing the call to action element."],
@@ -410,18 +744,31 @@ export const lesson23: Lesson = {
               { id: "a", text: "A price list" },
               { id: "b", text: "A safety warning" },
               { id: "c", text: "A guarantee" },
-              { id: "d", text: "A famous person or expert recommends the product" },
+              {
+                id: "d",
+                text: "A famous person or expert recommends the product",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Expert endorsement", statement: "Authority figure recommends product." },
+              {
+                kind: "definition",
+                name: "Expert endorsement",
+                statement: "Authority figure recommends product.",
+              },
             ],
             steps: [
-              { reasoning: "Endorsement = recommendation by authority.", working: "endorsement", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Endorsement = recommendation by authority.",
+                working: "endorsement",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** A famous person or expert recommends the product",
+            finalAnswer:
+              "**(d)** A famous person or expert recommends the product",
             commonErrors: ["Choosing (d) — that's a guarantee."],
           },
         },
@@ -439,11 +786,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Ad checking", statement: "Find all techniques; meet word limits." },
+              {
+                kind: "skill",
+                name: "Ad checking",
+                statement: "Find all techniques; meet word limits.",
+              },
             ],
             steps: [
-              { reasoning: "4 minus 2 equals 2 missed techniques.", working: "4 - 2 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "14 minus 10 equals 4 words over.", working: "14 - 10 = 4", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 minus 2 equals 2 missed techniques.",
+                working: "4 - 2 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "14 minus 10 equals 4 words over.",
+                working: "14 - 10 = 4",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 4 words",
             commonErrors: ["Missing techniques or exceeding word limits."],
@@ -471,11 +832,16 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Media influence", statement: "Media shapes opinions; bias exists; critical questions reveal influence." },
+          {
+            name: "Media influence",
+            statement:
+              "Media shapes opinions; bias exists; critical questions reveal influence.",
+          },
         ],
         workedExample: {
           problem: "How to evaluate a news article for bias?",
-          solution: "Check language (loaded?), sources (balanced?), omissions (what's missing?), headline (sensational?), context (full story?).",
+          solution:
+            "Check language (loaded?), sources (balanced?), omissions (what's missing?), headline (sensational?), context (full story?).",
         },
       },
       questions: [
@@ -496,10 +862,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Bias", statement: "One-sided perspective — favouring one view." },
+              {
+                kind: "definition",
+                name: "Bias",
+                statement: "One-sided perspective — favouring one view.",
+              },
             ],
             steps: [
-              { reasoning: "Bias = one-sided.", working: "one-sided", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Bias = one-sided.",
+                working: "one-sided",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** One-sided perspective",
             commonErrors: ["Choosing (c) — media always has perspective."],
@@ -513,13 +888,23 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Critical questions", statement: "Who created? Why? Who benefits? What's omitted?" },
+              {
+                kind: "convention",
+                name: "Critical questions",
+                statement: "Who created? Why? Who benefits? What's omitted?",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "questions", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "questions",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Who created? Why? Who benefits? What's omitted? Who is audience?",
+            finalAnswer:
+              "Who created? Why? Who benefits? What's omitted? Who is audience?",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -531,15 +916,38 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Manipulation", statement: "Emotive language, selective facts, repetition, expert endorsements — shape views." },
+              {
+                kind: "skill",
+                name: "Manipulation",
+                statement:
+                  "Emotive language, selective facts, repetition, expert endorsements — shape views.",
+              },
             ],
             steps: [
-              { reasoning: "Emotive language appeals to feelings, not logic.", working: "emotive", marks: 1, markCode: "AO2" },
-              { reasoning: "Selective facts/omissions create misleading picture.", working: "selective", marks: 1, markCode: "AO2" },
-              { reasoning: "Repetition and endorsements create false credibility.", working: "repetition", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Emotive language appeals to feelings, not logic.",
+                working: "emotive",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Selective facts/omissions create misleading picture.",
+                working: "selective",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Repetition and endorsements create false credibility.",
+                working: "repetition",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Techniques explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Emotive language, selective facts, repetition, endorsements — shape views.",
+            finalAnswer:
+              "Emotive language, selective facts, repetition, endorsements — shape views.",
             commonErrors: ["Thinking media is neutral — always has agenda."],
           },
         },
@@ -557,28 +965,101 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media influence", statement: "Bias, critical questions, manipulation, critical consumption." },
+              {
+                kind: "skill",
+                name: "Media influence",
+                statement:
+                  "Bias, critical questions, manipulation, critical consumption.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "One-sided perspective favouring one view.", working: "bias", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Who created? Why? Who benefits? What's omitted? Audience?", working: "questions", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Three+ valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "One-sided perspective favouring one view.",
+                working: "bias",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Who created? Why? Who benefits? What's omitted? Audience?",
+                working: "questions",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Three+ valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Emotive language, selective facts, repetition, endorsements.", working: "manipulation", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning:
+                  "Emotive language, selective facts, repetition, endorsements.",
+                working: "manipulation",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Check sources, multiple perspectives, question assumptions, verify facts.", working: "critical", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Check sources, multiple perspectives, question assumptions, verify facts.",
+                working: "critical",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) one-sided (b) critical questions (c) manipulation techniques (d) check/verify",
+            finalAnswer:
+              "(a) one-sided (b) critical questions (c) manipulation techniques (d) check/verify",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Three+ questions.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Multiple techniques.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Three+ questions.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "b",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Multiple techniques.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Accepting media at face value — must be critical."],
@@ -601,10 +1082,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Objectivity", statement: "Balanced, factual presentation." },
+              {
+                kind: "definition",
+                name: "Objectivity",
+                statement: "Balanced, factual presentation.",
+              },
             ],
             steps: [
-              { reasoning: "Objectivity = balanced/factual.", working: "balanced", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Objectivity = balanced/factual.",
+                working: "balanced",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Balanced and factual",
             commonErrors: ["Choosing (b) — that's bias."],
@@ -624,11 +1114,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical questions", statement: "Ask all key questions." },
+              {
+                kind: "skill",
+                name: "Critical questions",
+                statement: "Ask all key questions.",
+              },
             ],
             steps: [
-              { reasoning: "5 critical questions exist.", working: "5", marks: 1, markCode: "AO1" },
-              { reasoning: "3 are asked.", working: "3", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "5 critical questions exist.",
+                working: "5",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "3 are asked.",
+                working: "3",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 5; (b) 3",
             commonErrors: ["Asking too few critical questions."],
@@ -651,10 +1155,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Loaded language", statement: "Words carrying emotional bias." },
+              {
+                kind: "definition",
+                name: "Loaded language",
+                statement: "Words carrying emotional bias.",
+              },
             ],
             steps: [
-              { reasoning: "Loaded = emotionally biased.", working: "biased", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Loaded = emotionally biased.",
+                working: "biased",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Words with strong emotional bias",
             commonErrors: ["Choosing (b) — that's neutral."],
@@ -668,13 +1181,23 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Critical questions", statement: "Who created? Why? Who benefits? What's omitted?" },
+              {
+                kind: "convention",
+                name: "Critical questions",
+                statement: "Who created? Why? Who benefits? What's omitted?",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "questions", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "questions",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Who created? Why? Who benefits? What's omitted? Who is the audience? (any two).",
+            finalAnswer:
+              "Who created? Why? Who benefits? What's omitted? Who is the audience? (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -693,12 +1216,31 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Bias detection", statement: "Omissions and loaded language signal bias." },
+              {
+                kind: "skill",
+                name: "Bias detection",
+                statement: "Omissions and loaded language signal bias.",
+              },
             ],
             steps: [
-              { reasoning: "3 facts are omitted.", working: "3", marks: 1, markCode: "AO1" },
-              { reasoning: "4 loaded words are used.", working: "4", marks: 1, markCode: "AO2" },
-              { reasoning: "3 plus 4 equals 7 red flags.", working: "3 + 4 = 7", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 facts are omitted.",
+                working: "3",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "4 loaded words are used.",
+                working: "4",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "3 plus 4 equals 7 red flags.",
+                working: "3 + 4 = 7",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3; (b) 4; (c) 7",
             commonErrors: ["Not counting omissions as bias signals."],
@@ -721,10 +1263,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Manipulation", statement: "Selective facts, repetition, emotive language." },
+              {
+                kind: "skill",
+                name: "Manipulation",
+                statement: "Selective facts, repetition, emotive language.",
+              },
             ],
             steps: [
-              { reasoning: "Selective facts + repetition manipulate.", working: "selective", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Selective facts + repetition manipulate.",
+                working: "selective",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Selective facts and repetition",
             commonErrors: ["Thinking media is neutral."],
@@ -738,16 +1289,41 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media bias", statement: "Creators have perspectives; selection shapes meaning." },
+              {
+                kind: "skill",
+                name: "Media bias",
+                statement:
+                  "Creators have perspectives; selection shapes meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Every creator has a viewpoint — complete objectivity is rare.", working: "perspective", marks: 1, markCode: "AO2" },
-              { reasoning: "Choices of what to include or omit shape the message.", working: "selection", marks: 1, markCode: "AO2" },
-              { reasoning: "Purpose and agenda influence presentation.", working: "agenda", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Every creator has a viewpoint — complete objectivity is rare.",
+                working: "perspective",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Choices of what to include or omit shape the message.",
+                working: "selection",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Purpose and agenda influence presentation.",
+                working: "agenda",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Explanation given.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Creators have perspectives; selection and purpose shape the message.",
-            commonErrors: ["Assuming media is neutral — it always has a viewpoint."],
+            finalAnswer:
+              "Creators have perspectives; selection and purpose shape the message.",
+            commonErrors: [
+              "Assuming media is neutral — it always has a viewpoint.",
+            ],
           },
         },
         {
@@ -767,10 +1343,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Bias signs", statement: "One-sided sourcing signals bias." },
+              {
+                kind: "skill",
+                name: "Bias signs",
+                statement: "One-sided sourcing signals bias.",
+              },
             ],
             steps: [
-              { reasoning: "One-sided sourcing = bias.", working: "one-sided", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "One-sided sourcing = bias.",
+                working: "one-sided",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Only one side of the story is quoted",
             commonErrors: ["Choosing (b) — multiple sources suggest balance."],
@@ -790,14 +1375,30 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical analysis counting", statement: "Count questions used and factual paragraphs." },
+              {
+                kind: "skill",
+                name: "Critical analysis counting",
+                statement: "Count questions used and factual paragraphs.",
+              },
             ],
             steps: [
-              { reasoning: "6 minus 4 equals 2 unused questions.", working: "6 - 4 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "5 minus 2 equals 3 factual paragraphs.", working: "5 - 2 = 3", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "6 minus 4 equals 2 unused questions.",
+                working: "6 - 4 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "5 minus 2 equals 3 factual paragraphs.",
+                working: "5 - 2 = 3",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 3",
-            commonErrors: ["Not distinguishing opinion from factual paragraphs."],
+            commonErrors: [
+              "Not distinguishing opinion from factual paragraphs.",
+            ],
           },
         },
         {
@@ -808,28 +1409,89 @@ export const lesson23: Lesson = {
           parts: [
             { label: "a", prompt: "Define bias in media.", marks: 2 },
             { label: "b", prompt: "Name three critical questions.", marks: 2 },
-            { label: "c", prompt: "Name two manipulation techniques.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Name two manipulation techniques.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media influence", statement: "Bias, critical questions, manipulation." },
+              {
+                kind: "skill",
+                name: "Media influence",
+                statement: "Bias, critical questions, manipulation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "One-sided perspective favouring one view.", working: "bias", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Who created? Why? Who benefits? What's omitted? — any three.", working: "questions", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Three valid.", working: "three", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Emotive language, selective facts, repetition, endorsements — any two.", working: "techniques", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Two valid.", working: "two", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "One-sided perspective favouring one view.",
+                working: "bias",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Who created? Why? Who benefits? What's omitted? — any three.",
+                working: "questions",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Three valid.",
+                working: "three",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Emotive language, selective facts, repetition, endorsements — any two.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Two valid.",
+                working: "two",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) one-sided (b) three questions (c) two techniques",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Three valid.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Three valid.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two valid.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two valid.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "One.", part: "c" },
             ],
             commonErrors: ["Accepting media at face value."],
@@ -852,13 +1514,24 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical consumption", statement: "Verify sources, seek multiple views." },
+              {
+                kind: "skill",
+                name: "Critical consumption",
+                statement: "Verify sources, seek multiple views.",
+              },
             ],
             steps: [
-              { reasoning: "Critical consumers check sources and perspectives.", working: "verify", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Critical consumers check sources and perspectives.",
+                working: "verify",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Check sources and multiple perspectives",
-            commonErrors: ["Choosing (b) — passive acceptance is not critical."],
+            commonErrors: [
+              "Choosing (b) — passive acceptance is not critical.",
+            ],
           },
         },
         {
@@ -875,11 +1548,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Media checking", statement: "Count techniques and verify facts." },
+              {
+                kind: "skill",
+                name: "Media checking",
+                statement: "Count techniques and verify facts.",
+              },
             ],
             steps: [
-              { reasoning: "4 minus 3 equals 1 missing technique.", working: "4 - 3 = 1", marks: 1, markCode: "AO2" },
-              { reasoning: "10 minus 7 equals 3 unverified facts.", working: "10 - 7 = 3", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 minus 3 equals 1 missing technique.",
+                working: "4 - 3 = 1",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "10 minus 7 equals 3 unverified facts.",
+                working: "10 - 7 = 3",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 1; (b) 3",
             commonErrors: ["Not verifying all facts."],
@@ -907,11 +1594,16 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Exam skills", statement: "Reading: plan/allocate/evidence. Writing: plan/structure/proofread." },
+          {
+            name: "Exam skills",
+            statement:
+              "Reading: plan/allocate/evidence. Writing: plan/structure/proofread.",
+          },
         ],
         workedExample: {
           problem: "How to allocate exam time?",
-          solution: "Total time ÷ total marks × marks per section. Leave 10% for review.",
+          solution:
+            "Total time ÷ total marks × marks per section. Leave 10% for review.",
         },
       },
       questions: [
@@ -932,10 +1624,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Exam strategy", statement: "Read all questions first — plan approach." },
+              {
+                kind: "convention",
+                name: "Exam strategy",
+                statement: "Read all questions first — plan approach.",
+              },
             ],
             steps: [
-              { reasoning: "Read questions first.", working: "read", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Read questions first.",
+                working: "read",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Read all questions",
             commonErrors: ["Starting immediately — no plan."],
@@ -949,13 +1650,23 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Techniques", statement: "Plan, structure, varied sentences, proofread." },
+              {
+                kind: "convention",
+                name: "Techniques",
+                statement: "Plan, structure, varied sentences, proofread.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "techniques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Plan, structure, varied sentences, proofread (any two).",
+            finalAnswer:
+              "Plan, structure, varied sentences, proofread (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -967,12 +1678,31 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time management", statement: "Allocate by marks, easy first, review at end." },
+              {
+                kind: "skill",
+                name: "Time management",
+                statement: "Allocate by marks, easy first, review at end.",
+              },
             ],
             steps: [
-              { reasoning: "Calculate time per mark — allocate proportionally.", working: "allocate", marks: 1, markCode: "AO2" },
-              { reasoning: "Answer easier questions first.", working: "easy", marks: 1, markCode: "AO2" },
-              { reasoning: "Leave time for review.", working: "review", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Calculate time per mark — allocate proportionally.",
+                working: "allocate",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Answer easier questions first.",
+                working: "easy",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Leave time for review.",
+                working: "review",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Strategy clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Allocate by marks, easy first, review at end.",
@@ -993,28 +1723,97 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Exam prep", statement: "Reading: plan/allocate; writing: plan/structure/proofread." },
+              {
+                kind: "skill",
+                name: "Exam prep",
+                statement:
+                  "Reading: plan/allocate; writing: plan/structure/proofread.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Read questions, allocate time, answer with evidence.", working: "reading", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning:
+                  "Read questions, allocate time, answer with evidence.",
+                working: "reading",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Plan, structure, write, check word count, proofread.", working: "writing", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Multiple steps.", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning:
+                  "Plan, structure, write, check word count, proofread.",
+                working: "writing",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Multiple steps.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Complete.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Word limits, wrong question, poor paragraphing, grammar errors.", working: "mistakes", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Multiple valid.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Check units, complete all questions, proofread for errors.", working: "check", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning:
+                  "Word limits, wrong question, poor paragraphing, grammar errors.",
+                working: "mistakes",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Check units, complete all questions, proofread for errors.",
+                working: "check",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) plan/allocate (b) plan/structure/proofread (c) mistakes (d) check units/all questions",
+            finalAnswer:
+              "(a) plan/allocate (b) plan/structure/proofread (c) mistakes (d) check units/all questions",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Complete process.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Multiple mistakes.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Complete process.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Multiple mistakes.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["No proofreading — errors remain."],
@@ -1037,10 +1836,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Reading strategy", statement: "Read questions first — plan approach." },
+              {
+                kind: "convention",
+                name: "Reading strategy",
+                statement: "Read questions first — plan approach.",
+              },
             ],
             steps: [
-              { reasoning: "Read all questions first.", working: "read", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Read all questions first.",
+                working: "read",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Read all the questions first",
             commonErrors: ["Starting immediately — no plan."],
@@ -1060,11 +1868,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time calculation", statement: "Total time divided by total marks." },
+              {
+                kind: "skill",
+                name: "Time calculation",
+                statement: "Total time divided by total marks.",
+              },
             ],
             steps: [
-              { reasoning: "80 marks in 2 hours equals 40 marks per hour.", working: "80 / 2 = 40", marks: 1, markCode: "AO2" },
-              { reasoning: "120 minutes divided by 80 equals 1.5 minutes per mark.", working: "120 / 80 = 1.5", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "80 marks in 2 hours equals 40 marks per hour.",
+                working: "80 / 2 = 40",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "120 minutes divided by 80 equals 1.5 minutes per mark.",
+                working: "120 / 80 = 1.5",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 40 marks per hour; (b) 1.5 minutes per mark",
             commonErrors: ["Mixing hours and minutes."],
@@ -1087,10 +1910,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Writing strategy", statement: "Plan before writing." },
+              {
+                kind: "convention",
+                name: "Writing strategy",
+                statement: "Plan before writing.",
+              },
             ],
             steps: [
-              { reasoning: "Planning comes first.", working: "plan", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Planning comes first.",
+                working: "plan",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Plan and brainstorm",
             commonErrors: ["Starting to write — no structure."],
@@ -1104,13 +1936,23 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Writing techniques", statement: "Plan, structure, varied sentences, proofread." },
+              {
+                kind: "convention",
+                name: "Writing techniques",
+                statement: "Plan, structure, varied sentences, proofread.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "techniques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Plan, structure, varied sentences, proofread (any two).",
+            finalAnswer:
+              "Plan, structure, varied sentences, proofread (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -1129,12 +1971,31 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Proportional allocation", statement: "Time per section proportional to marks." },
+              {
+                kind: "skill",
+                name: "Proportional allocation",
+                statement: "Time per section proportional to marks.",
+              },
             ],
             steps: [
-              { reasoning: "30 plus 40 plus 20 equals 90 marks.", working: "30 + 40 + 20 = 90", marks: 1, markCode: "AO2" },
-              { reasoning: "40 marks equals 40 minutes (1 min per mark).", working: "40 min", marks: 1, markCode: "AO2" },
-              { reasoning: "20 marks equals 20 minutes.", working: "20 min", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "30 plus 40 plus 20 equals 90 marks.",
+                working: "30 + 40 + 20 = 90",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "40 marks equals 40 minutes (1 min per mark).",
+                working: "40 min",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "20 marks equals 20 minutes.",
+                working: "20 min",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 90 marks; (b) 40 minutes; (c) 20 minutes",
             commonErrors: ["Splitting time equally."],
@@ -1157,10 +2018,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Exam strategy", statement: "Easy first — secure marks early." },
+              {
+                kind: "skill",
+                name: "Exam strategy",
+                statement: "Easy first — secure marks early.",
+              },
             ],
             steps: [
-              { reasoning: "Easy questions guarantee marks.", working: "marks", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Easy questions guarantee marks.",
+                working: "marks",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Securing marks and building confidence",
             commonErrors: ["Choosing (b) — order doesn't confuse examiner."],
@@ -1174,12 +2044,32 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time management", statement: "Allocate by marks, easy first, review buffer." },
+              {
+                kind: "skill",
+                name: "Time management",
+                statement: "Allocate by marks, easy first, review buffer.",
+              },
             ],
             steps: [
-              { reasoning: "Calculate time per mark and allocate proportionally.", working: "allocate", marks: 1, markCode: "AO2" },
-              { reasoning: "Answer easier questions first.", working: "easy", marks: 1, markCode: "AO2" },
-              { reasoning: "Leave buffer time for review.", working: "buffer", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Calculate time per mark and allocate proportionally.",
+                working: "allocate",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Answer easier questions first.",
+                working: "easy",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Leave buffer time for review.",
+                working: "buffer",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Strategy clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Allocate by marks, easy first, review buffer.",
@@ -1203,10 +2093,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Exam mistakes", statement: "Must answer the required question set." },
+              {
+                kind: "convention",
+                name: "Exam mistakes",
+                statement: "Must answer the required question set.",
+              },
             ],
             steps: [
-              { reasoning: "Wrong question set = marks lost.", working: "question set", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Wrong question set = marks lost.",
+                working: "question set",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Not answering the question set",
             commonErrors: ["Choosing (d) — checking is good."],
@@ -1226,11 +2125,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time per mark", statement: "Total time ÷ total marks." },
+              {
+                kind: "skill",
+                name: "Time per mark",
+                statement: "Total time ÷ total marks.",
+              },
             ],
             steps: [
-              { reasoning: "60 divided by 30 equals 2 minutes per mark.", working: "60 / 30 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "10 marks times 2 equals 20 minutes.", working: "10 x 2 = 20", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "60 divided by 30 equals 2 minutes per mark.",
+                working: "60 / 30 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "10 marks times 2 equals 20 minutes.",
+                working: "10 x 2 = 20",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2 minutes per mark; (b) 20 minutes",
             commonErrors: ["Forgetting to multiply by question marks."],
@@ -1242,30 +2155,102 @@ export const lesson23: Lesson = {
           totalMarks: 6,
           stem: "Prepare for the O Level English exam.",
           parts: [
-            { label: "a", prompt: "Describe your approach to the reading paper.", marks: 2 },
-            { label: "b", prompt: "Describe your approach to the writing paper.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe your approach to the reading paper.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe your approach to the writing paper.",
+              marks: 2,
+            },
             { label: "c", prompt: "How will you check your work?", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Exam preparation", statement: "Reading, writing, checking strategies." },
+              {
+                kind: "skill",
+                name: "Exam preparation",
+                statement: "Reading, writing, checking strategies.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Read questions, allocate time, answer with evidence.", working: "reading", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Plan, structure, write, check word count, proofread.", working: "writing", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Complete.", working: "complete", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Check all questions answered, proofread, verify word limits.", working: "check", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Read questions, allocate time, answer with evidence.",
+                working: "reading",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Plan, structure, write, check word count, proofread.",
+                working: "writing",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Complete.",
+                working: "complete",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Check all questions answered, proofread, verify word limits.",
+                working: "check",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) read/plan (b) plan/write/proofread (c) check all/proofread",
+            finalAnswer:
+              "(a) read/plan (b) plan/write/proofread (c) check all/proofread",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Complete.", part: "b" },
-              { level: "Level 1", marks: "0", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Complete.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["No proofreading — errors remain."],
@@ -1288,10 +2273,19 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Proofreading", statement: "Catches errors — improves accuracy." },
+              {
+                kind: "skill",
+                name: "Proofreading",
+                statement: "Catches errors — improves accuracy.",
+              },
             ],
             steps: [
-              { reasoning: "Proofreading catches mistakes.", working: "errors", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Proofreading catches mistakes.",
+                working: "errors",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** It catches errors and improves marks",
             commonErrors: ["Skipping proofreading — errors cost marks."],
@@ -1311,11 +2305,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time checking", statement: "Compare planned vs actual; reserve review." },
+              {
+                kind: "skill",
+                name: "Time checking",
+                statement: "Compare planned vs actual; reserve review.",
+              },
             ],
             steps: [
-              { reasoning: "25 minus 10 equals 15 minutes overspent.", working: "25 - 10 = 15", marks: 1, markCode: "AO2" },
-              { reasoning: "10% of 120 equals 12 review minutes.", working: "0.1 x 120 = 12", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "25 minus 10 equals 15 minutes overspent.",
+                working: "25 - 10 = 15",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "10% of 120 equals 12 review minutes.",
+                working: "0.1 x 120 = 12",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 15 minutes; (b) 12 minutes",
             commonErrors: ["Not comparing time to task requirements."],

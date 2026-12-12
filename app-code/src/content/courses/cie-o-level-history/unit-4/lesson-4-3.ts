@@ -333,7 +333,11 @@ export const lesson43: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Conscription began 1916.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Conscription began 1916.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1916",
           },
@@ -380,7 +384,10 @@ export const lesson43: Lesson = {
               { id: "a", text: "A peace treaty provision" },
               { id: "b", text: "A naval battle" },
               { id: "c", text: "A propaganda campaign" },
-              { id: "d", text: "1918-19 pandemic that killed ~50 million worldwide" },
+              {
+                id: "d",
+                text: "1918-19 pandemic that killed ~50 million worldwide",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -399,7 +406,8 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** 1918-19 pandemic that killed ~50 million worldwide",
+            finalAnswer:
+              "**(d)** 1918-19 pandemic that killed ~50 million worldwide",
             commonErrors: ["Underestimating deaths."],
           },
         },
@@ -453,7 +461,11 @@ export const lesson43: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Brest-Litovsk March 1918.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Brest-Litovsk March 1918.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1918",
           },
@@ -502,7 +514,10 @@ export const lesson43: Lesson = {
             choices: [
               { id: "a", text: "The Tsar ordered it" },
               { id: "b", text: "Russia had won the war" },
-              { id: "c", text: "The new Bolshevik government wanted to exit the war" },
+              {
+                id: "c",
+                text: "The new Bolshevik government wanted to exit the war",
+              },
               { id: "d", text: "Germany offered Russia colonies" },
             ],
             correctChoiceId: "c",
@@ -522,7 +537,8 @@ export const lesson43: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(c)** The new Bolshevik government wanted to exit the war",
+            finalAnswer:
+              "**(c)** The new Bolshevik government wanted to exit the war",
             commonErrors: ["Thinking Russia won."],
           },
         },
@@ -584,7 +600,8 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "(a) total war (b) mobilisation (c) suffering (d) Russia",
+            finalAnswer:
+              "(a) total war (b) mobilisation (c) suffering (d) Russia",
           },
         },
         {
@@ -905,7 +922,10 @@ export const lesson43: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "German message proposing Mexico attack the USA" },
+              {
+                id: "a",
+                text: "German message proposing Mexico attack the USA",
+              },
               { id: "b", text: "A British naval code" },
               { id: "c", text: "A treaty with Japan" },
               { id: "d", text: "A US declaration of war" },
@@ -927,7 +947,8 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** German message proposing Mexico attack the USA",
+            finalAnswer:
+              "**(a)** German message proposing Mexico attack the USA",
             commonErrors: ["Confusing with submarine warfare."],
           },
         },
@@ -1074,7 +1095,8 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Exhausted troops/supplies; fresh US troops arrived.",
+                reasoning:
+                  "Exhausted troops/supplies; fresh US troops arrived.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1121,7 +1143,10 @@ export const lesson43: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They won the war" },
-              { id: "b", text: "Bulgaria, Austria-Hungary and the Ottoman Empire collapsed" },
+              {
+                id: "b",
+                text: "Bulgaria, Austria-Hungary and the Ottoman Empire collapsed",
+              },
               { id: "c", text: "They joined the Allies" },
               { id: "d", text: "They invaded France" },
             ],
@@ -1142,7 +1167,8 @@ export const lesson43: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(b)** Bulgaria, Austria-Hungary and the Ottoman Empire collapsed",
+            finalAnswer:
+              "**(b)** Bulgaria, Austria-Hungary and the Ottoman Empire collapsed",
             commonErrors: ["Confusing alliances."],
           },
         },

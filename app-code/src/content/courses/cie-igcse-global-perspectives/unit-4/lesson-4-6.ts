@@ -459,9 +459,15 @@ export const lesson46: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Relative, not absolute, efficiency drives trade gains.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Relative, not absolute, efficiency drives trade gains.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** Specialise where relative efficiency is highest",
+            finalAnswer:
+              "**(d)** Specialise where relative efficiency is highest",
             commonErrors: ["Confusing with absolute advantage."],
           },
         },
@@ -486,7 +492,8 @@ export const lesson46: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Intended: protect domestic jobs/firms; side effect: higher consumer prices.",
+                reasoning:
+                  "Intended: protect domestic jobs/firms; side effect: higher consumer prices.",
                 marks: 1,
                 markCode: "A",
               },
@@ -527,7 +534,9 @@ export const lesson46: Lesson = {
           stem: "A quota allows 1,000 units of an imported good but demand is 1,500 units. What percentage of demand is blocked?",
           response: {
             type: "numeric",
-            parts: [{ label: "Percentage blocked", answer: 33.3, tolerance: 0.1 }],
+            parts: [
+              { label: "Percentage blocked", answer: 33.3, tolerance: 0.1 },
+            ],
           },
           markscheme: {
             principles: [
@@ -538,7 +547,11 @@ export const lesson46: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "(1500-1000)/1500 x 100 = 33.3%.", marks: 1, markCode: "A" },
+              {
+                reasoning: "(1500-1000)/1500 x 100 = 33.3%.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "33.3%",
             commonErrors: ["Dividing by the quota instead of demand."],
@@ -555,29 +568,35 @@ export const lesson46: Lesson = {
               {
                 kind: "principle",
                 name: "Race to the bottom",
-                statement: "Competition pressures countries to cut labour/environmental standards.",
+                statement:
+                  "Competition pressures countries to cut labour/environmental standards.",
               },
             ],
             steps: [
               {
-                reasoning: "Firms relocate to lowest-cost, weakest-regulation locations.",
+                reasoning:
+                  "Firms relocate to lowest-cost, weakest-regulation locations.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Countries compete by lowering wages/safety/environment rules.",
+                reasoning:
+                  "Countries compete by lowering wages/safety/environment rules.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Result: worker exploitation and environmental harm.",
+                reasoning:
+                  "Result: worker exploitation and environmental harm.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Global competition for investment pressures countries to weaken labour and environmental standards to attract firms.",
-            commonErrors: ["Presenting it as inevitable rather than a policy choice."],
+            commonErrors: [
+              "Presenting it as inevitable rather than a policy choice.",
+            ],
           },
         },
         {
@@ -596,22 +615,26 @@ export const lesson46: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Theory: comparative advantage suggests mutual gains.",
+                reasoning:
+                  "Theory: comparative advantage suggests mutual gains.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Reality: losers exist — import-competing industries, unskilled workers.",
+                reasoning:
+                  "Reality: losers exist — import-competing industries, unskilled workers.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Unequal bargaining power and protectionism distort outcomes.",
+                reasoning:
+                  "Unequal bargaining power and protectionism distort outcomes.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: gains are real but uneven — 'all equally' is false.",
+                reasoning:
+                  "Judgement: gains are real but uneven — 'all equally' is false.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1039,7 +1062,11 @@ export const lesson46: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "New borrowing services old debt — cycle deepens.", marks: 1, markCode: "B" },
+              {
+                reasoning: "New borrowing services old debt — cycle deepens.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Borrowing to repay old loans",
             commonErrors: ["Confusing with ordinary borrowing."],
@@ -1066,7 +1093,8 @@ export const lesson46: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Critics: imposes austerity/privatisation; supporters: ensures repayment discipline.",
+                reasoning:
+                  "Critics: imposes austerity/privatisation; supporters: ensures repayment discipline.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1118,7 +1146,11 @@ export const lesson46: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "10 x 0.70 = $7bn untied.", marks: 1, markCode: "A" },
+              {
+                reasoning: "10 x 0.70 = $7bn untied.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$7 billion",
             commonErrors: ["Reporting the tied portion instead."],
@@ -1157,7 +1189,9 @@ export const lesson46: Lesson = {
             ],
             finalAnswer:
               "Tied aid forces purchases of donor goods — often overpriced and mismatched to needs — reducing real development value.",
-            commonErrors: ["Assuming tied aid is more accountable therefore better."],
+            commonErrors: [
+              "Assuming tied aid is more accountable therefore better.",
+            ],
           },
         },
         {
@@ -1176,29 +1210,35 @@ export const lesson46: Lesson = {
             ],
             steps: [
               {
-                reasoning: "For the argument: relief can reduce incentive to reform and borrow wisely.",
+                reasoning:
+                  "For the argument: relief can reduce incentive to reform and borrow wisely.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: unsustainable debt makes development impossible regardless of governance.",
+                reasoning:
+                  "Against: unsustainable debt makes development impossible regardless of governance.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Complicating: many debts stem from shocks/odious debt, not just bad governance.",
+                reasoning:
+                  "Complicating: many debts stem from shocks/odious debt, not just bad governance.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: relief justified when paired with governance conditions.",
+                reasoning:
+                  "Judgement: relief justified when paired with governance conditions.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Relief risks moral hazard but unsustainable debt blocks development; best paired with governance reforms rather than granted unconditionally.",
-            commonErrors: ["Ignoring that debt burdens often predate current governments."],
+            commonErrors: [
+              "Ignoring that debt burdens often predate current governments.",
+            ],
           },
         },
       ],

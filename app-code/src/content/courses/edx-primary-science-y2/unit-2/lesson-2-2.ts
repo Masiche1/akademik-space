@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, magnetFigure, particleFigure, processFigure } from "../figures.ts";
 
 export const lesson112: Lesson = {
   id: "edps2-u2-lesson-2-2",
@@ -28,10 +29,12 @@ export const lesson112: Lesson = {
           {
             heading: "By source",
             body: "**Natural**: wood (trees), wool (sheep), leather (animals), stone (rocks), cotton (plants). **Manufactured**: plastic (oil), metal (ores), glass (sand), paper (wood pulp).",
+            figure: acctTable(["Key point"], [["Natural: wood (trees), wool (sheep), leather (animals), stone (rocks), cotton (…"],["Manufactured: plastic (oil), metal (ores), glass (sand), paper (wood pulp)."]], { caption: "By source" }),
           },
           {
             heading: "By properties",
             body: "Group by: transparent (glass, clear plastic) vs opaque (wood, fabric); waterproof (plastic, glass) vs absorbent (paper, fabric); magnetic (iron, steel) vs non-magnetic (plastic, wood).",
+            figure: magnetFigure("attract", { caption: "By properties" }),
           },
         ],
         keyFormulas: [
@@ -42,6 +45,7 @@ export const lesson112: Lesson = {
         workedExample: {
           problem: "Group: wood, plastic, wool, metal.",
           solution: "Natural: wood, wool; manufactured: plastic, metal.",
+          figure: acctTable(["Key point"], [["Natural: wood, wool; manufactured: plastic, metal."]], { caption: "Group: wood, plastic, wool, metal." }),
         },
       },
       questions: [
@@ -186,10 +190,12 @@ export const lesson112: Lesson = {
           {
             heading: "Changing materials",
             body: "We can change materials: **cut** (wood, paper, fabric), **bend** (plastic, metal), **melt** (chocolate, wax, some plastics), **mix** (flour + water = dough), **shape** (clay, playdough).",
+            figure: acctTable(["Key point"], [["We can change materials: cut (wood, paper, fabric), bend (plastic, metal), melt…"]], { caption: "Changing materials" }),
           },
           {
             heading: "Reversible vs permanent",
             body: "Some changes can be undone: bending paper slightly, melting chocolate then cooling (reversible). Some are permanent: cutting wood, burning paper, mixing chemicals.",
+            figure: processFigure([{"title":"Some changes can be undone: bending…","icon":"arrow-right"},{"title":"Some are permanent: cutting wood, b…","icon":"flask"}], { caption: "Reversible vs permanent" }),
           },
         ],
         keyFormulas: [
@@ -200,6 +206,7 @@ export const lesson112: Lesson = {
         workedExample: {
           problem: "Is melting chocolate reversible?",
           solution: "Yes — it solidifies again when cooled.",
+          figure: particleFigure("solid", { caption: "Is melting chocolate reversible?" }),
         },
       },
       questions: [
@@ -325,6 +332,42 @@ export const lesson112: Lesson = {
             finalAnswer:
               "Clay can be shaped/moulded while soft, then fired to harden — e.g. a bowl or pot",
             commonErrors: ["Incomplete or no example."],
+          },
+        },
+        {
+          id: "edps2-u2-ch-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Grouping Materials — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

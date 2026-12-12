@@ -35,6 +35,22 @@ export const lesson73: Lesson = {
           {
             heading: "Reading carefully",
             body: "Break problems into steps. 'Half of the class of 28, then a quarter of those leave' → 28÷2=14, 14÷4=3.5? Not whole — check numbers. 'Two thirds of 45 sweets are eaten, then half the remainder' → 30 eaten, 15 left, half of 15 = 7.5? Check again — use clean numbers.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Pizza slice steps",
+                  columns: ["Step", "Working"],
+                  rows: [
+                    ["Start", "12 slices"],
+                    ["Half eaten", "12 ÷ 2 = 6 eaten; 6 left"],
+                    ["A third of remainder", "6 ÷ 3 = 2 eaten; 4 left"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption: "Each step works on the result of the previous step.",
+            },
           },
           {
             heading: "Mixing operations",
@@ -56,6 +72,22 @@ export const lesson73: Lesson = {
           problem:
             "A pizza has 12 slices. Half are eaten. Of the remainder, a third are eaten. How many slices left?",
           solution: "12÷2=6 eaten; 6 left; 6÷3=2 eaten; 6−2=4 left.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "12 pizza slices",
+                columns: ["Stage", "Eaten", "Left"],
+                rows: [
+                  ["Start", "—", "12"],
+                  ["After half eaten", "6", "6"],
+                  ["After a third of remainder", "2", "4"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "Track 'eaten' and 'left' at every stage.",
+          },
         },
       },
       questions: [
@@ -232,6 +264,62 @@ export const lesson73: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm6-u2-ps-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table tracks a problem in stages. How many marbles does the bag finally hold?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Tracking marbles",
+                columns: ["Stage", "Working", "Marbles"],
+                rows: [
+                  ["Start", "—", "48"],
+                  ["Half removed", "48 ÷ 2", "?"],
+                  ["A third of remainder added back", "+8", "32"],
+                ],
+              },
+            ],
+            caption:
+              "Find the missing middle stage first, then the final total.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Final marbles", answer: 32 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multi-step problem",
+                statement: "48 ÷ 2 = 24 left; 24 + 8 = 32.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Half of 48 = 24 removed, so 24 remain.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A third of the remainder added back: 24 + 8 = 32.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 32 marbles.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "32",
+            commonErrors: [
+              "Adding 8 to 48 before halving — follow the order in the table.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -244,6 +332,21 @@ export const lesson73: Lesson = {
           {
             heading: "Expressions",
             body: "Algebra uses letters for unknowns: 3x means 3 × x. x + 5 is 'x plus 5'. Substitute values: if x=4, then 3x+5 = 12+5 = 17. Simplify: 2x + 3x = 5x; x + x = 2x.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Substituting into 3x + 5",
+                  columns: ["x", "3x + 5"],
+                  rows: [
+                    ["1", "8"],
+                    ["2", "11"],
+                    ["4", "17"],
+                  ],
+                },
+              ],
+              caption: "Replace the letter with each value and evaluate.",
+            },
           },
           {
             heading: "One-step equations",
@@ -260,6 +363,22 @@ export const lesson73: Lesson = {
         workedExample: {
           problem: "Solve 4x = 28.",
           solution: "x = 28 ÷ 4 = 7. Check: 4 × 7 = 28. ✓",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving 4x = 28",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Start", "$4x = 28$"],
+                  ["Divide both sides by 4", "$x = 7$"],
+                  ["Check", "$4 \\times 7 = 28$ ✓"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "Do the inverse operation to both sides, then check.",
+          },
         },
       },
       questions: [
@@ -423,6 +542,69 @@ export const lesson73: Lesson = {
             finalAnswer: "2x + 5 = 21; x = 8; check 16+5=21 ✓",
             commonErrors: [
               "For part (b): dividing 21 by 2 directly instead of isolating 2x first.",
+            ],
+          },
+        },
+        {
+          id: "edpm6-u2-al-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table lists candidate solutions for 3x + 2 = 14. Which row is correct?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Candidate solutions",
+                columns: ["x", "3x + 2"],
+                rows: [
+                  ["2", "8"],
+                  ["3", "11"],
+                  ["4", "14"],
+                  ["5", "17"],
+                ],
+              },
+            ],
+            caption:
+              "Substitute each value into 3x + 2 and find which equals 14.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "x = 2" },
+              { id: "b", text: "x = 3" },
+              { id: "c", text: "x = 4" },
+              { id: "d", text: "x = 5" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Check by substitution",
+                statement: "From the table, only x = 4 gives 14.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 × 4 + 2 = 12 + 2 = 14. ✓",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: x = 4.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Verified against the equation.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "x = 4",
+            commonErrors: [
+              "Choosing x = 3 because 3 × 3 + 2 = 11 is closer — check the exact value.",
             ],
           },
         },

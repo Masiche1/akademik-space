@@ -273,7 +273,13 @@ export const lesson62: Lesson = {
                 statement: "Low serotonin → depression/anxiety.",
               },
             ],
-            steps: [{ reasoning: "Serotonin linked to depression.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Serotonin linked to depression.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(d)** Serotonin",
             commonErrors: ["Confusing with dopamine hypothesis."],
           },
@@ -301,7 +307,13 @@ export const lesson62: Lesson = {
                 statement: "Inhibitory neurotransmitter; benzos enhance it.",
               },
             ],
-            steps: [{ reasoning: "Benzodiazepines enhance GABA.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Benzodiazepines enhance GABA.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(a)** GABA",
             commonErrors: ["Confusing with SSRIs."],
           },
@@ -323,7 +335,13 @@ export const lesson62: Lesson = {
                 statement: "MZ ~50% vs DZ ~15% for schizophrenia.",
               },
             ],
-            steps: [{ reasoning: "MZ concordance about 50%.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "MZ concordance about 50%.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "50%",
             commonErrors: ["Confusing MZ and DZ rates."],
           },
@@ -380,8 +398,16 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Dopamine hypothesis → block dopamine.", marks: 1, markCode: "AO1" },
-              { reasoning: "Targets positive symptoms.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Dopamine hypothesis → block dopamine.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Targets positive symptoms.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(d)** blocking dopamine receptors",
             commonErrors: ["Confusing with SSRIs."],
@@ -408,7 +434,11 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Serotonin, dopamine, GABA.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Serotonin, dopamine, GABA.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "MZ concordance ~50%.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "(a) 3 (b) 50%",
@@ -435,12 +465,22 @@ export const lesson62: Lesson = {
               {
                 kind: "definition",
                 name: "Brain structure",
-                statement: "Schizophrenia: enlarged ventricles, reduced grey matter.",
+                statement:
+                  "Schizophrenia: enlarged ventricles, reduced grey matter.",
               },
             ],
             steps: [
-              { reasoning: "Structural changes in schizophrenia.", marks: 1, markCode: "AO1" },
-              { reasoning: "Depression shows hippocampus/amygdala changes instead.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Structural changes in schizophrenia.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Depression shows hippocampus/amygdala changes instead.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(b)** schizophrenia",
             commonErrors: ["Confusing with depression findings."],
@@ -468,8 +508,16 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "MZ schizophrenia ~50%.", marks: 1, markCode: "AO1" },
-              { reasoning: "DZ schizophrenia ~15%.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "MZ schizophrenia ~50%.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "DZ schizophrenia ~15%.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "MZ depression ~40%.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "(a) 50% (b) 15% (c) 40%",
@@ -486,7 +534,10 @@ export const lesson62: Lesson = {
             choices: [
               { id: "a", text: "neurotransmitters do not exist" },
               { id: "b", text: "genes completely determine illness" },
-              { id: "c", text: "genes interact with environmental stressors (diathesis-stress model)" },
+              {
+                id: "c",
+                text: "genes interact with environmental stressors (diathesis-stress model)",
+              },
               { id: "d", text: "the brain has no role in illness" },
             ],
             correctChoiceId: "c",
@@ -500,10 +551,19 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Concordance < 100% shows environment matters.", marks: 1, markCode: "AO1" },
-              { reasoning: "Diathesis-stress interaction.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Concordance < 100% shows environment matters.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Diathesis-stress interaction.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** genes interact with environmental stressors (diathesis-stress model)",
+            finalAnswer:
+              "**(c)** genes interact with environmental stressors (diathesis-stress model)",
             commonErrors: ["Claiming genetic determinism."],
           },
         },
@@ -561,8 +621,16 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Cortisol = stress hormone.", marks: 1, markCode: "AO1" },
-              { reasoning: "Chronic stress dysregulates it.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Cortisol = stress hormone.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Chronic stress dysregulates it.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(c)** the body's main stress hormone",
             commonErrors: ["Confusing hormone with neurotransmitter."],
@@ -584,12 +652,14 @@ export const lesson62: Lesson = {
             ],
             steps: [
               {
-                reasoning: "SSRIs raise serotonin → help depression (serotonin hypothesis).",
+                reasoning:
+                  "SSRIs raise serotonin → help depression (serotonin hypothesis).",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Antipsychotics block dopamine → reduce positive symptoms.",
+                reasoning:
+                  "Antipsychotics block dopamine → reduce positive symptoms.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -840,7 +910,13 @@ export const lesson62: Lesson = {
                 statement: "White rat + loud noise → conditioned fear.",
               },
             ],
-            steps: [{ reasoning: "Neutral stimulus paired with fear.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Neutral stimulus paired with fear.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(a)** Classical conditioning of fear",
             commonErrors: ["Confusing with operant conditioning."],
           },
@@ -853,7 +929,10 @@ export const lesson62: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "applying one negative experience to all situations" },
+              {
+                id: "a",
+                text: "applying one negative experience to all situations",
+              },
               { id: "b", text: "blaming other people for everything" },
               { id: "c", text: "ignoring all emotions" },
               { id: "d", text: "focusing only on positive events" },
@@ -868,8 +947,15 @@ export const lesson62: Lesson = {
                 statement: "One bad event → all situations.",
               },
             ],
-            steps: [{ reasoning: "Overgeneralisation definition.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(a)** applying one negative experience to all situations",
+            steps: [
+              {
+                reasoning: "Overgeneralisation definition.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(a)** applying one negative experience to all situations",
             commonErrors: ["Confusing with catastrophising."],
           },
         },
@@ -890,7 +976,9 @@ export const lesson62: Lesson = {
                 statement: "Negative self, world, future.",
               },
             ],
-            steps: [{ reasoning: "Three components.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Three components.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "3",
             commonErrors: ["Counting distortions instead."],
           },
@@ -917,7 +1005,11 @@ export const lesson62: Lesson = {
             ],
             steps: [
               { reasoning: "Self, world, future.", marks: 1, markCode: "AO1" },
-              { reasoning: "Learning, cognitive, psychodynamic.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Learning, cognitive, psychodynamic.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 3",
             commonErrors: ["Mixing concepts."],
@@ -947,7 +1039,12 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Compulsion removes anxiety = negative reinforcement.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Compulsion removes anxiety = negative reinforcement.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Behaviour repeats.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "**(a)** Negative reinforcement",
@@ -975,8 +1072,16 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Three triad components.", marks: 1, markCode: "AO1" },
-              { reasoning: "Classical, operant, social.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Three triad components.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Classical, operant, social.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 3",
             commonErrors: ["Omitting social learning."],
@@ -1006,8 +1111,16 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Depressive attributions are self-blaming.", marks: 1, markCode: "AO1" },
-              { reasoning: "Stable and global = lasting, everywhere.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Depressive attributions are self-blaming.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Stable and global = lasting, everywhere.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(b)** internal, stable and global",
             commonErrors: ["Reversing the dimensions."],
@@ -1036,8 +1149,16 @@ export const lesson62: Lesson = {
             ],
             steps: [
               { reasoning: "Self, world, future.", marks: 1, markCode: "AO1" },
-              { reasoning: "Classical, operant, social.", marks: 1, markCode: "AO1" },
-              { reasoning: "Three distortions named.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Classical, operant, social.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Three distortions named.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 3 (c) 3",
             commonErrors: ["Mixing theory categories."],
@@ -1067,8 +1188,16 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Freud: depression = inward anger.", marks: 1, markCode: "AO1" },
-              { reasoning: "From unresolved childhood conflicts.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Freud: depression = inward anger.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "From unresolved childhood conflicts.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(c)** anger turned inward",
             commonErrors: ["Confusing with Beck's cognitive view."],
@@ -1097,7 +1226,11 @@ export const lesson62: Lesson = {
             ],
             steps: [
               { reasoning: "Self, world, future.", marks: 1, markCode: "AO1" },
-              { reasoning: "Classical, operant, social.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Classical, operant, social.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Id, ego, superego.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "(a) 3 (b) 3 (c) 3",
@@ -1114,7 +1247,10 @@ export const lesson62: Lesson = {
             choices: [
               { id: "a", text: "well supported by experimental evidence" },
               { id: "b", text: "based on twin studies" },
-              { id: "c", text: "unfalsifiable and difficult to test scientifically" },
+              {
+                id: "c",
+                text: "unfalsifiable and difficult to test scientifically",
+              },
               { id: "d", text: "too easy to verify" },
             ],
             correctChoiceId: "c",
@@ -1128,10 +1264,19 @@ export const lesson62: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Unconscious processes hard to measure.", marks: 1, markCode: "AO1" },
-              { reasoning: "No testable predictions.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Unconscious processes hard to measure.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "No testable predictions.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** unfalsifiable and difficult to test scientifically",
+            finalAnswer:
+              "**(c)** unfalsifiable and difficult to test scientifically",
             commonErrors: ["Claiming strong empirical support."],
           },
         },
@@ -1151,7 +1296,8 @@ export const lesson62: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Learning: depression via conditioning/modelled behaviour.",
+                reasoning:
+                  "Learning: depression via conditioning/modelled behaviour.",
                 marks: 1,
                 markCode: "AO1",
               },

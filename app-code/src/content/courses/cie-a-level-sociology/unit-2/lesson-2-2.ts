@@ -299,7 +299,10 @@ export const lesson22: Lesson = {
                 id: "b",
                 text: "A group whose values oppose the mainstream culture",
               },
-              { id: "c", text: "A group with distinct values within the culture" },
+              {
+                id: "c",
+                text: "A group with distinct values within the culture",
+              },
               { id: "d", text: "The dominant culture of a society" },
             ],
             correctChoiceId: "b",
@@ -578,7 +581,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It has no distinct values" },
-              { id: "b", text: "It exists within and accepts mainstream values" },
+              {
+                id: "b",
+                text: "It exists within and accepts mainstream values",
+              },
               {
                 id: "c",
                 text: "It opposes mainstream values rather than coexisting with them",
@@ -615,10 +621,15 @@ export const lesson22: Lesson = {
             { label: "a", prompt: "Define culture.", marks: 1 },
             { label: "b", prompt: "Define material culture.", marks: 1 },
             { label: "c", prompt: "Explain social identity.", marks: 2 },
-            { label: "d", prompt: "Contrast subculture and counterculture.", marks: 2 },
+            {
+              label: "d",
+              prompt: "Contrast subculture and counterculture.",
+              marks: 2,
+            },
             {
               label: "e",
-              prompt: "Suggest how a youth group could be both a subculture and develop countercultural elements.",
+              prompt:
+                "Suggest how a youth group could be both a subculture and develop countercultural elements.",
               marks: 4,
             },
           ],
@@ -1282,7 +1293,11 @@ export const lesson22: Lesson = {
           stem: "Deviance and social control.",
           parts: [
             { label: "a", prompt: "Define deviance.", marks: 1 },
-            { label: "b", prompt: "Explain the functionalist view of deviance.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Explain the functionalist view of deviance.",
+              marks: 2,
+            },
             {
               label: "c",
               prompt: "Explain what is meant by secondary deviance.",
@@ -1291,7 +1306,8 @@ export const lesson22: Lesson = {
             { label: "d", prompt: "Explain Merton's strain theory.", marks: 2 },
             {
               label: "e",
-              prompt: "Suggest how informal and formal social control work together.",
+              prompt:
+                "Suggest how informal and formal social control work together.",
               marks: 3,
             },
           ],

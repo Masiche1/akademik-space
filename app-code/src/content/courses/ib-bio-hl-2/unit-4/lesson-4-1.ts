@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "biohl-u4-lesson-4-1",
@@ -48,14 +54,77 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "The three modes of phenotypic selection",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 100],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [1, 5], [3, 40], [4.5, 95], [6, 40], [8, 5],
+                  ],
+                  label: "Original distribution",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [3, 8], [5, 45], [7, 95], [8.5, 70], [9.5, 15],
+                  ],
+                  label: "Directional — mean shifts",
+                  dashed: true,
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [3, 60], [4.5, 30], [6, 8], [7.5, 30], [9, 60],
+                  ],
+                  label: "Stabilising — variance narrows",
+                  dashed: true,
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [1, 60], [2.5, 15], [4, 8], [6, 8], [7.5, 15], [9, 60],
+                  ],
+                  label: "Disruptive — variance widens",
+                  dashed: true,
+                },
+              ],
+              caption:
+                "The three modes of phenotypic selection acting on a bell-shaped distribution",
+            }),
             body: "When a population's phenotype distribution is bell-shaped, selection can act in three ways. **Directional selection** favours one extreme, so the distribution mean shifts while variance is roughly maintained — antibiotic resistance in bacteria and larger beaks in Galápagos finches during drought are examples. **Stabilising selection** favours intermediates and selects against both extremes, narrowing the distribution — human birth mass is a classic case, since very small and very large babies have lower survival. **Disruptive selection** favours both extremes and selects against intermediates, widening the distribution — it can eventually split a population into two forms and is thought to contribute to speciation.",
           },
           {
             heading: "Fitness and the response to selection",
+            figure: acctTable(
+              ["Genotype", "Frequency $f_i$", "Fitness $w_i$", "Contribution $w_i f_i$"],
+              [
+                ["$AA$", "$0.25$", "$1.00$", "$0.25$"],
+                ["$Aa$", "$0.50$", "$0.90$", "$0.45$"],
+                ["$aa$", "$0.25$", "$0.80$", "$0.20$"],
+                ["Mean fitness $\\bar{w}$", "", "", "$0.90$"],
+              ],
+              {
+                title: "Mean fitness $\\bar{w} = \\sum w_i f_i$",
+                strongRows: [3],
+                caption:
+                  "Genotype frequencies weighted by fitness give the population's mean fitness",
+              },
+            ),
             body: "Selection acts on **relative fitness** $w$, the survival and reproductive success of a variant compared with the fittest variant in the population. The mean fitness of the population is $\\bar{w}=\\sum w_i f_i$, where $f_i$ is the frequency of genotype $i$. When selection favours one allele, its frequency rises and the less fit allele is removed — unless it is maintained by another force such as mutation or heterozygote advantage.",
           },
           {
             heading: "Industrial melanism and antibiotic resistance",
+            figure: processFigure(
+              [
+                { title: "Variation", subtitle: "Pale and dark morphs exist", icon: "git-branch" },
+                { title: "Selection", subtitle: "Birds remove pale moths", icon: "circle-dot" },
+                { title: "Inheritance", subtitle: "Dark allele rises", icon: "dna" },
+                { title: "Frequency", subtitle: "Dark morph over 90%", icon: "check-circle" },
+              ],
+              { caption: "Industrial melanism — directional selection in peppered moths" },
+            ),
             body: "The peppered moth is the textbook case of **directional selection**: before industrialisation the pale morph was camouflaged on lichen-covered bark; after soot blackened trees, bird predation selected against pale moths and the dark morph rose from about $1\\%$ to over $90\\%$ in some areas. The same logic explains **antibiotic resistance**: susceptible bacteria are killed while resistant mutants survive and reproduce, so resistance alleles spread rapidly through horizontal gene transfer as well as selection.",
           },
         ],
@@ -78,6 +147,32 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "In a population of 2000 snails, shell colour ranges from pale to dark. After a drought that kills dark-shelled snails (which overheat) but favours pale shells, the proportion of dark morphs falls from $60\\%$ to $20\\%$ in one generation. Identify the mode of selection and explain the change.",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 100],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 8], [3, 45], [4.5, 90], [6, 70], [8, 35], [9.5, 10],
+                ],
+                label: "Before drought",
+              },
+              {
+                kind: "points",
+                points: [
+                  [1, 30], [2.5, 75], [4, 95], [5.5, 60], [7, 30], [8.5, 10],
+                ],
+                label: "After drought",
+                dashed: true,
+              },
+            ],
+            points: [
+              { at: [8, 35], label: "Dark morph 60%", labelOffset: [0, -14] },
+              { at: [4, 95], label: "Pale favoured", labelOffset: [0, 14] },
+            ],
+            caption: "Shell-colour distribution shifts towards pale after the drought",
+          }),
           solution:
             "This is **directional selection**: the environment (drought/heat) favoured one extreme phenotype — pale shells — over the other. Dark-shelled snails had lower relative fitness, so fewer survived to reproduce and the frequency of the dark phenotype fell from $0.60$ to $0.20$ in one generation, shifting the distribution mean towards paleness.",
         },
@@ -571,6 +666,15 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "A diploid population of $500$ beetles has recessive allele frequency $q = 0.30$. After one generation of selection, $q$ has risen to $0.45$. Calculate the number of copies of the recessive allele in the gene pool before selection, after selection, and the increase in copies.",
+          figure: acctTable(
+            ["Stage", "Allele frequency $q$", "Copies of recessive allele"],
+            [
+              ["Before selection", "$0.30$", "$2 \\times 500 \\times 0.30 = 300$"],
+              ["After selection", "$0.45$", "$2 \\times 500 \\times 0.45 = 450$"],
+              ["Increase", "$+0.15$", "$150$ copies"],
+            ],
+            { caption: "Recessive allele copies in a diploid gene pool of $1000$ alleles" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -623,6 +727,16 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 2,
           stem: "Genotype frequencies are $AA = 0.25$, $Aa = 0.50$, $aa = 0.25$ with fitnesses $w_{AA} = 1.00$, $w_{Aa} = 0.90$, $w_{aa} = 0.80$. Calculate the mean fitness $\\bar{w}$ of the population.",
+          figure: acctTable(
+            ["Genotype", "Frequency $f_i$", "Fitness $w_i$", "$w_i f_i$"],
+            [
+              ["$AA$", "$0.25$", "$1.00$", "$0.25$"],
+              ["$Aa$", "$0.50$", "$0.90$", "$0.45$"],
+              ["$aa$", "$0.25$", "$0.80$", "$0.20$"],
+              ["$\\bar{w}$", "", "", "$0.90$"],
+            ],
+            { caption: "Mean fitness $\\bar{w} = \\sum w_i f_i$" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "$\\bar{w}$", answer: 0.9 }],
@@ -664,6 +778,15 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "In a moth population, pale morphs produce on average $120$ offspring per female per generation and dark morphs produce $84$, with equal survival to adulthood. Calculate the relative fitness of the dark morph and the percentage reduction in its reproductive output compared with the pale morph.",
+          figure: acctTable(
+            ["Morph", "Offspring per female", "Relative fitness $w$"],
+            [
+              ["Pale (fittest)", "$120$", "$1.00$"],
+              ["Dark", "$84$", "$\\frac{84}{120} = 0.70$"],
+              ["Reduction", "$120 - 84 = 36$", "$\\frac{36}{120} = 30\\%$"],
+            ],
+            { caption: "Relative fitness of dark versus pale moth morphs" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -788,6 +911,15 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "In a soot-darkened wood, $360$ of $400$ moths are the dark morph; in a nearby unpolluted wood, $10$ of $200$ moths are dark. Calculate the frequency of the dark morph in each wood and the difference between the two frequencies.",
+          figure: acctTable(
+            ["Wood", "Total moths", "Dark morphs", "Frequency"],
+            [
+              ["Soot-darkened", "$400$", "$360$", "$\\frac{360}{400} = 0.90$"],
+              ["Unpolluted", "$200$", "$10$", "$\\frac{10}{200} = 0.05$"],
+              ["Difference", "", "", "$0.90 - 0.05 = 0.85$"],
+            ],
+            { caption: "Dark-morph frequencies in polluted and unpolluted woods" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -963,6 +1095,15 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 2,
           stem: "A recessive lethal allele $a$ is lethal when homozygous. In a large population in Hardy-Weinberg proportions, the frequency of allele $a$ is $q = 0.20$. What proportion of individuals are expected to die each generation because they are homozygous $aa$?",
+          figure: acctTable(
+            ["Genotype", "Frequency", "Viability"],
+            [
+              ["$AA$", "$p^2 = 0.64$", "Survives"],
+              ["$Aa$", "$2pq = 0.32$", "Survives"],
+              ["$aa$ (lethal)", "$q^2 = 0.04$", "Dies — $4\\%$"],
+            ],
+            { caption: "Hardy-Weinberg genotype frequencies with $q = 0.20$" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Proportion of $aa$ individuals", answer: 0.04 }],
@@ -1005,6 +1146,15 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "Under directional selection, the frequency of allele $a$ in a population falls from $0.40$ to $0.30$ in one generation. Calculate the change in allele frequency, express it as a percentage-point decrease, and state the frequencies of the dominant allele $A$ before and after selection.",
+          figure: acctTable(
+            ["Allele", "Before selection", "After selection"],
+            [
+              ["Recessive $a$ ($q$)", "$0.40$", "$0.30$"],
+              ["Dominant $A$ ($p = 1 - q$)", "$0.60$", "$0.70$"],
+              ["Change in $q$", "", "$\\Delta q = -0.10$ ($10$ pp decrease)"],
+            ],
+            { caption: "Allele-frequency change under directional selection" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1197,14 +1347,52 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Sexual selection",
+            figure: compareTables(
+              {
+                title: "Intrasexual selection",
+                columns: ["Feature", "Example"],
+                rows: [
+                  ["Same-sex competition for mates", "Stag beetle horns, elephant seal fights"],
+                  ["Winners gain reproductive access", "Territory-holding males mate more"],
+                  ["Can be costly to survive", "Weapons and size attract predators"],
+                ],
+              },
+              {
+                title: "Intersexual selection",
+                columns: ["Feature", "Example"],
+                rows: [
+                  ["Mate choice by opposite sex", "Females choosing tailed peacocks"],
+                  ["Ornaments and displays evolve", "Peacock tail, bird song"],
+                  ["Can reduce survival", "Bright plumage attracts predators"],
+                ],
+              },
+              { caption: "Two forms of sexual selection" },
+            ),
             body: "**Intrasexual selection** is competition between members of the same sex for access to mates — stag beetle horns and elephant seal fights are examples where large weapons win. **Intersexual selection** arises when one sex (usually females) chooses mates based on traits such as bright plumage or elaborate tails; the peacock's tail is the classic case. These traits can evolve even when they reduce survival — the **runaway selection** hypothesis explains this via a genetic correlation between the trait and preference. The **handicap principle** argues that a costly trait honestly signals genetic quality because only high-quality males can afford it.",
           },
           {
             heading: "Balancing selection",
+            figure: acctTable(
+              ["Mechanism", "How it maintains variation", "Example"],
+              [
+                ["Heterozygote advantage", "$w_{Aa} > w_{AA}$ and $w_{Aa} > w_{aa}$", "Sickle-cell allele and malaria resistance"],
+                ["Frequency-dependent selection", "Rare morphs have higher fitness", "Left- and right-mouthed cichlid fish"],
+              ],
+              { caption: "Mechanisms of balancing selection" },
+            ),
             body: "When two or more alleles are maintained at stable frequencies, the cause is usually **balancing selection**. **Heterozygote advantage** occurs when the heterozygote outperforms both homozygotes — sickle-cell trait and malaria resistance is the standard example, maintaining the $HbS$ allele at $5-15\\%$ in endemic regions. **Frequency-dependent selection** favours whichever variant is currently rare, as in left- and right-mouthed scale-eating cichlid fish, where rare mouth morphs enjoy an advantage because prey fish are adapted to the common morph.",
           },
           {
             heading: "Sexual selection versus natural selection",
+            figure: processFigure(
+              [
+                { title: "Ornament", subtitle: "Tail grows via mate choice", icon: "circle-dot" },
+                { title: "Cost", subtitle: "Predation and flight cost", icon: "x-circle" },
+                { title: "Benefit", subtitle: "More matings for males", icon: "check-circle" },
+                { title: "Dimorphism", subtitle: "Males and females diverge", icon: "git-branch" },
+              ],
+              { caption: "Sexual selection can oppose natural selection, producing dimorphism" },
+            ),
             body: "Sexual selection can oppose natural selection: a bright tail attracts predators but also mates. Because it acts on one sex only, it produces **sexual dimorphism** — large differences between males and females. Evaluations should note that sexual selection is still a form of natural selection (it is differential reproductive success), but the selecting agent is mates rather than the environment.",
           },
         ],
@@ -1228,6 +1416,28 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "In a lake, cichlid fish exist as left-mouthed and right-mouthed morphs. When left-mouthed fish dominate, most prey approach from the right side, so right-mouthed predators catch more prey. Explain how this maintains both morphs.",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 100],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 60], [3, 62], [5, 58], [7, 60], [9, 61],
+                ],
+                label: "Left-mouthed frequency",
+              },
+              {
+                kind: "points",
+                points: [
+                  [1, 40], [3, 38], [5, 42], [7, 40], [9, 39],
+                ],
+                label: "Right-mouthed frequency",
+                dashed: true,
+              },
+            ],
+            caption: "Negative frequency-dependent selection keeps both mouth morphs near equilibrium",
+          }),
           solution:
             "This is **frequency-dependent selection**: the rarer mouth morph has higher fitness because prey are adapted to evade the common morph's attack direction. As one morph becomes rare it gains an advantage, its frequency rises, then the other morph becomes rare and gains the advantage — oscillating around an equilibrium so both morphs persist.",
         },
@@ -1727,6 +1937,16 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "In a malaria-endemic region in Hardy-Weinberg proportions, the frequency of the sickle-cell allele $HbS$ is $q = 0.10$. Calculate the frequency of heterozygous carriers ($HbAS$), the frequency of sickle-cell anaemia homozygotes ($HbSS$), and the difference between these frequencies.",
+          figure: acctTable(
+            ["Genotype", "Formula", "Frequency"],
+            [
+              ["$HbAA$", "$p^2 = 0.81$", "Normal"],
+              ["$HbAS$ carriers", "$2pq = 2(0.9)(0.1)$", "$0.18$"],
+              ["$HbSS$ affected", "$q^2 = 0.01$", "$0.01$"],
+              ["Difference $HbAS - HbSS$", "", "$0.17$"],
+            ],
+            { caption: "Sickle-cell genotype frequencies with $p = 0.90$, $q = 0.10$" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1777,6 +1997,15 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 2,
           stem: "A sample of $250$ cichlid fish from a lake contains $200$ left-mouthed and $50$ right-mouthed individuals. Calculate the frequency of each mouth morph.",
+          figure: acctTable(
+            ["Morph", "Count", "Frequency"],
+            [
+              ["Left-mouthed", "$200$", "$\\frac{200}{250} = 0.80$"],
+              ["Right-mouthed", "$50$", "$\\frac{50}{250} = 0.20$"],
+              ["Total", "$250$", "$1.00$"],
+            ],
+            { caption: "Mouth-morph frequencies in a sample of $250$ cichlid fish" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1822,6 +2051,15 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "Male birds carrying an ornament allele have $90\\%$ of the survival of unornamented males because predators target them more often, but ornamented males achieve $1.5$ times as many matings. Assuming survival and mating success act independently, estimate the net relative fitness of ornamented males compared with unornamented males.",
+          figure: acctTable(
+            ["Component", "Ornamented male", "Unornamented male"],
+            [
+              ["Survival", "$0.90$", "$1.00$"],
+              ["Mating success", "$1.50$", "$1.00$"],
+              ["Net relative fitness", "$0.90 \\times 1.5 = 1.35$", "$1.00$"],
+            ],
+            { caption: "Net fitness combines viability and mating success multiplicatively" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1938,6 +2176,16 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "In a population with heterozygote advantage, genotype frequencies are $AA = 0.25$, $Aa = 0.50$, $aa = 0.25$ and fitnesses are $w_{AA} = 0.80$, $w_{Aa} = 1.00$, $w_{aa} = 0.60$. Calculate the mean fitness $\\bar{w}$ of the population.",
+          figure: acctTable(
+            ["Genotype", "Frequency $f_i$", "Fitness $w_i$", "$w_i f_i$"],
+            [
+              ["$AA$", "$0.25$", "$0.80$", "$0.20$"],
+              ["$Aa$ (highest fitness)", "$0.50$", "$1.00$", "$0.50$"],
+              ["$aa$", "$0.25$", "$0.60$", "$0.15$"],
+              ["$\\bar{w}$", "", "", "$0.85$"],
+            ],
+            { caption: "Mean fitness under heterozygote advantage" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "$\\bar{w}$", answer: 0.85 }],
@@ -2108,6 +2356,15 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "In a population of $200$ birds, $180$ carry the common colour morph and $20$ carry a rare morph. Predators have a search image for the common morph: about $40\\%$ of common-morph birds and $5\\%$ of rare-morph birds are eaten each season. Calculate the expected number of deaths from predation for each morph and the total deaths.",
+          figure: acctTable(
+            ["Morph", "Number", "Predation rate", "Expected deaths"],
+            [
+              ["Common (search image)", "$180$", "$40\\%$", "$72$"],
+              ["Rare", "$20$", "$5\\%$", "$1$"],
+              ["Total", "$200$", "", "$73$"],
+            ],
+            { caption: "Predation deaths by morph — rare morphs suffer less" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -2158,6 +2415,15 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 2,
           stem: "In a population of ungulates, adult males have a mean mass of $45\\text{ kg}$ and adult females a mean mass of $30\\text{ kg}$. Calculate the absolute difference in mean mass and express the male mean as a percentage above the female mean.",
+          figure: acctTable(
+            ["Sex", "Mean mass", "Difference from female mean"],
+            [
+              ["Male", "$45\\text{ kg}$", "$45 - 30 = 15\\text{ kg}$"],
+              ["Female", "$30\\text{ kg}$", "baseline $0$"],
+              ["Percentage above", "", "$\\frac{15}{30} \\times 100 = 50\\%$"],
+            ],
+            { caption: "Sexual dimorphism in adult ungulate mass" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -2303,6 +2569,76 @@ export const lesson41: Lesson = {
               "Calling the trait useless — persistence implies a net selective benefit through reproduction.",
             ],
             examinerNote: "M1 A1 (a), M1 A1 (b), R1 A1 (c).",
+          },
+        },
+        {
+          id: "biohl-u4-sexual-balancing-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Modes of Natural Selection, the figure tabulates four recorded sample counts. Calculate the range, the mean count, and the percentage decrease from the first to the last sample.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded biological values",
+                columns: ["Sample", "Count", "Unit"],
+                rows: [
+                  ["Sample 1", "120", "individuals"],
+                  ["Sample 2", "80", "individuals"],
+                  ["Sample 3", "60", "individuals"],
+                  ["Sample 4", "40", "individuals"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Range of counts", answer: 80, unit: "individuals" },
+              { label: "Mean count", answer: 75, unit: "individuals" },
+              {
+                label: "Percentage decrease from first to last sample",
+                answer: 66.7,
+                tolerance: 0.1,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest count is $120$ and the smallest is $40$, so the range is $120 - 40 = 80$.",
+                working: "120 - 40 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(120 + 80 + 60 + 40)/4 = 300/4 = 75$.",
+                working: "\\frac{120+80+60+40}{4} = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(120 - 40)/120 \\times 100 = 66.7\\%$.",
+                working: "\\frac{120-40}{120} \\times 100 = 66.7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80$ individuals; $75$ individuals; $66.7\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

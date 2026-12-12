@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cycleFigure, dataGraph, forcesFigure, particleFigure, seasonsFigure, shadowFigure } from "../figures.ts";
 
 export const lesson93: Lesson = {
   id: "s7-u9-lesson-9-3",
@@ -56,10 +57,12 @@ export const lesson93: Lesson = {
           {
             heading: "Complete water cycle",
             body: "The water cycle has several interconnected processes:\n\n- **Evaporation**: liquid water → vapor (oceans, lakes, rivers).\n- **Transpiration**: water vapor released from plants.\n- **Condensation**: vapor → liquid droplets (clouds).\n- **Precipitation**: rain, snow, sleet, hail.\n- **Runoff**: water flows over land to rivers and oceans.\n- **Infiltration**: water seeps into ground (groundwater).\n- **Collection**: water gathers in oceans, lakes, groundwater.",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "Complete water cycle" }),
           },
           {
             heading: "Energy and matter",
             body: "The water cycle is powered by **solar energy** (evaporation) and **gravity** (precipitation, runoff). Water is not created or destroyed — it cycles continuously. The same water has been cycling for billions of years.",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "Energy and matter" }),
           },
         ],
         keyFormulas: [
@@ -83,6 +86,7 @@ export const lesson93: Lesson = {
             "Trace a drop of water from ocean to cloud to mountain to river.",
           solution:
             "Evaporation → condensation in clouds → precipitation on mountain → runoff down mountain → river → back to ocean.",
+          figure: particleFigure("gas", { caption: "Trace a drop of water from ocean to cloud to mountain to river." }),
         },
       },
       questions: [
@@ -289,10 +293,12 @@ export const lesson93: Lesson = {
           {
             heading: "Air masses and fronts",
             body: "**Air masses** are large bodies of air with uniform temperature and humidity. When air masses meet, they form **fronts**:\n\n- **Cold front**: cold air pushes under warm air → steep slope → thunderstorms, heavy rain, sudden temperature drop.\n- **Warm front**: warm air rises over cold air → gentle slope → steady rain, gradual warming.\n- **Occluded front**: cold front catches warm front → complex weather.\n- **Stationary front**: air masses don't move → prolonged precipitation.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"upward force","direction":"up"}], objectLabel: "object", caption: "Air masses and fronts" }),
           },
           {
             heading: "Weather prediction",
             body: "Weather can be predicted by:\n\n- **Satellite images**: cloud patterns.\n- **Radar**: precipitation location and intensity.\n- **Weather balloons**: temperature, pressure, humidity at altitude.\n- **Computer models**: simulate atmospheric conditions.\n\nForecasts are more accurate for near-term (1-3 days) than long-term.",
+            figure: acctTable(["Key point"], [["Satellite images: cloud patterns."],["Radar: precipitation location and intensity."],["Weather balloons: temperature, pressure, humidity at altitude."],["Computer models: simulate atmospheric conditions."]], { caption: "Weather prediction" }),
           },
         ],
         keyFormulas: [
@@ -314,6 +320,7 @@ export const lesson93: Lesson = {
             "A cold front is approaching. What weather should you expect?",
           solution:
             "Sudden thunderstorms, heavy rain, strong winds, and a sharp temperature drop.",
+          figure: acctTable(["Key point"], [["Sudden thunderstorms, heavy rain, strong winds, and a sharp temperature drop."]], { caption: "A cold front is approaching. What weather should you expect?" }),
         },
       },
       questions: [
@@ -519,10 +526,12 @@ export const lesson93: Lesson = {
           {
             heading: "Global climate zones",
             body: "Earth has climate zones based on latitude:\n\n- **Tropical** (0-23.5°): hot year-round, high rainfall.\n- **Subtropical** (23.5-35°): warm, dry summers, mild winters.\n- **Temperate** (35-55°): four seasons, moderate temperatures.\n- **Polar** (55-90°): cold year-round, ice caps.\n\nThese zones are caused by uneven solar heating — equator gets more direct sunlight.",
+            figure: seasonsFigure({ caption: "Global climate zones" }),
           },
           {
             heading: "Regional climate factors",
             body: "Within zones, local factors modify climate:\n\n- **Altitude**: higher = colder.\n- **Proximity to water**: moderates temperatures.\n- **Ocean currents**: warm/cold currents affect coastal climates.\n- **Mountain ranges**: create rain shadows (dry on leeward side).\n- **Prevailing winds**: bring moisture or dry air.",
+            figure: shadowFigure({ lowSun: false, caption: "Regional climate factors" }),
           },
         ],
         keyFormulas: [
@@ -545,6 +554,7 @@ export const lesson93: Lesson = {
           problem: "Why is it colder at the poles than the equator?",
           solution:
             "Sunlight hits the equator more directly; at poles it's slanted, spreading the same energy over a larger area.",
+          figure: acctTable(["Key point"], [["Sunlight hits the equator more directly; at poles it's slanted, spreading the s…"]], { caption: "Why is it colder at the poles than the equator?" }),
         },
       },
       questions: [
@@ -732,6 +742,42 @@ export const lesson93: Lesson = {
             finalAnswer:
               "(a) Coastal milder (b) Inland extreme (c) Ocean moderates (d) Altitude/winds/urban.",
             commonErrors: ["Saying latitude is the only factor."],
+          },
+        },
+        {
+          id: "s7-u9-climate-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Water Cycle, Weather and Climate — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure, plantFigure, processFigure, soundFigure } from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "edps2-u4-lesson-4-2",
@@ -25,10 +26,12 @@ export const lesson42: Lesson = {
           {
             heading: "Three types of variables",
             body: "Independent variable: what you change ('which paper towel'). Dependent variable: what you measure ('amount of water absorbed'). Controlled variables: what stays the same ('towel size, water amount, container'). If you don't control variables, results are meaningless.",
+            figure: acctTable(["Key point"], [["Independent variable: what you change ('which paper towel')."],["Dependent variable: what you measure ('amount of water absorbed')."],["Controlled variables: what stays the same ('towel size, water amount, container…"],["If you don't control variables, results are meaningless."]], { caption: "Three types of variables" }),
           },
           {
             heading: "Spotted problems",
             body: "Watch for hidden variables: 'Which toy car rolls furthest?' — if one car is heavier, that's a hidden variable. Change only the surface, use same car, same slope, same release. Fair tests need careful control.",
+            figure: acctTable(["Key point"], [["Watch for hidden variables: 'Which toy car rolls furthest?"],["' — if one car is heavier, that's a hidden variable."],["Change only the surface, use same car, same slope, same release."],["Fair tests need careful control."]], { caption: "Spotted problems" }),
           },
         ],
         keyFormulas: [
@@ -42,6 +45,7 @@ export const lesson42: Lesson = {
             "Identify variables in: 'Does salt affect how fast ice melts?'",
           solution:
             "Change: salt amount. Measure: melting time. Keep same: ice size, water, temperature.",
+          figure: dissolvingFigure({ caption: "Identify variables in: 'Does salt affect how fast ice melts?'" }),
         },
       },
       questions: [
@@ -191,10 +195,12 @@ export const lesson42: Lesson = {
           {
             heading: "Choosing tools",
             body: "Match tool to measurement: ruler/tape measure for length (mm or cm), scales for mass (g or kg), measuring jug for volume (ml), thermometer for temperature (°C), timer/stopwatch for time (seconds). Choose the most precise tool available.",
+            figure: soundFigure({ caption: "Choosing tools" }),
           },
           {
             heading: "Reading measurements",
             body: "Read scales carefully: line up eye level with the measurement, check units, estimate to the nearest mark. Record units every time — '45 cm' not just '45'. If measuring multiple times, check consistency.",
+            figure: acctTable(["Key point"], [["Read scales carefully: line up eye level with the measurement, check units, est…"],["Record units every time — '45 cm' not just '45'."],["If measuring multiple times, check consistency."]], { caption: "Reading measurements" }),
           },
         ],
         keyFormulas: [
@@ -204,6 +210,7 @@ export const lesson42: Lesson = {
           problem: "How do you measure temperature accurately?",
           solution:
             "Use a thermometer, wait for reading to settle, read at eye level, record in °C.",
+          figure: acctTable(["Key point"], [["Use a thermometer, wait for reading to settle, read at eye level, record in °C."]], { caption: "How do you measure temperature accurately?" }),
         },
       },
       questions: [
@@ -353,10 +360,12 @@ export const lesson42: Lesson = {
           {
             heading: "Organising data",
             body: "Use tables to organise results clearly: columns for each test, rows for each variable value. Add units to headings. If you repeated tests, add an 'average' column. Tables make patterns easy to spot.",
+            figure: acctTable(["Key point"], [["Use tables to organise results clearly: columns for each test, rows for each va…"],["Add units to headings."],["If you repeated tests, add an 'average' column."],["Tables make patterns easy to spot."]], { caption: "Organising data" }),
           },
           {
             heading: "Identifying patterns",
             body: "Look for: trends (as X increases, Y increases/decreases), anomalies (results that don't fit), comparisons (which is highest/lowest). Patterns are evidence — they answer your investigation question. State patterns clearly in your conclusion.",
+            figure: processFigure([{"title":"Look for: trends (as X increases, Y…","icon":"arrow-right"},{"title":"Patterns are evidence — they answer…","icon":"flask"},{"title":"State patterns clearly in your conc…","icon":"check-circle"}], { caption: "Identifying patterns" }),
           },
         ],
         keyFormulas: [
@@ -370,6 +379,7 @@ export const lesson42: Lesson = {
             "Water added vs plant growth: 50ml→2cm, 100ml→5cm, 150ml→8cm. Pattern?",
           solution:
             "As water increases, growth increases — positive relationship.",
+          figure: plantFigure({ caption: "Water added vs plant growth: 50ml→2cm, 100ml→5cm, 150ml→8cm. Pattern?" }),
         },
       },
       questions: [
@@ -498,6 +508,42 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "20 is anomaly; possible error",
             commonErrors: ["Ignoring anomaly."],
+          },
+        },
+        {
+          id: "edps2-u4-an-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Variables and Measurement — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

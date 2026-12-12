@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { aLevelCsFlowchart, acctTable, processFigure } from "../figures.ts";
 
 export const lesson141: Lesson = {
   id: "ciealc-u3-lesson-3-1",
@@ -42,10 +43,53 @@ export const lesson141: Lesson = {
         sections: [
           {
             heading: "Algorithm representations",
+            figure: aLevelCsFlowchart(
+              [
+                { label: "Start" },
+                { label: "Input n" },
+                { label: "n < 2?", decision: true },
+                { label: "Test divisors 2 to n−1" },
+                { label: "Any divisor found?", decision: true },
+                { label: "Output 'prime' or 'not prime'" },
+                { label: "End" },
+              ],
+              {
+                caption:
+                  "Flowchart symbols: oval=start/end, rectangle=process, diamond=decision, parallelogram=I/O.",
+              },
+            ),
             body: "Flowchart: standard symbols (oval=start/end, rectangle=process, diamond=decision, parallelogram=input/output, arrow=flow). Pseudocode: structured text with keywords (INPUT, OUTPUT, IF, FOR, WHILE, CALL).",
           },
           {
             heading: "Decomposition and abstraction",
+            figure: processFigure(
+              [
+                {
+                  title: "Complex problem",
+                  subtitle: "e.g. build a school timetable",
+                  icon: "book-open",
+                },
+                {
+                  title: "Decompose",
+                  subtitle: "Split into sub-problems (functions)",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Abstract",
+                  subtitle: "Hide detail irrelevant to each sub-problem",
+                  icon: "brain",
+                },
+                {
+                  title: "Combine",
+                  subtitle: "Merge sub-solutions into the full answer",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Decomposition breaks the problem down; abstraction hides non-essential detail at each level.",
+              },
+            ),
             body: "Decompose complex problems into sub-problems (functions). Abstract: focus on what matters, hide implementation details. Both make problems tractable.",
           },
         ],
@@ -61,6 +105,23 @@ export const lesson141: Lesson = {
           problem: "Write pseudocode to check if a number is prime.",
           solution:
             "INPUT n; IF n < 2 THEN OUTPUT 'not prime'; ELSE count = 0; FOR i = 2 TO n-1 DO IF n MOD i = 0 THEN count = count + 1; ENDIF; ENDFOR; IF count = 0 THEN OUTPUT 'prime' ELSE OUTPUT 'not prime'; ENDIF; ENDIF.",
+          figure: aLevelCsFlowchart(
+            [
+              { label: "Start" },
+              { label: "INPUT n" },
+              { label: "n < 2?", decision: true },
+              { label: "count = 0; test i = 2 to n-1" },
+              { label: "n MOD i = 0?", decision: true },
+              { label: "count = count + 1" },
+              { label: "count = 0?", decision: true },
+              { label: "OUTPUT 'prime' / 'not prime'" },
+              { label: "End" },
+            ],
+            {
+              caption:
+                "Prime-check algorithm: nested decision — early exit for n < 2, then count divisors.",
+            },
+          ),
         },
       },
       questions: [
@@ -624,6 +685,66 @@ export const lesson141: Lesson = {
               },
             ],
             finalAnswer: "**(b)** Focus on essential details",
+          },
+        },
+        {
+          id: "ciealc-u3-al-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The flowchart shows an algorithm that counts how many times 'add i to total' runs for INPUT n = 6. Trace the loop and state the final value of total.",
+          figure: aLevelCsFlowchart(
+            [
+              { label: "Start" },
+              { label: "INPUT n" },
+              { label: "i = 1; total = 0" },
+              { label: "i <= n?", decision: true },
+              { label: "total = total + i" },
+              { label: "i = i + 1" },
+              { label: "OUTPUT total" },
+              { label: "End" },
+            ],
+            {
+              caption:
+                "Dry-run trace: the loop body runs once per value of i from 1 to n.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 6 },
+              { label: "b", answer: 21 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Dry run",
+                statement: "Trace the algorithm step by step with sample data.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "The body executes for i = 1,2,3,4,5,6 — 6 iterations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "total = 1+2+3+4+5+6 = 21.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Correct tracing of the loop condition i <= n including the final check at i = 7.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) 6 iterations   (b) total = 21",
           },
         },
       ],

@@ -257,7 +257,11 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Abrasion = grinding by sediment.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Abrasion = grinding by sediment.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Abrasion",
             commonErrors: ["Confusing with hydraulic action."],
@@ -462,7 +466,8 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Longshore drift",
-                statement: "Angled swash, perpendicular backwash → net movement.",
+                statement:
+                  "Angled swash, perpendicular backwash → net movement.",
               },
             ],
             steps: [
@@ -576,7 +581,11 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Any two valid factors.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Any two valid factors.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Correctly explained.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "E.g. sheltered bays, shallow water, headlands.",
@@ -611,7 +620,12 @@ export const lesson12: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { part: "b", reasoning: "Any two types.", marks: 1, markCode: "AO1" },
+              {
+                part: "b",
+                reasoning: "Any two types.",
+                marks: 1,
+                markCode: "AO1",
+              },
               {
                 part: "c",
                 reasoning: "Energy drops.",
@@ -873,7 +887,11 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Stack = isolated pillar.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Stack = isolated pillar.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Stack",
             commonErrors: ["Confusing stack with stump."],
@@ -903,7 +921,11 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Bar = ridge across bay.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Bar = ridge across bay.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Bar",
             commonErrors: ["Confusing bar with spit."],
@@ -933,7 +955,11 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Platform at cliff base.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Platform at cliff base.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Cliff",
             commonErrors: ["Confusing with beach."],
@@ -1195,7 +1221,11 @@ export const lesson12: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Correct order explained.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Correct order explained.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "Cave→arch→stack→stump.",
             commonErrors: ["Wrong order or missing stage."],

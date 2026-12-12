@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "et11-u2",
   code: "2",
   title: "Literary Heritage: Pride and Prejudice",
-  description: "Study Austen's characters, themes, Regency context and ironic narrative voice, and learn to move from an extract to the whole novel.",
+  description:
+    "Study Austen's characters, themes, Regency context and ironic narrative voice, and learn to move from an extract to the whole novel.",
   lessons: [lesson21, lesson22, lesson23],
 };

@@ -1,4 +1,15 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  bilayerFigure,
+  cellFigure,
+  cieAlbChloroplastFigure,
+  cieAlbMitochondrionFigure,
+  compareTables,
+  cubeFigure,
+  processFigure,
+  prokaryoteFigure,
+} from "../figures.ts";
 
 export const lesson211: Lesson = {
   id: "cial-b-u1-lesson-1-1",
@@ -46,14 +57,71 @@ export const lesson211: Lesson = {
         sections: [
           {
             heading: "The fundamental difference",
+            figure: compareTables(
+              {
+                title: "Prokaryote",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Nucleus", "Absent — DNA in nucleoid"],
+                  ["Organelles", "None membrane-bound"],
+                  ["DNA", "Circular, naked"],
+                  ["Size", "$1\\text{–}5\\ \\mu\\text{m}$"],
+                  ["Ribosomes", "70S"],
+                ],
+              },
+              {
+                title: "Eukaryote",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Nucleus", "Present — membrane-bound"],
+                  ["Organelles", "Mitochondria, ER, Golgi, etc."],
+                  ["DNA", "Linear, associated with histones"],
+                  ["Size", "$10\\text{–}100\\ \\mu\\text{m}$"],
+                  ["Ribosomes", "80S"],
+                ],
+              },
+              { caption: "Prokaryotic vs eukaryotic cells" },
+            ),
             body: "Prokaryotes (bacteria, archaea) lack a nucleus — DNA floats in the nucleoid. Eukaryotes (plants, animals, fungi, protists) have membrane-bound organelles including a nucleus. Size differs too: prokaryotes ~1-5 μm, eukaryotes ~10-100 μm.",
           },
           {
             heading: "Shared features",
+            figure: acctTable(
+              ["Feature", "Prokaryote", "Eukaryote"],
+              [
+                ["Cell membrane", "Yes", "Yes"],
+                ["Cytoplasm", "Yes", "Yes"],
+                ["Ribosomes", "Yes (70S)", "Yes (80S)"],
+                ["DNA", "Yes — nucleoid", "Yes — nucleus"],
+                ["Metabolism", "Yes", "Yes"],
+              ],
+              { caption: "Features shared by both cell types" },
+            ),
             body: "Both have: cell membrane (phospholipid bilayer), cytoplasm, ribosomes, DNA, and carry out metabolism. Differences: eukaryotes have nucleus, mitochondria, ER, Golgi, lysosomes (animals) or chloroplasts/cell wall/vacuole (plants).",
           },
           {
             heading: "Plant vs animal cells",
+            figure: compareTables(
+              {
+                title: "Plant cell",
+                columns: ["Structure", "Function"],
+                rows: [
+                  ["Cell wall (cellulose)", "Support and shape"],
+                  ["Chloroplasts", "Photosynthesis"],
+                  ["Large permanent vacuole", "Turgor pressure"],
+                ],
+              },
+              {
+                title: "Animal cell",
+                columns: ["Structure", "Function"],
+                rows: [
+                  ["Centrioles", "Cell division"],
+                  ["Lysosomes", "Intracellular digestion"],
+                  ["Small temporary vacuoles", "Storage/transport"],
+                ],
+              },
+              { caption: "Plant vs animal eukaryotic cells" },
+            ),
             body: "Plant cells additionally have: cell wall (cellulose), chloroplasts (photosynthesis), large permanent vacuole. Animal cells have centrioles and lysosomes; lack wall, chloroplasts and large vacuole.",
           },
         ],
@@ -67,6 +135,11 @@ export const lesson211: Lesson = {
         workedExample: {
           problem:
             "A cell has a nucleus, mitochondria and a cellulose wall. What type is it?",
+          figure: cellFigure({
+            plant: true,
+            caption:
+              "Nucleus + mitochondria = eukaryote; cellulose wall = plant",
+          }),
           solution:
             "Eukaryotic plant cell — nucleus and mitochondria indicate eukaryote; cellulose wall indicates plant.",
         },
@@ -267,9 +340,18 @@ export const lesson211: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Prokaryotes are typically 1-5 $\\mu$m; eukaryotes 10-100 $\\mu$m" },
-              { id: "b", text: "Eukaryotes are invisible to light microscopes" },
-              { id: "c", text: "Prokaryotes are typically larger than eukaryotes" },
+              {
+                id: "a",
+                text: "Prokaryotes are typically 1-5 $\\mu$m; eukaryotes 10-100 $\\mu$m",
+              },
+              {
+                id: "b",
+                text: "Eukaryotes are invisible to light microscopes",
+              },
+              {
+                id: "c",
+                text: "Prokaryotes are typically larger than eukaryotes",
+              },
               { id: "d", text: "Both cell types are the same size" },
             ],
             correctChoiceId: "a",
@@ -279,7 +361,8 @@ export const lesson211: Lesson = {
               {
                 kind: "definition",
                 name: "Cell size",
-                statement: "Prokaryotes ~1-5 $\\mu$m; eukaryotes ~10-100 $\\mu$m.",
+                statement:
+                  "Prokaryotes ~1-5 $\\mu$m; eukaryotes ~10-100 $\\mu$m.",
               },
             ],
             steps: [
@@ -289,7 +372,8 @@ export const lesson211: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "**(a)** Prokaryotes 1-5 $\\mu$m; eukaryotes 10-100 $\\mu$m",
+            finalAnswer:
+              "**(a)** Prokaryotes 1-5 $\\mu$m; eukaryotes 10-100 $\\mu$m",
             commonErrors: ["Reversing the size relationship."],
           },
         },
@@ -313,7 +397,8 @@ export const lesson211: Lesson = {
               {
                 kind: "definition",
                 name: "Shared features",
-                statement: "Both cell types have membrane, cytoplasm, ribosomes, DNA.",
+                statement:
+                  "Both cell types have membrane, cytoplasm, ribosomes, DNA.",
               },
             ],
             steps: [
@@ -332,6 +417,7 @@ export const lesson211: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A bacterium is 2 $\\mu$m long and is drawn 40 mm long. Calculate the magnification of the drawing.",
+          figure: prokaryoteFigure("Image = 40 mm; actual cell = 2 µm"),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 20000, unit: "x" }],
@@ -341,12 +427,14 @@ export const lesson211: Lesson = {
               {
                 kind: "formula",
                 name: "Magnification",
-                statement: "Magnification = image size / actual size (same units).",
+                statement:
+                  "Magnification = image size / actual size (same units).",
               },
             ],
             steps: [
               {
-                reasoning: "Convert image size to micrometres: $40 \\text{ mm} = 40\\,000 \\mu\\text{m}$.",
+                reasoning:
+                  "Convert image size to micrometres: $40 \\text{ mm} = 40\\,000 \\mu\\text{m}$.",
                 working: "40000 \\mu\\text{m}",
                 marks: 1,
                 markCode: "M",
@@ -359,7 +447,9 @@ export const lesson211: Lesson = {
               },
             ],
             finalAnswer: "20000×",
-            commonErrors: ["Forgetting to convert mm to $\\mu$m before dividing."],
+            commonErrors: [
+              "Forgetting to convert mm to $\\mu$m before dividing.",
+            ],
           },
         },
         {
@@ -381,12 +471,17 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Divide eukaryote size by prokaryote size: $20 / 2$.",
+                reasoning:
+                  "Divide eukaryote size by prokaryote size: $20 / 2$.",
                 working: "20 \\div 2 = 10",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Correct answer with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Correct answer with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "10 times larger",
           },
@@ -406,11 +501,16 @@ export const lesson211: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Any three of membrane, cytoplasm, ribosomes, DNA.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Any three of membrane, cytoplasm, ribosomes, DNA.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Second correct feature.", marks: 1, markCode: "M" },
               { reasoning: "Third correct feature.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Cell membrane, cytoplasm, ribosomes, DNA (any three).",
+            finalAnswer:
+              "Cell membrane, cytoplasm, ribosomes, DNA (any three).",
             commonErrors: ["Naming mitochondria or nucleus — eukaryotic only."],
           },
         },
@@ -425,7 +525,8 @@ export const lesson211: Lesson = {
               {
                 kind: "definition",
                 name: "Prokaryote metabolism",
-                statement: "No organelles, but DNA in nucleoid, ribosomes and enzymes in cytoplasm.",
+                statement:
+                  "No organelles, but DNA in nucleoid, ribosomes and enzymes in cytoplasm.",
               },
             ],
             steps: [
@@ -435,7 +536,8 @@ export const lesson211: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Ribosomes in cytoplasm carry out protein synthesis.",
+                reasoning:
+                  "Ribosomes in cytoplasm carry out protein synthesis.",
                 marks: 1,
                 markCode: "M",
               },
@@ -444,7 +546,11 @@ export const lesson211: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Small size means short diffusion distances.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Small size means short diffusion distances.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Reactions occur in cytoplasm; ribosomes synthesise proteins; small size allows efficient diffusion.",
@@ -460,9 +566,15 @@ export const lesson211: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "All cell walls are made of cellulose" },
-              { id: "b", text: "Bacterial walls contain peptidoglycan; plant walls cellulose; fungal walls chitin" },
+              {
+                id: "b",
+                text: "Bacterial walls contain peptidoglycan; plant walls cellulose; fungal walls chitin",
+              },
               { id: "c", text: "Animal cells have a peptidoglycan wall" },
-              { id: "d", text: "Cell walls are present inside the cell membrane" },
+              {
+                id: "d",
+                text: "Cell walls are present inside the cell membrane",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -471,13 +583,19 @@ export const lesson211: Lesson = {
               {
                 kind: "comparison",
                 name: "Cell walls",
-                statement: "Bacteria=peptidoglycan; plants=cellulose; fungi=chitin.",
+                statement:
+                  "Bacteria=peptidoglycan; plants=cellulose; fungi=chitin.",
               },
             ],
             steps: [
-              { reasoning: "Each wall type has a different polymer.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Each wall type has a different polymer.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** Peptidoglycan, cellulose and chitin respectively",
+            finalAnswer:
+              "**(b)** Peptidoglycan, cellulose and chitin respectively",
             commonErrors: ["Assuming all walls are cellulose."],
           },
         },
@@ -486,6 +604,7 @@ export const lesson211: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "A eukaryotic cell is modelled as a cube of side 2 $\\mu$m. Calculate its surface area : volume ratio.",
+          figure: cubeFigure({ side: "2 μm" }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3, unit: "$\\mu$m$^{-1}$" }],
@@ -500,7 +619,8 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Surface area $= 6 \\times 2^2 = 24\\ \\mu\\text{m}^2$; volume $= 2^3 = 8\\ \\mu\\text{m}^3$.",
+                reasoning:
+                  "Surface area $= 6 \\times 2^2 = 24\\ \\mu\\text{m}^2$; volume $= 2^3 = 8\\ \\mu\\text{m}^3$.",
                 working: "SA = 24,\\ V = 8",
                 marks: 1,
                 markCode: "M",
@@ -511,7 +631,11 @@ export const lesson211: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Correct ratio with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Correct ratio with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 $\\mu$m$^{-1}$",
             commonErrors: ["Reporting SA or V alone instead of the ratio."],
@@ -528,16 +652,26 @@ export const lesson211: Lesson = {
               {
                 kind: "comparison",
                 name: "Cell walls",
-                statement: "Bacteria=peptidoglycan; plants=cellulose; fungi=chitin.",
+                statement:
+                  "Bacteria=peptidoglycan; plants=cellulose; fungi=chitin.",
               },
             ],
             steps: [
-              { reasoning: "Bacterial wall = peptidoglycan.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Bacterial wall = peptidoglycan.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Plant wall = cellulose.", marks: 1, markCode: "M" },
               { reasoning: "Fungal wall = chitin.", marks: 1, markCode: "M" },
-              { reasoning: "All three compared accurately.", marks: 1, markCode: "A" },
+              {
+                reasoning: "All three compared accurately.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Bacteria=peptidoglycan, plants=cellulose, fungi=chitin.",
+            finalAnswer:
+              "Bacteria=peptidoglycan, plants=cellulose, fungi=chitin.",
             commonErrors: ["Saying all walls are cellulose."],
           },
         },
@@ -572,7 +706,9 @@ export const lesson211: Lesson = {
               },
             ],
             finalAnswer: "**(b)** Nucleoid",
-            commonErrors: ["Thinking the nucleoid has a membrane like the nucleus."],
+            commonErrors: [
+              "Thinking the nucleoid has a membrane like the nucleus.",
+            ],
           },
         },
         {
@@ -586,7 +722,8 @@ export const lesson211: Lesson = {
               {
                 kind: "definition",
                 name: "Nucleoid",
-                statement: "Region containing circular DNA; not membrane-bound.",
+                statement:
+                  "Region containing circular DNA; not membrane-bound.",
               },
             ],
             steps: [
@@ -601,7 +738,8 @@ export const lesson211: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Nucleoid = DNA region in cytoplasm, not membrane-bound.",
+            finalAnswer:
+              "Nucleoid = DNA region in cytoplasm, not membrane-bound.",
             commonErrors: ["Calling it a nucleus."],
           },
         },
@@ -611,10 +749,27 @@ export const lesson211: Lesson = {
           totalMarks: 9,
           stem: "Cell types.",
           parts: [
-            { label: "a", prompt: "Give the typical size of a prokaryote and a eukaryote.", marks: 1 },
-            { label: "b", prompt: "Name two structures found only in eukaryotes.", marks: 2 },
-            { label: "c", prompt: "Name two structures found only in plant cells.", marks: 2 },
-            { label: "d", prompt: "Compare how genetic material is stored in prokaryotes and eukaryotes.", marks: 4 },
+            {
+              label: "a",
+              prompt: "Give the typical size of a prokaryote and a eukaryote.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name two structures found only in eukaryotes.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Name two structures found only in plant cells.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Compare how genetic material is stored in prokaryotes and eukaryotes.",
+              marks: 4,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -628,7 +783,8 @@ export const lesson211: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Prokaryote ~1-5 $\\mu$m; eukaryote ~10-100 $\\mu$m.",
+                reasoning:
+                  "Prokaryote ~1-5 $\\mu$m; eukaryote ~10-100 $\\mu$m.",
                 marks: 1,
                 markCode: "M",
               },
@@ -664,7 +820,8 @@ export const lesson211: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Eukaryote: linear DNA inside membrane-bound nucleus.",
+                reasoning:
+                  "Eukaryote: linear DNA inside membrane-bound nucleus.",
                 marks: 1,
                 markCode: "M",
               },
@@ -695,14 +852,47 @@ export const lesson211: Lesson = {
         sections: [
           {
             heading: "Energy and synthesis",
+            figure: cieAlbMitochondrionFigure(
+              "Mitochondrion — cristae maximise surface area for ATP production",
+            ),
             body: "Mitochondria: aerobic respiration, ATP production — double membrane, own DNA. Ribosomes: protein synthesis — free or on rough ER. Chloroplasts (plants): photosynthesis — double membrane, thylakoids, own DNA.",
           },
           {
             heading: "Processing and transport",
+            figure: processFigure(
+              [
+                {
+                  title: "Ribosomes",
+                  subtitle: "Protein synthesis",
+                  icon: "atom",
+                },
+                {
+                  title: "Rough ER",
+                  subtitle: "Folding and transport",
+                  icon: "repeat",
+                },
+                {
+                  title: "Golgi apparatus",
+                  subtitle: "Modify and package",
+                  icon: "check-circle",
+                },
+                {
+                  title: "Vesicles",
+                  subtitle: "Ship to membrane",
+                  icon: "arrow-right",
+                },
+              ],
+              { caption: "Secretory pathway for proteins" },
+            ),
             body: "Rough ER: protein synthesis and folding (ribosomes studded). Smooth ER: lipid synthesis, detoxification. Golgi apparatus: modifies, packages and ships proteins in vesicles. Lysosomes: digestive enzymes break down waste.",
           },
           {
             heading: "Support and control",
+            figure: bilayerFigure({
+              proteins: true,
+              caption:
+                "Cell membrane — phospholipid bilayer with embedded proteins",
+            }),
             body: "Nucleus: DNA storage and control. Cytoskeleton: microtubules/microfilaments for shape and transport. Centrioles (animals): cell division. Cell membrane: selective barrier — phospholipid bilayer with proteins.",
           },
         ],
@@ -715,6 +905,9 @@ export const lesson211: Lesson = {
         ],
         workedExample: {
           problem: "A cell has many mitochondria. What does this suggest?",
+          figure: cieAlbMitochondrionFigure(
+            "Many mitochondria → high ATP demand",
+          ),
           solution:
             "High energy demand — e.g. muscle cell needing ATP for contraction.",
         },
@@ -960,12 +1153,14 @@ export const lesson211: Lesson = {
               {
                 kind: "definition",
                 name: "Chloroplasts",
-                statement: "Photosynthetic organelles in plant and algal cells.",
+                statement:
+                  "Photosynthetic organelles in plant and algal cells.",
               },
             ],
             steps: [
               {
-                reasoning: "Chloroplasts carry out photosynthesis in plants/algae.",
+                reasoning:
+                  "Chloroplasts carry out photosynthesis in plants/algae.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1025,12 +1220,14 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Rough ER studded with ribosomes; protein synthesis/folding.",
+                reasoning:
+                  "Rough ER studded with ribosomes; protein synthesis/folding.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Smooth ER lacks ribosomes; lipid synthesis/detoxification.",
+                reasoning:
+                  "Smooth ER lacks ribosomes; lipid synthesis/detoxification.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1045,6 +1242,7 @@ export const lesson211: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A eukaryotic cell is modelled as a cube of side 5 $\\mu$m. Calculate its surface area : volume ratio.",
+          figure: cubeFigure({ side: "5 μm" }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 1.2, unit: "$\\mu$m$^{-1}$" }],
@@ -1059,7 +1257,8 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "SA $= 6 \\times 5^2 = 150\\ \\mu\\text{m}^2$; V $= 5^3 = 125\\ \\mu\\text{m}^3$.",
+                reasoning:
+                  "SA $= 6 \\times 5^2 = 150\\ \\mu\\text{m}^2$; V $= 5^3 = 125\\ \\mu\\text{m}^3$.",
                 working: "SA = 150,\\ V = 125",
                 marks: 1,
                 markCode: "M",
@@ -1102,11 +1301,16 @@ export const lesson211: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "More area = more room for electron transport/ATP synthase.",
+                reasoning:
+                  "More area = more room for electron transport/ATP synthase.",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Links structure to function clearly.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Links structure to function clearly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Cristae increase inner membrane surface area for more ATP-producing enzymes.",
@@ -1130,7 +1334,8 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Similarity: both have double membranes and own DNA/ribosomes.",
+                reasoning:
+                  "Similarity: both have double membranes and own DNA/ribosomes.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1140,11 +1345,16 @@ export const lesson211: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Difference: mitochondria aerobic respiration; chloroplasts photosynthesis.",
+                reasoning:
+                  "Difference: mitochondria aerobic respiration; chloroplasts photosynthesis.",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Comparison is balanced and accurate.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Comparison is balanced and accurate.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Both double-membraned with own DNA; mitochondria respire, chloroplasts photosynthesise.",
@@ -1156,6 +1366,7 @@ export const lesson211: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "In a micrograph a mitochondrion measures 75 mm and its actual length is 2.5 $\\mu$m. Calculate the magnification of the micrograph.",
+          figure: cieAlbMitochondrionFigure("Image = 75 mm; actual = 2.5 µm"),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 30000, unit: "x" }],
@@ -1165,12 +1376,14 @@ export const lesson211: Lesson = {
               {
                 kind: "formula",
                 name: "Magnification",
-                statement: "Magnification = image size / actual size (same units).",
+                statement:
+                  "Magnification = image size / actual size (same units).",
               },
             ],
             steps: [
               {
-                reasoning: "Convert image size: $75 \\text{ mm} = 75\\,000 \\mu\\text{m}$.",
+                reasoning:
+                  "Convert image size: $75 \\text{ mm} = 75\\,000 \\mu\\text{m}$.",
                 working: "75000 \\mu\\text{m}",
                 marks: 1,
                 markCode: "M",
@@ -1254,7 +1467,9 @@ export const lesson211: Lesson = {
               },
             ],
             finalAnswer: "**(b)** Mitochondrion",
-            commonErrors: ["Choosing the nucleus — not an option here; organelles asked."],
+            commonErrors: [
+              "Choosing the nucleus — not an option here; organelles asked.",
+            ],
           },
         },
         {
@@ -1309,7 +1524,11 @@ export const lesson211: Lesson = {
               prompt: "State the function of lysosomes.",
               marks: 2,
             },
-            { label: "c", prompt: "Why do mitochondria have a double membrane?", marks: 3 },
+            {
+              label: "c",
+              prompt: "Why do mitochondria have a double membrane?",
+              marks: 3,
+            },
             {
               label: "d",
               prompt: "Explain why eukaryotic cells need compartmentalisation.",
@@ -1353,7 +1572,8 @@ export const lesson211: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Inner membrane folded into cristae for ATP synthesis.",
+                reasoning:
+                  "Inner membrane folded into cristae for ATP synthesis.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1384,6 +1604,91 @@ export const lesson211: Lesson = {
             ],
             finalAnswer:
               "(a) chloroplast (b) enzymes+digestion (c) double membrane=compartments (d) separation of reactions",
+          },
+        },
+        {
+          id: "ciealb-u1-cell-structure-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table compares two cells, P and Q, observed under a light microscope.",
+          figure: acctTable(
+            ["Observation", "Cell P", "Cell Q"],
+            [
+              ["Membrane-bound nucleus", "Absent", "Present"],
+              ["Membrane-bound organelles", "Absent", "Present"],
+              ["Cell wall", "Yes — peptidoglycan", "Yes — cellulose"],
+              ["Chloroplasts", "Absent", "Present"],
+              ["Size", "$2\\ \\mu\\text{m}$", "$40\\ \\mu\\text{m}$"],
+            ],
+            { caption: "Cells P and Q compared" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "Identify the type of cell P.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Identify the type of cell Q.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how the observations allow you to distinguish the two cell types.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "comparison",
+                name: "Cell types",
+                statement:
+                  "Prokaryote = no nucleus/organelles; plant eukaryote = nucleus + cellulose wall + chloroplasts.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "No nucleus, no organelles, peptidoglycan wall, 2 $\\mu$m → prokaryote (bacterium).",
+                working: "\\text{prokaryote}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Nucleus + organelles + cellulose wall + chloroplasts, 40 $\\mu$m → eukaryotic plant cell.",
+                working: "\\text{eukaryotic plant cell}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The membrane-bound nucleus and organelles are the defining eukaryotic features; absent in P.",
+                working: "\\text{nucleus + organelles}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Wall chemistry and chloroplasts distinguish plant from animal eukaryotes; size supports the conclusion.",
+                working: "\\text{cellulose + chloroplasts}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) prokaryotic cell (b) eukaryotic plant cell (c) nucleus/organelles present only in Q; cellulose wall and chloroplasts confirm plant",
+            commonErrors: [
+              "Ignoring the wall composition — peptidoglycan indicates bacteria, cellulose indicates plants.",
+            ],
           },
         },
       ],

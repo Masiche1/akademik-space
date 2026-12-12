@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, graphFigure } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "ebi10-u4-lesson-4-3",
@@ -30,10 +31,47 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Pulse and exercise",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 160],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 70],
+                    [1, 70],
+                    [2, 72],
+                    [3, 140],
+                    [4, 145],
+                    [5, 120],
+                    [6, 100],
+                    [7, 85],
+                    [8, 72],
+                    [9, 70],
+                    [10, 70],
+                  ],
+                  label: "Pulse rate (beats/min)",
+                },
+              ],
+              caption:
+                "Pulse rate before, during and after exercise — recovery returns to resting rate",
+            }),
             body: "**Pulse measurement**: count beats at wrist (radial artery) or neck (carotid) for 30s ×2. **Exercise test**: measure resting pulse → exercise (step-ups/star jumps) → measure pulse immediately and at intervals → recovery rate.\n\n**Variables**: independent = exercise intensity/duration; dependent = pulse rate; controls = same person, same exercise, rest period. **Safety**: warm up, stop if dizzy, medical conditions check, hydration.",
           },
           {
             heading: "Lung capacity",
+            figure: acctTable(
+              ["Measurement", "What it records", "Typical use"],
+              [
+                ["Breathing rate", "Breaths per minute", "Rest vs exercise"],
+                ["Vital capacity", "Maximum air in/out in one breath", "Lung function"],
+                ["Peak flow", "Maximum exhale speed", "Asthma monitoring"],
+              ],
+              {
+                title: "Breathing measurements",
+                caption: "Spirometer and peak flow meter record lung function",
+              },
+            ),
             body: "**Spirometer**: breathe normally then forcefully in/out — measures vital capacity and breathing rate. **Peak flow meter**: measures maximum exhale speed — used for asthma monitoring.\n\n**Data handling**: record multiple breaths, calculate average. Compare before/after exercise — breathing rate increases. **Errors**: incomplete breaths, leak in spirometer, not standing upright.",
           },
         ],
@@ -49,6 +87,18 @@ export const lesson43: Lesson = {
         ],
         workedExample: {
           problem: "Pulse = 32 beats in 30s. Rate?",
+          figure: acctTable(
+            ["Measurement", "Value"],
+            [
+              ["Beats counted", "32"],
+              ["Time counted", "30 s"],
+              ["Rate = beats ÷ time × 60", "64 beats/min"],
+            ],
+            {
+              title: "Pulse rate calculation",
+              caption: "Scale the 30-second count up to one minute",
+            },
+          ),
           solution: "32 × 2 = 64 bpm.",
         },
       },
@@ -234,10 +284,44 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Breathing investigations",
+            figure: graphFigure({
+              x: [0, 8],
+              y: [0, 40],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 14],
+                    [1, 15],
+                    [2, 34],
+                    [3, 36],
+                    [4, 30],
+                    [5, 22],
+                    [6, 17],
+                    [7, 14],
+                    [8, 14],
+                  ],
+                  label: "Breathing rate (breaths/min)",
+                },
+              ],
+              caption:
+                "Breathing rate rises during exercise and returns to resting level in recovery",
+            }),
             body: "**Breathing rate**: count chest movements for 30s × 2 at rest, after exercise, during recovery. **Lung capacity**: spirometer measures vital capacity — maximum breath in/out. **Peak flow**: maximum exhale speed.\n\n**Investigations**: effect of exercise on breathing rate, effect of altitude (simulated), comparison between individuals. Controls: same position, same counting method, rest periods.",
           },
           {
             heading: "Gas exchange and photosynthesis",
+            figure: acctTable(
+              ["Indicator", "High CO₂ colour", "Low CO₂ colour"],
+              [
+                ["Hydrogencarbonate indicator", "Yellow", "Purple"],
+                ["Bromothymol blue", "Yellow", "Blue"],
+              ],
+              {
+                title: "CO₂ indicators",
+                caption: "Colour change tracks carbon dioxide levels in gas-exchange experiments",
+              },
+            ),
             body: "**Hydrogencarbonate indicator**: CO₂ levels change colour — yellow (high CO₂) → purple (low CO₂). Used to measure respiration/photosynthesis rates. **Bromothymol blue**: same principle — yellow = CO₂.\n\n**Pondweed experiment**: count oxygen bubbles released per minute at different light intensities — measures photosynthesis rate. Controls: same plant, temperature, hydrogencarbonate concentration. **Respirometer**: measures oxygen uptake in germinating seeds.",
           },
         ],
@@ -254,6 +338,26 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "Pondweed releases 20 bubbles/min in bright light, 5 in dim. What does this show?",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 25],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [2, 3],
+                  [4, 8],
+                  [6, 13],
+                  [8, 17],
+                  [10, 20],
+                ],
+                label: "Oxygen bubbles per minute",
+              },
+            ],
+            caption:
+              "Oxygen bubbles released by pondweed against light intensity — a measure of photosynthesis rate",
+          }),
           solution:
             "Photosynthesis rate higher in bright light — more light energy available.",
         },
@@ -417,6 +521,70 @@ export const lesson43: Lesson = {
             finalAnswer:
               "(a) light/O₂ rate (b) same plant+conditions, vary distance, count bubbles (c) rises then plateaus",
             commonErrors: ["No controls.", "Linear expected."],
+          },
+        },
+        {
+          id: "ebi10-u4-respiration-q5",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 25],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [2, 2],
+                  [4, 5],
+                  [6, 9],
+                  [8, 14],
+                  [10, 18],
+                ],
+                label: "Oxygen bubbles per minute",
+              },
+            ],
+            caption:
+              "Oxygen bubbles released by pondweed against light intensity (arbitrary units)",
+          }),
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows the rate of oxygen bubble production by pondweed at different light intensities. At light intensity 10 arbitrary units the pondweed releases 54 bubbles in 3 minutes. Calculate the rate of bubble production in bubbles per minute at this light intensity. Show your working.",
+          response: {
+            type: "numeric",
+            parts: [{ label: "Rate", answer: 18, unit: "bubbles/min" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rate",
+                statement: "rate = amount produced ÷ time",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Divide the number of bubbles by the time taken.",
+                working: "54 \\div 3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the rate.",
+                working: "18",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Give the correct unit.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "18 bubbles/min",
+            commonErrors: [
+              "Dividing time by bubbles instead of bubbles by time.",
+              "Reading the graph instead of using the given values.",
+            ],
           },
         },
       ],

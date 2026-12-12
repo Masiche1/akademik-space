@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "myl1u1",
   code: "1",
   title: "Reading Stories and Poems",
-  description: "Read short stories and poems, identify characters, settings, plot and word pictures, and begin to notice how a text makes us feel.",
+  description:
+    "Read short stories and poems, identify characters, settings, plot and word pictures, and begin to notice how a text makes us feel.",
   lessons: [lesson11, lesson12, lesson13],
 };

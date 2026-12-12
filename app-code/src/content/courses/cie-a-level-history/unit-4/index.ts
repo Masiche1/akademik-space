@@ -8,6 +8,7 @@ export const unit4: Unit = {
   id: "ciealhis-u4",
   code: "4",
   title: "Extended Enquiry",
-  description: "Research skills, comparative analysis, post-Cold War, synthesis.",
+  description:
+    "Research skills, comparative analysis, post-Cold War, synthesis.",
   lessons: [lesson641, lesson642, lesson643, lesson644],
 };

@@ -37,6 +37,24 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore expressions, formulae and equations as part of algebra, ratio and examination skills. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Words to expressions",
+                  columns: ["Words", "Expression"],
+                  rows: [
+                    ["5 more than $n$", "$n + 5$"],
+                    ["3 times $n$", "$3n$"],
+                    ["half of $n$", "$\\frac{n}{2}$"],
+                    ["$n$ decreased by 4", "$n - 4$"],
+                    ["7 less than $m$", "$m - 7$"],
+                  ],
+                },
+              ],
+              caption:
+                "The letter stands for the unknown number; the operation tells you what to do.",
+            },
           },
           {
             heading: "How to succeed",
@@ -195,6 +213,59 @@ export const lesson61: Lesson = {
             finalAnswer: "36 cm²",
           },
         },
+        {
+          id: "edpm6-u6-l1c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table pairs words with expressions. Which expression matches 'double $p$ plus 3'?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Words to expressions",
+                columns: ["Words", "Expression"],
+                rows: [
+                  ["5 more than $n$", "$n + 5$"],
+                  ["3 times $n$", "$3n$"],
+                  ["half of $n$", "$\\frac{n}{2}$"],
+                  ["$n$ decreased by 4", "$n - 4$"],
+                ],
+              },
+            ],
+            caption:
+              "Use the pattern in the table to build the new expression.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$2p + 3$" },
+              { id: "b", text: "$p + 6$" },
+              { id: "c", text: "$3p + 2$" },
+              { id: "d", text: "$\\frac{p}{2} + 3$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Writing expressions",
+                statement: "'Double $p$' = $2p$; 'plus 3' = $+3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Double $p$ is $2p$, and plus 3 gives $2p + 3$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $2p + 3$",
+            commonErrors: [
+              "Writing $p + 6$ — doubling applies to $p$, not to the 3.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -206,6 +277,24 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore expressions, formulae and equations as part of algebra, ratio and examination skills. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Words to expressions",
+                  columns: ["Words", "Expression"],
+                  rows: [
+                    ["5 more than $n$", "$n + 5$"],
+                    ["3 times $n$", "$3n$"],
+                    ["half of $n$", "$\\frac{n}{2}$"],
+                    ["$n$ decreased by 4", "$n - 4$"],
+                    ["7 less than $m$", "$m - 7$"],
+                  ],
+                },
+              ],
+              caption:
+                "The letter stands for the unknown number; the operation tells you what to do.",
+            },
           },
           {
             heading: "How to succeed",
@@ -367,6 +456,56 @@ export const lesson61: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It can calculate and sort automatically",
+          },
+        },
+        {
+          id: "edpm6-u6-l1c2q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table pairs words with expressions. When $n = 6$, what is the value of the expression paired with '3 times $n$'?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Words to expressions",
+                columns: ["Words", "Expression"],
+                rows: [
+                  ["5 more than $n$", "$n + 5$"],
+                  ["3 times $n$", "$3n$"],
+                  ["half of $n$", "$\\frac{n}{2}$"],
+                ],
+              },
+            ],
+            caption: "Find the expression, then substitute $n = 6$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: 18 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Substitution",
+                statement: "'3 times $n$' = $3n$; substitute $n = 6$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The expression for '3 times $n$' is $3n$.",
+                working: "$3n$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Substitute $n = 6$: $3 \\times 6 = 18$.",
+                working: "18",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "18",
+            commonErrors: ["Adding instead of multiplying: $6 + 3 = 9$."],
           },
         },
       ],

@@ -552,12 +552,14 @@ export const lesson22: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "How many lines does a Petrarchan sonnet's octave contain?",
+              prompt:
+                "How many lines does a Petrarchan sonnet's octave contain?",
               marks: 1,
             },
             {
               label: "b",
-              prompt: "How many lines does a Petrarchan sonnet's sestet contain?",
+              prompt:
+                "How many lines does a Petrarchan sonnet's sestet contain?",
               marks: 1,
             },
           ],
@@ -586,16 +588,13 @@ export const lesson22: Lesson = {
               },
               {
                 part: "b",
-                reasoning:
-                  "The sestet is the final 6 lines — 8 + 6 = 14.",
+                reasoning: "The sestet is the final 6 lines — 8 + 6 = 14.",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "(a) 8  (b) 6",
-            commonErrors: [
-              "Reversing the octave and sestet line counts.",
-            ],
+            commonErrors: ["Reversing the octave and sestet line counts."],
           },
         },
         {
@@ -683,7 +682,8 @@ export const lesson22: Lesson = {
               {
                 kind: "skill",
                 name: "Structural analysis",
-                statement: "Stanza breaks mark units of thought and signal shifts.",
+                statement:
+                  "Stanza breaks mark units of thought and signal shifts.",
               },
             ],
             steps: [
@@ -721,7 +721,8 @@ export const lesson22: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Give a thesis naming the theme and the sound/rhythm method.",
+              prompt:
+                "Give a thesis naming the theme and the sound/rhythm method.",
               marks: 2,
             },
             {

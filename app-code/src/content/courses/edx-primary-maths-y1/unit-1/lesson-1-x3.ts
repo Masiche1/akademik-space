@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure, numberLineFigure } from "../figures.ts";
 
 export const exam13: Lesson = {
   id: "edpm1-u1-exam3",
@@ -346,6 +347,75 @@ export const exam13: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u1-x3-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What time does the clock show?",
+          figure: clockFigure(3, 0, { label: "o'clock" }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "6 o'clock" },
+              { id: "b", text: "3 o'clock" },
+              { id: "c", text: "12 o'clock" },
+              { id: "d", text: "9 o'clock" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Telling the time",
+                statement:
+                  "The hour hand points to 3 and the minute hand points to 12: 3 o'clock.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand on 12 means o'clock; hour hand on 3 → 3 o'clock.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 3 o'clock",
+          },
+        },
+        {
+          id: "edpm1-u1-x3-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Look at the number line. Which number comes two steps after 46?",
+          figure: numberLineFigure({
+            from: 44,
+            to: 52,
+            labels: { 46: "46", 48: "48" },
+            caption: "Count on two steps from 46.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number", answer: 48 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Counting on",
+                statement: "Two steps after 46: 47 then 48.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "46 → 47 → 48.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "48",
           },
         },
       ],

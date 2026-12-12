@@ -38,6 +38,35 @@ export const lesson93: Lesson = {
           {
             heading: "Critical regions",
             body: "Find smallest $c$ with $P(X\\ge c)<\\alpha$ for upper-tail. Discrete distribution → actual significance may differ from nominal.",
+            figure: {
+              kind: "graph",
+              x: [0, 12],
+              y: [0, 0.23],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0.05],
+                    [1, 0.149],
+                    [2, 0.224],
+                    [3, 0.224],
+                    [4, 0.168],
+                    [5, 0.101],
+                    [6, 0.05],
+                    [7, 0.022],
+                    [8, 0.008],
+                    [9, 0.003],
+                    [10, 0.001],
+                  ],
+                  label: "$P(X=r)$ for $\\text{Po}(3)$",
+                },
+              ],
+              points: [{ at: [8, 0.01], label: "tail $P(X\\ge8)$" }],
+              caption:
+                "For an upper-tail test, find the smallest $c$ with $P(X\\ge c)<\\alpha$.",
+            },
           },
           {
             heading: "Two-sample comparison",
@@ -55,9 +84,87 @@ export const lesson93: Lesson = {
             "Claim mean rate $\\lambda=3$/hour; observed 8 in an hour. Test $H_1:\\lambda>3$ at $5\\%$.",
           solution:
             "$P(X\\ge8\\mid\\lambda=3)=1-P(X\\le7)\\approx1-0.988=0.012<0.05$ — reject $H_0$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "P-value calculation",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Under $H_0$: $X\\sim\\text{Po}(3)$", "$\\lambda=3$"],
+                  ["Observed", "$x=8$"],
+                  ["$P(X\\le7)$", "$0.988$"],
+                  ["p-value $=1-0.988$", "$0.012<0.05$"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "p-value below $5\\%$ → reject $H_0$.",
+          },
         },
       },
       questions: [
+        {
+          id: "edxifm-pt-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "Under $H_0$, the weekly count follows $X\\sim\\text{Po}(4)$. For an upper-tail test at $5\\%$ significance, the table gives tail probabilities. Determine the critical region.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Upper-tail probabilities for $\\text{Po}(4)$",
+                columns: ["Tail", "$P(X\\ge c)$"],
+                rows: [
+                  ["$X\\ge8$", "$0.051$"],
+                  ["$X\\ge9$", "$0.021$"],
+                ],
+              },
+            ],
+            caption:
+              "Choose the smallest $c$ with tail probability below $5\\%$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Critical region",
+                statement: "Smallest $c$ such that $P(X\\ge c)<0.05$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$P(X\\ge8)=0.051>0.05$, so $c=8$ is too small.",
+                working: "0.051>0.05",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$P(X\\ge9)=0.021<0.05$ qualifies.",
+                working: "0.021<0.05",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Critical region: $X\\ge9$.",
+                working: "X>=9",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State region and actual level $\\approx0.021$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Critical region: $X\\ge9$ (actual level $\\approx0.021$)",
+            commonErrors: [
+              "Including $c=8$ whose tail probability exceeds $5\\%$.",
+            ],
+          },
+        },
         {
           id: "edxifm-pt-q1",
           difficulty: "foundation",
@@ -260,6 +367,40 @@ export const lesson93: Lesson = {
           {
             heading: "Critical values",
             body: "Compare $|t|$ with the $n-1$ critical value for the chosen tails and significance level. Reject $H_0$ if the statistic lies beyond the critical value.",
+            figure: {
+              kind: "graph",
+              x: [-3, 3],
+              y: [0, 0.3],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-3, 0.03],
+                    [-2.5, 0.05],
+                    [-2, 0.09],
+                    [-1.5, 0.16],
+                    [-1, 0.22],
+                    [-0.5, 0.27],
+                    [0, 0.28],
+                    [0.5, 0.27],
+                    [1, 0.22],
+                    [1.5, 0.16],
+                    [2, 0.09],
+                    [2.5, 0.05],
+                    [3, 0.03],
+                  ],
+                  label: "$t$ distribution",
+                },
+              ],
+              points: [
+                { at: [-2.26, 0.05], label: "$-t_{crit}$" },
+                { at: [2.26, 0.05], label: "$+t_{crit}$" },
+              ],
+              caption:
+                "Reject $H_0$ when $|t|$ exceeds the critical value for $n-1$ degrees of freedom.",
+            },
           },
           {
             heading: "Paired vs independent",
@@ -277,9 +418,91 @@ export const lesson93: Lesson = {
             "Sample $n=10$, $\\bar x=52$, $s=5$. Test $\\mu=50$ two-tailed at $5\\%$.",
           solution:
             "$t=\\frac{52-50}{5/\\sqrt{10}}=\\frac{2}{1.581}=1.26$; critical value $t_{9,0.025}=2.26$; $1.26<2.26$ — do not reject $H_0$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "t-test calculation",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["$\\bar x-\\mu_0$", "$2$"],
+                  ["$s/\\sqrt n$", "$\\frac{5}{\\sqrt{10}}=1.581$"],
+                  ["$t$ statistic", "$1.26$"],
+                  ["Critical $t_{9,0.025}$", "$2.26$"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "$|t|=1.26<2.26$, so $H_0$ is not rejected.",
+          },
         },
       },
       questions: [
+        {
+          id: "edxifm-tt-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A sample of $n=12$ observations gives $\\bar x=30$ and $s=6$. Test $H_0:\\mu=28$ against $H_1:\\mu>28$ at $5\\%$ one-tailed significance (critical value $t_{11}=1.80$).",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "t-test calculation",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["$\\bar x-\\mu_0$", "$30-28=2$"],
+                  ["$s/\\sqrt n$", "$\\frac{6}{\\sqrt{12}}=1.732$"],
+                  ["$t$ statistic", "$\\frac{2}{1.732}=1.15$"],
+                  ["Critical $t_{11}$", "$1.80$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "One-tailed upper test: reject if $t>1.80$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "t statistic",
+                statement:
+                  "$t=\\frac{\\bar x-\\mu_0}{s/\\sqrt n}$, df $=n-1=11$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$t=\\frac{30-28}{6/\\sqrt{12}}=\\frac{2}{1.732}=1.15$.",
+                working: "t=1.15",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Degrees of freedom $=11$; critical value $1.80$.",
+                working: "df=11",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$1.15<1.80$ — do not reject $H_0$.",
+                working: "no reject",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Do not reject $H_0$ ($t=1.15<1.80$)",
+            commonErrors: [
+              "Using the two-tailed critical value instead of one-tailed.",
+              "Using $n$ rather than $n-1$ degrees of freedom.",
+            ],
+          },
+        },
         {
           id: "edxifm-tt-q1",
           difficulty: "foundation",

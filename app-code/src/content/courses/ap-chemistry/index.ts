@@ -9,7 +9,8 @@ export const apChemistry: Course = {
   shortTitle: "AP Chem",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Atomic structure and periodicity, chemical reactions with kinetics and equilibrium, and thermodynamics with electrochemistry — the AP Chemistry curriculum.",
+  description:
+    "Atomic structure and periodicity, chemical reactions with kinetics and equilibrium, and thermodynamics with electrochemistry — the AP Chemistry curriculum.",
   units: [unit1, unit2, unit3],
   ap: { exam: "chemistry" },
 };

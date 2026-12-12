@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  dnaFigure,
+  dnaReplicationFigure,
+  processFigure,
+  translationFigure,
+} from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "cipub-u3-lesson-3-2",
@@ -69,14 +76,24 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "DNA structure",
+            figure: dnaFigure(),
             body: "**Double helix**: two strands twisted — sugar-phosphate backbone outside, bases inside. **Base pairing**: adenine (A) pairs with thymine (T), guanine (G) pairs with cytosine (C) — hydrogen bonds hold strands together. **Nucleotide**: phosphate + deoxyribose sugar + nitrogenous base (A, T, G, C).",
           },
           {
             heading: "Semi-conservative replication",
+            figure: dnaReplicationFigure(),
             body: "DNA replicates **semi-conservatively** — each new molecule has one original strand and one new strand. **Steps**: helicase unwinds helix → DNA polymerase adds complementary nucleotides → proofreading checks accuracy → two identical DNA molecules result. This ensures genetic information is faithfully copied.",
           },
           {
             heading: "Significance of DNA structure",
+            figure: acctTable(
+              ["Base pair", "H-bonds", "Chargaff's rule"],
+              [
+                ["A — T", "2", "A = T"],
+                ["G — C", "3", "G = C"],
+              ],
+              { caption: "Complementary base pairing and Chargaff's rules" },
+            ),
             body: "Base pairing enables replication — each strand serves as template. Chargaff's rules: A=T, G=C — explained by complementary pairing. DNA's stability (hydrogen bonds) protects genetic information. The double helix structure allows access for replication and transcription.",
           },
         ],
@@ -100,6 +117,16 @@ export const lesson32: Lesson = {
         ],
         workedExample: {
           problem: "If DNA has 20% adenine, what % thymine and guanine?",
+          figure: acctTable(
+            ["Base", "Percentage"],
+            [
+              ["Adenine (A)", "20%"],
+              ["Thymine (T)", "?"],
+              ["Guanine (G)", "?"],
+              ["Cytosine (C)", "?"],
+            ],
+            { caption: "DNA base composition" },
+          ),
           solution: "A=T so T=20%. Remaining 60% split G=C → G=30%, C=30%.",
         },
       },
@@ -456,6 +483,14 @@ export const lesson32: Lesson = {
         },
         {
           id: "cipub-u3-dna-q13",
+          figure: acctTable(
+            ["Base", "Percentage"],
+            [
+              ["Cytosine (C)", "30%"],
+              ["Guanine (G)", "?"],
+            ],
+            { caption: "DNA base composition" },
+          ),
           difficulty: "core",
           totalMarks: 1,
           stem: "If DNA has 30% cytosine, guanine is:",
@@ -483,6 +518,14 @@ export const lesson32: Lesson = {
         },
         {
           id: "cipub-u3-dna-q14",
+          figure: acctTable(
+            ["Base", "Percentage"],
+            [
+              ["Adenine (A)", "25%"],
+              ["Thymine (T)", "?"],
+            ],
+            { caption: "DNA base composition" },
+          ),
           difficulty: "core",
           totalMarks: 1,
           stem: "If DNA has 25% adenine, thymine is:",
@@ -759,6 +802,14 @@ export const lesson32: Lesson = {
         },
         {
           id: "cipub-u3-dna-q23",
+          figure: acctTable(
+            ["Strand", "Sequence (5'→3')"],
+            [
+              ["Template", "ATCGGCTA"],
+              ["Complementary", "?"],
+            ],
+            { caption: "Complementary base pairing" },
+          ),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "DNA has sequence ATCGGCTA. What is the complementary strand?",
@@ -1011,6 +1062,52 @@ export const lesson32: Lesson = {
             finalAnswer: "DNA = storage; RNA = function.",
           },
         },
+        {
+          id: "cipub-u3-dna-q31",
+          figure: dnaReplicationFigure(
+            "Semi-conservative replication — each new DNA molecule has one old and one new strand",
+          ),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The diagram shows semi-conservative replication of DNA. (a) Explain what 'semi-conservative' means. (b) A DNA molecule contains 24% adenine. Calculate the percentages of thymine, guanine and cytosine. (c) Explain why DNA replication must be semi-conservative rather than conservative (one completely new molecule).",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Chargaff's rules",
+                statement: "A = T and G = C; A + T + G + C = 100%.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Each daughter DNA molecule contains one original (parental) strand and one newly synthesised strand.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "T = A = 24%; G + C = 52% so G = C = 26% each.",
+                working:
+                  "T = 24\\%;\\ G = C = \\frac{100 - 2 \\times 24}{2} = 26\\%",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Conservative replication would leave no parental template strand for the next round of replication; semi-conservative replication ensures each strand can serve as a template, allowing accurate copying and repair.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) one old + one new strand; (b) T 24%, G 26%, C 26%; (c) each strand is a template.",
+            commonErrors: ["Calculating G = C = 52% instead of 26%."],
+          },
+        },
       ],
     },
     {
@@ -1022,14 +1119,45 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Transcription",
+            figure: processFigure(
+              [
+                { title: "RNA polymerase binds promoter", icon: "arrow-right" },
+                {
+                  title: "DNA unwinds at gene",
+                  subtitle: "template strand read 3'→5'",
+                  icon: "git-branch",
+                },
+                {
+                  title: "pre-mRNA synthesised 5'→3'",
+                  subtitle: "U replaces T",
+                  icon: "dna",
+                },
+                {
+                  title: "Splicing",
+                  subtitle: "introns removed, exons joined",
+                  icon: "check-circle",
+                },
+              ],
+              { caption: "Transcription in the nucleus" },
+            ),
             body: "**Transcription**: DNA → mRNA. **Steps**: RNA polymerase binds to promoter → unwinds DNA → synthesises mRNA complementary to template strand → mRNA processed (splicing removes introns). **mRNA**: carries genetic code to ribosome. **Codons**: three-base sequences on mRNA coding for amino acids.",
           },
           {
             heading: "Translation",
+            figure: translationFigure(),
             body: "**Translation**: mRNA → protein. **Steps**: mRNA binds to ribosome → tRNA brings amino acids matching codons → peptide bonds form → protein released. **tRNA**: has anticodon complementary to codon, carries specific amino acid. **Genetic code**: 64 codons — 61 sense codons (amino acids), 3 stop codons.",
           },
           {
             heading: "Regulation and significance",
+            figure: acctTable(
+              ["Codon type", "Number", "Role"],
+              [
+                ["Sense codons", "61", "code for amino acids"],
+                ["Stop codons", "3", "UAA, UAG, UGA — end translation"],
+                ["Total", "64", "degenerate but unambiguous code"],
+              ],
+              { caption: "The genetic code" },
+            ),
             body: "Gene expression is regulated — not all genes expressed all the time. **Operons** in bacteria; **transcription factors** in eukaryotes. **Mutations**: changes in DNA sequence can alter protein — silent, missense, nonsense. Understanding gene expression is key to genetics, biotechnology, medicine.",
           },
         ],
@@ -1053,6 +1181,14 @@ export const lesson32: Lesson = {
         ],
         workedExample: {
           problem: "mRNA codon is AUG. What amino acid?",
+          figure: acctTable(
+            ["Codon", "Amino acid", "Codon", "Amino acid"],
+            [
+              ["AUG", "Methionine (start)", "GAA", "Glutamate"],
+              ["UAA", "Stop", "CCU", "Proline"],
+            ],
+            { caption: "Part of the genetic code" },
+          ),
           solution: "AUG = methionine — also start codon.",
         },
       },
@@ -1709,6 +1845,15 @@ export const lesson32: Lesson = {
         },
         {
           id: "cipub-u3-gene-q23",
+          figure: acctTable(
+            ["Codon position", "Codon", "Codes for"],
+            [
+              ["1", "AUG", "Met — start"],
+              ["2", "CCC", "Pro"],
+              ["3", "GUU", "Val"],
+            ],
+            { caption: "mRNA codons AUG CCC GUU" },
+          ),
           difficulty: "challenge",
           totalMarks: 4,
           stem: "mRNA sequence is AUGCCCGUU. How many amino acids in protein? Explain.",
@@ -1966,6 +2111,70 @@ export const lesson32: Lesson = {
               },
             ],
             finalAnswer: "Control of gene expression.",
+          },
+        },
+        {
+          id: "cipub-u3-gene-q31",
+          figure: acctTable(
+            ["mRNA codons (5'→3')", "Amino acids coded"],
+            [
+              ["AUG", "Met (start)"],
+              ["CCU", "Pro"],
+              ["GAA", "Glu"],
+              ["UAG", "Stop"],
+              ["AUG", "Met (start)"],
+              ["UUU", "Phe"],
+            ],
+            { caption: "Two mRNA sequences read at the ribosome" },
+          ),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows the codons of two mRNA molecules translated at ribosomes. Sequence 1: AUG CCU GAA UAG. Sequence 2: AUG UUU UAG. (a) Write the polypeptide produced from each sequence, naming each amino acid. (b) State how many peptide bonds are present in each polypeptide. (c) Explain why the second sequence produces a shorter polypeptide than the first.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Translation",
+                statement:
+                  "Codons are read 5'→3' from the start codon AUG until a stop codon; n amino acids → (n − 1) peptide bonds.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Sequence 1: Met–Pro–Glu then stop at UAG. Sequence 2: Met–Phe then stop at UAG.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Sequence 1 has 3 amino acids → 2 peptide bonds; sequence 2 has 2 amino acids → 1 peptide bond.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Sequence 2 reaches its stop codon after only two sense codons — fewer codons before termination means a shorter polypeptide.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Translation terminates at the first stop codon encountered; no further codons are read.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Seq 1: Met–Pro–Glu (2 bonds); Seq 2: Met–Phe (1 bond) — stop codon ends translation early.",
+            commonErrors: [
+              "Including the stop codon as an amino acid — stop codons code for no amino acid.",
+            ],
           },
         },
       ],

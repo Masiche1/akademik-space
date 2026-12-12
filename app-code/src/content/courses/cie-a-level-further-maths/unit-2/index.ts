@@ -8,6 +8,7 @@ export const unit2: Unit = {
   id: "cialfm-u2",
   code: "2",
   title: "Matrices",
-  description: "Matrix operations, inverses, determinants, systems of equations, eigenvalues and matrix transformations.",
+  description:
+    "Matrix operations, inverses, determinants, systems of equations, eigenvalues and matrix transformations.",
   lessons: [lesson21, lesson22, lesson23, lesson24],
 };

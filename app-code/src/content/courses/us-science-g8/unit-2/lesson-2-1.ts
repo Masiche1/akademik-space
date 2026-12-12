@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { buoyancyFigure, dataGraph, echoFigure, forceFigure, particleFigure, statesFigure } from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "s8-u2-lesson-2-1",
@@ -53,10 +54,12 @@ export const lesson21: Lesson = {
           {
             heading: "Describing a wave",
             body: "A wave is a disturbance that transfers **energy** from place to place without moving matter along with it. A floating cork on a water wave bobs up and down but stays in about the same place.\n\n- **Amplitude** is the greatest distance the medium moves from its rest position. A bigger amplitude means more energy.\n- **Wavelength** ($\\lambda$) is the distance between two crests (or two troughs) in a row. It is measured in meters.\n- **Frequency** ($f$) is the number of complete waves passing a point each second. It is measured in hertz (Hz). $1\\text{ Hz}$ is one wave per second.\n\nThe height of a wave from trough to crest is **twice** the amplitude.",
+            figure: buoyancyFigure({ caption: "Describing a wave" }),
           },
           {
             heading: "Wave speed",
             body: "Wave speed is how far a wave crest travels each second. It depends on the frequency and the wavelength:\n\n$$v = f\\lambda$$\n\nwhere $v$ is in $\\text{m/s}$, $f$ is in $\\text{Hz}$ and $\\lambda$ is in $\\text{m}$. In one medium the speed is fixed, so if the frequency goes up the wavelength must go down.\n\nTo find frequency use $f = \\dfrac{v}{\\lambda}$. To find wavelength use $\\lambda = \\dfrac{v}{f}$. Always check that your units match before substituting.",
+            figure: forceFigure({ forces: [{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "Wave speed" }),
           },
         ],
         keyFormulas: [
@@ -75,6 +78,7 @@ export const lesson21: Lesson = {
             "A wave on a lake has a wavelength of $2.0\\text{ m}$ and a frequency of $0.5\\text{ Hz}$. Calculate its speed.",
           solution:
             "Use $v = f\\lambda$. Substitute: $v = 0.5 \\times 2.0 = 1.0\\text{ m/s}$. The wave moves $1.0\\text{ m}$ every second.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A wave on a lake has a wavelength of 2.0 m and a frequency of 0.5 Hz…" }),
         },
       },
       questions: [
@@ -355,14 +359,17 @@ export const lesson21: Lesson = {
           {
             heading: "Mechanical waves need a medium",
             body: "A **mechanical wave** is passed from particle to particle in a **medium**. Sound is a mechanical wave. When an object vibrates, it pushes on nearby particles, which push on the particles next to them. This creates regions where the particles are squeezed together (compressions) and regions where they are spread out (rarefactions). The particles vibrate back and forth in the direction the wave travels, so sound is a **longitudinal** wave.\n\nBecause sound needs particles, it **cannot travel through a vacuum** such as outer space.",
+            figure: particleFigure("solid", { caption: "Mechanical waves need a medium" }),
           },
           {
             heading: "Speed of sound in different materials",
             body: "Sound is usually fastest in solids, slower in liquids and slowest in gases, because particles in a solid are closer together and pass the vibration on more quickly. In air at room temperature sound travels at about $343\\text{ m/s}$.\n\nThe time for a sound to travel is $t = \\dfrac{d}{v}$, and the distance is $d = vt$.",
+            figure: statesFigure({ caption: "Speed of sound in different materials" }),
           },
           {
             heading: "Pitch and loudness",
             body: "- **Pitch** depends on frequency. A higher frequency makes a higher pitch.\n- **Loudness** depends on amplitude. A larger amplitude carries more energy and sounds louder.\n\nPitch and loudness are separate: you can play a loud low note or a quiet high note. Humans hear frequencies from about $20\\text{ Hz}$ to $20{,}000\\text{ Hz}$.",
+            figure: echoFigure({ caption: "Pitch and loudness" }),
           },
         ],
         keyFormulas: [
@@ -378,6 +385,7 @@ export const lesson21: Lesson = {
             "A hiker shouts toward a cliff and hears the echo $3.0\\text{ s}$ later. Sound travels at $340\\text{ m/s}$ in air. How far away is the cliff?",
           solution:
             "In $3.0\\text{ s}$ the sound travels to the cliff and back: $d = vt = 340 \\times 3.0 = 1020\\text{ m}$. This is the round trip, so the cliff is $1020 \\div 2 = 510\\text{ m}$ away.",
+          figure: echoFigure({ caption: "A hiker shouts toward a cliff and hears the echo 3.0 s later. Sound t…" }),
         },
       },
       questions: [
@@ -638,6 +646,43 @@ export const lesson21: Lesson = {
             ],
             examinerNote:
               "(b) Allow ecf for a misread speed. (c) Must use the air value. (d) Allow 'particles are packed more tightly' oe.",
+          },
+        },
+        {
+          id: "s8-u2-mechanical-waves-sound-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Wave Properties — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

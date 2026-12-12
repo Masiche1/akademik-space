@@ -37,6 +37,43 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore large numbers and negative numbers as part of powers, roots and large numbers. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-7, 7], y: [-2, 2] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "segment",
+                  from: [-6.6, 0],
+                  to: [6.6, 0],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [6.6, 0],
+                  to: [-6.6, 0],
+                  arrow: true,
+                  dashed: true,
+                },
+                { t: "point", at: [0, 0], label: "0" },
+                ...[-5, -4, -3, -2, -1, 1, 2, 3, 4, 5].flatMap((x) => [
+                  {
+                    t: "segment" as const,
+                    from: [x, -0.18] as [number, number],
+                    to: [x, 0.18] as [number, number],
+                  },
+                  {
+                    t: "label" as const,
+                    at: [x, -0.5] as [number, number],
+                    text: String(x),
+                    anchor: "middle" as const,
+                  },
+                ]),
+              ],
+              caption:
+                "Negative numbers lie to the left of zero; the further left, the smaller the number.",
+            },
           },
           {
             heading: "How to succeed",
@@ -195,6 +232,79 @@ export const lesson53: Lesson = {
             finalAnswer: "16 cm²",
           },
         },
+        {
+          id: "edpm5-u5-l3c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The number line shows integers. What number is shown by the point marked with a star?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-7, 7], y: [-2, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "segment",
+                from: [-6.6, 0],
+                to: [6.6, 0],
+                arrow: true,
+              },
+              {
+                t: "segment",
+                from: [6.6, 0],
+                to: [-6.6, 0],
+                arrow: true,
+                dashed: true,
+              },
+              { t: "point", at: [0, 0], label: "0" },
+              ...[-5, -4, -3, -2, -1, 1, 2, 3, 4, 5].flatMap((x) => [
+                {
+                  t: "segment" as const,
+                  from: [x, -0.18] as [number, number],
+                  to: [x, 0.18] as [number, number],
+                },
+                {
+                  t: "label" as const,
+                  at: [x, -0.5] as [number, number],
+                  text: String(x),
+                  anchor: "middle" as const,
+                },
+              ]),
+              { t: "point", at: [-3, 0.9], label: "?" },
+            ],
+            caption: "Count the ticks from zero to find the number.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "-3" },
+              { id: "b", text: "3" },
+              { id: "c", text: "-2" },
+              { id: "d", text: "-4" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Negative numbers",
+                statement:
+                  "Numbers left of zero are negative; count ticks from 0.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The point is 3 ticks to the left of 0, so it is −3.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** -3",
+            commonErrors: ["Ignoring the sign and answering 3."],
+          },
+        },
       ],
     },
     {
@@ -206,6 +316,43 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore large numbers and negative numbers as part of powers, roots and large numbers. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-7, 7], y: [-2, 2] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "segment",
+                  from: [-6.6, 0],
+                  to: [6.6, 0],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [6.6, 0],
+                  to: [-6.6, 0],
+                  arrow: true,
+                  dashed: true,
+                },
+                { t: "point", at: [0, 0], label: "0" },
+                ...[-5, -4, -3, -2, -1, 1, 2, 3, 4, 5].flatMap((x) => [
+                  {
+                    t: "segment" as const,
+                    from: [x, -0.18] as [number, number],
+                    to: [x, 0.18] as [number, number],
+                  },
+                  {
+                    t: "label" as const,
+                    at: [x, -0.5] as [number, number],
+                    text: String(x),
+                    anchor: "middle" as const,
+                  },
+                ]),
+              ],
+              caption:
+                "Negative numbers lie to the left of zero; the further left, the smaller the number.",
+            },
           },
           {
             heading: "How to succeed",
@@ -367,6 +514,59 @@ export const lesson53: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Information is data with meaning/context",
+          },
+        },
+        {
+          id: "edpm5-u5-l3c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows large numbers in words and digits. Which digit number matches 'three million, five hundred thousand'?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Numbers in words and digits",
+                columns: ["In words", "In digits"],
+                rows: [
+                  ["two million", "2 000 000"],
+                  ["one million, two hundred thousand", "1 200 000"],
+                  ["four million, six hundred thousand", "4 600 000"],
+                ],
+              },
+            ],
+            caption: "Millions first, then hundred-thousands.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "3 500 000" },
+              { id: "b", text: "3 050 000" },
+              { id: "c", text: "350 000" },
+              { id: "d", text: "3 005 000" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Reading large numbers",
+                statement:
+                  "Millions digit, then hundred-thousands; group digits in threes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Three million = 3 000 000 and five hundred thousand = 500 000, giving 3 500 000.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 3 500 000",
+            commonErrors: [
+              "Writing 3 050 000 — confusing hundred-thousands with ten-thousands.",
+            ],
           },
         },
       ],

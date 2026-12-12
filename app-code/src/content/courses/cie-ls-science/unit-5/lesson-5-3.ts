@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { processFigure, acctTable, compareTables } from "../figures.ts";
 
 export const lesson53: Lesson = {
   id: "cils-u5-lesson-5-3",
@@ -7,12 +8,30 @@ export const lesson53: Lesson = {
   goal: "I CAN describe energy transfers, conservation and efficiency in energy systems.",
   standards: ["0893 Physics: energy"],
   vocabulary: [
-    { term: "Energy", definition: "Capacity to do work — measured in joules (J)." },
-    { term: "Kinetic energy", definition: "Energy of movement — depends on mass and speed." },
-    { term: "Potential energy", definition: "Stored energy due to position or state." },
-    { term: "Heat energy", definition: "Energy transferred due to temperature difference." },
-    { term: "Energy conservation", definition: "Energy can't be created or destroyed — only transferred." },
-    { term: "Efficiency", definition: "Useful energy output ÷ total energy input × 100%." },
+    {
+      term: "Energy",
+      definition: "Capacity to do work — measured in joules (J).",
+    },
+    {
+      term: "Kinetic energy",
+      definition: "Energy of movement — depends on mass and speed.",
+    },
+    {
+      term: "Potential energy",
+      definition: "Stored energy due to position or state.",
+    },
+    {
+      term: "Heat energy",
+      definition: "Energy transferred due to temperature difference.",
+    },
+    {
+      term: "Energy conservation",
+      definition: "Energy can't be created or destroyed — only transferred.",
+    },
+    {
+      term: "Efficiency",
+      definition: "Useful energy output ÷ total energy input × 100%.",
+    },
   ],
   concepts: [
     {
@@ -24,22 +43,98 @@ export const lesson53: Lesson = {
           {
             heading: "Forms of energy",
             body: "- **Kinetic**: movement\n- **Potential**: stored (height, elastic, chemical)\n- **Heat**: temperature difference\n- **Light**: visible radiation\n- **Sound**: vibrations\n- **Electrical**: current",
+            figure: acctTable(
+              ["Energy form", "Example"],
+              [
+                ["Kinetic", "Moving car, falling ball"],
+                ["Potential", "Ball at height, stretched spring, food"],
+                ["Heat", "Hot drink warming hands"],
+                ["Light", "Sunlight, lamp"],
+                ["Sound", "Voice, music"],
+                ["Electrical", "Current in wires"],
+              ],
+              {
+                caption:
+                  "Energy appears in many forms — all can transfer between each other.",
+              },
+            ),
           },
           {
             heading: "Energy transfer",
             body: "Energy changes form but total stays same (conservation). Example: falling object — potential→kinetic. Boiling kettle — electrical→heat+light+sound.",
+            figure: processFigure(
+              [
+                {
+                  title: "Ball at height",
+                  subtitle: "gravitational potential energy",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Falling",
+                  subtitle: "potential → kinetic",
+                  icon: "zap",
+                },
+                {
+                  title: "Hits ground",
+                  subtitle: "kinetic → heat + sound",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "A falling ball: potential energy becomes kinetic, then heat and sound — total conserved.",
+              },
+            ),
           },
           {
             heading: "Useful vs wasted energy",
             body: "Most energy becomes wasted heat — only useful portion does the job. Efficiency measures this.",
+            figure: acctTable(
+              ["Device", "Useful output", "Wasted as"],
+              [
+                ["Light bulb", "Light", "Heat"],
+                ["Car engine", "Movement", "Heat + sound"],
+                ["Kettle", "Heat in water", "Heat lost to air"],
+              ],
+              {
+                caption:
+                  "No device is 100% efficient — some energy is always wasted as heat.",
+              },
+            ),
           },
         ],
         keyFormulas: [
-          { name: "Energy conservation", statement: "Energy can't be created/destroyed — only transferred between forms." },
+          {
+            name: "Energy conservation",
+            statement:
+              "Energy can't be created/destroyed — only transferred between forms.",
+          },
         ],
         workedExample: {
           problem: "A ball falls from a height. What happens to its energy?",
-          solution: "Potential energy decreases → kinetic energy increases as it speeds up — total energy conserved.",
+          solution:
+            "Potential energy decreases → kinetic energy increases as it speeds up — total energy conserved.",
+          figure: processFigure(
+            [
+              {
+                title: "Top",
+                subtitle: "all potential energy",
+                icon: "arrow-right",
+              },
+              { title: "Middle", subtitle: "potential + kinetic", icon: "zap" },
+              {
+                title: "Bottom",
+                subtitle: "all kinetic → impact",
+                icon: "check-circle",
+              },
+            ],
+            {
+              layout: "row",
+              caption:
+                "As the ball falls, potential energy converts to kinetic — total stays the same.",
+            },
+          ),
         },
       },
       questions: [
@@ -60,10 +155,19 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Kinetic energy", statement: "Energy of movement." },
+              {
+                kind: "definition",
+                name: "Kinetic energy",
+                statement: "Energy of movement.",
+              },
             ],
             steps: [
-              { reasoning: "Moving = kinetic.", working: "kinetic", marks: 1, markCode: "B" },
+              {
+                reasoning: "Moving = kinetic.",
+                working: "kinetic",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Kinetic energy",
             commonErrors: ["Choosing (b) — potential is stored, not moving."],
@@ -77,13 +181,24 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Energy forms", statement: "Kinetic, potential, heat, light, sound, electrical." },
+              {
+                kind: "convention",
+                name: "Energy forms",
+                statement:
+                  "Kinetic, potential, heat, light, sound, electrical.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "forms", marks: 1, markCode: "M" },
+              {
+                reasoning: "Any two valid.",
+                working: "forms",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Kinetic, potential, heat, light, sound, electrical (any two)",
+            finalAnswer:
+              "Kinetic, potential, heat, light, sound, electrical (any two)",
             commonErrors: ["Saying 'energy' only — need specific forms."],
           },
         },
@@ -95,16 +210,40 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Conservation", statement: "Energy transforms but total stays constant." },
+              {
+                kind: "skill",
+                name: "Conservation",
+                statement: "Energy transforms but total stays constant.",
+              },
             ],
             steps: [
-              { reasoning: "Energy can't be created or destroyed — only transferred.", working: "conservation", marks: 1, markCode: "M" },
-              { reasoning: "Example: falling ball — potential→kinetic as it speeds up.", working: "example", marks: 1, markCode: "M" },
-              { reasoning: "Total energy constant — just changing form.", working: "constant", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Energy can't be created or destroyed — only transferred.",
+                working: "conservation",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Example: falling ball — potential→kinetic as it speeds up.",
+                working: "example",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total energy constant — just changing form.",
+                working: "constant",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Clear explanation.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Energy transforms but isn't lost — e.g. falling ball: potential→kinetic.",
-            commonErrors: ["Saying 'energy is used up' — it transforms to other forms."],
+            finalAnswer:
+              "Energy transforms but isn't lost — e.g. falling ball: potential→kinetic.",
+            commonErrors: [
+              "Saying 'energy is used up' — it transforms to other forms.",
+            ],
           },
         },
         {
@@ -113,39 +252,131 @@ export const lesson53: Lesson = {
           totalMarks: 9,
           stem: "Analyse energy transfer in a device.",
           parts: [
-            { label: "a", prompt: "Describe energy input and output in a torch.", marks: 2 },
-            { label: "b", prompt: "Explain why efficiency is never 100%.", marks: 3 },
-            { label: "c", prompt: "Calculate efficiency if 20J input gives 10J useful output.", marks: 2 },
-            { label: "d", prompt: "Suggest ways to improve efficiency.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe energy input and output in a torch.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain why efficiency is never 100%.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Calculate efficiency if 20J input gives 10J useful output.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Suggest ways to improve efficiency.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Efficiency", statement: "Useful output ÷ total input × 100%; waste is usually heat." },
+              {
+                kind: "skill",
+                name: "Efficiency",
+                statement:
+                  "Useful output ÷ total input × 100%; waste is usually heat.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Input: chemical (battery); output: light + heat + sound.", working: "transfer", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Input: chemical (battery); output: light + heat + sound.",
+                working: "transfer",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Some energy always lost as heat/sound — can't eliminate waste.", working: "waste", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Explanation correct.", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning:
+                  "Some energy always lost as heat/sound — can't eliminate waste.",
+                working: "waste",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Explanation correct.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Clear.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "(10 ÷ 20) × 100 = 50%.", working: "50%", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Correct calculation.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Better insulation, more efficient design, reduce friction.", working: "improve", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Valid suggestions.", marks: 1, markCode: "A" },
+              {
+                part: "c",
+                reasoning: "(10 ÷ 20) × 100 = 50%.",
+                working: "50%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Correct calculation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Better insulation, more efficient design, reduce friction.",
+                working: "improve",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Valid suggestions.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) chemical→light+heat (b) waste heat inevitable (c) 50% (d) insulation/efficiency",
+            finalAnswer:
+              "(a) chemical→light+heat (b) waste heat inevitable (c) 50% (d) insulation/efficiency",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Explained.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Explained.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Valid.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Valid.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
-            commonErrors: ["Efficiency = output/input × 100 — not input/output."],
+            commonErrors: [
+              "Efficiency = output/input × 100 — not input/output.",
+            ],
           },
         },
         {
@@ -165,13 +396,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Elastic potential energy", statement: "Stored energy due to deformation — e.g. stretched band, coiled spring." },
+              {
+                kind: "definition",
+                name: "Elastic potential energy",
+                statement:
+                  "Stored energy due to deformation — e.g. stretched band, coiled spring.",
+              },
             ],
             steps: [
-              { reasoning: "Stretched band stores elastic potential energy.", working: "elastic PE", marks: 1, markCode: "B" },
+              {
+                reasoning: "Stretched band stores elastic potential energy.",
+                working: "elastic PE",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Elastic potential energy",
-            commonErrors: ["Choosing (b) — the band is not moving, so no kinetic energy."],
+            commonErrors: [
+              "Choosing (b) — the band is not moving, so no kinetic energy.",
+            ],
           },
         },
         {
@@ -191,13 +434,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Energy transfer", statement: "Electrical energy → light (useful) + heat (wasted) in a torch." },
+              {
+                kind: "skill",
+                name: "Energy transfer",
+                statement:
+                  "Electrical energy → light (useful) + heat (wasted) in a torch.",
+              },
             ],
             steps: [
-              { reasoning: "A torch produces light and some heat.", working: "light + heat", marks: 1, markCode: "B" },
+              {
+                reasoning: "A torch produces light and some heat.",
+                working: "light + heat",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Light and heat",
-            commonErrors: ["Choosing (c) — energy is not converted back to chemical in a torch."],
+            commonErrors: [
+              "Choosing (c) — energy is not converted back to chemical in a torch.",
+            ],
           },
         },
         {
@@ -210,17 +465,31 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "Chemical → electrical" },
               { id: "b", text: "Nuclear → electrical" },
-              { id: "c", text: "Gravitational potential → kinetic → electrical" },
+              {
+                id: "c",
+                text: "Gravitational potential → kinetic → electrical",
+              },
               { id: "d", text: "Heat → light" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Energy transfer", statement: "Water at height has GPE → falls gaining KE → spins turbine → electrical." },
+              {
+                kind: "skill",
+                name: "Energy transfer",
+                statement:
+                  "Water at height has GPE → falls gaining KE → spins turbine → electrical.",
+              },
             ],
             steps: [
-              { reasoning: "Stored water energy becomes motion then electricity.", working: "GPE→KE→E", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Stored water energy becomes motion then electricity.",
+                working: "GPE→KE→E",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** GPE → kinetic → electrical",
             commonErrors: ["Choosing (b) — no fuel is burned in hydro."],
@@ -237,19 +506,35 @@ export const lesson53: Lesson = {
               { id: "a", text: "Energy can be created by machines" },
               { id: "b", text: "Energy disappears when work is done" },
               { id: "c", text: "Energy is always lost as heat" },
-              { id: "d", text: "Energy cannot be created or destroyed, only transferred between forms" },
+              {
+                id: "d",
+                text: "Energy cannot be created or destroyed, only transferred between forms",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Conservation of energy", statement: "Energy transforms between forms; total energy stays constant." },
+              {
+                kind: "law",
+                name: "Conservation of energy",
+                statement:
+                  "Energy transforms between forms; total energy stays constant.",
+              },
             ],
             steps: [
-              { reasoning: "Energy is never created or destroyed — only transferred.", working: "conserved", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Energy is never created or destroyed — only transferred.",
+                working: "conserved",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Cannot be created or destroyed",
-            commonErrors: ["Choosing (c) — heat is still energy; it is not 'lost'."],
+            commonErrors: [
+              "Choosing (c) — heat is still energy; it is not 'lost'.",
+            ],
           },
         },
         {
@@ -269,10 +554,21 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Energy exchange", statement: "KE converts to GPE as the ball rises; at max height KE ≈ 0, GPE maximum." },
+              {
+                kind: "principle",
+                name: "Energy exchange",
+                statement:
+                  "KE converts to GPE as the ball rises; at max height KE ≈ 0, GPE maximum.",
+              },
             ],
             steps: [
-              { reasoning: "At max height the ball is momentarily stationary — all energy is potential.", working: "GPE max", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "At max height the ball is momentarily stationary — all energy is potential.",
+                working: "GPE max",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Gravitational potential energy",
             commonErrors: ["Choosing (b) — kinetic energy is zero at the top."],
@@ -295,10 +591,20 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Energy transfer", statement: "Bulb: electrical → light (+heat). Speaker → sound; heater → heat; fan → kinetic." },
+              {
+                kind: "skill",
+                name: "Energy transfer",
+                statement:
+                  "Bulb: electrical → light (+heat). Speaker → sound; heater → heat; fan → kinetic.",
+              },
             ],
             steps: [
-              { reasoning: "Light bulb's useful output is light.", working: "light", marks: 1, markCode: "B" },
+              {
+                reasoning: "Light bulb's useful output is light.",
+                working: "light",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** A light bulb",
             commonErrors: ["Choosing (c) — heater produces heat, not light."],
@@ -321,13 +627,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Wasted energy", statement: "Unwanted energy is almost always heat — due to friction and resistance." },
+              {
+                kind: "principle",
+                name: "Wasted energy",
+                statement:
+                  "Unwanted energy is almost always heat — due to friction and resistance.",
+              },
             ],
             steps: [
-              { reasoning: "Friction and resistance dissipate energy as heat.", working: "heat", marks: 1, markCode: "B" },
+              {
+                reasoning: "Friction and resistance dissipate energy as heat.",
+                working: "heat",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Heat",
-            commonErrors: ["Choosing (c) — sound waste is usually minor compared to heat."],
+            commonErrors: [
+              "Choosing (c) — sound waste is usually minor compared to heat.",
+            ],
           },
         },
         {
@@ -341,10 +659,19 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Efficiency", statement: "Efficiency = useful output ÷ total input × 100%" },
+              {
+                kind: "formula",
+                name: "Efficiency",
+                statement: "Efficiency = useful output ÷ total input × 100%",
+              },
             ],
             steps: [
-              { reasoning: "Efficiency = $\\frac{40}{100} \\times 100$.", working: "40/100 × 100", marks: 1, markCode: "M" },
+              {
+                reasoning: "Efficiency = $\\frac{40}{100} \\times 100$.",
+                working: "40/100 × 100",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "$40\\%$.", working: "40", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$40\\%$",
@@ -361,11 +688,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Efficiency", statement: "Efficiency = useful output ÷ total input × 100%" },
+              {
+                kind: "formula",
+                name: "Efficiency",
+                statement: "Efficiency = useful output ÷ total input × 100%",
+              },
             ],
             steps: [
-              { reasoning: "$\\frac{50}{200} \\times 100 = 25\\%$.", working: "50/200 × 100", marks: 1, markCode: "M" },
-              { reasoning: "Efficiency = $25\\%$.", working: "25", marks: 1, markCode: "A" },
+              {
+                reasoning: "$\\frac{50}{200} \\times 100 = 25\\%$.",
+                working: "50/200 × 100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Efficiency = $25\\%$.",
+                working: "25",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$25\\%$",
           },
@@ -381,11 +722,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Conservation of energy", statement: "Useful output = input − wasted energy." },
+              {
+                kind: "law",
+                name: "Conservation of energy",
+                statement: "Useful output = input − wasted energy.",
+              },
             ],
             steps: [
-              { reasoning: "Useful = $120 - 30$.", working: "120 - 30", marks: 1, markCode: "M" },
-              { reasoning: "$90\\ \\text{J}$.", working: "90", marks: 1, markCode: "A" },
+              {
+                reasoning: "Useful = $120 - 30$.",
+                working: "120 - 30",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$90\\ \\text{J}$.",
+                working: "90",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$90\\ \\text{J}$",
           },
@@ -401,10 +756,20 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Forms of energy", statement: "Kinetic, potential, heat, light, sound and electrical." },
+              {
+                kind: "convention",
+                name: "Forms of energy",
+                statement:
+                  "Kinetic, potential, heat, light, sound and electrical.",
+              },
             ],
             steps: [
-              { reasoning: "Count the listed forms.", working: "6", marks: 1, markCode: "M" },
+              {
+                reasoning: "Count the listed forms.",
+                working: "6",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Six forms.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$6$",
@@ -418,16 +783,44 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Energy transfer", statement: "Chemical energy in wax → heat + light (+ a little sound)." },
+              {
+                kind: "skill",
+                name: "Energy transfer",
+                statement:
+                  "Chemical energy in wax → heat + light (+ a little sound).",
+              },
             ],
             steps: [
-              { reasoning: "Input: chemical energy stored in the wax.", working: "chemical", marks: 1, markCode: "M" },
-              { reasoning: "Output: heat and light (main); small amount of sound.", working: "heat + light", marks: 1, markCode: "M" },
-              { reasoning: "Combustion reaction provides the energy transfer.", working: "combustion", marks: 1, markCode: "M" },
-              { reasoning: "Input and outputs all identified.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Input: chemical energy stored in the wax.",
+                working: "chemical",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Output: heat and light (main); small amount of sound.",
+                working: "heat + light",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Combustion reaction provides the energy transfer.",
+                working: "combustion",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Input and outputs all identified.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Chemical (wax) → heat + light (+sound) via combustion.",
-            commonErrors: ["Forgetting heat — light is the useful output, heat is the waste."],
+            finalAnswer:
+              "Chemical (wax) → heat + light (+sound) via combustion.",
+            commonErrors: [
+              "Forgetting heat — light is the useful output, heat is the waste.",
+            ],
           },
         },
       ],
@@ -441,22 +834,78 @@ export const lesson53: Lesson = {
           {
             heading: "Temperature and heat",
             body: "Temperature measures hotness (°C or K). Heat flows from hot to cold — never the reverse spontaneously.",
+            figure: acctTable(
+              ["Term", "Meaning"],
+              [
+                ["Temperature", "How hot something is, in °C or K"],
+                ["Heat", "Energy flowing from hot to cold"],
+              ],
+              {
+                caption:
+                  "Temperature is measured; heat is the energy that flows.",
+              },
+            ),
           },
           {
             heading: "Heat transfer methods",
             body: "- **Conduction**: through solids (metal spoon in hot water)\n- **Convection**: fluid movement (boiling water)\n- **Radiation**: electromagnetic waves (sun warming Earth)",
+            figure: acctTable(
+              ["Method", "Needs", "Example"],
+              [
+                ["Conduction", "A solid material", "Metal spoon heats up"],
+                ["Convection", "A moving fluid", "Hot water rises in a pan"],
+                ["Radiation", "No material needed", "Sun warms your face"],
+              ],
+              {
+                caption:
+                  "Three ways heat moves — conduction, convection, radiation.",
+              },
+            ),
           },
           {
             heading: "Conductors and insulators",
             body: "Conductors: metals (copper, aluminium) — transfer heat well. Insulators: wood, plastic, wool, air — reduce heat loss.",
+            figure: compareTables(
+              {
+                title: "Conductors",
+                columns: ["Material"],
+                rows: [["Copper"], ["Aluminium"], ["Iron"]],
+              },
+              {
+                title: "Insulators",
+                columns: ["Material"],
+                rows: [["Wood"], ["Plastic"], ["Wool"], ["Air"]],
+              },
+              {
+                caption:
+                  "Good conductors let heat through; insulators trap it.",
+              },
+            ),
           },
         ],
         keyFormulas: [
-          { name: "Heat transfer", statement: "Conduction (solids), convection (fluids), radiation (waves) — always hot→cold." },
+          {
+            name: "Heat transfer",
+            statement:
+              "Conduction (solids), convection (fluids), radiation (waves) — always hot→cold.",
+          },
         ],
         workedExample: {
-          problem: "Why does a metal spoon feel hotter than a wooden one in hot soup?",
-          solution: "Metal conducts heat to your hand faster — wood insulates, so less heat transfers.",
+          problem:
+            "Why does a metal spoon feel hotter than a wooden one in hot soup?",
+          solution:
+            "Metal conducts heat to your hand faster — wood insulates, so less heat transfers.",
+          figure: acctTable(
+            ["Spoon", "Material", "Heat reaches your hand"],
+            [
+              ["Metal", "Conductor", "Fast — feels hot quickly"],
+              ["Wooden", "Insulator", "Slow — stays cooler"],
+            ],
+            {
+              caption:
+                "The same soup temperature — the material decides how fast heat arrives.",
+            },
+          ),
         },
       },
       questions: [
@@ -477,10 +926,20 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Radiation", statement: "Heat transfer by electromagnetic waves — no medium needed." },
+              {
+                kind: "definition",
+                name: "Radiation",
+                statement:
+                  "Heat transfer by electromagnetic waves — no medium needed.",
+              },
             ],
             steps: [
-              { reasoning: "Sun→Earth = radiation through space.", working: "radiation", marks: 1, markCode: "B" },
+              {
+                reasoning: "Sun→Earth = radiation through space.",
+                working: "radiation",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Sun warming Earth",
             commonErrors: ["Choosing (b) — that's conduction."],
@@ -494,10 +953,19 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Heat transfer", statement: "Conduction, convection, radiation." },
+              {
+                kind: "convention",
+                name: "Heat transfer",
+                statement: "Conduction, convection, radiation.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "methods", marks: 1, markCode: "M" },
+              {
+                reasoning: "Any two valid.",
+                working: "methods",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "Conduction, convection, radiation (any two)",
@@ -512,16 +980,40 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Thermal conductivity", statement: "Metals conduct heat away from hand faster — feel colder." },
+              {
+                kind: "skill",
+                name: "Thermal conductivity",
+                statement:
+                  "Metals conduct heat away from hand faster — feel colder.",
+              },
             ],
             steps: [
-              { reasoning: "Metal is good conductor — draws heat from your hand quickly.", working: "conductor", marks: 1, markCode: "M" },
-              { reasoning: "Wood insulates — heat stays in hand, feels warmer.", working: "insulator", marks: 1, markCode: "M" },
-              { reasoning: "Same temperature — different heat transfer rates.", working: "rate", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Metal is good conductor — draws heat from your hand quickly.",
+                working: "conductor",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Wood insulates — heat stays in hand, feels warmer.",
+                working: "insulator",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Same temperature — different heat transfer rates.",
+                working: "rate",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Explanation clear.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Metal conducts heat away faster — same temp, different transfer rate.",
-            commonErrors: ["Saying 'metal is colder' — same temperature, feels colder due to conductivity."],
+            finalAnswer:
+              "Metal conducts heat away faster — same temp, different transfer rate.",
+            commonErrors: [
+              "Saying 'metal is colder' — same temperature, feels colder due to conductivity.",
+            ],
           },
         },
         {
@@ -539,33 +1031,100 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Insulation", statement: "Insulator casing + vacuum gap reduces all three heat transfer methods." },
+              {
+                kind: "skill",
+                name: "Insulation",
+                statement:
+                  "Insulator casing + vacuum gap reduces all three heat transfer methods.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Plastic/wood outer — poor conductor, doesn't transfer heat.", working: "insulator", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Plastic/wood outer — poor conductor, doesn't transfer heat.",
+                working: "insulator",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Double wall with insulating material between — blocks conduction.", working: "double wall", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning:
+                  "Double wall with insulating material between — blocks conduction.",
+                working: "double wall",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Vacuum between walls — no fluid for convection.", working: "vacuum", marks: 1, markCode: "M" },
+              {
+                part: "c",
+                reasoning: "Vacuum between walls — no fluid for convection.",
+                working: "vacuum",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Silvered/reflective inner surface — reflects radiation back.", working: "reflective", marks: 1, markCode: "M" },
+              {
+                part: "d",
+                reasoning:
+                  "Silvered/reflective inner surface — reflects radiation back.",
+                working: "reflective",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "e", reasoning: "Vacuum = no particles — eliminates conduction AND convection.", working: "vacuum", marks: 1, markCode: "M" },
+              {
+                part: "e",
+                reasoning:
+                  "Vacuum = no particles — eliminates conduction AND convection.",
+                working: "vacuum",
+                marks: 1,
+                markCode: "M",
+              },
             ],
-            finalAnswer: "(a) insulator (b) double wall (c) vacuum gap (d) reflective surface (e) vacuum removes particles",
+            finalAnswer:
+              "(a) insulator (b) double wall (c) vacuum gap (d) reflective surface (e) vacuum removes particles",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "e" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "e",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "e" },
             ],
-            commonErrors: ["Only one insulation method — need all three addressed."],
+            commonErrors: [
+              "Only one insulation method — need all three addressed.",
+            ],
           },
         },
         {
@@ -585,13 +1144,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Heat flow", statement: "Heat flows from hot to cold until temperatures equalise." },
+              {
+                kind: "law",
+                name: "Heat flow",
+                statement:
+                  "Heat flows from hot to cold until temperatures equalise.",
+              },
             ],
             steps: [
-              { reasoning: "Heat always moves down the temperature gradient.", working: "hot→cold", marks: 1, markCode: "B" },
+              {
+                reasoning: "Heat always moves down the temperature gradient.",
+                working: "hot→cold",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Hot to cold",
-            commonErrors: ["Choosing (b) — that would require work input (e.g. a fridge)."],
+            commonErrors: [
+              "Choosing (b) — that would require work input (e.g. a fridge).",
+            ],
           },
         },
         {
@@ -611,10 +1182,19 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Convection", statement: "Heat carried by circulating currents in fluids." },
+              {
+                kind: "definition",
+                name: "Convection",
+                statement: "Heat carried by circulating currents in fluids.",
+              },
             ],
             steps: [
-              { reasoning: "Convection = bulk movement of heated fluid.", working: "fluid movement", marks: 1, markCode: "B" },
+              {
+                reasoning: "Convection = bulk movement of heated fluid.",
+                working: "fluid movement",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Movement of heated fluid",
             commonErrors: ["Choosing (b) — that describes conduction."],
@@ -637,10 +1217,21 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Conduction", statement: "Heat transfer through a solid by particle vibration — no bulk movement." },
+              {
+                kind: "definition",
+                name: "Conduction",
+                statement:
+                  "Heat transfer through a solid by particle vibration — no bulk movement.",
+              },
             ],
             steps: [
-              { reasoning: "Metal spoon transfers heat through the solid metal.", working: "conduction", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Metal spoon transfers heat through the solid metal.",
+                working: "conduction",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Metal spoon in hot soup",
             commonErrors: ["Choosing (c) — that is radiation."],
@@ -655,7 +1246,10 @@ export const lesson53: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Wool generates heat" },
-              { id: "b", text: "Wool and trapped air are poor conductors — they reduce heat loss" },
+              {
+                id: "b",
+                text: "Wool and trapped air are poor conductors — they reduce heat loss",
+              },
               { id: "c", text: "Wool reflects all radiation" },
               { id: "d", text: "Wool is a good conductor" },
             ],
@@ -663,13 +1257,26 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Insulation", statement: "Trapped air pockets in wool insulate — slow heat loss from the body." },
+              {
+                kind: "principle",
+                name: "Insulation",
+                statement:
+                  "Trapped air pockets in wool insulate — slow heat loss from the body.",
+              },
             ],
             steps: [
-              { reasoning: "Wool traps air — air is a poor conductor, slowing heat escape.", working: "trapped air", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Wool traps air — air is a poor conductor, slowing heat escape.",
+                working: "trapped air",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Trapped air insulates",
-            commonErrors: ["Choosing (c) — wool insulates; it does not conduct."],
+            commonErrors: [
+              "Choosing (c) — wool insulates; it does not conduct.",
+            ],
           },
         },
         {
@@ -682,20 +1289,35 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "Vacuum creates heat" },
               { id: "b", text: "Vacuum is a good conductor" },
-              { id: "c", text: "There are no particles to transfer heat by conduction or convection" },
+              {
+                id: "c",
+                text: "There are no particles to transfer heat by conduction or convection",
+              },
               { id: "d", text: "Vacuum reflects all heat" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Vacuum insulation", statement: "No particles = no conduction and no convection." },
+              {
+                kind: "principle",
+                name: "Vacuum insulation",
+                statement: "No particles = no conduction and no convection.",
+              },
             ],
             steps: [
-              { reasoning: "Conduction needs particles; convection needs fluid — vacuum has neither.", working: "no particles", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Conduction needs particles; convection needs fluid — vacuum has neither.",
+                working: "no particles",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** No particles for conduction or convection",
-            commonErrors: ["Choosing (c) — vacuum does not reflect; it removes the medium."],
+            commonErrors: [
+              "Choosing (c) — vacuum does not reflect; it removes the medium.",
+            ],
           },
         },
         {
@@ -715,13 +1337,26 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Reflective surfaces", statement: "Shiny surfaces reflect infrared radiation — reduces radiative heat loss." },
+              {
+                kind: "property",
+                name: "Reflective surfaces",
+                statement:
+                  "Shiny surfaces reflect infrared radiation — reduces radiative heat loss.",
+              },
             ],
             steps: [
-              { reasoning: "Silvering reflects heat radiation back into the flask.", working: "reflects radiation", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Silvering reflects heat radiation back into the flask.",
+                working: "reflects radiation",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Reflects heat radiation",
-            commonErrors: ["Choosing (d) — absorbing would lose heat, not keep it."],
+            commonErrors: [
+              "Choosing (d) — absorbing would lose heat, not keep it.",
+            ],
           },
         },
         {
@@ -741,10 +1376,21 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Insulators", statement: "Air and fibrous materials are poor conductors — good insulators." },
+              {
+                kind: "property",
+                name: "Insulators",
+                statement:
+                  "Air and fibrous materials are poor conductors — good insulators.",
+              },
             ],
             steps: [
-              { reasoning: "Trapped still air is one of the best insulators; metals are conductors.", working: "air", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Trapped still air is one of the best insulators; metals are conductors.",
+                working: "air",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Still air",
             commonErrors: ["Choosing (b)/(c)/(d) — metals are all conductors."],
@@ -761,11 +1407,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Temperature change", statement: "Change = initial − final (for a drop)." },
+              {
+                kind: "formula",
+                name: "Temperature change",
+                statement: "Change = initial − final (for a drop).",
+              },
             ],
             steps: [
-              { reasoning: "Drop = $40 - 15$.", working: "40 - 15", marks: 1, markCode: "M" },
-              { reasoning: "$25\\ ^\\circ\\text{C}$.", working: "25", marks: 1, markCode: "A" },
+              {
+                reasoning: "Drop = $40 - 15$.",
+                working: "40 - 15",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$25\\ ^\\circ\\text{C}$.",
+                working: "25",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$25\\ ^\\circ\\text{C}$",
           },
@@ -781,11 +1441,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Celsius to kelvin", statement: "$T/\\text{K} = T/^\\circ\\text{C} + 273$" },
+              {
+                kind: "formula",
+                name: "Celsius to kelvin",
+                statement: "$T/\\text{K} = T/^\\circ\\text{C} + 273$",
+              },
             ],
             steps: [
-              { reasoning: "$0 + 273$.", working: "0 + 273", marks: 1, markCode: "M" },
-              { reasoning: "$273\\ \\text{K}$.", working: "273", marks: 1, markCode: "A" },
+              {
+                reasoning: "$0 + 273$.",
+                working: "0 + 273",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$273\\ \\text{K}$.",
+                working: "273",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$273\\ \\text{K}$",
           },
@@ -801,10 +1475,20 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Heat transfer", statement: "Conduction, convection and radiation — three methods." },
+              {
+                kind: "convention",
+                name: "Heat transfer",
+                statement:
+                  "Conduction, convection and radiation — three methods.",
+              },
             ],
             steps: [
-              { reasoning: "Count the methods.", working: "3", marks: 1, markCode: "M" },
+              {
+                reasoning: "Count the methods.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Three methods.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$3$",
@@ -821,11 +1505,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Temperature change", statement: "Change = final − initial; negative means cooling." },
+              {
+                kind: "formula",
+                name: "Temperature change",
+                statement: "Change = final − initial; negative means cooling.",
+              },
             ],
             steps: [
-              { reasoning: "Change = $-18 - (-5) = -18 + 5$.", working: "-18 + 5", marks: 1, markCode: "M" },
-              { reasoning: "$-13\\ ^\\circ\\text{C}$ (a drop of 13 °C).", working: "-13", marks: 1, markCode: "A" },
+              {
+                reasoning: "Change = $-18 - (-5) = -18 + 5$.",
+                working: "-18 + 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$-13\\ ^\\circ\\text{C}$ (a drop of 13 °C).",
+                working: "-13",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$-13\\ ^\\circ\\text{C}$",
           },
@@ -838,16 +1536,46 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Heat transfer", statement: "Conduction (solids), convection (fluids), radiation (no medium needed)." },
+              {
+                kind: "skill",
+                name: "Heat transfer",
+                statement:
+                  "Conduction (solids), convection (fluids), radiation (no medium needed).",
+              },
             ],
             steps: [
-              { reasoning: "Conduction: through solids, e.g. metal spoon in hot water — particles pass energy by vibration.", working: "conduction", marks: 1, markCode: "M" },
-              { reasoning: "Convection: in liquids/gases, e.g. boiling water — warm fluid rises, cold sinks.", working: "convection", marks: 1, markCode: "M" },
-              { reasoning: "Radiation: electromagnetic waves, e.g. Sun warming Earth — works through vacuum.", working: "radiation", marks: 1, markCode: "M" },
-              { reasoning: "All three described with examples.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Conduction: through solids, e.g. metal spoon in hot water — particles pass energy by vibration.",
+                working: "conduction",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Convection: in liquids/gases, e.g. boiling water — warm fluid rises, cold sinks.",
+                working: "convection",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Radiation: electromagnetic waves, e.g. Sun warming Earth — works through vacuum.",
+                working: "radiation",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "All three described with examples.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Conduction (solids), convection (fluids), radiation (waves through space) — each with example.",
-            commonErrors: ["Confusing conduction and convection — solids vs fluids."],
+            finalAnswer:
+              "Conduction (solids), convection (fluids), radiation (waves through space) — each with example.",
+            commonErrors: [
+              "Confusing conduction and convection — solids vs fluids.",
+            ],
           },
         },
       ],
@@ -855,28 +1583,101 @@ export const lesson53: Lesson = {
     {
       id: "cils-u5-renewable",
       title: "Energy sources",
-      skill: "Compare renewable and non-renewable energy sources and their impacts.",
+      skill:
+        "Compare renewable and non-renewable energy sources and their impacts.",
       lesson: {
         sections: [
           {
             heading: "Non-renewable sources",
             body: "Fossil fuels (coal, oil, gas) + nuclear — finite, will run out, produce pollution/CO₂. Reliable and established.",
+            figure: acctTable(
+              ["Source", "Supply", "Problem"],
+              [
+                ["Coal", "Finite", "CO₂ + pollution"],
+                ["Oil", "Finite", "CO₂ + spills"],
+                ["Natural gas", "Finite", "CO₂ emissions"],
+                ["Nuclear", "Finite uranium", "Radioactive waste"],
+              ],
+              {
+                caption:
+                  "Non-renewable sources will run out and mostly pollute.",
+              },
+            ),
           },
           {
             heading: "Renewable sources",
             body: "Solar (photovoltaic), wind turbines, hydroelectric, geothermal, biomass. Unlimited supply, low pollution — but intermittent/expensive.",
+            figure: acctTable(
+              ["Source", "Energy from", "Catch"],
+              [
+                ["Solar", "Sunlight", "Needs daylight"],
+                ["Wind", "Moving air", "Needs wind"],
+                ["Hydroelectric", "Flowing water", "Needs suitable site"],
+                ["Geothermal", "Earth's heat", "Location limited"],
+                ["Biomass", "Burning organic matter", "Releases CO₂"],
+              ],
+              { caption: "Renewables never run out but depend on conditions." },
+            ),
           },
           {
             heading: "Trade-offs",
             body: "Renewables: clean but unreliable (weather-dependent). Fossil: reliable but polluting. Nuclear: powerful but waste issues.",
+            figure: compareTables(
+              {
+                title: "Renewable",
+                columns: ["Pros"],
+                rows: [
+                  ["Unlimited supply"],
+                  ["Low pollution"],
+                  ["No fuel cost"],
+                ],
+                strongRows: [],
+              },
+              {
+                title: "Drawback",
+                columns: ["Cons"],
+                rows: [
+                  ["Intermittent — weather dependent"],
+                  ["Expensive to build"],
+                  ["Needs storage/backup"],
+                ],
+                strongRows: [],
+              },
+              { caption: "Every energy source involves a trade-off." },
+            ),
           },
         ],
         keyFormulas: [
-          { name: "Energy sources", statement: "Renewable=unlimited/clean but intermittent; non-renewable=finite/polluting but reliable." },
+          {
+            name: "Energy sources",
+            statement:
+              "Renewable=unlimited/clean but intermittent; non-renewable=finite/polluting but reliable.",
+          },
         ],
         workedExample: {
           problem: "Why can't we rely solely on solar power?",
-          solution: "Solar needs sunlight — doesn't work at night or on cloudy days. Need backup or storage.",
+          solution:
+            "Solar needs sunlight — doesn't work at night or on cloudy days. Need backup or storage.",
+          figure: processFigure(
+            [
+              { title: "Daytime", subtitle: "panels generate", icon: "zap" },
+              {
+                title: "Store/battery",
+                subtitle: "keep energy for later",
+                icon: "battery",
+              },
+              {
+                title: "Night + cloudy",
+                subtitle: "panels idle — need backup",
+                icon: "clock",
+              },
+            ],
+            {
+              layout: "row",
+              caption:
+                "Solar is intermittent — storage or backup fills the gaps.",
+            },
+          ),
         },
       },
       questions: [
@@ -897,10 +1698,19 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Renewable", statement: "Won't run out — wind, solar, hydro, geothermal." },
+              {
+                kind: "definition",
+                name: "Renewable",
+                statement: "Won't run out — wind, solar, hydro, geothermal.",
+              },
             ],
             steps: [
-              { reasoning: "Wind is renewable; fossil fuels are not.", working: "wind", marks: 1, markCode: "B" },
+              {
+                reasoning: "Wind is renewable; fossil fuels are not.",
+                working: "wind",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Wind",
             commonErrors: ["Choosing (b) — coal is finite fossil fuel."],
@@ -914,13 +1724,29 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Renewables", statement: "Advantage: clean/unlimited; disadvantage: intermittent/expensive." },
+              {
+                kind: "convention",
+                name: "Renewables",
+                statement:
+                  "Advantage: clean/unlimited; disadvantage: intermittent/expensive.",
+              },
             ],
             steps: [
-              { reasoning: "Advantage: doesn't run out / low pollution.", working: "advantage", marks: 1, markCode: "M" },
-              { reasoning: "Disadvantage: weather-dependent / costly.", working: "disadvantage", marks: 1, markCode: "A" },
+              {
+                reasoning: "Advantage: doesn't run out / low pollution.",
+                working: "advantage",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Disadvantage: weather-dependent / costly.",
+                working: "disadvantage",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Advantage: unlimited/clean; disadvantage: intermittent or expensive.",
+            finalAnswer:
+              "Advantage: unlimited/clean; disadvantage: intermittent or expensive.",
             commonErrors: ["Only giving one side."],
           },
         },
@@ -932,16 +1758,40 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Non-renewable", statement: "Formed over millions of years — finite supply, can't be replaced quickly." },
+              {
+                kind: "skill",
+                name: "Non-renewable",
+                statement:
+                  "Formed over millions of years — finite supply, can't be replaced quickly.",
+              },
             ],
             steps: [
-              { reasoning: "Fossil fuels formed from ancient organisms over millions of years.", working: "formation", marks: 1, markCode: "M" },
-              { reasoning: "Consumption faster than formation — will run out.", working: "finite", marks: 1, markCode: "M" },
-              { reasoning: "Can't be replaced on human timescales.", working: "timescale", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Fossil fuels formed from ancient organisms over millions of years.",
+                working: "formation",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Consumption faster than formation — will run out.",
+                working: "finite",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Can't be replaced on human timescales.",
+                working: "timescale",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Explanation clear.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Formed over millions of years — finite, can't replace at rate we use them.",
-            commonErrors: ["Saying 'they're dirty' — that's pollution, not renewability."],
+            finalAnswer:
+              "Formed over millions of years — finite, can't replace at rate we use them.",
+            commonErrors: [
+              "Saying 'they're dirty' — that's pollution, not renewability.",
+            ],
           },
         },
         {
@@ -950,39 +1800,120 @@ export const lesson53: Lesson = {
           totalMarks: 9,
           stem: "Evaluate energy source choices for a country.",
           parts: [
-            { label: "a", prompt: "List two renewable and two non-renewable sources.", marks: 2 },
-            { label: "b", prompt: "Compare their environmental impacts.", marks: 3 },
-            { label: "c", prompt: "Explain why a mix might be best.", marks: 2 },
-            { label: "d", prompt: "Suggest one challenge for renewables.", marks: 2 },
+            {
+              label: "a",
+              prompt: "List two renewable and two non-renewable sources.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Compare their environmental impacts.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Explain why a mix might be best.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Suggest one challenge for renewables.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Energy policy", statement: "Renewables clean but intermittent; fossil reliable but polluting — mix balances." },
+              {
+                kind: "skill",
+                name: "Energy policy",
+                statement:
+                  "Renewables clean but intermittent; fossil reliable but polluting — mix balances.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Renewable: solar, wind; non-renewable: coal, gas.", working: "sources", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Renewable: solar, wind; non-renewable: coal, gas.",
+                working: "sources",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Renewables: minimal pollution, land use; fossil: CO₂, pollution, finite.", working: "impacts", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Comparison clear.", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning:
+                  "Renewables: minimal pollution, land use; fossil: CO₂, pollution, finite.",
+                working: "impacts",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Comparison clear.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Balanced.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Renewables for clean base load + fossil/nuclear backup for reliability.", working: "mix", marks: 1, markCode: "M" },
+              {
+                part: "c",
+                reasoning:
+                  "Renewables for clean base load + fossil/nuclear backup for reliability.",
+                working: "mix",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Reasoned.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Intermittency — need storage or backup; or cost/land requirements.", working: "challenge", marks: 1, markCode: "M" },
+              {
+                part: "d",
+                reasoning:
+                  "Intermittency — need storage or backup; or cost/land requirements.",
+                working: "challenge",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Valid.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "(a) solar/wind vs coal/gas (b) clean vs polluting (c) mix balances reliability+cleanliness (d) intermittency/storage",
+            finalAnswer:
+              "(a) solar/wind vs coal/gas (b) clean vs polluting (c) mix balances reliability+cleanliness (d) intermittency/storage",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Comparison good.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Reasoned.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Comparison good.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Reasoned.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Valid.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Valid.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
-            commonErrors: ["Saying 'renewables are always better' — they have trade-offs."],
+            commonErrors: [
+              "Saying 'renewables are always better' — they have trade-offs.",
+            ],
           },
         },
         {
@@ -1002,10 +1933,20 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Solar energy", statement: "Photovoltaic cells convert sunlight directly into electricity." },
+              {
+                kind: "skill",
+                name: "Solar energy",
+                statement:
+                  "Photovoltaic cells convert sunlight directly into electricity.",
+              },
             ],
             steps: [
-              { reasoning: "Solar panels use light energy from the Sun.", working: "light", marks: 1, markCode: "B" },
+              {
+                reasoning: "Solar panels use light energy from the Sun.",
+                working: "light",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Light (solar radiation)",
             commonErrors: ["Choosing (c) — no fuel is burned in solar panels."],
@@ -1028,10 +1969,20 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Non-renewable", statement: "Fossil fuels (coal, oil, gas) are finite — cannot be replaced quickly." },
+              {
+                kind: "definition",
+                name: "Non-renewable",
+                statement:
+                  "Fossil fuels (coal, oil, gas) are finite — cannot be replaced quickly.",
+              },
             ],
             steps: [
-              { reasoning: "Natural gas is a fossil fuel — non-renewable.", working: "gas", marks: 1, markCode: "B" },
+              {
+                reasoning: "Natural gas is a fossil fuel — non-renewable.",
+                working: "gas",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Natural gas",
             commonErrors: ["Choosing (b) — wind never runs out."],
@@ -1048,16 +1999,29 @@ export const lesson53: Lesson = {
               { id: "a", text: "Chemical energy into electrical energy" },
               { id: "b", text: "Nuclear energy into heat" },
               { id: "c", text: "Heat into light" },
-              { id: "d", text: "Kinetic energy of wind into electrical energy" },
+              {
+                id: "d",
+                text: "Kinetic energy of wind into electrical energy",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Wind energy", statement: "Moving air (kinetic) spins blades → generator → electricity." },
+              {
+                kind: "skill",
+                name: "Wind energy",
+                statement:
+                  "Moving air (kinetic) spins blades → generator → electricity.",
+              },
             ],
             steps: [
-              { reasoning: "Wind's kinetic energy becomes electrical energy.", working: "KE→E", marks: 1, markCode: "B" },
+              {
+                reasoning: "Wind's kinetic energy becomes electrical energy.",
+                working: "KE→E",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Kinetic → electrical",
             commonErrors: ["Choosing (b) — no fuel burned in wind turbines."],
@@ -1080,10 +2044,20 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hydroelectric", statement: "Falling water spins turbines — uses gravitational potential energy of water." },
+              {
+                kind: "definition",
+                name: "Hydroelectric",
+                statement:
+                  "Falling water spins turbines — uses gravitational potential energy of water.",
+              },
             ],
             steps: [
-              { reasoning: "Hydro uses moving water's energy.", working: "hydro", marks: 1, markCode: "B" },
+              {
+                reasoning: "Hydro uses moving water's energy.",
+                working: "hydro",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Hydroelectric",
             commonErrors: ["Choosing (c) — wind uses air movement, not water."],
@@ -1099,20 +2073,36 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "Solar panels cannot be built cheaply" },
               { id: "b", text: "Solar energy pollutes heavily" },
-              { id: "c", text: "Solar only works when the Sun is shining — it is intermittent" },
+              {
+                id: "c",
+                text: "Solar only works when the Sun is shining — it is intermittent",
+              },
               { id: "d", text: "Solar panels produce too much energy" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Intermittency", statement: "Solar and wind depend on weather — need backup or storage." },
+              {
+                kind: "principle",
+                name: "Intermittency",
+                statement:
+                  "Solar and wind depend on weather — need backup or storage.",
+              },
             ],
             steps: [
-              { reasoning: "No sunlight at night/clouds — supply is unreliable.", working: "intermittent", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "No sunlight at night/clouds — supply is unreliable.",
+                working: "intermittent",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Intermittent — needs sunlight",
-            commonErrors: ["Choosing (c) — solar is one of the cleanest sources."],
+            commonErrors: [
+              "Choosing (c) — solar is one of the cleanest sources.",
+            ],
           },
         },
         {
@@ -1125,17 +2115,31 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "It produces large amounts of CO₂" },
               { id: "b", text: "It only works during daylight" },
-              { id: "c", text: "The uranium fuel is finite and takes millions of years to form" },
+              {
+                id: "c",
+                text: "The uranium fuel is finite and takes millions of years to form",
+              },
               { id: "d", text: "It cannot generate electricity" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Nuclear fuel", statement: "Uranium is finite; nuclear gives high power with low CO₂ but waste issues." },
+              {
+                kind: "definition",
+                name: "Nuclear fuel",
+                statement:
+                  "Uranium is finite; nuclear gives high power with low CO₂ but waste issues.",
+              },
             ],
             steps: [
-              { reasoning: "Fuel supply is limited — classified non-renewable despite low pollution.", working: "uranium finite", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Fuel supply is limited — classified non-renewable despite low pollution.",
+                working: "uranium finite",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Uranium fuel is finite",
             commonErrors: ["Choosing (b) — nuclear produces almost no CO₂."],
@@ -1158,10 +2162,20 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Geothermal", statement: "Uses Earth's internal heat — hot water/steam drives turbines." },
+              {
+                kind: "definition",
+                name: "Geothermal",
+                statement:
+                  "Uses Earth's internal heat — hot water/steam drives turbines.",
+              },
             ],
             steps: [
-              { reasoning: "Geothermal = Earth's internal heat.", working: "Earth heat", marks: 1, markCode: "B" },
+              {
+                reasoning: "Geothermal = Earth's internal heat.",
+                working: "Earth heat",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Heat from inside the Earth",
             commonErrors: ["Choosing (b) — no burning involved."],
@@ -1178,11 +2192,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Energy", statement: "Energy = power × time." },
+              {
+                kind: "formula",
+                name: "Energy",
+                statement: "Energy = power × time.",
+              },
             ],
             steps: [
-              { reasoning: "$E = 500 \\times 6$.", working: "500 × 6", marks: 1, markCode: "M" },
-              { reasoning: "$3000\\ \\text{MWh}$.", working: "3000", marks: 1, markCode: "A" },
+              {
+                reasoning: "$E = 500 \\times 6$.",
+                working: "500 × 6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$3000\\ \\text{MWh}$.",
+                working: "3000",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$3000\\ \\text{MWh}$",
           },
@@ -1198,11 +2226,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Efficiency", statement: "Useful output = efficiency × input." },
+              {
+                kind: "formula",
+                name: "Efficiency",
+                statement: "Useful output = efficiency × input.",
+              },
             ],
             steps: [
-              { reasoning: "$0.20 \\times 200 = 40$.", working: "0.2 × 200", marks: 1, markCode: "M" },
-              { reasoning: "$40\\ \\text{W}$.", working: "40", marks: 1, markCode: "A" },
+              {
+                reasoning: "$0.20 \\times 200 = 40$.",
+                working: "0.2 × 200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$40\\ \\text{W}$.",
+                working: "40",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$40\\ \\text{W}$",
           },
@@ -1218,11 +2260,26 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Renewable sources", statement: "Solar and wind are renewable; coal, oil and gas are not." },
+              {
+                kind: "definition",
+                name: "Renewable sources",
+                statement:
+                  "Solar and wind are renewable; coal, oil and gas are not.",
+              },
             ],
             steps: [
-              { reasoning: "Renewable = solar + wind = 2 of 5.", working: "2/5", marks: 1, markCode: "M" },
-              { reasoning: "$\\frac{2}{5} \\times 100 = 40\\%$.", working: "40%", marks: 1, markCode: "A" },
+              {
+                reasoning: "Renewable = solar + wind = 2 of 5.",
+                working: "2/5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\frac{2}{5} \\times 100 = 40\\%$.",
+                working: "40%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$40\\%$",
           },
@@ -1238,11 +2295,25 @@ export const lesson53: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Emission calculation", statement: "Total emissions = rate × energy used." },
+              {
+                kind: "formula",
+                name: "Emission calculation",
+                statement: "Total emissions = rate × energy used.",
+              },
             ],
             steps: [
-              { reasoning: "$900 \\times 4$.", working: "900 × 4", marks: 1, markCode: "M" },
-              { reasoning: "$3600\\ \\text{g}$.", working: "3600", marks: 1, markCode: "A" },
+              {
+                reasoning: "$900 \\times 4$.",
+                working: "900 × 4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$3600\\ \\text{g}$.",
+                working: "3600",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$3600\\ \\text{g}$",
           },
@@ -1255,16 +2326,149 @@ export const lesson53: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Energy policy", statement: "Renewables are clean and unlimited but intermittent — a balanced mix is safer." },
+              {
+                kind: "skill",
+                name: "Energy policy",
+                statement:
+                  "Renewables are clean and unlimited but intermittent — a balanced mix is safer.",
+              },
             ],
             steps: [
-              { reasoning: "Advantages: no fuel cost, no CO₂/pollution, sustainable supply.", working: "advantages", marks: 1, markCode: "M" },
-              { reasoning: "Disadvantages: intermittent (weather/night), need storage or backup, land/cost issues.", working: "disadvantages", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: a mix with storage/backup is more reliable than renewables alone.", working: "conclusion", marks: 1, markCode: "M" },
-              { reasoning: "Balanced evaluation with evidence.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Advantages: no fuel cost, no CO₂/pollution, sustainable supply.",
+                working: "advantages",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Disadvantages: intermittent (weather/night), need storage or backup, land/cost issues.",
+                working: "disadvantages",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: a mix with storage/backup is more reliable than renewables alone.",
+                working: "conclusion",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Balanced evaluation with evidence.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Clean + unlimited but intermittent — a balanced energy mix with backup is best.",
-            commonErrors: ["One-sided answer — must give both advantages and disadvantages."],
+            finalAnswer:
+              "Clean + unlimited but intermittent — a balanced energy mix with backup is best.",
+            commonErrors: [
+              "One-sided answer — must give both advantages and disadvantages.",
+            ],
+          },
+        },
+        {
+          id: "cils-u5-renew-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table shows CO₂ emissions per kWh for four energy sources. A town uses 500 kWh from each source in a month. Use the table to answer the questions.",
+          figure: acctTable(
+            ["Energy source", "CO₂ per kWh (g)"],
+            [
+              ["Coal", "900"],
+              ["Natural gas", "400"],
+              ["Wind", "15"],
+              ["Solar", "45"],
+            ],
+            {
+              caption:
+                "Renewables emit far less CO₂ per kWh than fossil fuels.",
+            },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "Calculate the CO₂ from 500 kWh of coal.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the CO₂ from 500 kWh of wind.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Calculate the difference between the coal and wind totals.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Calculate the mean CO₂ per kWh across the four sources.",
+              marks: 1,
+            },
+          ],
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 450000, unit: "g" },
+              { label: "b", answer: 7500, unit: "g" },
+              { label: "c", answer: 442500, unit: "g" },
+              { label: "d", answer: 340, unit: "g" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a table",
+                statement: "Match each source to its emission rate.",
+              },
+              {
+                kind: "formula",
+                name: "Total emissions",
+                statement: "Total = rate × energy used.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "$900 \\times 500 = 450\\,000$ g.",
+                working: "900\\times500=450000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "$15 \\times 500 = 7\\,500$ g.",
+                working: "15\\times500=7500",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "$450\\,000 - 7\\,500 = 442\\,500$ g less with wind.",
+                working: "450000-7500=442500",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Sum $=900+400+15+45=1\\,360$; $1\\,360 \\div 4 = 340$ g/kWh.",
+                working: "1360\\div4=340",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "(a) $450\\,000$ g (b) $7\\,500$ g (c) $442\\,500$ g (d) $340$ g/kWh",
+            commonErrors: [
+              "Forgetting to multiply by 500 kWh in (a) and (b).",
+              "Using the difference between rates (885) instead of totals in (c).",
+            ],
           },
         },
       ],
@@ -1274,7 +2478,8 @@ export const lesson53: Lesson = {
     {
       id: "cils-u5-energy-notes",
       title: "Energy and materials — revision notes",
-      summary: "Energy forms, conservation, efficiency, heat transfer, energy sources.",
+      summary:
+        "Energy forms, conservation, efficiency, heat transfer, energy sources.",
       sections: [
         {
           heading: "Energy",

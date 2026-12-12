@@ -4,7 +4,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Badge } from "@/components/ui/badge.tsx";
 import { Button } from "@/components/ui/button.tsx";
 import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from "@/components/ui/select.tsx";
-import { COURSES, getCourse, plainPreview } from "@/content/catalog.ts";
+import { BANK_COURSES, COURSES, getCourse, plainPreview } from "@/content/catalog.ts";
 import { VISIBLE_CURRICULA } from "@/content/curricula.ts";
 import type { Lesson } from "@/content/types.ts";
 import { cn } from "@/lib/utils.ts";
@@ -35,6 +35,12 @@ export default function QuestionPicker({ classCourseIds, selected, onToggle, onA
             <SelectGroup>
               <SelectLabel>Set for this class</SelectLabel>
               {classCourses.map((c) => <SelectItem key={`class-${c.id}`} value={c.id}>{c.title}</SelectItem>)}
+            </SelectGroup>
+          )}
+          {BANK_COURSES.length > 0 && (
+            <SelectGroup>
+              <SelectLabel>Shared practice bank</SelectLabel>
+              {BANK_COURSES.map((c) => <SelectItem key={c.id} value={c.id}>{c.title}</SelectItem>)}
             </SelectGroup>
           )}
           {VISIBLE_CURRICULA.map((cur) => (

@@ -418,7 +418,9 @@ export const lesson65: Lesson = {
                 statement: "X−M+income+transfers.",
               },
             ],
-            steps: [{ reasoning: "600−700+30−10 = −80.", marks: 1, markCode: "B" }],
+            steps: [
+              { reasoning: "600−700+30−10 = −80.", marks: 1, markCode: "B" },
+            ],
             finalAnswer: "**(c)** $80bn deficit",
             commonErrors: ["Sign errors."],
           },
@@ -953,7 +955,11 @@ export const lesson65: Lesson = {
             ],
             steps: [
               { reasoning: "Price mechanism.", marks: 1, markCode: "M" },
-              { reasoning: "Pass-through to consumers.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Pass-through to consumers.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Result.", marks: 1, markCode: "A" },
             ],
             finalAnswer:

@@ -26,6 +26,237 @@ export const lesson42: Lesson = {
           {
             heading: "Look for sharing",
             body: "Division problems involve **sharing** equally or **grouping**. '24 eggs shared into 4 boxes' = $24 \\div 4 = 6$. 'How many groups of 5 in 30?' = $30 \\div 5 = 6$.",
+            figure: {
+              kind: "labeled",
+              view: { width: 260, height: 208 },
+              shapes: [
+                {
+                  t: "rect",
+                  x: 30,
+                  y: 30,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-blue)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 72,
+                  y: 30,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-green)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 114,
+                  y: 30,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-amber)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 156,
+                  y: 30,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-rose)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 198,
+                  y: 30,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-violet)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 30,
+                  y: 66,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-green)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 72,
+                  y: 66,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-amber)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 114,
+                  y: 66,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-rose)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 156,
+                  y: 66,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-violet)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 198,
+                  y: 66,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-cyan)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 30,
+                  y: 102,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-amber)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 72,
+                  y: 102,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-rose)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 114,
+                  y: 102,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-violet)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 156,
+                  y: 102,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-cyan)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 198,
+                  y: 102,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-blue)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 30,
+                  y: 138,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-rose)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 72,
+                  y: 138,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-violet)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 114,
+                  y: 138,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-cyan)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 156,
+                  y: 138,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-blue)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+                {
+                  t: "rect",
+                  x: 198,
+                  y: 138,
+                  w: 37,
+                  h: 31,
+                  rx: 7,
+                  fill: "url(#g-green)",
+                  stroke: "#334155",
+                  strokeWidth: 1,
+                },
+              ],
+              labels: [
+                { text: "4 rows", at: [8, 102], anchor: "middle" },
+                { text: "5 columns", at: [135, 190], anchor: "middle" },
+              ],
+              caption: "20 stickers shared into 4 equal groups of 5.",
+            },
           },
           {
             heading: "Write the equation",
@@ -37,8 +268,240 @@ export const lesson42: Lesson = {
           { name: "Group", statement: "total / size = groups." },
         ],
         workedExample: {
-          problem: "20 stickers shared into 4 envelopes. How many per envelope?",
+          problem:
+            "20 stickers shared into 4 envelopes. How many per envelope?",
           solution: "$20 \\div 4 = 5$ per envelope.",
+          figure: {
+            kind: "labeled",
+            view: { width: 260, height: 208 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "4 rows", at: [8, 102], anchor: "middle" },
+              { text: "5 columns", at: [135, 190], anchor: "middle" },
+            ],
+            caption: "$20 \\div 4 = 5$ per envelope.",
+          },
         },
       },
       questions: [
@@ -48,47 +511,45 @@ export const lesson42: Lesson = {
           totalMarks: 1,
           stem: "'20 stickers shared into 4 envelopes. How many per envelope?' What is the answer?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "80"
-                    },
-                    {
-                              "id": "b",
-                              "text": "16"
-                    },
-                    {
-                              "id": "c",
-                              "text": "5"
-                    },
-                    {
-                              "id": "d",
-                              "text": "24"
-                    }
-          ],
-          "correctChoiceId": "c"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "80",
+              },
+              {
+                id: "b",
+                text: "16",
+              },
+              {
+                id: "c",
+                text: "5",
+              },
+              {
+                id: "d",
+                text: "24",
+              },
+            ],
+            correctChoiceId: "c",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "20 / 4 = 5."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "20 / 4 = 5.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "5",
-          "commonErrors": [
-                    "Wrong operation."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "20 / 4 = 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "20 / 4 = 5.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Wrong operation."],
+          },
         },
         {
           id: "m3-u4-div-word-problems-q2",
@@ -96,47 +557,45 @@ export const lesson42: Lesson = {
           totalMarks: 1,
           stem: "'How many groups of 5 in 30?' means...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "30 x 5"
-                    },
-                    {
-                              "id": "b",
-                              "text": "30 / 5"
-                    },
-                    {
-                              "id": "c",
-                              "text": "30 - 5"
-                    },
-                    {
-                              "id": "d",
-                              "text": "30 + 5"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "30 x 5",
+              },
+              {
+                id: "b",
+                text: "30 / 5",
+              },
+              {
+                id: "c",
+                text: "30 - 5",
+              },
+              {
+                id: "d",
+                text: "30 + 5",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "30 / 5 = 6 groups."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "30 / 5 = 6 groups.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "30 / 5",
-          "commonErrors": [
-                    "Wrong operation."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "30 / 5 = 6 groups.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "30 / 5 = 6 groups.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "30 / 5",
+            commonErrors: ["Wrong operation."],
+          },
         },
         {
           id: "m3-u4-div-word-problems-q3",
@@ -144,34 +603,32 @@ export const lesson42: Lesson = {
           totalMarks: 1,
           stem: "24 eggs shared into 4 boxes. How many per box?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Answer",
-                              "answer": 6
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Answer",
+                answer: 6,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "reasoning",
-                              "statement": "24 / 4 = 6."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "6",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "6",
-          "commonErrors": [
-                    "Wrong answer."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "reasoning",
+                statement: "24 / 4 = 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "6",
+            commonErrors: ["Wrong answer."],
+          },
         },
         {
           id: "m3-u4-div-word-problems-q4",
@@ -179,34 +636,32 @@ export const lesson42: Lesson = {
           totalMarks: 1,
           stem: "45 students in groups of 5. How many groups?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Answer",
-                              "answer": 9
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Answer",
+                answer: 9,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "reasoning",
-                              "statement": "45 / 5 = 9."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "9",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "9",
-          "commonErrors": [
-                    "Wrong answer."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "reasoning",
+                statement: "45 / 5 = 9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "9",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "9",
+            commonErrors: ["Wrong answer."],
+          },
         },
         {
           id: "m3-u4-div-word-problems-q5",
@@ -214,178 +669,593 @@ export const lesson42: Lesson = {
           totalMarks: 2,
           stem: "Write and solve: 'A farmer has 48 carrots to pack into bags of 6. How many bags?' Then write a related multiplication fact.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Word problems",
-                              "statement": "48 / 6 = 8 bags."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Solves division.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    },
-                    {
-                              "reasoning": "Writes related multiplication.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    }
-          ],
-          "finalAnswer": "**48/6=8 bags; 8x6=48**",
-          "commonErrors": [
-                    "Wrong answer.",
-                    "No related fact."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Word problems",
+                statement: "48 / 6 = 8 bags.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Solves division.",
+                marks: 1,
+                markCode: "M1",
+              },
+              {
+                reasoning: "Writes related multiplication.",
+                marks: 1,
+                markCode: "M1",
+              },
+            ],
+            finalAnswer: "**48/6=8 bags; 8x6=48**",
+            commonErrors: ["Wrong answer.", "No related fact."],
+          },
         },
         {
           id: "m3-u4-div-word-problems-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Share\" mean?",
+          stem: 'What does the word "Share" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "How many sets."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Split equally."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Per group."
-                    },
-                    {
-                              "id": "d",
-                              "text": "The whole amount."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "How many sets.",
+              },
+              {
+                id: "b",
+                text: "Split equally.",
+              },
+              {
+                id: "c",
+                text: "Per group.",
+              },
+              {
+                id: "d",
+                text: "The whole amount.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Share\" means Split equally."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Share\" means Split equally.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Share** = Split equally.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Share" means Split equally.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Share" means Split equally.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Share** = Split equally.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u4-div-word-problems-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Groups\" mean?",
+          stem: 'What does the word "Groups" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Per group."
-                    },
-                    {
-                              "id": "b",
-                              "text": "The whole amount."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Number sentence."
-                    },
-                    {
-                              "id": "d",
-                              "text": "How many sets."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Per group.",
+              },
+              {
+                id: "b",
+                text: "The whole amount.",
+              },
+              {
+                id: "c",
+                text: "Number sentence.",
+              },
+              {
+                id: "d",
+                text: "How many sets.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Groups\" means How many sets."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Groups\" means How many sets.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Groups** = How many sets.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Groups" means How many sets.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Groups" means How many sets.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Groups** = How many sets.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u4-div-word-problems-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Each\" mean?",
+          stem: 'What does the word "Each" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "The whole amount."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Per group."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Number sentence."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Answer to divide."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "The whole amount.",
+              },
+              {
+                id: "b",
+                text: "Per group.",
+              },
+              {
+                id: "c",
+                text: "Number sentence.",
+              },
+              {
+                id: "d",
+                text: "Answer to divide.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Each\" means Per group."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Each\" means Per group.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Each** = Per group.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Each" means Per group.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Each" means Per group.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Each** = Per group.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m3-u4-div-word-problems-qf1",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows items being shared equally. How many stickers go in each envelope?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sharing equally",
+                columns: ["Items", "Shared into"],
+                rows: [
+                  ["20 stickers", "4 envelopes"],
+                  ["28 grapes", "7 bags"],
+                  ["36 marbles", "6 jars"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Per envelope", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "context",
+                name: "Division word problem",
+                statement:
+                  "'Shared into' means divide by the number of groups.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Stickers: $20 \\div 4 = 5$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Each envelope gets 5 stickers.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Reading the wrong row or dividing 20 by 5."],
+          },
+        },
+        {
+          id: "m3-u4-div-word-problems-qf2",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The array shows 30 counters in 6 equal rows. What is $30 \\div 6$?",
+          figure: {
+            kind: "labeled",
+            view: { width: 260, height: 280 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "6 rows", at: [8, 138], anchor: "middle" },
+              { text: "5 columns", at: [135, 262], anchor: "middle" },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Division as equal groups",
+                statement: "The quotient is the size of each equal group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each row has 5 counters: $30 \\div 6 = 5$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: [
+              "Answering 6 — the number of groups, not the group size.",
+            ],
+          },
         },
       ],
     },

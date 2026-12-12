@@ -43,10 +43,50 @@ export const lesson52: Lesson = {
         sections: [
           {
             heading: "Sign rules",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Sign rules for $\\times$ and $\\div$",
+                  columns: ["Signs", "Result"],
+                  rows: [
+                    ["$+ \\times +$", "$+$"],
+                    ["$- \\times -$", "$+$"],
+                    ["$+ \\times -$", "$-$"],
+                    ["$- \\times +$", "$-$"],
+                    ["Same for $\\div$", "Same rules apply"],
+                  ],
+                },
+              ],
+              caption:
+                "Same signs give positive; different signs give negative.",
+            },
             body: "Multiplication and division follow the same sign rules: **same signs give a positive result, different signs give a negative result.** $(-3) \\times (-4) = 12$ and $(-3) \\times 4 = -12$. For division: $(-12) \\div (-3) = 4$ and $12 \\div (-3) = -4$. Count the negative signs first, then work with the magnitudes.",
           },
           {
             heading: "Fractions",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Multiplying $\\frac{2}{3} \\times \\frac{5}{8}$",
+                  columns: ["Step", "Working"],
+                  rows: [
+                    [
+                      "Write straight across",
+                      "$\\frac{2 \\times 5}{3 \\times 8} = \\frac{10}{24}$",
+                    ],
+                    [
+                      "Cancel first (2 and 8)",
+                      "$\\frac{1}{3} \\times \\frac{5}{4}$",
+                    ],
+                    ["Simplified", "$\\frac{5}{12}$"],
+                  ],
+                },
+              ],
+              caption:
+                "Cancelling common factors early keeps the numbers small.",
+            },
             body: "Multiply fractions straight across: $\\frac{2}{3} \\times \\frac{5}{8} = \\frac{10}{24} = \\frac{5}{12}$. Cancel common factors before multiplying to simplify early: $\\frac{2}{3} \\times \\frac{5}{8} = \\frac{1}{3} \\times \\frac{5}{4} = \\frac{5}{12}$. Divide fractions by multiplying by the reciprocal: $\\frac{2}{3} \\div \\frac{4}{5} = \\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12} = \\frac{5}{6}$.",
           },
           {
@@ -73,6 +113,30 @@ export const lesson52: Lesson = {
         workedExample: {
           problem:
             "Evaluate $-2\\frac{1}{4} \\div \\left(-\\frac{3}{8}\\right)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Steps",
+                columns: ["Step", "Working"],
+                rows: [
+                  [
+                    "Improper fractions",
+                    "$-\\frac{9}{4} \\div \\left(-\\frac{3}{8}\\right)$",
+                  ],
+                  [
+                    "Multiply by reciprocal",
+                    "$-\\frac{9}{4} \\times \\left(-\\frac{8}{3}\\right)$",
+                  ],
+                  [
+                    "Signs: same $\\rightarrow$ positive",
+                    "$\\frac{72}{12} = 6$",
+                  ],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
           solution:
             "Convert to improper fractions: $-\\frac{9}{4} \\div \\left(-\\frac{3}{8}\\right) = -\\frac{9}{4} \\times \\left(-\\frac{8}{3}\\right) = \\frac{72}{12} = 6$. Same signs give a positive result.",
         },
@@ -330,6 +394,117 @@ export const lesson52: Lesson = {
               "In (d) accept $-80$ mph or '80 mph west' with correct interpretation.",
           },
         },
+        {
+          id: "m7-u5-mul-div-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the temperature change of a freezer, which drops at a constant rate of $-3^\\circ$C per hour. What is the total temperature change after $4$ hours?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Freezer temperature",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Rate of change", "$-3^\\circ$C per hour"],
+                  ["Time", "$4$ hours"],
+                  ["Total change", "rate $\\times$ time $=$ ?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total change", answer: -12, unit: "°C" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Sign rules",
+                statement:
+                  "A negative rate times a positive time gives a negative change.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Multiply the rate by the time.",
+                working: "-3 \\times 4 = -12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the change with units.",
+                working: "-12^\\circ\\text{C}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$-12^\\circ$C (a drop of $12^\\circ$C)",
+            commonErrors: [
+              "Answering $+12$ by dropping the negative sign.",
+              "Dividing $-3$ by $4$ instead of multiplying.",
+            ],
+          },
+        },
+        {
+          id: "m7-u5-mul-div-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "A faucet fills a pool at a rate of $\\frac{5}{6}$ gallon per minute. The table shows the data. How many minutes does it take to fill a $10$-gallon pool?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Filling the pool",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Flow rate", "$\\frac{5}{6}$ gallon per minute"],
+                  ["Pool size", "$10$ gallons"],
+                  ["Time needed", "gallons $\\div$ rate $=$ ?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Minutes", answer: 12 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Unit rate division",
+                statement: "Time = total amount $\\div$ rate.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Divide the pool size by the flow rate.",
+                working: "10 \\div \\frac{5}{6}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Multiply by the reciprocal of the divisor.",
+                working: "10 \\times \\frac{6}{5}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Simplify.",
+                working: "2 \\times 6 = 12",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$12$ minutes",
+            commonErrors: [
+              "Multiplying $10 \\times \\frac{5}{6}$ instead of dividing.",
+              "Using $\\frac{6}{5}$ as the rate instead of its reciprocal.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -341,14 +516,66 @@ export const lesson52: Lesson = {
         sections: [
           {
             heading: "Reciprocals",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Number and its reciprocal",
+                  columns: [
+                    "Number $a$",
+                    "$\\frac{1}{a}$",
+                    "Check: $a \\times \\frac{1}{a}$",
+                  ],
+                  rows: [
+                    ["$4$", "$\\frac{1}{4}$", "$1$"],
+                    ["$-5$", "$-\\frac{1}{5}$", "$1$"],
+                    ["$\\frac{3}{4}$", "$\\frac{4}{3}$", "$1$"],
+                    ["$-\\frac{2}{7}$", "$-\\frac{7}{2}$", "$1$"],
+                  ],
+                },
+              ],
+              caption:
+                "Reciprocals multiply to $1$; the reciprocal of a negative is negative.",
+            },
             body: "The **reciprocal** of a nonzero number $a$ is $\\frac{1}{a}$. The reciprocal of a fraction $\\frac{a}{b}$ is $\\frac{b}{a}$. Two numbers are reciprocals when their product is $1$: $\\frac{3}{4} \\times \\frac{4}{3} = 1$ and $(-5) \\times \\left(-\\frac{1}{5}\\right) = 1$. The reciprocal of a negative number is negative.",
           },
           {
             heading: "Division as multiplication by reciprocal",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Dividing by $\\frac{1}{2}$ doubles",
+                  columns: ["$x$", "$x \\div \\frac{1}{2}$", "$x \\times 2$"],
+                  rows: [
+                    ["$3$", "$6$", "$6$"],
+                    ["$5$", "$10$", "$10$"],
+                    ["$8$", "$16$", "$16$"],
+                  ],
+                },
+              ],
+              caption:
+                "Dividing by $\\frac{1}{2}$ is the same as multiplying by $2$.",
+            },
             body: "Dividing by a number is the same as multiplying by its reciprocal. This is why $x \\div \\frac{1}{2} = x \\times 2$ — dividing by $\\frac{1}{2}$ doubles the value. $12 \\div \\frac{1}{3} = 12 \\times 3 = 36$. This relationship is fundamental to unit rates: if $y = kx$, then $x = \\frac{y}{k}$, and the reciprocal $\\frac{1}{k}$ converts the other direction.",
           },
           {
             heading: "Reciprocals in real problems",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Two ways to describe the same trip",
+                  columns: ["Rate", "Calculation", "Value"],
+                  rows: [
+                    ["Miles per hour", "$\\frac{60}{1.5}$", "$40$ mph"],
+                    ["Hours per mile", "$\\frac{1.5}{60}$", "$0.025$ h/mi"],
+                    ["Minutes per mile", "$0.025 \\times 60$", "$1.5$ min/mi"],
+                  ],
+                },
+              ],
+              caption: "The two rates are reciprocals of each other.",
+            },
             body: "If a car travels $60$ miles in $1.5$ hours, its speed is $\\frac{60}{1.5} = 40$ mph. The reciprocal relationship gives time per mile: $\\frac{1.5}{60} = 0.025$ hours per mile, or $1.5$ minutes per mile. Both rates describe the same relationship from different directions.",
           },
         ],
@@ -369,6 +596,30 @@ export const lesson52: Lesson = {
         workedExample: {
           problem:
             "A train travels $180$ miles in $2\\frac{1}{2}$ hours. What is its speed in miles per hour?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Speed calculation",
+                columns: ["Step", "Working"],
+                rows: [
+                  [
+                    "Speed = distance $\\div$ time",
+                    "$\\frac{180}{2\\frac{1}{2}}$",
+                  ],
+                  [
+                    "Convert time to an improper fraction",
+                    "$\\frac{180}{\\frac{5}{2}}$",
+                  ],
+                  [
+                    "Multiply by the reciprocal",
+                    "$180 \\times \\frac{2}{5} = 72$ mph",
+                  ],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
           solution:
             "Speed $= \\frac{180}{2\\frac{1}{2}} = \\frac{180}{\\frac{5}{2}} = 180 \\times \\frac{2}{5} = 72$ mph.",
         },

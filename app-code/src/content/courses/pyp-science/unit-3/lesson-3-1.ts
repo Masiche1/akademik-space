@@ -11,12 +11,35 @@ export const lesson31: Lesson = {
     "PYP transdisciplinary theme: How the World Works",
   ],
   vocabulary: [
-    { term: "Weather", definition: "What the sky and air are like right now — sunny, rainy, windy, snowy." },
-    { term: "Season", definition: "A period of the year with particular weather — spring, summer, autumn, winter." },
-    { term: "Evaporation", definition: "When water heats up and turns into water vapour (gas) that rises." },
-    { term: "Condensation", definition: "When water vapour cools and turns back into liquid droplets — forming clouds." },
-    { term: "Precipitation", definition: "Water falling from clouds — rain, snow, hail or sleet." },
-    { term: "Water cycle", definition: "The continuous movement of water: evaporation → condensation → precipitation → collection." },
+    {
+      term: "Weather",
+      definition:
+        "What the sky and air are like right now — sunny, rainy, windy, snowy.",
+    },
+    {
+      term: "Season",
+      definition:
+        "A period of the year with particular weather — spring, summer, autumn, winter.",
+    },
+    {
+      term: "Evaporation",
+      definition:
+        "When water heats up and turns into water vapour (gas) that rises.",
+    },
+    {
+      term: "Condensation",
+      definition:
+        "When water vapour cools and turns back into liquid droplets — forming clouds.",
+    },
+    {
+      term: "Precipitation",
+      definition: "Water falling from clouds — rain, snow, hail or sleet.",
+    },
+    {
+      term: "Water cycle",
+      definition:
+        "The continuous movement of water: evaporation → condensation → precipitation → collection.",
+    },
   ],
   concepts: [
     {
@@ -35,12 +58,20 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Weather words", statement: "Sunny, cloudy, rainy, windy, snowy, foggy" },
-          { name: "Four seasons", statement: "Spring → Summer → Autumn → Winter (caused by Earth's tilt)" },
+          {
+            name: "Weather words",
+            statement: "Sunny, cloudy, rainy, windy, snowy, foggy",
+          },
+          {
+            name: "Four seasons",
+            statement:
+              "Spring → Summer → Autumn → Winter (caused by Earth's tilt)",
+          },
         ],
         workedExample: {
           problem: "Why is summer warmer than winter?",
-          solution: "Earth's tilt means the Sun's rays hit more directly in summer, giving more heat and longer days.",
+          solution:
+            "Earth's tilt means the Sun's rays hit more directly in summer, giving more heat and longer days.",
         },
       },
       questions: [
@@ -61,13 +92,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Weather tools", statement: "Thermometer measures temperature; rain gauge measures rainfall." },
+              {
+                kind: "definition",
+                name: "Weather tools",
+                statement:
+                  "Thermometer measures temperature; rain gauge measures rainfall.",
+              },
             ],
             steps: [
-              { reasoning: "Thermometer measures temperature.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Thermometer measures temperature.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Thermometer",
-            commonErrors: ["Choosing 'rain gauge' — that measures rainfall, not temperature."],
+            commonErrors: [
+              "Choosing 'rain gauge' — that measures rainfall, not temperature.",
+            ],
           },
         },
         {
@@ -78,13 +120,29 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Autumn features", statement: "Autumn: cooling temperatures, leaves change colour and fall, days get shorter." },
+              {
+                kind: "context",
+                name: "Autumn features",
+                statement:
+                  "Autumn: cooling temperatures, leaves change colour and fall, days get shorter.",
+              },
             ],
             steps: [
-              { reasoning: "One feature, e.g. leaves fall or temperatures cool.", marks: 1, markCode: "M" },
-              { reasoning: "Second feature, e.g. days get shorter or animals prepare for winter.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "One feature, e.g. leaves fall or temperatures cool.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Second feature, e.g. days get shorter or animals prepare for winter.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Leaves fall/change colour; temperatures cool; days shorten.",
+            finalAnswer:
+              "Leaves fall/change colour; temperatures cool; days shorten.",
             commonErrors: ["Saying 'flowers bloom' — that is spring."],
           },
         },
@@ -96,15 +154,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Earth's tilt and seasons", statement: "Earth's tilt changes how directly sunlight hits different latitudes." },
+              {
+                kind: "principle",
+                name: "Earth's tilt and seasons",
+                statement:
+                  "Earth's tilt changes how directly sunlight hits different latitudes.",
+              },
             ],
             steps: [
-              { reasoning: "Near the equator the Sun's rays hit almost directly all year — consistent warmth.", marks: 1, markCode: "M" },
-              { reasoning: "Near the poles the rays hit at a shallow angle — less heat, colder.", marks: 1, markCode: "M" },
-              { reasoning: "So seasons vary by location because of Earth's tilt and position.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Near the equator the Sun's rays hit almost directly all year — consistent warmth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Near the poles the rays hit at a shallow angle — less heat, colder.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "So seasons vary by location because of Earth's tilt and position.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Earth's tilt means equator gets direct sun year-round; poles get angled sun — different seasons.",
-            commonErrors: ["Saying 'the Sun moves closer' — the Sun stays same distance; tilt changes angle."],
+            finalAnswer:
+              "Earth's tilt means equator gets direct sun year-round; poles get angled sun — different seasons.",
+            commonErrors: [
+              "Saying 'the Sun moves closer' — the Sun stays same distance; tilt changes angle.",
+            ],
           },
         },
         {
@@ -113,27 +194,85 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "Your class keeps a weather diary for a week.",
           parts: [
-            { label: "a", prompt: "List three weather words you could use.", marks: 1 },
-            { label: "b", prompt: "Which tool would you use to measure temperature?", marks: 1 },
-            { label: "c", prompt: "Describe how you would record the weather each day.", marks: 2 },
-            { label: "d", prompt: "After a week, how could you tell if the weather was changing?", marks: 3 },
+            {
+              label: "a",
+              prompt: "List three weather words you could use.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Which tool would you use to measure temperature?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Describe how you would record the weather each day.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "After a week, how could you tell if the weather was changing?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Weather observation", statement: "Record weather daily with consistent methods to spot patterns." },
+              {
+                kind: "technique",
+                name: "Weather observation",
+                statement:
+                  "Record weather daily with consistent methods to spot patterns.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Sunny, cloudy, rainy, windy, snowy (any three).", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Sunny, cloudy, rainy, windy, snowy (any three).",
+                marks: 1,
+                markCode: "A",
+              },
               { part: "b", reasoning: "Thermometer.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Method: same time each day, note conditions, measure temperature, describe sky.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Consistent recording method described.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Compare daily records — look for patterns or trends.", marks: 1, markCode: "R" },
-              { part: "d", reasoning: "E.g. temperatures rising, more sunny days — evidence of change.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Data-based conclusion about weather change.", marks: 1, markCode: "A" },
+              {
+                part: "c",
+                reasoning:
+                  "Method: same time each day, note conditions, measure temperature, describe sky.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Consistent recording method described.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Compare daily records — look for patterns or trends.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "E.g. temperatures rising, more sunny days — evidence of change.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Data-based conclusion about weather change.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 3 weather words (b) thermometer (c) consistent daily recording (d) compare records for trends",
-            commonErrors: ["In (d), guessing without looking at records — must use data."],
+            finalAnswer:
+              "(a) 3 weather words (b) thermometer (c) consistent daily recording (d) compare records for trends",
+            commonErrors: [
+              "In (d), guessing without looking at records — must use data.",
+            ],
           },
         },
         {
@@ -153,10 +292,18 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Weather tools", statement: "A thermometer measures temperature." },
+              {
+                kind: "definition",
+                name: "Weather tools",
+                statement: "A thermometer measures temperature.",
+              },
             ],
             steps: [
-              { reasoning: "The thermometer measures temperature.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The thermometer measures temperature.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Thermometer",
             commonErrors: ["Choosing rain gauge — that measures rainfall."],
@@ -173,10 +320,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Weather words", statement: "Weather can be sunny, cloudy, rainy, windy, snowy or foggy." },
+              {
+                kind: "definition",
+                name: "Weather words",
+                statement:
+                  "Weather can be sunny, cloudy, rainy, windy, snowy or foggy.",
+              },
             ],
             steps: [
-              { reasoning: "The weather words are sunny, cloudy, rainy, windy, snowy and foggy.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "The weather words are sunny, cloudy, rainy, windy, snowy and foggy.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are six words.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "6",
@@ -191,14 +348,31 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Seasons cause", statement: "Earth's tilted axis changes how directly sunlight hits different places." },
+              {
+                kind: "principle",
+                name: "Seasons cause",
+                statement:
+                  "Earth's tilted axis changes how directly sunlight hits different places.",
+              },
             ],
             steps: [
-              { reasoning: "Earth's axis is tilted as it orbits the Sun.", marks: 1, markCode: "M" },
-              { reasoning: "Different parts get more or less direct sunlight at different times, causing seasons.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Earth's axis is tilted as it orbits the Sun.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Different parts get more or less direct sunlight at different times, causing seasons.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Earth's tilt changes the angle and amount of sunlight, causing seasons.",
-            commonErrors: ["Saying the Sun moves closer — tilt changes the light angle."],
+            finalAnswer:
+              "Earth's tilt changes the angle and amount of sunlight, causing seasons.",
+            commonErrors: [
+              "Saying the Sun moves closer — tilt changes the light angle.",
+            ],
           },
         },
         {
@@ -218,10 +392,18 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Rain gauge", statement: "A rain gauge measures how much rain falls." },
+              {
+                kind: "definition",
+                name: "Rain gauge",
+                statement: "A rain gauge measures how much rain falls.",
+              },
             ],
             steps: [
-              { reasoning: "The rain gauge measures rainfall.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The rain gauge measures rainfall.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Rain gauge",
             commonErrors: ["Choosing thermometer — that measures temperature."],
@@ -238,12 +420,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Four seasons", statement: "The four seasons are spring, summer, autumn and winter." },
+              {
+                kind: "definition",
+                name: "Four seasons",
+                statement:
+                  "The four seasons are spring, summer, autumn and winter.",
+              },
             ],
             steps: [
-              { reasoning: "Spring, summer, autumn and winter are the seasons.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Spring, summer, autumn and winter are the seasons.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are four seasons.", marks: 1, markCode: "M" },
-              { reasoning: "They repeat through the year.", marks: 1, markCode: "A" },
+              {
+                reasoning: "They repeat through the year.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Counting three by forgetting autumn or winter."],
@@ -260,10 +455,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Weather tools", statement: "Thermometer, rain gauge and wind vane measure weather." },
+              {
+                kind: "definition",
+                name: "Weather tools",
+                statement:
+                  "Thermometer, rain gauge and wind vane measure weather.",
+              },
             ],
             steps: [
-              { reasoning: "Thermometer, rain gauge and wind vane are tools.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Thermometer, rain gauge and wind vane are tools.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are three tools.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "3",
@@ -278,15 +482,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Seasons by location", statement: "Earth's tilt gives different sunlight angles at different latitudes." },
+              {
+                kind: "principle",
+                name: "Seasons by location",
+                statement:
+                  "Earth's tilt gives different sunlight angles at different latitudes.",
+              },
             ],
             steps: [
-              { reasoning: "Near the equator the Sun's rays hit almost directly all year.", marks: 1, markCode: "M" },
-              { reasoning: "Near the poles the rays hit at a shallow angle, so it stays colder.", marks: 1, markCode: "M" },
-              { reasoning: "This is why seasons are warmer near the equator and colder near poles.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Near the equator the Sun's rays hit almost directly all year.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Near the poles the rays hit at a shallow angle, so it stays colder.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This is why seasons are warmer near the equator and colder near poles.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Equator gets direct sun year-round; poles get angled sun and colder seasons.",
-            commonErrors: ["Saying poles are always night — they have seasons but with less direct sun."],
+            finalAnswer:
+              "Equator gets direct sun year-round; poles get angled sun and colder seasons.",
+            commonErrors: [
+              "Saying poles are always night — they have seasons but with less direct sun.",
+            ],
           },
         },
         {
@@ -306,13 +533,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Autumn", statement: "In autumn temperatures cool and leaves change colour and fall." },
+              {
+                kind: "context",
+                name: "Autumn",
+                statement:
+                  "In autumn temperatures cool and leaves change colour and fall.",
+              },
             ],
             steps: [
-              { reasoning: "Autumn brings cooler weather and falling leaves.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Autumn brings cooler weather and falling leaves.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** They turn bright and fall",
-            commonErrors: ["Choosing stay green — that is more like spring or summer."],
+            commonErrors: [
+              "Choosing stay green — that is more like spring or summer.",
+            ],
           },
         },
         {
@@ -326,10 +564,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Seasons", statement: "There are four seasons in a year." },
+              {
+                kind: "definition",
+                name: "Seasons",
+                statement: "There are four seasons in a year.",
+              },
             ],
             steps: [
-              { reasoning: "Spring, summer, autumn and winter make four seasons.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Spring, summer, autumn and winter make four seasons.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "The answer is four.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4",
@@ -344,7 +591,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The Sun's rays hit more directly and days are longer" },
+              {
+                id: "a",
+                text: "The Sun's rays hit more directly and days are longer",
+              },
               { id: "b", text: "The Moon blocks winter" },
               { id: "c", text: "Earth stops moving" },
               { id: "d", text: "Clouds always disappear" },
@@ -353,14 +603,30 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Seasons and sunlight", statement: "More direct sunlight and longer days make summer warmer." },
+              {
+                kind: "principle",
+                name: "Seasons and sunlight",
+                statement:
+                  "More direct sunlight and longer days make summer warmer.",
+              },
             ],
             steps: [
-              { reasoning: "Tilt makes summer sunlight more direct.", marks: 1, markCode: "M" },
-              { reasoning: "Longer days also give more time for heating.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Tilt makes summer sunlight more direct.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Longer days also give more time for heating.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The Sun's rays hit more directly and days are longer",
-            commonErrors: ["Choosing Earth stops moving — Earth keeps moving all year."],
+            finalAnswer:
+              "**(a)** The Sun's rays hit more directly and days are longer",
+            commonErrors: [
+              "Choosing Earth stops moving — Earth keeps moving all year.",
+            ],
           },
         },
         {
@@ -374,15 +640,34 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Weather tools", statement: "Each weather tool measures a different thing." },
+              {
+                kind: "definition",
+                name: "Weather tools",
+                statement: "Each weather tool measures a different thing.",
+              },
             ],
             steps: [
-              { reasoning: "Thermometer, rain gauge and wind vane each match their job.", marks: 1, markCode: "M" },
-              { reasoning: "All three matches are correct.", marks: 1, markCode: "M" },
-              { reasoning: "There are three correct matches.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Thermometer, rain gauge and wind vane each match their job.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "All three matches are correct.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "There are three correct matches.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Counting only two — wind vane direction is also correct."],
+            commonErrors: [
+              "Counting only two — wind vane direction is also correct.",
+            ],
           },
         },
         {
@@ -402,14 +687,29 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Tilt and heat", statement: "Earth's tilt changes the angle of sunlight and the length of days." },
+              {
+                kind: "principle",
+                name: "Tilt and heat",
+                statement:
+                  "Earth's tilt changes the angle of sunlight and the length of days.",
+              },
             ],
             steps: [
-              { reasoning: "Direct sunlight and longer days heat summer more.", marks: 1, markCode: "M" },
-              { reasoning: "Distance is not the main cause; tilt is.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Direct sunlight and longer days heat summer more.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Distance is not the main cause; tilt is.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Tilt changes how directly sunlight hits",
-            commonErrors: ["Choosing Earth moves closer — distance is not the main cause."],
+            commonErrors: [
+              "Choosing Earth moves closer — distance is not the main cause.",
+            ],
           },
         },
       ],
@@ -417,7 +717,8 @@ export const lesson31: Lesson = {
     {
       id: "pypsc-u3l1-c2-water-cycle",
       title: "The water cycle",
-      skill: "Describe the stages of the water cycle: evaporation, condensation, precipitation and collection.",
+      skill:
+        "Describe the stages of the water cycle: evaporation, condensation, precipitation and collection.",
       lesson: {
         sections: [
           {
@@ -430,12 +731,22 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Water cycle stages", statement: "Evaporation → Condensation → Precipitation → Collection → repeat" },
-          { name: "Power sources", statement: "Sun provides heat for evaporation; gravity pulls water down" },
+          {
+            name: "Water cycle stages",
+            statement:
+              "Evaporation → Condensation → Precipitation → Collection → repeat",
+          },
+          {
+            name: "Power sources",
+            statement:
+              "Sun provides heat for evaporation; gravity pulls water down",
+          },
         ],
         workedExample: {
-          problem: "You see clouds forming on a humid day. Which stage of the water cycle is this?",
-          solution: "Condensation — water vapour is cooling and turning into droplets that form clouds.",
+          problem:
+            "You see clouds forming on a humid day. Which stage of the water cycle is this?",
+          solution:
+            "Condensation — water vapour is cooling and turning into droplets that form clouds.",
         },
       },
       questions: [
@@ -456,13 +767,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Evaporation", statement: "Heat turns liquid water into water vapour — evaporation." },
+              {
+                kind: "definition",
+                name: "Evaporation",
+                statement:
+                  "Heat turns liquid water into water vapour — evaporation.",
+              },
             ],
             steps: [
-              { reasoning: "Evaporation is liquid → gas.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Evaporation is liquid → gas.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Evaporation",
-            commonErrors: ["Choosing 'condensation' — that is gas → liquid, the opposite."],
+            commonErrors: [
+              "Choosing 'condensation' — that is gas → liquid, the opposite.",
+            ],
           },
         },
         {
@@ -473,14 +795,32 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Condensation", statement: "Water vapour rises, cools at high altitude, and condenses into droplets — clouds." },
+              {
+                kind: "principle",
+                name: "Condensation",
+                statement:
+                  "Water vapour rises, cools at high altitude, and condenses into droplets — clouds.",
+              },
             ],
             steps: [
-              { reasoning: "Warm air carries water vapour up; it cools at height.", marks: 1, markCode: "M" },
-              { reasoning: "Cooling vapour condenses into tiny droplets — that is a cloud.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Warm air carries water vapour up; it cools at height.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cooling vapour condenses into tiny droplets — that is a cloud.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Vapour rises and cools at high altitude, condensing into droplets that form clouds.",
-            commonErrors: ["Saying clouds are 'smoke' — they are tiny water droplets."],
+            finalAnswer:
+              "Vapour rises and cools at high altitude, condensing into droplets that form clouds.",
+            commonErrors: [
+              "Saying clouds are 'smoke' — they are tiny water droplets.",
+            ],
           },
         },
         {
@@ -491,15 +831,36 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evaporation", statement: "Sun's heat evaporates puddle water into vapour that joins the cycle." },
+              {
+                kind: "principle",
+                name: "Evaporation",
+                statement:
+                  "Sun's heat evaporates puddle water into vapour that joins the cycle.",
+              },
             ],
             steps: [
-              { reasoning: "The Sun heats the puddle water.", marks: 1, markCode: "M" },
-              { reasoning: "Water evaporates into water vapour and rises.", marks: 1, markCode: "M" },
-              { reasoning: "It will later condense into clouds and return as rain — the water cycle continues.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The Sun heats the puddle water.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Water evaporates into water vapour and rises.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It will later condense into clouds and return as rain — the water cycle continues.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Water evaporates into vapour, rises, condenses into clouds and returns as precipitation.",
-            commonErrors: ["Saying the water 'soaked into the ground' only — evaporation is the main reason on a sunny day."],
+            finalAnswer:
+              "Water evaporates into vapour, rises, condenses into clouds and returns as precipitation.",
+            commonErrors: [
+              "Saying the water 'soaked into the ground' only — evaporation is the main reason on a sunny day.",
+            ],
           },
         },
         {
@@ -508,28 +869,78 @@ export const lesson31: Lesson = {
           totalMarks: 7,
           stem: "The water cycle has four main stages.",
           parts: [
-            { label: "a", prompt: "Name the stage when water vapour rises from the sea.", marks: 1 },
-            { label: "b", prompt: "Name the stage when clouds form.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Name the stage when water vapour rises from the sea.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name the stage when clouds form.",
+              marks: 1,
+            },
             { label: "c", prompt: "Name the stage when rain falls.", marks: 1 },
-            { label: "d", prompt: "Name the stage when water collects in rivers and oceans.", marks: 1 },
-            { label: "e", prompt: "Explain what powers the water cycle.", marks: 3 },
+            {
+              label: "d",
+              prompt:
+                "Name the stage when water collects in rivers and oceans.",
+              marks: 1,
+            },
+            {
+              label: "e",
+              prompt: "Explain what powers the water cycle.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Water cycle", statement: "Evaporation → condensation → precipitation → collection, powered by the Sun." },
+              {
+                kind: "definition",
+                name: "Water cycle",
+                statement:
+                  "Evaporation → condensation → precipitation → collection, powered by the Sun.",
+              },
             ],
             steps: [
               { part: "a", reasoning: "Evaporation.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Condensation.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Precipitation.", marks: 1, markCode: "A" },
+              {
+                part: "b",
+                reasoning: "Condensation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Precipitation.",
+                marks: 1,
+                markCode: "A",
+              },
               { part: "d", reasoning: "Collection.", marks: 1, markCode: "A" },
-              { part: "e", reasoning: "The Sun's heat powers evaporation.", marks: 1, markCode: "M" },
-              { part: "e", reasoning: "Gravity pulls water back down to Earth.", marks: 1, markCode: "M" },
-              { part: "e", reasoning: "Together they keep the cycle moving continuously.", marks: 1, markCode: "A" },
+              {
+                part: "e",
+                reasoning: "The Sun's heat powers evaporation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "e",
+                reasoning: "Gravity pulls water back down to Earth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "e",
+                reasoning: "Together they keep the cycle moving continuously.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) evaporation (b) condensation (c) precipitation (d) collection (e) Sun+gravity",
-            commonErrors: ["In (b), saying 'evaporation' — clouds form by condensation."],
+            finalAnswer:
+              "(a) evaporation (b) condensation (c) precipitation (d) collection (e) Sun+gravity",
+            commonErrors: [
+              "In (b), saying 'evaporation' — clouds form by condensation.",
+            ],
           },
         },
         {
@@ -549,10 +960,18 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Evaporation", statement: "Evaporation turns liquid water into water vapour." },
+              {
+                kind: "definition",
+                name: "Evaporation",
+                statement: "Evaporation turns liquid water into water vapour.",
+              },
             ],
             steps: [
-              { reasoning: "Evaporation is liquid to gas.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Evaporation is liquid to gas.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Evaporation",
             commonErrors: ["Choosing condensation — that is gas to liquid."],
@@ -569,10 +988,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Water cycle", statement: "The water cycle has four stages." },
+              {
+                kind: "definition",
+                name: "Water cycle",
+                statement: "The water cycle has four stages.",
+              },
             ],
             steps: [
-              { reasoning: "Evaporation, condensation, precipitation and collection are the stages.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Evaporation, condensation, precipitation and collection are the stages.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are four stages.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4",
@@ -587,14 +1015,31 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Condensation", statement: "Water vapour rises, cools and condenses into droplets that form clouds." },
+              {
+                kind: "principle",
+                name: "Condensation",
+                statement:
+                  "Water vapour rises, cools and condenses into droplets that form clouds.",
+              },
             ],
             steps: [
-              { reasoning: "Warm air carries water vapour upward.", marks: 1, markCode: "M" },
-              { reasoning: "At high altitude the vapour cools and condenses into tiny droplets.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Warm air carries water vapour upward.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "At high altitude the vapour cools and condenses into tiny droplets.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Vapour rises, cools and condenses into droplets that form clouds.",
-            commonErrors: ["Saying clouds are smoke — they are tiny water droplets."],
+            finalAnswer:
+              "Vapour rises, cools and condenses into droplets that form clouds.",
+            commonErrors: [
+              "Saying clouds are smoke — they are tiny water droplets.",
+            ],
           },
         },
         {
@@ -605,7 +1050,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Water falling from clouds as rain, snow or hail" },
+              {
+                id: "a",
+                text: "Water falling from clouds as rain, snow or hail",
+              },
               { id: "b", text: "Water collecting in oceans" },
               { id: "c", text: "Clouds forming" },
               { id: "d", text: "Water vapour rising" },
@@ -614,13 +1062,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Precipitation", statement: "Precipitation is water falling from clouds as rain, snow or hail." },
+              {
+                kind: "definition",
+                name: "Precipitation",
+                statement:
+                  "Precipitation is water falling from clouds as rain, snow or hail.",
+              },
             ],
             steps: [
-              { reasoning: "Precipitation is water falling from clouds.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Precipitation is water falling from clouds.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** Water falling from clouds as rain, snow or hail",
-            commonErrors: ["Choosing evaporation — that is water rising as vapour."],
+            finalAnswer:
+              "**(a)** Water falling from clouds as rain, snow or hail",
+            commonErrors: [
+              "Choosing evaporation — that is water rising as vapour.",
+            ],
           },
         },
         {
@@ -634,15 +1094,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Water cycle drivers", statement: "The Sun's heat causes evaporation and gravity pulls water back down." },
+              {
+                kind: "principle",
+                name: "Water cycle drivers",
+                statement:
+                  "The Sun's heat causes evaporation and gravity pulls water back down.",
+              },
             ],
             steps: [
-              { reasoning: "The Sun's heat and gravity are the two drivers.", marks: 1, markCode: "M" },
-              { reasoning: "Heat powers evaporation; gravity powers falling and collection.", marks: 1, markCode: "M" },
+              {
+                reasoning: "The Sun's heat and gravity are the two drivers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Heat powers evaporation; gravity powers falling and collection.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are two drivers.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "2",
-            commonErrors: ["Counting wind as a driver — the main powers are Sun and gravity."],
+            commonErrors: [
+              "Counting wind as a driver — the main powers are Sun and gravity.",
+            ],
           },
         },
         {
@@ -656,14 +1132,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Precipitation", statement: "Precipitation can be rain, snow, hail or sleet." },
+              {
+                kind: "definition",
+                name: "Precipitation",
+                statement: "Precipitation can be rain, snow, hail or sleet.",
+              },
             ],
             steps: [
-              { reasoning: "Rain, snow, hail and sleet are precipitation forms.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Rain, snow, hail and sleet are precipitation forms.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are four forms.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4",
-            commonErrors: ["Counting only rain — snow, hail and sleet are also precipitation."],
+            commonErrors: [
+              "Counting only rain — snow, hail and sleet are also precipitation.",
+            ],
           },
         },
         {
@@ -674,15 +1161,37 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Water cycle journey", statement: "Puddle water evaporates, condenses into clouds and returns as precipitation." },
+              {
+                kind: "principle",
+                name: "Water cycle journey",
+                statement:
+                  "Puddle water evaporates, condenses into clouds and returns as precipitation.",
+              },
             ],
             steps: [
-              { reasoning: "The Sun heats the puddle and water evaporates into vapour.", marks: 1, markCode: "M" },
-              { reasoning: "Vapour rises, cools and condenses into clouds.", marks: 1, markCode: "M" },
-              { reasoning: "Clouds release precipitation that collects and starts the cycle again.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The Sun heats the puddle and water evaporates into vapour.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Vapour rises, cools and condenses into clouds.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Clouds release precipitation that collects and starts the cycle again.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evaporation → condensation → precipitation → collection, repeating.",
-            commonErrors: ["Saying the water is gone forever — it joins the water cycle."],
+            finalAnswer:
+              "Evaporation → condensation → precipitation → collection, repeating.",
+            commonErrors: [
+              "Saying the water is gone forever — it joins the water cycle.",
+            ],
           },
         },
         {
@@ -702,13 +1211,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collection", statement: "Collection is when water gathers in bodies of water." },
+              {
+                kind: "definition",
+                name: "Collection",
+                statement:
+                  "Collection is when water gathers in bodies of water.",
+              },
             ],
             steps: [
-              { reasoning: "Collection stores water for the cycle to continue.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Collection stores water for the cycle to continue.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Collection",
-            commonErrors: ["Choosing precipitation — that is water falling, not gathering."],
+            commonErrors: [
+              "Choosing precipitation — that is water falling, not gathering.",
+            ],
           },
         },
         {
@@ -718,18 +1238,39 @@ export const lesson31: Lesson = {
           stem: "If the water cycle has 4 stages and a class models 2 cycles, how many evaporation stages are shown?",
           response: {
             type: "numeric",
-            parts: [{ label: "Evaporation stages", answer: 2, tolerance: 0, unit: "stages" }],
+            parts: [
+              {
+                label: "Evaporation stages",
+                answer: 2,
+                tolerance: 0,
+                unit: "stages",
+              },
+            ],
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Cycle repetition", statement: "Each water cycle includes one evaporation stage." },
+              {
+                kind: "context",
+                name: "Cycle repetition",
+                statement: "Each water cycle includes one evaporation stage.",
+              },
             ],
             steps: [
-              { reasoning: "One evaporation stage occurs per cycle.", marks: 1, markCode: "M" },
-              { reasoning: "Two cycles need two evaporation stages.", marks: 1, markCode: "A" },
+              {
+                reasoning: "One evaporation stage occurs per cycle.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Two cycles need two evaporation stages.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2 stages",
-            commonErrors: ["Multiplying by four stages — only one stage per cycle is evaporation."],
+            commonErrors: [
+              "Multiplying by four stages — only one stage per cycle is evaporation.",
+            ],
           },
         },
         {
@@ -740,7 +1281,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Clouds are tiny water droplets formed by condensation" },
+              {
+                id: "a",
+                text: "Clouds are tiny water droplets formed by condensation",
+              },
               { id: "b", text: "Clouds are smoke from factories" },
               { id: "c", text: "Clouds are solid ice only" },
               { id: "d", text: "Clouds are made of sand" },
@@ -749,13 +1293,27 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Clouds", statement: "Clouds are tiny water droplets or ice crystals formed by condensation." },
+              {
+                kind: "definition",
+                name: "Clouds",
+                statement:
+                  "Clouds are tiny water droplets or ice crystals formed by condensation.",
+              },
             ],
             steps: [
-              { reasoning: "Clouds form when water vapour condenses.", marks: 1, markCode: "M" },
-              { reasoning: "They are not smoke, sand or only ice.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Clouds form when water vapour condenses.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "They are not smoke, sand or only ice.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Clouds are tiny water droplets formed by condensation",
+            finalAnswer:
+              "**(a)** Clouds are tiny water droplets formed by condensation",
             commonErrors: ["Choosing smoke — clouds are water droplets."],
           },
         },
@@ -770,15 +1328,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Water cycle stages", statement: "The descriptions match evaporation, condensation, precipitation and collection." },
+              {
+                kind: "definition",
+                name: "Water cycle stages",
+                statement:
+                  "The descriptions match evaporation, condensation, precipitation and collection.",
+              },
             ],
             steps: [
-              { reasoning: "Vapour rising, droplets forming, water falling and water collecting are described.", marks: 1, markCode: "M" },
-              { reasoning: "They match the four water-cycle stages.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Vapour rising, droplets forming, water falling and water collecting are described.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "They match the four water-cycle stages.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are four stages.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4",
-            commonErrors: ["Counting only three by merging condensation and precipitation."],
+            commonErrors: [
+              "Counting only three by merging condensation and precipitation.",
+            ],
           },
         },
         {
@@ -789,7 +1363,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Collected water evaporates again to restart the cycle" },
+              {
+                id: "a",
+                text: "Collected water evaporates again to restart the cycle",
+              },
               { id: "b", text: "The Sun turns off" },
               { id: "c", text: "Gravity disappears" },
               { id: "d", text: "Rain stops forever" },
@@ -798,14 +1375,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Continuous cycle", statement: "Collected water evaporates again, so the cycle repeats." },
+              {
+                kind: "principle",
+                name: "Continuous cycle",
+                statement:
+                  "Collected water evaporates again, so the cycle repeats.",
+              },
             ],
             steps: [
-              { reasoning: "Evaporation returns water to the air after collection.", marks: 1, markCode: "M" },
-              { reasoning: "This makes the cycle continuous.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Evaporation returns water to the air after collection.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "This makes the cycle continuous.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Collected water evaporates again to restart the cycle",
-            commonErrors: ["Saying rain stops — the cycle repeats continuously."],
+            finalAnswer:
+              "**(a)** Collected water evaporates again to restart the cycle",
+            commonErrors: [
+              "Saying rain stops — the cycle repeats continuously.",
+            ],
           },
         },
       ],

@@ -35,6 +35,34 @@ export const lesson41: Lesson = {
           {
             heading: "Simple expressions",
             body: "An expression like '3x' means 3 × x. 'x + 4' means a number plus 4. To solve 'x + 5 = 12', ask: what number plus 5 equals 12? Answer: 7. Check: 7 + 5 = 12. Algebra is just thinking backwards.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-2, 10], y: [-2, 6] },
+              elements: [
+                { t: "segment", from: [-1, 3.5], to: [4, 3.5], label: "x + 5" },
+                { t: "segment", from: [6, 3.5], to: [9, 3.5], label: "12" },
+                {
+                  t: "polygon",
+                  points: [
+                    [4, 1],
+                    [5, 0.5],
+                    [6, 1],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                { t: "label", at: [5, 0.1], text: "=", offset: [0, -0.4] },
+                { t: "segment", from: [4, 3.5], to: [5, 1], dashed: true },
+                { t: "segment", from: [6, 3.5], to: [5, 1], dashed: true },
+                {
+                  t: "label",
+                  at: [5, 4.6],
+                  text: "x + 5 = 12, so x = 7",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Think of an equation like a balanced seesaw — both sides are equal.",
+            },
           },
         ],
         keyFormulas: [
@@ -44,6 +72,26 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Solve: x + 3 = 9",
           solution: "x = 6, because 6 + 3 = 9.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 10], y: [-2, 6] },
+            elements: [
+              { t: "segment", from: [-1, 3.5], to: [4, 3.5], label: "x + 3" },
+              { t: "segment", from: [6, 3.5], to: [9, 3.5], label: "9" },
+              {
+                t: "polygon",
+                points: [
+                  [4, 1],
+                  [5, 0.5],
+                  [6, 1],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [5, 0.1], text: "=", offset: [0, -0.4] },
+              { t: "segment", from: [4, 3.5], to: [5, 1], dashed: true },
+              { t: "segment", from: [6, 3.5], to: [5, 1], dashed: true },
+            ],
+          },
         },
       },
       questions: [
@@ -141,6 +189,49 @@ export const lesson41: Lesson = {
             commonErrors: ["No working."],
           },
         },
+        {
+          id: "edpm3-u4-al-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The balance is level. Solve for x.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 10], y: [-2, 6] },
+            elements: [
+              { t: "segment", from: [-1, 3.5], to: [4, 3.5], label: "x + 4" },
+              { t: "segment", from: [6, 3.5], to: [9, 3.5], label: "11" },
+              {
+                t: "polygon",
+                points: [
+                  [4, 1],
+                  [5, 0.5],
+                  [6, 1],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [5, 0.1], text: "=", offset: [0, -0.4] },
+              { t: "segment", from: [4, 3.5], to: [5, 1], dashed: true },
+              { t: "segment", from: [6, 3.5], to: [5, 1], dashed: true },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              { kind: "skill", name: "Simple equations", statement: "x = 7." },
+            ],
+            steps: [
+              {
+                reasoning: "x + 4 = 11, so x = 11 - 4.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "11 - 4 = 7.", marks: 1, markCode: "M" },
+              { reasoning: "x = 7.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "x = 7",
+            commonErrors: ["Adding 4 instead of subtracting."],
+          },
+        },
       ],
     },
     {
@@ -152,6 +243,26 @@ export const lesson41: Lesson = {
           {
             heading: "Sequence rules",
             body: "A sequence is a list of numbers following a rule. Common rules: add a constant (5, 10, 15, 20 — add 5), multiply (2, 4, 8, 16 — double), or more complex (1, 4, 9, 16 — square numbers). Describe the rule in words: 'add 3 each time' or 'double each time'.",
+            figure: {
+              kind: "graph",
+              x: [0, 5],
+              y: [0, 9],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [1, 2],
+                    [2, 4],
+                    [3, 6],
+                    [4, 8],
+                  ],
+                  color: "#2563eb",
+                  label: "2, 4, 6, 8 — add 2",
+                },
+              ],
+              caption:
+                "Plotting a sequence shows the pattern as evenly spaced points.",
+            },
           },
           {
             heading: "Finding missing terms",
@@ -168,6 +279,25 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Continue: 7, 14, 21, 28, ?",
           solution: "Rule = add 7. Next = 35.",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [0, 40],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 7],
+                  [2, 14],
+                  [3, 21],
+                  [4, 28],
+                  [5, 35],
+                ],
+                color: "#059669",
+                label: "add 7 each time",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -281,6 +411,52 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong rule."],
           },
         },
+        {
+          id: "edpm3-u4-seq-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows the sequence 4, 8, 16, 32. What is the next term?",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [0, 40],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 4],
+                  [2, 8],
+                  [3, 16],
+                  [4, 32],
+                ],
+                color: "#7c3aed",
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Sequences",
+                statement: "Rule = double; next = 64.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each term doubles the previous one.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "32 × 2 = 64.", marks: 1, markCode: "M" },
+              { reasoning: "Next term = 64.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "64",
+            commonErrors: [
+              "Adding instead of doubling — the gaps grow, not stay equal.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -292,6 +468,35 @@ export const lesson41: Lesson = {
           {
             heading: "Multi-step problems",
             body: "Year 3 problems can need several steps: 'A shop has 48 pencils. It sells 15 in the morning and 12 in the afternoon. It then gets a delivery of 20. How many pencils?' Step 1: 15 + 12 = 27 sold. Step 2: 48 - 27 = 21. Step 3: 21 + 20 = 41. Break into small steps.",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                {
+                  title: "48 pencils",
+                  detail: "Start amount",
+                  icon: "calculator",
+                },
+                {
+                  title: "− 27 sold",
+                  detail: "15 + 12 = 27",
+                  icon: "x-circle",
+                },
+                { title: "= 21 left", detail: "48 − 27", icon: "check-circle" },
+                {
+                  title: "+ 20 delivered",
+                  detail: "21 + 20",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "= 41 pencils",
+                  detail: "Final answer",
+                  icon: "check-circle",
+                },
+              ],
+              caption:
+                "Break the problem into small steps and do them one at a time.",
+            },
           },
           {
             heading: "Checking strategies",
@@ -302,6 +507,15 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Solve: 7 × 8 - 5",
           solution: "56 - 5 = 51.",
+          figure: {
+            kind: "process",
+            layout: "row",
+            stages: [
+              { title: "7 × 8", detail: "= 56", icon: "calculator" },
+              { title: "− 5", detail: "56 − 5", icon: "arrow-right" },
+              { title: "= 51", detail: "Answer", icon: "check-circle" },
+            ],
+          },
         },
       },
       questions: [
@@ -407,6 +621,63 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong time calc."],
           },
         },
+        {
+          id: "edpm3-u4-mp-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "A farmer has 5 crates. Each crate holds 6 eggs. He sells 12 eggs at the market. How many eggs does he have left?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 12], y: [-2, 6] },
+            elements: [
+              {
+                t: "label",
+                at: [0, 4.5],
+                text: "5 crates × 6 eggs = 30",
+                offset: [0, 0],
+              },
+              {
+                t: "curve",
+                points: [
+                  [3, 3.8],
+                  [3, 2],
+                  [9, 2],
+                  [9, 3.8],
+                ],
+                label: "sell 12",
+              },
+              {
+                t: "label",
+                at: [6, 0.8],
+                text: "30 − 12 = 18 left",
+                offset: [0, 0],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Multi-step problems",
+                statement: "5×6=30; 30−12=18.",
+              },
+            ],
+            steps: [
+              { reasoning: "Total eggs: 5 × 6 = 30.", marks: 1, markCode: "M" },
+              {
+                reasoning: "After selling: 30 − 12 = 18.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 18 eggs.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "18",
+            commonErrors: [
+              "Stopping after the first step or adding instead of subtracting.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -422,6 +693,24 @@ export const lesson41: Lesson = {
           {
             heading: "Analysing data",
             body: "To analyse: find the total, find the most/least, compare values, spot patterns. Questions like 'How many more?' require subtraction; 'How many altogether?' requires addition. Always check the scale and key.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Reading a chart",
+                  columns: ["Question", "Operation"],
+                  rows: [
+                    ["How many altogether?", "Add all values"],
+                    ["How many more?", "Subtract the smaller from the larger"],
+                    ["Which is most / least?", "Compare values"],
+                    [
+                      "What does the key mean?",
+                      "Multiply symbols by the key value",
+                    ],
+                  ],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [],
@@ -429,6 +718,49 @@ export const lesson41: Lesson = {
           problem:
             "A block graph shows Mon=5, Tue=8, Wed=3. What is the total?",
           solution: "5 + 8 + 3 = 16.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-2, 10] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 9] },
+              { t: "segment", from: [0, 0], to: [8, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 9], text: "9", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 5],
+                  [1, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 5.6], text: "Mon 5", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 8],
+                  [3.5, 8],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 8.6], text: "Tue 8", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 3],
+                  [6, 3],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [6.5, 3.6], text: "Wed 3", offset: [0, 0] },
+            ],
+          },
         },
       },
       questions: [
@@ -546,6 +878,86 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Question+method+display",
             commonErrors: ["Incomplete."],
+          },
+        },
+        {
+          id: "edpm3-u4-dh-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows how many cups of juice four friends drank. How many more cups did Ben drink than Cara?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-2, 8] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 7] },
+              { t: "segment", from: [0, 0], to: [8, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 7], text: "7", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 6],
+                  [1, 6],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 6.6], text: "Ben 6", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 2],
+                  [3.5, 2],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 2.6], text: "Amy 2", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 4],
+                  [6, 4],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [6.5, 4.6], text: "Cara 4", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [8, 0],
+                  [9, 0],
+                  [9, 3],
+                  [8, 3],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "label", at: [8.5, 3.6], text: "Dan 3", offset: [0, 0] },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Data comparison",
+                statement: "6 − 4 = 2.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the bars: Ben = 6, Cara = 4.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "6 − 4 = 2 more cups.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "2",
+            commonErrors: ["Comparing Ben with Amy instead of Cara."],
           },
         },
       ],

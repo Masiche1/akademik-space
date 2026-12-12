@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "chem11-u2",
   code: "2",
   title: "Reaction Kinetics and Equilibrium",
-  description: "Explore collision theory, rate laws and reaction order, then master chemical equilibrium: Kc expressions, Q predictions, Le Chatelier's principle and industrial trade-offs.",
+  description:
+    "Explore collision theory, rate laws and reaction order, then master chemical equilibrium: Kc expressions, Q predictions, Le Chatelier's principle and industrial trade-offs.",
   lessons: [lesson121, lesson122, lesson123],
 };

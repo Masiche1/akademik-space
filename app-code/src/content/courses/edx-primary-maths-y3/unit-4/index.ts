@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Algebra, Patterns and Problem Solving",
   description:
     "Year 3 extension: introduction to algebra with variables and equations, number sequences and rules, multi-step problems, fractions of quantities, measurement, time and money problems, and data handling.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

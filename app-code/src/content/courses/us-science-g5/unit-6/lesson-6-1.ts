@@ -33,11 +33,15 @@ export const lesson61: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Fossil", statement: "Preserved remains/imprint = evidence of past life." },
+          {
+            name: "Fossil",
+            statement: "Preserved remains/imprint = evidence of past life.",
+          },
         ],
         workedExample: {
           problem: "How does a fossil form?",
-          solution: "**Organism dies -> buried in sediment -> minerals replace/reinforce -> preserved in rock over time.**",
+          solution:
+            "**Organism dies -> buried in sediment -> minerals replace/reinforce -> preserved in rock over time.**",
         },
       },
       questions: [
@@ -47,47 +51,45 @@ export const lesson61: Lesson = {
           totalMarks: 1,
           stem: "A 'fossil' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "living thing"
-                    },
-                    {
-                              "id": "b",
-                              "text": "preserved remains of ancient organism"
-                    },
-                    {
-                              "id": "c",
-                              "text": "rock"
-                    },
-                    {
-                              "id": "d",
-                              "text": "plant"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "living thing",
+              },
+              {
+                id: "b",
+                text: "preserved remains of ancient organism",
+              },
+              {
+                id: "c",
+                text: "rock",
+              },
+              {
+                id: "d",
+                text: "plant",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Preserved remains."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Preserved remains.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "preserved remains of ancient organism",
-          "commonErrors": [
-                    "Confuses with living."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Preserved remains.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Preserved remains.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "preserved remains of ancient organism",
+            commonErrors: ["Confuses with living."],
+          },
         },
         {
           id: "sci5-u6-fossils-q2",
@@ -95,47 +97,45 @@ export const lesson61: Lesson = {
           totalMarks: 1,
           stem: "Fossils form when...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "organism lives"
-                    },
-                    {
-                              "id": "b",
-                              "text": "organism is buried and preserved in sediment"
-                    },
-                    {
-                              "id": "c",
-                              "text": "organism dies"
-                    },
-                    {
-                              "id": "d",
-                              "text": "rock forms"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "organism lives",
+              },
+              {
+                id: "b",
+                text: "organism is buried and preserved in sediment",
+              },
+              {
+                id: "c",
+                text: "organism dies",
+              },
+              {
+                id: "d",
+                text: "rock forms",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Buried + preserved."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Buried + preserved.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "organism is buried and preserved in sediment",
-          "commonErrors": [
-                    "Missing burial."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Buried + preserved.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Buried + preserved.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "organism is buried and preserved in sediment",
+            commonErrors: ["Missing burial."],
+          },
         },
         {
           id: "sci5-u6-fossils-q3",
@@ -143,34 +143,32 @@ export const lesson61: Lesson = {
           totalMarks: 2,
           stem: "Describe how a fossil forms and what information it provides.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Fossils",
-                              "statement": "Formation + info."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Describes formation.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "States information.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**Buried in sediment -> preserved in rock; provides evidence of past life, extinct species, Earth's history.**",
-          "commonErrors": [
-                    "Cannot describe.",
-                    "No information."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Fossils",
+                statement: "Formation + info.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Describes formation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "States information.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**Buried in sediment -> preserved in rock; provides evidence of past life, extinct species, Earth's history.**",
+            commonErrors: ["Cannot describe.", "No information."],
+          },
         },
         {
           id: "sci5-u6-fossils-q4",
@@ -178,47 +176,45 @@ export const lesson61: Lesson = {
           totalMarks: 1,
           stem: "A 'paleontologist' studies...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "rocks"
-                    },
-                    {
-                              "id": "b",
-                              "text": "fossils"
-                    },
-                    {
-                              "id": "c",
-                              "text": "volcanoes"
-                    },
-                    {
-                              "id": "d",
-                              "text": "weather"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "rocks",
+              },
+              {
+                id: "b",
+                text: "fossils",
+              },
+              {
+                id: "c",
+                text: "volcanoes",
+              },
+              {
+                id: "d",
+                text: "weather",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Fossils."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Fossils.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "fossils",
-          "commonErrors": [
-                    "Wrong field."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Fossils.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Fossils.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "fossils",
+            commonErrors: ["Wrong field."],
+          },
         },
         {
           id: "sci5-u6-fossils-q5",
@@ -226,178 +222,176 @@ export const lesson61: Lesson = {
           totalMarks: 2,
           stem: "Explain how fossils provide evidence of Earth's history. Give an example.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Fossils",
-                              "statement": "Evidence + example."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Explains evidence.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Gives example.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**Fossils show what lived before; e.g., dinosaur fossils prove dinosaurs existed millions of years ago.**",
-          "commonErrors": [
-                    "Cannot explain.",
-                    "No example."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Fossils",
+                statement: "Evidence + example.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Explains evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Gives example.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**Fossils show what lived before; e.g., dinosaur fossils prove dinosaurs existed millions of years ago.**",
+            commonErrors: ["Cannot explain.", "No example."],
+          },
         },
         {
           id: "sci5-u6-fossils-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Fossil\" mean?",
+          stem: 'What does the word "Fossil" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Layers of material."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Preserved remains."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Print in rock."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Kept intact."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Layers of material.",
+              },
+              {
+                id: "b",
+                text: "Preserved remains.",
+              },
+              {
+                id: "c",
+                text: "Print in rock.",
+              },
+              {
+                id: "d",
+                text: "Kept intact.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Fossil\" means Preserved remains."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Fossil\" means Preserved remains.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Fossil** = Preserved remains.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Fossil" means Preserved remains.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Fossil" means Preserved remains.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Fossil** = Preserved remains.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u6-fossils-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Sediment\" mean?",
+          stem: 'What does the word "Sediment" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Print in rock."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Kept intact."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Very old."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Layers of material."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Print in rock.",
+              },
+              {
+                id: "b",
+                text: "Kept intact.",
+              },
+              {
+                id: "c",
+                text: "Very old.",
+              },
+              {
+                id: "d",
+                text: "Layers of material.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Sediment\" means Layers of material."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Sediment\" means Layers of material.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Sediment** = Layers of material.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Sediment" means Layers of material.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Sediment" means Layers of material.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Sediment** = Layers of material.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u6-fossils-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Imprint\" mean?",
+          stem: 'What does the word "Imprint" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Kept intact."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Print in rock."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Very old."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Fossil scientist."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Kept intact.",
+              },
+              {
+                id: "b",
+                text: "Print in rock.",
+              },
+              {
+                id: "c",
+                text: "Very old.",
+              },
+              {
+                id: "d",
+                text: "Fossil scientist.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Imprint\" means Print in rock."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Imprint\" means Print in rock.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Imprint** = Print in rock.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Imprint" means Print in rock.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Imprint" means Print in rock.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Imprint** = Print in rock.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "mpk-u5",
   code: "5",
   title: "Shapes and Space",
-  description: "Name and describe 2D shapes, recognize 3D solids, and use position words.",
+  description:
+    "Name and describe 2D shapes, recognize 3D solids, and use position words.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

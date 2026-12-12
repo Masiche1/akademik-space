@@ -38,6 +38,22 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore multi-step word problems and reasoning as part of fractions, measure and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Solving a multi-step problem",
+                  columns: ["Step", "Working", "Stickers left"],
+                  rows: [
+                    ["Start", "Sam has 24 stickers", "24"],
+                    ["Give away 1/3", "24 ÷ 3 = 8 given away", "16"],
+                    ["Buy more", "16 + 5", "21"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption: "Break the problem into steps and record each result.",
+            },
           },
           {
             heading: "How to succeed",
@@ -194,6 +210,59 @@ export const lesson63: Lesson = {
             finalAnswer: "32 cm",
           },
         },
+        {
+          id: "edpm3-u6-l3c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the steps to solve a problem. How many stickers does Sam have at the end?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sam's stickers",
+                columns: ["Step", "Working", "Stickers left"],
+                rows: [
+                  ["Start", "Sam has 24 stickers", "24"],
+                  ["Give away 1/3", "24 ÷ 3 = 8 given away", "16"],
+                  ["Buy more", "16 + 5", "?"],
+                ],
+              },
+            ],
+            caption: "Complete the last step to find the answer.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Stickers", answer: 21 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multi-step problem",
+                statement:
+                  "Use the result of each step as the start of the next.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "After giving away 1/3, Sam has 16 stickers.",
+                working: "24 − 8 = 16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "16 + 5 = 21 stickers.",
+                working: "21",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "21",
+            commonErrors: [
+              "Adding 5 to 24 instead of to the 16 left after giving stickers away.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -206,6 +275,22 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore multi-step word problems and reasoning as part of fractions, measure and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Solving a multi-step problem",
+                  columns: ["Step", "Working", "Stickers left"],
+                  rows: [
+                    ["Start", "Sam has 24 stickers", "24"],
+                    ["Give away 1/3", "24 ÷ 3 = 8 given away", "16"],
+                    ["Buy more", "16 + 5", "21"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption: "Break the problem into steps and record each result.",
+            },
           },
           {
             heading: "How to succeed",
@@ -365,6 +450,57 @@ export const lesson63: Lesson = {
               },
             ],
             finalAnswer: "**(a)** An organised collection of data",
+          },
+        },
+        {
+          id: "edpm3-u6-l3c2q6",
+          difficulty: "challenge",
+          totalMarks: 2,
+          stem: "The table shows the scores in four rounds of a quiz game. What is the total score?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Quiz scores",
+                columns: ["Round", "Score"],
+                rows: [
+                  ["Round 1", "12"],
+                  ["Round 2", "8"],
+                  ["Round 3", "15"],
+                  ["Round 4", "5"],
+                ],
+              },
+            ],
+            caption: "Add all four round scores together.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 40 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multi-step problem",
+                statement: "Total = sum of all the values in the table.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the scores: 12 + 8 + 15 + 5.",
+                working: "12 + 8 = 20; 15 + 5 = 20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "20 + 20 = 40.",
+                working: "40",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "40",
+            commonErrors: ["Adding only three of the four rounds."],
           },
         },
       ],

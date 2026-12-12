@@ -8,6 +8,7 @@ export const unit6: Unit = {
   id: "sci3-u6",
   code: "6",
   title: "Energy and Light/Sound",
-  description: "Light and sound energy, how they travel, shadows and vibrations.",
+  description:
+    "Light and sound energy, how they travel, shadows and vibrations.",
   lessons: [lesson61, lesson62, lesson63, lesson64],
 };

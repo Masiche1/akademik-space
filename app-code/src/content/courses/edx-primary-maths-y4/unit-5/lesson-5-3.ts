@@ -37,6 +37,22 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore rounding, estimating and checking as part of number, factors and multiples. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Rounding to the nearest 10",
+                  columns: ["Number", "Nearest 10"],
+                  rows: [
+                    ["24", "20"],
+                    ["47", "50"],
+                    ["83", "80"],
+                    ["96", "100"],
+                  ],
+                },
+              ],
+              caption: "Look at the ones digit: 5 or more rounds up.",
+            },
           },
           {
             heading: "How to succeed",
@@ -193,6 +209,49 @@ export const lesson53: Lesson = {
             finalAnswer: "32 cm",
           },
         },
+        {
+          id: "edpm4-u5-l3c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows how numbers round to the nearest 10. Following the same rule, what does 68 round to?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rounding to the nearest 10",
+                columns: ["Number", "Nearest 10"],
+                rows: [
+                  ["24", "20"],
+                  ["47", "50"],
+                  ["83", "80"],
+                  ["68", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Rounded", answer: 70 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Rounding",
+                statement: "Ones digit 8 ≥ 5 → round up to 70.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "68 is closer to 70 than to 60.",
+                working: "70",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "70",
+          },
+        },
       ],
     },
     {
@@ -204,6 +263,21 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore rounding, estimating and checking as part of number, factors and multiples. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Estimating sums",
+                  columns: ["Calculation", "Estimate", "Rough answer"],
+                  rows: [
+                    ["298 + 201", "300 + 200", "500"],
+                    ["487 + 312", "500 + 300", "800"],
+                    ["1 240 − 380", "1 200 − 400", "800"],
+                  ],
+                },
+              ],
+              caption: "Round each number first, then calculate mentally.",
+            },
           },
           {
             heading: "How to succeed",
@@ -359,6 +433,47 @@ export const lesson53: Lesson = {
               { reasoning: "Filter = select subset.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** Shows only matching items",
+          },
+        },
+        {
+          id: "edpm4-u5-l3c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Following the estimating method in the table, what is a good estimate for 397 + 208?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Estimating sums",
+                columns: ["Calculation", "Estimate", "Rough answer"],
+                rows: [
+                  ["298 + 201", "300 + 200", "500"],
+                  ["397 + 208", "400 + 200", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Estimate", answer: 600 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Estimating",
+                statement: "Round to friendly numbers: 400 + 200 = 600.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "397 ≈ 400 and 208 ≈ 200.",
+                working: "600",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "600",
           },
         },
       ],

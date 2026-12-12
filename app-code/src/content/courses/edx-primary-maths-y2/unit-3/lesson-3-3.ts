@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { measureFigure } from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "edpm2-u3-lesson-3-3",
@@ -45,6 +46,10 @@ export const lesson33: Lesson = {
           {
             heading: "Comparing lengths",
             body: "Compare lengths by measuring both with the same unit. A pencil at 14 cm is shorter than a crayon at 18 cm. To find 'how much longer', subtract: 18 − 14 = 4 cm longer. Always include the unit in your answer.",
+            figure: measureFigure([14, 18], {
+              labels: ["Pencil", "Crayon"],
+              caption: "Each cube is 1 cm. The crayon is 4 cubes longer.",
+            }),
           },
           {
             heading: "Estimating",
@@ -62,6 +67,10 @@ export const lesson33: Lesson = {
           problem:
             "A ribbon is 25 cm long. A string is 18 cm long. How much longer is the ribbon?",
           solution: "25 − 18 = 7 cm longer.",
+          figure: measureFigure([25, 18], {
+            labels: ["Ribbon", "String"],
+            caption: "Count the extra cubes on the ribbon row: 7 more.",
+          }),
         },
       },
       questions: [
@@ -265,6 +274,88 @@ export const lesson33: Lesson = {
             commonErrors: ["Adding all three ribbons for part (c)."],
           },
         },
+        {
+          id: "edpm2-u3-meas-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows two ribbons measured with same-size cubes. How many cubes longer is Ribbon B than Ribbon A?",
+          figure: measureFigure([6, 9], {
+            labels: ["Ribbon A", "Ribbon B"],
+            caption: "Each cube is the same size.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "3" },
+              { id: "b", text: "9" },
+              { id: "c", text: "15" },
+              { id: "d", text: "6" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing",
+                statement: "Difference = 9 − 6 = 3 cubes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Ribbon B has 9 cubes, Ribbon A has 6: 9 − 6 = 3.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 3",
+            commonErrors: [
+              "Adding 6 + 9 = 15 instead of finding the difference.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u3-meas-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows objects measured in centimetres. How long are the pencil and crayon altogether if laid end to end?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Object", "Length"],
+                rows: [
+                  ["Pencil", "11 cm"],
+                  ["Crayon", "7 cm"],
+                  ["End to end", "$11 + 7$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "Joining lengths end to end means adding.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Total length", answer: 18, tolerance: 0, unit: "cm" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Adding lengths",
+                statement: "End to end = add: 11 + 7 = 18 cm.",
+              },
+            ],
+            steps: [
+              { reasoning: "11 + 7 = 18.", marks: 1, markCode: "M" },
+              { reasoning: "Answer: 18 cm.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "18 cm",
+            commonErrors: ["Subtracting 11 − 7 = 4 — joining means adding."],
+          },
+        },
       ],
     },
     {
@@ -295,6 +386,20 @@ export const lesson33: Lesson = {
           problem:
             "A pictogram shows pets. Key: 1 paw = 3 children. Dogs have 4 paws. How many chose dogs?",
           solution: "4 × 3 = 12 children chose dogs.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite pet (pictogram)",
+                columns: ["Pet", "Paws", "Children"],
+                rows: [
+                  ["Dogs", "🐾🐾🐾🐾", "$4 \\times 3 = 12$"],
+                  ["Cats", "🐾🐾🐾", "$3 \\times 3 = 9$"],
+                ],
+              },
+            ],
+            caption: "Key: 1 paw = 3 children.",
+          },
         },
       },
       questions: [
@@ -478,6 +583,100 @@ export const lesson33: Lesson = {
             ],
             finalAnswer: "7, 10, 5, 4; Spring most, Autumn least; 26",
             commonErrors: ["Miscounting the groups of five in the tallies."],
+          },
+        },
+        {
+          id: "edpm2-u3-data-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The tally chart shows favourite sports. How many children chose football?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite sport",
+                columns: ["Sport", "Tally", "Total"],
+                rows: [
+                  ["Football", "||||| |||", "?"],
+                  ["Netball", "||||| ||", "7"],
+                  ["Swimming", "||||", "4"],
+                ],
+              },
+            ],
+            caption: "Count the tally marks in groups of 5.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "7" },
+              { id: "b", text: "8" },
+              { id: "c", text: "5" },
+              { id: "d", text: "3" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Tally counting",
+                statement: "||||| ||| = 5 + 3 = 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "One group of 5 plus 3 more = 8.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 8",
+            commonErrors: [
+              "Counting only the single marks (3) and forgetting the group of 5.",
+            ],
+          },
+        },
+        {
+          id: "edpm2-u3-data-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The pictogram shows how children travel to school. Key: 1 bus symbol = 2 children. How many children come by car?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "How children travel",
+                columns: ["Way", "Symbols", "Children"],
+                rows: [
+                  ["Walk", "🚶🚶🚶", "$3 \\times 2 = 6$"],
+                  ["Bus", "🚌🚌", "$2 \\times 2 = 4$"],
+                  ["Car", "🚗🚗🚗🚗", "$4 \\times 2 = ?$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "Key: 1 symbol = 2 children. Multiply symbols by 2.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Children by car", answer: 8, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Pictogram",
+                statement: "4 symbols × 2 children = 8.",
+              },
+            ],
+            steps: [
+              { reasoning: "4 × 2 = 8 children.", marks: 1, markCode: "M" },
+              { reasoning: "Answer: 8 children.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "8",
+            commonErrors: [
+              "Answering 4 — counting symbols without using the key.",
+            ],
           },
         },
       ],

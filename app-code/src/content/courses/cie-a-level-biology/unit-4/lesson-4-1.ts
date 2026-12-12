@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  cieAlbPhloemFigure,
+  cieAlbXylemFigure,
+  graphFigure,
+  processFigure,
+  transpirationFigure,
+} from "../figures.ts";
 
 export const lesson411: Lesson = {
   id: "cial-b-u4-lesson-4-1",
@@ -46,14 +54,57 @@ export const lesson411: Lesson = {
         sections: [
           {
             heading: "Xylem structure",
+            figure: cieAlbXylemFigure("Xylem vessel — lignified, hollow tube"),
             body: "Xylem vessels are dead, hollow tubes with lignified walls — no end walls, continuous tubes. Lignin provides support and waterproofing. Water and dissolved minerals move upward.",
           },
           {
             heading: "Cohesion-tension theory",
+            figure: transpirationFigure(
+              "Transpiration pull — water column from root to leaf",
+            ),
             body: "Transpiration pulls water up: evaporation from leaf mesophyll creates tension; water molecules cohere (H-bonds) forming a continuous column; adhesion to xylem walls prevents breaking. Root pressure assists in some plants.",
           },
           {
             heading: "Factors affecting transpiration",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 10],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0.5],
+                    [2, 2.5],
+                    [4, 4.5],
+                    [6, 6.5],
+                    [8, 8],
+                    [10, 8.8],
+                  ],
+                  color: "#1d4ed8",
+                  label: "wind speed vs transpiration rate",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 9],
+                    [2, 8],
+                    [4, 6.5],
+                    [6, 5],
+                    [8, 3.5],
+                    [10, 2.5],
+                  ],
+                  color: "#be123c",
+                  label: "humidity vs transpiration rate",
+                },
+              ],
+              points: [
+                { at: [10, 8.8], label: "rate plateaus", labelOffset: [0, 14] },
+              ],
+              caption:
+                "Transpiration rate rises with wind speed and falls as humidity rises",
+            }),
             body: "Rate increases with: light intensity (stomata open), temperature (faster evaporation), wind (removes humid air), low humidity. Decreases with: darkness, still air, high humidity.",
           },
         ],
@@ -64,6 +115,9 @@ export const lesson411: Lesson = {
           },
         ],
         workedExample: {
+          figure: transpirationFigure(
+            "Wind removes the humid boundary layer → faster evaporation",
+          ),
           problem: "Why does wind increase transpiration rate?",
           solution:
             "Wind removes humid air near leaf surface, increasing water potential gradient → faster evaporation.",
@@ -251,17 +305,29 @@ export const lesson411: Lesson = {
             choices: [
               { id: "a", text: "They are living cells packed with cytoplasm" },
               { id: "b", text: "They are narrow and blocked by sieve plates" },
-              { id: "c", text: "They are dead, hollow tubes with lignified walls and no end walls" },
+              {
+                id: "c",
+                text: "They are dead, hollow tubes with lignified walls and no end walls",
+              },
               { id: "d", text: "They contain chloroplasts for photosynthesis" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Xylem vessel", statement: "Dead, hollow, lignified, continuous tubes." },
+              {
+                kind: "definition",
+                name: "Xylem vessel",
+                statement: "Dead, hollow, lignified, continuous tubes.",
+              },
             ],
             steps: [
-              { reasoning: "Xylem vessels are dead hollow tubes with lignified walls and no end walls.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Xylem vessels are dead hollow tubes with lignified walls and no end walls.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Dead, hollow tubes with lignified walls",
             commonErrors: ["Confusing xylem vessels with living phloem cells."],
@@ -275,14 +341,32 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Root pressure", statement: "Pressure from active ion uptake in roots pushing water up xylem." },
+              {
+                kind: "definition",
+                name: "Root pressure",
+                statement:
+                  "Pressure from active ion uptake in roots pushing water up xylem.",
+              },
             ],
             steps: [
-              { reasoning: "Active transport of ions into root cells lowers water potential.", marks: 1, markCode: "M" },
-              { reasoning: "Water enters by osmosis, creating positive pressure that pushes sap upward.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Active transport of ions into root cells lowers water potential.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Water enters by osmosis, creating positive pressure that pushes sap upward.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Root pressure is osmotic pressure from ion uptake that pushes water up the xylem; it assists but is not the main force.",
-            commonErrors: ["Saying root pressure is the main mechanism for tall trees."],
+            finalAnswer:
+              "Root pressure is osmotic pressure from ion uptake that pushes water up the xylem; it assists but is not the main force.",
+            commonErrors: [
+              "Saying root pressure is the main mechanism for tall trees.",
+            ],
           },
         },
         {
@@ -293,13 +377,29 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cohesion/adhesion", statement: "Cohesion = water-water attraction; adhesion = water-xylem wall attraction." },
+              {
+                kind: "definition",
+                name: "Cohesion/adhesion",
+                statement:
+                  "Cohesion = water-water attraction; adhesion = water-xylem wall attraction.",
+              },
             ],
             steps: [
-              { reasoning: "Cohesion: hydrogen bonds between water molecules hold the column together.", marks: 1, markCode: "M" },
-              { reasoning: "Adhesion: attraction between water and lignified xylem walls prevents the column breaking.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Cohesion: hydrogen bonds between water molecules hold the column together.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Adhesion: attraction between water and lignified xylem walls prevents the column breaking.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Cohesion holds the water column together; adhesion attaches it to xylem walls.",
+            finalAnswer:
+              "Cohesion holds the water column together; adhesion attaches it to xylem walls.",
             commonErrors: ["Reversing cohesion and adhesion."],
           },
         },
@@ -320,10 +420,20 @@ export const lesson411: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Transpiration factors", statement: "Rate falls in high humidity, darkness and still air." },
+              {
+                kind: "definition",
+                name: "Transpiration factors",
+                statement:
+                  "Rate falls in high humidity, darkness and still air.",
+              },
             ],
             steps: [
-              { reasoning: "High humidity reduces the water potential gradient, slowing transpiration.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "High humidity reduces the water potential gradient, slowing transpiration.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** High humidity",
             commonErrors: ["Picking a factor that increases transpiration."],
@@ -337,14 +447,31 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Temperature and transpiration", statement: "Higher temperature increases evaporation rate." },
+              {
+                kind: "definition",
+                name: "Temperature and transpiration",
+                statement: "Higher temperature increases evaporation rate.",
+              },
             ],
             steps: [
-              { reasoning: "Higher temperature increases the kinetic energy of water molecules.", marks: 1, markCode: "M" },
-              { reasoning: "Faster evaporation from mesophyll cells and stomata increases transpiration rate.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Higher temperature increases the kinetic energy of water molecules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Faster evaporation from mesophyll cells and stomata increases transpiration rate.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Higher temperature speeds evaporation, so transpiration rate increases.",
-            commonErrors: ["Saying temperature has no effect on transpiration."],
+            finalAnswer:
+              "Higher temperature speeds evaporation, so transpiration rate increases.",
+            commonErrors: [
+              "Saying temperature has no effect on transpiration.",
+            ],
           },
         },
         {
@@ -364,10 +491,19 @@ export const lesson411: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stomata and transpiration", statement: "Open stomata allow water vapour loss." },
+              {
+                kind: "definition",
+                name: "Stomata and transpiration",
+                statement: "Open stomata allow water vapour loss.",
+              },
             ],
             steps: [
-              { reasoning: "Open stomata in light increase water vapour loss, raising transpiration rate.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Open stomata in light increase water vapour loss, raising transpiration rate.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Transpiration rate increases",
             commonErrors: ["Thinking open stomata reduce water loss."],
@@ -381,15 +517,40 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Wind and transpiration", statement: "Wind removes humid air, steepening the water potential gradient." },
+              {
+                kind: "definition",
+                name: "Wind and transpiration",
+                statement:
+                  "Wind removes humid air, steepening the water potential gradient.",
+              },
             ],
             steps: [
-              { reasoning: "Wind blows away the layer of humid air next to the leaf surface.", marks: 1, markCode: "M" },
-              { reasoning: "This maintains a steep water potential gradient between leaf and air.", marks: 1, markCode: "M" },
-              { reasoning: "Faster evaporation from mesophyll cells follows.", marks: 1, markCode: "M" },
-              { reasoning: "Increased water loss through stomata raises transpiration rate.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Wind blows away the layer of humid air next to the leaf surface.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This maintains a steep water potential gradient between leaf and air.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Faster evaporation from mesophyll cells follows.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Increased water loss through stomata raises transpiration rate.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Wind removes humid air → steeper gradient → faster evaporation → higher transpiration.",
+            finalAnswer:
+              "Wind removes humid air → steeper gradient → faster evaporation → higher transpiration.",
             commonErrors: ["Saying wind 'pushes' water up the plant."],
           },
         },
@@ -410,10 +571,19 @@ export const lesson411: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Lignin", statement: "Strengthens and waterproofs xylem walls." },
+              {
+                kind: "definition",
+                name: "Lignin",
+                statement: "Strengthens and waterproofs xylem walls.",
+              },
             ],
             steps: [
-              { reasoning: "Lignin provides mechanical support and prevents water leaking from xylem.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Lignin provides mechanical support and prevents water leaking from xylem.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Support and waterproofing",
             commonErrors: ["Confusing lignin with chlorophyll."],
@@ -427,15 +597,41 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Water transport forces", statement: "Cohesion-tension (transpiration pull) is the main force; root pressure assists." },
+              {
+                kind: "definition",
+                name: "Water transport forces",
+                statement:
+                  "Cohesion-tension (transpiration pull) is the main force; root pressure assists.",
+              },
             ],
             steps: [
-              { reasoning: "Root pressure exists and can push sap a short distance.", marks: 1, markCode: "M" },
-              { reasoning: "However it is too weak to lift water to the top of tall trees.", marks: 1, markCode: "M" },
-              { reasoning: "Transpiration pull via cohesion-tension is the dominant mechanism.", marks: 1, markCode: "M" },
-              { reasoning: "Claim is therefore largely incorrect — transpiration pull, not root pressure.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Root pressure exists and can push sap a short distance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "However it is too weak to lift water to the top of tall trees.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Transpiration pull via cohesion-tension is the dominant mechanism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Claim is therefore largely incorrect — transpiration pull, not root pressure.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Incorrect — transpiration pull (cohesion-tension) is the main force; root pressure only assists.",
+            finalAnswer:
+              "Incorrect — transpiration pull (cohesion-tension) is the main force; root pressure only assists.",
             commonErrors: ["Agreeing with the claim without evidence."],
           },
         },
@@ -456,10 +652,19 @@ export const lesson411: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Xylem", statement: "Transports water and minerals upward." },
+              {
+                kind: "definition",
+                name: "Xylem",
+                statement: "Transports water and minerals upward.",
+              },
             ],
             steps: [
-              { reasoning: "Xylem carries water and dissolved minerals from roots to leaves.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Xylem carries water and dissolved minerals from roots to leaves.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Xylem",
             commonErrors: ["Confusing with phloem."],
@@ -473,13 +678,36 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Water pathway", statement: "Soil→root hair→root cortex→xylem→leaf mesophyll." },
+              {
+                kind: "definition",
+                name: "Water pathway",
+                statement: "Soil→root hair→root cortex→xylem→leaf mesophyll.",
+              },
             ],
             steps: [
-              { reasoning: "Water enters root hair cells by osmosis.", marks: 1, markCode: "M" },
-              { reasoning: "It passes through root cortex cells to the xylem vessels.", marks: 1, markCode: "M" },
-              { reasoning: "It moves up the xylem by cohesion-tension to the leaf.", marks: 1, markCode: "M" },
-              { reasoning: "It diffuses into mesophyll cells for photosynthesis.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Water enters root hair cells by osmosis.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It passes through root cortex cells to the xylem vessels.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It moves up the xylem by cohesion-tension to the leaf.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It diffuses into mesophyll cells for photosynthesis.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Soil→root hair→root cortex→xylem→leaf mesophyll.",
             commonErrors: ["Stopping at the xylem or skipping the root hairs."],
@@ -492,27 +720,91 @@ export const lesson411: Lesson = {
           stem: "Xylem and transpiration.",
           parts: [
             { label: "a", prompt: "What does xylem transport?", marks: 1 },
-            { label: "b", prompt: "Name two structural features of xylem vessels.", marks: 2 },
-            { label: "c", prompt: "Explain how cohesion and adhesion move water upward.", marks: 3 },
-            { label: "d", prompt: "Describe how wind and humidity affect transpiration rate.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Name two structural features of xylem vessels.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how cohesion and adhesion move water upward.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Describe how wind and humidity affect transpiration rate.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Xylem", statement: "Transport+structure+cohesion-tension+factors." },
+              {
+                kind: "definition",
+                name: "Xylem",
+                statement: "Transport+structure+cohesion-tension+factors.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Water and dissolved minerals.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Any two of dead/hollow/lignified/no end walls.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Two named correctly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Transpiration creates tension at leaf.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Cohesion via H-bonds holds column.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Adhesion to walls prevents break; column pulled up.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Wind removes humid air → faster transpiration.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "High humidity lowers gradient → slower.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Both effects correctly linked to gradient.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Water and dissolved minerals.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Any two of dead/hollow/lignified/no end walls.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Two named correctly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Transpiration creates tension at leaf.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Cohesion via H-bonds holds column.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adhesion to walls prevents break; column pulled up.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Wind removes humid air → faster transpiration.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "High humidity lowers gradient → slower.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Both effects correctly linked to gradient.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) water+minerals (b) lignified/hollow (c) cohesion+adhesion pull (d) wind↑, humidity↓",
+            finalAnswer:
+              "(a) water+minerals (b) lignified/hollow (c) cohesion+adhesion pull (d) wind↑, humidity↓",
           },
         },
       ],
@@ -525,14 +817,60 @@ export const lesson411: Lesson = {
         sections: [
           {
             heading: "Phloem structure",
+            figure: cieAlbPhloemFigure(
+              "Phloem — sieve tubes with companion cells",
+            ),
             body: "Phloem consists of sieve tube elements (living, no nucleus, companion cells) and sieve plates. Transports sucrose, amino acids and other organic compounds bidirectionally.",
           },
           {
             heading: "Translocation mechanism",
+            figure: processFigure(
+              [
+                {
+                  title: "Sucrose loaded at source",
+                  subtitle: "active transport via companion cells",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Water enters by osmosis",
+                  subtitle: "hydrostatic pressure rises",
+                  icon: "droplets",
+                },
+                {
+                  title: "Sap flows to sink",
+                  subtitle: "pressure-flow gradient",
+                  icon: "repeat",
+                },
+                {
+                  title: "Sucrose unloaded",
+                  subtitle: "water leaves → gradient maintained",
+                  icon: "check-circle",
+                },
+              ],
+              { layout: "row", caption: "Pressure-flow mechanism" },
+            ),
             body: "Source (leaf) → sink (root, fruit). Sucrose loaded into phloem by active transport (companion cells). High solute concentration creates osmotic gradient → water enters → hydrostatic pressure pushes sap toward sink.",
           },
           {
             heading: "Source and sink",
+            figure: acctTable(
+              ["Feature", "Source", "Sink"],
+              [
+                ["Sucrose", "Produced / released", "Used or stored"],
+                [
+                  "Examples",
+                  "Photosynthesising leaf, storage organ",
+                  "Root, fruit, seed, growing tissue",
+                ],
+                [
+                  "Phloem loading",
+                  "Active loading into sieve tubes",
+                  "Unloading out of sieve tubes",
+                ],
+                ["Direction", "Exports sucrose", "Imports sucrose"],
+              ],
+              { caption: "Source vs sink in translocation" },
+            ),
             body: "Source: where sucrose is produced (photosynthesis) or released (storage organs). Sink: where sucrose is used or stored (roots, fruits, growing tissues). Direction can change seasonally.",
           },
         ],
@@ -543,6 +881,9 @@ export const lesson411: Lesson = {
           },
         ],
         workedExample: {
+          figure: cieAlbPhloemFigure(
+            "Companion cells power sucrose loading with mitochondria",
+          ),
           problem: "Why do companion cells matter in phloem?",
           solution:
             "They provide energy (mitochondria) and regulate loading of sucrose into sieve tubes via active transport.",
@@ -760,13 +1101,24 @@ export const lesson411: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Companion cells", statement: "Provide ATP and regulate loading in phloem." },
+              {
+                kind: "definition",
+                name: "Companion cells",
+                statement: "Provide ATP and regulate loading in phloem.",
+              },
             ],
             steps: [
-              { reasoning: "Companion cells contain many mitochondria and power active transport.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Companion cells contain many mitochondria and power active transport.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Companion cells",
-            commonErrors: ["Thinking sieve tube elements have nuclei to supply energy."],
+            commonErrors: [
+              "Thinking sieve tube elements have nuclei to supply energy.",
+            ],
           },
         },
         {
@@ -777,11 +1129,26 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sieve plate", statement: "Porous end walls between sieve tube elements allowing sap flow." },
+              {
+                kind: "definition",
+                name: "Sieve plate",
+                statement:
+                  "Porous end walls between sieve tube elements allowing sap flow.",
+              },
             ],
             steps: [
-              { reasoning: "Sieve plates are the perforated end walls of sieve tube elements.", marks: 1, markCode: "M" },
-              { reasoning: "They are found in phloem and allow cytoplasm/sap to pass between elements.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sieve plates are the perforated end walls of sieve tube elements.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They are found in phloem and allow cytoplasm/sap to pass between elements.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Perforated end walls of phloem sieve tube elements.",
             commonErrors: ["Describing xylem pits instead."],
@@ -795,13 +1162,29 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Phloem loading", statement: "Sucrose moved against its gradient using ATP from companion cells." },
+              {
+                kind: "definition",
+                name: "Phloem loading",
+                statement:
+                  "Sucrose moved against its gradient using ATP from companion cells.",
+              },
             ],
             steps: [
-              { reasoning: "Sucrose concentration is higher in phloem than in surrounding cells.", marks: 1, markCode: "M" },
-              { reasoning: "Active transport (using ATP) is required to move it against the gradient.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sucrose concentration is higher in phloem than in surrounding cells.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Active transport (using ATP) is required to move it against the gradient.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Sucrose moves against its concentration gradient, so ATP-dependent active transport is needed.",
+            finalAnswer:
+              "Sucrose moves against its concentration gradient, so ATP-dependent active transport is needed.",
             commonErrors: ["Saying sucrose diffuses passively into phloem."],
           },
         },
@@ -822,10 +1205,19 @@ export const lesson411: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sink", statement: "Tissue that uses or stores sucrose." },
+              {
+                kind: "definition",
+                name: "Sink",
+                statement: "Tissue that uses or stores sucrose.",
+              },
             ],
             steps: [
-              { reasoning: "Sinks consume or store sucrose — developing fruits, roots and growing tissues qualify.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Sinks consume or store sucrose — developing fruits, roots and growing tissues qualify.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** A developing fruit",
             commonErrors: ["Confusing source leaves with sinks."],
@@ -839,13 +1231,29 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Pressure flow", statement: "High pressure at source pushes sap to low pressure at sink." },
+              {
+                kind: "definition",
+                name: "Pressure flow",
+                statement:
+                  "High pressure at source pushes sap to low pressure at sink.",
+              },
             ],
             steps: [
-              { reasoning: "Sucrose loading at source lowers water potential → water enters by osmosis → pressure rises.", marks: 1, markCode: "M" },
-              { reasoning: "Sap flows along the pressure gradient to the sink, where sucrose is unloaded.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sucrose loading at source lowers water potential → water enters by osmosis → pressure rises.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sap flows along the pressure gradient to the sink, where sucrose is unloaded.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Osmotic water entry at source raises hydrostatic pressure, pushing sap to the sink.",
+            finalAnswer:
+              "Osmotic water entry at source raises hydrostatic pressure, pushing sap to the sink.",
             commonErrors: ["Describing it as simple diffusion."],
           },
         },
@@ -857,15 +1265,40 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Source/sink shift", statement: "Sources and sinks change as plant needs change." },
+              {
+                kind: "definition",
+                name: "Source/sink shift",
+                statement: "Sources and sinks change as plant needs change.",
+              },
             ],
             steps: [
-              { reasoning: "In summer, leaves are sources exporting sucrose to roots/fruits.", marks: 1, markCode: "M" },
-              { reasoning: "In winter, stored sucrose in roots/stems becomes the source.", marks: 1, markCode: "M" },
-              { reasoning: "Growing shoots or developing fruits act as sinks depending on season.", marks: 1, markCode: "M" },
-              { reasoning: "Flow direction follows wherever sources and sinks are located.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "In summer, leaves are sources exporting sucrose to roots/fruits.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "In winter, stored sucrose in roots/stems becomes the source.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Growing shoots or developing fruits act as sinks depending on season.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Flow direction follows wherever sources and sinks are located.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Sources and sinks change seasonally, so translocation direction reverses accordingly.",
+            finalAnswer:
+              "Sources and sinks change seasonally, so translocation direction reverses accordingly.",
             commonErrors: ["Saying phloem transport is always leaf-to-root."],
           },
         },
@@ -886,10 +1319,20 @@ export const lesson411: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Translocation", statement: "Sucrose and amino acids are the main translocated solutes." },
+              {
+                kind: "definition",
+                name: "Translocation",
+                statement:
+                  "Sucrose and amino acids are the main translocated solutes.",
+              },
             ],
             steps: [
-              { reasoning: "Sucrose is the principal sugar transported in phloem sap.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Sucrose is the principal sugar transported in phloem sap.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Sucrose",
             commonErrors: ["Saying glucose is the main transported sugar."],
@@ -903,16 +1346,44 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Xylem vs phloem", statement: "Xylem: water/minerals, unidirectional, dead vessels, transpiration pull. Phloem: sucrose/amino acids, source→sink, living sieve tubes, pressure flow." },
+              {
+                kind: "comparison",
+                name: "Xylem vs phloem",
+                statement:
+                  "Xylem: water/minerals, unidirectional, dead vessels, transpiration pull. Phloem: sucrose/amino acids, source→sink, living sieve tubes, pressure flow.",
+              },
             ],
             steps: [
-              { reasoning: "Xylem transports water and minerals; phloem transports sucrose and amino acids.", marks: 1, markCode: "M" },
-              { reasoning: "Xylem vessels are dead; phloem sieve tubes are living with companion cells.", marks: 1, markCode: "M" },
-              { reasoning: "Xylem moves upward only; phloem moves source→sink and can reverse.", marks: 1, markCode: "M" },
-              { reasoning: "Xylem driven by transpiration pull; phloem by hydrostatic pressure gradient.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Xylem transports water and minerals; phloem transports sucrose and amino acids.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Xylem vessels are dead; phloem sieve tubes are living with companion cells.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Xylem moves upward only; phloem moves source→sink and can reverse.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Xylem driven by transpiration pull; phloem by hydrostatic pressure gradient.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Xylem = water up via transpiration pull; phloem = sugars source→sink via pressure flow.",
-            commonErrors: ["Only comparing what they carry, not mechanism or structure."],
+            finalAnswer:
+              "Xylem = water up via transpiration pull; phloem = sugars source→sink via pressure flow.",
+            commonErrors: [
+              "Only comparing what they carry, not mechanism or structure.",
+            ],
           },
         },
         {
@@ -923,7 +1394,10 @@ export const lesson411: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "They have no nucleus but are living and associated with companion cells" },
+              {
+                id: "a",
+                text: "They have no nucleus but are living and associated with companion cells",
+              },
               { id: "b", text: "They are dead at maturity with no cytoplasm" },
               { id: "c", text: "They have thick lignified walls" },
               { id: "d", text: "They form continuous tubes with no end walls" },
@@ -932,10 +1406,19 @@ export const lesson411: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sieve tube elements", statement: "Living but enucleate; rely on companion cells." },
+              {
+                kind: "definition",
+                name: "Sieve tube elements",
+                statement: "Living but enucleate; rely on companion cells.",
+              },
             ],
             steps: [
-              { reasoning: "Sieve tubes are living cells that lack nuclei and depend on companion cells.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Sieve tubes are living cells that lack nuclei and depend on companion cells.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Living, no nucleus, with companion cells",
             commonErrors: ["Calling them dead like xylem vessels."],
@@ -949,15 +1432,41 @@ export const lesson411: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Sink unloading", statement: "Sucrose removed at sink lowers osmotic pressure, drawing water out and maintaining the gradient." },
+              {
+                kind: "definition",
+                name: "Sink unloading",
+                statement:
+                  "Sucrose removed at sink lowers osmotic pressure, drawing water out and maintaining the gradient.",
+              },
             ],
             steps: [
-              { reasoning: "Sucrose is removed from phloem into sink cells by diffusion or active transport.", marks: 1, markCode: "M" },
-              { reasoning: "Lower solute concentration lowers osmotic pressure at the sink.", marks: 1, markCode: "M" },
-              { reasoning: "Water leaves the phloem by osmosis into surrounding cells.", marks: 1, markCode: "M" },
-              { reasoning: "This maintains the pressure difference that keeps sap flowing source→sink.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sucrose is removed from phloem into sink cells by diffusion or active transport.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Lower solute concentration lowers osmotic pressure at the sink.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Water leaves the phloem by osmosis into surrounding cells.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This maintains the pressure difference that keeps sap flowing source→sink.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Unloading lowers sink osmotic pressure → water leaves → pressure gradient sustained.",
+            finalAnswer:
+              "Unloading lowers sink osmotic pressure → water leaves → pressure gradient sustained.",
             commonErrors: ["Saying unloading stops the flow."],
           },
         },
@@ -967,24 +1476,69 @@ export const lesson411: Lesson = {
           totalMarks: 6,
           stem: "Phloem transport.",
           parts: [
-            { label: "a", prompt: "What substances does phloem transport?", marks: 1 },
+            {
+              label: "a",
+              prompt: "What substances does phloem transport?",
+              marks: 1,
+            },
             { label: "b", prompt: "Define 'source' and 'sink'.", marks: 2 },
-            { label: "c", prompt: "Explain how loading creates a pressure gradient.", marks: 3 },
+            {
+              label: "c",
+              prompt: "Explain how loading creates a pressure gradient.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Phloem", statement: "Substances+source/sink+pressure gradient." },
+              {
+                kind: "definition",
+                name: "Phloem",
+                statement: "Substances+source/sink+pressure gradient.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Sucrose, amino acids and other organic compounds.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Source produces/exports sucrose.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Sink uses or stores sucrose.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Sucrose loaded by active transport using companion-cell ATP.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "High solute → water enters by osmosis → hydrostatic pressure rises.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Pressure gradient pushes sap toward the sink.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Sucrose, amino acids and other organic compounds.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Source produces/exports sucrose.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Sink uses or stores sucrose.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Sucrose loaded by active transport using companion-cell ATP.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "High solute → water enters by osmosis → hydrostatic pressure rises.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Pressure gradient pushes sap toward the sink.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) sucrose/amino acids (b) source/sink (c) loading→osmotic pressure→flow",
+            finalAnswer:
+              "(a) sucrose/amino acids (b) source/sink (c) loading→osmotic pressure→flow",
           },
         },
         {
@@ -993,28 +1547,159 @@ export const lesson411: Lesson = {
           totalMarks: 9,
           stem: "Translocation.",
           parts: [
-            { label: "a", prompt: "Name the main cell types in phloem.", marks: 2 },
-            { label: "b", prompt: "Give one example of a source and one of a sink.", marks: 2 },
-            { label: "c", prompt: "Explain the pressure-flow mechanism of translocation.", marks: 3 },
-            { label: "d", prompt: "Why can translocation occur in both directions?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name the main cell types in phloem.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give one example of a source and one of a sink.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain the pressure-flow mechanism of translocation.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Why can translocation occur in both directions?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Translocation", statement: "Cells+source/sink+pressure flow+bidirectionality." },
+              {
+                kind: "definition",
+                name: "Translocation",
+                statement: "Cells+source/sink+pressure flow+bidirectionality.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Sieve tube elements named.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Companion cells named.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Source e.g. photosynthesising leaf.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Sink e.g. root/fruit/seed.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Active loading of sucrose at source.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Osmotic water entry → hydrostatic pressure gradient.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Sap flows to sink where sucrose unloaded.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Any region can become source or sink.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Direction follows the source-sink gradient.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Sieve tube elements named.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Companion cells named.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Source e.g. photosynthesising leaf.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Sink e.g. root/fruit/seed.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Active loading of sucrose at source.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Osmotic water entry → hydrostatic pressure gradient.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Sap flows to sink where sucrose unloaded.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Any region can become source or sink.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Direction follows the source-sink gradient.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) sieve tubes+companion (b) leaf/root (c) pressure flow (d) source-sink changes",
+            finalAnswer:
+              "(a) sieve tubes+companion (b) leaf/root (c) pressure flow (d) source-sink changes",
+          },
+        },
+        {
+          id: "ciealb-u4-phloem-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows the relative sucrose concentration along a phloem pathway from a photosynthesising leaf to a developing fruit. Explain, with reference to the data, how the pressure-flow mechanism produces sap movement in the direction shown.",
+          figure: acctTable(
+            ["Region", "Sucrose concentration (arb. units)", "Role"],
+            [
+              [
+                "Leaf mesophyll (source)",
+                "8",
+                "Sucrose produced by photosynthesis",
+              ],
+              ["Phloem at source", "6", "Active loading raises concentration"],
+              ["Stem phloem", "4", "Sap flows toward lower concentration"],
+              ["Phloem at sink", "2", "Sucrose unloaded into fruit cells"],
+              ["Fruit cells (sink)", "1", "Sucrose respired / stored"],
+            ],
+            { caption: "Sucrose concentration falls from source to sink" },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Pressure flow",
+                statement:
+                  "Sucrose concentration is highest at the source and lowest at the sink; loading/unloading maintains the gradient.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Sucrose is actively loaded into phloem at the source, raising its concentration there (8 → 6 along the pathway).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "High solute concentration at the source draws water in by osmosis, raising hydrostatic pressure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sap flows down the pressure/concentration gradient toward the sink where sucrose falls to 2 and is unloaded.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Unloading at the sink lowers osmotic pressure so water leaves, sustaining the gradient — consistent with the data showing concentration decreasing toward the fruit.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Source loading → osmotic water entry → high pressure pushes sap toward the low-concentration sink; unloading maintains the gradient shown in the data.",
+            commonErrors: [
+              "Saying sucrose diffuses directly down its own gradient rather than being carried by bulk flow of sap.",
+              "Ignoring the water potential / hydrostatic pressure component.",
+            ],
           },
         },
       ],

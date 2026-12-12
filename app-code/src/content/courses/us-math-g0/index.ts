@@ -14,7 +14,8 @@ export const usMathG0: Course = {
   shortTitle: "Math K",
   grade: "Kindergarten",
   framework: "Common Core State Standards for Mathematics",
-  description: "Count to 100, compare numbers, add and subtract within 10 and 20, decompose teen numbers, and explore measurement, data and shapes.",
+  description:
+    "Count to 100, compare numbers, add and subtract within 10 and 20, decompose teen numbers, and explore measurement, data and shapes.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "math", grade: 0 },
 };

@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Shape, Measure, Time, Money and Data",
   description:
     "2D and 3D shape properties including angles, symmetry and patterns, measuring length, mass and capacity, perimeter, telling time, money and interpreting charts.",
-  lessons: [lesson31, lesson32, lesson33, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson31,
+    lesson32,
+    lesson33,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

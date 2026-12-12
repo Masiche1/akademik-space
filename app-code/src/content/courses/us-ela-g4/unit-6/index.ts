@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "ela4-u6",
   code: "6",
   title: "Writing Narrative",
-  description: "Orient readers, establish situations, use dialogue and pacing, provide conclusions.",
+  description:
+    "Orient readers, establish situations, use dialogue and pacing, provide conclusions.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

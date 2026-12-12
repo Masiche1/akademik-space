@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson254: Lesson = {
   id: "cieibs-u1-lesson-1-4",
@@ -37,10 +38,44 @@ export const lesson254: Lesson = {
           {
             heading: "Growth methods",
             body: "Internal: organic growth through reinvested profits, new products, markets. External: merger (combine equals), takeover (acquire control), franchise (license business model).",
+            figure: compareTables(
+              {
+                title: "Internal growth — grow from within",
+                columns: ["Method", "How it works"],
+                rows: [
+                  ["Reinvested profits", "Keep earnings, expand capacity"],
+                  ["New products", "Develop and launch more goods"],
+                  ["New markets", "Sell into more regions"],
+                ],
+              },
+              {
+                title: "External growth — grow by combining",
+                columns: ["Method", "How it works"],
+                rows: [
+                  ["Merger", "Two firms combine as equals"],
+                  ["Takeover", "One firm buys control of another"],
+                  ["Franchise", "License the business model"],
+                ],
+              },
+              {
+                caption:
+                  "Organic vs inorganic — own resources vs combining with others.",
+              },
+            ),
           },
           {
             heading: "Measuring size",
             body: "Turnover (revenue), number of employees, market share, profit. Economies of scale: bulk buying discounts, spreading fixed costs, specialisation — larger businesses can be more efficient.",
+            figure: acctTable(
+              ["Size measure", "What it shows"],
+              [
+                ["Turnover", "Total revenue — scale of trading"],
+                ["Employees", "Workforce size"],
+                ["Market share", "Slice of the market dominated"],
+                ["Profit", "Bottom-line performance"],
+              ],
+              { caption: "No single measure — use several together." },
+            ),
           },
         ],
         keyFormulas: [
@@ -56,6 +91,15 @@ export const lesson254: Lesson = {
             "A small bakery opens a second location using profits. What type of growth?",
           solution:
             "Internal growth — expanding using own resources without merging with another business.",
+          figure: acctTable(
+            ["Growth type", "This example?", "Why"],
+            [
+              ["Internal", "Yes", "Used own profits to open branch"],
+              ["External — merger", "No", "No other business combined"],
+              ["External — takeover", "No", "No acquisition made"],
+            ],
+            { strongRows: [0] },
+          ),
         },
       },
       questions: [
@@ -693,6 +737,79 @@ export const lesson254: Lesson = {
               },
             ],
             finalAnswer: "Growth methods, size measurement and evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u1-gr-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A successful local bakery wants to expand. Option 1: open two more shops in neighbouring towns using its own savings. Option 2: take over a rival chain with 10 shops, funded by a bank loan. Using the figure, classify each growth method and recommend one for a cautious owner.",
+          response: { type: "open" },
+          figure: compareTables(
+            {
+              title: "Option 1 — internal growth",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["Method", "Open new shops organically"],
+                ["Control", "Full — own funds, own pace"],
+                ["Risk", "Lower — gradual expansion"],
+              ],
+            },
+            {
+              title: "Option 2 — external growth",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["Method", "Takeover of rival chain"],
+                ["Control", "Shared/lost — bigger firm"],
+                ["Risk", "Higher — debt + integration"],
+              ],
+            },
+            { caption: "Grow from within or buy growth." },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Internal growth",
+                statement: "Expanding existing operations with own resources.",
+              },
+              {
+                kind: "definition",
+                name: "External growth",
+                statement: "Mergers, takeovers, joint ventures.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Option 1 is internal growth — own savings, own shops, controlled pace.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Option 2 is external growth — a takeover adds 10 shops instantly but brings debt and integration risk.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "For a cautious owner, internal growth suits: lower risk, no loss of control, manageable debt.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The trade-off: internal growth is slower — the takeover reaches scale faster but risks over-leverage and culture clash.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Option 1 = internal, Option 2 = external; recommend internal for a cautious owner.",
+            commonErrors: [
+              "Calling a takeover 'internal' because the bakery stays the same brand.",
+            ],
           },
         },
       ],

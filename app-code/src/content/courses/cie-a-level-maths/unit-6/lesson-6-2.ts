@@ -43,6 +43,18 @@ export const lesson612: Lesson = {
           {
             heading: "Expectation",
             body: "$E(X) = \\sum xP(X=x)$ — the mean. $E(aX+b) = aE(X)+b$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Probability distribution of $X$",
+                  columns: ["$x$", "0", "1", "2"],
+                  rows: [["$P(X=x)$", "0.2", "0.5", "0.3"]],
+                },
+              ],
+              caption:
+                "Check $\\sum P(X=x)=0.2+0.5+0.3=1$, then weight each $x$ by its probability.",
+            },
           },
           {
             heading: "Variance",
@@ -57,6 +69,23 @@ export const lesson612: Lesson = {
           problem: "X: P(0)=0.2, P(1)=0.5, P(2)=0.3. Find E(X) and Var(X).",
           solution:
             "$E(X)=0(0.2)+1(0.5)+2(0.3)=1.1$. $E(X^2)=0+0.5+1.2=1.7$. Var $=1.7-1.21=0.49$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Distribution of $X$",
+                columns: ["$x$", "$P(X=x)$", "$xP(X=x)$", "$x^2P(X=x)$"],
+                rows: [
+                  ["0", "0.2", "0", "0"],
+                  ["1", "0.5", "0.5", "0.5"],
+                  ["2", "0.3", "0.6", "1.2"],
+                  ["Total", "1", "1.1", "1.7"],
+                ],
+              },
+            ],
+            caption:
+              "$E(X)=1.1$, $E(X^2)=1.7$, so $\\text{Var}(X)=1.7-1.1^2=0.49$.",
+          },
         },
       },
       questions: [
@@ -277,7 +306,8 @@ export const lesson612: Lesson = {
               {
                 kind: "technique",
                 name: "Linear transform",
-                statement: "$E(aX+b)=aE(X)+b$; $\\text{Var}(aX+b)=a^2\\text{Var}(X)$.",
+                statement:
+                  "$E(aX+b)=aE(X)+b$; $\\text{Var}(aX+b)=a^2\\text{Var}(X)$.",
               },
             ],
             steps: [
@@ -387,7 +417,8 @@ export const lesson612: Lesson = {
               {
                 kind: "technique",
                 name: "Distribution",
-                statement: "Probabilities sum to 1; then apply $E(X)=\\sum xP$.",
+                statement:
+                  "Probabilities sum to 1; then apply $E(X)=\\sum xP$.",
               },
             ],
             steps: [
@@ -431,9 +462,7 @@ export const lesson612: Lesson = {
                 statement: "$E(aX+b) = aE(X)+b$.",
               },
             ],
-            steps: [
-              { reasoning: "$2(5)+3 = 13$.", marks: 1, markCode: "M" },
-            ],
+            steps: [{ reasoning: "$2(5)+3 = 13$.", marks: 1, markCode: "M" }],
             finalAnswer: "**(b)** $13$",
             commonErrors: ["Adding 3 to 5 instead of scaling first."],
           },
@@ -457,7 +486,8 @@ export const lesson612: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$E(X) = 0.6 + 0.6 = 1.2$; $E(X^2) = 0.6 + 1.2 = 1.8$.",
+                reasoning:
+                  "$E(X) = 0.6 + 0.6 = 1.2$; $E(X^2) = 0.6 + 1.2 = 1.8$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -483,7 +513,8 @@ export const lesson612: Lesson = {
               {
                 kind: "technique",
                 name: "Linear transform",
-                statement: "$E(aX+b)=aE(X)+b$; $\\text{Var}(aX+b)=a^2\\text{Var}(X)$.",
+                statement:
+                  "$E(aX+b)=aE(X)+b$; $\\text{Var}(aX+b)=a^2\\text{Var}(X)$.",
               },
             ],
             steps: [
@@ -498,8 +529,16 @@ export const lesson612: Lesson = {
                 markCode: "M",
               },
               { reasoning: "$E(Y)$ correct.", marks: 1, markCode: "A" },
-              { reasoning: "Constant 3 does not affect variance.", marks: 1, markCode: "M" },
-              { reasoning: "$\\text{Var}(Y)$ correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Constant 3 does not affect variance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\text{Var}(Y)$ correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$E(Y)=6$, $\\text{Var}(Y)=8$",
             commonErrors: ["Including the +3 in the variance."],
@@ -646,7 +685,12 @@ export const lesson612: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { part: "d", reasoning: "$\\text{Var} = 0.56$.", marks: 1, markCode: "M" },
+              {
+                part: "d",
+                reasoning: "$\\text{Var} = 0.56$.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "A" },
               {
                 part: "e",
@@ -655,7 +699,63 @@ export const lesson612: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(a) ΣxP (b) Var formula (c) 0.8 (d) 0.56 (e) linear rules",
+            finalAnswer:
+              "(a) ΣxP (b) Var formula (c) 0.8 (d) 0.56 (e) linear rules",
+          },
+        },
+        {
+          id: "cial-m-u6-rv-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the probability distribution of a discrete random variable $X$. Find $E(X)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Probability distribution of $X$",
+                columns: ["$x$", "1", "2", "3", "4"],
+                rows: [["$P(X=x)$", "0.1", "0.3", "0.4", "0.2"]],
+              },
+            ],
+            caption: "Use $E(X)=\\sum xP(X=x)$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$E(X)$", answer: 2.7, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Expectation",
+                statement: "$E(X)=\\sum xP(X=x)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Multiply each $x$ by its probability: $1(0.1)+2(0.3)+3(0.4)+4(0.2)$.",
+                working: "0.1+0.6+1.2+0.8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sum the products: $0.1+0.6+1.2+0.8=2.7$.",
+                working: "2.7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct value.",
+                working: "$E(X)=2.7$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$E(X)=2.7$",
+            commonErrors: [
+              "Forgetting to multiply by $x$ — just summing probabilities gives 1.",
+            ],
           },
         },
       ],
@@ -673,6 +773,18 @@ export const lesson612: Lesson = {
           {
             heading: "Binomial formula",
             body: "$P(X=k) = \\binom{n}{k}p^k(1-p)^{n-k}$ for $k=0,1,...,n$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Distribution of $X \\sim B(4, 0.5)$",
+                  columns: ["$k$", "0", "1", "2", "3", "4"],
+                  rows: [["$P(X=k)$", "1/16", "4/16", "6/16", "4/16", "1/16"]],
+                },
+              ],
+              caption:
+                "Each term is $\\binom{4}{k}(0.5)^k(0.5)^{4-k}$; the probabilities sum to $1$.",
+            },
           },
           {
             heading: "Moments",
@@ -947,7 +1059,8 @@ export const lesson612: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$P(X=2) = \\binom{5}{2}(0.5)^2(0.5)^3 = 10 \\times 0.03125$.",
+                reasoning:
+                  "$P(X=2) = \\binom{5}{2}(0.5)^2(0.5)^3 = 10 \\times 0.03125$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1032,7 +1145,9 @@ export const lesson612: Lesson = {
               { reasoning: "$\\approx 0.234$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$\\frac{15}{64} \\approx 0.234$",
-            commonErrors: ["Using $\\binom{6}{2}$ incorrectly — same value but wrong reasoning."],
+            commonErrors: [
+              "Using $\\binom{6}{2}$ incorrectly — same value but wrong reasoning.",
+            ],
           },
         },
         {
@@ -1124,19 +1239,23 @@ export const lesson612: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$P(X=10) = \\binom{20}{10}(0.5)^{10}(0.5)^{10} = \\binom{20}{10}(0.5)^{20}$.",
+                reasoning:
+                  "$P(X=10) = \\binom{20}{10}(0.5)^{10}(0.5)^{10} = \\binom{20}{10}(0.5)^{20}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$\\binom{20}{10} = 184756$; $(0.5)^{20} = \\frac{1}{1048576}$.",
+                reasoning:
+                  "$\\binom{20}{10} = 184756$; $(0.5)^{20} = \\frac{1}{1048576}$.",
                 marks: 1,
                 markCode: "M",
               },
               { reasoning: "$\\approx 0.176$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$\\approx 0.176$",
-            commonErrors: ["Using calculator incorrectly for large binomial coefficient."],
+            commonErrors: [
+              "Using calculator incorrectly for large binomial coefficient.",
+            ],
           },
         },
         {
@@ -1150,7 +1269,8 @@ export const lesson612: Lesson = {
               {
                 kind: "technique",
                 name: "Binomial",
-                statement: "$X \\sim B(3, \\frac{1}{6})$; $P(X=1)=\\binom{3}{1}p(1-p)^2$.",
+                statement:
+                  "$X \\sim B(3, \\frac{1}{6})$; $P(X=1)=\\binom{3}{1}p(1-p)^2$.",
               },
             ],
             steps: [
@@ -1165,7 +1285,8 @@ export const lesson612: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$P = 3 \\times \\frac{1}{6} \\times (\\frac{5}{6})^2 = 3 \\times \\frac{1}{6} \\times \\frac{25}{36}$.",
+                reasoning:
+                  "$P = 3 \\times \\frac{1}{6} \\times (\\frac{5}{6})^2 = 3 \\times \\frac{1}{6} \\times \\frac{25}{36}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1247,7 +1368,9 @@ export const lesson612: Lesson = {
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$n=32$, $p=0.25$",
-            commonErrors: ["Solving $np=8$ and $npq=6$ independently without dividing."],
+            commonErrors: [
+              "Solving $np=8$ and $npq=6$ independently without dividing.",
+            ],
           },
         },
         {
@@ -1290,7 +1413,8 @@ export const lesson612: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Fixed n trials, independent, two outcomes, constant p.",
+                reasoning:
+                  "Fixed n trials, independent, two outcomes, constant p.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1307,7 +1431,12 @@ export const lesson612: Lesson = {
                 markCode: "M",
               },
               { part: "c", reasoning: "$E = np$.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Var $= np(1-p)$.", marks: 1, markCode: "A" },
+              {
+                part: "c",
+                reasoning: "Var $= np(1-p)$.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "d",
                 reasoning: "$\\binom{4}{2}(0.5)^2(0.5)^2 = 6 \\times 0.0625$.",
@@ -1334,7 +1463,65 @@ export const lesson612: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "(a) conditions (b) formula (c) np, np(1−p) (d) 0.375 (e) 0.488",
+            finalAnswer:
+              "(a) conditions (b) formula (c) np, np(1−p) (d) 0.375 (e) 0.488",
+          },
+        },
+        {
+          id: "cial-m-u6-bn-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the probability distribution of $X \\sim B(4, 0.5)$. Find $P(X \\geq 3)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Distribution of $X$",
+                columns: ["$k$", "0", "1", "2", "3", "4"],
+                rows: [["$P(X=k)$", "1/16", "4/16", "6/16", "4/16", "1/16"]],
+              },
+            ],
+            caption: "Add the probabilities for $k = 3$ and $k = 4$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$P(X\\geq3)$", answer: 0.3125, tolerance: 0.001 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Binomial addition",
+                statement: "$P(X\\geq3)=P(X=3)+P(X=4)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$P(X\\geq3)=\\frac{4}{16}+\\frac{1}{16}=\\frac{5}{16}$.",
+                working: "5/16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\frac{5}{16}=0.3125$.",
+                working: "0.3125",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct value.",
+                working: "$0.3125$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$P(X\\geq3)=\\frac{5}{16}=0.3125$",
+            commonErrors: [
+              "Including $P(X=2)$ — the condition is $X\\geq3$, not $X>1$.",
+            ],
           },
         },
       ],

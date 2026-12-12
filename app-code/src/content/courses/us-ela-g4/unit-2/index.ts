@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "ela4-u2",
   code: "2",
   title: "Reading Literature: Craft and Structure",
-  description: "Identify point of view, text structure, figurative language and word choice.",
+  description:
+    "Identify point of view, text structure, figurative language and word choice.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

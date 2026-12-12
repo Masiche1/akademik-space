@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "The Human Body: Nutrition, Systems and Reproduction",
   description:
     "Nutrition and digestion, circulation and breathing, nervous system, excretion and reproduction.",
-  lessons: [lesson211, lesson212, lesson213, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson211,
+    lesson212,
+    lesson213,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

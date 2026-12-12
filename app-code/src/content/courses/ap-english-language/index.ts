@@ -9,7 +9,8 @@ export const apEnglishLanguage: Course = {
   shortTitle: "AP Lang",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Rhetorical analysis, argumentative and synthesis writing — the AP English Language exam in exam-style questions with scored practice responses.",
+  description:
+    "Rhetorical analysis, argumentative and synthesis writing — the AP English Language exam in exam-style questions with scored practice responses.",
   units: [unit1, unit2, unit3],
   ap: { exam: "english-language" },
 };

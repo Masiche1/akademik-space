@@ -10,7 +10,8 @@ export const apMusicTheory: Course = {
   shortTitle: "AP Music Theory",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Notation, scales, harmony, analysis, and composition for college-level musicianship.",
+  description:
+    "Notation, scales, harmony, analysis, and composition for college-level musicianship.",
   units: [unit1, unit2, unit3, unit4],
   ap: { exam: "music-theory" },
 };

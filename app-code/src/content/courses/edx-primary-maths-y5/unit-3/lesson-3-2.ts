@@ -33,10 +33,89 @@ export const lesson92: Lesson = {
           {
             heading: "Using a protractor",
             body: "Place the centre on the vertex, align the baseline with one arm. Read the scale — use the inner or outer scale depending on direction. Angles can be acute (<90°), right (90°), obtuse (90–180°), or reflex (>180°).",
+            figure: {
+              kind: "geometry",
+              view: { x: [-2, 13], y: [-7, 7] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "segment", from: [1, 3], to: [5, 3] },
+                { t: "segment", from: [1, 3], to: [2.94, 5.79] },
+                {
+                  t: "angle",
+                  at: [1, 3],
+                  from: [5, 3],
+                  to: [2.94, 5.79],
+                  radius: 0.8,
+                  label: "55°",
+                },
+                { t: "label", at: [3, 2.2], text: "acute", offset: [0, 0] },
+                { t: "segment", from: [7, 3], to: [11, 3] },
+                { t: "segment", from: [7, 3], to: [7, 7] },
+                { t: "rightAngle", at: [7, 3], from: [11, 3], to: [7, 7] },
+                {
+                  t: "angle",
+                  at: [7, 3],
+                  from: [11, 3],
+                  to: [7, 7],
+                  radius: 0.8,
+                  label: "90°",
+                },
+                { t: "label", at: [9, 2.2], text: "right", offset: [0, 0] },
+                { t: "segment", from: [1, -3], to: [5, -3] },
+                { t: "segment", from: [1, -3], to: [-1.19, -0.39] },
+                {
+                  t: "angle",
+                  at: [1, -3],
+                  from: [5, -3],
+                  to: [-1.19, -0.39],
+                  radius: 0.8,
+                  label: "120°",
+                },
+                { t: "label", at: [2.5, -4.2], text: "obtuse", offset: [0, 0] },
+              ],
+              caption:
+                "acute $< 90^\\circ$; right $= 90^\\circ$; obtuse $> 90^\\circ$ and $< 180^\\circ$.",
+            },
           },
           {
             heading: "Angles on a line",
             body: "Angles on a straight line add to 180°. If one angle is 60°, the other is 120°. Angles around a point add to 360°. Vertically opposite angles are equal.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-7, 7], y: [-2, 5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-6, 0],
+                    [6, 0],
+                  ],
+                },
+                { t: "point", at: [0, 0], label: "O", labelOffset: [0, -0.9] },
+                { t: "segment", from: [0, 0], to: [-2, 3.46] },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [-4, 0],
+                  to: [-2, 3.46],
+                  radius: 0.9,
+                  label: "60°",
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [-2, 3.46],
+                  to: [4, 0],
+                  radius: 0.9,
+                  label: "120°",
+                },
+              ],
+              caption:
+                "$60^\\circ + 120^\\circ = 180^\\circ$ — angles on a straight line.",
+            },
           },
         ],
         keyFormulas: [
@@ -53,6 +132,39 @@ export const lesson92: Lesson = {
           problem:
             "Two angles on a straight line: one is 75°. What is the other?",
           solution: "180 − 75 = 105° (obtuse).",
+          figure: {
+            kind: "geometry",
+            view: { x: [-7, 7], y: [-2, 5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-6, 0],
+                  [6, 0],
+                ],
+              },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0, -0.9] },
+              { t: "segment", from: [0, 0], to: [-2.83, 2.83] },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [-4, 0],
+                to: [-2.83, 2.83],
+                radius: 0.9,
+                label: "75°",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [-2.83, 2.83],
+                to: [4, 0],
+                radius: 0.9,
+                label: "?",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -241,6 +353,83 @@ export const lesson92: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm5-u3-an-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows two straight lines crossing. One angle is labelled $48^\\circ$ and an adjacent angle is labelled $x$. What is the value of $x$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-6, 6], y: [-5, 5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-4, -3],
+                  [4, 3],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [-4, 3],
+                  [4, -3],
+                ],
+              },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.8, 0.8] },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4, 3],
+                to: [-4, 3],
+                radius: 0.9,
+                label: "48°",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [-4, 3],
+                to: [-4, -3],
+                radius: 0.9,
+                label: "x",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 132, tolerance: 0, unit: "°" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Supplementary angles",
+                statement:
+                  "Adjacent angles on a straight line sum to $180^\\circ$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$x$ is adjacent to $48^\\circ$ on the same straight line.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$x = 180 - 48 = 132^\\circ$.",
+                working: "180 - 48 = 132",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 132^\\circ$",
+            commonErrors: [
+              "Answering 48° — that's the vertically opposite angle, not the adjacent one.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -252,6 +441,29 @@ export const lesson92: Lesson = {
           {
             heading: "Quadrilateral properties",
             body: "**Square**: 4 equal sides, 4 right angles, 2 pairs parallel. **Rectangle**: opposite sides equal, 4 right angles. **Rhombus**: 4 equal sides, opposite angles equal. **Parallelogram**: opposite sides parallel and equal. **Trapezium**: one pair of parallel sides.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Quadrilateral properties",
+                  columns: [
+                    "Shape",
+                    "Equal sides",
+                    "Right angles",
+                    "Pairs of parallel sides",
+                  ],
+                  rows: [
+                    ["Square", "4", "4", "2"],
+                    ["Rectangle", "2 pairs", "4", "2"],
+                    ["Rhombus", "4", "not usually", "2"],
+                    ["Parallelogram", "2 pairs", "not usually", "2"],
+                    ["Trapezium", "not usually", "not usually", "1"],
+                  ],
+                },
+              ],
+              caption:
+                "A square is a special rectangle; a rhombus is a special parallelogram.",
+            },
           },
           {
             heading: "Comparing shapes",
@@ -269,6 +481,54 @@ export const lesson92: Lesson = {
         workedExample: {
           problem: "Does a rectangle have any parallel sides?",
           solution: "Yes — opposite sides are parallel.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 8], y: [-1.5, 6] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [6, 4],
+                  [0, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "parallels",
+                on: [
+                  [0, 0],
+                  [6, 0],
+                ],
+              },
+              {
+                t: "parallels",
+                on: [
+                  [0, 4],
+                  [6, 4],
+                ],
+              },
+              {
+                t: "parallels",
+                on: [
+                  [0, 0],
+                  [0, 4],
+                ],
+              },
+              {
+                t: "parallels",
+                on: [
+                  [6, 0],
+                  [6, 4],
+                ],
+              },
+              { t: "rightAngle", at: [0, 0], from: [6, 0], to: [0, 4] },
+            ],
+            caption: "Arrow marks show the two pairs of parallel sides.",
+          },
         },
       },
       questions: [
@@ -458,6 +718,60 @@ export const lesson92: Lesson = {
             finalAnswer:
               "2 pairs: square, rectangle, rhombus, parallelogram; 4 right angles: square, rectangle; 4 equal sides: square, rhombus",
             commonErrors: ["Including trapezium in '2 pairs' — it only has 1."],
+          },
+        },
+        {
+          id: "edpm5-u3-sh-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows properties of five quadrilaterals. Which shape has exactly one pair of parallel sides?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Shape properties",
+                columns: ["Shape", "Pairs of parallel sides"],
+                rows: [
+                  ["Square", "2"],
+                  ["Rectangle", "2"],
+                  ["Rhombus", "2"],
+                  ["Parallelogram", "2"],
+                  ["Trapezium", "1"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Parallelogram" },
+              { id: "b", text: "Rectangle" },
+              { id: "c", text: "Trapezium" },
+              { id: "d", text: "Rhombus" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Trapezium",
+                statement:
+                  "A trapezium has exactly one pair of parallel sides.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the 'Pairs of parallel sides' column — only the trapezium row shows 1.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Trapezium",
+            commonErrors: [
+              "Choosing parallelogram — it has two pairs, not one.",
+            ],
           },
         },
       ],

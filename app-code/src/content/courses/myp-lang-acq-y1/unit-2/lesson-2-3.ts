@@ -12,17 +12,32 @@ export const lesson23: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Hobby", definition: "Something you enjoy doing in your free time, like drawing or football." },
-    { term: "Family member", definition: "A person in your family: mother, father, sister, brother, grandmother." },
-    { term: "Free time", definition: "Time when you do not have to work or study." },
+    {
+      term: "Hobby",
+      definition:
+        "Something you enjoy doing in your free time, like drawing or football.",
+    },
+    {
+      term: "Family member",
+      definition:
+        "A person in your family: mother, father, sister, brother, grandmother.",
+    },
+    {
+      term: "Free time",
+      definition: "Time when you do not have to work or study.",
+    },
     { term: "Paragraph", definition: "A group of sentences about one topic." },
-    { term: "Linking word", definition: "A word that joins ideas, such as 'and', 'but' or 'because'." },
+    {
+      term: "Linking word",
+      definition: "A word that joins ideas, such as 'and', 'but' or 'because'.",
+    },
   ],
   concepts: [
     {
       id: "mla1-u2-talking-about-me",
       title: "Talking about yourself, family and school",
-      skill: "Speak simply about personal topics: name, age, family, home and school.",
+      skill:
+        "Speak simply about personal topics: name, age, family, home and school.",
       lesson: {
         sections: [
           {
@@ -39,11 +54,17 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Personal Q&A", statement: "How old are you? / Where do you live? / What is your favourite...?" },
+          {
+            name: "Personal Q&A",
+            statement:
+              "How old are you? / Where do you live? / What is your favourite...?",
+          },
         ],
         workedExample: {
-          problem: "Answer: 'Do you have any pets?' — say yes and give one detail.",
-          solution: "'Yes, I have got a dog. It is called Max and it is very friendly.'",
+          problem:
+            "Answer: 'Do you have any pets?' — say yes and give one detail.",
+          solution:
+            "'Yes, I have got a dog. It is called Max and it is very friendly.'",
         },
       },
       questions: [
@@ -64,10 +85,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Age expressions", statement: "Age is expressed with 'I am ... years old' or 'I am ...'." },
+              {
+                kind: "convention",
+                name: "Age expressions",
+                statement:
+                  "Age is expressed with 'I am ... years old' or 'I am ...'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'I am ten years old' is the correct, natural answer.", working: "I am ten years old.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'I am ten years old' is the correct, natural answer.",
+                working: "I am ten years old.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** I am ten years old.",
             commonErrors: ["Translating 'I have ten years' directly."],
@@ -82,13 +114,31 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Personal description", statement: "Answers use 'have got' for family members plus number/detail." },
+              {
+                kind: "skill",
+                name: "Personal description",
+                statement:
+                  "Answers use 'have got' for family members plus number/detail.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — answers yes or no with correct structure.", working: "Yes, I have got ... / No, I haven't.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct grammar, capitals and full stop.", working: "... .", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — answers yes or no with correct structure.",
+                working: "Yes, I have got ... / No, I haven't.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct grammar, capitals and full stop.",
+                working: "... .",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Yes, I have got one brother.' / 'No, I haven't got any brothers or sisters.'",
+            finalAnswer:
+              "e.g. 'Yes, I have got one brother.' / 'No, I haven't got any brothers or sisters.'",
             commonErrors: ["'I have two sister' — wrong plural form."],
             examinerNote: "Accept true personal answers only.",
           },
@@ -101,16 +151,45 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Extending simple answers", statement: "Linking words 'and'/'because' connect ideas into longer natural answers." },
+              {
+                kind: "skill",
+                name: "Extending simple answers",
+                statement:
+                  "Linking words 'and'/'because' connect ideas into longer natural answers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — two sentences about free-time activities.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — uses 'and' or 'because' to link ideas.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct grammar and word order in both sentences.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct punctuation and spelling.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — two sentences about free-time activities.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — uses 'and' or 'because' to link ideas.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct grammar and word order in both sentences.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct punctuation and spelling.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'In my free time I like reading and drawing. I like football because it is fun.'",
-            commonErrors: ["Two unrelated sentences with no linker.", "'I like football because fun it is' — wrong order after because."],
+            finalAnswer:
+              "e.g. 'In my free time I like reading and drawing. I like football because it is fun.'",
+            commonErrors: [
+              "Two unrelated sentences with no linker.",
+              "'I like football because fun it is' — wrong order after because.",
+            ],
             examinerNote: "Linker must actually join ideas, not just appear.",
           },
         },
@@ -120,27 +199,98 @@ export const lesson23: Lesson = {
           totalMarks: 8,
           stem: "Prepare a short spoken introduction about yourself for a video to an English class in another country.",
           parts: [
-            { label: "a", prompt: "Write 4-5 sentences covering: name, age, where you live, family and one hobby.", marks: 4 },
-            { label: "b", prompt: "Include at least one 'because' or 'and' sentence.", marks: 2 },
-            { label: "c", prompt: "Check your sentences for correct word order and punctuation, then fix any errors you find.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write 4-5 sentences covering: name, age, where you live, family and one hobby.",
+              marks: 4,
+            },
+            {
+              label: "b",
+              prompt: "Include at least one 'because' or 'and' sentence.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check your sentences for correct word order and punctuation, then fix any errors you find.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Self-presentation", statement: "A personal introduction combines fixed phrases, details and linkers with accurate grammar." },
+              {
+                kind: "skill",
+                name: "Self-presentation",
+                statement:
+                  "A personal introduction combines fixed phrases, details and linkers with accurate grammar.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — all five topics covered in simple English.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct 'I am/I have got/I live' structures.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — accurate vocabulary for family, home and hobbies.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion C: Speaking — content is true to the student's own life.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — at least one 'because' or 'and' sentence used correctly.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — the linking sentence is grammatically correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check identifies and fixes at least one real error (or states sentences are accurate).", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final version has correct capitals and full stops throughout.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — all five topics covered in simple English.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct 'I am/I have got/I live' structures.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — accurate vocabulary for family, home and hobbies.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — content is true to the student's own life.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — at least one 'because' or 'and' sentence used correctly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — the linking sentence is grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check identifies and fixes at least one real error (or states sentences are accurate).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final version has correct capitals and full stops throughout.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "4-5 correct sentences covering all topics, with a linker and accurate punctuation.",
-            commonErrors: ["Covering only name and age.", "Leaving word-order errors in the final version."],
+            finalAnswer:
+              "4-5 correct sentences covering all topics, with a linker and accurate punctuation.",
+            commonErrors: [
+              "Covering only name and age.",
+              "Leaving word-order errors in the final version.",
+            ],
             examinerNote: "Must sound natural when spoken aloud.",
           },
         },
@@ -161,10 +311,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Personal Q&A", statement: "'Where do you live?' — 'I live in + place'." },
+              {
+                kind: "convention",
+                name: "Personal Q&A",
+                statement: "'Where do you live?' — 'I live in + place'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'I live in Madrid' is the correct answer pattern.", working: "I live in Madrid.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'I live in Madrid' is the correct answer pattern.",
+                working: "I live in Madrid.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** I live in Madrid.",
             commonErrors: ["Translating 'I am from' into 'I live' questions."],
@@ -188,13 +348,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Have got for possession", statement: "'Do you have...?' — 'Yes, I have got...' answers possession." },
+              {
+                kind: "convention",
+                name: "Have got for possession",
+                statement:
+                  "'Do you have...?' — 'Yes, I have got...' answers possession.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Yes, I have got a dog' answers the yes/no question correctly.", working: "Yes, I have got a dog.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Yes, I have got a dog' answers the yes/no question correctly.",
+                working: "Yes, I have got a dog.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** Yes, I have got a dog.",
-            commonErrors: ["Answering with a statement that does not match the question."],
+            commonErrors: [
+              "Answering with a statement that does not match the question.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -211,16 +384,24 @@ export const lesson23: Lesson = {
           stem: "Read the exchange and write the number: how old is B?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) B's age", answer: 10 },
-            ],
+            parts: [{ label: "(a) B's age", answer: 10 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in exchanges", statement: "Age is the key number in personal Q&A." },
+              {
+                kind: "skill",
+                name: "Numbers in exchanges",
+                statement: "Age is the key number in personal Q&A.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'I am ten years old.'", working: "10", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'I am ten years old.'",
+                working: "10",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 10",
             commonErrors: ["Writing 'ten' as a word — a digit is expected."],
@@ -235,11 +416,26 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Favourite pattern", statement: "'My favourite subject is...' or 'I like...' answers preference questions." },
+              {
+                kind: "convention",
+                name: "Favourite pattern",
+                statement:
+                  "'My favourite subject is...' or 'I like...' answers preference questions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — a correct answer pattern such as 'My favourite subject is science.'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — capital letter and full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — a correct answer pattern such as 'My favourite subject is science.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — capital letter and full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'My favourite subject is science.'",
             commonErrors: ["'I favourite subject science' — missing 'is'."],
@@ -263,13 +459,25 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "have got + plural", statement: "'I have got' + plural noun: 'two sisters'." },
+              {
+                kind: "convention",
+                name: "have got + plural",
+                statement: "'I have got' + plural noun: 'two sisters'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I have got two sisters' has correct verb form and plural.", working: "I have got two sisters.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I have got two sisters' has correct verb form and plural.",
+                working: "I have got two sisters.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** I have got two sisters.",
-            commonErrors: ["'sister' should be 'sisters' for two; 'has' is for he/she/it."],
+            commonErrors: [
+              "'sister' should be 'sisters' for two; 'has' is for he/she/it.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -290,10 +498,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Because", statement: "'Because' introduces a reason: 'I like science because it is interesting.'" },
+              {
+                kind: "definition",
+                name: "Because",
+                statement:
+                  "'Because' introduces a reason: 'I like science because it is interesting.'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'because' signals a reason.", working: "gives a reason", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'because' signals a reason.",
+                working: "gives a reason",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** It gives a reason",
             commonErrors: ["Confusing 'because' with 'and'."],
@@ -320,11 +539,28 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in exchanges", statement: "Quantities in personal Q&A answer how-many questions." },
+              {
+                kind: "skill",
+                name: "Numbers in exchanges",
+                statement:
+                  "Quantities in personal Q&A answer how-many questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'I have got one brother.'", working: "1", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'two dogs'.", working: "2", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'I have got one brother.'",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'two dogs'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 1 (b) 2",
             commonErrors: ["Swapping brothers and dogs."],
@@ -339,14 +575,35 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Extending answers", statement: "Linkers 'and'/'because' join ideas into natural longer answers." },
+              {
+                kind: "skill",
+                name: "Extending answers",
+                statement:
+                  "Linkers 'and'/'because' join ideas into natural longer answers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — two sentences about free-time activities.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — 'and' or 'because' correctly links ideas.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct grammar, punctuation and spelling.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — two sentences about free-time activities.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'and' or 'because' correctly links ideas.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct grammar, punctuation and spelling.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I like reading and drawing. I like football because it is fun.'",
+            finalAnswer:
+              "e.g. 'I like reading and drawing. I like football because it is fun.'",
             commonErrors: ["No linker — two unrelated sentences."],
             examinerNote: "Linker must genuinely connect the ideas.",
           },
@@ -368,13 +625,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Linking words", statement: "'And' joins two similar ideas: 'football and swimming'." },
+              {
+                kind: "convention",
+                name: "Linking words",
+                statement:
+                  "'And' joins two similar ideas: 'football and swimming'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I like football and swimming' is grammatically correct.", working: "I like football and swimming.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I like football and swimming' is grammatically correct.",
+                working: "I like football and swimming.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** I like football and swimming.",
-            commonErrors: ["Choosing a sentence where 'because' has no reason."],
+            commonErrors: [
+              "Choosing a sentence where 'because' has no reason.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -401,10 +671,20 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Following exchanges", statement: "The answer 'I have got one sister' gives the family detail." },
+              {
+                kind: "skill",
+                name: "Following exchanges",
+                statement:
+                  "The answer 'I have got one sister' gives the family detail.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'I have got one sister.'", working: "one sister", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'I have got one sister.'",
+                working: "one sister",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** One sister",
             commonErrors: ["Choosing 'no siblings' — B says 'Yes'."],
@@ -417,22 +697,64 @@ export const lesson23: Lesson = {
           totalMarks: 4,
           stem: "Prepare spoken answers about yourself for a new friend.",
           parts: [
-            { label: "a", prompt: "Answer three questions: your age, where you live and one hobby.", marks: 2 },
-            { label: "b", prompt: "Add one 'because' sentence giving a reason for a like.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Answer three questions: your age, where you live and one hobby.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Add one 'because' sentence giving a reason for a like.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Personal description", statement: "Personal answers use correct patterns: 'I am...', 'I live in...', 'I like...' + linkers." },
+              {
+                kind: "skill",
+                name: "Personal description",
+                statement:
+                  "Personal answers use correct patterns: 'I am...', 'I live in...', 'I like...' + linkers.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three correct personal answers.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct grammar, word order and punctuation in all three.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — a 'because' sentence giving a real reason.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — the 'because' clause is grammatically correct.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — three correct personal answers.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct grammar, word order and punctuation in all three.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — a 'because' sentence giving a real reason.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — the 'because' clause is grammatically correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Three correct personal answers + one correct 'because' sentence.",
-            commonErrors: ["'Because' with no reason after it.", "Answers that are not about the student."],
+            finalAnswer:
+              "Three correct personal answers + one correct 'because' sentence.",
+            commonErrors: [
+              "'Because' with no reason after it.",
+              "Answers that are not about the student.",
+            ],
             examinerNote: "All answers must be true to the student.",
           },
         },
@@ -457,12 +779,36 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in personal texts", statement: "Quantities and ages in a personal text are key details." },
+              {
+                kind: "skill",
+                name: "Numbers in personal texts",
+                statement:
+                  "Quantities and ages in a personal text are key details.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'four people in my family'.", working: "4", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'My sister is six years old.'", working: "6", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'I am ten years old.'", working: "10", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'four people in my family'.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'My sister is six years old.'",
+                working: "6",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'I am ten years old.'",
+                working: "10",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 4 (b) 6 (c) 10",
             commonErrors: ["Swapping the two ages."],
@@ -474,7 +820,8 @@ export const lesson23: Lesson = {
     {
       id: "mla1-u2-writing-paragraph",
       title: "Writing a short paragraph about yourself",
-      skill: "Organise three or four sentences into a simple paragraph with a topic sentence.",
+      skill:
+        "Organise three or four sentences into a simple paragraph with a topic sentence.",
       lesson: {
         sections: [
           {
@@ -491,11 +838,15 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Paragraph shape", statement: "Topic sentence + detail sentences (+ opinion/feeling)" },
+          {
+            name: "Paragraph shape",
+            statement: "Topic sentence + detail sentences (+ opinion/feeling)",
+          },
         ],
         workedExample: {
           problem: "Write a topic sentence for a paragraph about your school.",
-          solution: "'I go to a big school near my house.' — it names the topic (school) and gives one main fact.",
+          solution:
+            "'I go to a big school near my house.' — it names the topic (school) and gives one main fact.",
         },
       },
       questions: [
@@ -516,13 +867,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Topic sentence", statement: "The first sentence that introduces what the paragraph is about." },
+              {
+                kind: "definition",
+                name: "Topic sentence",
+                statement:
+                  "The first sentence that introduces what the paragraph is about.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — the topic sentence introduces the paragraph's subject.", working: "topic sentence", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — the topic sentence introduces the paragraph's subject.",
+                working: "topic sentence",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** The topic sentence",
-            commonErrors: ["Calling it a 'detail' sentence — details come after."],
+            commonErrors: [
+              "Calling it a 'detail' sentence — details come after.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -534,14 +898,33 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Topic sentence", statement: "It names the topic and states one main fact in a complete sentence." },
+              {
+                kind: "convention",
+                name: "Topic sentence",
+                statement:
+                  "It names the topic and states one main fact in a complete sentence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — sentence names the topic (favourite animal) with a main fact.", working: "My favourite animal is ...", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — complete sentence with capital and full stop.", working: "... .", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence names the topic (favourite animal) with a main fact.",
+                working: "My favourite animal is ...",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — complete sentence with capital and full stop.",
+                working: "... .",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'My favourite animal is the panda.'",
-            commonErrors: ["A fragment like 'Favourite animal panda.' without a verb."],
+            commonErrors: [
+              "A fragment like 'Favourite animal panda.' without a verb.",
+            ],
             examinerNote: "Must be a full sentence, not just a topic phrase.",
           },
         },
@@ -559,17 +942,47 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph organisation", statement: "Topic sentence first, then supporting details, then feeling/opinion." },
+              {
+                kind: "skill",
+                name: "Paragraph organisation",
+                statement:
+                  "Topic sentence first, then supporting details, then feeling/opinion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — topic sentence 'My family is big and happy.' comes first.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — detail sentences follow: two brothers, then parents' jobs.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — opinion 'I like my family very much' comes last.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — the order makes sense: idea -> details -> feeling.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — topic sentence 'My family is big and happy.' comes first.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — detail sentences follow: two brothers, then parents' jobs.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — opinion 'I like my family very much' comes last.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — the order makes sense: idea -> details -> feeling.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "My family is big and happy. I have got two brothers. My father is a teacher and my mother is a nurse. I like my family very much.",
-            commonErrors: ["Putting the opinion sentence first.", "Changing the sentences instead of only reordering."],
-            examinerNote: "Only reordering is needed; sentences should not be altered.",
+            finalAnswer:
+              "My family is big and happy. I have got two brothers. My father is a teacher and my mother is a nurse. I like my family very much.",
+            commonErrors: [
+              "Putting the opinion sentence first.",
+              "Changing the sentences instead of only reordering.",
+            ],
+            examinerNote:
+              "Only reordering is needed; sentences should not be altered.",
           },
         },
         {
@@ -579,26 +992,93 @@ export const lesson23: Lesson = {
           stem: "Write a short paragraph (4-5 sentences) about your best friend or a family member.",
           parts: [
             { label: "a", prompt: "Write a topic sentence.", marks: 1 },
-            { label: "b", prompt: "Write three detail sentences: name, what they are like, and something you do together.", marks: 4 },
-            { label: "c", prompt: "Check capitals, full stops and verb accuracy, then write your final paragraph.", marks: 3 },
+            {
+              label: "b",
+              prompt:
+                "Write three detail sentences: name, what they are like, and something you do together.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check capitals, full stops and verb accuracy, then write your final paragraph.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Paragraph accuracy", statement: "Correct word order, punctuation and verb forms (am/is/are/have got) throughout." },
+              {
+                kind: "convention",
+                name: "Paragraph accuracy",
+                statement:
+                  "Correct word order, punctuation and verb forms (am/is/are/have got) throughout.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — topic sentence names the person/topic.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — three sentences give name, description and shared activity.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — accurate verbs and word order in all three sentences.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — accurate spelling of names and common words.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — each sentence ends with a full stop.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check step completed with corrections noted.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final paragraph is coherent and accurate.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — the paragraph can be understood easily by a reader.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — topic sentence names the person/topic.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — three sentences give name, description and shared activity.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — accurate verbs and word order in all three sentences.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — accurate spelling of names and common words.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — each sentence ends with a full stop.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check step completed with corrections noted.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final paragraph is coherent and accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — the paragraph can be understood easily by a reader.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "A 4-5 sentence paragraph: topic sentence + 3 details + correct punctuation/grammar.",
-            commonErrors: ["Repeating the same detail in different words.", "Missing full stops in the final version."],
+            finalAnswer:
+              "A 4-5 sentence paragraph: topic sentence + 3 details + correct punctuation/grammar.",
+            commonErrors: [
+              "Repeating the same detail in different words.",
+              "Missing full stops in the final version.",
+            ],
             examinerNote: "All four required content elements must appear.",
           },
         },
@@ -619,10 +1099,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Paragraph", statement: "A paragraph is a group of sentences about one topic." },
+              {
+                kind: "definition",
+                name: "Paragraph",
+                statement:
+                  "A paragraph is a group of sentences about one topic.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — a paragraph = sentences + one topic.", working: "group of sentences about one topic", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — a paragraph = sentences + one topic.",
+                working: "group of sentences about one topic",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** A group of sentences about one topic",
             commonErrors: ["Thinking a paragraph is just one sentence."],
@@ -646,13 +1137,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Paragraph shape", statement: "Topic sentence first, then details, then maybe an opinion." },
+              {
+                kind: "convention",
+                name: "Paragraph shape",
+                statement:
+                  "Topic sentence first, then details, then maybe an opinion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — the topic sentence introduces the paragraph.", working: "topic sentence", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — the topic sentence introduces the paragraph.",
+                working: "topic sentence",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** The topic sentence",
-            commonErrors: ["Choosing a detail — details come after the topic sentence."],
+            commonErrors: [
+              "Choosing a detail — details come after the topic sentence.",
+            ],
             examinerNote: "D1 for (a).",
           },
         },
@@ -669,19 +1173,30 @@ export const lesson23: Lesson = {
           stem: "Read the paragraph and write the number: how many sentences does it have?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Number of sentences", answer: 4 },
-            ],
+            parts: [{ label: "(a) Number of sentences", answer: 4 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sentence counting", statement: "Count each sentence ending with a full stop." },
+              {
+                kind: "skill",
+                name: "Sentence counting",
+                statement: "Count each sentence ending with a full stop.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — four sentences end with full stops.", working: "4", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — four sentences end with full stops.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 4",
-            commonErrors: ["Counting 'I like my family very much' as two sentences."],
+            commonErrors: [
+              "Counting 'I like my family very much' as two sentences.",
+            ],
             examinerNote: "Answer is 4.",
           },
         },
@@ -693,11 +1208,26 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Topic sentence", statement: "It names the topic and gives one main fact in a complete sentence." },
+              {
+                kind: "convention",
+                name: "Topic sentence",
+                statement:
+                  "It names the topic and gives one main fact in a complete sentence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — sentence names the topic (school) with a main fact.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — complete sentence with capital and full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence names the topic (school) with a main fact.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — complete sentence with capital and full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'I go to a big school near my house.'",
             commonErrors: ["A fragment like 'My school big.' with no verb."],
@@ -721,13 +1251,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph organisation", statement: "Logical order: main idea first, then supporting details, then feeling/opinion." },
+              {
+                kind: "skill",
+                name: "Paragraph organisation",
+                statement:
+                  "Logical order: main idea first, then supporting details, then feeling/opinion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — topic -> details -> opinion is the logical order.", working: "topic, details, opinion", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — topic -> details -> opinion is the logical order.",
+                working: "topic, details, opinion",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Topic sentence, details, opinion",
-            commonErrors: ["Putting the opinion first — it belongs at the end."],
+            commonErrors: [
+              "Putting the opinion first — it belongs at the end.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -748,10 +1291,21 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph unity", statement: "Every sentence in a paragraph should be about the same topic." },
+              {
+                kind: "skill",
+                name: "Paragraph unity",
+                statement:
+                  "Every sentence in a paragraph should be about the same topic.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'My school...' is about school, not the pet.", working: "My school is near my house.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'My school...' is about school, not the pet.",
+                working: "My school is near my house.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** My school is near my house.",
             commonErrors: ["Choosing a sentence that is still about the pet."],
@@ -778,11 +1332,30 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting in paragraphs", statement: "Sentences end with full stops; describing words tell colour/size/etc." },
+              {
+                kind: "skill",
+                name: "Counting in paragraphs",
+                statement:
+                  "Sentences end with full stops; describing words tell colour/size/etc.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — four sentences end with full stops.", working: "4", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'black' and 'white' are the two colour words.", working: "2", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — four sentences end with full stops.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'black' and 'white' are the two colour words.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 4 (b) 2",
             commonErrors: ["Counting 'called' or 'sleep' as describing words."],
@@ -797,15 +1370,39 @@ export const lesson23: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Paragraph structure", statement: "Topic sentence + two detail sentences about one topic." },
+              {
+                kind: "convention",
+                name: "Paragraph structure",
+                statement:
+                  "Topic sentence + two detail sentences about one topic.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — topic sentence names the favourite food.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — two detail sentences with new information each.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — all sentences correct with capitals and full stops.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — topic sentence names the favourite food.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — two detail sentences with new information each.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — all sentences correct with capitals and full stops.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'My favourite food is pizza. I like it because it has cheese and tomatoes. I eat it with my family on Fridays.'",
-            commonErrors: ["Three sentences about different topics.", "Repeating the same idea."],
+            finalAnswer:
+              "e.g. 'My favourite food is pizza. I like it because it has cheese and tomatoes. I eat it with my family on Fridays.'",
+            commonErrors: [
+              "Three sentences about different topics.",
+              "Repeating the same idea.",
+            ],
             examinerNote: "All sentences must be about the one food.",
           },
         },
@@ -820,18 +1417,33 @@ export const lesson23: Lesson = {
               { id: "a", text: "No punctuation" },
               { id: "b", text: "Very long sentences" },
               { id: "c", text: "Many different topics" },
-              { id: "d", text: "One topic, logical order and correct sentences" },
+              {
+                id: "d",
+                text: "One topic, logical order and correct sentences",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph clarity", statement: "One topic + logical order + correct sentences = clear paragraph." },
+              {
+                kind: "skill",
+                name: "Paragraph clarity",
+                statement:
+                  "One topic + logical order + correct sentences = clear paragraph.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — clarity comes from unity, order and accuracy.", working: "one topic, logical order, correct sentences", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — clarity comes from unity, order and accuracy.",
+                working: "one topic, logical order, correct sentences",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** One topic, logical order and correct sentences",
+            finalAnswer:
+              "**(d)** One topic, logical order and correct sentences",
             commonErrors: ["Choosing 'many topics' — that makes it confusing."],
             examinerNote: "B1 for (b).",
           },
@@ -859,13 +1471,26 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Topic sentence choice", statement: "The topic sentence introduces the subject — 'I have got a small room' names the topic best." },
+              {
+                kind: "skill",
+                name: "Topic sentence choice",
+                statement:
+                  "The topic sentence introduces the subject — 'I have got a small room' names the topic best.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — sentence 4 states the main fact about the room.", working: "Sentence 4", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — sentence 4 states the main fact about the room.",
+                working: "Sentence 4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Sentence 4",
-            commonErrors: ["Choosing sentence 1 — that is an opinion, which comes last."],
+            commonErrors: [
+              "Choosing sentence 1 — that is an opinion, which comes last.",
+            ],
             examinerNote: "B1 for (d).",
           },
         },
@@ -875,22 +1500,66 @@ export const lesson23: Lesson = {
           totalMarks: 4,
           stem: "Write a short paragraph (4 sentences) about your best friend.",
           parts: [
-            { label: "a", prompt: "Write a topic sentence naming your friend.", marks: 1 },
-            { label: "b", prompt: "Write three detail sentences: name, what they are like, and something you do together.", marks: 2 },
-            { label: "c", prompt: "Check capitals, full stops and verbs, then write your final paragraph.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write a topic sentence naming your friend.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write three detail sentences: name, what they are like, and something you do together.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check capitals, full stops and verbs, then write your final paragraph.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Paragraph accuracy", statement: "Correct word order, punctuation and verb forms throughout." },
+              {
+                kind: "convention",
+                name: "Paragraph accuracy",
+                statement:
+                  "Correct word order, punctuation and verb forms throughout.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — topic sentence names the friend.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — three sentences covering name, description and shared activity.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — accurate verbs and word order in all three.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final paragraph has correct capitals and full stops.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — topic sentence names the friend.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — three sentences covering name, description and shared activity.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — accurate verbs and word order in all three.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final paragraph has correct capitals and full stops.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "A 4-sentence paragraph: topic + 3 details + correct punctuation.",
+            finalAnswer:
+              "A 4-sentence paragraph: topic + 3 details + correct punctuation.",
             commonErrors: ["Repeating the same detail.", "Missing full stops."],
             examinerNote: "All four content elements must appear.",
           },
@@ -916,12 +1585,35 @@ export const lesson23: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in descriptions", statement: "Quantities pair with their nouns in the text." },
+              {
+                kind: "skill",
+                name: "Numbers in descriptions",
+                statement: "Quantities pair with their nouns in the text.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'five books on my desk'.", working: "5", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'read two of them yesterday'.", working: "2", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'three new books'.", working: "3", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'five books on my desk'.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'read two of them yesterday'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'three new books'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 5 (b) 2 (c) 3",
             commonErrors: ["Confusing 'read yesterday' with 'new books'."],

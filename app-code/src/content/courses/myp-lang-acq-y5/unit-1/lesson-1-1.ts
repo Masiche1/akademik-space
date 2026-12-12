@@ -12,17 +12,35 @@ export const lesson11: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Lecture", definition: "A structured spoken presentation that explains, analyses or argues a topic for an audience." },
-    { term: "Hedging", definition: "Language that makes a claim cautious or less absolute, such as 'suggests', 'tends to' or 'may'." },
-    { term: "Stance", definition: "The speaker's attitude or position towards the topic." },
-    { term: "Evidence", definition: "Facts, data or examples used to support a claim." },
-    { term: "Nuance", definition: "A subtle difference in meaning, tone or position." },
+    {
+      term: "Lecture",
+      definition:
+        "A structured spoken presentation that explains, analyses or argues a topic for an audience.",
+    },
+    {
+      term: "Hedging",
+      definition:
+        "Language that makes a claim cautious or less absolute, such as 'suggests', 'tends to' or 'may'.",
+    },
+    {
+      term: "Stance",
+      definition: "The speaker's attitude or position towards the topic.",
+    },
+    {
+      term: "Evidence",
+      definition: "Facts, data or examples used to support a claim.",
+    },
+    {
+      term: "Nuance",
+      definition: "A subtle difference in meaning, tone or position.",
+    },
   ],
   concepts: [
     {
       id: "mla5-u1-academic-listening",
       title: "Academic listening signals",
-      skill: "Identify structure, signposting and evaluative language in lectures and podcasts.",
+      skill:
+        "Identify structure, signposting and evaluative language in lectures and podcasts.",
       lesson: {
         sections: [
           {
@@ -39,12 +57,22 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Academic signposts", statement: "The key issue / This raises a question / Having considered / In conclusion" },
-          { name: "Hedging devices", statement: "suggests / may indicate / appears to / is consistent with / tends to" },
+          {
+            name: "Academic signposts",
+            statement:
+              "The key issue / This raises a question / Having considered / In conclusion",
+          },
+          {
+            name: "Hedging devices",
+            statement:
+              "suggests / may indicate / appears to / is consistent with / tends to",
+          },
         ],
         workedExample: {
-          problem: "Speaker: 'The evidence suggests that sleep affects memory, although the effect may vary between individuals.' What is the claim and what shows caution?",
-          solution: "Claim: sleep affects memory. Caution: 'suggests', 'may vary' and 'although' qualify the claim.",
+          problem:
+            "Speaker: 'The evidence suggests that sleep affects memory, although the effect may vary between individuals.' What is the claim and what shows caution?",
+          solution:
+            "Claim: sleep affects memory. Caution: 'suggests', 'may vary' and 'although' qualify the claim.",
         },
       },
       questions: [
@@ -58,20 +86,37 @@ export const lesson11: Lesson = {
             choices: [
               { id: "a", text: "To introduce a personal anecdote" },
               { id: "b", text: "To end the lecture politely" },
-              { id: "c", text: "To signal an important point or the structure of the talk" },
+              {
+                id: "c",
+                text: "To signal an important point or the structure of the talk",
+              },
               { id: "d", text: "To ask the audience a rhetorical question" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Signposting", statement: "Language that indicates the organisation or importance of a point." },
+              {
+                kind: "definition",
+                name: "Signposting",
+                statement:
+                  "Language that indicates the organisation or importance of a point.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — signposts reveal structure and emphasis.", working: "structure", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — signposts reveal structure and emphasis.",
+                working: "structure",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** To signal an important point or the structure of the talk",
-            commonErrors: ["Treating signposts as decoration rather than structural guidance."],
+            finalAnswer:
+              "**(c)** To signal an important point or the structure of the talk",
+            commonErrors: [
+              "Treating signposts as decoration rather than structural guidance.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -89,15 +134,38 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Claim-evidence-limitation tracking", statement: "Separate the main claim, its support and qualifications." },
+              {
+                kind: "skill",
+                name: "Claim-evidence-limitation tracking",
+                statement:
+                  "Separate the main claim, its support and qualifications.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — claim: bilingual students may show stronger attention control.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — evidence: study findings on attention control.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — limitation: small sample and short six-month period.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — claim: bilingual students may show stronger attention control.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — evidence: study findings on attention control.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — limitation: small sample and short six-month period.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Claim: possible stronger attention control; evidence: study findings; limitation: small sample and short duration.",
-            commonErrors: ["Presenting the claim as certain despite the qualification."],
+            finalAnswer:
+              "Claim: possible stronger attention control; evidence: study findings; limitation: small sample and short duration.",
+            commonErrors: [
+              "Presenting the claim as certain despite the qualification.",
+            ],
             examinerNote: "All three elements are required.",
           },
         },
@@ -115,17 +183,46 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument structure and evaluation", statement: "Track signposting, contrast and evaluative judgement." },
+              {
+                kind: "skill",
+                name: "Argument structure and evaluation",
+                statement:
+                  "Track signposting, contrast and evaluative judgement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'Having considered... now turn' signals movement from economics to social costs.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — 'Yet the evidence is more complicated' introduces qualification.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion B: Reading — examples of costs: housing prices and staged culture.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — conclusion is conditional: impact depends on management.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'Having considered... now turn' signals movement from economics to social costs.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'Yet the evidence is more complicated' introduces qualification.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — examples of costs: housing prices and staged culture.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion is conditional: impact depends on management.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "The lecturer contrasts a simplistic claim with a qualified view: tourism can create costs, and its impact depends on management.",
-            commonErrors: ["Ignoring the conditional conclusion and saying tourism is simply harmful."],
-            examinerNote: "Must capture both the structure and the qualified judgement.",
+            finalAnswer:
+              "The lecturer contrasts a simplistic claim with a qualified view: tourism can create costs, and its impact depends on management.",
+            commonErrors: [
+              "Ignoring the conditional conclusion and saying tourism is simply harmful.",
+            ],
+            examinerNote:
+              "Must capture both the structure and the qualified judgement.",
           },
         },
         {
@@ -141,28 +238,97 @@ export const lesson11: Lesson = {
           stem: "Read the discussion and complete the tasks.",
           parts: [
             { label: "a", prompt: "State the discussion question.", marks: 1 },
-            { label: "b", prompt: "Give two reasons Dr Lane is cautious about AI in assessment.", marks: 2 },
-            { label: "c", prompt: "What qualified position does Ms Okafor take?", marks: 2 },
-            { label: "d", prompt: "Write a 60-80 word synthesis of the speakers' shared and differing views.", marks: 3 },
+            {
+              label: "b",
+              prompt:
+                "Give two reasons Dr Lane is cautious about AI in assessment.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What qualified position does Ms Okafor take?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 60-80 word synthesis of the speakers' shared and differing views.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Synthesis of academic discussion", statement: "Identify shared positions, differences and qualifications." },
+              {
+                kind: "skill",
+                name: "Synthesis of academic discussion",
+                statement:
+                  "Identify shared positions, differences and qualifications.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A: Listening — whether AI should be used in assessment.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — reason 1: difficulty with creative or culturally situated responses.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — reason 2: privacy and bias concerns.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A: Listening — supports selective low-stakes use with teacher oversight.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A: Listening — rejects full automation or replacement of teachers.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Criterion B: Reading — synthesis accurately captures shared caution and selective-use difference.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — academic register and cohesive language.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — clear, accurate and within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A: Listening — whether AI should be used in assessment.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A: Listening — reason 1: difficulty with creative or culturally situated responses.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A: Listening — reason 2: privacy and bias concerns.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A: Listening — supports selective low-stakes use with teacher oversight.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A: Listening — rejects full automation or replacement of teachers.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — synthesis accurately captures shared caution and selective-use difference.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — academic register and cohesive language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — clear, accurate and within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) AI in assessment (b) creative/cultural limits; privacy/bias (c) selective low-stakes use with oversight (d) accurate synthesis.",
+            finalAnswer:
+              "(a) AI in assessment (b) creative/cultural limits; privacy/bias (c) selective low-stakes use with oversight (d) accurate synthesis.",
             commonErrors: ["Saying both speakers fully reject AI."],
-            examinerNote: "(d) must preserve the qualified, conditional positions.",
+            examinerNote:
+              "(d) must preserve the qualified, conditional positions.",
           },
         },
         {
@@ -182,13 +348,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hedging", statement: "Language that makes a claim cautious or less absolute." },
+              {
+                kind: "definition",
+                name: "Hedging",
+                statement:
+                  "Language that makes a claim cautious or less absolute.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — hedging qualifies claims rather than stating them absolutely.", working: "suggests/possible", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — hedging qualifies claims rather than stating them absolutely.",
+                working: "suggests/possible",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** The evidence suggests a possible link...",
-            commonErrors: ["Choosing absolute language such as 'no doubt' or 'everyone agrees'."],
+            commonErrors: [
+              "Choosing absolute language such as 'no doubt' or 'everyone agrees'.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -203,19 +382,36 @@ export const lesson11: Lesson = {
               { id: "a", text: "It summarises the evidence so far" },
               { id: "b", text: "It ends the talk politely" },
               { id: "c", text: "It introduces a personal anecdote" },
-              { id: "d", text: "It signals that a new issue or question will be developed" },
+              {
+                id: "d",
+                text: "It signals that a new issue or question will be developed",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Signposting", statement: "Language that indicates the organisation or direction of a talk." },
+              {
+                kind: "definition",
+                name: "Signposting",
+                statement:
+                  "Language that indicates the organisation or direction of a talk.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'raises a question' introduces a new line of argument.", working: "new issue", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'raises a question' introduces a new line of argument.",
+                working: "new issue",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** It signals that a new issue or question will be developed",
-            commonErrors: ["Confusing an introductory signpost with a concluding one."],
+            finalAnswer:
+              "**(d)** It signals that a new issue or question will be developed",
+            commonErrors: [
+              "Confusing an introductory signpost with a concluding one.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -242,13 +438,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Claim-evidence tracking", statement: "Evidence is the data, example or finding that supports a claim." },
+              {
+                kind: "skill",
+                name: "Claim-evidence tracking",
+                statement:
+                  "Evidence is the data, example or finding that supports a claim.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'test data from forty schools' is the support for the claim.", working: "test data", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'test data from forty schools' is the support for the claim.",
+                working: "test data",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Test data from forty schools",
-            commonErrors: ["Choosing the claim itself rather than its support."],
+            commonErrors: [
+              "Choosing the claim itself rather than its support.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -269,13 +478,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Hedge counting", statement: "Hedges such as 'may', 'might', 'although' and 'suggests' qualify claims." },
+              {
+                kind: "skill",
+                name: "Hedge counting",
+                statement:
+                  "Hedges such as 'may', 'might', 'although' and 'suggests' qualify claims.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — count 'may indicate', 'although', 'might not' and 'suggests'.", working: "4", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — count 'may indicate', 'although', 'might not' and 'suggests'.",
+                working: "4",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4",
-            commonErrors: ["Missing 'suggests' or counting 'the' as a qualifier."],
+            commonErrors: [
+              "Missing 'suggests' or counting 'the' as a qualifier.",
+            ],
             examinerNote: "Accept 4.",
           },
         },
@@ -293,15 +515,38 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Claim-evidence separation", statement: "Separate what is asserted from what is offered in support." },
+              {
+                kind: "skill",
+                name: "Claim-evidence separation",
+                statement:
+                  "Separate what is asserted from what is offered in support.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — claim: urban gardens can improve food security.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — evidence 1: plots produced enough vegetables for two hundred families.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — evidence 2: residents reported stronger neighbourhood ties.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — claim: urban gardens can improve food security.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — evidence 1: plots produced enough vegetables for two hundred families.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — evidence 2: residents reported stronger neighbourhood ties.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Claim: urban gardens can improve food security; evidence: produce for 200 families and reported stronger neighbourhood ties.",
-            commonErrors: ["Listing effects as claims without identifying the central assertion."],
+            finalAnswer:
+              "Claim: urban gardens can improve food security; evidence: produce for 200 families and reported stronger neighbourhood ties.",
+            commonErrors: [
+              "Listing effects as claims without identifying the central assertion.",
+            ],
             examinerNote: "Claim plus two distinct pieces of evidence.",
           },
         },
@@ -319,8 +564,14 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Achievement data are irrelevant to the debate" },
-              { id: "b", text: "Enrolment alone is insufficient evidence; success is uncertain" },
+              {
+                id: "a",
+                text: "Achievement data are irrelevant to the debate",
+              },
+              {
+                id: "b",
+                text: "Enrolment alone is insufficient evidence; success is uncertain",
+              },
               { id: "c", text: "The policy should be cancelled immediately" },
               { id: "d", text: "The policy has clearly succeeded" },
             ],
@@ -328,13 +579,27 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Stance inference", statement: "Qualified language and 'yet'/'until' mark a cautious position." },
+              {
+                kind: "skill",
+                name: "Stance inference",
+                statement:
+                  "Qualified language and 'yet'/'until' mark a cautious position.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'Yet' and 'until achievement data' show the commentator withholds judgement.", working: "uncertain", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'Yet' and 'until achievement data' show the commentator withholds judgement.",
+                working: "uncertain",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Enrolment alone is insufficient evidence; success is uncertain",
-            commonErrors: ["Reading the praise for enrolment as the commentator's own view."],
+            finalAnswer:
+              "**(b)** Enrolment alone is insufficient evidence; success is uncertain",
+            commonErrors: [
+              "Reading the praise for enrolment as the commentator's own view.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -352,17 +617,46 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument tracking", statement: "Identify concession, counter-argument and final position." },
+              {
+                kind: "skill",
+                name: "Argument tracking",
+                statement:
+                  "Identify concession, counter-argument and final position.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — acknowledges the critics' view 'has some force'.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — qualifies the concession: particularly for creative subjects.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion B: Reading — counter-argument: well-designed assessments can test reasoning, not only recall.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — final position: the issue is how to assess, not whether to assess.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — acknowledges the critics' view 'has some force'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — qualifies the concession: particularly for creative subjects.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — counter-argument: well-designed assessments can test reasoning, not only recall.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — final position: the issue is how to assess, not whether to assess.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "The lecturer concedes partial validity, then argues assessment design matters more than the existence of tests.",
-            commonErrors: ["Missing the final reframing ('not whether, but how')."],
-            examinerNote: "Must capture concession, counter and reframed conclusion.",
+            finalAnswer:
+              "The lecturer concedes partial validity, then argues assessment design matters more than the existence of tests.",
+            commonErrors: [
+              "Missing the final reframing ('not whether, but how').",
+            ],
+            examinerNote:
+              "Must capture concession, counter and reframed conclusion.",
           },
         },
         {
@@ -385,11 +679,25 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail tracking", statement: "Count participants and turns accurately from the extract." },
+              {
+                kind: "skill",
+                name: "Detail tracking",
+                statement:
+                  "Count participants and turns accurately from the extract.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Dr Rao, Ms Silva and Mr Chen are named: 3.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — Ms Silva 'responds' once.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Dr Rao, Ms Silva and Mr Chen are named: 3.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Criterion A: Listening — Ms Silva 'responds' once.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3 panellists; Ms Silva speaks once.",
             commonErrors: ["Counting the host as a panellist."],
@@ -413,13 +721,25 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Signposting", statement: "Words that mark the order or structure of a talk." },
+              {
+                kind: "definition",
+                name: "Signposting",
+                statement: "Words that mark the order or structure of a talk.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'First', 'Second' and 'Finally' are the signposts.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'First', 'Second' and 'Finally' are the signposts.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3",
-            commonErrors: ["Counting 'we' or 'the' instead of sequence markers."],
+            commonErrors: [
+              "Counting 'we' or 'the' instead of sequence markers.",
+            ],
             examinerNote: "Accept 3.",
           },
         },
@@ -434,19 +754,36 @@ export const lesson11: Lesson = {
               { id: "a", text: "To summarise" },
               { id: "b", text: "In conclusion" },
               { id: "c", text: "For example" },
-              { id: "d", text: "Having considered the first argument, we now turn to a different view" },
+              {
+                id: "d",
+                text: "Having considered the first argument, we now turn to a different view",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Signpost selection", statement: "Contrastive signposts mark a shift to an opposing or different point." },
+              {
+                kind: "skill",
+                name: "Signpost selection",
+                statement:
+                  "Contrastive signposts mark a shift to an opposing or different point.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'now turn to a different view' signals contrast.", working: "contrast", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'now turn to a different view' signals contrast.",
+                working: "contrast",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Having considered the first argument, we now turn to a different view",
-            commonErrors: ["Choosing 'In conclusion', which signals ending rather than contrast."],
+            finalAnswer:
+              "**(d)** Having considered the first argument, we now turn to a different view",
+            commonErrors: [
+              "Choosing 'In conclusion', which signals ending rather than contrast.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -463,27 +800,95 @@ export const lesson11: Lesson = {
           stem: "Read the discussion and complete the tasks.",
           parts: [
             { label: "a", prompt: "State the discussion question.", marks: 1 },
-            { label: "b", prompt: "Give two reasons Teacher A supports a ban.", marks: 2 },
-            { label: "c", prompt: "What qualified position does Teacher B take?", marks: 2 },
-            { label: "d", prompt: "Write a 60-80 word synthesis of the speakers' views.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Give two reasons Teacher A supports a ban.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What qualified position does Teacher B take?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a 60-80 word synthesis of the speakers' views.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Synthesis of academic discussion", statement: "Identify shared positions, differences and qualifications." },
+              {
+                kind: "skill",
+                name: "Synthesis of academic discussion",
+                statement:
+                  "Identify shared positions, differences and qualifications.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A: Listening — whether schools should ban mobile phones.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — reason 1: phones distract students.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A: Listening — reason 2: phones can enable bullying.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A: Listening — accepts distraction but cites information access and safety contact.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A: Listening — rejects a blanket ban; warns useful tools may be lost.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Criterion B: Reading — synthesis captures support for ban, qualified opposition and managed-use compromise.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — academic register and cohesive language.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — clear, accurate and within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A: Listening — whether schools should ban mobile phones.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A: Listening — reason 1: phones distract students.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A: Listening — reason 2: phones can enable bullying.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A: Listening — accepts distraction but cites information access and safety contact.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A: Listening — rejects a blanket ban; warns useful tools may be lost.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — synthesis captures support for ban, qualified opposition and managed-use compromise.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — academic register and cohesive language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — clear, accurate and within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) phone bans in schools (b) distraction; bullying (c) accepts distraction but warns against blanket ban (d) accurate synthesis.",
-            commonErrors: ["Saying all speakers fully support or fully oppose a ban."],
+            finalAnswer:
+              "(a) phone bans in schools (b) distraction; bullying (c) accepts distraction but warns against blanket ban (d) accurate synthesis.",
+            commonErrors: [
+              "Saying all speakers fully support or fully oppose a ban.",
+            ],
             examinerNote: "(d) must preserve the qualified positions.",
           },
         },
@@ -504,19 +909,36 @@ export const lesson11: Lesson = {
               { id: "a", text: "To emphasise how strong the results were" },
               { id: "b", text: "To announce that the trial had failed" },
               { id: "c", text: "To criticise the research team personally" },
-              { id: "d", text: "To show uncertainty because the follow-up period was short" },
+              {
+                id: "d",
+                text: "To show uncertainty because the follow-up period was short",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Hedged conclusion", statement: "Hedged language signals caution about what the evidence can support." },
+              {
+                kind: "skill",
+                name: "Hedged conclusion",
+                statement:
+                  "Hedged language signals caution about what the evidence can support.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'too early' plus 'short follow-up' signals limited evidence.", working: "uncertainty", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'too early' plus 'short follow-up' signals limited evidence.",
+                working: "uncertainty",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** To show uncertainty because the follow-up period was short",
-            commonErrors: ["Reading hedged language as negative judgement of the trial."],
+            finalAnswer:
+              "**(d)** To show uncertainty because the follow-up period was short",
+            commonErrors: [
+              "Reading hedged language as negative judgement of the trial.",
+            ],
             examinerNote: "A1 for (b).",
           },
         },
@@ -525,7 +947,8 @@ export const lesson11: Lesson = {
     {
       id: "mla5-u1-speaker-stance",
       title: "Inferring speaker stance and implied meaning",
-      skill: "Read between the lines of academic and media texts to infer attitude, purpose and unstated assumptions.",
+      skill:
+        "Read between the lines of academic and media texts to infer attitude, purpose and unstated assumptions.",
       lesson: {
         sections: [
           {
@@ -542,12 +965,22 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Stance signals", statement: "Although / admittedly / while / remains / questionable / overlooked" },
-          { name: "Purpose cues", statement: "Evidence + cautious conclusion = analysis; emotive examples + call to action = persuasion" },
+          {
+            name: "Stance signals",
+            statement:
+              "Although / admittedly / while / remains / questionable / overlooked",
+          },
+          {
+            name: "Purpose cues",
+            statement:
+              "Evidence + cautious conclusion = analysis; emotive examples + call to action = persuasion",
+          },
         ],
         workedExample: {
-          problem: "Writer says, 'The proposal is ambitious, yet its assumptions remain untested.' What stance is implied?",
-          solution: "A cautious or sceptical stance: the writer acknowledges ambition but questions the evidence.",
+          problem:
+            "Writer says, 'The proposal is ambitious, yet its assumptions remain untested.' What stance is implied?",
+          solution:
+            "A cautious or sceptical stance: the writer acknowledges ambition but questions the evidence.",
         },
       },
       questions: [
@@ -561,20 +994,37 @@ export const lesson11: Lesson = {
             choices: [
               { id: "a", text: "A fact repeated several times" },
               { id: "b", text: "A formal definition" },
-              { id: "c", text: "An idea suggested indirectly rather than stated explicitly" },
+              {
+                id: "c",
+                text: "An idea suggested indirectly rather than stated explicitly",
+              },
               { id: "d", text: "A quotation from another author" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Implied meaning", statement: "Meaning suggested indirectly through framing, tone or word choice." },
+              {
+                kind: "definition",
+                name: "Implied meaning",
+                statement:
+                  "Meaning suggested indirectly through framing, tone or word choice.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — implied = suggested indirectly.", working: "indirect", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — implied = suggested indirectly.",
+                working: "indirect",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** An idea suggested indirectly rather than stated explicitly",
-            commonErrors: ["Confusing implied meaning with a direct statement."],
+            finalAnswer:
+              "**(c)** An idea suggested indirectly rather than stated explicitly",
+            commonErrors: [
+              "Confusing implied meaning with a direct statement.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -592,15 +1042,38 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Stance inference", statement: "Qualifying language reveals a cautious or sceptical attitude." },
+              {
+                kind: "skill",
+                name: "Stance inference",
+                statement:
+                  "Qualifying language reveals a cautious or sceptical attitude.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'largely unproven' questions the evidence.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'modest at best' minimises the positive result.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'repeated qualifiers' shows deliberate scepticism.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'largely unproven' questions the evidence.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'modest at best' minimises the positive result.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'repeated qualifiers' shows deliberate scepticism.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "'Largely unproven', 'modest at best' and repeated qualifiers reveal scepticism.",
-            commonErrors: ["Missing that quoted official language is framed critically."],
+            finalAnswer:
+              "'Largely unproven', 'modest at best' and repeated qualifiers reveal scepticism.",
+            commonErrors: [
+              "Missing that quoted official language is framed critically.",
+            ],
             examinerNote: "Two features must be supported by the text.",
           },
         },
@@ -618,17 +1091,44 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Balanced argument analysis", statement: "Identify concessions, contrasts and the implied recommendation." },
+              {
+                kind: "skill",
+                name: "Balanced argument analysis",
+                statement:
+                  "Identify concessions, contrasts and the implied recommendation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'Although' concedes an advantage: wider access to employment.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — disadvantages: blurred boundaries, isolation and weakened bargaining.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'yet' marks contrast between employer gain and worker cost.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — conclusion implies a cautious policy stance protecting opportunity and wellbeing.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'Although' concedes an advantage: wider access to employment.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — disadvantages: blurred boundaries, isolation and weakened bargaining.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'yet' marks contrast between employer gain and worker cost.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion implies a cautious policy stance protecting opportunity and wellbeing.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "The writer gives a qualified critique: remote work has benefits but also costs, so policy must balance both.",
+            finalAnswer:
+              "The writer gives a qualified critique: remote work has benefits but also costs, so policy must balance both.",
             commonErrors: ["Selecting only one side of the argument."],
-            examinerNote: "Must identify both sides and the conditional conclusion.",
+            examinerNote:
+              "Must identify both sides and the conditional conclusion.",
           },
         },
         {
@@ -643,29 +1143,101 @@ export const lesson11: Lesson = {
           },
           stem: "Read the article and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the common claim about screen time and anxiety?", marks: 1 },
-            { label: "b", prompt: "Give two ways the evidence is described as complicated.", marks: 2 },
-            { label: "c", prompt: "What distinction does the writer make between types of screen use?", marks: 2 },
-            { label: "d", prompt: "Write a 70-90 word critical summary in your own words.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What is the common claim about screen time and anxiety?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give two ways the evidence is described as complicated.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What distinction does the writer make between types of screen use?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a 70-90 word critical summary in your own words.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical summary", statement: "Extract claim, complication and recommendation; summarise accurately." },
+              {
+                kind: "skill",
+                name: "Critical summary",
+                statement:
+                  "Extract claim, complication and recommendation; summarise accurately.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — limiting screen time will solve adolescent anxiety.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — complication 1: studies differ on duration versus quality of interaction.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — complication 2: evidence is 'less straightforward' and context-dependent.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — passive scrolling may be more harmful than collaborative video calls.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — distinction is between passive and interactive use.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — summary captures claim, evidence, distinction and recommendation.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — own words, academic register and cohesion.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — accurate, coherent and within range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — limiting screen time will solve adolescent anxiety.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — complication 1: studies differ on duration versus quality of interaction.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — complication 2: evidence is 'less straightforward' and context-dependent.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — passive scrolling may be more harmful than collaborative video calls.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — distinction is between passive and interactive use.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — summary captures claim, evidence, distinction and recommendation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — own words, academic register and cohesion.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — accurate, coherent and within range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) screen limits solve anxiety (b) duration vs quality; context matters (c) passive vs interactive use (d) accurate critical summary.",
+            finalAnswer:
+              "(a) screen limits solve anxiety (b) duration vs quality; context matters (c) passive vs interactive use (d) accurate critical summary.",
             commonErrors: ["Reproducing long phrases instead of summarising."],
-            examinerNote: "(d) should be a summary, not a list of extracted points.",
+            examinerNote:
+              "(d) should be a summary, not a list of extracted points.",
           },
         },
         {
@@ -678,20 +1250,37 @@ export const lesson11: Lesson = {
             choices: [
               { id: "a", text: "A complaint about the product" },
               { id: "b", text: "Complete agreement with the listener" },
-              { id: "c", text: "A concession before a contrasting positive point" },
+              {
+                id: "c",
+                text: "A concession before a contrasting positive point",
+              },
               { id: "d", text: "A factual definition" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Concessive framing", statement: "Words like 'admittedly' concede a point before introducing contrast." },
+              {
+                kind: "definition",
+                name: "Concessive framing",
+                statement:
+                  "Words like 'admittedly' concede a point before introducing contrast.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'admittedly' accepts a cost before 'but effective' adds the benefit.", working: "concession", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'admittedly' accepts a cost before 'but effective' adds the benefit.",
+                working: "concession",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** A concession before a contrasting positive point",
-            commonErrors: ["Reading 'admittedly' as a complaint rather than a concession."],
+            finalAnswer:
+              "**(c)** A concession before a contrasting positive point",
+            commonErrors: [
+              "Reading 'admittedly' as a complaint rather than a concession.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -712,10 +1301,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Evaluation", statement: "Words that express judgement rather than neutral fact." },
+              {
+                kind: "definition",
+                name: "Evaluation",
+                statement:
+                  "Words that express judgement rather than neutral fact.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'questionable' expresses doubt, revealing stance.", working: "judgement", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'questionable' expresses doubt, revealing stance.",
+                working: "judgement",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** The writer's judgement or doubt",
             commonErrors: ["Treating evaluative adjectives as neutral facts."],
@@ -745,10 +1345,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Stance inference", statement: "Qualifiers such as 'largely theoretical' reveal doubt." },
+              {
+                kind: "skill",
+                name: "Stance inference",
+                statement:
+                  "Qualifiers such as 'largely theoretical' reveal doubt.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'however' and 'largely theoretical' contrast publicity with unproven benefits.", working: "sceptical", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'however' and 'largely theoretical' contrast publicity with unproven benefits.",
+                working: "sceptical",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Sceptical doubt about its effectiveness",
             commonErrors: ["Missing the contrast introduced by 'however'."],
@@ -772,10 +1383,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluation identification", statement: "Quoted adjectives such as 'questionable' carry the writer's judgement." },
+              {
+                kind: "skill",
+                name: "Evaluation identification",
+                statement:
+                  "Quoted adjectives such as 'questionable' carry the writer's judgement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — count 'questionable', 'overlooked', 'limited' and 'problematic'.", working: "4", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — count 'questionable', 'overlooked', 'limited' and 'problematic'.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Missing 'limited' or counting 'evidence'."],
@@ -796,15 +1418,38 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Stance inference", statement: "Cautious qualifiers reveal a qualified or sceptical attitude." },
+              {
+                kind: "skill",
+                name: "Stance inference",
+                statement:
+                  "Cautious qualifiers reveal a qualified or sceptical attitude.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — stance: cautious or sceptical about the scheme.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — feature 1: 'promising' is immediately qualified by 'unproven'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — feature 2: results described as only 'modest'.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — stance: cautious or sceptical about the scheme.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — feature 1: 'promising' is immediately qualified by 'unproven'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — feature 2: results described as only 'modest'.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Cautious/sceptical stance; supported by 'unproven' and 'modest'.",
-            commonErrors: ["Accepting 'promising' as the writer's own judgement."],
+            finalAnswer:
+              "Cautious/sceptical stance; supported by 'unproven' and 'modest'.",
+            commonErrors: [
+              "Accepting 'promising' as the writer's own judgement.",
+            ],
             examinerNote: "Stance plus two textual features required.",
           },
         },
@@ -822,7 +1467,10 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "To persuade readers that schools should prioritise reading" },
+              {
+                id: "a",
+                text: "To persuade readers that schools should prioritise reading",
+              },
               { id: "b", text: "To analyse competing explanations" },
               { id: "c", text: "To inform neutrally about a study" },
               { id: "d", text: "To describe a personal experience" },
@@ -831,13 +1479,27 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Purpose inference", statement: "Emotive claims and direct judgement signal persuasive purpose." },
+              {
+                kind: "skill",
+                name: "Purpose inference",
+                statement:
+                  "Emotive claims and direct judgement signal persuasive purpose.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'therefore essential' and 'failing their students' argue a position.", working: "persuasion", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'therefore essential' and 'failing their students' argue a position.",
+                working: "persuasion",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** To persuade readers that schools should prioritise reading",
-            commonErrors: ["Confusing a persuasive conclusion with neutral reporting."],
+            finalAnswer:
+              "**(a)** To persuade readers that schools should prioritise reading",
+            commonErrors: [
+              "Confusing a persuasive conclusion with neutral reporting.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -855,17 +1517,46 @@ export const lesson11: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cautious argument analysis", statement: "Hedging and distinction-making signal a qualified stance." },
+              {
+                kind: "skill",
+                name: "Cautious argument analysis",
+                statement:
+                  "Hedging and distinction-making signal a qualified stance.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'less direct than this suggests' qualifies the critics' claim.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — presents competing findings: sleep versus quality of interaction.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'rather than' contrasts careful response with blanket warnings.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — recommended response: distinguish types of use.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'less direct than this suggests' qualifies the critics' claim.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — presents competing findings: sleep versus quality of interaction.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'rather than' contrasts careful response with blanket warnings.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — recommended response: distinguish types of use.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "The writer urges caution: evidence is mixed, so responses should distinguish kinds of use rather than generalise.",
-            commonErrors: ["Saying the writer agrees that social media causes anxiety."],
-            examinerNote: "Must capture both the caution and the recommended distinction.",
+            finalAnswer:
+              "The writer urges caution: evidence is mixed, so responses should distinguish kinds of use rather than generalise.",
+            commonErrors: [
+              "Saying the writer agrees that social media causes anxiety.",
+            ],
+            examinerNote:
+              "Must capture both the caution and the recommended distinction.",
           },
         },
         {
@@ -888,11 +1579,26 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Marker identification", statement: "Although, yet, while and nevertheless signal contrast or concession." },
+              {
+                kind: "skill",
+                name: "Marker identification",
+                statement:
+                  "Although, yet, while and nevertheless signal contrast or concession.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — markers: 'Although', 'Yet', 'while', 'Nevertheless' = 4.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — all three sentences contain a contrast or concession.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — markers: 'Although', 'Yet', 'while', 'Nevertheless' = 4.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — all three sentences contain a contrast or concession.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4 markers; 3 sentences.",
             commonErrors: ["Counting 'and' or 'the' as markers."],
@@ -916,10 +1622,20 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Evaluation", statement: "Adjectives that express approval or criticism." },
+              {
+                kind: "definition",
+                name: "Evaluation",
+                statement: "Adjectives that express approval or criticism.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'charming', 'wildly overpriced' and 'unfailingly kind' = 3.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'charming', 'wildly overpriced' and 'unfailingly kind' = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'the' or 'but' instead of adjectives."],
@@ -943,10 +1659,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Scepticism signals", statement: "Phrases about contested or unproven evidence signal doubt." },
+              {
+                kind: "skill",
+                name: "Scepticism signals",
+                statement:
+                  "Phrases about contested or unproven evidence signal doubt.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'remains contested' expresses unresolved doubt.", working: "contested", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'remains contested' expresses unresolved doubt.",
+                working: "contested",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** The evidence remains contested",
             commonErrors: ["Choosing confident phrases such as 'undoubtedly'."],
@@ -965,29 +1692,101 @@ export const lesson11: Lesson = {
           },
           stem: "Read the article and complete the tasks.",
           parts: [
-            { label: "a", prompt: "What is the common belief about homework?", marks: 1 },
-            { label: "b", prompt: "Give two ways the evidence is described as complicated.", marks: 2 },
-            { label: "c", prompt: "What distinction does the writer make between types of homework?", marks: 2 },
-            { label: "d", prompt: "Write a 70-90 word critical summary in your own words.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What is the common belief about homework?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give two ways the evidence is described as complicated.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What distinction does the writer make between types of homework?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a 70-90 word critical summary in your own words.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical summary", statement: "Extract claim, complication and recommendation; summarise accurately." },
+              {
+                kind: "skill",
+                name: "Critical summary",
+                statement:
+                  "Extract claim, complication and recommendation; summarise accurately.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — more homework always means more learning.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — complication 1: studies differ on whether homework helps beyond a point.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — complication 2: others warn of stress and reduced motivation.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — purposeful tasks support learning; repetitive worksheets may reduce motivation.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — distinction is quality versus quantity.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — summary captures belief, mixed evidence, quality distinction and recommendation.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — own words, academic register and cohesion.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — accurate, coherent and within range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — more homework always means more learning.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — complication 1: studies differ on whether homework helps beyond a point.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — complication 2: others warn of stress and reduced motivation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — purposeful tasks support learning; repetitive worksheets may reduce motivation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — distinction is quality versus quantity.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — summary captures belief, mixed evidence, quality distinction and recommendation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — own words, academic register and cohesion.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — accurate, coherent and within range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) more homework = more learning (b) mixed findings; stress risk (c) quality vs quantity (d) accurate critical summary.",
+            finalAnswer:
+              "(a) more homework = more learning (b) mixed findings; stress risk (c) quality vs quantity (d) accurate critical summary.",
             commonErrors: ["Reproducing long phrases instead of summarising."],
-            examinerNote: "(d) should be a summary, not a list of extracted points.",
+            examinerNote:
+              "(d) should be a summary, not a list of extracted points.",
           },
         },
         {
@@ -1013,10 +1812,21 @@ export const lesson11: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Irony", statement: "Praise used in a context of failure signals criticism." },
+              {
+                kind: "technique",
+                name: "Irony",
+                statement:
+                  "Praise used in a context of failure signals criticism.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'masterstroke' after 'months of delays' is ironic criticism.", working: "irony", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'masterstroke' after 'months of delays' is ironic criticism.",
+                working: "irony",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Irony criticising the long delays",
             commonErrors: ["Reading 'masterstroke' literally as praise."],

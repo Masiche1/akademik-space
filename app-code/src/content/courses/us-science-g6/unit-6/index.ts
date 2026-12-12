@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "sci6-u6",
   code: "6",
   title: "Earth's Systems",
-  description: "Geosphere, hydrosphere, atmosphere, and interactions between Earth's systems.",
+  description:
+    "Geosphere, hydrosphere, atmosphere, and interactions between Earth's systems.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

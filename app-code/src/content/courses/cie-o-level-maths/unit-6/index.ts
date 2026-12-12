@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "olm-u6",
   code: "6",
   title: "Trigonometry",
-  description: "Trig ratios, bearings, elevation, sine and cosine rules, problem solving, and 3D trigonometry.",
+  description:
+    "Trig ratios, bearings, elevation, sine and cosine rules, problem solving, and 3D trigonometry.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

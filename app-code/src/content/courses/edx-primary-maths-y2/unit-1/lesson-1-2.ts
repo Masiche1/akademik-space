@@ -38,6 +38,54 @@ export const lesson12: Lesson = {
           {
             heading: "Crossing ten",
             body: "When the ones add past 10, you 'cross a ten'. 47 + 8: add the ones first — 7 + 8 = 15. That's 1 ten and 5 ones. So 47 + 8 = 40 + 15 = 55. Or use bonds: 47 + 3 = 50, then 50 + 5 = 55.",
+            figure: {
+              kind: "geometry",
+              view: { x: [38, 60], y: [-2, 3] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [38, 0],
+                    [58, 0],
+                  ],
+                },
+                { t: "point", at: [47, 0] },
+                { t: "point", at: [50, 0] },
+                { t: "point", at: [55, 0] },
+                {
+                  t: "label",
+                  at: [47, 0],
+                  text: "47",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [50, 0],
+                  text: "50",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [55, 0],
+                  text: "55",
+                  offset: [0, -0.7],
+                  anchor: "middle",
+                },
+                { t: "segment", from: [47, 0.5], to: [50, 0.5], arrow: true },
+                { t: "label", at: [48.5, 0.9], text: "+3", anchor: "middle" },
+                { t: "segment", from: [50, 0.5], to: [55, 0.5], arrow: true },
+                { t: "label", at: [52.5, 0.9], text: "+5", anchor: "middle" },
+                {
+                  t: "label",
+                  at: [44, 1.8],
+                  text: "47 + 8 = 55: hop to 50 first, then to 55",
+                  anchor: "middle",
+                },
+              ],
+              caption: "Use a number bond to land on the next ten first.",
+            },
           },
           {
             heading: "Using number bonds",
@@ -55,6 +103,22 @@ export const lesson12: Lesson = {
           problem: "Work out 38 + 25.",
           solution:
             "38 = 30 + 8, 25 = 20 + 5. Tens: 30 + 20 = 50. Ones: 8 + 5 = 13. Total: 50 + 13 = 63.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["", "Tens", "Ones"],
+                rows: [
+                  ["38", "30", "8"],
+                  ["25", "20", "5"],
+                  ["Total", "50", "13"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption:
+              "Add the tens, add the ones, then combine: $50 + 13 = 63$.",
+          },
         },
       },
       questions: [
@@ -247,6 +311,122 @@ export const lesson12: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm2-u1-add-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line shows 36 + 5. What is the answer?",
+          figure: {
+            kind: "geometry",
+            view: { x: [35, 46], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [35, 0],
+                  [45, 0],
+                ],
+              },
+              { t: "point", at: [36, 0] },
+              { t: "point", at: [40, 0] },
+              { t: "point", at: [41, 0] },
+              {
+                t: "label",
+                at: [36, 0],
+                text: "36",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [40, 0],
+                text: "40",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [41, 0],
+                text: "?",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              { t: "segment", from: [36, 0.5], to: [40, 0.5], arrow: true },
+              { t: "label", at: [38, 0.9], text: "+4", anchor: "middle" },
+              { t: "segment", from: [40, 0.5], to: [41, 0.5], arrow: true },
+              { t: "label", at: [40.5, 0.9], text: "+1", anchor: "middle" },
+            ],
+            caption: "36 + 5 hops to 40 first, then 1 more.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "40" },
+              { id: "b", text: "41" },
+              { id: "c", text: "42" },
+              { id: "d", text: "45" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Crossing ten",
+                statement: "36 + 4 = 40, then 40 + 1 = 41.",
+              },
+            ],
+            steps: [{ reasoning: "36 + 5 = 41.", marks: 1, markCode: "B" }],
+            finalAnswer: "**(b)** 41",
+            commonErrors: ["Stopping at 40 — forgetting the remaining +1."],
+          },
+        },
+        {
+          id: "edpm2-u1-add-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a partition addition. What is the final total?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["", "Tens", "Ones"],
+                rows: [
+                  ["52", "50", "2"],
+                  ["29", "20", "9"],
+                  ["Total", "70", "11"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "Tens total 70, ones total 11 — combine them.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 81, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Partition add",
+                statement: "70 + 11 = 81.",
+              },
+            ],
+            steps: [
+              { reasoning: "70 + 11 = 81.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Check: 52 + 29 = 81. Correct.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "81",
+            commonErrors: [
+              "Writing 711 or 7011 — not combining the columns properly.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -279,6 +459,48 @@ export const lesson12: Lesson = {
           problem: "Work out 89 + 15.",
           solution:
             "89 + 11 = 100, then 100 + 4 = 104. Or partition: 80 + 10 = 90, 9 + 5 = 14, 90 + 14 = 104.",
+          figure: {
+            kind: "geometry",
+            view: { x: [85, 108], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [85, 0],
+                  [106, 0],
+                ],
+              },
+              { t: "point", at: [89, 0] },
+              { t: "point", at: [100, 0] },
+              { t: "point", at: [104, 0] },
+              {
+                t: "label",
+                at: [89, 0],
+                text: "89",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [100, 0],
+                text: "100",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [104, 0],
+                text: "104",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              { t: "segment", from: [89, 0.5], to: [100, 0.5], arrow: true },
+              { t: "label", at: [94.5, 0.9], text: "+11", anchor: "middle" },
+              { t: "segment", from: [100, 0.5], to: [104, 0.5], arrow: true },
+              { t: "label", at: [102, 0.9], text: "+4", anchor: "middle" },
+            ],
+            caption: "Hop to 100 first, then finish the jump.",
+          },
         },
       },
       questions: [
@@ -470,6 +692,140 @@ export const lesson12: Lesson = {
             ],
             finalAnswer: "106; estimate 110; yes, close (within 4)",
             commonErrors: ["Estimate far off — rounding incorrectly."],
+          },
+        },
+        {
+          id: "edpm2-u1-am-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line shows 97 + 6 by hopping to 100. What is the answer?",
+          figure: {
+            kind: "geometry",
+            view: { x: [95, 108], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [95, 0],
+                  [106, 0],
+                ],
+              },
+              { t: "point", at: [97, 0] },
+              { t: "point", at: [100, 0] },
+              { t: "point", at: [103, 0] },
+              {
+                t: "label",
+                at: [97, 0],
+                text: "97",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [100, 0],
+                text: "100",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [103, 0],
+                text: "?",
+                offset: [0, -0.7],
+                anchor: "middle",
+              },
+              { t: "segment", from: [97, 0.5], to: [100, 0.5], arrow: true },
+              { t: "label", at: [98.5, 0.9], text: "+3", anchor: "middle" },
+              { t: "segment", from: [100, 0.5], to: [103, 0.5], arrow: true },
+              { t: "label", at: [101.5, 0.9], text: "+3", anchor: "middle" },
+            ],
+            caption: "97 + 6 = 100 + 3.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "100" },
+              { id: "b", text: "102" },
+              { id: "c", text: "103" },
+              { id: "d", text: "106" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Compensation",
+                statement: "97 + 3 = 100, then 100 + 3 = 103.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "6 is split as 3 + 3; 97 + 6 = 103.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 103",
+            commonErrors: ["Stopping at 100 — forgetting the remaining +3."],
+          },
+        },
+        {
+          id: "edpm2-u1-am-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows an estimate check for 68 + 27. Is the exact answer 95 reasonable?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Calculation", "Rounded", "Estimate"],
+                rows: [
+                  ["68", "70", ""],
+                  ["27", "30", ""],
+                  ["Sum", "", "$70 + 30 = 100$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "Estimate: about 100. Exact answer: 68 + 27 = 95.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Yes — 95 is close to 100" },
+              { id: "b", text: "No — it should be exactly 100" },
+              { id: "c", text: "No — it should be 155" },
+              { id: "d", text: "Yes — estimates must always match exactly" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Estimating",
+                statement:
+                  "The exact answer should be close to the estimate, not equal to it.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "68 + 27 = 95, which is close to the estimate of 100.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Estimates are approximate, so 95 is reasonable.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** Yes — 95 is close to 100",
+            commonErrors: [
+              "Thinking the estimate must equal the exact answer.",
+            ],
           },
         },
       ],

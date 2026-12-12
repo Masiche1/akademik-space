@@ -5,23 +5,42 @@ export const lesson11: Lesson = {
   code: "1-1",
   title: "Narrative Perspective and Voice",
   goal: "I CAN analyse narrative perspective — first person, third person, omniscient — and explain how voice shapes meaning and reader response.",
-  standards: [
-    "MYP Language and Literature",
-    "Criterion A: Analysing",
-  ],
+  standards: ["MYP Language and Literature", "Criterion A: Analysing"],
   vocabulary: [
-    { term: "Narrative perspective", definition: "The vantage point from which a story is told — who is 'I' or 'they'?" },
-    { term: "First person", definition: "Narrator is a character in the story — 'I', 'me', 'my'." },
-    { term: "Third person", definition: "Narrator is outside the story — 'he', 'she', 'they'." },
-    { term: "Omniscient", definition: "Narrator knows everything — all characters' thoughts and all events." },
-    { term: "Unreliable narrator", definition: "A narrator whose account can't be fully trusted." },
-    { term: "Free indirect discourse", definition: "Third-person narration that adopts a character's thoughts and voice." },
+    {
+      term: "Narrative perspective",
+      definition:
+        "The vantage point from which a story is told — who is 'I' or 'they'?",
+    },
+    {
+      term: "First person",
+      definition: "Narrator is a character in the story — 'I', 'me', 'my'.",
+    },
+    {
+      term: "Third person",
+      definition: "Narrator is outside the story — 'he', 'she', 'they'.",
+    },
+    {
+      term: "Omniscient",
+      definition:
+        "Narrator knows everything — all characters' thoughts and all events.",
+    },
+    {
+      term: "Unreliable narrator",
+      definition: "A narrator whose account can't be fully trusted.",
+    },
+    {
+      term: "Free indirect discourse",
+      definition:
+        "Third-person narration that adopts a character's thoughts and voice.",
+    },
   ],
   concepts: [
     {
       id: "mll5-u1-narrative-perspective",
       title: "How perspective shapes meaning",
-      skill: "Identify narrative perspective and analyse its effect on meaning and reader response.",
+      skill:
+        "Identify narrative perspective and analyse its effect on meaning and reader response.",
       lesson: {
         sections: [
           {
@@ -38,11 +57,17 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Perspective effects", statement: "First = intimate/limited; Third omniscient = broad/distant; Unreliable = questioning." },
+          {
+            name: "Perspective effects",
+            statement:
+              "First = intimate/limited; Third omniscient = broad/distant; Unreliable = questioning.",
+          },
         ],
         workedExample: {
-          problem: "'I never liked her. She always made me feel small.' — What perspective and what does it reveal?",
-          solution: "First person, unreliable — 'never liked' is absolute, suggesting bias; we question whether the narrator's judgment is fair.",
+          problem:
+            "'I never liked her. She always made me feel small.' — What perspective and what does it reveal?",
+          solution:
+            "First person, unreliable — 'never liked' is absolute, suggesting bias; we question whether the narrator's judgment is fair.",
         },
       },
       questions: [
@@ -57,14 +82,32 @@ export const lesson11: Lesson = {
               { id: "a", text: "A stage direction" },
               { id: "b", text: "First-person narration" },
               { id: "c", text: "A direct quote" },
-              { id: "d", text: "Third-person narration adopting a character's voice and thoughts" },
+              {
+                id: "d",
+                text: "Third-person narration adopting a character's voice and thoughts",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Free indirect discourse", statement: "Third-person narration adopting character's voice/thoughts." }],
-            steps: [{ reasoning: "Criterion A (Analysing): free indirect = third person + character voice — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(d)** Third-person narration adopting a character's voice and thoughts",
+            principles: [
+              {
+                kind: "definition",
+                name: "Free indirect discourse",
+                statement:
+                  "Third-person narration adopting character's voice/thoughts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): free indirect = third person + character voice — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Third-person narration adopting a character's voice and thoughts",
           },
         },
         {
@@ -79,12 +122,30 @@ export const lesson11: Lesson = {
           stem: "Compare these two perspectives — what does each reveal and what does each limit?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective analysis", statement: "First person = subjective certainty; omniscient = objective distance." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A is first person — 'I knew', subjective certainty, limited to narrator's view; B is omniscient — 'He knew it' gives both perspectives.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): A creates intimacy but bias ('I knew she was lying'); B creates dramatic irony — reader sees both sides, more objective.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective analysis",
+                statement:
+                  "First person = subjective certainty; omniscient = objective distance.",
+              },
             ],
-            finalAnswer: "A = intimate but biased (one view); B = omniscient, shows both sides — different truth claims.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A is first person — 'I knew', subjective certainty, limited to narrator's view; B is omniscient — 'He knew it' gives both perspectives.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): A creates intimacy but bias ('I knew she was lying'); B creates dramatic irony — reader sees both sides, more objective.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "A = intimate but biased (one view); B = omniscient, shows both sides — different truth claims.",
           },
         },
         {
@@ -99,13 +160,36 @@ export const lesson11: Lesson = {
           stem: "Is this narrator reliable? Analyse the language that suggests unreliability.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Unreliable narrator", statement: "Absolute claims, self-justification, rhetorical questions suggest bias." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'I wouldn't do such a thing' — absolute denial suggests protesting too much; 'everyone knows I needed it' shifts blame.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'Desperate people do desperate things, don't they?' — rhetorical question invites reader to excuse the narrator.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): self-serving justifications ('I was desperate') suggest the narrator is rationalizing — unreliable.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Unreliable narrator",
+                statement:
+                  "Absolute claims, self-justification, rhetorical questions suggest bias.",
+              },
             ],
-            finalAnswer: "Unreliable — absolute denials, blame-shifting, rhetorical self-justification suggest bias.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'I wouldn't do such a thing' — absolute denial suggests protesting too much; 'everyone knows I needed it' shifts blame.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Desperate people do desperate things, don't they?' — rhetorical question invites reader to excuse the narrator.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): self-serving justifications ('I was desperate') suggest the narrator is rationalizing — unreliable.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Unreliable — absolute denials, blame-shifting, rhetorical self-justification suggest bias.",
           },
         },
         {
@@ -114,21 +198,73 @@ export const lesson11: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the narrative perspective in: 'She wondered if he would ever forgive her. The thought made her chest ache.'", marks: 1 },
-            { label: "b", prompt: "Explain what this perspective allows the reader to know.", marks: 2 },
-            { label: "c", prompt: "What would change if this were first person instead?", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the narrative perspective in: 'She wondered if he would ever forgive her. The thought made her chest ache.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain what this perspective allows the reader to know.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What would change if this were first person instead?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective transformation", statement: "Third limited → first person changes intimacy and knowledge." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): third person limited — 'she wondered' focuses on one character's thoughts.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): reader knows her thoughts/feelings but not his — limited perspective creates suspense.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'chest ache' gives physical/emotional interiority — intimate but not first-person direct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): first person would be more intimate ('I wondered') but more subjective — 'I' replaces 'she', direct thoughts.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): changes distance — first person feels more confessional; third limited feels observed.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective transformation",
+                statement:
+                  "Third limited → first person changes intimacy and knowledge.",
+              },
             ],
-            finalAnswer: "(a) Third limited. (b) Her thoughts known, his not — suspense. (c) First person = more intimate but more subjective.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): third person limited — 'she wondered' focuses on one character's thoughts.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): reader knows her thoughts/feelings but not his — limited perspective creates suspense.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'chest ache' gives physical/emotional interiority — intimate but not first-person direct.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): first person would be more intimate ('I wondered') but more subjective — 'I' replaces 'she', direct thoughts.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): changes distance — first person feels more confessional; third limited feels observed.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Third limited. (b) Her thoughts known, his not — suspense. (c) First person = more intimate but more subjective.",
           },
         },
         {
@@ -140,16 +276,33 @@ export const lesson11: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Free indirect discourse" },
-              { id: "b", text: "First person — the narrator is a character using 'I'" },
+              {
+                id: "b",
+                text: "First person — the narrator is a character using 'I'",
+              },
               { id: "c", text: "Second person" },
               { id: "d", text: "Third person omniscient" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "First person", statement: "Narrator is a character — 'I', 'me', 'my'." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'I ran', 'I didn't know' — narrator is inside the story — (a).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(b)** First person — the narrator is a character using 'I'",
+            principles: [
+              {
+                kind: "definition",
+                name: "First person",
+                statement: "Narrator is a character — 'I', 'me', 'my'.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'I ran', 'I didn't know' — narrator is inside the story — (a).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(b)** First person — the narrator is a character using 'I'",
           },
         },
         {
@@ -167,8 +320,22 @@ export const lesson11: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Identifying perspective", statement: "Pronouns and knowledge scope reveal the vantage point." }],
-            steps: [{ reasoning: "Criterion A (Analysing): A = first person ('I'), B = third limited ('he watched her'), C = omniscient (knows both are wrong) — three perspectives.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Identifying perspective",
+                statement:
+                  "Pronouns and knowledge scope reveal the vantage point.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A = first person ('I'), B = third limited ('he watched her'), C = omniscient (knows both are wrong) — three perspectives.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -182,15 +349,36 @@ export const lesson11: Lesson = {
             choices: [
               { id: "a", text: "To make the story objective and impartial" },
               { id: "b", text: "To avoid describing any emotions" },
-              { id: "c", text: "To give the reader access to every character's thoughts" },
-              { id: "d", text: "To create intimacy and subjectivity, limited to one character's knowledge" },
+              {
+                id: "c",
+                text: "To give the reader access to every character's thoughts",
+              },
+              {
+                id: "d",
+                text: "To create intimacy and subjectivity, limited to one character's knowledge",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective effects", statement: "First person = intimate, subjective, limited knowledge." }],
-            steps: [{ reasoning: "Criterion A (Analysing): first person gives intimacy but limits knowledge to 'I' — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(d)** To create intimacy and subjectivity, limited to one character's knowledge",
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective effects",
+                statement:
+                  "First person = intimate, subjective, limited knowledge.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): first person gives intimacy but limits knowledge to 'I' — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** To create intimacy and subjectivity, limited to one character's knowledge",
           },
         },
         {
@@ -206,17 +394,44 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The reader cannot know what other characters are thinking" },
-              { id: "b", text: "The narrator can describe events they never witnessed" },
-              { id: "c", text: "The narrator becomes an unreliable third-person voice" },
-              { id: "d", text: "The reader learns everyone's private thoughts" },
+              {
+                id: "a",
+                text: "The reader cannot know what other characters are thinking",
+              },
+              {
+                id: "b",
+                text: "The narrator can describe events they never witnessed",
+              },
+              {
+                id: "c",
+                text: "The narrator becomes an unreliable third-person voice",
+              },
+              {
+                id: "d",
+                text: "The reader learns everyone's private thoughts",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Limited perspective", statement: "First person limits knowledge to the narrator's experience and bias." }],
-            steps: [{ reasoning: "Criterion A (Analysing): first person — we only know what 'I' knows; 'she didn't deserve an answer' is the narrator's self-justification — (a).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(a)** The reader cannot know what other characters are thinking",
+            principles: [
+              {
+                kind: "technique",
+                name: "Limited perspective",
+                statement:
+                  "First person limits knowledge to the narrator's experience and bias.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): first person — we only know what 'I' knows; 'she didn't deserve an answer' is the narrator's self-justification — (a).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(a)** The reader cannot know what other characters are thinking",
           },
         },
         {
@@ -228,16 +443,34 @@ export const lesson11: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The narrator's spelling" },
-              { id: "b", text: "The narrator's reliability — 'everyone agreed' is an unverifiable, self-serving claim" },
+              {
+                id: "b",
+                text: "The narrator's reliability — 'everyone agreed' is an unverifiable, self-serving claim",
+              },
               { id: "c", text: "Whether the story has a happy ending" },
               { id: "d", text: "Whether the grammar is correct" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Unreliable narration", statement: "Absolute, unverifiable claims can signal narrator bias." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'everyone agreed' is unverifiable and self-serving — question reliability — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(b)** The narrator's reliability — 'everyone agreed' is an unverifiable, self-serving claim",
+            principles: [
+              {
+                kind: "technique",
+                name: "Unreliable narration",
+                statement:
+                  "Absolute, unverifiable claims can signal narrator bias.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'everyone agreed' is unverifiable and self-serving — question reliability — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(b)** The narrator's reliability — 'everyone agreed' is an unverifiable, self-serving claim",
           },
         },
         {
@@ -255,8 +488,21 @@ export const lesson11: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective markers", statement: "Pronouns signal whose vantage point is used." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'I' (first), 'she' (third singular), 'they' (third plural) — 3 markers.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective markers",
+                statement: "Pronouns signal whose vantage point is used.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'I' (first), 'she' (third singular), 'they' (third plural) — 3 markers.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -272,13 +518,36 @@ export const lesson11: Lesson = {
           stem: "Analyse this narrator's reliability — what language suggests they may not be telling the whole truth?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Unreliable narrator", statement: "Denial, blame-shifting and self-praise signal bias." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'I never meant' and 'I was the kindest' — absolute self-praise suggests protesting too much.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'The others were the ones who started it' — blame-shifting away from the narrator.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'I only did what I had to do' — self-justification frames violence as necessity, typical of unreliable narration.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Unreliable narrator",
+                statement:
+                  "Denial, blame-shifting and self-praise signal bias.",
+              },
             ],
-            finalAnswer: "Unreliable — absolute self-praise, blame-shifting and justification suggest the narrator is hiding their role.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'I never meant' and 'I was the kindest' — absolute self-praise suggests protesting too much.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'The others were the ones who started it' — blame-shifting away from the narrator.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'I only did what I had to do' — self-justification frames violence as necessity, typical of unreliable narration.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Unreliable — absolute self-praise, blame-shifting and justification suggest the narrator is hiding their role.",
           },
         },
         {
@@ -292,14 +561,32 @@ export const lesson11: Lesson = {
               { id: "a", text: "Only their own thoughts" },
               { id: "b", text: "Only what they can see" },
               { id: "c", text: "Nothing at all" },
-              { id: "d", text: "Everything — all characters' thoughts and all events, past and future" },
+              {
+                id: "d",
+                text: "Everything — all characters' thoughts and all events, past and future",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Omniscient", statement: "God-like narrator who knows all thoughts and events." }],
-            steps: [{ reasoning: "Criterion A (Analysing): omniscient = knows everything — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(d)** Everything — all characters' thoughts and all events, past and future",
+            principles: [
+              {
+                kind: "definition",
+                name: "Omniscient",
+                statement:
+                  "God-like narrator who knows all thoughts and events.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): omniscient = knows everything — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Everything — all characters' thoughts and all events, past and future",
           },
         },
         {
@@ -308,21 +595,73 @@ export const lesson11: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the perspective in: 'You walk into the room and everyone stares.'", marks: 1 },
-            { label: "b", prompt: "Explain one effect of addressing the reader as 'you'.", marks: 2 },
-            { label: "c", prompt: "Rewrite the opening in third person limited, keeping the same scene.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the perspective in: 'You walk into the room and everyone stares.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain one effect of addressing the reader as 'you'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite the opening in third person limited, keeping the same scene.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Second person and perspective shift", statement: "'You' narration immerses the reader; third limited observes one character." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): second person — 'you' addresses the reader directly as protagonist.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'you' creates immediacy and immersion — reader becomes the character; also can feel intrusive or unnatural.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): blurs reader/character boundary — reader experiences events directly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): e.g. 'She walked into the room and everyone stared.' — third limited observes her.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): consistent third-person pronouns, observed rather than experienced viewpoint.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Second person and perspective shift",
+                statement:
+                  "'You' narration immerses the reader; third limited observes one character.",
+              },
             ],
-            finalAnswer: "(a) Second person. (b) Immersion — reader becomes character. (c) e.g. 'She walked into the room and everyone stared.'",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): second person — 'you' addresses the reader directly as protagonist.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'you' creates immediacy and immersion — reader becomes the character; also can feel intrusive or unnatural.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): blurs reader/character boundary — reader experiences events directly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): e.g. 'She walked into the room and everyone stared.' — third limited observes her.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): consistent third-person pronouns, observed rather than experienced viewpoint.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) Second person. (b) Immersion — reader becomes character. (c) e.g. 'She walked into the room and everyone stared.'",
           },
         },
         {
@@ -340,8 +679,21 @@ export const lesson11: Lesson = {
             parts: [{ label: "Answer", answer: 2 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Perspective shifts", statement: "Each change of vantage point is a shift." }],
-            steps: [{ reasoning: "Criterion A (Analysing): line 1 first person ('I'), line 2 switches to 'he' (her view), line 3 omniscient-neutral — 2 shifts.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Perspective shifts",
+                statement: "Each change of vantage point is a shift.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): line 1 first person ('I'), line 2 switches to 'he' (her view), line 3 omniscient-neutral — 2 shifts.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "2",
           },
         },
@@ -361,14 +713,32 @@ export const lesson11: Lesson = {
               { id: "a", text: "First-person narration" },
               { id: "b", text: "A stage direction" },
               { id: "c", text: "Direct speech" },
-              { id: "d", text: "Free indirect discourse — third person adopting a character's unspoken thoughts" },
+              {
+                id: "d",
+                text: "Free indirect discourse — third person adopting a character's unspoken thoughts",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Free indirect discourse", statement: "Third-person narration coloured by a character's thoughts and voice." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'she wouldn't admit it' reads like her private thought in third person — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(d)** Free indirect discourse — third person adopting a character's unspoken thoughts",
+            principles: [
+              {
+                kind: "technique",
+                name: "Free indirect discourse",
+                statement:
+                  "Third-person narration coloured by a character's thoughts and voice.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'she wouldn't admit it' reads like her private thought in third person — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Free indirect discourse — third person adopting a character's unspoken thoughts",
           },
         },
         {
@@ -377,21 +747,74 @@ export const lesson11: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the perspective in: 'We were the lucky ones, my sister and I. We ran before the sirens.'", marks: 1 },
-            { label: "b", prompt: "Explain how this perspective creates solidarity or distance for the reader.", marks: 2 },
-            { label: "c", prompt: "What information would an omniscient version add that this cannot?", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the perspective in: 'We were the lucky ones, my sister and I. We ran before the sirens.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain how this perspective creates solidarity or distance for the reader.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What information would an omniscient version add that this cannot?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Collective first person", statement: "'We' narration creates shared experience and group identity." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): first person plural — 'we' — narrator speaks for a group.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'we' creates solidarity — reader joins the group experience; also can create distance if reader is not part of 'we'.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'my sister and I' shows the 'we' is specific — intimacy plus group belonging.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): omniscient could show other characters' reactions, the cause of the sirens, events beyond the group's view.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): breadth vs intimacy trade-off — 'we' limits knowledge to the group but deepens shared experience.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Collective first person",
+                statement:
+                  "'We' narration creates shared experience and group identity.",
+              },
             ],
-            finalAnswer: "(a) First person plural. (b) Solidarity through shared 'we'. (c) Omniscient adds other viewpoints and wider context.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): first person plural — 'we' — narrator speaks for a group.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'we' creates solidarity — reader joins the group experience; also can create distance if reader is not part of 'we'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'my sister and I' shows the 'we' is specific — intimacy plus group belonging.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): omniscient could show other characters' reactions, the cause of the sirens, events beyond the group's view.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): breadth vs intimacy trade-off — 'we' limits knowledge to the group but deepens shared experience.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) First person plural. (b) Solidarity through shared 'we'. (c) Omniscient adds other viewpoints and wider context.",
           },
         },
       ],
@@ -399,7 +822,8 @@ export const lesson11: Lesson = {
     {
       id: "mll5-u1-voice-style",
       title: "Voice, tone and style",
-      skill: "Analyse how an author's voice — diction, syntax, tone — creates distinctive style and meaning.",
+      skill:
+        "Analyse how an author's voice — diction, syntax, tone — creates distinctive style and meaning.",
       lesson: {
         sections: [
           {
@@ -416,11 +840,16 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Voice components", statement: "Voice = Diction + Syntax + Tone + Attitude." },
+          {
+            name: "Voice components",
+            statement: "Voice = Diction + Syntax + Tone + Attitude.",
+          },
         ],
         workedExample: {
-          problem: "'The corpse lay there, stiff and gray. Life, that brief spark, had guttered out.' vs 'Grandpa died yesterday.' — Compare voices.",
-          solution: "First = literary, metaphorical ('spark', 'guttered out'), formal; second = plain, direct, colloquial — very different voices for different purposes.",
+          problem:
+            "'The corpse lay there, stiff and gray. Life, that brief spark, had guttered out.' vs 'Grandpa died yesterday.' — Compare voices.",
+          solution:
+            "First = literary, metaphorical ('spark', 'guttered out'), formal; second = plain, direct, colloquial — very different voices for different purposes.",
         },
       },
       questions: [
@@ -440,8 +869,21 @@ export const lesson11: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Voice", statement: "Voice = diction + syntax + tone + attitude." }],
-            steps: [{ reasoning: "Criterion A (Analysing): voice from word choice/structure/attitude — (b).", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Voice",
+                statement: "Voice = diction + syntax + tone + attitude.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): voice from word choice/structure/attitude — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "**(b)** Word choice, sentence structure and attitude",
           },
         },
@@ -457,12 +899,30 @@ export const lesson11: Lesson = {
           stem: "Compare the diction — how does word choice create different voices?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Diction and voice", statement: "Formal/literary diction vs colloquial creates different voices." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A uses formal/literary diction — 'rheumy', 'scanning', 'familiar faces' — elevated, descriptive.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion D (Using language): B uses colloquial — 'old guy', 'squinting', 'people he knew' — casual, accessible; different voice, same content.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Diction and voice",
+                statement:
+                  "Formal/literary diction vs colloquial creates different voices.",
+              },
             ],
-            finalAnswer: "A = literary diction ('rheumy', 'scanning'); B = colloquial ('guy', 'squinting') — different voices, same scene.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A uses formal/literary diction — 'rheumy', 'scanning', 'familiar faces' — elevated, descriptive.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): B uses colloquial — 'old guy', 'squinting', 'people he knew' — casual, accessible; different voice, same content.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "A = literary diction ('rheumy', 'scanning'); B = colloquial ('guy', 'squinting') — different voices, same scene.",
           },
         },
         {
@@ -477,13 +937,36 @@ export const lesson11: Lesson = {
           stem: "Analyse the tone — what attitude does the writer convey and how?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Tone analysis", statement: "Tone = attitude conveyed through word choice and structure." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'Oh, splendid', 'How thrilling' — positive words used ironically to express negativity.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'dreary existence' reveals true attitude — bored, cynical.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): contrast between surface praise and underlying complaint creates irony — tone is sarcastic.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Tone analysis",
+                statement:
+                  "Tone = attitude conveyed through word choice and structure.",
+              },
             ],
-            finalAnswer: "Sarcastic/cynical tone — positive words ('splendid', 'thrilling') used ironically to express boredom.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Oh, splendid', 'How thrilling' — positive words used ironically to express negativity.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'dreary existence' reveals true attitude — bored, cynical.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): contrast between surface praise and underlying complaint creates irony — tone is sarcastic.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Sarcastic/cynical tone — positive words ('splendid', 'thrilling') used ironically to express boredom.",
           },
         },
         {
@@ -492,21 +975,71 @@ export const lesson11: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the tone in: 'What a lovely day. The rain hasn't stopped for three days.'", marks: 1 },
-            { label: "b", prompt: "Explain the technique used to create this tone.", marks: 2 },
-            { label: "c", prompt: "Rewrite it to convey genuine happiness instead.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the tone in: 'What a lovely day. The rain hasn't stopped for three days.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain the technique used to create this tone.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Rewrite it to convey genuine happiness instead.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Tone through irony", statement: "Positive words + negative content = ironic tone." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): ironic/sarcastic tone — 'lovely day' contradicted by rain complaint.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): irony — positive statement ('lovely') clashes with negative reality (rain) — creates sarcasm.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): reader recognizes the contradiction — tone emerges from the gap between words and meaning.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): genuine version — e.g. 'What a lovely day — I love the rain!' or 'It's pouring, but I don't mind.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): removes irony, uses consistent positive language.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Tone through irony",
+                statement: "Positive words + negative content = ironic tone.",
+              },
             ],
-            finalAnswer: "(a) Ironic/sarcastic. (b) Positive words clash with negative content. (c) e.g. 'What a lovely day — I love the rain!'",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): ironic/sarcastic tone — 'lovely day' contradicted by rain complaint.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): irony — positive statement ('lovely') clashes with negative reality (rain) — creates sarcasm.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): reader recognizes the contradiction — tone emerges from the gap between words and meaning.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): genuine version — e.g. 'What a lovely day — I love the rain!' or 'It's pouring, but I don't mind.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): removes irony, uses consistent positive language.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) Ironic/sarcastic. (b) Positive words clash with negative content. (c) e.g. 'What a lovely day — I love the rain!'",
           },
         },
         {
@@ -525,8 +1058,21 @@ export const lesson11: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Diction", statement: "Diction = word choice." }],
-            steps: [{ reasoning: "Criterion D (Using language): diction = word choice — (b).", marks: 1, markCode: "D" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Diction",
+                statement: "Diction = word choice.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion D (Using language): diction = word choice — (b).",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
             finalAnswer: "**(a)** Word choice",
           },
         },
@@ -545,8 +1091,21 @@ export const lesson11: Lesson = {
             parts: [{ label: "Answer", answer: 2 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Rhetorical questions", statement: "Questions without expected answers create effect." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'Who could have predicted this?' and 'Why did it have to rain?' — 2 questions; 'What a day' is exclamatory, not a question.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Rhetorical questions",
+                statement: "Questions without expected answers create effect.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Who could have predicted this?' and 'Why did it have to rain?' — 2 questions; 'What a day' is exclamatory, not a question.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "2",
           },
         },
@@ -559,16 +1118,34 @@ export const lesson11: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The spelling" },
-              { id: "b", text: "The connotation — 'slim' is positive, 'skinny' is negative" },
+              {
+                id: "b",
+                text: "The connotation — 'slim' is positive, 'skinny' is negative",
+              },
               { id: "c", text: "The literal dictionary meaning" },
               { id: "d", text: "The grammar" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Connotation", statement: "Emotional associations attached to a word beyond its literal meaning." }],
-            steps: [{ reasoning: "Criterion D (Using language): same denotation, different connotation — 'slim' positive, 'skinny' negative — (b).", marks: 1, markCode: "D" }],
-            finalAnswer: "**(b)** The connotation — 'slim' is positive, 'skinny' is negative",
+            principles: [
+              {
+                kind: "definition",
+                name: "Connotation",
+                statement:
+                  "Emotional associations attached to a word beyond its literal meaning.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion D (Using language): same denotation, different connotation — 'slim' positive, 'skinny' negative — (b).",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "**(b)** The connotation — 'slim' is positive, 'skinny' is negative",
           },
         },
         {
@@ -592,8 +1169,22 @@ export const lesson11: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Tone", statement: "Tone = writer's attitude, conveyed through word choice and phrasing." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'unforeseen circumstances', 'postponed', 'inconvenience' — formal, impersonal — (b).", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Tone",
+                statement:
+                  "Tone = writer's attitude, conveyed through word choice and phrasing.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'unforeseen circumstances', 'postponed', 'inconvenience' — formal, impersonal — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "**(b)** Formal, impersonal and bureaucratic",
           },
         },
@@ -611,16 +1202,37 @@ export const lesson11: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Both are equally formal" },
-              { id: "b", text: "Version A — 'commotion' and 'extraordinary' are formal" },
+              {
+                id: "b",
+                text: "Version A — 'commotion' and 'extraordinary' are formal",
+              },
               { id: "c", text: "Neither is informal" },
-              { id: "d", text: "Version B — 'mad scene', 'what a' are colloquial" },
+              {
+                id: "d",
+                text: "Version B — 'mad scene', 'what a' are colloquial",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Register and diction", statement: "Formal vs colloquial diction creates different voices." }],
-            steps: [{ reasoning: "Criterion D (Using language): B uses colloquial 'mad scene' — informal voice — (b).", marks: 1, markCode: "D" }],
-            finalAnswer: "**(d)** Version B — 'mad scene', 'what a' are colloquial",
+            principles: [
+              {
+                kind: "technique",
+                name: "Register and diction",
+                statement:
+                  "Formal vs colloquial diction creates different voices.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion D (Using language): B uses colloquial 'mad scene' — informal voice — (b).",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Version B — 'mad scene', 'what a' are colloquial",
           },
         },
         {
@@ -635,12 +1247,30 @@ export const lesson11: Lesson = {
           stem: "Compare the voice of these two versions — what does each signal about the employer?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Voice and register", statement: "Formal vs direct language constructs different institutional voices." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A uses formal, impersonal diction — 'candidates', 'commence', 'appointed' — bureaucratic, distant voice.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion D (Using language): B uses direct second person — 'You'll start' — friendlier, more personal voice.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Voice and register",
+                statement:
+                  "Formal vs direct language constructs different institutional voices.",
+              },
             ],
-            finalAnswer: "A = formal/bureaucratic voice; B = direct/personal voice — different employer identities.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A uses formal, impersonal diction — 'candidates', 'commence', 'appointed' — bureaucratic, distant voice.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): B uses direct second person — 'You'll start' — friendlier, more personal voice.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "A = formal/bureaucratic voice; B = direct/personal voice — different employer identities.",
           },
         },
         {
@@ -658,8 +1288,22 @@ export const lesson11: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Hyperbole and tone", statement: "Excessive praise can signal irony rather than sincerity." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'triumph', 'towering', 'never been the same' — 3 absolute praise words; their excess suggests sarcasm.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Hyperbole and tone",
+                statement:
+                  "Excessive praise can signal irony rather than sincerity.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'triumph', 'towering', 'never been the same' — 3 absolute praise words; their excess suggests sarcasm.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -679,8 +1323,22 @@ export const lesson11: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Formal register", statement: "Formal language is precise, impersonal and follows conventions." }],
-            steps: [{ reasoning: "Criterion D (Using language): 'I am going to purchase' — formal verbs, no contractions — (b).", marks: 1, markCode: "D" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Formal register",
+                statement:
+                  "Formal language is precise, impersonal and follows conventions.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion D (Using language): 'I am going to purchase' — formal verbs, no contractions — (b).",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
             finalAnswer: "**(a)** 'I am going to purchase a meal.'",
           },
         },
@@ -690,21 +1348,73 @@ export const lesson11: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the tone in: 'Well, that went exactly as planned.' (said after a disaster)", marks: 1 },
-            { label: "b", prompt: "Name the technique creating this tone.", marks: 2 },
-            { label: "c", prompt: "Rewrite the line to convey the same situation sincerely.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the tone in: 'Well, that went exactly as planned.' (said after a disaster)",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name the technique creating this tone.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite the line to convey the same situation sincerely.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Verbal irony", statement: "Positive words used to mean the opposite create ironic tone." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): ironic — 'exactly as planned' contradicts the disaster.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): verbal irony — saying the opposite of what is meant.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): understatement amplifies the irony — 'exactly as planned' is mild praise for failure.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): sincere version — e.g. 'That went terribly — nothing went as planned.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): removes irony, uses direct negative language matching the situation.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Verbal irony",
+                statement:
+                  "Positive words used to mean the opposite create ironic tone.",
+              },
             ],
-            finalAnswer: "(a) Ironic. (b) Verbal irony/understatement. (c) e.g. 'That went terribly — nothing went as planned.'",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): ironic — 'exactly as planned' contradicts the disaster.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): verbal irony — saying the opposite of what is meant.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): understatement amplifies the irony — 'exactly as planned' is mild praise for failure.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): sincere version — e.g. 'That went terribly — nothing went as planned.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): removes irony, uses direct negative language matching the situation.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) Ironic. (b) Verbal irony/understatement. (c) e.g. 'That went terribly — nothing went as planned.'",
           },
         },
         {
@@ -722,8 +1432,21 @@ export const lesson11: Lesson = {
             parts: [{ label: "Answer", answer: 3 }],
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Imperatives and pace", statement: "Commands create urgency and drive pace." }],
-            steps: [{ reasoning: "Criterion D (Using language): 'Run.', 'Now.', 'Don't look back.' — 3 imperatives; short syntax creates urgency.", marks: 1, markCode: "D" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Imperatives and pace",
+                statement: "Commands create urgency and drive pace.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion D (Using language): 'Run.', 'Now.', 'Don't look back.' — 3 imperatives; short syntax creates urgency.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -742,15 +1465,32 @@ export const lesson11: Lesson = {
             choices: [
               { id: "a", text: "Ironic and joking" },
               { id: "b", text: "Neutral and factual" },
-              { id: "c", text: "Formal but angry — 'utter disappointment' is a strong negative judgement" },
+              {
+                id: "c",
+                text: "Formal but angry — 'utter disappointment' is a strong negative judgement",
+              },
               { id: "d", text: "Casual and friendly" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Tone analysis", statement: "Formal register can still carry strong emotion." }],
-            steps: [{ reasoning: "Criterion A (Analysing): formal structure ('Dear Sir') + 'utter disappointment' = formal but angry — (b).", marks: 1, markCode: "A" }],
-            finalAnswer: "**(c)** Formal but angry — 'utter disappointment' is a strong negative judgement",
+            principles: [
+              {
+                kind: "technique",
+                name: "Tone analysis",
+                statement: "Formal register can still carry strong emotion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): formal structure ('Dear Sir') + 'utter disappointment' = formal but angry — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Formal but angry — 'utter disappointment' is a strong negative judgement",
           },
         },
         {
@@ -759,21 +1499,72 @@ export const lesson11: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify two diction choices in: 'The professor pontificated for an hour.'", marks: 1 },
-            { label: "b", prompt: "What connotation does 'pontificated' carry?", marks: 2 },
-            { label: "c", prompt: "Rewrite the sentence neutrally and explain what changes.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify two diction choices in: 'The professor pontificated for an hour.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "What connotation does 'pontificated' carry?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite the sentence neutrally and explain what changes.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Loaded diction", statement: "Word choice carries attitude through connotation." }],
-            steps: [
-              { part: "a", reasoning: "Criterion D (Using language): 'pontificated' — unusual, elevated verb; 'for an hour' — implies excessive length.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'pontificated' connotes self-important, pompous speech — suggests the professor is tedious or arrogant.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): choosing this word over 'spoke' or 'lectured' reveals the writer's critical attitude.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): neutral rewrite — e.g. 'The professor spoke for an hour.'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion A (Analysing): neutral version removes judgement — reader no longer guided to see the speech negatively.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Loaded diction",
+                statement: "Word choice carries attitude through connotation.",
+              },
             ],
-            finalAnswer: "(a) 'Pontificated', 'for an hour'. (b) Connotes pompous, tedious speech. (c) e.g. 'The professor spoke for an hour' — removes judgement.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D (Using language): 'pontificated' — unusual, elevated verb; 'for an hour' — implies excessive length.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'pontificated' connotes self-important, pompous speech — suggests the professor is tedious or arrogant.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): choosing this word over 'spoke' or 'lectured' reveals the writer's critical attitude.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): neutral rewrite — e.g. 'The professor spoke for an hour.'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): neutral version removes judgement — reader no longer guided to see the speech negatively.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 'Pontificated', 'for an hour'. (b) Connotes pompous, tedious speech. (c) e.g. 'The professor spoke for an hour' — removes judgement.",
           },
         },
       ],

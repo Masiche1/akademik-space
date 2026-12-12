@@ -69,598 +69,607 @@ export const lesson501: Lesson = {
         ],
       },
       questions: [
-    {
-      id: "cieihs-u5-pc-q1",
-      difficulty: "foundation",
-      totalMarks: 1,
-      stem: "What is a 'proxy conflict' in the context of the Cold War?",
-      response: {
-        type: "mcq",
-        choices: [
-          {
-            id: "a",
-            text: "A regional conflict where superpowers support opposing sides without direct war",
+        {
+          id: "cieihs-u5-pc-q1",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What is a 'proxy conflict' in the context of the Cold War?",
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "A regional conflict where superpowers support opposing sides without direct war",
+              },
+              { id: "b", text: "A diplomatic negotiation between allies" },
+              { id: "c", text: "A nuclear weapons test" },
+              {
+                id: "d",
+                text: "A war fought between the US and USSR directly",
+              },
+            ],
+            correctChoiceId: "a",
           },
-          { id: "b", text: "A diplomatic negotiation between allies" },
-          { id: "c", text: "A nuclear weapons test" },
-          { id: "d", text: "A war fought between the US and USSR directly" },
-        ],
-        correctChoiceId: "a",
-      },
-      markscheme: {
-        principles: [
-          {
-            kind: "definition",
-            name: "Proxy conflict",
-            statement: "Regional conflict backed by superpowers.",
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Proxy conflict",
+                statement: "Regional conflict backed by superpowers.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A proxy conflict is a regional war where superpowers arm and support opposing sides while avoiding direct confrontation.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "**(a)** A regional conflict where superpowers support opposing sides without direct war",
           },
-        ],
-        steps: [
-          {
-            reasoning:
-              "A proxy conflict is a regional war where superpowers arm and support opposing sides while avoiding direct confrontation.",
-            marks: 1,
-            markCode: "M",
+        },
+        {
+          id: "cieihs-u5-pc-q2",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "State when the Korean War began and when the armistice was signed.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Korean War dates",
+                statement: "1950-1953.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "North Korea invaded the South in June 1950.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The armistice was signed in July 1953.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "June 1950 to July 1953",
           },
-        ],
-        finalAnswer:
-          "**(a)** A regional conflict where superpowers support opposing sides without direct war",
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q2",
-      difficulty: "foundation",
-      totalMarks: 2,
-      stem: "State when the Korean War began and when the armistice was signed.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "definition",
-            name: "Korean War dates",
-            statement: "1950-1953.",
+        },
+        {
+          id: "cieihs-u5-pc-q3",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "At which parallel was Korea divided after 1945?",
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "49th parallel" },
+              { id: "b", text: "Equator" },
+              { id: "c", text: "38th parallel" },
+              { id: "d", text: "17th parallel" },
+            ],
+            correctChoiceId: "c",
           },
-        ],
-        steps: [
-          {
-            reasoning: "North Korea invaded the South in June 1950.",
-            marks: 1,
-            markCode: "M",
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "38th parallel",
+                statement: "Division of Korea.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Korea was divided at the 38th parallel into Soviet and US occupation zones.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "**(c)** 38th parallel",
           },
-          {
-            reasoning: "The armistice was signed in July 1953.",
-            marks: 1,
-            markCode: "M",
+        },
+        {
+          id: "cieihs-u5-pc-q4",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "How many months did the Berlin Airlift last?",
+          response: { type: "numeric", parts: [{ label: "a", answer: 11 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Berlin Airlift",
+                statement: "11 months of supply.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The airlift supplied West Berlin for 11 months (June 1948 to May 1949).",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "11",
           },
-        ],
-        finalAnswer: "June 1950 to July 1953",
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q3",
-      difficulty: "foundation",
-      totalMarks: 1,
-      stem: "At which parallel was Korea divided after 1945?",
-      response: {
-        type: "mcq",
-        choices: [
-          { id: "a", text: "49th parallel" },
-          { id: "b", text: "Equator" },
-          { id: "c", text: "38th parallel" },
-          { id: "d", text: "17th parallel" },
-        ],
-        correctChoiceId: "c",
-      },
-      markscheme: {
-        principles: [
-          {
-            kind: "definition",
-            name: "38th parallel",
-            statement: "Division of Korea.",
+        },
+        {
+          id: "cieihs-u5-pc-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "In which year was the Berlin Wall built?",
+          response: { type: "numeric", parts: [{ label: "a", answer: 1961 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Berlin Wall",
+                statement: "Built 1961.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "East Germany built the Wall in August 1961 to stop refugee flight to the West.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "1961",
           },
-        ],
-        steps: [
-          {
-            reasoning:
-              "Korea was divided at the 38th parallel into Soviet and US occupation zones.",
-            marks: 1,
-            markCode: "M",
+        },
+        {
+          id: "cieihs-u5-pc-q6",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Explain how the Berlin Blockade demonstrated the limits of Soviet power.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Berlin Blockade",
+                statement: "Airlift defeated the blockade.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The USSR cut land links to West Berlin expecting the city to be starved into submission.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The Western Allies supplied the city entirely by air — up to 4,500 tonnes daily at the peak.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The blockade failed after 11 months, showing the USSR could not force the West out of Berlin.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Airlift resupply made the blockade unworkable, embarrassing the USSR.",
+            commonErrors: [
+              "Claiming the blockade succeeded.",
+              "Omitting the airlift response.",
+            ],
           },
-        ],
-        finalAnswer: "**(c)** 38th parallel",
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q4",
-      difficulty: "foundation",
-      totalMarks: 1,
-      stem: "How many months did the Berlin Airlift last?",
-      response: { type: "numeric", parts: [{ label: "a", answer: 11 }] },
-      markscheme: {
-        principles: [
-          {
-            kind: "definition",
-            name: "Berlin Airlift",
-            statement: "11 months of supply.",
+        },
+        {
+          id: "cieihs-u5-pc-q7",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Explain why the Korean War ended in a stalemate rather than a clear victory for either side.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Korean stalemate",
+                statement: "Armistice near original border.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Chinese intervention in late 1950 pushed UN forces back below the 38th parallel.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Neither side could achieve total victory: the North could not conquer the South, and the South/UN could not reunify Korea under a non-communist government.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The July 1953 armistice froze the front near its starting point — a military draw.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Neither side could win outright, so an armistice restored the status quo.",
+            commonErrors: ["Saying the South won or the North won decisively."],
           },
-        ],
-        steps: [
-          {
-            reasoning:
-              "The airlift supplied West Berlin for 11 months (June 1948 to May 1949).",
-            marks: 1,
-            markCode: "M",
+        },
+        {
+          id: "cieihs-u5-pc-q8",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Describe the role of China in the Korean War.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Chinese intervention",
+                statement: "'Volunteers' crossed the Yalu in late 1950.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "As UN forces advanced toward the Chinese border, China sent 'volunteer' forces across the Yalu River in October-November 1950.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Chinese intervention forced a UN retreat and turned the war into a stalemate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It demonstrated China's willingness to fight the West directly and secured North Korea as a buffer ally.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "China intervened to save North Korea and push UN forces back, creating the stalemate.",
+            commonErrors: ["Claiming China declared war formally."],
           },
-        ],
-        finalAnswer: "11",
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q5",
-      difficulty: "core",
-      totalMarks: 1,
-      stem: "In which year was the Berlin Wall built?",
-      response: { type: "numeric", parts: [{ label: "a", answer: 1961 }] },
-      markscheme: {
-        principles: [
-          { kind: "definition", name: "Berlin Wall", statement: "Built 1961." },
-        ],
-        steps: [
-          {
-            reasoning:
-              "East Germany built the Wall in August 1961 to stop refugee flight to the West.",
-            marks: 1,
-            markCode: "M",
+        },
+        {
+          id: "cieihs-u5-pc-q9",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Explain why Vietnam became a major Cold War proxy conflict.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Vietnam proxy",
+                statement: "Containment + decolonisation clash.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "After France's defeat at Dien Bien Phu (1954), Vietnam was divided at the 17th parallel between a communist North and US-backed South.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The US applied containment, escalating from advisers to over 500,000 troops by 1968.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The North, backed by the USSR and China, fought a guerrilla war that US firepower could not defeat, making Vietnam the longest proxy conflict.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Containment doctrine plus decolonisation made Vietnam the Cold War's longest proxy war.",
+            commonErrors: [
+              "Treating Vietnam as a purely civil war without superpower dimensions.",
+            ],
           },
-        ],
-        finalAnswer: "1961",
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q6",
-      difficulty: "core",
-      totalMarks: 3,
-      stem: "Explain how the Berlin Blockade demonstrated the limits of Soviet power.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "principle",
-            name: "Berlin Blockade",
-            statement: "Airlift defeated the blockade.",
+        },
+        {
+          id: "cieihs-u5-pc-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which battle ended French colonial rule in Vietnam in 1954?",
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Tet Offensive" },
+              { id: "b", text: "Battle of the Bulge" },
+              { id: "c", text: "Battle of Saigon" },
+              { id: "d", text: "Dien Bien Phu" },
+            ],
+            correctChoiceId: "d",
           },
-        ],
-        steps: [
-          {
-            reasoning:
-              "The USSR cut land links to West Berlin expecting the city to be starved into submission.",
-            marks: 1,
-            markCode: "M",
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Dien Bien Phu",
+                statement: "1954 French defeat.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The Viet Minh victory at Dien Bien Phu ended French control of Indochina in 1954.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "**(d)** Dien Bien Phu",
           },
-          {
-            reasoning:
-              "The Western Allies supplied the city entirely by air — up to 4,500 tonnes daily at the peak.",
-            marks: 1,
-            markCode: "M",
+        },
+        {
+          id: "cieihs-u5-pc-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "(a) At which parallel was Vietnam divided in 1954? (b) In which year did Saigon fall to North Vietnamese forces?",
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 17 },
+              { label: "b", answer: 1975 },
+            ],
           },
-          {
-            reasoning:
-              "The blockade failed after 11 months, showing the USSR could not force the West out of Berlin.",
-            marks: 1,
-            markCode: "A",
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Vietnam division",
+                statement: "17th parallel; 1975 fall.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Vietnam was divided at the 17th parallel after the 1954 Geneva Accords.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Saigon fell in April 1975, ending the war.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "a) 17, b) 1975",
           },
-        ],
-        finalAnswer:
-          "Airlift resupply made the blockade unworkable, embarrassing the USSR.",
-        commonErrors: [
-          "Claiming the blockade succeeded.",
-          "Omitting the airlift response.",
-        ],
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q7",
-      difficulty: "core",
-      totalMarks: 3,
-      stem: "Explain why the Korean War ended in a stalemate rather than a clear victory for either side.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "principle",
-            name: "Korean stalemate",
-            statement: "Armistice near original border.",
+        },
+        {
+          id: "cieihs-u5-pc-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "What was the main method used by North Vietnamese and Viet Cong forces against US troops?",
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Conventional tank warfare" },
+              { id: "b", text: "Naval blockades only" },
+              { id: "c", text: "Diplomatic isolation" },
+              { id: "d", text: "Guerrilla warfare and the Ho Chi Minh trail" },
+            ],
+            correctChoiceId: "d",
           },
-        ],
-        steps: [
-          {
-            reasoning:
-              "Chinese intervention in late 1950 pushed UN forces back below the 38th parallel.",
-            marks: 1,
-            markCode: "M",
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Guerrilla warfare",
+                statement: "Unconventional tactics.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Viet Cong guerrillas used ambushes, tunnels and the Ho Chi Minh trail to supply forces in the South.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "**(d)** Guerrilla warfare and the Ho Chi Minh trail",
           },
-          {
-            reasoning:
-              "Neither side could achieve total victory: the North could not conquer the South, and the South/UN could not reunify Korea under a non-communist government.",
-            marks: 1,
-            markCode: "M",
+        },
+        {
+          id: "cieihs-u5-pc-q13",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "Explain why the Vietnam War was a 'quagmire' for the United States.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Vietnam quagmire",
+                statement: "Escalation without victory.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "US troop numbers escalated from advisers to over 500,000, yet victory remained elusive.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Guerrilla tactics and difficult terrain negated US technological superiority.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Domestic opposition and the Tet Offensive (1968) destroyed public support for the war.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The US was forced to withdraw and accept the unification of Vietnam under communist rule in 1975.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Escalating costs and guerrilla resistance trapped the US in a war it could not win.",
+            commonErrors: ["Describing the war as a clear US victory."],
           },
-          {
-            reasoning:
-              "The July 1953 armistice froze the front near its starting point — a military draw.",
-            marks: 1,
-            markCode: "A",
+        },
+        {
+          id: "cieihs-u5-pc-q14",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "Explain why the Soviet invasion of Afghanistan (1979) weakened the USSR.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Afghanistan",
+                statement: "Soviet 'Vietnam'.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The USSR invaded to prop up a communist government, but faced fierce mujahideen resistance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "US, Chinese and Saudi funding armed the resistance, making it a global proxy war.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The war drained Soviet resources and morale for nearly a decade.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Withdrawal in 1989 and the collapse of the Afghan communist government in 1992 contributed to the USSR's decline.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "A decade of unwinnable guerrilla war accelerated Soviet decline.",
+            commonErrors: ["Claiming the USSR won the war."],
           },
-        ],
-        finalAnswer:
-          "Neither side could win outright, so an armistice restored the status quo.",
-        commonErrors: ["Saying the South won or the North won decisively."],
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q8",
-      difficulty: "core",
-      totalMarks: 3,
-      stem: "Describe the role of China in the Korean War.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "definition",
-            name: "Chinese intervention",
-            statement: "'Volunteers' crossed the Yalu in late 1950.",
+        },
+        {
+          id: "cieihs-u5-pc-q15",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "'The Cold War was fought primarily through proxy wars rather than direct conflict.' Assess this statement.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Assessment",
+                statement: "Balanced judgement.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Thesis: proxy wars (Korea, Vietnam, Afghanistan, Angola) were the main theatre of superpower rivalry, as nuclear weapons made direct war unthinkable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Supporting evidence: superpowers armed clients, fought intelligence wars and engaged in crises such as Berlin and Cuba.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Counter-argument: the arms race, space race and diplomatic confrontation were also central — not everything was a proxy war.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Reasoned judgement: the statement is largely accurate — proxy conflicts expressed the rivalry that direct war could not.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Mostly correct — nuclear deterrence pushed rivalry into regional proxy conflicts.",
+            commonErrors: [
+              "One-sided agreement or disagreement without evidence.",
+            ],
           },
-        ],
-        steps: [
-          {
-            reasoning:
-              "As UN forces advanced toward the Chinese border, China sent 'volunteer' forces across the Yalu River in October-November 1950.",
-            marks: 1,
-            markCode: "M",
+        },
+        {
+          id: "cieihs-u5-pc-q16",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "Assess the view that the Berlin crises were the most dangerous moments of the Cold War.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Assessment",
+                statement: "Evaluate significance.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Thesis: Berlin was a genuine flashpoint — deep inside East Germany, divided and occupied, it brought superpowers face to face.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Supporting evidence: the Blockade (1948-49) and Wall (1961) each risked escalation to war; Checkpoint Charlie (1961) saw tanks face off.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Counter-argument: the Cuban Missile Crisis (1962) was far more dangerous — it brought the world closest to nuclear war.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Reasoned judgement: Berlin crises were serious but the Cuban Missile Crisis was the most dangerous moment.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Berlin was dangerous but the Cuban Missile Crisis was more so.",
+            commonErrors: ["Ignoring the Cuban Missile Crisis comparison."],
           },
-          {
-            reasoning:
-              "Chinese intervention forced a UN retreat and turned the war into a stalemate.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "It demonstrated China's willingness to fight the West directly and secured North Korea as a buffer ally.",
-            marks: 1,
-            markCode: "A",
-          },
-        ],
-        finalAnswer:
-          "China intervened to save North Korea and push UN forces back, creating the stalemate.",
-        commonErrors: ["Claiming China declared war formally."],
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q9",
-      difficulty: "core",
-      totalMarks: 3,
-      stem: "Explain why Vietnam became a major Cold War proxy conflict.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "principle",
-            name: "Vietnam proxy",
-            statement: "Containment + decolonisation clash.",
-          },
-        ],
-        steps: [
-          {
-            reasoning:
-              "After France's defeat at Dien Bien Phu (1954), Vietnam was divided at the 17th parallel between a communist North and US-backed South.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "The US applied containment, escalating from advisers to over 500,000 troops by 1968.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "The North, backed by the USSR and China, fought a guerrilla war that US firepower could not defeat, making Vietnam the longest proxy conflict.",
-            marks: 1,
-            markCode: "A",
-          },
-        ],
-        finalAnswer:
-          "Containment doctrine plus decolonisation made Vietnam the Cold War's longest proxy war.",
-        commonErrors: [
-          "Treating Vietnam as a purely civil war without superpower dimensions.",
-        ],
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q10",
-      difficulty: "core",
-      totalMarks: 1,
-      stem: "Which battle ended French colonial rule in Vietnam in 1954?",
-      response: {
-        type: "mcq",
-        choices: [
-          { id: "a", text: "Tet Offensive" },
-          { id: "b", text: "Battle of the Bulge" },
-          { id: "c", text: "Battle of Saigon" },
-          { id: "d", text: "Dien Bien Phu" },
-        ],
-        correctChoiceId: "d",
-      },
-      markscheme: {
-        principles: [
-          {
-            kind: "definition",
-            name: "Dien Bien Phu",
-            statement: "1954 French defeat.",
-          },
-        ],
-        steps: [
-          {
-            reasoning:
-              "The Viet Minh victory at Dien Bien Phu ended French control of Indochina in 1954.",
-            marks: 1,
-            markCode: "M",
-          },
-        ],
-        finalAnswer: "**(d)** Dien Bien Phu",
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q11",
-      difficulty: "core",
-      totalMarks: 2,
-      stem: "(a) At which parallel was Vietnam divided in 1954? (b) In which year did Saigon fall to North Vietnamese forces?",
-      response: {
-        type: "numeric",
-        parts: [
-          { label: "a", answer: 17 },
-          { label: "b", answer: 1975 },
-        ],
-      },
-      markscheme: {
-        principles: [
-          {
-            kind: "definition",
-            name: "Vietnam division",
-            statement: "17th parallel; 1975 fall.",
-          },
-        ],
-        steps: [
-          {
-            reasoning:
-              "Vietnam was divided at the 17th parallel after the 1954 Geneva Accords.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning: "Saigon fell in April 1975, ending the war.",
-            marks: 1,
-            markCode: "M",
-          },
-        ],
-        finalAnswer: "a) 17, b) 1975",
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q12",
-      difficulty: "core",
-      totalMarks: 1,
-      stem: "What was the main method used by North Vietnamese and Viet Cong forces against US troops?",
-      response: {
-        type: "mcq",
-        choices: [
-          { id: "a", text: "Conventional tank warfare" },
-          { id: "b", text: "Naval blockades only" },
-          { id: "c", text: "Diplomatic isolation" },
-          { id: "d", text: "Guerrilla warfare and the Ho Chi Minh trail" },
-        ],
-        correctChoiceId: "d",
-      },
-      markscheme: {
-        principles: [
-          {
-            kind: "definition",
-            name: "Guerrilla warfare",
-            statement: "Unconventional tactics.",
-          },
-        ],
-        steps: [
-          {
-            reasoning:
-              "Viet Cong guerrillas used ambushes, tunnels and the Ho Chi Minh trail to supply forces in the South.",
-            marks: 1,
-            markCode: "M",
-          },
-        ],
-        finalAnswer: "**(d)** Guerrilla warfare and the Ho Chi Minh trail",
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q13",
-      difficulty: "core",
-      totalMarks: 4,
-      stem: "Explain why the Vietnam War was a 'quagmire' for the United States.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "principle",
-            name: "Vietnam quagmire",
-            statement: "Escalation without victory.",
-          },
-        ],
-        steps: [
-          {
-            reasoning:
-              "US troop numbers escalated from advisers to over 500,000, yet victory remained elusive.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Guerrilla tactics and difficult terrain negated US technological superiority.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Domestic opposition and the Tet Offensive (1968) destroyed public support for the war.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "The US was forced to withdraw and accept the unification of Vietnam under communist rule in 1975.",
-            marks: 1,
-            markCode: "A",
-          },
-        ],
-        finalAnswer:
-          "Escalating costs and guerrilla resistance trapped the US in a war it could not win.",
-        commonErrors: ["Describing the war as a clear US victory."],
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q14",
-      difficulty: "core",
-      totalMarks: 4,
-      stem: "Explain why the Soviet invasion of Afghanistan (1979) weakened the USSR.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "principle",
-            name: "Afghanistan",
-            statement: "Soviet 'Vietnam'.",
-          },
-        ],
-        steps: [
-          {
-            reasoning:
-              "The USSR invaded to prop up a communist government, but faced fierce mujahideen resistance.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "US, Chinese and Saudi funding armed the resistance, making it a global proxy war.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "The war drained Soviet resources and morale for nearly a decade.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Withdrawal in 1989 and the collapse of the Afghan communist government in 1992 contributed to the USSR's decline.",
-            marks: 1,
-            markCode: "A",
-          },
-        ],
-        finalAnswer:
-          "A decade of unwinnable guerrilla war accelerated Soviet decline.",
-        commonErrors: ["Claiming the USSR won the war."],
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q15",
-      difficulty: "challenge",
-      totalMarks: 4,
-      stem: "'The Cold War was fought primarily through proxy wars rather than direct conflict.' Assess this statement.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "technique",
-            name: "Assessment",
-            statement: "Balanced judgement.",
-          },
-        ],
-        steps: [
-          {
-            reasoning:
-              "Thesis: proxy wars (Korea, Vietnam, Afghanistan, Angola) were the main theatre of superpower rivalry, as nuclear weapons made direct war unthinkable.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Supporting evidence: superpowers armed clients, fought intelligence wars and engaged in crises such as Berlin and Cuba.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Counter-argument: the arms race, space race and diplomatic confrontation were also central — not everything was a proxy war.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Reasoned judgement: the statement is largely accurate — proxy conflicts expressed the rivalry that direct war could not.",
-            marks: 1,
-            markCode: "A",
-          },
-        ],
-        finalAnswer:
-          "Mostly correct — nuclear deterrence pushed rivalry into regional proxy conflicts.",
-        commonErrors: ["One-sided agreement or disagreement without evidence."],
-      },
-    },
-    {
-      id: "cieihs-u5-pc-q16",
-      difficulty: "challenge",
-      totalMarks: 4,
-      stem: "Assess the view that the Berlin crises were the most dangerous moments of the Cold War.",
-      response: { type: "open" },
-      markscheme: {
-        principles: [
-          {
-            kind: "technique",
-            name: "Assessment",
-            statement: "Evaluate significance.",
-          },
-        ],
-        steps: [
-          {
-            reasoning:
-              "Thesis: Berlin was a genuine flashpoint — deep inside East Germany, divided and occupied, it brought superpowers face to face.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Supporting evidence: the Blockade (1948-49) and Wall (1961) each risked escalation to war; Checkpoint Charlie (1961) saw tanks face off.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Counter-argument: the Cuban Missile Crisis (1962) was far more dangerous — it brought the world closest to nuclear war.",
-            marks: 1,
-            markCode: "M",
-          },
-          {
-            reasoning:
-              "Reasoned judgement: Berlin crises were serious but the Cuban Missile Crisis was the most dangerous moment.",
-            marks: 1,
-            markCode: "A",
-          },
-        ],
-        finalAnswer:
-          "Berlin was dangerous but the Cuban Missile Crisis was more so.",
-        commonErrors: ["Ignoring the Cuban Missile Crisis comparison."],
-      },
-    },
+        },
       ],
     },
   ],

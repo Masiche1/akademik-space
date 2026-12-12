@@ -1,4 +1,15 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  ballStickFigure,
+  CHEM_FILL,
+  INK,
+  ionicLatticeFigure,
+  labeledFigure,
+  processFigure,
+  sCircle,
+  sLine,
+} from "../figures.ts";
 
 export const lesson212: Lesson = {
   id: "cial-c-u2-lesson-2-2",
@@ -14,13 +25,11 @@ export const lesson212: Lesson = {
     },
     {
       term: "Covalent bond",
-      definition:
-        "Shared pair of electrons between two atoms.",
+      definition: "Shared pair of electrons between two atoms.",
     },
     {
       term: "Lattice",
-      definition:
-        "Regular 3D arrangement of ions in an ionic crystal.",
+      definition: "Regular 3D arrangement of ions in an ionic crystal.",
     },
     {
       term: "Coordinate bond",
@@ -46,22 +55,68 @@ export const lesson212: Lesson = {
         sections: [
           {
             heading: "Formation",
+            figure: processFigure(
+              [
+                {
+                  title: "Na atom",
+                  subtitle: "loses 1 outer e⁻ → Na⁺",
+                  icon: "atom",
+                },
+                {
+                  title: "e⁻ transfer",
+                  subtitle: "2,8,1 → 2,8",
+                  icon: "zap",
+                },
+                {
+                  title: "Cl atom",
+                  subtitle: "gains e⁻ → Cl⁻",
+                  icon: "atom",
+                },
+                {
+                  title: "Na⁺ + Cl⁻",
+                  subtitle: "ionic lattice",
+                  icon: "network",
+                },
+              ],
+              {
+                caption:
+                  "Electron transfer in NaCl: sodium donates its outer electron to chlorine; the ions then attract in a lattice.",
+              },
+            ),
             body: "Metals lose electrons to form cations; non-metals gain electrons to form anions. The compound is neutral overall: $Na^+$ and $Cl^-$ combine as $NaCl$; $Mg^{2+}$ needs two $Cl^-$ for $MgCl_2$. Strong electrostatic forces hold ions in a giant lattice.",
           },
           {
             heading: "Properties",
+            figure: ionicLatticeFigure({
+              cation: "Na⁺",
+              anion: "Cl⁻",
+              caption:
+                "Ionic lattice: alternating cations and anions held by strong electrostatic attraction in all directions — this controls mp, brittleness and conduction.",
+            }),
             body: "High melting points (strong ionic bonds throughout lattice), conduct electricity when molten or aqueous (free ions) but not solid, brittle (like charges align and repel when layers shift), soluble in polar solvents.",
           },
           {
             heading: "Electron diagrams",
+            figure: acctTable(
+              ["Species", "Outer-shell arrangement", "Comment"],
+              [
+                ["Na", "2,8,1", "loses 1 e⁻ to fill shell 2"],
+                ["Na⁺", "2,8", "stable — like neon"],
+                ["Cl", "2,8,7", "needs 1 e⁻ to fill shell 3"],
+                ["Cl⁻", "2,8,8", "stable — like argon"],
+              ],
+              {
+                caption:
+                  "Dot-and-cross logic: transfer continues until both ions have full outer shells.",
+              },
+            ),
             body: "$Na$ ($2,8,1$) transfers its outer electron to $Cl$ ($2,8,7$), giving $Na^+$ ($2,8$) and $Cl^-$ ($2,8,8$). Write dot-and-cross diagrams showing only outer-shell electrons.",
           },
         ],
         keyFormulas: [
           {
             name: "Ionic formula",
-            statement:
-              "Total positive charge = total negative charge.",
+            statement: "Total positive charge = total negative charge.",
           },
           {
             name: "Lattice",
@@ -71,6 +126,17 @@ export const lesson212: Lesson = {
         ],
         workedExample: {
           problem: "Why does $MgO$ have a higher melting point than $NaCl$?",
+          figure: acctTable(
+            ["Ionic compound", "Ion charges", "Lattice attraction", "mp"],
+            [
+              ["$NaCl$", "$Na^+$ / $Cl^-$", "weaker", "lower"],
+              ["$MgO$", "$Mg^{2+}$ / $O^{2-}$", "stronger", "higher"],
+            ],
+            {
+              caption:
+                "Higher ion charges in MgO give a much stronger lattice — more energy to melt.",
+            },
+          ),
           solution:
             "$Mg^{2+}$ and $O^{2-}$ have higher charges than $Na^+$ and $Cl^-$, so stronger electrostatic attraction — more energy to overcome.",
         },
@@ -132,9 +198,18 @@ export const lesson212: Lesson = {
                 statement: "Total positive = total negative charge.",
               },
             ],
-            steps: [{ reasoning: "$+2$ and $-2$ balance in a 1:1 ratio, giving $MgO$.", marks: 1, markCode: "A" }],
+            steps: [
+              {
+                reasoning:
+                  "$+2$ and $-2$ balance in a 1:1 ratio, giving $MgO$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$MgO$",
-            commonErrors: ["Writing $Mg_2O$ or $MgO_2$ — charges already balance."],
+            commonErrors: [
+              "Writing $Mg_2O$ or $MgO_2$ — charges already balance.",
+            ],
           },
         },
         {
@@ -153,12 +228,14 @@ export const lesson212: Lesson = {
             ],
             steps: [
               {
-                reasoning: "In solid, ions are fixed in the lattice — cannot move.",
+                reasoning:
+                  "In solid, ions are fixed in the lattice — cannot move.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "When molten, lattice breaks and ions become mobile.",
+                reasoning:
+                  "When molten, lattice breaks and ions become mobile.",
                 marks: 1,
                 markCode: "M",
               },
@@ -185,7 +262,8 @@ export const lesson212: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Describe the formation of sodium chloride from sodium and chlorine atoms.",
+              prompt:
+                "Describe the formation of sodium chloride from sodium and chlorine atoms.",
               marks: 3,
             },
             {
@@ -265,12 +343,14 @@ export const lesson212: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Like charges align $\\to$ repulsion $\\to$ crystal shatters.",
+                reasoning:
+                  "Like charges align $\\to$ repulsion $\\to$ crystal shatters.",
                 marks: 1,
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) transfer+lattice (b) [Ne], [Ar] (c) strong lattice (d) like-charge repulsion",
+            finalAnswer:
+              "(a) transfer+lattice (b) [Ne], [Ar] (c) strong lattice (d) like-charge repulsion",
           },
         },
         {
@@ -289,8 +369,20 @@ export const lesson212: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "law", name: "Charge balance", statement: "Total positive = total negative." }],
-            steps: [{ reasoning: "Mg2+ needs two Cl- ions.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "law",
+                name: "Charge balance",
+                statement: "Total positive = total negative.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Mg2+ needs two Cl- ions.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$MgCl_2$",
           },
         },
@@ -299,11 +391,25 @@ export const lesson212: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "How many chloride ions are needed to balance one $Ca^{2+}$ ion in an ionic compound?",
-          response: { type: "numeric", parts: [{ label: "Cl- ions", answer: 2 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Cl- ions", answer: 2 }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "Charge balance", statement: "Charges must sum to zero." }],
+            principles: [
+              {
+                kind: "law",
+                name: "Charge balance",
+                statement: "Charges must sum to zero.",
+              },
+            ],
             steps: [
-              { reasoning: "Each Cl- has charge -1; Ca2+ needs two of them.", working: "+2-2=0", marks: 1, markCode: "M" },
+              {
+                reasoning: "Each Cl- has charge -1; Ca2+ needs two of them.",
+                working: "+2-2=0",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Number of Cl- ions = 2.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$2$",
@@ -316,10 +422,25 @@ export const lesson212: Lesson = {
           stem: "Describe the electron transfer that occurs when sodium reacts with chlorine.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "definition", name: "Ionic bond", statement: "Electron transfer forms ions." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Ionic bond",
+                statement: "Electron transfer forms ions.",
+              },
+            ],
             steps: [
-              { reasoning: "Na loses its outer electron to form Na+.", marks: 1, markCode: "M" },
-              { reasoning: "Cl gains that electron to form Cl-; ions attract in a lattice.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Na loses its outer electron to form Na+.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cl gains that electron to form Cl-; ions attract in a lattice.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Na -> Na+ + e-; Cl + e- -> Cl-",
           },
@@ -329,13 +450,59 @@ export const lesson212: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "How many electrons are transferred in total when one $Mg^{2+}$ ion and one $O^{2-}$ ion are formed from neutral atoms?",
-          response: { type: "numeric", parts: [{ label: "electrons", answer: 4, unit: "e" }] },
+          figure: processFigure(
+            [
+              {
+                title: "Mg → Mg²⁺",
+                subtitle: "loses 2 e⁻",
+                icon: "atom",
+              },
+              {
+                title: "O → O²⁻",
+                subtitle: "gains 2 e⁻",
+                icon: "atom",
+              },
+              {
+                title: "Total",
+                subtitle: "2 lost + 2 gained",
+                icon: "calculator",
+              },
+            ],
+            {
+              caption:
+                "Count every electron that changes owner — losses plus gains.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [{ label: "electrons", answer: 4, unit: "e" }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "Electron transfer", statement: "Count electrons lost plus electrons gained." }],
+            principles: [
+              {
+                kind: "law",
+                name: "Electron transfer",
+                statement: "Count electrons lost plus electrons gained.",
+              },
+            ],
             steps: [
-              { reasoning: "Mg loses 2 electrons.", working: "2", marks: 1, markCode: "M" },
-              { reasoning: "O gains 2 electrons.", working: "2", marks: 1, markCode: "M" },
-              { reasoning: "Total electrons transferred = 4.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Mg loses 2 electrons.",
+                working: "2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "O gains 2 electrons.",
+                working: "2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total electrons transferred = 4.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$4$",
           },
@@ -356,8 +523,21 @@ export const lesson212: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "property", name: "Ionic conduction", statement: "Mobile ions are required." }],
-            steps: [{ reasoning: "Molten or aqueous ionic compounds have mobile ions.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "property",
+                name: "Ionic conduction",
+                statement: "Mobile ions are required.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Molten or aqueous ionic compounds have mobile ions.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Molten or aqueous",
           },
         },
@@ -368,11 +548,29 @@ export const lesson212: Lesson = {
           stem: "Explain why ionic crystals are brittle.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Brittleness", statement: "Like charges repel when layers shift." }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Brittleness",
+                statement: "Like charges repel when layers shift.",
+              },
+            ],
             steps: [
-              { reasoning: "A sharp blow shifts layers of ions.", marks: 1, markCode: "M" },
-              { reasoning: "Like charges become aligned and repel strongly.", marks: 1, markCode: "M" },
-              { reasoning: "The crystal shatters instead of bending.", marks: 1, markCode: "B" },
+              {
+                reasoning: "A sharp blow shifts layers of ions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Like charges become aligned and repel strongly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The crystal shatters instead of bending.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Layer shift aligns like charges and repels.",
           },
@@ -382,12 +580,30 @@ export const lesson212: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "How many oxide ions are needed to balance two $Al^{3+}$ ions in $Al_2O_3$?",
-          response: { type: "numeric", parts: [{ label: "O2- ions", answer: 3 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "O2- ions", answer: 3 }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "Charge balance", statement: "Total charge must be zero." }],
+            principles: [
+              {
+                kind: "law",
+                name: "Charge balance",
+                statement: "Total charge must be zero.",
+              },
+            ],
             steps: [
-              { reasoning: "Two Al3+ give +6; each O2- gives -2.", working: "+6 and -2", marks: 1, markCode: "M" },
-              { reasoning: "Three O2- ions give -6, so 3 ions are needed.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Two Al3+ give +6; each O2- gives -2.",
+                working: "+6 and -2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Three O2- ions give -6, so 3 ions are needed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$3$",
           },
@@ -408,8 +624,21 @@ export const lesson212: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Lattice strength", statement: "Higher ion charges give stronger attraction." }],
-            steps: [{ reasoning: "Mg2+ and O2- give a much stronger lattice than Na+ and Cl-.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Lattice strength",
+                statement: "Higher ion charges give stronger attraction.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Mg2+ and O2- give a much stronger lattice than Na+ and Cl-.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$MgO$",
           },
         },
@@ -429,8 +658,21 @@ export const lesson212: Lesson = {
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Ionic compound", statement: "Metal + non-metal electron transfer." }],
-            steps: [{ reasoning: "NaCl is formed by electron transfer between metal and non-metal.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Ionic compound",
+                statement: "Metal + non-metal electron transfer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "NaCl is formed by electron transfer between metal and non-metal.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$NaCl$",
           },
         },
@@ -439,12 +681,30 @@ export const lesson212: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "How many electrons are transferred when one sodium atom forms $Na^+$ and one chlorine atom forms $Cl^-$?",
-          response: { type: "numeric", parts: [{ label: "electrons", answer: 1, unit: "e" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "electrons", answer: 1, unit: "e" }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "Electron transfer", statement: "One electron is lost and gained." }],
+            principles: [
+              {
+                kind: "law",
+                name: "Electron transfer",
+                statement: "One electron is lost and gained.",
+              },
+            ],
             steps: [
-              { reasoning: "Na loses one electron; Cl gains one electron.", working: "1", marks: 1, markCode: "M" },
-              { reasoning: "Total transferred = 1 electron.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Na loses one electron; Cl gains one electron.",
+                working: "1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total transferred = 1 electron.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$1$",
           },
@@ -456,11 +716,31 @@ export const lesson212: Lesson = {
           stem: "Give three properties of ionic compounds that result from their giant lattice structure.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "property", name: "Ionic properties", statement: "Lattice controls physical properties." }],
+            principles: [
+              {
+                kind: "property",
+                name: "Ionic properties",
+                statement: "Lattice controls physical properties.",
+              },
+            ],
             steps: [
-              { reasoning: "High melting points because strong ionic bonds must be broken.", marks: 1, markCode: "M" },
-              { reasoning: "Conduct when molten or aqueous because ions become mobile.", marks: 1, markCode: "M" },
-              { reasoning: "Brittle because shifted layers align like charges.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "High melting points because strong ionic bonds must be broken.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conduct when molten or aqueous because ions become mobile.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Brittle because shifted layers align like charges.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "High mp, conducts when molten/aqueous, brittle.",
           },
@@ -471,25 +751,92 @@ export const lesson212: Lesson = {
           totalMarks: 8,
           stem: "Ionic bonding problem.",
           parts: [
-            { label: "a", prompt: "Give the formula of the compound formed by $Mg^{2+}$ and $Cl^-$.", marks: 1 },
-            { label: "b", prompt: "State two properties of ionic compounds.", marks: 2 },
-            { label: "c", prompt: "Explain why $MgO$ has a higher melting point than $NaCl$.", marks: 3 },
-            { label: "d", prompt: "Describe what happens to ions when an ionic solid melts.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Give the formula of the compound formed by $Mg^{2+}$ and $Cl^-$.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "State two properties of ionic compounds.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why $MgO$ has a higher melting point than $NaCl$.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Describe what happens to ions when an ionic solid melts.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "definition", name: "Ionic bonding", statement: "Charge balance and lattice attraction." }],
-            steps: [
-              { part: "a", reasoning: "Formula MgCl2.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Any two: high mp, conducts when molten/aqueous, brittle, soluble in polar solvents.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Two correct properties stated.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "MgO has 2+ and 2- ions.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Stronger electrostatic attraction than NaCl.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "More energy needed to melt.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Lattice breaks down and ions become mobile.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Mobile ions can then conduct electricity.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "definition",
+                name: "Ionic bonding",
+                statement: "Charge balance and lattice attraction.",
+              },
             ],
-            finalAnswer: "(a) MgCl2 (b) 2 properties (c) stronger lattice (d) mobile ions",
+            steps: [
+              {
+                part: "a",
+                reasoning: "Formula MgCl2.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Any two: high mp, conducts when molten/aqueous, brittle, soluble in polar solvents.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Two correct properties stated.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "MgO has 2+ and 2- ions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Stronger electrostatic attraction than NaCl.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "More energy needed to melt.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning: "Lattice breaks down and ions become mobile.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Mobile ions can then conduct electricity.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) MgCl2 (b) 2 properties (c) stronger lattice (d) mobile ions",
           },
         },
       ],
@@ -497,19 +844,144 @@ export const lesson212: Lesson = {
     {
       id: "cial-c-u2-covalent",
       title: "Covalent bonding and shapes",
-      skill: "Describe covalent bonds, lone pairs and predict molecular shapes.",
+      skill:
+        "Describe covalent bonds, lone pairs and predict molecular shapes.",
       lesson: {
         sections: [
           {
             heading: "Covalent bonds",
+            figure: labeledFigure({
+              width: 480,
+              height: 180,
+              shapes: [
+                // H–H single bond
+                sCircle(60, 80, 17, {
+                  fill: CHEM_FILL.blue,
+                  stroke: "#1d4ed8",
+                  strokeWidth: 1.5,
+                }),
+                sCircle(120, 80, 17, {
+                  fill: CHEM_FILL.blue,
+                  stroke: "#1d4ed8",
+                  strokeWidth: 1.5,
+                }),
+                sLine(77, 80, 103, 80, { stroke: INK, strokeWidth: 4 }),
+                // O=O double bond
+                sCircle(220, 80, 17, {
+                  fill: CHEM_FILL.rose,
+                  stroke: "#be123c",
+                  strokeWidth: 1.5,
+                }),
+                sCircle(280, 80, 17, {
+                  fill: CHEM_FILL.rose,
+                  stroke: "#be123c",
+                  strokeWidth: 1.5,
+                }),
+                sLine(237, 72, 263, 72, { stroke: INK, strokeWidth: 3 }),
+                sLine(237, 88, 263, 88, { stroke: INK, strokeWidth: 3 }),
+                // N≡N triple bond
+                sCircle(380, 80, 17, {
+                  fill: CHEM_FILL.violet,
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                }),
+                sCircle(440, 80, 17, {
+                  fill: CHEM_FILL.violet,
+                  stroke: "#6d28d9",
+                  strokeWidth: 1.5,
+                }),
+                sLine(397, 66, 423, 66, { stroke: INK, strokeWidth: 3 }),
+                sLine(397, 80, 423, 80, { stroke: INK, strokeWidth: 3 }),
+                sLine(397, 94, 423, 94, { stroke: INK, strokeWidth: 3 }),
+              ],
+              labels: [
+                { text: "H", at: [60, 80], anchor: "middle" },
+                { text: "H", at: [120, 80], anchor: "middle" },
+                { text: "H–H single", at: [90, 125], anchor: "middle" },
+                { text: "O", at: [220, 80], anchor: "middle" },
+                { text: "O", at: [280, 80], anchor: "middle" },
+                { text: "O=O double", at: [250, 125], anchor: "middle" },
+                { text: "N", at: [380, 80], anchor: "middle" },
+                { text: "N", at: [440, 80], anchor: "middle" },
+                { text: "N≡N triple", at: [410, 125], anchor: "middle" },
+                {
+                  text: "bond order = number of shared electron pairs",
+                  at: [240, 160],
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Single, double and triple bonds share 1, 2 and 3 electron pairs respectively — more shared pairs means a shorter, stronger bond.",
+            }),
             body: "Non-metals share electron pairs to complete outer shells. Single (1 pair), double (2 pairs, e.g. $O=O$), triple (3 pairs, e.g. $N\\equiv N$). Dative/coordinate bonds have both electrons from one atom, e.g. $NH_4^+$.",
           },
           {
             heading: "Shapes — VSEPR",
+            figure: acctTable(
+              ["Electron pairs", "Shape", "Bond angle", "Example"],
+              [
+                ["2", "linear", "$180^\\circ$", "$CO_2$, $BeCl_2$"],
+                ["3", "trigonal planar", "$120^\\circ$", "$BF_3$, $SO_3$"],
+                [
+                  "4, no lone pairs",
+                  "tetrahedral",
+                  "$109.5^\\circ$",
+                  "$CH_4$, $NH_4^+$",
+                ],
+                [
+                  "4, 1 lone pair",
+                  "trigonal pyramidal",
+                  "$\\approx 107^\\circ$",
+                  "$NH_3$",
+                ],
+                [
+                  "4, 2 lone pairs",
+                  "bent",
+                  "$\\approx 104.5^\\circ$",
+                  "$H_2O$",
+                ],
+                [
+                  "5",
+                  "trigonal bipyramidal",
+                  "$90^\\circ$ / $120^\\circ$",
+                  "$PCl_5$",
+                ],
+                ["6", "octahedral", "$90^\\circ$", "$SF_6$"],
+              ],
+              {
+                caption:
+                  "VSEPR: count ALL electron domains (bonding + lone pairs); lone pairs repel more strongly and compress bond angles.",
+              },
+            ),
             body: "Electron pairs repel to maximum separation. 2 pairs: linear (180°); 3: trigonal planar (120°); 4: tetrahedral (109.5°); 5: trigonal bipyramidal; 6: octahedral. Lone pairs repel MORE than bonding pairs, compressing bond angles (e.g. $NH_3$ 107°, $H_2O$ 104.5°).",
           },
           {
             heading: "Polarity",
+            figure: ballStickFigure({
+              atoms: [
+                { x: 60, y: 115, label: "O", fill: CHEM_FILL.green },
+                { x: 160, y: 115, label: "C", fill: CHEM_FILL.blue },
+                { x: 260, y: 115, label: "O", fill: CHEM_FILL.green },
+              ],
+              bonds: [
+                [0, 1],
+                [1, 2],
+              ],
+              labels: [
+                { text: "δ−", at: [60, 80], anchor: "middle" },
+                { text: "δ+", at: [160, 80], anchor: "middle" },
+                { text: "δ−", at: [260, 80], anchor: "middle" },
+                {
+                  text: "linear and symmetrical — the two bond dipoles cancel",
+                  at: [160, 185],
+                  anchor: "middle",
+                },
+              ],
+              width: 320,
+              height: 210,
+              caption:
+                "CO₂ has polar C=O bonds but is non-polar overall: the linear shape makes the bond dipoles cancel exactly.",
+            }),
             body: "Bond polarity depends on electronegativity difference; molecular polarity needs both polar bonds AND asymmetric shape. $CO_2$ has polar bonds but is non-polar (linear, symmetrical).",
           },
         ],
@@ -526,6 +998,31 @@ export const lesson212: Lesson = {
         ],
         workedExample: {
           problem: "Predict the shape and bond angle of $NH_3$.",
+          figure: ballStickFigure({
+            atoms: [
+              { x: 160, y: 75, label: "N", r: 20 },
+              { x: 90, y: 175, label: "H" },
+              { x: 230, y: 175, label: "H" },
+              { x: 160, y: 195, label: "H" },
+            ],
+            bonds: [
+              [0, 1],
+              [0, 2],
+              [0, 3],
+            ],
+            labels: [
+              { text: "lone pair", at: [160, 35], anchor: "middle" },
+              {
+                text: "3 bonding + 1 lone pair → trigonal pyramidal",
+                at: [160, 235],
+                anchor: "middle",
+              },
+            ],
+            width: 320,
+            height: 255,
+            caption:
+              "NH₃: four electron domains give a trigonal pyramidal shape; the lone pair compresses H–N–H to about 107°.",
+          }),
           solution:
             "4 electron pairs (3 bonding + 1 lone pair) $\\to$ trigonal pyramidal; lone pair compresses angle to $107^\\circ$.",
         },
@@ -584,10 +1081,18 @@ export const lesson212: Lesson = {
               {
                 kind: "law",
                 name: "VSEPR",
-                statement: "4 bonding pairs, no lone pairs $\\to$ tetrahedral, 109.5°.",
+                statement:
+                  "4 bonding pairs, no lone pairs $\\to$ tetrahedral, 109.5°.",
               },
             ],
-            steps: [{ reasoning: "4 bonding pairs give a tetrahedral shape with 109.5° bond angles.", marks: 1, markCode: "A" }],
+            steps: [
+              {
+                reasoning:
+                  "4 bonding pairs give a tetrahedral shape with 109.5° bond angles.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Tetrahedral, $109.5^\\circ$",
           },
         },
@@ -596,19 +1101,44 @@ export const lesson212: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain why $NH_3$ has a smaller bond angle ($107^\\circ$) than $CH_4$ ($109.5^\\circ$).",
+          figure: ballStickFigure({
+            atoms: [
+              { x: 110, y: 80, label: "N", r: 20 },
+              { x: 50, y: 175, label: "H" },
+              { x: 170, y: 175, label: "H" },
+              { x: 110, y: 195, label: "H" },
+            ],
+            bonds: [
+              [0, 1],
+              [0, 2],
+              [0, 3],
+            ],
+            labels: [
+              { text: "1 lone pair on N", at: [150, 55], anchor: "middle" },
+              {
+                text: "$NH_3$: 3 bonding + 1 lone pair",
+                at: [110, 235],
+                anchor: "middle",
+              },
+            ],
+            width: 220,
+            height: 255,
+            caption:
+              "NH₃ has one lone pair that repels the N–H bonding pairs more strongly than they repel each other.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
               {
                 kind: "principle",
                 name: "Lone pair repulsion",
-                statement:
-                  "Lone pairs repel more strongly than bonding pairs.",
+                statement: "Lone pairs repel more strongly than bonding pairs.",
               },
             ],
             steps: [
               {
-                reasoning: "$NH_3$ has 4 electron pairs: 3 bonding + 1 lone pair.",
+                reasoning:
+                  "$NH_3$ has 4 electron pairs: 3 bonding + 1 lone pair.",
                 marks: 1,
                 markCode: "M",
               },
@@ -618,7 +1148,8 @@ export const lesson212: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Bond pairs are squeezed together, reducing the angle.",
+                reasoning:
+                  "Bond pairs are squeezed together, reducing the angle.",
                 marks: 1,
                 markCode: "M",
               },
@@ -629,7 +1160,9 @@ export const lesson212: Lesson = {
               },
             ],
             finalAnswer: "Lone pair compresses bond angle",
-            commonErrors: ["Ignoring the lone pair — $NH_3$ is pyramidal, not tetrahedral."],
+            commonErrors: [
+              "Ignoring the lone pair — $NH_3$ is pyramidal, not tetrahedral.",
+            ],
           },
         },
         {
@@ -640,7 +1173,8 @@ export const lesson212: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Distinguish between a single, double and triple covalent bond.",
+              prompt:
+                "Distinguish between a single, double and triple covalent bond.",
               marks: 2,
             },
             {
@@ -655,7 +1189,8 @@ export const lesson212: Lesson = {
             },
             {
               label: "d",
-              prompt: "Explain why $CO_2$ is non-polar despite having polar bonds.",
+              prompt:
+                "Explain why $CO_2$ is non-polar despite having polar bonds.",
               marks: 3,
             },
           ],
@@ -672,7 +1207,8 @@ export const lesson212: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Single=1 pair, double=2 pairs, triple=3 pairs shared.",
+                reasoning:
+                  "Single=1 pair, double=2 pairs, triple=3 pairs shared.",
                 marks: 1,
                 markCode: "A",
               },
@@ -690,7 +1226,8 @@ export const lesson212: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Angle $104.5^\\circ$ (two lone pairs compress more).",
+                reasoning:
+                  "Angle $104.5^\\circ$ (two lone pairs compress more).",
                 marks: 1,
                 markCode: "A",
               },
@@ -725,7 +1262,8 @@ export const lesson212: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) pair counts (b) bent 104.5 (c) dative NH4+ (d) symmetrical cancels",
+            finalAnswer:
+              "(a) pair counts (b) bent 104.5 (c) dative NH4+ (d) symmetrical cancels",
           },
         },
         {
@@ -744,8 +1282,20 @@ export const lesson212: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Bond order", statement: "Triple = 3 shared pairs." }],
-            steps: [{ reasoning: "Triple bond shares three pairs.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Bond order",
+                statement: "Triple = 3 shared pairs.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Triple bond shares three pairs.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$3$",
           },
         },
@@ -754,11 +1304,25 @@ export const lesson212: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "What is the bond order of the bond in an $O_2$ molecule?",
-          response: { type: "numeric", parts: [{ label: "bond order", answer: 2 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "bond order", answer: 2 }],
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Bond order", statement: "Number of shared pairs." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Bond order",
+                statement: "Number of shared pairs.",
+              },
+            ],
             steps: [
-              { reasoning: "O2 has a double bond.", working: "O=O", marks: 1, markCode: "M" },
+              {
+                reasoning: "O2 has a double bond.",
+                working: "O=O",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Bond order = 2.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$2$",
@@ -769,11 +1333,25 @@ export const lesson212: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Predict the bond angle of $CO_2$.",
-          response: { type: "numeric", parts: [{ label: "bond angle", answer: 180, unit: "degrees" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "bond angle", answer: 180, unit: "degrees" }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "VSEPR", statement: "Two bonding regions, no lone pairs." }],
+            principles: [
+              {
+                kind: "law",
+                name: "VSEPR",
+                statement: "Two bonding regions, no lone pairs.",
+              },
+            ],
             steps: [
-              { reasoning: "Two electron domains around carbon give a linear shape.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Two electron domains around carbon give a linear shape.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Bond angle is 180°.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "Linear, 180°",
@@ -795,8 +1373,21 @@ export const lesson212: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "law", name: "VSEPR", statement: "Lone pairs compress bond angles." }],
-            steps: [{ reasoning: "Three bonds plus one lone pair give trigonal pyramidal with about 107°.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "law",
+                name: "VSEPR",
+                statement: "Lone pairs compress bond angles.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Three bonds plus one lone pair give trigonal pyramidal with about 107°.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Trigonal pyramidal, $107^\\circ$",
           },
         },
@@ -816,8 +1407,20 @@ export const lesson212: Lesson = {
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Lone pair", statement: "Non-bonding electron pair." }],
-            steps: [{ reasoning: "Oxygen has two lone pairs after two O-H bonds.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Lone pair",
+                statement: "Non-bonding electron pair.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Oxygen has two lone pairs after two O-H bonds.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$2$",
           },
         },
@@ -837,8 +1440,21 @@ export const lesson212: Lesson = {
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Dative bond", statement: "Both electrons come from one atom." }],
-            steps: [{ reasoning: "In $NH_4^+$, nitrogen donates both electrons of one N-H bond.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Dative bond",
+                statement: "Both electrons come from one atom.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "In $NH_4^+$, nitrogen donates both electrons of one N-H bond.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "$NH_4^+$",
           },
         },
@@ -847,12 +1463,30 @@ export const lesson212: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "How many electron pairs surround the nitrogen atom in $NH_3$?",
-          response: { type: "numeric", parts: [{ label: "electron pairs", answer: 4 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "electron pairs", answer: 4 }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "VSEPR", statement: "Count bonding and lone pairs." }],
+            principles: [
+              {
+                kind: "law",
+                name: "VSEPR",
+                statement: "Count bonding and lone pairs.",
+              },
+            ],
             steps: [
-              { reasoning: "Three N-H bonds plus one lone pair.", working: "3+1=4", marks: 1, markCode: "M" },
-              { reasoning: "Total electron pairs = 4.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Three N-H bonds plus one lone pair.",
+                working: "3+1=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total electron pairs = 4.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$4$",
           },
@@ -864,12 +1498,35 @@ export const lesson212: Lesson = {
           stem: "Explain why $H_2O$ is polar but $CO_2$ is non-polar.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "principle", name: "Molecular polarity", statement: "Need polar bonds and asymmetry." }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Molecular polarity",
+                statement: "Need polar bonds and asymmetry.",
+              },
+            ],
             steps: [
-              { reasoning: "Both have polar bonds due to electronegativity differences.", marks: 1, markCode: "M" },
-              { reasoning: "H2O is bent, so bond dipoles do not cancel.", marks: 1, markCode: "M" },
-              { reasoning: "CO2 is linear, so the two dipoles cancel.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore H2O is polar and CO2 is non-polar.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Both have polar bonds due to electronegativity differences.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "H2O is bent, so bond dipoles do not cancel.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "CO2 is linear, so the two dipoles cancel.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore H2O is polar and CO2 is non-polar.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Shape determines whether dipoles cancel.",
           },
@@ -890,8 +1547,20 @@ export const lesson212: Lesson = {
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "law", name: "VSEPR", statement: "5 pairs = trigonal bipyramidal." }],
-            steps: [{ reasoning: "Five domains give trigonal bipyramidal geometry.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "law",
+                name: "VSEPR",
+                statement: "5 pairs = trigonal bipyramidal.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Five domains give trigonal bipyramidal geometry.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "Trigonal bipyramidal",
           },
         },
@@ -900,11 +1569,24 @@ export const lesson212: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Predict the bond angle in $BF_3$, which has three bonding pairs and no lone pairs.",
-          response: { type: "numeric", parts: [{ label: "angle", answer: 120, unit: "degrees" }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "angle", answer: 120, unit: "degrees" }],
+          },
           markscheme: {
-            principles: [{ kind: "law", name: "VSEPR", statement: "3 pairs = trigonal planar." }],
+            principles: [
+              {
+                kind: "law",
+                name: "VSEPR",
+                statement: "3 pairs = trigonal planar.",
+              },
+            ],
             steps: [
-              { reasoning: "Three domains give trigonal planar shape.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Three domains give trigonal planar shape.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Bond angle = 120°.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$120$°",
@@ -921,13 +1603,29 @@ export const lesson212: Lesson = {
               { id: "a", text: "Oxygen is more electronegative than nitrogen" },
               { id: "b", text: "$H_2O$ has more bonding pairs than $NH_3$" },
               { id: "c", text: "$H_2O$ has a linear shape" },
-              { id: "d", text: "$H_2O$ has two lone pairs while $NH_3$ has one" },
+              {
+                id: "d",
+                text: "$H_2O$ has two lone pairs while $NH_3$ has one",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Lone pair repulsion", statement: "More lone pairs compress angles more." }],
-            steps: [{ reasoning: "Two lone pairs in $H_2O$ squeeze the bonding pairs together more than one lone pair in $NH_3$.", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Lone pair repulsion",
+                statement: "More lone pairs compress angles more.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Two lone pairs in $H_2O$ squeeze the bonding pairs together more than one lone pair in $NH_3$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "More lone pairs = smaller angle",
           },
         },
@@ -937,25 +1635,152 @@ export const lesson212: Lesson = {
           totalMarks: 8,
           stem: "Covalent bonding and shapes problem.",
           parts: [
-            { label: "a", prompt: "State how many shared pairs are in single, double and triple bonds.", marks: 2 },
-            { label: "b", prompt: "Predict the shape and angle of $CH_4$.", marks: 2 },
-            { label: "c", prompt: "Predict the shape and angle of $NH_3$.", marks: 2 },
-            { label: "d", prompt: "Explain why $NH_3$ has a smaller angle than $CH_4$.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "State how many shared pairs are in single, double and triple bonds.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Predict the shape and angle of $CH_4$.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Predict the shape and angle of $NH_3$.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain why $NH_3$ has a smaller angle than $CH_4$.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "law", name: "VSEPR", statement: "Count electron domains and lone pairs." }],
-            steps: [
-              { part: "a", reasoning: "Single=1, double=2, triple=3 shared pairs.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "All three stated correctly.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Four bonding pairs give tetrahedral shape.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Angle is 109.5°.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Three bonding pairs plus one lone pair give trigonal pyramidal shape.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Angle is about 107°.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "The lone pair repels bonding pairs more strongly.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "This compresses the H-N-H angles below 109.5°.", marks: 1, markCode: "B" },
+            principles: [
+              {
+                kind: "law",
+                name: "VSEPR",
+                statement: "Count electron domains and lone pairs.",
+              },
             ],
-            finalAnswer: "(a) 1,2,3 (b) tetrahedral 109.5 (c) pyramidal 107 (d) lone pair",
+            steps: [
+              {
+                part: "a",
+                reasoning: "Single=1, double=2, triple=3 shared pairs.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning: "All three stated correctly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Four bonding pairs give tetrahedral shape.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Angle is 109.5°.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Three bonding pairs plus one lone pair give trigonal pyramidal shape.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Angle is about 107°.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "The lone pair repels bonding pairs more strongly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "This compresses the H-N-H angles below 109.5°.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) 1,2,3 (b) tetrahedral 109.5 (c) pyramidal 107 (d) lone pair",
+          },
+        },
+        {
+          id: "ciealc-u2-cb-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table gives the number of bonding pairs and lone pairs around the central atom of four species. For each species, state its molecular shape and its bond angle.",
+          figure: acctTable(
+            ["Species", "Bonding pairs", "Lone pairs"],
+            [
+              ["$BF_3$", "3", "0"],
+              ["$NH_3$", "3", "1"],
+              ["$H_2O$", "2", "2"],
+              ["$SF_6$", "6", "0"],
+            ],
+            {
+              caption:
+                "Electron-domain data for four molecules — apply VSEPR to each row.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "VSEPR",
+                statement:
+                  "Total electron domains set the geometry; lone pairs compress bond angles below the ideal value.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$BF_3$: 3 domains, no lone pairs → trigonal planar, $120^\\circ$.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "$NH_3$: 4 domains with 1 lone pair → trigonal pyramidal, $\\approx 107^\\circ$.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "$H_2O$: 4 domains with 2 lone pairs → bent, $\\approx 104.5^\\circ$.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "$SF_6$: 6 domains, no lone pairs → octahedral, $90^\\circ$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$BF_3$ trigonal planar 120°; $NH_3$ pyramidal ~107°; $H_2O$ bent ~104.5°; $SF_6$ octahedral 90°",
+            commonErrors: [
+              "Using only bonding pairs — lone pairs count as electron domains.",
+              "Giving the tetrahedral angle for $NH_3$ and $H_2O$ — lone pairs compress the angles.",
+            ],
           },
         },
       ],

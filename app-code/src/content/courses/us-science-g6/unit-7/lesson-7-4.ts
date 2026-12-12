@@ -33,11 +33,16 @@ export const lesson74: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Exploration", statement: "Rockets + satellites + telescopes + astronauts = space exploration." },
+          {
+            name: "Exploration",
+            statement:
+              "Rockets + satellites + telescopes + astronauts = space exploration.",
+          },
         ],
         workedExample: {
           problem: "What are two ways humans explore space?",
-          solution: "**1. Crewed missions (astronauts to ISS); 2. Uncrewed missions (satellites, probes, telescopes).**",
+          solution:
+            "**1. Crewed missions (astronauts to ISS); 2. Uncrewed missions (satellites, probes, telescopes).**",
         },
       },
       questions: [
@@ -47,47 +52,45 @@ export const lesson74: Lesson = {
           totalMarks: 1,
           stem: "A 'satellite' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a star"
-                    },
-                    {
-                              "id": "b",
-                              "text": "object orbiting Earth or other body"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a planet"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a rocket"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a star",
+              },
+              {
+                id: "b",
+                text: "object orbiting Earth or other body",
+              },
+              {
+                id: "c",
+                text: "a planet",
+              },
+              {
+                id: "d",
+                text: "a rocket",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Orbiting object."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Orbiting object.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "object orbiting Earth or other body",
-          "commonErrors": [
-                    "Confuses with other objects."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Orbiting object.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Orbiting object.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "object orbiting Earth or other body",
+            commonErrors: ["Confuses with other objects."],
+          },
         },
         {
           id: "sci6-u7-space-exploration-q2",
@@ -95,47 +98,45 @@ export const lesson74: Lesson = {
           totalMarks: 1,
           stem: "'Space exploration' benefits humanity by...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only entertainment"
-                    },
-                    {
-                              "id": "b",
-                              "text": "advancing science and technology"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only military"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only tourism"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only entertainment",
+              },
+              {
+                id: "b",
+                text: "advancing science and technology",
+              },
+              {
+                id: "c",
+                text: "only military",
+              },
+              {
+                id: "d",
+                text: "only tourism",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Science + technology."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Science + technology.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "advancing science and technology",
-          "commonErrors": [
-                    "Too narrow."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Science + technology.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Science + technology.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "advancing science and technology",
+            commonErrors: ["Too narrow."],
+          },
         },
         {
           id: "sci6-u7-space-exploration-q3",
@@ -143,34 +144,32 @@ export const lesson74: Lesson = {
           totalMarks: 2,
           stem: "Describe two ways humans explore space and explain one benefit of space exploration.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Exploration",
-                              "statement": "Two ways + benefit."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Describes ways.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Explains benefit.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**Ways: astronauts to ISS, satellites/telescopes; Benefit: advances science (understanding universe) and technology (GPS, materials).**",
-          "commonErrors": [
-                    "Cannot describe.",
-                    "No benefit."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Exploration",
+                statement: "Two ways + benefit.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Describes ways.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Explains benefit.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**Ways: astronauts to ISS, satellites/telescopes; Benefit: advances science (understanding universe) and technology (GPS, materials).**",
+            commonErrors: ["Cannot describe.", "No benefit."],
+          },
         },
         {
           id: "sci6-u7-space-exploration-q4",
@@ -178,47 +177,45 @@ export const lesson74: Lesson = {
           totalMarks: 1,
           stem: "'Astronaut' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a satellite"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a person who travels to space"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a telescope"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a rocket"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a satellite",
+              },
+              {
+                id: "b",
+                text: "a person who travels to space",
+              },
+              {
+                id: "c",
+                text: "a telescope",
+              },
+              {
+                id: "d",
+                text: "a rocket",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Space traveler."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Space traveler.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "a person who travels to space",
-          "commonErrors": [
-                    "Confuses with equipment."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Space traveler.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Space traveler.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "a person who travels to space",
+            commonErrors: ["Confuses with equipment."],
+          },
         },
         {
           id: "sci6-u7-space-exploration-q5",
@@ -226,178 +223,176 @@ export const lesson74: Lesson = {
           totalMarks: 2,
           stem: "Explain how humans explore space and why it's important for our future.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Exploration",
-                              "statement": "How + why."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Explains how.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Explains importance.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**How: rockets, satellites, telescopes, astronauts; Why: science, technology, resource discovery, human curiosity.**",
-          "commonErrors": [
-                    "Cannot explain.",
-                    "No importance."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Exploration",
+                statement: "How + why.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Explains how.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Explains importance.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**How: rockets, satellites, telescopes, astronauts; Why: science, technology, resource discovery, human curiosity.**",
+            commonErrors: ["Cannot explain.", "No importance."],
+          },
         },
         {
           id: "sci6-u7-space-exploration-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Exploration\" mean?",
+          stem: 'What does the word "Exploration" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Space traveler."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Traveling to space."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Orbits Earth."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Sees far."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Space traveler.",
+              },
+              {
+                id: "b",
+                text: "Traveling to space.",
+              },
+              {
+                id: "c",
+                text: "Orbits Earth.",
+              },
+              {
+                id: "d",
+                text: "Sees far.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Exploration\" means Traveling to space."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Exploration\" means Traveling to space.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Exploration** = Traveling to space.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Exploration" means Traveling to space.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Exploration" means Traveling to space.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Exploration** = Traveling to space.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci6-u7-space-exploration-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Astronaut\" mean?",
+          stem: 'What does the word "Astronaut" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Orbits Earth."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Sees far."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Launches to space."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Space traveler."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Orbits Earth.",
+              },
+              {
+                id: "b",
+                text: "Sees far.",
+              },
+              {
+                id: "c",
+                text: "Launches to space.",
+              },
+              {
+                id: "d",
+                text: "Space traveler.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Astronaut\" means Space traveler."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Astronaut\" means Space traveler.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Astronaut** = Space traveler.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Astronaut" means Space traveler.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Astronaut" means Space traveler.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Astronaut** = Space traveler.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci6-u7-space-exploration-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Satellite\" mean?",
+          stem: 'What does the word "Satellite" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Sees far."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Orbits Earth."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Launches to space."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Orbiting lab."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Sees far.",
+              },
+              {
+                id: "b",
+                text: "Orbits Earth.",
+              },
+              {
+                id: "c",
+                text: "Launches to space.",
+              },
+              {
+                id: "d",
+                text: "Orbiting lab.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Satellite\" means Orbits Earth."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Satellite\" means Orbits Earth.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Satellite** = Orbits Earth.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Satellite" means Orbits Earth.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Satellite" means Orbits Earth.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Satellite** = Orbits Earth.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

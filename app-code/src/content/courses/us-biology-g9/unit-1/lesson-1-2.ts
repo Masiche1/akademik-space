@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  osmosisFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "bio9-u1-lesson-1-2",
@@ -52,10 +59,45 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "Two kinds of cells",
+            figure: compareTables(
+              {
+                title: "Prokaryotic cell",
+                columns: ["Feature", "Prokaryote"],
+                rows: [
+                  ["Size", "$1$–$5\\ \\mu\\text{m}$"],
+                  ["DNA", "Single circular chromosome in nucleoid"],
+                  ["Nucleus", "None"],
+                  ["Organelles", "Ribosomes only; no membrane-bound organelles"],
+                  ["Cell wall", "Usually present"],
+                ],
+              },
+              {
+                title: "Eukaryotic cell",
+                columns: ["Feature", "Eukaryote"],
+                rows: [
+                  ["Size", "$10$–$100\\ \\mu\\text{m}$"],
+                  ["DNA", "Linear chromosomes in nucleus"],
+                  ["Nucleus", "Membrane-bound"],
+                  ["Organelles", "Mitochondria, ER, Golgi, lysosomes, ..."],
+                  ["Cell wall", "Plants, fungi and some protists only"],
+                ],
+              },
+              { caption: "Prokaryotic versus eukaryotic cells" },
+            ),
             body: "**Prokaryotic** cells (bacteria and archaea) are small, usually $1$ to $5\\ \\mu\\text{m}$. Their DNA is a single circular chromosome in a region called the nucleoid, not enclosed by a membrane. They have ribosomes but no membrane-bound organelles, and most have a cell wall.\n\n**Eukaryotic** cells are larger, usually $10$ to $100\\ \\mu\\text{m}$. Their DNA is linear and enclosed in a **nucleus**, and they have membrane-bound organelles. Compartments let different reactions happen in different places at the same time.",
           },
           {
             heading: "Organelles working together",
+            figure: processFigure(
+              [
+                { title: "Nucleus", subtitle: "Gene copied to mRNA", icon: "dna" },
+                { title: "Ribosomes on rough ER", subtitle: "Protein built", icon: "atom" },
+                { title: "Golgi apparatus", subtitle: "Modified, sorted, packaged", icon: "network" },
+                { title: "Vesicle", subtitle: "Carries protein to membrane", icon: "droplets" },
+                { title: "Cell membrane", subtitle: "Released by exocytosis", icon: "check-circle" },
+              ],
+              { layout: "row", caption: "Pathway of a secreted protein such as insulin" },
+            ),
             body: "Cell organelles act as a system. Take a secreted protein such as insulin:\n\n- The **nucleus** holds the gene (DNA) and sends instructions as mRNA.\n- **Ribosomes** on the **rough endoplasmic reticulum** build the protein.\n- Vesicles carry it to the **Golgi apparatus**, which modifies, sorts and packages it.\n- A vesicle fuses with the **cell membrane** and releases the protein outside.\n- **Mitochondria** supply the ATP needed throughout.\n\nOther organelles: lysosomes digest waste; chloroplasts (plants) carry out photosynthesis.",
           },
         ],
@@ -78,6 +120,14 @@ export const lesson12: Lesson = {
         workedExample: {
           problem:
             "A bacterium is $2\\ \\mu\\text{m}$ long. A human cheek cell is $60\\ \\mu\\text{m}$ across. How many times wider is the cheek cell?",
+          figure: acctTable(
+            ["Cell", "Diameter ($\\mu\\text{m}$)", "Comparison"],
+            [
+              ["Bacterium", "2", "reference"],
+              ["Cheek cell", "60", "? × wider"],
+            ],
+            { caption: "Comparing the sizes of two cells" },
+          ),
           solution:
             "$\\dfrac{60}{2}=30$. The cheek cell is 30 times wider than the bacterium.",
         },
@@ -134,6 +184,14 @@ export const lesson12: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A typical bacterial cell is $2\\ \\mu\\text{m}$ in diameter and a typical plant cell is $50\\ \\mu\\text{m}$ in diameter.\n\nCalculate how many times larger the diameter of the plant cell is than the bacterial cell.",
+          figure: acctTable(
+            ["Cell", "Diameter ($\\mu\\text{m}$)"],
+            [
+              ["Bacterial cell", "2"],
+              ["Plant cell", "50"],
+            ],
+            { caption: "Cell diameters used in the calculation" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Times larger", answer: 25 }],
@@ -354,10 +412,43 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "The cell membrane and transport",
+            figure: compareTables(
+              {
+                title: "Passive transport",
+                columns: ["Process", "Direction", "Energy"],
+                rows: [
+                  ["Simple diffusion", "High to low concentration", "none"],
+                  ["Facilitated diffusion", "High to low, via channel/carrier", "none"],
+                  ["Osmosis", "Water to higher solute concentration", "none"],
+                ],
+              },
+              {
+                title: "Active transport",
+                columns: ["Process", "Direction", "Energy"],
+                rows: [
+                  ["Carrier pumps", "Against gradient, e.g. Na⁺/K⁺ pump", "ATP"],
+                  ["Endocytosis / exocytosis", "Bulk movement via vesicles", "ATP"],
+                ],
+              },
+              { caption: "Ways substances cross the selectively permeable membrane" },
+            ),
             body: "The cell membrane is a **phospholipid bilayer** with embedded proteins. It is selectively permeable: small nonpolar molecules such as $\\text{O}_2$ pass through, while ions and large polar molecules need channel or carrier proteins.\n\n- **Diffusion**: down a concentration gradient, no energy. **Facilitated diffusion** uses channel proteins.\n- **Osmosis**: water diffuses across the membrane towards the side with more dissolved solute. In a hypotonic solution a cell gains water; in a hypertonic solution it loses water.\n- **Active transport**: against the gradient, using ATP and carrier proteins, for example sodium-potassium pumps.",
           },
           {
             heading: "Surface area to volume ratio",
+            figure: graphFigure({
+              x: [0, 8],
+              y: [0, 8],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "reciprocal", a: 6 },
+                  label: "SA:V = 6/L",
+                },
+              ],
+              points: [{ at: [2, 3], label: "L = 2" }],
+              caption: "Surface area to volume ratio of a cube falls as side length L increases",
+            }),
             body: "Materials enter a cell across its surface, but the needs of a cell depend on its volume. As a cell grows, volume increases faster than surface area, so the ratio falls and diffusion becomes too slow. This limits cell size.\n\nFor a cube of side $L$: surface area $=6L^2$, volume $=L^3$, so the ratio $=\\dfrac{6}{L}$.\n\nAdaptations that increase surface area, such as microvilli and root hairs, speed up exchange.",
           },
         ],
@@ -379,6 +470,15 @@ export const lesson12: Lesson = {
         workedExample: {
           problem:
             "A cube-shaped cell has sides of 3 $\\mu$m. Calculate its surface area to volume ratio.",
+          figure: acctTable(
+            ["Measurement", "Working", "Value"],
+            [
+              ["Surface area", "$6L^2=6\\times3^2$", "$54\\ \\mu\\text{m}^2$"],
+              ["Volume", "$L^3=3^3$", "$27\\ \\mu\\text{m}^3$"],
+              ["Ratio", "$54\\div27$", "$2:1$"],
+            ],
+            { caption: "Surface area to volume ratio of a cube of side 3 $\\mu$m" },
+          ),
           solution:
             "$SA=6\\times3^2=54\\ \\mu\\text{m}^2$. $V=3^3=27\\ \\mu\\text{m}^3$. Ratio $=\\dfrac{54}{27}=2$, or $2:1$.",
         },
@@ -474,6 +574,9 @@ export const lesson12: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A student places a potato cylinder of mass 5.0 g in pure water. After 60 minutes its mass is 5.6 g.\n\nCalculate the percent change in mass, and explain the change using water potential.",
+          figure: osmosisFigure(
+            "Potato cylinder in pure water: water moves in by osmosis",
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -524,6 +627,14 @@ export const lesson12: Lesson = {
           difficulty: "challenge",
           totalMarks: 9,
           stem: "Two cube-shaped model cells are compared. Cell A has sides of 2 mm and Cell B has sides of 4 mm.",
+          figure: acctTable(
+            ["Cell", "Side length (mm)", "Surface area (mm$^2$)", "Volume (mm$^3$)"],
+            [
+              ["Cell A", "2", "?", "?"],
+              ["Cell B", "4", "?", "?"],
+            ],
+            { caption: "Use $SA=6L^2$ and $V=L^3$ to complete the table" },
+          ),
           parts: [
             {
               label: "a",
@@ -648,6 +759,102 @@ export const lesson12: Lesson = {
             ],
             examinerNote:
               "(a), (b) Allow 3:1 and 1.5:1. (c) Allow oe. (e) Allow ecf only if the process matches the reason given.",
+          },
+        },
+        {
+          id: "bio9-u1-membrane-transport-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows how the surface area to volume ratio of a cube-shaped cell changes as the side length L increases.",
+          figure: graphFigure({
+            x: [0, 8],
+            y: [0, 7],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 6],
+                  [2, 3],
+                  [4, 1.5],
+                  [8, 0.75],
+                ],
+                label: "SA:V ratio",
+              },
+            ],
+            points: [{ at: [4, 1.5], label: "L = 4" }],
+            caption: "Surface area to volume ratio of a cube against side length",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt: "Use the graph to state the SA:V ratio when L = 4.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why the ratio decreases as the cell gets larger.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain two ways a cell can increase its effective surface area for exchange of materials.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Cube SA:V",
+                statement: "For a cube, $SA=6L^2$, $V=L^3$, so $\\dfrac{SA}{V}=\\dfrac{6}{L}$.",
+              },
+              {
+                kind: "principle",
+                name: "Diffusion limit",
+                statement:
+                  "Exchange happens across the surface, but demand depends on volume.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Read the curve at L = 4: ratio = 1.5 (or 1.5 : 1).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Surface area grows with $L^2$ while volume grows with $L^3$, so volume increases faster and the ratio falls.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "First adaptation: foldings such as microvilli or root hairs increase surface area.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Second adaptation: divide into smaller cells so each has a higher SA:V ratio (or use active transport).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) 1.5 (b) Volume grows faster than surface area as L increases (c) Microvilli/root hairs; cell division into smaller cells (or active transport).",
+            commonErrors: [
+              "Reading the ratio as 4 or 6 instead of 1.5.",
+              "Saying larger cells have more surface area rather than a smaller ratio.",
+            ],
+            examinerNote:
+              "(a) Allow 1.5:1 or 3:2. (c) Accept any two valid adaptations, e.g. villi, cilia, flattened shape, division.",
           },
         },
       ],

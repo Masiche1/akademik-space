@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { fractionBarFigure } from "../figures.ts";
 
 export const lesson61: Lesson = {
   id: "edpm2-u6-lesson-6-1",
@@ -37,6 +38,12 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore halves, quarters and thirds as part of fractions, position and data. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: fractionBarFigure({
+              parts: 2,
+              shaded: 1,
+              caption:
+                "A half is one of two equal parts — the shaded part is 1/2.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -198,6 +205,45 @@ export const lesson61: Lesson = {
             finalAnswer: "**(c)** 5",
           },
         },
+        {
+          id: "edpm2-u6-l1c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 4 equal parts and 1 part is shaded. What fraction is shaded?",
+          figure: fractionBarFigure({
+            parts: 4,
+            shaded: 1,
+            caption: "One of four equal parts is shaded.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/4" },
+              { id: "b", text: "1/2" },
+              { id: "c", text: "3/4" },
+              { id: "d", text: "4/1" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction",
+                statement: "Shaded parts / total equal parts = 1/4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4 equal parts, 1 shaded → one quarter.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 1/4",
+            commonErrors: ["Answering 1/2 — counting halves not quarters."],
+          },
+        },
       ],
     },
     {
@@ -209,6 +255,12 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore halves, quarters and thirds as part of fractions, position and data. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: fractionBarFigure({
+              parts: 3,
+              shaded: 1,
+              caption:
+                "A third is one of three equal parts — the shaded part is 1/3.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -369,6 +421,47 @@ export const lesson61: Lesson = {
               { reasoning: "Data = information.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** A list of names",
+          },
+        },
+        {
+          id: "edpm2-u6-l1c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 3 equal parts and 2 parts are shaded. What fraction is shaded?",
+          figure: fractionBarFigure({
+            parts: 3,
+            shaded: 2,
+            caption: "Two of three equal parts are shaded.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/3" },
+              { id: "b", text: "2/3" },
+              { id: "c", text: "3/2" },
+              { id: "d", text: "1/2" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction",
+                statement: "Shaded parts / total equal parts = 2/3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 equal parts, 2 shaded → two thirds.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 2/3",
+            commonErrors: [
+              "Writing 2/3 as 3/2 — flipping numerator and denominator.",
+            ],
           },
         },
       ],

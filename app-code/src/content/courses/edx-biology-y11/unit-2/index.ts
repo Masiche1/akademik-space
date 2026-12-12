@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "ebi11-u2",
   code: "2",
   title: "Reproduction and Inheritance",
-  description: "Study sexual and asexual reproduction in plants and humans, how DNA is copied and passed on by mitosis and meiosis, genetic crosses and pedigrees, and how mutation and natural selection drive variation and evolution.",
+  description:
+    "Study sexual and asexual reproduction in plants and humans, how DNA is copied and passed on by mitosis and meiosis, genetic crosses and pedigrees, and how mutation and natural selection drive variation and evolution.",
   lessons: [lesson21, lesson22, lesson23],
 };

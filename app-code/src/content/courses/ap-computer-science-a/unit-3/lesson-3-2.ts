@@ -31,12 +31,20 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "size", statement: "$\\text{list.size()}()$ — method, has parentheses" },
-          { name: "get", statement: "$\\text{list.get}(i)$ — element at index i" },
+          {
+            name: "size",
+            statement: "$\\text{list.size()}()$ — method, has parentheses",
+          },
+          {
+            name: "get",
+            statement: "$\\text{list.get}(i)$ — element at index i",
+          },
         ],
         workedExample: {
-          problem: "What does `list.add(5); list.add(0, 3);` produce for `ArrayList<Integer> list`?",
-          solution: "`add(5)` appends → {5}; `add(0, 3)` inserts 3 at index 0 → {3, 5}. List now has 3 first, 5 second.",
+          problem:
+            "What does `list.add(5); list.add(0, 3);` produce for `ArrayList<Integer> list`?",
+          solution:
+            "`add(5)` appends → {5}; `add(0, 3)` inserts 3 at index 0 → {3, 5}. List now has 3 first, 5 second.",
         },
       },
       questions: [
@@ -46,47 +54,46 @@ export const lesson32: Lesson = {
           totalMarks: 1,
           stem: "Unlike arrays, ArrayList ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "has fixed size"
-                    },
-                    {
-                              "id": "b",
-                              "text": "grows dynamically"
-                    },
-                    {
-                              "id": "c",
-                              "text": "can't store objects"
-                    },
-                    {
-                              "id": "d",
-                              "text": "uses 1-based indexing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "has fixed size",
+              },
+              {
+                id: "b",
+                text: "grows dynamically",
+              },
+              {
+                id: "c",
+                text: "can't store objects",
+              },
+              {
+                id: "d",
+                text: "uses 1-based indexing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Dynamic size",
-                              "statement": "Grows/shrinks."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "ArrayList grows dynamically via `add()` — no fixed capacity like arrays.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "Dynamic size",
-          "commonErrors": [
-                    "Thinking ArrayList is fixed-size."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Dynamic size",
+                statement: "Grows/shrinks.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "ArrayList grows dynamically via `add()` — no fixed capacity like arrays.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "Dynamic size",
+            commonErrors: ["Thinking ArrayList is fixed-size."],
+          },
         },
         {
           id: "apcsa-u3-arraylist-q2",
@@ -94,47 +101,46 @@ export const lesson32: Lesson = {
           totalMarks: 1,
           stem: "What does `list.size()` return vs `list.length`?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Both work the same"
-                    },
-                    {
-                              "id": "b",
-                              "text": "size() is method; length doesn't exist for ArrayList"
-                    },
-                    {
-                              "id": "c",
-                              "text": "length is faster"
-                    },
-                    {
-                              "id": "d",
-                              "text": "size() returns capacity"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Both work the same",
+              },
+              {
+                id: "b",
+                text: "size() is method; length doesn't exist for ArrayList",
+              },
+              {
+                id: "c",
+                text: "length is faster",
+              },
+              {
+                id: "d",
+                text: "size() returns capacity",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "concept",
-                              "name": "Method vs field",
-                              "statement": "size() method; no length field."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "ArrayList uses `size()` METHOD (with parentheses); `length` field doesn't exist — arrays use `length` field, ArrayList uses `size()` method.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "finalAnswer": "size() method; no length field",
-          "commonErrors": [
-                    "Confusing array length with ArrayList size."
-          ]
-},
+            principles: [
+              {
+                kind: "concept",
+                name: "Method vs field",
+                statement: "size() method; no length field.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "ArrayList uses `size()` METHOD (with parentheses); `length` field doesn't exist — arrays use `length` field, ArrayList uses `size()` method.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "size() method; no length field",
+            commonErrors: ["Confusing array length with ArrayList size."],
+          },
         },
         {
           id: "apcsa-u3-arraylist-q3",
@@ -142,39 +148,37 @@ export const lesson32: Lesson = {
           totalMarks: 2,
           stem: "For `ArrayList<Integer> l = new ArrayList<>(); l.add(10); l.add(20); l.add(0, 5);`, what is `l.get(1)`?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Value",
-                              "answer": 10
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Value",
+                answer: 10,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Trace adds",
-                              "statement": "{10,20} → insert 5 at 0 → {5,10,20}."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "After adds: {5, 10, 20}; `get(1)` = 10.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Answer: 10.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "10",
-          "commonErrors": [
-                    "Forgetting add(0,5) shifts indices."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Trace adds",
+                statement: "{10,20} → insert 5 at 0 → {5,10,20}.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "After adds: {5, 10, 20}; `get(1)` = 10.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "10",
+            commonErrors: ["Forgetting add(0,5) shifts indices."],
+          },
         },
         {
           id: "apcsa-u3-arraylist-q4",
@@ -182,38 +186,39 @@ export const lesson32: Lesson = {
           totalMarks: 3,
           stem: "Explain the difference between `list.add(x)` and `list.add(i, x)`, and when you'd use each.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "concept",
-                              "name": "add variants",
-                              "statement": "Append vs insert."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "`add(x)` appends x at the END; `add(i, x)` INSERTS x at index i, shifting existing elements right — different positions and behaviors.",
-                              "marks": 1,
-                              "markCode": "B"
-                    },
-                    {
-                              "reasoning": "Use `add(x)` for building lists sequentially; `add(i, x)` for inserting at specific positions (e.g., maintaining sorted order).",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Careful: `add(i, x)` throws IndexOutOfBounds if i > size() — valid indices are 0 to size().",
-                              "marks": 1,
-                              "markCode": "R"
-                    }
-          ],
-          "finalAnswer": "add(x)=append end; add(i,x)=insert at index",
-          "commonErrors": [
-                    "Confusing append with insert."
-          ]
-},
+            principles: [
+              {
+                kind: "concept",
+                name: "add variants",
+                statement: "Append vs insert.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "`add(x)` appends x at the END; `add(i, x)` INSERTS x at index i, shifting existing elements right — different positions and behaviors.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Use `add(x)` for building lists sequentially; `add(i, x)` for inserting at specific positions (e.g., maintaining sorted order).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Careful: `add(i, x)` throws IndexOutOfBounds if i > size() — valid indices are 0 to size().",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer: "add(x)=append end; add(i,x)=insert at index",
+            commonErrors: ["Confusing append with insert."],
+          },
         },
       ],
     },

@@ -37,6 +37,82 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore reading and drawing simple graphs as part of fractions, position and data. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 9], y: [-2, 9] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [0, 8] },
+                { t: "segment", from: [0, 0], to: [8, 0] },
+                { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+                { t: "label", at: [-0.6, 8], text: "8", offset: [0, -0.3] },
+                {
+                  t: "polygon",
+                  points: [
+                    [1, 0],
+                    [2, 0],
+                    [2, 5],
+                    [1, 5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [1.5, 5.6],
+                  text: "Apples 5",
+                  offset: [0, 0],
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [3.5, 0],
+                    [4.5, 0],
+                    [4.5, 7],
+                    [3.5, 7],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "label",
+                  at: [4, 7.6],
+                  text: "Bananas 7",
+                  offset: [0, 0],
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [6, 0],
+                    [7, 0],
+                    [7, 3],
+                    [6, 3],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "label",
+                  at: [6.5, 3.6],
+                  text: "Oranges 3",
+                  offset: [0, 0],
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [8, 0],
+                    [9, 0],
+                    [9, 6],
+                    [8, 6],
+                  ],
+                  fill: "url(#g-violet)",
+                },
+                {
+                  t: "label",
+                  at: [8.5, 6.6],
+                  text: "Grapes 6",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "A bar chart shows data — the taller the bar, the bigger the number.",
+            },
           },
           {
             heading: "How to succeed",
@@ -198,6 +274,105 @@ export const lesson63: Lesson = {
             finalAnswer: "**(a)** 4",
           },
         },
+        {
+          id: "edpm2-u6-l3c1q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows children’s favourite fruits. How many more children chose bananas than oranges?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-2, 9] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 8] },
+              { t: "segment", from: [0, 0], to: [8, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 8], text: "8", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 5],
+                  [1, 5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 5.6], text: "Apples 5", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 7],
+                  [3.5, 7],
+                ],
+                fill: "url(#g-green)",
+              },
+              {
+                t: "label",
+                at: [4, 7.6],
+                text: "Bananas 7",
+                offset: [0, 0],
+              },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 3],
+                  [6, 3],
+                ],
+                fill: "url(#g-amber)",
+              },
+              {
+                t: "label",
+                at: [6.5, 3.6],
+                text: "Oranges 3",
+                offset: [0, 0],
+              },
+              {
+                t: "polygon",
+                points: [
+                  [8, 0],
+                  [9, 0],
+                  [9, 6],
+                  [8, 6],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "label", at: [8.5, 6.6], text: "Grapes 6", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Difference", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Reading a bar chart",
+                statement: "Bananas 7, Oranges 3 → 7 − 3 = 4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the two bars: 7 and 3.",
+                working: "7 − 3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "7 − 3 = 4 more children chose bananas.",
+                working: "4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Adding 7 + 3 instead of subtracting."],
+          },
+        },
       ],
     },
     {
@@ -209,6 +384,67 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore reading and drawing simple graphs as part of fractions, position and data. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1.5, 9], y: [-2, 9] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [0, 8] },
+                { t: "segment", from: [0, 0], to: [8, 0] },
+                { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+                { t: "label", at: [-0.6, 8], text: "8", offset: [0, -0.3] },
+                {
+                  t: "polygon",
+                  points: [
+                    [1, 0],
+                    [2, 0],
+                    [2, 8],
+                    [1, 8],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "label", at: [1.5, 8.6], text: "Dogs 8", offset: [0, 0] },
+                {
+                  t: "polygon",
+                  points: [
+                    [3.5, 0],
+                    [4.5, 0],
+                    [4.5, 6],
+                    [3.5, 6],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                { t: "label", at: [4, 6.6], text: "Cats 6", offset: [0, 0] },
+                {
+                  t: "polygon",
+                  points: [
+                    [6, 0],
+                    [7, 0],
+                    [7, 4],
+                    [6, 4],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                { t: "label", at: [6.5, 4.6], text: "Fish 4", offset: [0, 0] },
+                {
+                  t: "polygon",
+                  points: [
+                    [8, 0],
+                    [9, 0],
+                    [9, 2],
+                    [8, 2],
+                  ],
+                  fill: "url(#g-violet)",
+                },
+                {
+                  t: "label",
+                  at: [8.5, 2.6],
+                  text: "Rabbits 2",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Compare bar heights to see which is most and least popular.",
+            },
           },
           {
             heading: "How to succeed",
@@ -373,6 +609,102 @@ export const lesson63: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Put it in order",
+          },
+        },
+        {
+          id: "edpm2-u6-l3c2q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows children’s favourite pets. How many children chose dogs or cats altogether?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-2, 9] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 8] },
+              { t: "segment", from: [0, 0], to: [8, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 8], text: "8", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 8],
+                  [1, 8],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 8.6], text: "Dogs 8", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 6],
+                  [3.5, 6],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 6.6], text: "Cats 6", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 4],
+                  [6, 4],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [6.5, 4.6], text: "Fish 4", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [8, 0],
+                  [9, 0],
+                  [9, 2],
+                  [8, 2],
+                ],
+                fill: "url(#g-violet)",
+              },
+              {
+                t: "label",
+                at: [8.5, 2.6],
+                text: "Rabbits 2",
+                offset: [0, 0],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 14 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Reading a bar chart",
+                statement: "Dogs 8 + Cats 6 = 14.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the two bars: 8 and 6.",
+                working: "8 + 6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "8 + 6 = 14 children.",
+                working: "14",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "14",
+            commonErrors: [
+              "Adding all four bars instead of just dogs and cats.",
+            ],
           },
         },
       ],

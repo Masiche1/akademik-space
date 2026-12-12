@@ -14,7 +14,8 @@ export const usSciencePreK: Course = {
   shortTitle: "Science Pre-K",
   grade: "Pre-K",
   framework: "Head Start Early Learning Outcomes Framework (ELOF)",
-  description: "Explore the natural world: observe with senses, explore weather and seasons, learn about plants and animals, earth and sky, materials and simple tools.",
+  description:
+    "Explore the natural world: observe with senses, explore weather and seasons, learn about plants and animals, earth and sky, materials and simple tools.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "science", grade: -1 },
 };

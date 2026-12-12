@@ -7,7 +7,8 @@ export const apSpanishLanguageCulture: Course = {
   shortTitle: "AP Spanish",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Spanish language proficiency for college credit — interpersonal, interpretive, and presentational communication across cultural contexts.",
+  description:
+    "Spanish language proficiency for college credit — interpersonal, interpretive, and presentational communication across cultural contexts.",
   units: [unit1],
   ap: { exam: "spanish-language-culture" },
 };

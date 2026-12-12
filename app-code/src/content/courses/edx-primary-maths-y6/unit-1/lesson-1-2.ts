@@ -34,6 +34,23 @@ export const lesson62: Lesson = {
           {
             heading: "Grid method",
             body: "Split both numbers: 34 × 26 = (30 + 4) × (20 + 6). Multiply each part: 30×20=600, 30×6=180, 4×20=80, 4×6=24. Add all: 600+180+80+24 = 884.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Grid for 34 × 26",
+                  columns: ["", "20", "6"],
+                  rows: [
+                    ["30", "600", "180"],
+                    ["4", "80", "24"],
+                    ["Total", "", "884"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption:
+                "Each cell is a partial product; add all four cells for the answer.",
+            },
           },
           {
             heading: "Formal column method",
@@ -54,6 +71,23 @@ export const lesson62: Lesson = {
           problem: "Calculate 56 × 34 using the grid method.",
           solution:
             "(50+6)×(30+4): 50×30=1500, 50×4=200, 6×30=180, 6×4=24. Total 1904.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Grid for 56 × 34",
+                columns: ["", "30", "4"],
+                rows: [
+                  ["50", "1500", "200"],
+                  ["6", "180", "24"],
+                  ["Total", "", "1904"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption:
+              "Add the four partial products: 1500 + 200 + 180 + 24 = 1904.",
+          },
         },
       },
       questions: [
@@ -234,6 +268,52 @@ export const lesson62: Lesson = {
             commonErrors: ["Multiplying 78 × 560 instead of 56."],
           },
         },
+        {
+          id: "edpm6-u1-mu-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the grid method for 34 × 26 with one cell hidden. What number replaces the question mark?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Grid for 34 × 26",
+                columns: ["", "20", "6"],
+                rows: [
+                  ["30", "600", "180"],
+                  ["4", "80", "?"],
+                ],
+              },
+            ],
+            caption: "Each cell multiplies the row value by the column value.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing cell", answer: 24 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Grid method",
+                statement: "Each cell = row part × column part: 4 × 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The missing cell is in the row for 4 and column for 6: 4 × 6 = 24.",
+                working: "24",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "24",
+            commonErrors: [
+              "Adding 4 + 6 = 10 — grid cells multiply, they do not add.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -245,6 +325,23 @@ export const lesson62: Lesson = {
           {
             heading: "Short division",
             body: "Divide digit by digit, carrying remainders: 96 ÷ 4 = 24; 789 ÷ 3: 7÷3=2 r1, 18÷3=6, 9÷3=3 → 263. For larger divisors use long division or chunking.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Short division of 789 ÷ 3",
+                  columns: ["Bring down", "Divide", "Write down"],
+                  rows: [
+                    ["7", "7 ÷ 3 = 2 r 1", "2"],
+                    ["18", "18 ÷ 3 = 6", "6"],
+                    ["9", "9 ÷ 3 = 3", "3"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption:
+                "The remainder is carried into the next column: 7 ÷ 3 leaves 1, making 18.",
+            },
           },
           {
             heading: "Long division",
@@ -264,6 +361,28 @@ export const lesson62: Lesson = {
         workedExample: {
           problem: "Calculate 1 472 ÷ 16.",
           solution: "147÷16=9 r3; 32÷16=2; 0÷16=0 → 92.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Long division of 1 472 ÷ 16",
+                columns: ["Divide", "Multiply", "Subtract", "Bring down"],
+                rows: [
+                  [
+                    "147 ÷ 16 = 9 r 3",
+                    "9 × 16 = 144",
+                    "147 − 144 = 3",
+                    "2 → 32",
+                  ],
+                  ["32 ÷ 16 = 2", "2 × 16 = 32", "32 − 32 = 0", "0 → 0"],
+                  ["0 ÷ 16 = 0", "0 × 16 = 0", "0 − 0 = 0", "—"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption:
+              "Divide, multiply, subtract, bring down — repeat until nothing remains.",
+          },
         },
       },
       questions: [
@@ -464,6 +583,58 @@ export const lesson62: Lesson = {
             finalAnswer: "£84; ~£87.65 (87 r15); fewer schools → bigger share",
             commonErrors: [
               "For part (b): 2016÷23 is not exact — must handle remainder.",
+            ],
+          },
+        },
+        {
+          id: "edpm6-u1-dv-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows the steps of a short division. What is 259 ÷ 6, written with its remainder?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Short division of 259 ÷ 6",
+                columns: ["Bring down", "Divide", "Write down"],
+                rows: [
+                  ["25", "25 ÷ 6 = 4 r 1", "4"],
+                  ["19", "19 ÷ 6 = 3 r 1", "3"],
+                ],
+              },
+            ],
+            caption: "Read the 'Write down' column and the final remainder.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "43 exactly" },
+              { id: "b", text: "42 remainder 7" },
+              { id: "c", text: "43 remainder 1" },
+              { id: "d", text: "41 remainder 3" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Short division with remainder",
+                statement:
+                  "The quotient digits are 4 and 3 → 43; the last remainder is 1.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Write-down digits give 43; the final division 19 ÷ 6 leaves remainder 1.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 43 remainder 1",
+            commonErrors: [
+              "Dropping the remainder — 259 ÷ 6 is not exact (check: 6 × 43 = 258).",
             ],
           },
         },

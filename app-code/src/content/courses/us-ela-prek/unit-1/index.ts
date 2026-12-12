@@ -9,6 +9,7 @@ export const unit1: Unit = {
   id: "epk-u1",
   code: "1",
   title: "Print Awareness",
-  description: "Understand that print carries meaning, follow words left to right, and handle books.",
+  description:
+    "Understand that print carries meaning, follow words left to right, and handle books.",
   lessons: [lesson11, lesson12, lesson13, lesson14, lesson15],
 };

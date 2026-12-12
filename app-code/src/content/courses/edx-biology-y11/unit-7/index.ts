@@ -8,6 +8,7 @@ export const unit7: Unit = {
   code: "7",
   number: 7,
   title: "Movement Across Membranes",
-  description: "Study diffusion, osmosis, active transport, factors affecting membrane transport and investigations of diffusion and osmosis.",
+  description:
+    "Study diffusion, osmosis, active transport, factors affecting membrane transport and investigations of diffusion and osmosis.",
   lessons: [lesson71, lesson72, lesson73],
 };

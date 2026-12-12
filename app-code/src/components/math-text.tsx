@@ -137,3 +137,8 @@ export function DisplayMath({ tex, className }: { tex: string; className?: strin
   const html = useMemo(() => renderKatex(tex, true), [tex]);
   return <div className={cn("overflow-x-auto", className)} dangerouslySetInnerHTML={{ __html: html }} />;
 }
+
+/** Inline variant of MathText for places that need a <span> (chips, captions). */
+export function MathInline({ text, className }: MathTextProps) {
+  return <span className={className}>{renderInline(text, "mi")}</span>;
+}

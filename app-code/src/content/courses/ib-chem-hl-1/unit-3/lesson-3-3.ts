@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  energyProfileFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "chemhl-u1-lesson-3-3",
@@ -47,14 +52,55 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Rate expressions and orders",
+            figure: acctTable(
+              ["Overall order", "Example rate law", "Units of $k$"],
+              [
+                ["Zero", "$rate = k[A]^0$", "mol dm⁻³ s⁻¹"],
+                ["First", "$rate = k[A]$", "s⁻¹"],
+                ["Second", "$rate = k[A][B]$ or $k[A]^2$", "dm³ mol⁻¹ s⁻¹"],
+              ],
+              {
+                title: "Orders and the units of the rate constant",
+                caption:
+                  "Orders are found experimentally and fix the units of $k$.",
+              },
+            ),
             body: "The rate of a reaction is $rate = k[A]^m[B]^n$ where $m$ and $n$ are the orders with respect to each reactant, determined experimentally — they are NOT necessarily the stoichiometric coefficients. The overall order is $m + n$. For a zero-order reactant the rate is independent of its concentration; first order means rate ∝ [A]; second order means rate ∝ [A]$^2$.",
           },
           {
             heading: "Finding orders from data",
+            figure: acctTable(
+              ["Experiment", "[A] / mol dm⁻³", "[B] / mol dm⁻³", "Initial rate / mol dm⁻³ s⁻¹"],
+              [
+                ["1", "0.10", "0.20", "2.0 × 10⁻³"],
+                ["2", "0.20", "0.20", "4.0 × 10⁻³"],
+                ["3", "0.10", "0.40", "4.0 × 10⁻³"],
+                ["4", "0.20", "0.40", "8.0 × 10⁻³"],
+              ],
+              {
+                title: "Initial-rate data for rate = k[A]ᵐ[B]ⁿ",
+                caption:
+                  "Compare experiments 1→2 ([A] doubles, rate ×2 → first order in A) and 1→3 ([B] doubles, rate ×2 → first order in B).",
+              },
+            ),
             body: "To find the order with respect to a reactant, compare experiments where only that reactant's concentration changes while others are held constant. If doubling [A] doubles the rate → first order; if it quadruples → second order; if no change → zero order. Then substitute into the rate expression to find $k$. Units of $k$ depend on overall order: mol dm$^{-3}$ s$^{-1}$ (zero), dm$^3$ mol$^{-1}$ s$^{-1}$ (first), dm$^6$ mol$^{-2}$ s$^{-1}$ (second).",
           },
           {
             heading: "Half-life and first order",
+            figure: acctTable(
+              ["Time", "[A] / mol dm⁻³", "Fraction remaining"],
+              [
+                ["0", "0.80", "1.00"],
+                ["$t_{1/2}$", "0.40", "0.50"],
+                ["$2t_{1/2}$", "0.20", "0.25"],
+                ["$3t_{1/2}$", "0.10", "0.125"],
+              ],
+              {
+                title: "First-order decay: constant half-life",
+                caption:
+                  "For first order, [A] halves every $t_{1/2} = \\ln 2 / k$ regardless of concentration.",
+              },
+            ),
             body: "For a first-order reaction the half-life $t_{1/2} = \\frac{\\ln 2}{k}$ is constant regardless of concentration — this is a diagnostic test for first order. For second-order reactions the half-life increases as concentration decreases. Integrated rate laws relate concentration to time: first order $\\ln[A]_t = \\ln[A]_0 - kt$; second order $\\frac{1}{[A]_t} = \\frac{1}{[A]_0} + kt$.",
           },
         ],
@@ -77,6 +123,18 @@ export const lesson33: Lesson = {
         workedExample: {
           problem:
             "For $rate = k[NO_2]^2[O_2]$, if [NO$_2$] is doubled and [O$_2$] unchanged, by what factor does the rate increase?",
+          figure: acctTable(
+            ["Change", "Effect on rate"],
+            [
+              ["[NO₂] doubled", "Factor $2^2 = 4$ (second order)"],
+              ["[O₂] unchanged", "Factor $1^1 = 1$ (no change)"],
+              ["Overall", "Rate × 4"],
+            ],
+            {
+              caption:
+                "Only the reactant whose concentration changes contributes a factor to the rate.",
+            },
+          ),
           solution:
             "Rate ∝ [NO$_2$]$^2$, so doubling [NO$_2$] gives $2^2 = 4$ times the rate. [O$_2$] is unchanged so its contribution is constant.",
         },
@@ -905,14 +963,68 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Activation energy",
+            figure: energyProfileFigure({
+              exo: true,
+              catalyst: true,
+              reactantsLabel: "Reactants",
+              productsLabel: "Products",
+              caption:
+                "Only molecules with energy $\\geq E_a$ react; the catalysed pathway (dashed) has a lower $E_a$.",
+            }),
             body: "Even exothermic reactions need energy to start — the activation energy $E_a$ is the minimum energy reactant molecules must have to form the transition state. The Maxwell-Boltzmann distribution shows that only a small fraction of molecules have energy $> E_a$ at room temperature; increasing temperature shifts the distribution so many more molecules exceed $E_a$, which is why rates increase rapidly with temperature. A catalyst provides an alternative pathway with lower $E_a$.",
           },
           {
             heading: "Reaction mechanisms",
+            figure: processFigure(
+              [
+                {
+                  title: "Step 1 (fast)",
+                  subtitle: "$A + B \\to \\text{intermediate}$",
+                  icon: "flask",
+                },
+                {
+                  title: "Step 2 (slow — rate-determining)",
+                  subtitle: "intermediate → transition state",
+                  icon: "zap",
+                },
+                {
+                  title: "Step 3 (fast)",
+                  subtitle: "products released",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "The slowest elementary step sets the rate and determines the rate expression.",
+              },
+            ),
             body: "Most reactions proceed through a series of elementary steps. The slowest step is rate-determining and its molecularity determines the rate expression. For example, if the slow step is unimolecular $A \\to$ products, rate = $k[A]$ regardless of other steps. If two molecules collide in the slow step, rate = $k[A][B]$. Intermediates formed in early steps do not appear in the rate expression.",
           },
           {
             heading: "Catalysis",
+            figure: processFigure(
+              [
+                {
+                  title: "Substrate binds",
+                  subtitle: "enzyme–substrate complex",
+                  icon: "dna",
+                },
+                {
+                  title: "Transition state stabilised",
+                  subtitle: "lower $E_a$ pathway",
+                  icon: "zap",
+                },
+                {
+                  title: "Products released",
+                  subtitle: "enzyme regenerated",
+                  icon: "repeat",
+                },
+              ],
+              {
+                caption:
+                  "A catalyst lowers $E_a$ but is unchanged at the end and does not affect $\\Delta H$ or equilibrium.",
+              },
+            ),
             body: "A catalyst lowers $E_a$ by providing an alternative mechanism — often involving an intermediate complex. In enzyme catalysis the active site binds the substrate, orienting it correctly and stabilising the transition state. Catalysts are not consumed and do not change $\\Delta H$ or equilibrium position — they only speed up both forward and reverse reactions equally.",
           },
         ],
@@ -936,6 +1048,17 @@ export const lesson33: Lesson = {
         workedExample: {
           problem:
             "A reaction has $E_a = 80$ kJ mol$^{-1}$. A catalyst lowers it to $50$ kJ mol$^{-1}$. Explain qualitatively why the rate increases dramatically.",
+          figure: acctTable(
+            ["Pathway", "$E_a$ / kJ mol⁻¹", "Effect on rate"],
+            [
+              ["Uncatalysed", "80", "Slow — few molecules exceed $E_a$"],
+              ["Catalysed", "50", "Much faster — far more molecules exceed $E_a$"],
+            ],
+            {
+              caption:
+                "Lowering $E_a$ greatly increases the fraction of molecules with enough energy to react.",
+            },
+          ),
           solution:
             "The Maxwell-Boltzmann distribution shows that lowering $E_a$ dramatically increases the fraction of molecules with sufficient energy. At 298 K, going from 80 to 50 kJ/mol can increase the rate by orders of magnitude.",
         },
@@ -1883,6 +2006,99 @@ export const lesson33: Lesson = {
               "(a) Step 2 is rate-determining. (b) Catalyst lowers $E_a$ and is regenerated. (c) Higher T gives more molecules energy $> E_a$.",
             commonErrors: [
               "Including the catalyst in the overall equation — it is regenerated.",
+            ],
+          },
+        },
+        {
+          id: "chemhl-u3-ae-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The table shows initial-rate data for the reaction $A + B \\to$ products, where $rate = k[A]^m[B]^n$. Study the figure, then answer the questions below.",
+          figure: acctTable(
+            ["Experiment", "[A] / mol dm⁻³", "[B] / mol dm⁻³", "Initial rate / mol dm⁻³ s⁻¹"],
+            [
+              ["1", "0.10", "0.20", "4.0 × 10⁻³"],
+              ["2", "0.20", "0.20", "8.0 × 10⁻³"],
+              ["3", "0.10", "0.40", "8.0 × 10⁻³"],
+              ["4", "0.30", "0.20", "1.2 × 10⁻²"],
+            ],
+            {
+              title: "Initial-rate data",
+              caption:
+                "Experiments 1→2 triple [A]; experiments 1→3 double [B].",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "(a) order with respect to A",
+                answer: 1,
+                tolerance: 0.001,
+              },
+              {
+                label: "(b) order with respect to B",
+                answer: 1,
+                tolerance: 0.001,
+              },
+              {
+                label: "(c) $k$ from experiment 1 / dm³ mol⁻¹ s⁻¹",
+                answer: 0.2,
+                tolerance: 0.001,
+                unit: "dm³ mol⁻¹ s⁻¹",
+              },
+              {
+                label: "(d) predicted initial rate at [A] = 0.30, [B] = 0.40 / mol dm⁻³ s⁻¹",
+                answer: 0.024,
+                tolerance: 0.0005,
+                unit: "mol dm⁻³ s⁻¹",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rate expression",
+                statement: "$rate = k[A]^m[B]^n$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) Experiments 1→4: [A] ×3, rate ×3 → first order in A.",
+                working: "rate \\propto [A]^1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) Experiments 1→3: [B] ×2, rate ×2 → first order in B.",
+                working: "rate \\propto [B]^1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) $k = \\frac{4.0\\times10^{-3}}{(0.10)(0.20)} = 0.200$ dm³ mol⁻¹ s⁻¹.",
+                working: "k=4.0\\times10^{-3}/0.02=0.200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(d) $rate = 0.200 \\times 0.30 \\times 0.40 = 0.024$ mol dm⁻³ s⁻¹.",
+                working: "0.200\\times0.30\\times0.40=0.024",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 1 (b) 1 (c) $0.200$ dm³ mol⁻¹ s⁻¹ (d) $0.024$ mol dm⁻³ s⁻¹",
+            commonErrors: [
+              "Using experiment 4 ([A] = 0.30) to find the order in A instead of comparing experiments.",
+              "Forgetting to square or forgetting the concentration powers when finding $k$.",
             ],
           },
         },

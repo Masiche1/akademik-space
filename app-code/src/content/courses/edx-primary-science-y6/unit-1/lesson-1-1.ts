@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, earthLayersFigure, teethFigure } from "../figures.ts";
 
 export const lesson161: Lesson = {
   id: "edps6-u1-lesson-1-1",
@@ -28,10 +29,12 @@ export const lesson161: Lesson = {
           {
             heading: "Vertebrates",
             body: "**Mammals** (fur/hair, milk, warm-blooded), **birds** (feathers, beaks, lay eggs), **reptiles** (scaly skin, cold-blooded), **amphibians** (moist skin, water+land), **fish** (gills, fins, scales).",
+            figure: acctTable(["Key point"], [["Mammals (fur/hair, milk, warm-blooded), birds (feathers, beaks, lay eggs), rept…"]], { caption: "Vertebrates" }),
           },
           {
             heading: "Invertebrates",
             body: "**Insects** (6 legs, 3 body parts), **arachnids** (8 legs), **crustaceans** (hard shell, many legs), **molluscs** (soft body — snail, octopus), **worms** (segmented).",
+            figure: earthLayersFigure({ boundary: false, caption: "Invertebrates" }),
           },
         ],
         keyFormulas: [
@@ -42,6 +45,7 @@ export const lesson161: Lesson = {
         workedExample: {
           problem: "Is a spider an insect?",
           solution: "No — arachnid with 8 legs; insects have 6.",
+          figure: acctTable(["Key point"], [["No — arachnid with 8 legs; insects have 6."]], { caption: "Is a spider an insect?" }),
         },
       },
       questions: [
@@ -175,10 +179,12 @@ export const lesson161: Lesson = {
           {
             heading: "Adaptation types",
             body: "**Structural** (body features — thick fur, sharp teeth), **behavioural** (actions — migration, hibernation), **physiological** (internal — venom, antifreeze blood). Adaptations increase survival and reproduction.",
+            figure: teethFigure({ caption: "Adaptation types" }),
           },
           {
             heading: "Natural selection",
             body: "Variation → selection pressure → helpful traits survive → reproduce → trait frequency increases over generations = **evolution**. Not goal-directed — just survival of the fittest.",
+            figure: acctTable(["Key point"], [["Variation → selection pressure → helpful traits survive → reproduce → trait fre…"],["Not goal-directed — just survival of the fittest."]], { caption: "Natural selection" }),
           },
         ],
         keyFormulas: [
@@ -190,6 +196,7 @@ export const lesson161: Lesson = {
           problem:
             "Is a camel's hump structural, behavioural or physiological?",
           solution: "Structural — it's a body feature storing fat.",
+          figure: acctTable(["Key point"], [["Structural — it's a body feature storing fat."]], { caption: "Is a camel's hump structural, behavioural or physiological?" }),
         },
       },
       questions: [
@@ -323,6 +330,42 @@ export const lesson161: Lesson = {
             finalAnswer:
               "Antibiotics kill susceptible bacteria; resistant survive and reproduce, spreading resistance — infections become harder to treat",
             commonErrors: ["No evolution link."],
+          },
+        },
+        {
+          id: "edps6-u1-ad-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Classification and Adaptation — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

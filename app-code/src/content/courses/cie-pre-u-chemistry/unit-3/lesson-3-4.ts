@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  ballStickFigure,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson34: Lesson = {
   id: "cipuc-u3-lesson-3-4",
@@ -66,14 +72,80 @@ export const lesson34: Lesson = {
         sections: [
           {
             heading: "Hydrocarbons",
+            figure: acctTable(
+              ["Family", "General formula", "Bonding", "Example"],
+              [
+                [
+                  "Alkanes",
+                  "CnH₂n+₂",
+                  "single C–C only (saturated)",
+                  "methane CH₄, ethane C₂H₆",
+                ],
+                [
+                  "Alkenes",
+                  "CnH₂n",
+                  "one C=C (unsaturated)",
+                  "ethene C₂H₄, propene C₃H₆",
+                ],
+                ["Alkynes", "CnH₂n−₂", "one C≡C", "ethyne C₂H₂"],
+                ["Aromatic", "—", "benzene ring", "benzene C₆H₆"],
+              ],
+              {
+                title: "Hydrocarbon families",
+                caption:
+                  "General formulas: alkane CnH₂n+₂, alkene CnH₂n — the C=C makes alkenes unsaturated.",
+              },
+            ),
             body: "**Alkanes**: CnH₂n+₂ — saturated, single bonds. Examples: methane CH₄, ethane C₂H₆, propane C₃H₈. **Alkenes**: CnH₂n — unsaturated, C=C. Examples: ethene C₂H₄, propene C₃H₆. **Alkynes**: CnH₂n-₂ — C≡C. **Aromatic**: benzene ring.",
           },
           {
             heading: "Functional groups",
+            figure: ballStickFigure({
+              atoms: [
+                { x: 150, y: 110, label: "C", fill: "#334155", r: 16 },
+                { x: 210, y: 110, label: "O", fill: "#f43f5e", r: 14 },
+                { x: 240, y: 110, label: "O", fill: "#f43f5e", r: 14 },
+                { x: 270, y: 110, label: "H", fill: "#38bdf8", r: 11 },
+                { x: 110, y: 110, label: "H", fill: "#38bdf8", r: 11 },
+              ],
+              bonds: [
+                [0, 1],
+                [1, 2],
+                [2, 3],
+                [0, 4],
+              ],
+              width: 320,
+              height: 200,
+              caption:
+                "The –COOH group (carboxylic acid): C=O plus C–O–H — the group that sets the compound's reactions.",
+            }),
             body: "**Alcohol**: -OH (ethanol C₂H₅OH). **Carboxylic acid**: -COOH (ethanoic acid CH₃COOH). **Aldehyde**: -CHO. **Ketone**: C=O in middle. **Ester**: -COO-. **Amine**: -NH₂. **Haloalkane**: -X (Cl, Br, I). Functional group determines chemical properties.",
           },
           {
             heading: "Isomers and homologous series",
+            figure: compareTables(
+              {
+                title: "Structural isomers",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Same molecular formula", "C₄H₁₀"],
+                  ["Different connectivity", "butane vs 2-methylpropane"],
+                ],
+              },
+              {
+                title: "Homologous series",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Same general formula", "CnH₂n+₂ (alkanes)"],
+                  ["Differ by CH₂", "methane → ethane → propane"],
+                  ["Similar properties", "gradual trend down series"],
+                ],
+              },
+              {
+                caption:
+                  "Isomers share a formula but differ in structure; homologues differ by one CH₂ unit.",
+              },
+            ),
             body: "**Structural isomers**: same formula, different connectivity — e.g., butane vs 2-methylpropane. **Stereoisomers**: same connectivity, different arrangement — cis/trans, enantiomers. **Homologous series**: same general formula, similar properties, differ by CH₂ — e.g., methane, ethane, propane.",
           },
         ],
@@ -97,6 +169,18 @@ export const lesson34: Lesson = {
         ],
         workedExample: {
           problem: "What is molecular formula of butane?",
+          figure: acctTable(
+            ["Step", "Working", "Result"],
+            [
+              ["Identify family", "butane is an alkane (ends –ane)", "CnH₂n+₂"],
+              ["Count carbons", "but- = 4", "n = 4"],
+              ["Hydrogens", "2n + 2 = 10", "C₄H₁₀"],
+            ],
+            {
+              title: "Butane formula",
+              caption: "Alkane general formula CnH₂n+₂ with n = 4.",
+            },
+          ),
           solution: "C₄H₁₀ — alkane, n=4 → CnH₂n+₂ = C₄H₁₀.",
         },
       },
@@ -973,14 +1057,84 @@ export const lesson34: Lesson = {
         sections: [
           {
             heading: "Substitution reactions",
+            figure: processFigure(
+              [
+                {
+                  title: "Alkane + Cl₂",
+                  subtitle: "UV light",
+                  icon: "zap",
+                },
+                {
+                  title: "Cl replaces H",
+                  subtitle: "one-for-one swap",
+                  icon: "repeat",
+                },
+                {
+                  title: "Haloalkane + HCl",
+                  subtitle: "saturated product",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Substitution: an atom or group is replaced — e.g. halogenation of alkanes gives haloalkanes.",
+              },
+            ),
             body: "**Substitution**: atom/group replaced. **Halogenation**: alkane + Cl₂/Br₂ → haloalkane + HX (UV light). **Nucleophilic substitution**: haloalkane + OH⁻ → alcohol + halide. **Electrophilic substitution**: benzene + HNO₃ → nitrobenzene.",
           },
           {
             heading: "Addition reactions",
+            figure: processFigure(
+              [
+                {
+                  title: "C=C bond",
+                  subtitle: "unsaturated alkene",
+                  icon: "atom",
+                },
+                {
+                  title: "+ reagent",
+                  subtitle: "H₂, Br₂, H₂O or HX",
+                  icon: "flask",
+                },
+                {
+                  title: "C–C single bond",
+                  subtitle: "saturated product",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Addition: the π bond of C=C opens and both atoms of the reagent add across it — hydrogenation, halogenation, hydration, hydrohalogenation.",
+              },
+            ),
             body: "**Addition**: unsaturated → saturated. **Hydrogenation**: C=C + H₂ → C-C (Ni catalyst). **Halogenation**: C=C + Br₂ → dibromoalkane (decolourises bromine water). **Hydration**: C=C + H₂O → alcohol (H₃PO₄ catalyst). **Hydrohalogenation**: C=C + HX → haloalkane.",
           },
           {
             heading: "Polymerisation and other reactions",
+            figure: compareTables(
+              {
+                title: "Addition polymerisation",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Monomer bond", "C=C opens and links"],
+                  ["Small molecule lost?", "no — atoms all retained"],
+                  ["Example", "ethene → polyethene (addition)"],
+                ],
+              },
+              {
+                title: "Condensation polymerisation",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Monomer bond", "functional groups react"],
+                  ["Small molecule lost?", "yes — e.g. H₂O"],
+                  ["Example", "amino acid → nylon / polyester"],
+                ],
+              },
+              {
+                caption:
+                  "Addition joins monomers without loss; condensation joins them with loss of a small molecule.",
+              },
+            ),
             body: "**Addition polymerisation**: monomers with C=C join — e.g., ethene → polyethene. **Condensation polymerisation**: monomers join with loss of small molecule — e.g., nylon, polyester. **Oxidation**: alcohol → aldehyde → carboxylic acid. **Esterification**: alcohol + carboxylic acid → ester + water.",
           },
         ],
@@ -1004,6 +1158,29 @@ export const lesson34: Lesson = {
         ],
         workedExample: {
           problem: "What happens when ethene reacts with bromine?",
+          figure: processFigure(
+            [
+              {
+                title: "CH₂=CH₂ + Br₂",
+                subtitle: "bromine water orange",
+                icon: "flask",
+              },
+              {
+                title: "C=C opens",
+                subtitle: "electrophilic addition",
+                icon: "repeat",
+              },
+              {
+                title: "CH₂Br–CH₂Br",
+                subtitle: "bromine water decolourised",
+                icon: "check-circle",
+              },
+            ],
+            {
+              caption:
+                "Ethene's C=C adds Br₂ across the double bond — the orange colour disappears.",
+            },
+          ),
           solution:
             "Addition reaction: C₂H₄ + Br₂ → C₂H₄Br₂ — decolourises bromine water.",
         },
@@ -1662,6 +1839,30 @@ export const lesson34: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Explain why alkenes decolourise bromine water but alkanes don't.",
+          figure: compareTables(
+            {
+              title: "Alkane + Br₂",
+              columns: ["Feature", "Description"],
+              rows: [
+                ["Bonding", "only single C–C bonds"],
+                ["With bromine water", "no reaction — stays orange"],
+                ["Reason", "no π bond to break open"],
+              ],
+            },
+            {
+              title: "Alkene + Br₂",
+              columns: ["Feature", "Description"],
+              rows: [
+                ["Bonding", "contains C=C double bond"],
+                ["With bromine water", "addition reaction — decolourised"],
+                ["Reason", "Br₂ adds across the π bond"],
+              ],
+            },
+            {
+              caption:
+                "Bromine water is an unsaturation test: only C=C (or C≡C) reacts.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1959,6 +2160,71 @@ export const lesson34: Lesson = {
               },
             ],
             finalAnswer: "Alkane + O₂ → CO₂ + H₂O.",
+          },
+        },
+        {
+          id: "ciepuc-u3-react-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "Two unknown hydrocarbons X and Y are tested with bromine water (see figure). (a) State which of X or Y is an alkene. (b) Explain, in terms of bonding, why your choice decolourises bromine water while the other does not.",
+          figure: acctTable(
+            [
+              "Hydrocarbon",
+              "Formula",
+              "With bromine water",
+              "Combustion flame",
+            ],
+            [
+              ["X", "C₃H₈", "stays orange", "sooty"],
+              ["Y", "C₃H₆", "decolourised", "cleaner flame"],
+            ],
+            {
+              title: "Test results",
+              caption:
+                "Decolourisation of bromine water indicates an unsaturated (C=C) compound.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Unsaturation test",
+                statement:
+                  "Only C=C/C≡C adds Br₂ and decolourises bromine water.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Y decolourised bromine water → Y is the unsaturated hydrocarbon, i.e. the alkene C₃H₆ (propene).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Y contains a C=C double bond whose π bond is broken open during addition of Br₂.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "X, C₃H₈, has only single C–C bonds — no π bond — so Br₂ cannot add and the orange colour remains.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclude: bromine water distinguishes alkenes (react) from alkanes (no reaction).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Y (C₃H₆) is the alkene; its C=C adds Br₂ while X's single bonds cannot.",
+            commonErrors: [
+              "Saying alkanes 'react slowly' — they do not react with bromine water at all under these conditions.",
+            ],
           },
         },
       ],

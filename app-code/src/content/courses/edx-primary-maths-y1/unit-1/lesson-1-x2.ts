@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { fractionBarFigure, objectGroupsFigure } from "../figures.ts";
 
 export const exam12: Lesson = {
   id: "edpm1-u1-exam2",
@@ -346,6 +347,80 @@ export const exam12: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u1-x2-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows two groups of counters. How many counters are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 5, label: "group 1" },
+              { count: 5, label: "group 2" },
+            ],
+            perRow: 10,
+            caption: "Count all the counters.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Altogether", answer: 10 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Addition",
+                statement: "5 + 5 = 10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Two groups of 5 make 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "10",
+          },
+        },
+        {
+          id: "edpm1-u1-x2-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 4 equal parts and 1 part is shaded. What fraction of the bar is shaded?",
+          figure: fractionBarFigure({
+            parts: 4,
+            shaded: 1,
+            caption: "4 equal parts; 1 is shaded.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/4" },
+              { id: "b", text: "1/2" },
+              { id: "c", text: "3/4" },
+              { id: "d", text: "1/3" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction",
+                statement: "1 shaded part out of 4 equal parts = 1/4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Count the equal parts (4) and the shaded parts (1).",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 1/4",
           },
         },
       ],

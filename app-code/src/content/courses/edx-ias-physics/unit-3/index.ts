@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "ediasphys-u3",
   code: "3",
   title: "Practical Skills in Physics I",
-  description: "WPH13: planning, measurement, data handling and evaluation for the Unit 1 and Unit 2 physics core practicals.",
+  description:
+    "WPH13: planning, measurement, data handling and evaluation for the Unit 1 and Unit 2 physics core practicals.",
   lessons: [lesson31, lesson32, lesson33],
 };

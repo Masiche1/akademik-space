@@ -31,10 +31,38 @@ export const lesson93: Lesson = {
           {
             heading: "Time problems",
             body: "Duration = end time − start time. A journey 09:30 to 12:45 = 3 h 15 min. Timetables use 24-hour clock. Across midnight: 23:30 to 01:15 = 1 h 45 min (go through 24:00).",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Train timetable",
+                  columns: ["Station", "Departure"],
+                  rows: [
+                    ["London", "09:30"],
+                    ["Reading", "10:15"],
+                    ["Oxford", "11:05"],
+                    ["Birmingham", "12:45"],
+                  ],
+                },
+              ],
+              caption: "Duration = arrival time − departure time.",
+            },
           },
           {
             heading: "Roman numerals to 1000",
             body: "Add D=500, M=1000. Rules: only I, X, C, M repeat (max 3); only I, X, C subtract; subtractive pairs: IV, IX, XL, XC, CD, CM. 999 = CMXCIX; 2024 = MMXXIV.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Roman numeral values",
+                  columns: ["I", "V", "X", "L", "C", "D", "M"],
+                  rows: [["1", "5", "10", "50", "100", "500", "1000"]],
+                },
+              ],
+              caption:
+                "A smaller numeral before a larger one subtracts: $IV = 4$, $IX = 9$.",
+            },
           },
         ],
         keyFormulas: [
@@ -47,6 +75,23 @@ export const lesson93: Lesson = {
         workedExample: {
           problem: "Write 1492 in Roman numerals.",
           solution: "1000=M, 400=CD, 90=XC, 2=II → MCDXCII.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "1492 in Roman numerals",
+                columns: ["Value", "Numeral", "Running total"],
+                rows: [
+                  ["1000", "M", "1000"],
+                  ["400", "CD", "1400"],
+                  ["90", "XC", "1490"],
+                  ["2", "II", "1492"],
+                ],
+                strongRows: [3],
+              },
+            ],
+            caption: "Answer: $\\text{MCDXCII}$",
+          },
         },
       },
       questions: [
@@ -220,6 +265,60 @@ export const lesson93: Lesson = {
             commonErrors: ["Writing MMXXIIII — 4 must be IV."],
           },
         },
+        {
+          id: "edpm5-u3-tr-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a train timetable. How long does the train take to travel from Reading to Birmingham?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Train timetable",
+                columns: ["Station", "Departure"],
+                rows: [
+                  ["London", "09:30"],
+                  ["Reading", "10:15"],
+                  ["Oxford", "11:05"],
+                  ["Birmingham", "12:45"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Time", answer: 150, tolerance: 0, unit: "minutes" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Duration",
+                statement: "Duration = end time − start time: 12:45 − 10:15.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From Reading (10:15) to Birmingham (12:45): 10:15 → 12:15 is 2 hours, then +30 minutes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total = 2 h 30 min = 150 minutes.",
+                working: "2 h 30 min = 150 min",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "150 minutes (2 h 30 min)",
+            commonErrors: [
+              "Using the London departure time instead of Reading's.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -231,6 +330,90 @@ export const lesson93: Lesson = {
           {
             heading: "Reading pie charts",
             body: "A **pie chart** shows parts of a whole as sectors (slices). The whole circle = 100% or the total. Bigger sector = bigger proportion. Labels or a key tell you what each sector represents.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-5.5, 5.5], y: [-5.5, 5.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [4, 0],
+                    [3.46, 2],
+                    [2, 3.46],
+                    [0, 4],
+                    [-2, 3.46],
+                    [-3.46, 2],
+                    [-4, 0],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [-4, 0],
+                    [-3.46, -2],
+                    [-2, -3.46],
+                    [0, -4],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [0, -4],
+                    [1.53, -3.7],
+                    [2.83, -2.83],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [0, 0],
+                    [2.83, -2.83],
+                    [3.7, -1.53],
+                    [4, 0],
+                  ],
+                  fill: "url(#g-violet)",
+                },
+                { t: "circle", center: [0, 0], r: 4 },
+                { t: "segment", from: [0, 0], to: [4, 0] },
+                { t: "segment", from: [0, 0], to: [-4, 0] },
+                { t: "segment", from: [0, 0], to: [0, -4] },
+                { t: "segment", from: [0, 0], to: [2.83, -2.83] },
+                {
+                  t: "label",
+                  at: [0, 2.4],
+                  text: "Football $\\frac{1}{2}$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [-2.7, -1.4],
+                  text: "Cricket $\\frac{1}{4}$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [0.9, -1.9],
+                  text: "Tennis $\\frac{1}{8}$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [2.2, -0.9],
+                  text: "Other $\\frac{1}{8}$",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "Each sector's angle matches its fraction of $360^\\circ$: $\\frac12 = 180^\\circ$, $\\frac14 = 90^\\circ$, $\\frac18 = 45^\\circ$.",
+            },
           },
           {
             heading: "Answering questions",
@@ -245,6 +428,58 @@ export const lesson93: Lesson = {
           problem:
             "A pie chart shows 1/3 of children like football. If 90 children were surveyed, how many like football?",
           solution: "90 ÷ 3 = 30 children.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5.5, 5.5], y: [-5.5, 5.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [3.46, 2],
+                  [2, 3.46],
+                  [0, 4],
+                  [-2, 3.46],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [-2, 3.46],
+                  [-3.46, 2],
+                  [-4, 0],
+                  [-3.46, -2],
+                  [-2, -3.46],
+                  [0, -4],
+                  [2, -3.46],
+                  [3.46, -2],
+                  [4, 0],
+                ],
+                fill: "url(#g-slate)",
+              },
+              { t: "circle", center: [0, 0], r: 4 },
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              { t: "segment", from: [0, 0], to: [-2, 3.46] },
+              {
+                t: "label",
+                at: [1.5, 2.3],
+                text: "Football $\\frac{1}{3}$",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [-1.8, -1.6],
+                text: "Others $\\frac{2}{3}$",
+                offset: [0, 0],
+              },
+            ],
+            caption: "$\\frac{1}{3}$ of the circle is football.",
+          },
         },
       },
       questions: [
@@ -430,6 +665,126 @@ export const lesson93: Lesson = {
             finalAnswer: "40; 10 more; fractions sum to 1 (12/12)",
             commonErrors: [
               "Adding fractions without common denominator for part (c).",
+            ],
+          },
+        },
+        {
+          id: "edpm5-u3-pie-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The pie chart shows the favourite dinners of 120 children. How many children chose pasta?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-5.5, 5.5], y: [-5.5, 5.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [3.46, 2],
+                  [2, 3.46],
+                  [0, 4],
+                  [-2, 3.46],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [-2, 3.46],
+                  [-3.46, 2],
+                  [-4, 0],
+                  [-3.46, -2],
+                ],
+                fill: "url(#g-green)",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [-3.46, -2],
+                  [-2, -3.46],
+                  [0, -4],
+                ],
+                fill: "url(#g-amber)",
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [0, -4],
+                  [2.83, -2.83],
+                  [3.7, -1.53],
+                  [4, 0],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "circle", center: [0, 0], r: 4 },
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              { t: "segment", from: [0, 0], to: [-2, 3.46] },
+              { t: "segment", from: [0, 0], to: [-3.46, -2] },
+              { t: "segment", from: [0, 0], to: [0, -4] },
+              { t: "segment", from: [0, 0], to: [2.83, -2.83] },
+              {
+                t: "label",
+                at: [1.5, 2.3],
+                text: "Pizza $\\frac{1}{3}$",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [-2.8, 0.9],
+                text: "Pasta $\\frac{1}{4}$",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [-1.7, -2.7],
+                text: "Salad $\\frac{1}{6}$",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [2.2, -1.4],
+                text: "Other $\\frac{1}{4}$",
+                offset: [0, 0],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Children", answer: 30, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Pie chart fraction",
+                statement:
+                  "Pasta is $\\frac{1}{4}$ of the total: $120 \\div 4 = 30$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the pasta sector: it shows $\\frac{1}{4}$ of the children.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$120 \\div 4 = 30$ children chose pasta.",
+                working: "120 ÷ 4 = 30",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "30 children",
+            commonErrors: [
+              "Using $\\frac{1}{3}$ (the pizza sector) instead of $\\frac{1}{4}$.",
             ],
           },
         },

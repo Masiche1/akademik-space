@@ -1,4 +1,8 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+} from "../figures.ts";
 
 export const lesson154: Lesson = {
   id: "ciealc-u4-lesson-4-4",
@@ -37,10 +41,36 @@ export const lesson154: Lesson = {
           {
             heading: "Ethical issues",
             body: "Privacy vs security. Intellectual property rights. Algorithmic bias. Automation and jobs. AI ethics. Surveillance vs safety.",
+            figure: acctTable(
+              ["Issue", "The tension", "Who is affected"],
+              [
+                ["Privacy vs security", "Surveillance protects but invades privacy", "Citizens, state"],
+                ["Algorithmic bias", "Efficiency vs fair outcomes", "Marginalised groups"],
+                ["Automation", "Productivity vs job displacement", "Workers, economy"],
+                ["Intellectual property", "Incentive to create vs access to knowledge", "Creators, users"],
+              ],
+              {
+                title: "Ethical tensions in computing",
+                caption: "Each issue trades one value against another.",
+              },
+            ),
           },
           {
             heading: "Legal frameworks",
             body: "Copyright protects creative works. Data protection laws (GDPR) govern personal data. Computer misuse laws criminalise hacking. Licensing agreements define software use rights.",
+            figure: acctTable(
+              ["Framework", "Protects", "Example breach"],
+              [
+                ["Copyright", "Creative works (code, text, media)", "Copying software without licence"],
+                ["GDPR / data protection", "Personal data of individuals", "Storing data without consent"],
+                ["Computer misuse law", "Computer systems", "Unauthorised access (hacking)"],
+                ["Licensing agreement", "Software usage rights", "Using software beyond licence terms"],
+              ],
+              {
+                title: "Legal frameworks",
+                caption: "Different frameworks govern different kinds of harm.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -53,6 +83,30 @@ export const lesson154: Lesson = {
             "Discuss the ethical implications of facial recognition technology.",
           solution:
             "Pros: security, convenience. Cons: privacy invasion, bias, surveillance concerns. Need balance: regulations, consent, transparency.",
+          figure: compareTables(
+            {
+              title: "Benefits",
+              columns: ["Benefit", "Example"],
+              rows: [
+                ["Security", "Faster identity checks at borders"],
+                ["Convenience", "Unlocking phones, payments"],
+                ["Efficiency", "Automated attendance / access"],
+              ],
+            },
+            {
+              title: "Concerns",
+              columns: ["Concern", "Example"],
+              rows: [
+                ["Privacy", "Tracking people without consent"],
+                ["Bias", "Higher error rates for some groups"],
+                ["Surveillance", "Mass monitoring of public spaces"],
+              ],
+            },
+            {
+              caption:
+                "Facial recognition trades convenience and security against privacy, bias and surveillance risks.",
+            },
+          ),
         },
       },
       questions: [
@@ -568,6 +622,17 @@ export const lesson154: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "GDPR fines can be up to 4% of a company's annual global turnover. A firm with an annual turnover of $80 million suffers a serious data breach. (a) What is the maximum fine as a percentage of turnover? (b) What is the maximum fine in dollars? Give both answers as numbers.",
+          figure: acctTable(
+            ["Infringement level", "Fine limit"],
+            [
+              ["Lower-level breach", "Up to €10 million or 2% of turnover"],
+              ["Serious breach", "Up to €20 million or 4% of turnover"],
+            ],
+            {
+              title: "GDPR maximum fines",
+              caption: "The fine is up to the stated fixed amount or percentage of turnover, whichever is greater.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -686,6 +751,66 @@ export const lesson154: Lesson = {
             ],
             finalAnswer:
               "Algorithmic bias, its causes, a balanced argument on AI regulation, and data protection law.",
+          },
+        },
+        {
+          id: "ciealc-u4-et-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure lists key data subject rights under GDPR. A user asks a social media company to delete their account and all posts. (a) Using the figure, name the right that requires the company to act. (b) State the legal basis on which the company must normally process personal data lawfully. (c) Explain why consent must be 'freely given' to be valid under GDPR. (d) Give one consequence for a company that suffers a serious data breach.",
+          figure: acctTable(
+            ["GDPR right", "What it gives the user"],
+            [
+              ["Right of access", "Obtain a copy of their data"],
+              ["Right to rectification", "Correct inaccurate data"],
+              ["Right to erasure", "Have data deleted ('be forgotten')"],
+              ["Right to data portability", "Receive data in usable format"],
+              ["Right to object", "Object to certain processing"],
+            ],
+            {
+              title: "GDPR data subject rights",
+              caption: "Each right empowers the individual whose data is held.",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "GDPR rights",
+                statement: "Access, rectification, erasure, portability, objection.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) The right to erasure (right to be forgotten) requires deletion of the user's data.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) Processing must have a lawful basis such as consent, contract, legal obligation or legitimate interests.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) Consent must be freely given — not bundled with unrelated terms or forced by imbalance of power — plus specific, informed and unambiguous.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(d) Possible consequences: large fines (up to 4% of turnover), enforcement action, compensation claims and reputational damage.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Right to erasure; lawful basis; consent must be voluntary/specific; fines & liability",
           },
         },
       ],

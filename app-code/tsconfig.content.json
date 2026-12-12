@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.content.tsbuildinfo",
+    "incremental": true
+  },
+  "include": ["./src/content", "./src/explainer"]
+}

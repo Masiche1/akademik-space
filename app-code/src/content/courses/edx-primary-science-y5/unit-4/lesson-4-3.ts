@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, circuitFigure, dataGraph, forcesFigure, particleFigure, processFigure } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "edps5-u4-lesson-4-3",
@@ -28,10 +29,12 @@ export const lesson43: Lesson = {
           {
             heading: "Putting it all together",
             body: "A complete investigation uses all skills: question, hypothesis, plan variables, control CVs, choose equipment, record data, analyse patterns, conclude with evidence, evaluate quality. Each step builds on the last — skipping steps weakens your science.",
+            figure: processFigure([{"title":"A complete investigation uses all s…","icon":"arrow-right"},{"title":"Each step builds on the last — skip…","icon":"flask"}], { caption: "Putting it all together" }),
           },
           {
             heading: "Reviewing skills",
             body: "Check: Can you identify variables? Spot unfair tests? Choose displays? Write conclusions? Evaluate fairly? These skills work across all science topics — living things, materials, physical processes, Earth and space.",
+            figure: processFigure([{"title":"Check: Can you identify variables?","icon":"arrow-right"},{"title":"Spot unfair tests?","icon":"flask"},{"title":"Choose displays?","icon":"check-circle"},{"title":"Write conclusions?","icon":"book-open"},{"title":"Evaluate fairly?","icon":"leaf"}], { caption: "Reviewing skills" }),
           },
         ],
         keyFormulas: [
@@ -45,6 +48,7 @@ export const lesson43: Lesson = {
             "Plan a complete investigation: 'Does the type of liquid affect how fast it freezes?'",
           solution:
             "Question + hypothesis + variables (liquid type changes, freeze time measured) + method + data table + conclusion + evaluation.",
+          figure: particleFigure("liquid", { caption: "Plan a complete investigation: 'Does the type of liquid affect how fa…" }),
         },
       },
       questions: [
@@ -189,10 +193,12 @@ export const lesson43: Lesson = {
           {
             heading: "Universal enquiry skills",
             body: "The same enquiry skills apply across all science topics: living things, materials, physical processes, Earth and space. Whether testing which material is strongest, which liquid freezes fastest, or which circuit works best — question, predict, plan, test, record, analyse, conclude, evaluate.",
+            figure: processFigure([{"title":"The same enquiry skills apply acros…","icon":"arrow-right"},{"title":"Whether testing which material is s…","icon":"flask"}], { caption: "Universal enquiry skills" }),
           },
           {
             heading: "Connecting topics",
             body: "Science topics connect: forces affect movement, electricity powers circuits, light enables vision, materials have properties. Understanding these connections helps you see science as a coherent subject, not isolated facts.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Connecting topics" }),
           },
         ],
         keyFormulas: [
@@ -206,6 +212,7 @@ export const lesson43: Lesson = {
             "How would you investigate 'Does the type of battery affect how long a torch lasts?'",
           solution:
             "IV=battery type, DV=torch time, CVs=same torch, same bulb, same starting charge.",
+          figure: circuitFigure({ open: false, caption: "How would you investigate 'Does the type of battery affect how long a…" }),
         },
       },
       questions: [
@@ -357,10 +364,12 @@ export const lesson43: Lesson = {
           {
             heading: "Everyday applications",
             body: "Enquiry skills apply everywhere: cooking (why does bread rise?), sport (why do balls bounce?), medicine (testing treatments), weather forecasting, engineering. The same skills — question, predict, test, measure, analyse — work in all contexts.",
+            figure: acctTable(["Key point"], [["Enquiry skills apply everywhere: cooking (why does bread rise?"],["), sport (why do balls bounce?"],["), medicine (testing treatments), weather forecasting, engineering."],["The same skills — question, predict, test, measure, analyse — work in all conte…"]], { caption: "Everyday applications" }),
           },
           {
             heading: "Evaluating claims",
             body: "Enquiry skills help you evaluate claims critically: 'Does this supplement work?' 'Which phone has the best battery?' Look for evidence, check for fair testing, consider limitations. Scientific thinking helps you make informed decisions.",
+            figure: acctTable(["Key point"], [["Enquiry skills help you evaluate claims critically: 'Does this supplement work?"],["' 'Which phone has the best battery?"],["' Look for evidence, check for fair testing, consider limitations."],["Scientific thinking helps you make informed decisions."]], { caption: "Evaluating claims" }),
           },
         ],
         keyFormulas: [
@@ -374,6 +383,7 @@ export const lesson43: Lesson = {
             "How would you evaluate a claim that 'this plant food makes plants grow 50% faster'?",
           solution:
             "Look for evidence, check if tests were fair, consider who conducted the research.",
+          figure: acctTable(["Key point"], [["Look for evidence, check if tests were fair, consider who conducted the researc…"]], { caption: "How would you evaluate a claim that 'this plant food makes plants gro…" }),
         },
       },
       questions: [
@@ -509,6 +519,42 @@ export const lesson43: Lesson = {
             ],
             finalAnswer: "Two everyday examples",
             commonErrors: ["Only one example."],
+          },
+        },
+        {
+          id: "edps5-u4-rw-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Consolidating Science Skills — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

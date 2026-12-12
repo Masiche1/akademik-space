@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsArrayFigure,
+  aLevelCsTreeFigure,
+  acctTable,
+  compareTables,
+} from "../figures.ts";
 
 export const lesson123: Lesson = {
   id: "ciealc-u1-lesson-1-3",
@@ -42,10 +48,43 @@ export const lesson123: Lesson = {
         sections: [
           {
             heading: "Lossless methods",
+            figure: acctTable(
+              ["Method", "How it works", "Example"],
+              [
+                ["Run-length", "Count + symbol for each run", "$\\text{AAAAAB} \\rightarrow 5\\text{A}1\\text{B}$"],
+                ["Dictionary", "Frequent patterns → short codes", "$\\text{HELLO} \\rightarrow 12345$"],
+                ["Huffman", "Frequent symbols → shorter codes", "$\\text{E}=0,\\ \\text{T}=10$"],
+              ],
+              {
+                title: "Lossless compression methods",
+                caption: "All allow exact reconstruction",
+              },
+            ),
             body: "RLE: 'AAAA'→'4A'. Dictionary: common patterns→short codes. Huffman: variable-length codes where frequent symbols get shorter codes. Used for text, code, medical data.",
           },
           {
             heading: "Lossy methods",
+            figure: compareTables(
+              {
+                title: "Lossless",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Data", "Fully restored"],
+                  ["Used for", "Text, code, medical"],
+                  ["Methods", "RLE, dictionary, Huffman"],
+                ],
+              },
+              {
+                title: "Lossy",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Data", "Permanently discarded"],
+                  ["Used for", "JPEG, MP3, MP4 media"],
+                  ["Trade-off", "Smaller files vs quality"],
+                ],
+              },
+              { caption: "Lossless vs lossy compression" },
+            ),
             body: "JPEG discards imperceptible image details; MP3 removes inaudible frequencies; MP4 compresses video heavily. Used for media where minor quality loss acceptable. Trade-off: smaller files vs quality.",
           },
         ],
@@ -57,6 +96,20 @@ export const lesson123: Lesson = {
         workedExample: {
           problem:
             "Encode 'HELLO WORLD' using dictionary encoding. Why is it lossless?",
+          figure: acctTable(
+            ["Symbol", "Code"],
+            [
+              ["H", "1"],
+              ["E", "2"],
+              ["L", "3"],
+              ["O", "4"],
+              ["space", "5"],
+              ["W", "6"],
+              ["R", "7"],
+              ["D", "8"],
+            ],
+            { caption: "Dictionary for 'HELLO WORLD'" },
+          ),
           solution:
             "Dictionary: H=1, E=2, L=3, O=4, space=5, W=6, R=7, D=8. 'HELLO WORLD'→12334456738. Exact reconstruction possible.",
         },
@@ -144,6 +197,10 @@ export const lesson123: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Encode 'AAAAABBBCC' using run-length encoding. Why is this lossless?",
+          figure: aLevelCsArrayFigure({
+            cells: ["A", "A", "A", "A", "A", "B", "B", "B", "C", "C"],
+            caption: "The string 'AAAAABBBCC' as a sequence of characters",
+          }),
           response: {
             type: "open",
           },
@@ -303,6 +360,10 @@ export const lesson123: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "In Huffman coding, symbol A has code 0, B has code 10 and C has code 11. Calculate the total number of bits needed to encode AABAC. Give your answer as a number.",
+          figure: aLevelCsTreeFigure({
+            nodes: ["root", "0", "1", "A", "", "B", "C"],
+            caption: "Huffman code tree: 0→A, 10→B, 11→C",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 7 }],
@@ -466,6 +527,10 @@ export const lesson123: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "A run-length encoded string is 12A3B5C. How many characters were in the original unencoded string? Give your answer as a number.",
+          figure: aLevelCsArrayFigure({
+            cells: ["12A", "3B", "5C"],
+            caption: "Encoded string '12A3B5C' as three runs",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 20 }],
@@ -592,6 +657,16 @@ export const lesson123: Lesson = {
           difficulty: "challenge",
           totalMarks: 1,
           stem: "Using the Huffman codes E = 0, T = 10, A = 110 and O = 111, calculate the number of bits needed to encode the word TEA. Give your answer as a number.",
+          figure: acctTable(
+            ["Symbol", "Code", "Bits"],
+            [
+              ["E", "$0$", "1"],
+              ["T", "$10$", "2"],
+              ["A", "$110$", "3"],
+              ["O", "$111$", "3"],
+            ],
+            { caption: "Huffman code table" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 6 }],
@@ -613,6 +688,69 @@ export const lesson123: Lesson = {
               },
             ],
             finalAnswer: "6 bits",
+          },
+        },
+        {
+          id: "ciealc-u1-cp-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a Huffman code tree for the letters E, T, A and O. (a) Write down the Huffman code for each letter. (b) Write the encoded bit string for the word OAT. (c) Calculate the total number of bits needed. (d) Explain why Huffman coding can produce a shorter encoding than giving every symbol a fixed 3-bit code.",
+          figure: aLevelCsTreeFigure({
+            nodes: [
+              "root", "0", "1", "E", "", "T", "1",
+              "", "", "", "", "", "", "A", "O",
+            ],
+            caption:
+              "Huffman tree — left branch = 0, right branch = 1; codes read root→leaf (E=0, T=10, A=110, O=111)",
+          }),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Huffman codes",
+                statement: "Code = branch labels from root to leaf.",
+              },
+              {
+                kind: "principle",
+                name: "Variable-length codes",
+                statement: "Frequent symbols get shorter codes.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Reading root→leaf: E=0, T=10, A=110, O=111.",
+                working: "E=0,\\ T=10,\\ A=110,\\ O=111",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "OAT = 111 10 110 = 11110110.",
+                working: "111\\,10\\,110 = 11110110",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "3 + 2 + 3 = 8 bits.",
+                working: "3+2+3 = 8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Fixed 3-bit codes give 3 bits per symbol always; Huffman gives frequent symbols shorter codes, lowering the average.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "E=0, T=10, A=110, O=111; OAT=11110110; 8 bits",
           },
         },
       ],

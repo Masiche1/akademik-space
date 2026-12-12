@@ -35,6 +35,23 @@ export const lesson62: Lesson = {
           {
             heading: "24-hour format",
             body: "Written as HH:MM. Morning times keep the same hour: 9:30 am = 09:30. Afternoon/evening add 12: 3:30 pm = 15:30, 8:45 pm = 20:45. Midnight = 00:00, noon = 12:00. After 12 pm, keep adding 12 until 11 pm = 23:00.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "12-hour to 24-hour",
+                  columns: ["12-hour", "24-hour"],
+                  rows: [
+                    ["12:00 midnight", "00:00"],
+                    ["9:30 am", "09:30"],
+                    ["12:00 noon", "12:00"],
+                    ["3:30 pm", "15:30"],
+                    ["8:45 pm", "20:45"],
+                  ],
+                },
+              ],
+              caption: "pm times add 12 to the hour.",
+            },
           },
           {
             heading: "Converting back",
@@ -48,6 +65,19 @@ export const lesson62: Lesson = {
         workedExample: {
           problem: "Convert 7:45 pm to 24-hour time.",
           solution: "7 + 12 = 19 → 19:45.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "7:45 pm in 24-hour time",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Add 12", "7 + 12", "19"],
+                  ["Keep minutes", "45 unchanged", "19:45"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -236,6 +266,56 @@ export const lesson62: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm4-u3-24h-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows some time conversions. Which 24-hour time is missing for 6:15 pm?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Time conversions",
+                columns: ["12-hour", "24-hour"],
+                rows: [
+                  ["6:00 am", "06:00"],
+                  ["1:15 pm", "13:15"],
+                  ["6:15 pm", "?"],
+                  ["9:00 pm", "21:00"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "16:15" },
+              { id: "b", text: "18:15" },
+              { id: "c", text: "06:15" },
+              { id: "d", text: "20:15" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "24-hour clock",
+                statement: "6 pm + 12 = 18:15.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "pm → add 12: 6 + 12 = 18.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 18:15.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(b)** 18:15",
+            commonErrors: ["Answering 16:15 — adding 10 instead of 12."],
+          },
+        },
       ],
     },
     {
@@ -247,6 +327,23 @@ export const lesson62: Lesson = {
           {
             heading: "Basic symbols",
             body: "I=1, V=5, X=10, L=50, C=100. Symbols are added when they follow a larger or equal one: VI = 6, XV = 15, LX = 60. **Subtractive**: smaller before larger means subtract — IV = 4, IX = 9, XL = 40, XC = 90.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Roman numeral values",
+                  columns: ["Symbol", "Value"],
+                  rows: [
+                    ["I", "1"],
+                    ["V", "5"],
+                    ["X", "10"],
+                    ["L", "50"],
+                    ["C", "100"],
+                  ],
+                },
+              ],
+              caption: "Smaller before larger subtracts: IV = 4, IX = 9.",
+            },
           },
           {
             heading: "Reading and writing",
@@ -260,6 +357,20 @@ export const lesson62: Lesson = {
         workedExample: {
           problem: "Write 76 in Roman numerals.",
           solution: "70 = LXX, 6 = VI → LXXVI.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "76 in Roman numerals",
+                columns: ["Part", "Roman", "Value"],
+                rows: [
+                  ["70", "LXX", "50 + 10 + 10"],
+                  ["6", "VI", "5 + 1"],
+                  ["Total", "LXXVI", "76"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -411,6 +522,56 @@ export const lesson62: Lesson = {
             ],
             finalAnswer: "IV; IX; 8; IV = 4 via subtraction (I before V)",
             commonErrors: ["Writing IIII — not standard Roman notation."],
+          },
+        },
+        {
+          id: "edpm4-u3-rom-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table matches Roman numerals to values. Which row is incorrect?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Roman numerals",
+                columns: ["Roman", "Value"],
+                rows: [
+                  ["VI", "6"],
+                  ["IX", "9"],
+                  ["XV", "16"],
+                  ["XXIV", "24"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "VI = 6" },
+              { id: "b", text: "IX = 9" },
+              { id: "c", text: "XV = 16" },
+              { id: "d", text: "XXIV = 24" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Roman numerals",
+                statement: "XV = 10 + 5 = 15, not 16.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "X + V = 15, so XV = 15.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "The XV row is wrong.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(c)** XV = 16",
+            commonErrors: ["Thinking V = 6 — V is always 5."],
           },
         },
       ],

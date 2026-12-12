@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "va-u6",
   code: "6",
   title: "Critical Essay and Reflection",
-  description: "Research and structure the comparative critical essay, and develop reflective commentary on artistic growth for the DP assessment components.",
+  description:
+    "Research and structure the comparative critical essay, and develop reflective commentary on artistic growth for the DP assessment components.",
   lessons: [lesson61, lesson62, lesson63],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, atomFigure, dataGraph } from "../figures.ts";
 
 export const lesson82: Lesson = {
   id: "s8-u8-lesson-8-2",
@@ -51,10 +52,12 @@ export const lesson82: Lesson = {
           {
             heading: "Allopatric speciation",
             body: "**Allopatric speciation** occurs when geographic barriers (mountains, oceans, rivers) isolate populations:\n\n1. Population splits due to barrier.\n2. Each population evolves independently.\n3. Over time, genetic differences accumulate.\n4. Populations can no longer interbreed → new species.",
+            figure: acctTable(["Key point"], [["Population splits due to barrier."],["Each population evolves independently."],["Over time, genetic differences accumulate."],["Populations can no longer interbreed → new species."]], { caption: "Allopatric speciation" }),
           },
           {
             heading: "Reproductive isolation",
             body: "Reproductive isolation prevents gene flow between populations:\n\n- **Prezygotic**: prevents fertilization (different mating times, incompatible gametes).\n- **Postzygotic**: prevents viable offspring (hybrid sterility, hybrid inviability).",
+            figure: acctTable(["Key point"], [["Prezygotic: prevents fertilization (different mating times, incompatible gamete…"],["Postzygotic: prevents viable offspring (hybrid sterility, hybrid inviability)."]], { caption: "Reproductive isolation" }),
           },
         ],
         keyFormulas: [
@@ -76,6 +79,7 @@ export const lesson82: Lesson = {
           problem: "How did Darwin's finches diversify?",
           solution:
             "Geographic isolation on different islands → different beak adaptations → speciation.",
+          figure: acctTable(["Key point"], [["Geographic isolation on different islands → different beak adaptations → specia…"]], { caption: "How did Darwin's finches diversify?" }),
         },
       },
       questions: [
@@ -268,10 +272,12 @@ export const lesson82: Lesson = {
           {
             heading: "Extinction types",
             body: "**Background extinction**: normal rate (~1 species/million years).\n**Mass extinction**: rapid loss of >75% species in short time.\n\nMajor mass extinctions:\n- **Permian** (~252 mya): 96% species lost (largest).\n- **Cretaceous-Paleogene** (~66 mya): dinosaurs extinct (asteroid impact).\n- **Current**: many species threatened by human activity.",
+            figure: acctTable(["Key point"], [["Permian (~252 mya): 96 species lost (largest)."],["Cretaceous-Paleogene (~66 mya): dinosaurs extinct (asteroid impact)."],["Current: many species threatened by human activity."]], { caption: "Extinction types" }),
           },
           {
             heading: "Causes",
             body: "Mass extinction causes:\n- **Asteroid impacts**: Cretaceous-Paleogene.\n- **Volcanic activity**: Permian (Siberian Traps).\n- **Climate change**: rapid temperature shifts.\n- **Human activity**: habitat destruction, overhunting, pollution, climate change.",
+            figure: acctTable(["Key point"], [["Asteroid impacts: Cretaceous-Paleogene."],["Volcanic activity: Permian (Siberian Traps)."],["Climate change: rapid temperature shifts."],["Human activity: habitat destruction, overhunting, pollution, climate change."]], { caption: "Causes" }),
           },
         ],
         keyFormulas: [
@@ -293,6 +299,7 @@ export const lesson82: Lesson = {
           problem: "What caused the dinosaur extinction?",
           solution:
             "Asteroid impact ~66 mya — Cretaceous-Paleogene extinction event.",
+          figure: acctTable(["Key point"], [["Asteroid impact ~66 mya — Cretaceous-Paleogene extinction event."]], { caption: "What caused the dinosaur extinction?" }),
         },
       },
       questions: [
@@ -471,10 +478,12 @@ export const lesson82: Lesson = {
           {
             heading: "Human evolution timeline",
             body: "Key milestones:\n\n- **~6-7 mya**: split from chimpanzees (common ancestor).\n- **~4 mya**: Australopithecus (bipedal).\n- **~2.5 mya**: Homo habilis (stone tools).\n- **~1.8 mya**: Homo erectus (fire, migration).\n- **~300,000 ya**: Homo sapiens (modern humans).\n- **~50,000 ya**: Migration out of Africa.",
+            figure: acctTable(["Key point"], [["~6-7 mya: split from chimpanzees (common ancestor)."],["~4 mya: Australopithecus (bipedal)."],["~2.5 mya: Homo habilis (stone tools)."],["~1.8 mya: Homo erectus (fire, migration)."]], { caption: "Human evolution timeline" }),
           },
           {
             heading: "Evidence",
             body: "- **Fossils**: transitional forms (Australopithecus, Homo erectus).\n- **DNA**: humans share ~98% with chimps.\n- **Anatomy**: bipedalism, brain size increase.\n- **Artifacts**: stone tools, fire use.",
+            figure: atomFigure({ caption: "Evidence" }),
           },
         ],
         keyFormulas: [
@@ -496,6 +505,7 @@ export const lesson82: Lesson = {
           problem: "What is the closest living relative to humans?",
           solution:
             "Chimpanzees — share ~98% DNA and common ancestor ~6-7 mya.",
+          figure: acctTable(["Key point"], [["Chimpanzees — share ~98 DNA and common ancestor ~6-7 mya."]], { caption: "What is the closest living relative to humans?" }),
         },
       },
       questions: [
@@ -677,6 +687,42 @@ export const lesson82: Lesson = {
             finalAnswer:
               "(a) Transitional fossils (b) DNA similarities (c) Bipedalism + brain (d) Yes, ongoing.",
             commonErrors: ["Saying evolution stopped."],
+          },
+        },
+        {
+          id: "s8-u8-human-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Speciation and Extinction — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

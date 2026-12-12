@@ -333,6 +333,88 @@ export const exam43: Lesson = {
             finalAnswer: "10/16",
           },
         },
+        {
+          id: "edpm3-u4-x3-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar shows 20 counters split into 4 equal groups. How many counters are in one group?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.5, 10.5], y: [-1.5, 3] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [2.5, 0],
+                  [2.5, 1],
+                  [0, 1],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [2.5, 0],
+                  [5, 0],
+                  [5, 1],
+                  [2.5, 1],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [5, 0],
+                  [7.5, 0],
+                  [7.5, 1],
+                  [5, 1],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "polygon",
+                points: [
+                  [7.5, 0],
+                  [10, 0],
+                  [10, 1],
+                  [7.5, 1],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [0, 0], to: [10, 0] },
+              { t: "segment", from: [0, 1], to: [10, 1] },
+              { t: "segment", from: [2.5, 0], to: [2.5, 1] },
+              { t: "segment", from: [5, 0], to: [5, 1] },
+              { t: "segment", from: [7.5, 0], to: [7.5, 1] },
+              { t: "label", at: [5, 1.7], text: "20 ÷ 4 = 5", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "One group", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Fraction of quantity",
+                statement: "Divide by the denominator: 20 ÷ 4 = 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "20 divided into 4 equal groups.",
+                working: "20 ÷ 4 = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 5 counters.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Multiplying instead of dividing."],
+          },
+        },
       ],
     },
   ],

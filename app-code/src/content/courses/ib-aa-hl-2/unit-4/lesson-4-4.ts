@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure, vennFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson44: Lesson = {
   id: "aahl-u4-lesson-4-4",
@@ -53,6 +54,19 @@ export const lesson44: Lesson = {
           {
             heading: "Testing for independence",
             body: "Events are independent when knowing one occurred does not change the probability of the other. Test by checking $\\mathrm{P}(A\\mid B)=\\mathrm{P}(A)$, or equivalently $\\mathrm{P}(A\\cap B)=\\mathrm{P}(A)\\mathrm{P}(B)$. Do NOT confuse independence with mutual exclusivity: mutually exclusive events are dependent (unless one has probability zero).",
+            figure: vennFigure({
+              aLabel: "$A$",
+              bLabel: "$B$",
+              regions: {
+                aOnly: "$\\mathrm{P}(A\\cap B')$",
+                both: "$\\mathrm{P}(A\\cap B)$",
+                bOnly: "$\\mathrm{P}(A'\\cap B)$",
+                neither: "$\\mathrm{P}(A'\\cap B')$",
+              },
+              universe: "$U$",
+              caption:
+                "Independent iff $\\mathrm{P}(A\\cap B)=\\mathrm{P}(A)\\mathrm{P}(B)$ — the overlap must equal the product of the two marginal probabilities.",
+            }),
           },
           {
             heading: "Multi-stage problems",
@@ -706,6 +720,93 @@ export const lesson44: Lesson = {
             ],
           },
         },
+        {
+          id: "aahl-u4-cond-q11",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 4,
+          stem: "The table shows probabilities for events $A$ and $B$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Joint probabilities",
+                columns: ["", "$B$", "$B'$", "Total"],
+                rows: [
+                  ["$A$", "$0.2$", "$0.3$", "$0.5$"],
+                  ["$A'$", "$0.1$", "$0.4$", "$0.5$"],
+                  ["Total", "$0.3$", "$0.7$", "$1$"],
+                ],
+              },
+            ],
+            caption:
+              "Read $\\mathrm{P}(A\\cap B)$ from the body and the marginals from the totals.",
+          },
+          parts: [
+            { label: "a", prompt: "Find $\\mathrm{P}(A\\mid B)$.", marks: 2 },
+            {
+              label: "b",
+              prompt:
+                "Determine whether $A$ and $B$ are independent, justifying your answer.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conditional probability",
+                statement:
+                  "$\\mathrm{P}(A\\mid B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$",
+              },
+              {
+                kind: "formula",
+                name: "Independence test",
+                statement:
+                  "$A,B$ independent iff $\\mathrm{P}(A\\cap B)=\\mathrm{P}(A)\\mathrm{P}(B)$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Read $\\mathrm{P}(A\\cap B)=0.2$ and $\\mathrm{P}(B)=0.3$ from the table.",
+                working: "$\\mathrm{P}(A\\mid B)=\\frac{0.2}{0.3}$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Evaluate.",
+                working: "$\\frac23\\approx0.667$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Compare $\\mathrm{P}(A\\cap B)=0.2$ with $\\mathrm{P}(A)\\mathrm{P}(B)=0.5\\times0.3=0.15$.",
+                working: "$0.2\\ne0.15$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Since they differ, the events are dependent.",
+                working: "Not independent",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $\\frac23$ (b) Not independent, since $0.2\\ne0.15$",
+            commonErrors: [
+              "Using $\\mathrm{P}(A)=0.5$ as the denominator — condition on $B$, so divide by $\\mathrm{P}(B)=0.3$.",
+              "Claiming independence because the events can co-occur — independence is about probabilities, not possibility.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -726,6 +827,36 @@ export const lesson44: Lesson = {
           {
             heading: "Useful standard normal values",
             body: "$\\mathrm{P}(Z<-1)=0.1587$, $\\mathrm{P}(Z<-2)=0.0228$, $\\mathrm{P}(Z>1)=0.1587$, $\\mathrm{P}(Z>2)=0.0228$, $\\mathrm{P}(Z>0)=0.5$. Symmetry: $\\mathrm{P}(Z<-a)=\\mathrm{P}(Z>a)$.",
+            figure: graphFigure({
+              x: [-3.2, 3.2],
+              y: [-0.05, 0.6],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-3, 0.02],
+                    [-2, 0.12],
+                    [-1.5, 0.3],
+                    [-1, 0.48],
+                    [0, 0.55],
+                    [1, 0.48],
+                    [1.5, 0.3],
+                    [2, 0.12],
+                    [3, 0.02],
+                  ],
+                  label: "$\\mathrm{N}(0,1)$",
+                },
+              ],
+              points: [
+                { at: [-2, 0.12], label: "$-2$" },
+                { at: [-1, 0.48], label: "$-1$" },
+                { at: [0, 0.55], label: "$0$" },
+                { at: [1, 0.48], label: "$1$" },
+                { at: [2, 0.12], label: "$2$" },
+              ],
+              caption:
+                "Standard normal curve: $\\mathrm{P}(Z<-1)=\\mathrm{P}(Z>1)=0.1587$, $\\mathrm{P}(Z<-2)=\\mathrm{P}(Z>2)=0.0228$.",
+            }),
           },
         ],
         keyFormulas: [
@@ -1002,6 +1133,100 @@ export const lesson44: Lesson = {
             commonErrors: [
               "Mixing up which tail gives which $z$-sign.",
               "Using $\\sigma^2$ instead of $\\sigma$.",
+            ],
+          },
+        },
+        {
+          id: "aahl-u4-std-q5",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 4,
+          stem: "The graph shows the pdf of $X\\sim\\mathrm{N}(50,36)$, symmetric about its mean $50$.",
+          figure: graphFigure({
+            x: [38, 62],
+            y: [-0.02, 0.12],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [40, 0.02],
+                  [44, 0.06],
+                  [47, 0.09],
+                  [50, 0.1],
+                  [53, 0.09],
+                  [56, 0.06],
+                  [60, 0.02],
+                ],
+                label: "$f_X$",
+              },
+            ],
+            points: [
+              { at: [44, 0.06], label: "$44$" },
+              { at: [50, 0.1], label: "$50$" },
+              { at: [56, 0.06], label: "$56$" },
+            ],
+            caption: "$44$ and $56$ are each $6=\\sigma$ from the mean $50$.",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt: "Write down the standardised values of $44$ and $56$.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Find $\\mathrm{P}(44<X<56)$, giving your answer to $4$ decimal places.",
+              marks: 3,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Standardisation",
+                statement:
+                  "$z=\\frac{x-\\mu}{\\sigma}$ with $\\sigma=\\sqrt{36}=6$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Standardise both bounds: $\\frac{44-50}{6}$ and $\\frac{56-50}{6}$.",
+                working: "$z=-1$ and $z=1$",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Convert to a statement about $Z\\sim\\mathrm{N}(0,1)$.",
+                working: "$\\mathrm{P}(-1<Z<1)$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Use the standard normal table: $\\mathrm{P}(Z<1)=0.8413$ and $\\mathrm{P}(Z<-1)=0.1587$.",
+                working: "$0.8413-0.1587$",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Subtract.",
+                working: "$0.6826$",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $-1$ and $1$ (b) $0.6826$",
+            commonErrors: [
+              "Using $\\sigma=36$ instead of $\\sigma=6$.",
+              "Reading $\\mathrm{P}(Z<1)=0.8413$ but forgetting to subtract the lower tail.",
             ],
           },
         },

@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "myl4u1",
   code: "1",
   title: "Comparing Texts",
-  description: "Compare texts across genres and perspectives, analyse how different texts treat the same theme, and evaluate which is more effective.",
+  description:
+    "Compare texts across genres and perspectives, analyse how different texts treat the same theme, and evaluate which is more effective.",
   lessons: [lesson11, lesson12, lesson13],
 };

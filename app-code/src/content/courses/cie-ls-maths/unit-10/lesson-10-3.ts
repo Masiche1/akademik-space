@@ -29,6 +29,47 @@ export const lesson103: Lesson = {
           {
             heading: "Geometry",
             body: "Angles on a line = 180°, around a point = 360°; triangle angles = 180°. Area of rectangle, triangle, parallelogram; volume of cuboid.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 6], y: [-1, 5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [5, 0],
+                    [1.5, 3.5],
+                  ],
+                },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [4, 0],
+                  to: [1.5, 3.5],
+                  radius: 0.8,
+                  label: "$50°$",
+                },
+                {
+                  t: "angle",
+                  at: [5, 0],
+                  from: [1, 0],
+                  to: [1.5, 3.5],
+                  radius: 0.8,
+                  label: "$70°$",
+                },
+                {
+                  t: "angle",
+                  at: [1.5, 3.5],
+                  from: [0.6, 1.7],
+                  to: [4, 1.7],
+                  radius: 0.7,
+                  label: "$x$",
+                },
+              ],
+              caption: "Triangle angles sum to $180°$.",
+            },
           },
         ],
         keyFormulas: [
@@ -45,9 +86,151 @@ export const lesson103: Lesson = {
             "Triangle angles 50° and 70° — find third. Area of triangle with base 10 and height 6.",
           solution:
             "Third angle $= 180 - 50 - 70 = 60°$. Area $= \\frac12 \\times 10 \\times 6 = 30$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Triangle: angles and area",
+                columns: ["Quantity", "Working", "Answer"],
+                rows: [
+                  ["Third angle", "$180 - 50 - 70$", "$60°$"],
+                  [
+                    "Area",
+                    "$\\frac{1}{2} \\times 10 \\times 6$",
+                    "$30$ units²",
+                  ],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s9-g-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a triangle with two angles marked. Work out the size of angle $x$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1, 5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [5, 0],
+                  [2, 3.5],
+                ],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4, 0],
+                to: [2, 3.5],
+                radius: 0.8,
+                label: "$65°$",
+              },
+              {
+                t: "angle",
+                at: [5, 0],
+                from: [1, 0],
+                to: [2, 3.5],
+                radius: 0.8,
+                label: "$45°$",
+              },
+              {
+                t: "angle",
+                at: [2, 3.5],
+                from: [1.1, 1.7],
+                to: [3.9, 1.7],
+                radius: 0.7,
+                label: "$x$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x (°)", answer: 70 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Triangle angle sum",
+                statement: "Interior angles sum to $180°$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$x = 180 - 65 - 45 = 70°$.",
+                working: "180-65-45=70",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "$x = 70°$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$70°$",
+            commonErrors: ["Using $360°$ — that's angles around a point."],
+          },
+        },
+        {
+          id: "cilm-u10-s9-g-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a triangle with base $14$ cm and perpendicular height $8$ cm. Work out its area.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 16], y: [-1, 10] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [14, 0],
+                  [7, 8],
+                ],
+              },
+              {
+                t: "segment",
+                from: [7, 8],
+                to: [7, 0],
+                dashed: true,
+                label: "$h=8$",
+              },
+              { t: "label", at: [7, -1], text: "$b=14$", anchor: "middle" },
+            ],
+            caption: "$A = \\frac{1}{2}bh$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "area (cm²)", answer: 56 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Triangle area",
+                statement: "$A = \\frac{1}{2} \\times 14 \\times 8$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$A = \\frac{1}{2} \\times 14 \\times 8 = 56$ cm².",
+                working: "56",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Area is $56$ cm².", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$56$ cm²",
+            commonErrors: ["Forgetting the $\\frac{1}{2}$ factor."],
+          },
+        },
         {
           id: "cilm-u10-s9-g-q1",
           difficulty: "foundation",
@@ -358,7 +541,11 @@ export const lesson103: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Third angle is $65^{\\circ}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Third angle is $65^{\\circ}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$65^{\\circ}$",
           },
@@ -508,7 +695,8 @@ export const lesson103: Lesson = {
             ],
             steps: [
               {
-                reasoning: "One sail area is $\\frac12\\times10\\times6=30$ m².",
+                reasoning:
+                  "One sail area is $\\frac12\\times10\\times6=30$ m².",
                 marks: 1,
                 markCode: "M",
               },
@@ -576,6 +764,21 @@ export const lesson103: Lesson = {
           {
             heading: "Statistics",
             body: "Mean = sum ÷ count; median = middle of ordered data; mode = most frequent; range = max − min. Choose the right average for the situation.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "The four statistics",
+                  columns: ["Statistic", "How to find", "Use when"],
+                  rows: [
+                    ["Mean", "Sum ÷ count", "Typical value"],
+                    ["Median", "Middle of ordered data", "Outliers present"],
+                    ["Mode", "Most frequent", "Categories"],
+                    ["Range", "Max − min", "Spread"],
+                  ],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -585,9 +788,110 @@ export const lesson103: Lesson = {
         workedExample: {
           problem: "Find mean, median and range of 4, 7, 7, 9, 13.",
           solution: "Mean $= 40/5 = 8$; median $= 7$; range $= 13 - 4 = 9$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Statistics for $4, 7, 7, 9, 13$",
+                columns: ["Statistic", "Working", "Answer"],
+                rows: [
+                  ["Mean", "$\\frac{4+7+7+9+13}{5} = \\frac{40}{5}$", "$8$"],
+                  ["Median", "Middle value of ordered data", "$7$"],
+                  ["Range", "$13 - 4$", "$9$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s9-s-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the ages of five players. Work out the mean age.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Player ages",
+                columns: ["Player", "A", "B", "C", "D", "E"],
+                rows: [["Age", "$9$", "$11$", "$12$", "$14$", "$14$"]],
+              },
+            ],
+          },
+          response: { type: "numeric", parts: [{ label: "mean", answer: 12 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Mean",
+                statement: "$\\bar{x} = \\frac{\\sum x}{n} = \\frac{60}{5}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Sum $= 9+11+12+14+14 = 60$; mean $= 60 \\div 5 = 12$.",
+                working: "60/5=12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Mean age is $12$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $12$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$12$",
+            commonErrors: [
+              "Dividing by $6$ — there are $5$ players, not $6$ columns.",
+            ],
+          },
+        },
+        {
+          id: "cilm-u10-s9-s-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a data set. Work out the range and state the mode.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Data set",
+                columns: ["Values"],
+                rows: [["$2,\\ 5,\\ 3,\\ 8,\\ 3,\\ 9$"]],
+              },
+            ],
+            caption: "Range $= \\max - \\min$; mode = most frequent.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Range and mode",
+                statement: "Range $= 9 - 2 = 7$; mode $= 3$ (appears twice).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Range $= 9 - 2 = 7$; mode $= 3$.",
+                working: "range 7, mode 3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Range $7$, mode $3$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Range $= 7$; mode $= 3$",
+            commonErrors: ["Choosing $2$ — that's the minimum, not the mode."],
+          },
+        },
         {
           id: "cilm-u10-s9-s-q1",
           difficulty: "foundation",
@@ -926,7 +1230,8 @@ export const lesson103: Lesson = {
               {
                 kind: "technique",
                 name: "Averages",
-                statement: "Mean, median, mode and range each use the data differently.",
+                statement:
+                  "Mean, median, mode and range each use the data differently.",
               },
             ],
             steps: [
@@ -1031,7 +1336,8 @@ export const lesson103: Lesson = {
               {
                 kind: "context",
                 name: "Interpreting statistics",
-                statement: "Mean describes typical value; range describes spread.",
+                statement:
+                  "Mean describes typical value; range describes spread.",
               },
             ],
             steps: [
@@ -1041,12 +1347,14 @@ export const lesson103: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Different ranges show different spread; larger range means more variation.",
+                reasoning:
+                  "Different ranges show different spread; larger range means more variation.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Mean is useful for typical performance; range or another spread measure is needed for consistency.",
+                reasoning:
+                  "Mean is useful for typical performance; range or another spread measure is needed for consistency.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1056,7 +1364,8 @@ export const lesson103: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Same typical score, different spread; use mean plus spread measure",
+            finalAnswer:
+              "Same typical score, different spread; use mean plus spread measure",
           },
         },
         {
@@ -1104,6 +1413,25 @@ export const lesson103: Lesson = {
           {
             heading: "Mixed practice",
             body: "Checkpoint questions combine angles, area and volume, averages and simple probability. Identify the correct formula before calculating.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Mixed checkpoint toolkit",
+                  columns: ["Topic", "Formula / rule"],
+                  rows: [
+                    ["Triangle angles", "Sum $= 180°$"],
+                    ["Triangle area", "$A = \\frac{1}{2}bh$"],
+                    ["Cuboid volume", "$V = lwh$"],
+                    ["Mean", "$\\bar{x} = \\frac{\\sum x}{n}$"],
+                    [
+                      "Probability",
+                      "$P = \\frac{\\text{favourable}}{\\text{total}}$",
+                    ],
+                  ],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -1117,9 +1445,114 @@ export const lesson103: Lesson = {
         workedExample: {
           problem: "Find the mean of $4, 8, 6, 10$.",
           solution: "Sum $= 28$; mean $= 28 \\div 4 = 7$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Mean calculation",
+                columns: ["Step", "Working", "Answer"],
+                rows: [
+                  ["Sum", "$4+8+6+10$", "$28$"],
+                  ["Count", "", "$4$"],
+                  ["Mean", "$28 \\div 4$", "$7$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s9-mx-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the contents of a bag. A counter is drawn at random. Work out the probability that it is blue.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Counters in bag",
+                columns: ["Colour", "Red", "Blue", "Green", "Total"],
+                rows: [["Count", "$3$", "$7$", "$2$", "$12$"]],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "P(blue)", answer: 0.583333 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Probability",
+                statement: "$P(\\text{blue}) = \\frac{7}{12} \\approx 0.583$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$P = \\frac{7}{12} = 0.5833\\ldots$ (or $\\frac{7}{12}$).",
+                working: "7/12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $\\frac{7}{12}$ or $0.583$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\frac{7}{12}$",
+            commonErrors: ["Using $3$ (red) as the numerator."],
+          },
+        },
+        {
+          id: "cilm-u10-s9-mx-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a rectangle. Work out its area.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 11], y: [-1, 8] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [9, 0],
+                  [9, 6],
+                  [0, 6],
+                ],
+              },
+              { t: "label", at: [4.5, -1], text: "$9$", anchor: "middle" },
+              { t: "label", at: [9.8, 3], text: "$6$", anchor: "start" },
+            ],
+          },
+          response: { type: "numeric", parts: [{ label: "area", answer: 54 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rectangle area",
+                statement: "$A = l \\times w = 9 \\times 6$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$A = 9 \\times 6 = 54$ units².",
+                working: "54",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Area is $54$ units².", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$54$ units²",
+            commonErrors: ["Adding $9+6=15$ instead of multiplying."],
+          },
+        },
         {
           id: "cilm-u10-s9-mx-q1",
           difficulty: "foundation",
@@ -1426,7 +1859,11 @@ export const lesson103: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Surface area is $52$ cm².", marks: 1, markCode: "A" },
+              {
+                reasoning: "Surface area is $52$ cm².",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$52\\ cm^2$",
           },
@@ -1605,12 +2042,14 @@ export const lesson103: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$\\pounds4200$; discounted $\\pounds3780$; $\\pounds10.80$ per m².",
+                reasoning:
+                  "$\\pounds4200$; discounted $\\pounds3780$; $\\pounds10.80$ per m².",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "$\\pounds4200$; $\\pounds3780$; $\\pounds10.80$ per m²",
+            finalAnswer:
+              "$\\pounds4200$; $\\pounds3780$; $\\pounds10.80$ per m²",
           },
         },
         {

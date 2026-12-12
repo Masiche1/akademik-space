@@ -311,6 +311,63 @@ export const exam21: Lesson = {
             finalAnswer: "154",
           },
         },
+        {
+          id: "edpm5-u2-x1-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows equivalent fractions, decimals and percentages. One row contains a mistake. Which row is incorrect?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Equivalent values",
+                columns: ["Fraction", "Decimal", "Percentage"],
+                rows: [
+                  ["$\\frac{1}{2}$", "0.5", "50%"],
+                  ["$\\frac{1}{4}$", "0.25", "25%"],
+                  ["$\\frac{3}{4}$", "0.75", "70%"],
+                  ["$\\frac{1}{5}$", "0.2", "20%"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{1}{2}$ row" },
+              { id: "b", text: "$\\frac{1}{4}$ row" },
+              { id: "c", text: "$\\frac{3}{4}$ row" },
+              { id: "d", text: "$\\frac{1}{5}$ row" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Equivalent values",
+                statement: "$\\frac{3}{4} = 0.75 = 75\\%$, not 70%.$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Check each row: 1/2 = 0.5 = 50% ✓, 1/4 = 0.25 = 25% ✓, 1/5 = 0.2 = 20% ✓.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "3/4 = 0.75 = 75%, so the 70% in that row is wrong.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** The $\\frac{3}{4}$ row",
+            commonErrors: [
+              "Thinking 0.75 = 70% — confusing decimal places with tens.",
+            ],
+          },
+        },
       ],
     },
   ],

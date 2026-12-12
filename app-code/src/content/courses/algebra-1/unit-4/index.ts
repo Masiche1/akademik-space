@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "alg1-u4",
   code: "4",
   title: "Polynomials and Factoring",
-  description: "Develop fluency with polynomial operations and factoring, then use quadratic functions to interpret graphs and solve equations in mathematical and real-world contexts.",
+  description:
+    "Develop fluency with polynomial operations and factoring, then use quadratic functions to interpret graphs and solve equations in mathematical and real-world contexts.",
   lessons: [lesson41, lesson42, lesson43],
 };

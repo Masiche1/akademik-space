@@ -33,11 +33,15 @@ export const lesson11: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Quote", statement: "Exact words + where it came from = strong evidence." },
+          {
+            name: "Quote",
+            statement: "Exact words + where it came from = strong evidence.",
+          },
         ],
         workedExample: {
           problem: "Find a quote that shows the character was brave.",
-          solution: "Look for words like 'she ran into the dark cave without hesitation' — that's evidence of bravery.",
+          solution:
+            "Look for words like 'she ran into the dark cave without hesitation' — that's evidence of bravery.",
         },
       },
       questions: [
@@ -47,47 +51,45 @@ export const lesson11: Lesson = {
           totalMarks: 1,
           stem: "An 'accurate quote' uses...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "your own words"
-                    },
-                    {
-                              "id": "b",
-                              "text": "the exact words from the text"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a summary"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a guess"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "your own words",
+              },
+              {
+                id: "b",
+                text: "the exact words from the text",
+              },
+              {
+                id: "c",
+                text: "a summary",
+              },
+              {
+                id: "d",
+                text: "a guess",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Exact words from text."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Exact words from text.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "the exact words from the text",
-          "commonErrors": [
-                    "Paraphrases instead."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Exact words from text.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Exact words from text.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "the exact words from the text",
+            commonErrors: ["Paraphrases instead."],
+          },
         },
         {
           id: "ela5-u1-quoting-accurately-q2",
@@ -95,47 +97,45 @@ export const lesson11: Lesson = {
           totalMarks: 1,
           stem: "Why should you quote from the text?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "to make it longer"
-                    },
-                    {
-                              "id": "b",
-                              "text": "to provide evidence for your answer"
-                    },
-                    {
-                              "id": "c",
-                              "text": "to confuse the reader"
-                    },
-                    {
-                              "id": "d",
-                              "text": "it's optional"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "to make it longer",
+              },
+              {
+                id: "b",
+                text: "to provide evidence for your answer",
+              },
+              {
+                id: "c",
+                text: "to confuse the reader",
+              },
+              {
+                id: "d",
+                text: "it's optional",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Evidence for answer."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Evidence for answer.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "to provide evidence for your answer",
-          "commonErrors": [
-                    "Thinks quotes aren't important."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Evidence for answer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Evidence for answer.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "to provide evidence for your answer",
+            commonErrors: ["Thinks quotes aren't important."],
+          },
         },
         {
           id: "ela5-u1-quoting-accurately-q3",
@@ -143,29 +143,27 @@ export const lesson11: Lesson = {
           totalMarks: 1,
           stem: "Read a short passage. Find one quote that supports the idea that the character is kind.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Quoting",
-                              "statement": "Finds relevant quote."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Finds quote.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'She shared her lunch with the new student' — shows kindness.**",
-          "commonErrors": [
-                    "No quote.",
-                    "Wrong evidence."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Quoting",
+                statement: "Finds relevant quote.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Finds quote.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'She shared her lunch with the new student' — shows kindness.**",
+            commonErrors: ["No quote.", "Wrong evidence."],
+          },
         },
         {
           id: "ela5-u1-quoting-accurately-q4",
@@ -173,47 +171,45 @@ export const lesson11: Lesson = {
           totalMarks: 1,
           stem: "When quoting, you should also...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "change some words"
-                    },
-                    {
-                              "id": "b",
-                              "text": "tell where it came from"
-                    },
-                    {
-                              "id": "c",
-                              "text": "make it shorter only"
-                    },
-                    {
-                              "id": "d",
-                              "text": "add your own words"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "change some words",
+              },
+              {
+                id: "b",
+                text: "tell where it came from",
+              },
+              {
+                id: "c",
+                text: "make it shorter only",
+              },
+              {
+                id: "d",
+                text: "add your own words",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Tell where it came from."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Tell where it came from.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "tell where it came from",
-          "commonErrors": [
-                    "Doesn't cite source."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Tell where it came from.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Tell where it came from.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "tell where it came from",
+            commonErrors: ["Doesn't cite source."],
+          },
         },
         {
           id: "ela5-u1-quoting-accurately-q5",
@@ -221,178 +217,176 @@ export const lesson11: Lesson = {
           totalMarks: 2,
           stem: "Quote a passage that shows the character's feeling. Explain why this quote supports your answer.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Quoting",
-                              "statement": "Quote + explanation."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Finds quote.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Explains connection.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Her hands trembled as she opened the letter' — shows nervousness/fear.**",
-          "commonErrors": [
-                    "No quote.",
-                    "No explanation."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Quoting",
+                statement: "Quote + explanation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Finds quote.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Explains connection.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Her hands trembled as she opened the letter' — shows nervousness/fear.**",
+            commonErrors: ["No quote.", "No explanation."],
+          },
         },
         {
           id: "ela5-u1-quoting-accurately-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Quote\" mean?",
+          stem: 'What does the word "Quote" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Correct and exact."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Exact words from text."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Detail supporting answer."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Point to text."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Correct and exact.",
+              },
+              {
+                id: "b",
+                text: "Exact words from text.",
+              },
+              {
+                id: "c",
+                text: "Detail supporting answer.",
+              },
+              {
+                id: "d",
+                text: "Point to text.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Quote\" means Exact words from text."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Quote\" means Exact words from text.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Quote** = Exact words from text.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Quote" means Exact words from text.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Quote" means Exact words from text.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Quote** = Exact words from text.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela5-u1-quoting-accurately-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Accurate\" mean?",
+          stem: 'What does the word "Accurate" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Detail supporting answer."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Point to text."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Name where it says it."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Correct and exact."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Detail supporting answer.",
+              },
+              {
+                id: "b",
+                text: "Point to text.",
+              },
+              {
+                id: "c",
+                text: "Name where it says it.",
+              },
+              {
+                id: "d",
+                text: "Correct and exact.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Accurate\" means Correct and exact."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Accurate\" means Correct and exact.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Accurate** = Correct and exact.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Accurate" means Correct and exact.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Accurate" means Correct and exact.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Accurate** = Correct and exact.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela5-u1-quoting-accurately-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Evidence\" mean?",
+          stem: 'What does the word "Evidence" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Point to text."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Detail supporting answer."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Name where it says it."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Section of text."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Point to text.",
+              },
+              {
+                id: "b",
+                text: "Detail supporting answer.",
+              },
+              {
+                id: "c",
+                text: "Name where it says it.",
+              },
+              {
+                id: "d",
+                text: "Section of text.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Evidence\" means Detail supporting answer."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Evidence\" means Detail supporting answer.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Evidence** = Detail supporting answer.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Evidence" means Detail supporting answer.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Evidence" means Detail supporting answer.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Evidence** = Detail supporting answer.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

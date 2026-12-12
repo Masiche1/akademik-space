@@ -287,6 +287,93 @@ export const exam44: Lesson = {
             finalAnswer: "25",
           },
         },
+        {
+          id: "edpm1-u4-x4-q9",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "Look at the tally chart. How many pencils did Year 1 buy?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Class", "Tally"],
+                rows: [
+                  ["Year 1", "||||| ||||| ||"],
+                  ["Year 2", "||||| |||"],
+                ],
+              },
+            ],
+            caption: "Pencils bought for each class.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Year 1 pencils", answer: 12 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Tally counting",
+                statement: "Year 1: 5 + 5 + 2 = 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Year 1 has ||||| ||||| || = 10 + 2 = 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "12 pencils",
+          },
+        },
+        {
+          id: "edpm1-u4-x4-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows pets owned by children. Which pet is the most popular?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Pet", "Children"],
+                rows: [
+                  ["Dog", "8"],
+                  ["Cat", "10"],
+                  ["Fish", "5"],
+                ],
+              },
+            ],
+            caption: "Pets owned by children in the class.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Dog" },
+              { id: "b", text: "Cat" },
+              { id: "c", text: "Fish" },
+              { id: "d", text: "They are equal" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Data interpretation",
+                statement: "The biggest number wins.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Cat has 10 children, the highest number.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Cat",
+          },
+        },
       ],
     },
   ],

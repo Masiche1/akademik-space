@@ -12,17 +12,37 @@ export const lesson21: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "Introduction", definition: "The act of telling people your name and basic information when you meet them." },
-    { term: "Greeting", definition: "A polite word or phrase used when meeting someone, such as 'Hello'." },
-    { term: "Exchange", definition: "A short back-and-forth conversation, like asking and answering a question." },
-    { term: "Pronunciation", definition: "The way words sound when you speak them." },
-    { term: "Turn-taking", definition: "Taking your turn to speak and letting the other person speak too." },
+    {
+      term: "Introduction",
+      definition:
+        "The act of telling people your name and basic information when you meet them.",
+    },
+    {
+      term: "Greeting",
+      definition:
+        "A polite word or phrase used when meeting someone, such as 'Hello'.",
+    },
+    {
+      term: "Exchange",
+      definition:
+        "A short back-and-forth conversation, like asking and answering a question.",
+    },
+    {
+      term: "Pronunciation",
+      definition: "The way words sound when you speak them.",
+    },
+    {
+      term: "Turn-taking",
+      definition:
+        "Taking your turn to speak and letting the other person speak too.",
+    },
   ],
   concepts: [
     {
       id: "mla1-u2-greetings-introductions",
       title: "Greetings and introductions",
-      skill: "Greet people politely and introduce yourself using simple English.",
+      skill:
+        "Greet people politely and introduce yourself using simple English.",
       lesson: {
         sections: [
           {
@@ -39,11 +59,16 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Introduction pattern", statement: "Hello + My name is... + I am from... + Nice to meet you." },
+          {
+            name: "Introduction pattern",
+            statement:
+              "Hello + My name is... + I am from... + Nice to meet you.",
+          },
         ],
         workedExample: {
           problem: "Introduce yourself in three sentences.",
-          solution: "'Hello, my name is Tom. I am eleven years old. I am from Spain. Nice to meet you.'",
+          solution:
+            "'Hello, my name is Tom. I am eleven years old. I am from Spain. Nice to meet you.'",
         },
       },
       questions: [
@@ -64,10 +89,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Self-introduction", statement: "English uses 'My name is...' or 'I'm...' to introduce yourself." },
+              {
+                kind: "convention",
+                name: "Self-introduction",
+                statement:
+                  "English uses 'My name is...' or 'I'm...' to introduce yourself.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'My name is Tom' is the correct word order.", working: "My name is Tom.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'My name is Tom' is the correct word order.",
+                working: "My name is Tom.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** My name is Tom.",
             commonErrors: ["Translating word order from the first language."],
@@ -82,14 +118,34 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Introduction structure", statement: "Greeting/name + one personal detail, with correct word order and punctuation." },
+              {
+                kind: "convention",
+                name: "Introduction structure",
+                statement:
+                  "Greeting/name + one personal detail, with correct word order and punctuation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — includes name using 'My name is...' or 'I'm...'.", working: "My name is ...", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — second sentence adds a true personal detail with correct grammar and full stop.", working: "I am ... / I like ...", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — includes name using 'My name is...' or 'I'm...'.",
+                working: "My name is ...",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — second sentence adds a true personal detail with correct grammar and full stop.",
+                working: "I am ... / I like ...",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Hello, my name is Lee. I am ten years old.'",
-            commonErrors: ["Writing only the name with no greeting or detail.", "Missing full stops or capitals."],
+            commonErrors: [
+              "Writing only the name with no greeting or detail.",
+              "Missing full stops or capitals.",
+            ],
             examinerNote: "Content must be the student's own true information.",
           },
         },
@@ -101,15 +157,38 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Politeness conventions", statement: "Greetings, clear speech, smiling and polite phrases signal friendliness." },
+              {
+                kind: "convention",
+                name: "Politeness conventions",
+                statement:
+                  "Greetings, clear speech, smiling and polite phrases signal friendliness.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — use a proper greeting ('Hello'/'Hi') and finish with 'Nice to meet you'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — speak clearly and at a steady, not too fast, speed.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — use polite words like 'please'/'thank you' and friendly body language (smile, eye contact).", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — use a proper greeting ('Hello'/'Hi') and finish with 'Nice to meet you'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — speak clearly and at a steady, not too fast, speed.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — use polite words like 'please'/'thank you' and friendly body language (smile, eye contact).",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Greet properly, speak clearly and slowly, use polite phrases and friendly body language.",
-            commonErrors: ["Listing only grammar points instead of spoken behaviour."],
+            finalAnswer:
+              "Greet properly, speak clearly and slowly, use polite phrases and friendly body language.",
+            commonErrors: [
+              "Listing only grammar points instead of spoken behaviour.",
+            ],
             examinerNote: "Accept any three valid politeness features.",
           },
         },
@@ -119,27 +198,92 @@ export const lesson21: Lesson = {
           totalMarks: 7,
           stem: "Imagine a new student joins your class. Help them introduce themselves.",
           parts: [
-            { label: "a", prompt: "Write the three parts of a simple English introduction.", marks: 2 },
-            { label: "b", prompt: "Write a model introduction for a student named Kim, aged 9, from Korea.", marks: 2 },
-            { label: "c", prompt: "Write two questions the new student could ask a classmate.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write the three parts of a simple English introduction.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write a model introduction for a student named Kim, aged 9, from Korea.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write two questions the new student could ask a classmate.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Functional language", statement: "Introductions combine fixed phrases, personal details and follow-up questions." },
+              {
+                kind: "skill",
+                name: "Functional language",
+                statement:
+                  "Introductions combine fixed phrases, personal details and follow-up questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — greeting + name + personal detail (e.g. age, country, likes).", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion C: Speaking — optional friendly close such as 'Nice to meet you'.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — model uses 'My name is Kim', 'I am nine years old', 'I am from Korea' correctly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct spelling, capitals and punctuation.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — two appropriate questions, e.g. 'What's your name?' / 'Where are you from?'", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — correct question word order and question marks.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — questions are ones a new student would naturally ask.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — greeting + name + personal detail (e.g. age, country, likes).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — optional friendly close such as 'Nice to meet you'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — model uses 'My name is Kim', 'I am nine years old', 'I am from Korea' correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct spelling, capitals and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — two appropriate questions, e.g. 'What's your name?' / 'Where are you from?'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — correct question word order and question marks.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — questions are ones a new student would naturally ask.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) greet, name, detail (+ nice to meet you) (b) correct model introduction (c) two correct questions.",
-            commonErrors: ["Writing questions with statement word order ('You are from where?')."],
-            examinerNote: "Accept any correct questions about name, age, country or likes.",
+            finalAnswer:
+              "(a) greet, name, detail (+ nice to meet you) (b) correct model introduction (c) two correct questions.",
+            commonErrors: [
+              "Writing questions with statement word order ('You are from where?').",
+            ],
+            examinerNote:
+              "Accept any correct questions about name, age, country or likes.",
           },
         },
         {
@@ -159,10 +303,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Self-introduction", statement: "'My name is...' is the fixed English pattern for saying your name." },
+              {
+                kind: "convention",
+                name: "Self-introduction",
+                statement:
+                  "'My name is...' is the fixed English pattern for saying your name.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'My name is Kim' is correct English word order.", working: "My name is Kim.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'My name is Kim' is correct English word order.",
+                working: "My name is Kim.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** My name is Kim.",
             commonErrors: ["Translating word order from the first language."],
@@ -186,10 +341,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Closing an introduction", statement: "'Nice to meet you' is the friendly fixed phrase that closes an introduction." },
+              {
+                kind: "convention",
+                name: "Closing an introduction",
+                statement:
+                  "'Nice to meet you' is the friendly fixed phrase that closes an introduction.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Nice to meet you' is the standard closing.", working: "Nice to meet you", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Nice to meet you' is the standard closing.",
+                working: "Nice to meet you",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** Nice to meet you",
             commonErrors: ["Choosing a farewell or an unrelated request."],
@@ -209,16 +375,24 @@ export const lesson21: Lesson = {
           stem: "Read the introduction and write the number: how old is Tom?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Tom's age", answer: 11 },
-            ],
+            parts: [{ label: "(a) Tom's age", answer: 11 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in introductions", statement: "Age is the key number in a self-introduction." },
+              {
+                kind: "skill",
+                name: "Numbers in introductions",
+                statement: "Age is the key number in a self-introduction.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'I'm eleven years old.'", working: "11", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'I'm eleven years old.'",
+                working: "11",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 11",
             commonErrors: ["Writing 'eleven' as a word — a digit is expected."],
@@ -233,14 +407,32 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Introduction structure", statement: "Greeting + name + one detail, with correct word order and punctuation." },
+              {
+                kind: "convention",
+                name: "Introduction structure",
+                statement:
+                  "Greeting + name + one detail, with correct word order and punctuation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'My name is Ana' or 'I'm Ana' used correctly.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'I am from Spain' (or similar) with correct grammar and full stops.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'My name is Ana' or 'I'm Ana' used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I am from Spain' (or similar) with correct grammar and full stops.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Hello, my name is Ana. I am from Spain.'",
-            commonErrors: ["'I from Spain' — missing 'am'.", "Missing full stops."],
+            commonErrors: [
+              "'I from Spain' — missing 'am'.",
+              "Missing full stops.",
+            ],
             examinerNote: "The name must be Ana and the country Spain.",
           },
         },
@@ -261,13 +453,26 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite speaking", statement: "Smiling, eye contact and clear, steady speech make an introduction friendly." },
+              {
+                kind: "convention",
+                name: "Polite speaking",
+                statement:
+                  "Smiling, eye contact and clear, steady speech make an introduction friendly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — polite delivery = smile, clarity, steady speed.", working: "smile and speak clearly", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — polite delivery = smile, clarity, steady speed.",
+                working: "smile and speak clearly",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** Smile and speak clearly and slowly",
-            commonErrors: ["Choosing fast talking — it is harder to understand."],
+            commonErrors: [
+              "Choosing fast talking — it is harder to understand.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -288,10 +493,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Reciprocal phrases", statement: "'Nice to meet you too' returns the same polite phrase." },
+              {
+                kind: "convention",
+                name: "Reciprocal phrases",
+                statement:
+                  "'Nice to meet you too' returns the same polite phrase.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — returning 'Nice to meet you too' keeps the exchange friendly.", working: "Nice to meet you too", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — returning 'Nice to meet you too' keeps the exchange friendly.",
+                working: "Nice to meet you too",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** Nice to meet you too",
             commonErrors: ["Choosing an unrelated question as the reply."],
@@ -318,14 +534,34 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in exchanges", statement: "Ages and counts of questions are details to catch in a dialogue." },
+              {
+                kind: "skill",
+                name: "Numbers in exchanges",
+                statement:
+                  "Ages and counts of questions are details to catch in a dialogue.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'I'm twelve.'", working: "12", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — A asks 'How old are you?' and 'Where are you from?' — two questions.", working: "2", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'I'm twelve.'",
+                working: "12",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — A asks 'How old are you?' and 'Where are you from?' — two questions.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 12 (b) 2",
-            commonErrors: ["Counting B's questions too — only A's two questions count."],
+            commonErrors: [
+              "Counting B's questions too — only A's two questions count.",
+            ],
             examinerNote: "Accept 'twelve'.",
           },
         },
@@ -337,15 +573,39 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Introduction pattern", statement: "Hello + My name is... + I am from/age... + Nice to meet you." },
+              {
+                kind: "convention",
+                name: "Introduction pattern",
+                statement:
+                  "Hello + My name is... + I am from/age... + Nice to meet you.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — greeting and name included, e.g. 'Hello, my name is...'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — two personal details with correct 'I am/I have got' structures.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct capitals, full stops and a polite close.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — greeting and name included, e.g. 'Hello, my name is...'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — two personal details with correct 'I am/I have got' structures.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct capitals, full stops and a polite close.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Hello, my name is Lee. I am ten years old. I am from Korea. Nice to meet you.'",
-            commonErrors: ["Only one sentence — three are required.", "Word-order errors like 'I from Korea am'."],
+            finalAnswer:
+              "e.g. 'Hello, my name is Lee. I am ten years old. I am from Korea. Nice to meet you.'",
+            commonErrors: [
+              "Only one sentence — three are required.",
+              "Word-order errors like 'I from Korea am'.",
+            ],
             examinerNote: "Content must be true personal information.",
           },
         },
@@ -366,13 +626,26 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word order", statement: "'I am from + place' is the correct statement order." },
+              {
+                kind: "convention",
+                name: "Word order",
+                statement:
+                  "'I am from + place' is the correct statement order.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I am from Spain' has correct word order.", working: "I am from Spain.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I am from Spain' has correct word order.",
+                working: "I am from Spain.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** I am from Spain.",
-            commonErrors: ["Choosing (d) — that is a question, not a statement."],
+            commonErrors: [
+              "Choosing (d) — that is a question, not a statement.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -399,13 +672,26 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Closing phrase", statement: "'Nice to meet you' politely closes an introduction." },
+              {
+                kind: "convention",
+                name: "Closing phrase",
+                statement:
+                  "'Nice to meet you' politely closes an introduction.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Jack's last words are 'Nice to meet you.'", working: "Nice to meet you", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Jack's last words are 'Nice to meet you.'",
+                working: "Nice to meet you",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Nice to meet you",
-            commonErrors: ["Choosing Sara's line — the question is about Jack."],
+            commonErrors: [
+              "Choosing Sara's line — the question is about Jack.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -415,22 +701,57 @@ export const lesson21: Lesson = {
           totalMarks: 4,
           stem: "Help a new student introduce themselves to your class.",
           parts: [
-            { label: "a", prompt: "Write the greeting and name part of the introduction.", marks: 1 },
-            { label: "b", prompt: "Add two personal details: age and country.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write the greeting and name part of the introduction.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Add two personal details: age and country.",
+              marks: 2,
+            },
             { label: "c", prompt: "Write a polite closing phrase.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Introduction pattern", statement: "Greeting + name + details + 'Nice to meet you' forms a complete introduction." },
+              {
+                kind: "convention",
+                name: "Introduction pattern",
+                statement:
+                  "Greeting + name + details + 'Nice to meet you' forms a complete introduction.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — 'Hello, my name is...' or 'Hi, I'm...'.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct 'I am ... years old' and 'I am from ...' sentences.", marks: 2, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — polite close such as 'Nice to meet you.'", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'Hello, my name is...' or 'Hi, I'm...'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct 'I am ... years old' and 'I am from ...' sentences.",
+                marks: 2,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — polite close such as 'Nice to meet you.'",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "e.g. 'Hello, my name is Kim. I am nine years old. I am from Korea. Nice to meet you.'",
-            commonErrors: ["Missing the closing phrase.", "Details that are not sentences."],
+            finalAnswer:
+              "e.g. 'Hello, my name is Kim. I am nine years old. I am from Korea. Nice to meet you.'",
+            commonErrors: [
+              "Missing the closing phrase.",
+              "Details that are not sentences.",
+            ],
             examinerNote: "All parts must be correct English.",
           },
         },
@@ -450,20 +771,51 @@ export const lesson21: Lesson = {
             parts: [
               { label: "(a) Total students", answer: 28 },
               { label: "(b) Girls", answer: 14 },
-              { label: "(c) Seconds per introduction", answer: 30, unit: "seconds" },
+              {
+                label: "(c) Seconds per introduction",
+                answer: 30,
+                unit: "seconds",
+              },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Quantities in a text answer how-many and how-long questions." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Quantities in a text answer how-many and how-long questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'twenty-eight students in Year 1'.", working: "28", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'Fourteen are girls'.", working: "14", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'thirty-second introduction'.", working: "30", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — 'twenty-eight students in Year 1'.",
+                working: "28",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'Fourteen are girls'.",
+                working: "14",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'thirty-second introduction'.",
+                working: "30",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 28 (b) 14 (c) 30",
-            commonErrors: ["Writing 14 for total — that is only the girls (or boys)."],
+            commonErrors: [
+              "Writing 14 for total — that is only the girls (or boys).",
+            ],
             examinerNote: "Accept number words.",
           },
         },
@@ -472,7 +824,8 @@ export const lesson21: Lesson = {
     {
       id: "mla1-u2-simple-exchanges",
       title: "Asking and answering simple questions",
-      skill: "Use question words and short exchanges to get information and keep a simple conversation going.",
+      skill:
+        "Use question words and short exchanges to get information and keep a simple conversation going.",
       lesson: {
         sections: [
           {
@@ -489,12 +842,20 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Question words", statement: "who = person, what = thing, where = place, when = time, why = reason, how = manner" },
-          { name: "Yes/No questions", statement: "Do/Does + subject + verb? / Is/Are + subject + ...?" },
+          {
+            name: "Question words",
+            statement:
+              "who = person, what = thing, where = place, when = time, why = reason, how = manner",
+          },
+          {
+            name: "Yes/No questions",
+            statement: "Do/Does + subject + verb? / Is/Are + subject + ...?",
+          },
         ],
         workedExample: {
           problem: "Make a question for this answer: 'I am from Japan.'",
-          solution: "Use 'where': 'Where are you from?' — the answer gives a place.",
+          solution:
+            "Use 'where': 'Where are you from?' — the answer gives a place.",
         },
       },
       questions: [
@@ -515,10 +876,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question words", statement: "'Where' asks about place or location." },
+              {
+                kind: "convention",
+                name: "Question words",
+                statement: "'Where' asks about place or location.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'where' = place; 'when' = time; 'why' = reason.", working: "where", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'where' = place; 'when' = time; 'why' = reason.",
+                working: "where",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** Where",
             commonErrors: ["Confusing 'where' with 'when'."],
@@ -533,15 +904,35 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Yes/no questions", statement: "Yes/no questions use 'Do you like...?' / 'Are you...?' with question word order." },
+              {
+                kind: "convention",
+                name: "Yes/no questions",
+                statement:
+                  "Yes/no questions use 'Do you like...?' / 'Are you...?' with question word order.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — correct question using 'Do you like...?'", working: "Do you like football?", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct capital letter and question mark.", working: "Do you like football?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — correct question using 'Do you like...?'",
+                working: "Do you like football?",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct capital letter and question mark.",
+                working: "Do you like football?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Do you like football?",
-            commonErrors: ["Writing 'You like football?' or 'Do you likes football?'"],
-            examinerNote: "Accept 'Do you like football?' only; verb must be base form 'like'.",
+            commonErrors: [
+              "Writing 'You like football?' or 'Do you likes football?'",
+            ],
+            examinerNote:
+              "Accept 'Do you like football?' only; verb must be base form 'like'.",
           },
         },
         {
@@ -558,16 +949,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Following exchanges", statement: "Answers to who/where/what questions can be found turn by turn." },
+              {
+                kind: "skill",
+                name: "Following exchanges",
+                statement:
+                  "Answers to who/where/what questions can be found turn by turn.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — Jack says 'I live in London.'", working: "London", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — 'I play tennis.'", working: "tennis", marks: 1, markCode: "A" },
-              { reasoning: "Criterion C: Speaking — a natural follow-up question, e.g. 'Do you like tennis too?' / 'What is your favourite sport?'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — the question has correct word order and a question mark.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion A: Listening — Jack says 'I live in London.'",
+                working: "London",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Criterion A: Listening — 'I play tennis.'",
+                working: "tennis",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — a natural follow-up question, e.g. 'Do you like tennis too?' / 'What is your favourite sport?'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — the question has correct word order and a question mark.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "London; tennis; e.g. 'What is your favourite sport?'",
-            commonErrors: ["Answering 'Canada' for where Jack lives — that is Sara's country."],
+            commonErrors: [
+              "Answering 'Canada' for where Jack lives — that is Sara's country.",
+            ],
             examinerNote: "Follow-up question must fit the conversation topic.",
           },
         },
@@ -577,27 +996,88 @@ export const lesson21: Lesson = {
           totalMarks: 7,
           stem: "You are at a school welcome party. Write a short conversation script.",
           parts: [
-            { label: "a", prompt: "Write a greeting and introduction between two students (4 lines).", marks: 3 },
-            { label: "b", prompt: "Include at least two questions in your dialogue.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write a greeting and introduction between two students (4 lines).",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Include at least two questions in your dialogue.",
+              marks: 2,
+            },
             { label: "c", prompt: "End the dialogue politely.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Dialogue conventions", statement: "Named speakers, turns, greetings, questions and polite closing." },
+              {
+                kind: "convention",
+                name: "Dialogue conventions",
+                statement:
+                  "Named speakers, turns, greetings, questions and polite closing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two named speakers take turns with a greeting and introduction.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct 'My name is...' / 'I'm...' structures.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — speaker labels and punctuation are correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — two questions asked naturally in the exchange.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — questions have correct word order and question marks.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — polite ending such as 'Nice to meet you' / 'See you later'.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — final line is punctuated and spelled correctly.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — two named speakers take turns with a greeting and introduction.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct 'My name is...' / 'I'm...' structures.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — speaker labels and punctuation are correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — two questions asked naturally in the exchange.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — questions have correct word order and question marks.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — polite ending such as 'Nice to meet you' / 'See you later'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final line is punctuated and spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "A 4+ line dialogue with named speakers, greeting, two questions and polite close.",
-            commonErrors: ["No speaker labels — written as one paragraph.", "Statements used where questions are needed."],
-            examinerNote: "Dialogue must be a real exchange between two people.",
+            finalAnswer:
+              "A 4+ line dialogue with named speakers, greeting, two questions and polite close.",
+            commonErrors: [
+              "No speaker labels — written as one paragraph.",
+              "Statements used where questions are needed.",
+            ],
+            examinerNote:
+              "Dialogue must be a real exchange between two people.",
           },
         },
         {
@@ -617,10 +1097,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question words", statement: "'When' asks about time; 'where' about place; 'who' about a person." },
+              {
+                kind: "convention",
+                name: "Question words",
+                statement:
+                  "'When' asks about time; 'where' about place; 'who' about a person.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'when' = time.", working: "When", marks: 1, markCode: "C" },
+              {
+                reasoning: "Criterion C: Speaking — 'when' = time.",
+                working: "When",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** When",
             commonErrors: ["Confusing 'when' with 'where'."],
@@ -644,10 +1134,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question words", statement: "'How' asks about manner — the way something happens: 'How do you go to school?'" },
+              {
+                kind: "convention",
+                name: "Question words",
+                statement:
+                  "'How' asks about manner — the way something happens: 'How do you go to school?'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'how' asks about the way/manner.", working: "the way something is done", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'how' asks about the way/manner.",
+                working: "the way something is done",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** The way something is done",
             commonErrors: ["Confusing 'how' with 'what'."],
@@ -661,16 +1162,26 @@ export const lesson21: Lesson = {
           stem: "Write the number of question words: who, what, where, when, why, how.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Number of question words", answer: 6 },
-            ],
+            parts: [{ label: "(a) Number of question words", answer: 6 }],
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question word set", statement: "The six core question words are who, what, where, when, why, how." },
+              {
+                kind: "convention",
+                name: "Question word set",
+                statement:
+                  "The six core question words are who, what, where, when, why, how.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — count the six question words.", working: "6", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — count the six question words.",
+                working: "6",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "(a) 6",
             commonErrors: ["Counting only the wh- words and forgetting 'how'."],
@@ -685,15 +1196,31 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Yes/no questions", statement: "Yes/no questions use Do/Does + subject + base verb and end with a question mark." },
+              {
+                kind: "convention",
+                name: "Yes/no questions",
+                statement:
+                  "Yes/no questions use Do/Does + subject + base verb and end with a question mark.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — a correct question such as 'Do you like football?'", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — capital letter and question mark.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — a correct question such as 'Do you like football?'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — capital letter and question mark.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Do you like football?'",
             commonErrors: ["'You like football?' — missing 'Do'."],
-            examinerNote: "Any correct yes/no question about football accepted.",
+            examinerNote:
+              "Any correct yes/no question about football accepted.",
           },
         },
         {
@@ -713,10 +1240,19 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question words", statement: "'Who' asks about a person." },
+              {
+                kind: "convention",
+                name: "Question words",
+                statement: "'Who' asks about a person.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'who' = person.", working: "Who", marks: 1, markCode: "C" },
+              {
+                reasoning: "Criterion C: Speaking — 'who' = person.",
+                working: "Who",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Who",
             commonErrors: ["Choosing 'what' — that asks about things."],
@@ -740,10 +1276,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Keeping conversation going", statement: "'How are you?' returns the same question and keeps the exchange friendly." },
+              {
+                kind: "convention",
+                name: "Keeping conversation going",
+                statement:
+                  "'How are you?' returns the same question and keeps the exchange friendly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — asking back 'How are you?' continues the exchange.", working: "How are you?", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — asking back 'How are you?' continues the exchange.",
+                working: "How are you?",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** How are you?",
             commonErrors: ["Choosing a question that does not fit the topic."],
@@ -770,11 +1317,27 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in exchanges", statement: "Ages in a dialogue are key details to catch." },
+              {
+                kind: "skill",
+                name: "Numbers in exchanges",
+                statement: "Ages in a dialogue are key details to catch.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'I'm ten.'", working: "10", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'She's eight.'", working: "8", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'I'm ten.'",
+                working: "10",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'She's eight.'",
+                working: "8",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 10 (b) 8",
             commonErrors: ["Swapping the two ages."],
@@ -789,14 +1352,35 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Dialogue conventions", statement: "Named speakers, turns, questions and answers about hobbies." },
+              {
+                kind: "convention",
+                name: "Dialogue conventions",
+                statement:
+                  "Named speakers, turns, questions and answers about hobbies.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — two named speakers take turns about hobbies.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — at least one correct question with a question mark.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — answers use correct present simple ('I like...', 'I play...').", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — two named speakers take turns about hobbies.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — at least one correct question with a question mark.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — answers use correct present simple ('I like...', 'I play...').",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. A: 'Do you like sport?' B: 'Yes, I play football.' A: 'What about you?' B: 'I like swimming.'",
+            finalAnswer:
+              "e.g. A: 'Do you like sport?' B: 'Yes, I play football.' A: 'What about you?' B: 'I like swimming.'",
             commonErrors: ["No speaker labels — written as one paragraph."],
             examinerNote: "Must be a real two-way exchange about hobbies.",
           },
@@ -818,10 +1402,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question word order", statement: "Wh- questions use question word + do/does + subject + verb: 'Where do you live?'" },
+              {
+                kind: "convention",
+                name: "Question word order",
+                statement:
+                  "Wh- questions use question word + do/does + subject + verb: 'Where do you live?'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Where do you live?' has correct question word order.", working: "Where do you live?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Where do you live?' has correct question word order.",
+                working: "Where do you live?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Where do you live?",
             commonErrors: ["Choosing a statement order with a question mark."],
@@ -851,10 +1446,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Following exchanges", statement: "Answers to 'What's your favourite...?' come right after the question." },
+              {
+                kind: "skill",
+                name: "Following exchanges",
+                statement:
+                  "Answers to 'What's your favourite...?' come right after the question.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — B answers 'Science.'", working: "Science", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — B answers 'Science.'",
+                working: "Science",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Science",
             commonErrors: ["Choosing 'art' — that is A's preference."],
@@ -867,22 +1472,65 @@ export const lesson21: Lesson = {
           totalMarks: 4,
           stem: "Write questions to interview a new classmate.",
           parts: [
-            { label: "a", prompt: "Write three questions using question words (who, what, where, when, why or how).", marks: 2 },
-            { label: "b", prompt: "Write two yes/no questions using 'Do you...?' or 'Are you...?'.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write three questions using question words (who, what, where, when, why or how).",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write two yes/no questions using 'Do you...?' or 'Are you...?'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question forms", statement: "Wh- questions: question word + do/does/is/are + subject; yes/no: Do/Does/Is/Are + subject." },
+              {
+                kind: "convention",
+                name: "Question forms",
+                statement:
+                  "Wh- questions: question word + do/does/is/are + subject; yes/no: Do/Does/Is/Are + subject.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three appropriate wh- questions, e.g. 'Where do you live?'", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct word order and question marks on all three.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — two appropriate yes/no questions, e.g. 'Do you like sport?'", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — correct Do/Does/Is/Are forms and question marks.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — three appropriate wh- questions, e.g. 'Where do you live?'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct word order and question marks on all three.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — two appropriate yes/no questions, e.g. 'Do you like sport?'",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct Do/Does/Is/Are forms and question marks.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Three correct wh- questions + two correct yes/no questions.",
-            commonErrors: ["Statement word order in questions.", "Using 'does' with 'you' — 'Do you...?'"],
+            finalAnswer:
+              "Three correct wh- questions + two correct yes/no questions.",
+            commonErrors: [
+              "Statement word order in questions.",
+              "Using 'does' with 'you' — 'Do you...?'",
+            ],
             examinerNote: "Questions must suit interviewing a classmate.",
           },
         },
@@ -907,15 +1555,41 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in exchanges", statement: "Quantities in an exchange answer how-many questions." },
+              {
+                kind: "skill",
+                name: "Numbers in exchanges",
+                statement:
+                  "Quantities in an exchange answer how-many questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'Two brothers'.", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'one sister'.", working: "1", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'football and basketball' = two sports.", working: "2", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'Two brothers'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'one sister'.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'football and basketball' = two sports.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 1 (c) 2",
-            commonErrors: ["Counting 'sport' itself as a sport — count the named sports."],
+            commonErrors: [
+              "Counting 'sport' itself as a sport — count the named sports.",
+            ],
             examinerNote: "Accept number words.",
           },
         },

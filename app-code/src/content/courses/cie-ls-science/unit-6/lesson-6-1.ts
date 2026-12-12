@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  forceFigure,
+  processFigure,
+  acctTable,
+  compareTables,
+  dataGraph,
+} from "../figures.ts";
 
 export const lesson61: Lesson = {
   id: "cils-u6-lesson-6-1",
@@ -8,11 +15,23 @@ export const lesson61: Lesson = {
   standards: ["0893 Physics: forces"],
   vocabulary: [
     { term: "Force", definition: "Push or pull measured in newtons (N)." },
-    { term: "Gravity", definition: "Force attracting objects toward Earth — weight." },
+    {
+      term: "Gravity",
+      definition: "Force attracting objects toward Earth — weight.",
+    },
     { term: "Friction", definition: "Force opposing motion between surfaces." },
-    { term: "Normal force", definition: "Force from surface pushing back on object." },
-    { term: "Balanced forces", definition: "Forces cancel out — no change in motion." },
-    { term: "Unbalanced forces", definition: "Forces don't cancel — causes acceleration." },
+    {
+      term: "Normal force",
+      definition: "Force from surface pushing back on object.",
+    },
+    {
+      term: "Balanced forces",
+      definition: "Forces cancel out — no change in motion.",
+    },
+    {
+      term: "Unbalanced forces",
+      definition: "Forces don't cancel — causes acceleration.",
+    },
   ],
   concepts: [
     {
@@ -24,22 +43,75 @@ export const lesson61: Lesson = {
           {
             heading: "Types of forces",
             body: "- **Gravity**: pulls objects down (weight)\n- **Friction**: opposes motion between surfaces\n- **Normal**: surface reaction force\n- **Magnetic/electrostatic**: attraction/repulsion\n- **Applied**: push/pull from external source",
+            figure: acctTable(
+              ["Force", "What it does", "Example"],
+              [
+                [
+                  "Gravity",
+                  "Pulls objects towards Earth",
+                  "Apple falls from tree",
+                ],
+                ["Friction", "Opposes sliding motion", "Brakes slow a bike"],
+                ["Normal", "Surface pushes back", "Floor supports you"],
+                ["Magnetic", "Attracts/repels metals", "Fridge magnet sticks"],
+                ["Applied", "Push or pull", "Kicking a ball"],
+              ],
+              {
+                caption:
+                  "Forces are pushes or pulls — measured in newtons (N).",
+              },
+            ),
           },
           {
             heading: "Effects of forces",
             body: "Forces can: start/stop motion, change speed, change direction, change shape (deformation).",
+            figure: acctTable(
+              ["Effect", "Example"],
+              [
+                ["Start motion", "Kick starts a football"],
+                ["Stop motion", "Catch stops a ball"],
+                ["Change speed", "Accelerator pedal"],
+                ["Change direction", "Steering wheel"],
+                ["Change shape", "Squashing a spring"],
+              ],
+              {
+                caption: "A force can change how an object moves or its shape.",
+              },
+            ),
           },
           {
             heading: "Balanced vs unbalanced",
             body: "Balanced: forces equal/opposite — object stays still or constant speed. Unbalanced: net force ≠ 0 — acceleration occurs.",
+            figure: forceFigure({
+              forces: [
+                { name: "gravity (weight)", direction: "down" },
+                { name: "normal (surface)", direction: "up" },
+              ],
+              blockLabel: "book",
+              caption:
+                "Balanced forces — equal up and down, so the book stays still.",
+            }),
           },
         ],
         keyFormulas: [
-          { name: "Forces", statement: "Balanced → no acceleration; unbalanced → acceleration. Weight = mass × gravity." },
+          {
+            name: "Forces",
+            statement:
+              "Balanced → no acceleration; unbalanced → acceleration. Weight = mass × gravity.",
+          },
         ],
         workedExample: {
           problem: "A book sits on a table. What forces act on it?",
-          solution: "Gravity pulls down; normal force pushes up — equal and opposite, balanced, so book stays still.",
+          solution:
+            "Gravity pulls down; normal force pushes up — equal and opposite, balanced, so book stays still.",
+          figure: forceFigure({
+            forces: [
+              { name: "weight (gravity)", direction: "down", length: 2.4 },
+              { name: "normal (table)", direction: "up", length: 2.4 },
+            ],
+            blockLabel: "book",
+            caption: "Two equal, opposite forces — the book is in equilibrium.",
+          }),
         },
       },
       questions: [
@@ -60,10 +132,19 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Force unit", statement: "Force measured in newtons." },
+              {
+                kind: "convention",
+                name: "Force unit",
+                statement: "Force measured in newtons.",
+              },
             ],
             steps: [
-              { reasoning: "N = newton.", working: "N", marks: 1, markCode: "B" },
+              {
+                reasoning: "N = newton.",
+                working: "N",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Newton (N)",
             commonErrors: ["Choosing (b) — joule is energy."],
@@ -77,10 +158,19 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Forces", statement: "Gravity (down) and air resistance/friction (up)." },
+              {
+                kind: "convention",
+                name: "Forces",
+                statement: "Gravity (down) and air resistance/friction (up).",
+              },
             ],
             steps: [
-              { reasoning: "Gravity + air resistance.", working: "two forces", marks: 1, markCode: "M" },
+              {
+                reasoning: "Gravity + air resistance.",
+                working: "two forces",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Correct pair.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "Gravity (weight) and air resistance/friction.",
@@ -95,16 +185,41 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Force balance", statement: "Balanced=cancel/no change; unbalanced=net force/acceleration." },
+              {
+                kind: "skill",
+                name: "Force balance",
+                statement:
+                  "Balanced=cancel/no change; unbalanced=net force/acceleration.",
+              },
             ],
             steps: [
-              { reasoning: "Balanced: equal/opposite forces — stationary object or constant speed.", working: "balanced", marks: 1, markCode: "M" },
-              { reasoning: "Example: book on table — gravity=normal force.", working: "example1", marks: 1, markCode: "M" },
-              { reasoning: "Unbalanced: net force ≠ 0 — acceleration. Example: accelerating car.", working: "unbalanced", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Balanced: equal/opposite forces — stationary object or constant speed.",
+                working: "balanced",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Example: book on table — gravity=normal force.",
+                working: "example1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Unbalanced: net force ≠ 0 — acceleration. Example: accelerating car.",
+                working: "unbalanced",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Clear distinction.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Balanced: forces cancel, no acceleration; unbalanced: net force causes acceleration.",
-            commonErrors: ["Saying 'unbalanced = moving' — object can move at constant speed with balanced forces."],
+            finalAnswer:
+              "Balanced: forces cancel, no acceleration; unbalanced: net force causes acceleration.",
+            commonErrors: [
+              "Saying 'unbalanced = moving' — object can move at constant speed with balanced forces.",
+            ],
           },
         },
         {
@@ -113,39 +228,125 @@ export const lesson61: Lesson = {
           totalMarks: 9,
           stem: "Analyse forces on a car.",
           parts: [
-            { label: "a", prompt: "What forces act on a moving car?", marks: 2 },
-            { label: "b", prompt: "What happens when engine force exceeds friction?", marks: 2 },
-            { label: "c", prompt: "What happens when friction exceeds engine force?", marks: 2 },
+            {
+              label: "a",
+              prompt: "What forces act on a moving car?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What happens when engine force exceeds friction?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What happens when friction exceeds engine force?",
+              marks: 2,
+            },
             { label: "d", prompt: "Explain terminal velocity.", marks: 3 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Forces on vehicle", statement: "Engine pushes forward; friction/drag oppose; balance determines motion." },
+              {
+                kind: "skill",
+                name: "Forces on vehicle",
+                statement:
+                  "Engine pushes forward; friction/drag oppose; balance determines motion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Engine force (forward), friction/drag (backward), gravity, normal force.", working: "forces", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Three+ correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Net forward force → car accelerates.", working: "accelerate", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Engine force (forward), friction/drag (backward), gravity, normal force.",
+                working: "forces",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Three+ correct.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Net forward force → car accelerates.",
+                working: "accelerate",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Net backward force → car decelerates.", working: "decelerate", marks: 1, markCode: "M" },
+              {
+                part: "c",
+                reasoning: "Net backward force → car decelerates.",
+                working: "decelerate",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Falling object: gravity constant, air resistance increases with speed → terminal velocity when balanced.", working: "terminal", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Mechanism explained.", marks: 1, markCode: "M" },
+              {
+                part: "d",
+                reasoning:
+                  "Falling object: gravity constant, air resistance increases with speed → terminal velocity when balanced.",
+                working: "terminal",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Mechanism explained.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "(a) engine+friction+gravity+normal (b) accelerates (c) decelerates (d) air resistance balances gravity → constant speed",
+            finalAnswer:
+              "(a) engine+friction+gravity+normal (b) accelerates (c) decelerates (d) air resistance balances gravity → constant speed",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Forces correct.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Incomplete.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Forces correct.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Incomplete.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Explained.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Explained.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Terminal velocity = constant speed when drag=weight."],
+            commonErrors: [
+              "Terminal velocity = constant speed when drag=weight.",
+            ],
           },
         },
         {
@@ -165,13 +366,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Gravity", statement: "Earth's gravitational pull on objects — their weight." },
+              {
+                kind: "definition",
+                name: "Gravity",
+                statement:
+                  "Earth's gravitational pull on objects — their weight.",
+              },
             ],
             steps: [
-              { reasoning: "Gravity attracts objects toward Earth.", working: "gravity", marks: 1, markCode: "B" },
+              {
+                reasoning: "Gravity attracts objects toward Earth.",
+                working: "gravity",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Gravity (weight)",
-            commonErrors: ["Choosing (c) — friction opposes motion, not attraction."],
+            commonErrors: [
+              "Choosing (c) — friction opposes motion, not attraction.",
+            ],
           },
         },
         {
@@ -191,10 +404,20 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Balanced forces", statement: "Gravity down = normal force up — balanced, no motion." },
+              {
+                kind: "principle",
+                name: "Balanced forces",
+                statement:
+                  "Gravity down = normal force up — balanced, no motion.",
+              },
             ],
             steps: [
-              { reasoning: "Equal opposite forces — balanced.", working: "balanced", marks: 1, markCode: "B" },
+              {
+                reasoning: "Equal opposite forces — balanced.",
+                working: "balanced",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Balanced",
             commonErrors: ["Choosing (c) — normal force pushes up equally."],
@@ -217,10 +440,21 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Contact force", statement: "Requires surfaces touching — friction, normal, applied push." },
+              {
+                kind: "definition",
+                name: "Contact force",
+                statement:
+                  "Requires surfaces touching — friction, normal, applied push.",
+              },
             ],
             steps: [
-              { reasoning: "Friction needs contact; gravity and magnetism act at a distance.", working: "contact", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Friction needs contact; gravity and magnetism act at a distance.",
+                working: "contact",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Friction",
             commonErrors: ["Choosing (b) — gravity acts without contact."],
@@ -243,13 +477,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Newton's 2nd law", statement: "Net force = mass × acceleration — unbalanced forces accelerate." },
+              {
+                kind: "law",
+                name: "Newton's 2nd law",
+                statement:
+                  "Net force = mass × acceleration — unbalanced forces accelerate.",
+              },
             ],
             steps: [
-              { reasoning: "Net force produces acceleration.", working: "F=ma", marks: 1, markCode: "B" },
+              {
+                reasoning: "Net force produces acceleration.",
+                working: "F=ma",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Accelerate",
-            commonErrors: ["Choosing (c) — constant speed needs balanced forces."],
+            commonErrors: [
+              "Choosing (c) — constant speed needs balanced forces.",
+            ],
           },
         },
         {
@@ -261,7 +507,10 @@ export const lesson61: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Horizontally" },
-              { id: "b", text: "Vertically upward, perpendicular to the surface" },
+              {
+                id: "b",
+                text: "Vertically upward, perpendicular to the surface",
+              },
               { id: "c", text: "Vertically downward" },
               { id: "d", text: "At 45 degrees" },
             ],
@@ -269,13 +518,26 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Normal force", statement: "Surface reaction force — always perpendicular to the surface." },
+              {
+                kind: "definition",
+                name: "Normal force",
+                statement:
+                  "Surface reaction force — always perpendicular to the surface.",
+              },
             ],
             steps: [
-              { reasoning: "Normal force is perpendicular to and away from the surface.", working: "perpendicular up", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Normal force is perpendicular to and away from the surface.",
+                working: "perpendicular up",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Upward, perpendicular to surface",
-            commonErrors: ["Choosing (b) — that direction is gravity, not normal force."],
+            commonErrors: [
+              "Choosing (b) — that direction is gravity, not normal force.",
+            ],
           },
         },
         {
@@ -295,10 +557,19 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Force balance", statement: "Equal opposite forces cancel — no motion." },
+              {
+                kind: "principle",
+                name: "Force balance",
+                statement: "Equal opposite forces cancel — no motion.",
+              },
             ],
             steps: [
-              { reasoning: "Equal forces in opposite directions = balanced.", working: "balanced", marks: 1, markCode: "B" },
+              {
+                reasoning: "Equal forces in opposite directions = balanced.",
+                working: "balanced",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Not move — balanced",
             commonErrors: ["Choosing (b) — forces are equal, not unequal."],
@@ -321,10 +592,20 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Force vs mass", statement: "Force = push/pull measured in N; mass = amount of matter in kg." },
+              {
+                kind: "definition",
+                name: "Force vs mass",
+                statement:
+                  "Force = push/pull measured in N; mass = amount of matter in kg.",
+              },
             ],
             steps: [
-              { reasoning: "Mass is not a force — it is measured in kg, not N.", working: "mass ≠ force", marks: 1, markCode: "B" },
+              {
+                reasoning: "Mass is not a force — it is measured in kg, not N.",
+                working: "mass ≠ force",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Mass",
             commonErrors: ["Choosing (b) — gravity IS a force."],
@@ -341,11 +622,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Weight", statement: "weight = mass × g" },
+              {
+                kind: "formula",
+                name: "Weight",
+                statement: "weight = mass × g",
+              },
             ],
             steps: [
-              { reasoning: "$W = 8 \\times 10$.", working: "8 × 10", marks: 1, markCode: "M" },
-              { reasoning: "$80\\ \\text{N}$.", working: "80", marks: 1, markCode: "A" },
+              {
+                reasoning: "$W = 8 \\times 10$.",
+                working: "8 × 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$80\\ \\text{N}$.",
+                working: "80",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$80\\ \\text{N}$",
           },
@@ -361,11 +656,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Newton's 2nd law", statement: "$F = m \\times a$" },
+              {
+                kind: "formula",
+                name: "Newton's 2nd law",
+                statement: "$F = m \\times a$",
+              },
             ],
             steps: [
-              { reasoning: "$F = 4 \\times 2$.", working: "4 × 2", marks: 1, markCode: "M" },
-              { reasoning: "$8\\ \\text{N}$.", working: "8", marks: 1, markCode: "A" },
+              {
+                reasoning: "$F = 4 \\times 2$.",
+                working: "4 × 2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$8\\ \\text{N}$.",
+                working: "8",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$8\\ \\text{N}$",
           },
@@ -381,11 +690,26 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Net force", statement: "Opposite forces subtract — net force is the difference." },
+              {
+                kind: "principle",
+                name: "Net force",
+                statement:
+                  "Opposite forces subtract — net force is the difference.",
+              },
             ],
             steps: [
-              { reasoning: "$30 - 20 = 10\\ \\text{N}$ to the left.", working: "30 - 20", marks: 1, markCode: "M" },
-              { reasoning: "Net force = $10\\ \\text{N}$.", working: "10", marks: 1, markCode: "A" },
+              {
+                reasoning: "$30 - 20 = 10\\ \\text{N}$ to the left.",
+                working: "30 - 20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Net force = $10\\ \\text{N}$.",
+                working: "10",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$10\\ \\text{N}$",
           },
@@ -401,11 +725,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Weight", statement: "$W = m \\times g \\Rightarrow m = W \\div g$" },
+              {
+                kind: "formula",
+                name: "Weight",
+                statement: "$W = m \\times g \\Rightarrow m = W \\div g$",
+              },
             ],
             steps: [
-              { reasoning: "$m = 60 \\div 10$.", working: "60 ÷ 10", marks: 1, markCode: "M" },
-              { reasoning: "$6\\ \\text{kg}$.", working: "6", marks: 1, markCode: "A" },
+              {
+                reasoning: "$m = 60 \\div 10$.",
+                working: "60 ÷ 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$6\\ \\text{kg}$.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$6\\ \\text{kg}$",
           },
@@ -418,16 +756,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Force balance", statement: "Equal opposite forces = balanced = no acceleration." },
+              {
+                kind: "skill",
+                name: "Force balance",
+                statement:
+                  "Equal opposite forces = balanced = no acceleration.",
+              },
             ],
             steps: [
-              { reasoning: "Each team applies 500 N in opposite directions.", working: "500 N each", marks: 1, markCode: "M" },
-              { reasoning: "Forces are equal and opposite — they cancel.", working: "cancel", marks: 1, markCode: "M" },
-              { reasoning: "Net force = 0 — rope does not accelerate; tension stays at 500 N.", working: "net = 0", marks: 1, markCode: "M" },
-              { reasoning: "Correct reasoning about balance.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Each team applies 500 N in opposite directions.",
+                working: "500 N each",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Forces are equal and opposite — they cancel.",
+                working: "cancel",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Net force = 0 — rope does not accelerate; tension stays at 500 N.",
+                working: "net = 0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct reasoning about balance.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Balanced forces (500 N each way) — net force zero, rope stays stationary.",
-            commonErrors: ["Saying forces 'add to 1000 N' — opposite forces subtract."],
+            finalAnswer:
+              "Balanced forces (500 N each way) — net force zero, rope stays stationary.",
+            commonErrors: [
+              "Saying forces 'add to 1000 N' — opposite forces subtract.",
+            ],
           },
         },
       ],
@@ -435,20 +801,60 @@ export const lesson61: Lesson = {
     {
       id: "cils-u6-motion",
       title: "Speed, velocity and acceleration",
-      skill: "Calculate speed, velocity and acceleration; interpret motion graphs.",
+      skill:
+        "Calculate speed, velocity and acceleration; interpret motion graphs.",
       lesson: {
         sections: [
           {
             heading: "Speed and velocity",
             body: "Speed = distance ÷ time (scalar). Velocity = speed + direction (vector). Unit: m/s.",
+            figure: acctTable(
+              ["Quantity", "Formula", "Includes direction?"],
+              [
+                ["Speed", "$v = \\frac{d}{t}$", "No — just how fast"],
+                [
+                  "Velocity",
+                  "$v = \\frac{d}{t}$ + direction",
+                  "Yes — e.g. 15 m/s north",
+                ],
+              ],
+              { caption: "Velocity is speed with a direction." },
+            ),
           },
           {
             heading: "Acceleration",
             body: "Acceleration = change in velocity ÷ time = (final - initial) ÷ time. Unit: m/s². Positive = speeding up; negative = slowing down.",
+            figure: acctTable(
+              ["Change", "Acceleration"],
+              [
+                ["Speeding up", "Positive"],
+                ["Slowing down", "Negative"],
+                ["Constant speed", "Zero"],
+              ],
+              {
+                caption:
+                  "$a = \\frac{v-u}{t}$ — acceleration measures how quickly velocity changes.",
+              },
+            ),
           },
           {
             heading: "Motion graphs",
             body: "Distance-time: gradient = speed. Velocity-time: gradient = acceleration, area = distance.",
+            figure: dataGraph(
+              [
+                [0, 0],
+                [2, 10],
+                [4, 20],
+                [6, 30],
+              ],
+              {
+                x: [0, 7],
+                y: [0, 35],
+                label: "distance (m)",
+                caption:
+                  "Distance-time graph — a straight line means constant speed; gradient = speed.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -458,6 +864,20 @@ export const lesson61: Lesson = {
         workedExample: {
           problem: "A car travels 150m in 10s. What's its speed?",
           solution: "speed = distance ÷ time = 150 ÷ 10 = 15 m/s.",
+          figure: dataGraph(
+            [
+              [0, 0],
+              [5, 75],
+              [10, 150],
+            ],
+            {
+              x: [0, 12],
+              y: [0, 170],
+              label: "distance (m)",
+              caption:
+                "150 m in 10 s — the gradient of this line is the speed, 15 m/s.",
+            },
+          ),
         },
       },
       questions: [
@@ -478,10 +898,19 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Speed", statement: "speed = distance ÷ time." },
+              {
+                kind: "convention",
+                name: "Speed",
+                statement: "speed = distance ÷ time.",
+              },
             ],
             steps: [
-              { reasoning: "Speed = distance/time.", working: "formula", marks: 1, markCode: "B" },
+              {
+                reasoning: "Speed = distance/time.",
+                working: "formula",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** distance ÷ time",
             commonErrors: ["Choosing (b) — that gives time per distance."],
@@ -495,10 +924,19 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Acceleration", statement: "a = (v - u) ÷ t = (30 - 10) ÷ 5 = 4 m/s²" },
+              {
+                kind: "convention",
+                name: "Acceleration",
+                statement: "a = (v - u) ÷ t = (30 - 10) ÷ 5 = 4 m/s²",
+              },
             ],
             steps: [
-              { reasoning: "a = (v-u)/t = (30-10)/5.", working: "20/5", marks: 1, markCode: "M" },
+              {
+                reasoning: "a = (v-u)/t = (30-10)/5.",
+                working: "20/5",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "= 4 m/s².", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4 m/s²",
@@ -513,16 +951,39 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Speed vs velocity", statement: "Speed=scalar magnitude; velocity=vector with direction." },
+              {
+                kind: "skill",
+                name: "Speed vs velocity",
+                statement:
+                  "Speed=scalar magnitude; velocity=vector with direction.",
+              },
             ],
             steps: [
-              { reasoning: "Speed = how fast (magnitude only).", working: "speed", marks: 1, markCode: "M" },
-              { reasoning: "Velocity = speed + direction (vector).", working: "velocity", marks: 1, markCode: "M" },
-              { reasoning: "Example: 60 km/h speed vs 60 km/h north velocity.", working: "example", marks: 1, markCode: "M" },
+              {
+                reasoning: "Speed = how fast (magnitude only).",
+                working: "speed",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Velocity = speed + direction (vector).",
+                working: "velocity",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Example: 60 km/h speed vs 60 km/h north velocity.",
+                working: "example",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Clear distinction.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Speed is magnitude only; velocity includes direction — velocity is vector.",
-            commonErrors: ["Treating them as same — direction is key difference."],
+            finalAnswer:
+              "Speed is magnitude only; velocity includes direction — velocity is vector.",
+            commonErrors: [
+              "Treating them as same — direction is key difference.",
+            ],
           },
         },
         {
@@ -532,38 +993,115 @@ export const lesson61: Lesson = {
           stem: "Interpret a velocity-time graph.",
           parts: [
             { label: "a", prompt: "What does gradient represent?", marks: 2 },
-            { label: "b", prompt: "What does area under curve represent?", marks: 2 },
-            { label: "c", prompt: "Describe constant velocity on the graph.", marks: 2 },
-            { label: "d", prompt: "Describe acceleration on the graph.", marks: 3 },
+            {
+              label: "b",
+              prompt: "What does area under curve represent?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Describe constant velocity on the graph.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Describe acceleration on the graph.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Motion graphs", statement: "V-t graph: gradient=acceleration, area=distance; flat line=constant velocity." },
+              {
+                kind: "skill",
+                name: "Motion graphs",
+                statement:
+                  "V-t graph: gradient=acceleration, area=distance; flat line=constant velocity.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Gradient = acceleration (change in velocity ÷ time).", working: "gradient", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Gradient = acceleration (change in velocity ÷ time).",
+                working: "gradient",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Area under curve = distance travelled.", working: "area", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning: "Area under curve = distance travelled.",
+                working: "area",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Horizontal line — velocity constant, acceleration = 0.", working: "horizontal", marks: 1, markCode: "M" },
+              {
+                part: "c",
+                reasoning:
+                  "Horizontal line — velocity constant, acceleration = 0.",
+                working: "horizontal",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Sloping line — positive slope=accelerating, negative=decelerating, steepness=rate.", working: "slope", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Explanation correct.", marks: 1, markCode: "M" },
+              {
+                part: "d",
+                reasoning:
+                  "Sloping line — positive slope=accelerating, negative=decelerating, steepness=rate.",
+                working: "slope",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Explanation correct.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "(a) gradient=acceleration (b) area=distance (c) horizontal=constant velocity (d) slope shows acceleration",
+            finalAnswer:
+              "(a) gradient=acceleration (b) area=distance (c) horizontal=constant velocity (d) slope shows acceleration",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Explained.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Explained.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Gradient = acceleration not velocity on v-t graph."],
+            commonErrors: [
+              "Gradient = acceleration not velocity on v-t graph.",
+            ],
           },
         },
         {
@@ -583,10 +1121,20 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Velocity", statement: "Velocity = speed in a given direction — a vector quantity." },
+              {
+                kind: "definition",
+                name: "Velocity",
+                statement:
+                  "Velocity = speed in a given direction — a vector quantity.",
+              },
             ],
             steps: [
-              { reasoning: "Only velocity includes direction.", working: "velocity", marks: 1, markCode: "B" },
+              {
+                reasoning: "Only velocity includes direction.",
+                working: "velocity",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Velocity",
             commonErrors: ["Choosing (b) — speed has no direction."],
@@ -609,10 +1157,19 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Acceleration unit", statement: "Acceleration = change in velocity ÷ time → m/s²." },
+              {
+                kind: "convention",
+                name: "Acceleration unit",
+                statement: "Acceleration = change in velocity ÷ time → m/s².",
+              },
             ],
             steps: [
-              { reasoning: "m/s per second = m/s².", working: "m/s²", marks: 1, markCode: "B" },
+              {
+                reasoning: "m/s per second = m/s².",
+                working: "m/s²",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** $\\text{m/s}^2$",
             commonErrors: ["Choosing (b) — m/s is velocity/speed."],
@@ -635,10 +1192,19 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Deceleration", statement: "Velocity decreasing = negative acceleration." },
+              {
+                kind: "definition",
+                name: "Deceleration",
+                statement: "Velocity decreasing = negative acceleration.",
+              },
             ],
             steps: [
-              { reasoning: "Velocity fell — decelerating.", working: "deceleration", marks: 1, markCode: "B" },
+              {
+                reasoning: "Velocity fell — decelerating.",
+                working: "deceleration",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Deceleration",
             commonErrors: ["Choosing (d) — velocity decreased, not increased."],
@@ -661,13 +1227,24 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Motion graphs", statement: "Distance-time: gradient = speed (distance ÷ time)." },
+              {
+                kind: "skill",
+                name: "Motion graphs",
+                statement: "Distance-time: gradient = speed (distance ÷ time).",
+              },
             ],
             steps: [
-              { reasoning: "Gradient = rise ÷ run = distance ÷ time = speed.", working: "gradient=speed", marks: 1, markCode: "B" },
+              {
+                reasoning: "Gradient = rise ÷ run = distance ÷ time = speed.",
+                working: "gradient=speed",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Speed",
-            commonErrors: ["Choosing (b) — acceleration is gradient of velocity-time graph."],
+            commonErrors: [
+              "Choosing (b) — acceleration is gradient of velocity-time graph.",
+            ],
           },
         },
         {
@@ -687,13 +1264,26 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Motion graphs", statement: "Flat v-t line = velocity not changing = zero acceleration." },
+              {
+                kind: "skill",
+                name: "Motion graphs",
+                statement:
+                  "Flat v-t line = velocity not changing = zero acceleration.",
+              },
             ],
             steps: [
-              { reasoning: "No slope means velocity constant — acceleration zero.", working: "flat = constant v", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "No slope means velocity constant — acceleration zero.",
+                working: "flat = constant v",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Constant velocity",
-            commonErrors: ["Choosing (c) — the object may be moving steadily, not stationary."],
+            commonErrors: [
+              "Choosing (c) — the object may be moving steadily, not stationary.",
+            ],
           },
         },
         {
@@ -713,13 +1303,24 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Motion graphs", statement: "Area under v-t curve = distance (velocity × time)." },
+              {
+                kind: "skill",
+                name: "Motion graphs",
+                statement: "Area under v-t curve = distance (velocity × time).",
+              },
             ],
             steps: [
-              { reasoning: "Area = velocity × time = distance.", working: "area=distance", marks: 1, markCode: "B" },
+              {
+                reasoning: "Area = velocity × time = distance.",
+                working: "area=distance",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Distance travelled",
-            commonErrors: ["Choosing (b) — gradient gives acceleration, not area."],
+            commonErrors: [
+              "Choosing (b) — gradient gives acceleration, not area.",
+            ],
           },
         },
         {
@@ -739,10 +1340,20 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Vector", statement: "Vectors have magnitude AND direction — velocity, force, acceleration." },
+              {
+                kind: "definition",
+                name: "Vector",
+                statement:
+                  "Vectors have magnitude AND direction — velocity, force, acceleration.",
+              },
             ],
             steps: [
-              { reasoning: "Velocity is the only vector listed.", working: "velocity", marks: 1, markCode: "B" },
+              {
+                reasoning: "Velocity is the only vector listed.",
+                working: "velocity",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Velocity",
             commonErrors: ["Choosing (b) — speed is scalar, no direction."],
@@ -759,11 +1370,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Speed", statement: "speed = distance ÷ time" },
+              {
+                kind: "formula",
+                name: "Speed",
+                statement: "speed = distance ÷ time",
+              },
             ],
             steps: [
-              { reasoning: "$v = 60 \\div 12$.", working: "60 ÷ 12", marks: 1, markCode: "M" },
-              { reasoning: "$5\\ \\text{m/s}$.", working: "5", marks: 1, markCode: "A" },
+              {
+                reasoning: "$v = 60 \\div 12$.",
+                working: "60 ÷ 12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$5\\ \\text{m/s}$.",
+                working: "5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$5\\ \\text{m/s}$",
           },
@@ -779,11 +1404,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Acceleration", statement: "$a = (v - u) \\div t$" },
+              {
+                kind: "formula",
+                name: "Acceleration",
+                statement: "$a = (v - u) \\div t$",
+              },
             ],
             steps: [
-              { reasoning: "$a = (20 - 5) \\div 3 = 15 \\div 3$.", working: "15 ÷ 3", marks: 1, markCode: "M" },
-              { reasoning: "$5\\ \\text{m/s}^2$.", working: "5", marks: 1, markCode: "A" },
+              {
+                reasoning: "$a = (20 - 5) \\div 3 = 15 \\div 3$.",
+                working: "15 ÷ 3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$5\\ \\text{m/s}^2$.",
+                working: "5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$5\\ \\text{m/s}^2$",
           },
@@ -799,11 +1438,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Distance", statement: "distance = speed × time" },
+              {
+                kind: "formula",
+                name: "Distance",
+                statement: "distance = speed × time",
+              },
             ],
             steps: [
-              { reasoning: "$s = 8 \\times 10$.", working: "8 × 10", marks: 1, markCode: "M" },
-              { reasoning: "$80\\ \\text{m}$.", working: "80", marks: 1, markCode: "A" },
+              {
+                reasoning: "$s = 8 \\times 10$.",
+                working: "8 × 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$80\\ \\text{m}$.",
+                working: "80",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$80\\ \\text{m}$",
           },
@@ -819,11 +1472,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Speed", statement: "time = distance ÷ speed" },
+              {
+                kind: "formula",
+                name: "Speed",
+                statement: "time = distance ÷ speed",
+              },
             ],
             steps: [
-              { reasoning: "$t = 100 \\div 10$.", working: "100 ÷ 10", marks: 1, markCode: "M" },
-              { reasoning: "$10\\ \\text{s}$.", working: "10", marks: 1, markCode: "A" },
+              {
+                reasoning: "$t = 100 \\div 10$.",
+                working: "100 ÷ 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$10\\ \\text{s}$.",
+                working: "10",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$10\\ \\text{s}$",
           },
@@ -836,16 +1503,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Motion graphs", statement: "V-t graph: gradient = acceleration; area = distance." },
+              {
+                kind: "skill",
+                name: "Motion graphs",
+                statement:
+                  "V-t graph: gradient = acceleration; area = distance.",
+              },
             ],
             steps: [
-              { reasoning: "Draw axes: velocity (y) vs time (x).", working: "axes", marks: 1, markCode: "M" },
-              { reasoning: "Gradient = change in velocity ÷ change in time = acceleration.", working: "gradient", marks: 1, markCode: "M" },
-              { reasoning: "Area under line = distance travelled.", working: "area", marks: 1, markCode: "M" },
-              { reasoning: "All three points correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Draw axes: velocity (y) vs time (x).",
+                working: "axes",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Gradient = change in velocity ÷ change in time = acceleration.",
+                working: "gradient",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Area under line = distance travelled.",
+                working: "area",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "All three points correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Gradient = acceleration; area under curve = distance.",
-            commonErrors: ["Saying gradient = velocity — on v-t graph it is acceleration."],
+            finalAnswer:
+              "Gradient = acceleration; area under curve = distance.",
+            commonErrors: [
+              "Saying gradient = velocity — on v-t graph it is acceleration.",
+            ],
           },
         },
       ],
@@ -853,28 +1548,95 @@ export const lesson61: Lesson = {
     {
       id: "cils-u6-friction",
       title: "Friction and its effects",
-      skill: "Explain friction, factors affecting it and its benefits/drawbacks.",
+      skill:
+        "Explain friction, factors affecting it and its benefits/drawbacks.",
       lesson: {
         sections: [
           {
             heading: "What is friction?",
             body: "Force opposing relative motion between surfaces in contact. Acts parallel to surfaces, opposite to motion.",
+            figure: forceFigure({
+              forces: [
+                { name: "applied push", direction: "right" },
+                { name: "friction", direction: "left" },
+                { name: "weight (gravity)", direction: "down" },
+                { name: "normal", direction: "up" },
+              ],
+              blockLabel: "box being pushed",
+              caption: "Friction acts opposite to the direction of sliding.",
+            }),
           },
           {
             heading: "Factors affecting friction",
             body: "- **Surface texture**: rougher = more friction\n- **Normal force**: heavier load = more friction\n- **Contact area**: varies by situation",
+            figure: acctTable(
+              ["Factor", "Change", "Friction"],
+              [
+                ["Surface", "Rougher", "Increases"],
+                ["Load", "Heavier", "Increases"],
+                ["Lubricant", "Added", "Decreases"],
+              ],
+              {
+                caption:
+                  "Rougher surfaces and heavier loads mean more friction.",
+              },
+            ),
           },
           {
             heading: "Benefits and drawbacks",
             body: "Benefits: allows walking, driving, gripping. Drawbacks: wears surfaces, wastes energy as heat, slows machines.",
+            figure: compareTables(
+              {
+                title: "Benefits",
+                columns: ["Example"],
+                rows: [
+                  ["Walking without slipping"],
+                  ["Tyres gripping road"],
+                  ["Brakes stopping car"],
+                ],
+              },
+              {
+                title: "Drawbacks",
+                columns: ["Cost"],
+                rows: [
+                  ["Wears surfaces down"],
+                  ["Wasted energy as heat"],
+                  ["Slows machines"],
+                ],
+              },
+              {
+                caption:
+                  "Friction is essential for grip — but wasteful in machines.",
+              },
+            ),
           },
         ],
         keyFormulas: [
-          { name: "Friction", statement: "Opposes motion; increases with roughness and normal force; can be useful or wasteful." },
+          {
+            name: "Friction",
+            statement:
+              "Opposes motion; increases with roughness and normal force; can be useful or wasteful.",
+          },
         ],
         workedExample: {
           problem: "Why do tyres have tread patterns?",
-          solution: "Tread increases friction with road — better grip, especially wet.",
+          solution:
+            "Tread increases friction with road — better grip, especially wet.",
+          figure: acctTable(
+            ["Tyre feature", "Effect on friction", "Result"],
+            [
+              ["Deep tread grooves", "More surface texture", "Better grip"],
+              [
+                "Wide contact patch",
+                "More normal force spread",
+                "Stable braking",
+              ],
+            ],
+            {
+              caption:
+                "Tread exists to increase friction between tyre and road.",
+            },
+          ),
         },
       },
       questions: [
@@ -895,10 +1657,20 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Friction", statement: "Opposes relative motion between contacting surfaces." },
+              {
+                kind: "definition",
+                name: "Friction",
+                statement:
+                  "Opposes relative motion between contacting surfaces.",
+              },
             ],
             steps: [
-              { reasoning: "Friction opposes sliding motion.", working: "motion", marks: 1, markCode: "B" },
+              {
+                reasoning: "Friction opposes sliding motion.",
+                working: "motion",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Relative motion between surfaces",
             commonErrors: ["Choosing (b) — gravity is separate force."],
@@ -912,13 +1684,29 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Friction", statement: "Benefit: grip/walking; drawback: wear/heat/wasted energy." },
+              {
+                kind: "convention",
+                name: "Friction",
+                statement:
+                  "Benefit: grip/walking; drawback: wear/heat/wasted energy.",
+              },
             ],
             steps: [
-              { reasoning: "Benefit: allows walking/driving/gripping.", working: "benefit", marks: 1, markCode: "M" },
-              { reasoning: "Drawback: wears surfaces, wastes energy as heat.", working: "drawback", marks: 1, markCode: "A" },
+              {
+                reasoning: "Benefit: allows walking/driving/gripping.",
+                working: "benefit",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Drawback: wears surfaces, wastes energy as heat.",
+                working: "drawback",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Benefit: grip/walking; drawback: wear and wasted energy.",
+            finalAnswer:
+              "Benefit: grip/walking; drawback: wear and wasted energy.",
             commonErrors: ["Only listing drawbacks — friction is essential."],
           },
         },
@@ -930,16 +1718,40 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reducing friction", statement: "Lubricants, bearings, smoother surfaces, wheels." },
+              {
+                kind: "skill",
+                name: "Reducing friction",
+                statement: "Lubricants, bearings, smoother surfaces, wheels.",
+              },
             ],
             steps: [
-              { reasoning: "Use lubricants (oil/grease) — separates surfaces.", working: "lubricant", marks: 1, markCode: "M" },
-              { reasoning: "Bearings reduce contact area/rolling instead of sliding.", working: "bearings", marks: 1, markCode: "M" },
-              { reasoning: "Smoother surfaces or wheels — less sliding friction.", working: "smooth", marks: 1, markCode: "M" },
+              {
+                reasoning: "Use lubricants (oil/grease) — separates surfaces.",
+                working: "lubricant",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Bearings reduce contact area/rolling instead of sliding.",
+                working: "bearings",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Smoother surfaces or wheels — less sliding friction.",
+                working: "smooth",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Two+ valid methods.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Lubricants, bearings, smoother surfaces, wheels — reduce sliding friction.",
-            commonErrors: ["Saying 'remove friction completely' — reduce, not eliminate."],
+            finalAnswer:
+              "Lubricants, bearings, smoother surfaces, wheels — reduce sliding friction.",
+            commonErrors: [
+              "Saying 'remove friction completely' — reduce, not eliminate.",
+            ],
           },
         },
         {
@@ -948,39 +1760,115 @@ export const lesson61: Lesson = {
           totalMarks: 9,
           stem: "Investigate factors affecting friction.",
           parts: [
-            { label: "a", prompt: "How does surface roughness affect friction?", marks: 2 },
-            { label: "b", prompt: "How does load/weight affect friction?", marks: 2 },
-            { label: "c", prompt: "Design an experiment to test friction.", marks: 3 },
+            {
+              label: "a",
+              prompt: "How does surface roughness affect friction?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "How does load/weight affect friction?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Design an experiment to test friction.",
+              marks: 3,
+            },
             { label: "d", prompt: "Explain why ice is slippery.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Friction factors", statement: "Rougher=more friction; heavier=more friction; ice smooth=low friction." },
+              {
+                kind: "skill",
+                name: "Friction factors",
+                statement:
+                  "Rougher=more friction; heavier=more friction; ice smooth=low friction.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Rougher surfaces → more friction (more contact points).", working: "roughness", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Rougher surfaces → more friction (more contact points).",
+                working: "roughness",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Heavier load → more normal force → more friction.", working: "load", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning: "Heavier load → more normal force → more friction.",
+                working: "load",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Pull block with spring balance on different surfaces; measure force needed.", working: "experiment", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Method valid.", marks: 1, markCode: "M" },
+              {
+                part: "c",
+                reasoning:
+                  "Pull block with spring balance on different surfaces; measure force needed.",
+                working: "experiment",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Method valid.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Controlled.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Ice smooth + thin water layer → very low friction.", working: "ice", marks: 1, markCode: "M" },
+              {
+                part: "d",
+                reasoning: "Ice smooth + thin water layer → very low friction.",
+                working: "ice",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "(a) rougher=more (b) heavier=more (c) spring balance on surfaces (d) smooth+water layer",
+            finalAnswer:
+              "(a) rougher=more (b) heavier=more (c) spring balance on surfaces (d) smooth+water layer",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Design good.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Design good.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
-            commonErrors: ["Thinking area affects friction most — roughness and load matter more."],
+            commonErrors: [
+              "Thinking area affects friction most — roughness and load matter more.",
+            ],
           },
         },
         {
@@ -1000,10 +1888,20 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Friction direction", statement: "Friction always opposes relative motion — opposite to movement." },
+              {
+                kind: "definition",
+                name: "Friction direction",
+                statement:
+                  "Friction always opposes relative motion — opposite to movement.",
+              },
             ],
             steps: [
-              { reasoning: "Friction opposes motion — acts backwards.", working: "opposes", marks: 1, markCode: "B" },
+              {
+                reasoning: "Friction opposes motion — acts backwards.",
+                working: "opposes",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Opposite to motion",
             commonErrors: ["Choosing (b) — friction never helps motion along."],
@@ -1026,13 +1924,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Roughness", statement: "Rougher surfaces = more friction; smooth/lubricated = less." },
+              {
+                kind: "principle",
+                name: "Roughness",
+                statement:
+                  "Rougher surfaces = more friction; smooth/lubricated = less.",
+              },
             ],
             steps: [
-              { reasoning: "Concrete is roughest — highest friction.", working: "concrete", marks: 1, markCode: "B" },
+              {
+                reasoning: "Concrete is roughest — highest friction.",
+                working: "concrete",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Rough concrete",
-            commonErrors: ["Choosing (b) — ice is famously slippery (low friction)."],
+            commonErrors: [
+              "Choosing (b) — ice is famously slippery (low friction).",
+            ],
           },
         },
         {
@@ -1052,13 +1962,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Lubrication", statement: "Oil/grease separates surfaces — reduces friction and wear." },
+              {
+                kind: "skill",
+                name: "Lubrication",
+                statement:
+                  "Oil/grease separates surfaces — reduces friction and wear.",
+              },
             ],
             steps: [
-              { reasoning: "Lubricants reduce friction between parts.", working: "lubricant", marks: 1, markCode: "B" },
+              {
+                reasoning: "Lubricants reduce friction between parts.",
+                working: "lubricant",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Reduce friction",
-            commonErrors: ["Choosing (b) — that is what tread/grip materials do."],
+            commonErrors: [
+              "Choosing (b) — that is what tread/grip materials do.",
+            ],
           },
         },
         {
@@ -1078,10 +2000,20 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Tread", statement: "Patterns increase surface roughness → more friction → better grip." },
+              {
+                kind: "context",
+                name: "Tread",
+                statement:
+                  "Patterns increase surface roughness → more friction → better grip.",
+              },
             ],
             steps: [
-              { reasoning: "Tread patterns increase friction deliberately.", working: "grip", marks: 1, markCode: "B" },
+              {
+                reasoning: "Tread patterns increase friction deliberately.",
+                working: "grip",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Increase friction/grip",
             commonErrors: ["Choosing (b) — soles need grip, not low friction."],
@@ -1104,10 +2036,21 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Friction heating", statement: "Sliding friction converts kinetic energy to heat — wasted energy." },
+              {
+                kind: "principle",
+                name: "Friction heating",
+                statement:
+                  "Sliding friction converts kinetic energy to heat — wasted energy.",
+              },
             ],
             steps: [
-              { reasoning: "Friction heats surfaces — energy dissipated as heat.", working: "heat", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Friction heats surfaces — energy dissipated as heat.",
+                working: "heat",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Heat",
             commonErrors: ["Choosing (c) — heat is the main waste, not sound."],
@@ -1130,13 +2073,26 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Bearings", statement: "Rolling friction is much less than sliding friction." },
+              {
+                kind: "skill",
+                name: "Bearings",
+                statement:
+                  "Rolling friction is much less than sliding friction.",
+              },
             ],
             steps: [
-              { reasoning: "Balls roll instead of surfaces sliding — less friction.", working: "rolling", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Balls roll instead of surfaces sliding — less friction.",
+                working: "rolling",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Rolling instead of sliding",
-            commonErrors: ["Choosing (b) — rougher surfaces increase friction."],
+            commonErrors: [
+              "Choosing (b) — rougher surfaces increase friction.",
+            ],
           },
         },
         {
@@ -1150,16 +2106,29 @@ export const lesson61: Lesson = {
               { id: "a", text: "No surface at all" },
               { id: "b", text: "Maximum roughness" },
               { id: "c", text: "Very high friction" },
-              { id: "d", text: "Very low friction — a smooth surface with a thin water layer" },
+              {
+                id: "d",
+                text: "Very low friction — a smooth surface with a thin water layer",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Ice friction", statement: "Ice is smooth and has a lubricating water film — very low friction." },
+              {
+                kind: "principle",
+                name: "Ice friction",
+                statement:
+                  "Ice is smooth and has a lubricating water film — very low friction.",
+              },
             ],
             steps: [
-              { reasoning: "Low friction on ice causes slipping.", working: "low friction", marks: 1, markCode: "B" },
+              {
+                reasoning: "Low friction on ice causes slipping.",
+                working: "low friction",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Very low friction",
             commonErrors: ["Choosing (d) — ice is smooth, not rough."],
@@ -1176,11 +2145,27 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Sliding friction", statement: "At constant sliding speed, applied force equals friction force." },
+              {
+                kind: "principle",
+                name: "Sliding friction",
+                statement:
+                  "At constant sliding speed, applied force equals friction force.",
+              },
             ],
             steps: [
-              { reasoning: "Sliding at steady speed → applied force = friction.", working: "equal", marks: 1, markCode: "M" },
-              { reasoning: "Friction = $25\\ \\text{N}$.", working: "25", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sliding at steady speed → applied force = friction.",
+                working: "equal",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Friction = $25\\ \\text{N}$.",
+                working: "25",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$25\\ \\text{N}$",
           },
@@ -1196,11 +2181,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Friction comparison", statement: "Ratio = friction on B ÷ friction on A." },
+              {
+                kind: "formula",
+                name: "Friction comparison",
+                statement: "Ratio = friction on B ÷ friction on A.",
+              },
             ],
             steps: [
-              { reasoning: "$30 \\div 10 = 3$.", working: "30 ÷ 10", marks: 1, markCode: "M" },
-              { reasoning: "Three times greater.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning: "$30 \\div 10 = 3$.",
+                working: "30 ÷ 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Three times greater.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$3$",
           },
@@ -1216,11 +2215,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Weight", statement: "$W = m \\times g = 5 \\times 10$" },
+              {
+                kind: "formula",
+                name: "Weight",
+                statement: "$W = m \\times g = 5 \\times 10$",
+              },
             ],
             steps: [
-              { reasoning: "$W = 5 \\times 10$.", working: "5 × 10", marks: 1, markCode: "M" },
-              { reasoning: "$50\\ \\text{N}$.", working: "50", marks: 1, markCode: "A" },
+              {
+                reasoning: "$W = 5 \\times 10$.",
+                working: "5 × 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$50\\ \\text{N}$.",
+                working: "50",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$50\\ \\text{N}$",
           },
@@ -1236,11 +2249,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Energy conservation", statement: "Total energy = useful + wasted." },
+              {
+                kind: "law",
+                name: "Energy conservation",
+                statement: "Total energy = useful + wasted.",
+              },
             ],
             steps: [
-              { reasoning: "Wasted = $6000 - 2000$.", working: "6000 - 2000", marks: 1, markCode: "M" },
-              { reasoning: "$4000\\ \\text{J}$.", working: "4000", marks: 1, markCode: "A" },
+              {
+                reasoning: "Wasted = $6000 - 2000$.",
+                working: "6000 - 2000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$4000\\ \\text{J}$.",
+                working: "4000",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$4000\\ \\text{J}$",
           },
@@ -1253,16 +2280,139 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Friction trade-offs", statement: "Needed for grip/walking/braking; wasteful for machines (wear + heat)." },
+              {
+                kind: "skill",
+                name: "Friction trade-offs",
+                statement:
+                  "Needed for grip/walking/braking; wasteful for machines (wear + heat).",
+              },
             ],
             steps: [
-              { reasoning: "High friction wanted: tyres/shoes — grip prevents slipping; brakes stop the car.", working: "useful", marks: 1, markCode: "M" },
-              { reasoning: "Low friction wanted: engines/gears — lubricants reduce wear and wasted heat.", working: "unwanted", marks: 1, markCode: "M" },
-              { reasoning: "Links friction to real consequences in each case.", working: "link", marks: 1, markCode: "M" },
-              { reasoning: "Both sides explained with examples.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "High friction wanted: tyres/shoes — grip prevents slipping; brakes stop the car.",
+                working: "useful",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Low friction wanted: engines/gears — lubricants reduce wear and wasted heat.",
+                working: "unwanted",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Links friction to real consequences in each case.",
+                working: "link",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Both sides explained with examples.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Essential for grip/brakes; problematic for machines — lubricate to reduce.",
+            finalAnswer:
+              "Essential for grip/brakes; problematic for machines — lubricate to reduce.",
             commonErrors: ["Only one side — friction is useful AND wasteful."],
+          },
+        },
+        {
+          id: "cils-u6-fric-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A student measures friction force for a block pulled across different surfaces at the same normal force. The table shows the results. Use the table to answer the questions.",
+          figure: acctTable(
+            ["Surface", "Friction force (N)"],
+            [
+              ["Ice", "2"],
+              ["Wood", "8"],
+              ["Carpet", "15"],
+              ["Rubber", "20"],
+            ],
+            { caption: "Rougher surfaces produce larger friction forces." },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "State the friction force on wood.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "State the friction force on ice.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Calculate the difference between carpet and ice friction.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Calculate the mean friction force across all four surfaces.",
+              marks: 1,
+            },
+          ],
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 8, unit: "N" },
+              { label: "b", answer: 2, unit: "N" },
+              { label: "c", answer: 13, unit: "N" },
+              { label: "d", answer: 11.25, tolerance: 0.01, unit: "N" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a table",
+                statement: "Match each surface to its friction force.",
+              },
+              {
+                kind: "skill",
+                name: "Mean",
+                statement: "Mean = sum of values divided by number of values.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Wood gives $8$ N of friction.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Ice gives $2$ N — very slippery.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "$15 - 2 = 13$ N difference.",
+                working: "15-2=13",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Sum $=2+8+15+20=45$; $45 \\div 4 = 11.25$ N.",
+                working: "45\\div4=11.25",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "(a) $8$ N (b) $2$ N (c) $13$ N (d) $11.25$ N",
+            commonErrors: [
+              "Swapping wood and carpet rows.",
+              "Dividing by 3 instead of 4 in the mean.",
+            ],
           },
         },
       ],
@@ -1272,7 +2422,8 @@ export const lesson61: Lesson = {
     {
       id: "cils-u6-forces-notes",
       title: "Forces and motion — revision notes",
-      summary: "Force types, balance, speed/acceleration, friction, motion graphs.",
+      summary:
+        "Force types, balance, speed/acceleration, friction, motion graphs.",
       sections: [
         {
           heading: "Forces & motion",

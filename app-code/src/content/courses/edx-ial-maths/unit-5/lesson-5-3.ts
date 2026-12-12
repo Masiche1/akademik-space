@@ -53,6 +53,88 @@ export const lesson53: Lesson = {
           {
             heading: "Suspended particles",
             body: "For a particle hung from two strings, draw the three forces: weight $mg$ vertically down, and tensions along each string. Resolve tensions horizontally and vertically; use $\\sum F_x=0$ and $\\sum F_y=0$. If the strings make angles $\\alpha$ and $\\beta$ with the horizontal, the horizontal equation gives $T_1\\cos\\alpha=T_2\\cos\\beta$ and the vertical gives $T_1\\sin\\alpha+T_2\\sin\\beta=mg$.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-4.5, 4.5], y: [-2.5, 4.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "segment", from: [-3.4, 3.4], to: [0, 0], dashed: true },
+                { t: "segment", from: [3.4, 3.4], to: [0, 0], dashed: true },
+                {
+                  t: "segment",
+                  from: [-3.4, 3.4],
+                  to: [-4.4, 3.4],
+                  dashed: true,
+                },
+                {
+                  t: "segment",
+                  from: [3.4, 3.4],
+                  to: [4.4, 3.4],
+                  dashed: true,
+                },
+                {
+                  t: "point",
+                  at: [-3.4, 3.4],
+                  label: "A",
+                  labelOffset: [-0.3, 0.3],
+                },
+                {
+                  t: "point",
+                  at: [3.4, 3.4],
+                  label: "B",
+                  labelOffset: [0.3, 0.3],
+                },
+                {
+                  t: "angle",
+                  at: [-3.4, 3.4],
+                  from: [-4.4, 3.4],
+                  to: [0, 0],
+                  radius: 0.8,
+                  label: "$\\alpha$",
+                },
+                {
+                  t: "angle",
+                  at: [3.4, 3.4],
+                  from: [4.4, 3.4],
+                  to: [0, 0],
+                  radius: 0.8,
+                  label: "$\\beta$",
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [-2.7, 2.7],
+                  arrow: true,
+                  label: "$T_1$",
+                  labelOffset: [-0.9, 0.5],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [2.7, 2.7],
+                  arrow: true,
+                  label: "$T_2$",
+                  labelOffset: [0.9, 0.5],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [0, -1.7],
+                  arrow: true,
+                  label: "$mg$",
+                  labelOffset: [0.4, 0],
+                },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "P",
+                  labelOffset: [0.3, -0.4],
+                },
+              ],
+              caption:
+                "Three forces on the particle: two tensions along the strings and the weight vertically downward.",
+            },
           },
           {
             heading: "Particles on rough surfaces",
@@ -72,6 +154,71 @@ export const lesson53: Lesson = {
             "A particle of mass $3$ kg hangs in equilibrium from two strings at $30^\\circ$ and $45^\\circ$ to the horizontal. Find the tensions ($g=9.8$).",
           solution:
             "Vertical: $T_1\\sin30^\\circ+T_2\\sin45^\\circ=29.4$. Horizontal: $T_1\\cos30^\\circ=T_2\\cos45^\\circ$. From horizontal, $T_2=T_1\\frac{\\cos30^\\circ}{\\cos45^\\circ}=T_1\\frac{\\sqrt3/2}{\\sqrt2/2}=T_1\\frac{\\sqrt3}{\\sqrt2}$. Substitute and solve numerically: $T_1\\approx21.5$ N, $T_2\\approx26.3$ N.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4.5, 4.5], y: [-2.5, 4.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-3.6, 3.4], to: [0, 0], dashed: true },
+              { t: "segment", from: [3.1, 3.6], to: [0, 0], dashed: true },
+              {
+                t: "point",
+                at: [-3.6, 3.4],
+                label: "A",
+                labelOffset: [-0.3, 0.3],
+              },
+              {
+                t: "point",
+                at: [3.1, 3.6],
+                label: "B",
+                labelOffset: [0.3, 0.3],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [-4, 0],
+                to: [-3.6, 3.4],
+                radius: 1.1,
+                label: "$30^\\circ$",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4, 0],
+                to: [3.1, 3.6],
+                radius: 1.1,
+                label: "$45^\\circ$",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [-2.9, 2.8],
+                arrow: true,
+                label: "$T_1$",
+                labelOffset: [-1.0, 0.4],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [2.5, 2.9],
+                arrow: true,
+                label: "$T_2$",
+                labelOffset: [1.0, 0.4],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, -1.9],
+                arrow: true,
+                label: "$29.4$ N",
+                labelOffset: [0.5, 0],
+              },
+              { t: "point", at: [0, 0], label: "P", labelOffset: [0.3, -0.4] },
+            ],
+            caption:
+              "Weight $29.4$ N balanced by tensions $T_1$ at $30^\\circ$ and $T_2$ at $45^\\circ$ to the horizontal.",
+          },
         },
       },
       questions: [
@@ -313,6 +460,223 @@ export const lesson53: Lesson = {
               "Accept $76$ N and $58$ N; exact forms $\\frac{49}{\\sin40^\\circ}$ and $49\\cot40^\\circ$ also score full marks.",
           },
         },
+        {
+          id: "edial-maths-u5-stat-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The diagram shows a particle $P$ of weight $W$ N in equilibrium, suspended by two strings $PA$ and $PB$ making angles of $30^\\circ$ and $60^\\circ$ with the horizontal. Which pair of equations must be satisfied?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4.5, 4.5], y: [-2, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-3.6, 3.2], to: [0, 0], dashed: true },
+              { t: "segment", from: [2.1, 3.6], to: [0, 0], dashed: true },
+              {
+                t: "point",
+                at: [-3.6, 3.2],
+                label: "A",
+                labelOffset: [-0.3, 0.3],
+              },
+              {
+                t: "point",
+                at: [2.1, 3.6],
+                label: "B",
+                labelOffset: [0.3, 0.3],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [-4.2, 0],
+                to: [-3.6, 3.2],
+                radius: 1.1,
+                label: "$30^\\circ$",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [4.2, 0],
+                to: [2.1, 3.6],
+                radius: 1.1,
+                label: "$60^\\circ$",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [-2.9, 2.6],
+                arrow: true,
+                label: "$T_A$",
+                labelOffset: [-0.9, 0.4],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [1.7, 2.9],
+                arrow: true,
+                label: "$T_B$",
+                labelOffset: [0.9, 0.3],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, -1.4],
+                arrow: true,
+                label: "$W$",
+                labelOffset: [0.4, 0],
+              },
+              { t: "point", at: [0, 0], label: "P", labelOffset: [0.3, -0.4] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "$T_A\\cos30^\\circ+T_B\\cos60^\\circ=0$ and $T_A\\sin30^\\circ+T_B\\sin60^\\circ=W$",
+              },
+              {
+                id: "b",
+                text: "$T_A\\sin30^\\circ+T_B\\sin60^\\circ=0$ and $T_A\\cos30^\\circ+T_B\\cos60^\\circ=W$",
+              },
+              {
+                id: "c",
+                text: "$T_A\\cos30^\\circ=T_B\\cos60^\\circ$ and $T_A\\sin30^\\circ+T_B\\sin60^\\circ=W$",
+              },
+              {
+                id: "d",
+                text: "$T_A\\sin30^\\circ+T_B\\sin60^\\circ=W$ and $T_A\\cos30^\\circ-T_B\\cos60^\\circ=0$",
+              },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Equilibrium",
+                statement:
+                  "$\\sum F_x=0$ and $\\sum F_y=0$; resolve each tension into horizontal ($T\\cos\\theta$) and vertical ($T\\sin\\theta$) components.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Horizontal components act in opposite directions and cancel: $T_A\\cos30^\\circ=T_B\\cos60^\\circ$. Vertical components together balance the weight: $T_A\\sin30^\\circ+T_B\\sin60^\\circ=W$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "**(c)** $T_A\\cos30^\\circ=T_B\\cos60^\\circ$ and $T_A\\sin30^\\circ+T_B\\sin60^\\circ=W$",
+            commonErrors: [
+              "Adding the horizontal components to $W$ instead of equating them to zero.",
+              "Using $\\sin$ for the horizontal balance and $\\cos$ for the vertical.",
+            ],
+          },
+        },
+        {
+          id: "edial-maths-u5-stat-q6",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "A particle is held in equilibrium by a horizontal string with tension $T$ and a second string making an angle of $60^\\circ$ with the horizontal with tension $S$, as shown. The particle weighs $30$ N. Find $S$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4.5, 4.5], y: [-2, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-3.8, 0], to: [0, 0], dashed: true },
+              { t: "segment", from: [1.7, 3.4], to: [0, 0], dashed: true },
+              {
+                t: "point",
+                at: [-3.8, 0],
+                label: "A",
+                labelOffset: [-0.3, -0.4],
+              },
+              {
+                t: "point",
+                at: [1.7, 3.4],
+                label: "B",
+                labelOffset: [0.3, 0.3],
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [3, 0],
+                to: [1.7, 3.4],
+                radius: 1.1,
+                label: "$60^\\circ$",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [-2.8, 0],
+                arrow: true,
+                label: "$T$",
+                labelOffset: [0, -0.5],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [1.4, 2.8],
+                arrow: true,
+                label: "$S$",
+                labelOffset: [0.9, 1.4],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, -1.6],
+                arrow: true,
+                label: "$30$ N",
+                labelOffset: [0.4, 0],
+              },
+              { t: "point", at: [0, 0], label: "P", labelOffset: [0.3, -0.4] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "S", answer: 34.641, tolerance: 0.01, unit: "N" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Equilibrium",
+                statement:
+                  "Vertical components balance the weight: $S\\sin60^\\circ=30$ (the horizontal tension $T$ has no vertical component).",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Only $S$ has a vertical component, so $S\\sin60^\\circ=30$.",
+                working: "S\\sin60^\\circ=30",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Solve for $S$.",
+                working:
+                  "S=\\frac{30}{\\sin60^\\circ}=\\frac{30}{0.8660}=34.64\\text{ N}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State $S$ to 3 significant figures.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$S\\approx34.6$ N",
+            commonErrors: [
+              "Using $\\cos60^\\circ$ instead of $\\sin60^\\circ$.",
+              "Including the horizontal tension $T$ in the vertical equation — it has no vertical component.",
+            ],
+            examinerNote: "Accept $34.64$ N or exact form $20\\sqrt3$ N.",
+          },
+        },
       ],
     },
     {
@@ -325,6 +689,34 @@ export const lesson53: Lesson = {
           {
             heading: "Moments",
             body: "The **moment** of a force about a point (the pivot) is $M=F\\times d$, where $d$ is the **perpendicular distance** from the pivot to the line of action of the force. Moments are signed: clockwise positive, anticlockwise negative (choose one convention). A body is in rotational equilibrium when the sum of moments about any point is zero.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 7], y: [-3, 3] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "segment", from: [0, 0], to: [6, 0] },
+                { t: "point", at: [2, 0], label: "O", labelOffset: [0, -0.6] },
+                {
+                  t: "segment",
+                  from: [5, 0],
+                  to: [5, -2.4],
+                  arrow: true,
+                  label: "$F$",
+                  labelOffset: [0.5, 0],
+                },
+                { t: "segment", from: [5, 0], to: [2, 0], dashed: true },
+                { t: "segment", from: [2, -0.4], to: [5, -0.4], dashed: true },
+                { t: "label", at: [3.5, -0.9], text: "$d$" },
+                {
+                  t: "label",
+                  at: [2, -1.8],
+                  text: "clockwise moment $=F\\times d$",
+                },
+              ],
+              caption:
+                "Moment about the pivot O: only the perpendicular distance $d$ matters, not the position along the rod.",
+            },
           },
           {
             heading: "Choosing the pivot",
@@ -351,6 +743,54 @@ export const lesson53: Lesson = {
             "A uniform rod of length $4$ m and mass $10$ kg is supported horizontally by two vertical forces at its ends. Find the forces if a $50$ N weight is placed $1$ m from the left end.",
           solution:
             "Weight of rod $=98$ N at $2$ m from left. Take moments about left end: $R_R\\times4=98\\times2+50\\times1=246$, so $R_R=61.5$ N. Then $R_L=98+50-61.5=86.5$ N.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.8, 4.6], y: [-4.2, 1.6] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, 1.1],
+                arrow: true,
+                label: "$R_L$",
+                labelOffset: [-0.7, 0.2],
+              },
+              {
+                t: "segment",
+                from: [4, 0],
+                to: [4, 1.1],
+                arrow: true,
+                label: "$R_R$",
+                labelOffset: [0.6, 0.2],
+              },
+              {
+                t: "segment",
+                from: [2, 0],
+                to: [2, -1.8],
+                arrow: true,
+                label: "$98$ N",
+                labelOffset: [0.4, 0],
+              },
+              {
+                t: "segment",
+                from: [1, 0],
+                to: [1, -1.5],
+                arrow: true,
+                label: "$50$ N",
+                labelOffset: [0.4, 0],
+              },
+              { t: "label", at: [0, 0.55], text: "A", offset: [0, 0.3] },
+              { t: "label", at: [4, 0.55], text: "B", offset: [0, 0.3] },
+              { t: "label", at: [0.5, -0.45], text: "$1$ m" },
+              { t: "label", at: [2, -0.45], text: "$2$ m" },
+              { t: "label", at: [3.5, -0.45], text: "$1$ m" },
+            ],
+            caption:
+              "Reactions $R_L$, $R_R$ at the ends; rod weight $98$ N at the midpoint ($2$ m) and a $50$ N load $1$ m from A.",
+          },
         },
       },
       questions: [
@@ -611,6 +1051,166 @@ export const lesson53: Lesson = {
             ],
             examinerNote:
               "Accept $R_W=\\frac{196\\times1.25}{5\\sin60^\\circ}=\\frac{245}{4.330}=56.6$ N; check $\\tan60^\\circ$ alternative gives same.",
+          },
+        },
+        {
+          id: "edial-maths-u5-eq-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The diagram shows a uniform beam pivoted at $O$. A force of $12$ N acts vertically downward at a perpendicular distance of $3$ m from $O$. What is the moment of the force about $O$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 5], y: [-3, 1.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0, -0.6] },
+              {
+                t: "segment",
+                from: [3, 0],
+                to: [3, -1.9],
+                arrow: true,
+                label: "$12$ N",
+                labelOffset: [0.5, 0],
+              },
+              { t: "segment", from: [0, -0.4], to: [3, -0.4], dashed: true },
+              { t: "label", at: [1.5, -0.9], text: "$3$ m" },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$36$ N m" },
+              { id: "b", text: "$4$ N m" },
+              { id: "c", text: "$15$ N m" },
+              { id: "d", text: "$9$ N m" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Moment",
+                statement:
+                  "$M=F\\times d$ where $d$ is the perpendicular distance from the pivot.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$M=12\\times3=36$ N m.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $36$ N m",
+            commonErrors: [
+              "Dividing $12$ by $3$ instead of multiplying — the moment is force $\\times$ perpendicular distance.",
+            ],
+          },
+        },
+        {
+          id: "edial-maths-u5-eq-q6",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The diagram shows a uniform beam $AB$ of length $4$ m and weight $48$ N, supported by vertical reactions $R_A$ and $R_B$ at its ends. A load of $32$ N hangs from the beam $1$ m from $A$. Find $R_B$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.8, 4.6], y: [-4, 1.6] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [0, 0], to: [4, 0] },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, 1.0],
+                arrow: true,
+                label: "$R_A$",
+                labelOffset: [-0.6, 0.2],
+              },
+              {
+                t: "segment",
+                from: [4, 0],
+                to: [4, 1.0],
+                arrow: true,
+                label: "$R_B$",
+                labelOffset: [0.6, 0.2],
+              },
+              {
+                t: "segment",
+                from: [2, 0],
+                to: [2, -1.6],
+                arrow: true,
+                label: "$48$ N",
+                labelOffset: [0.4, 0],
+              },
+              {
+                t: "segment",
+                from: [1, 0],
+                to: [1, -1.5],
+                arrow: true,
+                label: "$32$ N",
+                labelOffset: [0.4, 0],
+              },
+              { t: "label", at: [0, 0.5], text: "A", offset: [0, 0.3] },
+              { t: "label", at: [4, 0.5], text: "B", offset: [0, 0.3] },
+              { t: "label", at: [0.5, -0.45], text: "$1$ m" },
+              { t: "label", at: [2, -0.45], text: "$2$ m" },
+              { t: "label", at: [3.5, -0.45], text: "$1$ m" },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "R_B", answer: 32, unit: "N" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Moment",
+                statement:
+                  "$M=Fd$; take moments about $A$ so $R_A$ drops out of the equation.",
+              },
+              {
+                kind: "law",
+                name: "Equilibrium",
+                statement:
+                  "$\\sum M=0$ and $\\sum F=0$ for a body in equilibrium.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The beam's weight $48$ N acts at its midpoint, $2$ m from $A$; the load $32$ N acts $1$ m from $A$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Moments about $A$: $R_B\\times4=48\\times2+32\\times1$.",
+                working: "4R_B=96+32=128",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Solve for $R_B$.",
+                working: "R_B=\\frac{128}{4}=32\\text{ N}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State $R_B$ (check: $R_A=80-32=48$ N).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$R_B=32$ N",
+            commonErrors: [
+              "Taking moments about the midpoint instead of an end, leaving two unknowns.",
+              "Using $4$ m as the lever arm for the beam's weight — it acts at $2$ m.",
+            ],
           },
         },
       ],

@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  geo,
+  graphFigure,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "physhl-u3-lesson-3-3",
@@ -48,14 +53,73 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Moving source",
+            figure: geo({
+              view: { x: [-1, 10], y: [-3, 3] },
+              elements: [
+                { t: "segment", from: [0.5, -0.2], to: [8, -0.2], arrow: true },
+                { t: "label", at: [4, -0.7], text: "$v_s$" },
+                // wavefronts bunched ahead (right), spread behind (left)
+                { t: "circle", center: [2.2, -0.2], r: 0.5 },
+                { t: "circle", center: [3.2, -0.2], r: 0.9 },
+                { t: "circle", center: [4.4, -0.2], r: 1.3 },
+                { t: "circle", center: [5.8, -0.2], r: 1.7 },
+                { t: "circle", center: [1.0, -0.2], r: 0.9 },
+                { t: "circle", center: [-0.2, -0.2], r: 1.4, dashed: true },
+                { t: "label", at: [8.6, 0.6], text: "shorter $\\lambda$ → higher $f'$" },
+                { t: "label", at: [-1.0, -2.4], text: "longer $\\lambda$ → lower $f'$" },
+                { t: "point", at: [2.2, -0.2], label: "source" },
+              ],
+              caption:
+                "Source moving right: wavefronts compress ahead (blueshift) and stretch behind (redshift).",
+            }),
             body: "When a source moves towards a stationary observer, the observed frequency increases (blueshift): $f' = \\frac{f v}{v - v_s}$ where $v$ is wave speed and $v_s$ is source speed (towards observer). When moving away: $f' = \\frac{fv}{v + v_s}$ (redshift). The wavelength compresses ahead of the source and stretches behind it.",
           },
           {
             heading: "Moving observer",
+            figure: geo({
+              view: { x: [-1, 9], y: [-3, 3] },
+              elements: [
+                { t: "point", at: [1, 0], label: "source (stationary)" },
+                { t: "circle", center: [1, 0], r: 1.2 },
+                { t: "circle", center: [1, 0], r: 2.0 },
+                { t: "circle", center: [1, 0], r: 2.8 },
+                { t: "segment", from: [4.5, -0.3], to: [7.5, -0.3], arrow: true },
+                { t: "label", at: [6, -0.8], text: "$v_o$ towards source" },
+                { t: "point", at: [4.5, -0.3], label: "observer" },
+                { t: "label", at: [4.5, 1.4], text: "meets wavefronts more often → $f' = f(1 + v_o/v)$" },
+              ],
+              caption:
+                "Observer moving towards a stationary source encounters crests at a higher rate.",
+            }),
             body: "When the observer moves towards a stationary source, they encounter wavefronts more frequently: $f' = f\\left(1 + \\frac{v_o}{v}\\right)$ for observer moving towards source. Moving away: $f' = f\\left(1 - \\frac{v_o}{v}\\right)$. For light (no medium), the relativistic Doppler formula applies, but classical approximation works for $v << c$.",
           },
           {
             heading: "Supersonic motion and shock waves",
+            figure: geo({
+              view: { x: [-1, 10], y: [-4, 4] },
+              elements: [
+                { t: "point", at: [1, 0], label: "source" },
+                { t: "segment", from: [0.5, -0.2], to: [8, -0.2], arrow: true },
+                { t: "label", at: [4, -0.7], text: "$v_s > v$" },
+                // Mach cone: two lines from source at angle theta
+                { t: "segment", from: [1, 0], to: [8, 3.2] },
+                { t: "segment", from: [1, 0], to: [8, -3.2] },
+                {
+                  t: "angle",
+                  at: [8, 0],
+                  from: [4, -0.2],
+                  to: [8, 3.2],
+                  radius: 1.2,
+                  label: "$\\theta$",
+                },
+                { t: "label", at: [9.0, 1.4], text: "$\\sin\\theta = v/v_s = 1/M$" },
+                { t: "label", at: [9.0, -2.0], text: "shock front" },
+                { t: "curve", points: [[2.0, 0.4], [3.0, 0.9], [4.5, 1.5]], smooth: true, dashed: true },
+                { t: "curve", points: [[2.0, -0.4], [3.0, -0.9], [4.5, -1.5]], smooth: true, dashed: true },
+              ],
+              caption:
+                "Supersonic source: wavefronts pile into a Mach cone; the sonic boom is the shock front.",
+            }),
             body: "When $v_s > v$ (Mach number $M = v_s/v > 1$), the source outruns its own waves — wavefronts pile up into a **shock wave** (Mach cone). The angle is $\\sin\\theta = v/v_s = 1/M$. The sonic boom is the shock wave reaching an observer — a sudden pressure change, not a continuous sound.",
           },
         ],
@@ -74,6 +138,21 @@ export const lesson33: Lesson = {
           },
         ],
         workedExample: {
+          figure: geo({
+            view: { x: [-2, 10], y: [-3, 3] },
+            elements: [
+              { t: "point", at: [1, 0], label: "ambulance" },
+              { t: "segment", from: [1, -0.3], to: [8, -0.3], arrow: true },
+              { t: "label", at: [4.5, -0.8], text: "$v_s = 30$ m/s" },
+              { t: "circle", center: [1, 0], r: 1.0 },
+              { t: "circle", center: [1, 0], r: 1.7 },
+              { t: "circle", center: [1, 0], r: 2.4 },
+              { t: "point", at: [8.6, 0], label: "observer" },
+              { t: "label", at: [5.0, 1.9], text: "$f = 800$ Hz → $f' = 877$ Hz" },
+            ],
+            caption:
+              "Approaching source: $f' = \\frac{fv}{v - v_s} = \\frac{800 \\times 340}{340 - 30} = 877$ Hz.",
+          }),
           problem:
             "An ambulance siren at 800 Hz approaches a stationary observer at 30 m/s (speed of sound = 340 m/s). Find the observed frequency.",
           solution:
@@ -918,14 +997,66 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Intensity",
+            figure: geo({
+              view: { x: [-5, 5], y: [-4, 4] },
+              elements: [
+                { t: "point", at: [0, 0], label: "point source $P$" },
+                { t: "circle", center: [0, 0], r: 1.2 },
+                { t: "circle", center: [0, 0], r: 2.2 },
+                { t: "circle", center: [0, 0], r: 3.2, dashed: true },
+                { t: "label", at: [2.4, 1.0], text: "$r_1$: area $4\\pi r_1^2$" },
+                { t: "label", at: [3.6, 2.2], text: "$r_2 = 2r_1$: area $4\\times$ bigger" },
+                { t: "label", at: [0, -3.6], text: "$I = P/A \\propto 1/r^2$" },
+              ],
+              caption:
+                "Same power spread over $4\\pi r^2$ — doubling $r$ quarters the intensity.",
+            }),
             body: "**Intensity** $I$ is power per unit area: $I = \\frac{P}{A}$ measured in W m$^{-2}$. For a point source radiating uniformly in 3D, intensity follows the **inverse square law**: $I \\propto \\frac{1}{r^2}$ — doubling distance quarters the intensity. This is because the same power spreads over a sphere of area $4\\pi r^2$.",
           },
           {
             heading: "Intensity and amplitude",
+            figure: graphFigure({
+              x: [0, 4],
+              y: [0, 9],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0.5, 0.25],
+                    [1.0, 1.0],
+                    [1.5, 2.25],
+                    [2.0, 4.0],
+                    [2.5, 6.25],
+                    [3.0, 9.0],
+                  ],
+                  color: "#2563eb",
+                  label: "$I \\propto A^2$",
+                },
+              ],
+              points: [{ at: [2.0, 4.0], label: "doubling $A$ → 4× $I$" }],
+              caption:
+                "Intensity is proportional to amplitude squared — wave energy scales as $A^2$.",
+            }),
             body: "Wave intensity is proportional to the square of the amplitude: $I \\propto A^2$. This is because wave energy depends on $A^2$ (both kinetic and potential energy terms). Doubling amplitude → 4× intensity. For sound, this means louder sounds have much higher intensity.",
           },
           {
             heading: "Decibels",
+            figure: acctTable(
+              ["Sound", "Intensity ratio $I/I_0$", "Level / dB"],
+              [
+                ["threshold of hearing", "1", "0"],
+                ["quiet room", "$10^3$", "30"],
+                ["normal conversation", "$10^6$", "60"],
+                ["busy traffic", "$10^8$", "80"],
+                ["threshold of pain", "$10^{12}$", "120"],
+              ],
+              {
+                title: "Decibel scale $\\beta = 10\\log_{10}(I/I_0)$",
+                caption: "Each +10 dB is a tenfold increase in intensity, not loudness.",
+              },
+            ),
             body: "Sound intensity is often measured in decibels: $\\beta = 10\\log_{10}(I/I_0)$ where $I_0 = 10^{-12}$ W m$^{-2}$ is the threshold of hearing. Each 10 dB increase = 10× intensity. Normal conversation ~60 dB, threshold of pain ~120 dB.",
           },
         ],
@@ -942,6 +1073,18 @@ export const lesson33: Lesson = {
           },
         ],
         workedExample: {
+          figure: geo({
+            view: { x: [-3, 5], y: [-3, 3] },
+            elements: [
+              { t: "point", at: [0, 0], label: "speaker, $P = 1.0$ W" },
+              { t: "circle", center: [0, 0], r: 1.8 },
+              { t: "circle", center: [0, 0], r: 3.0, dashed: true },
+              { t: "label", at: [2.0, 0.6], text: "$r = 2.0$ m" },
+              { t: "label", at: [0, -2.8], text: "$I = P/4\\pi r^2 = 0.020$ W m$^{-2}$" },
+            ],
+            caption:
+              "Intensity at 2.0 m: $I = 1.0/(4\\pi \\times 4.0) = 0.020$ W m$^{-2}$.",
+          }),
           problem:
             "A speaker emits 1.0 W uniformly. Calculate the intensity at 2.0 m.",
           solution:
@@ -1760,6 +1903,66 @@ export const lesson33: Lesson = {
               "(a) 0.010 W/m². (b) 100 dB. (c) 4× intensity, +6 dB. (d) Power spread over $4\\pi r^2$.",
             commonErrors: [
               "Thinking power is lost — it is conserved, just spread over larger area.",
+            ],
+          },
+        },
+        {
+          id: "physhl-u3-we-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The figure gives measured intensities from a point source at several distances. (a) Verify that the data follow the inverse square law. (b) Predict the intensity at 8.0 m and express it in decibels ($I_0 = 10^{-12}$ W m$^{-2}$).",
+          figure: acctTable(
+            ["Distance $r$ / m", "Measured $I$ / W m$^{-2}$", "$r^2 I$ / W"],
+            [
+              ["1.0", "0.080", "0.080"],
+              ["2.0", "0.020", "0.080"],
+              ["4.0", "0.0050", "0.080"],
+            ],
+            {
+              title: "Intensity vs distance from a point source",
+              caption:
+                "Constant $r^2 I$ confirms $I \\propto 1/r^2$; use it to extrapolate to $r = 8.0$ m.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Inverse square + decibels",
+                statement: "$I \\propto 1/r^2$; $\\beta = 10\\log_{10}(I/I_0)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$r^2 I = 0.080$ W is the same at every distance, so $I \\propto 1/r^2$ is confirmed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "At $r = 8.0$ m: $I = 0.080/64 = 1.25 \\times 10^{-3}$ W m$^{-2}$ (or $0.0050/4$).",
+                working: "I = 0.080 / 8.0^2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\beta = 10\\log_{10}(1.25\\times10^{-3}/10^{-12}) = 10\\log_{10}(1.25\\times10^{9})$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\beta = 91$ dB.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $r^2I$ constant → inverse square confirmed. (b) $I = 1.25 \\times 10^{-3}$ W m$^{-2}$, $91$ dB.",
+            commonErrors: [
+              "Halving intensity per doubling of distance — it quarters ($1/r^2$).",
             ],
           },
         },

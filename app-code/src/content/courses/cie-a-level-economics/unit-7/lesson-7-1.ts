@@ -328,7 +328,10 @@ export const lesson71: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "the central bank prints more notes" },
-              { id: "b", text: "demand for it exceeds supply at the current exchange rate" },
+              {
+                id: "b",
+                text: "demand for it exceeds supply at the current exchange rate",
+              },
               { id: "c", text: "its supply exceeds demand" },
               { id: "d", text: "imports rise sharply" },
             ],
@@ -450,7 +453,10 @@ export const lesson71: Lesson = {
               { id: "a", text: "cause it to appreciate" },
               { id: "b", text: "raise demand for it" },
               { id: "c", text: "have no effect on the rate" },
-              { id: "d", text: "increase its supply and push the exchange rate down" },
+              {
+                id: "d",
+                text: "increase its supply and push the exchange rate down",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -783,7 +789,10 @@ export const lesson71: Lesson = {
             choices: [
               { id: "a", text: "capital investment flows only" },
               { id: "b", text: "government budget balances" },
-              { id: "c", text: "trade in goods and services, income flows and transfers" },
+              {
+                id: "c",
+                text: "trade in goods and services, income flows and transfers",
+              },
               { id: "d", text: "only trade in merchandise" },
             ],
             correctChoiceId: "c",
@@ -879,7 +888,8 @@ export const lesson71: Lesson = {
             ],
             steps: [
               {
-                reasoning: "η_X + η_M = 1.2 + 0.9 = 2.1 > 1 — condition satisfied.",
+                reasoning:
+                  "η_X + η_M = 1.2 + 0.9 = 2.1 > 1 — condition satisfied.",
                 marks: 1,
                 markCode: "M",
               },
@@ -904,7 +914,10 @@ export const lesson71: Lesson = {
               { id: "a", text: "is unaffected by exchange rates" },
               { id: "b", text: "improves immediately after depreciation" },
               { id: "c", text: "only applies to trade in services" },
-              { id: "d", text: "initially worsens after a depreciation before improving" },
+              {
+                id: "d",
+                text: "initially worsens after a depreciation before improving",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -946,7 +959,9 @@ export const lesson71: Lesson = {
               },
             ],
             finalAnswer: "Trade balance = +$5bn",
-            commonErrors: ["Forgetting that falling imports also improves the balance."],
+            commonErrors: [
+              "Forgetting that falling imports also improves the balance.",
+            ],
           },
         },
       ],

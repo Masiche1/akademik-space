@@ -48,14 +48,17 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Populations and communities",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "A **population** is one species in an area; a **community** is all the populations together. Population size is controlled by birth rate, death rate, immigration and emigration. In an **exponential growth** phase resources are abundant and the population grows faster and faster; in **logistic growth** resources become limiting and the population levels off at the **carrying capacity** of the environment.",
           },
           {
             heading: "Sampling populations",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "A **quadrat** is a square frame placed randomly in a habitat; counting organisms inside several quadrats and averaging gives an estimate of density, multiplied by total habitat area for population size. For mobile animals, **mark-recapture** is used: mark and release N animals, recapture a sample, count marked individuals m among n caught, then estimate population size as N × n ÷ m.",
           },
           {
             heading: "Interpreting data",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Sampling must be random to avoid bias, and several samples are needed because one quadrat may be unrepresentative. Data-based questions often give raw counts — convert them to densities or percentages before comparing sites or species.",
           },
         ],
@@ -79,6 +82,7 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "In a meadow, five 0.25 m² quadrats contain 8, 12, 10, 6 and 14 daisies. Estimate the density and the number of daisies in a 200 m² meadow.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Mean per quadrat = (8+12+10+6+14)/5 = 50/5 = 10 daisies per 0.25 m². Density = 10 / 0.25 = 40 per m². Population estimate = 40 × 200 = 8000 daisies.",
         },
@@ -1084,14 +1088,17 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Community structure",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "A community consists of populations linked by feeding relationships (**food webs**) and competition for resources. Species interact through predation, herbivory, competition and mutualism. The **trophic level** of an organism describes its position in the food chain; energy decreases at each transfer, so top predators are few.",
           },
           {
             heading: "Succession",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Primary succession** begins on bare rock or new volcanic lava: pioneer species such as lichens and mosses weather rock and build soil, followed by grasses, shrubs and eventually a **climax community** of stable, long-lived species. **Secondary succession** restarts on soil that already exists after disturbance such as fire or farming, and usually reaches the climax faster because soil and seeds survive.",
           },
           {
             heading: "Carbon and nitrogen cycles",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Carbon moves between the atmosphere, organisms and soil through **photosynthesis** (fixing CO2), **respiration** and decomposition, with fossil fuels storing carbon long-term. Nitrogen must be fixed by bacteria or lightning before plants can use it; it returns to the atmosphere through denitrification. Human activities — burning fossil fuels, fertiliser runoff — overload these cycles, causing climate change and eutrophication.",
           },
         ],
@@ -1115,6 +1122,7 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "After a forest fire destroys vegetation but leaves soil intact, grasses appear first, then shrubs, then young trees. Name the type of succession and predict what comes next.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Secondary succession, because soil survived. Grasses and shrubs are early colonisers; over time shade-tolerant tree species should establish and move the community toward the previous climax forest.",
         },
@@ -2096,6 +2104,76 @@ export const lesson43: Lesson = {
             ],
             examinerNote:
               "M1 A1 (a); M1 A1 (b); M1 M1 A1 (c). Accept any two valid processes/stores in (b).",
+          },
+        },
+        {
+          id: "biosl-u4-communities-succession-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Populations, Communities and Succession, the figure tabulates four recorded sample counts. Calculate the range, the mean count, and the percentage decrease from the first to the last sample.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded biological values",
+                columns: ["Sample", "Count", "Unit"],
+                rows: [
+                  ["Sample 1", "120", "individuals"],
+                  ["Sample 2", "80", "individuals"],
+                  ["Sample 3", "60", "individuals"],
+                  ["Sample 4", "40", "individuals"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Range of counts", answer: 80, unit: "individuals" },
+              { label: "Mean count", answer: 75, unit: "individuals" },
+              {
+                label: "Percentage decrease from first to last sample",
+                answer: 66.7,
+                tolerance: 0.1,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest count is $120$ and the smallest is $40$, so the range is $120 - 40 = 80$.",
+                working: "120 - 40 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(120 + 80 + 60 + 40)/4 = 300/4 = 75$.",
+                working: "\\frac{120+80+60+40}{4} = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(120 - 40)/120 \\times 100 = 66.7\\%$.",
+                working: "\\frac{120-40}{120} \\times 100 = 66.7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80$ individuals; $75$ individuals; $66.7\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

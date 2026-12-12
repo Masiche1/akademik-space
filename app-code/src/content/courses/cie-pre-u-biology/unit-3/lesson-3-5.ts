@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  processFigure,
+  successionFigure,
+} from "../figures.ts";
 
 export const lesson35: Lesson = {
   id: "cipub-u3-lesson-3-5",
@@ -66,14 +73,67 @@ export const lesson35: Lesson = {
         sections: [
           {
             heading: "Natural selection",
+            figure: acctTable(
+              ["Type of selection", "Favoured phenotype", "Outcome"],
+              [
+                ["Directional", "One extreme", "Mean shifts toward extreme"],
+                ["Stabilising", "Intermediate", "Variation reduced"],
+                ["Disruptive", "Both extremes", "Population may split"],
+              ],
+              { caption: "Types of natural selection" },
+            ),
             body: "**Natural selection**: individuals with advantageous traits survive and reproduce more — allele frequencies change over generations. **Mechanisms**: mutation creates variation → selection acts on variation → advantageous alleles increase. **Types**: directional (one extreme favoured), stabilising (middle favoured), disruptive (both extremes favoured).",
           },
           {
             heading: "Evidence for evolution",
+            figure: acctTable(
+              ["Evidence type", "What it shows", "Example"],
+              [
+                [
+                  "Fossil record",
+                  "Change over time",
+                  "Archaeopteryx → modern birds",
+                ],
+                [
+                  "Comparative anatomy",
+                  "Common ancestry",
+                  "Homologous forelimbs",
+                ],
+                [
+                  "Molecular evidence",
+                  "DNA/protein similarity",
+                  "Cytochrome c",
+                ],
+                ["Biogeography", "Distribution patterns", "Darwin's finches"],
+                ["Observed evolution", "Change in real time", "Peppered moth"],
+              ],
+              { caption: "Lines of evidence for evolution" },
+            ),
             body: "**Fossil record**: shows change over time. **Comparative anatomy**: homologous structures (same origin, different function), vestigial structures. **Molecular evidence**: DNA/protein similarities. **Biogeography**: species distribution patterns. **Observed evolution**: antibiotic resistance, peppered moth.",
           },
           {
             heading: "Speciation",
+            figure: compareTables(
+              {
+                title: "Allopatric speciation",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Isolation", "Geographic barrier"],
+                  ["Gene flow", "Prevented between populations"],
+                  ["Example", "Galápagos finches"],
+                ],
+              },
+              {
+                title: "Sympatric speciation",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Isolation", "No geographic barrier"],
+                  ["Mechanism", "Polyploidy, behavioural isolation"],
+                  ["Example", "Plant polyploids"],
+                ],
+              },
+              { caption: "Modes of speciation" },
+            ),
             body: "**Speciation**: formation of new species. **Allopatric**: geographic isolation → populations diverge. **Sympatric**: same area — e.g., polyploidy in plants. **Adaptive radiation**: rapid diversification — e.g., Darwin's finches. **Reproductive isolation**: prevents gene flow — prezygotic (behavioural, mechanical) and postzygotic (hybrid inviability, sterility).",
           },
         ],
@@ -97,6 +157,24 @@ export const lesson35: Lesson = {
         ],
         workedExample: {
           problem: "How does antibiotic resistance demonstrate evolution?",
+          figure: processFigure(
+            [
+              { title: "Mutation", subtitle: "Random resistance gene appears" },
+              {
+                title: "Variation",
+                subtitle: "Population is genetically diverse",
+              },
+              {
+                title: "Selection",
+                subtitle: "Antibiotic kills susceptible cells",
+              },
+              {
+                title: "Adaptation",
+                subtitle: "Resistant population increases",
+              },
+            ],
+            { caption: "Natural selection producing antibiotic resistance" },
+          ),
           solution:
             "Bacteria with resistance genes survive antibiotics — resistant population increases.",
         },
@@ -626,6 +704,15 @@ export const lesson35: Lesson = {
         },
         {
           id: "cipub-u3-evo-q17",
+          figure: acctTable(
+            ["Type of selection", "Favoured phenotype", "Outcome"],
+            [
+              ["Directional", "One extreme", "Mean shifts toward extreme"],
+              ["Stabilising", "Intermediate", "Variation reduced"],
+              ["Disruptive", "Both extremes", "Population may split"],
+            ],
+            { caption: "Types of natural selection" },
+          ),
           difficulty: "core",
           totalMarks: 1,
           stem: "Directional selection favours:",
@@ -1087,6 +1174,67 @@ export const lesson35: Lesson = {
             finalAnswer: "Allele movement between populations.",
           },
         },
+        {
+          id: "cipub-u3-evo-q31",
+          figure: acctTable(
+            ["Stage", "Description"],
+            [
+              [
+                "1. Variation",
+                "Mutation and recombination create genetic diversity",
+              ],
+              [
+                "2. Selection",
+                "Environment favours individuals with advantageous traits",
+              ],
+              ["3. Inheritance", "Advantageous alleles passed to offspring"],
+              ["4. Adaptation", "Allele frequencies shift over generations"],
+            ],
+            { caption: "The mechanism of natural selection" },
+          ),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table outlines the stages of natural selection. (a) Explain why variation is a prerequisite for natural selection to occur. (b) Distinguish between natural selection and evolution. (c) A population of bacteria is treated with an antibiotic; after several generations most bacteria are resistant. Identify which stage of natural selection is demonstrated at each step and explain the outcome.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Natural selection",
+                statement:
+                  "Differential survival and reproduction of individuals with advantageous traits.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Without genetic variation there is nothing for selection to act upon — all individuals would be identical and allele frequencies could not change.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Natural selection is the mechanism (differential survival/reproduction); evolution is the outcome — change in allele frequencies in a population over time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Mutation/variation produced rare resistant bacteria; the antibiotic acted as the selective pressure killing susceptible cells; resistant survivors reproduced, so the resistant allele frequency increased — adaptation.",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Selection needs variation to act on; (b) selection = mechanism, evolution = outcome; (c) variation → antibiotic selection → resistant population.",
+            commonErrors: [
+              "Saying bacteria 'developed' resistance — resistance arose by mutation, then was selected.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1098,14 +1246,71 @@ export const lesson35: Lesson = {
         sections: [
           {
             heading: "Population ecology",
+            figure: graphFigure({
+              x: [0, 20],
+              y: [0, 100],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 5],
+                    [4, 15],
+                    [8, 35],
+                    [12, 65],
+                    [16, 85],
+                    [20, 95],
+                  ],
+                  color: "#1d4ed8",
+                  label: "Logistic (S-curve) — carrying capacity K",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 5],
+                    [4, 25],
+                    [8, 60],
+                    [12, 100],
+                    [16, 160],
+                    [20, 250],
+                  ],
+                  color: "#dc2626",
+                  label: "Exponential (J-curve) — unlimited growth",
+                },
+              ],
+              caption: "Population growth curves",
+            }),
             body: "**Population growth**: exponential (J-curve) vs logistic (S-curve). **Carrying capacity (K)**: maximum population environment supports — limited by resources. **Density-dependent factors**: disease, competition, predation. **Density-independent**: climate, disasters. **Population structure**: age pyramids, sex ratios.",
           },
           {
             heading: "Community ecology",
+            figure: acctTable(
+              ["Relationship", "Effect on each organism", "Example"],
+              [
+                ["Competition", "Both harmed", "Lions vs hyenas"],
+                ["Predation", "Predator +, prey −", "Lion and zebra"],
+                ["Mutualism", "Both benefit", "Bees and flowers"],
+                ["Commensalism", "+ / 0", "Epiphytes on trees"],
+                ["Parasitism", "+ / −", "Tapeworm in gut"],
+              ],
+              { caption: "Types of ecological relationship" },
+            ),
             body: "**Ecological relationships**: competition (same resource), predation (one eats another), mutualism (both benefit), commensalism (one benefits, other unaffected), parasitism (one benefits, other harmed). **Succession**: primary (bare rock) vs secondary (after disturbance). **Biodiversity**: species richness + evenness.",
           },
           {
             heading: "Ecosystems and conservation",
+            figure: processFigure(
+              [
+                { title: "Producers", subtitle: "Photosynthesis fixes energy" },
+                {
+                  title: "Consumers",
+                  subtitle: "Energy transferred up trophic levels",
+                },
+                { title: "Decomposers", subtitle: "Recycle nutrients to soil" },
+              ],
+              { caption: "Energy flow through an ecosystem" },
+            ),
             body: "**Energy flow**: producers → consumers → decomposers. **Food chains/webs**: trophic levels. **Biogeochemical cycles**: carbon, nitrogen, water. **Conservation**: protected areas, sustainable use, captive breeding. **Threats**: habitat loss, pollution, climate change, invasive species.",
           },
         ],
@@ -1130,6 +1335,7 @@ export const lesson35: Lesson = {
         workedExample: {
           problem:
             "What's the difference between primary and secondary succession?",
+          figure: successionFigure("Primary vs secondary succession"),
           solution:
             "Primary: starts on bare rock/no soil. Secondary: starts after disturbance with existing soil.",
         },
@@ -1137,6 +1343,28 @@ export const lesson35: Lesson = {
       questions: [
         {
           id: "cipub-u3-eco-q1",
+          figure: graphFigure({
+            x: [0, 20],
+            y: [0, 100],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 5],
+                  [4, 25],
+                  [8, 60],
+                  [12, 100],
+                  [16, 160],
+                  [20, 250],
+                ],
+                color: "#dc2626",
+                label: "Exponential (J-curve)",
+              },
+            ],
+            caption: "Exponential population growth",
+          }),
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Exponential population growth shows:",
@@ -1166,6 +1394,28 @@ export const lesson35: Lesson = {
         },
         {
           id: "cipub-u3-eco-q2",
+          figure: graphFigure({
+            x: [0, 20],
+            y: [0, 100],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 5],
+                  [4, 15],
+                  [8, 35],
+                  [12, 65],
+                  [16, 85],
+                  [20, 95],
+                ],
+                color: "#1d4ed8",
+                label: "Logistic (S-curve) — plateaus at K",
+              },
+            ],
+            caption: "Logistic population growth",
+          }),
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Logistic population growth shows:",
@@ -1960,6 +2210,15 @@ export const lesson35: Lesson = {
         },
         {
           id: "cipub-u3-eco-q27",
+          figure: processFigure(
+            [
+              { title: "Grass", subtitle: "Producer — trophic level 1" },
+              { title: "Grasshopper", subtitle: "Primary consumer — level 2" },
+              { title: "Frog", subtitle: "Secondary consumer — level 3" },
+              { title: "Snake", subtitle: "Tertiary consumer — level 4" },
+            ],
+            { caption: "A simple food chain" },
+          ),
           difficulty: "foundation",
           totalMarks: 1,
           stem: "A food chain shows:",
@@ -2084,6 +2343,86 @@ export const lesson35: Lesson = {
               },
             ],
             finalAnswer: "Element cycling — carbon, nitrogen.",
+          },
+        },
+        {
+          id: "cipub-u3-eco-q31",
+          figure: graphFigure({
+            x: [0, 20],
+            y: [0, 100],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 5],
+                  [4, 15],
+                  [8, 35],
+                  [12, 65],
+                  [16, 85],
+                  [20, 95],
+                ],
+                color: "#1d4ed8",
+                label: "Logistic growth approaching K",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 5],
+                  [4, 25],
+                  [8, 60],
+                  [12, 100],
+                  [16, 160],
+                  [20, 250],
+                ],
+                color: "#dc2626",
+                label: "Exponential growth (unchecked)",
+              },
+            ],
+            caption: "Why logistic growth is limited by carrying capacity",
+          }),
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows exponential and logistic population growth. (a) Describe the shape of each curve. (b) Explain what carrying capacity (K) represents and why logistic growth levels off. (c) State two density-dependent and two density-independent factors that can limit population growth.",
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Carrying capacity",
+                statement:
+                  "Maximum population size an environment can sustain given available resources.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Exponential is a J-curve rising continuously; logistic is an S-curve that slows and plateaus near K.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "K is the maximum population supported by resources; as population approaches K, density-dependent factors (competition, disease) increase and limit further growth.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Density-dependent: competition, predation, disease. Density-independent: climate events, natural disasters.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) J vs S curve; (b) K = resource-limited maximum; (c) competition/predation/disease vs climate/disasters.",
+            commonErrors: [
+              "Confusing density-dependent (population-density linked) with density-independent (affect all densities equally) factors.",
+            ],
           },
         },
       ],

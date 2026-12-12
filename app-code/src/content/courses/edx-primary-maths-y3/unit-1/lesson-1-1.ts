@@ -37,6 +37,20 @@ export const lesson11: Lesson = {
           {
             heading: "Three-digit numbers",
             body: "Every three-digit number has hundreds, tens and ones. In 437: 4 hundreds = 400, 3 tens = 30, 7 ones = 7. So 437 = 400 + 30 + 7. The hundreds digit is the most important — it decides which number is bigger.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Place value of 437",
+                  columns: ["Digit", "Place", "Value"],
+                  rows: [
+                    ["4", "Hundreds", "400"],
+                    ["3", "Tens", "30"],
+                    ["7", "Ones", "7"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Partitioning",
@@ -45,6 +59,40 @@ export const lesson11: Lesson = {
           {
             heading: "Comparing and ordering",
             body: "Compare hundreds first: 437 < 512 because 4 hundreds < 5 hundreds. If hundreds equal, compare tens: 465 < 472. If both equal, compare ones. To order a set, compare pair by pair and arrange smallest to largest.",
+            figure: {
+              kind: "geometry",
+              view: { x: [390, 510], y: [-2, 3] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [400, 0],
+                    [500, 0],
+                  ],
+                },
+                { t: "label", at: [400, 0], text: "400", offset: [0, -0.8] },
+                { t: "label", at: [500, 0], text: "500", offset: [0, -0.8] },
+                {
+                  t: "point",
+                  at: [437, 0],
+                  label: "437",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [465, 0],
+                  label: "465",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [472, 0],
+                  label: "472",
+                  labelOffset: [0, -0.9],
+                },
+              ],
+              caption: "On a number line, numbers further right are greater.",
+            },
           },
         ],
         keyFormulas: [
@@ -61,6 +109,18 @@ export const lesson11: Lesson = {
           problem: "Partition 706 and compare it with 670.",
           solution:
             "706 = 700 + 0 + 6 (7 hundreds, 0 tens, 6 ones). Compare with 670: hundreds are equal (7), tens 0 < 7, so 670 is greater than 706.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number", "Hundreds", "Tens", "Ones"],
+                rows: [
+                  ["706", "7", "0", "6"],
+                  ["670", "6", "7", "0"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -269,6 +329,50 @@ export const lesson11: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm3-u1-pv-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the value of each digit in a three-digit number. What is the number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Digit", "Place", "Value"],
+                rows: [
+                  ["5", "Hundreds", "500"],
+                  ["2", "Tens", "20"],
+                  ["9", "Ones", "9"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number", answer: 529, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Place value",
+                statement: "500 + 20 + 9 = 529.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the place values: 500 + 20 + 9 = 529.",
+                working: "529",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "529",
+            commonErrors: [
+              "Writing 592 — putting the digits in the wrong places.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -285,6 +389,35 @@ export const lesson11: Lesson = {
           {
             heading: "Numbers near 1000",
             body: "999 + 1 = 1000. 998 + 5 = 1003. Numbers just over 1000 are written with four digits: 1001, 1010, 1100. The thousands digit is the new place value.",
+            figure: {
+              kind: "geometry",
+              view: { x: [985, 1015], y: [-2, 3] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [990, 0],
+                    [1010, 0],
+                  ],
+                },
+                { t: "label", at: [990, 0], text: "990", offset: [0, -0.8] },
+                { t: "label", at: [1000, 0], text: "1000", offset: [0, -0.8] },
+                { t: "label", at: [1010, 0], text: "1010", offset: [0, -0.8] },
+                {
+                  t: "point",
+                  at: [999, 0],
+                  label: "999",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [1005, 0],
+                  label: "1005",
+                  labelOffset: [0, -0.9],
+                },
+              ],
+              caption: "999 + 1 = 1000 — four-digit numbers start here.",
+            },
           },
           {
             heading: "Partitioning near 1000",
@@ -301,6 +434,58 @@ export const lesson11: Lesson = {
         workedExample: {
           problem: "What is 995 + 10?",
           solution: "995 + 5 = 1000, then 1000 + 5 = 1005.",
+          figure: {
+            kind: "geometry",
+            view: { x: [985, 1015], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [990, 0],
+                  [1010, 0],
+                ],
+              },
+              { t: "label", at: [990, 0], text: "990", offset: [0, -0.8] },
+              { t: "label", at: [1000, 0], text: "1000", offset: [0, -0.8] },
+              { t: "label", at: [1010, 0], text: "1010", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [995, 0],
+                label: "995",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [1000, 0],
+                label: "1000",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [1005, 0],
+                label: "1005",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [995, 0.5],
+                  [997.5, 1.4],
+                  [1000, 0.5],
+                ],
+                label: "+5",
+              },
+              {
+                t: "curve",
+                points: [
+                  [1000, 0.5],
+                  [1002.5, 1.4],
+                  [1005, 0.5],
+                ],
+                label: "+5",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -511,6 +696,80 @@ export const lesson11: Lesson = {
             ],
             finalAnswer: "3,500; 39,500; no, 2,500 short",
             commonErrors: ["Misaligning digits in subtraction."],
+          },
+        },
+        {
+          id: "edpm3-u1-pm-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows two jumps, +4 then +9, starting at 997. What number does the second jump land on?",
+          figure: {
+            kind: "geometry",
+            view: { x: [985, 1015], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [990, 0],
+                  [1010, 0],
+                ],
+              },
+              { t: "label", at: [990, 0], text: "990", offset: [0, -0.8] },
+              { t: "label", at: [1000, 0], text: "1000", offset: [0, -0.8] },
+              { t: "label", at: [1010, 0], text: "1010", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [997, 0],
+                label: "997",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [1001, 0],
+                label: "1001",
+                labelOffset: [0, -0.9],
+              },
+              { t: "point", at: [1010, 0], label: "?", labelOffset: [0, -0.9] },
+              {
+                t: "curve",
+                points: [
+                  [997, 0.5],
+                  [999, 1.4],
+                  [1001, 0.5],
+                ],
+                label: "+4",
+              },
+              {
+                t: "curve",
+                points: [
+                  [1001, 0.5],
+                  [1005.5, 1.4],
+                  [1010, 0.5],
+                ],
+                label: "+9",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Final number", answer: 1010, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Counting on",
+                statement: "997 + 4 = 1001, then 1001 + 9 = 1010.",
+              },
+            ],
+            steps: [
+              { reasoning: "997 + 4 = 1001.", marks: 1, markCode: "M" },
+              { reasoning: "1001 + 9 = 1010.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "1010",
+            commonErrors: [
+              "Reading the first landing point 1001 as the answer instead of following the second jump.",
+            ],
           },
         },
       ],

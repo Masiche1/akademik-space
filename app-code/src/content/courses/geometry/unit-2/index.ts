@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "geo-u2",
   code: "2",
   title: "Right Triangles and Trigonometry",
-  description: "Develop fluency with right-triangle side relationships, exact special-triangle ratios, and trigonometric models for solving lengths and angles in mathematical and real-world contexts.",
+  description:
+    "Develop fluency with right-triangle side relationships, exact special-triangle ratios, and trigonometric models for solving lengths and angles in mathematical and real-world contexts.",
   lessons: [lesson21, lesson22, lesson23],
 };

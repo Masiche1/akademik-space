@@ -74,6 +74,22 @@ export const lesson62: Lesson = {
           problem: "Solve $5x - 2 = 3x + 8$.",
           solution:
             "Subtract $3x$: $2x - 2 = 8$; add $2$: $2x = 10$; divide by $2$: $x = 5$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Isolate $x$ step by step",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Original", "$5x - 2 = 3x + 8$"],
+                  ["Subtract $3x$", "$2x - 2 = 8$"],
+                  ["Add $2$", "$2x = 10$"],
+                  ["Divide by $2$", "$x = 5$"],
+                ],
+              },
+            ],
+            caption: "Collect variable terms on one side, then isolate $x$.",
+          },
         },
       },
       questions: [
@@ -242,6 +258,115 @@ export const lesson62: Lesson = {
             ],
             finalAnswer: "(a) $x = 4$ (b) $x = -5$ (c) $x = 8$ (d) No solution",
             commonErrors: ["In (d), not recognizing inconsistent equation."],
+          },
+        },
+        {
+          id: "m8-u6-linear-equations-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows equations and their solutions. Using the same method, solve $4x - 5 = 15$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Equation → solution",
+                columns: ["Equation", "Solution"],
+                rows: [
+                  ["$2x + 3 = 11$", "$x = 4$"],
+                  ["$x - 7 = 2$", "$x = 9$"],
+                  ["$3x = 12$", "$x = 4$"],
+                  ["$\\frac{x}{2} = 6$", "$x = 12$"],
+                ],
+              },
+            ],
+            caption: "Undo addition/subtraction first, then multiplication/division.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Solving",
+                statement: "Isolate the variable with inverse operations.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$4x = 20$ → $x = 5$.",
+                working: "x = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the solution.",
+                working: "5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 5$",
+            commonErrors: [
+              "Dividing first: $x - \\frac{5}{4} = \\frac{15}{4}$.",
+              "Adding $5$ instead of subtracting it.",
+            ],
+          },
+        },
+        {
+          id: "m8-u6-linear-equations-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table lists four equations. Which one has NO solution?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Equations to check",
+                columns: ["Label", "Equation"],
+                rows: [
+                  ["(a)", "$4x + 3 = 4x - 1$"],
+                  ["(b)", "$2x + 5 = x + 3$"],
+                  ["(c)", "$3x = 12$"],
+                  ["(d)", "$\\frac{x}{2} = 6$"],
+                ],
+              },
+            ],
+            caption: "If the variables cancel and the constants differ, there is no solution.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Equation (a)" },
+              { id: "b", text: "Equation (b)" },
+              { id: "c", text: "Equation (c)" },
+              { id: "d", text: "Equation (d)" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Solving",
+                statement: "Recognize inconsistent equations.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "In (a), subtracting $4x$ gives $3 = -1$, a false statement — no solution. The others each have a solution.",
+                working: "3 = -1",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $4x + 3 = 4x - 1$",
+            commonErrors: [
+              "Trying to 'solve' (a) by dividing by $x$.",
+              "Thinking every linear equation has exactly one solution.",
+            ],
           },
         },
       ],

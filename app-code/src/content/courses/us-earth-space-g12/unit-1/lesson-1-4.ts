@@ -10,7 +10,10 @@ export const lesson14: Lesson = {
     { term: "Geologic time", definition: "Earth's 4.5 billion year history." },
     { term: "Fossil record", definition: "Evidence of past life." },
     { term: "Plate tectonics", definition: "Earth's surface movement." },
-    { term: "Mineral resource", definition: "Nonliving material useful to humans." },
+    {
+      term: "Mineral resource",
+      definition: "Nonliving material useful to humans.",
+    },
     { term: "Energy resource", definition: "Fuel source." },
   ],
   concepts: [
@@ -36,7 +39,8 @@ export const lesson14: Lesson = {
         ],
         workedExample: {
           problem: "What evidence shows Earth is billions of years old?",
-          solution: "Radioisotope dating of rocks and fossils shows ages up to ~4.5 billion years; the fossil record shows life evolving over deep time.",
+          solution:
+            "Radioisotope dating of rocks and fossils shows ages up to ~4.5 billion years; the fossil record shows life evolving over deep time.",
         },
       },
       questions: [
@@ -46,47 +50,45 @@ export const lesson14: Lesson = {
           totalMarks: 1,
           stem: "Earth is approximately how old?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "10,000 years"
-                    },
-                    {
-                              "id": "b",
-                              "text": "4.5 billion years"
-                    },
-                    {
-                              "id": "c",
-                              "text": "1 million years"
-                    },
-                    {
-                              "id": "d",
-                              "text": "100,000 years"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "10,000 years",
+              },
+              {
+                id: "b",
+                text: "4.5 billion years",
+              },
+              {
+                id: "c",
+                text: "1 million years",
+              },
+              {
+                id: "d",
+                text: "100,000 years",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Age",
-                              "statement": "~4.5 billion years."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Earth formed about 4.5 billion years ago.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** 4.5 billion years",
-          "commonErrors": [
-                    "Underestimating geologic time."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Age",
+                statement: "~4.5 billion years.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Earth formed about 4.5 billion years ago.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** 4.5 billion years",
+            commonErrors: ["Underestimating geologic time."],
+          },
         },
         {
           id: "ess12-u1-earth-history-q2",
@@ -94,47 +96,46 @@ export const lesson14: Lesson = {
           totalMarks: 1,
           stem: "Plate tectonics explains ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "weather"
-                    },
-                    {
-                              "id": "b",
-                              "text": "continental movement and earthquakes"
-                    },
-                    {
-                              "id": "c",
-                              "text": "ocean currents only"
-                    },
-                    {
-                              "id": "d",
-                              "text": "clouds"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "weather",
+              },
+              {
+                id: "b",
+                text: "continental movement and earthquakes",
+              },
+              {
+                id: "c",
+                text: "ocean currents only",
+              },
+              {
+                id: "d",
+                text: "clouds",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Plate tectonics",
-                              "statement": "Earth's surface plates move."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Plate tectonics explains continental drift, earthquakes, volcanoes and mountain building.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** continental movement and earthquakes",
-          "commonErrors": [
-                    "Confusing with weather systems."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Plate tectonics",
+                statement: "Earth's surface plates move.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Plate tectonics explains continental drift, earthquakes, volcanoes and mountain building.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** continental movement and earthquakes",
+            commonErrors: ["Confusing with weather systems."],
+          },
         },
         {
           id: "ess12-u1-earth-history-q3",
@@ -142,34 +143,32 @@ export const lesson14: Lesson = {
           totalMarks: 1,
           stem: "Earth's age is about 4.5 billion years. How many billion?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Billion",
-                              "answer": 4.5
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Billion",
+                answer: 4.5,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Age",
-                              "statement": "4.5 billion years."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "4.5 billion.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$4.5$",
-          "commonErrors": [
-                    "Saying 4 or 5."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Age",
+                statement: "4.5 billion years.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4.5 billion.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$4.5$",
+            commonErrors: ["Saying 4 or 5."],
+          },
         },
         {
           id: "ess12-u1-earth-history-q4",
@@ -177,38 +176,38 @@ export const lesson14: Lesson = {
           totalMarks: 2,
           stem: "Explain how the fossil record provides evidence for both evolution and Earth's long history.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Fossil record",
-                              "statement": "Documents past life."
-                    },
-                    {
-                              "kind": "technique",
-                              "name": "Evidence",
-                              "statement": "Layers = time sequence."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Fossils appear in sedimentary layers — deeper layers are older. The sequence shows simpler organisms below, more complex above, documenting evolution over billions of years. Radioisotope dating confirms the timescale.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Explains both evolution and deep time evidence.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Layered fossils = time sequence + evolutionary change.**",
-          "commonErrors": [
-                    "Mentioning only extinction."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Fossil record",
+                statement: "Documents past life.",
+              },
+              {
+                kind: "technique",
+                name: "Evidence",
+                statement: "Layers = time sequence.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Fossils appear in sedimentary layers — deeper layers are older. The sequence shows simpler organisms below, more complex above, documenting evolution over billions of years. Radioisotope dating confirms the timescale.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Explains both evolution and deep time evidence.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**Layered fossils = time sequence + evolutionary change.**",
+            commonErrors: ["Mentioning only extinction."],
+          },
         },
       ],
     },

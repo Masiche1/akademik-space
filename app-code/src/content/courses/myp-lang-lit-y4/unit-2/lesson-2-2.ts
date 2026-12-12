@@ -11,11 +11,29 @@ export const lesson22: Lesson = {
     "Criterion D: Using language",
   ],
   vocabulary: [
-    { term: "Persuasive technique", definition: "A language choice designed to influence the reader — emotive language, rhetorical questions, repetition." },
-    { term: "Modal verb", definition: "Verbs expressing possibility, necessity or obligation — can, must, should, might, will." },
-    { term: "Emotive language", definition: "Words chosen to trigger emotion — 'devastating', 'beautiful', 'cruel'." },
-    { term: "Rhetorical question", definition: "A question asked for effect, not expecting an answer." },
-    { term: "Direct address", definition: "Speaking directly to the reader — 'you', 'we', 'our'." },
+    {
+      term: "Persuasive technique",
+      definition:
+        "A language choice designed to influence the reader — emotive language, rhetorical questions, repetition.",
+    },
+    {
+      term: "Modal verb",
+      definition:
+        "Verbs expressing possibility, necessity or obligation — can, must, should, might, will.",
+    },
+    {
+      term: "Emotive language",
+      definition:
+        "Words chosen to trigger emotion — 'devastating', 'beautiful', 'cruel'.",
+    },
+    {
+      term: "Rhetorical question",
+      definition: "A question asked for effect, not expecting an answer.",
+    },
+    {
+      term: "Direct address",
+      definition: "Speaking directly to the reader — 'you', 'we', 'our'.",
+    },
   ],
   concepts: [
     {
@@ -38,11 +56,16 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Persuasion analysis", statement: "Technique + Audience + Effect = persuasive impact." },
+          {
+            name: "Persuasion analysis",
+            statement: "Technique + Audience + Effect = persuasive impact.",
+          },
         ],
         workedExample: {
-          problem: "'Don't let our children suffer. Act now!' — identify two techniques.",
-          solution: "Emotive language ('suffer') creates guilt/fear; imperative 'Act now!' is direct command creating urgency.",
+          problem:
+            "'Don't let our children suffer. Act now!' — identify two techniques.",
+          solution:
+            "Emotive language ('suffer') creates guilt/fear; imperative 'Act now!' is direct command creating urgency.",
         },
       },
       questions: [
@@ -55,15 +78,32 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A question in a quiz" },
-              { id: "b", text: "A question asked for effect, not expecting an answer" },
+              {
+                id: "b",
+                text: "A question asked for effect, not expecting an answer",
+              },
               { id: "c", text: "A question expecting a factual answer" },
               { id: "d", text: "A question with a mark scheme" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Rhetorical question", statement: "A question asked for effect, not expecting an answer." }],
-            steps: [{ reasoning: "Criterion A (Analysing): rhetorical question = for effect — (b).", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Rhetorical question",
+                statement:
+                  "A question asked for effect, not expecting an answer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): rhetorical question = for effect — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "**(b)** A question asked for effect",
           },
         },
@@ -79,12 +119,32 @@ export const lesson22: Lesson = {
           stem: "Identify two persuasive techniques in this advertisement and explain their effect.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Persuasive techniques", statement: "Emotive language, rhetorical questions, urgency create persuasion." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): rhetorical question 'Tired of slow internet?' — engages reader's problem directly.", evidence: "Tired of slow internet?", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): emotive language 'change your life' + urgency 'act now' — creates desire and pressure.", evidence: "change your life", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Persuasive techniques",
+                statement:
+                  "Emotive language, rhetorical questions, urgency create persuasion.",
+              },
             ],
-            finalAnswer: "Rhetorical question engages problem; 'change your life' + 'act now' create desire and urgency.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): rhetorical question 'Tired of slow internet?' — engages reader's problem directly.",
+                evidence: "Tired of slow internet?",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): emotive language 'change your life' + urgency 'act now' — creates desire and pressure.",
+                evidence: "change your life",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Rhetorical question engages problem; 'change your life' + 'act now' create desire and urgency.",
           },
         },
         {
@@ -99,13 +159,37 @@ export const lesson22: Lesson = {
           stem: "Analyse the persuasive techniques used here — identify at least two and explain their combined effect.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Repetition and rule of three", statement: "Repetition creates rhythm/emphasis; rule of three is memorable." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): repetition — 'We must act/change/fight' creates urgency and rhythm.", evidence: "We must act. We must change. We must fight", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): rule of three — 'government of the people, by the people, for the people' is memorable and echoes Lincoln.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): combined effect — builds momentum and emotional conviction, making the argument feel inevitable.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Repetition and rule of three",
+                statement:
+                  "Repetition creates rhythm/emphasis; rule of three is memorable.",
+              },
             ],
-            finalAnswer: "Repetition creates urgency; rule of three is memorable; combined effect builds momentum and conviction.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): repetition — 'We must act/change/fight' creates urgency and rhythm.",
+                evidence: "We must act. We must change. We must fight",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): rule of three — 'government of the people, by the people, for the people' is memorable and echoes Lincoln.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): combined effect — builds momentum and emotional conviction, making the argument feel inevitable.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Repetition creates urgency; rule of three is memorable; combined effect builds momentum and conviction.",
           },
         },
         {
@@ -114,21 +198,72 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the persuasive technique in: 'Every minute you delay, another child goes hungry.'", marks: 1 },
-            { label: "b", prompt: "Explain its effect on the reader.", marks: 2 },
-            { label: "c", prompt: "Suggest a different technique that could replace it and explain why.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the persuasive technique in: 'Every minute you delay, another child goes hungry.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain its effect on the reader.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Suggest a different technique that could replace it and explain why.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Emotive + urgency", statement: "Time pressure + emotional imagery creates urgency." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): emotive language + urgency — 'another child goes hungry' creates guilt/time pressure.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): makes reader feel responsible and time-pressured — delays feel costly.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'every minute' + 'another' creates escalating urgency.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): alternative — e.g. statistical evidence or direct appeal; explains why it might be more convincing.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion A (Analysing): justifies choice — different technique appeals to logic vs emotion.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Emotive + urgency",
+                statement: "Time pressure + emotional imagery creates urgency.",
+              },
             ],
-            finalAnswer: "(a) Emotive language + urgency. (b) Creates guilt/time pressure. (c) e.g. statistics — appeals to logic rather than emotion.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): emotive language + urgency — 'another child goes hungry' creates guilt/time pressure.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): makes reader feel responsible and time-pressured — delays feel costly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'every minute' + 'another' creates escalating urgency.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): alternative — e.g. statistical evidence or direct appeal; explains why it might be more convincing.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): justifies choice — different technique appeals to logic vs emotion.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Emotive language + urgency. (b) Creates guilt/time pressure. (c) e.g. statistics — appeals to logic rather than emotion.",
           },
         },
         {
@@ -140,16 +275,30 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Words from foreign languages" },
-              { id: "b", text: "Words that trigger emotion — 'heartbreaking', 'beautiful'" },
+              {
+                id: "b",
+                text: "Words that trigger emotion — 'heartbreaking', 'beautiful'",
+              },
               { id: "c", text: "Words that are difficult to spell" },
               { id: "d", text: "Long words" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Emotive language", statement: "Words chosen to trigger emotion." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Emotive language",
+                statement: "Words chosen to trigger emotion.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): emotive = emotional words — (a).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): emotive = emotional words — (a).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Words that trigger emotion",
           },
@@ -166,12 +315,31 @@ export const lesson22: Lesson = {
           stem: "Identify two persuasive techniques and explain their effect.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Persuasive techniques", statement: "Emotive language, social proof, free trial create persuasion." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): 'Tired of boring meals?' — rhetorical question engages reader's problem.", evidence: "Tired of boring meals?", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): '50,000 happy customers' — social proof; 'try it free' — reduces risk/urgency.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Persuasive techniques",
+                statement:
+                  "Emotive language, social proof, free trial create persuasion.",
+              },
             ],
-            finalAnswer: "Rhetorical question + social proof ('50,000 customers') + free trial — engages problem and reduces risk.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Tired of boring meals?' — rhetorical question engages reader's problem.",
+                evidence: "Tired of boring meals?",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): '50,000 happy customers' — social proof; 'try it free' — reduces risk/urgency.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Rhetorical question + social proof ('50,000 customers') + free trial — engages problem and reduces risk.",
           },
         },
         {
@@ -182,7 +350,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Using three parallel items for rhythm and memorability" },
+              {
+                id: "a",
+                text: "Using three parallel items for rhythm and memorability",
+              },
               { id: "b", text: "Repeating one word three times" },
               { id: "c", text: "Writing three paragraphs" },
               { id: "d", text: "Using three long words" },
@@ -190,12 +361,30 @@ export const lesson22: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Rule of three", statement: "Using three parallel items — memorable and rhythmic." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): three parallel items — (b).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): creates rhythm and memorability — easier to recall than two or four.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "definition",
+                name: "Rule of three",
+                statement:
+                  "Using three parallel items — memorable and rhythmic.",
+              },
             ],
-            finalAnswer: "**(a)** Using three parallel items for rhythm and memorability",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): three parallel items — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): creates rhythm and memorability — easier to recall than two or four.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(a)** Using three parallel items for rhythm and memorability",
           },
         },
         {
@@ -210,13 +399,36 @@ export const lesson22: Lesson = {
           stem: "Identify and analyse the persuasive techniques used here.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Persuasive techniques", statement: "Repetition, rule of three, direct address create urgency and conviction." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): repetition — 'We did not come here to... We came to...' creates rhythm and emphasis.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): rule of three — 'play, fight, win' — memorable parallel structure.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'Our children deserve better' — emotive language + direct address; 'will not rest' — strong commitment.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Persuasive techniques",
+                statement:
+                  "Repetition, rule of three, direct address create urgency and conviction.",
+              },
             ],
-            finalAnswer: "Repetition + rule of three + emotive language — builds urgency and conviction.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): repetition — 'We did not come here to... We came to...' creates rhythm and emphasis.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): rule of three — 'play, fight, win' — memorable parallel structure.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Our children deserve better' — emotive language + direct address; 'will not rest' — strong commitment.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Repetition + rule of three + emotive language — builds urgency and conviction.",
           },
         },
         {
@@ -235,10 +447,26 @@ export const lesson22: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Rhetorical question", statement: "Question for effect, not expecting answer." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Rhetorical question",
+                statement: "Question for effect, not expecting answer.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): (b) is rhetorical — used for emotional effect, not information.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): others are genuine information-seeking questions.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): (b) is rhetorical — used for emotional effect, not information.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): others are genuine information-seeking questions.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** 'Do we really want our children to suffer?'",
           },
@@ -255,14 +483,43 @@ export const lesson22: Lesson = {
           stem: "Analyse the persuasive techniques and their combined effect on the reader.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Emotive persuasion", statement: "Emotive imagery + direct address + urgency create powerful persuasion." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): emotive language — 'hungry', 'crying', 'can't afford milk' — triggers guilt and empathy.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): repetition — 'Imagine...' twice — makes reader visualise the scenario.", evidence: "Imagine your child coming home hungry", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): direct address 'you' + urgency 'act today' — personal responsibility and time pressure.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): combined effect — reader feels guilt, empathy and urgency — strong emotional persuasion.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Emotive persuasion",
+                statement:
+                  "Emotive imagery + direct address + urgency create powerful persuasion.",
+              },
             ],
-            finalAnswer: "Emotive imagery + repetition + direct address + urgency — creates guilt, empathy and pressure to act.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): emotive language — 'hungry', 'crying', 'can't afford milk' — triggers guilt and empathy.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): repetition — 'Imagine...' twice — makes reader visualise the scenario.",
+                evidence: "Imagine your child coming home hungry",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): direct address 'you' + urgency 'act today' — personal responsibility and time pressure.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): combined effect — reader feels guilt, empathy and urgency — strong emotional persuasion.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Emotive imagery + repetition + direct address + urgency — creates guilt, empathy and pressure to act.",
           },
         },
         {
@@ -276,21 +533,72 @@ export const lesson22: Lesson = {
             text: "'Stop plastic pollution. Every bottle you throw away takes 450 years to decompose. Our oceans are drowning in plastic — and your choices matter. Switch to reusable bottles today.'",
           },
           parts: [
-            { label: "a", prompt: "Identify three persuasive techniques used.", marks: 2 },
-            { label: "b", prompt: "Explain the effect of each technique.", marks: 2 },
-            { label: "c", prompt: "Is this more effective at persuading or informing? Justify.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Identify three persuasive techniques used.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the effect of each technique.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Is this more effective at persuading or informing? Justify.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Persuasive techniques", statement: "Statistics, emotive language, direct address, call to action." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): techniques — statistics ('450 years'), emotive language ('drowning'), direct address ('your choices'), call to action ('Switch today').", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): at least three correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): statistics create urgency ('450 years'); 'drowning' creates emotional impact; 'your choices' personalises responsibility.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): call to action gives clear next step — 'Switch to reusable bottles today'.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): more persuasive — emotional appeal + urgency + call to action outweigh informational aspect.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Persuasive techniques",
+                statement:
+                  "Statistics, emotive language, direct address, call to action.",
+              },
             ],
-            finalAnswer: "(a) Statistics, emotive language, direct address, call to action. (b) Urgency, emotion, personal responsibility, clear action. (c) Persuasive — emotional appeal dominates.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): techniques — statistics ('450 years'), emotive language ('drowning'), direct address ('your choices'), call to action ('Switch today').",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): at least three correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): statistics create urgency ('450 years'); 'drowning' creates emotional impact; 'your choices' personalises responsibility.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): call to action gives clear next step — 'Switch to reusable bottles today'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): more persuasive — emotional appeal + urgency + call to action outweigh informational aspect.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Statistics, emotive language, direct address, call to action. (b) Urgency, emotion, personal responsibility, clear action. (c) Persuasive — emotional appeal dominates.",
           },
         },
         {
@@ -304,16 +612,32 @@ export const lesson22: Lesson = {
               { id: "a", text: "Writing in the third person" },
               { id: "b", text: "Writing long sentences" },
               { id: "c", text: "Using formal titles" },
-              { id: "d", text: "Speaking directly to the reader — 'you', 'we', 'our'" },
+              {
+                id: "d",
+                text: "Speaking directly to the reader — 'you', 'we', 'our'",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Direct address", statement: "Speaking directly to the reader using 'you', 'we', 'our'." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): direct address = 'you'/'we' — (b).", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "definition",
+                name: "Direct address",
+                statement:
+                  "Speaking directly to the reader using 'you', 'we', 'our'.",
+              },
             ],
-            finalAnswer: "**(d)** Speaking directly to the reader — 'you', 'we', 'our'",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): direct address = 'you'/'we' — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Speaking directly to the reader — 'you', 'we', 'our'",
           },
         },
         {
@@ -328,12 +652,30 @@ export const lesson22: Lesson = {
           stem: "Is this text persuasive? Identify any persuasive techniques and explain.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Informative vs persuasive", statement: "Warnings inform rather than persuade — but may use urgency." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): primarily informative — states facts (nuts, allergies, label).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'Warning', 'carefully' add urgency but no persuasion to buy/act — it's a safety notice.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Informative vs persuasive",
+                statement:
+                  "Warnings inform rather than persuade — but may use urgency.",
+              },
             ],
-            finalAnswer: "Mostly informative — 'Warning' adds urgency but no persuasive intent; it's a safety notice.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): primarily informative — states facts (nuts, allergies, label).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Warning', 'carefully' add urgency but no persuasion to buy/act — it's a safety notice.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Mostly informative — 'Warning' adds urgency but no persuasive intent; it's a safety notice.",
           },
         },
         {
@@ -346,18 +688,39 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "Using long words" },
               { id: "b", text: "Describing the product" },
-              { id: "c", text: "Time pressure — 'act now', 'limited time', 'last chance'" },
+              {
+                id: "c",
+                text: "Time pressure — 'act now', 'limited time', 'last chance'",
+              },
               { id: "d", text: "Listing ingredients" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Urgency", statement: "Time pressure creates urgency — 'act now', 'limited time'." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): time pressure = urgency — (b).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): makes reader feel they must act immediately.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Urgency",
+                statement:
+                  "Time pressure creates urgency — 'act now', 'limited time'.",
+              },
             ],
-            finalAnswer: "**(c)** Time pressure — 'act now', 'limited time', 'last chance'",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): time pressure = urgency — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): makes reader feel they must act immediately.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Time pressure — 'act now', 'limited time', 'last chance'",
           },
         },
         {
@@ -372,14 +735,43 @@ export const lesson22: Lesson = {
           stem: "Analyse the persuasive techniques and their effect on the reader.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Persuasive techniques", statement: "Emotive language, rhetorical question, direct address, call to action." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): emotive language — 'closing', 'sold', 'storage room' — creates loss and sadness.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): rhetorical question — 'Is this what we want?' — makes reader question and engage.", evidence: "Is this what we want for our children?", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): direct address + call to action — 'Sign the petition' — clear next step; 'every signature matters' — makes reader feel important.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): combined effect — guilt, engagement, empowerment — strong persuasion to sign.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Persuasive techniques",
+                statement:
+                  "Emotive language, rhetorical question, direct address, call to action.",
+              },
             ],
-            finalAnswer: "Emotive language + rhetorical question + call to action — creates guilt, engagement, and motivation to sign.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): emotive language — 'closing', 'sold', 'storage room' — creates loss and sadness.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): rhetorical question — 'Is this what we want?' — makes reader question and engage.",
+                evidence: "Is this what we want for our children?",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): direct address + call to action — 'Sign the petition' — clear next step; 'every signature matters' — makes reader feel important.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): combined effect — guilt, engagement, empowerment — strong persuasion to sign.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Emotive language + rhetorical question + call to action — creates guilt, engagement, and motivation to sign.",
           },
         },
         {
@@ -393,21 +785,67 @@ export const lesson22: Lesson = {
             text: "Ad A: 'The best phone ever made. Revolutionary camera. Unbeatable performance. Order now!'\n\nAd B: 'Our phone lasts 2 days on one charge — tested and proven. 500,000 users agree. Try it free for 30 days.'",
           },
           parts: [
-            { label: "a", prompt: "Identify the persuasive technique used in each ad.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the persuasive technique used in each ad.",
+              marks: 2,
+            },
             { label: "b", prompt: "Compare their effectiveness.", marks: 2 },
-            { label: "c", prompt: "Which ad would you trust more? Explain.", marks: 1 },
+            {
+              label: "c",
+              prompt: "Which ad would you trust more? Explain.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Technique and credibility", statement: "Evidence-based claims persuade more than unsupported superlatives." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): A uses hyperbole/superlatives ('best ever', 'revolutionary', 'unbeatable') + urgency ('Order now').", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): B uses evidence ('tested and proven', '500,000 users') + risk reduction ('free for 30 days').", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): A is emotional/urgent but unconvincing — no evidence; B is credible with specifics.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): A may grab attention; B persuades through credibility.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): B more trustworthy — verifiable claims vs A's empty superlatives.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Technique and credibility",
+                statement:
+                  "Evidence-based claims persuade more than unsupported superlatives.",
+              },
             ],
-            finalAnswer: "(a) A = hyperbole/urgency; B = evidence/risk reduction. (b) A grabs attention; B persuades credibly. (c) B — verifiable claims.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): A uses hyperbole/superlatives ('best ever', 'revolutionary', 'unbeatable') + urgency ('Order now').",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): B uses evidence ('tested and proven', '500,000 users') + risk reduction ('free for 30 days').",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): A is emotional/urgent but unconvincing — no evidence; B is credible with specifics.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): A may grab attention; B persuades through credibility.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): B more trustworthy — verifiable claims vs A's empty superlatives.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) A = hyperbole/urgency; B = evidence/risk reduction. (b) A grabs attention; B persuades credibly. (c) B — verifiable claims.",
           },
         },
       ],
@@ -415,7 +853,8 @@ export const lesson22: Lesson = {
     {
       id: "mll4-u2-modality",
       title: "Modal verbs and certainty",
-      skill: "Analyse how modal verbs express certainty, obligation and possibility, and how they shape persuasive force.",
+      skill:
+        "Analyse how modal verbs express certainty, obligation and possibility, and how they shape persuasive force.",
       lesson: {
         sections: [
           {
@@ -432,11 +871,16 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Modality spectrum", statement: "Must/Will (strong) ←→ Should/Ought ←→ Could/Might (weak): obligation to possibility." },
+          {
+            name: "Modality spectrum",
+            statement:
+              "Must/Will (strong) ←→ Should/Ought ←→ Could/Might (weak): obligation to possibility.",
+          },
         ],
         workedExample: {
           problem: "Compare: 'You must vote' vs 'You might want to vote.'",
-          solution: "'Must' = strong obligation, commanding; 'might' = weak suggestion, tentative — different persuasive force.",
+          solution:
+            "'Must' = strong obligation, commanding; 'might' = weak suggestion, tentative — different persuasive force.",
         },
       },
       questions: [
@@ -456,8 +900,22 @@ export const lesson22: Lesson = {
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Modality", statement: "Modal verbs express certainty/obligation — 'must' is strongest obligation." }],
-            steps: [{ reasoning: "Criterion A (Analysing): 'must' = strongest obligation — (c).", marks: 1, markCode: "A" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Modality",
+                statement:
+                  "Modal verbs express certainty/obligation — 'must' is strongest obligation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'must' = strongest obligation — (c).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
             finalAnswer: "**(d)** must",
           },
         },
@@ -473,12 +931,32 @@ export const lesson22: Lesson = {
           stem: "Compare the modality in these two appeals — which is more forceful and why?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality", statement: "'Must' = strong obligation; 'might/could' = weak suggestion." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): Appeal A uses 'must' + 'duty' — strong obligation, commanding.", evidence: "must recycle", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): Appeal B uses 'might/could' — weak suggestion, tentative; A is more forceful.", evidence: "might consider", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality",
+                statement:
+                  "'Must' = strong obligation; 'might/could' = weak suggestion.",
+              },
             ],
-            finalAnswer: "Appeal A is more forceful — 'must' and 'duty' express strong obligation vs B's tentative 'might/could'.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): Appeal A uses 'must' + 'duty' — strong obligation, commanding.",
+                evidence: "must recycle",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Appeal B uses 'might/could' — weak suggestion, tentative; A is more forceful.",
+                evidence: "might consider",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Appeal A is more forceful — 'must' and 'duty' express strong obligation vs B's tentative 'might/could'.",
           },
         },
         {
@@ -493,13 +971,37 @@ export const lesson22: Lesson = {
           stem: "Analyse the modality — identify strong and weak modal verbs and explain their combined effect.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality analysis", statement: "Strong modals command; weak modals hedge — combination creates urgency + resolve." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): strong modals — 'cannot', 'must', 'will' — create urgency and determination.", evidence: "must act now", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'might say' — weak modal acknowledging opposition, then 'will not accept' rebuts strongly.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): combination — strong modals dominate, creating commanding urgency; the weak 'might' is used strategically to dismiss doubt.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality analysis",
+                statement:
+                  "Strong modals command; weak modals hedge — combination creates urgency + resolve.",
+              },
             ],
-            finalAnswer: "Strong modals ('must', 'will') dominate for urgency; 'might' strategically acknowledges doubt before strong rebuttal.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): strong modals — 'cannot', 'must', 'will' — create urgency and determination.",
+                evidence: "must act now",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'might say' — weak modal acknowledging opposition, then 'will not accept' rebuts strongly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): combination — strong modals dominate, creating commanding urgency; the weak 'might' is used strategically to dismiss doubt.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Strong modals ('must', 'will') dominate for urgency; 'might' strategically acknowledges doubt before strong rebuttal.",
           },
         },
         {
@@ -508,21 +1010,74 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Identify the modal verbs in: 'We should protect the environment. We must act now.'", marks: 1 },
-            { label: "b", prompt: "Explain the difference in force between 'should' and 'must'.", marks: 2 },
-            { label: "c", prompt: "Rewrite 'We should consider helping' using a stronger modal and explain the effect.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify the modal verbs in: 'We should protect the environment. We must act now.'",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain the difference in force between 'should' and 'must'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite 'We should consider helping' using a stronger modal and explain the effect.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality", statement: "'Should' = advice; 'must' = obligation — different force." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'should' and 'must' identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'should' = recommendation/advice (optional); 'must' = obligation (required).", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'must' creates stronger urgency and less room for refusal.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): stronger rewrite — e.g. 'We must help' or 'We have to help'; explains increased force.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D (Using language): modal correctly used with appropriate register.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality",
+                statement:
+                  "'Should' = advice; 'must' = obligation — different force.",
+              },
             ],
-            finalAnswer: "(a) 'should', 'must'. (b) 'should' = advice; 'must' = obligation. (c) e.g. 'We must help' — stronger command.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'should' and 'must' identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'should' = recommendation/advice (optional); 'must' = obligation (required).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'must' creates stronger urgency and less room for refusal.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): stronger rewrite — e.g. 'We must help' or 'We have to help'; explains increased force.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): modal correctly used with appropriate register.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) 'should', 'must'. (b) 'should' = advice; 'must' = obligation. (c) e.g. 'We must help' — stronger command.",
           },
         },
         {
@@ -541,9 +1096,21 @@ export const lesson22: Lesson = {
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Modality", statement: "'Might/could' = possibility; 'must/should' = obligation." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Modality",
+                statement:
+                  "'Might/could' = possibility; 'must/should' = obligation.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'might' = possibility — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'might' = possibility — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** might",
           },
@@ -560,12 +1127,30 @@ export const lesson22: Lesson = {
           stem: "Compare the modality in these two requests — which is more forceful?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality", statement: "'Must' = obligation; 'could' = suggestion — different force." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A uses 'must' — strong obligation, no room for refusal; B uses 'could' + 'if that works' — polite suggestion.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): A is more forceful; B is tentative and considerate.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality",
+                statement:
+                  "'Must' = obligation; 'could' = suggestion — different force.",
+              },
             ],
-            finalAnswer: "A more forceful — 'must' commands; 'could' suggests politely.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A uses 'must' — strong obligation, no room for refusal; B uses 'could' + 'if that works' — polite suggestion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): A is more forceful; B is tentative and considerate.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "A more forceful — 'must' commands; 'could' suggests politely.",
           },
         },
         {
@@ -576,7 +1161,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "How certain or forceful the writer is, expressed through modal verbs" },
+              {
+                id: "a",
+                text: "How certain or forceful the writer is, expressed through modal verbs",
+              },
               { id: "b", text: "The number of clauses" },
               { id: "c", text: "The tense of the verb" },
               { id: "d", text: "The mood of the sentence" },
@@ -584,12 +1172,30 @@ export const lesson22: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Modality", statement: "Modality = how certain/forceful the writer is, expressed through modal verbs." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): modality = degree of certainty/force — (b).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'must' strong, 'might' weak — spectrum of force.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "definition",
+                name: "Modality",
+                statement:
+                  "Modality = how certain/forceful the writer is, expressed through modal verbs.",
+              },
             ],
-            finalAnswer: "**(a)** How certain or forceful the writer is, expressed through modal verbs",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): modality = degree of certainty/force — (b).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'must' strong, 'might' weak — spectrum of force.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**(a)** How certain or forceful the writer is, expressed through modal verbs",
           },
         },
         {
@@ -604,13 +1210,36 @@ export const lesson22: Lesson = {
           stem: "Compare the modality in these two warnings. Which is more effective?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality and effectiveness", statement: "Strong modality suits safety-critical messages; weak suits suggestions." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A uses 'must' + 'required by law' — strong obligation, appropriate for safety.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): B uses 'might want to consider', 'could be' — weak suggestion, undermines urgency.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): A more effective for safety — clear obligation; B too tentative for a life-saving message.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality and effectiveness",
+                statement:
+                  "Strong modality suits safety-critical messages; weak suits suggestions.",
+              },
             ],
-            finalAnswer: "A more effective — 'must' + legal requirement vs B's weak 'might/could' suggestion.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A uses 'must' + 'required by law' — strong obligation, appropriate for safety.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): B uses 'might want to consider', 'could be' — weak suggestion, undermines urgency.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): A more effective for safety — clear obligation; B too tentative for a life-saving message.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "A more effective — 'must' + legal requirement vs B's weak 'might/could' suggestion.",
           },
         },
         {
@@ -629,10 +1258,25 @@ export const lesson22: Lesson = {
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality spectrum", statement: "Must/will strong ←→ should ←→ could/might weak." }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality spectrum",
+                statement: "Must/will strong ←→ should ←→ could/might weak.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'could' = weakest — (c).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): expresses mere possibility, not obligation.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A (Analysing): 'could' = weakest — (c).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): expresses mere possibility, not obligation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** could",
           },
@@ -649,14 +1293,43 @@ export const lesson22: Lesson = {
           stem: "Analyse the modality — identify strong and weak modal verbs and their combined effect.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality analysis", statement: "Strong modals command; weak modals hedge — combination creates urgency." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): strong modals — 'cannot', 'must', 'will' — create urgency and determination.", evidence: "must act now", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'might argue', 'should wait' — weak modals representing opposition, then 'will not accept' rebuts.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): strong modals dominate — the weak ones are used strategically to dismiss doubt.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): combined effect — commanding urgency with resolve; no room for hesitation.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality analysis",
+                statement:
+                  "Strong modals command; weak modals hedge — combination creates urgency.",
+              },
             ],
-            finalAnswer: "Strong modals ('must', 'will') dominate for urgency; weak 'might/should' strategically dismissed.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): strong modals — 'cannot', 'must', 'will' — create urgency and determination.",
+                evidence: "must act now",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'might argue', 'should wait' — weak modals representing opposition, then 'will not accept' rebuts.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): strong modals dominate — the weak ones are used strategically to dismiss doubt.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): combined effect — commanding urgency with resolve; no room for hesitation.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Strong modals ('must', 'will') dominate for urgency; weak 'might/should' strategically dismissed.",
           },
         },
         {
@@ -670,21 +1343,73 @@ export const lesson22: Lesson = {
             text: "'You should exercise regularly. You must eat your vegetables. You might want to consider sleeping more.'",
           },
           parts: [
-            { label: "a", prompt: "Identify the modal verbs and their strength.", marks: 2 },
-            { label: "b", prompt: "Explain why different modal verbs are used for different advice.", marks: 2 },
-            { label: "c", prompt: "Rewrite 'You might want to consider sleeping more' using stronger modality.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Identify the modal verbs and their strength.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why different modal verbs are used for different advice.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Rewrite 'You might want to consider sleeping more' using stronger modality.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality and advice", statement: "Different advice needs different force — obligation vs suggestion." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'should' = recommendation; 'must' = obligation (strongest); 'might' = weak suggestion.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): 'must' strongest, 'should' moderate, 'might' weakest.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'must' for non-negotiable health basics; 'should' for important but flexible; 'might' for optional suggestions.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): stronger modality = more urgent/important advice.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion C (Producing text): stronger rewrite — e.g. 'You should sleep more' or 'You must get enough sleep' — increases urgency.", marks: 1, markCode: "C" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality and advice",
+                statement:
+                  "Different advice needs different force — obligation vs suggestion.",
+              },
             ],
-            finalAnswer: "(a) 'should' moderate, 'must' strong, 'might' weak. (b) Different advice needs different force. (c) e.g. 'You should sleep more' — stronger.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'should' = recommendation; 'must' = obligation (strongest); 'might' = weak suggestion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'must' strongest, 'should' moderate, 'might' weakest.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'must' for non-negotiable health basics; 'should' for important but flexible; 'might' for optional suggestions.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): stronger modality = more urgent/important advice.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C (Producing text): stronger rewrite — e.g. 'You should sleep more' or 'You must get enough sleep' — increases urgency.",
+                marks: 1,
+                markCode: "C",
+              },
+            ],
+            finalAnswer:
+              "(a) 'should' moderate, 'must' strong, 'might' weak. (b) Different advice needs different force. (c) e.g. 'You should sleep more' — stronger.",
           },
         },
         {
@@ -703,9 +1428,20 @@ export const lesson22: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Modal verbs", statement: "'Must' = obligation; 'might' = possibility." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Modal verbs",
+                statement: "'Must' = obligation; 'might' = possibility.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'must' = obligation — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'must' = obligation — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Strong obligation",
           },
@@ -722,12 +1458,29 @@ export const lesson22: Lesson = {
           stem: "Compare the certainty expressed in these two opinions.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality and certainty", statement: "'Will' = certainty; 'might' = uncertainty." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): A uses 'will definitely', 'certain' — strong certainty.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): B uses 'might', 'not sure' — uncertainty; A is confident, B is tentative.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality and certainty",
+                statement: "'Will' = certainty; 'might' = uncertainty.",
+              },
             ],
-            finalAnswer: "A = certain ('will definitely'); B = uncertain ('might', 'not sure').",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): A uses 'will definitely', 'certain' — strong certainty.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): B uses 'might', 'not sure' — uncertainty; A is confident, B is tentative.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "A = certain ('will definitely'); B = uncertain ('might', 'not sure').",
           },
         },
         {
@@ -746,10 +1499,27 @@ export const lesson22: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Modality and context", statement: "Safety warnings need strong modality; 'might' is too weak." }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Modality and context",
+                statement:
+                  "Safety warnings need strong modality; 'might' is too weak.",
+              },
+            ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'might' too weak for safety — (c).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): safety requires obligation ('must', 'should').", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'might' too weak for safety — (c).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): safety requires obligation ('must', 'should').",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** might",
           },
@@ -766,14 +1536,43 @@ export const lesson22: Lesson = {
           stem: "Analyse the modality here — what does the writer's choice of modal verbs suggest about their stance?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality and stance", statement: "Weak modals signal caution/open-mindedness; strong signal conviction." }],
-            steps: [
-              { reasoning: "Criterion A (Analysing): all modals are weak — 'could', 'might', 'should' — cautious, tentative stance.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'could consider', 'might have' — no commitment; 'should examine' — advice but not decision.", evidence: "could consider", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): suggests writer is open but undecided — weighing options rather than advocating.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): appropriate for deliberative context — careful consideration before commitment.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality and stance",
+                statement:
+                  "Weak modals signal caution/open-mindedness; strong signal conviction.",
+              },
             ],
-            finalAnswer: "Weak modals ('could', 'might', 'should') = cautious, undecided stance — open to possibility, not committed.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion A (Analysing): all modals are weak — 'could', 'might', 'should' — cautious, tentative stance.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'could consider', 'might have' — no commitment; 'should examine' — advice but not decision.",
+                evidence: "could consider",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): suggests writer is open but undecided — weighing options rather than advocating.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): appropriate for deliberative context — careful consideration before commitment.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Weak modals ('could', 'might', 'should') = cautious, undecided stance — open to possibility, not committed.",
           },
         },
         {
@@ -787,21 +1586,72 @@ export const lesson22: Lesson = {
             text: "Appeal A: 'We must change the system. We cannot accept the status quo.'\n\nAppeal B: 'We might consider whether the system needs changing.'",
           },
           parts: [
-            { label: "a", prompt: "Identify the modal verbs in each appeal.", marks: 1 },
-            { label: "b", prompt: "Compare the force and urgency of each.", marks: 2 },
-            { label: "c", prompt: "Which would be more effective for a protest speech? Explain.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the modal verbs in each appeal.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Compare the force and urgency of each.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Which would be more effective for a protest speech? Explain.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Modality and persuasion", statement: "Strong modals create urgency; weak modals create hesitation." }],
-            steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): A: 'must', 'cannot'; B: 'might', 'consider'.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): A strong obligation + refusal to accept — commanding urgency; B weak possibility + hedging — tentative.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): A demands action; B merely suggests consideration — very different force.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): A more effective for protest — urgency and conviction inspire action; B too weak to motivate.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): protests need strong modality to create momentum and commitment.", marks: 1, markCode: "A" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Modality and persuasion",
+                statement:
+                  "Strong modals create urgency; weak modals create hesitation.",
+              },
             ],
-            finalAnswer: "(a) A: must/cannot; B: might/consider. (b) A = commanding urgency; B = tentative suggestion. (c) A more effective for protest — strong modality inspires action.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): A: 'must', 'cannot'; B: 'might', 'consider'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): A strong obligation + refusal to accept — commanding urgency; B weak possibility + hedging — tentative.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): A demands action; B merely suggests consideration — very different force.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): A more effective for protest — urgency and conviction inspire action; B too weak to motivate.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): protests need strong modality to create momentum and commitment.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) A: must/cannot; B: might/consider. (b) A = commanding urgency; B = tentative suggestion. (c) A more effective for protest — strong modality inspires action.",
           },
         },
       ],

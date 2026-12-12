@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cellFigure, circuitFigure, dataGraph, dissolvingFigure, particleFigure, plantFigure } from "../figures.ts";
 
 export const lesson51: Lesson = {
   id: "s7-u5-lesson-5-1",
@@ -59,10 +60,12 @@ export const lesson51: Lesson = {
           {
             heading: "The phospholipid bilayer",
             body: "The **cell membrane** is a **phospholipid bilayer**: two layers of phospholipid molecules. Each phospholipid has a hydrophilic (water-loving) phosphate head and two hydrophobic (water-fearing) fatty acid tails. In water, the heads face outward toward water and the tails face inward, away from water. This arrangement forms a barrier that small nonpolar molecules (such as oxygen) can cross but ions and large molecules cannot.",
+            figure: cellFigure("animal", { caption: "The phospholipid bilayer" }),
           },
           {
             heading: "Membrane proteins",
             body: "Embedded in the bilayer are **proteins** that give the membrane its selective permeability.\n\n- **Channel proteins** form pores that allow specific molecules (such as water or ions) to pass through.\n- **Carrier proteins** bind to specific molecules and change shape to move them across.\n- **Receptor proteins** receive signals from outside the cell.\n\nWithout these proteins, the membrane would be a simple barrier; with them, it controls exactly which substances enter and leave.",
+            figure: acctTable(["Key point"], [["Channel proteins form pores that allow specific molecules (such as water or ion…"],["Carrier proteins bind to specific molecules and change shape to move them acros…"],["Receptor proteins receive signals from outside the cell."]], { caption: "Membrane proteins" }),
           },
         ],
         keyFormulas: [
@@ -87,6 +90,7 @@ export const lesson51: Lesson = {
             "Why can oxygen cross the cell membrane directly but glucose cannot?",
           solution:
             "Oxygen is a small nonpolar molecule that can pass through the hydrophobic interior of the phospholipid bilayer. Glucose is large and polar, so it needs a carrier protein to cross.",
+          figure: cellFigure("animal", { caption: "Why can oxygen cross the cell membrane directly but glucose cannot?" }),
         },
       },
       questions: [
@@ -301,10 +305,12 @@ export const lesson51: Lesson = {
           {
             heading: "Diffusion",
             body: "**Diffusion** is the net movement of particles from a region of higher concentration to a region of lower concentration, driven by random particle motion. It does not require energy. Examples: oxygen entering blood from the lungs, perfume spreading through a room. Diffusion continues until concentrations are equal (dynamic equilibrium).",
+            figure: particleFigure("solid", { caption: "Diffusion" }),
           },
           {
             heading: "Osmosis",
             body: "**Osmosis** is the diffusion of water across a selectively permeable membrane. Water moves from a region of higher water concentration (lower solute concentration) to a region of lower water concentration (higher solute concentration).\n\n- In a **hypotonic** solution (less solute), water enters the cell and it may swell or burst.\n- In an **isotonic** solution (equal solute), water moves equally in and out; the cell stays the same size.\n- In a **hypertonic** solution (more solute), water leaves the cell and it shrinks (crenates).",
+            figure: dissolvingFigure({ caption: "Osmosis" }),
           },
         ],
         keyFormulas: [
@@ -328,6 +334,7 @@ export const lesson51: Lesson = {
             "A red blood cell is placed in distilled water. What happens and why?",
           solution:
             "Distilled water is hypotonic (no solute). Water enters the cell by osmosis, and the cell swells and may burst (hemolyze) because animal cells lack a cell wall.",
+          figure: cellFigure("plant", { caption: "A red blood cell is placed in distilled water. What happens and why?" }),
         },
       },
       questions: [
@@ -556,10 +563,12 @@ export const lesson51: Lesson = {
           {
             heading: "Active transport",
             body: "**Active transport** moves particles against their concentration gradient — from low to high concentration — using energy from ATP. The classic example is the **sodium-potassium pump** in nerve and muscle cells, which moves sodium out and potassium in to maintain electrical gradients needed for nerve impulses.",
+            figure: circuitFigure({ open: false, caption: "Active transport" }),
           },
           {
             heading: "Cell specialization",
             body: "Cells become **specialized** when they develop structures suited to a specific job.\n\n- **Root hair cells** have long extensions that increase surface area for absorbing water and minerals.\n- **Red blood cells** have no nucleus, leaving more room for hemoglobin to carry oxygen.\n- **Neurons** have long axons to transmit signals over distances.\n- **Epithelial cells** have tight junctions to form barriers.\n\nSpecialization allows multicellular organisms to be efficient: each cell type does one job very well.",
+            figure: cellFigure("plant", { caption: "Cell specialization" }),
           },
         ],
         keyFormulas: [
@@ -581,6 +590,7 @@ export const lesson51: Lesson = {
           problem: "Why do root hair cells have long extensions?",
           solution:
             "The extensions increase surface area, allowing more water and minerals to be absorbed by osmosis and active transport.",
+          figure: plantFigure({ caption: "Why do root hair cells have long extensions?" }),
         },
       },
       questions: [
@@ -801,6 +811,42 @@ export const lesson51: Lesson = {
             finalAnswer:
               "(a) Efficiency (b) Limited size/complexity (c) Extensions increase absorption area (d) Reduced absorption, poor growth.",
             commonErrors: ["Not linking structure to function."],
+          },
+        },
+        {
+          id: "s7-u5-active-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Cell Membranes and Transport — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

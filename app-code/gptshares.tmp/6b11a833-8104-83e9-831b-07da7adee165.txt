@@ -1,0 +1,840 @@
+# Percentages and Proportions – Practice Question Sets
+
+A progressive collection of non-algebraic and mathematical reasoning questions covering percentages, proportional relationships, applications, and advanced problem-solving.
+
+## Set 1: Basic Percentage Calculations
+
+1. Find 15% of 240.
+2. Calculate 32% of 750.
+3. Find 7.5% of 640.
+4. Calculate 125% of 360.
+5. Find 0.8% of 5,000.
+6. What percentage of 480 is 96?
+7. What percentage of 1,250 is 375?
+8. 84 is 12% of what number?
+9. 156 is 65% of what number?
+10. Find the number whose 2.5% is 45.
+
+## Set 2: Percentage Increase
+
+1. Increase 450 by 12%.
+2. Increase 1,250 by 18%.
+3. Increase 840 by 7.5%.
+4. A population of 24,000 increases by 15%. Find the new population.
+5. A machine costing KSh 85,000 increases in price by 8%. Find its new price.
+6. A student's marks increase from 64 to 80. Calculate the percentage increase.
+7. A company's revenue increases from KSh 2.4 million to KSh 3 million. Find the percentage increase.
+8. A container holds 360 litres. Its capacity increases by 22%. Find the new capacity.
+9. A worker's salary increases from KSh 48,000 to KSh 54,000. Calculate the percentage increase.
+10. A number is increased by 25% to become 875. Find the original number.
+
+## Set 3: Percentage Decrease
+
+1. Decrease 800 by 15%.
+2. Decrease 1,600 by 22.5%.
+3. Reduce 2,400 by 12.5%.
+4. A television costing KSh 65,000 is discounted by 18%. Find its new price.
+5. A population of 80,000 decreases by 6%. Find the remaining population.
+6. A student's marks fall from 90 to 72. Calculate the percentage decrease.
+7. The price of a commodity falls from KSh 240 to KSh 198. Find the percentage decrease.
+8. A water tank contains 1,200 litres. If 35% is used, how much remains?
+9. A machine depreciates from KSh 500,000 to KSh 425,000. Calculate its percentage depreciation.
+10. A number decreases by 20% to become 640. Find the original number.
+
+## Set 4: Successive Percentage Changes
+
+1. A price increases by 10% and then by 20%. Find the overall percentage increase.
+2. A commodity decreases in price by 15%, followed by another decrease of 10%. Find the overall percentage decrease.
+3. A salary of KSh 60,000 increases by 12% and then by 8%. Find the final salary.
+4. A population increases by 20% and subsequently decreases by 20%. Find the overall percentage change.
+5. A car depreciates by 15% annually for two years. If its original value is KSh 2,000,000, find its value after two years.
+6. A product's price increases by 25% before being discounted by 20%. Compare the final price with the original.
+7. A quantity increases by 40%, then decreases by 25%. Determine the net percentage change.
+8. A company's profits decrease by 10% in one year and increase by 30% the following year. Find the overall percentage change.
+9. A population decreases by 12% annually for three years. Find the percentage of the original population remaining.
+10. A price undergoes successive changes of +15%, −10%, +20%, and −5%. Find the net percentage change.
+
+## Set 5: Ratios and Proportions
+
+1. Divide 360 in the ratio 2:3.
+2. Divide KSh 1,200 in the ratio 3:5.
+3. Divide 840 among three people in the ratio 2:3:7.
+4. The ratio of boys to girls in a school is 5:7. If there are 360 students, find the number of boys and girls.
+5. Two quantities are in the ratio 4:9. Their sum is 195. Find the quantities.
+6. The ratio of red balls to blue balls is 3:8. If there are 45 red balls, find the number of blue balls.
+7. A mixture contains milk and water in the ratio 7:3. If the mixture contains 56 litres of milk, find its total volume.
+8. The ratio of two numbers is 5:12. Their difference is 91. Find the numbers.
+9. A sum of money is shared among A, B and C in the ratio 4:5:6. If C receives KSh 3,600, find the total amount.
+10. Two quantities are in the ratio 7:11. If the smaller quantity increases by 40% while the larger decreases by 20%, find the new ratio.
+
+## Set 6: Direct Proportion
+
+1. If 5 books cost KSh 750, find the cost of 12 books.
+2. If 8 workers earn KSh 24,000 collectively for a given period at equal rates, how much do 15 workers earn?
+3. A car travels 180 km using 12 litres of fuel. How far can it travel using 25 litres at the same consumption rate?
+4. If 6 metres of fabric cost KSh 2,700, find the cost of 15 metres.
+5. A machine produces 480 items in 8 hours. How many items will it produce in 15 hours at a constant rate?
+6. If 4 kg of rice costs KSh 680, find the cost of 11.5 kg.
+7. A recipe requires 350 g of flour for 5 people. How much flour is required for 18 people?
+8. A map uses a scale of 1:50,000. What actual distance is represented by 8 cm?
+9. If 14 identical taps deliver 560 litres of water in a given time, how much water will 9 taps deliver in the same time?
+10. A cyclist travels 42 km in 2.5 hours at a constant speed. How far will the cyclist travel in 6 hours?
+
+## Set 7: Inverse Proportion
+
+1. Eight workers complete a job in 15 days. How long would 12 workers take?
+2. Six taps fill a tank in 20 minutes. How long would 10 identical taps take?
+3. A journey takes 5 hours at 80 km/h. How long would it take at 100 km/h?
+4. Twelve machines complete a production task in 18 hours. How long would 8 machines take?
+5. Food supplies last 24 days for 30 people. How long would they last for 40 people?
+6. Fifteen workers complete a project in 28 days. How many workers are needed to finish it in 21 days?
+7. A vehicle takes 6 hours to travel a fixed distance at 90 km/h. Find the time required at 120 km/h.
+8. Twenty-four pipes empty a reservoir in 10 hours. How long would 16 identical pipes take?
+9. A group of 18 people has enough food for 35 days. After 7 days, 7 additional people join. How many more days will the remaining food last?
+10. A construction project is expected to take 48 days with 25 workers. After 12 days, 5 workers leave. Find the total time needed to complete the project, assuming equal productivity.
+
+## Set 8: Percentages and Proportions Combined
+
+1. A school has 800 students. If 45% are girls and 60% of the girls participate in sports, how many girls participate in sports?
+2. A trader buys 120 items. 15% are defective. If the remaining items are sold, how many are sold?
+3. A company distributes 40% of its profits to employees and 25% of the remainder to shareholders. What percentage of the original profit remains?
+4. A tank is 80% full. After 120 litres are removed, it becomes 50% full. Find its capacity.
+5. A class has boys and girls in the ratio 3:5. If 20% of the boys and 30% of the girls are absent, what percentage of the entire class is absent?
+6. A shop increases the cost price of an item by 40% and then gives a discount of 15%. Find the profit percentage.
+7. A farmer sells 60% of his livestock. Of the remainder, 25% are sold later. What percentage of the original livestock remains?
+8. A company has 2,400 employees. 55% are male. If 20% of male employees and 15% of female employees work remotely, find the total number working remotely.
+9. A mixture contains 30% alcohol. If 20 litres of water are added to 80 litres of the mixture, find the new alcohol percentage.
+10. A school increases its enrolment by 20%. Subsequently, 10% of the new students transfer out. Find the net percentage change in enrolment.
+
+## Set 9: Advanced Percentage Reasoning
+
+1. A trader marks an item 50% above its cost price and gives a discount of 20%. Find the profit percentage.
+2. An item is sold at a 12% loss. By what percentage must its selling price increase to break even?
+3. A retailer gives two successive discounts of 15% and 12%. Find the equivalent single discount.
+4. A salary after a 20% increase and a 10% deduction is KSh 64,800. Find the original salary.
+5. The population of a town increases by 10% in the first year and 15% in the second year. If the final population is 25,300, find the original population.
+6. A trader mixes two grades of rice costing KSh 120/kg and KSh 180/kg in the ratio 2:3. Find the average cost per kilogram.
+7. A commodity is reduced by 20%. By what percentage must the reduced price increase to restore the original price?
+8. A number is 30% greater than another number. By what percentage is the smaller number less than the larger?
+9. A water solution contains 40% salt. How much pure water must be added to 50 litres of this solution to reduce the concentration to 25%?
+10. A shopkeeper sells two items for KSh 6,000 each. On one item, the shopkeeper makes a 20% profit, while on the other, a 20% loss. Determine the overall percentage profit or loss.
+
+## Set 10: Olympiad and Higher-Order Challenges
+
+1. A number is increased by 20%. The result is then reduced by 25%. The final number is 540. Find the original number.
+2. Three quantities are in the ratio 2:3:5. The first increases by 50%, the second decreases by 20%, and the third increases by 10%. Find the ratio of the new quantities.
+3. A trader increases prices by \(x\%\) and then decreases the new prices by \(x\%\). The final price is 4% below the original. Find \(x\).
+4. A population consists of 60% adults and 40% children. The adult population increases by 10%, while the child population decreases by 15%. Find the overall percentage change in population.
+5. A container has a mixture of milk and water in the ratio 5:3. Twenty litres of the mixture are removed and replaced with pure water. The resulting ratio is 5:7. Find the original volume.
+6. A company's revenue increases by 25%, but its expenses increase by 40%. If the original revenue was KSh 800,000 and expenses were KSh 500,000, calculate the percentage change in profit.
+7. A student scores 72% in an examination. If the student had scored 18 additional marks, the score would have been 78%. Find the total possible marks.
+8. A trader sells 40% of his stock at a 25% profit and the remaining stock at a 10% loss. Calculate the overall profit or loss percentage.
+9. A quantity is increased by 10%, then by 20%, and finally decreased by 25%. Determine the exact overall percentage change.
+10. In a school, 35% of students study Physics, 45% study Chemistry, and 20% study both. What percentage study neither subject?
+11. A sum of money is divided among A, B and C. A receives 20% of the total, B receives 30% of the remainder, and C receives the balance. Find their final ratio.
+12. A commodity's price increases by 25%. Consumption must decrease by what percentage to keep total expenditure unchanged?
+
+---
+
+I can continue with more challenging sets involving **compound proportions, population models, financial mathematics, mixtures, reverse percentages, and IB-style percentage problem solving**.
+
+---MSG---
+
+# Percentages and Proportions – Advanced Practice Sets
+
+## Set 11: Reverse Percentages
+
+1. After a 15% discount, a television costs KSh 42,500. Find its original marked price.
+2. A number increases by 35% to become 540. Find the original number.
+3. After a 12.5% reduction, a quantity becomes 350. Find its initial value.
+4. A shirt is sold for KSh 2,720 after a 15% discount. Find its original price.
+5. A population decreases by 8% to 46,000. Find the original population.
+6. A machine depreciates by 20% and is now worth KSh 960,000. Find its initial value.
+7. After increasing a salary by 18%, an employee earns KSh 70,800. Find the previous salary.
+8. A shopkeeper sells an item at a 25% profit for KSh 15,000. Find its cost price.
+9. An article is sold at a 16% loss for KSh 10,500. Find its original cost.
+10. A quantity is reduced by 30%, then increased by 40%, giving a final value of 1,092. Find its original value.
+
+## Set 12: Compound Proportion
+
+1. Eight workers working 6 hours daily complete a project in 15 days. How many days will 12 workers working 8 hours daily require?
+2. Fifteen machines produce 4,500 components in 10 hours. How many components will 20 machines produce in 12 hours?
+3. Twelve workers construct 180 metres of road in 15 days. How many metres will 20 workers construct in 18 days?
+4. Six printers print 9,600 pages in 8 hours. How many pages can 10 printers print in 12 hours?
+5. Twenty-four workers working 7 hours daily complete a task in 21 days. How many workers working 9 hours daily are needed to complete the same task in 14 days?
+6. Ten taps fill 5 identical tanks in 12 hours. How long will 15 taps take to fill 9 identical tanks?
+7. Eight tractors cultivate 240 hectares in 6 days. How many hectares can 12 tractors cultivate in 10 days?
+8. Sixteen workers working 5 hours daily complete a job in 24 days. How many workers working 8 hours daily will complete twice the job in 15 days?
+9. Nine machines operating for 8 hours daily produce 7,200 units in 5 days. How many machines are needed to produce 12,000 units in 6 days, operating 10 hours daily?
+10. Twenty workers build 300 metres of wall in 12 days, working 6 hours daily. How many workers are needed to build 500 metres in 15 days, working 8 hours daily?
+
+## Set 13: Profit, Loss and Percentage Proportions
+
+1. A trader buys 80 identical items for KSh 48,000. If 10 items are damaged and the remaining items are sold at KSh 750 each, calculate the overall profit or loss percentage.
+2. A retailer wants a profit of 30% after allowing a 15% discount. By what percentage above cost price should the item be marked?
+3. An article is sold at a 20% profit. If its selling price were KSh 180 higher, the profit would be 25%. Find its cost price.
+4. A trader sells an item at a 10% loss. At what percentage increase in the selling price would the trader make a 15% profit?
+5. A merchant buys 120 kg of rice at KSh 150 per kg. During storage, 5% is lost. At what price per kg must the remaining rice be sold to make a 20% profit?
+6. A shopkeeper offers a discount of 10% and still makes a profit of 17%. Find the percentage by which the marked price exceeds the cost price.
+7. A trader buys two articles for KSh 20,000 each. One is sold at a 25% profit and the other at a 15% loss. Find the overall profit percentage.
+8. An article is marked 60% above cost price. Two successive discounts of 20% and 10% are offered. Calculate the final profit percentage.
+9. A dealer sells 60% of his stock at a 20% profit and the remainder at a 15% loss. Find the overall profit percentage.
+10. A trader makes a 25% profit by selling an item for KSh 5,000. If the cost price increases by 20% but the selling price remains unchanged, determine the new profit or loss percentage.
+
+## Set 14: Mixtures and Concentrations
+
+1. A 60-litre solution contains 30% alcohol. How much pure alcohol must be added to make the concentration 40%?
+2. A 100-litre mixture contains milk and water in the ratio 7:3. How much water must be added to make the ratio 7:5?
+3. A 50-litre solution contains 20% salt. How much water must evaporate to make the concentration 25%?
+4. A 120-litre mixture contains 40% milk. How much pure milk must be added to make milk 60% of the mixture?
+5. A 90-litre solution contains 25% acid. How much pure water must be added to reduce the acid concentration to 15%?
+6. Two solutions contain 20% and 50% acid respectively. In what ratio must they be mixed to obtain a 35% acid solution?
+7. A 200-litre mixture contains milk and water in the ratio 3:2. Twenty litres of the mixture are removed and replaced with water. Find the new ratio of milk to water.
+8. A container contains 80 litres of a 40% salt solution. Twenty litres are removed and replaced with pure water. Find the resulting salt concentration.
+9. A 75-litre solution contains 60% alcohol. How much of this solution must be replaced with pure water to obtain a 45% alcohol solution?
+10. A mixture of two metals contains copper and zinc in the ratio 5:3. Another mixture contains copper and zinc in the ratio 3:5. In what ratio should the two mixtures be combined to obtain an alloy containing equal proportions of copper and zinc?
+
+## Set 15: Percentage Changes in Geometry
+
+1. The length of a rectangle increases by 20%, while its width increases by 15%. Find the percentage increase in its area.
+2. The radius of a circle increases by 10%. Find the percentage increase in its area.
+3. The side of a square decreases by 25%. Calculate the percentage decrease in its area.
+4. The length of a rectangle increases by 30%, while its width decreases by 20%. Determine the percentage change in its area.
+5. The radius of a sphere increases by 20%. Find the percentage increase in its volume.
+6. Each side of a cube decreases by 10%. Find the percentage decrease in its volume.
+7. The length, width and height of a cuboid increase by 10%, 20% and 25% respectively. Find the percentage increase in its volume.
+8. The diameter of a cylinder decreases by 20%, while its height increases by 50%. Determine the percentage change in its volume.
+9. The perimeter of a square increases by 40%. Find the percentage increase in its area.
+10. The surface area of a sphere increases by 44%. Find the percentage increase in its radius.
+
+## Set 16: Complex Percentage Challenges
+
+1. A person's income increases by 20%, while expenditure increases by 15%. If the original income was KSh 80,000 and expenditure was KSh 60,000, find the percentage increase in savings.
+2. A company's workforce consists of 40% women. The number of women increases by 25%, while the number of men decreases by 10%. Find the overall percentage change in workforce.
+3. A product's price increases by 20%, but its sales volume decreases by 15%. Calculate the percentage change in total revenue.
+4. A country's population increases by 12% while its per-capita income decreases by 5%. Find the percentage change in total national income, assuming the per-capita income change applies uniformly.
+5. A trader buys an article after receiving a 20% discount on its marked price. The trader then sells it at a 25% profit on the discounted price. Find the selling price as a percentage of the original marked price.
+6. A school has 1,200 students. The number of boys increases by 15% and the number of girls increases by 10%. If boys originally constituted 45% of the school, find the new percentage of boys.
+7. A company increases its production by 25%, reduces wastage from 8% to 5%, and sells all usable products. Find the percentage increase in usable production.
+8. The price of fuel increases by 25%. A driver reduces fuel consumption by 20% and then increases the reduced consumption by 10%. Find the percentage change in total fuel expenditure compared with the original.
+9. A sum is invested at compound interest. It increases by 21% in two years. Find the annual compound interest rate.
+10. A population increases by 10% annually. After two years, the population is 48,400. Find the original population.
+
+
+
+---MSG---
+
+# Percentages and Proportions – Advanced Practice Sets (Continued)
+
+## Set 17: Compound Interest and Depreciation
+
+1. Calculate the compound interest on KSh 80,000 invested at 12% per annum for 3 years.
+2. Find the amount accumulated when KSh 150,000 is invested at 8% compound interest annually for 4 years.
+3. A machine worth KSh 2,400,000 depreciates by 15% annually. Find its value after 3 years.
+4. An investment increases by 10% in the first year, 12% in the second year and 15% in the third year. Find the overall percentage increase.
+5. A sum of money doubles in 8 years under compound interest. Find the annual compound growth rate.
+6. A car depreciates by 20% annually. After how many years will its value be 51.2% of its original value?
+7. An investment grows from KSh 200,000 to KSh 266,200 in 3 years. Find the annual compound interest rate.
+8. A population increases at 5% compound growth annually. Find its percentage increase over 4 years.
+9. A machine loses 10% of its value annually. If its present value is KSh 729,000 after 3 years, find its original value.
+10. An investment earns 10% compound interest annually. What percentage of the original investment will the accumulated amount exceed after 5 years?
+
+## Set 18: Percentage Distribution and Allocation
+
+1. A budget of KSh 500,000 is allocated to administration, transport, salaries and equipment in the ratio 2:3:5:10. Find the amount allocated to each category.
+2. A family spends 35% of its income on food, 20% on rent, 15% on transport and saves the remainder. If its monthly income is KSh 120,000, calculate its savings.
+3. A company distributes 40% of its profits to shareholders, 25% to employees and 15% to research. What percentage remains undistributed?
+4. A school allocates 30% of its annual budget to salaries, 25% to infrastructure and 20% to learning resources. If KSh 1,250,000 remains, find the original budget.
+5. Three partners share profits in the ratio 2:3:5. The first partner receives 20% of the total profit as a management bonus before the remaining profit is shared in the same ratio. Find each partner's final share as a percentage of total profit, assuming the bonus goes to the first partner.
+6. A farmer allocates 40% of his land to maize, 25% of the remainder to beans and the rest to wheat. Find the percentage of the total land used for each crop.
+7. An organisation spends 45% of its funds on projects. Of the remaining funds, 60% is spent on administration. Find the percentage of the original funds remaining.
+8. A company distributes its annual profit among four departments in the ratio 3:4:5:8. The department receiving the smallest share gets KSh 450,000. Find the total profit.
+9. A sum is divided such that A receives 25%, B receives 40% of the remainder, and C receives the balance. Express their shares in the simplest ratio.
+10. A school has 2,000 students. Of these, 35% study sciences, 30% study humanities and the remainder study business. If 20% of science students transfer to business, find the new percentage distribution.
+
+## Set 19: Percentage Errors and Accuracy
+
+1. A measured length is 48 cm, while its actual length is 50 cm. Calculate the percentage error.
+2. A trader records a weight as 24 kg instead of the actual 25 kg. Find the percentage error.
+3. A survey estimates a population at 52,500, while the actual population is 50,000. Calculate the percentage error.
+4. A machine is designed to produce 800 units but produces 760. Find the percentage shortfall.
+5. A measurement is 5% greater than the actual value. If the recorded value is 840, find the actual value.
+6. A number is rounded to the nearest 10 and recorded as 370. Find the possible range of its actual value.
+7. A measuring instrument consistently overestimates values by 4%. If it records 624, find the actual measurement.
+8. A trader uses a 900 g weight while claiming it is 1 kg. Find the percentage error in the weight supplied.
+9. A population estimate is 12% below the actual population. If the estimate is 44,000, calculate the actual population.
+10. A calculation produces an answer of 720, while the correct answer is 750. Calculate the percentage error relative to the correct answer.
+
+## Set 20: Ratios, Fractions and Percentages
+
+1. Express the ratio 3:8 as percentages of the total.
+2. A quantity is divided in the ratio 5:7:8. Express each part as a percentage of the whole.
+3. The ratio of A to B is 4:9. A is increased by 50% and B is reduced by 20%. Find the new ratio.
+4. A class has boys and girls in the ratio 7:5. If 20% of boys and 40% of girls are absent, find the percentage of the entire class absent.
+5. Three quantities are in the ratio 2:5:8. The first increases by 25%, the second by 40%, and the third decreases by 25%. Find the new ratio.
+6. A trader spends \( \frac{2}{5} \) of his capital on stock and 30% of the remainder on transport. Express the amount spent on transport as a percentage of the original capital.
+7. A tank is filled to \( \frac{3}{4} \) of its capacity. After adding 20% of its capacity, what percentage of the tank remains empty?
+8. The ratio of male to female employees is 3:7. If 15% of male employees and 25% of female employees leave, calculate the percentage of the original workforce remaining.
+9. A quantity is divided into two parts in the ratio 3:5. The smaller part increases by 40%, while the larger decreases by 10%. Find the percentage change in the total quantity.
+10. A person spends 25% of income on rent, \( \frac{2}{5} \) of the remainder on food and 20% of what remains on transport. Find the percentage of income saved.
+
+## Set 21: Advanced Proportional Reasoning
+
+1. A and B are directly proportional. When A = 15, B = 45. Find B when A = 28.
+2. P varies inversely as Q. If P = 24 when Q = 5, find P when Q = 16.
+3. X varies directly as the square of Y. If X = 72 when Y = 6, find X when Y = 10.
+4. A varies inversely as the square root of B. If A = 12 when B = 9, find A when B = 64.
+5. The time taken to complete a task varies inversely as the number of workers and directly as the size of the task. If 12 workers complete 60 units in 10 days, how many days will 20 workers take to complete 150 units?
+6. The cost of producing an item varies directly as the number of units and inversely as the number of machines. If producing 400 items using 8 machines costs KSh 120,000, find the corresponding cost of producing 600 items using 12 machines under the same cost model.
+7. The force between two objects varies directly as the product of their masses and inversely as the square of the distance between them. If the force is 80 N when the masses are 4 kg and 5 kg at a distance of 2 m, find the force when the masses are 6 kg and 8 kg at a distance of 4 m.
+8. The intensity of light varies inversely as the square of the distance from a source. If the intensity is 180 units at 3 m, find the intensity at 9 m.
+9. The volume of a gas varies directly as its absolute temperature and inversely as its pressure. If the volume is 600 cm³ at 300 K and 100 kPa, find the volume at 400 K and 150 kPa.
+10. The time taken by a group of workers varies inversely as the square root of their combined efficiency. If 16 workers complete a task in 20 days, how long would 36 equally efficient workers take?
+
+## Set 22: Challenge Problems
+
+1. A retailer increases the marked price of an article by 40%. During a promotion, the retailer offers a 20% discount followed by an additional 10% discount. Calculate the final profit percentage if the original cost price equals the original marked price.
+2. A container holds a mixture of milk and water in the ratio 4:1. After 20 litres of the mixture are removed and replaced with water, the ratio becomes 2:3. Find the original volume.
+3. A company's revenue increases by 30%, but its profit increases by 50%. If the original revenue was KSh 2,000,000 and the original profit was KSh 400,000, calculate the percentage change in expenses.
+4. A student scores 60% in the first examination and 80% in the second. If the second examination carries twice the weight of the first, calculate the weighted average percentage.
+5. A trader sells 40% of his stock at a 30% profit. At what percentage profit must the remaining stock be sold to achieve an overall profit of 45%?
+6. A number is increased by 25%. The resulting number is then reduced by 20%. If the final result is 600, find the original number.
+7. A rectangular field has its length increased by 25% and its width reduced by 20%. Calculate the percentage change in its area and perimeter if its original dimensions are 80 m by 50 m.
+8. A population increases by 20% in the first year, decreases by 10% in the second year and increases by 25% in the third year. If the final population is 13,500, find the original population.
+9. A trader mixes three varieties of coffee costing KSh 400, KSh 500 and KSh 650 per kg in the ratio 2:3:5. He sells the mixture at a 20% profit. Find the selling price per kilogram.
+10. A water tank is initially 60% full. After 30% of the water is drained, 240 litres are added, making the tank 80% full. Find the tank's capacity.
+
+
+
+---MSG---
+
+# Percentages and Proportions – Higher-Level Practice Sets
+
+## Set 23: Successive and Reverse Percentage Transformations
+
+1. A quantity is increased by 30%, reduced by 20%, and then increased by 15%. Find the overall percentage change.
+2. A price is reduced by 12%, then increased by 25%. The final price is KSh 44,000. Find the original price.
+3. A number undergoes three successive percentage increases of 10%, 20% and 25%. Express the final number as a percentage of the original.
+4. A population decreases by 20%, increases by 25%, and then decreases by 10%. Find the net percentage change.
+5. A product's price is increased by 40%. By what percentage must the increased price be reduced to restore the original price?
+6. A salary is increased by 15% and subsequently reduced by 15%. If the final salary is KSh 48,875, find the original salary.
+7. A commodity undergoes successive price reductions of 10%, 15% and 20%. Find the equivalent single discount.
+8. A number is first increased by \(x\%\) and then reduced by 20%. Its final value is 8% greater than its original value. Find \(x\).
+9. A quantity is reduced by 25%. By what percentage must the reduced quantity increase to become 10% greater than its original value?
+10. A product undergoes successive changes of +20%, −15%, +10%, and −5%. Find the exact overall percentage change.
+
+## Set 24: Complex Ratios and Percentage Redistribution
+
+1. A school has 1,500 students, with boys and girls in the ratio 7:8. If 10% of the boys and 15% of the girls transfer to another school, find the new ratio.
+2. Three partners share profits in the ratio 3:4:5. Their respective shares are increased by 20%, reduced by 10%, and increased by 15%. Find the new ratio.
+3. A company has 800 employees. The ratio of technical to administrative staff is 5:3. If 20% of technical staff and 25% of administrative staff are promoted to management, find the percentage of the original workforce promoted.
+4. A sum of money is divided between A and B in the ratio 5:7. A transfers 20% of their share to B. Find the new ratio.
+5. A group consists of adults and children in the ratio 4:7. If 25% of the children become adults, find the new ratio of adults to children.
+6. The ratio of red, blue and green balls is 2:3:5. If 20% of red balls and 40% of blue balls are removed, while 10% of green balls are added, find the new ratio.
+7. A company allocates 40% of its budget to salaries, 30% of the remainder to research, and 25% of what remains after research to marketing. Find the percentage allocated to each department and the percentage left.
+8. Two quantities are in the ratio 7:9. The first increases by 30%, while the second decreases by 10%. If their new difference is 54, find their original values.
+9. A family divides its income between savings, food, rent and transport in the ratio 3:5:4:2. If rent expenditure increases by 25% and transport expenditure decreases by 20%, find the new expenditure ratio.
+10. A class has 40% boys. If 25% of boys and 10% of girls leave, what percentage of the original class remains?
+
+## Set 25: Commercial Mathematics and Taxation
+
+1. An item costs KSh 8,500 before VAT. Calculate its price after adding 16% VAT.
+2. A product costs KSh 23,200 inclusive of 16% VAT. Find its price before VAT.
+3. A trader buys an item for KSh 12,000 excluding VAT and sells it for KSh 18,000 excluding VAT. Calculate the profit percentage.
+4. A shopkeeper marks an item 80% above cost price and offers a 25% discount. Find the profit percentage.
+5. An employee earns KSh 120,000 monthly. If 12% is deducted for a contribution and another 8% of the original salary is deducted for other expenses, find the remaining amount.
+6. A business records sales of KSh 2,500,000. If 16% represents VAT-inclusive sales, calculate the VAT component of the total.
+7. A retailer purchases 200 items at KSh 450 each. The retailer sells 70% at KSh 600 each and the remainder at KSh 400 each. Find the overall profit percentage.
+8. An invoice is reduced by a trade discount of 20%, followed by a cash discount of 5%. If the original invoice is KSh 80,000, find the final amount payable.
+9. A product is sold at a price inclusive of 16% VAT for KSh 34,800. If the retailer's pre-tax cost was KSh 25,000, calculate the pre-tax profit percentage.
+10. A trader makes a 25% profit after paying 16% VAT on the purchase price and receiving no VAT credit. If the total cash purchase cost is KSh 11,600 and the selling price is KSh 15,000, calculate the profit relative to the total cash purchase cost.
+
+## Set 26: Population, Growth and Statistics
+
+1. A town has a population of 80,000. It grows by 8% annually. Find its population after 5 years.
+2. A population increases from 120,000 to 151,200 in two years at a constant annual compound growth rate. Find the annual rate.
+3. A city has 60% adults and 40% children. The adult population increases by 12%, while the child population increases by 20%. Find the overall population growth percentage.
+4. A population decreases by 5% annually. After 3 years, it is 85,737.5. Find its initial population.
+5. A country's urban population increases by 25%, while its rural population decreases by 10%. If urban and rural populations initially represent 40% and 60% respectively, find the national population change.
+6. A town's population increases by 10% in one year. The following year, 5% of the resulting population migrates away. Find the overall percentage change.
+7. The population of a village increases by 20%. To restore the original population, what percentage of the increased population must migrate?
+8. A city has 250,000 inhabitants. If 52% are female and 15% of females are above 60 years, find the number of females above 60.
+9. A population grows by 10% in the first year and by 20% in the second year. What constant annual growth rate would produce the same overall increase over two years?
+10. A population increases by \(r\%\) annually for two years, resulting in a total increase of 44%. Find \(r\).
+
+## Set 27: Advanced Mixtures and Repeated Replacement
+
+1. A container has 100 litres of milk. Twenty litres are removed and replaced with water. This process is repeated three times. Find the amount of milk remaining.
+2. A 120-litre solution contains 75% alcohol. Fifteen litres are removed and replaced with pure water. Find the new alcohol concentration.
+3. A tank contains 200 litres of a mixture with milk and water in the ratio 7:3. Thirty litres are removed and replaced with milk. Find the new ratio.
+4. A 150-litre solution contains 40% acid. Twenty litres are removed and replaced with a 70% acid solution. Find the new concentration.
+5. A container holds 80 litres of a 50% salt solution. Twenty litres are removed and replaced with a 20% salt solution. Calculate the new concentration.
+6. A 100-litre mixture contains 60% milk. Ten litres are removed and replaced with water. The process is repeated twice. Find the percentage of milk remaining.
+7. A tank contains 240 litres of water. One-quarter is removed and replaced with a salt solution containing 40% salt. Find the final salt concentration.
+8. A 180-litre mixture contains milk and water in the ratio 5:4. How much pure milk must be added to make the ratio 3:2?
+9. A 100-litre mixture contains 30% alcohol. How much mixture must be removed and replaced with pure alcohol to obtain a 50% alcohol concentration?
+10. A container contains 300 litres of a 40% acid solution. Equal quantities of the solution are removed and replaced with pure water twice. If the final concentration is 25.6%, find the quantity removed each time.
+
+## Set 28: Mathematical Olympiad Challenges
+
+1. A number is 25% of a second number. The second number is 40% of a third number. What percentage of the third number is the first?
+2. A quantity A is 30% greater than B, while B is 20% less than C. Express A as a percentage of C.
+3. Two numbers are such that 40% of the first equals 60% of the second. Find their ratio.
+4. A number is increased by 50%. By what percentage must the result be decreased to obtain a number that is 10% greater than the original?
+5. The numerator of a fraction increases by 25% and its denominator decreases by 20%. Find the percentage increase in the fraction's value.
+6. The numerator and denominator of a fraction both increase by 20%. Determine the percentage change in the fraction.
+7. A number is 20% greater than a second number and 20% less than a third number. Find the ratio of the first to the third.
+8. The price of a commodity increases by 25%. A consumer wants to spend the same amount as before. By what percentage must consumption decrease?
+9. A and B have equal incomes. A saves 20% of income, while B spends 15% more than A's expenditure. Find B's savings or deficit as a percentage of income.
+10. A trader calculates profit as a percentage of selling price instead of cost price. If the trader reports a profit margin of 20% of selling price, find the actual profit percentage on cost price.
+
+---
+
+**Next progression:** Sets 29 onward can explore very challenging IB Diploma-style percentage modelling, weighted proportions, inequalities involving percentages, financial growth models and multi-stage proportional reasoning.
+
+---MSG---
+
+# Percentages and Proportions – Expert Challenge Sets
+
+## Set 29: Advanced Percentage Equations
+
+1. A number is increased by 20% and then reduced by 30%. The result is 672. Find the original number.
+2. Two numbers are in the ratio 4:7. If 25% of the smaller number is added to 20% of the larger number, the result is 48. Find both numbers.
+3. A quantity is increased by \(x\%\), then decreased by \(2x\%\). The final quantity is 86.4% of the original. Find \(x\).
+4. A number is 35% of another number. If the first increases by 40% and the second decreases by 20%, find the percentage of the new first number relative to the new second number.
+5. Two quantities differ by 25% of their sum. Express the smaller quantity as a percentage of the larger quantity.
+6. A number is increased by 15%. By what percentage must the result be reduced to obtain 90% of the original number?
+7. A quantity is reduced by 20%, then increased by \(x\%\). If the final quantity is 110% of the original, find \(x\).
+8. Two numbers are such that 30% of the first equals 45% of the second. If their sum is 500, find the numbers.
+9. A quantity A is 40% greater than B. By what percentage must A decrease to become equal to B?
+10. Three numbers are in the ratio 2:3:4. The first increases by 50%, the second decreases by 20%, and the third increases by 25%. Find the percentage change in their total.
+
+## Set 30: Weighted Percentages and Averages
+
+1. A student scores 65% in an examination worth 40% of the final grade and 80% in another worth 60%. Find the final weighted percentage.
+2. A student obtains 72%, 85% and 64% in three examinations carrying weights in the ratio 2:3:5. Calculate the weighted average.
+3. A trader buys 20 kg of rice at KSh 120/kg and 30 kg at KSh 160/kg. Find the average purchase price per kilogram.
+4. A company has 60% male employees and 40% female employees. The average monthly salary of males is KSh 80,000 and that of females is KSh 70,000. Find the overall average salary.
+5. A school has three classes containing 30, 40 and 50 students, with pass rates of 80%, 75% and 90%, respectively. Find the overall pass percentage.
+6. A shop sells 40% of its products at a 20% profit, 35% at a 10% profit and the remainder at a 15% loss. Find the overall profit percentage, assuming identical cost prices.
+7. A mixture contains three solutions with concentrations of 20%, 40% and 60%, in quantities of 2:3:5. Find the concentration of the resulting mixture.
+8. A student scores 75% in coursework worth 30% of the final grade. What examination score is required to obtain an overall grade of 80%, if the examination carries 70%?
+9. A company has three departments representing 20%, 30% and 50% of its workforce. Their productivity increases by 10%, 15% and 20%, respectively. Find the overall productivity increase, assuming equal initial productivity per employee.
+10. Two examination groups have pass rates of 70% and 85%. If the first group has twice as many candidates as the second, find the combined pass percentage.
+
+## Set 31: Elasticity and Percentage Relationships
+
+1. The price of a product increases by 20%, causing demand to decrease by 15%. Calculate the percentage change in revenue.
+2. The price of a commodity decreases by 10%, resulting in a 25% increase in quantity demanded. Find the percentage change in total expenditure.
+3. A company's production increases by 30%, while the cost per unit decreases by 12%. Find the percentage change in total production cost.
+4. The price of fuel increases by 15%, while a transport company reduces consumption by 18%. Find the percentage change in its fuel expenditure.
+5. A product's selling price increases by 12%, while the quantity sold decreases by 8%. Find the percentage change in total revenue.
+6. A business increases its workforce by 20%, but productivity per worker falls by 10%. Find the percentage change in total output.
+7. A company increases its advertising budget by 25%, resulting in a 40% increase in sales volume. Calculate the percentage change in sales volume per unit of advertising expenditure.
+8. The price of a product increases by 30%, while its demand falls by 20%. Calculate the percentage change in revenue.
+9. A farmer increases cultivated land by 15%, while yield per hectare increases by 12%. Find the percentage increase in total production.
+10. A factory reduces its workforce by 10%, but increases average worker productivity by 25%. Find the overall percentage change in production.
+
+## Set 32: Percentage Bounds and Inequalities
+
+1. A number is increased by between 10% and 20%. If the original number is 500, determine the possible range of the resulting values.
+2. A product is discounted by more than 15% but less than 25%. If its marked price is KSh 8,000, determine the range of possible selling prices.
+3. A quantity increases by 20% and subsequently decreases by an unknown percentage \(p\%\). If the final quantity is at least 90% of the original, find the maximum possible value of \(p\).
+4. A student scores between 65% and 75% in an examination containing 240 marks. Determine the range of possible marks.
+5. The price of a commodity increases by at least 12% but by less than 18%. If its initial price is KSh 2,500, find the range of possible final prices.
+6. A population decreases by 5% annually. Determine the minimum number of complete years required for it to fall below 80% of its original value.
+7. A trader makes a profit of between 15% and 25%. If the cost price is KSh 40,000, find the range of possible selling prices.
+8. A quantity is increased by \(x\%\) and then reduced by 10%. If the final quantity exceeds the original by at least 8%, find the minimum value of \(x\).
+9. A product receives two successive discounts of \(a\%\) and 20%. The equivalent discount is greater than 30%. Find the minimum possible value of \(a\).
+10. A company increases its revenue by \(x\%\) and reduces its expenditure by 10%. If its profit increases by at least 50%, determine the relationship between \(x\), initial revenue and initial expenditure.
+
+## Set 33: Financial Modelling and Investment
+
+1. An investment of KSh 250,000 earns 8% compound interest annually. Find its value after 6 years.
+2. An investment increases by 12% annually for three years, then decreases by 8% in the fourth year. Calculate its overall percentage growth.
+3. A business's revenue increases by 15% annually. Find the number of complete years required for revenue to more than double.
+4. A machine depreciates by 18% annually. Find the percentage of its original value remaining after 5 years.
+5. An investment earns 10% annually, compounded quarterly. Find its percentage growth after 2 years.
+6. An investment of KSh 500,000 grows to KSh 665,500 in three years under annual compound interest. Find the annual interest rate.
+7. An investor deposits KSh 100,000 at the beginning of each year for three years into an account earning 10% annually. Calculate the accumulated value immediately after the third deposit has earned its first year's interest.
+8. A company experiences annual revenue growth of 20%, 15%, −10% and 25% over four years. Find its average annual compound growth rate.
+9. An asset depreciates by 15% annually. After three years, an additional 10% depreciation is applied to its remaining value. Find its overall percentage depreciation.
+10. A bank offers two investment options: 12% simple interest annually or 10% compound interest annually. Determine which option produces a greater return over 5 years on KSh 200,000.
+
+## Set 34: Complex Multi-Stage Proportions
+
+1. Twelve workers working 8 hours daily complete 60% of a project in 15 days. How many additional workers, working 10 hours daily, are needed to complete the remaining project in 5 days?
+2. A factory has 15 machines producing 3,600 units in 12 hours. After 20% of the machines break down, how many hours will the remaining machines need to produce 4,800 units?
+3. Twenty workers can complete a project in 30 days. After 10 days, 25% of the workers leave. How many additional workers must be recruited to finish the remaining work in 15 days?
+4. A water reservoir is filled by 8 pipes in 12 hours. After 4 hours, 2 pipes stop working. Find the total time required to fill the reservoir.
+5. A team of 24 workers completes 40% of a job in 8 days. The team is then increased by 50%. Find the additional time required to finish the job.
+6. Ten machines operating 6 hours daily produce 4,000 units in 8 days. How many machines operating 10 hours daily are needed to produce 12,000 units in 6 days?
+7. A project requires 480 worker-days. After 40% of the work is completed by 16 workers, 8 more workers join. Find the total number of days required.
+8. A tank is filled by three pipes in 6, 8 and 12 hours respectively. If all three operate together for 2 hours and the slowest pipe is then closed, how much additional time is needed to fill the tank?
+9. Eighteen workers working 7 hours daily complete 75% of a project in 20 days. How many workers working 8 hours daily are needed to complete the remaining work in 5 days?
+10. A factory increases its machines by 25%, operating hours by 20%, and production efficiency by 10%. Find the overall percentage increase in production.
+
+## Set 35: IB Diploma-Style Extended Challenges
+
+1. A company has an annual turnover of KSh 12 million. Its turnover increases by 15% annually, while its operating costs increase by 10% annually. If initial operating costs are KSh 8 million, determine the profit after three years.
+2. A population consists of three age groups in the ratio 2:5:3. Their populations change by +15%, −8% and +20%, respectively. Calculate the overall population growth percentage.
+3. A manufacturer produces an item at a cost of KSh 2,400. The manufacturer increases the cost price by 35% to determine the marked price, then offers two successive discounts of 10% and 15%. Determine the final profit or loss percentage.
+4. A solution contains 35% acid. After adding 18 litres of pure water, its concentration becomes 28%. Determine the original volume.
+5. A retailer sells 30% of stock at a 40% profit, 45% at a 20% profit and the remainder at a 10% loss. Calculate the overall profit percentage.
+6. A town's population grows at \(r\%\) annually. After 3 years, the population is 72.8% greater than its initial population. Find \(r\).
+7. A company reduces its workforce by 20%. By what percentage must average productivity increase to maintain the original output?
+8. A trader offers a discount of 20% and still earns a profit of 20%. If the trader offers a further discount of 10% on the discounted price, determine the resulting profit or loss percentage.
+9. A rectangular field's length increases by 20%, while its width decreases by \(p\%\). If its area increases by 8%, determine \(p\).
+10. A sum of money is divided between A, B and C. A receives 30% of the total, B receives 40% of the remainder, and C receives the balance. If C receives KSh 42,000, find the original sum and each person's share.
+
+---
+
+**Next:** Set 36 onward can progress into exceptionally challenging IB AA HL-style percentage models, recursive percentage sequences, compound growth proofs, optimization, and multi-variable proportional relationships.
+
+---MSG---
+
+# Percentages and Proportions – Expert & IB Diploma Challenge Sets
+
+## Set 36: Recursive Percentage Changes
+
+1. A quantity initially equals 800. Each year it increases by 12% of its value at the beginning of that year. Find its value after 6 years.
+2. A machine depreciates by 15% of its current value annually. Determine the minimum number of complete years required for its value to fall below 40% of its original value.
+3. A population follows the recurrence relation \(P_{n+1}=1.08P_n-1200\). If \(P_0=50,000\), calculate \(P_1,P_2\) and \(P_3\).
+4. An investment grows by 10% annually, but KSh 5,000 is withdrawn at the end of each year. If the initial investment is KSh 100,000, calculate its value after 4 years.
+5. A bacterial population increases by 25% every hour. If the initial population is 800, determine when it first exceeds 10,000.
+6. A company's revenue follows \(R_{n+1}=1.15R_n\). If its initial revenue is KSh 2 million, find the first year in which revenue exceeds KSh 5 million.
+7. A substance loses 18% of its mass every hour. If its initial mass is 500 g, calculate its mass after 8 hours.
+8. A town's population increases by 6% annually, but 2,500 people migrate away every year. Form a recurrence relation and calculate the population after 5 years if the initial population is 80,000.
+9. An investment increases by 8% annually. At the end of each year, 10% of the accumulated amount is withdrawn. Determine the effective annual percentage change.
+10. A quantity is multiplied by 1.2 and then reduced by 15% of the resulting value in every cycle. Express the value after \(n\) cycles in terms of its initial value.
+
+## Set 37: Compound Percentage Proofs
+
+1. Prove that two successive increases of \(a\%\) and \(b\%\) are equivalent to a single increase of
+   \[
+   \left(a+b+\frac{ab}{100}\right)\%.
+   \]
+2. Show that successive decreases of \(a\%\) and \(b\%\) produce an equivalent discount of
+   \[
+   \left(a+b-\frac{ab}{100}\right)\%.
+   \]
+3. A quantity increases by \(x\%\) and then decreases by \(x\%\). Prove that the final value is less than the original value for every \(x>0\).
+4. Prove that increasing a quantity by 25% and then decreasing it by 20% leaves it unchanged.
+5. Show that an increase of 50% requires a decrease of \(33\frac13\%\) to return to the original value.
+6. Two successive increases of 10% and 20% are applied. Determine whether the equivalent increase is greater than their sum, and prove your answer.
+7. If a quantity is increased by \(p\%\) and subsequently decreased by \(q\%\), derive an expression for the net percentage change.
+8. Prove that a 20% increase followed by a 20% decrease produces a 4% overall decrease.
+9. A quantity is reduced by \(a\%\). Derive the percentage increase required to restore its original value.
+10. Prove that the product of two successive percentage multipliers determines the overall percentage change, regardless of the order in which the changes are applied.
+
+## Set 38: Multi-Variable Proportional Relationships
+
+1. A varies directly as B and inversely as C. If A = 24 when B = 12 and C = 5, find A when B = 20 and C = 8.
+2. X varies directly as the square of Y and inversely as Z. If X = 36 when Y = 6 and Z = 4, find X when Y = 10 and Z = 5.
+3. P varies as the cube of Q and inversely as the square root of R. If P = 16 when Q = 2 and R = 4, find P when Q = 3 and R = 9.
+4. The time taken to complete a task varies directly as the amount of work and inversely as the product of the number of workers and their daily working hours. If 15 workers working 8 hours daily complete 240 units in 10 days, determine the time taken by 20 workers working 6 hours daily to complete 360 units.
+5. The volume of a gas varies directly as its temperature and inversely as its pressure. If its volume is 480 cm³ at 300 K and 100 kPa, calculate its volume at 360 K and 120 kPa.
+6. The intensity of radiation varies directly as the source power and inversely as the square of the distance. If intensity is 200 units at 5 m from a 500 W source, calculate the intensity at 8 m from an 800 W source.
+7. The cost of transporting goods varies directly as mass and distance. If transporting 5 tonnes over 120 km costs KSh 18,000, find the cost of transporting 8 tonnes over 250 km.
+8. The energy produced by a machine varies directly as its power and operating time, but inversely as its percentage efficiency loss. If its output is 400 units at 80% efficiency, determine the output at 90% efficiency when operating time increases by 20% and power remains constant.
+9. A quantity A varies directly as \(B^{3/2}\) and inversely as \(C^2\). If A = 32 when B = 4 and C = 2, find A when B = 9 and C = 3.
+10. The time taken by a vehicle to complete a journey varies inversely as its speed. If the vehicle's speed increases by 25%, determine the percentage decrease in journey time.
+
+## Set 39: Percentage Optimization
+
+1. A retailer sells an item at KSh 2,400. For every 10% increase in price, sales decrease by 5%. Determine the revenue when the price is increased by 20%, assuming initial sales of 500 items.
+2. A company has 100 workers. Each worker produces 40 units daily. The company can increase its workforce by 20%, but average productivity falls by 5%. Calculate the new daily production.
+3. A farmer has 200 hectares of land. The yield per hectare increases by 15% when fertilizer expenditure increases by 20%. Determine the percentage change in output per shilling spent on fertilizer.
+4. A trader has KSh 100,000 to invest in two businesses. One earns 12% annually and the other 18%. How should the money be divided to obtain an average annual return of 15%?
+5. A business sells 1,000 products at KSh 500 each. For every 5% increase in price, the number sold falls by 8%. Determine the revenue after a 15% price increase.
+6. A rectangular garden has a fixed perimeter of 120 m. Determine the dimensions that maximize its area and express the maximum area as a percentage of the area of a 20 m by 40 m rectangle.
+7. A company reduces its production cost per unit by 12%, while production volume increases by 25%. Calculate the percentage change in total production cost.
+8. A trader has a fixed budget and can purchase two products. Product A increases in price by 20%, while product B decreases by 10%. Determine the percentage changes in quantities purchasable if the entire budget is spent on either product separately.
+9. A manufacturer wants to maintain the same profit after production costs increase by 15% and selling price increases by 10%. Determine the required change in sales volume, assuming the original profit margin is 25% and the original selling price is KSh 100 per unit.
+10. A company increases its advertising expenditure by 30%. Sales increase by 45%, but the profit margin falls from 25% to 20%. Determine the percentage change in total profit, assuming the original revenue was KSh 2 million.
+
+## Set 40: Advanced Mixture and Concentration Models
+
+1. A 200-litre solution contains 35% acid. Pure water is added until the concentration becomes 28%. Find the volume of water added.
+2. A 150-litre solution contains 40% alcohol. Some solution is removed and replaced with pure alcohol until the concentration becomes 55%. Find the volume removed and replaced.
+3. A container has 120 litres of milk and water in the ratio 5:3. How much mixture must be removed and replaced with water to obtain a ratio of 1:1?
+4. A 250-litre solution contains 60% salt. Water evaporates until the concentration becomes 75%. Calculate the amount of water evaporated.
+5. Two acid solutions contain 25% and 65% acid. How should they be mixed to obtain 40% acid?
+6. A 100-litre solution contains 30% salt. Twenty litres are removed and replaced with a 50% salt solution. Find the new concentration.
+7. A 300-litre mixture contains milk and water in the ratio 7:3. How much water must be added so that milk represents 50% of the new mixture?
+8. A 200-litre solution contains 45% acid. Ten litres are removed and replaced with water repeatedly. Determine the minimum number of replacements needed to reduce the concentration below 20%.
+9. A 500-litre tank contains 20% alcohol. A 40% alcohol solution is added until the concentration reaches 30%. Find the quantity added.
+10. A container has 240 litres of a mixture containing 60% milk. A quantity of the mixture is removed and replaced with pure milk. The resulting concentration is 75%. Find the volume removed and replaced.
+
+## Set 41: IB-Style Extended Investigation Questions
+
+1. A population is modelled by
+   \[
+   P(t)=P_0(1+r)^t.
+   \]
+   Given that the population increases by 72.8% in three years, calculate \(r\) and determine the doubling time.
+
+2. A machine depreciates according to
+   \[
+   V(t)=V_0(1-r)^t.
+   \]
+   Its value falls to 40% of its original value after 5 years. Determine its annual depreciation rate.
+
+3. An investment grows according to
+   \[
+   A(t)=P\left(1+\frac{r}{100}\right)^t.
+   \]
+   If its value increases by 50% over four years, determine the annual compound growth rate.
+
+4. A company's annual revenue is modelled by
+   \[
+   R_n=R_0(1.12)^n.
+   \]
+   Find the minimum integer \(n\) for which revenue exceeds 200% of its initial value.
+
+5. A population follows the model
+   \[
+   P(t)=P_0e^{kt}.
+   \]
+   If the population doubles in 12 years, determine \(k\) and the percentage growth after 5 years.
+
+6. An investment follows an exponential growth model. Its value increases from KSh 100,000 to KSh 180,000 in 6 years. Determine its annual effective growth rate.
+
+7. A radioactive substance has a half-life of 8 years. Determine the percentage of the original substance remaining after 20 years.
+
+8. The concentration of a chemical decreases exponentially according to
+   \[
+   C(t)=C_0e^{-kt}.
+   \]
+   If 30% of the substance remains after 10 hours, determine the time required for 90% of the original substance to decay.
+
+9. A town's population increases by 4% annually. Determine the number of years required for the population to increase by 75%, giving your answer to the nearest whole year.
+
+10. Two investments follow different growth models:
+    \[
+    A(t)=100000(1.08)^t
+    \]
+    \[
+    B(t)=120000(1.05)^t.
+    \]
+    Determine when investment A first becomes more valuable than investment B.
+
+---
+
+## Set 42: Extreme Challenge – Mixed Percentage and Proportion Problems
+
+1. A trader buys two items for the same amount of money. The first is sold at a 30% profit and the second at a 20% loss. If the combined selling price is KSh 22,000, find the original cost of each item and the overall profit or loss percentage.
+
+2. A company has three branches. Their revenues are in the ratio 2:3:5. Their respective revenue changes are +20%, −15% and +30%. Calculate the overall percentage change in company revenue.
+
+3. A tank is initially 80% full. After removing 25% of its contents and adding 180 litres, it becomes 90% full. Find the capacity of the tank.
+
+4. A school has 60% female students. The number of female students increases by 10%, while male enrolment decreases by 15%. If the new school population is 1,870, determine the original enrolment.
+
+5. A trader marks an item 75% above cost price. Two successive discounts are offered. The first is 20%, and the final selling price gives a profit of 20%. Find the second discount percentage.
+
+6. A company's expenditure is 75% of its revenue. Revenue increases by 20%, while expenditure increases by 15%. Calculate the percentage increase in profit.
+
+7. A quantity increases by 20% annually for two years. The final quantity is then reduced by 30%. Determine the percentage change from its original value.
+
+8. Three partners invest capital in the ratio 3:4:5. Their profits are shared in proportion to capital, but the third partner receives an additional 10% of the total profit as a management bonus before the remaining profit is divided between the partners in their original capital ratio. Find the final profit-sharing ratio.
+
+9. A manufacturer reduces the weight of a product by 12% but keeps its selling price unchanged. Determine the percentage increase in price per unit of weight.
+
+10. A commodity's price increases by 20%, then decreases by 25%, and finally increases by 40%. Determine the single percentage change that would produce the same final price.
+
+
+
+---MSG---
+
+# Comparing Percentages – Practice Question Sets
+
+Progressive non-algebraic question sets covering comparison of percentages, quantities, percentage differences, relative changes, rankings and real-life applications.
+
+## Set 1: Comparing Two Percentages
+
+1. Which is greater: 25% of 400 or 30% of 300?
+2. Which is smaller: 40% of 250 or 35% of 280?
+3. Compare 15% of 600 with 20% of 450.
+4. Which is greater: 12% of 750 or 18% of 500?
+5. Compare 65% of 200 with 50% of 260.
+6. Which is greater: 7.5% of 800 or 12% of 500?
+7. Compare 125% of 80 with 80% of 125.
+8. Which is smaller: 22% of 450 or 18% of 550?
+9. Compare 0.5% of 8,000 with 4% of 1,000.
+10. Which is greater: 150% of 240 or 125% of 300?
+
+## Set 2: Comparing Percentages of Different Quantities
+
+1. A has 40% of 500 while B has 35% of 600. Who has the greater quantity?
+2. A shop sells 25% of 800 items while another sells 30% of 650 items. Which shop sells more?
+3. School A has 45% of 400 students participating in sports. School B has 50% of 360 students participating. Which school has more participants?
+4. Farmer A harvests 60% of 750 kg of maize, while Farmer B harvests 55% of 800 kg. Who harvests more?
+5. A company has 35% of 1,200 employees working remotely. Another has 40% of 1,000 employees working remotely. Compare the numbers.
+6. A tank contains 75% of its 800-litre capacity. Another contains 80% of its 700-litre capacity. Which contains more water?
+7. A student scores 80% of 75 marks, while another scores 75% of 80 marks. Compare their scores.
+8. A trader sells 45% of 600 products, while another sells 50% of 520 products. Who sells more?
+9. A factory produces 85% of its target of 2,000 units. Another produces 90% of its target of 1,800 units. Which produces more?
+10. A family saves 20% of KSh 90,000 while another saves 25% of KSh 72,000. Compare their savings.
+
+## Set 3: Comparing Percentage Increase and Decrease
+
+1. A quantity increases from 200 to 250. Another increases from 400 to 460. Which has the greater percentage increase?
+2. The price of an item rises from KSh 500 to KSh 600. Another rises from KSh 800 to KSh 920. Compare their percentage increases.
+3. A population decreases from 1,000 to 850. Another decreases from 2,000 to 1,700. Compare their percentage decreases.
+4. A student's marks increase from 60 to 75, while another's increase from 80 to 96. Who improves by a greater percentage?
+5. A car's value decreases from KSh 1,200,000 to KSh 960,000. Another decreases from KSh 800,000 to KSh 600,000. Which depreciates by a greater percentage?
+6. A salary increases from KSh 40,000 to KSh 48,000. Another increases from KSh 60,000 to KSh 69,000. Compare the percentage increases.
+7. The production of Factory A increases from 5,000 to 5,750 units. Factory B increases from 8,000 to 9,040 units. Which has the greater percentage growth?
+8. A commodity decreases in price from KSh 250 to KSh 200. Another decreases from KSh 400 to KSh 340. Compare the percentage reductions.
+9. A business increases its profit from KSh 100,000 to KSh 130,000. Another increases from KSh 200,000 to KSh 250,000. Which experiences the greater percentage increase?
+10. Two populations increase by 120 people. The first grows from 600 to 720, while the second grows from 1,200 to 1,320. Compare their percentage increases.
+
+## Set 4: Comparing Fractions, Decimals and Percentages
+
+1. Which is greatest: 0.35, 32% or \(\frac{1}{3}\)?
+2. Arrange in ascending order: 45%, 0.48, \(\frac{1}{2}\), 0.425.
+3. Which is smallest: \(\frac{3}{8}\), 37%, or 0.4?
+4. Arrange in descending order: 0.625, 62%, \(\frac{5}{8}\), 65%.
+5. Which is greater: \(\frac{7}{20}\) or 34.5%?
+6. Compare 0.075, 7.2% and \(\frac{3}{40}\).
+7. Arrange in ascending order: \(\frac{2}{3}\), 66.5%, 0.67 and 65%.
+8. Which is greater: \(\frac{11}{16}\) or 68%?
+9. Compare 125%, 1.24 and \(\frac{6}{5}\).
+10. Arrange in descending order: 0.875, 87%, \(\frac{7}{8}\), 88%.
+
+## Set 5: Comparing Percentage Discounts
+
+1. Which gives a greater discount on KSh 5,000: 15% or KSh 800?
+2. Compare a 20% discount on KSh 8,000 with a 15% discount on KSh 10,000.
+3. Shop A offers 25% off an item costing KSh 4,000. Shop B offers 30% off an item costing KSh 3,500. Which gives the lower final price?
+4. Which is a greater saving: 12.5% off KSh 16,000 or 10% off KSh 20,000?
+5. A shop offers successive discounts of 10% and 20%. Another offers a single discount of 28%. Which is better?
+6. Compare a single 35% discount with successive discounts of 20% and 18%.
+7. Store A reduces an item's price from KSh 12,000 to KSh 9,000. Store B offers a 22% discount on KSh 11,000. Which offers a greater percentage discount?
+8. Which provides greater savings: 15% off KSh 6,000 followed by KSh 300 off, or a flat 22% discount?
+9. A product is discounted by 25% and then by 10%. Compare this with a single 32.5% discount.
+10. Two shops offer discounts of 30% and 20% respectively. The first shop charges KSh 7,000 and the second KSh 6,000 before discounts. Which has the lower selling price?
+
+## Set 6: Comparing Profit and Loss Percentages
+
+1. Trader A makes a 20% profit on KSh 5,000. Trader B makes a 15% profit on KSh 8,000. Who earns more?
+2. Which represents a greater loss: 25% of KSh 4,000 or 20% of KSh 5,500?
+3. A trader earns KSh 1,200 profit on an item costing KSh 6,000. Another earns KSh 1,500 on an item costing KSh 10,000. Compare their profit percentages.
+4. A product is sold at a 15% profit, while another is sold at a 20% loss. If both have the same cost price, compare their selling prices.
+5. Trader A buys an item for KSh 8,000 and sells it for KSh 9,600. Trader B buys an item for KSh 12,000 and sells it for KSh 14,400. Compare their profit percentages.
+6. A trader loses 10% on one item and gains 10% on another. Both items have equal selling prices. Determine the overall result.
+7. Two traders each make KSh 2,000 profit. One invests KSh 10,000 and the other KSh 20,000. Compare their profit rates.
+8. A retailer marks an item 40% above cost and offers a 25% discount. Another marks an item 30% above cost and offers a 15% discount. Compare their profit percentages.
+9. Two items are sold for KSh 12,000 each. One generates a 20% profit and the other a 20% loss. Compare the absolute profit and loss.
+10. Which produces a greater overall profit: selling 50% of stock at 20% profit and the rest at 10% profit, or selling all stock at 15% profit, assuming equal cost prices?
+
+## Set 7: Comparing Successive Percentage Changes
+
+1. Which produces the greater final value: an increase of 20% followed by 10%, or an increase of 30%?
+2. Compare a 15% increase followed by a 15% decrease with no change.
+3. Which is greater: successive increases of 10% and 20%, or successive increases of 15% and 15%?
+4. Compare a 25% decrease followed by a 20% increase with a 10% decrease.
+5. A quantity increases by 40% and then decreases by 30%. Another decreases by 5%. Which has the greater final value?
+6. Compare successive decreases of 10%, 15% and 20% with a single 40% decrease.
+7. Which gives a greater final quantity: +25%, −20%, or +10%, +5%?
+8. A population grows by 10% annually for three years. Another grows by 30% once. Which population is larger?
+9. Compare an increase of 50% followed by a decrease of 40% with a decrease of 10% followed by an increase of 20%.
+10. Two investments start with equal capital. Investment A grows by 12% annually for two years, while B grows by 25% in the first year and 0% in the second. Which is worth more?
+
+## Set 8: Advanced Comparative Reasoning
+
+1. A is 30% greater than B. B is 20% less than C. Which is greater, A or C, and by what percentage?
+2. A is 25% less than B, while C is 20% greater than A. Compare B and C.
+3. The price of product A is 40% greater than product B. By what percentage is B cheaper than A?
+4. The population of Town A is 20% greater than Town B. Town B is what percentage smaller than Town A?
+5. A's salary is 25% greater than B's. B's salary is 20% less than C's. Compare A's salary with C's.
+6. A quantity is 60% of B. B is 150% of C. Express A as a percentage of C.
+7. The area of rectangle A is 25% greater than rectangle B. By what percentage is B's area smaller than A's?
+8. A company's expenditure is 80% of its revenue. Another company's expenditure is 75% of its revenue. Which has a greater profit margin?
+9. A student scores 80% of the marks obtained by another student. The second student scores 25% more than a third student. Express the first student's marks as a percentage of the third student's marks.
+10. A product's price is 20% greater than another product's price. Its weight is 25% greater. Compare their prices per kilogram.
+
+## Set 9: Ranking and Ordering Percentages
+
+1. Arrange the following in ascending order: 18% of 500, 22% of 400, 15% of 600 and 25% of 350.
+2. Rank these percentage increases from greatest to smallest: 40 to 50, 80 to 100, 120 to 150 and 200 to 240.
+3. Arrange the following discounts from greatest saving to smallest saving: 20% of KSh 5,000, 15% of KSh 8,000, 25% of KSh 3,000 and 10% of KSh 10,000.
+4. Rank the following profit rates: KSh 600 profit on KSh 3,000; KSh 900 on KSh 6,000; KSh 1,200 on KSh 8,000; KSh 750 on KSh 2,500.
+5. Arrange the following quantities in descending order: 75% of 800, 80% of 700, 65% of 900 and 90% of 600.
+6. Rank the following percentage decreases from smallest to greatest: 150 to 135, 250 to 200, 400 to 340 and 600 to 510.
+7. Arrange the following in ascending order: 0.45, 46%, \(\frac{9}{20}\), 0.455 and 44.8%.
+8. Four students obtain 72%, 85%, 68% and 79%. Arrange their results from highest to lowest.
+9. Rank four businesses by revenue growth: KSh 100,000 to 125,000; KSh 200,000 to 230,000; KSh 80,000 to 104,000; KSh 500,000 to 575,000.
+10. Arrange the following successive percentage changes from greatest final multiplier to smallest: +20%, −10%; +10%, +10%; +30%, −20%; −10%, +25%.
+
+## Set 10: IB-Style Comparative Challenges
+
+1. A quantity A increases by 20%, while quantity B increases by 25%. If A was initially 20% greater than B, determine which is greater after the changes.
+2. Two investments have equal initial values. A earns 8% compound interest annually, while B earns 15% simple interest annually. Compare their values after 3 years.
+3. A product's price increases by 25%, while its weight decreases by 20%. Compare its new price per unit of weight with the original.
+4. Two populations grow by different annual rates. Population A increases by 10% for three years, while population B increases by 15% for two years. If their initial populations are equal, compare their final populations.
+5. A trader sells two products at equal selling prices. One produces a 25% profit and the other a 25% loss. Determine which has the greater absolute cost price and calculate the overall result.
+6. A company's revenue increases by 20%, while its expenses increase by 25%. If the original profit margin is 40%, determine whether the profit increases or decreases.
+7. Two quantities are initially in the ratio 3:4. The first increases by 40% and the second decreases by 10%. Compare their new values.
+8. A number is increased by 20% and another is decreased by 20%. If their initial values are equal, calculate the percentage difference between their final values, using the smaller final value as the reference.
+9. A rectangle's length increases by 20% and width decreases by 10%. A square's side increases by 5%. Compare the percentage changes in their areas.
+10. Three investments have annual growth rates of 8%, 10% and 12%, respectively. Their initial capitals are in the ratio 3:2:1. Rank their accumulated values after two years.
+
+---
+
+I can continue with more demanding sets involving **comparing percentage points, relative percentage differences, chained comparisons, weighted percentage rankings and IB mathematical reasoning problems**.
+
+---MSG---
+
+## Set 11: Advanced Comparison of Percentages
+
+1. The price of a laptop increases from KSh 48,000 to KSh 60,000. The price of another increases from KSh 75,000 to KSh 90,000. Which laptop experiences the greater percentage increase?
+
+2. A school has 480 boys and 520 girls. In another school, 540 boys and 660 girls are enrolled. Which school has the higher percentage of boys?
+
+3. A shop reduces the price of an item by 20% and then increases the reduced price by 25%. Another shop increases the original price by 5%. Which shop's final price is higher?
+
+4. A student's score increases from 64 to 80, while another student's score increases from 75 to 90. Compare their percentage improvements.
+
+5. A company increases its workforce from 240 to 300 employees. Another increases its workforce from 400 to 490 employees. Which company records the greater percentage growth?
+
+6. Two investments grow over the same period. Investment A increases by 12% in the first year and 8% in the second year. Investment B increases by 10% in each year. Which investment has the greater overall percentage growth?
+
+7. A water tank is 65% full. After 30 litres are added, it becomes 80% full. Another tank is 75% full and requires 40 litres to become completely full. Which tank has the greater capacity?
+
+8. A trader sells two products. Product A generates a profit of 18% on a cost price of KSh 25,000. Product B generates a profit of 15% on a cost price of KSh 32,000. Which product generates the greater profit amount?
+
+9. The population of Town A increases by 15% and then decreases by 10%. The population of Town B decreases by 10% and then increases by 15%. Compare their final populations if their initial populations were equal.
+
+10. A school reports that 72% of its students passed an examination. Another school reports that 84% passed. However, the first school had 250 candidates while the second had 180. Which school had more students who failed, and by what percentage did the larger number exceed the smaller number?
+
+## Set 12: Percentage Points and Relative Percentage Change
+
+1. A pass rate increases from 56% to 70%. Calculate the increase in percentage points and the relative percentage increase.
+
+2. A bank reduces its interest rate from 12% to 9%. Compare the decrease in percentage points with the relative percentage decrease.
+
+3. The unemployment rate falls from 15% to 12%. Another country's rate falls from 8% to 5%. Which country experiences the greater reduction in percentage points? Which experiences the greater relative percentage reduction?
+
+4. A school's attendance rate rises from 80% to 88%. Another school's attendance rises from 90% to 96%. Compare the improvements in percentage points and relative percentage terms.
+
+5. A tax rate increases from 18% to 21%. A second tax rate increases from 25% to 28%. Which has the greater relative percentage increase?
+
+6. A product's market share rises from 20% to 26%. Another product's market share rises from 35% to 42%. Compare their percentage-point increases and relative percentage increases.
+
+7. The proportion of defective items in a factory decreases from 8% to 5%. If the factory produces 12,000 items in each period, compare the number of defective items before and after the improvement.
+
+8. A medicine reduces a symptom's occurrence from 40% to 28%. Another reduces it from 25% to 15%. Compare the relative reductions.
+
+9. A company's market share increases by 5 percentage points from an initial 10%. Another company's share increases by 5 percentage points from an initial 40%. Compare their relative percentage increases.
+
+10. A school raises its examination pass rate from 65% to 78%. A second school raises its rate from 72% to 86.4%. Determine which school has the greater relative improvement, despite having different percentage-point increases.
+
+---
+
+If you want, I can:
+
+- Ask for practice problem examples
+- Request explanations of comparison methods
+- Request a quiz on percentage comparisons

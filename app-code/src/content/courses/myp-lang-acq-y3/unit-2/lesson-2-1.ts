@@ -12,17 +12,34 @@ export const lesson21: Lesson = {
     "Criterion D: Writing",
   ],
   vocabulary: [
-    { term: "Experience", definition: "Something you have done or been part of in your life." },
-    { term: "Present perfect", definition: "A tense for experiences up to now: 'I have visited Spain.'" },
-    { term: "Ever / never", definition: "Words used with present perfect: 'Have you ever...?', 'I have never...'" },
-    { term: "Opinion", definition: "What you think or believe about something." },
-    { term: "Reason", definition: "Why you think something — the explanation for an opinion." },
+    {
+      term: "Experience",
+      definition: "Something you have done or been part of in your life.",
+    },
+    {
+      term: "Present perfect",
+      definition: "A tense for experiences up to now: 'I have visited Spain.'",
+    },
+    {
+      term: "Ever / never",
+      definition:
+        "Words used with present perfect: 'Have you ever...?', 'I have never...'",
+    },
+    {
+      term: "Opinion",
+      definition: "What you think or believe about something.",
+    },
+    {
+      term: "Reason",
+      definition: "Why you think something — the explanation for an opinion.",
+    },
   ],
   concepts: [
     {
       id: "mla3-u2-experiences-opinions",
       title: "Talking about experiences and giving opinions",
-      skill: "Use present perfect for experiences and structure opinions with reasons in speaking.",
+      skill:
+        "Use present perfect for experiences and structure opinions with reasons in speaking.",
       lesson: {
         sections: [
           {
@@ -39,12 +56,20 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Present perfect", statement: "have/has + past participle; ever/never/already/yet" },
-          { name: "Opinion structure", statement: "Opinion + because + reason + example" },
+          {
+            name: "Present perfect",
+            statement: "have/has + past participle; ever/never/already/yet",
+          },
+          {
+            name: "Opinion structure",
+            statement: "Opinion + because + reason + example",
+          },
         ],
         workedExample: {
-          problem: "Answer: 'Have you ever tried sushi?' — say yes or no with a detail.",
-          solution: "'Yes, I have tried sushi. I ate it in Japan last year — it was delicious.' / 'No, I have never tried sushi, but I would like to.'",
+          problem:
+            "Answer: 'Have you ever tried sushi?' — say yes or no with a detail.",
+          solution:
+            "'Yes, I have tried sushi. I ate it in Japan last year — it was delicious.' / 'No, I have never tried sushi, but I would like to.'",
         },
       },
       questions: [
@@ -65,10 +90,19 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present perfect form", statement: "have/has + past participle (visited)." },
+              {
+                kind: "convention",
+                name: "Present perfect form",
+                statement: "have/has + past participle (visited).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'have visited' is correct.", working: "have visited", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'have visited' is correct.",
+                working: "have visited",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** I have visited Paris.",
             commonErrors: ["Using base form or -ing after have."],
@@ -83,13 +117,29 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion + reason", statement: "Opinion must be followed by a reason (because/so)." },
+              {
+                kind: "skill",
+                name: "Opinion + reason",
+                statement: "Opinion must be followed by a reason (because/so).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — clear opinion stated.", working: "I think ...", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — reason given with 'because' and correct grammar.", working: "because ...", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion C: Speaking — clear opinion stated.",
+                working: "I think ...",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — reason given with 'because' and correct grammar.",
+                working: "because ...",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I think school uniforms are good because they are fair for everyone.'",
+            finalAnswer:
+              "e.g. 'I think school uniforms are good because they are fair for everyone.'",
             commonErrors: ["Opinion without any reason."],
             examinerNote: "Both opinion and reason required.",
           },
@@ -102,16 +152,47 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present perfect with ever/never", statement: "have/has + past participle; questions invert have/has." },
+              {
+                kind: "convention",
+                name: "Present perfect with ever/never",
+                statement:
+                  "have/has + past participle; questions invert have/has.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I have never tried surfing.'", working: "have never tried", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'Have you ever been to Australia?'", working: "Have you ever been", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — correct meaning preserved (experience, not specific time).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — correct spelling of participles (tried, been).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I have never tried surfing.'",
+                working: "have never tried",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Have you ever been to Australia?'",
+                working: "Have you ever been",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — correct meaning preserved (experience, not specific time).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct spelling of participles (tried, been).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(1) I have never tried surfing. (2) Have you ever been to Australia?",
-            commonErrors: ["'I never tried' — missing have.", "'Have you ever went' — wrong participle."],
+            finalAnswer:
+              "(1) I have never tried surfing. (2) Have you ever been to Australia?",
+            commonErrors: [
+              "'I never tried' — missing have.",
+              "'Have you ever went' — wrong participle.",
+            ],
             examinerNote: "Both sentences must be fully correct.",
           },
         },
@@ -121,28 +202,97 @@ export const lesson21: Lesson = {
           totalMarks: 8,
           stem: "Prepare a short talk about an experience you have had and your opinion about it.",
           parts: [
-            { label: "a", prompt: "Write two sentences about an experience using present perfect.", marks: 3 },
-            { label: "b", prompt: "Write your opinion about the experience with a reason.", marks: 3 },
-            { label: "c", prompt: "Add one polite response a listener might give (agree/disagree).", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write two sentences about an experience using present perfect.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Write your opinion about the experience with a reason.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Add one polite response a listener might give (agree/disagree).",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Experience talk", statement: "Present perfect + opinion + reason + response." },
+              {
+                kind: "skill",
+                name: "Experience talk",
+                statement: "Present perfect + opinion + reason + response.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two sentences about a real experience.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — present perfect forms correct (have/has + participle).", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — correct spelling and punctuation.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — clear opinion stated.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — reason with 'because' correctly formed.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — opinion sentence accurate.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — natural response ('I agree' / 'I see your point, but...').", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — response correctly punctuated.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — two sentences about a real experience.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — present perfect forms correct (have/has + participle).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct spelling and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — clear opinion stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — reason with 'because' correctly formed.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — opinion sentence accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — natural response ('I agree' / 'I see your point, but...').",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — response correctly punctuated.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "2 present-perfect sentences + opinion + reason + response.",
-            commonErrors: ["Past simple instead of present perfect for experience.", "Opinion with no reason."],
-            examinerNote: "Present perfect is essential for the experience part.",
+            finalAnswer:
+              "2 present-perfect sentences + opinion + reason + response.",
+            commonErrors: [
+              "Past simple instead of present perfect for experience.",
+              "Opinion with no reason.",
+            ],
+            examinerNote:
+              "Present perfect is essential for the experience part.",
           },
         },
         {
@@ -162,10 +312,19 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past participles", statement: "Irregular participle of eat = eaten." },
+              {
+                kind: "convention",
+                name: "Past participles",
+                statement: "Irregular participle of eat = eaten.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'have eaten' is correct.", working: "have eaten", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'have eaten' is correct.",
+                working: "have eaten",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** I have eaten sushi.",
             commonErrors: ["Using past simple 'ate' after have."],
@@ -189,13 +348,26 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "ever/never/already/yet", statement: "'Ever' asks about any experience; 'yet' and 'already' refer to finished actions." },
+              {
+                kind: "convention",
+                name: "ever/never/already/yet",
+                statement:
+                  "'Ever' asks about any experience; 'yet' and 'already' refer to finished actions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Have you ever been' asks about life experience.", working: "ever", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Have you ever been' asks about life experience.",
+                working: "ever",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** ever",
-            commonErrors: ["Choosing 'yet' — that goes at the end of negative/question sentences about completion."],
+            commonErrors: [
+              "Choosing 'yet' — that goes at the end of negative/question sentences about completion.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -216,10 +388,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "already placement", statement: "'Already' goes between have/has and the participle." },
+              {
+                kind: "convention",
+                name: "already placement",
+                statement:
+                  "'Already' goes between have/has and the participle.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'have already finished' is correct order.", working: "have already finished", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'have already finished' is correct order.",
+                working: "have already finished",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** I have already finished my homework.",
             commonErrors: ["Putting 'already' in the wrong position."],
@@ -234,7 +417,10 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "I think pizza is nice because it is cheap and tasty." },
+              {
+                id: "a",
+                text: "I think pizza is nice because it is cheap and tasty.",
+              },
               { id: "b", text: "I think pizza is nice." },
               { id: "c", text: "Pizza is on the table." },
               { id: "d", text: "I ate pizza yesterday." },
@@ -243,12 +429,24 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion + reason", statement: "A complete spoken opinion needs a 'because' reason." },
+              {
+                kind: "skill",
+                name: "Opinion + reason",
+                statement:
+                  "A complete spoken opinion needs a 'because' reason.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — only B has opinion + because-reason.", working: "because it is cheap and tasty", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — only B has opinion + because-reason.",
+                working: "because it is cheap and tasty",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** I think pizza is nice because it is cheap and tasty.",
+            finalAnswer:
+              "**(a)** I think pizza is nice because it is cheap and tasty.",
             commonErrors: ["Choosing opinion without reason."],
             examinerNote: "C1 for (b).",
           },
@@ -270,10 +468,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "have + participle", statement: "After have/has use the past participle: written, not wrote." },
+              {
+                kind: "convention",
+                name: "have + participle",
+                statement:
+                  "After have/has use the past participle: written, not wrote.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'has wrote' should be 'has written'.", working: "has written", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'has wrote' should be 'has written'.",
+                working: "has written",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** He has wrote three books.",
             commonErrors: ["Missing the wrote/written distinction."],
@@ -297,13 +506,24 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Irregular participles", statement: "take → took → taken; the participle is 'taken'." },
+              {
+                kind: "convention",
+                name: "Irregular participles",
+                statement: "take → took → taken; the participle is 'taken'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — have + taken.", working: "taken", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — have + taken.",
+                working: "taken",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** taken",
-            commonErrors: ["Confusing past simple 'took' with participle 'taken'."],
+            commonErrors: [
+              "Confusing past simple 'took' with participle 'taken'.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -324,10 +544,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present perfect forms", statement: "have/has + past participle." },
+              {
+                kind: "convention",
+                name: "Present perfect forms",
+                statement: "have/has + past participle.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — count: Have...tried, have tried, have been, Have...been, have never been, have seen = 6.", working: "6", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — count: Have...tried, have tried, have been, Have...been, have never been, have seen = 6.",
+                working: "6",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "6",
             commonErrors: ["Counting 'ever' or 'never' as verbs."],
@@ -354,11 +584,27 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Signal words + participles", statement: "already/yet/never/always signal present perfect." },
+              {
+                kind: "convention",
+                name: "Signal words + participles",
+                statement: "already/yet/never/always signal present perfect.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — signal words: already, yet, never, always = 4.", working: "4", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — present perfect: have finished, haven't submitted, have never been, have always wanted = 4.", working: "4", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — signal words: already, yet, never, always = 4.",
+                working: "4",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — present perfect: have finished, haven't submitted, have never been, have always wanted = 4.",
+                working: "4",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "4 signal words; 4 present perfect verbs.",
             commonErrors: ["Counting 'have' alone without participle."],
@@ -373,13 +619,28 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion + reason", statement: "Opinion + because + reason." },
+              {
+                kind: "skill",
+                name: "Opinion + reason",
+                statement: "Opinion + because + reason.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — clear opinion about a season.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — reason with 'because' + correct grammar.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — clear opinion about a season.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — reason with 'because' + correct grammar.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I think summer is the best season because I can go swimming.'",
+            finalAnswer:
+              "e.g. 'I think summer is the best season because I can go swimming.'",
             commonErrors: ["Opinion with no reason."],
             examinerNote: "Both opinion and reason required.",
           },
@@ -392,15 +653,37 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Experience answer", statement: "Present perfect + detail about the experience." },
+              {
+                kind: "skill",
+                name: "Experience answer",
+                statement: "Present perfect + detail about the experience.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — answers yes or no about riding.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — present perfect form correct (have/has + participle).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — second sentence adds a detail, correct English.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — answers yes or no about riding.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — present perfect form correct (have/has + participle).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — second sentence adds a detail, correct English.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Yes, I have ridden a horse. It was scary at first but fun.'",
-            commonErrors: ["Using past simple 'I rode' without present perfect."],
+            finalAnswer:
+              "e.g. 'Yes, I have ridden a horse. It was scary at first but fun.'",
+            commonErrors: [
+              "Using past simple 'I rode' without present perfect.",
+            ],
             examinerNote: "Present perfect essential.",
           },
         },
@@ -418,15 +701,39 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Opinion + polite response", statement: "Track both opinions and the response strategy." },
+              {
+                kind: "skill",
+                name: "Opinion + polite response",
+                statement: "Track both opinions and the response strategy.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — A: games are a waste of time.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A: Listening — B: games can be educational (history example).", marks: 1, markCode: "A" },
-              { reasoning: "Criterion C: Speaking — B disagrees politely: 'I see your point, but...'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — both explained clearly.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion A: Listening — A: games are a waste of time.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A: Listening — B: games can be educational (history example).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — B disagrees politely: 'I see your point, but...'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion C: Speaking — both explained clearly.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "A: waste of time; B: educational. B disagrees politely with example.",
+            finalAnswer:
+              "A: waste of time; B: educational. B disagrees politely with example.",
             commonErrors: ["Missing the polite disagreement strategy."],
             examinerNote: "Must identify the response type.",
           },
@@ -437,24 +744,78 @@ export const lesson21: Lesson = {
           totalMarks: 6,
           stem: "Prepare to discuss an experience you have had and give your opinion about it.",
           parts: [
-            { label: "a", prompt: "Write two sentences about an experience using present perfect.", marks: 3 },
-            { label: "b", prompt: "Write your opinion about it with a reason.", marks: 2 },
-            { label: "c", prompt: "Write a question you could ask a partner about their experience.", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Write two sentences about an experience using present perfect.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Write your opinion about it with a reason.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write a question you could ask a partner about their experience.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Experience discussion", statement: "Present perfect + opinion + reason + question." },
+              {
+                kind: "skill",
+                name: "Experience discussion",
+                statement: "Present perfect + opinion + reason + question.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two real experience sentences.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct present perfect forms.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — correct spelling and punctuation.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — clear opinion stated.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — reason with 'because' correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — appropriate partner question (Have you ever...?).", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — two real experience sentences.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct present perfect forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct spelling and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — clear opinion stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — reason with 'because' correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — appropriate partner question (Have you ever...?).",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "2 present-perfect sentences + opinion + reason + question.",
+            finalAnswer:
+              "2 present-perfect sentences + opinion + reason + question.",
             commonErrors: ["Past simple instead of present perfect."],
             examinerNote: "Present perfect is essential.",
           },
@@ -464,7 +825,8 @@ export const lesson21: Lesson = {
     {
       id: "mla3-u2-short-presentations",
       title: "Giving short presentations",
-      skill: "Structure and deliver a short spoken presentation on a familiar topic.",
+      skill:
+        "Structure and deliver a short spoken presentation on a familiar topic.",
       lesson: {
         sections: [
           {
@@ -481,12 +843,20 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Presentation structure", statement: "Opening + 2-3 points + closing" },
-          { name: "Signposts", statement: "First / Another point / For example / In conclusion" },
+          {
+            name: "Presentation structure",
+            statement: "Opening + 2-3 points + closing",
+          },
+          {
+            name: "Signposts",
+            statement: "First / Another point / For example / In conclusion",
+          },
         ],
         workedExample: {
-          problem: "Write the opening and closing of a presentation about your favourite hobby.",
-          solution: "Opening: 'Hello everyone. Today I will talk about my favourite hobby — photography.' Closing: 'Thank you for listening. Would you like to see my photos?'",
+          problem:
+            "Write the opening and closing of a presentation about your favourite hobby.",
+          solution:
+            "Opening: 'Hello everyone. Today I will talk about my favourite hobby — photography.' Closing: 'Thank you for listening. Would you like to see my photos?'",
         },
       },
       questions: [
@@ -500,17 +870,30 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "A visual aid" },
               { id: "b", text: "The end of the presentation" },
-              { id: "c", text: "A phrase that shows the structure, like 'First' or 'In conclusion'" },
+              {
+                id: "c",
+                text: "A phrase that shows the structure, like 'First' or 'In conclusion'",
+              },
               { id: "d", text: "A type of microphone" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Signposting", statement: "Phrases that mark the structure of a talk." },
+              {
+                kind: "convention",
+                name: "Signposting",
+                statement: "Phrases that mark the structure of a talk.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — signposts guide the audience through the talk.", working: "structure phrases", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — signposts guide the audience through the talk.",
+                working: "structure phrases",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** A phrase that shows the structure",
             commonErrors: ["Confusing signposts with visual aids."],
@@ -525,13 +908,29 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation opening", statement: "Greeting + announce topic + preview structure." },
+              {
+                kind: "convention",
+                name: "Presentation opening",
+                statement: "Greeting + announce topic + preview structure.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — greeting + topic announced.", working: "Hello everyone, today I will talk about...", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct grammar and punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — greeting + topic announced.",
+                working: "Hello everyone, today I will talk about...",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct grammar and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Hello everyone, today I will talk about my favourite sport.'",
+            finalAnswer:
+              "e.g. 'Hello everyone, today I will talk about my favourite sport.'",
             commonErrors: ["Starting with content, no greeting or topic."],
             examinerNote: "Must announce the topic clearly.",
           },
@@ -544,16 +943,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Signpost selection", statement: "Structural phrases (First/In conclusion/For example) organise; emotional words don't." },
+              {
+                kind: "skill",
+                name: "Signpost selection",
+                statement:
+                  "Structural phrases (First/In conclusion/For example) organise; emotional words don't.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — picks 'First', 'In conclusion', 'For example'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — explains each marks a structural moment.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B: Reading — explains why 'Wow'/'Because' don't signpost structure.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — clear, accurate explanation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — picks 'First', 'In conclusion', 'For example'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explains each marks a structural moment.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains why 'Wow'/'Because' don't signpost structure.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — clear, accurate explanation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "First, In conclusion, For example — they mark structure; Wow/Because do not.",
-            commonErrors: ["Choosing 'Because' — it gives reasons, not structure."],
+            finalAnswer:
+              "First, In conclusion, For example — they mark structure; Wow/Because do not.",
+            commonErrors: [
+              "Choosing 'Because' — it gives reasons, not structure.",
+            ],
             examinerNote: "Must justify choices.",
           },
         },
@@ -563,26 +990,90 @@ export const lesson21: Lesson = {
           totalMarks: 8,
           stem: "Write the script for a 1-minute presentation about a hobby, sport or interest.",
           parts: [
-            { label: "a", prompt: "Write an opening (greeting + topic).", marks: 1 },
-            { label: "b", prompt: "Write two main points, each with an example.", marks: 4 },
-            { label: "c", prompt: "Write a closing and include at least three signpost phrases.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write an opening (greeting + topic).",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write two main points, each with an example.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write a closing and include at least three signpost phrases.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation script", statement: "Opening + points with examples + closing + signposts." },
+              {
+                kind: "convention",
+                name: "Presentation script",
+                statement:
+                  "Opening + points with examples + closing + signposts.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — clear opening with topic.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — two distinct main points.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — each point has a concrete example.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct grammar and vocabulary.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — accurate spelling and punctuation.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — appropriate closing.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — at least three signpost phrases used.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — script sounds natural when spoken.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — clear opening with topic.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — two distinct main points.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — each point has a concrete example.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — accurate spelling and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — appropriate closing.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — at least three signpost phrases used.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — script sounds natural when spoken.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Opening + 2 points with examples + closing + 3 signposts.",
+            finalAnswer:
+              "Opening + 2 points with examples + closing + 3 signposts.",
             commonErrors: ["Points without examples.", "No signposts."],
             examinerNote: "Must sound speakable, not just readable.",
           },
@@ -598,18 +1089,32 @@ export const lesson21: Lesson = {
               { id: "a", text: "Hello everyone, today I will talk about..." },
               { id: "b", text: "For example, yesterday..." },
               { id: "c", text: "First, let me tell you..." },
-              { id: "d", text: "Thank you for listening. Do you have any questions?" },
+              {
+                id: "d",
+                text: "Thank you for listening. Do you have any questions?",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation structure", statement: "Closing thanks the audience and invites questions." },
+              {
+                kind: "convention",
+                name: "Presentation structure",
+                statement: "Closing thanks the audience and invites questions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Thank you for listening' closes the talk.", working: "Thank you for listening", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Thank you for listening' closes the talk.",
+                working: "Thank you for listening",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(d)** Thank you for listening. Do you have any questions?",
+            finalAnswer:
+              "**(d)** Thank you for listening. Do you have any questions?",
             commonErrors: ["Choosing an opening or middle signpost."],
             examinerNote: "C1 for (b).",
           },
@@ -631,10 +1136,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation opening", statement: "Greeting + announce topic." },
+              {
+                kind: "convention",
+                name: "Presentation opening",
+                statement: "Greeting + announce topic.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — openings greet and announce the topic.", working: "greeting + topic", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — openings greet and announce the topic.",
+                working: "greeting + topic",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** A greeting and the topic you will talk about",
             commonErrors: ["Starting straight with content."],
@@ -658,10 +1173,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation structure", statement: "Opening, then 2-3 points, then closing." },
+              {
+                kind: "convention",
+                name: "Presentation structure",
+                statement: "Opening, then 2-3 points, then closing.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — logical order: open, develop, close.", working: "opening → points → closing", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — logical order: open, develop, close.",
+                working: "opening → points → closing",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** Opening → main points → closing",
             commonErrors: ["Putting the conclusion first."],
@@ -676,21 +1201,38 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Speak clearly at a steady pace and pause between points" },
+              {
+                id: "a",
+                text: "Speak clearly at a steady pace and pause between points",
+              },
               { id: "b", text: "Speak as fast as possible" },
-              { id: "c", text: "Read every word from notes without looking up" },
+              {
+                id: "c",
+                text: "Read every word from notes without looking up",
+              },
               { id: "d", text: "Avoid eye contact" },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Delivery", statement: "Clear, steady pace + pauses = confident delivery." },
+              {
+                kind: "skill",
+                name: "Delivery",
+                statement: "Clear, steady pace + pauses = confident delivery.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — steady pace and pauses help control nerves.", working: "steady pace", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — steady pace and pauses help control nerves.",
+                working: "steady pace",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** Speak clearly at a steady pace and pause between points",
+            finalAnswer:
+              "**(a)** Speak clearly at a steady pace and pause between points",
             commonErrors: ["Choosing to read monotonously."],
             examinerNote: "C1 for (b).",
           },
@@ -711,20 +1253,37 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "It is too long" },
               { id: "b", text: "It has too many points" },
-              { id: "c", text: "It has no structure — no greeting, examples, signposts or proper closing" },
+              {
+                id: "c",
+                text: "It has no structure — no greeting, examples, signposts or proper closing",
+              },
               { id: "d", text: "It uses too many signposts" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation evaluation", statement: "Good presentations need structure: opening, points with examples, closing, signposts." },
+              {
+                kind: "skill",
+                name: "Presentation evaluation",
+                statement:
+                  "Good presentations need structure: opening, points with examples, closing, signposts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — plan lacks all structural features.", working: "no structure", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — plan lacks all structural features.",
+                working: "no structure",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(c)** It has no structure — no greeting, examples, signposts or proper closing",
-            commonErrors: ["Saying it is 'too short' — the issue is structure."],
+            finalAnswer:
+              "**(c)** It has no structure — no greeting, examples, signposts or proper closing",
+            commonErrors: [
+              "Saying it is 'too short' — the issue is structure.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -745,10 +1304,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Signpost meanings", statement: "'For example' introduces an illustration." },
+              {
+                kind: "convention",
+                name: "Signpost meanings",
+                statement: "'For example' introduces an illustration.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'For example' introduces an example.", working: "For example", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'For example' introduces an example.",
+                working: "For example",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** For example",
             commonErrors: ["Choosing 'In conclusion' — that ends the talk."],
@@ -772,10 +1341,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Signposts", statement: "First / For example / In conclusion are signposts." },
+              {
+                kind: "convention",
+                name: "Signposts",
+                statement: "First / For example / In conclusion are signposts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'First', 'For example', 'In conclusion' = 3 signposts.", working: "3", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'First', 'For example', 'In conclusion' = 3 signposts.",
+                working: "3",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'Hello everyone' as a signpost."],
@@ -802,11 +1381,28 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation evaluation", statement: "Points should be distinct ideas; examples should illustrate them." },
+              {
+                kind: "skill",
+                name: "Presentation evaluation",
+                statement:
+                  "Points should be distinct ideas; examples should illustrate them.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — two points: likes music / types of music (pop vs classical).", working: "2", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — no 'for example' details given = 0 examples.", working: "0", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — two points: likes music / types of music (pop vs classical).",
+                working: "2",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — no 'for example' details given = 0 examples.",
+                working: "0",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "2 points; 0 examples.",
             commonErrors: ["Counting each sentence as a point."],
@@ -821,13 +1417,28 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation closing", statement: "Thank the audience + invite questions." },
+              {
+                kind: "convention",
+                name: "Presentation closing",
+                statement: "Thank the audience + invite questions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — appropriate closing to a sport talk.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct grammar and punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — appropriate closing to a sport talk.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct grammar and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Thank you for listening. Would you like to hear about my best match?'",
+            finalAnswer:
+              "e.g. 'Thank you for listening. Would you like to hear about my best match?'",
             commonErrors: ["Ending abruptly without thanks."],
             examinerNote: "Must close, not introduce new content.",
           },
@@ -840,14 +1451,35 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Signposting", statement: "First / For example / In conclusion guide the audience." },
+              {
+                kind: "convention",
+                name: "Signposting",
+                statement:
+                  "First / For example / In conclusion guide the audience.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — signpost added appropriately.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — second and third signposts added appropriately.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — improved script flows better.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — signpost added appropriately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — second and third signposts added appropriately.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — improved script flows better.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "e.g. 'First, I started photography last year. For example, I take photos of animals. In conclusion, I like it because it is relaxing.'",
+            finalAnswer:
+              "e.g. 'First, I started photography last year. For example, I take photos of animals. In conclusion, I like it because it is relaxing.'",
             commonErrors: ["Signposts that don't fit the logic."],
             examinerNote: "Three appropriate signposts needed.",
           },
@@ -860,15 +1492,40 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation planning", statement: "Structure: opening + points with examples + closing + signposts." },
+              {
+                kind: "skill",
+                name: "Presentation planning",
+                statement:
+                  "Structure: opening + points with examples + closing + signposts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — opening with greeting and topic suggested.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — two points each with an example.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — closing suggested.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — three signposts included correctly.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — opening with greeting and topic suggested.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — two points each with an example.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion C: Speaking — closing suggested.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — three signposts included correctly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Structured plan: opening + 2 points with examples + closing + 3 signposts.",
+            finalAnswer:
+              "Structured plan: opening + 2 points with examples + closing + 3 signposts.",
             commonErrors: ["Points without examples or signposts."],
             examinerNote: "All structural elements needed.",
           },
@@ -879,24 +1536,77 @@ export const lesson21: Lesson = {
           totalMarks: 6,
           stem: "Write the script for a 90-second presentation about something you enjoy doing.",
           parts: [
-            { label: "a", prompt: "Write an opening (greeting + topic preview).", marks: 1 },
-            { label: "b", prompt: "Write two main points, each with an example.", marks: 3 },
-            { label: "c", prompt: "Write a closing with at least three signpost phrases in the script.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write an opening (greeting + topic preview).",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write two main points, each with an example.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write a closing with at least three signpost phrases in the script.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation script", statement: "Opening + points with examples + closing + signposts." },
+              {
+                kind: "convention",
+                name: "Presentation script",
+                statement:
+                  "Opening + points with examples + closing + signposts.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — clear opening announcing topic.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — two distinct main points.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — each point has a concrete example.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct grammar and vocabulary.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — appropriate closing.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — at least three signposts used correctly.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — clear opening announcing topic.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — two distinct main points.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — each point has a concrete example.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct grammar and vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — appropriate closing.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — at least three signposts used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Opening + 2 points with examples + closing + 3 signposts.",
+            finalAnswer:
+              "Opening + 2 points with examples + closing + 3 signposts.",
             commonErrors: ["Points without examples.", "Missing signposts."],
             examinerNote: "Must sound natural when spoken.",
           },

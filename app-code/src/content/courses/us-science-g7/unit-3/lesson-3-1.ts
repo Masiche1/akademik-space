@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, earthLayersFigure, particleFigure, plantFigure, volcanoFigure } from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "s7-u3-lesson-3-1",
@@ -58,10 +59,12 @@ export const lesson31: Lesson = {
           {
             heading: "Three rock types",
             body: "Rocks are made of minerals and are classified by how they form.\n\n- **Igneous rock** forms when molten rock cools. Magma that cools slowly underground makes large crystals (granite). Lava that cools quickly at the surface makes tiny crystals (basalt).\n- **Sedimentary rock** forms when sediment is compacted and cemented together, often in layers (sandstone, limestone).\n- **Metamorphic rock** forms when heat and pressure change an existing rock while it stays solid (marble, slate).",
+            figure: volcanoFigure({ caption: "Three rock types" }),
           },
           {
             heading: "A cycle with no start or end",
             body: "Any rock can become any other rock. Weathering and erosion break rock into sediment. Deposition, burial, compaction and cementation make sedimentary rock. Deeper burial with heat and pressure makes metamorphic rock. Melting makes magma, and cooling makes igneous rock. Uplift brings rock back to the surface.\n\nThe cycle has two energy sources. **Energy from the Sun and gravity** drive surface processes such as weathering, erosion and deposition through moving water, wind and ice. **Earth's internal heat** drives melting, metamorphism and the movement of plates.",
+            figure: particleFigure("solid", { caption: "A cycle with no start or end" }),
           },
         ],
         keyFormulas: [
@@ -84,6 +87,7 @@ export const lesson31: Lesson = {
             "Describe one pathway by which a sedimentary rock can become an igneous rock.",
           solution:
             "The sedimentary rock is buried deep in Earth, where Earth's internal heat melts it to form magma. When the magma cools and solidifies, it forms igneous rock.",
+          figure: volcanoFigure({ caption: "Describe one pathway by which a sedimentary rock can become an igneou…" }),
         },
       },
       questions: [
@@ -359,14 +363,17 @@ export const lesson31: Lesson = {
           {
             heading: "Moving plates",
             body: "Earth's rigid outer layer is broken into **plates** that float on the hot, slowly flowing mantle. Plates move a few centimeters each year, about as fast as fingernails grow. Where plates move apart, collide or slide past each other, we find earthquakes, volcanoes, mountains and ocean trenches.",
+            figure: earthLayersFigure({ boundary: true, caption: "Moving plates" }),
           },
           {
             heading: "Evidence for moving continents",
             body: "Scientists use several lines of evidence.\n\n- **Fossils:** the same land animals and plants, such as the reptile *Mesosaurus*, are found on continents now separated by oceans.\n- **Rocks and mountains:** matching rock layers and mountain ranges line up when the continents are fitted together.\n- **Climate clues:** glacier scratches are found in warm places, and coal-forming plants in cold places, so those lands must have moved.\n- **The seafloor:** at a mid-ocean ridge, magma rises and forms new crust. The rock is youngest at the ridge and gets older farther away, with matching patterns on both sides.",
+            figure: plantFigure({ caption: "Evidence for moving continents" }),
           },
           {
             heading: "Rate of seafloor spreading",
             body: "$$\\text{rate}=\\frac{\\text{distance}}{\\text{time}}$$\n\nTo compare with everyday lengths, convert kilometers to centimeters: $1\\text{ km}=100{,}000\\text{ cm}$.",
+            figure: acctTable(["Key point"], [["rate = distance time"],["To compare with everyday lengths, convert kilometers to centimeters: 1 km =100…"]], { caption: "Rate of seafloor spreading" }),
           },
         ],
         keyFormulas: [
@@ -389,6 +396,7 @@ export const lesson31: Lesson = {
             "A rock on the seafloor is 500 km from a mid-ocean ridge and is 25 million years old. Calculate the average rate of seafloor spreading in cm/year.",
           solution:
             "Distance: $500\\times100{,}000=50{,}000{,}000\\text{ cm}$. Time: $25{,}000{,}000$ years. Rate $=\\dfrac{50{,}000{,}000}{25{,}000{,}000}=2\\text{ cm/year}$.",
+          figure: acctTable(["Key point"], [["Distance: 500 100 , 000=50 , 000 , 000 cm ."],["Time: 25 , 000 , 000 years."],["Rate = 50 , 000 , 000 25 , 000 , 000 =2 cm/year ."]], { caption: "A rock on the seafloor is 500 km from a mid-ocean ridge and is 25 mil…" }),
         },
       },
       questions: [
@@ -654,6 +662,42 @@ export const lesson31: Lesson = {
             ],
             examinerNote:
               "(a) Reject fossils, since the question says besides fossils. (c) A1 for 100 km. Allow ecf for the conversion. (d) Each point must be linked to the claim; do not award evidence alone.",
+          },
+        },
+        {
+          id: "s7-u3-plate-tectonics-evidence-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Rocks and Plates — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

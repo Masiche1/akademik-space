@@ -37,6 +37,32 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore ratios, proportion and percentages as part of ratio, proportion and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Recipe for 4 people",
+                  columns: ["Ingredient", "Amount"],
+                  rows: [
+                    ["Flour", "200 g"],
+                    ["Sugar", "100 g"],
+                    ["Eggs", "2"],
+                  ],
+                },
+                {
+                  title: "Percentages, fractions and decimals",
+                  columns: ["%", "Fraction", "Decimal"],
+                  rows: [
+                    ["10%", "1/10", "0.1"],
+                    ["25%", "1/4", "0.25"],
+                    ["50%", "1/2", "0.5"],
+                    ["75%", "3/4", "0.75"],
+                  ],
+                },
+              ],
+              caption:
+                "Ratio and proportion scale amounts; percentages link to fractions and decimals.",
+            },
           },
           {
             heading: "How to succeed",
@@ -195,6 +221,59 @@ export const lesson61: Lesson = {
             finalAnswer: "36 cm²",
           },
         },
+        {
+          id: "edpm5-u6-l1c1q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a recipe for 4 people. How much flour is needed for 8 people?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recipe for 4 people",
+                columns: ["Ingredient", "Amount"],
+                rows: [
+                  ["Flour", "200 g"],
+                  ["Sugar", "100 g"],
+                  ["Eggs", "2"],
+                ],
+              },
+            ],
+            caption: "Scale every ingredient by the same factor.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Flour", answer: 400, unit: "g" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Proportion",
+                statement:
+                  "8 people is double 4 people, so double every amount.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "8 ÷ 4 = 2, so amounts are doubled.",
+                working: "200 × 2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Flour: 200 g × 2 = 400 g.",
+                working: "400 g",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "400 g",
+            commonErrors: [
+              "Adding 200 g instead of doubling — proportion is multiplicative.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -206,6 +285,32 @@ export const lesson61: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore ratios, proportion and percentages as part of ratio, proportion and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Recipe for 4 people",
+                  columns: ["Ingredient", "Amount"],
+                  rows: [
+                    ["Flour", "200 g"],
+                    ["Sugar", "100 g"],
+                    ["Eggs", "2"],
+                  ],
+                },
+                {
+                  title: "Percentages, fractions and decimals",
+                  columns: ["%", "Fraction", "Decimal"],
+                  rows: [
+                    ["10%", "1/10", "0.1"],
+                    ["25%", "1/4", "0.25"],
+                    ["50%", "1/2", "0.5"],
+                    ["75%", "3/4", "0.75"],
+                  ],
+                },
+              ],
+              caption:
+                "Ratio and proportion scale amounts; percentages link to fractions and decimals.",
+            },
           },
           {
             heading: "How to succeed",
@@ -367,6 +472,56 @@ export const lesson61: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It can calculate and sort automatically",
+          },
+        },
+        {
+          id: "edpm5-u6-l1c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table links percentages, fractions and decimals. What fraction is equivalent to 50%?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percentages, fractions and decimals",
+                columns: ["%", "Fraction", "Decimal"],
+                rows: [
+                  ["10%", "1/10", "0.1"],
+                  ["25%", "1/4", "0.25"],
+                  ["50%", "1/2", "0.5"],
+                  ["75%", "3/4", "0.75"],
+                ],
+              },
+            ],
+            caption: "Read across the row for 50%.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/4" },
+              { id: "b", text: "1/5" },
+              { id: "c", text: "1/2" },
+              { id: "d", text: "3/4" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Percentage equivalents",
+                statement: "50% = 1/2 = 0.5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The row for 50% shows the fraction 1/2.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 1/2",
+            commonErrors: ["Confusing 50% with 25% or 75% rows."],
           },
         },
       ],

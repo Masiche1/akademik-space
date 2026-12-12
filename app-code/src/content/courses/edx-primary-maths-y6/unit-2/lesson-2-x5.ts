@@ -228,6 +228,58 @@ export const exam25: Lesson = {
             finalAnswer: "**(a)** Information is data with meaning/context",
           },
         },
+        {
+          id: "edpm6-u2-x5-q7",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows percentages of £80. What is $\\frac{3}{5}$ of £80?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percentages of £80",
+                columns: ["Percentage of £80", "Value"],
+                rows: [
+                  ["10%", "£8"],
+                  ["25%", "£20"],
+                  ["50%", "£40"],
+                  ["60%", "£48"],
+                  ["75%", "£60"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 48, unit: "£" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Percentages",
+                statement:
+                  "$\\frac{3}{5} = 60\\%$; read the 60% row of the table.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Convert the fraction to a percentage: 3/5 = 60%.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "60% of £80 = £48 (from the table).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£48",
+            commonErrors: [
+              "Computing 3/5 of 80 directly as 48 without checking the table, or reading the 50% row (£40).",
+            ],
+          },
+        },
       ],
     },
   ],

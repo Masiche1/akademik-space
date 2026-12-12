@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  processFigure,
+  limitingReactantFigure,
+  xyFigure,
+} from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "chemsl-u1-lesson-1-3",
@@ -48,14 +54,48 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "Coefficients are mole ratios",
+            figure: acctTable(
+              ["Species", "Coefficient", "Mole ratio"],
+              [
+                ["N₂", "1", "1"],
+                ["H₂", "3", "3"],
+                ["NH₃", "2", "2"],
+              ],
+              {
+                title: "N₂ + 3H₂ → 2NH₃",
+                caption:
+                  "Coefficients in a balanced equation are mole ratios, not masses or molecules.",
+              },
+            ),
             body: "In a balanced equation the coefficients give the ratio in which amounts of substances react and are produced. For $2\\mathrm{H_2}+\\mathrm{O_2}\\to2\\mathrm{H_2O}$, two moles of hydrogen react with one mole of oxygen to give two moles of water. The ratio $2:1:2$ applies to moles, not to masses or volumes.",
           },
           {
             heading: "From one amount to another",
+            figure: processFigure(
+              [
+                { title: "mass / g", subtitle: "n = m/M", icon: "calculator" },
+                { title: "n(given)", subtitle: "moles of reactant", icon: "atom" },
+                { title: "× mole ratio", subtitle: "c(target) ÷ c(given)", icon: "ruler" },
+                { title: "n(target) → mass", subtitle: "m = nM", icon: "check-circle" },
+              ],
+              {
+                caption:
+                  "Convert mass to moles, scale by the coefficient ratio, convert back to mass.",
+              },
+            ),
             body: "To convert an amount of one substance to an amount of another, divide by its coefficient and multiply by the coefficient of the target substance: $n_{\\mathrm{target}}=n_{\\mathrm{given}}\\times\\frac{\\text{coefficient}_{\\mathrm{target}}}{\\text{coefficient}_{\\mathrm{given}}}$. If the equation is unbalanced, balance it first — an unbalanced equation gives an incorrect ratio.",
           },
           {
             heading: "Excess and limiting reactants",
+            figure: limitingReactantFigure({
+              a: "H₂",
+              b: "O₂",
+              product: "H₂O",
+              aCount: 4,
+              bCount: 2,
+              caption:
+                "2H₂ + O₂ → 2H₂O: when H₂ is in excess, O₂ is used up first and H₂ remains.",
+            }),
             body: "In most reactions one reactant is in excess and the other is limiting. When the question states that a reactant is in excess (or 'excess' appears), assume the other reactant is completely consumed and use its amount for all product calculations. Limiting-reactant calculations themselves are developed further in Year 2.",
           },
         ],
@@ -74,6 +114,17 @@ export const lesson13: Lesson = {
         workedExample: {
           problem:
             "In the reaction $\\mathrm{N_2}+3\\mathrm{H_2}\\to2\\mathrm{NH_3}$, $2.0\\ \\mathrm{mol}$ of $\\mathrm{N_2}$ reacts completely with excess hydrogen. Calculate the amount of $\\mathrm{NH_3}$ produced.",
+          figure: acctTable(
+            ["Species", "Coefficient", "n given / mol", "n target / mol"],
+            [
+              ["N₂", "1", "2.0", "—"],
+              ["NH₃", "2", "—", "4.0"],
+            ],
+            {
+              caption:
+                "N₂ : NH₃ = 1 : 2, so n(NH₃) = 2.0 × 2 = 4.0 mol.",
+            },
+          ),
           solution:
             "The mole ratio $\\mathrm{N_2}:\\mathrm{NH_3}=1:2$, so $n(\\mathrm{NH_3})=2.0\\times\\frac{2}{1}=4.0\\ \\mathrm{mol}$.",
         },
@@ -469,10 +520,22 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "$\\mathrm{C_3H_8}+4\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}$" },
-              { id: "b", text: "$\\mathrm{C_3H_8}+5\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}$" },
-              { id: "c", text: "$\\mathrm{C_3H_8}+5\\mathrm{O_2}\\to3\\mathrm{CO_2}+5\\mathrm{H_2O}$" },
-              { id: "d", text: "$\\mathrm{C_3H_8}+\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}$" },
+              {
+                id: "a",
+                text: "$\\mathrm{C_3H_8}+4\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}$",
+              },
+              {
+                id: "b",
+                text: "$\\mathrm{C_3H_8}+5\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}$",
+              },
+              {
+                id: "c",
+                text: "$\\mathrm{C_3H_8}+5\\mathrm{O_2}\\to3\\mathrm{CO_2}+5\\mathrm{H_2O}$",
+              },
+              {
+                id: "d",
+                text: "$\\mathrm{C_3H_8}+\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}$",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -494,14 +557,15 @@ export const lesson13: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Check atom counts: 3 C, 8 H and 10 O on each side.",
-                working: "\\mathrm{C_3H_8}+5\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}",
+                reasoning: "Check atom counts: 3 C, 8 H and 10 O on each side.",
+                working:
+                  "\\mathrm{C_3H_8}+5\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(b)** $\\mathrm{C_3H_8}+5\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}$",
+            finalAnswer:
+              "**(b)** $\\mathrm{C_3H_8}+5\\mathrm{O_2}\\to3\\mathrm{CO_2}+4\\mathrm{H_2O}$",
             commonErrors: [
               "Choosing $4\\mathrm{O_2}$ which leaves oxygen unbalanced.",
               "Writing $5\\mathrm{H_2O}$ which does not balance hydrogen.",
@@ -537,7 +601,8 @@ export const lesson13: Lesson = {
               {
                 reasoning:
                   "The ratio $\\mathrm{H_2}:\\mathrm{O_2}=2:1$ requires $2.0\\ \\mathrm{mol}$ of $\\mathrm{H_2}$ per $1.0\\ \\mathrm{mol}$ of $\\mathrm{O_2}$; $4.0\\ \\mathrm{mol}$ is more than enough.",
-                working: "need\\ 2.0,\\ have\\ 4.0\\ \\mathrm{mol}\\ \\mathrm{H_2}",
+                working:
+                  "need\\ 2.0,\\ have\\ 4.0\\ \\mathrm{mol}\\ \\mathrm{H_2}",
                 marks: 1,
                 markCode: "M",
               },
@@ -584,8 +649,7 @@ export const lesson13: Lesson = {
               {
                 kind: "definition",
                 name: "Mole ratio",
-                statement:
-                  "$\\mathrm{N_2}:\\mathrm{H_2}:\\mathrm{NH_3}=1:3:2$",
+                statement: "$\\mathrm{N_2}:\\mathrm{H_2}:\\mathrm{NH_3}=1:3:2$",
               },
             ],
             steps: [
@@ -843,14 +907,12 @@ export const lesson13: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Calculate the amount, in moles, of ammonia produced.",
+              prompt: "Calculate the amount, in moles, of ammonia produced.",
               marks: 2,
             },
             {
               label: "c",
-              prompt:
-                "Calculate the amount, in moles, of hydrogen consumed.",
+              prompt: "Calculate the amount, in moles, of hydrogen consumed.",
               marks: 2,
             },
             {
@@ -866,7 +928,8 @@ export const lesson13: Lesson = {
               {
                 kind: "definition",
                 name: "Mole ratio",
-                statement: "$\\mathrm{N_2}:\\mathrm{NH_3}=1:2$ and $\\mathrm{N_2}:\\mathrm{H_2}=1:3$",
+                statement:
+                  "$\\mathrm{N_2}:\\mathrm{NH_3}=1:2$ and $\\mathrm{N_2}:\\mathrm{H_2}=1:3$",
               },
               {
                 kind: "definition",
@@ -933,7 +996,8 @@ export const lesson13: Lesson = {
                 part: "d",
                 reasoning:
                   "The reaction stops when nitrogen is consumed; the leftover hydrogen is the unreacted excess.",
-                working: "\\mathrm{N_2}\\text{ is limiting; H}_2\\text{ remains}",
+                working:
+                  "\\mathrm{N_2}\\text{ is limiting; H}_2\\text{ remains}",
                 marks: 1,
                 markCode: "A",
               },
@@ -948,6 +1012,17 @@ export const lesson13: Lesson = {
         },
         {
           id: "chemsl-u1-mole-ratios-q14",
+          figure: acctTable(
+            ["Species", "Coefficient", "Interpretation"],
+            [
+              ["H₂", "4", "4 mol H₂"],
+              ["O₂", "2", "32 g O₂ = 1 mol"],
+            ],
+            {
+              caption:
+                "Coefficients are mole ratios — convert masses to moles before comparing.",
+            },
+          ),
           difficulty: "challenge",
           paper: "2",
           totalMarks: 6,
@@ -990,7 +1065,8 @@ export const lesson13: Lesson = {
                 part: "a",
                 reasoning:
                   "One mole of $\\mathrm{O_2}$ ($32\\ \\mathrm{g}$) is sixteen times heavier than one mole of $\\mathrm{H_2}$ ($2.0\\ \\mathrm{g}$).",
-                working: "32.0\\ \\mathrm{g\\,mol^{-1}}\\ \\text{vs}\\ 2.0\\ \\mathrm{g\\,mol^{-1}}",
+                working:
+                  "32.0\\ \\mathrm{g\\,mol^{-1}}\\ \\text{vs}\\ 2.0\\ \\mathrm{g\\,mol^{-1}}",
                 marks: 1,
                 markCode: "M",
               },
@@ -1177,14 +1253,59 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "The calculation roadmap",
+            figure: processFigure(
+              [
+                { title: "mass → mol", subtitle: "n = m/M", icon: "calculator" },
+                { title: "mol → mol", subtitle: "× coefficient ratio", icon: "ruler" },
+                { title: "mol → mass", subtitle: "m = nM", icon: "check-circle" },
+                { title: "mol → gas vol", subtitle: "V = n × 24 dm³", icon: "droplets" },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "The standard mass-to-mass chain for any reaction calculation.",
+              },
+            ),
             body: "Every stoichiometric calculation follows the same chain: convert the given mass to moles with $n=\\frac{m}{M}$, use the mole ratio from the balanced equation to find moles of the target substance, then convert back to mass with $m=nM$ or, for a gas at RTP, to volume with $V=n\\times24.0\\ \\mathrm{dm^3\\,mol^{-1}}$. Write each step with its unit.",
           },
           {
             heading: "Worked pattern",
+            figure: acctTable(
+              ["Step", "Working", "Result"],
+              [
+                ["n(H₂) = m/M", "2.00 ÷ 2.0", "1.00 mol"],
+                ["ratio H₂:H₂O", "2:2 = 1:1", "1.00 mol"],
+                ["m(H₂O) = nM", "1.00 × 18.0", "18.0 g"],
+              ],
+              {
+                caption:
+                  "Mass → moles → mole ratio → moles → mass.",
+              },
+            ),
             body: "For $\\mathrm{CaCO_3}+2\\mathrm{HCl}\\to\\mathrm{CaCl_2}+\\mathrm{H_2O}+\\mathrm{CO_2}$: given the mass of $\\mathrm{CaCO_3}$, find $n(\\mathrm{CaCO_3})=\\frac{m}{100.1}$; the ratio $\\mathrm{CaCO_3}:\\mathrm{CO_2}=1:1$; so $n(\\mathrm{CO_2})$ equals $n(\\mathrm{CaCO_3})$; mass of $\\mathrm{CO_2}$ is $n\\times44.0$. If the target were $\\mathrm{CaCl_2}$ the ratio is also $1:1$; for $\\mathrm{HCl}$ it would be $1:2$.",
           },
           {
             heading: "Gas volumes at RTP",
+            figure: xyFigure({
+              view: { x: [-0.2, 3.4], y: [-2, 80] },
+              curves: [
+                {
+                  points: [
+                    [0, 0],
+                    [1, 24],
+                    [2, 48],
+                    [3, 72],
+                  ],
+                  label: "V = 24n",
+                },
+              ],
+              elements: [
+                { t: "label", at: [1.7, -6], text: "n / mol" },
+                { t: "label", at: [-0.2, 40], text: "V / dm³", offset: [-0.4, 0] },
+              ],
+              caption:
+                "At RTP (room temperature and pressure) one mole of any gas occupies 24.0 dm³.",
+            }),
             body: "At room temperature and pressure ($25\\ \\mathrm{^\\circ C}$, $100\\ \\mathrm{kPa}$), one mole of any ideal gas occupies $24.0\\ \\mathrm{dm^3}$. IB questions state the conditions when this is required; check whether 'RTP' or specific conditions are given before using $V=24n$.",
           },
         ],
@@ -1203,6 +1324,17 @@ export const lesson13: Lesson = {
         workedExample: {
           problem:
             "In $2\\mathrm{H_2}+\\mathrm{O_2}\\to2\\mathrm{H_2O}$, $2.00\\ \\mathrm{g}$ of hydrogen reacts completely with excess oxygen. Calculate the mass of water produced. ($M_r(\\mathrm{H_2})=2.0$, $M_r(\\mathrm{H_2O})=18.0\\ \\mathrm{g\\,mol^{-1}}$)",
+          figure: acctTable(
+            ["Step", "Quantity", "Value"],
+            [
+              ["n(H₂) = m/M", "moles of H₂", "1.00 mol"],
+              ["ratio 2:2 = 1:1", "moles of H₂O", "1.00 mol"],
+              ["m = nM", "mass of H₂O", "18.0 g"],
+            ],
+            {
+              caption: "Mass → moles → ratio → moles → mass.",
+            },
+          ),
           solution:
             "$n(\\mathrm{H_2})=\\frac{2.00}{2.0}=1.00\\ \\mathrm{mol}$. The ratio $\\mathrm{H_2}:\\mathrm{H_2O}=2:2=1:1$, so $n(\\mathrm{H_2O})=1.00\\ \\mathrm{mol}$ and $m=1.00\\times18.0=18.0\\ \\mathrm{g}$.",
         },
@@ -1615,8 +1747,14 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Convert the given mass to moles using $n=\\frac{m}{M}$" },
-              { id: "b", text: "Convert the mass to a gas volume using $24.0\\ \\mathrm{dm^3\\,mol^{-1}}$" },
+              {
+                id: "a",
+                text: "Convert the given mass to moles using $n=\\frac{m}{M}$",
+              },
+              {
+                id: "b",
+                text: "Convert the mass to a gas volume using $24.0\\ \\mathrm{dm^3\\,mol^{-1}}$",
+              },
               { id: "c", text: "Balance the chemical equation" },
               { id: "d", text: "Multiply the mass by the mole ratio directly" },
             ],
@@ -1982,8 +2120,7 @@ export const lesson13: Lesson = {
           parts: [
             {
               label: "a",
-              prompt:
-                "Calculate the amount, in moles, of zinc.",
+              prompt: "Calculate the amount, in moles, of zinc.",
               marks: 2,
             },
             {
@@ -2176,6 +2313,17 @@ export const lesson13: Lesson = {
         },
         {
           id: "chemsl-u1-reaction-calculations-q15",
+          figure: processFigure(
+            [
+              { title: "CaCO₃ + 2HCl", subtitle: "5.0 g ÷ 100 = 0.050 mol", icon: "flask" },
+              { title: "ratio 1:1", subtitle: "n(CO₂) = 0.050 mol", icon: "ruler" },
+              { title: "m(CO₂)", subtitle: "0.050 × 44.0 = 2.2 g", icon: "check-circle" },
+            ],
+            {
+              caption:
+                "Mass → moles → mole ratio (1 mol CaCO₃ : 1 mol CO₂) → mass.",
+            },
+          ),
           difficulty: "core",
           paper: "1",
           totalMarks: 2,
@@ -2229,8 +2377,7 @@ export const lesson13: Lesson = {
           parts: [
             {
               label: "a",
-              prompt:
-                "Explain why the student's answer is incomplete.",
+              prompt: "Explain why the student's answer is incomplete.",
               marks: 3,
             },
             {
@@ -2302,6 +2449,101 @@ export const lesson13: Lesson = {
             commonErrors: [
               "Claiming the mole answer is correct but forgetting units.",
               "Recomputing the moles incorrectly instead of finishing the conversion.",
+            ],
+          },
+        },
+        {
+          id: "chemsl-u1-reaction-calculations-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "A student burns methane in a limited supply of oxygen: $\\mathrm{CH_4}+2\\mathrm{O_2}\\to\\mathrm{CO_2}+2\\mathrm{H_2O}$. The table shows the masses available. Study the figure, then answer the questions below. ($M_r$: CH₄ $16.0$, O₂ $32.0$, CO₂ $44.0\\ \\mathrm{g\\,mol^{-1}}$)",
+          figure: acctTable(
+            ["Substance", "Mass available / g", "Mᵣ / g mol⁻¹", "n / mol"],
+            [
+              ["CH₄", "16.0", "16.0", "1.00"],
+              ["O₂", "48.0", "32.0", "1.50"],
+            ],
+            {
+              caption:
+                "CH₄ needs 2 mol O₂ per mole; only 1.50 mol O₂ is available.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "(a) $n(\\mathrm{CH_4})$ / mol",
+                answer: 1,
+                tolerance: 0.001,
+                unit: "mol",
+              },
+              {
+                label: "(b) $n(\\mathrm{O_2})$ / mol",
+                answer: 1.5,
+                tolerance: 0.001,
+                unit: "mol",
+              },
+              {
+                label: "(c) $n(\\mathrm{CO_2})$ produced / mol",
+                answer: 0.75,
+                tolerance: 0.001,
+                unit: "mol",
+              },
+              {
+                label: "(d) $m(\\mathrm{CO_2})$ / g",
+                answer: 33,
+                tolerance: 0.1,
+                unit: "g",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Amount of substance",
+                statement: "$n=\\frac{m}{M}$",
+              },
+              {
+                kind: "definition",
+                name: "Limiting reactant",
+                statement:
+                  "O₂ is limiting: 1.00 mol CH₄ needs 2.00 mol O₂ but only 1.50 mol is present.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "(a) $n(\\mathrm{CH_4})=\\frac{16.0}{16.0}=1.00\\ \\mathrm{mol}$.",
+                working: "n=\\frac{16.0}{16.0}=1.00\\ \\mathrm{mol}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "(b) $n(\\mathrm{O_2})=\\frac{48.0}{32.0}=1.50\\ \\mathrm{mol}$.",
+                working: "n=\\frac{48.0}{32.0}=1.50\\ \\mathrm{mol}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(c) O₂ is limiting; ratio O₂:CO₂ = 2:1, so $n(\\mathrm{CO_2})=\\frac{1.50}{2}=0.750\\ \\mathrm{mol}$.",
+                working: "n(\\mathrm{CO_2})=\\frac{1.50}{2}=0.750\\ \\mathrm{mol}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "(d) $m(\\mathrm{CO_2})=0.750\\times44.0=33.0\\ \\mathrm{g}$.",
+                working: "m=0.750\\times44.0=33.0\\ \\mathrm{g}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $1.00\\ \\mathrm{mol}$ (b) $1.50\\ \\mathrm{mol}$ (c) $0.750\\ \\mathrm{mol}$ (d) $33.0\\ \\mathrm{g}$",
+            commonErrors: [
+              "Using all the methane (1.00 mol CO₂) and ignoring that O₂ runs out.",
+              "Doubling instead of halving the O₂ amount for CO₂.",
             ],
           },
         },

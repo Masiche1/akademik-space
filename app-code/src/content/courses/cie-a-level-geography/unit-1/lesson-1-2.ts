@@ -238,9 +238,20 @@ export const lesson512: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Viscosity", statement: "Viscous magma traps gas and erupts explosively." },
+              {
+                kind: "principle",
+                name: "Viscosity",
+                statement: "Viscous magma traps gas and erupts explosively.",
+              },
             ],
-            steps: [{ reasoning: "High viscosity traps gas; low viscosity allows gentle effusion.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "High viscosity traps gas; low viscosity allows gentle effusion.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Viscosity",
             commonErrors: ["Confusing temperature with viscosity."],
           },
@@ -253,11 +264,23 @@ export const lesson512: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Shield volcanoes", statement: "Fluid basaltic lava and gentle slopes." },
+              {
+                kind: "definition",
+                name: "Shield volcanoes",
+                statement: "Fluid basaltic lava and gentle slopes.",
+              },
             ],
             steps: [
-              { reasoning: "Lava is fluid and basaltic.", marks: 1, markCode: "M" },
-              { reasoning: "Flows are slow-moving and create gentle slopes.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Lava is fluid and basaltic.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Flows are slow-moving and create gentle slopes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Fluid basaltic lava; slow flows and gentle slopes.",
             commonErrors: ["Describing composite-volcano hazards."],
@@ -279,8 +302,21 @@ export const lesson512: Lesson = {
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Lahar", statement: "Volcanic mudflow." }],
-            steps: [{ reasoning: "Lahars are mixtures of water, ash and debris moving downslope.", marks: 1, markCode: "M" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Lahar",
+                statement: "Volcanic mudflow.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Lahars are mixtures of water, ash and debris moving downslope.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Volcanic mudflow",
           },
         },
@@ -292,14 +328,33 @@ export const lesson512: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Volcano monitoring", statement: "Magma movement changes the ground surface." },
+              {
+                kind: "skill",
+                name: "Volcano monitoring",
+                statement: "Magma movement changes the ground surface.",
+              },
             ],
             steps: [
-              { reasoning: "Rising magma can inflate the volcano.", marks: 1, markCode: "M" },
-              { reasoning: "Tiltmeters, GPS and satellite data detect deformation.", marks: 1, markCode: "M" },
-              { reasoning: "Rising deformation with seismic and gas changes raises eruption risk.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Rising magma can inflate the volcano.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Tiltmeters, GPS and satellite data detect deformation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rising deformation with seismic and gas changes raises eruption risk.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Magma intrusion deforms the ground; monitoring detects the warning signal.",
+            finalAnswer:
+              "Magma intrusion deforms the ground; monitoring detects the warning signal.",
             commonErrors: ["Listing hazards rather than monitoring evidence."],
           },
         },
@@ -319,8 +374,20 @@ export const lesson512: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "definition", name: "Secondary hazards", statement: "Submarine eruptions can displace water." }],
-            steps: [{ reasoning: "Seafloor displacement can generate a tsunami.", marks: 1, markCode: "M" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Secondary hazards",
+                statement: "Submarine eruptions can displace water.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Seafloor displacement can generate a tsunami.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Tsunami",
           },
         },
@@ -338,11 +405,25 @@ export const lesson512: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evacuation calculation", statement: "Apply percentages to population." },
+              {
+                kind: "skill",
+                name: "Evacuation calculation",
+                statement: "Apply percentages to population.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "120000 x 0.65 = 78000.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "30000 / 120000 x 100 = 25%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "120000 x 0.65 = 78000.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "30000 / 120000 x 100 = 25%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 78000; b) 25%",
             commonErrors: ["Using evacuated number as the denominator."],
@@ -356,15 +437,41 @@ export const lesson512: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Hazard management", statement: "Exclusion zones reduce risk but create social and economic costs." },
+              {
+                kind: "principle",
+                name: "Hazard management",
+                statement:
+                  "Exclusion zones reduce risk but create social and economic costs.",
+              },
             ],
             steps: [
-              { reasoning: "They reduce exposure to pyroclastic flows, lahars and ash.", marks: 1, markCode: "M" },
-              { reasoning: "They displace communities and restrict farming and tourism.", marks: 1, markCode: "M" },
-              { reasoning: "Monitoring may allow zones to be adjusted as risk changes.", marks: 1, markCode: "A" },
-              { reasoning: "Effectiveness depends on enforcement and alternative livelihoods.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "They reduce exposure to pyroclastic flows, lahars and ash.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They displace communities and restrict farming and tourism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Monitoring may allow zones to be adjusted as risk changes.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Effectiveness depends on enforcement and alternative livelihoods.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Exclusion zones protect lives but impose displacement and economic costs; flexible management is needed.",
+            finalAnswer:
+              "Exclusion zones protect lives but impose displacement and economic costs; flexible management is needed.",
             commonErrors: ["One-sided evaluation."],
           },
         },
@@ -384,8 +491,21 @@ export const lesson512: Lesson = {
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Ash fall", statement: "Ash smothers vegetation and machinery." }],
-            steps: [{ reasoning: "A thick ash layer blocks light and damages plant tissue.", marks: 1, markCode: "M" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Ash fall",
+                statement: "Ash smothers vegetation and machinery.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A thick ash layer blocks light and damages plant tissue.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "It coats leaves and reduces photosynthesis.",
           },
         },
@@ -403,11 +523,25 @@ export const lesson512: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Map scale", statement: "1 cm on map = 600,000 cm = 6 km on ground." },
+              {
+                kind: "skill",
+                name: "Map scale",
+                statement: "1 cm on map = 600,000 cm = 6 km on ground.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "1800000 cm / 600000 = 3 cm.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "2.5 x 6 km = 15 km.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "1800000 cm / 600000 = 3 cm.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "2.5 x 6 km = 15 km.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 3 cm; b) 15 km",
             commonErrors: ["Failing to convert centimetres to kilometres."],
@@ -421,14 +555,32 @@ export const lesson512: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Lahar formation", statement: "Loose ash and debris are mobilised by water." },
+              {
+                kind: "principle",
+                name: "Lahar formation",
+                statement: "Loose ash and debris are mobilised by water.",
+              },
             ],
             steps: [
-              { reasoning: "Eruptions deposit loose ash and debris on slopes.", marks: 1, markCode: "M" },
-              { reasoning: "Heavy rain saturates the material and adds water.", marks: 1, markCode: "M" },
-              { reasoning: "The mixture moves rapidly downstream, burying settlements and infrastructure.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Eruptions deposit loose ash and debris on slopes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Heavy rain saturates the material and adds water.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The mixture moves rapidly downstream, burying settlements and infrastructure.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Rain mobilises volcanic debris into fast-moving mudflows.",
+            finalAnswer:
+              "Rain mobilises volcanic debris into fast-moving mudflows.",
             commonErrors: ["Treating lahars as lava."],
           },
         },
@@ -443,10 +595,21 @@ export const lesson512: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Volume calculation", statement: "Convert area and thickness to consistent units before multiplying." },
+              {
+                kind: "skill",
+                name: "Volume calculation",
+                statement:
+                  "Convert area and thickness to consistent units before multiplying.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "600 km2 = 600,000,000 m2; 6 mm = 0.006 m; volume = 600000000 x 0.006 = 3600000 m3.", marks: 3, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "600 km2 = 600,000,000 m2; 6 mm = 0.006 m; volume = 600000000 x 0.006 = 3600000 m3.",
+                marks: 3,
+                markCode: "M",
+              },
             ],
             finalAnswer: "3600000 m3",
             commonErrors: ["Multiplying without unit conversion."],
@@ -460,16 +623,46 @@ export const lesson512: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Volcanic management", statement: "Different responses reduce different stages of risk." },
+              {
+                kind: "skill",
+                name: "Volcanic management",
+                statement:
+                  "Different responses reduce different stages of risk.",
+              },
             ],
             steps: [
-              { reasoning: "Monitoring predicts eruptions using seismic, gas and deformation data.", marks: 1, markCode: "M" },
-              { reasoning: "Evacuation removes people from pyroclastic, lahar and ash hazards.", marks: 1, markCode: "M" },
-              { reasoning: "Engineering can divert lahars or protect infrastructure but is costly.", marks: 1, markCode: "M" },
-              { reasoning: "The approaches are most effective when combined.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion links methods to hazard type and timing.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Monitoring predicts eruptions using seismic, gas and deformation data.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evacuation removes people from pyroclastic, lahar and ash hazards.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Engineering can divert lahars or protect infrastructure but is costly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The approaches are most effective when combined.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion links methods to hazard type and timing.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Monitoring predicts, evacuation protects people, and engineering reduces damage; integration gives the best protection.",
+            finalAnswer:
+              "Monitoring predicts, evacuation protects people, and engineering reduces damage; integration gives the best protection.",
             commonErrors: ["Describing hazards without evaluating responses."],
           },
         },

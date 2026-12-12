@@ -322,8 +322,7 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "e.g. drivers reroute through residential streets.",
+                reasoning: "e.g. drivers reroute through residential streets.",
                 marks: 1,
                 markCode: "M",
               },
@@ -459,7 +458,8 @@ export const lesson113: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "e.g. scholarships+tutoring+meals; combined > separate",
+            finalAnswer:
+              "e.g. scholarships+tutoring+meals; combined > separate",
           },
         },
         {
@@ -592,7 +592,8 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Stakeholders: poor households, taxpayers, informal workers.",
+                reasoning:
+                  "Stakeholders: poor households, taxpayers, informal workers.",
                 marks: 1,
                 markCode: "M",
               },
@@ -612,7 +613,8 @@ export const lesson113: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Stakeholders + fiscal costs + long-term risks + judgement",
+            finalAnswer:
+              "Stakeholders + fiscal costs + long-term risks + judgement",
           },
         },
         {

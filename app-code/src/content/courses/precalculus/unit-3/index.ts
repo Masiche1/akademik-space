@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "pc-u3",
   code: "3",
   title: "Trigonometric Graphs and Triangle Trigonometry",
-  description: "Graph and model with sinusoidal functions, evaluate inverse trigonometric functions and solve trigonometric equations, and solve any triangle with the Law of Sines and Law of Cosines.",
+  description:
+    "Graph and model with sinusoidal functions, evaluate inverse trigonometric functions and solve trigonometric equations, and solve any triangle with the Law of Sines and Law of Cosines.",
   lessons: [lesson31, lesson32, lesson33],
 };

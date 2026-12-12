@@ -9,7 +9,8 @@ export const apBiology: Course = {
   shortTitle: "AP Bio",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Cell structure and energetics, heredity and evolution, gene expression, and ecology — the full AP Biology curriculum in exam-style questions.",
+  description:
+    "Cell structure and energetics, heredity and evolution, gene expression, and ecology — the full AP Biology curriculum in exam-style questions.",
   units: [unit1, unit2, unit3],
   ap: { exam: "biology" },
 };

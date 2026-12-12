@@ -1,0 +1,308 @@
+=== geo ===
+export function geo(opts: {
+  view: { x: [number, number]; y: [number, number] };
+  elements: GeoElement[];
+  caption?: string;
+}): DiagramSpecInput {
+
+=== graphFigure ===
+export function graphFigure(spec: Omit<GraphSpec, "kind">): DiagramSpecInput {
+
+=== forceDiagram ===
+export function forceDiagram(opts: {
+  forces: ForceArrow[];
+  /** Body width/height (default 2.4 × 1.6 centred at origin). */
+  body?: { w: number; h: number; label?: string };
+  /** Draw a ground line at the body's base (default true when body used). */
+  ground?: boolean;
+  /** Draw the object's centre point. */
+  centre?: boolean;
+  view?: { x: [number, number]; y: [number, number] };
+  caption?: string;
+}): DiagramSpecInput {
+
+=== vectorFigure ===
+export function vectorFigure(opts: {
+  vectors: { label?: string; deg: number; len?: number }[];
+  origin?: Vec;
+  resultant?: { label?: string; deg: number; len?: number };
+  view?: { x: [number, number]; y: [number, number] };
+  caption?: string;
+}): DiagramSpecInput {
+
+=== transverseWaveFigure ===
+export function transverseWaveFigure(opts: {
+  wavelength?: number;
+  amplitude?: number;
+  label?: string;
+  /** Extra labelled points, e.g. crest "C" and trough "T". */
+  caption?: string;
+}): DiagramSpecInput {
+
+=== longitudinalWaveFigure ===
+export function longitudinalWaveFigure(opts?: {
+  wavelength?: number;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== mirrorFigure ===
+export function mirrorFigure(opts: {
+  thetaI?: number;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== refractionFigure ===
+export function refractionFigure(opts: {
+  n1?: number;
+  n2?: number;
+  theta1Deg?: number;
+  tir?: boolean;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== convexLensFigure ===
+export function convexLensFigure(opts?: {
+  f?: number;
+  u?: number;
+  h?: number;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== concaveLensFigure ===
+export function concaveLensFigure(opts?: {
+  f?: number;
+  u?: number;
+  h?: number;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== seriesCircuit ===
+export function seriesCircuit(opts: {
+  top?: CircuitComponent[];
+  /** Components on the right side (usually empty or a second ammeter). */
+  right?: CircuitComponent[];
+  bottom?: CircuitComponent[];
+  cells?: number;
+  ammeter?: boolean;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== parallelCircuit ===
+export function parallelCircuit(opts: {
+  branches?: CircuitComponent[];
+  cells?: number;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== labeledFigure ===
+export function labeledFigure(opts: {
+  width?: number;
+  height?: number;
+  shapes: Shape[];
+  labels?: {
+    text: string;
+    at: [number, number];
+    target?: [number, number];
+    anchor?: "start" | "middle" | "end";
+  }[];
+  caption?: string;
+}): DiagramSpecInput {
+
+=== thermometerFigure ===
+export function thermometerFigure(opts?: {
+  caption?: string;
+  celsius?: number;
+}): DiagramSpecInput {
+
+=== measuringCylinderFigure ===
+export function measuringCylinderFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== vacuumFlaskFigure ===
+export function vacuumFlaskFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== pendulumFigure ===
+export function pendulumFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== leverFigure ===
+export function leverFigure(opts?: {
+  pivotX?: number;
+  leftDist?: number;
+  rightDist?: number;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== stabilityFigure ===
+export function stabilityFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== hydraulicFigure ===
+export function hydraulicFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== electromagnetFigure ===
+export function electromagnetFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== transformerFigure ===
+export function transformerFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== barMagnetFigure ===
+export function barMagnetFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== motorEffectFigure ===
+export function motorEffectFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== eyeFigure ===
+export function eyeFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== tirPrismFigure ===
+export function tirPrismFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== inclinedPlaneFigure ===
+export function inclinedPlaneFigure(opts?: {
+  angleDeg?: number;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== springFigure ===
+export function springFigure(opts?: {
+  extension?: string;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== buoyancyFigure ===
+export function buoyancyFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== fluidPressureFigure ===
+export function fluidPressureFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== heatTransferFigure ===
+export function heatTransferFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== curveGraph ===
+export function curveGraph(opts: {
+  xLabel?: string;
+  yLabel?: string;
+  x: [number, number];
+  y: [number, number];
+  points: [number, number][];
+  markPoints?: { at: [number, number]; label: string }[];
+  caption?: string;
+}): DiagramSpecInput {
+
+=== statesFigure ===
+export function statesFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== emSpectrumFigure ===
+export function emSpectrumFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== solarSystemFigure ===
+export function solarSystemFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== eclipseFigure ===
+export function eclipseFigure(opts?: {
+  type?: "solar" | "lunar";
+  caption?: string;
+}): DiagramSpecInput {
+
+=== galaxyFigure ===
+export function galaxyFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== hrDiagram ===
+export function hrDiagram(opts?: { caption?: string }): DiagramSpecInput {
+
+=== decayFigure ===
+export function decayFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== halfLifeGraph ===
+export function halfLifeGraph(
+  halves = 4,
+  activity0 = 100,
+  caption?: string,
+): DiagramSpecInput {
+
+=== bindingEnergyFigure ===
+export function bindingEnergyFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== nuclearProcessFigure ===
+export function nuclearProcessFigure(opts?: {
+  type?: "fission" | "fusion";
+  caption?: string;
+}): DiagramSpecInput {
+
+=== ivGraph ===
+export function ivGraph(opts?: {
+  resistance?: number;
+  caption?: string;
+}): DiagramSpecInput {
+
+=== coolingCurveFigure ===
+export function coolingCurveFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== diffractionFigure ===
+export function diffractionFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== echoFigure ===
+export function echoFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== prismDispersionFigure ===
+export function prismDispersionFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== conductionFigure ===
+export function conductionFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== convectionFigure ===
+export function convectionFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== radiationFigure ===
+export function radiationFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== expansionFigure ===
+export function expansionFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== gasPressureFigure ===
+export function gasPressureFigure(opts?: {
+  caption?: string;
+}): DiagramSpecInput {
+
+=== diffusionFigure ===
+export function diffusionFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== generatorFigure ===
+export function generatorFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== starFigure ===
+export function starFigure(opts?: { caption?: string }): DiagramSpecInput {
+
+=== gasLawGraph ===
+export function gasLawGraph(opts?: {
+  law?: "boyle" | "charles" | "pressure";
+  caption?: string;
+}): DiagramSpecInput {

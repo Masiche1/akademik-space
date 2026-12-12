@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson251: Lesson = {
   id: "cieibs-u1-lesson-1-1",
@@ -43,10 +44,34 @@ export const lesson251: Lesson = {
           {
             heading: "Business activity",
             body: "Business activity involves producing goods/services to satisfy needs/wants. Factors of production: land (natural resources), labour (human effort), capital (money/machinery), enterprise (entrepreneurship). Added value = selling price minus cost of inputs.",
+            figure: acctTable(
+              ["Factor", "Meaning", "Example"],
+              [
+                ["Land", "Natural resources", "Farmland, oil, water"],
+                ["Labour", "Human effort", "Workers, managers"],
+                ["Capital", "Money & machines", "Tools, vehicles, cash"],
+                ["Enterprise", "Entrepreneurship", "Risk-taking, organising"],
+              ],
+              { title: "The four factors of production" },
+            ),
           },
           {
             heading: "Enterprise and entrepreneurship",
             body: "Enterprise = business organisation. Entrepreneur = person who identifies opportunities, takes risks, organises resources. Entrepreneurs drive innovation, create jobs, contribute to economic growth.",
+            figure: processFigure(
+              [
+                { title: "Spot opportunity", subtitle: "unmet need or gap" },
+                {
+                  title: "Organise resources",
+                  subtitle: "land, labour, capital",
+                },
+                { title: "Take the risk", subtitle: "invest own money/time" },
+                { title: "Earn profit or loss", subtitle: "market decides" },
+              ],
+              {
+                caption: "The entrepreneur's journey — opportunity to outcome.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -59,6 +84,14 @@ export const lesson251: Lesson = {
             "A farmer grows wheat, mills it into flour, sells to baker who makes bread. Where is value added?",
           solution:
             "Each stage adds value: wheat→flour (processing), flour→bread (baking). Total value = bread price - wheat cost.",
+          figure: processFigure(
+            [
+              { title: "Wheat farm", subtitle: "$50/t" },
+              { title: "Miller → flour", subtitle: "+$30/t" },
+              { title: "Baker → bread", subtitle: "+$80/t" },
+            ],
+            { caption: "Value is added at every stage of production." },
+          ),
         },
       },
       questions: [
@@ -680,6 +713,61 @@ export const lesson251: Lesson = {
               },
             ],
             finalAnswer: "(a) 3000 dollars, (b) 0 dollars (break-even)",
+          },
+        },
+        {
+          id: "cieibs-u1-ba-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A farmer rents fields (land), hires six workers (labour), buys a tractor and seed (capital), and personally decides which crops to plant, taking the risk if the harvest fails. Using the figure, identify the four factors of production in this scenario.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Resource used", "Factor of production"],
+            [
+              ["Rented fields", "Land"],
+              ["Six workers", "Labour"],
+              ["Tractor and seed", "Capital"],
+              ["Crop decisions + risk", "Enterprise"],
+            ],
+            { title: "Classifying the factors" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Factors of production",
+                statement: "Land, labour, capital, enterprise.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Land = natural resources — the rented fields.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Labour = human effort — the six workers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Capital = man-made productive resources — tractor and seed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Enterprise = the entrepreneur's organisation and risk-taking — the farmer's crop decisions.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Land (fields), labour (workers), capital (tractor/seed), enterprise (farmer's decisions and risk).",
+            commonErrors: [
+              "Classifying seed as land — it is capital (a produced input).",
+            ],
           },
         },
       ],

@@ -5,21 +5,33 @@ export const lesson110: Lesson = {
   code: "1-10",
   title: "Stage 2 — Word Families and Grammar Basics",
   goal: "I CAN use word families and spot nouns and verbs.",
-  standards: ["Cambridge Primary English 0058 Stage 2: spelling and grammar",
-  "Cambridge Primary English 0058 framework substrands: 2Ww, 2Wg"],
+  standards: [
+    "Cambridge Primary English 0058 Stage 2: spelling and grammar",
+    "Cambridge Primary English 0058 framework substrands: 2Ww, 2Wg",
+  ],
   stage: 2,
   vocabulary: [
-    { term: "Word family", definition: "Words sharing a pattern, like cat, hat, mat, bat." },
+    {
+      term: "Word family",
+      definition: "Words sharing a pattern, like cat, hat, mat, bat.",
+    },
     { term: "Noun", definition: "A naming word: person, place or thing." },
     { term: "Verb", definition: "A doing or being word: run, eat, is." },
-    { term: "Plural", definition: "More than one — usually add s: cat → cats." },
-    { term: "Sentence", definition: "Words that make complete sense together." },
+    {
+      term: "Plural",
+      definition: "More than one — usually add s: cat → cats.",
+    },
+    {
+      term: "Sentence",
+      definition: "Words that make complete sense together.",
+    },
   ],
   concepts: [
     {
       id: "cipe-u1-s10-wordfamily",
       title: "Word families and parts of speech",
-      skill: "Use rhyming word families and identify nouns and verbs at Stage 2 level.",
+      skill:
+        "Use rhyming word families and identify nouns and verbs at Stage 2 level.",
       lesson: {
         sections: [
           {
@@ -36,7 +48,8 @@ export const lesson110: Lesson = {
           { name: "Noun/verb", statement: "noun = names; verb = action/being" },
         ],
         workedExample: {
-          problem: "In 'The dog runs fast', which words are nouns and which is the verb?",
+          problem:
+            "In 'The dog runs fast', which words are nouns and which is the verb?",
           solution: "Nouns: dog. Verb: runs (action).",
         },
       },
@@ -46,15 +59,31 @@ export const lesson110: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which word belongs to the -at family?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "sun" },
-            { id: "b", text: "tree" },
-            { id: "c", text: "dog" },
-            { id: "d", text: "hat" },
-          ], correctChoiceId: "d" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "sun" },
+              { id: "b", text: "tree" },
+              { id: "c", text: "dog" },
+              { id: "d", text: "hat" },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Word family", statement: "Shared spelling pattern." }],
-            steps: [{ reasoning: "'hat' rhymes with and spells like cat/mat/sat.", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Word family",
+                statement: "Shared spelling pattern.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'hat' rhymes with and spells like cat/mat/sat.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "hat",
           },
         },
@@ -65,7 +94,9 @@ export const lesson110: Lesson = {
           stem: "Which word is a verb in 'The bird sings loudly'?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "definition", name: "Verb", statement: "Action word." }],
+            principles: [
+              { kind: "definition", name: "Verb", statement: "Action word." },
+            ],
             steps: [
               { reasoning: "'sings' shows action.", marks: 1, markCode: "AO2" },
               { reasoning: "Answer: sings.", marks: 1, markCode: "AO1" },
@@ -80,9 +111,19 @@ export const lesson110: Lesson = {
           stem: "Write the plural of 'baby' and 'box'.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Plurals", statement: "Usually add s; y→ies after consonant; x→es." }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Plurals",
+                statement: "Usually add s; y→ies after consonant; x→es.",
+              },
+            ],
             steps: [
-              { reasoning: "baby → babies (y→ies).", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "baby → babies (y→ies).",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "box → boxes (add es).", marks: 1, markCode: "AO2" },
               { reasoning: "Both correct.", marks: 1, markCode: "AO1" },
             ],
@@ -96,22 +137,76 @@ export const lesson110: Lesson = {
           stem: "(a) List four words from the -op family. (b) In the sentence 'The children play in the park', underline the nouns and circle the verb — explain how you identified each. Show your thinking.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Word families and word classes", statement: "Pattern spelling + noun/verb identification." }],
-            steps: [
-              { reasoning: "(a) Any four of: hop, pop, top, mop, cop, shop (shop is -op ending).", marks: 1, markCode: "AO2" },
-              { reasoning: "(a) All share -op spelling pattern.", marks: 1, markCode: "AO2" },
-              { reasoning: "(b) Nouns: children, park (name people/place).", marks: 1, markCode: "AO2" },
-              { reasoning: "(b) Verb: play (action word).", marks: 1, markCode: "AO2" },
-              { reasoning: "'in' and 'the' are neither noun nor verb here.", marks: 1, markCode: "AO2" },
-              { reasoning: "Test: nouns answer 'who/what?', verbs answer 'what doing?'.", marks: 1, markCode: "AO3" },
-              { reasoning: "Reasoning clearly explained.", marks: 1, markCode: "AO3" },
-              { reasoning: "All parts answered correctly.", marks: 1, markCode: "AO1" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Word families and word classes",
+                statement: "Pattern spelling + noun/verb identification.",
+              },
             ],
-            finalAnswer: "(a) hop, pop, top, mop; (b) nouns: children, park; verb: play",
+            steps: [
+              {
+                reasoning:
+                  "(a) Any four of: hop, pop, top, mop, cop, shop (shop is -op ending).",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "(a) All share -op spelling pattern.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "(b) Nouns: children, park (name people/place).",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "(b) Verb: play (action word).",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "'in' and 'the' are neither noun nor verb here.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Test: nouns answer 'who/what?', verbs answer 'what doing?'.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning: "Reasoning clearly explained.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning: "All parts answered correctly.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "(a) hop, pop, top, mop; (b) nouns: children, park; verb: play",
             levels: [
-              { level: "Level 3", marks: "7-8", descriptor: "All parts correct with clear reasoning and identification tests explained." },
-              { level: "Level 2", marks: "4-6", descriptor: "Most parts correct; reasoning partly explained." },
-              { level: "Level 1", marks: "1-3", descriptor: "Some correct answers; limited reasoning." },
+              {
+                level: "Level 3",
+                marks: "7-8",
+                descriptor:
+                  "All parts correct with clear reasoning and identification tests explained.",
+              },
+              {
+                level: "Level 2",
+                marks: "4-6",
+                descriptor: "Most parts correct; reasoning partly explained.",
+              },
+              {
+                level: "Level 1",
+                marks: "1-3",
+                descriptor: "Some correct answers; limited reasoning.",
+              },
             ],
           },
         },
@@ -120,15 +215,31 @@ export const lesson110: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which word belongs to the -it family?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "sit" },
-            { id: "b", text: "dog" },
-            { id: "c", text: "run" },
-            { id: "d", text: "cat" },
-          ], correctChoiceId: "a" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "sit" },
+              { id: "b", text: "dog" },
+              { id: "c", text: "run" },
+              { id: "d", text: "cat" },
+            ],
+            correctChoiceId: "a",
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Word family", statement: "Shared spelling pattern." }],
-            steps: [{ reasoning: "'sit' rhymes with and spells like hit/bit/wit.", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Word family",
+                statement: "Shared spelling pattern.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'sit' rhymes with and spells like hit/bit/wit.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "sit",
           },
         },
@@ -137,15 +248,31 @@ export const lesson110: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which word is a noun in 'The girl eats an apple'?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "eats" },
-            { id: "b", text: "an" },
-            { id: "c", text: "girl" },
-            { id: "d", text: "the" },
-          ], correctChoiceId: "c" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "eats" },
+              { id: "b", text: "an" },
+              { id: "c", text: "girl" },
+              { id: "d", text: "the" },
+            ],
+            correctChoiceId: "c",
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Noun", statement: "Names a person, place or thing." }],
-            steps: [{ reasoning: "'girl' names a person.", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Noun",
+                statement: "Names a person, place or thing.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'girl' names a person.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "girl",
           },
         },
@@ -156,10 +283,20 @@ export const lesson110: Lesson = {
           stem: "Write the plural of 'cat' and 'dish'.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Plurals", statement: "Add s; add es after s, sh, ch, x." }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Plurals",
+                statement: "Add s; add es after s, sh, ch, x.",
+              },
+            ],
             steps: [
               { reasoning: "cat → cats.", marks: 1, markCode: "AO2" },
-              { reasoning: "dish → dishes (es after sh).", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "dish → dishes (es after sh).",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "cats, dishes",
           },
@@ -171,10 +308,24 @@ export const lesson110: Lesson = {
           stem: "Write two words that rhyme with 'man'.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Word families", statement: "Same ending sound and spelling pattern." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Word families",
+                statement: "Same ending sound and spelling pattern.",
+              },
+            ],
             steps: [
-              { reasoning: "e.g. can, fan, ran, van.", marks: 1, markCode: "AO2" },
-              { reasoning: "Both are real words in the -an family.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "e.g. can, fan, ran, van.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Both are real words in the -an family.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "e.g. can and fan",
           },
@@ -184,15 +335,27 @@ export const lesson110: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "Which word is a verb in 'The fish swims fast'?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "swims" },
-            { id: "b", text: "fast" },
-            { id: "c", text: "fish" },
-            { id: "d", text: "the" },
-          ], correctChoiceId: "a" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "swims" },
+              { id: "b", text: "fast" },
+              { id: "c", text: "fish" },
+              { id: "d", text: "the" },
+            ],
+            correctChoiceId: "a",
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Verb", statement: "Action or being word." }],
-            steps: [{ reasoning: "'swims' shows action.", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Verb",
+                statement: "Action or being word.",
+              },
+            ],
+            steps: [
+              { reasoning: "'swims' shows action.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "swims",
           },
         },
@@ -203,9 +366,19 @@ export const lesson110: Lesson = {
           stem: "How many syllables does 'butterfly' have? Write the number.",
           response: { type: "numeric", parts: [{ label: "a", answer: 3 }] },
           markscheme: {
-            principles: [{ kind: "skill", name: "Syllables", statement: "Count the beats." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Syllables",
+                statement: "Count the beats.",
+              },
+            ],
             steps: [
-              { reasoning: "but-ter-fly — three beats.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "but-ter-fly — three beats.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Answer: 3.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "3",
@@ -218,10 +391,20 @@ export const lesson110: Lesson = {
           stem: "Write the plural of 'baby', 'box' and 'church'.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Plurals", statement: "s, es or ies depending on ending." }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Plurals",
+                statement: "s, es or ies depending on ending.",
+              },
+            ],
             steps: [
               { reasoning: "baby → babies.", marks: 1, markCode: "AO2" },
-              { reasoning: "box → boxes; church → churches (es after x/ch).", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "box → boxes; church → churches (es after x/ch).",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "All three correct.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "babies, boxes, churches",
@@ -234,11 +417,26 @@ export const lesson110: Lesson = {
           stem: "In the sentence 'Mum cooks dinner in the kitchen', list the nouns and the verb, then explain how you knew.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Word classes", statement: "Nouns name; verbs do." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Word classes",
+                statement: "Nouns name; verbs do.",
+              },
+            ],
             steps: [
-              { reasoning: "Nouns: Mum, dinner, kitchen (names).", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Nouns: Mum, dinner, kitchen (names).",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Verb: cooks (action).", marks: 1, markCode: "AO2" },
-              { reasoning: "Explanation: nouns answer who/what; verb answers what doing.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Explanation: nouns answer who/what; verb answers what doing.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "Nouns: Mum, dinner, kitchen; verb: cooks",
           },
@@ -248,15 +446,31 @@ export const lesson110: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which word belongs to the -op family?",
-          response: { type: "mcq", choices: [
-            { id: "a", text: "tin" },
-            { id: "b", text: "top" },
-            { id: "c", text: "ten" },
-            { id: "d", text: "map" },
-          ], correctChoiceId: "b" },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "tin" },
+              { id: "b", text: "top" },
+              { id: "c", text: "ten" },
+              { id: "d", text: "map" },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-            principles: [{ kind: "definition", name: "Word family", statement: "Shared spelling pattern." }],
-            steps: [{ reasoning: "'top' rhymes with and spells like hop/pop/mop.", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Word family",
+                statement: "Shared spelling pattern.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'top' rhymes with and spells like hop/pop/mop.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "top",
           },
         },
@@ -267,12 +481,34 @@ export const lesson110: Lesson = {
           stem: "(a) Write a sentence using one word from the -an family. (b) Underline the noun and circle the verb. (c) Explain why you chose each word class.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Word families and word classes", statement: "Use pattern words and identify classes." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Word families and word classes",
+                statement: "Use pattern words and identify classes.",
+              },
+            ],
             steps: [
-              { reasoning: "Sentence uses an -an word like can, man, fan, ran.", marks: 1, markCode: "AO2" },
-              { reasoning: "Noun and verb correctly identified.", marks: 1, markCode: "AO2" },
-              { reasoning: "Sentence is complete with capital and full stop.", marks: 1, markCode: "AO2" },
-              { reasoning: "Correct explanation of word classes.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Sentence uses an -an word like can, man, fan, ran.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Noun and verb correctly identified.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Sentence is complete with capital and full stop.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Correct explanation of word classes.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "e.g. 'The man can run.' noun: man; verb: can/run",
           },
@@ -284,10 +520,20 @@ export const lesson110: Lesson = {
           stem: "Change 'I have one cat' to talk about more than one cat.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "convention", name: "Plural", statement: "Add s to make more than one." }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Plural",
+                statement: "Add s to make more than one.",
+              },
+            ],
             steps: [
               { reasoning: "cat → cats.", marks: 1, markCode: "AO2" },
-              { reasoning: "Answer: 'I have two cats' or similar.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Answer: 'I have two cats' or similar.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "I have two cats.",
           },
@@ -299,12 +545,34 @@ export const lesson110: Lesson = {
           stem: "Write a short paragraph (three sentences) about your toys. Use at least one plural noun and identify the verbs by underlining them.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Writing with grammar", statement: "Full sentences, plurals and verbs." }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Writing with grammar",
+                statement: "Full sentences, plurals and verbs.",
+              },
+            ],
             steps: [
-              { reasoning: "Three complete sentences about toys.", marks: 1, markCode: "AO2" },
-              { reasoning: "At least one correct plural used.", marks: 1, markCode: "AO2" },
-              { reasoning: "Verbs correctly underlined.", marks: 1, markCode: "AO2" },
-              { reasoning: "Capital letters and full stops correct.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Three complete sentences about toys.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "At least one correct plural used.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Verbs correctly underlined.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Capital letters and full stops correct.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "Three correct sentences with plural and verbs",
           },
@@ -316,10 +584,17 @@ export const lesson110: Lesson = {
     {
       id: "cipe-u1-wf-notes",
       title: "Word families and grammar — notes",
-      summary: "-at/-an/-it families; noun = names, verb = action; plurals add s/es/ies.",
+      summary:
+        "-at/-an/-it families; noun = names, verb = action; plurals add s/es/ies.",
       sections: [
-        { heading: "Word families", body: "Learn patterns (-at, -op, -an) to spell many words at once." },
-        { heading: "Nouns/verbs", body: "Nouns name; verbs do. Plurals: cat→cats, baby→babies, box→boxes." },
+        {
+          heading: "Word families",
+          body: "Learn patterns (-at, -op, -an) to spell many words at once.",
+        },
+        {
+          heading: "Nouns/verbs",
+          body: "Nouns name; verbs do. Plurals: cat→cats, baby→babies, box→boxes.",
+        },
       ],
     },
   ],

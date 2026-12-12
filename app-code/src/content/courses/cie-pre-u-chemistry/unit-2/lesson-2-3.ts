@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson23: Lesson = {
   id: "cipuc-u2-lesson-2-3",
@@ -48,14 +49,96 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "d-block properties",
+            figure: acctTable(
+              ["Property", "Explanation", "Example"],
+              [
+                [
+                  "Variable oxidation states",
+                  "Electrons removed from 4s then 3d",
+                  "Fe²⁺/Fe³⁺, Mn²⁺–Mn⁷⁺",
+                ],
+                [
+                  "Coloured ions",
+                  "Partially filled d orbitals absorb visible light",
+                  "Cu²⁺ blue, Fe³⁺ yellow-brown",
+                ],
+                [
+                  "Catalytic activity",
+                  "Variable oxidation states allow redox cycles at surfaces",
+                  "Fe (Haber), V₂O₅ (Contact), Pt (Ostwald)",
+                ],
+                [
+                  "Complex ions",
+                  "Empty/partially filled d orbitals accept ligand lone pairs",
+                  "[Cu(H₂O)₆]²⁺, [Fe(CN)₆]⁴⁻",
+                ],
+                [
+                  "Paramagnetism",
+                  "Unpaired d electrons",
+                  "Fe³⁺ d⁵ attracted to field",
+                ],
+              ],
+              {
+                title: "Transition metal characteristics",
+                caption:
+                  "All arise from partially filled d orbitals — but note Zn²⁺ (d¹⁰) and Sc³⁺ (d⁰) are colourless.",
+              },
+            ),
             body: "Transition metals (groups 3–12) have: variable oxidation states (e.g. Fe²⁺/Fe³⁺, Mn²⁺–Mn⁷⁺), coloured ions (partially filled d orbitals absorb visible light), catalytic activity (Fe in Haber, V₂O₅ in Contact, Pt in Ostwald, Ni in hydrogenation), formation of complex ions, and paramagnetism (unpaired d electrons). Across a period, atomic radius stays similar; ionisation energies rise slowly; density and melting points peak mid-series. Down a group, higher oxidation states become less stable (e.g. Mn(VII) strong oxidiser, Cr(VI) toxic).",
           },
           {
             heading: "Complex ions and ligand substitution",
+            figure: processFigure(
+              [
+                {
+                  title: "[Cu(H₂O)₆]²⁺",
+                  subtitle: "pale blue — aqua complex",
+                  icon: "flask",
+                },
+                {
+                  title: "+ 4NH₃",
+                  subtitle: "NH₃ stronger ligand than H₂O",
+                  icon: "atom",
+                },
+                {
+                  title: "[Cu(NH₃)₄(H₂O)₂]²⁺",
+                  subtitle: "deep blue — ammine complex",
+                  icon: "flask-conical",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Ligand substitution: NH₃ replaces H₂O in the copper(II) complex, changing the colour from pale blue to deep blue.",
+              },
+            ),
             body: "Ligands donate electron pairs to metal ions — common ligands: H₂O, NH₃, Cl⁻, CN⁻, CO. Coordination number usually 4 (tetrahedral/square planar) or 6 (octahedral). Naming: [Cu(H₂O)₆]²⁺ = hexaaquacopper(II). **Ligand substitution**: one ligand replaced by another — e.g. [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O (deep blue). Stability depends on ligand strength: CN⁻ > NH₃ > H₂O > Cl⁻ (spectrochemical series). Colour changes with ligand field splitting — Δ depends on ligand and geometry.",
           },
           {
             heading: "Qualitative analysis",
+            figure: acctTable(
+              ["Ion", "Reagent", "Observation"],
+              [
+                ["Fe³⁺", "SCN⁻", "blood-red colour"],
+                ["Fe²⁺", "NaOH then air", "green ppt → brown"],
+                [
+                  "Cu²⁺",
+                  "NaOH, then excess NH₃",
+                  "blue ppt → deep blue solution",
+                ],
+                ["NH₄⁺", "NaOH, warm", "NH₃ turns damp red litmus blue"],
+                ["Cl⁻", "AgNO₃", "white ppt, soluble in dilute NH₃"],
+                ["Br⁻", "AgNO₃", "cream ppt, soluble in conc. NH₃"],
+                ["I⁻", "AgNO₃", "yellow ppt, insoluble in NH₃"],
+                ["SO₄²⁻", "BaCl₂", "white ppt insoluble in HCl"],
+                ["CO₃²⁻", "acid", "CO₂ turns limewater milky"],
+              ],
+              {
+                title: "Key qualitative tests",
+                caption:
+                  "State reagent → observation → inference for each ion in exam answers.",
+              },
+            ),
             body: "**Cations**: Na⁺/K⁺ flame tests (yellow/violet); NH₄⁺ with NaOH → NH₃ (turns damp red litmus blue); Fe²⁺ green→brown with OH⁻ then blood-red with SCN⁻; Fe³⁺ blood-red with SCN⁻; Cu²⁺ blue solution → blue precipitate with OH⁻ → deep blue with NH₃. **Anions**: Cl⁻/Br⁻/I⁻ with AgNO₃ → white/cream/yellow precipitates (soluble in NH₃ distinguishes); SO₄²⁻ with BaCl₂ → white precipitate insoluble in HCl; CO₃²⁻ with acid → CO₂ (limewater milky); NO₃⁻ brown ring or Devarda's alloy; halide displacement: Cl₂ displaces Br⁻/I⁻ from solutions.",
           },
         ],
@@ -74,6 +157,19 @@ export const lesson23: Lesson = {
         workedExample: {
           problem:
             "A solution gives a blood-red colour with SCN⁻ and a blue precipitate with NaOH that dissolves in excess NH₃ giving deep blue. Identify the cation.",
+          figure: acctTable(
+            ["Test", "Observation", "Indicates"],
+            [
+              ["SCN⁻ added", "blood-red colour", "Fe³⁺ present"],
+              ["NaOH added", "blue precipitate", "Cu²⁺ hydroxide"],
+              ["excess NH₃", "deep blue solution", "[Cu(NH₃)₄]²⁺ complex"],
+            ],
+            {
+              title: "Test results",
+              caption:
+                "The SCN⁻ test is definitive for Fe³⁺; the NH₃ sequence confirms Cu²⁺.",
+            },
+          ),
           solution:
             "Blood-red SCN⁻ → Fe³⁺; blue OH⁻ precipitate dissolving in excess NH₃ → Cu²⁺. Both present? If only one: Cu²⁺ doesn't give red SCN⁻... answer depends — typically the question implies two separate tests for one ion; Fe³⁺ also gives red-brown OH⁻ precipitate. The SCN⁻ test is definitive for Fe³⁺.",
         },
@@ -157,6 +253,18 @@ export const lesson23: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A white precipitate forms when AgNO₃ is added to a solution, dissolving in dilute ammonia. Identify the halide ion and explain.",
+          figure: acctTable(
+            ["Precipitate", "Halide", "Solubility in NH₃"],
+            [
+              ["AgCl — white", "Cl⁻", "soluble in dilute NH₃"],
+              ["AgBr — cream", "Br⁻", "soluble only in concentrated NH₃"],
+              ["AgI — yellow", "I⁻", "insoluble in NH₃"],
+            ],
+            {
+              title: "Silver halide tests",
+              caption: "White ppt + soluble in dilute NH₃ identifies chloride.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -281,7 +389,8 @@ export const lesson23: Lesson = {
               {
                 kind: "formula",
                 name: "Oxidation state",
-                statement: "Sum of oxidation states equals the overall charge of the ion.",
+                statement:
+                  "Sum of oxidation states equals the overall charge of the ion.",
               },
             ],
             steps: [
@@ -373,6 +482,18 @@ export const lesson23: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Calculate the oxidation state of iron in the complex ion [Fe(CN)₆]⁴⁻.",
+          figure: acctTable(
+            ["Component", "Charge contribution"],
+            [
+              ["6 × CN⁻", "6 × (−1) = −6"],
+              ["Overall ion charge", "−4"],
+              ["Fe oxidation state x", "x − 6 = −4 → x = +2"],
+            ],
+            {
+              title: "Oxidation state calculation",
+              caption: "Sum of oxidation states equals the overall charge.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Oxidation state", answer: 2 }],
@@ -407,6 +528,27 @@ export const lesson23: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain how the spectrochemical series affects the colour of transition metal complex ions.",
+          figure: acctTable(
+            ["Ligand strength", "Ligand (examples)", "Effect on Δ"],
+            [
+              [
+                "Strong field",
+                "CN⁻ > CO > en",
+                "large Δ → absorbs higher energy",
+              ],
+              ["Intermediate", "NH₃", "moderate Δ"],
+              [
+                "Weak field",
+                "H₂O > OH⁻ > Cl⁻ > Br⁻ > I⁻",
+                "small Δ → absorbs lower energy",
+              ],
+            ],
+            {
+              title: "Spectrochemical series",
+              caption:
+                "Stronger field ligands give larger Δ, shifting the absorbed wavelength and hence the observed colour.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -620,6 +762,19 @@ export const lesson23: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A solution contains either Fe²⁺ or Fe³⁺ ions. Describe tests you would perform to identify which is present.",
+          figure: acctTable(
+            ["Test", "Fe²⁺", "Fe³⁺"],
+            [
+              ["NaOH(aq)", "green ppt → brown in air", "red-brown ppt"],
+              ["SCN⁻", "no immediate colour", "blood-red"],
+              ["Acidified K₂Cr₂O₇", "orange → green (reduced)", "no change"],
+            ],
+            {
+              title: "Iron(II) vs iron(III) tests",
+              caption:
+                "The blood-red SCN⁻ colour is definitive for Fe³⁺; reduction of dichromate identifies Fe²⁺.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -658,6 +813,71 @@ export const lesson23: Lesson = {
             ],
             finalAnswer:
               "SCN⁻ red = Fe³⁺; green→brown ppt and dichromate reduction = Fe²⁺.",
+          },
+        },
+        {
+          id: "ciepuc-u2-inorg-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows the results of tests on an unknown aqueous solution. (a) Identify the cation present and give one reason. (b) Explain the observation when excess ammonia is added. (c) State one further test that would confirm your identification.",
+          figure: acctTable(
+            ["Test", "Observation"],
+            [
+              ["NaOH(aq) added", "blue precipitate forms"],
+              [
+                "excess NH₃(aq) added",
+                "precipitate dissolves → deep blue solution",
+              ],
+              ["SCN⁻ added", "no colour change"],
+              ["Flame test", "blue-green flame"],
+            ],
+            {
+              title: "Qualitative analysis results",
+              caption:
+                "Use the observations in the table to identify the cation.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Copper(II) tests",
+                statement:
+                  "Cu²⁺ gives a blue precipitate with NaOH that dissolves in excess NH₃ to form the deep-blue ammine complex; blue-green flame test.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) Blue precipitate with NaOH + deep blue solution in excess NH₃ + blue-green flame → Cu²⁺ present.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cu²⁺ + 2OH⁻ → Cu(OH)₂ (blue precipitate); excess NH₃ then forms [Cu(NH₃)₄(H₂O)₂]²⁺, which is deep blue and soluble.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "NH₃ is a stronger ligand than OH⁻/H₂O, so it displaces the hydroxide/water ligands and the complex dissolves.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) Confirm with: addition of KI (brown iodine/pale precipitate), or reaction with a more concentrated alkali/carbonate giving the same blue hydroxide/carbonate precipitate — or simply note SCN⁻ gave no blood-red colour, ruling out Fe³⁺.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Cu²⁺ — blue ppt Cu(OH)₂ dissolving in excess NH₃ to the deep-blue tetraammine complex; blue-green flame confirms.",
+            commonErrors: [
+              "Saying the precipitate is Fe(OH)₃ — that is red-brown, not blue.",
+            ],
           },
         },
       ],

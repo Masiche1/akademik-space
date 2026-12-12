@@ -25,6 +25,23 @@ export const lesson43: Lesson = {
           {
             heading: "Mean",
             body: "Mean = sum of all values ÷ number of values. For 4, 8, 6, 10, 2: sum = 30, count = 5, mean = 6. The mean can be affected by extreme values.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Data set",
+                  columns: ["Value", "Frequency"],
+                  rows: [
+                    ["2", "1"],
+                    ["4", "1"],
+                    ["6", "1"],
+                    ["8", "1"],
+                    ["10", "1"],
+                  ],
+                },
+              ],
+              caption: "Sum = 30 and count = 5, so mean = 30 ÷ 5 = 6.",
+            },
           },
           {
             heading: "Median, mode and range",
@@ -38,6 +55,23 @@ export const lesson43: Lesson = {
         workedExample: {
           problem: "Find mean, median, mode and range of 3, 7, 7, 9, 4",
           solution: "Mean = 6; median = 7; mode = 7; range = 6.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Data set",
+                columns: ["Value", "Frequency"],
+                rows: [
+                  ["3", "1"],
+                  ["4", "1"],
+                  ["7", "2"],
+                  ["9", "1"],
+                ],
+              },
+            ],
+            caption:
+              "Ordered: 3, 4, 7, 7, 9 — sum 30, median 7, mode 7, range 6.",
+          },
         },
       },
       questions: [
@@ -167,6 +201,65 @@ export const lesson43: Lesson = {
             commonErrors: ["Wrong comparison."],
           },
         },
+        {
+          id: "edpm6-u4-st-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the scores of 9 students. What is the mean score?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Test scores",
+                columns: ["Score", "Frequency"],
+                rows: [
+                  ["50", "1"],
+                  ["60", "2"],
+                  ["70", "3"],
+                  ["80", "2"],
+                  ["90", "1"],
+                ],
+              },
+            ],
+            caption: "Use the frequencies to find the total and the count.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Mean", answer: 70, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Mean from frequency table",
+                statement:
+                  "Total = 50 + 120 + 210 + 160 + 90 = 630; count = 9; mean = 70.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Multiply each score by its frequency and add: total = 630.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Count the students: 1 + 2 + 3 + 2 + 1 = 9.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Mean = 630 ÷ 9 = 70.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "70",
+            commonErrors: [
+              "Adding the frequencies as if they were scores, or dividing by 5 rows instead of 9 students.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -178,6 +271,28 @@ export const lesson43: Lesson = {
           {
             heading: "Angles in polygons",
             body: "Sum of interior angles: triangle = 180°, quadrilateral = 360°, pentagon = 540°, hexagon = 720°. Regular polygons have equal angles. Exterior angle = 360° ÷ number of sides for regular polygons.",
+            figure: {
+              kind: "geometry",
+              view: { x: [0, 10], y: [0, 8] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [1, 1],
+                    [8, 1],
+                    [9, 5],
+                    [3, 6],
+                  ],
+                  label: "",
+                },
+                { t: "label", at: [2.2, 1.8], text: "80°" },
+                { t: "label", at: [8.2, 2.2], text: "95°" },
+                { t: "label", at: [7.6, 4.8], text: "110°" },
+                { t: "label", at: [3.4, 4.2], text: "?" },
+              ],
+              caption:
+                "Quadrilateral angles sum to 360° — find the missing angle.",
+            },
           },
           {
             heading: "Shape properties",
@@ -191,6 +306,26 @@ export const lesson43: Lesson = {
         workedExample: {
           problem: "Find each interior angle of a regular hexagon",
           solution: "Sum = (6-2) × 180 = 720; each = 720 ÷ 6 = 120°.",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 12], y: [0, 12] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [6, 1],
+                  [9.7, 3.5],
+                  [9.7, 8.5],
+                  [6, 11],
+                  [2.3, 8.5],
+                  [2.3, 3.5],
+                ],
+                label: "",
+              },
+              { t: "label", at: [6, 6], text: "120°" },
+            ],
+            caption: "Regular hexagon: 6 equal interior angles of 120°.",
+          },
         },
       },
       questions: [
@@ -324,6 +459,69 @@ export const lesson43: Lesson = {
             commonErrors: ["Wrong formula."],
           },
         },
+        {
+          id: "edpm6-u4-ge-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The quadrilateral below has three angles labelled. What is the size of the missing angle?",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 10], y: [0, 8] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [8, 1],
+                  [9, 5],
+                  [3, 6],
+                ],
+                label: "",
+              },
+              { t: "label", at: [2.2, 1.8], text: "80°" },
+              { t: "label", at: [8.2, 2.2], text: "95°" },
+              { t: "label", at: [7.6, 4.8], text: "110°" },
+              { t: "label", at: [3.4, 4.2], text: "?" },
+            ],
+            caption: "The angles of a quadrilateral sum to 360°.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Missing angle", answer: 75, tolerance: 0, unit: "°" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Quadrilateral angles",
+                statement: "360° − (80° + 95° + 110°) = 360° − 285° = 75°.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the three known angles: 80 + 95 + 110 = 285°.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Subtract from 360°: 360 − 285 = 75°.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 75°.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "75°",
+            commonErrors: [
+              "Subtracting from 180° (the triangle rule) instead of 360°.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -346,6 +544,21 @@ export const lesson43: Lesson = {
           problem: "Three consecutive numbers sum to 51. Find them.",
           solution:
             "n + (n+1) + (n+2) = 51 → 3n + 3 = 51 → n = 16. Numbers: 16, 17, 18.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Trying consecutive numbers",
+                columns: ["First", "Second", "Third", "Sum"],
+                rows: [
+                  ["15", "16", "17", "48"],
+                  ["16", "17", "18", "51"],
+                  ["17", "18", "19", "54"],
+                ],
+              },
+            ],
+            caption: "The row summing to 51 gives 16, 17, 18.",
+          },
         },
       },
       questions: [
@@ -464,6 +677,64 @@ export const lesson43: Lesson = {
             ],
             finalAnswer: "£280",
             commonErrors: ["Wrong calculation."],
+          },
+        },
+        {
+          id: "edpm6-u4-re-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows the number of marbles in the first four bags. The pattern continues. How many marbles are in the 8th bag?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Marbles per bag",
+                columns: ["Bag number", "Marbles"],
+                rows: [
+                  ["1", "12"],
+                  ["2", "18"],
+                  ["3", "24"],
+                  ["4", "30"],
+                ],
+              },
+            ],
+            caption: "Each bag has 6 more marbles than the previous one.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Marbles in 8th bag", answer: 54, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Linear sequence",
+                statement:
+                  "Common difference 6; nth term = 6n + 6; 8th term = 54.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the table, each term increases by 6 (linear sequence).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Continue the pattern: 36, 42, 48, 54 for bags 5–8.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 54 marbles.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "54",
+            commonErrors: [
+              "Adding 6 only four times from 30 but miscounting the bags, or using 8 × 6 = 48 without the +6 offset.",
+            ],
           },
         },
       ],

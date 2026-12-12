@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, atomFigure, dataGraph, forceFigure, radiationFigure, solarSystemFigure, starFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "s8-u4-lesson-4-1",
@@ -60,14 +61,17 @@ export const lesson41: Lesson = {
           {
             heading: "Newton's laws applied",
             body: "First law: seatbelts needed because objects continue moving when car stops. Second law: $F = ma$ explains why pushing a truck needs more force than a bike. Third law: walking works because you push ground backward, ground pushes you forward.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"}], blockLabel: "object", caption: "Newton's laws applied" }),
           },
           {
             heading: "Friction and motion",
             body: "Friction opposes relative motion — necessary for walking, braking, and holding objects. Too little friction (ice) → sliding; too much (rough surfaces) → harder to move. Friction converts kinetic energy to heat.",
+            figure: forceFigure({ forces: [{"name":"friction","direction":"left"}], blockLabel: "object", caption: "Friction and motion" }),
           },
           {
             heading: "Everyday applications",
             body: "Crumple zones: longer collision time = smaller force. Airbags: same principle. Seatbelts: prevent ejection. Anti-lock brakes: maintain friction for steering control. All apply impulse-momentum concepts.",
+            figure: acctTable(["Key point"], [["Crumple zones: longer collision time = smaller force."],["Airbags: same principle."],["Seatbelts: prevent ejection."],["Anti-lock brakes: maintain friction for steering control."]], { caption: "Everyday applications" }),
           },
         ],
         keyFormulas: [
@@ -79,6 +83,7 @@ export const lesson41: Lesson = {
           problem: "Why does a ball roll farther on smooth floor than carpet?",
           solution:
             "Less friction on smooth floor → less energy converted to heat → ball retains more kinetic energy.",
+          figure: forceFigure({ forces: [{"name":"friction","direction":"left"}], blockLabel: "object", caption: "Why does a ball roll farther on smooth floor than carpet?" }),
         },
       },
       questions: [
@@ -318,14 +323,17 @@ export const lesson41: Lesson = {
           {
             heading: "Energy transformations",
             body: "Energy changes form but is never created or destroyed. Car: chemical (fuel) → thermal + mechanical. Power plant: chemical/nuclear → thermal → mechanical → electrical. Solar: light → electrical. Each step loses some energy as heat.",
+            figure: starFigure({ caption: "Energy transformations" }),
           },
           {
             heading: "Efficiency",
             body: "Efficiency = useful output / total input × 100%. Real systems always < 100% due to friction, heat loss, incomplete combustion. Improving efficiency means reducing waste.",
+            figure: forceFigure({ forces: [{"name":"friction","direction":"left"}], blockLabel: "object", caption: "Efficiency" }),
           },
           {
             heading: "Energy and society",
             body: "Energy choices affect environment (emissions), economy (costs), and equity (access). Evaluating energy requires considering all impacts, not just efficiency.",
+            figure: acctTable(["Key point"], [["Energy choices affect environment (emissions), economy (costs), and equity (acc…"],["Evaluating energy requires considering all impacts, not just efficiency."]], { caption: "Energy and society" }),
           },
         ],
         keyFormulas: [
@@ -341,6 +349,7 @@ export const lesson41: Lesson = {
             "A car engine converts 25% of fuel energy to motion. Is this good or bad?",
           solution:
             "Typical for internal combustion (~20-30%). The rest is lost as heat — why engines get hot.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A car engine converts 25 of fuel energy to motion. Is this good or ba…" }),
         },
       },
       questions: [
@@ -578,14 +587,17 @@ export const lesson41: Lesson = {
           {
             heading: "Wave properties",
             body: "$v = f\\lambda$ — wave speed = frequency × wavelength. Frequency determines energy; wavelength determines type. EM spectrum: radio → microwave → infrared → visible → UV → X-ray → gamma. Each region has different applications.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Wave properties" }),
           },
           {
             heading: "Information transfer",
             body: "All communication uses waves. Modulation encodes data onto carrier waves. Higher frequency = more bandwidth = more data. Fiber optics use light for high bandwidth; wireless uses radio/microwave for mobility.",
+            figure: acctTable(["Key point"], [["All communication uses waves."],["Modulation encodes data onto carrier waves."],["Higher frequency = more bandwidth = more data."],["Fiber optics use light for high bandwidth; wireless uses radio/microwave for mo…"]], { caption: "Information transfer" }),
           },
           {
             heading: "Applications",
             body: "Radio: communication. Microwave: radar, WiFi. Infrared: remote controls, thermal imaging. Visible: displays, vision. UV: sterilization. X-ray: medical imaging. Gamma: cancer treatment, sterilization.",
+            figure: acctTable(["Key point"], [["Radio: communication."],["Microwave: radar, WiFi."],["Infrared: remote controls, thermal imaging."],["Visible: displays, vision."]], { caption: "Applications" }),
           },
         ],
         keyFormulas: [
@@ -599,6 +611,7 @@ export const lesson41: Lesson = {
           problem: "Why can't we use X-rays for everyday communication?",
           solution:
             "X-rays are ionizing radiation — harmful to living tissue. Radio frequencies are non-ionizing and safe.",
+          figure: radiationFigure({ caption: "Why can't we use X-rays for everyday communication?" }),
         },
       },
       questions: [
@@ -850,14 +863,17 @@ export const lesson41: Lesson = {
           {
             heading: "Heredity and variation",
             body: "DNA contains genetic instructions passed from parents to offspring. Genes determine traits; mutations create variation. Natural selection acts on variation — advantageous traits become more common over generations.",
+            figure: acctTable(["Key point"], [["DNA contains genetic instructions passed from parents to offspring."],["Genes determine traits; mutations create variation."],["Natural selection acts on variation — advantageous traits become more common ov…"]], { caption: "Heredity and variation" }),
           },
           {
             heading: "Evolution evidence",
             body: "Fossils show gradual change over time. Comparative anatomy shows common structures (homologous bones). DNA shows genetic similarities. Biogeography shows related species in nearby regions. All support common descent.",
+            figure: atomFigure({ caption: "Evolution evidence" }),
           },
           {
             heading: "Earth in space",
             body: "Earth is a planet orbiting the Sun — one of 8 planets. Life exists in the 'habitable zone' where liquid water can exist. Earth's magnetic field protects atmosphere; plate tectonics shapes surface; atmosphere provides protection from radiation.",
+            figure: solarSystemFigure({ caption: "Earth in space" }),
           },
         ],
         keyFormulas: [
@@ -874,6 +890,7 @@ export const lesson41: Lesson = {
           problem: "How does antibiotic resistance demonstrate evolution?",
           solution:
             "Bacteria with resistance genes survive antibiotics; they reproduce; resistance becomes more common — natural selection in action.",
+          figure: acctTable(["Key point"], [["Bacteria with resistance genes survive antibiotics; they reproduce; resistance…"]], { caption: "How does antibiotic resistance demonstrate evolution?" }),
         },
       },
       questions: [
@@ -1116,6 +1133,43 @@ export const lesson41: Lesson = {
               "(a) orbit/rotation enable liquid water (b) tectonics recycle nutrients/regulate climate (c) atmosphere+magnetic field protect (d) Venus-like runaway.",
             commonErrors: ["Only mentioning one factor."],
             examinerNote: "3+3+2+2 = 10.",
+          },
+        },
+        {
+          id: "s8-u4-biology-space-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Capstone: Forces, Motion, and Energy — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

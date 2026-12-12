@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "app1-u1",
   code: "1",
   title: "Kinematics and Dynamics",
-  description: "Motion in one and two dimensions, Newton's laws, circular motion, and gravitation.",
+  description:
+    "Motion in one and two dimensions, Newton's laws, circular motion, and gravitation.",
   lessons: [lesson11, lesson12, lesson13],
 };

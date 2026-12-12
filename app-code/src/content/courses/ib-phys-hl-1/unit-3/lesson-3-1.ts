@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  standingWaveFigure,
+} from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "physhl-u3-lesson-3-1",
@@ -48,14 +53,50 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Superposition",
+            figure: standingWaveFigure({
+              type: "string",
+              harmonic: 2,
+              caption:
+                "Incident + reflected waves superpose into a stationary pattern with fixed nodes and antinodes.",
+            }),
             body: "When two identical waves travel in opposite directions along the same medium, they superpose to form a **standing wave** — a pattern that appears stationary. This happens when a wave reflects at a boundary and interferes with the incident wave. The standing wave has fixed positions of maximum (antinodes) and zero (nodes) amplitude.",
           },
           {
             heading: "Nodes and antinodes",
+            figure: standingWaveFigure({
+              type: "string",
+              harmonic: 3,
+              caption:
+                "3rd harmonic: nodes $\\lambda/2$ apart; antinode–node spacing $\\lambda/4$.",
+            }),
             body: "**Nodes** are points of permanent destructive interference (zero amplitude). **Antinodes** are points of permanent constructive interference (maximum amplitude = 2× individual wave amplitude). Adjacent antinodes are separated by $\\lambda/2$; adjacent nodes are also $\\lambda/2$ apart. A node and adjacent antinode are $\\lambda/4$ apart.",
           },
           {
             heading: "Boundary conditions",
+            figure: compareTables(
+              {
+                title: "Fixed end",
+                columns: ["Feature", "Result"],
+                rows: [
+                  ["amplitude at end", "zero — a node"],
+                  ["example", "string tied to a wall"],
+                  ["string fixed both ends", "nodes at both ends"],
+                ],
+              },
+              {
+                title: "Free end",
+                columns: ["Feature", "Result"],
+                rows: [
+                  ["amplitude at end", "maximum — an antinode"],
+                  ["example", "open end of a pipe"],
+                  ["pipe open both ends", "antinodes at both ends"],
+                ],
+              },
+              {
+                caption:
+                  "Boundary conditions select which harmonics are allowed.",
+              },
+            ),
             body: "At a **fixed end** (e.g. string tied to a wall), there must be a node. At a **free end** (e.g. open end of a pipe), there must be an antinode. These boundary conditions determine which harmonics are allowed. A string fixed at both ends has nodes at both ends; a pipe open at both ends has antinodes at both ends.",
           },
         ],
@@ -69,6 +110,12 @@ export const lesson31: Lesson = {
           { name: "Free end", statement: "Antinode (maximum amplitude)." },
         ],
         workedExample: {
+          figure: standingWaveFigure({
+            type: "string",
+            harmonic: 3,
+            caption:
+              "3rd harmonic on $L = 2.0$ m: $L = 3\\lambda/2 \\Rightarrow \\lambda = 1.33$ m; 4 nodes, 3 antinodes.",
+          }),
           problem:
             "A string of length 2.0 m is fixed at both ends. Draw the pattern for the 3rd harmonic and find the wavelength.",
           solution:
@@ -925,14 +972,32 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "String fixed at both ends",
+            figure: standingWaveFigure({
+              type: "string",
+              harmonic: 2,
+              caption:
+                "String fixed at both ends: nodes at the ends, $f_n = nv/2L$, all harmonics allowed.",
+            }),
             body: "For a string of length $L$ fixed at both ends: allowed wavelengths $\\lambda_n = \\frac{2L}{n}$ where $n = 1, 2, 3, ...$. Frequencies $f_n = \\frac{nv}{2L}$ where $v = \\sqrt{T/\\mu}$ is wave speed ($T$ = tension, $\\mu$ = mass per unit length). The nth harmonic has n antinodes and n+1 nodes (including ends). Fundamental ($n=1$): $\\lambda = 2L$, one antinode.",
           },
           {
             heading: "Open pipe (both ends open)",
+            figure: standingWaveFigure({
+              type: "open",
+              harmonic: 2,
+              caption:
+                "Open pipe: antinodes at both ends — same harmonic series as a fixed string.",
+            }),
             body: "Same as string fixed at both ends — antinodes at both ends, all harmonics allowed: $f_n = \\frac{nv}{2L}$, $\\lambda_n = \\frac{2L}{n}$. Fundamental: $\\lambda = 2L$.",
           },
           {
             heading: "Closed pipe (one end closed)",
+            figure: standingWaveFigure({
+              type: "closed",
+              harmonic: 1,
+              caption:
+                "Closed pipe fundamental: node at closed end, antinode at open end, $\\lambda = 4L$.",
+            }),
             body: "Node at closed end, antinode at open end. Only ODD harmonics: $f_n = \\frac{(2n+1)v}{4L}$ for $n = 0, 1, 2, ...$. Wavelengths $\\lambda_n = \\frac{4L}{2n+1}$. Fundamental ($n=0$): $\\lambda = 4L$ — the pipe supports a quarter wavelength. First overtone is the 3rd harmonic (3× fundamental), NOT the 2nd.",
           },
         ],
@@ -948,6 +1013,12 @@ export const lesson31: Lesson = {
           { name: "String wave speed", statement: "$v = \\sqrt{T/\\mu}$" },
         ],
         workedExample: {
+          figure: standingWaveFigure({
+            type: "closed",
+            harmonic: 1,
+            caption:
+              "Closed pipe, $L = 0.50$ m: fundamental $f_1 = v/4L = 340/2.0 = 170$ Hz; next mode is the 3rd harmonic at 510 Hz.",
+          }),
           problem:
             "A closed pipe of length 0.50 m resonates at its fundamental. Speed of sound = 340 m/s. Find the frequency and the next allowed frequency.",
           solution:
@@ -1763,6 +1834,65 @@ export const lesson31: Lesson = {
               "(a) Antinodes at both ends. (b) 258 Hz. (c) 142 Hz. (d) Only odd harmonics allowed.",
             commonErrors: [
               "Applying open-pipe formula to the clarinet — it is closed at one end.",
+            ],
+          },
+        },
+        {
+          id: "physhl-u3-harm-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The figure lists the resonance frequencies measured for a pipe closed at one end, in which sound travels at 340 m/s. (a) Explain why the measured frequencies skip every second harmonic. (b) Calculate the length of the pipe.",
+          figure: acctTable(
+            ["Peak", "Frequency / Hz", "Interpretation"],
+            [
+              ["1st", "256", "fundamental ($n = 0$)"],
+              ["—", "512", "not observed — forbidden"],
+              ["2nd", "768", "first overtone = 3rd harmonic"],
+              ["—", "1024", "not observed — forbidden"],
+              ["3rd", "1280", "5th harmonic"],
+            ],
+            {
+              title: "Resonance spectrum of a closed pipe",
+              caption:
+                "Only odd harmonics $f_n = (2n+1)v/4L$ fit the boundary conditions.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Closed pipe",
+                statement: "$f_n = \\dfrac{(2n+1)v}{4L}$ — only odd harmonics.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "A closed end forces a node and an open end an antinode, so only odd harmonics satisfy both boundary conditions; even harmonics would need a node or antinode at the wrong end.",
+                marks: 2,
+                markCode: "R",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Fundamental $f_1 = v/4L = 256$ Hz → $L = v/(4f_1) = 340/(4 \\times 256)$.",
+                working: "L = 340/1024",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "$L = 0.33$ m.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) Only odd harmonics allowed. (b) $L = 0.33$ m.",
+            commonErrors: [
+              "Using $f = v/2L$ (open pipe) — the closed end halves the allowed set.",
             ],
           },
         },

@@ -311,6 +311,51 @@ export const exam22: Lesson = {
             finalAnswer: "28",
           },
         },
+        {
+          id: "edpm5-u2-x2-q10",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows values of fractions of 80. What is three quarters of 80?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fractions of 80",
+                columns: ["Fraction of 80", "Value"],
+                rows: [
+                  ["$\\frac{1}{2}$", "40"],
+                  ["$\\frac{1}{4}$", "20"],
+                  ["$\\frac{3}{4}$", "60"],
+                  ["$\\frac{1}{10}$", "8"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 60 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Fractions of amounts",
+                statement:
+                  "Find the fraction row in the table and read off the value.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Three quarters of 80 is in the third row of the table.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "60",
+            commonErrors: ["Dividing 80 by 4 and forgetting to multiply by 3."],
+          },
+        },
       ],
     },
   ],

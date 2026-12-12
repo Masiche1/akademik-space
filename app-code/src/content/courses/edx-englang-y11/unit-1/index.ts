@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "el11-u1",
   code: "1",
   title: "Advanced Reading Analysis",
-  description: "Read between the lines, analyse irony, tone and rhetoric, compare texts evaluatively and manage Paper 1 Section A with confidence.",
+  description:
+    "Read between the lines, analyse irony, tone and rhetoric, compare texts evaluatively and manage Paper 1 Section A with confidence.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { aLevelCsArrayFigure, acctTable } from "../figures.ts";
 
 export const lesson142: Lesson = {
   id: "ciealc-u3-lesson-3-2",
@@ -45,10 +46,35 @@ export const lesson142: Lesson = {
         sections: [
           {
             heading: "Searching",
+            figure: acctTable(
+              ["", "Linear search", "Binary search"],
+              [
+                ["Requirement", "Any list", "Must be sorted"],
+                ["Method", "Check each item in turn", "Compare middle, discard half"],
+                ["Comparisons (worst)", "$n$", "$\\log_2 n$"],
+                ["Best for", "Small / unsorted data", "Large sorted data"],
+              ],
+              {
+                caption:
+                  "Linear vs binary search: binary halves the search space each step but needs sorted data.",
+              },
+            ),
             body: "Linear: O(n) — check each item. Binary: O(log n) — requires sorted list, halve each step. Binary much faster for large sorted data.",
           },
           {
             heading: "Sorting",
+            figure: acctTable(
+              ["Algorithm", "Method", "Complexity", "Notes"],
+              [
+                ["Bubble", "Swap adjacent out-of-order pairs", "$O(n^2)$", "Simple; good for nearly-sorted"],
+                ["Selection", "Select minimum, swap into place", "$O(n^2)$", "Few swaps; always $n^2$ comparisons"],
+                ["Merge", "Divide list, sort halves, merge", "$O(n \\log n)$", "Fast; needs extra memory"],
+              ],
+              {
+                caption:
+                  "Sorting algorithms trade simplicity against efficiency — choose by data size.",
+              },
+            ),
             body: "Bubble: O(n²) — simple but slow. Selection: O(n²) — finds minimum each pass. Merge: O(n log n) — divide and conquer, efficient but needs memory. Choose based on data size and requirements.",
           },
         ],
@@ -62,6 +88,11 @@ export const lesson142: Lesson = {
           problem: "Sort [5,2,8,1] using bubble sort — show passes.",
           solution:
             "Pass1: [2,5,1,8]→[2,1,5,8]→[2,1,5,8]. Pass2: [1,2,5,8]. Pass3: no swaps—done. Sorted: [1,2,5,8].",
+          figure: aLevelCsArrayFigure({
+            cells: ["5", "2", "8", "1"],
+            caption:
+              "Bubble sort on [5, 2, 8, 1]: each pass bubbles the largest remaining value right.",
+          }),
         },
       },
       questions: [
@@ -629,6 +660,56 @@ export const lesson142: Lesson = {
               },
             ],
             finalAnswer: "1",
+          },
+        },
+        {
+          id: "ciealc-u3-ss-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Binary search is used to find the target 31 in the sorted list shown. State (a) the first middle value compared and (b) the total number of comparisons needed to find the target.",
+          figure: aLevelCsArrayFigure({
+            cells: ["3", "7", "12", "18", "23", "31", "44"],
+            caption:
+              "Sorted list of 7 values; binary search compares the middle element each step.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 18 },
+              { label: "b", answer: 2 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Binary search trace",
+                statement: "Compare middle, discard half, repeat.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "With 7 items the first middle is index 3 → value 18 (target 31 > 18, keep upper half).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Second comparison: middle of [23,31,44] is 31 — found. Total 2 comparisons.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Recognising binary search needs the list sorted and halves each time.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) 18   (b) 2 comparisons",
           },
         },
       ],

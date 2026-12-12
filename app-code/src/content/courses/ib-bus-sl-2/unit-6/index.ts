@@ -8,6 +8,7 @@ export const unit6: Unit = {
   id: "bus-u6",
   code: "6",
   title: "Strategy, Ethics and Global Business",
-  description: "Strategic planning and SWOT analysis, business ethics and corporate social responsibility, and globalisation and international business.",
+  description:
+    "Strategic planning and SWOT analysis, business ethics and corporate social responsibility, and globalisation and international business.",
   lessons: [lesson61, lesson62, lesson63, lesson64],
 };

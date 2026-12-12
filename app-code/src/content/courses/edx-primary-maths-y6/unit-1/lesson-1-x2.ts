@@ -346,6 +346,59 @@ export const exam12: Lesson = {
             commonErrors: ["Adding denominators instead of multiplying them."],
           },
         },
+        {
+          id: "edpm6-u1-x2-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows four numbers and their ten-thousands digits. In which number is the ten-thousands digit equal to 7?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Numbers",
+                columns: ["Number", "Ten-thousands digit"],
+                rows: [
+                  ["486 215", "8"],
+                  ["502 736", "0"],
+                  ["319 804", "1"],
+                  ["675 042", "7"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "486 215" },
+              { id: "b", text: "502 736" },
+              { id: "c", text: "319 804" },
+              { id: "d", text: "675 042" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Place value",
+                statement:
+                  "The ten-thousands digit is the 5th digit from the right.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Only 675 042 has 7 in the ten-thousands column of the table.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** 675 042",
+            commonErrors: [
+              "Picking 486 215 because it contains a 7 — but that 7 is not in the number at all; check place columns.",
+            ],
+          },
+        },
       ],
     },
   ],

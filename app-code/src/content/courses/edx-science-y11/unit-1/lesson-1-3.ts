@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  dataGraph,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "esc11-u1-lesson-1-3",
@@ -37,10 +42,52 @@ export const lesson13: Lesson = {
           {
             heading: "Pathogens and transmission",
             body: "**Pathogens**: bacteria (TB, cholera — treatable with antibiotics), viruses (flu, HIV, COVID — NOT treatable with antibiotics), fungi (athlete's foot), protozoa (malaria).\n\n**Transmission**: droplet (sneeze/cough), faecal-oral (contaminated water/food), vector (mosquito→malaria), direct contact, airborne. **Prevent**: vaccination, hygiene, clean water, vector control.\n\n**Antibiotic resistance**: overuse → resistant strains evolve → MRSA etc. Finish prescriptions, don't self-medicate.",
+            figure: acctTable(
+              ["Pathogen type", "Example disease", "Treatable by antibiotics?"],
+              [
+                ["Bacteria", "Tuberculosis, cholera", "Yes"],
+                ["Virus", "Influenza, HIV, COVID-19", "No"],
+                ["Fungus", "Athlete's foot", "Antifungals, not antibiotics"],
+                ["Protozoa", "Malaria", "Antimalarials, not antibiotics"],
+              ],
+              {
+                caption:
+                  "Antibiotics kill bacteria only — viruses are unaffected.",
+              },
+            ),
           },
           {
             heading: "Immune response",
             body: "**White blood cells**: phagocytes engulf pathogens (phagocytosis); lymphocytes produce antibodies specific to antigens.\n\n**Antibody structure**: Y-shaped — variable ends bind antigen like lock-and-key; constant region signals destruction. **Memory cells**: survive infection → faster stronger response next time = immunity. **Vaccines**: weakened/dead pathogen or antigen fragments → stimulates antibodies + memory cells without disease.\n\n**HIV**: attacks helper T-lymphocytes → immune system collapses → AIDS. No cure/vaccine yet — antiretrovirals manage it.",
+            figure: processFigure(
+              [
+                {
+                  title: "Pathogen enters",
+                  subtitle: "antigens on surface",
+                  icon: "zap",
+                },
+                {
+                  title: "Phagocyte engulfs",
+                  subtitle: "white blood cell destroys it",
+                  icon: "microscope",
+                },
+                {
+                  title: "Antibodies made",
+                  subtitle: "lymphocytes target the antigen",
+                  icon: "dna",
+                },
+                {
+                  title: "Memory cells",
+                  subtitle: "survive → faster next response",
+                  icon: "database",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "The immune response: phagocytes attack first; antibodies + memory cells give lasting immunity.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -59,6 +106,35 @@ export const lesson13: Lesson = {
           problem: "Why does a vaccine protect against future infection?",
           solution:
             "Vaccine antigen → antibodies + memory cells formed → on real exposure, faster stronger response destroys pathogen before symptoms.",
+          figure: processFigure(
+            [
+              {
+                title: "Vaccine given",
+                subtitle: "weakened antigen, no disease",
+                icon: "flask-conical",
+              },
+              {
+                title: "Antibodies + memory",
+                subtitle: "immune system prepares",
+                icon: "dna",
+              },
+              {
+                title: "Real infection",
+                subtitle: "pathogen enters body",
+                icon: "zap",
+              },
+              {
+                title: "Rapid destruction",
+                subtitle: "before symptoms appear",
+                icon: "check-circle",
+              },
+            ],
+            {
+              layout: "row",
+              caption:
+                "Vaccination primes the immune system without causing disease.",
+            },
+          ),
         },
       },
       questions: [
@@ -259,10 +335,53 @@ export const lesson13: Lesson = {
           {
             heading: "Fermentation and enzymes",
             body: "**Fermentation**: microorganisms (yeast/bacteria) produce useful products in fermenters — controlled temp, pH, oxygen, nutrients.\n\n**Uses**: yeast → ethanol + CO₂ (bread rises, brewing); bacteria → insulin, enzymes (pectinase, biological washing powders), antibiotics (penicillin from Penicillium), mycoprotein (Quorn), biofuels.\n\n**Enzymes in industry**: pectinase clarifies fruit juice; protease/lipase in biological detergents (work at low temps — energy saving); lactase produces lactose-free milk.",
+            figure: acctTable(
+              ["Product", "Produced by", "Use"],
+              [
+                ["Ethanol + CO₂", "Yeast (fermentation)", "Bread, brewing, biofuel"],
+                ["Human insulin", "Genetically modified bacteria", "Treats diabetes"],
+                ["Penicillin", "Penicillium fungus", "Antibiotic medicine"],
+                ["Pectinase", "Fungi / bacteria", "Clarifies fruit juice"],
+                ["Mycoprotein", "Fusarium fungus", "Meat substitute (Quorn)"],
+              ],
+              {
+                caption:
+                  "Fermenters grow microorganisms under controlled conditions to make useful products.",
+              },
+            ),
           },
           {
             heading: "Monoclonal antibodies and genetic engineering",
             body: "**Monoclonal antibodies (mAbs)**: identical antibodies from one B-cell clone — produced by fusing B-cell with tumour cell (hybridoma) → unlimited identical antibodies. Uses: pregnancy tests, cancer targeting (drug delivery), diagnosing disease, COVID tests.\n\n**Genetic engineering**: isolate gene → insert into vector (plasmid) → host cell (bacteria) → produces protein. Uses: human insulin in bacteria (cheaper than animal), GMO crops (pest-resistant, herbicide-tolerant), gene therapy research.\n\n**Cloning**: nuclear transfer — adult cell nucleus into enucleated egg → embryo → surrogate (Dolly the sheep). Therapeutic cloning for stem cells.",
+            figure: processFigure(
+              [
+                {
+                  title: "Isolate gene",
+                  subtitle: "human insulin gene cut out",
+                  icon: "dna",
+                },
+                {
+                  title: "Insert into plasmid",
+                  subtitle: "vector carries the gene",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Host bacteria",
+                  subtitle: "plasmid taken up, cells multiply",
+                  icon: "flask",
+                },
+                {
+                  title: "Harvest product",
+                  subtitle: "insulin purified for medicine",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Genetic engineering: gene → plasmid vector → host cell → protein product.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -280,6 +399,19 @@ export const lesson13: Lesson = {
           problem: "How is human insulin made using biotechnology?",
           solution:
             "Human insulin gene inserted into bacterial plasmid → bacteria multiply → produce insulin → purified for medicine.",
+          figure: acctTable(
+            ["Stage", "What happens"],
+            [
+              ["1. Isolate", "Human insulin gene identified and cut out"],
+              ["2. Vector", "Gene inserted into bacterial plasmid"],
+              ["3. Expression", "Bacteria reproduce and make insulin"],
+              ["4. Purification", "Insulin separated for medical use"],
+            ],
+            {
+              caption:
+                "Bacterial insulin: the human gene makes bacteria produce human insulin.",
+            },
+          ),
         },
       },
       questions: [
@@ -458,6 +590,107 @@ export const lesson13: Lesson = {
             commonErrors: [
               "Animal insulin still used.",
               "Process steps missing.",
+            ],
+          },
+        },
+        {
+          id: "esc11-u1-biotech-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows insulin concentration produced by a bacterial fermenter over 8 hours. Use the graph to answer the questions.",
+          figure: dataGraph(
+            [
+              [0, 0],
+              [2, 40],
+              [4, 80],
+              [6, 100],
+              [8, 100],
+            ],
+            {
+              x: [-0.5, 8.5],
+              y: [0, 120],
+              label: "insulin (mg/dm³)",
+              caption:
+                "Insulin production in a fermenter — rises steeply, then plateaus when nutrients run low.",
+            },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "Read the insulin concentration at hour 4.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the increase between hour 0 and hour 4.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Calculate the average rate of production over the first 4 hours.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "State the maximum concentration reached.",
+              marks: 1,
+            },
+          ],
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 80, unit: "mg/dm³" },
+              { label: "b", answer: 80, unit: "mg/dm³" },
+              { label: "c", answer: 20, unit: "mg/dm³/h" },
+              { label: "d", answer: 100, unit: "mg/dm³" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a graph",
+                statement: "Read values at the correct time on each axis.",
+              },
+              {
+                kind: "formula",
+                name: "Rate",
+                statement: "Rate = change in quantity ÷ time.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "At hour 4 the curve reads 80 mg/dm³.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Increase = 80 − 0 = 80 mg/dm³.",
+                working: "80-0 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Rate = 80 ÷ 4 = 20 mg/dm³ per hour.",
+                working: "80\\div4 = 20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Plateau = 100 mg/dm³ (maximum).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 80 (b) 80 mg/dm³ (c) 20 mg/dm³/h (d) 100 mg/dm³",
+            commonErrors: [
+              "Using plateau value for (a).",
+              "Rate over wrong time interval.",
             ],
           },
         },

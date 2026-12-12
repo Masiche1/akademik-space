@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "epk-u2",
   code: "2",
   title: "Phonological Awareness",
-  description: "Hear and play with sounds: rhyming, alliteration, syllables and beginning sounds.",
+  description:
+    "Hear and play with sounds: rhyming, alliteration, syllables and beginning sounds.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

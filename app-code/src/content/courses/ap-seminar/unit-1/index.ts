@@ -6,6 +6,7 @@ export const unit1: Unit = {
   id: "apsm-u1",
   code: "1",
   title: "Academic Inquiry and Question Formation",
-  description: "Forming research questions, identifying credible sources, and navigating information landscapes.",
+  description:
+    "Forming research questions, identifying credible sources, and navigating information landscapes.",
   lessons: [lesson11, lesson12],
 };

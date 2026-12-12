@@ -6,6 +6,7 @@ export const unit10: Unit = {
   id: "ciam-u10",
   code: "10",
   title: "Vectors in Two Dimensions",
-  description: "2D vector notation, magnitude, unit vectors, position vectors, section formula and collinearity.",
+  description:
+    "2D vector notation, magnitude, unit vectors, position vectors, section formula and collinearity.",
   lessons: [lesson101, lesson102],
 };

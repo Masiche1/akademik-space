@@ -39,6 +39,92 @@ export const lesson41: Lesson = {
           {
             heading: "Parallel lines",
             body: "When a transversal crosses parallel lines: **corresponding angles** are equal (same position), **alternate angles** are equal (Z shape), **co-interior (allied) angles** sum to $180^\\circ$ (C shape).\n\nThese facts let you find missing angles without measuring — essential for geometry proofs and real problems like ramps, roofs, navigation.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 9], y: [-1, 5] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-1, 0],
+                    [9, 0],
+                  ],
+                },
+                {
+                  t: "line",
+                  through: [
+                    [-1, 3],
+                    [9, 3],
+                  ],
+                },
+                {
+                  t: "line",
+                  through: [
+                    [3, -1],
+                    [7, 4],
+                  ],
+                },
+                {
+                  t: "parallels",
+                  on: [
+                    [-1, 0],
+                    [9, 0],
+                  ],
+                  arrows: 1,
+                },
+                {
+                  t: "parallels",
+                  on: [
+                    [-1, 3],
+                    [9, 3],
+                  ],
+                  arrows: 1,
+                },
+                { t: "label", at: [-0.6, -0.5], text: "l", anchor: "middle" },
+                { t: "label", at: [-0.6, 3.5], text: "m", anchor: "middle" },
+                // intersections: l at (3.8,0), m at (6.2,3)
+                {
+                  t: "angle",
+                  at: [3.8, 0],
+                  from: [6, 0],
+                  to: [4.6, 1],
+                  radius: 0.8,
+                  label: "x",
+                },
+                {
+                  t: "angle",
+                  at: [6.2, 3],
+                  from: [8, 3],
+                  to: [7, 4],
+                  radius: 0.8,
+                  label: "x",
+                },
+                {
+                  t: "angle",
+                  at: [6.2, 3],
+                  from: [4, 3],
+                  to: [5.4, 2],
+                  radius: 0.8,
+                  label: "y",
+                },
+                {
+                  t: "label",
+                  at: [7.6, 3.9],
+                  text: "corresponding",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [4.6, 2.1],
+                  text: "co-interior",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Corresponding angles are equal; co-interior angles sum to $180^\\circ$.",
+            },
           },
         ],
         keyFormulas: [
@@ -57,6 +143,40 @@ export const lesson41: Lesson = {
           problem:
             "Two angles on a straight line are $x$ and $110^\\circ$. Find $x$.",
           solution: "$x + 110 = 180$ → $x = 70^\\circ$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-1, 4] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [8, 0],
+                ],
+              },
+              { t: "point", at: [3, 0], label: "O", labelOffset: [0, -0.7] },
+              { t: "ray", from: [3, 0], through: [5, 1.4] },
+              {
+                t: "angle",
+                at: [3, 0],
+                from: [1, 0],
+                to: [5, 1.4],
+                radius: 0.9,
+                label: "x",
+              },
+              {
+                t: "angle",
+                at: [3, 0],
+                from: [5, 1.4],
+                to: [7, 0],
+                radius: 0.9,
+                label: "110°",
+              },
+            ],
+            caption: "Angles on a straight line sum to $180^\\circ$.",
+          },
         },
       },
       questions: [
@@ -182,6 +302,68 @@ export const lesson41: Lesson = {
           difficulty: "challenge",
           totalMarks: 8,
           stem: "Two parallel lines are cut by a transversal. One angle is $72^\\circ$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-1, 5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-1, 0],
+                  [9, 0],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [-1, 3],
+                  [9, 3],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [3, -1],
+                  [7, 4],
+                ],
+              },
+              {
+                t: "parallels",
+                on: [
+                  [-1, 0],
+                  [9, 0],
+                ],
+                arrows: 1,
+              },
+              {
+                t: "parallels",
+                on: [
+                  [-1, 3],
+                  [9, 3],
+                ],
+                arrows: 1,
+              },
+              {
+                t: "angle",
+                at: [3.8, 0],
+                from: [6, 0],
+                to: [4.6, 1],
+                radius: 0.8,
+                label: "72°",
+              },
+              {
+                t: "angle",
+                at: [6.2, 3],
+                from: [4, 3],
+                to: [5.4, 2],
+                radius: 0.8,
+                label: "?",
+              },
+            ],
+            caption: "Find the co-interior angle marked ?.",
+          },
           parts: [
             {
               label: "a",
@@ -236,6 +418,90 @@ export const lesson41: Lesson = {
             commonErrors: ["Confusing angle types.", "Using wrong sum."],
           },
         },
+        {
+          id: "edm7-u4-angles-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows four angles around a point. Three of the angles are $110^\\circ$, $95^\\circ$ and $70^\\circ$. Find the size of the angle marked $x$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3.5, 3.5], y: [-3.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.3] },
+              { t: "segment", from: [0, 0], to: [0, 2.6] },
+              { t: "segment", from: [0, 0], to: [2.6, -0.4] },
+              { t: "segment", from: [0, 0], to: [-2, -1.6] },
+              { t: "segment", from: [0, 0], to: [-1.4, 2.2] },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [0, 2.6],
+                to: [2.6, -0.4],
+                radius: 1,
+                label: "110°",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [2.6, -0.4],
+                to: [-2, -1.6],
+                radius: 1,
+                label: "95°",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [-2, -1.6],
+                to: [-1.4, 2.2],
+                radius: 1,
+                label: "70°",
+              },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [-1.4, 2.2],
+                to: [0, 2.6],
+                radius: 1,
+                label: "x",
+              },
+            ],
+            caption: "Angles around a point sum to $360^\\circ$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 85 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Angles around a point",
+                statement: "Sum to $360^\\circ$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$110 + 95 + 70 = 275$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$360 - 275$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$x = 85^\\circ$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 85^\\circ$",
+            commonErrors: ["Using 180 instead of 360."],
+          },
+        },
       ],
     },
     {
@@ -248,6 +514,109 @@ export const lesson41: Lesson = {
           {
             heading: "Triangles",
             body: "Classified by sides: **equilateral** (3 equal sides, 3 equal $60^\\circ$ angles), **isosceles** (2 equal sides, 2 equal angles), **scalene** (no equal sides). By angles: **acute**, **right-angled** (one $90^\\circ$), **obtuse**.\n\n**Key facts**: angles sum to $180^\\circ$; longest side opposite largest angle; triangle inequality — sum of any two sides > third.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 12], y: [-1.5, 3.5] },
+              grid: false,
+              axes: false,
+              elements: [
+                // equilateral
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [2, 0],
+                    [1, 1.73],
+                  ],
+                },
+                {
+                  t: "ticks",
+                  on: [
+                    [0, 0],
+                    [2, 0],
+                  ],
+                  count: 1,
+                },
+                {
+                  t: "ticks",
+                  on: [
+                    [2, 0],
+                    [1, 1.73],
+                  ],
+                  count: 1,
+                },
+                {
+                  t: "ticks",
+                  on: [
+                    [1, 1.73],
+                    [0, 0],
+                  ],
+                  count: 1,
+                },
+                {
+                  t: "label",
+                  at: [1, -0.5],
+                  text: "equilateral",
+                  anchor: "middle",
+                },
+                // isosceles
+                {
+                  t: "polygon",
+                  points: [
+                    [4, 0],
+                    [6, 0],
+                    [5, 1.5],
+                  ],
+                },
+                {
+                  t: "ticks",
+                  on: [
+                    [4, 0],
+                    [5, 1.5],
+                  ],
+                  count: 2,
+                },
+                {
+                  t: "ticks",
+                  on: [
+                    [5, 1.5],
+                    [6, 0],
+                  ],
+                  count: 2,
+                },
+                {
+                  t: "ticks",
+                  on: [
+                    [6, 0],
+                    [4, 0],
+                  ],
+                  count: 1,
+                },
+                {
+                  t: "label",
+                  at: [5, -0.5],
+                  text: "isosceles",
+                  anchor: "middle",
+                },
+                // scalene
+                {
+                  t: "polygon",
+                  points: [
+                    [8, 0],
+                    [10, 0],
+                    [9, 1.2],
+                  ],
+                },
+                {
+                  t: "label",
+                  at: [9, -0.5],
+                  text: "scalene",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Tick marks show equal sides: one tick = equal, two ticks = equal pair.",
+            },
           },
           {
             heading: "Quadrilaterals and polygons",
@@ -268,6 +637,36 @@ export const lesson41: Lesson = {
           problem: "Find the interior angle of a regular hexagon.",
           solution:
             "$\\frac{(6-2) \\times 180}{6} = \\frac{720}{6} = 120^\\circ$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3, 3], y: [-3, 3] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 2],
+                  [1.73, 1],
+                  [1.73, -1],
+                  [0, -2],
+                  [-1.73, -1],
+                  [-1.73, 1],
+                ],
+              },
+              {
+                t: "angle",
+                at: [0, 2],
+                from: [-1.73, 1],
+                to: [1.73, 1],
+                radius: 0.8,
+                label: "?",
+              },
+              { t: "label", at: [0, 0], text: "n = 6", anchor: "middle" },
+            ],
+            caption:
+              "Regular hexagon: $\\frac{(6-2) \\times 180}{6} = 120^\\circ$ per angle.",
+          },
         },
       },
       questions: [
@@ -446,6 +845,82 @@ export const lesson41: Lesson = {
             commonErrors: [
               "Confusing similar shapes.",
               "Missing property distinctions.",
+            ],
+          },
+        },
+        {
+          id: "edm7-u4-shapes-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The diagram shows a regular octagon. Find the size of each interior angle.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3.5, 3.5], y: [-3.5, 3.5] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [2.4, 1],
+                  [1, 2.4],
+                  [-1, 2.4],
+                  [-2.4, 1],
+                  [-2.4, -1],
+                  [-1, -2.4],
+                  [1, -2.4],
+                  [2.4, -1],
+                ],
+              },
+              {
+                t: "angle",
+                at: [1, 2.4],
+                from: [-1, 2.4],
+                to: [2.4, 1],
+                radius: 0.9,
+                label: "x",
+              },
+              {
+                t: "label",
+                at: [0, 0],
+                text: "regular octagon",
+                anchor: "middle",
+              },
+            ],
+            caption: "All interior angles of a regular octagon are equal.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 135 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Regular polygon angle",
+                statement: "$\\frac{(n-2) \\times 180}{n}$ with $n = 8$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\frac{(8-2) \\times 180}{8} = \\frac{1080}{8}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$= 135^\\circ$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "States each interior angle is $135^\\circ$.",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 135^\\circ$",
+            commonErrors: [
+              "Using $n = 8$ incorrectly or forgetting to divide by $n$.",
             ],
           },
         },

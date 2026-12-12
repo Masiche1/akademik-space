@@ -5,20 +5,50 @@ export const lesson61: Lesson = {
   code: "6-1",
   title: "Intercultural Communication Frameworks",
   goal: "I CAN apply frameworks for analysing cultural differences in communication and adapt my style accordingly.",
-  standards: ["Intercultural", "Communication", "Cultural frameworks", "Language B SL"],
+  standards: [
+    "Intercultural",
+    "Communication",
+    "Cultural frameworks",
+    "Language B SL",
+  ],
   vocabulary: [
-    { term: "Intercultural framework", definition: "A model for comparing cultural dimensions, e.g. individualism vs collectivism." },
-    { term: "Individualism", definition: "A cultural orientation prioritising personal autonomy and individual achievement." },
-    { term: "Collectivism", definition: "A cultural orientation prioritising group harmony and collective responsibility." },
-    { term: "Power distance", definition: "The degree to which a culture accepts unequal power distribution in relationships." },
-    { term: "Uncertainty avoidance", definition: "A culture's tolerance for ambiguity and unstructured situations." },
-    { term: "Cultural adaptation", definition: "Adjusting your communication style to suit a different cultural context." },
+    {
+      term: "Intercultural framework",
+      definition:
+        "A model for comparing cultural dimensions, e.g. individualism vs collectivism.",
+    },
+    {
+      term: "Individualism",
+      definition:
+        "A cultural orientation prioritising personal autonomy and individual achievement.",
+    },
+    {
+      term: "Collectivism",
+      definition:
+        "A cultural orientation prioritising group harmony and collective responsibility.",
+    },
+    {
+      term: "Power distance",
+      definition:
+        "The degree to which a culture accepts unequal power distribution in relationships.",
+    },
+    {
+      term: "Uncertainty avoidance",
+      definition:
+        "A culture's tolerance for ambiguity and unstructured situations.",
+    },
+    {
+      term: "Cultural adaptation",
+      definition:
+        "Adjusting your communication style to suit a different cultural context.",
+    },
   ],
   concepts: [
     {
       id: "langb-u6-cultural-dimensions",
       title: "Cultural dimensions in communication",
-      skill: "Use cultural dimension frameworks to predict and understand differences in communication style.",
+      skill:
+        "Use cultural dimension frameworks to predict and understand differences in communication style.",
       lesson: {
         sections: [
           {
@@ -35,12 +65,22 @@ export const lesson61: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Key dimensions", statement: "Individualism/collectivism + power distance + uncertainty avoidance" },
-          { name: "Tendency not rule", statement: "Dimensions describe cultural tendencies — individuals always vary" },
+          {
+            name: "Key dimensions",
+            statement:
+              "Individualism/collectivism + power distance + uncertainty avoidance",
+          },
+          {
+            name: "Tendency not rule",
+            statement:
+              "Dimensions describe cultural tendencies — individuals always vary",
+          },
         ],
         workedExample: {
-          problem: "A student from a high-power-distance culture won't disagree with a teacher in class. Why?",
-          solution: "In high power-distance cultures, challenging authority is culturally inappropriate — silence is respect, not disengagement. Understanding this prevents misjudging the student.",
+          problem:
+            "A student from a high-power-distance culture won't disagree with a teacher in class. Why?",
+          solution:
+            "In high power-distance cultures, challenging authority is culturally inappropriate — silence is respect, not disengagement. Understanding this prevents misjudging the student.",
         },
       },
       questions: [
@@ -53,7 +93,10 @@ export const lesson61: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A culture that bans all groups" },
-              { id: "b", text: "A cultural orientation prioritising group harmony and collective responsibility" },
+              {
+                id: "b",
+                text: "A cultural orientation prioritising group harmony and collective responsibility",
+              },
               { id: "c", text: "A culture with no leaders" },
               { id: "d", text: "A culture where everyone lives alone" },
             ],
@@ -61,14 +104,31 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collectivism", statement: "Cultural orientation valuing group harmony and collective identity over individual autonomy." },
+              {
+                kind: "definition",
+                name: "Collectivism",
+                statement:
+                  "Cultural orientation valuing group harmony and collective identity over individual autonomy.",
+              },
             ],
             steps: [
-              { reasoning: "Collectivism centres the group over the individual.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Collectivism centres the group over the individual.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** A cultural orientation prioritising group harmony and collective responsibility",
-            commonErrors: ["Confusing collectivism with simply 'living together'."],
+            finalAnswer:
+              "**(b)** A cultural orientation prioritising group harmony and collective responsibility",
+            commonErrors: [
+              "Confusing collectivism with simply 'living together'.",
+            ],
           },
         },
         {
@@ -79,15 +139,38 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cultural dimensions", statement: "Individualism/collectivism, power distance, uncertainty avoidance." },
+              {
+                kind: "definition",
+                name: "Cultural dimensions",
+                statement:
+                  "Individualism/collectivism, power distance, uncertainty avoidance.",
+              },
             ],
             steps: [
-              { reasoning: "Individualism vs collectivism: self-expression vs group harmony.", marks: 1, markCode: "M" },
-              { reasoning: "Power distance: flat vs hierarchical relationships.", marks: 1, markCode: "M" },
-              { reasoning: "Uncertainty avoidance: tolerance for ambiguity vs preference for rules.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Individualism vs collectivism: self-expression vs group harmony.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Power distance: flat vs hierarchical relationships.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Uncertainty avoidance: tolerance for ambiguity vs preference for rules.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Individualism/collectivism, power distance, uncertainty avoidance.",
-            commonErrors: ["Treating dimensions as fixed rules rather than tendencies."],
+            finalAnswer:
+              "Individualism/collectivism, power distance, uncertainty avoidance.",
+            commonErrors: [
+              "Treating dimensions as fixed rules rather than tendencies.",
+            ],
           },
         },
         {
@@ -98,16 +181,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Power distance in practice", statement: "High distance = deference expected; low distance = questioning acceptable." },
+              {
+                kind: "context",
+                name: "Power distance in practice",
+                statement:
+                  "High distance = deference expected; low distance = questioning acceptable.",
+              },
             ],
             steps: [
-              { reasoning: "High power distance: students/workers defer to teachers/bosses — disagreement is risky.", marks: 1, markCode: "M" },
-              { reasoning: "Low power distance: authority is questioned openly — debate is normal.", marks: 1, markCode: "M" },
-              { reasoning: "Same behaviour (silence or direct challenge) means different things in each culture.", marks: 1, markCode: "R" },
-              { reasoning: "Adapting means knowing which norm applies before judging someone's behaviour.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "High power distance: students/workers defer to teachers/bosses — disagreement is risky.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Low power distance: authority is questioned openly — debate is normal.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Same behaviour (silence or direct challenge) means different things in each culture.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Adapting means knowing which norm applies before judging someone's behaviour.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "High distance expects deference; low distance welcomes challenge — same behaviour reads differently.",
-            commonErrors: ["Judging silence as disengagement without considering cultural norms."],
+            finalAnswer:
+              "High distance expects deference; low distance welcomes challenge — same behaviour reads differently.",
+            commonErrors: [
+              "Judging silence as disengagement without considering cultural norms.",
+            ],
           },
         },
         {
@@ -116,26 +227,90 @@ export const lesson61: Lesson = {
           totalMarks: 7,
           stem: "A classmate from a collectivist culture rarely speaks in group discussions and defers to the teacher's opinion.",
           parts: [
-            { label: "a", prompt: "Explain this behaviour using cultural dimensions.", marks: 2 },
-            { label: "b", prompt: "Describe how a teacher from a low-power-distance culture might misinterpret it.", marks: 2 },
-            { label: "c", prompt: "Suggest how the class could adapt to include this student.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Explain this behaviour using cultural dimensions.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Describe how a teacher from a low-power-distance culture might misinterpret it.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Suggest how the class could adapt to include this student.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Framework application", statement: "Dimensions explain behaviour; adaptation follows understanding." },
+              {
+                kind: "skill",
+                name: "Framework application",
+                statement:
+                  "Dimensions explain behaviour; adaptation follows understanding.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Collectivism: group harmony and deference to authority valued over individual self-expression.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "High power distance: deferring to teacher is respectful, not submissive.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Low-distance teacher may read silence as disengagement or lack of confidence.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "May misread deference as agreement rather than cultural norm.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Adaptation: give thinking time, allow written input, pair them with a peer, invite rather than pressure.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Create space for their participation style rather than forcing Western norms.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Inclusion through adaptation = intercultural competence in action.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Collectivism: group harmony and deference to authority valued over individual self-expression.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "High power distance: deferring to teacher is respectful, not submissive.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Low-distance teacher may read silence as disengagement or lack of confidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "May misread deference as agreement rather than cultural norm.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation: give thinking time, allow written input, pair them with a peer, invite rather than pressure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Create space for their participation style rather than forcing Western norms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Inclusion through adaptation = intercultural competence in action.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Collectivism + high power distance explain deference. (b) Low-distance teacher may misread as disengagement. (c) Adapt: thinking time, written input, peer support.",
-            commonErrors: ["Forcing the student to conform to one cultural norm."],
+            finalAnswer:
+              "(a) Collectivism + high power distance explain deference. (b) Low-distance teacher may misread as disengagement. (c) Adapt: thinking time, written input, peer support.",
+            commonErrors: [
+              "Forcing the student to conform to one cultural norm.",
+            ],
           },
         },
         {
@@ -155,14 +330,30 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Power distance", statement: "The degree to which a culture accepts unequal power distribution in relationships." },
+              {
+                kind: "definition",
+                name: "Power distance",
+                statement:
+                  "The degree to which a culture accepts unequal power distribution in relationships.",
+              },
             ],
             steps: [
-              { reasoning: "Power distance measures acceptance of hierarchy and unequal power.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Power distance measures acceptance of hierarchy and unequal power.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Power distance",
-            commonErrors: ["Confusing power distance with uncertainty avoidance."],
+            commonErrors: [
+              "Confusing power distance with uncertainty avoidance.",
+            ],
           },
         },
         {
@@ -182,14 +373,29 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Low power distance", statement: "Authority is questioned openly — debate is normal." },
+              {
+                kind: "context",
+                name: "Low power distance",
+                statement: "Authority is questioned openly — debate is normal.",
+              },
             ],
             steps: [
-              { reasoning: "Low power-distance cultures treat questioning authority as acceptable or positive.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Low power-distance cultures treat questioning authority as acceptable or positive.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Engaged and critical-thinking",
-            commonErrors: ["Judging the behaviour by high-power-distance norms."],
+            commonErrors: [
+              "Judging the behaviour by high-power-distance norms.",
+            ],
           },
         },
         {
@@ -202,21 +408,41 @@ export const lesson61: Lesson = {
             choices: [
               { id: "a", text: "Avoiding all planning" },
               { id: "b", text: "Ambiguous, open-ended tasks" },
-              { id: "c", text: "Explicit rules, schedules and clear instructions" },
+              {
+                id: "c",
+                text: "Explicit rules, schedules and clear instructions",
+              },
               { id: "d", text: "Spontaneous improvisation" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Uncertainty avoidance", statement: "A culture's tolerance for ambiguity — high avoidance prefers rules and structure." },
+              {
+                kind: "definition",
+                name: "Uncertainty avoidance",
+                statement:
+                  "A culture's tolerance for ambiguity — high avoidance prefers rules and structure.",
+              },
             ],
             steps: [
-              { reasoning: "High uncertainty avoidance seeks structure, rules and predictability.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "High uncertainty avoidance seeks structure, rules and predictability.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Explicit rules, schedules and clear instructions",
-            commonErrors: ["Reversing the meaning — high avoidance means low tolerance for ambiguity."],
+            finalAnswer:
+              "**(c)** Explicit rules, schedules and clear instructions",
+            commonErrors: [
+              "Reversing the meaning — high avoidance means low tolerance for ambiguity.",
+            ],
           },
         },
         {
@@ -236,11 +462,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collectivism", statement: "Group harmony and collective identity valued over individual autonomy." },
+              {
+                kind: "definition",
+                name: "Collectivism",
+                statement:
+                  "Group harmony and collective identity valued over individual autonomy.",
+              },
             ],
             steps: [
-              { reasoning: "'We' orientation and group harmony are hallmarks of collectivism.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'We' orientation and group harmony are hallmarks of collectivism.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Collectivist",
             commonErrors: ["Confusing group orientation with power distance."],
@@ -254,23 +494,49 @@ export const lesson61: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "They can predict every individual's behaviour" },
-              { id: "b", text: "They describe tendencies — individuals within a culture always vary" },
-              { id: "c", text: "They are fixed rules that every person in a culture must follow" },
+              {
+                id: "a",
+                text: "They can predict every individual's behaviour",
+              },
+              {
+                id: "b",
+                text: "They describe tendencies — individuals within a culture always vary",
+              },
+              {
+                id: "c",
+                text: "They are fixed rules that every person in a culture must follow",
+              },
               { id: "d", text: "They apply only to workplace communication" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Tendency not rule", statement: "Dimensions describe cultural tendencies — individuals always vary." },
+              {
+                kind: "principle",
+                name: "Tendency not rule",
+                statement:
+                  "Dimensions describe cultural tendencies — individuals always vary.",
+              },
             ],
             steps: [
-              { reasoning: "Dimensions are generalisations that help prediction, not deterministic rules.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Dimensions are generalisations that help prediction, not deterministic rules.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** They describe tendencies — individuals within a culture always vary",
-            commonErrors: ["Treating dimensions as stereotypes that fix every individual's behaviour."],
+            finalAnswer:
+              "**(b)** They describe tendencies — individuals within a culture always vary",
+            commonErrors: [
+              "Treating dimensions as stereotypes that fix every individual's behaviour.",
+            ],
           },
         },
         {
@@ -290,11 +556,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Collectivist communication", statement: "Indirectness, face-saving and group duty signal collectivist orientation." },
+              {
+                kind: "context",
+                name: "Collectivist communication",
+                statement:
+                  "Indirectness, face-saving and group duty signal collectivist orientation.",
+              },
             ],
             steps: [
-              { reasoning: "Indirectness and group duty align with collectivist values, not the other dimensions.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (d) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Indirectness and group duty align with collectivist values, not the other dimensions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (d) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Collectivist",
             commonErrors: ["Attributing indirectness to power distance alone."],
@@ -310,21 +590,41 @@ export const lesson61: Lesson = {
             choices: [
               { id: "a", text: "Avoiding exams and assessments" },
               { id: "b", text: "Avoiding all contact with foreigners" },
-              { id: "c", text: "A culture's tolerance for ambiguity and unstructured situations" },
+              {
+                id: "c",
+                text: "A culture's tolerance for ambiguity and unstructured situations",
+              },
               { id: "d", text: "Fear of making grammatical errors" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Uncertainty avoidance", statement: "A culture's tolerance for ambiguity and unstructured situations." },
+              {
+                kind: "definition",
+                name: "Uncertainty avoidance",
+                statement:
+                  "A culture's tolerance for ambiguity and unstructured situations.",
+              },
             ],
             steps: [
-              { reasoning: "Uncertainty avoidance concerns tolerance for ambiguity, not language or social avoidance.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Uncertainty avoidance concerns tolerance for ambiguity, not language or social avoidance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** A culture's tolerance for ambiguity and unstructured situations",
-            commonErrors: ["Interpreting 'avoidance' literally as avoiding people."],
+            finalAnswer:
+              "**(c)** A culture's tolerance for ambiguity and unstructured situations",
+            commonErrors: [
+              "Interpreting 'avoidance' literally as avoiding people.",
+            ],
           },
         },
         {
@@ -335,14 +635,31 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Power distance", statement: "Acceptance of unequal power — high distance expects deference, low distance welcomes questioning." },
+              {
+                kind: "definition",
+                name: "Power distance",
+                statement:
+                  "Acceptance of unequal power — high distance expects deference, low distance welcomes questioning.",
+              },
             ],
             steps: [
-              { reasoning: "Valid example: students defer silently to teacher (high distance) or openly question/disagree (low distance).", marks: 1, markCode: "M" },
-              { reasoning: "Example correctly linked to the dimension.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Valid example: students defer silently to teacher (high distance) or openly question/disagree (low distance).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Example correctly linked to the dimension.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "E.g. In high power-distance cultures students stay silent and defer to the teacher; in low power-distance cultures students question and debate openly.",
-            commonErrors: ["Giving an example unrelated to hierarchy or authority."],
+            finalAnswer:
+              "E.g. In high power-distance cultures students stay silent and defer to the teacher; in low power-distance cultures students question and debate openly.",
+            commonErrors: [
+              "Giving an example unrelated to hierarchy or authority.",
+            ],
           },
         },
         {
@@ -353,15 +670,38 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Uncertainty avoidance in communication", statement: "High avoidance = explicit, structured, rule-bound communication; low avoidance = tolerance for ambiguity." },
+              {
+                kind: "context",
+                name: "Uncertainty avoidance in communication",
+                statement:
+                  "High avoidance = explicit, structured, rule-bound communication; low avoidance = tolerance for ambiguity.",
+              },
             ],
             steps: [
-              { reasoning: "High uncertainty avoidance: speakers prefer explicit instructions, clear schedules, detailed explanations.", marks: 1, markCode: "M" },
-              { reasoning: "Low uncertainty avoidance: speakers tolerate vagueness, improvisation and open-ended discussion.", marks: 1, markCode: "M" },
-              { reasoning: "The same level of detail can feel reassuring to one culture and patronising or unnecessary to another.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "High uncertainty avoidance: speakers prefer explicit instructions, clear schedules, detailed explanations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Low uncertainty avoidance: speakers tolerate vagueness, improvisation and open-ended discussion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The same level of detail can feel reassuring to one culture and patronising or unnecessary to another.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "High avoidance cultures want explicit structure and rules; low avoidance cultures tolerate ambiguity — so detail levels differ.",
-            commonErrors: ["Describing uncertainty avoidance without linking it to communication behaviour."],
+            finalAnswer:
+              "High avoidance cultures want explicit structure and rules; low avoidance cultures tolerate ambiguity — so detail levels differ.",
+            commonErrors: [
+              "Describing uncertainty avoidance without linking it to communication behaviour.",
+            ],
           },
         },
         {
@@ -372,16 +712,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Individualism vs collectivism", statement: "Direct self-expression vs indirect, harmony-preserving communication." },
+              {
+                kind: "comparison",
+                name: "Individualism vs collectivism",
+                statement:
+                  "Direct self-expression vs indirect, harmony-preserving communication.",
+              },
             ],
             steps: [
-              { reasoning: "Individualist cultures: direct disagreement is acceptable — 'I think you're wrong because...' is normal.", marks: 1, markCode: "M" },
-              { reasoning: "Collectivist cultures: disagreement is often indirect — silence, hedging, 'perhaps we could consider...' to preserve harmony.", marks: 1, markCode: "M" },
-              { reasoning: "Face-saving matters more in collectivist cultures, so open contradiction risks relationship damage.", marks: 1, markCode: "R" },
-              { reasoning: "The same message is delivered differently: bluntly vs. wrapped in softening language.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Individualist cultures: direct disagreement is acceptable — 'I think you're wrong because...' is normal.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Collectivist cultures: disagreement is often indirect — silence, hedging, 'perhaps we could consider...' to preserve harmony.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Face-saving matters more in collectivist cultures, so open contradiction risks relationship damage.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "The same message is delivered differently: bluntly vs. wrapped in softening language.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Individualist: direct, explicit disagreement. Collectivist: indirect, harmony-preserving disagreement.",
-            commonErrors: ["Treating indirectness as dishonesty rather than a cultural norm."],
+            finalAnswer:
+              "Individualist: direct, explicit disagreement. Collectivist: indirect, harmony-preserving disagreement.",
+            commonErrors: [
+              "Treating indirectness as dishonesty rather than a cultural norm.",
+            ],
           },
         },
         {
@@ -392,16 +760,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Tendency not rule", statement: "Dimensions describe cultural tendencies — individuals always vary." },
+              {
+                kind: "principle",
+                name: "Tendency not rule",
+                statement:
+                  "Dimensions describe cultural tendencies — individuals always vary.",
+              },
             ],
             steps: [
-              { reasoning: "Dimensions describe averages across cultures — no individual perfectly matches the profile.", marks: 1, markCode: "R" },
-              { reasoning: "Personal factors (upbringing, personality, context, education) override cultural defaults.", marks: 1, markCode: "M" },
-              { reasoning: "Judging an individual by the stereotype risks misreading them — the same error as ignoring culture entirely.", marks: 1, markCode: "M" },
-              { reasoning: "Use dimensions to generate hypotheses, then confirm with the actual person before concluding.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Dimensions describe averages across cultures — no individual perfectly matches the profile.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Personal factors (upbringing, personality, context, education) override cultural defaults.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Judging an individual by the stereotype risks misreading them — the same error as ignoring culture entirely.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Use dimensions to generate hypotheses, then confirm with the actual person before concluding.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Dimensions are tendencies — individuals vary, so they guide prediction but must be confirmed case by case.",
-            commonErrors: ["Using dimensions to stereotype individuals rather than as starting hypotheses."],
+            finalAnswer:
+              "Dimensions are tendencies — individuals vary, so they guide prediction but must be confirmed case by case.",
+            commonErrors: [
+              "Using dimensions to stereotype individuals rather than as starting hypotheses.",
+            ],
           },
         },
         {
@@ -412,16 +808,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Power distance friction", statement: "Deference expectations vs open questioning create misreads in both directions." },
+              {
+                kind: "context",
+                name: "Power distance friction",
+                statement:
+                  "Deference expectations vs open questioning create misreads in both directions.",
+              },
             ],
             steps: [
-              { reasoning: "Friction 1: employee's open challenge of the manager's ideas may be read as disrespect by the high-distance manager.", marks: 1, markCode: "M" },
-              { reasoning: "Friction 2: manager's directive, unconsulted decisions may be read as authoritarian by the low-distance employee.", marks: 1, markCode: "M" },
-              { reasoning: "Both behaviours are normal within their own cultural frame — neither is intentionally rude.", marks: 1, markCode: "R" },
-              { reasoning: "Resolution requires explicit norms or mutual adaptation, not blaming either party.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Friction 1: employee's open challenge of the manager's ideas may be read as disrespect by the high-distance manager.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Friction 2: manager's directive, unconsulted decisions may be read as authoritarian by the low-distance employee.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both behaviours are normal within their own cultural frame — neither is intentionally rude.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Resolution requires explicit norms or mutual adaptation, not blaming either party.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Manager may read open challenge as disrespect; employee may read unconsulted direction as authoritarian.",
-            commonErrors: ["Blaming one party's personality instead of explaining via power distance."],
+            finalAnswer:
+              "Manager may read open challenge as disrespect; employee may read unconsulted direction as authoritarian.",
+            commonErrors: [
+              "Blaming one party's personality instead of explaining via power distance.",
+            ],
           },
         },
         {
@@ -430,26 +854,91 @@ export const lesson61: Lesson = {
           totalMarks: 7,
           stem: "An exchange student from a high-uncertainty-avoidance, high-power-distance culture joins your class.",
           parts: [
-            { label: "a", prompt: "Explain two ways their cultural dimensions might shape their classroom behaviour.", marks: 2 },
-            { label: "b", prompt: "Describe how a teacher from a low-power-distance culture might misinterpret that behaviour.", marks: 2 },
-            { label: "c", prompt: "Suggest three adaptations the class could make to include this student.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Explain two ways their cultural dimensions might shape their classroom behaviour.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Describe how a teacher from a low-power-distance culture might misinterpret that behaviour.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Suggest three adaptations the class could make to include this student.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Framework application", statement: "Dimensions predict behaviour; misinterpretation is common; adaptation restores inclusion." },
+              {
+                kind: "skill",
+                name: "Framework application",
+                statement:
+                  "Dimensions predict behaviour; misinterpretation is common; adaptation restores inclusion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "High power distance: defers to teacher, avoids contradicting authority.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "High uncertainty avoidance: wants clear instructions, structured tasks, explicit criteria.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Low-distance teacher may read deference as passivity or lack of critical thinking.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "May misread requests for structure as dependence rather than cultural norm.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Adaptation 1: provide written instructions and explicit task criteria.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Adaptation 2: allow written or paired contributions before whole-class speaking.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Adaptation 3: privately invite their views so they can contribute without public challenge.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "High power distance: defers to teacher, avoids contradicting authority.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "High uncertainty avoidance: wants clear instructions, structured tasks, explicit criteria.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Low-distance teacher may read deference as passivity or lack of critical thinking.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "May misread requests for structure as dependence rather than cultural norm.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 1: provide written instructions and explicit task criteria.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 2: allow written or paired contributions before whole-class speaking.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 3: privately invite their views so they can contribute without public challenge.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Deference + need for structure. (b) Misread as passivity/dependence. (c) Written instructions, paired input, private invitations.",
-            commonErrors: ["Forcing the student to adopt low-distance, low-avoidance norms."],
+            finalAnswer:
+              "(a) Deference + need for structure. (b) Misread as passivity/dependence. (c) Written instructions, paired input, private invitations.",
+            commonErrors: [
+              "Forcing the student to adopt low-distance, low-avoidance norms.",
+            ],
           },
         },
       ],
@@ -457,7 +946,8 @@ export const lesson61: Lesson = {
     {
       id: "langb-u6-adaptation",
       title: "Adapting communication style",
-      skill: "Adjust greetings, directness, formality and non-verbal cues to communicate effectively across cultures.",
+      skill:
+        "Adjust greetings, directness, formality and non-verbal cues to communicate effectively across cultures.",
       lesson: {
         sections: [
           {
@@ -474,12 +964,20 @@ export const lesson61: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Adaptation targets", statement: "Directness + formality + pace + non-verbal cues" },
-          { name: "Moderate not mimic", statement: "Adjust big differences, stay authentic — don't perform" },
+          {
+            name: "Adaptation targets",
+            statement: "Directness + formality + pace + non-verbal cues",
+          },
+          {
+            name: "Moderate not mimic",
+            statement: "Adjust big differences, stay authentic — don't perform",
+          },
         ],
         workedExample: {
-          problem: "You need to give negative feedback to a colleague from a high-context culture. How do you adapt?",
-          solution: "Soften directness: 'I have some concerns about the report' rather than 'This report is wrong'. Build rapport first, offer solutions, check understanding.",
+          problem:
+            "You need to give negative feedback to a colleague from a high-context culture. How do you adapt?",
+          solution:
+            "Soften directness: 'I have some concerns about the report' rather than 'This report is wrong'. Build rapport first, offer solutions, check understanding.",
         },
       },
       questions: [
@@ -492,7 +990,10 @@ export const lesson61: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Pretending to be from another culture" },
-              { id: "b", text: "Adjusting your communication style to suit a different cultural context" },
+              {
+                id: "b",
+                text: "Adjusting your communication style to suit a different cultural context",
+              },
               { id: "c", text: "Avoiding all cross-cultural contact" },
               { id: "d", text: "Learning every language perfectly" },
             ],
@@ -500,13 +1001,27 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cultural adaptation", statement: "Adjusting communication style for mutual understanding across cultures." },
+              {
+                kind: "definition",
+                name: "Cultural adaptation",
+                statement:
+                  "Adjusting communication style for mutual understanding across cultures.",
+              },
             ],
             steps: [
-              { reasoning: "Adaptation adjusts style, not identity.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Adaptation adjusts style, not identity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Adjusting your communication style to suit a different cultural context",
+            finalAnswer:
+              "**(b)** Adjusting your communication style to suit a different cultural context",
             commonErrors: ["Confusing adaptation with imitation or pretence."],
           },
         },
@@ -518,15 +1033,36 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Adaptation targets", statement: "Directness, formality, pace and non-verbal cues." },
+              {
+                kind: "skill",
+                name: "Adaptation targets",
+                statement: "Directness, formality, pace and non-verbal cues.",
+              },
             ],
             steps: [
-              { reasoning: "Directness: soften or sharpen statements to match cultural norms.", marks: 1, markCode: "M" },
-              { reasoning: "Formality: adjust register — titles, greetings, politeness levels.", marks: 1, markCode: "M" },
-              { reasoning: "Pace/non-verbal: slow speech, check comprehension, observe gesture norms.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Directness: soften or sharpen statements to match cultural norms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Formality: adjust register — titles, greetings, politeness levels.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Pace/non-verbal: slow speech, check comprehension, observe gesture norms.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Directness, formality, pace/non-verbal cues.",
-            commonErrors: ["Adapting only language choice while ignoring non-verbal norms."],
+            commonErrors: [
+              "Adapting only language choice while ignoring non-verbal norms.",
+            ],
           },
         },
         {
@@ -537,16 +1073,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Balanced adaptation", statement: "Awareness + adjustment + authenticity = effective communication." },
+              {
+                kind: "context",
+                name: "Balanced adaptation",
+                statement:
+                  "Awareness + adjustment + authenticity = effective communication.",
+              },
             ],
             steps: [
-              { reasoning: "Ignoring differences causes misunderstandings — you miss why something felt wrong.", marks: 1, markCode: "R" },
-              { reasoning: "Over-adapting feels inauthentic or patronising — performance, not communication.", marks: 1, markCode: "M" },
-              { reasoning: "Moderate adaptation adjusts the big differences while staying yourself.", marks: 1, markCode: "M" },
-              { reasoning: "Authenticity plus awareness produces genuine mutual understanding.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ignoring differences causes misunderstandings — you miss why something felt wrong.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Over-adapting feels inauthentic or patronising — performance, not communication.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Moderate adaptation adjusts the big differences while staying yourself.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Authenticity plus awareness produces genuine mutual understanding.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Moderate adaptation balances respect for difference with authenticity — neither ignoring nor performing.",
-            commonErrors: ["Either ignoring cultural norms entirely or exaggerating them patronisingly."],
+            finalAnswer:
+              "Moderate adaptation balances respect for difference with authenticity — neither ignoring nor performing.",
+            commonErrors: [
+              "Either ignoring cultural norms entirely or exaggerating them patronisingly.",
+            ],
           },
         },
         {
@@ -555,26 +1119,89 @@ export const lesson61: Lesson = {
           totalMarks: 7,
           stem: "You are working on a group project with students from different cultural backgrounds.",
           parts: [
-            { label: "a", prompt: "Describe two potential sources of miscommunication in the group.", marks: 2 },
-            { label: "b", prompt: "Explain how cultural dimensions might explain these differences.", marks: 2 },
-            { label: "c", prompt: "Suggest three ways to adapt your communication to improve the group's work.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Describe two potential sources of miscommunication in the group.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain how cultural dimensions might explain these differences.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Suggest three ways to adapt your communication to improve the group's work.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Applied adaptation", statement: "Identify differences -> explain via frameworks -> adapt constructively." },
+              {
+                kind: "skill",
+                name: "Applied adaptation",
+                statement:
+                  "Identify differences -> explain via frameworks -> adapt constructively.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "E.g. direct vs indirect disagreement; different attitudes to deadlines/hierarchy.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two plausible miscommunication sources.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Dimensions explain: individualism vs collectivism, power distance, uncertainty avoidance.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Framework applied to the specific behaviours.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Adaptation 1: establish explicit norms for the group.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Adaptation 2: rotate leadership, invite all voices, allow written input.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Adaptation 3: check understanding, clarify decisions explicitly.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "E.g. direct vs indirect disagreement; different attitudes to deadlines/hierarchy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two plausible miscommunication sources.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Dimensions explain: individualism vs collectivism, power distance, uncertainty avoidance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Framework applied to the specific behaviours.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 1: establish explicit norms for the group.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 2: rotate leadership, invite all voices, allow written input.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 3: check understanding, clarify decisions explicitly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Directness/hierarchy differences. (b) Explained via dimensions. (c) Explicit norms, inclusive processes, clarification.",
-            commonErrors: ["Blaming individuals for cultural communication differences."],
+            finalAnswer:
+              "(a) Directness/hierarchy differences. (b) Explained via dimensions. (c) Explicit norms, inclusive processes, clarification.",
+            commonErrors: [
+              "Blaming individuals for cultural communication differences.",
+            ],
           },
         },
         {
@@ -585,23 +1212,49 @@ export const lesson61: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Adjusting your communication style to suit a different cultural context" },
+              {
+                id: "a",
+                text: "Adjusting your communication style to suit a different cultural context",
+              },
               { id: "b", text: "Speaking only in the other person's language" },
-              { id: "c", text: "Giving up your own communication style entirely" },
-              { id: "d", text: "Perfectly imitating another culture's behaviour" },
+              {
+                id: "c",
+                text: "Giving up your own communication style entirely",
+              },
+              {
+                id: "d",
+                text: "Perfectly imitating another culture's behaviour",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cultural adaptation", statement: "Adjusting communication style for mutual understanding — not imitation." },
+              {
+                kind: "definition",
+                name: "Cultural adaptation",
+                statement:
+                  "Adjusting communication style for mutual understanding — not imitation.",
+              },
             ],
             steps: [
-              { reasoning: "Adaptation adjusts style for the context while remaining yourself.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (d) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Adaptation adjusts style for the context while remaining yourself.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (d) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Adjusting your communication style to suit a different cultural context",
-            commonErrors: ["Confusing adaptation with complete imitation or abandonment of your own style."],
+            finalAnswer:
+              "**(a)** Adjusting your communication style to suit a different cultural context",
+            commonErrors: [
+              "Confusing adaptation with complete imitation or abandonment of your own style.",
+            ],
           },
         },
         {
@@ -621,11 +1274,25 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Adapting directness", statement: "Indirect cultures need softened, rapport-first criticism." },
+              {
+                kind: "skill",
+                name: "Adapting directness",
+                statement:
+                  "Indirect cultures need softened, rapport-first criticism.",
+              },
             ],
             steps: [
-              { reasoning: "Indirect cultures respond better to softened statements and relationship-first approaches.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Indirect cultures respond better to softened statements and relationship-first approaches.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Soften directness and build rapport first",
             commonErrors: ["Assuming blunt honesty is universally respected."],
@@ -641,21 +1308,41 @@ export const lesson61: Lesson = {
             choices: [
               { id: "a", text: "Using the same slang as your friends" },
               { id: "b", text: "Speaking as loudly as possible" },
-              { id: "c", text: "Adjusting formality — titles, greetings, politeness level — to cultural expectations" },
+              {
+                id: "c",
+                text: "Adjusting formality — titles, greetings, politeness level — to cultural expectations",
+              },
               { id: "d", text: "Avoiding all polite expressions" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Register adaptation", statement: "Matching formality and politeness levels to cultural norms." },
+              {
+                kind: "definition",
+                name: "Register adaptation",
+                statement:
+                  "Matching formality and politeness levels to cultural norms.",
+              },
             ],
             steps: [
-              { reasoning: "Register = level of formality; cultures differ in expected ceremony and address.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Register = level of formality; cultures differ in expected ceremony and address.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Adjusting formality — titles, greetings, politeness level — to cultural expectations",
-            commonErrors: ["Thinking register only concerns grammar rather than social formality."],
+            finalAnswer:
+              "**(c)** Adjusting formality — titles, greetings, politeness level — to cultural expectations",
+            commonErrors: [
+              "Thinking register only concerns grammar rather than social formality.",
+            ],
           },
         },
         {
@@ -667,7 +1354,10 @@ export const lesson61: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Nobody — it wastes time" },
-              { id: "b", text: "Non-native speakers and anyone processing a second language" },
+              {
+                id: "b",
+                text: "Non-native speakers and anyone processing a second language",
+              },
               { id: "c", text: "People who are hard of hearing only" },
               { id: "d", text: "Only fluent native speakers" },
             ],
@@ -675,14 +1365,31 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pace adaptation", statement: "Slower speech + comprehension checks aid second-language processing." },
+              {
+                kind: "skill",
+                name: "Pace adaptation",
+                statement:
+                  "Slower speech + comprehension checks aid second-language processing.",
+              },
             ],
             steps: [
-              { reasoning: "Reduced pace and comprehension checks lower the processing load for L2 speakers.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reduced pace and comprehension checks lower the processing load for L2 speakers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Non-native speakers and anyone processing a second language",
-            commonErrors: ["Assuming everyone processes speech at native speed."],
+            finalAnswer:
+              "**(b)** Non-native speakers and anyone processing a second language",
+            commonErrors: [
+              "Assuming everyone processes speech at native speed.",
+            ],
           },
         },
         {
@@ -696,19 +1403,37 @@ export const lesson61: Lesson = {
               { id: "a", text: "Is illegal in most countries" },
               { id: "b", text: "Is grammatically incorrect" },
               { id: "c", text: "Always improves relationships" },
-              { id: "d", text: "Feels patronising or inauthentic — performance rather than communication" },
+              {
+                id: "d",
+                text: "Feels patronising or inauthentic — performance rather than communication",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Moderate not mimic", statement: "Exaggerated mimicry feels patronising; authenticity plus awareness works better." },
+              {
+                kind: "principle",
+                name: "Moderate not mimic",
+                statement:
+                  "Exaggerated mimicry feels patronising; authenticity plus awareness works better.",
+              },
             ],
             steps: [
-              { reasoning: "Over-adaptation reads as performance, which damages trust and authenticity.", marks: 1, markCode: "R" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Over-adaptation reads as performance, which damages trust and authenticity.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Feels patronising or inauthentic — performance rather than communication",
+            finalAnswer:
+              "**(d)** Feels patronising or inauthentic — performance rather than communication",
             commonErrors: ["Thinking more adaptation is always better."],
           },
         },
@@ -720,23 +1445,46 @@ export const lesson61: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Adapting the big differences — directness, formality — while remaining yourself" },
+              {
+                id: "a",
+                text: "Adapting the big differences — directness, formality — while remaining yourself",
+              },
               { id: "b", text: "Ignoring all cultural differences" },
-              { id: "c", text: "Adapting every aspect of your behaviour completely" },
+              {
+                id: "c",
+                text: "Adapting every aspect of your behaviour completely",
+              },
               { id: "d", text: "Only adapting your accent" },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Moderate adaptation", statement: "Adjust the big differences while staying authentic." },
+              {
+                kind: "principle",
+                name: "Moderate adaptation",
+                statement:
+                  "Adjust the big differences while staying authentic.",
+              },
             ],
             steps: [
-              { reasoning: "Effective adaptation targets major differences without abandoning your identity.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Effective adaptation targets major differences without abandoning your identity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Adapting the big differences — directness, formality — while remaining yourself",
-            commonErrors: ["Choosing between total imitation and total non-adaptation."],
+            finalAnswer:
+              "**(a)** Adapting the big differences — directness, formality — while remaining yourself",
+            commonErrors: [
+              "Choosing between total imitation and total non-adaptation.",
+            ],
           },
         },
         {
@@ -748,7 +1496,10 @@ export const lesson61: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Avoid all eye contact permanently" },
-              { id: "b", text: "Copy the most confident person's gestures exactly" },
+              {
+                id: "b",
+                text: "Copy the most confident person's gestures exactly",
+              },
               { id: "c", text: "Observe others and ask when unsure" },
               { id: "d", text: "Assume your own norms apply everywhere" },
             ],
@@ -756,14 +1507,30 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Non-verbal uncertainty", statement: "Observe local norms and ask — don't assume or over-copy." },
+              {
+                kind: "skill",
+                name: "Non-verbal uncertainty",
+                statement:
+                  "Observe local norms and ask — don't assume or over-copy.",
+              },
             ],
             steps: [
-              { reasoning: "Observation plus polite clarification is the safe, respectful strategy.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Observation plus polite clarification is the safe, respectful strategy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Observe others and ask when unsure",
-            commonErrors: ["Applying your home-culture non-verbal norms unthinkingly."],
+            commonErrors: [
+              "Applying your home-culture non-verbal norms unthinkingly.",
+            ],
           },
         },
         {
@@ -774,14 +1541,31 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Adaptation targets", statement: "Directness, formality, pace, non-verbal cues." },
+              {
+                kind: "skill",
+                name: "Adaptation targets",
+                statement: "Directness, formality, pace, non-verbal cues.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid: directness, formality/register, pace, non-verbal cues, greeting style.", marks: 1, markCode: "M" },
-              { reasoning: "Both examples are genuinely adaptable aspects of communication.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Any two valid: directness, formality/register, pace, non-verbal cues, greeting style.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both examples are genuinely adaptable aspects of communication.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "E.g. directness and formality (also acceptable: pace, non-verbal cues, greetings).",
-            commonErrors: ["Listing fixed traits like 'personality' instead of adjustable style features."],
+            finalAnswer:
+              "E.g. directness and formality (also acceptable: pace, non-verbal cues, greetings).",
+            commonErrors: [
+              "Listing fixed traits like 'personality' instead of adjustable style features.",
+            ],
           },
         },
         {
@@ -792,15 +1576,38 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Softening directness", statement: "Replacing blunt statements with hedged, indirect phrasing for harmony-preserving cultures." },
+              {
+                kind: "skill",
+                name: "Softening directness",
+                statement:
+                  "Replacing blunt statements with hedged, indirect phrasing for harmony-preserving cultures.",
+              },
             ],
             steps: [
-              { reasoning: "Softening = wrapping criticism or disagreement in tentative, indirect language.", marks: 1, markCode: "M" },
-              { reasoning: "Example: 'This is wrong' becomes 'I have some concerns about this section — perhaps we could review it'.", marks: 1, markCode: "M" },
-              { reasoning: "Purpose: preserves the other person's face while still conveying the message.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Softening = wrapping criticism or disagreement in tentative, indirect language.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Example: 'This is wrong' becomes 'I have some concerns about this section — perhaps we could review it'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Purpose: preserves the other person's face while still conveying the message.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Softening = hedged, indirect phrasing (e.g. 'perhaps we could consider...' instead of 'we must...') to preserve harmony.",
-            commonErrors: ["So softening the message becomes so vague it loses all meaning."],
+            finalAnswer:
+              "Softening = hedged, indirect phrasing (e.g. 'perhaps we could consider...' instead of 'we must...') to preserve harmony.",
+            commonErrors: [
+              "So softening the message becomes so vague it loses all meaning.",
+            ],
           },
         },
         {
@@ -811,16 +1618,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pace adaptation", statement: "Slower speech and comprehension checks reduce processing load for L2 speakers." },
+              {
+                kind: "skill",
+                name: "Pace adaptation",
+                statement:
+                  "Slower speech and comprehension checks reduce processing load for L2 speakers.",
+              },
             ],
             steps: [
-              { reasoning: "Second-language listeners need more processing time — natural native pace can overwhelm them.", marks: 1, markCode: "M" },
-              { reasoning: "Checking comprehension ('Does that make sense?') catches misunderstandings early.", marks: 1, markCode: "M" },
-              { reasoning: "These adjustments signal respect and prevent the listener silently losing the thread.", marks: 1, markCode: "R" },
-              { reasoning: "It benefits everyone, not just non-native speakers — clarity is universally effective.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Second-language listeners need more processing time — natural native pace can overwhelm them.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Checking comprehension ('Does that make sense?') catches misunderstandings early.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "These adjustments signal respect and prevent the listener silently losing the thread.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "It benefits everyone, not just non-native speakers — clarity is universally effective.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Slower pace + comprehension checks reduce processing load and catch misunderstandings early.",
-            commonErrors: ["Assuming silence means understanding rather than checking."],
+            finalAnswer:
+              "Slower pace + comprehension checks reduce processing load and catch misunderstandings early.",
+            commonErrors: [
+              "Assuming silence means understanding rather than checking.",
+            ],
           },
         },
         {
@@ -831,16 +1666,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Balanced adaptation", statement: "Neither ignoring nor performing works — moderate adaptation does." },
+              {
+                kind: "principle",
+                name: "Balanced adaptation",
+                statement:
+                  "Neither ignoring nor performing works — moderate adaptation does.",
+              },
             ],
             steps: [
-              { reasoning: "Ignoring differences causes predictable misunderstandings — you miss why something felt wrong.", marks: 1, markCode: "R" },
-              { reasoning: "Over-adapting feels inauthentic or patronising — it becomes performance, not communication.", marks: 1, markCode: "M" },
-              { reasoning: "Both extremes fail for opposite reasons: one lacks awareness, the other lacks authenticity.", marks: 1, markCode: "M" },
-              { reasoning: "The effective middle adjusts major differences while remaining genuinely yourself.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ignoring differences causes predictable misunderstandings — you miss why something felt wrong.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Over-adapting feels inauthentic or patronising — it becomes performance, not communication.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both extremes fail for opposite reasons: one lacks awareness, the other lacks authenticity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The effective middle adjusts major differences while remaining genuinely yourself.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Ignoring causes misunderstandings; over-adapting feels patronising — moderate adaptation balances both.",
-            commonErrors: ["Presenting only one extreme rather than comparing both failures."],
+            finalAnswer:
+              "Ignoring causes misunderstandings; over-adapting feels patronising — moderate adaptation balances both.",
+            commonErrors: [
+              "Presenting only one extreme rather than comparing both failures.",
+            ],
           },
         },
         {
@@ -851,16 +1714,44 @@ export const lesson61: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Applied adaptation", statement: "Adjust directness, formality, pace and structure to reach mixed audiences." },
+              {
+                kind: "skill",
+                name: "Applied adaptation",
+                statement:
+                  "Adjust directness, formality, pace and structure to reach mixed audiences.",
+              },
             ],
             steps: [
-              { reasoning: "Adaptation 1: soften direct claims and invite input — e.g. 'we'd value your thoughts' rather than only asserting conclusions.", marks: 1, markCode: "M" },
-              { reasoning: "Adaptation 2: moderate pace, check comprehension, and use clear visual structure for non-native listeners.", marks: 1, markCode: "M" },
-              { reasoning: "Both adaptations serve the collectivist members without alienating individualist ones.", marks: 1, markCode: "R" },
-              { reasoning: "Adaptation is purposeful and moderate — not caricatured mimicry.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Adaptation 1: soften direct claims and invite input — e.g. 'we'd value your thoughts' rather than only asserting conclusions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Adaptation 2: moderate pace, check comprehension, and use clear visual structure for non-native listeners.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both adaptations serve the collectivist members without alienating individualist ones.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Adaptation is purposeful and moderate — not caricatured mimicry.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "E.g. soften assertions + invite group input; slow pace + check comprehension for mixed audiences.",
-            commonErrors: ["Adapting only for one cultural group and excluding the other."],
+            finalAnswer:
+              "E.g. soften assertions + invite group input; slow pace + check comprehension for mixed audiences.",
+            commonErrors: [
+              "Adapting only for one cultural group and excluding the other.",
+            ],
           },
         },
         {
@@ -869,26 +1760,90 @@ export const lesson61: Lesson = {
           totalMarks: 7,
           stem: "You are preparing a welcome speech for exchange students arriving from several different cultures.",
           parts: [
-            { label: "a", prompt: "Identify two cultural differences that might affect how the students respond to your speech.", marks: 2 },
-            { label: "b", prompt: "Explain how these differences relate to communication dimensions.", marks: 2 },
-            { label: "c", prompt: "Describe three ways you would adapt the speech to communicate effectively.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Identify two cultural differences that might affect how the students respond to your speech.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain how these differences relate to communication dimensions.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Describe three ways you would adapt the speech to communicate effectively.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Applied adaptation", statement: "Identify differences -> link to dimensions -> adapt constructively." },
+              {
+                kind: "skill",
+                name: "Applied adaptation",
+                statement:
+                  "Identify differences -> link to dimensions -> adapt constructively.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "E.g. direct vs indirect humour; formal vs casual address expectations; tolerance for ambiguity.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two plausible, distinct differences identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Differences map to individualism/collectivism, power distance or uncertainty avoidance.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Framework correctly applied to the specific differences.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Adaptation 1: use clear structure and moderate pace for comprehension.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Adaptation 2: choose inclusive, unambiguous humour and avoid culture-specific references.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Adaptation 3: warm, moderately formal welcome that doesn't assume familiarity norms.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "E.g. direct vs indirect humour; formal vs casual address expectations; tolerance for ambiguity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two plausible, distinct differences identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Differences map to individualism/collectivism, power distance or uncertainty avoidance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Framework correctly applied to the specific differences.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 1: use clear structure and moderate pace for comprehension.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 2: choose inclusive, unambiguous humour and avoid culture-specific references.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Adaptation 3: warm, moderately formal welcome that doesn't assume familiarity norms.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Directness/formality/humour differences. (b) Linked to dimensions. (c) Clear structure, inclusive humour, warm moderate formality.",
-            commonErrors: ["Writing a speech that assumes one cultural norm for everyone."],
+            finalAnswer:
+              "(a) Directness/formality/humour differences. (b) Linked to dimensions. (c) Clear structure, inclusive humour, warm moderate formality.",
+            commonErrors: [
+              "Writing a speech that assumes one cultural norm for everyone.",
+            ],
           },
         },
       ],

@@ -1,0 +1,612 @@
+
+===== myp-sciences-y1/unit-1/lesson-1-1.ts =====
+myps1-u1-lab-safety-variables-q1 :: A bottle in the laboratory has a hazard symbol showing a flame. What does this symbol warn about?
+myps1-u1-lab-safety-variables-q2 :: A student investigates how the temperature of water affects the time taken for 5 g of sugar to dissolve in 100 cm$^3$ of water.\n\nName the independent variable
+myps1-u1-lab-safety-variables-q3 :: A student says: 'Plants like sunlight.' She decides to investigate how the amount of light affects the height of bean plants.\n\nWrite a hypothesis for her inve
+myps1-u1-lab-safety-variables-q4 :: A student investigates how the temperature of water affects how quickly 5 g of sugar dissolves in 100 cm$^3$ of water. She uses water at $20\\ ^\\circ\\text{C}$
+myps1-u1-lab-safety-variables-q5 :: A bottle in the laboratory has a hazard symbol showing a surface and a hand being eaten away. What does this symbol warn about?
+myps1-u1-lab-safety-variables-q6 :: In the investigation 'How does the temperature of water affect the time taken for sugar to dissolve?', which of these is a **control variable**?
+myps1-u1-lab-safety-variables-q7 :: Which of these statements is a testable hypothesis?
+myps1-u1-lab-safety-variables-q8 :: A student is about to heat a test tube of liquid over a Bunsen burner. State **two** safety precautions the student should take.
+myps1-u1-lab-safety-variables-q9 :: A bottle in the laboratory has a hazard symbol showing a skull and crossbones. What does this symbol warn about?
+myps1-u1-lab-safety-variables-q10 :: A student writes: 'If the ramp is higher, the trolley will roll further because it has more energy.'\n\nWhich part of this statement gives the **scientific reas
+myps1-u1-lab-safety-variables-q11 :: A student times how long a small candle takes to burn in three trials: 94 s, 96 s and 98 s.\n\nCalculate the mean time.
+myps1-u1-lab-safety-variables-q12 :: In an investigation of how the height of a ramp affects the distance a trolley rolls, the distances measured were 41 cm, 43 cm and 42 cm.\n\nCalculate the mean 
+myps1-u1-lab-safety-variables-q13 :: A student records the time taken for sugar to dissolve at $30\\ ^\\circ\\text{C}$: 55 s, 120 s, 57 s and 56 s.\n\nOne of these readings is anomalous. Identify i
+myps1-u1-lab-safety-variables-q14 :: A student tests whether the mass of a trolley affects the distance it rolls down a ramp. She uses masses of $0.5\\text{ kg}$ and $1.0\\text{ kg}$, and measures 
+myps1-u1-lab-safety-variables-q15 :: A student wants to investigate how the amount of sunlight affects the rate at which water evaporates from identical Petri dishes.
+myps1-u1-lab-safety-variables-q16 :: A student investigates how the surface area of sugar affects the time taken to dissolve. She stirs 5 g of sugar (as one lump, as four lumps, or crushed into sma
+myps1-u1-measuring-recording-graphs-q1 :: Which piece of equipment should a student use to measure 20 cm$^3$ of water most precisely?
+myps1-u1-measuring-recording-graphs-q2 :: A student measures the rise in temperature of water in three trials: $18.2\\ ^\\circ\\text{C}$, $18.6\\ ^\\circ\\text{C}$ and $18.4\\ ^\\circ\\text{C}$.\n\nCalc
+myps1-u1-measuring-recording-graphs-q3 :: A student measures the time taken for sugar to dissolve in water at different temperatures.\n\n- $20\\ ^\\circ\\text{C}$: 80 s\n- $30\\ ^\\circ\\text{C}$: 62 s\
+myps1-u1-measuring-recording-graphs-q4 :: A student measures the height of a bean seedling every two days. The results are: day 0, 3 cm; day 2, 7 cm; day 4, 11 cm; day 6, 15 cm; day 8, 19 cm.
+myps1-u1-measuring-recording-graphs-q5 :: Which piece of equipment should a student use to measure the temperature of water?
+myps1-u1-measuring-recording-graphs-q6 :: When reading the volume of water in a measuring cylinder, where should the student's eye be?
+myps1-u1-measuring-recording-graphs-q7 :: A student draws a line graph of the time taken for sugar to dissolve (dependent variable) against the temperature of the water (independent variable). Which var
+myps1-u1-measuring-recording-graphs-q8 :: A student is making a results table for an investigation into how ramp height affects the distance a trolley rolls. Which is the most suitable column heading fo
+myps1-u1-measuring-recording-graphs-q9 :: A student measures the time taken for the same sugar sample to dissolve at different temperatures. The results are:\n\n- $20\\ ^\\circ\\text{C}$: 80 s\n- $30\\ 
+myps1-u1-measuring-recording-graphs-q10 :: A student measures the height of a bean seedling (dependent variable) every day for a week (independent variable). She draws a graph but puts the height on the 
+myps1-u1-measuring-recording-graphs-q11 :: A student measures the length of a metal strip four times: 12.4 mm, 12.6 mm, 12.5 mm and 12.3 mm.\n\nCalculate the mean length.
+myps1-u1-measuring-recording-graphs-q12 :: The times taken for a pendulum to complete 10 swings are measured four times: 1.5 s, 1.7 s, 1.6 s and 1.4 s.\n\nCalculate the mean time.
+myps1-u1-measuring-recording-graphs-q13 :: A student measures the height of a plant every day: 3.1 cm, 3.2 cm, 9.8 cm, 3.0 cm and 3.3 cm.\n\nOne reading is anomalous. Identify it and calculate the mean o
+myps1-u1-measuring-recording-graphs-q14 :: A student measures the height of a bean seedling every 5 days. The results are: day 0, 2 cm; day 5, 5 cm; day 10, 8 cm; day 15, 11 cm; day 20, 14 cm.\n\nAssumin
+myps1-u1-measuring-recording-graphs-q15 :: A student measures the time taken for sugar to dissolve at five different temperatures and records the results.
+myps1-u1-measuring-recording-graphs-q16 :: A student measures the mass of a burning candle every 2 minutes. The results are:\n\n| Time (min) | 0 | 2 | 4 | 6 | 8 |\n| --- | --- | --- | --- | --- | --- |\n
+
+===== myp-sciences-y1/unit-1/lesson-1-2.ts =====
+myps1-u1-particle-model-q1 :: Which statement describes the particles in a solid?
+myps1-u1-particle-model-q2 :: Explain, using the particle model, why a solid has a fixed shape.
+myps1-u1-particle-model-q3 :: A student pushes the plunger of a sealed syringe. When the syringe contains air, the plunger moves a long way. When it contains water, the plunger hardly moves.
+myps1-u1-particle-model-q4 :: A teacher shows three sealed containers: one holds a block of ice, one holds water and one holds water vapour (a gas). Students use the particle model to explai
+myps1-u1-particle-model-q5 :: Which state of matter has particles that are close together in a regular arrangement and vibrate about fixed positions?
+myps1-u1-particle-model-q6 :: Which statement best describes the particles in a gas?
+myps1-u1-particle-model-q7 :: A liquid takes the shape of whatever container it is poured into, but its volume stays the same. Explain this using the particle model.
+myps1-u1-particle-model-q8 :: A block of ice is heated until it melts into water. Describe what happens to the particles during melting, using the particle model.
+myps1-u1-particle-model-q9 :: A student draws the particles in a solid as solid blue spheres touching each other in a grid. Which statement correctly identifies a **limitation** of this mode
+myps1-u1-particle-model-q10 :: A fixed mass of gas is trapped in a sealed syringe. The plunger is pushed in, so the gas now occupies a smaller volume. Explain what happens to the gas particle
+myps1-u1-particle-model-q11 :: A student pours 250 cm$^3$ of water from a beaker into an empty measuring cylinder that can hold 400 cm$^3$.\n\nState the volume of water in the measuring cylin
+myps1-u1-particle-model-q12 :: A gas in a syringe occupies 60 cm$^3$. The plunger is pushed in until the gas occupies 15 cm$^3$.\n\nCalculate the factor by which the volume has decreased.
+myps1-u1-particle-model-q13 :: A sealed syringe contains 90 cm$^3$ of air. The plunger is pushed in to reduce the volume.\n\nCalculate (i) the new volume if the volume is halved, (ii) the new
+myps1-u1-particle-model-q14 :: The volume of a fixed mass of gas increases by 25% when it is heated. The initial volume of the gas is 80 cm$^3$.\n\nCalculate (i) the final volume, (ii) the in
+myps1-u1-particle-model-q15 :: A student is asked to explain why a gas completely fills its container, while a liquid poured into the same container only fills the bottom part.
+myps1-u1-particle-model-q16 :: A student investigates how heating affects the particles in a fixed mass of gas trapped in a sealed syringe. She measures the volume of the gas at three tempera
+myps1-u1-changes-of-state-q1 :: What is the name of the change of state from gas to liquid?
+myps1-u1-changes-of-state-q2 :: A pure substance has a melting point of $-7\\ ^\\circ\\text{C}$ and a boiling point of $58\\ ^\\circ\\text{C}$.\n\nState the physical state of the substance at 
+myps1-u1-changes-of-state-q3 :: Wet washing dries on a washing line even though the air temperature is only $15\\ ^\\circ\\text{C}$, far below the boiling point of water.\n\nExplain how the wa
+myps1-u1-changes-of-state-q4 :: A student heats a solid, substance Z, with a constant heat supply and records its temperature every 2 minutes.\n\n| Time (min) | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 1
+myps1-u1-changes-of-state-q5 :: What is the name of the change of state from solid to liquid?
+myps1-u1-changes-of-state-q6 :: At what temperature does pure water boil at standard atmospheric pressure?
+myps1-u1-changes-of-state-q7 :: On a heating curve for a pure substance, the temperature stays constant between 4 and 8 minutes even though the substance is still being heated. Explain what th
+myps1-u1-changes-of-state-q8 :: Give **two** differences between evaporation and boiling.
+myps1-u1-changes-of-state-q9 :: A student opens a bottle of perfume at the front of a classroom and the smell reaches students at the back. Which process causes this, and in which direction do
+myps1-u1-changes-of-state-q10 :: On a cooling curve, the temperature of a substance stays constant for a period while it cools. Explain what is happening during this flat section, using the par
+myps1-u1-changes-of-state-q11 :: A student heats a solid and records its temperature. Over the first 4 minutes the temperature rises steadily from $20\\ ^\\circ\\text{C}$ to $60\\ ^\\circ\\text
+myps1-u1-changes-of-state-q12 :: A liquid is heated and its temperature rises from $15\\ ^\\circ\\text{C}$ to $75\\ ^\\circ\\text{C}$ in 6 minutes.\n\nCalculate the average rate of temperature 
+myps1-u1-changes-of-state-q13 :: A student heats a solid with a constant heat supply and records the temperature every 2 minutes.\n\n| Time (min) | 0 | 2 | 4 | 6 | 8 | 10 |\n| --- | --- | --- |
+myps1-u1-changes-of-state-q14 :: A student heats a pure substance with a constant heat supply and records its temperature every 2 minutes.\n\n| Time (min) | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 1
+myps1-u1-changes-of-state-q15 :: A student boils water in a beaker. The temperature of the water stays at $100\\ ^\\circ\\text{C}$ while bubbles form and the water level falls.\n\nExplain, usin
+myps1-u1-changes-of-state-q16 :: A student cools a gas, substance W, with a constant cooling rate and records its temperature every 2 minutes.\n\n| Time (min) | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 14
+
+===== myp-sciences-y1/unit-1/lesson-1-3.ts =====
+myps1-u1-elements-mixtures-solutions-q1 :: Which of these is a compound?
+myps1-u1-elements-mixtures-solutions-q2 :: A student stirs 30 g of salt into 100 g of water at $20\\ ^\\circ\\text{C}$. Only 36 g of salt can dissolve in 100 g of water at this temperature. She then adds
+myps1-u1-elements-mixtures-solutions-q3 :: A student says: 'Salt water is a compound because the salt and water are mixed together.'\n\nExplain why the student is wrong and describe how salt water behave
+myps1-u1-elements-mixtures-solutions-q4 :: A student investigates the solubility of a salt called potassium nitrate. The table shows the maximum mass that dissolves in 100 g of water.\n\n| Temperature ($
+myps1-u1-elements-mixtures-solutions-q5 :: Which of these substances is an **element**?
+myps1-u1-elements-mixtures-solutions-q6 :: A student stirs salt into water to make salt water. In this solution, which substance is the **solute**?
+myps1-u1-elements-mixtures-solutions-q7 :: Which of these is a **mixture**?
+myps1-u1-elements-mixtures-solutions-q8 :: A solution is saturated at $20\\ ^\\circ\\text{C}$. The student adds more of the dissolved solid and stirs.\n\nDescribe what happens and explain why.
+myps1-u1-elements-mixtures-solutions-q9 :: Which of these changes is a **physical** change rather than a chemical change?
+myps1-u1-elements-mixtures-solutions-q10 :: A student claims: 'The solubility of every solid increases as temperature increases.'\n\nIs this claim correct? Explain your answer.
+myps1-u1-elements-mixtures-solutions-q11 :: At $25\\ ^\\circ\\text{C}$, the solubility of a salt is 45 g per 100 g of water. A student adds 60 g of the salt to 100 g of water at this temperature and stirs
+myps1-u1-elements-mixtures-solutions-q12 :: The solubility of sugar at $20\\ ^\\circ\\text{C}$ is 200 g per 100 g of water.\n\nCalculate the maximum mass of sugar that can dissolve in 250 g of water at th
+myps1-u1-elements-mixtures-solutions-q13 :: The solubility of a salt is 40 g per 100 g of water at $30\\ ^\\circ\\text{C}$.\n\nCalculate (i) the mass that dissolves in 150 g of water, (ii) the mass that d
+myps1-u1-elements-mixtures-solutions-q14 :: The solubility of potassium nitrate is 32 g per 100 g of water at $20\\ ^\\circ\\text{C}$ and 64 g per 100 g of water at $40\\ ^\\circ\\text{C}$.\n\nCalculate (
+myps1-u1-elements-mixtures-solutions-q15 :: A student mixes iron filings with yellow sulfur powder. The result is a grey powder that looks the same throughout.
+myps1-u1-elements-mixtures-solutions-q16 :: A student has a mixture of iron filings, sand and salt. She wants to obtain the dry iron filings, dry sand and dry salt separately.
+myps1-u1-separation-methods-q1 :: Which method separates sand from a mixture of sand and water?
+myps1-u1-separation-methods-q2 :: In a paper chromatography experiment, the solvent moved 12.0 cm up the paper. A yellow dye in the ink moved 9.0 cm.\n\nCalculate the $R_f$ value of the yellow d
+myps1-u1-separation-methods-q3 :: A student has a mixture of sand, salt and water. She wants to obtain dry sand and dry salt from it.\n\nDescribe how she can separate the mixture, naming the met
+myps1-u1-separation-methods-q4 :: A forensic scientist uses paper chromatography to find which of three pens (X, Y and Z) was used to write a note. She places a spot of ink from the note and a s
+myps1-u1-separation-methods-q5 :: Which method separates a dissolved solid from a solution, leaving the solid behind?
+myps1-u1-separation-methods-q6 :: In a filtration experiment, what is the name given to the solid that is left on the filter paper?
+myps1-u1-separation-methods-q7 :: What does the $R_f$ value in paper chromatography measure?
+myps1-u1-separation-methods-q8 :: In a paper chromatography experiment, the pencil start line is drawn near the bottom of the paper and the solvent level must be kept **below** the line. Explain
+myps1-u1-separation-methods-q9 :: A student wants to obtain large, pure crystals of copper sulfate from a copper sulfate solution. Which method should she use?
+myps1-u1-separation-methods-q10 :: In a chromatography experiment, the solvent front moved 10.0 cm up the paper and a dye spot moved 4.0 cm.\n\nA student says the $R_f$ value of the dye is 2.5. E
+myps1-u1-separation-methods-q11 :: In a chromatography experiment, the solvent front moved 12.0 cm and a blue dye moved 6.0 cm.\n\nCalculate the $R_f$ value of the blue dye.
+myps1-u1-separation-methods-q12 :: In a chromatography experiment, the solvent front moved 8.0 cm and a red dye moved 2.0 cm.\n\nCalculate the $R_f$ value of the red dye.
+myps1-u1-separation-methods-q13 :: In a chromatography experiment, the solvent front moved 9.0 cm. Dye A moved 3.6 cm and dye B moved 6.3 cm.\n\nCalculate the $R_f$ value of each dye and the diff
+myps1-u1-separation-methods-q14 :: A forensic scientist uses chromatography to test ink. The solvent front moves 12.0 cm. Three spots are tested:\n\n| Spot | Distance moved (cm) |\n| --- | --- |\
+myps1-u1-separation-methods-q15 :: A student wants to use paper chromatography to check whether two inks contain the same dyes.
+myps1-u1-separation-methods-q16 :: A student tests whether two markers, P and Q, contain the same dye. She spots both inks on a pencil line and places the paper in ethanol. The solvent front move
+
+===== myp-sciences-y1/unit-2/lesson-2-1.ts =====
+myps1-u2-cells-and-life-processes-q1 :: Which life process is the removal of waste products made by the cells of an organism?
+myps1-u2-cells-and-life-processes-q2 :: State the function of each of the following cell structures.\n\n(i) Mitochondria\n\n(ii) Cell wall
+myps1-u2-cells-and-life-processes-q3 :: A root hair cell has a long, thin extension and contains many mitochondria.\n\nExplain how these features help the cell to absorb water and mineral ions from th
+myps1-u2-cells-and-life-processes-q4 :: stem: 'A student says: "A car is alive because it moves, takes in fuel and gives out waste gases."\n\nThe student then compares a sperm cell, which has a tail a
+myps1-u2-cells-and-life-processes-q5 :: A plant makes its own food by photosynthesis. Which life process is this an example of?
+myps1-u2-cells-and-life-processes-q6 :: Which cell structure is found in plant cells but **not** in animal cells?
+myps1-u2-cells-and-life-processes-q7 :: What is the function of mitochondria in a cell?
+myps1-u2-cells-and-life-processes-q8 :: A robot can move and can detect and respond to obstacles. It cannot grow, reproduce, respire or excrete. A student claims the robot is alive because it moves an
+myps1-u2-cells-and-life-processes-q9 :: A palisade cell in a leaf contains many chloroplasts. What is the most likely reason for this?
+myps1-u2-cells-and-life-processes-q10 :: A root hair cell has a long, thin extension. Explain how this feature helps the cell to absorb water and mineral ions from the soil.
+myps1-u2-cells-and-life-processes-q11 :: A student counts 200 cells in a microscope field of view: 160 are plant cells and 40 are animal cells.\n\nCalculate the percentage of the cells that are plant c
+myps1-u2-cells-and-life-processes-q12 :: A student counts the cells in two fields of view. Field 1 has 60 palisade cells and 40 other cells. Field 2 has 50 palisade cells and 50 other cells.\n\nCalcula
+myps1-u2-cells-and-life-processes-q13 :: In a sample of 250 cells, 150 are leaf cells.\n\nCalculate (i) the percentage of cells that are leaf cells, (ii) the number of cells that are not leaf cells, an
+myps1-u2-cells-and-life-processes-q14 :: A student counts cells in two microscope fields of view. Field 1 has 200 cells, of which 150 are palisade cells. Field 2 has 100 cells, of which 40 are palisade
+myps1-u2-cells-and-life-processes-q15 :: Explain why a specialised cell's structure is suited to its function, using the root hair cell and the sperm cell as examples.
+myps1-u2-cells-and-life-processes-q16 :: A student observes three cells under a microscope:\n\n- Cell X: has a cell wall, chloroplasts and a large permanent vacuole\n- Cell Y: has a tail and many mitoc
+myps1-u2-microscope-magnification-q1 :: A cell is 0.2 mm long. What is its length in micrometres ($\\mu\\text{m}$)?
+myps1-u2-microscope-magnification-q2 :: A drawing of a plant cell is 24 mm long. The magnification of the drawing is $\\times120$.\n\nCalculate the actual length of the cell in millimetres.
+myps1-u2-microscope-magnification-q3 :: A human cheek cell has an actual diameter of 60 $\\mu\\text{m}$. A student draws the cell with a diameter of 15 mm.\n\nCalculate the magnification of the drawin
+myps1-u2-microscope-magnification-q4 :: A student prepares a slide of onion skin, adds a drop of iodine solution and views it under a light microscope. The eyepiece lens is $\\times10$ and the objecti
+myps1-u2-microscope-magnification-q5 :: A microscope has an eyepiece lens of $\\times10$ and an objective lens of $\\times40$. What is the total magnification?
+myps1-u2-microscope-magnification-q6 :: Why should a student begin viewing a slide with the lowest-power objective lens?
+myps1-u2-microscope-magnification-q7 :: When focusing a microscope, which adjustment should be used **first** to bring the image roughly into focus?
+myps1-u2-microscope-magnification-q8 :: A student measures an image of a cell as 30 mm long. The actual length of the cell is 0.1 mm.\n\nCalculate the magnification of the image.
+myps1-u2-microscope-magnification-q9 :: A cell has an actual length of 0.05 mm. What is this length in micrometres ($\\mu\\text{m}$)?
+myps1-u2-microscope-magnification-q10 :: When using the magnification equation $\\text{magnification}=\\dfrac{\\text{image size}}{\\text{actual size}}$, why must the image size and actual size be in th
+myps1-u2-microscope-magnification-q11 :: A red blood cell has an actual diameter of 0.008 mm.\n\nConvert this diameter to micrometres ($\\mu\\text{m}$).
+myps1-u2-microscope-magnification-q12 :: A drawing of a cell is 12 mm long and its magnification is $\\times80$.\n\nCalculate the actual length of the cell in millimetres.
+myps1-u2-microscope-magnification-q13 :: An actual cell is 80 $\\mu\\text{m}$ long. A student draws it 24 mm long.\n\nCalculate the magnification of the drawing.
+myps1-u2-microscope-magnification-q14 :: A student photographs two cells under a microscope.\n\n- Cell A: image length 24 mm, magnification $\\times120$\n- Cell B: image length 45 mm, magnification $\\
+myps1-u2-microscope-magnification-q15 :: A student is asked to prepare and view a slide of onion skin under a light microscope.
+myps1-u2-microscope-magnification-q16 :: A student views a cell under a light microscope. The eyepiece magnification is $\\times15$ and the objective magnification is $\\times40$. The cell appears 36 m
+
+===== myp-sciences-y1/unit-2/lesson-2-2.ts =====
+myps1-u2-classification-keys-q1 :: To which kingdom does a mushroom belong?
+myps1-u2-classification-keys-q2 :: Name the vertebrate group described in each case.\n\n(i) It has moist skin and lays jelly-like eggs in water.\n\n(ii) It has fur and feeds its young on milk.
+myps1-u2-classification-keys-q3 :: A teacher gives a student four animals: a salmon, a frog, a sparrow and a cat.\n\nConstruct a dichotomous key that can be used to identify each of the four anim
+myps1-u2-classification-keys-q4 :: A key is used to identify five animals.\n\n1a  Has a backbone: go to 2\n1b  No backbone: go to 3\n2a  Has feathers: sparrow\n2b  Has scales and fins: goldfish\n
+myps1-u2-classification-keys-q5 :: Which vertebrate group has dry, scaly skin, lays eggs with hard shells, and is cold-blooded?
+myps1-u2-classification-keys-q6 :: What is the name given to an animal that has no backbone?
+myps1-u2-classification-keys-q7 :: In a dichotomous key, how many answers should each question have?
+myps1-u2-classification-keys-q8 :: A student is writing a dichotomous key to identify garden insects. Which question is the best choice for the key?
+myps1-u2-classification-keys-q9 :: Which of these would **not** be a suitable question in a dichotomous key?
+myps1-u2-classification-keys-q10 :: Why is a dichotomous key better than simply listing all the features of each animal when trying to identify an unknown animal?
+myps1-u2-classification-keys-q11 :: A dichotomous key for $n$ animals needs at least $n-1$ questions. To identify 4 animals a key uses 3 questions.\n\nHow many questions are needed to identify 8 a
+myps1-u2-classification-keys-q12 :: A dichotomous key for $n$ animals needs at least $n-1$ questions.\n\nHow many questions are needed to identify 16 animals?
+myps1-u2-classification-keys-q13 :: A dichotomous key for $n$ animals needs at least $n-1$ questions.\n\nCalculate (i) the minimum number of questions for 6 animals, (ii) the minimum number for 12
+myps1-u2-classification-keys-q14 :: A dichotomous key for $n$ animals needs at least $n-1$ questions. Student A builds a key for 8 animals. Student B builds a key for 20 animals.\n\nCalculate (i) 
+myps1-u2-classification-keys-q15 :: A student is learning to write a dichotomous key.
+myps1-u2-classification-keys-q16 :: A key is used to identify four insects.\n\n1a  Has wings: go to 2\n1b  No wings: ant\n2a  Has two pairs of wings: go to 3\n2b  Has one pair of wings: fly\n3a  H
+myps1-u2-variation-adaptation-q1 :: Which feature shows continuous variation in humans?
+myps1-u2-variation-adaptation-q2 :: A polar bear lives in the Arctic.\n\nGive **two** adaptations of a polar bear and explain how each helps it to survive.
+myps1-u2-variation-adaptation-q3 :: A student predicts that the length of leaves on a bush shows continuous variation.\n\nDescribe how the student could collect and present data to test this predi
+myps1-u2-variation-adaptation-q4 :: The fennec fox lives in the Sahara desert. It has very large ears and pale, sandy fur. The Arctic fox lives in the Arctic. It has small ears, very thick fur and
+myps1-u2-variation-adaptation-q5 :: Which of these features shows **discontinuous** variation in humans?
+myps1-u2-variation-adaptation-q6 :: Which of these features shows **continuous** variation in humans?
+myps1-u2-variation-adaptation-q7 :: Two identical bean plants are grown from the same seed: one in full sunlight and one in deep shade. The shaded plant grows taller and thinner.\n\nExplain what t
+myps1-u2-variation-adaptation-q8 :: Which of these is an **adaptation**?
+myps1-u2-variation-adaptation-q9 :: Animals that live in cold places, such as the Arctic fox, usually have small ears and a compact body. Why?
+myps1-u2-variation-adaptation-q10 :: The fennec fox lives in the hot Sahara desert and has very large ears. Explain how this feature helps it to survive.
+myps1-u2-variation-adaptation-q11 :: In a class of 80 students, 20 can roll their tongue.\n\nCalculate the percentage of students who can roll their tongue.
+myps1-u2-variation-adaptation-q12 :: A student measures the lengths of five leaves from the same bush: 4.2 cm, 4.5 cm, 4.3 cm, 4.4 cm and 4.6 cm.\n\nCalculate the mean leaf length.
+myps1-u2-variation-adaptation-q13 :: A survey of 200 people's blood groups found: 80 type O, 60 type A, 40 type B and 20 type AB.\n\nCalculate (i) the percentage with blood group O, (ii) the number
+myps1-u2-variation-adaptation-q14 :: A student grows two groups of identical bean plants. Group S is grown in full sun and has a mean height of 30 cm. Group T is grown in shade and has a mean heigh
+myps1-u2-variation-adaptation-q15 :: Explain how a polar bear's thick white fur helps it to survive in the Arctic, and give one other example of an adaptation.
+myps1-u2-variation-adaptation-q16 :: The arctic hare lives in snowy regions. It has thick white fur and short ears. The jackrabbit lives in hot deserts. It has large ears and sandy-brown fur.
+
+===== myp-sciences-y1/unit-2/lesson-2-3.ts =====
+myps1-u2-food-chains-webs-q1 :: What do the arrows in a food chain show?
+myps1-u2-food-chains-webs-q2 :: A food chain is:\n\nlettuce $\\rightarrow$ snail $\\rightarrow$ thrush $\\rightarrow$ hawk\n\nName (i) the producer and (ii) the secondary consumer.
+myps1-u2-food-chains-webs-q3 :: In a woodland food web, grass is eaten by rabbits and mice. Foxes eat rabbits and mice. Owls eat mice only.\n\nA disease kills most of the rabbits.\n\nPredict t
+myps1-u2-food-chains-webs-q4 :: In a pond, algae are eaten by water fleas and by tadpoles. Small fish eat both water fleas and tadpoles. A heron eats the small fish.
+myps1-u2-food-chains-webs-q5 :: In a food chain, what do the arrows show?
+myps1-u2-food-chains-webs-q6 :: A food chain is: grass $\\rightarrow$ caterpillar $\\rightarrow$ robin $\\rightarrow$ cat.\n\nWhich organism is the producer?
+myps1-u2-food-chains-webs-q7 :: In the food chain grass $\\rightarrow$ rabbit $\\rightarrow$ fox, what is the rabbit?
+myps1-u2-food-chains-webs-q8 :: What is the role of decomposers in an ecosystem?
+myps1-u2-food-chains-webs-q9 :: In a food web, foxes eat rabbits and mice. If all the foxes are removed, what is the most likely immediate effect on the rabbit population?
+myps1-u2-food-chains-webs-q10 :: Why is a food web a better model of an ecosystem than a single food chain?
+myps1-u2-food-chains-webs-q11 :: A food chain is: algae $\\rightarrow$ water flea $\\rightarrow$ small fish $\\rightarrow$ heron.\n\nHow many organisms are in this food chain?
+myps1-u2-food-chains-webs-q12 :: A food chain has 5 organisms.\n\nHow many arrows are there in the food chain?
+myps1-u2-food-chains-webs-q13 :: A food chain is: grass $\\rightarrow$ grasshopper $\\rightarrow$ frog $\\rightarrow$ snake $\\rightarrow$ hawk $\\rightarrow$ fox.\n\nCalculate (i) the number o
+myps1-u2-food-chains-webs-q14 :: A food web contains two food chains:\n\nChain 1: algae $\\rightarrow$ water flea $\\rightarrow$ fish $\\rightarrow$ heron\nChain 2: algae $\\rightarrow$ tadpole
+myps1-u2-food-chains-webs-q15 :: A student is comparing a single food chain with a food web for the same pond ecosystem.
+myps1-u2-food-chains-webs-q16 :: In a woodland, oak trees are eaten by caterpillars and by squirrels. Blue tits eat caterpillars. Foxes eat squirrels and blue tits. Owls eat blue tits.
+myps1-u2-human-impact-q1 :: What is a habitat?
+myps1-u2-human-impact-q2 :: Bees and flowering plants are interdependent.\n\nDescribe how each organism depends on the other.
+myps1-u2-human-impact-q3 :: Large areas of rainforest are cleared for farming.\n\nExplain how this deforestation can reduce the number of different species in the area.
+myps1-u2-human-impact-q4 :: A coastal town surveyed a 100 m stretch of its beach. In 2022 the survey found 480 pieces of plastic litter. In 2025, after the town introduced a charge for pla
+myps1-u2-human-impact-q5 :: What is a **habitat**?
+myps1-u2-human-impact-q6 :: What does **biodiversity** mean?
+myps1-u2-human-impact-q7 :: Bees and flowering plants are interdependent.\n\nDescribe how each organism depends on the other.
+myps1-u2-human-impact-q8 :: Give **two** ways in which plastic litter can harm sea animals.
+myps1-u2-human-impact-q9 :: Large areas of rainforest are cleared for farming. What is the most direct effect on biodiversity?
+myps1-u2-human-impact-q10 :: A town wants to reduce plastic pollution in the long term. Which solution tackles the problem at its source?
+myps1-u2-human-impact-q11 :: A beach survey found 200 pieces of plastic litter in 2023 and 150 pieces in 2024.\n\nCalculate the percentage decrease in litter.
+myps1-u2-human-impact-q12 :: A survey found 400 pieces of litter in 2021 and 250 pieces in 2024.\n\nCalculate (i) the decrease in litter and (ii) the percentage decrease.
+myps1-u2-human-impact-q13 :: A survey of plastic litter on a beach found 500 pieces in 2020 and 300 pieces in 2023.\n\nCalculate (i) the decrease in litter, (ii) the percentage decrease, an
+myps1-u2-human-impact-q14 :: A town recorded plastic litter on its beach each year: 600 pieces in 2020, 480 pieces in 2021, 420 pieces in 2022 and 360 pieces in 2023.\n\nCalculate (i) the t
+myps1-u2-human-impact-q15 :: A town is deciding between two ways to reduce plastic pollution: **A** a charge on single-use plastic bags, and **B** monthly beach clean-ups by volunteers.
+myps1-u2-human-impact-q16 :: A company plans to clear a large area of forest to plant oil palms. The forest is home to many species of birds, insects and mammals. Local people use the fores
+
+===== myp-sciences-y1/unit-3/lesson-3-1.ts =====
+myps1-u3-forces-and-resultants-q1 :: Which of these is a **non-contact** force?
+myps1-u3-forces-and-resultants-q2 :: A student pushes a box to the right with a force of $30\\ \\text{N}$. Friction acts on the box with a force of $12\\ \\text{N}$ to the left.\n\nCalculate the si
+myps1-u3-forces-and-resultants-q3 :: A car travels along a straight, level road at a constant speed. The driving force from the engine is $800\\ \\text{N}$ and the total resistance (friction and ai
+myps1-u3-forces-and-resultants-q4 :: Two teams play tug of war. Team A pulls the rope to the left with a force of $450\\ \\text{N}$. Team B pulls to the right with a force of $380\\ \\text{N}$. A n
+myps1-u3-forces-and-resultants-q5 :: Which of these is a **contact** force?
+myps1-u3-forces-and-resultants-q6 :: Two forces act on a box in the same direction: $5\\ \\text{N}$ to the left and $7\\ \\text{N}$ to the left. What is the resultant force?
+myps1-u3-forces-and-resultants-q7 :: Two forces act on a trolley: $20\\ \\text{N}$ to the right and $8\\ \\text{N}$ to the left. What is the resultant force?
+myps1-u3-forces-and-resultants-q8 :: A book rests on a table. Its weight acts downwards and the table pushes up with an equal force.\n\nExplain what the resultant force on the book is and what this
+myps1-u3-forces-and-resultants-q9 :: Which of these is a **non-contact** force?
+myps1-u3-forces-and-resultants-q10 :: A sledge is pulled with a resultant force of $50\\ \\text{N}$. A student says 'the sledge is moving, so it must be moving at a steady speed.'\n\nEvaluate the st
+myps1-u3-forces-and-resultants-q11 :: Two forces act on a parcel in the same direction: $25\\ \\text{N}$ and $15\\ \\text{N}$.\n\nCalculate the resultant force.
+myps1-u3-forces-and-resultants-q12 :: Two forces act on a trolley in opposite directions: $60\\ \\text{N}$ to the right and $25\\ \\text{N}$ to the left.\n\nCalculate the size of the resultant force
+myps1-u3-forces-and-resultants-q13 :: Three forces act along the same line on a box: $30\\ \\text{N}$ to the right, $15\\ \\text{N}$ to the left and $10\\ \\text{N}$ to the left.\n\nCalculate the re
+myps1-u3-forces-and-resultants-q14 :: Team A pulls a rope to the left with a force of $480\\ \\text{N}$. Team B pulls to the right with a force of $350\\ \\text{N}$. Team B then increases its pull s
+myps1-u3-forces-and-resultants-q15 :: Explain the difference between balanced and unbalanced forces, and give one example of each.
+myps1-u3-forces-and-resultants-q16 :: A crate is pulled along the ground by three ropes. Rope P pulls to the left with a force of $200\\ \\text{N}$. Rope Q pulls to the right with a force of $350\\ 
+myps1-u3-weight-and-friction-q1 :: In which unit is **weight** measured?
+myps1-u3-weight-and-friction-q2 :: A bag of apples has a mass of $4.5\\ \\text{kg}$. Use $g = 10\\ \\text{N/kg}$.\n\nCalculate the weight of the bag of apples.
+myps1-u3-weight-and-friction-q3 :: A rock has a mass of $12\\ \\text{kg}$ on Earth, where $g = 10\\ \\text{N/kg}$. The rock is taken to the Moon, where $g = 1.6\\ \\text{N/kg}$.\n\nCalculate the 
+myps1-u3-weight-and-friction-q4 :: A student investigates how the surface affects friction. A wooden block of mass $0.5\\ \\text{kg}$ is pulled at a steady speed across three surfaces using a new
+myps1-u3-weight-and-friction-q5 :: Which of these quantities is measured in newtons ($\\text{N}$)?
+myps1-u3-weight-and-friction-q6 :: A block has a mass of $6\\ \\text{kg}$. Using $g = 10\\ \\text{N/kg}$, what is its weight on Earth?
+myps1-u3-weight-and-friction-q7 :: An astronaut travels from Earth to the Moon. Her mass is $60\\ \\text{kg}$ on Earth, where $g = 10\\ \\text{N/kg}$, and $g = 1.6\\ \\text{N/kg}$ on the Moon.\n\
+myps1-u3-weight-and-friction-q8 :: Which of these reduces friction between two sliding surfaces?
+myps1-u3-weight-and-friction-q9 :: Air resistance on a moving object increases when…
+myps1-u3-weight-and-friction-q10 :: A parachute has a very large canopy. Explain why this slows a falling person safely.
+myps1-u3-weight-and-friction-q11 :: A bag has a mass of $9\\ \\text{kg}$. Using $g = 10\\ \\text{N/kg}$, calculate its weight.
+myps1-u3-weight-and-friction-q12 :: A child has a mass of $50\\ \\text{kg}$. On the Moon $g = 1.6\\ \\text{N/kg}$.\n\nCalculate the child's weight on the Moon.
+myps1-u3-weight-and-friction-q13 :: A rock has a mass of $25\\ \\text{kg}$. On Earth $g = 10\\ \\text{N/kg}$ and on the Moon $g = 1.6\\ \\text{N/kg}$.\n\nCalculate (i) the rock's weight on Earth, 
+myps1-u3-weight-and-friction-q14 :: A student pulls a wooden block of mass $1.5\\ \\text{kg}$ at a steady speed across two surfaces, using $g = 10\\ \\text{N/kg}$.\n\n- Carpet: 5.2 N, 5.4 N, 5.3 N
+myps1-u3-weight-and-friction-q15 :: A student wants to investigate how the mass of a block affects the friction force when it is pulled across a table.
+myps1-u3-weight-and-friction-q16 :: A student pulls a block of mass $2\\ \\text{kg}$ at a steady speed across three surfaces, three times each. Use $g = 10\\ \\text{N/kg}$.
+
+===== myp-sciences-y1/unit-3/lesson-3-2.ts =====
+myps1-u3-energy-transfers-efficiency-q1 :: A skier slides down a hill. Which energy transfer happens as the skier speeds up?
+myps1-u3-energy-transfers-efficiency-q2 :: A kettle takes in $2000\\ \\text{J}$ of electrical energy. It transfers $1700\\ \\text{J}$ usefully to the thermal store of the water.\n\nCalculate the efficien
+myps1-u3-energy-transfers-efficiency-q3 :: stem: 'A student says: "My new electric heater is 120% efficient because it gives out more heat than the electrical energy it takes in."\n\nExplain why the stud
+myps1-u3-energy-transfers-efficiency-q4 :: A filament lamp takes in $60\\ \\text{J}$ of electrical energy each second. Of this, $6\\ \\text{J}$ is transferred as light and the rest is transferred to the 
+myps1-u3-energy-transfers-efficiency-q5 :: Which energy store holds energy in a stretched spring?
+myps1-u3-energy-transfers-efficiency-q6 :: Which energy store holds energy in food and in batteries?
+myps1-u3-energy-transfers-efficiency-q7 :: A ball rolls down a hill and speeds up. Describe the energy transfer that happens, naming the stores involved.
+myps1-u3-energy-transfers-efficiency-q8 :: When a toaster heats bread, where does most of the 'wasted' energy go?
+myps1-u3-energy-transfers-efficiency-q9 :: Which statement about conservation of energy is correct?
+myps1-u3-energy-transfers-efficiency-q10 :: A device is $40\\%$ efficient and takes in $500\\ \\text{J}$ of energy.\n\nCalculate the useful energy output.
+myps1-u3-energy-transfers-efficiency-q11 :: A heater takes in $500\\ \\text{J}$ of electrical energy and transfers $300\\ \\text{J}$ usefully to the thermal store of the water.\n\nCalculate the efficiency
+myps1-u3-energy-transfers-efficiency-q12 :: A motor takes in $800\\ \\text{J}$ of electrical energy and transfers $200\\ \\text{J}$ usefully to kinetic energy.\n\nCalculate the efficiency of the motor as 
+myps1-u3-energy-transfers-efficiency-q13 :: A device takes in $500\\ \\text{J}$ of energy. Only $125\\ \\text{J}$ is transferred usefully; the rest is wasted.\n\nCalculate (i) the wasted energy, (ii) the 
+myps1-u3-energy-transfers-efficiency-q14 :: A filament lamp takes in $90\\ \\text{J}$ each second and gives out $9\\ \\text{J}$ of light. An LED lamp gives out the same $9\\ \\text{J}$ of light but takes 
+myps1-u3-energy-transfers-efficiency-q15 :: A student switches on a torch and it produces light.
+myps1-u3-energy-transfers-efficiency-q16 :: A hydroelectric power station stores water in a reservoir high above a valley. When electricity is needed, water flows down through pipes, turning a turbine con
+myps1-u3-energy-resources-q1 :: Which of these energy resources is **renewable**?
+myps1-u3-energy-resources-q2 :: Burning coal in a power station releases carbon dioxide.\n\nState **two** problems with using coal as an energy resource.
+myps1-u3-energy-resources-q3 :: A country wants to build a hydroelectric power station by building a dam across a river valley.\n\nEvaluate this plan. Give **two** advantages and **two** disad
+myps1-u3-energy-resources-q4 :: A coastal town currently gets all of its electricity from a coal power station. The council is considering replacing it with either wind turbines on the nearby 
+myps1-u3-energy-resources-q5 :: Which of these energy resources is **renewable**?
+myps1-u3-energy-resources-q6 :: Which of these energy resources is **non-renewable**?
+myps1-u3-energy-resources-q7 :: Explain why burning fossil fuels may lead to climate change.
+myps1-u3-energy-resources-q8 :: Give **two** advantages of generating electricity from wind.
+myps1-u3-energy-resources-q9 :: Which is a disadvantage of building a hydroelectric power station?
+myps1-u3-energy-resources-q10 :: Solar panels are installed on a school roof. Give **two** disadvantages of using solar power for electricity.
+myps1-u3-energy-resources-q11 :: A coal power station produces $800\\ \\text{kg}$ of carbon dioxide per day. A gas power station producing the same amount of electricity produces half as much c
+myps1-u3-energy-resources-q12 :: A wind turbine takes in $2000\\ \\text{J}$ of kinetic energy from the wind each second and transfers $800\\ \\text{J}$ to electrical energy.\n\nCalculate the ef
+myps1-u3-energy-resources-q13 :: Two wind turbines are compared. Turbine A takes in $3000\\ \\text{J}$ of kinetic energy and generates $600\\ \\text{J}$ of electrical energy. Turbine B takes in
+myps1-u3-energy-resources-q14 :: A town's electricity currently produces $2000\\ \\text{kg}$ of carbon dioxide per day from coal. The council plans to get $60\\%$ of its electricity from gas in
+myps1-u3-energy-resources-q15 :: A region wants to replace its coal power station with wind turbines.
+myps1-u3-energy-resources-q16 :: A small island village currently uses a diesel generator for all its electricity. Diesel is imported by ship and produces carbon dioxide. The village is conside
+
+===== myp-sciences-y1/unit-3/lesson-3-3.ts =====
+myps1-u3-solar-system-seasons-q1 :: What causes day and night on Earth?
+myps1-u3-solar-system-seasons-q2 :: One orbit of the Earth around the Sun takes 365.25 days.\n\nCalculate the total number of days in 4 orbits.
+myps1-u3-solar-system-seasons-q3 :: stem: 'A student says: "It is hot in summer because the Earth is closer to the Sun in summer."\n\nExplain why the student is wrong and describe the real cause o
+myps1-u3-solar-system-seasons-q4 :: Mercury is the planet closest to the Sun. It orbits the Sun once every 88 Earth days. Neptune is the furthest planet and orbits the Sun once every 60 000 Earth 
+myps1-u3-solar-system-seasons-q5 :: What is one **year** on Earth?
+myps1-u3-solar-system-seasons-q6 :: Which planet is closest to the Sun?
+myps1-u3-solar-system-seasons-q7 :: Jupiter, Saturn, Uranus and Neptune are grouped together as the **gas and ice giants**. What do they have in common compared with the rocky planets?
+myps1-u3-solar-system-seasons-q8 :: Explain why it is daytime at your location right now but night-time on the opposite side of the Earth.
+myps1-u3-solar-system-seasons-q9 :: What is the main cause of the seasons on Earth?
+myps1-u3-solar-system-seasons-q10 :: When it is summer in the northern hemisphere, what season is it in the southern hemisphere, and why?
+myps1-u3-solar-system-seasons-q11 :: The Earth rotates once every $24$ hours.\n\nCalculate the time taken for $6$ complete rotations.
+myps1-u3-solar-system-seasons-q12 :: A planet takes $200$ Earth days to orbit the Sun once.\n\nCalculate how many complete orbits the planet makes in $1000$ Earth days.
+myps1-u3-solar-system-seasons-q13 :: One orbit of the Earth takes $365.25$ days. Mercury orbits the Sun once every $88$ days.
+myps1-u3-solar-system-seasons-q14 :: The Earth rotates once every $24$ hours and orbits the Sun once every $365.25$ days. The Moon orbits the Earth once every $27$ days.
+myps1-u3-solar-system-seasons-q15 :: Explain why the Sun appears to move across the sky from east to west during the day.
+myps1-u3-solar-system-seasons-q16 :: A student makes a model of the solar system and wants to explain how it works to a younger class.
+myps1-u3-moon-eclipses-gravity-q1 :: During a **solar eclipse**, which object is between the other two?
+myps1-u3-moon-eclipses-gravity-q2 :: A student has a mass of $40\\ \\text{kg}$. On Jupiter the gravitational field strength is $25\\ \\text{N/kg}$.\n\nCalculate the student's weight on Jupiter.
+myps1-u3-moon-eclipses-gravity-q3 :: Describe and explain why we see a **full Moon** when the Moon is on the opposite side of the Earth from the Sun.
+myps1-u3-moon-eclipses-gravity-q4 :: The Moon orbits the Earth once every 27 days. The cycle of the Moon's phases (from one new Moon to the next) takes about 29.5 days. Light from the Sun takes abo
+myps1-u3-moon-eclipses-gravity-q5 :: Where does the light that we see from the Moon come from?
+myps1-u3-moon-eclipses-gravity-q6 :: During a **lunar eclipse**, which object is between the other two?
+myps1-u3-moon-eclipses-gravity-q7 :: Explain why eclipses do not happen every month, even though there is a new Moon and a full Moon every month.
+myps1-u3-moon-eclipses-gravity-q8 :: State **two** factors that affect the strength of the gravitational force between two objects.
+myps1-u3-moon-eclipses-gravity-q9 :: Why does the Moon stay in orbit around the Earth instead of flying off into space?
+myps1-u3-moon-eclipses-gravity-q10 :: An astronaut travels from Earth to the Moon. Which statement about the astronaut's mass and weight is correct?
+myps1-u3-moon-eclipses-gravity-q11 :: On the Moon the gravitational field strength is $g = 1.6\\ \\text{N/kg}$.\n\nCalculate the weight of a $60\\ \\text{kg}$ astronaut on the Moon.
+myps1-u3-moon-eclipses-gravity-q12 :: On Mars the gravitational field strength is $g = 3.7\\ \\text{N/kg}$.\n\nCalculate the weight of an $80\\ \\text{kg}$ astronaut on Mars.
+myps1-u3-moon-eclipses-gravity-q13 :: On the Moon $g = 1.6\\ \\text{N/kg}$ and on Mars $g = 3.7\\ \\text{N/kg}$. An astronaut has a mass of $90\\ \\text{kg}$.
+myps1-u3-moon-eclipses-gravity-q14 :: The Moon is about $384\\,000\\ \\text{km}$ from the Earth. The speed of light is $300\\,000\\ \\text{km/s}$. On the Moon $g = 1.6\\ \\text{N/kg}$ and on Mars $g
+myps1-u3-moon-eclipses-gravity-q15 :: Explain the difference between a **solar eclipse** and a **lunar eclipse**.
+myps1-u3-moon-eclipses-gravity-q16 :: The Moon orbits the Earth once every $27$ days, but the cycle of phases takes about $29.5$ days. An observer records the Moon's appearance every night for a mon
+
+===== myp-sciences-y2/unit-1/lesson-1-1.ts =====
+myps2-u1-atomic-structure-q1 :: Which particle has a negative charge and moves around the nucleus of an atom?
+myps2-u1-atomic-structure-q2 :: A sodium atom has atomic number 11 and mass number 23.\n\nCalculate the number of electrons and the number of neutrons in one sodium atom.
+myps2-u1-atomic-structure-q3 :: stem: 'An aluminium atom has atomic number 13 and mass number 27. A student says: "The atom has 13 protons, so it has an overall charge of +13."\n\nExplain why 
+myps2-u1-atomic-structure-q4 :: A sulfur atom has atomic number 16 and mass number 32. Sodium (Na) is the element with atomic number 11. In the periodic table, sodium is in Group 1 and Period 
+myps2-u1-atomic-structure-q5 :: What does the mass number of an atom tell you?
+myps2-u1-atomic-structure-q6 :: Which set of properties best describes a non-metal such as sulfur?
+myps2-u1-atomic-structure-q7 :: An atom has 6 protons and 6 neutrons. What is its mass number?
+myps2-u1-atomic-structure-q8 :: A potassium atom has atomic number 19 and mass number 39.\n\nFind the number of protons, neutrons and electrons in one potassium atom.
+myps2-u1-atomic-structure-q9 :: A nitrogen atom has atomic number 7 and mass number 14.\n\nCalculate the number of neutrons in one nitrogen atom.
+myps2-u1-atomic-structure-q10 :: A calcium atom has atomic number 20 and mass number 40. A chlorine atom has atomic number 17 and mass number 35.\n\nCalculate the number of neutrons in one atom
+myps2-u1-atomic-structure-q11 :: A neutral atom has 22 protons and 26 neutrons.\n\nFind the atomic number, the mass number and the number of electrons in this atom.
+myps2-u1-atomic-structure-q12 :: A student is learning to use the periodic table.\n\nExplain what a group and a period are, and describe **two** differences between metals and non-metals.
+myps2-u1-atomic-structure-q13 :: Scientists once pictured the atom as a solid sphere. Later experiments suggested a small dense nucleus with electrons around it, and our understanding has kept 
+myps2-u1-atomic-structure-q14 :: Which statement about the periodic table is correct?
+myps2-u1-atomic-structure-q15 :: A fluorine atom has atomic number 9 and mass number 19. How many neutrons does it contain?
+myps2-u1-atomic-structure-q16 :: Calcium has atomic number 20 and mass number 40. Magnesium is in Group 2 and Period 3 of the periodic table. A student draws a model of the calcium atom as a so
+myps2-u1-compounds-formulae-q1 :: Which of the following substances is a compound?
+myps2-u1-compounds-formulae-q2 :: Glucose has the formula $\\text{C}_6\\text{H}_{12}\\text{O}_6$.\n\nCalculate the total number of atoms in one molecule of glucose.
+myps2-u1-compounds-formulae-q3 :: Magnesium burns in oxygen with a bright white flame to form a white powder, magnesium oxide.\n\nWrite the word equation for the reaction and explain why magnesi
+myps2-u1-compounds-formulae-q4 :: Methane, $\\text{CH}_4$, is the main gas in natural gas used for cooking and heating. When methane burns in oxygen it forms carbon dioxide and water.
+myps2-u1-compounds-formulae-q5 :: Which of the following is a molecule of an element rather than a compound?
+myps2-u1-compounds-formulae-q6 :: What does the formula $2\\text{H}_2\\text{O}$ represent?
+myps2-u1-compounds-formulae-q7 :: How many hydrogen atoms are there in 3 molecules of water, $3\\text{H}_2\\text{O}$?
+myps2-u1-compounds-formulae-q8 :: Propane has the formula $\\text{C}_3\\text{H}_8$ (used in camping gas).\n\nFind the number of carbon atoms, the number of hydrogen atoms and the total number of
+myps2-u1-compounds-formulae-q9 :: Carbon dioxide has the formula $\\text{CO}_2$.\n\nFind the number of carbon atoms, the number of oxygen atoms and the total number of atoms in $4\\text{CO}_2$.
+myps2-u1-compounds-formulae-q10 :: A sample contains 5 molecules of water, $5\\text{H}_2\\text{O}$.\n\nCalculate the total number of atoms in the sample.
+myps2-u1-compounds-formulae-q11 :: Ethanol has the formula $\\text{C}_2\\text{H}_5\\text{OH}$.\n\nCalculate the number of hydrogen atoms in 6 molecules of ethanol.
+myps2-u1-compounds-formulae-q12 :: A student is sorting substances into elements, molecules of elements, compounds and mixtures.\n\nFor each of the following — iron (Fe), oxygen ($\\text{O}_2$), 
+myps2-u1-compounds-formulae-q13 :: stem: 'A strip of iron is left in damp air. After a week it is heavier and has a reddish-brown coating. A student says: "The iron must have gained mass from not
+myps2-u1-compounds-formulae-q14 :: In a word equation, what does the arrow ($\\rightarrow$) show?
+myps2-u1-compounds-formulae-q15 :: When methane, $\\text{CH}_4$, burns completely in oxygen, which word equation is correct?
+myps2-u1-compounds-formulae-q16 :: Ethanol, $\\text{C}_2\\text{H}_5\\text{OH}$, is used as a fuel in some countries. When it burns completely in oxygen it forms carbon dioxide and water.
+
+===== myp-sciences-y2/unit-1/lesson-1-2.ts =====
+myps2-u1-chemical-change-q1 :: Which of the following is a chemical change?
+myps2-u1-chemical-change-q2 :: 4.8 g of magnesium burns completely in oxygen from the air to form 8.0 g of magnesium oxide.\n\nCalculate the mass of oxygen that reacted with the magnesium.
+myps2-u1-chemical-change-q3 :: A student places an open beaker containing 50.0 g of vinegar and some sodium hydrogencarbonate on a balance. Fizzing occurs and the balance reading drops to 48.
+myps2-u1-chemical-change-q4 :: A student heats 10.0 g of calcium carbonate (the main substance in limestone) strongly in an open crucible. It gives off carbon dioxide gas and leaves a white s
+myps2-u1-chemical-change-q5 :: Which of the following is a **physical** change?
+myps2-u1-chemical-change-q6 :: Bubbles appear when water boils in a kettle. Does this show a chemical change has taken place?
+myps2-u1-chemical-change-q7 :: According to the law of conservation of mass, the total mass of the products of a reaction equals what?
+myps2-u1-chemical-change-q8 :: 3.5 g of zinc reacts completely with acid to form 6.5 g of zinc chloride and hydrogen gas.\n\nCalculate the mass of hydrogen gas produced.
+myps2-u1-chemical-change-q9 :: In a closed container, 12.0 g of reactants completely react to form 8.0 g of a solid and a gas.\n\nCalculate the mass of the gas produced.
+myps2-u1-chemical-change-q10 :: In a sealed flask, 20.0 g of substance A reacts with 10.0 g of substance B to form substance C.\n\nCalculate the total mass of substance C formed.
+myps2-u1-chemical-change-q11 :: 2.4 g of magnesium burns completely in oxygen to form 4.0 g of magnesium oxide.\n\nCalculate the mass of oxygen that reacted.
+myps2-u1-chemical-change-q12 :: A student weighs an open container of baking powder (sodium hydrogencarbonate) on a balance. When vinegar is poured in, the balance reading decreases even thoug
+myps2-u1-chemical-change-q13 :: A steel paperclip is weighed before and after being left in damp air for two weeks. Its mass increases by 0.3 g.\n\nExplain the increase in mass using conservat
+myps2-u1-chemical-change-q14 :: Which observation is the **strongest** evidence that a chemical change has taken place?
+myps2-u1-chemical-change-q15 :: A student dissolves salt in water, then boils the water away and recovers the salt. A classmate says a chemical change happened. Who is correct?
+myps2-u1-chemical-change-q16 :: A student heats 20.0 g of copper carbonate (a green solid) strongly in an open crucible. It decomposes into black copper oxide and carbon dioxide gas. The coppe
+myps2-u1-types-of-reaction-q1 :: A reaction mixture gets hotter as the reaction happens. What type of reaction is this?
+myps2-u1-types-of-reaction-q2 :: A student heats green copper carbonate in a test tube. The powder turns black and a gas is released that turns limewater cloudy.\n\nName the type of reaction an
+myps2-u1-types-of-reaction-q3 :: A steel nail rusts slowly in damp air, while a piece of steel wool burns quickly when heated in a flame. Both reactions are oxidation.\n\nExplain why the steel 
+myps2-u1-types-of-reaction-q4 :: A student investigates two reactions in a polystyrene cup. Reaction X is magnesium ribbon with dilute hydrochloric acid. Reaction Y is sodium hydrogencarbonate 
+myps2-u1-types-of-reaction-q5 :: When a hydrocarbon such as methane burns **completely** in oxygen, what are the products?
+myps2-u1-types-of-reaction-q6 :: Rusting of iron in damp air is an example of which type of reaction?
+myps2-u1-types-of-reaction-q7 :: The temperature of a reaction mixture falls from $30.0\\ ^\\circ\\text{C}$ to $24.5\\ ^\\circ\\text{C}$. What is the temperature change?
+myps2-u1-types-of-reaction-q8 :: In an experiment the temperature of a reaction mixture rises from $20.0\\ ^\\circ\\text{C}$ to $26.5\\ ^\\circ\\text{C}$.\n\nCalculate the temperature change.
+myps2-u1-types-of-reaction-q9 :: An instant cold pack is activated and the temperature of its contents falls from $25.0\\ ^\\circ\\text{C}$ to $17.5\\ ^\\circ\\text{C}$.\n\nCalculate the temper
+myps2-u1-types-of-reaction-q10 :: A reaction mixture warms up from $18.0\\ ^\\circ\\text{C}$ to $31.0\\ ^\\circ\\text{C}$ during a reaction.\n\nCalculate the temperature change.
+myps2-u1-types-of-reaction-q11 :: Two reactions are tested in identical cups.\n\n- Reaction P: temperature rises from $15.0\\ ^\\circ\\text{C}$ to $25.0\\ ^\\circ\\text{C}$\n- Reaction Q: temper
+myps2-u1-types-of-reaction-q12 :: Explain the difference between exothermic and endothermic reactions, giving one example of each and describing what happens to the temperature of the surroundin
+myps2-u1-types-of-reaction-q13 :: A reusable hand warmer contains iron filings that rust slowly when exposed to air. An instant cold pack contains two chemicals that react when mixed.\n\nExplain
+myps2-u1-types-of-reaction-q14 :: Which description best matches thermal decomposition?
+myps2-u1-types-of-reaction-q15 :: Which of these reactions is **endothermic**?
+myps2-u1-types-of-reaction-q16 :: A student compares two reactions using identical polystyrene cups and a thermometer.\n\n| Reaction | Initial temperature ($^\\circ\\text{C}$) | Final temperatur
+
+===== myp-sciences-y2/unit-1/lesson-1-3.ts =====
+myps2-u1-ph-indicators-q1 :: A solution has a pH of 3. What colour does blue litmus paper turn in this solution?
+myps2-u1-ph-indicators-q2 :: The table shows the pH of four household liquids.\n\n| Liquid | pH |\n| --- | --- |\n| Lemon juice | 2 |\n| Milk | 7 |\n| Soap solution | 10 |\n| Bleach | 13 |\
+myps2-u1-ph-indicators-q3 :: stem: 'Solution P has a pH of 1 and solution Q has a pH of 4. A student says: "Solution P is just a bit more acidic than Q, because 1 is only a little less than
+myps2-u1-ph-indicators-q4 :: A student tests four solutions with litmus paper and universal indicator.\n\n| Solution | Red litmus | Blue litmus | Universal indicator colour |\n| --- | --- |
+myps2-u1-ph-indicators-q5 :: What is the pH of pure water?
+myps2-u1-ph-indicators-q6 :: Which of these solutions is the MOST acidic?
+myps2-u1-ph-indicators-q7 :: What colour does blue litmus paper turn in an alkaline solution?
+myps2-u1-ph-indicators-q8 :: Solution A has a pH of 3 and solution B has a pH of 5. Each step of 1 on the pH scale is a tenfold change in acidity.\n\nCalculate how many times more acidic so
+myps2-u1-ph-indicators-q9 :: Universal indicator turns green in a sample of rainwater.\n\nState the pH of the rainwater and classify it as acidic, neutral or alkaline.
+myps2-u1-ph-indicators-q10 :: A cleaning solution turns universal indicator purple.\n\nSuggest the pH range of the solution and state whether it is acidic, neutral or alkaline.
+myps2-u1-ph-indicators-q11 :: Two acids are tested at the same concentration. Acid V has pH 1 and acid W has pH 3.\n\nExplain, using the pH scale, why V is a strong acid and W is a weak acid
+myps2-u1-ph-indicators-q12 :: stem: 'A student claims: "A concentrated weak acid is stronger than a dilute strong acid."\n\nExplain why this claim is confused, and describe how you would com
+myps2-u1-ph-indicators-q13 :: Litmus paper is cheaper and quicker to use than universal indicator. Explain why a farmer testing soil pH should still choose universal indicator or a pH meter 
+myps2-u1-ph-indicators-q14 :: A solution turns red litmus paper blue. What can you conclude about the solution?
+myps2-u1-ph-indicators-q15 :: Which of these is a WEAK acid?
+myps2-u1-ph-indicators-q16 :: A student tests four solutions, J, K, L and M, with red litmus, blue litmus and universal indicator.\n\n| Solution | Red litmus | Blue litmus | Universal indica
+myps2-u1-neutralisation-q1 :: What are the products when an acid reacts with an alkali?
+myps2-u1-neutralisation-q2 :: Hydrochloric acid reacts with sodium hydroxide solution.\n\nWrite the word equation for the reaction.
+myps2-u1-neutralisation-q3 :: A person has indigestion after a large meal. Stomach acid is hydrochloric acid. They take a tablet containing magnesium hydroxide.\n\nExplain how the tablet rel
+myps2-u1-neutralisation-q4 :: A student plans an investigation to find out which of three antacid brands (A, B and C) neutralises the most stomach acid. She crushes 1.0 g of each antacid and
+myps2-u1-neutralisation-q5 :: When a metal reacts with an acid, what are the products?
+myps2-u1-neutralisation-q6 :: Sulfuric acid reacts with sodium hydroxide solution. Which salt is formed?
+myps2-u1-neutralisation-q7 :: Which acid would produce a nitrate salt in a neutralisation reaction?
+myps2-u1-neutralisation-q8 :: Three antacid brands are tested against the same acid. Brand P neutralises 30 cm$^3$, brand Q neutralises 60 cm$^3$ and brand R neutralises 15 cm$^3$ of acid pe
+myps2-u1-neutralisation-q9 :: A 1.0 g tablet of antacid A neutralises 50 cm$^3$ of acid. A 2.0 g tablet of the same antacid is used.\n\nCalculate the volume of acid the 2.0 g tablet will neu
+myps2-u1-neutralisation-q10 :: A student repeats an antacid test three times and records the volumes of acid neutralised: 48 cm$^3$, 52 cm$^3$ and 50 cm$^3$.\n\nCalculate the mean volume of a
+myps2-u1-neutralisation-q11 :: In a neutralisation test, an antacid sample neutralises 180 cm$^3$ of acid out of a total of 200 cm$^3$ available.\n\nCalculate the percentage of the available 
+myps2-u1-neutralisation-q12 :: Write the word equation for the reaction of nitric acid with potassium hydroxide solution.
+myps2-u1-neutralisation-q13 :: A child is stung by a bee and later by a wasp. A first-aid guide says a bee sting can be treated with a mild alkali such as bicarbonate of soda, while a wasp st
+myps2-u1-neutralisation-q14 :: In an investigation comparing antacids, which variable is the INDEPENDENT variable?
+myps2-u1-neutralisation-q15 :: A farmer adds calcium hydroxide (lime) to acidic soil. Why does this help crops grow?
+myps2-u1-neutralisation-q16 :: A farmer finds his soil has pH 5.2 and the crop he wants to grow prefers pH 6.5-7.0. He adds calcium hydroxide (lime) to the soil.
+
+===== myp-sciences-y2/unit-2/lesson-2-1.ts =====
+myps2-u2-nutrition-food-tests-q1 :: Which nutrient is needed mainly for growth and repair of body tissues?
+myps2-u2-nutrition-food-tests-q2 :: A 100 g serving of a cereal bar contains 50 g of carbohydrate, 15 g of protein and 10 g of fat.\n\nUse 17 kJ per gram for carbohydrate and protein and 37 kJ per
+myps2-u2-nutrition-food-tests-q3 :: A student tests a sample of food. The results are shown below.\n\n- Iodine solution: stays orange-brown.\n- Benedict's solution (heated in a water bath): turns 
+myps2-u2-nutrition-food-tests-q4 :: In the past, sailors on long sea voyages had no fresh fruit or vegetables for months. Many developed bleeding gums and slow healing of wounds. Doctors later fou
+myps2-u2-nutrition-food-tests-q5 :: Which nutrient is the MAIN source of energy for the body?
+myps2-u2-nutrition-food-tests-q6 :: Scurvy is caused by a long-term lack of which nutrient?
+myps2-u2-nutrition-food-tests-q7 :: A food sample is tested with iodine solution. The colour changes from orange-brown to blue-black. What does this show?
+myps2-u2-nutrition-food-tests-q8 :: A 100 g portion of cereal contains 60 g of carbohydrate, 10 g of protein and 5 g of fat.\n\nUse 17 kJ/g for carbohydrate and protein and 37 kJ/g for fat to calc
+myps2-u2-nutrition-food-tests-q9 :: A snack contains 5 g of fat and 30 g of carbohydrate (and negligible protein).\n\nCalculate the energy released by the fat and by the carbohydrate, using 17 kJ/
+myps2-u2-nutrition-food-tests-q10 :: stem: 'A student claims: "10 g of fat gives more energy than 20 g of carbohydrate." Use 17 kJ/g for carbohydrate and 37 kJ/g for fat.\n\nCalculate the energy in
+myps2-u2-nutrition-food-tests-q11 :: A 40 g cereal bar contains 15 g of carbohydrate, 8 g of protein and 5 g of fat (the rest is fibre and water).\n\nCalculate the energy released by the edible nut
+myps2-u2-nutrition-food-tests-q12 :: Describe what a balanced diet is, name **two** food groups and their main nutrients, and give two examples of deficiency diseases and the nutrient missing in ea
+myps2-u2-nutrition-food-tests-q13 :: A professional athlete and an office worker eat the same daily diet of 9000 kJ.\n\nExplain why this diet may be suitable for one person but not the other, refer
+myps2-u2-nutrition-food-tests-q14 :: In the Benedict's test for reducing sugar, what two things are needed for a positive result?
+myps2-u2-nutrition-food-tests-q15 :: What is the positive result for the ethanol test for fat?
+myps2-u2-nutrition-food-tests-q16 :: A student tests four unknown foods, P, Q, R and S, with iodine, Benedict's (heated), biuret and the ethanol test.\n\n| Food | Iodine | Benedict's | Biuret | Eth
+myps2-u2-digestion-enzymes-q1 :: Where in the digestive system is most digested food absorbed into the blood?
+myps2-u2-digestion-enzymes-q2 :: Amylase digests all the starch in a mixture in 240 s at 20 degrees Celsius. At 40 degrees Celsius it takes 80 s.\n\nCalculate how many times faster the reaction
+myps2-u2-digestion-enzymes-q3 :: The activity of a human enzyme increases as the temperature rises from 10 degrees Celsius to 37 degrees Celsius, but at 70 degrees Celsius the enzyme no longer 
+myps2-u2-digestion-enzymes-q4 :: A student investigates the effect of temperature on the enzyme amylase. In each trial, $5\\text{ cm}^3$ of starch solution and $1\\text{ cm}^3$ of amylase solut
+myps2-u2-digestion-enzymes-q5 :: Which enzyme breaks down proteins in the digestive system?
+myps2-u2-digestion-enzymes-q6 :: Human digestive enzymes work best at approximately which temperature?
+myps2-u2-digestion-enzymes-q7 :: What happens to an enzyme when it is heated to a very high temperature?
+myps2-u2-digestion-enzymes-q8 :: Amylase digests all the starch in a mixture in 160 s at $20\\ ^\\circ\\text{C}$ and in 40 s at $37\\ ^\\circ\\text{C}$.\n\nCalculate how many times faster the r
+myps2-u2-digestion-enzymes-q9 :: An enzyme reaction takes 60 s to finish at $37\\ ^\\circ\\text{C}$ and 240 s at $10\\ ^\\circ\\text{C}$.\n\nCalculate how many times slower the reaction is at $
+myps2-u2-digestion-enzymes-q10 :: The same enzyme reaction takes 90 s at $30\\ ^\\circ\\text{C}$ and 45 s at $37\\ ^\\circ\\text{C}$.\n\nCalculate how many times faster the reaction is at $37\\ 
+myps2-u2-digestion-enzymes-q11 :: A student measures the time for amylase to digest starch at three temperatures: 120 s at $25\\ ^\\circ\\text{C}$, 60 s at $37\\ ^\\circ\\text{C}$ and 240 s at $
+myps2-u2-digestion-enzymes-q12 :: Explain how an enzyme's active site allows it to digest food, using the idea of a 'lock and key'. Include the terms substrate and product.
+myps2-u2-digestion-enzymes-q13 :: stem: 'A student says: "If I heat an enzyme to 60 °C and then cool it back to 37 °C, it will work just as well as before."\n\nExplain why the student is wrong, 
+myps2-u2-digestion-enzymes-q14 :: Which organ produces bile, which helps to digest fats?
+myps2-u2-digestion-enzymes-q15 :: Why is the wall of the small intestine folded into villi?
+myps2-u2-digestion-enzymes-q16 :: A student investigates how temperature affects amylase. She adds the same volume of starch and amylase solution at different temperatures and records the time f
+
+===== myp-sciences-y2/unit-2/lesson-2-2.ts =====
+myps2-u2-gas-exchange-smoking-q1 :: In which part of the lungs does gas exchange take place?
+myps2-u2-gas-exchange-smoking-q2 :: At rest, a student breathes in $500\\text{ cm}^3$ of air with each breath and takes 14 breaths in one minute.\n\nCalculate the volume of air the student breathe
+myps2-u2-gas-exchange-smoking-q3 :: The alveoli in the lungs are adapted for efficient gas exchange.\n\nExplain **two** ways in which the structure of the alveoli makes gas exchange efficient.
+myps2-u2-gas-exchange-smoking-q4 :: A health department records the percentage of adults who smoke in a country.\n\n- Year 2000: 30%\n- Year 2010: 24%\n- Year 2020: 15%\n\nDuring this period the g
+myps2-u2-gas-exchange-smoking-q5 :: The trachea (windpipe) divides into two tubes. What are they called?
+myps2-u2-gas-exchange-smoking-q6 :: Which gas diffuses from the air in the alveoli into the blood during gas exchange?
+myps2-u2-gas-exchange-smoking-q7 :: Why is the wall of an alveolus only one cell thick?
+myps2-u2-gas-exchange-smoking-q8 :: A person breathes in 400 cm$^3$ of air with each breath and takes 14 breaths per minute.\n\nCalculate the volume of air breathed in each minute.
+myps2-u2-gas-exchange-smoking-q9 :: A cyclist breathes in 500 cm$^3$ of air per breath at 12 breaths per minute while resting.\n\nCalculate the volume of air breathed in each minute.
+myps2-u2-gas-exchange-smoking-q10 :: During exercise a person breathes in 350 cm$^3$ per breath at 20 breaths per minute.\n\nCalculate the volume of air breathed in each minute.
+myps2-u2-gas-exchange-smoking-q11 :: A person normally breathes in 400 cm$^3$ per breath at 15 breaths per minute. During exercise the breathing rate doubles to 30 breaths per minute but the volume
+myps2-u2-gas-exchange-smoking-q12 :: Describe **two** adaptations of the alveoli that make them efficient for gas exchange.
+myps2-u2-gas-exchange-smoking-q13 :: Carbon monoxide in cigarette smoke is described as dangerous even though it is not directly poisonous like a toxin. Explain how it reduces the oxygen supply to 
+myps2-u2-gas-exchange-smoking-q14 :: Which substance in cigarette smoke is responsible for causing cancer?
+myps2-u2-gas-exchange-smoking-q15 :: A country bans smoking in all public places. Which statement BEST evaluates this public health measure?
+myps2-u2-gas-exchange-smoking-q16 :: A student measures breathing using a spirometer. At rest the student inhales 400 cm$^3$ per breath at 15 breaths per minute. After 2 minutes of exercise the val
+myps2-u2-heart-circulation-exercise-q1 :: Which type of blood vessel carries blood away from the heart at high pressure?
+myps2-u2-heart-circulation-exercise-q2 :: A student's resting heart rate is 70 beats per minute (bpm). After exercise it is 126 bpm.\n\nCalculate the percentage increase in heart rate.
+myps2-u2-heart-circulation-exercise-q3 :: Heart rate increases during exercise.\n\nExplain why the heart rate of a person increases during exercise.
+myps2-u2-heart-circulation-exercise-q4 :: A student runs on the spot for 3 minutes and then rests. Her heart rate is measured with a heart rate monitor.\n\n- At rest, before exercise: 80 bpm\n- After 1 
+myps2-u2-heart-circulation-exercise-q5 :: Which blood component carries oxygen around the body?
+myps2-u2-heart-circulation-exercise-q6 :: Which type of blood vessel has thin walls and valves, and carries blood back towards the heart?
+myps2-u2-heart-circulation-exercise-q7 :: In the double circulation of the heart, where does blood go when it leaves the RIGHT side of the heart?
+myps2-u2-heart-circulation-exercise-q8 :: A student's heart rate is 60 bpm at rest and 150 bpm straight after running.\n\nCalculate the increase in heart rate and the percentage increase.
+myps2-u2-heart-circulation-exercise-q9 :: A person's heart rate rises from 80 bpm at rest to 100 bpm during gentle exercise.\n\nCalculate the percentage increase in heart rate.
+myps2-u2-heart-circulation-exercise-q10 :: After exercise a person's heart rate falls from 140 bpm to 70 bpm once they are resting again.\n\nCalculate the percentage decrease in heart rate.
+myps2-u2-heart-circulation-exercise-q11 :: Two students measure their heart rates. Student A: 60 bpm at rest, 180 bpm after exercise. Student B: 80 bpm at rest, 160 bpm after exercise.\n\nCalculate the p
+myps2-u2-heart-circulation-exercise-q12 :: Write the word equation for aerobic respiration and explain why the breathing rate increases during exercise.
+myps2-u2-heart-circulation-exercise-q13 :: During exercise the heart rate increases. Explain the full chain of events: why muscles need more oxygen, how the heart and lungs respond, and what happens to t
+myps2-u2-heart-circulation-exercise-q14 :: What is the role of platelets in the blood?
+myps2-u2-heart-circulation-exercise-q15 :: What does plasma mainly carry?
+myps2-u2-heart-circulation-exercise-q16 :: A student records heart rate every minute after 3 minutes of running: 150 bpm at 0 min, 120 bpm at 1 min, 100 bpm at 2 min, 85 bpm at 3 min and 75 bpm at 4 min.
+
+===== myp-sciences-y2/unit-2/lesson-2-3.ts =====
+myps2-u2-reproduction-puberty-q1 :: Where does fertilisation normally take place in the human female reproductive system?
+myps2-u2-reproduction-puberty-q2 :: A foetus has a mass of 400 g at 22 weeks and 3000 g at 38 weeks.\n\nCalculate the mean increase in mass per week, in grams.
+myps2-u2-reproduction-puberty-q3 :: A foetus develops in the uterus of its mother and is joined to her by the placenta.\n\nExplain how the foetus obtains oxygen and gets rid of carbon dioxide.
+myps2-u2-reproduction-puberty-q4 :: Sam and Priya are discussing the changes of puberty and the stages of human reproduction in a health class.
+myps2-u2-reproduction-puberty-q5 :: What do the testes produce?
+myps2-u2-reproduction-puberty-q6 :: In a typical 28-day menstrual cycle, on about which day is an egg released from an ovary (ovulation)?
+myps2-u2-reproduction-puberty-q7 :: What is fertilisation?
+myps2-u2-reproduction-puberty-q8 :: A foetus has a mass of 200 g at 20 weeks and 1400 g at 32 weeks of pregnancy.\n\nCalculate the mean increase in the foetus's mass per week.
+myps2-u2-reproduction-puberty-q9 :: A foetus has a mass of 400 g at 24 weeks and 1000 g at 32 weeks.\n\nCalculate the mean increase in mass per week.
+myps2-u2-reproduction-puberty-q10 :: A woman's menstrual cycle lasts 30 days. Ovulation usually occurs halfway through the cycle.\n\nOn about which day of her cycle is an egg released?
+myps2-u2-reproduction-puberty-q11 :: A foetus has a mass of 250 g at 18 weeks and 1750 g at 30 weeks of pregnancy.\n\nCalculate the mean increase in mass per week and state whether the foetus is gr
+myps2-u2-reproduction-puberty-q12 :: Describe the menstrual cycle, including what happens to the uterus lining, when ovulation occurs, and what happens if the egg is not fertilised.
+myps2-u2-reproduction-puberty-q13 :: Explain the role of the placenta and umbilical cord in the development of a foetus, including why the mother's and foetus's blood do not mix.
+myps2-u2-reproduction-puberty-q14 :: Which hormone is mainly responsible for the changes of puberty in girls?
+myps2-u2-reproduction-puberty-q15 :: Where does the embryo implant and develop during pregnancy?
+myps2-u2-reproduction-puberty-q16 :: A doctor is explaining reproduction to a class. The class timeline for one pregnancy is: sperm released -> fertilisation -> zygote -> embryo -> implantation -> 
+myps2-u2-disease-immunity-health-q1 :: Antibiotics are used to treat which type of infection?
+myps2-u2-disease-immunity-health-q2 :: In a village of 8000 people, 6800 have been vaccinated against a disease.\n\nCalculate the percentage of the population that has been vaccinated.
+myps2-u2-disease-immunity-health-q3 :: A child is given a vaccine against a disease. Months later she is exposed to the pathogen but does not become ill.\n\nExplain how the vaccine protected the chil
+myps2-u2-disease-immunity-health-q4 :: Measles is a disease caused by a virus. The table shows data for two regions in the same year.\n\n- Region A: 95% of children vaccinated; 10 cases per 100 000 p
+myps2-u2-disease-immunity-health-q5 :: What is a pathogen?
+myps2-u2-disease-immunity-health-q6 :: What is the role of memory cells after an infection?
+myps2-u2-disease-immunity-health-q7 :: What does a vaccine contain?
+myps2-u2-disease-immunity-health-q8 :: In a town of 4000 people, 3600 have been vaccinated against influenza.\n\nCalculate the percentage of people vaccinated.
+myps2-u2-disease-immunity-health-q9 :: In a village of 6000 people, 1800 have received a measles vaccination.\n\nCalculate the percentage of the population vaccinated.
+myps2-u2-disease-immunity-health-q10 :: A city has 8000 residents and 6800 of them have been vaccinated against COVID-19.\n\nCalculate the vaccination coverage as a percentage.
+myps2-u2-disease-immunity-health-q11 :: Health officials want at least 95% vaccination coverage to achieve herd immunity in a town of 20 000 people. Currently 18 800 people are vaccinated.\n\nCalculat
+myps2-u2-disease-immunity-health-q12 :: Explain how vaccination protects an individual from disease, including the roles of antibodies, memory cells and the immune response on later exposure.
+myps2-u2-disease-immunity-health-q13 :: Antibiotics are often prescribed for viral infections such as influenza, even though they only work on bacteria. Explain why this is a problem, and describe how
+myps2-u2-disease-immunity-health-q14 :: Which of these is a way infectious pathogens can spread between people?
+myps2-u2-disease-immunity-health-q15 :: What is herd immunity?
+myps2-u2-disease-immunity-health-q16 :: A health charity runs a vaccination campaign in two regions.\n\n| Region | Population | Vaccinated | Cases of measles this year |\n| --- | --- | --- | --- |\n| 
+
+===== myp-sciences-y2/unit-3/lesson-3-1.ts =====
+myps2-u3-sound-waves-q1 :: Which statement about sound is correct?
+myps2-u3-sound-waves-q2 :: A student stands in front of a large wall and claps once. She hears the echo $0.40\\ \\text{s}$ later. The speed of sound in air is $340\\ \\text{m/s}$.\n\nCalc
+myps2-u3-sound-waves-q3 :: Two sound waves, A and B, are displayed on an oscilloscope using the same time scale. Wave B has taller peaks than wave A and has twice as many complete waves a
+myps2-u3-sound-waves-q4 :: A research ship uses sonar to measure the depth of the sea. A pulse of sound is sent straight down and the echo from the sea floor is detected $0.80\\ \\text{s}
+myps2-u3-sound-waves-q5 :: Which property of a sound wave determines the PITCH of the sound?
+myps2-u3-sound-waves-q6 :: Which property of a sound wave determines how LOUD the sound is?
+myps2-u3-sound-waves-q7 :: Through which medium does sound travel FASTEST?
+myps2-u3-sound-waves-q8 :: The speed of sound in air is about $340\\ \\text{m/s}$. A sound wave travels for 3.0 seconds.\n\nCalculate the distance travelled.
+myps2-u3-sound-waves-q9 :: A thunder clap is heard 2.5 seconds after the lightning flash. Using a speed of sound of $340\\ \\text{m/s}$, calculate how far away the lightning struck.
+myps2-u3-sound-waves-q10 :: A sound travels 680 m in 2.0 s through air.\n\nCalculate the speed of the sound.
+myps2-u3-sound-waves-q11 :: A student stands facing a wall and claps. The echo returns after 2.0 s. The speed of sound in air is $340\\ \\text{m/s}$.\n\nCalculate the distance from the stu
+myps2-u3-sound-waves-q12 :: Two sounds are shown on an oscilloscope. Sound X has small-amplitude waves with many complete waves across the screen. Sound Y has large-amplitude waves with fe
+myps2-u3-sound-waves-q13 :: A fishing boat uses sonar. A sound pulse is sent down to the seabed and the echo returns after 0.60 s. The speed of sound in sea water is $1500\\ \\text{m/s}$.\
+myps2-u3-sound-waves-q14 :: In a bell jar experiment, an electric bell is rung inside a jar and the air is gradually pumped out. What happens to the sound?
+myps2-u3-sound-waves-q15 :: Humans can hear frequencies from about 20 Hz to 20 000 Hz. Which sound would a human NOT be able to hear?
+myps2-u3-sound-waves-q16 :: A student measures echoes from a wall at different distances. The speed of sound is taken as $340\\ \\text{m/s}$.\n\n| Distance to wall (m) | Time for echo (s) 
+myps2-u3-light-behaviour-q1 :: A ray of light hits a plane mirror with an angle of incidence of $40^\\circ$.\n\nWhat is the angle of reflection?
+myps2-u3-light-behaviour-q2 :: A ray of light hits a plane mirror. The ray makes an angle of $25^\\circ$ with the surface of the mirror.\n\nCalculate the angle of reflection, measured from th
+myps2-u3-light-behaviour-q3 :: A ray of light in air hits a rectangular glass block at an angle of incidence of $45^\\circ$ and passes into the glass.\n\nDescribe what happens to the directio
+myps2-u3-light-behaviour-q4 :: A student shines a narrow beam of white light through a glass prism onto a white screen and sees a band of colours. She then places filters in the beam and look
+myps2-u3-light-behaviour-q5 :: When measuring angles of incidence and reflection, they are measured from what?
+myps2-u3-light-behaviour-q6 :: A ray of light passes from air into glass at an angle. What happens to its direction?
+myps2-u3-light-behaviour-q7 :: White light passes through a red filter and then a green filter. What reaches the screen?
+myps2-u3-light-behaviour-q8 :: A ray of light hits a plane mirror with an angle of incidence of $30^\\circ$.\n\nCalculate the angle of reflection.
+myps2-u3-light-behaviour-q9 :: A ray of light strikes a mirror so that the angle between the ray and the mirror surface is $25^\\circ$.\n\nCalculate the angle of incidence.
+myps2-u3-light-behaviour-q10 :: A ray hits a mirror with an angle of incidence of $40^\\circ$.\n\nCalculate the angle between the incident ray and the reflected ray.
+myps2-u3-light-behaviour-q11 :: A ray of light hits a mirror with an angle of incidence of $55^\\circ$.\n\nCalculate the angle between the reflected ray and the mirror surface.
+myps2-u3-light-behaviour-q12 :: A red book looks red in white light but looks black when illuminated only by green light. Explain why.
+myps2-u3-light-behaviour-q13 :: A prism splits white light into a spectrum. Explain what happens to the light inside the prism, naming the process and describing which colours bend most and le
+myps2-u3-light-behaviour-q14 :: Why can you see the page of a book clearly but not your reflection clearly in a rough wall?
+myps2-u3-light-behaviour-q15 :: In the visible spectrum produced by a prism, which colour is refracted (bent) the MOST?
+myps2-u3-light-behaviour-q16 :: A student investigates reflection using a ray box, a plane mirror and a protractor. She measures the angle between the incident ray and the mirror surface (not 
+
+===== myp-sciences-y2/unit-3/lesson-3-2.ts =====
+myps2-u3-circuits-q1 :: How should an **ammeter** be connected to measure the current through a lamp?
+myps2-u3-circuits-q2 :: Two lamps are connected in series to a $12.0\\ \\text{V}$ battery. A voltmeter connected across lamp 1 reads $4.5\\ \\text{V}$.\n\nCalculate the potential diffe
+myps2-u3-circuits-q3 :: Two lamps, X and Y, are connected in parallel to a $6.0\\ \\text{V}$ battery. An ammeter next to the battery reads $0.90\\ \\text{A}$. A second ammeter in the b
+myps2-u3-circuits-q4 :: A student connects two identical lamps in series to a $6.0\\ \\text{V}$ battery. An ammeter in the circuit reads $0.20\\ \\text{A}$. She then rebuilds the circu
+myps2-u3-circuits-q5 :: How should a **voltmeter** be connected to measure the potential difference across a lamp?
+myps2-u3-circuits-q6 :: In a series circuit with a battery and two lamps, what is true about the current?
+myps2-u3-circuits-q7 :: In a parallel circuit, one branch containing a lamp breaks (the lamp filament snaps). What happens?
+myps2-u3-circuits-q8 :: Two lamps are connected in series to a $9.0\\ \\text{V}$ battery. A voltmeter across lamp 1 reads $4.0\\ \\text{V}$.\n\nCalculate the potential difference acros
+myps2-u3-circuits-q9 :: Two lamps in series are connected to a $12.0\\ \\text{V}$ battery. The voltmeter across lamp 1 reads $7.5\\ \\text{V}$.\n\nCalculate the potential difference ac
+myps2-u3-circuits-q10 :: In a parallel circuit, two branches carry currents of $0.4\\ \\text{A}$ and $0.6\\ \\text{A}$.\n\nCalculate the total current from the supply.
+myps2-u3-circuits-q11 :: Two identical lamps are connected in parallel to a $6.0\\ \\text{V}$ battery.\n\nCalculate the potential difference across each lamp, and explain why they are t
+myps2-u3-circuits-q12 :: A house has many appliances (lights, fridge, TV) connected to the mains. Explain why the appliances are wired in parallel rather than in series.
+myps2-u3-circuits-q13 :: Two identical lamps are connected in series to a battery. A third identical lamp is then added in series with them.\n\nExplain what happens to the brightness of
+myps2-u3-circuits-q14 :: What does the potential difference (pd) of a battery represent?
+myps2-u3-circuits-q15 :: A student wants two lamps that will each stay lit even if the other one breaks. Which circuit should she build?
+myps2-u3-circuits-q16 :: A student builds a circuit with a $12.0\\ \\text{V}$ battery and three identical lamps. In the SERIES circuit she measures the pd across lamp 1 as $4.0\\ \\text
+myps2-u3-resistance-and-energy-cost-q1 :: Which of these materials is a good **electrical insulator**?
+myps2-u3-resistance-and-energy-cost-q2 :: A current of $0.50\\ \\text{A}$ flows through a resistor of resistance $12\\ \\Omega$.\n\nCalculate the potential difference across the resistor, in volts.
+myps2-u3-resistance-and-energy-cost-q3 :: An electric heater has a power of $2\\ \\text{kW}$ and is switched on for $3$ hours. Electricity costs $15$ cents per kWh.\n\nCalculate the cost of running the 
+myps2-u3-resistance-and-energy-cost-q4 :: A student investigates a resistor. When the potential difference across it is $9.0\\ \\text{V}$, the current is $0.30\\ \\text{A}$. The student's family also wa
+myps2-u3-resistance-and-energy-cost-q5 :: What is the unit of resistance?
+myps2-u3-resistance-and-energy-cost-q6 :: Which material is a good electrical CONDUCTOR?
+myps2-u3-resistance-and-energy-cost-q7 :: A $12\\ \\text{V}$ supply is connected across a resistor of resistance $4\\ \\Omega$. Using $V = IR$, what is the current?
+myps2-u3-resistance-and-energy-cost-q8 :: A resistor has a resistance of $3\\ \\Omega$ and a potential difference of $6.0\\ \\text{V}$ across it.\n\nCalculate the current through the resistor.
+myps2-u3-resistance-and-energy-cost-q9 :: A current of $2.0\\ \\text{A}$ flows through a component with a potential difference of $24\\ \\text{V}$ across it.\n\nCalculate the resistance of the component
+myps2-u3-resistance-and-energy-cost-q10 :: An electric heater rated at $2.0\\ \\text{kW}$ runs for 3 hours. Electricity costs 20 cents per kWh.\n\nCalculate the energy used in kWh and the cost in cents.
+myps2-u3-resistance-and-energy-cost-q11 :: An 800 W hair dryer is used for 90 minutes each day. Electricity costs 30 cents per kWh.\n\nCalculate the energy used per day in kWh and the cost per day in cen
+myps2-u3-resistance-and-energy-cost-q12 :: Explain why touching a mains socket with wet hands is dangerous, and describe **one** safety feature that protects people from electric shocks.
+myps2-u3-resistance-and-energy-cost-q13 :: Evaluate the use of a fuse in a plug as a safety measure. Include what a fuse does, when it works, and one limitation.
+myps2-u3-resistance-and-energy-cost-q14 :: How does the resistance of a wire change if it is made LONGER (same thickness and material)?
+myps2-u3-resistance-and-energy-cost-q15 :: Why are electrical cables coated in plastic?
+myps2-u3-resistance-and-energy-cost-q16 :: A family records their electricity use for one evening.\n\n| Appliance | Power (W) | Time used (h) |\n| --- | --- | --- |\n| LED bulb | 10 | 4 |\n| Fridge | 150
+
+===== myp-sciences-y2/unit-3/lesson-3-3.ts =====
+myps2-u3-magnets-electromagnets-q1 :: Which change would make an electromagnet **stronger**?
+myps2-u3-magnets-electromagnets-q2 :: Two bar magnets are placed on a table with the north pole of magnet 1 facing the north pole of magnet 2.\n\nState what happens, and name the type of force actin
+myps2-u3-magnets-electromagnets-q3 :: A scrapyard uses a large electromagnet on a crane to move scrap iron. A permanent magnet of similar strength could also lift iron.\n\nExplain **two** reasons wh
+myps2-u3-magnets-electromagnets-q4 :: A student wants to find out how the number of turns of wire affects the strength of an electromagnet. She winds insulated wire round an iron nail, connects it t
+myps2-u3-magnets-electromagnets-q5 :: Two bar magnets are brought near each other north-pole to north-pole. What happens?
+myps2-u3-magnets-electromagnets-q6 :: Which material is magnetic?
+myps2-u3-magnets-electromagnets-q7 :: Outside a bar magnet, in which direction do the magnetic field lines run?
+myps2-u3-magnets-electromagnets-q8 :: An electromagnet picks up 5, 7 and 6 paper clips in three trials.\n\nCalculate the mean number of paper clips picked up.
+myps2-u3-magnets-electromagnets-q9 :: In three trials an electromagnet lifts 6, 8 and 7 paper clips.\n\nCalculate the mean number of paper clips lifted.
+myps2-u3-magnets-electromagnets-q10 :: Three readings of the mass of iron filings picked up by an electromagnet are 4 g, 5 g and 6 g.\n\nCalculate the mean mass picked up.
+myps2-u3-magnets-electromagnets-q11 :: An electromagnet picks up paper clips in three trials with readings 9, 12 and 6. One result looks like an outlier.\n\nCalculate the mean of all three readings, 
+myps2-u3-magnets-electromagnets-q12 :: An electromagnet is made by winding wire into a coil (solenoid) around a soft iron core and passing a current through the wire.\n\nExplain how each of these thr
+myps2-u3-magnets-electromagnets-q13 :: A student wants to find out whether increasing the CURRENT makes an electromagnet stronger. She plans to change the number of batteries in the circuit.\n\nDescr
+myps2-u3-magnets-electromagnets-q14 :: Where is the magnetic field of a bar magnet STRONGEST?
+myps2-u3-magnets-electromagnets-q15 :: Why are electromagnets used in scrapyard cranes instead of permanent magnets?
+myps2-u3-magnets-electromagnets-q16 :: A student tests how CURRENT affects electromagnet strength. She uses the same coil and core, connects it to a variable power supply and counts paper clips picke
+myps2-u3-speed-and-pressure-q1 :: On a distance-time graph, what does a **horizontal** line show?
+myps2-u3-speed-and-pressure-q2 :: A person weighing $600\\ \\text{N}$ stands on both feet. The total area of the soles in contact with the floor is $0.040\\ \\text{m}^2$.\n\nCalculate the pressu
+myps2-u3-speed-and-pressure-q3 :: A runner completes a race in three stages:\n\n- Stage 1: 400 m in 80 s\n- Stage 2: 200 m in 60 s\n- Stage 3: 600 m in 100 s\n\nCalculate the runner's average sp
+myps2-u3-speed-and-pressure-q4 :: A distance-time graph shows a student's journey from home to school. For the first 10 minutes (600 s) the line slopes upwards steadily from 0 m to 900 m. For th
+myps2-u3-speed-and-pressure-q5 :: A runner covers 100 m in 20 s. What is her average speed?
+myps2-u3-speed-and-pressure-q6 :: On a distance-time graph, what does the GRADIENT of a straight line represent?
+myps2-u3-speed-and-pressure-q7 :: On a distance-time graph, a curve that gets STEEPER as time goes on shows that the object is…
+myps2-u3-speed-and-pressure-q8 :: A cyclist travels 240 m in 60 s.\n\nCalculate the average speed.
+myps2-u3-speed-and-pressure-q9 :: A car travels 1.5 km in 0.5 hours.\n\nCalculate the average speed in km/h.
+myps2-u3-speed-and-pressure-q10 :: An object moves at a steady speed of $12\\ \\text{m/s}$ for 45 s.\n\nCalculate the distance travelled.
+myps2-u3-speed-and-pressure-q11 :: A box weighing $300\\ \\text{N}$ rests on a surface with a contact area of $0.25\\ \\text{m}^2$.\n\nCalculate the pressure exerted on the surface.
+myps2-u3-speed-and-pressure-q12 :: A sharp knife cuts food more easily than a blunt one, and a wide snowshoe stops a walker sinking into snow while a narrow boot sinks. Explain both observations 
+myps2-u3-speed-and-pressure-q13 :: A sprinter runs at $10\\ \\text{m/s}$. Convert this speed to km/h, given that $1\\ \\text{m/s} = 3.6\\ \\text{km/h}$.
+myps2-u3-speed-and-pressure-q14 :: How many km/h is $1\\ \\text{m/s}$?
+myps2-u3-speed-and-pressure-q15 :: On a distance-time graph, a horizontal line means the object is…
+myps2-u3-speed-and-pressure-q16 :: A delivery van's journey is recorded:\n\n- Drives 300 m in 100 s\n- Stops for 60 s\n- Drives 450 m in 150 s\n\nThe speed limit is 5 m/s.

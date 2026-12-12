@@ -309,6 +309,54 @@ export const exam41: Lesson = {
             finalAnswer: "11",
           },
         },
+        {
+          id: "edpm4-u4-x1-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a function machine: input goes in, output comes out. What is the missing output for input 5?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Function machine",
+                columns: ["Input (x)", "Output (y)"],
+                rows: [
+                  ["2", "5"],
+                  ["3", "7"],
+                  ["4", "9"],
+                  ["5", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Output", answer: 11 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Number patterns",
+                statement:
+                  "The rule is y = 2x + 1: outputs go up by 2 each time.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "9 + 2 = 11 (the rule is multiply by 2 then add 1).",
+                working: "11",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 11.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "11",
+            commonErrors: [
+              "Answering 10 — adding 1 instead of spotting the ×2 +1 rule.",
+            ],
+          },
+        },
       ],
     },
   ],

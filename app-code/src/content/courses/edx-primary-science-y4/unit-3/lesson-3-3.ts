@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, moonPhasesFigure, seasonsFigure, shadowFigure } from "../figures.ts";
 
 export const lesson313: Lesson = {
   id: "edps4-u3-lesson-3-3",
@@ -25,10 +26,12 @@ export const lesson313: Lesson = {
           {
             heading: "Light behaviour",
             body: "Light travels in straight lines. **Opaque** objects block completely (sharp shadow); **transparent** let all through (no shadow); **translucent** scatter (fuzzy shadow). Light **reflects** off shiny surfaces (mirrors) and **refracts** (bends) when entering different materials (glass, water).",
+            figure: shadowFigure({ lowSun: false, caption: "Light behaviour" }),
           },
           {
             heading: "Light uses",
             body: "Mirrors reflect; lenses refract to focus light (glasses, cameras). Shadows change size/direction with light position — sundials use shadows to tell time.",
+            figure: shadowFigure({ lowSun: false, caption: "Light uses" }),
           },
         ],
         keyFormulas: [
@@ -40,6 +43,7 @@ export const lesson313: Lesson = {
           problem: "Why does a straw look bent in a glass of water?",
           solution:
             "Light refracts when passing from water to air, bending the image.",
+          figure: acctTable(["Key point"], [["Light refracts when passing from water to air, bending the image."]], { caption: "Why does a straw look bent in a glass of water?" }),
         },
       },
       questions: [
@@ -190,10 +194,12 @@ export const lesson313: Lesson = {
           {
             heading: "Earth's movements",
             body: "Earth **rotates** (24h) → day/night. Earth **revolves** (365 days) around Sun → with **tilted axis** → seasons. Different hemispheres get different seasons simultaneously.",
+            figure: seasonsFigure({ caption: "Earth's movements" }),
           },
           {
             heading: "Moon and seasons",
             body: "Moon orbits Earth (28 days) → **phases** (new→crescent→first quarter→gibbous→full). **Solstices** = longest/shortest days; **equinoxes** = equal day/night. Seasons change because Earth's tilt changes sunlight angle.",
+            figure: moonPhasesFigure({ caption: "Moon and seasons" }),
           },
         ],
         keyFormulas: [
@@ -205,6 +211,7 @@ export const lesson313: Lesson = {
           problem: "Why do we have seasons?",
           solution:
             "Earth's tilted axis means different hemispheres get more direct sunlight at different times of year.",
+          figure: seasonsFigure({ caption: "Why do we have seasons?" }),
         },
       },
       questions: [
@@ -337,6 +344,42 @@ export const lesson313: Lesson = {
             finalAnswer:
               "Earth's tilted axis means one hemisphere gets more direct sunlight (summer) while the other gets less (winter)",
             commonErrors: ["No tilt link."],
+          },
+        },
+        {
+          id: "edps4-u3-sp-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Light, Sound and Earth Space — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

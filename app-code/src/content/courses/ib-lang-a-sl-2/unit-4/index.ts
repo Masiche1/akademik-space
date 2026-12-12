@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "langa-u4",
   code: "4",
   title: "Advanced Literary Analysis",
-  description: "Apply critical theory and interpretive frameworks, connect texts to context and intertextuality, and perform fine-grained stylistic analysis.",
+  description:
+    "Apply critical theory and interpretive frameworks, connect texts to context and intertextuality, and perform fine-grained stylistic analysis.",
   lessons: [lesson41, lesson42, lesson43],
 };

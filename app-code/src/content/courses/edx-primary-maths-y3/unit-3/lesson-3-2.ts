@@ -45,14 +45,68 @@ export const lesson32: Lesson = {
           {
             heading: "Length",
             body: "Measure length in **cm** for small objects (pencil ~15 cm), **m** for medium (classroom ~8 m), **km** for long distances (home to school ~2 km). 1 m = 100 cm. Use a ruler for cm, a trundle wheel or tape for m.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 17], y: [-2, 3] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [15, 0],
+                  ],
+                },
+                { t: "segment", from: [0, -0.3], to: [0, 0.3] },
+                { t: "segment", from: [5, -0.3], to: [5, 0.3] },
+                { t: "segment", from: [10, -0.3], to: [10, 0.3] },
+                { t: "segment", from: [15, -0.3], to: [15, 0.3] },
+                { t: "label", at: [0, -0.8], text: "0", offset: [0, -0.3] },
+                { t: "label", at: [5, -0.8], text: "5", offset: [0, -0.3] },
+                { t: "label", at: [10, -0.8], text: "10", offset: [0, -0.3] },
+                { t: "label", at: [15, -0.8], text: "15", offset: [0, -0.3] },
+                {
+                  t: "label",
+                  at: [7.5, 1],
+                  text: "pencil ≈ 15 cm",
+                  offset: [0, 0],
+                },
+              ],
+              caption: "A ruler measures small lengths in centimetres.",
+            },
           },
           {
             heading: "Mass and capacity",
             body: "**Mass** = how heavy: grams for light things (apple ~100 g), kilograms for heavy (bag of flour ~1 kg). 1 kg = 1000 g. **Capacity** = how much liquid fits: millilitres for small (cup ~250 ml), litres for large (bucket ~10 l). 1 l = 1000 ml.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Type", "Small unit", "Large unit", "Conversion"],
+                  rows: [
+                    ["Length", "cm", "m / km", "1 m = 100 cm"],
+                    ["Mass", "g", "kg", "1 kg = 1000 g"],
+                    ["Capacity", "ml", "l", "1 l = 1000 ml"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Comparing measurements",
             body: "Always compare in the same unit. Convert if needed: 2 kg = 2000 g, so 1500 g < 2 kg. 500 ml < 1 l because 1 l = 1000 ml. Choose the sensible unit: don't measure a classroom in mm or a pencil in km.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Amount A", "Amount B", "Bigger?"],
+                  rows: [
+                    ["750 g", "1 kg", "1 kg (= 1000 g)"],
+                    ["500 ml", "1 l", "1 l (= 1000 ml)"],
+                    ["2 m", "150 cm", "2 m (= 200 cm)"],
+                  ],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -68,6 +122,45 @@ export const lesson32: Lesson = {
         workedExample: {
           problem: "Which is heavier: 750 g or 1 kg?",
           solution: "1 kg = 1000 g. 750 g < 1000 g, so 1 kg is heavier.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 12], y: [-2, 4] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0, 0],
+                  [10, 0],
+                ],
+              },
+              {
+                t: "line",
+                through: [
+                  [0, 0.6],
+                  [10, 0.6],
+                ],
+              },
+              { t: "label", at: [0, -0.8], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [7.5, -0.8], text: "750 g", offset: [0, -0.3] },
+              {
+                t: "label",
+                at: [10, -0.8],
+                text: "1000 g = 1 kg",
+                offset: [0, -0.3],
+              },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [7.5, 0],
+                  [7.5, 0.6],
+                  [0, 0.6],
+                ],
+                fill: "url(#g-blue)",
+              },
+            ],
+            caption: "On the same scale, 750 g falls short of 1 kg.",
+          },
         },
       },
       questions: [
@@ -266,6 +359,56 @@ export const lesson32: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm3-u3-meas-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the mass of four objects. How much heavier is the bag of sugar than the apple?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Masses",
+                columns: ["Object", "Mass"],
+                rows: [
+                  ["Apple", "100 g"],
+                  ["Pencil", "20 g"],
+                  ["Water bottle", "600 g"],
+                  ["Bag of sugar", "1 kg"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Difference", answer: 900, unit: "g", tolerance: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing units",
+                statement: "1 kg = 1000 g; 1000 − 100 = 900 g.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Convert 1 kg to 1000 g, then subtract the apple's 100 g.",
+                working: "1000 − 100 = 900",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 900 g heavier.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "900 g",
+            commonErrors: [
+              "Subtracting 1 − 100 — must convert kg to grams first.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -278,10 +421,59 @@ export const lesson32: Lesson = {
           {
             heading: "Perimeter of a rectangle",
             body: "Perimeter = distance around the edge = sum of all sides. For a rectangle: P = 2 × (length + width). An 8 cm × 5 cm rectangle: P = 2 × (8 + 5) = 26 cm. Always include units.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 10], y: [-1.5, 7] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [8, 0],
+                    [8, 5],
+                    [0, 5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "label", at: [4, -0.7], text: "8 cm", offset: [0, -0.3] },
+                {
+                  t: "label",
+                  at: [-0.9, 2.5],
+                  text: "5 cm",
+                  offset: [-0.4, 0],
+                },
+              ],
+              caption: "$P = 2 \\times (8 + 5) = 26$ cm.",
+            },
           },
           {
             heading: "Perimeter of compound shapes",
             body: "For L-shaped or compound rectilinear shapes, add all outer edges. Break into rectangles or trace the boundary carefully. A square with side 4 cm: P = 4 × 4 = 16 cm. An equilateral triangle with side 6 cm: P = 3 × 6 = 18 cm.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 8], y: [-1.5, 8] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [6, 0],
+                    [6, 3],
+                    [3, 3],
+                    [3, 6],
+                    [0, 6],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                { t: "label", at: [3, -0.7], text: "6 cm", offset: [0, -0.3] },
+                { t: "label", at: [6.6, 1.5], text: "3 cm", offset: [0.5, 0] },
+                { t: "label", at: [4.5, 3.6], text: "3 cm", offset: [0, 0.4] },
+                { t: "label", at: [3.4, 4.5], text: "3 cm", offset: [0.5, 0] },
+                { t: "label", at: [1.5, 6.6], text: "3 cm", offset: [0, 0.4] },
+                { t: "label", at: [-0.9, 3], text: "6 cm", offset: [-0.4, 0] },
+              ],
+              caption: "Add all six outer edges: $6+3+3+3+3+6=24$ cm.",
+            },
           },
           {
             heading: "Using perimeter in context",
@@ -296,6 +488,25 @@ export const lesson32: Lesson = {
         workedExample: {
           problem: "Find the perimeter of a square with side 7 cm.",
           solution: "P = 4 × 7 = 28 cm.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-1.5, 8] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [7, 0],
+                  [7, 7],
+                  [0, 7],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [3.5, -0.8], text: "7 cm", offset: [0, -0.3] },
+              { t: "label", at: [7.7, 3.5], text: "7 cm", offset: [0.5, 0] },
+            ],
+            caption: "$P = 4 \\times 7 = 28$ cm.",
+          },
         },
       },
       questions: [
@@ -485,6 +696,58 @@ export const lesson32: Lesson = {
             ],
             finalAnswer: "50 m; £100; 48 m / £96",
             commonErrors: ["Not subtracting the gate from the perimeter."],
+          },
+        },
+        {
+          id: "edpm3-u3-per-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a rectangle measuring 9 cm by 4 cm. What is its perimeter?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 11], y: [-1.5, 6] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [9, 0],
+                  [9, 4],
+                  [0, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [4.5, -0.7], text: "9 cm", offset: [0, -0.3] },
+              { t: "label", at: [-0.9, 2], text: "4 cm", offset: [-0.4, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Perimeter", answer: 26, unit: "cm", tolerance: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rectangle perimeter",
+                statement: "P = 2 × (9 + 4) = 26 cm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add all four sides: 9 + 4 + 9 + 4 = 26 cm.",
+                working: "2 × (9 + 4) = 26",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 26 cm.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "26 cm",
+            commonErrors: [
+              "Answering 36 cm² — that is the area, not the perimeter.",
+            ],
           },
         },
       ],

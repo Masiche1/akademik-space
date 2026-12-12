@@ -8,6 +8,7 @@ export const unit1: Unit = {
   id: "olm-u1",
   code: "1",
   title: "Number",
-  description: "Types of number, operations, indices, standard form and estimation.",
+  description:
+    "Types of number, operations, indices, standard form and estimation.",
   lessons: [lesson11, lesson12, lesson13, lesson14],
 };

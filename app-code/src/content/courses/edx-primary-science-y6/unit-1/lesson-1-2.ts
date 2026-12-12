@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, dataGraph, plantFigure } from "../figures.ts";
 
 export const lesson162: Lesson = {
   id: "edps6-u1-lesson-1-2",
@@ -28,10 +29,12 @@ export const lesson162: Lesson = {
           {
             heading: "Food web structure",
             body: "Producers → primary consumers → secondary consumers → tertiary consumers. Most organisms eat multiple things, creating webs. **Energy pyramid**: ~10% energy transfers up; ~90% lost as heat/movement. Biomass decreases up the pyramid.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Food web structure", arrowLabel: "energy" }),
           },
           {
             heading: "Bioaccumulation",
             body: "**Bioaccumulation**: toxins (pesticides, heavy metals) concentrate up the food chain. Top predators have highest levels — e.g., mercury in tuna, DDT thinning bird eggshells.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Bioaccumulation", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -43,6 +46,7 @@ export const lesson162: Lesson = {
           problem: "Why do top predators have most toxins?",
           solution:
             "Toxins don't break down; each level accumulates more from food eaten.",
+          figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Why do top predators have most toxins?", arrowLabel: "energy" }),
         },
       },
       questions: [
@@ -182,10 +186,12 @@ export const lesson162: Lesson = {
           {
             heading: "Ecosystem services",
             body: "Ecosystems provide: **provisioning** (food, water, materials), **regulating** (climate, water purification), **supporting** (nutrient cycling, soil formation), **cultural** (recreation, aesthetics).",
+            figure: plantFigure({ caption: "Ecosystem services" }),
           },
           {
             heading: "Human impacts",
             body: "**Habitat destruction** (deforestation, urbanisation), **pollution** (air, water, plastic), **overexploitation** (overfishing), **invasive species**, **climate change**. **Sustainability** = meeting needs without harming future generations.",
+            figure: acctTable(["Key point"], [["Habitat destruction (deforestation, urbanisation), pollution (air, water, plast…"],["Sustainability = meeting needs without harming future generations."]], { caption: "Human impacts" }),
           },
         ],
         keyFormulas: [
@@ -197,6 +203,7 @@ export const lesson162: Lesson = {
           problem: "What are ecosystem services?",
           solution:
             "Benefits like food, clean water, climate regulation that ecosystems provide.",
+          figure: plantFigure({ caption: "What are ecosystem services?" }),
         },
       },
       questions: [
@@ -333,6 +340,43 @@ export const lesson162: Lesson = {
             finalAnswer:
               "Reduce single-use plastics, organise beach/river cleanups, promote biodegradable alternatives and recycling",
             commonErrors: ["Incomplete plan."],
+          },
+        },
+        {
+          id: "edps6-u1-ec-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Food Webs and Ecosystems — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

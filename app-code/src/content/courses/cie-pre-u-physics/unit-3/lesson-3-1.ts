@@ -1,4 +1,14 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  forceDiagram,
+  geo,
+  graphFigure,
+  inclinedPlaneFigure,
+  labeledFigure,
+  pendulumFigure,
+  solarSystemFigure,
+  vectorFigure,
+} from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "cipup-u3-lesson-3-1",
@@ -66,14 +76,74 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Describing motion",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 60],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [2, 20],
+                    [5, 45],
+                    [8, 55],
+                    [10, 60],
+                  ],
+                  color: "#2563eb",
+                  label: "displacement–time",
+                },
+              ],
+              points: [{ at: [5, 45], label: "gradient = velocity" }],
+              caption:
+                "Graphical analysis: s–t gradient gives velocity; v–t gradient gives acceleration and area gives displacement.",
+            }),
             body: "**Displacement** (s): distance in direction — vector. **Velocity** (v): displacement/time — vector, m/s. **Acceleration** (a): Δv/Δt — vector, m/s². **Speed**: scalar magnitude of velocity. **Graphs**: s-t slope = v; v-t slope = a; v-t area = s.",
           },
           {
             heading: "SUVAT equations",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 40],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 3, b: 10, c: 0 },
+                  color: "#2563eb",
+                  label: "$v = u + at$",
+                },
+              ],
+              points: [
+                { at: [0, 10], label: "$u$" },
+                { at: [6, 28], label: "gradient $= a$" },
+              ],
+              caption:
+                "Constant acceleration gives a straight $v$–$t$ line: $v = u + at$, and area $= s = ut + \\tfrac{1}{2}at^2$.",
+            }),
             body: "For constant acceleration: v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u+v)t. **u** = initial velocity, **v** = final, **a** = acceleration, **s** = displacement, **t** = time. Choose the equation with the variables you know.",
           },
           {
             heading: "Free fall",
+            figure: graphFigure({
+              x: [0, 4],
+              y: [0, 45],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 9.81, b: 0, c: 0 },
+                  color: "#dc2626",
+                  label: "$v = gt$",
+                },
+              ],
+              points: [{ at: [2, 19.6], label: "after 2 s" }],
+              caption:
+                "Free fall from rest: velocity grows linearly at $g = 9.81$ m/s²; distance fallen is the area under the line.",
+            }),
             body: "Objects in free fall accelerate at g ≈ 9.81 m/s² downward, ignoring air resistance. **Vertical motion**: use SUVAT with a = g. **Horizontal motion**: a = 0 — constant velocity.",
           },
         ],
@@ -98,6 +168,30 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "Car accelerates from 10 m/s to 30 m/s in 4 s. Find acceleration and displacement.",
+          figure: graphFigure({
+            x: [0, 5],
+            y: [0, 35],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 10],
+                  [4, 30],
+                  [5, 30],
+                ],
+                color: "#2563eb",
+                label: "$v$–$t$",
+              },
+            ],
+            points: [
+              { at: [0, 10], label: "$u = 10$" },
+              { at: [4, 30], label: "$v = 30$" },
+            ],
+            caption:
+              "$a = \\Delta v/\\Delta t = 5$ m/s²; area under the line $= s = 80$ m.",
+          }),
           solution: "a = (30-10)/4 = 5 m/s². s = ½(10+30)(4) = 80 m.",
         },
       },
@@ -726,6 +820,42 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A ball is thrown up at 20 m/s. Find max height and time to return (g=10).",
+          figure: geo({
+            view: { x: [-3, 3], y: [-1, 7] },
+            elements: [
+              {
+                t: "segment",
+                from: [-2.5, 0],
+                to: [2.5, 0],
+                label: "ground",
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, 6.1],
+                arrow: true,
+                label: "$u = 20$ m/s",
+                labelOffset: [0.3, 0],
+              },
+              { t: "point", at: [0, 6.1], label: "$v = 0$" },
+              {
+                t: "segment",
+                from: [0, 6.1],
+                to: [0, 0],
+                dashed: true,
+                label: "falls back",
+                labelOffset: [0.3, 0],
+              },
+              {
+                t: "label",
+                at: [1.8, 3.4],
+                text: "$a = g = 10$ m/s² downward",
+                anchor: "start",
+              },
+            ],
+            caption:
+              "Vertical throw: rise and fall times are equal; peak height $h = u^2/2g$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -975,7 +1105,7 @@ export const lesson31: Lesson = {
           },
         },
       ],
-    correctChoiceId: "a",
+      correctChoiceId: "a",
     },
     {
       id: "cipup-u3-dynamics",
@@ -986,14 +1116,89 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Newton's laws",
+            figure: forceDiagram({
+              body: { w: 2.4, h: 1.6, label: "$m$" },
+              centre: true,
+              forces: [
+                { label: "$W = mg$", deg: 270, len: 2.0 },
+                { label: "$N$", deg: 90, len: 1.8 },
+                { label: "$F$", deg: 0, len: 2.2 },
+                { label: "$f = \\mu N$", deg: 180, len: 1.6 },
+              ],
+              caption:
+                "Free-body diagram: list every force, then apply $F_{net} = ma$.",
+            }),
             body: "**1st**: object stays at rest or uniform motion unless acted on by force. **2nd**: F = ma — net force = mass × acceleration. **3rd**: every action has equal opposite reaction. **Weight**: W = mg. **Friction**: opposes motion.",
           },
           {
             heading: "Resolving forces",
+            figure: inclinedPlaneFigure({
+              angleDeg: 30,
+              caption:
+                "Resolve $mg$ into $mg\\sin\\theta$ down the slope and $mg\\cos\\theta$ into the slope; equilibrium needs $\\Sigma F_x = \\Sigma F_y = 0$.",
+            }),
             body: "**Components**: Fx = F cos θ, Fy = F sin θ. **Equilibrium**: ΣFx = 0, ΣFy = 0. **Normal force**: perpendicular to surface. **Tension**: in ropes/strings. **Friction**: μN — coefficient × normal force.",
           },
           {
             heading: "Connected objects",
+            figure: labeledFigure({
+              width: 440,
+              height: 200,
+              shapes: [
+                {
+                  t: "rect",
+                  x: 60,
+                  y: 80,
+                  w: 120,
+                  h: 60,
+                  rx: 6,
+                  fill: "url(#g-blue)",
+                  stroke: "#334155",
+                  strokeWidth: 2.5,
+                },
+                {
+                  t: "rect",
+                  x: 240,
+                  y: 80,
+                  w: 120,
+                  h: 60,
+                  rx: 6,
+                  fill: "url(#g-amber)",
+                  stroke: "#334155",
+                  strokeWidth: 2.5,
+                },
+                {
+                  t: "line",
+                  x1: 180,
+                  y1: 110,
+                  x2: 240,
+                  y2: 110,
+                  stroke: "#334155",
+                  strokeWidth: 2.5,
+                },
+                {
+                  t: "line",
+                  x1: 60,
+                  y1: 150,
+                  x2: 360,
+                  y2: 150,
+                  stroke: "#334155",
+                  strokeWidth: 2.5,
+                },
+              ],
+              labels: [
+                { text: "$m_1$", at: [120, 115], anchor: "middle" },
+                { text: "$m_2$", at: [300, 115], anchor: "middle" },
+                {
+                  text: "light inextensible string",
+                  at: [210, 95],
+                  anchor: "middle",
+                },
+                { text: "smooth table", at: [210, 172], anchor: "middle" },
+              ],
+              caption:
+                "Connected by a string: both masses share the same acceleration $a = F/(m_1+m_2)$; tension differs per mass.",
+            }),
             body: "For objects connected by strings: same acceleration. Apply F = ma to each, solve simultaneously. **Inclined plane**: resolve weight into parallel (mg sin θ) and perpendicular (mg cos θ) components.",
           },
         ],
@@ -1018,6 +1223,17 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "10 kg box on horizontal surface, μ=0.3. Find friction force.",
+          figure: forceDiagram({
+            body: { w: 2.4, h: 1.6, label: "$m = 10$ kg" },
+            centre: true,
+            forces: [
+              { label: "$W = mg$", deg: 270, len: 2.0 },
+              { label: "$N$", deg: 90, len: 1.8 },
+              { label: "$f = \\mu N$", deg: 180, len: 1.6 },
+            ],
+            caption:
+              "On a horizontal surface $N = mg = 98.1$ N, so $f = \\mu N = 0.3 \\times 98.1 = 29.4$ N.",
+          }),
           solution: "N = mg = 98.1 N. F = μN = 0.3 × 98.1 = 29.4 N.",
         },
       },
@@ -1629,6 +1845,11 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A 5 kg block on 30° incline. Find force needed to prevent sliding (μ=0.2, g=9.81).",
+          figure: inclinedPlaneFigure({
+            angleDeg: 30,
+            caption:
+              "Prevent sliding needs $F$ up the slope balancing $mg\\sin\\theta - \\mu mg\\cos\\theta$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1873,7 +2094,7 @@ export const lesson31: Lesson = {
           },
         },
       ],
-    correctChoiceId: "a",
+      correctChoiceId: "a",
     },
     {
       id: "cipup-u3-momentum",
@@ -1883,14 +2104,101 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Momentum",
+            figure: vectorFigure({
+              vectors: [
+                { label: "$\\vec{p}_1 = m_1\\vec{u}_1$", deg: 0, len: 3 },
+                { label: "$\\vec{p}_2 = m_2\\vec{u}_2$", deg: 25, len: 2 },
+              ],
+              caption:
+                "$p = mv$ is a vector — direction matters in collisions and explosions.",
+            }),
             body: "**Momentum**: p = mv — vector, kg m/s. **Impulse**: J = Ft = Δp — force × time = change in momentum. **Conservation**: total momentum before = after (no external force). **Collisions**: elastic (KE conserved), inelastic (KE lost).",
           },
           {
             heading: "Conservation problems",
+            figure: labeledFigure({
+              width: 440,
+              height: 200,
+              shapes: [
+                {
+                  t: "rect",
+                  x: 40,
+                  y: 90,
+                  w: 90,
+                  h: 50,
+                  rx: 6,
+                  fill: "url(#g-blue)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "rect",
+                  x: 290,
+                  y: 90,
+                  w: 90,
+                  h: 50,
+                  rx: 6,
+                  fill: "url(#g-amber)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "line",
+                  x1: 40,
+                  y1: 60,
+                  x2: 240,
+                  y2: 60,
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "line",
+                  x1: 200,
+                  y1: 60,
+                  x2: 380,
+                  y2: 60,
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+              ],
+              labels: [
+                { text: "$m_1, u_1$", at: [85, 125], anchor: "middle" },
+                { text: "$m_2, u_2$", at: [335, 125], anchor: "middle" },
+                { text: "before collision", at: [110, 45], anchor: "middle" },
+                {
+                  text: "after: $m_1v_1 + m_2v_2$",
+                  at: [290, 45],
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Collision: $m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2$ — elastic keeps KE, inelastic loses it.",
+            }),
             body: "For collision: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂. **Explosions**: total momentum zero before → after. **Recoil**: gun/bullet — momentum equal opposite. **Newton's cradle**: demonstrates conservation.",
           },
           {
             heading: "Impulse applications",
+            figure: graphFigure({
+              x: [0, 0.2],
+              y: [0, 20000],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [0.05, 20000],
+                    [0.15, 0],
+                  ],
+                  color: "#dc2626",
+                  label: "$F$–$t$",
+                },
+              ],
+              points: [{ at: [0.05, 12000], label: "area $= J = \\Delta p$" }],
+              caption:
+                "Impulse $J = Ft = \\Delta p$ equals the area under a force–time graph; spreading the force over longer $t$ reduces peak force (airbags, crumple zones).",
+            }),
             body: "**Airbags**: increase time → decrease force. **Crumple zones**: same principle. **Catching ball**: move hands back → increase time → reduce force. **J = Δp**: change in momentum = impulse.",
           },
         ],
@@ -1915,6 +2223,12 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "2 kg at 3 m/s hits 1 kg at rest, they stick. Find final velocity.",
+          figure: vectorFigure({
+            vectors: [{ label: "$p = mv = 6$ kg m/s", deg: 0, len: 3 }],
+            resultant: { label: "$v = 2$ m/s?", deg: 0, len: 2 },
+            caption:
+              "Perfectly inelastic collision: $2 \\times 3 = (2+1)v$ → $v = 2$ m/s.",
+          }),
           solution: "p_before = 2×3 = 6. Total mass = 3 kg. v = 6/3 = 2 m/s.",
         },
       },
@@ -2727,6 +3041,71 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A 0.1 kg bullet at 400 m/s hits 2 kg block at rest. Bullet embeds. Find block velocity.",
+          figure: labeledFigure({
+            width: 440,
+            height: 200,
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 70,
+                h: 50,
+                rx: 4,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 190,
+                y: 80,
+                w: 160,
+                h: 50,
+                rx: 6,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 110,
+                y1: 105,
+                x2: 190,
+                y2: 105,
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 40,
+                y1: 150,
+                x2: 350,
+                y2: 150,
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              {
+                text: "bullet $0.1$ kg, $400$ m/s",
+                at: [75, 140],
+                anchor: "middle",
+              },
+              {
+                text: "block $2$ kg, at rest",
+                at: [270, 140],
+                anchor: "middle",
+              },
+              {
+                text: "frictionless surface",
+                at: [195, 172],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Perfectly inelastic collision: momentum conserved — $0.1 \\times 400 = (0.1+2)v$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -2791,7 +3170,7 @@ export const lesson31: Lesson = {
           },
         },
       ],
-    correctChoiceId: "a",
+      correctChoiceId: "a",
     },
     {
       id: "cipup-u3-energy",
@@ -2802,14 +3181,37 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Work and energy",
+            figure: forceDiagram({
+              body: { w: 2.4, h: 1.6, label: "crate" },
+              centre: true,
+              forces: [
+                { label: "$F$", deg: 0, len: 2.6 },
+                { label: "$W = mg$", deg: 270, len: 1.8 },
+                { label: "$N$", deg: 90, len: 1.6 },
+              ],
+              caption:
+                "$W = Fs\\cos\\theta$; $KE = \\tfrac{1}{2}mv^2$, $PE = mgh$, elastic $PE = \\tfrac{1}{2}kx^2$.",
+            }),
             body: "**Work**: W = Fs cos θ — force × displacement × cos(angle). **Kinetic energy**: KE = ½mv². **Gravitational PE**: PE = mgh. **Elastic PE**: ½kx². **Work-energy theorem**: W = ΔKE.",
           },
           {
             heading: "Conservation of energy",
+            figure: pendulumFigure({
+              caption:
+                "Energy transforms PE ↔ KE; with no friction total mechanical energy is conserved, with friction some becomes heat and sound.",
+            }),
             body: "**Total energy conserved**: KE + PE = constant (no friction). **With friction**: energy → heat/sound. **Energy transformations**: PE → KE (falling), KE → PE (rising), chemical → electrical (battery).",
           },
           {
             heading: "Power",
+            figure: vectorFigure({
+              vectors: [
+                { label: "$\\vec{F}$", deg: 0, len: 2.6 },
+                { label: "$\\vec{v}$", deg: 0, len: 1.8 },
+              ],
+              caption:
+                "$P = W/t = Fv$ — power is the rate of doing work (W = J/s); efficiency = useful output ÷ total input.",
+            }),
             body: "**Power**: P = W/t = Fv — rate of doing work. **Units**: watt (W) = J/s. **Efficiency**: useful output/total input × 100%. **Energy cannot be created or destroyed** — only transformed.",
           },
         ],
@@ -2833,6 +3235,47 @@ export const lesson31: Lesson = {
         ],
         workedExample: {
           problem: "5 kg mass falls 10 m. Find KE at bottom (g=9.81).",
+          figure: geo({
+            view: { x: [-3, 3], y: [-1, 6] },
+            elements: [
+              {
+                t: "segment",
+                from: [-2.5, 5],
+                to: [2.5, 5],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [2.8, 5],
+                text: "start: $PE = mgh = 490.5$ J",
+                anchor: "start",
+              },
+              {
+                t: "segment",
+                from: [0, 5],
+                to: [0, 0.6],
+                arrow: true,
+                label: "$v$",
+              },
+              { t: "segment", from: [0, 0], to: [2.5, 0] },
+              {
+                t: "label",
+                at: [1.2, -0.6],
+                text: "ground: $KE = PE$ lost",
+                anchor: "middle",
+              },
+              {
+                t: "segment",
+                from: [-0.4, 4.6],
+                to: [0.4, 4.6],
+                arrow: true,
+                dashed: true,
+                label: "$h = 10$ m",
+              },
+            ],
+            caption:
+              "No friction: loss of $PE = mgh$ becomes $KE = \\tfrac{1}{2}mv^2$.",
+          }),
           solution:
             "PE = mgh = 5×9.81×10 = 490.5 J. KE at bottom = 490.5 J (no friction). v = √(2gh) = 14 m/s.",
         },
@@ -3404,6 +3847,38 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "A 2 kg mass is lifted 5 m. Find work done and power if lifted in 10 s (g=9.81).",
+          figure: geo({
+            view: { x: [-3, 3], y: [-1, 7] },
+            elements: [
+              { t: "point", at: [0, 0], label: "start" },
+              { t: "point", at: [0, 5], label: "end" },
+              {
+                t: "segment",
+                from: [-0.4, 0],
+                to: [-0.4, 5],
+                arrow: true,
+                dashed: true,
+                label: "$h = 5$ m",
+                labelOffset: [-0.3, 0],
+              },
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, 5],
+                arrow: true,
+                label: "$F = mg$ upward",
+                labelOffset: [0.3, 0],
+              },
+              {
+                t: "label",
+                at: [2.2, 2.5],
+                text: "$W = Fh = mgh$; $P = W/t$",
+                anchor: "start",
+              },
+            ],
+            caption:
+              "Lifting steadily: work against gravity $= mgh$; power is work divided by time.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -3653,7 +4128,7 @@ export const lesson31: Lesson = {
           },
         },
       ],
-    correctChoiceId: "a",
+      correctChoiceId: "a",
     },
     {
       id: "cipup-u3-circular",
@@ -3663,14 +4138,90 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Circular motion",
+            figure: geo({
+              view: { x: [-3.6, 3.6], y: [-3.6, 3.6] },
+              elements: [
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 2.2,
+                  dashed: true,
+                  label: "radius $r$",
+                },
+                { t: "point", at: [0, 2.2], label: "$m$" },
+                {
+                  t: "segment",
+                  from: [0, 2.2],
+                  to: [0, 0.3],
+                  arrow: true,
+                  label: "$F = mv^2/r$",
+                  labelOffset: [0.4, 0],
+                },
+                {
+                  t: "segment",
+                  from: [0, 2.2],
+                  to: [1.4, 2.9],
+                  arrow: true,
+                  label: "$v$",
+                  labelOffset: [0.2, 0.3],
+                },
+                {
+                  t: "label",
+                  at: [0, -2.9],
+                  text: "$a = v^2/r = \\omega^2 r$ toward the centre",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Circular motion at constant speed still has centripetal acceleration $v^2/r$.",
+            }),
             body: "**Angular velocity**: ω = 2πf = v/r. **Centripetal acceleration**: a = v²/r = ω²r — toward centre. **Centripetal force**: F = mv²/r — required to keep circular motion. **Period**: T = 2πr/v.",
           },
           {
             heading: "Gravitation",
+            figure: geo({
+              view: { x: [-4.5, 4.5], y: [-4.5, 4.5] },
+              elements: [
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 1.2,
+                  label: "Earth $M$",
+                },
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 3.4,
+                  dashed: true,
+                  label: "orbit radius $r$",
+                },
+                { t: "point", at: [3.4, 0], label: "satellite $m$" },
+                {
+                  t: "segment",
+                  from: [3.4, 0],
+                  to: [1.2, 0],
+                  arrow: true,
+                  label: "$F = GMm/r^2$",
+                  labelOffset: [0, -0.4],
+                },
+                {
+                  t: "label",
+                  at: [0, -4.1],
+                  text: "gravity supplies the centripetal force: $GMm/r^2 = mv^2/r$",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Newton's law of gravitation $F = GMm/r^2$ is inverse-square; orbital motion balances it against centripetal force.",
+            }),
             body: "**Newton's law**: F = Gm₁m₂/r² — inverse square law. **G** = 6.67×10⁻¹¹ N m²/kg². **Weight**: W = GMm/r². **Orbital motion**: gravity provides centripetal force. **Escape velocity**: v = √(2GM/r).",
           },
           {
             heading: "Applications",
+            figure: solarSystemFigure({
+              caption:
+                "Satellites orbit under gravity; a geostationary orbit has period 24 h and stays above one point on the equator.",
+            }),
             body: "**Satellites**: orbit due to gravity. **Geostationary**: period = 24h — stays over same point. **Weightlessness**: apparent weight zero in free fall. **Tides**: gravitational differences.",
           },
         ],
@@ -3695,6 +4246,37 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "Car turns radius 50 m at 20 m/s. Find centripetal acceleration.",
+          figure: geo({
+            view: { x: [-4, 4], y: [-3.4, 3.8] },
+            elements: [
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 2.6,
+                dashed: true,
+                label: "$r = 50$ m",
+              },
+              { t: "point", at: [0, 2.6], label: "car" },
+              {
+                t: "segment",
+                from: [0, 2.6],
+                to: [0, 0.5],
+                arrow: true,
+                label: "$a = v^2/r$",
+                labelOffset: [0.4, 0],
+              },
+              {
+                t: "segment",
+                from: [0, 2.6],
+                to: [1.6, 3.2],
+                arrow: true,
+                label: "$v = 20$ m/s",
+                labelOffset: [0.2, 0.3],
+              },
+            ],
+            caption:
+              "Turning car: centripetal acceleration $a = v^2/r = 400/50 = 8$ m/s².",
+          }),
           solution: "a = v²/r = 400/50 = 8 m/s².",
         },
       },
@@ -4327,6 +4909,37 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate centripetal force for 1000 kg car turning radius 100 m at 20 m/s.",
+          figure: geo({
+            view: { x: [-4.2, 4.2], y: [-3.4, 3.8] },
+            elements: [
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 2.4,
+                dashed: true,
+                label: "$r = 100$ m",
+              },
+              { t: "point", at: [0, 2.4], label: "car $m = 1000$ kg" },
+              {
+                t: "segment",
+                from: [0, 2.4],
+                to: [0, 0.4],
+                arrow: true,
+                label: "$F = mv^2/r$",
+                labelOffset: [0.4, 0],
+              },
+              {
+                t: "segment",
+                from: [0, 2.4],
+                to: [1.5, 3.0],
+                arrow: true,
+                label: "$v = 20$ m/s",
+                labelOffset: [0.2, 0.3],
+              },
+            ],
+            caption:
+              "Turning car: friction supplies $F = mv^2/r$ toward the centre of the bend.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -4581,8 +5194,98 @@ export const lesson31: Lesson = {
             finalAnswer: "Velocity + gravity → orbit.",
           },
         },
+        {
+          id: "cipup-u3-circ-q31",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The diagram shows a satellite of mass $m$ in a circular orbit of radius $r$ around a planet of mass $M$. The satellite has speed $v$. (a) Identify the force acting on the satellite and state what it provides. (b) Show that the orbital speed is $v = \\sqrt{GM/r}$. (c) State and explain what happens to $v$ if the orbit radius is doubled.",
+          figure: geo({
+            view: { x: [-4.5, 4.5], y: [-4.5, 4.5] },
+            elements: [
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 1.2,
+                label: "planet $M$",
+              },
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 3.4,
+                dashed: true,
+                label: "orbit $r$",
+              },
+              { t: "point", at: [3.4, 0], label: "satellite $m$" },
+              {
+                t: "segment",
+                from: [3.4, 0],
+                to: [1.2, 0],
+                arrow: true,
+                label: "$F = GMm/r^2$",
+                labelOffset: [0, -0.4],
+              },
+              {
+                t: "segment",
+                from: [3.4, 0],
+                to: [4.2, 0.6],
+                arrow: true,
+                label: "$v$",
+                labelOffset: [0.2, 0.3],
+              },
+            ],
+            caption:
+              "Gravity is the only force on the satellite and supplies the centripetal force for the circular orbit.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Orbital motion",
+                statement:
+                  "Gravity $GMm/r^2$ provides the centripetal force $mv^2/r$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The only force is gravitational attraction $F = GMm/r^2$ toward the planet; it provides the centripetal force.",
+                working: "F = \\frac{GMm}{r^2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Set gravity equal to centripetal force: $\\frac{GMm}{r^2} = \\frac{mv^2}{r}$, so $v^2 = GM/r$ and $v = \\sqrt{GM/r}$.",
+                working:
+                  "\\frac{GMm}{r^2} = \\frac{mv^2}{r} \\Rightarrow v = \\sqrt{\\frac{GM}{r}}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Mass $m$ cancels, so orbit speed depends only on $M$ and $r$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$v \\propto 1/\\sqrt{r}$: doubling $r$ reduces speed by factor $\\sqrt{2}$, so $v_{new} = v/\\sqrt{2}$ (lower, slower orbit).",
+                working: "v_{new} = v/\\sqrt{2} \\approx 0.71\\,v",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$v = \\sqrt{GM/r}$; doubling $r$ gives $v = v_{old}/\\sqrt{2}$",
+            commonErrors: [
+              "Forgetting that gravity alone provides the centripetal force — no extra inward force exists.",
+              "Thinking larger orbits need higher speed — speed decreases as $r$ increases.",
+            ],
+          },
+        },
       ],
-    correctChoiceId: "a",
+      correctChoiceId: "a",
     },
   ],
 };

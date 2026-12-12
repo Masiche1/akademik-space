@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson257: Lesson = {
   id: "cieibs-u1-lesson-1-7",
@@ -31,10 +32,57 @@ export const lesson257: Lesson = {
           {
             heading: "Market research",
             body: "Primary: questionnaires, interviews, observations, experiments — new data. Secondary: government statistics, reports, competitor data — existing data. Both inform marketing decisions.",
+            figure: compareTables(
+              {
+                title: "Primary research — collect new data",
+                columns: ["Method", "How it works"],
+                rows: [
+                  ["Questionnaires", "Written surveys to customers"],
+                  ["Interviews", "Face-to-face questioning"],
+                  ["Observation", "Watch behaviour directly"],
+                  ["Experiments", "Test changes, measure effect"],
+                ],
+              },
+              {
+                title: "Secondary research — use existing data",
+                columns: ["Source", "Example"],
+                rows: [
+                  ["Government statistics", "Census, trade data"],
+                  ["Reports", "Industry studies"],
+                  ["Competitor data", "Rivals' published info"],
+                ],
+              },
+              {
+                caption:
+                  "Primary is tailored but costly; secondary is cheap but less specific.",
+              },
+            ),
           },
           {
             heading: "Marketing mix",
             body: "Product: features/quality. Price: pricing strategy. Place: distribution channels. Promotion: advertising/PR. Target market: specific customer segment. Segmentation: divide market by age, income, location, lifestyle.",
+            figure: acctTable(
+              ["4P", "Question it answers", "Example"],
+              [
+                [
+                  "Product",
+                  "What are we selling?",
+                  "Features, quality, branding",
+                ],
+                [
+                  "Price",
+                  "What do we charge?",
+                  "Premium, penetration, cost-plus",
+                ],
+                ["Place", "Where do we sell?", "Shops, online, wholesalers"],
+                [
+                  "Promotion",
+                  "How do customers know?",
+                  "Ads, PR, sales promotion",
+                ],
+              ],
+              { title: "The marketing mix" },
+            ),
           },
         ],
         keyFormulas: [
@@ -47,6 +95,28 @@ export const lesson257: Lesson = {
             "A new coffee shop wants to understand its market. What research should it do?",
           solution:
             "Primary: survey potential customers, observe foot traffic. Secondary: local demographics, competitor analysis.",
+          figure: compareTables(
+            {
+              title: "Primary — new data",
+              columns: ["Method", "For the coffee shop"],
+              rows: [
+                ["Questionnaire", "Ask locals about coffee habits"],
+                ["Observation", "Count foot traffic at rivals"],
+              ],
+            },
+            {
+              title: "Secondary — existing data",
+              columns: ["Source", "For the coffee shop"],
+              rows: [
+                ["Census data", "Local income & age profile"],
+                ["Competitor menus", "What rivals charge"],
+              ],
+            },
+            {
+              caption:
+                "Combine both: cheap secondary first, targeted primary after.",
+            },
+          ),
         },
       },
       questions: [
@@ -668,6 +738,63 @@ export const lesson257: Lesson = {
               },
             ],
             finalAnswer: "Research methods, marketing mix and segmentation.",
+          },
+        },
+        {
+          id: "cieibs-u1-mr-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A phone company runs a social-media advert, offers a 'buy one get one free' weekend, trains its sales staff on the new model, and places its products in supermarkets and its own app. Using the figure, classify each action under the marketing mix.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Action", "Marketing mix element"],
+            [
+              ["Social-media advert", "Promotion"],
+              ["BOGOF weekend", "Promotion (sales promotion)"],
+              ["Training sales staff", "Promotion (personal selling)"],
+              ["Supermarkets + own app", "Place"],
+            ],
+            { title: "Classifying marketing decisions" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Marketing mix",
+                statement: "Product, price, place, promotion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Social-media advert and BOGOF are both promotion — advertising and sales promotion respectively.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Training sales staff supports personal selling — still promotion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Choosing supermarkets and an app is a place/distribution decision.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Note: the stem contains no product or price decision — a complete marketing mix covers all four Ps.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Adverts/BOGOF/staff training = promotion; supermarket+app = place.",
+            commonErrors: [
+              "Calling the app 'product' — it is a distribution channel (place).",
+            ],
           },
         },
       ],

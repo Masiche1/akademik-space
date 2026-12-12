@@ -48,14 +48,17 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "The equation",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "For a diploid locus with two alleles, let $p$ be the frequency of the dominant allele and $q$ the frequency of the recessive allele, so $p + q = 1$. Under random mating the genotype frequencies are $p^2$ (homozygous dominant), $2pq$ (heterozygous) and $q^2$ (homozygous recessive), giving **$p^2 + 2pq + q^2 = 1$**. Because $q^2$ is the frequency of the recessive homozygote — the only class directly observable for recessive traits — allele frequencies can be recovered from phenotype counts.",
           },
           {
             heading: "Assumptions of equilibrium",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Allele frequencies stay constant only if **all** of these hold: the population is very large (no drift), mating is random (no inbreeding or assortative mating), mutation rate is negligible, there is no migration (gene flow) and there is no natural selection. If any condition fails, frequencies change — which is exactly what makes the principle a useful null model for detecting evolution.",
           },
           {
             heading: "Why it matters",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Deviations from Hardy-Weinberg expectations signal that an evolutionary force is acting. For example, an excess of heterozygotes suggests heterozygote advantage or assortative mating, while a deficit of heterozygotes suggests inbreeding or the Wahlund effect (mixing of sub-populations). The equation also underlies carrier-frequency estimates used in genetic counselling.",
           },
         ],
@@ -75,6 +78,7 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "In a population in Hardy-Weinberg equilibrium, $9\\%$ of individuals show a recessive disorder. Find the frequency of the recessive allele and the proportion of heterozygous carriers.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Recessive homozygotes $aa = q^2 = 0.09$, so $q = \\sqrt{0.09} = 0.30$ and $p = 0.70$. Carriers $Aa = 2pq = 2(0.70)(0.30) = 0.42$, so $42\\%$ of the population are carriers.",
         },
@@ -1107,14 +1111,17 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Genetic drift and small populations",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Genetic drift** is random fluctuation of allele frequencies caused by sampling in finite populations. Its strength is inversely proportional to population size: in small populations drift can fix or lose alleles within a few generations, while in large populations its effect is negligible. Two special cases matter: the **founder effect**, where a few colonists establish a population carrying only part of the ancestral gene pool, and the **bottleneck effect**, where a crash reduces diversity even if numbers later recover. Island species often show low diversity from founder effects.",
           },
           {
             heading: "Gene flow, mutation and non-random mating",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Gene flow** (migration) homogenises populations by moving alleles between them; it can introduce adaptive alleles but also swamp locally adapted gene pools. **Mutation** is the ultimate source of new alleles but is a weak force per generation. **Non-random mating** — inbreeding or assortative mating — changes genotype frequencies (usually reducing heterozygotes) without necessarily changing allele frequencies.",
           },
           {
             heading: "Comparing the forces",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Selection is the only force that consistently improves adaptation; drift and gene flow are stochastic or homogenising. In large populations with gene flow, selection dominates; in small isolated populations drift can override selection. Evaluating which force dominates requires knowing population size, migration rate and selection strength — a recurring theme in conservation genetics.",
           },
         ],
@@ -1138,6 +1145,7 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "A mainland bird population of one million loses genetic diversity when 20 individuals colonise a nearby island. Ten thousand years later the island population has recovered to 50 000 birds but remains less diverse than the mainland. Explain.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "The 20 founders carried only a small sample of the mainland gene pool — a **founder effect**. Even though the population grew large, drift during the bottleneck and subsequent generations could not restore alleles that were never present, so diversity remains lower than on the mainland.",
         },
@@ -2245,6 +2253,76 @@ export const lesson43: Lesson = {
               "Saying selection is the only force that changes allele frequencies — drift and gene flow demonstrably do too.",
             ],
             examinerNote: "M1 A1 (a), M1 A1 (b), M1 A1 (c), R1 A1 (d).",
+          },
+        },
+        {
+          id: "biohl-u4-evolutionary-forces-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Population Genetics: Hardy-Weinberg and Evolutionary Forces, the figure tabulates four recorded sample counts. Calculate the range, the mean count, and the percentage decrease from the first to the last sample.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded biological values",
+                columns: ["Sample", "Count", "Unit"],
+                rows: [
+                  ["Sample 1", "120", "individuals"],
+                  ["Sample 2", "80", "individuals"],
+                  ["Sample 3", "60", "individuals"],
+                  ["Sample 4", "40", "individuals"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Range of counts", answer: 80, unit: "individuals" },
+              { label: "Mean count", answer: 75, unit: "individuals" },
+              {
+                label: "Percentage decrease from first to last sample",
+                answer: 66.7,
+                tolerance: 0.1,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest count is $120$ and the smallest is $40$, so the range is $120 - 40 = 80$.",
+                working: "120 - 40 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(120 + 80 + 60 + 40)/4 = 300/4 = 75$.",
+                working: "\\frac{120+80+60+40}{4} = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(120 - 40)/120 \\times 100 = 66.7\\%$.",
+                working: "\\frac{120-40}{120} \\times 100 = 66.7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80$ individuals; $75$ individuals; $66.7\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

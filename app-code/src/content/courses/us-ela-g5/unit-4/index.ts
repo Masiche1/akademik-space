@@ -9,6 +9,7 @@ export const unit4: Unit = {
   id: "ela5-u4",
   code: "4",
   title: "Reading Informational Text",
-  description: "Cite textual evidence, determine main idea, analyze structure and integrate information from multiple sources.",
+  description:
+    "Cite textual evidence, determine main idea, analyze structure and integrate information from multiple sources.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45],
 };

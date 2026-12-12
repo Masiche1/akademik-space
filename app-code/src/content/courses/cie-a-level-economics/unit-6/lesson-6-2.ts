@@ -442,7 +442,10 @@ export const lesson62: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "government budget deficits only" },
-              { id: "b", text: "a self-reinforcing cycle of rising wages and prices" },
+              {
+                id: "b",
+                text: "a self-reinforcing cycle of rising wages and prices",
+              },
               { id: "c", text: "a fall in consumer demand" },
               { id: "d", text: "stable prices over time" },
             ],
@@ -784,7 +787,10 @@ export const lesson62: Lesson = {
               { id: "a", text: "a permanent skills mismatch" },
               { id: "b", text: "job losses caused by factory closures" },
               { id: "c", text: "unemployment that only occurs in winter" },
-              { id: "d", text: "the normal time spent searching for a job between jobs" },
+              {
+                id: "d",
+                text: "the normal time spent searching for a job between jobs",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -903,7 +909,10 @@ export const lesson62: Lesson = {
             choices: [
               { id: "a", text: "predictable seasonal demand patterns" },
               { id: "b", text: "a general fall in aggregate demand" },
-              { id: "c", text: "a mismatch between workers' skills or locations and available jobs" },
+              {
+                id: "c",
+                text: "a mismatch between workers' skills or locations and available jobs",
+              },
               { id: "d", text: "the normal time taken to find a job" },
             ],
             correctChoiceId: "c",

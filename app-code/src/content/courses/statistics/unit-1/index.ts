@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "stats-u1",
   code: "1",
   title: "Summarizing and Interpreting Data",
-  description: "Describe data with displays, measures of center and spread, and interpret distributions.",
+  description:
+    "Describe data with displays, measures of center and spread, and interpret distributions.",
   lessons: [lesson11, lesson12, lesson13],
 };

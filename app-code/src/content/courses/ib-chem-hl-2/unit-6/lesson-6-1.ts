@@ -48,14 +48,17 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "SN2 — concerted",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "In SN2, the nucleophile attacks the carbon from the opposite side to the leaving group in a single step. The transition state has five groups around carbon (trigonal bipyramidal). Rate = k[substrate][nucleophile] — depends on both. Favoured by primary substrates (less steric hindrance), strong nucleophiles, and polar aprotic solvents. The product undergoes inversion of configuration (Walden inversion).",
           },
           {
             heading: "SN1 — stepwise",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "In SN1, the leaving group departs first to form a planar carbocation intermediate, then the nucleophile attacks. Rate = k[substrate] — depends only on substrate. Favoured by tertiary substrates (stable carbocation), weak nucleophiles, and polar protic solvents. Because the carbocation is planar, attack can occur from either face → racemisation (mixture of enantiomers).",
           },
           {
             heading: "Comparing",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Primary halides → SN2. Tertiary halides → SN1. Secondary → either, depends on conditions. Strong nucleophile (CN$^-$, I$^-$) → SN2. Weak nucleophile (H$_2$O, ROH) → SN1. Polar aprotic solvent (acetone, DMSO) → SN2. Polar protic solvent (water, alcohol) → SN1.",
           },
         ],
@@ -76,6 +79,7 @@ export const lesson61: Lesson = {
         workedExample: {
           problem:
             "Predict whether 2-bromo-2-methylpropane reacts by SN1 or SN2 with water.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Tertiary substrate → stable carbocation → SN1. Water is a weak nucleophile → also favours SN1. Product: 2-methylpropan-2-ol (racemic if chiral).",
         },
@@ -859,14 +863,17 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Electrophilic addition",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Alkenes undergo electrophilic addition where the $\\pi$ bond breaks and two new $\\sigma$ bonds form. Mechanism: the alkene $\\pi$ electrons attack an electrophile (e.g. H$^+$ from HBr) forming a carbocation; then the nucleophile attacks the carbocation. Markovnikov's rule: the electrophile (H) adds to the carbon with more hydrogens, generating the more stable carbocation. Example: propene + HBr → 2-bromopropane (not 1-bromopropane).",
           },
           {
             heading: "Elimination reactions",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Elimination removes two groups from adjacent carbons to form a double bond. E2: concerted — base removes H$^+$ as leaving group departs (anti-periplanar required). E1: stepwise — leaving group leaves first forming carbocation, then base removes H$^+$. Zaitsev's rule: the more substituted (more stable) alkene is the major product. Example: 2-bromobutane + ethanolic KOH → but-2-ene (major) + but-1-ene (minor).",
           },
           {
             heading: "Addition vs elimination",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Addition: alkene + electrophile → single product with new $\\sigma$ bonds. Elimination: alkyl halide + base → alkene + HX. Conditions matter: aqueous KOH → substitution (alcohol); ethanolic KOH → elimination (alkene). Strong bulky base → elimination favoured over substitution.",
           },
         ],
@@ -889,6 +896,7 @@ export const lesson61: Lesson = {
         ],
         workedExample: {
           problem: "Predict the major product of propene reacting with HBr.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Markovnikov: H adds to C1 (more H's), Br adds to C2 → 2-bromopropane. Carbocation intermediate is secondary (more stable) at C2.",
         },
@@ -1651,6 +1659,26 @@ export const lesson61: Lesson = {
             commonErrors: [
               "Counting hydrogens on C2 itself — only β-carbons (C1 and C3) count.",
             ],
+          },
+        },
+        {
+          id: "chemhl-u6-addition-elimination-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Organic Reaction Types and Mechanisms, the figure tabulates four recorded concentrations. Calculate the range, the mean concentration, and the percentage decrease from the first to the last measurement.",
+          figure: { kind: "table", panels: [{ title: "Recorded chemical values", columns: ["Measurement", "Concentration", "Unit"], rows: [["Measurement 1", "0.200", "mol dm⁻³"], ["Measurement 2", "0.150", "mol dm⁻³"], ["Measurement 3", "0.100", "mol dm⁻³"], ["Measurement 4", "0.050", "mol dm⁻³"]] }] },
+          response: { type: "numeric", parts: [{ label: "Range of concentrations", answer: 0.15, unit: "mol dm⁻³" }, { label: "Mean concentration", answer: 0.125, tolerance: 0.001, unit: "mol dm⁻³" }, { label: "Percentage decrease from first to last measurement", answer: 75, unit: "%" }] },
+          markscheme: {
+            principles: [{ kind: "definition", name: "Descriptive statistics", statement: "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base." }],
+            steps: [
+              { reasoning: "The highest concentration is $0.200$ and the lowest is $0.050$, so the range is $0.150$ mol dm$^{-3}$.", working: "0.200 - 0.050 = 0.150", marks: 1, markCode: "M" },
+              { reasoning: "The mean is $(0.200 + 0.150 + 0.100 + 0.050)/4 = 0.125$ mol dm$^{-3}$.", working: "\\frac{0.200+0.150+0.100+0.050}{4} = 0.125", marks: 1, markCode: "M" },
+              { reasoning: "The decrease is $(0.200 - 0.050)/0.200 \\times 100 = 75.0\\%$.", working: "\\frac{0.200-0.050}{0.200} \\times 100 = 75.0", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$0.150$ mol dm$^{-3}$; $0.125$ mol dm$^{-3}$; $75.0\\%$",
+            commonErrors: ["Using the last value as the base for percentage decrease instead of the first value."],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "theatre-u4",
   code: "4",
   title: "Comparative Theatre Studies",
-  description: "Compare dramatic texts across genres, themes and critical frameworks to develop sophisticated analytical skills.",
+  description:
+    "Compare dramatic texts across genres, themes and critical frameworks to develop sophisticated analytical skills.",
   lessons: [lesson41, lesson42, lesson43],
 };

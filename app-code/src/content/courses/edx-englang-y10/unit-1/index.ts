@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "el10-u1",
   code: "1",
   title: "Paper 1 Section A: Non-fiction Reading",
-  description: "Retrieve information, explain writers' views, analyse language and structure, embed evidence and compare two non-fiction texts in the style of 4EA1 Paper 1 Section A.",
+  description:
+    "Retrieve information, explain writers' views, analyse language and structure, embed evidence and compare two non-fiction texts in the style of 4EA1 Paper 1 Section A.",
   lessons: [lesson11, lesson12, lesson13],
 };

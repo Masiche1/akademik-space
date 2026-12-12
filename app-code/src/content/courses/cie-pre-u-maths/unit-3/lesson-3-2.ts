@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson32: Lesson = {
   id: "cipum-u3-lesson-3-2",
@@ -45,14 +46,64 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Standard integrals",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Standard integrals",
+                  columns: ["$f(x)$", "$\\int f(x)\\,dx$"],
+                  rows: [
+                    ["$x^n$ ($n\\neq-1$)", "$\\frac{x^{n+1}}{n+1}+C$"],
+                    ["$\\frac1x$", "$\\ln|x|+C$"],
+                    ["$e^x$", "$e^x+C$"],
+                    ["$\\sin x$", "$-\\cos x+C$"],
+                    ["$\\cos x$", "$\\sin x+C$"],
+                  ],
+                },
+              ],
+            },
             body: "∫xⁿdx = xⁿ⁺¹/(n+1) + C (n ≠ −1); ∫1/x dx = ln|x| + C; ∫eˣdx = eˣ + C; ∫sin x dx = −cos x + C; ∫cos x dx = sin x + C; ∫sec²x dx = tan x + C. Always add +C for indefinite integrals — infinitely many antiderivatives differ by a constant.",
           },
           {
             heading: "Substitution",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Substitution $u=x^2$ in $\\int 2xe^{x^2}dx$",
+                  columns: ["Step", "Expression"],
+                  rows: [
+                    ["Let", "$u=x^2$, $du=2x\\,dx$"],
+                    ["Rewrite", "$\\int e^u\\,du$"],
+                    ["Integrate", "$e^u+C$"],
+                    ["Back-substitute", "$e^{x^2}+C$"],
+                  ],
+                },
+              ],
+            },
             body: "When an integral contains a composite function, substitute u = g(x) and du = g'(x)dx. Example: ∫2x·eˣ²dx — let u = x², du = 2xdx, giving ∫eᵘdu = eᵘ + C = eˣ² + C. Choose u to simplify — usually the inner function of a chain-rule pattern.",
           },
           {
             heading: "Definite integrals",
+            figure: graphFigure({
+              x: [0, 1.4],
+              y: [-0.5, 6],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [0.5, 1.25],
+                    [1, 5],
+                  ],
+                  label: "$y=3x^2+2x$",
+                },
+              ],
+              points: [{ at: [1, 0], label: "$x=1$" }],
+              caption: "$\\int_0^1(3x^2+2x)dx$ = signed area under the curve.",
+            }),
             body: "∫ₐᵇf(x)dx = F(b) − F(a) — the +C cancels. Geometrically it gives the **signed area** between the curve and x-axis: positive above, negative below. For area between two curves, integrate the upper minus the lower function over their intersection points.",
           },
         ],
@@ -71,9 +122,105 @@ export const lesson32: Lesson = {
           problem: "Evaluate $\\int_0^1 (3x^2 + 2x)\\,dx$.",
           solution:
             "$F(x) = x^3 + x^2$; $F(1) - F(0) = (1+1) - 0 = 2$. The integral equals 2.",
+          figure: graphFigure({
+            x: [0, 1.4],
+            y: [-0.5, 6],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [0.5, 1.25],
+                  [1, 5],
+                ],
+                label: "$y=3x^2+2x$",
+              },
+            ],
+            points: [{ at: [1, 0], label: "$F(1)-F(0)=2$" }],
+            caption: "Area under $y=3x^2+2x$ from $0$ to $1$ is $2$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u3-int-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Evaluate $\\int_1^2 \\frac{3}{x^2}\\,dx$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Working",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["Rewrite", "$3x^{-2}$"],
+                  ["Integrate", "$-3x^{-1}+C$"],
+                  ["Evaluate", "$F(2)-F(1)$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Integral", answer: 1.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Power rule",
+                statement: "$\\int x^n dx=\\frac{x^{n+1}}{n+1}+C$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\int 3x^{-2}dx=-3x^{-1}$; $F(2)-F(1)=-\\frac32-(-3)=\\frac32$.",
+                marks: 2,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $\\frac32$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$\\frac32$",
+          },
+        },
+        {
+          id: "cipum-u3-int-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "Use the substitution $u = \\ln x$ to evaluate $\\int_1^e \\frac{\\ln x}{x}\\,dx$.",
+          response: {
+            type: "numeric",
+            parts: [{ label: "Integral", answer: 0.5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Substitution",
+                statement: "$u=\\ln x$, $du=\\frac1x dx$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "When $x=1$, $u=0$; when $x=e$, $u=1$ → $\\int_0^1 u\\,du$.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\left[\\frac{u^2}{2}\\right]_0^1=\\frac12$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $\\frac12$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$\\frac12$",
+          },
+        },
         {
           id: "cipum-u3-int-q1",
           difficulty: "foundation",
@@ -233,13 +380,13 @@ export const lesson32: Lesson = {
               {
                 kind: "technique",
                 name: "Indefinite integration",
-                statement: "$\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$ for $n \\neq -1$.",
+                statement:
+                  "$\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$ for $n \\neq -1$.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "$\\int 3x^2\\,dx = x^3 + C$.",
+                reasoning: "$\\int 3x^2\\,dx = x^3 + C$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -295,7 +442,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\int x^3 dx = \\frac{x^4}{4}$; $\\int -4x\\,dx = -2x^2$.",
+                reasoning:
+                  "$\\int x^3 dx = \\frac{x^4}{4}$; $\\int -4x\\,dx = -2x^2$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -395,12 +543,14 @@ export const lesson32: Lesson = {
               {
                 kind: "technique",
                 name: "Area between curves",
-                statement: "Integrate (upper − lower) between intersection points.",
+                statement:
+                  "Integrate (upper − lower) between intersection points.",
               },
             ],
             steps: [
               {
-                reasoning: "Intersections: $x^2 = 2x \\Rightarrow x(x-2) = 0 \\Rightarrow x = 0, 2$.",
+                reasoning:
+                  "Intersections: $x^2 = 2x \\Rightarrow x(x-2) = 0 \\Rightarrow x = 0, 2$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -445,7 +595,8 @@ export const lesson32: Lesson = {
               {
                 kind: "property",
                 name: "Odd function symmetry",
-                statement: "The integral of an odd function over a symmetric interval is 0.",
+                statement:
+                  "The integral of an odd function over a symmetric interval is 0.",
               },
             ],
             steps: [
@@ -484,8 +635,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$[\\sin x]_0^{\\pi/2} = 1 - 0 = 1$.",
+                reasoning: "$[\\sin x]_0^{\\pi/2} = 1 - 0 = 1$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -552,7 +702,8 @@ export const lesson32: Lesson = {
               {
                 kind: "technique",
                 name: "u-substitution",
-                statement: "Choose $u$ so that $du$ absorbs the remaining factor.",
+                statement:
+                  "Choose $u$ so that $du$ absorbs the remaining factor.",
               },
             ],
             steps: [

@@ -232,7 +232,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "filling in missing parts of a shape" },
-              { id: "b", text: "separating an object (figure) from its background" },
+              {
+                id: "b",
+                text: "separating an object (figure) from its background",
+              },
               { id: "c", text: "grouping nearby items together" },
               { id: "d", text: "following smooth continuous lines" },
             ],
@@ -301,7 +304,10 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "far apart are ignored" },
               { id: "b", text: "on smooth lines are grouped" },
-              { id: "c", text: "close together are perceived as belonging together" },
+              {
+                id: "c",
+                text: "close together are perceived as belonging together",
+              },
               { id: "d", text: "that look similar are grouped" },
             ],
             correctChoiceId: "c",
@@ -334,7 +340,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "raw sensory data is processed upward only" },
-              { id: "b", text: "expectations and knowledge guide the interpretation of stimuli" },
+              {
+                id: "b",
+                text: "expectations and knowledge guide the interpretation of stimuli",
+              },
               { id: "c", text: "perception is purely reflexive" },
               { id: "d", text: "attention is divided across tasks" },
             ],
@@ -368,10 +377,19 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Top-down — because expectations guide reading" },
-              { id: "b", text: "Bottom-up — because you have no expectations or knowledge of the symbols" },
+              {
+                id: "a",
+                text: "Top-down — because expectations guide reading",
+              },
+              {
+                id: "b",
+                text: "Bottom-up — because you have no expectations or knowledge of the symbols",
+              },
               { id: "c", text: "Both equally — they never interact" },
-              { id: "d", text: "Neither — perception does not involve processing" },
+              {
+                id: "d",
+                text: "Neither — perception does not involve processing",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -395,8 +413,7 @@ export const lesson22: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "**(b)** Bottom-up — no expectations available",
+            finalAnswer: "**(b)** Bottom-up — no expectations available",
             commonErrors: ["Choosing top-down without justification."],
           },
         },
@@ -564,7 +581,8 @@ export const lesson22: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Top-down: expectations/knowledge guide interpretation.",
+                reasoning:
+                  "Top-down: expectations/knowledge guide interpretation.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -619,7 +637,8 @@ export const lesson22: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Any two: figure-ground, closure, proximity, similarity, continuity.",
+                reasoning:
+                  "Any two: figure-ground, closure, proximity, similarity, continuity.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -655,7 +674,8 @@ export const lesson22: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "Brain applies expectations/rules to ambiguous stimuli.",
+                reasoning:
+                  "Brain applies expectations/rules to ambiguous stimuli.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1006,10 +1026,19 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Ambiguous illusion — multiple interpretations" },
-              { id: "b", text: "Movement illusion — stationary appears moving" },
+              {
+                id: "a",
+                text: "Ambiguous illusion — multiple interpretations",
+              },
+              {
+                id: "b",
+                text: "Movement illusion — stationary appears moving",
+              },
               { id: "c", text: "Not an illusion at all" },
-              { id: "d", text: "Geometrical illusion — misjudgement of length" },
+              {
+                id: "d",
+                text: "Geometrical illusion — misjudgement of length",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1204,7 +1233,8 @@ export const lesson22: Lesson = {
               {
                 kind: "principle",
                 name: "Monocular cues",
-                statement: "Relative size, perspective, overlap, texture, aerial.",
+                statement:
+                  "Relative size, perspective, overlap, texture, aerial.",
               },
             ],
             steps: [
@@ -1300,7 +1330,8 @@ export const lesson22: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "Brain applies expectations/rules to ambiguous stimuli.",
+                reasoning:
+                  "Brain applies expectations/rules to ambiguous stimuli.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1311,7 +1342,8 @@ export const lesson22: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "(a) depth (b) binocular (c) monocular (d) types (e) why",
+            finalAnswer:
+              "(a) depth (b) binocular (c) monocular (d) types (e) why",
           },
         },
       ],

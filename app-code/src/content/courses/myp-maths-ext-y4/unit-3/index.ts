@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "mypme4-u3",
   code: "3",
   title: "Geometry, Trigonometry, Statistics and Probability",
-  description: "Work with 2D vectors and 3D trigonometry, apply linear programming and discrete mathematics to networks, and extend statistics and probability to regression, conditional probability and expected value.",
+  description:
+    "Work with 2D vectors and 3D trigonometry, apply linear programming and discrete mathematics to networks, and extend statistics and probability to regression, conditional probability and expected value.",
   lessons: [lesson31, lesson32, lesson33],
 };

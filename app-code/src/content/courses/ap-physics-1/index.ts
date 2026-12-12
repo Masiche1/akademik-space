@@ -9,7 +9,8 @@ export const apPhysics1: Course = {
   shortTitle: "AP Phys 1",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Kinematics and dynamics, energy and momentum, rotational motion, and waves and electricity — the algebra-based AP Physics 1 curriculum.",
+  description:
+    "Kinematics and dynamics, energy and momentum, rotational motion, and waves and electricity — the algebra-based AP Physics 1 curriculum.",
   units: [unit1, unit2, unit3],
   ap: { exam: "physics-1" },
 };

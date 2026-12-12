@@ -18,6 +18,17 @@ export const cieALevelMaths: Course = {
   framework: "Cambridge International Examinations — Mathematics 9709",
   description:
     "Cambridge A Level Mathematics 9709: functions and graphs, trigonometry, sequences and series, binomial expansion, differentiation, integration, coordinate geometry, vectors, probability and statistics, kinematics and numerical methods.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
   cie: { qualification: "a-level", subject: "mathematics-9709" },
 };

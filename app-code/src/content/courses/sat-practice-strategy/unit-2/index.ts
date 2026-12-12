@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "satp-u2",
   code: "2",
   title: "Section-Specific Strategy",
-  description: "Tactics for Reading & Writing and Math sections — question types, common traps, and approaches.",
+  description:
+    "Tactics for Reading & Writing and Math sections — question types, common traps, and approaches.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

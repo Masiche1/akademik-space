@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  titrationApparatusFigure,
+  titrationCurveFigure,
+  compareTables,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "ech10-u4-lesson-4-1",
@@ -34,10 +40,20 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Apparatus and technique",
+            figure: titrationApparatusFigure({
+              caption:
+                "Titration set-up: burette on the stand, pipetted analyte + indicator in the flask, read at eye level.",
+            }),
             body: "**Apparatus**: burette (unknown acid/alkali), pipette + filler (known volume of other), conical flask, white tile (see colour change), indicator (phenolphthalein/methyl orange).\n\n**Steps**: rinse burette with solution → fill above zero → remove funnel → note initial reading (eye level, bottom of meniscus) → pipette known volume into flask + indicator → add burette solution while swirling → near endpoint add dropwise → record final reading. **Concordant titres** within 0.1 cm³ — average them.",
           },
           {
             heading: "Calculations",
+            figure: titrationCurveFigure({
+              eqV: 20,
+              maxV: 30,
+              caption:
+                "Titration curve: the steep jump is the endpoint — use it to find the volume of titrant needed.",
+            }),
             body: "**Moles** = concentration × volume (dm³). At endpoint: moles acid = moles base (1:1). Calculate unknown concentration = moles ÷ volume.\n\n**Errors**: air bubbles in burette tip, parallax (read at angle), overshooting endpoint, unwashed apparatus (contamination), wrong indicator (endpoint ≠ neutralisation point for some).",
           },
         ],
@@ -54,6 +70,15 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "25.0 cm³ NaOH needs 20.0 cm³ of 0.100 mol/dm³ HCl. Find NaOH concentration.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Volume of NaOH", "25.0 cm³"],
+              ["Volume of HCl used", "20.0 cm³"],
+              ["Concentration of HCl", "0.100 mol/dm³"],
+            ],
+            { caption: "Data for the titration calculation." },
+          ),
           solution:
             "n(HCl) = 0.100 × 0.020 = 0.002 mol; n(NaOH) = 0.002; c = 0.002/0.025 = 0.080 mol/dm³.",
         },
@@ -239,10 +264,49 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Cation tests",
+            figure: compareTables(
+              {
+                title: "Flame tests",
+                columns: ["Ion", "Flame colour"],
+                rows: [
+                  ["Li⁺", "crimson"],
+                  ["Na⁺", "yellow"],
+                  ["K⁺", "lilac"],
+                  ["Ca²⁺", "brick-red"],
+                  ["Cu²⁺", "blue-green"],
+                ],
+              },
+              {
+                title: "NaOH / NH₃ precipitation",
+                columns: ["Ion", "Observation"],
+                rows: [
+                  ["Fe²⁺", "green ppt → brown"],
+                  ["Fe³⁺", "brown ppt"],
+                  ["Cu²⁺", "blue ppt"],
+                  ["Ca²⁺", "white ppt, insoluble in excess"],
+                ],
+              },
+              {
+                caption:
+                  "Cation identification: flame colour first, then confirm with NaOH or NH₃.",
+              },
+            ),
             body: "**Flame tests**: Li=crimson, Na=yellow, K=lilac, Ca=brick-red, Cu=blue-green. Clean wire + concentrated HCl each time.\n\n**Precipitation**: add NaOH — Fe²⁺ green→brown, Fe³⁺ brown, Cu²⁺ blue, Ca²⁺ white (insoluble in excess). Add NH₃ — Cu²⁺ deep blue solution, Fe³⁺ brown precipitate.",
           },
           {
             heading: "Anion tests",
+            figure: acctTable(
+              ["Anion", "Reagent", "Positive result"],
+              [
+                ["Cl⁻", "AgNO₃(aq)", "white ppt, dissolves in NH₃"],
+                ["Br⁻", "AgNO₃(aq)", "cream ppt, partial in NH₃"],
+                ["I⁻", "AgNO₃(aq)", "yellow ppt, insoluble in NH₃"],
+                ["SO₄²⁻", "BaCl₂(aq)", "white ppt insoluble in acid"],
+                ["CO₃²⁻", "dilute acid", "effervescence; CO₂ turns limewater milky"],
+                ["NO₃⁻", "NaOH + Al + heat", "ammonia gas — damp red litmus turns blue"],
+              ],
+              { caption: "Key anion tests and their positive results." },
+            ),
             body: "**Halides**: AgNO₃ — Cl⁻ white (soluble in NH₃), Br⁻ cream (partial in NH₃), I⁻ yellow (insoluble in NH₃). **Sulfate**: BaCl₂ → white BaSO₄ (insoluble in acid). **Carbonate**: dilute acid → effervescence (CO₂ turns limewater milky). **Nitrate**: NaOH + Al foil + heat → ammonia (turns damp red litmus blue).",
           },
         ],
@@ -259,6 +323,15 @@ export const lesson41: Lesson = {
         ],
         workedExample: {
           problem: "Solution + AgNO₃ → cream precipitate. What halide?",
+          figure: acctTable(
+            ["Halide ion", "AgNO₃(aq) precipitate"],
+            [
+              ["Cl⁻", "white (soluble in NH₃)"],
+              ["Br⁻", "cream (partially soluble in NH₃)"],
+              ["I⁻", "yellow (insoluble in NH₃)"],
+            ],
+            { caption: "Silver halide precipitate colours." },
+          ),
           solution: "Bromide — cream AgBr.",
         },
       },
@@ -431,6 +504,71 @@ export const lesson41: Lesson = {
             finalAnswer:
               "(a) flame+NaOH (b) AgNO₃/BaCl₂/acid (c) Cu²⁺ blue flame/ppt, Cl⁻ white AgCl",
             commonErrors: ["Random tests.", "No systematic approach."],
+          },
+        },
+        {
+          id: "ech10-u4-qualitative-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows the results of tests carried out on four unknown solutions, W, X, Y and Z.\n\n(i) Identify the cation present in solution W.\n\n(ii) Identify the anion present in solution Y.\n\n(iii) Explain how you would confirm the identity of the anion in solution Z.",
+          figure: acctTable(
+            ["Solution", "Flame colour", "NaOH(aq)", "AgNO₃(aq)", "Dilute acid"],
+            [
+              ["W", "lilac", "no ppt", "no ppt", "no reaction"],
+              ["X", "brick-red", "white ppt, insoluble in excess", "no ppt", "no reaction"],
+              ["Y", "no colour", "no ppt", "cream ppt", "no reaction"],
+              ["Z", "no colour", "no ppt", "white ppt", "effervescence; limewater goes milky"],
+            ],
+            {
+              caption:
+                "Test results for four unknown solutions — flame, NaOH, AgNO₃ and dilute acid.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Qualitative analysis",
+                statement:
+                  "Flame colours identify some cations; NaOH gives characteristic precipitates; AgNO₃ identifies halides; acid tests for carbonate.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(i) Lilac flame = K⁺. No precipitate with NaOH is consistent with K⁺.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "(ii) Cream precipitate with AgNO₃ = Br⁻ (bromide).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "(iii) White AgCl-like ppt plus CO₂ effervescence = carbonate present; confirm by bubbling the gas through limewater (milky) or adding BaCl₂ after acidifying — BaCO₃ white ppt insoluble in acid.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "(iii) Must give a specific confirmatory test, not just 'test again'.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer:
+              "(i) K⁺ (ii) Br⁻ (iii) carbonate — confirm with limewater or BaCl₂ test.",
+            commonErrors: [
+              "Identifying W as Ca²⁺ — brick-red, not lilac, is the Ca flame.",
+              "Saying Y contains Cl⁻ — Cl⁻ gives a white, not cream, ppt.",
+              "Describing the carbonate test without naming the gas or limewater.",
+            ],
+            examinerNote:
+              "Accept 'potassium' and 'bromide' names. In (iii) allow any valid carbonate confirmation (limewater, BaCl₂ after acidification, or thermal decomposition).",
           },
         },
       ],

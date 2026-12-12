@@ -12,6 +12,16 @@ export const unit2: Unit = {
   id: "olm-u2",
   code: "2",
   title: "Algebra and Graphs",
-  description: "Expressions, equations, inequalities, formulae, sequences, algebraic fractions, indices, proportion, functions and graph sketching.",
-  lessons: [lesson21, lesson22, lesson23, lesson24, lesson25, lesson26, lesson27, lesson28],
+  description:
+    "Expressions, equations, inequalities, formulae, sequences, algebraic fractions, indices, proportion, functions and graph sketching.",
+  lessons: [
+    lesson21,
+    lesson22,
+    lesson23,
+    lesson24,
+    lesson25,
+    lesson26,
+    lesson27,
+    lesson28,
+  ],
 };

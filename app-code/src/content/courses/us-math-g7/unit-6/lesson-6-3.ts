@@ -51,6 +51,28 @@ export const lesson63: Lesson = {
           },
           {
             heading: "Common problem types",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Situation to equation",
+                  columns: ["Type", "Equation"],
+                  rows: [
+                    ["Age: father is $3$ times son, sum $48$", "$3x + x = 48$"],
+                    [
+                      "Consecutive integers sum to $45$",
+                      "$x + (x+1) + (x+2) = 45$",
+                    ],
+                    [
+                      "Perimeter $30$, length $3$ more than width",
+                      "$2(l + w) = 30$, $l = w + 3$",
+                    ],
+                  ],
+                },
+              ],
+              caption:
+                "Choose variables, then translate the words into an equation.",
+            },
             body: "**Age problems**: 'A father is 3 times as old as his son. Together they are 48.' → $3x + x = 48$ → $x = 12$ (son), $3x = 36$ (father). **Consecutive integers**: 'Three consecutive integers sum to 45.' → $x + (x+1) + (x+2) = 45$ → $x = 14$. **Perimeter problems**: 'A rectangle's perimeter is 30; length is 3 more than width.' → $2(l + w) = 30$, $l = w + 3$.",
           },
           {
@@ -75,6 +97,21 @@ export const lesson63: Lesson = {
         workedExample: {
           problem:
             "A number increased by 7 is 3 times the number. Find the number.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving $n + 7 = 3n$",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Write equation", "$n + 7 = 3n$"],
+                  ["Subtract $n$", "$7 = 2n$"],
+                  ["Divide by $2$", "$n = 3.5$"],
+                ],
+              },
+            ],
+            caption: "Check: $3.5 + 7 = 10.5 = 3(3.5)$ ✓",
+          },
           solution:
             "Let $n$ be the number: $n + 7 = 3n$. Subtract $n$: $7 = 2n$. Divide by $2$: $n = 3.5$. Check: $3.5 + 7 = 10.5 = 3(3.5)$ ✓.",
         },
@@ -288,6 +325,76 @@ export const lesson63: Lesson = {
               "Part (c) assumes $\\$8.00$ total for $12$ items to get integer answer.",
           },
         },
+        {
+          id: "m7-u6-equations-context-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table matches each situation to an equation. Which row has the WRONG equation?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Situation to equation",
+                columns: ["Situation", "Equation"],
+                rows: [
+                  [
+                    "Three consecutive integers sum to $45$",
+                    "$x + (x+1) + (x+2) = 45$",
+                  ],
+                  [
+                    "A number plus $7$ equals $3$ times the number",
+                    "$n + 7 = 3n$",
+                  ],
+                  [
+                    "Taxi: $\\$3$ plus $\\$2.50$ per mile costs $\\$13$",
+                    "$3 + 2.50m = 13$",
+                  ],
+                  ["Two consecutive even integers sum to $34$", "$x + x = 34$"],
+                ],
+              },
+            ],
+            caption: "Consecutive even integers differ by $2$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Row 1" },
+              { id: "b", text: "Row 2" },
+              { id: "c", text: "Row 3" },
+              { id: "d", text: "Row 4" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Equation setup",
+                statement:
+                  "Consecutive even integers are $x$ and $x + 2$, not $x$ and $x$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Row 4 should be $x + (x + 2) = 34$, giving $x = 16$; $x + x = 34$ gives $x = 17$, which is not even consecutive.",
+                working: "x+(x+2)=34 \\Rightarrow x=16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Rows 1–3 are correct translations.",
+                working: "\\text{Rows 1–3 correct}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(d)** Row 4 — it should be $x + (x + 2) = 34$",
+            commonErrors: [
+              "Forgetting that consecutive even integers differ by $2$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -299,6 +406,22 @@ export const lesson63: Lesson = {
         sections: [
           {
             heading: "When to use inequalities",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Words to inequalities",
+                  columns: ["Phrase", "Inequality"],
+                  rows: [
+                    ["At least $80$ points", "$x \\ge 80$"],
+                    ["No more than $\\$50$", "$x \\le 50$"],
+                    ["Between $10$ and $20$ students", "$10 \\le x \\le 20$"],
+                  ],
+                },
+              ],
+              caption:
+                "'At least' and 'between' include the endpoints; use $\\ge$ and $\\le$.",
+            },
             body: "Use inequalities when the situation involves 'at least', 'at most', 'no more than', 'no less than', or 'between'. 'A student needs at least $80$ points to pass' → $x \\geq 80$. 'The budget allows no more than $\\$50$' → $x \\leq 50$. 'Between $10$ and $20$ students' → $10 \\leq x \\leq 20$.",
           },
           {
@@ -318,6 +441,22 @@ export const lesson63: Lesson = {
         workedExample: {
           problem:
             "A car rental costs $\\$30$ plus $\\$0.25$ per mile. If the total cost must be no more than $\\$60$, how many miles can be driven?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rental cost limit",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Base cost", "$\\$30$"],
+                  ["Cost per mile", "$\\$0.25$"],
+                  ["Maximum total", "$\\$60$"],
+                  ["Inequality", "$30 + 0.25m \\le 60$"],
+                ],
+              },
+            ],
+            caption: "'No more than' becomes $\\le$.",
+          },
           solution:
             "$30 + 0.25m \\leq 60$ → $0.25m \\leq 30$ → $m \\leq 120$. The car can be driven up to $120$ miles.",
         },
@@ -533,6 +672,60 @@ export const lesson63: Lesson = {
             commonErrors: ["In (b), dividing by $3$ before adding scores."],
           },
         },
+        {
+          id: "m7-u6-inequalities-context-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a streaming plan's costs. If the monthly bill must be no more than $\\$18$, what is the maximum number of movies that can be rented?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Streaming plan",
+                columns: ["Item", "Cost"],
+                rows: [
+                  ["Monthly fee", "$\\$6$"],
+                  ["Per movie rental", "$\\$3$"],
+                  ["Budget limit", "$\\$18$"],
+                ],
+              },
+            ],
+            caption: "Set up $6 + 3m \\le 18$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Max movies", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Inequality modeling",
+                statement: "'No more than' gives $\\le$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Write the inequality: $6 + 3m \\le 18$ → $3m \\le 12$ → $m \\le 4$.",
+                working: "6+3m \\le 18 \\Rightarrow m \\le 4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Interpret: at most $4$ movies.",
+                working: "m_{\\max}=4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$4$ movies",
+            commonErrors: [
+              "Using $=$ instead of $\\le$ and ignoring the budget limit.",
+              "Subtracting $6$ from $18$ incorrectly.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -548,6 +741,22 @@ export const lesson63: Lesson = {
           },
           {
             heading: "Equations with variables on both sides",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Solving $3x + 2 = x + 10$",
+                  columns: ["Step", "Equation"],
+                  rows: [
+                    ["Original", "$3x + 2 = x + 10$"],
+                    ["Subtract $x$", "$2x + 2 = 10$"],
+                    ["Subtract $2$", "$2x = 8$"],
+                    ["Divide by $2$", "$x = 4$"],
+                  ],
+                },
+              ],
+              caption: "Collect the variable terms on one side first.",
+            },
             body: "For $3x + 2 = x + 10$: subtract $x$ from both sides: $2x + 2 = 10$. Subtract $2$: $2x = 8$. Divide by $2$: $x = 4$. Check: $3(4) + 2 = 14$ and $4 + 10 = 14$ ✓.",
           },
           {
@@ -571,6 +780,21 @@ export const lesson63: Lesson = {
         ],
         workedExample: {
           problem: "Solve $3(x - 2) = 2x + 5$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving steps",
+                columns: ["Step", "Equation"],
+                rows: [
+                  ["Distribute", "$3x - 6 = 2x + 5$"],
+                  ["Subtract $2x$", "$x - 6 = 5$"],
+                  ["Add $6$", "$x = 11$"],
+                ],
+              },
+            ],
+            caption: "Check: $3(11-2) = 27 = 2(11)+5$ ✓",
+          },
           solution:
             "Distribute: $3x - 6 = 2x + 5$. Subtract $2x$: $x - 6 = 5$. Add $6$: $x = 11$. Check: $3(11-2) = 27$ and $2(11)+5 = 27$ ✓.",
         },
@@ -745,6 +969,67 @@ export const lesson63: Lesson = {
             ],
             finalAnswer: "(a) $x = 7$ (b) $x = 6$ (c) $x = 3$ (d) $x = 1$",
             commonErrors: ["In (d), arithmetic error in distribution."],
+          },
+        },
+        {
+          id: "m7-u6-equation-strategies-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the first step of solving four equations with variables on both sides. Which first step is WRONG?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "First step of each solution",
+                columns: ["Equation", "First step"],
+                rows: [
+                  ["$3x + 2 = x + 10$", "$2x + 2 = 10$"],
+                  ["$5x - 1 = 2x + 8$", "$3x - 1 = 8$"],
+                  ["$4x + 3 = x - 6$", "$3x + 3 = -6$"],
+                  ["$2x + 5 = 6x - 7$", "$8x + 5 = -7$"],
+                ],
+              },
+            ],
+            caption:
+              "Subtract the same $x$-term from BOTH sides to collect variables.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Row 1" },
+              { id: "b", text: "Row 2" },
+              { id: "c", text: "Row 3" },
+              { id: "d", text: "Row 4" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Variables on both sides",
+                statement:
+                  "Whatever is subtracted from one side must be subtracted from the other.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "For $2x + 5 = 6x - 7$, subtracting $2x$ from both sides gives $5 = 4x - 7$ (or $-4x + 5 = -7$ if subtracting $6x$). Adding $6x$ to only the left side gives the incorrect $8x + 5 = -7$.",
+                working: "2x+5=6x-7 \\Rightarrow 5=4x-7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Rows 1–3 correctly subtract the smaller $x$-term from both sides.",
+                working: "\\text{Rows 1–3 correct}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(d)** Row 4 — $6x$ was added to only one side",
+            commonErrors: ["Operating on only one side of the equation."],
           },
         },
       ],

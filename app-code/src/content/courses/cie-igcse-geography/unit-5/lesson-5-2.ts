@@ -296,7 +296,10 @@ export const lesson52: Lesson = {
             choices: [
               { id: "a", text: "Cliffs collapse instantly" },
               { id: "b", text: "Beaches are widened" },
-              { id: "c", text: "Air in cracks is compressed and water forced into rock" },
+              {
+                id: "c",
+                text: "Air in cracks is compressed and water forced into rock",
+              },
               { id: "d", text: "Sediment is carried along the coast" },
             ],
             correctChoiceId: "c",

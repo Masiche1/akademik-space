@@ -22,10 +22,38 @@ export const lesson43: Lesson = {
           {
             heading: "Tally charts",
             body: "A tally chart counts things quickly. Make a mark (|) for each one you count. Every fifth mark, draw a line through the four — this makes counting easier. At the end, count the groups of five and any extra marks to get the total.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Colour", "Tally", "Total"],
+                  rows: [
+                    ["Red", "||||| ||", "7"],
+                    ["Blue", "||||| |||||", "10"],
+                  ],
+                },
+              ],
+              caption: "A crossed group of 5 plus extra marks.",
+            },
           },
           {
             heading: "Pictograms",
             body: "A pictogram uses pictures or symbols instead of numbers — one picture might mean 1, or might mean 5 (check the key!). Each row shows a category and how many symbols it has. Pictograms make data easy to compare at a glance.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Favourite pets",
+                  columns: ["Pet", "Symbols"],
+                  rows: [
+                    ["Cats", "5"],
+                    ["Dogs", "3"],
+                    ["Fish", "2"],
+                  ],
+                },
+              ],
+              caption: "Key: each symbol stands for 2 children.",
+            },
           },
         ],
         keyFormulas: [
@@ -35,8 +63,19 @@ export const lesson43: Lesson = {
           },
         ],
         workedExample: {
-          problem: "In a tally chart, a row shows . How many is that?",
+          problem:
+            "In a tally chart, a row shows ||||| |||||. How many is that?",
           solution: "10 — two groups of 5.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Fruit", "Tally", "Total"],
+                rows: [["Apples", "||||| |||||", "10"]],
+              },
+            ],
+            caption: "Two groups of 5 make 10.",
+          },
         },
       },
       questions: [
@@ -162,6 +201,52 @@ export const lesson43: Lesson = {
             commonErrors: ["No method."],
           },
         },
+        {
+          id: "edpm1-u4-data-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The pictogram shows favourite drinks. The key says 1 cup = 3 children. How many children chose Juice?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite drinks",
+                columns: ["Drink", "Cups"],
+                rows: [
+                  ["Water", "6"],
+                  ["Juice", "4"],
+                  ["Milk", "3"],
+                ],
+              },
+            ],
+            caption: "Key: 1 cup = 3 children.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Children choosing juice", answer: 12, tolerance: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Pictograms",
+                statement: "Juice has 4 cups; 4 × 3 = 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Find Juice (4 cups) in the table and multiply by the key: 4 × 3 = 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "12 children",
+            commonErrors: ["Answering 4 — forgetting the key."],
+          },
+        },
       ],
     },
     {
@@ -177,6 +262,19 @@ export const lesson43: Lesson = {
           {
             heading: "Fair testing",
             body: "A fair test changes only one thing at a time. To see which cup holds more, use same-size cups and same liquid — only change the cup shape. Record what you did and what happened so someone else could repeat it.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Keep the same", "Change"],
+                  rows: [
+                    ["Liquid type", "Cup shape"],
+                    ["Pouring method", "Cup size"],
+                  ],
+                },
+              ],
+              caption: "A fair test changes only one thing.",
+            },
           },
         ],
         keyFormulas: [],
@@ -184,6 +282,20 @@ export const lesson43: Lesson = {
           problem: "Investigate: does a longer ramp make a toy car go faster?",
           solution:
             "Change only ramp length; keep car and ramp surface the same; time the car.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Variable", "In the test"],
+                rows: [
+                  ["Ramp length", "Changed"],
+                  ["Toy car", "Same car"],
+                  ["Ramp surface", "Same surface"],
+                ],
+              },
+            ],
+            caption: "Only the ramp length changes.",
+          },
         },
       },
       questions: [
@@ -315,6 +427,55 @@ export const lesson43: Lesson = {
             commonErrors: ["Ignoring results."],
           },
         },
+        {
+          id: "edpm1-u4-inv-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows a test about paper planes. Which variable is being changed?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Variable", "In the test"],
+                rows: [
+                  ["Paper type", "Same paper"],
+                  ["Throwing arm", "Changed: right vs left"],
+                  ["Wind", "No wind"],
+                ],
+              },
+            ],
+            caption: "Everything stays the same except one thing.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Paper type" },
+              { id: "b", text: "Wind" },
+              { id: "c", text: "Throwing arm" },
+              { id: "d", text: "Nothing" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Fair test",
+                statement: "Only one variable changes.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The table shows 'throwing arm' is changed while everything else stays the same.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Throwing arm",
+            commonErrors: ["Choosing a variable marked 'same'."],
+          },
+        },
       ],
     },
     {
@@ -326,10 +487,40 @@ export const lesson43: Lesson = {
           {
             heading: "Number skills",
             body: "Count to 100, place value (tens and ones), add and subtract within 20, number bonds, multiply and divide with 2, 5 and 10 tables, halves and quarters, odd and even.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Number skill", "Example"],
+                  rows: [
+                    ["Place value", "34 = 3 tens + 4 ones"],
+                    ["Addition", "9 + 6 = 15"],
+                    ["Number bonds", "7 + 3 = 10"],
+                    ["Fractions", "Half of 8 = 4"],
+                  ],
+                },
+              ],
+              caption: "Key Year 1 number skills.",
+            },
           },
           {
             heading: "Other skills",
             body: "Shapes (2D and 3D), position and direction, measure (length, height, mass), time, money, patterns, data handling and problem solving. Practise regularly to build fluency.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Other skill", "Example"],
+                  rows: [
+                    ["Shape", "A square has 4 sides"],
+                    ["Measure", "A pencil is 10 cm long"],
+                    ["Time", "Half past 3"],
+                    ["Money", "50p + 20p = 70p"],
+                  ],
+                },
+              ],
+              caption: "Other Year 1 maths skills.",
+            },
           },
         ],
         keyFormulas: [],
@@ -337,6 +528,21 @@ export const lesson43: Lesson = {
           problem: "List the main Year 1 maths topics.",
           solution:
             "Number, fractions, shape, measure, time, money, patterns, data.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Topic area", "Includes"],
+                rows: [
+                  ["Number", "Counting, place value, + and -"],
+                  ["Fractions", "Halves and quarters"],
+                  ["Shape & measure", "2D/3D shapes, length, mass"],
+                  ["Data & patterns", "Tally charts, pictograms, sequences"],
+                ],
+              },
+            ],
+            caption: "The main Year 1 maths topics.",
+          },
         },
       },
       questions: [
@@ -465,6 +671,50 @@ export const lesson43: Lesson = {
             ],
             finalAnswer: "Catches errors+example+confidence",
             commonErrors: ["No example."],
+          },
+        },
+        {
+          id: "edpm1-u4-sum-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "Look at the table of Year 1 number skills. How many skills are listed?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Number skill"],
+                rows: [
+                  ["Place value"],
+                  ["Addition"],
+                  ["Number bonds"],
+                  ["Fractions"],
+                ],
+              },
+            ],
+            caption: "Four number skills from the summary.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number of skills", answer: 4, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading tables",
+                statement: "Count the rows.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The table has 4 rows: place value, addition, number bonds, fractions.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Counting the columns instead of the rows."],
           },
         },
       ],

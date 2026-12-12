@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Materials, Forces, Sound and Earth & Space",
   description:
     "States of matter and material changes, magnets and forces, sound properties, and Earth's movements and the solar system.",
-  lessons: [lesson311, lesson312, lesson313, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson311,
+    lesson312,
+    lesson313,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

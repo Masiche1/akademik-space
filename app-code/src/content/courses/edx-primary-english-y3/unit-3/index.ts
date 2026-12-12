@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Writing and Composition",
   description:
     "Paragraphs and structure, planning, grammar and word choice, story writing, and editing and revising.",
-  lessons: [lesson91, lesson92, lesson93, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson91,
+    lesson92,
+    lesson93,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

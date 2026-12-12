@@ -9,6 +9,7 @@ export const unit8: Unit = {
   id: "ela0-u8",
   code: "8",
   title: "Integrated Review",
-  description: "Mixed review of reading literature, informational text, writing (opinion, narrative, informational) and language.",
+  description:
+    "Mixed review of reading literature, informational text, writing (opinion, narrative, informational) and language.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85],
 };

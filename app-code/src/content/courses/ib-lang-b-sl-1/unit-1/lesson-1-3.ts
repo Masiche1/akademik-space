@@ -7,18 +7,43 @@ export const lesson13: Lesson = {
   goal: "I CAN learn vocabulary in context, use word families, and infer meaning of unknown words from clues.",
   standards: ["Vocabulary", "Inference", "Comprehension", "Language B SL"],
   vocabulary: [
-    { term: "Word family", definition: "A group of related words sharing a root, e.g. 'decide', 'decision', 'decisive'." },
-    { term: "Collocation", definition: "Words that naturally go together, e.g. 'make a decision' not 'do a decision'." },
-    { term: "Context clue", definition: "Surrounding words or examples that reveal the meaning of an unknown word." },
-    { term: "Register of a word", definition: "The formality level of a word — 'kids' vs 'children', 'buy' vs 'purchase'." },
-    { term: "False friend", definition: "A word that looks like a word in your language but has a different meaning." },
-    { term: "Connotation", definition: "The feeling or association a word carries beyond its dictionary meaning." },
+    {
+      term: "Word family",
+      definition:
+        "A group of related words sharing a root, e.g. 'decide', 'decision', 'decisive'.",
+    },
+    {
+      term: "Collocation",
+      definition:
+        "Words that naturally go together, e.g. 'make a decision' not 'do a decision'.",
+    },
+    {
+      term: "Context clue",
+      definition:
+        "Surrounding words or examples that reveal the meaning of an unknown word.",
+    },
+    {
+      term: "Register of a word",
+      definition:
+        "The formality level of a word — 'kids' vs 'children', 'buy' vs 'purchase'.",
+    },
+    {
+      term: "False friend",
+      definition:
+        "A word that looks like a word in your language but has a different meaning.",
+    },
+    {
+      term: "Connotation",
+      definition:
+        "The feeling or association a word carries beyond its dictionary meaning.",
+    },
   ],
   concepts: [
     {
       id: "langb-u1-vocab-building",
       title: "Building vocabulary systematically",
-      skill: "Learn words in context, organise them by word families and collocations, and record them for review.",
+      skill:
+        "Learn words in context, organise them by word families and collocations, and record them for review.",
       lesson: {
         sections: [
           {
@@ -35,12 +60,22 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Word family", statement: "Root + prefixes/suffixes = multiple forms: act -> active, action, actor, activity" },
-          { name: "Collocation", statement: "Fixed word partners must be learned as chunks: 'make a decision'" },
+          {
+            name: "Word family",
+            statement:
+              "Root + prefixes/suffixes = multiple forms: act -> active, action, actor, activity",
+          },
+          {
+            name: "Collocation",
+            statement:
+              "Fixed word partners must be learned as chunks: 'make a decision'",
+          },
         ],
         workedExample: {
-          problem: "You meet 'The committee reached a unanimous decision.' How can you expand this into vocabulary learning?",
-          solution: "Record 'decision' with its family (decide, decisive, decidedly), the collocation 'reach/make a decision', and the context sentence. One encounter yields a whole word family plus a collocation.",
+          problem:
+            "You meet 'The committee reached a unanimous decision.' How can you expand this into vocabulary learning?",
+          solution:
+            "Record 'decision' with its family (decide, decisive, decidedly), the collocation 'reach/make a decision', and the context sentence. One encounter yields a whole word family plus a collocation.",
         },
       },
       questions: [
@@ -61,14 +96,30 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word family", statement: "A set of words sharing a root, e.g. decide/decision/decisive." },
+              {
+                kind: "definition",
+                name: "Word family",
+                statement:
+                  "A set of words sharing a root, e.g. decide/decision/decisive.",
+              },
             ],
             steps: [
-              { reasoning: "Word families group forms derived from the same base word.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Word families group forms derived from the same base word.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Related words sharing a common root",
-            commonErrors: ["Confusing word families with synonyms or rhyming words."],
+            commonErrors: [
+              "Confusing word families with synonyms or rhyming words.",
+            ],
           },
         },
         {
@@ -79,14 +130,35 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary recording", statement: "Word + example sentence + word family/collocation maximises retention." },
+              {
+                kind: "skill",
+                name: "Vocabulary recording",
+                statement:
+                  "Word + example sentence + word family/collocation maximises retention.",
+              },
             ],
             steps: [
-              { reasoning: "The word itself with its part of speech and translation if needed.", marks: 1, markCode: "M" },
-              { reasoning: "An example sentence showing the word in real context.", marks: 1, markCode: "M" },
-              { reasoning: "Related forms or collocations, e.g. word family members and typical word partners.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The word itself with its part of speech and translation if needed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "An example sentence showing the word in real context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Related forms or collocations, e.g. word family members and typical word partners.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Word + part of speech, example sentence, word family/collocations.",
+            finalAnswer:
+              "Word + part of speech, example sentence, word family/collocations.",
             commonErrors: ["Recording only the translation with no context."],
           },
         },
@@ -104,16 +176,44 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Context clues", statement: "Nearby words like 'although', 'steep', 'cold' and 'promise' reveal meaning without a dictionary." },
+              {
+                kind: "skill",
+                name: "Context clues",
+                statement:
+                  "Nearby words like 'although', 'steep', 'cold' and 'promise' reveal meaning without a dictionary.",
+              },
             ],
             steps: [
-              { reasoning: "'Pressed on' means continued walking despite difficulty.", marks: 1, markCode: "M" },
-              { reasoning: "Clue 1: 'although the path was steep and the weather turned cold' signals an obstacle being overcome.", marks: 1, markCode: "M" },
-              { reasoning: "Clue 2: 'driven by the promise of a clear view' shows motivation to continue.", marks: 1, markCode: "M" },
-              { reasoning: "Inference combines obstacle + motivation to deduce 'kept going'.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'Pressed on' means continued walking despite difficulty.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Clue 1: 'although the path was steep and the weather turned cold' signals an obstacle being overcome.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Clue 2: 'driven by the promise of a clear view' shows motivation to continue.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Inference combines obstacle + motivation to deduce 'kept going'.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "'Pressed on' = continued despite difficulty; clues are the obstacles (steep, cold) and the motivation (clear view).",
-            commonErrors: ["Guessing meaning from the word alone without using surrounding clues."],
+            finalAnswer:
+              "'Pressed on' = continued despite difficulty; clues are the obstacles (steep, cold) and the motivation (clear view).",
+            commonErrors: [
+              "Guessing meaning from the word alone without using surrounding clues.",
+            ],
           },
         },
         {
@@ -122,26 +222,89 @@ export const lesson13: Lesson = {
           totalMarks: 7,
           stem: "You encounter the word 'reluctant' in a text: 'She was reluctant to leave the party.'",
           parts: [
-            { label: "a", prompt: "Infer its meaning from context and give a simple definition.", marks: 2 },
-            { label: "b", prompt: "List two other words from the same word family or with similar meaning.", marks: 2 },
-            { label: "c", prompt: "Write an original sentence using 'reluctant' correctly, and explain why your sentence shows understanding.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Infer its meaning from context and give a simple definition.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "List two other words from the same word family or with similar meaning.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write an original sentence using 'reluctant' correctly, and explain why your sentence shows understanding.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Deep vocabulary learning", statement: "Infer meaning, extend with word family/synonyms, then produce in a correct original sentence." },
+              {
+                kind: "skill",
+                name: "Deep vocabulary learning",
+                statement:
+                  "Infer meaning, extend with word family/synonyms, then produce in a correct original sentence.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Context shows she did not want to leave — 'reluctant' means unwilling or hesitant.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Accurate definition given.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Any two of: hesitation, unwillingness, loath, disinclined.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Both words relevant and correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Original sentence uses 'reluctant' in a correct pattern, e.g. 'reluctant to + verb'.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Sentence shows the word's meaning of unwillingness/hesitation.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Explanation demonstrates awareness of meaning and usage.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Context shows she did not want to leave — 'reluctant' means unwilling or hesitant.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Accurate definition given.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Any two of: hesitation, unwillingness, loath, disinclined.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Both words relevant and correct.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Original sentence uses 'reluctant' in a correct pattern, e.g. 'reluctant to + verb'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Sentence shows the word's meaning of unwillingness/hesitation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Explanation demonstrates awareness of meaning and usage.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Unwilling/hesitant, inferred from not wanting to leave. (b) e.g. hesitant, unwilling. (c) Correct original sentence + explanation.",
-            commonErrors: ["Using the word in a grammatically wrong pattern, e.g. 'reluctant of leaving'."],
+            finalAnswer:
+              "(a) Unwilling/hesitant, inferred from not wanting to leave. (b) e.g. hesitant, unwilling. (c) Correct original sentence + explanation.",
+            commonErrors: [
+              "Using the word in a grammatically wrong pattern, e.g. 'reluctant of leaving'.",
+            ],
           },
         },
         {
@@ -154,21 +317,36 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "A word's dictionary translation only" },
               { id: "b", text: "Any two words that rhyme" },
-              { id: "c", text: "Words that naturally combine, such as 'make a decision'" },
+              {
+                id: "c",
+                text: "Words that naturally combine, such as 'make a decision'",
+              },
               { id: "d", text: "A list of antonyms" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collocation", statement: "A natural fixed combination of words used together." },
+              {
+                kind: "definition",
+                name: "Collocation",
+                statement:
+                  "A natural fixed combination of words used together.",
+              },
             ],
             steps: [
-              { reasoning: "Collocations are conventional word partnerships.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Collocations are conventional word partnerships.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (b) is correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "**(c)** Words that naturally combine, such as 'make a decision'",
-            commonErrors: ["Confusing collocations with synonyms or word families."],
+            finalAnswer:
+              "**(c)** Words that naturally combine, such as 'make a decision'",
+            commonErrors: [
+              "Confusing collocations with synonyms or word families.",
+            ],
           },
         },
         {
@@ -188,14 +366,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word family", statement: "Related forms share a root and often different suffixes or prefixes." },
+              {
+                kind: "definition",
+                name: "Word family",
+                statement:
+                  "Related forms share a root and often different suffixes or prefixes.",
+              },
             ],
             steps: [
-              { reasoning: "'create' forms share the root 'creat-'.", marks: 1, markCode: "M" },
+              {
+                reasoning: "'create' forms share the root 'creat-'.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (b) is correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "**(d)** create, creative, creation, creativity",
-            commonErrors: ["Grouping related meanings without shared word forms."],
+            commonErrors: [
+              "Grouping related meanings without shared word forms.",
+            ],
           },
         },
         {
@@ -209,20 +398,35 @@ export const lesson13: Lesson = {
               { id: "a", text: "Lists cannot contain new words" },
               { id: "b", text: "Isolated words are always false friends" },
               { id: "c", text: "Context removes the need to learn meaning" },
-              { id: "d", text: "Context shows meaning, usage, collocations and memory hooks" },
+              {
+                id: "d",
+                text: "Context shows meaning, usage, collocations and memory hooks",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Contextual learning", statement: "Sentences reveal meaning and usage that lists alone cannot." },
+              {
+                kind: "principle",
+                name: "Contextual learning",
+                statement:
+                  "Sentences reveal meaning and usage that lists alone cannot.",
+              },
             ],
             steps: [
-              { reasoning: "Context supplies meaning and usage evidence.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Context supplies meaning and usage evidence.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (a) is correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "**(d)** Context shows meaning, usage, collocations and memory hooks",
-            commonErrors: ["Thinking translation alone is enough for vocabulary learning."],
+            finalAnswer:
+              "**(d)** Context shows meaning, usage, collocations and memory hooks",
+            commonErrors: [
+              "Thinking translation alone is enough for vocabulary learning.",
+            ],
           },
         },
         {
@@ -234,7 +438,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Recording an example sentence" },
-              { id: "b", text: "Assuming 'actual' means 'current' because a similar word exists in another language" },
+              {
+                id: "b",
+                text: "Assuming 'actual' means 'current' because a similar word exists in another language",
+              },
               { id: "c", text: "Learning a word family together" },
               { id: "d", text: "Using a collocation correctly" },
             ],
@@ -242,15 +449,31 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "False friend", statement: "A word resembling another language's word but having a different meaning." },
+              {
+                kind: "definition",
+                name: "False friend",
+                statement:
+                  "A word resembling another language's word but having a different meaning.",
+              },
             ],
             steps: [
-              { reasoning: "False friends arise from misleading similarity.", marks: 1, markCode: "M" },
-              { reasoning: "The example in choice (a) illustrates this danger.", marks: 1, markCode: "M" },
+              {
+                reasoning: "False friends arise from misleading similarity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The example in choice (a) illustrates this danger.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (a) is correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "**(b)** Assuming 'actual' means 'current' because a similar word exists in another language",
-            commonErrors: ["Trusting similar-looking words without checking meaning."],
+            finalAnswer:
+              "**(b)** Assuming 'actual' means 'current' because a similar word exists in another language",
+            commonErrors: [
+              "Trusting similar-looking words without checking meaning.",
+            ],
           },
         },
         {
@@ -262,7 +485,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Formal words are always easier to spell" },
-              { id: "b", text: "Informal words can weaken the formal tone required in academic writing" },
+              {
+                id: "b",
+                text: "Informal words can weaken the formal tone required in academic writing",
+              },
               { id: "c", text: "All words have the same formality" },
               { id: "d", text: "Register only matters in speaking" },
             ],
@@ -270,15 +496,32 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Register", statement: "Vocabulary formality must match the task, audience and text type." },
+              {
+                kind: "principle",
+                name: "Register",
+                statement:
+                  "Vocabulary formality must match the task, audience and text type.",
+              },
             ],
             steps: [
-              { reasoning: "Essays require a more formal register than conversation.", marks: 1, markCode: "M" },
-              { reasoning: "Choice (a) explains the risk.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Essays require a more formal register than conversation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Choice (a) explains the risk.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (a) is correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "**(b)** Informal words can weaken the formal tone required in academic writing",
-            commonErrors: ["Choosing a word only because its meaning is close, ignoring tone."],
+            finalAnswer:
+              "**(b)** Informal words can weaken the formal tone required in academic writing",
+            commonErrors: [
+              "Choosing a word only because its meaning is close, ignoring tone.",
+            ],
           },
         },
         {
@@ -289,7 +532,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The sentence shows how the word is actually used" },
+              {
+                id: "a",
+                text: "The sentence shows how the word is actually used",
+              },
               { id: "b", text: "It proves the word is a cognate" },
               { id: "c", text: "It replaces the need for meaning" },
               { id: "d", text: "It makes the vocabulary list longer" },
@@ -298,13 +544,24 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary recording", statement: "Example sentences preserve context, collocation and usage." },
+              {
+                kind: "skill",
+                name: "Vocabulary recording",
+                statement:
+                  "Example sentences preserve context, collocation and usage.",
+              },
             ],
             steps: [
-              { reasoning: "Usage evidence improves retention and correct production.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Usage evidence improves retention and correct production.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (a) is correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "**(a)** The sentence shows how the word is actually used",
+            finalAnswer:
+              "**(a)** The sentence shows how the word is actually used",
             commonErrors: ["Recording only translations without usage."],
           },
         },
@@ -315,24 +572,74 @@ export const lesson13: Lesson = {
           stem: "You find the word 'reliable' in the sentence: 'Our bus driver is reliable because she is never late.'",
           parts: [
             { label: "a", prompt: "Infer its meaning from context.", marks: 2 },
-            { label: "b", prompt: "Name two other words in the same word family or similar meaning.", marks: 2 },
-            { label: "c", prompt: "Write a correct collocation using 'reliable'.", marks: 2 },
+            {
+              label: "b",
+              prompt:
+                "Name two other words in the same word family or similar meaning.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write a correct collocation using 'reliable'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Deep word learning", statement: "Meaning, family and collocation together create usable vocabulary." },
+              {
+                kind: "skill",
+                name: "Deep word learning",
+                statement:
+                  "Meaning, family and collocation together create usable vocabulary.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Reliable' means dependable or trustworthy.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The clue is 'never late', showing consistent dependability.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Any two of: dependable, trustworthy, reliability, rely.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Both answers are relevant and correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "A natural collocation is 'a reliable source' or 'reliable transport'.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The phrase uses the word naturally and correctly.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "'Reliable' means dependable or trustworthy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The clue is 'never late', showing consistent dependability.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Any two of: dependable, trustworthy, reliability, rely.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Both answers are relevant and correct.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A natural collocation is 'a reliable source' or 'reliable transport'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "The phrase uses the word naturally and correctly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Dependable/trustworthy. (b) e.g. dependable, reliability. (c) e.g. 'a reliable source'.",
-            commonErrors: ["Inventing an unnatural collocation such as 'make reliable'."],
+            finalAnswer:
+              "(a) Dependable/trustworthy. (b) e.g. dependable, reliability. (c) e.g. 'a reliable source'.",
+            commonErrors: [
+              "Inventing an unnatural collocation such as 'make reliable'.",
+            ],
           },
         },
         {
@@ -341,24 +648,70 @@ export const lesson13: Lesson = {
           totalMarks: 5,
           stem: "Design a vocabulary entry for a word you want to learn.",
           parts: [
-            { label: "a", prompt: "Choose a useful word and give its meaning.", marks: 2 },
-            { label: "b", prompt: "Write an original example sentence.", marks: 2 },
-            { label: "c", prompt: "Add one word-family member or collocation.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Choose a useful word and give its meaning.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write an original example sentence.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Add one word-family member or collocation.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary entry", statement: "Meaning plus context plus extension supports retention and use." },
+              {
+                kind: "skill",
+                name: "Vocabulary entry",
+                statement:
+                  "Meaning plus context plus extension supports retention and use.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A relevant word is chosen and its meaning is accurate.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The definition is clear.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "The sentence uses the word correctly in context.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The sentence is original and meaningful.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "A correct family member or collocation is added.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "A relevant word is chosen and its meaning is accurate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "The definition is clear.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "The sentence uses the word correctly in context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "The sentence is original and meaningful.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "A correct family member or collocation is added.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Word + accurate meaning + correct example sentence + word family/collocation.",
-            commonErrors: ["Copying a dictionary example without understanding its use."],
+            finalAnswer:
+              "Word + accurate meaning + correct example sentence + word family/collocation.",
+            commonErrors: [
+              "Copying a dictionary example without understanding its use.",
+            ],
           },
         },
         {
@@ -367,22 +720,57 @@ export const lesson13: Lesson = {
           totalMarks: 4,
           stem: "Complete the word family.",
           parts: [
-            { label: "a", prompt: "From 'decide', give one noun form.", marks: 2 },
-            { label: "b", prompt: "From 'decide', give one adjective form.", marks: 2 },
+            {
+              label: "a",
+              prompt: "From 'decide', give one noun form.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "From 'decide', give one adjective form.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word family", statement: "Related forms share a root with different grammatical functions." },
+              {
+                kind: "definition",
+                name: "Word family",
+                statement:
+                  "Related forms share a root with different grammatical functions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Decision' is the noun form.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The form is grammatically correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "'Decisive' is an adjective form.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The form is grammatically correct.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "'Decision' is the noun form.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "The form is grammatically correct.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "'Decisive' is an adjective form.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "The form is grammatically correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) decision. (b) decisive.",
-            commonErrors: ["Giving synonyms rather than forms of the same root."],
+            commonErrors: [
+              "Giving synonyms rather than forms of the same root.",
+            ],
           },
         },
         {
@@ -391,25 +779,78 @@ export const lesson13: Lesson = {
           totalMarks: 6,
           stem: "You read: 'The evidence was compelling, so the jury reached a quick verdict.'",
           parts: [
-            { label: "a", prompt: "Infer the meaning of 'compelling'.", marks: 2 },
-            { label: "b", prompt: "Explain the clue that supports your inference.", marks: 2 },
-            { label: "c", prompt: "Write a sentence using 'compelling' correctly.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Infer the meaning of 'compelling'.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the clue that supports your inference.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write a sentence using 'compelling' correctly.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Contextual inference", statement: "Cause-and-result logic reveals word meaning." },
+              {
+                kind: "skill",
+                name: "Contextual inference",
+                statement: "Cause-and-result logic reveals word meaning.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Compelling' means convincing or strongly persuasive.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The result 'quick verdict' confirms strong persuasion.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "The clue is the cause 'so the jury reached a quick verdict'.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The result shows the evidence persuaded the jury.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "The sentence uses 'compelling' in a correct pattern.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The meaning of convincing is preserved.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "'Compelling' means convincing or strongly persuasive.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The result 'quick verdict' confirms strong persuasion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The clue is the cause 'so the jury reached a quick verdict'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "The result shows the evidence persuaded the jury.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The sentence uses 'compelling' in a correct pattern.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "The meaning of convincing is preserved.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Convincing/persuasive. (b) The result 'quick verdict' shows persuasion. (c) Correct original sentence using the meaning.",
-            commonErrors: ["Guessing a noun or unrelated meaning without checking the sentence."],
+            finalAnswer:
+              "(a) Convincing/persuasive. (b) The result 'quick verdict' shows persuasion. (c) Correct original sentence using the meaning.",
+            commonErrors: [
+              "Guessing a noun or unrelated meaning without checking the sentence.",
+            ],
           },
         },
         {
@@ -418,26 +859,86 @@ export const lesson13: Lesson = {
           totalMarks: 7,
           stem: "A student wants to learn the word 'controversial'.",
           parts: [
-            { label: "a", prompt: "Write a context sentence and infer its meaning.", marks: 3 },
-            { label: "b", prompt: "Give two related forms or synonyms.", marks: 2 },
-            { label: "c", prompt: "Explain how to check whether the word fits a formal essay.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write a context sentence and infer its meaning.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Give two related forms or synonyms.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how to check whether the word fits a formal essay.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary acquisition", statement: "Context, related forms and register checks make vocabulary usable." },
+              {
+                kind: "skill",
+                name: "Vocabulary acquisition",
+                statement:
+                  "Context, related forms and register checks make vocabulary usable.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "A correct context sentence is provided.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The meaning is inferred as causing disagreement or debate.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The sentence supports the meaning.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Any two of: controversy, controversially, disputed, debatable.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Both are relevant.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Check whether the word's tone matches the essay's audience and purpose.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "It is generally neutral/formal enough for analytical writing.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "A correct context sentence is provided.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The meaning is inferred as causing disagreement or debate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "The sentence supports the meaning.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Any two of: controversy, controversially, disputed, debatable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Both are relevant.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Check whether the word's tone matches the essay's audience and purpose.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It is generally neutral/formal enough for analytical writing.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Context sentence plus 'causing debate'. (b) e.g. controversy, disputed. (c) Check register and connotation for the essay.",
-            commonErrors: ["Learning only the translation without usage or tone."],
+            finalAnswer:
+              "(a) Context sentence plus 'causing debate'. (b) e.g. controversy, disputed. (c) Check register and connotation for the essay.",
+            commonErrors: [
+              "Learning only the translation without usage or tone.",
+            ],
           },
         },
         {
@@ -457,14 +958,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word family", statement: "Forms of 'act' share the root with different endings." },
+              {
+                kind: "definition",
+                name: "Word family",
+                statement:
+                  "Forms of 'act' share the root with different endings.",
+              },
             ],
             steps: [
-              { reasoning: "'Action' shares the root 'act-'.", marks: 1, markCode: "M" },
+              {
+                reasoning: "'Action' shares the root 'act-'.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (a) is correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "**(a)** action",
-            commonErrors: ["Giving unrelated synonyms instead of same-root forms."],
+            commonErrors: [
+              "Giving unrelated synonyms instead of same-root forms.",
+            ],
           },
         },
       ],
@@ -472,7 +984,8 @@ export const lesson13: Lesson = {
     {
       id: "langb-u1-inference",
       title: "Inferring meaning from context",
-      skill: "Use context clues — contrast, example, cause and punctuation — to deduce the meaning of unfamiliar words without a dictionary.",
+      skill:
+        "Use context clues — contrast, example, cause and punctuation — to deduce the meaning of unfamiliar words without a dictionary.",
       lesson: {
         sections: [
           {
@@ -489,12 +1002,22 @@ export const lesson13: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Clue signals", statement: "unlike/but/however = contrast; such as/for example = example; dashes/commas = apposition" },
-          { name: "Verification", statement: "Substitute your guess into the sentence — does it still make sense?" },
+          {
+            name: "Clue signals",
+            statement:
+              "unlike/but/however = contrast; such as/for example = example; dashes/commas = apposition",
+          },
+          {
+            name: "Verification",
+            statement:
+              "Substitute your guess into the sentence — does it still make sense?",
+          },
         ],
         workedExample: {
-          problem: "Infer 'treacherous' in: 'The mountain path was treacherous after the storm.'",
-          solution: "No explicit clue, so use world knowledge + register: a storm-damaged path is dangerous. 'Treacherous' = dangerous/unreliable. Verify by substituting: 'dangerous after the storm' — sensible.",
+          problem:
+            "Infer 'treacherous' in: 'The mountain path was treacherous after the storm.'",
+          solution:
+            "No explicit clue, so use world knowledge + register: a storm-damaged path is dangerous. 'Treacherous' = dangerous/unreliable. Verify by substituting: 'dangerous after the storm' — sensible.",
         },
       },
       questions: [
@@ -506,7 +1029,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Working out unstated meaning from context clues" },
+              {
+                id: "a",
+                text: "Working out unstated meaning from context clues",
+              },
               { id: "b", text: "Reading the text aloud" },
               { id: "c", text: "Summarising a text in one sentence" },
               { id: "d", text: "Translating a text word by word" },
@@ -515,14 +1041,31 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Inference", statement: "Deduction of meaning not stated directly, using context and knowledge." },
+              {
+                kind: "definition",
+                name: "Inference",
+                statement:
+                  "Deduction of meaning not stated directly, using context and knowledge.",
+              },
             ],
             steps: [
-              { reasoning: "Inference is reading between the lines using clues.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Inference is reading between the lines using clues.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Working out unstated meaning from context clues",
-            commonErrors: ["Thinking inference means copying the text's literal meaning."],
+            finalAnswer:
+              "**(a)** Working out unstated meaning from context clues",
+            commonErrors: [
+              "Thinking inference means copying the text's literal meaning.",
+            ],
           },
         },
         {
@@ -533,15 +1076,37 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clue types", statement: "Contrast, example and explanation clues reveal meaning." },
+              {
+                kind: "skill",
+                name: "Clue types",
+                statement:
+                  "Contrast, example and explanation clues reveal meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Contrast clues: signal words like 'unlike', 'but', 'however' set up a difference.", marks: 1, markCode: "M" },
-              { reasoning: "Example clues: 'such as', 'for example', 'including' illustrate the unknown word.", marks: 1, markCode: "M" },
-              { reasoning: "Explanation clues: the sentence itself describes or defines the word, often with punctuation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Contrast clues: signal words like 'unlike', 'but', 'however' set up a difference.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Example clues: 'such as', 'for example', 'including' illustrate the unknown word.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Explanation clues: the sentence itself describes or defines the word, often with punctuation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Contrast, example and explanation clues.",
-            commonErrors: ["Listing clue types without the signal words that identify them."],
+            commonErrors: [
+              "Listing clue types without the signal words that identify them.",
+            ],
           },
         },
         {
@@ -558,15 +1123,41 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Punctuation and example clues", statement: "Dashes introduce explanation; 'everything from...to...' lists examples that define scope." },
+              {
+                kind: "technique",
+                name: "Punctuation and example clues",
+                statement:
+                  "Dashes introduce explanation; 'everything from...to...' lists examples that define scope.",
+              },
             ],
             steps: [
-              { reasoning: "The dash after 'chaotic' signals an explanation of what chaos looks like here.", marks: 1, markCode: "M" },
-              { reasoning: "The list 'from spices to second-hand bicycles' gives concrete examples of the variety sold.", marks: 1, markCode: "M" },
-              { reasoning: "'Jostled' can be inferred: stalls crowded together along narrow lanes — they pushed or competed for space.", marks: 1, markCode: "M" },
-              { reasoning: "Substituting 'competed/pushed' keeps the sentence sensible, confirming the inference.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The dash after 'chaotic' signals an explanation of what chaos looks like here.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The list 'from spices to second-hand bicycles' gives concrete examples of the variety sold.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Jostled' can be inferred: stalls crowded together along narrow lanes — they pushed or competed for space.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Substituting 'competed/pushed' keeps the sentence sensible, confirming the inference.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Dashes explain 'chaotic'; examples show variety; 'jostled' = crowded/pushed for space.",
+            finalAnswer:
+              "Dashes explain 'chaotic'; examples show variety; 'jostled' = crowded/pushed for space.",
             commonErrors: ["Ignoring punctuation clues and guessing randomly."],
           },
         },
@@ -576,26 +1167,89 @@ export const lesson13: Lesson = {
           totalMarks: 7,
           stem: "You read: 'Unlike his cheerful sister, Tom was rather morose during the trip.'",
           parts: [
-            { label: "a", prompt: "Infer the meaning of 'morose' and name the clue type used.", marks: 2 },
-            { label: "b", prompt: "Identify two more signal words that introduce contrast clues.", marks: 2 },
-            { label: "c", prompt: "Explain why inferring is better than stopping to consult a dictionary during an exam reading.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Infer the meaning of 'morose' and name the clue type used.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Identify two more signal words that introduce contrast clues.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why inferring is better than stopping to consult a dictionary during an exam reading.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Contrast inference", statement: "'Unlike' sets up an opposite; the unknown word must contrast with 'cheerful'." },
+              {
+                kind: "skill",
+                name: "Contrast inference",
+                statement:
+                  "'Unlike' sets up an opposite; the unknown word must contrast with 'cheerful'.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Morose' means gloomy/sad — the opposite of cheerful.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Clue type: contrast, signalled by 'unlike'.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Any two of: but, however, whereas, on the other hand, in contrast.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Both signal words correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Dictionary lookup breaks concentration and wastes exam time.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Inference uses skills already in the text — faster and trains real reading ability.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Only words that block overall meaning truly need attention.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "'Morose' means gloomy/sad — the opposite of cheerful.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Clue type: contrast, signalled by 'unlike'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Any two of: but, however, whereas, on the other hand, in contrast.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Both signal words correct.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Dictionary lookup breaks concentration and wastes exam time.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Inference uses skills already in the text — faster and trains real reading ability.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Only words that block overall meaning truly need attention.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Gloomy/sad; contrast clue via 'unlike'. (b) e.g. however, whereas. (c) Faster, keeps flow, builds real competence; reserve lookups for blocking words.",
-            commonErrors: ["Inferring the same meaning as 'cheerful' — contrast clues signal opposites."],
+            finalAnswer:
+              "(a) Gloomy/sad; contrast clue via 'unlike'. (b) e.g. however, whereas. (c) Faster, keeps flow, builds real competence; reserve lookups for blocking words.",
+            commonErrors: [
+              "Inferring the same meaning as 'cheerful' — contrast clues signal opposites.",
+            ],
           },
         },
         {
@@ -615,10 +1269,19 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clue signals", statement: "'Such as' and 'for example' introduce illustrations." },
+              {
+                kind: "skill",
+                name: "Clue signals",
+                statement:
+                  "'Such as' and 'for example' introduce illustrations.",
+              },
             ],
             steps: [
-              { reasoning: "Example signals introduce instances of a category.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Example signals introduce instances of a category.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (a) is correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "**(a)** such as",
@@ -636,19 +1299,33 @@ export const lesson13: Lesson = {
               { id: "a", text: "The hikers crossed at noon" },
               { id: "b", text: "'Ravine' means a dangerous animal" },
               { id: "c", text: "The sentence is unfinished" },
-              { id: "d", text: "The dashes provide a definition or explanation of 'ravine'" },
+              {
+                id: "d",
+                text: "The dashes provide a definition or explanation of 'ravine'",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Apposition", statement: "Dashes often set off a phrase that explains or defines the nearby word." },
+              {
+                kind: "technique",
+                name: "Apposition",
+                statement:
+                  "Dashes often set off a phrase that explains or defines the nearby word.",
+              },
             ],
             steps: [
-              { reasoning: "The inserted phrase 'a deep rocky valley' defines ravine.", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "The inserted phrase 'a deep rocky valley' defines ravine.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (b) is correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "**(d)** The dashes provide a definition or explanation of 'ravine'",
+            finalAnswer:
+              "**(d)** The dashes provide a definition or explanation of 'ravine'",
             commonErrors: ["Ignoring punctuation clues and guessing randomly."],
           },
         },
@@ -669,10 +1346,19 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Inference", statement: "Inference draws conclusions from clues rather than explicit statements." },
+              {
+                kind: "definition",
+                name: "Inference",
+                statement:
+                  "Inference draws conclusions from clues rather than explicit statements.",
+              },
             ],
             steps: [
-              { reasoning: "Inference works with unstated meaning.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Inference works with unstated meaning.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (b) is correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "**(c)** Deduce meaning that is not stated directly",
@@ -696,15 +1382,30 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Contrast inference", statement: "'Unlike' signals that the unknown meaning contrasts with 'noisy'." },
+              {
+                kind: "skill",
+                name: "Contrast inference",
+                statement:
+                  "'Unlike' signals that the unknown meaning contrasts with 'noisy'.",
+              },
             ],
             steps: [
-              { reasoning: "The contrast is between noisy and silent.", marks: 1, markCode: "M" },
-              { reasoning: "The opposite of noisy is quiet or without sound.", marks: 1, markCode: "M" },
+              {
+                reasoning: "The contrast is between noisy and silent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The opposite of noisy is quiet or without sound.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (a) is correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "**(b)** It means completely without sound",
-            commonErrors: ["Choosing a meaning that does not contrast with 'noisy'."],
+            commonErrors: [
+              "Choosing a meaning that does not contrast with 'noisy'.",
+            ],
           },
         },
         {
@@ -716,7 +1417,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Assume the first guess is always right" },
-              { id: "b", text: "Substitute your guess into the sentence and check whether it makes sense" },
+              {
+                id: "b",
+                text: "Substitute your guess into the sentence and check whether it makes sense",
+              },
               { id: "c", text: "Translate only that word" },
               { id: "d", text: "Choose the longest dictionary definition" },
             ],
@@ -724,14 +1428,33 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "method", name: "Verification", statement: "A plausible inference should still make the whole sentence sensible." },
+              {
+                kind: "method",
+                name: "Verification",
+                statement:
+                  "A plausible inference should still make the whole sentence sensible.",
+              },
             ],
             steps: [
-              { reasoning: "Substitution tests the guess in context.", marks: 1, markCode: "M" },
-              { reasoning: "A sensible result supports the inference; nonsense suggests another guess.", marks: 1, markCode: "M" },
-              { reasoning: "Choice (a) is the correct verification method.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Substitution tests the guess in context.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A sensible result supports the inference; nonsense suggests another guess.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Choice (a) is the correct verification method.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Substitute your guess into the sentence and check whether it makes sense",
+            finalAnswer:
+              "**(b)** Substitute your guess into the sentence and check whether it makes sense",
             commonErrors: ["Accepting a guess without testing it."],
           },
         },
@@ -752,14 +1475,25 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Contrast signals", statement: "Words like 'however', 'unlike' and 'whereas' introduce opposites." },
+              {
+                kind: "skill",
+                name: "Contrast signals",
+                statement:
+                  "Words like 'however', 'unlike' and 'whereas' introduce opposites.",
+              },
             ],
             steps: [
-              { reasoning: "'However' signals a contrast.", marks: 1, markCode: "M" },
+              {
+                reasoning: "'However' signals a contrast.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (a) is correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "**(a)** however",
-            commonErrors: ["Choosing cause or sequence signals instead of contrast."],
+            commonErrors: [
+              "Choosing cause or sequence signals instead of contrast.",
+            ],
           },
         },
         {
@@ -775,23 +1509,70 @@ export const lesson13: Lesson = {
           },
           parts: [
             { label: "a", prompt: "Infer the meaning of 'fragile'.", marks: 2 },
-            { label: "b", prompt: "Name the two clues that support the inference.", marks: 2 },
-            { label: "c", prompt: "Explain why the walkers' choice confirms the meaning.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Name the two clues that support the inference.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why the walkers' choice confirms the meaning.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence-based inference", statement: "Physical details and resulting action confirm a meaning." },
+              {
+                kind: "skill",
+                name: "Evidence-based inference",
+                statement:
+                  "Physical details and resulting action confirm a meaning.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Fragile' means easily broken or weak.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The definition fits the damaged bridge.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Clues are 'cracked' planks and the 'hanging loose' rail.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Both details show the bridge was unsafe.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Choosing the longer route shows the walkers avoided danger.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The action confirms 'fragile' means unsafe/easily damaged.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "'Fragile' means easily broken or weak.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "The definition fits the damaged bridge.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Clues are 'cracked' planks and the 'hanging loose' rail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Both details show the bridge was unsafe.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Choosing the longer route shows the walkers avoided danger.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The action confirms 'fragile' means unsafe/easily damaged.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Easily broken/weak. (b) Cracked planks and loose rail. (c) Avoiding it confirms the bridge was unsafe.",
+            finalAnswer:
+              "(a) Easily broken/weak. (b) Cracked planks and loose rail. (c) Avoiding it confirms the bridge was unsafe.",
             commonErrors: ["Ignoring the walkers' action as evidence."],
           },
         },
@@ -807,16 +1588,49 @@ export const lesson13: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Clue types", statement: "Examples illustrate; explanations define or describe directly." },
+              {
+                kind: "comparison",
+                name: "Clue types",
+                statement:
+                  "Examples illustrate; explanations define or describe directly.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "An example clue gives instances of the unknown word's category.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Signals include 'such as' and 'for example'.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "An explanation clue states what the word means or describes it.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "It may use punctuation such as dashes or commas.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "It directly supports the inference.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "An example clue gives instances of the unknown word's category.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Signals include 'such as' and 'for example'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "An explanation clue states what the word means or describes it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "It may use punctuation such as dashes or commas.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "It directly supports the inference.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Example clues list instances; explanation clues define or describe the word, often with punctuation.",
+            finalAnswer:
+              "Example clues list instances; explanation clues define or describe the word, often with punctuation.",
             commonErrors: ["Treating every nearby detail as an explanation."],
           },
         },
@@ -837,10 +1651,19 @@ export const lesson13: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clue identification", statement: "Signal words and punctuation reveal how context supports meaning." },
+              {
+                kind: "skill",
+                name: "Clue identification",
+                statement:
+                  "Signal words and punctuation reveal how context supports meaning.",
+              },
             ],
             steps: [
-              { reasoning: "'Unlike' signals a contrast between Tom and Ana.", marks: 1, markCode: "M" },
+              {
+                reasoning: "'Unlike' signals a contrast between Tom and Ana.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Choice (b) is correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "**(d)** A contrast clue",
@@ -855,23 +1678,66 @@ export const lesson13: Lesson = {
           parts: [
             { label: "a", prompt: "Infer the meaning of 'tedious'.", marks: 2 },
             { label: "b", prompt: "Name the clue type and signal.", marks: 2 },
-            { label: "c", prompt: "Verify the inference by substitution.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Verify the inference by substitution.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inference and verification", statement: "Cause-and-result clues support a meaning that can be substituted into the sentence." },
+              {
+                kind: "skill",
+                name: "Inference and verification",
+                statement:
+                  "Cause-and-result clues support a meaning that can be substituted into the sentence.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Tedious' means boring or tiresome.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The repeated slides explain why students felt it.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "The clue type is explanation/cause.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The signal is 'because it repeated the same slides'.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Substituting 'boring' keeps the sentence sensible.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The verified meaning is boring/tiresome.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "'Tedious' means boring or tiresome.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "The repeated slides explain why students felt it.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "The clue type is explanation/cause.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The signal is 'because it repeated the same slides'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Substituting 'boring' keeps the sentence sensible.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "The verified meaning is boring/tiresome.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Boring/tiresome. (b) Explanation clue via 'because'. (c) 'Boring' fits the sentence logically.",
-            commonErrors: ["Inferring 'interesting' despite the negative reaction."],
+            finalAnswer:
+              "(a) Boring/tiresome. (b) Explanation clue via 'because'. (c) 'Boring' fits the sentence logically.",
+            commonErrors: [
+              "Inferring 'interesting' despite the negative reaction.",
+            ],
           },
         },
         {
@@ -880,26 +1746,89 @@ export const lesson13: Lesson = {
           totalMarks: 7,
           stem: "Explain how a reader can infer without a dictionary.",
           parts: [
-            { label: "a", prompt: "Describe the role of context clues.", marks: 3 },
-            { label: "b", prompt: "Explain why inference preserves exam time.", marks: 2 },
-            { label: "c", prompt: "State when a dictionary or careful rereading is still needed.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the role of context clues.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Explain why inference preserves exam time.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "State when a dictionary or careful rereading is still needed.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Strategic inference", statement: "Most unknown words can be inferred; only meaning-blocking words require deeper attention." },
+              {
+                kind: "principle",
+                name: "Strategic inference",
+                statement:
+                  "Most unknown words can be inferred; only meaning-blocking words require deeper attention.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Context clues such as contrast, example and explanation reveal meaning.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "World knowledge and word parts also support guesses.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The reader combines clues to form a provisional meaning.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Inference keeps reading momentum and avoids stopping.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "This saves time for questions that truly need precision.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "A word that blocks the whole answer or repeats centrally may need closer attention.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Verification through substitution remains essential.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Context clues such as contrast, example and explanation reveal meaning.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "World knowledge and word parts also support guesses.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The reader combines clues to form a provisional meaning.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Inference keeps reading momentum and avoids stopping.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "This saves time for questions that truly need precision.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A word that blocks the whole answer or repeats centrally may need closer attention.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Verification through substitution remains essential.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Use clues and knowledge to infer, verify by substitution, and reserve slower attention for words that block meaning.",
-            commonErrors: ["Either ignoring all unknown words or stopping for every one."],
+            finalAnswer:
+              "Use clues and knowledge to infer, verify by substitution, and reserve slower attention for words that block meaning.",
+            commonErrors: [
+              "Either ignoring all unknown words or stopping for every one.",
+            ],
           },
         },
         {
@@ -915,26 +1844,86 @@ export const lesson13: Lesson = {
           },
           parts: [
             { label: "a", prompt: "Infer the meaning of 'cramped'.", marks: 2 },
-            { label: "b", prompt: "Explain how 'although' changes the inference.", marks: 3 },
-            { label: "c", prompt: "Infer the mood created by 'buzzed with life'.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Explain how 'although' changes the inference.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Infer the mood created by 'buzzed with life'.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Contrast and imagery", statement: "Contrast signals and vivid details together shape inferred meaning." },
+              {
+                kind: "technique",
+                name: "Contrast and imagery",
+                statement:
+                  "Contrast signals and vivid details together shape inferred meaning.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "'Cramped' means crowded or lacking space.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The context of stalls and baskets supports this.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "'Although' signals contrast between cramped space and lively activity.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "It warns the reader not to infer that the market was unpleasant overall.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The busy details after the semicolon carry the positive impression.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "The mood is lively, energetic and busy.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "'Buzzed' and 'weaved' suggest movement and noise.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The inference is supported by the contrast with cramped conditions.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "'Cramped' means crowded or lacking space.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "The context of stalls and baskets supports this.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'Although' signals contrast between cramped space and lively activity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "It warns the reader not to infer that the market was unpleasant overall.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The busy details after the semicolon carry the positive impression.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "The mood is lively, energetic and busy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "'Buzzed' and 'weaved' suggest movement and noise.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The inference is supported by the contrast with cramped conditions.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Crowded/lacking space. (b) 'Although' contrasts cramped space with lively activity. (c) The mood is energetic and busy despite the crowding.",
-            commonErrors: ["Letting 'cramped' dominate and missing the positive contrast."],
+            finalAnswer:
+              "(a) Crowded/lacking space. (b) 'Although' contrasts cramped space with lively activity. (c) The mood is energetic and busy despite the crowding.",
+            commonErrors: [
+              "Letting 'cramped' dominate and missing the positive contrast.",
+            ],
           },
         },
       ],

@@ -8,6 +8,7 @@ export const unit2: Unit = {
   id: "apelit-u2",
   code: "2",
   title: "Literary Analysis in Depth",
-  description: "Advanced analysis of complex texts — ambiguity, narrative technique, and interpretive argument.",
+  description:
+    "Advanced analysis of complex texts — ambiguity, narrative technique, and interpretive argument.",
   lessons: [lesson21, lesson22, lesson23, lesson24],
 };

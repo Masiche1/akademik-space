@@ -34,10 +34,61 @@ export const lesson41: Lesson = {
           {
             heading: "Ten thousands place",
             body: "Numbers now go to **10 000**: ten-thousands, thousands, hundreds, tens, ones. 7 432 = 7 thousands + 4 hundreds + 3 tens + 2 ones. Write with spaces or commas: 7 432 or 7,432. Read: 'seven thousand four hundred and thirty-two'.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Place value of 7 432",
+                  columns: ["Digit", "Place", "Value"],
+                  rows: [
+                    ["7", "Thousands", "7000"],
+                    ["4", "Hundreds", "400"],
+                    ["3", "Tens", "30"],
+                    ["2", "Ones", "2"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Ordering and comparing",
             body: "Compare digit by digit from the left. 8 450 > 7 999 because 8 thousands > 7 thousands. 9 999 < 10 000. Use >, <, = symbols. Order lists smallest to largest by checking the highest place first.",
+            figure: {
+              kind: "geometry",
+              view: { x: [7900, 8100], y: [-2, 3] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [7950, 0],
+                    [8050, 0],
+                  ],
+                },
+                { t: "label", at: [8000, 0], text: "8000", offset: [0, -0.8] },
+                {
+                  t: "point",
+                  at: [7999, 0],
+                  label: "7999",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [8450, 0],
+                  label: "8450",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [7999, 0.5],
+                    [8020, 1.4],
+                    [8040, 0.5],
+                  ],
+                  label: "bigger →",
+                },
+              ],
+              caption: "On a number line, numbers further right are greater.",
+            },
           },
         ],
         keyFormulas: [
@@ -50,6 +101,20 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Write 6 508 in words.",
           solution: "Six thousand five hundred and eight.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Digit", "Place", "Value"],
+                rows: [
+                  ["6", "Thousands", "6000"],
+                  ["5", "Hundreds", "500"],
+                  ["0", "Tens", "0"],
+                  ["8", "Ones", "8"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -241,6 +306,52 @@ export const lesson41: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm4-u1-pv-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the place value of each digit in a number. What is the number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Digit", "Place", "Value"],
+                rows: [
+                  ["8", "Thousands", "8000"],
+                  ["1", "Hundreds", "100"],
+                  ["6", "Tens", "60"],
+                  ["4", "Ones", "4"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number", answer: 8164, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Place value",
+                statement: "8000 + 100 + 60 + 4 = 8164.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the place values: 8000 + 100 + 60 + 4 = 8164.",
+                working: "8164",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 8164.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "8164",
+            commonErrors: [
+              "Writing 8641 — putting digits in the wrong places.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -257,6 +368,38 @@ export const lesson41: Lesson = {
           {
             heading: "Rounding bigger numbers",
             body: "6 780 to nearest 1000: look at hundreds digit 7 → round up to 7 000. 4 320 to nearest 100: look at tens 2 → round down to 4 300. 9 999 to nearest 1000 → 10 000 (cascade up).",
+            figure: {
+              kind: "geometry",
+              view: { x: [5900, 7100], y: [-2, 3] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [5950, 0],
+                    [7050, 0],
+                  ],
+                },
+                { t: "label", at: [6000, 0], text: "6000", offset: [0, -0.8] },
+                { t: "label", at: [7000, 0], text: "7000", offset: [0, -0.8] },
+                {
+                  t: "point",
+                  at: [6780, 0],
+                  label: "6780",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [6780, 0.5],
+                    [6900, 1.4],
+                    [7000, 0.5],
+                  ],
+                  label: "nearest 1000",
+                },
+              ],
+              caption:
+                "6780 is nearer to 7000 than to 6000 — it rounds up to 7 000.",
+            },
           },
           {
             heading: "Estimating",
@@ -276,6 +419,36 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Round 6 480 to the nearest 1000.",
           solution: "Look at hundreds digit: 4 < 5 → round down to 6 000.",
+          figure: {
+            kind: "geometry",
+            view: { x: [5900, 7100], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [5950, 0],
+                  [7050, 0],
+                ],
+              },
+              { t: "label", at: [6000, 0], text: "6000", offset: [0, -0.8] },
+              { t: "label", at: [7000, 0], text: "7000", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [6480, 0],
+                label: "6480",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [6480, 0.5],
+                  [6400, 1.4],
+                  [6320, 0.5],
+                ],
+                label: "nearest 1000",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -468,6 +641,68 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "500 + 300 = 800; exact 799 — estimate good",
             commonErrors: ["Rounding 312 to 400 — looking at ones not tens."],
+          },
+        },
+        {
+          id: "edpm4-u1-rd-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows where 4 320 sits between the thousands. What is 4 320 rounded to the nearest 1000?",
+          figure: {
+            kind: "geometry",
+            view: { x: [3900, 5100], y: [-2, 3] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [3950, 0],
+                  [5050, 0],
+                ],
+              },
+              { t: "label", at: [4000, 0], text: "4000", offset: [0, -0.8] },
+              { t: "label", at: [5000, 0], text: "5000", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [4320, 0],
+                label: "4320",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [4320, 0.5],
+                  [4250, 1.4],
+                  [4180, 0.5],
+                ],
+                label: "nearest 1000",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Rounded", answer: 4000, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Rounding",
+                statement: "Hundreds digit 3 < 5 → round down to 4 000.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4320 is closer to 4000 than to 5000.",
+                working: "4000",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 4000.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "4000",
+            commonErrors: [
+              "Rounding to 5000 — 4320 is below the halfway point.",
+            ],
           },
         },
       ],

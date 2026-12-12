@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure, statesFigure } from "../figures.ts";
 
 export const lesson311: Lesson = {
   id: "edps3-u3-lesson-3-1",
@@ -31,10 +32,12 @@ export const lesson311: Lesson = {
           {
             heading: "Three states",
             body: "**Solids**: fixed shape and volume. **Liquids**: fixed volume, takes container shape. **Gases**: no fixed shape or volume, fills container. Heating/cooling changes states.",
+            figure: statesFigure({ caption: "Three states" }),
           },
           {
             heading: "State changes",
             body: "Melting (solid→liquid), freezing (liquid→solid), evaporation (liquid→gas), condensation (gas→liquid), sublimation (solid→gas directly — dry ice).",
+            figure: statesFigure({ caption: "State changes" }),
           },
         ],
         keyFormulas: [
@@ -45,6 +48,7 @@ export const lesson311: Lesson = {
         workedExample: {
           problem: "What happens when ice warms up?",
           solution: "It melts — solid to liquid.",
+          figure: statesFigure({ caption: "What happens when ice warms up?" }),
         },
       },
       questions: [
@@ -192,10 +196,12 @@ export const lesson311: Lesson = {
           {
             heading: "Reversible",
             body: "Changes that can be **undone**: melting ice (refreeze), dissolving sugar in water (evaporate to get sugar back), bending wire (unbend). The material stays the same substance.",
+            figure: dissolvingFigure({ caption: "Reversible" }),
           },
           {
             heading: "Irreversible",
             body: "Changes that **cannot** be undone: burning wood (→ ash), cooking egg (protein changes), rusting iron (new substance), baking cake. A **new substance** forms.",
+            figure: acctTable(["Key point"], [["Changes that cannot be undone: burning wood (→ ash), cooking egg (protein chang…"],["A new substance forms."]], { caption: "Irreversible" }),
           },
         ],
         keyFormulas: [
@@ -206,6 +212,7 @@ export const lesson311: Lesson = {
         workedExample: {
           problem: "Is dissolving salt in water reversible?",
           solution: "Yes — evaporate the water to recover the salt.",
+          figure: dissolvingFigure({ caption: "Is dissolving salt in water reversible?" }),
         },
       },
       questions: [
@@ -342,6 +349,42 @@ export const lesson311: Lesson = {
             finalAnswer:
               "Melting keeps same substance (ice→water→ice); burning creates new substances (wood→ash+gas) that can't be undone",
             commonErrors: ["No substance link."],
+          },
+        },
+        {
+          id: "edps3-u3-ch-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Materials and Changes — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

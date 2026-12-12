@@ -8,11 +8,18 @@ export const lesson31: Lesson = {
   standards: ["Listening", "Speaking", "Vocabulary"],
   vocabulary: [
     { term: "Listen", definition: "To pay attention to sounds or words." },
-    { term: "Key information", definition: "The most important details in a text, such as names, times and places." },
+    {
+      term: "Key information",
+      definition:
+        "The most important details in a text, such as names, times and places.",
+    },
     { term: "Spell", definition: "To say the letters of a word one by one." },
     { term: "Repeat", definition: "To say something again." },
     { term: "Number", definition: "A word or figure showing an amount." },
-    { term: "Address", definition: "The details of where someone lives or where something is." },
+    {
+      term: "Address",
+      definition: "The details of where someone lives or where something is.",
+    },
   ],
   concepts: [
     {
@@ -27,19 +34,27 @@ export const lesson31: Lesson = {
           },
           {
             heading: "Numbers and spelling",
-            body: "Names and addresses are often spelled letter by letter: \"My name is A-N-N-A.\" Write down numbers as you hear them. Practise counting aloud so numbers are easy to catch.",
+            body: 'Names and addresses are often spelled letter by letter: "My name is A-N-N-A." Write down numbers as you hear them. Practise counting aloud so numbers are easy to catch.',
           },
           {
             heading: "Checking understanding",
-            body: "After listening, repeat the key information back: \"So your name is Anna and you live in Madrid, right?\" If something is unclear, say **Sorry?** or **Could you repeat the number, please?** Listening is active — expect to ask questions.",
+            body: 'After listening, repeat the key information back: "So your name is Anna and you live in Madrid, right?" If something is unclear, say **Sorry?** or **Could you repeat the number, please?** Listening is active — expect to ask questions.',
           },
         ],
         keyFormulas: [
-          { name: "Spelling names", statement: "My name is + letter by letter (S-A-R-A)." },
-          { name: "Checking", statement: "So ... + key detail + right? (So you live in Madrid, right?)" },
+          {
+            name: "Spelling names",
+            statement: "My name is + letter by letter (S-A-R-A).",
+          },
+          {
+            name: "Checking",
+            statement:
+              "So ... + key detail + right? (So you live in Madrid, right?)",
+          },
         ],
         workedExample: {
-          problem: "You hear: \"My phone number is five five two, nine zero one.\" Write it down.",
+          problem:
+            'You hear: "My phone number is five five two, nine zero one." Write it down.',
           solution: "552 901",
         },
       },
@@ -61,14 +76,29 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pre-listening", statement: "Knowing what to listen for makes listening easier." },
+              {
+                kind: "skill",
+                name: "Pre-listening",
+                statement: "Knowing what to listen for makes listening easier.",
+              },
             ],
             steps: [
-              { reasoning: "Deciding what information is needed helps focus listening.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Deciding what information is needed helps focus listening.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Decide what information you need",
-            commonErrors: ["Trying to understand every word instead of key details."],
+            commonErrors: [
+              "Trying to understand every word instead of key details.",
+            ],
           },
         },
         {
@@ -79,7 +109,11 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Number dictation", statement: "Write each number as digits as you hear it." },
+              {
+                kind: "skill",
+                name: "Number dictation",
+                statement: "Write each number as digits as you hear it.",
+              },
             ],
             steps: [
               { reasoning: "One is written 1.", marks: 1, markCode: "M" },
@@ -103,11 +137,24 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening for details", statement: "Catch the phone number and the time from the message." },
+              {
+                kind: "skill",
+                name: "Listening for details",
+                statement:
+                  "Catch the phone number and the time from the message.",
+              },
             ],
             steps: [
-              { reasoning: "The phone number is 077 021 99 (or 07702199).", marks: 2, markCode: "M" },
-              { reasoning: "Marco is at home after four o'clock.", marks: 1, markCode: "M" },
+              {
+                reasoning: "The phone number is 077 021 99 (or 07702199).",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Marco is at home after four o'clock.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Both details correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "07702199; after four o'clock.",
@@ -121,18 +168,42 @@ export const lesson31: Lesson = {
           stem: "Take a message for your teacher from a caller.",
           parts: [
             { label: "a", prompt: "Write the caller's name.", marks: 1 },
-            { label: "b", prompt: "Write the caller's phone number or email.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Write the caller's phone number or email.",
+              marks: 2,
+            },
             { label: "c", prompt: "Write what the caller wants.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Message taking", statement: "A message records name, contact and reason clearly." },
+              {
+                kind: "skill",
+                name: "Message taking",
+                statement:
+                  "A message records name, contact and reason clearly.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Name written correctly.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Contact detail complete and accurate.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Reason for calling stated clearly.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Name written correctly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Contact detail complete and accurate.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Reason for calling stated clearly.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) Name. (b) Contact. (c) Reason.",
             commonErrors: ["Missing the contact detail or the reason."],
@@ -142,7 +213,7 @@ export const lesson31: Lesson = {
           id: "langab-u3-l31q9",
           difficulty: "foundation",
           totalMarks: 2,
-          stem: "A teacher says a name letter by letter: \"L-U-C-Y.\" What is the name?",
+          stem: 'A teacher says a name letter by letter: "L-U-C-Y." What is the name?',
           response: {
             type: "mcq",
             choices: [
@@ -155,11 +226,23 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Spelling names", statement: "Join the letters you hear into a name." },
+              {
+                kind: "skill",
+                name: "Spelling names",
+                statement: "Join the letters you hear into a name.",
+              },
             ],
             steps: [
-              { reasoning: "The letters L-U-C-Y spell Lucy.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The letters L-U-C-Y spell Lucy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Lucy",
             commonErrors: ["Adding extra letters that were not heard."],
@@ -169,7 +252,7 @@ export const lesson31: Lesson = {
           id: "langab-u3-l31q10",
           difficulty: "foundation",
           totalMarks: 2,
-          stem: "What does the phrase \"Could you repeat the number, please?\" do?",
+          stem: 'What does the phrase "Could you repeat the number, please?" do?',
           response: {
             type: "mcq",
             choices: [
@@ -182,11 +265,23 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Asking for repetition", statement: "Repeat requests help you catch key details." },
+              {
+                kind: "skill",
+                name: "Asking for repetition",
+                statement: "Repeat requests help you catch key details.",
+              },
             ],
             steps: [
-              { reasoning: "\"Repeat\" means say again.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: '"Repeat" means say again.',
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Asks the speaker to say the number again",
             commonErrors: ["Thinking the phrase gives a number."],
@@ -214,11 +309,23 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening for place", statement: "Catch both the number and the street name." },
+              {
+                kind: "skill",
+                name: "Listening for place",
+                statement: "Catch both the number and the street name.",
+              },
             ],
             steps: [
-              { reasoning: "Sam lives at number five on Green Street.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Sam lives at number five on Green Street.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Number five, Green Street",
             commonErrors: ["Missing the house number."],
@@ -246,15 +353,35 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening for numbers", statement: "The question asks about the whole group, not the new students." },
+              {
+                kind: "skill",
+                name: "Listening for numbers",
+                statement:
+                  "The question asks about the whole group, not the new students.",
+              },
             ],
             steps: [
-              { reasoning: "The group has twelve students.", marks: 1, markCode: "M" },
-              { reasoning: "Three is the number of new students, a different detail.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The group has twelve students.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Three is the number of new students, a different detail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Twelve students",
-            commonErrors: ["Answering with the number of new students instead of the total."],
+            commonErrors: [
+              "Answering with the number of new students instead of the total.",
+            ],
           },
         },
         {
@@ -268,19 +395,32 @@ export const lesson31: Lesson = {
               { id: "a", text: "Stop listening" },
               { id: "b", text: "Guess and say nothing" },
               { id: "c", text: "Change the subject completely" },
-              { id: "d", text: "Say \"Sorry?\" and ask the speaker to repeat" },
+              { id: "d", text: 'Say "Sorry?" and ask the speaker to repeat' },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Active listening", statement: "Asking for repetition is part of good listening." },
+              {
+                kind: "skill",
+                name: "Active listening",
+                statement: "Asking for repetition is part of good listening.",
+              },
             ],
             steps: [
-              { reasoning: "Asking for repetition helps you catch the key detail.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Asking for repetition helps you catch the key detail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Say \"Sorry?\" and ask the speaker to repeat",
+            finalAnswer: '**(d)** Say "Sorry?" and ask the speaker to repeat',
             commonErrors: ["Guessing instead of checking."],
           },
         },
@@ -301,11 +441,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pre-listening", statement: "Knowing what to listen for focuses attention." },
+              {
+                kind: "skill",
+                name: "Pre-listening",
+                statement: "Knowing what to listen for focuses attention.",
+              },
             ],
             steps: [
-              { reasoning: "Deciding the needed details is the useful pre-listening step.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Deciding the needed details is the useful pre-listening step.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Decide which details you need to catch",
             commonErrors: ["Trying to understand every single word."],
@@ -319,14 +472,31 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dictation", statement: "Write each word exactly as heard." },
+              {
+                kind: "skill",
+                name: "Dictation",
+                statement: "Write each word exactly as heard.",
+              },
             ],
             steps: [
-              { reasoning: "First word written correctly.", marks: 1, markCode: "M" },
-              { reasoning: "Second word written correctly.", marks: 1, markCode: "M" },
-              { reasoning: "Third word written correctly.", marks: 1, markCode: "A" },
+              {
+                reasoning: "First word written correctly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Second word written correctly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Third word written correctly.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The three words exactly as read aloud (e.g. school, seven, Sunday).",
+            finalAnswer:
+              "The three words exactly as read aloud (e.g. school, seven, Sunday).",
             commonErrors: ["Writing similar but different words."],
           },
         },
@@ -348,12 +518,27 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Catching contact details", statement: "Numbers are given digit by digit — write each one." },
+              {
+                kind: "skill",
+                name: "Catching contact details",
+                statement: "Numbers are given digit by digit — write each one.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Phone number 012 555 880 (or 012555880), all digits correct.", marks: 2, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Phone number 012 555 880 (or 012555880), all digits correct.",
+                marks: 2,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Tuesday.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "After school.", marks: 1, markCode: "A" },
+              {
+                part: "c",
+                reasoning: "After school.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 012555880. (b) Tuesday. (c) After school.",
             commonErrors: ["Missing a digit in the phone number."],
@@ -377,14 +562,35 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Message taking", statement: "Record who called, for whom, and what they want." },
+              {
+                kind: "skill",
+                name: "Message taking",
+                statement: "Record who called, for whom, and what they want.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Caller is Mr Jones.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Message is for Tom.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Match on Saturday at three p.m. — event, day and time all included.", marks: 3, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Caller is Mr Jones.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Message is for Tom.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Match on Saturday at three p.m. — event, day and time all included.",
+                marks: 3,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Mr Jones. (b) Tom. (c) The match is on Saturday at three p.m.",
+            finalAnswer:
+              "(a) Mr Jones. (b) Tom. (c) The match is on Saturday at three p.m.",
             commonErrors: ["Missing the day or the time of the match."],
           },
         },
@@ -394,21 +600,50 @@ export const lesson31: Lesson = {
           totalMarks: 4,
           stem: "Write a short voicemail message of your own.",
           parts: [
-            { label: "a", prompt: "Greet the listener and say your name.", marks: 1 },
-            { label: "b", prompt: "Give one phone number and one time or date.", marks: 2 },
-            { label: "c", prompt: "Say goodbye or \"see you\".", marks: 1 },
+            {
+              label: "a",
+              prompt: "Greet the listener and say your name.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give one phone number and one time or date.",
+              marks: 2,
+            },
+            { label: "c", prompt: 'Say goodbye or "see you".', marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Voicemail format", statement: "Greeting + name + details + closing." },
+              {
+                kind: "convention",
+                name: "Voicemail format",
+                statement: "Greeting + name + details + closing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Greeting and name present, e.g. \"Hi, it's Maria.\"", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "One correct number format and one correct time or date.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "A polite closing such as \"See you!\"", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: 'Greeting and name present, e.g. "Hi, it\'s Maria."',
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "One correct number format and one correct time or date.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: 'A polite closing such as "See you!"',
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Hi, it's ... (b) number + time/date. (c) See you!",
+            finalAnswer:
+              "(a) Hi, it's ... (b) number + time/date. (c) See you!",
             commonErrors: ["Forgetting the name or the closing."],
           },
         },
@@ -423,21 +658,52 @@ export const lesson31: Lesson = {
             text: "Attention! The school trip to the museum is cancelled on Monday. The new date is Wednesday, the fourteenth of June. Students must meet at the main gate at eight fifteen.",
           },
           parts: [
-            { label: "a", prompt: "What has changed about the trip?", marks: 2 },
+            {
+              label: "a",
+              prompt: "What has changed about the trip?",
+              marks: 2,
+            },
             { label: "b", prompt: "Write the new date.", marks: 1 },
-            { label: "c", prompt: "Write where students must meet and at what time.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Write where students must meet and at what time.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening for changes", statement: "Announcements often correct earlier information — catch the change first." },
+              {
+                kind: "skill",
+                name: "Listening for changes",
+                statement:
+                  "Announcements often correct earlier information — catch the change first.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "The trip is cancelled on Monday / moved to a new date.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Wednesday, the fourteenth of June.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Main gate at eight fifteen — place and time both correct.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "The trip is cancelled on Monday / moved to a new date.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Wednesday, the fourteenth of June.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Main gate at eight fifteen — place and time both correct.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Cancelled on Monday. (b) Wednesday 14 June. (c) Main gate, 8:15.",
+            finalAnswer:
+              "(a) Cancelled on Monday. (b) Wednesday 14 June. (c) Main gate, 8:15.",
             commonErrors: ["Missing that the Monday trip was cancelled."],
           },
         },
@@ -454,7 +720,11 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Key details", statement: "Catch the name and the place from a short text." },
+              {
+                kind: "skill",
+                name: "Key details",
+                statement: "Catch the name and the place from a short text.",
+              },
             ],
             steps: [
               { reasoning: "Name is Lena.", marks: 1, markCode: "M" },
@@ -470,16 +740,17 @@ export const lesson31: Lesson = {
     {
       id: "langab-u3-listening-details",
       title: "Listening for details in context",
-      skill: "Understand simple announcements and dialogues and pick out who, what, where and when.",
+      skill:
+        "Understand simple announcements and dialogues and pick out who, what, where and when.",
       lesson: {
         sections: [
           {
             heading: "Announcements",
-            body: "Announcements give information to a group: \"The library closes at five today.\" \"Bus number twelve goes to the station.\" Listen for the main fact first, then any extra details like time or place.",
+            body: 'Announcements give information to a group: "The library closes at five today." "Bus number twelve goes to the station." Listen for the main fact first, then any extra details like time or place.',
           },
           {
             heading: "Short dialogues",
-            body: "In dialogues, two people exchange information. Identify **who** is speaking, **what** they want, and **where/when** it happens. Example: \"Are you free on Saturday?\" — \"Yes, after lunch.\"",
+            body: 'In dialogues, two people exchange information. Identify **who** is speaking, **what** they want, and **where/when** it happens. Example: "Are you free on Saturday?" — "Yes, after lunch."',
           },
           {
             heading: "Guessing meaning",
@@ -487,11 +758,18 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Announcement facts", statement: "What + where/when (The library closes at five)." },
-          { name: "Dialogue clues", statement: "Who + wants what + when/where." },
+          {
+            name: "Announcement facts",
+            statement: "What + where/when (The library closes at five).",
+          },
+          {
+            name: "Dialogue clues",
+            statement: "Who + wants what + when/where.",
+          },
         ],
         workedExample: {
-          problem: "You hear: \"The train to Paris leaves from platform three.\" Where does it leave from?",
+          problem:
+            'You hear: "The train to Paris leaves from platform three." Where does it leave from?',
           solution: "Platform three.",
         },
       },
@@ -513,11 +791,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Dialogue", statement: "A dialogue is a conversation between two or more people." },
+              {
+                kind: "definition",
+                name: "Dialogue",
+                statement:
+                  "A dialogue is a conversation between two or more people.",
+              },
             ],
             steps: [
-              { reasoning: "A dialogue has at least two speakers taking turns.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "A dialogue has at least two speakers taking turns.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Two people taking turns",
             commonErrors: ["Thinking a dialogue is a monologue."],
@@ -531,12 +822,28 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Catching times", statement: "Write the time exactly as heard." },
+              {
+                kind: "skill",
+                name: "Catching times",
+                statement: "Write the time exactly as heard.",
+              },
             ],
             steps: [
-              { reasoning: "The time is nine o'clock.", marks: 1, markCode: "M" },
-              { reasoning: "Write it as 9:00 or nine o'clock.", marks: 1, markCode: "M" },
-              { reasoning: "Answer matches the announcement.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The time is nine o'clock.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Write it as 9:00 or nine o'clock.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer matches the announcement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Nine o'clock / 9:00.",
             commonErrors: ["Writing a different time."],
@@ -555,13 +862,34 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Announcement comprehension", statement: "Find the day, the change and the time in the announcement." },
+              {
+                kind: "skill",
+                name: "Announcement comprehension",
+                statement:
+                  "Find the day, the change and the time in the announcement.",
+              },
             ],
             steps: [
-              { reasoning: "Sports day is on Friday (changed from Thursday).", marks: 1, markCode: "M" },
-              { reasoning: "It starts at nine o'clock.", marks: 1, markCode: "M" },
-              { reasoning: "Students must wear sports clothes.", marks: 1, markCode: "A" },
-              { reasoning: "All three details correct.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Sports day is on Friday (changed from Thursday).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It starts at nine o'clock.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Students must wear sports clothes.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "All three details correct.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Friday; nine o'clock; wear sports clothes.",
             commonErrors: ["Missing that the day changed from Thursday."],
@@ -575,17 +903,41 @@ export const lesson31: Lesson = {
           parts: [
             { label: "a", prompt: "Name the event.", marks: 1 },
             { label: "b", prompt: "Give the day and time.", marks: 2 },
-            { label: "c", prompt: "Give one instruction for students.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Give one instruction for students.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Announcements", statement: "An announcement gives the event, when, and what to do." },
+              {
+                kind: "convention",
+                name: "Announcements",
+                statement:
+                  "An announcement gives the event, when, and what to do.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Event clearly named.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Day and time both correct.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "One clear instruction.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Event clearly named.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Day and time both correct.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "One clear instruction.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) Event. (b) Day + time. (c) Instruction.",
             commonErrors: ["Forgetting the time or the instruction."],
@@ -608,11 +960,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Main idea first", statement: "Catch the main fact, then the extra details." },
+              {
+                kind: "skill",
+                name: "Main idea first",
+                statement: "Catch the main fact, then the extra details.",
+              },
             ],
             steps: [
-              { reasoning: "The main fact is the most important part of an announcement.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The main fact is the most important part of an announcement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** The main fact",
             commonErrors: ["Trying to understand every word equally."],
@@ -622,7 +987,7 @@ export const lesson31: Lesson = {
           id: "langab-u3-l31q22",
           difficulty: "foundation",
           totalMarks: 2,
-          stem: "In the sentence \"The train leaves from platform five,\" what is a platform?",
+          stem: 'In the sentence "The train leaves from platform five," what is a platform?',
           response: {
             type: "mcq",
             choices: [
@@ -635,11 +1000,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Platform", statement: "A platform is the place where passengers board trains." },
+              {
+                kind: "definition",
+                name: "Platform",
+                statement:
+                  "A platform is the place where passengers board trains.",
+              },
             ],
             steps: [
-              { reasoning: "A platform is where trains stop and passengers board.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A platform is where trains stop and passengers board.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** A place where trains stop",
             commonErrors: ["Confusing platform with timetable."],
@@ -667,14 +1046,28 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dialogue details", statement: "B says yes but gives a time condition." },
+              {
+                kind: "skill",
+                name: "Dialogue details",
+                statement: "B says yes but gives a time condition.",
+              },
             ],
             steps: [
-              { reasoning: "B can come only after seven.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "B can come only after seven.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** After seven",
-            commonErrors: ["Answering with the day instead of the time condition."],
+            commonErrors: [
+              "Answering with the day instead of the time condition.",
+            ],
           },
         },
         {
@@ -699,12 +1092,29 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Catching details", statement: "The question asks for the day, not the opening time." },
+              {
+                kind: "skill",
+                name: "Catching details",
+                statement:
+                  "The question asks for the day, not the opening time.",
+              },
             ],
             steps: [
-              { reasoning: "The pool is closed on Mondays.", marks: 1, markCode: "M" },
-              { reasoning: "Ten o'clock is when it opens, a different detail.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The pool is closed on Mondays.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Ten o'clock is when it opens, a different detail.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** On Mondays",
             commonErrors: ["Confusing the closing day with the opening time."],
@@ -714,7 +1124,7 @@ export const lesson31: Lesson = {
           id: "langab-u3-l31q25",
           difficulty: "challenge",
           totalMarks: 2,
-          stem: "You hear: \"The meeting is moved from Room 4 to Room 9.\" Where is the meeting now?",
+          stem: 'You hear: "The meeting is moved from Room 4 to Room 9." Where is the meeting now?',
           response: {
             type: "mcq",
             choices: [
@@ -727,11 +1137,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Changes of plan", statement: "With \"moved from ... to ...\" the new place comes second." },
+              {
+                kind: "skill",
+                name: "Changes of plan",
+                statement:
+                  'With "moved from ... to ..." the new place comes second.',
+              },
             ],
             steps: [
-              { reasoning: "The meeting moved to Room 9; Room 4 is the old place.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The meeting moved to Room 9; Room 4 is the old place.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Room 9",
             commonErrors: ["Choosing the old room number."],
@@ -754,11 +1178,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Dialogue", statement: "A dialogue is a spoken exchange between speakers." },
+              {
+                kind: "definition",
+                name: "Dialogue",
+                statement: "A dialogue is a spoken exchange between speakers.",
+              },
             ],
             steps: [
-              { reasoning: "A dialogue involves two or more speakers taking turns.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A dialogue involves two or more speakers taking turns.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Two or more people talking to each other",
             commonErrors: ["Confusing a dialogue with a monologue."],
@@ -777,12 +1214,28 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening for place", statement: "Pick out the place words from a sentence." },
+              {
+                kind: "skill",
+                name: "Listening for place",
+                statement: "Pick out the place words from a sentence.",
+              },
             ],
             steps: [
-              { reasoning: "The cinema is next to the bank.", marks: 1, markCode: "M" },
-              { reasoning: "It is also opposite the park.", marks: 1, markCode: "M" },
-              { reasoning: "Place correctly identified.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The cinema is next to the bank.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It is also opposite the park.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Place correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Next to the bank, opposite the park.",
             commonErrors: ["Missing one of the two place details."],
@@ -799,23 +1252,52 @@ export const lesson31: Lesson = {
             text: "A: Let's meet at the café at five.\nB: OK, see you there.",
           },
           parts: [
-            { label: "a", prompt: "What are the two people planning to do?", marks: 1 },
+            {
+              label: "a",
+              prompt: "What are the two people planning to do?",
+              marks: 1,
+            },
             { label: "b", prompt: "Where will they meet?", marks: 1 },
             { label: "c", prompt: "When will they meet?", marks: 1 },
-            { label: "d", prompt: "Write one full sentence about the plan.", marks: 1 },
+            {
+              label: "d",
+              prompt: "Write one full sentence about the plan.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Who, what, where, when", statement: "Identify the action and the details in a dialogue." },
+              {
+                kind: "skill",
+                name: "Who, what, where, when",
+                statement: "Identify the action and the details in a dialogue.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "They are meeting / meeting up.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "They are meeting / meeting up.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "At the café.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "At five (o'clock).", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Correct full sentence, e.g. \"They will meet at the café at five.\"", marks: 1, markCode: "A" },
+              {
+                part: "c",
+                reasoning: "At five (o'clock).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  'Correct full sentence, e.g. "They will meet at the café at five."',
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Meet. (b) Café. (c) Five. (d) They meet at the café at five.",
+            finalAnswer:
+              "(a) Meet. (b) Café. (c) Five. (d) They meet at the café at five.",
             commonErrors: ["Missing the time or the place."],
           },
         },
@@ -838,44 +1320,90 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Announcement facts", statement: "Number, destination, frequency and place are all key facts." },
+              {
+                kind: "skill",
+                name: "Announcement facts",
+                statement:
+                  "Number, destination, frequency and place are all key facts.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Bus number seven.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "To the airport.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Bus number seven.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "To the airport.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Every hour.", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "From bay three.", marks: 1, markCode: "A" },
+              {
+                part: "d",
+                reasoning: "From bay three.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Number 7. (b) Airport. (c) Every hour. (d) Bay three.",
-            commonErrors: ["Mixing up the destination and the departure point."],
+            finalAnswer:
+              "(a) Number 7. (b) Airport. (c) Every hour. (d) Bay three.",
+            commonErrors: [
+              "Mixing up the destination and the departure point.",
+            ],
           },
         },
         {
           id: "langab-u3-l31q30",
           difficulty: "core",
           totalMarks: 5,
-          stem: "Read this sentence and answer the questions about the word \"starving.\"",
+          stem: 'Read this sentence and answer the questions about the word "starving."',
           extract: {
             title: "At lunchtime",
             author: "Written for Akademik Space",
             text: "I'm starving — let's eat now!",
           },
           parts: [
-            { label: "a", prompt: "What does \"starving\" probably mean here?", marks: 2 },
-            { label: "b", prompt: "What does the speaker want to do?", marks: 1 },
-            { label: "c", prompt: "Which words in the sentence help you guess the meaning?", marks: 2 },
+            {
+              label: "a",
+              prompt: 'What does "starving" probably mean here?',
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What does the speaker want to do?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Which words in the sentence help you guess the meaning?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Guessing meaning", statement: "Use the words around an unknown word to guess its meaning." },
+              {
+                kind: "skill",
+                name: "Guessing meaning",
+                statement:
+                  "Use the words around an unknown word to guess its meaning.",
+              },
             ],
             steps: [
               { part: "a", reasoning: "Very hungry.", marks: 2, markCode: "M" },
               { part: "b", reasoning: "Eat now.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "\"let's eat now\" shows the person needs food.", marks: 2, markCode: "A" },
+              {
+                part: "c",
+                reasoning: '"let\'s eat now" shows the person needs food.',
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Very hungry. (b) Eat. (c) \"let's eat now\" gives the clue.",
+            finalAnswer:
+              '(a) Very hungry. (b) Eat. (c) "let\'s eat now" gives the clue.',
             commonErrors: ["Guessing without using the context words."],
           },
         },
@@ -887,14 +1415,31 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Announcement details", statement: "Announcements give facts: what, when, where, and what to do." },
+              {
+                kind: "skill",
+                name: "Announcement details",
+                statement:
+                  "Announcements give facts: what, when, where, and what to do.",
+              },
             ],
             steps: [
-              { reasoning: "Any three suitable details, e.g. a day, a time, a place.", marks: 2, markCode: "M" },
-              { reasoning: "All three are realistic announcement details.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Any three suitable details, e.g. a day, a time, a place.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "All three are realistic announcement details.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "E.g. the event name, the day, the time, the place, an instruction (any three).",
-            commonErrors: ["Writing details that cannot appear in an announcement."],
+            finalAnswer:
+              "E.g. the event name, the day, the time, the place, an instruction (any three).",
+            commonErrors: [
+              "Writing details that cannot appear in an announcement.",
+            ],
           },
         },
         {
@@ -908,19 +1453,44 @@ export const lesson31: Lesson = {
             text: "The football match is not on Saturday. It is on Sunday at four o'clock instead. Bring your team shirt.",
           },
           parts: [
-            { label: "a", prompt: "What has changed about the match?", marks: 2 },
+            {
+              label: "a",
+              prompt: "What has changed about the match?",
+              marks: 2,
+            },
             { label: "b", prompt: "Write the new day and time.", marks: 2 },
             { label: "c", prompt: "What must students bring?", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening for changes", statement: "Catch what was cancelled and the replacement details." },
+              {
+                kind: "skill",
+                name: "Listening for changes",
+                statement:
+                  "Catch what was cancelled and the replacement details.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "The match is no longer on Saturday — the day changed.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Sunday at four o'clock.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Their team shirt.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "The match is no longer on Saturday — the day changed.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Sunday at four o'clock.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Their team shirt.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) Day changed. (b) Sunday, 4:00. (c) Team shirt.",
             commonErrors: ["Missing the change from Saturday to Sunday."],

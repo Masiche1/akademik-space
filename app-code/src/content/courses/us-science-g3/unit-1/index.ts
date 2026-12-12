@@ -10,6 +10,7 @@ export const unit1: Unit = {
   id: "sci3-u1",
   code: "1",
   title: "Plants and Their Needs",
-  description: "What plants need to grow: light, water, air, soil and the parts of plants.",
+  description:
+    "What plants need to grow: light, water, air, soil and the parts of plants.",
   lessons: [lesson11, lesson12, lesson13, lesson14, lesson15, lesson16],
 };

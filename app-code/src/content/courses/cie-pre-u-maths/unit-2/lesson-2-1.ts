@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson21: Lesson = {
   id: "cipum-u2-lesson-2-1",
@@ -36,10 +37,63 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Conics at Pre-U",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "The four conics",
+                  columns: ["Conic", "Standard form", "Eccentricity $e$"],
+                  rows: [
+                    ["Circle", "$x^2+y^2=r^2$", "$0$"],
+                    [
+                      "Ellipse",
+                      "$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$",
+                      "$0<e<1$",
+                    ],
+                    ["Parabola", "$y^2=4ax$", "$1$"],
+                    [
+                      "Hyperbola",
+                      "$\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$",
+                      "$e>1$",
+                    ],
+                  ],
+                },
+              ],
+            },
             body: "Beyond IGCSE circles, Pre-U covers parabolas $y^2 = 4ax$ (focus $(a,0)$, directrix $x = -a$), ellipses $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, and hyperbolas $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$. Eccentricity $e$: circle $e=0$, ellipse $0<e<1$, parabola $e=1$, hyperbola $e>1$.",
           },
           {
             heading: "Key results",
+            figure: graphFigure({
+              x: [-6, 8],
+              y: [-6, 7],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-3, -7],
+                    [-3, 7],
+                  ],
+                  label: "directrix $x=-a$",
+                  dashed: true,
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [1, 3.5],
+                    [3, 6],
+                    [4, 6.9],
+                  ],
+                  label: "parabola $y^2=4ax$",
+                },
+              ],
+              points: [{ at: [3, 0], label: "focus $(a,0)$" }],
+              caption:
+                "Every point on the parabola is equidistant from focus and directrix.",
+            }),
             body: "Parabola: any point equidistant from focus and directrix. Ellipse: sum of distances to two foci is constant $2a$. Hyperbola: difference of distances is constant $2a$. These definitions generate the standard equations.",
           },
         ],
@@ -62,9 +116,139 @@ export const lesson21: Lesson = {
         workedExample: {
           problem: "Find the focus of the parabola $y^2 = 12x$.",
           solution: "$4a = 12 \\Rightarrow a = 3$; focus is $(3, 0)$.",
+          figure: graphFigure({
+            x: [-5, 8],
+            y: [-7, 7],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-3, -7],
+                  [-3, 7],
+                ],
+                label: "directrix $x=-3$",
+                dashed: true,
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [1, 3.5],
+                  [3, 6],
+                ],
+                label: "$y^2=12x$",
+              },
+            ],
+            points: [{ at: [3, 0], label: "focus $(3,0)$" }],
+            caption: "$4a=12$, so $a=3$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u2-co-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Find the coordinates of the focus and the equation of the directrix of the parabola $y^2 = 8x$.",
+          figure: graphFigure({
+            x: [-4, 6],
+            y: [-6, 6],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-2, -6],
+                  [-2, 6],
+                ],
+                label: "directrix",
+                dashed: true,
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [1, 2.8],
+                  [2, 4],
+                ],
+                label: "$y^2=8x$",
+              },
+            ],
+            points: [{ at: [2, 0], label: "focus" }],
+            caption: "$4a=8$, so $a=2$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Parabola",
+                statement: "$y^2=4ax$; focus $(a,0)$; directrix $x=-a$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$4a=8 \\Rightarrow a=2$; focus $(2,0)$, directrix $x=-2$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: focus $(2,0)$; directrix $x=-2$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Focus $(2,0)$; $x=-2$",
+          },
+        },
+        {
+          id: "cipum-u2-co-q18",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "For the ellipse $\\frac{x^2}{25}+\\frac{y^2}{9}=1$, find the coordinates of the foci.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ellipse data",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["$a^2$", "$25$ → $a=5$"],
+                  ["$b^2$", "$9$ → $b=3$"],
+                  ["$c^2=a^2-b^2$", "$16$ → $c=4$"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Ellipse foci",
+                statement: "$c^2=a^2-b^2$; foci $(\\pm c,0)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$c^2=25-9=16$, $c=4$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Foci $(\\pm4,0)$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Answer: $(4,0)$ and $(-4,0)$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(\\pm4,0)$",
+          },
+        },
         {
           id: "cipum-u2-co-q1",
           difficulty: "foundation",
@@ -277,13 +461,13 @@ export const lesson21: Lesson = {
               {
                 kind: "law",
                 name: "Hyperbola",
-                statement:
-                  "Vertices give $a$; asymptotes give $\\frac{b}{a}$.",
+                statement: "Vertices give $a$; asymptotes give $\\frac{b}{a}$.",
               },
             ],
             steps: [
               {
-                reasoning: "Vertices $(\\pm 4, 0)$ give $a = 4$, so $a^2 = 16$.",
+                reasoning:
+                  "Vertices $(\\pm 4, 0)$ give $a = 4$, so $a^2 = 16$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -389,8 +573,7 @@ export const lesson21: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$c^2 = a^2 - b^2 = 16$, so $c = 4$.",
+                reasoning: "$c^2 = a^2 - b^2 = 16$, so $c = 4$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -461,7 +644,8 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$4a = 12 \\Rightarrow a = 3$; focus $(3,0)$, directrix $x = -3$.",
+                reasoning:
+                  "$4a = 12 \\Rightarrow a = 3$; focus $(3,0)$, directrix $x = -3$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -493,8 +677,7 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$a = 3$, $b = 2$; $2a + 2b = 6 + 4 = 10$.",
+                reasoning: "$a = 3$, $b = 2$; $2a + 2b = 6 + 4 = 10$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -527,7 +710,8 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$a = 4$, $b = 3$; asymptotes $y = \\pm \\frac{3}{4}x$.",
+                reasoning:
+                  "$a = 4$, $b = 3$; asymptotes $y = \\pm \\frac{3}{4}x$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -585,7 +769,8 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Substitute $y = x + 2$ into $y^2 = 8x$: $(x+2)^2 = 8x$.",
+                reasoning:
+                  "Substitute $y = x + 2$ into $y^2 = 8x$: $(x+2)^2 = 8x$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -596,7 +781,8 @@ export const lesson21: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Repeated root $x = 2$ gives $y = 4$; point $(2, 4)$.",
+                reasoning:
+                  "Repeated root $x = 2$ gives $y = 4$; point $(2, 4)$.",
                 marks: 1,
                 markCode: "M",
               },

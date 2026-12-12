@@ -36,6 +36,25 @@ export const lesson101: Lesson = {
           {
             heading: "Core skills",
             body: "Stage 7 covers place value to millions, factors and multiples, fractions, decimals, percentages and order of operations. Checkpoint questions mix these in short exam-style items.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Stage 7 number skills",
+                  columns: ["Skill", "Key idea"],
+                  rows: [
+                    ["Place value", "To millions"],
+                    ["HCF / LCM", "Common factor / multiple"],
+                    ["Fractions & decimals", "Equivalent forms"],
+                    [
+                      "Percentages",
+                      "$\\% = \\frac{\\text{part}}{\\text{whole}} \\times 100$",
+                    ],
+                    ["Order of operations", "BIDMAS"],
+                  ],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -54,9 +73,125 @@ export const lesson101: Lesson = {
           problem: "Find HCF and LCM of 12 and 18.",
           solution:
             "Factors of 12: 1,2,3,4,6,12; of 18: 1,2,3,6,9,18. HCF = 6. LCM = 36.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Factors of 12 and 18",
+                columns: ["Number", "Factors"],
+                rows: [
+                  ["$12$", "$1, 2, 3, 4, 6, 12$"],
+                  ["$18$", "$1, 2, 3, 6, 9, 18$"],
+                  ["HCF", "Largest common factor: $6$"],
+                  ["LCM", "Smallest common multiple: $36$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s7-n-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table lists the factors of $24$ and $36$. Work out the HCF and the LCM.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Factors",
+                columns: ["Number", "Factors", "HCF", "LCM"],
+                rows: [
+                  ["$24$", "$1,2,3,4,6,8,12,24$", "?", "?"],
+                  ["$36$", "$1,2,3,4,6,9,12,18,36$", "", ""],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "HCF", answer: 12 },
+              { label: "LCM", answer: 72 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "HCF/LCM",
+                statement:
+                  "HCF = largest shared factor; LCM = smallest shared multiple.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Common factors: $1,2,3,4,6,12$ → HCF $= 12$.",
+                working: "12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Multiples of $24$: $24,48,72$; of $36$: $36,72$ → LCM $= 72$.",
+                working: "72",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "HCF $= 12$, LCM $= 72$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "HCF $= 12$; LCM $= 72$",
+            commonErrors: [
+              "Choosing $6$ — that's a common factor but not the largest.",
+            ],
+          },
+        },
+        {
+          id: "cilm-u10-s7-n-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows exam results. Work out $45$ as a percentage of $60$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percentage of a total",
+                columns: ["Part", "Whole", "Percentage"],
+                rows: [["$45$", "$60$", "?"]],
+              },
+            ],
+            caption: "$\\% = \\frac{\\text{part}}{\\text{whole}} \\times 100$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "percentage", answer: 75 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percentage",
+                statement: "$\\frac{45}{60} \\times 100 = 75\\%$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\frac{45}{60} = 0.75$ → $75\\%$.",
+                working: "75",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $75\\%$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$75\\%$",
+            commonErrors: ["Giving $0.75$ without multiplying by $100$."],
+          },
+        },
         {
           id: "cilm-u10-s7-n-q1",
           difficulty: "foundation",
@@ -195,7 +330,8 @@ export const lesson101: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The 6 is in the ten-thousands place: $6 \\times 10\\,000 = 60\\,000$.",
+                reasoning:
+                  "The 6 is in the ten-thousands place: $6 \\times 10\\,000 = 60\\,000$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -242,7 +378,8 @@ export const lesson101: Lesson = {
               {
                 kind: "technique",
                 name: "Decimal conversion",
-                statement: "Decimals, fractions and percentages are equivalent forms.",
+                statement:
+                  "Decimals, fractions and percentages are equivalent forms.",
               },
             ],
             steps: [
@@ -252,7 +389,8 @@ export const lesson101: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$\\frac{64}{100} = \\frac{16}{25}$ after dividing by 4.",
+                reasoning:
+                  "$\\frac{64}{100} = \\frac{16}{25}$ after dividing by 4.",
                 marks: 1,
                 markCode: "M",
               },
@@ -337,7 +475,8 @@ export const lesson101: Lesson = {
               {
                 kind: "technique",
                 name: "Equivalent fractions",
-                statement: "A terminating decimal can be written over a power of 10.",
+                statement:
+                  "A terminating decimal can be written over a power of 10.",
               },
             ],
             steps: [
@@ -378,7 +517,11 @@ export const lesson101: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "The sale price is $\\$102$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The sale price is $\\$102$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\$102$",
           },
@@ -408,7 +551,8 @@ export const lesson101: Lesson = {
             ],
             steps: [
               {
-                reasoning: "29 has only factors 1 and 29; the others have more.",
+                reasoning:
+                  "29 has only factors 1 and 29; the others have more.",
                 marks: 1,
                 markCode: "A",
               },
@@ -463,7 +607,8 @@ export const lesson101: Lesson = {
               {
                 kind: "law",
                 name: "BIDMAS",
-                statement: "Brackets, division and multiplication before addition.",
+                statement:
+                  "Brackets, division and multiplication before addition.",
               },
             ],
             steps: [
@@ -529,7 +674,8 @@ export const lesson101: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Multiples of 24 include $24,48,72$; $72$ is divisible by 18.",
+                reasoning:
+                  "Multiples of 24 include $24,48,72$; $72$ is divisible by 18.",
                 marks: 1,
                 markCode: "M",
               },
@@ -550,6 +696,54 @@ export const lesson101: Lesson = {
           {
             heading: "Fractions",
             body: "Equivalent fractions, simplifying by common factors, adding with common denominators. Ratios compare quantities — simplify like fractions.",
+            figure: {
+              kind: "labeled",
+              view: { width: 640, height: 260 },
+              shapes: [
+                {
+                  t: "rect",
+                  x: 60,
+                  y: 60,
+                  w: 240,
+                  h: 60,
+                  fill: "none",
+                  stroke: "var(--border)",
+                },
+                { t: "rect", x: 60, y: 60, w: 60, h: 60, fill: "url(#g-blue)" },
+                {
+                  t: "rect",
+                  x: 60,
+                  y: 140,
+                  w: 240,
+                  h: 60,
+                  fill: "none",
+                  stroke: "var(--border)",
+                },
+                {
+                  t: "rect",
+                  x: 60,
+                  y: 140,
+                  w: 40,
+                  h: 60,
+                  fill: "url(#g-green)",
+                },
+              ],
+              labels: [
+                { at: [180, 95], target: [180, 120], text: "$\\frac{1}{4}$" },
+                { at: [180, 175], target: [180, 200], text: "$\\frac{1}{6}$" },
+                {
+                  at: [420, 110],
+                  target: [330, 110],
+                  text: "common denominator $12$",
+                },
+                {
+                  at: [420, 150],
+                  target: [330, 170],
+                  text: "$\\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$",
+                },
+              ],
+              caption: "To add fractions, rewrite with a common denominator.",
+            },
           },
         ],
         keyFormulas: [
@@ -564,9 +758,129 @@ export const lesson101: Lesson = {
             "Simplify $\\frac{12}{18}$ and add $\\frac{1}{4} + \\frac{1}{6}$.",
           solution:
             "$\\frac{12}{18} = \\frac{2}{3}$. $\\frac{1}{4} + \\frac{1}{6} = \\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Working",
+                columns: ["Step", "Calculation", "Result"],
+                rows: [
+                  [
+                    "Simplify $\\frac{12}{18}$",
+                    "divide by $6$",
+                    "$\\frac{2}{3}$",
+                  ],
+                  [
+                    "$\\frac{1}{4}$ as twelfths",
+                    "$\\times 3$",
+                    "$\\frac{3}{12}$",
+                  ],
+                  [
+                    "$\\frac{1}{6}$ as twelfths",
+                    "$\\times 2$",
+                    "$\\frac{2}{12}$",
+                  ],
+                  ["Add", "$\\frac{3+2}{12}$", "$\\frac{5}{12}$"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s7-f-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows equivalent fractions. Use it to find $\\frac{1}{4} + \\frac{1}{6}$ as a fraction in its lowest terms.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Common denominator $12$",
+                columns: [
+                  "Fraction",
+                  "$\\frac{1}{4}$",
+                  "$\\frac{1}{6}$",
+                  "Sum",
+                ],
+                rows: [
+                  [
+                    "As twelfths",
+                    "$\\frac{3}{12}$",
+                    "$\\frac{2}{12}$",
+                    "$\\frac{5}{12}$",
+                  ],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Common denominator",
+                statement:
+                  "$\\frac{1}{4} + \\frac{1}{6} = \\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Convert both to twelfths, then add numerators.",
+                working: "5/12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $\\frac{5}{12}$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\frac{5}{12}$",
+            commonErrors: ["Adding denominators: $\\frac{1+1}{4+6}$ is wrong."],
+          },
+        },
+        {
+          id: "cilm-u10-s7-f-q18",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a ratio that needs simplifying. What is $18 : 24$ in its simplest form?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplifying a ratio",
+                columns: ["Ratio", "Divide both by $6$", "Simplest form"],
+                rows: [["$18 : 24$", "$3 : 4$", "?"]],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Simplify ratio",
+                statement: "Divide both terms by their HCF ($6$).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$18 \\div 6 = 3$; $24 \\div 6 = 4$ → $3 : 4$.",
+                working: "3:4",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $3 : 4$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$3 : 4$",
+            commonErrors: [
+              "Subtracting instead of dividing: $18-24$ is meaningless.",
+            ],
+          },
+        },
         {
           id: "cilm-u10-s7-f-q1",
           difficulty: "foundation",
@@ -738,11 +1052,16 @@ export const lesson101: Lesson = {
             ],
             steps: [
               {
-                reasoning: "One part is $90\\div5=18$; smaller share is $2\\times18=36$.",
+                reasoning:
+                  "One part is $90\\div5=18$; smaller share is $2\\times18=36$.",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "The smaller share is $\\$36$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The smaller share is $\\$36$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\$36$",
           },
@@ -797,9 +1116,7 @@ export const lesson101: Lesson = {
                 statement: "Divide numerator by denominator.",
               },
             ],
-            steps: [
-              { reasoning: "$5\\div8=0.625$.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "$5\\div8=0.625$.", marks: 1, markCode: "A" }],
             finalAnswer: "0.625",
           },
         },
@@ -850,7 +1167,8 @@ export const lesson101: Lesson = {
               {
                 kind: "technique",
                 name: "Fraction subtraction",
-                statement: "Common denominator 12 gives $\\frac{9}{12}-\\frac{2}{12}=\\frac{7}{12}$.",
+                statement:
+                  "Common denominator 12 gives $\\frac{9}{12}-\\frac{2}{12}=\\frac{7}{12}$.",
               },
             ],
             steps: [
@@ -922,7 +1240,11 @@ export const lesson101: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Answer is $\\frac{7}{12}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Answer is $\\frac{7}{12}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\frac{7}{12}$",
           },
@@ -1004,7 +1326,8 @@ export const lesson101: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Total parts $=10$; for $200$ g one part is $20$ g, so pears are $2\\times20=40$ g.",
+                reasoning:
+                  "Total parts $=10$; for $200$ g one part is $20$ g, so pears are $2\\times20=40$ g.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1072,6 +1395,21 @@ export const lesson101: Lesson = {
           {
             heading: "Mixed practice",
             body: "Checkpoint questions combine place value, fractions, ratios and percentages in multi-step problems. Read carefully and show each step.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Mixed checkpoint skills",
+                  columns: ["Skill", "Typical question"],
+                  rows: [
+                    ["Place value", "Write $3.4$ million in figures"],
+                    ["Fractions", "Add $\\frac{1}{3} + \\frac{1}{6}$"],
+                    ["Ratio", "Share $60$ in ratio $2:3$"],
+                    ["Percentages", "$15\\%$ of $80$"],
+                  ],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -1089,9 +1427,132 @@ export const lesson101: Lesson = {
         workedExample: {
           problem: "Increase $50 by 20% then decrease the result by 10%.",
           solution: "$50 \\times 1.2 = 60$; then $60 \\times 0.9 = 54$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Successive percentage changes",
+                columns: ["Stage", "Calculation", "Value"],
+                rows: [
+                  ["Start", "", "$50$"],
+                  ["Increase $20\\%$", "$50 \\times 1.2$", "$60$"],
+                  ["Decrease $10\\%$", "$60 \\times 0.9$", "$54$"],
+                ],
+              },
+            ],
+            caption: "Net change: $54$ is $8\\%$ more than $50$.",
+          },
         },
       },
       questions: [
+        {
+          id: "cilm-u10-s7-mx-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows a two-step percentage problem. A coat costs $\\pounds80$ and is reduced by $25\\%$, then a further $10\\%$ discount is applied at the till. Work out the final price.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Coat discounts",
+                columns: ["Stage", "Calculation", "Price"],
+                rows: [
+                  ["Original", "", "$\\pounds80$"],
+                  ["$25\\%$ off", "$80 \\times 0.75$", "$\\pounds60$"],
+                  ["Further $10\\%$ off", "$60 \\times 0.90$", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "price (£)", answer: 54 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Successive percentages",
+                statement: "Apply each multiplier in turn: $0.75$ then $0.90$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$80 \\times 0.75 = \\pounds60$; $60 \\times 0.90 = \\pounds54$.",
+                working: "54",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total discount is $32.5\\%$, final $\\pounds54$.",
+                working: "54",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Final price $\\pounds54$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\pounds54$",
+            commonErrors: [
+              "Adding $25\\% + 10\\% = 35\\%$ once — discounts compound.",
+            ],
+          },
+        },
+        {
+          id: "cilm-u10-s7-mx-q18",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows $\\pounds72$ shared in a ratio. Work out the smaller share.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sharing $\\pounds72$",
+                columns: ["Step", "Working", "Value"],
+                rows: [
+                  ["Ratio", "", "$5 : 3$"],
+                  ["Total parts", "$5+3$", "$8$"],
+                  ["1 part", "$72 \\div 8$", "$\\pounds9$"],
+                  ["Smaller share", "$3 \\times 9$", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "share (£)", answer: 27 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Ratio sharing",
+                statement: "Smaller share $= \\frac{3}{8} \\times 72$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$3 \\times 9 = \\pounds27$ (check: $45 + 27 = 72$ ✓).",
+                working: "27",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Smaller share is $\\pounds27$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $\\pounds27$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$\\pounds27$",
+            commonErrors: ["Giving the larger share $\\pounds45$."],
+          },
+        },
         {
           id: "cilm-u10-s7-mx-q1",
           difficulty: "foundation",
@@ -1268,7 +1729,8 @@ export const lesson101: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Common factors include 1, 2, 3 and 6; the largest is 6.",
+                reasoning:
+                  "Common factors include 1, 2, 3 and 6; the largest is 6.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1424,7 +1886,8 @@ export const lesson101: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Unit prices are $6\\div12=0.50$ and $4.80\\div8=0.60$; the first is cheaper.",
+                reasoning:
+                  "Unit prices are $6\\div12=0.50$ and $4.80\\div8=0.60$; the first is cheaper.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1458,7 +1921,8 @@ export const lesson101: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Final price is $48$, not $50$, because percentages apply to different bases.",
+                reasoning:
+                  "Final price is $48$, not $50$, because percentages apply to different bases.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1520,7 +1984,8 @@ export const lesson101: Lesson = {
               {
                 kind: "law",
                 name: "BIDMAS",
-                statement: "Brackets first, then multiplication, then addition.",
+                statement:
+                  "Brackets first, then multiplication, then addition.",
               },
             ],
             steps: [
@@ -1559,19 +2024,23 @@ export const lesson101: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "After $10\\%$ reduction Ana receives $40\\times0.9=36$.",
+                reasoning:
+                  "After $10\\%$ reduction Ana receives $40\\times0.9=36$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "The $10\\%$ reduction applies proportionally, so Ana keeps $90\\%$ of her share.",
+                reasoning:
+                  "The $10\\%$ reduction applies proportionally, so Ana keeps $90\\%$ of her share.",
                 marks: 1,
                 markCode: "M",
               },
               { reasoning: "Ana receives $\\$36$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$\\$36$",
-            commonErrors: ["Applying the $10\\%$ reduction twice or using the wrong ratio part."],
+            commonErrors: [
+              "Applying the $10\\%$ reduction twice or using the wrong ratio part.",
+            ],
           },
         },
         {

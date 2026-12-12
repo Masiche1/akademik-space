@@ -37,6 +37,25 @@ export const lesson21: Lesson = {
           {
             heading: "Multiplication as equal groups",
             body: "3 × 5 means 3 groups of 5 = 15. Or 5 groups of 3 = 15 — same answer. Draw an array (rows and columns) to see it: 3 rows of 5 dots = 15 dots total.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 17], y: [-1, 6] },
+              elements: [
+                ...[0, 1, 2].flatMap((row) =>
+                  [0, 1, 2, 3, 4].map((col) => ({
+                    t: "point" as const,
+                    at: [col * 3, 5 - row * 2] as [number, number],
+                  })),
+                ),
+                {
+                  t: "label",
+                  at: [6, 6.2],
+                  text: "3 rows of 5 = 15",
+                  anchor: "middle",
+                },
+              ],
+              caption: "An array shows 3 × 5 = 15 dots.",
+            },
           },
           {
             heading: "Fact families",
@@ -54,6 +73,24 @@ export const lesson21: Lesson = {
           problem: "What is 7 × 5? Write the fact family.",
           solution:
             "7 × 5 = 35. Family: 7 × 5 = 35, 5 × 7 = 35, 35 ÷ 7 = 5, 35 ÷ 5 = 7.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fact family for 7, 5, 35",
+                columns: ["Fact", "Fact", "Fact", "Fact"],
+                rows: [
+                  [
+                    "$7 \\times 5 = 35$",
+                    "$5 \\times 7 = 35$",
+                    "$35 \\div 7 = 5$",
+                    "$35 \\div 5 = 7$",
+                  ],
+                ],
+              },
+            ],
+            caption: "One multiplication fact gives four related facts.",
+          },
         },
       },
       questions: [
@@ -237,6 +274,101 @@ export const lesson21: Lesson = {
             commonErrors: ["Forgetting the division facts in the family."],
           },
         },
+        {
+          id: "edpm2-u2-mult-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The array shows equal groups. How many dots altogether?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 13], y: [-1, 6] },
+            elements: [
+              ...[0, 1, 2, 3].flatMap((row) =>
+                [0, 1, 2].map((col) => ({
+                  t: "point" as const,
+                  at: [col * 3, 5 - row * 1.4] as [number, number],
+                })),
+              ),
+              {
+                t: "label",
+                at: [3, 6.2],
+                text: "4 rows of 3",
+                anchor: "middle",
+              },
+            ],
+            caption: "Count the dots: 4 rows with 3 dots in each row.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "7" },
+              { id: "b", text: "12" },
+              { id: "c", text: "10" },
+              { id: "d", text: "14" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Equal groups",
+                statement: "4 × 3 = 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4 rows of 3 dots = 4 × 3 = 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 12",
+            commonErrors: ["Adding 4 + 3 = 7 instead of multiplying."],
+          },
+        },
+        {
+          id: "edpm2-u2-mult-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows completed times-table facts. Which fact is missing?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["×", "1", "2", "5", "10"],
+                rows: [
+                  ["5", "5", "10", "25", "50"],
+                  ["10", "10", "20", "?", "100"],
+                ],
+              },
+            ],
+            caption: "Fill in the missing 5 times table fact.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing fact", answer: 50, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "5 times table",
+                statement: "10 × 5 = 50.",
+              },
+            ],
+            steps: [
+              { reasoning: "10 × 5 = 50.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Check: 5 × 10 = 50. Correct.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "50",
+            commonErrors: ["Writing 15 — adding instead of using the table."],
+          },
+        },
       ],
     },
     {
@@ -252,6 +384,41 @@ export const lesson21: Lesson = {
           {
             heading: "Division as grouping",
             body: "Division can mean grouping: 20 sweets in bags of 5 = 4 bags, because 5 × 4 = 20. 'How many groups' → divide by the group size. Both give the same answer when the numbers match.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 22], y: [-1, 6] },
+              elements: [
+                {
+                  t: "label",
+                  at: [0, 5.5],
+                  text: "20 sweets in bags of 5",
+                  anchor: "middle",
+                },
+                ...[0, 1, 2, 3].map((bag) => ({
+                  t: "polygon" as const,
+                  points: [
+                    [bag * 5 + 0.4, 4.2],
+                    [bag * 5 + 4.6, 4.2],
+                    [bag * 5 + 4.6, 0.6],
+                    [bag * 5 + 0.4, 0.6],
+                  ] as [number, number][],
+                  fill: "url(#g-blue)",
+                })),
+                ...[0, 1, 2, 3].flatMap((bag) =>
+                  [0, 1, 2, 3, 4].map((i) => ({
+                    t: "point" as const,
+                    at: [bag * 5 + 1 + i * 0.65, 2.4] as [number, number],
+                  })),
+                ),
+                {
+                  t: "label",
+                  at: [10, -0.4],
+                  text: "4 bags",
+                  anchor: "middle",
+                },
+              ],
+              caption: "20 ÷ 5 = 4 bags of 5.",
+            },
           },
           {
             heading: "Using times tables to divide",
@@ -269,6 +436,25 @@ export const lesson21: Lesson = {
         workedExample: {
           problem: "Work out 60 ÷ 10.",
           solution: "10 × 6 = 60, so 60 ÷ 10 = 6.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 14], y: [-1, 6] },
+            elements: [
+              ...[0, 1, 2, 3, 4, 5].flatMap((row) =>
+                [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((col) => ({
+                  t: "point" as const,
+                  at: [col * 1.3, 5 - row * 0.9] as [number, number],
+                })),
+              ),
+              {
+                t: "label",
+                at: [6.5, -0.6],
+                text: "60 ÷ 10 = 6 rows of 10",
+                anchor: "middle",
+              },
+            ],
+            caption: "60 dots grouped into rows of 10 make 6 groups.",
+          },
         },
       },
       questions: [
@@ -456,6 +642,112 @@ export const lesson21: Lesson = {
             commonErrors: [
               "Using the returned sweets count for part (c) instead of original 40.",
             ],
+          },
+        },
+        {
+          id: "edpm2-u2-div-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows 20 counters shared into bags of 5. How many bags are there?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 22], y: [-1, 6] },
+            elements: [
+              ...[0, 1, 2, 3].map((bag) => ({
+                t: "polygon" as const,
+                points: [
+                  [bag * 5 + 0.4, 4.2],
+                  [bag * 5 + 4.6, 4.2],
+                  [bag * 5 + 4.6, 0.6],
+                  [bag * 5 + 0.4, 0.6],
+                ] as [number, number][],
+                fill: "url(#g-green)",
+              })),
+              ...[0, 1, 2, 3].flatMap((bag) =>
+                [0, 1, 2, 3, 4].map((i) => ({
+                  t: "point" as const,
+                  at: [bag * 5 + 1 + i * 0.65, 2.4] as [number, number],
+                })),
+              ),
+              {
+                t: "label",
+                at: [10, -0.4],
+                text: "? bags of 5",
+                anchor: "middle",
+              },
+            ],
+            caption: "20 counters in bags of 5.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "4" },
+              { id: "b", text: "5" },
+              { id: "c", text: "15" },
+              { id: "d", text: "10" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Grouping",
+                statement: "20 ÷ 5 = 4 bags.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the bags: 4 bags of 5 = 20.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 4",
+            commonErrors: ["Counting the counters (20) instead of the bags."],
+          },
+        },
+        {
+          id: "edpm2-u2-div-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows a sharing problem. How many does each child get?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Item", "Total", "Shared between"],
+                rows: [
+                  ["Pencils", "30", "5 children"],
+                  ["Each child gets", "$30 \\div 5$", ""],
+                ],
+                strongRows: [1],
+              },
+            ],
+            caption: "Share 30 pencils equally between 5 children.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Each child", answer: 6, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Sharing",
+                statement: "30 ÷ 5 = 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "5 × 6 = 30, so each child gets 6.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 6 pencils each.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "6",
+            commonErrors: ["Answering 25 — subtracting instead of dividing."],
           },
         },
       ],

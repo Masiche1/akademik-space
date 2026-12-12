@@ -338,7 +338,11 @@ export const lesson42: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Scarcity result explained.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Scarcity result explained.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer:
               "Excess pumping depletes groundwater faster than it is replaced, causing long-term scarcity.",
@@ -524,7 +528,8 @@ export const lesson42: Lesson = {
               {
                 kind: "principle",
                 name: "Hydropower evaluation",
-                statement: "Clean/renewable but location-dependent, displaces people.",
+                statement:
+                  "Clean/renewable but location-dependent, displaces people.",
               },
             ],
             steps: [
@@ -561,7 +566,10 @@ export const lesson42: Lesson = {
               { id: "a", text: "Using only solar power" },
               { id: "b", text: "Reducing all energy use to zero" },
               { id: "c", text: "Keeping all energy plants secret" },
-              { id: "d", text: "Reliable access to sufficient energy supplies" },
+              {
+                id: "d",
+                text: "Reliable access to sufficient energy supplies",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -580,7 +588,8 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** Reliable access to sufficient energy supplies",
+            finalAnswer:
+              "**(d)** Reliable access to sufficient energy supplies",
             commonErrors: ["Confusing with energy efficiency."],
           },
         },
@@ -591,8 +600,16 @@ export const lesson42: Lesson = {
           stem: "Water and energy resources.",
           parts: [
             { label: "a", prompt: "Two causes of water scarcity?", marks: 2 },
-            { label: "b", prompt: "Two ways to manage water scarcity?", marks: 2 },
-            { label: "c", prompt: "Distinguish fossil fuels and renewables.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Two ways to manage water scarcity?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Distinguish fossil fuels and renewables.",
+              marks: 2,
+            },
             { label: "d", prompt: "Evaluate nuclear energy.", marks: 3 },
           ],
           response: { type: "open" },
@@ -870,7 +887,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "China dominates rare earths.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "China dominates rare earths.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** China",
             commonErrors: ["Guessing without knowledge."],
@@ -1012,7 +1033,10 @@ export const lesson42: Lesson = {
               { id: "a", text: "They are always synthetic" },
               { id: "b", text: "They are only found in cold countries" },
               { id: "c", text: "They cannot be traded internationally" },
-              { id: "d", text: "They take millions of years to form and will run out" },
+              {
+                id: "d",
+                text: "They take millions of years to form and will run out",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1031,7 +1055,8 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** They take millions of years to form and will run out",
+            finalAnswer:
+              "**(d)** They take millions of years to form and will run out",
             commonErrors: ["Thinking all minerals are renewable."],
           },
         },
@@ -1132,7 +1157,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Tailings = waste rock.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Tailings = waste rock.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Waste rock left after minerals are extracted",
             commonErrors: ["Confusing with ore."],
@@ -1215,10 +1244,22 @@ export const lesson42: Lesson = {
           totalMarks: 9,
           stem: "Mineral resources.",
           parts: [
-            { label: "a", prompt: "Describe the global distribution of minerals.", marks: 2 },
-            { label: "b", prompt: "Two environmental impacts of extraction?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the global distribution of minerals.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Two environmental impacts of extraction?",
+              marks: 2,
+            },
             { label: "c", prompt: "Explain 'conflict minerals'.", marks: 2 },
-            { label: "d", prompt: "Evaluate sustainability strategies.", marks: 3 },
+            {
+              label: "d",
+              prompt: "Evaluate sustainability strategies.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {

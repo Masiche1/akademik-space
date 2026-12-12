@@ -38,6 +38,23 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore complex problem solving and reasoning as part of ratio, proportion and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Planning a party",
+                  columns: ["Item", "Cost each", "How many"],
+                  rows: [
+                    ["Cupcakes", "£0.40", "30"],
+                    ["Juice", "£0.50", "12"],
+                    ["Balloons", "£0.20", "20"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption:
+                "Multiply cost × quantity for each item, then add to find the total.",
+            },
           },
           {
             heading: "How to succeed",
@@ -196,6 +213,66 @@ export const lesson63: Lesson = {
             finalAnswer: "144 cm²",
           },
         },
+        {
+          id: "edpm5-u6-l3c1q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows the items for a party and their costs. What is the total cost?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Party costs",
+                columns: ["Item", "Cost each", "How many"],
+                rows: [
+                  ["Cupcakes", "£0.40", "30"],
+                  ["Juice", "£0.50", "12"],
+                  ["Balloons", "£0.20", "20"],
+                ],
+              },
+            ],
+            caption: "Total = (cost each × how many) for every item, then add.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 22, unit: "£" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multi-step problem",
+                statement:
+                  "Cost per line = unit cost × quantity; total = sum of lines.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Cupcakes: £0.40 × 30 = £12; juice: £0.50 × 12 = £6; balloons: £0.20 × 20 = £4.",
+                working: "£12 + £6 + £4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Add the three line totals.",
+                working: "12 + 6 + 4 = 22",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total cost is £22.",
+                working: "£22",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£22",
+            commonErrors: [
+              "Multiplying the three unit costs together instead of cost × quantity per line.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -208,6 +285,23 @@ export const lesson63: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore complex problem solving and reasoning as part of ratio, proportion and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Planning a party",
+                  columns: ["Item", "Cost each", "How many"],
+                  rows: [
+                    ["Cupcakes", "£0.40", "30"],
+                    ["Juice", "£0.50", "12"],
+                    ["Balloons", "£0.20", "20"],
+                  ],
+                  strongRows: [3],
+                },
+              ],
+              caption:
+                "Multiply cost × quantity for each item, then add to find the total.",
+            },
           },
           {
             heading: "How to succeed",
@@ -369,6 +463,58 @@ export const lesson63: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It can calculate and sort automatically",
+          },
+        },
+        {
+          id: "edpm5-u6-l3c2q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the cost of cinema tickets for different ages. How much do 2 adult and 3 child tickets cost altogether?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cinema ticket prices",
+                columns: ["Ticket", "Price"],
+                rows: [
+                  ["Adult", "£8"],
+                  ["Child", "£5"],
+                  ["Senior", "£6"],
+                ],
+              },
+            ],
+            caption: "Use only the rows needed for the question.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 31, unit: "£" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multi-step problem",
+                statement: "Find each group's cost, then add.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "2 adults: 2 × £8 = £16; 3 children: 3 × £5 = £15.",
+                working: "16 + 15",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "£16 + £15 = £31.",
+                working: "£31",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£31",
+            commonErrors: [
+              "Using the senior price (£6) — read the correct rows from the table.",
+            ],
           },
         },
       ],

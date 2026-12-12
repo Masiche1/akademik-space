@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Author's Craft, Persuasive Writing and Editing",
   description:
     "Year 5 extension: literary devices, tone and narrative structure; persuasive and discursive writing; paragraph cohesion; advanced vocabulary and systematic editing.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

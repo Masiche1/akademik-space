@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "myl5u2",
   code: "2",
   title: "Language, Power and Identity",
-  description: "Examine how language constructs power relations, shapes identity and represents groups — analysing critical language choices in texts.",
+  description:
+    "Examine how language constructs power relations, shapes identity and represents groups — analysing critical language choices in texts.",
   lessons: [lesson21, lesson22, lesson23],
 };

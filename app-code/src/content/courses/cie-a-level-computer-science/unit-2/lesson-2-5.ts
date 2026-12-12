@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson135: Lesson = {
   id: "ciealc-u2-lesson-2-5",
@@ -36,10 +37,50 @@ export const lesson135: Lesson = {
         sections: [
           {
             heading: "Embedded systems",
+            figure: acctTable(
+              ["Device", "Embedded computer's job"],
+              [
+                ["Car engine management", "controls fuel injection, timing"],
+                ["Washing machine", "runs wash cycles, sensors"],
+                ["Smart thermostat", "holds room temperature"],
+                ["Medical device", "monitors and delivers treatment"],
+                ["Traffic lights", "times signal changes"],
+              ],
+              {
+                title: "Everyday embedded systems",
+                caption: "Dedicated hardware + software for one specific function.",
+              },
+            ),
             body: "Computers built into devices: car engine management, washing machines, smart thermostats, medical devices. Dedicated hardware+software for specific function — efficient but limited flexibility.",
           },
           {
             heading: "Control systems",
+            figure: compareTables(
+              {
+                title: "Closed-loop (feedback)",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Feedback", "yes — output measured"],
+                  ["Correction", "self-corrects to target"],
+                  ["Accuracy", "high"],
+                  ["Example", "thermostat, cruise control"],
+                ],
+              },
+              {
+                title: "Open-loop (no feedback)",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Feedback", "none — runs on set value"],
+                  ["Correction", "no check of result"],
+                  ["Accuracy", "depends on assumptions"],
+                  ["Example", "timer irrigation, toaster"],
+                ],
+              },
+              {
+                caption:
+                  "Control cycle: sensor → processor → actuator → (feedback to sensor).",
+              },
+            ),
             body: "Automatic systems: sensor→processor→actuator. Closed-loop uses feedback to self-correct (thermostat); open-loop doesn't check result (timer irrigation). Feedback enables accuracy.",
           },
         ],
@@ -53,6 +94,35 @@ export const lesson135: Lesson = {
         ],
         workedExample: {
           problem: "Describe how a smart thermostat works.",
+          figure: processFigure(
+            [
+              {
+                title: "Sensor reads",
+                subtitle: "temperature sensor measures room",
+                icon: "thermometer",
+              },
+              {
+                title: "Processor compares",
+                subtitle: "measured vs setpoint",
+                icon: "cpu",
+              },
+              {
+                title: "Actuator acts",
+                subtitle: "heater or cooler switched on",
+                icon: "zap",
+              },
+              {
+                title: "Feedback",
+                subtitle: "new reading fed back — loop repeats",
+                icon: "repeat",
+              },
+            ],
+            {
+              layout: "cycle",
+              loop: true,
+              caption: "Smart thermostat — closed-loop feedback control.",
+            },
+          ),
           solution:
             "Temperature sensor detects → processor compares to setpoint → heater/cooler activates → sensor monitors → adjusts until target reached. Closed-loop feedback.",
         },
@@ -335,6 +405,20 @@ export const lesson135: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A heater raises the temperature by 0.5°C per minute. Starting at 19°C with a target of 22°C, how many minutes are needed to reach the target? Give your answer as a number.",
+          figure: acctTable(
+            ["Step", "Value"],
+            [
+              ["Starting temperature", "19°C"],
+              ["Target temperature", "22°C"],
+              ["Difference", "$22 - 19 = 3$°C"],
+              ["Heating rate", "0.5°C per minute"],
+              ["Time needed", "$3 \\div 0.5 = 6$ minutes"],
+            ],
+            {
+              title: "Heater time calculation",
+              caption: "Closed-loop system heating toward setpoint.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 6 }],
@@ -629,6 +713,74 @@ export const lesson135: Lesson = {
               },
             ],
             finalAnswer: "**(d)** Closed-loop",
+          },
+        },
+        {
+          id: "ciealc-u2-au-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows temperature readings from a smart greenhouse controller with a 21°C setpoint. (a) Identify the sensor, processor and actuator roles in this system. (b) Calculate the error at minute 4. (c) State whether the system is open-loop or closed-loop and justify your answer. (d) Explain one advantage and one disadvantage of using feedback control here.",
+          figure: acctTable(
+            ["Time (min)", "Temperature (°C)", "Heater state"],
+            [
+              ["0", "17.0", "on"],
+              ["2", "18.6", "on"],
+              ["4", "20.1", "on"],
+              ["6", "21.2", "off"],
+              ["8", "20.8", "off"],
+            ],
+            {
+              title: "Greenhouse temperature log",
+              caption: "Setpoint = 21°C — the heater switches off near the target.",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Control analysis",
+                statement: "Roles, error calculation, loop type.",
+              },
+              {
+                kind: "principle",
+                name: "Feedback trade-off",
+                statement: "Accuracy vs cost/complexity.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Temperature sensor = sensor; controller comparing to setpoint = processor; heater = actuator.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Error = setpoint − measured = 21 − 20.1 = 0.9°C.",
+                working: "21 - 20.1 = 0.9",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Closed-loop — the heater state changes in response to measured temperature (feedback), not a fixed timer.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Advantage: maintains temperature accurately despite external changes. Disadvantage: needs sensor + control logic, so more complex/expensive.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Closed-loop; error 0.9°C at min 4; accurate but more complex",
           },
         },
       ],

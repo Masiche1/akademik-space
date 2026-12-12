@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure, tenFrameFigure } from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "edpm1-u1-lesson-1-3",
@@ -39,10 +40,26 @@ export const lesson13: Lesson = {
           {
             heading: "Doubling",
             body: "To double a number, add it to itself: double 4 = 4 + 4 = 8. Doubling is the same as two equal groups. Double 7 = 14, double 8 = 16, double 9 = 18. Learn the doubles facts to 10 by heart: 1→2, 2→4, 3→6, 4→8, 5→10.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "first 4" },
+                { count: 4, label: "second 4" },
+              ],
+              perRow: 10,
+              caption: "Double 4 = 4 + 4 = 8 — two equal groups.",
+            }),
           },
           {
             heading: "Halving",
             body: "To halve an even number, split it into two equal parts. Half of 12 = 6 because 6 + 6 = 12. Only even numbers can be halved into two whole-number parts. Half of 8 = 4, half of 16 = 8. Doubling and halving are inverse operations.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 6, label: "one half" },
+                { count: 6, label: "other half" },
+              ],
+              perRow: 10,
+              caption: "Half of 12 = 6: two equal groups of 6.",
+            }),
           },
           {
             heading: "Doubling and halving in real life",
@@ -63,6 +80,14 @@ export const lesson13: Lesson = {
           problem: "Double 9, then halve the answer.",
           solution:
             "Double 9 = 9 + 9 = 18. Half of 18 = 9 — halving undoes doubling.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 9, label: "9" },
+              { count: 9, label: "9" },
+            ],
+            perRow: 10,
+            caption: "Double 9 = 18; half of 18 = 9.",
+          }),
         },
       },
       questions: [
@@ -259,6 +284,44 @@ export const lesson13: Lesson = {
             commonErrors: ["Doubling 20 instead of halving for part (b)."],
           },
         },
+        {
+          id: "edpm1-u1-dh-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows 16 counters shared equally into two groups. How many counters are in each group?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 8, label: "group 1" },
+              { count: 8, label: "group 2" },
+            ],
+            perRow: 10,
+            caption: "16 counters in two equal groups.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Counters in each group", answer: 8, tolerance: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Halving",
+                statement: "Half of 16 = 8: two equal groups of 8.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count one group in the picture: 8 counters.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "8 counters",
+            commonErrors: ["Answering 16 — giving the total, not each group."],
+          },
+        },
       ],
     },
     {
@@ -271,10 +334,29 @@ export const lesson13: Lesson = {
           {
             heading: "Bonds to 10",
             body: "Number bonds to 10 are pairs that add to 10: 1+9, 2+8, 3+7, 4+6, 5+5. Learn them until you know them instantly — they are the most useful facts in early maths. Each bond also gives subtraction facts: 10 − 7 = 3.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Bond to 10", "Check"],
+                  rows: [
+                    ["1 + 9", "= 10"],
+                    ["4 + 6", "= 10"],
+                    ["5 + 5", "= 10"],
+                  ],
+                },
+              ],
+              caption: "Each pair adds to 10.",
+            },
           },
           {
             heading: "Bonds to 20",
             body: "Number bonds to 20 work the same way: 11+9, 12+8, 13+7, 14+6, 15+5, and so on. You can build them from bonds to 10: 8 + 12 = 20 because 8 + 2 = 10 and 10 + 10 = 20. Ten-frames and part-whole diagrams help you see the bonds.",
+            figure: tenFrameFigure({
+              filled: 13,
+              filled2: 7,
+              caption: "13 + 7 = 20: both ten-frames are full.",
+            }),
           },
           {
             heading: "Using bonds to solve problems",
@@ -292,6 +374,11 @@ export const lesson13: Lesson = {
           problem: "Use a number bond to find 20 − 6.",
           solution:
             "Think: 6 + __ = 20. Bond to 20: 6 + 14 = 20. So 20 − 6 = 14.",
+          figure: tenFrameFigure({
+            filled: 6,
+            filled2: 14,
+            caption: "6 + 14 = 20, so 20 − 6 = 14.",
+          }),
         },
       },
       questions: [
@@ -484,6 +571,38 @@ export const lesson13: Lesson = {
             commonErrors: [
               "Writing subtraction facts that don't match the bond.",
             ],
+          },
+        },
+        {
+          id: "edpm1-u1-bond-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The ten frame shows some counters. How many more counters are needed to fill all 10 spaces?",
+          figure: tenFrameFigure({
+            filled: 8,
+            caption: "Count the empty spaces.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters needed", answer: 2, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Bond to 10",
+                statement: "8 + 2 = 10: two empty spaces remain.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the empty cells in the ten frame: 2.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "2 counters",
+            commonErrors: ["Answering 8 — giving the filled spaces instead."],
           },
         },
       ],

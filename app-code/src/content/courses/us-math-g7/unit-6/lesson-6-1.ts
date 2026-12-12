@@ -53,6 +53,23 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Key phrases and operations",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Words to operations",
+                  columns: ["Phrase", "Expression"],
+                  rows: [
+                    ["Three more than $x$", "$x + 3$"],
+                    ["Three times $x$", "$3x$"],
+                    ["$x$ divided by three", "$\\frac{x}{3}$"],
+                    ["The product of $x$ and $y$", "$xy$"],
+                  ],
+                },
+              ],
+              caption:
+                "Sum = add, difference = subtract, product = multiply, quotient = divide.",
+            },
             body: "**Sum** = add, **difference** = subtract, **product** = multiply, **quotient** = divide. 'Three more than $x$' = $x + 3$; 'three less than $x$' = $x - 3$; 'three times $x$' = $3x$; '$x$ divided by three' = $\\frac{x}{3}$. 'The sum of $x$ and $y$' = $x + y$; 'the product of $x$ and $y$' = $xy$.",
           },
           {
@@ -73,6 +90,20 @@ export const lesson61: Lesson = {
         workedExample: {
           problem:
             "Write an expression for 'five less than twice a number $n$'.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Building the expression",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["Twice $n$", "$2n$"],
+                  ["Five less than $2n$", "$2n - 5$"],
+                ],
+              },
+            ],
+            caption: "'Less than' reverses the order: start from $2n$.",
+          },
           solution:
             "Twice $n$ = $2n$; five less than that = $2n - 5$. The expression is $2n - 5$.",
         },
@@ -260,6 +291,70 @@ export const lesson61: Lesson = {
             commonErrors: ["In (d), writing $3n + 4$ instead of $3(n + 4)$."],
           },
         },
+        {
+          id: "m7-u6-writing-expressions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table matches verbal descriptions to expressions. Which row contains an error?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Description to expression",
+                columns: ["Description", "Expression"],
+                rows: [
+                  ["Three more than twice $x$", "$2x + 3$"],
+                  ["The product of $x$ and $y$ decreased by $7$", "$xy - 7$"],
+                  ["Half of the sum of $a$ and $b$", "$\\frac{a+b}{2}$"],
+                  [
+                    "A number $n$ increased by $4$, then multiplied by $3$",
+                    "$3n + 4$",
+                  ],
+                ],
+              },
+            ],
+            caption: "Check each row against the verbal description.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Row 1" },
+              { id: "b", text: "Row 2" },
+              { id: "c", text: "Row 3" },
+              { id: "d", text: "Row 4" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Grouping",
+                statement:
+                  "'Increased by $4$, then multiplied by $3$' means $3(n + 4)$, not $3n + 4$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Rows 1–3 are correct translations. Row 4 should be $3(n + 4)$ because the $+4$ is multiplied by $3$ too.",
+                working: "3(n+4) \\ne 3n+4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Identify the row with the error.",
+                working: "\\text{Row 4}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(d)** Row 4 — it should be $3(n + 4)$",
+            commonErrors: [
+              "Thinking $3n + 4$ is correct because the operations are done in order.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -271,6 +366,21 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Substitution method",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Substituting into $3x + 2y$",
+                  columns: ["Step", "Working"],
+                  rows: [
+                    ["Given", "$x = 4,\\ y = -1$"],
+                    ["Substitute", "$3(4) + 2(-1)$"],
+                    ["Evaluate", "$12 - 2 = 10$"],
+                  ],
+                },
+              ],
+              caption: "Replace each variable, then use PEMDAS.",
+            },
             body: "To evaluate an expression, replace each variable with its given value, then apply the order of operations: parentheses, exponents, multiplication/division (left to right), addition/subtraction (left to right). For $3x + 2y$ when $x = 4$ and $y = -1$: $3(4) + 2(-1) = 12 - 2 = 10$.",
           },
           {
@@ -299,6 +409,21 @@ export const lesson61: Lesson = {
         ],
         workedExample: {
           problem: "Evaluate $5x - 3y$ when $x = -2$ and $y = 4$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Substitution steps",
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Substitute", "$5(-2) - 3(4)$"],
+                  ["Multiply", "$-10 - 12$"],
+                  ["Subtract", "$-22$"],
+                ],
+              },
+            ],
+            caption: "Parentheses keep the negative signs correct.",
+          },
           solution: "$5(-2) - 3(4) = -10 - 12 = -22$.",
         },
       },
@@ -492,6 +617,61 @@ export const lesson61: Lesson = {
             commonErrors: ["In (b), computing $(-3)^2 = -9$ instead of $9$."],
           },
         },
+        {
+          id: "m7-u6-evaluating-expressions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows values of the expression $3x + 5$ for several $x$. For which value of $x$ does $3x + 5$ equal $8$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Values of $3x + 5$",
+                columns: ["$x$", "$3x + 5$"],
+                rows: [
+                  ["$-2$", "$-1$"],
+                  ["$-1$", "$2$"],
+                  ["$0$", "$5$"],
+                  ["$1$", "$8$"],
+                  ["$2$", "$11$"],
+                ],
+              },
+            ],
+            caption: "Read across the row where the value is $8$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$x$", answer: 1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Substitution",
+                statement: "Evaluate the expression for each given $x$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Find the row where $3x + 5 = 8$: that is the row $x = 1$.",
+                working: "3(1)+5=8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the value of $x$.",
+                working: "x=1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 1$",
+            commonErrors: [
+              "Answering $8$ (the expression value) instead of $x$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -503,6 +683,23 @@ export const lesson61: Lesson = {
         sections: [
           {
             heading: "Like terms",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Like terms?",
+                  columns: ["Pair", "Like terms?", "Why"],
+                  rows: [
+                    ["$3x$ and $5x$", "Yes", "Same variable $x$"],
+                    ["$3x$ and $3y$", "No", "Different variables"],
+                    ["$4$ and $9$", "Yes", "Both constants"],
+                    ["$2x^2$ and $2x$", "No", "Different powers"],
+                  ],
+                },
+              ],
+              caption:
+                "Like terms share the same variable part; only the coefficients differ.",
+            },
             body: "**Like terms** have the same variable part: $3x$ and $5x$ are like terms; $3x$ and $3y$ are not. To combine like terms, add or subtract the coefficients: $3x + 5x = 8x$; $7x - 2x = 5x$. Constants are also like terms: $4 + 9 = 13$.",
           },
           {
@@ -527,6 +724,21 @@ export const lesson61: Lesson = {
         ],
         workedExample: {
           problem: "Simplify $4(2x - 3) - 3x + 5$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplifying step by step",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["Original", "$4(2x - 3) - 3x + 5$"],
+                  ["Distribute", "$8x - 12 - 3x + 5$"],
+                  ["Combine like terms", "$5x - 7$"],
+                ],
+              },
+            ],
+            caption: "Distribute first, then combine like terms.",
+          },
           solution:
             "Distribute: $8x - 12 - 3x + 5$. Combine like terms: $5x - 7$.",
         },
@@ -741,6 +953,67 @@ export const lesson61: Lesson = {
               "(a) $5x + 17$ (b) $x + 7$ (c) $2x + 1$ (d) Yes, equivalent.",
             commonErrors: [
               "In (b), distributing $-2$ as $-2x - 8$ instead of $-2x + 8$.",
+            ],
+          },
+        },
+        {
+          id: "m7-u6-equivalent-expressions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the first step of simplifying three expressions. Which simplification in the table is INCORRECT?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Distributing",
+                columns: ["Expression", "After distributing"],
+                rows: [
+                  ["$3(x + 4)$", "$3x + 12$"],
+                  ["$-2(x - 4)$", "$-2x + 8$"],
+                  ["$4(2x - 3)$", "$8x - 12$"],
+                  ["$2(3 - x)$", "$6x - 2$"],
+                ],
+              },
+            ],
+            caption:
+              "Check that the coefficient multiplies BOTH terms inside the parentheses.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$3(x + 4) \\rightarrow 3x + 12$" },
+              { id: "b", text: "$-2(x - 4) \\rightarrow -2x + 8$" },
+              { id: "c", text: "$4(2x - 3) \\rightarrow 8x - 12$" },
+              { id: "d", text: "$2(3 - x) \\rightarrow 6x - 2$" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Distributive property",
+                statement: "$a(b + c) = ab + ac$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Distributing $2$ over $(3 - x)$ gives $6 - 2x$, not $6x - 2$.",
+                working: "2(3-x)=6-2x",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The other three rows are correct.",
+                working: "\\text{Rows a–c correct}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(d)** $2(3 - x) = 6 - 2x$, not $6x - 2$",
+            commonErrors: [
+              "Multiplying $2$ only by the $3$ and ignoring the $-x$ term.",
             ],
           },
         },

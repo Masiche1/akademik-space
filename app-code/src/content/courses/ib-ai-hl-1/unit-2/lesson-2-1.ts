@@ -48,10 +48,42 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Composite functions",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                { title: "input $x$" },
+                { title: "$g(x)$", detail: "inner function acts first" },
+                { title: "$f(g(x))$", detail: "outer function" },
+              ],
+              caption: "$(f\\circ g)(x)=f(g(x))$ — evaluate $g$ first.",
+            },
             body: "In $(f\\circ g)(x)$ the inner function $g$ acts first. In general $(f\\circ g)(x)\\ne(g\\circ f)(x)$. The range of $g$ must lie inside the domain of $f$. In applications a composite models a chain of processes, such as a sensor reading converted to a voltage and then to a power.",
           },
           {
             heading: "Inverse functions and restricted domains",
+            figure: {
+              kind: "graph",
+              x: [-1, 6],
+              y: [-1, 6],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 1 },
+                  label: "$y=x^2+1$",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 1, b: 0, c: 0 },
+                  dashed: true,
+                  label: "$y=x$",
+                },
+              ],
+              caption:
+                "$f^{-1}$ is the reflection of $f$ in the line $y=x$; restricting the domain makes $f$ one-to-one.",
+            },
             body: "To find $f^{-1}$: write $y=f(x)$, swap $x$ and $y$, then make $y$ the subject. The domain of $f^{-1}$ is the range of $f$, and its range is the domain of $f$. A quadratic is many-to-one, so it only has an inverse after a restriction such as $x\\ge2$; the restriction decides whether you take the $+$ or the $-$ square root.",
           },
         ],
@@ -72,6 +104,33 @@ export const lesson21: Lesson = {
             "For $f(x)=x^2+1$ with $x\\ge0$, find $f^{-1}(x)$ and state its domain.",
           solution:
             "Let $y=x^2+1$. Swap: $x=y^2+1$, so $y^2=x-1$. Since the original domain is $x\\ge0$, the range of $f^{-1}$ is $y\\ge0$, so take the positive root: $f^{-1}(x)=\\sqrt{x-1}$. The domain of $f^{-1}$ is the range of $f$, which is $x\\ge1$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 6],
+            y: [-1, 6],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 0],
+                  [2, 1],
+                  [4, 1.73],
+                  [9, 2.83],
+                ],
+                label: "$f^{-1}(x)=\\sqrt{x-1}$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 0, c: 0 },
+                dashed: true,
+                label: "$y=x$",
+              },
+            ],
+            caption:
+              "$f^{-1}(x)=\\sqrt{x-1}$ is the reflection of $y=x^2+1$ ($x\\ge0$) in $y=x$.",
+          },
         },
       },
       questions: [
@@ -1122,6 +1181,135 @@ export const lesson21: Lesson = {
             ],
           },
         },
+        {
+          id: "aihl-u2-composite-inverse-q18",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The table shows values of $f(x)=x^2$ and $g(x)=x+1$. Find $(f\\circ g)(3)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Function values",
+                columns: ["$x$", "$f(x)=x^2$", "$g(x)=x+1$"],
+                rows: [
+                  ["0", "0", "1"],
+                  ["1", "1", "2"],
+                  ["2", "4", "3"],
+                  ["3", "9", "4"],
+                  ["4", "16", "5"],
+                  ["5", "25", "6"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$(f\\circ g)(3)$", answer: 16 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Composite function",
+                statement: "$(f\\circ g)(x)=f(g(x))$ — evaluate $g$ first.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "From the table, $g(3)=4$.",
+                working: "g(3)=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Then $f(g(3))=f(4)=16$ from the table.",
+                working: "f(4)=16",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(f\\circ g)(3)=16$",
+            commonErrors: [
+              "Computing $g(f(3))=g(9)$ instead — the inner function acts first.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u2-composite-inverse-q19",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 1,
+          stem: "The graph shows $y=f(x)$ and the line $y=x$. Which statement about $f^{-1}$ is correct?",
+          figure: {
+            kind: "graph",
+            x: [-1, 5],
+            y: [-1, 5],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [1, 1],
+                  [2, 4],
+                  [3, 9],
+                ],
+                label: "$y=f(x)$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 0, c: 0 },
+                dashed: true,
+                label: "$y=x$",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "$f^{-1}$ is the reflection of $f$ in the $x$-axis",
+              },
+              {
+                id: "b",
+                text: "$f^{-1}$ is the reflection of $f$ in the line $y=x$",
+              },
+              {
+                id: "c",
+                text: "$f^{-1}$ is the reflection of $f$ in the $y$-axis",
+              },
+              { id: "d", text: "$f^{-1}$ does not exist for this $f$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Inverse as reflection",
+                statement:
+                  "The graph of $f^{-1}$ is the reflection of the graph of $f$ in the line $y=x$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Swapping $x$ and $y$ reflects every point $(a,b)$ to $(b,a)$, which is reflection in $y=x$.",
+                working: "(a,b)\\mapsto(b,a)",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Reflection in the line $y=x$",
+            commonErrors: [
+              "Confusing reflection in $y=x$ with reflection in an axis.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1133,10 +1321,48 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Transformations of $y=f(x)$",
+            figure: {
+              kind: "graph",
+              x: [-4, 4],
+              y: [-4, 6],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                  label: "$y=f(x)$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 5],
+                    [1, 2],
+                    [2, 1],
+                    [3, 2],
+                    [4, 5],
+                  ],
+                  label: "$y=f(x-2)+1$",
+                },
+              ],
+              caption:
+                "Inside changes act on $x$ (horizontal); outside changes act on $y$ (vertical).",
+            },
             body: "Changes outside the function affect $y$: $y=af(x)$ stretches vertically by factor $a$, $y=-f(x)$ reflects in the $x$-axis, and $y=f(x)+q$ translates up $q$. Changes inside affect $x$ in the opposite sense: $y=f(bx)$ stretches horizontally by factor $\\frac1b$, $y=f(-x)$ reflects in the $y$-axis, and $y=f(x-p)$ translates right $p$.",
           },
           {
             heading: "Order of transformations",
+            figure: {
+              kind: "process",
+              layout: "row",
+              stages: [
+                { title: "$f(x)$" },
+                { title: "$f(x-p)$", detail: "inside: horizontal shift" },
+                { title: "$f(x-p)+q$", detail: "outside: vertical shift" },
+              ],
+              caption:
+                "Do inside changes before outside changes: $y=f(x-p)+q$.",
+            },
             body: "Several transformations are applied one at a time to the graph. For $y=af(b(x-p))+q$, transformations that act on $x$ (stretch by $\\frac1b$, then shift by $p$) are applied in the order stated in the exam question. A horizontal stretch followed by a translation is not the same as a translation followed by a horizontal stretch, because the stretch also scales the shift. Track a single key point, such as a vertex, to check.",
           },
         ],
@@ -1152,6 +1378,18 @@ export const lesson21: Lesson = {
             "The point $(2,5)$ lies on $y=f(x)$. Find its image on $y=3f(x+1)-4$.",
           solution:
             "Set $x+1=2$, so $x=1$. The $y$-coordinate becomes $3(5)-4=11$. The image is $(1,11)$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 5], y: [-1, 12] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [2, 5], label: "$(2,5)$" },
+              { t: "point", at: [1, 11], label: "$(1,11)$" },
+              { t: "segment", from: [2, 5], to: [1, 11], dashed: true },
+            ],
+            caption: "The point $(2,5)$ maps to $(1,11)$ under $y=3f(x+1)-4$.",
+          },
         },
       },
       questions: [
@@ -2217,6 +2455,136 @@ export const lesson21: Lesson = {
             finalAnswer: "**(b)** A rotation of $180^\\circ$ about the origin.",
             commonErrors: [
               "Thinking the two reflections cancel; they do not, because they act on different coordinates.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u2-transformations-q18",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The graph shows $y=f(x)=x^2$ and its image under a transformation. Which equation describes the image?",
+          figure: {
+            kind: "graph",
+            x: [-4, 4],
+            y: [-4, 8],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                label: "$y=f(x)=x^2$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-2, -2],
+                  [-1, -3],
+                  [0, -2],
+                  [1, 1],
+                  [2, 6],
+                ],
+                label: "image",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$y=(x+1)^2-3$" },
+              { id: "b", text: "$y=(x-1)^2-3$" },
+              { id: "c", text: "$y=(x+1)^2+3$" },
+              { id: "d", text: "$y=(x-1)^2+3$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Graph transformations",
+                statement:
+                  "$y=f(x-p)+q$ shifts $p$ units right and $q$ units up.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The vertex of the image is at $(-1,-3)$, so the equation has the form $y=(x+1)^2-3$.",
+                working: "y=(x+1)^2-3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check another plotted point: at $x=1$ the image has $y=1$, and $(1+1)^2-3=1$.",
+                working: "(1+1)^2-3=1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $y=(x+1)^2-3$",
+            commonErrors: ["Reversing the sign of the horizontal shift."],
+          },
+        },
+        {
+          id: "aihl-u2-transformations-q19",
+          difficulty: "challenge",
+          paper: "2",
+          totalMarks: 2,
+          stem: "Starting from $y=x^2$, which sequence of transformations gives the graph shown (vertex at $(-1,-3)$)?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Candidate sequences",
+                columns: ["Sequence", "Steps applied in order"],
+                rows: [
+                  ["A", "$x\\to x+1$, then $y\\to y-3$: $y=(x+1)^2-3$"],
+                  ["B", "$x\\to x-1$, then $y\\to y-3$: $y=(x-1)^2-3$"],
+                  ["C", "$x\\to x+1$, then $y\\to y+3$: $y=(x+1)^2+3$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Sequence A" },
+              { id: "b", text: "Sequence B" },
+              { id: "c", text: "Sequence C" },
+              { id: "d", text: "None of them" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Order of transformations",
+                statement:
+                  "For $y=f(x-p)+q$ apply the inside change $x\\to x-p$ first, then the outside change $y\\to y+q$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A vertex at $(-1,-3)$ requires $p=-1$ (shift left 1) and $q=-3$ (shift down 3), i.e. $y=(x+1)^2-3$.",
+                working: "y=(x+1)^2-3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Only Sequence A produces this equation.",
+                working: "\\text{Sequence A}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** Sequence A",
+            commonErrors: [
+              "Shifting right instead of left for the inside change.",
             ],
           },
         },

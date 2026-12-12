@@ -9,7 +9,8 @@ export const apPhysics2: Course = {
   shortTitle: "AP Phys 2",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Fluids and thermodynamics, electricity and magnetism, optics, and quantum and nuclear physics — the algebra-based AP Physics 2 curriculum.",
+  description:
+    "Fluids and thermodynamics, electricity and magnetism, optics, and quantum and nuclear physics — the algebra-based AP Physics 2 curriculum.",
   units: [unit1, unit2, unit3],
   ap: { exam: "physics-2" },
 };

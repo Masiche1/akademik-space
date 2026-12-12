@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  greenhouseFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson35: Lesson = {
   id: "cipuc-u3-lesson-3-5",
@@ -65,14 +71,92 @@ export const lesson35: Lesson = {
         sections: [
           {
             heading: "Addition polymers",
+            figure: acctTable(
+              ["Polymer", "Monomer", "Key property", "Use"],
+              [
+                [
+                  "Polyethene (PE)",
+                  "ethene CH₂=CH₂",
+                  "cheap, flexible",
+                  "bags, bottles",
+                ],
+                ["PVC", "chloroethene", "rigid, insulating", "pipes, cables"],
+                [
+                  "Polystyrene (PS)",
+                  "styrene",
+                  "light, insulating",
+                  "packaging",
+                ],
+                [
+                  "PTFE",
+                  "tetrafluoroethene",
+                  "non-stick, inert",
+                  "coatings, tape",
+                ],
+              ],
+              {
+                title: "Addition polymers",
+                caption:
+                  "C=C monomers join with no by-product — the whole monomer is incorporated.",
+              },
+            ),
             body: "**Addition polymerisation**: C=C monomers join — no byproduct. **Polyethene** (PE): ethene → plastic bags, bottles. **PVC**: vinyl chloride → pipes, cables. **Polystyrene** (PS): styrene → packaging, insulation. **PMMA**: methyl methacrylate → Perspex. **PTFE**: tetrafluoroethene → non-stick coating.",
           },
           {
             heading: "Condensation polymers",
+            figure: acctTable(
+              ["Polymer", "Monomers", "By-product", "Use"],
+              [
+                [
+                  "Nylon (polyamide)",
+                  "diamine + dicarboxylic acid",
+                  "H₂O",
+                  "fibres, ropes",
+                ],
+                [
+                  "Polyester (PET/Terylene)",
+                  "diol + dicarboxylic acid",
+                  "H₂O",
+                  "bottles, fibres",
+                ],
+                ["Proteins", "amino acids", "H₂O", "enzymes, tissue"],
+              ],
+              {
+                title: "Condensation polymers",
+                caption:
+                  "Monomers join by eliminating a small molecule (usually water) at each linkage.",
+              },
+            ),
             body: "**Condensation polymerisation**: monomers join with loss of small molecule (usually water). **Nylon**: diamine + dicarboxylic acid → polyamide — fibres, ropes. **Polyester**: diol + dicarboxylic acid → PET — bottles, fibres. **Terylene**: polyester fibre. **Proteins**: amino acids → polypeptides.",
           },
           {
             heading: "Polymer properties",
+            figure: compareTables(
+              {
+                title: "Thermoplastic",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Heating effect", "softens — chains slide"],
+                  ["On cooling", "hardens again — reshapable"],
+                  ["Examples", "PE, PVC, polystyrene"],
+                  ["Recyclable?", "yes — can be remoulded"],
+                ],
+              },
+              {
+                title: "Thermoset",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Heating effect", "decomposes — cross-links fix shape"],
+                  ["On cooling", "stays rigid — cannot reshape"],
+                  ["Examples", "bakelite, epoxy resin"],
+                  ["Recyclable?", "no — cannot be remelted"],
+                ],
+              },
+              {
+                caption:
+                  "Thermoplastics soften on heating (recyclable); thermosets are permanently cross-linked.",
+              },
+            ),
             body: "**Thermoplastics**: soften when heated — can be reshaped (PE, PVC, PS). **Thermosets**: harden permanently — can't be reshaped (bakelite, epoxy). **Properties**: strength, flexibility, transparency, chemical resistance. **Environmental issues**: non-biodegradable — pollution, landfill.",
           },
         ],
@@ -96,6 +180,29 @@ export const lesson35: Lesson = {
         ],
         workedExample: {
           problem: "What type of polymer is nylon?",
+          figure: processFigure(
+            [
+              {
+                title: "Diamine + dicarboxylic acid",
+                subtitle: "two monomers",
+                icon: "flask",
+              },
+              {
+                title: "Join + lose H₂O",
+                subtitle: "condensation at each link",
+                icon: "droplets",
+              },
+              {
+                title: "Polyamide chain",
+                subtitle: "nylon — strong fibre",
+                icon: "check-circle",
+              },
+            ],
+            {
+              caption:
+                "Nylon forms by condensation polymerisation — a small molecule (water) is lost at each bond.",
+            },
+          ),
           solution:
             "Condensation polymer — diamine + dicarboxylic acid, loses water.",
         },
@@ -1027,14 +1134,103 @@ export const lesson35: Lesson = {
         sections: [
           {
             heading: "Transition metal properties",
+            figure: acctTable(
+              ["Property", "Cause", "Example"],
+              [
+                [
+                  "Variable oxidation states",
+                  "d-electrons can be lost",
+                  "Fe²⁺ / Fe³⁺",
+                ],
+                [
+                  "Coloured compounds",
+                  "d–d electron transitions absorb visible light",
+                  "CuSO₄ blue, KMnO₄ purple",
+                ],
+                [
+                  "Catalytic activity",
+                  "variable oxidation states + surface adsorption",
+                  "Fe in Haber, Ni in hydrogenation",
+                ],
+                [
+                  "Complex formation",
+                  "empty d-orbitals accept ligand electron pairs",
+                  "[Cu(NH₃)₄]²⁺",
+                ],
+              ],
+              {
+                title: "Why transition metals are special",
+                caption:
+                  "Partially filled d-subshells give variable oxidation states, colour, and catalytic power.",
+              },
+            ),
             body: "**Variable oxidation states**: d-electrons participate — e.g., Fe²⁺/Fe³⁺. **Coloured compounds**: d-d transitions absorb visible light — e.g., CuSO₄ blue. **Catalytic activity**: provide alternative pathways — e.g., Fe in Haber, Ni in hydrogenation. **Complex formation**: ligands bond to metal — coordination compounds.",
           },
           {
             heading: "Complex ions and ligands",
+            figure: acctTable(
+              ["Term", "Meaning", "Examples"],
+              [
+                [
+                  "Ligand",
+                  "electron-pair donor bonded to metal",
+                  "H₂O, NH₃, CN⁻, Cl⁻",
+                ],
+                [
+                  "Coordination number",
+                  "number of ligand bonds",
+                  "4 → tetrahedral, 6 → octahedral",
+                ],
+                [
+                  "Complex ion",
+                  "central metal + ligands",
+                  "[Cu(NH₃)₄]²⁺, [Fe(CN)₆]⁴⁻",
+                ],
+                [
+                  "Colour",
+                  "set by ligand + oxidation state",
+                  "[Cu(H₂O)₄]²⁺ pale blue vs [Cu(NH₃)₄]²⁺ deep blue",
+                ],
+              ],
+              {
+                title: "Complex ions",
+                caption:
+                  "Ligands donate electron pairs into empty metal orbitals — the dative (coordinate) bond.",
+              },
+            ),
             body: "**Complex ion**: metal + ligands — e.g., [Cu(NH₃)₄]²⁺. **Ligand**: electron donor — H₂O, NH₃, CN⁻, Cl⁻. **Coordination number**: number of ligand bonds — typically 4 or 6. **Shapes**: tetrahedral (4), octahedral (6). **Colour**: depends on ligand and oxidation state.",
           },
           {
             heading: "Industrial catalysts",
+            figure: acctTable(
+              ["Process", "Catalyst", "Reaction", "Product"],
+              [
+                [
+                  "Haber process",
+                  "Fe (with promoter)",
+                  "N₂ + 3H₂ ⇌ 2NH₃",
+                  "ammonia for fertiliser",
+                ],
+                [
+                  "Contact process",
+                  "V₂O₅",
+                  "2SO₂ + O₂ ⇌ 2SO₃",
+                  "sulfuric acid",
+                ],
+                ["Hydrogenation", "Ni", "C=C + H₂ → C–C", "margarine"],
+                [
+                  "Catalytic converter",
+                  "Pt / Pd / Rh",
+                  "2CO + 2NO → 2CO₂ + N₂",
+                  "cleaner exhaust",
+                ],
+              ],
+              {
+                title: "Transition-metal catalysts in industry",
+                caption:
+                  "Transition metals lower activation energy — the process runs faster at lower temperature.",
+              },
+            ),
             body: "**Haber process**: Fe catalyst — N₂ + 3H₂ → 2NH₃. **Contact process**: V₂O₅ catalyst — 2SO₂ + O₂ → 2SO₃. **Hydrogenation**: Ni catalyst — C=C + H₂ → C-C. **Catalytic converter**: Pt/Pd/Rh — reduces CO, NOₓ emissions.",
           },
         ],
@@ -1058,6 +1254,28 @@ export const lesson35: Lesson = {
         ],
         workedExample: {
           problem: "Why is [Cu(NH₃)₄]²⁺ blue?",
+          figure: acctTable(
+            ["Complex ion", "Oxidation state", "Colour", "Reason"],
+            [
+              [
+                "[Cu(H₂O)₄]²⁺",
+                "+2",
+                "pale blue",
+                "d–d transition absorbs red-orange",
+              ],
+              [
+                "[Cu(NH₃)₄]²⁺",
+                "+2",
+                "deep blue",
+                "stronger ligand field — absorbs orange",
+              ],
+            ],
+            {
+              title: "Copper(II) complexes",
+              caption:
+                "d–d transitions absorb part of visible light; the transmitted colour is what we see.",
+            },
+          ),
           solution: "d-d transitions absorb red light — transmits blue.",
         },
       },
@@ -1979,14 +2197,60 @@ export const lesson35: Lesson = {
         sections: [
           {
             heading: "Atmospheric composition and pollution",
+            figure: acctTable(
+              ["Component", "Approx. %", "Role / concern"],
+              [
+                ["N₂", "78", "inert — dilutes oxygen"],
+                ["O₂", "21", "supports combustion and respiration"],
+                ["Ar", "~0.9", "inert gas"],
+                ["CO₂", "~0.04", "greenhouse gas — rising"],
+                [
+                  "Pollutants",
+                  "trace",
+                  "CO, NOₓ, SO₂, particulates — smog, acid rain",
+                ],
+              ],
+              {
+                title: "Composition of air",
+                caption:
+                  "Pollutants are present in trace amounts but cause smog, acid rain, and enhanced greenhouse effect.",
+              },
+            ),
             body: "**Air**: 78% N₂, 21% O₂, 0.04% CO₂, argon, water vapour. **Pollutants**: CO (incomplete combustion), NOₓ (high temp combustion), SO₂ (sulfur fuels), particulates. **Effects**: smog, acid rain, greenhouse effect, ozone depletion.",
           },
           {
             heading: "Greenhouse effect and climate change",
+            figure: greenhouseFigure({
+              caption:
+                "Greenhouse gases (CO₂, CH₄, N₂O, water vapour) absorb outgoing infrared — enhanced effect = extra warming.",
+            }),
             body: "**Greenhouse effect**: natural — traps heat, keeps Earth warm. **Enhanced**: more CO₂ → more warming. **Sources**: fossil fuels, deforestation, agriculture. **Effects**: rising temperatures, sea level rise, extreme weather. **Solutions**: renewable energy, carbon capture, reduced emissions.",
           },
           {
             heading: "Acid rain and ozone depletion",
+            figure: processFigure(
+              [
+                {
+                  title: "SO₂ / NOₓ emitted",
+                  subtitle: "burning fossil fuels",
+                  icon: "zap",
+                },
+                {
+                  title: "Dissolve in rain",
+                  subtitle: "→ H₂SO₄ / HNO₃",
+                  icon: "droplets",
+                },
+                {
+                  title: "Acid rain pH < 5.6",
+                  subtitle: "corrodes buildings, acidifies lakes",
+                  icon: "x-circle",
+                },
+              ],
+              {
+                caption:
+                  "Acid rain chain; separately, CFCs release Cl radicals that destroy O₃ in the stratosphere.",
+              },
+            ),
             body: "**Acid rain**: SO₂ + NOₓ → H₂SO₄/HNO₃ → pH < 5.6. Effects: lake acidification, building corrosion, forest damage. **Ozone depletion**: CFCs release Cl → destroy O₃. Effects: UV radiation increase — skin cancer, crop damage. **Solutions**: catalytic converters, scrubbers, CFC bans.",
           },
         ],
@@ -2010,6 +2274,27 @@ export const lesson35: Lesson = {
         ],
         workedExample: {
           problem: "What causes acid rain?",
+          figure: acctTable(
+            ["Step", "Process", "Product"],
+            [
+              [
+                "1",
+                "SO₂ and NOₓ released by combustion",
+                "sulfur dioxide, nitrogen oxides",
+              ],
+              [
+                "2",
+                "Dissolve in atmospheric water",
+                "H₂SO₃ / HNO₂ then oxidised",
+              ],
+              ["3", "Fall as precipitation", "H₂SO₄ / HNO₃ — pH < 5.6"],
+            ],
+            {
+              title: "Acid rain formation",
+              caption:
+                "Acidic oxides + water → acids → rain with pH below 5.6.",
+            },
+          ),
           solution:
             "SO₂ and NOₓ from combustion react with water → acids → rain pH < 5.6.",
         },
@@ -2664,6 +2949,10 @@ export const lesson35: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain how increasing CO₂ causes global warming.",
+          figure: greenhouseFigure({
+            caption:
+              "More CO₂ → more infrared absorbed and re-radiated back → enhanced greenhouse effect.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -2918,6 +3207,83 @@ export const lesson35: Lesson = {
               },
             ],
             finalAnswer: "Nutrient enrichment → algal bloom.",
+          },
+        },
+        {
+          id: "ciepuc-u3-env-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure lists the main pollutants and their sources. (a) Identify which pollutant is primarily responsible for acid rain. (b) Explain the full chain from burning fossil fuels to damage to lakes and buildings.",
+          figure: acctTable(
+            ["Pollutant", "Main source", "Primary effect"],
+            [
+              [
+                "CO",
+                "incomplete combustion",
+                "toxic gas — reduces O₂ transport",
+              ],
+              [
+                "NOₓ",
+                "high-temperature engines",
+                "contributes to acid rain and smog",
+              ],
+              [
+                "SO₂",
+                "burning sulfur-containing fuels",
+                "main cause of acid rain",
+              ],
+              [
+                "Particulates",
+                "diesel engines, industry",
+                "smog, respiratory damage",
+              ],
+            ],
+            {
+              title: "Air pollutants",
+              caption:
+                "Match each pollutant to its source and effect before answering.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Acid rain chemistry",
+                statement: "SO₂/NOₓ + water → H₂SO₄/HNO₃ → pH < 5.6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "SO₂ (with NOₓ) is the primary acid-rain pollutant — it dissolves in water to form sulfuric acid.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Fossil fuels containing sulfur are burned → SO₂ released into the atmosphere.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "SO₂ reacts with water vapour/oxygen → H₂SO₄, carried down as acid rain (pH < 5.6).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Acid rain acidifies lakes (kills aquatic life) and corrodes carbonate building materials.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "SO₂; fuels → SO₂ → H₂SO₄ in rain → pH < 5.6 damages lakes and buildings.",
+            commonErrors: [
+              "Blaming CO for acid rain — CO is a toxic gas but does not form acids in rain.",
+            ],
           },
         },
       ],

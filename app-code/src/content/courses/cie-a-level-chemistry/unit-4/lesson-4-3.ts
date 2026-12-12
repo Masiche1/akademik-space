@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  collisionFigure,
+  energyProfileFigure,
+  surfaceAreaFigure,
+  xyFigure,
+} from "../figures.ts";
 
 export const lesson413: Lesson = {
   id: "cial-c-u4-lesson-4-3",
@@ -17,7 +24,8 @@ export const lesson413: Lesson = {
     },
     {
       term: "Order",
-      definition: "Power to which concentration is raised; sum = overall order.",
+      definition:
+        "Power to which concentration is raised; sum = overall order.",
     },
     {
       term: "Activation energy",
@@ -29,26 +37,73 @@ export const lesson413: Lesson = {
     },
     {
       term: "Collision theory",
-      definition: "Reactions occur when particles collide with sufficient energy and correct orientation.",
+      definition:
+        "Reactions occur when particles collide with sufficient energy and correct orientation.",
     },
   ],
   concepts: [
     {
       id: "cial-c-u4-rate-factors",
       title: "Rate factors and collision theory",
-      skill: "Explain how concentration, temperature, surface area and catalysts affect rate.",
+      skill:
+        "Explain how concentration, temperature, surface area and catalysts affect rate.",
       lesson: {
         sections: [
           {
             heading: "Collision theory",
+            figure: collisionFigure({
+              caption:
+                "Successful collisions need sufficient energy (≥ Ea) and the correct orientation.",
+            }),
             body: "Rate depends on collision frequency and energy. More collisions or higher-energy collisions $\\to$ faster rate. Factors: concentration/pressure (more particles per volume), temperature (more particles exceed $E_a$), surface area (more contact), catalyst (lower $E_a$).",
           },
           {
             heading: "Temperature effect",
+            figure: xyFigure({
+              view: { x: [200, 500], y: [-0.3, 6] },
+              curves: [
+                {
+                  points: [
+                    [250, 0.4],
+                    [300, 0.9],
+                    [350, 2.0],
+                    [400, 3.8],
+                    [450, 6.2],
+                  ],
+                  smooth: true,
+                  label: "rate",
+                },
+              ],
+              elements: [
+                {
+                  t: "label",
+                  at: [350, -0.8],
+                  text: "temperature / K",
+                },
+                {
+                  t: "label",
+                  at: [215, 5.6],
+                  text: "rate",
+                },
+                {
+                  t: "label",
+                  at: [430, 3.4],
+                  text: "rate roughly doubles per 10 °C",
+                },
+              ],
+              caption:
+                "Arrhenius behaviour: a small rise in T greatly increases the fraction of collisions with E > Ea, so rate rises steeply.",
+            }),
             body: "Rate roughly doubles per 10 °C rise — small temperature changes greatly increase the fraction of particles with $E > E_a$. Arrhenius equation: $k = Ae^{-E_a/RT}$.",
           },
           {
             heading: "Catalysts",
+            figure: energyProfileFigure({
+              exo: true,
+              catalyst: true,
+              caption:
+                "Catalysed pathway (dashed): lower Ea, same ΔH — the catalyst is unchanged at the end.",
+            }),
             body: "Provide alternative pathway with lower $E_a$ — more collisions succeed. Unchanged at end, not consumed. Homogeneous (same phase) or heterogeneous (surface, e.g. finely divided Ni).",
           },
         ],
@@ -64,8 +119,14 @@ export const lesson413: Lesson = {
           },
         ],
         workedExample: {
-          problem: "Why does powdered CaCO$_3$ react faster with acid than lumps?",
-          solution: "Powder has larger surface area — more particles exposed to acid collisions per second.",
+          problem:
+            "Why does powdered CaCO$_3$ react faster with acid than lumps?",
+          figure: surfaceAreaFigure({
+            caption:
+              "Powdered solid exposes far more surface area to the acid — more successful collisions per second.",
+          }),
+          solution:
+            "Powder has larger surface area — more particles exposed to acid collisions per second.",
         },
       },
       questions: [
@@ -89,7 +150,8 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Collision theory",
-                statement: "Lower temp = fewer energetic collisions = slower rate.",
+                statement:
+                  "Lower temp = fewer energetic collisions = slower rate.",
               },
             ],
             steps: [
@@ -119,12 +181,14 @@ export const lesson413: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Higher T = faster particles = more frequent collisions.",
+                reasoning:
+                  "Higher T = faster particles = more frequent collisions.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Also more particles have $E > E_a$ — exponential effect.",
+                reasoning:
+                  "Also more particles have $E > E_a$ — exponential effect.",
                 marks: 1,
                 markCode: "M",
               },
@@ -189,7 +253,8 @@ export const lesson413: Lesson = {
             },
             {
               label: "b",
-              prompt: "Explain how temperature affects rate using collision theory.",
+              prompt:
+                "Explain how temperature affects rate using collision theory.",
               marks: 3,
             },
             {
@@ -204,13 +269,15 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Collision theory",
-                statement: "Rate $\\propto$ collision frequency $\\times$ fraction exceeding $E_a$.",
+                statement:
+                  "Rate $\\propto$ collision frequency $\\times$ fraction exceeding $E_a$.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Concentration, temperature, surface area, catalyst (any order).",
+                reasoning:
+                  "Concentration, temperature, surface area, catalyst (any order).",
                 marks: 1,
                 markCode: "A",
               },
@@ -252,7 +319,8 @@ export const lesson413: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Powder has larger surface area exposed to reactant.",
+                reasoning:
+                  "Powder has larger surface area exposed to reactant.",
                 marks: 1,
                 markCode: "M",
               },
@@ -274,10 +342,16 @@ export const lesson413: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "By providing an alternative pathway with lower activation energy" },
+              {
+                id: "a",
+                text: "By providing an alternative pathway with lower activation energy",
+              },
               { id: "b", text: "By increasing the concentration of reactants" },
               { id: "c", text: "By shifting the equilibrium to the right" },
-              { id: "d", text: "By increasing the temperature of the reactants" },
+              {
+                id: "d",
+                text: "By increasing the temperature of the reactants",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -308,7 +382,10 @@ export const lesson413: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The particles move faster" },
-              { id: "b", text: "Greater surface area exposed to the other reactant" },
+              {
+                id: "b",
+                text: "Greater surface area exposed to the other reactant",
+              },
               { id: "c", text: "The concentration is higher" },
               { id: "d", text: "The activation energy is lower" },
             ],
@@ -324,7 +401,8 @@ export const lesson413: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Finely divided solid has more surface area in contact with reactant.",
+                reasoning:
+                  "Finely divided solid has more surface area in contact with reactant.",
                 marks: 1,
                 markCode: "A",
               },
@@ -386,12 +464,14 @@ export const lesson413: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Reactants adsorb onto the surface of the solid catalyst.",
+                reasoning:
+                  "Reactants adsorb onto the surface of the solid catalyst.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Adsorption weakens bonds / holds molecules in favourable orientation.",
+                reasoning:
+                  "Adsorption weakens bonds / holds molecules in favourable orientation.",
                 marks: 1,
                 markCode: "M",
               },
@@ -419,7 +499,10 @@ export const lesson413: Lesson = {
             choices: [
               { id: "a", text: "Collision frequency becomes constant" },
               { id: "b", text: "All particles move twice as fast" },
-              { id: "c", text: "The fraction of particles with energy above $E_a$ increases sharply" },
+              {
+                id: "c",
+                text: "The fraction of particles with energy above $E_a$ increases sharply",
+              },
               { id: "d", text: "The activation energy decreases" },
             ],
             correctChoiceId: "c",
@@ -429,12 +512,14 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Maxwell distribution",
-                statement: "Small T rise greatly increases fraction exceeding $E_a$.",
+                statement:
+                  "Small T rise greatly increases fraction exceeding $E_a$.",
               },
             ],
             steps: [
               {
-                reasoning: "Exponential tail of energy distribution — effective collisions rise steeply.",
+                reasoning:
+                  "Exponential tail of energy distribution — effective collisions rise steeply.",
                 marks: 1,
                 markCode: "A",
               },
@@ -447,6 +532,25 @@ export const lesson413: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "The rate of a reaction is $0.020$ mol dm$^{-3}$ s$^{-1}$ at 20 °C and $0.040$ at 30 °C. Estimate the rate at 40 °C, assuming the rate doubles every 10 °C.",
+          figure: xyFigure({
+            view: { x: [10, 50], y: [-0.005, 0.1] },
+            curves: [
+              {
+                points: [
+                  [20, 0.02],
+                  [30, 0.04],
+                  [40, 0.08],
+                ],
+                label: "rate vs T",
+              },
+            ],
+            elements: [
+              { t: "label", at: [30, -0.015], text: "T / °C" },
+              { t: "label", at: [14, 0.07], text: "rate / mol dm⁻³ s⁻¹" },
+              { t: "label", at: [33, 0.06], text: "doubles each 10 °C" },
+            ],
+            caption: "Rate doubles for each 10 °C rise: 0.020 → 0.040 → ?",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "rate", answer: 0.08, unit: "mol dm-3 s-1" }],
@@ -488,17 +592,20 @@ export const lesson413: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "State three conditions needed for a successful collision.",
+              prompt:
+                "State three conditions needed for a successful collision.",
               marks: 3,
             },
             {
               label: "b",
-              prompt: "Explain why increasing the pressure of a gaseous reactant increases the rate.",
+              prompt:
+                "Explain why increasing the pressure of a gaseous reactant increases the rate.",
               marks: 3,
             },
             {
               label: "c",
-              prompt: "Why is a catalyst described as 'heterogeneous' when it is a solid and reactants are gases?",
+              prompt:
+                "Why is a catalyst described as 'heterogeneous' when it is a solid and reactants are gases?",
               marks: 3,
             },
           ],
@@ -508,7 +615,8 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Collision theory",
-                statement: "Collision frequency $\Rightarrow$ rate; energy/orientation determine success.",
+                statement:
+                  "Collision frequency $\Rightarrow$ rate; energy/orientation determine success.",
               },
             ],
             steps: [
@@ -550,7 +658,8 @@ export const lesson413: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Catalyst and reactants are in different phases (solid vs gas).",
+                reasoning:
+                  "Catalyst and reactants are in different phases (solid vs gas).",
                 marks: 1,
                 markCode: "M",
               },
@@ -567,7 +676,8 @@ export const lesson413: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) collide, Ea, orientation (b) more collisions (c) different phases",
+            finalAnswer:
+              "(a) collide, Ea, orientation (b) more collisions (c) different phases",
           },
         },
         {
@@ -614,12 +724,14 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Collision theory",
-                statement: "Higher concentration = more particles per volume = more collisions.",
+                statement:
+                  "Higher concentration = more particles per volume = more collisions.",
               },
             ],
             steps: [
               {
-                reasoning: "More particles per unit volume at higher concentration.",
+                reasoning:
+                  "More particles per unit volume at higher concentration.",
                 marks: 1,
                 markCode: "M",
               },
@@ -629,7 +741,8 @@ export const lesson413: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "More successful collisions (assuming same energy/orientation probability).",
+                reasoning:
+                  "More successful collisions (assuming same energy/orientation probability).",
                 marks: 1,
                 markCode: "M",
               },
@@ -680,6 +793,37 @@ export const lesson413: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "The concentration of a reactant falls from $0.40$ mol dm$^{-3}$ to $0.10$ mol dm$^{-3}$ in $50$ s. Calculate the average rate of reaction.",
+          figure: xyFigure({
+            view: { x: [-2, 55], y: [-0.03, 0.45] },
+            curves: [
+              {
+                points: [
+                  [0, 0.4],
+                  [50, 0.1],
+                ],
+                label: "[reactant]",
+              },
+            ],
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0.4],
+                to: [50, 0.4],
+                dashed: true,
+              },
+              {
+                t: "segment",
+                from: [0, 0.1],
+                to: [50, 0.1],
+                dashed: true,
+              },
+              { t: "label", at: [26, -0.06], text: "time / s" },
+              { t: "label", at: [-1, 0.25], text: "[A] / mol dm⁻³" },
+              { t: "label", at: [26, 0.42], text: "Δ[A] = 0.30" },
+            ],
+            caption:
+              "Average rate = slope of the concentration–time graph = Δ[A]/Δt.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "rate", answer: 0.006, unit: "mol dm-3 s-1" }],
@@ -721,12 +865,14 @@ export const lesson413: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "State two ways of increasing the frequency of collisions between particles.",
+              prompt:
+                "State two ways of increasing the frequency of collisions between particles.",
               marks: 2,
             },
             {
               label: "b",
-              prompt: "Explain why increasing temperature increases the rate more than would be expected from collision frequency alone.",
+              prompt:
+                "Explain why increasing temperature increases the rate more than would be expected from collision frequency alone.",
               marks: 3,
             },
             {
@@ -736,7 +882,8 @@ export const lesson413: Lesson = {
             },
             {
               label: "d",
-              prompt: "How does a catalyst affect activation energy and the rate?",
+              prompt:
+                "How does a catalyst affect activation energy and the rate?",
               marks: 2,
             },
           ],
@@ -746,19 +893,22 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Collision theory",
-                statement: "Rate $\\propto$ collision frequency $\\times$ fraction exceeding $E_a$.",
+                statement:
+                  "Rate $\\propto$ collision frequency $\\times$ fraction exceeding $E_a$.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Increase concentration/pressure (more particles per volume).",
+                reasoning:
+                  "Increase concentration/pressure (more particles per volume).",
                 marks: 1,
                 markCode: "A",
               },
               {
                 part: "a",
-                reasoning: "Increase temperature (faster particles) or surface area.",
+                reasoning:
+                  "Increase temperature (faster particles) or surface area.",
                 marks: 1,
                 markCode: "A",
               },
@@ -770,7 +920,8 @@ export const lesson413: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Also a much larger fraction of particles exceed $E_a$ (Maxwell tail).",
+                reasoning:
+                  "Also a much larger fraction of particles exceed $E_a$ (Maxwell tail).",
                 marks: 1,
                 markCode: "M",
               },
@@ -800,12 +951,14 @@ export const lesson413: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "More collisions succeed $\\to$ rate increases; catalyst unchanged.",
+                reasoning:
+                  "More collisions succeed $\\to$ rate increases; catalyst unchanged.",
                 marks: 1,
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) conc/temp/surface (b) freq+Ea fraction (c) min energy (d) lowers Ea",
+            finalAnswer:
+              "(a) conc/temp/surface (b) freq+Ea fraction (c) min energy (d) lowers Ea",
           },
         },
       ],
@@ -813,19 +966,77 @@ export const lesson413: Lesson = {
     {
       id: "cial-c-u4-rate-equations",
       title: "Rate equations and orders",
-      skill: "Determine orders from experimental data and write rate equations.",
+      skill:
+        "Determine orders from experimental data and write rate equations.",
       lesson: {
         sections: [
           {
             heading: "Determining order",
+            figure: acctTable(
+              ["[A] / mol dm⁻³", "rate / mol dm⁻³ s⁻¹"],
+              [
+                ["0.10", "0.020"],
+                ["0.20", "0.040"],
+                ["0.40", "0.080"],
+              ],
+              {
+                title: "Rate data — [B] held constant",
+                caption: "Doubling [A] doubles the rate → first order in A.",
+              },
+            ),
             body: "Vary one concentration at a time, keep others constant. If rate doubles when [A] doubles $\\to$ first order in A. If rate quadruples $\\to$ second order. If rate unchanged $\\to$ zero order. Overall order = sum of powers.",
           },
           {
             heading: "Rate equations",
+            figure: acctTable(
+              ["Order in A", "Rate when [A] doubles", "Shape"],
+              [
+                ["0", "unchanged", "rate = k[A]⁰ = k"],
+                ["1", "×2", "rate = k[A]"],
+                ["2", "×4", "rate = k[A]²"],
+              ],
+              {
+                title: "Order from rate response",
+                caption:
+                  "The rate multiplier reveals the power of [A] in rate = k[A]ᵐ.",
+              },
+            ),
             body: "$\\text{rate} = k[A]^m[B]^n$. $k$ = rate constant (units depend on order). Rate constant only changes with temperature — concentrations do not affect $k$.",
           },
           {
             heading: "Half-life",
+            figure: xyFigure({
+              view: { x: [-0.4, 4.6], y: [-0.12, 1.15] },
+              curves: [
+                {
+                  points: [
+                    [0, 1.0],
+                    [1, 0.5],
+                    [2, 0.25],
+                    [3, 0.125],
+                    [4, 0.0625],
+                  ],
+                  label: "[A]",
+                },
+              ],
+              elements: [
+                { t: "segment", from: [1, 0], to: [1, 1], dashed: true },
+                { t: "segment", from: [2, 0], to: [2, 0.5], dashed: true },
+                { t: "segment", from: [3, 0], to: [3, 0.25], dashed: true },
+                { t: "label", at: [1, -0.3], text: "t½" },
+                { t: "label", at: [2, -0.3], text: "2t½" },
+                { t: "label", at: [3, -0.3], text: "3t½" },
+                { t: "label", at: [2.2, -0.75], text: "time" },
+                { t: "label", at: [-0.2, 0.6], text: "[A]" },
+                {
+                  t: "label",
+                  at: [2.3, 0.75],
+                  text: "first order: constant half-life",
+                },
+              ],
+              caption:
+                "First-order decay: [A] halves in equal time intervals — t½ = ln2/k is constant.",
+            }),
             body: "First order: constant half-life $t_{1/2}=\\frac{\\ln 2}{k}$. Zero order: linear decrease. Second order: $t_{1/2}$ doubles each time. Half-life method identifies order from concentration–time data.",
           },
         ],
@@ -840,7 +1051,21 @@ export const lesson413: Lesson = {
           },
         ],
         workedExample: {
-          problem: "When [A] doubles, rate quadruples; when [B] doubles, rate doubles. Find orders and write the rate equation.",
+          problem:
+            "When [A] doubles, rate quadruples; when [B] doubles, rate doubles. Find orders and write the rate equation.",
+          figure: acctTable(
+            ["Experiment", "Change made", "Effect on rate"],
+            [
+              ["1", "[A] doubled, [B] constant", "rate ×4"],
+              ["2", "[B] doubled, [A] constant", "rate ×2"],
+              ["3", "[A] halved, [B] constant", "rate ÷4"],
+            ],
+            {
+              title: "Order determination data",
+              caption:
+                "×4 on doubling [A] → second order in A; ×2 on doubling [B] → first order in B.",
+            },
+          ),
           solution:
             "Second order in A ($2^2=4$), first order in B. $\\text{rate}=k[A]^2[B]$, overall order 3.",
         },
@@ -967,7 +1192,8 @@ export const lesson413: Lesson = {
             },
             {
               label: "b",
-              prompt: "Doubling [B] quadruples the rate. What is the order in B?",
+              prompt:
+                "Doubling [B] quadruples the rate. What is the order in B?",
               marks: 1,
             },
             {
@@ -977,7 +1203,8 @@ export const lesson413: Lesson = {
             },
             {
               label: "d",
-              prompt: "What is the overall order and what are the units of k if concentrations are in mol dm$^{-3}$ and time in s?",
+              prompt:
+                "What is the overall order and what are the units of k if concentrations are in mol dm$^{-3}$ and time in s?",
               marks: 3,
             },
             {
@@ -992,7 +1219,8 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Rate equations",
-                statement: "Order from rate-concentration experiments; k depends on T only.",
+                statement:
+                  "Order from rate-concentration experiments; k depends on T only.",
               },
             ],
             steps: [
@@ -1028,7 +1256,8 @@ export const lesson413: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Units of k: dm$^6$ mol$^{-2}$ s$^{-1}$ for 3rd order.",
+                reasoning:
+                  "Units of k: dm$^6$ mol$^{-2}$ s$^{-1}$ for 3rd order.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1051,7 +1280,8 @@ export const lesson413: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) 1st (b) 2nd (c) k[A][B]2 (d) order 3, dm6mol-2s-1 (e) k rises with T",
+            finalAnswer:
+              "(a) 1st (b) 2nd (c) k[A][B]2 (d) order 3, dm6mol-2s-1 (e) k rises with T",
           },
         },
         {
@@ -1074,12 +1304,14 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Rate equation",
-                statement: "Rate is proportional to $[A]^1[B]^1$; doubling both gives $2 \\times 2 = 4$.",
+                statement:
+                  "Rate is proportional to $[A]^1[B]^1$; doubling both gives $2 \\times 2 = 4$.",
               },
             ],
             steps: [
               {
-                reasoning: "New rate $= k(2[A])(2[B]) = 4k[A][B]$ — factor of 4.",
+                reasoning:
+                  "New rate $= k(2[A])(2[B]) = 4k[A][B]$ — factor of 4.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1107,12 +1339,14 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Units of k",
-                statement: "For first order, rate = k[A] so k has units of rate/concentration = s$^{-1}$.",
+                statement:
+                  "For first order, rate = k[A] so k has units of rate/concentration = s$^{-1}$.",
               },
             ],
             steps: [
               {
-                reasoning: "Overall order 1 $\\Rightarrow$ $k$ units are s$^{-1}$.",
+                reasoning:
+                  "Overall order 1 $\\Rightarrow$ $k$ units are s$^{-1}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1173,12 +1407,14 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Second order",
-                statement: "rate $\\propto [A]^2$; $(\\tfrac{1}{2})^2 = \\tfrac{1}{4}$.",
+                statement:
+                  "rate $\\propto [A]^2$; $(\\tfrac{1}{2})^2 = \\tfrac{1}{4}$.",
               },
             ],
             steps: [
               {
-                reasoning: "Halving [A] gives factor $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$.",
+                reasoning:
+                  "Halving [A] gives factor $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1206,7 +1442,8 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Units of k",
-                statement: "Overall order = 3 $\\Rightarrow$ k units $= \\frac{\\text{mol dm}^{-3}\\text{ s}^{-1}}{(\\text{mol dm}^{-3})^3} = \\text{dm}^6\\text{ mol}^{-2}\\text{ s}^{-1}$.",
+                statement:
+                  "Overall order = 3 $\\Rightarrow$ k units $= \\frac{\\text{mol dm}^{-3}\\text{ s}^{-1}}{(\\text{mol dm}^{-3})^3} = \\text{dm}^6\\text{ mol}^{-2}\\text{ s}^{-1}$.",
               },
             ],
             steps: [
@@ -1244,7 +1481,8 @@ export const lesson413: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$= 0.40 \\times 0.25 = 0.10$ mol dm$^{-3}$ s$^{-1}$.",
+                reasoning:
+                  "$= 0.40 \\times 0.25 = 0.10$ mol dm$^{-3}$ s$^{-1}$.",
                 working: "0.40 \\times 0.25 = 0.10",
                 marks: 1,
                 markCode: "M",
@@ -1311,7 +1549,8 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "Rate equation",
-                statement: "rate $= k[A]^1[B]^2$ — powers must be applied correctly.",
+                statement:
+                  "rate $= k[A]^1[B]^2$ — powers must be applied correctly.",
               },
             ],
             steps: [
@@ -1356,12 +1595,14 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "First-order half-life",
-                statement: "$t_{1/2} = \\frac{\\ln 2}{k}$, so $k = \\frac{\\ln 2}{t_{1/2}}$.",
+                statement:
+                  "$t_{1/2} = \\frac{\\ln 2}{k}$, so $k = \\frac{\\ln 2}{t_{1/2}}$.",
               },
             ],
             steps: [
               {
-                reasoning: "Rearrange: $k = \\frac{\\ln 2}{t_{1/2}} = \\frac{0.693}{20}$.",
+                reasoning:
+                  "Rearrange: $k = \\frac{\\ln 2}{t_{1/2}} = \\frac{0.693}{20}$.",
                 working: "\\frac{0.693}{20}",
                 marks: 1,
                 markCode: "M",
@@ -1397,12 +1638,14 @@ export const lesson413: Lesson = {
               {
                 kind: "principle",
                 name: "Determining order",
-                statement: "Vary [A] only; keep all other concentrations and temperature constant; compare rates.",
+                statement:
+                  "Vary [A] only; keep all other concentrations and temperature constant; compare rates.",
               },
             ],
             steps: [
               {
-                reasoning: "Carry out experiments changing only [A] (e.g. double it), keeping [B] and temperature constant.",
+                reasoning:
+                  "Carry out experiments changing only [A] (e.g. double it), keeping [B] and temperature constant.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1412,7 +1655,8 @@ export const lesson413: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Deduce order from the rate factor: rate doubles for [A] doubling $\\Rightarrow$ first order; quadruples $\\Rightarrow$ second; unchanged $\\Rightarrow$ zero.",
+                reasoning:
+                  "Deduce order from the rate factor: rate doubles for [A] doubling $\\Rightarrow$ first order; quadruples $\\Rightarrow$ second; unchanged $\\Rightarrow$ zero.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1433,17 +1677,20 @@ export const lesson413: Lesson = {
             },
             {
               label: "b",
-              prompt: "A reaction is zero order in A and first order in B. Write its rate equation.",
+              prompt:
+                "A reaction is zero order in A and first order in B. Write its rate equation.",
               marks: 2,
             },
             {
               label: "c",
-              prompt: "What is the overall order of this reaction and what are the units of k (concentrations in mol dm$^{-3}$, time in s)?",
+              prompt:
+                "What is the overall order of this reaction and what are the units of k (concentrations in mol dm$^{-3}$, time in s)?",
               marks: 2,
             },
             {
               label: "d",
-              prompt: "Explain how increasing the temperature affects k and hence the rate of reaction.",
+              prompt:
+                "Explain how increasing the temperature affects k and hence the rate of reaction.",
               marks: 3,
             },
           ],
@@ -1453,25 +1700,29 @@ export const lesson413: Lesson = {
               {
                 kind: "definition",
                 name: "Rate equations",
-                statement: "Overall order = sum of powers; k depends on temperature only.",
+                statement:
+                  "Overall order = sum of powers; k depends on temperature only.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Overall order is the sum of the powers to which all reactant concentrations are raised.",
+                reasoning:
+                  "Overall order is the sum of the powers to which all reactant concentrations are raised.",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "a",
-                reasoning: "It describes how rate depends on concentration overall.",
+                reasoning:
+                  "It describes how rate depends on concentration overall.",
                 marks: 1,
                 markCode: "B",
               },
               {
                 part: "b",
-                reasoning: "Zero order in A means $[A]^0 = 1$ so A does not appear.",
+                reasoning:
+                  "Zero order in A means $[A]^0 = 1$ so A does not appear.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1495,13 +1746,15 @@ export const lesson413: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "k increases with temperature (Arrhenius behaviour).",
+                reasoning:
+                  "k increases with temperature (Arrhenius behaviour).",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "d",
-                reasoning: "More particles have energy above $E_a$, so a greater fraction of collisions are successful.",
+                reasoning:
+                  "More particles have energy above $E_a$, so a greater fraction of collisions are successful.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1512,7 +1765,8 @@ export const lesson413: Lesson = {
                 markCode: "B",
               },
             ],
-            finalAnswer: "(a) sum of powers (b) rate=k[B] (c) order 1, s-1 (d) k and rate rise with T",
+            finalAnswer:
+              "(a) sum of powers (b) rate=k[B] (c) order 1, s-1 (d) k and rate rise with T",
           },
         },
         {
@@ -1526,32 +1780,104 @@ export const lesson413: Lesson = {
               {
                 kind: "formula",
                 name: "First-order half-life",
-                statement: "$t_{1/2} = \\frac{\\ln 2}{k}$ — independent of initial concentration.",
+                statement:
+                  "$t_{1/2} = \\frac{\\ln 2}{k}$ — independent of initial concentration.",
               },
             ],
             steps: [
               {
-                reasoning: "For first order, rate $= k[A]$ — rate is proportional to concentration.",
+                reasoning:
+                  "For first order, rate $= k[A]$ — rate is proportional to concentration.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "The same fraction of reactant reacts in each equal time interval.",
+                reasoning:
+                  "The same fraction of reactant reacts in each equal time interval.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$t_{1/2} = \\frac{\\ln 2}{k}$ does not contain $[A]$, so it is the same whatever the starting concentration.",
+                reasoning:
+                  "$t_{1/2} = \\frac{\\ln 2}{k}$ does not contain $[A]$, so it is the same whatever the starting concentration.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "At fixed temperature k is constant, so half-life is constant.",
+                reasoning:
+                  "At fixed temperature k is constant, so half-life is constant.",
                 marks: 1,
                 markCode: "B",
               },
             ],
             finalAnswer: "t1/2 = ln2/k independent of [A]",
+          },
+        },
+        {
+          id: "ciealc-u4-rate-equations-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows the concentration of reactant A against time for a reaction at constant temperature. (i) State the order of reaction and justify it from the graph. (ii) Determine the half-life. (iii) Calculate the rate constant $k$, including units.",
+          figure: xyFigure({
+            view: { x: [-0.5, 32], y: [-0.05, 0.9] },
+            curves: [
+              {
+                points: [
+                  [0, 0.8],
+                  [10, 0.4],
+                  [20, 0.2],
+                  [30, 0.1],
+                ],
+                label: "[A]",
+              },
+            ],
+            elements: [
+              { t: "segment", from: [10, 0], to: [10, 0.4], dashed: true },
+              { t: "segment", from: [20, 0], to: [20, 0.2], dashed: true },
+              { t: "label", at: [15, -0.14], text: "time / s" },
+              { t: "label", at: [-0.4, 0.5], text: "[A] / mol dm⁻³" },
+              { t: "label", at: [16, 0.65], text: "[A] halves every 10 s" },
+            ],
+            caption:
+              "[A] falls from 0.80 to 0.40 to 0.20 to 0.10 mol dm⁻³ at equal time intervals.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "First-order kinetics",
+                statement: "t₁/₂ = ln2/k — constant for first order.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "[A] halves in each equal 10 s interval (0.80→0.40→0.20→0.10) — a constant half-life, so first order.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Half-life read from graph: t½ = 10 s.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "k = ln2/t½ = 0.693/10.",
+                working: "k = \\frac{\\ln 2}{10}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$k = 0.069$ s$^{-1}$ (accept 0.0693).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "First order; t½ = 10 s; k = 0.069 s⁻¹",
+            commonErrors: [
+              "Using k = 1/t½ without ln 2 — first-order k = ln2/t½.",
+            ],
           },
         },
       ],
@@ -1561,8 +1887,7 @@ export const lesson413: Lesson = {
     {
       id: "cial-c-u4-kinetics-notes",
       title: "Reaction kinetics — revision notes",
-      summary:
-        "Rate factors, collision theory, rate equations and half-life.",
+      summary: "Rate factors, collision theory, rate equations and half-life.",
       sections: [
         {
           heading: "Rate factors",

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson11: Lesson = {
   id: "cipum-u1-lesson-1-1",
@@ -35,10 +36,43 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "Beyond IGCSE algebra",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Modulus cases",
+                  columns: ["Equation", "Meaning", "Solutions"],
+                  rows: [
+                    ["$|x-a|=b$", "$x=a\\pm b$", "two values"],
+                    ["$|x-a|<b$", "between", "$a-b<x<a+b$"],
+                    ["$|x-a|>b$", "outside", "$x<a-b$ or $x>a+b$"],
+                  ],
+                },
+              ],
+            },
             body: "Pre-U algebra extends to polynomial factorisation, the modulus function, and inequalities requiring sign analysis. Key techniques: factorise to solve quadratics exactly, use |x| = a meaning x = ±a, and solve inequalities by finding critical values and testing intervals.",
           },
           {
             heading: "Modulus and inequalities",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Sign analysis for $(x-3)(x+3)<0$",
+                  columns: [
+                    "Interval",
+                    "Sign of $(x-3)$",
+                    "Sign of $(x+3)$",
+                    "Product",
+                  ],
+                  rows: [
+                    ["$x<-3$", "−", "−", "+ (reject)"],
+                    ["$-3<x<3$", "−", "+", "− (accept)"],
+                    ["$x>3$", "+", "+", "+ (reject)"],
+                  ],
+                },
+              ],
+            },
             body: "|x − a| < b means a − b < x < a + b (interval). |x − a| > b means x < a − b or x > a + b (two rays). For inequalities like x² < 9, factorise: (x−3)(x+3) < 0, find roots ±3, test intervals to get −3 < x < 3.",
           },
         ],
@@ -56,9 +90,119 @@ export const lesson11: Lesson = {
           problem: "Solve $|2x - 3| = 7$.",
           solution:
             "$2x - 3 = 7 \\Rightarrow x = 5$; or $2x - 3 = -7 \\Rightarrow x = -2$. Solutions: $x = 5, -2$.",
+          figure: graphFigure({
+            x: [-3, 7],
+            y: [0, 9],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-2, 7],
+                  [1.5, 0],
+                  [5, 7],
+                ],
+                label: "$y=|2x-3|$",
+              },
+            ],
+            points: [
+              { at: [-2, 7], label: "$x=-2$" },
+              { at: [5, 7], label: "$x=5$" },
+            ],
+            caption: "$|2x-3|=7$ meets the V-shape at $x=-2$ and $x=5$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u1-al-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Solve the inequality $|x - 4| < 3$, giving your answer as an interval.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$|x-4|<3$",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Centre", "$4$"],
+                  ["Radius", "$3$"],
+                  ["Interval", "$1<x<7$"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Modulus inequality",
+                statement: "$|x-a|<b \\Rightarrow a-b<x<a+b$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$4-3<x<4+3$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $1<x<7$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$1<x<7$",
+          },
+        },
+        {
+          id: "cipum-u1-al-q18",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Solve $x^2 - 5x + 6 < 0$, showing your sign analysis.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sign analysis",
+                columns: [
+                  "Interval",
+                  "Sign of $(x-2)$",
+                  "Sign of $(x-3)$",
+                  "Product",
+                ],
+                rows: [
+                  ["$x<2$", "+", "+", "+"],
+                  ["$2<x<3$", "−", "+", "−"],
+                  ["$x>3$", "−", "−", "+"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Quadratic inequality",
+                statement: "Factorise, find roots, test intervals.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$(x-2)(x-3)<0$; roots $x=2,3$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Product negative only for $2<x<3$.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $2<x<3$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$2<x<3$",
+          },
+        },
         {
           id: "cipum-u1-al-q1",
           difficulty: "foundation",
@@ -267,13 +411,13 @@ export const lesson11: Lesson = {
               {
                 kind: "technique",
                 name: "Quadratic inequality",
-                statement: "Roots at $x = \\pm 3$; $\\geq$ holds outside roots.",
+                statement:
+                  "Roots at $x = \\pm 3$; $\\geq$ holds outside roots.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "$(x-3)(x+3) \\geq 0$; positive outside the roots.",
+                reasoning: "$(x-3)(x+3) \\geq 0$; positive outside the roots.",
                 marks: 1,
                 markCode: "A",
               },
@@ -305,7 +449,11 @@ export const lesson11: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Smaller solution: $x = -3$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Smaller solution: $x = -3$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$x = -3$",
           },
@@ -499,7 +647,8 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$2x - 3 = x + 6 \\Rightarrow x = 9$; check: $|15| = |15|$ ✓.",
+                reasoning:
+                  "$2x - 3 = x + 6 \\Rightarrow x = 9$; check: $|15| = |15|$ ✓.",
                 marks: 1,
                 markCode: "M",
               },
@@ -509,7 +658,11 @@ export const lesson11: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Solutions: $x = 9$ or $x = -1$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Solutions: $x = 9$ or $x = -1$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$x = 9$ or $x = -1$",
           },

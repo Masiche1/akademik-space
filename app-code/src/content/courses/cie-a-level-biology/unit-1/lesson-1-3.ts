@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  cieAlbVillusFigure,
+  cubeFigure,
+  leafSectionFigure,
+  processFigure,
+  redBloodCellFigure,
+  saVFigure,
+} from "../figures.ts";
 
 export const lesson113: Lesson = {
   id: "cial-b-u1-lesson-1-3",
@@ -44,14 +53,80 @@ export const lesson113: Lesson = {
         sections: [
           {
             heading: "From zygote to specialised cells",
+            figure: processFigure(
+              [
+                {
+                  title: "Zygote",
+                  subtitle: "Totipotent — can become any cell",
+                  icon: "atom",
+                },
+                {
+                  title: "Cell divisions",
+                  subtitle: "Same DNA, different genes expressed",
+                  icon: "repeat",
+                },
+                {
+                  title: "Specialised cells",
+                  subtitle: "Fixed gene expression",
+                  icon: "check-circle",
+                },
+              ],
+              { caption: "Differentiation from zygote to specialised cells" },
+            ),
             body: "A fertilised egg (zygote) is totipotent — it can become any cell. As it divides, cells differentiate: same DNA, different genes expressed. By adulthood, most cells are specialised and cannot revert (except stem cells).",
           },
           {
             heading: "Specialisation trade-offs",
+            figure: acctTable(
+              ["Specialised cell", "What is lost", "What is gained"],
+              [
+                [
+                  "Red blood cell",
+                  "Nucleus and organelles",
+                  "More haemoglobin → more O₂ carried",
+                ],
+                [
+                  "Sperm cell",
+                  "General versatility",
+                  "Flagellum + many mitochondria → motility",
+                ],
+                [
+                  "Xylem vessel",
+                  "Cytoplasm and nucleus",
+                  "Hollow tube → efficient water transport",
+                ],
+              ],
+              { caption: "Specialisation trades flexibility for efficiency" },
+            ),
             body: "Specialised cells lose general abilities: red blood cells lose nucleus and organelles to maximise haemoglobin; sperm cells have flagella and many mitochondria; xylem vessels lose cytoplasm to form hollow tubes. Specialisation trades flexibility for efficiency.",
           },
           {
             heading: "Stem cells",
+            figure: processFigure(
+              [
+                {
+                  title: "Totipotent",
+                  subtitle: "Any cell type",
+                  icon: "atom",
+                },
+                {
+                  title: "Pluripotent",
+                  subtitle: "Any embryonic cell type",
+                  icon: "dna",
+                },
+                {
+                  title: "Multipotent",
+                  subtitle: "Limited range, e.g. bone marrow",
+                  icon: "repeat",
+                },
+                {
+                  title: "Unipotent",
+                  subtitle: "One cell type",
+                  icon: "check-circle",
+                },
+              ],
+              { caption: "Stem cell potency decreases with specialisation" },
+            ),
             body: "Stem cells remain unspecialised and can divide into specialised cells. Embryonic stem cells are totipotent/pluripotent; adult stem cells (e.g. in bone marrow) are multipotent — limited range. Medical uses: treating leukaemia, repairing tissue.",
           },
         ],
@@ -64,6 +139,9 @@ export const lesson113: Lesson = {
         ],
         workedExample: {
           problem: "Why do red blood cells lack a nucleus?",
+          figure: redBloodCellFigure(
+            "No nucleus — maximum space for haemoglobin",
+          ),
           solution:
             "Removing the nucleus frees space for more haemoglobin — specialised for oxygen transport at cost of repair ability.",
         },
@@ -281,7 +359,8 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Stem cells are unspecialised and can differentiate.",
+                reasoning:
+                  "Stem cells are unspecialised and can differentiate.",
                 marks: 1,
                 markCode: "B",
               },
@@ -376,18 +455,19 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Totipotent cells can become any cell type (e.g. zygote).",
+                reasoning:
+                  "Totipotent cells can become any cell type (e.g. zygote).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Multipotent cells limited to related types (e.g. bone marrow).",
+                reasoning:
+                  "Multipotent cells limited to related types (e.g. bone marrow).",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Totipotent=any type; multipotent=limited range.",
+            finalAnswer: "Totipotent=any type; multipotent=limited range.",
             commonErrors: ["Treating all stem cells as identical."],
           },
         },
@@ -410,7 +490,8 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Total $= 400 + 100 = 500$; fraction $= 100 / 500 = 0.2$.",
+                reasoning:
+                  "Total $= 400 + 100 = 500$; fraction $= 100 / 500 = 0.2$.",
                 working: "100 \\div 500 = 0.2",
                 marks: 1,
                 markCode: "M",
@@ -457,7 +538,11 @@ export const lesson113: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Trade-off clearly explained.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Trade-off clearly explained.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "RBCs sacrifice repair/division ability for maximum oxygen transport.",
@@ -481,12 +566,14 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Stem cells can be grown and directed to differentiate.",
+                reasoning:
+                  "Stem cells can be grown and directed to differentiate.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Use: replace damaged cells e.g. in leukaemia/burns.",
+                reasoning:
+                  "Use: replace damaged cells e.g. in leukaemia/burns.",
                 marks: 1,
                 markCode: "M",
               },
@@ -495,7 +582,11 @@ export const lesson113: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Examples and mechanism correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Examples and mechanism correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Stem cells differentiate to replace damaged tissue, e.g. leukaemia treatment.",
@@ -507,6 +598,7 @@ export const lesson113: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "A specialised cell is drawn 60 mm long and represents a cell of actual length 30 $\\mu$m. Calculate the magnification of the drawing.",
+          figure: redBloodCellFigure("Image = 60 mm; actual cell = 30 µm"),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 2000, unit: "x" }],
@@ -516,12 +608,14 @@ export const lesson113: Lesson = {
               {
                 kind: "formula",
                 name: "Magnification",
-                statement: "Magnification = image size / actual size (same units).",
+                statement:
+                  "Magnification = image size / actual size (same units).",
               },
             ],
             steps: [
               {
-                reasoning: "Convert image size: $60 \\text{ mm} = 60\\,000 \\mu\\text{m}$.",
+                reasoning:
+                  "Convert image size: $60 \\text{ mm} = 60\\,000 \\mu\\text{m}$.",
                 working: "60000 \\mu\\text{m}",
                 marks: 1,
                 markCode: "M",
@@ -558,7 +652,8 @@ export const lesson113: Lesson = {
               {
                 kind: "definition",
                 name: "Sperm cell",
-                statement: "Flagellum for swimming; many mitochondria for energy.",
+                statement:
+                  "Flagellum for swimming; many mitochondria for energy.",
               },
             ],
             steps: [
@@ -617,7 +712,10 @@ export const lesson113: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They can always revert to stem cells" },
-              { id: "b", text: "They have the same DNA but express different genes" },
+              {
+                id: "b",
+                text: "They have the same DNA but express different genes",
+              },
               { id: "c", text: "They have different DNA from stem cells" },
               { id: "d", text: "They contain no DNA at all" },
             ],
@@ -749,14 +847,48 @@ export const lesson113: Lesson = {
         sections: [
           {
             heading: "The hierarchy",
+            figure: processFigure(
+              [
+                {
+                  title: "Cells",
+                  subtitle: "Basic unit of life",
+                  icon: "atom",
+                },
+                {
+                  title: "Tissues",
+                  subtitle: "Similar specialised cells",
+                  icon: "repeat",
+                },
+                {
+                  title: "Organs",
+                  subtitle: "Tissues working together",
+                  icon: "network",
+                },
+                {
+                  title: "Organ systems",
+                  subtitle: "Organs cooperating",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Organism",
+                  subtitle: "All systems integrated",
+                  icon: "check-circle",
+                },
+              ],
+              { caption: "Levels of organisation" },
+            ),
             body: "Cells → tissues → organs → organ systems → organism. A tissue is similar specialised cells (e.g. muscle tissue); an organ is tissues working together (heart = muscle+nerve+epithelium); a system is organs cooperating (circulatory = heart+vessels).",
           },
           {
             heading: "Surface area to volume",
+            figure: saVFigure(),
             body: "As organisms grow, surface area:volume ratio falls — diffusion can't supply the interior. Multicellularity solves this: folded surfaces (villi, alveoli), transport systems (blood, xylem) and specialised organs maintain exchange.",
           },
           {
             heading: "Plant organisation",
+            figure: leafSectionFigure({
+              caption: "Leaf — palisade mesophyll, stomata and vascular bundle",
+            }),
             body: "Plants: cells→tissues (palisade mesophyll, xylem)→organs (leaf, root)→systems (shoot, root). Leaves optimise photosynthesis: broad flat shape, palisade layer near top, stomata for gas exchange.",
           },
         ],
@@ -769,6 +901,9 @@ export const lesson113: Lesson = {
         ],
         workedExample: {
           problem: "Why do large animals need transport systems?",
+          figure: cieAlbVillusFigure(
+            "Villi and capillaries — folded surfaces maximise exchange area",
+          ),
           solution:
             "SA:V falls with size — diffusion alone can't reach all cells; blood transports nutrients and wastes.",
         },
@@ -975,7 +1110,8 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Organ = tissues cooperating; heart = muscle+nerve+epithelium.",
+                reasoning:
+                  "Organ = tissues cooperating; heart = muscle+nerve+epithelium.",
                 marks: 1,
                 markCode: "B",
               },
@@ -995,22 +1131,26 @@ export const lesson113: Lesson = {
               {
                 kind: "definition",
                 name: "Organisation",
-                statement: "Cells group into tissues; tissues into organs for division of labour.",
+                statement:
+                  "Cells group into tissues; tissues into organs for division of labour.",
               },
             ],
             steps: [
               {
-                reasoning: "Single specialised cells cannot perform complex functions alone.",
+                reasoning:
+                  "Single specialised cells cannot perform complex functions alone.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Similar cells group into tissues sharing a function.",
+                reasoning:
+                  "Similar cells group into tissues sharing a function.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Tissues combine into organs/systems — division of labour.",
+                reasoning:
+                  "Tissues combine into organs/systems — division of labour.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1025,6 +1165,7 @@ export const lesson113: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A cube-shaped cell has a surface area of 150 $\\mu$m$^2$ and a volume of 125 $\\mu$m$^3$. Calculate its surface area:volume ratio.",
+          figure: cubeFigure({ side: "5 µm" }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 1.2 }],
@@ -1034,7 +1175,8 @@ export const lesson113: Lesson = {
               {
                 kind: "formula",
                 name: "SA:V",
-                statement: "Surface area:volume ratio = surface area $\\div$ volume.",
+                statement:
+                  "Surface area:volume ratio = surface area $\\div$ volume.",
               },
             ],
             steps: [
@@ -1070,7 +1212,8 @@ export const lesson113: Lesson = {
               {
                 kind: "definition",
                 name: "Organ system",
-                statement: "Group of organs working together, e.g. circulatory system.",
+                statement:
+                  "Group of organs working together, e.g. circulatory system.",
               },
             ],
             steps: [
@@ -1089,6 +1232,9 @@ export const lesson113: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain how structures such as villi and alveoli are adaptations to a falling surface area:volume ratio.",
+          figure: cieAlbVillusFigure(
+            "Villus — folded surface increases exchange area",
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1116,7 +1262,8 @@ export const lesson113: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Thin walls + capillaries maintain short diffusion distance.",
+                reasoning:
+                  "Thin walls + capillaries maintain short diffusion distance.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1131,6 +1278,7 @@ export const lesson113: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A cube has sides of length 1 cm. Calculate its surface area:volume ratio.",
+          figure: cubeFigure({ side: "1 cm" }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 6, unit: ":1" }],
@@ -1164,10 +1312,22 @@ export const lesson113: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Organ system $\\rightarrow$ organ $\\rightarrow$ tissue $\\rightarrow$ cell" },
-              { id: "b", text: "Cell $\\rightarrow$ tissue $\\rightarrow$ organ $\\rightarrow$ organ system" },
-              { id: "c", text: "Tissue $\\rightarrow$ cell $\\rightarrow$ organ $\\rightarrow$ system" },
-              { id: "d", text: "Organ $\\rightarrow$ tissue $\\rightarrow$ cell" },
+              {
+                id: "a",
+                text: "Organ system $\\rightarrow$ organ $\\rightarrow$ tissue $\\rightarrow$ cell",
+              },
+              {
+                id: "b",
+                text: "Cell $\\rightarrow$ tissue $\\rightarrow$ organ $\\rightarrow$ organ system",
+              },
+              {
+                id: "c",
+                text: "Tissue $\\rightarrow$ cell $\\rightarrow$ organ $\\rightarrow$ system",
+              },
+              {
+                id: "d",
+                text: "Organ $\\rightarrow$ tissue $\\rightarrow$ cell",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -1216,7 +1376,11 @@ export const lesson113: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "All three answers correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "All three answers correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "e.g. palisade mesophyll→photosynthesis; xylem→water transport; epidermis→protection.",
@@ -1231,7 +1395,10 @@ export const lesson113: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Because diffusion alone cannot supply all cells quickly enough" },
+              {
+                id: "a",
+                text: "Because diffusion alone cannot supply all cells quickly enough",
+              },
               { id: "b", text: "To reduce the total number of cells" },
               { id: "c", text: "To increase the surface area:volume ratio" },
               { id: "d", text: "To make cells differentiate" },
@@ -1243,12 +1410,14 @@ export const lesson113: Lesson = {
               {
                 kind: "definition",
                 name: "Transport systems",
-                statement: "Falling SA:V → diffusion insufficient → transport needed.",
+                statement:
+                  "Falling SA:V → diffusion insufficient → transport needed.",
               },
             ],
             steps: [
               {
-                reasoning: "SA:V falls with size; diffusion can't reach interior cells.",
+                reasoning:
+                  "SA:V falls with size; diffusion can't reach interior cells.",
                 marks: 1,
                 markCode: "B",
               },
@@ -1262,6 +1431,7 @@ export const lesson113: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "A cube has sides of length 1 cm and a surface area:volume ratio of 6:1. A second cube has sides of length 2 cm. Calculate its surface area:volume ratio.",
+          figure: cubeFigure({ side: "2 cm" }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 3, unit: ":1" }],
@@ -1276,7 +1446,8 @@ export const lesson113: Lesson = {
             ],
             steps: [
               {
-                reasoning: "SA $= 6 \\times 2^2 = 24$ cm$^2$; V $= 2^3 = 8$ cm$^3$.",
+                reasoning:
+                  "SA $= 6 \\times 2^2 = 24$ cm$^2$; V $= 2^3 = 8$ cm$^3$.",
                 working: "24 \\div 8",
                 marks: 1,
                 markCode: "M",
@@ -1287,7 +1458,11 @@ export const lesson113: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "SA:V $= 3:1$ — ratio falls as size increases.", marks: 1, markCode: "A" },
+              {
+                reasoning: "SA:V $= 3:1$ — ratio falls as size increases.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "3:1",
             commonErrors: ["Doubling the ratio instead of halving it."],
@@ -1320,7 +1495,8 @@ export const lesson113: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Diffusion alone cannot supply the interior quickly.",
+                reasoning:
+                  "Diffusion alone cannot supply the interior quickly.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1355,7 +1531,8 @@ export const lesson113: Lesson = {
               {
                 kind: "definition",
                 name: "Stomata",
-                statement: "Pores allowing gas exchange (CO$_2$ in, O$_2$/water vapour out).",
+                statement:
+                  "Pores allowing gas exchange (CO$_2$ in, O$_2$/water vapour out).",
               },
             ],
             steps: [
@@ -1367,6 +1544,84 @@ export const lesson113: Lesson = {
             ],
             finalAnswer: "**(a)** Stomata",
             commonErrors: ["Choosing a photosynthetic tissue instead."],
+          },
+        },
+        {
+          id: "ciealb-u1-cell-organisation-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table gives the total surface area and volume of three organisms.",
+          figure: acctTable(
+            ["Organism", "Surface area (cm²)", "Volume (cm³)"],
+            [
+              ["Amoeba", "100", "50"],
+              ["Insect larva", "30", "10"],
+              ["Elephant", "2000", "5000"],
+            ],
+            { caption: "Surface area and volume of three organisms" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Calculate the surface area : volume ratio for each organism.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain which organism can rely on diffusion alone and which most needs a transport system.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "SA : V ratio",
+                statement:
+                  "SA : V = surface area / volume; higher ratio → diffusion can supply cells; lower → transport system needed.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Amoeba $100/50 = 2$; larva $30/10 = 3$; elephant $2000/5000 = 0.4$.",
+                working: "100\\div50=2,\\ 30\\div10=3,\\ 2000\\div5000=0.4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "All three ratios correct with units.",
+                working: "2,\\ 3,\\ 0.4\\ \\text{cm}^{-1}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Larva has the highest SA : V (3) — short diffusion distances; amoeba also adequate (2).",
+                working: "\\text{larva/amoeba = high SA:V}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Elephant has the lowest ratio (0.4) — diffusion too slow to reach interior; needs blood/xylem transport.",
+                working: "\\text{elephant = low SA:V}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Amoeba 2, larva 3, elephant 0.4 cm⁻¹ (b) larva/amoeba rely on diffusion; elephant needs a transport system",
+            commonErrors: [
+              "Dividing volume by surface area instead of surface area by volume.",
+            ],
           },
         },
       ],

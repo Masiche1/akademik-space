@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "m11-u1",
   code: "1",
   title: "Polynomial Operations",
-  description: "Add, subtract, multiply and factor polynomials, and apply the remainder and factor theorems.",
+  description:
+    "Add, subtract, multiply and factor polynomials, and apply the remainder and factor theorems.",
   lessons: [lesson11, lesson12, lesson13],
 };

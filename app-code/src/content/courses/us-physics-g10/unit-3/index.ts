@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "phys10-u3",
   code: "3",
   title: "Waves, Sound and Light",
-  description: "Explore wave phenomena, sound and light including reflection and refraction.",
+  description:
+    "Explore wave phenomena, sound and light including reflection and refraction.",
   lessons: [lesson31, lesson32, lesson33],
 };

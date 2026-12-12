@@ -369,8 +369,7 @@ export const lesson12: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "15 / 60 = 0.25 → 25%.",
+                reasoning: "15 / 60 = 0.25 → 25%.",
                 marks: 1,
                 markCode: "M",
               },
@@ -495,9 +494,7 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "(a) 30  (b) 40%",
-            commonErrors: [
-              "Reporting 0.4 instead of 40% for part (b).",
-            ],
+            commonErrors: ["Reporting 0.4 instead of 40% for part (b)."],
           },
         },
         {
@@ -654,9 +651,7 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "(c) Unconditioned stimulus.",
-            commonErrors: [
-              "Swapping neutral and unconditioned stimulus.",
-            ],
+            commonErrors: ["Swapping neutral and unconditioned stimulus."],
           },
         },
         {
@@ -817,9 +812,7 @@ export const lesson12: Lesson = {
             ],
             finalAnswer:
               "(a) Objective, testable, therapeutic applications. (b) Ignores mind and biology; limited generalisability. (c) Valuable but incomplete.",
-            commonErrors: [
-              "One-sided evaluation with no judgement.",
-            ],
+            commonErrors: ["One-sided evaluation with no judgement."],
           },
         },
       ],

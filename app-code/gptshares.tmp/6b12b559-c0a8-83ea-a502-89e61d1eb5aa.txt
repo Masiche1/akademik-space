@@ -1,0 +1,963 @@
+# Algebraic Surface Area – Practice Sets
+
+**Level:** Intermediate to Advanced (IGCSE, GCSE, IB and K–12)  
+**Instructions:** Simplify all expressions, factorise where possible, and express answers in their simplest algebraic form. Assume all dimensions are positive.
+
+## Set 1: Surface Area of Cubes
+
+1. A cube has side length \(x+2\). Find its total surface area.
+2. A cube has side length \(2a-3\). Express its surface area in expanded form.
+3. A cube has side length \(3x+1\). Find its surface area.
+4. The side of a cube is \(m-4\). Determine its surface area.
+5. A cube has side length \(2p+q\). Express its surface area in terms of \(p\) and \(q\).
+
+## Set 2: Surface Area of Cuboids
+
+1. A cuboid has dimensions \(x,\ x+2,\ x+4\). Find its total surface area.
+2. A cuboid measures \(a,\ 2a,\ 3a\). Express its surface area algebraically.
+3. The dimensions of a cuboid are \(x+1,\ x+3,\ 2x\). Find its total surface area.
+4. A cuboid has length \(2m+1\), width \(m-2\), and height \(m+3\). Expand its surface area.
+5. A cuboid has dimensions \(a+b,\ a-b,\ 2a\). Find its total surface area and simplify.
+
+## Set 3: Triangular Prisms
+
+1. A right triangular prism has a triangular cross-section with sides \(x,\ x,\ x\sqrt{2}\), and length \(2x\). Find its total surface area.
+2. A triangular prism has a right-angled triangular cross-section with perpendicular sides \(a\) and \(b\), and prism length \(h\). Express its total surface area.
+3. The triangular cross-section has base \(2x\), height \(x+1\), and equal perpendicular side lengths \(x+1\). The prism length is \(3x\). Find its total surface area.
+4. A prism has a triangular cross-section with sides \(3a,\ 4a,\ 5a\), and length \(2a\). Find its total surface area.
+5. A triangular prism has cross-sectional area \(x^2+2x\), perimeter \(4x+6\), and length \(x+3\). Find its total surface area.
+
+## Set 4: Cylinders
+
+Use \(\pi\) in your answers.
+
+1. A cylinder has radius \(x\) and height \(2x+1\). Find its total surface area.
+2. A cylinder has radius \(a+2\) and height \(3a\). Expand its total surface area.
+3. A cylinder has diameter \(2x+4\) and height \(x-1\). Find its curved surface area.
+4. A cylinder has radius \(2m\) and height \(m+3\). Find its total surface area.
+5. A cylinder has radius \(x-2\) and height \(x+2\). Simplify its total surface area.
+
+## Set 5: Cones
+
+1. A cone has radius \(x\) and slant height \(2x+3\). Find its total surface area.
+2. A cone has radius \(a+1\) and slant height \(3a\). Expand its total surface area.
+3. A cone has radius \(2x\) and slant height \(x+4\). Find its curved surface area.
+4. A cone has diameter \(2m+6\) and slant height \(m-1\). Find its total surface area.
+5. A cone has radius \(x-1\) and slant height \(x+1\). Simplify its total surface area.
+
+## Set 6: Spheres and Hemispheres
+
+1. A sphere has radius \(x+2\). Find its surface area.
+2. A sphere has diameter \(4a-2\). Express its surface area in expanded form.
+3. A hemisphere has radius \(2x\). Find its total surface area, including its circular base.
+4. A hemisphere has radius \(m+1\). Find its curved surface area.
+5. A sphere has radius \(a-b\). Expand its surface area.
+
+## Set 7: Combined Solids
+
+1. A cylinder of radius \(x\) and height \(3x\) has a hemisphere attached to one end. Find the external surface area.
+2. A cone of radius \(a\) and slant height \(2a\) is attached to a cylinder of the same radius and height \(3a\). Find the external surface area.
+3. A cube of side \(x\) has a hemisphere of radius \(x/2\) attached to one face. Find the external surface area.
+4. A cylinder of radius \(r\) and height \(h\) has a cone attached to its top. The cone has slant height \(l\). Derive the external surface area.
+5. A sphere of radius \(x\) is attached to a cylinder of radius \(x\) and height \(2x\). Find the external surface area.
+
+## Set 8: Advanced Algebraic Challenges
+
+1. A cuboid has dimensions \(x+2,\ 2x-1,\ 3x+1\). Its total surface area is \(Ax^2+Bx+C\). Determine \(A,B,C\).
+2. The surface area of a cube is \(150x^2+60x+6\). Determine its side length.
+3. A cylinder has radius \(x+1\) and height \(2x-3\). Find the value of \(x\) if its total surface area is \(30\pi\).
+4. The total surface area of a closed cylinder is \(2\pi r(r+h)\). If \(r=x+2\) and \(h=3x-1\), express its surface area in factorised and expanded forms.
+5. A cuboid has dimensions \(x,\ 2x,\ 3x\). A cube has the same total surface area. Determine the cube's side length in terms of \(x\).
+
+## Set 9: Proofs and Algebraic Reasoning
+
+1. Prove that the surface area of a cube with side \(a+b\) is \(6a^2+12ab+6b^2\).
+2. Show that the difference between the surface areas of two cubes with sides \(x+1\) and \(x-1\) is \(24x\).
+3. Prove that doubling the radius of a sphere increases its surface area by a factor of four.
+4. Show that for a closed cylinder, doubling both its radius and height multiplies its surface area by four.
+5. A cube has side \(x\), and another has side \(2x\). Prove that the larger cube has eight times the volume but four times the surface area.
+
+---
+
+**Next progression:** Algebraic surface area involving open solids, missing faces, hollow solids, composite shapes, factorisation, and simultaneous equations.
+
+---MSG---
+
+# Algebraic Surface Area – Practice Sets (10–18)
+
+**Level:** Advanced IGCSE, IB Diploma preparation and K–12  
+**Instructions:** Form algebraic expressions, expand, simplify and factorise where necessary. Assume all dimensions are positive.
+
+## Set 10: Surface Area of Open Cuboids
+
+1. An open-top cuboid has length \(x+2\), width \(x\), and height \(2x\). Find its external surface area.
+2. A rectangular box has no top. Its dimensions are \(2a,\ 3a,\ a+1\). Find its surface area.
+3. An open rectangular tank has length \(x+3\), width \(x+1\), and height \(x\). Express its surface area in expanded form.
+4. An open cuboid has a square base of side \(2m+1\) and height \(m-2\). Find its surface area.
+5. A rectangular container has dimensions \(a+b,\ 2a,\ a-b\), with its top removed. Simplify its surface area.
+
+## Set 11: Open Cylinders
+
+1. An open-top cylinder has radius \(x\) and height \(2x+1\). Find its external surface area.
+2. A cylindrical container has radius \(a+2\) and height \(3a\). It has no lid. Find its surface area.
+3. A cylinder has radius \(2x-1\) and height \(x+3\). Its two circular ends are open. Find its external surface area.
+4. An open cylindrical tank has diameter \(4m\) and height \(m+2\). Find its surface area.
+5. A cylindrical vessel has radius \(r\) and height \(h\). Derive an expression for its surface area when it has only one circular base.
+
+## Set 12: Open Prisms
+
+1. An open-top rectangular prism has dimensions \(x,\ 2x,\ 3x\). Find its surface area.
+2. A triangular prism has a right-angled triangular base with perpendicular sides \(a\) and \(2a\), and prism length \(3a\). One rectangular face is removed. Find the remaining surface area.
+3. An open rectangular prism has dimensions \(x+1,\ x+2,\ 2x\). Its top is removed. Expand its surface area.
+4. A prism has a square cross-section of side \(a\) and length \(3a\). Both square ends are open. Find its surface area.
+5. A triangular prism has cross-sectional perimeter \(5x+2\), cross-sectional area \(2x^2\), and length \(x+1\). One rectangular face of width \(x\) is removed. Find the remaining surface area.
+
+## Set 13: Hollow Cylinders
+
+1. A hollow cylinder has external radius \(R=2x\), internal radius \(r=x\), and height \(3x\). Find its total exposed surface area, including both annular ends.
+2. A hollow pipe has external radius \(a+2\), internal radius \(a\), and length \(4a\). Find its external curved surface area.
+3. A hollow cylindrical tube has external radius \(3x\), internal radius \(2x\), and length \(x+1\). Find its total surface area.
+4. A hollow cylinder has external diameter \(4a\), internal diameter \(2a\), and height \(5a\). Determine its total exposed surface area.
+5. A hollow cylinder has external radius \(R\), internal radius \(r\), and height \(h\). Derive a general expression for its total exposed surface area.
+
+## Set 14: Composite Solids with Missing Faces
+
+1. A cube of side \(2x\) has a smaller square of side \(x\) removed from one face. Find the remaining surface area.
+2. A cuboid of dimensions \(3x,\ 2x,\ x\) has a square opening of side \(x\) cut through its top and bottom. Find the exposed surface area of the resulting solid.
+3. A cylinder of radius \(2a\) and height \(3a\) has a circular opening of radius \(a\) drilled vertically through its entire height. Find the total exposed surface area.
+4. A cube of side \(a\) has a cylindrical hole of radius \(r\) drilled through its centre from top to bottom. Derive the new surface area.
+5. A cuboid of dimensions \(a,\ 2a,\ 3a\) has a smaller cuboid of dimensions \(x,\ x,\ x\) removed from one corner. Derive the resulting surface area.
+
+## Set 15: Surface Area with Factorisation
+
+1. Factorise the surface area expression \(6x^2+24x+24\) for a cube.
+2. A cuboid has surface area \(2(3x^2+7x+2)\). Factorise fully.
+3. Factorise \(2\pi x^2+10\pi x+12\pi\).
+4. The surface area of a cylinder is \(2\pi x(x+5)\). Expand the expression.
+5. A cuboid has dimensions \(x+2,\ x+3,\ x+4\). Show that its surface area can be expressed as \(6x^2+36x+52\).
+
+## Set 16: Finding Unknown Dimensions
+
+1. A cube has surface area \(6x^2+36x+54\). Determine its side length.
+2. A closed cylinder has radius \(x\) and height \(x+2\). Its surface area is \(24\pi\). Find the positive value of \(x\).
+3. An open-top cuboid has dimensions \(x,\ x+1,\ 2x\). Its surface area is \(20\text{ cm}^2\). Find \(x\).
+4. A sphere has surface area \(64\pi x^2\). Determine its radius.
+5. A closed cylinder has radius \(2x\) and height \(3x\). Its surface area is \(40\pi\). Find \(x\).
+
+## Set 17: Algebraic Surface Area Comparisons
+
+1. Two cubes have side lengths \(x+2\) and \(2x-1\). Find the difference in their surface areas.
+2. A cylinder has radius \(x\) and height \(3x\). A cube has side length \(2x\). Compare their total surface areas.
+3. Two spheres have radii \(a+b\) and \(a-b\). Find the difference between their surface areas.
+4. A closed cylinder has radius \(r\) and height \(2r\). A sphere has radius \(r\). Prove that their surface areas are equal.
+5. An open-top cuboid and a closed cube both have side-related dimensions involving \(x\). Construct and solve an equation for equal surface areas.
+
+## Set 18: IB-Style Extended Challenges
+
+1. A cuboid has dimensions \(x,\ x+k,\ x+2k\). Derive its total surface area in terms of \(x\) and \(k\).
+2. A cylinder has radius \(r\) and height \(h\). Its total surface area is equal to the surface area of a sphere of radius \(2r\). Express \(h\) in terms of \(r\).
+3. An open-top cuboid has a square base of side \(x\). Its surface area is \(5x^2\). Determine its height.
+4. A solid consists of a cylinder with a hemisphere at each end. Its radius is \(r\) and cylindrical length is \(h\). Derive its external surface area and factorise.
+5. A hollow cylinder has external radius \(2r\), internal radius \(r\), and height \(h\). Prove that its total exposed surface area is \(10\pi rh+6\pi r^2\).
+6. A cube of side \(x\) is enlarged by \(p\) units on every edge. Derive an expression for the percentage increase in surface area.
+7. A closed cylinder has fixed surface area \(S\). Express its height in terms of its radius and \(S\).
+8. Prove that among all closed cylinders of a fixed volume, the cylinder with minimum surface area has height equal to twice its radius.
+
+---
+
+**Next:** Advanced algebraic surface area involving interconnected solids, overlapping surfaces, intersecting cylinders, hollow composite solids, optimisation and calculus-based proofs.
+
+---MSG---
+
+# Algebraic Surface Area – Practice Sets (19–27)
+
+**Level:** Advanced IGCSE, IB Mathematics AA/AI, A-Level and university preparation.
+
+**Instructions:** Derive expressions before substituting values. Expand, simplify and factorise fully. Give exact answers in terms of \(\pi\) and other constants where appropriate.
+
+## Set 19: Interconnected Cylinders
+
+1. Two identical cylinders, each of radius \(r\) and height \(h\), are joined along one circular base. Derive the external surface area.
+2. Two cylinders of radii \(x\) and \(2x\), and heights \(3x\) and \(x\), respectively, are joined along their bases. Find the total exposed surface area.
+3. A cylinder of radius \(r\) and height \(4r\) has a smaller cylinder of radius \(r/2\) attached to its top. Find the external surface area.
+4. Three identical cylinders of radius \(a\) and height \(2a\) are stacked vertically. Find the external surface area of the resulting solid.
+5. Two cylinders of radii \(r\) and \(2r\) are joined concentrically at their circular bases. Their heights are \(3r\) and \(2r\). Derive the exposed surface area.
+
+## Set 20: Composite Cones and Cylinders
+
+1. A cone of radius \(x\) and slant height \(3x\) is attached to a cylinder of radius \(x\) and height \(2x\). Find the external surface area.
+2. A cone with radius \(2a\) and slant height \(3a\) is attached to a cylinder of the same radius and height \(4a\). Find the exposed surface area.
+3. A cylinder of radius \(r\) and height \(h\) has a conical cavity of radius \(r\) and slant height \(l\) cut into its top. Derive the remaining exposed surface area.
+4. A cone of radius \(x+1\) and slant height \(2x+3\) is attached to a hemisphere of the same radius. Find the external surface area.
+5. A cylindrical solid has radius \(2x\) and height \(3x\). A cone of the same radius and slant height \(4x\) is removed from its top. Find the resulting exposed surface area.
+
+## Set 21: Intersecting and Overlapping Solids
+
+1. Two cubes of side \(x\) are joined face-to-face. Find the external surface area.
+2. Three cubes of side \(a\) are joined in a straight line. Derive the external surface area.
+3. Two cuboids of dimensions \(x,\ 2x,\ 3x\) are joined along faces of dimensions \(2x\) by \(3x\). Find the external surface area.
+4. Two identical spheres of radius \(r\) are joined at a single point. Find their total surface area.
+5. Two cubes of side \(2x\) overlap along a face of dimensions \(2x\) by \(2x\). Find the external surface area of the combined solid.
+
+## Set 22: Hollow and Perforated Solids
+
+1. A cube of side \(a\) has a cylindrical hole of radius \(r\) drilled through its entire height. Derive the exposed surface area.
+2. A cuboid of dimensions \(3x,\ 4x,\ 5x\) has a cylindrical hole of radius \(x\) drilled through the dimension \(5x\). Find its total exposed surface area.
+3. A cylindrical pipe has external radius \(2x\), internal radius \(x\), and length \(3x\). Find its total exposed surface area.
+4. A sphere of radius \(R\) has a cylindrical hole of radius \(r\) drilled through its centre. Set up an expression for the resulting surface area in terms of \(R\) and \(r\), accounting for the geometry of the opening.
+5. A square prism of side \(2a\) and height \(5a\) has four cylindrical holes of radius \(r\) drilled vertically through it. Derive its exposed surface area.
+
+## Set 23: Algebraic Surface Area Identities
+
+1. Prove that the difference in surface areas of cubes with sides \(x+a\) and \(x-a\) is \(24ax\).
+2. Show that the surface area of a cuboid with dimensions \(a+b,\ a-b,\ c\) simplifies to \(2(a^2-b^2+2ac)\).
+3. Prove that the surface area of a closed cylinder with radius \(r\) and height \(2r\) is \(6\pi r^2\).
+4. A sphere has radius \(x+y\). Another has radius \(x-y\). Prove that their surface area difference is \(16\pi xy\).
+5. Prove that the total surface area of a cube with side \(2x+1\) is a quadratic expression with leading coefficient 24.
+
+## Set 24: Reverse Engineering Surface Area
+
+1. A cube has surface area \(6x^2+24x+24\). Find its side length.
+2. A closed cylinder has surface area \(2\pi x(3x+5)\). Determine its radius and height.
+3. A cuboid has dimensions \(x,\ x+2,\ x+4\). Its surface area is \(6x^2+24x+16\). Verify the expression and determine \(x\) when the area is \(160\text{ cm}^2\).
+4. A sphere has surface area \(36\pi x^2+72\pi x+36\pi\). Find its radius.
+5. An open-top cuboid has square base \(x\) and height \(h\). Its surface area is \(3x^2+4x\). Determine \(h\).
+
+## Set 25: Surface Area and Algebraic Inequalities
+
+1. A square-based cuboid has base side \(x\) and height \(h\). Given its volume is \(x^3\), express its surface area in terms of \(x\).
+2. A closed cylinder has radius \(r\) and height \(h\). If \(h\) is increased by \(2r\), derive the change in surface area.
+3. A cube has side \(x\). A second cube has side \(x+k\), where \(k>0\). Prove that the second cube has a greater surface area.
+4. A cuboid has fixed length \(l\), width \(w\), and height \(h\). Show that its surface area is minimised when the dimensions are equal, subject to a fixed volume.
+5. A closed cylinder has fixed volume \(V\). Establish an inequality for its surface area using the arithmetic-geometric mean inequality.
+
+## Set 26: Calculus-Based Surface Area Optimisation
+
+1. A closed cylinder has volume \(V\). Express its surface area as a function of radius \(r\), then differentiate.
+2. Find the dimensions of a closed cylinder with minimum surface area for a fixed volume \(V\).
+3. An open-top cylindrical container has fixed volume \(V\). Derive its surface area function and determine the dimensions that minimise material usage.
+4. A rectangular box with square base has volume \(V\). Find the dimensions that minimise its total surface area.
+5. A closed cylinder has surface area \(S\). Determine the radius and height that maximise its volume.
+
+## Set 27: IB-Style Investigation and Proof
+
+1. A solid consists of a cylinder of radius \(r\) and height \(h\), with two hemispheres attached at opposite ends. Derive its external surface area and volume.
+2. Show that for a fixed volume, the sphere has the minimum surface area among all spherical shapes and compare it with a cylinder enclosing the same volume.
+3. A cuboid has dimensions \(x,\ 2x,\ kx\). Derive its surface area and volume. Find the value of \(k\) if the surface area equals \(28x^2\).
+4. A cylindrical tank is made by removing a cone from a cylinder. Both have the same radius \(r\), while their heights are \(h\) and \(2h/3\), respectively. Derive the remaining surface area.
+5. A sphere is inscribed inside a cube of side \(2r\). Determine the difference between the cube's surface area and the sphere's surface area.
+6. A cube is inscribed inside a sphere of radius \(R\). Derive the cube's surface area in terms of \(R\).
+7. A cylinder is inscribed inside a sphere of radius \(R\). If the cylinder has radius \(r\) and height \(h\), derive the relationship between \(r,h,R\), then express its curved surface area in terms of \(R\) and \(h\).
+8. Investigate whether a closed cylinder or a cube has a smaller surface area when both have equal volumes. Justify your conclusion mathematically.
+
+---
+
+**Further progression:** The next level can explore parametric surface area, differentiation of composite solids, constrained optimisation, surface-area-to-volume ratios, and rigorous IB mathematical proofs.
+
+---MSG---
+
+# Algebraic Surface Area – Practice Sets (28–36)
+
+**Level:** Advanced IB Mathematics AA/AI, A-Level Further Mathematics and university foundation.
+
+These sets introduce more demanding algebraic modelling, geometric constraints, parametric expressions, optimisation and proof.
+
+## Set 28: Surface Area of Solids with Algebraic Dimensions
+
+1. A cuboid has dimensions \(x+a,\ 2x-a,\ 3x+2a\). Derive its total surface area in expanded form.
+2. A cube has side length \(2x^2-3x+1\). Expand its total surface area.
+3. A cylinder has radius \(x^2+1\) and height \(2x-1\). Find its total surface area.
+4. A cone has radius \(2x+1\) and slant height \(x^2+3\). Express its total surface area as a polynomial.
+5. A sphere has radius \(x^2-2x+3\). Expand its surface area.
+6. A cuboid has dimensions \(a^2+b,\ a-b^2,\ ab\). Derive its total surface area.
+7. A cylinder has radius \(m+n\) and height \(m^2-n^2\). Factorise its total surface area.
+8. A cone has radius \(p^2-q^2\) and slant height \(p+q\). Find its total surface area in factorised form.
+
+## Set 29: Surface Area Involving Algebraic Fractions
+
+1. A cube has side length \(\frac{x+1}{2}\). Find its surface area.
+2. A cuboid has dimensions \(\frac{x}{2},\ \frac{x+2}{3},\ \frac{x-1}{4}\). Find its total surface area.
+3. A cylinder has radius \(\frac{x+1}{x}\) and height \(2x\). Simplify its total surface area.
+4. A cone has radius \(\frac{a}{b}\) and slant height \(\frac{a+b}{a}\). Find its total surface area.
+5. A sphere has radius \(\frac{2x-1}{x+1}\). Express its surface area as a single rational expression.
+6. An open-top cuboid has dimensions \(\frac{a}{2},\ \frac{b}{3},\ \frac{c}{4}\). Derive its surface area.
+7. A cylindrical container has radius \(\frac{x}{x-1}\) and height \(\frac{x+1}{2}\). Simplify its open-top surface area.
+8. A square-based pyramid has base side \(\frac{2x}{x+1}\) and slant height \(\frac{x+2}{3}\). Find its total surface area.
+
+## Set 30: Surface Area with Surds
+
+1. A cube has side length \(x+\sqrt{2}\). Expand its surface area.
+2. A cuboid has dimensions \(x,\ x\sqrt{2},\ 3x\). Find its total surface area.
+3. A cylinder has radius \(a\sqrt{3}\) and height \(2a\sqrt{2}\). Find its total surface area.
+4. A cone has radius \(x\sqrt{2}\) and slant height \(x\sqrt{3}\). Simplify its total surface area.
+5. A sphere has radius \(\sqrt{x+1}\). Express its surface area in terms of \(x\).
+6. A square-based pyramid has base side \(2\sqrt{x}\) and slant height \(\sqrt{x+4}\). Find its total surface area.
+7. A cuboid has dimensions \(a+\sqrt{b},\ a-\sqrt{b},\ 2a\). Simplify its surface area.
+8. A cylinder has radius \(\sqrt{x+2}\) and height \(\sqrt{x-1}\). Derive its total surface area.
+
+## Set 31: Surface Area of Pyramids
+
+1. A square-based pyramid has base side \(x\) and slant height \(2x+1\). Find its total surface area.
+2. A square-based pyramid has base side \(2a-1\) and slant height \(a+3\). Expand its total surface area.
+3. A rectangular-based pyramid has base dimensions \(x\) and \(2x\). Its two pairs of triangular faces have slant heights \(3x\) and \(4x\). Find its total surface area.
+4. A regular triangular pyramid has equilateral triangular faces of side \(a\). Find its total surface area.
+5. A square-based pyramid has base side \(x+2\) and slant height \(x-1\). Express its surface area in factorised form.
+6. A pyramid has a rectangular base of dimensions \(a+b\) and \(a-b\), with slant heights \(h_1\) and \(h_2\) on the respective pairs of faces. Derive its total surface area.
+7. A square-based pyramid has total surface area \(x^2+8x\). Its base side is \(x\). Find its slant height.
+8. A regular hexagonal pyramid has base side \(a\) and slant height \(l\). Derive its total surface area.
+
+## Set 32: Parametric Surface Area
+
+1. A cube has side length \(x=2t+1\). Express its surface area as a function of \(t\).
+2. A cuboid has dimensions \(t,\ 2t+1,\ 3t-2\). Derive \(S(t)\).
+3. A cylinder has radius \(r=3t\) and height \(h=t^2+1\). Express its total surface area in terms of \(t\).
+4. A sphere has radius \(R=t^2-1\). Find its surface area function and state the permissible values of \(t\).
+5. A cone has radius \(2t+1\) and slant height \(t^2+2\). Derive its total surface area function.
+6. A cuboid has dimensions \(t+a,\ 2t-a,\ t+2a\). Express its surface area as a function of \(t\).
+7. A cylinder has radius \(t+1\) and height \(\frac{1}{t}\). Find its surface area function and state the domain.
+8. A sphere and a cube have radii and side lengths respectively given by \(r=t+2\) and \(s=2t\). Find the value of \(t\) when their surface areas are equal.
+
+## Set 33: Surface Area and Rates of Change
+
+1. The side length of a cube increases at a rate of \(2\text{ cm/s}\). Find the rate of change of its surface area when its side is \(5\text{ cm}\).
+2. A sphere's radius increases at \(3\text{ cm/s}\). Determine the rate of change of surface area when its radius is \(4\text{ cm}\).
+3. The radius of a cylinder increases at \(2\text{ cm/s}\), while its height remains constant at \(5\text{ cm}\). Find the rate of change of its total surface area when \(r=3\text{ cm}\).
+4. A cuboid has dimensions \(x,\ 2x,\ 3x\), where \(x\) increases at \(1.5\text{ cm/s}\). Determine the rate of change of surface area when \(x=4\text{ cm}\).
+5. The radius of a sphere is \(r=t^2+1\). Determine \(\frac{dS}{dt}\).
+6. A cylinder has radius \(r=t+1\) and height \(h=2t\). Find the rate of change of its total surface area with respect to \(t\).
+7. A cone has radius \(r=t\) and slant height \(l=3t^2\). Determine the rate of change of its total surface area.
+8. A cube's surface area increases at \(48\text{ cm}^2/\text{s}\). Find the rate at which its side length increases when the side is \(4\text{ cm}\).
+
+## Set 34: Surface Area-to-Volume Ratios
+
+1. Find the surface-area-to-volume ratio of a cube of side \(x\).
+2. A cuboid has dimensions \(x,\ 2x,\ 3x\). Derive its surface-area-to-volume ratio.
+3. A sphere has radius \(r\). Derive its surface-area-to-volume ratio.
+4. A cylinder has radius \(r\) and height \(h\). Derive its surface-area-to-volume ratio.
+5. A closed cylinder has height \(2r\). Express its surface-area-to-volume ratio in terms of \(r\).
+6. A cube has the same volume as a sphere. Derive the ratio of their surface areas.
+7. A rectangular box has dimensions \(x,\ x,\ 4x\). Compare its surface-area-to-volume ratio with that of a cube of equal volume.
+8. Prove that for geometrically similar solids, surface area varies as the square of the linear scale factor while volume varies as its cube.
+
+## Set 35: Constrained Optimisation and Proof
+
+1. A closed cylinder has fixed volume \(V\). Prove that its minimum surface area occurs when \(h=2r\).
+2. An open-top cylinder has fixed volume \(V\). Find the relationship between its radius and height when its surface area is minimised.
+3. A rectangular box has fixed volume \(V\). Use differentiation to prove that the minimum surface area occurs when it is a cube.
+4. A square-based open container has fixed volume \(V\). Determine its dimensions for minimum surface area.
+5. A sphere has fixed surface area \(S\). Find its radius and corresponding volume.
+6. A cylinder has fixed surface area \(S\). Find its maximum possible volume.
+7. A cone has fixed volume. Formulate the surface area function in terms of its radius and derive the stationary-point condition.
+8. A closed cylindrical container is made from material costing different amounts per unit area for its curved surface and circular ends. Formulate and solve the optimisation problem for minimum cost at fixed volume.
+
+## Set 36: IB Extended Investigation Challenges
+
+1. A sphere of radius \(R\) is cut by two parallel planes, each at distance \(x\) from its centre, producing a central cylindrical section and two spherical caps. Derive the total exposed surface area of the resulting parts.
+2. A cube of side \(a\) has a square pyramid removed from each face. The pyramids have equal base dimensions. Derive the remaining surface area in terms of \(a\) and the slant height.
+3. A cylinder is inscribed in a cone of base radius \(R\) and vertical height \(H\). Derive the cylinder's total surface area as a function of its height.
+4. A sphere is inscribed in a cylinder. Prove that the ratio of the sphere's surface area to the cylinder's total surface area is \(\frac{2}{3}\).
+5. A cube is cut into \(n^3\) identical smaller cubes. Derive the total surface area of all the smaller cubes combined and compare it with the original cube's surface area.
+6. A cylindrical hole of radius \(r\) is drilled through a sphere of radius \(R\). Show that the height of the remaining ring-shaped solid is independent of the original sphere's radius when expressed in terms of the hole radius and ring height.
+7. A solid is generated by rotating the curve \(y=f(x)\) about the \(x\)-axis between \(x=a\) and \(x=b\). Derive the surface area integral:
+   \[
+   S=2\pi\int_a^b f(x)\sqrt{1+[f'(x)]^2}\,dx.
+   \]
+8. Apply the surface area of revolution formula to \(y=x^2\), between \(x=0\) and \(x=2\), and evaluate the exact surface area.
+9. Investigate the minimum surface area of a closed rectangular prism with fixed volume using Lagrange multipliers.
+10. Compare the surface-area efficiency of a sphere, cube, cylinder and regular tetrahedron for equal volumes. Establish a mathematical ranking.
+
+---
+
+**Next progression:** Advanced surface integrals, parametric surfaces of revolution, partial derivatives, Lagrange multipliers, and multivariable optimisation of algebraic surface area.
+
+---MSG---
+
+# Algebraic Surface Area – Practice Sets (37–45)
+
+**Level:** University Foundation, Advanced IB Mathematics AA HL, A-Level Further Mathematics and introductory multivariable calculus.
+
+These sets progress into surface integrals, parametric geometry, implicit surfaces, differential geometry and advanced optimisation.
+
+## Set 37: Surface Area of Revolution – Polynomial Functions
+
+1. The curve \(y=x^2+1\) is rotated about the \(x\)-axis between \(x=0\) and \(x=2\). Derive the surface area integral.
+2. Find the surface area generated by rotating \(y=2x\) about the \(x\)-axis between \(x=1\) and \(x=3\).
+3. The curve \(y=x^3\) is rotated about the \(x\)-axis between \(x=0\) and \(x=1\). Set up and evaluate the surface area integral.
+4. Rotate \(y=\sqrt{x}\) about the \(x\)-axis between \(x=1\) and \(x=4\). Find the exact surface area.
+5. The curve \(y=x^2-1\) is rotated about the \(x\)-axis between \(x=1\) and \(x=3\). Determine the resulting surface area.
+6. Rotate \(y=3x^2+2\) about the \(x\)-axis between \(x=0\) and \(x=1\). Derive the surface area integral.
+7. A curve \(y=ax^n\) is rotated about the \(x\)-axis between \(x=0\) and \(x=L\). Derive a general surface area expression.
+8. Investigate how the surface area changes when the polynomial function is multiplied by a constant \(k\).
+
+## Set 38: Surface Area of Revolution – Exponential and Logarithmic Functions
+
+1. Rotate \(y=e^x\) about the \(x\)-axis between \(x=0\) and \(x=1\). Set up the surface area integral.
+2. Find the surface area generated by rotating \(y=\ln x\) about the \(x\)-axis between \(x=1\) and \(x=e\).
+3. Rotate \(y=e^{2x}\) about the \(x\)-axis between \(x=0\) and \(x=1\). Derive the integral.
+4. The curve \(y=\ln(x+1)\) is rotated about the \(x\)-axis between \(x=0\) and \(x=2\). Determine its surface area.
+5. Rotate \(y=ae^{bx}\) about the \(x\)-axis between \(x=0\) and \(x=L\). Derive the general integral.
+6. A curve \(y=\log_a x\) is rotated about the \(x\)-axis between \(x=1\) and \(x=a\). Express its surface area integral in terms of \(a\).
+7. Rotate \(y=\sqrt{\ln x}\) about the \(x\)-axis between \(x=1\) and \(x=e\). Formulate the integral.
+8. Compare the surface areas generated by \(y=e^x\) and \(y=e^{-x}\) over the interval \([0,1]\).
+
+## Set 39: Parametric Surface Area
+
+For a parametric curve \(x=x(t), y=y(t)\), use:
+
+\[
+S=2\pi\int_\alpha^\beta y(t)
+\sqrt{\left(\frac{dx}{dt}\right)^2+
+\left(\frac{dy}{dt}\right)^2}\,dt
+\]
+
+1. A curve is defined by \(x=t,\ y=t^2\), where \(0\leq t\leq2\). Find the surface area generated by rotation about the \(x\)-axis.
+2. A curve is defined by \(x=2t,\ y=3t\), where \(0\leq t\leq1\). Derive its surface area of revolution.
+3. Consider \(x=t^2,\ y=t^3\), where \(1\leq t\leq2\). Set up the surface area integral.
+4. A curve is defined by \(x=a\cos t,\ y=a\sin t\), where \(0\leq t\leq\pi/2\). Determine the surface area generated about the \(x\)-axis.
+5. For \(x=t-\sin t,\ y=1-\cos t\), derive the surface area integral over \(0\leq t\leq\pi\).
+6. A curve is parameterised by \(x=at^2,\ y=bt\). Derive the general surface area expression.
+7. Rotate the parametric curve \(x=\cosh t,\ y=\sinh t\) about the \(x\)-axis. Determine the surface area integral over a specified interval \([0,T]\).
+8. Investigate whether changing the direction of parametrisation affects the calculated surface area.
+
+## Set 40: Surface Area of Revolution – Rotation About the y-axis
+
+Use:
+
+\[
+S=2\pi\int_a^b x
+\sqrt{1+\left(\frac{dy}{dx}\right)^2}\,dx
+\]
+
+1. Rotate \(y=x^2\) about the \(y\)-axis between \(x=0\) and \(x=2\).
+2. Rotate \(y=3x+1\) about the \(y\)-axis between \(x=1\) and \(x=4\).
+3. The curve \(y=\sqrt{x}\) is rotated about the \(y\)-axis between \(x=1\) and \(x=9\). Find its surface area.
+4. Rotate \(y=x^3+2\) about the \(y\)-axis between \(x=0\) and \(x=1\).
+5. A curve \(y=ax^n\) is rotated about the \(y\)-axis. Derive the general surface area integral.
+6. Rotate \(y=\ln x\) about the \(y\)-axis between \(x=1\) and \(x=e\).
+7. Compare the surface areas generated by rotating \(y=x^2\) about the \(x\)-axis and \(y\)-axis over the same interval.
+8. Investigate how the surface area changes when the interval of rotation is doubled.
+
+## Set 41: Surface Area of Spheres and Spherical Segments
+
+1. A sphere of radius \(R\) is cut by a plane at distance \(h\) from its centre. Derive the curved surface area of the smaller spherical cap.
+2. Derive the surface area of a spherical zone with height \(h\) on a sphere of radius \(R\).
+3. A spherical cap has radius \(R\) and height \(h\). Prove that its curved surface area is \(2\pi Rh\).
+4. A sphere of radius \(a\) has a smaller spherical cap removed. Express the remaining curved surface area in terms of \(a\) and the cap height.
+5. A sphere of radius \(R\) is sliced into \(n\) equal-height spherical zones. Find the curved surface area of each zone.
+6. A sphere has a cylindrical hole drilled through its centre. Derive the surface area of the remaining napkin ring in terms of its height \(h\).
+7. Prove that the surface area of the napkin ring is \(2\pi h^2\).
+8. Investigate why the napkin ring's surface area depends only on its height and not on the original sphere's radius.
+
+## Set 42: Multivariable Algebraic Surface Area
+
+1. A cuboid has dimensions \(x,y,z\). Given \(x+y+z=k\), express its total surface area in terms of two independent variables.
+2. A rectangular prism has volume \(V=xyz\). Derive its surface area function subject to fixed volume.
+3. A closed cylinder has radius \(r\) and height \(h\). Express its surface area as a function of \(r,h\), then calculate its two partial derivatives.
+4. A solid has surface area \(S(x,y)=2x^2+3xy+4y^2\). Find its stationary points.
+5. Given \(S(x,y)=x^2+y^2+xy\), determine the gradient vector.
+6. A cuboid has dimensions \(x,\ y,\ z\), where \(z=2x+y\). Derive its surface area as a function of \(x,y\).
+7. For \(S(x,y)=x^2y+xy^2\), calculate the Hessian matrix.
+8. Investigate the conditions under which a stationary point of an algebraic surface area function represents a minimum.
+
+## Set 43: Lagrange Multipliers and Surface Area
+
+1. Minimise the surface area of a cuboid with fixed volume \(V\), using Lagrange multipliers.
+2. A closed cylinder has fixed volume \(V\). Use Lagrange multipliers to determine the dimensions that minimise its surface area.
+3. Minimise \(S=2(xy+xz+yz)\), subject to \(xyz=V\).
+4. Find the minimum of \(S=x^2+y^2+z^2\), subject to \(xyz=k\), where all variables are positive.
+5. An open-top box has dimensions \(x,y,h\) and fixed volume \(V\). Determine the dimensions that minimise its material surface area.
+6. Minimise the surface area of a rectangular box subject to \(x+y+z=k\).
+7. A cylindrical tank has a fixed volume and different material costs for its curved surface and ends. Formulate a Lagrange multiplier model to minimise total manufacturing cost.
+8. Prove that among all closed rectangular cuboids of equal volume, the cube has the smallest surface area.
+
+## Set 44: Advanced Surface Area Inequalities and Proofs
+
+1. Prove using AM-GM that:
+
+   \[
+   x^2+y^2+z^2\geq xy+yz+zx
+   \]
+
+2. For a cuboid of fixed volume, prove that:
+
+   \[
+   S\geq 6V^{2/3}
+   \]
+
+3. Prove that the sphere has a smaller surface area than a cube of equal volume.
+4. A closed cylinder has fixed volume. Prove that:
+
+   \[
+   S\geq 6\pi\left(\frac{V}{2\pi}\right)^{2/3}
+   \]
+
+5. Establish an inequality between the surface area of a square-based prism and its volume.
+6. Prove that doubling every linear dimension of a solid multiplies its surface area by four.
+7. Given two solids of equal volume, investigate whether their surface areas can be equal despite different shapes.
+8. Establish the isoperimetric inequality for a sphere:
+
+   \[
+   S^3\geq36\pi V^2
+   \]
+
+   with equality for a sphere.
+
+## Set 45: Extended IB and University Challenges
+
+1. A curve \(y=x^n\) is rotated about the \(x\)-axis between \(0\) and \(1\). Investigate how the resulting surface area depends on \(n\).
+2. A cylindrical container has fixed volume and a variable lid thickness. Formulate an optimisation model that minimises the material cost.
+3. A sphere is inscribed in a cube, and a cylinder is inscribed in the same sphere. Determine the ratio of their surface areas.
+4. A solid is generated by rotating \(y=\sqrt{R^2-x^2}\) about the \(x\)-axis. Prove that the resulting surface area is \(4\pi R^2\).
+5. A curve is defined implicitly by \(x^2+y^2=a^2\). Derive its surface area of revolution about the \(x\)-axis.
+6. Consider the surface generated by rotating \(y=ax^2+bx+c\) around the \(x\)-axis. Derive its general surface area integral and investigate conditions for a stationary value with respect to \(a,b,c\).
+7. A surface is parameterised by:
+
+   \[
+   \mathbf r(u,v)=
+   (u\cos v,u\sin v,u^2)
+   \]
+
+   Derive the surface area element \(dS\).
+8. Derive the general surface area formula for a surface represented by \(z=f(x,y)\):
+
+   \[
+   S=\iint_D
+   \sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+
+   \left(\frac{\partial z}{\partial y}\right)^2}
+   \,dA
+   \]
+
+9. Calculate the surface area of the paraboloid \(z=x^2+y^2\) over the circular region \(x^2+y^2\leq1\).
+10. Investigate the surface area of an ellipsoid:
+
+   \[
+   \frac{x^2}{a^2}+
+   \frac{y^2}{b^2}+
+   \frac{z^2}{c^2}=1
+   \]
+
+   and compare its surface area with that of a sphere having the same volume.
+
+---
+
+**Next progression:** Advanced differential geometry, Gaussian and mean curvature, surface integrals in spherical and cylindrical coordinates, minimal surfaces, and the calculus of variations.
+
+---MSG---
+
+# Similarity and Congruence – Algebraic Surface Area Practice Sets
+
+**Level:** IGCSE, GCSE, IB Mathematics AA/AI, A-Level and advanced K–12.
+
+These sets combine geometrical similarity, congruent solids, scale factors, algebraic dimensions, surface area ratios, volume ratios, proofs and optimisation.
+
+## Set 1: Basic Similar Solids
+
+1. Two similar cubes have corresponding sides \(4\text{ cm}\) and \(8\text{ cm}\). Find the ratio of their surface areas.
+2. Two similar cuboids have corresponding lengths \(3\text{ cm}\) and \(9\text{ cm}\). Find their surface area ratio.
+3. Two similar cylinders have radii \(x\) and \(3x\). Find the ratio of their curved surface areas if their heights are also proportional.
+4. Two similar spheres have radii \(a\) and \(2a\). Determine their surface area ratio.
+5. Two similar cones have slant heights \(5x\) and \(15x\). Find their total surface area ratio.
+6. Two similar square-based pyramids have corresponding base sides \(2a\) and \(6a\). Determine their surface area ratio.
+7. Two similar triangular prisms have corresponding lengths \(x+1\) and \(2x+2\). Find their surface area ratio.
+8. Two similar solids have a linear scale factor of \(k:1\). Derive their surface area ratio.
+
+## Set 2: Algebraic Linear Scale Factors
+
+1. Two similar cubes have side lengths \(x+2\) and \(2x+4\). Find their surface area ratio.
+2. Two similar spheres have radii \(3a-1\) and \(6a-2\). Determine their surface area ratio.
+3. Two similar cylinders have corresponding radii \(x+1\) and \(3x+3\). Find the surface area ratio.
+4. Two similar cuboids have corresponding lengths \(2x-1\) and \(4x-2\). Determine their surface area ratio.
+5. Two similar cones have corresponding slant heights \(a+b\) and \(3a+3b\). Find their surface area ratio.
+6. Two similar solids have corresponding dimensions \(2x+3\) and \(5x+\frac{15}{2}\). Determine their surface area ratio.
+7. The linear scale factor of two similar solids is \(\frac{x+1}{2x+2}\). Find their surface area ratio.
+8. Two similar solids have linear dimensions \(3x-2\) and \(9x-6\). Derive the ratio of their total surface areas.
+
+## Set 3: Finding Unknown Dimensions from Surface Area Ratios
+
+1. Two similar cubes have surface areas \(64\text{ cm}^2\) and \(256\text{ cm}^2\). Find the ratio of their side lengths.
+2. Two similar spheres have surface areas \(36\pi\) and \(144\pi\). Find their radii ratio.
+3. Two similar cylinders have surface areas in the ratio \(9:25\). If the smaller cylinder has radius \(6\text{ cm}\), find the radius of the larger cylinder.
+4. Two similar cuboids have surface areas \(150\text{ cm}^2\) and \(600\text{ cm}^2\). A corresponding smaller dimension is \(5\text{ cm}\). Find the larger dimension.
+5. Two similar cones have total surface areas in the ratio \(16:49\). If the larger cone has slant height \(21\text{ cm}\), find the smaller slant height.
+6. Two similar solids have surface areas in the ratio \(x^2:49\). Their linear scale factor is \(3:7\). Determine \(x\).
+7. Two similar solids have surface areas \(25x^2+30x+9\) and \(100x^2+120x+36\). Find their linear scale factor.
+8. Two similar solids have surface area ratio \(4:9\). The smaller solid has a corresponding dimension of \(2x+1\), while the larger has a corresponding dimension of \(3x-2\). Find \(x\).
+
+## Set 4: Surface Area and Volume Ratios
+
+1. Two similar cubes have linear dimensions in the ratio \(2:3\). Find their surface area and volume ratios.
+2. Two similar spheres have radii in the ratio \(3:5\). Determine their surface area and volume ratios.
+3. Two similar cylinders have heights in the ratio \(4:7\). Find their surface area and volume ratios.
+4. Two similar cones have linear scale factor \(2:5\). Find their surface area and volume ratios.
+5. Two similar cuboids have volumes in the ratio \(8:27\). Determine their linear and surface area ratios.
+6. Two similar solids have surface area ratio \(49:81\). Determine their volume ratio.
+7. Two similar solids have volume ratio \(64:125\). Find their surface area ratio.
+8. Two similar solids have surface area ratio \(x^2:25\) and volume ratio \(x^3:125\). Determine the relationship between \(x\) and the linear scale factor.
+
+## Set 5: Algebraic Surface Area of Similar Cubes
+
+1. A cube has side length \(x+1\). A similar enlarged cube has side length \(2x+2\). Find the difference between their surface areas.
+2. Two similar cubes have sides \(a+b\) and \(2a+2b\). Derive the ratio of their surface areas.
+3. A smaller cube has side \(x\), while a larger cube has side \(x+3\). Express the difference in their surface areas in expanded form.
+4. Two similar cubes have surface areas \(6x^2+12x+6\) and \(24x^2+48x+24\). Determine their linear scale factor.
+5. A cube is enlarged by a linear factor of \(x+1\). Its original side is \(a\). Find the percentage increase in its surface area.
+6. The surface area of a cube increases from \(54x^2\) to \(150x^2\). Find the linear enlargement factor.
+7. Two cubes have surface areas \(6(a+b)^2\) and \(6(a-b)^2\). Find the difference between their surface areas.
+8. Prove that if the side of a cube increases by \(p\%\), its surface area increases by:
+
+   \[
+   2p+\frac{p^2}{100}\%
+   \]
+
+## Set 6: Similar Cylinders, Cones and Spheres
+
+1. Two similar cylinders have radii \(x\) and \(2x+2\). Determine their linear scale factor and surface area ratio.
+2. Two similar cones have radii \(a\) and \(3a\). The smaller cone has slant height \(4a\). Find the larger cone's total surface area.
+3. Two similar spheres have surface areas \(16\pi x^2\) and \(64\pi x^2\). Find their radius ratio.
+4. Two similar cylinders have total surface areas \(2\pi r(r+h)\) and \(18\pi r(r+h)\). Find the ratio of their corresponding radii.
+5. Two similar cones have total surface areas in the ratio \(25:64\). If the smaller cone has radius \(5\text{ cm}\), find the larger cone's radius.
+6. A sphere is enlarged by a factor of \(k\). Derive the increase in its surface area.
+7. A cylinder is reduced by a linear factor of \(\frac{x}{x+2}\). Find the ratio of its original and reduced surface areas.
+8. Two similar hemispheres have radii \(2a-b\) and \(4a-2b\). Find their total surface area ratio, including their circular bases.
+
+## Set 7: Congruent Solids and Surface Area
+
+1. Two congruent cubes each have side length \(x\). Find their combined surface area when separated.
+2. Two congruent cubes of side \(a\) are joined face-to-face. Find the external surface area.
+3. Three congruent cuboids of dimensions \(x,\ 2x,\ 3x\) are joined along corresponding faces. Find the external surface area if joined along faces of dimensions \(2x\) by \(3x\).
+4. Two congruent cylinders of radius \(r\) and height \(h\) are joined along one circular base. Find the combined external surface area.
+5. Four congruent cubes of side \(a\) are arranged in a \(2\times2\) square formation and joined face-to-face. Find their external surface area.
+6. Eight congruent cubes of side \(x\) form one larger cube. Compare the total surface area of the eight separate cubes with that of the assembled cube.
+7. Two congruent spheres of radius \(r\) are joined at a single point. Find their combined surface area.
+8. Two congruent square-based pyramids are joined along their square bases. Derive the external surface area in terms of base side \(a\) and slant height \(l\).
+
+## Set 8: Algebraic Congruence Problems
+
+1. Two congruent cubes have side lengths \(2x+1\) and \(3x-2\). Find \(x\).
+2. Two congruent cuboids have dimensions \((x+1),\ 2x,\ 3x-1\) and \(2x-2,\ x+5,\ 3x-1\). Find possible values of \(x\) by matching corresponding dimensions.
+3. Two congruent cylinders have radii \(x+2\) and \(3x-4\). Determine \(x\).
+4. Two congruent spheres have radii \(2a+b\) and \(a+2b\). Find the relationship between \(a\) and \(b\).
+5. Two congruent cones have radii \(2x-1\) and \(x+5\). Determine \(x\), assuming the dimensions correspond.
+6. Two congruent cuboids have surface area expressions \(2(3x^2+5x+2)\) and \(2(5x^2+x+4)\). Investigate the conditions under which their surface areas are equal.
+7. Two congruent solids have corresponding dimensions \(a^2-4\) and \(2a+1\). Determine the possible values of \(a\).
+8. A solid is divided into two congruent parts. Prove that their corresponding external dimensions and surface areas are equal, subject to the correct treatment of the shared dividing face.
+
+## Set 9: Composite Similar Solids
+
+1. Two similar composite solids each consist of a cylinder and a hemisphere. The smaller solid has radius \(r\) and cylindrical height \(2r\). The larger has radius \(3r\). Find their external surface area ratio.
+2. A cone is attached to a cylinder to form a composite solid. The entire solid is enlarged by a factor of \(k\). Derive the new external surface area.
+3. Two similar solids consist of a cube with a hemisphere attached. Their cube side lengths are \(x\) and \(2x\). Determine their external surface area ratio, assuming the hemisphere radii scale correspondingly.
+4. A solid consists of a cylinder with a conical top. The smaller solid has dimensions \(r,h,l\). The larger has dimensions \(2r,2h,2l\). Find the ratio of their external surface areas.
+5. Two similar hollow cylinders have external radii \(R\) and \(2R\), internal radii \(r\) and \(2r\), and heights \(h\) and \(2h\). Find their total exposed surface area ratio.
+6. A cube with a cylindrical hole is enlarged by a linear scale factor of \(k\). Derive the relationship between the original and enlarged exposed surface areas.
+7. Two similar solids have a surface area difference of \(120\text{ cm}^2\) and a linear scale factor of \(2:3\). Find their individual surface areas.
+8. A composite solid is made from two similar cones joined at their bases. Determine how the external surface area changes when all linear dimensions are multiplied by \(3\).
+
+## Set 10: Similarity, Congruence and Geometric Proofs
+
+1. Prove that congruent solids have equal total surface areas.
+2. Prove that the surface areas of similar solids are proportional to the squares of their corresponding linear dimensions.
+3. Prove that the volumes of similar solids are proportional to the cubes of their corresponding linear dimensions.
+4. Two similar solids have surface areas in the ratio \(a^2:b^2\). Prove that their volume ratio is \(a^3:b^3\).
+5. Show that two similar solids with equal surface areas must have equal volumes.
+6. Prove that two similar solids with equal volumes must have equal surface areas.
+7. Investigate whether two non-congruent solids can have the same surface area and volume.
+8. A solid is enlarged by a factor \(k\). Prove that its surface-area-to-volume ratio changes by a factor of \(\frac{1}{k}\).
+
+## Set 11: Advanced IB-Style Challenges
+
+1. Two similar solids have surface areas \(S_1\) and \(S_2\), and volumes \(V_1\) and \(V_2\). Prove that:
+
+   \[
+   \frac{S_1}{S_2}
+   =
+   \left(\frac{V_1}{V_2}\right)^{2/3}
+   \]
+
+2. Two similar spheres have radii \(r\) and \(R\). Their surface area difference is \(180\pi\). Their volume difference is \(294\pi\). Find \(r\) and \(R\).
+3. A cube is enlarged by a scale factor \(k\). Its surface area increases by \(384\text{ cm}^2\). Its original side length is \(4\text{ cm}\). Find \(k\).
+4. Two similar cylinders have total surface areas in the ratio \(9:16\). The difference between their volumes is \(175\pi\text{ cm}^3\). Determine their radii and heights if the smaller cylinder has radius \(3\text{ cm}\) and height \(4\text{ cm}\).
+5. Two similar solids have linear dimensions \(x+2\) and \(2x-1\). Their surface areas differ by \(135\text{ cm}^2\). If the smaller solid has surface area \(60\text{ cm}^2\), determine \(x\).
+6. A sphere and a cube have equal surface areas. Derive the ratio of their volumes.
+7. A cube and a sphere have equal volumes. Derive the ratio of their surface areas.
+8. Two similar solids have surface area ratio \(m:n\). Derive their volume ratio and prove that the volume ratio is uniquely determined by the surface area ratio.
+9. A solid is enlarged by \(20\%\) in every linear dimension. Calculate the percentage increase in surface area and volume.
+10. A solid is reduced by \(p\%\) in every linear dimension. Derive general expressions for the percentage reductions in surface area and volume.
+
+---
+
+## Set 12: Advanced Mathematical Investigations
+
+1. Investigate whether two non-congruent cuboids can have identical surface areas and identical volumes. Construct an algebraic example or prove otherwise.
+2. A sphere and a cylinder have equal surface areas. Determine the conditions under which their volumes are also equal.
+3. A cube is divided into \(n^3\) congruent smaller cubes. Compare the total surface area of the smaller cubes with the original cube.
+4. A sphere is divided into \(n\) congruent spherical sectors. Investigate whether the sum of the curved surface areas equals the original sphere's surface area.
+5. Two similar solids are enlarged successively by factors \(a\) and \(b\). Prove that the combined surface area scale factor is \(a^2b^2\).
+6. A solid is enlarged by factor \(k\), then reduced by factor \(1/k\). Prove that its original surface area is restored.
+7. Two similar solids have surface area ratio \(x^2:(x+1)^2\). Their volume difference is \(V\). Derive their individual volumes in terms of \(x\) and \(V\).
+8. Establish a general relationship between percentage change in linear dimensions and percentage change in surface area. Investigate the behaviour as the percentage change approaches zero.
+
+---
+
+**Next progression:** Similarity and congruence involving algebraic volume, combined surface-area and volume problems, scale-factor proofs, geometric transformations, and advanced IB examination challenges.
+
+---MSG---
+
+# Similarity and Congruence – Advanced Practice Sets (13–21)
+
+**Level:** Advanced IGCSE, IB Mathematics AA/AI, A-Level and university preparation.
+
+These sets introduce more complex algebraic relationships, unknown scale factors, composite solids, geometric transformations, surface-area comparisons and rigorous proofs.
+
+## Set 13: Similar Solids with Algebraic Surface Areas
+
+1. Two similar cubes have surface areas \(6(x+2)^2\) and \(24(2x-1)^2\). Determine their linear scale factor.
+2. Two similar spheres have surface areas \(4\pi(a^2+4a+4)\) and \(16\pi(a^2-2a+1)\). Determine the possible values of \(a\) for which the solids have a linear scale factor of \(2:1\).
+3. Two similar cylinders have total surface areas \(2\pi x(x+3)\) and \(18\pi x(x+3)\). Determine their linear scale factor.
+4. Two similar cuboids have surface areas \(2(3x^2+12x+12)\) and \(8(3x^2+12x+12)\). Find their linear scale factor.
+5. Two similar cones have surface areas \(\pi(x+1)(3x+1)\) and \(9\pi(x+1)(3x+1)\). Determine the ratio of their corresponding dimensions.
+6. Two similar solids have surface areas \(25x^2+20x+4\) and \(100x^2+80x+16\). Determine their linear scale factor.
+7. The surface areas of two similar solids are \(S_1=6a^2+12ab+6b^2\) and \(S_2=24a^2+48ab+24b^2\). Find the scale factor.
+8. Two similar solids have surface areas \(4x^2+12x+9\) and \(16x^2+48x+36\). Prove that their corresponding linear dimensions are in the ratio \(1:2\).
+
+## Set 14: Unknown Scale Factors and Simultaneous Equations
+
+1. Two similar cubes have sides \(x+2\) and \(3x-2\). Their surface areas are in the ratio \(4:9\). Find \(x\).
+2. Two similar spheres have radii \(2a+1\) and \(3a-2\). Their surface areas are in the ratio \(25:36\). Determine \(a\).
+3. Two similar cylinders have corresponding radii \(x+1\) and \(2x-1\). Their surface areas are in the ratio \(9:16\). Find \(x\).
+4. Two similar cuboids have corresponding lengths \(3x+1\) and \(5x-3\). Their surface areas are in the ratio \(9:25\). Determine \(x\).
+5. Two similar cones have corresponding slant heights \(2a+3\) and \(4a-1\). Their surface area ratio is \(4:9\). Find \(a\).
+6. Two similar solids have corresponding lengths \(x^2-1\) and \(2x+2\). Their surface areas are in the ratio \(1:4\). Find the admissible values of \(x\).
+7. Two similar solids have linear dimensions \(a+b\) and \(2a-b\). Their surface areas are in the ratio \(9:16\). Establish an equation relating \(a\) and \(b\).
+8. Two similar solids have surface area ratio \(x^2:4x^2+4x+1\). Determine their linear scale factor and the restrictions on \(x\).
+
+## Set 15: Congruent Composite Solids
+
+1. Two congruent cubes of side \(x+1\) are joined along one face. Derive the external surface area.
+2. Three congruent cylinders of radius \(r\) and height \(h\) are stacked vertically. Find the external surface area.
+3. Four congruent cuboids of dimensions \(a,\ 2a,\ 3a\) are arranged in a square formation. Find the external surface area if the joining faces are \(2a\) by \(3a\).
+4. Two congruent cones of radius \(r\) and slant height \(l\) are joined along their circular bases. Find their external surface area.
+5. Two congruent hemispheres are joined along their circular bases. Derive the total exposed surface area.
+6. Eight congruent cubes of side \(x\) form a larger cube. Find the difference between their combined separated surface area and the assembled surface area.
+7. Six congruent square-based pyramids are attached to the six faces of a cube. Derive the external surface area of the resulting solid.
+8. Two congruent cylindrical shells are joined at their circular ends. Their external radius is \(R\), internal radius is \(r\), and length is \(h\). Find the total exposed surface area.
+
+## Set 16: Similarity of Composite Solids
+
+1. Two similar solids consist of a cube and a hemisphere attached to one face. Their cube sides are \(x\) and \(3x\). Find their surface area ratio.
+2. A smaller composite solid consists of a cylinder and cone. Its dimensions are \(r,h,l\). A larger similar solid has corresponding dimensions \(kr,kh,kl\). Derive the ratio of their exposed surface areas.
+3. Two similar solids consist of a sphere attached to a cylinder. Their sphere radii are \(a\) and \(2a\). Determine their external surface area ratio.
+4. A solid consists of a cube with a cylindrical hole. A similar solid is enlarged by a factor of \(3\). Find the ratio of their exposed surface areas.
+5. Two similar hollow cylinders have external radii \(R\) and \(3R\), internal radii \(r\) and \(3r\), and heights \(h\) and \(3h\). Find the ratio of their total exposed surface areas.
+6. Two similar solids each consist of a cylinder with hemispherical ends. Their corresponding radii are \(x\) and \(2x\). Determine their surface area ratio.
+7. A square-based pyramid is attached to a cube. The entire composite solid is enlarged by a linear factor of \(k\). Derive its new external surface area.
+8. A composite solid consists of two cones joined at their bases and a cylinder attached to one cone. Investigate how its exposed surface area changes under uniform enlargement.
+
+## Set 17: Similarity and Algebraic Volume
+
+1. Two similar cubes have sides \(x\) and \(3x\). Determine their volume and surface area ratios.
+2. Two similar spheres have volumes \(64\pi\) and \(216\pi\). Find their radius and surface area ratios.
+3. Two similar cylinders have volumes in the ratio \(27:64\). Determine their linear and surface area ratios.
+4. Two similar solids have surface areas in the ratio \(16:81\). Their volume difference is \(513\text{ cm}^3\). Find their individual volumes.
+5. Two similar cones have volumes in the ratio \(8:125\). If the smaller cone has a radius of \(4\text{ cm}\), find the radius of the larger cone.
+6. Two similar cuboids have corresponding dimensions \(x+1\) and \(2x+2\). Find the ratio of their volumes.
+7. Two similar solids have surface areas \(S_1=9x^2\) and \(S_2=25x^2\). If the larger volume is \(1000\text{ cm}^3\), find the smaller volume.
+8. Two similar solids have volume ratio \(m^3:n^3\). Prove that their surface area ratio is \(m^2:n^2\).
+
+## Set 18: Congruence and Geometric Transformations
+
+1. A cube is translated \(5\text{ cm}\) along the positive \(x\)-axis. Prove that its surface area remains unchanged.
+2. A cuboid is rotated through \(90^\circ\) about one of its axes. Explain algebraically why its surface area remains unchanged.
+3. A sphere is reflected in a plane through its centre. Show that its surface area remains invariant.
+4. Two congruent pyramids are produced by reflecting one pyramid across a plane. Prove that their total surface areas are equal.
+5. A solid undergoes a sequence of rotations and translations. Prove that its surface area is invariant under these transformations.
+6. A cube is enlarged by a dilation of factor \(k\). Show that the resulting solid is similar but not necessarily congruent to the original.
+7. A cuboid has dimensions \(a,b,c\). A transformation exchanges its \(x\)- and \(y\)-axes. Show that its total surface area is unchanged.
+8. Explain why a reflection, rotation and translation preserve surface area, whereas a non-unit dilation generally does not.
+
+## Set 19: Advanced Surface Area Ratio Problems
+
+1. Two similar solids have surface areas in the ratio \(a:b\). Find their linear and volume ratios.
+2. Two similar solids have volume ratio \(x^3:(x+1)^3\). Derive their surface area ratio.
+3. The surface area of a larger solid exceeds that of a smaller similar solid by \(180\text{ cm}^2\). Their linear scale factor is \(3:2\). Find their individual surface areas.
+4. Two similar solids have surface areas \(S_1\) and \(S_2\), where \(S_2-S_1=80\). Their linear scale factor is \(2:3\). Find \(S_1\) and \(S_2\).
+5. Two similar spheres have surface areas differing by \(96\pi\text{ cm}^2\). Their radii differ by \(2\text{ cm}\). Find both radii.
+6. Two similar cubes have a volume difference of \(189\text{ cm}^3\). Their side lengths are in the ratio \(2:3\). Find their surface areas.
+7. Two similar cylinders have curved surface areas in the ratio \(4:25\). Find the corresponding volume ratio.
+8. Two similar cones have total surface area ratio \(9:16\). Their volume difference is \(665\pi\text{ cm}^3\). Find their volume values.
+
+## Set 20: Advanced Congruence Proofs
+
+1. Prove that if two rectangular cuboids have three corresponding equal dimensions, they are congruent.
+2. Two cuboids have equal volumes and equal surface areas. Determine whether they must be congruent. Prove your conclusion or construct a counterexample.
+3. Two cubes have equal total surface areas. Prove that they are congruent.
+4. Two spheres have equal surface areas. Prove that they are congruent.
+5. Two cylinders have equal curved surface areas and equal heights. Determine whether they must be congruent.
+6. Two cones have equal total surface areas and equal radii. Investigate whether they must be congruent.
+7. Two square-based pyramids have equal base areas and equal lateral surface areas. Determine whether they must be congruent.
+8. Investigate whether two solids with equal surface areas and equal volumes must be congruent. Give geometrical examples.
+
+## Set 21: IB Diploma Extended Challenges
+
+1. Two similar solids have linear scale factor \(k\). Their surface areas differ by \(A\), and their volumes differ by \(V\). Derive an expression for the smaller surface area in terms of \(A\) and \(k\), and the smaller volume in terms of \(V\) and \(k\).
+2. A sphere is enlarged by a factor \(k\), while a cube is enlarged by a factor \(k+1\). Their resulting surface areas are equal. Derive a relationship between their original radii and side lengths.
+3. A cuboid has dimensions \(x,\ 2x,\ 3x\). A similar cuboid has dimensions \(kx,\ 2kx,\ 3kx\). If the difference between their surface areas is \(240\text{ cm}^2\), derive \(x\) in terms of \(k\).
+4. Two similar hollow spheres have external radii \(R,2R\) and internal radii \(r,2r\). Derive their surface area ratio and volume ratio.
+5. A cube is enlarged by a factor \(k\), and its surface area increases by \(p\%\). Derive \(k\) in terms of \(p\).
+6. A sphere and a cube have equal volumes. Derive the exact ratio of their surface areas.
+7. Two similar solids have surface area ratio \(a:b\) and volume ratio \(c:d\). Derive the necessary consistency condition connecting \(a,b,c,d\).
+8. Prove that if two solids are similar and their surface area ratio is \(m:n\), then their volume ratio must be \(m^{3/2}:n^{3/2}\).
+9. Investigate the relationship between the surface-area-to-volume ratio of a solid and its linear enlargement factor.
+10. Construct a mathematical proof showing that for any pair of similar solids, the percentage increase in surface area is not generally equal to the percentage increase in volume.
+
+---
+
+**Next progression:** Advanced similarity and congruence involving coordinate geometry, vector transformations, 3D geometric proofs, algebraic volume, composite solids and IB examination-style multi-step problems.
+
+---MSG---
+
+# Similarity and Congruence – Surface Area
+## Set 22: Cross-Sections and Similar Solids
+
+1. Two similar pyramids have corresponding base areas in the ratio \(25:49\). The smaller pyramid has a total surface area of \(350\text{ cm}^2\). Find the total surface area of the larger pyramid.
+
+2. Two similar cones have radii in the ratio \(3:5\). Their curved surface areas differ by \(256\pi\text{ cm}^2\). Find both curved surface areas.
+
+3. Two similar solids have corresponding cross-sectional areas of \(64\text{ cm}^2\) and \(121\text{ cm}^2\). The smaller solid has a surface area of \(480\text{ cm}^2\). Find the larger solid's surface area.
+
+4. A plane cuts a solid parallel to its base, producing a smaller solid similar to the original. The linear scale factor of the smaller solid to the original is \(2:7\). If the original surface area is \(735\text{ cm}^2\), find the surface area of the smaller solid.
+
+5. Two similar prisms have corresponding cross-sectional areas in the ratio \(x^2:81\). Their total surface areas are \(196\text{ cm}^2\) and \(441\text{ cm}^2\). Find \(x\).
+
+6. A sphere is divided by a plane into a smaller spherical cap and the remaining portion. A second sphere is similar to the original sphere, with radius three times as large. Find the ratio of their total surface areas.
+
+## Set 23: Frusta and Truncated Solids
+
+1. Two similar frustums have corresponding linear dimensions in the ratio \(4:7\). The smaller frustum has a total surface area of \(208\text{ cm}^2\). Find the larger frustum's surface area.
+
+2. A frustum has top and bottom radii of \(3\text{ cm}\) and \(7\text{ cm}\), respectively, and slant height \(5\text{ cm}\). Calculate its total surface area.
+
+3. Two similar conical frustums have curved surface areas in the ratio \(16:25\). The smaller frustum has a slant height of \(12\text{ cm}\). Find the corresponding slant height of the larger frustum.
+
+4. Two similar truncated square pyramids have corresponding base-side lengths in the ratio \(x:9\). Their total surface areas are \(144\text{ cm}^2\) and \(324\text{ cm}^2\). Find \(x\).
+
+5. A cone is cut parallel to its base to produce a smaller similar cone and a frustum. The original cone has surface area \(450\text{ cm}^2\), while the smaller cone has surface area \(50\text{ cm}^2\). Find the ratio of their corresponding heights.
+
+6. Two similar frustums have total surface areas \(300\text{ cm}^2\) and \(675\text{ cm}^2\). If the difference between their corresponding radii is \(6\text{ cm}\), find both radii.
+
+## Set 24: Nested and Hollow Similar Solids
+
+1. A solid cube of side \(12\text{ cm}\) has a smaller similar cube removed from its centre. The smaller cube has side \(5\text{ cm}\). Find the total surface area of the remaining material, including the internal surface.
+
+2. Two similar hollow cylinders have external radii in the ratio \(3:5\). Their total internal and external curved surface areas are in the ratio \(9:25\). Find the ratio of their corresponding lengths.
+
+3. A hollow sphere has external radius \(10\text{ cm}\) and internal radius \(6\text{ cm}\). Find the total area of its inner and outer curved surfaces.
+
+4. Two similar hollow cubes have external surface areas of \(384\text{ cm}^2\) and \(864\text{ cm}^2\). Find the ratio of their corresponding internal cavity volumes.
+
+5. A cylindrical pipe has external radius \(r+2\) and internal radius \(r\). Its length is \(3r\). Express its total internal and external curved surface area in terms of \(r\).
+
+6. Two similar hollow spheres have external surface areas in the ratio \(49:81\). The smaller sphere has an internal radius of \(4\text{ cm}\) and external radius of \(7\text{ cm}\). Find the external radius of the larger sphere.
+
+## Set 25: Compound Transformations
+
+1. A solid is enlarged by a linear scale factor of \(3\), then reduced by a scale factor of \(\frac{2}{5}\). Find the ratio of the final surface area to the original surface area.
+
+2. A cube is enlarged by a factor of \(k\). Its surface area increases by \(320\%\). Find \(k\).
+
+3. A similar solid has its linear dimensions reduced by \(20\%\). Determine the percentage decrease in its surface area.
+
+4. A sphere's radius is increased by \(x\%\), causing its surface area to increase by \(69\%\). Find \(x\).
+
+5. A solid is enlarged by a factor of \(m\), then its surface area is reduced by \(64\%\). Find the possible value of \(m\), assuming \(m\) is positive.
+
+6. Two successive enlargements have scale factors \(a\) and \(b\). Their combined transformation increases surface area by a factor of \(144\). Given \(a=3\), find \(b\).
+
+## Set 26: Algebraic Similarity and Congruence
+
+1. Two similar cubes have side lengths \(2x+1\) and \(3x-2\). Their surface areas are in the ratio \(25:49\). Find \(x\).
+
+2. Two similar spheres have radii \(x+2\) and \(2x-1\). Their surface areas are in the ratio \(4:9\). Find \(x\).
+
+3. Two congruent cylinders have radii \(2x+3\) and \(5x-6\). Find \(x\).
+
+4. Two similar cuboids have corresponding dimensions \(x+1\), \(2x\), \(3x-1\) and \(2x+2\), \(4x\), \(6x-2\). Prove that their surface areas are in the ratio \(1:4\).
+
+5. Two similar cones have radii \(3x\) and \(4x+2\), and slant heights \(6x\) and \(8x+4\). Determine whether the cones are similar for all positive values of \(x\).
+
+6. Two congruent square-based pyramids have base sides \(x+4\) and \(3x-2\). Find \(x\), given that their corresponding slant heights are equal.
+
+## Set 27: Surface Area Inequalities
+
+1. Two similar solids have surface areas \(9x+18\) and \(16x-8\). If the first solid is smaller, find the possible values of \(x\).
+
+2. A cube of side \(x\) and a sphere of radius \(r\) have equal surface areas. Express \(r\) in terms of \(x\).
+
+3. Two similar solids have linear scale factor \(k:1\), where \(k>1\). Prove that the larger solid has more than \(k\) times the surface area of the smaller solid.
+
+4. The surface areas of two similar solids are \(5x^2+10x\) and \(20x^2-15x\). Find the values of \(x\) for which the second solid has the greater surface area.
+
+5. Two similar cubes have side lengths \(a\) and \(b\), where \(a>b>0\). Prove that the difference in their surface areas is greater than \(6(a-b)^2\).
+
+6. Two similar solids have surface areas in the ratio \(m:n\), where \(m>n\). Show that their corresponding linear scale factor is greater than \(1\).
+
+## Set 28: Coordinate Geometry and Transformations
+
+1. A triangle has vertices \(A(1,2)\), \(B(5,2)\) and \(C(1,5)\). It is enlarged about the origin by scale factor \(3\). Find the ratio of the areas of the original and enlarged triangles.
+
+2. A square has vertices \((0,0)\), \((4,0)\), \((4,4)\) and \((0,4)\). It is transformed by the matrix
+   \[
+   \begin{pmatrix}2&0\\0&3\end{pmatrix}.
+   \]
+   Find the ratio of the transformed area to the original area.
+
+3. A rectangle of dimensions \(x\) and \(2x\) is enlarged by a scale factor of \(k\). Its area becomes \(288\text{ cm}^2\). Express its original area in terms of \(k\).
+
+4. Two similar polygons have corresponding vertices related by a dilation centred at \((2,-1)\). The scale factor is \(-3\). Find the ratio of their areas.
+
+5. A solid is enlarged uniformly in three dimensions by a scale factor of \(4\). Explain why the ratio of corresponding surface areas is \(16:1\), not \(64:1\).
+
+6. A transformation maps a square of area \(36\text{ cm}^2\) to a rectangle of area \(144\text{ cm}^2\). Determine whether the transformation must be a similarity. Justify your answer.
+
+## Set 29: Advanced Proofs and Investigations
+
+1. Prove that the surface areas of any two similar solids are proportional to the squares of their corresponding linear dimensions.
+
+2. Two similar solids have surface areas \(A_1\) and \(A_2\), and volumes \(V_1\) and \(V_2\). Prove that
+   \[
+   \frac{V_1}{V_2}=\left(\frac{A_1}{A_2}\right)^{3/2}.
+   \]
+
+3. A solid is divided into two smaller solids by a plane parallel to one of its faces. Determine the conditions under which the two resulting solids are similar to the original.
+
+4. Two solids have equal surface areas and equal volumes. Must they be congruent? Investigate and justify your conclusion with mathematical reasoning.
+
+5. Prove that if two similar solids have equal surface areas, they must also have equal corresponding linear dimensions.
+
+6. A solid and its enlargement have a surface area difference of \(384\text{ cm}^2\). The enlargement factor is \(3\). Find the original surface area.
+
+## Set 30: IB Diploma Extended Challenges
+
+1. A solid consists of a hemisphere mounted on a cylinder of equal radius. Two such composite solids are similar. Their total external surface areas are in the ratio \(25:64\). Find the ratio of their volumes.
+
+2. A cone and a hemisphere have the same radius \(r\). The cone's height is \(2r\). Find the ratio of their total external surface areas, excluding the cone's base.
+
+3. Two similar solids have surface areas \(A\) and \(9A\). Their volumes differ by \(728\text{ cm}^3\). Find the volume of each solid.
+
+4. A solid sphere is enlarged so that its volume increases by \(3375\%\). Determine the percentage increase in its surface area.
+
+5. A cube is cut into \(n^3\) identical smaller cubes. Derive an expression for the ratio of the sum of the surface areas of all smaller cubes to the original cube's surface area.
+
+6. A composite solid is formed by joining two similar cones along their circular bases. The ratio of their heights is \(2:3\). Derive the ratio of their combined external curved surface areas, assuming they have equal base radii.
+
+7. Two similar solids have surface areas differing by \(75\%\). Find the ratio of their corresponding linear dimensions and the ratio of their volumes.
+
+8. A solid is enlarged by a factor of \(k\). Its surface area increases by \(200\text{ cm}^2\), while its volume increases by \(700\text{ cm}^3\). Given its original surface area is \(100\text{ cm}^2\), determine \(k\) and the original volume.
+
+---
+
+If you want, I can:
+
+- Continue with Set 22 exercises
+- Expand on Set 23 frustum problems
+- Explain scale factors for compound transformations

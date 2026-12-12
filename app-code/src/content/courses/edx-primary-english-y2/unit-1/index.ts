@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Phonics and Word Reading",
   description:
     "Alternative spellings, suffixes and doubling rules, homophones, exception words, syllables and reading with expression.",
-  lessons: [lesson41, lesson42, lesson43, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

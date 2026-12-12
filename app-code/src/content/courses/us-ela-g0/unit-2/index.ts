@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "ela0-u2",
   code: "2",
   title: "Reading Literature: Characters and Stories",
-  description: "Compare characters, identify feelings, and understand story messages.",
+  description:
+    "Compare characters, identify feelings, and understand story messages.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

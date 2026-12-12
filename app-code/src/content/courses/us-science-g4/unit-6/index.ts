@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "sci4-u6",
   code: "6",
   title: "Earth's Surface: Rocks and Landforms",
-  description: "Rock types, weathering, erosion, landforms and Earth's changes.",
+  description:
+    "Rock types, weathering, erosion, landforms and Earth's changes.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

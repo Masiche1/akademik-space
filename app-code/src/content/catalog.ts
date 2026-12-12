@@ -295,6 +295,7 @@ import { cieOLevelPsychology } from "./courses/cie-o-level-psychology/index.ts";
 import { ciePreUBiology } from "./courses/cie-pre-u-biology/index.ts";
 import { ciePreUChemistry } from "./courses/cie-pre-u-chemistry/index.ts";
 import { ciePreUPhysics } from "./courses/cie-pre-u-physics/index.ts";
+import { sharedPracticeBank } from "./courses/shared-practice-bank/index.ts";
 
 export const COURSES: Course[] = [
   usMathPreK,
@@ -593,16 +594,18 @@ export const COURSES: Course[] = [
   ciePreUBiology,
   ciePreUChemistry,
   ciePreUPhysics,
+  sharedPracticeBank,
 ];
 
 export const US_COURSES = COURSES.filter(
-  (c) => !c.ib && !c.edexcel && !c.myp && !c.pyp && !c.cie,
+  (c) => !c.ib && !c.edexcel && !c.myp && !c.pyp && !c.cie && !c.bank,
 );
 export const IB_COURSES = COURSES.filter((c) => c.ib);
 export const MYP_COURSES = COURSES.filter((c) => c.myp);
 export const PYP_COURSES = COURSES.filter((c) => c.pyp);
 export const EDEXCEL_COURSES = COURSES.filter((c) => c.edexcel);
 export const CIE_COURSES = COURSES.filter((c) => c.cie);
+export const BANK_COURSES = COURSES.filter((c) => c.bank);
 
 export type QuestionLocation = {
   course: Course;

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure, particleFigure, statesFigure } from "../figures.ts";
 
 export const lesson73: Lesson = {
   id: "s7-u7-lesson-7-3",
@@ -54,10 +55,12 @@ export const lesson73: Lesson = {
           {
             heading: "Particle model",
             body: "Matter exists in three states based on how particles are arranged and move:\n\n- **Solid**: particles are tightly packed in fixed positions; they vibrate but don't move freely. Fixed shape and volume.\n- **Liquid**: particles are close but can slide past each other; they take the shape of the container. Fixed volume.\n- **Gas**: particles are far apart and move freely in all directions; no fixed shape or volume.",
+            figure: statesFigure({ caption: "Particle model" }),
           },
           {
             heading: "Properties comparison",
             body: "| State | Shape | Volume | Particle arrangement |\n|-------|-------|--------|---------------------|\n| Solid | Fixed | Fixed | Tightly packed, fixed |\n| Liquid | Container | Fixed | Close, can move |\n| Gas | Fills container | None | Far apart, free |",
+            figure: particleFigure("liquid", { caption: "Properties comparison" }),
           },
         ],
         keyFormulas: [
@@ -80,6 +83,7 @@ export const lesson73: Lesson = {
           problem: "Why does a gas fill its container completely?",
           solution:
             "Gas particles move freely in all directions and are far apart, so they spread to fill all available space.",
+          figure: particleFigure("gas", { caption: "Why does a gas fill its container completely?" }),
         },
       },
       questions: [
@@ -281,10 +285,12 @@ export const lesson73: Lesson = {
           {
             heading: "Phase change names",
             body: "Phase changes between states:\n\n- **Melting**: solid → liquid (absorbs energy)\n- **Freezing**: liquid → solid (releases energy)\n- **Vaporization** (evaporation/boiling): liquid → gas (absorbs energy)\n- **Condensation**: gas → liquid (releases energy)\n- **Sublimation**: solid → gas (absorbs energy; e.g., dry ice)\n- **Deposition**: gas → solid (releases energy; e.g., frost)",
+            figure: statesFigure({ caption: "Phase change names" }),
           },
           {
             heading: "Energy in phase changes",
             body: "Phase changes require or release energy because particles must overcome or form intermolecular forces:\n\n- **Endothermic** (absorbs energy): melting, vaporization, sublimation.\n- **Exothermic** (releases energy): freezing, condensation, deposition.\n\nTemperature stays constant during a phase change as energy goes into breaking/forming bonds rather than increasing kinetic energy.",
+            figure: particleFigure("gas", { caption: "Energy in phase changes" }),
           },
         ],
         keyFormulas: [
@@ -306,6 +312,7 @@ export const lesson73: Lesson = {
           problem: "Why does ice stay at 0°C while melting?",
           solution:
             "Energy goes into breaking the bonds holding water molecules in the solid lattice, not into increasing temperature.",
+          figure: particleFigure("solid", { caption: "Why does ice stay at 0°C while melting?" }),
         },
       },
       questions: [
@@ -511,10 +518,12 @@ export const lesson73: Lesson = {
           {
             heading: "Physical changes",
             body: "A **physical change** alters a substance's appearance or state without changing its chemical identity. The substance remains the same chemically.\n\nExamples: melting ice, dissolving salt, crushing a can, cutting paper, boiling water, stretching a rubber band.\n\nEvidence: no new substance formed, reversible (usually), no color change to a new substance, no gas produced (unless physical like boiling).",
+            figure: dissolvingFigure({ caption: "Physical changes" }),
           },
           {
             heading: "Chemical changes",
             body: "A **chemical change** produces new substances with different properties. The original substance is transformed.\n\nExamples: rusting iron, burning wood, cooking an egg, digestion, photosynthesis, sour milk.\n\nEvidence: new substance formed, often irreversible, color change, gas bubbles, precipitate, energy released or absorbed (heat, light).",
+            figure: acctTable(["Key point"], [["A chemical change produces new substances with different properties."],["The original substance is transformed."],["Examples: rusting iron, burning wood, cooking an egg, digestion, photosynthesis…"],["Evidence: new substance formed, often irreversible, color change, gas bubbles…"]], { caption: "Chemical changes" }),
           },
         ],
         keyFormulas: [
@@ -537,6 +546,7 @@ export const lesson73: Lesson = {
           problem: "Is frying an egg a physical or chemical change?",
           solution:
             "Chemical — the proteins denature and new substances form; cannot be reversed to a raw egg.",
+          figure: acctTable(["Key point"], [["Chemical — the proteins denature and new substances form; cannot be reversed to…"]], { caption: "Is frying an egg a physical or chemical change?" }),
         },
       },
       questions: [
@@ -728,6 +738,42 @@ export const lesson73: Lesson = {
             finalAnswer:
               "(a) Gas bubbles, texture change (b) Yeast ferments sugar → CO2 (c) Chemical (d) Irreversible chemical change.",
             commonErrors: ["Saying it's just physical expansion."],
+          },
+        },
+        {
+          id: "s7-u7-pc-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "States of Matter and Changes — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -12,17 +12,37 @@ export const lesson12: Lesson = {
     "Criterion D: Writing",
   ],
   vocabulary: [
-    { term: "Abstract", definition: "A short summary of a research report's purpose, method, results and conclusion." },
-    { term: "Methodology", definition: "The way research is designed and carried out, including sample, procedure and analysis." },
-    { term: "Correlation", definition: "A relationship between two variables; it does not by itself prove cause." },
-    { term: "Sample", definition: "The group of people, texts or data used in a study." },
-    { term: "Validity", definition: "The degree to which a study measures what it claims to measure." },
+    {
+      term: "Abstract",
+      definition:
+        "A short summary of a research report's purpose, method, results and conclusion.",
+    },
+    {
+      term: "Methodology",
+      definition:
+        "The way research is designed and carried out, including sample, procedure and analysis.",
+    },
+    {
+      term: "Correlation",
+      definition:
+        "A relationship between two variables; it does not by itself prove cause.",
+    },
+    {
+      term: "Sample",
+      definition: "The group of people, texts or data used in a study.",
+    },
+    {
+      term: "Validity",
+      definition:
+        "The degree to which a study measures what it claims to measure.",
+    },
   ],
   concepts: [
     {
       id: "mla5-u1-research-structure",
       title: "Research report structure",
-      skill: "Use headings, abstracts and paragraph logic to navigate and summarise research texts.",
+      skill:
+        "Use headings, abstracts and paragraph logic to navigate and summarise research texts.",
       lesson: {
         sections: [
           {
@@ -39,12 +59,20 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Report sequence", statement: "Context -> Aim -> Method -> Findings -> Conclusion" },
-          { name: "Paragraph signals", statement: "Topic sentence + evidence + qualification" },
+          {
+            name: "Report sequence",
+            statement: "Context -> Aim -> Method -> Findings -> Conclusion",
+          },
+          {
+            name: "Paragraph signals",
+            statement: "Topic sentence + evidence + qualification",
+          },
         ],
         workedExample: {
-          problem: "A report says: 'Although the survey covered only one city, the results were consistent across all schools.' What is main and subordinate?",
-          solution: "Main point: results were consistent. Subordinate concession: survey covered only one city, affecting generalisability.",
+          problem:
+            "A report says: 'Although the survey covered only one city, the results were consistent across all schools.' What is main and subordinate?",
+          solution:
+            "Main point: results were consistent. Subordinate concession: survey covered only one city, affecting generalisability.",
         },
       },
       questions: [
@@ -65,10 +93,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Abstract", statement: "A concise summary of purpose, method, findings and conclusion." },
+              {
+                kind: "definition",
+                name: "Abstract",
+                statement:
+                  "A concise summary of purpose, method, findings and conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — abstract = concise summary.", working: "summary", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — abstract = concise summary.",
+                working: "summary",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** To provide a concise summary of the study",
             commonErrors: ["Confusing an abstract with a bibliography."],
@@ -89,14 +127,34 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Report navigation", statement: "Locate aim, method/sample and qualifications." },
+              {
+                kind: "skill",
+                name: "Report navigation",
+                statement: "Locate aim, method/sample and qualifications.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — aim: whether peer tutoring improves reading confidence.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — sample: 120 students aged 14-16.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — limitation: attendance varied.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — aim: whether peer tutoring improves reading confidence.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — sample: 120 students aged 14-16.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — limitation: attendance varied.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Aim: peer tutoring and reading confidence; sample: 120 students aged 14-16; limitation: variable attendance.",
+            finalAnswer:
+              "Aim: peer tutoring and reading confidence; sample: 120 students aged 14-16; limitation: variable attendance.",
             commonErrors: ["Missing the attendance qualification."],
             examinerNote: "Each element must be explicit in the extract.",
           },
@@ -115,17 +173,43 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Qualified generalisation", statement: "Hedging and limitation statements limit claims." },
+              {
+                kind: "skill",
+                name: "Qualified generalisation",
+                statement: "Hedging and limitation statements limit claims.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'modest improvement' limits the size of the claim.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'may be the decisive factor' hedges the causal claim.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — single-school setting is stated as a limitation.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — avoids claiming universal applicability.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'modest improvement' limits the size of the claim.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'may be the decisive factor' hedges the causal claim.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — single-school setting is stated as a limitation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — avoids claiming universal applicability.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "The writer limits the claim through 'modest', 'may' and the single-school caveat; no universal generalisation is made.",
+            finalAnswer:
+              "The writer limits the claim through 'modest', 'may' and the single-school caveat; no universal generalisation is made.",
             commonErrors: ["Saying tutoring definitely improves all students."],
-            examinerNote: "Must identify hedging and external-validity limitation.",
+            examinerNote:
+              "Must identify hedging and external-validity limitation.",
           },
         },
         {
@@ -141,28 +225,98 @@ export const lesson12: Lesson = {
           stem: "Read the report and complete the tasks.",
           parts: [
             { label: "a", prompt: "State the research aim.", marks: 1 },
-            { label: "b", prompt: "Describe the method in two sentences.", marks: 2 },
-            { label: "c", prompt: "Give the main finding and the proposed explanation.", marks: 2 },
-            { label: "d", prompt: "Write a 70-90 word evaluation of the report's reliability.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Describe the method in two sentences.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give the main finding and the proposed explanation.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 70-90 word evaluation of the report's reliability.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Research evaluation", statement: "Summarise method/findings and evaluate controls and generalisability." },
+              {
+                kind: "skill",
+                name: "Research evaluation",
+                statement:
+                  "Summarise method/findings and evaluate controls and generalisability.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — aim: effect of digital note-taking on retention.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — two groups compared after the same lecture and recall test.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — method details are accurate and concise.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — paper group recalled 68% versus 54%.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — explanation: verbatim transcription may reduce processing.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — identifies uncontrolled variables: device preference and typing skill.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — balanced, academic evaluation.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion is cautious and within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — aim: effect of digital note-taking on retention.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — two groups compared after the same lecture and recall test.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — method details are accurate and concise.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — paper group recalled 68% versus 54%.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — explanation: verbatim transcription may reduce processing.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — identifies uncontrolled variables: device preference and typing skill.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — balanced, academic evaluation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion is cautious and within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) digital notes and retention (b) two groups, lecture, recall test (c) paper higher; verbatim transcription (d) reliable but limited controls.",
-            commonErrors: ["Claiming proof of causation despite uncontrolled variables."],
-            examinerNote: "(d) should note both design strength and limitation.",
+            finalAnswer:
+              "(a) digital notes and retention (b) two groups, lecture, recall test (c) paper higher; verbatim transcription (d) reliable but limited controls.",
+            commonErrors: [
+              "Claiming proof of causation despite uncontrolled variables.",
+            ],
+            examinerNote:
+              "(d) should note both design strength and limitation.",
           },
         },
         {
@@ -182,13 +336,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Topic sentence", statement: "The sentence that states a paragraph's main point." },
+              {
+                kind: "definition",
+                name: "Topic sentence",
+                statement: "The sentence that states a paragraph's main point.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — topic sentence = main point of the paragraph.", working: "main point", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — topic sentence = main point of the paragraph.",
+                working: "main point",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** To state the paragraph's main point",
-            commonErrors: ["Confusing topic sentence with evidence or conclusion."],
+            commonErrors: [
+              "Confusing topic sentence with evidence or conclusion.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -209,10 +375,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Additive connector", statement: "'Furthermore' adds information to the previous point." },
+              {
+                kind: "definition",
+                name: "Additive connector",
+                statement:
+                  "'Furthermore' adds information to the previous point.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'furthermore' adds a further point.", working: "addition", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'furthermore' adds a further point.",
+                working: "addition",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Addition",
             commonErrors: ["Confusing additive and contrastive connectors."],
@@ -242,13 +419,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph logic", statement: "The topic sentence states the main point; later sentences support or qualify it." },
+              {
+                kind: "skill",
+                name: "Paragraph logic",
+                statement:
+                  "The topic sentence states the main point; later sentences support or qualify it.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Sentence 1 states the aim/main point.", working: "sentence 1", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Sentence 1 states the aim/main point.",
+                working: "sentence 1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Sentence 1",
-            commonErrors: ["Choosing the method or results sentence instead of the main point."],
+            commonErrors: [
+              "Choosing the method or results sentence instead of the main point.",
+            ],
             examinerNote: "B1 for (a).",
           },
         },
@@ -269,10 +459,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Abstract components", statement: "An abstract typically covers purpose, method, findings and conclusion." },
+              {
+                kind: "definition",
+                name: "Abstract components",
+                statement:
+                  "An abstract typically covers purpose, method, findings and conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — count purpose, method, sample, findings, limitations = 5.", working: "5", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — count purpose, method, sample, findings, limitations = 5.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "5",
             commonErrors: ["Counting 'study' or 'adolescent' as components."],
@@ -293,14 +494,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph analysis", statement: "Separate main point, supporting detail and qualification." },
+              {
+                kind: "skill",
+                name: "Paragraph analysis",
+                statement:
+                  "Separate main point, supporting detail and qualification.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — main point: modest improvement in reading scores.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — evidence: largest gain among frequent attenders.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — qualification: single-school setting limits generalisability.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — main point: modest improvement in reading scores.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — evidence: largest gain among frequent attenders.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — qualification: single-school setting limits generalisability.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Main point: modest improvement; evidence: larger gains for frequent attenders; qualification: single-school limit.",
+            finalAnswer:
+              "Main point: modest improvement; evidence: larger gains for frequent attenders; qualification: single-school limit.",
             commonErrors: ["Treating the qualification as the main point."],
             examinerNote: "All three elements required.",
           },
@@ -322,19 +544,36 @@ export const lesson12: Lesson = {
               { id: "a", text: "The study had no limitations" },
               { id: "b", text: "Validity was perfectly ensured" },
               { id: "c", text: "The sample was large" },
-              { id: "d", text: "The results were consistent across all schools" },
+              {
+                id: "d",
+                text: "The results were consistent across all schools",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clause analysis", statement: "In 'Although X, Y', the main claim is the clause after the comma." },
+              {
+                kind: "skill",
+                name: "Clause analysis",
+                statement:
+                  "In 'Although X, Y', the main claim is the clause after the comma.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'the results were consistent' is the main clause; 'although the sample was limited' is conceded.", working: "main clause", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'the results were consistent' is the main clause; 'although the sample was limited' is conceded.",
+                working: "main clause",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** The results were consistent across all schools",
-            commonErrors: ["Choosing the conceded clause ('sample was limited') as the main claim."],
+            finalAnswer:
+              "**(d)** The results were consistent across all schools",
+            commonErrors: [
+              "Choosing the conceded clause ('sample was limited') as the main claim.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -352,15 +591,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Complex sentence analysis", statement: "Subordinate clauses carry concession, qualification and implication." },
+              {
+                kind: "skill",
+                name: "Complex sentence analysis",
+                statement:
+                  "Subordinate clauses carry concession, qualification and implication.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — concession: improved attendance in the short term.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — qualification: 'may fade without continued support'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — implication: 'sustainability is the real challenge'.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — explains the relationship between short-term gain and long-term risk.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — concession: improved attendance in the short term.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — qualification: 'may fade without continued support'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — implication: 'sustainability is the real challenge'.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — explains the relationship between short-term gain and long-term risk.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Short-term gain conceded; effect may fade; sustainability is the real challenge.",
+            finalAnswer:
+              "Short-term gain conceded; effect may fade; sustainability is the real challenge.",
             commonErrors: ["Missing the embedded 'which suggests' clause."],
             examinerNote: "All three structural elements required.",
           },
@@ -385,11 +650,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Connector identification", statement: "Classify connectors by logical relationship." },
+              {
+                kind: "skill",
+                name: "Connector identification",
+                statement: "Classify connectors by logical relationship.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — additive: 'furthermore' = 1.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'however' (contrast) and 'as a result' (cause) = 2.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — additive: 'furthermore' = 1.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'however' (contrast) and 'as a result' (cause) = 2.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "1 additive; 2 contrastive/causal.",
             commonErrors: ["Counting 'the' or 'and' as connectors."],
@@ -413,10 +692,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Report sequence", statement: "Context -> Aim -> Method -> Findings -> Conclusion." },
+              {
+                kind: "definition",
+                name: "Report sequence",
+                statement:
+                  "Context -> Aim -> Method -> Findings -> Conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — context, aim, method, findings, conclusion = 5.", working: "5", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — context, aim, method, findings, conclusion = 5.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "5",
             commonErrors: ["Forgetting one stage such as 'aim'."],
@@ -440,10 +730,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluative verbs", statement: "'Suggest' is more cautious than 'prove' when evidence is limited." },
+              {
+                kind: "skill",
+                name: "Evaluative verbs",
+                statement:
+                  "'Suggest' is more cautious than 'prove' when evidence is limited.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'suggest' hedges the claim appropriately.", working: "suggest", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'suggest' hedges the claim appropriately.",
+                working: "suggest",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** suggest",
             commonErrors: ["Keeping 'prove', which overstates the evidence."],
@@ -463,28 +764,98 @@ export const lesson12: Lesson = {
           stem: "Read the report and complete the tasks.",
           parts: [
             { label: "a", prompt: "State the research aim.", marks: 1 },
-            { label: "b", prompt: "Describe the method in two sentences.", marks: 2 },
-            { label: "c", prompt: "Give the main finding and one proposed explanation.", marks: 2 },
-            { label: "d", prompt: "Write a 70-90 word evaluation of the report's reliability.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Describe the method in two sentences.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give the main finding and one proposed explanation.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 70-90 word evaluation of the report's reliability.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Research evaluation", statement: "Summarise method/findings and evaluate controls and generalisability." },
+              {
+                kind: "skill",
+                name: "Research evaluation",
+                statement:
+                  "Summarise method/findings and evaluate controls and generalisability.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — aim: effect of extended library hours on borrowing.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — three schools extended hours; borrowing compared across terms.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — method details are accurate and concise.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — borrowing rose 18%, mostly fiction.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — explanation: students valued evening access.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion B: Reading — identifies limitations: one term and only three schools.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — balanced, academic evaluation.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion is cautious and within the word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — aim: effect of extended library hours on borrowing.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — three schools extended hours; borrowing compared across terms.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — method details are accurate and concise.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — borrowing rose 18%, mostly fiction.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — explanation: students valued evening access.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — identifies limitations: one term and only three schools.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — balanced, academic evaluation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion is cautious and within the word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) library hours and borrowing (b) three schools, term comparison (c) 18% rise, evening access (d) reliable but limited scope.",
-            commonErrors: ["Claiming proof of causation despite limited scope."],
-            examinerNote: "(d) should note both design strength and limitation.",
+            finalAnswer:
+              "(a) library hours and borrowing (b) three schools, term comparison (c) 18% rise, evening access (d) reliable but limited scope.",
+            commonErrors: [
+              "Claiming proof of causation despite limited scope.",
+            ],
+            examinerNote:
+              "(d) should note both design strength and limitation.",
           },
         },
         {
@@ -510,10 +881,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Hedged causation", statement: "'May be partly' limits both certainty and completeness of the explanation." },
+              {
+                kind: "skill",
+                name: "Hedged causation",
+                statement:
+                  "'May be partly' limits both certainty and completeness of the explanation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'may' and 'partly' hedge the causal claim.", working: "hedged", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'may' and 'partly' hedge the causal claim.",
+                working: "hedged",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Cautious, partial explanation",
             commonErrors: ["Reading hedged causation as definitive proof."],
@@ -525,7 +907,8 @@ export const lesson12: Lesson = {
     {
       id: "mla5-u1-critical-sources",
       title: "Evaluating sources and evidence",
-      skill: "Judge credibility, purpose and bias in academic and media sources and explain how evidence selection shapes an argument.",
+      skill:
+        "Judge credibility, purpose and bias in academic and media sources and explain how evidence selection shapes an argument.",
       lesson: {
         sections: [
           {
@@ -542,12 +925,21 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Source questions", statement: "Who / expertise / purpose / evidence" },
-          { name: "Credibility checks", statement: "Method matches claim; limitations acknowledged; opposing views considered" },
+          {
+            name: "Source questions",
+            statement: "Who / expertise / purpose / evidence",
+          },
+          {
+            name: "Credibility checks",
+            statement:
+              "Method matches claim; limitations acknowledged; opposing views considered",
+          },
         ],
         workedExample: {
-          problem: "A website says 'Studies prove this diet works' but names no studies and cites only testimonials. Is it credible?",
-          solution: "No — vague authority, no named evidence and testimonial bias make the claim unreliable.",
+          problem:
+            "A website says 'Studies prove this diet works' but names no studies and cites only testimonials. Is it credible?",
+          solution:
+            "No — vague authority, no named evidence and testimonial bias make the claim unreliable.",
         },
       },
       questions: [
@@ -559,7 +951,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Who produced it, why, and what evidence supports its claims" },
+              {
+                id: "a",
+                text: "Who produced it, why, and what evidence supports its claims",
+              },
               { id: "b", text: "Whether the website looks modern" },
               { id: "c", text: "Whether it uses long words" },
               { id: "d", text: "Whether it agrees with personal opinion" },
@@ -568,12 +963,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Source evaluation", statement: "Credibility depends on author, purpose and evidence." },
+              {
+                kind: "skill",
+                name: "Source evaluation",
+                statement:
+                  "Credibility depends on author, purpose and evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — author, purpose and evidence are core checks.", working: "author-purpose-evidence", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — author, purpose and evidence are core checks.",
+                working: "author-purpose-evidence",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** Who produced it, why, and what evidence supports its claims",
+            finalAnswer:
+              "**(a)** Who produced it, why, and what evidence supports its claims",
             commonErrors: ["Judging credibility by appearance or agreement."],
             examinerNote: "B1 for (b).",
           },
@@ -592,15 +999,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Source comparison", statement: "Peer review and method make Source A more reliable; commercial bias weakens Source B." },
+              {
+                kind: "skill",
+                name: "Source comparison",
+                statement:
+                  "Peer review and method make Source A more reliable; commercial bias weakens Source B.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Source A is more reliable due to peer review, control and method.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Source B has commercial purpose and relies on reviews.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Source B lacks independent evidence for the claim.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Source A is more reliable due to peer review, control and method.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Source B has commercial purpose and relies on reviews.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Source B lacks independent evidence for the claim.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "A is more reliable; B is commercially biased and lacks independent evidence.",
-            commonErrors: ["Assuming a confident claim is equivalent to evidence."],
+            finalAnswer:
+              "A is more reliable; B is commercially biased and lacks independent evidence.",
+            commonErrors: [
+              "Assuming a confident claim is equivalent to evidence.",
+            ],
             examinerNote: "Comparison must address both sources.",
           },
         },
@@ -618,17 +1048,46 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument critique", statement: "Emotive examples and missing comparisons weaken evidence." },
+              {
+                kind: "skill",
+                name: "Argument critique",
+                statement:
+                  "Emotive examples and missing comparisons weaken evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — weakness 1: only three viral stories, not representative data.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — weakness 2: no frequency, duration or comparison with offline harm.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — acknowledges benefit but does not weigh it systematically.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — conclusion recommends regulation without evaluating consequences.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — weakness 1: only three viral stories, not representative data.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — weakness 2: no frequency, duration or comparison with offline harm.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — acknowledges benefit but does not weigh it systematically.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — conclusion recommends regulation without evaluating consequences.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "The argument is emotionally persuasive but weak: anecdotal evidence, missing comparisons and unexamined policy consequences.",
-            commonErrors: ["Rejecting the claim entirely instead of evaluating evidence quality."],
-            examinerNote: "Must evaluate evidence, not simply agree or disagree.",
+            finalAnswer:
+              "The argument is emotionally persuasive but weak: anecdotal evidence, missing comparisons and unexamined policy consequences.",
+            commonErrors: [
+              "Rejecting the claim entirely instead of evaluating evidence quality.",
+            ],
+            examinerNote:
+              "Must evaluate evidence, not simply agree or disagree.",
           },
         },
         {
@@ -643,28 +1102,104 @@ export const lesson12: Lesson = {
           },
           stem: "Read the sources and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Rank the three sources from most to least reliable for this question.", marks: 2 },
-            { label: "b", prompt: "Give one strength and one weakness of the university study.", marks: 2 },
-            { label: "c", prompt: "Why might the newsletter's claim be persuasive but unreliable?", marks: 2 },
-            { label: "d", prompt: "Write a 80-100 word conclusion about what can reasonably be claimed.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Rank the three sources from most to least reliable for this question.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Give one strength and one weakness of the university study.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Why might the newsletter's claim be persuasive but unreliable?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 80-100 word conclusion about what can reasonably be claimed.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence synthesis", statement: "Rank credibility, assess method and state cautious conclusions." },
+              {
+                kind: "skill",
+                name: "Evidence synthesis",
+                statement:
+                  "Rank credibility, assess method and state cautious conclusions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — ranking: university study, petition, newsletter.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — justified by evidence type and bias.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — strength: comparative design and cultural caveat.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — weakness: limited sample/context and self-reported belonging.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — newsletter uses confident causal language without data.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — persuasive because it offers a simple explanation.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion states limited support for belonging and no clear behavioural effect.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion is evidence-based and appropriately cautious.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — ranking: university study, petition, newsletter.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — justified by evidence type and bias.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — strength: comparative design and cultural caveat.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — weakness: limited sample/context and self-reported belonging.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — newsletter uses confident causal language without data.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — persuasive because it offers a simple explanation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion states limited support for belonging and no clear behavioural effect.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion is evidence-based and appropriately cautious.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Most reliable: study; least: newsletter. Study shows weak support for belonging, not discipline; newsletter is unsupported.",
-            commonErrors: ["Treating the petition as stronger than the study because it matches common views."],
+            finalAnswer:
+              "Most reliable: study; least: newsletter. Study shows weak support for belonging, not discipline; newsletter is unsupported.",
+            commonErrors: [
+              "Treating the petition as stronger than the study because it matches common views.",
+            ],
             examinerNote: "(d) must be cautious and evidence-based.",
           },
         },
@@ -685,13 +1220,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Source credibility", statement: "Peer review and stated methods increase credibility." },
+              {
+                kind: "skill",
+                name: "Source credibility",
+                statement:
+                  "Peer review and stated methods increase credibility.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — peer-reviewed journals apply expert scrutiny and report methods.", working: "peer review", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — peer-reviewed journals apply expert scrutiny and report methods.",
+                working: "peer review",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** A peer-reviewed journal article",
-            commonErrors: ["Choosing sources that are confident rather than checked."],
+            commonErrors: [
+              "Choosing sources that are confident rather than checked.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -703,7 +1251,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It does not name the experts or their findings" },
+              {
+                id: "a",
+                text: "It does not name the experts or their findings",
+              },
               { id: "b", text: "It is always false" },
               { id: "c", text: "It uses too few words" },
               { id: "d", text: "It is too polite" },
@@ -712,12 +1263,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Authority checking", statement: "Vague authority is weak unless experts and evidence are named." },
+              {
+                kind: "skill",
+                name: "Authority checking",
+                statement:
+                  "Vague authority is weak unless experts and evidence are named.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'experts say' gives no names, methods or findings to verify.", working: "vague authority", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'experts say' gives no names, methods or findings to verify.",
+                working: "vague authority",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** It does not name the experts or their findings",
+            finalAnswer:
+              "**(a)** It does not name the experts or their findings",
             commonErrors: ["Assuming 'experts' implies reliable evidence."],
             examinerNote: "B1 for (b).",
           },
@@ -745,13 +1308,26 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Purpose detection", statement: "Commercial sources typically aim to persuade rather than inform." },
+              {
+                kind: "skill",
+                name: "Purpose detection",
+                statement:
+                  "Commercial sources typically aim to persuade rather than inform.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — seller-authored praise plus reviews indicates promotional purpose.", working: "promotion", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — seller-authored praise plus reviews indicates promotional purpose.",
+                working: "promotion",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** To persuade customers to buy the product",
-            commonErrors: ["Ignoring the conflict of interest created by the seller."],
+            commonErrors: [
+              "Ignoring the conflict of interest created by the seller.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -772,10 +1348,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence checking", statement: "Named studies with method or data are stronger than testimonials." },
+              {
+                kind: "skill",
+                name: "Evidence checking",
+                statement:
+                  "Named studies with method or data are stronger than testimonials.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Source A (controlled trial) and Source C (named study) qualify; B does not.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Source A (controlled trial) and Source C (named study) qualify; B does not.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting the blog because it is confident."],
@@ -796,15 +1383,38 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence comparison", statement: "Method plus acknowledged limitations beats vague claims of proof." },
+              {
+                kind: "skill",
+                name: "Evidence comparison",
+                statement:
+                  "Method plus acknowledged limitations beats vague claims of proof.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Source A gives method (control, randomisation) and a limitation.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — Source B offers 'scientifically proven' with no data or method.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — conclusion: A is more reliable; B's claim is unverifiable.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Source A gives method (control, randomisation) and a limitation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Source B offers 'scientifically proven' with no data or method.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — conclusion: A is more reliable; B's claim is unverifiable.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "A is more credible; B makes an unverifiable absolute claim.",
-            commonErrors: ["Assuming 'scientifically proven' equals scientific evidence."],
+            finalAnswer:
+              "A is more credible; B makes an unverifiable absolute claim.",
+            commonErrors: [
+              "Assuming 'scientifically proven' equals scientific evidence.",
+            ],
             examinerNote: "Comparison must address both sources.",
           },
         },
@@ -825,19 +1435,36 @@ export const lesson12: Lesson = {
               { id: "a", text: "Citing a student's complaint" },
               { id: "b", text: "Using the word 'unfair'" },
               { id: "c", text: "Discussing assessment at all" },
-              { id: "d", text: "Ignoring evidence that exams predict success and omitting alternatives" },
+              {
+                id: "d",
+                text: "Ignoring evidence that exams predict success and omitting alternatives",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Selection bias", statement: "Omitting counter-evidence weakens an argument's reliability." },
+              {
+                kind: "skill",
+                name: "Selection bias",
+                statement:
+                  "Omitting counter-evidence weakens an argument's reliability.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — ignoring contrary studies and alternatives creates one-sided selection.", working: "selection bias", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — ignoring contrary studies and alternatives creates one-sided selection.",
+                working: "selection bias",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** Ignoring evidence that exams predict success and omitting alternatives",
-            commonErrors: ["Focusing on the anecdote rather than the missing counter-evidence."],
+            finalAnswer:
+              "**(d)** Ignoring evidence that exams predict success and omitting alternatives",
+            commonErrors: [
+              "Focusing on the anecdote rather than the missing counter-evidence.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -855,17 +1482,46 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument critique", statement: "Anecdotes without data and unevidenced alternatives weaken arguments." },
+              {
+                kind: "skill",
+                name: "Argument critique",
+                statement:
+                  "Anecdotes without data and unevidenced alternatives weaken arguments.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — weakness 1: only three stories, not representative data.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — weakness 2: no data on how many students benefit or are harmed.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — acknowledges a counter-case but does not weigh it.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — proposed alternative is itself unsupported by evidence.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — weakness 1: only three stories, not representative data.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — weakness 2: no data on how many students benefit or are harmed.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — acknowledges a counter-case but does not weigh it.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — proposed alternative is itself unsupported by evidence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Persuasive but weak: anecdotal evidence, no group data, and an unevidenced alternative proposal.",
-            commonErrors: ["Rejecting the claim entirely rather than evaluating evidence quality."],
-            examinerNote: "Must evaluate evidence, not simply agree or disagree.",
+            finalAnswer:
+              "Persuasive but weak: anecdotal evidence, no group data, and an unevidenced alternative proposal.",
+            commonErrors: [
+              "Rejecting the claim entirely rather than evaluating evidence quality.",
+            ],
+            examinerNote:
+              "Must evaluate evidence, not simply agree or disagree.",
           },
         },
         {
@@ -888,13 +1544,29 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence categorisation", statement: "Independent studies and named experts count as stronger evidence than testimonials." },
+              {
+                kind: "skill",
+                name: "Evidence categorisation",
+                statement:
+                  "Independent studies and named experts count as stronger evidence than testimonials.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — two peer-reviewed studies plus one named expert = 3.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — two testimonial sources plus one with no evidence = 3.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — two peer-reviewed studies plus one named expert = 3.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — two testimonial sources plus one with no evidence = 3.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "3 with independent evidence; 3 with testimonials or none.",
+            finalAnswer:
+              "3 with independent evidence; 3 with testimonials or none.",
             commonErrors: ["Counting testimonials as independent evidence."],
             examinerNote: "Answers may be entered in any order.",
           },
@@ -916,10 +1588,21 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Credibility checks", statement: "Unnamed study, missing method and conflict of interest are credibility problems." },
+              {
+                kind: "skill",
+                name: "Credibility checks",
+                statement:
+                  "Unnamed study, missing method and conflict of interest are credibility problems.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — unnamed study, no method, employer sells product = 3 problems.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — unnamed study, no method, employer sells product = 3 problems.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Missing the conflict of interest."],
@@ -934,7 +1617,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "What evidence does it provide, and does the method match the claim?" },
+              {
+                id: "a",
+                text: "What evidence does it provide, and does the method match the claim?",
+              },
               { id: "b", text: "Does it use impressive vocabulary?" },
               { id: "c", text: "Is it the longest source available?" },
               { id: "d", text: "Does it agree with what I already believe?" },
@@ -943,13 +1629,27 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Source questions", statement: "Who / purpose / evidence / method-match are core credibility checks." },
+              {
+                kind: "skill",
+                name: "Source questions",
+                statement:
+                  "Who / purpose / evidence / method-match are core credibility checks.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — evidence quality and method-claim fit are the strongest checks.", working: "evidence/method", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — evidence quality and method-claim fit are the strongest checks.",
+                working: "evidence/method",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** What evidence does it provide, and does the method match the claim?",
-            commonErrors: ["Judging by agreement or appearance rather than evidence."],
+            finalAnswer:
+              "**(a)** What evidence does it provide, and does the method match the claim?",
+            commonErrors: [
+              "Judging by agreement or appearance rather than evidence.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -965,28 +1665,103 @@ export const lesson12: Lesson = {
           },
           stem: "Read the sources and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Rank the three sources from most to least reliable.", marks: 2 },
-            { label: "b", prompt: "Give one strength and one weakness of the university study.", marks: 2 },
-            { label: "c", prompt: "Why is the magazine article less reliable than it appears?", marks: 2 },
-            { label: "d", prompt: "Write an 80-100 word conclusion about what can reasonably be claimed.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Rank the three sources from most to least reliable.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Give one strength and one weakness of the university study.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Why is the magazine article less reliable than it appears?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write an 80-100 word conclusion about what can reasonably be claimed.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence synthesis", statement: "Rank credibility, assess method and state cautious conclusions." },
+              {
+                kind: "skill",
+                name: "Evidence synthesis",
+                statement:
+                  "Rank credibility, assess method and state cautious conclusions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — ranking: university study, magazine, company blog.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — justified by evidence type and independence.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — strength: large sample of 500 and stated limitation.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — weakness: limited age range (20-35).", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — repeats company claim without independent verification.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — relies on one testimonial rather than data.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion states modest, limited evidence for adults only.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — conclusion is evidence-based and appropriately cautious.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — ranking: university study, magazine, company blog.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — justified by evidence type and independence.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — strength: large sample of 500 and stated limitation.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — weakness: limited age range (20-35).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — repeats company claim without independent verification.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — relies on one testimonial rather than data.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion states modest, limited evidence for adults only.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — conclusion is evidence-based and appropriately cautious.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Most reliable: study; least: blog/magazine. Modest benefit shown for adults 20-35 only; claims of 40% are unsupported.",
-            commonErrors: ["Treating the magazine as reliable because it is a magazine."],
+            finalAnswer:
+              "Most reliable: study; least: blog/magazine. Modest benefit shown for adults 20-35 only; claims of 40% are unsupported.",
+            commonErrors: [
+              "Treating the magazine as reliable because it is a magazine.",
+            ],
             examinerNote: "(d) must be cautious and evidence-based.",
           },
         },
@@ -1006,20 +1781,37 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "It has no effect on credibility" },
               { id: "b", text: "It makes the source less credible" },
-              { id: "c", text: "It generally increases credibility by showing honesty" },
+              {
+                id: "c",
+                text: "It generally increases credibility by showing honesty",
+              },
               { id: "d", text: "It proves the claim is false" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Honest limitation", statement: "Acknowledging limitations signals balanced, trustworthy reporting." },
+              {
+                kind: "skill",
+                name: "Honest limitation",
+                statement:
+                  "Acknowledging limitations signals balanced, trustworthy reporting.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — admitting limits suggests the writer is not overstating claims.", working: "honesty", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — admitting limits suggests the writer is not overstating claims.",
+                working: "honesty",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** It generally increases credibility by showing honesty",
-            commonErrors: ["Assuming admitting weakness automatically means the claim is wrong."],
+            finalAnswer:
+              "**(c)** It generally increases credibility by showing honesty",
+            commonErrors: [
+              "Assuming admitting weakness automatically means the claim is wrong.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },

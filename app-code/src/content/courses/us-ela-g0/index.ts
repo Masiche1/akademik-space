@@ -14,7 +14,8 @@ export const usElaG0: Course = {
   shortTitle: "ELA K",
   grade: "Kindergarten",
   framework: "Common Core State Standards for English Language Arts",
-  description: "Ask and answer questions, retell stories, identify key details, compare characters, write opinion/narrative/informative pieces, and build conventions and vocabulary.",
+  description:
+    "Ask and answer questions, retell stories, identify key details, compare characters, write opinion/narrative/informative pieces, and build conventions and vocabulary.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "ela", grade: 0 },
 };

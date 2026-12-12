@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "apcab-u2",
   code: "2",
   title: "Differentiation",
-  description: "Compute derivatives from definitions and rules, apply the chain rule, and differentiate implicit and inverse functions.",
+  description:
+    "Compute derivatives from definitions and rules, apply the chain rule, and differentiate implicit and inverse functions.",
   lessons: [lesson21, lesson22, lesson23],
 };

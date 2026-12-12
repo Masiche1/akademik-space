@@ -295,12 +295,14 @@ export const lesson105: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Different audiences understand different levels of detail and jargon.",
+                reasoning:
+                  "Different audiences understand different levels of detail and jargon.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. technical terms for teachers vs everyday examples for the public.",
+                reasoning:
+                  "e.g. technical terms for teachers vs everyday examples for the public.",
                 marks: 1,
                 markCode: "M",
               },
@@ -345,7 +347,8 @@ export const lesson105: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Synthesis integrates findings, not just summarises.",
+                reasoning:
+                  "Synthesis integrates findings, not just summarises.",
                 marks: 1,
                 markCode: "M",
               },
@@ -386,7 +389,8 @@ export const lesson105: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "Learning gained + assumptions challenged / limitations",
+            finalAnswer:
+              "Learning gained + assumptions challenged / limitations",
           },
         },
         {
@@ -426,7 +430,8 @@ export const lesson105: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Visuals make data memorable and support spoken points.",
+                reasoning:
+                  "Visuals make data memorable and support spoken points.",
                 marks: 1,
                 markCode: "M",
               },
@@ -452,17 +457,20 @@ export const lesson105: Lesson = {
             ],
             steps: [
               {
-                reasoning: "It shows you understand the scope of your evidence.",
+                reasoning:
+                  "It shows you understand the scope of your evidence.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "It helps readers judge how far conclusions can be generalised.",
+                reasoning:
+                  "It helps readers judge how far conclusions can be generalised.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Hiding weaknesses would damage trust if discovered.",
+                reasoning:
+                  "Hiding weaknesses would damage trust if discovered.",
                 marks: 1,
                 markCode: "A",
               },
@@ -488,12 +496,14 @@ export const lesson105: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Signposting tells the audience where you are in the argument.",
+                reasoning:
+                  "Signposting tells the audience where you are in the argument.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. 'My research question was... Now I'll present my key findings.'",
+                reasoning:
+                  "e.g. 'My research question was... Now I'll present my key findings.'",
                 marks: 1,
                 markCode: "M",
               },
@@ -519,22 +529,26 @@ export const lesson105: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Hook: a striking statistic about school meals or food emissions.",
+                reasoning:
+                  "Hook: a striking statistic about school meals or food emissions.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Evidence: research findings with costs/benefits for the school.",
+                reasoning:
+                  "Evidence: research findings with costs/benefits for the school.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Address counter-argument: cost, student resistance, alternatives.",
+                reasoning:
+                  "Address counter-argument: cost, student resistance, alternatives.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Call to action: specific request to fund a one-term pilot.",
+                reasoning:
+                  "Call to action: specific request to fund a one-term pilot.",
                 marks: 1,
                 markCode: "A",
               },
@@ -605,12 +619,14 @@ export const lesson105: Lesson = {
             ],
             steps: [
               {
-                reasoning: "It can honestly assess what was learned and what went wrong.",
+                reasoning:
+                  "It can honestly assess what was learned and what went wrong.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "It allows comparison between intended and actual outcomes.",
+                reasoning:
+                  "It allows comparison between intended and actual outcomes.",
                 marks: 1,
                 markCode: "M",
               },
@@ -655,7 +671,8 @@ export const lesson105: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Specific honest limitations score better than denials or bluffing.",
+                reasoning:
+                  "Specific honest limitations score better than denials or bluffing.",
                 marks: 1,
                 markCode: "A",
               },
@@ -701,12 +718,14 @@ export const lesson105: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Shows genuine learning rather than a summary of findings.",
+                reasoning:
+                  "Shows genuine learning rather than a summary of findings.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Assumption→evidence→changed thinking→limitations→learning",
+            finalAnswer:
+              "Assumption→evidence→changed thinking→limitations→learning",
           },
         },
       ],

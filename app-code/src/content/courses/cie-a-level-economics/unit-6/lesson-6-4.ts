@@ -366,7 +366,8 @@ export const lesson64: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Gap widens by 5 − 2.5 = 2.5% of potential output per year.",
+                reasoning:
+                  "Gap widens by 5 − 2.5 = 2.5% of potential output per year.",
                 marks: 1,
                 markCode: "M",
               },
@@ -383,7 +384,10 @@ export const lesson64: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Government-funded vocational training and R&D subsidies" },
+              {
+                id: "a",
+                text: "Government-funded vocational training and R&D subsidies",
+              },
               { id: "b", text: "Deregulation of markets" },
               { id: "c", text: "Lower income tax rates" },
               { id: "d", text: "Privatisation of state enterprises" },
@@ -425,12 +429,14 @@ export const lesson64: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Initial productivity = 500/50 = 10 units per worker.",
+                reasoning:
+                  "Initial productivity = 500/50 = 10 units per worker.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "New productivity = 600/50 = 12; % rise = (12−10)/10 = 20%.",
+                reasoning:
+                  "New productivity = 600/50 = 12; % rise = (12−10)/10 = 20%.",
                 marks: 1,
                 markCode: "M",
               },
@@ -778,7 +784,10 @@ export const lesson64: Lesson = {
             choices: [
               { id: "a", text: "a period of steady growth" },
               { id: "b", text: "the point of full employment always" },
-              { id: "c", text: "the point of highest output before a downturn" },
+              {
+                id: "c",
+                text: "the point of highest output before a downturn",
+              },
               { id: "d", text: "the lowest point of the cycle" },
             ],
             correctChoiceId: "c",
@@ -833,7 +842,10 @@ export const lesson64: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "unemployment must fall permanently to zero" },
-              { id: "b", text: "a positive output gap and inflationary pressure emerge" },
+              {
+                id: "b",
+                text: "a positive output gap and inflationary pressure emerge",
+              },
               { id: "c", text: "the price level must fall" },
               { id: "d", text: "LRAS shifts left automatically" },
             ],
@@ -874,7 +886,8 @@ export const lesson64: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Output = 1000 × 1.05² = 1000 × 1.1025 = $1,102.5bn.",
+                reasoning:
+                  "Output = 1000 × 1.05² = 1000 × 1.1025 = $1,102.5bn.",
                 marks: 1,
                 markCode: "M",
               },
@@ -896,7 +909,10 @@ export const lesson64: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "a sudden change in production costs or productive capacity" },
+              {
+                id: "a",
+                text: "a sudden change in production costs or productive capacity",
+              },
               { id: "b", text: "a currency appreciation" },
               { id: "c", text: "a cut in income tax" },
               { id: "d", text: "a rise in consumer spending" },

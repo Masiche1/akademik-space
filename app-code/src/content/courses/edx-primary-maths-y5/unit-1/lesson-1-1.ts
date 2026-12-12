@@ -32,6 +32,24 @@ export const lesson71: Lesson = {
           {
             heading: "Up to a million",
             body: "New places: **hundred thousands** and **millions**. 483 920 = 4 hundred-thousands + 8 ten-thousands + 3 thousands + 9 hundreds + 2 tens. Read in groups of three: 'four hundred and eighty-three thousand, nine hundred and twenty'. 1 000 000 = one million.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Place value of 483 920",
+                  columns: [
+                    "Hundred-thousands",
+                    "Ten-thousands",
+                    "Thousands",
+                    "Hundreds",
+                    "Tens",
+                    "Ones",
+                  ],
+                  rows: [["4", "8", "3", "9", "2", "0"]],
+                },
+              ],
+              caption: "Each digit's value depends on its place.",
+            },
           },
           {
             heading: "Ordering big numbers",
@@ -53,6 +71,22 @@ export const lesson71: Lesson = {
           problem:
             "Write 'two hundred and five thousand, six hundred' in digits.",
           solution: "205 600.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Breaking the number down",
+                columns: ["Part", "Value"],
+                rows: [
+                  ["Two hundred thousand", "200 000"],
+                  ["Five thousand", "5 000"],
+                  ["Six hundred", "600"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "$200\\,000 + 5\\,000 + 600 = 205\\,600$",
+          },
         },
       },
       questions: [
@@ -244,6 +278,69 @@ export const lesson71: Lesson = {
             commonErrors: ["Putting 1 000 000 before 999 999."],
           },
         },
+        {
+          id: "edpm5-u1-pv-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the highest two place-value digits of four numbers. Which number is the largest?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Highest place values",
+                columns: [
+                  "Number",
+                  "Hundred-thousands digit",
+                  "Ten-thousands digit",
+                ],
+                rows: [
+                  ["84 320", "8", "4"],
+                  ["48 203", "4", "8"],
+                  ["80 432", "8", "0"],
+                  ["28 340", "2", "8"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "48 203" },
+              { id: "b", text: "80 432" },
+              { id: "c", text: "84 320" },
+              { id: "d", text: "28 340" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing numbers",
+                statement:
+                  "Compare the highest place first; if equal, compare the next place.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Hundred-thousands digits: 8, 4, 8, 2 — eliminate 48 203 and 28 340.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Between 84 320 and 80 432 (both 8), ten-thousands 4 > 0, so 84 320 is largest.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** 84 320",
+            commonErrors: [
+              "Choosing 48 203 because its ten-thousands digit 8 is bigger — the hundred-thousands digit matters more.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -255,6 +352,38 @@ export const lesson71: Lesson = {
           {
             heading: "Below zero",
             body: "Negative numbers are below 0: -1, -2, -3... Used for temperatures below freezing, bank overdrafts, depths below sea level. On a number line they go left of 0. **-5 < -2** because -5 is further below zero — the 'bigger' the digits, the smaller the value when negative.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-7, 5], y: [-1.6, 1.6] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-6, 0],
+                    [4, 0],
+                  ],
+                },
+                {
+                  t: "point",
+                  at: [-5, 0],
+                  label: "-5",
+                  labelOffset: [0, -0.8],
+                },
+                {
+                  t: "point",
+                  at: [-2, 0],
+                  label: "-2",
+                  labelOffset: [0, -0.8],
+                },
+                { t: "point", at: [0, 0], label: "0", labelOffset: [0, -0.8] },
+                { t: "point", at: [2, 0], label: "2", labelOffset: [0, 0.8] },
+                { t: "point", at: [4, 0], label: "4", labelOffset: [0, 0.8] },
+              ],
+              caption:
+                "On a number line, negatives are to the left of 0: $-5 < -2 < 0 < 2 < 4$.",
+            },
           },
           {
             heading: "Ordering negatives",
@@ -450,6 +579,77 @@ export const lesson71: Lesson = {
             finalAnswer: "-7 m; -15 m; exactly at sea level (0 m)",
             commonErrors: [
               "Thinking she ends above sea level — -15 + 15 = 0 exactly.",
+            ],
+          },
+        },
+        {
+          id: "edpm5-u1-neg-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows the temperatures recorded at five weather stations. What is the difference between the warmest and the coldest temperature?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-10, 9], y: [-1.6, 1.6] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-9, 0],
+                  [8, 0],
+                ],
+              },
+              {
+                t: "point",
+                at: [-8, 0],
+                label: "-8°C",
+                labelOffset: [0, -0.8],
+              },
+              {
+                t: "point",
+                at: [-3, 0],
+                label: "-3°C",
+                labelOffset: [0, -0.8],
+              },
+              { t: "point", at: [0, 0], label: "0°C", labelOffset: [0, -0.8] },
+              { t: "point", at: [4, 0], label: "4°C", labelOffset: [0, 0.8] },
+              { t: "point", at: [7, 0], label: "7°C", labelOffset: [0, 0.8] },
+            ],
+            caption: "Temperatures at five weather stations (°C).",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Difference", answer: 15, tolerance: 0, unit: "°C" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Difference through zero",
+                statement: "Warmest − coldest = 7 − (−8) = 7 + 8 = 15.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the number line, warmest = 7°C and coldest = −8°C.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Difference = 7 − (−8) = 15°C (count through zero: 7 + 8).",
+                working: "7 + 8 = 15",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "15°C",
+            commonErrors: [
+              "Answering −1 (7 − 8) — forgetting that subtracting a negative adds.",
             ],
           },
         },

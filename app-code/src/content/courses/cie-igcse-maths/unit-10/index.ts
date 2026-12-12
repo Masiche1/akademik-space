@@ -7,6 +7,7 @@ export const unit10: Unit = {
   id: "ciem-u10",
   code: "10",
   title: "Statistics",
-  description: "Averages and data presentation, grouped data, cumulative frequency and scatter diagrams.",
+  description:
+    "Averages and data presentation, grouped data, cumulative frequency and scatter diagrams.",
   lessons: [lesson101, lesson102, lesson103],
 };

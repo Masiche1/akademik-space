@@ -413,7 +413,11 @@ export const lesson48: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "The standard presentation structure.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The standard presentation structure.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Hook→context→analysis→evaluation→conclusion",
             commonErrors: ["Putting the conclusion first."],
@@ -440,7 +444,8 @@ export const lesson48: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Verbatim reading kills engagement and wastes the visual channel.",
+                reasoning:
+                  "Verbatim reading kills engagement and wastes the visual channel.",
                 marks: 1,
                 markCode: "A",
               },
@@ -514,7 +519,8 @@ export const lesson48: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Running over risks cutting off evaluation/judgement.",
+                reasoning:
+                  "Running over risks cutting off evaluation/judgement.",
                 marks: 1,
                 markCode: "M",
               },
@@ -524,7 +530,8 @@ export const lesson48: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Practice improves pace, signposting and confidence.",
+                reasoning:
+                  "Practice improves pace, signposting and confidence.",
                 marks: 1,
                 markCode: "A",
               },
@@ -550,17 +557,20 @@ export const lesson48: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Hook: striking statistic or image (e.g. '8 million tonnes enter oceans yearly').",
+                reasoning:
+                  "Hook: striking statistic or image (e.g. '8 million tonnes enter oceans yearly').",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Signpost 1: transitions into analysis ('First, consider who produces the plastic').",
+                reasoning:
+                  "Signpost 1: transitions into analysis ('First, consider who produces the plastic').",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Signpost 2: transitions into evaluation ('On the other hand, bans have costs').",
+                reasoning:
+                  "Signpost 2: transitions into evaluation ('On the other hand, bans have costs').",
                 marks: 1,
                 markCode: "M",
               },
@@ -955,7 +965,11 @@ export const lesson48: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Externality = spillover cost/benefit.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Externality = spillover cost/benefit.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Cost/benefit on third parties",
             commonErrors: ["Confusing with a market price."],
@@ -982,7 +996,8 @@ export const lesson48: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Scale shows urban poverty is a major global issue needing services/infrastructure.",
+                reasoning:
+                  "Scale shows urban poverty is a major global issue needing services/infrastructure.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1061,7 +1076,8 @@ export const lesson48: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "e.g. phone refurbishment or plastic recycling loops.",
+                reasoning:
+                  "e.g. phone refurbishment or plastic recycling loops.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1092,22 +1108,26 @@ export const lesson48: Lesson = {
             ],
             steps: [
               {
-                reasoning: "For security: surveillance/interception can prevent attacks.",
+                reasoning:
+                  "For security: surveillance/interception can prevent attacks.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: mass surveillance chills freedoms and can be abused.",
+                reasoning:
+                  "Against: mass surveillance chills freedoms and can be abused.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Complicating: threats are globalised; cooperation needs trust.",
+                reasoning:
+                  "Complicating: threats are globalised; cooperation needs trust.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: proportionate, legally bounded measures balance both.",
+                reasoning:
+                  "Judgement: proportionate, legally bounded measures balance both.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1495,7 +1515,11 @@ export const lesson48: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Climate→food→migration is a documented chain.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Climate→food→migration is a documented chain.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Climate → food insecurity → migration",
             commonErrors: ["Treating issues as isolated boxes."],
@@ -1522,7 +1546,8 @@ export const lesson48: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "e.g. poverty → poor health → lower earnings → deeper poverty.",
+                reasoning:
+                  "e.g. poverty → poor health → lower earnings → deeper poverty.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1549,9 +1574,7 @@ export const lesson48: Lesson = {
                 statement: "Sum of cross-issue effects.",
               },
             ],
-            steps: [
-              { reasoning: "10 - 4 - 3 = +3.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "10 - 4 - 3 = +3.", marks: 1, markCode: "A" }],
             finalAnswer: "+3",
             commonErrors: ["Ignoring negative cross-impacts."],
           },
@@ -1573,9 +1596,7 @@ export const lesson48: Lesson = {
                 statement: "Issues x links each.",
               },
             ],
-            steps: [
-              { reasoning: "3 x 2 = 6 links.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "3 x 2 = 6 links.", marks: 1, markCode: "A" }],
             finalAnswer: "6",
             commonErrors: ["Counting issues instead of links."],
           },
@@ -1596,17 +1617,20 @@ export const lesson48: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Real issues interact — solving one can worsen another.",
+                reasoning:
+                  "Real issues interact — solving one can worsen another.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. boosting food production raises water stress/emissions.",
+                reasoning:
+                  "e.g. boosting food production raises water stress/emissions.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Interconnected analysis reveals unintended consequences.",
+                reasoning:
+                  "Interconnected analysis reveals unintended consequences.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1632,29 +1656,35 @@ export const lesson48: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Loop 1 e.g. outbreak → lockdowns → economic harm → weaker health systems → worse outbreak.",
+                reasoning:
+                  "Loop 1 e.g. outbreak → lockdowns → economic harm → weaker health systems → worse outbreak.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Loop 2 e.g. vaccine inequity → variants emerge → renewed outbreaks everywhere.",
+                reasoning:
+                  "Loop 2 e.g. vaccine inequity → variants emerge → renewed outbreaks everywhere.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Leverage point: e.g. global vaccine coordination or early surveillance.",
+                reasoning:
+                  "Leverage point: e.g. global vaccine coordination or early surveillance.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Shows how loops connect health, economy and governance.",
+                reasoning:
+                  "Shows how loops connect health, economy and governance.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Interconnected loops (health-economy, equity-variants) with leverage points like global vaccine coordination.",
-            commonErrors: ["Describing pandemic facts without system structure."],
+            commonErrors: [
+              "Describing pandemic facts without system structure.",
+            ],
           },
         },
       ],

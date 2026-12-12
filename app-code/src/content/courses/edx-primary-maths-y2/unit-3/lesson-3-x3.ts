@@ -344,6 +344,50 @@ export const exam33: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u3-x3-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the coins in Sam's money box. How much money does Sam have altogether?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Coin", "Value"],
+                rows: [
+                  ["10p coin", "10p"],
+                  ["5p coin", "5p"],
+                  ["2p coin", "2p"],
+                  ["1p coin", "1p"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 18, unit: "p" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Money",
+                statement: "10 + 5 + 2 + 1 = 18p.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add all the coin values: 10 + 5 + 2 + 1 = 18.",
+                working: "18p",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 18p.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "18p",
+            commonErrors: ["Answering 18521 — writing digits side by side."],
+          },
+        },
       ],
     },
   ],

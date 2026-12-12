@@ -12,5 +12,5 @@ export const ibVaSl1: Course = {
   description:
     "Studio practice across drawing, colour, form and mixed media; critical and contextual studies of artworks; and the analytical and reflective skills that support the comparative study and exhibition components of the DP visual arts course.",
   units: [unit1, unit2, unit3],
-  ib: {"subject":"visual-arts","level":"sl","year":1},
+  ib: { subject: "visual-arts", level: "sl", year: 1 },
 };

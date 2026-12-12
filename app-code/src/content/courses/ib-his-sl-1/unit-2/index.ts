@@ -8,6 +8,7 @@ export const unit2: Unit = {
   id: "his-u2",
   code: "2",
   title: "Interwar Period and World War II",
-  description: "Examine the crisis of the interwar years, the rise of fascism, the expansion that triggered WWII, and the war's major campaigns and consequences.",
+  description:
+    "Examine the crisis of the interwar years, the rise of fascism, the expansion that triggered WWII, and the war's major campaigns and consequences.",
   lessons: [lesson21, lesson22, lesson23, lesson24],
 };

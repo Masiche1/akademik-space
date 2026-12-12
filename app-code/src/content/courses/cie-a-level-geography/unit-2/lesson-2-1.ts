@@ -249,9 +249,20 @@ export const lesson521: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "HDI", statement: "A composite of health, education and income indicators." },
+              {
+                kind: "definition",
+                name: "HDI",
+                statement:
+                  "A composite of health, education and income indicators.",
+              },
             ],
-            steps: [{ reasoning: "Income is the third HDI dimension.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning: "Income is the third HDI dimension.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Income",
           },
         },
@@ -269,11 +280,26 @@ export const lesson521: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "HDI calculation", statement: "Average the component scores; HDI runs from 0 to 1." },
+              {
+                kind: "skill",
+                name: "HDI calculation",
+                statement:
+                  "Average the component scores; HDI runs from 0 to 1.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "(0.80 + 0.70 + 0.60) / 3 = 0.70.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "0.80 - 0.60 = 0.20.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "(0.80 + 0.70 + 0.60) / 3 = 0.70.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "0.80 - 0.60 = 0.20.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 0.70; b) 0.20",
             commonErrors: ["Adding scores without dividing by three."],
@@ -287,7 +313,10 @@ export const lesson521: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Structural relationships that disadvantage poorer countries" },
+              {
+                id: "a",
+                text: "Structural relationships that disadvantage poorer countries",
+              },
               { id: "b", text: "Equal trade between all countries" },
               { id: "c", text: "Universal rejection of technology" },
               { id: "d", text: "A lack of natural resources only" },
@@ -296,10 +325,23 @@ export const lesson521: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Dependency theory", statement: "Unequal economic relationships reproduce underdevelopment." },
+              {
+                kind: "principle",
+                name: "Dependency theory",
+                statement:
+                  "Unequal economic relationships reproduce underdevelopment.",
+              },
             ],
-            steps: [{ reasoning: "Dependency theory emphasises unequal trade, debt and exploitation.", marks: 1, markCode: "M" }],
-            finalAnswer: "Structural disadvantage in global economic relationships.",
+            steps: [
+              {
+                reasoning:
+                  "Dependency theory emphasises unequal trade, debt and exploitation.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer:
+              "Structural disadvantage in global economic relationships.",
           },
         },
         {
@@ -310,14 +352,35 @@ export const lesson521: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Gini coefficient", statement: "An index of income inequality ranging from perfect equality to perfect inequality." },
+              {
+                kind: "definition",
+                name: "Gini coefficient",
+                statement:
+                  "An index of income inequality ranging from perfect equality to perfect inequality.",
+              },
             ],
             steps: [
-              { reasoning: "It measures the distribution of income within a population.", marks: 1, markCode: "M" },
-              { reasoning: "0 indicates perfect equality and 1 indicates perfect inequality.", marks: 1, markCode: "M" },
-              { reasoning: "Higher values therefore show greater concentration of income.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "It measures the distribution of income within a population.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "0 indicates perfect equality and 1 indicates perfect inequality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Higher values therefore show greater concentration of income.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Gini measures income inequality; higher values mean greater inequality.",
+            finalAnswer:
+              "Gini measures income inequality; higher values mean greater inequality.",
             commonErrors: ["Treating a higher Gini as more equality."],
           },
         },
@@ -329,18 +392,36 @@ export const lesson521: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Permanent dependence on former colonial powers" },
+              {
+                id: "a",
+                text: "Permanent dependence on former colonial powers",
+              },
               { id: "b", text: "Avoidance of all technology" },
               { id: "c", text: "A fixed population with no urban growth" },
-              { id: "d", text: "Economic growth and progressive structural change" },
+              {
+                id: "d",
+                text: "Economic growth and progressive structural change",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Modernisation theory", statement: "Development follows economic growth and structural transformation." },
+              {
+                kind: "principle",
+                name: "Modernisation theory",
+                statement:
+                  "Development follows economic growth and structural transformation.",
+              },
             ],
-            steps: [{ reasoning: "Modernisation theory sees development as progressive economic change.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Modernisation theory sees development as progressive economic change.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Economic growth and structural change.",
           },
         },
@@ -358,11 +439,26 @@ export const lesson521: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Poverty calculation", statement: "Divide poor population by total population and subtract from the total." },
+              {
+                kind: "skill",
+                name: "Poverty calculation",
+                statement:
+                  "Divide poor population by total population and subtract from the total.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "450000 / 3000000 x 100 = 15%.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "3000000 - 450000 = 2550000 people.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "450000 / 3000000 x 100 = 15%.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "3000000 - 450000 = 2550000 people.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 15%; b) 2550000",
             commonErrors: ["Using 450,000 as the total population."],
@@ -376,15 +472,41 @@ export const lesson521: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Development theories", statement: "Modernisation stresses internal growth; dependency stresses external exploitation." },
+              {
+                kind: "comparison",
+                name: "Development theories",
+                statement:
+                  "Modernisation stresses internal growth; dependency stresses external exploitation.",
+              },
             ],
             steps: [
-              { reasoning: "Modernisation theory sees all countries progressing through similar stages.", marks: 1, markCode: "M" },
-              { reasoning: "Dependency theory sees core countries benefiting from peripheral underdevelopment.", marks: 1, markCode: "M" },
-              { reasoning: "Evidence such as unequal trade supports dependency, while successful growth supports modernisation.", marks: 1, markCode: "A" },
-              { reasoning: "A balanced conclusion recognises that both explain different contexts.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Modernisation theory sees all countries progressing through similar stages.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Dependency theory sees core countries benefiting from peripheral underdevelopment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evidence such as unequal trade supports dependency, while successful growth supports modernisation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A balanced conclusion recognises that both explain different contexts.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The theories offer contrasting internal-growth and external-exploitation explanations; both have explanatory value.",
+            finalAnswer:
+              "The theories offer contrasting internal-growth and external-exploitation explanations; both have explanatory value.",
             commonErrors: ["Treating the theories as identical."],
           },
         },
@@ -405,9 +527,21 @@ export const lesson521: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Core-periphery", statement: "Developed core regions interact unequally with dependent peripheral regions." },
+              {
+                kind: "definition",
+                name: "Core-periphery",
+                statement:
+                  "Developed core regions interact unequally with dependent peripheral regions.",
+              },
             ],
-            steps: [{ reasoning: "The periphery supplies resources and markets while remaining less developed.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "The periphery supplies resources and markets while remaining less developed.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Less developed, dependent regions.",
           },
         },
@@ -422,10 +556,19 @@ export const lesson521: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "GDP per capita", statement: "GDP per capita = GDP / population." },
+              {
+                kind: "skill",
+                name: "GDP per capita",
+                statement: "GDP per capita = GDP / population.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "360000000000 / 30000000 = 12000 USD.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "360000000000 / 30000000 = 12000 USD.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "12000 USD",
             commonErrors: ["Dividing population by GDP."],
@@ -439,17 +582,49 @@ export const lesson521: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Development measurement", statement: "Development is multidimensional, so single indicators are incomplete." },
+              {
+                kind: "principle",
+                name: "Development measurement",
+                statement:
+                  "Development is multidimensional, so single indicators are incomplete.",
+              },
             ],
             steps: [
-              { reasoning: "GDP per capita provides a simple income comparison.", marks: 1, markCode: "M" },
-              { reasoning: "It ignores health, education, inequality and environmental quality.", marks: 1, markCode: "M" },
-              { reasoning: "HDI and other indicators provide a broader picture.", marks: 1, markCode: "M" },
-              { reasoning: "Context and data quality also affect interpretation.", marks: 1, markCode: "A" },
-              { reasoning: "It is useful but insufficient alone.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "GDP per capita provides a simple income comparison.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It ignores health, education, inequality and environmental quality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "HDI and other indicators provide a broader picture.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Context and data quality also affect interpretation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "It is useful but insufficient alone.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "GDP per capita is useful but incomplete because development includes wellbeing and inequality.",
-            commonErrors: ["Treating income as the only development dimension."],
+            finalAnswer:
+              "GDP per capita is useful but incomplete because development includes wellbeing and inequality.",
+            commonErrors: [
+              "Treating income as the only development dimension.",
+            ],
           },
         },
         {
@@ -469,9 +644,20 @@ export const lesson521: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Gini interpretation", statement: "Higher Gini values indicate greater inequality." },
+              {
+                kind: "definition",
+                name: "Gini interpretation",
+                statement: "Higher Gini values indicate greater inequality.",
+              },
             ],
-            steps: [{ reasoning: "0.68 is much higher than 0.25 on the inequality scale.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "0.68 is much higher than 0.25 on the inequality scale.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "The country with 0.68",
           },
         },
@@ -483,14 +669,35 @@ export const lesson521: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Inequality scale", statement: "Inequality can occur inside countries or between different countries." },
+              {
+                kind: "comparison",
+                name: "Inequality scale",
+                statement:
+                  "Inequality can occur inside countries or between different countries.",
+              },
             ],
             steps: [
-              { reasoning: "Within-country inequality compares groups inside one nation.", marks: 1, markCode: "M" },
-              { reasoning: "Between-country inequality compares average conditions across nations.", marks: 1, markCode: "M" },
-              { reasoning: "Both can coexist and require different policy responses.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Within-country inequality compares groups inside one nation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Between-country inequality compares average conditions across nations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both can coexist and require different policy responses.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Within-country inequality is internal; between-country inequality compares nations.",
+            finalAnswer:
+              "Within-country inequality is internal; between-country inequality compares nations.",
             commonErrors: ["Using the terms interchangeably."],
           },
         },

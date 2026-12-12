@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson153: Lesson = {
   id: "edps5-u1-lesson-1-3",
@@ -31,10 +32,12 @@ export const lesson153: Lesson = {
           {
             heading: "Classification keys",
             body: "A **dichotomous key** uses pairs of questions (1a/1b, 2a/2b) to narrow down identification. Each choice leads to the next question or the organism's name.",
+            figure: processFigure([{"title":"A dichotomous key uses pairs of que…","icon":"arrow-right"},{"title":"Each choice leads to the next quest…","icon":"flask"}], { caption: "Classification keys" }),
           },
           {
             heading: "Hierarchy",
             body: "Organisms classified into **kingdom → phylum → class → order → family → genus → species**. Binomial names: *Homo sapiens* (humans), *Panthera leo* (lions).",
+            figure: processFigure([{"title":"Organisms classified into kingdom →…","icon":"arrow-right"},{"title":"Binomial names: *Homo sapiens* (hum…","icon":"flask"}], { caption: "Hierarchy" }),
           },
         ],
         keyFormulas: [
@@ -49,6 +52,7 @@ export const lesson153: Lesson = {
           problem:
             "Use a key: 1a has backbone → go to 2; 1b no backbone → insects. Organism has backbone. What next?",
           solution: "Go to question 2 to narrow down vertebrate group.",
+          figure: acctTable(["Key point"], [["Go to question 2 to narrow down vertebrate group."]], { caption: "Use a key: 1a has backbone → go to 2; 1b no backbone → insects. Organ…" }),
         },
       },
       questions: [
@@ -196,10 +200,12 @@ export const lesson153: Lesson = {
           {
             heading: "Natural selection",
             body: "**Variation** exists in populations. **Selection pressure** (predators, environment, food) favours individuals with helpful traits. Over generations, helpful traits become more common — **evolution**.",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Natural selection", arrowLabel: "energy" }),
           },
           {
             heading: "Examples",
             body: "Peppered moths changed colour during Industrial Revolution. Antibiotic-resistant bacteria evolved. Darwin's finches developed different beak shapes for different foods on Galápagos.",
+            figure: acctTable(["Key point"], [["Peppered moths changed colour during Industrial Revolution."],["Antibiotic-resistant bacteria evolved."],["Darwin's finches developed different beak shapes for different foods on Galápag…"]], { caption: "Examples" }),
           },
         ],
         keyFormulas: [
@@ -211,6 +217,7 @@ export const lesson153: Lesson = {
           problem: "How did antibiotic resistance evolve?",
           solution:
             "Bacteria with resistance genes survived antibiotics and reproduced, passing resistance to offspring.",
+          figure: acctTable(["Key point"], [["Bacteria with resistance genes survived antibiotics and reproduced, passing res…"]], { caption: "How did antibiotic resistance evolve?" }),
         },
       },
       questions: [
@@ -347,6 +354,42 @@ export const lesson153: Lesson = {
             finalAnswer:
               "Brown rabbits camouflaged on brown soil survive better; white ones eaten; over generations brown trait becomes dominant",
             commonErrors: ["No selection link."],
+          },
+        },
+        {
+          id: "edps5-u1-ev-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Classification Keys and Variation — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

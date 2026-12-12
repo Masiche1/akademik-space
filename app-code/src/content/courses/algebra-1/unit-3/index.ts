@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "alg1-u3",
   code: "3",
   title: "Exponents and Exponential Functions",
-  description: "Build fluency with exponent laws, radicals, exponential growth and decay, and arithmetic and geometric sequences. Students connect symbolic rules to tables and contexts, compare additive and multiplicative change, and represent sequences explicitly and recursively.",
+  description:
+    "Build fluency with exponent laws, radicals, exponential growth and decay, and arithmetic and geometric sequences. Students connect symbolic rules to tables and contexts, compare additive and multiplicative change, and represent sequences explicitly and recursively.",
   lessons: [lesson31, lesson32, lesson33],
 };

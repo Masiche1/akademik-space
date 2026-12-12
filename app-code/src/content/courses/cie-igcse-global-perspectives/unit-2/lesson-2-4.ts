@@ -418,7 +418,8 @@ export const lesson114: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Can seem manipulative; balance with logic and credibility",
+            finalAnswer:
+              "Can seem manipulative; balance with logic and credibility",
           },
         },
         {
@@ -454,7 +455,8 @@ export const lesson114: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Data/costs for policymakers; relevance/stories for students",
+            finalAnswer:
+              "Data/costs for policymakers; relevance/stories for students",
           },
         },
         {
@@ -528,12 +530,9 @@ export const lesson114: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a",
-                text: "Reading the entire project title aloud" },
-              { id: "b",
-                text: "'I will now begin my presentation.'" },
-              { id: "c",
-                text: "'Hello, my name is...'" },
+              { id: "a", text: "Reading the entire project title aloud" },
+              { id: "b", text: "'I will now begin my presentation.'" },
+              { id: "c", text: "'Hello, my name is...'" },
               {
                 id: "d",
                 text: "A striking statistic: 'Our school throws away 40kg of recyclable waste weekly.'",
@@ -587,12 +586,14 @@ export const lesson114: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Evidence: research on attention/learning; ethos via credentials.",
+                reasoning:
+                  "Evidence: research on attention/learning; ethos via credentials.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Counter + pathos: address 'safety contact' concern.",
+                reasoning:
+                  "Counter + pathos: address 'safety contact' concern.",
                 marks: 1,
                 markCode: "M",
               },
@@ -627,7 +628,8 @@ export const lesson114: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Parents: 0.60 x 200 = 120; 0.75 x 120 = 90. Students: 80; 0.80 x 80 = 64.",
+                reasoning:
+                  "Parents: 0.60 x 200 = 120; 0.75 x 120 = 90. Students: 80; 0.80 x 80 = 64.",
                 marks: 1,
                 markCode: "M",
               },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, flowchartFigure, processFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "ciecs-u4-lesson-4-1",
@@ -31,10 +32,28 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Core Python patterns",
+            figure: processFigure(
+              [
+                { title: "Input", subtitle: "Read data with input()", icon: "arrow-right" },
+                { title: "Process", subtitle: "Loop and test with if/for/while", icon: "repeat" },
+                { title: "Output", subtitle: "Print the result with print()", icon: "check-circle" },
+              ],
+              { caption: "The standard Paper 2 program shape: input → processing loop → output." },
+            ),
             body: "Paper 2 tasks typically ask for: input → processing loop → output. Key patterns: counting matches (if inside for), accumulating totals (sum += value), and validating input (while until valid).",
           },
           {
             heading: "Tracing",
+            figure: acctTable(
+              ["Iteration i", "i value", "total after += i"],
+              [
+                ["1", "0", "0"],
+                ["2", "1", "1"],
+                ["3", "2", "3"],
+                ["4", "3", "6"],
+              ],
+              { title: "Trace of: total = 0; for i in range(4): total += i", caption: "Record every variable value per iteration — the final row gives the output." },
+            ),
             body: "When asked what a program outputs, trace variable values line by line — especially loop counters and accumulators. Write each iteration's values explicitly.",
           },
         ],
@@ -51,6 +70,28 @@ export const lesson41: Lesson = {
         workedExample: {
           problem:
             "Write Python to count how many of 10 entered numbers are greater than 50.",
+          figure: flowchartFigure({
+            nodes: [
+              { id: "start", x: 160, y: 10, label: "Start: count = 0" },
+              { id: "loop", x: 160, y: 80, label: "for i in range(10)" },
+              { id: "read", x: 160, y: 150, label: "n = int(input())" },
+              { id: "dec", x: 140, y: 230, label: "n > 50?", diamond: true },
+              { id: "inc", x: 40, y: 330, label: "count += 1" },
+              { id: "end", x: 300, y: 62, label: "print(count)" },
+            ],
+            edges: [
+              { from: "start", to: "loop" },
+              { from: "loop", to: "read" },
+              { from: "read", to: "dec" },
+              { from: "dec", to: "inc", label: "yes" },
+              { from: "inc", to: "loop", label: "next i" },
+              { from: "dec", to: "loop", label: "no" },
+              { from: "loop", to: "end", label: "after 10 iterations" },
+            ],
+            width: 460,
+            height: 500,
+            caption: "Count pattern: the decision diamond guards the count += 1 update.",
+          }),
           solution:
             "count = 0\nfor i in range(10):\n    n = int(input())\n    if n > 50:\n        count += 1\nprint(count)",
         },
@@ -244,7 +285,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "n = 1 prints, then n = 3; n = 3 prints, then n = 5 stops the loop.",
+                reasoning:
+                  "n = 1 prints, then n = 3; n = 3 prints, then n = 5 stops the loop.",
                 marks: 1,
                 markCode: "M",
               },
@@ -276,7 +318,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "i = 0,1,2,3,4; the even values are 0, 2 and 4 — three matches.",
+                reasoning:
+                  "i = 0,1,2,3,4; the even values are 0, 2 and 4 — three matches.",
                 marks: 1,
                 markCode: "M",
               },
@@ -310,12 +353,14 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "if/elif/else comparing n > 0, n == 0, else negative — correct operators.",
+                reasoning:
+                  "if/elif/else comparing n > 0, n == 0, else negative — correct operators.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "print() the matching word inside each branch; correct indentation.",
+                reasoning:
+                  "print() the matching word inside each branch; correct indentation.",
                 marks: 1,
                 markCode: "A",
               },
@@ -348,7 +393,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "else is the alternative branch taken on a false condition.",
+                reasoning:
+                  "else is the alternative branch taken on a false condition.",
                 marks: 1,
                 markCode: "A",
               },
@@ -404,7 +450,8 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Loop 10 times reading an integer input each iteration.",
+                reasoning:
+                  "Loop 10 times reading an integer input each iteration.",
                 marks: 1,
                 markCode: "M",
               },
@@ -414,12 +461,14 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "print(count) after the loop with correct indentation.",
+                reasoning:
+                  "print(count) after the loop with correct indentation.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "count=0; loop 10 inputs; if n%3==0 count+=1; print count",
+            finalAnswer:
+              "count=0; loop 10 inputs; if n%3==0 count+=1; print count",
           },
         },
         {
@@ -430,7 +479,7 @@ export const lesson41: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "print(\"done\")" },
+              { id: "a", text: 'print("done")' },
               { id: "b", text: "i = 0" },
               { id: "c", text: "print(i)" },
               { id: "d", text: "None — indentation does not matter" },
@@ -447,7 +496,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Only the indented print(i) belongs to the loop body.",
+                reasoning:
+                  "Only the indented print(i) belongs to the loop body.",
                 marks: 1,
                 markCode: "A",
               },
@@ -474,7 +524,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Outer loop runs 3 times; inner loop adds 1 twice each time → 3 × 2 = 6.",
+                reasoning:
+                  "Outer loop runs 3 times; inner loop adds 1 twice each time → 3 × 2 = 6.",
                 marks: 1,
                 markCode: "M",
               },
@@ -536,7 +587,8 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning: "for i in range(10, 0, -1): — correct start, stop and step.",
+                reasoning:
+                  "for i in range(10, 0, -1): — correct start, stop and step.",
                 marks: 1,
                 markCode: "M",
               },
@@ -546,7 +598,8 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "A while-loop version with n -= 1 also earns full marks if correct.",
+                reasoning:
+                  "A while-loop version with n -= 1 also earns full marks if correct.",
                 marks: 1,
                 markCode: "A",
               },
@@ -565,12 +618,14 @@ export const lesson41: Lesson = {
               {
                 kind: "technique",
                 name: "Validation loop",
-                statement: "Repeat input until valid using while/flag or break.",
+                statement:
+                  "Repeat input until valid using while/flag or break.",
               },
             ],
             steps: [
               {
-                reasoning: "Set up a loop that repeats until a valid password is entered (e.g. while True or a flag variable).",
+                reasoning:
+                  "Set up a loop that repeats until a valid password is entered (e.g. while True or a flag variable).",
                 marks: 1,
                 markCode: "M",
               },
@@ -580,17 +635,75 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "if password == 'secret': break (or set flag to exit).",
+                reasoning:
+                  "if password == 'secret': break (or set flag to exit).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Print a success message after the loop; correct indentation.",
+                reasoning:
+                  "Print a success message after the loop; correct indentation.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "while True: read password; if == 'secret' break; print success",
+            finalAnswer:
+              "while True: read password; if == 'secret' break; print success",
+          },
+        },
+        {
+          id: "ciecs-u4-py-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The trace table shows a program that prints n then adds 2 while n < 10. (a) What value of n ends the loop? (b) How many times does the loop body execute? (c) What is the last value printed?",
+          figure: acctTable(
+            ["Iteration", "n at test", "n after += 2"],
+            [
+              ["1", "4", "6"],
+              ["2", "6", "8"],
+              ["3", "8", "10"],
+              ["4", "10", "— loop ends"],
+            ],
+            { caption: "Trace of: n = 4; while n < 10: print(n); n += 2" },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 10 },
+              { label: "b", answer: 3 },
+              { label: "c", answer: 10 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "While-loop tracing",
+                statement: "Loop ends when the condition first fails; count body executions.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "n reaches 10, and 10 < 10 is false → loop ends.",
+                marks: 1,
+                markCode: "A",
+                part: "a",
+              },
+              {
+                reasoning: "Body runs for n = 4, 6, 8 → 3 executions.",
+                marks: 1,
+                markCode: "A",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "print(n) runs before the update, so the outputs are 4, 6, 8 — the last value printed is 8.",
+                marks: 1,
+                markCode: "A",
+                part: "c",
+              },
+            ],
+            finalAnswer: "(a) 10; (b) 3; (c) 8",
           },
         },
       ],

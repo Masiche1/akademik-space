@@ -9,6 +9,7 @@ export const unit4: Unit = {
   id: "m0-u4",
   code: "4",
   title: "Subtraction within 10",
-  description: "Represent and solve subtraction problems with differences up to 10.",
+  description:
+    "Represent and solve subtraction problems with differences up to 10.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45],
 };

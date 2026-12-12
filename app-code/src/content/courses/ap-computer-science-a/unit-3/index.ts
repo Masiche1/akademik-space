@@ -10,6 +10,7 @@ export const unit3: Unit = {
   id: "apcsa-u3",
   code: "3",
   title: "Data Structures",
-  description: "Arrays, ArrayLists, 2D arrays, and searching/sorting algorithms in Java.",
+  description:
+    "Arrays, ArrayLists, 2D arrays, and searching/sorting algorithms in Java.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35, lesson36],
 };

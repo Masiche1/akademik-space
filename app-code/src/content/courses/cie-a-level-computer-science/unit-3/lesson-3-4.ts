@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { aLevelCsFlowchart, acctTable, processFigure } from "../figures.ts";
 
 export const lesson144: Lesson = {
   id: "ciealc-u3-lesson-3-4",
@@ -30,10 +31,46 @@ export const lesson144: Lesson = {
         sections: [
           {
             heading: "Variables and control flow",
+            figure: acctTable(
+              ["Construct", "Pseudocode form", "When to use"],
+              [
+                ["Selection", "IF / ELSE IF / ELSE", "Choose one branch by condition"],
+                ["FOR loop", "FOR i = 1 TO n", "Known number of iterations"],
+                ["WHILE loop", "WHILE condition", "Repeat until condition false"],
+                ["BREAK / CONTINUE", "exit / skip iteration", "Emergency loop control"],
+              ],
+              {
+                caption:
+                  "Core control-flow constructs: selection picks a path, iteration repeats it.",
+              },
+            ),
             body: "Variables store data with types (int, float, string, boolean). Selection: IF/ELSE IF/ELSE. Iteration: FOR (known count), WHILE (unknown count), nested loops. BREAK/CONTINUE for loop control.",
           },
           {
             heading: "Functions",
+            figure: processFigure(
+              [
+                {
+                  title: "Call with arguments",
+                  subtitle: "Caller supplies parameter values",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Execute body",
+                  subtitle: "Local variables live in function scope",
+                  icon: "cpu",
+                },
+                {
+                  title: "Return value",
+                  subtitle: "Result handed back to the caller",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                caption:
+                  "Function call flow: arguments in, result out — enables reuse and testing.",
+              },
+            ),
             body: "Functions take parameters, return values. Advantages: reusability, modularity, testability. Scope: local variables inside function vs global.",
           },
         ],
@@ -46,6 +83,19 @@ export const lesson144: Lesson = {
           problem: "Write a function to calculate factorial recursively.",
           solution:
             "FUNCTION factorial(n): IF n <= 1 THEN RETURN 1; ELSE RETURN n * factorial(n-1); ENDIF; ENDFUNCTION.",
+          figure: aLevelCsFlowchart(
+            [
+              { label: "FUNCTION factorial(n)" },
+              { label: "n <= 1?", decision: true },
+              { label: "RETURN 1" },
+              { label: "RETURN n * factorial(n-1)" },
+              { label: "End" },
+            ],
+            {
+              caption:
+                "Recursive factorial: the function calls itself with n-1 until the base case n <= 1.",
+            },
+          ),
         },
       },
       questions: [
@@ -609,6 +659,63 @@ export const lesson144: Lesson = {
               },
             ],
             finalAnswer: "**(c)** Parameter in definition; argument in call",
+          },
+        },
+        {
+          id: "ciealc-u3-ct-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "For the recursive function shown, state (a) the total number of times factorial is called when evaluating factorial(4), and (b) the value returned.",
+          figure: aLevelCsFlowchart(
+            [
+              { label: "FUNCTION factorial(n)" },
+              { label: "n <= 1?", decision: true },
+              { label: "RETURN 1" },
+              { label: "RETURN n * factorial(n-1)" },
+              { label: "End" },
+            ],
+            {
+              caption:
+                "Each recursive call passes n-1 until the base case n <= 1 is reached.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 4 },
+              { label: "b", answer: 24 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Recursion trace",
+                statement: "Count calls down to the base case, then unwind.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Calls: factorial(4), (3), (2), (1) — 4 calls before the base case returns.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "4 × 3 × 2 × 1 = 24.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Identifying n <= 1 as the base case that stops the recursion.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) 4 calls   (b) 24",
           },
         },
       ],

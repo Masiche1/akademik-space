@@ -245,7 +245,10 @@ export const lesson52: Lesson = {
             choices: [
               { id: "a", text: "The White Army command" },
               { id: "b", text: "The Bolshevik government after October 1917" },
-              { id: "c", text: "The temporary government formed after the Tsar fell" },
+              {
+                id: "c",
+                text: "The temporary government formed after the Tsar fell",
+              },
               { id: "d", text: "The Tsar's personal council" },
             ],
             correctChoiceId: "c",
@@ -265,7 +268,8 @@ export const lesson52: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** The temporary government formed after the Tsar fell",
+            finalAnswer:
+              "**(c)** The temporary government formed after the Tsar fell",
             commonErrors: ["Confusing with Sovnarkom."],
           },
         },
@@ -279,7 +283,10 @@ export const lesson52: Lesson = {
             choices: [
               { id: "a", text: "The workers' council in Petrograd" },
               { id: "b", text: "The secret police force" },
-              { id: "c", text: "The Council of People's Commissars — Bolshevik government" },
+              {
+                id: "c",
+                text: "The Council of People's Commissars — Bolshevik government",
+              },
               { id: "d", text: "The Red Army leadership" },
             ],
             correctChoiceId: "c",
@@ -299,7 +306,8 @@ export const lesson52: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** The Council of People's Commissars — Bolshevik government",
+            finalAnswer:
+              "**(c)** The Council of People's Commissars — Bolshevik government",
             commonErrors: ["Confusing with the Soviets."],
           },
         },
@@ -345,7 +353,10 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It continued the unpopular war and was militarily defeated" },
+              {
+                id: "a",
+                text: "It continued the unpopular war and was militarily defeated",
+              },
               { id: "b", text: "It dissolved the Soviets" },
               { id: "c", text: "It ended the war too quickly" },
               { id: "d", text: "It gave land to the Bolsheviks" },
@@ -367,7 +378,8 @@ export const lesson52: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(a)** It continued the unpopular war and was militarily defeated",
+            finalAnswer:
+              "**(a)** It continued the unpopular war and was militarily defeated",
             commonErrors: ["Saying it achieved peace."],
           },
         },
@@ -423,7 +435,11 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Tsar abdicated in 1917.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Tsar abdicated in 1917.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1917",
           },
@@ -449,8 +465,18 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { part: "a", reasoning: "Abdication was 15 March.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Month was March.", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Abdication was 15 March.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Month was March.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "15 March",
           },
@@ -473,7 +499,11 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Coup took place in 1917.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Coup took place in 1917.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1917",
           },
@@ -521,12 +551,14 @@ export const lesson52: Lesson = {
             ],
             steps: [
               {
-                reasoning: "It continued Russia's participation in the unpopular war.",
+                reasoning:
+                  "It continued Russia's participation in the unpopular war.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "It refused to give peasants land and faced economic collapse.",
+                reasoning:
+                  "It refused to give peasants land and faced economic collapse.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -562,7 +594,8 @@ export const lesson52: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Government could not command obedience without Soviets.",
+                reasoning:
+                  "Government could not command obedience without Soviets.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -579,9 +612,21 @@ export const lesson52: Lesson = {
           totalMarks: 9,
           stem: "The 1917 revolutions and Bolshevik consolidation.",
           parts: [
-            { label: "a", prompt: "What triggered the February Revolution?", marks: 3 },
-            { label: "b", prompt: "Why did the Bolsheviks attract support?", marks: 3 },
-            { label: "c", prompt: "How did the Bolsheviks consolidate power?", marks: 3 },
+            {
+              label: "a",
+              prompt: "What triggered the February Revolution?",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Why did the Bolsheviks attract support?",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "How did the Bolsheviks consolidate power?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -955,7 +1000,11 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "NEP followed War Communism's failure.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "NEP followed War Communism's failure.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** 1921",
             commonErrors: ["Confusing with Five-Year Plans."],
@@ -1006,7 +1055,10 @@ export const lesson52: Lesson = {
               { id: "a", text: "They demanded NEP be ended" },
               { id: "b", text: "They wanted the Tsar restored" },
               { id: "c", text: "They refused to fight the Whites" },
-              { id: "d", text: "They opposed War Communism and demanded reform" },
+              {
+                id: "d",
+                text: "They opposed War Communism and demanded reform",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1025,7 +1077,8 @@ export const lesson52: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(d)** They opposed War Communism and demanded reform",
+            finalAnswer:
+              "**(d)** They opposed War Communism and demanded reform",
             commonErrors: ["Thinking it was a White uprising."],
           },
         },
@@ -1100,8 +1153,18 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { part: "a", reasoning: "War Communism began 1918.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "NEP introduced 1921.", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "War Communism began 1918.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "NEP introduced 1921.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 1918; (b) 1921",
           },
@@ -1124,7 +1187,11 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Anti-Bolshevik forces rose in 1918.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Anti-Bolshevik forces rose in 1918.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1918",
           },
@@ -1150,7 +1217,8 @@ export const lesson52: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Grain forcibly requisitioned from peasants; labour militarised.",
+                reasoning:
+                  "Grain forcibly requisitioned from peasants; labour militarised.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1186,7 +1254,8 @@ export const lesson52: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Kronstadt rebellion showed even supporters opposed it.",
+                reasoning:
+                  "Kronstadt rebellion showed even supporters opposed it.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1203,9 +1272,17 @@ export const lesson52: Lesson = {
           totalMarks: 9,
           stem: "The Civil War and its economic consequences.",
           parts: [
-            { label: "a", prompt: "Why did the Reds win the Civil War?", marks: 3 },
+            {
+              label: "a",
+              prompt: "Why did the Reds win the Civil War?",
+              marks: 3,
+            },
             { label: "b", prompt: "What did War Communism involve?", marks: 3 },
-            { label: "c", prompt: "How did the NEP differ from War Communism?", marks: 3 },
+            {
+              label: "c",
+              prompt: "How did the NEP differ from War Communism?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {

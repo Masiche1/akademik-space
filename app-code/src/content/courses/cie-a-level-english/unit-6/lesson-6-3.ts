@@ -265,7 +265,7 @@ export const lesson63: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Woven into the sentence so it flows into your analysis"
+                text: "Woven into the sentence so it flows into your analysis",
               },
               { id: "b", text: "Translated into your own words" },
               { id: "c", text: "Dropped in on its own line" },
@@ -301,7 +301,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "To shorten the essay" },
-              { id: "b", text: "To connect ideas and show argument progression" },
+              {
+                id: "b",
+                text: "To connect ideas and show argument progression",
+              },
               { id: "c", text: "To repeat the same point" },
               { id: "d", text: "To add page numbers" },
             ],
@@ -339,7 +342,7 @@ export const lesson63: Lesson = {
               { id: "c", text: "Apologise for the essay" },
               {
                 id: "d",
-                text: "Answer the question directly and summarise the argument"
+                text: "Answer the question directly and summarise the argument",
               },
             ],
             correctChoiceId: "d",
@@ -379,7 +382,7 @@ export const lesson63: Lesson = {
               { id: "a", text: "It replaces the need for quotations" },
               {
                 id: "b",
-                text: "Word choice reveals connotations, tone and the author's methods"
+                text: "Word choice reveals connotations, tone and the author's methods",
               },
               { id: "c", text: "It fills up space" },
               { id: "d", text: "It proves the essay is long" },
@@ -421,7 +424,7 @@ export const lesson63: Lesson = {
               { id: "a", text: "It is required for low grades" },
               {
                 id: "b",
-                text: "It retells events instead of analysing how meaning is created"
+                text: "It retells events instead of analysing how meaning is created",
               },
               { id: "c", text: "It uses too many marks" },
               { id: "d", text: "It is never accurate" },
@@ -642,7 +645,8 @@ export const lesson63: Lesson = {
               {
                 kind: "technique",
                 name: "Quotation technique",
-                statement: "Integrate quote → analyse words → link to argument.",
+                statement:
+                  "Integrate quote → analyse words → link to argument.",
               },
             ],
             steps: [
@@ -920,7 +924,10 @@ export const lesson63: Lesson = {
             choices: [
               { id: "a", text: "The genre of the text" },
               { id: "b", text: "The book's sales figures" },
-              { id: "c", text: "The author's life experiences influencing the work" },
+              {
+                id: "c",
+                text: "The author's life experiences influencing the work",
+              },
               { id: "d", text: "The number of chapters" },
             ],
             correctChoiceId: "c",
@@ -955,7 +962,10 @@ export const lesson63: Lesson = {
               { id: "a", text: "The number of pages" },
               { id: "b", text: "The paper quality" },
               { id: "c", text: "The author's favourite foods" },
-              { id: "d", text: "Social norms, beliefs and values of the period" },
+              {
+                id: "d",
+                text: "Social norms, beliefs and values of the period",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -986,7 +996,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Literary movements such as Romanticism and Modernism" },
+              {
+                id: "a",
+                text: "Literary movements such as Romanticism and Modernism",
+              },
               { id: "b", text: "The author's shoe size" },
               { id: "c", text: "The cost of paper" },
               { id: "d", text: "The weather on publication day" },
@@ -1029,7 +1042,7 @@ export const lesson63: Lesson = {
               { id: "b", text: "Texts have no meaning" },
               {
                 id: "c",
-                text: "Meaning is created by the interaction between reader and text"
+                text: "Meaning is created by the interaction between reader and text",
               },
               { id: "d", text: "Meaning is fixed by the author alone" },
             ],
@@ -1070,7 +1083,7 @@ export const lesson63: Lesson = {
               { id: "a", text: "Authors should not write" },
               {
                 id: "b",
-                text: "The text should be judged on its own words, independent of intention"
+                text: "The text should be judged on its own words, independent of intention",
               },
               { id: "c", text: "Intentions are always obvious" },
               { id: "d", text: "Author intention is the only valid meaning" },
@@ -1314,7 +1327,9 @@ export const lesson63: Lesson = {
             ],
             finalAnswer:
               "Intent ≠ only meaning; support interpretations with textual evidence.",
-            commonErrors: ["Equating the fallacy with ignoring authors entirely."],
+            commonErrors: [
+              "Equating the fallacy with ignoring authors entirely.",
+            ],
           },
         },
       ],

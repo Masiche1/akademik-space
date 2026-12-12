@@ -68,6 +68,22 @@ export const lesson53: Lesson = {
           problem: "Simplify $\\sqrt{48} + \\sqrt{12}$.",
           solution:
             "$\\sqrt{48} = 4\\sqrt{3}$; $\\sqrt{12} = 2\\sqrt{3}$; $4\\sqrt{3} + 2\\sqrt{3} = 6\\sqrt{3}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplify, then combine",
+                columns: ["Radical", "Simplest form", "Radicand"],
+                rows: [
+                  ["$\\sqrt{48}$", "$4\\sqrt{3}$", "$3$"],
+                  ["$\\sqrt{12}$", "$2\\sqrt{3}$", "$3$"],
+                  ["Sum", "$4\\sqrt{3} + 2\\sqrt{3}$", "$=$"],
+                  ["Result", "$6\\sqrt{3}$", ""],
+                ],
+              },
+            ],
+            caption: "Only like radicals (same radicand) can be added.",
+          },
         },
       },
       questions: [
@@ -258,6 +274,116 @@ export const lesson53: Lesson = {
             commonErrors: ["In (d), not combining like radicals."],
           },
         },
+        {
+          id: "m8-u5-simplifying-radicals-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows three radicals simplified. Using the table, find $\\sqrt{75} + \\sqrt{27} + \\sqrt{48}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplified radicals",
+                columns: ["Radical", "Simplest form"],
+                rows: [
+                  ["$\\sqrt{75}$", "$5\\sqrt{3}$"],
+                  ["$\\sqrt{27}$", "$3\\sqrt{3}$"],
+                  ["$\\sqrt{48}$", "$4\\sqrt{3}$"],
+                ],
+              },
+            ],
+            caption: "All three are like radicals with radicand $3$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Coefficient of $\\sqrt{3}$", answer: 12 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Like radicals",
+                statement: "Same radicand → add the coefficients.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Add the coefficients from the table: $5 + 3 + 4 = 12$, all with $\\sqrt{3}$.",
+                working: "5 + 3 + 4 = 12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the result.",
+                working: "12\\sqrt{3}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$12\\sqrt{3}$",
+            commonErrors: [
+              "Adding the radicands: $\\sqrt{150}$ instead of combining coefficients.",
+              "Forgetting that all three radicals share the radicand $3$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u5-simplifying-radicals-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows four radicals in simplest form. Three simplify to multiples of $\\sqrt{2}$ and one does not. Which one is different?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplest forms",
+                columns: ["Radical", "Simplest form"],
+                rows: [
+                  ["$\\sqrt{32}$", "$4\\sqrt{2}$"],
+                  ["$\\sqrt{50}$", "$5\\sqrt{2}$"],
+                  ["$\\sqrt{18}$", "$3\\sqrt{2}$"],
+                  ["$\\sqrt{45}$", "$3\\sqrt{5}$"],
+                ],
+              },
+            ],
+            caption: "Check the radicand of each simplest form.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\sqrt{32}$" },
+              { id: "b", text: "$\\sqrt{50}$" },
+              { id: "c", text: "$\\sqrt{18}$" },
+              { id: "d", text: "$\\sqrt{45}$" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Like radicals",
+                statement:
+                  "Like radicals have the same radicand after simplifying.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sqrt{45} = 3\\sqrt{5}$ has radicand $5$, while the others have radicand $2$.",
+                working: "3\\sqrt{5}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** $\\sqrt{45}$",
+            commonErrors: [
+              "Choosing based on the original radicand instead of the simplified form.",
+              "Thinking $45$ is 'odd' so it cannot simplify; it does simplify to $3\\sqrt{5}$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -295,6 +421,21 @@ export const lesson53: Lesson = {
           problem: "Rationalize $\\frac{2}{\\sqrt{6}}$.",
           solution:
             "$\\frac{2}{\\sqrt{6}} \\times \\frac{\\sqrt{6}}{\\sqrt{6}} = \\frac{2\\sqrt{6}}{6} = \\frac{\\sqrt{6}}{3}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Multiply by $\\frac{\\sqrt{6}}{\\sqrt{6}}$",
+                columns: ["Step", "Expression"],
+                rows: [
+                  ["Original", "$\\frac{2}{\\sqrt{6}}$"],
+                  ["Multiply top and bottom", "$\\frac{2}{\\sqrt{6}} \\times \\frac{\\sqrt{6}}{\\sqrt{6}} = \\frac{2\\sqrt{6}}{6}$"],
+                  ["Simplify", "$\\frac{\\sqrt{6}}{3}$"],
+                ],
+              },
+            ],
+            caption: "Multiplying by $\\frac{\\sqrt{6}}{\\sqrt{6}} = 1$ clears the radical from the denominator.",
+          },
         },
       },
       questions: [
@@ -492,6 +633,113 @@ export const lesson53: Lesson = {
             commonErrors: ["In (d), not recognizing radical division."],
           },
         },
+        {
+          id: "m8-u5-rationalizing-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows conjugate products using $(a+b)(a-b) = a^2 - b^2$. Following the same pattern, find $(\\sqrt{6} + 1)(\\sqrt{6} - 1)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Conjugate products",
+                columns: ["Product", "Difference of squares", "Value"],
+                rows: [
+                  ["$(\\sqrt{3} + 1)(\\sqrt{3} - 1)$", "$3 - 1$", "$2$"],
+                  ["$(\\sqrt{5} + \\sqrt{2})(\\sqrt{5} - \\sqrt{2})$", "$5 - 2$", "$3$"],
+                ],
+              },
+            ],
+            caption: "The middle terms cancel, leaving the difference of squares.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conjugate",
+                statement: "$(a+b)(a-b) = a^2 - b^2$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Apply $a^2 - b^2$ with $a = \\sqrt{6}$, $b = 1$: $6 - 1 = 5$.",
+                working: "6 - 1 = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the value.",
+                working: "5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$5$",
+            commonErrors: [
+              "Multiplying term by term instead of using the conjugate pattern.",
+              "Writing $\\sqrt{6} - 1$ instead of $6 - 1$ for $(\\sqrt{6})^2$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u5-rationalizing-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows what you multiply by to rationalize each denominator. Following the pattern, what do you multiply by to rationalize $\\frac{1}{\\sqrt{5} + \\sqrt{2}}$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rationalizing factors",
+                columns: ["Expression", "Multiply top and bottom by"],
+                rows: [
+                  ["$\\frac{1}{\\sqrt{3}}$", "$\\frac{\\sqrt{3}}{\\sqrt{3}}$"],
+                  ["$\\frac{1}{\\sqrt{3} + 1}$", "$\\frac{\\sqrt{3} - 1}{\\sqrt{3} - 1}$"],
+                ],
+              },
+            ],
+            caption: "For a binomial denominator, use its conjugate.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{\\sqrt{5} + \\sqrt{2}}{\\sqrt{5} + \\sqrt{2}}$" },
+              { id: "b", text: "$\\frac{\\sqrt{5} - \\sqrt{2}}{\\sqrt{5} - \\sqrt{2}}$" },
+              { id: "c", text: "$\\frac{\\sqrt{5} - \\sqrt{2}}{\\sqrt{5} + \\sqrt{2}}$" },
+              { id: "d", text: "$\\frac{\\sqrt{2} - \\sqrt{5}}{\\sqrt{2} + \\sqrt{5}}$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Rationalizing",
+                statement:
+                  "Multiply by the conjugate of the denominator over itself.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The conjugate of $\\sqrt{5} + \\sqrt{2}$ is $\\sqrt{5} - \\sqrt{2}$, so multiply by $\\frac{\\sqrt{5} - \\sqrt{2}}{\\sqrt{5} - \\sqrt{2}}$.",
+                working: "(\\sqrt{5}-\\sqrt{2})/(\\sqrt{5}-\\sqrt{2})",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $\\frac{\\sqrt{5} - \\sqrt{2}}{\\sqrt{5} - \\sqrt{2}}$",
+            commonErrors: [
+              "Multiplying by the same binomial, which does not remove the radical.",
+              "Flipping the conjugate so numerator and denominator differ.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -532,6 +780,22 @@ export const lesson53: Lesson = {
           problem: "Compute $\\sqrt{2} + \\sqrt{18} - \\sqrt{8}$.",
           solution:
             "$\\sqrt{18} = 3\\sqrt{2}$; $\\sqrt{8} = 2\\sqrt{2}$; $\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} = 2\\sqrt{2}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Rewrite each radical",
+                columns: ["Term", "Simplest form", "Coefficient of $\\sqrt{2}$"],
+                rows: [
+                  ["$\\sqrt{2}$", "$\\sqrt{2}$", "$+1$"],
+                  ["$\\sqrt{18}$", "$3\\sqrt{2}$", "$+3$"],
+                  ["$-\\sqrt{8}$", "$-2\\sqrt{2}$", "$-2$"],
+                  ["Total", "$2\\sqrt{2}$", "$1 + 3 - 2 = 2$"],
+                ],
+              },
+            ],
+            caption: "Rewrite every radical with the same radicand, then add the coefficients.",
+          },
         },
       },
       questions: [
@@ -730,6 +994,113 @@ export const lesson53: Lesson = {
             ],
             finalAnswer: "(a) $2\\sqrt{2}$ (b) $30$ (c) $3$ (d) $3$",
             commonErrors: ["In (d), not recognizing conjugate pattern."],
+          },
+        },
+        {
+          id: "m8-u5-irrational-operations-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows products of radicals computed as $\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{ab}$. Using the same method, find $\\sqrt{12} \\times \\sqrt{3}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Products of radicals",
+                columns: ["Product", "Combined", "Value"],
+                rows: [
+                  ["$\\sqrt{6} \\times \\sqrt{24}$", "$\\sqrt{144}$", "$12$"],
+                  ["$\\sqrt{50} \\times \\sqrt{2}$", "$\\sqrt{100}$", "$10$"],
+                ],
+              },
+            ],
+            caption: "Multiply the radicands, then take the square root.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Multiply radicals",
+                statement: "$\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{ab}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sqrt{12} \\times \\sqrt{3} = \\sqrt{36} = 6$.",
+                working: "\\sqrt{36} = 6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the value.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$6$",
+            commonErrors: [
+              "Adding radicands: $\\sqrt{15}$ instead of $\\sqrt{36}$.",
+              "Forgetting to take the square root of $36$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u5-irrational-operations-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows quotients of radicals computed as $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$. Using the same method, what is $\\frac{\\sqrt{80}}{\\sqrt{5}}$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Quotients of radicals",
+                columns: ["Quotient", "Combined", "Value"],
+                rows: [
+                  ["$\\frac{\\sqrt{50}}{\\sqrt{2}}$", "$\\sqrt{25}$", "$5$"],
+                  ["$\\frac{\\sqrt{72}}{\\sqrt{8}}$", "$\\sqrt{9}$", "$3$"],
+                ],
+              },
+            ],
+            caption: "Divide the radicands, then take the square root.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$16$" },
+              { id: "b", text: "$4$" },
+              { id: "c", text: "$8$" },
+              { id: "d", text: "$\\sqrt{16}$ only" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Divide radicals",
+                statement:
+                  "$\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\frac{\\sqrt{80}}{\\sqrt{5}} = \\sqrt{16} = 4$.",
+                working: "\\sqrt{16} = 4",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $4$",
+            commonErrors: [
+              "Leaving the answer as $\\sqrt{16}$ without simplifying.",
+              "Subtracting radicands: $\\sqrt{75}$.",
+            ],
           },
         },
       ],

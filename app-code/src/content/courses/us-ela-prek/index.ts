@@ -14,7 +14,8 @@ export const usElaPreK: Course = {
   shortTitle: "ELA Pre-K",
   grade: "Pre-K",
   framework: "Head Start Early Learning Outcomes Framework (ELOF)",
-  description: "Build early literacy: print awareness, phonological awareness, alphabet knowledge, vocabulary, listening and speaking, emergent reading and writing.",
+  description:
+    "Build early literacy: print awareness, phonological awareness, alphabet knowledge, vocabulary, listening and speaking, emergent reading and writing.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "ela", grade: -1 },
 };

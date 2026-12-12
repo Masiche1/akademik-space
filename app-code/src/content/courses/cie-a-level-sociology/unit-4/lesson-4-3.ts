@@ -296,7 +296,10 @@ export const lesson43: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Environment alone determines IQ" },
-              { id: "b", text: "Intelligence is largely genetic and explains class gaps" },
+              {
+                id: "b",
+                text: "Intelligence is largely genetic and explains class gaps",
+              },
               { id: "c", text: "IQ tests are meaningless" },
               { id: "d", text: "Class does not affect attainment" },
             ],
@@ -329,9 +332,15 @@ export const lesson43: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Working-class children are genetically less intelligent" },
+              {
+                id: "a",
+                text: "Working-class children are genetically less intelligent",
+              },
               { id: "b", text: "Working-class pupils always outperform" },
-              { id: "c", text: "Working-class speech and culture are seen as inferior to school expectations" },
+              {
+                id: "c",
+                text: "Working-class speech and culture are seen as inferior to school expectations",
+              },
               { id: "d", text: "Schools favour all cultures equally" },
             ],
             correctChoiceId: "c",
@@ -538,7 +547,10 @@ export const lesson43: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "IQ tests may be culturally biased and heredity claims are politically contentious" },
+              {
+                id: "a",
+                text: "IQ tests may be culturally biased and heredity claims are politically contentious",
+              },
               { id: "b", text: "It has no policy implications" },
               { id: "c", text: "It is fully accepted by all sociologists" },
               { id: "d", text: "It denies that environment matters at all" },
@@ -608,7 +620,11 @@ export const lesson43: Lesson = {
           stem: "Intelligence and social class.",
           parts: [
             { label: "a", prompt: "What does IQ measure?", marks: 1 },
-            { label: "b", prompt: "Explain the nature view of intelligence.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Explain the nature view of intelligence.",
+              marks: 2,
+            },
             {
               label: "c",
               prompt: "Explain the nurture view of intelligence.",
@@ -920,12 +936,18 @@ export const lesson43: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A curriculum covering all world religions equally" },
+              {
+                id: "a",
+                text: "A curriculum covering all world religions equally",
+              },
               {
                 id: "b",
                 text: "A curriculum centred on the majority culture that ignores minority cultures",
               },
-              { id: "c", text: "A curriculum taught only in minority languages" },
+              {
+                id: "c",
+                text: "A curriculum taught only in minority languages",
+              },
               { id: "d", text: "A curriculum with no cultural content" },
             ],
             correctChoiceId: "b",
@@ -958,7 +980,10 @@ export const lesson43: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A cooking class for girls" },
-              { id: "b", text: "A peer culture where boys reject academic effort as uncool" },
+              {
+                id: "b",
+                text: "A peer culture where boys reject academic effort as uncool",
+              },
               { id: "c", text: "A school sports team" },
               { id: "d", text: "A type of school uniform" },
             ],
@@ -1209,7 +1234,7 @@ export const lesson43: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Socialisation and subject stereotypes steer girls towards humanities and boys towards sciences"
+                text: "Socialisation and subject stereotypes steer girls towards humanities and boys towards sciences",
               },
               { id: "b", text: "Girls cannot study sciences" },
               { id: "c", text: "Subject choice is random" },
@@ -1291,7 +1316,8 @@ export const lesson43: Lesson = {
             },
             {
               label: "c",
-              prompt: "Explain two reasons why girls now often outperform boys.",
+              prompt:
+                "Explain two reasons why girls now often outperform boys.",
               marks: 3,
             },
             {

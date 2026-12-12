@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { coordFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson151: Lesson = {
   id: "cial-m-u5-lesson-5-1",
@@ -40,10 +41,88 @@ export const lesson151: Lesson = {
           {
             heading: "Gradient and equation",
             body: "Gradient $m = \\frac{y_2 - y_1}{x_2 - x_1}$. Through point $(x_1, y_1)$: $y - y_1 = m(x - x_1)$. Standard form: $ax + by + c = 0$.",
+            figure: coordFigure({
+              view: { x: [-1, 5], y: [-2, 9] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-1, -3],
+                    [5, 11],
+                  ],
+                },
+                {
+                  t: "point",
+                  at: [0, 1],
+                  label: "$(0,1)$",
+                  labelOffset: [0.5, -0.6],
+                },
+                {
+                  t: "point",
+                  at: [2, 5],
+                  label: "$(2,5)$",
+                  labelOffset: [0.5, 0.3],
+                },
+                {
+                  t: "label",
+                  at: [3.6, 8.4],
+                  text: "$y=2x+1$",
+                  offset: [0.3, 0.2],
+                },
+              ],
+              caption: "Gradient $m=\\frac{5-1}{2-0}=2$.",
+            }),
           },
           {
             heading: "Parallel and perpendicular",
             body: "Parallel: same gradient $m_1 = m_2$. Perpendicular: $m_1 m_2 = -1$, i.e. $m_2 = -\\frac{1}{m_1}$. These relationships are exam favourites.",
+            figure: coordFigure({
+              view: { x: [-3, 4], y: [-3, 6] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-2, -2],
+                    [3, 6],
+                  ],
+                },
+                {
+                  t: "line",
+                  through: [
+                    [-3, 4],
+                    [4, -3],
+                  ],
+                },
+                {
+                  t: "line",
+                  through: [
+                    [-3, 1],
+                    [4, 5],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "label",
+                  at: [2.4, 5.4],
+                  text: "$y=2x$",
+                  offset: [0.3, 0.2],
+                },
+                {
+                  t: "label",
+                  at: [-1.5, 5],
+                  text: "$y=-\\frac12x$",
+                  offset: [-0.5, 0.3],
+                },
+                {
+                  t: "label",
+                  at: [2.6, 4.2],
+                  text: "$y=2x+2$ (parallel)",
+                  offset: [0.3, 0.2],
+                },
+              ],
+              caption:
+                "$m_1m_2=-1$ for perpendicular; parallel lines share $m=2$.",
+            }),
           },
           {
             heading: "Midpoint and distance",
@@ -59,6 +138,37 @@ export const lesson151: Lesson = {
           problem:
             "Find the equation of the line through (2, 3) with gradient 4.",
           solution: "$y - 3 = 4(x - 2) \\Rightarrow y = 4x - 5$.",
+          figure: coordFigure({
+            view: { x: [-1, 4], y: [-7, 10] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-0.5, -7],
+                  [3.5, 9],
+                ],
+              },
+              {
+                t: "point",
+                at: [2, 3],
+                label: "$(2,3)$",
+                labelOffset: [0.6, -0.5],
+              },
+              {
+                t: "point",
+                at: [0, -5],
+                label: "$(0,-5)$",
+                labelOffset: [0.5, -0.7],
+              },
+              {
+                t: "label",
+                at: [3, 7.5],
+                text: "$y=4x-5$",
+                offset: [0.3, 0.2],
+              },
+            ],
+            caption: "Through $(2,3)$ with gradient $4$: $y-3=4(x-2)$.",
+          }),
         },
       },
       questions: [
@@ -258,7 +368,11 @@ export const lesson151: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$m = \\frac{9-0}{3-0} = 3$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$m = \\frac{9-0}{3-0} = 3$.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(a)** $3$",
             commonErrors: ["Dividing x-change by y-change."],
@@ -290,7 +404,9 @@ export const lesson151: Lesson = {
               { reasoning: "$d = 10$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$10$",
-            commonErrors: ["Adding the coordinate differences without squaring."],
+            commonErrors: [
+              "Adding the coordinate differences without squaring.",
+            ],
           },
         },
         {
@@ -366,9 +482,7 @@ export const lesson151: Lesson = {
                 statement: "Value of $c$ in $y = mx + c$.",
               },
             ],
-            steps: [
-              { reasoning: "$c = -9$.", marks: 1, markCode: "M" },
-            ],
+            steps: [{ reasoning: "$c = -9$.", marks: 1, markCode: "M" }],
             finalAnswer: "$-9$",
             commonErrors: ["Reporting the gradient instead."],
           },
@@ -427,7 +541,11 @@ export const lesson151: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$m = 3 \\Rightarrow m_\\perp = -\\frac{1}{3}$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$m = 3 \\Rightarrow m_\\perp = -\\frac{1}{3}$.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(a)** $-\\frac{1}{3}$",
             commonErrors: ["Using $-m$ instead of $-1/m$."],
@@ -474,7 +592,11 @@ export const lesson151: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$m = -2$; $y - 1 = -2(x - 3)$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$m = -2$; $y - 1 = -2(x - 3)$.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "$y = -2x + 7$.", marks: 1, markCode: "M" },
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
@@ -527,12 +649,14 @@ export const lesson151: Lesson = {
               {
                 kind: "technique",
                 name: "Perpendicular bisector",
-                statement: "Through midpoint, gradient = negative reciprocal of AB.",
+                statement:
+                  "Through midpoint, gradient = negative reciprocal of AB.",
               },
             ],
             steps: [
               {
-                reasoning: "Midpoint: $\\left(\\frac{1+5}{2}, \\frac{1+3}{2}\\right) = (3, 2)$.",
+                reasoning:
+                  "Midpoint: $\\left(\\frac{1+5}{2}, \\frac{1+3}{2}\\right) = (3, 2)$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -551,10 +675,16 @@ export const lesson151: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$y = -2x + 8$ or $2x + y = 8$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$y = -2x + 8$ or $2x + y = 8$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$2x + y = 8$",
-            commonErrors: ["Using the same gradient as AB instead of the perpendicular."],
+            commonErrors: [
+              "Using the same gradient as AB instead of the perpendicular.",
+            ],
           },
         },
         {
@@ -566,7 +696,8 @@ export const lesson151: Lesson = {
             { label: "a", prompt: "State the gradient formula.", marks: 1 },
             {
               label: "b",
-              prompt: "Find the gradient of the line through (1, 2) and (4, 8).",
+              prompt:
+                "Find the gradient of the line through (1, 2) and (4, 8).",
               marks: 2,
             },
             {
@@ -576,7 +707,8 @@ export const lesson151: Lesson = {
             },
             {
               label: "d",
-              prompt: "Find the equation of the line through (2, 3) perpendicular to $y = x + 1$.",
+              prompt:
+                "Find the equation of the line through (2, 3) perpendicular to $y = x + 1$.",
               marks: 3,
             },
             {
@@ -632,16 +764,89 @@ export const lesson151: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { part: "d", reasoning: "$y = -x + 5$.", marks: 1, markCode: "A" },
+              {
+                part: "d",
+                reasoning: "$y = -x + 5$.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "e",
                 reasoning: "$x + 1 = -x + 5 \\Rightarrow x = 2$.",
                 marks: 1,
                 markCode: "M",
               },
-              { part: "e", reasoning: "$y = 3$; point $(2, 3)$.", marks: 1, markCode: "A" },
+              {
+                part: "e",
+                reasoning: "$y = 3$; point $(2, 3)$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) m=Δy/Δx (b) 2 (c) m₁m₂=−1 (d) y=−x+5 (e) (2,3)",
+          },
+        },
+        {
+          id: "cial-m-u5-ln-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows the points $A(1, 2)$ and $B(5, 6)$ joined by a line segment. Find the length of $AB$.",
+          figure: coordFigure({
+            view: { x: [-1, 7], y: [-1, 8] },
+            elements: [
+              { t: "segment", from: [1, 2], to: [5, 6] },
+              {
+                t: "point",
+                at: [1, 2],
+                label: "$A(1,2)$",
+                labelOffset: [-1.2, -0.5],
+              },
+              {
+                t: "point",
+                at: [5, 6],
+                label: "$B(5,6)$",
+                labelOffset: [0.5, 0.4],
+              },
+              {
+                t: "point",
+                at: [3, 4],
+                label: "$M(3,4)$",
+                labelOffset: [0.6, 0.4],
+              },
+            ],
+            caption: "Midpoint $M(3,4)$; find $AB$ using the distance formula.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "AB", answer: 5.6569, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Distance formula",
+                statement: "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$AB=\\sqrt{(5-1)^2+(6-2)^2}=\\sqrt{16+16}=\\sqrt{32}$.",
+                working: "\\sqrt{32}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$AB=4\\sqrt{2}\\approx5.657$.",
+                working: "4\\sqrt2 \\approx 5.657",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$4\\sqrt{2} \\approx 5.657$",
+            commonErrors: [
+              "Using $\\sqrt{16+16}=8$ — must take the square root.",
+            ],
           },
         },
       ],
@@ -655,6 +860,27 @@ export const lesson151: Lesson = {
           {
             heading: "Equation of a circle",
             body: "Centre $(a, b)$, radius r: $(x-a)^2 + (y-b)^2 = r^2$. Standard form: $x^2 + y^2 + 2gx + 2fy + c = 0$ where centre $(-g, -f)$ and $r = \\sqrt{g^2+f^2-c}$.",
+            figure: coordFigure({
+              view: { x: [-3, 6], y: [-2, 7] },
+              elements: [
+                { t: "circle", center: [1, 2], r: 3 },
+                {
+                  t: "point",
+                  at: [1, 2],
+                  label: "$C(1,2)$",
+                  labelOffset: [-0.8, -0.6],
+                },
+                { t: "segment", from: [1, 2], to: [4, 2] },
+                { t: "point", at: [4, 2], label: "P", labelOffset: [0.4, 0.3] },
+                {
+                  t: "label",
+                  at: [2.4, 1.5],
+                  text: "$r=3$",
+                  offset: [0, -0.3],
+                },
+              ],
+              caption: "Centre $(1,2)$, radius $3$: $(x-1)^2+(y-2)^2=9$.",
+            }),
           },
           {
             heading: "Completing the square",
@@ -663,6 +889,45 @@ export const lesson151: Lesson = {
           {
             heading: "Tangent to a circle",
             body: "Tangent at point P is perpendicular to radius at P. If centre is C and P is on circle, tangent gradient = $-\\frac{1}{\\text{radius gradient}}$. Alternatively, use $xx_1 + yy_1 = r^2$ for circle centred at origin.",
+            figure: coordFigure({
+              view: { x: [-5, 5], y: [-4, 4] },
+              elements: [
+                { t: "circle", center: [0, 0], r: 4 },
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "O",
+                  labelOffset: [0.3, -0.4],
+                },
+                { t: "segment", from: [0, 0], to: [4, 0] },
+                {
+                  t: "point",
+                  at: [4, 0],
+                  label: "P",
+                  labelOffset: [0.4, -0.6],
+                },
+                {
+                  t: "line",
+                  through: [
+                    [4, -3],
+                    [4, 3],
+                  ],
+                },
+                {
+                  t: "rightAngle",
+                  at: [4, 0],
+                  from: [0, 0],
+                  to: [4, 2],
+                },
+                {
+                  t: "label",
+                  at: [4.5, 2],
+                  text: "tangent",
+                  offset: [0.4, 0.2],
+                },
+              ],
+              caption: "The tangent at P is perpendicular to the radius OP.",
+            }),
           },
         ],
         keyFormulas: [
@@ -676,6 +941,21 @@ export const lesson151: Lesson = {
           problem: "Find centre and radius of $x^2 + y^2 - 4x + 6y - 12 = 0$.",
           solution:
             "Complete square: $(x-2)^2 + (y+3)^2 = 25$. Centre (2, -3), radius 5.",
+          figure: coordFigure({
+            view: { x: [-4, 8], y: [-9, 3] },
+            elements: [
+              { t: "circle", center: [2, -3], r: 5 },
+              {
+                t: "point",
+                at: [2, -3],
+                label: "$C(2,-3)$",
+                labelOffset: [-1.4, 0.4],
+              },
+              { t: "segment", from: [2, -3], to: [7, -3] },
+              { t: "label", at: [4.3, -3.5], text: "$r=5$", offset: [0, -0.3] },
+            ],
+            caption: "$(x-2)^2+(y+3)^2=25$: centre $(2,-3)$, radius $5$.",
+          }),
         },
       },
       questions: [
@@ -908,7 +1188,8 @@ export const lesson151: Lesson = {
               {
                 kind: "technique",
                 name: "Circle",
-                statement: "Compare with $(x-a)^2+(y-b)^2=r^2$; centre $(a,b)$.",
+                statement:
+                  "Compare with $(x-a)^2+(y-b)^2=r^2$; centre $(a,b)$.",
               },
             ],
             steps: [
@@ -1028,7 +1309,8 @@ export const lesson151: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Radius gradient: $\\frac{-3-0}{4-0} = -\\frac{3}{4}$.",
+                reasoning:
+                  "Radius gradient: $\\frac{-3-0}{4-0} = -\\frac{3}{4}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1038,7 +1320,8 @@ export const lesson151: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$y + 3 = \\frac{4}{3}(x - 4) \\Rightarrow 4x - 3y = 25$.",
+                reasoning:
+                  "$y + 3 = \\frac{4}{3}(x - 4) \\Rightarrow 4x - 3y = 25$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1101,7 +1384,8 @@ export const lesson151: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$(x^2+2x)+(y^2-4y) = -1 \\Rightarrow (x+1)^2-1+(y-2)^2-4=-1$.",
+                reasoning:
+                  "$(x^2+2x)+(y^2-4y) = -1 \\Rightarrow (x+1)^2-1+(y-2)^2-4=-1$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1140,7 +1424,8 @@ export const lesson151: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Radius = $\\frac{1}{2}\\sqrt{(2-0)^2+(0-4)^2} = \\frac{1}{2}\\sqrt{20}$.",
+                reasoning:
+                  "Radius = $\\frac{1}{2}\\sqrt{(2-0)^2+(0-4)^2} = \\frac{1}{2}\\sqrt{20}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1196,7 +1481,8 @@ export const lesson151: Lesson = {
               {
                 kind: "technique",
                 name: "Tangent to shifted circle",
-                statement: "Radius gradient from centre to point; tangent is perpendicular.",
+                statement:
+                  "Radius gradient from centre to point; tangent is perpendicular.",
               },
             ],
             steps: [
@@ -1234,7 +1520,8 @@ export const lesson151: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Write the equation of a circle with centre $(a,b)$ and radius $r$.",
+              prompt:
+                "Write the equation of a circle with centre $(a,b)$ and radius $r$.",
               marks: 1,
             },
             {
@@ -1244,7 +1531,8 @@ export const lesson151: Lesson = {
             },
             {
               label: "c",
-              prompt: "Describe how to find the centre of $x^2+y^2+2gx+2fy+c=0$.",
+              prompt:
+                "Describe how to find the centre of $x^2+y^2+2gx+2fy+c=0$.",
               marks: 3,
             },
             {
@@ -1318,6 +1606,80 @@ export const lesson151: Lesson = {
               "(a) (x−a)²+(y−b)²=r² (b) (3,−2), r=5 (c) complete square (d) (4,−1), r=5",
           },
         },
+        {
+          id: "cial-m-u5-ci-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a circle with centre $C(1, 2)$ and radius $3$. The point $P(4, 2)$ lies on the circle and $PT$ is the tangent at $P$. Write down the equation of the tangent $PT$.",
+          figure: coordFigure({
+            view: { x: [-3, 6], y: [-2, 7] },
+            elements: [
+              { t: "circle", center: [1, 2], r: 3 },
+              {
+                t: "point",
+                at: [1, 2],
+                label: "$C(1,2)$",
+                labelOffset: [-0.9, -0.5],
+              },
+              { t: "segment", from: [1, 2], to: [4, 2] },
+              { t: "point", at: [4, 2], label: "P", labelOffset: [0.4, -0.6] },
+              {
+                t: "line",
+                through: [
+                  [4, -1],
+                  [4, 6],
+                ],
+              },
+              {
+                t: "rightAngle",
+                at: [4, 2],
+                from: [1, 2],
+                to: [4, 4],
+              },
+              { t: "label", at: [4.5, 4.5], text: "$PT$", offset: [0.3, 0.2] },
+            ],
+            caption: "Radius $CP$ is horizontal, so the tangent is vertical.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$x = 4$" },
+              { id: "b", text: "$y = 4$" },
+              { id: "c", text: "$x = 1$" },
+              { id: "d", text: "$y = 2$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Tangent perpendicular to radius",
+                statement:
+                  "Radius $CP$ is horizontal ($y=2$), so tangent $PT$ is vertical through $x=4$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The tangent is perpendicular to $CP$ at $P(4,2)$: a vertical line.",
+                working: "x = 4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Equation: $x=4$.",
+                working: "x=4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $x = 4$",
+            commonErrors: [
+              "Answering $y=4$ — confused the coordinates of $P$.",
+            ],
+          },
+        },
       ],
     },
   ],
@@ -1325,8 +1687,7 @@ export const lesson151: Lesson = {
     {
       id: "cial-m-u5-geometry-notes",
       title: "Coordinate geometry — revision notes",
-      summary:
-        "Lines, circles and tangents in coordinate geometry.",
+      summary: "Lines, circles and tangents in coordinate geometry.",
       sections: [
         {
           heading: "Lines and circles",

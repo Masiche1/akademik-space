@@ -634,8 +634,14 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Structure determines all behaviour completely" },
-              { id: "b", text: "Agency is impossible because individuals have no choice" },
+              {
+                id: "a",
+                text: "Structure determines all behaviour completely",
+              },
+              {
+                id: "b",
+                text: "Agency is impossible because individuals have no choice",
+              },
               {
                 id: "c",
                 text: "Agency and structure interact — individuals are shaped by society yet can act within and change it",
@@ -679,8 +685,7 @@ export const lesson12: Lesson = {
               {
                 kind: "definition",
                 name: "Role",
-                statement:
-                  "Expected behaviours attached to a social position.",
+                statement: "Expected behaviours attached to a social position.",
               },
             ],
             steps: [
@@ -759,7 +764,8 @@ export const lesson12: Lesson = {
             },
             {
               label: "b",
-              prompt: "Evaluate the extent to which individuals can resist socialisation.",
+              prompt:
+                "Evaluate the extent to which individuals can resist socialisation.",
               marks: 3,
             },
           ],

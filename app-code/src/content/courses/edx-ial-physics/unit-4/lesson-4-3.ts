@@ -1,4 +1,14 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  annihilationFigure,
+  barMagnetFigure,
+  chargedParticleOrbitFigure,
+  compareTables,
+  motorEffectFigure,
+  particleClassificationFigure,
+  quarkCompositionFigure,
+} from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "edialphys-u4-lesson-4-3",
@@ -46,14 +56,27 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Magnetic field patterns",
+            figure: barMagnetFigure({
+              caption:
+                "Field lines leave the north pole and enter the south pole outside the magnet; inside they continue south to north.",
+            }),
             body: "A bar magnet produces field lines that loop from north to south outside the magnet; inside they continue south to north, forming closed loops. Field direction is defined as the direction of force on a north pole. A current-carrying solenoid produces a uniform field inside, like a bar magnet; the direction follows the right-hand grip rule. The Earth's magnetic field has a north-seeking pole near geographic north.",
           },
           {
             heading: "Force on a moving charge",
+            figure: motorEffectFigure({
+              caption:
+                "The force on a current-carrying wire (and on a moving charge) is perpendicular to both $I$ and $B$: $F = BIL$ or $F = Bqv\\sin\\theta$.",
+            }),
             body: "A charge q moving with velocity v in a magnetic field of flux density B experiences F = Bqv sinθ, where θ is the angle between v and B. Maximum force occurs when the motion is perpendicular to the field; no force acts when the charge moves parallel to it. Fleming's left-hand rule gives the direction: first finger Field, seCond finger Current (conventional), thuMb Motion — or for a positive charge, motion, field and force are mutually perpendicular.",
           },
           {
             heading: "Motion in a magnetic field",
+            figure: chargedParticleOrbitFigure({
+              particle: "$q$",
+              caption:
+                "A charge moving perpendicular to a uniform $B$ field follows a circle of radius $r = mv/(Bq)$.",
+            }),
             body: "When a charged particle moves perpendicular to a uniform B field, the magnetic force is always perpendicular to its velocity, so it acts as a centripetal force and the particle follows a circle of radius r = mv/(Bq). The period T = 2πm/(Bq) is independent of speed.",
           },
         ],
@@ -65,6 +88,18 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "A proton (q = 1.6 × 10⁻¹⁹ C, m = 1.7 × 10⁻²⁷ kg) moves at 2.0 × 10⁶ m/s perpendicular to a 0.50 T magnetic field. Find the radius of its circular path.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Proton charge", "$q$", "$1.6 \\times 10^{-19}\\ \\text{C}$"],
+              ["Proton mass", "$m$", "$1.7 \\times 10^{-27}\\ \\text{kg}$"],
+              ["Speed", "$v$", "$2.0 \\times 10^{6}\\ \\text{m/s}$"],
+              ["Flux density", "$B$", "$0.50\\ \\text{T}$"],
+            ],
+            {
+              caption: "$r = \\dfrac{mv}{Bq}$ for motion perpendicular to $B$.",
+            },
+          ),
           solution:
             "r = mv/(Bq) = (1.7 × 10⁻²⁷ × 2.0 × 10⁶)/(0.50 × 1.6 × 10⁻¹⁹) = 3.4 × 10⁻²¹/8.0 × 10⁻²⁰ = 0.0425 m.",
         },
@@ -109,6 +144,17 @@ export const lesson43: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A charge of 2.0 × 10⁻⁶ C moves at 5.0 × 10⁵ m/s perpendicular to a magnetic field of flux density 0.40 T. Calculate the force on the charge.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Charge", "$q$", "$2.0 \\times 10^{-6}\\ \\text{C}$"],
+              ["Speed", "$v$", "$5.0 \\times 10^{5}\\ \\text{m/s}$"],
+              ["Flux density", "$B$", "$0.40\\ \\text{T}$"],
+            ],
+            {
+              caption: "Motion perpendicular to $B$: $F = Bqv$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -190,6 +236,10 @@ export const lesson43: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "A straight wire of length 0.50 m carrying a current of 2.5 A is placed perpendicular to a uniform magnetic field of flux density 0.30 T.",
+          figure: motorEffectFigure({
+            caption:
+              "Force on the wire: $F = BIL$ with $I = 2.5\\ \\text{A}$, $L = 0.50\\ \\text{m}$, $B = 0.30\\ \\text{T}$.",
+          }),
           parts: [
             {
               label: "a",
@@ -305,14 +355,47 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Matter particles",
+            figure: particleClassificationFigure({
+              caption:
+                "Leptons are fundamental; hadrons are made of quarks — baryons $qqq$, mesons $q\\bar{q}$.",
+            }),
             body: "Quarks are fundamental constituents of hadrons: up (charge +2/3 e), down (−1/3 e), strange, charm, bottom and top. Protons are uud and neutrons udd. Leptons are the electron, muon, tau and their neutrinos — they do not feel the strong force. Hadrons are particles made of quarks: baryons (three quarks, e.g. proton, neutron) and mesons (quark–antiquark pairs, e.g. pions).",
           },
           {
             heading: "Force carriers and interactions",
+            figure: compareTables(
+              {
+                title: "Fundamental forces",
+                columns: ["Force", "Carrier", "Example"],
+                rows: [
+                  ["Electromagnetic", "Photon", "Light, Coulomb attraction"],
+                  ["Weak", "W⁺, W⁻, Z bosons", "Beta decay"],
+                  ["Strong", "Gluons", "Binding quarks in hadrons"],
+                  ["Gravitational", "Graviton (hypothesised)", "Not yet detected"],
+                ],
+              },
+              {
+                title: "Matter particles",
+                columns: ["Type", "Made of", "Example"],
+                rows: [
+                  ["Lepton", "Fundamental", "Electron, muon, neutrino"],
+                  ["Baryon", "Three quarks", "Proton ($uud$), neutron ($udd$)"],
+                  ["Meson", "Quark + antiquark", "Pion ($u\\bar{d}$)"],
+                ],
+              },
+              {
+                caption:
+                  "Every force has a carrier particle; matter splits into leptons and hadrons.",
+              },
+            ),
             body: "Each fundamental force has carrier particles: photon for electromagnetism, W and Z bosons for the weak force, gluons for the strong force. The graviton is hypothesised for gravity but not yet detected. The strong force binds quarks into hadrons and holds nuclei together; the weak force is responsible for radioactive beta decay.",
           },
           {
             heading: "Antiparticles, decay and conservation",
+            figure: annihilationFigure({
+              caption:
+                "An electron and positron annihilate into two gamma photons; pair production is the reverse process ($E = mc^2$).",
+            }),
             body: "Every particle has an antiparticle with opposite charge and quantum numbers but the same mass. Particle–antiparticle pairs can be created from energy (E = mc²) and annihilate into photons. In decays, charge, baryon number and lepton number are conserved. Beta-minus decay converts a down quark to an up quark, emitting an electron and an electron antineutrino: n → p + e⁻ + ν̄ₑ.",
           },
         ],
@@ -322,6 +405,10 @@ export const lesson43: Lesson = {
         ],
         workedExample: {
           problem: "Show that a proton (uud) has charge +1e.",
+          figure: quarkCompositionFigure({
+            caption:
+              "Quark charges: $u = +2e/3$, $d = -e/3$; antiquarks have opposite charge.",
+          }),
           solution: "Charge = 2(+2/3 e) + (−1/3 e) = 4/3 e − 1/3 e = +1 e.",
         },
       },
@@ -444,6 +531,10 @@ export const lesson43: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "An electron–positron pair is produced when a photon interacts near a nucleus.",
+          figure: annihilationFigure({
+            caption:
+              "Pair production: $\\gamma \\rightarrow e^- + e^+$; reverse of annihilation.",
+          }),
           parts: [
             {
               label: "a",
@@ -545,6 +636,74 @@ export const lesson43: Lesson = {
             finalAnswer:
               "Photon/W/Z/gluon; threshold 1.02 MeV = 2 × 0.511 MeV rest energies; annihilation produces gamma photons",
             commonErrors: ["Using 0.511 MeV as the pair-production threshold."],
+          },
+        },
+        {
+          id: "edialphys-u4-particles-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows the rest energies of two leptons. (a) Calculate the minimum photon energy needed to produce a muon–antimuon pair. (b) Calculate the minimum photon energy needed to produce an electron–positron pair.",
+          figure: acctTable(
+            ["Lepton", "Rest energy / MeV"],
+            [
+              ["Electron / positron", "$0.511$"],
+              ["Muon / antimuon", "$105.7$"],
+            ],
+            {
+              caption: "Minimum photon energy $= 2 \\times$ rest energy of the particle produced.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "(a) Muon pair threshold", answer: 211.4, tolerance: 0.5, unit: "MeV" },
+              { label: "(b) Electron pair threshold", answer: 1.02, tolerance: 0.01, unit: "MeV" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Pair production",
+                statement: "$E = mc^2$; pair rest energy must come from the photon.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "A muon–antimuon pair needs two muon rest energies.",
+                working: "E_{\\min} = 2 \\times 105.7\\ \\text{MeV}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Minimum photon energy.",
+                working: "E_{\\min} = 211.4\\ \\text{MeV}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "An electron–positron pair needs two electron rest energies: $2 \\times 0.511$.",
+                working: "E_{\\min} = 2 \\times 0.511\\ \\text{MeV} = 1.02\\ \\text{MeV}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Minimum photon energy for electron pair.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) 211.4 MeV (b) 1.02 MeV",
+            commonErrors: [
+              "Using one rest energy instead of two for each pair.",
+            ],
           },
         },
       ],

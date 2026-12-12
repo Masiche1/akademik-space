@@ -9,7 +9,8 @@ export const satMath: Course = {
   shortTitle: "SAT Math",
   grade: "11-12",
   framework: "College Board SAT",
-  description: "Algebra, advanced math, and data analysis — the SAT Math section in exam-style questions covering the full digital SAT math domain.",
+  description:
+    "Algebra, advanced math, and data analysis — the SAT Math section in exam-style questions covering the full digital SAT math domain.",
   units: [unit1, unit2, unit3],
   sat: { section: "math" },
 };

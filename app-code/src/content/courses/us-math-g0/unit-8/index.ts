@@ -9,6 +9,7 @@ export const unit8: Unit = {
   id: "m0-u8",
   code: "8",
   title: "Integrated Review",
-  description: "Mixed review of counting, comparing, adding, subtracting, teen numbers, measurement, data and geometry.",
+  description:
+    "Mixed review of counting, comparing, adding, subtracting, teen numbers, measurement, data and geometry.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85],
 };

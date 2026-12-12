@@ -6,6 +6,7 @@ export const unit2: Unit = {
   id: "apsm-u2",
   code: "2",
   title: "Evidence-Based Argumentation",
-  description: "Constructing arguments, synthesizing sources, and evaluating claims.",
+  description:
+    "Constructing arguments, synthesizing sources, and evaluating claims.",
   lessons: [lesson21, lesson22],
 };

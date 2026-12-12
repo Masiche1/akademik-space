@@ -351,8 +351,7 @@ export const lesson63: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Differently depending on social context",
+            finalAnswer: "**(c)** Differently depending on social context",
             commonErrors: ["Assuming uniform response."],
           },
         },
@@ -398,7 +397,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Partially accepts and partially resists the message" },
+              {
+                id: "a",
+                text: "Partially accepts and partially resists the message",
+              },
               { id: "b", text: "Ignores the media" },
               { id: "c", text: "Rejects the message entirely" },
               { id: "d", text: "Accepts the message completely" },
@@ -936,7 +938,10 @@ export const lesson63: Lesson = {
             choices: [
               { id: "a", text: "Printed newspapers online" },
               { id: "b", text: "Radio streaming services" },
-              { id: "c", text: "Interactive online platforms for user-generated content" },
+              {
+                id: "c",
+                text: "Interactive online platforms for user-generated content",
+              },
               { id: "d", text: "One-way television broadcasts" },
             ],
             correctChoiceId: "c",
@@ -1003,7 +1008,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Unequal access to digital technology and the internet" },
+              {
+                id: "a",
+                text: "Unequal access to digital technology and the internet",
+              },
               { id: "b", text: "Division between phone brands" },
               { id: "c", text: "Digital vs printed newspapers" },
               { id: "d", text: "A gap in television channels" },

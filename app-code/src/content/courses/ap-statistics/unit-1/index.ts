@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apst-u1",
   code: "1",
   title: "Exploring Data",
-  description: "Summarize distributions with statistics and graphs, compare groups, and interpret associations.",
+  description:
+    "Summarize distributions with statistics and graphs, compare groups, and interpret associations.",
   lessons: [lesson11, lesson12, lesson13],
 };

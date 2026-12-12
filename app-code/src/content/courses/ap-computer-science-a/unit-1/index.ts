@@ -11,6 +11,15 @@ export const unit1: Unit = {
   id: "apcsa-u1",
   code: "1",
   title: "Java Fundamentals",
-  description: "Primitive types, operators, variables, input/output, and basic string operations in Java.",
-  lessons: [lesson11, lesson12, lesson13, lesson14, lesson15, lesson16, lesson17],
+  description:
+    "Primitive types, operators, variables, input/output, and basic string operations in Java.",
+  lessons: [
+    lesson11,
+    lesson12,
+    lesson13,
+    lesson14,
+    lesson15,
+    lesson16,
+    lesson17,
+  ],
 };

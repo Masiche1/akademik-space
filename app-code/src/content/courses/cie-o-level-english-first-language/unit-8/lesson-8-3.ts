@@ -340,7 +340,8 @@ export const lesson183: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Self-testing forces retrieval — the strongest memory builder.",
+                reasoning:
+                  "Self-testing forces retrieval — the strongest memory builder.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -358,7 +359,10 @@ export const lesson183: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Studying only on weekends" },
-              { id: "b", text: "Short study sessions spread over several days" },
+              {
+                id: "b",
+                text: "Short study sessions spread over several days",
+              },
               { id: "c", text: "One long session the night before" },
               { id: "d", text: "Leaving gaps between words" },
             ],
@@ -418,8 +422,7 @@ export const lesson183: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning:
-                  "Gaps found this way become targets for revision.",
+                reasoning: "Gaps found this way become targets for revision.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -514,7 +517,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Timed practice",
-                statement: "Simulate exam conditions including reserved check time.",
+                statement:
+                  "Simulate exam conditions including reserved check time.",
               },
             ],
             steps: [
@@ -575,7 +579,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Active recall",
-                statement: "Retrieval strengthens memory; passive review creates familiarity, not recall.",
+                statement:
+                  "Retrieval strengthens memory; passive review creates familiarity, not recall.",
               },
             ],
             steps: [
@@ -608,7 +613,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Markscheme feedback",
-                statement: "Markschemes reveal exactly what earns marks — use them to target gaps.",
+                statement:
+                  "Markschemes reveal exactly what earns marks — use them to target gaps.",
               },
             ],
             steps: [
@@ -629,8 +635,7 @@ export const lesson183: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "Strict marking + gap analysis + targeted revision.",
+            finalAnswer: "Strict marking + gap analysis + targeted revision.",
             commonErrors: ["Marking generously and ignoring the markscheme."],
           },
         },
@@ -645,7 +650,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Targeted revision",
-                statement: "Identify the weak skill, practise it specifically, then re-test.",
+                statement:
+                  "Identify the weak skill, practise it specifically, then re-test.",
               },
             ],
             steps: [
@@ -661,7 +667,8 @@ export const lesson183: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Re-attempt a past paper section under timed conditions.",
+                reasoning:
+                  "Re-attempt a past paper section under timed conditions.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -673,7 +680,9 @@ export const lesson183: Lesson = {
             ],
             finalAnswer:
               "Diagnose → targeted practice → timed re-test → verify with markscheme.",
-            commonErrors: ["Revising everything equally instead of the weak skill."],
+            commonErrors: [
+              "Revising everything equally instead of the weak skill.",
+            ],
           },
         },
         {
@@ -687,7 +696,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Skill maintenance",
-                statement: "Skills decay without regular practice — weekly keeps them sharp.",
+                statement:
+                  "Skills decay without regular practice — weekly keeps them sharp.",
               },
             ],
             steps: [
@@ -725,7 +735,8 @@ export const lesson183: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Claim evaluated — cramming produces fragile short-term recall.",
+                reasoning:
+                  "Claim evaluated — cramming produces fragile short-term recall.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1069,7 +1080,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Reading time",
-                statement: "Scan the whole paper and plan order and time budget.",
+                statement:
+                  "Scan the whole paper and plan order and time budget.",
               },
             ],
             steps: [
@@ -1112,7 +1124,8 @@ export const lesson183: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Moving on secures other marks and clears the mental block.",
+                reasoning:
+                  "Moving on secures other marks and clears the mental block.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1183,7 +1196,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Exam day routine",
-                statement: "Proper food supports concentration during long exams.",
+                statement:
+                  "Proper food supports concentration during long exams.",
               },
             ],
             steps: [
@@ -1193,7 +1207,8 @@ export const lesson183: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Hunger and low blood sugar impair focus and recall.",
+                reasoning:
+                  "Hunger and low blood sugar impair focus and recall.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1245,7 +1260,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Time budgeting",
-                statement: "Time per question = total writing time / number of questions.",
+                statement:
+                  "Time per question = total writing time / number of questions.",
               },
             ],
             steps: [
@@ -1305,7 +1321,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Rest",
-                statement: "Rest supports concentration and recall better than extra revision.",
+                statement:
+                  "Rest supports concentration and recall better than extra revision.",
               },
             ],
             steps: [
@@ -1360,7 +1377,9 @@ export const lesson183: Lesson = {
             ],
             finalAnswer:
               "Scan + plan order + set time budget during reading time.",
-            commonErrors: ["Wasting reading time or starting to write immediately."],
+            commonErrors: [
+              "Wasting reading time or starting to write immediately.",
+            ],
           },
         },
         {
@@ -1374,7 +1393,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Reserve time",
-                statement: "Reserved time is for checking, finishing and proofreading.",
+                statement:
+                  "Reserved time is for checking, finishing and proofreading.",
               },
             ],
             steps: [
@@ -1389,7 +1409,8 @@ export const lesson183: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Proofread for spelling, punctuation and grammar errors.",
+                reasoning:
+                  "Proofread for spelling, punctuation and grammar errors.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1415,7 +1436,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Mindset",
-                statement: "Nerves are normal; channel them into focus, not panic.",
+                statement:
+                  "Nerves are normal; channel them into focus, not panic.",
               },
             ],
             steps: [
@@ -1425,8 +1447,7 @@ export const lesson183: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning:
-                  "Use preparation and process focus to stay calm.",
+                reasoning: "Use preparation and process focus to stay calm.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1447,7 +1468,8 @@ export const lesson183: Lesson = {
               {
                 kind: "skill",
                 name: "Exam day routine",
-                statement: "Prepare materials, arrive early, use reading time to plan.",
+                statement:
+                  "Prepare materials, arrive early, use reading time to plan.",
               },
             ],
             steps: [
@@ -1462,7 +1484,8 @@ export const lesson183: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "First ten minutes: scan paper, plan order and time.",
+                reasoning:
+                  "First ten minutes: scan paper, plan order and time.",
                 marks: 1,
                 markCode: "AO2",
               },

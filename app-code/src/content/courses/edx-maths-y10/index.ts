@@ -15,6 +15,6 @@ export const edxMathsY10: Course = {
   framework: "Pearson Edexcel International GCSE Mathematics A",
   description:
     "International GCSE Maths A, first year: number and surds, algebra and inequalities, circle theorems and trigonometry, and statistics, sets and probability, at Foundation and Higher tier.",
-  units: [ unit1, unit2, unit3, unit4, unit5, unit6, unit7,],
+  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7],
   edexcel: { stage: "igcse", subject: "maths", year: 10 },
 };

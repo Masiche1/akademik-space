@@ -622,7 +622,11 @@ export const lesson511: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Clear comparison made.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Clear comparison made.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer:
               "A soliloquy reveals private thoughts while alone; an aside directly addresses the audience while others are on stage — different degrees of intimacy.",
@@ -1464,9 +1468,21 @@ export const lesson511: Lesson = {
           totalMarks: 10,
           stem: "Dramatic language and characterisation.",
           parts: [
-            { label: "a", prompt: "Two rhetorical devices in speeches?", marks: 2 },
-            { label: "b", prompt: "How does imagery reveal character?", marks: 3 },
-            { label: "c", prompt: "How do relationships show in dialogue?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Two rhetorical devices in speeches?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "How does imagery reveal character?",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "How do relationships show in dialogue?",
+              marks: 2,
+            },
             {
               label: "d",
               prompt: "Analyse a speech in a play you know.",

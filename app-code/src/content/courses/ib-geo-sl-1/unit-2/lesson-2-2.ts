@@ -7,18 +7,42 @@ export const lesson22: Lesson = {
   goal: "I CAN explain wave and current processes and relate them to characteristic coastal landforms such as cliffs, beaches, spits and bars.",
   standards: ["Paper 1", "Paper 2", "Coasts"],
   vocabulary: [
-    { term: "Fetch", definition: "The distance over which wind blows across water, determining wave size." },
-    { term: "Swash", definition: "The up-slope movement of water up a beach after a wave breaks." },
-    { term: "Backwash", definition: "The return flow of water down the beach face after swash." },
-    { term: "Longshore drift", definition: "Sediment movement along the coast driven by waves arriving at an angle." },
-    { term: "Spit", definition: "A narrow ridge of deposited sediment extending from the shore, often across a bay mouth." },
-    { term: "Bar", definition: "A ridge of sediment partially or fully crossing a bay or estuary mouth." },
+    {
+      term: "Fetch",
+      definition:
+        "The distance over which wind blows across water, determining wave size.",
+    },
+    {
+      term: "Swash",
+      definition:
+        "The up-slope movement of water up a beach after a wave breaks.",
+    },
+    {
+      term: "Backwash",
+      definition: "The return flow of water down the beach face after swash.",
+    },
+    {
+      term: "Longshore drift",
+      definition:
+        "Sediment movement along the coast driven by waves arriving at an angle.",
+    },
+    {
+      term: "Spit",
+      definition:
+        "A narrow ridge of deposited sediment extending from the shore, often across a bay mouth.",
+    },
+    {
+      term: "Bar",
+      definition:
+        "A ridge of sediment partially or fully crossing a bay or estuary mouth.",
+    },
   ],
   concepts: [
     {
       id: "geo-u2-coastal-processes",
       title: "Waves, tides and coastal processes",
-      skill: "Describe wave generation, breaking, swash/backwash and longshore drift as drivers of coastal change.",
+      skill:
+        "Describe wave generation, breaking, swash/backwash and longshore drift as drivers of coastal change.",
       lesson: {
         sections: [
           {
@@ -35,13 +59,26 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Constructive waves", statement: "Gentle slope, strong swash → deposition, beach building" },
-          { name: "Destructive waves", statement: "Steep slope, strong backwash → erosion of cliffs/beaches" },
-          { name: "Longshore drift", statement: "Angled waves + swash/backwash zigzag = alongshore sediment movement" },
+          {
+            name: "Constructive waves",
+            statement:
+              "Gentle slope, strong swash → deposition, beach building",
+          },
+          {
+            name: "Destructive waves",
+            statement:
+              "Steep slope, strong backwash → erosion of cliffs/beaches",
+          },
+          {
+            name: "Longshore drift",
+            statement:
+              "Angled waves + swash/backwash zigzag = alongshore sediment movement",
+          },
         ],
         workedExample: {
           problem: "Distinguish constructive from destructive waves.",
-          solution: "Constructive waves are low, gentle waves with a strong swash and weak backwash that deposit sediment on beaches. Destructive waves are high, steep waves with weak swash and strong backwash that erode beaches and cliffs, especially during storms.",
+          solution:
+            "Constructive waves are low, gentle waves with a strong swash and weak backwash that deposit sediment on beaches. Destructive waves are high, steep waves with weak swash and strong backwash that erode beaches and cliffs, especially during storms.",
         },
       },
       questions: [
@@ -63,14 +100,30 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Constructive waves", statement: "Low gentle waves with strong swash, weak backwash — deposit sediment." },
+              {
+                kind: "definition",
+                name: "Constructive waves",
+                statement:
+                  "Low gentle waves with strong swash, weak backwash — deposit sediment.",
+              },
             ],
             steps: [
-              { reasoning: "Constructive waves deposit sediment via dominant swash.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Constructive waves deposit sediment via dominant swash.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Strong swash and deposition",
-            commonErrors: ["Reversing constructive and destructive wave characteristics."],
+            commonErrors: [
+              "Reversing constructive and destructive wave characteristics.",
+            ],
           },
         },
         {
@@ -82,15 +135,38 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Longshore drift", statement: "Waves approaching at an angle drive sediment alongshore via swash/backwash zigzag." },
+              {
+                kind: "context",
+                name: "Longshore drift",
+                statement:
+                  "Waves approaching at an angle drive sediment alongshore via swash/backwash zigzag.",
+              },
             ],
             steps: [
-              { reasoning: "Waves arriving at an angle push water and sediment up the beach at an angle.", marks: 1, markCode: "M" },
-              { reasoning: "Backwash returns sediment more directly downslope, producing a zigzag path.", marks: 1, markCode: "M" },
-              { reasoning: "Repeated zigzags move sediment progressively along the coast.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Waves arriving at an angle push water and sediment up the beach at an angle.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Backwash returns sediment more directly downslope, producing a zigzag path.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Repeated zigzags move sediment progressively along the coast.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Angled waves + zigzag swash/backwash moves sediment alongshore.",
-            commonErrors: ["Saying waves push sediment directly sideways — the zigzag mechanism is key."],
+            finalAnswer:
+              "Angled waves + zigzag swash/backwash moves sediment alongshore.",
+            commonErrors: [
+              "Saying waves push sediment directly sideways — the zigzag mechanism is key.",
+            ],
           },
         },
         {
@@ -102,16 +178,44 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Wave controls", statement: "Fetch, wind speed and duration determine wave height and energy; storms add destructive power." },
+              {
+                kind: "principle",
+                name: "Wave controls",
+                statement:
+                  "Fetch, wind speed and duration determine wave height and energy; storms add destructive power.",
+              },
             ],
             steps: [
-              { reasoning: "Fetch — distance of open water — is the main control on wave size.", marks: 1, markCode: "M" },
-              { reasoning: "Wind speed and duration transfer energy to the sea surface.", marks: 1, markCode: "M" },
-              { reasoning: "Long fetch + strong winds produce large waves with high erosive energy.", marks: 1, markCode: "M" },
-              { reasoning: "Sheltered coasts get smaller waves; exposed coasts get ocean swell.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Fetch — distance of open water — is the main control on wave size.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Wind speed and duration transfer energy to the sea surface.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Long fetch + strong winds produce large waves with high erosive energy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sheltered coasts get smaller waves; exposed coasts get ocean swell.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Fetch, wind speed and duration control wave size and coastal energy.",
-            commonErrors: ["Ignoring fetch — it is more important than wind speed alone."],
+            finalAnswer:
+              "Fetch, wind speed and duration control wave size and coastal energy.",
+            commonErrors: [
+              "Ignoring fetch — it is more important than wind speed alone.",
+            ],
           },
         },
         {
@@ -121,27 +225,96 @@ export const lesson22: Lesson = {
           totalMarks: 8,
           stem: "Examine the interplay of constructive and destructive waves in shaping a beach-dominated coast.",
           parts: [
-            { label: "a", prompt: "Distinguish constructive and destructive wave characteristics.", marks: 2 },
-            { label: "b", prompt: "Explain how each wave type affects the beach profile.", marks: 3 },
-            { label: "c", prompt: "Evaluate how seasonal wave changes affect coastal stability.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Distinguish constructive and destructive wave characteristics.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how each wave type affects the beach profile.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate how seasonal wave changes affect coastal stability.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Wave seasonality", statement: "Summer constructive waves build wide berms; winter destructive storms strip sediment and steepen profiles." },
+              {
+                kind: "principle",
+                name: "Wave seasonality",
+                statement:
+                  "Summer constructive waves build wide berms; winter destructive storms strip sediment and steepen profiles.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Constructive: gentle, strong swash, deposition. Destructive: steep, strong backwash, erosion.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Correctly distinguished both types.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Constructive waves deposit sediment, widening and steepening the berm.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Destructive waves remove sediment from the beach face.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Net effect: seasonal profile oscillation between wide summer and narrow winter states.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Storms in winter cause rapid erosion — hazard to property.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Recovery in summer is slow — sediment may be lost offshore permanently.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement on long-term stability and management need.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Constructive: gentle, strong swash, deposition. Destructive: steep, strong backwash, erosion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Correctly distinguished both types.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Constructive waves deposit sediment, widening and steepening the berm.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Destructive waves remove sediment from the beach face.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Net effect: seasonal profile oscillation between wide summer and narrow winter states.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Storms in winter cause rapid erosion — hazard to property.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Recovery in summer is slow — sediment may be lost offshore permanently.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Reasoned judgement on long-term stability and management need.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Wave types distinguished. (b) Deposition vs erosion effects. (c) Seasonal instability and sediment loss.",
-            commonErrors: ["Treating beaches as static rather than seasonally dynamic."],
+            finalAnswer:
+              "(a) Wave types distinguished. (b) Deposition vs erosion effects. (c) Seasonal instability and sediment loss.",
+            commonErrors: [
+              "Treating beaches as static rather than seasonally dynamic.",
+            ],
           },
         },
         {
@@ -162,14 +335,30 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Fetch", statement: "The distance over which wind blows across water; longer fetch produces larger waves." },
+              {
+                kind: "definition",
+                name: "Fetch",
+                statement:
+                  "The distance over which wind blows across water; longer fetch produces larger waves.",
+              },
             ],
             steps: [
-              { reasoning: "Fetch is the open-water distance the wind travels, a key control on wave size.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Fetch is the open-water distance the wind travels, a key control on wave size.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Distance wind blows over water",
-            commonErrors: ["Confusing fetch with wave height or wind speed alone."],
+            commonErrors: [
+              "Confusing fetch with wave height or wind speed alone.",
+            ],
           },
         },
         {
@@ -190,11 +379,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Backwash", statement: "The seaward return flow of water down the beach after swash." },
+              {
+                kind: "definition",
+                name: "Backwash",
+                statement:
+                  "The seaward return flow of water down the beach after swash.",
+              },
             ],
             steps: [
-              { reasoning: "Swash moves up the beach; backwash returns down it.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Swash moves up the beach; backwash returns down it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Return flow down the beach face",
             commonErrors: ["Reversing swash and backwash."],
@@ -218,14 +421,30 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Longshore drift", statement: "Angled waves drive sediment alongshore through a zigzag swash and backwash path." },
+              {
+                kind: "principle",
+                name: "Longshore drift",
+                statement:
+                  "Angled waves drive sediment alongshore through a zigzag swash and backwash path.",
+              },
             ],
             steps: [
-              { reasoning: "An oblique wave approach creates the zigzag motion that moves sediment alongshore.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "An oblique wave approach creates the zigzag motion that moves sediment alongshore.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** At an angle to the shoreline",
-            commonErrors: ["Thinking waves must travel parallel to the shore to cause drift."],
+            commonErrors: [
+              "Thinking waves must travel parallel to the shore to cause drift.",
+            ],
           },
         },
         {
@@ -246,14 +465,30 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Macrotidal", statement: "Coasts with a large tidal range, typically moving large sediment volumes." },
+              {
+                kind: "definition",
+                name: "Macrotidal",
+                statement:
+                  "Coasts with a large tidal range, typically moving large sediment volumes.",
+              },
             ],
             steps: [
-              { reasoning: "Macro- means large; macrotidal coasts have big tidal ranges.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Macro- means large; macrotidal coasts have big tidal ranges.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** A large tidal range",
-            commonErrors: ["Confusing macrotidal with microtidal (small range)."],
+            commonErrors: [
+              "Confusing macrotidal with microtidal (small range).",
+            ],
           },
         },
         {
@@ -266,7 +501,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Erode cliffs directly at the waterline" },
-              { id: "b", text: "Return water offshore through channels in the surf zone" },
+              {
+                id: "b",
+                text: "Return water offshore through channels in the surf zone",
+              },
               { id: "c", text: "Deposit sediment across the surf zone" },
               { id: "d", text: "Generate longshore drift" },
             ],
@@ -274,15 +512,36 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Rip currents", statement: "Narrow seaward flows that return water piled up on the beach through gaps in the surf zone." },
+              {
+                kind: "context",
+                name: "Rip currents",
+                statement:
+                  "Narrow seaward flows that return water piled up on the beach through gaps in the surf zone.",
+              },
             ],
             steps: [
-              { reasoning: "Swash piles water against the shore; rip currents drain it back seaward.", marks: 1, markCode: "M" },
-              { reasoning: "They are a safety hazard and a pathway for sediment offshore.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Swash piles water against the shore; rip currents drain it back seaward.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They are a safety hazard and a pathway for sediment offshore.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Return water offshore",
-            commonErrors: ["Confusing rip currents with longshore drift, which runs parallel to shore."],
+            commonErrors: [
+              "Confusing rip currents with longshore drift, which runs parallel to shore.",
+            ],
           },
         },
         {
@@ -292,28 +551,74 @@ export const lesson22: Lesson = {
           totalMarks: 4,
           stem: "Waves at a sheltered coast reach $2.0$ m in height, while waves at an exposed coast reach $4.0$ m.",
           parts: [
-            { label: "a", prompt: "Calculate the difference in wave height, in metres.", marks: 2 },
-            { label: "b", prompt: "Calculate the percentage by which the exposed-coast waves are higher.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Calculate the difference in wave height, in metres.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate the percentage by which the exposed-coast waves are higher.",
+              marks: 2,
+            },
           ],
           response: {
             type: "numeric",
             parts: [
-              { label: "(a) Difference in wave height", answer: 2.0, unit: "m" },
+              {
+                label: "(a) Difference in wave height",
+                answer: 2.0,
+                unit: "m",
+              },
               { label: "(b) Percentage difference", answer: 100, unit: "%" },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Percentage change", statement: "Percentage difference $= \\dfrac{\\text{difference}}{\\text{original}} \\times 100$." },
+              {
+                kind: "formula",
+                name: "Percentage change",
+                statement:
+                  "Percentage difference $= \\dfrac{\\text{difference}}{\\text{original}} \\times 100$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Subtract the sheltered height from the exposed height.", working: "4.0 - 2.0 = 2.0", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the difference.", working: "2.0\\,\\mathrm{m}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Divide the difference by the sheltered height and multiply by 100.", working: "\\frac{2.0}{2.0} \\times 100 = 100", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the percentage.", working: "100\\%", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Subtract the sheltered height from the exposed height.",
+                working: "4.0 - 2.0 = 2.0",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the difference.",
+                working: "2.0\\,\\mathrm{m}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Divide the difference by the sheltered height and multiply by 100.",
+                working: "\\frac{2.0}{2.0} \\times 100 = 100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the percentage.",
+                working: "100\\%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $2.0$ m (b) $100\\%$",
-            commonErrors: ["Dividing by the larger value instead of the baseline sheltered height."],
+            commonErrors: [
+              "Dividing by the larger value instead of the baseline sheltered height.",
+            ],
           },
         },
         {
@@ -328,12 +633,32 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tidal range", statement: "The vertical difference between high and low water." },
+              {
+                kind: "definition",
+                name: "Tidal range",
+                statement:
+                  "The vertical difference between high and low water.",
+              },
             ],
             steps: [
-              { reasoning: "Range is high water minus low water.", working: "5.4 - 1.3 = 4.1", marks: 1, markCode: "M" },
-              { reasoning: "Check the subtraction.", working: "\\mathrm{HW} - \\mathrm{LW} = 4.1\\,\\mathrm{m}", marks: 1, markCode: "M" },
-              { reasoning: "State the range.", working: "4.1\\,\\mathrm{m}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Range is high water minus low water.",
+                working: "5.4 - 1.3 = 4.1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check the subtraction.",
+                working: "\\mathrm{HW} - \\mathrm{LW} = 4.1\\,\\mathrm{m}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the range.",
+                working: "4.1\\,\\mathrm{m}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Tidal range $= 4.1$ m",
             commonErrors: ["Adding the two levels instead of subtracting."],
@@ -346,8 +671,16 @@ export const lesson22: Lesson = {
           totalMarks: 4,
           stem: "A beach held $12\\,000$ m³ of sediment before winter storms; afterwards $9\\,000$ m³ remained.",
           parts: [
-            { label: "a", prompt: "Calculate the volume of sediment lost, in m³.", marks: 2 },
-            { label: "b", prompt: "Calculate the percentage of sediment lost.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Calculate the volume of sediment lost, in m³.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the percentage of sediment lost.",
+              marks: 2,
+            },
           ],
           response: {
             type: "numeric",
@@ -358,16 +691,48 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Percentage change", statement: "Percentage loss $= \\dfrac{\\text{loss}}{\\text{original}} \\times 100$." },
+              {
+                kind: "formula",
+                name: "Percentage change",
+                statement:
+                  "Percentage loss $= \\dfrac{\\text{loss}}{\\text{original}} \\times 100$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Subtract the remaining volume from the original.", working: "12\\,000 - 9\\,000 = 3\\,000", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the volume lost.", working: "3000\\,\\mathrm{m^3}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Divide the loss by the original volume and multiply by 100.", working: "\\frac{3000}{12\\,000} \\times 100 = 25", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the percentage.", working: "25\\%", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Subtract the remaining volume from the original.",
+                working: "12\\,000 - 9\\,000 = 3\\,000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the volume lost.",
+                working: "3000\\,\\mathrm{m^3}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Divide the loss by the original volume and multiply by 100.",
+                working: "\\frac{3000}{12\\,000} \\times 100 = 25",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the percentage.",
+                working: "25\\%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $3000$ m³ (b) $25\\%$",
-            commonErrors: ["Calculating the percentage of sediment remaining rather than lost."],
+            commonErrors: [
+              "Calculating the percentage of sediment remaining rather than lost.",
+            ],
           },
         },
         {
@@ -382,15 +747,38 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate equation", statement: "Volume $=$ rate $\\times$ time." },
+              {
+                kind: "formula",
+                name: "Rate equation",
+                statement: "Volume $=$ rate $\\times$ time.",
+              },
             ],
             steps: [
-              { reasoning: "Multiply the annual drift rate by the number of years.", working: "8\\,000 \\times 4 = 32\\,000", marks: 1, markCode: "M" },
-              { reasoning: "Check the units remain m³.", working: "\\mathrm{m^3\\,yr^{-1}} \\times \\mathrm{yr} = \\mathrm{m^3}", marks: 1, markCode: "M" },
-              { reasoning: "State the volume.", working: "32\\,000\\,\\mathrm{m^3}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Multiply the annual drift rate by the number of years.",
+                working: "8\\,000 \\times 4 = 32\\,000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check the units remain m³.",
+                working:
+                  "\\mathrm{m^3\\,yr^{-1}} \\times \\mathrm{yr} = \\mathrm{m^3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the volume.",
+                working: "32\\,000\\,\\mathrm{m^3}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$32\\,000$ m³",
-            commonErrors: ["Multiplying by 4 but forgetting the volume is cumulative, not annual."],
+            commonErrors: [
+              "Multiplying by 4 but forgetting the volume is cumulative, not annual.",
+            ],
           },
         },
         {
@@ -400,28 +788,77 @@ export const lesson22: Lesson = {
           totalMarks: 4,
           stem: "Longshore drift supplies $25\\,000$ m³ of sediment per year to a coastline. A growing spit retains $60\\%$ of the drift reaching it.",
           parts: [
-            { label: "a", prompt: "Calculate the total volume of drift over 6 years, in m³.", marks: 2 },
-            { label: "b", prompt: "Calculate the volume retained by the spit in 6 years, in m³.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Calculate the total volume of drift over 6 years, in m³.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate the volume retained by the spit in 6 years, in m³.",
+              marks: 2,
+            },
           ],
           response: {
             type: "numeric",
             parts: [
-              { label: "(a) Total drift over 6 years", answer: 150000, unit: "m³" },
-              { label: "(b) Volume retained by spit", answer: 90000, unit: "m³" },
+              {
+                label: "(a) Total drift over 6 years",
+                answer: 150000,
+                unit: "m³",
+              },
+              {
+                label: "(b) Volume retained by spit",
+                answer: 90000,
+                unit: "m³",
+              },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate and percentage", statement: "Total $=$ rate $\\times$ time; retained $=$ total $\\times$ percentage." },
+              {
+                kind: "formula",
+                name: "Rate and percentage",
+                statement:
+                  "Total $=$ rate $\\times$ time; retained $=$ total $\\times$ percentage.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Multiply the annual rate by 6 years.", working: "25\\,000 \\times 6 = 150\\,000", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the total volume.", working: "150\\,000\\,\\mathrm{m^3}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Take 60% of the total drift.", working: "0.60 \\times 150\\,000 = 90\\,000", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the retained volume.", working: "90\\,000\\,\\mathrm{m^3}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Multiply the annual rate by 6 years.",
+                working: "25\\,000 \\times 6 = 150\\,000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the total volume.",
+                working: "150\\,000\\,\\mathrm{m^3}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Take 60% of the total drift.",
+                working: "0.60 \\times 150\\,000 = 90\\,000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the retained volume.",
+                working: "90\\,000\\,\\mathrm{m^3}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $150\\,000$ m³ (b) $90\\,000$ m³",
-            commonErrors: ["Applying 60% to the annual rate instead of the 6-year total."],
+            commonErrors: [
+              "Applying 60% to the annual rate instead of the 6-year total.",
+            ],
           },
         },
         {
@@ -436,15 +873,39 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate equation", statement: "Distance $=$ displacement per cycle $\\times$ number of cycles." },
+              {
+                kind: "formula",
+                name: "Rate equation",
+                statement:
+                  "Distance $=$ displacement per cycle $\\times$ number of cycles.",
+              },
             ],
             steps: [
-              { reasoning: "Multiply the per-cycle displacement by cycles per day.", working: "3 \\times 500 = 1500", marks: 1, markCode: "M" },
-              { reasoning: "Check that this is a net landward value, not total swash.", working: "\\text{net per cycle} \\times \\text{cycles}", marks: 1, markCode: "M" },
-              { reasoning: "State the distance.", working: "1500\\,\\mathrm{m\\,day^{-1}}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Multiply the per-cycle displacement by cycles per day.",
+                working: "3 \\times 500 = 1500",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check that this is a net landward value, not total swash.",
+                working: "\\text{net per cycle} \\times \\text{cycles}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the distance.",
+                working: "1500\\,\\mathrm{m\\,day^{-1}}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$1500$ m per day",
-            commonErrors: ["Using gross swash rather than net displacement per cycle."],
+            commonErrors: [
+              "Using gross swash rather than net displacement per cycle.",
+            ],
           },
         },
         {
@@ -454,29 +915,86 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "A storm produces waves $6.5$ m high, compared with an average wave height of $1.8$ m.",
           parts: [
-            { label: "a", prompt: "Calculate the difference in wave height, in metres.", marks: 2 },
-            { label: "b", prompt: "Calculate how many times greater the storm wave height is than the average.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Calculate the difference in wave height, in metres.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate how many times greater the storm wave height is than the average.",
+              marks: 3,
+            },
           ],
           response: {
             type: "numeric",
             parts: [
-              { label: "(a) Difference in wave height", answer: 4.7, unit: "m" },
-              { label: "(b) Storm height as multiple of average", answer: 3.61, unit: "×", tolerance: 0.05 },
+              {
+                label: "(a) Difference in wave height",
+                answer: 4.7,
+                unit: "m",
+              },
+              {
+                label: "(b) Storm height as multiple of average",
+                answer: 3.61,
+                unit: "×",
+                tolerance: 0.05,
+              },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Ratio", statement: "Multiple $= \\dfrac{\\text{storm height}}{\\text{average height}}$." },
+              {
+                kind: "formula",
+                name: "Ratio",
+                statement:
+                  "Multiple $= \\dfrac{\\text{storm height}}{\\text{average height}}$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Subtract the average from the storm height.", working: "6.5 - 1.8 = 4.7", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the difference.", working: "4.7\\,\\mathrm{m}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Divide storm height by average height.", working: "\\frac{6.5}{1.8} \\approx 3.61", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Round appropriately and state the multiple.", working: "\\approx 3.6\\times", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Comment that storm waves carry far more erosive energy than average waves.", working: "E \\propto H^2\\ \\text{(energy scales with height squared)}", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning: "Subtract the average from the storm height.",
+                working: "6.5 - 1.8 = 4.7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the difference.",
+                working: "4.7\\,\\mathrm{m}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Divide storm height by average height.",
+                working: "\\frac{6.5}{1.8} \\approx 3.61",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Round appropriately and state the multiple.",
+                working: "\\approx 3.6\\times",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Comment that storm waves carry far more erosive energy than average waves.",
+                working:
+                  "E \\propto H^2\\ \\text{(energy scales with height squared)}",
+                marks: 1,
+                markCode: "R",
+              },
             ],
             finalAnswer: "(a) $4.7$ m (b) $\\approx 3.6$ times",
-            commonErrors: ["Comparing heights additively rather than as a ratio."],
+            commonErrors: [
+              "Comparing heights additively rather than as a ratio.",
+            ],
           },
         },
       ],
@@ -484,7 +1002,8 @@ export const lesson22: Lesson = {
     {
       id: "geo-u2-coastal-landforms",
       title: "Coastal landforms",
-      skill: "Explain the formation of cliffs, caves, arches, stacks, beaches, spits and bars by coastal processes.",
+      skill:
+        "Explain the formation of cliffs, caves, arches, stacks, beaches, spits and bars by coastal processes.",
       lesson: {
         sections: [
           {
@@ -501,13 +1020,23 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Erosional sequence", statement: "Cliff → cave → arch → stack → stump" },
-          { name: "Spit formation", statement: "Longshore drift deposits sediment across a bay mouth" },
-          { name: "Tombolo", statement: "Deposit connecting island to mainland" },
+          {
+            name: "Erosional sequence",
+            statement: "Cliff → cave → arch → stack → stump",
+          },
+          {
+            name: "Spit formation",
+            statement: "Longshore drift deposits sediment across a bay mouth",
+          },
+          {
+            name: "Tombolo",
+            statement: "Deposit connecting island to mainland",
+          },
         ],
         workedExample: {
           problem: "Explain the formation of a stack from a headland.",
-          solution: "Waves concentrate on a headland and erode a cave along a weakness. Hydraulic action and abrasion deepen the cave until it breaks through, forming an arch. Continued erosion removes the arch's support; it collapses, leaving an isolated stack that eventually erodes to a stump.",
+          solution:
+            "Waves concentrate on a headland and erode a cave along a weakness. Hydraulic action and abrasion deepen the cave until it breaks through, forming an arch. Continued erosion removes the arch's support; it collapses, leaving an isolated stack that eventually erodes to a stump.",
         },
       },
       questions: [
@@ -520,7 +1049,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Longshore drift depositing sediment across a bay" },
+              {
+                id: "a",
+                text: "Longshore drift depositing sediment across a bay",
+              },
               { id: "b", text: "Volcanic eruption building a cone" },
               { id: "c", text: "Glacial deposition in a valley" },
               { id: "d", text: "Erosion of a headland by waves" },
@@ -529,14 +1061,30 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Spit formation", statement: "Longshore drift carries sediment past a bay corner where it is deposited." },
+              {
+                kind: "context",
+                name: "Spit formation",
+                statement:
+                  "Longshore drift carries sediment past a bay corner where it is deposited.",
+              },
             ],
             steps: [
-              { reasoning: "Spits are depositional features built by longshore drift.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Spits are depositional features built by longshore drift.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Longshore drift deposition across a bay",
-            commonErrors: ["Confusing spits (depositional) with stacks (erosional)."],
+            commonErrors: [
+              "Confusing spits (depositional) with stacks (erosional).",
+            ],
           },
         },
         {
@@ -548,15 +1096,38 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Erosional sequence", statement: "Cliff → cave → arch → stack → stump, driven by wave attack on headlands." },
+              {
+                kind: "context",
+                name: "Erosional sequence",
+                statement:
+                  "Cliff → cave → arch → stack → stump, driven by wave attack on headlands.",
+              },
             ],
             steps: [
-              { reasoning: "Cliff forms by wave erosion at the base and mass movement above.", marks: 1, markCode: "M" },
-              { reasoning: "A cave develops where a weakness (joint, fault) is exploited by hydraulic action.", marks: 1, markCode: "M" },
-              { reasoning: "Cave breaks through to form an arch; arch collapses leaving a stack.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Cliff forms by wave erosion at the base and mass movement above.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A cave develops where a weakness (joint, fault) is exploited by hydraulic action.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cave breaks through to form an arch; arch collapses leaving a stack.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Cliff → cave → arch → stack → stump via wave erosion.",
-            commonErrors: ["Omitting the cave and arch stages or reversing the sequence."],
+            finalAnswer:
+              "Cliff → cave → arch → stack → stump via wave erosion.",
+            commonErrors: [
+              "Omitting the cave and arch stages or reversing the sequence.",
+            ],
           },
         },
         {
@@ -568,16 +1139,44 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Deposition", statement: "Where wave energy falls below the threshold needed to transport sediment, material is dropped." },
+              {
+                kind: "principle",
+                name: "Deposition",
+                statement:
+                  "Where wave energy falls below the threshold needed to transport sediment, material is dropped.",
+              },
             ],
             steps: [
-              { reasoning: "Wave energy decreases in shallow water or sheltered bays.", marks: 1, markCode: "M" },
-              { reasoning: "Sediment carried by longshore drift is deposited where energy falls.", marks: 1, markCode: "M" },
-              { reasoning: "Beaches form on open coasts; spits extend where drift passes a bay corner.", marks: 1, markCode: "R" },
-              { reasoning: "Deposits grow until wave/tide action reworks them — dynamic equilibrium.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Wave energy decreases in shallow water or sheltered bays.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Sediment carried by longshore drift is deposited where energy falls.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Beaches form on open coasts; spits extend where drift passes a bay corner.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Deposits grow until wave/tide action reworks them — dynamic equilibrium.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Reduced wave energy causes deposition, building beaches and spits.",
-            commonErrors: ["Attributing deposition to wave erosion — erosion and deposition are distinct processes."],
+            finalAnswer:
+              "Reduced wave energy causes deposition, building beaches and spits.",
+            commonErrors: [
+              "Attributing deposition to wave erosion — erosion and deposition are distinct processes.",
+            ],
           },
         },
         {
@@ -587,27 +1186,92 @@ export const lesson22: Lesson = {
           totalMarks: 8,
           stem: "Examine the formation of a named coastal landform sequence (e.g. stacks, spits, tombolos).",
           parts: [
-            { label: "a", prompt: "Identify the named coast and its landform sequence.", marks: 2 },
-            { label: "b", prompt: "Explain the processes forming the landforms.", marks: 3 },
-            { label: "c", prompt: "Evaluate how these landforms are used or managed.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the named coast and its landform sequence.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain the processes forming the landforms.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate how these landforms are used or managed.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Coastal sequences", statement: "Erosional sequences record wave attack on headlands; depositional sequences record drift and energy loss." },
+              {
+                kind: "principle",
+                name: "Coastal sequences",
+                statement:
+                  "Erosional sequences record wave attack on headlands; depositional sequences record drift and energy loss.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Named coast (e.g. Old Harry Rocks, Spurn Head) with correct sequence.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Accurate identification of landforms present.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Erosional processes: hydraulic action, abrasion creating caves/arches/stacks.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Depositional processes: longshore drift building spits/bars.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Correct process linked to each named landform.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Human use: tourism, recreation, navigation protection.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Management: protection of eroding stacks, maintenance of spits.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement on use vs conservation.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Named coast (e.g. Old Harry Rocks, Spurn Head) with correct sequence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Accurate identification of landforms present.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Erosional processes: hydraulic action, abrasion creating caves/arches/stacks.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Depositional processes: longshore drift building spits/bars.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Correct process linked to each named landform.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Human use: tourism, recreation, navigation protection.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Management: protection of eroding stacks, maintenance of spits.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Reasoned judgement on use vs conservation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Named coast + sequence. (b) Erosional/depositional processes. (c) Use and management evaluated.",
-            commonErrors: ["Describing landforms without the processes that form them."],
+            finalAnswer:
+              "(a) Named coast + sequence. (b) Erosional/depositional processes. (c) Use and management evaluated.",
+            commonErrors: [
+              "Describing landforms without the processes that form them.",
+            ],
           },
         },
         {
@@ -619,7 +1283,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "An isolated pillar of rock left after an arch collapses" },
+              {
+                id: "a",
+                text: "An isolated pillar of rock left after an arch collapses",
+              },
               { id: "b", text: "A river terrace" },
               { id: "c", text: "A ridge of deposited sand" },
               { id: "d", text: "A flooded sea cave" },
@@ -628,14 +1295,30 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stack", statement: "An isolated pillar of resistant rock remaining after an arch collapses." },
+              {
+                kind: "definition",
+                name: "Stack",
+                statement:
+                  "An isolated pillar of resistant rock remaining after an arch collapses.",
+              },
             ],
             steps: [
-              { reasoning: "Stacks are the erosional remnant of a collapsed arch.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Stacks are the erosional remnant of a collapsed arch.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Rock pillar from a collapsed arch",
-            commonErrors: ["Confusing stacks (erosional) with spits (depositional)."],
+            commonErrors: [
+              "Confusing stacks (erosional) with spits (depositional).",
+            ],
           },
         },
         {
@@ -656,14 +1339,30 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tombolo", statement: "A depositional ridge of sand or shingle connecting an island to the mainland." },
+              {
+                kind: "definition",
+                name: "Tombolo",
+                statement:
+                  "A depositional ridge of sand or shingle connecting an island to the mainland.",
+              },
             ],
             steps: [
-              { reasoning: "Tombolos are depositional links between islands and the shore.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Tombolos are depositional links between islands and the shore.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Connects an island to the mainland",
-            commonErrors: ["Confusing a tombolo with a spit, which does not necessarily link an island."],
+            commonErrors: [
+              "Confusing a tombolo with a spit, which does not necessarily link an island.",
+            ],
           },
         },
         {
@@ -676,7 +1375,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "River deposition at the coast" },
-              { id: "b", text: "Abrasion of the rock platform at the cliff base" },
+              {
+                id: "b",
+                text: "Abrasion of the rock platform at the cliff base",
+              },
               { id: "c", text: "Longshore drift along the shore" },
               { id: "d", text: "Volcanic lava flows" },
             ],
@@ -684,11 +1386,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Wave-cut platform", statement: "A flat rock surface exposed at the cliff base as abrasion removes material." },
+              {
+                kind: "context",
+                name: "Wave-cut platform",
+                statement:
+                  "A flat rock surface exposed at the cliff base as abrasion removes material.",
+              },
             ],
             steps: [
-              { reasoning: "The platform is cut by wave abrasion at the foot of the cliff, which then collapses.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The platform is cut by wave abrasion at the foot of the cliff, which then collapses.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Abrasion at the cliff base",
             commonErrors: ["Describing it as a depositional beach feature."],
@@ -712,11 +1428,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Lagoon formation", statement: "Depositional ridges (bars or spits) cut off a bay, trapping sheltered water behind them." },
+              {
+                kind: "principle",
+                name: "Lagoon formation",
+                statement:
+                  "Depositional ridges (bars or spits) cut off a bay, trapping sheltered water behind them.",
+              },
             ],
             steps: [
-              { reasoning: "Deposition across a bay mouth isolates the water behind the barrier.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Deposition across a bay mouth isolates the water behind the barrier.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** A bar or spit seals off part of a bay",
             commonErrors: ["Confusing coastal lagoons with river oxbow lakes."],
@@ -732,23 +1462,50 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Headlands are made of softer rock" },
-              { id: "b", text: "Wave rays are refracted and focused onto headlands, while bays receive less energy" },
-              { id: "c", text: "Longshore drift removes all sediment from bays" },
+              {
+                id: "b",
+                text: "Wave rays are refracted and focused onto headlands, while bays receive less energy",
+              },
+              {
+                id: "c",
+                text: "Longshore drift removes all sediment from bays",
+              },
               { id: "d", text: "Bays are always deeper than headlands" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Wave refraction", statement: "Waves bend as they enter shallow water, concentrating energy on headlands and dissipating it in bays." },
+              {
+                kind: "principle",
+                name: "Wave refraction",
+                statement:
+                  "Waves bend as they enter shallow water, concentrating energy on headlands and dissipating it in bays.",
+              },
             ],
             steps: [
-              { reasoning: "As waves approach the coast they refract, bending to parallel the shore.", marks: 1, markCode: "M" },
-              { reasoning: "This focuses wave energy on protruding headlands and shelters the bays between them.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "As waves approach the coast they refract, bending to parallel the shore.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This focuses wave energy on protruding headlands and shelters the bays between them.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Refraction focuses energy on headlands",
-            commonErrors: ["Ignoring refraction — the concentration of energy explains headland erosion."],
+            commonErrors: [
+              "Ignoring refraction — the concentration of energy explains headland erosion.",
+            ],
           },
         },
         {
@@ -763,15 +1520,38 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate equation", statement: "Time $= \\dfrac{\\text{distance}}{\\text{rate}}$." },
+              {
+                kind: "formula",
+                name: "Rate equation",
+                statement: "Time $= \\dfrac{\\text{distance}}{\\text{rate}}$.",
+              },
             ],
             steps: [
-              { reasoning: "Divide the height loss by the annual erosion rate.", working: "\\frac{6}{0.2} = 30", marks: 1, markCode: "M" },
-              { reasoning: "Check the units: metres divided by metres per year gives years.", working: "\\mathrm{m} \\div \\mathrm{m\\,yr^{-1}} = \\mathrm{yr}", marks: 1, markCode: "M" },
-              { reasoning: "State the time.", working: "30\\,\\mathrm{yr}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Divide the height loss by the annual erosion rate.",
+                working: "\\frac{6}{0.2} = 30",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check the units: metres divided by metres per year gives years.",
+                working:
+                  "\\mathrm{m} \\div \\mathrm{m\\,yr^{-1}} = \\mathrm{yr}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the time.",
+                working: "30\\,\\mathrm{yr}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$30$ years",
-            commonErrors: ["Dividing rate by distance instead of distance by rate."],
+            commonErrors: [
+              "Dividing rate by distance instead of distance by rate.",
+            ],
           },
         },
         {
@@ -786,15 +1566,38 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Area of a rectangle", statement: "$A = \\text{length} \\times \\text{width}$ with consistent units." },
+              {
+                kind: "formula",
+                name: "Area of a rectangle",
+                statement:
+                  "$A = \\text{length} \\times \\text{width}$ with consistent units.",
+              },
             ],
             steps: [
-              { reasoning: "Convert the width to kilometres for consistent units.", working: "40\\,\\mathrm{m} = 0.04\\,\\mathrm{km}", marks: 1, markCode: "M" },
-              { reasoning: "Multiply length by width.", working: "2 \\times 0.04 = 0.08", marks: 1, markCode: "M" },
-              { reasoning: "State the area in km².", working: "0.08\\,\\mathrm{km^2}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Convert the width to kilometres for consistent units.",
+                working: "40\\,\\mathrm{m} = 0.04\\,\\mathrm{km}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Multiply length by width.",
+                working: "2 \\times 0.04 = 0.08",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the area in km².",
+                working: "0.08\\,\\mathrm{km^2}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$0.08$ km²",
-            commonErrors: ["Multiplying 2 km by 40 m without converting units first."],
+            commonErrors: [
+              "Multiplying 2 km by 40 m without converting units first.",
+            ],
           },
         },
         {
@@ -804,28 +1607,75 @@ export const lesson22: Lesson = {
           totalMarks: 4,
           stem: "A coastal bar is $3$ km long and averages $80$ m wide. The lagoon behind it covers $1.2$ km².",
           parts: [
-            { label: "a", prompt: "Calculate the plan area of the bar, in km².", marks: 2 },
-            { label: "b", prompt: "Calculate the bar area as a percentage of the lagoon area.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Calculate the plan area of the bar, in km².",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate the bar area as a percentage of the lagoon area.",
+              marks: 2,
+            },
           ],
           response: {
             type: "numeric",
             parts: [
               { label: "(a) Bar area", answer: 0.24, unit: "km²" },
-              { label: "(b) Bar as percentage of lagoon", answer: 20, unit: "%" },
+              {
+                label: "(b) Bar as percentage of lagoon",
+                answer: 20,
+                unit: "%",
+              },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Area and percentage", statement: "$A = l \\times w$; percentage $= \\dfrac{\\text{part}}{\\text{whole}} \\times 100$." },
+              {
+                kind: "formula",
+                name: "Area and percentage",
+                statement:
+                  "$A = l \\times w$; percentage $= \\dfrac{\\text{part}}{\\text{whole}} \\times 100$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Convert width to kilometres and multiply by length.", working: "80\\,\\mathrm{m} = 0.08\\,\\mathrm{km};\\ A = 3 \\times 0.08 = 0.24", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the area.", working: "0.24\\,\\mathrm{km^2}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Divide bar area by lagoon area and multiply by 100.", working: "\\frac{0.24}{1.2} \\times 100 = 20", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the percentage.", working: "20\\%", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Convert width to kilometres and multiply by length.",
+                working:
+                  "80\\,\\mathrm{m} = 0.08\\,\\mathrm{km};\\ A = 3 \\times 0.08 = 0.24",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the area.",
+                working: "0.24\\,\\mathrm{km^2}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Divide bar area by lagoon area and multiply by 100.",
+                working: "\\frac{0.24}{1.2} \\times 100 = 20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the percentage.",
+                working: "20\\%",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $0.24$ km² (b) $20\\%$",
-            commonErrors: ["Multiplying 3 km by 80 m without converting units."],
+            commonErrors: [
+              "Multiplying 3 km by 80 m without converting units.",
+            ],
           },
         },
         {
@@ -840,15 +1690,37 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate equation", statement: "Distance $=$ rate $\\times$ time." },
+              {
+                kind: "formula",
+                name: "Rate equation",
+                statement: "Distance $=$ rate $\\times$ time.",
+              },
             ],
             steps: [
-              { reasoning: "Multiply the annual deepening rate by the number of years.", working: "0.4 \\times 15 = 6", marks: 1, markCode: "M" },
-              { reasoning: "Check the units: m/yr × yr = m.", working: "\\mathrm{m\\,yr^{-1}} \\times \\mathrm{yr}", marks: 1, markCode: "M" },
-              { reasoning: "State the depth.", working: "6\\,\\mathrm{m}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Multiply the annual deepening rate by the number of years.",
+                working: "0.4 \\times 15 = 6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check the units: m/yr × yr = m.",
+                working: "\\mathrm{m\\,yr^{-1}} \\times \\mathrm{yr}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the depth.",
+                working: "6\\,\\mathrm{m}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$6$ m",
-            commonErrors: ["Assuming the cave already has a depth before the 15 years."],
+            commonErrors: [
+              "Assuming the cave already has a depth before the 15 years.",
+            ],
           },
         },
         {
@@ -858,28 +1730,71 @@ export const lesson22: Lesson = {
           totalMarks: 4,
           stem: "A stack's top width is $8$ m and it narrows by $0.5$ m per year as erosion continues.",
           parts: [
-            { label: "a", prompt: "Calculate how many years until the width reaches 3 m.", marks: 2 },
-            { label: "b", prompt: "Calculate the total narrowing over that period.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Calculate how many years until the width reaches 3 m.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the total narrowing over that period.",
+              marks: 2,
+            },
           ],
           response: {
             type: "numeric",
             parts: [
-              { label: "(a) Time to reach 3 m width", answer: 10, unit: "years" },
+              {
+                label: "(a) Time to reach 3 m width",
+                answer: 10,
+                unit: "years",
+              },
               { label: "(b) Total narrowing", answer: 5, unit: "m" },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate equation", statement: "Time $= \\dfrac{\\text{change}}{\\text{rate}}$; change $=$ rate $\\times$ time." },
+              {
+                kind: "formula",
+                name: "Rate equation",
+                statement:
+                  "Time $= \\dfrac{\\text{change}}{\\text{rate}}$; change $=$ rate $\\times$ time.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Find the required narrowing: $8 - 3 = 5$ m.", working: "8 - 3 = 5", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Divide by the annual rate.", working: "\\frac{5}{0.5} = 10", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "The total narrowing is the change in width.", working: "8 - 3 = 5\\,\\mathrm{m}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the narrowing.", working: "5\\,\\mathrm{m}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Find the required narrowing: $8 - 3 = 5$ m.",
+                working: "8 - 3 = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Divide by the annual rate.",
+                working: "\\frac{5}{0.5} = 10",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "The total narrowing is the change in width.",
+                working: "8 - 3 = 5\\,\\mathrm{m}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the narrowing.",
+                working: "5\\,\\mathrm{m}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $10$ years (b) $5$ m",
-            commonErrors: ["Forgetting to subtract the target width from the initial width first."],
+            commonErrors: [
+              "Forgetting to subtract the target width from the initial width first.",
+            ],
           },
         },
         {
@@ -894,15 +1809,37 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate equation", statement: "Time $= \\dfrac{\\text{volume still needed}}{\\text{annual supply}}$." },
+              {
+                kind: "formula",
+                name: "Rate equation",
+                statement:
+                  "Time $= \\dfrac{\\text{volume still needed}}{\\text{annual supply}}$.",
+              },
             ],
             steps: [
-              { reasoning: "Find the remaining volume needed.", working: "100\\,000 - 40\\,000 = 60\\,000", marks: 1, markCode: "M" },
-              { reasoning: "Divide by the annual supply.", working: "\\frac{60\\,000}{20\\,000} = 3", marks: 1, markCode: "M" },
-              { reasoning: "State the time.", working: "3\\,\\mathrm{yr}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Find the remaining volume needed.",
+                working: "100\\,000 - 40\\,000 = 60\\,000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Divide by the annual supply.",
+                working: "\\frac{60\\,000}{20\\,000} = 3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the time.",
+                working: "3\\,\\mathrm{yr}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$3$ years",
-            commonErrors: ["Dividing the total target volume by the rate without subtracting existing sediment."],
+            commonErrors: [
+              "Dividing the total target volume by the rate without subtracting existing sediment.",
+            ],
           },
         },
         {
@@ -912,29 +1849,78 @@ export const lesson22: Lesson = {
           totalMarks: 5,
           stem: "A tombolo grew from $300$ m to $500$ m in length over $40$ years.",
           parts: [
-            { label: "a", prompt: "Calculate the total growth in length, in metres.", marks: 2 },
-            { label: "b", prompt: "Calculate the average annual growth rate, in m/year.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Calculate the total growth in length, in metres.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the average annual growth rate, in m/year.",
+              marks: 3,
+            },
           ],
           response: {
             type: "numeric",
             parts: [
               { label: "(a) Total growth", answer: 200, unit: "m" },
-              { label: "(b) Average annual growth rate", answer: 5, unit: "m/year" },
+              {
+                label: "(b) Average annual growth rate",
+                answer: 5,
+                unit: "m/year",
+              },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate equation", statement: "Rate $= \\dfrac{\\text{change}}{\\text{time}}$." },
+              {
+                kind: "formula",
+                name: "Rate equation",
+                statement: "Rate $= \\dfrac{\\text{change}}{\\text{time}}$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Subtract the initial length from the final length.", working: "500 - 300 = 200", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the growth.", working: "200\\,\\mathrm{m}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Divide the growth by the time elapsed.", working: "\\frac{200}{40} = 5", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the rate with units.", working: "5\\,\\mathrm{m\\,yr^{-1}}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Interpret the rate as steady accretion from longshore drift.", working: "\\text{steady drift supply}", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning: "Subtract the initial length from the final length.",
+                working: "500 - 300 = 200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the growth.",
+                working: "200\\,\\mathrm{m}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Divide the growth by the time elapsed.",
+                working: "\\frac{200}{40} = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the rate with units.",
+                working: "5\\,\\mathrm{m\\,yr^{-1}}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Interpret the rate as steady accretion from longshore drift.",
+                working: "\\text{steady drift supply}",
+                marks: 1,
+                markCode: "R",
+              },
             ],
             finalAnswer: "(a) $200$ m (b) $5$ m/year",
-            commonErrors: ["Dividing the final length by time instead of the growth."],
+            commonErrors: [
+              "Dividing the final length by time instead of the growth.",
+            ],
           },
         },
       ],

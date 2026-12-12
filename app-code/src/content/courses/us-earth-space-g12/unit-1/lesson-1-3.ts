@@ -5,13 +5,23 @@ export const lesson13: Lesson = {
   code: "1-3",
   title: "Natural Hazards and Resources",
   goal: "I CAN analyze natural hazards and evaluate resource management.",
-  standards: ["HS-ESS3-1", "HS-ESS3-2", "HS-ESS3-3", "HS-ESS3-4", "HS-ESS3-5", "HS-ESS3-6"],
+  standards: [
+    "HS-ESS3-1",
+    "HS-ESS3-2",
+    "HS-ESS3-3",
+    "HS-ESS3-4",
+    "HS-ESS3-5",
+    "HS-ESS3-6",
+  ],
   vocabulary: [
     { term: "Natural hazard", definition: "Natural event threatening humans." },
     { term: "Risk", definition: "Hazard × exposure × vulnerability." },
     { term: "Renewable resource", definition: "Replenishes naturally." },
     { term: "Nonrenewable", definition: "Finite supply." },
-    { term: "Sustainability", definition: "Meeting needs without compromising future." },
+    {
+      term: "Sustainability",
+      definition: "Meeting needs without compromising future.",
+    },
   ],
   concepts: [
     {
@@ -36,8 +46,10 @@ export const lesson13: Lesson = {
           { name: "Nonrenewable", statement: "Finite." },
         ],
         workedExample: {
-          problem: "Why is an earthquake in an uninhabited area not a disaster?",
-          solution: "Low exposure — few people/assets at risk, so hazard doesn't become a disaster despite same magnitude.",
+          problem:
+            "Why is an earthquake in an uninhabited area not a disaster?",
+          solution:
+            "Low exposure — few people/assets at risk, so hazard doesn't become a disaster despite same magnitude.",
         },
       },
       questions: [
@@ -47,47 +59,46 @@ export const lesson13: Lesson = {
           totalMarks: 1,
           stem: "A natural hazard becomes a disaster when ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "it always happens"
-                    },
-                    {
-                              "id": "b",
-                              "text": "it affects human populations"
-                    },
-                    {
-                              "id": "c",
-                              "text": "it's predicted"
-                    },
-                    {
-                              "id": "d",
-                              "text": "it's small"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "it always happens",
+              },
+              {
+                id: "b",
+                text: "it affects human populations",
+              },
+              {
+                id: "c",
+                text: "it's predicted",
+              },
+              {
+                id: "d",
+                text: "it's small",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Disaster",
-                              "statement": "Hazard + human impact."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "A hazard becomes a disaster when it impacts people, property or infrastructure.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** it affects human populations",
-          "commonErrors": [
-                    "Thinking all hazards are disasters."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Disaster",
+                statement: "Hazard + human impact.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A hazard becomes a disaster when it impacts people, property or infrastructure.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** it affects human populations",
+            commonErrors: ["Thinking all hazards are disasters."],
+          },
         },
         {
           id: "ess12-u1-natural-hazards-q2",
@@ -95,47 +106,46 @@ export const lesson13: Lesson = {
           totalMarks: 1,
           stem: "Which is a renewable resource?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "coal"
-                    },
-                    {
-                              "id": "b",
-                              "text": "natural gas"
-                    },
-                    {
-                              "id": "c",
-                              "text": "solar energy"
-                    },
-                    {
-                              "id": "d",
-                              "text": "petroleum"
-                    }
-          ],
-          "correctChoiceId": "c"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "coal",
+              },
+              {
+                id: "b",
+                text: "natural gas",
+              },
+              {
+                id: "c",
+                text: "solar energy",
+              },
+              {
+                id: "d",
+                text: "petroleum",
+              },
+            ],
+            correctChoiceId: "c",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Renewable",
-                              "statement": "Replenishes naturally."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Solar energy is renewable — the sun provides ongoing energy.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(c)** solar energy",
-          "commonErrors": [
-                    "Choosing a fossil fuel."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Renewable",
+                statement: "Replenishes naturally.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Solar energy is renewable — the sun provides ongoing energy.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(c)** solar energy",
+            commonErrors: ["Choosing a fossil fuel."],
+          },
         },
         {
           id: "ess12-u1-natural-hazards-q3",
@@ -143,34 +153,32 @@ export const lesson13: Lesson = {
           totalMarks: 1,
           stem: "Risk = hazard × exposure × vulnerability — how many factors?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Factors",
-                              "answer": 3
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Factors",
+                answer: 3,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "formula",
-                              "name": "Risk",
-                              "statement": "Three multiplicative factors."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "3 factors.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$3$",
-          "commonErrors": [
-                    "Missing vulnerability."
-          ]
-},
+            principles: [
+              {
+                kind: "formula",
+                name: "Risk",
+                statement: "Three multiplicative factors.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 factors.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$3$",
+            commonErrors: ["Missing vulnerability."],
+          },
         },
         {
           id: "ess12-u1-natural-hazards-q4",
@@ -178,38 +186,37 @@ export const lesson13: Lesson = {
           totalMarks: 2,
           stem: "Explain the difference between a natural hazard and a natural disaster, using an example.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Hazard",
-                              "statement": "Natural event itself."
-                    },
-                    {
-                              "kind": "definition",
-                              "name": "Disaster",
-                              "statement": "Hazard + human impact."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "A hazard is the natural event (earthquake, hurricane). A disaster occurs when the hazard impacts human populations — e.g., a magnitude 7 earthquake in a remote desert is a hazard but not a disaster; the same quake in a city is a disaster.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Correctly distinguishes with example.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Hazard = event; disaster = event + human impact.**",
-          "commonErrors": [
-                    "Using the terms interchangeably."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Hazard",
+                statement: "Natural event itself.",
+              },
+              {
+                kind: "definition",
+                name: "Disaster",
+                statement: "Hazard + human impact.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A hazard is the natural event (earthquake, hurricane). A disaster occurs when the hazard impacts human populations — e.g., a magnitude 7 earthquake in a remote desert is a hazard but not a disaster; the same quake in a city is a disaster.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correctly distinguishes with example.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Hazard = event; disaster = event + human impact.**",
+            commonErrors: ["Using the terms interchangeably."],
+          },
         },
       ],
     },

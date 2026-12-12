@@ -9,6 +9,7 @@ export const unit4: Unit = {
   id: "s0-u4",
   code: "4",
   title: "Materials and Their Properties",
-  description: "Explore how different materials feel, bend, float and are used.",
+  description:
+    "Explore how different materials feel, bend, float and are used.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45],
 };

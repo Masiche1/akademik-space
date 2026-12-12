@@ -221,6 +221,52 @@ export const exam25: Lesson = {
             finalAnswer: "**(a)** Shows only matching items",
           },
         },
+        {
+          id: "edpm3-u2-x5-q7",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows part of the 9 times table. What is the missing product for $9 \\times 7$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "9 times table",
+                columns: ["9 × n", "Product"],
+                rows: [
+                  ["5", "45"],
+                  ["6", "54"],
+                  ["7", "?"],
+                  ["8", "72"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "9 × 7", answer: 63, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Times tables",
+                statement: "9 × 7 = 63 (the pattern increases by 9 each row).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "54 + 9 = 63, and 63 + 9 = 72 fits the pattern.",
+                working: "63",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "63",
+            commonErrors: [
+              "Answering 62 or 64 — the 9 times table increases by 9 each step.",
+            ],
+          },
+        },
       ],
     },
   ],

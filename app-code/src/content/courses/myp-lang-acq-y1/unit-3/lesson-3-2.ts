@@ -13,16 +13,31 @@ export const lesson32: Lesson = {
   ],
   vocabulary: [
     { term: "Verb", definition: "A doing or being word: run, eat, is, have." },
-    { term: "Subject-verb agreement", definition: "The verb changes to match the subject: 'I am' but 'she is'." },
-    { term: "Present simple", definition: "The tense for habits and facts: 'I play football every day.'" },
-    { term: "Third person -s", definition: "Verbs add -s with he/she/it: 'she plays', 'he watches'." },
-    { term: "Auxiliary verb", definition: "A helping verb such as 'do' or 'does' used to make questions and negatives." },
+    {
+      term: "Subject-verb agreement",
+      definition: "The verb changes to match the subject: 'I am' but 'she is'.",
+    },
+    {
+      term: "Present simple",
+      definition:
+        "The tense for habits and facts: 'I play football every day.'",
+    },
+    {
+      term: "Third person -s",
+      definition: "Verbs add -s with he/she/it: 'she plays', 'he watches'.",
+    },
+    {
+      term: "Auxiliary verb",
+      definition:
+        "A helping verb such as 'do' or 'does' used to make questions and negatives.",
+    },
   ],
   concepts: [
     {
       id: "mla1-u3-be-have-got",
       title: "Verb 'be' and 'have got'",
-      skill: "Use am/is/are and have got/has got with correct subject agreement.",
+      skill:
+        "Use am/is/are and have got/has got with correct subject agreement.",
       lesson: {
         sections: [
           {
@@ -39,12 +54,19 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Be agreement", statement: "I am / he, she, it is / you, we, they are" },
-          { name: "Have got agreement", statement: "I/you/we/they have got / he, she, it has got" },
+          {
+            name: "Be agreement",
+            statement: "I am / he, she, it is / you, we, they are",
+          },
+          {
+            name: "Have got agreement",
+            statement: "I/you/we/they have got / he, she, it has got",
+          },
         ],
         workedExample: {
           problem: "Correct the sentence: 'My brother have got two cats.'",
-          solution: "'My brother' = he → 'has got': 'My brother has got two cats.'",
+          solution:
+            "'My brother' = he → 'has got': 'My brother has got two cats.'",
         },
       },
       questions: [
@@ -65,10 +87,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be agreement", statement: "'They' takes 'are'." },
+              {
+                kind: "convention",
+                name: "Be agreement",
+                statement: "'They' takes 'are'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — subject 'they' requires 'are'.", working: "are", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — subject 'they' requires 'are'.",
+                working: "are",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** are",
             commonErrors: ["Choosing 'is' — that is for he/she/it."],
@@ -83,11 +115,26 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "have got agreement", statement: "He/she/it takes 'has got'." },
+              {
+                kind: "convention",
+                name: "have got agreement",
+                statement: "He/she/it takes 'has got'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she' → 'has got'.", working: "has", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — complete correct sentence 'She has got a new bike.'", working: "She has got a new bike.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'she' → 'has got'.",
+                working: "has",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — complete correct sentence 'She has got a new bike.'",
+                working: "She has got a new bike.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "She has got a new bike.",
             commonErrors: ["'She have got' — missing the -s on has."],
@@ -102,15 +149,38 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Subject-verb agreement", statement: "Verb form must match the subject: I am; he/she/it is/has; plural subjects are/have." },
+              {
+                kind: "convention",
+                name: "Subject-verb agreement",
+                statement:
+                  "Verb form must match the subject: I am; he/she/it is/has; plural subjects are/have.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I is' → 'I am' (I takes am).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'friends has' → 'friends have' (plural subject).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — names the agreement rule correctly.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I is' → 'I am' (I takes am).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'friends has' → 'friends have' (plural subject).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — names the agreement rule correctly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(1) I am happy today. — 'I' takes 'am'. (2) My friends have got a dog. — plural takes 'have'.",
-            commonErrors: ["Correcting without identifying the agreement rule."],
+            finalAnswer:
+              "(1) I am happy today. — 'I' takes 'am'. (2) My friends have got a dog. — plural takes 'have'.",
+            commonErrors: [
+              "Correcting without identifying the agreement rule.",
+            ],
             examinerNote: "Both corrections and rule names needed.",
           },
         },
@@ -120,27 +190,92 @@ export const lesson32: Lesson = {
           totalMarks: 7,
           stem: "Write about your family using 'be' and 'have got' correctly.",
           parts: [
-            { label: "a", prompt: "Write two sentences with 'be' (am/is/are) about family members.", marks: 2 },
-            { label: "b", prompt: "Write two sentences with 'have got/has got' about possessions or features.", marks: 2 },
-            { label: "c", prompt: "Write one question with 'Have you got...?' and one with 'Is/Are...?', then answer each.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Write two sentences with 'be' (am/is/are) about family members.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write two sentences with 'have got/has got' about possessions or features.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one question with 'Have you got...?' and one with 'Is/Are...?', then answer each.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be and have got", statement: "Correct agreement: I am, he/she/it is/has, plural are/have." },
+              {
+                kind: "convention",
+                name: "Be and have got",
+                statement:
+                  "Correct agreement: I am, he/she/it is/has, plural are/have.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — two true sentences using correct be-forms.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — agreement correct in both (e.g. 'My sister is...', 'They are...').", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — two true sentences using have/has got correctly.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — has/have agreement correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — correct question forms: 'Have you got...?' / 'Is/Are...?'.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — correct question word order and question marks.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — answers match the questions grammatically.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — two true sentences using correct be-forms.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — agreement correct in both (e.g. 'My sister is...', 'They are...').",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — two true sentences using have/has got correctly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — has/have agreement correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — correct question forms: 'Have you got...?' / 'Is/Are...?'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — correct question word order and question marks.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — answers match the questions grammatically.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Four correct statements + two correct Q&A pairs.",
-            commonErrors: ["'Have you has got...?' — wrong auxiliary agreement.", "Statement word order in questions."],
-            examinerNote: "Questions must invert correctly: 'Have you got...?' not 'You have got...?'.",
+            commonErrors: [
+              "'Have you has got...?' — wrong auxiliary agreement.",
+              "Statement word order in questions.",
+            ],
+            examinerNote:
+              "Questions must invert correctly: 'Have you got...?' not 'You have got...?'.",
           },
         },
         {
@@ -160,10 +295,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be agreement", statement: "'I' takes 'am'." },
+              {
+                kind: "convention",
+                name: "Be agreement",
+                statement: "'I' takes 'am'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I am happy'.", working: "am", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'I am happy'.",
+                working: "am",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** am",
             commonErrors: ["Choosing 'is' — that is for he/she/it."],
@@ -187,10 +331,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "have got agreement", statement: "He/she/it takes 'has got'." },
+              {
+                kind: "convention",
+                name: "have got agreement",
+                statement: "He/she/it takes 'has got'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she' -> 'has got'.", working: "has", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'she' -> 'has got'.",
+                working: "has",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** has",
             commonErrors: ["Choosing 'have' — 'she' needs 'has'."],
@@ -204,16 +357,24 @@ export const lesson32: Lesson = {
           stem: "How many forms of the verb 'be' are used with I, he/she/it and you/we/they? Write the number (am, is, are).",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Number of be forms", answer: 3 },
-            ],
+            parts: [{ label: "(a) Number of be forms", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be forms", statement: "English 'be' has three present forms: am, is, are." },
+              {
+                kind: "convention",
+                name: "Be forms",
+                statement: "English 'be' has three present forms: am, is, are.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — am, is, are = 3 forms.", working: "3", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — am, is, are = 3 forms.",
+                working: "3",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "(a) 3",
             commonErrors: ["Counting 'be' itself as a fourth form."],
@@ -228,11 +389,26 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be agreement", statement: "Correct be-form for the subject: I am, he/she/it is, plural are." },
+              {
+                kind: "convention",
+                name: "Be agreement",
+                statement:
+                  "Correct be-form for the subject: I am, he/she/it is, plural are.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — two true sentences about family members.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct be-forms, capitals and full stops.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — two true sentences about family members.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct be-forms, capitals and full stops.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'My sister is eight. They are happy.'",
             commonErrors: ["'My sister are' — singular needs 'is'."],
@@ -256,10 +432,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be agreement", statement: "'They' takes 'are'." },
+              {
+                kind: "convention",
+                name: "Be agreement",
+                statement: "'They' takes 'are'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'they' requires 'are'.", working: "They are friends.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'they' requires 'are'.",
+                working: "They are friends.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** They are friends.",
             commonErrors: ["Choosing 'is' — that is for he/she/it."],
@@ -283,10 +468,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be negatives", statement: "Negatives add 'not' after the verb: 'She is not happy' / 'isn't'." },
+              {
+                kind: "convention",
+                name: "Be negatives",
+                statement:
+                  "Negatives add 'not' after the verb: 'She is not happy' / 'isn't'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'is not' keeps correct order.", working: "She is not happy.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'is not' keeps correct order.",
+                working: "She is not happy.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** She is not happy.",
             commonErrors: ["Putting 'not' before the verb."],
@@ -313,11 +509,27 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in family texts", statement: "Quantities pair with family nouns." },
+              {
+                kind: "skill",
+                name: "Numbers in family texts",
+                statement: "Quantities pair with family nouns.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'two sisters'.", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'one brother'.", working: "1", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'two sisters'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'one brother'.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 1",
             commonErrors: ["Swapping sisters and brothers."],
@@ -332,15 +544,39 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Subject-verb agreement", statement: "He/she/it -> is/has; I -> am/have; plural -> are/have." },
+              {
+                kind: "convention",
+                name: "Subject-verb agreement",
+                statement:
+                  "He/she/it -> is/has; I -> am/have; plural -> are/have.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'My brother has got two cats.' (he -> has).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'She is my friend.' (she -> is).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'They are happy today.' (they -> are).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'My brother has got two cats.' (he -> has).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'She is my friend.' (she -> is).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'They are happy today.' (they -> are).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(1) My brother has got two cats. (2) She is my friend. (3) They are happy today.",
-            commonErrors: ["Only correcting some sentences.", "'childs'-style errors left in."],
+            finalAnswer:
+              "(1) My brother has got two cats. (2) She is my friend. (3) They are happy today.",
+            commonErrors: [
+              "Only correcting some sentences.",
+              "'childs'-style errors left in.",
+            ],
             examinerNote: "Each correction earns 1 mark.",
           },
         },
@@ -361,13 +597,26 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be questions", statement: "Be-questions swap verb and subject: 'Are you...?' + question mark." },
+              {
+                kind: "convention",
+                name: "Be questions",
+                statement:
+                  "Be-questions swap verb and subject: 'Are you...?' + question mark.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Are' comes before 'you' — inverted order.", working: "Are you...", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Are' comes before 'you' — inverted order.",
+                working: "Are you...",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** It starts with 'Are' before the subject",
-            commonErrors: ["Thinking the question mark alone makes it a question — word order matters."],
+            commonErrors: [
+              "Thinking the question mark alone makes it a question — word order matters.",
+            ],
             examinerNote: "D1 for (a).",
           },
         },
@@ -394,10 +643,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Short answers", statement: "'Yes, I have' answers 'Have you got...?' — it means he has one." },
+              {
+                kind: "skill",
+                name: "Short answers",
+                statement:
+                  "'Yes, I have' answers 'Have you got...?' — it means he has one.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'Yes, I have' = yes, I have got a pen.", working: "he has a pen", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A: Listening — 'Yes, I have' = yes, I have got a pen.",
+                working: "he has a pen",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** He has a pen",
             commonErrors: ["Thinking B wants a pen — A asked the question."],
@@ -410,23 +670,69 @@ export const lesson32: Lesson = {
           totalMarks: 4,
           stem: "Write about your family and possessions using 'be' and 'have got'.",
           parts: [
-            { label: "a", prompt: "Write two sentences with 'be' (am/is/are).", marks: 1 },
-            { label: "b", prompt: "Write two sentences with 'have got/has got'.", marks: 1 },
-            { label: "c", prompt: "Write one question with 'Have you got...?' and one with 'Is/Are...?', then answer each.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write two sentences with 'be' (am/is/are).",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write two sentences with 'have got/has got'.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one question with 'Have you got...?' and one with 'Is/Are...?', then answer each.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be and have got", statement: "Correct agreement: I am/have, he/she/it is/has, plural are/have." },
+              {
+                kind: "convention",
+                name: "Be and have got",
+                statement:
+                  "Correct agreement: I am/have, he/she/it is/has, plural are/have.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — two correct be-sentences with right agreement.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — two correct have/has got sentences.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — correct question forms 'Have you got...?' / 'Is/Are...?'.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — correct word order, question marks and matching answers.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — two correct be-sentences with right agreement.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — two correct have/has got sentences.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — correct question forms 'Have you got...?' / 'Is/Are...?'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — correct word order, question marks and matching answers.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Two be-sentences + two have-got sentences + two correct Q&A pairs.",
-            commonErrors: ["'Have you has got' — wrong auxiliary.", "Statement order in questions."],
+            finalAnswer:
+              "Two be-sentences + two have-got sentences + two correct Q&A pairs.",
+            commonErrors: [
+              "'Have you has got' — wrong auxiliary.",
+              "Statement order in questions.",
+            ],
             examinerNote: "All sentences must show correct agreement.",
           },
         },
@@ -451,15 +757,39 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in pet texts", statement: "Quantities pair with their animals." },
+              {
+                kind: "skill",
+                name: "Numbers in pet texts",
+                statement: "Quantities pair with their animals.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'two cats'.", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'one dog'.", working: "1", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'one rabbit'.", working: "1", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'two cats'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'one dog'.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'one rabbit'.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 1 (c) 1",
-            commonErrors: ["Counting the rabbit as the speaker's pet — it is the sister's."],
+            commonErrors: [
+              "Counting the rabbit as the speaker's pet — it is the sister's.",
+            ],
             examinerNote: "Accept number words.",
           },
         },
@@ -468,7 +798,8 @@ export const lesson32: Lesson = {
     {
       id: "mla1-u3-present-simple",
       title: "Present simple for habits and facts",
-      skill: "Use the present simple for routines, facts and likes, including the third-person -s.",
+      skill:
+        "Use the present simple for routines, facts and likes, including the third-person -s.",
       lesson: {
         sections: [
           {
@@ -485,11 +816,17 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Present simple", statement: "Subject + verb(+s for he/she/it); do/does for questions and negatives" },
+          {
+            name: "Present simple",
+            statement:
+              "Subject + verb(+s for he/she/it); do/does for questions and negatives",
+          },
         ],
         workedExample: {
-          problem: "Write about your morning routine in two sentences using 'every day'.",
-          solution: "'I get up at seven every day. I have breakfast at half past seven.'",
+          problem:
+            "Write about your morning routine in two sentences using 'every day'.",
+          solution:
+            "'I get up at seven every day. I have breakfast at half past seven.'",
         },
       },
       questions: [
@@ -510,10 +847,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Third person -s", statement: "He/she/it takes verb + s/es in present simple." },
+              {
+                kind: "convention",
+                name: "Third person -s",
+                statement: "He/she/it takes verb + s/es in present simple.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she' requires 'plays' (verb + s).", working: "plays", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'she' requires 'plays' (verb + s).",
+                working: "plays",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** She plays tennis every week.",
             commonErrors: ["Choosing (a) — forgetting the -s for 'she'."],
@@ -528,11 +875,27 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Do-questions", statement: "Present simple questions use Do/Does + subject + base verb." },
+              {
+                kind: "convention",
+                name: "Do-questions",
+                statement:
+                  "Present simple questions use Do/Does + subject + base verb.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Do you like pizza?' with correct order.", working: "Do you like pizza?", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — question mark at the end.", working: "?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Do you like pizza?' with correct order.",
+                working: "Do you like pizza?",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — question mark at the end.",
+                working: "?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Do you like pizza?",
             commonErrors: ["'You do like pizza?' — wrong question order."],
@@ -547,17 +910,47 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present simple negatives and -s", statement: "Negatives use don't/doesn't; he/she/it verbs take -s." },
+              {
+                kind: "convention",
+                name: "Present simple negatives and -s",
+                statement:
+                  "Negatives use don't/doesn't; he/she/it verbs take -s.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'He doesn't like milk' (he/she/it → doesn't).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'My sister watches TV' (verb + es after -ch).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — explains the doesn't rule for third person.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains the -es spelling rule.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'He doesn't like milk' (he/she/it → doesn't).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'My sister watches TV' (verb + es after -ch).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains the doesn't rule for third person.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains the -es spelling rule.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(1) He doesn't like milk. — third person uses doesn't. (2) My sister watches TV — -ch takes -es.",
-            commonErrors: ["'He don't' — mixing persons.", "'watchs' instead of 'watches'."],
-            examinerNote: "Both corrections plus rule explanations needed for full marks.",
+            finalAnswer:
+              "(1) He doesn't like milk. — third person uses doesn't. (2) My sister watches TV — -ch takes -es.",
+            commonErrors: [
+              "'He don't' — mixing persons.",
+              "'watchs' instead of 'watches'.",
+            ],
+            examinerNote:
+              "Both corrections plus rule explanations needed for full marks.",
           },
         },
         {
@@ -566,28 +959,101 @@ export const lesson32: Lesson = {
           totalMarks: 8,
           stem: "Write about your typical school day in the present simple.",
           parts: [
-            { label: "a", prompt: "Write four sentences about what you do every day (morning to afternoon).", marks: 3 },
-            { label: "b", prompt: "Include at least two time/frequency words (every day, always, usually, sometimes, never).", marks: 2 },
-            { label: "c", prompt: "Check the -s rule for any he/she/it sentences and correct all errors.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Write four sentences about what you do every day (morning to afternoon).",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Include at least two time/frequency words (every day, always, usually, sometimes, never).",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check the -s rule for any he/she/it sentences and correct all errors.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present simple accuracy", statement: "Correct verb forms, -s for third person, frequency adverbs, punctuation." },
+              {
+                kind: "convention",
+                name: "Present simple accuracy",
+                statement:
+                  "Correct verb forms, -s for third person, frequency adverbs, punctuation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — four sentences describing a real daily routine in order.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct present simple verb forms throughout.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — accurate spelling and punctuation.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — two frequency/time expressions used correctly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — expressions fit naturally in the sentences.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check applied; third-person -s verified.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final version has zero verb-agreement errors.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — final text is understandable and coherent.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — four sentences describing a real daily routine in order.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct present simple verb forms throughout.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — accurate spelling and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — two frequency/time expressions used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — expressions fit naturally in the sentences.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check applied; third-person -s verified.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final version has zero verb-agreement errors.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — final text is understandable and coherent.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Four correct present-simple sentences with two frequency words and no agreement errors.",
-            commonErrors: ["Missing -s on third-person verbs.", "Using past tense ('I went') instead of present simple."],
-            examinerNote: "Routine must be plausible and consistently present tense.",
+            finalAnswer:
+              "Four correct present-simple sentences with two frequency words and no agreement errors.",
+            commonErrors: [
+              "Missing -s on third-person verbs.",
+              "Using past tense ('I went') instead of present simple.",
+            ],
+            examinerNote:
+              "Routine must be plausible and consistently present tense.",
           },
         },
         {
@@ -607,10 +1073,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Third person -s", statement: "He/she/it takes verb + s in present simple." },
+              {
+                kind: "convention",
+                name: "Third person -s",
+                statement: "He/she/it takes verb + s in present simple.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she' requires 'plays'.", working: "plays", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'she' requires 'plays'.",
+                working: "plays",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** plays",
             commonErrors: ["Choosing 'play' — missing the -s for 'she'."],
@@ -634,10 +1109,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present simple signals", statement: "'Every day', 'always', 'usually', 'sometimes', 'never' signal present simple." },
+              {
+                kind: "convention",
+                name: "Present simple signals",
+                statement:
+                  "'Every day', 'always', 'usually', 'sometimes', 'never' signal present simple.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'every day' signals a routine in present simple.", working: "every day", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'every day' signals a routine in present simple.",
+                working: "every day",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** Every day",
             commonErrors: ["Choosing past/future time words."],
@@ -657,16 +1143,25 @@ export const lesson32: Lesson = {
           stem: "Read the text and write the number: how many days do you play football?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Football days", answer: 3 },
-            ],
+            parts: [{ label: "(a) Football days", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting days", statement: "Count the named days for each activity." },
+              {
+                kind: "skill",
+                name: "Counting days",
+                statement: "Count the named days for each activity.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — Monday, Wednesday, Friday = 3 days.", working: "3", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — Monday, Wednesday, Friday = 3 days.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 3",
             commonErrors: ["Counting swimming days too."],
@@ -681,14 +1176,31 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present simple routine", statement: "Routines use present simple: 'I get up at seven every day.'" },
+              {
+                kind: "convention",
+                name: "Present simple routine",
+                statement:
+                  "Routines use present simple: 'I get up at seven every day.'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — a correct routine sentence.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — capital letter and full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — a correct routine sentence.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — capital letter and full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'I get up at seven every morning.'",
-            commonErrors: ["Using past tense ('I got up') instead of present simple."],
+            commonErrors: [
+              "Using past tense ('I got up') instead of present simple.",
+            ],
             examinerNote: "Must describe a regular morning activity.",
           },
         },
@@ -709,13 +1221,26 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Does-questions", statement: "Third person questions use Does + subject + base verb: 'Does she play tennis?'" },
+              {
+                kind: "convention",
+                name: "Does-questions",
+                statement:
+                  "Third person questions use Does + subject + base verb: 'Does she play tennis?'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Does she play' is correct (does + base verb).", working: "Does she play tennis?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Does she play' is correct (does + base verb).",
+                working: "Does she play tennis?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Does she play tennis?",
-            commonErrors: ["Choosing (a) — a statement with a question mark is still wrong."],
+            commonErrors: [
+              "Choosing (a) — a statement with a question mark is still wrong.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -736,10 +1261,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present simple negatives", statement: "He/she/it -> doesn't + base verb: 'He doesn't like milk.'" },
+              {
+                kind: "convention",
+                name: "Present simple negatives",
+                statement:
+                  "He/she/it -> doesn't + base verb: 'He doesn't like milk.'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'he' takes 'doesn't' + base verb 'like'.", working: "He doesn't like milk.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'he' takes 'doesn't' + base verb 'like'.",
+                working: "He doesn't like milk.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** He doesn't like milk.",
             commonErrors: ["'doesn't likes' — double marking is wrong."],
@@ -766,14 +1302,33 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Times in routines", statement: "Routine times answer 'when' questions." },
+              {
+                kind: "skill",
+                name: "Times in routines",
+                statement: "Routine times answer 'when' questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'get up at seven'.", working: "7", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'go to school at eight o'clock'.", working: "8", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'get up at seven'.",
+                working: "7",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'go to school at eight o'clock'.",
+                working: "8",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 7 (b) 8",
-            commonErrors: ["Writing 7.5 for (a) — half past is breakfast, not getting up."],
+            commonErrors: [
+              "Writing 7.5 for (a) — half past is breakfast, not getting up.",
+            ],
             examinerNote: "Accept number words.",
           },
         },
@@ -785,15 +1340,37 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present simple accuracy", statement: "Negatives use doesn't for he/she/it; -s only for he/she/it." },
+              {
+                kind: "convention",
+                name: "Present simple accuracy",
+                statement:
+                  "Negatives use doesn't for he/she/it; -s only for he/she/it.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'He doesn't like milk.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'My sister watches TV' (-ch -> -es).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'They play football' (plural -> no -s).", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'He doesn't like milk.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'My sister watches TV' (-ch -> -es).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'They play football' (plural -> no -s).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(1) He doesn't like milk. (2) My sister watches TV. (3) They play football.",
-            commonErrors: ["'watchs' instead of 'watches'; 'they plays' — plural needs base form."],
+            finalAnswer:
+              "(1) He doesn't like milk. (2) My sister watches TV. (3) They play football.",
+            commonErrors: [
+              "'watchs' instead of 'watches'; 'they plays' — plural needs base form.",
+            ],
             examinerNote: "Each correction earns 1 mark.",
           },
         },
@@ -805,7 +1382,10 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Because 'she' is singular third person and 'watch' ends in -ch" },
+              {
+                id: "a",
+                text: "Because 'she' is singular third person and 'watch' ends in -ch",
+              },
               { id: "b", text: "Because 'evening' needs -es" },
               { id: "c", text: "Because TV is plural" },
               { id: "d", text: "There is no reason" },
@@ -814,12 +1394,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Third person -es", statement: "He/she/it verbs add -s, or -es after -s/-sh/-ch/-x: 'she watches'." },
+              {
+                kind: "convention",
+                name: "Third person -es",
+                statement:
+                  "He/she/it verbs add -s, or -es after -s/-sh/-ch/-x: 'she watches'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she' + 'watch' (-ch) -> 'watches'.", working: "she watches", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'she' + 'watch' (-ch) -> 'watches'.",
+                working: "she watches",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(a)** Because 'she' is singular third person and 'watch' ends in -ch",
+            finalAnswer:
+              "**(a)** Because 'she' is singular third person and 'watch' ends in -ch",
             commonErrors: ["Thinking the -es comes from 'TV' or 'evening'."],
             examinerNote: "D1 for (a).",
           },
@@ -847,10 +1439,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Preferences in dialogue", statement: "'Prefer' names the stronger choice." },
+              {
+                kind: "skill",
+                name: "Preferences in dialogue",
+                statement: "'Prefer' names the stronger choice.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A: Listening — 'I prefer pasta.'", working: "pasta", marks: 1, markCode: "A" },
+              {
+                reasoning: "Criterion A: Listening — 'I prefer pasta.'",
+                working: "pasta",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Pasta",
             commonErrors: ["Choosing 'both' — that is A's answer."],
@@ -863,24 +1464,72 @@ export const lesson32: Lesson = {
           totalMarks: 4,
           stem: "Write about your typical school day in the present simple.",
           parts: [
-            { label: "a", prompt: "Write three sentences about what you do every day.", marks: 2 },
-            { label: "b", prompt: "Include at least two frequency words (every day, always, usually, sometimes, never).", marks: 1 },
-            { label: "c", prompt: "Check the -s rule for any he/she/it sentences and correct all errors.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write three sentences about what you do every day.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Include at least two frequency words (every day, always, usually, sometimes, never).",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check the -s rule for any he/she/it sentences and correct all errors.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Present simple accuracy", statement: "Correct verb forms, -s for third person, frequency words, punctuation." },
+              {
+                kind: "convention",
+                name: "Present simple accuracy",
+                statement:
+                  "Correct verb forms, -s for third person, frequency words, punctuation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three sentences about a real daily routine.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct present simple verb forms.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — two frequency/time expressions used correctly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — self-check applied; final version has no agreement errors.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — three sentences about a real daily routine.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct present simple verb forms.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — two frequency/time expressions used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — self-check applied; final version has no agreement errors.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Three correct present-simple sentences + two frequency words + no errors.",
-            commonErrors: ["Missing -s on third-person verbs.", "Past tense instead of present."],
-            examinerNote: "Routine must be plausible and consistently present tense.",
+            finalAnswer:
+              "Three correct present-simple sentences + two frequency words + no errors.",
+            commonErrors: [
+              "Missing -s on third-person verbs.",
+              "Past tense instead of present.",
+            ],
+            examinerNote:
+              "Routine must be plausible and consistently present tense.",
           },
         },
         {
@@ -904,12 +1553,34 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting schedule days", statement: "Count the named days for each activity." },
+              {
+                kind: "skill",
+                name: "Counting schedule days",
+                statement: "Count the named days for each activity.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — Monday and Thursday = 2.", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — Tuesday and Friday = 2.", working: "2", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — Wednesday only = 1.", working: "1", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — Monday and Thursday = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — Tuesday and Friday = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — Wednesday only = 1.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 2 (c) 1",
             commonErrors: ["Counting Wednesday for football — it is music."],

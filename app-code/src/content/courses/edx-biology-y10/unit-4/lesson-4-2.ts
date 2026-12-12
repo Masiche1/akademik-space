@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  enzymeFigure,
+  graphFigure,
+  quadratFigure,
+} from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "ebi10-u4-lesson-4-2",
@@ -35,10 +41,38 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Enzyme experiments",
+            figure: enzymeFigure({
+              caption:
+                "Enzyme activity experiment: vary one factor, time the reaction",
+            }),
             body: "**Variables**: independent (temperature, pH, substrate concentration), dependent (rate — time for colour change/disappearance of cross), controls (enzyme volume, substrate amount, pH if not testing it).\n\n**Methods**: amylase + starch (iodine test timing — when starch gone), catalase + H₂O₂ (gas syringe volume vs time), lipase + milk (colour change). **Temperature**: water bath at set temps, measure rate at each. **pH**: buffer solutions at different pH.",
           },
           {
             heading: "Data handling",
+            figure: graphFigure({
+              x: [0, 80],
+              y: [0, 0.04],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0.001],
+                    [10, 0.004],
+                    [20, 0.009],
+                    [30, 0.017],
+                    [37, 0.033],
+                    [45, 0.025],
+                    [50, 0.015],
+                    [60, 0.008],
+                    [70, 0.005],
+                    [80, 0.003],
+                  ],
+                  label: "Rate (s⁻¹)",
+                },
+              ],
+              caption:
+                "Rate against temperature: peak at the optimum, falling at extremes",
+            }),
             body: "Record time for reaction at each condition → calculate rate = 1/time. Plot rate vs temperature/pH — expect optimum curve. **Errors**: temperature drift, timing consistency (same person or light gate), substrate freshness.\n\n**Interpretation**: low rate at extremes (denaturation), peak at optimum. Compare to human body conditions (~37°C, pH ~7).",
           },
         ],
@@ -55,6 +89,18 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "Amylase test: starch gone at 60s (40°C), 30s (37°C), 120s (20°C). Rates?",
+          figure: acctTable(
+            ["Temperature", "Time for starch to disappear (s)", "Rate = 1 ÷ time (s⁻¹)"],
+            [
+              ["20 °C", "120", "0.008"],
+              ["37 °C", "30", "0.033"],
+              ["40 °C", "60", "0.017"],
+            ],
+            {
+              title: "Amylase–starch experiment results",
+              caption: "Fastest rate at 37 °C — the optimum temperature",
+            },
+          ),
           solution:
             "1/60, 1/30, 1/120 = 0.017, 0.033, 0.008 s⁻¹ — fastest at 37°C.",
         },
@@ -236,10 +282,26 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Sampling methods",
+            figure: quadratFigure({
+              caption:
+                "A quadrat frame placed randomly in the habitat for systematic sampling",
+            }),
             body: "**Quadrat**: 0.5m×0.5m or 1m×1m frame — place randomly (throw/numbered grid) to avoid bias. Count species inside — frequency (% quadrats containing species), density (count per m²), abundance. **Transect**: line across habitat — place quadrats at intervals (systematic sampling).\n\n**Sample size**: enough quadrats to represent habitat — minimum 10-20 for reliability. **Randomisation**: use random numbers for placement — prevents cherry-picking.",
           },
           {
             heading: "Biodiversity measurement",
+            figure: acctTable(
+              ["Species", "Individuals (n)", "Total N", "(n/N)²"],
+              [
+                ["A", "20", "40", "0.250"],
+                ["B", "15", "40", "0.141"],
+                ["C", "5", "40", "0.016"],
+              ],
+              {
+                title: "Simpson's index calculation",
+                caption: "D = Σ(n/N)² — lower D means higher biodiversity",
+              },
+            ),
             body: "**Simpson's index**: D = Σ(n/N)² where n = individuals of species, N = total. Lower D = higher biodiversity. **Species richness**: number of different species. **Evenness**: how equal abundances are.\n\n**Data presentation**: species-frequency tables, bar charts (abundance per species), comparison between sites. **Limitations**: sampling error, seasonal variation, observer bias in identification.",
           },
         ],
@@ -256,6 +318,18 @@ export const lesson42: Lesson = {
         workedExample: {
           problem:
             "10 quadrats: species A in 8, B in 5, C in 2. Frequency of A?",
+          figure: acctTable(
+            ["Species", "Quadrats containing it (out of 10)", "Frequency (%)"],
+            [
+              ["A", "8", "80"],
+              ["B", "5", "50"],
+              ["C", "2", "20"],
+            ],
+            {
+              title: "Species frequency across quadrats",
+              caption: "Frequency = quadrats containing species ÷ total quadrats × 100",
+            },
+          ),
           solution: "8/10 × 100 = 80%.",
         },
       },
@@ -434,7 +508,65 @@ export const lesson42: Lesson = {
             commonErrors: ["Different methods.", "No index used."],
           },
         },
+        {
+          id: "ebi10-u4-ecology-q5",
+          figure: acctTable(
+            ["Species", "Individuals counted (n)"],
+            [
+              ["Grass", "20"],
+              ["Clover", "15"],
+              ["Dandelion", "5"],
+            ],
+            {
+              title: "Quadrat counts at a grassland site",
+              caption: "Total N = 40 individuals; Simpson's index D = Σ(n/N)²",
+            },
+          ),
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the number of individuals of three plant species counted in a series of quadrats at a grassland site, giving a total of 40 individuals. Calculate Simpson's index (D = Σ(n/N)²) for this site. Show your working.",
+          response: {
+            type: "numeric",
+            parts: [{ label: "Simpson's index D", answer: 0.41, tolerance: 0.02 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Simpson's index",
+                statement: "D = Σ(n/N)², where n is the number of individuals of a species and N the total.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Calculate (n/N)² for each species: (20/40)² = 0.25, (15/40)² = 0.141, (5/40)² = 0.016.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sum the values.",
+                working: "0.25 + 0.141 + 0.016 = 0.406",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Give the answer to 2 decimal places.",
+                working: "0.41",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "D = 0.41",
+            commonErrors: [
+              "Using n instead of (n/N)² for each species.",
+              "Forgetting to square the proportions.",
+            ],
+          },
+        },
       ],
     },
   ],
 };
+
+

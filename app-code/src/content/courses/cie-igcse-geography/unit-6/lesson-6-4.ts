@@ -804,7 +804,11 @@ export const lesson64: Lesson = {
             steps: [
               { reasoning: "Discuss requirements.", marks: 1, markCode: "M" },
               { reasoning: "Evaluate requirements.", marks: 1, markCode: "M" },
-              { reasoning: "Similarities/differences.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Similarities/differences.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Evidence.", marks: 1, markCode: "A" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
@@ -860,7 +864,11 @@ export const lesson64: Lesson = {
             ],
             steps: [
               { reasoning: "Role of judgement.", marks: 1, markCode: "M" },
-              { reasoning: "'It depends' with reasons.", marks: 1, markCode: "M" },
+              {
+                reasoning: "'It depends' with reasons.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Risk of no judgement.", marks: 1, markCode: "A" },
               { reasoning: "Evidence.", marks: 1, markCode: "A" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },

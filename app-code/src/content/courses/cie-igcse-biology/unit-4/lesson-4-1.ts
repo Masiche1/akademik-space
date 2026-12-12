@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  circulationFigure,
+  compareTables,
+  heartFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "cieb-u4-lesson-4-1",
@@ -7,39 +14,106 @@ export const lesson41: Lesson = {
   goal: "I CAN describe the mammalian circulatory system: heart structure, double circulation, blood vessels and blood components.",
   standards: ["0653 4.1", "0653 4.2"],
   vocabulary: [
-    { term: "Double circulation", definition: "Blood passes through the heart twice per complete circuit: pulmonary then systemic." },
-    { term: "Atrium", definition: "Upper chamber of the heart that receives blood." },
-    { term: "Ventricle", definition: "Lower chamber that pumps blood out; left wall thicker." },
-    { term: "Valve", definition: "Prevents backflow of blood in the heart and veins." },
-    { term: "Artery", definition: "Vessel carrying blood away from the heart; thick muscular wall." },
-    { term: "Capillary", definition: "Tiny vessel for exchange between blood and tissues; one-cell wall." },
-    { term: "Vein", definition: "Vessel carrying blood to the heart; has valves." },
-    { term: "Haemoglobin", definition: "Iron-containing protein in red blood cells that carries oxygen." },
+    {
+      term: "Double circulation",
+      definition:
+        "Blood passes through the heart twice per complete circuit: pulmonary then systemic.",
+    },
+    {
+      term: "Atrium",
+      definition: "Upper chamber of the heart that receives blood.",
+    },
+    {
+      term: "Ventricle",
+      definition: "Lower chamber that pumps blood out; left wall thicker.",
+    },
+    {
+      term: "Valve",
+      definition: "Prevents backflow of blood in the heart and veins.",
+    },
+    {
+      term: "Artery",
+      definition:
+        "Vessel carrying blood away from the heart; thick muscular wall.",
+    },
+    {
+      term: "Capillary",
+      definition:
+        "Tiny vessel for exchange between blood and tissues; one-cell wall.",
+    },
+    {
+      term: "Vein",
+      definition: "Vessel carrying blood to the heart; has valves.",
+    },
+    {
+      term: "Haemoglobin",
+      definition:
+        "Iron-containing protein in red blood cells that carries oxygen.",
+    },
   ],
   concepts: [
     {
       id: "cieb-u4-heart",
       title: "Heart and circulation",
-      skill: "Describe heart structure, trace blood flow, and explain double circulation.",
+      skill:
+        "Describe heart structure, trace blood flow, and explain double circulation.",
       lesson: {
         sections: [
           {
             heading: "Heart structure",
+            figure: heartFigure({
+              caption:
+                "The heart — four chambers, septum, valves and major vessels",
+            }),
             body: "- **4 chambers**: right atrium, right ventricle, left atrium, left ventricle.\n- **Valves** between atria/ventricles and at artery exits prevent backflow.\n- **Septum** separates left (oxygenated) and right (deoxygenated) sides.\n- Left ventricle wall is thicker — must pump to whole body.",
           },
           {
             heading: "Double circulation",
+            figure: circulationFigure(
+              "Double circulation — pulmonary circuit to the lungs and systemic circuit to the body",
+            ),
             body: "1. Right atrium → right ventricle → **pulmonary artery** → lungs (O₂ loaded)\n2. Lungs → **pulmonary vein** → left atrium → left ventricle\n3. **Aorta** → body tissues (O₂ delivered)\n4. Body → **vena cava** → right atrium",
           },
           {
             heading: "Why double?",
+            figure: compareTables(
+              {
+                title: "Pulmonary circulation",
+                columns: ["", ""],
+                rows: [
+                  [
+                    "Route",
+                    "right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium",
+                  ],
+                  ["Blood", "deoxygenated → oxygenated"],
+                  ["Purpose", "gas exchange in lungs"],
+                ],
+              },
+              {
+                title: "Systemic circulation",
+                columns: ["", ""],
+                rows: [
+                  [
+                    "Route",
+                    "left ventricle → aorta → body → vena cava → right atrium",
+                  ],
+                  ["Blood", "oxygenated → deoxygenated"],
+                  ["Purpose", "deliver O₂ and nutrients to tissues"],
+                ],
+              },
+              { caption: "The two circuits of double circulation" },
+            ),
             body: "Separates oxygenated and deoxygenated blood so tissues always receive fully oxygenated blood at high pressure — efficient supply.",
           },
         ],
         keyFormulas: [],
         workedExample: {
           problem: "Trace a red blood cell from the vena cava to the aorta.",
-          solution: "Vena cava → right atrium → right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → left ventricle → aorta.",
+          figure: circulationFigure(
+            "Follow the cell through the pulmonary and systemic circuits",
+          ),
+          solution:
+            "Vena cava → right atrium → right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → left ventricle → aorta.",
         },
       },
       questions: [
@@ -60,13 +134,26 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Pulmonary circuit", statement: "Pulmonary artery: heart → lungs (deoxygenated); pulmonary vein: lungs → heart (oxygenated)." },
+              {
+                kind: "property",
+                name: "Pulmonary circuit",
+                statement:
+                  "Pulmonary artery: heart → lungs (deoxygenated); pulmonary vein: lungs → heart (oxygenated).",
+              },
             ],
             steps: [
-              { reasoning: "Recall the exception: artery carries deoxygenated blood to lungs.", working: "\\text{pulmonary artery}", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Recall the exception: artery carries deoxygenated blood to lungs.",
+                working: "\\text{pulmonary artery}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Pulmonary artery",
-            commonErrors: ["Choosing pulmonary vein — that carries oxygenated blood TO the heart."],
+            commonErrors: [
+              "Choosing pulmonary vein — that carries oxygenated blood TO the heart.",
+            ],
           },
         },
         {
@@ -77,14 +164,31 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Left ventricle", statement: "Thicker/more muscular wall — pumps blood to whole body." },
+              {
+                kind: "property",
+                name: "Left ventricle",
+                statement:
+                  "Thicker/more muscular wall — pumps blood to whole body.",
+              },
             ],
             steps: [
-              { reasoning: "Give adaptations.", working: "\\text{thicker wall}", marks: 1, markCode: "M" },
-              { reasoning: "Link to function (body-wide pressure).", marks: 1, markCode: "A" },
+              {
+                reasoning: "Give adaptations.",
+                working: "\\text{thicker wall}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Link to function (body-wide pressure).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Thicker, more muscular wall to generate higher pressure for pumping blood around the whole body.",
-            commonErrors: ["Saying 'more chambers' — it's about wall thickness."],
+            finalAnswer:
+              "Thicker, more muscular wall to generate higher pressure for pumping blood around the whole body.",
+            commonErrors: [
+              "Saying 'more chambers' — it's about wall thickness.",
+            ],
           },
         },
         {
@@ -95,47 +199,155 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Double circulation", statement: "Pulmonary circuit + systemic circuit; blood passes through heart twice." },
+              {
+                kind: "property",
+                name: "Double circulation",
+                statement:
+                  "Pulmonary circuit + systemic circuit; blood passes through heart twice.",
+              },
             ],
             steps: [
-              { reasoning: "Describe pulmonary circuit.", working: "\\text{heart} \\to \\text{lungs} \\to \\text{heart}", marks: 1, markCode: "M" },
-              { reasoning: "Describe systemic circuit.", working: "\\text{heart} \\to \\text{body} \\to \\text{heart}", marks: 1, markCode: "M" },
-              { reasoning: "State blood passes heart twice per lap.", marks: 1, markCode: "M" },
-              { reasoning: "Conclude with benefit (oxygenated blood maintained).", marks: 1, markCode: "A" },
+              {
+                reasoning: "Describe pulmonary circuit.",
+                working: "\\text{heart} \\to \\text{lungs} \\to \\text{heart}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Describe systemic circuit.",
+                working: "\\text{heart} \\to \\text{body} \\to \\text{heart}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State blood passes heart twice per lap.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclude with benefit (oxygenated blood maintained).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Blood travels through the heart twice per complete circuit — once to the lungs (pulmonary) and once to the body (systemic) — keeping oxygenated and deoxygenated blood separate.",
+            finalAnswer:
+              "Blood travels through the heart twice per complete circuit — once to the lungs (pulmonary) and once to the body (systemic) — keeping oxygenated and deoxygenated blood separate.",
             commonErrors: ["Describing only one circuit."],
           },
         },
         {
           id: "cieb-u4-heart-q4",
+          figure: heartFigure({
+            caption: "Identify the chambers and vessels in this heart diagram",
+          }),
           difficulty: "challenge",
           totalMarks: 9,
           stem: "A student is asked to explain the path of blood through the heart and major vessels.",
           parts: [
-            { label: "a", prompt: "List the sequence of structures from vena cava to aorta.", marks: 4 },
-            { label: "b", prompt: "Explain the role of valves in the heart.", marks: 2 },
-            { label: "c", prompt: "Explain why the pulmonary artery is an exception to the 'arteries carry oxygenated blood' rule.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "List the sequence of structures from vena cava to aorta.",
+              marks: 4,
+            },
+            {
+              label: "b",
+              prompt: "Explain the role of valves in the heart.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why the pulmonary artery is an exception to the 'arteries carry oxygenated blood' rule.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Circulation path", statement: "VC → RA → RV → PA → lungs → PV → LA → LV → aorta." },
-              { kind: "property", name: "Valves", statement: "Prevent backflow, maintain one-way flow." },
+              {
+                kind: "property",
+                name: "Circulation path",
+                statement: "VC → RA → RV → PA → lungs → PV → LA → LV → aorta.",
+              },
+              {
+                kind: "property",
+                name: "Valves",
+                statement: "Prevent backflow, maintain one-way flow.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Give sequence up to lungs.", working: "\\text{VC} \\to \\text{RA} \\to \\text{RV} \\to \\text{PA}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Give sequence after lungs.", working: "\\text{lungs} \\to \\text{PV} \\to \\text{LA} \\to \\text{LV}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Finish with aorta.", working: "\\text{aorta}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Complete sequence in order.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Prevent backflow of blood.", working: "\\text{one-way}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Maintain efficient forward flow.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Artery defined by direction (away from heart), not oxygen content.", working: "\\text{away from heart}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "It carries deoxygenated blood to lungs for oxygenation.", working: "\\text{to lungs}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Conclude: name refers to direction, not contents.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Give sequence up to lungs.",
+                working:
+                  "\\text{VC} \\to \\text{RA} \\to \\text{RV} \\to \\text{PA}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Give sequence after lungs.",
+                working:
+                  "\\text{lungs} \\to \\text{PV} \\to \\text{LA} \\to \\text{LV}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Finish with aorta.",
+                working: "\\text{aorta}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Complete sequence in order.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Prevent backflow of blood.",
+                working: "\\text{one-way}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Maintain efficient forward flow.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Artery defined by direction (away from heart), not oxygen content.",
+                working: "\\text{away from heart}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It carries deoxygenated blood to lungs for oxygenation.",
+                working: "\\text{to lungs}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Conclude: name refers to direction, not contents.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) VC→RA→RV→PA→lungs→PV→LA→LV→aorta (b) prevent backflow (c) artery = away from heart; carries deoxygenated blood to lungs",
-            commonErrors: ["In (c) saying 'the rule is wrong' — it's a naming convention, not an error."],
+            finalAnswer:
+              "(a) VC→RA→RV→PA→lungs→PV→LA→LV→aorta (b) prevent backflow (c) artery = away from heart; carries deoxygenated blood to lungs",
+            commonErrors: [
+              "In (c) saying 'the rule is wrong' — it's a naming convention, not an error.",
+            ],
           },
         },
         {
@@ -155,13 +367,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Heart chambers", statement: "Pulmonary vein → left atrium." },
+              {
+                kind: "property",
+                name: "Heart chambers",
+                statement: "Pulmonary vein → left atrium.",
+              },
             ],
             steps: [
-              { reasoning: "Trace the pulmonary return.", working: "\\text{lungs} \\to \\text{PV} \\to \\text{left atrium}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Trace the pulmonary return.",
+                working:
+                  "\\text{lungs} \\to \\text{PV} \\to \\text{left atrium}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Left atrium",
-            commonErrors: ["Choosing right atrium — that receives deoxygenated blood from the vena cava."],
+            commonErrors: [
+              "Choosing right atrium — that receives deoxygenated blood from the vena cava.",
+            ],
           },
         },
         {
@@ -181,13 +405,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Systemic circuit", statement: "Left ventricle → aorta → body." },
+              {
+                kind: "property",
+                name: "Systemic circuit",
+                statement: "Left ventricle → aorta → body.",
+              },
             ],
             steps: [
-              { reasoning: "Match vessel to route.", working: "\\text{aorta} \\to \\text{body}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Match vessel to route.",
+                working: "\\text{aorta} \\to \\text{body}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Aorta",
-            commonErrors: ["Choosing pulmonary artery — that goes to the lungs, not the body."],
+            commonErrors: [
+              "Choosing pulmonary artery — that goes to the lungs, not the body.",
+            ],
           },
         },
         {
@@ -207,13 +442,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Heart valves", statement: "Ensure one-way flow of blood." },
+              {
+                kind: "property",
+                name: "Heart valves",
+                statement: "Ensure one-way flow of blood.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the valve function.", working: "\\text{prevent backflow}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the valve function.",
+                working: "\\text{prevent backflow}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Prevent the backflow of blood",
-            commonErrors: ["Choosing 'increase pressure' — valves maintain direction, not pressure."],
+            commonErrors: [
+              "Choosing 'increase pressure' — valves maintain direction, not pressure.",
+            ],
           },
         },
         {
@@ -227,14 +473,30 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate scaling", statement: "$70 \\times \\frac{30}{60} = 35$" },
+              {
+                kind: "formula",
+                name: "Rate scaling",
+                statement: "$70 \\times \\frac{30}{60} = 35$",
+              },
             ],
             steps: [
-              { reasoning: "Scale rate to half a minute.", working: "70 \\times 0.5", marks: 1, markCode: "M" },
-              { reasoning: "State answer.", working: "35\\,\\text{beats}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Scale rate to half a minute.",
+                working: "70 \\times 0.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "35\\,\\text{beats}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "35 beats",
-            commonErrors: ["Multiplying 70 × 30 (forgetting to convert to minutes)."],
+            commonErrors: [
+              "Multiplying 70 × 30 (forgetting to convert to minutes).",
+            ],
           },
         },
         {
@@ -248,11 +510,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Total beats", statement: "$60 \\times 60 \\times 2 = 7200$" },
+              {
+                kind: "formula",
+                name: "Total beats",
+                statement: "$60 \\times 60 \\times 2 = 7200$",
+              },
             ],
             steps: [
-              { reasoning: "Convert hours to minutes and multiply.", working: "60 \\times 120", marks: 1, markCode: "M" },
-              { reasoning: "State answer.", working: "7200\\,\\text{beats}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Convert hours to minutes and multiply.",
+                working: "60 \\times 120",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "7200\\,\\text{beats}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "7200 beats",
             commonErrors: ["Forgetting to convert 2 hours into minutes."],
@@ -269,13 +545,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Heart structure", statement: "Two atria + two ventricles = 4 chambers." },
+              {
+                kind: "property",
+                name: "Heart structure",
+                statement: "Two atria + two ventricles = 4 chambers.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the structure.", working: "2 \\text{ atria} + 2 \\text{ ventricles} = 4", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the structure.",
+                working: "2 \\text{ atria} + 2 \\text{ ventricles} = 4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4",
-            commonErrors: ["Answering 2 — forgetting both atria and ventricles."],
+            commonErrors: [
+              "Answering 2 — forgetting both atria and ventricles.",
+            ],
           },
         },
         {
@@ -289,11 +576,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Rate change", statement: "$150 - 60 = 90$" },
+              {
+                kind: "formula",
+                name: "Rate change",
+                statement: "$150 - 60 = 90$",
+              },
             ],
             steps: [
-              { reasoning: "Subtract resting from exercise rate.", working: "150 - 60", marks: 1, markCode: "M" },
-              { reasoning: "Compute.", working: "90\\,\\text{beats/min}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Subtract resting from exercise rate.",
+                working: "150 - 60",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute.",
+                working: "90\\,\\text{beats/min}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State answer.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "90 beats/min",
@@ -308,14 +609,31 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Septum", statement: "Separates oxygenated (left) and deoxygenated (right) blood." },
+              {
+                kind: "property",
+                name: "Septum",
+                statement:
+                  "Separates oxygenated (left) and deoxygenated (right) blood.",
+              },
             ],
             steps: [
-              { reasoning: "Give the function.", working: "\\text{separates sides}", marks: 1, markCode: "M" },
-              { reasoning: "Complete with the benefit.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Give the function.",
+                working: "\\text{separates sides}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Complete with the benefit.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The septum separates the oxygenated blood on the left from the deoxygenated blood on the right, keeping the two streams apart.",
-            commonErrors: ["Saying it 'pumps blood' — that is the ventricles' role."],
+            finalAnswer:
+              "The septum separates the oxygenated blood on the left from the deoxygenated blood on the right, keeping the two streams apart.",
+            commonErrors: [
+              "Saying it 'pumps blood' — that is the ventricles' role.",
+            ],
           },
         },
         {
@@ -329,19 +647,35 @@ export const lesson41: Lesson = {
               { id: "a", text: "Valves increase the pressure" },
               { id: "b", text: "The aorta is the narrowest vessel" },
               { id: "c", text: "The lungs push blood into it" },
-              { id: "d", text: "The left ventricle pumps blood directly into it" },
+              {
+                id: "d",
+                text: "The left ventricle pumps blood directly into it",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Blood pressure", statement: "Highest at artery exit from heart; falls along circulation." },
+              {
+                kind: "property",
+                name: "Blood pressure",
+                statement:
+                  "Highest at artery exit from heart; falls along circulation.",
+              },
             ],
             steps: [
-              { reasoning: "Link pressure to ventricle pump.", working: "\\text{LV} \\to \\text{aorta}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Link pressure to ventricle pump.",
+                working: "\\text{LV} \\to \\text{aorta}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** The left ventricle pumps blood directly into it",
-            commonErrors: ["Saying 'the aorta is narrow' — pressure is highest where the ventricle ejects blood."],
+            finalAnswer:
+              "**(d)** The left ventricle pumps blood directly into it",
+            commonErrors: [
+              "Saying 'the aorta is narrow' — pressure is highest where the ventricle ejects blood.",
+            ],
           },
         },
         {
@@ -361,13 +695,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Systemic return", statement: "Body → vena cava → right atrium." },
+              {
+                kind: "property",
+                name: "Systemic return",
+                statement: "Body → vena cava → right atrium.",
+              },
             ],
             steps: [
-              { reasoning: "Match vessel to route.", working: "\\text{body} \\to \\text{VC} \\to \\text{heart}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Match vessel to route.",
+                working: "\\text{body} \\to \\text{VC} \\to \\text{heart}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Vena cava",
-            commonErrors: ["Choosing aorta — that carries blood AWAY from the heart."],
+            commonErrors: [
+              "Choosing aorta — that carries blood AWAY from the heart.",
+            ],
           },
         },
         {
@@ -387,13 +732,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Pulmonary vein", statement: "Exception: vein carrying oxygenated blood to the heart." },
+              {
+                kind: "property",
+                name: "Pulmonary vein",
+                statement:
+                  "Exception: vein carrying oxygenated blood to the heart.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the exception.", working: "\\text{O}_2\\text{-rich} \\to \\text{heart}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the exception.",
+                working: "\\text{O}_2\\text{-rich} \\to \\text{heart}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Oxygenated blood to the heart",
-            commonErrors: ["Thinking all veins carry deoxygenated blood — pulmonary vein is the exception."],
+            commonErrors: [
+              "Thinking all veins carry deoxygenated blood — pulmonary vein is the exception.",
+            ],
           },
         },
         {
@@ -404,16 +761,42 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Systemic circuit", statement: "LV → aorta → body capillaries → vena cava → RA." },
+              {
+                kind: "property",
+                name: "Systemic circuit",
+                statement: "LV → aorta → body capillaries → vena cava → RA.",
+              },
             ],
             steps: [
-              { reasoning: "Left ventricle → aorta → body tissues.", working: "\\text{LV} \\to \\text{aorta}", marks: 1, markCode: "M" },
-              { reasoning: "In capillaries O₂ is delivered and CO₂ collected.", working: "\\text{O}_2 \\leftrightarrow \\text{CO}_2", marks: 1, markCode: "M" },
-              { reasoning: "Blood returns via vena cava to right atrium.", working: "\\text{VC} \\to \\text{RA}", marks: 1, markCode: "M" },
-              { reasoning: "Conclude: blood returns deoxygenated.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Left ventricle → aorta → body tissues.",
+                working: "\\text{LV} \\to \\text{aorta}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "In capillaries O₂ is delivered and CO₂ collected.",
+                working: "\\text{O}_2 \\leftrightarrow \\text{CO}_2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Blood returns via vena cava to right atrium.",
+                working: "\\text{VC} \\to \\text{RA}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Conclude: blood returns deoxygenated.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Left ventricle → aorta → body capillaries (O₂ delivered, CO₂ collected) → vena cava → right atrium; the cell returns deoxygenated.",
-            commonErrors: ["Stopping at the aorta — must trace through capillaries to the vena cava."],
+            finalAnswer:
+              "Left ventricle → aorta → body capillaries (O₂ delivered, CO₂ collected) → vena cava → right atrium; the cell returns deoxygenated.",
+            commonErrors: [
+              "Stopping at the aorta — must trace through capillaries to the vena cava.",
+            ],
           },
         },
       ],
@@ -421,26 +804,101 @@ export const lesson41: Lesson = {
     {
       id: "cieb-u4-blood-vessels",
       title: "Blood vessels and blood",
-      skill: "Compare arteries, capillaries and veins; describe blood components and their functions.",
+      skill:
+        "Compare arteries, capillaries and veins; describe blood components and their functions.",
       lesson: {
         sections: [
           {
             heading: "Vessel comparison",
+            figure: compareTables(
+              {
+                title: "Artery",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Wall", "thick, muscular, elastic"],
+                  ["Lumen", "small"],
+                  ["Blood", "oxygenated (except pulmonary)"],
+                  ["Pressure", "high"],
+                ],
+              },
+              {
+                title: "Vein / capillary",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Vein wall", "thin, less muscular"],
+                  ["Capillary wall", "one cell thick"],
+                  ["Valves", "veins have them"],
+                  ["Role", "veins return blood; capillaries exchange"],
+                ],
+              },
+              { caption: "Comparing blood vessels" },
+            ),
             body: "| Feature | Artery | Capillary | Vein |\n|---|---|---|---|\n| Direction | away from heart | between arteries/veins | to heart |\n| Wall | thick, muscular | one cell thick | thin |\n| Lumen | small | tiny | large |\n| Valves | no | no | yes |\n| Pressure | high | low | low |",
           },
           {
             heading: "Blood components",
+            figure: acctTable(
+              ["Component", "Function"],
+              [
+                ["Red blood cells", "carry oxygen (haemoglobin)"],
+                ["White blood cells", "defence against pathogens"],
+                ["Platelets", "blood clotting"],
+                ["Plasma", "transports dissolved substances"],
+              ],
+              { caption: "Components of blood" },
+            ),
             body: "- **Red blood cells**: biconcave, no nucleus, haemoglobin → O₂ transport.\n- **White blood cells**: nucleated; defend against pathogens (phagocytes engulf, lymphocytes make antibodies).\n- **Platelets**: cell fragments → clotting.\n- **Plasma**: straw-coloured liquid; transports dissolved substances (glucose, CO₂, urea, hormones).",
           },
           {
             heading: "Exchange at capillaries",
+            figure: processFigure(
+              [
+                {
+                  title: "Arteriole end",
+                  subtitle: "high pressure, O₂-rich",
+                  icon: "droplets",
+                },
+                {
+                  title: "Capillary bed",
+                  subtitle: "one-cell wall — diffusion",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Venule end",
+                  subtitle: "low pressure, CO₂-rich",
+                  icon: "arrow-right",
+                },
+              ],
+              { caption: "Exchange across capillary walls" },
+            ),
             body: "Thin walls + slow flow allow diffusion of O₂/CO₂/glucose between blood and tissue fluid.",
           },
         ],
         keyFormulas: [],
         workedExample: {
           problem: "Why do capillaries have walls only one cell thick?",
-          solution: "To minimise diffusion distance for rapid exchange of gases and nutrients between blood and tissues.",
+          figure: processFigure(
+            [
+              {
+                title: "Thin wall (1 cell)",
+                subtitle: "short diffusion distance",
+                icon: "leaf",
+              },
+              {
+                title: "Large surface area",
+                subtitle: "exchange is fast",
+                icon: "network",
+              },
+              {
+                title: "Low pressure",
+                subtitle: "prevents damage to tissues",
+                icon: "check-circle",
+              },
+            ],
+            { caption: "Capillary adaptations for exchange" },
+          ),
+          solution:
+            "To minimise diffusion distance for rapid exchange of gases and nutrients between blood and tissues.",
         },
       },
       questions: [
@@ -461,13 +919,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "RBC", statement: "Haemoglobin carries O₂." },
+              {
+                kind: "property",
+                name: "RBC",
+                statement: "Haemoglobin carries O₂.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the function.", working: "\\text{RBC/haemoglobin} \\to \\text{O}_2", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the function.",
+                working: "\\text{RBC/haemoglobin} \\to \\text{O}_2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Red blood cells",
-            commonErrors: ["Choosing plasma — plasma transports dissolved CO₂ but O₂ is carried by haemoglobin."],
+            commonErrors: [
+              "Choosing plasma — plasma transports dissolved CO₂ but O₂ is carried by haemoglobin.",
+            ],
           },
         },
         {
@@ -478,13 +947,28 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Artery structure", statement: "Thick muscular wall; small lumen; no valves (high pressure)." },
+              {
+                kind: "property",
+                name: "Artery structure",
+                statement:
+                  "Thick muscular wall; small lumen; no valves (high pressure).",
+              },
             ],
             steps: [
-              { reasoning: "Give two features.", working: "\\text{thick wall, small lumen}", marks: 1, markCode: "M" },
-              { reasoning: "Link to function (withstand high pressure).", marks: 1, markCode: "A" },
+              {
+                reasoning: "Give two features.",
+                working: "\\text{thick wall, small lumen}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Link to function (withstand high pressure).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Thick muscular wall and small lumen — withstand and maintain high pressure from the heart.",
+            finalAnswer:
+              "Thick muscular wall and small lumen — withstand and maintain high pressure from the heart.",
             commonErrors: ["Listing vein features (valves, large lumen)."],
           },
         },
@@ -496,15 +980,35 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Arterial vs venous blood", statement: "Arteries (except pulmonary): oxygenated, bright red; veins: deoxygenated, dark red (except pulmonary)." },
+              {
+                kind: "property",
+                name: "Arterial vs venous blood",
+                statement:
+                  "Arteries (except pulmonary): oxygenated, bright red; veins: deoxygenated, dark red (except pulmonary).",
+              },
             ],
             steps: [
-              { reasoning: "Oxygen content difference.", working: "\\text{O}_2 \\text{ content}", marks: 1, markCode: "M" },
-              { reasoning: "CO₂ content difference.", working: "\\text{CO}_2 \\text{ content}", marks: 1, markCode: "M" },
-              { reasoning: "Mention exceptions (pulmonary vessels).", marks: 1, markCode: "M" },
+              {
+                reasoning: "Oxygen content difference.",
+                working: "\\text{O}_2 \\text{ content}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "CO₂ content difference.",
+                working: "\\text{CO}_2 \\text{ content}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Mention exceptions (pulmonary vessels).",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Conclude.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Arteries carry oxygenated blood (except pulmonary artery) and veins carry deoxygenated blood (except pulmonary vein); venous blood has more CO₂.",
+            finalAnswer:
+              "Arteries carry oxygenated blood (except pulmonary artery) and veins carry deoxygenated blood (except pulmonary vein); venous blood has more CO₂.",
             commonErrors: ["Ignoring the pulmonary exceptions."],
           },
         },
@@ -514,27 +1018,100 @@ export const lesson41: Lesson = {
           totalMarks: 9,
           stem: "Compare the structure and function of arteries, capillaries and veins.",
           parts: [
-            { label: "a", prompt: "Give one structural feature of each vessel.", marks: 3 },
-            { label: "b", prompt: "Give one functional feature of each vessel.", marks: 3 },
-            { label: "c", prompt: "Explain how capillary structure enables exchange.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Give one structural feature of each vessel.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Give one functional feature of each vessel.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Explain how capillary structure enables exchange.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Vessel comparison", statement: "Artery: thick wall/high pressure; capillary: one-cell wall/exchange; vein: thin wall/valves/low pressure." },
+              {
+                kind: "property",
+                name: "Vessel comparison",
+                statement:
+                  "Artery: thick wall/high pressure; capillary: one-cell wall/exchange; vein: thin wall/valves/low pressure.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Artery feature.", working: "\\text{thick muscular wall}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Capillary feature.", working: "\\text{one cell thick}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Vein feature.", working: "\\text{valves/thin wall}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Artery function: transport away at high pressure.", working: "\\text{away, high pressure}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Capillary function: exchange surface.", working: "\\text{exchange}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Vein function: return blood, valves prevent backflow.", working: "\\text{return, valves}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "One-cell wall → short diffusion distance.", working: "\\text{short distance}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Large surface area + slow flow → efficient exchange.", working: "\\text{area + slow flow}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Complete explanation.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Artery feature.",
+                working: "\\text{thick muscular wall}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Capillary feature.",
+                working: "\\text{one cell thick}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Vein feature.",
+                working: "\\text{valves/thin wall}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Artery function: transport away at high pressure.",
+                working: "\\text{away, high pressure}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Capillary function: exchange surface.",
+                working: "\\text{exchange}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Vein function: return blood, valves prevent backflow.",
+                working: "\\text{return, valves}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "One-cell wall → short diffusion distance.",
+                working: "\\text{short distance}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Large surface area + slow flow → efficient exchange.",
+                working: "\\text{area + slow flow}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Complete explanation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) artery thick wall / capillary one-cell / vein valves (b) artery high-pressure transport / capillary exchange / vein return (c) thin wall + slow flow → efficient diffusion",
+            finalAnswer:
+              "(a) artery thick wall / capillary one-cell / vein valves (b) artery high-pressure transport / capillary exchange / vein return (c) thin wall + slow flow → efficient diffusion",
             commonErrors: ["In (c) forgetting slow blood flow as a factor."],
           },
         },
@@ -555,13 +1132,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Vein valves", statement: "Veins have valves; arteries and capillaries do not." },
+              {
+                kind: "property",
+                name: "Vein valves",
+                statement:
+                  "Veins have valves; arteries and capillaries do not.",
+              },
             ],
             steps: [
-              { reasoning: "Recall vessel features.", working: "\\text{vein valves}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall vessel features.",
+                working: "\\text{vein valves}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Veins",
-            commonErrors: ["Choosing arteries — high pressure means they need no valves."],
+            commonErrors: [
+              "Choosing arteries — high pressure means they need no valves.",
+            ],
           },
         },
         {
@@ -581,13 +1170,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "RBC structure", statement: "Biconcave, no nucleus, packed with haemoglobin." },
+              {
+                kind: "property",
+                name: "RBC structure",
+                statement: "Biconcave, no nucleus, packed with haemoglobin.",
+              },
             ],
             steps: [
-              { reasoning: "Match component to feature.", working: "\\text{RBC}: \\text{no nucleus}, \\text{haemoglobin}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Match component to feature.",
+                working: "\\text{RBC}: \\text{no nucleus}, \\text{haemoglobin}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Red blood cell",
-            commonErrors: ["Choosing white blood cell — those have nuclei and defend, not carry O₂."],
+            commonErrors: [
+              "Choosing white blood cell — those have nuclei and defend, not carry O₂.",
+            ],
           },
         },
         {
@@ -607,13 +1207,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Platelets", statement: "Cell fragments involved in clotting." },
+              {
+                kind: "property",
+                name: "Platelets",
+                statement: "Cell fragments involved in clotting.",
+              },
             ],
             steps: [
-              { reasoning: "Recall platelet function.", working: "\\text{clotting}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall platelet function.",
+                working: "\\text{clotting}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Help blood to clot",
-            commonErrors: ["Choosing WBC function — defence is white cells' role."],
+            commonErrors: [
+              "Choosing WBC function — defence is white cells' role.",
+            ],
           },
         },
         {
@@ -627,14 +1238,30 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Cell count", statement: "$5 \\times 10^6 \\times 2 = 10^7$" },
+              {
+                kind: "formula",
+                name: "Cell count",
+                statement: "$5 \\times 10^6 \\times 2 = 10^7$",
+              },
             ],
             steps: [
-              { reasoning: "Multiply concentration by volume.", working: "5 \\times 10^6 \\times 2", marks: 1, markCode: "M" },
-              { reasoning: "State answer.", working: "10^7\\,\\text{cells}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Multiply concentration by volume.",
+                working: "5 \\times 10^6 \\times 2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "10^7\\,\\text{cells}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "10,000,000 cells (10⁷)",
-            commonErrors: ["Writing 10 million as 10⁶ or adding instead of multiplying."],
+            commonErrors: [
+              "Writing 10 million as 10⁶ or adding instead of multiplying.",
+            ],
           },
         },
         {
@@ -648,11 +1275,26 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Concentration", statement: "$\\text{concentration} = \\dfrac{\\text{count}}{\\text{volume}}$" },
+              {
+                kind: "formula",
+                name: "Concentration",
+                statement:
+                  "$\\text{concentration} = \\dfrac{\\text{count}}{\\text{volume}}$",
+              },
             ],
             steps: [
-              { reasoning: "Divide count by volume.", working: "\\frac{9 \\times 10^6}{2}", marks: 1, markCode: "M" },
-              { reasoning: "State answer with units.", working: "4.5 \\times 10^6\\,\\text{cells/mm}^3", marks: 1, markCode: "A" },
+              {
+                reasoning: "Divide count by volume.",
+                working: "\\frac{9 \\times 10^6}{2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer with units.",
+                working: "4.5 \\times 10^6\\,\\text{cells/mm}^3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4,500,000 cells/mm³ (4.5 × 10⁶)",
             commonErrors: ["Multiplying instead of dividing."],
@@ -669,10 +1311,19 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Blood components", statement: "RBCs, WBCs, platelets, plasma." },
+              {
+                kind: "property",
+                name: "Blood components",
+                statement: "RBCs, WBCs, platelets, plasma.",
+              },
             ],
             steps: [
-              { reasoning: "Count the components.", working: "4\\,\\text{components}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Count the components.",
+                working: "4\\,\\text{components}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Answering 3 by forgetting plasma."],
@@ -689,12 +1340,30 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Pressure drop", statement: "$120 - 20 = 100\\,\\text{mmHg}$" },
+              {
+                kind: "formula",
+                name: "Pressure drop",
+                statement: "$120 - 20 = 100\\,\\text{mmHg}$",
+              },
             ],
             steps: [
-              { reasoning: "Subtract capillary pressure from artery.", working: "120 - 20", marks: 1, markCode: "M" },
-              { reasoning: "Compute.", working: "100\\,\\text{mmHg}", marks: 1, markCode: "M" },
-              { reasoning: "State answer with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Subtract capillary pressure from artery.",
+                working: "120 - 20",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute.",
+                working: "100\\,\\text{mmHg}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "100 mmHg",
             commonErrors: ["Subtracting in the wrong order (giving -100)."],
@@ -708,14 +1377,27 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Plasma", statement: "Straw-coloured liquid transporting dissolved substances." },
+              {
+                kind: "property",
+                name: "Plasma",
+                statement:
+                  "Straw-coloured liquid transporting dissolved substances.",
+              },
             ],
             steps: [
-              { reasoning: "Give two functions.", working: "\\text{transport glucose/CO}_2/\\text{urea/hormones}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Give two functions.",
+                working: "\\text{transport glucose/CO}_2/\\text{urea/hormones}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State them clearly.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Plasma transports dissolved substances such as glucose, carbon dioxide, urea and hormones around the body.",
-            commonErrors: ["Saying plasma 'carries oxygen' — O₂ is carried by haemoglobin in red cells."],
+            finalAnswer:
+              "Plasma transports dissolved substances such as glucose, carbon dioxide, urea and hormones around the body.",
+            commonErrors: [
+              "Saying plasma 'carries oxygen' — O₂ is carried by haemoglobin in red cells.",
+            ],
           },
         },
         {
@@ -728,20 +1410,35 @@ export const lesson41: Lesson = {
             choices: [
               { id: "a", text: "Prevent blood clotting" },
               { id: "b", text: "Increase blood pressure" },
-              { id: "c", text: "Minimise the diffusion distance for exchange of substances" },
+              {
+                id: "c",
+                text: "Minimise the diffusion distance for exchange of substances",
+              },
               { id: "d", text: "Make the vessel stronger" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Capillary structure", statement: "Thin wall → short diffusion path for exchange." },
+              {
+                kind: "property",
+                name: "Capillary structure",
+                statement: "Thin wall → short diffusion path for exchange.",
+              },
             ],
             steps: [
-              { reasoning: "Link thin wall to exchange.", working: "\\text{thin} \\to \\text{short diffusion distance}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Link thin wall to exchange.",
+                working: "\\text{thin} \\to \\text{short diffusion distance}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** Minimise the diffusion distance for exchange of substances",
-            commonErrors: ["Saying 'for strength' — thin walls are weak but optimised for exchange."],
+            finalAnswer:
+              "**(c)** Minimise the diffusion distance for exchange of substances",
+            commonErrors: [
+              "Saying 'for strength' — thin walls are weak but optimised for exchange.",
+            ],
           },
         },
         {
@@ -761,13 +1458,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Vein structure", statement: "Thin wall, large lumen, low pressure, valves." },
+              {
+                kind: "property",
+                name: "Vein structure",
+                statement: "Thin wall, large lumen, low pressure, valves.",
+              },
             ],
             steps: [
-              { reasoning: "Match features to vessel.", working: "\\text{large lumen + low pressure} \\to \\text{vein}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Match features to vessel.",
+                working: "\\text{large lumen + low pressure} \\to \\text{vein}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Vein",
-            commonErrors: ["Choosing artery — arteries have small lumen and high pressure."],
+            commonErrors: [
+              "Choosing artery — arteries have small lumen and high pressure.",
+            ],
           },
         },
         {
@@ -787,13 +1495,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "White blood cells", statement: "Defence against pathogens (phagocytes, lymphocytes)." },
+              {
+                kind: "property",
+                name: "White blood cells",
+                statement:
+                  "Defence against pathogens (phagocytes, lymphocytes).",
+              },
             ],
             steps: [
-              { reasoning: "Recall WBC function.", working: "\\text{defence}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall WBC function.",
+                working: "\\text{defence}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Defend the body against pathogens",
-            commonErrors: ["Choosing 'carry oxygen' — that is red blood cells."],
+            commonErrors: [
+              "Choosing 'carry oxygen' — that is red blood cells.",
+            ],
           },
         },
         {
@@ -804,16 +1524,133 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "property", name: "Capillary exchange", statement: "One-cell wall + large area + slow flow → rapid diffusion." },
+              {
+                kind: "property",
+                name: "Capillary exchange",
+                statement:
+                  "One-cell wall + large area + slow flow → rapid diffusion.",
+              },
             ],
             steps: [
-              { reasoning: "Walls are one cell thick → short diffusion distance.", working: "\\text{one cell thick}", marks: 1, markCode: "M" },
-              { reasoning: "Huge total surface area and slow blood flow.", working: "\\text{area + slow flow}", marks: 1, markCode: "M" },
-              { reasoning: "O₂, CO₂, glucose diffuse between blood and tissue fluid.", working: "\\text{diffusion}", marks: 1, markCode: "M" },
-              { reasoning: "Conclude: efficient exchange.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Walls are one cell thick → short diffusion distance.",
+                working: "\\text{one cell thick}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Huge total surface area and slow blood flow.",
+                working: "\\text{area + slow flow}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "O₂, CO₂, glucose diffuse between blood and tissue fluid.",
+                working: "\\text{diffusion}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Conclude: efficient exchange.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Capillaries have walls only one cell thick (short diffusion distance), a huge combined surface area, and slow blood flow, so oxygen, carbon dioxide and nutrients diffuse quickly between blood and tissues.",
-            commonErrors: ["Describing artery/vein structure instead of capillary."],
+            finalAnswer:
+              "Capillaries have walls only one cell thick (short diffusion distance), a huge combined surface area, and slow blood flow, so oxygen, carbon dioxide and nutrients diffuse quickly between blood and tissues.",
+            commonErrors: [
+              "Describing artery/vein structure instead of capillary.",
+            ],
+          },
+        },
+        {
+          id: "cieb-u4-blood-vessels-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table compares the three types of blood vessel.",
+          figure: compareTables(
+            {
+              title: "Artery",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Wall", "thick, muscular"],
+                ["Pressure", "high"],
+                ["Direction", "away from heart"],
+              ],
+            },
+            {
+              title: "Vein / capillary",
+              columns: ["Feature", "Detail"],
+              rows: [
+                ["Vein wall", "thin; has valves"],
+                ["Capillary wall", "one cell thick"],
+                ["Direction", "towards heart / exchange"],
+              ],
+            },
+            { caption: "Blood vessel types" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "A vessel has a thin wall, valves and carries blood at low pressure. Name the vessel and state its function.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain why arteries need thick, muscular walls.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Vessel structure–function",
+                statement:
+                  "Arteries withstand high pressure; veins return blood at low pressure using valves; capillaries allow exchange.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Thin wall + valves + low pressure → vein.",
+                working: "\\text{vein}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning: "Function: returns deoxygenated blood to the heart.",
+                working: "\\text{return to heart}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Arteries carry blood directly from the heart at high pressure.",
+                working: "\\text{high pressure}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Thick elastic/muscular walls resist bursting and maintain flow.",
+                working: "\\text{withstand pressure}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) vein — returns blood to the heart (b) arteries carry blood at high pressure from the heart so thick walls prevent bursting",
+            commonErrors: [
+              "Naming a capillary — capillaries have no valves and are for exchange, not transport.",
+            ],
           },
         },
       ],
@@ -823,7 +1660,8 @@ export const lesson41: Lesson = {
     {
       id: "cieb-u4-circulatory-notes",
       title: "Circulatory system — revision notes",
-      summary: "Heart structure, double circulation, blood vessels and blood components.",
+      summary:
+        "Heart structure, double circulation, blood vessels and blood components.",
       sections: [
         {
           heading: "Heart",

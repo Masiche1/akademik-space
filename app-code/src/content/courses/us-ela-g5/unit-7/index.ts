@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "ela5-u7",
   code: "7",
   title: "Language: Conventions and Vocabulary",
-  description: "Use conventions (punctuation, capitalization, spelling), determine word meanings and use reference materials.",
+  description:
+    "Use conventions (punctuation, capitalization, spelling), determine word meanings and use reference materials.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

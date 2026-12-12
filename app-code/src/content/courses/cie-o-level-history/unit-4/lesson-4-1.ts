@@ -258,7 +258,9 @@ export const lesson41: Lesson = {
                 statement: "Militarism, Alliances, Imperialism, Nationalism.",
               },
             ],
-            steps: [{ reasoning: "M = Militarism.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "M = Militarism.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "**(c)** Militarism",
             commonErrors: ["Confusing with mobilisation."],
           },
@@ -287,7 +289,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Austria-Hungary was in the Triple Alliance.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Austria-Hungary was in the Triple Alliance.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** The Triple Alliance",
             commonErrors: ["Confusing the two alliance blocs."],
@@ -317,7 +323,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Morocco was disputed between France and Germany.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Morocco was disputed between France and Germany.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** The Moroccan crises of 1905 and 1911",
             commonErrors: ["Choosing an event after 1914."],
@@ -343,11 +353,17 @@ export const lesson41: Lesson = {
               {
                 kind: "principle",
                 name: "Pan-Slavism",
-                statement: "Slavic self-determination threatened Austria-Hungary.",
+                statement:
+                  "Slavic self-determination threatened Austria-Hungary.",
               },
             ],
             steps: [
-              { reasoning: "Slavic nationalism challenged the multi-ethnic empire.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Slavic nationalism challenged the multi-ethnic empire.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Austria-Hungary",
             commonErrors: ["Confusing nationalism with imperialism."],
@@ -377,7 +393,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Sleepwalkers implies unintentional escalation.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Sleepwalkers implies unintentional escalation.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** The 'sleepwalkers' view",
             commonErrors: ["Confusing it with the Fischer thesis."],
@@ -407,7 +427,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Austria-Hungary belonged to the Triple Alliance.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Austria-Hungary belonged to the Triple Alliance.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Austria-Hungary",
             commonErrors: ["Mixing the alliance systems."],
@@ -430,7 +454,13 @@ export const lesson41: Lesson = {
                 statement: "General war began in 1914.",
               },
             ],
-            steps: [{ reasoning: "War declarations followed July 1914.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "War declarations followed July 1914.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "1914",
           },
         },
@@ -451,7 +481,13 @@ export const lesson41: Lesson = {
                 statement: "France, Russia and Britain.",
               },
             ],
-            steps: [{ reasoning: "France, Russia and Britain made three powers.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "France, Russia and Britain made three powers.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "3",
           },
         },
@@ -472,7 +508,13 @@ export const lesson41: Lesson = {
                 statement: "1905 and 1911 disputes over Morocco.",
               },
             ],
-            steps: [{ reasoning: "The crises occurred in 1905 and 1911.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "The crises occurred in 1905 and 1911.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "2",
           },
         },
@@ -493,7 +535,13 @@ export const lesson41: Lesson = {
                 statement: "The second crisis occurred in 1911.",
               },
             ],
-            steps: [{ reasoning: "The Agadir crisis took place in 1911.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "The Agadir crisis took place in 1911.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "1911",
           },
         },
@@ -514,7 +562,13 @@ export const lesson41: Lesson = {
                 statement: "Britain launched HMS Dreadnought in 1906.",
               },
             ],
-            steps: [{ reasoning: "The battleship was launched in 1906.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "The battleship was launched in 1906.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "1906",
           },
         },
@@ -529,7 +583,8 @@ export const lesson41: Lesson = {
               {
                 kind: "comparison",
                 name: "Historians' debate",
-                statement: "Deliberate German war aims vs unintentional escalation.",
+                statement:
+                  "Deliberate German war aims vs unintentional escalation.",
               },
             ],
             steps: [
@@ -539,7 +594,8 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Sleepwalkers stressed miscalculation and accidents.",
+                reasoning:
+                  "Sleepwalkers stressed miscalculation and accidents.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -796,7 +852,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "The Sarajevo shooting was 28 June 1914.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "The Sarajevo shooting was 28 June 1914.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** 28 June 1914",
             commonErrors: ["Confusing with later war dates."],
@@ -826,7 +886,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Princip carried out the assassination.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Princip carried out the assassination.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Gavrilo Princip",
             commonErrors: ["Choosing a political leader rather than assassin."],
@@ -856,7 +920,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Austria-Hungary issued a harsh ultimatum.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Austria-Hungary issued a harsh ultimatum.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** A deliberately harsh ultimatum",
             commonErrors: ["Thinking Serbia rejected every term."],
@@ -886,7 +954,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Germany backed Austria-Hungary whatever happened.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Germany backed Austria-Hungary whatever happened.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Unconditional support in a war with Serbia",
             commonErrors: ["Thinking it applied to Russia."],
@@ -916,7 +988,12 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Britain honoured its guarantee of Belgian neutrality.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Britain honoured its guarantee of Belgian neutrality.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Germany invaded neutral Belgium",
             commonErrors: ["Confusing Belgian neutrality with the Entente."],
@@ -946,7 +1023,12 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Italy claimed its alliance obligations were defensive.", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Italy claimed its alliance obligations were defensive.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** The Triple Alliance was defensive",
             commonErrors: ["Thinking Italy was absent from the alliance."],
@@ -969,7 +1051,13 @@ export const lesson41: Lesson = {
                 statement: "The assassination occurred in 1914.",
               },
             ],
-            steps: [{ reasoning: "The crisis began in June 1914.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "The crisis began in June 1914.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "1914",
           },
         },
@@ -990,7 +1078,13 @@ export const lesson41: Lesson = {
                 statement: "Austria-Hungary declared war on 28 July 1914.",
               },
             ],
-            steps: [{ reasoning: "28 June to 28 July is 30 days.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "28 June to 28 July is 30 days.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "30",
           },
         },
@@ -1011,7 +1105,13 @@ export const lesson41: Lesson = {
                 statement: "The ultimatum was issued on 23 July.",
               },
             ],
-            steps: [{ reasoning: "The ultimatum date was 23 July 1914.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "The ultimatum date was 23 July 1914.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "23",
           },
         },
@@ -1032,7 +1132,13 @@ export const lesson41: Lesson = {
                 statement: "Britain declared war on 4 August.",
               },
             ],
-            steps: [{ reasoning: "The declaration was on 4 August 1914.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "The declaration was on 4 August 1914.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "4",
           },
         },
@@ -1053,7 +1159,13 @@ export const lesson41: Lesson = {
                 statement: "The battle occurred in September 1914.",
               },
             ],
-            steps: [{ reasoning: "September is month 9 of the year.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "September is month 9 of the year.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "9",
           },
         },
@@ -1068,12 +1180,14 @@ export const lesson41: Lesson = {
               {
                 kind: "principle",
                 name: "Schlieffen Plan",
-                statement: "Fast victory in France was required before Russia mobilised.",
+                statement:
+                  "Fast victory in France was required before Russia mobilised.",
               },
             ],
             steps: [
               {
-                reasoning: "Germany aimed to defeat France quickly through Belgium.",
+                reasoning:
+                  "Germany aimed to defeat France quickly through Belgium.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1087,7 +1201,11 @@ export const lesson41: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Clear link to stalemate.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Clear link to stalemate.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer:
               "The plan expected a rapid French defeat, but the Marne halted the advance; entrenched positions then produced stalemate.",

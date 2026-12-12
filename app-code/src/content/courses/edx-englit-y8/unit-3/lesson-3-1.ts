@@ -4,9 +4,23 @@ function lv(top: 6 | 8, part?: string): MarkLevel[] {
   const six = top === 6;
   const ranges = six ? ["5-6", "3-4", "1-2"] : ["7-8", "5-6", "3-4", "1-2"];
   const text = six
-    ? ["Thorough, well-chosen references; developed comment.", "Some understanding; some relevant references.", "Simple, limited comment; few references."]
-    : ["Perceptive, assured; well-chosen, integrated references.", "Clear, relevant explanation; relevant references.", "Some understanding; some relevant references.", "Simple, limited comment; few references."];
-  return ranges.map((marks, i) => ({ level: `Level ${ranges.length - i}`, marks, descriptor: text[i] ?? "", part }));
+    ? [
+        "Thorough, well-chosen references; developed comment.",
+        "Some understanding; some relevant references.",
+        "Simple, limited comment; few references.",
+      ]
+    : [
+        "Perceptive, assured; well-chosen, integrated references.",
+        "Clear, relevant explanation; relevant references.",
+        "Some understanding; some relevant references.",
+        "Simple, limited comment; few references.",
+      ];
+  return ranges.map((marks, i) => ({
+    level: `Level ${ranges.length - i}`,
+    marks,
+    descriptor: text[i] ?? "",
+    part,
+  }));
 }
 
 const PROLOGUE = {
@@ -40,19 +54,47 @@ export const lesson31: Lesson = {
   goal: "I CAN read Shakespeare's language with confidence and explain how soliloquy, aside and dramatic irony shape an audience's response.",
   standards: ["KS3 Reading", "4ET1 AO1", "4ET1 AO2"],
   vocabulary: [
-    { term: "Iambic pentameter", definition: "A line of ten syllables in five pairs, each with an unstressed then a stressed syllable, like a heartbeat." },
-    { term: "Soliloquy", definition: "A speech in which a character, alone on stage, speaks their thoughts aloud to the audience." },
-    { term: "Aside", definition: "A short remark spoken to the audience that other characters on stage do not hear." },
-    { term: "Dramatic irony", definition: "When the audience knows something that one or more characters do not." },
-    { term: "Oxymoron", definition: "Two contradictory words placed together, such as 'sweet sorrow'." },
-    { term: "Chorus", definition: "A character or group who comments on the action; here the Prologue speaker." },
-    { term: "Inversion", definition: "An unusual word order, such as 'wherefore art thou Romeo'." },
+    {
+      term: "Iambic pentameter",
+      definition:
+        "A line of ten syllables in five pairs, each with an unstressed then a stressed syllable, like a heartbeat.",
+    },
+    {
+      term: "Soliloquy",
+      definition:
+        "A speech in which a character, alone on stage, speaks their thoughts aloud to the audience.",
+    },
+    {
+      term: "Aside",
+      definition:
+        "A short remark spoken to the audience that other characters on stage do not hear.",
+    },
+    {
+      term: "Dramatic irony",
+      definition:
+        "When the audience knows something that one or more characters do not.",
+    },
+    {
+      term: "Oxymoron",
+      definition:
+        "Two contradictory words placed together, such as 'sweet sorrow'.",
+    },
+    {
+      term: "Chorus",
+      definition:
+        "A character or group who comments on the action; here the Prologue speaker.",
+    },
+    {
+      term: "Inversion",
+      definition: "An unusual word order, such as 'wherefore art thou Romeo'.",
+    },
   ],
   concepts: [
     {
       id: "et8-u3-shakespeare-language",
       title: "Reading Shakespeare's language",
-      skill: "Decode Shakespearean vocabulary and word order and explain the effect of imagery and verse.",
+      skill:
+        "Decode Shakespearean vocabulary and word order and explain the effect of imagery and verse.",
       lesson: {
         sections: [
           {
@@ -65,14 +107,26 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Thou / thee / thy", statement: "You / you (object) / your." },
+          {
+            name: "Thou / thee / thy",
+            statement: "You / you (object) / your.",
+          },
           { name: "Wherefore", statement: "Why." },
-          { name: "Iambic pentameter", statement: "Five pairs of syllables: da-DUM da-DUM da-DUM da-DUM da-DUM." },
-          { name: "Light imagery", statement: "Love associated with sun, stars and brightness." },
+          {
+            name: "Iambic pentameter",
+            statement:
+              "Five pairs of syllables: da-DUM da-DUM da-DUM da-DUM da-DUM.",
+          },
+          {
+            name: "Light imagery",
+            statement: "Love associated with sun, stars and brightness.",
+          },
         ],
         workedExample: {
-          problem: "How does Shakespeare present Juliet through Romeo's language in the balcony extract?",
-          solution: "Romeo presents Juliet as the source of light and life. The metaphor 'Juliet is the sun' makes her radiant and central, while the command 'Arise, fair sun, and kill the envious moon' personifies the moon as a jealous rival and suggests that Juliet's beauty makes other beauty look weak and 'sick'. The imagery shows Romeo is passionate and sees Juliet almost as a goddess.",
+          problem:
+            "How does Shakespeare present Juliet through Romeo's language in the balcony extract?",
+          solution:
+            "Romeo presents Juliet as the source of light and life. The metaphor 'Juliet is the sun' makes her radiant and central, while the command 'Arise, fair sun, and kill the envious moon' personifies the moon as a jealous rival and suggests that Juliet's beauty makes other beauty look weak and 'sick'. The imagery shows Romeo is passionate and sees Juliet almost as a goddess.",
         },
       },
       questions: [
@@ -93,10 +147,27 @@ export const lesson31: Lesson = {
             correctChoiceId: "d",
           },
           markscheme: {
-            principles: [{ kind: "skill", name: "Decoding", statement: "'Wherefore' means 'why'; Juliet is asking why he is a Montague, not where he is." }],
-            steps: [{ reasoning: "Juliet asks why he must be Romeo (a Montague, her family's enemy).", evidence: "wherefore art thou Romeo", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "skill",
+                name: "Decoding",
+                statement:
+                  "'Wherefore' means 'why'; Juliet is asking why he is a Montague, not where he is.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Juliet asks why he must be Romeo (a Montague, her family's enemy).",
+                evidence: "wherefore art thou Romeo",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(d)** Why.",
-            commonErrors: ["Choosing 'where' as it looks similar; Juliet knows he is below her window."],
+            commonErrors: [
+              "Choosing 'where' as it looks similar; Juliet knows he is below her window.",
+            ],
           },
         },
         {
@@ -107,14 +178,40 @@ export const lesson31: Lesson = {
           stem: "What does the metaphor 'Juliet is the sun' suggest about how Romeo sees her?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Metaphor", statement: "Juliet is directly identified as the sun." }],
-            steps: [
-              { reasoning: "The sun is the source of light and life, so Juliet is central and essential to Romeo.", evidence: "Juliet is the sun", marks: 1, markCode: "AO2" },
-              { reasoning: "It suggests radiant beauty that outshines everything else, such as the moon.", evidence: "kill the envious moon", marks: 1, markCode: "AO2" },
-              { reasoning: "The metaphor shows he idealises her, almost worshipping her.", marks: 1, markCode: "AO1" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Metaphor",
+                statement: "Juliet is directly identified as the sun.",
+              },
             ],
-            finalAnswer: "The sun is the source of life and light, so Juliet is essential and radiant, outshining the 'envious moon'. Romeo idealises her.",
-            commonErrors: ["Saying 'she is hot' or only that it is a metaphor."],
+            steps: [
+              {
+                reasoning:
+                  "The sun is the source of light and life, so Juliet is central and essential to Romeo.",
+                evidence: "Juliet is the sun",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "It suggests radiant beauty that outshines everything else, such as the moon.",
+                evidence: "kill the envious moon",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The metaphor shows he idealises her, almost worshipping her.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "The sun is the source of life and light, so Juliet is essential and radiant, outshining the 'envious moon'. Romeo idealises her.",
+            commonErrors: [
+              "Saying 'she is hot' or only that it is a metaphor.",
+            ],
           },
         },
         {
@@ -126,15 +223,42 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Light imagery", statement: "Sun, east, moon." },
-              { kind: "technique", name: "Personification", statement: "The moon is envious, sick and pale with grief." },
+              {
+                kind: "technique",
+                name: "Light imagery",
+                statement: "Sun, east, moon.",
+              },
+              {
+                kind: "technique",
+                name: "Personification",
+                statement: "The moon is envious, sick and pale with grief.",
+              },
             ],
             steps: [
-              { reasoning: "The exclamation 'But, soft!' shows sudden excitement and wonder as Romeo notices her.", evidence: "But, soft!", marks: 2, markCode: "AO2" },
-              { reasoning: "The metaphor of the sun shows she is his light and life, and that he thinks she is perfect.", evidence: "Juliet is the sun", marks: 2, markCode: "AO2" },
-              { reasoning: "Personifying the moon as 'envious' and 'sick' emphasises her superior beauty and Romeo's passionate exaggeration.", evidence: "sick and pale with grief", marks: 2, markCode: "AO2" },
+              {
+                reasoning:
+                  "The exclamation 'But, soft!' shows sudden excitement and wonder as Romeo notices her.",
+                evidence: "But, soft!",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The metaphor of the sun shows she is his light and life, and that he thinks she is perfect.",
+                evidence: "Juliet is the sun",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Personifying the moon as 'envious' and 'sick' emphasises her superior beauty and Romeo's passionate exaggeration.",
+                evidence: "sick and pale with grief",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "Romeo is excited ('But, soft!') and worships Juliet, comparing her to the sun that makes the moon 'sick and pale with grief', which shows an intense, idealising love.",
+            finalAnswer:
+              "Romeo is excited ('But, soft!') and worships Juliet, comparing her to the sun that makes the moon 'sick and pale with grief', which shows an intense, idealising love.",
             levels: lv(6),
             commonErrors: ["Translating only.", "No quotation analysis."],
           },
@@ -146,28 +270,110 @@ export const lesson31: Lesson = {
           extract: NAME,
           stem: "Read Juliet's speech and answer the questions.",
           parts: [
-            { label: "a", prompt: "Write down two things Juliet asks Romeo to do in lines 2-4.", marks: 2 },
-            { label: "b", prompt: "Explain what 'Deny thy father and refuse thy name' suggests about Juliet's feelings.", marks: 4 },
-            { label: "c", prompt: "How does Shakespeare use language in this speech to present the conflict between love and family loyalty?", marks: 8 },
+            {
+              label: "a",
+              prompt:
+                "Write down two things Juliet asks Romeo to do in lines 2-4.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain what 'Deny thy father and refuse thy name' suggests about Juliet's feelings.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt:
+                "How does Shakespeare use language in this speech to present the conflict between love and family loyalty?",
+              marks: 8,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Retrieval", statement: "Use exact words." },
-              { kind: "technique", name: "Imperatives", statement: "'Deny' and 'refuse' show urgency." },
-              { kind: "technique", name: "Antithesis", statement: "Love set against family name." },
+              {
+                kind: "skill",
+                name: "Retrieval",
+                statement: "Use exact words.",
+              },
+              {
+                kind: "technique",
+                name: "Imperatives",
+                statement: "'Deny' and 'refuse' show urgency.",
+              },
+              {
+                kind: "technique",
+                name: "Antithesis",
+                statement: "Love set against family name.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Deny his father and refuse his name.", evidence: "Deny thy father and refuse thy name", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "Or be sworn her love (so she will give up being a Capulet).", evidence: "be but sworn my love", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "The imperatives are urgent and bold: she asks him to reject his family for love.", evidence: "Deny thy father", marks: 2, markCode: "AO2" },
-              { part: "b", reasoning: "She is willing to give up her own name, showing she values love above family and is impulsive.", evidence: "I'll no longer be a Capulet", marks: 2, markCode: "AO1" },
-              { part: "c", reasoning: "The repetition 'Romeo, Romeo!' shows longing, yet the question 'wherefore art thou Romeo?' shows the problem is his name.", evidence: "O Romeo, Romeo!", marks: 2, markCode: "AO2" },
-              { part: "c", reasoning: "The conditional 'if thou wilt not, be but sworn my love' shows she offers a choice in which love outranks family.", evidence: "if thou wilt not", marks: 2, markCode: "AO2" },
-              { part: "c", reasoning: "The idea of giving up names suggests that the feud is an artificial barrier that separates them.", evidence: "refuse thy name", marks: 2, markCode: "AO2" },
-              { part: "c", reasoning: "Link to the Prologue: 'ancient grudge' shows why love is dangerous.", marks: 2, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Deny his father and refuse his name.",
+                evidence: "Deny thy father and refuse thy name",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Or be sworn her love (so she will give up being a Capulet).",
+                evidence: "be but sworn my love",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The imperatives are urgent and bold: she asks him to reject his family for love.",
+                evidence: "Deny thy father",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "She is willing to give up her own name, showing she values love above family and is impulsive.",
+                evidence: "I'll no longer be a Capulet",
+                marks: 2,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The repetition 'Romeo, Romeo!' shows longing, yet the question 'wherefore art thou Romeo?' shows the problem is his name.",
+                evidence: "O Romeo, Romeo!",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The conditional 'if thou wilt not, be but sworn my love' shows she offers a choice in which love outranks family.",
+                evidence: "if thou wilt not",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The idea of giving up names suggests that the feud is an artificial barrier that separates them.",
+                evidence: "refuse thy name",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Link to the Prologue: 'ancient grudge' shows why love is dangerous.",
+                marks: 2,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "(a) Deny his father and refuse his name; swear to be her love. (b) The imperatives are urgent, showing she wants him to reject his family and she will give up her own name. (c) Her language places love against the family name, and the feud is shown as an artificial barrier.",
+            finalAnswer:
+              "(a) Deny his father and refuse his name; swear to be her love. (b) The imperatives are urgent, showing she wants him to reject his family and she will give up her own name. (c) Her language places love against the family name, and the feud is shown as an artificial barrier.",
             levels: lv(8, "c"),
             commonErrors: ["Only translating the lines."],
           },
@@ -177,7 +383,8 @@ export const lesson31: Lesson = {
     {
       id: "et8-u3-dramatic-devices",
       title: "Soliloquy, aside and dramatic irony",
-      skill: "Explain how Shakespeare uses soliloquy, aside and dramatic irony to shape the audience's response.",
+      skill:
+        "Explain how Shakespeare uses soliloquy, aside and dramatic irony to shape the audience's response.",
       lesson: {
         sections: [
           {
@@ -190,14 +397,25 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Soliloquy", statement: "A character alone, sharing private thoughts." },
+          {
+            name: "Soliloquy",
+            statement: "A character alone, sharing private thoughts.",
+          },
           { name: "Aside", statement: "A remark heard by the audience only." },
-          { name: "Dramatic irony", statement: "The audience knows more than the characters." },
-          { name: "Prologue", statement: "The Chorus announces the lovers' deaths in advance." },
+          {
+            name: "Dramatic irony",
+            statement: "The audience knows more than the characters.",
+          },
+          {
+            name: "Prologue",
+            statement: "The Chorus announces the lovers' deaths in advance.",
+          },
         ],
         workedExample: {
-          problem: "How does Shakespeare create dramatic irony in the Prologue?",
-          solution: "The Prologue reveals the ending before the play starts: the 'star-cross'd lovers take their life'. 'Star-cross'd' suggests that the stars, meaning fate, are against them. Because the audience knows the fatal outcome, every hopeful moment becomes poignant, and the audience watches with suspense and pity as characters make choices without knowing their doom.",
+          problem:
+            "How does Shakespeare create dramatic irony in the Prologue?",
+          solution:
+            "The Prologue reveals the ending before the play starts: the 'star-cross'd lovers take their life'. 'Star-cross'd' suggests that the stars, meaning fate, are against them. Because the audience knows the fatal outcome, every hopeful moment becomes poignant, and the audience watches with suspense and pity as characters make choices without knowing their doom.",
         },
       },
       questions: [
@@ -218,8 +436,22 @@ export const lesson31: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Dramatic irony", statement: "The audience knows the ending." }],
-            steps: [{ reasoning: "'Take their life' means the lovers will end their own lives.", evidence: "A pair of star-cross'd lovers take their life", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "technique",
+                name: "Dramatic irony",
+                statement: "The audience knows the ending.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "'Take their life' means the lovers will end their own lives.",
+                evidence: "A pair of star-cross'd lovers take their life",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(a)** That the lovers will die.",
             commonErrors: ["Reading 'take their life' as 'begin their life'."],
           },
@@ -232,13 +464,37 @@ export const lesson31: Lesson = {
           stem: "Explain what 'star-cross'd' suggests about the lovers' fate.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "context", name: "Fate and astrology", statement: "Elizabethans believed the stars influenced human lives." }],
-            steps: [
-              { reasoning: "'Star' refers to fate or destiny, as people believed the stars shaped life.", evidence: "star-cross'd", marks: 1, markCode: "AO2" },
-              { reasoning: "'Cross'd' suggests thwarted, opposed or blocked, so the lovers are doomed.", marks: 1, markCode: "AO2" },
-              { reasoning: "It means their deaths are unavoidable, creating sympathy.", marks: 1, markCode: "AO1" },
+            principles: [
+              {
+                kind: "context",
+                name: "Fate and astrology",
+                statement:
+                  "Elizabethans believed the stars influenced human lives.",
+              },
             ],
-            finalAnswer: "'Star-cross'd' means opposed by the stars, so the lovers are destined to fail, which makes the audience feel pity.",
+            steps: [
+              {
+                reasoning:
+                  "'Star' refers to fate or destiny, as people believed the stars shaped life.",
+                evidence: "star-cross'd",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "'Cross'd' suggests thwarted, opposed or blocked, so the lovers are doomed.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "It means their deaths are unavoidable, creating sympathy.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "'Star-cross'd' means opposed by the stars, so the lovers are destined to fail, which makes the audience feel pity.",
             commonErrors: ["Saying they are 'lucky' or 'famous'."],
           },
         },
@@ -251,17 +507,48 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Dramatic irony", statement: "Knowledge of the ending changes how we watch." },
-              { kind: "technique", name: "Antithesis and oxymoron", statement: "'Civil blood makes civil hands unclean' links peace and violence." },
+              {
+                kind: "technique",
+                name: "Dramatic irony",
+                statement: "Knowledge of the ending changes how we watch.",
+              },
+              {
+                kind: "technique",
+                name: "Antithesis and oxymoron",
+                statement:
+                  "'Civil blood makes civil hands unclean' links peace and violence.",
+              },
             ],
             steps: [
-              { reasoning: "The Prologue gives away the ending, so the audience watches with suspense and sympathy rather than surprise.", evidence: "take their life", marks: 2, markCode: "AO2" },
-              { reasoning: "'Ancient grudge' and 'new mutiny' set up the feud as the cause, so the audience sees the social conflict as the problem.", evidence: "ancient grudge break to new mutiny", marks: 2, markCode: "AO2" },
-              { reasoning: "The paradox 'civil blood' and 'civil hands unclean' shows that supposedly civilised people commit violence.", evidence: "civil blood makes civil hands unclean", marks: 2, markCode: "AO2" },
+              {
+                reasoning:
+                  "The Prologue gives away the ending, so the audience watches with suspense and sympathy rather than surprise.",
+                evidence: "take their life",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "'Ancient grudge' and 'new mutiny' set up the feud as the cause, so the audience sees the social conflict as the problem.",
+                evidence: "ancient grudge break to new mutiny",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The paradox 'civil blood' and 'civil hands unclean' shows that supposedly civilised people commit violence.",
+                evidence: "civil blood makes civil hands unclean",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "The Prologue establishes dramatic irony by revealing the lovers' deaths, so the audience watches with pity and tension, and presents the feud as an 'ancient grudge' that turns civil people violent.",
+            finalAnswer:
+              "The Prologue establishes dramatic irony by revealing the lovers' deaths, so the audience watches with pity and tension, and presents the feud as an 'ancient grudge' that turns civil people violent.",
             levels: lv(6),
-            commonErrors: ["Summarising the Prologue.", "Not discussing audience response."],
+            commonErrors: [
+              "Summarising the Prologue.",
+              "Not discussing audience response.",
+            ],
           },
         },
         {
@@ -271,28 +558,108 @@ export const lesson31: Lesson = {
           extract: PROLOGUE,
           stem: "Read the Prologue and answer the questions.",
           parts: [
-            { label: "a", prompt: "Write down two details about the setting from lines 1-4.", marks: 2 },
-            { label: "b", prompt: "Explain what the phrase 'ancient grudge' tells us about the feud.", marks: 4 },
-            { label: "c", prompt: "How effective is the Prologue as an opening to the play? Consider dramatic irony and the audience's response.", marks: 8 },
+            {
+              label: "a",
+              prompt:
+                "Write down two details about the setting from lines 1-4.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain what the phrase 'ancient grudge' tells us about the feud.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt:
+                "How effective is the Prologue as an opening to the play? Consider dramatic irony and the audience's response.",
+              marks: 8,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Retrieval", statement: "Use exact words." },
-              { kind: "technique", name: "Chorus", statement: "A speaker outside the action who frames the story." },
-              { kind: "technique", name: "Dramatic irony", statement: "The audience knows the ending." },
+              {
+                kind: "skill",
+                name: "Retrieval",
+                statement: "Use exact words.",
+              },
+              {
+                kind: "technique",
+                name: "Chorus",
+                statement: "A speaker outside the action who frames the story.",
+              },
+              {
+                kind: "technique",
+                name: "Dramatic irony",
+                statement: "The audience knows the ending.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Set in Verona.", evidence: "In fair Verona", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "Two households of equal rank.", evidence: "Two households, both alike in dignity", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "'Ancient' means very old, so the feud has lasted for generations.", evidence: "ancient grudge", marks: 2, markCode: "AO2" },
-              { part: "b", reasoning: "'Grudge' means resentment, so the conflict is based on feeling rather than reason, and no one remembers its cause.", evidence: "grudge", marks: 2, markCode: "AO2" },
-              { part: "c", reasoning: "It is effective because it focuses the audience on how, not whether, tragedy happens.", evidence: "A pair of star-cross'd lovers take their life", marks: 2, markCode: "AO2" },
-              { part: "c", reasoning: "The sonnet-like form and regular rhythm give the Prologue a formal, fated tone.", marks: 2, markCode: "AO2" },
-              { part: "c", reasoning: "The feud is introduced, so the audience understands the obstacles before the lovers do.", evidence: "civil blood makes civil hands unclean", marks: 2, markCode: "AO1" },
-              { part: "c", reasoning: "Dramatic irony makes every joy tragic, increasing pathos.", marks: 2, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "Set in Verona.",
+                evidence: "In fair Verona",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "Two households of equal rank.",
+                evidence: "Two households, both alike in dignity",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'Ancient' means very old, so the feud has lasted for generations.",
+                evidence: "ancient grudge",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'Grudge' means resentment, so the conflict is based on feeling rather than reason, and no one remembers its cause.",
+                evidence: "grudge",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It is effective because it focuses the audience on how, not whether, tragedy happens.",
+                evidence: "A pair of star-cross'd lovers take their life",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The sonnet-like form and regular rhythm give the Prologue a formal, fated tone.",
+                marks: 2,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The feud is introduced, so the audience understands the obstacles before the lovers do.",
+                evidence: "civil blood makes civil hands unclean",
+                marks: 2,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Dramatic irony makes every joy tragic, increasing pathos.",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "(a) Verona; two households alike in dignity. (b) 'Ancient' shows a feud over generations and 'grudge' shows resentment without clear cause. (c) The Prologue is highly effective: it creates dramatic irony, introduces the feud and a fated tone, so the audience sees every joy as tragic.",
+            finalAnswer:
+              "(a) Verona; two households alike in dignity. (b) 'Ancient' shows a feud over generations and 'grudge' shows resentment without clear cause. (c) The Prologue is highly effective: it creates dramatic irony, introduces the feud and a fated tone, so the audience sees every joy as tragic.",
             levels: lv(8, "c"),
             commonErrors: ["Not discussing audience response."],
           },

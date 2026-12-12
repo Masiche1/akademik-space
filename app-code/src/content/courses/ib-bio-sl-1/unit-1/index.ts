@@ -8,6 +8,7 @@ export const unit1: Unit = {
   number: 1,
   code: "1",
   title: "Cell Biology",
-  description: "Eukaryotic and prokaryotic cell ultrastructure, membrane transport and water potential, enzyme action, and the cell cycle including mitosis.",
+  description:
+    "Eukaryotic and prokaryotic cell ultrastructure, membrane transport and water potential, enzyme action, and the cell cycle including mitosis.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson402: Lesson = {
   id: "edxbtechsc-u4-lesson-4-2",
@@ -41,10 +42,12 @@ export const lesson402: Lesson = {
           {
             heading: "Income and material factors",
             body: "**Income** is the strongest determinant — poverty affects nutrition, housing quality, heating, transport to services and ability to afford healthy choices. The **social gradient** shows health improves at every income level, not just above/below poverty.\n\n**Employment** affects health through income, status, control, stress and working conditions. Unemployment is associated with worse health — both through material deprivation and psychosocial stress.",
+            figure: acctTable(["Key point"], [["Income is the strongest determinant — poverty affects nutrition, housing qualit…"],["The social gradient shows health improves at every income level, not just above…"],["Employment affects health through income, status, control, stress and working c…"],["Unemployment is associated with worse health — both through material deprivatio…"]], { caption: "Income and material factors" }),
           },
           {
             heading: "Education, housing, environment",
             body: "**Education** improves health literacy, employment prospects and coping skills. **Housing** quality affects respiratory health (damp, mould), injury risk and mental health. **Environment** — air quality, green space, noise, safety — directly affects physical and mental health.\n\n**Social support** buffers stress; **social exclusion** compounds disadvantage. **Early childhood** experiences have lifelong effects — the 'first 1001 days' are critical for development.",
+            figure: processFigure([{"title":"Education improves health literacy…","icon":"arrow-right"},{"title":"Housing quality affects respiratory…","icon":"flask"},{"title":"Environment — air quality, green sp…","icon":"check-circle"},{"title":"Social support buffers stress; soci…","icon":"book-open"},{"title":"Early childhood experiences have li…","icon":"leaf"}], { caption: "Education, housing, environment" }),
           },
         ],
         keyFormulas: [
@@ -63,6 +66,7 @@ export const lesson402: Lesson = {
             "Why might two people with identical lifestyles have different health outcomes?",
           solution:
             "Social determinants differ — income, housing, stress exposure, healthcare access, education all mediate health beyond individual behaviour.",
+          figure: acctTable(["Key point"], [["Social determinants differ — income, housing, stress exposure, healthcare acces…"]], { caption: "Why might two people with identical lifestyles have different health…" }),
         },
       },
       questions: [
@@ -278,10 +282,12 @@ export const lesson402: Lesson = {
           {
             heading: "Understanding inequalities",
             body: "**Health inequalities** are systematic, avoidable and unfair differences in health between social groups. They exist by: income, education, occupation, ethnicity, gender, disability, geography (urban/rural, north/south England 'health divide').\n\nThe **inverse care law**: those who need care most (deprived areas) get least — fewer GPs per capita, longer waits, worse outcomes. The **Black Report** (1980) first documented health inequalities; the **Marmot Review** (2010) identified the social gradient and called for action on the social determinants.",
+            figure: processFigure([{"title":"Health inequalities are systematic…","icon":"arrow-right"},{"title":"They exist by: income, education, o…","icon":"flask"},{"title":"The inverse care law: those who nee…","icon":"check-circle"},{"title":"The Black Report (1980) first docum…","icon":"book-open"}], { caption: "Understanding inequalities" }),
           },
           {
             heading: "Reducing inequalities",
             body: "Strategies operate at multiple levels: **individual** (health education, smoking cessation), **community** (targeted services, community development), **structural/policy** (minimum wage, housing policy, education funding, sugar tax, tobacco control).\n\nThe most effective approaches address **upstream determinants** — improving income, education, housing and early years has greater population impact than downstream healthcare alone. **Health in All Policies** ensures health considered across government.",
+            figure: acctTable(["Key point"], [["Strategies operate at multiple levels: individual (health education, smoking ce…"],["The most effective approaches address upstream determinants — improving income…"],["Health in All Policies ensures health considered across government."]], { caption: "Reducing inequalities" }),
           },
         ],
         keyFormulas: [
@@ -299,6 +305,7 @@ export const lesson402: Lesson = {
             "Why do health inequalities persist despite universal healthcare?",
           solution:
             "NHS treats illness but doesn't address upstream determinants — income, education, housing, environment. Universal access ≠ equal outcomes.",
+          figure: acctTable(["Key point"], [["NHS treats illness but doesn't address upstream determinants — income, educatio…"],["Universal access ≠ equal outcomes."]], { caption: "Why do health inequalities persist despite universal healthcare?" }),
         },
       },
       questions: [
@@ -501,6 +508,42 @@ export const lesson402: Lesson = {
             finalAnswer:
               "(a) income/housing/access (b) systematic unfair gap (c) housing/early years — upstream impact",
             commonErrors: ["Individual-blaming.", "No structural focus."],
+          },
+        },
+        {
+          id: "edxbtechsc-u4-l2-inequality-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Social Determinants of Health — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -322,7 +322,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "nature — genes alone determine development" },
-              { id: "b", text: "nurture — environment is needed for normal development" },
+              {
+                id: "b",
+                text: "nurture — environment is needed for normal development",
+              },
               { id: "c", text: "critical period for vision only" },
               { id: "d", text: "neither side" },
             ],
@@ -372,7 +375,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Same genes, different environments → similarity = genes.",
+                reasoning:
+                  "Same genes, different environments → similarity = genes.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -389,7 +393,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "genes set potential and the environment shapes how it is expressed" },
+              {
+                id: "a",
+                text: "genes set potential and the environment shapes how it is expressed",
+              },
               { id: "b", text: "only environment matters" },
               { id: "c", text: "only genes matter" },
               { id: "d", text: "the two are completely unrelated" },
@@ -504,7 +511,11 @@ export const lesson31: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Answer = 30 percentage points.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Answer = 30 percentage points.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "30 percentage points",
           },
@@ -583,12 +594,14 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Nurture evidence",
-                statement: "Feral children/adoption studies show environment matters.",
+                statement:
+                  "Feral children/adoption studies show environment matters.",
               },
             ],
             steps: [
               {
-                reasoning: "Feral children lack language without human contact.",
+                reasoning:
+                  "Feral children lack language without human contact.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -598,7 +611,8 @@ export const lesson31: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Adoption studies: environment shapes attachment/values.",
+                reasoning:
+                  "Adoption studies: environment shapes attachment/values.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -623,7 +637,11 @@ export const lesson31: Lesson = {
             { label: "b", prompt: "Define nurture.", marks: 1 },
             { label: "c", prompt: "Two pieces of nature evidence?", marks: 2 },
             { label: "d", prompt: "Two pieces of nurture evidence?", marks: 2 },
-            { label: "e", prompt: "Explain the interactionist view.", marks: 3 },
+            {
+              label: "e",
+              prompt: "Explain the interactionist view.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -649,7 +667,8 @@ export const lesson31: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Any two: twin studies, genetic disorders, temperament.",
+                reasoning:
+                  "Any two: twin studies, genetic disorders, temperament.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -661,7 +680,8 @@ export const lesson31: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Any two: feral children, adoption, enrichment, culture.",
+                reasoning:
+                  "Any two: feral children, adoption, enrichment, culture.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -943,8 +963,14 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "copying another person's behaviour" },
               { id: "b", text: "forgetting old information" },
-              { id: "c", text: "fitting new information into an existing schema" },
-              { id: "d", text: "changing an existing schema to fit new information" },
+              {
+                id: "c",
+                text: "fitting new information into an existing schema",
+              },
+              {
+                id: "d",
+                text: "changing an existing schema to fit new information",
+              },
             ],
             correctChoiceId: "c",
           },
@@ -977,8 +1003,14 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "watching and imitating a model" },
               { id: "b", text: "repeating a behaviour for reward" },
-              { id: "c", text: "fitting new information into an existing schema" },
-              { id: "d", text: "changing an existing schema to accommodate new information" },
+              {
+                id: "c",
+                text: "fitting new information into an existing schema",
+              },
+              {
+                id: "d",
+                text: "changing an existing schema to accommodate new information",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1182,7 +1214,8 @@ export const lesson31: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Formal operational = abstract/hypothetical reasoning.",
+                reasoning:
+                  "Formal operational = abstract/hypothetical reasoning.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1217,7 +1250,8 @@ export const lesson31: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "A mental framework for organising and interpreting knowledge.",
+            finalAnswer:
+              "A mental framework for organising and interpreting knowledge.",
             commonErrors: ["Confusing with a memory store."],
           },
         },
@@ -1267,7 +1301,11 @@ export const lesson31: Lesson = {
             { label: "a", prompt: "Define schema.", marks: 1 },
             { label: "b", prompt: "Assimilation vs accommodation?", marks: 2 },
             { label: "c", prompt: "Name the four stages.", marks: 2 },
-            { label: "d", prompt: "One feature of the preoperational stage?", marks: 2 },
+            {
+              label: "d",
+              prompt: "One feature of the preoperational stage?",
+              marks: 2,
+            },
             { label: "e", prompt: "One criticism of Piaget?", marks: 2 },
           ],
           response: { type: "open" },
@@ -1324,7 +1362,8 @@ export const lesson31: Lesson = {
               },
               {
                 part: "e",
-                reasoning: "Stages not fixed ages/cultural bias/underestimates social factors.",
+                reasoning:
+                  "Stages not fixed ages/cultural bias/underestimates social factors.",
                 marks: 1,
                 markCode: "AO1",
               },

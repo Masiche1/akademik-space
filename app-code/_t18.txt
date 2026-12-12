@@ -1,0 +1,290 @@
+# Topic 18: Joint Probability Distributions
+
+## Set 1: Foundation
+
+1. Two discrete random variables \(X\) and \(Y\) have the following joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 |
+   |---|---:|---:|
+   | 0 | 0.2 | 0.3 |
+   | 1 | 0.1 | 0.4 |
+
+   Verify that the table represents a valid joint probability distribution.
+
+2. Using the joint probability distribution in Question 1, find \(P(X=0)\) and \(P(Y=1)\).
+
+3. Using the same distribution, calculate \(P(X=1,Y=0)\).
+
+4. Using the same distribution, calculate \(P(X+Y=1)\).
+
+5. Two random variables \(X\) and \(Y\) have a joint probability distribution given by:
+
+   | \(X\backslash Y\) | 1 | 2 |
+   |---|---:|---:|
+   | 1 | 0.15 | 0.25 |
+   | 2 | 0.35 | 0.25 |
+
+   Find the marginal probability distribution of \(X\).
+
+6. Using the distribution in Question 5, find the marginal probability distribution of \(Y\).
+
+7. Given the joint probability distribution in Question 5, calculate \(P(X=2,Y=2)\).
+
+8. Using the distribution in Question 5, find \(P(X>Y)\).
+
+9. Two random variables \(X\) and \(Y\) have joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 | 2 |
+   |---|---:|---:|---:|
+   | 0 | 0.1 | 0.2 | 0.1 |
+   | 1 | 0.2 | 0.3 | 0.1 |
+
+   Find \(P(X=1)\), \(P(Y=2)\) and \(P(X=1,Y=1)\).
+
+10. Using the distribution in Question 9, calculate \(P(X+Y\leq 2)\).
+
+## Set 2: Intermediate
+
+11. Two discrete random variables \(X\) and \(Y\) have joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 | 2 |
+   |---|---:|---:|---:|
+   | 0 | 0.10 | 0.15 | 0.05 |
+   | 1 | 0.20 | 0.25 | 0.10 |
+   | 2 | 0.05 | 0.05 | 0.05 |
+
+   Find the marginal distributions of \(X\) and \(Y\).
+
+12. Using the distribution in Question 11, calculate \(P(X=1\mid Y=1)\).
+
+13. Using the distribution in Question 11, calculate \(P(Y=2\mid X=1)\).
+
+14. Determine whether \(X\) and \(Y\) are independent using the joint distribution in Question 11.
+
+15. A joint probability density function is given by
+
+   \[
+   f(x,y)=kxy,\qquad 0\leq x\leq 2,\quad 0\leq y\leq 1.
+   \]
+
+   Find the constant \(k\).
+
+16. For the joint density function in Question 15, find the marginal probability density functions of \(X\) and \(Y\).
+
+17. Using the joint density function in Question 15, calculate \(P(X<1,Y<0.5)\).
+
+18. Two random variables have joint probability density function
+
+   \[
+   f(x,y)=k(x+y),\qquad 0\leq x\leq 1,\quad 0\leq y\leq 1.
+   \]
+
+   Find the value of \(k\).
+
+19. Using the joint density function in Question 18, calculate \(P(X+Y<1)\).
+
+20. The joint probability density function of two continuous random variables is
+
+   \[
+   f(x,y)=2,\qquad 0<y<x<1.
+   \]
+
+   Verify that it is a valid joint density function and calculate \(P(Y<X/2)\).
+
+## Set 3: Upper Intermediate
+
+21. Two random variables \(X\) and \(Y\) have joint probability distribution:
+
+   | \(X\backslash Y\) | 1 | 2 | 3 |
+   |---|---:|---:|---:|
+   | 1 | 0.05 | 0.10 | 0.05 |
+   | 2 | 0.10 | 0.20 | 0.10 |
+   | 3 | 0.05 | 0.15 | 0.20 |
+
+   Calculate \(E(X)\) and \(E(Y)\).
+
+22. Using the distribution in Question 21, calculate \(E(XY)\).
+
+23. Using the distribution in Question 21, calculate \(\operatorname{Var}(X)\).
+
+24. Using the distribution in Question 21, calculate \(\operatorname{Var}(Y)\).
+
+25. Using the distribution in Question 21, calculate \(\operatorname{Cov}(X,Y)\).
+
+26. Determine the correlation coefficient between \(X\) and \(Y\) using the distribution in Question 21.
+
+27. Two discrete random variables \(X\) and \(Y\) have joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 |
+   |---|---:|---:|
+   | 0 | 0.3 | 0.2 |
+   | 1 | 0.2 | 0.3 |
+
+   Determine whether \(X\) and \(Y\) are independent.
+
+28. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=8xy,\qquad 0<x<y<1.
+   \]
+
+   Find the marginal density functions of \(X\) and \(Y\).
+
+29. Using the joint density function in Question 28, calculate \(P(X+Y<1)\).
+
+30. The joint density function of two continuous random variables is
+
+   \[
+   f(x,y)=k(x^2+y^2),\qquad 0<x<1,\quad 0<y<1.
+   \]
+
+   Find \(k\), and hence calculate \(P(X<0.5,Y<0.5)\).
+
+## Set 4: Advanced IB Applications
+
+31. The joint probability density function of two random variables \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=k(x+y),\qquad 0<x<2,\quad 0<y<2.
+   \]
+
+   Find \(k\), and determine the marginal density functions.
+
+32. Using the joint density function in Question 31, calculate \(P(X>Y)\).
+
+33. Using the joint density function in Question 31, calculate \(P(X+Y<2)\).
+
+34. The joint density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=6(1-x-y),\qquad x>0,\quad y>0,\quad x+y<1.
+   \]
+
+   Find the marginal density functions of \(X\) and \(Y\).
+
+35. Using the joint density function in Question 34, calculate \(P(X<0.25,Y<0.25)\).
+
+36. The joint density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=12xy^2,\qquad 0<x<1,\quad 0<y<1.
+   \]
+
+   Determine whether \(X\) and \(Y\) are independent.
+
+37. Two random variables \(X\) and \(Y\) have the following joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 | 2 |
+   |---|---:|---:|---:|
+   | 0 | 0.10 | 0.10 | 0.05 |
+   | 1 | 0.15 | 0.20 | 0.10 |
+   | 2 | 0.05 | 0.10 | 0.15 |
+
+   Calculate the covariance and correlation coefficient.
+
+38. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=2,\qquad 0<x<1,\quad 0<y<1-x.
+   \]
+
+   Calculate \(E(X)\), \(E(Y)\) and \(E(X+Y)\).
+
+39. Using the joint density function in Question 38, calculate \(P(X+Y>0.5)\).
+
+40. A business records the daily sales \(X\) of product A and \(Y\) of product B. Their joint probability distribution is:
+
+   | \(X\backslash Y\) | 0 | 1 | 2 |
+   |---|---:|---:|---:|
+   | 0 | 0.05 | 0.10 | 0.05 |
+   | 1 | 0.10 | 0.25 | 0.15 |
+   | 2 | 0.05 | 0.10 | 0.15 |
+
+   Calculate the expected combined sales \(E(X+Y)\) and the variance of \(X+Y\).
+
+## Set 5: IB Challenge
+
+41. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=kxy,\qquad 0<y<x<2.
+   \]
+
+   Find \(k\), determine the marginal density functions, and calculate \(P(Y<X/2)\).
+
+42. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=k(x+y),\qquad 0<x<y<2.
+   \]
+
+   Determine \(k\), and calculate \(P(X+Y<2)\).
+
+43. Two random variables \(X\) and \(Y\) have joint probability density function
+
+   \[
+   f(x,y)=12x(1-y),\qquad 0<x<1,\quad 0<y<1.
+   \]
+
+   Determine whether \(X\) and \(Y\) are independent. Find \(E(XY)\), \(E(X)\) and \(E(Y)\).
+
+44. A joint probability density function is defined by
+
+   \[
+   f(x,y)=k e^{-(x+y)},\qquad x>0,\quad y>0.
+   \]
+
+   Find \(k\), determine the marginal density functions, and establish whether \(X\) and \(Y\) are independent.
+
+45. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=k(x^2+y^2),\qquad 0<x<2,\quad 0<y<2.
+   \]
+
+   Find \(k\), calculate \(E(X)\) and \(E(Y)\), and determine \(\operatorname{Cov}(X,Y)\).
+
+46. Two random variables \(X\) and \(Y\) have joint probability density function
+
+   \[
+   f(x,y)=2,\qquad 0<x<y<1.
+   \]
+
+   Find the conditional density function \(f_{X\mid Y}(x\mid y)\), and calculate \(P(X<0.5\mid Y=0.8)\).
+
+47. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=6,\qquad 0<x<y<1.
+   \]
+
+   Calculate \(E(X\mid Y=y)\) and \(E(Y)\).
+
+48. Two random variables \(X\) and \(Y\) have joint probability density function
+
+   \[
+   f(x,y)=k(x+y),\qquad 0<x<1,\quad 0<y<1.
+   \]
+
+   Find \(k\), calculate \(E(XY)\), and determine whether \(X\) and \(Y\) are independent.
+
+49. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=24xy,\qquad 0<x<y<1.
+   \]
+
+   Verify that this is a valid joint density function. Find the marginal density functions and calculate \(P(X<0.5\mid Y>0.5)\).
+
+50. The joint probability density function of two random variables \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=kxy,\qquad 0<x<1,\quad 0<y<2.
+   \]
+
+   Find \(k\), calculate \(E(X)\), \(E(Y)\), \(\operatorname{Var}(X)\), \(\operatorname{Var}(Y)\), and \(\operatorname{Cov}(X,Y)\). Determine whether \(X\) and \(Y\) are independent.
+
+### user
+Next
+
+### assistant

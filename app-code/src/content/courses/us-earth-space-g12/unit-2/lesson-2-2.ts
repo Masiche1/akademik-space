@@ -37,7 +37,8 @@ export const lesson22: Lesson = {
         ],
         workedExample: {
           problem: "What keeps the Moon in orbit around Earth?",
-          solution: "Gravity — Earth's gravitational pull provides the centripetal force keeping the Moon in orbit.",
+          solution:
+            "Gravity — Earth's gravitational pull provides the centripetal force keeping the Moon in orbit.",
         },
       },
       questions: [
@@ -47,47 +48,46 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "What force keeps planets in orbit?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "magnetism"
-                    },
-                    {
-                              "id": "b",
-                              "text": "gravity"
-                    },
-                    {
-                              "id": "c",
-                              "text": "friction"
-                    },
-                    {
-                              "id": "d",
-                              "text": "inertia alone"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "magnetism",
+              },
+              {
+                id: "b",
+                text: "gravity",
+              },
+              {
+                id: "c",
+                text: "friction",
+              },
+              {
+                id: "d",
+                text: "inertia alone",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Gravity",
-                              "statement": "Attraction keeps orbits."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Gravity provides the centripetal force keeping planets in orbit.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** gravity",
-          "commonErrors": [
-                    "Thinking inertia alone suffices."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Gravity",
+                statement: "Attraction keeps orbits.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Gravity provides the centripetal force keeping planets in orbit.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** gravity",
+            commonErrors: ["Thinking inertia alone suffices."],
+          },
         },
         {
           id: "ess12-u2-celestial-motion-q2",
@@ -95,47 +95,46 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "Earth's revolution around the Sun causes ___.",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "day and night"
-                    },
-                    {
-                              "id": "b",
-                              "text": "the seasons"
-                    },
-                    {
-                              "id": "c",
-                              "text": "tides only"
-                    },
-                    {
-                              "id": "d",
-                              "text": "eclipses daily"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "day and night",
+              },
+              {
+                id: "b",
+                text: "the seasons",
+              },
+              {
+                id: "c",
+                text: "tides only",
+              },
+              {
+                id: "d",
+                text: "eclipses daily",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Revolution",
-                              "statement": "Orbit + axial tilt → seasons."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Earth's revolution combined with axial tilt causes seasons as different hemispheres get more direct sunlight.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(b)** the seasons",
-          "commonErrors": [
-                    "Confusing with rotation."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Revolution",
+                statement: "Orbit + axial tilt → seasons.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Earth's revolution combined with axial tilt causes seasons as different hemispheres get more direct sunlight.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** the seasons",
+            commonErrors: ["Confusing with rotation."],
+          },
         },
         {
           id: "ess12-u2-celestial-motion-q3",
@@ -143,34 +142,32 @@ export const lesson22: Lesson = {
           totalMarks: 1,
           stem: "Earth takes 365.25 days to orbit the Sun. How many days approximately?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Days",
-                              "answer": 365
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Days",
+                answer: 365,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Revolution",
-                              "statement": "365.25 days = year."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "365 days (365.25 exact).",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "$365$",
-          "commonErrors": [
-                    "Saying 24 or 30."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Revolution",
+                statement: "365.25 days = year.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "365 days (365.25 exact).",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$365$",
+            commonErrors: ["Saying 24 or 30."],
+          },
         },
         {
           id: "ess12-u2-celestial-motion-q4",
@@ -178,38 +175,38 @@ export const lesson22: Lesson = {
           totalMarks: 2,
           stem: "Explain the difference between Earth's rotation and revolution, and what each causes.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "definition",
-                              "name": "Rotation",
-                              "statement": "Spin on axis."
-                    },
-                    {
-                              "kind": "definition",
-                              "name": "Revolution",
-                              "statement": "Orbit around Sun."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Rotation: Earth spins on its axis once per 24 hours → day/night cycle. Revolution: Earth orbits the Sun once per 365.25 days → the year; combined with axial tilt → seasons.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Both motions and their effects correctly stated.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Rotation = day/night; revolution = year + seasons.**",
-          "commonErrors": [
-                    "Swapping the causes."
-          ]
-},
+            principles: [
+              {
+                kind: "definition",
+                name: "Rotation",
+                statement: "Spin on axis.",
+              },
+              {
+                kind: "definition",
+                name: "Revolution",
+                statement: "Orbit around Sun.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Rotation: Earth spins on its axis once per 24 hours → day/night cycle. Revolution: Earth orbits the Sun once per 365.25 days → the year; combined with axial tilt → seasons.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Both motions and their effects correctly stated.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "**Rotation = day/night; revolution = year + seasons.**",
+            commonErrors: ["Swapping the causes."],
+          },
         },
       ],
     },

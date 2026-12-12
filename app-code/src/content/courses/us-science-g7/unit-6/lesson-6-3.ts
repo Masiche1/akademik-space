@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, dataGraph, flowerFigure, plantFigure, processFigure } from "../figures.ts";
 
 export const lesson63: Lesson = {
   id: "s7-u6-lesson-6-3",
@@ -56,10 +57,12 @@ export const lesson63: Lesson = {
           {
             heading: "Population growth",
             body: "A **population** is a group of the same species in an area. Populations grow when birth rate exceeds death rate and resources are abundant. Growth is often exponential at first, then slows as resources become limited.",
+            figure: plantFigure({ caption: "Population growth" }),
           },
           {
             heading: "Carrying capacity",
             body: "The **carrying capacity** is the maximum population an environment can sustain. When a population exceeds it, resources (food, water, space) become scarce, death rate increases or reproduction decreases, and the population stabilizes or declines.\n\nExample: Deer introduced to an island may initially multiply rapidly, but once they exceed carrying capacity, starvation and disease bring numbers down.",
+            figure: acctTable(["Key point"], [["The carrying capacity is the maximum population an environment can sustain."],["When a population exceeds it, resources (food, water, space) become scarce, dea…"],["Example: Deer introduced to an island may initially multiply rapidly, but once…"]], { caption: "Carrying capacity" }),
           },
         ],
         keyFormulas: [
@@ -82,6 +85,7 @@ export const lesson63: Lesson = {
             "A lake has 100 fish. They reproduce rapidly but the lake can only support 500. Predict what happens.",
           solution:
             "Population grows rapidly until ~500, then food becomes limited; death rate increases and population stabilizes around carrying capacity.",
+          figure: acctTable(["Key point"], [["Population grows rapidly until ~500, then food becomes limited; death rate incr…"]], { caption: "A lake has 100 fish. They reproduce rapidly but the lake can only sup…" }),
         },
       },
       questions: [
@@ -290,10 +294,12 @@ export const lesson63: Lesson = {
           {
             heading: "Types of interactions",
             body: "Organisms interact in several ways:\n\n- **Competition**: both species are harmed as they compete for limited resources.\n- **Predation**: one organism (predator) kills and eats another (prey).\n- **Symbiosis**: close long-term interactions between species:\n  - **Mutualism**: both benefit (e.g., bees and flowers).\n  - **Commensalism**: one benefits, the other is unaffected (e.g., barnacles on whales).\n  - **Parasitism**: one benefits at the expense of the other (e.g., ticks on mammals).",
+            figure: acctTable(["Key point"], [["Competition: both species are harmed as they compete for limited resources."],["Predation: one organism (predator) kills and eats another (prey)."],["Symbiosis: close long-term interactions between species:"],["Mutualism: both benefit (e.g., bees and flowers)."]], { caption: "Types of interactions" }),
           },
           {
             heading: "Effects on populations",
             body: "These interactions shape populations and communities. Predation controls prey populations; competition limits species that use the same resources; mutualism supports both partners; parasitism can harm hosts but rarely kills them (parasites depend on hosts surviving).",
+            figure: chainFigure(["Producer","Herbivore","Carnivore","Decomposer"], { caption: "Effects on populations", arrowLabel: "energy" }),
           },
         ],
         keyFormulas: [
@@ -309,6 +315,7 @@ export const lesson63: Lesson = {
           problem: "Classify: a tick feeding on a dog's blood.",
           solution:
             "Parasitism — the tick benefits by feeding; the dog is harmed (loses blood, may get disease).",
+          figure: acctTable(["Key point"], [["Parasitism — the tick benefits by feeding; the dog is harmed (loses blood, may…"]], { caption: "Classify: a tick feeding on a dog's blood." }),
         },
       },
       questions: [
@@ -511,10 +518,12 @@ export const lesson63: Lesson = {
           {
             heading: "Types of disturbances",
             body: "A **disturbance** is an event that disrupts an ecosystem:\n\n- **Natural**: wildfires, floods, droughts, hurricanes, volcanic eruptions.\n- **Human-caused**: deforestation, pollution, overfishing, invasive species, climate change.\n\nSome ecosystems are adapted to frequent disturbances (e.g., fire-adapted forests); others are vulnerable.",
+            figure: acctTable(["Key point"], [["Natural: wildfires, floods, droughts, hurricanes, volcanic eruptions."],["Human-caused: deforestation, pollution, overfishing, invasive species, climate…"]], { caption: "Types of disturbances" }),
           },
           {
             heading: "Resilience and succession",
             body: "**Resilience** is the ability of an ecosystem to recover after disturbance. After a disturbance, **ecological succession** occurs: pioneer species (like lichens and grasses) colonize first, followed by shrubs, then trees.\n\n- **Primary succession**: starts on bare rock or new land (no soil).\n- **Secondary succession**: starts on disturbed but soil-bearing land (after fire or flood).\n\nHealthy, diverse ecosystems recover faster and more completely.",
+            figure: processFigure([{"title":"Primary succession: starts on bare…","icon":"arrow-right"},{"title":"Secondary succession: starts on dis…","icon":"flask"}], { caption: "Resilience and succession" }),
           },
         ],
         keyFormulas: [
@@ -536,6 +545,7 @@ export const lesson63: Lesson = {
           problem: "After a forest fire, what happens?",
           solution:
             "Grasses and wildflowers grow first (pioneers), then shrubs, then trees — secondary succession restores the forest over decades.",
+          figure: flowerFigure({ caption: "After a forest fire, what happens?" }),
         },
       },
       questions: [
@@ -733,6 +743,43 @@ export const lesson63: Lesson = {
             finalAnswer:
               "(a) Habitat loss, disrupted cycling (b) Water-dependent species (c) Water restored, succession begins (d) Slow soil/species recovery.",
             commonErrors: ["Saying restoration is instant."],
+          },
+        },
+        {
+          id: "s7-u6-disturb-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Populations and Ecosystem Interactions — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

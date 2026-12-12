@@ -1,30 +1,43 @@
 import type { Lesson } from "../../../types.ts";
-import {
-  themeQuestions,
-  themeVsPlotQuestions,
-} from "./expanded-questions.ts";
+import { themeQuestions, themeVsPlotQuestions } from "./expanded-questions.ts";
 
 export const lesson12: Lesson = {
   id: "mll2-u1-lesson-1-2",
   code: "1-2",
   title: "Theme: What the Story Is Really About",
   goal: "I CAN identify the theme of a story and explain how events and characters develop it.",
-  standards: [
-    "MYP Language and Literature",
-    "Criterion A: Analysing",
-  ],
+  standards: ["MYP Language and Literature", "Criterion A: Analysing"],
   vocabulary: [
-    { term: "Theme", definition: "The big idea or message a story explores, like 'friendship' or 'courage'." },
-    { term: "Message", definition: "What the writer wants the reader to take away — often the theme stated simply." },
-    { term: "Moral", definition: "A lesson about right and wrong that a story teaches." },
-    { term: "Universal theme", definition: "A theme that applies to many people and times, like 'greed leads to trouble'." },
-    { term: "Symbol", definition: "A person, object or event that stands for a bigger idea." },
+    {
+      term: "Theme",
+      definition:
+        "The big idea or message a story explores, like 'friendship' or 'courage'.",
+    },
+    {
+      term: "Message",
+      definition:
+        "What the writer wants the reader to take away — often the theme stated simply.",
+    },
+    {
+      term: "Moral",
+      definition: "A lesson about right and wrong that a story teaches.",
+    },
+    {
+      term: "Universal theme",
+      definition:
+        "A theme that applies to many people and times, like 'greed leads to trouble'.",
+    },
+    {
+      term: "Symbol",
+      definition: "A person, object or event that stands for a bigger idea.",
+    },
   ],
   concepts: [
     {
       id: "mll2-u1-theme",
       title: "Finding the theme",
-      skill: "Identify a story's theme and explain how the plot and characters support it.",
+      skill:
+        "Identify a story's theme and explain how the plot and characters support it.",
       lesson: {
         sections: [
           {
@@ -41,11 +54,17 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Theme question", statement: "What big idea does this story explore? What did the character learn?" },
+          {
+            name: "Theme question",
+            statement:
+              "What big idea does this story explore? What did the character learn?",
+          },
         ],
         workedExample: {
-          problem: "A story about a girl who shares her lunch with a hungry stranger ends with them becoming friends. What is the theme?",
-          solution: "Kindness and friendship — sharing creates connection. The plot is 'she shared lunch'; the theme is 'kindness brings people together'.",
+          problem:
+            "A story about a girl who shares her lunch with a hungry stranger ends with them becoming friends. What is the theme?",
+          solution:
+            "Kindness and friendship — sharing creates connection. The plot is 'she shared lunch'; the theme is 'kindness brings people together'.",
         },
       },
       questions: [
@@ -66,10 +85,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Theme", statement: "Theme is the underlying idea or message a story explores." },
+              {
+                kind: "definition",
+                name: "Theme",
+                statement:
+                  "Theme is the underlying idea or message a story explores.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): theme is the big idea/message — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): theme is the big idea/message — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** The big idea or message the story explores",
           },
@@ -87,13 +116,30 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Symbol and theme", statement: "Objects can symbolize feelings; the theme grows from what characters do with them." },
+              {
+                kind: "technique",
+                name: "Symbol and theme",
+                statement:
+                  "Objects can symbolize feelings; the theme grows from what characters do with them.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): theme — love and longing for someone absent; family bonds endure even across distance.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the empty seat symbolizes the missing son — keeping it shows he is still loved and remembered.", evidence: "nobody moved it either", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): theme — love and longing for someone absent; family bonds endure even across distance.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the empty seat symbolizes the missing son — keeping it shows he is still loved and remembered.",
+                evidence: "nobody moved it either",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Theme: enduring love and missing someone far away. The empty seat symbolizes the absent son who is still cherished.",
+            finalAnswer:
+              "Theme: enduring love and missing someone far away. The empty seat symbolizes the absent son who is still cherished.",
           },
         },
         {
@@ -109,14 +155,36 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Theme through events", statement: "Themes emerge from what characters learn through events." },
+              {
+                kind: "technique",
+                name: "Theme through events",
+                statement:
+                  "Themes emerge from what characters learn through events.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): theme — resilience and redefining success; it is not about winning but about showing up and trying.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the stumble and last place show failure; the coach's words give the new perspective; Jae's decision to run again shows he has learned it.", evidence: "not to win, but to finish", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the three moments form a complete arc — failure → advice → changed action — proving the theme through behaviour, not just statement.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): theme — resilience and redefining success; it is not about winning but about showing up and trying.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the stumble and last place show failure; the coach's words give the new perspective; Jae's decision to run again shows he has learned it.",
+                evidence: "not to win, but to finish",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the three moments form a complete arc — failure → advice → changed action — proving the theme through behaviour, not just statement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Theme: true success is perseverance, not victory. Jae learns to value finishing over winning.",
+            finalAnswer:
+              "Theme: true success is perseverance, not victory. Jae learns to value finishing over winning.",
           },
         },
         {
@@ -130,23 +198,73 @@ export const lesson12: Lesson = {
             text: "Omar and his brother Yusef shared one bicycle between them. Omar rode it to school; Yusef walked.\n\nWhen Yusef won a place at a school across town, Omar offered to give him the bike. 'You'll need it more than me,' he said. Yusef refused — but that night he wrote Omar a letter he'd never written before.",
           },
           parts: [
-            { label: "a", prompt: "What is the theme? Give it in one sentence.", marks: 1 },
-            { label: "b", prompt: "How does the bicycle function in the story?", marks: 2 },
-            { label: "c", prompt: "Explain why Yusef's letter at the end matters for the theme.", marks: 2 },
+            {
+              label: "a",
+              prompt: "What is the theme? Give it in one sentence.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "How does the bicycle function in the story?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why Yusef's letter at the end matters for the theme.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Theme and symbol", statement: "The bicycle symbolizes unequal sacrifice; the letter shows the emotional resolution." },
+              {
+                kind: "technique",
+                name: "Theme and symbol",
+                statement:
+                  "The bicycle symbolizes unequal sacrifice; the letter shows the emotional resolution.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): theme — sacrifice and love between brothers; giving up something for someone you love.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): the bicycle is a symbol of privilege and sacrifice — Omar had it, Yusef didn't.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): Omar offering it shows love; Yusef refusing shows pride or shame — the object carries the relationship.", evidence: "You'll need it more than me", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the letter — 'never written before' — suggests Yusef finally expresses feelings he'd kept hidden, resolving the tension.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): it shows that love, once spoken, heals the imbalance the bicycle represented.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): theme — sacrifice and love between brothers; giving up something for someone you love.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): the bicycle is a symbol of privilege and sacrifice — Omar had it, Yusef didn't.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): Omar offering it shows love; Yusef refusing shows pride or shame — the object carries the relationship.",
+                evidence: "You'll need it more than me",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the letter — 'never written before' — suggests Yusef finally expresses feelings he'd kept hidden, resolving the tension.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): it shows that love, once spoken, heals the imbalance the bicycle represented.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Sacrifice and brotherly love. (b) The bicycle symbolizes privilege/sacrifice — offering it shows love, refusing shows shame. (c) The letter finally voices hidden feelings, healing the rift.",
+            finalAnswer:
+              "(a) Sacrifice and brotherly love. (b) The bicycle symbolizes privilege/sacrifice — offering it shows love, refusing shows shame. (c) The letter finally voices hidden feelings, healing the rift.",
           },
         },
         ...themeQuestions,
@@ -172,11 +290,17 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Plot vs theme", statement: "Plot = what happens. Theme = what it means / what it teaches." },
+          {
+            name: "Plot vs theme",
+            statement:
+              "Plot = what happens. Theme = what it means / what it teaches.",
+          },
         ],
         workedExample: {
-          problem: "A boy gives his only sandwich to a stranger and goes hungry. Plot? Theme?",
-          solution: "Plot: the boy shares his sandwich. Theme: kindness matters more than comfort — selflessness.",
+          problem:
+            "A boy gives his only sandwich to a stranger and goes hungry. Plot? Theme?",
+          solution:
+            "Plot: the boy shares his sandwich. Theme: kindness matters more than comfort — selflessness.",
         },
       },
       questions: [
@@ -197,10 +321,19 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Plot", statement: "Plot is the sequence of events in a story." },
+              {
+                kind: "definition",
+                name: "Plot",
+                statement: "Plot is the sequence of events in a story.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'a girl climbs a mountain and finds a cave' is events — plot. The others are themes/messages.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'a girl climbs a mountain and finds a cave' is events — plot. The others are themes/messages.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** A girl climbs a mountain and finds a cave",
           },
@@ -218,13 +351,28 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Plot vs theme", statement: "Plot = events; theme = the lesson or idea." },
+              {
+                kind: "technique",
+                name: "Plot vs theme",
+                statement: "Plot = events; theme = the lesson or idea.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): plot — Mei trains, competes, spells perfectly but loses, and shakes her opponent's hand.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): theme — good sportsmanship and grace in defeat matter more than winning.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): plot — Mei trains, competes, spells perfectly but loses, and shakes her opponent's hand.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): theme — good sportsmanship and grace in defeat matter more than winning.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Plot: Mei loses the spelling bee despite perfection and shakes her opponent's hand. Theme: sportsmanship/grace matters more than winning.",
+            finalAnswer:
+              "Plot: Mei loses the spelling bee despite perfection and shakes her opponent's hand. Theme: sportsmanship/grace matters more than winning.",
           },
         },
         {
@@ -235,14 +383,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Interpretation", statement: "Themes can be interpreted differently; evidence in the text supports some readings more than others." },
+              {
+                kind: "principle",
+                name: "Interpretation",
+                statement:
+                  "Themes can be interpreted differently; evidence in the text supports some readings more than others.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Ana's reading focuses on the tree surviving — nature overcoming the concrete.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): Ben's reading focuses on the man's single act — one person's effort changing a place.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the text's details decide — if the story dwells on the tree's struggle, Ana's reading fits; if on the man's motive, Ben's does.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Ana's reading focuses on the tree surviving — nature overcoming the concrete.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Ben's reading focuses on the man's single act — one person's effort changing a place.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the text's details decide — if the story dwells on the tree's struggle, Ana's reading fits; if on the man's motive, Ben's does.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Both are valid interpretations; the text's emphasis on the tree's survival vs the man's action decides which theme the evidence best supports.",
+            finalAnswer:
+              "Both are valid interpretations; the text's emphasis on the tree's survival vs the man's action decides which theme the evidence best supports.",
           },
         },
         {
@@ -257,23 +426,73 @@ export const lesson12: Lesson = {
           },
           parts: [
             { label: "a", prompt: "State the plot in one sentence.", marks: 1 },
-            { label: "b", prompt: "State the theme in one sentence.", marks: 1 },
-            { label: "c", prompt: "Explain how the 'ticket' works as a symbol.", marks: 1 },
-            { label: "d", prompt: "Explain how Sara's action shows the theme better than simply telling us the theme would.", marks: 2 },
+            {
+              label: "b",
+              prompt: "State the theme in one sentence.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Explain how the 'ticket' works as a symbol.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain how Sara's action shows the theme better than simply telling us the theme would.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Symbol and showing theme", statement: "Tearing the ticket is an action that proves the theme of friendship." },
+              {
+                kind: "technique",
+                name: "Symbol and showing theme",
+                statement:
+                  "Tearing the ticket is an action that proves the theme of friendship.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): plot — Sara has the last ticket, tears it, and shares it with Lena.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): theme — true friendship means sharing even at personal cost; 'together or not at all'.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the ticket symbolizes access/opportunity — tearing it shows friendship matters more than the prize.", evidence: "tore the ticket in half", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Criterion A (Analysing): Sara's action proves her values through behaviour — readers see friendship rather than being told about it.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Criterion A (Analysing): 'we go together or not at all' voices the theme but the torn ticket makes it unforgettable — showing beats telling.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): plot — Sara has the last ticket, tears it, and shares it with Lena.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): theme — true friendship means sharing even at personal cost; 'together or not at all'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the ticket symbolizes access/opportunity — tearing it shows friendship matters more than the prize.",
+                evidence: "tore the ticket in half",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion A (Analysing): Sara's action proves her values through behaviour — readers see friendship rather than being told about it.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion A (Analysing): 'we go together or not at all' voices the theme but the torn ticket makes it unforgettable — showing beats telling.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Sara tears the last ticket to share with Lena. (b) Friendship over personal gain. (c) Ticket = opportunity; tearing it = choosing friendship. (d) Her action proves the theme.",
+            finalAnswer:
+              "(a) Sara tears the last ticket to share with Lena. (b) Friendship over personal gain. (c) Ticket = opportunity; tearing it = choosing friendship. (d) Her action proves the theme.",
           },
         },
         ...themeVsPlotQuestions,

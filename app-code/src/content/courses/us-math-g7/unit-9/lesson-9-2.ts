@@ -67,6 +67,22 @@ export const lesson92: Lesson = {
         workedExample: {
           problem:
             "What is the total amount after $4$ years on $\\$3000$ at $7\\%$ simple interest?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simple interest",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Principal $P$", "$3000$"],
+                  ["Rate $r$", "$0.07$"],
+                  ["Time $t$", "$4$ years"],
+                  ["Interest $I$", "$\\$840$"],
+                ],
+              },
+            ],
+            caption: "$A = P + I$.",
+          },
           solution:
             "$I = 3000 \\times 0.07 \\times 4 = \\$840$; total = $3000 + 840 = \\$3840$.",
         },
@@ -269,6 +285,108 @@ export const lesson92: Lesson = {
             commonErrors: ["In (d), arithmetic error."],
           },
         },
+        {
+          id: "m7-u9-simple-interest-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows simple interest calculations. Which row has an error?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Interest check",
+                columns: ["$P$", "$r$", "$t$", "$I$"],
+                rows: [
+                  ["$1000$", "$5\\%$", "$2$", "$\\$100$"],
+                  ["$2000$", "$4\\%$", "$3$", "$\\$240$"],
+                  ["$500$", "$10\\%$", "$1$", "$\\$60$"],
+                ],
+              },
+            ],
+            caption: "$I = Prt$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Row 1" },
+              { id: "b", text: "Row 2" },
+              { id: "c", text: "Row 3" },
+              { id: "d", text: "All correct" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Simple interest",
+                statement: "$I = Prt$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Row 3: $500 \\times 0.10 \\times 1 = \\$50$, not $\\$60$.",
+                working: "\\$50",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Row 3",
+            commonErrors: ["Checking rows in order and stopping early."],
+          },
+        },
+        {
+          id: "m7-u9-simple-interest-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "Using the figure, what is the total amount for a $\\$2500$ loan at $6\\%$ for $4$ years?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Loan",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Principal", "$\\$2500$"],
+                  ["Rate", "$6\\%$"],
+                  ["Time", "$4$ years"],
+                ],
+              },
+            ],
+            caption: "Compute interest then add principal.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total ($)", answer: 3100 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Simple interest",
+                statement: "$I = Prt$; $A = P + I$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$I = 2500 \\times 0.06 \\times 4 = \\$600$; total $= 2500 + 600 = \\$3100$.",
+                working: "\\$3100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "\\$3100",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$3100$",
+            commonErrors: ["Reporting interest $\\$600$ instead of total."],
+          },
+        },
       ],
     },
     {
@@ -301,6 +419,22 @@ export const lesson92: Lesson = {
         workedExample: {
           problem:
             "What is the amount after $3$ years on $\\$500$ at $20\\%$ compounded annually?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Year-by-year growth",
+                columns: ["Year", "Amount"],
+                rows: [
+                  ["0", "$\\$500$"],
+                  ["1", "$\\$600$"],
+                  ["2", "$\\$720$"],
+                  ["3", "$\\$864$"],
+                ],
+              },
+            ],
+            caption: "Each year multiplies by $1.20$.",
+          },
           solution: "$A = 500(1.20)^3 = 500 \\times 1.728 = \\$864$.",
         },
       },
@@ -509,6 +643,107 @@ export const lesson92: Lesson = {
             commonErrors: ["In (d), arithmetic error in exponent."],
           },
         },
+        {
+          id: "m7-u9-compound-interest-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table tracks $\\$1000$ at $10\\%$ compounded annually. What is the amount after $2$ years?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Compound growth",
+                columns: ["Year", "Amount"],
+                rows: [
+                  ["0", "$\\$1000$"],
+                  ["1", "$\\$1100$"],
+                  ["2", "$?$"],
+                ],
+              },
+            ],
+            caption: "Multiply each year by $1.10$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Amount ($)", answer: 1210 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Compound interest",
+                statement: "$A = P(1 + r)^t$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$A = 1000(1.10)^2 = \\$1210$.",
+                working: "\\$1210",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "\\$1210",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$1210$",
+            commonErrors: [
+              "Adding simple interest $\\$200$ instead of compounding.",
+            ],
+          },
+        },
+        {
+          id: "m7-u9-compound-interest-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which statement about the figure is correct?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simple vs compound",
+                columns: ["Method", "After 2 years"],
+                rows: [
+                  ["Simple $10\\%$", "$\\$1200$"],
+                  ["Compound $10\\%$", "$\\$1210$"],
+                ],
+              },
+            ],
+            caption: "Compare totals.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Simple earns more" },
+              { id: "b", text: "Compound earns more" },
+              { id: "c", text: "They are equal" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Compound vs simple",
+                statement: "Compound earns interest on interest.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\$1210 > \\$1200$, so compound earns more.",
+                working: "1210 > 1200",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Compound earns more",
+            commonErrors: ["Assuming both methods give the same result."],
+          },
+        },
       ],
     },
     {
@@ -549,6 +784,21 @@ export const lesson92: Lesson = {
         workedExample: {
           problem:
             "In a class of $30$ students, $18$ scored above $80$. What percent scored above $80$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Score data",
+                columns: ["Category", "Count"],
+                rows: [
+                  ["Above $80$", "$18$"],
+                  ["Total students", "$30$"],
+                ],
+              },
+            ],
+            caption:
+              "Percent $= \\frac{\\text{count}}{\\text{total}} \\times 100\\%$.",
+          },
           solution: "$\\frac{18}{30} = 0.60 = 60\\%$.",
         },
       },
@@ -762,6 +1012,107 @@ export const lesson92: Lesson = {
             commonErrors: ["In (d), dividing by new value instead of old."],
           },
         },
+        {
+          id: "m7-u9-percent-statistics-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows survey results. What percent of respondents chose option B?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Survey",
+                columns: ["Option", "Votes"],
+                rows: [
+                  ["A", "$45$"],
+                  ["B", "$30$"],
+                  ["C", "$25$"],
+                  ["Total", "$100$"],
+                ],
+              },
+            ],
+            caption: "Use $\\frac{\\text{count}}{\\text{total}}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Percent (%)", answer: 30 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent of data",
+                statement: "$\\frac{30}{100} \\times 100\\% = 30\\%$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\frac{30}{100} = 0.30 = 30\\%$.",
+                working: "30\\%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "30\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$30\\%$",
+            commonErrors: ["Dividing total by count instead."],
+          },
+        },
+        {
+          id: "m7-u9-percent-statistics-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "According to the table, what is the percentile interpretation of Q3?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percentile",
+                columns: ["Percentile", "Meaning"],
+                rows: [
+                  ["Q1 (25th)", "$25\\%$ of data below"],
+                  ["Q3 (75th)", "$75\\%$ of data below"],
+                ],
+              },
+            ],
+            caption: "$p$th percentile: $p\\%$ of data falls below.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$25\\%$ of data is below Q3" },
+              { id: "b", text: "$50\\%$ of data is below Q3" },
+              { id: "c", text: "$75\\%$ of data is below Q3" },
+              { id: "d", text: "$100\\%$ of data is below Q3" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Percentile",
+                statement: "Q3 = 75th percentile.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Q3 is the 75th percentile: $75\\%$ of data is below it.",
+                working: "75\\%",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $75\\%$ of data is below Q3",
+            commonErrors: ["Confusing Q3 with the median."],
+          },
+        },
       ],
     },
     {
@@ -798,6 +1149,21 @@ export const lesson92: Lesson = {
         workedExample: {
           problem:
             "A $\\$1000$ investment grows $10\\%$ per year. What will it be worth after $2$ years (simple interest)?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Year-by-year",
+                columns: ["Year", "Amount"],
+                rows: [
+                  ["Start", "$\\$1000$"],
+                  ["After year 1", "$\\$1100$"],
+                  ["After year 2", "$\\$1210$"],
+                ],
+              },
+            ],
+            caption: "Each year adds $10\\%$ of the current amount.",
+          },
           solution:
             "Year 1: $1000 \\times 1.10 = \\$1100$; Year 2: $1100 \\times 1.10 = \\$1210$. (Compound interest gives same result for 2 years.)",
         },
@@ -1018,6 +1384,111 @@ export const lesson92: Lesson = {
             commonErrors: [
               "In (d), comparing percent vs flat discount without computing.",
             ],
+          },
+        },
+        {
+          id: "m7-u9-percent-modeling-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table models a $\\$500$ investment growing $4\\%$ per year. What is the value after $3$ years?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Growth model",
+                columns: ["Year", "Value"],
+                rows: [
+                  ["0", "$\\$500$"],
+                  ["1", "$\\$520$"],
+                  ["2", "$\\$540.80$"],
+                  ["3", "$?$"],
+                ],
+              },
+            ],
+            caption: "Multiply by $1.04$ each year.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value ($)", answer: 562.43 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Compound growth",
+                statement: "$A = 500(1.04)^3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$A = 500 \\times 1.124864 = \\$562.43$.",
+                working: "\\$562.43",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "\\$562.43",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\$562.43$",
+            commonErrors: [
+              "Using simple interest $500 + 3 \\times 20 = \\$560$.",
+            ],
+          },
+        },
+        {
+          id: "m7-u9-percent-modeling-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which step is essential when modeling percent change?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Modeling steps",
+                columns: ["Step", "Action"],
+                rows: [
+                  ["1", "Identify the base value"],
+                  ["2", "Convert percent to decimal"],
+                  ["3", "Apply the rate"],
+                  ["4", "State the result"],
+                ],
+              },
+            ],
+            caption: "A percent is meaningless without a base.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Identify the base value" },
+              { id: "b", text: "Round the percent first" },
+              { id: "c", text: "Add all the percents" },
+              { id: "d", text: "Skip converting to a decimal" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Percent modeling",
+                statement:
+                  "Always identify the base before applying a percent.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The base (denominator) must be identified first.",
+                working: "base",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Identify the base value",
+            commonErrors: ["Applying a percent to the wrong quantity."],
           },
         },
       ],

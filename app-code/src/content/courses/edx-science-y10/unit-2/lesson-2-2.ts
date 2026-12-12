@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  collisionFigure,
+  energyProfileFigure,
+  gasCollectionFigure,
+  graphFigure,
+} from "../figures.ts";
 
 export const lesson22: Lesson = {
   id: "esc10-u2-lesson-2-2",
@@ -35,10 +42,29 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Types of reaction",
+            figure: acctTable(
+              ["Reaction type", "Description", "Example"],
+              [
+                ["Combustion", "Fuel + oxygen → CO₂ + water", "CH₄ burning"],
+                ["Decomposition", "One substance → many", "CaCO₃ → CaO + CO₂"],
+                ["Displacement", "More reactive replaces less", "Fe + CuSO₄"],
+                ["Neutralisation", "Acid + alkali → salt + water", "HCl + NaOH"],
+              ],
+              { caption: "Common types of chemical reaction." },
+            ),
             body: "**Combustion**: fuel + oxygen → CO₂ + water (+energy). **Decomposition**: one → many (thermal decomposition of CaCO₃ → CaO + CO₂). **Displacement**: more reactive metal replaces less reactive (Fe + CuSO₄ → FeSO₄ + Cu). **Neutralisation**: acid + alkali → salt + water. **Oxidation/reduction**: oxygen gain/electron loss vs opposite.\n\n**Signs of reaction**: colour change, gas evolution, precipitate, temperature change, light/sound. **Conservation of mass**: atoms rearranged not created — equations must balance.",
           },
           {
             heading: "Balancing equations",
+            figure: acctTable(
+              ["Atom", "Reactants (CH₄ + 2O₂)", "Products (CO₂ + 2H₂O)"],
+              [
+                ["C", "1", "1"],
+                ["H", "4", "4"],
+                ["O", "4", "4"],
+              ],
+              { caption: "Balanced methane combustion — atoms equal each side." },
+            ),
             body: "Balance by adjusting **coefficients** (numbers before formulas) — never change formulas. Count atoms each side until equal.\n\nExample: CH₄ + O₂ → CO₂ + H₂O → balance C (1=1), H (4→2H₂O), O (2→2+1=3→3/2 O₂) → CH₄ + 2O₂ → CO₂ + 2H₂O. Check: 1C, 4H, 4O each side.",
           },
         ],
@@ -55,6 +81,14 @@ export const lesson22: Lesson = {
         ],
         workedExample: {
           problem: "Balance: Fe + O₂ → Fe₂O₃",
+          figure: acctTable(
+            ["Atom", "Reactants (4Fe + 3O₂)", "Products (2Fe₂O₃)"],
+            [
+              ["Fe", "4", "4"],
+              ["O", "6", "6"],
+            ],
+            { caption: "Atom counts for the balanced equation." },
+          ),
           solution: "4Fe + 3O₂ → 2Fe₂O₃ — 4Fe, 6O each side.",
         },
       },

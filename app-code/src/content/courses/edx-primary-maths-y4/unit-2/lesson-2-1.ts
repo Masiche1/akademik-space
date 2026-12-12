@@ -35,6 +35,22 @@ export const lesson51: Lesson = {
           {
             heading: "Partitioning",
             body: "Break the number: 34 × 6 = (30 × 6) + (4 × 6) = 180 + 24 = 204. Or 56 × 4 = (50 × 4) + (6 × 4) = 200 + 24 = 224. Useful for mental maths and checking.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "34 × 6 by partitioning",
+                  columns: ["Part", "Calculation", "Result"],
+                  rows: [
+                    ["Tens", "30 × 6", "180"],
+                    ["Ones", "4 × 6", "24"],
+                    ["Total", "180 + 24", "204"],
+                  ],
+                },
+              ],
+              caption:
+                "Split into tens and ones, multiply each part, then add.",
+            },
           },
           {
             heading: "Formal column multiplication",
@@ -52,6 +68,20 @@ export const lesson51: Lesson = {
           problem: "Calculate 45 × 6.",
           solution:
             "Partition: 40 × 6 = 240; 5 × 6 = 30; total 270. Check: 45 × 6 = 270.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "45 × 6 by partitioning",
+                columns: ["Part", "Calculation", "Result"],
+                rows: [
+                  ["Tens", "40 × 6", "240"],
+                  ["Ones", "5 × 6", "30"],
+                  ["Total", "240 + 30", "270"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -222,6 +252,50 @@ export const lesson51: Lesson = {
             commonErrors: ["Multiplying 24 × 350 instead of 35."],
           },
         },
+        {
+          id: "edpm4-u2-mm-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows 62 × 7 split into parts. What is the total?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "62 × 7 by partitioning",
+                columns: ["Part", "Calculation", "Result"],
+                rows: [
+                  ["Tens", "60 × 7", "420"],
+                  ["Ones", "2 × 7", "14"],
+                  ["Total", "420 + 14", "?"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 434, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Partitioning",
+                statement: "420 + 14 = 434.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the two parts: 420 + 14 = 434.",
+                working: "434",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 434.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "434",
+            commonErrors: ["Answering 4340 — place value slip."],
+          },
+        },
       ],
     },
     {
@@ -233,6 +307,21 @@ export const lesson51: Lesson = {
           {
             heading: "Short division",
             body: "Divide digit by digit from left. 96 ÷ 4: 9÷4=2 r1; bring down 6 → 16÷4=4. Answer 24. With remainder: 97 ÷ 4 = 24 r1 (4×24=96, remainder 1). Check: quotient × divisor + remainder = dividend.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "96 ÷ 4 by short division",
+                  columns: ["Step", "Working", "Result"],
+                  rows: [
+                    ["Tens", "9 ÷ 4", "2 remainder 1"],
+                    ["Ones", "16 ÷ 4 (bring down 6)", "4"],
+                    ["Answer", "2 then 4", "24"],
+                  ],
+                },
+              ],
+              caption: "Divide left to right, bringing down each next digit.",
+            },
           },
           {
             heading: "Remainders in context",
@@ -252,6 +341,20 @@ export const lesson51: Lesson = {
         workedExample: {
           problem: "Calculate 86 ÷ 5.",
           solution: "8÷5=1 r3; 36÷5=7 r1. Answer: 17 r1. Check: 17×5+1 = 86.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "86 ÷ 5 by short division",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Tens", "8 ÷ 5", "1 remainder 3"],
+                  ["Ones", "36 ÷ 5 (bring down 6)", "7 remainder 1"],
+                  ["Answer", "17 remainder 1", "17 r1"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -431,6 +534,59 @@ export const lesson51: Lesson = {
             ],
             finalAnswer: "5 full + 5 spare; 5 in last; 6 minibuses booked",
             commonErrors: ["Booking only 5 — leaving 5 children behind."],
+          },
+        },
+        {
+          id: "edpm4-u2-dm-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows 45 children being seated in minibuses holding 8 children each. How many minibuses are needed so every child has a seat?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Minibuses of 8",
+                columns: ["Minibus", "Children"],
+                rows: [
+                  ["1", "8"],
+                  ["2", "8"],
+                  ["3", "8"],
+                  ["4", "8"],
+                  ["5", "8"],
+                  ["6", "5"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Minibuses", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Remainders in context",
+                statement:
+                  "45 ÷ 8 = 5 r5 — the 5 left over need a 6th minibus.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "5 full minibuses carry 40; 5 children remain.",
+                working: "5 r5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Every child needs a seat → book 6 minibuses.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "6",
+            commonErrors: ["Answering 5 — ignoring the 5 children left over."],
           },
         },
       ],

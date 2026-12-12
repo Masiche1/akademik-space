@@ -1,4 +1,8 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsFetchCycle,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson131: Lesson = {
   id: "ciealc-u2-lesson-2-1",
@@ -33,10 +37,30 @@ export const lesson131: Lesson = {
         sections: [
           {
             heading: "CPU components",
+            figure: acctTable(
+              ["Component", "Role"],
+              [
+                ["ALU", "Arithmetic and logic operations"],
+                ["CU", "Coordinates instruction execution"],
+                ["PC", "Address of next instruction"],
+                ["MAR", "Memory address being accessed"],
+                ["MDR", "Data/instruction fetched from memory"],
+                ["Accumulator", "Intermediate ALU results"],
+                ["Cache", "Fast store for frequently used data"],
+              ],
+              {
+                title: "CPU registers and units",
+                caption: "Registers are small, very fast memory inside the CPU",
+              },
+            ),
             body: "ALU performs arithmetic/logic operations. CU coordinates instruction execution. Registers: PC (program counter), MAR (memory address register), MDR (memory data register), accumulator, status register. Cache stores frequently accessed data.",
           },
           {
             heading: "Fetch-decode-execute cycle",
+            figure: aLevelCsFetchCycle({
+              caption:
+                "One FDE cycle per instruction — repeated billions of times per second",
+            }),
             body: "FETCH: PC sends address via MAR; instruction fetched into MDR. DECODE: CU interprets instruction. EXECUTE: ALU/CU performs operation; result stored; PC increments. Repeats billions of times per second.",
           },
         ],
@@ -51,6 +75,16 @@ export const lesson131: Lesson = {
         workedExample: {
           problem:
             "Trace FDE cycle for instruction 'ADD 5' stored at address 100.",
+          figure: acctTable(
+            ["Stage", "Register / action", "Value"],
+            [
+              ["Fetch", "PC → MAR → MDR", "$100 \\rightarrow \\text{ADD } 5$"],
+              ["Decode", "CU interprets MDR", "$\\text{ADD}\\ 5$"],
+              ["Execute", "ALU adds 5 to accumulator", "result stored"],
+              ["Next", "PC increments", "PC = 101"],
+            ],
+            { caption: "FDE trace for 'ADD 5' at address 100" },
+          ),
           solution:
             "PC=100→MAR; fetch instruction to MDR; CU decodes 'ADD 5'; ALU adds 5 to accumulator; PC=101; repeat.",
         },
@@ -334,6 +368,15 @@ export const lesson131: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A 4-byte instruction is stored at memory address 100 and the Program Counter currently holds 100. After this instruction is executed, what value does the Program Counter hold? Give your answer as a number.",
+          figure: acctTable(
+            ["Item", "Value"],
+            [
+              ["Instruction start address", "100"],
+              ["Instruction length", "4 bytes"],
+              ["PC after execute", "$100 + 4 = ?$"],
+            ],
+            { caption: "PC increment calculation" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 104 }],
@@ -362,6 +405,9 @@ export const lesson131: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Explain the roles of the Memory Address Register (MAR) and the Memory Data Register (MDR) during the fetch stage.",
+          figure: aLevelCsFetchCycle({
+            caption: "Fetch stage: PC → MAR (address), memory → MDR (data)",
+          }),
           response: {
             type: "open",
           },
@@ -529,6 +575,15 @@ export const lesson131: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "The Program Counter holds 200 and the instruction stored at address 200 is executed. Assuming each instruction occupies one addressable unit, what value does the PC hold next? Give your answer as a number.",
+          figure: acctTable(
+            ["Register", "Before", "After"],
+            [
+              ["PC", "200", "$200 + 1 = ?$"],
+              ["MAR", "200 (copied from PC)", "—"],
+              ["MDR", "instruction at 200", "—"],
+            ],
+            { caption: "Register states during the cycle" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 201 }],
@@ -622,6 +677,63 @@ export const lesson131: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Memory Data Register (MDR)",
+          },
+        },
+        {
+          id: "ciealc-u2-cpu-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure traces the first FDE cycle for the instruction 'LOAD 7' stored at address 50. (a) State the value in the PC immediately after the FETCH stage. (b) Which register holds 'LOAD 7' during the DECODE stage? (c) Describe what the EXECUTE stage does for this instruction. (d) How many complete FDE cycles are needed to execute a 3-instruction program?",
+          figure: acctTable(
+            ["Stage", "Key register states"],
+            [
+              ["Before", "PC = 50"],
+              ["Fetch", "MAR = 50; MDR = 'LOAD 7'"],
+              ["Decode", "CU interprets 'LOAD 7'"],
+              ["Execute", "value 7 loaded into accumulator"],
+            ],
+            { caption: "FDE trace — instruction 'LOAD 7' at address 50" },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "FDE cycle",
+                statement: "Fetch → decode → execute, repeated per instruction.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "PC increments during fetch → PC = 51.",
+                working: "50 + 1 = 51",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "The instruction sits in the MDR (copied from memory via MAR).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "CU/ALU load the value 7 into the accumulator (operand fetched via MAR/MDR).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "One cycle per instruction → 3 cycles.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "51; MDR; loads 7 into accumulator; 3 cycles",
           },
         },
       ],

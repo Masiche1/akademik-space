@@ -20,7 +20,8 @@ export const lesson23: Lesson = {
     {
       id: "ela3-u2-author-purpose",
       title: "Author's purpose",
-      skill: "Identify why an author wrote a story — to entertain, inform or persuade.",
+      skill:
+        "Identify why an author wrote a story — to entertain, inform or persuade.",
       lesson: {
         sections: [
           {
@@ -33,11 +34,15 @@ export const lesson23: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Author's purpose", statement: "Entertain + inform + persuade = why authors write." },
+          {
+            name: "Author's purpose",
+            statement: "Entertain + inform + persuade = why authors write.",
+          },
         ],
         workedExample: {
           problem: "Why did the author write 'The Very Hungry Caterpillar'?",
-          solution: "To **inform** — it teaches about caterpillars and their life cycle.",
+          solution:
+            "To **inform** — it teaches about caterpillars and their life cycle.",
         },
       },
       questions: [
@@ -47,47 +52,45 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "'Author's purpose' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "the title"
-                    },
-                    {
-                              "id": "b",
-                              "text": "why the author wrote it"
-                    },
-                    {
-                              "id": "c",
-                              "text": "the characters"
-                    },
-                    {
-                              "id": "d",
-                              "text": "the setting"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "the title",
+              },
+              {
+                id: "b",
+                text: "why the author wrote it",
+              },
+              {
+                id: "c",
+                text: "the characters",
+              },
+              {
+                id: "d",
+                text: "the setting",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Purpose = why they wrote."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Purpose = why they wrote.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**why they wrote**",
-          "commonErrors": [
-                    "Confuses with other parts."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Purpose = why they wrote.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Purpose = why they wrote.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**why they wrote**",
+            commonErrors: ["Confuses with other parts."],
+          },
         },
         {
           id: "ela3-u2-author-purpose-q2",
@@ -95,47 +98,45 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "If an author writes to make us laugh, their purpose is to...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "inform"
-                    },
-                    {
-                              "id": "b",
-                              "text": "entertain"
-                    },
-                    {
-                              "id": "c",
-                              "text": "persuade"
-                    },
-                    {
-                              "id": "d",
-                              "text": "teach math"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "inform",
+              },
+              {
+                id: "b",
+                text: "entertain",
+              },
+              {
+                id: "c",
+                text: "persuade",
+              },
+              {
+                id: "d",
+                text: "teach math",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Make us laugh = entertain."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Make us laugh = entertain.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**entertain**",
-          "commonErrors": [
-                    "Picks wrong purpose."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Make us laugh = entertain.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Make us laugh = entertain.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**entertain**",
+            commonErrors: ["Picks wrong purpose."],
+          },
         },
         {
           id: "ela3-u2-author-purpose-q3",
@@ -143,29 +144,26 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "Read a story. Why do you think the author wrote it? To entertain, inform or persuade?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Purpose",
-                              "statement": "Identify purpose."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Names purpose + reason.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'To inform — it teaches about animals.'**",
-          "commonErrors": [
-                    "Cannot identify.",
-                    "No reason."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Purpose",
+                statement: "Identify purpose.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Names purpose + reason.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**e.g., 'To inform — it teaches about animals.'**",
+            commonErrors: ["Cannot identify.", "No reason."],
+          },
         },
         {
           id: "ela3-u2-author-purpose-q4",
@@ -173,47 +171,45 @@ export const lesson23: Lesson = {
           totalMarks: 1,
           stem: "'To persuade' means the author wants to...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "make us laugh"
-                    },
-                    {
-                              "id": "b",
-                              "text": "convince us of something"
-                    },
-                    {
-                              "id": "c",
-                              "text": "teach facts"
-                    },
-                    {
-                              "id": "d",
-                              "text": "tell a story"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "make us laugh",
+              },
+              {
+                id: "b",
+                text: "convince us of something",
+              },
+              {
+                id: "c",
+                text: "teach facts",
+              },
+              {
+                id: "d",
+                text: "tell a story",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Persuade = convince."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Persuade = convince.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**convince**",
-          "commonErrors": [
-                    "Confuses with entertain."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Persuade = convince.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Persuade = convince.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**convince**",
+            commonErrors: ["Confuses with entertain."],
+          },
         },
         {
           id: "ela3-u2-author-purpose-q5",
@@ -221,178 +217,176 @@ export const lesson23: Lesson = {
           totalMarks: 2,
           stem: "Choose a story. Identify its purpose (entertain/inform/persuade) and explain what message or lesson it has.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Purpose",
-                              "statement": "Purpose + message."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Names purpose.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Explains message/lesson.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Purpose: entertain; message: be kind to others.'**",
-          "commonErrors": [
-                    "Cannot identify.",
-                    "No message."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Purpose",
+                statement: "Purpose + message.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Names purpose.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Explains message/lesson.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Purpose: entertain; message: be kind to others.'**",
+            commonErrors: ["Cannot identify.", "No message."],
+          },
         },
         {
           id: "ela3-u2-author-purpose-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Author\" mean?",
+          stem: 'What does the word "Author" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Why they wrote it."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Who wrote it."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Make us laugh/happy."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Teach us facts."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Why they wrote it.",
+              },
+              {
+                id: "b",
+                text: "Who wrote it.",
+              },
+              {
+                id: "c",
+                text: "Make us laugh/happy.",
+              },
+              {
+                id: "d",
+                text: "Teach us facts.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Author\" means Who wrote it."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Author\" means Who wrote it.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Author** = Who wrote it.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Author" means Who wrote it.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Author" means Who wrote it.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Author** = Who wrote it.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela3-u2-author-purpose-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Purpose\" mean?",
+          stem: 'What does the word "Purpose" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Make us laugh/happy."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Teach us facts."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Convince us."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Why they wrote it."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Make us laugh/happy.",
+              },
+              {
+                id: "b",
+                text: "Teach us facts.",
+              },
+              {
+                id: "c",
+                text: "Convince us.",
+              },
+              {
+                id: "d",
+                text: "Why they wrote it.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Purpose\" means Why they wrote it."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Purpose\" means Why they wrote it.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Purpose** = Why they wrote it.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Purpose" means Why they wrote it.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Purpose" means Why they wrote it.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Purpose** = Why they wrote it.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela3-u2-author-purpose-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"To entertain\" mean?",
+          stem: 'What does the word "To entertain" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Teach us facts."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Make us laugh/happy."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Convince us."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What author wants us to learn."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Teach us facts.",
+              },
+              {
+                id: "b",
+                text: "Make us laugh/happy.",
+              },
+              {
+                id: "c",
+                text: "Convince us.",
+              },
+              {
+                id: "d",
+                text: "What author wants us to learn.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"To entertain\" means Make us laugh/happy."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"To entertain\" means Make us laugh/happy.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**To entertain** = Make us laugh/happy.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"To entertain" means Make us laugh/happy.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"To entertain" means Make us laugh/happy.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**To entertain** = Make us laugh/happy.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

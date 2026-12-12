@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "Comprehension Skills",
   description:
     "Author's purpose, text types and structure, deeper inference and deduction, non-fiction features and summarising.",
-  lessons: [lesson81, lesson82, lesson83, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson81,
+    lesson82,
+    lesson83,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "m6-u3",
   code: "3",
   title: "Expressions and Equations",
-  description: "Write, evaluate and solve one-variable equations and inequalities.",
+  description:
+    "Write, evaluate and solve one-variable equations and inequalities.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

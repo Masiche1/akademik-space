@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "ciege-u6",
   code: "6",
   title: "Grammar, Exam Skills and Practice",
-  description: "Grammar and punctuation accuracy, directed writing technique, timing and mixed practice for IGCSE 0500.",
+  description:
+    "Grammar and punctuation accuracy, directed writing technique, timing and mixed practice for IGCSE 0500.",
   lessons: [lesson61, lesson62, lesson63],
 };

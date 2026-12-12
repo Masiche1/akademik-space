@@ -1056,7 +1056,8 @@ export const lesson12: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Same results = reliable; wrong questions = not valid.",
+                reasoning:
+                  "Same results = reliable; wrong questions = not valid.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1321,7 +1322,8 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Improving reliability",
-                statement: "Pilot studies, standardised questions, replication.",
+                statement:
+                  "Pilot studies, standardised questions, replication.",
               },
             ],
             steps: [
@@ -1377,7 +1379,8 @@ export const lesson12: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Justified: natural behaviour, avoids Hawthorne effect.",
+                reasoning:
+                  "Justified: natural behaviour, avoids Hawthorne effect.",
                 marks: 1,
                 markCode: "AO2",
               },

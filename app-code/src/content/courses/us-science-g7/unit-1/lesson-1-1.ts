@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  cellFigure,
+  compareTables,
+  dataGraph,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "s7-u1-lesson-1-1",
@@ -56,14 +63,43 @@ export const lesson11: Lesson = {
           {
             heading: "The cell theory",
             body: "The **cell theory** was built from the work of many scientists using microscopes. It has three parts.\n\n- All living things are made of one or more cells.\n- The cell is the basic unit of structure and function in living things.\n- All cells come from other existing cells.",
+            figure: acctTable(
+              ["Cell theory statement", "What it means"],
+              [
+                [
+                  "All living things are made of cells",
+                  "Every organism, from a bacterium to a blue whale",
+                ],
+                [
+                  "The cell is the basic unit of life",
+                  "Structure and life processes happen at cell level",
+                ],
+                [
+                  "Cells come from existing cells",
+                  "New cells form by division of old cells",
+                ],
+              ],
+              {
+                caption:
+                  "The three parts of the cell theory, built from microscope observations.",
+              },
+            ),
           },
           {
             heading: "Organelles found in plant and animal cells",
             body: "Cells contain **organelles**, each with a job.\n\n- The **nucleus** holds the DNA and directs the cell's activities.\n- The **cell membrane** controls what enters and leaves the cell.\n- The **cytoplasm** is the gel-like fluid where many reactions happen.\n- **Mitochondria** release usable energy from food through cellular respiration.\n- **Ribosomes** build proteins.\n\nCells that need a lot of energy, such as muscle cells, contain many mitochondria.",
+            figure: cellFigure("animal", {
+              caption:
+                "An animal cell — no cell wall, chloroplasts or large vacuole.",
+            }),
           },
           {
             heading: "Extra organelles in plant cells",
             body: "Plant cells also have a rigid **cell wall** that supports the cell, **chloroplasts** that carry out photosynthesis, and a large central **vacuole** that stores water and helps keep the cell firm. Animal cells do not have these three structures.",
+            figure: cellFigure("plant", {
+              caption:
+                "A plant cell — the cell wall, large vacuole and chloroplasts are plant-only.",
+            }),
           },
         ],
         keyFormulas: [
@@ -87,6 +123,21 @@ export const lesson11: Lesson = {
             "A cell has a nucleus, a cell membrane, a cell wall and a large central vacuole but no chloroplasts. Is it a plant or animal cell, and where might it come from?",
           solution:
             "A cell wall and a large central vacuole are found only in plant cells, so this is a plant cell. It has no chloroplasts, so it does not photosynthesize. It probably comes from a part of the plant that gets no light, such as a root.",
+          figure: acctTable(
+            ["Feature", "Plant cell", "Animal cell"],
+            [
+              ["Nucleus", "Yes", "Yes"],
+              ["Cell membrane", "Yes", "Yes"],
+              ["Cell wall", "Yes", "No"],
+              ["Chloroplasts", "Usually", "No"],
+              ["Large central vacuole", "Yes", "No"],
+            ],
+            {
+              title: "Plant vs animal cell features",
+              caption:
+                "A cell with a wall and large vacuole but no chloroplasts is a root cell.",
+            },
+          ),
         },
       },
       questions: [
@@ -347,14 +398,86 @@ export const lesson11: Lesson = {
           {
             heading: "One cell or many",
             body: "A **unicellular** organism, such as an amoeba or a bacterium, is a single cell that carries out every life function itself. A **multicellular** organism, such as a tree or a person, is made of many cells. Its cells are often **specialized** so each type does one job well, and the cells work together.",
+            figure: compareTables(
+              {
+                title: "Unicellular",
+                columns: ["Feature", "Example"],
+                rows: [
+                  ["One cell does all jobs", "Amoeba"],
+                  ["No specialization", "Bacterium"],
+                  ["Often microscopic", "Paramecium"],
+                ],
+              },
+              {
+                title: "Multicellular",
+                columns: ["Feature", "Example"],
+                rows: [
+                  ["Many specialized cells", "Tree, person"],
+                  ["Cells work together", "Muscle, nerve cells"],
+                  ["Can be very large", "Whale, redwood"],
+                ],
+              },
+              {
+                caption:
+                  "Unicellular vs multicellular organisms — one cell or many.",
+              },
+            ),
           },
           {
             heading: "Using a light microscope",
             body: "Total magnification is the eyepiece magnification multiplied by the objective magnification. An eyepiece of $\\times10$ with an objective of $\\times40$ gives $10\\times40=400$.\n\n- Start with the lowest-power objective.\n- Use the coarse focus knob to find the specimen, then the fine focus knob to sharpen it.\n- Change to a higher-power objective and refocus with the fine focus only.",
+            figure: processFigure(
+              [
+                {
+                  title: "Low power",
+                  subtitle: "start with the weakest objective",
+                  icon: "microscope",
+                },
+                {
+                  title: "Coarse focus",
+                  subtitle: "bring the specimen into view",
+                  icon: "circle-dot",
+                },
+                {
+                  title: "Fine focus",
+                  subtitle: "sharpen the image",
+                  icon: "check-circle",
+                },
+                {
+                  title: "High power",
+                  subtitle: "switch objective, fine focus only",
+                  icon: "microscope",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Always focus at low power first — the coarse knob at high power can crack the slide.",
+              },
+            ),
           },
           {
             heading: "The magnification equation",
             body: "$$\\text{magnification}=\\frac{\\text{image size}}{\\text{actual size}}$$\n\nRearranged, $\\text{actual size}=\\dfrac{\\text{image size}}{\\text{magnification}}$. Use the same units for both sizes. Remember $1\\text{ mm}=1000\\ \\mu\\text{m}$.",
+            figure: acctTable(
+              ["Quantity", "Formula / conversion"],
+              [
+                [
+                  "Magnification",
+                  "$\\text{magnification}=\\dfrac{\\text{image size}}{\\text{actual size}}$",
+                ],
+                [
+                  "Actual size",
+                  "$\\text{actual size}=\\dfrac{\\text{image size}}{\\text{magnification}}$",
+                ],
+                ["Units", "$1\\text{ mm}=1000\\ \\mu\\text{m}$"],
+                ["Total magnification", "eyepiece $\\times$ objective"],
+              ],
+              {
+                caption:
+                  "Keep image and actual sizes in the same units before converting.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -378,6 +501,19 @@ export const lesson11: Lesson = {
             "A drawing of a cell is 60 mm long and the magnification is $\\times200$. Find the actual length in micrometers.",
           solution:
             "Actual size $=\\dfrac{60}{200}=0.3\\text{ mm}$. Multiply by 1000: $0.3\\times1000=300\\ \\mu\\text{m}$.",
+          figure: dataGraph(
+            [
+              [0, 0],
+              [0.3, 60],
+            ],
+            {
+              x: [0, 0.5],
+              y: [0, 80],
+              label: "image size (mm)",
+              caption:
+                "Image size $= 200 \\times$ actual size — the $\\times200$ magnification makes $0.3$ mm look like $60$ mm.",
+            },
+          ),
         },
       },
       questions: [
@@ -514,6 +650,18 @@ export const lesson11: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "A student observes a single-celled organism called Paramecium under a light microscope. The student's drawing of one Paramecium is 30 mm long and the total magnification is $\\times150$.\n\nThe student also reads that liver cells from a mouse and liver cells from an elephant are both about 20 $\\mu\\text{m}$ across, even though an elephant is far larger than a mouse.",
+          figure: acctTable(
+            ["Organism", "Liver cell size"],
+            [
+              ["Mouse", "about $20\\ \\mu\\text{m}$"],
+              ["Elephant", "about $20\\ \\mu\\text{m}$"],
+            ],
+            {
+              title: "Liver cell sizes",
+              caption:
+                "Mouse and elephant liver cells are about the same size.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -641,6 +789,81 @@ export const lesson11: Lesson = {
             ],
             examinerNote:
               "(b) Full marks for 200 with unit. Allow ecf in the conversion. (d) Allow 'cell size is similar' for the evidence mark.",
+          },
+        },
+        {
+          id: "s7-u1-microscopes-magnification-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "A student views three cells at $\\times400$ total magnification. The table shows the image sizes measured on the student's drawings. Use the figure to find the actual size of each cell in micrometers.",
+          figure: acctTable(
+            ["Cell", "Image size on drawing", "Magnification"],
+            [
+              ["Onion epidermis", "$80\\ \\text{mm}$", "$\\times400$"],
+              ["Human cheek", "$60\\ \\text{mm}$", "$\\times400$"],
+              ["Paramecium", "$120\\ \\text{mm}$", "$\\times400$"],
+            ],
+            {
+              title: "Microscope measurements",
+              caption:
+                "Actual size $= \\dfrac{\\text{image size}}{\\text{magnification}}$; $1\\ \\text{mm} = 1000\\ \\mu\\text{m}$.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 200, unit: "μm" },
+              { label: "b", answer: 150, unit: "μm" },
+              { label: "c", answer: 300, unit: "μm" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Actual size",
+                statement:
+                  "$\\text{actual size}=\\dfrac{\\text{image size}}{\\text{magnification}}$",
+              },
+              {
+                kind: "property",
+                name: "Unit conversion",
+                statement: "$1\\text{ mm}=1000\\ \\mu\\text{m}$",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Onion cell: $80 \\div 400 = 0.2$ mm $= 200\\ \\mu\\text{m}$.",
+                working: "\\frac{80}{400}=0.2\\text{ mm}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Cheek cell: $60 \\div 400 = 0.15$ mm $= 150\\ \\mu\\text{m}$.",
+                working: "\\frac{60}{400}=0.15\\text{ mm}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Paramecium: $120 \\div 400 = 0.3$ mm $= 300\\ \\mu\\text{m}$.",
+                working: "\\frac{120}{400}=0.3\\text{ mm}",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "(a) $200\\ \\mu\\text{m}$ (b) $150\\ \\mu\\text{m}$ (c) $300\\ \\mu\\text{m}$",
+            commonErrors: [
+              "Multiplying image size by magnification instead of dividing.",
+              "Leaving answers in millimeters instead of micrometers.",
+            ],
+            examinerNote:
+              "M1 each for correct division and conversion to micrometers. Allow ecf.",
           },
         },
       ],

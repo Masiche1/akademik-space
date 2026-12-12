@@ -14,6 +14,6 @@ export const edxIasBiology: Course = {
   framework: "Pearson Edexcel International Advanced Subsidiary",
   description:
     "The full Edexcel International AS in Biology: WBI11 Molecules, Diet, Transport and Health; WBI12 Cells, Development, Biodiversity and Conservation; and WBI13 Practical Skills in Biology I.",
-  units: [ unit1, unit2, unit3, unit4, unit5, unit6,],
+  units: [unit1, unit2, unit3, unit4, unit5, unit6],
   edexcel: { stage: "ias", subject: "biology", year: 1 },
 };

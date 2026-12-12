@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { atomFigure, cellFigure, dataGraph, dissolvingFigure } from "../figures.ts";
 
 export const lesson71: Lesson = {
   id: "s7-u7-lesson-7-1",
@@ -55,10 +56,12 @@ export const lesson71: Lesson = {
           {
             heading: "Parts of an atom",
             body: "An **atom** consists of:\n\n- **Nucleus**: contains protons (positive) and neutrons (neutral).\n- **Electrons**: negatively charged particles orbiting the nucleus in energy levels (shells).\n\nProtons determine the element's identity; electrons determine chemical behavior. The number of protons equals the number of electrons in a neutral atom.",
+            figure: cellFigure("animal", { caption: "Parts of an atom" }),
           },
           {
             heading: "Atomic number and mass",
             body: "- **Atomic number**: number of protons; unique to each element.\n- **Mass number**: total protons + neutrons.\n- **Isotopes**: atoms of the same element with different numbers of neutrons (e.g., carbon-12 vs carbon-14).",
+            figure: atomFigure({ caption: "Atomic number and mass" }),
           },
         ],
         keyFormulas: [
@@ -74,6 +77,7 @@ export const lesson71: Lesson = {
             "An atom has 6 protons, 6 neutrons and 6 electrons. What element is it?",
           solution:
             "Carbon — atomic number 6 means 6 protons, which defines carbon.",
+          figure: atomFigure({ caption: "An atom has 6 protons, 6 neutrons and 6 electrons. What element is it?" }),
         },
       },
       questions: [
@@ -276,14 +280,17 @@ export const lesson71: Lesson = {
           {
             heading: "Elements",
             body: "An **element** is a pure substance made of only one type of atom. Examples: oxygen (O2), gold (Au), carbon (C). Elements cannot be broken down into simpler substances by chemical means. There are 118 known elements.",
+            figure: atomFigure({ caption: "Elements" }),
           },
           {
             heading: "Compounds",
             body: "A **compound** is a substance made of two or more elements chemically combined in fixed proportions. Examples: water (H2O), carbon dioxide (CO2), table salt (NaCl). Compounds have properties different from their component elements and can only be separated by chemical reactions.",
+            figure: dissolvingFigure({ caption: "Compounds" }),
           },
           {
             heading: "Mixtures",
             body: "A **mixture** is a combination of substances that are physically mixed but not chemically combined. Examples: air (N2, O2, CO2), salt water, granite. Mixtures can be separated by physical means (filtration, evaporation, distillation) and their components retain their properties.",
+            figure: dissolvingFigure({ caption: "Mixtures" }),
           },
         ],
         keyFormulas: [
@@ -305,6 +312,7 @@ export const lesson71: Lesson = {
           problem: "Classify: air, water, oxygen gas.",
           solution:
             "Air = mixture (gases physically mixed). Water = compound (H2O). Oxygen = element (O2).",
+          figure: atomFigure({ caption: "Classify: air, water, oxygen gas." }),
         },
       },
       questions: [
@@ -506,10 +514,12 @@ export const lesson71: Lesson = {
           {
             heading: "Organization of the periodic table",
             body: "The **periodic table** arranges elements by atomic number (protons). Each element has a unique **symbol** (e.g., H for hydrogen, O for oxygen, Fe for iron).\n\n- **Groups** (columns): elements with similar chemical properties.\n- **Periods** (rows): elements with the same number of electron shells.\n- **Metals**: left and center of table; **Nonmetals**: right side; **Metalloids**: along the diagonal.",
+            figure: atomFigure({ caption: "Organization of the periodic table" }),
           },
           {
             heading: "Reading the table",
             body: "Each element's box shows:\n\n- Atomic number (protons)\n- Chemical symbol\n- Name\n- Atomic mass\n\nExample: Oxygen has atomic number 8, symbol O, mass ~16.",
+            figure: atomFigure({ caption: "Reading the table" }),
           },
         ],
         keyFormulas: [
@@ -531,6 +541,7 @@ export const lesson71: Lesson = {
         workedExample: {
           problem: "Find the element with atomic number 6.",
           solution: "Carbon (C) — atomic number 6 means 6 protons.",
+          figure: atomFigure({ caption: "Find the element with atomic number 6." }),
         },
       },
       questions: [
@@ -715,6 +726,42 @@ export const lesson71: Lesson = {
             finalAnswer:
               "(a) Magnesium, Mg (b) 12p, 12e (c) Metal (d) Group 2, Period 3.",
             commonErrors: ["Confusing atomic number with group number."],
+          },
+        },
+        {
+          id: "s7-u7-pt-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Atomic Structure and Elements — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -372,7 +372,8 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Present bias: people overweight immediate vs future outcomes.",
+                reasoning:
+                  "Present bias: people overweight immediate vs future outcomes.",
                 marks: 1,
                 markCode: "M",
               },
@@ -432,17 +433,20 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Losses feel ~2x more painful than equivalent gains.",
+                reasoning:
+                  "Losses feel ~2x more painful than equivalent gains.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Investors hold losing stocks too long, sell winners too early.",
+                reasoning:
+                  "Investors hold losing stocks too long, sell winners too early.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Irrational behaviour contradicts expected utility theory.",
+                reasoning:
+                  "Irrational behaviour contradicts expected utility theory.",
                 marks: 1,
                 markCode: "A",
               },
@@ -499,7 +503,8 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Defaults and auto-enrolment (pensions, organ donation).",
+                reasoning:
+                  "Defaults and auto-enrolment (pensions, organ donation).",
                 marks: 1,
                 markCode: "M",
               },
@@ -508,8 +513,17 @@ export const lesson53: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Reminders and social norms.", marks: 1, markCode: "A" },
-              { reasoning: "Limits: ethics, heterogeneous effects, manipulation.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Reminders and social norms.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Limits: ethics, heterogeneous effects, manipulation.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
             finalAnswer:
@@ -860,7 +874,8 @@ export const lesson53: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "No significant sunk costs; equal access to technology.",
+                reasoning:
+                  "No significant sunk costs; equal access to technology.",
                 marks: 1,
                 markCode: "M",
               },
@@ -922,12 +937,14 @@ export const lesson53: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Entrants can enter, take share, exit when profit gone.",
+                reasoning:
+                  "Entrants can enter, take share, exit when profit gone.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Incumbent must price at competitive level to deter entry.",
+                reasoning:
+                  "Incumbent must price at competitive level to deter entry.",
                 marks: 1,
                 markCode: "A",
               },
@@ -984,21 +1001,28 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Strength: explains competitive pricing in concentrated markets.",
+                reasoning:
+                  "Strength: explains competitive pricing in concentrated markets.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Limitation: sunk costs are pervasive in real markets.",
+                reasoning:
+                  "Limitation: sunk costs are pervasive in real markets.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Entry is never truly instant; information asymmetries exist.",
+                reasoning:
+                  "Entry is never truly instant; information asymmetries exist.",
                 marks: 1,
                 markCode: "A",
               },
-              { reasoning: "Examples where it works: airlines, retail.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Examples where it works: airlines, retail.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
             finalAnswer:

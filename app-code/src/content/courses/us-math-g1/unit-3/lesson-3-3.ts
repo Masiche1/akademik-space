@@ -33,11 +33,166 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Sub word problem", statement: "Read story -> identify 'take away' -> write equation -> solve." },
+          {
+            name: "Sub word problem",
+            statement:
+              "Read story -> identify 'take away' -> write equation -> solve.",
+          },
         ],
         workedExample: {
           problem: "There were 15 birds. 6 flew away. How many birds are left?",
           solution: "$15 - 6 = 9$ — **9 birds are left**.",
+          figure: {
+            kind: "labeled",
+            view: { width: 486, height: 174 },
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 156,
+                h: 30,
+                rx: 4,
+                fill: "#e07b39",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 66,
+                y1: 80,
+                x2: 66,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 92,
+                y1: 80,
+                x2: 92,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 118,
+                y1: 80,
+                x2: 118,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 144,
+                y1: 80,
+                x2: 144,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 170,
+                y1: 80,
+                x2: 170,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "rect",
+                x: 196,
+                y: 80,
+                w: 234,
+                h: 30,
+                rx: 4,
+                fill: "#4c9a5f",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 222,
+                y1: 80,
+                x2: 222,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 248,
+                y1: 80,
+                x2: 248,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 274,
+                y1: 80,
+                x2: 274,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 300,
+                y1: 80,
+                x2: 300,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 326,
+                y1: 80,
+                x2: 326,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 352,
+                y1: 80,
+                x2: 352,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 378,
+                y1: 80,
+                x2: 378,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 404,
+                y1: 80,
+                x2: 404,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+            ],
+            labels: [
+              { text: "flew away", at: [118, 130], anchor: "middle" },
+              { text: "left", at: [313, 130], anchor: "middle" },
+              { text: "15", at: [446, 99], anchor: "start" },
+            ],
+            caption: "15 - 6 = 9",
+          },
         },
       },
       questions: [
@@ -47,34 +202,32 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "There are 14 apples. You eat 5. How many left?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Left",
-                              "answer": 9
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Left",
+                answer: 9,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "$14 - 5 = 9$."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "$14 - 5 = 9$.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(9)**",
-          "commonErrors": [
-                    "Adds instead."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "$14 - 5 = 9$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$14 - 5 = 9$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(9)**",
+            commonErrors: ["Adds instead."],
+          },
         },
         {
           id: "m1-u3-sub-word-problems-q2",
@@ -82,34 +235,32 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "A box has 18 pencils. 9 are taken out. How many left?",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Left",
-                              "answer": 9
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Left",
+                answer: 9,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "$18 - 9 = 9$."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "$18 - 9 = 9$.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**(9)**",
-          "commonErrors": [
-                    "Adds instead."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "$18 - 9 = 9$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$18 - 9 = 9$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(9)**",
+            commonErrors: ["Adds instead."],
+          },
         },
         {
           id: "m1-u3-sub-word-problems-q3",
@@ -117,47 +268,45 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "'How many left' means...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "add"
-                    },
-                    {
-                              "id": "b",
-                              "text": "subtract to find what remains"
-                    },
-                    {
-                              "id": "c",
-                              "text": "count by 10s"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nothing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "add",
+              },
+              {
+                id: "b",
+                text: "subtract to find what remains",
+              },
+              {
+                id: "c",
+                text: "count by 10s",
+              },
+              {
+                id: "d",
+                text: "nothing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Left = subtract."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Left = subtract.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**subtract**",
-          "commonErrors": [
-                    "Confuses with add."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Left = subtract.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Left = subtract.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**subtract**",
+            commonErrors: ["Confuses with add."],
+          },
         },
         {
           id: "m1-u3-sub-word-problems-q4",
@@ -165,226 +314,689 @@ export const lesson33: Lesson = {
           totalMarks: 2,
           stem: "Write and solve: 'There were 16 balloons. 7 popped. How many are left?'",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Word problem",
-                              "statement": "16 - 7 = 9."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Writes equation.",
-                              "marks": 1,
-                              "markCode": "M"
-                    },
-                    {
-                              "reasoning": "Solves correctly.",
-                              "marks": 1,
-                              "markCode": "B"
-                    }
-          ],
-          "finalAnswer": "**$16 - 7 = 9$**",
-          "commonErrors": [
-                    "Wrong equation.",
-                    "Wrong answer."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Word problem",
+                statement: "16 - 7 = 9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Writes equation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Solves correctly.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**$16 - 7 = 9$**",
+            commonErrors: ["Wrong equation.", "Wrong answer."],
+          },
         },
         {
           id: "m1-u3-sub-word-problems-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Word problem\" mean?",
+          stem: 'What does the word "Word problem" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Remove some."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Story problem."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What is left."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Still there."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Remove some.",
+              },
+              {
+                id: "b",
+                text: "Story problem.",
+              },
+              {
+                id: "c",
+                text: "What is left.",
+              },
+              {
+                id: "d",
+                text: "Still there.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Word problem\" means Story problem."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Word problem\" means Story problem.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Word problem** = Story problem.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Word problem" means Story problem.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Word problem" means Story problem.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Word problem** = Story problem.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m1-u3-sub-word-problems-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Take away\" mean?",
+          stem: 'What does the word "Take away" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "What is left."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Still there."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Math sentence."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Remove some."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "What is left.",
+              },
+              {
+                id: "b",
+                text: "Still there.",
+              },
+              {
+                id: "c",
+                text: "Math sentence.",
+              },
+              {
+                id: "d",
+                text: "Remove some.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Take away\" means Remove some."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Take away\" means Remove some.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Take away** = Remove some.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Take away" means Remove some.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Take away" means Remove some.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Take away** = Remove some.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m1-u3-sub-word-problems-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Difference\" mean?",
+          stem: 'What does the word "Difference" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Still there."
-                    },
-                    {
-                              "id": "b",
-                              "text": "What is left."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Math sentence."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Story setup."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Still there.",
+              },
+              {
+                id: "b",
+                text: "What is left.",
+              },
+              {
+                id: "c",
+                text: "Math sentence.",
+              },
+              {
+                id: "d",
+                text: "Story setup.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Difference\" means What is left."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Difference\" means What is left.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Difference** = What is left.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Difference" means What is left.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Difference" means What is left.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Difference** = What is left.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m1-u3-sub-word-problems-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Remaining\" mean?",
+          stem: 'What does the word "Remaining" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Math sentence."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Story setup."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What is asked."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Still there."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Math sentence.",
+              },
+              {
+                id: "b",
+                text: "Story setup.",
+              },
+              {
+                id: "c",
+                text: "What is asked.",
+              },
+              {
+                id: "d",
+                text: "Still there.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Remaining\" means Still there."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Remaining\" means Still there.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Remaining** = Still there.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Remaining" means Still there.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Remaining" means Still there.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Remaining** = Still there.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m1-u3-sub-word-problems-q9",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar shows stickers split into a part that was sold and a part left. How many stickers are left?",
+          figure: {
+            kind: "labeled",
+            view: {
+              width: 456,
+              height: 174,
+            },
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 140,
+                h: 30,
+                rx: 4,
+                fill: "#e05252",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 60,
+                y1: 80,
+                x2: 60,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 80,
+                y1: 80,
+                x2: 80,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 100,
+                y1: 80,
+                x2: 100,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 120,
+                y1: 80,
+                x2: 120,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 80,
+                x2: 140,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 160,
+                y1: 80,
+                x2: 160,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "rect",
+                x: 180,
+                y: 80,
+                w: 220,
+                h: 30,
+                rx: 4,
+                fill: "#3e7cb1",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 200,
+                y1: 80,
+                x2: 200,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 220,
+                y1: 80,
+                x2: 220,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 240,
+                y1: 80,
+                x2: 240,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 260,
+                y1: 80,
+                x2: 260,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 280,
+                y1: 80,
+                x2: 280,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 300,
+                y1: 80,
+                x2: 300,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 320,
+                y1: 80,
+                x2: 320,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 340,
+                y1: 80,
+                x2: 340,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 360,
+                y1: 80,
+                x2: 360,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 380,
+                y1: 80,
+                x2: 380,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+            ],
+            labels: [
+              {
+                text: "sold",
+                at: [110, 130],
+                anchor: "middle",
+              },
+              {
+                text: "left",
+                at: [290, 130],
+                anchor: "middle",
+              },
+              {
+                text: "18",
+                at: [416, 99],
+                anchor: "start",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Left",
+                answer: 11,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "18 - 7 = 11 stickers left.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The whole is 18 and 7 were sold. 18 - 7 = 11.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$11$",
+          },
+        },
+        {
+          id: "m1-u3-sub-word-problems-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "There were 20 crayons in the box. 8 were used. The bar shows the crayons. How many are left?",
+          figure: {
+            kind: "labeled",
+            view: {
+              width: 456,
+              height: 174,
+            },
+            shapes: [
+              {
+                t: "rect",
+                x: 40,
+                y: 80,
+                w: 144,
+                h: 30,
+                rx: 4,
+                fill: "#e07b39",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 58,
+                y1: 80,
+                x2: 58,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 76,
+                y1: 80,
+                x2: 76,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 94,
+                y1: 80,
+                x2: 94,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 112,
+                y1: 80,
+                x2: 112,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 130,
+                y1: 80,
+                x2: 130,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 148,
+                y1: 80,
+                x2: 148,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 166,
+                y1: 80,
+                x2: 166,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "rect",
+                x: 184,
+                y: 80,
+                w: 216,
+                h: 30,
+                rx: 4,
+                fill: "#4c9a5f",
+                stroke: "#334155",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 202,
+                y1: 80,
+                x2: 202,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 220,
+                y1: 80,
+                x2: 220,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 238,
+                y1: 80,
+                x2: 238,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 256,
+                y1: 80,
+                x2: 256,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 274,
+                y1: 80,
+                x2: 274,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 292,
+                y1: 80,
+                x2: 292,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 310,
+                y1: 80,
+                x2: 310,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 328,
+                y1: 80,
+                x2: 328,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 346,
+                y1: 80,
+                x2: 346,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 364,
+                y1: 80,
+                x2: 364,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 382,
+                y1: 80,
+                x2: 382,
+                y2: 110,
+                stroke: "rgba(255,255,255,0.75)",
+                strokeWidth: 1.5,
+              },
+            ],
+            labels: [
+              {
+                text: "used",
+                at: [112, 130],
+                anchor: "middle",
+              },
+              {
+                text: "left",
+                at: [292, 130],
+                anchor: "middle",
+              },
+              {
+                text: "20",
+                at: [416, 99],
+                anchor: "start",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Left",
+                answer: 12,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "20 - 8 = 12 crayons left.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Start with 20 and take away 8. 20 - 8 = 12.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$12$",
+          },
         },
       ],
     },

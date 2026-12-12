@@ -14,7 +14,8 @@ export const usMathG3: Course = {
   shortTitle: "Math G3",
   grade: "Grade 3",
   framework: "Common Core State Standards for Mathematics",
-  description: "Round and multiply/divide within 1000, work with fractions, measure time and mass, analyze data, and explore geometry.",
+  description:
+    "Round and multiply/divide within 1000, work with fractions, measure time and mass, analyze data, and explore geometry.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "math", grade: 3 },
 };

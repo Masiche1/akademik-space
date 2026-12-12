@@ -309,6 +309,54 @@ export const exam33: Lesson = {
             finalAnswer: "88",
           },
         },
+        {
+          id: "edpm4-u3-x3-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows Roman numerals and their values. What is the missing value for VII?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Roman numerals",
+                columns: ["Numeral", "Value"],
+                rows: [
+                  ["III", "3"],
+                  ["V", "5"],
+                  ["VII", "?"],
+                  ["IX", "9"],
+                  ["XI", "11"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: 7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Roman numerals",
+                statement: "V = 5 and II = 2, so VII = 5 + 2 = 7.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "VII = V + I + I = 5 + 1 + 1 = 7.",
+                working: "7",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 7.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "7",
+            commonErrors: [
+              "Answering 12 — reading VII as 5 × 2 + ... instead of adding.",
+            ],
+          },
+        },
       ],
     },
   ],

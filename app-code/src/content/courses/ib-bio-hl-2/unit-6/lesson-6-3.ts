@@ -48,14 +48,17 @@ export const lesson63: Lesson = {
         sections: [
           {
             heading: "Clonal selection and antibody classes",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Each lymphocyte bears receptors for one antigen specificity. When an antigen matches, the cell is **clonally selected** and proliferates into effector cells and **memory cells**. **B cells** become plasma cells secreting **antibodies**: IgM (first responder, pentamer), IgG (most abundant, crosses placenta, opsonises), IgA (mucosal secretions), IgE (parasites and allergy), IgD (B-cell receptor). **T cells** include helper T cells (CD4, coordinate the response) and cytotoxic T cells (CD8, kill infected or cancerous cells).",
           },
           {
             heading: "Primary, secondary and vaccination",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "The **primary response** is slow (days) with IgM then IgG peaking modestly. **Memory cells** persist for years, so re-exposure triggers a **secondary response** — faster, larger and longer-lasting, dominated by IgG. **Vaccination** exploits this by presenting antigens (live attenuated, inactivated, subunit, mRNA or toxoid) to generate memory without disease. **Active immunity** comes from own response (infection or vaccine); **passive immunity** from transferred antibodies (maternal IgG, antiserum, monoclonal antibodies) — immediate but temporary.",
           },
           {
             heading: "Immune disorders and monoclonal antibodies",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Autoimmune diseases** arise when self-tolerance fails — type 1 diabetes (anti-$\\beta$-cell), multiple sclerosis (myelin), rheumatoid arthritis. **Allergies** are inappropriate IgE responses to harmless antigens, releasing histamine. **Immunodeficiencies** (e.g. HIV destroying CD4 cells) cripple the response. **Monoclonal antibodies** — identical antibodies from a single clone — are used diagnostically and therapeutically (e.g. anti-HER2 for breast cancer, anti-TNF for arthritis).",
           },
         ],
@@ -78,6 +81,7 @@ export const lesson63: Lesson = {
         workedExample: {
           problem:
             "A patient receives an antibody injection after snakebite, while another is vaccinated against tetanus. Compare the immunity types and their time courses.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "The antivenom injection gives **passive immunity** — immediate protection from transferred antibodies but lasting only weeks-months. The tetanus vaccine gives **active immunity** — the body produces its own antibodies and memory cells, giving protection that lasts years with a faster secondary response on re-exposure.",
         },
@@ -1105,14 +1109,17 @@ export const lesson63: Lesson = {
         sections: [
           {
             heading: "Recombinant DNA and GMOs",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Recombinant DNA technology** inserts a gene of interest into a vector (usually a plasmid) using **restriction enzymes** to cut and **DNA ligase** to join. Applications include **GMOs**: Bt crops producing insecticidal toxin, herbicide-resistant crops, golden rice with beta-carotene, and disease-resistant varieties. Benefits: higher yields, reduced pesticide use, biofortification. Risks: gene flow to wild relatives, effects on non-target species, corporate control of seed supplies, and unknown long-term ecological effects — all require case-by-case evaluation.",
           },
           {
             heading: "Gene therapy, cloning and stem cells",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "**Gene therapy** delivers functional genes to treat genetic disease — early successes include ADA-SCID (immune deficiency) and CAR-T cell therapy for some leukaemias; challenges include delivery vectors, insertional mutagenesis and cost. **Therapeutic cloning** and **stem cells** offer potential for tissue repair but raise ethical questions about embryo use. **PCR** amplifies DNA for diagnosis and forensics; **gel electrophoresis** separates fragments by size.",
           },
           {
             heading: "Conservation and sustainability",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "leaf" }, { title: "Mechanism", subtitle: "Trace the process", icon: "repeat" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Conservation strategies include **in situ** protection (reserves, national parks — protects whole ecosystems) and **ex situ** methods (zoos, seed banks, captive breeding). **Sustainable yield** manages harvest at or below regeneration rates — e.g. fishing quotas set at maximum sustainable yield. International frameworks (CITES, CBD) regulate trade and protect biodiversity. Evaluation must weigh ecological benefit against cost, community impact and whether interventions address root causes (habitat loss, climate change) rather than symptoms.",
           },
         ],
@@ -1136,6 +1143,7 @@ export const lesson63: Lesson = {
         workedExample: {
           problem:
             "A conservation group must choose between funding a new marine protected area or a captive breeding programme for an endangered turtle. Evaluate both approaches.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "The marine protected area is **in situ** — it protects the whole ecosystem (nesting beaches, feeding grounds, other species) but requires enforcement and may take years to show results. Captive breeding is **ex situ** — it can rapidly increase numbers of the target species but is expensive, may reduce genetic diversity, and does not protect the ecosystem. Best practice combines both: captive breeding for insurance while habitat protection addresses the root cause.",
         },
@@ -2167,6 +2175,76 @@ export const lesson63: Lesson = {
               "Confusing it with immune rejection — insertional mutagenesis is a genotoxic risk from random integration.",
             ],
             examinerNote: "M1 A1.",
+          },
+        },
+        {
+          id: "biohl-u6-biotech-conservation-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Immunology, Biotechnology and Sustainability, the figure tabulates four recorded sample counts. Calculate the range, the mean count, and the percentage decrease from the first to the last sample.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Recorded biological values",
+                columns: ["Sample", "Count", "Unit"],
+                rows: [
+                  ["Sample 1", "120", "individuals"],
+                  ["Sample 2", "80", "individuals"],
+                  ["Sample 3", "60", "individuals"],
+                  ["Sample 4", "40", "individuals"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Range of counts", answer: 80, unit: "individuals" },
+              { label: "Mean count", answer: 75, unit: "individuals" },
+              {
+                label: "Percentage decrease from first to last sample",
+                answer: 66.7,
+                tolerance: 0.1,
+                unit: "%",
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Descriptive statistics",
+                statement:
+                  "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest count is $120$ and the smallest is $40$, so the range is $120 - 40 = 80$.",
+                working: "120 - 40 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The mean is $(120 + 80 + 60 + 40)/4 = 300/4 = 75$.",
+                working: "\\frac{120+80+60+40}{4} = 75",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The decrease is $(120 - 40)/120 \\times 100 = 66.7\\%$.",
+                working: "\\frac{120-40}{120} \\times 100 = 66.7",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80$ individuals; $75$ individuals; $66.7\\%$",
+            commonErrors: [
+              "Using the last value as the base for percentage decrease instead of the first value.",
+            ],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

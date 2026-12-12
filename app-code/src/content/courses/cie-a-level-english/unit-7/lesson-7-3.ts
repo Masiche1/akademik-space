@@ -331,8 +331,7 @@ export const lesson73: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** Language, structure and writer's methods",
+            finalAnswer: "**(b)** Language, structure and writer's methods",
             commonErrors: ["Analysing content only."],
           },
         },
@@ -413,7 +412,10 @@ export const lesson73: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It tests memory only" },
-              { id: "b", text: "All texts are unseen — you analyse what's on the page" },
+              {
+                id: "b",
+                text: "All texts are unseen — you analyse what's on the page",
+              },
               { id: "c", text: "Texts repeat every year" },
               { id: "d", text: "Prior knowledge is penalised" },
             ],
@@ -434,7 +436,8 @@ export const lesson73: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(b)** All texts are unseen — you analyse what's on the page",
+            finalAnswer:
+              "**(b)** All texts are unseen — you analyse what's on the page",
             commonErrors: ["Importing outside knowledge."],
           },
         },
@@ -646,8 +649,7 @@ export const lesson73: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** To show integrated analysis of both texts",
+            finalAnswer: "**(b)** To show integrated analysis of both texts",
             commonErrors: ["Writing two separate essays."],
           },
         },

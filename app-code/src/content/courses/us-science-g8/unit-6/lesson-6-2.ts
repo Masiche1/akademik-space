@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, echoFigure, forceFigure, statesFigure } from "../figures.ts";
 
 export const lesson62: Lesson = {
   id: "s8-u6-lesson-6-2",
@@ -50,10 +51,12 @@ export const lesson62: Lesson = {
           {
             heading: "Wave equation",
             body: "The fundamental wave equation:\n\n$$v = f\\lambda$$\n\nwhere $v$ = wave speed, $f$ = frequency, $\\lambda$ = wavelength.\n\n- **Frequency** ($f$): waves per second (Hz). Higher frequency = more waves.\n- **Wavelength** ($\\lambda$): distance per wave (m). Longer wavelength = stretched waves.\n- **Amplitude**: height of wave; determines energy.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Wave equation" }),
           },
           {
             heading: "Types of waves",
             body: "- **Transverse waves**: particles move perpendicular to wave direction (e.g., light, rope waves).\n- **Longitudinal waves**: particles move parallel to wave direction (e.g., sound, compressions).",
+            figure: acctTable(["Key point"], [["Transverse waves: particles move perpendicular to wave direction (e.g., light…"],["Longitudinal waves: particles move parallel to wave direction (e.g., sound, com…"]], { caption: "Types of waves" }),
           },
         ],
         keyFormulas: [
@@ -69,6 +72,7 @@ export const lesson62: Lesson = {
           problem:
             "A wave has frequency 5 Hz and wavelength 2 m. Calculate wave speed.",
           solution: "$v = f\\lambda = 5 \\times 2 = 10$ m/s.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "A wave has frequency 5 Hz and wavelength 2 m. Calculate wave speed." }),
         },
       },
       questions: [
@@ -254,10 +258,12 @@ export const lesson62: Lesson = {
           {
             heading: "Production and transmission",
             body: "Sound is produced by **vibrating objects**. These vibrations create **compressions** (high pressure) and **rarefactions** (low pressure) in the medium (air, water, solids).\n\n- Sound needs a **medium** to travel — it cannot travel through vacuum.\n- Sound travels fastest in solids, slower in liquids, slowest in gases.",
+            figure: statesFigure({ caption: "Production and transmission" }),
           },
           {
             heading: "Properties of sound",
             body: "- **Pitch**: determined by frequency (high frequency = high pitch).\n- **Loudness**: determined by amplitude (larger amplitude = louder).\n- **Speed**: depends on medium properties (temperature, density).\n- **Echo**: sound reflecting off surfaces.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Properties of sound" }),
           },
         ],
         keyFormulas: [
@@ -279,6 +285,7 @@ export const lesson62: Lesson = {
           problem: "Why can't you hear sound in space?",
           solution:
             "Space is a vacuum — no medium for sound waves to travel through.",
+          figure: echoFigure({ caption: "Why can't you hear sound in space?" }),
         },
       },
       questions: [
@@ -463,10 +470,12 @@ export const lesson62: Lesson = {
           {
             heading: "Electromagnetic spectrum",
             body: "Electromagnetic waves are transverse waves that can travel through vacuum at the speed of light ($c = 3 \\times 10^8$ m/s).\n\nThe spectrum from low to high frequency:\n\n- **Radio waves**: communication, broadcasting.\n- **Microwaves**: cooking, satellite communication.\n- **Infrared**: heat, remote controls, thermal imaging.\n- **Visible light**: vision, photography.\n- **Ultraviolet**: causes sunburn, used in sterilization.\n- **X-rays**: medical imaging.\n- **Gamma rays**: highest energy, used in cancer treatment.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Electromagnetic spectrum" }),
           },
           {
             heading: "Properties",
             body: "- All EM waves travel at same speed in vacuum.\n- Higher frequency = higher energy = shorter wavelength.\n- Lower frequency = lower energy = longer wavelength.\n- EM waves don't need a medium — they can travel through space.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Properties" }),
           },
         ],
         keyFormulas: [
@@ -487,6 +496,7 @@ export const lesson62: Lesson = {
         workedExample: {
           problem: "Which has higher energy: red light or blue light?",
           solution: "Blue light — higher frequency = higher energy.",
+          figure: acctTable(["Key point"], [["Blue light — higher frequency = higher energy."]], { caption: "Which has higher energy: red light or blue light?" }),
         },
       },
       questions: [
@@ -659,6 +669,42 @@ export const lesson62: Lesson = {
             ],
             finalAnswer: "(a) Visible (b) Visible (c) Radio (d) Visible only.",
             commonErrors: ["Reversing frequency and wavelength relationship."],
+          },
+        },
+        {
+          id: "s8-u6-em-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Waves and Sound — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

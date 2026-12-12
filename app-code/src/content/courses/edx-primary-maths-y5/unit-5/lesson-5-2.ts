@@ -38,6 +38,30 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore multiplying and dividing by powers of 10 as part of powers, roots and large numbers. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Multiplying 4.5 by powers of 10",
+                  columns: ["Operation", "Answer"],
+                  rows: [
+                    ["4.5 × 10", "45"],
+                    ["4.5 × 100", "450"],
+                    ["4.5 × 1000", "4500"],
+                  ],
+                },
+                {
+                  title: "Dividing 4.5 by powers of 10",
+                  columns: ["Operation", "Answer"],
+                  rows: [
+                    ["4.5 ÷ 10", "0.45"],
+                    ["4.5 ÷ 100", "0.045"],
+                  ],
+                },
+              ],
+              caption:
+                "×10 moves each digit one place left; ÷10 moves each digit one place right.",
+            },
           },
           {
             heading: "How to succeed",
@@ -196,6 +220,51 @@ export const lesson52: Lesson = {
             finalAnswer: "225 cm²",
           },
         },
+        {
+          id: "edpm5-u5-l2c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows 7.2 multiplied by powers of 10. What is 7.2 × 100?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Multiplying 7.2",
+                columns: ["Operation", "Answer"],
+                rows: [
+                  ["7.2 × 10", "72"],
+                  ["7.2 × 100", "?"],
+                  ["7.2 × 1000", "?"],
+                ],
+              },
+            ],
+            caption: "Each ×10 makes the number 10 times bigger.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 720 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Powers of 10",
+                statement:
+                  "×100 = multiply by 10 twice (or move digits two places left).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "7.2 × 10 = 72, so 7.2 × 100 = 720.",
+                working: "720",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "720",
+            commonErrors: ["Answering 72 — that is ×10, not ×100."],
+          },
+        },
       ],
     },
     {
@@ -208,6 +277,30 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore multiplying and dividing by powers of 10 as part of powers, roots and large numbers. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Multiplying 4.5 by powers of 10",
+                  columns: ["Operation", "Answer"],
+                  rows: [
+                    ["4.5 × 10", "45"],
+                    ["4.5 × 100", "450"],
+                    ["4.5 × 1000", "4500"],
+                  ],
+                },
+                {
+                  title: "Dividing 4.5 by powers of 10",
+                  columns: ["Operation", "Answer"],
+                  rows: [
+                    ["4.5 ÷ 10", "0.45"],
+                    ["4.5 ÷ 100", "0.045"],
+                  ],
+                },
+              ],
+              caption:
+                "×10 moves each digit one place left; ÷10 moves each digit one place right.",
+            },
           },
           {
             heading: "How to succeed",
@@ -369,6 +462,50 @@ export const lesson52: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It can calculate and sort automatically",
+          },
+        },
+        {
+          id: "edpm5-u5-l2c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows 0.6 divided by powers of 10. What is 0.6 ÷ 100?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Dividing 0.6",
+                columns: ["Operation", "Answer"],
+                rows: [
+                  ["0.6 ÷ 10", "0.06"],
+                  ["0.6 ÷ 100", "?"],
+                ],
+              },
+            ],
+            caption: "Each ÷10 makes the number 10 times smaller.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 0.006 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Powers of 10",
+                statement:
+                  "÷100 = divide by 10 twice (or move digits two places right).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "0.6 ÷ 10 = 0.06, so 0.6 ÷ 100 = 0.006.",
+                working: "0.006",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "0.006",
+            commonErrors: ["Answering 0.06 — that is ÷10, not ÷100."],
           },
         },
       ],

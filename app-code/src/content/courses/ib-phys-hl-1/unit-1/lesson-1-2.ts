@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  compareTables,
+  geo,
+  leverFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "physhl-u1-lesson-1-2",
@@ -48,14 +54,92 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "Torque",
+            figure: geo({
+              view: { x: [-1, 11], y: [-3, 5] },
+              elements: [
+                { t: "point", at: [0, 0], label: "pivot", labelOffset: [-0.5, -0.5] },
+                { t: "polygon", points: [[-0.4, -1.4], [0.4, -1.4], [0, 0]], fill: "url(#g-amber)" },
+                { t: "segment", from: [0, 0], to: [8, 0] },
+                { t: "label", at: [4, -0.6], text: "lever arm $d$" },
+                { t: "segment", from: [8, 0], to: [8, -2.6], arrow: true },
+                { t: "label", at: [8.5, -2.7], text: "$F$" },
+                {
+                  t: "angle",
+                  at: [8, 0],
+                  from: [2, 0],
+                  to: [8, -2.6],
+                  radius: 1.0,
+                  label: "$\\theta$",
+                },
+                { t: "segment", from: [8, 0], to: [6.2, -1.4], dashed: true },
+                { t: "label", at: [6.9, -2.0], text: "moment arm $d\\sin\\theta$" },
+                { t: "label", at: [4, 1.6], text: "$\\tau = F\\,d\\sin\\theta$ — N m" },
+              ],
+              caption:
+                "Torque = force × perpendicular distance (moment arm) from the pivot.",
+            }),
             body: "**Torque** is the turning effect of a force about a pivot: $\\tau = Fd\\sin\\theta$, where $d$ is the distance from pivot to the force's line of action and $\\theta$ the angle between force and lever arm. Equivalently $\\tau = F \\times$ (perpendicular distance = moment arm). The SI unit is the newton-metre (N m). Clockwise and anticlockwise torques have opposite signs — take a consistent sign convention. A **couple** produces pure rotation (two equal opposite forces, no net force).",
           },
           {
             heading: "Moment of inertia",
+            figure: compareTables(
+              {
+                title: "Shape about its centre",
+                columns: ["Body", "Moment of inertia"],
+                rows: [
+                  ["hoop / ring", "$I = MR^2$"],
+                  ["solid disc / cylinder", "$I = \\frac{1}{2}MR^2$"],
+                  ["solid sphere", "$I = \\frac{2}{5}MR^2$"],
+                ],
+              },
+              {
+                title: "Rod",
+                columns: ["Axis", "Moment of inertia"],
+                rows: [
+                  ["through centre", "$I = \\frac{1}{12}ML^2$"],
+                  ["through one end", "$I = \\frac{1}{3}ML^2$"],
+                ],
+              },
+              {
+                caption:
+                  "Mass further from the axis gives larger $I$ — the hoop beats the disc.",
+              },
+            ),
             body: "**Moment of inertia** $I$ measures resistance to angular acceleration — the rotational analogue of mass. For point masses $I = \\sum mr^2$. Standard results: hoop/ring about centre $I = MR^2$; solid cylinder/disc $I = \\frac{1}{2}MR^2$; solid sphere $I = \\frac{2}{5}MR^2$; rod about centre $I = \\frac{1}{12}ML^2$; rod about end $I = \\frac{1}{3}ML^2$. Mass distributed further from the axis increases $I$.",
           },
           {
             heading: "Newton's second law for rotation",
+            figure: geo({
+              view: { x: [-5, 5], y: [-4, 5] },
+              elements: [
+                { t: "circle", center: [0, 0], r: 2.2, dashed: true },
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 1.5,
+                  fill: "url(#g-blue)",
+                  label: "disc $I$",
+                },
+                { t: "point", at: [0, 0], label: "axis" },
+                {
+                  t: "segment",
+                  from: [1.5, 0],
+                  to: [1.5, 3.4],
+                  arrow: true,
+                },
+                { t: "label", at: [2.0, 3.5], text: "tangential $F$" },
+                {
+                  t: "segment",
+                  from: [0, -2.6],
+                  to: [1.3, -3.4],
+                  arrow: true,
+                },
+                { t: "label", at: [1.9, -3.8], text: "$\\alpha$" },
+                { t: "label", at: [0, -4.6], text: "$\\tau = I\\alpha$" },
+              ],
+              caption:
+                "A tangential force at the rim produces torque $\\tau = Fr$ and angular acceleration $\\alpha = \\tau/I$.",
+            }),
             body: "The rotational analogue of $F = ma$ is $\\tau = I\\alpha$, where $\\alpha$ is angular acceleration. Combined with kinematics: $\\omega = \\omega_0 + \\alpha t$, $\\theta = \\omega_0 t + \\frac{1}{2}\\alpha t^2$, $\\omega^2 = \\omega_0^2 + 2\\alpha\\theta$. For **rotational equilibrium** (static balance), net torque about ANY pivot must be zero: $\\sum \\tau = 0$.",
           },
         ],
@@ -70,6 +154,25 @@ export const lesson12: Lesson = {
           { name: "Rotational equilibrium", statement: "$\\sum \\tau = 0$" },
         ],
         workedExample: {
+          figure: geo({
+            view: { x: [-2, 8], y: [-3, 4] },
+            elements: [
+              { t: "point", at: [0, 0], label: "nut", labelOffset: [-0.7, -0.5] },
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 0.7,
+                fill: "url(#g-slate)",
+              },
+              { t: "segment", from: [0, 0], to: [6, 0] },
+              { t: "segment", from: [6, 0], to: [6, -2.4], arrow: true },
+              { t: "label", at: [6.5, -2.5], text: "$F = 50$ N" },
+              { t: "label", at: [3, -0.6], text: "$d = 0.30$ m" },
+              { t: "label", at: [3, 1.4], text: "$\\tau = 50 \\times 0.30 = 15$ N m" },
+            ],
+            caption:
+              "Force perpendicular to the spanner: $\\tau = Fd = 50 \\times 0.30 = 15$ N m.",
+          }),
           problem:
             "A 50 N force is applied perpendicular to a spanner at 0.30 m from the nut. Calculate the torque.",
           solution:
@@ -168,6 +271,46 @@ export const lesson12: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "A uniform metre rule of weight 2.0 N is pivoted at the 30 cm mark. A 5.0 N weight hangs at the 80 cm mark. Calculate the weight that must be placed at the 0 cm mark to restore balance.",
+          figure: geo({
+            view: { x: [-1, 12], y: [-3, 5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [10, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3, -1.4],
+                  [3.8, -1.4],
+                  [3.4, 0],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [3.4, -1.9], text: "pivot at 30 cm" },
+              { t: "label", at: [1, -0.6], text: "0 cm" },
+              { t: "label", at: [8, -0.6], text: "80 cm" },
+              {
+                t: "segment",
+                from: [1, 0],
+                to: [1, -2.2],
+                arrow: true,
+              },
+              { t: "label", at: [1.5, -2.4], text: "?$W$" },
+              {
+                t: "segment",
+                from: [8, 0],
+                to: [8, -2.2],
+                arrow: true,
+              },
+              { t: "label", at: [8.4, -2.4], text: "$5.0$ N" },
+              { t: "label", at: [5, 0.7], text: "rule weight $2.0$ N acts at 50 cm" },
+              {
+                t: "label",
+                at: [5, 1.6],
+                text: "balance: $\\sum \\tau = 0$ about the pivot",
+              },
+            ],
+            caption:
+              "Metre rule pivoted off-centre — take moments about the 30 cm pivot.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -216,6 +359,30 @@ export const lesson12: Lesson = {
           paper: "3",
           totalMarks: 8,
           stem: "A solid disc of mass 5.0 kg and radius 0.40 m ($I = \\frac{1}{2}MR^2$) is free to rotate about its centre. A constant tangential force of 20 N is applied at the rim.",
+          figure: geo({
+            view: { x: [-4, 4], y: [-4, 4] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 2.4, dashed: true },
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 1.6,
+                fill: "url(#g-blue)",
+                label: "disc $M = 5.0$ kg",
+              },
+              { t: "point", at: [0, 0], label: "axis", labelOffset: [0.4, 0.4] },
+              {
+                t: "segment",
+                from: [1.6, 0],
+                to: [1.6, 3.4],
+                arrow: true,
+              },
+              { t: "label", at: [2.0, 3.5], text: "tangential $F = 20$ N at rim" },
+              { t: "label", at: [0, -3.2], text: "$\\tau = Fr = 20 \\times 0.40 = 8.0$ N m" },
+            ],
+            caption:
+              "Tangential force at the rim: torque $\\tau = Fr$ produces $\\alpha = \\tau/I$.",
+          }),
           parts: [
             {
               label: "a",
@@ -663,6 +830,13 @@ export const lesson12: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "On a see-saw pivoted at the centre, a child of weight 300 N sits 1.2 m to the left of the pivot. A second child of weight 400 N must sit on the right side to balance the see-saw.",
+          figure: leverFigure({
+            pivotX: 0,
+            leftDist: 2.4,
+            rightDist: 1.8,
+            caption:
+              "See-saw: clockwise moment $300 \\times 1.2$ must equal anticlockwise $400 \\times d$.",
+          }),
           parts: [
             {
               label: "a",
@@ -795,6 +969,41 @@ export const lesson12: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "Two forces act on a door hinged at one edge. Force $F_1 = 30$ N acts perpendicular to the door at 0.80 m from the hinge, tending to open it. Force $F_2 = 20$ N acts perpendicular at 1.0 m from the hinge on the same side, tending to close it.",
+          figure: geo({
+            view: { x: [-1, 8], y: [-1, 5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [6.4, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [-0.4, -1.4],
+                  [0.4, -1.4],
+                  [0, 0],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [0, -1.9], text: "hinge" },
+              { t: "label", at: [6.8, -0.5], text: "door" },
+              {
+                t: "segment",
+                from: [5.1, 0],
+                to: [5.1, 2.6],
+                arrow: true,
+              },
+              { t: "label", at: [5.6, 2.7], text: "$F_1 = 30$ N" },
+              {
+                t: "segment",
+                from: [6.4, 0],
+                to: [6.4, -2.2],
+                arrow: true,
+              },
+              { t: "label", at: [6.9, -2.3], text: "$F_2 = 20$ N" },
+              { t: "label", at: [2.5, -0.6], text: "0.80 m" },
+              { t: "label", at: [5.8, -0.6], text: "1.0 m" },
+            ],
+            caption:
+              "Opposing torques on a door: compare $F_1 d_1$ with $F_2 d_2$ about the hinge.",
+          }),
           parts: [
             {
               label: "a",
@@ -1027,14 +1236,107 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "Angular momentum",
+            figure: geo({
+              view: { x: [-5, 5], y: [-4, 5] },
+              elements: [
+                { t: "circle", center: [0, 0], r: 2.6, dashed: true },
+                { t: "segment", from: [0, 0], to: [2.6, 0] },
+                { t: "label", at: [1.3, -0.5], text: "$r$" },
+                {
+                  t: "circle",
+                  center: [2.6, 0],
+                  r: 0.4,
+                  fill: "url(#g-amber)",
+                  label: "mass",
+                },
+                { t: "segment", from: [2.6, 0], to: [2.6, 2.4], arrow: true },
+                { t: "label", at: [3.1, 2.4], text: "$v$" },
+                {
+                  t: "segment",
+                  from: [0, 0.4],
+                  to: [0, 4.0],
+                  arrow: true,
+                },
+                { t: "label", at: [0.5, 3.4], text: "$L = mvr$" },
+                { t: "label", at: [0, -3.2], text: "right-hand rule sets the direction of $L$" },
+              ],
+              caption:
+                "Point mass in a circle: $L = mvr$ (or $I\\omega$ for a rigid body) — a vector along the rotation axis.",
+            }),
             body: "**Angular momentum** $L$ is the rotational analogue of linear momentum: $L = I\\omega$ for a rigid body (or $L = mvr$ for a point mass moving in a circle). It is a vector — its direction follows the right-hand rule (curl fingers in direction of rotation, thumb points along $L$). The SI unit is kg m² s⁻¹.",
           },
           {
             heading: "Torque and angular momentum",
+            figure: processFigure(
+              [
+                {
+                  title: "Torque changes $L$",
+                  subtitle: "$\\tau = dL/dt$ — like force changing momentum",
+                  icon: "repeat",
+                },
+                {
+                  title: "No external torque",
+                  subtitle: "Net $\\tau = 0$ $\\Rightarrow$ $L$ stays constant",
+                  icon: "check-circle",
+                },
+                {
+                  title: "Skater pulls arms in",
+                  subtitle: "$I$ falls $\\Rightarrow$ $\\omega$ rises to keep $I\\omega$ fixed",
+                  icon: "zap",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Conservation of angular momentum: $I_1\\omega_1 = I_2\\omega_2$.",
+              },
+            ),
             body: "Just as force changes linear momentum ($F = \\frac{dp}{dt}$), **torque changes angular momentum**: $\\tau = \\frac{dL}{dt}$. If net external torque is zero, angular momentum is conserved — the same principle as conservation of linear momentum. This is why a spinning ice skater speeds up when pulling arms in: $I$ decreases, so $\\omega$ must increase to keep $L = I\\omega$ constant.",
           },
           {
             heading: "Conservation applications",
+            figure: geo({
+              view: { x: [-5, 5], y: [-4, 4] },
+              elements: [
+                { t: "point", at: [0, 0], label: "Sun", labelOffset: [-0.5, -0.5] },
+                {
+                  t: "curve",
+                  points: [
+                    [4.2, 0],
+                    [2.4, 2.6],
+                    [-1.6, 3.1],
+                    [-4.2, 0.8],
+                    [-2.6, -2.5],
+                    [1.4, -3.0],
+                    [4.2, 0],
+                  ],
+                  smooth: true,
+                  dashed: true,
+                },
+                { t: "circle", center: [4.2, 0], r: 0.3, fill: "url(#g-amber)", label: "planet" },
+                { t: "segment", from: [4.2, 0], to: [5.6, 0.9], arrow: true },
+                { t: "label", at: [5.2, 1.5], text: "fast at perihelion (small $r$)" },
+                {
+                  t: "circle",
+                  center: [-1.6, 3.1],
+                  r: 0.25,
+                  fill: "url(#g-amber)",
+                },
+                { t: "segment", from: [-1.6, 3.1], to: [-2.6, 4.4], arrow: true },
+                {
+                  t: "label",
+                  at: [-3.6, 4.3],
+                  text: "slow at aphelion (large $r$)",
+                },
+                {
+                  t: "label",
+                  at: [0, -4.2],
+                  text: "$L = mvr$ constant $\\Rightarrow$ $v \\propto 1/r$",
+                },
+              ],
+              caption:
+                "Ellipse orbit: $L = mvr$ is conserved, so the planet speeds up where $r$ is smallest.",
+            }),
             body: "Angular momentum conservation explains: collapsing stars spinning faster as they contract (like a skater); planets moving faster at perihelion (smaller $r$ → larger $v$ to conserve $L = mvr$); gyroscopes maintaining orientation; and figure skaters' spins. The principle holds when no external torque acts — friction and air resistance are usually negligible over short times.",
           },
         ],
@@ -1055,6 +1357,41 @@ export const lesson12: Lesson = {
           },
         ],
         workedExample: {
+          figure: geo({
+            view: { x: [-5, 5], y: [-5, 5] },
+            elements: [
+              { t: "point", at: [0, 0], label: "axis", labelOffset: [0.4, 0.4] },
+              {
+                t: "segment",
+                from: [-3.4, 0],
+                to: [3.4, 0],
+                dashed: true,
+              },
+              {
+                t: "segment",
+                from: [-2.6, -1.8],
+                to: [-2.6, 1.8],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [0, -2.6],
+                text: "arms out: $I = 4.0$, $\\omega = 2.0$ rev/s",
+              },
+              {
+                t: "label",
+                at: [0, 2.6],
+                text: "arms in: $I = 1.5$, $\\omega = ?$",
+              },
+              {
+                t: "label",
+                at: [0, -4.4],
+                text: "$I_1\\omega_1 = I_2\\omega_2$",
+              },
+            ],
+            caption:
+              "Skater: pulling arms in reduces $I$, so $\\omega$ rises to conserve $L$.",
+          }),
           problem:
             "A skater spins at 2.0 rev/s with arms outstretched ($I = 4.0$ kg m²). She pulls her arms in ($I = 1.5$ kg m²). Calculate her new angular speed.",
           solution:
@@ -1199,6 +1536,33 @@ export const lesson12: Lesson = {
           paper: "3",
           totalMarks: 8,
           stem: "A merry-go-round (initially at rest, $I = 200$ kg m²) has a child of mass 30 kg standing at the rim (radius 2.0 m). The child walks to a point 0.5 m from the centre.",
+          figure: geo({
+            view: { x: [-4, 4], y: [-4, 4] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 3.0, dashed: true },
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 1.6,
+                fill: "url(#g-blue)",
+                label: "merry-go-round $I = 200$",
+              },
+              { t: "point", at: [0, 0], label: "axis" },
+              { t: "point", at: [3.0, 0], label: "child $m = 30$ kg" },
+              { t: "point", at: [0.75, 0], label: "" },
+              { t: "segment", from: [0, 0], to: [3.0, 0] },
+              { t: "label", at: [1.5, 0.5], text: "$r_1 = 2.0$ m" },
+              { t: "segment", from: [0, 0], to: [0.75, 0], dashed: true },
+              { t: "label", at: [0.9, -0.7], text: "$r_2 = 0.5$ m" },
+              {
+                t: "label",
+                at: [0, -4.0],
+                text: "child walks in — $I$ falls, $\\omega$ rises ($L$ conserved)",
+              },
+            ],
+            caption:
+              "Top view: the child's $mr^2$ contribution to $I$ shrinks as she walks inward.",
+          }),
           parts: [
             {
               label: "a",
@@ -1529,6 +1893,24 @@ export const lesson12: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "A figure skater spins at 1.5 rad s$^{-1}$ with moment of inertia 5.0 kg m$^2$. She pulls her arms in, reducing her moment of inertia to 2.0 kg m$^2$. Calculate her new angular speed.",
+          figure: geo({
+            view: { x: [-4, 4], y: [-4, 4] },
+            elements: [
+              { t: "point", at: [0, 0], label: "axis", labelOffset: [0.4, 0.4] },
+              { t: "segment", from: [-3, 0], to: [3, 0], dashed: true },
+              { t: "segment", from: [0, -3], to: [0, 3], dashed: true },
+              { t: "circle", center: [0, 0], r: 0.7, fill: "url(#g-blue)" },
+              { t: "label", at: [-1.6, 1.6], text: "arms out: $I = 5.0$, $\\omega = 1.5$" },
+              { t: "label", at: [1.9, -1.9], text: "arms in: $I = 2.0$" },
+              {
+                t: "label",
+                at: [0, -3.6],
+                text: "$\\omega_2 = \\frac{I_1\\omega_1}{I_2} = \\frac{5.0 \\times 1.5}{2.0}$",
+              },
+            ],
+            caption:
+              "Skater top view: arms move mass closer to the axis, lowering $I$.",
+          }),
           parts: [
             {
               label: "a",
@@ -1863,6 +2245,39 @@ export const lesson12: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "A satellite in circular orbit experiences a small drag force that slowly reduces its orbital radius. Explain, using conservation of angular momentum, what happens to its orbital speed.",
+          figure: geo({
+            view: { x: [-4, 4], y: [-4, 4] },
+            elements: [
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 1.3,
+                fill: "url(#g-blue)",
+                label: "Earth",
+              },
+              { t: "circle", center: [0, 0], r: 3.2, dashed: true },
+              { t: "circle", center: [0, 0], r: 2.0, dashed: true },
+              { t: "label", at: [2.9, 2.9], text: "outer orbit $r_1$" },
+              { t: "label", at: [1.7, 1.7], text: "inner orbit $r_2 < r_1$" },
+              { t: "point", at: [3.2, 0], label: "satellite" },
+              {
+                t: "segment",
+                from: [3.2, 0],
+                to: [3.2, 1.6],
+                arrow: true,
+              },
+              { t: "label", at: [3.7, 1.6], text: "$v$" },
+              { t: "segment", from: [0, 0], to: [3.2, 0] },
+              { t: "label", at: [1.6, -0.5], text: "$r$" },
+              {
+                t: "label",
+                at: [0, -4.0],
+                text: "drag $\\Rightarrow$ $r$ falls $\\Rightarrow$ $v$ rises ($L = mvr$ conserved)",
+              },
+            ],
+            caption:
+              "Satellite spirals inward: smaller $r$ means larger $v$ at fixed angular momentum.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson72: Lesson = {
   id: "s8-u7-lesson-7-2",
@@ -47,10 +48,12 @@ export const lesson72: Lesson = {
           {
             heading: "Point mutations",
             body: "**Point mutations** change a single nucleotide:\n\n- **Substitution**: one base replaced by another. Can be silent (no effect), missense (different amino acid), or nonsense (stop codon).\n- **Insertion**: extra base added.\n- **Deletion**: base removed.\n\nInsertions and deletions often cause **frameshift mutations** if not divisible by 3, completely changing the protein.",
+            figure: acctTable(["Key point"], [["Substitution: one base replaced by another. Can be silent (no effect), missense…"],["Insertion: extra base added."],["Deletion: base removed."]], { caption: "Point mutations" }),
           },
           {
             heading: "Mutation effects",
             body: "- **Beneficial**: rare, but can provide advantage (e.g., antibiotic resistance).\n- **Neutral**: no effect on function.\n- **Harmful**: cause genetic disorders (e.g., sickle cell anemia).\n\nMost mutations are neutral or harmful; beneficial ones are rare but drive evolution.",
+            figure: processFigure([{"title":"Beneficial: rare, but can provide a…","icon":"arrow-right"},{"title":"Neutral: no effect on function.","icon":"flask"},{"title":"Harmful: cause genetic disorders (e…","icon":"check-circle"}], { caption: "Mutation effects" }),
           },
         ],
         keyFormulas: [
@@ -74,6 +77,7 @@ export const lesson72: Lesson = {
           problem:
             "A DNA sequence changes from ATG to ATA. What type of mutation is this?",
           solution: "Substitution — G replaced by A (third position).",
+          figure: acctTable(["Key point"], [["Substitution — G replaced by A (third position)."]], { caption: "A DNA sequence changes from ATG to ATA. What type of mutation is this?" }),
         },
       },
       questions: [
@@ -264,10 +268,12 @@ export const lesson72: Lesson = {
           {
             heading: "Sources of variation",
             body: "Genetic variation in populations arises from:\n\n- **Mutations**: new alleles created.\n- **Meiosis**: independent assortment and crossing over shuffle existing alleles.\n- **Fertilization**: random combination of gametes.\n- **Gene flow**: movement of alleles between populations.\n- **Genetic drift**: random changes in allele frequencies.",
+            figure: acctTable(["Key point"], [["Mutations: new alleles created."],["Meiosis: independent assortment and crossing over shuffle existing alleles."],["Fertilization: random combination of gametes."],["Gene flow: movement of alleles between populations."]], { caption: "Sources of variation" }),
           },
           {
             heading: "Variation vs environment",
             body: "**Inherited traits** are determined by genes and passed to offspring.\n**Acquired traits** are developed during lifetime (e.g., muscle strength, scars) and NOT passed to offspring.\n\nOnly genetic variation provides raw material for evolution.",
+            figure: acctTable(["Key point"], [["Inherited traits are determined by genes and passed to offspring."],["Acquired traits are developed during lifetime (e."],[", muscle strength, scars) and NOT passed to offspring."],["Only genetic variation provides raw material for evolution."]], { caption: "Variation vs environment" }),
           },
         ],
         keyFormulas: [
@@ -289,6 +295,7 @@ export const lesson72: Lesson = {
           problem: "Is a scar an inherited trait?",
           solution:
             "No — scars are acquired (environmental), not determined by genes.",
+          figure: acctTable(["Key point"], [["No — scars are acquired (environmental), not determined by genes."]], { caption: "Is a scar an inherited trait?" }),
         },
       },
       questions: [
@@ -478,10 +485,12 @@ export const lesson72: Lesson = {
           {
             heading: "Single-gene disorders",
             body: "**Autosomal dominant**: one copy of allele causes disorder (Huntington's, Marfan syndrome).\n**Autosomal recessive**: two copies needed (sickle cell anemia, cystic fibrosis, Tay-Sachs).\n**X-linked**: on X chromosome (color blindness, hemophilia).",
+            figure: processFigure([{"title":"Autosomal dominant: one copy of all…","icon":"arrow-right"},{"title":"Autosomal recessive: two copies nee…","icon":"flask"},{"title":"X-linked: on X chromosome (color bl…","icon":"check-circle"}], { caption: "Single-gene disorders" }),
           },
           {
             heading: "Chromosomal disorders",
             body: "**Down syndrome**: extra chromosome 21 (trisomy 21).\n**Klinefelter syndrome**: XXY.\n**Turner syndrome**: XO (missing X).\n\nThese result from errors in meiosis (nondisjunction).",
+            figure: processFigure([{"title":"Down syndrome: extra chromosome 21…","icon":"arrow-right"},{"title":"Klinefelter syndrome: XXY.","icon":"flask"},{"title":"Turner syndrome: XO (missing X).","icon":"check-circle"},{"title":"These result from errors in meiosis…","icon":"book-open"}], { caption: "Chromosomal disorders" }),
           },
         ],
         keyFormulas: [
@@ -503,6 +512,7 @@ export const lesson72: Lesson = {
           problem: "Why are X-linked disorders more common in males?",
           solution:
             "Males have one X (XY); one recessive allele on X is expressed. Females have two X (XX); need two recessive alleles.",
+          figure: processFigure([{"title":"Males have one X (XY); one recessiv…","icon":"arrow-right"},{"title":"Females have two X (XX); need two r…","icon":"flask"}], { caption: "Why are X-linked disorders more common in males?" }),
         },
       },
       questions: [
@@ -687,6 +697,43 @@ export const lesson72: Lesson = {
             ],
             finalAnswer: "(a) Aa × Aa (b) 25% (c) 50% (d) 25%.",
             commonErrors: ["Thinking carriers have disease."],
+          },
+        },
+        {
+          id: "s8-u7-disorders-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Genetic Variation and Mutations — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

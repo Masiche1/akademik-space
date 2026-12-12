@@ -18,6 +18,17 @@ export const cieLsScience: Course = {
   framework: "Cambridge International Examinations — Science 0893",
   description:
     "Cambridge Lower Secondary Checkpoint Science 0893 covering working scientifically, biology (cells, plants, human body), chemistry (materials, energy, reactions), physics (forces, electricity, waves), Earth science and ecosystems.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
   cie: { qualification: "lower-secondary", subject: "science-0893" },
 };

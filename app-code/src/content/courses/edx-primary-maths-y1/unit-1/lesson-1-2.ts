@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  fractionBarFigure,
+  numberLineFigure,
+  objectGroupsFigure,
+  tenFrameFigure,
+} from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "edpm1-u1-lesson-1-2",
@@ -39,10 +45,24 @@ export const lesson12: Lesson = {
           {
             heading: "Counting on to add",
             body: "When adding, start from the bigger number and count on the smaller one. For 9 + 4, start at 9 and count on 4: 10, 11, 12, 13. The answer is 13. This works for any pair of numbers within 20.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 9, label: "9" },
+                { count: 4, label: "4" },
+              ],
+              perRow: 10,
+              caption: "9 + 4 = 13 counters altogether.",
+            }),
           },
           {
             heading: "Number bonds to 10 and 20",
             body: "Know your number bonds to 10 by heart: 1+9, 2+8, 3+7, 4+6, 5+5 and the reverse. To add near 10, split the smaller number. For 8 + 5, split 5 into 2 + 3: 8 + 2 = 10, then 10 + 3 = 13.",
+            figure: tenFrameFigure({
+              filled: 8,
+              filled2: 5,
+              caption:
+                "8 + 5: 2 of the 5 fill the first frame to 10, then 3 more — total 13.",
+            }),
           },
           {
             heading: "Adding three numbers",
@@ -60,6 +80,11 @@ export const lesson12: Lesson = {
           problem: "Work out 7 + 6 using the make-10 method.",
           solution:
             "Split 6 into 3 + 3. 7 + 3 = 10, then 10 + 3 = 13. So 7 + 6 = 13.",
+          figure: tenFrameFigure({
+            filled: 7,
+            filled2: 6,
+            caption: "Move 3 counters from the second frame: 10 + 3 = 13.",
+          }),
         },
       },
       questions: [
@@ -267,6 +292,43 @@ export const lesson12: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm1-u1-add-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows red pencils and blue pencils in a pot. How many pencils are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 6, label: "red" },
+              { count: 8, label: "blue" },
+            ],
+            perRow: 10,
+            caption: "Count all the pencils.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Pencils altogether", answer: 14, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Counting on",
+                statement: "Count all the objects: 6 + 8 = 14.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Count the red pencils (6) and blue pencils (8), then add: 14.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "14 pencils",
+            commonErrors: ["Counting only one colour."],
+          },
+        },
       ],
     },
     {
@@ -279,6 +341,11 @@ export const lesson12: Lesson = {
           {
             heading: "Counting back to subtract",
             body: "When subtracting, start from the bigger number and count back the smaller one. For 15 − 6, start at 15 and count back 6: 14, 13, 12, 11, 10, 9. The answer is 9.",
+            figure: numberLineFigure({
+              from: 9,
+              to: 15,
+              caption: "15 − 6: count back from 15 six steps to 9.",
+            }),
           },
           {
             heading: "Using number bonds",
@@ -287,6 +354,14 @@ export const lesson12: Lesson = {
           {
             heading: "What is left?",
             body: "In real problems, 'how many are left' means subtract. There are 18 grapes on a plate and 7 are eaten. Left: 18 − 7 = 11. Draw a picture or use counters to check your answer.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 11, label: "left" },
+                { count: 7, label: "eaten" },
+              ],
+              perRow: 10,
+              caption: "18 grapes altogether; 7 eaten leaves 11.",
+            }),
           },
         ],
         keyFormulas: [
@@ -299,6 +374,14 @@ export const lesson12: Lesson = {
         workedExample: {
           problem: "Work out 16 − 8 using a number bond.",
           solution: "8 + 8 = 16, so 16 − 8 = 8. Halving facts are useful here.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 8, label: "one part" },
+              { count: 8, label: "other part" },
+            ],
+            perRow: 10,
+            caption: "16 split into two equal groups of 8.",
+          }),
         },
       },
       questions: [
@@ -498,6 +581,40 @@ export const lesson12: Lesson = {
             ],
             finalAnswer: "11 sold; 6 now; check 11 + 8 = 19",
             commonErrors: ["Forgetting the +4 step in part (b)."],
+          },
+        },
+        {
+          id: "edpm1-u1-sub-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The bar is split into 12 equal parts and 7 parts are shaded. How many parts are NOT shaded?",
+          figure: fractionBarFigure({
+            parts: 12,
+            shaded: 7,
+            caption: "12 equal parts; 7 are shaded.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Parts not shaded", answer: 5, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Part-whole subtraction",
+                statement: "Whole − shaded part = unshaded part: 12 − 7 = 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Count the unshaded parts in the figure, or subtract: 12 − 7 = 5.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "5 parts",
+            commonErrors: ["Answering 7 — giving the shaded parts instead."],
           },
         },
       ],

@@ -10,6 +10,7 @@ export const unit8: Unit = {
   id: "mpk-u8",
   code: "8",
   title: "Integrated Practice",
-  description: "Mixed review of counting, comparing, adding, subtracting, measuring, shapes and patterns.",
+  description:
+    "Mixed review of counting, comparing, adding, subtracting, measuring, shapes and patterns.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85, lesson86],
 };

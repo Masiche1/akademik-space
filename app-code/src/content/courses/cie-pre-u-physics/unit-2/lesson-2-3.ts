@@ -1,4 +1,41 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  galaxyFigure,
+  graphFigure,
+  hrDiagram,
+  labeledFigure,
+} from "../figures.ts";
+
+/** Lorentz factor γ plotted against v/c. */
+const lorentzGraph = graphFigure({
+  x: [0, 1],
+  y: [0, 8],
+  grid: true,
+  axes: true,
+  series: [
+    {
+      kind: "points",
+      points: [
+        [0, 1],
+        [0.3, 1.05],
+        [0.5, 1.15],
+        [0.6, 1.25],
+        [0.8, 1.67],
+        [0.9, 2.29],
+        [0.95, 3.2],
+        [0.99, 7.09],
+      ],
+      color: "#2563eb",
+      label: "$\\gamma = 1/\\sqrt{1-v^2/c^2}$",
+    },
+  ],
+  points: [
+    { at: [0.6, 1.25], label: "$v = 0.6c \\Rightarrow \\gamma = 1.25$" },
+    { at: [0.8, 1.67], label: "$\\gamma = 1.67$" },
+  ],
+  caption:
+    "Lorentz factor rises slowly at low speed but diverges as $v \\rightarrow c$ — $c$ is an unreachable speed limit.",
+});
 
 export const lesson23: Lesson = {
   id: "cipup-u2-lesson-2-3",
@@ -48,14 +85,23 @@ export const lesson23: Lesson = {
         sections: [
           {
             heading: "Special relativity",
+            figure: lorentzGraph,
             body: "Postulates: (1) physical laws identical in all inertial frames; (2) speed of light c is constant for all observers. Consequences: **time dilation** — Δt = γΔt₀ (moving clocks tick slower; twin paradox resolves via acceleration/non-inertial frames); **length contraction** — L = L₀/γ only along direction of motion; **relativity of simultaneity** — events simultaneous in one frame may not be in another; **mass–energy equivalence** — E = mc², total relativistic energy E = γmc², momentum p = γmv. As v→c, γ→∞ making acceleration to c impossible. Applications: GPS satellite corrections, particle accelerators, muon decay extended lifetime.",
           },
           {
             heading: "Stellar structure and evolution",
+            figure: hrDiagram({
+              caption:
+                "H–R diagram: main sequence diagonal, red giants upper right (cool but luminous), white dwarfs lower left (hot but dim).",
+            }),
             body: "Stars form from collapsing gas clouds (nebulae) — gravity compresses until fusion ignites (main sequence). Energy from fusion balances gravity. Low-mass stars (<8 M☉): main sequence → red giant → planetary nebula → white dwarf (electron degeneracy pressure resists collapse). High-mass stars (>8 M☉): → supergiant → supernova → neutron star (neutron degeneracy) or black hole (>3 M☉ remnant, escape velocity > c). HR diagram: main sequence diagonal (hot-luminous to cool-dim), giants upper right (cool-luminous), white dwarfs lower left (hot-dim). Sun: G2V, ~10 billion year main sequence lifetime, will become red giant then white dwarf.",
           },
           {
             heading: "Cosmology and modern applications",
+            figure: galaxyFigure({
+              caption:
+                "Galaxies: spiral (young stars in arms), elliptical (older stars), irregular. Redshift $z = \\Delta\\lambda/\\lambda$ measures recession speed.",
+            }),
             body: "Big Bang evidence: cosmic microwave background (2.7 K blackbody radiation), redshift of galaxies (Hubble's law v = H₀d, H₀ ≈ 70 km/s/Mpc), abundance of light elements. Redshift z = Δλ/λ — larger z = faster recession. Dark matter inferred from galactic rotation curves; dark energy from accelerating expansion (1998 supernova observations). Modern physics applications: semiconductors (band theory, doping n/p types), lasers (stimulated emission, population inversion), superconductors (zero resistance below Tc, Meissner effect, magnetic levitation), medical imaging (MRI uses nuclear magnetic resonance), particle detectors (cloud chambers, bubble chambers, silicon trackers).",
           },
         ],
@@ -75,6 +121,7 @@ export const lesson23: Lesson = {
         ],
         workedExample: {
           problem: "Calculate γ for a particle moving at 0.6c.",
+          figure: lorentzGraph,
           solution: "γ = 1/√(1 − 0.36) = 1/√0.64 = 1/0.8 = 1.25.",
         },
       },
@@ -119,6 +166,7 @@ export const lesson23: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A spacecraft travels at 0.8c for 10 years (ship time). Calculate the time elapsed on Earth.",
+          figure: lorentzGraph,
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -150,6 +198,7 @@ export const lesson23: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "On the HR diagram, where are: (a) the Sun; (b) red giants; (c) white dwarfs?",
+          figure: hrDiagram(),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -267,7 +316,9 @@ export const lesson23: Lesson = {
           stem: "Calculate $\\gamma$ for a particle moving at $0.8c$.",
           response: {
             type: "numeric",
-            parts: [{ label: "Lorentz factor", answer: 1.667, tolerance: 0.01 }],
+            parts: [
+              { label: "Lorentz factor", answer: 1.667, tolerance: 0.01 },
+            ],
           },
           markscheme: {
             principles: [
@@ -298,26 +349,68 @@ export const lesson23: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A meter stick moves past an observer at 0.6c parallel to its length. Calculate its observed length.",
+          figure: labeledFigure({
+            width: 440,
+            height: 200,
+            shapes: [
+              {
+                t: "rect",
+                x: 60,
+                y: 60,
+                w: 320,
+                h: 26,
+                rx: 4,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 60,
+                y: 120,
+                w: 256,
+                h: 26,
+                rx: 4,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              {
+                text: "rest frame: $L_0 = 1.0$ m",
+                at: [220, 50],
+                anchor: "middle",
+              },
+              {
+                text: "moving: $L = L_0/\\gamma$, $\\gamma(0.6c) = 1.25$",
+                at: [220, 175],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Length contraction applies only along the direction of motion.",
+          }),
           response: {
-            type: "open" },
+            type: "open",
+          },
           markscheme: {
             principles: [
               {
                 kind: "formula",
                 name: "Length contraction",
-                statement: "$L = L_0/\\gamma$ along the direction of motion only.",
+                statement:
+                  "$L = L_0/\\gamma$ along the direction of motion only.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "$\\gamma = 1/\\sqrt{1 - 0.36} = 1/0.8 = 1.25$.",
+                reasoning: "$\\gamma = 1/\\sqrt{1 - 0.36} = 1/0.8 = 1.25$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$L = L_0/\\gamma = 1.0/1.25$.",
+                reasoning: "$L = L_0/\\gamma = 1.0/1.25$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -372,7 +465,14 @@ export const lesson23: Lesson = {
           stem: "A spacecraft of proper length 100 m travels at 0.6c. Calculate its length as measured by a stationary observer.",
           response: {
             type: "numeric",
-            parts: [{ label: "Observed length", answer: 80, tolerance: 0.5, unit: "m" }],
+            parts: [
+              {
+                label: "Observed length",
+                answer: 80,
+                tolerance: 0.5,
+                unit: "m",
+              },
+            ],
           },
           markscheme: {
             principles: [
@@ -384,8 +484,7 @@ export const lesson23: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$L = 100/1.25$ m.",
+                reasoning: "$L = 100/1.25$ m.",
                 marks: 1,
                 markCode: "M",
               },
@@ -477,9 +576,20 @@ export const lesson23: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A galaxy is 20 Mpc away. Using Hubble's law with $H_0 = 70$ km s⁻¹ Mpc⁻¹, calculate its recession velocity.",
+          figure: galaxyFigure({
+            caption:
+              "Hubble's law: $v = H_0 d$ with $H_0 = 70$ km s⁻¹ Mpc⁻¹ and $d = 20$ Mpc.",
+          }),
           response: {
             type: "numeric",
-            parts: [{ label: "Recession velocity", answer: 1400, tolerance: 1, unit: "km/s" }],
+            parts: [
+              {
+                label: "Recession velocity",
+                answer: 1400,
+                tolerance: 1,
+                unit: "km/s",
+              },
+            ],
           },
           markscheme: {
             principles: [
@@ -589,9 +699,17 @@ export const lesson23: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate the total relativistic energy of an electron ($m = 9.1 \\times 10^{-31}$ kg) moving at 0.6c. ($c = 3.0 \\times 10^8$ m/s)",
+          figure: lorentzGraph,
           response: {
             type: "numeric",
-            parts: [{ label: "Total energy", answer: 1.02e-13, tolerance: 2e-15, unit: "J" }],
+            parts: [
+              {
+                label: "Total energy",
+                answer: 1.02e-13,
+                tolerance: 2e-15,
+                unit: "J",
+              },
+            ],
           },
           markscheme: {
             principles: [
@@ -634,6 +752,77 @@ export const lesson23: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain how doping a silicon crystal with phosphorus and boron creates n-type and p-type semiconductors, and how their junction forms a diode.",
+          figure: labeledFigure({
+            width: 440,
+            height: 220,
+            shapes: [
+              {
+                t: "rect",
+                x: 60,
+                y: 70,
+                w: 160,
+                h: 80,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 220,
+                y: 70,
+                w: 160,
+                h: 80,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 205,
+                y: 78,
+                w: 30,
+                h: 64,
+                fill: "#fde047",
+                stroke: "#b45309",
+                strokeWidth: 1.5,
+              },
+              {
+                t: "line",
+                x1: 120,
+                y1: 50,
+                x2: 120,
+                y2: 40,
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 300,
+                y1: 50,
+                x2: 300,
+                y2: 40,
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              {
+                text: "p-type (B doping — holes)",
+                at: [140, 170],
+                target: [140, 152],
+                anchor: "middle",
+              },
+              {
+                text: "n-type (P doping — electrons)",
+                at: [300, 170],
+                target: [300, 152],
+                anchor: "middle",
+              },
+              { text: "depletion region", at: [222, 60], target: [220, 76] },
+            ],
+            caption:
+              "p–n junction: diffusion creates a depletion region — forward bias conducts, reverse bias blocks (diode).",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -672,6 +861,53 @@ export const lesson23: Lesson = {
             ],
             finalAnswer:
               "Doping creates n- and p-types; junction depletion region rectifies current.",
+          },
+        },
+        {
+          id: "cipup-u2-modern-q17",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The graph shows the Lorentz factor $\\gamma$ against $v/c$. A spacecraft travels at $v = 0.8c$ relative to Earth. Its crew measures a proper time interval of $5.0$ s between two events, and the spacecraft has proper length $60$ m. Use the graph to find the time interval measured on Earth and the spacecraft's length as measured by an Earth observer.",
+          figure: lorentzGraph,
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Time dilation and length contraction",
+                statement:
+                  "$\\Delta t = \\gamma\\Delta t_0$; $L = L_0/\\gamma$; $\\gamma(0.8c) = 1.67$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the graph, $\\gamma \\approx 1.67$ at $v = 0.8c$.",
+                working: "\\gamma = 1.67",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Earth time $\\Delta t = \\gamma\\Delta t_0 = 1.67 \\times 5.0 = 8.3$ s.",
+                working: "\\Delta t = 1.67 \\times 5.0 = 8.3\\ \\text{s}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Observed length $L = L_0/\\gamma = 60/1.67 \\approx 36$ m.",
+                working: "L = \\frac{60}{1.67} \\approx 36\\ \\text{m}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Earth time $\\approx 8.3$ s; observed length $\\approx 36$ m",
+            commonErrors: [
+              "Multiplying length by $\\gamma$ instead of dividing.",
+              "Using $\\gamma = 1$ (Newtonian) — must read $\\gamma$ from the graph first.",
+            ],
           },
         },
       ],

@@ -1,5 +1,6 @@
+import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowRight, BookA, ChevronRight, Layers, Target } from "lucide-react";
+import { ArrowRight, BookA, ChevronRight, Clapperboard, Layers, Target } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion.tsx";
 import { Badge } from "@/components/ui/badge.tsx";
 import { Button } from "@/components/ui/button.tsx";
@@ -9,6 +10,9 @@ import { curriculumForCourse, curriculumPath } from "@/content/curricula.ts";
 import { IB_SUBJECT_NAME, ibHasWrittenPapers, paperLabel } from "@/content/ib.ts";
 import { isTiered } from "@/content/edexcel.ts";
 import TierToggle from "@/components/tier-toggle.tsx";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog.tsx";
+import ExplainerPlayer from "@/explainer/player.tsx";
+import { parseExplainer } from "@/explainer/validate.ts";
 import { matchesTier, useTier } from "@/hooks/use-tier.ts";
 import type { Course, IbPaper, Lesson, Question } from "@/content/types.ts";
 import NotFound from "../NotFound.tsx";
@@ -64,8 +68,31 @@ function IbPanel({ course }: { course: Course }) {
   );
 }
 
+function BankPanel({ course }: { course: Course }) {
+  if (!course.bank) return null;
+  return (
+    <div className="grid gap-4 pt-8 md:grid-cols-2">
+      <div className="rounded-xl border bg-card p-4">
+        <p className="pb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Shared pathways</p>
+        <div className="flex flex-wrap gap-2">
+          {course.bank.pathways.map((p) => <Badge key={p} variant="secondary">{p}</Badge>)}
+        </div>
+      </div>
+      <div className="rounded-xl border bg-card p-4">
+        <p className="pb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Levels</p>
+        <div className="flex flex-wrap gap-2">
+          {course.bank.levels.map((l) => <Badge key={l} variant="outline">{l}</Badge>)}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function LessonCard({ lesson, include, saved }: { lesson: Lesson; include: (q: Question) => boolean; saved?: ReadonlyMap<string, SavedQuestion> }) {
   const first = lesson.concepts[0] && firstQuestionId(lesson.concepts[0], include);
+  const [explainerOpen, setExplainerOpen] = useState(false);
+  const explainer = lesson.explainer ? parseExplainer(lesson.explainer) : null;
+  const explainerSpec = explainer?.ok ? explainer.spec : undefined;
   return (
     <div className="grid gap-6 rounded-xl border bg-card p-5 lg:grid-cols-[1fr_280px]">
       <div className="min-w-0 space-y-4">
@@ -74,11 +101,18 @@ function LessonCard({ lesson, include, saved }: { lesson: Lesson; include: (q: Q
             <p className="font-mono text-xs text-chart-1">Lesson {lesson.code}</p>
             <h3 className="font-serif text-xl font-semibold">{lesson.title}</h3>
           </div>
-          {first && (
-            <Button size="sm" asChild>
-              <Link to={`/practice/${first}`} className="cursor-pointer">Practice lesson <ArrowRight className="size-4" /></Link>
-            </Button>
-          )}
+          <div className="flex shrink-0 flex-wrap gap-2">
+            {explainerSpec && (
+              <Button size="sm" variant="secondary" onClick={() => setExplainerOpen(true)} className="cursor-pointer">
+                <Clapperboard className="size-4" /> Watch explainer
+              </Button>
+            )}
+            {first && (
+              <Button size="sm" asChild>
+                <Link to={`/practice/${first}`} className="cursor-pointer">Practice lesson <ArrowRight className="size-4" /></Link>
+              </Button>
+            )}
+          </div>
         </div>
         <div className="flex gap-2 rounded-lg bg-muted/60 p-3 text-sm">
           <Target className="mt-0.5 size-4 shrink-0 text-chart-1" />
@@ -115,6 +149,16 @@ function LessonCard({ lesson, include, saved }: { lesson: Lesson; include: (q: Q
           ))}
         </dl>
       </aside>
+      {explainerSpec && (
+        <Dialog open={explainerOpen} onOpenChange={setExplainerOpen}>
+          <DialogContent className="flex h-[85vh] w-[min(96vw,72rem)] max-w-none flex-col gap-0 overflow-hidden p-0 sm:max-w-[min(96vw,72rem)]">
+            <DialogHeader className="border-b px-4 py-3">
+              <DialogTitle className="font-serif text-lg">Lesson {lesson.code} explainer — {lesson.title}</DialogTitle>
+            </DialogHeader>
+            <ExplainerPlayer spec={explainerSpec} fallbackTitle={lesson.title} storageKey={lesson.id} className="min-h-0 flex-1" />
+          </DialogContent>
+        </Dialog>
+      )}
     </div>
   );
 }
@@ -148,6 +192,7 @@ export default function CoursePage() {
       <h1 className="pt-2 font-serif text-4xl font-semibold tracking-tight sm:text-5xl">{course.title}</h1>
       <p className="max-w-2xl pt-3 text-muted-foreground">{course.description}</p>
       <IbPanel course={course} />
+      <BankPanel course={course} />
       {saved && saved.size > 0 && <CourseMasterySummary course={course} saved={saved} />}
       {isTiered(course) && (
         <div className="flex flex-wrap items-center gap-3 pt-6">

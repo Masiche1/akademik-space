@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson35: Lesson = {
   id: "cieibs-u3-lesson-3-5",
@@ -39,10 +40,35 @@ export const lesson35: Lesson = {
           {
             heading: "Case study technique",
             body: "IGCSE Business Papers 1 and 2 are case-study based. Read the case twice: once for context, once highlighting facts relevant to each question. Apply theory by naming the concept THEN linking it to specific case detail — generic answers score poorly.",
+            figure: processFigure(
+              [
+                { title: "Read case", subtitle: "context first" },
+                {
+                  title: "Highlight facts",
+                  subtitle: "relevant to each question",
+                },
+                { title: "Name concept", subtitle: "the theory that applies" },
+                {
+                  title: "Link detail",
+                  subtitle: "case fact → concept → judgement",
+                },
+              ],
+              { caption: "Concept + case detail = application marks." },
+            ),
           },
           {
             heading: "Command words",
             body: "'Describe' = state features; 'Explain' = give reasons; 'Discuss' = present more than one side; 'Evaluate'/'To what extent' = weigh evidence and reach a judgement. Match answer depth to the word — 'evaluate' demands a conclusion.",
+            figure: acctTable(
+              ["Command word", "What it demands", "Answer shape"],
+              [
+                ["Describe", "State the features", "List + detail"],
+                ["Explain", "Give reasons", "Because…"],
+                ["Discuss", "More than one side", "For AND against"],
+                ["Evaluate", "Weigh + judge", "Conclusion required"],
+              ],
+              { title: "Command words — match depth to demand" },
+            ),
           },
         ],
         keyFormulas: [
@@ -60,6 +86,24 @@ export const lesson35: Lesson = {
             "Case: 'A bakery uses job production for wedding cakes.' Question: Explain one advantage of this method FOR THIS BUSINESS.",
           solution:
             "Job production allows customisation — wedding cakes are one-off orders, so the bakery can tailor design and ingredients to each customer.",
+          figure: compareTables(
+            {
+              title: "Generic answer (weak)",
+              columns: ["Text", "Marks"],
+              rows: [["'Job production is flexible'", "Low — no case link"]],
+            },
+            {
+              title: "Applied answer (strong)",
+              columns: ["Text", "Marks"],
+              rows: [
+                [
+                  "'Job production lets the bakery customise each wedding cake to the couple's order'",
+                  "High — concept + case detail",
+                ],
+              ],
+            },
+            { caption: "Name the concept, then prove it with case facts." },
+          ),
         },
       },
       questions: [
@@ -643,6 +687,63 @@ export const lesson35: Lesson = {
               },
             ],
             finalAnswer: "Command words, timing, case application, evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u3-exam-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A student answers 'Discuss whether a business should relocate abroad' with only advantages. (a) What does the command word 'discuss' require that this answer lacks? (b) Rewrite the plan using the figure — what sections should the answer contain?",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Command word", "Required answer shape"],
+            [
+              ["Describe", "State features only"],
+              ["Explain", "Features + reasons"],
+              ["Discuss", "More than one side — for AND against"],
+              ["Evaluate", "Weigh evidence + reach judgement"],
+            ],
+            { title: "Command words" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Discuss",
+                statement: "Present more than one side of the argument.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "'Discuss' requires examining more than one side — the answer gives only advantages, missing the disadvantages and balanced treatment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A complete answer needs: introduction/thesis, advantages of relocating abroad (lower costs, new markets), disadvantages (distance from customers, cultural barriers, logistics), and a balanced conclusion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Each point should apply to the specific business in the case, not generic theory.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A strong conclusion weighs the evidence and reaches a justified judgement — required even though 'discuss' is less demanding than 'evaluate'.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Needs both sides + judgement; structure: intro, advantages, disadvantages, conclusion.",
+            commonErrors: [
+              "Treating 'discuss' like 'describe' — one-sided answers lose marks.",
+            ],
           },
         },
       ],

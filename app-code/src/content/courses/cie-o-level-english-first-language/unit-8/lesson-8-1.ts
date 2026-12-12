@@ -427,7 +427,8 @@ export const lesson181: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Leaving time for harder questions preserves options.",
+                reasoning:
+                  "Leaving time for harder questions preserves options.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -477,9 +478,10 @@ export const lesson181: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "**(d)** It prevents running out of time mid-answer",
-            commonErrors: ["Deciding time allocation reactively, question by question."],
+            finalAnswer: "**(d)** It prevents running out of time mid-answer",
+            commonErrors: [
+              "Deciding time allocation reactively, question by question.",
+            ],
           },
         },
         {
@@ -525,7 +527,8 @@ export const lesson181: Lesson = {
               {
                 kind: "skill",
                 name: "Time budgeting",
-                statement: "Marks roughly correspond to time needed — about one minute per mark.",
+                statement:
+                  "Marks roughly correspond to time needed — about one minute per mark.",
               },
             ],
             steps: [
@@ -543,7 +546,9 @@ export const lesson181: Lesson = {
               },
             ],
             finalAnswer: "1.35",
-            commonErrors: ["Dividing the full 90 minutes by 60 instead of the writing time."],
+            commonErrors: [
+              "Dividing the full 90 minutes by 60 instead of the writing time.",
+            ],
           },
         },
         {
@@ -585,7 +590,9 @@ export const lesson181: Lesson = {
               },
             ],
             finalAnswer: "27",
-            commonErrors: ["Giving the 30-mark question 30 minutes without adjusting for the reserve."],
+            commonErrors: [
+              "Giving the 30-mark question 30 minutes without adjusting for the reserve.",
+            ],
           },
         },
         {
@@ -605,7 +612,8 @@ export const lesson181: Lesson = {
             ],
             steps: [
               {
-                reasoning: "You can secure easier marks first and build momentum.",
+                reasoning:
+                  "You can secure easier marks first and build momentum.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -618,7 +626,9 @@ export const lesson181: Lesson = {
             ],
             finalAnswer:
               "A suitable order secures marks early and protects time for harder questions.",
-            commonErrors: ["Assuming the paper must be answered top to bottom."],
+            commonErrors: [
+              "Assuming the paper must be answered top to bottom.",
+            ],
           },
         },
         {
@@ -759,18 +769,22 @@ export const lesson181: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Each essay budget includes planning and proofreading.",
+                reasoning:
+                  "Each essay budget includes planning and proofreading.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Total accounts for all 110 minutes with no time left over.",
+                reasoning:
+                  "Total accounts for all 110 minutes with no time left over.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer: "~27-28 minutes per essay after reserving 10 minutes.",
-            commonErrors: ["Forgetting the reserve leaves 110, not 120, minutes."],
+            commonErrors: [
+              "Forgetting the reserve leaves 110, not 120, minutes.",
+            ],
           },
         },
       ],
@@ -1131,7 +1145,8 @@ export const lesson181: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Marks are awarded per part against its own criteria.",
+                reasoning:
+                  "Marks are awarded per part against its own criteria.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1180,7 +1195,9 @@ export const lesson181: Lesson = {
               },
             ],
             finalAnswer: "**(c)** How much detail is expected",
-            commonErrors: ["Ignoring the marks and writing equal-length answers."],
+            commonErrors: [
+              "Ignoring the marks and writing equal-length answers.",
+            ],
           },
         },
         {
@@ -1222,7 +1239,9 @@ export const lesson181: Lesson = {
               },
             ],
             finalAnswer: "**(d)** Similarities and differences",
-            commonErrors: ["Describing each character separately without linking."],
+            commonErrors: [
+              "Describing each character separately without linking.",
+            ],
           },
         },
         {
@@ -1320,7 +1339,9 @@ export const lesson181: Lesson = {
               },
             ],
             finalAnswer: "0.8",
-            commonErrors: ["Forgetting to subtract the reserve before dividing."],
+            commonErrors: [
+              "Forgetting to subtract the reserve before dividing.",
+            ],
           },
         },
         {
@@ -1340,7 +1361,8 @@ export const lesson181: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The markscheme credits specific accurate points only.",
+                reasoning:
+                  "The markscheme credits specific accurate points only.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1389,8 +1411,7 @@ export const lesson181: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "Intro + developed PEE-style paragraphs + conclusion.",
+            finalAnswer: "Intro + developed PEE-style paragraphs + conclusion.",
             commonErrors: ["Listing points without development."],
           },
         },
@@ -1411,7 +1432,8 @@ export const lesson181: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Later parts often reuse material or context from earlier parts.",
+                reasoning:
+                  "Later parts often reuse material or context from earlier parts.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1468,7 +1490,9 @@ export const lesson181: Lesson = {
             ],
             finalAnswer:
               "Describe gives features; evaluate weighs and judges effectiveness.",
-            commonErrors: ["Writing a description when evaluation is required."],
+            commonErrors: [
+              "Writing a description when evaluation is required.",
+            ],
           },
         },
         {
@@ -1503,8 +1527,7 @@ export const lesson181: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning:
-                  "Time mirrors marks — roughly one minute per mark.",
+                reasoning: "Time mirrors marks — roughly one minute per mark.",
                 marks: 1,
                 markCode: "AO3",
               },

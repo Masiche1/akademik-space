@@ -462,7 +462,10 @@ export const lesson43: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Cost, Reliability, Age, Appearance, Popularity" },
+              {
+                id: "a",
+                text: "Cost, Reliability, Age, Appearance, Popularity",
+              },
               { id: "b", text: "Nothing — it's a myth" },
               {
                 id: "c",
@@ -481,9 +484,15 @@ export const lesson43: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "CRAAP = Currency, Relevance, Authority, Accuracy, Purpose.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "CRAAP = Currency, Relevance, Authority, Accuracy, Purpose.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(c)** Currency, Relevance, Authority, Accuracy, Purpose",
+            finalAnswer:
+              "**(c)** Currency, Relevance, Authority, Accuracy, Purpose",
             commonErrors: ["Misremembering the letters."],
           },
         },
@@ -587,7 +596,8 @@ export const lesson43: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "e.g. ice cream sales correlate with drowning — heat is the common cause.",
+                reasoning:
+                  "e.g. ice cream sales correlate with drowning — heat is the common cause.",
                 marks: 1,
                 markCode: "M",
               },
@@ -618,29 +628,35 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Purpose/funding creates conflict of interest — bias risk.",
+                reasoning:
+                  "Purpose/funding creates conflict of interest — bias risk.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Check methodology: sample size, wording, representativeness.",
+                reasoning:
+                  "Check methodology: sample size, wording, representativeness.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Corroborate with independent polls before trusting.",
+                reasoning:
+                  "Corroborate with independent polls before trusting.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: treat as unverified until independently confirmed.",
+                reasoning:
+                  "Judgement: treat as unverified until independently confirmed.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "High bias risk from funder; verify methodology and corroborate with independent sources before relying on it.",
-            commonErrors: ["Accepting the statistic without checking provenance."],
+            commonErrors: [
+              "Accepting the statistic without checking provenance.",
+            ],
           },
         },
       ],
@@ -1081,7 +1097,12 @@ export const lesson43: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Balanced judgement weighs both sides then qualifies.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Balanced judgement weighs both sides then qualifies.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Position + counter-evidence + qualification",
             commonErrors: ["Confusing balance with refusing to commit."],
@@ -1108,7 +1129,8 @@ export const lesson43: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Reveals distributional effects and likely supporters/opponents.",
+                reasoning:
+                  "Reveals distributional effects and likely supporters/opponents.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1135,9 +1157,7 @@ export const lesson43: Lesson = {
                 statement: "Covered/total x 100.",
               },
             ],
-            steps: [
-              { reasoning: "3/4 x 100 = 75%.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "3/4 x 100 = 75%.", marks: 1, markCode: "A" }],
             finalAnswer: "75%",
             commonErrors: ["Missing that 25% is excluded."],
           },
@@ -1160,7 +1180,11 @@ export const lesson43: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "10 - 25 = -$15m net cost.", marks: 1, markCode: "A" },
+              {
+                reasoning: "10 - 25 = -$15m net cost.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "-$15 million",
             commonErrors: ["Ignoring the time dimension."],
@@ -1182,17 +1206,20 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Intended effects are planned; unintended are side effects.",
+                reasoning:
+                  "Intended effects are planned; unintended are side effects.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. congestion charge reduces centre traffic but shifts pollution to residential streets.",
+                reasoning:
+                  "e.g. congestion charge reduces centre traffic but shifts pollution to residential streets.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Ignoring unintended effects overstates policy success.",
+                reasoning:
+                  "Ignoring unintended effects overstates policy success.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1218,29 +1245,35 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Position: aggregate gains are real — trade, technology, incomes.",
+                reasoning:
+                  "Position: aggregate gains are real — trade, technology, incomes.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Counter-evidence: uneven gains; losers in rich and poor countries.",
+                reasoning:
+                  "Counter-evidence: uneven gains; losers in rich and poor countries.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Weighs: benefits depend on adjustment policies and governance.",
+                reasoning:
+                  "Weighs: benefits depend on adjustment policies and governance.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Qualified conclusion: 'on balance, only with redistribution'.",
+                reasoning:
+                  "Qualified conclusion: 'on balance, only with redistribution'.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Globalisation raises aggregate incomes but benefits are uneven; net positive only with policies supporting losers.",
-            commonErrors: ["Absolute claims ('everyone benefits') without qualification."],
+            commonErrors: [
+              "Absolute claims ('everyone benefits') without qualification.",
+            ],
           },
         },
       ],

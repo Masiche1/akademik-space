@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure, objectGroupsFigure } from "../figures.ts";
 
 export const lesson52: Lesson = {
   id: "edpm1-u5-lesson-5-2",
@@ -38,6 +39,12 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore doubling, halving and counting patterns as part of number bonds and quick recall. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: numberLineFigure({
+              from: 2,
+              to: 10,
+              step: 2,
+              caption: "Doubling makes the 2 times table: 2, 4, 6, 8, 10.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -199,6 +206,41 @@ export const lesson52: Lesson = {
             finalAnswer: "**(c)** 5",
           },
         },
+        {
+          id: "edpm1-u5-l2c1q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows 2 groups of 6 counters. This is the same as doubling 6. What is double 6?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 6, label: "6" },
+              { count: 6, label: "6" },
+            ],
+            perRow: 10,
+            caption: "Double 6 = 6 + 6 = 12.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Double 6", answer: 12 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Doubling",
+                statement: "Double = add the number to itself.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "6 + 6 = 12, or 2 × 6 = 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "12",
+          },
+        },
       ],
     },
     {
@@ -211,6 +253,12 @@ export const lesson52: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore doubling, halving and counting patterns as part of number bonds and quick recall. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: numberLineFigure({
+              from: 2,
+              to: 10,
+              step: 2,
+              caption: "Doubling makes the 2 times table: 2, 4, 6, 8, 10.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -375,6 +423,41 @@ export const lesson52: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Put it in order",
+          },
+        },
+        {
+          id: "edpm1-u5-l2c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows 14 counters. If they are shared equally between 2 children, how many counters does each child get? This is halving 14.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 7, label: "child 1" },
+              { count: 7, label: "child 2" },
+            ],
+            perRow: 10,
+            caption: "14 shared equally: 7 and 7.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Half of 14", answer: 7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Halving",
+                statement: "Half = share equally into 2 groups.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "14 ÷ 2 = 7. Each child gets 7 counters.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "7",
           },
         },
       ],

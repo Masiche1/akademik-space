@@ -47,10 +47,41 @@ export const lesson11: Lesson = {
           {
             heading: "Laws of logarithms",
             body: "For positive $x$ and $y$: $\\log_a(xy)=\\log_a x+\\log_a y$, $\\log_a\\left(\\frac{x}{y}\\right)=\\log_a x-\\log_a y$ and $\\log_a(x^m)=m\\log_a x$. When a logarithmic equation is solved, always check that every logarithm is of a positive number, because a solution can be spurious. In IB notation $\\log x$ means $\\log_{10}x$.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Laws of logarithms",
+                  columns: ["Law", "Statement"],
+                  rows: [
+                    ["Product", "$\\log_a(xy)=\\log_a x+\\log_a y$"],
+                    [
+                      "Quotient",
+                      "$\\log_a\\left(\\frac{x}{y}\\right)=\\log_a x-\\log_a y$",
+                    ],
+                    ["Power", "$\\log_a(x^m)=m\\log_a x$"],
+                    ["Definition", "$\\log_a b=c \\iff a^c=b$, with $b>0$"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Arithmetic with $a+bi$",
             body: "Add and subtract the real and imaginary parts separately. Multiply by expanding brackets and replacing $i^2$ with $-1$. To divide, multiply numerator and denominator by the conjugate of the denominator, so that the denominator becomes the real number $c^2+d^2$. Complex numbers appear in engineering: the impedance of an electrical circuit is $Z=R+iX$ ohms, where $R$ is resistance and $X$ is reactance.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-5, 5], y: [-4, 5] },
+              grid: true,
+              axes: true,
+              elements: [
+                { t: "point", at: [3, 4], label: "$3+4i$" },
+                { t: "point", at: [-2, 1], label: "$-2+i$" },
+                { t: "point", at: [1, -3], label: "$1-3i$" },
+              ],
+              caption:
+                "On an Argand diagram, $a+bi$ is plotted at the point $(a,b)$.",
+            },
           },
         ],
         keyFormulas: [
@@ -68,6 +99,14 @@ export const lesson11: Lesson = {
           problem: "Find $\\dfrac{4+3i}{1+2i}$ in the form $a+bi$.",
           solution:
             "Multiply top and bottom by $1-2i$. The denominator becomes $1^2+2^2=5$. The numerator is $(4+3i)(1-2i)=4-8i+3i-6i^2=10-5i$. So the quotient is $\\frac{10-5i}{5}=2-i$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3, 3], y: [-3, 3] },
+            grid: true,
+            axes: true,
+            elements: [{ t: "point", at: [2, -1], label: "$2-i$" }],
+            caption: "The quotient $2-i$ plotted on the Argand diagram.",
+          },
         },
       },
       questions: [
@@ -902,6 +941,109 @@ export const lesson11: Lesson = {
             ],
           },
         },
+        {
+          id: "aihl-u1-complex-cartesian-q15",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 3,
+          stem: "The Argand diagram shows the complex numbers $z_1=2+i$ and $z_2=1-i$. Find $z_1+z_2$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 4], y: [-3, 3] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [2, 1], label: "$z_1$" },
+              { t: "point", at: [1, -1], label: "$z_2$" },
+            ],
+            caption: "Points on the Argand diagram.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Real part", answer: 3 },
+              { label: "Imaginary part", answer: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Cartesian form",
+                statement:
+                  "Add real parts to real parts and imaginary parts to imaginary parts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the coordinates of each point from the diagram.",
+                working: "z_1=2+i,\\quad z_2=1-i",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Add the real parts and the imaginary parts separately.",
+                working: "(2+1)+(1-1)i=3+0i",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "State the sum in Cartesian form.",
+                working: "z_1+z_2=3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$z_1+z_2=3$",
+            commonErrors: [
+              "Subtracting instead of adding the imaginary parts.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-complex-cartesian-q16",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 1,
+          stem: "The table shows values of $y=\\log_2 x$ for selected values of $x$. For which value of $x$ is $y=3$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "$y=\\log_2 x$",
+                columns: ["$x$", "$y$"],
+                rows: [
+                  ["2", "1"],
+                  ["4", "2"],
+                  ["8", "3"],
+                  ["16", "4"],
+                ],
+              },
+            ],
+          },
+          response: { type: "numeric", parts: [{ label: "$x$", answer: 8 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Logarithm",
+                statement: "$\\log_a b=c \\iff a^c=b$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the table: the row with $y=3$ gives $x=8$.",
+                working: "x=8",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "$x=8$",
+            commonErrors: ["Answering $y=3$ instead of the corresponding $x$."],
+          },
+        },
       ],
     },
     {
@@ -914,6 +1056,38 @@ export const lesson11: Lesson = {
           {
             heading: "Polar and Euler forms",
             body: "A complex number $z=a+bi$ has modulus $r=\\sqrt{a^2+b^2}$ and argument $\\theta$ with $\\tan\\theta=\\frac{b}{a}$, chosen in the correct quadrant. Then $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. To convert back use $a=r\\cos\\theta$ and $b=r\\sin\\theta$. The GDC works in radians for the argument unless stated otherwise.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 5], y: [-1, 4] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "O",
+                  labelOffset: [0.3, -0.4],
+                },
+                { t: "segment", from: [0, 0], to: [3, 2] },
+                { t: "point", at: [3, 2], label: "$z$" },
+                {
+                  t: "angle",
+                  at: [0, 0],
+                  from: [1, 0],
+                  to: [3, 2],
+                  radius: 0.9,
+                  label: "$\\theta$",
+                },
+                {
+                  t: "label",
+                  at: [1.4, 1],
+                  text: "$r$",
+                  offset: [0.4, 0.3],
+                },
+              ],
+              caption:
+                "$z=re^{i\\theta}$: $r=|z|$ is the modulus and $\\theta$ the argument.",
+            },
           },
           {
             heading: "Adding sinusoids",
@@ -935,6 +1109,33 @@ export const lesson11: Lesson = {
           problem: "Write $1+i$ in the form $re^{i\\theta}$.",
           solution:
             "The modulus is $r=\\sqrt{1^2+1^2}=\\sqrt2$. The point $(1,1)$ lies in the first quadrant with $\\tan\\theta=1$, so $\\theta=\\frac{\\pi}{4}$. Hence $1+i=\\sqrt2\\,e^{i\\pi/4}$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 3], y: [-1, 3] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.4] },
+              { t: "segment", from: [0, 0], to: [1, 1] },
+              { t: "point", at: [1, 1], label: "$1+i$" },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [1, 0],
+                to: [1, 1],
+                radius: 0.8,
+                label: "$\\frac{\\pi}{4}$",
+              },
+              {
+                t: "label",
+                at: [0.6, 0.7],
+                text: "$\\sqrt2$",
+                offset: [0.3, 0.3],
+              },
+            ],
+            caption:
+              "$r=\\sqrt2$ and $\\theta=\\frac{\\pi}{4}$ on the Argand diagram.",
+          },
         },
       },
       questions: [
@@ -1666,6 +1867,146 @@ export const lesson11: Lesson = {
               "(a) $w_1=2$, $w_2=1+\\sqrt3\\,i$ (b) $R=2\\sqrt3\\approx3.46$, $\\alpha\\approx0.524$ (c) $I_1+I_2=2\\sqrt3\\cos(50\\pi t+0.524)$",
             commonErrors: [
               "Adding amplitudes $2+2=4$ instead of adding complex amplitudes.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-polar-exponential-q13",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The Argand diagram shows the complex number $z$ with $|z|=2$ and argument $\\theta=\\frac{2\\pi}{3}$. Write $z$ in the form $a+bi$, giving $b$ to 3 significant figures.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3, 3], y: [-1, 3] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [0, 0], label: "O", labelOffset: [0.3, -0.4] },
+              { t: "segment", from: [0, 0], to: [-1, 1.73] },
+              { t: "point", at: [-1, 1.73], label: "$z$" },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [1, 0],
+                to: [-1, 1.73],
+                radius: 0.9,
+                label: "$\\theta$",
+              },
+              {
+                t: "label",
+                at: [-0.7, 0.8],
+                text: "$2$",
+                offset: [-0.4, 0.3],
+              },
+            ],
+            caption: "$z=2e^{2\\pi i/3}$ on the Argand diagram.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Real part $a$", answer: -1 },
+              { label: "Imaginary part $b$", answer: 1.73, tolerance: 0.005 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Euler's formula",
+                statement: "$re^{i\\theta}=r\\cos\\theta+ir\\sin\\theta$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Apply Euler's formula with $r=2$ and $\\theta=\\frac{2\\pi}{3}$.",
+                working: "z=2\\cos\\frac{2\\pi}{3}+2i\\sin\\frac{2\\pi}{3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\cos\\frac{2\\pi}{3}=-\\frac12$.",
+                working: "a=2\\times\\left(-\\frac12\\right)=-1",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "$\\sin\\frac{2\\pi}{3}=\\frac{\\sqrt3}{2}$, so $b=\\sqrt3\\approx1.73$.",
+                working: "b=2\\times\\frac{\\sqrt3}{2}=\\sqrt3\\approx1.73",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$z=-1+1.73i$ (exactly $-1+\\sqrt3\\,i$)",
+            commonErrors: [
+              "Using $\\cos\\frac{2\\pi}{3}=+\\frac12$ — the angle is in quadrant II so cosine is negative.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u1-polar-exponential-q14",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "Two currents $I_1=5\\cos(\\omega t)$ and $I_2=12\\cos\\left(\\omega t+\\frac{\\pi}{2}\\right)$ amperes are represented by their complex amplitudes. The table gives each amplitude and phase. Find the amplitude of the total current $I_1+I_2$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Complex amplitudes",
+                columns: ["Current", "Amplitude $A$", "Phase $\\phi$"],
+                rows: [
+                  ["$I_1=5\\cos(\\omega t)$", "5", "$0$"],
+                  [
+                    "$I_2=12\\cos\\left(\\omega t+\\frac{\\pi}{2}\\right)$",
+                    "12",
+                    "$\\frac{\\pi}{2}$",
+                  ],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Amplitude", answer: 13, unit: "A" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Phasor addition",
+                statement:
+                  "Sinusoids of equal frequency add by adding their complex amplitudes $Ae^{i\\phi}$; the modulus of the sum is the new amplitude.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the table, $w_1=5$ and $w_2=12e^{i\\pi/2}=12i$.",
+                working: "w_1=5,\\quad w_2=12i",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Add the amplitudes as complex numbers; do not add 5 and 12 directly.",
+                working: "w_1+w_2=5+12i",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The amplitude is the modulus of the sum: $\\sqrt{5^2+12^2}=\\sqrt{169}=13$ amperes.",
+                working: "R=\\sqrt{25+144}=13",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$13$ amperes",
+            commonErrors: [
+              "Adding the amplitudes $5+12=17$ instead of adding complex amplitudes.",
             ],
           },
         },

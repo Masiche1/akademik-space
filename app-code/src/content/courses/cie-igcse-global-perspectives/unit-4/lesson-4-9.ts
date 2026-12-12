@@ -405,9 +405,14 @@ export const lesson49: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Concern for those not yet born.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Concern for those not yet born.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** Fairness between current and future generations",
+            finalAnswer:
+              "**(d)** Fairness between current and future generations",
             commonErrors: ["Confusing with intragenerational equity."],
           },
         },
@@ -432,7 +437,8 @@ export const lesson49: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Applied to climate, GMOs, AI — shifts burden of proof.",
+                reasoning:
+                  "Applied to climate, GMOs, AI — shifts burden of proof.",
                 marks: 1,
                 markCode: "A",
               },
@@ -506,17 +512,20 @@ export const lesson49: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Utilitarian: weighs aggregate welfare — may accept the sacrifice.",
+                reasoning:
+                  "Utilitarian: weighs aggregate welfare — may accept the sacrifice.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Rights-based: basic rights can't be traded away regardless of majority benefit.",
+                reasoning:
+                  "Rights-based: basic rights can't be traded away regardless of majority benefit.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: frameworks disagree — real tension in climate justice.",
+                reasoning:
+                  "Judgement: frameworks disagree — real tension in climate justice.",
                 marks: 1,
                 markCode: "A",
               },
@@ -542,29 +551,35 @@ export const lesson49: Lesson = {
             ],
             steps: [
               {
-                reasoning: "For: sends market signals, raises awareness, empowers individuals.",
+                reasoning:
+                  "For: sends market signals, raises awareness, empowers individuals.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: limited reach, 'tokenism', can't fix structural causes.",
+                reasoning:
+                  "Against: limited reach, 'tokenism', can't fix structural causes.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Complicating: greenwashing and unequal capacity to choose.",
+                reasoning:
+                  "Complicating: greenwashing and unequal capacity to choose.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: useful supplement, not a substitute for systemic change.",
+                reasoning:
+                  "Judgement: useful supplement, not a substitute for systemic change.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Ethical consumerism helps raise awareness and shift markets but is limited by reach and structural causes; it complements rather than replaces systemic solutions.",
-            commonErrors: ["Overstating individual agency or dismissing it entirely."],
+            commonErrors: [
+              "Overstating individual agency or dismissing it entirely.",
+            ],
           },
         },
       ],
@@ -971,7 +986,11 @@ export const lesson49: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "The standard high-scoring structure.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The standard high-scoring structure.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Identify→analyse→evaluate→conclude",
             commonErrors: ["Skipping evaluation entirely."],
@@ -1036,9 +1055,7 @@ export const lesson49: Lesson = {
                 statement: "Equal share of exam time.",
               },
             ],
-            steps: [
-              { reasoning: "1/4 = 25% each.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "1/4 = 25% each.", marks: 1, markCode: "A" }],
             finalAnswer: "25%",
             commonErrors: ["Over-investing in one question."],
           },
@@ -1060,9 +1077,7 @@ export const lesson49: Lesson = {
                 statement: "Addressed/required x 100.",
               },
             ],
-            steps: [
-              { reasoning: "4/5 x 100 = 80%.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "4/5 x 100 = 80%.", marks: 1, markCode: "A" }],
             finalAnswer: "80%",
             commonErrors: ["Missing one required part loses marks."],
           },
@@ -1083,17 +1098,20 @@ export const lesson49: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Generic phrases are vague generalities — low marks.",
+                reasoning:
+                  "Generic phrases are vague generalities — low marks.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Naming groups enables analysis of differing impacts.",
+                reasoning:
+                  "Naming groups enables analysis of differing impacts.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. 'low-income coastal communities' vs 'fossil fuel workers'.",
+                reasoning:
+                  "e.g. 'low-income coastal communities' vs 'fossil fuel workers'.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1119,22 +1137,26 @@ export const lesson49: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Add evidence: aid can fund health/education/infrastructure.",
+                reasoning:
+                  "Add evidence: aid can fund health/education/infrastructure.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Add counter: tied aid, corruption, dependency limit impact.",
+                reasoning:
+                  "Add counter: tied aid, corruption, dependency limit impact.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Weigh: effectiveness depends on governance and design.",
+                reasoning:
+                  "Weigh: effectiveness depends on governance and design.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Qualified judgement: 'aid helps but is not sufficient alone'.",
+                reasoning:
+                  "Qualified judgement: 'aid helps but is not sufficient alone'.",
                 marks: 1,
                 markCode: "A",
               },

@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "myl1u2",
   code: "2",
   title: "Language Rules and Words",
-  description: "Build sentences and use punctuation correctly, learn new words and their meanings, and write and read dialogue with direct speech.",
+  description:
+    "Build sentences and use punctuation correctly, learn new words and their meanings, and write and read dialogue with direct speech.",
   lessons: [lesson21, lesson22, lesson23],
 };

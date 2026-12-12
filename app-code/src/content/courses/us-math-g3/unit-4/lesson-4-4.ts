@@ -26,6 +26,22 @@ export const lesson44: Lesson = {
           {
             heading: "Choose the operation",
             body: "Look for **keywords**: 'each', 'per', 'every' -> multiply; 'share', 'split', 'left', 'remaining' -> divide or subtract; 'total', 'altogether' -> add.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Operation clues",
+                  columns: ["Words in the problem", "Operation"],
+                  rows: [
+                    ["each, in all, total, altogether", "Multiply"],
+                    ["share, equal groups, per, into", "Divide"],
+                    ["left over, remain, difference", "Subtract"],
+                    ["combine, both, sum", "Add"],
+                  ],
+                },
+              ],
+              caption: "The words tell you which operation to use.",
+            },
           },
           {
             heading: "Draw or act it out",
@@ -36,8 +52,30 @@ export const lesson44: Lesson = {
           { name: "Choose operation", statement: "Keywords -> operation." },
         ],
         workedExample: {
-          problem: "'There are 5 bags with 8 marbles each. How many marbles in all?' Which operation?",
+          problem:
+            "'There are 5 bags with 8 marbles each. How many marbles in all?' Which operation?",
           solution: "'Each' and 'in all' -> **multiply**: $5 \\times 8 = 40$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Choosing the operation",
+                columns: ["Problem", "Operation", "Answer"],
+                rows: [
+                  [
+                    "5 bags with 8 marbles each — how many in all?",
+                    "Multiply",
+                    "$5 \\times 8 = 40$",
+                  ],
+                  [
+                    "40 marbles shared into 5 bags — how many each?",
+                    "Divide",
+                    "$40 \\div 5 = 8$",
+                  ],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -47,47 +85,45 @@ export const lesson44: Lesson = {
           totalMarks: 1,
           stem: "'5 bags with 8 marbles each. How many in all?' Which operation?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "divide"
-                    },
-                    {
-                              "id": "b",
-                              "text": "multiply"
-                    },
-                    {
-                              "id": "c",
-                              "text": "subtract"
-                    },
-                    {
-                              "id": "d",
-                              "text": "add"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "divide",
+              },
+              {
+                id: "b",
+                text: "multiply",
+              },
+              {
+                id: "c",
+                text: "subtract",
+              },
+              {
+                id: "d",
+                text: "add",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "'Each' + 'in all' = multiply."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Each' + 'in all' = multiply.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "multiply",
-          "commonErrors": [
-                    "Wrong operation."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "'Each' + 'in all' = multiply.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Each' + 'in all' = multiply.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "multiply",
+            commonErrors: ["Wrong operation."],
+          },
         },
         {
           id: "m3-u4-problem-strategies-q2",
@@ -95,47 +131,45 @@ export const lesson44: Lesson = {
           totalMarks: 1,
           stem: "'48 students share into groups of 6. How many groups?' Which operation?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "multiply"
-                    },
-                    {
-                              "id": "b",
-                              "text": "divide"
-                    },
-                    {
-                              "id": "c",
-                              "text": "add"
-                    },
-                    {
-                              "id": "d",
-                              "text": "subtract"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "multiply",
+              },
+              {
+                id: "b",
+                text: "divide",
+              },
+              {
+                id: "c",
+                text: "add",
+              },
+              {
+                id: "d",
+                text: "subtract",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "'Share' + 'groups' = divide."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Share' + 'groups' = divide.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "divide",
-          "commonErrors": [
-                    "Wrong operation."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "'Share' + 'groups' = divide.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Share' + 'groups' = divide.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "divide",
+            commonErrors: ["Wrong operation."],
+          },
         },
         {
           id: "m3-u4-problem-strategies-q3",
@@ -143,34 +177,32 @@ export const lesson44: Lesson = {
           totalMarks: 1,
           stem: "'There are 6 boxes of 10 pencils. How many pencils in all?'",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Answer",
-                              "answer": 60
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Answer",
+                answer: 60,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "reasoning",
-                              "statement": "6 x 10 = 60."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "60",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "60",
-          "commonErrors": [
-                    "Wrong answer."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "reasoning",
+                statement: "6 x 10 = 60.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "60",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "60",
+            commonErrors: ["Wrong answer."],
+          },
         },
         {
           id: "m3-u4-problem-strategies-q4",
@@ -178,34 +210,32 @@ export const lesson44: Lesson = {
           totalMarks: 1,
           stem: "'40 candies are shared among 8 children. How many each?'",
           response: {
-          "type": "numeric",
-          "parts": [
-                    {
-                              "label": "Answer",
-                              "answer": 5
-                    }
-          ]
-},
+            type: "numeric",
+            parts: [
+              {
+                label: "Answer",
+                answer: 5,
+              },
+            ],
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "reasoning",
-                              "statement": "40 / 8 = 5."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "5",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "5",
-          "commonErrors": [
-                    "Wrong answer."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "reasoning",
+                statement: "40 / 8 = 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Wrong answer."],
+          },
         },
         {
           id: "m3-u4-problem-strategies-q5",
@@ -213,178 +243,793 @@ export const lesson44: Lesson = {
           totalMarks: 2,
           stem: "Solve two problems: one multiplication, one division. Explain which operation you chose for each.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Strategies",
-                              "statement": "Choose correct operations."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Solves multiplication.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    },
-                    {
-                              "reasoning": "Solves division.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    }
-          ],
-          "finalAnswer": "**e.g., '6 x 8 = 48; 48 / 6 = 8'**",
-          "commonErrors": [
-                    "Wrong operations.",
-                    "No explanation."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Strategies",
+                statement: "Choose correct operations.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Solves multiplication.",
+                marks: 1,
+                markCode: "M1",
+              },
+              {
+                reasoning: "Solves division.",
+                marks: 1,
+                markCode: "M1",
+              },
+            ],
+            finalAnswer: "**e.g., '6 x 8 = 48; 48 / 6 = 8'**",
+            commonErrors: ["Wrong operations.", "No explanation."],
+          },
         },
         {
           id: "m3-u4-problem-strategies-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Strategy\" mean?",
+          stem: 'What does the word "Strategy" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Words that signal operation."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Way to solve."
-                    },
-                    {
-                              "id": "c",
-                              "text": "All together."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Per group."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Words that signal operation.",
+              },
+              {
+                id: "b",
+                text: "Way to solve.",
+              },
+              {
+                id: "c",
+                text: "All together.",
+              },
+              {
+                id: "d",
+                text: "Per group.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Strategy\" means Way to solve."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Strategy\" means Way to solve.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Strategy** = Way to solve.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Strategy" means Way to solve.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Strategy" means Way to solve.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Strategy** = Way to solve.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u4-problem-strategies-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Keywords\" mean?",
+          stem: 'What does the word "Keywords" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "All together."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Per group."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Remaining."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Words that signal operation."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "All together.",
+              },
+              {
+                id: "b",
+                text: "Per group.",
+              },
+              {
+                id: "c",
+                text: "Remaining.",
+              },
+              {
+                id: "d",
+                text: "Words that signal operation.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Keywords\" means Words that signal operation."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Keywords\" means Words that signal operation.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Keywords** = Words that signal operation.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Keywords" means Words that signal operation.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Keywords" means Words that signal operation.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Keywords** = Words that signal operation.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "m3-u4-problem-strategies-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Total\" mean?",
+          stem: 'What does the word "Total" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Per group."
-                    },
-                    {
-                              "id": "b",
-                              "text": "All together."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Remaining."
-                    },
-                    {
-                              "id": "d",
-                              "text": "How many sets."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Per group.",
+              },
+              {
+                id: "b",
+                text: "All together.",
+              },
+              {
+                id: "c",
+                text: "Remaining.",
+              },
+              {
+                id: "d",
+                text: "How many sets.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Total\" means All together."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Total\" means All together.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Total** = All together.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Total" means All together.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Total" means All together.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Total** = All together.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "m3-u4-problem-strategies-qf1",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table describes a problem. Which operation should you use?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Problem",
+                columns: ["Situation"],
+                rows: [
+                  [
+                    "A farmer has 6 rows of apple trees with 9 trees in each row. How many apple trees are there?",
+                  ],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Add: $6 + 9$" },
+              { id: "b", text: "Subtract: $9 - 6$" },
+              { id: "c", text: "Multiply: $6 \\times 9$" },
+              { id: "d", text: "Divide: $54 \\div 9$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "context",
+                name: "Choosing the operation",
+                statement:
+                  "'Each row' and 'in each row' means equal groups — multiply.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "6 groups of 9 trees: $6 \\times 9 = 54$.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Multiply: $6 \\times 9$",
+            commonErrors: [
+              "Choosing division because 'rows' sounds like sharing.",
+            ],
+          },
+        },
+        {
+          id: "m3-u4-problem-strategies-qf2",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The array shows 8 rows of 6 eggs. A recipe needs 8 trays with 6 eggs each, plus 5 extra eggs. How many eggs are needed?",
+          figure: {
+            kind: "labeled",
+            view: { width: 302, height: 352 },
+            shapes: [
+              {
+                t: "rect",
+                x: 30,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 30,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 66,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 102,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 138,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 174,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 210,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 246,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 30,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-green)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 72,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 114,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-rose)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 156,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-violet)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 198,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-cyan)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "rect",
+                x: 240,
+                y: 282,
+                w: 37,
+                h: 31,
+                rx: 7,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+            ],
+            labels: [
+              { text: "8 rows", at: [8, 174], anchor: "middle" },
+              { text: "6 columns", at: [156, 334], anchor: "middle" },
+            ],
+            caption: "8 rows of 6, plus 5 more.",
+          },
+          response: { type: "numeric", parts: [{ label: "Eggs", answer: 53 }] },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Two-step word problem",
+                statement: "Multiply for the trays, then add the extra eggs.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$8 \\times 6 = 48$ eggs in trays.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "$48 + 5 = 53$ eggs.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "53",
+            commonErrors: [
+              "Multiplying 8 × 6 then forgetting the +5, or adding 8 + 6 first.",
+            ],
+          },
         },
       ],
     },

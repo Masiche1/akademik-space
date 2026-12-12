@@ -452,7 +452,11 @@ export const lesson51: Lesson = {
             steps: [
               { reasoning: "ΔTC = 900 − 800 = $100.", marks: 1, markCode: "M" },
               { reasoning: "ΔQ = 50 − 40 = 10.", marks: 1, markCode: "M" },
-              { reasoning: "MC = 100/10 = $10 per unit.", marks: 1, markCode: "A" },
+              {
+                reasoning: "MC = 100/10 = $10 per unit.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "MC = (900 − 800) ÷ (50 − 40) = $10 per unit.",
             commonErrors: ["Dividing TC by Q instead of ΔTC by ΔQ."],
@@ -474,7 +478,8 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Fixed: unchanged with output, e.g. rent; variable: changes, e.g. raw materials.",
+                reasoning:
+                  "Fixed: unchanged with output, e.g. rent; variable: changes, e.g. raw materials.",
                 marks: 1,
                 markCode: "M",
               },
@@ -505,7 +510,8 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Specialisation, bulk buying and spreading fixed costs lower unit costs.",
+                reasoning:
+                  "Specialisation, bulk buying and spreading fixed costs lower unit costs.",
                 marks: 1,
                 markCode: "M",
               },
@@ -520,8 +526,7 @@ export const lesson51: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Cost advantages of large-scale production lower AC",
+            finalAnswer: "Cost advantages of large-scale production lower AC",
             commonErrors: ["Confusing with diseconomies of scale."],
           },
         },
@@ -540,19 +545,27 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Low AC improves competitiveness and profit margins.", marks: 1, markCode: "M" },
               {
-                reasoning: "But profit maximisation requires producing where MR = MC, not minimum AC.",
+                reasoning:
+                  "Low AC improves competitiveness and profit margins.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Minimum AC may be at an output inconsistent with demand.",
+                reasoning:
+                  "But profit maximisation requires producing where MR = MC, not minimum AC.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Minimum AC may be at an output inconsistent with demand.",
                 marks: 1,
                 markCode: "A",
               },
               {
-                reasoning: "Quality, market share and long-run strategy may matter more.",
+                reasoning:
+                  "Quality, market share and long-run strategy may matter more.",
                 marks: 1,
                 markCode: "A",
               },
@@ -933,15 +946,18 @@ export const lesson51: Lesson = {
             steps: [
               { reasoning: "TR = 12×80 = $960.", marks: 1, markCode: "M" },
               { reasoning: "AR = 960/80 = $12.", marks: 1, markCode: "M" },
-              { reasoning: "Profit = 960−700 = $260.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Profit = 960−700 = $260.",
+                marks: 1,
+                markCode: "M",
+              },
               {
                 reasoning: "Positive profit above normal = supernormal.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "TR=$960, AR=$12, profit=$260 — supernormal.",
+            finalAnswer: "TR=$960, AR=$12, profit=$260 — supernormal.",
             commonErrors: ["Forgetting AR equals price."],
           },
         },
@@ -962,7 +978,11 @@ export const lesson51: Lesson = {
             steps: [
               { reasoning: "ΔTR = 560 − 450 = $110.", marks: 1, markCode: "M" },
               { reasoning: "ΔQ = 40 − 30 = 10.", marks: 1, markCode: "M" },
-              { reasoning: "MR = 110/10 = $11 per unit.", marks: 1, markCode: "A" },
+              {
+                reasoning: "MR = 110/10 = $11 per unit.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "MR = (560 − 450) ÷ (40 − 30) = $11 per unit.",
             commonErrors: ["Using AR instead of ΔTR ÷ ΔQ."],
@@ -989,7 +1009,8 @@ export const lesson51: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Normal profit = minimum needed to keep factors in current use (zero economic profit).",
+                reasoning:
+                  "Normal profit = minimum needed to keep factors in current use (zero economic profit).",
                 marks: 1,
                 markCode: "A",
               },
@@ -1015,7 +1036,8 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "To sell one more unit the firm must cut price on all units.",
+                reasoning:
+                  "To sell one more unit the firm must cut price on all units.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1025,13 +1047,13 @@ export const lesson51: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Therefore MR < AR = price; contrast with perfect competition where MR = price.",
+                reasoning:
+                  "Therefore MR < AR = price; contrast with perfect competition where MR = price.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Price cut applies to all units, so MR < price",
+            finalAnswer: "Price cut applies to all units, so MR < price",
             commonErrors: ["Assuming MR always equals price."],
           },
         },
@@ -1061,7 +1083,8 @@ export const lesson51: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "If P > AVC, producing covers variable costs and part of fixed costs — smaller loss than shutting down.",
+                reasoning:
+                  "If P > AVC, producing covers variable costs and part of fixed costs — smaller loss than shutting down.",
                 marks: 1,
                 markCode: "A",
               },

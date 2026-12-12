@@ -498,7 +498,10 @@ export const lesson241: Lesson = {
                 id: "b",
                 text: "To create a gap between narration and truth, generating dramatic irony",
               },
-              { id: "c", text: "To describe every character's thoughts equally" },
+              {
+                id: "c",
+                text: "To describe every character's thoughts equally",
+              },
               { id: "d", text: "To avoid using dialogue" },
             ],
             correctChoiceId: "b",
@@ -518,7 +521,8 @@ export const lesson241: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "**(b)** Creates dramatic irony via narration-truth gap",
+            finalAnswer:
+              "**(b)** Creates dramatic irony via narration-truth gap",
             commonErrors: ["Thinking unreliability is just an error."],
           },
         },
@@ -667,7 +671,8 @@ export const lesson241: Lesson = {
               {
                 kind: "technique",
                 name: "POV comparison",
-                statement: "First person=narrator character; limited=one consciousness.",
+                statement:
+                  "First person=narrator character; limited=one consciousness.",
               },
             ],
             steps: [
@@ -1068,7 +1073,8 @@ export const lesson241: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(a)** Demonstrate traits through action/dialogue/thought",
+            finalAnswer:
+              "**(a)** Demonstrate traits through action/dialogue/thought",
             commonErrors: ["Preferring direct description."],
           },
         },
@@ -1219,8 +1225,7 @@ export const lesson241: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(b)** Personality and mood through speech patterns",
+            finalAnswer: "**(b)** Personality and mood through speech patterns",
             commonErrors: ["Treating speech as plot information only."],
           },
         },
@@ -1266,8 +1271,7 @@ export const lesson241: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "**(b)** Deliberate contrast or symbolic fixed role",
+            finalAnswer: "**(b)** Deliberate contrast or symbolic fixed role",
             commonErrors: ["Assuming flatness is a flaw rather than a choice."],
           },
         },
@@ -1282,7 +1286,8 @@ export const lesson241: Lesson = {
               {
                 kind: "technique",
                 name: "Action",
-                statement: "What characters do under pressure reveals true traits.",
+                statement:
+                  "What characters do under pressure reveals true traits.",
               },
             ],
             steps: [
@@ -1299,7 +1304,9 @@ export const lesson241: Lesson = {
             ],
             finalAnswer:
               "Actions reveal how a character truly behaves, letting readers infer traits rather than being told them.",
-            commonErrors: ["Listing actions without explaining what they reveal."],
+            commonErrors: [
+              "Listing actions without explaining what they reveal.",
+            ],
           },
         },
         {
@@ -1323,7 +1330,8 @@ export const lesson241: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Indirect example: action/dialogue/thought shows trait.",
+                reasoning:
+                  "Indirect example: action/dialogue/thought shows trait.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1344,7 +1352,8 @@ export const lesson241: Lesson = {
               {
                 kind: "technique",
                 name: "Subtext",
-                statement: "Unsaid meaning often reveals true feelings/relationships.",
+                statement:
+                  "Unsaid meaning often reveals true feelings/relationships.",
               },
             ],
             steps: [
@@ -1381,7 +1390,8 @@ export const lesson241: Lesson = {
               {
                 kind: "technique",
                 name: "Character development",
-                statement: "Arcs — growth, fall, stasis — embody thematic concerns.",
+                statement:
+                  "Arcs — growth, fall, stasis — embody thematic concerns.",
               },
             ],
             steps: [
@@ -1413,7 +1423,11 @@ export const lesson241: Lesson = {
           totalMarks: 10,
           stem: "Characterisation methods.",
           parts: [
-            { label: "a", prompt: "Define indirect characterisation.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Define indirect characterisation.",
+              marks: 1,
+            },
             { label: "b", prompt: "What is 'subtext' in dialogue?", marks: 2 },
             {
               label: "c",
@@ -1422,7 +1436,8 @@ export const lesson241: Lesson = {
             },
             {
               label: "d",
-              prompt: "Analyse one character's development in a novel you have studied.",
+              prompt:
+                "Analyse one character's development in a novel you have studied.",
               marks: 4,
             },
           ],

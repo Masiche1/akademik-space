@@ -58,6 +58,21 @@ export const lesson61: Lesson = {
         workedExample: {
           problem: "Simplify $\\frac{(2^3)^2}{2^4}$.",
           solution: "$(2^3)^2 = 2^6$; $\\frac{2^6}{2^4} = 2^{6-4} = 2^2 = 4$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Apply the rules in turn",
+                columns: ["Step", "Rule", "Result"],
+                rows: [
+                  ["$(2^3)^2$", "Multiply exponents", "$2^6$"],
+                  ["$\\frac{2^6}{2^4}$", "Subtract exponents", "$2^2$"],
+                  ["Value", "", "$4$"],
+                ],
+              },
+            ],
+            caption: "Power of a power first, then the quotient rule.",
+          },
         },
       },
       questions: [
@@ -243,6 +258,114 @@ export const lesson61: Lesson = {
             commonErrors: ["In (d), mishandling negative exponents."],
           },
         },
+        {
+          id: "m8-u6-exponent-rules-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the exponent rules. Following the same rules, simplify $6^4 \\times 6^2 \\div 6^3$ and give its value.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Exponent rules",
+                columns: ["Operation", "Rule"],
+                rows: [
+                  ["Product", "$a^m \\times a^n = a^{m+n}$"],
+                  ["Quotient", "$\\frac{a^m}{a^n} = a^{m-n}$"],
+                ],
+              },
+            ],
+            caption: "Add exponents when multiplying, subtract when dividing.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: 216 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Product and quotient rules",
+                statement: "$a^m \\times a^n = a^{m+n}$; $\\frac{a^m}{a^n} = a^{m-n}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$6^{4+2-3} = 6^3 = 216$.",
+                working: "6^3 = 216",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the value.",
+                working: "216",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$216$",
+            commonErrors: [
+              "Multiplying exponents: $6^{24}$ or similar.",
+              "Forgetting to evaluate $6^3$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u6-exponent-rules-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows four expressions and their claimed simplifications. Which row is WRONG?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Claimed simplifications",
+                columns: ["Expression", "Claimed result"],
+                rows: [
+                  ["(a) $3^2 \\times 3^3$", "$3^5$"],
+                  ["(b) $\\frac{2^8}{2^3}$", "$2^5$"],
+                  ["(c) $(4^2)^3$", "$4^6$"],
+                  ["(d) $5^{-1}$", "$-5$"],
+                ],
+              },
+            ],
+            caption: "Check each row against the exponent rules.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Row (a)" },
+              { id: "b", text: "Row (b)" },
+              { id: "c", text: "Row (c)" },
+              { id: "d", text: "Row (d)" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Negative exponent",
+                statement: "$a^{-n} = \\frac{1}{a^n}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$5^{-1} = \\frac{1}{5}$, not $-5$. Rows (a), (b), (c) are correct.",
+                working: "5^{-1} = 1/5",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** Row (d)",
+            commonErrors: [
+              "Thinking a negative exponent makes a negative number.",
+              "Checking only one row instead of all four.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -282,6 +405,20 @@ export const lesson61: Lesson = {
         workedExample: {
           problem: "Write $0.00045$ in scientific notation.",
           solution: "Move decimal right 4 places: $4.5 \\times 10^{-4}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Count the decimal moves",
+                columns: ["Form", "Decimal position", "Exponent"],
+                rows: [
+                  ["$0.00045$", "Move right $4$ places", "$-4$"],
+                  ["$4.5 \\times 10^{-4}$", "One digit before decimal", "Negative for small numbers"],
+                ],
+              },
+            ],
+            caption: "Small numbers (< 1) get negative exponents.",
+          },
         },
       },
       questions: [
@@ -475,6 +612,113 @@ export const lesson61: Lesson = {
             commonErrors: ["In (c), not normalizing coefficient."],
           },
         },
+        {
+          id: "m8-u6-scientific-notation-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows numbers written in scientific notation. Write $2,700,000$ in scientific notation and give its exponent.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Standard to scientific",
+                columns: ["Standard form", "Scientific notation"],
+                rows: [
+                  ["$45,000$", "$4.5 \\times 10^4$"],
+                  ["$0.00032$", "$3.2 \\times 10^{-4}$"],
+                  ["$3,200,000$", "$3.2 \\times 10^6$"],
+                ],
+              },
+            ],
+            caption: "Move the decimal until one nonzero digit is before it; count the moves.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Exponent", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Scientific notation",
+                statement: "$1 \\leq |a| < 10$, exponent counts decimal moves.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$2,700,000 = 2.7 \\times 10^6$; the decimal moved $6$ places.",
+                working: "2.7 \\times 10^6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the exponent.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$2.7 \\times 10^6$ (exponent $6$)",
+            commonErrors: [
+              "Writing $27 \\times 10^5$; the coefficient must be less than $10$.",
+              "Counting the zeros after $27$ instead of the total decimal moves.",
+            ],
+          },
+        },
+        {
+          id: "m8-u6-scientific-notation-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows products in scientific notation. Following the same pattern, what is $(3 \\times 10^5)(4 \\times 10^2)$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Multiplying in scientific notation",
+                columns: ["Expression", "Multiply coefficients", "Add exponents", "Result"],
+                rows: [
+                  ["$(2 \\times 10^3)(3 \\times 10^4)$", "$2 \\times 3 = 6$", "$3 + 4 = 7$", "$6 \\times 10^7$"],
+                  ["$(4 \\times 10^2)(5 \\times 10^1)$", "$4 \\times 5 = 20$", "$2 + 1 = 3$", "$2 \\times 10^4$"],
+                ],
+              },
+            ],
+            caption: "If the coefficient is $\\geq 10$, normalize it.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$12 \\times 10^7$" },
+              { id: "b", text: "$1.2 \\times 10^7$" },
+              { id: "c", text: "$1.2 \\times 10^8$" },
+              { id: "d", text: "$7 \\times 10^7$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Scientific notation operations",
+                statement: "Multiply coefficients, add exponents, normalize.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$3 \\times 4 = 12$ and $10^5 \\times 10^2 = 10^7$, giving $12 \\times 10^7 = 1.2 \\times 10^8$.",
+                working: "1.2 \\times 10^8",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $1.2 \\times 10^8$",
+            commonErrors: [
+              "Adding coefficients: $7 \\times 10^7$.",
+              "Forgetting to normalize $12 \\times 10^7$ to $1.2 \\times 10^8$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -514,6 +758,20 @@ export const lesson61: Lesson = {
         workedExample: {
           problem: "Which is larger: $4.5 \\times 10^7$ or $8.2 \\times 10^6$?",
           solution: "$10^7 > 10^6$, so $4.5 \\times 10^7 > 8.2 \\times 10^6$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Compare exponent first",
+                columns: ["Number", "Coefficient", "Exponent (power of 10)"],
+                rows: [
+                  ["$4.5 \\times 10^7$", "$4.5$", "$7$"],
+                  ["$8.2 \\times 10^6$", "$8.2$", "$6$"],
+                ],
+              },
+            ],
+            caption: "Larger exponent wins, even with a smaller coefficient.",
+          },
         },
       },
       questions: [
@@ -715,6 +973,115 @@ export const lesson61: Lesson = {
             finalAnswer:
               "(a) $5000$ (b) $1.5 \\times 10^8$ (c) $1.08 \\times 10^{11}$ m (d) $5.97 \\times 10^{24}$ kg",
             commonErrors: ["In (c), not converting hours to seconds."],
+          },
+        },
+        {
+          id: "m8-u6-scientific-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the average distance of planets from the Sun. How many times farther is Mars from the Sun than Mercury is? Round to the nearest whole number.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Distance from the Sun",
+                columns: ["Planet", "Distance (km)"],
+                rows: [
+                  ["Mercury", "$5.8 \\times 10^7$"],
+                  ["Venus", "$1.1 \\times 10^8$"],
+                  ["Earth", "$1.5 \\times 10^8$"],
+                  ["Mars", "$2.3 \\times 10^8$"],
+                ],
+              },
+            ],
+            caption: "Divide the distances; the powers of 10 partly cancel.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Times farther", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Scientific notation applications",
+                statement: "Divide coefficients and subtract exponents.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\frac{2.3 \\times 10^8}{5.8 \\times 10^7} = \\frac{2.3}{5.8} \\times 10 = 0.397 \\times 10 \\approx 4$.",
+                working: "\\approx 4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the rounded answer.",
+                working: "4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\approx 4$ times",
+            commonErrors: [
+              "Subtracting exponents incorrectly: $10^{8-7} = 10^1$ must be kept.",
+              "Dividing $8 - 7 = 1$ but forgetting to include it.",
+            ],
+          },
+        },
+        {
+          id: "m8-u6-scientific-applications-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table lists four quantities in scientific notation. Which is the SMALLEST?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Quantities",
+                columns: ["Label", "Value"],
+                rows: [
+                  ["(a)", "$8 \\times 10^6$"],
+                  ["(b)", "$3 \\times 10^7$"],
+                  ["(c)", "$5 \\times 10^5$"],
+                  ["(d)", "$9 \\times 10^6$"],
+                ],
+              },
+            ],
+            caption: "Compare exponents first, then coefficients.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$8 \\times 10^6$" },
+              { id: "b", text: "$3 \\times 10^7$" },
+              { id: "c", text: "$5 \\times 10^5$" },
+              { id: "d", text: "$9 \\times 10^6$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Comparing magnitudes",
+                statement: "Compare exponents first, then coefficients.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$5 \\times 10^5$ has the smallest exponent ($5$), so it is smallest regardless of coefficient.",
+                working: "5e5",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $5 \\times 10^5$",
+            commonErrors: [
+              "Comparing coefficients ($3 < 5 < 8 < 9$) instead of exponents first.",
+            ],
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson103: Lesson = {
   id: "edxbtechsc-u1-lesson-1-3",
@@ -41,10 +42,35 @@ export const lesson103: Lesson = {
           {
             heading: "Infancy and early childhood",
             body: "**Physical:** rapid growth, motor milestones (rolling→sitting→walking→running), fine motor skills developing. **Cognitive:** sensorimotor learning → pre-operational language explosion; imagination and egocentric thinking. **Social:** attachment, parallel then cooperative play, beginning friendships. **Emotional:** stranger anxiety, separation anxiety, emerging self-awareness and self-esteem.\n\nBy early childhood, children develop theory of mind (understanding others have different thoughts), gender identity awareness, and moral foundations (rules, fairness).",
+            figure: acctTable(
+              ["Domain", "Infancy", "Early childhood"],
+              [
+                ["Physical", "Rapid growth, motor milestones", "Running, fine motor skills"],
+                ["Cognitive", "Sensorimotor learning", "Language explosion, imagination"],
+                ["Social", "Attachment forming", "Parallel → cooperative play, friendships"],
+                ["Emotional", "Stranger/separation anxiety", "Self-awareness and self-esteem emerge"],
+              ],
+              {
+                caption:
+                  "The four developmental domains from infancy into early childhood.",
+              },
+            ),
           },
           {
             heading: "Middle childhood and adolescence",
             body: "**Middle childhood (8–11):** physical refinement and puberty onset for some; concrete logical thinking; peer group importance grows; industry vs inferiority (Erikson) — developing competence; moral reasoning becomes reciprocal.\n\n**Adolescence (12–18):** puberty transforms the body; formal operational thinking enables abstract reasoning and future planning; identity vs role confusion (Erikson) dominates; peer pressure peaks; emotional volatility from hormonal and brain changes (prefrontal cortex matures last, ~mid-20s).",
+            figure: processFigure(
+              [
+                { title: "Middle childhood", subtitle: "8–11 years", icon: "book-open" },
+                { title: "Early adolescence", subtitle: "12–14 years", icon: "zap" },
+                { title: "Late adolescence", subtitle: "15–18 years", icon: "check-circle" },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Middle childhood to adolescence: concrete logic gives way to abstract thought and identity formation.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -64,6 +90,20 @@ export const lesson103: Lesson = {
             "An 8-year-old wants to master a skill to feel 'good at something'. Which Erikson stage and domain?",
           solution:
             "Industry vs inferiority stage — the child seeks competence and recognition through achievement; relates to cognitive and social-emotional domains.",
+          figure: acctTable(
+            ["Erikson stage", "Age", "Core question", "Positive outcome"],
+            [
+              ["Trust vs mistrust", "0–1", "Can I trust the world?", "Trust"],
+              ["Autonomy vs shame", "1–3", "Can I do things myself?", "Autonomy"],
+              ["Initiative vs guilt", "3–6", "Can I lead and try new things?", "Initiative"],
+              ["Industry vs inferiority", "7–11", "Can I do things well?", "Competence"],
+              ["Identity vs role confusion", "12–18", "Who am I?", "Identity"],
+            ],
+            {
+              title: "Erikson's psychosocial stages",
+              caption: "Each stage poses a crisis resolved into a virtue.",
+            },
+          ),
         },
       },
       questions: [
@@ -286,10 +326,36 @@ export const lesson103: Lesson = {
           {
             heading: "Early and middle adulthood",
             body: "**Early adulthood (18–40):** physical peak; career establishment; forming intimate partnerships; possibly parenthood (generativity begins). Erikson: **intimacy vs isolation** — forming deep relationships vs loneliness.\n\n**Middle adulthood (41–64):** physical decline begins subtly (vision, metabolism, stamina); career peak or transition; 'midlife' reflections; **generativity vs stagnation** — contributing to next generation vs self-absorption; children leaving home (empty nest) or caring for ageing parents (sandwich generation).",
+            figure: acctTable(
+              ["Domain", "Early adulthood (18–40)", "Middle adulthood (41–64)"],
+              [
+                ["Physical", "Physical peak", "Subtle decline begins"],
+                ["Cognitive", "Fluid reasoning strong", "Crystallised knowledge grows"],
+                ["Social", "Intimacy vs isolation — forming partnerships", "Generativity vs stagnation — mentoring, caring"],
+                ["Emotional", "Identity consolidation", "Midlife reflection, possible 'empty nest'"],
+              ],
+              {
+                caption:
+                  "Developmental domains across the two adult stages.",
+              },
+            ),
           },
           {
             heading: "Older adulthood",
             body: "**Older adulthood (65+):** retirement transition; physical changes — reduced mobility, sensory decline, chronic conditions, osteoporosis; cognitive changes — processing speed slows but crystallised knowledge persists; social changes — bereavement, shrinking networks, grandparenting.\n\nErikson's final stage: **integrity vs despair** — reviewing life with satisfaction vs regret. Successful ageing involves maintaining social connections, physical activity, cognitive engagement and sense of purpose. Socioemotional selectivity theory suggests older adults prioritise emotionally meaningful relationships.",
+            figure: processFigure(
+              [
+                { title: "Life review", subtitle: "reflect on the past", icon: "book-open" },
+                { title: "Integrity", subtitle: "accept life as meaningful", icon: "check-circle" },
+                { title: "Generativity", subtitle: "mentor, contribute", icon: "repeat" },
+                { title: "Connection", subtitle: "meaningful relationships", icon: "globe" },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Successful ageing: review, acceptance, contribution and connection.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -309,6 +375,17 @@ export const lesson103: Lesson = {
             "A 70-year-old reflects on their life with satisfaction and mentors grandchildren. Which Erikson stage outcome?",
           solution:
             "Integrity vs despair — the positive resolution is integrity: accepting one's life as meaningful and complete, expressed through generativity/mentoring.",
+          figure: acctTable(
+            ["Outcome", "Description", "Care response"],
+            [
+              ["Integrity", "Life reviewed with satisfaction and acceptance", "Support reminiscence and life-story work"],
+              ["Despair", "Regret, feeling life was wasted or meaningless", "Counselling, meaningful roles, social connection"],
+            ],
+            {
+              title: "Integrity vs despair",
+              caption: "Erikson's final psychosocial stage in older adulthood.",
+            },
+          ),
         },
       },
       questions: [
@@ -523,6 +600,99 @@ export const lesson103: Lesson = {
             commonErrors: [
               "Interventions not theory-linked.",
               "Generic 'keep them busy'.",
+            ],
+          },
+        },
+        {
+          id: "edxbtechsc-u1-l3-adult-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows life-satisfaction scores (1–10) reported by residents in a care home before and after a reminiscence programme. Use the table to answer the questions.",
+          figure: acctTable(
+            ["Time point", "Mean life-satisfaction score", "Residents reporting loneliness (%)"],
+            [
+              ["Before programme", "5.2", "38"],
+              ["After programme", "6.8", "21"],
+            ],
+            {
+              title: "Care-home wellbeing data",
+              caption:
+                "Scores collected from 60 residents; lower loneliness alongside higher satisfaction.",
+            },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "State the mean life-satisfaction score before the programme.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate the increase in mean life-satisfaction score after the programme.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Calculate the percentage-point fall in reported loneliness.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Link the results to Erikson's integrity vs despair stage.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a data table",
+                statement:
+                  "Read the correct row and column before calculating differences.",
+              },
+              {
+                kind: "principle",
+                name: "Integrity vs despair",
+                statement:
+                  "Life review and meaning-making support the integrity outcome in older adulthood.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Before-programme satisfaction read as 5.2.",
+                marks: 1,
+                markCode: "M",
+                part: "a",
+              },
+              {
+                reasoning: "Increase = 6.8 − 5.2 = 1.6 points.",
+                marks: 1,
+                markCode: "A",
+                part: "b",
+              },
+              {
+                reasoning: "Fall in loneliness = 38% − 21% = 17 percentage points.",
+                marks: 1,
+                markCode: "A",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "Reminiscence supports life review → integrity; reduced loneliness fits successful ageing.",
+                marks: 1,
+                markCode: "R",
+                part: "d",
+              },
+            ],
+            finalAnswer:
+              "(a) 5.2 (b) 1.6 points (c) 17 percentage points (d) reminiscence promotes integrity and reduces despair",
+            commonErrors: [
+              "Subtracting scores in the wrong direction.",
+              "Describing results without linking to Erikson's stage.",
             ],
           },
         },

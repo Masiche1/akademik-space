@@ -1,0 +1,2183 @@
+
+===== [user] =====
+Sets for ib diploma probability
+
+===== [assistant] =====
+# IB Diploma Mathematics – Complete Probability Question Bank
+
+I recommend developing Probability as a comprehensive IB Diploma Mathematics question bank covering both **Mathematics: Analysis and Approaches (AA)** and **Mathematics: Applications and Interpretation (AI)**.
+
+The question bank will progress from foundational probability to advanced IB examination challenges, including conditional probability, Bayes' theorem, probability distributions and expected values.
+
+## 1. Proposed topic structure
+
+| Topic | Probability concepts |
+|---|---|
+| 1 | Basic Probability and Probability Notation |
+| 2 | Sample Spaces and Events |
+| 3 | Mutually Exclusive and Exhaustive Events |
+| 4 | Complementary Events |
+| 5 | Addition Law of Probability |
+| 6 | Multiplication Law of Probability |
+| 7 | Independent and Dependent Events |
+| 8 | Conditional Probability |
+| 9 | Venn Diagrams and Probability |
+| 10 | Tree Diagrams |
+| 11 | Two-Way Tables |
+| 12 | Combined Events and Set Operations |
+| 13 | Permutations and Combinations in Probability |
+| 14 | Binomial Distribution |
+| 15 | Geometric Probability |
+| 16 | Discrete Random Variables |
+| 17 | Probability Density Functions |
+| 18 | Expected Value and Variance |
+| 19 | Normal Distribution and Probability |
+| 20 | Bayes' Theorem |
+| 21 | Probability Modelling and Real-Life Applications |
+| 22 | Advanced IB Probability Problems |
+
+
+
+===== [assistant] =====
+# IB Diploma Mathematics – Complete Probability Question Bank
+
+I recommend developing Probability as a comprehensive IB Diploma Mathematics question bank covering both **Mathematics: Analysis and Approaches (AA)** and **Mathematics: Applications and Interpretation (AI)**.
+
+The question bank will progress from foundational probability to advanced IB examination challenges, including conditional probability, Bayes' theorem, probability distributions and expected values.
+
+## 1. Proposed topic structure
+
+| Topic | Probability concepts |
+|---|---|
+| 1 | Basic Probability and Probability Notation |
+| 2 | Sample Spaces and Events |
+| 3 | Mutually Exclusive and Exhaustive Events |
+| 4 | Complementary Events |
+| 5 | Addition Law of Probability |
+| 6 | Multiplication Law of Probability |
+| 7 | Independent and Dependent Events |
+| 8 | Conditional Probability |
+| 9 | Venn Diagrams and Probability |
+| 10 | Tree Diagrams |
+| 11 | Two-Way Tables |
+| 12 | Combined Events and Set Operations |
+| 13 | Permutations and Combinations in Probability |
+| 14 | Binomial Distribution |
+| 15 | Geometric Probability |
+| 16 | Discrete Random Variables |
+| 17 | Probability Density Functions |
+| 18 | Expected Value and Variance |
+| 19 | Normal Distribution and Probability |
+| 20 | Bayes' Theorem |
+| 21 | Probability Modelling and Real-Life Applications |
+| 22 | Advanced IB Probability Problems |
+
+## 2. Question bank format
+
+Each major topic will contain **50 original questions**, divided into progressive difficulty levels.
+
+| Level | Questions | Focus |
+|---|---:|---|
+| Foundation | 1–10 | Basic understanding and calculations |
+| Intermediate | 11–20 | Multi-step applications |
+| Upper intermediate | 21–30 | Combined concepts |
+| Advanced | 31–40 | IB examination-style problems |
+| Challenge | 41–50 | Complex reasoning and HL extensions |
+
+**Coverage and presentation:**
+- Separate AA and AI applications where appropriate.
+- SL and HL difficulty clearly identified.
+- Calculator and non-calculator questions.
+- TI-Nspire CX II guidance for calculator-based questions.
+- Separate question sets and fully worked solutions.
+- Exact answers and appropriate rounding.
+- Contextual and mathematical modelling problems.
+
+The syllabus alignment follows the IB probability and distributions content, with Bayes' theorem and continuous random-variable extensions identified as AA Higher Level material. <Cite refs={["turn348493search13","turn348493search17","turn348493search15"]}/>
+
+---
+
+# Topic 1: Basic Probability and Probability Notation
+
+<badge color="success">50 questions</badge> <badge color="info">AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair six-sided die is rolled once. Find the probability of obtaining a 4.
+
+2. A fair coin is tossed once. Find the probability of obtaining a head.
+
+3. A card is selected randomly from a standard deck of 52 cards. Find the probability of selecting a king.
+
+4. A bag contains 5 red balls, 3 blue balls and 2 green balls. One ball is selected randomly. Find the probability that it is blue.
+
+5. A fair six-sided die is rolled. Find the probability of obtaining an even number.
+
+6. A number is selected randomly from the integers 1 to 20 inclusive. Find the probability that the number is a multiple of 5.
+
+7. A letter is selected randomly from the word PROBABILITY. Find the probability of selecting the letter B.
+
+8. A spinner is divided into 8 equal sections numbered 1 to 8. Find the probability of obtaining a number greater than 5.
+
+9. A box contains 12 identical tickets numbered 1 to 12. One ticket is selected randomly. Find the probability that its number is prime.
+
+10. A class has 18 boys and 22 girls. One student is selected randomly. Find the probability that the selected student is a girl.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. A fair die is rolled once. Find the probability of obtaining a number less than 5.
+
+12. Two coins are tossed simultaneously. Find the probability of obtaining exactly one head.
+
+13. A card is selected randomly from a standard deck. Find the probability of selecting a red card.
+
+14. A bag contains 7 white balls, 5 black balls and 8 yellow balls. One ball is selected randomly. Find the probability that it is neither white nor black.
+
+15. An integer is selected randomly from 1 to 30 inclusive. Find the probability that it is divisible by either 3 or 5.
+
+16. A fair six-sided die is rolled twice. Find the probability that the sum of the two scores is 7.
+
+17. A number is selected randomly from the integers 1 to 50 inclusive. Find the probability that it is a perfect square.
+
+18. A password consists of one randomly selected digit from 0 to 9. Find the probability that the digit is odd or zero.
+
+19. A bag contains 4 red, 6 blue and 10 green balls. One ball is selected randomly. Calculate the probability that it is not green.
+
+20. A school has 120 students, of whom 48 study Biology. A student is selected randomly. Find the probability that the student does not study Biology.
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. A fair die is rolled once. Let \(A\) represent obtaining an even number and \(B\) represent obtaining a number greater than 3. Find:
+
+   a. \(P(A)\)
+
+   b. \(P(B)\)
+
+   c. \(P(A\cap B)\)
+
+22. Two fair dice are rolled. Find the probability that the product of their scores is even.
+
+23. A card is selected randomly from a standard deck of 52 cards. Find the probability that it is either a queen or a heart.
+
+24. An integer is selected randomly from 1 to 100 inclusive. Find the probability that it is divisible by 4 but not by 8.
+
+25. A bag contains 5 red, 4 blue and 3 yellow balls. Two balls are selected simultaneously without replacement. Find the probability that both balls are red.
+
+26. A fair coin is tossed four times. Find the probability of obtaining exactly three heads.
+
+27. A number is selected randomly from 1 to 60 inclusive. Find the probability that it is divisible by 2, 3 or both.
+
+28. A class contains 15 students who study Mathematics, 12 who study Physics and 5 who study both subjects. If there are 30 students altogether, find the probability that a randomly selected student studies at least one of the two subjects.
+
+29. A fair die is rolled three times. Find the probability of obtaining no sixes.
+
+30. A box contains 6 defective and 24 non-defective electronic components. One component is selected randomly. Find the probability that it is defective.
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. A fair six-sided die is rolled twice. Find the probability that the sum of the scores is greater than 9.
+
+32. A standard deck of 52 cards is shuffled. Two cards are selected without replacement. Find the probability that both are aces.
+
+33. A bag contains 8 red balls and 12 blue balls. Three balls are selected simultaneously. Find the probability that exactly two are red.
+
+34. An integer is selected randomly from 1 to 120 inclusive. Find the probability that it is divisible by exactly one of 2 and 3.
+
+35. Two fair dice are rolled. Find the probability that:
+
+   a. Both scores are equal.
+
+   b. The scores differ by exactly 2.
+
+   c. The sum is a prime number.
+
+36. A company manufactures light bulbs. The probability that a randomly selected bulb is defective is 0.04. If 5 bulbs are independently selected, find the probability that none is defective.
+
+37. A school randomly selects one student from 40 students. The probability that the student studies Mathematics is 0.65, while the probability that the student studies Physics is 0.45. If 0.25 study both subjects, find the probability that the student studies neither subject.
+
+38. A fair spinner has 10 equally sized sections numbered 1 to 10. It is spun twice. Find the probability that the product of the two outcomes is a multiple of 10.
+
+39. A committee of 3 students is selected from 5 boys and 4 girls. Find the probability that the committee contains at least one girl.
+
+40. A box contains 10 numbered balls, labelled 1 to 10. Two balls are selected without replacement. Find the probability that their sum is an odd number.
+
+## Set 5 – IB Challenge Questions (Questions 41–50)
+
+41. Two fair six-sided dice are rolled simultaneously. Find the probability that the absolute difference between their scores is less than 2.
+
+42. A bag contains 5 red, 6 blue and 4 green balls. Three balls are selected without replacement. Find the probability that all three selected balls are different colours.
+
+43. A number is selected randomly from the integers 1 to 200 inclusive. Find the probability that it is divisible by 6 or 10 but not by 15.
+
+44. Three fair coins are tossed simultaneously. Define the random variable \(X\) as the number of heads obtained. Find the probability distribution of \(X\).
+
+45. A fair six-sided die is rolled repeatedly until a 6 is obtained. Find the probability that the first 6 occurs on the fourth roll.
+
+46. A student answers 8 multiple-choice questions, each having 4 possible answers, of which only one is correct. Assuming random guessing, find the probability of obtaining exactly 5 correct answers.
+
+47. A manufacturing process produces components with a 3% defect rate. A sample of 10 components is selected independently. Find the probability that at most one component is defective.
+
+48. A fair die is rolled four times. Find the probability that at least two of the outcomes are identical.
+
+49. A company has three production machines, A, B and C, producing 40%, 35% and 25% of its total output respectively. Their respective defect rates are 2%, 3% and 5%. Calculate the probability that a randomly selected component is defective.
+
+50. A game involves rolling two fair six-sided dice. A player wins Ksh 500 if the sum is 7, Ksh 200 if the sum is 11, and loses Ksh 100 for any other outcome.
+
+   a. Construct the probability distribution of the player's net gain \(X\).
+
+   b. Calculate \(E(X)\).
+
+   c. Determine whether the game is fair.
+
+   d. Calculate the minimum entry fee required for the organiser to make an expected profit of Ksh 30 per game.
+
+---
+
+**Next:** The separate fully worked solutions for Topic 1, including probability notation, sample-space methods, counting techniques and TI-Nspire CX II calculations.
+
+
+
+===== [tool] =====
+The output of this plugin was redacted.
+
+===== [tool] =====
+The output of this plugin was redacted.
+
+===== [assistant] =====
+## 2. Question bank format
+
+Each major topic will contain **50 original questions**, divided into progressive difficulty levels.
+
+| Level | Questions | Focus |
+|---|---:|---|
+| Foundation | 1–10 | Basic understanding and calculations |
+| Intermediate | 11–20 | Multi-step applications |
+| Upper intermediate | 21–30 | Combined concepts |
+| Advanced | 31–40 | IB examination-style problems |
+| Challenge | 41–50 | Complex reasoning and HL extensions |
+
+**Coverage and presentation:**
+- Separate AA and AI applications where appropriate.
+- SL and HL difficulty clearly identified.
+- Calculator and non-calculator questions.
+- TI-Nspire CX II guidance for calculator-based questions.
+- Separate question sets and fully worked solutions.
+- Exact answers and appropriate rounding.
+- Contextual and mathematical modelling problems.
+
+The syllabus alignment follows the IB probability and distributions content, with Bayes' theorem and continuous random-variable extensions identified as AA Higher Level material. <Cite refs={["turn348493search13","turn348493search17","turn348493search15"]}/>
+
+---
+
+# Topic 1: Basic Probability and Probability Notation
+
+<badge color="success">50 questions</badge> <badge color="info">AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair six-sided die is rolled once. Find the probability of obtaining a 4.
+
+2. A fair coin is tossed once. Find the probability of obtaining a head.
+
+3. A card is selected randomly from a standard deck of 52 cards. Find the probability of selecting a king.
+
+4. A bag contains 5 red balls, 3 blue balls and 2 green balls. One ball is selected randomly. Find the probability that it is blue.
+
+5. A fair six-sided die is rolled. Find the probability of obtaining an even number.
+
+6. A number is selected randomly from the integers 1 to 20 inclusive. Find the probability that the number is a multiple of 5.
+
+7. A letter is selected randomly from the word PROBABILITY. Find the probability of selecting the letter B.
+
+8. A spinner is divided into 8 equal sections numbered 1 to 8. Find the probability of obtaining a number greater than 5.
+
+9. A box contains 12 identical tickets numbered 1 to 12. One ticket is selected randomly. Find the probability that its number is prime.
+
+10. A class has 18 boys and 22 girls. One student is selected randomly. Find the probability that the selected student is a girl.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. A fair die is rolled once. Find the probability of obtaining a number less than 5.
+
+12. Two coins are tossed simultaneously. Find the probability of obtaining exactly one head.
+
+13. A card is selected randomly from a standard deck. Find the probability of selecting a red card.
+
+14. A bag contains 7 white balls, 5 black balls and 8 yellow balls. One ball is selected randomly. Find the probability that it is neither white nor black.
+
+15. An integer is selected randomly from 1 to 30 inclusive. Find the probability that it is divisible by either 3 or 5.
+
+16. A fair six-sided die is rolled twice. Find the probability that the sum of the two scores is 7.
+
+17. A number is selected randomly from the integers 1 to 50 inclusive. Find the probability that it is a perfect square.
+
+18. A password consists of one randomly selected digit from 0 to 9. Find the probability that the digit is odd or zero.
+
+19. A bag contains 4 red, 6 blue and 10 green balls. One ball is selected randomly. Calculate the probability that it is not green.
+
+20. A school has 120 students, of whom 48 study Biology. A student is selected randomly. Find the probability that the student does not study Biology.
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. A fair die is rolled once. Let \(A\) represent obtaining an even number and \(B\) represent obtaining a number greater than 3. Find:
+
+   a. \(P(A)\)
+
+   b. \(P(B)\)
+
+   c. \(P(A\cap B)\)
+
+22. Two fair dice are rolled. Find the probability that the product of their scores is even.
+
+23. A card is selected randomly from a standard deck of 52 cards. Find the probability that it is either a queen or a heart.
+
+24. An integer is selected randomly from 1 to 100 inclusive. Find the probability that it is divisible by 4 but not by 8.
+
+25. A bag contains 5 red, 4 blue and 3 yellow balls. Two balls are selected simultaneously without replacement. Find the probability that both balls are red.
+
+26. A fair coin is tossed four times. Find the probability of obtaining exactly three heads.
+
+27. A number is selected randomly from 1 to 60 inclusive. Find the probability that it is divisible by 2, 3 or both.
+
+28. A class contains 15 students who study Mathematics, 12 who study Physics and 5 who study both subjects. If there are 30 students altogether, find the probability that a randomly selected student studies at least one of the two subjects.
+
+29. A fair die is rolled three times. Find the probability of obtaining no sixes.
+
+30. A box contains 6 defective and 24 non-defective electronic components. One component is selected randomly. Find the probability that it is defective.
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. A fair six-sided die is rolled twice. Find the probability that the sum of the scores is greater than 9.
+
+32. A standard deck of 52 cards is shuffled. Two cards are selected without replacement. Find the probability that both are aces.
+
+33. A bag contains 8 red balls and 12 blue balls. Three balls are selected simultaneously. Find the probability that exactly two are red.
+
+34. An integer is selected randomly from 1 to 120 inclusive. Find the probability that it is divisible by exactly one of 2 and 3.
+
+35. Two fair dice are rolled. Find the probability that:
+
+   a. Both scores are equal.
+
+   b. The scores differ by exactly 2.
+
+   c. The sum is a prime number.
+
+36. A company manufactures light bulbs. The probability that a randomly selected bulb is defective is 0.04. If 5 bulbs are independently selected, find the probability that none is defective.
+
+37. A school randomly selects one student from 40 students. The probability that the student studies Mathematics is 0.65, while the probability that the student studies Physics is 0.45. If 0.25 study both subjects, find the probability that the student studies neither subject.
+
+38. A fair spinner has 10 equally sized sections numbered 1 to 10. It is spun twice. Find the probability that the product of the two outcomes is a multiple of 10.
+
+39. A committee of 3 students is selected from 5 boys and 4 girls. Find the probability that the committee contains at least one girl.
+
+40. A box contains 10 numbered balls, labelled 1 to 10. Two balls are selected without replacement. Find the probability that their sum is an odd number.
+
+## Set 5 – IB Challenge Questions (Questions 41–50)
+
+41. Two fair six-sided dice are rolled simultaneously. Find the probability that the absolute difference between their scores is less than 2.
+
+42. A bag contains 5 red, 6 blue and 4 green balls. Three balls are selected without replacement. Find the probability that all three selected balls are different colours.
+
+43. A number is selected randomly from the integers 1 to 200 inclusive. Find the probability that it is divisible by 6 or 10 but not by 15.
+
+44. Three fair coins are tossed simultaneously. Define the random variable \(X\) as the number of heads obtained. Find the probability distribution of \(X\).
+
+45. A fair six-sided die is rolled repeatedly until a 6 is obtained. Find the probability that the first 6 occurs on the fourth roll.
+
+46. A student answers 8 multiple-choice questions, each having 4 possible answers, of which only one is correct. Assuming random guessing, find the probability of obtaining exactly 5 correct answers.
+
+47. A manufacturing process produces components with a 3% defect rate. A sample of 10 components is selected independently. Find the probability that at most one component is defective.
+
+48. A fair die is rolled four times. Find the probability that at least two of the outcomes are identical.
+
+49. A company has three production machines, A, B and C, producing 40%, 35% and 25% of its total output respectively. Their respective defect rates are 2%, 3% and 5%. Calculate the probability that a randomly selected component is defective.
+
+50. A game involves rolling two fair six-sided dice. A player wins Ksh 500 if the sum is 7, Ksh 200 if the sum is 11, and loses Ksh 100 for any other outcome.
+
+   a. Construct the probability distribution of the player's net gain \(X\).
+
+   b. Calculate \(E(X)\).
+
+   c. Determine whether the game is fair.
+
+   d. Calculate the minimum entry fee required for the organiser to make an expected profit of Ksh 30 per game.
+
+---
+
+**Next:** The separate fully worked solutions for Topic 1, including probability notation, sample-space methods, counting techniques and TI-Nspire CX II calculations.
+
+
+
+===== [user] =====
+Just give question sets, continue
+
+===== [assistant] =====
+# Topic 2: Sample Spaces and Events
+
+<badge color="success">50 Questions</badge> <badge color="info">IB Mathematics AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair coin is tossed once. List the sample space and determine the number of possible outcomes.
+
+2. A fair six-sided die is rolled once. Write down the sample space.
+
+3. Two coins are tossed simultaneously. List all possible outcomes.
+
+4. A fair die is rolled twice. Determine the total number of possible ordered outcomes.
+
+5. A spinner has five equal sections numbered 1, 2, 3, 4 and 5. Write down the sample space.
+
+6. A bag contains three balls labelled A, B and C. Two balls are selected one after another without replacement. List the possible ordered outcomes.
+
+7. A fair coin is tossed three times. Determine the number of possible outcomes.
+
+8. A die is rolled once. Let event \(A\) represent obtaining an odd number. Write event \(A\) as a subset of the sample space.
+
+9. A number is selected randomly from 1 to 10 inclusive. Let event \(B\) represent selecting a prime number. List the elements of \(B\).
+
+10. Two fair dice are rolled. Describe the event \(C\) in which the sum of the scores is 8 by listing all possible ordered outcomes.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. A fair coin is tossed twice. Define:
+   - \(A\): obtaining exactly one head.
+   - \(B\): obtaining at least one tail.
+
+   List the elements of \(A\) and \(B\).
+
+12. A die is rolled once. Define \(A\) as obtaining a prime number and \(B\) as obtaining an even number. Determine \(A\cap B\) and \(A\cup B\).
+
+13. Two fair dice are rolled. Determine the number of outcomes for which the sum is:
+   a. 5  
+   b. 9  
+   c. Greater than 10.
+
+14. A three-digit number is formed using the digits 1, 2 and 3 without repetition. List the sample space.
+
+15. A family has three children. Assuming each child is equally likely to be a boy or girl, construct the sample space using B and G.
+
+16. A fair die is rolled twice. Let \(A\) represent obtaining a total of 7 and \(B\) represent obtaining a double. Determine whether \(A\) and \(B\) have any common outcomes.
+
+17. A card is selected from a standard deck. Define event \(A\) as selecting a heart and event \(B\) as selecting a face card. Describe \(A\cap B\).
+
+18. A number is selected randomly from 1 to 20. Define:
+   - \(A\): multiples of 2.
+   - \(B\): multiples of 3.
+
+   List \(A\), \(B\), \(A\cap B\) and \(A\cup B\).
+
+19. Two coins are tossed and a die is rolled. Determine the total number of outcomes in the sample space.
+
+20. A bag contains four balls labelled 1, 2, 3 and 4. Two balls are selected without replacement. Construct the sample space for ordered selections.
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. Two fair dice are rolled. Let:
+   - \(A\): the sum is even.
+   - \(B\): the product is odd.
+
+   Determine \(P(A)\), \(P(B)\) and \(P(A\cap B)\).
+
+22. A fair die is rolled three times. Determine the number of outcomes in which exactly two rolls produce a 6.
+
+23. A password consists of two different letters selected from A, B, C and D, followed by one digit from 0 to 2. Determine the size of the sample space.
+
+24. A family has four children. Determine the number of possible gender arrangements and the number containing exactly two boys.
+
+25. Two fair dice are rolled. Define event \(A\) as obtaining a sum less than 6 and event \(B\) as obtaining a difference of 2. List the outcomes in \(A\cap B\).
+
+26. A number is selected randomly from 1 to 50. Define:
+   - \(A\): perfect squares.
+   - \(B\): multiples of 5.
+   - \(C\): prime numbers.
+
+   Determine \(A\cap B\), \(B\cap C\) and \(A\cup C\).
+
+27. A fair coin is tossed four times. Determine the number of possible outcomes containing:
+   a. No heads.  
+   b. Exactly one head.  
+   c. At least three heads.
+
+28. A box contains cards numbered 1 to 8. Two cards are selected without replacement. Determine the number of possible unordered selections.
+
+29. A fair die is rolled twice. Let \(A\) represent obtaining a sum greater than 8 and \(B\) represent obtaining at least one 5. Determine the number of outcomes in \(A\cup B\).
+
+30. A restaurant offers 4 starters, 5 main courses and 3 desserts. A customer selects one item from each category. Construct the sample-space size and determine the probability of selecting a particular combination if all combinations are equally likely.
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. Three fair dice are rolled simultaneously. Determine the number of outcomes for which:
+   a. All three scores are equal.  
+   b. All three scores are different.  
+   c. Exactly two scores are equal.
+
+32. A four-digit PIN is formed using digits 0–9, with no repeated digits. Determine the total number of possible PINs and the number beginning with zero.
+
+33. Two fair dice are rolled. Let \(A\) represent a sum that is prime and \(B\) represent a product that is divisible by 3. Determine the outcomes in \(A\cap B\).
+
+34. A committee of 3 people is selected from 5 teachers and 4 students. Determine the sample-space size and the number of committees containing exactly two teachers.
+
+35. A fair coin is tossed five times. Determine the number of outcomes in which:
+   a. Exactly two heads occur.  
+   b. At least four heads occur.  
+   c. The first and last tosses are different.
+
+36. A bag contains 5 red, 4 blue and 3 green balls. Three balls are selected simultaneously. Determine the number of possible selections and the number containing one ball of each colour.
+
+37. Two integers are independently selected from 1 to 10 inclusive. Determine the probability that their sum is greater than 12.
+
+38. A six-sided die and an eight-sided die are rolled simultaneously. Determine the sample space size and the probability that the sum is 10.
+
+39. A three-letter arrangement is formed from the letters A, B, C, D and E without repetition. Determine the probability that the arrangement contains the letter A.
+
+40. Two cards are drawn simultaneously from a standard deck. Determine the probability that both cards belong to the same suit.
+
+## Set 5 – IB Challenge (Questions 41–50)
+
+41. Three fair six-sided dice are rolled. Determine the probability that the sum of the scores is exactly 10.
+
+42. Four coins are tossed simultaneously. Determine the probability that the number of heads is greater than the number of tails.
+
+43. A five-digit number is formed using the digits 0, 1, 2, 3, 4 and 5 without repetition. Determine the probability that the number is even.
+
+44. Two integers \(x\) and \(y\) are independently selected from the set \(\{1,2,3,4,5,6\}\). Determine the probability that \(x^2+y^2\) is a perfect square.
+
+45. A fair die is rolled four times. Determine the probability that the maximum score obtained is exactly 5.
+
+46. A committee of four people is selected from 6 men and 5 women. Determine the probability that the committee contains at least two women.
+
+47. Two cards are selected simultaneously from a standard deck. Determine the probability that their numerical values differ by exactly 2. Treat ace as 1 and jack, queen and king as 11, 12 and 13 respectively.
+
+48. A fair coin is tossed six times. Determine the probability that no two consecutive tosses produce heads.
+
+49. A three-digit integer is formed using digits 1, 2, 3, 4, 5 and 6 without repetition. Determine the probability that the number is divisible by 3.
+
+50. Three fair dice are rolled simultaneously. Let \(A\) be the event that the sum is even, \(B\) the event that all three scores are different, and \(C\) the event that at least one die shows a 6.
+
+   a. Determine \(P(A)\).
+
+   b. Determine \(P(B)\).
+
+   c. Determine \(P(C)\).
+
+   d. Determine \(P(A\cap B)\).
+
+   e. Determine \(P(A\cup C)\).
+
+   f. Determine whether \(B\) and \(C\) are mutually exclusive.
+
+---
+
+
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 3: Mutually Exclusive and Exhaustive Events
+
+<badge color="success">50 Questions</badge> <badge color="info">IB Mathematics AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair six-sided die is rolled once. Let \(A\) represent obtaining an even number and \(B\) represent obtaining an odd number. Determine whether \(A\) and \(B\) are mutually exclusive.
+
+2. A card is selected randomly from a standard deck. Let \(A\) represent selecting a king and \(B\) represent selecting a queen. Determine whether the events are mutually exclusive.
+
+3. A number is selected randomly from 1 to 20. Let \(A\) represent selecting a multiple of 2 and \(B\) represent selecting a multiple of 3. Determine whether the events are mutually exclusive.
+
+4. A fair coin is tossed once. Define \(A\) as obtaining heads and \(B\) as obtaining tails. Show that the events are mutually exclusive and exhaustive.
+
+5. A bag contains red, blue and green balls. One ball is selected. Define events \(A\), \(B\) and \(C\) as selecting a red, blue or green ball respectively. Explain why these events are mutually exclusive and exhaustive.
+
+6. A fair die is rolled once. Define \(A\) as obtaining a number less than 3 and \(B\) as obtaining a number greater than 4. Determine whether these events are mutually exclusive.
+
+7. An integer is selected randomly from 1 to 10. Define \(A\) as selecting a prime number and \(B\) as selecting a composite number. Determine whether these events are exhaustive.
+
+8. A student is selected randomly from a class. Define \(A\) as being left-handed and \(B\) as being right-handed. Assuming every student belongs to exactly one category, determine whether the events are mutually exclusive and exhaustive.
+
+9. A fair six-sided die is rolled. Define \(A\) as obtaining 1, 2 or 3 and \(B\) as obtaining 3, 4 or 5. Determine whether the events are mutually exclusive.
+
+10. A number is selected randomly from 1 to 12. Define three events as selecting a multiple of 2, a multiple of 3 or a multiple of 4. Determine whether these events are mutually exclusive and exhaustive.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. Events \(A\) and \(B\) are mutually exclusive, with \(P(A)=0.35\) and \(P(B)=0.25\). Find \(P(A\cup B)\).
+
+12. Two mutually exclusive events have probabilities 0.42 and \(x\). If their union has probability 0.68, find \(x\).
+
+13. Events \(A\) and \(B\) are exhaustive and mutually exclusive. If \(P(A)=0.63\), calculate \(P(B)\).
+
+14. Events \(A\), \(B\) and \(C\) are mutually exclusive and exhaustive. Given that \(P(A)=0.2\), \(P(B)=0.35\), find \(P(C)\).
+
+15. A fair die is rolled once. Let \(A\) represent obtaining a 1 or 2, \(B\) obtaining a 3 or 4, and \(C\) obtaining a 5 or 6. Calculate the probability of each event and verify that they are mutually exclusive and exhaustive.
+
+16. Events \(A\) and \(B\) are mutually exclusive. If \(P(A)=2P(B)\) and \(P(A\cup B)=0.9\), calculate both probabilities.
+
+17. Events \(A\) and \(B\) are mutually exclusive. Given that \(P(A)=3x+0.1\), \(P(B)=2x\), and \(P(A\cup B)=0.8\), find \(x\).
+
+18. A school has 40% students studying Biology, 35% studying Chemistry and 25% studying Physics. Each student studies exactly one of these subjects. Determine the probability that a randomly selected student studies Biology or Physics.
+
+19. A bag contains 8 red, 7 blue and 5 yellow balls. One ball is selected randomly. Find the probability of selecting a red or yellow ball, explaining why the events are mutually exclusive.
+
+20. Events \(A\), \(B\) and \(C\) are mutually exclusive. Given \(P(A)=0.15\), \(P(B)=0.25\) and \(P(C)=0.3\), determine the probability that none of the three events occurs.
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. Events \(A\) and \(B\) are mutually exclusive. If \(P(A)=0.4\) and \(P(A\cup B)=0.75\), calculate \(P(B)\) and \(P(A'\cap B')\).
+
+22. A number is selected randomly from 1 to 30. Define \(A\) as selecting a multiple of 2, \(B\) as selecting a multiple of 5 and \(C\) as selecting a multiple of 3. Determine which pairs of events are mutually exclusive.
+
+23. A fair die is rolled. Define:
+   - \(A\): obtaining a number less than 3.
+   - \(B\): obtaining a number greater than 4.
+   - \(C\): obtaining an even number.
+
+   Determine which pairs are mutually exclusive.
+
+24. Events \(A\), \(B\) and \(C\) are mutually exclusive and exhaustive. Their probabilities are in the ratio \(2:3:5\). Find their individual probabilities.
+
+25. A student is selected randomly from a school. The student is classified as being in either primary, secondary or tertiary education. The probabilities are \(0.45\), \(0.4\) and \(0.15\) respectively. Verify that the events form an exhaustive set.
+
+26. Events \(A\) and \(B\) are mutually exclusive. If \(P(A)=x^2\), \(P(B)=2x\) and \(P(A\cup B)=0.48\), find the possible values of \(x\), subject to valid probability constraints.
+
+27. A card is selected randomly from a standard deck. Define \(A\) as selecting a spade, \(B\) as selecting a diamond and \(C\) as selecting a club. Are these events mutually exclusive? Are they exhaustive? Explain.
+
+28. A company classifies its employees into three mutually exclusive departments: Finance, Marketing and Operations. The probabilities of selecting an employee from Finance and Marketing are 0.28 and 0.32 respectively. If the three departments are exhaustive, find the probability of selecting an employee from Operations.
+
+29. Events \(A\) and \(B\) are mutually exclusive and exhaustive. If \(P(A)=3P(B)-0.2\), calculate \(P(A)\) and \(P(B)\).
+
+30. A fair die is rolled twice. Define \(A\) as obtaining a sum less than 5, \(B\) as obtaining a sum equal to 5 and \(C\) as obtaining a sum greater than 5. Show that the three events are mutually exclusive and exhaustive, then calculate their probabilities.
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. Events \(A\), \(B\) and \(C\) are mutually exclusive. Given:
+   \[
+   P(A)=2x,\quad P(B)=3x+0.1,\quad P(C)=x+0.2
+   \]
+   and \(P(A\cup B\cup C)=0.9\), find \(x\) and the three probabilities.
+
+32. A fair die is rolled once. Events \(A\), \(B\) and \(C\) partition the sample space. Given:
+   \[
+   P(A)=\frac16,\quad P(B)=\frac13
+   \]
+   find \(P(C)\) and list a possible definition of each event.
+
+33. Events \(A\) and \(B\) are mutually exclusive. Given:
+   \[
+   P(A)=\frac{x+1}{10},\quad P(B)=\frac{2x+1}{10}
+   \]
+   and \(P(A'\cap B')=0.3\), find \(x\).
+
+34. A company manufactures products in three factories. A randomly selected product comes from factory A, B or C with probabilities 0.25, 0.35 and 0.40 respectively. Explain why these factory-selection events are mutually exclusive and exhaustive.
+
+35. Events \(A\), \(B\) and \(C\) are mutually exclusive and exhaustive. Their probabilities satisfy:
+   \[
+   P(A):P(B):P(C)=x:2x:3x
+   \]
+   Find each probability.
+
+36. A number is selected randomly from 1 to 100. Define \(A\) as selecting a number divisible by 2, \(B\) as selecting a number divisible by 5 and \(C\) as selecting a number divisible by 10. Determine whether these events are pairwise mutually exclusive.
+
+37. A fair six-sided die is rolled. Events \(A\) and \(B\) are defined by:
+   \[
+   A=\{1,2\},\quad B=\{3,4\}
+   \]
+   Determine whether \(A\) and \(B\) are mutually exclusive and whether they are exhaustive. Find an additional event \(C\) such that \(A\), \(B\) and \(C\) form a mutually exclusive and exhaustive collection.
+
+38. Three mutually exclusive events have probabilities:
+   \[
+   P(A)=x,\quad P(B)=x+0.15,\quad P(C)=2x
+   \]
+   If the probability that none occurs is 0.25, calculate \(x\).
+
+39. A survey classifies respondents into three mutually exclusive categories: employed, unemployed and economically inactive. Their probabilities are \(0.58\), \(0.12\) and \(0.30\). Calculate the probability that a randomly selected respondent belongs to exactly one of these categories and explain your answer.
+
+40. Events \(A\), \(B\) and \(C\) are mutually exclusive but not necessarily exhaustive. Given:
+   \[
+   P(A)=0.2,\quad P(B)=0.3,\quad P(C)=0.15
+   \]
+   calculate the probability that none of the events occurs.
+
+## Set 5 – IB Challenge (Questions 41–50)
+
+41. Events \(A\), \(B\) and \(C\) are mutually exclusive and exhaustive. Their probabilities are:
+   \[
+   P(A)=x^2,\quad P(B)=2x,\quad P(C)=3x
+   \]
+   Find the valid value of \(x\) and the probability of each event.
+
+42. Events \(A\) and \(B\) are mutually exclusive. If:
+   \[
+   P(A\cup B)=0.72,\quad P(A')=0.55
+   \]
+   calculate \(P(A)\), \(P(B)\) and \(P(B')\).
+
+43. A fair die is rolled twice. Define three events:
+   - \(A\): the sum is less than 6.
+   - \(B\): the sum is between 6 and 8 inclusive.
+   - \(C\): the sum is greater than 8.
+
+   Prove that these events are mutually exclusive and exhaustive. Calculate their probabilities.
+
+44. Four mutually exclusive events \(A\), \(B\), \(C\) and \(D\) are exhaustive. Their probabilities are in the ratio:
+   \[
+   1:2:3:4
+   \]
+   Given that \(P(A\cup C)=0.4\), determine all four probabilities.
+
+45. Events \(A\) and \(B\) are mutually exclusive. If:
+   \[
+   P(A)=\frac{2x}{x+1},\quad P(B)=\frac{x-1}{x+1}
+   \]
+   and \(P(A\cup B)=0.75\), find \(x\), subject to valid probability constraints.
+
+46. A school divides its students into four mutually exclusive and exhaustive academic streams. The probabilities of selecting students from the first three streams are \(0.15\), \(0.25\) and \(0.35\). The probability of selecting a student from the fourth stream is twice that of the first stream. Determine all four probabilities and verify their validity.
+
+47. Events \(A\), \(B\) and \(C\) are mutually exclusive. Given:
+   \[
+   P(A\cup B)=0.6,\quad P(B\cup C)=0.7,\quad P(A\cup C)=0.5
+   \]
+   determine \(P(A)\), \(P(B)\) and \(P(C)\).
+
+48. A random experiment has five mutually exclusive and exhaustive outcomes \(A_1,A_2,A_3,A_4,A_5\). Their probabilities form an arithmetic sequence. If the probability of the first outcome is 0.08, determine the common difference and all five probabilities.
+
+49. Events \(A\), \(B\) and \(C\) are mutually exclusive. Given:
+   \[
+   P(A)=0.25,\quad P(B)=0.35,\quad P(C)=0.2
+   \]
+   Determine:
+   a. \(P(A\cup B\cup C)\).
+   b. The probability that none occurs.
+   c. The probability that at least one occurs.
+   d. Whether the events are exhaustive.
+
+50. A game consists of one roll of a fair six-sided die. The possible outcomes are divided into three events:
+   \[
+   A=\{1,2\},\quad B=\{3,4\},\quad C=\{5,6\}
+   \]
+   A player wins Ksh 100 for event \(A\), Ksh 200 for event \(B\), and loses Ksh 150 for event \(C\).
+
+   a. Show that the events are mutually exclusive and exhaustive.
+
+   b. Construct the probability distribution of the player's winnings.
+
+   c. Calculate the expected winnings.
+
+   d. Determine the entry fee required for a fair game.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 4: Complementary Events
+
+<badge color="success">50 Questions</badge> <badge color="info">IB Mathematics AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair six-sided die is rolled once. Find the probability of not obtaining a 6.
+
+2. A fair coin is tossed once. Find the probability of not obtaining a head.
+
+3. A card is selected randomly from a standard deck of 52 cards. Find the probability that it is not a heart.
+
+4. A bag contains 7 red balls and 5 blue balls. One ball is selected randomly. Find the probability that it is not red.
+
+5. An integer is selected randomly from 1 to 20 inclusive. Find the probability that it is not a multiple of 4.
+
+6. A fair die is rolled once. Event \(A\) represents obtaining an even number. Find \(P(A')\).
+
+7. A class contains 18 boys and 22 girls. One student is selected randomly. Find the probability that the student is not a boy.
+
+8. A spinner has 10 equal sections numbered 1 to 10. Find the probability of not obtaining a number greater than 7.
+
+9. A box contains 4 defective and 26 non-defective components. Find the probability of selecting a non-defective component.
+
+10. A fair die is rolled twice. Find the probability that at least one roll produces a 6 by calculating the probability of the complementary event.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. A fair coin is tossed four times. Find the probability of obtaining at least one head using the complementary event.
+
+12. Two fair dice are rolled. Find the probability that their sum is not 12.
+
+13. A card is selected randomly from a standard deck. Find the probability that it is neither an ace nor a king.
+
+14. A bag contains 5 red, 6 blue and 9 green balls. Three balls are selected simultaneously. Find the probability that at least one ball is red.
+
+15. A fair die is rolled three times. Find the probability that no six is obtained.
+
+16. A number is selected randomly from 1 to 50 inclusive. Find the probability that it is not a perfect square.
+
+17. A password is formed using one digit selected randomly from 0 to 9. Find the probability that the digit is not prime.
+
+18. Two cards are drawn simultaneously from a standard deck. Find the probability that at least one is an ace.
+
+19. A factory produces components with a defect probability of 0.05. Five components are selected independently. Find the probability that at least one is defective.
+
+20. A fair die is rolled four times. Find the probability that at least one outcome is an odd number.
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. A fair coin is tossed six times. Find the probability of obtaining at least one tail.
+
+22. Three fair dice are rolled simultaneously. Find the probability that at least one die shows a 6.
+
+23. A bag contains 8 red and 12 blue balls. Four balls are selected without replacement. Find the probability that at least one selected ball is red.
+
+24. A standard deck of 52 cards is shuffled. Five cards are selected simultaneously. Find the probability that at least one is a king.
+
+25. A fair die is rolled five times. Find the probability that no two consecutive rolls produce the same number.
+
+26. A number is selected randomly from 1 to 100 inclusive. Find the probability that it is not divisible by either 2 or 5.
+
+27. A student guesses answers to 10 independent multiple-choice questions, each with four possible answers and one correct answer. Find the probability of getting at least one question correct.
+
+28. A machine produces products independently, with a probability of 0.08 that any product is defective. Find the probability that none of 12 products is defective.
+
+29. Two fair dice are rolled repeatedly. Find the probability that at least one of the first three rolls of both dice produces a double six.
+
+30. A bag contains 6 red, 5 blue and 4 yellow balls. Three balls are selected without replacement. Find the probability that at least one selected ball is yellow.
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. A fair coin is tossed eight times. Find the probability of obtaining at least one run of three consecutive heads.
+
+32. A fair die is rolled six times. Find the probability that at least one score is repeated.
+
+33. A company manufactures electronic components. Each component has an independent probability of 0.03 of being defective. A batch of 20 components is inspected. Find the probability that at least one component is defective.
+
+34. A standard deck of cards is shuffled. Four cards are selected simultaneously. Find the probability that the selection contains at least one heart and at least one spade.
+
+35. Three fair dice are rolled. Find the probability that at least one die shows an even number.
+
+36. A password consists of four randomly selected digits from 0 to 9, with repetition allowed. Find the probability that at least one digit is repeated.
+
+37. A fair die is rolled seven times. Find the probability that at least one 1, 2 or 3 appears.
+
+38. A bag contains 10 white, 8 black and 6 red balls. Five balls are selected without replacement. Find the probability that at least one red ball is selected.
+
+39. A student answers 12 independent multiple-choice questions by guessing. Each question has five options, with one correct answer. Find the probability of obtaining at least 10 incorrect answers.
+
+40. A system contains four independent components connected in series. The probabilities that the components function correctly are 0.98, 0.95, 0.97 and 0.96 respectively. Find the probability that the entire system fails.
+
+## Set 5 – IB Challenge (Questions 41–50)
+
+41. A fair coin is tossed \(n\) times. Find an expression for the probability of obtaining at least one head. Determine the minimum value of \(n\) for which this probability exceeds 0.99.
+
+42. A fair six-sided die is rolled \(n\) times. Find an expression for the probability of obtaining at least one 6. Determine the minimum number of rolls required for this probability to exceed 0.9.
+
+43. A box contains 12 red and 8 blue balls. Five balls are selected without replacement. Find the probability that at least one ball is blue using the complementary event.
+
+44. A standard deck of 52 cards is shuffled. Six cards are selected simultaneously. Find the probability that at least one card is a face card.
+
+45. A fair die is rolled ten times. Find the probability that at least one score is a multiple of 3 and at least one score is not a multiple of 3.
+
+46. A manufacturing process produces components with an independent defect probability of 0.02. Determine the minimum number of components that must be inspected so that the probability of finding at least one defective component is greater than 0.95.
+
+47. A fair coin is tossed 12 times. Find the probability that at least one pair of consecutive tails occurs.
+
+48. Two fair dice are rolled 10 times. Find the probability that at least one double six occurs.
+
+49. A computer network consists of five independent communication links connected in series. Their respective probabilities of functioning are 0.99, 0.98, 0.97, 0.96 and 0.95.
+
+   a. Find the probability that all five links function correctly.
+
+   b. Find the probability that at least one link fails.
+
+   c. Determine the probability that exactly one link fails.
+
+50. A student takes an examination consisting of 15 independent multiple-choice questions. Each question has four options, with only one correct answer. The student guesses every answer.
+
+   a. Find the probability of getting all questions wrong.
+
+   b. Find the probability of getting at least one question correct.
+
+   c. Find the probability of getting at least 5 questions correct.
+
+   d. Determine the probability that the student gets fewer than 15 questions correct.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 5: Addition Law of Probability
+
+<badge color="success">50 Questions</badge> <badge color="info">IB Mathematics AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair six-sided die is rolled once. Find the probability of obtaining a 2 or a 5.
+
+2. A card is selected randomly from a standard deck of 52 cards. Find the probability of selecting a king or a queen.
+
+3. A number is selected randomly from 1 to 20 inclusive. Find the probability that it is divisible by 2 or 3.
+
+4. A bag contains 5 red, 7 blue and 8 green balls. One ball is selected randomly. Find the probability that it is red or blue.
+
+5. A fair die is rolled once. Let \(A\) represent obtaining an even number and \(B\) represent obtaining a number greater than 4. Find \(P(A\cup B)\).
+
+6. A number is selected randomly from 1 to 30 inclusive. Find the probability that it is a multiple of 4 or 5.
+
+7. A card is selected randomly from a standard deck. Find the probability that it is a heart or a diamond.
+
+8. A class has 16 students studying Biology, 14 studying Chemistry and 10 studying both subjects. If there are 30 students altogether, find the probability that a randomly selected student studies Biology or Chemistry.
+
+9. A fair die is rolled once. Find the probability of obtaining a prime number or an even number.
+
+10. A number is selected randomly from 1 to 50 inclusive. Find the probability that it is divisible by 3 or 7.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. Events \(A\) and \(B\) have probabilities \(P(A)=0.45\), \(P(B)=0.35\) and \(P(A\cap B)=0.15\). Calculate \(P(A\cup B)\).
+
+12. A card is selected randomly from a standard deck. Find the probability that it is a king or a heart.
+
+13. A number is selected randomly from 1 to 100 inclusive. Find the probability that it is divisible by 4 or 6.
+
+14. In a school, 60% of students study Mathematics, 45% study Physics and 25% study both. Find the probability that a randomly selected student studies Mathematics or Physics.
+
+15. A fair die is rolled once. Let \(A\) represent obtaining a number less than 4 and \(B\) represent obtaining an odd number. Calculate \(P(A\cup B)\).
+
+16. A bag contains 6 red, 5 blue and 4 yellow balls. Two balls are selected simultaneously. Find the probability that both balls are the same colour or both are red.
+
+17. A survey of 200 people reveals that 120 watch football, 90 watch basketball and 50 watch both. Find the probability that a randomly selected person watches football or basketball.
+
+18. A number is selected randomly from 1 to 60 inclusive. Find the probability that it is divisible by 2 or 3 but not both.
+
+19. A card is selected randomly from a standard deck. Find the probability that it is either a black card or a face card.
+
+20. Events \(A\) and \(B\) satisfy:
+\[
+P(A)=3x,\quad P(B)=2x,\quad P(A\cap B)=x
+\]
+If \(P(A\cup B)=0.8\), determine \(x\).
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. Two fair dice are rolled simultaneously. Find the probability that the sum is 7 or 11.
+
+22. A card is selected randomly from a standard deck. Find the probability that it is a red card or an ace.
+
+23. A number is selected randomly from 1 to 120 inclusive. Find the probability that it is divisible by 3 or 4.
+
+24. In a group of 80 students, 45 study Mathematics, 38 study Economics and 20 study both. Determine the probability that a randomly selected student studies at least one of the two subjects.
+
+25. A fair die is rolled once. Let:
+   - \(A\): obtaining a prime number.
+   - \(B\): obtaining an odd number.
+   - \(C\): obtaining a number greater than 3.
+
+   Find \(P(A\cup B\cup C)\).
+
+26. Two cards are selected simultaneously from a standard deck. Find the probability that at least one card is an ace or at least one card is a king.
+
+27. A number is selected randomly from 1 to 200 inclusive. Find the probability that it is divisible by 5 or 8.
+
+28. A survey finds that 55% of respondents use Instagram, 40% use TikTok and 25% use both platforms. Find the probability that a randomly selected respondent uses at least one of the platforms.
+
+29. Events \(A\), \(B\) and \(C\) satisfy:
+\[
+P(A)=0.4,\quad P(B)=0.5,\quad P(C)=0.3
+\]
+\[
+P(A\cap B)=0.2,\quad P(A\cap C)=0.1,\quad P(B\cap C)=0.15
+\]
+\[
+P(A\cap B\cap C)=0.05
+\]
+Calculate \(P(A\cup B\cup C)\).
+
+30. A fair die is rolled twice. Find the probability that the sum is even or the product is odd.
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. In a school of 300 students, 180 study Mathematics, 150 study Physics and 90 study Chemistry. Additionally, 80 study Mathematics and Physics, 50 study Mathematics and Chemistry, 40 study Physics and Chemistry, and 20 study all three subjects. Find the probability that a randomly selected student studies at least one of the three subjects.
+
+32. A card is selected randomly from a standard deck. Find the probability that it is a heart, a king or a face card.
+
+33. A number is selected randomly from 1 to 500 inclusive. Find the probability that it is divisible by 6, 10 or 15.
+
+34. Two fair dice are rolled simultaneously. Find the probability that the sum is even or at least one die shows a 6.
+
+35. In a survey of 150 people, 85 like tea, 75 like coffee and 60 like juice. Also, 40 like tea and coffee, 30 like tea and juice, 25 like coffee and juice, and 15 like all three. Find the probability that a randomly selected person likes at least one of the three drinks.
+
+36. Events \(A\), \(B\) and \(C\) have:
+\[
+P(A\cup B)=0.7,\quad P(A\cup C)=0.65
+\]
+\[
+P(B\cup C)=0.6
+\]
+If \(P(A)=0.4\), \(P(B)=0.45\) and \(P(C)=0.35\), determine \(P(A\cap B)\), \(P(A\cap C)\) and \(P(B\cap C)\).
+
+37. A number is selected randomly from 1 to 1000 inclusive. Find the probability that it is divisible by 4, 6 or 9.
+
+38. A fair die is rolled three times. Find the probability that at least one outcome is a 2 or at least one outcome is a 5.
+
+39. In a group of 100 students, 65 study Mathematics, 55 study Biology and 45 study Chemistry. Twenty-five study Mathematics and Biology, 20 study Mathematics and Chemistry, 15 study Biology and Chemistry, and 10 study all three. Find the probability that a randomly selected student studies exactly one subject.
+
+40. A company has three independent systems, A, B and C. Their respective probabilities of failure are 0.1, 0.15 and 0.2. Find the probability that at least one system fails.
+
+## Set 5 – IB Challenge (Questions 41–50)
+
+41. Events \(A\), \(B\) and \(C\) satisfy:
+\[
+P(A\cup B\cup C)=0.85
+\]
+\[
+P(A)=0.5,\quad P(B)=0.45,\quad P(C)=0.4
+\]
+\[
+P(A\cap B)=0.2,\quad P(A\cap C)=0.15
+\]
+\[
+P(B\cap C)=0.1
+\]
+Determine \(P(A\cap B\cap C)\).
+
+42. In a school of 500 students, 280 study Mathematics, 240 study Physics and 200 study Chemistry. A total of 120 study Mathematics and Physics, 100 study Mathematics and Chemistry, 90 study Physics and Chemistry, and 60 study all three. Find the number of students who study none of these subjects.
+
+43. A number is selected randomly from 1 to 1000 inclusive. Find the probability that it is divisible by at least one of 2, 3 or 5.
+
+44. Two cards are selected simultaneously from a standard deck. Find the probability that at least one card is a heart or both cards are kings.
+
+45. A fair die is rolled twice. Find the probability that the sum is a prime number or the product is a perfect square.
+
+46. In a survey, 70% of people use service A, 60% use service B and 50% use service C. The proportions using pairs of services are 40%, 35% and 30% respectively. If 20% use all three services, find the probability that a randomly selected person uses exactly two services.
+
+47. Events \(A\), \(B\) and \(C\) satisfy:
+\[
+P(A\cup B\cup C)=0.9
+\]
+\[
+P(A)=0.6,\quad P(B)=0.5,\quad P(C)=0.4
+\]
+\[
+P(A\cap B)=0.3,\quad P(A\cap C)=0.25
+\]
+\[
+P(B\cap C)=0.2
+\]
+Calculate the probability that exactly one of the three events occurs.
+
+48. A number is selected randomly from 1 to 1000 inclusive. Find the probability that it is divisible by exactly one of 2, 3 or 5.
+
+49. Three fair six-sided dice are rolled simultaneously. Find the probability that the sum is divisible by 2 or the product is divisible by 3.
+
+50. A university conducts a survey of 400 students about three academic platforms: A, B and C.
+
+   - 240 use platform A.
+   - 210 use platform B.
+   - 180 use platform C.
+   - 130 use both A and B.
+   - 110 use both A and C.
+   - 100 use both B and C.
+   - 70 use all three platforms.
+
+   Determine:
+
+   a. The probability that a student uses at least one platform.
+
+   b. The probability that a student uses none of the platforms.
+
+   c. The probability that a student uses exactly one platform.
+
+   d. The probability that a student uses exactly two platforms.
+
+   e. The probability that a student uses platform A only.
+
+   f. The probability that a student uses exactly one of platforms B and C.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 6: Multiplication Law of Probability
+
+<badge color="success">50 Questions</badge> <badge color="info">IB Mathematics AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair coin is tossed twice. Find the probability of obtaining heads on both tosses.
+
+2. A fair six-sided die is rolled twice. Find the probability of obtaining a 4 on both rolls.
+
+3. A bag contains 5 red and 3 blue balls. Two balls are selected with replacement. Find the probability that both are red.
+
+4. A card is selected from a standard deck, replaced, and another card is selected. Find the probability that both cards are kings.
+
+5. A fair coin is tossed three times. Find the probability of obtaining three heads.
+
+6. A fair die is rolled twice. Find the probability that the first roll is even and the second roll is odd.
+
+7. A bag contains 4 green and 6 yellow balls. Two balls are selected with replacement. Find the probability that the first is green and the second is yellow.
+
+8. A student answers two independent multiple-choice questions by guessing. Each question has four options, with one correct answer. Find the probability of answering both correctly.
+
+9. A fair die is rolled three times. Find the probability of obtaining a 6 on the first roll, a 5 on the second roll and a 4 on the third roll.
+
+10. A factory produces components with a probability of 0.95 that each component is non-defective. Assuming independence, find the probability that two randomly selected components are both non-defective.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. A bag contains 6 red and 4 blue balls. Two balls are selected without replacement. Find the probability that both are red.
+
+12. A standard deck of 52 cards is shuffled. Two cards are selected without replacement. Find the probability that both are aces.
+
+13. A box contains 8 white and 5 black balls. Three balls are selected without replacement. Find the probability that all three are white.
+
+14. A fair die is rolled twice. Find the probability that both outcomes are prime numbers.
+
+15. A fair coin is tossed four times. Find the probability of obtaining heads on the first and third tosses and tails on the second and fourth tosses.
+
+16. A bag contains 7 red, 5 blue and 8 green balls. Two balls are selected without replacement. Find the probability that the first is red and the second is blue.
+
+17. A class contains 12 boys and 18 girls. Two students are selected randomly without replacement. Find the probability that both selected students are girls.
+
+18. A machine has a 4% probability of producing a defective component. If five components are independently selected, find the probability that all five are non-defective.
+
+19. A card is selected from a standard deck, replaced, and another card is selected. Find the probability that the first card is a heart and the second is a face card.
+
+20. Two fair dice are rolled simultaneously. Find the probability that the first die shows an even number and the second die shows a number greater than 4.
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. A bag contains 5 red, 4 blue and 3 yellow balls. Three balls are selected without replacement. Find the probability that the first is red, the second is blue and the third is yellow.
+
+22. A standard deck of 52 cards is shuffled. Three cards are selected without replacement. Find the probability that all three are hearts.
+
+23. A fair die is rolled four times. Find the probability that every outcome is greater than 3.
+
+24. A box contains 10 defective and 30 non-defective components. Three components are selected without replacement. Find the probability that all three are non-defective.
+
+25. A fair coin is tossed five times. Find the probability of obtaining exactly the sequence H, T, H, H, T.
+
+26. A bag contains 8 red and 7 blue balls. Four balls are selected without replacement. Find the probability that the first two are red and the last two are blue.
+
+27. A student independently answers 8 multiple-choice questions by guessing. Each question has five possible answers, with one correct answer. Find the probability of answering all eight correctly.
+
+28. A fair six-sided die is rolled repeatedly. Find the probability of obtaining three consecutive sixes in the first three rolls.
+
+29. A box contains 6 red, 5 blue and 4 green balls. Two balls are selected without replacement. Find the probability that both are the same colour.
+
+30. A company has two production machines. Machine A produces 60% of the components and machine B produces 40%. Their respective defect rates are 2% and 5%. Two components are selected independently. Find the probability that both are defective.
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. A bag contains 6 red, 5 blue and 4 green balls. Four balls are selected without replacement. Find the probability that exactly two are red and two are blue.
+
+32. Three cards are selected without replacement from a standard deck. Find the probability that the first is an ace, the second is a king and the third is a queen.
+
+33. A fair die is rolled five times. Find the probability that exactly three rolls produce an even number.
+
+34. A committee of four students is selected randomly from 7 boys and 5 girls. Find the probability that all four selected students are girls.
+
+35. A manufacturing process produces components with an independent defect probability of 0.03. Find the probability that exactly two out of ten components are defective.
+
+36. A fair coin is tossed six times. Find the probability that the first three tosses are heads and the final three tosses are tails.
+
+37. A box contains 5 red, 6 blue and 4 yellow balls. Three balls are selected without replacement. Find the probability that exactly one ball of each colour is selected.
+
+38. Two fair dice are rolled repeatedly. Find the probability that the first occurrence of a double six happens on the third trial.
+
+39. A company has three independent production machines with probabilities of producing a non-defective component equal to 0.97, 0.95 and 0.92 respectively. Find the probability that all three machines produce non-defective components in one production cycle.
+
+40. A student independently guesses answers to 10 multiple-choice questions, each with four options. Find the probability of getting exactly 7 correct answers.
+
+## Set 5 – IB Challenge (Questions 41–50)
+
+41. A bag contains 8 red and 7 blue balls. Five balls are selected without replacement. Find the probability that exactly three are red and two are blue.
+
+42. A fair die is rolled six times. Find the probability that exactly two rolls produce a 6, given that the first roll is not a 6.
+
+43. A standard deck of cards is shuffled. Five cards are selected without replacement. Find the probability that exactly two are aces.
+
+44. A fair coin is tossed eight times. Find the probability that exactly five heads occur and no two tails are consecutive.
+
+45. A box contains 12 electronic components, of which 4 are defective. Five components are selected without replacement. Find the probability that exactly one component is defective.
+
+46. A company manufactures products using two machines. Machine A produces 70% of the products with a defect probability of 0.02. Machine B produces 30% with a defect probability of 0.05. Two products are selected independently.
+
+   a. Find the probability that both products are defective.
+
+   b. Find the probability that both products are non-defective.
+
+   c. Find the probability that exactly one product is defective.
+
+47. Three fair six-sided dice are rolled simultaneously. Find the probability that their scores are all different and their sum is even.
+
+48. A fair coin is tossed repeatedly until two consecutive heads occur. Find the probability that the first occurrence of two consecutive heads happens on the fourth toss.
+
+49. A student sits a test consisting of 12 independent multiple-choice questions. Each question has five options, with one correct answer. Find the probability that the student:
+
+   a. Gets exactly 4 questions correct.
+
+   b. Gets at least 4 questions correct.
+
+   c. Gets no more than 2 questions correct.
+
+   d. Gets all questions wrong.
+
+50. A bag contains 5 red, 4 blue and 3 green balls. Four balls are selected without replacement.
+
+   a. Find the probability that all four balls are red or blue.
+
+   b. Find the probability that exactly two balls are red and two are green.
+
+   c. Find the probability that at least one ball is green.
+
+   d. Find the probability that the first two balls are the same colour and the final two balls are also the same colour.
+
+   e. Find the probability that all four selected balls are of different colours.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 7: Independent and Dependent Events
+
+<badge color="success">50 Questions</badge> <badge color="info">IB Mathematics AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair coin is tossed twice. Determine whether the outcome of the first toss affects the outcome of the second toss.
+
+2. A fair six-sided die is rolled twice. Determine whether the two rolls are independent events.
+
+3. A card is selected from a standard deck, replaced, and another card is selected. Determine whether the two selections are independent.
+
+4. A bag contains 5 red and 7 blue balls. Two balls are selected without replacement. Determine whether the two selections are independent.
+
+5. A fair coin is tossed three times. Let \(A\) represent obtaining heads on the first toss and \(B\) represent obtaining heads on the third toss. Verify whether \(A\) and \(B\) are independent.
+
+6. A fair die is rolled once. Let \(A\) represent obtaining an even number and \(B\) represent obtaining a number greater than 3. Determine whether \(A\) and \(B\) are independent.
+
+7. A card is selected randomly from a standard deck. Let \(A\) represent selecting a heart and \(B\) represent selecting a king. Determine whether the events are independent.
+
+8. A bag contains 4 red and 6 blue balls. Two balls are selected with replacement. Determine whether the selections are independent.
+
+9. A bag contains 4 red and 6 blue balls. Two balls are selected without replacement. Find the probability that both are red and explain why the selections are dependent.
+
+10. A fair die is rolled twice. Let \(A\) represent obtaining a 6 on the first roll and \(B\) represent obtaining an odd number on the second roll. Determine whether the events are independent.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. Events \(A\) and \(B\) are independent. Given that \(P(A)=0.4\) and \(P(B)=0.6\), calculate \(P(A\cap B)\).
+
+12. Events \(A\) and \(B\) are independent. If \(P(A)=0.25\) and \(P(A\cap B)=0.15\), find \(P(B)\).
+
+13. Events \(A\) and \(B\) are independent. Given \(P(A)=0.7\) and \(P(B)=0.3\), calculate the probability that neither event occurs.
+
+14. Events \(A\) and \(B\) are independent. If \(P(A)=0.5\) and \(P(B)=0.4\), find the probability that exactly one event occurs.
+
+15. Events \(A\) and \(B\) are independent. Given:
+\[
+P(A\cup B)=0.76,\quad P(A)=0.6
+\]
+find \(P(B)\).
+
+16. A machine produces components independently, with a probability of 0.95 that each component is non-defective. Find the probability that three consecutive components are all non-defective.
+
+17. A fair coin is tossed five times. Find the probability that all five tosses produce the same outcome.
+
+18. A fair die is rolled three times. Find the probability that all three rolls produce an even number.
+
+19. A bag contains 6 red and 4 blue balls. Two balls are selected without replacement. Calculate the probability that the second ball is blue, given that the first ball is red.
+
+20. A bag contains 8 red and 12 blue balls. Two balls are selected with replacement. Find the probability that the first ball is red and the second is blue. Verify that the events are independent.
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. Events \(A\) and \(B\) are independent. Given:
+\[
+P(A)=0.35,\quad P(B)=0.8
+\]
+calculate:
+   a. \(P(A\cap B)\).
+
+   b. \(P(A'\cap B)\).
+
+   c. \(P(A'\cap B')\).
+
+22. Two fair dice are rolled simultaneously. Let \(A\) represent obtaining an even number on the first die and \(B\) represent obtaining a prime number on the second die. Determine whether the events are independent.
+
+23. A card is selected from a standard deck and replaced. A second card is then selected. Find the probability that the first card is a queen and the second card is a heart.
+
+24. A box contains 5 defective and 15 non-defective components. Two components are selected without replacement. Determine whether the events of selecting a defective first component and a defective second component are independent.
+
+25. Three independent machines have probabilities of functioning correctly of 0.98, 0.95 and 0.90 respectively. Find the probability that:
+   a. All three function correctly.
+
+   b. None functions correctly.
+
+   c. At least one fails.
+
+26. Events \(A\) and \(B\) are independent. Given:
+\[
+P(A\cup B)=0.82,\quad P(A\cap B)=0.24
+\]
+and \(P(A)=0.4\), determine \(P(B)\).
+
+27. A fair coin is tossed four times. Let \(A\) represent obtaining heads on the first toss and \(B\) represent obtaining exactly three heads overall. Determine whether \(A\) and \(B\) are independent.
+
+28. A bag contains 7 red and 5 blue balls. Two balls are selected without replacement. Calculate the probability that the second ball is red, given that the first ball is blue.
+
+29. A student independently guesses answers to six multiple-choice questions, each with four options and one correct answer. Find the probability of answering exactly two questions correctly.
+
+30. Events \(A\) and \(B\) are independent. Their probabilities satisfy:
+\[
+P(A)=2P(B),\quad P(A\cup B)=0.64
+\]
+Find \(P(A)\) and \(P(B)\).
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. A bag contains 5 red, 4 blue and 3 green balls. Three balls are selected without replacement. Find the probability that the first is red, the second is blue and the third is green.
+
+32. A fair coin is tossed repeatedly. Find the probability of obtaining at least one head in five independent tosses.
+
+33. A factory produces components with an independent defect probability of 0.04. A sample of 15 components is selected. Find the probability that exactly two components are defective.
+
+34. Events \(A\) and \(B\) are independent. Given:
+\[
+P(A\cap B)=0.18,\quad P(A'\cap B)=0.12
+\]
+find \(P(A)\) and \(P(B)\).
+
+35. Two events \(A\) and \(B\) are independent. If:
+\[
+P(A\cup B)=0.7,\quad P(A)=0.4
+\]
+determine \(P(B)\) and verify independence using the multiplication rule.
+
+36. A system consists of four independent components connected in parallel. The probabilities of individual component failure are 0.1, 0.15, 0.2 and 0.25 respectively. Find the probability that the entire system fails.
+
+37. A student takes two independent examinations. The probability of passing Mathematics is 0.8 and the probability of passing Physics is 0.7. Find the probability that:
+   a. Both examinations are passed.
+
+   b. Exactly one examination is passed.
+
+   c. Neither examination is passed.
+
+38. A fair die is rolled four times. Determine the probability that exactly two rolls produce a 6, given that the first roll is not a 6.
+
+39. A company operates three independent servers. Their probabilities of functioning correctly during a given period are 0.99, 0.97 and 0.95 respectively. The system remains operational if at least two servers function correctly. Find the probability that the system remains operational.
+
+40. A bag contains 10 red and 8 blue balls. Three balls are selected without replacement. Determine whether the events that the first and third balls are red are independent. Justify your answer mathematically.
+
+## Set 5 – IB Challenge (Questions 41–50)
+
+41. Events \(A\) and \(B\) are independent. Given:
+\[
+P(A\cup B)=0.88,\quad P(A'\cap B')=0.12
+\]
+and \(P(A)=0.6\), determine \(P(B)\).
+
+42. Three independent events \(A\), \(B\) and \(C\) have probabilities:
+\[
+P(A)=0.4,\quad P(B)=0.5,\quad P(C)=0.7
+\]
+Find the probability that exactly two events occur.
+
+43. A fair coin is tossed eight times. Find the probability that:
+   a. At least one head occurs.
+
+   b. At least one pair of consecutive heads occurs.
+
+   c. Exactly four heads occur.
+
+44. A manufacturer produces electronic components using two independent production lines. Line A produces 60% of the components with a defect probability of 0.02. Line B produces 40% with a defect probability of 0.05. Two components are selected independently. Find the probability that:
+   a. Both are defective.
+
+   b. Exactly one is defective.
+
+   c. Neither is defective.
+
+45. Events \(A\) and \(B\) are independent. Their probabilities are:
+\[
+P(A)=x,\quad P(B)=2x
+\]
+If \(P(A\cup B)=0.84\), find \(x\), subject to valid probability constraints.
+
+46. A system has three independent components. The system functions if all three components function correctly. Their respective failure probabilities are 0.05, 0.08 and 0.10. Find:
+   a. The probability that the system functions.
+
+   b. The probability that the system fails.
+
+   c. The probability that exactly one component fails.
+
+47. Three independent events have probabilities \(p\), \(2p\) and \(3p\). If the probability that none occurs is 0.336, determine the value of \(p\).
+
+48. A student answers 12 independent multiple-choice questions by guessing. Each question has five options, one of which is correct. Find the probability that:
+   a. All answers are incorrect.
+
+   b. At least one answer is correct.
+
+   c. Exactly three answers are correct.
+
+   d. At least 10 answers are correct.
+
+49. Events \(A\) and \(B\) are independent. Given:
+\[
+P(A\mid B)=0.45,\quad P(B\mid A')=0.6
+\]
+determine \(P(A)\) and \(P(B)\).
+
+50. A communication network consists of five independent components connected in a mixed arrangement. Components A and B are connected in parallel, while components C, D and E are connected in series with the parallel subsystem.
+
+   Their probabilities of functioning correctly are:
+
+   \[
+   P(A)=0.9,\quad P(B)=0.85
+   \]
+   \[
+   P(C)=0.98,\quad P(D)=0.95,\quad P(E)=0.92
+   \]
+
+   a. Find the probability that the parallel subsystem functions.
+
+   b. Find the probability that the parallel subsystem fails.
+
+   c. Find the probability that the entire network functions.
+
+   d. Find the probability that the entire network fails.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 8: Conditional Probability
+
+<badge color="success">50 Questions</badge> <badge color="info">IB Mathematics AA & AI</badge>
+
+## Set 1 – Foundation (Questions 1–10)
+
+1. A fair six-sided die is rolled once. Given that the outcome is even, find the probability that it is greater than 3.
+
+2. A card is selected randomly from a standard deck of 52 cards. Given that the card is red, find the probability that it is a heart.
+
+3. A bag contains 5 red and 7 blue balls. One ball is selected randomly. Given that the selected ball is not blue, find the probability that it is red.
+
+4. A fair die is rolled once. Given that the outcome is greater than 2, find the probability that it is prime.
+
+5. A class contains 18 boys and 22 girls. Given that a randomly selected student is a girl, find the probability that the student is one of the 10 girls who study Mathematics.
+
+6. A number is selected randomly from 1 to 30 inclusive. Given that the number is even, find the probability that it is divisible by 4.
+
+7. A standard deck of cards is shuffled. Given that a selected card is a face card, find the probability that it is a king.
+
+8. Two fair dice are rolled. Given that their sum is 8, find the probability that the first die shows a 3.
+
+9. A bag contains 4 red, 5 blue and 6 green balls. Given that a selected ball is not green, find the probability that it is blue.
+
+10. A fair coin is tossed twice. Given that at least one head occurs, find the probability that both tosses produce heads.
+
+## Set 2 – Intermediate (Questions 11–20)
+
+11. Events \(A\) and \(B\) satisfy:
+\[
+P(A)=0.6,\quad P(B)=0.5,\quad P(A\cap B)=0.3
+\]
+Find \(P(A\mid B)\) and \(P(B\mid A)\).
+
+12. In a school, 60% of students study Mathematics, 45% study Physics and 30% study both. Find the probability that a student studies Physics given that they study Mathematics.
+
+13. A card is selected randomly from a standard deck. Given that it is a black card, find the probability that it is a spade.
+
+14. A bag contains 6 red and 4 blue balls. Two balls are selected without replacement. Given that the first ball is red, find the probability that the second ball is blue.
+
+15. A survey of 200 people reveals that 120 use a particular social media platform, 80 use another platform and 50 use both. Find the probability that a person uses the second platform given that they use the first.
+
+16. A fair die is rolled twice. Given that the sum is greater than 8, find the probability that at least one die shows a 6.
+
+17. A class has 30 students, of whom 18 are girls. Twelve students study Chemistry, including 8 girls. Find the probability that a randomly selected Chemistry student is a girl.
+
+18. A number is selected randomly from 1 to 50 inclusive. Given that the number is divisible by 2, find the probability that it is also divisible by 5.
+
+19. Two cards are drawn without replacement from a standard deck. Given that the first card is an ace, find the probability that the second card is also an ace.
+
+20. Events \(A\) and \(B\) satisfy:
+\[
+P(A\cup B)=0.8,\quad P(A)=0.5,\quad P(B)=0.6
+\]
+Find \(P(A\mid B)\).
+
+## Set 3 – Upper Intermediate (Questions 21–30)
+
+21. A bag contains 5 red, 4 blue and 3 green balls. Two balls are selected without replacement. Given that the first ball is red, find the probability that the second ball is blue or green.
+
+22. A survey of 150 students reveals that 90 study Mathematics, 70 study Biology and 40 study both. Find the probability that a randomly selected student studies Mathematics given that they study Biology.
+
+23. Two fair dice are rolled simultaneously. Given that the product of their scores is even, find the probability that their sum is odd.
+
+24. A standard deck of cards is shuffled. Two cards are selected without replacement. Given that the first card is a heart, find the probability that the second card is also a heart.
+
+25. A factory produces 40% of its components using machine A and 60% using machine B. Machine A has a defect rate of 2%, while machine B has a defect rate of 5%. Find the probability that a randomly selected defective component came from machine A.
+
+26. A fair coin is tossed three times. Given that at least two heads occur, find the probability of obtaining exactly three heads.
+
+27. A number is selected randomly from 1 to 100 inclusive. Given that it is divisible by 3 or 5, find the probability that it is divisible by both 3 and 5.
+
+28. In a group of 80 students, 45 study Mathematics, 40 study Physics and 20 study both. Find the probability that a student studies Physics given that they study at least one of the two subjects.
+
+29. A box contains 8 defective and 22 non-defective components. Two components are selected without replacement. Given that the first component is defective, find the probability that the second is non-defective.
+
+30. Events \(A\) and \(B\) satisfy:
+\[
+P(A\mid B)=0.7,\quad P(B)=0.4,\quad P(A)=0.5
+\]
+Calculate \(P(B\mid A)\).
+
+## Set 4 – Advanced IB Applications (Questions 31–40)
+
+31. A school has 300 students. Of these, 180 study Mathematics, 150 study Physics and 90 study both. Find the probability that a student studies Mathematics given that they study at least one of the two subjects.
+
+32. A factory produces products using three machines A, B and C. They produce 30%, 45% and 25% of the total output respectively. Their defect rates are 2%, 3% and 4%. Given that a randomly selected product is defective, find the probability that it was manufactured by machine C.
+
+33. Two fair dice are rolled. Given that their sum is at least 9, find the probability that both dice show odd numbers.
+
+34. A bag contains 6 red, 5 blue and 4 yellow balls. Three balls are selected without replacement. Given that exactly two balls are red, find the probability that the third ball is yellow.
+
+35. A survey of 200 people reveals that 120 watch football, 100 watch basketball and 70 watch both. Given that a randomly selected person watches at least one of the sports, find the probability that they watch football only.
+
+36. A standard deck of cards is shuffled. Three cards are selected without replacement. Given that the first two cards are hearts, find the probability that the third card is also a heart.
+
+37. A company employs 60% men and 40% women. Of the men, 20% have managerial positions, while 35% of the women have managerial positions. Find the probability that an employee is a woman given that the employee is a manager.
+
+38. A fair die is rolled four times. Given that exactly one roll produces a 6, find the probability that the first roll is the 6.
+
+39. In a school, 55% of students study Chemistry, 40% study Biology and 25% study both. Find the probability that a student studies Chemistry given that they do not study Biology.
+
+40. A company manufactures electronic devices using two production lines. Line A produces 65% of devices with a defect probability of 0.03. Line B produces 35% with a defect probability of 0.06. Find the probability that a defective device came from line B.
+
+## Set 5 – IB Challenge (Questions 41–50)
+
+41. Events \(A\) and \(B\) satisfy:
+\[
+P(A\mid B)=0.6,\quad P(B\mid A)=0.4
+\]
+and \(P(A)=0.5\). Find \(P(B)\) and \(P(A\cap B)\).
+
+42. A survey of 500 students reveals that 280 study Mathematics, 240 study Physics and 150 study both. Find:
+   a. \(P(M\mid P)\).
+
+   b. \(P(P\mid M)\).
+
+   c. \(P(M'\mid P)\).
+
+   d. \(P(P'\mid M')\).
+
+43. A fair six-sided die is rolled twice. Given that the sum of the scores is even, find the probability that both scores are even.
+
+44. A factory produces components using three machines A, B and C. Their production proportions are 0.5, 0.3 and 0.2 respectively. Their defect rates are 0.02, 0.04 and 0.05.
+
+   a. Find the probability that a randomly selected component is defective.
+
+   b. Given that a component is defective, find the probability that it came from machine A.
+
+   c. Given that a component is non-defective, find the probability that it came from machine C.
+
+45. A bag contains 5 red, 4 blue and 3 green balls. Three balls are selected without replacement. Given that at least one ball is green, find the probability that exactly two balls are green.
+
+46. Two cards are selected simultaneously from a standard deck. Given that at least one card is an ace, find the probability that both cards are aces.
+
+47. Events \(A\) and \(B\) satisfy:
+\[
+P(A)=0.65,\quad P(B)=0.5,\quad P(A\mid B)=0.7
+\]
+Find:
+   a. \(P(A\cap B)\).
+
+   b. \(P(B\mid A)\).
+
+   c. \(P(A\cup B)\).
+
+   d. \(P(A'\mid B)\).
+
+48. A medical screening test has the following characteristics:
+   - 4% of a population has a particular condition.
+   - The test correctly identifies 95% of people with the condition.
+   - The test correctly identifies 90% of people without the condition.
+
+   Find:
+   a. The probability that a randomly selected person tests positive.
+
+   b. The probability that a person who tests positive actually has the condition.
+
+   c. The probability that a person who tests negative actually does not have the condition.
+
+49. A university has three faculties: Science, Business and Engineering. They account for 40%, 35% and 25% of students respectively. The probabilities that a student passes a particular examination are 0.85, 0.75 and 0.90 respectively.
+
+   a. Find the probability that a randomly selected student passes.
+
+   b. Given that a student passes, find the probability that they belong to Engineering.
+
+   c. Given that a student fails, find the probability that they belong to Business.
+
+50. A company receives electronic components from three suppliers A, B and C. Their respective contributions are 50%, 30% and 20%. The defect rates are 1%, 3% and 5%.
+
+   a. Find the probability that a randomly selected component is defective.
+
+   b. Given that a component is defective, find the probability that it came from supplier A.
+
+   c. Given that a component is defective, find the probability that it came from supplier B or C.
+
+   d. If two components are independently selected from the overall production, find the probability that both are defective.
+
+   e. Given that at least one of the two components is defective, find the probability that both are defective.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# IB Diploma Mathematics – Topic 9: Venn Diagrams and Probability
+
+## Set 1: Foundation
+
+1. In a class of 30 students, 18 study Mathematics, 12 study Physics, and 5 study both subjects. Find the probability that a randomly selected student studies:
+   a) Mathematics only  
+   b) Physics only  
+   c) Both subjects  
+   d) Neither subject.
+
+2. Let \(A\) and \(B\) be two events such that \(P(A)=0.6\), \(P(B)=0.4\), and \(P(A\cap B)=0.2\). Find:
+   a) \(P(A\cup B)\)  
+   b) \(P(A\cap B')\)  
+   c) \(P(A'\cap B)\)  
+   d) \(P(A'\cap B')\).
+
+3. In a group of 40 students, 25 play football, 16 play basketball, and 9 play both. Find the number who play:
+   a) Football only  
+   b) Basketball only  
+   c) At least one sport  
+   d) Neither sport.
+
+4. Given \(P(A)=0.7\), \(P(B)=0.5\), and \(P(A\cup B)=0.9\), calculate \(P(A\cap B)\).
+
+5. A survey of 50 people shows that 32 like tea, 28 like coffee, and 15 like both. Find the probability that a randomly selected person:
+   a) Likes tea only  
+   b) Likes coffee only  
+   c) Likes neither  
+   d) Likes exactly one of the two drinks.
+
+6. In a Venn diagram, \(P(A\cap B)=0.15\), \(P(A\cap B')=0.25\), \(P(A'\cap B)=0.35\). Find:
+   a) \(P(A)\)  
+   b) \(P(B)\)  
+   c) \(P(A\cup B)\)  
+   d) \(P(A'\cap B')\).
+
+7. Given \(P(A)=0.45\), \(P(B)=0.55\), and \(P(A\cap B)=0.3\), find the probability that exactly one of \(A\) or \(B\) occurs.
+
+8. A school has 100 students. 60 study Biology, 45 study Chemistry, and 25 study both. Find the probability that a student selected at random studies neither subject.
+
+9. Given \(P(A\cup B)=0.8\), \(P(A)=0.5\), and \(P(A\cap B)=0.2\), calculate \(P(B)\).
+
+10. Two events \(A\) and \(B\) have probabilities \(0.3\) and \(0.6\), respectively. If they are mutually exclusive, find:
+    a) \(P(A\cap B)\)  
+    b) \(P(A\cup B)\)  
+    c) \(P(A'\cap B')\).
+
+## Set 2: Intermediate
+
+11. In a survey of 80 students, 42 study French, 35 study German, and 18 study both. Determine the number of students who study:
+    a) French only  
+    b) German only  
+    c) Exactly one language  
+    d) Neither language.
+
+12. In a group of 120 people, 65 own a laptop, 58 own a tablet, and 30 own both. Calculate the probability that a randomly selected person owns:
+    a) A laptop but not a tablet  
+    b) A tablet but not a laptop  
+    c) Both devices  
+    d) Neither device.
+
+13. Let \(A\) and \(B\) be events with \(P(A)=0.65\), \(P(B)=0.55\), and \(P(A\cup B)=0.85\). Find:
+    a) \(P(A\cap B)\)  
+    b) \(P(A\cap B')\)  
+    c) \(P(A'\cap B)\)  
+    d) \(P(A'\cap B')\).
+
+14. A survey of 200 households finds that 110 have a television subscription, 95 have an internet subscription, and 70 have both. Find the number of households that have:
+    a) Only television  
+    b) Only internet  
+    c) At least one subscription  
+    d) Neither subscription.
+
+15. In a class, 70% of students study Mathematics, 60% study Economics, and 45% study both. Find the probability that a randomly selected student studies Mathematics or Economics, but not both.
+
+16. Given \(P(A\cap B')=0.28\), \(P(A'\cap B)=0.32\), and \(P(A'\cap B')=0.18\), find:
+    a) \(P(A\cap B)\)  
+    b) \(P(A)\)  
+    c) \(P(B)\)  
+    d) \(P(A\cup B)\).
+
+17. In a group of 150 students, 85 study Chemistry, 75 study Biology, and 40 study both. Find the probability that a randomly selected student studies Biology, given that they study Chemistry.
+
+18. Let \(A\) and \(B\) be events such that \(P(A)=0.4\), \(P(B)=0.7\), and \(P(A\cap B')=0.15\). Calculate:
+    a) \(P(A\cap B)\)  
+    b) \(P(A'\cap B)\)  
+    c) \(P(A'\cap B')\)  
+    d) \(P(A\cup B)\).
+
+19. A school survey shows that 55% of students play football, 40% play volleyball, and 20% play neither. Find the probability that a randomly selected student plays both sports.
+
+20. Given \(P(A\cup B)=0.92\), \(P(A\cap B')=0.31\), and \(P(A'\cap B)=0.42\), determine all four regions of the Venn diagram.
+
+## Set 3: Upper Intermediate – Three-Set Venn Diagrams
+
+21. In a group of 100 students, 50 study Mathematics, 45 study Physics, and 40 study Chemistry. Also, 20 study Mathematics and Physics, 18 study Mathematics and Chemistry, 15 study Physics and Chemistry, and 8 study all three subjects. Find the number who study:
+    a) Mathematics and Physics only  
+    b) Mathematics and Chemistry only  
+    c) Physics and Chemistry only  
+    d) Exactly one subject  
+    e) None of the three subjects.
+
+22. Let \(A\), \(B\), and \(C\) be events. Given:
+    \[
+    P(A)=0.5,\quad P(B)=0.4,\quad P(C)=0.3
+    \]
+    \[
+    P(A\cap B)=0.2,\quad P(A\cap C)=0.15
+    \]
+    \[
+    P(B\cap C)=0.1,\quad P(A\cap B\cap C)=0.05
+    \]
+    Find \(P(A\cup B\cup C)\).
+
+23. In a survey of 150 people, 80 like football, 65 like basketball, and 60 like tennis. Also, 35 like football and basketball, 30 like football and tennis, 25 like basketball and tennis, and 15 like all three. Find the number who like:
+    a) Football only  
+    b) Basketball only  
+    c) Tennis only  
+    d) Exactly two sports  
+    e) None of the sports.
+
+24. Three events \(A\), \(B\), and \(C\) have:
+    \[
+    P(A\cup B\cup C)=0.85
+    \]
+    \[
+    P(A)=0.5,\quad P(B)=0.45,\quad P(C)=0.4
+    \]
+    \[
+    P(A\cap B)=0.25,\quad P(A\cap C)=0.2
+    \]
+    \[
+    P(B\cap C)=0.15
+    \]
+    Find \(P(A\cap B\cap C)\).
+
+25. In a school of 200 students, 120 study Mathematics, 100 study Physics, and 90 study Chemistry. Of these, 60 study Mathematics and Physics, 50 study Mathematics and Chemistry, 45 study Physics and Chemistry, and 30 study all three. Find the number who study exactly two subjects.
+
+26. Given:
+    \[
+    P(A\cap B\cap C)=0.08
+    \]
+    \[
+    P(A\cap B)=0.20,\quad P(A\cap C)=0.18
+    \]
+    \[
+    P(B\cap C)=0.16
+    \]
+    Find the probabilities of the three pairwise-only regions.
+
+27. In a group of 300 people, 180 use social media platform \(A\), 150 use platform \(B\), and 120 use platform \(C\). Also, 90 use \(A\) and \(B\), 75 use \(A\) and \(C\), 60 use \(B\) and \(C\), and 40 use all three. Determine the number who use:
+    a) Exactly one platform  
+    b) Exactly two platforms  
+    c) All three platforms  
+    d) None of the platforms.
+
+28. Let \(A\), \(B\), and \(C\) be events such that:
+    \[
+    P(A\cup B\cup C)=0.9
+    \]
+    \[
+    P(A)=0.6,\quad P(B)=0.5,\quad P(C)=0.4
+    \]
+    \[
+    P(A\cap B)=0.3,\quad P(A\cap C)=0.25
+    \]
+    \[
+    P(B\cap C)=0.2
+    \]
+    Find the probability that exactly one event occurs.
+
+29. A survey of 240 students shows that 130 study Mathematics, 110 study Biology, and 100 study Chemistry. The numbers studying each pair are 60, 55, and 50 respectively, while 25 study all three. Find the probability that a randomly selected student studies:
+    a) Exactly one subject  
+    b) Exactly two subjects  
+    c) At least two subjects  
+    d) None of the subjects.
+
+30. Given three events \(A\), \(B\), and \(C\), determine \(P(A'\cap B'\cap C')\) if:
+    \[
+    P(A\cup B\cup C)=0.78.
+    \]
+
+## Set 4: Advanced IB Applications
+
+31. A university survey of 500 students finds that 280 study Mathematics, 240 study Physics, and 200 study Computer Science. A total of 130 study Mathematics and Physics, 110 study Mathematics and Computer Science, and 90 study Physics and Computer Science. If 60 study all three subjects, find the probability that a randomly selected student studies exactly one subject.
+
+32. In a population, the probabilities of three events are:
+    \[
+    P(A)=0.7,\quad P(B)=0.6,\quad P(C)=0.5
+    \]
+    \[
+    P(A\cap B)=0.45,\quad P(A\cap C)=0.35
+    \]
+    \[
+    P(B\cap C)=0.3,\quad P(A\cap B\cap C)=0.2.
+    \]
+    Find the probability that exactly two events occur.
+
+33. A survey of 400 households records ownership of three devices: smartphones, tablets, and laptops. The results show that 320 own smartphones, 240 own tablets, and 200 own laptops. Also, 190 own smartphones and tablets, 160 own smartphones and laptops, 130 own tablets and laptops, and 100 own all three. Find the probability that a randomly selected household owns exactly two devices.
+
+34. Events \(A\), \(B\), and \(C\) satisfy:
+    \[
+    P(A\cup B\cup C)=0.95
+    \]
+    \[
+    P(A)=0.65,\quad P(B)=0.6,\quad P(C)=0.55
+    \]
+    \[
+    P(A\cap B)=0.4,\quad P(A\cap C)=0.35
+    \]
+    \[
+    P(B\cap C)=0.3.
+    \]
+    Calculate \(P(A\cap B\cap C)\) and the probability that none of the events occurs.
+
+35. In a school, 65% of students study French, 55% study Spanish, and 40% study German. Also, 30% study French and Spanish, 25% study French and German, and 20% study Spanish and German. If 12% study all three languages, find the percentage who study exactly one language.
+
+36. A company has 1,000 employees. Of these, 600 use software \(A\), 550 use software \(B\), and 450 use software \(C\). A total of 350 use \(A\) and \(B\), 280 use \(A\) and \(C\), 250 use \(B\) and \(C\), and 180 use all three. Find the number who use at least two software packages.
+
+37. Let \(A\), \(B\), and \(C\) be events with:
+    \[
+    P(A)=0.55,\quad P(B)=0.5,\quad P(C)=0.45
+    \]
+    \[
+    P(A\cap B)=0.3,\quad P(A\cap C)=0.25
+    \]
+    \[
+    P(B\cap C)=0.2,\quad P(A\cap B\cap C)=0.1.
+    \]
+    Find:
+    a) \(P(A\cap B'\cap C')\)  
+    b) \(P(A'\cap B\cap C')\)  
+    c) \(P(A'\cap B'\cap C)\)  
+    d) \(P(A'\cap B'\cap C')\).
+
+38. A survey of 300 people shows that 170 watch channel \(A\), 150 watch channel \(B\), and 130 watch channel \(C\). A total of 80 watch \(A\) and \(B\), 70 watch \(A\) and \(C\), 65 watch \(B\) and \(C\), and 40 watch all three. Find the probability that a person who watches channel \(A\) also watches at least one of the other two channels.
+
+39. In a group of 250 students, 140 study Mathematics, 130 study Economics, and 120 study Business Studies. The number studying Mathematics and Economics is 70, Mathematics and Business Studies is 65, and Economics and Business Studies is 60. If 35 study all three, determine the number studying none of the subjects.
+
+40. Events \(A\), \(B\), and \(C\) are such that:
+    \[
+    P(A\cup B\cup C)=0.88
+    \]
+    \[
+    P(A\cap B'\cap C')=0.18
+    \]
+    \[
+    P(A'\cap B\cap C')=0.16
+    \]
+    \[
+    P(A'\cap B'\cap C)=0.14
+    \]
+    \[
+    P(A\cap B\cap C')=0.10
+    \]
+    \[
+    P(A\cap B'\cap C)=0.08
+    \]
+    \[
+    P(A'\cap B\cap C)=0.12.
+    \]
+    Find \(P(A\cap B\cap C)\).
+
+## Set 5: IB Challenge
+
+41. Three events \(A\), \(B\), and \(C\) satisfy:
+    \[
+    P(A)=0.6,\quad P(B)=0.55,\quad P(C)=0.5
+    \]
+    \[
+    P(A\cap B)=0.35,\quad P(A\cap C)=0.3
+    \]
+    \[
+    P(B\cap C)=0.25.
+    \]
+    Determine the range of possible values of \(P(A\cap B\cap C)\) for which all eight regions of the Venn diagram have non-negative probabilities.
+
+42. In a survey of 500 people, 280 read newspaper \(A\), 250 read newspaper \(B\), and 220 read newspaper \(C\). A total of 150 read \(A\) and \(B\), 130 read \(A\) and \(C\), and 120 read \(B\) and \(C\). If 70 read none of the newspapers, find the number who read all three newspapers.
+
+43. Events \(A\), \(B\), and \(C\) satisfy:
+    \[
+    P(A\cup B\cup C)=0.92
+    \]
+    \[
+    P(A)=0.65,\quad P(B)=0.6,\quad P(C)=0.55
+    \]
+    \[
+    P(A\cap B)=0.4,\quad P(A\cap C)=0.32
+    \]
+    \[
+    P(B\cap C)=0.3.
+    \]
+    Determine the probability that exactly two events occur.
+
+44. In a population, \(P(A)=0.7\), \(P(B)=0.65\), and \(P(C)=0.6\). Suppose:
+    \[
+    P(A\cap B)=0.5,\quad P(A\cap C)=0.45
+    \]
+    \[
+    P(B\cap C)=0.4.
+    \]
+    Find the minimum possible value of \(P(A\cup B\cup C)\).
+
+45. A school has 600 students. 350 study Mathematics, 300 study Physics, and 280 study Chemistry. The number studying Mathematics and Physics is 180, Mathematics and Chemistry is 160, and Physics and Chemistry is 150. Find the minimum number of students who must study all three subjects.
+
+46. Let \(A\), \(B\), and \(C\) be events with:
+    \[
+    P(A\cup B\cup C)=0.9
+    \]
+    and
+    \[
+    P(A\cap B\cap C)=0.1.
+    \]
+    If the probabilities of exactly one event and exactly two events are equal, and \(P(A')=0.4\), \(P(B')=0.5\), determine the probability of exactly one event.
+
+47. In a group of 400 students, 220 study Mathematics, 200 study Physics, and 180 study Chemistry. At least one subject is studied by 350 students. If 100 study Mathematics and Physics, 90 study Mathematics and Chemistry, and 80 study Physics and Chemistry, find the number who study all three subjects and the number who study exactly one subject.
+
+48. Let \(A\), \(B\), and \(C\) be events. Given:
+    \[
+    P(A\cap B')=0.3,\quad P(A'\cap B)=0.25
+    \]
+    \[
+    P(A\cap B)=0.2,\quad P(C)=0.4
+    \]
+    and
+    \[
+    P(C\cap A)=0.15,\quad P(C\cap B)=0.12.
+    \]
+    If \(P(A\cap B\cap C)=0.08\), find \(P(A\cup B\cup C)\).
+
+49. Three events \(A\), \(B\), and \(C\) satisfy:
+    \[
+    P(A\cup B)=0.8,\quad P(B\cup C)=0.75
+    \]
+    \[
+    P(A\cup C)=0.7,\quad P(A\cup B\cup C)=0.9.
+    \]
+    If \(P(A)=0.5\), \(P(B)=0.45\), and \(P(C)=0.4\), determine \(P(A\cap B\cap C)\).
+
+50. A university conducts a survey of 1,000 students to determine participation in three activities: debating, music, and sports. The results show that 520 participate in debating, 480 in music, and 450 in sports. A total of 250 participate in debating and music, 220 in debating and sports, and 200 in music and sports. If 100 students participate in none of the activities:
+    a) Find the number who participate in all three activities.  
+    b) Find the number who participate in exactly one activity.  
+    c) Find the number who participate in exactly two activities.  
+    d) Find the probability that a randomly selected student participates in at least two activities.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# IB Diploma Mathematics – Topic 10: Probability Trees and Tree Diagrams
+
+## Set 1: Foundation
+
+1. A bag contains 4 red balls and 6 blue balls. One ball is selected at random. Draw a probability tree diagram and find the probability of selecting:
+   a) A red ball  
+   b) A blue ball.
+
+2. A fair coin is tossed twice. Draw a tree diagram and find the probability of obtaining:
+   a) Two heads  
+   b) Exactly one head  
+   c) No heads.
+
+3. A box contains 5 green pens and 3 black pens. Two pens are selected with replacement. Find the probability that:
+   a) Both pens are green  
+   b) Both pens are black  
+   c) One pen is green and one is black.
+
+4. A fair die is rolled twice. Find the probability that:
+   a) Both outcomes are even  
+   b) Both outcomes are odd  
+   c) The first outcome is greater than 3 and the second is less than 4.
+
+5. A bag contains 3 red and 7 yellow counters. A counter is selected, its colour recorded, and it is replaced. A second counter is selected. Find the probability of selecting two counters of the same colour.
+
+6. A student has a probability of 0.7 of passing Mathematics and 0.8 of passing Physics. Assuming the results are independent, find the probability that the student:
+   a) Passes both subjects  
+   b) Fails both subjects  
+   c) Passes exactly one subject.
+
+7. A machine produces an item that is defective with probability 0.04. Two items are selected independently. Find the probability that:
+   a) Both are defective  
+   b) Neither is defective  
+   c) Exactly one is defective.
+
+8. A weather forecast predicts a probability of 0.6 of rain on Saturday and 0.4 of rain on Sunday. Assuming independence, calculate the probability that it rains on both days.
+
+9. A fair coin is tossed three times. Find the probability of obtaining:
+   a) Three heads  
+   b) Exactly two heads  
+   c) At least one tail  
+   d) Three identical outcomes.
+
+10. A bag contains 2 white balls and 5 black balls. Two balls are selected with replacement. Find the probability that the two balls have different colours.
+
+## Set 2: Intermediate – Sampling Without Replacement
+
+11. A bag contains 5 red balls and 4 blue balls. Two balls are selected without replacement. Find the probability that:
+    a) Both are red  
+    b) Both are blue  
+    c) The first is red and the second is blue  
+    d) The two balls have different colours.
+
+12. A box contains 6 green and 4 yellow counters. Two counters are selected without replacement. Draw a tree diagram and find the probability of selecting at least one yellow counter.
+
+13. A class contains 12 boys and 18 girls. Two students are selected at random without replacement. Find the probability that:
+    a) Both are boys  
+    b) Both are girls  
+    c) One is a boy and one is a girl.
+
+14. A bag contains 3 white, 4 black, and 5 red balls. Two balls are selected without replacement. Find the probability that both balls are of the same colour.
+
+15. A box contains 8 working batteries and 2 defective batteries. Two batteries are selected without replacement. Find the probability that at least one is defective.
+
+16. A card is selected from a standard deck of 52 cards and is not replaced. A second card is then selected. Find the probability that:
+    a) Both cards are aces  
+    b) Neither card is an ace  
+    c) Exactly one card is an ace.
+
+17. A bag contains 7 red counters and 5 blue counters. Three counters are selected without replacement. Find the probability that all three are red.
+
+18. A committee has 5 men and 7 women. Two members are selected randomly without replacement. Find the probability that the committee selection includes at least one woman.
+
+19. A box contains 4 faulty and 16 non-faulty components. Two components are selected without replacement. Find the probability that:
+    a) Both are faulty  
+    b) Exactly one is faulty  
+    c) Neither is faulty.
+
+20. A bag contains 5 red, 3 blue, and 2 green balls. Two balls are selected without replacement. Find the probability that the second ball is green.
+
+## Set 3: Upper Intermediate – Conditional Branching
+
+21. A factory uses two machines, \(M_1\) and \(M_2\). Machine \(M_1\) produces 60% of the items, while \(M_2\) produces 40%. The probability of a defective item from \(M_1\) is 0.03 and from \(M_2\) is 0.05. Draw a tree diagram and find the probability that a randomly selected item is defective.
+
+22. A student travels to school by bus with probability 0.7 and by train with probability 0.3. The probability of arriving late by bus is 0.1, while the probability of arriving late by train is 0.2. Find the probability that the student arrives late.
+
+23. A company has two suppliers, \(A\) and \(B\). Supplier \(A\) provides 70% of its products and supplier \(B\) provides 30%. The probability of a defective product from \(A\) is 0.02 and from \(B\) is 0.06. Find the probability that a randomly selected product is:
+    a) Defective  
+    b) Non-defective  
+    c) From supplier \(B\) and defective.
+
+24. A weather model predicts that it will rain on a given day with probability 0.3. If it rains, the probability of heavy traffic is 0.8. If it does not rain, the probability of heavy traffic is 0.2. Find the probability of heavy traffic.
+
+25. A student can reach school using either route \(A\) or route \(B\). The student uses route \(A\) with probability 0.65 and route \(B\) with probability 0.35. The probability of being late using route \(A\) is 0.08 and using route \(B\) is 0.15. Find the probability that the student:
+    a) Is late  
+    b) Is on time  
+    c) Uses route \(B\) and arrives on time.
+
+26. A medical test has a probability of 0.95 of giving a positive result when a person has a disease. It has a probability of 0.08 of giving a positive result when a person does not have the disease. The probability that a randomly selected person has the disease is 0.02. Draw a tree diagram and find the probability of a positive test result.
+
+27. A company manufactures products in two factories. Factory \(A\) produces 55% of the products and Factory \(B\) produces 45%. The probability that a product from Factory \(A\) passes inspection is 0.96, while the corresponding probability for Factory \(B\) is 0.92. Find the probability that a randomly selected product passes inspection.
+
+28. A football team wins a match with probability 0.6. If it wins, the probability that it scores more than two goals is 0.7. If it does not win, the probability that it scores more than two goals is 0.2. Find the probability that the team scores more than two goals.
+
+29. A bank classifies customers as low-risk or high-risk. The probability that a customer is low-risk is 0.75. The probability that a low-risk customer defaults on a loan is 0.02, while the probability that a high-risk customer defaults is 0.15. If the probability of a customer being high-risk is 0.25, find the overall probability of default.
+
+30. A product is selected from one of three factories \(A\), \(B\), and \(C\), which produce 40%, 35%, and 25% of total production respectively. Their defect probabilities are 0.02, 0.04, and 0.06 respectively. Find the probability that a randomly selected product is defective.
+
+## Set 4: Advanced IB Applications
+
+31. A disease affects 3% of a population. A medical test has a sensitivity of 96% and a specificity of 92%. A randomly selected person is tested.
+    a) Draw a probability tree diagram.  
+    b) Find the probability of a positive result.  
+    c) Find the probability of a negative result.
+
+32. A company receives components from three suppliers. Supplier \(A\) provides 50%, supplier \(B\) provides 30%, and supplier \(C\) provides 20% of all components. Their respective defect rates are 1%, 3%, and 5%.
+    a) Find the probability that a randomly selected component is defective.  
+    b) Find the probability that it is non-defective.  
+    c) Find the probability that it comes from supplier \(C\) and is defective.
+
+33. A student takes two independent examinations. The probability of passing the first examination is 0.8. The probability of passing the second examination is 0.7 if the student passes the first, and 0.5 if the student fails the first.
+    a) Draw a tree diagram.  
+    b) Find the probability of passing both examinations.  
+    c) Find the probability of passing exactly one examination.  
+    d) Find the probability of failing both examinations.
+
+34. A company has two production lines, \(A\) and \(B\). Line \(A\) produces 65% of all items. The probability of an item being defective is 0.04 for line \(A\) and 0.07 for line \(B\). An item is selected at random.
+    a) Find the probability that it is defective.  
+    b) Given that it is defective, find the probability that it came from line \(B\).
+
+35. A football team plays two matches. The probability of winning the first match is 0.65. If the team wins the first match, the probability of winning the second is 0.75. If it loses the first match, the probability of winning the second is 0.4.
+    a) Draw a tree diagram.  
+    b) Find the probability of winning both matches.  
+    c) Find the probability of winning exactly one match.  
+    d) Find the probability of losing both matches.
+
+36. A box contains 4 red and 6 blue balls. Two balls are selected without replacement. If the first ball is red, a third ball is added to the box, and if the first ball is blue, no ball is added. Find the probability that the second ball is red.
+
+37. A medical screening programme tests a population in which 4% of people have a particular condition. The test gives a positive result for 98% of people with the condition and a negative result for 95% of people without it.
+    a) Draw a tree diagram.  
+    b) Find the probability of a positive test result.  
+    c) Find the probability that a randomly selected person has the condition and receives a negative result.
+
+38. A manufacturer uses two machines, \(A\) and \(B\). Machine \(A\) produces 70% of the output and machine \(B\) produces 30%. The probability that an item from \(A\) is defective is 0.02. The probability that an item from \(B\) is defective is 0.05. Two items are selected independently from the total production. Find the probability that exactly one item is defective.
+
+39. A student answers a multiple-choice question correctly with probability 0.75. If the student answers the first question correctly, the probability of answering the second correctly is 0.9. If the student answers the first question incorrectly, the probability of answering the second correctly is 0.6. Find the probability that:
+    a) Both answers are correct  
+    b) Exactly one answer is correct  
+    c) Both answers are incorrect.
+
+40. A company receives 60% of its orders from online customers and 40% from in-store customers. The probability of an order being returned is 0.08 for online customers and 0.03 for in-store customers. Two orders are selected independently. Find the probability that exactly one order is returned.
+
+## Set 5: IB Challenge
+
+41. A medical condition affects 2% of a population. A test has sensitivity 97% and specificity 94%.
+    a) Draw a probability tree diagram.  
+    b) Calculate the probability that a randomly selected person tests positive.  
+    c) Given that a person tests positive, find the probability that they have the condition.
+
+42. A factory operates three machines \(A\), \(B\), and \(C\), producing 45%, 35%, and 20% of all items respectively. Their defect rates are 2%, 4%, and 7%.
+    a) Find the overall probability of a defective item.  
+    b) Given that an item is defective, find the probability that it came from machine \(C\).  
+    c) Given that an item is non-defective, find the probability that it came from machine \(A\).
+
+43. A student sits three examinations. The probability of passing the first is 0.8. The probability of passing the second is 0.9 if the first is passed, and 0.6 otherwise. The probability of passing the third is 0.85 if both previous examinations are passed, 0.7 if exactly one is passed, and 0.4 if neither is passed.
+    a) Draw a probability tree diagram.  
+    b) Find the probability of passing all three examinations.  
+    c) Find the probability of passing exactly two examinations.  
+    d) Find the probability of failing all three examinations.
+
+44. A company manufactures products at factories \(A\), \(B\), and \(C\). Their production proportions are 0.5, 0.3, and 0.2 respectively. The probabilities of a product being defective are 0.02, 0.05, and 0.08 respectively. A product is selected and found to be defective.
+    a) Find the probability that it came from factory \(A\).  
+    b) Find the probability that it came from factory \(B\).  
+    c) Find the probability that it came from factory \(C\).
+
+45. A bag contains 5 red and 4 blue balls. Two balls are selected without replacement. If both balls are red, one blue ball is added to the bag. If both balls are blue, one red ball is added. If the balls are of different colours, no ball is added. A third ball is then selected. Find the probability that the third ball is red.
+
+46. A company uses two suppliers, \(A\) and \(B\), to provide components. Supplier \(A\) provides 60% of components and supplier \(B\) provides 40%. The probability of a defective component is 0.03 from \(A\) and 0.06 from \(B\). A component is tested. If it is defective, it is replaced by a component from the same supplier, selected independently. Find the probability that both the original and replacement components are defective.
+
+47. A population is screened for two independent medical conditions, \(A\) and \(B\). The probabilities of having the conditions are 0.04 and 0.06 respectively. A test for condition \(A\) has sensitivity 0.95 and specificity 0.98. A test for condition \(B\) has sensitivity 0.9 and specificity 0.96. Find the probability that a randomly selected person tests positive for both conditions.
+
+48. A basketball player takes three free throws. The probability of scoring the first is 0.8. If the first is scored, the probability of scoring the second is 0.85; otherwise, it is 0.65. If both first and second throws are scored, the probability of scoring the third is 0.9. If exactly one of the first two is scored, the probability of scoring the third is 0.7. If neither is scored, the probability of scoring the third is 0.5. Find the probability that the player scores exactly two free throws.
+
+49. A company receives products from three suppliers \(A\), \(B\), and \(C\), which supply 50%, 30%, and 20% respectively. The defect probabilities are 0.02, 0.04, and 0.08. A product is selected randomly and tested. If it is defective, it is tested again using an independent test with sensitivity 0.95 and false-positive probability 0.03. Find the probability that both tests give positive results.
+
+50. A medical condition affects 5% of a population. Two independent diagnostic tests are used. Test \(A\) has sensitivity 96% and specificity 94%. Test \(B\) has sensitivity 92% and specificity 97%. Both tests are administered to a randomly selected person.
+    a) Draw a probability tree diagram showing the possible outcomes.  
+    b) Find the probability that both tests are positive.  
+    c) Find the probability that exactly one test is positive.  
+    d) Given that both tests are positive, find the probability that the person has the condition.
+
+---
+
+If you want, I can:
+
+- Continuar con ejercicios de árboles
+- Explicar concepto de diagramas de árboles
+- Resolver primer problema del nuevo set

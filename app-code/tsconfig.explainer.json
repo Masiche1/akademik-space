@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "paths": {
+      "@/convex/*": ["./convex/*"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "src/explainer/**/*.ts",
+    "src/explainer/**/*.tsx",
+    "src/vite-env.d.ts",
+    "src/content/types.ts",
+    "src/content/courses/cie-igcse-maths/unit-4/explainer-4-1.ts",
+    "src/content/courses/cie-igcse-maths/unit-4/lesson-4-1.ts"
+  ]
+}

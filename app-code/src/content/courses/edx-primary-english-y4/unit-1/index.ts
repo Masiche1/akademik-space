@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Spelling and Word Knowledge",
   description:
     "Complex prefixes and suffixes, homophones, commonly misspelt words, spelling patterns and word origins.",
-  lessons: [lesson101, lesson102, lesson103, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson101,
+    lesson102,
+    lesson103,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

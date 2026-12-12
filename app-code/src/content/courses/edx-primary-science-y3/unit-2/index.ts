@@ -14,5 +14,14 @@ export const unit2: Unit = {
   title: "The Human Body and Plants",
   description:
     "Skeleton, muscles and joints, teeth and digestion, plant parts and functions, and photosynthesis.",
-  lessons: [lesson211, lesson212, lesson213, exam21, exam22, exam23, exam24, exam25],
+  lessons: [
+    lesson211,
+    lesson212,
+    lesson213,
+    exam21,
+    exam22,
+    exam23,
+    exam24,
+    exam25,
+  ],
 };

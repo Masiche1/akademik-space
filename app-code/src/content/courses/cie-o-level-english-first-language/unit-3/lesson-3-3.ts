@@ -10,7 +10,10 @@ export const lesson133: Lesson = {
     { term: "Extract", definition: "Passage from play for analysis." },
     { term: "Dramatic tension", definition: "Suspense/audience anticipation." },
     { term: "Climactic scene", definition: "Highest tension moment." },
-    { term: "Character motivation", definition: "Why character acts as they do." },
+    {
+      term: "Character motivation",
+      definition: "Why character acts as they do.",
+    },
     { term: "Stagecraft", definition: "Art of staging performance." },
     { term: "Denouement", definition: "Resolution after climax." },
   ],
@@ -35,11 +38,15 @@ export const lesson133: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Extract analysis", statement: "Position+dialogue+staging+tension=dramatic analysis." },
+          {
+            name: "Extract analysis",
+            statement: "Position+dialogue+staging+tension=dramatic analysis.",
+          },
         ],
         workedExample: {
           problem: "Extract ends with character's entrance.",
-          solution: "Entrance creates anticipation — analyse how staging/dialogue builds tension before reveal.",
+          solution:
+            "Entrance creates anticipation — analyse how staging/dialogue builds tension before reveal.",
         },
       },
       questions: [
@@ -60,10 +67,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Stage directions", statement: "Reveal performance intent — movement, tone, mood." },
+              {
+                kind: "convention",
+                name: "Stage directions",
+                statement: "Reveal performance intent — movement, tone, mood.",
+              },
             ],
             steps: [
-              { reasoning: "Directions = performance intent.", working: "intent", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Directions = performance intent.",
+                working: "intent",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** They reveal performance intent",
             commonErrors: ["Choosing (b) — they're essential."],
@@ -77,13 +93,24 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Position", statement: "Extract's place in play affects meaning — build-up vs climax." },
+              {
+                kind: "convention",
+                name: "Position",
+                statement:
+                  "Extract's place in play affects meaning — build-up vs climax.",
+              },
             ],
             steps: [
-              { reasoning: "Position affects interpretation.", working: "position", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Position affects interpretation.",
+                working: "position",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Position affects meaning — build-up vs climax vs resolution.",
+            finalAnswer:
+              "Position affects meaning — build-up vs climax vs resolution.",
             commonErrors: ["Analysing extract in isolation."],
           },
         },
@@ -95,12 +122,31 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dramatic tension", statement: "Conflict, stakes, pacing, audience anticipation." },
+              {
+                kind: "skill",
+                name: "Dramatic tension",
+                statement: "Conflict, stakes, pacing, audience anticipation.",
+              },
             ],
             steps: [
-              { reasoning: "Identify conflict and stakes.", working: "conflict", marks: 1, markCode: "AO2" },
-              { reasoning: "Consider pacing — fast/slow sections.", working: "pacing", marks: 1, markCode: "AO2" },
-              { reasoning: "Audience anticipation — what will happen?", working: "anticipation", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Identify conflict and stakes.",
+                working: "conflict",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Consider pacing — fast/slow sections.",
+                working: "pacing",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Audience anticipation — what will happen?",
+                working: "anticipation",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Conflict+stakes+pacing+anticipation=tension.",
@@ -121,28 +167,92 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Extract", statement: "Directions, position, tension, staging." },
+              {
+                kind: "skill",
+                name: "Extract",
+                statement: "Directions, position, tension, staging.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Reveal performance intent.", working: "directions", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Affects meaning — build-up vs climax.", working: "position", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Reveal performance intent.",
+                working: "directions",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Affects meaning — build-up vs climax.",
+                working: "position",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Conflict, stakes, pacing, anticipation.", working: "tension", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Conflict, stakes, pacing, anticipation.",
+                working: "tension",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Lighting, sound, movement, positioning.", working: "staging", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Lighting, sound, movement, positioning.",
+                working: "staging",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) performance intent (b) build-up vs climax (c) conflict+stakes+pacing (d) lighting+sound+movement",
+            finalAnswer:
+              "(a) performance intent (b) build-up vs climax (c) conflict+stakes+pacing (d) lighting+sound+movement",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Ignoring staging elements."],
@@ -165,10 +275,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Extract position", statement: "Position shapes meaning — build-up vs climax." },
+              {
+                kind: "convention",
+                name: "Extract position",
+                statement: "Position shapes meaning — build-up vs climax.",
+              },
             ],
             steps: [
-              { reasoning: "Position affects meaning.", working: "meaning", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Position affects meaning.",
+                working: "meaning",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Its meaning and interpretation",
             commonErrors: ["Analysing extract in isolation."],
@@ -182,13 +301,23 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Context", statement: "Prior events build tension the extract relies on." },
+              {
+                kind: "convention",
+                name: "Context",
+                statement: "Prior events build tension the extract relies on.",
+              },
             ],
             steps: [
-              { reasoning: "Prior events build tension.", working: "tension", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Prior events build tension.",
+                working: "tension",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Prior events build the tension the extract depends on.",
+            finalAnswer:
+              "Prior events build the tension the extract depends on.",
             commonErrors: ["Ignoring context before extract."],
           },
         },
@@ -209,10 +338,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Climactic scene", statement: "Highest tension/turning point." },
+              {
+                kind: "definition",
+                name: "Climactic scene",
+                statement: "Highest tension/turning point.",
+              },
             ],
             steps: [
-              { reasoning: "Climax = peak.", working: "peak", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Climax = peak.",
+                working: "peak",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** The moment of peak tension",
             commonErrors: ["Confusing with denouement."],
@@ -226,13 +364,23 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Pacing", statement: "Controls urgency and suspense." },
+              {
+                kind: "convention",
+                name: "Pacing",
+                statement: "Controls urgency and suspense.",
+              },
             ],
             steps: [
-              { reasoning: "Pacing controls tension.", working: "tension", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Pacing controls tension.",
+                working: "tension",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Fast=pacing urgency; slow=suspense — affects tension.",
+            finalAnswer:
+              "Fast=pacing urgency; slow=suspense — affects tension.",
             commonErrors: ["Ignoring pacing shifts."],
           },
         },
@@ -244,12 +392,31 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Building tension", statement: "Conflict, pacing, entrances, dialogue escalate." },
+              {
+                kind: "skill",
+                name: "Building tension",
+                statement: "Conflict, pacing, entrances, dialogue escalate.",
+              },
             ],
             steps: [
-              { reasoning: "Conflict/stakes escalate.", working: "conflict", marks: 1, markCode: "AO2" },
-              { reasoning: "Pacing quickens toward peak.", working: "pacing", marks: 1, markCode: "AO2" },
-              { reasoning: "Stagecraft (entrances, lighting) heightens.", working: "stagecraft", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Conflict/stakes escalate.",
+                working: "conflict",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Pacing quickens toward peak.",
+                working: "pacing",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Stagecraft (entrances, lighting) heightens.",
+                working: "stagecraft",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Conflict+pacing+stagecraft=build toward climax.",
@@ -273,10 +440,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Denouement", statement: "Resolution/unravelling after climax." },
+              {
+                kind: "definition",
+                name: "Denouement",
+                statement: "Resolution/unravelling after climax.",
+              },
             ],
             steps: [
-              { reasoning: "Denouement = resolution.", working: "resolution", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Denouement = resolution.",
+                working: "resolution",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** The resolution after the climax",
             commonErrors: ["Confusing with climax."],
@@ -290,13 +466,23 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Entrances", statement: "Create anticipation, signal change, shift power." },
+              {
+                kind: "convention",
+                name: "Entrances",
+                statement: "Create anticipation, signal change, shift power.",
+              },
             ],
             steps: [
-              { reasoning: "Entrances create anticipation.", working: "anticipation", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Entrances create anticipation.",
+                working: "anticipation",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "They create anticipation and may shift power/tension.",
+            finalAnswer:
+              "They create anticipation and may shift power/tension.",
             commonErrors: ["Entrances as mere logistics."],
           },
         },
@@ -317,10 +503,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Stage directions", statement: "Reveal intent, tone, mood." },
+              {
+                kind: "convention",
+                name: "Stage directions",
+                statement: "Reveal intent, tone, mood.",
+              },
             ],
             steps: [
-              { reasoning: "Directions = intent.", working: "intent", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Directions = intent.",
+                working: "intent",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Performance intent and mood",
             commonErrors: ["Skipping stage directions."],
@@ -334,12 +529,31 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Anticipation", statement: "Withheld information and pacing create suspense." },
+              {
+                kind: "skill",
+                name: "Anticipation",
+                statement: "Withheld information and pacing create suspense.",
+              },
             ],
             steps: [
-              { reasoning: "Withheld info creates suspense.", working: "withheld", marks: 1, markCode: "AO2" },
-              { reasoning: "Pacing controls release of tension.", working: "pacing", marks: 1, markCode: "AO2" },
-              { reasoning: "Audience anticipates outcome.", working: "outcome", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Withheld info creates suspense.",
+                working: "withheld",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Pacing controls release of tension.",
+                working: "pacing",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Audience anticipates outcome.",
+                working: "outcome",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Withheld info+pacing+anticipation=suspense.",
@@ -363,10 +577,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Extract analysis", statement: "Text + performance elements." },
+              {
+                kind: "convention",
+                name: "Extract analysis",
+                statement: "Text + performance elements.",
+              },
             ],
             steps: [
-              { reasoning: "Text + performance.", working: "both", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Text + performance.",
+                working: "both",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Both text and performance",
             commonErrors: ["Text-only analysis."],
@@ -380,10 +603,19 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Whole-play context", statement: "Extract gains meaning from its place in the drama." },
+              {
+                kind: "skill",
+                name: "Whole-play context",
+                statement: "Extract gains meaning from its place in the drama.",
+              },
             ],
             steps: [
-              { reasoning: "Place in play = meaning.", working: "place", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Place in play = meaning.",
+                working: "place",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Extract's place in the drama gives it meaning.",
@@ -404,28 +636,92 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Extract", statement: "Directions, position, tension, staging." },
+              {
+                kind: "skill",
+                name: "Extract",
+                statement: "Directions, position, tension, staging.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Reveal performance intent.", working: "directions", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Affects meaning — build-up vs climax.", working: "position", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Reveal performance intent.",
+                working: "directions",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Affects meaning — build-up vs climax.",
+                working: "position",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Conflict, stakes, pacing, anticipation.", working: "tension", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Conflict, stakes, pacing, anticipation.",
+                working: "tension",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Lighting, sound, movement, positioning.", working: "staging", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Lighting, sound, movement, positioning.",
+                working: "staging",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) performance intent (b) build-up vs climax (c) conflict+stakes+pacing (d) lighting+sound+movement",
+            finalAnswer:
+              "(a) performance intent (b) build-up vs climax (c) conflict+stakes+pacing (d) lighting+sound+movement",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Elements listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Elements listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Ignoring staging elements."],
@@ -453,11 +749,15 @@ export const lesson133: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Dramatic theme", statement: "Conflict+choices+resolution=theme and meaning." },
+          {
+            name: "Dramatic theme",
+            statement: "Conflict+choices+resolution=theme and meaning.",
+          },
         ],
         workedExample: {
           problem: "Play ends with villain unpunished.",
-          solution: "Resolution suggests theme of moral ambiguity — author questions whether justice exists.",
+          solution:
+            "Resolution suggests theme of moral ambiguity — author questions whether justice exists.",
         },
       },
       questions: [
@@ -478,10 +778,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Conflict-theme", statement: "Conflict embodies thematic ideas." },
+              {
+                kind: "convention",
+                name: "Conflict-theme",
+                statement: "Conflict embodies thematic ideas.",
+              },
             ],
             steps: [
-              { reasoning: "Conflict embodies ideas.", working: "embodies", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Conflict embodies ideas.",
+                working: "embodies",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Conflict embodies ideas",
             commonErrors: ["Choosing (b) — conflict has meaning."],
@@ -495,10 +804,19 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Choices", statement: "Reveal values, flaws, ideals — drive theme." },
+              {
+                kind: "convention",
+                name: "Choices",
+                statement: "Reveal values, flaws, ideals — drive theme.",
+              },
             ],
             steps: [
-              { reasoning: "Choices reveal values/flaws.", working: "values", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Choices reveal values/flaws.",
+                working: "values",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Reveal values, flaws, ideals — drive theme.",
@@ -513,12 +831,32 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Resolution", statement: "How conflict ends suggests author's view on justice/meaning." },
+              {
+                kind: "skill",
+                name: "Resolution",
+                statement:
+                  "How conflict ends suggests author's view on justice/meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Justice served=social order theme.", working: "justice", marks: 1, markCode: "AO2" },
-              { reasoning: "Tragedy=flawed humanity theme.", working: "tragedy", marks: 1, markCode: "AO2" },
-              { reasoning: "Ambiguity=questions about meaning.", working: "ambiguity", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Justice served=social order theme.",
+                working: "justice",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Tragedy=flawed humanity theme.",
+                working: "tragedy",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Ambiguity=questions about meaning.",
+                working: "ambiguity",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Justice/tragedy/ambiguity=author's thematic view.",
@@ -539,28 +877,93 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme", statement: "Conflict, choices, resolution, common themes." },
+              {
+                kind: "skill",
+                name: "Theme",
+                statement: "Conflict, choices, resolution, common themes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Conflict embodies ideas.", working: "conflict", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Values, flaws, ideals.", working: "choices", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Conflict embodies ideas.",
+                working: "conflict",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Values, flaws, ideals.",
+                working: "choices",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Justice, tragedy, ambiguity=author's view.", working: "resolution", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple outcomes.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Justice, tragedy, ambiguity=author's view.",
+                working: "resolution",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple outcomes.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Power, betrayal, ambition, justice, identity, society.", working: "themes", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Power, betrayal, ambition, justice, identity, society.",
+                working: "themes",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) embodies ideas (b) values+flaws+ideals (c) justice/tragedy/ambiguity (d) power/betrayal/ambition",
+            finalAnswer:
+              "(a) embodies ideas (b) values+flaws+ideals (c) justice/tragedy/ambiguity (d) power/betrayal/ambition",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Outcomes clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Themes listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Outcomes clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Themes listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Theme without conflict/choices analysis."],
@@ -583,10 +986,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Theme", statement: "Central idea explored through drama." },
+              {
+                kind: "definition",
+                name: "Theme",
+                statement: "Central idea explored through drama.",
+              },
             ],
             steps: [
-              { reasoning: "Theme = central idea.", working: "idea", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Theme = central idea.",
+                working: "idea",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** The central idea being explored",
             commonErrors: ["Theme as plot summary."],
@@ -600,10 +1012,20 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Choices", statement: "Decisions expose what characters (and author) value." },
+              {
+                kind: "convention",
+                name: "Choices",
+                statement:
+                  "Decisions expose what characters (and author) value.",
+              },
             ],
             steps: [
-              { reasoning: "Choices expose values.", working: "values", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Choices expose values.",
+                working: "values",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Decisions expose what characters and author value.",
@@ -627,10 +1049,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Resolution themes", statement: "Punishment = justice/restoration." },
+              {
+                kind: "convention",
+                name: "Resolution themes",
+                statement: "Punishment = justice/restoration.",
+              },
             ],
             steps: [
-              { reasoning: "Punished villain = justice.", working: "justice", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Punished villain = justice.",
+                working: "justice",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Justice or moral order",
             commonErrors: ["Resolution as afterthought."],
@@ -644,10 +1075,20 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Ambiguity", statement: "Questions justice/meaning — invites interpretation." },
+              {
+                kind: "skill",
+                name: "Ambiguity",
+                statement:
+                  "Questions justice/meaning — invites interpretation.",
+              },
             ],
             steps: [
-              { reasoning: "Ambiguity questions meaning.", working: "questions", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Ambiguity questions meaning.",
+                working: "questions",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Questions justice/meaning — leaves theme open.",
@@ -662,12 +1103,31 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Motifs", statement: "Repeated symbols accumulate thematic meaning." },
+              {
+                kind: "skill",
+                name: "Motifs",
+                statement: "Repeated symbols accumulate thematic meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Repetition builds association.", working: "repetition", marks: 1, markCode: "AO2" },
-              { reasoning: "Symbols accumulate meaning.", working: "meaning", marks: 1, markCode: "AO2" },
-              { reasoning: "Links scenes/ideas across play.", working: "links", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Repetition builds association.",
+                working: "repetition",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Symbols accumulate meaning.",
+                working: "meaning",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Links scenes/ideas across play.",
+                working: "links",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Repetition+symbols+links=develop theme.",
@@ -691,10 +1151,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Conflict-theme link", statement: "Power struggle = hierarchy/control." },
+              {
+                kind: "convention",
+                name: "Conflict-theme link",
+                statement: "Power struggle = hierarchy/control.",
+              },
             ],
             steps: [
-              { reasoning: "Power = hierarchy.", working: "hierarchy", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Power = hierarchy.",
+                working: "hierarchy",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Social hierarchy or control",
             commonErrors: ["Conflict as plot only."],
@@ -708,13 +1177,23 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Character viewpoints", statement: "Each character represents a position on theme." },
+              {
+                kind: "skill",
+                name: "Character viewpoints",
+                statement: "Each character represents a position on theme.",
+              },
             ],
             steps: [
-              { reasoning: "Characters = positions.", working: "positions", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Characters = positions.",
+                working: "positions",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Each character embodies a different position on theme.",
+            finalAnswer:
+              "Each character embodies a different position on theme.",
             commonErrors: ["One character = one theme only."],
           },
         },
@@ -735,10 +1214,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Theme sources", statement: "Conflict, choices, resolution." },
+              {
+                kind: "convention",
+                name: "Theme sources",
+                statement: "Conflict, choices, resolution.",
+              },
             ],
             steps: [
-              { reasoning: "Three sources.", working: "sources", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Three sources.",
+                working: "sources",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Conflict, choices and resolution",
             commonErrors: ["Theme as stated message."],
@@ -752,15 +1240,35 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Setting and theme", statement: "Place/time reflect or contrast thematic ideas." },
+              {
+                kind: "skill",
+                name: "Setting and theme",
+                statement: "Place/time reflect or contrast thematic ideas.",
+              },
             ],
             steps: [
-              { reasoning: "Setting reflects theme.", working: "reflects", marks: 1, markCode: "AO2" },
-              { reasoning: "Or contrasts it for effect.", working: "contrasts", marks: 1, markCode: "AO2" },
-              { reasoning: "Atmosphere reinforces meaning.", working: "atmosphere", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Setting reflects theme.",
+                working: "reflects",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Or contrasts it for effect.",
+                working: "contrasts",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Atmosphere reinforces meaning.",
+                working: "atmosphere",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Reflects+contrasts+atmosphere=setting supports theme.",
+            finalAnswer:
+              "Reflects+contrasts+atmosphere=setting supports theme.",
             commonErrors: ["Setting as backdrop only."],
           },
         },
@@ -781,10 +1289,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Moral dilemma", statement: "Conflicting values force difficult choice." },
+              {
+                kind: "convention",
+                name: "Moral dilemma",
+                statement: "Conflicting values force difficult choice.",
+              },
             ],
             steps: [
-              { reasoning: "Dilemma = values.", working: "values", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Dilemma = values.",
+                working: "values",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Conflicting values and choices",
             commonErrors: ["Dilemma as simple choice."],
@@ -798,13 +1315,23 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Implicit theme", statement: "Shown through action — audience draws conclusion." },
+              {
+                kind: "skill",
+                name: "Implicit theme",
+                statement: "Shown through action — audience draws conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Shown not told.", working: "shown", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Shown not told.",
+                working: "shown",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Shown through action — audience draws the conclusion.",
+            finalAnswer:
+              "Shown through action — audience draws the conclusion.",
             commonErrors: ["Theme as lecture."],
           },
         },
@@ -822,28 +1349,92 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme", statement: "Conflict, choices, resolution, common themes." },
+              {
+                kind: "skill",
+                name: "Theme",
+                statement: "Conflict, choices, resolution, common themes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Conflict embodies ideas.", working: "conflict", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Values, flaws, ideals.", working: "choices", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Conflict embodies ideas.",
+                working: "conflict",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Values, flaws, ideals.",
+                working: "choices",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Justice, tragedy, ambiguity=author's view.", working: "resolution", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple outcomes.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Justice, tragedy, ambiguity=author's view.",
+                working: "resolution",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple outcomes.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Power, betrayal, ambition, justice, identity.", working: "themes", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Power, betrayal, ambition, justice, identity.",
+                working: "themes",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) embodies ideas (b) values+flaws+ideals (c) justice/tragedy/ambiguity (d) power/betrayal/ambition",
+            finalAnswer:
+              "(a) embodies ideas (b) values+flaws+ideals (c) justice/tragedy/ambiguity (d) power/betrayal/ambition",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Outcomes clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Themes listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Outcomes clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Themes listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Theme without conflict/choices analysis."],
@@ -871,11 +1462,16 @@ export const lesson133: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Drama essay", statement: "Intro+thesis→evidence paragraphs→conclusion. Dialogue+directions+analysis." },
+          {
+            name: "Drama essay",
+            statement:
+              "Intro+thesis→evidence paragraphs→conclusion. Dialogue+directions+analysis.",
+          },
         ],
         workedExample: {
           problem: "Write essay on 'the role of women' in a play.",
-          solution: "Intro: thesis on portrayal. Body: character evidence + staging + dialogue. Conclusion: significance to theme.",
+          solution:
+            "Intro: thesis on portrayal. Body: character evidence + staging + dialogue. Conclusion: significance to theme.",
         },
       },
       questions: [
@@ -896,10 +1492,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Evidence", statement: "Dialogue and stage directions as primary evidence." },
+              {
+                kind: "convention",
+                name: "Evidence",
+                statement: "Dialogue and stage directions as primary evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Dialogue+directions=evidence.", working: "evidence", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Dialogue+directions=evidence.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Dialogue and stage directions",
             commonErrors: ["Choosing (b) — that's summary."],
@@ -913,10 +1518,19 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Citation", statement: "Act/scene numbers, character names, brief quotes." },
+              {
+                kind: "convention",
+                name: "Citation",
+                statement: "Act/scene numbers, character names, brief quotes.",
+              },
             ],
             steps: [
-              { reasoning: "Reference act/scene.", working: "act/scene", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Reference act/scene.",
+                working: "act/scene",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Act/scene numbers+character names+brief quotes.",
@@ -931,12 +1545,31 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Analysis vs summary", statement: "Analyse how/why — techniques, effects, meaning." },
+              {
+                kind: "skill",
+                name: "Analysis vs summary",
+                statement: "Analyse how/why — techniques, effects, meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Ask 'how' and 'why' not 'what'.", working: "how/why", marks: 1, markCode: "AO2" },
-              { reasoning: "Analyse dramatic techniques.", working: "techniques", marks: 1, markCode: "AO2" },
-              { reasoning: "Link to theme/meaning.", working: "theme", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Ask 'how' and 'why' not 'what'.",
+                working: "how/why",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Analyse dramatic techniques.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Link to theme/meaning.",
+                working: "theme",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "How/why+techniques+effects+theme — not plot summary.",
@@ -957,29 +1590,98 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Drama essay", statement: "Evidence, citation, analysis, structure." },
+              {
+                kind: "skill",
+                name: "Drama essay",
+                statement: "Evidence, citation, analysis, structure.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Dialogue and stage directions.", working: "evidence", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Act/scene+character names+quotes.", working: "citation", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Dialogue and stage directions.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Act/scene+character names+quotes.",
+                working: "citation",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "How/why+techniques+effects+theme.", working: "analysis", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple aspects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "How/why+techniques+effects+theme.",
+                working: "analysis",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple aspects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Intro+thesis→evidence paragraphs→conclusion.", working: "structure", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple parts.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Intro+thesis→evidence paragraphs→conclusion.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple parts.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) dialogue+directions (b) act/scene+names (c) how/why not what (d) intro-body-conclusion",
+            finalAnswer:
+              "(a) dialogue+directions (b) act/scene+names (c) how/why not what (d) intro-body-conclusion",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Analysis clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Structure clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Analysis clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Structure clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Plot summary instead of analysis."],
           },
@@ -1001,10 +1703,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Thesis", statement: "Main argument guiding essay." },
+              {
+                kind: "convention",
+                name: "Thesis",
+                statement: "Main argument guiding essay.",
+              },
             ],
             steps: [
-              { reasoning: "Thesis = argument.", working: "argument", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Thesis = argument.",
+                working: "argument",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Present the main argument",
             commonErrors: ["Thesis as plot summary."],
@@ -1018,10 +1729,19 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Introduction", statement: "Context + thesis statement." },
+              {
+                kind: "convention",
+                name: "Introduction",
+                statement: "Context + thesis statement.",
+              },
             ],
             steps: [
-              { reasoning: "Context then thesis.", working: "thesis", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Context then thesis.",
+                working: "thesis",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Give context then state thesis/argument.",
@@ -1045,10 +1765,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Evidence", statement: "Dialogue and stage directions." },
+              {
+                kind: "convention",
+                name: "Evidence",
+                statement: "Dialogue and stage directions.",
+              },
             ],
             steps: [
-              { reasoning: "Dialogue+directions.", working: "evidence", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Dialogue+directions.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Dialogue and stage directions",
             commonErrors: ["Choosing (b) — that's summary."],
@@ -1062,13 +1791,23 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Conclusion", statement: "Summarises argument + significance." },
+              {
+                kind: "convention",
+                name: "Conclusion",
+                statement: "Summarises argument + significance.",
+              },
             ],
             steps: [
-              { reasoning: "Restate significance.", working: "significance", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Restate significance.",
+                working: "significance",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Restate argument and explain significance — no new evidence.",
+            finalAnswer:
+              "Restate argument and explain significance — no new evidence.",
             commonErrors: ["New arguments in conclusion."],
           },
         },
@@ -1080,12 +1819,31 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparative essay", statement: "Point-by-point or play-by-play comparison." },
+              {
+                kind: "skill",
+                name: "Comparative essay",
+                statement: "Point-by-point or play-by-play comparison.",
+              },
             ],
             steps: [
-              { reasoning: "Choose comparison method.", working: "method", marks: 1, markCode: "AO2" },
-              { reasoning: "Balanced evidence from both.", working: "balanced", marks: 1, markCode: "AO2" },
-              { reasoning: "Link similarities/differences to theme.", working: "theme", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Choose comparison method.",
+                working: "method",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Balanced evidence from both.",
+                working: "balanced",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Link similarities/differences to theme.",
+                working: "theme",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Method+balanced evidence+theme links.",
@@ -1109,10 +1867,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Citation", statement: "Act/scene numbers for drama." },
+              {
+                kind: "convention",
+                name: "Citation",
+                statement: "Act/scene numbers for drama.",
+              },
             ],
             steps: [
-              { reasoning: "Act/scene = correct.", working: "correct", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Act/scene = correct.",
+                working: "correct",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Correct act/scene referencing",
             commonErrors: ["Using page numbers for plays."],
@@ -1126,13 +1893,23 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Context", statement: "Explains authorial choices and social attitudes." },
+              {
+                kind: "skill",
+                name: "Context",
+                statement: "Explains authorial choices and social attitudes.",
+              },
             ],
             steps: [
-              { reasoning: "Context explains choices.", working: "explains", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Context explains choices.",
+                working: "explains",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Explains authorial choices and social attitudes of the time.",
+            finalAnswer:
+              "Explains authorial choices and social attitudes of the time.",
             commonErrors: ["Context as irrelevant trivia."],
           },
         },
@@ -1153,10 +1930,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Topic sentence", statement: "Signals paragraph's analytical point." },
+              {
+                kind: "convention",
+                name: "Topic sentence",
+                statement: "Signals paragraph's analytical point.",
+              },
             ],
             steps: [
-              { reasoning: "Topic = focus.", working: "focus", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Topic = focus.",
+                working: "focus",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Signal the paragraph's analytical focus",
             commonErrors: ["Topic sentence as plot point."],
@@ -1170,12 +1956,31 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Quotation", statement: "Brief, embedded, analysed — not dropped." },
+              {
+                kind: "skill",
+                name: "Quotation",
+                statement: "Brief, embedded, analysed — not dropped.",
+              },
             ],
             steps: [
-              { reasoning: "Keep quotes brief.", working: "brief", marks: 1, markCode: "AO2" },
-              { reasoning: "Embed in own sentence.", working: "embed", marks: 1, markCode: "AO2" },
-              { reasoning: "Analyse significance after.", working: "analyse", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Keep quotes brief.",
+                working: "brief",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Embed in own sentence.",
+                working: "embed",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Analyse significance after.",
+                working: "analyse",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Brief+embedded+analysed.",
@@ -1199,10 +2004,19 @@ export const lesson133: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Body paragraphs", statement: "Analysis of how/why." },
+              {
+                kind: "convention",
+                name: "Body paragraphs",
+                statement: "Analysis of how/why.",
+              },
             ],
             steps: [
-              { reasoning: "Analysis not summary.", working: "analysis", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Analysis not summary.",
+                working: "analysis",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Analysis, not plot summary",
             commonErrors: ["Retelling the play."],
@@ -1216,13 +2030,23 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Significance", statement: "Shows why analysis matters to theme/audience." },
+              {
+                kind: "skill",
+                name: "Significance",
+                statement: "Shows why analysis matters to theme/audience.",
+              },
             ],
             steps: [
-              { reasoning: "Significance = why it matters.", working: "matters", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Significance = why it matters.",
+                working: "matters",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Shows why the analysis matters to theme and audience.",
+            finalAnswer:
+              "Shows why the analysis matters to theme and audience.",
             commonErrors: ["Conclusion as repetition only."],
           },
         },
@@ -1240,29 +2064,98 @@ export const lesson133: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Drama essay", statement: "Thesis, citation, analysis, structure." },
+              {
+                kind: "skill",
+                name: "Drama essay",
+                statement: "Thesis, citation, analysis, structure.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Main argument.", working: "thesis", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Act/scene+character names+quotes.", working: "citation", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Main argument.",
+                working: "thesis",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Act/scene+character names+quotes.",
+                working: "citation",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "How/why+techniques+effects+theme.", working: "analysis", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple aspects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "How/why+techniques+effects+theme.",
+                working: "analysis",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple aspects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Intro+thesis→evidence paragraphs→conclusion.", working: "structure", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple parts.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Intro+thesis→evidence paragraphs→conclusion.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple parts.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) main argument (b) act/scene+names (c) how/why not what (d) intro-body-conclusion",
+            finalAnswer:
+              "(a) main argument (b) act/scene+names (c) how/why not what (d) intro-body-conclusion",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Analysis clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Structure clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Analysis clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Structure clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Plot summary instead of analysis."],
           },

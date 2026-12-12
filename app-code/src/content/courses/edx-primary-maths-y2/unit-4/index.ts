@@ -14,5 +14,14 @@ export const unit4: Unit = {
   title: "Geometry, Fractions and Problem Solving",
   description:
     "Year 2 extension: shape properties and symmetry, position and direction, multi-step problems, fractions and equivalents, money and time problems, measurement conversions and data handling.",
-  lessons: [lesson41, lesson42, lesson43, exam41, exam42, exam43, exam44, exam45],
+  lessons: [
+    lesson41,
+    lesson42,
+    lesson43,
+    exam41,
+    exam42,
+    exam43,
+    exam44,
+    exam45,
+  ],
 };

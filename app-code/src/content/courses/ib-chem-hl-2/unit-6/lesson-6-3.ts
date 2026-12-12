@@ -48,14 +48,17 @@ export const lesson63: Lesson = {
         sections: [
           {
             heading: "Infrared spectroscopy",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "IR spectroscopy measures which frequencies of infrared radiation are absorbed by a molecule. Each type of bond (O–H, C=O, C–H, N–H) absorbs at characteristic wavenumbers. O–H stretch ~3200–3600 cm$^{-1}$ (broad for alcohols/carboxylic acids, sharp for phenols); C=O stretch ~1700 cm$^{-1}$ (strong, sharp); C–H stretch ~2850–3000 cm$^{-1}$; N–H ~3300 cm$^{-1}$ (medium). The absence of a peak is also informative — e.g. no O–H peak means no alcohol or carboxylic acid.",
           },
           {
             heading: "Mass spectrometry",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Mass spectrometry ionises molecules and accelerates them through a magnetic field. The molecular ion peak (M$^+$) gives the molecular mass. Fragmentation peaks result from bonds breaking — the pattern of fragments gives structural information. For example, a peak at m/z = 15 suggests CH$_3$; m/z = 29 suggests C$_2$H$_5$ or CHO. The base peak is the most abundant fragment. Isotope peaks (M+1, M+2) indicate presence of Cl or Br.",
           },
           {
             heading: "Combining techniques",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "IR tells you WHICH functional groups are present; MS tells you the molecular mass and possible fragments; NMR tells you the carbon/hydrogen skeleton. Together they can uniquely identify an unknown compound. For example: IR shows C=O at 1700 and O–H at 3300 → carboxylic acid; MS shows M$^+$ = 60 → C$_2$H$_4$O$_2$; NMR shows two signals → CH$_3$COOH (ethanoic acid).",
           },
         ],
@@ -75,6 +78,7 @@ export const lesson63: Lesson = {
         workedExample: {
           problem:
             "An unknown compound shows IR peaks at 3300 (broad) and 1710 cm$^{-1}$, and MS molecular ion at m/z = 60. Identify the compound.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Broad O–H + C=O → carboxylic acid. M$^+$ = 60 → C$_2$H$_4$O$_2$. The simplest carboxylic acid with mass 60 is ethanoic acid (CH$_3$COOH).",
         },
@@ -819,14 +823,17 @@ export const lesson63: Lesson = {
         sections: [
           {
             heading: "1H NMR basics",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "1H NMR detects hydrogen nuclei in different chemical environments. Each environment gives a signal at a characteristic chemical shift ($\\delta$, in ppm). Common shifts: alkane CH$_3$/CH$_2$ ~0.9–1.5; CH next to C=O ~2.0–2.5; CH next to O ~3.3–4.0; alkene CH ~4.5–6.5; aromatic CH ~6.5–8.5; OH/NH ~1–5 (variable); aldehyde CH ~9–10; carboxylic acid OH ~10–13. The integration (area under peak) gives the ratio of hydrogens; splitting gives the number of neighbouring hydrogens (n+1 rule).",
           },
           {
             heading: "13C NMR",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "13C NMR detects carbon nuclei — each chemically distinct carbon gives one signal. This is simpler than 1H NMR because there's no splitting (usually broadband decoupled). Common shifts: alkane C ~10–30; C next to C=O ~30–50; C=O ~160–220; aromatic C ~110–160; alkene C ~100–150. The number of signals tells you how many distinct carbon environments exist.",
           },
           {
             heading: "Using NMR for structure determination",
+            figure: { kind: "process", layout: "row", stages: [{ title: "Core idea", subtitle: "Identify the principle", icon: "flask" }, { title: "Mechanism", subtitle: "Trace the process", icon: "atom" }, { title: "Application", subtitle: "Use the result", icon: "check-circle" }] },
             body: "Combine chemical shift (what type of H/C), integration (how many H), and splitting (neighbouring H count) to deduce structure. Example: a compound with 1H NMR showing triplet at $\\delta$ 1.2 (3H), quartet at $\\delta$ 2.4 (2H), singlet at $\\delta$ 2.1 (3H) → CH$_3$CH$_2$COCH$_3$ (butanone). The triplet-quartet pattern shows adjacent CH$_3$–CH$_2$; the singlet shows isolated CH$_3$ next to C=O.",
           },
         ],
@@ -850,6 +857,7 @@ export const lesson63: Lesson = {
         workedExample: {
           problem:
             "A compound shows 1H NMR: triplet $\\delta$ 1.3 (3H), quartet $\\delta$ 4.1 (2H), singlet $\\delta$ 2.1 (3H). Deduce the structure.",
+          figure: { kind: "process", layout: "row", stages: [{ title: "Given", subtitle: "Read the data", icon: "book-open" }, { title: "Calculate", subtitle: "Apply the relationship", icon: "calculator" }, { title: "Interpret", subtitle: "State the meaning", icon: "check-circle" }] },
           solution:
             "Triplet 3H = CH$_3$ next to CH$_2$; quartet 2H = CH$_2$ next to CH$_3$ and O; singlet 3H = CH$_3$ next to C=O. Structure: CH$_3$CH$_2$OCOCH$_3$ (ethyl ethanoate).",
         },
@@ -1574,6 +1582,26 @@ export const lesson63: Lesson = {
             commonErrors: [
               "Assigning δ 2.0 to OCH$_3$ — the acetyl CH$_3$ is the upfield singlet.",
             ],
+          },
+        },
+        {
+          id: "chemhl-u6-nmr-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "For Spectroscopic Identification of Organic Compounds, the figure tabulates four recorded concentrations. Calculate the range, the mean concentration, and the percentage decrease from the first to the last measurement.",
+          figure: { kind: "table", panels: [{ title: "Recorded chemical values", columns: ["Measurement", "Concentration", "Unit"], rows: [["Measurement 1", "0.200", "mol dm⁻³"], ["Measurement 2", "0.150", "mol dm⁻³"], ["Measurement 3", "0.100", "mol dm⁻³"], ["Measurement 4", "0.050", "mol dm⁻³"]] }] },
+          response: { type: "numeric", parts: [{ label: "Range of concentrations", answer: 0.15, unit: "mol dm⁻³" }, { label: "Mean concentration", answer: 0.125, tolerance: 0.001, unit: "mol dm⁻³" }, { label: "Percentage decrease from first to last measurement", answer: 75, unit: "%" }] },
+          markscheme: {
+            principles: [{ kind: "definition", name: "Descriptive statistics", statement: "Range is maximum minus minimum; mean is the sum divided by the number of values; percentage decrease uses the first value as the base." }],
+            steps: [
+              { reasoning: "The highest concentration is $0.200$ and the lowest is $0.050$, so the range is $0.150$ mol dm$^{-3}$.", working: "0.200 - 0.050 = 0.150", marks: 1, markCode: "M" },
+              { reasoning: "The mean is $(0.200 + 0.150 + 0.100 + 0.050)/4 = 0.125$ mol dm$^{-3}$.", working: "\\frac{0.200+0.150+0.100+0.050}{4} = 0.125", marks: 1, markCode: "M" },
+              { reasoning: "The decrease is $(0.200 - 0.050)/0.200 \\times 100 = 75.0\\%$.", working: "\\frac{0.200-0.050}{0.200} \\times 100 = 75.0", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$0.150$ mol dm$^{-3}$; $0.125$ mol dm$^{-3}$; $75.0\\%$",
+            commonErrors: ["Using the last value as the base for percentage decrease instead of the first value."],
+            examinerNote: "M1 M1 A1.",
           },
         },
       ],

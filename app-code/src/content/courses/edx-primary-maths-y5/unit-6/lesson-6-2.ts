@@ -37,6 +37,30 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore volume, capacity and temperature as part of ratio, proportion and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Capacity conversions",
+                  columns: ["Amount", "In millilitres"],
+                  rows: [
+                    ["1 l", "1000 ml"],
+                    ["2 l", "2000 ml"],
+                    ["0.5 l", "500 ml"],
+                  ],
+                },
+                {
+                  title: "Temperature guide",
+                  columns: ["Temperature", "Meaning"],
+                  rows: [
+                    ["0 °C", "Water freezes"],
+                    ["100 °C", "Water boils"],
+                    ["37 °C", "Human body temperature"],
+                  ],
+                },
+              ],
+              caption: "1 litre = 1000 millilitres; 1000 cm³ = 1 litre.",
+            },
           },
           {
             heading: "How to succeed",
@@ -195,6 +219,58 @@ export const lesson62: Lesson = {
             finalAnswer: "81 cm²",
           },
         },
+        {
+          id: "edpm5-u6-l2c1q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows capacity conversions. How many millilitres are there in 2.5 litres?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Capacity conversions",
+                columns: ["Amount", "In millilitres"],
+                rows: [
+                  ["1 l", "1000 ml"],
+                  ["2 l", "2000 ml"],
+                  ["0.5 l", "500 ml"],
+                ],
+              },
+            ],
+            caption: "1 litre = 1000 millilitres.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Answer", answer: 2500, unit: "ml" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Metric conversion",
+                statement: "1 l = 1000 ml.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "2.5 l = 2 l + 0.5 l = 2000 ml + 500 ml.",
+                working: "2000 + 500",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total = 2500 ml.",
+                working: "2500 ml",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "2500 ml",
+            commonErrors: [
+              "Answering 25 ml — forgetting that 1 l = 1000 ml, not 10 ml.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -206,6 +282,30 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore volume, capacity and temperature as part of ratio, proportion and problem solving. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Capacity conversions",
+                  columns: ["Amount", "In millilitres"],
+                  rows: [
+                    ["1 l", "1000 ml"],
+                    ["2 l", "2000 ml"],
+                    ["0.5 l", "500 ml"],
+                  ],
+                },
+                {
+                  title: "Temperature guide",
+                  columns: ["Temperature", "Meaning"],
+                  rows: [
+                    ["0 °C", "Water freezes"],
+                    ["100 °C", "Water boils"],
+                    ["37 °C", "Human body temperature"],
+                  ],
+                },
+              ],
+              caption: "1 litre = 1000 millilitres; 1000 cm³ = 1 litre.",
+            },
           },
           {
             heading: "How to succeed",
@@ -367,6 +467,57 @@ export const lesson62: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It can calculate and sort automatically",
+          },
+        },
+        {
+          id: "edpm5-u6-l2c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows a temperature guide. At what temperature does water boil?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Temperature guide",
+                columns: ["Temperature", "Meaning"],
+                rows: [
+                  ["0 °C", "Water freezes"],
+                  ["100 °C", "Water boils"],
+                  ["37 °C", "Human body temperature"],
+                ],
+              },
+            ],
+            caption: "Match the temperature to what happens.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "0 °C" },
+              { id: "b", text: "37 °C" },
+              { id: "c", text: "100 °C" },
+              { id: "d", text: "50 °C" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Temperature facts",
+                statement: "Water boils at 100 °C and freezes at 0 °C.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The row 'Water boils' shows 100 °C.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 100 °C",
+            commonErrors: [
+              "Choosing 0 °C — that is the freezing point, not boiling.",
+            ],
           },
         },
       ],

@@ -35,10 +35,113 @@ export const lesson31: Lesson = {
           {
             heading: "2D shapes review",
             body: "Recall: circle, triangle, square, rectangle, pentagon, hexagon, octagon. Count sides and vertices. A square has 4 equal sides and 4 right angles; a rectangle has 4 sides with opposite sides equal and 4 right angles; a triangle can have 0, 1, 2 or 3 right/acute/obtuse angles.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 14], y: [-1.5, 6] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [3, 0],
+                    [3, 3],
+                    [0, 3],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "label",
+                  at: [1.5, -0.7],
+                  text: "square",
+                  offset: [0, -0.3],
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [4.5, 0],
+                    [6.5, 0],
+                    [5.5, 2.5],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "label",
+                  at: [5.5, -0.7],
+                  text: "triangle",
+                  offset: [0, -0.3],
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [8, 0],
+                    [11, 0],
+                    [11, 2],
+                    [8, 2],
+                  ],
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "label",
+                  at: [9.5, -0.7],
+                  text: "rectangle",
+                  offset: [0, -0.3],
+                },
+                {
+                  t: "circle",
+                  center: [13, 1.5],
+                  r: 1.5,
+                  fill: "url(#g-violet)",
+                },
+                {
+                  t: "label",
+                  at: [13, -0.7],
+                  text: "circle",
+                  offset: [0, -0.3],
+                },
+              ],
+              caption: "Count the sides and vertices of each 2D shape.",
+            },
           },
           {
             heading: "Angles",
             body: "Angles measure turns. A **right angle** is exactly 90° — like a book corner. An **acute** angle is smaller (sharp, like a slice of pizza). An **obtuse** angle is bigger than right but less than 180° (wide, like a opened laptop). A **straight line** is 180°.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 11], y: [-1, 4] },
+              elements: [
+                { t: "segment", from: [0, 0], to: [1.4, 0] },
+                { t: "segment", from: [0, 0], to: [0, 1.4] },
+                { t: "rightAngle", at: [0, 0], from: [1.4, 0], to: [0, 1.4] },
+                {
+                  t: "label",
+                  at: [0.9, 1.8],
+                  text: "right (90°)",
+                  offset: [0, 0],
+                },
+                { t: "segment", from: [4, 0], to: [5.4, 0] },
+                { t: "segment", from: [4, 0], to: [5.2, 1.2] },
+                {
+                  t: "angle",
+                  at: [4, 0],
+                  from: [5.4, 0],
+                  to: [5.2, 1.2],
+                  radius: 0.7,
+                  label: "acute",
+                },
+                { t: "segment", from: [8, 0], to: [9.4, 0] },
+                { t: "segment", from: [8, 0], to: [7.4, 1.3] },
+                {
+                  t: "angle",
+                  at: [8, 0],
+                  from: [9.4, 0],
+                  to: [7.4, 1.3],
+                  radius: 0.9,
+                  label: "obtuse",
+                },
+              ],
+              caption:
+                "acute < right angle (90°) < obtuse < straight line (180°).",
+            },
           },
           {
             heading: "3D shapes",
@@ -59,6 +162,32 @@ export const lesson31: Lesson = {
           problem: "How many right angles does a rectangle have?",
           solution:
             "4 — one at each corner. All four corners are square corners.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1.5, 6] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [6, 4],
+                  [0, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "rightAngle", at: [0, 0], from: [6, 0], to: [0, 4] },
+              { t: "rightAngle", at: [6, 0], from: [0, 0], to: [6, 4] },
+              { t: "rightAngle", at: [6, 4], from: [6, 0], to: [0, 4] },
+              { t: "rightAngle", at: [0, 4], from: [0, 0], to: [6, 4] },
+              {
+                t: "label",
+                at: [3, -0.8],
+                text: "rectangle",
+                offset: [0, -0.3],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -261,6 +390,72 @@ export const lesson31: Lesson = {
             commonErrors: ["Counting edges as vertices."],
           },
         },
+        {
+          id: "edpm3-u3-shape-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The diagram shows three angles labelled A, B and C. Which angle is obtuse?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 12], y: [-1, 4] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [1.4, 0] },
+              { t: "segment", from: [0, 0], to: [1.2, 0.8] },
+              {
+                t: "angle",
+                at: [0, 0],
+                from: [1.4, 0],
+                to: [1.2, 0.8],
+                radius: 0.6,
+                label: "A",
+              },
+              { t: "segment", from: [4, 0], to: [5.4, 0] },
+              { t: "segment", from: [4, 0], to: [4, 1.4] },
+              { t: "rightAngle", at: [4, 0], from: [5.4, 0], to: [4, 1.4] },
+              { t: "label", at: [4.9, 1.8], text: "B", offset: [0, 0] },
+              { t: "segment", from: [8, 0], to: [9.4, 0] },
+              { t: "segment", from: [8, 0], to: [7.2, 1.3] },
+              {
+                t: "angle",
+                at: [8, 0],
+                from: [9.4, 0],
+                to: [7.2, 1.3],
+                radius: 0.9,
+                label: "C",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A" },
+              { id: "b", text: "B" },
+              { id: "c", text: "C" },
+              { id: "d", text: "None" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Obtuse",
+                statement: "Obtuse is bigger than 90° but less than 180°.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A is acute (small), B is a right angle (90°), C opens wider than a right angle — obtuse.",
+                working: "C",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** C",
+            commonErrors: ["Picking B — that is a right angle, not obtuse."],
+          },
+        },
       ],
     },
     {
@@ -272,10 +467,145 @@ export const lesson31: Lesson = {
           {
             heading: "Complex patterns",
             body: "Patterns can repeat with more complex chunks: ▲■●▲■● or A B B A B B. Find the repeating unit, then continue. Some patterns grow: 1 square, 2 squares, 3 squares... or shrink. Look at the rule, not just the shapes.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 14], y: [-1.5, 4] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [1.5, 0],
+                    [0.75, 1.3],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [2.2, 0],
+                    [3.2, 0],
+                    [3.2, 1],
+                    [2.2, 1],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "circle",
+                  center: [4.5, 0.5],
+                  r: 0.55,
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [5.7, 0],
+                    [7.2, 0],
+                    [6.45, 1.3],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [8.4, 0],
+                    [9.4, 0],
+                    [9.4, 1],
+                    [8.4, 1],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "circle",
+                  center: [11.7, 0.5],
+                  r: 0.55,
+                  fill: "url(#g-amber)",
+                },
+                {
+                  t: "label",
+                  at: [6.45, -0.7],
+                  text: "▲ ■ ● ▲ ■ ● ...",
+                  offset: [0, -0.3],
+                },
+              ],
+              caption: "The repeating chunk is ▲ ■ ● — find it, then continue.",
+            },
           },
           {
             heading: "Symmetry in 2D shapes",
             body: "A shape has symmetry if both halves match when folded. Square: 4 lines. Rectangle: 2. Equilateral triangle: 3. Circle: infinite. Scalene triangle: 0. Regular hexagon: 6.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 9], y: [-1, 6] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [4, 0],
+                    [4, 4],
+                    [0, 4],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "line",
+                  through: [
+                    [2, -0.4],
+                    [2, 4.4],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "line",
+                  through: [
+                    [-0.4, 2],
+                    [4.4, 2],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "line",
+                  through: [
+                    [5.4, -0.4],
+                    [5.4, 2.4],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "line",
+                  through: [
+                    [4.6, 1],
+                    [6.2, 1],
+                  ],
+                  dashed: true,
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [5, 0.4],
+                    [7, 0.4],
+                    [7, 2],
+                    [5, 2],
+                  ],
+                  fill: "url(#g-green)",
+                },
+                {
+                  t: "label",
+                  at: [2, -0.8],
+                  text: "square: 4 lines",
+                  offset: [0, -0.3],
+                },
+                {
+                  t: "label",
+                  at: [6, -0.8],
+                  text: "rectangle: 2 lines",
+                  offset: [0, -0.3],
+                },
+              ],
+              caption:
+                "Dashed lines are the lines of symmetry — fold along them and the halves match.",
+            },
           },
           {
             heading: "Symmetry in letters and patterns",
@@ -294,6 +624,30 @@ export const lesson31: Lesson = {
           problem: "Does a scalene triangle have any lines of symmetry?",
           solution:
             "No — all three sides are different lengths, so no fold makes both halves match.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1.5, 6] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [6, 0],
+                  [2, 4],
+                ],
+                fill: "url(#g-slate)",
+              },
+              {
+                t: "label",
+                at: [1.5, -0.8],
+                text: "side a",
+                offset: [0, -0.3],
+              },
+              { t: "label", at: [4, -0.8], text: "side b", offset: [0, -0.3] },
+              { t: "label", at: [3.8, 2.1], text: "side c", offset: [0.6, 0] },
+            ],
+            caption: "All sides different — no line of symmetry.",
+          },
         },
       },
       questions: [
@@ -493,6 +847,74 @@ export const lesson31: Lesson = {
             finalAnswer: "red-blue; 9th is red square; no, not symmetric",
             commonErrors: [
               "Assuming ABAB is always symmetric — it depends on fold point.",
+            ],
+          },
+        },
+        {
+          id: "edpm3-u3-sp-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The pattern shows: circle, square, circle, square, __ . What comes next?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 11], y: [-1, 3] },
+            elements: [
+              { t: "circle", center: [0.6, 1], r: 0.6, fill: "url(#g-rose)" },
+              {
+                t: "polygon",
+                points: [
+                  [1.8, 0.4],
+                  [2.8, 0.4],
+                  [2.8, 1.4],
+                  [1.8, 1.4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "circle", center: [3.8, 1], r: 0.6, fill: "url(#g-rose)" },
+              {
+                t: "polygon",
+                points: [
+                  [5, 0.4],
+                  [6, 0.4],
+                  [6, 1.4],
+                  [5, 1.4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [7.2, 1], text: "?", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Square" },
+              { id: "b", text: "Circle" },
+              { id: "c", text: "Triangle" },
+              { id: "d", text: "Star" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Repeating pattern",
+                statement:
+                  "Chunk is circle, square; odd positions are circles.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The pattern alternates circle, square — after a square comes a circle.",
+                working: "circle",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Circle",
+            commonErrors: [
+              "Saying square — the pair repeats, not the last shape.",
             ],
           },
         },

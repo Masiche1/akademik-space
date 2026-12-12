@@ -14,7 +14,8 @@ export const usScienceG5: Course = {
   shortTitle: "Science G5",
   grade: "Grade 5",
   framework: "Next Generation Science Standards",
-  description: "Matter properties and changes, energy transfer, cells and life cycles, ecosystems, Earth's systems, weather and engineering design.",
+  description:
+    "Matter properties and changes, energy transfer, cells and life cycles, ecosystems, Earth's systems, weather and engineering design.",
   units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8],
   us: { subject: "science", grade: 5 },
 };

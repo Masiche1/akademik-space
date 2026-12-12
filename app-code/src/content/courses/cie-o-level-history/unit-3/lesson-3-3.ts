@@ -284,7 +284,10 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Battle of Britain victory" },
               { id: "b", text: "D-Day invasion" },
-              { id: "c", text: "Victory in Europe Day — Germany surrendered 8 May 1945" },
+              {
+                id: "c",
+                text: "Victory in Europe Day — Germany surrendered 8 May 1945",
+              },
               { id: "d", text: "Japanese surrender" },
             ],
             correctChoiceId: "c",
@@ -304,7 +307,8 @@ export const lesson33: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** Victory in Europe Day — Germany surrendered 8 May 1945",
+            finalAnswer:
+              "**(c)** Victory in Europe Day — Germany surrendered 8 May 1945",
             commonErrors: ["Confusing with VJ Day."],
           },
         },
@@ -470,7 +474,10 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "Allied air campaign" },
               { id: "b", text: "Soviet defensive tactic" },
-              { id: "c", text: "'Lightning war' — fast combined-arms German tactic" },
+              {
+                id: "c",
+                text: "'Lightning war' — fast combined-arms German tactic",
+              },
               { id: "d", text: "Naval blockade strategy" },
             ],
             correctChoiceId: "c",
@@ -490,7 +497,8 @@ export const lesson33: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** 'Lightning war' — fast combined-arms German tactic",
+            finalAnswer:
+              "**(c)** 'Lightning war' — fast combined-arms German tactic",
             commonErrors: ["Confusing with other tactics."],
           },
         },
@@ -606,7 +614,11 @@ export const lesson33: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Battle of Britain 1940.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Battle of Britain 1940.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1940",
           },
@@ -617,7 +629,11 @@ export const lesson33: Lesson = {
           totalMarks: 9,
           stem: "Explain the European war from 1940 to 1945.",
           parts: [
-            { label: "a", prompt: "Fall of France and Battle of Britain?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Fall of France and Battle of Britain?",
+              marks: 2,
+            },
             { label: "b", prompt: "Operation Barbarossa?", marks: 2 },
             { label: "c", prompt: "Stalingrad?", marks: 3 },
             { label: "d", prompt: "Allied victory?", marks: 2 },
@@ -919,7 +935,10 @@ export const lesson33: Lesson = {
               { id: "a", text: "Battle for Berlin" },
               { id: "b", text: "Allied invasion of France" },
               { id: "c", text: "Siege of Stalingrad" },
-              { id: "d", text: "June 1942 US naval victory that turned the Pacific war" },
+              {
+                id: "d",
+                text: "June 1942 US naval victory that turned the Pacific war",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -938,7 +957,8 @@ export const lesson33: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** June 1942 US naval victory that turned the Pacific war",
+            finalAnswer:
+              "**(d)** June 1942 US naval victory that turned the Pacific war",
             commonErrors: ["Confusing with other battles."],
           },
         },
@@ -994,7 +1014,11 @@ export const lesson33: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Japan surrendered Aug 1945.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Japan surrendered Aug 1945.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1945",
           },

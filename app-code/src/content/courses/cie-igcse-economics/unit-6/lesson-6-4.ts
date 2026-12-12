@@ -375,7 +375,10 @@ export const lesson64: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Buying government bonds/assets to inject money" },
+              {
+                id: "a",
+                text: "Buying government bonds/assets to inject money",
+              },
               { id: "b", text: "Cutting government spending" },
               { id: "c", text: "Printing physical cash for households" },
               { id: "d", text: "Raising interest rates" },
@@ -954,8 +957,16 @@ export const lesson64: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Case for monetary policy.", marks: 1, markCode: "M" },
-              { reasoning: "Limits in deep recession.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Case for monetary policy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Limits in deep recession.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Role of fiscal/QE.", marks: 1, markCode: "A" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },

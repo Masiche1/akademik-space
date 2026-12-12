@@ -14,5 +14,14 @@ export const unit1: Unit = {
   title: "Advanced Vocabulary",
   description:
     "Complex spelling, academic vocabulary, connotation and nuance, idioms, figurative language and allusion.",
-  lessons: [lesson101, lesson102, lesson103, exam11, exam12, exam13, exam14, exam15],
+  lessons: [
+    lesson101,
+    lesson102,
+    lesson103,
+    exam11,
+    exam12,
+    exam13,
+    exam14,
+    exam15,
+  ],
 };

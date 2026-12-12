@@ -1,0 +1,22 @@
+export * from "../cie-ls-science/figures.ts";
+export {
+  geo,
+  solarSystemFigure,
+  eclipseFigure,
+  galaxyFigure,
+  starFigure,
+  hrDiagram,
+  emSpectrumFigure,
+  decayFigure,
+  halfLifeGraph,
+  gasLawGraph,
+  curveGraph,
+  forceDiagram,
+  vectorFigure,
+  barMagnetFigure,
+  electromagnetFigure,
+  radiationFigure,
+  heatTransferFigure,
+  diffusionFigure,
+  expansionFigure,
+} from "../cie-igcse-physics/figures.ts";

@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "music-u1",
   code: "1",
   title: "Music Fundamentals and Performance",
-  description: "Develop core musicianship — notation, rhythm, pitch, technique and expression — and build solo and ensemble performance skills.",
+  description:
+    "Develop core musicianship — notation, rhythm, pitch, technique and expression — and build solo and ensemble performance skills.",
   lessons: [lesson11, lesson12, lesson13],
 };

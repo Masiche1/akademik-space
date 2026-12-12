@@ -300,13 +300,20 @@ export const lesson61: Lesson = {
               { id: "a", text: "Linear development along rivers" },
               { id: "b", text: "No social zoning" },
               { id: "c", text: "Multiple equal-sized centres" },
-              { id: "d", text: "An isotropic plain with the CBD at the centre" },
+              {
+                id: "d",
+                text: "An isotropic plain with the CBD at the centre",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Burgess assumptions", statement: "Uniform plain." },
+              {
+                kind: "fact",
+                name: "Burgess assumptions",
+                statement: "Uniform plain.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(d)** Isotropic plain",
@@ -1156,7 +1163,11 @@ export const lesson61: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "BRT", statement: "Bus rapid transit." },
+              {
+                kind: "definition",
+                name: "BRT",
+                statement: "Bus rapid transit.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Bus Rapid Transit",

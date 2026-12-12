@@ -257,7 +257,10 @@ export const lesson52: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Poor countries simply lag behind the West" },
-              { id: "b", text: "Poor countries are kept underdeveloped by rich countries" },
+              {
+                id: "b",
+                text: "Poor countries are kept underdeveloped by rich countries",
+              },
               { id: "c", text: "Development depends only on geography" },
               { id: "d", text: "All countries develop at the same rate" },
             ],
@@ -325,7 +328,10 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Money sent by migrants to family in origin countries" },
+              {
+                id: "a",
+                text: "Money sent by migrants to family in origin countries",
+              },
               { id: "b", text: "Foreign investment in infrastructure" },
               { id: "c", text: "Government aid to refugees" },
               { id: "d", text: "Wages paid by host-country firms" },
@@ -362,7 +368,10 @@ export const lesson52: Lesson = {
             choices: [
               { id: "a", text: "Decline in agricultural output" },
               { id: "b", text: "Media leaving a country" },
-              { id: "c", text: "Skilled workers emigrating from poorer countries" },
+              {
+                id: "c",
+                text: "Skilled workers emigrating from poorer countries",
+              },
               { id: "d", text: "Loss of rainfall in dry regions" },
             ],
             correctChoiceId: "c",
@@ -706,7 +715,8 @@ export const lesson52: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "(a) inequality (b) types (c) origin effects (d) host effects",
+            finalAnswer:
+              "(a) inequality (b) types (c) origin effects (d) host effects",
           },
         },
       ],
@@ -985,8 +995,7 @@ export const lesson52: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** The illegal trade of people for exploitation",
+            finalAnswer: "**(b)** The illegal trade of people for exploitation",
             commonErrors: ["Confusing with people smuggling."],
           },
         },
@@ -1032,7 +1041,10 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Prosecute crimes committed outside their borders" },
+              {
+                id: "a",
+                text: "Prosecute crimes committed outside their borders",
+              },
               { id: "b", text: "Extradite all foreign nationals" },
               { id: "c", text: "Set global crime policy alone" },
               { id: "d", text: "Ignore foreign laws entirely" },
@@ -1070,7 +1082,10 @@ export const lesson52: Lesson = {
               { id: "a", text: "Writing international trade laws" },
               { id: "b", text: "Trying criminals in one court" },
               { id: "c", text: "Funding national police forces" },
-              { id: "d", text: "Coordinating police cooperation across countries" },
+              {
+                id: "d",
+                text: "Coordinating police cooperation across countries",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1316,7 +1331,11 @@ export const lesson52: Lesson = {
               prompt: "How does technology both enable and fight global crime?",
               marks: 2,
             },
-            { label: "d", prompt: "Evaluate responses to global crime.", marks: 3 },
+            {
+              label: "d",
+              prompt: "Evaluate responses to global crime.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1383,7 +1402,8 @@ export const lesson52: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "(a) definition/types (b) jurisdiction (c) technology (d) evaluation",
+            finalAnswer:
+              "(a) definition/types (b) jurisdiction (c) technology (d) evaluation",
           },
         },
       ],

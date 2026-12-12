@@ -415,7 +415,11 @@ export const lesson412: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Clear position frames the evaluation.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Clear position frames the evaluation.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Clear statement of position",
             commonErrors: ["Warming up with vague statements."],
@@ -438,9 +442,7 @@ export const lesson412: Lesson = {
                 statement: "Remaining = 100% - spent.",
               },
             ],
-            steps: [
-              { reasoning: "100 - 60 = 40%.", marks: 1, markCode: "A" },
-            ],
+            steps: [{ reasoning: "100 - 60 = 40%.", marks: 1, markCode: "A" }],
             finalAnswer: "40%",
             commonErrors: ["Front-loading too much time on early questions."],
           },
@@ -461,12 +463,14 @@ export const lesson412: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Valid example e.g. plastic ban → black market alternatives.",
+                reasoning:
+                  "Valid example e.g. plastic ban → black market alternatives.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Shows why stated aims alone don't determine success.",
+                reasoning:
+                  "Shows why stated aims alone don't determine success.",
                 marks: 1,
                 markCode: "A",
               },
@@ -492,22 +496,26 @@ export const lesson412: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Frame: poverty is global (~1.1bn extreme poor) but unevenly distributed.",
+                reasoning:
+                  "Frame: poverty is global (~1.1bn extreme poor) but unevenly distributed.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Evidence: cross-border causes — trade, conflict, climate, debt.",
+                reasoning:
+                  "Evidence: cross-border causes — trade, conflict, climate, debt.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Perspectives: national sovereignty vs global responsibility.",
+                reasoning:
+                  "Perspectives: national sovereignty vs global responsibility.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Qualified judgement: largely global but responses are national.",
+                reasoning:
+                  "Qualified judgement: largely global but responses are national.",
                 marks: 1,
                 markCode: "A",
               },

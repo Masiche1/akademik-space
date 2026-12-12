@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "ela0-u7",
   code: "7",
   title: "Language and Conventions",
-  description: "Use capitalization, end punctuation, complete sentences, and build vocabulary.",
+  description:
+    "Use capitalization, end punctuation, complete sentences, and build vocabulary.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

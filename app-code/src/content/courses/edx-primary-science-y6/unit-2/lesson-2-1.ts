@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, particleFigure, teethFigure } from "../figures.ts";
 
 export const lesson211: Lesson = {
   id: "edps6-u2-lesson-2-1",
@@ -28,10 +29,12 @@ export const lesson211: Lesson = {
           {
             heading: "Macronutrients",
             body: "**Carbohydrates** (energy — glucose, starch), **proteins** (growth/repair — amino acids), **fats** (energy store, insulation, cell membranes). **Fibre** aids digestion; **water** essential for all processes.",
+            figure: particleFigure("solid", { caption: "Macronutrients" }),
           },
           {
             heading: "Micronutrients",
             body: "**Vitamin C** (immune, skin — citrus), **vitamin D** (bones — sunlight/dairy), **calcium** (bones/teeth — dairy), **iron** (blood — meat/leafy greens), **iodine** (thyroid — fish), **folate** (cell division — leafy greens).",
+            figure: teethFigure({ caption: "Micronutrients" }),
           },
         ],
         keyFormulas: [
@@ -42,6 +45,7 @@ export const lesson211: Lesson = {
         workedExample: {
           problem: "Why do we need iron?",
           solution: "For haemoglobin in red blood cells to carry oxygen.",
+          figure: acctTable(["Key point"], [["For haemoglobin in red blood cells to carry oxygen."]], { caption: "Why do we need iron?" }),
         },
       },
       questions: [
@@ -176,10 +180,12 @@ export const lesson211: Lesson = {
           {
             heading: "Enzymes",
             body: "**Enzymes** are proteins that speed up digestion. **Amylase** (saliva/pancreas) breaks starch→sugars. **Protease** (stomach/pancreas) breaks protein→amino acids. **Lipase** (pancreas) breaks fat→fatty acids+glycerol.",
+            figure: forcesFigure({ forces: [{"name":"upward force","direction":"up"}], objectLabel: "object", caption: "Enzymes" }),
           },
           {
             heading: "Absorption",
             body: "**Villi** in small intestine absorb digested food into blood. Sugars/amino acids → blood capillaries; fatty acids → lacteals (lymph). Large intestine absorbs water; gut bacteria produce vitamins K and B12.",
+            figure: acctTable(["Key point"], [["Villi in small intestine absorb digested food into blood."],["Sugars/amino acids → blood capillaries; fatty acids → lacteals (lymph)."],["Large intestine absorbs water; gut bacteria produce vitamins K and B12."]], { caption: "Absorption" }),
           },
         ],
         keyFormulas: [
@@ -190,6 +196,7 @@ export const lesson211: Lesson = {
         workedExample: {
           problem: "What does protease do?",
           solution: "Breaks protein into amino acids for absorption.",
+          figure: acctTable(["Key point"], [["Breaks protein into amino acids for absorption."]], { caption: "What does protease do?" }),
         },
       },
       questions: [
@@ -308,6 +315,42 @@ export const lesson211: Lesson = {
             finalAnswer:
               "Enzymes digest food → nutrients absorbed by villi → enter blood → carried to all body cells",
             commonErrors: ["Incomplete journey."],
+          },
+        },
+        {
+          id: "edps6-u2-dg-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Nutrition and Digestion — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

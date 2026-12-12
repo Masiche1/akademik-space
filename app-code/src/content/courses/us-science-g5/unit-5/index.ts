@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "sci5-u5",
   code: "5",
   title: "Earth's Systems: Weather and Climate",
-  description: "Weather patterns, climate zones, water cycle and Earth's systems.",
+  description:
+    "Weather patterns, climate zones, water cycle and Earth's systems.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

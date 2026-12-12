@@ -7,18 +7,34 @@ export const lesson31: Lesson = {
   goal: "I CAN write vivid descriptions using sensory detail and imagery.",
   standards: ["1123 Writing: descriptive"],
   vocabulary: [
-    { term: "Sensory detail", definition: "Description appealing to five senses." },
+    {
+      term: "Sensory detail",
+      definition: "Description appealing to five senses.",
+    },
     { term: "Imagery", definition: "Language creating mental pictures." },
-    { term: "Figurative language", definition: "Non-literal language — simile, metaphor." },
-    { term: "Show don't tell", definition: "Demonstrate through detail, not state directly." },
-    { term: "Vivid", definition: "Bright, clear, detailed — brings scene alive." },
-    { term: "Atmosphere", definition: "Mood or feeling created by description." },
+    {
+      term: "Figurative language",
+      definition: "Non-literal language — simile, metaphor.",
+    },
+    {
+      term: "Show don't tell",
+      definition: "Demonstrate through detail, not state directly.",
+    },
+    {
+      term: "Vivid",
+      definition: "Bright, clear, detailed — brings scene alive.",
+    },
+    {
+      term: "Atmosphere",
+      definition: "Mood or feeling created by description.",
+    },
   ],
   concepts: [
     {
       id: "cie-ol-el-descriptive",
       title: "Descriptive writing",
-      skill: "Use sensory details, imagery and figurative language to create vivid descriptions.",
+      skill:
+        "Use sensory details, imagery and figurative language to create vivid descriptions.",
       lesson: {
         sections: [
           {
@@ -35,11 +51,16 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Descriptive writing", statement: "Sensory details + imagery + figurative language + show don't tell = vivid description." },
+          {
+            name: "Descriptive writing",
+            statement:
+              "Sensory details + imagery + figurative language + show don't tell = vivid description.",
+          },
         ],
         workedExample: {
           problem: "Describe a busy market.",
-          solution: "Sight: colourful stalls, moving crowds. Sound: vendors shouting, coins clinking. Smell: spices, fresh fruit. Touch: warm sun, dusty air.",
+          solution:
+            "Sight: colourful stalls, moving crowds. Sound: vendors shouting, coins clinking. Smell: spices, fresh fruit. Touch: warm sun, dusty air.",
         },
       },
       questions: [
@@ -60,10 +81,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Five senses", statement: "Sight, sound, smell, touch, taste." },
+              {
+                kind: "definition",
+                name: "Five senses",
+                statement: "Sight, sound, smell, touch, taste.",
+              },
             ],
             steps: [
-              { reasoning: "All five senses.", working: "five senses", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "All five senses.",
+                working: "five senses",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Sight, sound, smell, touch, taste",
             commonErrors: ["Missing senses — use all five."],
@@ -77,13 +107,23 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Show don't tell", statement: "Use details/action instead of stating directly." },
+              {
+                kind: "convention",
+                name: "Show don't tell",
+                statement: "Use details/action instead of stating directly.",
+              },
             ],
             steps: [
-              { reasoning: "Demonstrate through sensory details and action.", working: "demonstrate", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Demonstrate through sensory details and action.",
+                working: "demonstrate",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Use sensory details and action instead of stating directly.",
+            finalAnswer:
+              "Use sensory details and action instead of stating directly.",
             commonErrors: ["Just adjectives — need action/details."],
           },
         },
@@ -95,16 +135,41 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Atmosphere", statement: "Word choice, sensory details, imagery — create mood/feeling." },
+              {
+                kind: "skill",
+                name: "Atmosphere",
+                statement:
+                  "Word choice, sensory details, imagery — create mood/feeling.",
+              },
             ],
             steps: [
-              { reasoning: "Word choice: positive/negative connotations create mood.", working: "word choice", marks: 1, markCode: "AO2" },
-              { reasoning: "Sensory details appeal to relevant senses for mood.", working: "senses", marks: 1, markCode: "AO2" },
-              { reasoning: "Figurative language enhances atmosphere.", working: "figurative", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Word choice: positive/negative connotations create mood.",
+                working: "word choice",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Sensory details appeal to relevant senses for mood.",
+                working: "senses",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Figurative language enhances atmosphere.",
+                working: "figurative",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Techniques explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Word choice + sensory details + figurative language create atmosphere.",
-            commonErrors: ["Only adjectives — need full sensory/figurative approach."],
+            finalAnswer:
+              "Word choice + sensory details + figurative language create atmosphere.",
+            commonErrors: [
+              "Only adjectives — need full sensory/figurative approach.",
+            ],
           },
         },
         {
@@ -115,37 +180,109 @@ export const lesson31: Lesson = {
           parts: [
             { label: "a", prompt: "Name the five senses.", marks: 2 },
             { label: "b", prompt: "Explain 'show don't tell'.", marks: 2 },
-            { label: "c", prompt: "List figurative language devices.", marks: 3 },
+            {
+              label: "c",
+              prompt: "List figurative language devices.",
+              marks: 3,
+            },
             { label: "d", prompt: "How to create atmosphere?", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Descriptive writing", statement: "Senses, show don't tell, figurative language, atmosphere." },
+              {
+                kind: "skill",
+                name: "Descriptive writing",
+                statement:
+                  "Senses, show don't tell, figurative language, atmosphere.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Sight, sound, smell, touch, taste.", working: "senses", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Sight, sound, smell, touch, taste.",
+                working: "senses",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "a", reasoning: "All five.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Use details/action instead of stating — 'frost etched patterns' vs 'it was cold'.", working: "show", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning:
+                  "Use details/action instead of stating — 'frost etched patterns' vs 'it was cold'.",
+                working: "show",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Clear.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Simile, metaphor, personification, hyperbole.", working: "devices", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Simile, metaphor, personification, hyperbole.",
+                working: "devices",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Word choice, sensory details, imagery create mood.", working: "atmosphere", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Word choice, sensory details, imagery create mood.",
+                working: "atmosphere",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) five senses (b) show don't tell (c) figurative devices (d) word choice+senses",
+            finalAnswer:
+              "(a) five senses (b) show don't tell (c) figurative devices (d) word choice+senses",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "All five.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "All five.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Multiple devices.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Multiple devices.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
-            commonErrors: ["Flat description — only adjectives, no sensory detail."],
+            commonErrors: [
+              "Flat description — only adjectives, no sensory detail.",
+            ],
           },
         },
         {
@@ -165,10 +302,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Five senses", statement: "Sight, sound, smell, touch, taste." },
+              {
+                kind: "definition",
+                name: "Five senses",
+                statement: "Sight, sound, smell, touch, taste.",
+              },
             ],
             steps: [
-              { reasoning: "All five senses.", working: "five", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "All five senses.",
+                working: "five",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** All five",
             commonErrors: ["Missing senses — use all five."],
@@ -188,11 +334,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sensory counting", statement: "Count all sensory details; identify visual." },
+              {
+                kind: "skill",
+                name: "Sensory counting",
+                statement: "Count all sensory details; identify visual.",
+              },
             ],
             steps: [
-              { reasoning: "3 plus 2 plus 1 equals 6 sensory details.", working: "3 + 2 + 1 = 6", marks: 1, markCode: "AO2" },
-              { reasoning: "3 are visual (sight).", working: "3 visual", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 plus 2 plus 1 equals 6 sensory details.",
+                working: "3 + 2 + 1 = 6",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "3 are visual (sight).",
+                working: "3 visual",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 6; (b) 3",
             commonErrors: ["Counting only visual details."],
@@ -215,10 +375,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Metaphor", statement: "Direct comparison — 'the city was a beast'." },
+              {
+                kind: "definition",
+                name: "Metaphor",
+                statement: "Direct comparison — 'the city was a beast'.",
+              },
             ],
             steps: [
-              { reasoning: "Direct equation = metaphor.", working: "metaphor", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Direct equation = metaphor.",
+                working: "metaphor",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Metaphor",
             commonErrors: ["Choosing (b) — similes use 'like/as'."],
@@ -232,13 +401,23 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Figurative devices", statement: "Simile, metaphor, personification, hyperbole." },
+              {
+                kind: "convention",
+                name: "Figurative devices",
+                statement: "Simile, metaphor, personification, hyperbole.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "devices", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "devices",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Simile, metaphor, personification, hyperbole (any two).",
+            finalAnswer:
+              "Simile, metaphor, personification, hyperbole (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -257,12 +436,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Device counting", statement: "Count each figurative device." },
+              {
+                kind: "skill",
+                name: "Device counting",
+                statement: "Count each figurative device.",
+              },
             ],
             steps: [
-              { reasoning: "4 similes are given.", working: "4", marks: 1, markCode: "AO1" },
-              { reasoning: "3 metaphors are given.", working: "3", marks: 1, markCode: "AO2" },
-              { reasoning: "4 plus 3 plus 2 equals 9 figurative devices.", working: "4 + 3 + 2 = 9", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 similes are given.",
+                working: "4",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "3 metaphors are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "4 plus 3 plus 2 equals 9 figurative devices.",
+                working: "4 + 3 + 2 = 9",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 4; (b) 3; (c) 9",
             commonErrors: ["Forgetting personifications in the total."],
@@ -285,10 +483,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Show don't tell", statement: "Physical detail demonstrates emotion." },
+              {
+                kind: "technique",
+                name: "Show don't tell",
+                statement: "Physical detail demonstrates emotion.",
+              },
             ],
             steps: [
-              { reasoning: "Whitened knuckles show fear/nervousness.", working: "action", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Whitened knuckles show fear/nervousness.",
+                working: "action",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Fear through physical action",
             commonErrors: ["Not recognising shown emotion."],
@@ -302,15 +509,37 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Atmosphere", statement: "Word choice, sensory detail, imagery create mood." },
+              {
+                kind: "skill",
+                name: "Atmosphere",
+                statement: "Word choice, sensory detail, imagery create mood.",
+              },
             ],
             steps: [
-              { reasoning: "Word choice with positive/negative connotations sets mood.", working: "word choice", marks: 1, markCode: "AO2" },
-              { reasoning: "Sensory details appeal to relevant senses for the mood.", working: "senses", marks: 1, markCode: "AO2" },
-              { reasoning: "Figurative language enhances the atmosphere.", working: "figurative", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Word choice with positive/negative connotations sets mood.",
+                working: "word choice",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Sensory details appeal to relevant senses for the mood.",
+                working: "senses",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Figurative language enhances the atmosphere.",
+                working: "figurative",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Techniques explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Word choice + sensory details + figurative language create atmosphere.",
+            finalAnswer:
+              "Word choice + sensory details + figurative language create atmosphere.",
             commonErrors: ["Only adjectives — need full sensory approach."],
           },
         },
@@ -331,10 +560,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vivid description", statement: "Sensory detail + imagery." },
+              {
+                kind: "skill",
+                name: "Vivid description",
+                statement: "Sensory detail + imagery.",
+              },
             ],
             steps: [
-              { reasoning: "(a) has sensory detail and imagery.", working: "vivid", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "(a) has sensory detail and imagery.",
+                working: "vivid",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Frost etched silver patterns on the window",
             commonErrors: ["Choosing (b) — that's telling, not showing."],
@@ -354,11 +592,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Description checking", statement: "Use all senses; replace flat adjectives." },
+              {
+                kind: "skill",
+                name: "Description checking",
+                statement: "Use all senses; replace flat adjectives.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 missing senses.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "8 minus 4 equals 4 adjectives remaining.", working: "8 - 4 = 4", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 missing senses.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "8 minus 4 equals 4 adjectives remaining.",
+                working: "8 - 4 = 4",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 4",
             commonErrors: ["Using only some senses — aim for all five."],
@@ -377,23 +629,84 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Descriptive writing", statement: "Senses, show don't tell, atmosphere." },
+              {
+                kind: "skill",
+                name: "Descriptive writing",
+                statement: "Senses, show don't tell, atmosphere.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Sight, sound, smell, touch, taste — all five.", working: "senses", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "All named.", working: "all", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Use details/action instead of stating.", working: "show", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Word choice, sensory details, imagery.", working: "atmosphere", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Sight, sound, smell, touch, taste — all five.",
+                working: "senses",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "a",
+                reasoning: "All named.",
+                working: "all",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Use details/action instead of stating.",
+                working: "show",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Word choice, sensory details, imagery.",
+                working: "atmosphere",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) five senses (b) details/action (c) word choice+senses",
+            finalAnswer:
+              "(a) five senses (b) details/action (c) word choice+senses",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "All five.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "All five.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Flat description — only adjectives."],
@@ -416,10 +729,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Simile", statement: "Comparison using 'like' or 'as'." },
+              {
+                kind: "definition",
+                name: "Simile",
+                statement: "Comparison using 'like' or 'as'.",
+              },
             ],
             steps: [
-              { reasoning: "Simile = like/as.", working: "like/as", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Simile = like/as.",
+                working: "like/as",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Like or as",
             commonErrors: ["Choosing (b) — that's a metaphor."],
@@ -439,11 +761,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Description word planning", statement: "Allocate words to sensory detail." },
+              {
+                kind: "skill",
+                name: "Description word planning",
+                statement: "Allocate words to sensory detail.",
+              },
             ],
             steps: [
-              { reasoning: "60% of 200 equals 120 words.", working: "0.6 x 200 = 120", marks: 1, markCode: "AO2" },
-              { reasoning: "40 words of figurative language are given.", working: "40", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "60% of 200 equals 120 words.",
+                working: "0.6 x 200 = 120",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "40 words of figurative language are given.",
+                working: "40",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 120 words; (b) 40 words",
             commonErrors: ["Not calculating percentages correctly."],
@@ -471,11 +807,16 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Practice", statement: "Places: viewpoint+details; people: appearance+character; objects: texture+function+history." },
+          {
+            name: "Practice",
+            statement:
+              "Places: viewpoint+details; people: appearance+character; objects: texture+function+history.",
+          },
         ],
         workedExample: {
           problem: "Describe a person's character without saying 'kind'.",
-          solution: "Show kindness: she paused to help the elderly man, her smile reached her eyes, she remembered everyone's name.",
+          solution:
+            "Show kindness: she paused to help the elderly man, her smile reached her eyes, she remembered everyone's name.",
         },
       },
       questions: [
@@ -496,10 +837,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Place description", statement: "Viewpoint and details matter." },
+              {
+                kind: "convention",
+                name: "Place description",
+                statement: "Viewpoint and details matter.",
+              },
             ],
             steps: [
-              { reasoning: "Viewpoint + details.", working: "viewpoint", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Viewpoint + details.",
+                working: "viewpoint",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Viewpoint and details",
             commonErrors: ["Only one sense — use multiple."],
@@ -513,13 +863,24 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Character description", statement: "Show through actions/posture/expression, not just appearance." },
+              {
+                kind: "convention",
+                name: "Character description",
+                statement:
+                  "Show through actions/posture/expression, not just appearance.",
+              },
             ],
             steps: [
-              { reasoning: "Actions reveal character.", working: "actions", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Actions reveal character.",
+                working: "actions",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Show through actions, posture, expression — not just appearance.",
+            finalAnswer:
+              "Show through actions, posture, expression — not just appearance.",
             commonErrors: ["Only physical description — need character."],
           },
         },
@@ -531,15 +892,36 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Object description", statement: "Texture, colour, shape, function, history — detail makes interesting." },
+              {
+                kind: "skill",
+                name: "Object description",
+                statement:
+                  "Texture, colour, shape, function, history — detail makes interesting.",
+              },
             ],
             steps: [
-              { reasoning: "Focus on texture, colour, shape — sensory details.", working: "sensory", marks: 1, markCode: "AO2" },
-              { reasoning: "Consider function and history — adds depth.", working: "function+history", marks: 1, markCode: "AO2" },
-              { reasoning: "Use figurative language to elevate ordinary.", working: "figurative", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Focus on texture, colour, shape — sensory details.",
+                working: "sensory",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Consider function and history — adds depth.",
+                working: "function+history",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Use figurative language to elevate ordinary.",
+                working: "figurative",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Techniques explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Sensory details + function/history + figurative language.",
+            finalAnswer:
+              "Sensory details + function/history + figurative language.",
             commonErrors: ["Just listing features — need engaging detail."],
           },
         },
@@ -557,28 +939,94 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Descriptive practice", statement: "Place/person/object descriptions; viewpoint options." },
+              {
+                kind: "skill",
+                name: "Descriptive practice",
+                statement:
+                  "Place/person/object descriptions; viewpoint options.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Viewpoint, spatial organisation, sensory details.", working: "place", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "Viewpoint, spatial organisation, sensory details.",
+                working: "place",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Appearance + character through actions/posture/expression.", working: "person", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning:
+                  "Appearance + character through actions/posture/expression.",
+                working: "person",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Texture, colour, shape, function, history.", working: "object", marks: 1, markCode: "AO1" },
+              {
+                part: "c",
+                reasoning: "Texture, colour, shape, function, history.",
+                working: "object",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Above, below, inside, outside, first/third person.", working: "viewpoint", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO3" },
+              {
+                part: "d",
+                reasoning: "Above, below, inside, outside, first/third person.",
+                working: "viewpoint",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) viewpoint+details (b) appearance+character (c) texture+function+history (d) viewpoint options",
+            finalAnswer:
+              "(a) viewpoint+details (b) appearance+character (c) texture+function+history (d) viewpoint options",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Multiple elements.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Multiple elements.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Multiple options.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Multiple options.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Only appearance — need character too."],
@@ -601,10 +1049,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Descriptive viewpoint", statement: "First or third person." },
+              {
+                kind: "convention",
+                name: "Descriptive viewpoint",
+                statement: "First or third person.",
+              },
             ],
             steps: [
-              { reasoning: "First/third person are standard.", working: "first/third", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "First/third person are standard.",
+                working: "first/third",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Third person or first person",
             commonErrors: ["Choosing (b) — second person is rare."],
@@ -624,11 +1081,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Viewpoint counting", statement: "Count spatial viewpoints." },
+              {
+                kind: "skill",
+                name: "Viewpoint counting",
+                statement: "Count spatial viewpoints.",
+              },
             ],
             steps: [
-              { reasoning: "3 viewpoints are given.", working: "3", marks: 1, markCode: "AO1" },
-              { reasoning: "3 plus 2 equals 5 viewpoints.", working: "3 + 2 = 5", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "3 viewpoints are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "3 plus 2 equals 5 viewpoints.",
+                working: "3 + 2 = 5",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 3; (b) 5",
             commonErrors: ["Forgetting to count added viewpoints."],
@@ -651,10 +1122,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Person description", statement: "Appearance + character through actions." },
+              {
+                kind: "convention",
+                name: "Person description",
+                statement: "Appearance + character through actions.",
+              },
             ],
             steps: [
-              { reasoning: "Character must be shown.", working: "character", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Character must be shown.",
+                working: "character",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Character shown through actions",
             commonErrors: ["Only describing appearance."],
@@ -668,10 +1148,19 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Object description", statement: "Texture, colour, shape, function, history." },
+              {
+                kind: "convention",
+                name: "Object description",
+                statement: "Texture, colour, shape, function, history.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "elements", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "elements",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Texture, colour, shape, function, history (any two).",
@@ -693,12 +1182,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Description counting", statement: "Count each type of description." },
+              {
+                kind: "skill",
+                name: "Description counting",
+                statement: "Count each type of description.",
+              },
             ],
             steps: [
-              { reasoning: "2 place descriptions are given.", working: "2", marks: 1, markCode: "AO1" },
-              { reasoning: "2 plus 1 plus 1 equals 4 descriptions.", working: "2 + 1 + 1 = 4", marks: 1, markCode: "AO2" },
-              { reasoning: "4 minus 2 equals 2 non-place descriptions.", working: "4 - 2 = 2", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "2 place descriptions are given.",
+                working: "2",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "2 plus 1 plus 1 equals 4 descriptions.",
+                working: "2 + 1 + 1 = 4",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "4 minus 2 equals 2 non-place descriptions.",
+                working: "4 - 2 = 2",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 4; (c) 2",
             commonErrors: ["Confusing description types."],
@@ -721,10 +1229,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Posture", statement: "How a person holds their body." },
+              {
+                kind: "definition",
+                name: "Posture",
+                statement: "How a person holds their body.",
+              },
             ],
             steps: [
-              { reasoning: "Posture = body position.", working: "body", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Posture = body position.",
+                working: "body",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** How they stand or hold themselves",
             commonErrors: ["Choosing (c) — that's age."],
@@ -738,12 +1255,31 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Place description", statement: "Viewpoint, spatial organisation, sensory detail." },
+              {
+                kind: "skill",
+                name: "Place description",
+                statement: "Viewpoint, spatial organisation, sensory detail.",
+              },
             ],
             steps: [
-              { reasoning: "Choose a viewpoint — first or third person.", working: "viewpoint", marks: 1, markCode: "AO2" },
-              { reasoning: "Organise spatially — above/below/inside/outside.", working: "spatial", marks: 1, markCode: "AO2" },
-              { reasoning: "Add sensory details for atmosphere.", working: "sensory", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Choose a viewpoint — first or third person.",
+                working: "viewpoint",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Organise spatially — above/below/inside/outside.",
+                working: "spatial",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Add sensory details for atmosphere.",
+                working: "sensory",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Explanation given.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Viewpoint + spatial organisation + sensory details.",
@@ -767,10 +1303,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Character revelation", statement: "Actions and dialogue reveal personality." },
+              {
+                kind: "technique",
+                name: "Character revelation",
+                statement: "Actions and dialogue reveal personality.",
+              },
             ],
             steps: [
-              { reasoning: "Actions/dialogue reveal character.", working: "actions", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Actions/dialogue reveal character.",
+                working: "actions",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Through their actions and dialogue",
             commonErrors: ["Choosing (b) — telling, not showing."],
@@ -790,11 +1335,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Description planning", statement: "Include all viewpoints; allocate words." },
+              {
+                kind: "skill",
+                name: "Description planning",
+                statement: "Include all viewpoints; allocate words.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 missing viewpoints.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "150 divided by 4 equals 37.5 words per detail.", working: "150 / 4 = 37.5", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 missing viewpoints.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "150 divided by 4 equals 37.5 words per detail.",
+                working: "150 / 4 = 37.5",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 37.5 words",
             commonErrors: ["Not allocating enough space per sensory detail."],
@@ -806,30 +1365,100 @@ export const lesson31: Lesson = {
           totalMarks: 6,
           stem: "Apply descriptive practice skills.",
           parts: [
-            { label: "a", prompt: "Describe how to describe a place.", marks: 2 },
-            { label: "b", prompt: "Describe how to describe a person.", marks: 2 },
-            { label: "c", prompt: "Describe how to describe an object.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe how to describe a place.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe how to describe a person.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Describe how to describe an object.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Descriptive practice", statement: "Place, person, object descriptions." },
+              {
+                kind: "skill",
+                name: "Descriptive practice",
+                statement: "Place, person, object descriptions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Viewpoint + spatial organisation + sensory details.", working: "place", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Appearance + character through actions/posture/expression.", working: "person", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Texture, colour, shape, function, history.", working: "object", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning:
+                  "Viewpoint + spatial organisation + sensory details.",
+                working: "place",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Appearance + character through actions/posture/expression.",
+                working: "person",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Texture, colour, shape, function, history.",
+                working: "object",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) viewpoint+sensory (b) appearance+character (c) texture+function",
+            finalAnswer:
+              "(a) viewpoint+sensory (b) appearance+character (c) texture+function",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Only appearance — need character too."],
@@ -852,13 +1481,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Spatial organisation", statement: "Details arranged by position." },
+              {
+                kind: "definition",
+                name: "Spatial organisation",
+                statement: "Details arranged by position.",
+              },
             ],
             steps: [
-              { reasoning: "Spatial = position-based arrangement.", working: "position", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Spatial = position-based arrangement.",
+                working: "position",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Arranging details by position",
-            commonErrors: ["Choosing (c) — paragraphs aren't spatial organisation."],
+            commonErrors: [
+              "Choosing (c) — paragraphs aren't spatial organisation.",
+            ],
           },
         },
         {
@@ -875,11 +1515,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Description checking", statement: "Count viewpoints; calculate sensory percentage." },
+              {
+                kind: "skill",
+                name: "Description checking",
+                statement: "Count viewpoints; calculate sensory percentage.",
+              },
             ],
             steps: [
-              { reasoning: "4 plus 2 equals 6 viewpoints.", working: "4 + 2 = 6", marks: 1, markCode: "AO2" },
-              { reasoning: "25% of 200 equals 50 words.", working: "0.25 x 200 = 50", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 plus 2 equals 6 viewpoints.",
+                working: "4 + 2 = 6",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "25% of 200 equals 50 words.",
+                working: "0.25 x 200 = 50",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 6; (b) 50 words",
             commonErrors: ["Not calculating percentages correctly."],
@@ -907,11 +1561,16 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Creative writing", statement: "Structure: hook→rising→climax→resolution; characters through actions; setting supports mood." },
+          {
+            name: "Creative writing",
+            statement:
+              "Structure: hook→rising→climax→resolution; characters through actions; setting supports mood.",
+          },
         ],
         workedExample: {
           problem: "How to write engaging opening?",
-          solution: "Hook: question, surprising fact, vivid description, or dialogue — draw reader in immediately.",
+          solution:
+            "Hook: question, surprising fact, vivid description, or dialogue — draw reader in immediately.",
         },
       },
       questions: [
@@ -932,10 +1591,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Climax", statement: "Highest point of tension/action." },
+              {
+                kind: "definition",
+                name: "Climax",
+                statement: "Highest point of tension/action.",
+              },
             ],
             steps: [
-              { reasoning: "Climax = peak tension.", working: "peak", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Climax = peak tension.",
+                working: "peak",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Highest point of tension",
             commonErrors: ["Choosing (c) — that's resolution."],
@@ -949,10 +1617,19 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Character development", statement: "Actions, dialogue, thoughts, reactions." },
+              {
+                kind: "convention",
+                name: "Character development",
+                statement: "Actions, dialogue, thoughts, reactions.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "methods", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "methods",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Actions, dialogue, thoughts, reactions (any two).",
@@ -967,15 +1644,36 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Setting", statement: "Time/place create mood, reflect themes, constrain possibilities." },
+              {
+                kind: "skill",
+                name: "Setting",
+                statement:
+                  "Time/place create mood, reflect themes, constrain possibilities.",
+              },
             ],
             steps: [
-              { reasoning: "Setting creates mood/atmosphere.", working: "mood", marks: 1, markCode: "AO2" },
-              { reasoning: "Reflects or contrasts with theme.", working: "theme", marks: 1, markCode: "AO2" },
-              { reasoning: "Constrain or enable plot possibilities.", working: "plot", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Setting creates mood/atmosphere.",
+                working: "mood",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Reflects or contrasts with theme.",
+                working: "theme",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Constrain or enable plot possibilities.",
+                working: "plot",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Functions explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Setting creates mood, reflects theme, constrains/enables plot.",
+            finalAnswer:
+              "Setting creates mood, reflects theme, constrains/enables plot.",
             commonErrors: ["Thinking setting is just background — it matters."],
           },
         },
@@ -993,28 +1691,94 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Creative writing", statement: "Structure, characters, setting, opening." },
+              {
+                kind: "skill",
+                name: "Creative writing",
+                statement: "Structure, characters, setting, opening.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Hook→rising action→climax→falling action→resolution.", working: "structure", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning:
+                  "Hook→rising action→climax→falling action→resolution.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "a", reasoning: "Complete.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Actions, dialogue, thoughts, reactions, development through story.", working: "characters", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Multiple methods.", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning:
+                  "Actions, dialogue, thoughts, reactions, development through story.",
+                working: "characters",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Multiple methods.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Mood, theme, plot possibilities.", working: "setting", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Mood, theme, plot possibilities.",
+                working: "setting",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Hook: question, fact, description, dialogue.", working: "opening", marks: 1, markCode: "AO1" },
+              {
+                part: "d",
+                reasoning: "Hook: question, fact, description, dialogue.",
+                working: "opening",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "d", reasoning: "Valid.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) structure (b) character methods (c) setting functions (d) hook",
+            finalAnswer:
+              "(a) structure (b) character methods (c) setting functions (d) hook",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Complete.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Partial.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Multiple methods.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Complete.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Multiple methods.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Valid.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Valid.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["Flat characters — only described, not developed."],
@@ -1037,10 +1801,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Rising action", statement: "Events building tension toward climax." },
+              {
+                kind: "definition",
+                name: "Rising action",
+                statement: "Events building tension toward climax.",
+              },
             ],
             steps: [
-              { reasoning: "Rising action builds tension.", working: "tension", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Rising action builds tension.",
+                working: "tension",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Events building tension toward climax",
             commonErrors: ["Choosing (c) — that's the hook/opening."],
@@ -1060,11 +1833,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Plot counting", statement: "Count plot points by type." },
+              {
+                kind: "skill",
+                name: "Plot counting",
+                statement: "Count plot points by type.",
+              },
             ],
             steps: [
-              { reasoning: "5 plot points are given.", working: "5", marks: 1, markCode: "AO1" },
-              { reasoning: "2 are rising action events.", working: "2", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "5 plot points are given.",
+                working: "5",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "2 are rising action events.",
+                working: "2",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 5; (b) 2",
             commonErrors: ["Confusing plot points with scenes."],
@@ -1087,10 +1874,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Opening hook", statement: "Draw reader in immediately." },
+              {
+                kind: "convention",
+                name: "Opening hook",
+                statement: "Draw reader in immediately.",
+              },
             ],
             steps: [
-              { reasoning: "Opening must hook reader.", working: "hook", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Opening must hook reader.",
+                working: "hook",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Hook the reader immediately",
             commonErrors: ["Slow opening — reader loses interest."],
@@ -1104,13 +1900,24 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Opening techniques", statement: "Question, surprising fact, vivid description, dialogue." },
+              {
+                kind: "convention",
+                name: "Opening techniques",
+                statement:
+                  "Question, surprising fact, vivid description, dialogue.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "techniques", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "techniques",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Question, surprising fact, vivid description, dialogue (any two).",
+            finalAnswer:
+              "Question, surprising fact, vivid description, dialogue (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -1129,12 +1936,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Character counting", statement: "Count characters and development moments." },
+              {
+                kind: "skill",
+                name: "Character counting",
+                statement: "Count characters and development moments.",
+              },
             ],
             steps: [
-              { reasoning: "3 main characters are given.", working: "3", marks: 1, markCode: "AO1" },
-              { reasoning: "3 times 2 equals 6 development moments.", working: "3 x 2 = 6", marks: 1, markCode: "AO2" },
-              { reasoning: "6 divided by 3 equals 2 per character.", working: "6 / 3 = 2", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 main characters are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "3 times 2 equals 6 development moments.",
+                working: "3 x 2 = 6",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "6 divided by 3 equals 2 per character.",
+                working: "6 / 3 = 2",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3; (b) 6; (c) 2",
             commonErrors: ["Forgetting to multiply characters by moments."],
@@ -1157,10 +1983,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Showing traits", statement: "Actions reveal character, not statements." },
+              {
+                kind: "technique",
+                name: "Showing traits",
+                statement: "Actions reveal character, not statements.",
+              },
             ],
             steps: [
-              { reasoning: "Actions show bravery.", working: "actions", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Actions show bravery.",
+                working: "actions",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Show them facing danger despite fear",
             commonErrors: ["Choosing (b) — telling, not showing."],
@@ -1174,15 +2009,36 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dialogue function", statement: "Reveals character, advances plot, creates conflict." },
+              {
+                kind: "skill",
+                name: "Dialogue function",
+                statement:
+                  "Reveals character, advances plot, creates conflict.",
+              },
             ],
             steps: [
-              { reasoning: "Dialogue reveals character traits.", working: "character", marks: 1, markCode: "AO2" },
-              { reasoning: "Advances plot through exchanges.", working: "plot", marks: 1, markCode: "AO2" },
-              { reasoning: "Creates conflict or tension.", working: "conflict", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Dialogue reveals character traits.",
+                working: "character",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Advances plot through exchanges.",
+                working: "plot",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Creates conflict or tension.",
+                working: "conflict",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Functions explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Dialogue reveals character, advances plot, creates conflict.",
+            finalAnswer:
+              "Dialogue reveals character, advances plot, creates conflict.",
             commonErrors: ["Dialogue that doesn't serve purpose."],
           },
         },
@@ -1203,10 +2059,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Resolution", statement: "How conflict is resolved at the end." },
+              {
+                kind: "definition",
+                name: "Resolution",
+                statement: "How conflict is resolved at the end.",
+              },
             ],
             steps: [
-              { reasoning: "Resolution = conflict resolved.", working: "resolved", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Resolution = conflict resolved.",
+                working: "resolved",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** How the conflict is resolved",
             commonErrors: ["Choosing (b) — that's climax."],
@@ -1226,11 +2091,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story checking", statement: "Count elements; check completeness." },
+              {
+                kind: "skill",
+                name: "Story checking",
+                statement: "Count elements; check completeness.",
+              },
             ],
             steps: [
-              { reasoning: "4 plus 3 equals 7 story elements.", working: "4 + 3 = 7", marks: 1, markCode: "AO2" },
-              { reasoning: "6 minus 4 equals 2 missing plot points.", working: "6 - 4 = 2", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 plus 3 equals 7 story elements.",
+                working: "4 + 3 = 7",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "6 minus 4 equals 2 missing plot points.",
+                working: "6 - 4 = 2",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 7; (b) 2",
             commonErrors: ["Not checking completeness."],
@@ -1244,28 +2123,93 @@ export const lesson31: Lesson = {
           parts: [
             { label: "a", prompt: "Describe story structure.", marks: 2 },
             { label: "b", prompt: "How to create engaging opening?", marks: 2 },
-            { label: "c", prompt: "How does dialogue advance story?", marks: 2 },
+            {
+              label: "c",
+              prompt: "How does dialogue advance story?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Creative writing", statement: "Structure, opening, dialogue." },
+              {
+                kind: "skill",
+                name: "Creative writing",
+                statement: "Structure, opening, dialogue.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Hook→rising→climax→resolution.", working: "structure", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Complete.", working: "complete", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Question, fact, description, dialogue.", working: "opening", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Valid.", working: "valid", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Reveals character, advances plot, creates conflict.", working: "dialogue", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Hook→rising→climax→resolution.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Complete.",
+                working: "complete",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Question, fact, description, dialogue.",
+                working: "opening",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Valid.",
+                working: "valid",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Reveals character, advances plot, creates conflict.",
+                working: "dialogue",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) structure (b) hook (c) character+plot+conflict",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Complete.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Partial.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Valid.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Complete.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Valid.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Flat characters — only described, not developed."],
@@ -1288,10 +2232,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Pacing", statement: "Controls tension and engagement." },
+              {
+                kind: "skill",
+                name: "Pacing",
+                statement: "Controls tension and engagement.",
+              },
             ],
             steps: [
-              { reasoning: "Pacing controls tension.", working: "tension", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Pacing controls tension.",
+                working: "tension",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** It controls tension and reader engagement",
             commonErrors: ["Choosing (d) — pacing matters."],
@@ -1311,11 +2264,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Story planning", statement: "Check plot completeness; allocate opening words." },
+              {
+                kind: "skill",
+                name: "Story planning",
+                statement: "Check plot completeness; allocate opening words.",
+              },
             ],
             steps: [
-              { reasoning: "5 minus 3 equals 2 missing plot points.", working: "5 - 3 = 2", marks: 1, markCode: "AO2" },
-              { reasoning: "15% of 400 equals 60 words.", working: "0.15 x 400 = 60", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "5 minus 3 equals 2 missing plot points.",
+                working: "5 - 3 = 2",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "15% of 400 equals 60 words.",
+                working: "0.15 x 400 = 60",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 2; (b) 60 words",
             commonErrors: ["Not allocating enough words to opening."],
@@ -1343,11 +2310,15 @@ export const lesson31: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Argument", statement: "Thesis→points+evidence→counterarguments→conclusion." },
+          {
+            name: "Argument",
+            statement: "Thesis→points+evidence→counterarguments→conclusion.",
+          },
         ],
         workedExample: {
           problem: "How to write argument for school uniforms?",
-          solution: "Thesis: uniforms beneficial. Points: equality, focus, safety. Evidence: studies, examples. Address counterarguments. Conclude strongly.",
+          solution:
+            "Thesis: uniforms beneficial. Points: equality, focus, safety. Evidence: studies, examples. Address counterarguments. Conclude strongly.",
         },
       },
       questions: [
@@ -1368,10 +2339,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis", statement: "Main argument stated in introduction." },
+              {
+                kind: "definition",
+                name: "Thesis",
+                statement: "Main argument stated in introduction.",
+              },
             ],
             steps: [
-              { reasoning: "Thesis = main argument.", working: "main argument", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Thesis = main argument.",
+                working: "main argument",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Main argument",
             commonErrors: ["Choosing (c) — that's question."],
@@ -1385,13 +2365,24 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Evidence", statement: "Statistics, expert opinions, examples, anecdotes, logic." },
+              {
+                kind: "convention",
+                name: "Evidence",
+                statement:
+                  "Statistics, expert opinions, examples, anecdotes, logic.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "evidence", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Statistics, expert opinions, examples, anecdotes, logic (any two).",
+            finalAnswer:
+              "Statistics, expert opinions, examples, anecdotes, logic (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -1403,15 +2394,36 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counterarguments", statement: "Acknowledge opposing views strengthens argument — shows balance." },
+              {
+                kind: "skill",
+                name: "Counterarguments",
+                statement:
+                  "Acknowledge opposing views strengthens argument — shows balance.",
+              },
             ],
             steps: [
-              { reasoning: "Acknowledging opposing views shows fairness.", working: "fairness", marks: 1, markCode: "AO2" },
-              { reasoning: "Refuting with evidence strengthens your position.", working: "refute", marks: 1, markCode: "AO2" },
-              { reasoning: "Shows you've considered all sides.", working: "considered", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Acknowledging opposing views shows fairness.",
+                working: "fairness",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Refuting with evidence strengthens your position.",
+                working: "refute",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Shows you've considered all sides.",
+                working: "considered",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Importance explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Shows fairness, strengthens argument, demonstrates consideration.",
+            finalAnswer:
+              "Shows fairness, strengthens argument, demonstrates consideration.",
             commonErrors: ["Ignoring opposing views — weakens argument."],
           },
         },
@@ -1429,28 +2441,92 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argumentation", statement: "Structure, evidence, counterarguments, strong conclusion." },
+              {
+                kind: "skill",
+                name: "Argumentation",
+                statement:
+                  "Structure, evidence, counterarguments, strong conclusion.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Thesis→points+evidence→counterarguments→conclusion.", working: "structure", marks: 1, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning:
+                  "Thesis→points+evidence→counterarguments→conclusion.",
+                working: "structure",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Statistics, expert opinions, examples, anecdotes, logic.", working: "evidence", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Three+ valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning:
+                  "Statistics, expert opinions, examples, anecdotes, logic.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Three+ valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "b", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Fairness, strengthens argument, shows consideration.", working: "counter", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning:
+                  "Fairness, strengthens argument, shows consideration.",
+                working: "counter",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Summarise main points, restate thesis, call to action.", working: "conclusion", marks: 1, markCode: "AO1" },
+              {
+                part: "d",
+                reasoning:
+                  "Summarise main points, restate thesis, call to action.",
+                working: "conclusion",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) structure (b) evidence types (c) counterarguments=balance (d) summary+restatement+CTA",
+            finalAnswer:
+              "(a) structure (b) evidence types (c) counterarguments=balance (d) summary+restatement+CTA",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 3", marks: "2-3", descriptor: "Three+ types.", part: "b" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Three+ types.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "d" },
             ],
             commonErrors: ["No counterarguments — one-sided argument."],
@@ -1473,10 +2549,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis statement", statement: "Main claim the argument supports." },
+              {
+                kind: "definition",
+                name: "Thesis statement",
+                statement: "Main claim the argument supports.",
+              },
             ],
             steps: [
-              { reasoning: "Thesis = main claim.", working: "claim", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Thesis = main claim.",
+                working: "claim",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Main claim the argument supports",
             commonErrors: ["Choosing (c) — that's conclusion."],
@@ -1496,11 +2581,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument counting", statement: "Count reasons and counterarguments." },
+              {
+                kind: "skill",
+                name: "Argument counting",
+                statement: "Count reasons and counterarguments.",
+              },
             ],
             steps: [
-              { reasoning: "3 supporting reasons are given.", working: "3", marks: 1, markCode: "AO1" },
-              { reasoning: "3 reasons plus 1 counterargument equals 4 elements.", working: "3 + 1 = 4", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "3 supporting reasons are given.",
+                working: "3",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "3 reasons plus 1 counterargument equals 4 elements.",
+                working: "3 + 1 = 4",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 3; (b) 4",
             commonErrors: ["Forgetting counterargument in total."],
@@ -1523,10 +2623,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Counterargument", statement: "Opposing viewpoint addressed." },
+              {
+                kind: "definition",
+                name: "Counterargument",
+                statement: "Opposing viewpoint addressed.",
+              },
             ],
             steps: [
-              { reasoning: "Counterargument = opposing view.", working: "opposing", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Counterargument = opposing view.",
+                working: "opposing",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Opposing viewpoint addressed",
             commonErrors: ["Choosing (b) — that's thesis."],
@@ -1540,13 +2649,23 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Evidence types", statement: "Statistics, expert quotes, examples, case studies." },
+              {
+                kind: "convention",
+                name: "Evidence types",
+                statement: "Statistics, expert quotes, examples, case studies.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid.", working: "evidence", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Any two valid.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Statistics, expert quotes, examples, case studies (any two).",
+            finalAnswer:
+              "Statistics, expert quotes, examples, case studies (any two).",
             commonErrors: ["Only one — need multiple."],
           },
         },
@@ -1565,12 +2684,31 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence counting", statement: "Count each evidence type." },
+              {
+                kind: "skill",
+                name: "Evidence counting",
+                statement: "Count each evidence type.",
+              },
             ],
             steps: [
-              { reasoning: "4 statistics are given.", working: "4", marks: 1, markCode: "AO1" },
-              { reasoning: "4 plus 3 plus 2 equals 9 pieces of evidence.", working: "4 + 3 + 2 = 9", marks: 1, markCode: "AO2" },
-              { reasoning: "9 minus 4 equals 5 non-statistical pieces.", working: "9 - 4 = 5", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 statistics are given.",
+                working: "4",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "4 plus 3 plus 2 equals 9 pieces of evidence.",
+                working: "4 + 3 + 2 = 9",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "9 minus 4 equals 5 non-statistical pieces.",
+                working: "9 - 4 = 5",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 4; (b) 9; (c) 5",
             commonErrors: ["Forgetting expert quotes in total."],
@@ -1593,10 +2731,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evidence quality", statement: "Verifiable statistics strongest." },
+              {
+                kind: "skill",
+                name: "Evidence quality",
+                statement: "Verifiable statistics strongest.",
+              },
             ],
             steps: [
-              { reasoning: "Verifiable statistics are strongest.", working: "statistics", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Verifiable statistics are strongest.",
+                working: "statistics",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Verifiable statistics from reliable sources",
             commonErrors: ["Choosing (b) — opinion isn't evidence."],
@@ -1610,15 +2757,36 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counterargument", statement: "Shows balance, anticipates objections, strengthens credibility." },
+              {
+                kind: "skill",
+                name: "Counterargument",
+                statement:
+                  "Shows balance, anticipates objections, strengthens credibility.",
+              },
             ],
             steps: [
-              { reasoning: "Shows the writer has considered opposing views.", working: "considered", marks: 1, markCode: "AO2" },
-              { reasoning: "Anticipates and refutes objections.", working: "refutes", marks: 1, markCode: "AO2" },
-              { reasoning: "Builds credibility and balance.", working: "credibility", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Shows the writer has considered opposing views.",
+                working: "considered",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Anticipates and refutes objections.",
+                working: "refutes",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Builds credibility and balance.",
+                working: "credibility",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Reasons explained.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Shows balance, anticipates objections, strengthens credibility.",
+            finalAnswer:
+              "Shows balance, anticipates objections, strengthens credibility.",
             commonErrors: ["Ignoring counterarguments — weakens argument."],
           },
         },
@@ -1639,10 +2807,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Conclusion", statement: "Restate and reinforce main claim." },
+              {
+                kind: "convention",
+                name: "Conclusion",
+                statement: "Restate and reinforce main claim.",
+              },
             ],
             steps: [
-              { reasoning: "Conclusion reinforces claim.", working: "reinforce", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Conclusion reinforces claim.",
+                working: "reinforce",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Restate and reinforce the main claim",
             commonErrors: ["Choosing (b) — no new evidence in conclusion."],
@@ -1662,11 +2839,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument checking", statement: "Check reason count; match evidence to reasons." },
+              {
+                kind: "skill",
+                name: "Argument checking",
+                statement: "Check reason count; match evidence to reasons.",
+              },
             ],
             steps: [
-              { reasoning: "3 minus 2 equals 1 missing reason.", working: "3 - 2 = 1", marks: 1, markCode: "AO2" },
-              { reasoning: "5 divided by 2 equals 2.5, so 2 fully supported reasons.", working: "5 / 2 = 2.5 -> 2", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "3 minus 2 equals 1 missing reason.",
+                working: "3 - 2 = 1",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "5 divided by 2 equals 2.5, so 2 fully supported reasons.",
+                working: "5 / 2 = 2.5 -> 2",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 1; (b) 2",
             commonErrors: ["Not matching evidence to reasons."],
@@ -1685,23 +2877,81 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argumentative writing", statement: "Thesis, evidence, counterarguments." },
+              {
+                kind: "skill",
+                name: "Argumentative writing",
+                statement: "Thesis, evidence, counterarguments.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Main claim the argument supports.", working: "thesis", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Statistics, expert quotes, examples, case studies — any two.", working: "evidence", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Two valid.", working: "two", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Shows balance, anticipates objections, strengthens credibility.", working: "counterargument", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Clear.", working: "clear", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Main claim the argument supports.",
+                working: "thesis",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Statistics, expert quotes, examples, case studies — any two.",
+                working: "evidence",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Two valid.",
+                working: "two",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Shows balance, anticipates objections, strengthens credibility.",
+                working: "counterargument",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Clear.",
+                working: "clear",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) main claim (b) two evidence types (c) balance+credibility",
+            finalAnswer:
+              "(a) main claim (b) two evidence types (c) balance+credibility",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two valid.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two valid.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Clear.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Clear.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
             ],
             commonErrors: ["Weak arguments — no evidence or counterarguments."],
@@ -1724,10 +2974,19 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Logical fallacy", statement: "Ad hominem attacks person not argument." },
+              {
+                kind: "definition",
+                name: "Logical fallacy",
+                statement: "Ad hominem attacks person not argument.",
+              },
             ],
             steps: [
-              { reasoning: "Ad hominem is a fallacy.", working: "ad hominem", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Ad hominem is a fallacy.",
+                working: "ad hominem",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Ad hominem — attacking the person",
             commonErrors: ["Choosing (b) — statistics strengthen."],
@@ -1747,11 +3006,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Argument planning", statement: "Check reason count; allocate evidence words." },
+              {
+                kind: "skill",
+                name: "Argument planning",
+                statement: "Check reason count; allocate evidence words.",
+              },
             ],
             steps: [
-              { reasoning: "4 minus 3 equals 1 missing reason.", working: "4 - 3 = 1", marks: 1, markCode: "AO2" },
-              { reasoning: "600 divided by 12 evidence pieces equals 50 words each.", working: "600 / 12 = 50", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "4 minus 3 equals 1 missing reason.",
+                working: "4 - 3 = 1",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "600 divided by 12 evidence pieces equals 50 words each.",
+                working: "600 / 12 = 50",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 1; (b) 50 words",
             commonErrors: ["Not distributing evidence evenly."],
@@ -1764,7 +3038,8 @@ export const lesson31: Lesson = {
     {
       id: "cie-ol-el-unit3-notes",
       title: "Unit 3 — revision notes",
-      summary: "Descriptive writing, creative writing, argumentative techniques.",
+      summary:
+        "Descriptive writing, creative writing, argumentative techniques.",
       sections: [
         {
           heading: "Writing skills",

@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "m10-u1",
   code: "1",
   title: "Congruence and Proof",
-  description: "Use angle relationships and triangle congruence criteria to build geometric proofs.",
+  description:
+    "Use angle relationships and triangle congruence criteria to build geometric proofs.",
   lessons: [lesson11, lesson12, lesson13],
 };

@@ -5,23 +5,42 @@ export const lesson12: Lesson = {
   code: "1-2",
   title: "Voice, Speech and Characterisation",
   goal: "I CAN use voice, speech and physicality to create believable characters and communicate meaning.",
-  standards: [
-    "Performance",
-    "Voice",
-  ],
+  standards: ["Performance", "Voice"],
   vocabulary: [
-    { term: "Vocal projection", definition: "The ability to be heard clearly by the entire audience." },
-    { term: "Articulation", definition: "The clarity with which words are pronounced." },
-    { term: "Character voice", definition: "A distinctive vocal quality that identifies a character." },
-    { term: "Subtext", definition: "The meaning beneath the spoken words — what characters really mean." },
-    { term: "Dialect", definition: "A regional or social variety of language with distinct pronunciation and vocabulary." },
-    { term: "Physicality", definition: "The way a character's body posture, movement and gesture express personality." },
+    {
+      term: "Vocal projection",
+      definition: "The ability to be heard clearly by the entire audience.",
+    },
+    {
+      term: "Articulation",
+      definition: "The clarity with which words are pronounced.",
+    },
+    {
+      term: "Character voice",
+      definition: "A distinctive vocal quality that identifies a character.",
+    },
+    {
+      term: "Subtext",
+      definition:
+        "The meaning beneath the spoken words — what characters really mean.",
+    },
+    {
+      term: "Dialect",
+      definition:
+        "A regional or social variety of language with distinct pronunciation and vocabulary.",
+    },
+    {
+      term: "Physicality",
+      definition:
+        "The way a character's body posture, movement and gesture express personality.",
+    },
   ],
   concepts: [
     {
       id: "theatre-u1-voice-technique",
       title: "Voice and speech technique",
-      skill: "Develop vocal projection, articulation and character voice for effective stage performance.",
+      skill:
+        "Develop vocal projection, articulation and character voice for effective stage performance.",
       lesson: {
         sections: [
           {
@@ -38,12 +57,20 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Vocal elements", statement: "Projection + articulation + breath = stage voice" },
-          { name: "Character voice", statement: "Pitch + pace + volume + quality = character identity" },
+          {
+            name: "Vocal elements",
+            statement: "Projection + articulation + breath = stage voice",
+          },
+          {
+            name: "Character voice",
+            statement: "Pitch + pace + volume + quality = character identity",
+          },
         ],
         workedExample: {
-          problem: "A character is described as 'anxious and insecure'. How should their voice reflect this?",
-          solution: "Higher pitch, faster pace, softer volume, slight tremor or breathiness. Words may trail off or be rushed. Pauses may be filled with 'um' or repetition. The voice should sound like someone trying to sound confident but failing.",
+          problem:
+            "A character is described as 'anxious and insecure'. How should their voice reflect this?",
+          solution:
+            "Higher pitch, faster pace, softer volume, slight tremor or breathiness. Words may trail off or be rushed. Pauses may be filled with 'um' or repetition. The voice should sound like someone trying to sound confident but failing.",
         },
       },
       questions: [
@@ -64,11 +91,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Vocal projection", statement: "The ability to be heard clearly without shouting." },
+              {
+                kind: "definition",
+                name: "Vocal projection",
+                statement: "The ability to be heard clearly without shouting.",
+              },
             ],
             steps: [
-              { reasoning: "Projection is being heard clearly by the whole audience through technique, not volume alone.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Projection is being heard clearly by the whole audience through technique, not volume alone.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Being heard clearly by the entire audience",
             commonErrors: [
@@ -84,14 +124,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Character voice", statement: "Pitch, pace, volume and quality communicate personality." },
+              {
+                kind: "technique",
+                name: "Character voice",
+                statement:
+                  "Pitch, pace, volume and quality communicate personality.",
+              },
             ],
             steps: [
-              { reasoning: "Pitch — high or low voice suggests age, gender, emotional state.", marks: 1, markCode: "M" },
-              { reasoning: "Pace — fast or slow speech suggests nervousness, confidence, thoughtfulness.", marks: 1, markCode: "M" },
-              { reasoning: "Volume and quality — loud/soft, smooth/gravelly communicate authority or vulnerability.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Pitch — high or low voice suggests age, gender, emotional state.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Pace — fast or slow speech suggests nervousness, confidence, thoughtfulness.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Volume and quality — loud/soft, smooth/gravelly communicate authority or vulnerability.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Pitch, pace, volume and quality create character voice.",
+            finalAnswer:
+              "Pitch, pace, volume and quality create character voice.",
             commonErrors: [
               "Using only words to characterise without vocal choices.",
             ],
@@ -105,15 +166,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subtext", statement: "The meaning beneath spoken words — what characters really mean." },
+              {
+                kind: "definition",
+                name: "Subtext",
+                statement:
+                  "The meaning beneath spoken words — what characters really mean.",
+              },
             ],
             steps: [
-              { reasoning: "Text is what is literally said; subtext is what is really meant.", marks: 1, markCode: "M" },
-              { reasoning: "Characters rarely say what they truly feel — subtext creates dramatic tension.", marks: 1, markCode: "M" },
-              { reasoning: "Actors must play the subtext — the gap between words and meaning is where drama lives.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: great acting plays what's beneath, not just what's said.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Text is what is literally said; subtext is what is really meant.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Characters rarely say what they truly feel — subtext creates dramatic tension.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Actors must play the subtext — the gap between words and meaning is where drama lives.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: great acting plays what's beneath, not just what's said.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Subtext is the hidden meaning beneath spoken words — the source of dramatic tension.",
+            finalAnswer:
+              "Subtext is the hidden meaning beneath spoken words — the source of dramatic tension.",
             commonErrors: [
               "Playing only the literal words without subtextual meaning.",
             ],
@@ -131,24 +218,71 @@ export const lesson12: Lesson = {
           },
           stem: "Analyse a described characterisation.",
           parts: [
-            { label: "a", prompt: "Identify two vocal or physical choices made.", marks: 2 },
-            { label: "b", prompt: "Explain how they create character.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two vocal or physical choices made.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how they create character.",
+              marks: 2,
+            },
             { label: "c", prompt: "Suggest one improvement.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Characterisation", statement: "Vocal and physical choices create believable, layered characters." },
+              {
+                kind: "principle",
+                name: "Characterisation",
+                statement:
+                  "Vocal and physical choices create believable, layered characters.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Vocal choices (slow, low, tremor) and physical choices (stooped posture, downcast eyes) — any two.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two choices correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Slow low voice suggests age and gravity; stooped posture shows pride tempered by frailty; downcast eyes suggest loneliness — choices create complex character.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Character creation explained convincingly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Could add a specific gesture or vocal tic for memorability; or vary pace slightly for emotional shifts.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Concrete improvement suggested.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Vocal choices (slow, low, tremor) and physical choices (stooped posture, downcast eyes) — any two.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two choices correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Slow low voice suggests age and gravity; stooped posture shows pride tempered by frailty; downcast eyes suggest loneliness — choices create complex character.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Character creation explained convincingly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Could add a specific gesture or vocal tic for memorability; or vary pace slightly for emotional shifts.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Concrete improvement suggested.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Vocal + physical choices. (b) Complex character through layered choices. (c) Add specific detail or variation.",
+            finalAnswer:
+              "(a) Vocal + physical choices. (b) Complex character through layered choices. (c) Add specific detail or variation.",
             commonErrors: [
               "Describing choices without analysing their character effect.",
             ],
@@ -171,11 +305,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Articulation", statement: "The clarity with which words are pronounced." },
+              {
+                kind: "definition",
+                name: "Articulation",
+                statement: "The clarity with which words are pronounced.",
+              },
             ],
             steps: [
-              { reasoning: "Articulation is precise pronunciation of consonants and vowels so words are understood.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Articulation is precise pronunciation of consonants and vowels so words are understood.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** The clarity with which words are pronounced",
             commonErrors: [
@@ -194,19 +341,37 @@ export const lesson12: Lesson = {
               { id: "a", text: "Avoid using a microphone" },
               { id: "b", text: "Speak without breathing" },
               { id: "c", text: "Speak faster" },
-              { id: "d", text: "Sustain phrases without gasping and maintain vocal control" },
+              {
+                id: "d",
+                text: "Sustain phrases without gasping and maintain vocal control",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Breath support", statement: "Controlled breathing that sustains phrases and vocal control." },
+              {
+                kind: "definition",
+                name: "Breath support",
+                statement:
+                  "Controlled breathing that sustains phrases and vocal control.",
+              },
             ],
             steps: [
-              { reasoning: "Breath support powers long phrases and steady tone without audible gasping.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Breath support powers long phrases and steady tone without audible gasping.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Sustain phrases without gasping and maintain vocal control",
+            finalAnswer:
+              "**(d)** Sustain phrases without gasping and maintain vocal control",
             commonErrors: [
               "Thinking breath support is only about volume, not phrase sustain.",
             ],
@@ -229,11 +394,25 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Character voice", statement: "Pitch + pace + volume + quality = character identity." },
+              {
+                kind: "technique",
+                name: "Character voice",
+                statement:
+                  "Pitch + pace + volume + quality = character identity.",
+              },
             ],
             steps: [
-              { reasoning: "The four vocal variables — pitch, pace, volume, quality — together create a distinctive character voice.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The four vocal variables — pitch, pace, volume, quality — together create a distinctive character voice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Pitch, pace, volume and quality",
             commonErrors: [
@@ -251,20 +430,38 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "Impress the audience with accent skill" },
               { id: "b", text: "Make dialogue harder to understand" },
-              { id: "c", text: "Communicate a character's regional or social identity believably and consistently" },
+              {
+                id: "c",
+                text: "Communicate a character's regional or social identity believably and consistently",
+              },
               { id: "d", text: "Replace characterisation" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Dialect purpose", statement: "Dialect communicates social/regional identity; consistency and respect matter more than perfect accuracy." },
+              {
+                kind: "principle",
+                name: "Dialect purpose",
+                statement:
+                  "Dialect communicates social/regional identity; consistency and respect matter more than perfect accuracy.",
+              },
             ],
             steps: [
-              { reasoning: "Dialect signals who the character is socially and regionally, and must stay consistent and respectful.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Dialect signals who the character is socially and regionally, and must stay consistent and respectful.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Communicate a character's regional or social identity believably and consistently",
+            finalAnswer:
+              "**(c)** Communicate a character's regional or social identity believably and consistently",
             commonErrors: [
               "Using dialect as caricature or display rather than characterisation.",
             ],
@@ -279,7 +476,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The stage directions" },
-              { id: "b", text: "The meaning beneath the spoken words — what characters really mean" },
+              {
+                id: "b",
+                text: "The meaning beneath the spoken words — what characters really mean",
+              },
               { id: "c", text: "The volume of speech" },
               { id: "d", text: "The words written in the script" },
             ],
@@ -287,16 +487,28 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subtext", statement: "The hidden meaning beneath spoken words." },
+              {
+                kind: "definition",
+                name: "Subtext",
+                statement: "The hidden meaning beneath spoken words.",
+              },
             ],
             steps: [
-              { reasoning: "Subtext is what characters really mean, often contradicting their literal words.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Subtext is what characters really mean, often contradicting their literal words.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** The meaning beneath the spoken words — what characters really mean",
-            commonErrors: [
-              "Confusing subtext with the literal script text.",
-            ],
+            finalAnswer:
+              "**(b)** The meaning beneath the spoken words — what characters really mean",
+            commonErrors: ["Confusing subtext with the literal script text."],
           },
         },
         {
@@ -307,8 +519,14 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "With perfect projection and slow articulation" },
-              { id: "b", text: "Quickly, softly, with a higher pitch and possible breathiness" },
+              {
+                id: "a",
+                text: "With perfect projection and slow articulation",
+              },
+              {
+                id: "b",
+                text: "Quickly, softly, with a higher pitch and possible breathiness",
+              },
               { id: "c", text: "In a deep, slow monotone" },
               { id: "d", text: "Slowly, loudly and with deep resonance" },
             ],
@@ -316,13 +534,28 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Vocal characterisation", statement: "Pitch, pace, volume and quality reflect emotional state." },
+              {
+                kind: "technique",
+                name: "Vocal characterisation",
+                statement:
+                  "Pitch, pace, volume and quality reflect emotional state.",
+              },
             ],
             steps: [
-              { reasoning: "Nervousness reads as faster pace, softer volume, higher pitch and breathy quality.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Nervousness reads as faster pace, softer volume, higher pitch and breathy quality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Quickly, softly, with a higher pitch and possible breathiness",
+            finalAnswer:
+              "**(b)** Quickly, softly, with a higher pitch and possible breathiness",
             commonErrors: [
               "Giving nervous characters loud, slow, confident voices.",
             ],
@@ -336,14 +569,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocal basics", statement: "Projection, articulation and breath support underpin stage voice." },
+              {
+                kind: "skill",
+                name: "Vocal basics",
+                statement:
+                  "Projection, articulation and breath support underpin stage voice.",
+              },
             ],
             steps: [
-              { reasoning: "Projection — being heard clearly by the whole audience without shouting.", marks: 1, markCode: "M" },
-              { reasoning: "Articulation — clear consonants and vowels so every word is understood.", marks: 1, markCode: "M" },
-              { reasoning: "Breath support — sustaining phrases steadily without gasping.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Projection — being heard clearly by the whole audience without shouting.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Articulation — clear consonants and vowels so every word is understood.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Breath support — sustaining phrases steadily without gasping.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Projection, articulation and breath support are the foundations of stage voice.",
+            finalAnswer:
+              "Projection, articulation and breath support are the foundations of stage voice.",
             commonErrors: [
               "Listing only volume, ignoring articulation and breath.",
             ],
@@ -357,15 +611,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Character voice design", statement: "Pitch, pace, volume and quality encode personality." },
+              {
+                kind: "technique",
+                name: "Character voice design",
+                statement:
+                  "Pitch, pace, volume and quality encode personality.",
+              },
             ],
             steps: [
-              { reasoning: "Lower pitch suggests weight, experience and authority.", marks: 1, markCode: "M" },
-              { reasoning: "Slower pace with deliberate pauses suggests control and confidence.", marks: 1, markCode: "M" },
-              { reasoning: "Firm, projected volume fills the space without shouting; clear quality (smooth or resonant) adds gravitas.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: the voice should sound like someone whose words carry weight.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Lower pitch suggests weight, experience and authority.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Slower pace with deliberate pauses suggests control and confidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Firm, projected volume fills the space without shouting; clear quality (smooth or resonant) adds gravitas.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: the voice should sound like someone whose words carry weight.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "An authoritative voice uses low pitch, slow deliberate pace, firm projection and resonant quality.",
+            finalAnswer:
+              "An authoritative voice uses low pitch, slow deliberate pace, firm projection and resonant quality.",
             commonErrors: [
               "Making the voice loud only, without pitch and pace choices.",
             ],
@@ -383,23 +663,65 @@ export const lesson12: Lesson = {
           },
           stem: "Analyse a described vocal characterisation.",
           parts: [
-            { label: "a", prompt: "Identify two vocal choices made.", marks: 2 },
-            { label: "b", prompt: "Explain how they create character.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two vocal choices made.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how they create character.",
+              marks: 2,
+            },
             { label: "c", prompt: "Suggest one improvement.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Vocal analysis", statement: "Pitch, pace, volume, quality and articulation encode character." },
+              {
+                kind: "principle",
+                name: "Vocal analysis",
+                statement:
+                  "Pitch, pace, volume, quality and articulation encode character.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Low rasping voice, slow pace, measured pauses, sharp articulation — any two.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two choices correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Low measured voice suggests age and discipline; pauses create authority; sharp articulation suggests military precision; the anger shift shows controlled volatility.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Character creation explained convincingly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Could vary the quality (breathiness) for vulnerability, or layer a dialect for regional identity.", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning:
+                  "Low rasping voice, slow pace, measured pauses, sharp articulation — any two.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two choices correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Low measured voice suggests age and discipline; pauses create authority; sharp articulation suggests military precision; the anger shift shows controlled volatility.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Character creation explained convincingly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Could vary the quality (breathiness) for vulnerability, or layer a dialect for regional identity.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) Low rasp, slow pace, pauses, sharp articulation. (b) Disciplined authority with controlled volatility. (c) Add quality variation or dialect.",
+            finalAnswer:
+              "(a) Low rasp, slow pace, pauses, sharp articulation. (b) Disciplined authority with controlled volatility. (c) Add quality variation or dialect.",
             commonErrors: [
               "Listing vocal features without connecting them to character meaning.",
             ],
@@ -413,15 +735,40 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Playing subtext", statement: "Actors play what is meant beneath what is said." },
+              {
+                kind: "principle",
+                name: "Playing subtext",
+                statement: "Actors play what is meant beneath what is said.",
+              },
             ],
             steps: [
-              { reasoning: "Example: 'I'm fine, really' said while avoiding eye contact and folding arms — the words say fine, the body says hurt.", marks: 1, markCode: "M" },
-              { reasoning: "The actor plays the subtext — hurt and defensiveness — through vocal hesitation and physical contradiction.", marks: 1, markCode: "M" },
-              { reasoning: "Playing only the literal words would produce a flat, dishonest performance.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: the gap between text and subtext is where dramatic tension lives.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Example: 'I'm fine, really' said while avoiding eye contact and folding arms — the words say fine, the body says hurt.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The actor plays the subtext — hurt and defensiveness — through vocal hesitation and physical contradiction.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Playing only the literal words would produce a flat, dishonest performance.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: the gap between text and subtext is where dramatic tension lives.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Subtext is played through vocal and physical choices that contradict or complicate the literal words.",
+            finalAnswer:
+              "Subtext is played through vocal and physical choices that contradict or complicate the literal words.",
             commonErrors: [
               "Playing lines literally with no awareness of underlying meaning.",
             ],
@@ -433,24 +780,78 @@ export const lesson12: Lesson = {
           totalMarks: 6,
           stem: "A performer must use a dialect for a character. Outline an ethical and effective preparation process.",
           parts: [
-            { label: "a", prompt: "Describe the research and listening stage.", marks: 2 },
-            { label: "b", prompt: "Describe how to achieve consistency.", marks: 2 },
-            { label: "c", prompt: "Explain how to avoid caricature.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Describe the research and listening stage.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe how to achieve consistency.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how to avoid caricature.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Dialect work", statement: "Research, consistency and respect produce believable dialect." },
+              {
+                kind: "technique",
+                name: "Dialect work",
+                statement:
+                  "Research, consistency and respect produce believable dialect.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Listen to recordings of native speakers; note vowel sounds, speech rhythm and characteristic words.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Research the social background so the dialect serves the character, not just the accent.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Practise the same features (vowels, rhythm, stress) every time so the accent is stable.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Check consistency across the whole performance, not just key lines.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Avoid exaggerating features into mockery; keep the character's dignity and complexity.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Accuracy matters less than consistency and respect — convincingly argued.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Listen to recordings of native speakers; note vowel sounds, speech rhythm and characteristic words.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Research the social background so the dialect serves the character, not just the accent.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Practise the same features (vowels, rhythm, stress) every time so the accent is stable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Check consistency across the whole performance, not just key lines.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Avoid exaggerating features into mockery; keep the character's dignity and complexity.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Accuracy matters less than consistency and respect — convincingly argued.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Prepare dialect through listening research, consistent features and respectful, non-caricatured delivery.",
+            finalAnswer:
+              "Prepare dialect through listening research, consistent features and respectful, non-caricatured delivery.",
             commonErrors: [
               "Copying an accent superficially or exaggerating it for laughs.",
             ],
@@ -464,19 +865,48 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocal training evaluation", statement: "Effective vocal practice builds technique, not just volume." },
+              {
+                kind: "skill",
+                name: "Vocal training evaluation",
+                statement:
+                  "Effective vocal practice builds technique, not just volume.",
+              },
             ],
             steps: [
-              { reasoning: "Shouting is not projection — projection is clear audibility through breath support and articulation.", marks: 1, markCode: "M" },
-              { reasoning: "Daily maximum-volume shouting risks vocal strain and does not train diction.", marks: 1, markCode: "M" },
-              { reasoning: "Better practice: breath exercises, humming, lip trills, tongue twisters and reading aloud with exaggerated articulation.", marks: 1, markCode: "R" },
-              { reasoning: "The plan addresses volume but neglects the technique that creates real projection.", marks: 1, markCode: "A" },
-              { reasoning: "Conclusion: the plan is ineffective; targeted vocal exercises are needed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Shouting is not projection — projection is clear audibility through breath support and articulation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Daily maximum-volume shouting risks vocal strain and does not train diction.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Better practice: breath exercises, humming, lip trills, tongue twisters and reading aloud with exaggerated articulation.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "The plan addresses volume but neglects the technique that creates real projection.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Conclusion: the plan is ineffective; targeted vocal exercises are needed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The plan is ineffective — shouting strains the voice; projection requires breath support and articulation exercises.",
-            commonErrors: [
-              "Confusing loudness with projection.",
-            ],
+            finalAnswer:
+              "The plan is ineffective — shouting strains the voice; projection requires breath support and articulation exercises.",
+            commonErrors: ["Confusing loudness with projection."],
           },
         },
       ],
@@ -484,7 +914,8 @@ export const lesson12: Lesson = {
     {
       id: "theatre-u1-characterisation",
       title: "Characterisation and physicality",
-      skill: "Develop physical and vocal characterisation that reveals personality, history and emotional state.",
+      skill:
+        "Develop physical and vocal characterisation that reveals personality, history and emotional state.",
       lesson: {
         sections: [
           {
@@ -501,12 +932,20 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Characterisation process", statement: "Analysis → physicalisation → consistency → layering" },
-          { name: "Physical vocabulary", statement: "Walk + gesture + space + voice = character identity" },
+          {
+            name: "Characterisation process",
+            statement: "Analysis → physicalisation → consistency → layering",
+          },
+          {
+            name: "Physical vocabulary",
+            statement: "Walk + gesture + space + voice = character identity",
+          },
         ],
         workedExample: {
-          problem: "A character is 'a former athlete now living with chronic pain'. How might their physicality reflect this?",
-          solution: "They still move with athletic grace but hesitate before actions; their posture is upright but guarded; they favour one side subtly; their voice is strong but occasionally catches with pain. The contrast between former capability and current limitation creates pathos.",
+          problem:
+            "A character is 'a former athlete now living with chronic pain'. How might their physicality reflect this?",
+          solution:
+            "They still move with athletic grace but hesitate before actions; their posture is upright but guarded; they favour one side subtly; their voice is strong but occasionally catches with pain. The contrast between former capability and current limitation creates pathos.",
         },
       },
       questions: [
@@ -520,20 +959,38 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "The actor's appearance" },
               { id: "b", text: "The stage lighting" },
-              { id: "c", text: "How a character's body posture, movement and gesture express personality" },
+              {
+                id: "c",
+                text: "How a character's body posture, movement and gesture express personality",
+              },
               { id: "d", text: "The costume design" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Physicality", statement: "The way body posture, movement and gesture express character." },
+              {
+                kind: "definition",
+                name: "Physicality",
+                statement:
+                  "The way body posture, movement and gesture express character.",
+              },
             ],
             steps: [
-              { reasoning: "Physicality is how body language expresses character personality.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Physicality is how body language expresses character personality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** How a character's body posture, movement and gesture express personality",
+            finalAnswer:
+              "**(c)** How a character's body posture, movement and gesture express personality",
             commonErrors: [
               "Confusing physicality (body language) with appearance or costume.",
             ],
@@ -547,14 +1004,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Physical characterisation", statement: "Small movements, averted gaze, closed posture suggest shyness." },
+              {
+                kind: "technique",
+                name: "Physical characterisation",
+                statement:
+                  "Small movements, averted gaze, closed posture suggest shyness.",
+              },
             ],
             steps: [
-              { reasoning: "Closed or protective posture — arms crossed, shoulders hunched.", marks: 1, markCode: "M" },
-              { reasoning: "Small, hesitant movements — fidgeting, avoiding eye contact.", marks: 1, markCode: "M" },
-              { reasoning: "Minimal space occupation — making themselves small in the environment.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Closed or protective posture — arms crossed, shoulders hunched.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Small, hesitant movements — fidgeting, avoiding eye contact.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Minimal space occupation — making themselves small in the environment.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Closed posture, small movements and minimal space show shyness.",
+            finalAnswer:
+              "Closed posture, small movements and minimal space show shyness.",
             commonErrors: [
               "Using only facial expression without full physical commitment.",
             ],
@@ -568,15 +1046,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Character consistency", statement: "Consistency makes character believable; layering adds depth and complexity." },
+              {
+                kind: "principle",
+                name: "Character consistency",
+                statement:
+                  "Consistency makes character believable; layering adds depth and complexity.",
+              },
             ],
             steps: [
-              { reasoning: "Consistency — the same physical and vocal choices throughout make the character believable.", marks: 1, markCode: "M" },
-              { reasoning: "Layering — contradictions between channels (smiling eyes, trembling hands) create depth.", marks: 1, markCode: "M" },
-              { reasoning: "Without consistency, character is confusing; without layering, character is flat.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: believable characters are both consistent and complex.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Consistency — the same physical and vocal choices throughout make the character believable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Layering — contradictions between channels (smiling eyes, trembling hands) create depth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Without consistency, character is confusing; without layering, character is flat.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: believable characters are both consistent and complex.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Consistency makes character believable; layering adds depth and complexity.",
+            finalAnswer:
+              "Consistency makes character believable; layering adds depth and complexity.",
             commonErrors: [
               "Changing physical choices randomly or keeping them too uniform.",
             ],
@@ -589,23 +1093,66 @@ export const lesson12: Lesson = {
           stem: "Evaluate a performer's characterisation.",
           parts: [
             { label: "a", prompt: "Identify two strengths.", marks: 2 },
-            { label: "b", prompt: "Identify two weaknesses and explain their effect.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Identify two weaknesses and explain their effect.",
+              marks: 2,
+            },
             { label: "c", prompt: "Suggest improvements.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluating characterisation", statement: "Assess consistency, physical vocabulary and layering." },
+              {
+                kind: "skill",
+                name: "Evaluating characterisation",
+                statement:
+                  "Assess consistency, physical vocabulary and layering.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Strengths, e.g. consistent choices, clear physical vocabulary, layered complexity.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two strengths correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Weaknesses, e.g. inconsistent choices, generic physicality, no layering — each with effect.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Each weakness explained with character effect.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Suggests establishing consistent physical vocabulary, adding layered contradictions.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Concrete improvements suggested.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Strengths, e.g. consistent choices, clear physical vocabulary, layered complexity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two strengths correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Weaknesses, e.g. inconsistent choices, generic physicality, no layering — each with effect.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Each weakness explained with character effect.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Suggests establishing consistent physical vocabulary, adding layered contradictions.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning: "Concrete improvements suggested.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evaluate characterisation by consistency, vocabulary and layering.",
+            finalAnswer:
+              "Evaluate characterisation by consistency, vocabulary and layering.",
             commonErrors: [
               "Judging characterisation only by emotional intensity, not physical coherence.",
             ],
@@ -619,7 +1166,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The specific ways different characters walk, gesture, occupy space and move" },
+              {
+                id: "a",
+                text: "The specific ways different characters walk, gesture, occupy space and move",
+              },
               { id: "b", text: "The costume and makeup choices" },
               { id: "c", text: "The words a character speaks" },
               { id: "d", text: "The lighting design" },
@@ -628,13 +1178,28 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Physical vocabulary", statement: "The distinct physical habits — walk, gesture, space — that identify a character." },
+              {
+                kind: "definition",
+                name: "Physical vocabulary",
+                statement:
+                  "The distinct physical habits — walk, gesture, space — that identify a character.",
+              },
             ],
             steps: [
-              { reasoning: "Physical vocabulary is the set of repeated physical habits that make each character distinctive.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Physical vocabulary is the set of repeated physical habits that make each character distinctive.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The specific ways different characters walk, gesture, occupy space and move",
+            finalAnswer:
+              "**(a)** The specific ways different characters walk, gesture, occupy space and move",
             commonErrors: [
               "Confusing physical vocabulary with spoken language or costume.",
             ],
@@ -649,7 +1214,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Moving faster" },
-              { id: "b", text: "Creating contradictions between physical channels — e.g. smiling while the eyes show fear" },
+              {
+                id: "b",
+                text: "Creating contradictions between physical channels — e.g. smiling while the eyes show fear",
+              },
               { id: "c", text: "Speaking more loudly" },
               { id: "d", text: "Adding more costumes" },
             ],
@@ -657,13 +1225,28 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Layering", statement: "Contradictions between surface behaviour, motivation and hidden depth." },
+              {
+                kind: "definition",
+                name: "Layering",
+                statement:
+                  "Contradictions between surface behaviour, motivation and hidden depth.",
+              },
             ],
             steps: [
-              { reasoning: "Layering adds depth by letting different physical channels contradict each other.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Layering adds depth by letting different physical channels contradict each other.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Creating contradictions between physical channels — e.g. smiling while the eyes show fear",
+            finalAnswer:
+              "**(b)** Creating contradictions between physical channels — e.g. smiling while the eyes show fear",
             commonErrors: [
               "Confusing layering (complexity) with simply adding more actions.",
             ],
@@ -680,19 +1263,37 @@ export const lesson12: Lesson = {
               { id: "a", text: "Because directors require it" },
               { id: "b", text: "To avoid improvisation" },
               { id: "c", text: "To make rehearsal easier" },
-              { id: "d", text: "Because consistency makes the character believable and readable to the audience" },
+              {
+                id: "d",
+                text: "Because consistency makes the character believable and readable to the audience",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Character consistency", statement: "Repeated physical choices build a believable, readable character." },
+              {
+                kind: "principle",
+                name: "Character consistency",
+                statement:
+                  "Repeated physical choices build a believable, readable character.",
+              },
             ],
             steps: [
-              { reasoning: "The audience learns to read a character through repeated physical habits; inconsistency breaks belief.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The audience learns to read a character through repeated physical habits; inconsistency breaks belief.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Because consistency makes the character believable and readable to the audience",
+            finalAnswer:
+              "**(d)** Because consistency makes the character believable and readable to the audience",
             commonErrors: [
               "Changing physical choices randomly between scenes.",
             ],
@@ -708,20 +1309,38 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "Speak very quietly" },
               { id: "b", text: "Fidget constantly" },
-              { id: "c", text: "Take up space, move with open gestures and hold eye contact" },
+              {
+                id: "c",
+                text: "Take up space, move with open gestures and hold eye contact",
+              },
               { id: "d", text: "Make themselves small and avoid eye contact" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Confidence physicality", statement: "Confidence occupies space openly; insecurity makes itself small." },
+              {
+                kind: "technique",
+                name: "Confidence physicality",
+                statement:
+                  "Confidence occupies space openly; insecurity makes itself small.",
+              },
             ],
             steps: [
-              { reasoning: "Confident characters expand into space with open gestures and direct gaze.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Confident characters expand into space with open gestures and direct gaze.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Take up space, move with open gestures and hold eye contact",
+            finalAnswer:
+              "**(c)** Take up space, move with open gestures and hold eye contact",
             commonErrors: [
               "Playing confidence only through loud speech, not body language.",
             ],
@@ -738,19 +1357,37 @@ export const lesson12: Lesson = {
               { id: "a", text: "The costume and props only" },
               { id: "b", text: "The audience's expectations" },
               { id: "c", text: "The stage lighting" },
-              { id: "d", text: "Who the person is — background, desires and fears" },
+              {
+                id: "d",
+                text: "Who the person is — background, desires and fears",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Character analysis first", statement: "Physical choices must grow from understanding who the character is." },
+              {
+                kind: "principle",
+                name: "Character analysis first",
+                statement:
+                  "Physical choices must grow from understanding who the character is.",
+              },
             ],
             steps: [
-              { reasoning: "Physicalisation follows analysis of background, desires and fears — otherwise choices are arbitrary.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Physicalisation follows analysis of background, desires and fears — otherwise choices are arbitrary.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Who the person is — background, desires and fears",
+            finalAnswer:
+              "**(d)** Who the person is — background, desires and fears",
             commonErrors: [
               "Starting with external traits before understanding the character.",
             ],
@@ -765,7 +1402,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Confusion that should be avoided" },
-              { id: "b", text: "Depth and complexity — the body can say what the face hides" },
+              {
+                id: "b",
+                text: "Depth and complexity — the body can say what the face hides",
+              },
               { id: "c", text: "Comic relief only" },
               { id: "d", text: "A technical error" },
             ],
@@ -773,13 +1413,28 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Channel contradiction", statement: "Contradictions between body channels create layered, complex characterisation." },
+              {
+                kind: "principle",
+                name: "Channel contradiction",
+                statement:
+                  "Contradictions between body channels create layered, complex characterisation.",
+              },
             ],
             steps: [
-              { reasoning: "Contradictory channels reveal hidden depths and inner conflict — a hallmark of strong characterisation.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Contradictory channels reveal hidden depths and inner conflict — a hallmark of strong characterisation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Depth and complexity — the body can say what the face hides",
+            finalAnswer:
+              "**(b)** Depth and complexity — the body can say what the face hides",
             commonErrors: [
               "Treating contradictions as mistakes rather than layers of meaning.",
             ],
@@ -793,14 +1448,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Characterisation process", statement: "Analysis leads to physicalisation, consistency and layering." },
+              {
+                kind: "technique",
+                name: "Characterisation process",
+                statement:
+                  "Analysis leads to physicalisation, consistency and layering.",
+              },
             ],
             steps: [
-              { reasoning: "Analyse the character — background, desires, fears, relationships.", marks: 1, markCode: "M" },
-              { reasoning: "Physicalise — decide how they stand, move, gesture and speak.", marks: 1, markCode: "M" },
-              { reasoning: "Maintain consistency while adding layers of contradiction for depth.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Analyse the character — background, desires, fears, relationships.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Physicalise — decide how they stand, move, gesture and speak.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Maintain consistency while adding layers of contradiction for depth.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Analyse, physicalise, stay consistent, then layer contradictions for depth.",
+            finalAnswer:
+              "Analyse, physicalise, stay consistent, then layer contradictions for depth.",
             commonErrors: [
               "Skipping analysis and inventing physicality arbitrarily.",
             ],
@@ -814,15 +1490,41 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Physical characterisation", statement: "Physical choices should reflect history and current state." },
+              {
+                kind: "technique",
+                name: "Physical characterisation",
+                statement:
+                  "Physical choices should reflect history and current state.",
+              },
             ],
             steps: [
-              { reasoning: "Retained grace — movements still show trained control and line, but slower and more careful.", marks: 1, markCode: "M" },
-              { reasoning: "Hesitation before large movements — a split-second pause acknowledging the body's limits.", marks: 1, markCode: "M" },
-              { reasoning: "Possible guarding of joints or favouring one side, contrasted with moments of remembered elegance.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: the contrast between past capability and present limitation creates pathos.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Retained grace — movements still show trained control and line, but slower and more careful.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Hesitation before large movements — a split-second pause acknowledging the body's limits.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Possible guarding of joints or favouring one side, contrasted with moments of remembered elegance.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: the contrast between past capability and present limitation creates pathos.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Graceful remnants of training, hesitations and guarded joints contrast with remembered elegance.",
+            finalAnswer:
+              "Graceful remnants of training, hesitations and guarded joints contrast with remembered elegance.",
             commonErrors: [
               "Playing age only through stooped posture, ignoring the character's history.",
             ],
@@ -840,23 +1542,65 @@ export const lesson12: Lesson = {
           },
           stem: "Analyse a described characterisation.",
           parts: [
-            { label: "a", prompt: "Identify two layered physical or vocal choices.", marks: 2 },
-            { label: "b", prompt: "Explain how the layering creates character.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two layered physical or vocal choices.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain how the layering creates character.",
+              marks: 2,
+            },
             { label: "c", prompt: "Suggest one improvement.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Layered characterisation", statement: "Surface behaviour plus hidden tells create believable complex characters." },
+              {
+                kind: "principle",
+                name: "Layered characterisation",
+                statement:
+                  "Surface behaviour plus hidden tells create believable complex characters.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Warm chatty voice vs frozen fingers; busy hands vs eye flick to the shelf — any two.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two choices correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "The surface is a friendly shopkeeper; the micro-tells (eye flick, frozen hands) reveal the hidden secret — the audience reads both layers.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Layering explained convincingly.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Could add a vocal tell — a half-beat pause or pitch drop — to match the physical ones.", marks: 1, markCode: "R" },
+              {
+                part: "a",
+                reasoning:
+                  "Warm chatty voice vs frozen fingers; busy hands vs eye flick to the shelf — any two.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two choices correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The surface is a friendly shopkeeper; the micro-tells (eye flick, frozen hands) reveal the hidden secret — the audience reads both layers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Layering explained convincingly.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Could add a vocal tell — a half-beat pause or pitch drop — to match the physical ones.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) Vocal warmth vs frozen hands; eye flick tell. (b) Surface friendliness hides a secret readable through contradictions. (c) Add a vocal tell.",
+            finalAnswer:
+              "(a) Vocal warmth vs frozen hands; eye flick tell. (b) Surface friendliness hides a secret readable through contradictions. (c) Add a vocal tell.",
             commonErrors: [
               "Describing surface behaviour only, missing the layered tells.",
             ],
@@ -870,15 +1614,40 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Consistency plus layering", statement: "Consistency builds belief; layering builds depth." },
+              {
+                kind: "principle",
+                name: "Consistency plus layering",
+                statement: "Consistency builds belief; layering builds depth.",
+              },
             ],
             steps: [
-              { reasoning: "Without consistency the character is confusing — the audience cannot learn to read them.", marks: 1, markCode: "M" },
-              { reasoning: "Without layering the character is flat — a single note with no inner life.", marks: 1, markCode: "M" },
-              { reasoning: "Together, repeated choices build a stable identity while contradictions reveal hidden depths.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: believable characters are both coherent and complex.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Without consistency the character is confusing — the audience cannot learn to read them.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Without layering the character is flat — a single note with no inner life.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Together, repeated choices build a stable identity while contradictions reveal hidden depths.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: believable characters are both coherent and complex.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Consistency makes the character readable; layering makes them deep — both are needed.",
+            finalAnswer:
+              "Consistency makes the character readable; layering makes them deep — both are needed.",
             commonErrors: [
               "Seeing consistency and layering as opposites rather than complementary.",
             ],
@@ -890,24 +1659,78 @@ export const lesson12: Lesson = {
           totalMarks: 6,
           stem: "A performer must create a character: a teenage boy pretending to be an adult in a job interview.",
           parts: [
-            { label: "a", prompt: "Analyse what the character's situation reveals.", marks: 2 },
-            { label: "b", prompt: "Suggest physical and vocal choices for the disguise.", marks: 2 },
-            { label: "c", prompt: "Explain how to layer the truth beneath the disguise.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Analyse what the character's situation reveals.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Suggest physical and vocal choices for the disguise.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how to layer the truth beneath the disguise.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Disguise characterisation", statement: "External performance plus hidden truth creates dramatic irony." },
+              {
+                kind: "technique",
+                name: "Disguise characterisation",
+                statement:
+                  "External performance plus hidden truth creates dramatic irony.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "The character is insecure, eager to please, and performing a role he doesn't yet inhabit — analysis of desire and fear.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Key tension identified: adult posture forced onto teenage impulses.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Physical/vocal disguise choices, e.g. over-straight posture, too-deep voice, overly formal gestures that occasionally slip.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Choices are specific and consistent with the disguise concept.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Layering: micro-slips — a cracking voice, fidgeting hands, eyes dropping — reveal the real teenager beneath.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Layering convincingly explains how the audience sees both the act and the truth.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "The character is insecure, eager to please, and performing a role he doesn't yet inhabit — analysis of desire and fear.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Key tension identified: adult posture forced onto teenage impulses.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Physical/vocal disguise choices, e.g. over-straight posture, too-deep voice, overly formal gestures that occasionally slip.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Choices are specific and consistent with the disguise concept.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Layering: micro-slips — a cracking voice, fidgeting hands, eyes dropping — reveal the real teenager beneath.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Layering convincingly explains how the audience sees both the act and the truth.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Analyse the insecurity, physicalise an over-formal disguise, and layer teenage tells beneath it.",
+            finalAnswer:
+              "Analyse the insecurity, physicalise an over-formal disguise, and layer teenage tells beneath it.",
             commonErrors: [
               "Playing only the disguise or only the truth, not the gap between them.",
             ],
@@ -921,16 +1744,47 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Characterisation evaluation", statement: "Strong characterisation uses varied physical and vocal channels, not single-note intensity." },
+              {
+                kind: "skill",
+                name: "Characterisation evaluation",
+                statement:
+                  "Strong characterisation uses varied physical and vocal channels, not single-note intensity.",
+              },
             ],
             steps: [
-              { reasoning: "Shouting every line is one-dimensional — it removes contrast and vocal control.", marks: 1, markCode: "M" },
-              { reasoning: "Constant pacing is repetitive; anger has stillness, coldness and sudden bursts as well as movement.", marks: 1, markCode: "M" },
-              { reasoning: "Better: controlled physical vocabulary — clenched jaw, stillness, sharp gestures, vocal cracks at key moments.", marks: 1, markCode: "R" },
-              { reasoning: "The approach mistakes volume and movement for characterisation.", marks: 1, markCode: "A" },
-              { reasoning: "Conclusion: the plan would produce a flat, exhausting performance.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Shouting every line is one-dimensional — it removes contrast and vocal control.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Constant pacing is repetitive; anger has stillness, coldness and sudden bursts as well as movement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Better: controlled physical vocabulary — clenched jaw, stillness, sharp gestures, vocal cracks at key moments.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "The approach mistakes volume and movement for characterisation.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Conclusion: the plan would produce a flat, exhausting performance.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Ineffective — single-note shouting and pacing lack contrast; varied physical and vocal choices are needed.",
+            finalAnswer:
+              "Ineffective — single-note shouting and pacing lack contrast; varied physical and vocal choices are needed.",
             commonErrors: [
               "Equating emotional intensity with effective characterisation.",
             ],

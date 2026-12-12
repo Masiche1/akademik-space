@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "eph10-u2",
   code: "2",
   title: "Electricity",
-  description: "Study current, charge, voltage and resistance, series and parallel circuits, I-V graphs, electrical power and energy, mains electricity and static electricity.",
+  description:
+    "Study current, charge, voltage and resistance, series and parallel circuits, I-V graphs, electrical power and energy, mains electricity and static electricity.",
   lessons: [lesson21, lesson22, lesson23],
 };

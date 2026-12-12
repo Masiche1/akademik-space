@@ -234,7 +234,10 @@ export const lesson544: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Aims to reduce the causes or severity of climate change" },
+              {
+                id: "a",
+                text: "Aims to reduce the causes or severity of climate change",
+              },
               { id: "b", text: "Requires no planning" },
               { id: "c", text: "Only responds after damage occurs" },
               { id: "d", text: "Ignores greenhouse gases" },
@@ -243,9 +246,21 @@ export const lesson544: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mitigation", statement: "Actions that reduce emissions or limit climate change." },
+              {
+                kind: "definition",
+                name: "Mitigation",
+                statement:
+                  "Actions that reduce emissions or limit climate change.",
+              },
             ],
-            steps: [{ reasoning: "Mitigation targets the causes; adaptation manages impacts.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Mitigation targets the causes; adaptation manages impacts.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "It reduces causes or severity.",
           },
         },
@@ -257,14 +272,35 @@ export const lesson544: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Climate-food-water links", statement: "Changing rainfall and temperature affect both crop production and water availability." },
+              {
+                kind: "principle",
+                name: "Climate-food-water links",
+                statement:
+                  "Changing rainfall and temperature affect both crop production and water availability.",
+              },
             ],
             steps: [
-              { reasoning: "Drought and heat can reduce crop yields and pasture.", marks: 1, markCode: "M" },
-              { reasoning: "Altered rainfall can reduce river flows and groundwater recharge.", marks: 1, markCode: "M" },
-              { reasoning: "Combined shortages raise food prices and threaten access for vulnerable groups.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Drought and heat can reduce crop yields and pasture.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Altered rainfall can reduce river flows and groundwater recharge.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Combined shortages raise food prices and threaten access for vulnerable groups.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Climate change can reduce both food production and water supply, worsening food and water insecurity.",
+            finalAnswer:
+              "Climate change can reduce both food production and water supply, worsening food and water insecurity.",
             commonErrors: ["Treating food and water impacts separately."],
           },
         },
@@ -285,9 +321,20 @@ export const lesson544: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Mitigation", statement: "Renewable energy reduces greenhouse-gas emissions." },
+              {
+                kind: "principle",
+                name: "Mitigation",
+                statement: "Renewable energy reduces greenhouse-gas emissions.",
+              },
             ],
-            steps: [{ reasoning: "Renewables replace fossil fuels and lower emissions.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Renewables replace fossil fuels and lower emissions.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Expanding renewable energy.",
           },
         },
@@ -299,15 +346,41 @@ export const lesson544: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Climate governance", statement: "Climate change is global, requiring shared commitments and finance." },
+              {
+                kind: "skill",
+                name: "Climate governance",
+                statement:
+                  "Climate change is global, requiring shared commitments and finance.",
+              },
             ],
             steps: [
-              { reasoning: "International agreements can coordinate emission reductions.", marks: 1, markCode: "M" },
-              { reasoning: "Wealthy countries may need to support adaptation in poorer states.", marks: 1, markCode: "M" },
-              { reasoning: "National interests, enforcement and funding create challenges.", marks: 1, markCode: "A" },
-              { reasoning: "Cooperation is necessary but difficult to achieve equitably.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "International agreements can coordinate emission reductions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Wealthy countries may need to support adaptation in poorer states.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "National interests, enforcement and funding create challenges.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Cooperation is necessary but difficult to achieve equitably.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "International cooperation is essential but faces political, financial and equity barriers.",
+            finalAnswer:
+              "International cooperation is essential but faces political, financial and equity barriers.",
             commonErrors: ["Assuming one country can solve the problem alone."],
           },
         },
@@ -328,9 +401,19 @@ export const lesson544: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Water stress", statement: "Demand exceeds sustainable supply." },
+              {
+                kind: "definition",
+                name: "Water stress",
+                statement: "Demand exceeds sustainable supply.",
+              },
             ],
-            steps: [{ reasoning: "Water stress reflects scarcity relative to demand.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning: "Water stress reflects scarcity relative to demand.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Demand exceeds supply.",
           },
         },
@@ -348,11 +431,26 @@ export const lesson544: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Water stress", statement: "Deficit = demand - supply; demand percentage = demand / supply x 100." },
+              {
+                kind: "skill",
+                name: "Water stress",
+                statement:
+                  "Deficit = demand - supply; demand percentage = demand / supply x 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "800000000 - 500000000 = 300000000 m3.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "800000000 / 500000000 x 100 = 160%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "800000000 - 500000000 = 300000000 m3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "800000000 / 500000000 x 100 = 160%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 300000000 m3; b) 160%",
             commonErrors: ["Reversing demand and supply."],
@@ -366,16 +464,47 @@ export const lesson544: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Climate policy", statement: "Mitigation reduces future risk while adaptation manages current impacts." },
+              {
+                kind: "skill",
+                name: "Climate policy",
+                statement:
+                  "Mitigation reduces future risk while adaptation manages current impacts.",
+              },
             ],
             steps: [
-              { reasoning: "Mitigation lowers emissions but benefits may be long-term.", marks: 1, markCode: "M" },
-              { reasoning: "Adaptation protects people now but does not stop warming.", marks: 1, markCode: "M" },
-              { reasoning: "Poor countries often need adaptation finance more urgently.", marks: 1, markCode: "A" },
-              { reasoning: "Both are needed because emissions continue and impacts are already occurring.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion favours a balanced portfolio.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Mitigation lowers emissions but benefits may be long-term.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Adaptation protects people now but does not stop warming.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Poor countries often need adaptation finance more urgently.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Both are needed because emissions continue and impacts are already occurring.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion favours a balanced portfolio.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Both mitigation and adaptation are necessary; the balance depends on vulnerability and time horizon.",
+            finalAnswer:
+              "Both mitigation and adaptation are necessary; the balance depends on vulnerability and time horizon.",
             commonErrors: ["Choosing only one strategy without justification."],
           },
         },
@@ -396,9 +525,19 @@ export const lesson544: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Food security", statement: "Availability, access, utilisation and stability." },
+              {
+                kind: "definition",
+                name: "Food security",
+                statement: "Availability, access, utilisation and stability.",
+              },
             ],
-            steps: [{ reasoning: "Food security does not require maximum prices.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning: "Food security does not require maximum prices.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Guaranteed maximum food prices.",
           },
         },
@@ -416,11 +555,26 @@ export const lesson544: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Sea-level calculation", statement: "Convert millimetres to metres, then volume = rise x length x depth." },
+              {
+                kind: "skill",
+                name: "Sea-level calculation",
+                statement:
+                  "Convert millimetres to metres, then volume = rise x length x depth.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "3 mm = 0.003 m.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "0.003 m x 20000 m x 1 m = 60 m3.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "3 mm = 0.003 m.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "0.003 m x 20000 m x 1 m = 60 m3.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 0.003 m/year; b) 60 m3",
           },
@@ -433,7 +587,10 @@ export const lesson544: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Produces little or no direct greenhouse-gas emissions during operation" },
+              {
+                id: "a",
+                text: "Produces little or no direct greenhouse-gas emissions during operation",
+              },
               { id: "b", text: "Is always cheaper than fossil fuels" },
               { id: "c", text: "Never requires maintenance" },
               { id: "d", text: "Has no environmental impacts" },
@@ -442,9 +599,21 @@ export const lesson544: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Renewable energy", statement: "Low operational emissions support climate mitigation." },
+              {
+                kind: "principle",
+                name: "Renewable energy",
+                statement:
+                  "Low operational emissions support climate mitigation.",
+              },
             ],
-            steps: [{ reasoning: "Renewables reduce reliance on emission-intensive fuels.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Renewables reduce reliance on emission-intensive fuels.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Low direct operational emissions.",
           },
         },
@@ -462,11 +631,26 @@ export const lesson544: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Population growth", statement: "Increase = population x growth rate; new population = old + increase." },
+              {
+                kind: "skill",
+                name: "Population growth",
+                statement:
+                  "Increase = population x growth rate; new population = old + increase.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "1000000 x 0.03 = 30000 people.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "1000000 + 30000 = 1030000 people.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "1000000 x 0.03 = 30000 people.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "1000000 + 30000 = 1030000 people.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 30000; b) 1030000",
             commonErrors: ["Adding 3 people instead of 3%."],
@@ -480,14 +664,35 @@ export const lesson544: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Resilience", statement: "Ability to anticipate, withstand and recover from shocks." },
+              {
+                kind: "definition",
+                name: "Resilience",
+                statement:
+                  "Ability to anticipate, withstand and recover from shocks.",
+              },
             ],
             steps: [
-              { reasoning: "Early-warning systems and preparedness reduce loss of life.", marks: 1, markCode: "M" },
-              { reasoning: "Diversified livelihoods and insurance support recovery.", marks: 1, markCode: "M" },
-              { reasoning: "Strong institutions and infrastructure enable rapid response.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Early-warning systems and preparedness reduce loss of life.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Diversified livelihoods and insurance support recovery.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Strong institutions and infrastructure enable rapid response.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Resilience comes from preparedness, diversified livelihoods and effective institutions.",
+            finalAnswer:
+              "Resilience comes from preparedness, diversified livelihoods and effective institutions.",
             commonErrors: ["Equating resilience only with engineering."],
           },
         },

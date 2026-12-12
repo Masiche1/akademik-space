@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson252: Lesson = {
   id: "cieibs-u1-lesson-1-2",
@@ -43,10 +44,62 @@ export const lesson252: Lesson = {
           {
             heading: "Unincorporated businesses",
             body: "Sole trader: one owner, unlimited liability, easy to set up, keeps all profit. Partnership: 2+ owners, shared profits/liabilities, more capital, shared decisions.",
+            figure: compareTables(
+              {
+                title: "Sole trader",
+                columns: ["Feature", "Position"],
+                rows: [
+                  ["Owners", "One"],
+                  ["Liability", "Unlimited — personal assets at risk"],
+                  ["Setup", "Very easy, cheap"],
+                  ["Profit", "All kept by owner"],
+                ],
+              },
+              {
+                title: "Partnership",
+                columns: ["Feature", "Position"],
+                rows: [
+                  ["Owners", "Two or more"],
+                  ["Liability", "Unlimited — shared"],
+                  ["Setup", "Easy — agreement recommended"],
+                  ["Profit", "Shared per agreement"],
+                ],
+              },
+              {
+                caption:
+                  "Unincorporated = not a separate legal entity from the owners.",
+              },
+            ),
           },
           {
             heading: "Incorporated companies",
             body: "Private limited (Ltd): limited liability, shares not sold publicly, easier to raise capital than sole trader. Public limited (PLC): sells shares publicly, limited liability, can raise large capital, more regulations.",
+            figure: compareTables(
+              {
+                title: "Private limited (Ltd)",
+                columns: ["Feature", "Position"],
+                rows: [
+                  ["Liability", "Limited to share capital"],
+                  ["Shares", "Not sold on stock exchange"],
+                  ["Capital raising", "Moderate — private placement"],
+                  ["Regulation", "Standard company rules"],
+                ],
+              },
+              {
+                title: "Public limited (PLC)",
+                columns: ["Feature", "Position"],
+                rows: [
+                  ["Liability", "Limited to share capital"],
+                  ["Shares", "Traded publicly on exchange"],
+                  ["Capital raising", "Large — public share issues"],
+                  ["Regulation", "Heavier disclosure rules"],
+                ],
+              },
+              {
+                caption:
+                  "Incorporated = a separate legal person — owners' risk is capped.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -59,6 +112,18 @@ export const lesson252: Lesson = {
             "Why might a growing business convert from sole trader to Ltd?",
           solution:
             "Limited liability protects personal assets; can issue shares to raise capital; more credibility with customers/suppliers.",
+          figure: acctTable(
+            ["Factor", "Sole trader", "Ltd company"],
+            [
+              ["Liability", "Unlimited", "Limited to investment"],
+              ["Raising capital", "Personal funds + loans", "Issue shares"],
+              ["Continuity", "Ends on retirement", "Survives owner changes"],
+            ],
+            {
+              caption:
+                "Incorporation trades flexibility for protection and capital access.",
+            },
+          ),
         },
       },
       questions: [
@@ -679,6 +744,77 @@ export const lesson252: Lesson = {
               },
             ],
             finalAnswer: "(a) 2,000,000 dollars, (b) 2,200,000 dollars",
+          },
+        },
+        {
+          id: "cieibs-u1-org-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "Three friends want to start a catering business. Amara wants full control and keeps all profit but accepts unlimited liability. Dev wants to share the workload and losses but keep the business simple. Elle wants to raise large capital from investors but accept complex registration. Using the figure, recommend a structure for each.",
+          response: { type: "open" },
+          figure: acctTable(
+            ["Structure", "Control", "Liability", "Capital"],
+            [
+              [
+                "Sole trader",
+                "Total — one owner",
+                "Unlimited",
+                "Owner's funds only",
+              ],
+              [
+                "Partnership",
+                "Shared",
+                "Unlimited (usually)",
+                "Partners' funds",
+              ],
+              [
+                "Limited company",
+                "Diffused — shareholders",
+                "Limited",
+                "Shares — large pools",
+              ],
+            ],
+            { title: "Business structures" },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Business structures",
+                statement: "Sole trader, partnership, limited company.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Amara → sole trader: wants total control and all profit; accepts the unlimited liability that comes with it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Dev → partnership: shares workload and losses while staying simple — no complex registration.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Elle → limited company: only structure that raises large capital by selling shares; limited liability protects investors.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Recommendation links each preference (control, simplicity, capital) to the matching structure's key feature.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Amara: sole trader; Dev: partnership; Elle: limited company.",
+            commonErrors: [
+              "Recommending a partnership for Elle — it cannot raise share capital at scale.",
+            ],
           },
         },
       ],

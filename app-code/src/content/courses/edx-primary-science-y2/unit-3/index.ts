@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Forces, Light, Sound and Seasons",
   description:
     "Forces and movement, gravity and air resistance, light and shadows, reflection, sound properties and seasonal change.",
-  lessons: [lesson121, lesson122, lesson123, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson121,
+    lesson122,
+    lesson123,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

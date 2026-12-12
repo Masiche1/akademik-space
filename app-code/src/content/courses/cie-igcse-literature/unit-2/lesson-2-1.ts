@@ -307,7 +307,8 @@ export const lesson21: Lesson = {
               {
                 kind: "technique",
                 name: "Embedded evidence",
-                statement: "Short quotes integrated into sentences, followed by analysis.",
+                statement:
+                  "Short quotes integrated into sentences, followed by analysis.",
               },
             ],
             steps: [
@@ -348,7 +349,8 @@ export const lesson21: Lesson = {
               {
                 kind: "skill",
                 name: "Linking sentence",
-                statement: "Connects analysis back to the essay's central argument.",
+                statement:
+                  "Connects analysis back to the essay's central argument.",
               },
             ],
             steps: [
@@ -563,7 +565,8 @@ export const lesson21: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "How many texts should each comparative paragraph address?",
+              prompt:
+                "How many texts should each comparative paragraph address?",
               marks: 1,
             },
             {
@@ -695,7 +698,8 @@ export const lesson21: Lesson = {
               {
                 kind: "technique",
                 name: "Embedded evidence",
-                statement: "Quote briefly inside your own sentence, then analyse.",
+                statement:
+                  "Quote briefly inside your own sentence, then analyse.",
               },
             ],
             steps: [
@@ -748,7 +752,8 @@ export const lesson21: Lesson = {
               {
                 kind: "technique",
                 name: "Essay planning",
-                statement: "Thesis + integrated points = structured comparison.",
+                statement:
+                  "Thesis + integrated points = structured comparison.",
               },
             ],
             steps: [

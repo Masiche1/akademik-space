@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "his-u5",
   code: "5",
   title: "Civil Rights and Social Movements",
-  description: "Trace the US civil rights movement from Montgomery to the Voting Rights Act, examine global movements for women's rights, anti-colonialism and student protest, and analyse resistance and reform in the Eastern bloc.",
+  description:
+    "Trace the US civil rights movement from Montgomery to the Voting Rights Act, examine global movements for women's rights, anti-colonialism and student protest, and analyse resistance and reform in the Eastern bloc.",
   lessons: [lesson51, lesson52, lesson53],
 };

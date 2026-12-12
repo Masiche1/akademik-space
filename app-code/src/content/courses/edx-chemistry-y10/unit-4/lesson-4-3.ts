@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  electrolysisCellFigure,
+  compareTables,
+  acctTable,
+} from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "ech10-u4-lesson-4-3",
@@ -36,10 +41,25 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Electrolysis setup",
+            figure: electrolysisCellFigure({
+              caption:
+                "Electrolysis cell: inert electrodes in electrolyte — oxidation at the anode (+), reduction at the cathode (−).",
+            }),
             body: "**Apparatus**: DC power supply, two electrodes (graphite for inert), electrolyte (CuSO₄, NaCl, KI), beaker, wires. **Observations**: gas bubbles at electrodes, colour changes, deposits.\n\n**CuSO₄ electrolysis**: anode (+) → O₂ bubbles; cathode (−) → Cu deposits (pink/brown coating). **NaCl (brine)**: anode → Cl₂ gas (bleach smell); cathode → H₂ bubbles + NaOH formed. **KI**: anode → brown I₂; cathode → H₂.",
           },
           {
             heading: "Variables and safety",
+            figure: acctTable(
+              ["Variable", "Role in the investigation"],
+              [
+                ["Electrolyte type / concentration", "independent — changes products"],
+                ["Electrode material", "independent — inert vs reactive"],
+                ["Voltage and time", "independent — amount of product"],
+                ["Same electrodes, voltage, time", "controls — kept constant"],
+                ["Ventilation, insulated wires", "safety — Cl₂ toxic, H₂ flammable"],
+              ],
+              { caption: "Variables and safety for electrolysis investigations." },
+            ),
             body: "**Variables**: electrolyte type/concentration, electrode material, voltage, time. **Controls**: same electrodes, same voltage, same time. **Safety**: chlorine gas toxic — ventilate; hydrogen flammable — no flames; electrical safety — check wires, don't touch electrodes.\n\n**Data**: measure gas volume vs time, electrode mass change, colour intensity. Compare different electrolytes.",
           },
         ],
@@ -55,6 +75,10 @@ export const lesson43: Lesson = {
         ],
         workedExample: {
           problem: "Electrolysing CuSO₄ — what forms at each electrode?",
+          figure: electrolysisCellFigure({
+            caption:
+              "CuSO₄ electrolysis: O₂ at the anode, Cu deposited at the cathode.",
+          }),
           solution: "Anode: O₂ gas; cathode: Cu metal deposits.",
         },
       },
@@ -236,10 +260,44 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Displacement reactions",
+            figure: compareTables(
+              {
+                title: "Reactants",
+                columns: ["Reaction", "Products"],
+                rows: [
+                  ["Mg + CuSO₄", "MgSO₄ + Cu"],
+                  ["Zn + CuSO₄", "ZnSO₄ + Cu"],
+                  ["Fe + CuSO₄", "FeSO₄ + Cu"],
+                ],
+              },
+              {
+                title: "Observations",
+                columns: ["Observation", "Cause"],
+                rows: [
+                  ["Blue solution fades", "Cu²⁺ removed"],
+                  ["Brown/pink deposit", "Cu metal forms"],
+                  ["Temperature rises", "exothermic reaction"],
+                ],
+              },
+              {
+                caption:
+                  "Displacement: a more reactive metal pushes out a less reactive one.",
+              },
+            ),
             body: "**Principle**: more reactive metal displaces less reactive from its compound. **Examples**: Mg + CuSO₄ → MgSO₄ + Cu (magnesium displaces copper — copper coats magnesium); Zn + CuSO₄ → ZnSO₄ + Cu; Fe + CuSO₄ → FeSO₄ + Cu.\n\n**Observations**: colour change (blue → colourless as Cu²⁺ removed), metal deposit (brown/pink copper), temperature rise (exothermic), gas if acid involved. **Reactivity series** determines which displacements occur.",
           },
           {
             heading: "Investigation methods",
+            figure: acctTable(
+              ["Variable", "How it is controlled"],
+              [
+                ["Solution volume / concentration", "measure with measuring cylinder / same batch"],
+                ["Strip size", "same length and width of each metal"],
+                ["Time", "start stopwatch when strip added"],
+                ["Temperature", "same water bath or room temperature"],
+              ],
+              { caption: "Controls needed for a fair displacement investigation." },
+            ),
             body: "**Method**: add metal strip to metal salt solution, observe over time. **Controls**: same solution volume/concentration, same strip size, same time, same temperature. **Data**: time for visible change, mass change of strip, solution colour change.\n\n**Safety**: metal salt solutions irritant — gloves, eye protection; dispose properly. Compare multiple metals in same solution.",
           },
         ],
@@ -257,6 +315,14 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "Mg strip in CuSO₄ turns brown and solution fades. What happened?",
+          figure: acctTable(
+            ["Observation", "Explanation"],
+            [
+              ["Strip turns brown", "copper metal deposited on magnesium"],
+              ["Blue colour fades", "Cu²⁺ ions removed from solution"],
+            ],
+            { caption: "Observations for magnesium in copper(II) sulfate." },
+          ),
           solution:
             "Mg displaced Cu — brown Cu deposit on Mg, blue Cu²⁺ removed from solution.",
         },
@@ -421,6 +487,72 @@ export const lesson43: Lesson = {
             finalAnswer:
               "(a) metal strips in CuSO₄ (b) Cu deposit+fade for Mg/Zn (c) Mg>Zn>Cu",
             commonErrors: ["Wrong method.", "No ranking."],
+          },
+        },
+        {
+          id: "ech10-u4-displacement-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows what happens when strips of four metals are each placed in copper(II) sulfate solution and in zinc sulfate solution.\n\n(i) Use the figure to place the four metals in order of reactivity, most reactive first.\n\n(ii) Explain your reasoning for the position of metal P.\n\n(iii) Predict what is observed when a strip of metal Q is placed in iron(II) sulfate solution, giving a reason.",
+          figure: acctTable(
+            ["Metal", "In CuSO₄(aq)", "In ZnSO₄(aq)"],
+            [
+              ["P", "brown deposit; blue colour fades", "no visible change"],
+              ["Q", "brown deposit; blue colour fades", "grey deposit; solution fades"],
+              ["R", "brown deposit; blue colour fades", "no visible change"],
+              ["S", "no visible change", "no visible change"],
+            ],
+            {
+              caption:
+                "Displacement results: a metal displaces any metal below it in the reactivity series.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Displacement",
+                statement:
+                  "A more reactive metal displaces a less reactive metal from its salt solution; no reaction means the added metal is less reactive.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(i) All of P, Q, R displace Cu, so all are above Cu. Only Q displaces Zn, so Q is above Zn. S displaces nothing, so S is below both Cu and Zn.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "(i) Order: Q most reactive; P and R are equal (both displace Cu but not Zn); then Zn, Cu, and S least reactive.",
+                working: "\\text{Q} > \\text{P} = \\text{R} > \\text{Zn} > \\text{Cu} > \\text{S}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(ii) P displaces Cu but not Zn, so P is more reactive than Cu but less reactive than Zn.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "(iii) Q is above Zn in reactivity, and Fe is below Zn, so Q displaces Fe: a grey iron deposit forms on the strip and the pale green solution fades.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(i) Q > P = R > Zn > Cu > S (ii) P displaces Cu but not Zn (iii) Fe displaced — grey deposit, green solution fades.",
+            commonErrors: [
+              "Ranking S above Cu because 'it did nothing'.",
+              "Forcing P and R into an order the experiment cannot give.",
+              "Saying Q does not react with FeSO₄ — Q is more reactive than Zn which is above Fe.",
+            ],
+            examinerNote:
+              "Accept Q > P = R > Zn > Cu > S; also accept P = R in either written position. In (iii) accept 'iron is deposited / solution loses green colour'.",
           },
         },
       ],

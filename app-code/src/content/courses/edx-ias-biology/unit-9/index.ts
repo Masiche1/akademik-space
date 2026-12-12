@@ -8,6 +8,7 @@ export const unit9: Unit = {
   code: "9",
   number: 9,
   title: "Respiration and ATP Production",
-  description: "Respiration and ATP Production; Skeletal Muscle and Contraction; Exercise, Oxygen Debt and Recovery.",
+  description:
+    "Respiration and ATP Production; Skeletal Muscle and Contraction; Exercise, Oxygen Debt and Recovery.",
   lessons: [lesson91, lesson92, lesson93],
 };

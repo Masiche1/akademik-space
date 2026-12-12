@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "apch-u3",
   code: "3",
   title: "Thermodynamics, Electrochemistry, and Nuclear Chemistry",
-  description: "Enthalpy, entropy, Gibbs free energy, electrochemistry, and nuclear processes.",
+  description:
+    "Enthalpy, entropy, Gibbs free energy, electrochemistry, and nuclear processes.",
   lessons: [lesson31, lesson32, lesson33],
 };

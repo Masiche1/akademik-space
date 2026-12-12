@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  generatorFigure,
+  graphFigure,
+  inductionFigure,
+  processFigure,
+  transformerFigure,
+} from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "physhl-u4-lesson-4-1",
@@ -48,14 +56,80 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Changing flux induces EMF",
+            figure: inductionFigure({
+              caption:
+                "Moving the magnet changes the flux linkage $N\\Phi$ through the coil, inducing an e.m.f. $\\varepsilon = -N\\,\\Delta\\Phi/\\Delta t$.",
+            }),
             body: "When the magnetic flux through a circuit changes, an EMF is induced: $\\varepsilon = -N\\frac{\\Delta\\Phi}{\\Delta t}$ where $\\Phi = BA\\cos\\theta$ is the magnetic flux, $N$ is number of turns, and $\\Delta\\Phi/\\Delta t$ is the rate of flux change. The negative sign is Lenz's law (direction). Increasing flux magnitude, increasing turns, or faster change all increase the induced EMF.",
           },
           {
             heading: "Ways to change flux",
+            figure: processFigure(
+              [
+                {
+                  title: "Change $B$",
+                  subtitle: "Move magnet or vary electromagnet current",
+                  icon: "magnet",
+                },
+                {
+                  title: "Change $A$",
+                  subtitle: "Move loop into or out of the field",
+                  icon: "repeat",
+                },
+                {
+                  title: "Change $\\theta$",
+                  subtitle: "Rotate coil — flux $BA\\cos\\theta$ varies",
+                  icon: "compass",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Three ways to change magnetic flux $\\Phi = BA\\cos\\theta$ and hence induce an e.m.f.",
+              },
+            ),
             body: "Flux changes when: (1) the magnetic field $B$ changes (moving magnet, changing current in electromagnet); (2) the area $A$ changes (moving loop in/out of field); (3) the angle $\\theta$ changes (rotating coil in field — AC generator). Any relative motion between magnet and coil induces EMF.",
           },
           {
             heading: "Lenz's law",
+            figure: geo({
+              view: { x: [-6, 6], y: [-3, 3] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [-6, -0.6],
+                    [-3.4, -0.6],
+                    [-3.4, 0.6],
+                    [-6, 0.6],
+                  ],
+                  fill: "url(#g-rose)",
+                  label: "N",
+                },
+                {
+                  t: "polygon",
+                  points: [
+                    [-3.4, -0.6],
+                    [-0.8, -0.6],
+                    [-0.8, 0.6],
+                    [-3.4, 0.6],
+                  ],
+                  fill: "url(#g-slate)",
+                  label: "S",
+                },
+                ...[-1.8, -0.6, 0.6, 1.8].map((y) => ({
+                  t: "circle" as const,
+                  center: [1.6, y] as [number, number],
+                  r: 0.28,
+                })),
+                { t: "segment", from: [-0.8, 0], to: [1.1, 0], arrow: true },
+                { t: "label", at: [0.2, 0.8], text: "approaching magnet" },
+                { t: "label", at: [2.6, 2.2], text: "induced field opposes increase" },
+                { t: "label", at: [1.6, -1.6], text: "coil" },
+              ],
+              caption:
+                "Lenz's law: the induced current creates a field that opposes the change in flux — here it repels the approaching magnet.",
+            }),
             body: "The induced current always flows in a direction that OPPOSES the change in flux. If flux increases, induced field opposes it (attracts magnet to slow approach); if flux decreases, induced field maintains it (repels magnet to slow retreat). This is energy conservation — the work done against the opposing force becomes electrical energy.",
           },
         ],
@@ -73,6 +147,10 @@ export const lesson41: Lesson = {
           },
         ],
         workedExample: {
+          figure: inductionFigure({
+            caption:
+              "The flux change $\\Delta\\Phi = 3.0$ mWb in $\\Delta t = 0.10$ s through $N = 200$ turns gives $\\varepsilon = N\\Delta\\Phi/\\Delta t$.",
+          }),
           problem:
             "A coil of 200 turns experiences a flux change from 2.0 mWb to 5.0 mWb in 0.10 s. Calculate the induced EMF.",
           solution:
@@ -173,6 +251,10 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "A rectangular coil of 100 turns, area 0.0050 m², rotates in a magnetic field of 0.20 T. The flux changes from maximum to zero in 0.050 s. Calculate the induced EMF.",
+          figure: inductionFigure({
+            caption:
+              "Flux falls from $\\Phi_{max} = BA = 1.0$ mWb to zero in 0.050 s through 100 turns.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -581,6 +663,10 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 2,
           stem: "A flat loop of area 0.030 m² is placed perpendicular to a uniform magnetic field of 0.40 T. Calculate the magnetic flux through the loop.",
+          figure: inductionFigure({
+            caption:
+              "Loop normal parallel to $B$: $\\Phi = BA\\cos 0 = BA$.",
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -615,6 +701,10 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 2,
           stem: "The flux through a single-turn coil changes from 1.0 mWb to 4.0 mWb in 0.20 s. Calculate the induced EMF.",
+          figure: inductionFigure({
+            caption:
+              "Single turn: $\\varepsilon = \\Delta\\Phi/\\Delta t$ with $\\Delta\\Phi = 3.0$ mWb.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 0.015, unit: "V", tolerance: 0.001 }],
@@ -653,6 +743,10 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 3,
           stem: "A coil of 250 turns experiences a change in flux of 6.0 mWb in 0.12 s. Calculate the induced EMF.",
+          figure: inductionFigure({
+            caption:
+              "$N = 250$ turns, $\\Delta\\Phi = 6.0$ mWb in $\\Delta t = 0.12$ s.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 12.5, unit: "V", tolerance: 0.1 }],
@@ -695,6 +789,25 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "A coil of 400 turns and area 0.0040 m² rotates in a uniform field of 0.25 T. The flux through the coil changes from zero to its maximum value in 0.020 s. (a) Calculate the maximum flux. (b) Calculate the maximum induced EMF during this interval.",
+          figure: graphFigure({
+            x: [0, 0.02],
+            y: [0, 1.2],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [0.02, 1.0],
+                ],
+                color: "#2563eb",
+                label: "$\\Phi$ (mWb)",
+              },
+            ],
+            caption:
+              "Flux rises linearly from 0 to $\\Phi_{max} = BA = 1.0$ mWb in 0.020 s; slope gives $\\varepsilon/N$.",
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -743,6 +856,10 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 2,
           stem: "A single loop experiences a flux change of 8.0 × 10⁻³ Wb in 0.040 s. Calculate the induced EMF.",
+          figure: inductionFigure({
+            caption:
+              "$\\Delta\\Phi = 8.0 \\times 10^{-3}$ Wb in $\\Delta t = 0.040$ s for one turn.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 0.2, unit: "V", tolerance: 0.01 }],
@@ -780,6 +897,25 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 5,
           stem: "The flux through each turn of an 800-turn coil decreases uniformly from 10 mWb to 2 mWb in 0.40 s. (a) Calculate the change in flux linkage ($N\\Delta\\Phi$). (b) Calculate the induced EMF.",
+          figure: graphFigure({
+            x: [0, 0.4],
+            y: [0, 10],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 10],
+                  [0.4, 2],
+                ],
+                color: "#2563eb",
+                label: "$\\Phi$ per turn (mWb)",
+              },
+            ],
+            caption:
+              "Flux per turn falls uniformly 10 → 2 mWb in 0.40 s; $\\varepsilon = N\\,|\\Delta\\Phi|/\\Delta t$.",
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -833,6 +969,10 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "A coil of 150 turns experiences a flux change of 3.0 mWb in 0.060 s. Calculate the induced EMF.",
+          figure: inductionFigure({
+            caption:
+              "$N = 150$ turns, $\\Delta\\Phi = 3.0$ mWb in $\\Delta t = 0.060$ s.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 7.5, unit: "V", tolerance: 0.1 }],
@@ -869,6 +1009,10 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 6,
           stem: "A coil of 120 turns and area 0.0025 m² is placed in a magnetic field.",
+          figure: inductionFigure({
+            caption:
+              "Coil of $N = 120$ turns, $A = 0.0025$ m² in a uniform $B$ field; flux changes from 4.0 to 1.0 mWb in part (b).",
+          }),
           parts: [
             {
               label: "a",
@@ -1027,6 +1171,10 @@ export const lesson41: Lesson = {
           paper: "3",
           totalMarks: 9,
           stem: "A simple AC generator consists of a rectangular coil rotating at frequency $f$ in a uniform magnetic field.",
+          figure: generatorFigure({
+            caption:
+              "Rotating coil: flux $\\Phi = BA\\cos\\theta$ varies sinusoidally, so the induced e.m.f. alternates at the rotation frequency.",
+          }),
           parts: [
             {
               label: "a",
@@ -1137,14 +1285,46 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Generators",
+            figure: generatorFigure({
+              caption:
+                "A coil rotating in a magnetic field induces an alternating e.m.f.; slip rings and brushes deliver a.c. to the circuit.",
+            }),
             body: "A generator converts mechanical energy to electrical energy via electromagnetic induction. AC generators use rotating coils; DC generators use a split-ring commutator to keep current flowing one way. The EMF induced depends on rate of flux change — faster rotation or stronger field gives higher EMF.",
           },
           {
             heading: "Transformers",
+            figure: transformerFigure({
+              caption:
+                "Primary and secondary coils share an iron core; the voltage ratio equals the turns ratio $V_s/V_p = N_s/N_p$.",
+            }),
             body: "A transformer uses electromagnetic induction between two coils (primary and secondary) sharing an iron core. The voltage ratio equals the turns ratio: $\\frac{V_s}{V_p} = \\frac{N_s}{N_p}$. Step-up transformers increase voltage (fewer turns on secondary → wait, MORE turns), step-down decrease it. Power is conserved (ideal): $V_pI_p = V_sI_s$.",
           },
           {
             heading: "Induction cookers and braking",
+            figure: processFigure(
+              [
+                {
+                  title: "AC in coil",
+                  subtitle: "Alternating current produces a changing $B$ field",
+                  icon: "zap",
+                },
+                {
+                  title: "Eddy currents",
+                  subtitle: "Induced in the metal pan / conductor",
+                  icon: "repeat",
+                },
+                {
+                  title: "Heating / braking",
+                  subtitle: "Resistive heating, or Lenz opposition to motion",
+                  icon: "thermometer",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Eddy currents induced by a changing magnetic field heat induction pans and oppose motion in magnetic brakes.",
+              },
+            ),
             body: "**Induction cookers**: alternating current in a coil creates changing magnetic field → induces eddy currents in the metal pan → resistive heating. No open flame. **Magnetic braking**: eddy currents induced in a moving conductor oppose the motion (Lenz's law) — used in trains and roller coasters.",
           },
         ],
@@ -1161,6 +1341,10 @@ export const lesson41: Lesson = {
           },
         ],
         workedExample: {
+          figure: transformerFigure({
+            caption:
+              "Step-down transformer: $N_s/N_p = 100/500 = 0.2$, so $V_s = 0.2 \\times 240 = 48$ V.",
+          }),
           problem:
             "A transformer has 500 primary turns and 100 secondary turns. If input voltage is 240 V, what is output voltage?",
           solution:
@@ -1258,6 +1442,10 @@ export const lesson41: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "A step-down transformer has 2000 primary turns and 100 secondary turns. Input: 240 V, 2.0 A. Assuming 100% efficiency, calculate output voltage and current.",
+          figure: transformerFigure({
+            caption:
+              "$N_p = 2000$, $N_s = 100$; $V_p = 240$ V, $I_p = 2.0$ A. Find $V_s$ and $I_s$ from $V_s/V_p = N_s/N_p$ and $V_pI_p = V_sI_s$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1618,6 +1806,10 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 2,
           stem: "A transformer has 1000 primary turns and 200 secondary turns connected to a 240 V supply. Calculate the secondary voltage.",
+          figure: transformerFigure({
+            caption:
+              "$V_s = V_p \\times N_s/N_p = 240 \\times 200/1000$.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 48, unit: "V", tolerance: 0.5 }],
@@ -1649,6 +1841,10 @@ export const lesson41: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "An ideal transformer has primary voltage 240 V and primary current 1.5 A. The secondary voltage is 48 V. Calculate the secondary current.",
+          figure: transformerFigure({
+            caption:
+              "Power in $= V_pI_p = 360$ W is conserved, so $I_s = P/V_s = 360/48$ A.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 7.5, unit: "A", tolerance: 0.1 }],

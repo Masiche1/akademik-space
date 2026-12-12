@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure, objectGroupsFigure } from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "edpm1-u4-lesson-4-2",
@@ -28,10 +29,24 @@ export const lesson42: Lesson = {
           {
             heading: "Steps to solve",
             body: "1) Read the problem carefully — twice if needed. 2) Find the important numbers. 3) Decide which operation (add, subtract, multiply, divide). 4) Calculate. 5) Check your answer makes sense — if you started with 5 and added 3, the answer should be bigger than 5.",
+            figure: objectGroupsFigure({
+              groups: [{ count: 4, label: "4 biscuits" }],
+              perRow: 10,
+              caption: "A pack has 4 biscuits. In 2 packs: 2 × 4 = 8.",
+            }),
           },
           {
             heading: "Two-step problems",
             body: "Some problems need two steps. 'Sam has 4 red balls and 3 blue balls. He buys 2 more red balls. How many red balls does he have?' Step 1: 4 + 2 = 6 red balls. Step 2: total = 6 + 3 = 9 balls. Do the steps in order.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "red" },
+                { count: 2, label: "+2 red" },
+                { count: 3, label: "blue" },
+              ],
+              perRow: 10,
+              caption: "Red balls: 4 + 2 = 6. Total balls: 6 + 3 = 9.",
+            }),
           },
         ],
         keyFormulas: [
@@ -44,6 +59,15 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "A box holds 5 pencils. You have 3 boxes. How many pencils?",
           solution: "3 × 5 = 15 pencils.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 5, label: "box 1" },
+              { count: 5, label: "box 2" },
+              { count: 5, label: "box 3" },
+            ],
+            perRow: 10,
+            caption: "3 boxes of 5 pencils: 3 × 5 = 15.",
+          }),
         },
       },
       questions: [
@@ -147,6 +171,44 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong operation."],
           },
         },
+        {
+          id: "edpm1-u4-pr-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows 4 bags with 3 marbles in each bag. How many marbles are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 3, label: "bag 1" },
+              { count: 3, label: "bag 2" },
+              { count: 3, label: "bag 3" },
+              { count: 3, label: "bag 4" },
+            ],
+            perRow: 10,
+            caption: "4 bags of 3 marbles.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Altogether", answer: 12, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Word problems",
+                statement: "4 × 3 = 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4 groups of 3: 3 + 3 + 3 + 3 = 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "12 marbles",
+            commonErrors: ["Counting the bags instead of the marbles."],
+          },
+        },
       ],
     },
     {
@@ -158,6 +220,14 @@ export const lesson42: Lesson = {
           {
             heading: "Inverse operations",
             body: "Every calculation has an opposite that checks it: addition checks subtraction (5 + 3 = 8, check 8 - 3 = 5), subtraction checks addition, multiplication checks division, division checks multiplication. Always check your answer using the inverse.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 6, label: "6" },
+                { count: 4, label: "+4" },
+              ],
+              perRow: 10,
+              caption: "6 + 4 = 10. Check by counting back: 10 - 4 = 6.",
+            }),
           },
           {
             heading: "Estimating",
@@ -170,6 +240,14 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "Check: 7 - 3 = 5. Is this right?",
           solution: "No — check: 5 + 3 = 8, not 7. Correct answer is 4.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 4, label: "4" },
+              { count: 3, label: "+3" },
+            ],
+            perRow: 10,
+            caption: "Check with the inverse: 4 + 3 = 7, so 7 - 3 = 4.",
+          }),
         },
       },
       questions: [
@@ -291,6 +369,51 @@ export const lesson42: Lesson = {
             commonErrors: ["No estimation used."],
           },
         },
+        {
+          id: "edpm1-u4-chk-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "How do you check the answer to 5 × 2 = 10?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 2, label: "2" },
+              { count: 2, label: "2" },
+              { count: 2, label: "2" },
+              { count: 2, label: "2" },
+              { count: 2, label: "2" },
+            ],
+            perRow: 10,
+            caption: "5 groups of 2 make 10.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "10 ÷ 2 = 5" },
+              { id: "b", text: "10 + 2 = 12" },
+              { id: "c", text: "5 + 2 = 7" },
+              { id: "d", text: "Guess again" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Inverse check",
+                statement: "Multiplication is checked by division.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "10 ÷ 2 = 5, which matches 5 × 2 = 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 10 ÷ 2 = 5",
+            commonErrors: ["Choosing an addition check."],
+          },
+        },
       ],
     },
     {
@@ -302,16 +425,48 @@ export const lesson42: Lesson = {
           {
             heading: "Putting it together",
             body: "Year 1 maths covers: counting to 100, place value (tens and ones), addition and subtraction within 20, number bonds, multiplication and division (2, 5, 10 times tables), fractions (halves, quarters), shape, measure, time and money, patterns and data.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["Topic", "Example"],
+                  rows: [
+                    ["Addition", "7 + 5 = 12"],
+                    ["Subtraction", "10 - 4 = 6"],
+                    ["Multiplication", "3 × 4 = 12"],
+                    ["Fractions", "Half of 10 = 5"],
+                  ],
+                },
+              ],
+              caption: "Year 1 maths covers many topics.",
+            },
           },
           {
             heading: "Problem-solving strategy",
             body: "When unsure: write down what you know, draw a picture if it helps, do the calculation step by step, and always check your answer. Practice makes these skills automatic.",
+            figure: clockFigure(4, 30, {
+              caption: "Half past 4 on the clock.",
+            }),
           },
         ],
         keyFormulas: [],
         workedExample: {
           problem: "You have £2. You buy a sweet for 50p. How much change?",
           solution: "£2 = 200p. 200 - 50 = 150p = £1.50.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Item", "In pence"],
+                rows: [
+                  ["You have", "200p"],
+                  ["Sweet costs", "50p"],
+                  ["Change", "150p"],
+                ],
+              },
+            ],
+            caption: "£2 = 200p; 200 - 50 = 150p.",
+          },
         },
       },
       questions: [
@@ -411,6 +566,44 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "50p change",
             commonErrors: ["Wrong conversion."],
+          },
+        },
+        {
+          id: "edpm1-u4-mix-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The clock shows a time. What time is it?",
+          figure: clockFigure(3, 0, {
+            caption: "The minute hand points to 12.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Half past 3" },
+              { id: "b", text: "3 o'clock" },
+              { id: "c", text: "Quarter past 3" },
+              { id: "d", text: "3:30" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Time",
+                statement: "Minute hand on 12 = o'clock.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The minute hand points to 12 and the hour hand to 3: it is 3 o'clock.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 3 o'clock",
+            commonErrors: ["Confusing the hour and minute hands."],
           },
         },
       ],

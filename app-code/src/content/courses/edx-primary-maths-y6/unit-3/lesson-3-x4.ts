@@ -346,6 +346,54 @@ export const exam34: Lesson = {
             commonErrors: ["Adding denominators instead of multiplying them."],
           },
         },
+        {
+          id: "edpm6-u3-x4-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows journey times for six trips. What is the range of the journey times?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Journey times (minutes)",
+                columns: ["Trip", "Time (minutes)"],
+                rows: [
+                  ["1", "25"],
+                  ["2", "40"],
+                  ["3", "35"],
+                  ["4", "30"],
+                  ["5", "45"],
+                  ["6", "50"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Range", answer: 25, unit: "minutes" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Range",
+                statement: "Range = largest − smallest = 50 − 25.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Largest = 50, smallest = 25; range = 50 − 25 = 25 minutes.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "25 minutes",
+            commonErrors: [
+              "Answering 50 (the largest value) instead of the difference.",
+            ],
+          },
+        },
       ],
     },
   ],

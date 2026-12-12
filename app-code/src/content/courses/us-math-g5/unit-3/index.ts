@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "m5-u3",
   code: "3",
   title: "Fractions: Multiplication and Division",
-  description: "Multiply and divide fractions, multiply whole numbers by fractions, divide unit fractions.",
+  description:
+    "Multiply and divide fractions, multiply whole numbers by fractions, divide unit fractions.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

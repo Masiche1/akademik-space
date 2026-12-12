@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "aasl-u6",
   code: "6",
   title: "Integral Calculus",
-  description: "Find antiderivatives and use boundary conditions, evaluate definite integrals, calculate areas under and between curves, and apply integration to kinematics and multi-step problems.",
+  description:
+    "Find antiderivatives and use boundary conditions, evaluate definite integrals, calculate areas under and between curves, and apply integration to kinematics and multi-step problems.",
   lessons: [lesson61, lesson62, lesson63],
 };

@@ -305,6 +305,52 @@ export const exam21: Lesson = {
             finalAnswer: "5",
           },
         },
+        {
+          id: "edpm4-u2-x1-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows part of the 7 times table. What is the missing value?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "7 times table",
+                columns: ["n", "7 × n"],
+                rows: [
+                  ["6", "42"],
+                  ["7", "49"],
+                  ["8", "?"],
+                  ["9", "63"],
+                  ["10", "70"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing value", answer: 56 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Times tables",
+                statement: "7 × 8 = 56; each step adds 7.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "49 + 7 = 56.",
+                working: "56",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 56.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "56",
+            commonErrors: ["Adding 8 instead of 7 to the previous term."],
+          },
+        },
       ],
     },
   ],

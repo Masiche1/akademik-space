@@ -76,6 +76,20 @@ export const lesson41: Lesson = {
             "Simplify $2^3 \\times 2^4$ and write $45,000$ in scientific notation.",
           solution:
             "$2^3 \\times 2^4 = 2^7 = 128$; $45,000 = 4.5 \\times 10^4$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Exponent rules in action",
+                columns: ["Expression", "Rule", "Result"],
+                rows: [
+                  ["$2^3 \\times 2^4$", "$a^m a^n = a^{m+n}$", "$2^7 = 128$"],
+                  ["$45{,}000$", "count decimal places", "$4.5 \\times 10^4$"],
+                ],
+              },
+            ],
+            caption: "Add exponents when multiplying powers of the same base.",
+          },
         },
       },
       questions: [
@@ -274,6 +288,117 @@ export const lesson41: Lesson = {
             examinerNote: "3+3+2+2 = 10.",
           },
         },
+        {
+          id: "m8-u4-exponents-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows several numbers in standard form. Which one is written correctly in scientific notation?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Scientific notation check",
+                columns: ["Standard form", "Claimed scientific notation"],
+                rows: [
+                  ["$720{,}000$", "$7.2 \\times 10^5$"],
+                  ["$0.0058$", "$5.8 \\times 10^{3}$"],
+                  ["$0.00092$", "$9.2 \\times 10^{4}$"],
+                  ["$3{,}400$", "$3.4 \\times 10^{-3}$"],
+                ],
+              },
+            ],
+            caption: "$a \\times 10^n$ with $1 \\le a < 10$; negative $n$ for small numbers.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$720{,}000 = 7.2 \\times 10^5$" },
+              { id: "b", text: "$0.0058 = 5.8 \\times 10^{-3}$" },
+              { id: "c", text: "$0.00092 = 9.2 \\times 10^{4}$" },
+              { id: "d", text: "$3{,}400 = 3.4 \\times 10^{-3}$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Scientific notation",
+                statement: "$a \\times 10^n$ with $1 \\le a < 10$; count the decimal places moved.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$720{,}000 = 7.2 \\times 10^5$: the decimal moves $5$ places and $7.2 \\times 10^5 = 720{,}000$, so this row is correct. The others fail: $5.8 \\times 10^{3} = 5800 \\ne 0.0058$, $9.2 \\times 10^{4} = 92{,}000 \\ne 0.00092$, and $3.4 \\times 10^{-3} = 0.0034 \\ne 3400$.",
+                working: "7.2e5 = 720000",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Confirm the choice matches the correct row.",
+                working: "7.2e5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)**",
+            commonErrors: [
+              "Choosing (c) or (d), which have the wrong sign of the exponent.",
+              "Thinking $0.00092$ needs exponent $4$ instead of $-4$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-exponents-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the value of powers of $2$. Using the exponent rules, what is $2^5 \\times 2^3 \\div 2^4$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Powers of 2",
+                columns: ["Power", "$2^1$", "$2^2$", "$2^3$", "$2^4$", "$2^5$"],
+                rows: [["Value", "$2$", "$4$", "$8$", "$16$", "$32$"]],
+              },
+            ],
+            caption: "Add exponents for products, subtract for quotients.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$2^4 = 16$" },
+              { id: "b", text: "$2^2 = 4$" },
+              { id: "c", text: "$2^8 = 256$" },
+              { id: "d", text: "$2^{15} = 32768$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Exponent rules",
+                statement: "$a^m \\times a^n = a^{m+n}$ and $a^m \\div a^n = a^{m-n}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Combine the exponents: $5 + 3 - 4 = 4$, so the result is $2^4$.",
+                working: "2^{5+3-4} = 2^4",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $2^4 = 16$",
+            commonErrors: [
+              "Adding all exponents: $2^{12}$.",
+              "Multiplying the bases or exponents instead of combining them.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -302,6 +427,23 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Solve $3x - 7 = 2x + 5$.",
           solution: "$3x - 2x = 5 + 7$ → $x = 12$.",
+          figure: {
+            kind: "graph",
+            x: [0, 15],
+            y: [-10, 45],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3, b: -7 },
+                label: "$y=3x-7$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 5 },
+                label: "$y=2x+5$",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -500,6 +642,114 @@ export const lesson41: Lesson = {
             examinerNote: "3+2+3+2 = 10.",
           },
         },
+        {
+          id: "m8-u4-linear-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the cost $C$ in dollars of a taxi ride of $m$ miles. Find the cost per mile, in dollars.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Taxi fare",
+                columns: ["Miles $m$", "0", "4", "8", "12"],
+                rows: [["Cost $C$ ($)", "2.50", "9.70", "16.90", "24.10"]],
+              },
+            ],
+            caption: "Slope $= \\frac{\\Delta C}{\\Delta m}$, the cost per mile.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Cost per mile", answer: 1.8, unit: "dollars" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Slope as rate of change",
+                statement: "$m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Divide the change in cost by the change in miles, e.g. $\\frac{9.70 - 2.50}{4 - 0}$.",
+                working: "\\frac{7.20}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "1.80",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$1.80$ per mile",
+            commonErrors: [
+              "Dividing a cost by a single mile value instead of a difference.",
+              "Including the base fee $2.50$ in the rate.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-linear-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The graph shows a line. Which equation represents it?",
+          figure: {
+            kind: "graph",
+            x: [-1, 5],
+            y: [-2, 12],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 3 },
+                label: "line",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 3],
+                  [2, 7],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$y = 2x + 3$" },
+              { id: "b", text: "$y = 3x + 2$" },
+              { id: "c", text: "$y = 2x - 3$" },
+              { id: "d", text: "$y = x + 3$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Slope-intercept form",
+                statement: "$y = mx + b$; the line crosses the $y$-axis at $(0, b)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The line crosses the $y$-axis at $3$, so $b = 3$. It rises $4$ for a run of $2$, so $m = 2$.",
+                working: "m = 4/2 = 2,\\ b = 3",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** $y = 2x + 3$",
+            commonErrors: [
+              "Reading the $y$-intercept as $2$ and choosing (b).",
+              "Using a negative intercept and choosing (c).",
+            ],
+          },
+        },
       ],
     },
     {
@@ -531,6 +781,35 @@ export const lesson41: Lesson = {
             "A ladder 5 m long leans against a wall, base 3 m from wall. How high does it reach?",
           solution:
             "$5^2 = 3^2 + h^2$ → $25 = 9 + h^2$ → $h^2 = 16$ → $h = 4$ m.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1, 6] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [3, 0],
+                  [0, 4],
+                ],
+                fill: "none",
+              },
+              { t: "label", at: [1.5, -0.9], text: "3 m" },
+              { t: "label", at: [-1.6, 2], text: "h" },
+              { t: "label", at: [2, 2.4], text: "5 m" },
+              { t: "label", at: [-0.5, -0.6], text: "wall" },
+              { t: "label", at: [1.6, -0.6], text: "ground" },
+              {
+                t: "rightAngle",
+                at: [0, 0],
+                from: [3, 0],
+                to: [0, 4],
+              },
+            ],
+            caption: "The ladder is the hypotenuse.",
+          },
         },
       },
       questions: [
@@ -730,6 +1009,125 @@ export const lesson41: Lesson = {
               "(a) ~9.85 cm (b) ~150.45 cm³ (c) ~123.7 cm² (d) 1/3 of cylinder.",
             commonErrors: ["Using h instead of slant height for lateral area."],
             examinerNote: "3+3+2+2 = 10.",
+          },
+        },
+        {
+          id: "m8-u4-geometry-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows a right triangle with legs $5$ and $12$. Find the length of the hypotenuse $c$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 14], y: [-1, 14] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [5, 0],
+                  [5, 12],
+                ],
+                fill: "none",
+              },
+              { t: "label", at: [2.5, -1], text: "5" },
+              { t: "label", at: [6.2, 6], text: "12" },
+              { t: "label", at: [2.4, 6.4], text: "c" },
+              {
+                t: "rightAngle",
+                at: [5, 0],
+                from: [0, 0],
+                to: [5, 12],
+              },
+            ],
+            caption: "$c^2 = 5^2 + 12^2$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Hypotenuse $c$", answer: 13, unit: "units" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Pythagorean Theorem",
+                statement: "$a^2 + b^2 = c^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the squares of the legs.",
+                working: "c^2 = 25 + 144 = 169",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Take the square root.",
+                working: "c = 13",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$13$ units",
+            commonErrors: [
+              "Adding the legs: $5 + 12 = 17$.",
+              "Forgetting the square root and answering $169$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-geometry-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the dimensions of a cylinder. What is its volume?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cylinder",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["Radius", "$4$ cm"],
+                  ["Height", "$6$ cm"],
+                  ["Volume $V=\\pi r^2 h$", "$?$"],
+                ],
+              },
+            ],
+            caption: "$V = \\pi(4^2)(6) = 96\\pi$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$24\\pi$ cm$^3$" },
+              { id: "b", text: "$48\\pi$ cm$^3$" },
+              { id: "c", text: "$96\\pi$ cm$^3$" },
+              { id: "d", text: "$144\\pi$ cm$^3$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Volume of a cylinder",
+                statement: "$V = \\pi r^2 h$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Substitute $r = 4$, $h = 6$: $\\pi(16)(6) = 96\\pi$.",
+                working: "\\pi \\times 16 \\times 6 = 96\\pi",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $96\\pi$ cm$^3$",
+            commonErrors: [
+              "Using $rh$ instead of $r^2 h$, giving $24\\pi$.",
+              "Using the diameter $8$ as the radius, giving $384\\pi$.",
+            ],
           },
         },
       ],

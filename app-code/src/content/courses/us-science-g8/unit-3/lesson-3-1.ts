@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cellFigure, dataGraph } from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "s8-u3-lesson-3-1",
@@ -53,10 +54,12 @@ export const lesson31: Lesson = {
           {
             heading: "Genes code for proteins",
             body: "Your cells contain **chromosomes** made of **DNA**. A **gene** is a section of DNA that carries the instructions for making one protein. The DNA code is written in four bases, and every group of three bases codes for one amino acid. Amino acids join in order to build a protein.\n\nProteins do most of the work in a cell. Some are enzymes, some give structure, and some carry substances. The proteins an organism makes determine many of its traits, such as eye color or how well it digests milk sugar.",
+            figure: cellFigure("animal", { caption: "Genes code for proteins" }),
           },
           {
             heading: "Mutations",
             body: "A **mutation** is a change in the DNA. It may swap one base for another, add a base, or remove a base. A mutation can have different effects:\n\n- **Harmful:** the protein changes shape and cannot do its job (sickle cell disease comes from one base change).\n- **Beneficial:** the new protein helps the organism survive, for example resistance to a disease.\n- **Neutral:** the protein does not change or the change does not matter.\n\nOnly mutations in **sex cells** (eggs and sperm) can be passed on to offspring. A mutation in a body cell, such as a skin cell, affects only that cell and its descendants.",
+            figure: cellFigure("animal", { caption: "Mutations" }),
           },
         ],
         keyFormulas: [
@@ -76,6 +79,7 @@ export const lesson31: Lesson = {
             "A section of a gene is 90 bases long. How many amino acids does it code for?",
           solution:
             "Three bases code for one amino acid, so the number of amino acids is $90 \\div 3 = 30$ amino acids.",
+          figure: acctTable(["Key point"], [["Three bases code for one amino acid, so the number of amino acids is 90 3 = 30…"]], { caption: "A section of a gene is 90 bases long. How many amino acids does it co…" }),
         },
       },
       questions: [
@@ -348,10 +352,12 @@ export const lesson31: Lesson = {
           {
             heading: "Two types of reproduction",
             body: "In **asexual reproduction**, one parent produces offspring. The offspring are genetically identical to the parent (clones), unless a mutation occurs. Bacteria dividing and plants growing from cuttings are examples.\n\nIn **sexual reproduction**, two parents each contribute a sex cell. The offspring receive half of their genes from each parent, so they are genetically **different** from both parents and from each other. This **variation** gives a population a better chance of surviving a change in the environment.",
+            figure: acctTable(["Key point"], [["In asexual reproduction, one parent produces offspring."],["The offspring are genetically identical to the parent (clones), unless a mutati…"],["Bacteria dividing and plants growing from cuttings are examples."],["In sexual reproduction, two parents each contribute a sex cell."]], { caption: "Two types of reproduction" }),
           },
           {
             heading: "Predicting traits with a Punnett square",
             body: "Each parent has two alleles for a gene and passes on one at random. A capital letter shows a **dominant** allele and a lowercase letter shows a **recessive** allele. An organism with a dominant allele (TT or Tt) shows the dominant trait. Only tt shows the recessive trait.\n\nA **Punnett square** lists the possible sex cells of each parent along the sides and shows the four equally likely offspring genotypes inside. For $\\text{Tt} \\times \\text{Tt}$ the offspring are TT, Tt, Tt and tt. That gives genotype ratio $1 : 2 : 1$ and phenotype ratio $3$ tall $: 1$ short, so the probability of a short offspring is $\\frac{1}{4}$, or $25\\%$.\n\nProbabilities describe chance for each offspring. Real results in a small number of offspring can differ from the prediction.",
+            figure: cellFigure("animal", { caption: "Predicting traits with a Punnett square" }),
           },
         ],
         keyFormulas: [
@@ -375,6 +381,7 @@ export const lesson31: Lesson = {
             "In pea plants, tall (T) is dominant to short (t). A heterozygous tall plant is crossed with a short plant. What percent of the offspring are expected to be short?",
           solution:
             "The parents are Tt and tt. The sex cells of Tt are T and t. The sex cells of tt are t and t. The four squares are Tt, Tt, tt and tt. Two of four are short, so the probability is $\\frac{2}{4} = 50\\%$.",
+          figure: acctTable(["Key point"], [["The parents are Tt and tt."],["The sex cells of Tt are T and t."],["The sex cells of tt are t and t."],["The four squares are Tt, Tt, tt and tt."]], { caption: "In pea plants, tall (T) is dominant to short (t). A heterozygous tall…" }),
         },
       },
       questions: [
@@ -666,6 +673,42 @@ export const lesson31: Lesson = {
             ],
             examinerNote:
               "(b) Allow 3:1 in either order if clearly labelled. (c) Allow 0.67 or 66.7% oe; M1 for denominator 3. (d) Allow 'chance' or 'random' for independence.",
+          },
+        },
+        {
+          id: "s8-u3-reproduction-punnett-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Heredity — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

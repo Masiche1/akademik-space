@@ -9,7 +9,8 @@ export const satReadingWriting: Course = {
   shortTitle: "SAT R&W",
   grade: "11-12",
   framework: "College Board SAT",
-  description: "Reading comprehension, evidence-based analysis, rhetoric, grammar, and expression — the SAT Reading and Writing section in exam-style questions.",
+  description:
+    "Reading comprehension, evidence-based analysis, rhetoric, grammar, and expression — the SAT Reading and Writing section in exam-style questions.",
   units: [unit1, unit2, unit3],
   sat: { section: "reading-writing" },
 };

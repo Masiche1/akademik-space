@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  geo,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "physhl-u1-lesson-1-3",
@@ -48,14 +55,92 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "Rotational kinetic energy",
+            figure: geo({
+              view: { x: [-4, 6], y: [-3, 4] },
+              elements: [
+                { t: "circle", center: [0, 0], r: 2.2, dashed: true },
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 1.6,
+                  fill: "url(#g-blue)",
+                  label: "disc $I$",
+                },
+                { t: "point", at: [0, 0], label: "axis" },
+                {
+                  t: "segment",
+                  from: [1.6, 0],
+                  to: [4.2, 0],
+                  arrow: true,
+                },
+                { t: "label", at: [4.6, 0.4], text: "$v$" },
+                {
+                  t: "segment",
+                  from: [-0.9, -1.5],
+                  to: [-1.9, -0.5],
+                  arrow: true,
+                },
+                { t: "label", at: [-2.5, -0.2], text: "$\\omega$" },
+                { t: "label", at: [0, -3.0], text: "$E_k = \\frac{1}{2}I\\omega^2$" },
+              ],
+              caption:
+                "A spinning object stores rotational kinetic energy $\\frac{1}{2}I\\omega^2$ about its axis.",
+            }),
             body: "A rotating object has kinetic energy due to its rotation: $E_k = \\frac{1}{2}I\\omega^2$, the rotational analogue of translational $E_k = \\frac{1}{2}mv^2$. For an object both translating AND rotating (like a rolling ball), the total kinetic energy is the sum: $E_k = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2$.",
           },
           {
             heading: "Energy conservation",
+            figure: processFigure(
+              [
+                {
+                  title: "Gravitational PE",
+                  subtitle: "$mgh$ stored at the top",
+                  icon: "zap",
+                },
+                {
+                  title: "Translational KE",
+                  subtitle: "$\\frac{1}{2}mv^2$ of the centre of mass",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Rotational KE",
+                  subtitle: "$\\frac{1}{2}I\\omega^2$ of the spin",
+                  icon: "repeat",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "With no energy losses, $mgh$ is shared between translation and rotation.",
+              },
+            ),
             body: "When energy is conserved (no friction losses), the total mechanical energy before equals after: gravitational PE converts to translational + rotational KE. For a rolling object down an incline: $mgh = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2$. Substituting $\\omega = v/r$ for rolling without slipping gives $v$ in terms of $h$.",
           },
           {
             heading: "Comparing objects",
+            figure: compareTables(
+              {
+                title: "Object",
+                columns: ["Shape", "$I$ about centre", "Rolling speed"],
+                rows: [
+                  ["hoop / ring", "$MR^2$", "slowest"],
+                  ["solid disc", "$\\frac{1}{2}MR^2$", "faster"],
+                  ["solid sphere", "$\\frac{2}{5}MR^2$", "fastest"],
+                ],
+              },
+              {
+                title: "Why",
+                columns: ["Factor", "Effect"],
+                rows: [
+                  ["larger $I$", "more energy into rotation"],
+                  ["smaller $I$", "more energy into translation"],
+                ],
+              },
+              {
+                caption:
+                  "Same $m$, $R$ and $h$: the hoop keeps more energy rotating, so it arrives slowest.",
+              },
+            ),
             body: "Different objects have different fractions of energy in rotation vs translation. A hoop ($I = MR^2$) has more rotational KE than a disc ($I = \\frac{1}{2}MR^2$) for the same mass, radius and speed — so a hoop rolls slower down an incline than a disc of the same mass and radius.",
           },
         ],
@@ -74,6 +159,36 @@ export const lesson13: Lesson = {
           },
         ],
         workedExample: {
+          figure: geo({
+            view: { x: [-3, 5], y: [-2, 4] },
+            elements: [
+              { t: "circle", center: [0, 0], r: 1.8, dashed: true },
+              {
+                t: "circle",
+                center: [0, 0],
+                r: 1.3,
+                fill: "url(#g-blue)",
+              },
+              { t: "point", at: [0, 0], label: "axis" },
+              {
+                t: "segment",
+                from: [1.3, 0],
+                to: [3.6, 0],
+                arrow: true,
+              },
+              { t: "label", at: [3.9, 0.4], text: "$v = 4.0$ m/s" },
+              {
+                t: "segment",
+                from: [-0.7, -1.1],
+                to: [-1.5, -0.3],
+                arrow: true,
+              },
+              { t: "label", at: [-2.1, 0.1], text: "$\\omega = 13.3$ rad/s" },
+              { t: "label", at: [0, -2.8], text: "$E_k = 16 + 8 = 24$ J" },
+            ],
+            caption:
+              "Disc: $M = 2.0$ kg, $R = 0.30$ m — translational KE plus rotational KE.",
+          }),
           problem:
             "A solid disc ($I = \\frac{1}{2}MR^2$, $M = 2.0$ kg, $R = 0.30$ m) rolls without slipping at $v = 4.0$ m/s. Calculate its total kinetic energy.",
           solution:
@@ -1010,14 +1125,107 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "The rolling condition",
+            figure: geo({
+              view: { x: [-4, 8], y: [-3, 4] },
+              elements: [
+                { t: "line", through: [[-3.5, -1.4], [7.5, -1.4]] },
+                {
+                  t: "circle",
+                  center: [1, 0.4],
+                  r: 1.8,
+                  fill: "url(#g-blue)",
+                },
+                { t: "point", at: [1, -1.4], label: "contact (instant rest)" },
+                {
+                  t: "segment",
+                  from: [1, 0.4],
+                  to: [4.2, 0.4],
+                  arrow: true,
+                },
+                { t: "label", at: [4.6, 0.8], text: "$v$ (centre)" },
+                {
+                  t: "segment",
+                  from: [-0.3, -0.6],
+                  to: [-1.3, 0.4],
+                  arrow: true,
+                },
+                { t: "label", at: [-1.9, 0.7], text: "$\\omega$" },
+                { t: "label", at: [5.5, -2.4], text: "$v = \\omega r$" },
+              ],
+              caption:
+                "Rolling without slipping: the contact point is instantaneously at rest, so $v = \\omega r$.",
+            }),
             body: "An object **rolls without slipping** when the contact point is instantaneously at rest relative to the surface. This requires $v = \\omega r$: the linear speed of the centre of mass equals the tangential speed at the rim. The angular velocity $\\omega$ is related to the linear speed by $\\omega = v/r$. This single condition links translational and rotational motion.",
           },
           {
             heading: "Forces on a rolling object",
+            figure: geo({
+              view: { x: [-2, 8], y: [-3, 6] },
+              elements: [
+                {
+                  t: "polygon",
+                  points: [
+                    [0, 0],
+                    [6.5, 0],
+                    [6.5, 2.6],
+                    [0, 2.6],
+                  ],
+                  fill: "url(#g-slate)",
+                },
+                { t: "line", through: [[-0.5, 0], [7, 0]] },
+                { t: "label", at: [3.2, 3.0], text: "incline $\\theta$" },
+                {
+                  t: "angle",
+                  at: [6.5, 0],
+                  from: [3, 0],
+                  to: [6.5, 2.6],
+                  radius: 1.2,
+                  label: "$\\theta$",
+                },
+                {
+                  t: "circle",
+                  center: [3.4, 2.2],
+                  r: 0.9,
+                  fill: "url(#g-blue)",
+                },
+                {
+                  t: "segment",
+                  from: [3.4, 2.2],
+                  to: [1.6, 1.7],
+                  arrow: true,
+                },
+                { t: "label", at: [1.0, 1.4], text: "$mg\\sin\\theta$" },
+                {
+                  t: "segment",
+                  from: [3.4, 1.5],
+                  to: [4.8, 2.0],
+                  arrow: true,
+                },
+                { t: "label", at: [5.2, 2.2], text: "$f$" },
+                { t: "label", at: [3.4, -1.0], text: "$\\tau = fR = I\\alpha$" },
+              ],
+              caption:
+                "Friction $f$ up the slope both decelerates translation and supplies the torque $fR$ for rotation — but does no work.",
+            }),
             body: "For a rolling object on an incline: gravity component $mg\\sin\\theta$ down the slope, friction $f$ up the slope (necessary for rotation!). Friction does NO work because the contact point doesn't slide — it enables rolling but doesn't dissipate energy. Translational: $ma = mg\\sin\\theta - f$. Rotational: $\\tau = fR = I\\alpha$.",
           },
           {
             heading: "Energy approach",
+            figure: acctTable(
+              ["Quantity", "Expression", "Role"],
+              [
+                ["height drop", "$h = L\\sin\\theta$", "sets available energy"],
+                ["potential energy", "$mgh$", "initial store"],
+                ["translational KE", "$\\frac{1}{2}mv^2$", "of centre of mass"],
+                ["rotational KE", "$\\frac{1}{2}I\\omega^2 = \\frac{I v^2}{2R^2}$", "of the spin"],
+                ["speed at bottom", "$v = \\sqrt{\\frac{2gh}{1 + I/MR^2}}$", "depends only on $I$"],
+              ],
+              {
+                title: "Rolling down an incline",
+                caption:
+                  "Mass, radius and incline angle cancel out — only $I/MR^2$ matters.",
+              },
+            ),
             body: "The energy method is usually simpler: $mgh = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2$ with $\\omega = v/R$. The result depends only on $I$ — not on mass, radius or angle of incline (as long as rolling without slipping is maintained).",
           },
         ],
@@ -1037,6 +1245,35 @@ export const lesson13: Lesson = {
           },
         ],
         workedExample: {
+          figure: geo({
+            view: { x: [-3, 6], y: [-2, 4] },
+            elements: [
+              { t: "line", through: [[-2.5, -1], [5.5, -1]] },
+              {
+                t: "circle",
+                center: [1, 0.6],
+                r: 1.6,
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "segment",
+                from: [1, 0.6],
+                to: [4.0, 0.6],
+                arrow: true,
+              },
+              { t: "label", at: [4.4, 1.0], text: "$v = 3.0$ m/s" },
+              {
+                t: "segment",
+                from: [-0.2, -0.3],
+                to: [-1.1, 0.7],
+                arrow: true,
+              },
+              { t: "label", at: [-1.7, 0.9], text: "$\\omega = ?$" },
+              { t: "label", at: [0.6, -2.0], text: "$r = 0.10$ m" },
+            ],
+            caption:
+              "Cylinder rolling at $v = 3.0$ m/s with radius $r = 0.10$ m.",
+          }),
           problem:
             "A cylinder rolls without slipping with $v = 3.0$ m/s and $r = 0.10$ m. Find its angular velocity.",
           solution: "$\\omega = v/r = 3.0/0.10 = 30$ rad/s.",
@@ -1971,6 +2208,66 @@ export const lesson13: Lesson = {
               "(a) 6.2 m s⁻¹. (b) 2.58 s. (c) 51.6 rad s⁻¹. (d) No work done by friction → energy conserved.",
             commonErrors: [
               "Using $a = g\\sin\\theta$ (frictionless slide) — rolling sphere accelerates at $\\frac{5}{7}g\\sin\\theta$.",
+            ],
+          },
+        },
+        {
+          id: "physhl-u1-roll-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The figure gives $I/MR^2$ for three objects about their centres of mass. Each object is released from rest at the top of the same smooth incline of vertical height $h = 2.0$ m and rolls without slipping to the bottom. Using $v = \\sqrt{2gh/(1 + I/MR^2)}$ with $g = 9.81$ m/s², calculate the speed of the hoop at the bottom.",
+          figure: acctTable(
+            ["Object", "$I$", "$I/MR^2$", "$1 + I/MR^2$"],
+            [
+              ["hoop / ring", "$MR^2$", "1", "2"],
+              ["solid disc", "$\\frac{1}{2}MR^2$", "$\\frac{1}{2}$", "$\\frac{3}{2}$"],
+              ["solid sphere", "$\\frac{2}{5}MR^2$", "$\\frac{2}{5}$", "$\\frac{7}{5}$"],
+            ],
+            {
+              title: "Rolling down an incline of height $h = 2.0$ m",
+              caption:
+                "Larger $I/MR^2$ means a larger share of $mgh$ goes into rotation.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rolling speed",
+                statement: "$v = \\sqrt{\\dfrac{2gh}{1 + I/MR^2}}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "For the hoop $I/MR^2 = 1$, so $1 + I/MR^2 = 2$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Substitute: $v = \\sqrt{2 \\times 9.81 \\times 2.0 / 2}$.",
+                working: "v = \\sqrt{19.62}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$v = 4.43$ m s$^{-1}$.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Units checked: m s$^{-1}$; the hoop is slower than the disc or sphere would be.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$v = 4.4$ m s$^{-1}$",
+            commonErrors: [
+              "Using $v = \\sqrt{2gh}$ (ignoring rotational KE) gives 6.3 m s$^{-1}$ — too fast for a hoop.",
             ],
           },
         },

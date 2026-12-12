@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "m11-u2",
   code: "2",
   title: "Quadratic Functions",
-  description: "Graph and analyze quadratics in standard, vertex and factored form using completing the square and the quadratic formula.",
+  description:
+    "Graph and analyze quadratics in standard, vertex and factored form using completing the square and the quadratic formula.",
   lessons: [lesson21, lesson22, lesson23],
 };

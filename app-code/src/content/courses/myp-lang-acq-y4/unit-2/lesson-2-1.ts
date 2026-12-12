@@ -12,17 +12,31 @@ export const lesson21: Lesson = {
     "Intercultural understanding",
   ],
   vocabulary: [
-    { term: "Discussion", definition: "A conversation in which people exchange ideas about a topic." },
-    { term: "Presentation", definition: "A short organised talk that explains or argues an idea." },
-    { term: "Audience", definition: "The people listening to a presentation or discussion." },
+    {
+      term: "Discussion",
+      definition:
+        "A conversation in which people exchange ideas about a topic.",
+    },
+    {
+      term: "Presentation",
+      definition: "A short organised talk that explains or argues an idea.",
+    },
+    {
+      term: "Audience",
+      definition: "The people listening to a presentation or discussion.",
+    },
     { term: "Example", definition: "A specific case used to support an idea." },
-    { term: "Conclusion", definition: "The final statement that summarises the main point." },
+    {
+      term: "Conclusion",
+      definition: "The final statement that summarises the main point.",
+    },
   ],
   concepts: [
     {
       id: "mla4-u2-class-discussion",
       title: "Joining class discussions",
-      skill: "Use polite phrases, agree or disagree clearly and ask useful questions in class discussions.",
+      skill:
+        "Use polite phrases, agree or disagree clearly and ask useful questions in class discussions.",
       lesson: {
         sections: [
           {
@@ -39,11 +53,17 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Discussion phrases", statement: "I agree because / I see your point, but / Could you explain / For example" },
+          {
+            name: "Discussion phrases",
+            statement:
+              "I agree because / I see your point, but / Could you explain / For example",
+          },
         ],
         workedExample: {
-          problem: "Peer says: 'Homework is useless.' Respond politely and give a reason.",
-          solution: "'I see your point, but homework can help us practise. For example, maths homework builds our skills.'",
+          problem:
+            "Peer says: 'Homework is useless.' Respond politely and give a reason.",
+          solution:
+            "'I see your point, but homework can help us practise. For example, maths homework builds our skills.'",
         },
       },
       questions: [
@@ -63,8 +83,23 @@ export const lesson21: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "convention", name: "Polite disagreement", statement: "Respectful language acknowledges the other person before disagreeing." }],
-            steps: [{ reasoning: "Criterion C: Speaking — option b is polite and gives a position.", working: "polite", marks: 1, markCode: "C" }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Polite disagreement",
+                statement:
+                  "Respectful language acknowledges the other person before disagreeing.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Criterion C: Speaking — option b is polite and gives a position.",
+                working: "polite",
+                marks: 1,
+                markCode: "C",
+              },
+            ],
             finalAnswer: "**(a)** 'I see your point, but I think...'",
             commonErrors: ["Choosing rude or vague responses."],
             examinerNote: "C1 for (b).",
@@ -83,15 +118,39 @@ export const lesson21: Lesson = {
           stem: "Identify how Student B agrees and disagrees.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Balanced discussion", statement: "Acknowledge a point, then add a different view with a reason." }],
-            steps: [
-              { reasoning: "Criterion C: Speaking — Student B agrees partially: uniforms may reduce differences.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — Student B adds a concern: limits freedom of expression.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — language is polite and clear.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Balanced discussion",
+                statement:
+                  "Acknowledge a point, then add a different view with a reason.",
+              },
             ],
-            finalAnswer: "Student B partly agrees (less bullying) but adds a different view (limits expression).",
+            steps: [
+              {
+                reasoning:
+                  "Criterion C: Speaking — Student B agrees partially: uniforms may reduce differences.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Student B adds a concern: limits freedom of expression.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — language is polite and clear.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "Student B partly agrees (less bullying) but adds a different view (limits expression).",
             commonErrors: ["Missing the partial agreement."],
-            examinerNote: "Both agreement and disagreement should be identified.",
+            examinerNote:
+              "Both agreement and disagreement should be identified.",
           },
         },
         {
@@ -107,14 +166,41 @@ export const lesson21: Lesson = {
           stem: "Give one argument for each side and explain which is stronger.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Debate evaluation", statement: "Compare arguments and justify a position." }],
-            steps: [
-              { reasoning: "Criterion C: Speaking — for: phones may support learning and safety.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — against: phones may distract and be misused.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — chooses a side and gives a reason.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — explanation is clear and relevant.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Debate evaluation",
+                statement: "Compare arguments and justify a position.",
+              },
             ],
-            finalAnswer: "For: learning/safety; against: distraction/misuse. Stronger side depends on context and evidence.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion C: Speaking — for: phones may support learning and safety.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — against: phones may distract and be misused.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — chooses a side and gives a reason.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — explanation is clear and relevant.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "For: learning/safety; against: distraction/misuse. Stronger side depends on context and evidence.",
             commonErrors: ["Listing arguments without choosing or explaining."],
             examinerNote: "A justified position is required.",
           },
@@ -131,26 +217,96 @@ export const lesson21: Lesson = {
           },
           stem: "Write your discussion contribution.",
           parts: [
-            { label: "a", prompt: "State your position in one sentence.", marks: 1 },
-            { label: "b", prompt: "Give two reasons for your position.", marks: 2 },
-            { label: "c", prompt: "Acknowledge one point from the other side.", marks: 2 },
-            { label: "d", prompt: "Write a closing sentence that invites response.", marks: 3 },
+            {
+              label: "a",
+              prompt: "State your position in one sentence.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give two reasons for your position.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Acknowledge one point from the other side.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a closing sentence that invites response.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Discussion production", statement: "Clear position, reasons, acknowledgement and response prompt." }],
-            steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — position is clear.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — reason 1 is relevant.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — reason 2 is relevant.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — acknowledges opposing point.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — acknowledges it respectfully.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion C: Speaking — closing invites response.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — language is accurate and appropriate.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — expression is clear and polite.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Discussion production",
+                statement:
+                  "Clear position, reasons, acknowledgement and response prompt.",
+              },
             ],
-            finalAnswer: "(a) position (b) two reasons (c) acknowledgement (d) response-inviting close.",
-            commonErrors: ["Giving only reasons without acknowledging other views."],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — position is clear.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — reason 1 is relevant.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — reason 2 is relevant.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — acknowledges opposing point.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — acknowledges it respectfully.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion C: Speaking — closing invites response.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — language is accurate and appropriate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — expression is clear and polite.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "(a) position (b) two reasons (c) acknowledgement (d) response-inviting close.",
+            commonErrors: [
+              "Giving only reasons without acknowledging other views.",
+            ],
             examinerNote: "Contribution should be balanced and polite.",
           },
         },
@@ -171,10 +327,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite agreement", statement: "Agreement phrases show support and can add reasons." },
+              {
+                kind: "convention",
+                name: "Polite agreement",
+                statement:
+                  "Agreement phrases show support and can add reasons.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'I agree because...' is polite agreement.", working: "agree", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'I agree because...' is polite agreement.",
+                working: "agree",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** 'I agree because...'.",
             commonErrors: ["Choosing rude or dismissive options."],
@@ -198,10 +365,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Discussion questions", statement: "Good questions seek evidence or examples." },
+              {
+                kind: "technique",
+                name: "Discussion questions",
+                statement: "Good questions seek evidence or examples.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — asking for evidence deepens discussion.", working: "evidence", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — asking for evidence deepens discussion.",
+                working: "evidence",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** 'What evidence supports that?'",
             commonErrors: ["Choosing questions that shut down discussion."],
@@ -222,13 +399,28 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Balanced response", statement: "Acknowledge then add a different view politely." },
+              {
+                kind: "skill",
+                name: "Balanced response",
+                statement: "Acknowledge then add a different view politely.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — B acknowledges A's point (flexibility).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — B adds a concern politely ('however', misses face-to-face).", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — B acknowledges A's point (flexibility).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — B adds a concern politely ('however', misses face-to-face).",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "B partly agrees (flexibility) but adds a concern (misses face-to-face).",
+            finalAnswer:
+              "B partly agrees (flexibility) but adds a concern (misses face-to-face).",
             commonErrors: ["Missing the partial agreement."],
             examinerNote: "Both parts needed.",
           },
@@ -246,16 +438,24 @@ export const lesson21: Lesson = {
           stem: "How many reasons does Student B give?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "reasons", answer: 1 },
-            ],
+            parts: [{ label: "reasons", answer: 1 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail tracking", statement: "Count reasons per speaker." },
+              {
+                kind: "skill",
+                name: "Detail tracking",
+                statement: "Count reasons per speaker.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — Student B gives one reason: day too short.", working: "1", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Student B gives one reason: day too short.",
+                working: "1",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**1**",
             commonErrors: ["Counting Student A's reasons instead."],
@@ -279,20 +479,41 @@ export const lesson21: Lesson = {
               { id: "a", text: "Complete agreement" },
               { id: "b", text: "Strong disagreement" },
               { id: "c", text: "Ending the discussion" },
-              { id: "d", text: "Partial agreement followed by a different view" },
+              {
+                id: "d",
+                text: "Partial agreement followed by a different view",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Discussion signals", statement: "'True, but' = partial agreement then counterpoint." },
+              {
+                kind: "convention",
+                name: "Discussion signals",
+                statement: "'True, but' = partial agreement then counterpoint.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'That is true' agrees partially; 'but' introduces a concern.", working: "partial agree", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — language is polite and clear.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'That is true' agrees partially; 'but' introduces a concern.",
+                working: "partial agree",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — language is polite and clear.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** Partial agreement followed by a different view",
-            commonErrors: ["Reading it as full agreement or full disagreement."],
+            finalAnswer:
+              "**(d)** Partial agreement followed by a different view",
+            commonErrors: [
+              "Reading it as full agreement or full disagreement.",
+            ],
             examinerNote: "C2 for (b).",
           },
         },
@@ -310,12 +531,31 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Discussion roles", statement: "Position, balanced view and clarifying question." },
+              {
+                kind: "skill",
+                name: "Discussion roles",
+                statement: "Position, balanced view and clarifying question.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — Student A states a position (later starts).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — Student B gives balanced view (sleep vs schedules).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — Student C asks a clarifying question.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Student A states a position (later starts).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Student B gives balanced view (sleep vs schedules).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Student C asks a clarifying question.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "A: position; B: balanced view; C: clarification.",
             commonErrors: ["Missing Student C's clarifying role."],
@@ -336,14 +576,34 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Polite disagreement", statement: "Acknowledge then disagree with a reason." },
+              {
+                kind: "convention",
+                name: "Polite disagreement",
+                statement: "Acknowledge then disagree with a reason.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — keeps the view: exams test memory not skills.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — adds acknowledgement e.g. 'I see your point, but...'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — tone is respectful, not blunt ('I disagree' alone is harsh).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — keeps the view: exams test memory not skills.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — adds acknowledgement e.g. 'I see your point, but...'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — tone is respectful, not blunt ('I disagree' alone is harsh).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'I see your point, but exams only test memory, not real skills.'",
+            finalAnswer:
+              "e.g. 'I see your point, but exams only test memory, not real skills.'",
             commonErrors: ["Keeping the blunt 'I disagree' without softening."],
             examinerNote: "Must keep the view but soften the tone.",
           },
@@ -365,10 +625,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Respectful language", statement: "Avoid insulting or dismissive language." },
+              {
+                kind: "convention",
+                name: "Respectful language",
+                statement: "Avoid insulting or dismissive language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'You are stupid' is insulting and inappropriate.", working: "rude", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'You are stupid' is insulting and inappropriate.",
+                working: "rude",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(a)** 'You are stupid.'",
             commonErrors: ["Choosing phrases that are actually polite."],
@@ -398,11 +668,26 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nuanced position", statement: "Partial agreement shows a qualified stance." },
+              {
+                kind: "skill",
+                name: "Nuanced position",
+                statement: "Partial agreement shows a qualified stance.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'partly agree' + 'value for special events' = mostly agree with limits.", working: "mostly agree", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — language is polite and precise.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'partly agree' + 'value for special events' = mostly agree with limits.",
+                working: "mostly agree",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — language is polite and precise.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** They mostly agree but see limited value",
             commonErrors: ["Reading 'partly' as full agreement or rejection."],
@@ -423,13 +708,37 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Discussion analysis", statement: "Positions + constructive suggestion." },
+              {
+                kind: "skill",
+                name: "Discussion analysis",
+                statement: "Positions + constructive suggestion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — A: for free subject choice.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — B: cautious (students may not know what suits them).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — C: suggests trial period as a solution.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — analysis is clear and complete.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — A: for free subject choice.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — B: cautious (students may not know what suits them).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — C: suggests trial period as a solution.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — analysis is clear and complete.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "A for choice; B cautious; C proposes trial period.",
             commonErrors: ["Missing the constructive suggestion."],
@@ -459,10 +768,21 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Attitude inference", statement: "'Not sure, but want to hear more' = open curiosity." },
+              {
+                kind: "skill",
+                name: "Attitude inference",
+                statement:
+                  "'Not sure, but want to hear more' = open curiosity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'not sure' + 'hear more' = open and curious.", working: "curious", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'not sure' + 'hear more' = open and curious.",
+                working: "curious",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** They are open-minded and curious",
             commonErrors: ["Reading 'not sure' as disagreement."],
@@ -481,25 +801,78 @@ export const lesson21: Lesson = {
           },
           stem: "Prepare your discussion contribution on this topic.",
           parts: [
-            { label: "a", prompt: "State your position in one sentence.", marks: 1 },
-            { label: "b", prompt: "Give two reasons for your position.", marks: 2 },
-            { label: "c", prompt: "Acknowledge one point from the other side politely.", marks: 2 },
-            { label: "d", prompt: "Ask one question to continue the discussion.", marks: 1 },
+            {
+              label: "a",
+              prompt: "State your position in one sentence.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Give two reasons for your position.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Acknowledge one point from the other side politely.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Ask one question to continue the discussion.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Discussion production", statement: "Position, reasons, acknowledgement, question." },
+              {
+                kind: "skill",
+                name: "Discussion production",
+                statement: "Position, reasons, acknowledgement, question.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — clear position stated.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — reason 1 relevant.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — reason 2 relevant.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — opposing point acknowledged.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — acknowledgement is polite.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — question continues discussion appropriately.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning: "Criterion C: Speaking — clear position stated.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — reason 1 relevant.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — reason 2 relevant.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — opposing point acknowledged.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — acknowledgement is polite.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — question continues discussion appropriately.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) position (b) two reasons (c) polite acknowledgement (d) discussion question.",
+            finalAnswer:
+              "(a) position (b) two reasons (c) polite acknowledgement (d) discussion question.",
             commonErrors: ["No acknowledgement of other views."],
             examinerNote: "Contribution should be balanced and polite.",
           },
@@ -509,7 +882,8 @@ export const lesson21: Lesson = {
     {
       id: "mla4-u2-presentation",
       title: "Short structured presentations",
-      skill: "Plan and deliver a short presentation with introduction, main points, examples and conclusion.",
+      skill:
+        "Plan and deliver a short presentation with introduction, main points, examples and conclusion.",
       lesson: {
         sections: [
           {
@@ -526,12 +900,20 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Presentation parts", statement: "Introduction -> Main points -> Examples -> Conclusion" },
-          { name: "Example signals", statement: "For example / For instance / A good example is" },
+          {
+            name: "Presentation parts",
+            statement: "Introduction -> Main points -> Examples -> Conclusion",
+          },
+          {
+            name: "Example signals",
+            statement: "For example / For instance / A good example is",
+          },
         ],
         workedExample: {
-          problem: "Topic: 'Why reading is important.' Give a one-sentence conclusion.",
-          solution: "'Reading improves knowledge, imagination and communication, so students should read regularly.'",
+          problem:
+            "Topic: 'Why reading is important.' Give a one-sentence conclusion.",
+          solution:
+            "'Reading improves knowledge, imagination and communication, so students should read regularly.'",
         },
       },
       questions: [
@@ -551,8 +933,22 @@ export const lesson21: Lesson = {
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "convention", name: "Presentation order", statement: "Introduction comes before main points and conclusion." }],
-            steps: [{ reasoning: "Criterion C: Speaking — introduction is first.", working: "intro", marks: 1, markCode: "C" }],
+            principles: [
+              {
+                kind: "convention",
+                name: "Presentation order",
+                statement:
+                  "Introduction comes before main points and conclusion.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Criterion C: Speaking — introduction is first.",
+                working: "intro",
+                marks: 1,
+                markCode: "C",
+              },
+            ],
             finalAnswer: "**(c)** Introduction",
             commonErrors: ["Starting with details before context."],
             examinerNote: "C1 for (b).",
@@ -571,13 +967,35 @@ export const lesson21: Lesson = {
           stem: "Identify the introduction, one main point and the conclusion.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Presentation analysis", statement: "Identify structural parts of a presentation." }],
-            steps: [
-              { reasoning: "Criterion C: Speaking — introduction: many students sit too much.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — main point: exercise improves health or concentration.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — conclusion: students should be active daily.", marks: 1, markCode: "C" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Presentation analysis",
+                statement: "Identify structural parts of a presentation.",
+              },
             ],
-            finalAnswer: "Intro: sitting too much; point: health/concentration; conclusion: daily activity.",
+            steps: [
+              {
+                reasoning:
+                  "Criterion C: Speaking — introduction: many students sit too much.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — main point: exercise improves health or concentration.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion: students should be active daily.",
+                marks: 1,
+                markCode: "C",
+              },
+            ],
+            finalAnswer:
+              "Intro: sitting too much; point: health/concentration; conclusion: daily activity.",
             commonErrors: ["Confusing main points with conclusion."],
             examinerNote: "All three parts must be identified.",
           },
@@ -595,15 +1013,44 @@ export const lesson21: Lesson = {
           stem: "Evaluate the presentation and suggest two improvements.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Presentation evaluation", statement: "Clear structure and examples improve presentation." }],
-            steps: [
-              { reasoning: "Criterion C: Speaking — issue 1: vague opening 'Exercise is good' lacks context.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — issue 2: only one example and weak conclusion.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — improvement 1: add clear introduction and thesis.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — improvement 2: add another example or main point.", marks: 1, markCode: "D" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Presentation evaluation",
+                statement: "Clear structure and examples improve presentation.",
+              },
             ],
-            finalAnswer: "Needs clearer structure, more than one point/example and a stronger conclusion.",
-            commonErrors: ["Suggesting only delivery changes, not content structure."],
+            steps: [
+              {
+                reasoning:
+                  "Criterion C: Speaking — issue 1: vague opening 'Exercise is good' lacks context.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — issue 2: only one example and weak conclusion.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — improvement 1: add clear introduction and thesis.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — improvement 2: add another example or main point.",
+                marks: 1,
+                markCode: "D",
+              },
+            ],
+            finalAnswer:
+              "Needs clearer structure, more than one point/example and a stronger conclusion.",
+            commonErrors: [
+              "Suggesting only delivery changes, not content structure.",
+            ],
             examinerNote: "Improvements must be specific.",
           },
         },
@@ -620,26 +1067,89 @@ export const lesson21: Lesson = {
           stem: "Write your presentation notes.",
           parts: [
             { label: "a", prompt: "Write an introduction sentence.", marks: 1 },
-            { label: "b", prompt: "Write two main points with one example each.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Write two main points with one example each.",
+              marks: 2,
+            },
             { label: "c", prompt: "Write a conclusion sentence.", marks: 2 },
-            { label: "d", prompt: "Write one sentence for audience questions.", marks: 3 },
+            {
+              label: "d",
+              prompt: "Write one sentence for audience questions.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "skill", name: "Presentation production", statement: "Introduction, points, examples, conclusion and Q&A readiness." }],
-            steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — introduction introduces topic clearly.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — point 1 with example.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — point 2 with example.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — conclusion summarises main idea.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — conclusion is clear and accurate.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — Q&A sentence invites questions politely.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — language is accurate and appropriate.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — response shows readiness for questions.", marks: 1, markCode: "C" },
+            principles: [
+              {
+                kind: "skill",
+                name: "Presentation production",
+                statement:
+                  "Introduction, points, examples, conclusion and Q&A readiness.",
+              },
             ],
-            finalAnswer: "(a) intro (b) two points+examples (c) conclusion (d) Q&A sentence.",
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — introduction introduces topic clearly.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — point 1 with example.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — point 2 with example.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — conclusion summarises main idea.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — conclusion is clear and accurate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — Q&A sentence invites questions politely.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — language is accurate and appropriate.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — response shows readiness for questions.",
+                marks: 1,
+                markCode: "C",
+              },
+            ],
+            finalAnswer:
+              "(a) intro (b) two points+examples (c) conclusion (d) Q&A sentence.",
             commonErrors: ["Writing a list without structure or examples."],
-            examinerNote: "Presentation should be clear, organised and audience-aware.",
+            examinerNote:
+              "Presentation should be clear, organised and audience-aware.",
           },
         },
         {
@@ -659,10 +1169,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Presentation order", statement: "Conclusion comes after main points." },
+              {
+                kind: "convention",
+                name: "Presentation order",
+                statement: "Conclusion comes after main points.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — conclusion is the final part.", working: "conclusion", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion is the final part.",
+                working: "conclusion",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** Conclusion",
             commonErrors: ["Confusing order of parts."],
@@ -686,10 +1206,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Example signals", statement: "'For example' introduces an example." },
+              {
+                kind: "convention",
+                name: "Example signals",
+                statement: "'For example' introduces an example.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'For example' signals an example.", working: "example", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'For example' signals an example.",
+                working: "example",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(b)** 'For example...'",
             commonErrors: ["Choosing conclusion or greeting phrases."],
@@ -710,13 +1240,28 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation structure", statement: "Identify intro and conclusion parts." },
+              {
+                kind: "skill",
+                name: "Presentation structure",
+                statement: "Identify intro and conclusion parts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — introduction: 'music is part of daily life'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — conclusion: 'everyone should listen to music'.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — introduction: 'music is part of daily life'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion: 'everyone should listen to music'.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Intro: music in daily life; conclusion: everyone should listen.",
+            finalAnswer:
+              "Intro: music in daily life; conclusion: everyone should listen.",
             commonErrors: ["Confusing main point with conclusion."],
             examinerNote: "Both parts needed.",
           },
@@ -734,16 +1279,24 @@ export const lesson21: Lesson = {
           stem: "How many benefits does the speaker list?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "benefits", answer: 3 },
-            ],
+            parts: [{ label: "benefits", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Detail counting", statement: "Count listed main points." },
+              {
+                kind: "skill",
+                name: "Detail counting",
+                statement: "Count listed main points.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — vocabulary, imagination, writing = 3 benefits.", working: "3", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — vocabulary, imagination, writing = 3 benefits.",
+                working: "3",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**3**",
             commonErrors: ["Miscounting the list."],
@@ -765,7 +1318,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Introduction, main points and conclusion" },
-              { id: "b", text: "Introduction and main points, but no conclusion" },
+              {
+                id: "b",
+                text: "Introduction and main points, but no conclusion",
+              },
               { id: "c", text: "Conclusion only" },
               { id: "d", text: "Only an introduction" },
             ],
@@ -773,13 +1329,28 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Structure recognition", statement: "Identify which parts appear." },
+              {
+                kind: "skill",
+                name: "Structure recognition",
+                statement: "Identify which parts appear.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — greeting + 'Today I will talk' = intro; First/Second = main points.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — no conclusion or summary present.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — greeting + 'Today I will talk' = intro; First/Second = main points.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — no conclusion or summary present.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(b)** Introduction and main points, but no conclusion",
+            finalAnswer:
+              "**(b)** Introduction and main points, but no conclusion",
             commonErrors: ["Assuming a conclusion exists."],
             examinerNote: "C2 for (a).",
           },
@@ -798,14 +1369,34 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation improvement", statement: "Clear structure and varied content improve presentations." },
+              {
+                kind: "skill",
+                name: "Presentation improvement",
+                statement:
+                  "Clear structure and varied content improve presentations.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — improvement 1: clearer introduction stating topic and purpose.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — improvement 2: more than one main point or a stronger example.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — improvements are specific.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — improvement 1: clearer introduction stating topic and purpose.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — improvement 2: more than one main point or a stronger example.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion D: Writing — improvements are specific.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Clearer intro + more points/examples or stronger conclusion.",
+            finalAnswer:
+              "Clearer intro + more points/examples or stronger conclusion.",
             commonErrors: ["Vague suggestions like 'speak louder'."],
             examinerNote: "Improvements must target content structure.",
           },
@@ -824,14 +1415,34 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation analysis", statement: "Identify parts and missing elements." },
+              {
+                kind: "skill",
+                name: "Presentation analysis",
+                statement: "Identify parts and missing elements.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — introduction: 'I will explain three ways to save money'.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — main point + example: budget + shopping list ('For instance').", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — missing: third point and conclusion.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — introduction: 'I will explain three ways to save money'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — main point + example: budget + shopping list ('For instance').",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — missing: third point and conclusion.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Intro + budget point with example; missing third point and conclusion.",
+            finalAnswer:
+              "Intro + budget point with example; missing third point and conclusion.",
             commonErrors: ["Missing that the conclusion is absent."],
             examinerNote: "All three observations needed.",
           },
@@ -853,10 +1464,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Delivery tips", statement: "Pause and continue; accuracy over speed." },
+              {
+                kind: "technique",
+                name: "Delivery tips",
+                statement: "Pause and continue; accuracy over speed.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — pause and continue keeps flow.", working: "pause", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — pause and continue keeps flow.",
+                working: "pause",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Pause briefly and continue",
             commonErrors: ["Choosing to stop or apologise excessively."],
@@ -886,11 +1507,26 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation critique", statement: "Weak presentations lack structure, detail and examples." },
+              {
+                kind: "skill",
+                name: "Presentation critique",
+                statement:
+                  "Weak presentations lack structure, detail and examples.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — vague, no structure, no examples or conclusion.", working: "no structure", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — evaluation is accurate.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — vague, no structure, no examples or conclusion.",
+                working: "no structure",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion D: Writing — evaluation is accurate.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** It has no structure, detail or examples",
             commonErrors: ["Not identifying the missing structure."],
@@ -911,16 +1547,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation evaluation", statement: "Effective = clear structure + examples + conclusion." },
+              {
+                kind: "skill",
+                name: "Presentation evaluation",
+                statement:
+                  "Effective = clear structure + examples + conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — clear introduction states topic.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — organised main points (First/Second) with example.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — conclusion summarises ('small actions save water').", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — evaluation is justified and clear.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — clear introduction states topic.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — organised main points (First/Second) with example.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — conclusion summarises ('small actions save water').",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — evaluation is justified and clear.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Effective: clear structure, organised points, concrete example, strong conclusion.",
-            commonErrors: ["Listing features without explaining effectiveness."],
+            finalAnswer:
+              "Effective: clear structure, organised points, concrete example, strong conclusion.",
+            commonErrors: [
+              "Listing features without explaining effectiveness.",
+            ],
             examinerNote: "Must link features to effectiveness.",
           },
         },
@@ -947,10 +1611,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Signposting", statement: "'To sum up' signals conclusion." },
+              {
+                kind: "convention",
+                name: "Signposting",
+                statement: "'To sum up' signals conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'To sum up' marks the conclusion.", working: "conclusion", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'To sum up' marks the conclusion.",
+                working: "conclusion",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** It signals the conclusion or summary",
             commonErrors: ["Confusing it with an example signal."],
@@ -970,24 +1644,70 @@ export const lesson21: Lesson = {
           stem: "Write your presentation outline.",
           parts: [
             { label: "a", prompt: "Write an introduction sentence.", marks: 1 },
-            { label: "b", prompt: "Write two main points with one example each.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Write two main points with one example each.",
+              marks: 2,
+            },
             { label: "c", prompt: "Write a conclusion sentence.", marks: 1 },
-            { label: "d", prompt: "Write one sentence inviting audience questions.", marks: 2 },
+            {
+              label: "d",
+              prompt: "Write one sentence inviting audience questions.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Presentation production", statement: "Intro, points+examples, conclusion, Q&A." },
+              {
+                kind: "skill",
+                name: "Presentation production",
+                statement: "Intro, points+examples, conclusion, Q&A.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — introduction introduces topic.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — point 1 with example.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — point 2 with example.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — conclusion summarises clearly.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion C: Speaking — question invitation is polite.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — language is accurate.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — introduction introduces topic.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — point 1 with example.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion C: Speaking — point 2 with example.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — conclusion summarises clearly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — question invitation is polite.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning: "Criterion D: Writing — language is accurate.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) intro (b) two points+examples (c) conclusion (d) Q&A invitation.",
+            finalAnswer:
+              "(a) intro (b) two points+examples (c) conclusion (d) Q&A invitation.",
             commonErrors: ["Points without examples."],
             examinerNote: "Each main point needs an example.",
           },

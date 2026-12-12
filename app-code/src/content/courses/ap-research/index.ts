@@ -9,7 +9,8 @@ export const apResearch: Course = {
   shortTitle: "AP Research",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Year-long independent research culminating in an academic paper and oral defense — methodological rigor and scholarly communication.",
+  description:
+    "Year-long independent research culminating in an academic paper and oral defense — methodological rigor and scholarly communication.",
   units: [unit1, unit2, unit3],
   ap: { exam: "research" },
 };

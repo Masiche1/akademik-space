@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  energyProfileFigure,
+  graphFigure,
+  ibChemHlBarFigure,
+} from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "chemhl-u1-lesson-1-2",
@@ -48,14 +55,80 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "Across a period",
+            figure: graphFigure({
+              x: [10, 19],
+              y: [0, 1700],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [11, 496],
+                    [12, 738],
+                    [13, 578],
+                    [14, 787],
+                    [15, 1012],
+                    [16, 1000],
+                    [17, 1251],
+                    [18, 1521],
+                  ],
+                  label: "first IE / kJ mol⁻¹",
+                },
+              ],
+              points: [
+                { at: [13, 578], label: "Al dip" },
+                { at: [16, 1000], label: "S dip" },
+              ],
+              caption:
+                "First ionization energies across Period 3: the trend rises overall, with dips at Al (shielded $3p$ electron) and S (paired $3p$ electron repulsion).",
+            }),
             body: "First ionization energy generally increases across a period because nuclear charge increases while electrons are added to the same shell, so shielding stays roughly constant. Two anomalies occur: between Group 2 and Group 13, the $p$ electron is slightly shielded by the paired $s$ electrons and is easier to remove; between Group 15 and Group 16, the $p^4$ configuration contains a paired electron whose mutual repulsion makes it easier to remove than expected.",
           },
           {
             heading: "Down a group",
+            figure: graphFigure({
+              x: [0, 58],
+              y: [0, 600],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [3, 520],
+                    [11, 496],
+                    [19, 419],
+                    [37, 403],
+                    [55, 376],
+                  ],
+                  label: "first IE / kJ mol⁻¹",
+                },
+              ],
+              points: [
+                { at: [3, 520], label: "Li" },
+                { at: [11, 496], label: "Na" },
+                { at: [19, 419], label: "K" },
+                { at: [37, 403], label: "Rb" },
+                { at: [55, 376], label: "Cs" },
+              ],
+              caption:
+                "First ionization energy down Group 1 falls steadily: each element adds a shell, so the outer electron is farther from the nucleus and better shielded.",
+            }),
             body: "First ionization energy decreases down a group because each element adds a new electron shell. Although nuclear charge increases, the outer electrons are farther from the nucleus and more shielded, and these effects dominate. The same reasoning explains why cesium is the most reactive Group 1 metal — its outer electron is the easiest to remove.",
           },
           {
             heading: "Successive ionization energies",
+            figure: ibChemHlBarFigure({
+              bars: [
+                { label: "IE₁", value: 738, note: "738" },
+                { label: "IE₂", value: 1451, note: "1451" },
+                { label: "IE₃", value: 7733, note: "7733" },
+                { label: "IE₄", value: 10540, note: "10540" },
+                { label: "IE₅", value: 13630, note: "13630" },
+                { label: "IE₆", value: 17995, note: "17995" },
+              ],
+              yLabel: "IE / kJ mol⁻¹",
+              xLabel: "successive ionization",
+              caption:
+                "Magnesium successive IEs: a modest rise for the two $3s$ electrons, then a huge jump when the next electron must come from the $n = 2$ shell.",
+            }),
             body: "Removing a second, third or further electron requires progressively more energy because the ion has a higher charge-to-size ratio, pulling remaining electrons closer. A very large jump signals that the next electron comes from a new, inner shell — for example, magnesium's second IE is small but its third is huge because after losing both $3s$ electrons the next electron must come from the $2p$ shell.",
           },
         ],
@@ -79,6 +152,18 @@ export const lesson12: Lesson = {
         workedExample: {
           problem:
             "The first three successive ionization energies of aluminium are $578$, $1817$ and $2745$ kJ mol$^{-1}$, while the fourth is $11580$ kJ mol$^{-1}$. Explain the large jump.",
+          figure: ibChemHlBarFigure({
+            bars: [
+              { label: "IE₁", value: 578, note: "578" },
+              { label: "IE₂", value: 1817, note: "1817" },
+              { label: "IE₃", value: 2745, note: "2745" },
+              { label: "IE₄", value: 11580, note: "11580" },
+            ],
+            yLabel: "IE / kJ mol⁻¹",
+            xLabel: "successive ionization",
+            caption:
+              "Aluminium IEs: three electrons are removed from the $n = 3$ shell before the jump to the tightly bound $n = 2$ shell.",
+          }),
           solution:
             "Aluminium is $[Ne]\\,3s^2 3p^1$. The first three electrons come from the $n=3$ shell ($3s^2 3p^1$). After removing all three, the next electron must come from the $n=2$ shell ($2p^6$), which is much closer to the nucleus — hence the huge jump.",
         },
@@ -181,6 +266,20 @@ export const lesson12: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "The successive ionization energies of phosphorus (kJ mol$^{-1}$) are $1012$, $1907$, $2914$, $4964$, $6274$ and $21270$. Explain the pattern, identifying which electrons are removed at each stage and why the sixth value is so large.",
+          figure: ibChemHlBarFigure({
+            bars: [
+              { label: "IE₁", value: 1012, note: "1012" },
+              { label: "IE₂", value: 1907, note: "1907" },
+              { label: "IE₃", value: 2914, note: "2914" },
+              { label: "IE₄", value: 4964, note: "4964" },
+              { label: "IE₅", value: 6274, note: "6274" },
+              { label: "IE₆", value: 21270, note: "21270" },
+            ],
+            yLabel: "IE / kJ mol⁻¹",
+            xLabel: "successive ionization",
+            caption:
+              "Phosphorus IEs: five $n = 3$ electrons are removed before the huge jump to the $n = 2$ shell.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -365,7 +464,8 @@ export const lesson12: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(b)** Increasing nuclear charge with constant shielding",
+            finalAnswer:
+              "**(b)** Increasing nuclear charge with constant shielding",
             commonErrors: [
               "Claiming atoms get larger across a period — radius actually decreases.",
             ],
@@ -380,9 +480,15 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Sulfur has a smaller atomic radius than phosphorus" },
+              {
+                id: "a",
+                text: "Sulfur has a smaller atomic radius than phosphorus",
+              },
               { id: "b", text: "Phosphorus has no $3p$ electrons" },
-              { id: "c", text: "Sulfur has a lower nuclear charge than phosphorus" },
+              {
+                id: "c",
+                text: "Sulfur has a lower nuclear charge than phosphorus",
+              },
               {
                 id: "d",
                 text: "Sulfur's fourth $3p$ electron is paired in an occupied orbital, so electron-electron repulsion makes it easier to remove",
@@ -412,7 +518,8 @@ export const lesson12: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(d)** Paired-electron repulsion in S's $3p^4$ configuration",
+            finalAnswer:
+              "**(d)** Paired-electron repulsion in S's $3p^4$ configuration",
             commonErrors: [
               "Saying sulfur's IE is higher because of greater nuclear charge — the pairing effect outweighs it.",
             ],
@@ -459,7 +566,8 @@ export const lesson12: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(d)** Shielding of the $3p$ electron by the $3s^2$ pair",
+            finalAnswer:
+              "**(d)** Shielding of the $3p$ electron by the $3s^2$ pair",
             commonErrors: [
               "Attributing the dip to atomic size alone without the subshell-shielding argument.",
             ],
@@ -473,9 +581,7 @@ export const lesson12: Lesson = {
           stem: "An element has first ionization energy $520$ kJ mol$^{-1}$ and second ionization energy $7300$ kJ mol$^{-1}$. How many electrons occupy its outermost shell?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Outer-shell electrons", answer: 1 },
-            ],
+            parts: [{ label: "Outer-shell electrons", answer: 1 }],
           },
           markscheme: {
             principles: [
@@ -511,11 +617,21 @@ export const lesson12: Lesson = {
           paper: "1",
           totalMarks: 3,
           stem: "The first four successive ionization energies of aluminium (kJ mol$^{-1}$) are $578$, $1817$, $2745$ and $11580$. How many electrons are removed from the $n = 3$ shell before the large jump?",
+          figure: ibChemHlBarFigure({
+            bars: [
+              { label: "IE₁", value: 578, note: "578" },
+              { label: "IE₂", value: 1817, note: "1817" },
+              { label: "IE₃", value: 2745, note: "2745" },
+              { label: "IE₄", value: 11580, note: "11580" },
+            ],
+            yLabel: "IE / kJ mol⁻¹",
+            xLabel: "successive ionization",
+            caption:
+              "The jump between IE₃ and IE₄ marks the boundary of the $n = 3$ shell.",
+          }),
           response: {
             type: "numeric",
-            parts: [
-              { label: "Electrons removed", answer: 3 },
-            ],
+            parts: [{ label: "Electrons removed", answer: 3 }],
           },
           markscheme: {
             principles: [
@@ -559,9 +675,7 @@ export const lesson12: Lesson = {
           stem: "The first three successive ionization energies of element Y are $590$, $1145$ and $7733$ kJ mol$^{-1}$. Identify the number of valence electrons and suggest the identity of Y.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Valence electrons", answer: 2 },
-            ],
+            parts: [{ label: "Valence electrons", answer: 2 }],
           },
           markscheme: {
             principles: [
@@ -615,9 +729,7 @@ export const lesson12: Lesson = {
           stem: "How many electrons are in the outermost shell of a phosphorus atom ($[Ne]\\,3s^2 3p^3$)?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Outermost-shell electrons", answer: 5 },
-            ],
+            parts: [{ label: "Outermost-shell electrons", answer: 5 }],
           },
           markscheme: {
             principles: [
@@ -817,7 +929,7 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer:
-                  "Two $3s$ electrons are removed with rising IEs; the third comes from the tightly bound $n=2$ shell, causing the large jump.",
+              "Two $3s$ electrons are removed with rising IEs; the third comes from the tightly bound $n=2$ shell, causing the large jump.",
             commonErrors: [
               "Saying all twelve electrons are removed from the same shell.",
             ],
@@ -997,14 +1109,69 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "What electron affinity measures",
+            figure: energyProfileFigure({
+              exo: true,
+              reactantsLabel: "$X(g) + e^-$",
+              productsLabel: "$X^-(g)$",
+              caption:
+                "Electron affinity: a gaseous atom gaining an electron is exothermic for most non-metals — the added electron is attracted to the nucleus.",
+            }),
             body: "Electron affinity is the enthalpy change when a gaseous atom gains an electron: $X(g) + e^- \\to X^-(g)$. For most non-metals this is exothermic (energy released as the added electron is attracted to the nucleus). Halogens have the most exothermic electron affinities because they are one electron short of a stable noble-gas configuration. Adding a second electron is always endothermic — the extra electron is repelled by the negative ion already formed.",
           },
           {
             heading: "Trends",
+            figure: graphFigure({
+              x: [5, 58],
+              y: [0, 400],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [9, 328],
+                    [17, 349],
+                    [35, 324],
+                    [53, 295],
+                  ],
+                  label: "1st EA magnitude / kJ mol⁻¹",
+                },
+              ],
+              points: [
+                { at: [9, 328], label: "F" },
+                { at: [17, 349], label: "Cl" },
+                { at: [35, 324], label: "Br" },
+                { at: [53, 295], label: "I" },
+              ],
+              caption:
+                "First electron affinity magnitudes of the halogens: chlorine is the most exothermic; fluorine is anomalously low because its small size repels the added electron.",
+            }),
             body: "Across a period electron affinity generally becomes more exothermic (left to right) as nuclear charge increases and atoms approach a stable configuration. Down a group it becomes less exothermic as the added electron enters a higher, more shielded shell — though fluorine is anomalously less exothermic than chlorine because its small size causes strong electron-electron repulsion in the crowded $2p$ subshell.",
           },
           {
             heading: "Reactivity links",
+            figure: compareTables(
+              {
+                title: "Metal (e.g. Na)",
+                columns: ["Quantity", "Value / tendency"],
+                rows: [
+                  ["First IE", "$496$ kJ mol$^{-1}$ — low, easy to lose $e^-$"],
+                  ["Electron affinity", "endothermic — does not want $e^-$"],
+                  ["Result", "forms cations; strong reducing agent"],
+                ],
+              },
+              {
+                title: "Non-metal (e.g. Cl)",
+                columns: ["Quantity", "Value / tendency"],
+                rows: [
+                  ["First IE", "$1251$ kJ mol$^{-1}$ — high, hard to lose $e^-$"],
+                  ["Electron affinity", "$-349$ kJ mol$^{-1}$ — exothermic"],
+                  ["Result", "forms anions; strong oxidising agent"],
+                ],
+              },
+              {
+                caption:
+                  "Reactivity: low IE + endothermic EA → metal; high IE + exothermic EA → non-metal.",
+              },
+            ),
             body: "An element's chemical reactivity depends on how easily it loses or gains electrons. Low first ionization energy plus low electron affinity (endothermic) → strong reducing metal (Group 1). High electron affinity plus high ionization energy → strong oxidising non-metal (Group 17). The combination of IE and EA determines whether an element forms cations or anions, and hence ionic vs covalent bonding character.",
           },
         ],
@@ -1028,6 +1195,30 @@ export const lesson12: Lesson = {
         workedExample: {
           problem:
             "Explain why sodium reacts violently with chlorine but magnesium reacts only moderately with oxygen, in terms of ionization energy and electron affinity.",
+          figure: compareTables(
+            {
+              title: "Na → Na⁺",
+              columns: ["Quantity", "Value"],
+              rows: [
+                ["First IE", "$496$ kJ mol$^{-1}$ — very easy to lose $e^-$"],
+                ["Partner EA (Cl)", "$-349$ kJ mol$^{-1}$ — very favourable gain"],
+                ["Result", "electron transfer is highly exothermic → violent"],
+              ],
+            },
+            {
+              title: "Mg → Mg²⁺",
+              columns: ["Quantity", "Value"],
+              rows: [
+                ["First IE", "$738$ kJ mol$^{-1}$"],
+                ["Second IE", "$1451$ kJ mol$^{-1}$ — two electrons to remove"],
+                ["Result", "weaker reducing agent → moderate reaction"],
+              ],
+            },
+            {
+              caption:
+                "Na's single low IE and Cl's high EA make electron transfer extremely favourable; Mg must lose two electrons at higher cost.",
+            },
+          ),
           solution:
             "Na has a very low first IE (easy to form Na$^+$) and Cl has a very high EA (easy to form Cl$^-$), so electron transfer is extremely favourable — a violent redox reaction. Mg has a higher IE (two electrons to remove) so it is a weaker reducing agent and reacts more moderately.",
         },
@@ -1330,7 +1521,10 @@ export const lesson12: Lesson = {
                 text: "Fluorine's small atomic radius causes strong electron-electron repulsion in the crowded $2p$ subshell",
               },
               { id: "c", text: "Fluorine cannot form negative ions" },
-              { id: "d", text: "Fluorine has a lower nuclear charge than chlorine" },
+              {
+                id: "d",
+                text: "Fluorine has a lower nuclear charge than chlorine",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -1356,7 +1550,8 @@ export const lesson12: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(b)** Electron-electron repulsion in the small fluorine atom",
+            finalAnswer:
+              "**(b)** Electron-electron repulsion in the small fluorine atom",
             commonErrors: [
               "Assuming the trend down a group is perfectly smooth — fluorine is the classic exception.",
             ],
@@ -1371,12 +1566,18 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The second electron enters a completely empty shell" },
+              {
+                id: "a",
+                text: "The second electron enters a completely empty shell",
+              },
               {
                 id: "b",
                 text: "The second electron is repelled by the negative charge already on the ion",
               },
-              { id: "c", text: "Electron affinity only applies to the first electron" },
+              {
+                id: "c",
+                text: "Electron affinity only applies to the first electron",
+              },
               { id: "d", text: "The nucleus has no charge left" },
             ],
             correctChoiceId: "b",
@@ -1417,9 +1618,7 @@ export const lesson12: Lesson = {
           stem: "The first electron affinity of chlorine is $-349$ kJ mol$^{-1}$. Calculate the energy released, in kJ, when $2.0$ mol of gaseous chlorine atoms each gain one electron.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Energy released", answer: 698 },
-            ],
+            parts: [{ label: "Energy released", answer: 698 }],
           },
           markscheme: {
             principles: [
@@ -1462,11 +1661,21 @@ export const lesson12: Lesson = {
           paper: "2",
           totalMarks: 4,
           stem: "The first electron affinity of oxygen is $-141$ kJ mol$^{-1}$ and the second is $+844$ kJ mol$^{-1}$. Calculate the overall enthalpy change for $O(g) + 2e^- \\to O^{2-}(g)$ per mole of oxygen atoms.",
+          figure: acctTable(
+            ["Step", "ΔH / kJ mol⁻¹"],
+            [
+              ["$O(g) + e^- \\to O^-(g)$", "$-141$"],
+              ["$O^-(g) + e^- \\to O^{2-}(g)$", "$+844$"],
+            ],
+            {
+              title: "Successive electron affinities of oxygen",
+              caption:
+                "The first electron is gained exothermically; the second must overcome repulsion from the existing negative ion.",
+            },
+          ),
           response: {
             type: "numeric",
-            parts: [
-              { label: "Overall enthalpy change", answer: 703 },
-            ],
+            parts: [{ label: "Overall enthalpy change", answer: 703 }],
           },
           markscheme: {
             principles: [
@@ -1486,8 +1695,7 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "The net change is endothermic.",
+                reasoning: "The net change is endothermic.",
                 working: "+703 \\text{ kJ mol}^{-1}",
                 marks: 1,
                 markCode: "M",
@@ -1518,9 +1726,7 @@ export const lesson12: Lesson = {
           stem: "The electron affinity of element Z is $+120$ kJ mol$^{-1}$ (endothermic). Calculate the enthalpy change, in kJ, when $0.25$ mol of gaseous Z atoms each gain one electron.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Enthalpy change", answer: 30 },
-            ],
+            parts: [{ label: "Enthalpy change", answer: 30 }],
           },
           markscheme: {
             principles: [
@@ -1564,9 +1770,7 @@ export const lesson12: Lesson = {
           stem: "How many electrons must a chlorine atom gain to achieve a stable noble-gas electron configuration?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Electrons gained", answer: 1 },
-            ],
+            parts: [{ label: "Electrons gained", answer: 1 }],
           },
           markscheme: {
             principles: [
@@ -1748,8 +1952,7 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "S's first EA is exothermic — energy is released.",
+                reasoning: "S's first EA is exothermic — energy is released.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1760,14 +1963,12 @@ export const lesson12: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Ar's first EA is endothermic.",
+                reasoning: "Ar's first EA is endothermic.",
                 marks: 1,
                 markCode: "B",
               },
             ],
-            finalAnswer:
-              "Na: endothermic; S: exothermic; Ar: endothermic.",
+            finalAnswer: "Na: endothermic; S: exothermic; Ar: endothermic.",
             commonErrors: [
               "Assuming every atom releases energy on gaining an electron.",
             ],
@@ -1933,6 +2134,66 @@ export const lesson12: Lesson = {
               "EA weakens down the group as the added electron is farther and more shielded, so oxidising power decreases F $>$ Cl $>$ Br $>$ I.",
             commonErrors: [
               "Confusing oxidising power with reactivity of metals — halogens are non-metals that gain electrons.",
+            ],
+          },
+        },
+        {
+          id: "chemhl-u1-ea-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The table shows the first electron affinities of the halogens. Calculate the total energy released, in kJ, when $0.50$ mol of gaseous F atoms and $1.0$ mol of gaseous Cl atoms each gain one electron.",
+          figure: acctTable(
+            ["Halogen", "1st electron affinity / kJ mol⁻¹"],
+            [
+              ["F", "$-328$"],
+              ["Cl", "$-349$"],
+              ["Br", "$-324$"],
+              ["I", "$-295$"],
+            ],
+            {
+              title: "First electron affinities of the halogens",
+              caption:
+                "Negative values mean the process is exothermic — energy is released when each atom gains one electron.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Energy released", answer: 513 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Scaling electron affinity",
+                statement:
+                  "Energy released per mole equals the magnitude of the electron affinity; multiply by the amount of substance.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Scale each molar electron affinity by its amount of substance and add the released energies.",
+                working: "0.50 \\times 328 + 1.0 \\times 349",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the sum of released energies.",
+                working: "164 + 349",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer is $513$ kJ released.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$513$ kJ released",
+            commonErrors: [
+              "Keeping the negative sign — electron affinity is negative (exothermic) but the energy RELEASED is positive.",
+              "Using the second electron affinity values instead of the first.",
             ],
           },
         },

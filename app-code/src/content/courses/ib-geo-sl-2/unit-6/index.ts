@@ -8,6 +8,7 @@ export const unit6: Unit = {
   id: "geo-u6",
   code: "6",
   title: "Health and Medical Geography",
-  description: "Disease patterns and epidemiology, health systems, access and inequalities, medical tourism and pandemics — plus the core 'global change' topic of population, climate and resource security.",
+  description:
+    "Disease patterns and epidemiology, health systems, access and inequalities, medical tourism and pandemics — plus the core 'global change' topic of population, climate and resource security.",
   lessons: [lesson61, lesson62, lesson63, lesson64],
 };

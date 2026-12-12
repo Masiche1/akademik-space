@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "geo-u4",
   code: "4",
   title: "Circles",
-  description: "Explore circle geometry through arc, chord, and angle relationships; tangent and secant theorems; segment-length products; arc length and sector area; and coordinate equations of circles.",
+  description:
+    "Explore circle geometry through arc, chord, and angle relationships; tangent and secant theorems; segment-length products; arc length and sector area; and coordinate equations of circles.",
   lessons: [lesson41, lesson42, lesson43],
 };

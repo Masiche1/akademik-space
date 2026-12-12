@@ -316,7 +316,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Differences in infrastructure and connectivity" },
+              {
+                id: "a",
+                text: "Differences in infrastructure and connectivity",
+              },
               { id: "b", text: "Differences in internet content" },
               { id: "c", text: "The cost of mobile phones" },
               { id: "d", text: "Differences in skills only" },
@@ -355,8 +358,7 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "(80 - 36) / 80 x 100 = 44/80 x 100 = 55%.",
+                reasoning: "(80 - 36) / 80 x 100 = 44/80 x 100 = 55%.",
                 marks: 1,
                 markCode: "A",
               },
@@ -383,7 +385,11 @@ export const lesson42: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "250 - 150 = 100 households.", marks: 1, markCode: "A" },
+              {
+                reasoning: "250 - 150 = 100 households.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "100",
             commonErrors: ["Subtracting from wrong number."],
@@ -409,7 +415,11 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Health impact", statement: "Access inequality." },
+              {
+                kind: "fact",
+                name: "Health impact",
+                statement: "Access inequality.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(b)** Reduced telemedicine access",
@@ -436,7 +446,11 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "COVID impact", statement: "Learning gap." },
+              {
+                kind: "fact",
+                name: "COVID impact",
+                statement: "Learning gap.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(a)** Students without access",
@@ -763,7 +777,10 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "-1 to 1" },
               { id: "b", text: "0 to 100" },
-              { id: "c", text: "0 (perfect equality) to 1 (perfect inequality)" },
+              {
+                id: "c",
+                text: "0 (perfect equality) to 1 (perfect inequality)",
+              },
               { id: "d", text: "0 to 10" },
             ],
             correctChoiceId: "c",
@@ -848,8 +865,7 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Increase = $500; 500/2000 x 100 = 25%.",
+                reasoning: "Increase = $500; 500/2000 x 100 = 25%.",
                 marks: 1,
                 markCode: "A",
               },

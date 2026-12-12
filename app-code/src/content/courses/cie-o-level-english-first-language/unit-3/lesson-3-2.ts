@@ -9,8 +9,14 @@ export const lesson132: Lesson = {
   vocabulary: [
     { term: "Protagonist", definition: "Main character driving plot." },
     { term: "Antagonist", definition: "Character opposing protagonist." },
-    { term: "Stock character", definition: "Type character representing category." },
-    { term: "Character foil", definition: "Character highlighting another's traits." },
+    {
+      term: "Stock character",
+      definition: "Type character representing category.",
+    },
+    {
+      term: "Character foil",
+      definition: "Character highlighting another's traits.",
+    },
     { term: "Dynamic character", definition: "Character who changes." },
     { term: "Static character", definition: "Character who doesn't change." },
   ],
@@ -35,11 +41,16 @@ export const lesson132: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Character types", statement: "Protagonist+antagonist+stock+foil+dynamic/static=character analysis." },
+          {
+            name: "Character types",
+            statement:
+              "Protagonist+antagonist+stock+foil+dynamic/static=character analysis.",
+          },
         ],
         workedExample: {
           problem: "Character contrasts with protagonist's weakness.",
-          solution: "Foil character — contrast highlights protagonist's traits. Analyse relationship, not just individual.",
+          solution:
+            "Foil character — contrast highlights protagonist's traits. Analyse relationship, not just individual.",
         },
       },
       questions: [
@@ -60,10 +71,20 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Foil", statement: "Character contrasting with another to highlight traits." },
+              {
+                kind: "definition",
+                name: "Foil",
+                statement:
+                  "Character contrasting with another to highlight traits.",
+              },
             ],
             steps: [
-              { reasoning: "Foil = contrast highlights.", working: "contrast", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Foil = contrast highlights.",
+                working: "contrast",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Contrasts to highlight another",
             commonErrors: ["Choosing (b) — that's protagonist."],
@@ -77,10 +98,19 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Dynamic character", statement: "Character who changes/develops through play." },
+              {
+                kind: "definition",
+                name: "Dynamic character",
+                statement: "Character who changes/develops through play.",
+              },
             ],
             steps: [
-              { reasoning: "Changes through play.", working: "changes", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Changes through play.",
+                working: "changes",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Character who changes/develops through the play.",
@@ -95,15 +125,35 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Foil function", statement: "Contrast highlights traits — brave vs cowardly." },
+              {
+                kind: "skill",
+                name: "Foil function",
+                statement: "Contrast highlights traits — brave vs cowardly.",
+              },
             ],
             steps: [
-              { reasoning: "Contrast makes traits visible.", working: "contrast", marks: 1, markCode: "AO2" },
-              { reasoning: "Differences emphasise characteristics.", working: "emphasise", marks: 1, markCode: "AO2" },
-              { reasoning: "Analysing relationship reveals meaning.", working: "relationship", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Contrast makes traits visible.",
+                working: "contrast",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Differences emphasise characteristics.",
+                working: "emphasise",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Analysing relationship reveals meaning.",
+                working: "relationship",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Contrast highlights traits; relationship reveals meaning.",
+            finalAnswer:
+              "Contrast highlights traits; relationship reveals meaning.",
             commonErrors: ["Analysing characters in isolation."],
           },
         },
@@ -121,28 +171,93 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Characters", statement: "Foil, dynamic/static, function, types." },
+              {
+                kind: "skill",
+                name: "Characters",
+                statement: "Foil, dynamic/static, function, types.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Contrast highlights traits.", working: "foil", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Dynamic=changes; static=unchanging.", working: "dynamic/static", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Contrast highlights traits.",
+                working: "foil",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Dynamic=changes; static=unchanging.",
+                working: "dynamic/static",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Contrast highlights; relationship reveals meaning.", working: "function", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple aspects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Contrast highlights; relationship reveals meaning.",
+                working: "function",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple aspects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Protagonist, antagonist, stock, foil, dynamic, static.", working: "types", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Protagonist, antagonist, stock, foil, dynamic, static.",
+                working: "types",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) contrast (b) changes vs static (c) highlight traits (d) protagonist/antagonist/stock/foil",
+            finalAnswer:
+              "(a) contrast (b) changes vs static (c) highlight traits (d) protagonist/antagonist/stock/foil",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Function clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Types listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Function clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Types listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing character relationships."],
@@ -165,10 +280,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Protagonist", statement: "Main character who drives the action." },
+              {
+                kind: "definition",
+                name: "Protagonist",
+                statement: "Main character who drives the action.",
+              },
             ],
             steps: [
-              { reasoning: "Protagonist = main driver.", working: "main", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Protagonist = main driver.",
+                working: "main",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** The main character driving the plot",
             commonErrors: ["Choosing (b) — that's antagonist."],
@@ -182,14 +306,26 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Antagonist", statement: "Creates obstacles opposing the protagonist." },
+              {
+                kind: "convention",
+                name: "Antagonist",
+                statement: "Creates obstacles opposing the protagonist.",
+              },
             ],
             steps: [
-              { reasoning: "Antagonist = obstacles.", working: "obstacles", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Antagonist = obstacles.",
+                working: "obstacles",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Creates obstacles that oppose the protagonist's goals.",
-            commonErrors: ["Antagonist as always 'evil' — can be circumstance."],
+            finalAnswer:
+              "Creates obstacles that oppose the protagonist's goals.",
+            commonErrors: [
+              "Antagonist as always 'evil' — can be circumstance.",
+            ],
           },
         },
         {
@@ -209,10 +345,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stock character", statement: "Represents a type — the fool, the hero." },
+              {
+                kind: "definition",
+                name: "Stock character",
+                statement: "Represents a type — the fool, the hero.",
+              },
             ],
             steps: [
-              { reasoning: "Stock = type.", working: "type", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Stock = type.",
+                working: "type",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Represents a familiar type or category",
             commonErrors: ["Confusing with foil."],
@@ -226,13 +371,23 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Dynamic vs static", statement: "Change shows development; stasis shows rigidity." },
+              {
+                kind: "convention",
+                name: "Dynamic vs static",
+                statement: "Change shows development; stasis shows rigidity.",
+              },
             ],
             steps: [
-              { reasoning: "Change = development.", working: "development", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Change = development.",
+                working: "development",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Change shows development; stasis can show rigidity or strength.",
+            finalAnswer:
+              "Change shows development; stasis can show rigidity or strength.",
             commonErrors: ["Assuming all characters should change."],
           },
         },
@@ -244,12 +399,31 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Relationships and theme", statement: "Interactions embody ideas — power, trust, loyalty." },
+              {
+                kind: "skill",
+                name: "Relationships and theme",
+                statement: "Interactions embody ideas — power, trust, loyalty.",
+              },
             ],
             steps: [
-              { reasoning: "Relationships embody themes.", working: "embody", marks: 1, markCode: "AO2" },
-              { reasoning: "Conflict between characters = thematic conflict.", working: "conflict", marks: 1, markCode: "AO2" },
-              { reasoning: "Foils/alliances highlight values.", working: "values", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Relationships embody themes.",
+                working: "embody",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Conflict between characters = thematic conflict.",
+                working: "conflict",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Foils/alliances highlight values.",
+                working: "values",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Relationships embody+conflict=thematic ideas.",
@@ -273,10 +447,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Static", statement: "Character who does not change." },
+              {
+                kind: "definition",
+                name: "Static",
+                statement: "Character who does not change.",
+              },
             ],
             steps: [
-              { reasoning: "Static = unchanged.", working: "unchanged", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Static = unchanged.",
+                working: "unchanged",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Static",
             commonErrors: ["Confusing static with dynamic."],
@@ -290,13 +473,23 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Tragic fall", statement: "Reveals flaw, fate, or moral weakness." },
+              {
+                kind: "convention",
+                name: "Tragic fall",
+                statement: "Reveals flaw, fate, or moral weakness.",
+              },
             ],
             steps: [
-              { reasoning: "Fall reveals flaw/fate.", working: "flaw", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Fall reveals flaw/fate.",
+                working: "flaw",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Reveals flaw, fate or moral weakness leading to downfall.",
+            finalAnswer:
+              "Reveals flaw, fate or moral weakness leading to downfall.",
             commonErrors: ["Fall as random rather than caused."],
           },
         },
@@ -317,10 +510,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Foil", statement: "Contrasts to highlight traits." },
+              {
+                kind: "definition",
+                name: "Foil",
+                statement: "Contrasts to highlight traits.",
+              },
             ],
             steps: [
-              { reasoning: "Foil = contrast.", working: "contrast", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Foil = contrast.",
+                working: "contrast",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Contrast and highlight another's traits",
             commonErrors: ["Analysing foil in isolation."],
@@ -334,12 +536,31 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Choices", statement: "Decisions create events and reveal values." },
+              {
+                kind: "skill",
+                name: "Choices",
+                statement: "Decisions create events and reveal values.",
+              },
             ],
             steps: [
-              { reasoning: "Choices create plot events.", working: "events", marks: 1, markCode: "AO2" },
-              { reasoning: "Choices reveal character values.", working: "values", marks: 1, markCode: "AO2" },
-              { reasoning: "Values connect to theme.", working: "theme", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Choices create plot events.",
+                working: "events",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Choices reveal character values.",
+                working: "values",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Values connect to theme.",
+                working: "theme",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Choices→events+values→theme.",
@@ -363,10 +584,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Protagonist/antagonist", statement: "Driver vs obstructer of goals." },
+              {
+                kind: "convention",
+                name: "Protagonist/antagonist",
+                statement: "Driver vs obstructer of goals.",
+              },
             ],
             steps: [
-              { reasoning: "Driver vs obstructer.", working: "roles", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Driver vs obstructer.",
+                working: "roles",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Driver and obstructer",
             commonErrors: ["Antagonist always human villain."],
@@ -380,13 +610,23 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Character relationships", statement: "Relationships reveal meaning individuals can't." },
+              {
+                kind: "skill",
+                name: "Character relationships",
+                statement: "Relationships reveal meaning individuals can't.",
+              },
             ],
             steps: [
-              { reasoning: "Relationships add meaning.", working: "relationships", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Relationships add meaning.",
+                working: "relationships",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Relationships, foils and conflicts reveal deeper meaning.",
+            finalAnswer:
+              "Relationships, foils and conflicts reveal deeper meaning.",
             commonErrors: ["Isolated character study."],
           },
         },
@@ -404,28 +644,93 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Characters", statement: "Foil, dynamic/static, function, types." },
+              {
+                kind: "skill",
+                name: "Characters",
+                statement: "Foil, dynamic/static, function, types.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Contrast highlights traits.", working: "foil", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Dynamic=changes; static=unchanging.", working: "dynamic/static", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Contrast highlights traits.",
+                working: "foil",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Dynamic=changes; static=unchanging.",
+                working: "dynamic/static",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Contrast highlights; relationship reveals meaning.", working: "function", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple aspects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Contrast highlights; relationship reveals meaning.",
+                working: "function",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple aspects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Protagonist, antagonist, stock, foil, dynamic, static.", working: "types", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Multiple valid.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Protagonist, antagonist, stock, foil, dynamic, static.",
+                working: "types",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple valid.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) contrast (b) changes vs static (c) highlight traits (d) protagonist/antagonist/foil",
+            finalAnswer:
+              "(a) contrast (b) changes vs static (c) highlight traits (d) protagonist/antagonist/foil",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Function clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Types listed.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Function clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Types listed.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "Few.", part: "d" },
             ],
             commonErrors: ["Missing character relationships."],
@@ -453,11 +758,16 @@ export const lesson132: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Dialogue", statement: "Surface+subtext+speech patterns+power dynamics=reveal character." },
+          {
+            name: "Dialogue",
+            statement:
+              "Surface+subtext+speech patterns+power dynamics=reveal character.",
+          },
         ],
         workedExample: {
           problem: "Character says 'whatever you say' while rolling eyes.",
-          solution: "Subtext — agreement is sarcastic; stage direction reveals true attitude.",
+          solution:
+            "Subtext — agreement is sarcastic; stage direction reveals true attitude.",
         },
       },
       questions: [
@@ -478,10 +788,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subtext", statement: "Implied meaning beneath surface dialogue." },
+              {
+                kind: "definition",
+                name: "Subtext",
+                statement: "Implied meaning beneath surface dialogue.",
+              },
             ],
             steps: [
-              { reasoning: "Subtext = implied.", working: "implied", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Subtext = implied.",
+                working: "implied",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Implied meaning beneath words",
             commonErrors: ["Choosing (c) — that's direction."],
@@ -495,13 +814,24 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Speech patterns", statement: "Vocabulary, length, interruptions, pauses reveal state." },
+              {
+                kind: "convention",
+                name: "Speech patterns",
+                statement:
+                  "Vocabulary, length, interruptions, pauses reveal state.",
+              },
             ],
             steps: [
-              { reasoning: "Patterns show education/confidence/state.", working: "patterns", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Patterns show education/confidence/state.",
+                working: "patterns",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Vocabulary, length, interruptions, pauses reveal character state.",
+            finalAnswer:
+              "Vocabulary, length, interruptions, pauses reveal character state.",
             commonErrors: ["Only surface meaning."],
           },
         },
@@ -513,15 +843,36 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Power in dialogue", statement: "Who controls, interrupts, stays silent reveals relationships." },
+              {
+                kind: "skill",
+                name: "Power in dialogue",
+                statement:
+                  "Who controls, interrupts, stays silent reveals relationships.",
+              },
             ],
             steps: [
-              { reasoning: "Who controls conversation shows power.", working: "controls", marks: 1, markCode: "AO2" },
-              { reasoning: "Interruptions show dominance/aggression.", working: "interruptions", marks: 1, markCode: "AO2" },
-              { reasoning: "Silence can show power or submission.", working: "silence", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Who controls conversation shows power.",
+                working: "controls",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Interruptions show dominance/aggression.",
+                working: "interruptions",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Silence can show power or submission.",
+                working: "silence",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Controls+interruptions+silence=reveal power dynamics.",
+            finalAnswer:
+              "Controls+interruptions+silence=reveal power dynamics.",
             commonErrors: ["Missing power dynamics in dialogue."],
           },
         },
@@ -539,29 +890,99 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dialogue", statement: "Subtext, patterns, power, surface/subtext." },
+              {
+                kind: "skill",
+                name: "Dialogue",
+                statement: "Subtext, patterns, power, surface/subtext.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Implied meaning beneath words.", working: "subtext", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Vocabulary, length, interruptions, pauses.", working: "patterns", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Implied meaning beneath words.",
+                working: "subtext",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Vocabulary, length, interruptions, pauses.",
+                working: "patterns",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Controls, interruptions, silence reveal power.", working: "power", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Controls, interruptions, silence reveal power.",
+                working: "power",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Surface=what's said; subtext=what's meant — analyse both.", working: "levels", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Both levels.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Surface=what's said; subtext=what's meant — analyse both.",
+                working: "levels",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Both levels.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) implied (b) patterns (c) controls+interruptions+silence (d) surface vs subtext",
+            finalAnswer:
+              "(a) implied (b) patterns (c) controls+interruptions+silence (d) surface vs subtext",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Power clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Levels clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Power clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Levels clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Only surface dialogue — miss subtext."],
           },
@@ -583,10 +1004,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Interruptions", statement: "Signal dominance, aggression or conflict." },
+              {
+                kind: "convention",
+                name: "Interruptions",
+                statement: "Signal dominance, aggression or conflict.",
+              },
             ],
             steps: [
-              { reasoning: "Interruptions = dominance.", working: "dominance", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Interruptions = dominance.",
+                working: "dominance",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Dominance or conflict",
             commonErrors: ["Treating interruptions as neutral."],
@@ -600,10 +1030,19 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Pauses", statement: "Create suspense, hesitation, emphasis." },
+              {
+                kind: "convention",
+                name: "Pauses",
+                statement: "Create suspense, hesitation, emphasis.",
+              },
             ],
             steps: [
-              { reasoning: "Pauses add tension/emphasis.", working: "tension", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Pauses add tension/emphasis.",
+                working: "tension",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Create suspense, hesitation and emphasis.",
@@ -627,10 +1066,20 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sentence length", statement: "Short sentences signal agitation; long suggest reflection." },
+              {
+                kind: "convention",
+                name: "Sentence length",
+                statement:
+                  "Short sentences signal agitation; long suggest reflection.",
+              },
             ],
             steps: [
-              { reasoning: "Short = agitation.", working: "agitation", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Short = agitation.",
+                working: "agitation",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Tension or agitation",
             commonErrors: ["Ignoring sentence rhythm."],
@@ -644,10 +1093,19 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Silence", statement: "Conveys emotion, power, or what cannot be said." },
+              {
+                kind: "skill",
+                name: "Silence",
+                statement: "Conveys emotion, power, or what cannot be said.",
+              },
             ],
             steps: [
-              { reasoning: "Silence conveys emotion/power.", working: "conveys", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Silence conveys emotion/power.",
+                working: "conveys",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Conveys emotion, power or the unsayable.",
@@ -662,12 +1120,32 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Power shifts", statement: "Topic control, interruptions, silence track dominance." },
+              {
+                kind: "skill",
+                name: "Power shifts",
+                statement:
+                  "Topic control, interruptions, silence track dominance.",
+              },
             ],
             steps: [
-              { reasoning: "Topic control = power.", working: "topic", marks: 1, markCode: "AO2" },
-              { reasoning: "Interruptions assert dominance.", working: "interrupt", marks: 1, markCode: "AO2" },
-              { reasoning: "Silence can be power or submission.", working: "silence", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Topic control = power.",
+                working: "topic",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Interruptions assert dominance.",
+                working: "interrupt",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Silence can be power or submission.",
+                working: "silence",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Shifts clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Topic+interruptions+silence=power shifts.",
@@ -691,10 +1169,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Subtext", statement: "Surface words vs implied attitude." },
+              {
+                kind: "convention",
+                name: "Subtext",
+                statement: "Surface words vs implied attitude.",
+              },
             ],
             steps: [
-              { reasoning: "Words vs stage direction = subtext.", working: "subtext", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Words vs stage direction = subtext.",
+                working: "subtext",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Sarcasm and subtext",
             commonErrors: ["Taking words literally."],
@@ -708,10 +1195,19 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Dialect", statement: "Reveals background, class, region, informality." },
+              {
+                kind: "convention",
+                name: "Dialect",
+                statement: "Reveals background, class, region, informality.",
+              },
             ],
             steps: [
-              { reasoning: "Dialect reveals background.", working: "background", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Dialect reveals background.",
+                working: "background",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Reveals background, class, region and informality.",
@@ -735,10 +1231,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Conversation control", statement: "Topic-setting and interruptions show control." },
+              {
+                kind: "convention",
+                name: "Conversation control",
+                statement: "Topic-setting and interruptions show control.",
+              },
             ],
             steps: [
-              { reasoning: "Topic+interruptions.", working: "control", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Topic+interruptions.",
+                working: "control",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Topic-setting and interruptions",
             commonErrors: ["Only listening to content, not control."],
@@ -752,15 +1257,36 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Changing speech", statement: "Shifts in register/patterns track development or pressure." },
+              {
+                kind: "skill",
+                name: "Changing speech",
+                statement:
+                  "Shifts in register/patterns track development or pressure.",
+              },
             ],
             steps: [
-              { reasoning: "Changes track character development.", working: "development", marks: 1, markCode: "AO2" },
-              { reasoning: "Register shifts show status/emotion.", working: "register", marks: 1, markCode: "AO2" },
-              { reasoning: "Pressure/conflict alters patterns.", working: "pressure", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Changes track character development.",
+                working: "development",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Register shifts show status/emotion.",
+                working: "register",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Pressure/conflict alters patterns.",
+                working: "pressure",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Development+register shifts+pressure=changing speech.",
+            finalAnswer:
+              "Development+register shifts+pressure=changing speech.",
             commonErrors: ["Assuming speech stays constant."],
           },
         },
@@ -781,10 +1307,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Subtext", statement: "Implied meaning beneath surface words." },
+              {
+                kind: "definition",
+                name: "Subtext",
+                statement: "Implied meaning beneath surface words.",
+              },
             ],
             steps: [
-              { reasoning: "Subtext = implied.", working: "implied", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Subtext = implied.",
+                working: "implied",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** Implied meaning beneath the words",
             commonErrors: ["Confusing with stage directions."],
@@ -798,13 +1333,23 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Directions + dialogue", statement: "Directions reveal true tone/intent." },
+              {
+                kind: "convention",
+                name: "Directions + dialogue",
+                statement: "Directions reveal true tone/intent.",
+              },
             ],
             steps: [
-              { reasoning: "Directions reveal intent.", working: "intent", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Directions reveal intent.",
+                working: "intent",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "They reveal tone, emotion and true intent behind words.",
+            finalAnswer:
+              "They reveal tone, emotion and true intent behind words.",
             commonErrors: ["Dialogue without directions = incomplete."],
           },
         },
@@ -822,29 +1367,98 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Dialogue", statement: "Subtext, patterns, power, levels." },
+              {
+                kind: "skill",
+                name: "Dialogue",
+                statement: "Subtext, patterns, power, levels.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Implied meaning beneath words.", working: "subtext", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Vocabulary, length, interruptions, pauses.", working: "patterns", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Implied meaning beneath words.",
+                working: "subtext",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Vocabulary, length, interruptions, pauses.",
+                working: "patterns",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Controls, interruptions, silence reveal power.", working: "power", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple elements.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Controls, interruptions, silence reveal power.",
+                working: "power",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple elements.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Surface=said; subtext=meant — analyse both.", working: "levels", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Both levels.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Surface=said; subtext=meant — analyse both.",
+                working: "levels",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Both levels.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) implied (b) patterns (c) controls+interruptions+silence (d) surface vs subtext",
+            finalAnswer:
+              "(a) implied (b) patterns (c) controls+interruptions+silence (d) surface vs subtext",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Power clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Levels clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Power clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Levels clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Only surface dialogue — miss subtext."],
           },
@@ -871,11 +1485,16 @@ export const lesson132: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Genres", statement: "Tragedy=fallback+catharsis; comedy=humour+happy; tragicomedy=mix." },
+          {
+            name: "Genres",
+            statement:
+              "Tragedy=fallback+catharsis; comedy=humour+happy; tragicomedy=mix.",
+          },
         ],
         workedExample: {
           problem: "Hero with fatal flaw causes own downfall.",
-          solution: "Tragedy — hamartia (tragic flaw) leads to catastrophe; audience experiences catharsis.",
+          solution:
+            "Tragedy — hamartia (tragic flaw) leads to catastrophe; audience experiences catharsis.",
         },
       },
       questions: [
@@ -896,10 +1515,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hamartia", statement: "Tragic flaw leading to protagonist's downfall." },
+              {
+                kind: "definition",
+                name: "Hamartia",
+                statement: "Tragic flaw leading to protagonist's downfall.",
+              },
             ],
             steps: [
-              { reasoning: "Hamartia = tragic flaw.", working: "flaw", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Hamartia = tragic flaw.",
+                working: "flaw",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Tragic flaw",
             commonErrors: ["Choosing (d) — that's different."],
@@ -913,10 +1541,19 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Catharsis", statement: "Emotional release/purification audience feels." },
+              {
+                kind: "definition",
+                name: "Catharsis",
+                statement: "Emotional release/purification audience feels.",
+              },
             ],
             steps: [
-              { reasoning: "Emotional release for audience.", working: "release", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Emotional release for audience.",
+                working: "release",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Emotional release/purification audience experiences.",
@@ -931,12 +1568,31 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comedy vs tragedy", statement: "Tone, outcome, purpose, audience response." },
+              {
+                kind: "skill",
+                name: "Comedy vs tragedy",
+                statement: "Tone, outcome, purpose, audience response.",
+              },
             ],
             steps: [
-              { reasoning: "Comedy=humorous/happy; tragedy=serious/tragic.", working: "tone", marks: 1, markCode: "AO2" },
-              { reasoning: "Comedy ends well; tragedy ends badly.", working: "outcome", marks: 1, markCode: "AO2" },
-              { reasoning: "Comedy satirises; tragedy evokes pity/fear.", working: "purpose", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Comedy=humorous/happy; tragedy=serious/tragic.",
+                working: "tone",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Comedy ends well; tragedy ends badly.",
+                working: "outcome",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Comedy satirises; tragedy evokes pity/fear.",
+                working: "purpose",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Tone+outcome+purpose+audience response differ.",
@@ -957,31 +1613,103 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Genres", statement: "Hamartia, catharsis, comedy/tragedy, tragicomedy." },
+              {
+                kind: "skill",
+                name: "Genres",
+                statement: "Hamartia, catharsis, comedy/tragedy, tragicomedy.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Tragic flaw.", working: "hamartia", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Emotional release/purification.", working: "catharsis", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Tragic flaw.",
+                working: "hamartia",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Emotional release/purification.",
+                working: "catharsis",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Tone, outcome, purpose, audience response.", working: "comparison", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple aspects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Tone, outcome, purpose, audience response.",
+                working: "comparison",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple aspects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Mixes serious themes with humour — neither pure comedy nor tragedy.", working: "tragicomedy", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Blend clear.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning:
+                  "Mixes serious themes with humour — neither pure comedy nor tragedy.",
+                working: "tragicomedy",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Blend clear.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) tragic flaw (b) emotional release (c) tone+outcome+purpose (d) serious+humour mix",
+            finalAnswer:
+              "(a) tragic flaw (b) emotional release (c) tone+outcome+purpose (d) serious+humour mix",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Differences clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Blend clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Differences clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Blend clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Comedy = just jokes — misses satire/serious themes."],
+            commonErrors: [
+              "Comedy = just jokes — misses satire/serious themes.",
+            ],
           },
         },
         {
@@ -1001,10 +1729,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Tragedy ending", statement: "Ends badly — catastrophe/downfall." },
+              {
+                kind: "convention",
+                name: "Tragedy ending",
+                statement: "Ends badly — catastrophe/downfall.",
+              },
             ],
             steps: [
-              { reasoning: "Tragedy = bad end.", working: "catastrophe", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Tragedy = bad end.",
+                working: "catastrophe",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** With catastrophe or downfall",
             commonErrors: ["Confusing with comedy."],
@@ -1018,10 +1755,19 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Comic relief", statement: "Humour inserted to ease tension." },
+              {
+                kind: "convention",
+                name: "Comic relief",
+                statement: "Humour inserted to ease tension.",
+              },
             ],
             steps: [
-              { reasoning: "Eases tension before climax.", working: "tension", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Eases tension before climax.",
+                working: "tension",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Humour easing tension — often before serious climax.",
@@ -1045,10 +1791,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Satire", statement: "Humour exposing/mocking social folly." },
+              {
+                kind: "convention",
+                name: "Satire",
+                statement: "Humour exposing/mocking social folly.",
+              },
             ],
             steps: [
-              { reasoning: "Satire = social mockery.", working: "society", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Satire = social mockery.",
+                working: "society",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Society or human folly",
             commonErrors: ["Satire as mere jokes."],
@@ -1062,13 +1817,24 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Farce", statement: "Physical/situational comedy, exaggerated, fast-paced." },
+              {
+                kind: "convention",
+                name: "Farce",
+                statement:
+                  "Physical/situational comedy, exaggerated, fast-paced.",
+              },
             ],
             steps: [
-              { reasoning: "Farce = physical/situational.", working: "physical", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Farce = physical/situational.",
+                working: "physical",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Physical, exaggerated, fast-paced situational humour.",
+            finalAnswer:
+              "Physical, exaggerated, fast-paced situational humour.",
             commonErrors: ["Farce = all comedy."],
           },
         },
@@ -1080,12 +1846,31 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Tragicomedy", statement: "Mixes serious themes with humour — life is both." },
+              {
+                kind: "skill",
+                name: "Tragicomedy",
+                statement: "Mixes serious themes with humour — life is both.",
+              },
             ],
             steps: [
-              { reasoning: "Reflects life's mixed nature.", working: "mixed", marks: 1, markCode: "AO2" },
-              { reasoning: "Humour makes serious themes bearable.", working: "bearable", marks: 1, markCode: "AO2" },
-              { reasoning: "Avoids pure genre extremes.", working: "extremes", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Reflects life's mixed nature.",
+                working: "mixed",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Humour makes serious themes bearable.",
+                working: "bearable",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Avoids pure genre extremes.",
+                working: "extremes",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Mixed life+humour softens serious themes.",
@@ -1109,10 +1894,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Catharsis", statement: "Emotional release/purification." },
+              {
+                kind: "definition",
+                name: "Catharsis",
+                statement: "Emotional release/purification.",
+              },
             ],
             steps: [
-              { reasoning: "Catharsis = release.", working: "release", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Catharsis = release.",
+                working: "release",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Emotional release for the audience",
             commonErrors: ["Thinking it's just sadness."],
@@ -1126,10 +1920,19 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Hamartia", statement: "Character's flaw leads to catastrophe." },
+              {
+                kind: "convention",
+                name: "Hamartia",
+                statement: "Character's flaw leads to catastrophe.",
+              },
             ],
             steps: [
-              { reasoning: "Flaw → catastrophic choice.", working: "flaw", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Flaw → catastrophic choice.",
+                working: "flaw",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Flaw leads to fatal choices and catastrophe.",
@@ -1153,10 +1956,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Comedy ending", statement: "Ends happily/resolved." },
+              {
+                kind: "convention",
+                name: "Comedy ending",
+                statement: "Ends happily/resolved.",
+              },
             ],
             steps: [
-              { reasoning: "Comedy = happy end.", working: "happy", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Comedy = happy end.",
+                working: "happy",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(d)** Comedy",
             commonErrors: ["Confusing genres."],
@@ -1170,12 +1982,32 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comedy and satire", statement: "Humour exposes folly — safer than direct criticism." },
+              {
+                kind: "skill",
+                name: "Comedy and satire",
+                statement:
+                  "Humour exposes folly — safer than direct criticism.",
+              },
             ],
             steps: [
-              { reasoning: "Humour exposes folly.", working: "folly", marks: 1, markCode: "AO2" },
-              { reasoning: "Safer than direct criticism.", working: "safer", marks: 1, markCode: "AO2" },
-              { reasoning: "Makes audience reflect on society.", working: "reflect", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Humour exposes folly.",
+                working: "folly",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Safer than direct criticism.",
+                working: "safer",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Makes audience reflect on society.",
+                working: "reflect",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Exposes folly+safer criticism+reflection.",
@@ -1199,10 +2031,19 @@ export const lesson132: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tragicomedy", statement: "Serious themes blended with humour." },
+              {
+                kind: "definition",
+                name: "Tragicomedy",
+                statement: "Serious themes blended with humour.",
+              },
             ],
             steps: [
-              { reasoning: "Serious + humour.", working: "blend", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Serious + humour.",
+                working: "blend",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Serious themes with humour",
             commonErrors: ["Tragicomedy as confused genre."],
@@ -1216,10 +2057,19 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Genre mixing", statement: "Relief, realism, contrast, complexity." },
+              {
+                kind: "skill",
+                name: "Genre mixing",
+                statement: "Relief, realism, contrast, complexity.",
+              },
             ],
             steps: [
-              { reasoning: "Relief/contrast/complexity.", working: "contrast", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Relief/contrast/complexity.",
+                working: "contrast",
+                marks: 1,
+                markCode: "AO2",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "AO3" },
             ],
             finalAnswer: "Provides relief, contrast and realistic complexity.",
@@ -1240,29 +2090,98 @@ export const lesson132: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Genres", statement: "Hamartia, catharsis, comedy/tragedy, tragicomedy." },
+              {
+                kind: "skill",
+                name: "Genres",
+                statement: "Hamartia, catharsis, comedy/tragedy, tragicomedy.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Tragic flaw.", working: "hamartia", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Emotional release/purification.", working: "catharsis", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Tragic flaw.",
+                working: "hamartia",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Emotional release/purification.",
+                working: "catharsis",
+                marks: 1,
+                markCode: "AO1",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Tone, outcome, purpose, audience response.", working: "comparison", marks: 1, markCode: "AO1" },
-              { part: "c", reasoning: "Multiple aspects.", marks: 1, markCode: "AO2" },
+              {
+                part: "c",
+                reasoning: "Tone, outcome, purpose, audience response.",
+                working: "comparison",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "c",
+                reasoning: "Multiple aspects.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "c", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Mixes serious themes with humour.", working: "tragicomedy", marks: 1, markCode: "AO1" },
-              { part: "d", reasoning: "Blend clear.", marks: 1, markCode: "AO2" },
+              {
+                part: "d",
+                reasoning: "Mixes serious themes with humour.",
+                working: "tragicomedy",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "d",
+                reasoning: "Blend clear.",
+                marks: 1,
+                markCode: "AO2",
+              },
               { part: "d", reasoning: "Accurate.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "(a) tragic flaw (b) emotional release (c) tone+outcome+purpose (d) serious+humour mix",
+            finalAnswer:
+              "(a) tragic flaw (b) emotional release (c) tone+outcome+purpose (d) serious+humour mix",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Differences clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Blend clear.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Differences clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Blend clear.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
             commonErrors: ["Comedy = just jokes."],
           },

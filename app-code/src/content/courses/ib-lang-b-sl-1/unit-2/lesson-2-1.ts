@@ -7,18 +7,42 @@ export const lesson21: Lesson = {
   goal: "I CAN write a well-organised paragraph and a simple essay with introduction, body and conclusion.",
   standards: ["Writing", "Productive skills", "Language B SL"],
   vocabulary: [
-    { term: "Paragraph", definition: "A group of sentences developing one main idea, usually starting with a topic sentence." },
-    { term: "Topic sentence", definition: "The first sentence of a paragraph stating its main idea." },
-    { term: "Cohesion", definition: "The linking of ideas using connectives like 'however', 'for example', 'in addition'." },
-    { term: "Essay", definition: "A structured piece of writing with an introduction, body paragraphs and a conclusion." },
-    { term: "Thesis statement", definition: "The sentence in an introduction stating the essay's main argument or position." },
-    { term: "Supporting detail", definition: "Facts, examples or explanations that develop and prove a main idea." },
+    {
+      term: "Paragraph",
+      definition:
+        "A group of sentences developing one main idea, usually starting with a topic sentence.",
+    },
+    {
+      term: "Topic sentence",
+      definition: "The first sentence of a paragraph stating its main idea.",
+    },
+    {
+      term: "Cohesion",
+      definition:
+        "The linking of ideas using connectives like 'however', 'for example', 'in addition'.",
+    },
+    {
+      term: "Essay",
+      definition:
+        "A structured piece of writing with an introduction, body paragraphs and a conclusion.",
+    },
+    {
+      term: "Thesis statement",
+      definition:
+        "The sentence in an introduction stating the essay's main argument or position.",
+    },
+    {
+      term: "Supporting detail",
+      definition:
+        "Facts, examples or explanations that develop and prove a main idea.",
+    },
   ],
   concepts: [
     {
       id: "langb-u2-paragraphs",
       title: "Building strong paragraphs",
-      skill: "Construct paragraphs with a clear topic sentence, supporting details and a closing link.",
+      skill:
+        "Construct paragraphs with a clear topic sentence, supporting details and a closing link.",
       lesson: {
         sections: [
           {
@@ -35,12 +59,22 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Paragraph structure", statement: "Topic sentence -> supporting details -> closing/linking sentence" },
-          { name: "Cohesion tools", statement: "Connectives + pronouns + repeated keywords link sentences" },
+          {
+            name: "Paragraph structure",
+            statement:
+              "Topic sentence -> supporting details -> closing/linking sentence",
+          },
+          {
+            name: "Cohesion tools",
+            statement:
+              "Connectives + pronouns + repeated keywords link sentences",
+          },
         ],
         workedExample: {
-          problem: "Improve: 'Dogs are good pets. They are loyal. Cats are different.'",
-          solution: "'Dogs make excellent pets because they are loyal companions. For example, many dogs greet their owners excitedly every day. Cats, by contrast, are more independent.' — topic sentence, example support, contrast link.",
+          problem:
+            "Improve: 'Dogs are good pets. They are loyal. Cats are different.'",
+          solution:
+            "'Dogs make excellent pets because they are loyal companions. For example, many dogs greet their owners excitedly every day. Cats, by contrast, are more independent.' — topic sentence, example support, contrast link.",
         },
       },
       questions: [
@@ -61,14 +95,30 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Topic sentence", statement: "The opening sentence stating a paragraph's central idea." },
+              {
+                kind: "definition",
+                name: "Topic sentence",
+                statement:
+                  "The opening sentence stating a paragraph's central idea.",
+              },
             ],
             steps: [
-              { reasoning: "The topic sentence introduces and controls the paragraph's single idea.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The topic sentence introduces and controls the paragraph's single idea.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** To state the main idea of the paragraph",
-            commonErrors: ["Confusing the topic sentence with the essay's thesis."],
+            commonErrors: [
+              "Confusing the topic sentence with the essay's thesis.",
+            ],
           },
         },
         {
@@ -79,15 +129,36 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Supporting details", statement: "Examples, reasons and facts/explanations develop a paragraph's idea." },
+              {
+                kind: "skill",
+                name: "Supporting details",
+                statement:
+                  "Examples, reasons and facts/explanations develop a paragraph's idea.",
+              },
             ],
             steps: [
-              { reasoning: "Examples: specific instances that illustrate the idea.", marks: 1, markCode: "M" },
-              { reasoning: "Reasons: explanations of why the idea is true.", marks: 1, markCode: "M" },
-              { reasoning: "Facts or statistics: verifiable information that adds authority.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Examples: specific instances that illustrate the idea.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Reasons: explanations of why the idea is true.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Facts or statistics: verifiable information that adds authority.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Examples, reasons, facts/statistics.",
-            commonErrors: ["Repeating the topic sentence instead of adding new supporting content."],
+            commonErrors: [
+              "Repeating the topic sentence instead of adding new supporting content.",
+            ],
           },
         },
         {
@@ -98,16 +169,43 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cohesion", statement: "The smooth linking of sentences and ideas so the text reads as one unit." },
+              {
+                kind: "definition",
+                name: "Cohesion",
+                statement:
+                  "The smooth linking of sentences and ideas so the text reads as one unit.",
+              },
             ],
             steps: [
-              { reasoning: "Cohesion is the quality that makes sentences feel connected rather than a list.", marks: 1, markCode: "M" },
-              { reasoning: "Technique 1: connectives ('however', 'for example', 'as a result') signal relationships.", marks: 1, markCode: "M" },
-              { reasoning: "Technique 2: pronouns and repeated key nouns ('it', 'this', 'the festival') create links without repetition.", marks: 1, markCode: "M" },
-              { reasoning: "Both techniques described with purpose.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Cohesion is the quality that makes sentences feel connected rather than a list.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Technique 1: connectives ('however', 'for example', 'as a result') signal relationships.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Technique 2: pronouns and repeated key nouns ('it', 'this', 'the festival') create links without repetition.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Both techniques described with purpose.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Cohesion = connected flow; achieved via connectives and pronouns/keyword repetition.",
-            commonErrors: ["Listing connectives without explaining the linking function."],
+            finalAnswer:
+              "Cohesion = connected flow; achieved via connectives and pronouns/keyword repetition.",
+            commonErrors: [
+              "Listing connectives without explaining the linking function.",
+            ],
           },
         },
         {
@@ -116,26 +214,86 @@ export const lesson21: Lesson = {
           totalMarks: 7,
           stem: "Write a paragraph about why learning a second language is useful, then analyse your own paragraph.",
           parts: [
-            { label: "a", prompt: "Write a topic sentence and two supporting sentences.", marks: 2 },
-            { label: "b", prompt: "Add one connective that links your supporting ideas.", marks: 2 },
-            { label: "c", prompt: "Explain how your paragraph shows cohesion and a clear main idea.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write a topic sentence and two supporting sentences.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Add one connective that links your supporting ideas.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how your paragraph shows cohesion and a clear main idea.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph production", statement: "Topic sentence + supports + connective = coherent paragraph." },
+              {
+                kind: "skill",
+                name: "Paragraph production",
+                statement:
+                  "Topic sentence + supports + connective = coherent paragraph.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Topic sentence states one clear idea about language learning benefits.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Two supporting sentences give reasons or examples.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "A suitable connective (e.g. 'for example', 'in addition', 'also') joins the ideas.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Connective used correctly in context.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Identifies the main idea and how each sentence supports it.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Explains how the connective creates flow between ideas.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Self-assessment is accurate and specific.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Topic sentence states one clear idea about language learning benefits.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Two supporting sentences give reasons or examples.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "A suitable connective (e.g. 'for example', 'in addition', 'also') joins the ideas.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Connective used correctly in context.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Identifies the main idea and how each sentence supports it.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Explains how the connective creates flow between ideas.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Self-assessment is accurate and specific.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Clear topic sentence + two supports. (b) Correct connective. (c) Accurate explanation of cohesion and main idea.",
-            commonErrors: ["Topic sentence that is too broad or that the body does not support."],
+            finalAnswer:
+              "(a) Clear topic sentence + two supports. (b) Correct connective. (c) Accurate explanation of cohesion and main idea.",
+            commonErrors: [
+              "Topic sentence that is too broad or that the body does not support.",
+            ],
           },
         },
         {
@@ -147,22 +305,46 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Books can be bought in many different shops." },
-              { id: "b", text: "Reading regularly improves vocabulary, imagination and exam performance." },
-              { id: "c", text: "Some students prefer watching films to reading." },
+              {
+                id: "b",
+                text: "Reading regularly improves vocabulary, imagination and exam performance.",
+              },
+              {
+                id: "c",
+                text: "Some students prefer watching films to reading.",
+              },
               { id: "d", text: "Reading is something that many people do." },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Topic sentence", statement: "The opening sentence stating a paragraph's single central idea." },
+              {
+                kind: "definition",
+                name: "Topic sentence",
+                statement:
+                  "The opening sentence stating a paragraph's single central idea.",
+              },
             ],
             steps: [
-              { reasoning: "A topic sentence must state one clear, arguable idea the paragraph can develop.", marks: 1, markCode: "M" },
-              { reasoning: "Only (b) states a clear claim about the benefits of reading.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A topic sentence must state one clear, arguable idea the paragraph can develop.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Only (b) states a clear claim about the benefits of reading.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Reading regularly improves vocabulary, imagination and exam performance.",
-            commonErrors: ["Choosing an interesting sentence that does not state a claim."],
+            finalAnswer:
+              "**(b)** Reading regularly improves vocabulary, imagination and exam performance.",
+            commonErrors: [
+              "Choosing an interesting sentence that does not state a claim.",
+            ],
           },
         },
         {
@@ -182,14 +364,30 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Connectives", statement: "Connectives signal the logical relationship between ideas: addition, contrast, cause, example." },
+              {
+                kind: "convention",
+                name: "Connectives",
+                statement:
+                  "Connectives signal the logical relationship between ideas: addition, contrast, cause, example.",
+              },
             ],
             steps: [
-              { reasoning: "Each connective signals a different relationship; 'however' signals contrast.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Each connective signals a different relationship; 'however' signals contrast.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** however",
-            commonErrors: ["Confusing contrast connectives with addition or cause connectives."],
+            commonErrors: [
+              "Confusing contrast connectives with addition or cause connectives.",
+            ],
           },
         },
         {
@@ -200,7 +398,10 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It is off-topic and does not support the paragraph's idea" },
+              {
+                id: "a",
+                text: "It is off-topic and does not support the paragraph's idea",
+              },
               { id: "b", text: "It lacks a connective" },
               { id: "c", text: "It contains a spelling mistake" },
               { id: "d", text: "It is written in too formal a register" },
@@ -209,14 +410,31 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Supporting detail", statement: "Every sentence in a paragraph must develop the topic sentence's single idea." },
+              {
+                kind: "definition",
+                name: "Supporting detail",
+                statement:
+                  "Every sentence in a paragraph must develop the topic sentence's single idea.",
+              },
             ],
             steps: [
-              { reasoning: "The paragraph's idea is exercise; pizza is unrelated to it.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The paragraph's idea is exercise; pizza is unrelated to it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** It is off-topic and does not support the paragraph's idea",
-            commonErrors: ["Noticing surface errors while missing that the sentence breaks the paragraph's focus."],
+            finalAnswer:
+              "**(a)** It is off-topic and does not support the paragraph's idea",
+            commonErrors: [
+              "Noticing surface errors while missing that the sentence breaks the paragraph's focus.",
+            ],
           },
         },
         {
@@ -227,23 +445,50 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "For these reasons, uniforms help everyone feel part of the same community." },
-              { id: "b", text: "In other news, the school canteen serves pizza on Fridays." },
+              {
+                id: "a",
+                text: "For these reasons, uniforms help everyone feel part of the same community.",
+              },
+              {
+                id: "b",
+                text: "In other news, the school canteen serves pizza on Fridays.",
+              },
               { id: "c", text: "Uniforms are good." },
-              { id: "d", text: "The uniform rules are written in the student handbook." },
+              {
+                id: "d",
+                text: "The uniform rules are written in the student handbook.",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Closing sentence", statement: "A closing or linking sentence ties the paragraph's details back to its main idea or links forward." },
+              {
+                kind: "skill",
+                name: "Closing sentence",
+                statement:
+                  "A closing or linking sentence ties the paragraph's details back to its main idea or links forward.",
+              },
             ],
             steps: [
-              { reasoning: "A closing sentence should summarise or extend the paragraph's argument.", marks: 1, markCode: "M" },
-              { reasoning: "Only (c) returns to the main idea about uniforms with a 'for these reasons' link.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A closing sentence should summarise or extend the paragraph's argument.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Only (c) returns to the main idea about uniforms with a 'for these reasons' link.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** For these reasons, uniforms help everyone feel part of the same community.",
-            commonErrors: ["Choosing a short statement that does not link back to the supporting details."],
+            finalAnswer:
+              "**(a)** For these reasons, uniforms help everyone feel part of the same community.",
+            commonErrors: [
+              "Choosing a short statement that does not link back to the supporting details.",
+            ],
           },
         },
         {
@@ -254,16 +499,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Topic sentences", statement: "A strong topic sentence names one specific idea a paragraph can develop." },
+              {
+                kind: "skill",
+                name: "Topic sentences",
+                statement:
+                  "A strong topic sentence names one specific idea a paragraph can develop.",
+              },
             ],
             steps: [
-              { reasoning: "The original is vague — 'important' does not say for whom or in what way.", marks: 1, markCode: "M" },
-              { reasoning: "A specific rewrite names a benefit and audience, e.g. 'Technology helps students learn faster and stay connected with classmates.'", marks: 1, markCode: "M" },
-              { reasoning: "The rewrite states exactly one clear idea the paragraph can support.", marks: 1, markCode: "M" },
-              { reasoning: "Vague evaluative words like 'important' are replaced by concrete claims that can be explained.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The original is vague — 'important' does not say for whom or in what way.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A specific rewrite names a benefit and audience, e.g. 'Technology helps students learn faster and stay connected with classmates.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The rewrite states exactly one clear idea the paragraph can support.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Vague evaluative words like 'important' are replaced by concrete claims that can be explained.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "e.g. 'Technology helps students learn faster and stay connected with classmates.'",
-            commonErrors: ["Replacing 'important' with another vague adjective instead of adding specifics."],
+            finalAnswer:
+              "e.g. 'Technology helps students learn faster and stay connected with classmates.'",
+            commonErrors: [
+              "Replacing 'important' with another vague adjective instead of adding specifics.",
+            ],
           },
         },
         {
@@ -274,16 +547,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Cohesion devices", statement: "Pronouns and keyword repetition link sentences without clumsy repetition." },
+              {
+                kind: "technique",
+                name: "Cohesion devices",
+                statement:
+                  "Pronouns and keyword repetition link sentences without clumsy repetition.",
+              },
             ],
             steps: [
-              { reasoning: "Cohesion makes sentences feel connected rather than a random list.", marks: 1, markCode: "M" },
-              { reasoning: "Pronouns such as 'it', 'this' and 'they' refer back to nouns already mentioned.", marks: 1, markCode: "M" },
-              { reasoning: "Repeating a key noun such as 'the festival' keeps the topic visible while avoiding awkward synonym-hunting.", marks: 1, markCode: "M" },
-              { reasoning: "A valid example, e.g. 'The festival attracts visitors. It takes place every summer, and the festival always ends with fireworks.'", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Cohesion makes sentences feel connected rather than a random list.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Pronouns such as 'it', 'this' and 'they' refer back to nouns already mentioned.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Repeating a key noun such as 'the festival' keeps the topic visible while avoiding awkward synonym-hunting.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A valid example, e.g. 'The festival attracts visitors. It takes place every summer, and the festival always ends with fireworks.'",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Pronouns refer back to earlier nouns; repeated key words keep the topic anchored — e.g. 'It' for 'the festival'.",
-            commonErrors: ["Describing the devices without giving a concrete example sentence."],
+            finalAnswer:
+              "Pronouns refer back to earlier nouns; repeated key words keep the topic anchored — e.g. 'It' for 'the festival'.",
+            commonErrors: [
+              "Describing the devices without giving a concrete example sentence.",
+            ],
           },
         },
         {
@@ -294,16 +595,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph editing", statement: "Every sentence must support one idea; remove off-topic material and merge repeated points." },
+              {
+                kind: "skill",
+                name: "Paragraph editing",
+                statement:
+                  "Every sentence must support one idea; remove off-topic material and merge repeated points.",
+              },
             ],
             steps: [
-              { reasoning: "'My sister plays tennis' is off-topic — it does not develop the idea about dogs.", marks: 1, markCode: "M" },
-              { reasoning: "'Dogs are wonderful' and 'Dogs are loyal' repeat the same point without adding new support.", marks: 1, markCode: "M" },
-              { reasoning: "A coherent rewrite keeps one idea and develops it, e.g. merging loyalty with an example of loyalty.", marks: 1, markCode: "M" },
-              { reasoning: "A correct version such as 'Dogs are wonderful pets because they are loyal companions. For example, many dogs greet their owners excitedly every day, and they need a daily walk.'", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'My sister plays tennis' is off-topic — it does not develop the idea about dogs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Dogs are wonderful' and 'Dogs are loyal' repeat the same point without adding new support.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A coherent rewrite keeps one idea and develops it, e.g. merging loyalty with an example of loyalty.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A correct version such as 'Dogs are wonderful pets because they are loyal companions. For example, many dogs greet their owners excitedly every day, and they need a daily walk.'",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Remove the tennis sentence and merge the repeated points: 'Dogs are wonderful pets because they are loyal companions. For example, many dogs greet their owners excitedly every day, and they need a daily walk.'",
-            commonErrors: ["Deleting sentences without checking that the remaining text still develops the topic."],
+            finalAnswer:
+              "Remove the tennis sentence and merge the repeated points: 'Dogs are wonderful pets because they are loyal companions. For example, many dogs greet their owners excitedly every day, and they need a daily walk.'",
+            commonErrors: [
+              "Deleting sentences without checking that the remaining text still develops the topic.",
+            ],
           },
         },
         {
@@ -312,26 +641,89 @@ export const lesson21: Lesson = {
           totalMarks: 7,
           stem: "Write a paragraph about why sleep is important for students.",
           parts: [
-            { label: "a", prompt: "Write a topic sentence and one supporting detail.", marks: 2 },
-            { label: "b", prompt: "Add two connectives that link your ideas.", marks: 2 },
-            { label: "c", prompt: "Write a closing sentence and explain how your paragraph achieves cohesion.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write a topic sentence and one supporting detail.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Add two connectives that link your ideas.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write a closing sentence and explain how your paragraph achieves cohesion.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph production", statement: "Topic sentence + supporting details + connectives + closing link = coherent paragraph." },
+              {
+                kind: "skill",
+                name: "Paragraph production",
+                statement:
+                  "Topic sentence + supporting details + connectives + closing link = coherent paragraph.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Topic sentence states one clear idea about sleep and students.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Supporting detail gives a specific reason or example.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Two appropriate connectives such as 'for example' and 'as a result' are used.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The connectives are used correctly in context to show the logical link.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Closing sentence links back to the main idea or forward to a conclusion.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Explanation correctly identifies how connectives and pronouns create flow.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Self-assessment is accurate and specific to the written paragraph.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Topic sentence states one clear idea about sleep and students.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Supporting detail gives a specific reason or example.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Two appropriate connectives such as 'for example' and 'as a result' are used.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The connectives are used correctly in context to show the logical link.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Closing sentence links back to the main idea or forward to a conclusion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Explanation correctly identifies how connectives and pronouns create flow.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Self-assessment is accurate and specific to the written paragraph.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Clear topic sentence + specific detail. (b) Two correct connectives. (c) Linking closing sentence + accurate cohesion explanation.",
-            commonErrors: ["Connectives dropped in mechanically rather than showing real logical relationships."],
+            finalAnswer:
+              "(a) Clear topic sentence + specific detail. (b) Two correct connectives. (c) Linking closing sentence + accurate cohesion explanation.",
+            commonErrors: [
+              "Connectives dropped in mechanically rather than showing real logical relationships.",
+            ],
           },
         },
         {
@@ -345,20 +737,41 @@ export const lesson21: Lesson = {
               { id: "a", text: "The weather is nice in summer." },
               { id: "b", text: "Saving money is very hard." },
               { id: "c", text: "I like having money." },
-              { id: "d", text: "Small habits like cooking at home can make saving money easier than it seems." },
+              {
+                id: "d",
+                text: "Small habits like cooking at home can make saving money easier than it seems.",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Closing sentence", statement: "The closing sentence should extend or summarise the paragraph's argument." },
+              {
+                kind: "skill",
+                name: "Closing sentence",
+                statement:
+                  "The closing sentence should extend or summarise the paragraph's argument.",
+              },
             ],
             steps: [
-              { reasoning: "A closing sentence develops the paragraph's idea rather than repeating a bare statement.", marks: 1, markCode: "M" },
-              { reasoning: "Only (c) offers a concrete extension about saving habits.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A closing sentence develops the paragraph's idea rather than repeating a bare statement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Only (c) offers a concrete extension about saving habits.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Small habits like cooking at home can make saving money easier than it seems.",
-            commonErrors: ["Choosing a sentence that is true but adds nothing to the paragraph's argument."],
+            finalAnswer:
+              "**(d)** Small habits like cooking at home can make saving money easier than it seems.",
+            commonErrors: [
+              "Choosing a sentence that is true but adds nothing to the paragraph's argument.",
+            ],
           },
         },
         {
@@ -369,16 +782,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph improvement", statement: "Weak paragraphs gain strength from a specific topic sentence, concrete detail and linking words." },
+              {
+                kind: "skill",
+                name: "Paragraph improvement",
+                statement:
+                  "Weak paragraphs gain strength from a specific topic sentence, concrete detail and linking words.",
+              },
             ],
             steps: [
-              { reasoning: "A topic sentence states one idea, e.g. 'Regular exercise improves both health and mood.'", marks: 1, markCode: "M" },
-              { reasoning: "An example detail is added, e.g. 'For example, a daily walk can reduce stress.'", marks: 1, markCode: "M" },
-              { reasoning: "A connective such as 'for example' or 'in addition' links the ideas correctly.", marks: 1, markCode: "M" },
-              { reasoning: "The finished paragraph develops a single idea coherently.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A topic sentence states one idea, e.g. 'Regular exercise improves both health and mood.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "An example detail is added, e.g. 'For example, a daily walk can reduce stress.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A connective such as 'for example' or 'in addition' links the ideas correctly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The finished paragraph develops a single idea coherently.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "e.g. 'Regular exercise improves both health and mood. For example, a daily walk can reduce stress and help students concentrate in class.'",
-            commonErrors: ["Adding detail that drifts away from the single paragraph idea."],
+            finalAnswer:
+              "e.g. 'Regular exercise improves both health and mood. For example, a daily walk can reduce stress and help students concentrate in class.'",
+            commonErrors: [
+              "Adding detail that drifts away from the single paragraph idea.",
+            ],
           },
         },
         {
@@ -390,7 +831,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It allows the use of more vocabulary" },
-              { id: "b", text: "It helps the organisation and coherence criterion by keeping each paragraph focused" },
+              {
+                id: "b",
+                text: "It helps the organisation and coherence criterion by keeping each paragraph focused",
+              },
               { id: "c", text: "It makes paragraphs longer" },
               { id: "d", text: "It removes the need for connectives" },
             ],
@@ -398,14 +842,31 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Assessment criteria", statement: "Language B writing is assessed on organisation and coherence; focused paragraphs score higher." },
+              {
+                kind: "context",
+                name: "Assessment criteria",
+                statement:
+                  "Language B writing is assessed on organisation and coherence; focused paragraphs score higher.",
+              },
             ],
             steps: [
-              { reasoning: "One idea per paragraph keeps organisation clear and each paragraph easy to follow.", marks: 1, markCode: "R" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "One idea per paragraph keeps organisation clear and each paragraph easy to follow.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** It helps the organisation and coherence criterion by keeping each paragraph focused",
-            commonErrors: ["Thinking paragraph rules are just stylistic preferences with no mark impact."],
+            finalAnswer:
+              "**(b)** It helps the organisation and coherence criterion by keeping each paragraph focused",
+            commonErrors: [
+              "Thinking paragraph rules are just stylistic preferences with no mark impact.",
+            ],
           },
         },
         {
@@ -414,25 +875,82 @@ export const lesson21: Lesson = {
           totalMarks: 6,
           stem: "Analyse and improve this paragraph: 'School can be stressful. Students have many tests. Tests are difficult. Homework is also hard.'",
           parts: [
-            { label: "a", prompt: "State the paragraph's main idea in one sentence.", marks: 2 },
-            { label: "b", prompt: "Write a stronger topic sentence for it.", marks: 2 },
-            { label: "c", prompt: "Add one connective and one closing sentence that links the ideas.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State the paragraph's main idea in one sentence.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write a stronger topic sentence for it.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Add one connective and one closing sentence that links the ideas.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paragraph analysis", statement: "Identify the controlling idea, sharpen the topic sentence, and link details with connectives." },
+              {
+                kind: "skill",
+                name: "Paragraph analysis",
+                statement:
+                  "Identify the controlling idea, sharpen the topic sentence, and link details with connectives.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "The main idea is that school life can be stressful for students.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "It is stated as a complete sentence, not just a topic.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "A stronger topic sentence is specific, e.g. 'Many students find school stressful because of tests and homework.'", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The topic sentence states a position the details can support, not just the subject 'school'.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "A suitable connective such as 'in addition' or 'also' joins the ideas.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "A closing sentence summarises or extends the point, e.g. 'Together, these pressures can make the school week feel overwhelming.'", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "The main idea is that school life can be stressful for students.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "It is stated as a complete sentence, not just a topic.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "A stronger topic sentence is specific, e.g. 'Many students find school stressful because of tests and homework.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The topic sentence states a position the details can support, not just the subject 'school'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A suitable connective such as 'in addition' or 'also' joins the ideas.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "A closing sentence summarises or extends the point, e.g. 'Together, these pressures can make the school week feel overwhelming.'",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) School life can be stressful. (b) e.g. 'Many students find school stressful because of tests and homework.' (c) Connective + linking close, e.g. '...homework is also hard. Together, these pressures can feel overwhelming.'",
-            commonErrors: ["Writing a topic sentence that only names the subject without taking a position."],
+            finalAnswer:
+              "(a) School life can be stressful. (b) e.g. 'Many students find school stressful because of tests and homework.' (c) Connective + linking close, e.g. '...homework is also hard. Together, these pressures can feel overwhelming.'",
+            commonErrors: [
+              "Writing a topic sentence that only names the subject without taking a position.",
+            ],
           },
         },
       ],
@@ -440,7 +958,8 @@ export const lesson21: Lesson = {
     {
       id: "langb-u2-simple-essays",
       title: "Simple essay structure",
-      skill: "Plan and write a simple essay with an introduction, body paragraphs and a conclusion.",
+      skill:
+        "Plan and write a simple essay with an introduction, body paragraphs and a conclusion.",
       lesson: {
         sections: [
           {
@@ -457,12 +976,20 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Essay skeleton", statement: "Introduction (hook + thesis) -> body paragraphs (one point each) -> conclusion" },
-          { name: "Word budget", statement: "Intro ~15%, body ~70%, conclusion ~15% of total words" },
+          {
+            name: "Essay skeleton",
+            statement:
+              "Introduction (hook + thesis) -> body paragraphs (one point each) -> conclusion",
+          },
+          {
+            name: "Word budget",
+            statement: "Intro ~15%, body ~70%, conclusion ~15% of total words",
+          },
         ],
         workedExample: {
           problem: "Plan a 150-word essay on 'Why I like my school'.",
-          solution: "Thesis: 'My school is a good place because of its teachers, activities and community.' Body 1: teachers. Body 2: activities. Conclusion: restate why it matters.",
+          solution:
+            "Thesis: 'My school is a good place because of its teachers, activities and community.' Body 1: teachers. Body 2: activities. Conclusion: restate why it matters.",
         },
       },
       questions: [
@@ -476,21 +1003,41 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "It introduces the first body paragraph" },
               { id: "b", text: "It lists the essay's sources" },
-              { id: "c", text: "It states the essay's main position or argument" },
+              {
+                id: "c",
+                text: "It states the essay's main position or argument",
+              },
               { id: "d", text: "It summarises each paragraph" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis statement", statement: "The sentence stating the essay's central argument or position, usually at the end of the introduction." },
+              {
+                kind: "definition",
+                name: "Thesis statement",
+                statement:
+                  "The sentence stating the essay's central argument or position, usually at the end of the introduction.",
+              },
             ],
             steps: [
-              { reasoning: "The thesis controls the whole essay by declaring its main point.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The thesis controls the whole essay by declaring its main point.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** It states the essay's main position or argument",
-            commonErrors: ["Writing a thesis that is just a topic, not a position."],
+            finalAnswer:
+              "**(c)** It states the essay's main position or argument",
+            commonErrors: [
+              "Writing a thesis that is just a topic, not a position.",
+            ],
           },
         },
         {
@@ -501,15 +1048,38 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Essay structure", statement: "Introduction presents thesis; body develops points; conclusion restates and closes." },
+              {
+                kind: "convention",
+                name: "Essay structure",
+                statement:
+                  "Introduction presents thesis; body develops points; conclusion restates and closes.",
+              },
             ],
             steps: [
-              { reasoning: "Introduction: engages the reader and states the thesis.", marks: 1, markCode: "M" },
-              { reasoning: "Body: one paragraph per supporting point, each with topic sentence and details.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: restates the main idea in new words and adds a closing thought.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Introduction: engages the reader and states the thesis.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Body: one paragraph per supporting point, each with topic sentence and details.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: restates the main idea in new words and adds a closing thought.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Introduction (thesis), body (supporting points), conclusion (restatement).",
-            commonErrors: ["Introducing new arguments in the conclusion instead of restating."],
+            finalAnswer:
+              "Introduction (thesis), body (supporting points), conclusion (restatement).",
+            commonErrors: [
+              "Introducing new arguments in the conclusion instead of restating.",
+            ],
           },
         },
         {
@@ -520,16 +1090,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Planning", statement: "A plan fixes the thesis and point-per-paragraph structure, preventing rambling." },
+              {
+                kind: "skill",
+                name: "Planning",
+                statement:
+                  "A plan fixes the thesis and point-per-paragraph structure, preventing rambling.",
+              },
             ],
             steps: [
-              { reasoning: "Planning fixes a clear thesis before writing begins.", marks: 1, markCode: "M" },
-              { reasoning: "It allocates one paragraph per supporting point, ensuring balanced development.", marks: 1, markCode: "M" },
-              { reasoning: "Under time pressure, writers without plans repeat ideas or drift off-task.", marks: 1, markCode: "R" },
-              { reasoning: "A planned essay scores higher on organisation and task fulfilment criteria.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Planning fixes a clear thesis before writing begins.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It allocates one paragraph per supporting point, ensuring balanced development.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Under time pressure, writers without plans repeat ideas or drift off-task.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "A planned essay scores higher on organisation and task fulfilment criteria.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Planning secures thesis + structure, preventing repetition and off-task drift under time pressure.",
-            commonErrors: ["Starting to write immediately and 'seeing where it goes'."],
+            finalAnswer:
+              "Planning secures thesis + structure, preventing repetition and off-task drift under time pressure.",
+            commonErrors: [
+              "Starting to write immediately and 'seeing where it goes'.",
+            ],
           },
         },
         {
@@ -538,26 +1136,86 @@ export const lesson21: Lesson = {
           totalMarks: 7,
           stem: "Plan a simple essay on the topic 'The best thing about my town'.",
           parts: [
-            { label: "a", prompt: "Write a thesis statement for the essay.", marks: 2 },
-            { label: "b", prompt: "List two supporting points, one per body paragraph.", marks: 2 },
-            { label: "c", prompt: "Explain how your conclusion should relate to your introduction.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write a thesis statement for the essay.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "List two supporting points, one per body paragraph.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain how your conclusion should relate to your introduction.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Essay planning", statement: "Thesis + one point per paragraph + conclusion that mirrors the introduction." },
+              {
+                kind: "skill",
+                name: "Essay planning",
+                statement:
+                  "Thesis + one point per paragraph + conclusion that mirrors the introduction.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Thesis states a clear position, e.g. 'My town is best for its people, nature and food.'", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Thesis is a position, not just the topic.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Two distinct supporting points matching the thesis, e.g. friendly people and beautiful surroundings.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Each point can sustain its own paragraph.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Conclusion restates the thesis in different words, not copied.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "It may add a final thought or feeling about the topic.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "No new arguments appear in the conclusion.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Thesis states a clear position, e.g. 'My town is best for its people, nature and food.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Thesis is a position, not just the topic.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Two distinct supporting points matching the thesis, e.g. friendly people and beautiful surroundings.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Each point can sustain its own paragraph.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Conclusion restates the thesis in different words, not copied.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "It may add a final thought or feeling about the topic.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "No new arguments appear in the conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Clear positional thesis. (b) Two distinct points. (c) Conclusion restates thesis in new words, adds closing thought, no new ideas.",
-            commonErrors: ["Conclusion that repeats the introduction word for word or introduces new points."],
+            finalAnswer:
+              "(a) Clear positional thesis. (b) Two distinct points. (c) Conclusion restates thesis in new words, adds closing thought, no new ideas.",
+            commonErrors: [
+              "Conclusion that repeats the introduction word for word or introduces new points.",
+            ],
           },
         },
         {
@@ -570,21 +1228,41 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "To list the sources used" },
               { id: "b", text: "To give the final conclusion" },
-              { id: "c", text: "To hook the reader and present the thesis statement" },
+              {
+                id: "c",
+                text: "To hook the reader and present the thesis statement",
+              },
               { id: "d", text: "To summarise every body paragraph" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Introduction", statement: "The introduction engages the reader and ends with the thesis statement." },
+              {
+                kind: "convention",
+                name: "Introduction",
+                statement:
+                  "The introduction engages the reader and ends with the thesis statement.",
+              },
             ],
             steps: [
-              { reasoning: "The introduction's role is to engage and state the essay's position.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The introduction's role is to engage and state the essay's position.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** To hook the reader and present the thesis statement",
-            commonErrors: ["Confusing the introduction's job with the conclusion's job of restating."],
+            finalAnswer:
+              "**(c)** To hook the reader and present the thesis statement",
+            commonErrors: [
+              "Confusing the introduction's job with the conclusion's job of restating.",
+            ],
           },
         },
         {
@@ -604,14 +1282,30 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Conclusion", statement: "The conclusion restates the thesis in different words and adds a closing thought." },
+              {
+                kind: "convention",
+                name: "Conclusion",
+                statement:
+                  "The conclusion restates the thesis in different words and adds a closing thought.",
+              },
             ],
             steps: [
-              { reasoning: "Restating the main idea in fresh language is the conclusion's defining job.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Restating the main idea in fresh language is the conclusion's defining job.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** The conclusion",
-            commonErrors: ["Thinking the conclusion should introduce the argument for the first time."],
+            commonErrors: [
+              "Thinking the conclusion should introduce the argument for the first time.",
+            ],
           },
         },
         {
@@ -624,21 +1318,42 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "Uniforms are worn by students." },
               { id: "b", text: "School uniforms." },
-              { id: "c", text: "School uniforms are beneficial because they reduce distraction and create equality." },
+              {
+                id: "c",
+                text: "School uniforms are beneficial because they reduce distraction and create equality.",
+              },
               { id: "d", text: "This essay will discuss uniforms." },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Thesis statement", statement: "A sentence stating the essay's position, giving reasons the body will develop." },
+              {
+                kind: "definition",
+                name: "Thesis statement",
+                statement:
+                  "A sentence stating the essay's position, giving reasons the body will develop.",
+              },
             ],
             steps: [
-              { reasoning: "A thesis must take a position, not just name the topic or announce the essay.", marks: 1, markCode: "M" },
-              { reasoning: "Only (c) states a position with supporting reasons.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A thesis must take a position, not just name the topic or announce the essay.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Only (c) states a position with supporting reasons.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** School uniforms are beneficial because they reduce distraction and create equality.",
-            commonErrors: ["Writing a topic announcement ('This essay will discuss...') instead of a position."],
+            finalAnswer:
+              "**(c)** School uniforms are beneficial because they reduce distraction and create equality.",
+            commonErrors: [
+              "Writing a topic announcement ('This essay will discuss...') instead of a position.",
+            ],
           },
         },
         {
@@ -658,14 +1373,30 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Body paragraphs", statement: "Each body paragraph develops exactly one supporting point with its own topic sentence and details." },
+              {
+                kind: "convention",
+                name: "Body paragraphs",
+                statement:
+                  "Each body paragraph develops exactly one supporting point with its own topic sentence and details.",
+              },
             ],
             steps: [
-              { reasoning: "One point per paragraph keeps the essay organised and each paragraph focused.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "One point per paragraph keeps the essay organised and each paragraph focused.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** One main point with supporting details",
-            commonErrors: ["Cramming two supporting points into one paragraph."],
+            commonErrors: [
+              "Cramming two supporting points into one paragraph.",
+            ],
           },
         },
         {
@@ -678,21 +1409,41 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "It is required to use a dictionary" },
               { id: "b", text: "It avoids checking spelling" },
-              { id: "c", text: "It fixes the thesis and structure, preventing repetition and drifting off-task" },
+              {
+                id: "c",
+                text: "It fixes the thesis and structure, preventing repetition and drifting off-task",
+              },
               { id: "d", text: "It makes the essay longer" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Planning", statement: "Planning secures thesis and point-per-paragraph structure before time pressure begins." },
+              {
+                kind: "skill",
+                name: "Planning",
+                statement:
+                  "Planning secures thesis and point-per-paragraph structure before time pressure begins.",
+              },
             ],
             steps: [
-              { reasoning: "Under time pressure, unplanned essays repeat ideas and lose organisation.", marks: 1, markCode: "R" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Under time pressure, unplanned essays repeat ideas and lose organisation.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** It fixes the thesis and structure, preventing repetition and drifting off-task",
-            commonErrors: ["Seeing planning as lost writing time rather than an investment."],
+            finalAnswer:
+              "**(c)** It fixes the thesis and structure, preventing repetition and drifting off-task",
+            commonErrors: [
+              "Seeing planning as lost writing time rather than an investment.",
+            ],
           },
         },
         {
@@ -703,16 +1454,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Essay structure", statement: "Introduction presents thesis; body develops points; conclusion restates and closes." },
+              {
+                kind: "convention",
+                name: "Essay structure",
+                statement:
+                  "Introduction presents thesis; body develops points; conclusion restates and closes.",
+              },
             ],
             steps: [
-              { reasoning: "Introduction: engages the reader and states the thesis statement.", marks: 1, markCode: "M" },
-              { reasoning: "Body: one paragraph per supporting point with topic sentences and details.", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: restates the main idea in new words and adds a closing thought.", marks: 1, markCode: "M" },
-              { reasoning: "All three parts are named and each job is stated accurately.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Introduction: engages the reader and states the thesis statement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Body: one paragraph per supporting point with topic sentences and details.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: restates the main idea in new words and adds a closing thought.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "All three parts are named and each job is stated accurately.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Introduction (hook + thesis), body (supporting points), conclusion (restatement + close).",
-            commonErrors: ["Listing the parts but not stating the introduction's specific job."],
+            finalAnswer:
+              "Introduction (hook + thesis), body (supporting points), conclusion (restatement + close).",
+            commonErrors: [
+              "Listing the parts but not stating the introduction's specific job.",
+            ],
           },
         },
         {
@@ -723,15 +1502,41 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Topic vs thesis", statement: "The topic is the general subject; the thesis is the specific position argued about it." },
+              {
+                kind: "definition",
+                name: "Topic vs thesis",
+                statement:
+                  "The topic is the general subject; the thesis is the specific position argued about it.",
+              },
             ],
             steps: [
-              { reasoning: "The topic is the broad subject area, e.g. 'school meals'.", marks: 1, markCode: "M" },
-              { reasoning: "The thesis takes a stance on that topic, e.g. 'school meals should be free for all students'.", marks: 1, markCode: "M" },
-              { reasoning: "The thesis must be arguable and specific enough to organise the whole essay.", marks: 1, markCode: "R" },
-              { reasoning: "Clear contrast between the two concepts demonstrated.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The topic is the broad subject area, e.g. 'school meals'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The thesis takes a stance on that topic, e.g. 'school meals should be free for all students'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The thesis must be arguable and specific enough to organise the whole essay.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Clear contrast between the two concepts demonstrated.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Topic = general subject; thesis = specific arguable position on that subject that controls the essay.",
+            finalAnswer:
+              "Topic = general subject; thesis = specific arguable position on that subject that controls the essay.",
             commonErrors: ["Treating the topic and thesis as the same thing."],
           },
         },
@@ -743,16 +1548,42 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word budget", statement: "Intro ~15%, body ~70%, conclusion ~15% of total words for a short essay." },
+              {
+                kind: "skill",
+                name: "Word budget",
+                statement:
+                  "Intro ~15%, body ~70%, conclusion ~15% of total words for a short essay.",
+              },
             ],
             steps: [
-              { reasoning: "Introduction around 25-30 words (about 15%).", marks: 1, markCode: "M" },
-              { reasoning: "Body paragraphs around 50-60 words each, roughly 120-125 words total (about 70%).", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion around 25-30 words (about 15%).", marks: 1, markCode: "A" },
-              { reasoning: "Justification: the body carries the argument so it needs the largest share; intro and conclusion frame it.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Introduction around 25-30 words (about 15%).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Body paragraphs around 50-60 words each, roughly 120-125 words total (about 70%).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Conclusion around 25-30 words (about 15%).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Justification: the body carries the argument so it needs the largest share; intro and conclusion frame it.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Intro ~25-30 words, body ~120-125 words, conclusion ~25-30 words — body largest because it develops the argument.",
-            commonErrors: ["Giving the introduction or conclusion more space than the body."],
+            finalAnswer:
+              "Intro ~25-30 words, body ~120-125 words, conclusion ~25-30 words — body largest because it develops the argument.",
+            commonErrors: [
+              "Giving the introduction or conclusion more space than the body.",
+            ],
           },
         },
         {
@@ -763,16 +1594,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Conclusion technique", statement: "The conclusion mirrors the introduction's thesis in fresh wording and may add a final thought." },
+              {
+                kind: "convention",
+                name: "Conclusion technique",
+                statement:
+                  "The conclusion mirrors the introduction's thesis in fresh wording and may add a final thought.",
+              },
             ],
             steps: [
-              { reasoning: "The conclusion restates the thesis in different words, not copied sentences.", marks: 1, markCode: "M" },
-              { reasoning: "It may add a final thought, feeling or wider implication about the topic.", marks: 1, markCode: "M" },
-              { reasoning: "Verbatim repetition looks mechanical and wastes the chance to leave an impression.", marks: 1, markCode: "R" },
-              { reasoning: "The structure mirrors the introduction while the wording stays fresh.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The conclusion restates the thesis in different words, not copied sentences.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It may add a final thought, feeling or wider implication about the topic.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Verbatim repetition looks mechanical and wastes the chance to leave an impression.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "The structure mirrors the introduction while the wording stays fresh.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Restate the thesis in new words, mirror the introduction's structure, and add a closing thought — never copy it.",
-            commonErrors: ["Copying the introduction sentence-for-sentence into the conclusion."],
+            finalAnswer:
+              "Restate the thesis in new words, mirror the introduction's structure, and add a closing thought — never copy it.",
+            commonErrors: [
+              "Copying the introduction sentence-for-sentence into the conclusion.",
+            ],
           },
         },
         {
@@ -782,25 +1641,82 @@ export const lesson21: Lesson = {
           stem: "Plan a short essay on 'The most useful subject at school'.",
           parts: [
             { label: "a", prompt: "Write a thesis statement.", marks: 2 },
-            { label: "b", prompt: "List two supporting points, one per body paragraph.", marks: 2 },
-            { label: "c", prompt: "Explain what your introduction and conclusion will each do.", marks: 3 },
+            {
+              label: "b",
+              prompt: "List two supporting points, one per body paragraph.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain what your introduction and conclusion will each do.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Essay planning", statement: "Thesis + one point per paragraph + intro/conclusion roles planned in advance." },
+              {
+                kind: "skill",
+                name: "Essay planning",
+                statement:
+                  "Thesis + one point per paragraph + intro/conclusion roles planned in advance.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Thesis states a clear position, e.g. 'Mathematics is the most useful subject because it builds problem-solving skills and opens many careers.'", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Thesis names a specific subject and justifies the choice rather than staying generic.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Two distinct supporting points that match the thesis, e.g. everyday life skills and career opportunities.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Each point can sustain its own body paragraph.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Introduction hooks the reader and ends with the thesis statement.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Conclusion restates the thesis in new words and adds a closing thought.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "No new arguments are planned for the conclusion.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Thesis states a clear position, e.g. 'Mathematics is the most useful subject because it builds problem-solving skills and opens many careers.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Thesis names a specific subject and justifies the choice rather than staying generic.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Two distinct supporting points that match the thesis, e.g. everyday life skills and career opportunities.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Each point can sustain its own body paragraph.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Introduction hooks the reader and ends with the thesis statement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Conclusion restates the thesis in new words and adds a closing thought.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "No new arguments are planned for the conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Clear positional thesis naming a subject. (b) Two distinct points. (c) Intro hooks + thesis; conclusion restates + closes, no new ideas.",
-            commonErrors: ["Thesis that lists subjects without arguing why one is most useful."],
+            finalAnswer:
+              "(a) Clear positional thesis naming a subject. (b) Two distinct points. (c) Intro hooks + thesis; conclusion restates + closes, no new ideas.",
+            commonErrors: [
+              "Thesis that lists subjects without arguing why one is most useful.",
+            ],
           },
         },
         {
@@ -820,14 +1736,30 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Thesis placement", statement: "The thesis statement typically closes the introduction so the body can develop it." },
+              {
+                kind: "convention",
+                name: "Thesis placement",
+                statement:
+                  "The thesis statement typically closes the introduction so the body can develop it.",
+              },
             ],
             steps: [
-              { reasoning: "Placing the thesis at the end of the introduction lets the hook come first and hands control to the body.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Placing the thesis at the end of the introduction lets the hook come first and hands control to the body.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** As the last sentence of the introduction",
-            commonErrors: ["Burying the thesis inside a body paragraph where it cannot control the essay."],
+            commonErrors: [
+              "Burying the thesis inside a body paragraph where it cannot control the essay.",
+            ],
           },
         },
         {
@@ -836,26 +1768,85 @@ export const lesson21: Lesson = {
           totalMarks: 7,
           stem: "Write the introduction (about 40-50 words) for a short essay titled 'Why travelling teaches you about people'.",
           parts: [
-            { label: "a", prompt: "Write a hook sentence that engages the reader.", marks: 2 },
-            { label: "b", prompt: "Write one or two sentences giving context for the essay.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write a hook sentence that engages the reader.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write one or two sentences giving context for the essay.",
+              marks: 2,
+            },
             { label: "c", prompt: "Write a clear thesis statement.", marks: 3 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Introduction writing", statement: "Hook + context + thesis = effective introduction within the word budget." },
+              {
+                kind: "skill",
+                name: "Introduction writing",
+                statement:
+                  "Hook + context + thesis = effective introduction within the word budget.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "An engaging opener such as a question or striking statement about travel and people.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The hook is relevant to the essay's topic, not a generic greeting.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Context sentences narrow the topic and prepare the reader for the argument.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Sentences are complete and clear, not lists of facts.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Thesis states a position linking travel and understanding people, e.g. 'Travelling teaches us about people because every journey reveals how differently others live and think.'", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The thesis previews what the body paragraphs will argue.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "The thesis is grammatically complete and within the introduction.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "An engaging opener such as a question or striking statement about travel and people.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The hook is relevant to the essay's topic, not a generic greeting.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Context sentences narrow the topic and prepare the reader for the argument.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Sentences are complete and clear, not lists of facts.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Thesis states a position linking travel and understanding people, e.g. 'Travelling teaches us about people because every journey reveals how differently others live and think.'",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The thesis previews what the body paragraphs will argue.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The thesis is grammatically complete and within the introduction.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Engaging relevant hook. (b) 1-2 context sentences. (c) Clear positional thesis linking travel to understanding people.",
-            commonErrors: ["Hook that is interesting but unrelated to the essay's argument."],
+            finalAnswer:
+              "(a) Engaging relevant hook. (b) 1-2 context sentences. (c) Clear positional thesis linking travel to understanding people.",
+            commonErrors: [
+              "Hook that is interesting but unrelated to the essay's argument.",
+            ],
           },
         },
       ],

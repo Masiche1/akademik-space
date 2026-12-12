@@ -22,18 +22,15 @@ export const lesson31: Lesson = {
     },
     {
       term: "Sampling frame",
-      definition:
-        "The list or population from which a sample is drawn.",
+      definition: "The list or population from which a sample is drawn.",
     },
     {
       term: "Validity",
-      definition:
-        "Whether a method measures what it claims to measure.",
+      definition: "Whether a method measures what it claims to measure.",
     },
     {
       term: "Reliability",
-      definition:
-        "Whether a method gives consistent results if repeated.",
+      definition: "Whether a method gives consistent results if repeated.",
     },
     {
       term: "Positivism",
@@ -180,7 +177,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The list of the whole population from which a sample is drawn" },
+              {
+                id: "a",
+                text: "The list of the whole population from which a sample is drawn",
+              },
               { id: "b", text: "The final sample selected" },
               { id: "c", text: "The questionnaire used in a survey" },
               { id: "d", text: "The researcher's budget" },
@@ -192,7 +192,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Sampling frame",
-                statement: "The list or population from which the sample is drawn.",
+                statement:
+                  "The list or population from which the sample is drawn.",
               },
             ],
             steps: [
@@ -260,7 +261,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Stratified sampling",
-                statement: "Population split into strata; samples drawn from each.",
+                statement:
+                  "Population split into strata; samples drawn from each.",
               },
             ],
             steps: [
@@ -285,7 +287,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "Gives every member an equal chance" },
               { id: "b", text: "Is always representative" },
               { id: "c", text: "Requires a complete sampling frame" },
-              { id: "d", text: "Continues interviewing until set numbers in each group are reached" },
+              {
+                id: "d",
+                text: "Continues interviewing until set numbers in each group are reached",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -305,7 +310,8 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(a) Continues until set numbers per group are reached.",
+            finalAnswer:
+              "(a) Continues until set numbers per group are reached.",
           },
         },
         {
@@ -328,7 +334,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Snowball sampling",
-                statement: "Respondents recruit others — useful for hidden populations.",
+                statement:
+                  "Respondents recruit others — useful for hidden populations.",
               },
             ],
             steps: [
@@ -351,7 +358,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Open-ended essay answers" },
-              { id: "b", text: "Fixed response options such as yes/no or a scale" },
+              {
+                id: "b",
+                text: "Fixed response options such as yes/no or a scale",
+              },
               { id: "c", text: "Only numerical answers" },
               { id: "d", text: "No limits on possible answers" },
             ],
@@ -362,7 +372,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Closed questions",
-                statement: "Fixed response categories producing quantifiable data.",
+                statement:
+                  "Fixed response categories producing quantifiable data.",
               },
             ],
             steps: [
@@ -421,7 +432,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Representative sample",
-                statement: "A sample whose key characteristics match those of the population.",
+                statement:
+                  "A sample whose key characteristics match those of the population.",
               },
             ],
             steps: [
@@ -471,7 +483,8 @@ export const lesson31: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Strength: efficient large-scale data. Weakness: superficial, biased answers.",
+            finalAnswer:
+              "Strength: efficient large-scale data. Weakness: superficial, biased answers.",
           },
         },
         {
@@ -524,7 +537,8 @@ export const lesson31: Lesson = {
               {
                 kind: "skill",
                 name: "Research design",
-                statement: "Aims, method, sample, questions and analysis must align.",
+                statement:
+                  "Aims, method, sample, questions and analysis must align.",
               },
             ],
             steps: [
@@ -568,7 +582,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Validity and reliability",
-                statement: "Validity = measuring what you intend; reliability = consistency.",
+                statement:
+                  "Validity = measuring what you intend; reliability = consistency.",
               },
             ],
             steps: [
@@ -687,12 +702,14 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Likert scale",
-                statement: "Fixed response scale (e.g. strongly agree to strongly disagree).",
+                statement:
+                  "Fixed response scale (e.g. strongly agree to strongly disagree).",
               },
             ],
             steps: [
               {
-                reasoning: "A Likert scale offers fixed response categories — closed format.",
+                reasoning:
+                  "A Likert scale offers fixed response categories — closed format.",
                 marks: 1,
                 markCode: "M",
               },
@@ -711,7 +728,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Social desirability bias",
-                statement: "Respondents giving answers they think are acceptable rather than truthful.",
+                statement:
+                  "Respondents giving answers they think are acceptable rather than truthful.",
               },
             ],
             steps: [
@@ -790,12 +808,14 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Quantitative data",
-                statement: "Numerical data that can be counted and statistically analysed.",
+                statement:
+                  "Numerical data that can be counted and statistically analysed.",
               },
             ],
             steps: [
               {
-                reasoning: "Quantitative data consists of numbers amenable to statistical analysis.",
+                reasoning:
+                  "Quantitative data consists of numbers amenable to statistical analysis.",
                 marks: 1,
                 markCode: "M",
               },
@@ -814,7 +834,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Secondary data",
-                statement: "Existing data is cheap but may not fit the research question.",
+                statement:
+                  "Existing data is cheap but may not fit the research question.",
               },
             ],
             steps: [
@@ -880,7 +901,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Questionnaire modes",
-                statement: "Self-completion avoids interviewer bias; administration allows probing.",
+                statement:
+                  "Self-completion avoids interviewer bias; administration allows probing.",
               },
             ],
             steps: [
@@ -924,7 +946,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "Increase the sample size" },
               { id: "b", text: "Replace the main study" },
               { id: "c", text: "Guarantee representative results" },
-              { id: "d", text: "Test and refine the questionnaire before the main study" },
+              {
+                id: "d",
+                text: "Test and refine the questionnaire before the main study",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -933,7 +958,8 @@ export const lesson31: Lesson = {
               {
                 kind: "skill",
                 name: "Pilot study",
-                statement: "A small trial run to improve the research instrument.",
+                statement:
+                  "A small trial run to improve the research instrument.",
               },
             ],
             steps: [
@@ -996,13 +1022,13 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Response rate",
-                statement: "Proportion of selected people who actually respond.",
+                statement:
+                  "Proportion of selected people who actually respond.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "Response rate = respondents / selected sample.",
+                reasoning: "Response rate = respondents / selected sample.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1026,7 +1052,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Interview as many people as possible" },
-              { id: "b", text: "Guarantee representation of key groups in the sample" },
+              {
+                id: "b",
+                text: "Guarantee representation of key groups in the sample",
+              },
               { id: "c", text: "Avoid needing a sampling frame" },
               { id: "d", text: "Select participants by convenience" },
             ],
@@ -1037,7 +1066,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Stratified advantage",
-                statement: "Guarantees each stratum is represented proportionally.",
+                statement:
+                  "Guarantees each stratum is represented proportionally.",
               },
             ],
             steps: [
@@ -1062,7 +1092,8 @@ export const lesson31: Lesson = {
               {
                 kind: "skill",
                 name: "Evaluating representativeness",
-                statement: "Compare sample composition with known population characteristics.",
+                statement:
+                  "Compare sample composition with known population characteristics.",
               },
             ],
             steps: [
@@ -1120,7 +1151,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A percentage is numerical; the others are qualitative.",
+                reasoning:
+                  "A percentage is numerical; the others are qualitative.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1139,7 +1171,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Validity vs reliability",
-                statement: "Validity = measuring the right thing; reliability = measuring consistently.",
+                statement:
+                  "Validity = measuring the right thing; reliability = measuring consistently.",
               },
             ],
             steps: [
@@ -1171,7 +1204,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Positivism vs interpretivism",
-                statement: "Positivists seek measurable causes; interpretivists seek meanings.",
+                statement:
+                  "Positivists seek measurable causes; interpretivists seek meanings.",
               },
             ],
             steps: [
@@ -1224,7 +1258,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Positivist preference",
-                statement: "Positivists favour quantitative, generalisable methods.",
+                statement:
+                  "Positivists favour quantitative, generalisable methods.",
               },
             ],
             steps: [
@@ -1249,7 +1284,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Generalisation",
-                statement: "Random samples allow findings to extend to the population.",
+                statement:
+                  "Random samples allow findings to extend to the population.",
               },
             ],
             steps: [
@@ -1290,7 +1326,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Convenience/snowball",
-                statement: "Using accessible contacts rather than random selection.",
+                statement:
+                  "Using accessible contacts rather than random selection.",
               },
             ],
             steps: [
@@ -1315,7 +1352,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Survey strengths",
-                statement: "Efficient, generalisable, quantitative — but needs careful design.",
+                statement:
+                  "Efficient, generalisable, quantitative — but needs careful design.",
               },
             ],
             steps: [
@@ -1373,7 +1411,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Interview accounts are descriptive; the others are numerical.",
+                reasoning:
+                  "Interview accounts are descriptive; the others are numerical.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1430,7 +1469,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Leading question",
-                statement: "A question phrased to push respondents toward a particular answer.",
+                statement:
+                  "A question phrased to push respondents toward a particular answer.",
               },
             ],
             steps: [
@@ -1467,8 +1507,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Define population: young people in the region.",
+                reasoning: "Define population: young people in the region.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1520,7 +1559,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Only random sampling gives equal selection probability.",
+                reasoning:
+                  "Only random sampling gives equal selection probability.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1539,7 +1579,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Sample vs size",
-                statement: "Representativeness depends on selection method, not just size.",
+                statement:
+                  "Representativeness depends on selection method, not just size.",
               },
             ],
             steps: [
@@ -1609,7 +1650,8 @@ export const lesson31: Lesson = {
               {
                 kind: "skill",
                 name: "Full research design",
-                statement: "Aim, method, sample, questions, analysis and limits.",
+                statement:
+                  "Aim, method, sample, questions, analysis and limits.",
               },
             ],
             steps: [
@@ -1692,7 +1734,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Depth vs breadth",
-                statement: "Small samples allow depth; large samples allow generalisation.",
+                statement:
+                  "Small samples allow depth; large samples allow generalisation.",
               },
             ],
             steps: [
@@ -1762,7 +1805,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Method relativism",
-                statement: "The 'best' method depends on the research question.",
+                statement:
+                  "The 'best' method depends on the research question.",
               },
             ],
             steps: [
@@ -1785,8 +1829,7 @@ export const lesson31: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Quality depends on design fit, not just numbers.",
+                reasoning: "Quality depends on design fit, not just numbers.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1820,7 +1863,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Snowballing works through respondents' social networks.",
+                reasoning:
+                  "Snowballing works through respondents' social networks.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1839,7 +1883,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Sampling bias",
-                statement: "Systematic over- or under-representation of groups in a sample.",
+                statement:
+                  "Systematic over- or under-representation of groups in a sample.",
               },
             ],
             steps: [
@@ -1876,8 +1921,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Cheap and fast — true strength for large samples.",
+                reasoning: "Cheap and fast — true strength for large samples.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1958,7 +2002,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "A written exam" },
               { id: "b", text: "A fixed set of questions read aloud" },
-              { id: "c", text: "A conversation guided by the respondent's answers" },
+              {
+                id: "c",
+                text: "A conversation guided by the respondent's answers",
+              },
               { id: "d", text: "A questionnaire" },
             ],
             correctChoiceId: "c",
@@ -1968,7 +2015,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Unstructured interview",
-                statement: "Flexible, conversational interview without fixed questions.",
+                statement:
+                  "Flexible, conversational interview without fixed questions.",
               },
             ],
             steps: [
@@ -1993,7 +2041,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "Sending a questionnaire" },
               { id: "b", text: "Watching from outside without taking part" },
               { id: "c", text: "Reading documents" },
-              { id: "d", text: "Joining the group and taking part in activities" },
+              {
+                id: "d",
+                text: "Joining the group and taking part in activities",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -2059,7 +2110,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Finish the study early" },
-              { id: "b", text: "Lose objectivity by adopting the group's values" },
+              {
+                id: "b",
+                text: "Lose objectivity by adopting the group's values",
+              },
               { id: "c", text: "Refuse to take notes" },
               { id: "d", text: "Be discovered immediately" },
             ],
@@ -2070,7 +2124,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Going native",
-                statement: "Losing objectivity by fully identifying with the group.",
+                statement:
+                  "Losing objectivity by fully identifying with the group.",
               },
             ],
             steps: [
@@ -2095,7 +2150,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "Data is easily quantified" },
               { id: "b", text: "The group welcomes the observer" },
               { id: "c", text: "The observer takes perfect notes" },
-              { id: "d", text: "People behave differently because they know they are watched" },
+              {
+                id: "d",
+                text: "People behave differently because they know they are watched",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -2104,7 +2162,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Observer effect",
-                statement: "Behaviour changes due to awareness of being observed.",
+                statement:
+                  "Behaviour changes due to awareness of being observed.",
               },
             ],
             steps: [
@@ -2196,7 +2255,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "Produce easily countable data" },
               { id: "b", text: "Require no ethics" },
-              { id: "c", text: "Reveal the meanings people attach to their experiences" },
+              {
+                id: "c",
+                text: "Reveal the meanings people attach to their experiences",
+              },
               { id: "d", text: "Are always representative" },
             ],
             correctChoiceId: "c",
@@ -2206,7 +2268,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Interpretivist methods",
-                statement: "Interpretivists seek subjective meanings — interviews fit.",
+                statement:
+                  "Interpretivists seek subjective meanings — interviews fit.",
               },
             ],
             steps: [
@@ -2329,7 +2392,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Say vs do",
-                statement: "People often report idealised behaviour, not actual behaviour.",
+                statement:
+                  "People often report idealised behaviour, not actual behaviour.",
               },
             ],
             steps: [
@@ -2516,8 +2580,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Interviews reveal what people say and think.",
+                reasoning: "Interviews reveal what people say and think.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2549,7 +2612,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Ethnography",
-                statement: "Long-term immersion gives deep understanding but risks bias.",
+                statement:
+                  "Long-term immersion gives deep understanding but risks bias.",
               },
             ],
             steps: [
@@ -2593,7 +2657,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Interviewer effect",
-                statement: "The interviewer's presence or style influences answers.",
+                statement:
+                  "The interviewer's presence or style influences answers.",
               },
             ],
             steps: [
@@ -2634,12 +2699,14 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Depth of interviews",
-                statement: "Unstructured interviews give the richest personal data.",
+                statement:
+                  "Unstructured interviews give the richest personal data.",
               },
             ],
             steps: [
               {
-                reasoning: "Unstructured interviews explore experiences in depth.",
+                reasoning:
+                  "Unstructured interviews explore experiences in depth.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2772,7 +2839,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "Statistical tables" },
               { id: "b", text: "Official documents" },
               { id: "c", text: "Interview transcripts" },
-              { id: "d", text: "Written records of what the researcher sees and hears" },
+              {
+                id: "d",
+                text: "Written records of what the researcher sees and hears",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -2781,7 +2851,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Field notes",
-                statement: "The researcher's contemporaneous record of observations.",
+                statement:
+                  "The researcher's contemporaneous record of observations.",
               },
             ],
             steps: [
@@ -2837,7 +2908,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Ethical justification",
-                statement: "Some argue covert research is justified for public benefit.",
+                statement:
+                  "Some argue covert research is justified for public benefit.",
               },
             ],
             steps: [
@@ -2884,12 +2956,14 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Interpretive data",
-                statement: "Unstructured interviews capture subjective meanings.",
+                statement:
+                  "Unstructured interviews capture subjective meanings.",
               },
             ],
             steps: [
               {
-                reasoning: "Unstructured interviews explore how people interpret their lives.",
+                reasoning:
+                  "Unstructured interviews explore how people interpret their lives.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2940,7 +3014,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Covert research ethics",
-                statement: "Covert methods raise consent issues but may be necessary.",
+                statement:
+                  "Covert methods raise consent issues but may be necessary.",
               },
             ],
             steps: [
@@ -3012,7 +3087,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It can capture behaviour people might hide in interviews" },
+              {
+                id: "a",
+                text: "It can capture behaviour people might hide in interviews",
+              },
               { id: "b", text: "It only records what people say" },
               { id: "c", text: "It always gives representative data" },
               { id: "d", text: "It requires no ethical consideration" },
@@ -3024,7 +3102,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Observation strength",
-                statement: "Observation reveals conduct that self-report may conceal.",
+                statement:
+                  "Observation reveals conduct that self-report may conceal.",
               },
             ],
             steps: [
@@ -3130,7 +3209,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "A government census" },
               { id: "b", text: "Statistical analysis" },
-              { id: "c", text: "Long-term immersion in a culture to understand it" },
+              {
+                id: "c",
+                text: "Long-term immersion in a culture to understand it",
+              },
               { id: "d", text: "A type of questionnaire" },
             ],
             correctChoiceId: "c",
@@ -3140,12 +3222,14 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Ethnography",
-                statement: "Extended fieldwork immersion to understand a culture.",
+                statement:
+                  "Extended fieldwork immersion to understand a culture.",
               },
             ],
             steps: [
               {
-                reasoning: "Ethnography involves prolonged participant observation.",
+                reasoning:
+                  "Ethnography involves prolonged participant observation.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3169,8 +3253,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Time-consuming and expensive — limits sample size.",
+                reasoning: "Time-consuming and expensive — limits sample size.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3181,8 +3264,7 @@ export const lesson31: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Expensive/small samples and interviewer influence.",
+            finalAnswer: "Expensive/small samples and interviewer influence.",
           },
         },
         {
@@ -3312,7 +3394,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Informed consent",
-                statement: "Participants agreeing to be studied with full knowledge.",
+                statement:
+                  "Participants agreeing to be studied with full knowledge.",
               },
             ],
             steps: [
@@ -3323,8 +3406,7 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Covert observation violates this principle.",
+                reasoning: "Covert observation violates this principle.",
                 marks: 1,
                 markCode: "A",
               },
@@ -3429,12 +3511,14 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Interpretivist methods",
-                statement: "Interpretivists favour qualitative, meaning-focused methods.",
+                statement:
+                  "Interpretivists favour qualitative, meaning-focused methods.",
               },
             ],
             steps: [
               {
-                reasoning: "Unstructured interviews reveal subjective meanings.",
+                reasoning:
+                  "Unstructured interviews reveal subjective meanings.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3453,7 +3537,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Overt vs covert",
-                statement: "Overt = known observation; covert = hidden observation.",
+                statement:
+                  "Overt = known observation; covert = hidden observation.",
               },
             ],
             steps: [
@@ -3491,7 +3576,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Subculture research",
-                statement: "Immersion suits understanding group norms and meanings.",
+                statement:
+                  "Immersion suits understanding group norms and meanings.",
               },
             ],
             steps: [
@@ -3581,7 +3667,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Quantitative describes data, not an interview type.",
+                reasoning:
+                  "Quantitative describes data, not an interview type.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3611,8 +3698,7 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Observation can capture deviance as it happens.",
+                reasoning: "Observation can capture deviance as it happens.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3772,7 +3858,8 @@ export const lesson31: Lesson = {
         keyFormulas: [
           {
             name: "Ethics",
-            statement: "Consent · confidentiality · no harm · right to withdraw",
+            statement:
+              "Consent · confidentiality · no harm · right to withdraw",
           },
           {
             name: "Evaluation",
@@ -3802,7 +3889,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "Observing behaviour directly" },
               { id: "b", text: "Running experiments" },
               { id: "c", text: "Interviewing people" },
-              { id: "d", text: "Systematically coding and analysing media texts or documents" },
+              {
+                id: "d",
+                text: "Systematically coding and analysing media texts or documents",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -3811,7 +3901,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Content analysis",
-                statement: "Systematic coding of texts/media for themes or patterns.",
+                statement:
+                  "Systematic coding of texts/media for themes or patterns.",
               },
             ],
             steps: [
@@ -3869,7 +3960,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "Are told nothing" },
               { id: "b", text: "Are paid for taking part" },
-              { id: "c", text: "Agree to take part after being told what the research involves" },
+              {
+                id: "c",
+                text: "Agree to take part after being told what the research involves",
+              },
               { id: "d", text: "Must join the study" },
             ],
             correctChoiceId: "c",
@@ -3904,7 +3998,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "Data is made public" },
               { id: "b", text: "Names are published" },
               { id: "c", text: "Results are secret forever" },
-              { id: "d", text: "Participants' identities and answers are protected" },
+              {
+                id: "d",
+                text: "Participants' identities and answers are protected",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -3937,7 +4034,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "No variables exist" },
               { id: "b", text: "Experiments are illegal" },
-              { id: "c", text: "Social life cannot be controlled like a laboratory" },
+              {
+                id: "c",
+                text: "Social life cannot be controlled like a laboratory",
+              },
               { id: "d", text: "Sociologists lack funding" },
             ],
             correctChoiceId: "c",
@@ -3947,7 +4047,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Experimental limits",
-                statement: "Social settings resist the control experiments need.",
+                statement:
+                  "Social settings resist the control experiments need.",
               },
             ],
             steps: [
@@ -4005,7 +4106,10 @@ export const lesson31: Lesson = {
             choices: [
               { id: "a", text: "People's private thoughts" },
               { id: "b", text: "Actual crime rates" },
-              { id: "c", text: "How the media represents different social groups" },
+              {
+                id: "c",
+                text: "How the media represents different social groups",
+              },
               { id: "d", text: "Economic growth" },
             ],
             correctChoiceId: "c",
@@ -4020,8 +4124,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Analysing texts shows how groups are portrayed.",
+                reasoning: "Analysing texts shows how groups are portrayed.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4040,7 +4143,10 @@ export const lesson31: Lesson = {
               { id: "a", text: "Are always qualitative" },
               { id: "b", text: "Are always falsified" },
               { id: "c", text: "Cannot be counted" },
-              { id: "d", text: "Are collected for political or administrative purposes, not research" },
+              {
+                id: "d",
+                text: "Are collected for political or administrative purposes, not research",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -4049,7 +4155,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Official statistics",
-                statement: "Collected for administration, may reflect political agendas.",
+                statement:
+                  "Collected for administration, may reflect political agendas.",
               },
             ],
             steps: [
@@ -4088,8 +4195,7 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Withdrawal must be possible without consequence.",
+                reasoning: "Withdrawal must be possible without consequence.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4108,7 +4214,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Research ethics",
-                statement: "Consent, confidentiality, no harm, right to withdraw.",
+                statement:
+                  "Consent, confidentiality, no harm, right to withdraw.",
               },
             ],
             steps: [
@@ -4263,7 +4370,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Diaries as data",
-                statement: "First-hand personal accounts — primary qualitative data.",
+                statement:
+                  "First-hand personal accounts — primary qualitative data.",
               },
             ],
             steps: [
@@ -4354,7 +4462,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Content analysis choice",
-                statement: "Useful for studying representations without contact.",
+                statement:
+                  "Useful for studying representations without contact.",
               },
             ],
             steps: [
@@ -4466,7 +4575,10 @@ export const lesson31: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The researcher controls all variables" },
-              { id: "b", text: "Nature creates the conditions for comparison without researcher manipulation" },
+              {
+                id: "b",
+                text: "Nature creates the conditions for comparison without researcher manipulation",
+              },
               { id: "c", text: "No data is collected" },
               { id: "d", text: "It is always unethical" },
             ],
@@ -4681,7 +4793,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "No harm principle",
-                statement: "Research can have unforeseen psychological effects.",
+                statement:
+                  "Research can have unforeseen psychological effects.",
               },
             ],
             steps: [
@@ -4733,7 +4846,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Secondary data avoids the cost of primary collection.",
+                reasoning:
+                  "Secondary data avoids the cost of primary collection.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4752,7 +4866,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Deception",
-                statement: "Withholding or misrepresenting the research's true nature.",
+                statement:
+                  "Withholding or misrepresenting the research's true nature.",
               },
             ],
             steps: [
@@ -4828,7 +4943,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Causation problem",
-                statement: "Social variables cannot be isolated and manipulated.",
+                statement:
+                  "Social variables cannot be isolated and manipulated.",
               },
             ],
             steps: [
@@ -4869,7 +4985,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Historical data",
-                statement: "Long-term change needs longitudinal/secondary sources.",
+                statement:
+                  "Long-term change needs longitudinal/secondary sources.",
               },
             ],
             steps: [
@@ -4894,7 +5011,8 @@ export const lesson31: Lesson = {
               {
                 kind: "principle",
                 name: "Acknowledging limits",
-                statement: "Transparency about weaknesses strengthens credibility.",
+                statement:
+                  "Transparency about weaknesses strengthens credibility.",
               },
             ],
             steps: [
@@ -5010,7 +5128,8 @@ export const lesson31: Lesson = {
               {
                 kind: "definition",
                 name: "Anonymity vs confidentiality",
-                statement: "Anonymity = no identity known; confidentiality = identity protected.",
+                statement:
+                  "Anonymity = no identity known; confidentiality = identity protected.",
               },
             ],
             steps: [
@@ -5053,8 +5172,7 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "They estimate response rates and time needed.",
+                reasoning: "They estimate response rates and time needed.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5206,8 +5324,7 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Measure grades before and after for comparison.",
+                reasoning: "Measure grades before and after for comparison.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5474,8 +5591,7 @@ export const lesson31: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Poor design undermines even a 'good' method.",
+                reasoning: "Poor design undermines even a 'good' method.",
                 marks: 1,
                 markCode: "A",
               },
@@ -5492,7 +5608,10 @@ export const lesson31: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "They may reflect political definitions or agendas" },
+              {
+                id: "a",
+                text: "They may reflect political definitions or agendas",
+              },
               { id: "b", text: "They cannot be compared" },
               { id: "c", text: "They cost too much" },
               { id: "d", text: "They are always inaccurate" },
@@ -5540,8 +5659,7 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Requires a representative sample to be valid.",
+                reasoning: "Requires a representative sample to be valid.",
                 marks: 1,
                 markCode: "A",
               },

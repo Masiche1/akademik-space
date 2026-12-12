@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, decayFigure, forceFigure, processFigure, solarSystemFigure, starFigure } from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "s8-u3-lesson-3-3",
@@ -61,10 +62,12 @@ export const lesson33: Lesson = {
           {
             heading: "Moon phases and eclipses",
             body: "The Moon does not make its own light. It reflects sunlight, and half of it is always lit. As the Moon orbits Earth, which takes about **29.5 days** to go through all its phases, we see different amounts of the lit half. At **new moon** the lit side faces away from Earth. At **full moon** the whole lit side faces Earth.\n\nA **solar eclipse** happens at new moon, when the Moon is exactly between the Sun and Earth. A **lunar eclipse** happens at full moon, when Earth is exactly between the Sun and Moon and Earth's shadow falls on the Moon. Eclipses do not happen every month because the Moon's orbit is tilted about $5^\\circ$ compared with Earth's orbit, so the three bodies rarely line up exactly.",
+            figure: solarSystemFigure({ caption: "Moon phases and eclipses" }),
           },
           {
             heading: "Seasons",
             body: "Seasons are caused by Earth's **axis tilt** of about $23.5^\\circ$, not by distance from the Sun. The axis always points in the same direction in space while Earth orbits the Sun once in about 365 days.\n\nWhen the Northern Hemisphere is tilted toward the Sun, sunlight hits it more directly and days are longer. That hemisphere has summer, and the Southern Hemisphere has winter at the same time. Six months later the situation reverses. Earth is actually closest to the Sun in early January, in the middle of Northern Hemisphere winter.",
+            figure: solarSystemFigure({ caption: "Seasons" }),
           },
         ],
         keyFormulas: [
@@ -87,6 +90,7 @@ export const lesson33: Lesson = {
             "A full moon occurs on March 1. About when is the next new moon?",
           solution:
             "A full cycle takes about 29.5 days, so full moon to new moon is half a cycle: $29.5 \\div 2 \\approx 14.75$ days. The next new moon is about 15 days later, around March 16.",
+          figure: processFigure([{"title":"A full cycle takes about 29.","icon":"arrow-right"},{"title":"5 days, so full moon to new moon is…","icon":"flask"},{"title":"5 2 14.","icon":"check-circle"},{"title":"The next new moon is about 15 days…","icon":"book-open"}], { caption: "A full moon occurs on March 1. About when is the next new moon?" }),
         },
       },
       questions: [
@@ -372,10 +376,12 @@ export const lesson33: Lesson = {
           {
             heading: "Gravity and scale",
             body: "**Gravity** is an attractive force between all objects with mass. It grows with the masses of the objects and gets weaker as the distance between them increases. If the distance doubles, the force becomes one quarter as large.\n\nThe Sun contains about 99.8% of the mass in the solar system, so its gravity holds the planets in orbit. Gravity also holds moons around planets, and holds billions of stars together in a **galaxy**. Our galaxy is the Milky Way, and the solar system is one small part of it.\n\nThe solar system has huge differences in scale. The Sun is about 109 times wider than Earth. Light from the Sun takes about 8.3 minutes to reach Earth, but light from the next nearest star takes more than 4 years.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Gravity and scale" }),
           },
           {
             heading: "The geologic time scale",
             body: "Earth is about **4.6 billion years** old. Scientists divide this time into eons, eras and periods using changes in rock layers and fossils. Dating rocks and fossils with radioactive decay gives ages in years.\n\nMost of Earth's history is very long ago. Single-celled life appeared early, but animals with hard shells appeared only about 540 million years ago. Dinosaurs went extinct about 66 million years ago. Modern humans appeared only about 300,000 years ago, a tiny fraction of the total.\n\nA scale model helps show this. If 1 meter stands for 100 million years, Earth's history is a 46 meter line.",
+            figure: decayFigure({ caption: "The geologic time scale" }),
           },
         ],
         keyFormulas: [
@@ -396,6 +402,7 @@ export const lesson33: Lesson = {
             "On a scale where 1 meter equals 100 million years, how far from the start of the 46 meter line did the dinosaurs go extinct (66 million years ago)?",
           solution:
             "The dinosaurs went extinct 66 million years before today, which is $66 \\div 100 = 0.66$ m from the end of the line. From the start (4.6 billion years ago) it is $46 - 0.66 = 45.34$ m.",
+          figure: starFigure({ caption: "On a scale where 1 meter equals 100 million years, how far from the s…" }),
         },
       },
       questions: [
@@ -662,6 +669,42 @@ export const lesson33: Lesson = {
             ],
             examinerNote:
               "(a) Reject size or density alone. (b) Allow 25% of F or 0.25F. (c) Allow 109 only; accept 109.4 with M1 A1 if rounded later. (d) Allow 'the Sun is most massive' for the first mark.",
+          },
+        },
+        {
+          id: "s8-u3-gravity-scale-time-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Earth in Space — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

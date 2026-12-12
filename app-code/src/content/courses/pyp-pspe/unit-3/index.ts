@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "pyppe-u3",
   code: "3",
   title: "Learning to Learn and Active Citizenship",
-  description: "Build learning strategies, resilience, responsibility and participation that support lifelong wellbeing and community action.",
+  description:
+    "Build learning strategies, resilience, responsibility and participation that support lifelong wellbeing and community action.",
   lessons: [lesson31, lesson32, lesson33],
 };

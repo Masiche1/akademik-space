@@ -41,10 +41,40 @@ export const lesson33: Lesson = {
           {
             heading: "What is a pictogram?",
             body: "A **pictogram** shows data using pictures or symbols. Each symbol stands for a number — check the **key** to see what one symbol means. If the key says '1 star = 2 children', then 3 stars = 6 children.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Favourite fruit",
+                  columns: ["Fruit", "Symbols"],
+                  rows: [
+                    ["Apple", "● ● ●"],
+                    ["Banana", "● ●"],
+                    ["Orange", "● ● ● ●"],
+                  ],
+                },
+              ],
+              caption: "Key: 1 ● = 2 children.",
+            },
           },
           {
             heading: "Reading a pictogram",
             body: "To read a pictogram: 1) find the row or column for your category, 2) count the symbols, 3) multiply by the key value. For 'favourite fruit' with key '1 apple = 3 votes': 4 apple symbols = 4 × 3 = 12 votes.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Favourite fruit",
+                  columns: ["Fruit", "Symbols", "Votes (× 3)"],
+                  rows: [
+                    ["Apple", "● ● ● ●", "12"],
+                    ["Banana", "● ● ●", "9"],
+                    ["Orange", "● ● ● ● ●", "15"],
+                  ],
+                },
+              ],
+              caption: "Key: 1 ● = 3 votes.",
+            },
           },
           {
             heading: "Comparing data",
@@ -65,6 +95,20 @@ export const lesson33: Lesson = {
           problem:
             "A pictogram shows favourite pets. Key: 1 paw = 2 children. Cats have 5 paws, Dogs have 3 paws. How many children chose cats?",
           solution: "5 paws × 2 = 10 children chose cats.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite pets",
+                columns: ["Pet", "Paws", "Children (× 2)"],
+                rows: [
+                  ["Cats", "5", "10"],
+                  ["Dogs", "3", "6"],
+                ],
+              },
+            ],
+            caption: "Key: 1 paw = 2 children.",
+          },
         },
       },
       questions: [
@@ -252,6 +296,52 @@ export const lesson33: Lesson = {
             commonErrors: ["Forgetting to use the key when finding the total."],
           },
         },
+        {
+          id: "edpm1-u3-pic-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The pictogram shows favourite colours. The key says 1 ● = 3 children. How many children chose Blue?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite colours",
+                columns: ["Colour", "Symbols"],
+                rows: [
+                  ["Red", "● ● ● ●"],
+                  ["Blue", "● ●"],
+                  ["Green", "● ● ●"],
+                ],
+              },
+            ],
+            caption: "Key: 1 ● = 3 children.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Children choosing blue", answer: 6, tolerance: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Pictogram key",
+                statement: "Blue has 2 symbols; 2 × 3 = 6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Count Blue's symbols (2) and multiply by the key (3): 6 children.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "6 children",
+            commonErrors: ["Answering 2 — forgetting to use the key."],
+          },
+        },
       ],
     },
     {
@@ -263,6 +353,23 @@ export const lesson33: Lesson = {
           {
             heading: "Tally marks",
             body: "Tally marks count quickly: | = 1, || = 2, ||| = 3, |||| = 4, and a group of five is written ||||| with a line through it. The fifth mark crosses the four — this makes counting groups of 5 easy. To count a tally chart, count the complete groups of 5 first, then add the extra marks.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Tally marks",
+                  columns: ["Count", "Tally"],
+                  rows: [
+                    ["1", "|"],
+                    ["2", "||"],
+                    ["3", "|||"],
+                    ["4", "||||"],
+                    ["5", "|||||"],
+                  ],
+                },
+              ],
+              caption: "The fifth mark crosses the four to make a group of 5.",
+            },
           },
           {
             heading: "Making a tally chart",
@@ -271,6 +378,21 @@ export const lesson33: Lesson = {
           {
             heading: "Reading a tally chart",
             body: "A tally chart shows categories with tally marks. To find the total for a category, count the groups of 5 (×5) plus the leftover marks. To compare, look at which category has the most tallies. To find 'how many more', subtract the totals.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Favourite colours",
+                  columns: ["Colour", "Tally", "Total"],
+                  rows: [
+                    ["Red", "||||| ||", "7"],
+                    ["Blue", "||||| ||||| |||", "13"],
+                    ["Green", "||||", "4"],
+                  ],
+                },
+              ],
+              caption: "Count groups of 5 first, then add the extra marks.",
+            },
           },
         ],
         keyFormulas: [
@@ -287,6 +409,17 @@ export const lesson33: Lesson = {
           problem:
             "A tally chart shows ||||| ||| for 'Red'. How many chose Red?",
           solution: "One group of 5 plus 3 more = 5 + 3 = 8.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite colour",
+                columns: ["Choice", "Tally"],
+                rows: [["Red", "||||| |||"]],
+              },
+            ],
+            caption: "A crossed group of 5 plus 3 extra marks.",
+          },
         },
       },
       questions: [
@@ -461,6 +594,53 @@ export const lesson33: Lesson = {
             ],
             finalAnswer: "12, 18, 14; Banana; 44 children",
             commonErrors: ["Miscounting the groups of five."],
+          },
+        },
+        {
+          id: "edpm1-u3-tally-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Look at the tally chart. How many children chose Green?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Favourite colours",
+                columns: ["Colour", "Tally"],
+                rows: [
+                  ["Red", "||||| ||"],
+                  ["Blue", "||||| ||||| |||"],
+                  ["Green", "||||| ||||"],
+                ],
+              },
+            ],
+            caption: "Count the groups of 5, then the extra marks.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Children choosing green", answer: 9, tolerance: 0 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Tally counting",
+                statement: "Green: one group of 5 plus 4 extra = 9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Green has ||||| |||| = 5 + 4 = 9.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "9 children",
+            commonErrors: [
+              "Counting the crossed group as 6 marks instead of 5.",
+            ],
           },
         },
       ],

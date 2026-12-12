@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forceFigure } from "../figures.ts";
 
 export const lesson53: Lesson = {
   id: "s8-u5-lesson-5-3",
@@ -47,10 +48,12 @@ export const lesson53: Lesson = {
           {
             heading: "Key equations",
             body: "- **Speed**: $v = \\frac{d}{t}$ → $d = vt$ → $t = \\frac{d}{v}$\n- **Acceleration**: $a = \\frac{\\Delta v}{\\Delta t}$\n- **Final velocity**: $v_f = v_i + at$\n- **Distance with acceleration**: $d = v_i t + \\frac{1}{2}at^2$\n\nChoose the right equation based on what's given and what's needed.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Key equations" }),
           },
           {
             heading: "Problem-solving strategy",
             body: "1. **Identify** what's given (distance, time, speed, acceleration).\n2. **Choose** the equation that relates them.\n3. **Substitute** values with units.\n4. **Solve** for the unknown.\n5. **Check** units and reasonableness.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Problem-solving strategy" }),
           },
         ],
         keyFormulas: [
@@ -72,6 +75,7 @@ export const lesson53: Lesson = {
             "A car accelerates from 10 m/s to 30 m/s in 4 seconds. How far does it travel?",
           solution:
             "$d = \\frac{v_i + v_f}{2} \\times t = \\frac{10 + 30}{2} \\times 4 = 20 \\times 4 = 80$ m.",
+          figure: acctTable(["Key point"], [["d = v i + v f 2 t = 10 + 30 2 4 = 20 4 = 80 m."]], { caption: "A car accelerates from 10 m/s to 30 m/s in 4 seconds. How far does it…" }),
         },
       },
       questions: [
@@ -244,10 +248,12 @@ export const lesson53: Lesson = {
           {
             heading: "Free fall",
             body: "**Free fall** is motion under gravity alone (ignoring air resistance). All objects fall with the same acceleration $g \\approx 9.8$ m/s² regardless of mass.\n\n- Velocity increases by 9.8 m/s each second.\n- Distance fallen increases with time squared.\n- At the same height, objects thrown together land together.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"},{"name":"friction","direction":"left"}], blockLabel: "object", caption: "Free fall" }),
           },
           {
             heading: "Projectile motion",
             body: "**Projectile motion** combines horizontal and vertical motion:\n\n- **Horizontal**: constant velocity (no horizontal force).\n- **Vertical**: constant acceleration due to gravity.\n\nThe path is a **parabola**. Maximum height occurs when vertical velocity = 0.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Projectile motion" }),
           },
         ],
         keyFormulas: [
@@ -267,6 +273,7 @@ export const lesson53: Lesson = {
             "A ball is dropped from 20 m. How long to hit the ground? ($g = 9.8$ m/s²)",
           solution:
             "$d = \\frac{1}{2}gt^2$ → $20 = \\frac{1}{2} \\times 9.8 \\times t^2$ → $t = \\sqrt{40/9.8} \\approx 2.0$ s.",
+          figure: acctTable(["Key point"], [["d = 1 2 gt 2 → $20 = 1 2 9."],["8 t 2 → t = 40/9."],["8 2."]], { caption: "A ball is dropped from 20 m. How long to hit the ground? (g = 9.8 m/s…" }),
         },
       },
       questions: [
@@ -455,10 +462,12 @@ export const lesson53: Lesson = {
           {
             heading: "Vehicles and transport",
             body: "Motion concepts apply to vehicles:\n\n- **Speed limits**: based on stopping distance and reaction time.\n- **Braking distance**: $d = \\frac{v^2}{2a}$ — increases with speed squared.\n- **Acceleration**: how quickly vehicles speed up or slow down.\n- **Safety features**: seatbelts, airbags, crumple zones use force concepts.",
+            figure: forceFigure({ forces: [{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "Vehicles and transport" }),
           },
           {
             heading: "Sports and everyday motion",
             body: "- **Athletics**: sprint times, throwing distances, projectile motion.\n- **Driving**: reaction time, braking distance, following distance.\n- **Safety**: why helmets, seatbelts, and speed limits matter.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Sports and everyday motion" }),
           },
         ],
         keyFormulas: [
@@ -480,6 +489,7 @@ export const lesson53: Lesson = {
             "Why does braking distance increase dramatically with speed?",
           solution:
             "Because $d \\propto v^2$ — doubling speed quadruples braking distance.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Why does braking distance increase dramatically with speed?" }),
         },
       },
       questions: [
@@ -662,6 +672,42 @@ export const lesson53: Lesson = {
             finalAnswer:
               "(a) 15 m (b) 56.25 m (c) 71.25 m (d) Braking ×4, reaction ×2.",
             commonErrors: ["Forgetting reaction distance."],
+          },
+        },
+        {
+          id: "s8-u5-applications-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Motion Problems and Applications — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

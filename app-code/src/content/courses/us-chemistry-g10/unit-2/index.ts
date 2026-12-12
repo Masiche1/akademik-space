@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "chem10-u2",
   code: "2",
   title: "Bonding and Properties of Matter",
-  description: "Explain how atoms bond, predict the shapes and polarity of molecules, relate intermolecular forces to physical properties, interpret phase diagrams and heating curves, and solve gas law problems using kelvin temperatures.",
+  description:
+    "Explain how atoms bond, predict the shapes and polarity of molecules, relate intermolecular forces to physical properties, interpret phase diagrams and heating curves, and solve gas law problems using kelvin temperatures.",
   lessons: [lesson21, lesson22, lesson23],
 };

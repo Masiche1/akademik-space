@@ -348,6 +348,47 @@ export const exam11: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u1-x1-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the value of each digit in a two-digit number. What is the number?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Digit", "Place", "Value"],
+                rows: [
+                  ["7", "Tens", "70"],
+                  ["4", "Ones", "4"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number", answer: 74, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Place value",
+                statement: "70 + 4 = 74.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the place values: 70 + 4 = 74.",
+                working: "74",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "74",
+            commonErrors: ["Writing 47 — swapping the tens and ones digits."],
+          },
+        },
       ],
     },
   ],

@@ -36,6 +36,24 @@ export const lesson42: Lesson = {
           {
             heading: "Equations with unknowns both sides",
             body: "Solve 3x + 5 = 2x + 12: collect x terms on one side — subtract 2x from both sides → x + 5 = 12 → x = 7. Always keep the equation balanced by doing the same to both sides.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Values of both sides",
+                  columns: ["x", "3x + 5", "2x + 12"],
+                  rows: [
+                    ["2", "11", "16"],
+                    ["4", "17", "20"],
+                    ["6", "23", "24"],
+                    ["7", "26", "26"],
+                    ["8", "29", "28"],
+                  ],
+                },
+              ],
+              caption:
+                "The two expressions are equal when x = 7 — that is the solution.",
+            },
           },
           {
             heading: "Formulae",
@@ -49,6 +67,26 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "Rearrange A = ½bh to make h the subject",
           solution: "A = ½bh → 2A = bh → h = 2A ÷ b.",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 9], y: [0, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [7, 1],
+                  [1, 5],
+                ],
+                label: "",
+              },
+              { t: "label", at: [4, 0.3], text: "b" },
+              { t: "label", at: [0.2, 3], text: "h" },
+              { t: "label", at: [4, 4.4], text: "A = ½bh" },
+            ],
+            caption:
+              "The area of a triangle is half the base times the height.",
+          },
         },
       },
       questions: [
@@ -178,6 +216,57 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong rearrangement."],
           },
         },
+        {
+          id: "edpm6-u4-al-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows values of the expression 4x − 3. The equation 4x − 3 = 9 is solved by which value of x?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Values of 4x − 3",
+                columns: ["x", "4x − 3"],
+                rows: [
+                  ["1", "1"],
+                  ["2", "5"],
+                  ["3", "9"],
+                  ["4", "13"],
+                  ["5", "17"],
+                  ["6", "21"],
+                ],
+              },
+            ],
+            caption: "Find the row where 4x − 3 equals 9.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 3, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Solving by inspection",
+                statement: "4x − 3 = 9 when x = 3, since 4(3) − 3 = 9.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the table: 4x − 3 = 9 in the row where x = 3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: x = 3.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "x = 3",
+            commonErrors: ["Reading the value column instead of the x column."],
+          },
+        },
       ],
     },
     {
@@ -189,6 +278,23 @@ export const lesson42: Lesson = {
           {
             heading: "Linear sequences",
             body: "Linear sequences change by a constant amount. Find the common difference first, then the nth term rule: nth term = dn + c. For 5, 8, 11, 14: d = 3, first term 5 = 3(1) + 2, so nth term = 3n + 2.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Sequence 5, 8, 11, 14",
+                  columns: ["n", "Term", "Difference"],
+                  rows: [
+                    ["1", "5", "—"],
+                    ["2", "8", "+3"],
+                    ["3", "11", "+3"],
+                    ["4", "14", "+3"],
+                  ],
+                },
+              ],
+              caption:
+                "Constant difference +3 means linear: nth term = 3n + 2.",
+            },
           },
           {
             heading: "Quadratic sequences",
@@ -201,6 +307,22 @@ export const lesson42: Lesson = {
         workedExample: {
           problem: "Find the nth term of 4, 7, 10, 13",
           solution: "d = 3; 4 = 3(1) + 1; nth term = 3n + 1.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sequence 4, 7, 10, 13",
+                columns: ["n", "Term", "Difference"],
+                rows: [
+                  ["1", "4", "—"],
+                  ["2", "7", "+3"],
+                  ["3", "10", "+3"],
+                  ["4", "13", "+3"],
+                ],
+              },
+            ],
+            caption: "d = 3 and first term 4 = 3(1) + 1, so nth term = 3n + 1.",
+          },
         },
       },
       questions: [
@@ -325,6 +447,73 @@ export const lesson42: Lesson = {
             commonErrors: ["Wrong identification."],
           },
         },
+        {
+          id: "edpm6-u4-se-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows the first five terms of a sequence. The second differences are constant. Which rule generates this sequence?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sequence terms",
+                columns: ["n", "Term", "1st difference", "2nd difference"],
+                rows: [
+                  ["1", "3", "—", "—"],
+                  ["2", "7", "+4", "—"],
+                  ["3", "13", "+6", "+2"],
+                  ["4", "21", "+8", "+2"],
+                  ["5", "31", "+10", "+2"],
+                ],
+              },
+            ],
+            caption:
+              "Constant second difference of 2 suggests a quadratic rule.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$n^2 + n + 1$" },
+              { id: "b", text: "$n^2 + n$" },
+              { id: "c", text: "$2n + 1$" },
+              { id: "d", text: "$n^2 + 1$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Quadratic sequences",
+                statement:
+                  "$n^2 + n + 1$ gives 3, 7, 13, 21, 31 for n = 1 to 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Test each rule against the table: n = 1 gives 3 only for $n^2 + n + 1$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check n = 3: $3^2 + 3 + 1 = 13$ — matches the table.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: nth term = $n^2 + n + 1$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(a)** $n^2 + n + 1$",
+            commonErrors: [
+              "Choosing $n^2 + n$ — that sequence starts 2, 6, 12, 20, 30, one less at each term.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -348,6 +537,25 @@ export const lesson42: Lesson = {
             "A rectangle's length is 3 cm more than twice its width. Perimeter = 34 cm. Find width.",
           solution:
             "2(w + 2w + 3) = 34 → 6w + 6 = 34 → w = 28/6... let w = width, l = 2w + 3. Perimeter = 2(w + l) = 2(w + 2w + 3) = 6w + 6 = 34 → w = 28/6. Adjust: if perimeter = 36, w = 5.",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 10], y: [0, 8] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 1],
+                  [8, 1],
+                  [8, 5],
+                  [1, 5],
+                ],
+                label: "",
+              },
+              { t: "label", at: [4.5, 0.3], text: "2w + 3" },
+              { t: "label", at: [0.2, 3], text: "w" },
+            ],
+            caption: "Length = 2w + 3, width = w; perimeter = 2(w + l).",
+          },
         },
       },
       questions: [
@@ -472,6 +680,63 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "9 items",
             commonErrors: ["Wrong stage order."],
+          },
+        },
+        {
+          id: "edpm6-u4-pz-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows cinema ticket sales. What is the total revenue from all tickets sold?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ticket sales",
+                columns: ["Ticket", "Price", "Number sold"],
+                rows: [
+                  ["Adult", "£12", "45"],
+                  ["Child", "£8", "60"],
+                ],
+              },
+            ],
+            caption: "Revenue = price × number sold, for each ticket type.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Total revenue", answer: 1020, tolerance: 0, unit: "£" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Multi-step revenue",
+                statement:
+                  "Adults: 45 × £12 = £540; children: 60 × £8 = £480; total £1020.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Adults: 45 × £12 = £540.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Children: 60 × £8 = £480.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total revenue = £540 + £480 = £1020.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£1020",
+            commonErrors: [
+              "Adding prices and quantities separately instead of multiplying each pair first.",
+            ],
           },
         },
       ],

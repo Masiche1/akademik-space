@@ -213,7 +213,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Parameters receive the arguments used in a function call.",
+                reasoning:
+                  "Parameters receive the arguments used in a function call.",
                 marks: 1,
                 markCode: "A",
               },
@@ -481,8 +482,7 @@ export const lesson32: Lesson = {
               {
                 kind: "technique",
                 name: "Function call",
-                statement:
-                  "Replace each parameter with its argument value.",
+                statement: "Replace each parameter with its argument value.",
               },
             ],
             steps: [
@@ -540,8 +540,7 @@ export const lesson32: Lesson = {
               {
                 kind: "technique",
                 name: "Modular testing",
-                statement:
-                  "Small functions can be checked independently.",
+                statement: "Small functions can be checked independently.",
               },
             ],
             steps: [
@@ -572,8 +571,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "FUNCTION isEven(n): RETURN n mod 2 = 0.",
+                reasoning: "FUNCTION isEven(n): RETURN n mod 2 = 0.",
                 marks: 1,
                 markCode: "M",
               },
@@ -584,12 +582,14 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Test an even input such as isEven(8), expecting TRUE.",
+                reasoning:
+                  "Test an even input such as isEven(8), expecting TRUE.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Test an odd input such as isEven(7), expecting FALSE.",
+                reasoning:
+                  "Test an odd input such as isEven(7), expecting FALSE.",
                 marks: 1,
                 markCode: "A",
               },
@@ -655,7 +655,7 @@ export const lesson32: Lesson = {
               { id: "b", text: "Assume negative inputs cannot occur" },
               {
                 id: "c",
-                text: "Trace the function with a negative input and inspect each step"
+                text: "Trace the function with a negative input and inspect each step",
               },
               { id: "d", text: "Change every number in the program" },
             ],
@@ -666,8 +666,7 @@ export const lesson32: Lesson = {
               {
                 kind: "technique",
                 name: "Boundary testing",
-                statement:
-                  "Test edge cases that may expose faulty conditions.",
+                statement: "Test edge cases that may expose faulty conditions.",
               },
             ],
             steps: [
@@ -851,7 +850,7 @@ export const lesson32: Lesson = {
               { id: "b", text: "To store data permanently" },
               {
                 id: "c",
-                text: "To provide agreed rules for sending and receiving data"
+                text: "To provide agreed rules for sending and receiving data",
               },
               { id: "d", text: "To remove the need for packets" },
             ],
@@ -991,8 +990,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "1110 = 8 + 4 + 2 = 14, larger than 10, 12 and 9.",
+                reasoning: "1110 = 8 + 4 + 2 = 14, larger than 10, 12 and 9.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1048,7 +1046,7 @@ export const lesson32: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Directs packets towards their destination network"
+                text: "Directs packets towards their destination network",
               },
               { id: "b", text: "Converts all data to binary" },
               { id: "c", text: "Removes the need for protocols" },
@@ -1072,8 +1070,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Directs packets towards their destination network",
+            finalAnswer: "Directs packets towards their destination network",
           },
         },
         {
@@ -1218,7 +1215,8 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Both use the same place values, so decimal values can be compared directly.",
+                reasoning:
+                  "Both use the same place values, so decimal values can be compared directly.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1249,7 +1247,8 @@ export const lesson32: Lesson = {
               {
                 kind: "technique",
                 name: "Bits, packets and binary",
-                statement: "8 bits per byte; packets = data / size; sum binary place values.",
+                statement:
+                  "8 bits per byte; packets = data / size; sum binary place values.",
               },
             ],
             steps: [
@@ -1295,7 +1294,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Sequence number",
-                statement: "Identifies a packet's position in the original data.",
+                statement:
+                  "Identifies a packet's position in the original data.",
               },
             ],
             steps: [

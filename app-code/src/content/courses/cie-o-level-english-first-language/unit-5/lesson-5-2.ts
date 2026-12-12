@@ -368,7 +368,8 @@ export const lesson152: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Exposition = introduction of characters and setting.",
+                reasoning:
+                  "Exposition = introduction of characters and setting.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -388,7 +389,10 @@ export const lesson152: Lesson = {
               { id: "a", text: "The quiet opening of the story" },
               { id: "b", text: "A list of characters" },
               { id: "c", text: "The final paragraph" },
-              { id: "d", text: "A series of events that escalate toward the climax" },
+              {
+                id: "d",
+                text: "A series of events that escalate toward the climax",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -408,7 +412,8 @@ export const lesson152: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** A series of events that escalate toward the climax",
+            finalAnswer:
+              "**(d)** A series of events that escalate toward the climax",
             commonErrors: ["Confusing rising action with exposition."],
           },
         },
@@ -443,7 +448,9 @@ export const lesson152: Lesson = {
             ],
             finalAnswer:
               "Dialogue reveals personality and relationships dynamically, making characters feel real.",
-            commonErrors: ["Saying dialogue is 'more interesting' without mechanism."],
+            commonErrors: [
+              "Saying dialogue is 'more interesting' without mechanism.",
+            ],
           },
         },
         {
@@ -463,7 +470,8 @@ export const lesson152: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The want defines what the character is trying to achieve.",
+                reasoning:
+                  "The want defines what the character is trying to achieve.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -480,7 +488,9 @@ export const lesson152: Lesson = {
             ],
             finalAnswer:
               "The want sets goals; obstacles create conflict; pursuit generates plot events.",
-            commonErrors: ["Describing events without linking them to motivation."],
+            commonErrors: [
+              "Describing events without linking them to motivation.",
+            ],
           },
         },
         {
@@ -510,7 +520,8 @@ export const lesson152: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Readers infer personality themselves, which feels real.",
+                reasoning:
+                  "Readers infer personality themselves, which feels real.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -522,7 +533,9 @@ export const lesson152: Lesson = {
             ],
             finalAnswer:
               "Actions and choices demonstrate traits concretely, letting readers infer a real personality.",
-            commonErrors: ["Listing traits without showing them through action."],
+            commonErrors: [
+              "Listing traits without showing them through action.",
+            ],
           },
         },
         {
@@ -545,7 +558,8 @@ export const lesson152: Lesson = {
               {
                 kind: "definition",
                 name: "Resolution",
-                statement: "The part where the conflict is settled or concluded.",
+                statement:
+                  "The part where the conflict is settled or concluded.",
               },
             ],
             steps: [
@@ -567,7 +581,10 @@ export const lesson152: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Each event causes the next, building logic and tension" },
+              {
+                id: "a",
+                text: "Each event causes the next, building logic and tension",
+              },
               { id: "b", text: "Readers prefer lists of events" },
               { id: "c", text: "It saves the writer time" },
               { id: "d", text: "There is no reason" },
@@ -590,7 +607,8 @@ export const lesson152: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(a)** Each event causes the next, building logic and tension",
+            finalAnswer:
+              "**(a)** Each event causes the next, building logic and tension",
             commonErrors: ["Choosing 'no reason' — causality is essential."],
           },
         },
@@ -611,7 +629,8 @@ export const lesson152: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Any two of action, dialogue, interior thought, choices.",
+                reasoning:
+                  "Any two of action, dialogue, interior thought, choices.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -652,14 +671,17 @@ export const lesson152: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "The mirror deepens the reader's understanding of the character.",
+                reasoning:
+                  "The mirror deepens the reader's understanding of the character.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer:
               "Setting can mirror inner feelings or contrast them, deepening characterisation.",
-            commonErrors: ["Describing setting without linking it to character."],
+            commonErrors: [
+              "Describing setting without linking it to character.",
+            ],
           },
         },
         {
@@ -679,7 +701,8 @@ export const lesson152: Lesson = {
               {
                 kind: "convention",
                 name: "Narrative planning",
-                statement: "Conflict+escalation+climax+resolution=complete plot.",
+                statement:
+                  "Conflict+escalation+climax+resolution=complete plot.",
               },
             ],
             steps: [
@@ -735,13 +758,33 @@ export const lesson152: Lesson = {
             finalAnswer:
               "(a) clear conflict (b) two escalating events (c) turning point (d) settled conflict",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Conflict clear.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Conflict clear.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two events.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two events.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Climax named.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Climax named.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Resolution given.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Resolution given.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Events that do not escalate or cause each other."],
@@ -754,8 +797,16 @@ export const lesson152: Lesson = {
           stem: "Characterisation.",
           parts: [
             { label: "a", prompt: "Define 'protagonist'.", marks: 1 },
-            { label: "b", prompt: "Name two ways to reveal character.", marks: 2 },
-            { label: "c", prompt: "Explain 'show don't tell' for character.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Name two ways to reveal character.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain 'show don't tell' for character.",
+              marks: 3,
+            },
             { label: "d", prompt: "Plan a simple character arc.", marks: 3 },
           ],
           response: { type: "open" },
@@ -788,7 +839,8 @@ export const lesson152: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Reveal traits through action rather than adjectives.",
+                reasoning:
+                  "Reveal traits through action rather than adjectives.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -826,18 +878,55 @@ export const lesson152: Lesson = {
             finalAnswer:
               "(a) main character (b) two methods (c) action over adjectives (d) change linked to plot",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two methods.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two methods.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Show-don't-tell clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Show-don't-tell clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Coherent arc.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Attempted.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "No change.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Coherent arc.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Attempted.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No change.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Describing traits as adjectives rather than showing them."],
+            commonErrors: [
+              "Describing traits as adjectives rather than showing them.",
+            ],
           },
         },
         {
@@ -857,7 +946,8 @@ export const lesson152: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Internal conflict is a struggle within the character.",
+                reasoning:
+                  "Internal conflict is a struggle within the character.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -867,7 +957,8 @@ export const lesson152: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "The tension sustains interest even without external action.",
+                reasoning:
+                  "The tension sustains interest even without external action.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1215,7 +1306,10 @@ export const lesson152: Lesson = {
               { id: "a", text: "The story is told in second person" },
               { id: "b", text: "All characters' thoughts are revealed" },
               { id: "c", text: "The author speaks directly to the reader" },
-              { id: "d", text: "The story follows one character's perspective closely" },
+              {
+                id: "d",
+                text: "The story follows one character's perspective closely",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1235,7 +1329,8 @@ export const lesson152: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** The story follows one character's perspective closely",
+            finalAnswer:
+              "**(d)** The story follows one character's perspective closely",
             commonErrors: ["Confusing with omniscient narration."],
           },
         },
@@ -1305,7 +1400,9 @@ export const lesson152: Lesson = {
             ],
             finalAnswer:
               "Limited perspective and possible bias mean the narrator's account may not be fully trustworthy.",
-            commonErrors: ["Assuming first-person narrators always tell the truth."],
+            commonErrors: [
+              "Assuming first-person narrators always tell the truth.",
+            ],
           },
         },
         {
@@ -1362,7 +1459,8 @@ export const lesson152: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A hook withholds resolution at the paragraph's end.",
+                reasoning:
+                  "A hook withholds resolution at the paragraph's end.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1478,13 +1576,13 @@ export const lesson152: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "It offers a broader, flexible perspective on events.",
+                reasoning:
+                  "It offers a broader, flexible perspective on events.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "Multiple minds and a wider, flexible perspective.",
+            finalAnswer: "Multiple minds and a wider, flexible perspective.",
             commonErrors: ["Saying it is 'better' without reasons."],
           },
         },
@@ -1510,19 +1608,23 @@ export const lesson152: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "This creates anticipation about how events will unfold.",
+                reasoning:
+                  "This creates anticipation about how events will unfold.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "The gap between knowledge and innocence sustains tension.",
+                reasoning:
+                  "The gap between knowledge and innocence sustains tension.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer:
               "The reader's extra knowledge creates anticipation and sustained tension.",
-            commonErrors: ["Thinking only the character's ignorance matters, not the reader's knowledge."],
+            commonErrors: [
+              "Thinking only the character's ignorance matters, not the reader's knowledge.",
+            ],
           },
         },
         {
@@ -1531,10 +1633,26 @@ export const lesson152: Lesson = {
           totalMarks: 8,
           stem: "A character is hiding a secret.",
           parts: [
-            { label: "a", prompt: "Choose a point of view and justify it.", marks: 2 },
-            { label: "b", prompt: "Give two techniques to create tension.", marks: 2 },
-            { label: "c", prompt: "Write a 'hook' ending for a paragraph.", marks: 2 },
-            { label: "d", prompt: "Explain one pacing choice you would make.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Choose a point of view and justify it.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give two techniques to create tension.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write a 'hook' ending for a paragraph.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain one pacing choice you would make.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1598,16 +1716,43 @@ export const lesson152: Lesson = {
             finalAnswer:
               "(a) justified POV (b) two techniques (c) unresolved hook (d) pacing choice",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "POV justified.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "POV justified.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two techniques.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two techniques.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Hook given.", part: "c" },
-              { level: "Level 1", marks: "0", descriptor: "Resolved ending.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Pacing explained.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Hook given.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Resolved ending.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Pacing explained.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
-            commonErrors: ["Techniques named without explaining their effect on tension."],
+            commonErrors: [
+              "Techniques named without explaining their effect on tension.",
+            ],
           },
         },
         {
@@ -1617,9 +1762,21 @@ export const lesson152: Lesson = {
           stem: "Narrative voice.",
           parts: [
             { label: "a", prompt: "Define first-person narration.", marks: 1 },
-            { label: "b", prompt: "Contrast it with third-person limited.", marks: 2 },
-            { label: "c", prompt: "Explain how a narrator can be unreliable.", marks: 3 },
-            { label: "d", prompt: "Rewrite a sentence in two different voices.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Contrast it with third-person limited.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain how a narrator can be unreliable.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Rewrite a sentence in two different voices.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1639,7 +1796,8 @@ export const lesson152: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "First person = immediate 'I'; third limited = 'he/she' close to one mind.",
+                reasoning:
+                  "First person = immediate 'I'; third limited = 'he/she' close to one mind.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1689,15 +1847,45 @@ export const lesson152: Lesson = {
             finalAnswer:
               "(a) 'I' narrator (b) immediate vs close third (c) limited/biased knowledge (d) two voices",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Contrast clear.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Contrast clear.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Unreliability explained.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Unreliability explained.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Two distinct voices.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Attempted.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Two distinct voices.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Attempted.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Assuming narration is always truthful."],
@@ -1720,7 +1908,8 @@ export const lesson152: Lesson = {
             ],
             steps: [
               {
-                reasoning: "First person creates intimacy and direct access to feelings.",
+                reasoning:
+                  "First person creates intimacy and direct access to feelings.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1730,7 +1919,8 @@ export const lesson152: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "The voice filters events through a particular perspective.",
+                reasoning:
+                  "The voice filters events through a particular perspective.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1742,7 +1932,9 @@ export const lesson152: Lesson = {
             ],
             finalAnswer:
               "POV controls intimacy and perspective, shaping how much sympathy the reader feels.",
-            commonErrors: ["Discussing POV without linking it to reader response."],
+            commonErrors: [
+              "Discussing POV without linking it to reader response.",
+            ],
           },
         },
       ],

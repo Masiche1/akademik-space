@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "olam-u2",
   code: "2",
   title: "Functions",
-  description: "Domain and range, composite, inverse and modulus functions, exponentials and logarithms.",
+  description:
+    "Domain and range, composite, inverse and modulus functions, exponentials and logarithms.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

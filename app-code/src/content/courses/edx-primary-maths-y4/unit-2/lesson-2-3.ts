@@ -43,10 +43,76 @@ export const lesson53: Lesson = {
           {
             heading: "Tenths as decimals",
             body: "One tenth = 0.1, two tenths = 0.2... nine tenths = 0.9. 3/10 = 0.3. Tenths are the first decimal place. 0.7 = 7/10 = seven tenths.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Tenths as decimals",
+                  columns: ["Fraction", "Decimal", "Words"],
+                  rows: [
+                    ["1/10", "0.1", "one tenth"],
+                    ["3/10", "0.3", "three tenths"],
+                    ["7/10", "0.7", "seven tenths"],
+                    ["9/10", "0.9", "nine tenths"],
+                  ],
+                },
+              ],
+              caption: "The first digit after the point counts tenths.",
+            },
           },
           {
             heading: "Hundredths",
             body: "One hundredth = 0.01. 0.45 = 4 tenths + 5 hundredths = 45/100. 0.07 = 7 hundredths (zero tenths). Compare decimals: 0.6 > 0.55 because 0.6 = 0.60 > 0.55. Line up decimal points when ordering.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.5, 10.5], y: [-1.6, 1.6] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [10, 0],
+                  ],
+                },
+                ...[0, 2, 5, 6, 10].map((x) => ({
+                  t: "segment" as const,
+                  from: [x, -0.15] as [number, number],
+                  to: [x, 0.15] as [number, number],
+                })),
+                {
+                  t: "point",
+                  at: [0, 0],
+                  label: "0",
+                  labelOffset: [0, -0.5],
+                },
+                {
+                  t: "point",
+                  at: [5, 0],
+                  label: "0.5",
+                  labelOffset: [0, -0.5],
+                },
+                {
+                  t: "point",
+                  at: [10, 0],
+                  label: "1",
+                  labelOffset: [0, -0.5],
+                },
+                {
+                  t: "point",
+                  at: [6, 0],
+                  label: "0.6",
+                  labelOffset: [0, 0.55],
+                },
+                {
+                  t: "point",
+                  at: [5.5, 0],
+                  label: "0.55",
+                  labelOffset: [0, 0.55],
+                },
+              ],
+              caption:
+                "0.6 = 0.60 sits to the right of 0.55 on the number line.",
+            },
           },
         ],
         keyFormulas: [
@@ -60,6 +126,16 @@ export const lesson53: Lesson = {
         workedExample: {
           problem: "Write 7/10 as a decimal.",
           solution: "7 tenths = 0.7.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Place value of 0.7",
+                columns: ["Ones", "Tenths", "Hundredths"],
+                rows: [["0", "7", "0"]],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -236,6 +312,58 @@ export const lesson53: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm4-u2-dec-q5",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The table matches decimals to fractions. Which fraction matches 0.6?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Decimals and fractions",
+                columns: ["Decimal", "Fraction"],
+                rows: [
+                  ["0.2", "2/10"],
+                  ["0.5", "5/10"],
+                  ["0.6", "?"],
+                  ["0.9", "9/10"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "6/100" },
+              { id: "b", text: "6/10" },
+              { id: "c", text: "1/6" },
+              { id: "d", text: "0.06" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Tenths",
+                statement: "The 6 is in the tenths place → 6/10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "0.6 = six tenths = 6/10.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 6/10.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(b)** 6/10",
+            commonErrors: [
+              "Choosing 6/100 — confusing tenths with hundredths.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -248,6 +376,22 @@ export const lesson53: Lesson = {
           {
             heading: "Money as decimals",
             body: "£1 = 100p = £1.00. £2.50 = £2 + 50p. The decimal point separates pounds from pence: £3.75 = 3 pounds 75 pence. Write pence as decimals: 75p = £0.75, 5p = £0.05.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Money as decimals",
+                  columns: ["In pounds", "In pence", "Parts"],
+                  rows: [
+                    ["£1.00", "100p", "1 pound"],
+                    ["£2.50", "250p", "2 pounds 50p"],
+                    ["£0.75", "75p", "75 pence"],
+                    ["£3.05", "305p", "3 pounds 5p"],
+                  ],
+                },
+              ],
+              caption: "The decimal point separates pounds from pence.",
+            },
           },
           {
             heading: "Money calculations",
@@ -264,6 +408,19 @@ export const lesson53: Lesson = {
         workedExample: {
           problem: "Write 240p in pounds.",
           solution: "240p = £2.40 (240 ÷ 100 = 2.4).",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "240p in pounds",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Divide", "240 ÷ 100", "2.4"],
+                  ["As money", "2 pounds 40p", "£2.40"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -443,6 +600,50 @@ export const lesson53: Lesson = {
             commonErrors: [
               "Multiplying £1.20 × 3 as £1.206 — place value error.",
             ],
+          },
+        },
+        {
+          id: "edpm4-u2-md-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows items bought at the shop. What is the total cost?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Shopping",
+                columns: ["Item", "Price"],
+                rows: [
+                  ["Apple", "£0.45"],
+                  ["Banana", "£0.30"],
+                  ["Juice", "£1.20"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 1.95 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Money addition",
+                statement: "£0.45 + £0.30 + £1.20 = £1.95.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "45p + 30p = 75p; £1.20 + £0.75 = £1.95.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: £1.95.", marks: 1, markCode: "A" },
+              { reasoning: "Decimals aligned.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "£1.95",
+            commonErrors: ["Answering £1.195 — adding pence as whole pounds."],
           },
         },
       ],

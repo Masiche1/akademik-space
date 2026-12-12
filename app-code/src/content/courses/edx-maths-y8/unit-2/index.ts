@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "edm8-u2",
   code: "2",
   title: "Algebra",
-  description: "Simplify, expand and factorise expressions, substitute into formulae, solve equations and inequalities, and work with sequences and straight-line graphs.",
+  description:
+    "Simplify, expand and factorise expressions, substitute into formulae, solve equations and inequalities, and work with sequences and straight-line graphs.",
   lessons: [lesson21, lesson22, lesson23],
 };

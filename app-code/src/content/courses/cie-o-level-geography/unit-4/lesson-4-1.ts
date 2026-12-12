@@ -432,7 +432,11 @@ export const lesson41: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Education/health = tertiary.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Education/health = tertiary.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Tertiary",
             commonErrors: ["Calling services primary."],
@@ -449,7 +453,8 @@ export const lesson41: Lesson = {
               {
                 kind: "principle",
                 name: "Deindustrialisation causes",
-                statement: "Automation, cheaper labour abroad, changing demand.",
+                statement:
+                  "Automation, cheaper labour abroad, changing demand.",
               },
             ],
             steps: [
@@ -468,7 +473,11 @@ export const lesson41: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Two reasons explained.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Two reasons explained.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer:
               "Automation and cheaper foreign labour reduce manufacturing employment.",
@@ -622,10 +631,26 @@ export const lesson41: Lesson = {
           totalMarks: 9,
           stem: "Economic sectors and change.",
           parts: [
-            { label: "a", prompt: "Distinguish tertiary and quaternary sectors.", marks: 2 },
-            { label: "b", prompt: "Describe the sequence of structural change.", marks: 2 },
-            { label: "c", prompt: "Give three reasons economies change sector.", marks: 3 },
-            { label: "d", prompt: "Explain deindustrialisation with an example.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Distinguish tertiary and quaternary sectors.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Describe the sequence of structural change.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Give three reasons economies change sector.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Explain deindustrialisation with an example.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -967,7 +992,10 @@ export const lesson41: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They guarantee equal profits for all firms" },
-              { id: "b", text: "They force all countries to use the same currency" },
+              {
+                id: "b",
+                text: "They force all countries to use the same currency",
+              },
               { id: "c", text: "They reduce tariffs and trade barriers" },
               { id: "d", text: "They ban all imports" },
             ],
@@ -1071,7 +1099,10 @@ export const lesson41: Lesson = {
               { id: "a", text: "Building new borders" },
               { id: "b", text: "A country's population shrinking" },
               { id: "c", text: "A country closing its markets" },
-              { id: "d", text: "Increasing interconnectedness of world economies" },
+              {
+                id: "d",
+                text: "Increasing interconnectedness of world economies",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1090,7 +1121,8 @@ export const lesson41: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** Increasing interconnectedness of world economies",
+            finalAnswer:
+              "**(d)** Increasing interconnectedness of world economies",
             commonErrors: ["Confusing with localisation."],
           },
         },
@@ -1124,7 +1156,11 @@ export const lesson41: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Two effects explained.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Two effects explained.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer:
               "Job losses in manufacturing and growing inequality between winners and losers.",
@@ -1278,9 +1314,21 @@ export const lesson41: Lesson = {
           totalMarks: 9,
           stem: "Trade and globalisation.",
           parts: [
-            { label: "a", prompt: "Define a transnational corporation.", marks: 1 },
-            { label: "b", prompt: "Two benefits of international trade?", marks: 2 },
-            { label: "c", prompt: "Three costs of TNCs for host countries?", marks: 3 },
+            {
+              label: "a",
+              prompt: "Define a transnational corporation.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Two benefits of international trade?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Three costs of TNCs for host countries?",
+              marks: 3,
+            },
             { label: "d", prompt: "Evaluate globalisation overall.", marks: 3 },
           ],
           response: { type: "open" },

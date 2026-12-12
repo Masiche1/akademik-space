@@ -8,6 +8,7 @@ export const unit1: Unit = {
   id: "geo-u1",
   code: "1",
   title: "Freshwater and Coastal Environments",
-  description: "The hydrological cycle and global water distribution, freshwater systems and their management, and coastal environments, processes, ecosystems and human uses.",
+  description:
+    "The hydrological cycle and global water distribution, freshwater systems and their management, and coastal environments, processes, ecosystems and human uses.",
   lessons: [lesson11, lesson12, lesson13, lesson14],
 };

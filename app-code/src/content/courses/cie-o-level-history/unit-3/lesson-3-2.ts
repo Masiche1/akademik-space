@@ -282,7 +282,10 @@ export const lesson32: Lesson = {
               { id: "a", text: "A League of Nations body" },
               { id: "b", text: "A type of submarine" },
               { id: "c", text: "A German welfare programme" },
-              { id: "d", text: "Nazi idea of 'living space' for German expansion" },
+              {
+                id: "d",
+                text: "Nazi idea of 'living space' for German expansion",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -301,7 +304,8 @@ export const lesson32: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** Nazi idea of 'living space' for German expansion",
+            finalAnswer:
+              "**(d)** Nazi idea of 'living space' for German expansion",
             commonErrors: ["Confusing with economic policy."],
           },
         },
@@ -323,7 +327,11 @@ export const lesson32: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Depression began 1929.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Depression began 1929.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1929",
           },
@@ -419,7 +427,8 @@ export const lesson32: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Territorial losses (Polish Corridor) seen as national humiliation.",
+                reasoning:
+                  "Territorial losses (Polish Corridor) seen as national humiliation.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -448,7 +457,11 @@ export const lesson32: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Manchuria invaded 1931.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Manchuria invaded 1931.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1931",
           },
@@ -496,7 +509,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They were invited to expand" },
-              { id: "b", text: "The League's failures showed collective security was weak" },
+              {
+                id: "b",
+                text: "The League's failures showed collective security was weak",
+              },
               { id: "c", text: "The USA supported them" },
               { id: "d", text: "The USSR declared war on them" },
             ],
@@ -517,7 +533,8 @@ export const lesson32: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(b)** The League's failures showed collective security was weak",
+            finalAnswer:
+              "**(b)** The League's failures showed collective security was weak",
             commonErrors: ["Saying aggression was invited."],
           },
         },
@@ -578,7 +595,8 @@ export const lesson32: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "(a) Versailles (b) economic/ideological (c) expansion",
+            finalAnswer:
+              "(a) Versailles (b) economic/ideological (c) expansion",
           },
         },
         {
@@ -611,7 +629,11 @@ export const lesson32: Lesson = {
           stem: "Evaluate the long-term causes of World War II.",
           parts: [
             { label: "a", prompt: "Versailles legacy?", marks: 2 },
-            { label: "b", prompt: "Economic and ideological factors?", marks: 3 },
+            {
+              label: "b",
+              prompt: "Economic and ideological factors?",
+              marks: 3,
+            },
             { label: "c", prompt: "Aggressor expansion?", marks: 2 },
             { label: "d", prompt: "Overall significance?", marks: 2 },
           ],
@@ -680,7 +702,8 @@ export const lesson32: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "(a) Versailles (b) economic/ideological (c) expansion (d) significance",
+            finalAnswer:
+              "(a) Versailles (b) economic/ideological (c) expansion (d) significance",
           },
         },
       ],
@@ -1111,7 +1134,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Naval battle in the Pacific" },
-              { id: "b", text: "Air battle that prevented German invasion of Britain" },
+              {
+                id: "b",
+                text: "Air battle that prevented German invasion of Britain",
+              },
               { id: "c", text: "Battle for Stalingrad" },
               { id: "d", text: "Ground battle in Poland" },
             ],
@@ -1132,7 +1158,8 @@ export const lesson32: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(b)** Air battle that prevented German invasion of Britain",
+            finalAnswer:
+              "**(b)** Air battle that prevented German invasion of Britain",
             commonErrors: ["Confusing with D-Day."],
           },
         },
@@ -1263,7 +1290,11 @@ export const lesson32: Lesson = {
             { label: "a", prompt: "Appeasement and its end?", marks: 2 },
             { label: "b", prompt: "Guarantee to Poland?", marks: 2 },
             { label: "c", prompt: "Nazi-Soviet Pact?", marks: 2 },
-            { label: "d", prompt: "Invasion and declarations of war?", marks: 3 },
+            {
+              label: "d",
+              prompt: "Invasion and declarations of war?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1325,7 +1356,8 @@ export const lesson32: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Britain/France declared war 3 Sept; sequence clear.",
+                reasoning:
+                  "Britain/France declared war 3 Sept; sequence clear.",
                 marks: 1,
                 markCode: "AO3",
               },

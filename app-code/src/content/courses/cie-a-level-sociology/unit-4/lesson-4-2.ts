@@ -251,18 +251,33 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "Movement up or down the class hierarchy" },
               { id: "b", text: "Moving to a different town for work" },
-              { id: "c", text: "Gaining a qualification without changing class" },
+              {
+                id: "c",
+                text: "Gaining a qualification without changing class",
+              },
               { id: "d", text: "Changing from one manual job to another" },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Vertical mobility", statement: "Movement up or down the hierarchy." },
+              {
+                kind: "definition",
+                name: "Vertical mobility",
+                statement: "Movement up or down the hierarchy.",
+              },
             ],
-            steps: [{ reasoning: "Vertical mobility changes class position.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Vertical mobility changes class position.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(a)** Movement up or down the class hierarchy",
-            commonErrors: ["Confusing vertical mobility with horizontal movement."],
+            commonErrors: [
+              "Confusing vertical mobility with horizontal movement.",
+            ],
           },
         },
         {
@@ -273,19 +288,40 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Absolute concerns overall class structure; relative concerns position compared with peers" },
+              {
+                id: "a",
+                text: "Absolute concerns overall class structure; relative concerns position compared with peers",
+              },
               { id: "b", text: "They are identical terms" },
-              { id: "c", text: "Absolute means moving abroad; relative means moving house" },
-              { id: "d", text: "Absolute applies only to men; relative only to women" },
+              {
+                id: "c",
+                text: "Absolute means moving abroad; relative means moving house",
+              },
+              {
+                id: "d",
+                text: "Absolute applies only to men; relative only to women",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Absolute and relative mobility", statement: "Overall structure versus peers." },
+              {
+                kind: "definition",
+                name: "Absolute and relative mobility",
+                statement: "Overall structure versus peers.",
+              },
             ],
-            steps: [{ reasoning: "The distinction is between structural change and comparative position.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(a)** Absolute concerns overall class structure; relative concerns position compared with peers",
+            steps: [
+              {
+                reasoning:
+                  "The distinction is between structural change and comparative position.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(a)** Absolute concerns overall class structure; relative concerns position compared with peers",
             commonErrors: ["Using the terms interchangeably."],
           },
         },
@@ -299,18 +335,35 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "Freedom from teacher expectations" },
               { id: "b", text: "Guaranteed university places" },
-              { id: "c", text: "Cultural capital such as knowledge and attitudes valued by school" },
+              {
+                id: "c",
+                text: "Cultural capital such as knowledge and attitudes valued by school",
+              },
               { id: "d", text: "Automatic exemption from all exams" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cultural capital", statement: "Valued knowledge, skills and attitudes." },
+              {
+                kind: "definition",
+                name: "Cultural capital",
+                statement: "Valued knowledge, skills and attitudes.",
+              },
             ],
-            steps: [{ reasoning: "Cultural capital helps pupils match school expectations.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(c)** Cultural capital such as knowledge and attitudes valued by school",
-            commonErrors: ["Confusing cultural capital with material resources alone."],
+            steps: [
+              {
+                reasoning:
+                  "Cultural capital helps pupils match school expectations.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Cultural capital such as knowledge and attitudes valued by school",
+            commonErrors: [
+              "Confusing cultural capital with material resources alone.",
+            ],
           },
         },
         {
@@ -321,7 +374,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "More qualifications are required for jobs that once needed fewer" },
+              {
+                id: "a",
+                text: "More qualifications are required for jobs that once needed fewer",
+              },
               { id: "b", text: "Qualifications become cheaper over time" },
               { id: "c", text: "Students receive higher grades automatically" },
               { id: "d", text: "Employers stop using qualifications entirely" },
@@ -330,11 +386,25 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Credential inflation", statement: "Rising qualification demands." },
+              {
+                kind: "definition",
+                name: "Credential inflation",
+                statement: "Rising qualification demands.",
+              },
             ],
-            steps: [{ reasoning: "Credential inflation means credentials expand faster than job requirements.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(a)** More qualifications are required for jobs that once needed fewer",
-            commonErrors: ["Confusing credential inflation with rising grades."],
+            steps: [
+              {
+                reasoning:
+                  "Credential inflation means credentials expand faster than job requirements.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(a)** More qualifications are required for jobs that once needed fewer",
+            commonErrors: [
+              "Confusing credential inflation with rising grades.",
+            ],
           },
         },
         {
@@ -347,17 +417,32 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "Qualifications have no effect on jobs" },
               { id: "b", text: "Only ability determines every result" },
-              { id: "c", text: "Children from advantaged backgrounds are more likely to gain high qualifications" },
+              {
+                id: "c",
+                text: "Children from advantaged backgrounds are more likely to gain high qualifications",
+              },
               { id: "d", text: "All pupils achieve identical outcomes" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Educational reproduction", statement: "Advantage tends to pass between generations." },
+              {
+                kind: "principle",
+                name: "Educational reproduction",
+                statement: "Advantage tends to pass between generations.",
+              },
             ],
-            steps: [{ reasoning: "Linked attainment shows how inequality can be reproduced.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(c)** Children from advantaged backgrounds are more likely to gain high qualifications",
+            steps: [
+              {
+                reasoning:
+                  "Linked attainment shows how inequality can be reproduced.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Children from advantaged backgrounds are more likely to gain high qualifications",
             commonErrors: ["Assuming education always creates mobility."],
           },
         },
@@ -371,18 +456,35 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "Some pupils work harder than others" },
               { id: "b", text: "Schools have different subjects" },
-              { id: "c", text: "Family background, cultural capital and school quality still affect attainment" },
+              {
+                id: "c",
+                text: "Family background, cultural capital and school quality still affect attainment",
+              },
               { id: "d", text: "Qualifications can be useful to employers" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Meritocracy critique", statement: "Unequal starting points affect outcomes." },
+              {
+                kind: "principle",
+                name: "Meritocracy critique",
+                statement: "Unequal starting points affect outcomes.",
+              },
             ],
-            steps: [{ reasoning: "Meritocracy claims rewards depend mainly on ability and effort.", marks: 1, markCode: "AO2" }],
-            finalAnswer: "**(c)** Family background, cultural capital and school quality still affect attainment",
-            commonErrors: ["Choosing a neutral feature rather than evidence against meritocracy."],
+            steps: [
+              {
+                reasoning:
+                  "Meritocracy claims rewards depend mainly on ability and effort.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "**(c)** Family background, cultural capital and school quality still affect attainment",
+            commonErrors: [
+              "Choosing a neutral feature rather than evidence against meritocracy.",
+            ],
           },
         },
         {
@@ -393,10 +495,18 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 84 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Mobility proportion", statement: "28% of 300 = 0.28 x 300." },
+              {
+                kind: "principle",
+                name: "Mobility proportion",
+                statement: "28% of 300 = 0.28 x 300.",
+              },
             ],
             steps: [
-              { reasoning: "Convert 28% to a decimal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convert 28% to a decimal.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply 0.28 by 300.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "84",
@@ -411,14 +521,28 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 6 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage-point change", statement: "18 - 12 = 6." },
+              {
+                kind: "principle",
+                name: "Percentage-point change",
+                statement: "18 - 12 = 6.",
+              },
             ],
             steps: [
-              { reasoning: "Identify the two percentages.", marks: 1, markCode: "AO1" },
-              { reasoning: "Subtract the old percentage from the new one.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Identify the two percentages.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Subtract the old percentage from the new one.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "6",
-            commonErrors: ["Dividing 6 by 12 and calling the result percentage points."],
+            commonErrors: [
+              "Dividing 6 by 12 and calling the result percentage points.",
+            ],
           },
         },
         {
@@ -429,7 +553,11 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 36 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage formula", statement: "(90 / 250) x 100 = 36." },
+              {
+                kind: "principle",
+                name: "Percentage formula",
+                statement: "(90 / 250) x 100 = 36.",
+              },
             ],
             steps: [
               { reasoning: "Divide 90 by 250.", marks: 1, markCode: "AO1" },
@@ -447,10 +575,18 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 60 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage calculation", statement: "15% of 400 = 0.15 x 400." },
+              {
+                kind: "principle",
+                name: "Percentage calculation",
+                statement: "15% of 400 = 0.15 x 400.",
+              },
             ],
             steps: [
-              { reasoning: "Convert 15% to a decimal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convert 15% to a decimal.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply 0.15 by 400.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "60",
@@ -465,14 +601,20 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 35 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage formula", statement: "(42 / 120) x 100 = 35." },
+              {
+                kind: "principle",
+                name: "Percentage formula",
+                statement: "(42 / 120) x 100 = 35.",
+              },
             ],
             steps: [
               { reasoning: "Divide 42 by 120.", marks: 1, markCode: "AO1" },
               { reasoning: "Multiply by 100.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "35",
-            commonErrors: ["Subtracting 42 from 120 before converting to a percentage."],
+            commonErrors: [
+              "Subtracting 42 from 120 before converting to a percentage.",
+            ],
           },
         },
         {
@@ -483,16 +625,43 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Education and mobility", statement: "Opportunity versus reproduction." },
+              {
+                kind: "principle",
+                name: "Education and mobility",
+                statement: "Opportunity versus reproduction.",
+              },
             ],
             steps: [
-              { reasoning: "Qualifications can open access to professional occupations.", marks: 1, markCode: "AO1" },
-              { reasoning: "Meritocratic ideals suggest effort and ability should matter.", marks: 1, markCode: "AO1" },
-              { reasoning: "Class background, cultural capital and school quality still affect attainment.", marks: 1, markCode: "AO2" },
-              { reasoning: "A balanced judgement recognises mobility and limits.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Qualifications can open access to professional occupations.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Meritocratic ideals suggest effort and ability should matter.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Class background, cultural capital and school quality still affect attainment.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "A balanced judgement recognises mobility and limits.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Education enables some mobility but does not fully overcome class-based inequalities.",
-            commonErrors: ["Arguing only that education always creates mobility."],
+            finalAnswer:
+              "Education enables some mobility but does not fully overcome class-based inequalities.",
+            commonErrors: [
+              "Arguing only that education always creates mobility.",
+            ],
           },
         },
       ],
@@ -716,18 +885,36 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They write every national examination" },
-              { id: "b", text: "They decide the entire national curriculum alone" },
+              {
+                id: "b",
+                text: "They decide the entire national curriculum alone",
+              },
               { id: "c", text: "They have no influence on what is taught" },
-              { id: "d", text: "They interpret and deliver the prescribed content" },
+              {
+                id: "d",
+                text: "They interpret and deliver the prescribed content",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Teacher role", statement: "Interpretation and delivery." },
+              {
+                kind: "definition",
+                name: "Teacher role",
+                statement: "Interpretation and delivery.",
+              },
             ],
-            steps: [{ reasoning: "Teachers implement and interpret curriculum content.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** They interpret and deliver the prescribed content",
+            steps: [
+              {
+                reasoning:
+                  "Teachers implement and interpret curriculum content.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** They interpret and deliver the prescribed content",
             commonErrors: ["Confusing teachers with curriculum designers."],
           },
         },
@@ -741,17 +928,35 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "By deciding pupils' family backgrounds" },
               { id: "b", text: "By replacing all teachers in schools" },
-              { id: "c", text: "By setting pupils' future occupations directly" },
-              { id: "d", text: "By shaping what knowledge and skills are tested" },
+              {
+                id: "c",
+                text: "By setting pupils' future occupations directly",
+              },
+              {
+                id: "d",
+                text: "By shaping what knowledge and skills are tested",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Exam boards", statement: "Assessment shapes what is valued." },
+              {
+                kind: "principle",
+                name: "Exam boards",
+                statement: "Assessment shapes what is valued.",
+              },
             ],
-            steps: [{ reasoning: "Assessment priorities influence curriculum emphasis.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** By shaping what knowledge and skills are tested",
+            steps: [
+              {
+                reasoning:
+                  "Assessment priorities influence curriculum emphasis.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** By shaping what knowledge and skills are tested",
             commonErrors: ["Thinking exam boards only mark papers."],
           },
         },
@@ -763,19 +968,36 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Whether pupils should choose their own schools" },
+              {
+                id: "a",
+                text: "Whether pupils should choose their own schools",
+              },
               { id: "b", text: "Whether schools should teach mathematics" },
               { id: "c", text: "Whether teachers should be paid more" },
-              { id: "d", text: "Whether schools should prioritise subject knowledge or practical skills" },
+              {
+                id: "d",
+                text: "Whether schools should prioritise subject knowledge or practical skills",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Knowledge versus skills", statement: "What schools should emphasise." },
+              {
+                kind: "principle",
+                name: "Knowledge versus skills",
+                statement: "What schools should emphasise.",
+              },
             ],
-            steps: [{ reasoning: "The debate concerns curriculum priorities.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** Whether schools should prioritise subject knowledge or practical skills",
+            steps: [
+              {
+                reasoning: "The debate concerns curriculum priorities.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Whether schools should prioritise subject knowledge or practical skills",
             commonErrors: ["Treating it as a debate about school funding."],
           },
         },
@@ -788,19 +1010,39 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It prevents all forms of competition" },
-              { id: "b", text: "It is completely free of all social influence" },
+              {
+                id: "b",
+                text: "It is completely free of all social influence",
+              },
               { id: "c", text: "It guarantees equal outcomes for every pupil" },
-              { id: "d", text: "It legitimises knowledge that serves capitalist interests" },
+              {
+                id: "d",
+                text: "It legitimises knowledge that serves capitalist interests",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Marxist curriculum", statement: "Knowledge reflects power relations." },
+              {
+                kind: "principle",
+                name: "Marxist curriculum",
+                statement: "Knowledge reflects power relations.",
+              },
             ],
-            steps: [{ reasoning: "Marxists argue curriculum content serves dominant economic interests.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** It legitimises knowledge that serves capitalist interests",
-            commonErrors: ["Assuming curriculum content is politically neutral."],
+            steps: [
+              {
+                reasoning:
+                  "Marxists argue curriculum content serves dominant economic interests.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** It legitimises knowledge that serves capitalist interests",
+            commonErrors: [
+              "Assuming curriculum content is politically neutral.",
+            ],
           },
         },
         {
@@ -814,17 +1056,34 @@ export const lesson42: Lesson = {
               { id: "a", text: "Which teachers mark the hardest papers" },
               { id: "b", text: "How many pupils pass exams" },
               { id: "c", text: "How much money schools spend on books" },
-              { id: "d", text: "Which groups' knowledge is treated as legitimate in school" },
+              {
+                id: "d",
+                text: "Which groups' knowledge is treated as legitimate in school",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Whose knowledge counts", statement: "Legitimate knowledge reflects power." },
+              {
+                kind: "definition",
+                name: "Whose knowledge counts",
+                statement: "Legitimate knowledge reflects power.",
+              },
             ],
-            steps: [{ reasoning: "The phrase asks which cultural knowledge is valued.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** Which groups' knowledge is treated as legitimate in school",
-            commonErrors: ["Interpreting it as a question about exam statistics."],
+            steps: [
+              {
+                reasoning:
+                  "The phrase asks which cultural knowledge is valued.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** Which groups' knowledge is treated as legitimate in school",
+            commonErrors: [
+              "Interpreting it as a question about exam statistics.",
+            ],
           },
         },
         {
@@ -838,16 +1097,31 @@ export const lesson42: Lesson = {
               { id: "a", text: "The curriculum contains no subjects at all" },
               { id: "b", text: "Girls are excluded from every school subject" },
               { id: "c", text: "Teachers refuse to teach science" },
-              { id: "d", text: "The canon often privileges male authors and perspectives" },
+              {
+                id: "d",
+                text: "The canon often privileges male authors and perspectives",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Feminist curriculum", statement: "Gender bias in knowledge." },
+              {
+                kind: "principle",
+                name: "Feminist curriculum",
+                statement: "Gender bias in knowledge.",
+              },
             ],
-            steps: [{ reasoning: "Feminists highlight male dominance in the curriculum canon.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** The canon often privileges male authors and perspectives",
+            steps: [
+              {
+                reasoning:
+                  "Feminists highlight male dominance in the curriculum canon.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** The canon often privileges male authors and perspectives",
             commonErrors: ["Confusing curriculum bias with pupil behaviour."],
           },
         },
@@ -859,10 +1133,18 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 80 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage calculation", statement: "32% of 250 = 0.32 x 250." },
+              {
+                kind: "principle",
+                name: "Percentage calculation",
+                statement: "32% of 250 = 0.32 x 250.",
+              },
             ],
             steps: [
-              { reasoning: "Convert 32% to a decimal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convert 32% to a decimal.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply 0.32 by 250.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "80",
@@ -877,10 +1159,18 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 25 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage formula", statement: "(5 / 20) x 100 = 25." },
+              {
+                kind: "principle",
+                name: "Percentage formula",
+                statement: "(5 / 20) x 100 = 25.",
+              },
             ],
             steps: [
-              { reasoning: "Divide the vocational subjects by the total.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Divide the vocational subjects by the total.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply by 100.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "25",
@@ -895,10 +1185,18 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 304 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage calculation", statement: "76% of 400 = 0.76 x 400." },
+              {
+                kind: "principle",
+                name: "Percentage calculation",
+                statement: "76% of 400 = 0.76 x 400.",
+              },
             ],
             steps: [
-              { reasoning: "Convert 76% to a decimal.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Convert 76% to a decimal.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Multiply 0.76 by 400.", marks: 1, markCode: "AO2" },
             ],
             finalAnswer: "304",
@@ -913,7 +1211,11 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 15 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage formula", statement: "(18 / 120) x 100 = 15." },
+              {
+                kind: "principle",
+                name: "Percentage formula",
+                statement: "(18 / 120) x 100 = 15.",
+              },
             ],
             steps: [
               { reasoning: "Divide 18 by 120.", marks: 1, markCode: "AO1" },
@@ -931,7 +1233,11 @@ export const lesson42: Lesson = {
           response: { type: "numeric", parts: [{ label: "a", answer: 15 }] },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Percentage formula", statement: "(9 / 60) x 100 = 15." },
+              {
+                kind: "principle",
+                name: "Percentage formula",
+                statement: "(9 / 60) x 100 = 15.",
+              },
             ],
             steps: [
               { reasoning: "Divide 9 by 60.", marks: 1, markCode: "AO1" },
@@ -949,15 +1255,40 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Curriculum and power", statement: "Legitimate knowledge versus equality." },
+              {
+                kind: "principle",
+                name: "Curriculum and power",
+                statement: "Legitimate knowledge versus equality.",
+              },
             ],
             steps: [
-              { reasoning: "Government and exam boards control what is taught and tested.", marks: 1, markCode: "AO1" },
-              { reasoning: "Marxists and feminists argue curriculum content reflects dominant interests.", marks: 1, markCode: "AO1" },
-              { reasoning: "Evidence shows middle-class, male-centred knowledge is often privileged.", marks: 1, markCode: "AO2" },
-              { reasoning: "A balanced judgement notes curriculum reforms and counter-arguments.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Government and exam boards control what is taught and tested.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Marxists and feminists argue curriculum content reflects dominant interests.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Evidence shows middle-class, male-centred knowledge is often privileged.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "A balanced judgement notes curriculum reforms and counter-arguments.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "The curriculum is shaped by power, though reforms and teacher interpretation can widen representation.",
+            finalAnswer:
+              "The curriculum is shaped by power, though reforms and teacher interpretation can widen representation.",
             commonErrors: ["Claiming the curriculum has no social influence."],
           },
         },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { atomFigure, dataGraph, dissolvingFigure, processFigure } from "../figures.ts";
 
 export const lesson23: Lesson = {
   id: "s7-u2-lesson-2-3",
@@ -57,10 +58,12 @@ export const lesson23: Lesson = {
           {
             heading: "Atoms are rearranged, not lost",
             body: "In a chemical reaction the atoms of the **reactants** break apart and join in new ways to make the **products**. No atoms are created or destroyed, so the total mass stays the same in a **closed system**. This is the **law of conservation of mass**.\n\nIf a reaction seems to lose or gain mass, matter has usually entered or left the system. When baking soda reacts with vinegar in an open cup, the gas escapes into the air, so the cup gets lighter. In a sealed bag the mass stays the same.",
+            figure: atomFigure({ caption: "Atoms are rearranged, not lost" }),
           },
           {
             heading: "Writing and balancing equations",
             body: "A chemical equation uses formulas to show a reaction. A small number after a symbol (a subscript) is part of the formula: $\\text{H}_2\\text{O}$ has 2 hydrogen atoms and 1 oxygen atom. A large number in front (a coefficient) multiplies the whole formula: $2\\text{H}_2\\text{O}$ means 2 molecules, so 4 hydrogen atoms and 2 oxygen atoms.\n\nTo balance an equation:\n\n- Count each kind of atom on both sides.\n- Change only coefficients, never the subscripts.\n- Repeat until every kind of atom is equal on both sides.\n\nExample: $2\\text{H}_2+\\text{O}_2\\rightarrow2\\text{H}_2\\text{O}$ has 4 H and 2 O on each side, so it is balanced.",
+            figure: atomFigure({ caption: "Writing and balancing equations" }),
           },
         ],
         keyFormulas: [
@@ -84,6 +87,7 @@ export const lesson23: Lesson = {
             "Balance the equation for burning methane: $\\text{CH}_4+\\text{O}_2\\rightarrow\\text{CO}_2+\\text{H}_2\\text{O}$.",
           solution:
             "Count atoms on the left: 1 C, 4 H, 2 O. Right: 1 C, 2 H, 3 O. Balance H by writing $2\\text{H}_2\\text{O}$, which gives 4 H and 2 O in the water, so the right side has 1 C, 4 H, 4 O. Balance O by writing $2\\text{O}_2$, which gives 4 O on the left. Final equation: $\\text{CH}_4+2\\text{O}_2\\rightarrow\\text{CO}_2+2\\text{H}_2\\text{O}$ with 1 C, 4 H, 4 O on each side.",
+          figure: atomFigure({ caption: "Balance the equation for burning methane: CH 4+ O 2 CO 2+ H 2 O ." }),
         },
       },
       questions: [
@@ -352,14 +356,17 @@ export const lesson23: Lesson = {
           {
             heading: "Energy changes in reactions",
             body: "Chemical reactions and dissolving often transfer thermal energy between the substances and their surroundings.\n\n- In an **exothermic** process, thermal energy is released to the surroundings. The temperature of the surroundings goes **up**. Burning fuels, hand warmers and many neutralizations are exothermic.\n- In an **endothermic** process, thermal energy is absorbed from the surroundings. The temperature of the surroundings goes **down**. Instant cold packs and photosynthesis are endothermic.\n\nEnergy is conserved: it moves between the substances and the surroundings but is not created or destroyed.",
+            figure: dissolvingFigure({ caption: "Energy changes in reactions" }),
           },
           {
             heading: "Measuring and comparing",
             body: "To find out whether a process is endothermic or exothermic, measure the temperature of the water or solution before and after.\n\n$$\\Delta T=T_{\\text{final}}-T_{\\text{initial}}$$\n\nA positive $\\Delta T$ means exothermic. A negative $\\Delta T$ means endothermic. Repeat trials, calculate a mean and treat any result far from the others as an **anomaly** that should not be included.",
+            figure: processFigure([{"title":"To find out whether a process is en…","icon":"arrow-right"},{"title":"T=T final -T initial","icon":"flask"},{"title":"A positive T means exothermic.","icon":"check-circle"},{"title":"A negative T means endothermic.","icon":"book-open"},{"title":"Repeat trials, calculate a mean and…","icon":"leaf"}], { caption: "Measuring and comparing" }),
           },
           {
             heading: "Designing a hot or cold pack",
             body: "A hot or cold pack has an inner bag of a solid salt and an outer bag of water. Squeezing breaks the inner bag so the salt dissolves. Calcium chloride dissolving is exothermic (hot pack). Ammonium nitrate dissolving is endothermic (cold pack).\n\nWhen designing a pack, state the criteria (target temperature change, safety, cost) and constraints (amount of salt and water), then test designs by changing one variable at a time, such as the mass of salt, while keeping the volume of water, starting temperature and container the same.",
+            figure: dissolvingFigure({ caption: "Designing a hot or cold pack" }),
           },
         ],
         keyFormulas: [
@@ -375,6 +382,7 @@ export const lesson23: Lesson = {
             "A student dissolves a salt in 100 mL of water. The temperature changes from $21.0^\\circ\\text{C}$ to $33.5^\\circ\\text{C}$. Calculate $\\Delta T$ and state whether the process is endothermic or exothermic.",
           solution:
             "$\\Delta T=33.5-21.0=12.5^\\circ\\text{C}$. The temperature of the water increased, so energy was released to the surroundings. The process is **exothermic**, and the salt could be used in a hot pack.",
+          figure: dissolvingFigure({ caption: "A student dissolves a salt in 100 mL of water. The temperature change…" }),
         },
       },
       questions: [
@@ -631,6 +639,43 @@ export const lesson23: Lesson = {
             ],
             examinerNote:
               "(a) Allow 12 without a sign. (d) The control mark needs two correct controls; allow 'same amount of water' oe.",
+          },
+        },
+        {
+          id: "s7-u2-endo-exothermic-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Chemical Reactions — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

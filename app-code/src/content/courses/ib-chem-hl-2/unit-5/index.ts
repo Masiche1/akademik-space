@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "chemhl-u5",
   code: "5",
   title: "Redox and Electrochemistry — HL Extension",
-  description: "Additional higher level detail of standard electrode potentials and cell EMF calculations, electrolysis and Faraday's laws of electrolysis, and electrochemical applications including rechargeable batteries, fuel cells and corrosion.",
+  description:
+    "Additional higher level detail of standard electrode potentials and cell EMF calculations, electrolysis and Faraday's laws of electrolysis, and electrochemical applications including rechargeable batteries, fuel cells and corrosion.",
   lessons: [lesson51, lesson52, lesson53],
 };

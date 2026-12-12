@@ -1,4 +1,14 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  decayFigure,
+  halfLifeGraph,
+  pendulumFigure,
+  resonanceGraph,
+  shmEnergyGraph,
+  shmGraph,
+} from "../figures.ts";
 
 export const lesson52: Lesson = {
   id: "edialphys-u5-lesson-5-2",
@@ -45,14 +55,26 @@ export const lesson52: Lesson = {
         sections: [
           {
             heading: "Simple harmonic motion",
+            figure: shmGraph({
+              caption:
+                "$x = A\\sin\\omega t$: displacement, velocity and acceleration all vary sinusoidally; $a = -\\omega^2 x$.",
+            }),
             body: "In SHM acceleration is proportional to displacement and directed toward equilibrium: a = −ω²x. For a mass on a spring T = 2π√(m/k) and ω = √(k/m). A pendulum has T = 2π√(L/g) for small angles. Displacement, velocity and acceleration vary sinusoidally with time; maximum speed occurs at equilibrium and maximum acceleration at maximum displacement.",
           },
           {
             heading: "Energy in SHM",
+            figure: shmEnergyGraph({
+              caption:
+                "In undamped SHM the total energy is constant: $E_k$ and $E_p$ interchange twice per cycle.",
+            }),
             body: "The total energy of an SHM oscillator is constant. At maximum displacement all the energy is elastic potential energy; at equilibrium all of it is kinetic energy. Energy is continually exchanged between KE and PE twice per cycle. Light damping slowly reduces amplitude; heavy damping stops oscillation quickly.",
           },
           {
             heading: "Forced oscillations and resonance",
+            figure: resonanceGraph({
+              caption:
+                "Resonance: amplitude peaks when the driving frequency equals the natural frequency; damping lowers and broadens the peak.",
+            }),
             body: "A driven oscillator reaches maximum amplitude when the driving frequency equals its natural frequency — resonance. Damping reduces amplitude; light damping gives a sharp resonance peak, heavy damping broadens it. Resonance is useful in musical instruments and radio tuning but can damage structures such as bridges.",
           },
         ],
@@ -64,6 +86,16 @@ export const lesson52: Lesson = {
         workedExample: {
           problem:
             "A 0.20 kg mass on a spring of constant 8.0 N/m oscillates. Calculate the period.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Mass", "$m$", "$0.20\\ \\text{kg}$"],
+              ["Spring constant", "$k$", "$8.0\\ \\text{N/m}$"],
+            ],
+            {
+              caption: "$T = 2\\pi\\sqrt{\\dfrac{m}{k}}$",
+            },
+          ),
           solution: "T = 2π√(m/k) = 2π√(0.20/8.0) = 2π × 0.158 = 0.99 s.",
         },
       },
@@ -104,6 +136,16 @@ export const lesson52: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Calculate the period of a 0.50 kg mass oscillating on a spring of constant 20 N/m.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Mass", "$m$", "$0.50\\ \\text{kg}$"],
+              ["Spring constant", "$k$", "$20\\ \\text{N/m}$"],
+            ],
+            {
+              caption: "$T = 2\\pi\\sqrt{\\dfrac{m}{k}}$",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -188,6 +230,10 @@ export const lesson52: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "A simple pendulum of length 0.80 m swings with small amplitude in a place where g = 9.81 m/s².",
+          figure: pendulumFigure({
+            caption:
+              "For small angles $T = 2\\pi\\sqrt{L/g}$ with $L = 0.80\\ \\text{m}$, $g = 9.81\\ \\text{m/s}^2$.",
+          }),
           parts: [
             {
               label: "a",
@@ -300,14 +346,43 @@ export const lesson52: Lesson = {
         sections: [
           {
             heading: "Types of decay",
+            figure: decayFigure({
+              caption:
+                "Alpha: loses 2 protons + 2 neutrons; beta-minus: neutron → proton + electron; gamma: energy drop only.",
+            }),
             body: "Alpha decay emits a helium nucleus (²He, charge +2e): the mass number falls by 4 and the atomic number by 2, e.g. ²³⁸U → ²³⁴Th + ⁴He. Beta-minus decay converts a neutron into a proton, emitting an electron and an electron antineutrino: n → p + e⁻ + ν̄ₑ. Gamma decay emits a high-energy photon when a nucleus drops to a lower energy state; it changes neither mass nor atomic number.",
           },
           {
             heading: "Half-life and activity",
+            figure: halfLifeGraph(4, 800, "Activity falls by half every half-life; $A = \\lambda N$ with $\\lambda = \\ln 2 / T_{1/2}$."),
             body: "The half-life T½ is the time for half the undecayed nuclei to decay — it is constant for each nuclide. The number remaining follows N = N₀(½)^(t/T½). Activity A = λN where λ = ln2/T½ is the decay constant and N is the number of undecayed nuclei. Activity is measured in becquerels (1 Bq = 1 decay per second) and falls as the sample decays.",
           },
           {
             heading: "Uses of radioactivity",
+            figure: compareTables(
+              {
+                title: "Medical uses",
+                columns: ["Use", "Isotope type"],
+                rows: [
+                  ["Gamma tracer imaging", "Gamma emitters, e.g. technetium-99m"],
+                  ["Radiotherapy", "Controlled gamma/particle doses"],
+                  ["Blood flow / organ function", "Short half-life emitters"],
+                ],
+              },
+              {
+                title: "Other uses",
+                columns: ["Use", "Isotope"],
+                rows: [
+                  ["Carbon dating", "Carbon-14 (T½ = 5700 yr)"],
+                  ["Industrial thickness gauges", "Beta or gamma emitters"],
+                  ["Sterilisation of equipment", "Gamma irradiation"],
+                ],
+              },
+              {
+                caption:
+                  "Safety: alpha stopped by skin/paper, beta by thin metal, gamma by thick lead or concrete.",
+              },
+            ),
             body: "Carbon-14 dating measures the age of organic material from its remaining ¹⁴C fraction. Medical tracers use gamma emitters to image organs, and radiotherapy uses controlled doses to destroy cancer cells. Safety depends on shielding (alpha stopped by skin or paper, beta by thin metal, gamma by thick lead or concrete) and on limiting exposure time and distance.",
           },
         ],
@@ -319,6 +394,18 @@ export const lesson52: Lesson = {
         workedExample: {
           problem:
             "A sample has an initial activity of 800 Bq and half-life 10 days. Find its activity after 30 days.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Initial activity", "$A_0$", "$800\\ \\text{Bq}$"],
+              ["Half-life", "$T_{1/2}$", "$10\\ \\text{days}$"],
+              ["Elapsed time", "$t$", "$30\\ \\text{days}$"],
+            ],
+            {
+              caption:
+                "$A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$",
+            },
+          ),
           solution:
             "30 days = 3 half-lives, so activity falls by (½)³ = 1/8: A = 800/8 = 100 Bq.",
         },
@@ -366,6 +453,18 @@ export const lesson52: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A radioactive source has an activity of 800 Bq and a half-life of 10 days. Calculate its activity after 30 days.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Initial activity", "$A_0$", "$800\\ \\text{Bq}$"],
+              ["Half-life", "$T_{1/2}$", "$10\\ \\text{days}$"],
+              ["Elapsed time", "$t$", "$30\\ \\text{days}$"],
+            ],
+            {
+              caption:
+                "$A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -450,6 +549,17 @@ export const lesson52: Lesson = {
           difficulty: "challenge",
           totalMarks: 10,
           stem: "Carbon-14 (¹⁴C) has a half-life of 5700 years and decays by beta-minus emission to nitrogen-14.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Half-life of ¹⁴C", "$T_{1/2}$", "$5700\\ \\text{years}$"],
+              ["Initial undecayed nuclei", "$N_0$", "$8.0 \\times 10^{23}$"],
+              ["Elapsed time", "$t$", "$11\\,400\\ \\text{years}$"],
+            ],
+            {
+              caption: "$N = N_0\\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -552,6 +662,77 @@ export const lesson52: Lesson = {
             finalAnswer:
               "¹⁴C → ¹⁴N + e⁻ + ν̄ₑ; 2.0 × 10²³ nuclei; tracers/therapy and ¹⁴C dating",
             commonErrors: ["Writing an alpha decay equation for ¹⁴C."],
+          },
+        },
+        {
+          id: "edialphys-u5-nuclear-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows data for a pure sample of carbon-14. (a) Calculate the decay constant $\\lambda$ of carbon-14 in s$^{-1}$. (b) Calculate the activity of the sample.",
+          figure: acctTable(
+            ["Quantity", "Symbol", "Value"],
+            [
+              ["Half-life", "$T_{1/2}$", "$5700\\ \\text{years}$"],
+              ["Undecayed nuclei", "$N$", "$2.0 \\times 10^{23}$"],
+              ["Conversion", "—", "$1\\ \\text{year} = 3.16 \\times 10^{7}\\ \\text{s}$"],
+            ],
+            {
+              caption: "$\\lambda = \\dfrac{\\ln 2}{T_{1/2}}$ and $A = \\lambda N$.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "(a) Decay constant", answer: 3.85e-12, tolerance: 0.05e-12, unit: "s⁻¹" },
+              { label: "(b) Activity", answer: 7.7e11, tolerance: 0.1e11, unit: "Bq" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Decay",
+                statement: "$\\lambda = \\ln 2 / T_{1/2}$; $A = \\lambda N$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Convert the half-life to seconds: $T_{1/2} = 5700 \\times 3.16 \\times 10^{7} = 1.80 \\times 10^{11}$ s.",
+                working:
+                  "T_{1/2} = 5700 \\times 3.16 \\times 10^{7} = 1.80 \\times 10^{11}\\ \\text{s}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Decay constant.",
+                working:
+                  "\\lambda = \\frac{\\ln 2}{T_{1/2}} = \\frac{0.693}{1.80 \\times 10^{11}} = 3.85 \\times 10^{-12}\\ \\text{s}^{-1}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Activity $A = \\lambda N$.",
+                working:
+                  "A = 3.85 \\times 10^{-12} \\times 2.0 \\times 10^{23}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Activity of the sample.",
+                working: "A = 7.7 \\times 10^{11}\\ \\text{Bq}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) 3.85 × 10⁻¹² s⁻¹ (b) 7.7 × 10¹¹ Bq",
+            commonErrors: [
+              "Using the half-life in years without converting to seconds.",
+            ],
           },
         },
       ],

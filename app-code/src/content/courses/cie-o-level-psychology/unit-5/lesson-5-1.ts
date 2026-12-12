@@ -256,7 +256,13 @@ export const lesson51: Lesson = {
                 statement: "Id, ego, superego.",
               },
             ],
-            steps: [{ reasoning: "Unconscious is a mental process, not a structure.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Unconscious is a mental process, not a structure.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(b)** The unconscious",
             commonErrors: ["Confusing the unconscious with the superego."],
           },
@@ -306,7 +312,13 @@ export const lesson51: Lesson = {
                 statement: "Five trait dimensions (OCEAN).",
               },
             ],
-            steps: [{ reasoning: "O, C, E, A, N = 5 traits.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "O, C, E, A, N = 5 traits.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "5",
             commonErrors: ["Counting Eysenck's 3 dimensions instead."],
           },
@@ -332,8 +344,16 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Big Five has five traits.", marks: 1, markCode: "AO1" },
-              { reasoning: "PEN has three dimensions.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Big Five has five traits.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "PEN has three dimensions.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 5 (b) 3",
             commonErrors: ["Swapping the two models."],
@@ -348,7 +368,10 @@ export const lesson51: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "drives the need for self-actualisation" },
-              { id: "b", text: "mediates between the id and superego using reality" },
+              {
+                id: "b",
+                text: "mediates between the id and superego using reality",
+              },
               { id: "c", text: "represents moral conscience and guilt" },
               { id: "d", text: "seeks instant gratification of desires" },
             ],
@@ -363,10 +386,19 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Ego = reality principle mediator.", marks: 1, markCode: "AO1" },
-              { reasoning: "It balances id and superego demands.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Ego = reality principle mediator.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "It balances id and superego demands.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(b)** mediates between the id and superego using reality",
+            finalAnswer:
+              "**(b)** mediates between the id and superego using reality",
             commonErrors: ["Confusing ego with id or superego."],
           },
         },
@@ -389,7 +421,11 @@ export const lesson51: Lesson = {
             ],
             steps: [
               { reasoning: "Five stages named.", marks: 1, markCode: "AO1" },
-              { reasoning: "Oral, anal, phallic, latency, genital = 5.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Oral, anal, phallic, latency, genital = 5.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "5",
             commonErrors: ["Forgetting the latency stage."],
@@ -403,10 +439,16 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "attributing one's own unacceptable feelings to others" },
+              {
+                id: "a",
+                text: "attributing one's own unacceptable feelings to others",
+              },
               { id: "b", text: "burying painful memories in the unconscious" },
               { id: "c", text: "refusing to accept an unpleasant reality" },
-              { id: "d", text: "creating logical-sounding excuses for behaviour" },
+              {
+                id: "d",
+                text: "creating logical-sounding excuses for behaviour",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -419,10 +461,19 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Projection = attributing own traits to others.", marks: 1, markCode: "AO1" },
-              { reasoning: "Protects ego from anxiety.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Projection = attributing own traits to others.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Protects ego from anxiety.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** attributing one's own unacceptable feelings to others",
+            finalAnswer:
+              "**(a)** attributing one's own unacceptable feelings to others",
             commonErrors: ["Confusing projection with denial."],
           },
         },
@@ -448,8 +499,16 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Id, ego, superego = 3.", marks: 1, markCode: "AO1" },
-              { reasoning: "Five psychosexual stages.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Id, ego, superego = 3.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Five psychosexual stages.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "OCEAN = 5 traits.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "(a) 3 (b) 5 (c) 5",
@@ -466,7 +525,10 @@ export const lesson51: Lesson = {
             choices: [
               { id: "a", text: "too simple to explain behaviour" },
               { id: "b", text: "easily measured and reliably tested" },
-              { id: "c", text: "unfalsifiable — it makes no testable predictions" },
+              {
+                id: "c",
+                text: "unfalsifiable — it makes no testable predictions",
+              },
               { id: "d", text: "based on twin study evidence" },
             ],
             correctChoiceId: "c",
@@ -476,14 +538,24 @@ export const lesson51: Lesson = {
               {
                 kind: "principle",
                 name: "Falsifiability",
-                statement: "Scientific theories must make testable predictions.",
+                statement:
+                  "Scientific theories must make testable predictions.",
               },
             ],
             steps: [
-              { reasoning: "Freud's claims cannot be tested.", marks: 1, markCode: "AO1" },
-              { reasoning: "This is the key scientific criticism.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Freud's claims cannot be tested.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "This is the key scientific criticism.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** unfalsifiable — it makes no testable predictions",
+            finalAnswer:
+              "**(c)** unfalsifiable — it makes no testable predictions",
             commonErrors: ["Citing measurement problems instead."],
           },
         },
@@ -527,7 +599,10 @@ export const lesson51: Lesson = {
             choices: [
               { id: "a", text: "blaming others for one's own faults" },
               { id: "b", text: "burying anxiety-provoking memories" },
-              { id: "c", text: "giving oneself logical-sounding justifications for unacceptable behaviour" },
+              {
+                id: "c",
+                text: "giving oneself logical-sounding justifications for unacceptable behaviour",
+              },
               { id: "d", text: "refusing to accept reality" },
             ],
             correctChoiceId: "c",
@@ -541,10 +616,19 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Rationalisation = self-justification.", marks: 1, markCode: "AO1" },
-              { reasoning: "Protects ego from guilt/anxiety.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Rationalisation = self-justification.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Protects ego from guilt/anxiety.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(c)** giving oneself logical-sounding justifications for unacceptable behaviour",
+            finalAnswer:
+              "**(c)** giving oneself logical-sounding justifications for unacceptable behaviour",
             commonErrors: ["Confusing with projection or denial."],
           },
         },
@@ -569,7 +653,8 @@ export const lesson51: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Unfalsifiable, male-biased, overemphasises sexuality.",
+                reasoning:
+                  "Unfalsifiable, male-biased, overemphasises sexuality.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -821,10 +906,17 @@ export const lesson51: Lesson = {
               {
                 kind: "definition",
                 name: "Rogers",
-                statement: "Humanistic psychologist — unconditional positive regard.",
+                statement:
+                  "Humanistic psychologist — unconditional positive regard.",
               },
             ],
-            steps: [{ reasoning: "Rogers' client-centred theory.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Rogers' client-centred theory.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(c)** Carl Rogers",
             commonErrors: ["Confusing with Freud or behaviourists."],
           },
@@ -852,7 +944,9 @@ export const lesson51: Lesson = {
                 statement: "Self-actualisation is the highest need.",
               },
             ],
-            steps: [{ reasoning: "Top of the hierarchy.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Top of the hierarchy.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "**(c)** Self-actualisation",
             commonErrors: ["Choosing a lower-level need."],
           },
@@ -871,10 +965,13 @@ export const lesson51: Lesson = {
               {
                 kind: "definition",
                 name: "Hierarchy levels",
-                statement: "Physiological, safety, love/belonging, esteem, self-actualisation.",
+                statement:
+                  "Physiological, safety, love/belonging, esteem, self-actualisation.",
               },
             ],
-            steps: [{ reasoning: "Five need levels.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Five need levels.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "5",
             commonErrors: ["Omitting one level."],
           },
@@ -901,7 +998,11 @@ export const lesson51: Lesson = {
             ],
             steps: [
               { reasoning: "Five levels total.", marks: 1, markCode: "AO1" },
-              { reasoning: "Self-actualisation is the top, leaving 4 below.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Self-actualisation is the top, leaving 4 below.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 5 (b) 4",
             commonErrors: ["Counting self-actualisation in part (b)."],
@@ -931,8 +1032,16 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Conditions of worth = conditional acceptance.", marks: 1, markCode: "AO1" },
-              { reasoning: "Leads to low self-esteem/anxiety.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Conditions of worth = conditional acceptance.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Leads to low self-esteem/anxiety.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(b)** low self-esteem and anxiety",
             commonErrors: ["Confusing with unconditional positive regard."],
@@ -959,8 +1068,16 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Five levels in the hierarchy.", marks: 1, markCode: "AO1" },
-              { reasoning: "Real self and ideal self.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Five levels in the hierarchy.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Real self and ideal self.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 5 (b) 2",
             commonErrors: ["Miscounting hierarchy levels."],
@@ -990,8 +1107,16 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "TAT uses ambiguous stimuli.", marks: 1, markCode: "AO1" },
-              { reasoning: "That makes it projective.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "TAT uses ambiguous stimuli.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "That makes it projective.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** A projective test",
             commonErrors: ["Confusing with questionnaire tests like the EPQ."],
@@ -1021,7 +1146,11 @@ export const lesson51: Lesson = {
             steps: [
               { reasoning: "Five need levels.", marks: 1, markCode: "AO1" },
               { reasoning: "Five OCEAN traits.", marks: 1, markCode: "AO1" },
-              { reasoning: "Real self and ideal self.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Real self and ideal self.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 5 (b) 5 (c) 2",
             commonErrors: ["Mixing up the theories."],
@@ -1051,8 +1180,16 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "People present themselves positively.", marks: 1, markCode: "AO1" },
-              { reasoning: "This distorts self-report data.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "People present themselves positively.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "This distorts self-report data.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** give answers that make them look good",
             commonErrors: ["Confusing with random responding."],
@@ -1099,7 +1236,10 @@ export const lesson51: Lesson = {
               { id: "a", text: "they are only used with children" },
               { id: "b", text: "they take too long to administer" },
               { id: "c", text: "they are scored completely objectively" },
-              { id: "d", text: "interpretation of responses is subjective and varies between scorers" },
+              {
+                id: "d",
+                text: "interpretation of responses is subjective and varies between scorers",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1112,10 +1252,19 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Ambiguous stimuli need interpretation.", marks: 1, markCode: "AO1" },
-              { reasoning: "Scorer subjectivity reduces reliability.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Ambiguous stimuli need interpretation.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Scorer subjectivity reduces reliability.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(d)** interpretation of responses is subjective and varies between scorers",
+            finalAnswer:
+              "**(d)** interpretation of responses is subjective and varies between scorers",
             commonErrors: ["Claiming projective tests are objective."],
           },
         },
@@ -1135,7 +1284,8 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Ambiguous stimuli may reveal unconscious processes.",
+                reasoning:
+                  "Ambiguous stimuli may reveal unconscious processes.",
                 marks: 1,
                 markCode: "AO1",
               },

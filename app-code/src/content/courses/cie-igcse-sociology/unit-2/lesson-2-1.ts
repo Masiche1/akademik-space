@@ -303,7 +303,8 @@ export const lesson21: Lesson = {
               {
                 kind: "definition",
                 name: "Material culture",
-                statement: "Physical objects of a society — technology, buildings, clothing.",
+                statement:
+                  "Physical objects of a society — technology, buildings, clothing.",
               },
             ],
             steps: [
@@ -337,8 +338,7 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Identity = an individual's sense of who they are.",
+                reasoning: "Identity = an individual's sense of who they are.",
                 marks: 1,
                 markCode: "M",
               },
@@ -392,9 +392,7 @@ export const lesson21: Lesson = {
               },
             ],
             finalAnswer: "(b) Actively rejects dominant cultural values.",
-            commonErrors: [
-              "Confusing counter-culture with subculture.",
-            ],
+            commonErrors: ["Confusing counter-culture with subculture."],
           },
         },
         {
@@ -521,9 +519,7 @@ export const lesson21: Lesson = {
             ],
             finalAnswer:
               "(b) Share the mainstream culture but add distinctive practices.",
-            commonErrors: [
-              "Confusing subculture with counter-culture.",
-            ],
+            commonErrors: ["Confusing subculture with counter-culture."],
           },
         },
         {
@@ -636,7 +632,8 @@ export const lesson21: Lesson = {
               {
                 kind: "definition",
                 name: "Non-material culture",
-                statement: "Ideas, beliefs, values, norms and language of a society.",
+                statement:
+                  "Ideas, beliefs, values, norms and language of a society.",
               },
             ],
             steps: [
@@ -741,12 +738,14 @@ export const lesson21: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Explain two ways culture and socialisation shape identity.",
+              prompt:
+                "Explain two ways culture and socialisation shape identity.",
               marks: 3,
             },
             {
               label: "b",
-              prompt: "Evaluate the role of individual agency in identity formation.",
+              prompt:
+                "Evaluate the role of individual agency in identity formation.",
               marks: 3,
             },
           ],

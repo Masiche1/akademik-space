@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  coordFigure,
+  graphFigure,
+  vectorFigure,
+} from "../../cie-igcse-maths/figures.ts";
 
 export const lesson53: Lesson = {
   id: "cipum-u5-lesson-5-3",
@@ -47,14 +52,83 @@ export const lesson53: Lesson = {
         sections: [
           {
             heading: "Force resolution and equilibrium",
+            figure: vectorFigure({
+              points: { O: [0, 0] },
+              arrows: [
+                { from: [0, 0], to: [4, 2], label: "$F$" },
+                { from: [4, 2], to: [4, 0], label: "$F\\sin\\theta$" },
+                {
+                  from: [0, 0],
+                  to: [4, 0],
+                  label: "$F\\cos\\theta$",
+                  dashed: true,
+                },
+              ],
+              view: { x: [-1, 6], y: [-1, 4] },
+              caption:
+                "Resolve $F$ into horizontal $F\\cos\\theta$ and vertical $F\\sin\\theta$ components.",
+            }),
             body: "Any force F at angle θ resolves into Fcosθ (horizontal) and Fsinθ (vertical). For equilibrium: ΣFx = 0 and ΣFy = 0. Draw a free-body diagram — identify all forces including weight (mg) and normal reaction. Lami's theorem relates three forces in equilibrium via sines of angles between them.",
           },
           {
             heading: "Moments",
+            figure: coordFigure({
+              view: { x: [-1, 11], y: [-1, 5] },
+              elements: [
+                { t: "segment", from: [0, 2], to: [10, 2] },
+                {
+                  t: "point",
+                  at: [0, 2],
+                  label: "pivot",
+                  labelOffset: [0, -0.6],
+                },
+                {
+                  t: "point",
+                  at: [8, 2],
+                  label: "load $W$",
+                  labelOffset: [0, 0.6],
+                },
+                { t: "segment", from: [8, 2], to: [8, 5], arrow: true },
+                { t: "segment", from: [2, 2], to: [2, 4.5], arrow: true },
+                {
+                  t: "label",
+                  at: [9, 4],
+                  text: "moment $=W\\times8$",
+                  anchor: "start",
+                },
+                { t: "label", at: [3, 3.8], text: "effort", anchor: "start" },
+              ],
+              caption:
+                "Moment = force × perpendicular distance from pivot; $\\sum$ moments $=0$.",
+            }),
             body: "Moment about a point = force × perpendicular distance. For equilibrium: Σmoments = 0 about any chosen pivot — choose a pivot where unknown forces act to eliminate them. Couples are pairs of equal opposite forces producing pure rotation. Moment of a couple = force × perpendicular distance between forces.",
           },
           {
             heading: "Projectile motion",
+            figure: graphFigure({
+              x: [0, 42],
+              y: [0, 6],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [5, 2.55],
+                    [10, 4.4],
+                    [15, 5.25],
+                    [20, 5.1],
+                    [25, 3.95],
+                    [30, 2],
+                    [35, 0.05],
+                  ],
+                  label: "trajectory",
+                },
+              ],
+              caption:
+                "Parabolic path: $x=u\\cos\\theta\\,t$, $y=u\\sin\\theta\\,t-\\frac12gt^2$.",
+            }),
             body: "Projectile launched with velocity u at angle θ: horizontal vx = ucosθ (constant, no air resistance); vertical vy = usinθ − gt. Position: x = ucosθ·t, y = usinθ·t − ½gt². Time of flight T = 2usinθ/g; range R = u²sin2θ/g — maximum at 45°. Trajectory is parabolic.",
           },
         ],
@@ -75,9 +149,132 @@ export const lesson53: Lesson = {
             "A particle is projected at 20 m/s at 30° to the horizontal. Find its range (g = 9.8).",
           solution:
             "$R = \\frac{20^2 \\sin 60°}{9.8} = \\frac{400 \\times 0.866}{9.8} \\approx 35.3$ m.",
+          figure: graphFigure({
+            x: [0, 36],
+            y: [0, 6],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [9, 3.9],
+                  [17.7, 5.1],
+                  [26, 4.0],
+                  [35.3, 0],
+                ],
+                label: "trajectory $u=20,\\theta=30°$",
+              },
+            ],
+            caption: "Range $R\\approx35.3$ m.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u5-mec-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "A beam of length 4 m is pivoted at one end. A load of 60 N hangs at the far end and a support force acts vertically upward at 1 m from the pivot. Find the support force for equilibrium.",
+          figure: coordFigure({
+            view: { x: [-1, 6], y: [-1, 5] },
+            elements: [
+              { t: "segment", from: [0, 2], to: [4, 2] },
+              {
+                t: "point",
+                at: [0, 2],
+                label: "pivot",
+                labelOffset: [0, -0.6],
+              },
+              { t: "segment", from: [4, 2], to: [4, 5], arrow: true },
+              { t: "label", at: [4.4, 3.5], text: "$60$ N", anchor: "start" },
+              { t: "segment", from: [1, 2], to: [1, 4], arrow: true },
+              { t: "label", at: [1.4, 3.2], text: "$F$", anchor: "start" },
+            ],
+            caption: "Take moments about the pivot: $4\\times60=1\\times F$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "$F$ (N)", answer: 240 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Moments",
+                statement: "$\\sum$ moments about pivot $=0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$4\\times60=1\\times F \\Rightarrow F=240$ N.",
+                marks: 2,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $240$ N.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$240$ N",
+          },
+        },
+        {
+          id: "cipum-u5-mec-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A ball is projected at $15$ m/s at $45°$ to the horizontal. Find its time of flight and range (take $g=9.8$ m/s²).",
+          figure: graphFigure({
+            x: [0, 24],
+            y: [0, 8],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [5.75, 4.05],
+                  [11.5, 5.75],
+                  [17.25, 4.05],
+                  [23, 0],
+                ],
+                label: "trajectory $u=15,\\theta=45°$",
+              },
+            ],
+            caption:
+              "Max height $\\approx5.75$ m at $x\\approx11.5$ m; range $\\approx23$ m.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Projectile",
+                statement:
+                  "$T=\\frac{2u\\sin\\theta}{g}$; $R=\\frac{u^2\\sin2\\theta}{g}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$T=\\frac{2\\times15\\times\\sin45°}{9.8}=\\frac{21.21}{9.8}\\approx2.16$ s.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$R=\\frac{225\\times\\sin90°}{9.8}=\\frac{225}{9.8}\\approx23.0$ m.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $T\\approx2.16$ s; $R\\approx23.0$ m.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$T\\approx2.16$ s; $R\\approx23$ m",
+          },
+        },
         {
           id: "cipum-u5-mec-q1",
           difficulty: "foundation",
@@ -269,7 +466,8 @@ export const lesson53: Lesson = {
               {
                 kind: "technique",
                 name: "Equilibrium",
-                statement: "The balancing force equals the resultant in magnitude, opposite in direction.",
+                statement:
+                  "The balancing force equals the resultant in magnitude, opposite in direction.",
               },
             ],
             steps: [
@@ -315,8 +513,7 @@ export const lesson53: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$R_A = 400 + 300 - 275 = 425$ N.",
+                reasoning: "$R_A = 400 + 300 - 275 = 425$ N.",
                 marks: 1,
                 markCode: "A",
               },
@@ -400,7 +597,8 @@ export const lesson53: Lesson = {
               {
                 kind: "technique",
                 name: "Equilibrium",
-                statement: "Resolve forces into components; $\\sum F_x = \\sum F_y = 0$.",
+                statement:
+                  "Resolve forces into components; $\\sum F_x = \\sum F_y = 0$.",
               },
             ],
             steps: [
@@ -451,7 +649,8 @@ export const lesson53: Lesson = {
               {
                 kind: "law",
                 name: "Projectile range",
-                statement: "$R = \\frac{u^2\\sin 2\\theta}{g}$ is maximised when $\\sin 2\\theta = 1$, i.e. $\\theta = 45°$.",
+                statement:
+                  "$R = \\frac{u^2\\sin 2\\theta}{g}$ is maximised when $\\sin 2\\theta = 1$, i.e. $\\theta = 45°$.",
               },
             ],
             steps: [
@@ -538,7 +737,10 @@ export const lesson53: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Force × perpendicular distance between the forces" },
+              {
+                id: "a",
+                text: "Force × perpendicular distance between the forces",
+              },
               { id: "b", text: "Force × mass" },
               { id: "c", text: "Force × velocity" },
               { id: "d", text: "Force × time" },
@@ -550,12 +752,14 @@ export const lesson53: Lesson = {
               {
                 kind: "definition",
                 name: "Couple",
-                statement: "A couple is two equal opposite forces; its moment is $F \\times d$.",
+                statement:
+                  "A couple is two equal opposite forces; its moment is $F \\times d$.",
               },
             ],
             steps: [
               {
-                reasoning: "Moment of a couple $= F \\times$ perpendicular separation.",
+                reasoning:
+                  "Moment of a couple $= F \\times$ perpendicular separation.",
                 marks: 1,
                 markCode: "A",
               },
@@ -588,7 +792,8 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$F = \\sqrt{16^2 + 12^2} = \\sqrt{256 + 144} = \\sqrt{400} = 20$ N.",
+                reasoning:
+                  "$F = \\sqrt{16^2 + 12^2} = \\sqrt{256 + 144} = \\sqrt{400} = 20$ N.",
                 marks: 1,
                 markCode: "A",
               },
@@ -607,7 +812,8 @@ export const lesson53: Lesson = {
               {
                 kind: "technique",
                 name: "Projectile motion",
-                statement: "$R = \\frac{u^2\\sin 2\\theta}{g}$; $H = \\frac{u^2\\sin^2\\theta}{2g}$.",
+                statement:
+                  "$R = \\frac{u^2\\sin 2\\theta}{g}$; $H = \\frac{u^2\\sin^2\\theta}{2g}$.",
               },
             ],
             steps: [

@@ -9,7 +9,8 @@ export const apCalculusAb: Course = {
   shortTitle: "AP Calc AB",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "Limits and continuity, differentiation and its applications, and an introduction to integration — the full AP Calculus AB course in exam-style questions.",
+  description:
+    "Limits and continuity, differentiation and its applications, and an introduction to integration — the full AP Calculus AB course in exam-style questions.",
   units: [unit1, unit2, unit3],
   ap: { exam: "calculus-ab" },
 };

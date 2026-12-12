@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, statement } from "../figures.ts";
 
 export const lesson36: Lesson = {
   id: "cieiacct-u3-lesson-3-6",
@@ -52,6 +53,19 @@ export const lesson36: Lesson = {
           {
             heading: "Gross profit margin",
             body: "**Gross profit margin** = (gross profit ÷ sales) × 100. Measures how much profit is made on each dollar of sales before expenses. A rising margin suggests better buying or pricing.",
+            figure: acctTable(
+              ["Ratio", "Formula"],
+              [
+                ["Gross profit margin", "(Gross profit ÷ Sales) × 100"],
+                ["Profit margin (net)", "(Net profit ÷ Sales) × 100"],
+                ["ROCE", "(PBIT ÷ Capital employed) × 100"],
+              ],
+              {
+                title: "Profitability ratios",
+                caption:
+                  "All compare a profit figure against the base that generated it.",
+              },
+            ),
           },
           {
             heading: "Profit margin (net)",
@@ -555,8 +569,7 @@ export const lesson36: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "GPM measures profit on sales before expenses.",
+                reasoning: "GPM measures profit on sales before expenses.",
                 marks: 1,
                 markCode: "M",
               },
@@ -641,7 +654,8 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "ROCE",
-                statement: "(Profit before interest and tax ÷ capital employed) × 100.",
+                statement:
+                  "(Profit before interest and tax ÷ capital employed) × 100.",
               },
             ],
             steps: [
@@ -731,8 +745,7 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "Profitability ratios",
-                statement:
-                  "GPM = GP/sales; PM = NP/sales; ROCE = PBIT/CE.",
+                statement: "GPM = GP/sales; PM = NP/sales; ROCE = PBIT/CE.",
               },
             ],
             steps: [
@@ -752,8 +765,7 @@ export const lesson36: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) GPM 30%; PM 15%. (b) ROCE 18.75%.",
+            finalAnswer: "(a) GPM 30%; PM 15%. (b) ROCE 18.75%.",
           },
         },
       ],
@@ -767,6 +779,30 @@ export const lesson36: Lesson = {
           {
             heading: "Current ratio",
             body: "**Current ratio** = current assets ÷ current liabilities. Measures ability to pay short-term debts. A ratio above 1 means current assets exceed current liabilities. 'Healthy' varies by industry — typically 1.5:1 to 2:1.",
+            figure: compareTables(
+              {
+                title: "Current ratio — all current assets",
+                columns: ["", "$"],
+                rows: [
+                  ["Current assets (incl. inventory)", "80 000"],
+                  ["÷ Current liabilities", "40 000"],
+                  ["= Current ratio", "2 : 1"],
+                ],
+              },
+              {
+                title: "Quick ratio — excludes inventory",
+                columns: ["", "$"],
+                rows: [
+                  ["Current assets − inventory", "50 000"],
+                  ["÷ Current liabilities", "40 000"],
+                  ["= Quick ratio", "1.25 : 1"],
+                ],
+              },
+              {
+                caption:
+                  "Same business — the quick ratio strips out stock that may not sell fast.",
+              },
+            ),
           },
           {
             heading: "Quick ratio (acid test)",
@@ -897,6 +933,27 @@ export const lesson36: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Current assets \\$100,000 (including inventory \\$40,000); current liabilities \\$50,000. Calculate current ratio and quick ratio.",
+          figure: compareTables(
+            {
+              title: "Current ratio",
+              columns: ["Component", "$"],
+              rows: [
+                ["Current assets (all)", "100 000"],
+                ["÷ Current liabilities", "50 000"],
+                ["= Ratio", "? : 1"],
+              ],
+            },
+            {
+              title: "Quick ratio",
+              columns: ["Component", "$"],
+              rows: [
+                ["Current assets − inventory", "60 000"],
+                ["÷ Current liabilities", "50 000"],
+                ["= Ratio", "? : 1"],
+              ],
+            },
+            { caption: "Quick ratio strips out the \\$40 000 of inventory." },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -1263,7 +1320,10 @@ export const lesson36: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "(Current assets − inventory) ÷ current liabilities" },
+              {
+                id: "a",
+                text: "(Current assets − inventory) ÷ current liabilities",
+              },
               { id: "b", text: "Net profit ÷ current assets" },
               { id: "c", text: "Current liabilities ÷ current assets" },
               { id: "d", text: "Current assets ÷ current liabilities" },
@@ -1339,8 +1399,7 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "Liquidity ratios",
-                statement:
-                  "CR = CA ÷ CL; QR = (CA − inventory) ÷ CL.",
+                statement: "CR = CA ÷ CL; QR = (CA − inventory) ÷ CL.",
               },
             ],
             steps: [
@@ -1413,7 +1472,7 @@ export const lesson36: Lesson = {
               { id: "c", text: "Very high profitability" },
               {
                 id: "d",
-                text: "Excess idle assets — money not being used efficiently"
+                text: "Excess idle assets — money not being used efficiently",
               },
             ],
             correctChoiceId: "d",
@@ -1451,8 +1510,7 @@ export const lesson36: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Interpret whether the business has a liquidity problem.",
+              prompt: "Interpret whether the business has a liquidity problem.",
               marks: 2,
             },
           ],
@@ -1463,8 +1521,7 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "Liquidity ratios",
-                statement:
-                  "CR = CA ÷ CL; QR = (CA − inventory) ÷ CL.",
+                statement: "CR = CA ÷ CL; QR = (CA − inventory) ÷ CL.",
               },
             ],
             steps: [
@@ -1500,6 +1557,22 @@ export const lesson36: Lesson = {
           {
             heading: "Debtor days",
             body: "**Debtor days** = (trade receivables ÷ credit sales) × 365. Measures how long customers take to pay. Lower is better — less cash tied up.",
+            figure: acctTable(
+              ["Efficiency ratio", "Formula"],
+              [
+                ["Debtor days", "(Trade receivables ÷ credit sales) × 365"],
+                ["Creditor days", "(Trade payables ÷ credit purchases) × 365"],
+                ["Inventory days", "(Closing inventory ÷ cost of sales) × 365"],
+                [
+                  "Gearing",
+                  "(Non-current liabilities ÷ capital employed) × 100",
+                ],
+              ],
+              {
+                caption:
+                  "All express a stock ÷ flow relationship — how long money sits.",
+              },
+            ),
           },
           {
             heading: "Creditor days",
@@ -2013,7 +2086,7 @@ export const lesson36: Lesson = {
               { id: "a", text: "How long inventory is held before sale" },
               {
                 id: "b",
-                text: "How long customers take to pay their debts"
+                text: "How long customers take to pay their debts",
               },
               { id: "c", text: "How much debt the company has borrowed" },
               { id: "d", text: "How long the business takes to pay suppliers" },
@@ -2159,7 +2232,8 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "Gearing",
-                statement: "(Non-current liabilities ÷ capital employed) × 100.",
+                statement:
+                  "(Non-current liabilities ÷ capital employed) × 100.",
               },
             ],
             steps: [
@@ -2248,6 +2322,24 @@ export const lesson36: Lesson = {
           {
             heading: "Three sections",
             body: "**Operating activities**: cash from day-to-day trading (receipts from customers, payments to suppliers/employees). **Investing activities**: buying/selling non-current assets. **Financing activities**: issuing shares, borrowing, repaying loans, dividends paid.",
+            figure: statement({
+              title: "Cash flow statement",
+              columns: ["Activity", "$"],
+              rows: [
+                ["Operating activities", ""],
+                ["    Receipts from customers", "60 000"],
+                ["    Payments to suppliers", "(35 000)"],
+                ["    Net operating cash", "25 000"],
+                ["Investing activities", ""],
+                ["    Purchase of equipment", "(20 000)"],
+                ["Financing activities", ""],
+                ["    Loan received", "15 000"],
+                ["    Dividends paid", "(5 000)"],
+                ["Net increase in cash", "15 000"],
+              ],
+              caption:
+                "Every cash movement lands in exactly one of the three sections.",
+            }),
           },
           {
             heading: "Preparation",
@@ -2418,6 +2510,19 @@ export const lesson36: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Opening cash \\$15,000; net operating inflow \\$40,000; bought equipment \\$25,000; borrowed \\$10,000; paid dividends \\$8,000. Calculate closing cash.",
+          figure: statement({
+            title: "Cash flow statement",
+            columns: ["Section", "$"],
+            rows: [
+              ["Opening cash", "15 000"],
+              ["Operating activities (net)", "40 000"],
+              ["Investing activities — equipment", "(25 000)"],
+              ["Financing — loan received", "10 000"],
+              ["Financing — dividends paid", "(8 000)"],
+              ["Closing cash", "?"],
+            ],
+            strongRows: [5],
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "Closing cash", answer: 32000, unit: "$" }],
@@ -2676,13 +2781,15 @@ export const lesson36: Lesson = {
               },
               {
                 part: "a",
-                reasoning: "Net investing = 8,000 − 30,000 = −\\$22,000 outflow.",
+                reasoning:
+                  "Net investing = 8,000 − 30,000 = −\\$22,000 outflow.",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "a",
-                reasoning: "Net financing = 20,000 − 10,000 = \\$10,000 inflow.",
+                reasoning:
+                  "Net financing = 20,000 − 10,000 = \\$10,000 inflow.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2738,7 +2845,7 @@ export const lesson36: Lesson = {
               { id: "b", text: "Trading, administration and distribution" },
               {
                 id: "c",
-                text: "Operating, investing and financing activities"
+                text: "Operating, investing and financing activities",
               },
               { id: "d", text: "Assets, liabilities and capital" },
             ],
@@ -2755,8 +2862,7 @@ export const lesson36: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "These three sections classify all cash movements.",
+                reasoning: "These three sections classify all cash movements.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3147,7 +3253,8 @@ export const lesson36: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Equity \\$200,000; debentures \\$50,000. Calculate gearing.",
+              prompt:
+                "Equity \\$200,000; debentures \\$50,000. Calculate gearing.",
               marks: 2,
             },
             { label: "b", prompt: "Comment on the financial risk.", marks: 2 },
@@ -3320,8 +3427,7 @@ export const lesson36: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Net profit is \\$22,500. Calculate the profit margin.",
+              prompt: "Net profit is \\$22,500. Calculate the profit margin.",
               marks: 2,
             },
             {
@@ -3338,8 +3444,7 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "Ratio formulas",
-                statement:
-                  "GPM = GP/sales; PM = NP/sales; CR = CA/CL.",
+                statement: "GPM = GP/sales; PM = NP/sales; CR = CA/CL.",
               },
             ],
             steps: [
@@ -3399,15 +3504,13 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "Days ratios",
-                statement:
-                  "Days = balance ÷ annual flow × 365.",
+                statement: "Days = balance ÷ annual flow × 365.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning:
-                  "Debtor days = 25,000 ÷ 250,000 × 365 = 36.5 days.",
+                reasoning: "Debtor days = 25,000 ÷ 250,000 × 365 = 36.5 days.",
                 working: "25000 / 250000 × 365 = 36.5",
                 marks: 2,
                 markCode: "M",
@@ -3429,8 +3532,7 @@ export const lesson36: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Debtor 36.5; creditor 36.5; inventory 36.5 days.",
+            finalAnswer: "Debtor 36.5; creditor 36.5; inventory 36.5 days.",
           },
         },
         {
@@ -3447,7 +3549,8 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "Gearing",
-                statement: "(Non-current liabilities ÷ capital employed) × 100.",
+                statement:
+                  "(Non-current liabilities ÷ capital employed) × 100.",
               },
             ],
             steps: [
@@ -3458,7 +3561,8 @@ export const lesson36: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Gearing = 30% — moderate gearing; a reasonable level of debt financing.",
+                reasoning:
+                  "Gearing = 30% — moderate gearing; a reasonable level of debt financing.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3565,8 +3669,7 @@ export const lesson36: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) GPM 25%; PM 12%. (b) CR 2:1; QR 1.5:1.",
+            finalAnswer: "(a) GPM 25%; PM 12%. (b) CR 2:1; QR 1.5:1.",
           },
         },
         {
@@ -3620,8 +3723,7 @@ export const lesson36: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "The profit margin is 12%. Calculate net profit.",
+              prompt: "The profit margin is 12%. Calculate net profit.",
               marks: 2,
             },
             {
@@ -3638,15 +3740,13 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "Ratio reversal",
-                statement:
-                  "GP = GPM% × sales; NP = PM% × sales.",
+                statement: "GP = GPM% × sales; NP = PM% × sales.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning:
-                  "GP = 28% × 250,000 = \\$70,000.",
+                reasoning: "GP = 28% × 250,000 = \\$70,000.",
                 working: "0.28 × 250000 = 70000",
                 marks: 2,
                 markCode: "M",
@@ -3750,8 +3850,7 @@ export const lesson36: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning:
-                  "Net operating = 60,000 − 45,000 = \\$15,000.",
+                reasoning: "Net operating = 60,000 − 45,000 = \\$15,000.",
                 working: "60000 - 45000 = 15000",
                 marks: 2,
                 markCode: "M",
@@ -3814,8 +3913,7 @@ export const lesson36: Lesson = {
               {
                 kind: "formula",
                 name: "All ratios",
-                statement:
-                  "Apply formula → substitute → calculate.",
+                statement: "Apply formula → substitute → calculate.",
               },
             ],
             steps: [
@@ -3853,6 +3951,82 @@ export const lesson36: Lesson = {
             ],
             finalAnswer:
               "(a) GPM 30%. (b) PM 15%; ROCE 15%. (c) CR 2:1; QR 1.33:1. (d) Debtor ≈40.6 days; gearing 30%.",
+          },
+        },
+        {
+          id: "cieiacct-u3-ratios-exam-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Calculate the gross profit margin, profit margin and ROCE for Year 2.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Comment on whether the business's profitability improved year-on-year.",
+              marks: 1,
+            },
+          ],
+          stem: "A business's figures for two years are shown.",
+          figure: compareTables(
+            {
+              title: "Year 1",
+              columns: ["Item", "$"],
+              rows: [
+                ["Sales", "200 000"],
+                ["Gross profit", "50 000"],
+                ["Net profit", "24 000"],
+                ["Capital employed", "120 000"],
+              ],
+            },
+            {
+              title: "Year 2",
+              columns: ["Item", "$"],
+              rows: [
+                ["Sales", "240 000"],
+                ["Gross profit", "72 000"],
+                ["Net profit", "36 000"],
+                ["Capital employed", "150 000"],
+              ],
+            },
+            {
+              caption:
+                "Ratios are comparable across years even when absolute figures grow.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Profitability ratios",
+                statement:
+                  "GPM = GP/sales; PM = NP/sales; ROCE = PBIT/capital employed.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "GPM = 72,000 ÷ 240,000 = 30%; PM = 36,000 ÷ 240,000 = 15%; ROCE = 36,000 ÷ 150,000 = 24%.",
+                working: "72000/240000=30%; 36000/240000=15%; 36000/150000=24%",
+                marks: 3,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Year 1: GPM 25%, PM 12%, ROCE 20%. All three ratios rose in Year 2 — profitability improved despite higher capital employed.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) GPM 30%; PM 15%; ROCE 24%. (b) Improved — all ratios higher than Year 1 (25%, 12%, 20%).",
           },
         },
       ],

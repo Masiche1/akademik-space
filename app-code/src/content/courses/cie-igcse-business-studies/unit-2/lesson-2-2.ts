@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson262: Lesson = {
   id: "cieibs-u2-lesson-2-2",
@@ -46,10 +47,39 @@ export const lesson262: Lesson = {
           {
             heading: "Globalisation",
             body: "Increased international trade, investment, communication. Driven by technology, transport improvements, trade agreements. Creates opportunities (new markets, cheaper inputs) and challenges (competition, cultural impact).",
+            figure: acctTable(
+              ["Driver", "How it spreads"],
+              [
+                ["Technology", "Internet, digital payments, video calls"],
+                ["Transport", "Cheaper/faster shipping and flights"],
+                ["Trade agreements", "Lower tariffs, open markets"],
+              ],
+              { title: "What drives globalisation" },
+            ),
           },
           {
             heading: "MNCs",
             body: "Large companies operating globally: Apple, Samsung, Coca-Cola. Benefits: jobs, investment, technology transfer. Concerns: tax avoidance, exploitation, environmental impact, cultural homogenisation.",
+            figure: compareTables(
+              {
+                title: "Benefits of MNCs",
+                columns: ["Stakeholder", "Gain"],
+                rows: [
+                  ["Host country", "Jobs, investment, skills"],
+                  ["Consumers", "Cheaper, wider choice"],
+                ],
+              },
+              {
+                title: "Concerns about MNCs",
+                columns: ["Issue", "Risk"],
+                rows: [
+                  ["Tax avoidance", "Shifts profits offshore"],
+                  ["Exploitation", "Low wages, poor conditions"],
+                  ["Environment", "Pollution, resource use"],
+                ],
+              },
+              { caption: "MNCs bring capital and jobs — and bring debate." },
+            ),
           },
         ],
         keyFormulas: [
@@ -64,6 +94,25 @@ export const lesson262: Lesson = {
             "A factory moves production from UK to Vietnam. What is this and what are implications?",
           solution:
             "Offshoring — lower labour costs but job losses in UK, potential exploitation concerns, cheaper products for consumers.",
+          figure: compareTables(
+            {
+              title: "Home country (UK)",
+              columns: ["Effect", "Direction"],
+              rows: [
+                ["Jobs", "Lost — factory closes"],
+                ["Costs", "Higher production costs"],
+              ],
+            },
+            {
+              title: "Host country (Vietnam)",
+              columns: ["Effect", "Direction"],
+              rows: [
+                ["Jobs", "Created — factory opens"],
+                ["Wages", "Lower — exploitation risk"],
+              ],
+            },
+            { caption: "Offshoring: cheap labour abroad, job losses at home." },
+          ),
         },
       },
       questions: [
@@ -697,6 +746,74 @@ export const lesson262: Lesson = {
               },
             ],
             finalAnswer: "Globalisation concepts and evaluation.",
+          },
+        },
+        {
+          id: "cieibs-u2-gq-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A sportswear MNC makes shoes in Vietnam (cheap labour) and sells them in 40 countries. A local campaign claims the factories exploit workers. Using the figure, explain two benefits and two drawbacks of this multinational structure for DIFFERENT stakeholders.",
+          response: { type: "open" },
+          figure: compareTables(
+            {
+              title: "MNC benefits",
+              columns: ["Stakeholder", "Gain"],
+              rows: [
+                ["Shareholders", "Low costs → high profits"],
+                ["Vietnamese workers", "Jobs, income"],
+                ["Consumers", "Cheaper products globally"],
+              ],
+            },
+            {
+              title: "MNC drawbacks",
+              columns: ["Stakeholder", "Cost"],
+              rows: [
+                ["Workers", "Possible exploitation, long hours"],
+                ["Home country", "Jobs moved offshore"],
+                ["Local firms", "Cannot compete on price"],
+              ],
+            },
+            { caption: "Global scale helps some stakeholders, hurts others." },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Multinational corporation",
+                statement: "Firm operating across many countries.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Benefit 1: shareholders gain — Vietnamese labour costs are far below home-country wages, boosting profit margins.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Benefit 2: consumers in 40 countries gain access to cheaper products; Vietnamese workers gain employment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Drawback 1: workers may face exploitation — the campaign's claim reflects real risks of weak labour protection abroad.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Drawback 2: home-country workers lose jobs to offshoring; small local sportswear firms cannot match the MNC's prices.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Benefits: profits, jobs, cheap goods. Drawbacks: worker exploitation risk, home job losses, local competition harmed.",
+            commonErrors: [
+              "Listing only benefits or only drawbacks — the question asks for both groups.",
+            ],
           },
         },
       ],

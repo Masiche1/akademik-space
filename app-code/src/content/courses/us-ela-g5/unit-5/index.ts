@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "ela5-u5",
   code: "5",
   title: "Writing: Argument and Opinion",
-  description: "Write opinion pieces with reasons and evidence, and write arguments supporting claims.",
+  description:
+    "Write opinion pieces with reasons and evidence, and write arguments supporting claims.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

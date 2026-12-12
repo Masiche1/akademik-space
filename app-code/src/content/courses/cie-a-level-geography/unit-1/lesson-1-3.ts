@@ -249,9 +249,19 @@ export const lesson513: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Ferrel cell", statement: "Mid-latitude circulation between 30° and 60°." },
+              {
+                kind: "definition",
+                name: "Ferrel cell",
+                statement: "Mid-latitude circulation between 30° and 60°.",
+              },
             ],
-            steps: [{ reasoning: "Ferrel cell occupies the mid-latitudes.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning: "Ferrel cell occupies the mid-latitudes.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "30°–60°",
           },
         },
@@ -269,11 +279,25 @@ export const lesson513: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Latitude range", statement: "Subtract lower latitude from upper latitude." },
+              {
+                kind: "skill",
+                name: "Latitude range",
+                statement: "Subtract lower latitude from upper latitude.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "30 - 0 = 30 degrees.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "90 - 60 = 30 degrees.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "30 - 0 = 30 degrees.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "90 - 60 = 30 degrees.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 30 degrees; b) 30 degrees",
           },
@@ -295,9 +319,20 @@ export const lesson513: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "El Niño", statement: "Pacific warming event affecting global climate." },
+              {
+                kind: "definition",
+                name: "El Niño",
+                statement: "Pacific warming event affecting global climate.",
+              },
             ],
-            steps: [{ reasoning: "El Niño involves warming of Pacific waters and altered atmospheric circulation.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "El Niño involves warming of Pacific waters and altered atmospheric circulation.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Pacific warming",
           },
         },
@@ -309,15 +344,40 @@ export const lesson513: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "ITCZ migration", statement: "The convergence zone follows the seasonal movement of maximum heating." },
+              {
+                kind: "principle",
+                name: "ITCZ migration",
+                statement:
+                  "The convergence zone follows the seasonal movement of maximum heating.",
+              },
             ],
             steps: [
-              { reasoning: "Solar heating is greatest where the Sun is overhead.", marks: 1, markCode: "M" },
-              { reasoning: "The ITCZ migrates toward the warmer hemisphere.", marks: 1, markCode: "M" },
-              { reasoning: "This creates wet and dry seasons in monsoon and tropical climates.", marks: 1, markCode: "A" },
-              { reasoning: "The shift is strongest over continents where heating contrasts are large.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Solar heating is greatest where the Sun is overhead.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The ITCZ migrates toward the warmer hemisphere.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This creates wet and dry seasons in monsoon and tropical climates.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "The shift is strongest over continents where heating contrasts are large.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The ITCZ follows seasonal solar heating, producing shifting rainfall belts.",
+            finalAnswer:
+              "The ITCZ follows seasonal solar heating, producing shifting rainfall belts.",
             commonErrors: ["Treating the ITCZ as fixed at the equator."],
           },
         },
@@ -338,9 +398,21 @@ export const lesson513: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Pressure systems", statement: "Descending air warms, suppresses cloud and causes dry weather." },
+              {
+                kind: "principle",
+                name: "Pressure systems",
+                statement:
+                  "Descending air warms, suppresses cloud and causes dry weather.",
+              },
             ],
-            steps: [{ reasoning: "Descending air inhibits convection and cloud growth.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Descending air inhibits convection and cloud growth.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Clear skies and dry conditions",
           },
         },
@@ -358,11 +430,25 @@ export const lesson513: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Rainfall comparison", statement: "Subtract totals and divide wet by dry." },
+              {
+                kind: "skill",
+                name: "Rainfall comparison",
+                statement: "Subtract totals and divide wet by dry.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "1200 - 80 = 1120 mm.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "1200 / 80 = 15 times.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "1200 - 80 = 1120 mm.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "1200 / 80 = 15 times.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 1120 mm; b) 15 times",
             commonErrors: ["Dividing dry by wet instead of wet by dry."],
@@ -376,14 +462,35 @@ export const lesson513: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Pressure systems", statement: "Low pressure rises and clouds; high pressure descends and clears." },
+              {
+                kind: "comparison",
+                name: "Pressure systems",
+                statement:
+                  "Low pressure rises and clouds; high pressure descends and clears.",
+              },
             ],
             steps: [
-              { reasoning: "Low pressure: rising air, condensation, cloud and rain.", marks: 1, markCode: "M" },
-              { reasoning: "High pressure: descending air, warming, clear skies.", marks: 1, markCode: "M" },
-              { reasoning: "Wind direction and frontal weather modify these general patterns.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Low pressure: rising air, condensation, cloud and rain.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "High pressure: descending air, warming, clear skies.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Wind direction and frontal weather modify these general patterns.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Low pressure brings cloud and rain; high pressure brings clear, dry weather.",
+            finalAnswer:
+              "Low pressure brings cloud and rain; high pressure brings clear, dry weather.",
             commonErrors: ["Reversing the two systems."],
           },
         },
@@ -404,9 +511,20 @@ export const lesson513: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Polar climate", statement: "Cold conditions with limited moisture." },
+              {
+                kind: "definition",
+                name: "Polar climate",
+                statement: "Cold conditions with limited moisture.",
+              },
             ],
-            steps: [{ reasoning: "Polar regions have low temperatures and low precipitation.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Polar regions have low temperatures and low precipitation.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Polar",
           },
         },
@@ -421,13 +539,24 @@ export const lesson513: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Distance calculation", statement: "Distance = latitude change x km per degree." },
+              {
+                kind: "skill",
+                name: "Distance calculation",
+                statement: "Distance = latitude change x km per degree.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "6 x 111 = 666 km.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "6 x 111 = 666 km.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "666 km",
-            commonErrors: ["Using 100 km per degree without the supplied conversion."],
+            commonErrors: [
+              "Using 100 km per degree without the supplied conversion.",
+            ],
           },
         },
         {
@@ -438,15 +567,40 @@ export const lesson513: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Jet streams", statement: "Upper-level winds steer pressure systems and frontal zones." },
+              {
+                kind: "principle",
+                name: "Jet streams",
+                statement:
+                  "Upper-level winds steer pressure systems and frontal zones.",
+              },
             ],
             steps: [
-              { reasoning: "Jet streams steer depressions and anticyclones eastwards.", marks: 1, markCode: "M" },
-              { reasoning: "Their position influences where fronts and rainfall occur.", marks: 1, markCode: "M" },
-              { reasoning: "They do not create weather alone; surface conditions also matter.", marks: 1, markCode: "A" },
-              { reasoning: "The statement is therefore too dismissive.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Jet streams steer depressions and anticyclones eastwards.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Their position influences where fronts and rainfall occur.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "They do not create weather alone; surface conditions also matter.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "The statement is therefore too dismissive.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Jet streams significantly steer weather systems, so the statement is largely incorrect.",
+            finalAnswer:
+              "Jet streams significantly steer weather systems, so the statement is largely incorrect.",
             commonErrors: ["Claiming jet streams directly cause rainfall."],
           },
         },
@@ -467,9 +621,21 @@ export const lesson513: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Monsoon climate", statement: "Seasonal reversal of winds produces wet and dry seasons." },
+              {
+                kind: "definition",
+                name: "Monsoon climate",
+                statement:
+                  "Seasonal reversal of winds produces wet and dry seasons.",
+              },
             ],
-            steps: [{ reasoning: "Monsoon climates are marked by seasonal rainfall contrast.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Monsoon climates are marked by seasonal rainfall contrast.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Pronounced wet and dry seasons",
           },
         },
@@ -481,15 +647,38 @@ export const lesson513: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Subtropical highs", statement: "Hadley-cell descent creates high pressure and dry air." },
+              {
+                kind: "principle",
+                name: "Subtropical highs",
+                statement:
+                  "Hadley-cell descent creates high pressure and dry air.",
+              },
             ],
             steps: [
-              { reasoning: "Air rises near the equator and descends around 30°.", marks: 1, markCode: "M" },
-              { reasoning: "Descending air warms and suppresses cloud formation.", marks: 1, markCode: "M" },
-              { reasoning: "Persistent high pressure and low moisture produce arid conditions.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Air rises near the equator and descends around 30°.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Descending air warms and suppresses cloud formation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Persistent high pressure and low moisture produce arid conditions.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Descending subtropical air creates dry, high-pressure desert belts.",
-            commonErrors: ["Attributing deserts only to low rainfall without explaining the mechanism."],
+            finalAnswer:
+              "Descending subtropical air creates dry, high-pressure desert belts.",
+            commonErrors: [
+              "Attributing deserts only to low rainfall without explaining the mechanism.",
+            ],
           },
         },
       ],

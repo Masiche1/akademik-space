@@ -297,7 +297,11 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Kennedy and Khrushchev.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Kennedy and Khrushchev.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Kennedy (USA) and Khrushchev (USSR)",
             commonErrors: ["Wrong leaders chosen."],
@@ -380,7 +384,11 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Quarantine = blockade.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Quarantine = blockade.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** A quarantine (blockade)",
             commonErrors: ["Saying immediate invasion."],
@@ -403,9 +411,7 @@ export const lesson12: Lesson = {
                 statement: "Established 1963.",
               },
             ],
-            steps: [
-              { reasoning: "Hotline 1963.", marks: 1, markCode: "AO1" },
-            ],
+            steps: [{ reasoning: "Hotline 1963.", marks: 1, markCode: "AO1" }],
             finalAnswer: "1963",
           },
         },
@@ -579,7 +585,8 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Changed relations",
-                statement: "Hotline+test ban+detente+nuclear danger recognised.",
+                statement:
+                  "Hotline+test ban+detente+nuclear danger recognised.",
               },
             ],
             steps: [
@@ -963,7 +970,8 @@ export const lesson12: Lesson = {
               {
                 kind: "definition",
                 name: "Ostpolitik",
-                statement: "West German policy of improving relations with Eastern bloc.",
+                statement:
+                  "West German policy of improving relations with Eastern bloc.",
               },
             ],
             steps: [
@@ -1035,7 +1043,8 @@ export const lesson12: Lesson = {
               {
                 kind: "context",
                 name: "End of detente",
-                statement: "Soviet invasion of Afghanistan 1979 collapsed detente.",
+                statement:
+                  "Soviet invasion of Afghanistan 1979 collapsed detente.",
               },
             ],
             steps: [
@@ -1052,7 +1061,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Recognition of European borders and human rights" },
+              {
+                id: "a",
+                text: "Recognition of European borders and human rights",
+              },
               { id: "b", text: "Soviet withdrawal from Cuba" },
               { id: "c", text: "German reunification" },
               { id: "d", text: "NATO expansion into Eastern Europe" },
@@ -1068,9 +1080,14 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Helsinki recognised borders and rights.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Helsinki recognised borders and rights.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(a)** Recognition of European borders and human rights",
+            finalAnswer:
+              "**(a)** Recognition of European borders and human rights",
             commonErrors: ["Thinking it ended the Cold War."],
           },
         },

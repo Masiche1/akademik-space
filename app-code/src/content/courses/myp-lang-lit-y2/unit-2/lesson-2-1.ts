@@ -15,11 +15,30 @@ export const lesson21: Lesson = {
     "Criterion D: Using language",
   ],
   vocabulary: [
-    { term: "Noun", definition: "A naming word — a person, place, thing or idea (teacher, London, book, happiness)." },
-    { term: "Verb", definition: "An action or being word — run, is, think, become." },
-    { term: "Adjective", definition: "A describing word that tells more about a noun — 'the red car'." },
-    { term: "Adverb", definition: "A word that describes a verb, adjective or another adverb — often ends in -ly: 'ran quickly'." },
-    { term: "Clause", definition: "A group of words with a subject and a verb; a sentence may have one or more clauses." },
+    {
+      term: "Noun",
+      definition:
+        "A naming word — a person, place, thing or idea (teacher, London, book, happiness).",
+    },
+    {
+      term: "Verb",
+      definition: "An action or being word — run, is, think, become.",
+    },
+    {
+      term: "Adjective",
+      definition:
+        "A describing word that tells more about a noun — 'the red car'.",
+    },
+    {
+      term: "Adverb",
+      definition:
+        "A word that describes a verb, adjective or another adverb — often ends in -ly: 'ran quickly'.",
+    },
+    {
+      term: "Clause",
+      definition:
+        "A group of words with a subject and a verb; a sentence may have one or more clauses.",
+    },
   ],
   concepts: [
     {
@@ -42,11 +61,17 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Word class test", statement: "Names = noun; action/being = verb; describes noun = adjective; describes verb (-ly) = adverb." },
+          {
+            name: "Word class test",
+            statement:
+              "Names = noun; action/being = verb; describes noun = adjective; describes verb (-ly) = adverb.",
+          },
         ],
         workedExample: {
-          problem: "Identify the word class of each word: 'The hungry fox moved silently through the forest.'",
-          solution: "fox = noun; moved = verb; hungry = adjective (describes fox); silently = adverb (describes moved); forest = noun.",
+          problem:
+            "Identify the word class of each word: 'The hungry fox moved silently through the forest.'",
+          solution:
+            "fox = noun; moved = verb; hungry = adjective (describes fox); silently = adverb (describes moved); forest = noun.",
         },
       },
       questions: [
@@ -67,10 +92,19 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Adverb", statement: "Adverbs describe verbs and often end in -ly." },
+              {
+                kind: "definition",
+                name: "Adverb",
+                statement: "Adverbs describe verbs and often end in -ly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'happily' ends in -ly and describes how they played — an adverb. (d)", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'happily' ends in -ly and describes how they played — an adverb. (d)",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Adverb",
           },
@@ -83,11 +117,25 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word classes", statement: "Nouns name, verbs act, adjectives describe nouns." },
+              {
+                kind: "definition",
+                name: "Word classes",
+                statement: "Nouns name, verbs act, adjectives describe nouns.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): noun — 'castle' (or 'hill'); verb — 'stood'.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): adjective — 'ancient' describes the castle.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): noun — 'castle' (or 'hill'); verb — 'stood'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): adjective — 'ancient' describes the castle.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Noun: castle/hill. Verb: stood. Adjective: ancient.",
           },
@@ -100,14 +148,35 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Precise word choice", statement: "Stronger nouns, verbs, adjectives and adverbs create vivid writing." },
+              {
+                kind: "technique",
+                name: "Precise word choice",
+                statement:
+                  "Stronger nouns, verbs, adjectives and adverbs create vivid writing.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): replace 'went' with a stronger verb like 'hurried', 'rushed' or 'strode'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D (Using language): replace 'big' with 'enormous', 'vast' or 'sprawling' (adjective).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D (Using language): a full improved sentence such as 'The man hurried through the enormous building.'", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): replace 'went' with a stronger verb like 'hurried', 'rushed' or 'strode'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): replace 'big' with 'enormous', 'vast' or 'sprawling' (adjective).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): a full improved sentence such as 'The man hurried through the enormous building.'",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'The man hurried through the enormous building.' — stronger verb and adjective.",
+            finalAnswer:
+              "e.g. 'The man hurried through the enormous building.' — stronger verb and adjective.",
           },
         },
         {
@@ -116,23 +185,73 @@ export const lesson21: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Label the word class of each word: 'The lazy cat slept quietly.'", marks: 2 },
-            { label: "b", prompt: "Rewrite the sentence using a stronger verb and a stronger adjective.", marks: 2 },
-            { label: "c", prompt: "Explain why your changes improve the sentence.", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Label the word class of each word: 'The lazy cat slept quietly.'",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Rewrite the sentence using a stronger verb and a stronger adjective.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why your changes improve the sentence.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Word class and precision", statement: "Identifying word classes lets you swap in stronger alternatives." },
+              {
+                kind: "technique",
+                name: "Word class and precision",
+                statement:
+                  "Identifying word classes lets you swap in stronger alternatives.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'lazy' = adjective, 'cat' = noun, 'slept' = verb, 'quietly' = adverb.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): 'the' is a determiner (article) — accept as not a content word class.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion C (Producing text): e.g. 'The drowsy cat dozed peacefully.' — stronger adjective and verb.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D (Using language): grammar and word order remain correct.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion A (Analysing): stronger words paint a more precise picture — 'drowsy' and 'dozed' match better than 'lazy' and 'slept'.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'lazy' = adjective, 'cat' = noun, 'slept' = verb, 'quietly' = adverb.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'the' is a determiner (article) — accept as not a content word class.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C (Producing text): e.g. 'The drowsy cat dozed peacefully.' — stronger adjective and verb.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): grammar and word order remain correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): stronger words paint a more precise picture — 'drowsy' and 'dozed' match better than 'lazy' and 'slept'.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) lazy=adj, cat=noun, slept=verb, quietly=adv. (b) e.g. 'The drowsy cat dozed peacefully.' (c) More precise, vivid words.",
+            finalAnswer:
+              "(a) lazy=adj, cat=noun, slept=verb, quietly=adv. (b) e.g. 'The drowsy cat dozed peacefully.' (c) More precise, vivid words.",
           },
         },
         ...wordClassesQuestions,
@@ -141,7 +260,8 @@ export const lesson21: Lesson = {
     {
       id: "mll2-u2-clauses",
       title: "Clauses and sentence variety",
-      skill: "Identify clauses and combine simple sentences into compound and complex ones.",
+      skill:
+        "Identify clauses and combine simple sentences into compound and complex ones.",
       lesson: {
         sections: [
           {
@@ -158,11 +278,16 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Sentence types", statement: "Simple = 1 clause. Compound = clauses joined by and/but/or. Complex = main clause + dependent clause." },
+          {
+            name: "Sentence types",
+            statement:
+              "Simple = 1 clause. Compound = clauses joined by and/but/or. Complex = main clause + dependent clause.",
+          },
         ],
         workedExample: {
           problem: "Combine: 'It rained. We stayed inside.'",
-          solution: "Compound: 'It rained, so we stayed inside.' Complex: 'Because it rained, we stayed inside.'",
+          solution:
+            "Compound: 'It rained, so we stayed inside.' Complex: 'Because it rained, we stayed inside.'",
         },
       },
       questions: [
@@ -183,10 +308,20 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Clause", statement: "A clause has a subject and a verb; 'although it was late' and 'she kept working' are two clauses." },
+              {
+                kind: "definition",
+                name: "Clause",
+                statement:
+                  "A clause has a subject and a verb; 'although it was late' and 'she kept working' are two clauses.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'Although it was late' (subject 'it', verb 'was') + 'she kept working' = two clauses — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Although it was late' (subject 'it', verb 'was') + 'she kept working' = two clauses — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Two",
           },
@@ -199,11 +334,26 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Compound sentence", statement: "Join two independent clauses with a conjunction like 'and', 'but', 'so'." },
+              {
+                kind: "convention",
+                name: "Compound sentence",
+                statement:
+                  "Join two independent clauses with a conjunction like 'and', 'but', 'so'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): 'The bell rang, and the students rushed out.' — comma + 'and' joins the clauses.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D (Using language): 'so' or 'then' also acceptable — 'The bell rang, so the students rushed out.'", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D (Using language): 'The bell rang, and the students rushed out.' — comma + 'and' joins the clauses.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D (Using language): 'so' or 'then' also acceptable — 'The bell rang, so the students rushed out.'",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "The bell rang, and the students rushed out.",
           },
@@ -216,14 +366,35 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Sentence combining", statement: "Dependent clauses (because, although, when) link ideas with logic." },
+              {
+                kind: "technique",
+                name: "Sentence combining",
+                statement:
+                  "Dependent clauses (because, although, when) link ideas with logic.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D (Using language): an example — 'Because it was raining and I had forgotten my umbrella, I ran to the bus stop.'", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B (Organizing): the cause ('raining', 'forgot umbrella') is subordinated to the main action ('ran').", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C (Producing text): the combined sentence is smoother and shows the logical connection between events.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion D (Using language): an example — 'Because it was raining and I had forgotten my umbrella, I ran to the bus stop.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B (Organizing): the cause ('raining', 'forgot umbrella') is subordinated to the main action ('ran').",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C (Producing text): the combined sentence is smoother and shows the logical connection between events.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "e.g. 'Because it was raining and I had forgotten my umbrella, I ran to the bus stop.'",
+            finalAnswer:
+              "e.g. 'Because it was raining and I had forgotten my umbrella, I ran to the bus stop.'",
           },
         },
         {
@@ -232,23 +403,73 @@ export const lesson21: Lesson = {
           totalMarks: 5,
           stem: "Answer all parts.",
           parts: [
-            { label: "a", prompt: "Write one simple sentence about the weather.", marks: 1 },
-            { label: "b", prompt: "Turn it into a compound sentence by adding a second idea joined with 'but' or 'so'.", marks: 2 },
-            { label: "c", prompt: "Turn it into a complex sentence using 'because', 'although' or 'when'.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write one simple sentence about the weather.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Turn it into a compound sentence by adding a second idea joined with 'but' or 'so'.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Turn it into a complex sentence using 'because', 'although' or 'when'.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sentence variety", statement: "Simple, compound and complex sentences each have a distinct structure." },
+              {
+                kind: "convention",
+                name: "Sentence variety",
+                statement:
+                  "Simple, compound and complex sentences each have a distinct structure.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D (Using language): a simple sentence — one clause, e.g. 'The wind blew.'", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D (Using language): a compound sentence, e.g. 'The wind blew, but the sky stayed clear.'", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D (Using language): correct conjunction and punctuation joining two independent clauses.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D (Using language): a complex sentence, e.g. 'Although the wind blew, the sky stayed clear.'", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B (Organizing): the dependent clause is correctly subordinated with its own subject and verb.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D (Using language): a simple sentence — one clause, e.g. 'The wind blew.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): a compound sentence, e.g. 'The wind blew, but the sky stayed clear.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D (Using language): correct conjunction and punctuation joining two independent clauses.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D (Using language): a complex sentence, e.g. 'Although the wind blew, the sky stayed clear.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B (Organizing): the dependent clause is correctly subordinated with its own subject and verb.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "(a) e.g. 'The wind blew.' (b) 'The wind blew, but the sky stayed clear.' (c) 'Although the wind blew, the sky stayed clear.'",
+            finalAnswer:
+              "(a) e.g. 'The wind blew.' (b) 'The wind blew, but the sky stayed clear.' (c) 'Although the wind blew, the sky stayed clear.'",
           },
         },
         ...clausesQuestions,

@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Materials, Forces, Machines, Electricity, Light and Space",
   description:
     "Separating mixtures and solutions, simple machines, circuits, light properties, sound and the solar system.",
-  lessons: [lesson311, lesson312, lesson313, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson311,
+    lesson312,
+    lesson313,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

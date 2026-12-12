@@ -7,12 +7,35 @@ export const lesson41: Lesson = {
   goal: "I CAN use and recognise everyday vocabulary about food, travel, family and school.",
   standards: ["Vocabulary", "Reading", "Speaking", "Listening"],
   vocabulary: [
-    { term: "Food", definition: "Things people eat and drink, such as bread, fruit and water." },
-    { term: "Travel", definition: "Going from one place to another, by bus, train, car or plane." },
-    { term: "Family", definition: "The people related to you, such as mother, father, brother and sister." },
-    { term: "School", definition: "The place where students learn, with teachers, lessons and classmates." },
-    { term: "Hobby", definition: "Something you enjoy doing in your free time, such as sport or music." },
-    { term: "Weather", definition: "The conditions outside, such as sun, rain and wind." },
+    {
+      term: "Food",
+      definition:
+        "Things people eat and drink, such as bread, fruit and water.",
+    },
+    {
+      term: "Travel",
+      definition:
+        "Going from one place to another, by bus, train, car or plane.",
+    },
+    {
+      term: "Family",
+      definition:
+        "The people related to you, such as mother, father, brother and sister.",
+    },
+    {
+      term: "School",
+      definition:
+        "The place where students learn, with teachers, lessons and classmates.",
+    },
+    {
+      term: "Hobby",
+      definition:
+        "Something you enjoy doing in your free time, such as sport or music.",
+    },
+    {
+      term: "Weather",
+      definition: "The conditions outside, such as sun, rain and wind.",
+    },
   ],
   concepts: [
     {
@@ -23,11 +46,11 @@ export const lesson41: Lesson = {
         sections: [
           {
             heading: "Food and drink",
-            body: "Food words: **bread**, **cheese**, **rice**, **meat**, **fish**, **fruit**, **vegetables**, **egg**, **cake**. Drinks: **water**, **milk**, **juice**, **tea**, **coffee**. Say what you like: \"I like bread and cheese.\"",
+            body: 'Food words: **bread**, **cheese**, **rice**, **meat**, **fish**, **fruit**, **vegetables**, **egg**, **cake**. Drinks: **water**, **milk**, **juice**, **tea**, **coffee**. Say what you like: "I like bread and cheese."',
           },
           {
             heading: "Travel and places",
-            body: "Travel words: **bus**, **train**, **car**, **plane**, **bike**, **ticket**, **station**, **airport**. Places: **city**, **village**, **beach**, **park**, **museum**, **hotel**, **restaurant**. Example: \"I go to school by bus.\"",
+            body: 'Travel words: **bus**, **train**, **car**, **plane**, **bike**, **ticket**, **station**, **airport**. Places: **city**, **village**, **beach**, **park**, **museum**, **hotel**, **restaurant**. Example: "I go to school by bus."',
           },
           {
             heading: "Family, school and free time",
@@ -35,12 +58,21 @@ export const lesson41: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Theme words", statement: "food + travel + family + school = core everyday vocabulary." },
-          { name: "Using words", statement: "I like / I go to / My ... is (I like bread; My teacher is kind)." },
+          {
+            name: "Theme words",
+            statement:
+              "food + travel + family + school = core everyday vocabulary.",
+          },
+          {
+            name: "Using words",
+            statement:
+              "I like / I go to / My ... is (I like bread; My teacher is kind).",
+          },
         ],
         workedExample: {
           problem: "Write three sentences using food words.",
-          solution: "I like bread and cheese. My favourite drink is water. I don't eat meat.",
+          solution:
+            "I like bread and cheese. My favourite drink is water. I don't eat meat.",
         },
       },
       questions: [
@@ -61,11 +93,20 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme recognition", statement: "Cheese is food; airport, homework and ticket belong to other themes." },
+              {
+                kind: "skill",
+                name: "Theme recognition",
+                statement:
+                  "Cheese is food; airport, homework and ticket belong to other themes.",
+              },
             ],
             steps: [
               { reasoning: "Cheese is a food word.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Cheese",
             commonErrors: ["Mixing themes — airport is travel, not food."],
@@ -79,14 +120,32 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cloze vocabulary", statement: "Choose theme words that fit each sentence." },
+              {
+                kind: "skill",
+                name: "Cloze vocabulary",
+                statement: "Choose theme words that fit each sentence.",
+              },
             ],
             steps: [
-              { reasoning: "By + transport word, e.g. bus/train/car.", marks: 1, markCode: "M" },
-              { reasoning: "Family member who can be a teacher, e.g. mother/father.", marks: 1, markCode: "M" },
-              { reasoning: "A food word, e.g. bread/rice/fruit.", marks: 1, markCode: "A" },
+              {
+                reasoning: "By + transport word, e.g. bus/train/car.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Family member who can be a teacher, e.g. mother/father.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A food word, e.g. bread/rice/fruit.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Bus/train/car; mother/father; bread/rice/fruit (any sensible word).",
+            finalAnswer:
+              "Bus/train/car; mother/father; bread/rice/fruit (any sensible word).",
             commonErrors: ["Words that do not fit grammatically."],
           },
         },
@@ -103,13 +162,35 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme vocabulary in context", statement: "Find school, travel and free-time words in the text." },
+              {
+                kind: "skill",
+                name: "Theme vocabulary in context",
+                statement:
+                  "Find school, travel and free-time words in the text.",
+              },
             ],
             steps: [
-              { reasoning: "The writer is a student and goes by bus.", marks: 1, markCode: "M" },
-              { reasoning: "Favourite subject is music.", marks: 1, markCode: "M" },
-              { reasoning: "At the weekend: football with friends; evenings: reading.", marks: 1, markCode: "A" },
-              { reasoning: "All answers from the text, using theme words.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The writer is a student and goes by bus.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Favourite subject is music.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "At the weekend: football with friends; evenings: reading.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "All answers from the text, using theme words.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Student; by bus; music; football and reading.",
             commonErrors: ["Answering with words not in the text."],
@@ -121,19 +202,47 @@ export const lesson41: Lesson = {
           totalMarks: 5,
           stem: "Create a vocabulary mind map for one theme.",
           parts: [
-            { label: "a", prompt: "Choose one theme (food, travel, family, school or hobbies).", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Choose one theme (food, travel, family, school or hobbies).",
+              marks: 1,
+            },
             { label: "b", prompt: "Write six theme words.", marks: 2 },
-            { label: "c", prompt: "Write two sentences using three of your words.", marks: 2 },
+            {
+              label: "c",
+              prompt: "Write two sentences using three of your words.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary building", statement: "Theme words + correct sentences." },
+              {
+                kind: "skill",
+                name: "Vocabulary building",
+                statement: "Theme words + correct sentences.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "One clear theme chosen.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Six words that all fit the theme.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Two correct sentences using theme words.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "One clear theme chosen.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Six words that all fit the theme.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Two correct sentences using theme words.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) Theme. (b) Six words. (c) Two sentences.",
             commonErrors: ["Words from mixed themes."],
@@ -156,11 +265,20 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme recognition", statement: "Tea is a drink; bread is food, museum a place, sister family." },
+              {
+                kind: "skill",
+                name: "Theme recognition",
+                statement:
+                  "Tea is a drink; bread is food, museum a place, sister family.",
+              },
             ],
             steps: [
               { reasoning: "Tea is a drink word.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Tea",
             commonErrors: ["Mixing food and drink words."],
@@ -183,14 +301,29 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Words in context", statement: "Theme words must fit the sentence meaning." },
+              {
+                kind: "skill",
+                name: "Words in context",
+                statement: "Theme words must fit the sentence meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Bus and school fit the travel theme; the other sentences are nonsense.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Bus and school fit the travel theme; the other sentences are nonsense.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** I go to school by bus.",
-            commonErrors: ["Choosing a sentence with theme words used wrongly."],
+            commonErrors: [
+              "Choosing a sentence with theme words used wrongly.",
+            ],
           },
         },
         {
@@ -201,15 +334,34 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme sentences", statement: "Food/drink words used in complete sentences." },
+              {
+                kind: "skill",
+                name: "Theme sentences",
+                statement: "Food/drink words used in complete sentences.",
+              },
             ],
             steps: [
-              { reasoning: "Sentence 1 uses a food or drink word correctly.", marks: 1, markCode: "M" },
-              { reasoning: "Sentence 2 uses a food or drink word correctly.", marks: 1, markCode: "M" },
-              { reasoning: "Sentence 3 is correct English with a theme word.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Sentence 1 uses a food or drink word correctly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sentence 2 uses a food or drink word correctly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Sentence 3 is correct English with a theme word.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Three correct sentences with food/drink words, e.g. I like bread. My favourite drink is juice. I don't eat meat.",
-            commonErrors: ["Sentences without a verb or with wrong word order."],
+            finalAnswer:
+              "Three correct sentences with food/drink words, e.g. I like bread. My favourite drink is juice. I don't eat meat.",
+            commonErrors: [
+              "Sentences without a verb or with wrong word order.",
+            ],
           },
         },
         {
@@ -229,11 +381,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme recognition", statement: "Cousin is family; the others belong to travel, school and drink themes." },
+              {
+                kind: "skill",
+                name: "Theme recognition",
+                statement:
+                  "Cousin is family; the others belong to travel, school and drink themes.",
+              },
             ],
             steps: [
-              { reasoning: "Cousin names a family member.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Cousin names a family member.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Cousin",
             commonErrors: ["Confusing family words with other themes."],
@@ -252,16 +417,39 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cloze completion", statement: "Each gap needs the given theme word used correctly." },
+              {
+                kind: "skill",
+                name: "Cloze completion",
+                statement:
+                  "Each gap needs the given theme word used correctly.",
+              },
             ],
             steps: [
-              { reasoning: "school fits 'a big ___' for a student.", marks: 1, markCode: "M" },
-              { reasoning: "bus fits 'go there by ___'.", marks: 1, markCode: "M" },
-              { reasoning: "food fits 'eat ___' and family fits 'with my ___'.", marks: 1, markCode: "M" },
-              { reasoning: "All four words used in the right gaps.", marks: 1, markCode: "A" },
+              {
+                reasoning: "school fits 'a big ___' for a student.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "bus fits 'go there by ___'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "food fits 'eat ___' and family fits 'with my ___'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "All four words used in the right gaps.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "school; bus; food; family.",
-            commonErrors: ["Putting a word in a gap where it does not fit grammatically."],
+            commonErrors: [
+              "Putting a word in a gap where it does not fit grammatically.",
+            ],
           },
         },
         {
@@ -281,14 +469,29 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Collocation", statement: "Tickets are bought at airports or stations." },
+              {
+                kind: "skill",
+                name: "Collocation",
+                statement: "Tickets are bought at airports or stations.",
+              },
             ],
             steps: [
-              { reasoning: "Buying a ticket at the airport is logical travel vocabulary use.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Buying a ticket at the airport is logical travel vocabulary use.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** I buy a ticket at the airport.",
-            commonErrors: ["Ignoring whether the word combination makes sense."],
+            commonErrors: [
+              "Ignoring whether the word combination makes sense.",
+            ],
           },
         },
         {
@@ -297,22 +500,56 @@ export const lesson41: Lesson = {
           totalMarks: 5,
           stem: "Describe your school day using at least six theme words.",
           parts: [
-            { label: "a", prompt: "Write two sentences about getting to school.", marks: 2 },
-            { label: "b", prompt: "Write two sentences about lessons or homework.", marks: 2 },
-            { label: "c", prompt: "Write one sentence about what you like at school.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write two sentences about getting to school.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write two sentences about lessons or homework.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one sentence about what you like at school.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme vocabulary in context", statement: "Correct sentences using theme words." },
+              {
+                kind: "skill",
+                name: "Theme vocabulary in context",
+                statement: "Correct sentences using theme words.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Two correct sentences with travel/school words.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Two correct sentences with lesson/homework words.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "One correct sentence about likes.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Two correct sentences with travel/school words.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Two correct sentences with lesson/homework words.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "One correct sentence about likes.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) e.g. I go to school by bus. I meet my friends at the station. (b) e.g. I have three lessons. I do my homework in the evening. (c) e.g. I like my music teacher.",
-            commonErrors: ["Theme words in wrong sentences or wrong word order."],
+            finalAnswer:
+              "(a) e.g. I go to school by bus. I meet my friends at the station. (b) e.g. I have three lessons. I do my homework in the evening. (c) e.g. I like my music teacher.",
+            commonErrors: [
+              "Theme words in wrong sentences or wrong word order.",
+            ],
           },
         },
         {
@@ -332,11 +569,20 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme recognition", statement: "Rain is weather; exam, classroom and cousin are school/family words." },
+              {
+                kind: "skill",
+                name: "Theme recognition",
+                statement:
+                  "Rain is weather; exam, classroom and cousin are school/family words.",
+              },
             ],
             steps: [
               { reasoning: "Rain describes weather.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Rain",
             commonErrors: ["Confusing weather with school vocabulary."],
@@ -350,16 +596,39 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cloze vocabulary", statement: "Choose theme words that fit each sentence." },
+              {
+                kind: "skill",
+                name: "Cloze vocabulary",
+                statement: "Choose theme words that fit each sentence.",
+              },
             ],
             steps: [
-              { reasoning: "A family member, e.g. father/mother/brother.", marks: 1, markCode: "M" },
-              { reasoning: "A hobby/sport word, e.g. football/music.", marks: 1, markCode: "M" },
-              { reasoning: "A place word, e.g. park/beach/museum.", marks: 1, markCode: "M" },
-              { reasoning: "A school word, e.g. lesson/class.", marks: 1, markCode: "A" },
+              {
+                reasoning: "A family member, e.g. father/mother/brother.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A hobby/sport word, e.g. football/music.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A place word, e.g. park/beach/museum.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A school word, e.g. lesson/class.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "father/mother; football/music; park/beach; lesson/class (any sensible theme word).",
-            commonErrors: ["Words that do not fit grammatically or semantically."],
+            finalAnswer:
+              "father/mother; football/music; park/beach; lesson/class (any sensible theme word).",
+            commonErrors: [
+              "Words that do not fit grammatically or semantically.",
+            ],
           },
         },
         {
@@ -379,11 +648,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme recognition", statement: "Museum is a place; the others are food, family and school words." },
+              {
+                kind: "skill",
+                name: "Theme recognition",
+                statement:
+                  "Museum is a place; the others are food, family and school words.",
+              },
             ],
             steps: [
-              { reasoning: "Museum names a place you can visit.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Museum names a place you can visit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Museum",
             commonErrors: ["Confusing places with people or things."],
@@ -402,15 +684,37 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme vocabulary in context", statement: "Find family, place and free-time words in the text." },
+              {
+                kind: "skill",
+                name: "Theme vocabulary in context",
+                statement:
+                  "Find family, place and free-time words in the text.",
+              },
             ],
             steps: [
-              { reasoning: "The writer visits grandmother on Saturday.", marks: 1, markCode: "M" },
-              { reasoning: "They go to the beach in the afternoon.", marks: 1, markCode: "M" },
-              { reasoning: "On Sunday: homework and games with brother.", marks: 1, markCode: "A" },
-              { reasoning: "All answers come from the text.", marks: 1, markCode: "R" },
+              {
+                reasoning: "The writer visits grandmother on Saturday.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "They go to the beach in the afternoon.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "On Sunday: homework and games with brother.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "All answers come from the text.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "Grandmother; the beach; homework and games with his/her brother.",
+            finalAnswer:
+              "Grandmother; the beach; homework and games with his/her brother.",
             commonErrors: ["Answering with details not in the text."],
           },
         },
@@ -431,11 +735,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Collocation", statement: "Subjects at school include music; the other words do not fit." },
+              {
+                kind: "skill",
+                name: "Collocation",
+                statement:
+                  "Subjects at school include music; the other words do not fit.",
+              },
             ],
             steps: [
-              { reasoning: "Music is a school subject.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Music is a school subject.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** music",
             commonErrors: ["Choosing a travel word for a school context."],
@@ -447,21 +764,53 @@ export const lesson41: Lesson = {
           totalMarks: 5,
           stem: "Write about your weekend using theme words.",
           parts: [
-            { label: "a", prompt: "Write two sentences about Saturday.", marks: 2 },
-            { label: "b", prompt: "Write two sentences about Sunday.", marks: 2 },
-            { label: "c", prompt: "Write one sentence about a hobby you do.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write two sentences about Saturday.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write two sentences about Sunday.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one sentence about a hobby you do.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Weekend description", statement: "Correct sentences using theme words." },
+              {
+                kind: "skill",
+                name: "Weekend description",
+                statement: "Correct sentences using theme words.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Two correct Saturday sentences.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Two correct Sunday sentences.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "One correct hobby sentence.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Two correct Saturday sentences.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Two correct Sunday sentences.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "One correct hobby sentence.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 2 Saturday sentences. (b) 2 Sunday sentences. (c) 1 hobby sentence.",
+            finalAnswer:
+              "(a) 2 Saturday sentences. (b) 2 Sunday sentences. (c) 1 hobby sentence.",
             commonErrors: ["Sentences without verbs or with wrong order."],
           },
         },
@@ -482,11 +831,23 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Verb patterns", statement: "Like + noun; like + to-infinitive, not both." },
+              {
+                kind: "convention",
+                name: "Verb patterns",
+                statement: "Like + noun; like + to-infinitive, not both.",
+              },
             ],
             steps: [
-              { reasoning: "Like + noun (bread) is correct SVO.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Like + noun (bread) is correct SVO.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** I like bread.",
             commonErrors: ["Adding eat after like without to."],
@@ -509,11 +870,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Theme grouping", statement: "Group words by shared theme." },
+              {
+                kind: "skill",
+                name: "Theme grouping",
+                statement: "Group words by shared theme.",
+              },
             ],
             steps: [
-              { reasoning: "Bus, train and plane are all transport/travel words.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Bus, train and plane are all transport/travel words.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Bus, train, plane",
             commonErrors: ["Grouping words that only sound similar."],
@@ -525,23 +899,65 @@ export const lesson41: Lesson = {
           totalMarks: 8,
           stem: "Write a short profile of yourself or a family member using at least eight theme words.",
           parts: [
-            { label: "a", prompt: "Write two sentences about family.", marks: 2 },
-            { label: "b", prompt: "Write two sentences about school or work.", marks: 2 },
-            { label: "c", prompt: "Write two sentences about free time and hobbies.", marks: 2 },
-            { label: "d", prompt: "Write two sentences about places you like.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write two sentences about family.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write two sentences about school or work.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write two sentences about free time and hobbies.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write two sentences about places you like.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Profile writing", statement: "Theme words used correctly across four themes." },
+              {
+                kind: "skill",
+                name: "Profile writing",
+                statement: "Theme words used correctly across four themes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Two correct family sentences with theme words.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Two correct school/work sentences.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Two correct free-time sentences.", marks: 2, markCode: "M" },
-              { part: "d", reasoning: "Two correct place sentences, all in correct English.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Two correct family sentences with theme words.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Two correct school/work sentences.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Two correct free-time sentences.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Two correct place sentences, all in correct English.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a)-(d) Two correct sentences each using theme words.",
+            finalAnswer:
+              "(a)-(d) Two correct sentences each using theme words.",
             commonErrors: ["Repetition of the same word or missing themes."],
           },
         },
@@ -567,12 +983,20 @@ export const lesson41: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Synonyms", statement: "big = large, small = little, fast = quick, begin = start." },
-          { name: "Word web", statement: "Centre word + related words around it." },
+          {
+            name: "Synonyms",
+            statement:
+              "big = large, small = little, fast = quick, begin = start.",
+          },
+          {
+            name: "Word web",
+            statement: "Centre word + related words around it.",
+          },
         ],
         workedExample: {
           problem: "Find the synonym of 'begin'.",
-          solution: "Start (or 'commence' at higher level — begin/start is the beginner pair).",
+          solution:
+            "Start (or 'commence' at higher level — begin/start is the beginner pair).",
         },
       },
       questions: [
@@ -593,11 +1017,23 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Synonym", statement: "A synonym is a word with a similar meaning." },
+              {
+                kind: "definition",
+                name: "Synonym",
+                statement: "A synonym is a word with a similar meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Synonyms have similar meanings.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Synonyms have similar meanings.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** A word with a similar meaning",
             commonErrors: ["Confusing synonyms with antonyms."],
@@ -611,7 +1047,11 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Synonym recall", statement: "Common beginner synonyms: large, quick, finish." },
+              {
+                kind: "skill",
+                name: "Synonym recall",
+                statement: "Common beginner synonyms: large, quick, finish.",
+              },
             ],
             steps: [
               { reasoning: "big = large.", marks: 1, markCode: "M" },
@@ -635,13 +1075,25 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Synonym substitution", statement: "Replace words without changing the meaning." },
+              {
+                kind: "skill",
+                name: "Synonym substitution",
+                statement: "Replace words without changing the meaning.",
+              },
             ],
             steps: [
-              { reasoning: "big -> large (or great).", marks: 1, markCode: "M" },
+              {
+                reasoning: "big -> large (or great).",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "begin -> start.", marks: 1, markCode: "M" },
               { reasoning: "fast -> quick.", marks: 1, markCode: "A" },
-              { reasoning: "All substitutions keep the meaning.", marks: 1, markCode: "B" },
+              {
+                reasoning: "All substitutions keep the meaning.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "large; start; quick.",
             commonErrors: ["Choosing words that change the meaning."],
@@ -654,18 +1106,46 @@ export const lesson41: Lesson = {
           stem: "Build a word web for the word SCHOOL.",
           parts: [
             { label: "a", prompt: "Write the centre word.", marks: 1 },
-            { label: "b", prompt: "Write six connected words around it.", marks: 2 },
-            { label: "c", prompt: "Write one sentence using three of the connected words.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Write six connected words around it.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one sentence using three of the connected words.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word webs", statement: "Connected words + a sentence showing the links." },
+              {
+                kind: "skill",
+                name: "Word webs",
+                statement: "Connected words + a sentence showing the links.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Centre word SCHOOL in the middle.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Six words related to school: teacher, lesson, homework, classroom, student, exam.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "One correct sentence using three words.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Centre word SCHOOL in the middle.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Six words related to school: teacher, lesson, homework, classroom, student, exam.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "One correct sentence using three words.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) SCHOOL. (b) Six related words. (c) Sentence.",
             commonErrors: ["Unrelated words that do not connect to school."],
@@ -680,7 +1160,10 @@ export const lesson41: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Words in alphabetical order" },
-              { id: "b", text: "Words built from the same root, like happy, happily, happiness" },
+              {
+                id: "b",
+                text: "Words built from the same root, like happy, happily, happiness",
+              },
               { id: "c", text: "Very long words" },
               { id: "d", text: "Words that rhyme" },
             ],
@@ -688,11 +1171,23 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word family", statement: "Words sharing the same root or base." },
+              {
+                kind: "definition",
+                name: "Word family",
+                statement: "Words sharing the same root or base.",
+              },
             ],
             steps: [
-              { reasoning: "Happy, happily and happiness share the root happy.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Happy, happily and happiness share the root happy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Words built from the same root",
             commonErrors: ["Confusing word families with rhyming words."],
@@ -715,11 +1210,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Synonyms", statement: "Synonyms have similar meaning; the other pairs are opposites." },
+              {
+                kind: "definition",
+                name: "Synonyms",
+                statement:
+                  "Synonyms have similar meaning; the other pairs are opposites.",
+              },
             ],
             steps: [
-              { reasoning: "Happy and glad mean almost the same; the others are antonyms.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Happy and glad mean almost the same; the others are antonyms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Happy and glad",
             commonErrors: ["Choosing antonyms instead of synonyms."],
@@ -733,7 +1242,11 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Synonym recall", statement: "Common beginner synonyms: little, start, glad." },
+              {
+                kind: "skill",
+                name: "Synonym recall",
+                statement: "Common beginner synonyms: little, start, glad.",
+              },
             ],
             steps: [
               { reasoning: "small = little.", marks: 1, markCode: "M" },
@@ -761,11 +1274,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word families", statement: "Bigger and biggest are forms of big." },
+              {
+                kind: "skill",
+                name: "Word families",
+                statement: "Bigger and biggest are forms of big.",
+              },
             ],
             steps: [
-              { reasoning: "Bigger and biggest are built from big; the others are synonyms or opposites.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Bigger and biggest are built from big; the others are synonyms or opposites.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** bigger, biggest",
             commonErrors: ["Choosing synonyms rather than family forms."],
@@ -784,13 +1310,21 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Synonym substitution", statement: "Replace words without changing meaning." },
+              {
+                kind: "skill",
+                name: "Synonym substitution",
+                statement: "Replace words without changing meaning.",
+              },
             ],
             steps: [
               { reasoning: "begin -> start.", marks: 1, markCode: "M" },
               { reasoning: "fast -> quick.", marks: 1, markCode: "M" },
               { reasoning: "small -> little.", marks: 1, markCode: "A" },
-              { reasoning: "All substitutions keep the meaning.", marks: 1, markCode: "R" },
+              {
+                reasoning: "All substitutions keep the meaning.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
             finalAnswer: "start; quick; little.",
             commonErrors: ["Choosing words that change the meaning."],
@@ -813,11 +1347,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word web", statement: "The centre word is the main word; related words surround it." },
+              {
+                kind: "definition",
+                name: "Word web",
+                statement:
+                  "The centre word is the main word; related words surround it.",
+              },
             ],
             steps: [
-              { reasoning: "Sport is the main word; the others are connected words.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Sport is the main word; the others are connected words.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Sport",
             commonErrors: ["Confusing connected words with the centre word."],
@@ -830,18 +1378,46 @@ export const lesson41: Lesson = {
           stem: "Build a word web for the word FAMILY.",
           parts: [
             { label: "a", prompt: "Write the centre word.", marks: 1 },
-            { label: "b", prompt: "Write six connected words around it.", marks: 2 },
-            { label: "c", prompt: "Write one sentence using three connected words.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Write six connected words around it.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Write one sentence using three connected words.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word webs", statement: "Connected words + a sentence showing the links." },
+              {
+                kind: "skill",
+                name: "Word webs",
+                statement: "Connected words + a sentence showing the links.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Centre word FAMILY in the middle.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Six words related to family: mother, father, brother, sister, cousin, grandmother.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "One correct sentence using three words.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Centre word FAMILY in the middle.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Six words related to family: mother, father, brother, sister, cousin, grandmother.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "One correct sentence using three words.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) FAMILY. (b) Six related words. (c) Sentence.",
             commonErrors: ["Unrelated words that do not connect to family."],
@@ -855,10 +1431,18 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word families", statement: "Happiness completes the happy family." },
+              {
+                kind: "skill",
+                name: "Word families",
+                statement: "Happiness completes the happy family.",
+              },
             ],
             steps: [
-              { reasoning: "The family is happy, happily, happiness.", marks: 2, markCode: "M" },
+              {
+                reasoning: "The family is happy, happily, happiness.",
+                marks: 2,
+                markCode: "M",
+              },
               { reasoning: "Correct spelling given.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "happiness",
@@ -882,11 +1466,25 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word family vs synonyms", statement: "Family = same root forms; synonyms = different words, similar meaning." },
+              {
+                kind: "definition",
+                name: "Word family vs synonyms",
+                statement:
+                  "Family = same root forms; synonyms = different words, similar meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Big, bigger, biggest are forms of one word; the others are different-word synonyms.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (d) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Big, bigger, biggest are forms of one word; the others are different-word synonyms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (d) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** big, bigger, biggest",
             commonErrors: ["Calling synonyms a word family."],
@@ -900,15 +1498,28 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Synonym substitution", statement: "Replace words without changing meaning." },
+              {
+                kind: "skill",
+                name: "Synonym substitution",
+                statement: "Replace words without changing meaning.",
+              },
             ],
             steps: [
-              { reasoning: "big -> large; fast -> quick.", marks: 1, markCode: "M" },
+              {
+                reasoning: "big -> large; fast -> quick.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "begin -> start.", marks: 1, markCode: "M" },
               { reasoning: "happy -> glad.", marks: 1, markCode: "A" },
-              { reasoning: "Sentences still correct and meaningful.", marks: 1, markCode: "R" },
+              {
+                reasoning: "Sentences still correct and meaningful.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "The large dog is quick. / We start school at eight. / She is glad today.",
+            finalAnswer:
+              "The large dog is quick. / We start school at eight. / She is glad today.",
             commonErrors: ["Choosing words that break the sentence meaning."],
           },
         },
@@ -929,11 +1540,23 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Purpose of word webs", statement: "Webs show how words relate to a centre word." },
+              {
+                kind: "definition",
+                name: "Purpose of word webs",
+                statement: "Webs show how words relate to a centre word.",
+              },
             ],
             steps: [
-              { reasoning: "Webs help you see connections between words.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Webs help you see connections between words.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Remember how words connect",
             commonErrors: ["Thinking webs are only for spelling."],
@@ -947,7 +1570,11 @@ export const lesson41: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Themed word groups", statement: "Food words: bread, rice, fruit, etc." },
+              {
+                kind: "skill",
+                name: "Themed word groups",
+                statement: "Food words: bread, rice, fruit, etc.",
+              },
             ],
             steps: [
               { reasoning: "First food word given.", marks: 1, markCode: "M" },
@@ -975,11 +1602,24 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Synonyms", statement: "Fast and quick have similar meaning." },
+              {
+                kind: "definition",
+                name: "Synonyms",
+                statement: "Fast and quick have similar meaning.",
+              },
             ],
             steps: [
-              { reasoning: "Fast and quick are synonyms; the other pairs are opposites.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Fast and quick are synonyms; the other pairs are opposites.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** fast and quick",
             commonErrors: ["Choosing antonym pairs."],
@@ -991,22 +1631,57 @@ export const lesson41: Lesson = {
           totalMarks: 5,
           stem: "Write a word web and a paragraph using it.",
           parts: [
-            { label: "a", prompt: "Choose a centre word and write it.", marks: 1 },
-            { label: "b", prompt: "Write five connected words around it.", marks: 2 },
-            { label: "c", prompt: "Write three sentences using at least four connected words.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Choose a centre word and write it.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write five connected words around it.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write three sentences using at least four connected words.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word web application", statement: "Connected words used correctly in sentences." },
+              {
+                kind: "skill",
+                name: "Word web application",
+                statement: "Connected words used correctly in sentences.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Clear centre word chosen.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Five words genuinely related to the centre.", marks: 2, markCode: "M" },
-              { part: "c", reasoning: "Three correct sentences using the connected words.", marks: 2, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Clear centre word chosen.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Five words genuinely related to the centre.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Three correct sentences using the connected words.",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Centre word. (b) 5 connected words. (c) 3 sentences.",
-            commonErrors: ["Connected words not actually used in the sentences."],
+            finalAnswer:
+              "(a) Centre word. (b) 5 connected words. (c) 3 sentences.",
+            commonErrors: [
+              "Connected words not actually used in the sentences.",
+            ],
           },
         },
         {
@@ -1026,14 +1701,29 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Semantic grouping", statement: "Begin, start and commence mean the same; finish is the opposite." },
+              {
+                kind: "skill",
+                name: "Semantic grouping",
+                statement:
+                  "Begin, start and commence mean the same; finish is the opposite.",
+              },
             ],
             steps: [
-              { reasoning: "Finish means the opposite of begin/start.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Finish means the opposite of begin/start.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** finish",
-            commonErrors: ["Choosing a word that shares spelling rather than meaning."],
+            commonErrors: [
+              "Choosing a word that shares spelling rather than meaning.",
+            ],
           },
         },
         {
@@ -1042,21 +1732,55 @@ export const lesson41: Lesson = {
           totalMarks: 8,
           stem: "Create a vocabulary study page for one theme using word families and a word web.",
           parts: [
-            { label: "a", prompt: "Choose a theme and write three word families or synonym pairs.", marks: 2 },
-            { label: "b", prompt: "Draw or describe a word web with a centre word and six connected words.", marks: 3 },
-            { label: "c", prompt: "Write four sentences using words from your web.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Choose a theme and write three word families or synonym pairs.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Draw or describe a word web with a centre word and six connected words.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Write four sentences using words from your web.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Vocabulary study", statement: "Families + web + correct sentences." },
+              {
+                kind: "skill",
+                name: "Vocabulary study",
+                statement: "Families + web + correct sentences.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Three correct family/synonym groups for the theme.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Centre word with six genuinely connected words.", marks: 3, markCode: "M" },
-              { part: "c", reasoning: "Four correct sentences using web words.", marks: 3, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Three correct family/synonym groups for the theme.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Centre word with six genuinely connected words.",
+                marks: 3,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Four correct sentences using web words.",
+                marks: 3,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 3 families/synonyms. (b) Web with 6 words. (c) 4 sentences.",
+            finalAnswer:
+              "(a) 3 families/synonyms. (b) Web with 6 words. (c) 4 sentences.",
             commonErrors: ["Web words unrelated to the theme."],
           },
         },

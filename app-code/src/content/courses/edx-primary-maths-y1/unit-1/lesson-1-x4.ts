@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure, tenFrameFigure } from "../figures.ts";
 
 export const exam14: Lesson = {
   id: "edpm1-u1-exam4",
@@ -285,6 +286,70 @@ export const exam14: Lesson = {
               },
             ],
             finalAnswer: "3",
+          },
+        },
+        {
+          id: "edpm1-u1-x4-q9",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line is missing one number in the counting sequence. What number is missing?",
+          figure: numberLineFigure({
+            from: 60,
+            to: 70,
+            labels: { 65: "?" },
+            caption: "60, 61, 62, 63, 64, ?, 66, 67, 68, 69, 70",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 65 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Missing number",
+                statement: "Count on from 64: the next number is 65.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "64, then 65, then 66 — the missing number is 65.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "65",
+          },
+        },
+        {
+          id: "edpm1-u1-x4-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The ten frame shows some counters. How many more counters are needed to make 10?",
+          figure: tenFrameFigure({
+            filled: 6,
+            caption: "Count the empty spaces.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters needed", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Number bond to 10",
+                statement: "6 + 4 = 10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the empty cells: 4.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "4",
           },
         },
       ],

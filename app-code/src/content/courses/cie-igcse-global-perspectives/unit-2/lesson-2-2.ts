@@ -318,7 +318,8 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Questioning narratives reveals hidden perspectives.",
+                reasoning:
+                  "Questioning narratives reveals hidden perspectives.",
                 marks: 1,
                 markCode: "A",
               },
@@ -411,7 +412,8 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "e.g. poverty framed as laziness hides structural causes.",
+                reasoning:
+                  "e.g. poverty framed as laziness hides structural causes.",
                 marks: 1,
                 markCode: "M",
               },
@@ -421,7 +423,8 @@ export const lesson112: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Framing selects causes; e.g. 'poverty = laziness' hides structures",
+            finalAnswer:
+              "Framing selects causes; e.g. 'poverty = laziness' hides structures",
           },
         },
         {
@@ -447,7 +450,8 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Cites structural causes: economics, history, institutions.",
+                reasoning:
+                  "Cites structural causes: economics, history, institutions.",
                 marks: 1,
                 markCode: "M",
               },
@@ -457,7 +461,8 @@ export const lesson112: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Incomplete — ignores economic, historical and institutional causes",
+            finalAnswer:
+              "Incomplete — ignores economic, historical and institutional causes",
           },
         },
         {
@@ -540,7 +545,10 @@ export const lesson112: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Random chance" },
-              { id: "b", text: "Unequal trade terms and historical extraction legacies" },
+              {
+                id: "b",
+                text: "Unequal trade terms and historical extraction legacies",
+              },
               { id: "c", text: "Too many trade agreements" },
               { id: "d", text: "Developing countries being less intelligent" },
             ],
@@ -587,12 +595,14 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Perspective 1: e.g. receiving country sees strain on services.",
+                reasoning:
+                  "Perspective 1: e.g. receiving country sees strain on services.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Perspective 2: e.g. sending country sees brain drain/loss.",
+                reasoning:
+                  "Perspective 2: e.g. sending country sees brain drain/loss.",
                 marks: 1,
                 markCode: "M",
               },
@@ -607,7 +617,8 @@ export const lesson112: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Two perspectives + power/narrative analysis + synthesis",
+            finalAnswer:
+              "Two perspectives + power/narrative analysis + synthesis",
           },
         },
         {

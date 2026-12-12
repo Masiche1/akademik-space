@@ -7,18 +7,42 @@ export const lesson93: Lesson = {
   goal: "I CAN use all four language skills together to analyse texts, respond appropriately and communicate effectively.",
   standards: ["0861 Integrated skills: reading, writing, speaking, listening"],
   vocabulary: [
-    { term: "Integrated skills", definition: "Using reading, writing, speaking and listening together in real tasks." },
-    { term: "Source use", definition: "Incorporating information from texts or speakers into your own response." },
-    { term: "Paraphrase", definition: "Restating ideas in your own words — not copying." },
-    { term: "Context", definition: "The situation, audience and purpose surrounding communication." },
-    { term: "Register matching", definition: "Adjusting language to suit the channel — spoken vs written, formal vs informal." },
-    { term: "Response", definition: "A considered reaction to a text or speaker — agreement, disagreement, extension." },
+    {
+      term: "Integrated skills",
+      definition:
+        "Using reading, writing, speaking and listening together in real tasks.",
+    },
+    {
+      term: "Source use",
+      definition:
+        "Incorporating information from texts or speakers into your own response.",
+    },
+    {
+      term: "Paraphrase",
+      definition: "Restating ideas in your own words — not copying.",
+    },
+    {
+      term: "Context",
+      definition:
+        "The situation, audience and purpose surrounding communication.",
+    },
+    {
+      term: "Register matching",
+      definition:
+        "Adjusting language to suit the channel — spoken vs written, formal vs informal.",
+    },
+    {
+      term: "Response",
+      definition:
+        "A considered reaction to a text or speaker — agreement, disagreement, extension.",
+    },
   ],
   concepts: [
     {
       id: "cile-u9-integrated-tasks",
       title: "Integrating the four skills",
-      skill: "Combine reading, writing, speaking and listening in realistic tasks — analyse, respond, adapt.",
+      skill:
+        "Combine reading, writing, speaking and listening in realistic tasks — analyse, respond, adapt.",
       lesson: {
         sections: [
           {
@@ -35,11 +59,17 @@ export const lesson93: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Integration formula", statement: "Context (who/why/channel) → adapt register → use sources accurately → respond with evaluation." },
+          {
+            name: "Integration formula",
+            statement:
+              "Context (who/why/channel) → adapt register → use sources accurately → respond with evaluation.",
+          },
         ],
         workedExample: {
-          problem: "Read a newspaper article about school uniforms, then write a paragraph responding to it.",
-          solution: "Read → identify main arguments → write response: 'The article claims uniforms improve equality, but this ignores bullying through other markers. However, it makes a valid point about reducing clothing competition.' — paraphrases, evaluates, extends.",
+          problem:
+            "Read a newspaper article about school uniforms, then write a paragraph responding to it.",
+          solution:
+            "Read → identify main arguments → write response: 'The article claims uniforms improve equality, but this ignores bullying through other markers. However, it makes a valid point about reducing clothing competition.' — paraphrases, evaluates, extends.",
         },
       },
       questions: [
@@ -54,18 +84,33 @@ export const lesson93: Lesson = {
               { id: "a", text: "Speaking loudly" },
               { id: "b", text: "Using the same language everywhere" },
               { id: "c", text: "Memorising formal phrases" },
-              { id: "d", text: "Adjusting language to suit audience, purpose and channel" },
+              {
+                id: "d",
+                text: "Adjusting language to suit audience, purpose and channel",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Register matching", statement: "Adapting formality to context — audience, purpose, channel." },
+              {
+                kind: "definition",
+                name: "Register matching",
+                statement:
+                  "Adapting formality to context — audience, purpose, channel.",
+              },
             ],
             steps: [
-              { reasoning: "Register = level of formality appropriate to context.", working: "\\text{formality}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Register = level of formality appropriate to context.",
+                working: "\\text{formality}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** Adjusting language to suit audience, purpose and channel",
+            finalAnswer:
+              "**(d)** Adjusting language to suit audience, purpose and channel",
             commonErrors: ["Choosing (a) — the opposite of register matching."],
           },
         },
@@ -77,14 +122,33 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Paraphrasing", statement: "Shows understanding and avoids plagiarism — restate in your own words." },
+              {
+                kind: "skill",
+                name: "Paraphrasing",
+                statement:
+                  "Shows understanding and avoids plagiarism — restate in your own words.",
+              },
             ],
             steps: [
-              { reasoning: "Copying shows no understanding and risks plagiarism.", working: "\\text{understanding}", marks: 1, markCode: "AO2" },
-              { reasoning: "Paraphrasing demonstrates comprehension and integrates the source into your own argument.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Copying shows no understanding and risks plagiarism.",
+                working: "\\text{understanding}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Paraphrasing demonstrates comprehension and integrates the source into your own argument.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Paraphrasing shows you understand the source and avoids plagiarism — copying demonstrates neither comprehension nor original thinking.",
-            commonErrors: ["Saying 'it is against the rules' — the issue is demonstrating understanding."],
+            finalAnswer:
+              "Paraphrasing shows you understand the source and avoids plagiarism — copying demonstrates neither comprehension nor original thinking.",
+            commonErrors: [
+              "Saying 'it is against the rules' — the issue is demonstrating understanding.",
+            ],
           },
         },
         {
@@ -95,16 +159,47 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Skill integration", statement: "Read for understanding → evaluate → write response with your own position." },
+              {
+                kind: "skill",
+                name: "Skill integration",
+                statement:
+                  "Read for understanding → evaluate → write response with your own position.",
+              },
             ],
             steps: [
-              { reasoning: "Reading: identify main argument and supporting evidence.", working: "\\text{analyze}", marks: 1, markCode: "AO2" },
-              { reasoning: "Evaluate: agree/disagree with evidence — don't just repeat.", working: "\\text{evaluate}", marks: 1, markCode: "AO2" },
-              { reasoning: "Write: structure response — acknowledge, counter, extend.", working: "\\text{structure}", marks: 1, markCode: "AO2" },
-              { reasoning: "Result: integrated response showing comprehension and original thought.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Reading: identify main argument and supporting evidence.",
+                working: "\\text{analyze}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Evaluate: agree/disagree with evidence — don't just repeat.",
+                working: "\\text{evaluate}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Write: structure response — acknowledge, counter, extend.",
+                working: "\\text{structure}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Result: integrated response showing comprehension and original thought.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Read to identify argument and evidence → evaluate with your own view → write structured response: 'The article claims X, but evidence suggests Y. However, it is true that...' — paraphrase, evaluate, extend.",
-            commonErrors: ["Just summarising the article — a response must add your own evaluation."],
+            finalAnswer:
+              "Read to identify argument and evidence → evaluate with your own view → write structured response: 'The article claims X, but evidence suggests Y. However, it is true that...' — paraphrase, evaluate, extend.",
+            commonErrors: [
+              "Just summarising the article — a response must add your own evaluation.",
+            ],
           },
         },
         {
@@ -113,39 +208,147 @@ export const lesson93: Lesson = {
           totalMarks: 9,
           stem: "You have listened to a speaker present arguments on a topic and must respond.",
           parts: [
-            { label: "a", prompt: "Summarise the speaker's main argument in two sentences.", marks: 2 },
-            { label: "b", prompt: "Identify one point you agree with and explain why.", marks: 2 },
-            { label: "c", prompt: "Identify one point you disagree with and refute it.", marks: 3 },
-            { label: "d", prompt: "Explain how you used listening skills to prepare your response.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Summarise the speaker's main argument in two sentences.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Identify one point you agree with and explain why.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Identify one point you disagree with and refute it.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain how you used listening skills to prepare your response.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Listening-to-response", statement: "Summarise → evaluate → refute = informed response." },
+              {
+                kind: "skill",
+                name: "Listening-to-response",
+                statement: "Summarise → evaluate → refute = informed response.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Summary is accurate and concise.", working: "\\text{summary}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Captures main argument.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Agreement point relevant.", working: "\\text{agree}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Explanation is clear.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Disagreement point identified.", working: "\\text{disagree}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Refutation is logical.", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Counter-evidence or reasoning given.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Listening skills identified.", working: "\\text{listening}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Links to response quality.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Summary is accurate and concise.",
+                working: "\\text{summary}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Captures main argument.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Agreement point relevant.",
+                working: "\\text{agree}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Explanation is clear.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Disagreement point identified.",
+                working: "\\text{disagree}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Refutation is logical.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Counter-evidence or reasoning given.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "Listening skills identified.",
+                working: "\\text{listening}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Links to response quality.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) accurate summary (b) agreement + explanation (c) disagreement + refutation (d) listening skills explained",
+            finalAnswer:
+              "(a) accurate summary (b) agreement + explanation (c) disagreement + refutation (d) listening skills explained",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Accurate summary.", part: "a" },
-              { level: "Level 1", marks: "0", descriptor: "Inaccurate.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Agreement explained.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Accurate summary.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Inaccurate.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Agreement explained.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Logical refutation.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Listening skills explained.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Logical refutation.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Listening skills explained.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (c) disagreeing without evidence — refutation needs reasoning."],
+            commonErrors: [
+              "In (c) disagreeing without evidence — refutation needs reasoning.",
+            ],
           },
         },
         {
@@ -165,13 +368,25 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Paraphrase", statement: "Restate ideas in your own words — not copying." },
+              {
+                kind: "definition",
+                name: "Paraphrase",
+                statement: "Restate ideas in your own words — not copying.",
+              },
             ],
             steps: [
-              { reasoning: "Paraphrasing keeps the meaning but changes the wording.", working: "\\text{own words}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Paraphrasing keeps the meaning but changes the wording.",
+                working: "\\text{own words}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Restating an idea in your own words",
-            commonErrors: ["Choosing (a) — copying is the opposite of paraphrasing."],
+            commonErrors: [
+              "Choosing (a) — copying is the opposite of paraphrasing.",
+            ],
           },
         },
         {
@@ -191,13 +406,26 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Register", statement: "Same content, different formality to suit audience and channel." },
+              {
+                kind: "skill",
+                name: "Register",
+                statement:
+                  "Same content, different formality to suit audience and channel.",
+              },
             ],
             steps: [
-              { reasoning: "Context changes the register — informal for email, formal for report.", working: "\\text{register}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Context changes the register — informal for email, formal for report.",
+                working: "\\text{register}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(d)** The register — level of formality",
-            commonErrors: ["Choosing (d) — identical wording fails to adapt to context."],
+            commonErrors: [
+              "Choosing (d) — identical wording fails to adapt to context.",
+            ],
           },
         },
         {
@@ -211,19 +439,36 @@ export const lesson93: Lesson = {
               { id: "a", text: "Ignoring what the text says" },
               { id: "b", text: "Finding the cheapest books" },
               { id: "c", text: "Writing without any reference" },
-              { id: "d", text: "Incorporating information from texts or speakers into your response" },
+              {
+                id: "d",
+                text: "Incorporating information from texts or speakers into your response",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Source use", statement: "Using information from texts or speakers accurately in your own response." },
+              {
+                kind: "definition",
+                name: "Source use",
+                statement:
+                  "Using information from texts or speakers accurately in your own response.",
+              },
             ],
             steps: [
-              { reasoning: "Source use means referencing and building on given material.", working: "\\text{reference}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Source use means referencing and building on given material.",
+                working: "\\text{reference}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(d)** Incorporating information from texts or speakers into your response",
-            commonErrors: ["Choosing (d) — integrated tasks require using the source."],
+            finalAnswer:
+              "**(d)** Incorporating information from texts or speakers into your response",
+            commonErrors: [
+              "Choosing (d) — integrated tasks require using the source.",
+            ],
           },
         },
         {
@@ -237,18 +482,33 @@ export const lesson93: Lesson = {
               { id: "a", text: "Copying the text's best sentence" },
               { id: "b", text: "Repeating the text's main points" },
               { id: "c", text: "Counting the paragraphs" },
-              { id: "d", text: "Agreeing, disagreeing or extending with reasons" },
+              {
+                id: "d",
+                text: "Agreeing, disagreeing or extending with reasons",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Evaluation", statement: "Judge the text — agree, disagree or extend, don't just repeat." },
+              {
+                kind: "skill",
+                name: "Evaluation",
+                statement:
+                  "Judge the text — agree, disagree or extend, don't just repeat.",
+              },
             ],
             steps: [
-              { reasoning: "Evaluation adds your own judgement to the source material.", working: "\\text{judge}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Evaluation adds your own judgement to the source material.",
+                working: "\\text{judge}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(d)** Agreeing, disagreeing or extending with reasons",
+            finalAnswer:
+              "**(d)** Agreeing, disagreeing or extending with reasons",
             commonErrors: ["Choosing (a) — summarising is not evaluating."],
           },
         },
@@ -260,7 +520,10 @@ export const lesson93: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It attributes the claim precisely to the speaker and frames it as an argument" },
+              {
+                id: "a",
+                text: "It attributes the claim precisely to the speaker and frames it as an argument",
+              },
               { id: "b", text: "It uses bigger words" },
               { id: "c", text: "It is shorter" },
               { id: "d", text: "There is no difference" },
@@ -269,13 +532,27 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Accurate referencing", statement: "Name the source and the speech act — argued, claimed, suggested." },
+              {
+                kind: "technique",
+                name: "Accurate referencing",
+                statement:
+                  "Name the source and the speech act — argued, claimed, suggested.",
+              },
             ],
             steps: [
-              { reasoning: "Precise attribution shows accurate listening/reading and analytical awareness.", working: "\\text{attribute}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Precise attribution shows accurate listening/reading and analytical awareness.",
+                working: "\\text{attribute}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** It attributes the claim precisely to the speaker and frames it as an argument",
-            commonErrors: ["Choosing (d) — attribution quality matters in assessment."],
+            finalAnswer:
+              "**(a)** It attributes the claim precisely to the speaker and frames it as an argument",
+            commonErrors: [
+              "Choosing (d) — attribution quality matters in assessment.",
+            ],
           },
         },
         {
@@ -289,14 +566,29 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Word budget", statement: "Remaining words = limit minus words already used." },
+              {
+                kind: "skill",
+                name: "Word budget",
+                statement: "Remaining words = limit minus words already used.",
+              },
             ],
             steps: [
-              { reasoning: "Total limit = 150 words; summary = 40.", working: "150-40", marks: 1, markCode: "AO2" },
-              { reasoning: "Remaining = 150 - 40 = 110 words.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Total limit = 150 words; summary = 40.",
+                working: "150-40",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Remaining = 150 - 40 = 110 words.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "110 words",
-            commonErrors: ["Answering 150 — forgetting the summary already used 40."],
+            commonErrors: [
+              "Answering 150 — forgetting the summary already used 40.",
+            ],
           },
         },
         {
@@ -313,14 +605,33 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Context and timing", statement: "Audience, purpose, channel guide register; time divides by task count." },
+              {
+                kind: "skill",
+                name: "Context and timing",
+                statement:
+                  "Audience, purpose, channel guide register; time divides by task count.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Three context questions: who, why, channel.", working: "\\text{3}", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "30 / 5 = 6 minutes per task.", working: "30 \\div 5 = 6", marks: 2, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "Three context questions: who, why, channel.",
+                working: "\\text{3}",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "30 / 5 = 6 minutes per task.",
+                working: "30 \\div 5 = 6",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 3 (b) 6 minutes",
-            commonErrors: ["Forgetting equal-length assumption or miscounting context questions."],
+            commonErrors: [
+              "Forgetting equal-length assumption or miscounting context questions.",
+            ],
           },
         },
         {
@@ -337,16 +648,44 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Mark awareness", statement: "Refutation usually earns more than identification — allocate effort accordingly." },
+              {
+                kind: "skill",
+                name: "Mark awareness",
+                statement:
+                  "Refutation usually earns more than identification — allocate effort accordingly.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Disagreement plus refutation carries 3 marks.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Summary plus skills = 2 + 1 = 3 marks.", working: "2+1=3", marks: 1, markCode: "AO2" },
-              { reasoning: "Check: 2+2+3+1 = 8 — matches the total.", working: "2+2+3+1=8", marks: 1, markCode: "AO3" },
-              { reasoning: "Refutation's 3 marks signal it needs developed reasoning.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Disagreement plus refutation carries 3 marks.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Summary plus skills = 2 + 1 = 3 marks.",
+                working: "2+1=3",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Check: 2+2+3+1 = 8 — matches the total.",
+                working: "2+2+3+1=8",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Refutation's 3 marks signal it needs developed reasoning.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 3 (b) 3",
-            commonErrors: ["Giving equal effort to each part despite different mark weights."],
+            commonErrors: [
+              "Giving equal effort to each part despite different mark weights.",
+            ],
           },
         },
         {
@@ -360,14 +699,31 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time management", statement: "Reserve time for checking — never plan to use every minute writing." },
+              {
+                kind: "skill",
+                name: "Time management",
+                statement:
+                  "Reserve time for checking — never plan to use every minute writing.",
+              },
             ],
             steps: [
-              { reasoning: "Time used = 10 + 25 = 35 minutes.", working: "10+25=35", marks: 1, markCode: "AO2" },
-              { reasoning: "Remaining = 45 - 35 = 10 minutes.", working: "45-35=10", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Time used = 10 + 25 = 35 minutes.",
+                working: "10+25=35",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Remaining = 45 - 35 = 10 minutes.",
+                working: "45-35=10",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "10 minutes",
-            commonErrors: ["Answering 0 — forgetting to reserve checking time."],
+            commonErrors: [
+              "Answering 0 — forgetting to reserve checking time.",
+            ],
           },
         },
         {
@@ -378,14 +734,33 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Attribution", statement: "Precise source and speech-act verbs show accurate comprehension." },
+              {
+                kind: "technique",
+                name: "Attribution",
+                statement:
+                  "Precise source and speech-act verbs show accurate comprehension.",
+              },
             ],
             steps: [
-              { reasoning: "'They' is vague — who? 'Said' is weak — argued shows it is a claim needing evaluation.", working: "\\text{precision}", marks: 1, markCode: "AO2" },
-              { reasoning: "Accurate attribution demonstrates careful listening/reading and analytical control.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "'They' is vague — who? 'Said' is weak — argued shows it is a claim needing evaluation.",
+                working: "\\text{precision}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Accurate attribution demonstrates careful listening/reading and analytical control.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "'They said' is vague and weak; naming the speaker and using 'argued' attributes the claim precisely and frames it for evaluation.",
-            commonErrors: ["Saying only 'it sounds better' — explain the attribution difference."],
+            finalAnswer:
+              "'They said' is vague and weak; naming the speaker and using 'argued' attributes the claim precisely and frames it for evaluation.",
+            commonErrors: [
+              "Saying only 'it sounds better' — explain the attribution difference.",
+            ],
           },
         },
         {
@@ -396,15 +771,39 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Paraphrase", statement: "Keep meaning, change wording, integrate grammatically." },
+              {
+                kind: "technique",
+                name: "Paraphrase",
+                statement:
+                  "Keep meaning, change wording, integrate grammatically.",
+              },
             ],
             steps: [
-              { reasoning: "Paraphrase keeps the meaning: social media has negative effects on teenagers.", working: "\\text{meaning kept}", marks: 1, markCode: "AO2" },
-              { reasoning: "Different wording: 'adverse impact', 'can damage', 'negative effects'.", marks: 1, markCode: "AO2" },
-              { reasoning: "Integrated into a full sentence, e.g. 'The article claims that social media can have adverse effects on teenagers.'", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Paraphrase keeps the meaning: social media has negative effects on teenagers.",
+                working: "\\text{meaning kept}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Different wording: 'adverse impact', 'can damage', 'negative effects'.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Integrated into a full sentence, e.g. 'The article claims that social media can have adverse effects on teenagers.'",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Any accurate restatement integrated grammatically, e.g. 'The article argues that social media can damage teenagers' wellbeing.'",
-            commonErrors: ["Copying the original words or changing the meaning."],
+            finalAnswer:
+              "Any accurate restatement integrated grammatically, e.g. 'The article argues that social media can damage teenagers' wellbeing.'",
+            commonErrors: [
+              "Copying the original words or changing the meaning.",
+            ],
           },
         },
         {
@@ -415,16 +814,45 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Source integrity", statement: "Copying shows no understanding and risks plagiarism." },
+              {
+                kind: "skill",
+                name: "Source integrity",
+                statement:
+                  "Copying shows no understanding and risks plagiarism.",
+              },
             ],
             steps: [
-              { reasoning: "Problem 1: copying demonstrates no comprehension of the source.", working: "\\text{understanding}", marks: 1, markCode: "AO2" },
-              { reasoning: "Problem 2: unacknowledged copying is plagiarism — academically unacceptable.", marks: 1, markCode: "AO2" },
-              { reasoning: "Fix 1: paraphrase in their own words to show understanding.", marks: 1, markCode: "AO2" },
-              { reasoning: "Fix 2: add their own evaluation — agree, disagree or extend.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Problem 1: copying demonstrates no comprehension of the source.",
+                working: "\\text{understanding}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Problem 2: unacknowledged copying is plagiarism — academically unacceptable.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Fix 1: paraphrase in their own words to show understanding.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Fix 2: add their own evaluation — agree, disagree or extend.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Copying shows no understanding and risks plagiarism; fix by paraphrasing and adding original evaluation.",
-            commonErrors: ["Only citing the plagiarism risk — comprehension is equally important."],
+            finalAnswer:
+              "Copying shows no understanding and risks plagiarism; fix by paraphrasing and adding original evaluation.",
+            commonErrors: [
+              "Only citing the plagiarism risk — comprehension is equally important.",
+            ],
           },
         },
       ],
@@ -432,7 +860,8 @@ export const lesson93: Lesson = {
     {
       id: "cile-u9-exam-skills",
       title: "Exam and assessment skills",
-      skill: "Apply integrated skills under exam conditions — time management, question analysis and structured responses.",
+      skill:
+        "Apply integrated skills under exam conditions — time management, question analysis and structured responses.",
       lesson: {
         sections: [
           {
@@ -449,11 +878,17 @@ export const lesson93: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Exam strategy", statement: "Plan time → analyse question → structure answer → check work = exam success." },
+          {
+            name: "Exam strategy",
+            statement:
+              "Plan time → analyse question → structure answer → check work = exam success.",
+          },
         ],
         workedExample: {
-          problem: "Question: 'Analyse how the writer creates tension in the opening paragraph.' (6 marks)",
-          solution: "Analyse = break down techniques. Plan: identify 2-3 techniques (short sentences, pathetic fallacy, foreshadowing) → explain effect of each → link to tension. Allocate ~1 mark per technique identified + explanation.",
+          problem:
+            "Question: 'Analyse how the writer creates tension in the opening paragraph.' (6 marks)",
+          solution:
+            "Analyse = break down techniques. Plan: identify 2-3 techniques (short sentences, pathetic fallacy, foreshadowing) → explain effect of each → link to tension. Allocate ~1 mark per technique identified + explanation.",
         },
       },
       questions: [
@@ -474,13 +909,26 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Analyse", statement: "Break down into parts and examine relationships/effects." },
+              {
+                kind: "definition",
+                name: "Analyse",
+                statement:
+                  "Break down into parts and examine relationships/effects.",
+              },
             ],
             steps: [
-              { reasoning: "Analyse = examine components and how they work together.", working: "\\text{break down}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Analyse = examine components and how they work together.",
+                working: "\\text{break down}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** Break down and examine how/why",
-            commonErrors: ["Choosing (a) — 'describe' is different from 'analyse'."],
+            commonErrors: [
+              "Choosing (a) — 'describe' is different from 'analyse'.",
+            ],
           },
         },
         {
@@ -491,14 +939,33 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Exam planning", statement: "2 minutes planning prevents rambling and ensures all parts are covered." },
+              {
+                kind: "technique",
+                name: "Exam planning",
+                statement:
+                  "2 minutes planning prevents rambling and ensures all parts are covered.",
+              },
             ],
             steps: [
-              { reasoning: "Planning ensures you answer all parts of the question.", working: "\\text{coverage}", marks: 1, markCode: "AO2" },
-              { reasoning: "Planning structures your answer — saves time and improves coherence.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Planning ensures you answer all parts of the question.",
+                working: "\\text{coverage}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Planning structures your answer — saves time and improves coherence.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Planning ensures complete coverage of all question parts and structures your answer logically — 2 minutes of planning saves time and prevents rambling.",
-            commonErrors: ["Saying 'it wastes time' — planning saves time overall."],
+            finalAnswer:
+              "Planning ensures complete coverage of all question parts and structures your answer logically — 2 minutes of planning saves time and prevents rambling.",
+            commonErrors: [
+              "Saying 'it wastes time' — planning saves time overall.",
+            ],
           },
         },
         {
@@ -509,16 +976,46 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Question strategy", statement: "Evaluate = judge effectiveness — need criteria and evidence." },
+              {
+                kind: "skill",
+                name: "Question strategy",
+                statement:
+                  "Evaluate = judge effectiveness — need criteria and evidence.",
+              },
             ],
             steps: [
-              { reasoning: "'Evaluate' requires judgement — is the argument effective?", working: "\\text{judge}", marks: 1, markCode: "AO2" },
-              { reasoning: "Plan: identify argument's strengths and weaknesses with evidence.", marks: 1, markCode: "AO2" },
-              { reasoning: "Use criteria: clarity, evidence, logical structure, audience awareness.", working: "\\text{criteria}", marks: 1, markCode: "AO2" },
-              { reasoning: "Conclude with overall judgement — 'effective because...' or 'limited because...'.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "'Evaluate' requires judgement — is the argument effective?",
+                working: "\\text{judge}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Plan: identify argument's strengths and weaknesses with evidence.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Use criteria: clarity, evidence, logical structure, audience awareness.",
+                working: "\\text{criteria}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Conclude with overall judgement — 'effective because...' or 'limited because...'.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Identify the argument → assess against criteria (clarity, evidence, structure, audience) → judge effectiveness with evidence → conclude with overall verdict.",
-            commonErrors: ["Just describing the argument — 'evaluate' requires judgement."],
+            finalAnswer:
+              "Identify the argument → assess against criteria (clarity, evidence, structure, audience) → judge effectiveness with evidence → conclude with overall verdict.",
+            commonErrors: [
+              "Just describing the argument — 'evaluate' requires judgement.",
+            ],
           },
         },
         {
@@ -527,39 +1024,148 @@ export const lesson93: Lesson = {
           totalMarks: 9,
           stem: "You are preparing for an English exam.",
           parts: [
-            { label: "a", prompt: "List three command words and their meanings.", marks: 3 },
-            { label: "b", prompt: "Explain how mark allocation guides your answer length.", marks: 2 },
-            { label: "c", prompt: "Describe your time management strategy for a 60-minute exam.", marks: 2 },
-            { label: "d", prompt: "Explain why checking your work matters.", marks: 2 },
+            {
+              label: "a",
+              prompt: "List three command words and their meanings.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Explain how mark allocation guides your answer length.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Describe your time management strategy for a 60-minute exam.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain why checking your work matters.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Exam preparation", statement: "Command words + mark awareness + time management + checking = exam readiness." },
+              {
+                kind: "skill",
+                name: "Exam preparation",
+                statement:
+                  "Command words + mark awareness + time management + checking = exam readiness.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Three command words with accurate meanings.", working: "\\text{commands}", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "Meanings are precise.", marks: 1, markCode: "AO2" },
-              { part: "a", reasoning: "All correct.", marks: 1, markCode: "AO3" },
-              { part: "b", reasoning: "Mark allocation linked to detail level.", working: "\\text{marks}", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Explanation is clear.", marks: 1, markCode: "AO3" },
-              { part: "c", reasoning: "Time strategy is realistic and specific.", working: "\\text{time}", marks: 1, markCode: "AO2" },
-              { part: "c", reasoning: "Includes buffer time.", marks: 1, markCode: "AO3" },
-              { part: "d", reasoning: "Checking benefits explained.", working: "\\text{check}", marks: 1, markCode: "AO2" },
-              { part: "d", reasoning: "Specific errors mentioned.", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Three command words with accurate meanings.",
+                working: "\\text{commands}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "Meanings are precise.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "a",
+                reasoning: "All correct.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "b",
+                reasoning: "Mark allocation linked to detail level.",
+                working: "\\text{marks}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Explanation is clear.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "c",
+                reasoning: "Time strategy is realistic and specific.",
+                working: "\\text{time}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "c",
+                reasoning: "Includes buffer time.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                part: "d",
+                reasoning: "Checking benefits explained.",
+                working: "\\text{check}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "d",
+                reasoning: "Specific errors mentioned.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "(a) three command words + meanings (b) marks→detail explained (c) realistic time strategy (d) checking benefits",
+            finalAnswer:
+              "(a) three command words + meanings (b) marks→detail explained (c) realistic time strategy (d) checking benefits",
             levels: [
-              { level: "Level 2", marks: "2-3", descriptor: "Command words accurate.", part: "a" },
-              { level: "Level 1", marks: "0-1", descriptor: "Vague.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Mark allocation explained.", part: "b" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Realistic time strategy.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "2-3",
+                descriptor: "Command words accurate.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Vague.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Mark allocation explained.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Realistic time strategy.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Checking explained.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "Missing.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Checking explained.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Missing.",
+                part: "d",
+              },
             ],
-            commonErrors: ["In (c) allocating equal time to all questions regardless of marks."],
+            commonErrors: [
+              "In (c) allocating equal time to all questions regardless of marks.",
+            ],
           },
         },
         {
@@ -570,7 +1176,10 @@ export const lesson93: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Judge effectiveness or value using criteria and evidence" },
+              {
+                id: "a",
+                text: "Judge effectiveness or value using criteria and evidence",
+              },
               { id: "b", text: "Describe the features in detail" },
               { id: "c", text: "List the main points" },
               { id: "d", text: "Compare two texts" },
@@ -579,13 +1188,26 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Evaluate", statement: "Judge — needs criteria, evidence and a conclusion." },
+              {
+                kind: "definition",
+                name: "Evaluate",
+                statement: "Judge — needs criteria, evidence and a conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Evaluate demands judgement, not just description or listing.", working: "\\text{judge}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Evaluate demands judgement, not just description or listing.",
+                working: "\\text{judge}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
-            finalAnswer: "**(a)** Judge effectiveness or value using criteria and evidence",
-            commonErrors: ["Choosing (a) — 'describe' is a different command word."],
+            finalAnswer:
+              "**(a)** Judge effectiveness or value using criteria and evidence",
+            commonErrors: [
+              "Choosing (a) — 'describe' is a different command word.",
+            ],
           },
         },
         {
@@ -605,13 +1227,25 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Question analysis", statement: "Underline key words — 'analyse', 'evaluate', 'compare'." },
+              {
+                kind: "technique",
+                name: "Question analysis",
+                statement:
+                  "Underline key words — 'analyse', 'evaluate', 'compare'.",
+              },
             ],
             steps: [
-              { reasoning: "Key words reveal what the question demands.", working: "\\text{keywords}", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Key words reveal what the question demands.",
+                working: "\\text{keywords}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(d)** The command words and key content words",
-            commonErrors: ["Choosing (d) — skipping analysis leads to answering the wrong question."],
+            commonErrors: [
+              "Choosing (d) — skipping analysis leads to answering the wrong question.",
+            ],
           },
         },
         {
@@ -631,13 +1265,26 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Planning", statement: "A few minutes of planning prevents rambling and saves rewriting time." },
+              {
+                kind: "technique",
+                name: "Planning",
+                statement:
+                  "A few minutes of planning prevents rambling and saves rewriting time.",
+              },
             ],
             steps: [
-              { reasoning: "Brief planning (around 2 minutes) is the recommended balance.", working: "\\text{2 min}", marks: 1, markCode: "AO1" },
+              {
+                reasoning:
+                  "Brief planning (around 2 minutes) is the recommended balance.",
+                working: "\\text{2 min}",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(c)** About 2 minutes",
-            commonErrors: ["Choosing (a) — unplanned answers ramble and miss parts."],
+            commonErrors: [
+              "Choosing (a) — unplanned answers ramble and miss parts.",
+            ],
           },
         },
         {
@@ -648,7 +1295,10 @@ export const lesson93: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "To catch spelling, punctuation and unanswered parts" },
+              {
+                id: "a",
+                text: "To catch spelling, punctuation and unanswered parts",
+              },
               { id: "b", text: "It is required by the rules" },
               { id: "c", text: "To add more words to every answer" },
               { id: "d", text: "Checking never helps" },
@@ -657,12 +1307,23 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Checking", statement: "Review catches errors and ensures completeness." },
+              {
+                kind: "skill",
+                name: "Checking",
+                statement: "Review catches errors and ensures completeness.",
+              },
             ],
             steps: [
-              { reasoning: "Checking catches avoidable errors and missed question parts.", working: "\\text{review}", marks: 1, markCode: "AO2" },
+              {
+                reasoning:
+                  "Checking catches avoidable errors and missed question parts.",
+                working: "\\text{review}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** To catch spelling, punctuation and unanswered parts",
+            finalAnswer:
+              "**(a)** To catch spelling, punctuation and unanswered parts",
             commonErrors: ["Choosing (d) — checking reliably improves marks."],
           },
         },
@@ -683,10 +1344,19 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Compare", statement: "Identify both similarities and differences." },
+              {
+                kind: "definition",
+                name: "Compare",
+                statement: "Identify both similarities and differences.",
+              },
             ],
             steps: [
-              { reasoning: "Compare covers both likeness and difference.", working: "\\text{similar + different}", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Compare covers both likeness and difference.",
+                working: "\\text{similar + different}",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** Give similarities AND differences",
             commonErrors: ["Choosing (a) — similarities alone is incomplete."],
@@ -703,11 +1373,25 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time management", statement: "Answering time = total minus reserved checking time." },
+              {
+                kind: "skill",
+                name: "Time management",
+                statement:
+                  "Answering time = total minus reserved checking time.",
+              },
             ],
             steps: [
-              { reasoning: "Total = 60 minutes; checking reserve = 5.", working: "60-5", marks: 1, markCode: "AO2" },
-              { reasoning: "Remaining = 60 - 5 = 55 minutes.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Total = 60 minutes; checking reserve = 5.",
+                working: "60-5",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Remaining = 60 - 5 = 55 minutes.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "55 minutes",
             commonErrors: ["Answering 60 — forgetting the 5-minute reserve."],
@@ -727,12 +1411,34 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Mark totals", statement: "Total marks = questions x marks each; double = 2 x standard." },
+              {
+                kind: "skill",
+                name: "Mark totals",
+                statement:
+                  "Total marks = questions x marks each; double = 2 x standard.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Total = 6 x 4 = 24 marks.", working: "6 \\times 4 = 24", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Double = 2 x 4 = 8 marks.", working: "2 \\times 4 = 8", marks: 1, markCode: "AO2" },
-              { reasoning: "Check: 6 x 4 = 24 confirms the total.", working: "check", marks: 1, markCode: "AO3" },
+              {
+                part: "a",
+                reasoning: "Total = 6 x 4 = 24 marks.",
+                working: "6 \\times 4 = 24",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Double = 2 x 4 = 8 marks.",
+                working: "2 \\times 4 = 8",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Check: 6 x 4 = 24 confirms the total.",
+                working: "check",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "(a) 24 (b) 8",
             commonErrors: ["Answering part (b) as 4 — 'twice' means double."],
@@ -752,15 +1458,39 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time allocation", statement: "Reserve checking time; calculate percentages as part over whole times 100." },
+              {
+                kind: "skill",
+                name: "Time allocation",
+                statement:
+                  "Reserve checking time; calculate percentages as part over whole times 100.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Writing time = 30 minutes.", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Checking = 45 - 5 - 30 = 10 minutes.", working: "45-5-30=10", marks: 1, markCode: "AO2" },
-              { part: "b", reasoning: "Percentage = 10/45 x 100 = 22.2%.", working: "10/45 \\times 100 = 22.2", marks: 2, markCode: "AO2" },
+              {
+                part: "a",
+                reasoning: "Writing time = 30 minutes.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Checking = 45 - 5 - 30 = 10 minutes.",
+                working: "45-5-30=10",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                part: "b",
+                reasoning: "Percentage = 10/45 x 100 = 22.2%.",
+                working: "10/45 \\times 100 = 22.2",
+                marks: 2,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "(a) 30 minutes (b) 22.2%",
-            commonErrors: ["Forgetting to convert the fraction to a percentage."],
+            commonErrors: [
+              "Forgetting to convert the fraction to a percentage.",
+            ],
           },
         },
         {
@@ -774,11 +1504,25 @@ export const lesson93: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Command words", statement: "Knowing what each command word demands prevents misreading questions." },
+              {
+                kind: "skill",
+                name: "Command words",
+                statement:
+                  "Knowing what each command word demands prevents misreading questions.",
+              },
             ],
             steps: [
-              { reasoning: "Count: describe, explain, analyse, evaluate.", working: "\\text{4}", marks: 1, markCode: "AO1" },
-              { reasoning: "There are 4 command words listed.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Count: describe, explain, analyse, evaluate.",
+                working: "\\text{4}",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "There are 4 command words listed.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "4",
             commonErrors: ["Answering 3 — missing one of the four."],
@@ -792,14 +1536,33 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Command words", statement: "Analyse = break down and examine how/why; describe = state features." },
+              {
+                kind: "definition",
+                name: "Command words",
+                statement:
+                  "Analyse = break down and examine how/why; describe = state features.",
+              },
             ],
             steps: [
-              { reasoning: "Describe only requires stating what is present; analyse requires breaking it into parts and examining effects.", working: "\\text{deeper}", marks: 1, markCode: "AO2" },
-              { reasoning: "Analyse answers need technique + effect chains — more developed responses earn more marks.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Describe only requires stating what is present; analyse requires breaking it into parts and examining effects.",
+                working: "\\text{deeper}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Analyse answers need technique + effect chains — more developed responses earn more marks.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Analyse demands breaking a text into techniques and explaining their effects; describe only asks what is there — so analyse needs deeper, more developed answers.",
-            commonErrors: ["Saying analyse is 'harder' without explaining the difference in demand."],
+            finalAnswer:
+              "Analyse demands breaking a text into techniques and explaining their effects; describe only asks what is there — so analyse needs deeper, more developed answers.",
+            commonErrors: [
+              "Saying analyse is 'harder' without explaining the difference in demand.",
+            ],
           },
         },
         {
@@ -810,15 +1573,39 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Question strategy", statement: "Evaluate = identify techniques, judge effectiveness, conclude." },
+              {
+                kind: "skill",
+                name: "Question strategy",
+                statement:
+                  "Evaluate = identify techniques, judge effectiveness, conclude.",
+              },
             ],
             steps: [
-              { reasoning: "Step 1: identify 2-3 examples of imagery in the text.", working: "\\text{identify}", marks: 1, markCode: "AO2" },
-              { reasoning: "Step 2: judge each — effect on reader, mood, character.", marks: 1, markCode: "AO2" },
-              { reasoning: "Step 3: conclude with an overall judgement of effectiveness.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Step 1: identify 2-3 examples of imagery in the text.",
+                working: "\\text{identify}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Step 2: judge each — effect on reader, mood, character.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Step 3: conclude with an overall judgement of effectiveness.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Identify imagery examples → evaluate each effect → conclude with overall judgement of effectiveness.",
-            commonErrors: ["Planning only to describe the images — evaluation needs judgement."],
+            finalAnswer:
+              "Identify imagery examples → evaluate each effect → conclude with overall judgement of effectiveness.",
+            commonErrors: [
+              "Planning only to describe the images — evaluation needs judgement.",
+            ],
           },
         },
         {
@@ -829,16 +1616,44 @@ export const lesson93: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Time management", statement: "Prioritise: answer what you can fully, then check." },
+              {
+                kind: "skill",
+                name: "Time management",
+                statement: "Prioritise: answer what you can fully, then check.",
+              },
             ],
             steps: [
-              { reasoning: "Choose the question you can answer most completely first.", working: "\\text{prioritise}", marks: 1, markCode: "AO2" },
-              { reasoning: "Allocate roughly 3 minutes per question, leaving 2 for a quick check.", marks: 1, markCode: "AO2" },
-              { reasoning: "If a question is too long, write a brief structured answer rather than nothing.", marks: 1, markCode: "AO2" },
-              { reasoning: "Use final minutes to check spelling and that all parts are attempted.", marks: 1, markCode: "AO3" },
+              {
+                reasoning:
+                  "Choose the question you can answer most completely first.",
+                working: "\\text{prioritise}",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Allocate roughly 3 minutes per question, leaving 2 for a quick check.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "If a question is too long, write a brief structured answer rather than nothing.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Use final minutes to check spelling and that all parts are attempted.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
-            finalAnswer: "Prioritise the easier/shorter question, write brief but structured answers to both, and reserve 2 minutes to check — never leave blanks.",
-            commonErrors: ["Starting the hardest question first and leaving both blank."],
+            finalAnswer:
+              "Prioritise the easier/shorter question, write brief but structured answers to both, and reserve 2 minutes to check — never leave blanks.",
+            commonErrors: [
+              "Starting the hardest question first and leaving both blank.",
+            ],
           },
         },
       ],
@@ -848,7 +1663,8 @@ export const lesson93: Lesson = {
     {
       id: "cile-u9-integrated-notes",
       title: "Integrated skills and exam strategy — revision notes",
-      summary: "Combining the four skills, register matching, source use and exam technique.",
+      summary:
+        "Combining the four skills, register matching, source use and exam technique.",
       sections: [
         {
           heading: "Integration",

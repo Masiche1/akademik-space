@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson112: Lesson = {
   id: "cial-m-u1-lesson-1-2",
@@ -48,6 +49,33 @@ export const lesson112: Lesson = {
           {
             heading: "Checking inverses",
             body: "$f^{-1}$ exists only for one-to-one functions. Check with $ff^{-1}(x) = f^{-1}f(x) = x$, and note that $y = f(x)$ and $y = f^{-1}(x)$ are reflections in the line $y = x$.",
+            figure: graphFigure({
+              x: [-3, 7],
+              y: [-6, 14],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 3, b: -2 },
+                  label: "$f(x)=3x-2$",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 1 / 3, b: 2 / 3 },
+                  label: "$f^{-1}(x)=\\frac{x+2}{3}$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [-3, -3],
+                    [7, 7],
+                  ],
+                  dashed: true,
+                  label: "$y=x$",
+                },
+              ],
+              caption:
+                "$y=f(x)$ and $y=f^{-1}(x)$ are mirror images in the line $y=x$.",
+            }),
           },
         ],
         keyFormulas: [
@@ -65,6 +93,32 @@ export const lesson112: Lesson = {
           problem: "Find $f^{-1}(x)$ for $f(x) = \\dfrac{2x+1}{3}$.",
           solution:
             "$x = \\dfrac{2y+1}{3} \\Rightarrow 3x = 2y + 1 \\Rightarrow y = \\dfrac{3x - 1}{2}$. So $f^{-1}(x) = \\dfrac{3x-1}{2}$.",
+          figure: graphFigure({
+            x: [-4, 6],
+            y: [-5, 10],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2 / 3, b: 1 / 3 },
+                label: "$f(x)=\\frac{2x+1}{3}$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3 / 2, b: -1 / 2 },
+                label: "$f^{-1}(x)=\\frac{3x-1}{2}$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-4, -4],
+                  [6, 6],
+                ],
+                dashed: true,
+                label: "$y=x$",
+              },
+            ],
+            caption: "Function and inverse are reflections in $y=x$.",
+          }),
         },
       },
       questions: [
@@ -356,14 +410,17 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$x = 4y - 3 \\Rightarrow 4y = x + 3 \\Rightarrow y = \\frac{x+3}{4}$.",
+                reasoning:
+                  "$x = 4y - 3 \\Rightarrow 4y = x + 3 \\Rightarrow y = \\frac{x+3}{4}$.",
                 working: "y = \\frac{x+3}{4}",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "**(d)** $\\dfrac{x + 3}{4}$",
-            commonErrors: ["Writing $\\frac{x-3}{4}$ — must add 3, not subtract."],
+            commonErrors: [
+              "Writing $\\frac{x-3}{4}$ — must add 3, not subtract.",
+            ],
           },
         },
         {
@@ -398,7 +455,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "**(b)** $(x + 1)^2$",
-            commonErrors: ["Choosing $x^2 + 1$ which is $gf(x)$ — order matters."],
+            commonErrors: [
+              "Choosing $x^2 + 1$ which is $gf(x)$ — order matters.",
+            ],
           },
         },
         {
@@ -433,7 +492,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "$2$",
-            commonErrors: ["Computing $f(7) = 17$ instead of solving $f(x) = 7$."],
+            commonErrors: [
+              "Computing $f(7) = 17$ instead of solving $f(x) = 7$.",
+            ],
           },
         },
         {
@@ -471,7 +532,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "$f^{-1}(x) = \\dfrac{x - 2}{5}$",
-            commonErrors: ["Writing $\\frac{x+2}{5}$ — sign error when rearranging."],
+            commonErrors: [
+              "Writing $\\frac{x+2}{5}$ — sign error when rearranging.",
+            ],
           },
         },
         {
@@ -485,7 +548,8 @@ export const lesson112: Lesson = {
               {
                 kind: "law",
                 name: "Inverse method",
-                statement: "Swap $x$ and $y$, clear the fraction, make $y$ the subject.",
+                statement:
+                  "Swap $x$ and $y$, clear the fraction, make $y$ the subject.",
               },
             ],
             steps: [
@@ -515,7 +579,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "$f^{-1}(x) = \\dfrac{3x + 1}{2}$",
-            commonErrors: ["Forgetting to swap $x$ and $y$ before rearranging."],
+            commonErrors: [
+              "Forgetting to swap $x$ and $y$ before rearranging.",
+            ],
           },
         },
         {
@@ -572,7 +638,8 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Solve $\\frac{x}{2} + 1 = 4 \\Rightarrow \\frac{x}{2} = 3$.",
+                reasoning:
+                  "Solve $\\frac{x}{2} + 1 = 4 \\Rightarrow \\frac{x}{2} = 3$.",
                 working: "\\frac{x}{2} = 3",
                 marks: 1,
                 markCode: "M",
@@ -585,7 +652,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "$6$",
-            commonErrors: ["Computing $f(4) = 3$ — inverse evaluation solves $f(x)=k$."],
+            commonErrors: [
+              "Computing $f(4) = 3$ — inverse evaluation solves $f(x)=k$.",
+            ],
           },
         },
         {
@@ -634,31 +703,34 @@ export const lesson112: Lesson = {
               {
                 kind: "definition",
                 name: "Inverse existence",
-                statement:
-                  "An inverse exists only for one-to-one functions.",
+                statement: "An inverse exists only for one-to-one functions.",
               },
             ],
             steps: [
               {
-                reasoning: "On $\\mathbb{R}$: $f(-2) = f(2) = 4$ — two inputs give same output.",
+                reasoning:
+                  "On $\\mathbb{R}$: $f(-2) = f(2) = 4$ — two inputs give same output.",
                 working: "f(-2)=f(2)=4",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Not one-to-one, so $f^{-1}$ does not exist on $\\mathbb{R}$.",
+                reasoning:
+                  "Not one-to-one, so $f^{-1}$ does not exist on $\\mathbb{R}$.",
                 working: "\\text{not one-to-one}",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "For $x \\ge 0$: if $x_1^2 = x_2^2$ then $x_1 = x_2$ (both non-negative).",
+                reasoning:
+                  "For $x \\ge 0$: if $x_1^2 = x_2^2$ then $x_1 = x_2$ (both non-negative).",
                 working: "x_1 = x_2",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "One-to-one on $x \\ge 0$, so inverse exists: $f^{-1}(x) = \\sqrt{x}$.",
+                reasoning:
+                  "One-to-one on $x \\ge 0$, so inverse exists: $f^{-1}(x) = \\sqrt{x}$.",
                 working: "f^{-1}(x)=\\sqrt{x}",
                 marks: 1,
                 markCode: "A",
@@ -780,14 +852,16 @@ export const lesson112: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "$f^{-1}$ reverses $f$: applying $f$ after $f^{-1}$ undoes it.",
+                reasoning:
+                  "$f^{-1}$ reverses $f$: applying $f$ after $f^{-1}$ undoes it.",
                 working: "\\text{reverse}",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "d",
-                reasoning: "So $ff^{-1}(x) = f\\left(\\frac{x+3}{4}\\right) = x$.",
+                reasoning:
+                  "So $ff^{-1}(x) = f\\left(\\frac{x+3}{4}\\right) = x$.",
                 working: "ff^{-1}(x)=x",
                 marks: 1,
                 markCode: "M",
@@ -802,6 +876,77 @@ export const lesson112: Lesson = {
             ],
             finalAnswer:
               "(a) 2x−5 (b) 2x−2 (c) (x+3)/4 (d) f and f⁻¹ undo each other",
+          },
+        },
+        {
+          id: "cial-m-u1-ci-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows $y = f(x)$, $y = f^{-1}(x)$ and $y = x$, where $f(x) = 2x + 1$. Write down the coordinates of the point where the three graphs meet.",
+          figure: graphFigure({
+            x: [-4, 5],
+            y: [-4, 9],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 1 },
+                label: "$f(x)=2x+1$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 0.5, b: -0.5 },
+                label: "$f^{-1}(x)=\\frac{x-1}{2}$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-4, -4],
+                  [5, 5],
+                ],
+                dashed: true,
+                label: "$y=x$",
+              },
+            ],
+            points: [
+              { at: [-1, -1], label: "$(-1,-1)$", labelOffset: [0.7, -0.6] },
+            ],
+            caption:
+              "A function and its inverse always intersect on $y=x$ (when they intersect).",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "x", answer: -1 },
+              { label: "y", answer: -1 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Inverse intersection",
+                statement:
+                  "$y=f(x)$ and $y=f^{-1}(x)$ meet on the line $y=x$; solve $f(x)=x$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the common point from the graph: $(-1,-1)$.",
+                working: "(-1,-1)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $f(-1) = -1$ and $f^{-1}(-1) = -1$.",
+                working: "2(-1)+1=-1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(-1,-1)$",
+            commonErrors: [
+              "Reading the intersection of $f$ and $y=x$ only — must be common to all three.",
+            ],
           },
         },
       ],
@@ -824,6 +969,22 @@ export const lesson112: Lesson = {
           {
             heading: "Sketching $y = |f(x)|$",
             body: "Reflect any part of the graph below the $x$-axis up to above it. $y = |x|$ is a V-shape with vertex at the origin; $y = |x - 2|$ shifts the vertex to $(2, 0)$.",
+            figure: graphFigure({
+              x: [-3, 7],
+              y: [-1, 6],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "abs", a: 1, b: 1, c: -2 },
+                  label: "$y=|x-2|$",
+                },
+              ],
+              points: [
+                { at: [2, 0], label: "$(2,0)$", labelOffset: [0.6, -0.6] },
+              ],
+              caption:
+                "$y=|x-2|$ is $y=x-2$ reflected above the $x$-axis where negative.",
+            }),
           },
         ],
         keyFormulas: [
@@ -836,6 +997,32 @@ export const lesson112: Lesson = {
         workedExample: {
           problem: "Solve $|x - 3| < 2$.",
           solution: "$-2 < x - 3 < 2 \\Rightarrow 1 < x < 5$.",
+          figure: graphFigure({
+            x: [-1, 7],
+            y: [-1, 5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "abs", a: 1, b: 1, c: -3 },
+                label: "$y=|x-3|$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-1, 2],
+                  [7, 2],
+                ],
+                dashed: true,
+                label: "$y=2$",
+              },
+            ],
+            points: [
+              { at: [1, 2], label: "$(1,2)$", labelOffset: [-1.6, 0.3] },
+              { at: [5, 2], label: "$(5,2)$", labelOffset: [0.6, 0.3] },
+            ],
+            caption:
+              "$|x-3|<2$ where the V-shape dips below $y=2$: between $x=1$ and $x=5$.",
+          }),
         },
       },
       questions: [
@@ -1130,7 +1317,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "$x = 7$ or $x = -3$",
-            commonErrors: ["Writing $x - 2 = 5$ only — missing the negative branch."],
+            commonErrors: [
+              "Writing $x - 2 = 5$ only — missing the negative branch.",
+            ],
           },
         },
         {
@@ -1197,7 +1386,8 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$3x = 6 \\Rightarrow x = 2$; $3x = -2 \\Rightarrow x = -\\frac{2}{3}$.",
+                reasoning:
+                  "$3x = 6 \\Rightarrow x = 2$; $3x = -2 \\Rightarrow x = -\\frac{2}{3}$.",
                 working: "x = 2,\\ x = -\\frac{2}{3}",
                 marks: 1,
                 markCode: "M",
@@ -1210,7 +1400,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "$x = 2$ or $x = -\\dfrac{2}{3}$",
-            commonErrors: ["Dividing only the positive branch — must solve both."],
+            commonErrors: [
+              "Dividing only the positive branch — must solve both.",
+            ],
           },
         },
         {
@@ -1235,7 +1427,8 @@ export const lesson112: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$2x = 4 \\Rightarrow x = 2$; $2x = -2 \\Rightarrow x = -1$.",
+                reasoning:
+                  "$2x = 4 \\Rightarrow x = 2$; $2x = -2 \\Rightarrow x = -1$.",
                 working: "x = 2,\\ x = -1",
                 marks: 1,
                 markCode: "M",
@@ -1292,7 +1485,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "$x < 1$ or $x > 3$",
-            commonErrors: ["Writing $1 < x < 3$ — that is the complement (for $<$)."],
+            commonErrors: [
+              "Writing $1 < x < 3$ — that is the complement (for $<$).",
+            ],
           },
         },
         {
@@ -1320,7 +1515,8 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$|x + 3| = |x - (-3)|$ and $-1$ gives vertex $(-3, -1)$.",
+                reasoning:
+                  "$|x + 3| = |x - (-3)|$ and $-1$ gives vertex $(-3, -1)$.",
                 working: "(-3,-1)",
                 marks: 1,
                 markCode: "M",
@@ -1401,7 +1597,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "**(a)** $x = 3$",
-            commonErrors: ["Writing $x = \\pm 3$ — modulus equals zero gives one solution."],
+            commonErrors: [
+              "Writing $x = \\pm 3$ — modulus equals zero gives one solution.",
+            ],
           },
         },
         {
@@ -1429,7 +1627,8 @@ export const lesson112: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$x - 1 > 2$ or $x - 1 < -2 \\Rightarrow x > 3$ or $x < -1$.",
+                reasoning:
+                  "$x - 1 > 2$ or $x - 1 < -2 \\Rightarrow x > 3$ or $x < -1$.",
                 working: "x<-1 \\text{ or } x>3",
                 marks: 1,
                 markCode: "M",
@@ -1450,24 +1649,28 @@ export const lesson112: Lesson = {
               {
                 kind: "law",
                 name: "Modulus equation cases",
-                statement: "Split into cases at the vertex and check each solution.",
+                statement:
+                  "Split into cases at the vertex and check each solution.",
               },
             ],
             steps: [
               {
-                reasoning: "Case $x \\ge 2$: $x - 2 = 2x \\Rightarrow x = -2$ — rejected (not $\\ge 2$).",
+                reasoning:
+                  "Case $x \\ge 2$: $x - 2 = 2x \\Rightarrow x = -2$ — rejected (not $\\ge 2$).",
                 working: "x=-2 \\text{ rejected}",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Case $x < 2$: $2 - x = 2x \\Rightarrow 3x = 2 \\Rightarrow x = \\frac{2}{3}$.",
+                reasoning:
+                  "Case $x < 2$: $2 - x = 2x \\Rightarrow 3x = 2 \\Rightarrow x = \\frac{2}{3}$.",
                 working: "x = \\frac{2}{3}",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$\\frac{2}{3} < 2$ — valid; check: $|\\frac{2}{3} - 2| = \\frac{4}{3} = 2 \\times \\frac{2}{3}$.",
+                reasoning:
+                  "$\\frac{2}{3} < 2$ — valid; check: $|\\frac{2}{3} - 2| = \\frac{4}{3} = 2 \\times \\frac{2}{3}$.",
                 working: "\\frac{4}{3} = \\frac{4}{3}",
                 marks: 1,
                 markCode: "M",
@@ -1480,7 +1683,9 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "$x = \\dfrac{2}{3}$",
-            commonErrors: ["Keeping $x = -2$ without checking the case condition."],
+            commonErrors: [
+              "Keeping $x = -2$ without checking the case condition.",
+            ],
           },
         },
         {
@@ -1538,7 +1743,12 @@ export const lesson112: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { part: "b", reasoning: "Both correct.", marks: 1, markCode: "A" },
+              {
+                part: "b",
+                reasoning: "Both correct.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "c",
                 reasoning: "$-2 < x - 1 < 2$.",
@@ -1561,7 +1771,8 @@ export const lesson112: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "$|x + 2| = |x - (-2)|$ gives $h = -2$; $+1$ gives $k = 1$.",
+                reasoning:
+                  "$|x + 2| = |x - (-2)|$ gives $h = -2$; $+1$ gives $k = 1$.",
                 working: "h=-2,\\ k=1",
                 marks: 1,
                 markCode: "M",
@@ -1581,6 +1792,80 @@ export const lesson112: Lesson = {
               },
             ],
             finalAnswer: "(a) ±4 (b) 4,−1 (c) −1<x<3 (d) vertex (−2,1)",
+          },
+        },
+        {
+          id: "cial-m-u1-mo-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows $y = |x - 2|$ together with the line $y = 3$. Use the graph to solve $|x - 2| = 3$.",
+          figure: graphFigure({
+            x: [-3, 7],
+            y: [-1, 6],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "abs", a: 1, b: 1, c: -2 },
+                label: "$y=|x-2|$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [-3, 3],
+                  [7, 3],
+                ],
+                dashed: true,
+                label: "$y=3$",
+              },
+            ],
+            points: [
+              { at: [-1, 3], label: "$(-1,3)$", labelOffset: [-1.8, 0.3] },
+              { at: [5, 3], label: "$(5,3)$", labelOffset: [0.6, 0.3] },
+            ],
+            caption: "Intersections of $y=|x-2|$ and $y=3$ give the solutions.",
+          }),
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x_1", answer: 5 },
+              { label: "x_2", answer: -1 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Modulus equation",
+                statement: "$|x-2|=3$ splits into $x-2=3$ or $x-2=-3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the intersection $x$-coordinates: $x=-1$ and $x=5$.",
+                working: "x=-1,\\ x=5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $|-1-2|=3$ and $|5-2|=3$.",
+                working: "|-3|=3,\\ |3|=3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Both solutions found — modulus equations have two answers.",
+                working: "x=5\\ \\text{or}\\ x=-1",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "$x=5$ or $x=-1$",
+            commonErrors: [
+              "Giving only $x=5$ — must consider both branches of the V-shape.",
+            ],
           },
         },
       ],

@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "bio9-u4-lesson-4-3",
@@ -61,14 +66,62 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Population growth curves",
+            figure: graphFigure({
+              x: [0, 10],
+              y: [0, 12],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [2, 2.5],
+                    [4, 5],
+                    [6, 8],
+                    [8, 10.5],
+                    [10, 12],
+                  ],
+                  label: "J-shaped (unlimited)",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 1],
+                    [2, 2.5],
+                    [4, 5],
+                    [6, 7],
+                    [8, 8],
+                    [10, 8],
+                  ],
+                  label: "S-shaped (logistic, carrying capacity)",
+                },
+              ],
+              caption: "Exponential (J) growth versus logistic (S) growth limited by carrying capacity",
+            }),
             body: "A population grows when births plus immigration exceed deaths plus emigration.\n\n- **Exponential growth** (J-shaped curve): with unlimited food and space, the population grows by a constant percentage each period, so it speeds up. This does not last long.\n- **Logistic growth** (S-shaped curve): growth is fast at first, then slows as resources become scarce, and the population levels off near the **carrying capacity** ($K$).\n\nThe carrying capacity is not fixed. It rises if food increases and falls with drought, disease or habitat loss. Populations can overshoot $K$ for a short time and then crash.",
           },
           {
             heading: "Limiting factors",
+            figure: acctTable(
+              ["Type", "Examples", "Effect"],
+              [
+                ["Density-dependent", "Food, disease, competition, waste", "Stronger as population grows"],
+                ["Density-independent", "Floods, fires, storms, drought", "Act regardless of population size"],
+              ],
+              { caption: "Limiting factors that control population size" },
+            ),
             body: "**Density-dependent** factors become stronger as the population gets denser: competition for food, predation, parasites and disease. **Density-independent** factors affect a population regardless of its size: fires, floods, severe weather and pollution events.\n\nPopulation growth rate for a period is $\\dfrac{\\text{change in population}}{\\text{time}}$, and percent growth is $\\dfrac{\\text{change}}{\\text{starting population}}\\times100$.",
           },
           {
             heading: "Biodiversity",
+            figure: acctTable(
+              ["Level", "What it measures"],
+              [
+                ["Genetic diversity", "Variation of alleles within a species"],
+                ["Species diversity", "Number and abundance of species"],
+                ["Ecosystem diversity", "Range of habitats in an area"],
+              ],
+              { caption: "The three levels of biodiversity" },
+            ),
             body: "**Biodiversity** includes **species richness** (the number of different species), the relative abundance of each, and genetic diversity. High biodiversity makes ecosystems more **resilient**: if one species declines, others can fill its role, and diverse populations are more likely to include individuals able to survive a disturbance such as disease or climate change.\n\nSimpson's diversity index compares sites: $D=1-\\dfrac{\\sum n(n-1)}{N(N-1)}$, where $n$ is the number of individuals of each species and $N$ is the total number. A value closer to 1 means higher diversity.",
           },
         ],
@@ -91,6 +144,16 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "A deer population is 400 in year 1 and 460 in year 2. Calculate the percent growth, and predict what will happen if the carrying capacity is 600.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Population year 1", "400"],
+              ["Population year 2", "460"],
+              ["Change", "60"],
+              ["Carrying capacity", "600"],
+            ],
+            { caption: "Population growth toward carrying capacity" },
+          ),
           solution:
             "Change $=460-400=60$. Percent growth $=\\dfrac{60}{400}\\times100=15\\%$. As the population nears 600, food competition and disease increase, so growth slows and the population levels off near 600 in a logistic (S-shaped) pattern.",
         },
@@ -388,14 +451,42 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Human impacts",
+            figure: processFigure(
+              [
+                { title: "Habitat loss", subtitle: "Deforestation, development", icon: "x-circle" },
+                { title: "Overexploitation", subtitle: "Overfishing, hunting", icon: "zap" },
+                { title: "Pollution", subtitle: "Chemicals, plastics, noise", icon: "flask" },
+                { title: "Climate change", subtitle: "Shifting habitats and seasons", icon: "globe" },
+                { title: "Biodiversity loss", subtitle: "Species decline and extinction", icon: "leaf" },
+              ],
+              { caption: "Major human impacts on biodiversity" },
+            ),
             body: "Human activities change ecosystems and are the main drivers of current biodiversity loss. Major causes include:\n\n- **Habitat loss and fragmentation**: clearing forests for farms, roads and cities removes habitat or splits it into small patches, isolating populations and reducing gene flow.\n- **Invasive species**: non-native species can outcompete or prey on natives that have no defenses.\n- **Overharvesting**: hunting or fishing faster than populations can reproduce.\n- **Pollution**: fertilizer runoff causes algal blooms and low oxygen (eutrophication); toxins can build up in food chains (biomagnification).\n- **Climate change**: warming shifts ranges and timing, and ocean absorption of carbon dioxide causes acidification.\n\nLosing a species can affect others through food webs, and lower genetic diversity makes a population less able to adapt.",
           },
           {
             heading: "Designing and evaluating solutions",
+            figure: processFigure(
+              [
+                { title: "Identify the problem", subtitle: "What is being harmed and why", icon: "book-open" },
+                { title: "Research options", subtitle: "Possible solutions and evidence", icon: "microscope" },
+                { title: "Set criteria", subtitle: "What a good solution must achieve", icon: "check-circle" },
+                { title: "Evaluate", subtitle: "Test against criteria and constraints", icon: "calculator" },
+              ],
+              { caption: "A structured approach to designing solutions" },
+            ),
             body: "To design a solution, define the problem, set **criteria** (what the solution must achieve, such as cost, effectiveness, fairness) and **constraints** (limits such as budget, time, laws). Then compare options and consider **trade-offs**.\n\nExamples:\n- **Wildlife corridors** (bridges or tunnels) reconnect fragments and restore gene flow, but cost money and need land.\n- **Protected areas and sustainable harvest quotas** let populations recover but may limit local livelihoods.\n- **Reducing fertilizer use or planting buffer strips** cuts runoff but can reduce crop yield or require farmer incentives.\n- **Captive breeding and seed banks** protect species and genetic diversity, but do not restore wild habitat.\n\nA good solution is tested, monitored with data and adjusted.",
           },
           {
             heading: "Scoring options with a decision matrix",
+            figure: acctTable(
+              ["Option", "Criterion 1 score", "Criterion 2 score", "Total"],
+              [
+                ["Option A", "4", "3", "7"],
+                ["Option B", "2", "5", "7"],
+                ["Option C", "5", "2", "7"],
+              ],
+              { caption: "A decision matrix scores each option against the criteria" },
+            ),
             body: "A decision matrix scores each option against each criterion (for example 1 to 5), weights the criteria by importance, and adds the weighted scores. For example, with weights effectiveness $\\times3$ and cost $\\times2$, an option scoring 4 for effectiveness and 2 for cost has a total of $4\\times3+2\\times2=16$. Always justify scores with evidence and discuss limits of the scoring.",
           },
         ],
@@ -418,6 +509,16 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "A road splits a forest and a salamander population is isolated in each part. Suggest a solution and a trade-off.",
+          figure: acctTable(
+            ["Element", "Detail"],
+            [
+              ["Problem", "Habitat fragmentation stops gene flow"],
+              ["Solution", "Wildlife corridor / tunnels under the road"],
+              ["Criterion", "Restores gene flow and genetic diversity"],
+              ["Constraint", "Construction cost; needs monitoring"],
+            ],
+            { caption: "Designing a solution: criterion versus constraint" },
+          ),
           solution:
             "Build tunnels under the road (a wildlife corridor) so salamanders can cross and gene flow resumes, maintaining genetic diversity. The trade-off is the construction cost and the need to monitor the tunnels to confirm they are being used.",
         },
@@ -679,6 +780,69 @@ export const lesson43: Lesson = {
             ],
             examinerNote:
               "(a) Allow ecf. (c) and (d) Accept any reasonable, justified solution that addresses fragmentation or hunting.",
+          },
+        },
+        {
+          id: "bio9-u4-human-impact-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows the number of plant species found in forest fragments of different sizes.\n\nUsing the figure, calculate the percentage increase in species richness from the smallest fragment to the largest fragment.",
+          figure: acctTable(
+            ["Fragment area (km2)", "Plant species found"],
+            [
+              ["10", "12"],
+              ["50", "25"],
+              ["200", "40"],
+            ],
+            { caption: "Species richness increases with fragment area" },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "Percent increase",
+                answer: 233,
+                unit: "%",
+                tolerance: 1,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Percent change",
+                statement:
+                  "percent change = (new - old) / old x 100%",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the species counts from the figure: 12 in the 10 km2 fragment and 40 in the 200 km2 fragment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Find the difference in species richness.",
+                working: "40-12=28",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Divide by the original value and convert to a percentage.",
+                working: "\\frac{28}{12}\\times100=233\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "233%",
+            commonErrors: [
+              "Dividing by 40 instead of 12, giving 70%.",
+              "Giving the difference 28 as a percentage.",
+            ],
+            examinerNote: "M1 correct values. M1 28. A1 233 (accept 233.3 or 233%).",
           },
         },
       ],

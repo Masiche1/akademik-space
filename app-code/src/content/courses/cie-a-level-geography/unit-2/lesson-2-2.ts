@@ -246,9 +246,20 @@ export const lesson522: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "DTM stage 2", statement: "Death rates fall while birth rates remain high." },
+              {
+                kind: "definition",
+                name: "DTM stage 2",
+                statement: "Death rates fall while birth rates remain high.",
+              },
             ],
-            steps: [{ reasoning: "Improved sanitation and medicine reduce mortality first.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Improved sanitation and medicine reduce mortality first.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Death rate",
           },
         },
@@ -266,11 +277,26 @@ export const lesson522: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Natural increase", statement: "Birth rate minus death rate gives natural increase." },
+              {
+                kind: "skill",
+                name: "Natural increase",
+                statement:
+                  "Birth rate minus death rate gives natural increase.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "25 - 10 = 15 per 1000.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "15 / 1000 x 100000 = 1500 people.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "25 - 10 = 15 per 1000.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "15 / 1000 x 100000 = 1500 people.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 15 per 1000; b) 1500 people",
             commonErrors: ["Adding birth and death rates."],
@@ -293,9 +319,20 @@ export const lesson522: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Internal migration", statement: "Movement within a country." },
+              {
+                kind: "definition",
+                name: "Internal migration",
+                statement: "Movement within a country.",
+              },
             ],
-            steps: [{ reasoning: "Internal migration does not cross a national border.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Internal migration does not cross a national border.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Within the same country",
           },
         },
@@ -307,14 +344,35 @@ export const lesson522: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Push-pull migration", statement: "Migration reflects conditions at origin and opportunities at destination." },
+              {
+                kind: "principle",
+                name: "Push-pull migration",
+                statement:
+                  "Migration reflects conditions at origin and opportunities at destination.",
+              },
             ],
             steps: [
-              { reasoning: "Rural push factors include poverty, unemployment and poor services.", marks: 1, markCode: "M" },
-              { reasoning: "Urban pull factors include jobs, higher wages and services.", marks: 1, markCode: "M" },
-              { reasoning: "The balance of factors determines the volume and direction of migration.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Rural push factors include poverty, unemployment and poor services.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Urban pull factors include jobs, higher wages and services.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The balance of factors determines the volume and direction of migration.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Rural disadvantages push people while urban opportunities pull them, driving rural-urban migration.",
+            finalAnswer:
+              "Rural disadvantages push people while urban opportunities pull them, driving rural-urban migration.",
             commonErrors: ["Listing factors without explaining interaction."],
           },
         },
@@ -327,7 +385,10 @@ export const lesson522: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A rise in birth rate" },
-              { id: "b", text: "The emigration of skilled and educated workers" },
+              {
+                id: "b",
+                text: "The emigration of skilled and educated workers",
+              },
               { id: "c", text: "A type of refugee camp" },
               { id: "d", text: "Movement from city to countryside" },
             ],
@@ -335,9 +396,20 @@ export const lesson522: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Brain drain", statement: "Loss of skilled labour through emigration." },
+              {
+                kind: "definition",
+                name: "Brain drain",
+                statement: "Loss of skilled labour through emigration.",
+              },
             ],
-            steps: [{ reasoning: "Brain drain reduces the skilled workforce in the origin country.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Brain drain reduces the skilled workforce in the origin country.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Emigration of skilled workers.",
           },
         },
@@ -355,11 +427,25 @@ export const lesson522: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Net migration", statement: "Net migration = immigration minus emigration." },
+              {
+                kind: "skill",
+                name: "Net migration",
+                statement: "Net migration = immigration minus emigration.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "120000 - 80000 = 40000 people.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "40000 / 2000000 x 100 = 2%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "120000 - 80000 = 40000 people.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "40000 / 2000000 x 100 = 2%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 40000; b) 2%",
             commonErrors: ["Adding immigration and emigration."],
@@ -373,15 +459,41 @@ export const lesson522: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Migration impacts", statement: "Migration creates both losses and gains for origin countries." },
+              {
+                kind: "skill",
+                name: "Migration impacts",
+                statement:
+                  "Migration creates both losses and gains for origin countries.",
+              },
             ],
             steps: [
-              { reasoning: "Losses include reduced labour supply and brain drain.", marks: 1, markCode: "M" },
-              { reasoning: "Gains include remittances and skills/knowledge returned by migrants.", marks: 1, markCode: "M" },
-              { reasoning: "Effects vary by migrant skill, destination and duration.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion weighs net benefits against structural losses.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Losses include reduced labour supply and brain drain.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Gains include remittances and skills/knowledge returned by migrants.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Effects vary by migrant skill, destination and duration.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion weighs net benefits against structural losses.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Migration can relieve unemployment and provide remittances but may drain skilled workers; net impact is context-dependent.",
+            finalAnswer:
+              "Migration can relieve unemployment and provide remittances but may drain skilled workers; net impact is context-dependent.",
             commonErrors: ["One-sided impact assessment."],
           },
         },
@@ -396,15 +508,29 @@ export const lesson522: Lesson = {
               { id: "a", text: "Always travelling by air" },
               { id: "b", text: "Having no family" },
               { id: "c", text: "Moving only within one country" },
-              { id: "d", text: "Fleeing persecution or conflict rather than mainly seeking work" },
+              {
+                id: "d",
+                text: "Fleeing persecution or conflict rather than mainly seeking work",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Refugee", statement: "A person fleeing persecution, war or serious harm." },
+              {
+                kind: "definition",
+                name: "Refugee",
+                statement: "A person fleeing persecution, war or serious harm.",
+              },
             ],
-            steps: [{ reasoning: "Refugee status relates to forced displacement and protection needs.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning:
+                  "Refugee status relates to forced displacement and protection needs.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Forced flight from persecution or conflict.",
           },
         },
@@ -422,14 +548,31 @@ export const lesson522: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Remittances", statement: "Divide total remittances by migrants, then by GDP for percentage." },
+              {
+                kind: "skill",
+                name: "Remittances",
+                statement:
+                  "Divide total remittances by migrants, then by GDP for percentage.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "300000000 / 200000 = 1500 USD.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "300000000 / 6000000000 x 100 = 5%.", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "300000000 / 200000 = 1500 USD.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "300000000 / 6000000000 x 100 = 5%.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "a) 1500 USD; b) 5%",
-            commonErrors: ["Using GDP rather than migrants for the first calculation."],
+            commonErrors: [
+              "Using GDP rather than migrants for the first calculation.",
+            ],
           },
         },
         {
@@ -449,9 +592,20 @@ export const lesson522: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "DTM stage 5", statement: "Low birth and death rates can produce natural decrease." },
+              {
+                kind: "definition",
+                name: "DTM stage 5",
+                statement:
+                  "Low birth and death rates can produce natural decrease.",
+              },
             ],
-            steps: [{ reasoning: "When deaths exceed births, population falls.", marks: 1, markCode: "M" }],
+            steps: [
+              {
+                reasoning: "When deaths exceed births, population falls.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
             finalAnswer: "Decline through natural decrease.",
           },
         },
@@ -463,17 +617,50 @@ export const lesson522: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Migration policy", statement: "Policy affects who moves, who benefits and how labour markets adjust." },
+              {
+                kind: "principle",
+                name: "Migration policy",
+                statement:
+                  "Policy affects who moves, who benefits and how labour markets adjust.",
+              },
             ],
             steps: [
-              { reasoning: "Skilled migration can transfer knowledge and remittances.", marks: 1, markCode: "M" },
-              { reasoning: "Restricting movement may protect local workers but reduce opportunities.", marks: 1, markCode: "M" },
-              { reasoning: "Destination countries may gain labour but face integration pressures.", marks: 1, markCode: "A" },
-              { reasoning: "Sending countries may lose workers despite remittance gains.", marks: 1, markCode: "A" },
-              { reasoning: "A justified conclusion recognises trade-offs rather than a universal answer.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Skilled migration can transfer knowledge and remittances.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Restricting movement may protect local workers but reduce opportunities.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Destination countries may gain labour but face integration pressures.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Sending countries may lose workers despite remittance gains.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "A justified conclusion recognises trade-offs rather than a universal answer.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Migration policy can redistribute benefits but also create losses; effectiveness depends on context and design.",
-            commonErrors: ["Assuming more migration always reduces inequality."],
+            finalAnswer:
+              "Migration policy can redistribute benefits but also create losses; effectiveness depends on context and design.",
+            commonErrors: [
+              "Assuming more migration always reduces inequality.",
+            ],
           },
         },
         {
@@ -484,14 +671,35 @@ export const lesson522: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Cultural diversity", statement: "Migrants introduce languages, traditions, foods and social practices." },
+              {
+                kind: "principle",
+                name: "Cultural diversity",
+                statement:
+                  "Migrants introduce languages, traditions, foods and social practices.",
+              },
             ],
             steps: [
-              { reasoning: "Migrants bring languages, religions and cultural traditions.", marks: 1, markCode: "M" },
-              { reasoning: "Contact between groups can create new cultural expressions and tolerance.", marks: 1, markCode: "M" },
-              { reasoning: "This diversity may also generate tension if integration is poorly managed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Migrants bring languages, religions and cultural traditions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Contact between groups can create new cultural expressions and tolerance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This diversity may also generate tension if integration is poorly managed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Migrants introduce new languages, traditions and practices; interaction can enrich or challenge society.",
+            finalAnswer:
+              "Migrants introduce new languages, traditions and practices; interaction can enrich or challenge society.",
             commonErrors: ["Mentioning only economic effects."],
           },
         },

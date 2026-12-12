@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson42: Lesson = {
   id: "cipum-u4-lesson-4-2",
@@ -46,14 +47,84 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Forming differential equations",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Modelling rates",
+                  columns: [
+                    "Process",
+                    "Differential equation",
+                    "Solution type",
+                  ],
+                  rows: [
+                    ["Population", "$\\frac{dP}{dt}=kP$", "$P=Ae^{kt}$"],
+                    [
+                      "Radioactive decay",
+                      "$\\frac{dN}{dt}=-\\lambda N$",
+                      "$N=N_0e^{-\\lambda t}$",
+                    ],
+                    [
+                      "Cooling",
+                      "$\\frac{dT}{dt}=-k(T-T_e)$",
+                      "$T=T_e+Ae^{-kt}$",
+                    ],
+                  ],
+                },
+              ],
+            },
             body: "Rates of change give differential equations: population growth dP/dt = kP, cooling dT/dt = −k(T − T_env), Newton's law. Eliminate parameters from a general solution by differentiating — e.g. y = Aeˣ + Be⁻ˣ has two arbitrary constants, so differentiate twice and eliminate A, B to get y'' = y.",
           },
           {
             heading: "Separation of variables",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Separation steps for $\\frac{dy}{dx}=xy$",
+                  columns: ["Step", "Working"],
+                  rows: [
+                    ["Separate", "$\\frac{dy}{y}=x\\,dx$"],
+                    ["Integrate", "$\\ln|y|=\\frac{x^2}{2}+C$"],
+                    ["Solve", "$y=Ae^{x^2/2}$"],
+                  ],
+                },
+              ],
+            },
             body: "For dy/dx = f(x)g(y): rearrange to dy/g(y) = f(x)dx, integrate both sides. Always include +C, then apply the initial/boundary condition to find it. Example: dy/dx = xy → ln|y| = x²/2 + C → y = Ae^(x²/2).",
           },
           {
             heading: "Exponential models",
+            figure: graphFigure({
+              x: [0, 5],
+              y: [0, 20],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 10],
+                    [1, 8.2],
+                    [2, 6.7],
+                    [3, 5.5],
+                    [4, 4.5],
+                    [5, 3.7],
+                  ],
+                  label: "$N=N_0e^{-\\lambda t}$ decay",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 10],
+                    [5, 10],
+                  ],
+                  label: "equilibrium $T_e$",
+                  dashed: true,
+                },
+              ],
+              caption: "Decay approaches equilibrium exponentially.",
+            }),
             body: "Many natural processes give dy/dt = ky → y = Aeᵏᵗ. Radioactive decay: dN/dt = −λN → N = N₀e⁻λᵗ. Newton's cooling: dT/dt = −k(T − T_env) → T = T_env + Ae⁻ᵏᵗ. The structure of the solution reveals the underlying rate constant.",
           },
         ],
@@ -72,9 +143,121 @@ export const lesson42: Lesson = {
           problem: "Solve $\\frac{dy}{dx} = 2xy$ with $y(0) = 3$.",
           solution:
             "$\\frac{dy}{y} = 2x\\,dx \\Rightarrow \\ln|y| = x^2 + C \\Rightarrow y = Ae^{x^2}$. At $x=0$, $y=3$: $A = 3$, so $y = 3e^{x^2}$.",
+          figure: graphFigure({
+            x: [-2, 2],
+            y: [0, 55],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-2, 54.6],
+                  [-1, 8.2],
+                  [0, 3],
+                  [1, 8.2],
+                  [2, 54.6],
+                ],
+                label: "$y=3e^{x^2}$",
+              },
+            ],
+            points: [{ at: [0, 3], label: "$y(0)=3$" }],
+            caption: "Solution curve through $(0,3)$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u4-de-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "Solve the differential equation $\\frac{dy}{dx} = \\frac{y}{x}$ for $x>0$, given that $y=4$ when $x=2$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Separation steps",
+                columns: ["Step", "Working"],
+                rows: [
+                  ["Separate", "$\\frac{dy}{y}=\\frac{dx}{x}$"],
+                  ["Integrate", "$\\ln y=\\ln x+C$"],
+                  ["Condition", "$4=2A$"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Separation",
+                statement: "$\\frac{dy}{y}=\\frac{dx}{x}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\ln y=\\ln x+C \\Rightarrow y=Ax$; $4=2A \\Rightarrow A=2$.",
+                marks: 2,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $y=2x$.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$y=2x$",
+          },
+        },
+        {
+          id: "cipum-u4-de-q18",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A radioactive substance decays with $\\frac{dN}{dt}=-0.05N$. Initially there are 200 g. Find the amount remaining after 10 years.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Decay model",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["$N_0$", "$200$ g"],
+                  ["$\\lambda$", "$0.05$"],
+                  ["$N(t)$", "$200e^{-0.05t}$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$N(10)$ (g)", answer: 121.2, tolerance: 0.1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Exponential decay",
+                statement: "$N=N_0e^{-\\lambda t}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$N=200e^{-0.05t}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$N(10)=200e^{-0.5}\\approx121.2$ g.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $\\approx121$ g.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\approx121$ g",
+          },
+        },
         {
           id: "cipum-u4-de-q1",
           difficulty: "foundation",
@@ -297,7 +480,8 @@ export const lesson42: Lesson = {
               {
                 kind: "technique",
                 name: "Integration with IC",
-                statement: "Integrate, include +C, then apply the initial condition.",
+                statement:
+                  "Integrate, include +C, then apply the initial condition.",
               },
             ],
             steps: [
@@ -391,9 +575,7 @@ export const lesson42: Lesson = {
           stem: "A quantity satisfies $\\frac{dN}{dt} = -0.2N$ with $N(0) = 500$. Find $N$ when $t = 10$.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 67.7, tolerance: 0.05 },
-            ],
+            parts: [{ label: "a", answer: 67.7, tolerance: 0.05 }],
           },
           markscheme: {
             principles: [
@@ -415,7 +597,8 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$e^{-2} \\approx 0.1353 \\Rightarrow N \\approx 67.7$.",
+                reasoning:
+                  "$e^{-2} \\approx 0.1353 \\Rightarrow N \\approx 67.7$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -574,9 +757,7 @@ export const lesson42: Lesson = {
           stem: "A population satisfies $\\frac{dP}{dt} = 0.05P$ with $P(0) = 1000$. Find the time at which $P = 2000$.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 13.86, tolerance: 0.01 },
-            ],
+            parts: [{ label: "a", answer: 13.86, tolerance: 0.01 }],
           },
           markscheme: {
             principles: [
@@ -617,7 +798,8 @@ export const lesson42: Lesson = {
               {
                 kind: "technique",
                 name: "Integration with IC",
-                statement: "Integrate, include +C, then apply the initial condition.",
+                statement:
+                  "Integrate, include +C, then apply the initial condition.",
               },
             ],
             steps: [
@@ -633,7 +815,8 @@ export const lesson42: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$y(3) = \\ln 4 + 2 \\approx 1.386 + 2 \\approx 3.39$.",
+                reasoning:
+                  "$y(3) = \\ln 4 + 2 \\approx 1.386 + 2 \\approx 3.39$.",
                 marks: 1,
                 markCode: "A",
               },

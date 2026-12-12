@@ -37,6 +37,27 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore exact fractions and decimals as part of number theory and bidmas. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Fraction–decimal pairs",
+                  columns: ["Fraction", "Decimal"],
+                  rows: [
+                    ["1/2", "0.5"],
+                    ["1/4", "0.25"],
+                    ["3/4", "0.75"],
+                    ["1/5", "0.2"],
+                    ["2/5", "0.4"],
+                    ["3/5", "0.6"],
+                    ["1/10", "0.1"],
+                    ["3/10", "0.3"],
+                  ],
+                },
+              ],
+              caption:
+                "Some fractions convert exactly to decimals; tenths and quarters are the easiest.",
+            },
           },
           {
             heading: "How to succeed",
@@ -195,6 +216,55 @@ export const lesson53: Lesson = {
             finalAnswer: "16 cm²",
           },
         },
+        {
+          id: "edpm6-u5-l3c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows fraction–decimal pairs. What is 7/10 as a decimal?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fraction–decimal pairs",
+                columns: ["Fraction", "Decimal"],
+                rows: [
+                  ["1/10", "0.1"],
+                  ["3/10", "0.3"],
+                  ["1/5", "0.2"],
+                  ["2/5", "0.4"],
+                ],
+              },
+            ],
+            caption: "Tenths become the first decimal digit.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Decimal", answer: 0.7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Fraction to decimal",
+                statement:
+                  "Tenths: the numerator becomes the tenths digit — 7/10 = 0.7.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The table shows 1/10 = 0.1 and 3/10 = 0.3, so tenths map directly: 7/10 = 0.7.",
+                working: "0.7",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "0.7",
+            commonErrors: [
+              "Answering 0.07 — confusing tenths with hundredths.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -206,6 +276,27 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore exact fractions and decimals as part of number theory and bidmas. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Fraction–decimal pairs",
+                  columns: ["Fraction", "Decimal"],
+                  rows: [
+                    ["1/2", "0.5"],
+                    ["1/4", "0.25"],
+                    ["3/4", "0.75"],
+                    ["1/5", "0.2"],
+                    ["2/5", "0.4"],
+                    ["3/5", "0.6"],
+                    ["1/10", "0.1"],
+                    ["3/10", "0.3"],
+                  ],
+                },
+              ],
+              caption:
+                "Some fractions convert exactly to decimals; tenths and quarters are the easiest.",
+            },
           },
           {
             heading: "How to succeed",
@@ -367,6 +458,59 @@ export const lesson53: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Information is data with meaning/context",
+          },
+        },
+        {
+          id: "edpm6-u5-l3c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows fraction–decimal pairs. Which fraction is equal to 0.4?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fraction–decimal pairs",
+                columns: ["Fraction", "Decimal"],
+                rows: [
+                  ["1/2", "0.5"],
+                  ["1/4", "0.25"],
+                  ["3/4", "0.75"],
+                  ["2/5", "0.4"],
+                  ["3/5", "0.6"],
+                ],
+              },
+            ],
+            caption: "Match the decimal 0.4 to its fraction.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/5" },
+              { id: "b", text: "2/5" },
+              { id: "c", text: "3/5" },
+              { id: "d", text: "1/4" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Decimal to fraction",
+                statement: "0.4 = 4/10 = 2/5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The row with decimal 0.4 shows the fraction 2/5.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 2/5",
+            commonErrors: [
+              "Choosing 4/10 written differently — the table uses simplest form.",
+            ],
           },
         },
       ],

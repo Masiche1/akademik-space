@@ -19,6 +19,18 @@ export const cieIgcsePhysics: Course = {
   framework: "Cambridge International Examinations — Physics 0655",
   description:
     "Cambridge IGCSE Physics (0655): motion, forces, energy, waves, light, electricity and magnetism, radioactivity, thermal physics, states of matter and space.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10, unit11],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+    unit11,
+  ],
   cie: { qualification: "igcse", subject: "physics-0625" },
 };

@@ -1,0 +1,2512 @@
+
+===== [assistant] =====
+# IB Diploma Mathematics – Topic 10: Probability Trees and Tree Diagrams
+
+## Set 1: Foundation
+
+1. A bag contains 4 red balls and 6 blue balls. One ball is selected at random. Draw a probability tree diagram and find the probability of selecting:
+   a) A red ball  
+   b) A blue ball.
+
+2. A fair coin is tossed twice. Draw a tree diagram and find the probability of obtaining:
+   a) Two heads  
+   b) Exactly one head  
+   c) No heads.
+
+3. A box contains 5 green pens and 3 black pens. Two pens are selected with replacement. Find the probability that:
+   a) Both pens are green  
+   b) Both pens are black  
+   c) One pen is green and one is black.
+
+4. A fair die is rolled twice. Find the probability that:
+   a) Both outcomes are even  
+   b) Both outcomes are odd  
+   c) The first outcome is greater than 3 and the second is less than 4.
+
+5. A bag contains 3 red and 7 yellow counters. A counter is selected, its colour recorded, and it is replaced. A second counter is selected. Find the probability of selecting two counters of the same colour.
+
+6. A student has a probability of 0.7 of passing Mathematics and 0.8 of passing Physics. Assuming the results are independent, find the probability that the student:
+   a) Passes both subjects  
+   b) Fails both subjects  
+   c) Passes exactly one subject.
+
+7. A machine produces an item that is defective with probability 0.04. Two items are selected independently. Find the probability that:
+   a) Both are defective  
+   b) Neither is defective  
+   c) Exactly one is defective.
+
+8. A weather forecast predicts a probability of 0.6 of rain on Saturday and 0.4 of rain on Sunday. Assuming independence, calculate the probability that it rains on both days.
+
+9. A fair coin is tossed three times. Find the probability of obtaining:
+   a) Three heads  
+   b) Exactly two heads  
+   c) At least one tail  
+   d) Three identical outcomes.
+
+10. A bag contains 2 white balls and 5 black balls. Two balls are selected with replacement. Find the probability that the two balls have different colours.
+
+## Set 2: Intermediate – Sampling Without Replacement
+
+11. A bag contains 5 red balls and 4 blue balls. Two balls are selected without replacement. Find the probability that:
+    a) Both are red  
+    b) Both are blue  
+    c) The first is red and the second is blue  
+    d) The two balls have different colours.
+
+12. A box contains 6 green and 4 yellow counters. Two counters are selected without replacement. Draw a tree diagram and find the probability of selecting at least one yellow counter.
+
+13. A class contains 12 boys and 18 girls. Two students are selected at random without replacement. Find the probability that:
+    a) Both are boys  
+    b) Both are girls  
+    c) One is a boy and one is a girl.
+
+14. A bag contains 3 white, 4 black, and 5 red balls. Two balls are selected without replacement. Find the probability that both balls are of the same colour.
+
+15. A box contains 8 working batteries and 2 defective batteries. Two batteries are selected without replacement. Find the probability that at least one is defective.
+
+16. A card is selected from a standard deck of 52 cards and is not replaced. A second card is then selected. Find the probability that:
+    a) Both cards are aces  
+    b) Neither card is an ace  
+    c) Exactly one card is an ace.
+
+17. A bag contains 7 red counters and 5 blue counters. Three counters are selected without replacement. Find the probability that all three are red.
+
+18. A committee has 5 men and 7 women. Two members are selected randomly without replacement. Find the probability that the committee selection includes at least one woman.
+
+19. A box contains 4 faulty and 16 non-faulty components. Two components are selected without replacement. Find the probability that:
+    a) Both are faulty  
+    b) Exactly one is faulty  
+    c) Neither is faulty.
+
+20. A bag contains 5 red, 3 blue, and 2 green balls. Two balls are selected without replacement. Find the probability that the second ball is green.
+
+## Set 3: Upper Intermediate – Conditional Branching
+
+21. A factory uses two machines, \(M_1\) and \(M_2\). Machine \(M_1\) produces 60% of the items, while \(M_2\) produces 40%. The probability of a defective item from \(M_1\) is 0.03 and from \(M_2\) is 0.05. Draw a tree diagram and find the probability that a randomly selected item is defective.
+
+22. A student travels to school by bus with probability 0.7 and by train with probability 0.3. The probability of arriving late by bus is 0.1, while the probability of arriving late by train is 0.2. Find the probability that the student arrives late.
+
+23. A company has two suppliers, \(A\) and \(B\). Supplier \(A\) provides 70% of its products and supplier \(B\) provides 30%. The probability of a defective product from \(A\) is 0.02 and from \(B\) is 0.06. Find the probability that a randomly selected product is:
+    a) Defective  
+    b) Non-defective  
+    c) From supplier \(B\) and defective.
+
+24. A weather model predicts that it will rain on a given day with probability 0.3. If it rains, the probability of heavy traffic is 0.8. If it does not rain, the probability of heavy traffic is 0.2. Find the probability of heavy traffic.
+
+25. A student can reach school using either route \(A\) or route \(B\). The student uses route \(A\) with probability 0.65 and route \(B\) with probability 0.35. The probability of being late using route \(A\) is 0.08 and using route \(B\) is 0.15. Find the probability that the student:
+    a) Is late  
+    b) Is on time  
+    c) Uses route \(B\) and arrives on time.
+
+26. A medical test has a probability of 0.95 of giving a positive result when a person has a disease. It has a probability of 0.08 of giving a positive result when a person does not have the disease. The probability that a randomly selected person has the disease is 0.02. Draw a tree diagram and find the probability of a positive test result.
+
+27. A company manufactures products in two factories. Factory \(A\) produces 55% of the products and Factory \(B\) produces 45%. The probability that a product from Factory \(A\) passes inspection is 0.96, while the corresponding probability for Factory \(B\) is 0.92. Find the probability that a randomly selected product passes inspection.
+
+28. A football team wins a match with probability 0.6. If it wins, the probability that it scores more than two goals is 0.7. If it does not win, the probability that it scores more than two goals is 0.2. Find the probability that the team scores more than two goals.
+
+29. A bank classifies customers as low-risk or high-risk. The probability that a customer is low-risk is 0.75. The probability that a low-risk customer defaults on a loan is 0.02, while the probability that a high-risk customer defaults is 0.15. If the probability of a customer being high-risk is 0.25, find the overall probability of default.
+
+30. A product is selected from one of three factories \(A\), \(B\), and \(C\), which produce 40%, 35%, and 25% of total production respectively. Their defect probabilities are 0.02, 0.04, and 0.06 respectively. Find the probability that a randomly selected product is defective.
+
+## Set 4: Advanced IB Applications
+
+31. A disease affects 3% of a population. A medical test has a sensitivity of 96% and a specificity of 92%. A randomly selected person is tested.
+    a) Draw a probability tree diagram.  
+    b) Find the probability of a positive result.  
+    c) Find the probability of a negative result.
+
+32. A company receives components from three suppliers. Supplier \(A\) provides 50%, supplier \(B\) provides 30%, and supplier \(C\) provides 20% of all components. Their respective defect rates are 1%, 3%, and 5%.
+    a) Find the probability that a randomly selected component is defective.  
+    b) Find the probability that it is non-defective.  
+    c) Find the probability that it comes from supplier \(C\) and is defective.
+
+33. A student takes two independent examinations. The probability of passing the first examination is 0.8. The probability of passing the second examination is 0.7 if the student passes the first, and 0.5 if the student fails the first.
+    a) Draw a tree diagram.  
+    b) Find the probability of passing both examinations.  
+    c) Find the probability of passing exactly one examination.  
+    d) Find the probability of failing both examinations.
+
+34. A company has two production lines, \(A\) and \(B\). Line \(A\) produces 65% of all items. The probability of an item being defective is 0.04 for line \(A\) and 0.07 for line \(B\). An item is selected at random.
+    a) Find the probability that it is defective.  
+    b) Given that it is defective, find the probability that it came from line \(B\).
+
+35. A football team plays two matches. The probability of winning the first match is 0.65. If the team wins the first match, the probability of winning the second is 0.75. If it loses the first match, the probability of winning the second is 0.4.
+    a) Draw a tree diagram.  
+    b) Find the probability of winning both matches.  
+    c) Find the probability of winning exactly one match.  
+    d) Find the probability of losing both matches.
+
+36. A box contains 4 red and 6 blue balls. Two balls are selected without replacement. If the first ball is red, a third ball is added to the box, and if the first ball is blue, no ball is added. Find the probability that the second ball is red.
+
+37. A medical screening programme tests a population in which 4% of people have a particular condition. The test gives a positive result for 98% of people with the condition and a negative result for 95% of people without it.
+    a) Draw a tree diagram.  
+    b) Find the probability of a positive test result.  
+    c) Find the probability that a randomly selected person has the condition and receives a negative result.
+
+38. A manufacturer uses two machines, \(A\) and \(B\). Machine \(A\) produces 70% of the output and machine \(B\) produces 30%. The probability that an item from \(A\) is defective is 0.02. The probability that an item from \(B\) is defective is 0.05. Two items are selected independently from the total production. Find the probability that exactly one item is defective.
+
+39. A student answers a multiple-choice question correctly with probability 0.75. If the student answers the first question correctly, the probability of answering the second correctly is 0.9. If the student answers the first question incorrectly, the probability of answering the second correctly is 0.6. Find the probability that:
+    a) Both answers are correct  
+    b) Exactly one answer is correct  
+    c) Both answers are incorrect.
+
+40. A company receives 60% of its orders from online customers and 40% from in-store customers. The probability of an order being returned is 0.08 for online customers and 0.03 for in-store customers. Two orders are selected independently. Find the probability that exactly one order is returned.
+
+## Set 5: IB Challenge
+
+41. A medical condition affects 2% of a population. A test has sensitivity 97% and specificity 94%.
+    a) Draw a probability tree diagram.  
+    b) Calculate the probability that a randomly selected person tests positive.  
+    c) Given that a person tests positive, find the probability that they have the condition.
+
+42. A factory operates three machines \(A\), \(B\), and \(C\), producing 45%, 35%, and 20% of all items respectively. Their defect rates are 2%, 4%, and 7%.
+    a) Find the overall probability of a defective item.  
+    b) Given that an item is defective, find the probability that it came from machine \(C\).  
+    c) Given that an item is non-defective, find the probability that it came from machine \(A\).
+
+43. A student sits three examinations. The probability of passing the first is 0.8. The probability of passing the second is 0.9 if the first is passed, and 0.6 otherwise. The probability of passing the third is 0.85 if both previous examinations are passed, 0.7 if exactly one is passed, and 0.4 if neither is passed.
+    a) Draw a probability tree diagram.  
+    b) Find the probability of passing all three examinations.  
+    c) Find the probability of passing exactly two examinations.  
+    d) Find the probability of failing all three examinations.
+
+44. A company manufactures products at factories \(A\), \(B\), and \(C\). Their production proportions are 0.5, 0.3, and 0.2 respectively. The probabilities of a product being defective are 0.02, 0.05, and 0.08 respectively. A product is selected and found to be defective.
+    a) Find the probability that it came from factory \(A\).  
+    b) Find the probability that it came from factory \(B\).  
+    c) Find the probability that it came from factory \(C\).
+
+45. A bag contains 5 red and 4 blue balls. Two balls are selected without replacement. If both balls are red, one blue ball is added to the bag. If both balls are blue, one red ball is added. If the balls are of different colours, no ball is added. A third ball is then selected. Find the probability that the third ball is red.
+
+46. A company uses two suppliers, \(A\) and \(B\), to provide components. Supplier \(A\) provides 60% of components and supplier \(B\) provides 40%. The probability of a defective component is 0.03 from \(A\) and 0.06 from \(B\). A component is tested. If it is defective, it is replaced by a component from the same supplier, selected independently. Find the probability that both the original and replacement components are defective.
+
+47. A population is screened for two independent medical conditions, \(A\) and \(B\). The probabilities of having the conditions are 0.04 and 0.06 respectively. A test for condition \(A\) has sensitivity 0.95 and specificity 0.98. A test for condition \(B\) has sensitivity 0.9 and specificity 0.96. Find the probability that a randomly selected person tests positive for both conditions.
+
+48. A basketball player takes three free throws. The probability of scoring the first is 0.8. If the first is scored, the probability of scoring the second is 0.85; otherwise, it is 0.65. If both first and second throws are scored, the probability of scoring the third is 0.9. If exactly one of the first two is scored, the probability of scoring the third is 0.7. If neither is scored, the probability of scoring the third is 0.5. Find the probability that the player scores exactly two free throws.
+
+49. A company receives products from three suppliers \(A\), \(B\), and \(C\), which supply 50%, 30%, and 20% respectively. The defect probabilities are 0.02, 0.04, and 0.08. A product is selected randomly and tested. If it is defective, it is tested again using an independent test with sensitivity 0.95 and false-positive probability 0.03. Find the probability that both tests give positive results.
+
+50. A medical condition affects 5% of a population. Two independent diagnostic tests are used. Test \(A\) has sensitivity 96% and specificity 94%. Test \(B\) has sensitivity 92% and specificity 97%. Both tests are administered to a randomly selected person.
+    a) Draw a probability tree diagram showing the possible outcomes.  
+    b) Find the probability that both tests are positive.  
+    c) Find the probability that exactly one test is positive.  
+    d) Given that both tests are positive, find the probability that the person has the condition.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# IB Diploma Mathematics – Topic 11: Permutations and Combinations in Probability
+
+## Set 1: Foundation
+
+1. A committee of 3 students is selected from a group of 8 students. How many different committees can be formed?
+
+2. A school has 6 boys and 5 girls. How many ways can a team of 4 students be selected if:
+   a) There are no restrictions?  
+   b) All four students are girls?  
+   c) Exactly two students are boys?
+
+3. A bag contains 5 red and 4 blue balls. Three balls are selected simultaneously. Find the probability that exactly two are red.
+
+4. A standard deck contains 52 cards. Five cards are selected at random. Find the probability that all five cards are hearts.
+
+5. A group contains 7 men and 6 women. Three people are selected at random. Find the probability that all three are women.
+
+6. A password consists of 3 distinct digits selected from 0 to 9. How many different passwords can be formed if the first digit cannot be zero?
+
+7. A box contains 6 defective and 14 non-defective components. Four components are selected at random. Find the probability that exactly one is defective.
+
+8. A class has 12 students. Three students are selected randomly to represent the class. Find the probability that a particular student is selected.
+
+9. A standard deck of cards is shuffled. Five cards are selected at random. Find the probability that exactly two are aces.
+
+10. A bag contains 4 green, 5 yellow, and 3 red counters. Three counters are selected simultaneously. Find the probability that all three have different colours.
+
+## Set 2: Intermediate
+
+11. A committee of 5 people is selected from 7 men and 8 women. Find the probability that the committee contains exactly 3 women.
+
+12. A standard deck of 52 cards is shuffled. Five cards are selected at random. Find the probability that:
+    a) All five cards are of the same suit  
+    b) Exactly three cards are kings  
+    c) Exactly two cards are red.
+
+13. A box contains 8 red and 7 blue balls. Five balls are selected simultaneously. Find the probability that at least three are red.
+
+14. A group of 10 students consists of 6 boys and 4 girls. Four students are selected randomly. Find the probability that:
+    a) Exactly two are girls  
+    b) At least one is a girl  
+    c) More boys than girls are selected.
+
+15. A lottery requires a player to select 6 numbers from 1 to 49. Find the number of possible selections.
+
+16. From a group of 12 people, a committee of 4 is selected. Find the probability that two particular people are both included.
+
+17. A bag contains 5 white, 4 black, and 6 red balls. Four balls are selected simultaneously. Find the probability that exactly two are white and two are red.
+
+18. A class has 15 students, including 8 boys and 7 girls. Five students are selected randomly. Find the probability that the selection contains at least 3 boys.
+
+19. A standard deck of 52 cards is shuffled. Five cards are selected. Find the probability that the hand contains:
+    a) Exactly one king  
+    b) At least one king  
+    c) No kings.
+
+20. A group of 9 men and 6 women is available for selection. A team of 5 is formed randomly. Find the probability that the team contains at least two women.
+
+## Set 3: Upper Intermediate – Arrangements and Selection
+
+21. Eight students are standing in a line. Find the probability that two particular students stand next to each other.
+
+22. Seven people are seated randomly around a circular table. Find the probability that two particular people sit next to each other.
+
+23. A five-digit number is formed using the digits \(1,2,3,4,5,6,7,8\), without repetition. Find the probability that the number is:
+    a) Even  
+    b) Greater than 50,000  
+    c) Divisible by 5.
+
+24. A committee of 5 is selected from 6 men and 7 women. Find the probability that:
+    a) The committee has exactly 3 men  
+    b) The committee has at least 2 men and at least 2 women.
+
+25. Ten different books are arranged randomly on a shelf. Find the probability that three particular books are together.
+
+26. A group of 8 people is arranged in a line. Find the probability that:
+    a) Two particular people stand together  
+    b) Two particular people stand at opposite ends  
+    c) Two particular people do not stand together.
+
+27. A password consists of 4 distinct letters selected from the 26 letters of the alphabet. Find the probability that the password contains exactly two vowels, assuming the five vowels are \(A,E,I,O,U\).
+
+28. A box contains 5 red, 4 blue, and 3 green balls. Four balls are selected simultaneously. Find the probability that at least one ball of each colour is selected.
+
+29. A group of 10 students consists of 6 boys and 4 girls. The students are arranged randomly in a line. Find the probability that no two girls stand next to each other.
+
+30. A team of 6 is selected from 8 men and 7 women. Find the probability that the team contains more women than men.
+
+## Set 4: Advanced IB Applications
+
+31. A standard deck of 52 cards is shuffled. Five cards are selected. Find the probability of obtaining a full house, consisting of three cards of one rank and two cards of another rank.
+
+32. A standard deck of 52 cards is shuffled. Five cards are selected. Find the probability of obtaining:
+    a) A flush, consisting of five cards of the same suit but not a straight flush  
+    b) A straight, consisting of five consecutive ranks but not a straight flush.
+
+33. A committee of 6 is selected from 8 men and 7 women. Two particular men refuse to serve together. Find the probability that a randomly selected committee does not contain both men.
+
+34. Twelve people are arranged randomly in a line. Find the probability that:
+    a) Three particular people stand consecutively  
+    b) Two particular people are separated by exactly two positions  
+    c) Two particular people occupy the first and last positions.
+
+35. A box contains 7 defective and 13 non-defective components. A sample of 6 is selected randomly. Find the probability that the sample contains:
+    a) Exactly two defective components  
+    b) At most two defective components  
+    c) More non-defective than defective components.
+
+36. A school has 10 mathematics students and 8 physics students. A team of 5 is selected from the 18 students. Find the probability that the team contains at least one student from each subject.
+
+37. A set of 8 different mathematics books and 5 different physics books is arranged randomly on a shelf. Find the probability that all the mathematics books are together.
+
+38. A group of 6 men and 5 women is arranged randomly in a line. Find the probability that the men and women occupy alternating positions as far as possible, with no two women adjacent.
+
+39. A lottery involves selecting 5 numbers from 1 to 40. Find the probability that exactly two selected numbers are consecutive.
+
+40. A committee of 5 is selected from 7 men and 6 women. Two particular women must not both be selected, while one particular man must be included. Find the probability that a randomly selected committee satisfies these conditions.
+
+## Set 5: IB Challenge
+
+41. A standard deck of 52 cards is shuffled and 7 cards are selected. Find the probability that the hand contains exactly:
+    a) Three cards of one rank  
+    b) Two cards of another rank  
+    c) Two cards of a third rank.
+
+42. Ten people, including 4 married couples, are arranged randomly in a line. Find the probability that no married couple stands next to each other.
+
+43. A committee of 6 is selected from 8 men and 8 women. Two particular men must be selected, while two particular women cannot both be selected. Find the number of possible committees satisfying these conditions.
+
+44. A box contains 6 red, 5 blue, and 4 green balls. Five balls are selected simultaneously. Find the probability that:
+    a) Exactly two are red  
+    b) At least one is blue  
+    c) No two selected balls have the same colour.
+
+45. A group of 12 students consists of 7 boys and 5 girls. Five students are selected and arranged in a line. Find the probability that exactly three boys and two girls are selected and no two girls are adjacent.
+
+46. A 6-digit number is formed by arranging the digits \(0,1,2,3,4,5,6,7\), without repetition. Find the probability that the number is divisible by 5.
+
+47. A standard deck of 52 cards is shuffled. Five cards are selected. Find the probability that the hand contains exactly one pair, meaning two cards of one rank and three cards of three different other ranks.
+
+48. Eight people, including three particular individuals \(A\), \(B\), and \(C\), are seated randomly around a circular table. Find the probability that:
+    a) \(A\), \(B\), and \(C\) sit consecutively  
+    b) No two of \(A\), \(B\), and \(C\) sit next to each other.
+
+49. A group of 15 people consists of 8 men and 7 women. A committee of 6 is selected. Find the probability that:
+    a) The committee has more women than men  
+    b) The committee has at least 2 men and at least 2 women  
+    c) Two particular people are not both selected.
+
+50. A standard deck of 52 cards is shuffled and 5 cards are selected. Find the probability that the hand contains:
+    a) Exactly two pairs  
+    b) A full house  
+    c) Four of a kind  
+    d) At least one card from each of the four suits.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# IB Diploma Mathematics – Topic 12: Binomial Distribution
+
+## Set 1: Foundation
+
+1. A fair coin is tossed 5 times. Find the probability of obtaining exactly 3 heads.
+
+2. A fair die is rolled 6 times. Find the probability of obtaining exactly two sixes.
+
+3. A basketball player scores a free throw with probability 0.7. If the player takes 5 independent shots, find the probability of scoring exactly 4 times.
+
+4. A multiple-choice question has 4 options, only one of which is correct. A student guesses the answers to 6 questions. Find the probability of getting exactly 2 correct.
+
+5. A machine produces defective items with probability 0.05. If 8 items are selected independently, find the probability that none is defective.
+
+6. A student has a probability of 0.8 of passing an examination. If 10 students take the examination independently, find the probability that exactly 7 pass.
+
+7. A fair coin is tossed 8 times. Find the probability of obtaining:
+   a) Exactly 5 heads  
+   b) At least 1 head  
+   c) No more than 2 heads.
+
+8. A factory produces items with a 10% defect rate. If 6 items are selected independently, find the probability that exactly one is defective.
+
+9. A football player scores a goal from a penalty with probability 0.85. The player takes 4 penalties. Find the probability of scoring all 4.
+
+10. A seed has a probability of 0.75 of germinating. If 5 seeds are planted independently, find the probability that exactly 3 germinate.
+
+## Set 2: Intermediate – Binomial Probabilities
+
+11. A random variable \(X\) follows a binomial distribution with \(n=10\) and \(p=0.3\). Find:
+    a) \(P(X=2)\)  
+    b) \(P(X=5)\)  
+    c) \(P(X=0)\).
+
+12. Let \(X\sim B(12,0.4)\). Calculate:
+    a) \(P(X\leq 3)\)  
+    b) \(P(X\geq 8)\)  
+    c) \(P(2\leq X\leq 6)\).
+
+13. A manufacturer finds that 8% of its products are defective. A sample of 15 products is selected independently. Find the probability that:
+    a) Exactly 2 are defective  
+    b) At most 2 are defective  
+    c) At least 1 is defective.
+
+14. A student answers each of 10 true-or-false questions by guessing. Find the probability of obtaining at least 7 correct answers.
+
+15. A basketball player makes 60% of attempted shots. If the player attempts 12 shots, find the probability of making:
+    a) Exactly 8 shots  
+    b) At least 8 shots  
+    c) Fewer than 5 shots.
+
+16. A call centre receives a successful customer response with probability 0.25 on each independent call. If 20 calls are made, find the probability of receiving between 4 and 7 successful responses inclusive.
+
+17. A fair die is rolled 12 times. Let \(X\) represent the number of times a 6 appears. Find:
+    a) \(P(X=3)\)  
+    b) \(P(X\leq 2)\)  
+    c) \(P(X\geq 1)\).
+
+18. A student has a probability of 0.65 of answering a question correctly. The student answers 15 independent questions. Find the probability of answering at least 10 correctly.
+
+19. A factory produces components with a 3% defect rate. A random sample of 20 components is selected. Find the probability that no more than one component is defective.
+
+20. A football team wins each match with probability 0.55. Assuming match results are independent, find the probability that the team wins at least 6 of its next 10 matches.
+
+## Set 3: Upper Intermediate – Mean, Variance and Modelling
+
+21. A random variable \(X\sim B(20,0.35)\). Find:
+    a) \(E(X)\)  
+    b) \(\operatorname{Var}(X)\)  
+    c) \(\sigma_X\).
+
+22. A machine produces defective products with probability 0.04. A sample of 50 products is selected independently. Find the expected number and standard deviation of defective products.
+
+23. A basketball player has a shooting success rate of 0.75. The player takes 16 independent shots. Find the probability that the number of successful shots differs from its expected value by no more than 2.
+
+24. Let \(X\sim B(n,0.2)\). Given that \(E(X)=6\), find:
+    a) The value of \(n\)  
+    b) \(\operatorname{Var}(X)\)  
+    c) \(P(X=4)\).
+
+25. A random variable \(X\) follows \(B(30,p)\). Given that its mean is 12, find:
+    a) The value of \(p\)  
+    b) The variance  
+    c) The probability that \(X=10\).
+
+26. A seed has a probability of 0.8 of germinating. A farmer plants 25 seeds independently. Find the probability that the number of seeds that germinate is within one standard deviation of its mean.
+
+27. A random variable \(X\sim B(n,0.4)\) has variance 4.8. Find:
+    a) The value of \(n\)  
+    b) The mean  
+    c) \(P(X=5)\).
+
+28. A company estimates that 15% of customers will purchase an additional product. If 40 customers are approached independently, calculate the probability that the number of customers purchasing the additional product is:
+    a) Exactly 6  
+    b) At least 6  
+    c) Between 4 and 8 inclusive.
+
+29. A random variable \(X\sim B(25,0.6)\). Find the smallest integer \(k\) such that:
+    \[
+    P(X\leq k)>0.9.
+    \]
+
+30. A factory produces items with probability 0.02 of being defective. A batch contains 100 independently produced items. Find:
+    a) The expected number of defective items  
+    b) The variance  
+    c) The probability that there are fewer than 3 defective items.
+
+## Set 4: Advanced IB Applications
+
+31. A multiple-choice examination contains 20 questions, each with 5 possible answers. A student guesses every answer. Find the probability that the student obtains at least 8 correct answers.
+
+32. A company claims that 90% of its products meet quality standards. An inspector randomly selects 15 products. Find the probability that:
+    a) All 15 meet the standards  
+    b) At least 13 meet the standards  
+    c) Fewer than 12 meet the standards.
+
+33. A basketball player scores a free throw with probability \(p\). In 12 attempts, the probability of scoring exactly 9 times is:
+    \[
+    \binom{12}{9}p^9(1-p)^3.
+    \]
+    Given that \(p=0.8\), calculate this probability and the probability of scoring at least 9 times.
+
+34. A random variable \(X\sim B(n,p)\) has mean 8 and variance 4.8. Find:
+    a) The values of \(n\) and \(p\)  
+    b) \(P(X=6)\)  
+    c) \(P(X\geq 8)\).
+
+35. A factory produces electronic components, 6% of which are defective. An inspector tests 30 components independently. Find the probability that:
+    a) Exactly 3 are defective  
+    b) At most 3 are defective  
+    c) At least 2 are defective.
+
+36. A football player scores with probability 0.4 in each penalty shootout attempt. The player takes 10 independent attempts. Find the probability that the number of goals scored is:
+    a) Greater than the mean  
+    b) Less than the mean  
+    c) Equal to the mean.
+
+37. A company sends promotional emails to 200 customers. Each customer independently has probability 0.12 of making a purchase. Find the probability that more than 30 customers make a purchase.
+
+38. A random variable \(X\sim B(40,0.25)\). Find the probability that:
+    a) \(X\) lies within two standard deviations of its mean  
+    b) \(X\) is more than two standard deviations above its mean  
+    c) \(X\) is less than one standard deviation below its mean.
+
+39. A school estimates that 70% of students complete their homework on time. A sample of 25 students is selected independently. Find the probability that the sample proportion completing homework on time is at least 0.8.
+
+40. A machine produces items with a defect probability of 0.03. An inspector tests items independently until the first defective item is found. Calculate the probability that the first defective item is found:
+    a) On the fifth test  
+    b) Within the first five tests.
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\sim B(n,p)\) has:
+    \[
+    E(X)=10,\qquad \operatorname{Var}(X)=6.
+    \]
+    Find:
+    a) \(n\) and \(p\)  
+    b) \(P(X=8)\)  
+    c) \(P(X\geq 10)\).
+
+42. A manufacturer claims that the probability of a product being defective is 0.04. An inspector tests 50 products independently. Find the probability that the number of defective products is at most 2. Hence determine whether observing 6 defective products would be an unusual result under the manufacturer's claim.
+
+43. A random variable \(X\sim B(20,p)\). Given that:
+    \[
+    P(X=0)=0.011529
+    \]
+    determine \(p\), then calculate \(P(X\geq 5)\).
+
+44. A basketball player has a shooting success probability of 0.7. The player takes \(n\) independent shots. Find the smallest value of \(n\) such that the probability of scoring at least one successful shot is greater than 0.999.
+
+45. A company claims that 80% of its customers are satisfied. A survey of 25 customers is conducted. Let \(X\) represent the number of satisfied customers. Find the probability that:
+    a) At least 20 customers are satisfied  
+    b) At most 15 customers are satisfied  
+    c) Between 18 and 23 customers are satisfied inclusive.
+
+46. A random variable \(X\sim B(n,0.3)\). Given that:
+    \[
+    P(X=0)=0.0282475,
+    \]
+    find \(n\), then calculate:
+    a) \(E(X)\)  
+    b) \(\operatorname{Var}(X)\)  
+    c) \(P(X\geq 4)\).
+
+47. A company produces components with probability 0.02 of being defective. An inspector tests 100 components independently. Find the probability that the number of defective components is:
+    a) Exactly 2  
+    b) At most 2  
+    c) Between 1 and 4 inclusive.  
+    A second batch of 100 components is tested. Find the probability that both batches contain at most 2 defective components.
+
+48. A random variable \(X\sim B(n,p)\) has a mean of 15 and a standard deviation of 3. Find:
+    a) \(n\) and \(p\)  
+    b) \(P(X=12)\)  
+    c) \(P(10\leq X\leq 20)\).
+
+49. A pharmaceutical company claims that 95% of patients respond positively to a treatment. A clinical trial involves 40 independent patients. Find the probability that:
+    a) At least 38 respond positively  
+    b) Fewer than 35 respond positively  
+    c) Exactly 36 respond positively.  
+    If only 32 patients respond positively, assess whether this result provides evidence against the company's claim.
+
+50. A random variable \(X\sim B(n,p)\) satisfies:
+    \[
+    E(X)=np=12
+    \]
+    and
+    \[
+    P(X=0)=\left(1-p\right)^n.
+    \]
+    Given that \(n=20\), determine \(p\), then calculate:
+    a) \(P(X=12)\)  
+    b) \(P(X\leq 8)\)  
+    c) \(P(X>15)\)  
+    d) The probability that at least 12 successes occur in two independent experiments, each consisting of 20 trials.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# IB Diploma Mathematics – Topic 13: Geometric Distribution
+
+## Set 1: Foundation
+
+1. A fair coin is tossed repeatedly until a head appears. Find the probability that the first head occurs:
+   a) On the first toss  
+   b) On the second toss  
+   c) On the fourth toss.
+
+2. A basketball player scores a free throw with probability 0.7. The player continues shooting until the first successful shot. Find the probability that the first success occurs on the third attempt.
+
+3. A machine produces defective items with probability 0.05. Items are inspected independently until the first defective item is found. Find the probability that the first defective item is:
+   a) The second item  
+   b) The fifth item  
+   c) The seventh item.
+
+4. A student answers a question correctly with probability 0.8. Questions are attempted independently until the first incorrect answer. Find the probability that the first incorrect answer occurs on the fourth question.
+
+5. A fair die is rolled repeatedly until a 6 appears. Find the probability that the first 6 occurs on the fifth roll.
+
+6. A football player scores a penalty with probability 0.85. Find the probability that the first missed penalty occurs on the third attempt.
+
+7. A customer makes a purchase with probability 0.25 each time they visit a shop. Visits are independent. Find the probability that the first purchase occurs on the fourth visit.
+
+8. A seed germinates with probability 0.75. Seeds are planted independently until the first seed fails to germinate. Find the probability that the first failure occurs on the second seed.
+
+9. A fair coin is tossed until the first tail appears. Find the probability that at least four tosses are required.
+
+10. A machine successfully completes a production cycle with probability 0.9. Find the probability that the first unsuccessful cycle occurs after the first five successful cycles.
+
+## Set 2: Intermediate – Geometric Probabilities
+
+11. A random variable \(X\) follows a geometric distribution with success probability \(p=0.3\). Find:
+    a) \(P(X=1)\)  
+    b) \(P(X=4)\)  
+    c) \(P(X=6)\).
+
+12. Let \(X\sim Geo(0.4)\). Calculate:
+    a) \(P(X\leq 3)\)  
+    b) \(P(X>5)\)  
+    c) \(P(3\leq X\leq 7)\).
+
+13. A student has a probability of 0.65 of answering a question correctly. Find the probability that the first correct answer occurs:
+    a) Within the first three attempts  
+    b) After the fifth attempt  
+    c) Between the second and sixth attempts inclusive.
+
+14. A factory produces components with a defect probability of 0.02. Components are inspected independently until the first defective component is found. Find the probability that at least 20 components must be inspected.
+
+15. A basketball player scores each free throw with probability 0.8. Find the probability that the player scores the first successful shot within the first four attempts.
+
+16. Let \(X\sim Geo(0.15)\). Find the smallest integer \(n\) such that:
+    \[
+    P(X\leq n)>0.9.
+    \]
+
+17. A fair die is rolled repeatedly until an even number appears. Find the probability that the first even number occurs:
+    a) On an odd-numbered roll  
+    b) After the third roll  
+    c) Within the first five rolls.
+
+18. A salesperson makes a sale with probability 0.2 on each independent customer interaction. Find the probability that the first sale occurs between the fifth and tenth interactions inclusive.
+
+19. A random variable \(X\) follows a geometric distribution with parameter \(p=0.25\). Calculate:
+    a) \(P(X=8)\)  
+    b) \(P(X\geq 8)\)  
+    c) \(P(X>8)\).
+
+20. A machine has a probability of 0.96 of producing a non-defective item. Items are inspected independently. Find the probability that the first defective item occurs after at least 15 non-defective items.
+
+## Set 3: Upper Intermediate – Mean and Variance
+
+21. A random variable \(X\sim Geo(0.2)\). Find:
+    a) \(E(X)\)  
+    b) \(\operatorname{Var}(X)\)  
+    c) \(\sigma_X\).
+
+22. A basketball player scores a free throw with probability 0.75. Let \(X\) represent the number of attempts required to score the first successful free throw. Find the mean and variance of \(X\).
+
+23. A machine produces defective products with probability 0.04. Let \(X\) represent the number of products inspected until the first defective product is found. Find:
+    a) The expected number of products inspected  
+    b) The variance  
+    c) The standard deviation.
+
+24. A random variable \(X\) follows a geometric distribution. Given that:
+    \[
+    E(X)=5,
+    \]
+    find:
+    a) The value of \(p\)  
+    b) \(\operatorname{Var}(X)\)  
+    c) \(P(X=4)\).
+
+25. A random variable \(X\sim Geo(p)\) has mean 8. Find the probability that:
+    a) The first success occurs on the fifth trial  
+    b) The first success occurs after the tenth trial  
+    c) The first success occurs within the first six trials.
+
+26. A student has a probability of 0.4 of answering a challenging question correctly. Find the expected number of attempts required to obtain the first correct answer and the probability that more than five attempts are required.
+
+27. A random variable \(X\sim Geo(p)\) has variance 20. Find the possible value of \(p\) and calculate the expected value of \(X\).
+
+28. A customer visits a website and makes a purchase with probability 0.12 on each independent visit. Find:
+    a) The expected number of visits until the first purchase  
+    b) The probability that the first purchase occurs within 10 visits  
+    c) The probability that more than 15 visits are required.
+
+29. A random variable \(X\) follows a geometric distribution with parameter \(p\). Given that:
+    \[
+    P(X>4)=0.4096,
+    \]
+    determine \(p\), then calculate \(E(X)\).
+
+30. A football player scores a penalty with probability 0.85. Find the probability that the player needs at least 8 attempts to score the first successful penalty. Also calculate the expected number of attempts.
+
+## Set 4: Advanced IB Applications
+
+31. A machine produces defective items with probability 0.03. Items are tested independently until the first defective item is found. Find the probability that:
+    a) More than 30 items are tested  
+    b) The first defective item occurs between the 10th and 20th items inclusive  
+    c) The expected number of items tested exceeds 25.
+
+32. A random variable \(X\sim Geo(p)\). Given that:
+    \[
+    P(X=3)=0.128,
+    \]
+    determine \(p\) and calculate:
+    a) \(P(X\leq 5)\)  
+    b) \(P(X>8)\)  
+    c) \(E(X)\).
+
+33. A basketball player has a probability of 0.6 of scoring a free throw. The player continues shooting until scoring for the first time. Find the probability that:
+    a) The first success occurs on an even-numbered attempt  
+    b) The first success occurs on an odd-numbered attempt  
+    c) The first success occurs on an attempt numbered greater than 5.
+
+34. A company receives a successful online order with probability 0.18 on each independent website visit. Find the smallest number of visits required so that the probability of receiving at least one order is greater than 0.95.
+
+35. A random variable \(X\) follows a geometric distribution with mean 4. Find:
+    a) The probability parameter  
+    b) \(P(X=6)\)  
+    c) \(P(X\geq 6)\)  
+    d) The probability that \(X\) is odd.
+
+36. A test has a probability of 0.9 of correctly identifying a faulty component. Components are tested independently until the first correct identification occurs. Find the probability that at least 5 tests are required.
+
+37. A salesperson has a probability of 0.3 of making a sale during each independent customer interaction. The salesperson receives a bonus after the first sale. Calculate the probability that the salesperson:
+    a) Receives the bonus within 4 interactions  
+    b) Requires more than 8 interactions  
+    c) Requires between 3 and 7 interactions inclusive.
+
+38. A random variable \(X\sim Geo(0.08)\). Determine the smallest integer \(n\) such that:
+    \[
+    P(X\leq n)\geq 0.99.
+    \]
+
+39. A machine produces a defective item with probability \(p\). It is known that the probability of producing no defective items in the first 10 production cycles is 0.8171. Find \(p\) and the expected number of cycles until the first defective item.
+
+40. A student has a probability of 0.7 of passing each independent driving test attempt. Let \(X\) be the number of attempts until the first pass. Find:
+    a) \(P(X=1\text{ or }X=3)\)  
+    b) \(P(X\text{ is even})\)  
+    c) \(P(X>10)\).
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\sim Geo(p)\). Given that:
+    \[
+    P(X>6)=0.262144,
+    \]
+    find:
+    a) The value of \(p\)  
+    b) \(E(X)\)  
+    c) \(\operatorname{Var}(X)\)  
+    d) \(P(X=5)\).
+
+42. A company claims that a particular machine successfully produces a component with probability 0.98. Production cycles are independent. Find the probability that the first unsuccessful cycle occurs:
+    a) After the 50th cycle  
+    b) Between the 30th and 60th cycles inclusive  
+    c) Within the first 100 cycles.
+
+43. A random variable \(X\) follows a geometric distribution. Given that:
+    \[
+    P(X=2)=0.16,
+    \]
+    find the possible values of \(p\). Hence calculate the corresponding expected values of \(X\).
+
+44. A basketball player scores a free throw with probability \(p\). The expected number of attempts until the first successful shot is 2.5. Find the probability that the player requires more than 5 attempts to score for the first time.
+
+45. A random variable \(X\sim Geo(p)\) satisfies:
+    \[
+    P(X>5)=3P(X=3).
+    \]
+    Determine the value of \(p\) and calculate the expected value of \(X\).
+
+46. A machine has a probability of 0.05 of producing a defective item. A quality inspector tests items independently until the first defective item is found. Find the probability that the number of non-defective items tested before the first defective item is greater than 20.
+
+47. A random variable \(X\) follows a geometric distribution with parameter \(p\). Given that:
+    \[
+    P(X\leq 4)=0.9375,
+    \]
+    find:
+    a) \(p\)  
+    b) \(E(X)\)  
+    c) \(P(X>8)\)  
+    d) The probability that \(X\) is a multiple of 3.
+
+48. A company receives a successful customer order with probability 0.15 during each independent customer interaction. The company has a target of receiving at least one order within \(n\) interactions with probability at least 0.99. Find the minimum value of \(n\).
+
+49. A random variable \(X\sim Geo(p)\) has:
+    \[
+    \operatorname{Var}(X)=2E(X).
+    \]
+    Find the value of \(p\), then calculate the probability that the first success occurs on the fourth trial.
+
+50. A researcher conducts independent trials, each having probability \(p\) of success. Let \(X\) be the number of trials until the first success. Given that:
+    \[
+    P(X>n)=0.2
+    \]
+    and
+    \[
+    P(X>2n)=0.04,
+    \]
+    determine:
+    a) The value of \(p\)  
+    b) The value of \(n\)  
+    c) The expected number of trials until the first success.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# IB Diploma Mathematics – Topic 14: Poisson Distribution
+
+## Set 1: Foundation
+
+1. The average number of emails received by an office per hour is 4. Assuming a Poisson distribution, find the probability of receiving:
+   a) Exactly 2 emails in an hour  
+   b) Exactly 5 emails in an hour  
+   c) No emails in an hour.
+
+2. A call centre receives an average of 3 calls every 10 minutes. Find the probability of receiving exactly 4 calls in a 10-minute period.
+
+3. A bakery sells an average of 6 cakes per hour. Find the probability that it sells exactly 8 cakes in the next hour.
+
+4. A road experiences an average of 2 accidents per month. Find the probability of:
+   a) No accidents in a month  
+   b) Exactly one accident in a month  
+   c) More than 2 accidents in a month.
+
+5. A website receives an average of 5 visitors per minute. Find the probability of receiving exactly 3 visitors in a particular minute.
+
+6. A hospital receives an average of 7 emergency patients per day. Find the probability that exactly 10 patients arrive on a randomly selected day.
+
+7. A machine produces an average of 2 defective items per 1000 items. Find the probability that a randomly selected batch of 1000 items contains no defective items.
+
+8. A shop receives an average of 4 customers every 15 minutes. Find the probability that it receives exactly 6 customers in the next 15 minutes.
+
+9. A printer produces an average of 1 printing error per 20 pages. Find the probability that a randomly selected page has no printing errors.
+
+10. A school receives an average of 3 late students per day. Find the probability that exactly 2 students arrive late tomorrow.
+
+## Set 2: Intermediate – Poisson Probabilities
+
+11. Let \(X\sim Pois(5)\). Calculate:
+    a) \(P(X=2)\)  
+    b) \(P(X=6)\)  
+    c) \(P(X\leq 3)\).
+
+12. A call centre receives an average of 8 calls per hour. Find the probability of receiving:
+    a) Fewer than 5 calls in an hour  
+    b) At least 10 calls in an hour  
+    c) Between 6 and 9 calls inclusive.
+
+13. A website experiences an average of 2 technical failures per week. Find the probability of:
+    a) No failures in a week  
+    b) Exactly 3 failures in a week  
+    c) More than 4 failures in a week.
+
+14. A road has an average of 0.8 accidents per week. Find the probability of at least one accident occurring during a two-week period.
+
+15. A shop receives an average of 12 customers every 30 minutes. Find the probability that fewer than 10 customers arrive in a 30-minute period.
+
+16. A machine produces an average of 3 defective components per day. Find the probability that it produces between 2 and 5 defective components inclusive in a randomly selected day.
+
+17. A hospital receives an average of 4 emergency cases per hour. Find the probability that it receives:
+    a) Exactly 6 cases in 90 minutes  
+    b) No cases in 30 minutes  
+    c) At least 3 cases in 30 minutes.
+
+18. A student receives an average of 2 messages per hour. Assuming a Poisson distribution, find the probability that the student receives more than 5 messages in a three-hour period.
+
+19. A book contains an average of 1.5 typographical errors per page. Find the probability that a randomly selected page contains:
+    a) Exactly 2 errors  
+    b) No errors  
+    c) At most 3 errors.
+
+20. A supermarket has an average of 10 customers entering every 5 minutes. Find the probability that exactly 15 customers enter during a 10-minute period.
+
+## Set 3: Upper Intermediate – Mean, Variance and Modelling
+
+21. A random variable \(X\sim Pois(6)\). Find:
+    a) \(E(X)\)  
+    b) \(\operatorname{Var}(X)\)  
+    c) \(\sigma_X\).
+
+22. A call centre receives an average of 15 calls per hour. Find the expected number and standard deviation of calls received in a 4-hour period.
+
+23. A machine produces an average of 2.5 defective items per 1000 items. Find the probability that a batch of 5000 items contains exactly 10 defective items.
+
+24. A random variable \(X\) follows a Poisson distribution with mean \(\lambda\). Given that:
+    \[
+    E(X)=\operatorname{Var}(X)=9,
+    \]
+    calculate \(P(X=5)\).
+
+25. A hospital receives an average of 6 emergency patients per hour. Find the probability that the number of patients arriving in 20 minutes is greater than the expected number for that period.
+
+26. A company receives an average of 4 complaints per day. Find the probability that it receives fewer than 10 complaints over a three-day period.
+
+27. A random variable \(X\sim Pois(\lambda)\) has variance 12. Find:
+    a) The value of \(\lambda\)  
+    b) \(P(X=8)\)  
+    c) \(P(X\geq 12)\).
+
+28. A website receives an average of 120 visitors per hour. Find the probability that it receives between 35 and 45 visitors during a 20-minute period.
+
+29. A bakery receives an average of 18 orders every 3 hours. Calculate the probability that it receives at least 5 orders in a 30-minute period.
+
+30. A random variable \(X\) follows a Poisson distribution with mean 4. Find the smallest integer \(k\) such that:
+    \[
+    P(X\leq k)\geq 0.95.
+    \]
+
+## Set 4: Advanced IB Applications
+
+31. A road has an average of 3 accidents per month. Assuming accidents follow a Poisson distribution, find the probability that:
+    a) Exactly 2 accidents occur in a month  
+    b) At least 5 accidents occur in a two-month period  
+    c) No accidents occur in a three-month period.
+
+32. A factory produces an average of 0.6 defective components per 100 components. A batch contains 500 components. Find the probability that:
+    a) Exactly 2 components are defective  
+    b) At most 4 components are defective  
+    c) More than 5 components are defective.
+
+33. A call centre receives an average of 24 calls per hour. Find the probability that it receives:
+    a) Exactly 10 calls in 25 minutes  
+    b) At least 15 calls in 30 minutes  
+    c) Fewer than 5 calls in 10 minutes.
+
+34. A random variable \(X\sim Pois(\lambda)\). Given that:
+    \[
+    P(X=0)=0.049787,
+    \]
+    find \(\lambda\), then calculate:
+    a) \(P(X=3)\)  
+    b) \(P(X\leq 5)\)  
+    c) \(P(X>7)\).
+
+35. A hospital receives an average of 9 emergency patients every 2 hours. Find the probability that it receives at least 4 patients in a 30-minute period.
+
+36. A printing company produces an average of 1.2 errors per 100 pages. Find the probability that a randomly selected batch of 1000 pages contains:
+    a) Exactly 10 errors  
+    b) Fewer than 8 errors  
+    c) Between 8 and 15 errors inclusive.
+
+37. A restaurant receives an average of 5 online orders every 10 minutes. Find the probability that:
+    a) Exactly 12 orders arrive in 20 minutes  
+    b) No orders arrive in 5 minutes  
+    c) At least 20 orders arrive in 30 minutes.
+
+38. A random variable \(X\sim Pois(\lambda)\) satisfies:
+    \[
+    P(X=2)=P(X=3).
+    \]
+    Find the value of \(\lambda\).
+
+39. A school library receives an average of 7 visitors every 30 minutes. Find the probability that it receives at least 20 visitors in a 90-minute period.
+
+40. A manufacturer produces items with an average of 0.04 defects per item batch of 10. A quality inspector examines 50 independent batches. Find the probability that exactly 3 batches contain defects, assuming the number of defective batches follows a Poisson distribution.
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\sim Pois(\lambda)\). Given that:
+    \[
+    P(X=1)=P(X=2),
+    \]
+    find:
+    a) The value of \(\lambda\)  
+    b) \(P(X=0)\)  
+    c) \(P(X\geq 4)\).
+
+42. A call centre receives calls according to a Poisson distribution with an average rate of 12 calls per hour. Find the probability that:
+    a) Exactly 5 calls arrive in 20 minutes  
+    b) At least 3 calls arrive in 10 minutes  
+    c) No calls arrive during a 5-minute interval.
+
+43. A factory produces defective products according to a Poisson distribution with mean 2.4 per production batch. Find the probability that a randomly selected batch contains:
+    a) Exactly 4 defective products  
+    b) At most 2 defective products  
+    c) More than 5 defective products.
+
+44. A random variable \(X\sim Pois(\lambda)\) has:
+    \[
+    P(X=0)+P(X=1)=0.4060.
+    \]
+    Determine \(\lambda\), correct to 3 significant figures.
+
+45. A road experiences an average of 1.5 accidents per week. Assuming a Poisson distribution, find the probability that in a 4-week period:
+    a) Exactly 5 accidents occur  
+    b) At least 8 accidents occur  
+    c) Fewer than 3 accidents occur.
+
+46. A website receives visitors according to a Poisson process at an average rate of 18 visitors per hour. Find the probability that the time interval of 10 minutes contains:
+    a) Exactly 2 visitors  
+    b) At least 5 visitors  
+    c) No visitors.
+
+47. A random variable \(X\sim Pois(\lambda)\). Given that:
+    \[
+    P(X\leq 1)=0.1991,
+    \]
+    find \(\lambda\), correct to 3 decimal places, and calculate \(P(X\geq 5)\).
+
+48. A hospital receives emergency patients at an average rate of 6 per hour. During a particular 30-minute period, exactly 5 patients arrive. Find the probability that exactly 2 of these patients arrive during the first 15 minutes and the remaining 3 arrive during the next 15 minutes.
+
+49. A manufacturer produces items with an average of 0.03 defective items per unit. A shipment contains 100 units. Assuming a Poisson model:
+    a) Find the probability that there are exactly 2 defective items.  
+    b) Find the probability that there are at most 3 defective items.  
+    c) Determine the smallest integer \(k\) such that the probability of at most \(k\) defective items is at least 0.99.
+
+50. A call centre receives calls according to a Poisson process with an average of 8 calls per hour. Find the probability that:
+    a) Exactly 4 calls arrive in the first 30 minutes  
+    b) Exactly 6 calls arrive in the next 45 minutes  
+    c) Exactly 10 calls arrive during the entire 75-minute period.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 15: Normal Distribution
+
+## Set 1: Foundation
+
+1. The random variable \(X\) follows a normal distribution with mean \(60\) and standard deviation \(8\). Write the distribution of \(X\) in the form \(X\sim N(\mu,\sigma^2)\).
+
+2. Let \(X\sim N(75,10^2)\). Find the mean, variance and standard deviation of \(X\).
+
+3. The heights of a population of students are normally distributed with mean \(170\text{ cm}\) and standard deviation \(6\text{ cm}\). Find the probability that a randomly selected student has a height below \(175\text{ cm}\).
+
+4. The examination scores of students follow \(X\sim N(68,12^2)\). Find \(P(X>80)\).
+
+5. A machine produces components whose lengths are normally distributed with mean \(25\text{ cm}\) and standard deviation \(0.4\text{ cm}\). Find the probability that a randomly selected component has a length between \(24.5\text{ cm}\) and \(25.5\text{ cm}\).
+
+6. The weights of apples are normally distributed with mean \(150\text{ g}\) and standard deviation \(18\text{ g}\). Find the probability that an apple weighs less than \(135\text{ g}\).
+
+7. Let \(X\sim N(100,15^2)\). Calculate the \(z\)-score corresponding to \(X=130\).
+
+8. The time taken by students to complete an examination is normally distributed with mean \(90\) minutes and standard deviation \(12\) minutes. Find the probability that a student takes more than \(105\) minutes.
+
+9. The diameters of ball bearings follow \(X\sim N(8,0.2^2)\), where measurements are in millimetres. Find the probability that a bearing has a diameter between \(7.8\text{ mm}\) and \(8.1\text{ mm}\).
+
+10. A population has normally distributed values with mean \(50\) and standard deviation \(5\). Find the value \(x\) such that \(P(X<x)=0.5\).
+
+## Set 2: Intermediate
+
+11. The heights of adult men in a certain population are normally distributed with mean \(175\text{ cm}\) and standard deviation \(7\text{ cm}\). Find the probability that a randomly selected man is taller than \(182\text{ cm}\).
+
+12. Examination marks follow \(X\sim N(72,9^2)\). Find the probability that a randomly selected student scores between \(60\) and \(85\).
+
+13. The lifetimes of a particular type of battery are normally distributed with mean \(40\) hours and standard deviation \(5\) hours. Find the probability that a battery lasts at least \(45\) hours.
+
+14. The masses of packets of rice are normally distributed with mean \(2.02\text{ kg}\) and standard deviation \(0.03\text{ kg}\). Find the probability that a randomly selected packet has a mass below \(1.97\text{ kg}\).
+
+15. Let \(X\sim N(120,16^2)\). Find the value of \(x\) such that \(P(X<x)=0.90\).
+
+16. The scores in a mathematics examination are normally distributed with mean \(65\) and standard deviation \(11\). Find the minimum mark required to be in the top \(10\%\) of candidates.
+
+17. The daily demand for a product is normally distributed with mean \(500\) units and standard deviation \(60\) units. Find the probability that daily demand exceeds \(600\) units.
+
+18. The lengths of metal rods are normally distributed with mean \(80\text{ cm}\) and standard deviation \(1.5\text{ cm}\). Find the interval containing the middle \(95\%\) of rod lengths.
+
+19. A variable \(X\) follows a normal distribution with mean \(\mu\) and standard deviation \(8\). Given that \(P(X<56)=0.8413\), determine \(\mu\).
+
+20. The masses of manufactured products are normally distributed with mean \(250\text{ g}\) and standard deviation \(\sigma\). Given that \(P(X<260)=0.8413\), find \(\sigma\).
+
+## Set 3: Upper Intermediate
+
+21. The marks obtained by students in an examination follow \(X\sim N(70,12^2)\). A student passes if they score at least \(55\). Find the probability that a randomly selected student fails.
+
+22. The heights of a population are normally distributed with mean \(168\text{ cm}\) and standard deviation \(5.5\text{ cm}\). Find the height exceeded by only \(5\%\) of the population.
+
+23. The lifetime of a particular electronic component follows a normal distribution with mean \(\mu\) and standard deviation \(120\) hours. Given that \(P(X<900)=0.1587\), determine \(\mu\).
+
+24. The weights of bags of flour are normally distributed with mean \(50\text{ kg}\) and standard deviation \(\sigma\). It is known that \(P(X>52)=0.0228\). Find \(\sigma\).
+
+25. A university admits students whose entrance examination scores are normally distributed with mean \(72\) and standard deviation \(10\). The university admits the top \(15\%\) of candidates. Determine the minimum admission score.
+
+26. The diameters of manufactured screws are normally distributed with mean \(12\text{ mm}\) and standard deviation \(0.15\text{ mm}\). A screw is rejected if its diameter is outside the interval \(11.7\text{ mm}\) to \(12.3\text{ mm}\). Find the probability that a randomly selected screw is rejected.
+
+27. The time taken to complete a task follows \(X\sim N(45,8^2)\), measured in minutes. Find the probability that the time taken is within \(10\%\) of the mean.
+
+28. The examination scores of students in two schools are normally distributed as follows:
+
+   - School A: \(X\sim N(68,8^2)\)
+   - School B: \(Y\sim N(72,12^2)\)
+
+   A student is randomly selected from each school. Determine which student is more likely to score above \(85\).
+
+29. The masses of a particular fruit are normally distributed with mean \(180\text{ g}\) and standard deviation \(15\text{ g}\). Find the probability that, among five independently selected fruits, at least one weighs more than \(200\text{ g}\).
+
+30. The examination scores of a group of students follow \(X\sim N(65,10^2)\). The highest-scoring \(20\%\) receive distinction. Find the minimum score required for distinction.
+
+## Set 4: Advanced IB Applications
+
+31. The heights of adult women in a population are normally distributed with mean \(\mu\) and standard deviation \(6\text{ cm}\). It is known that \(P(X>170)=0.1587\). Find the mean height.
+
+32. The lifetimes of a particular type of lamp are normally distributed with mean \(1200\) hours and unknown standard deviation \(\sigma\). Given that \(P(X<1100)=0.0228\), calculate \(\sigma\).
+
+33. A factory manufactures metal rods whose lengths are normally distributed with mean \(100\text{ cm}\) and standard deviation \(0.8\text{ cm}\). Rods are considered acceptable if their lengths lie between \(98.5\text{ cm}\) and \(101.5\text{ cm}\). Calculate the percentage of rods that are acceptable.
+
+34. The scores of students in an examination are normally distributed with mean \(70\) and standard deviation \(9\). The school awards certificates to the top \(12\%\) of candidates. Determine the minimum score required to receive a certificate.
+
+35. The weights of packages are normally distributed with mean \(5\text{ kg}\) and standard deviation \(0.25\text{ kg}\). A delivery company selects 200 packages at random. Estimate the expected number of packages weighing more than \(5.4\text{ kg}\).
+
+36. The lengths of a particular species of fish are normally distributed with mean \(32\text{ cm}\) and standard deviation \(4\text{ cm}\). Fish longer than \(38\text{ cm}\) are classified as large. Find the probability that a randomly selected fish is classified as large.
+
+37. A company produces batteries with lifetimes that follow \(X\sim N(\mu,\sigma^2)\). It is known that \(P(X<500)=0.1587\) and \(P(X>700)=0.0228\). Determine \(\mu\) and \(\sigma\).
+
+38. The marks in an examination follow a normal distribution with mean \(75\) and standard deviation \(8\). Students scoring below \(60\) receive additional tuition, while students scoring above \(90\) receive an award. Find the probability that a randomly selected student receives neither additional tuition nor an award.
+
+39. Two independent random variables follow the distributions
+
+   \[
+   X\sim N(50,6^2),\qquad Y\sim N(55,8^2).
+   \]
+
+   Calculate \(P(X>Y)\).
+
+40. The masses of manufactured containers follow a normal distribution with mean \(500\text{ g}\) and standard deviation \(12\text{ g}\). A container is classified as underweight if its mass is below \(480\text{ g}\). In a batch of 500 containers, estimate the number classified as underweight.
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\) follows a normal distribution with unknown mean \(\mu\) and standard deviation \(\sigma\). Given that
+
+   \[
+   P(X<40)=0.1587
+   \]
+
+   and
+
+   \[
+   P(X>70)=0.0228,
+   \]
+
+   determine the values of \(\mu\) and \(\sigma\).
+
+42. The examination scores of students are normally distributed with mean \(72\) and standard deviation \(s\). It is known that \(10\%\) of students score above \(85\). Find \(s\).
+
+43. A manufacturer produces cylindrical containers whose diameters are normally distributed with mean \(10\text{ cm}\) and standard deviation \(0.04\text{ cm}\). A container is rejected if its diameter differs from the mean by more than \(0.08\text{ cm}\). Calculate the probability that a randomly selected container is rejected. Hence, estimate the number rejected in a production run of 2,500 containers.
+
+44. The heights of students in a school are normally distributed with mean \(165\text{ cm}\) and standard deviation \(7\text{ cm}\). Students in the tallest \(2.5\%\) are selected for a sports programme. Determine the minimum height required for selection.
+
+45. Two examination boards use different grading systems. Scores from Board A follow \(X\sim N(68,10^2)\), while scores from Board B follow \(Y\sim N(72,8^2)\). A distinction is awarded to the top \(15\%\) of candidates in each board. Determine the distinction cutoff for each board and compare the cutoffs.
+
+46. The lifetime \(X\), in hours, of an electronic device follows a normal distribution with mean \(1200\) and standard deviation \(150\). A company offers a replacement guarantee for devices that fail within the first \(900\) hours. If 1,000 devices are sold, estimate the number expected to require replacement. Assume independent lifetimes.
+
+47. The masses of cereal packets are normally distributed with mean \(\mu\) and standard deviation \(\sigma\). It is known that \(P(X<490)=0.0668\) and \(P(X>530)=0.0228\). Determine \(\mu\) and \(\sigma\).
+
+48. Two independent variables \(X\) and \(Y\) are normally distributed such that
+
+   \[
+   X\sim N(100,15^2),\qquad Y\sim N(90,12^2).
+   \]
+
+   Find the probability that \(X\) exceeds \(Y\) by at least \(20\).
+
+49. The examination scores of a group of students follow \(X\sim N(70,9^2)\). A teacher selects the top \(25\%\) for an advanced mathematics programme. From the selected students, the top \(10\%\) are awarded scholarships. Determine the minimum original examination score required for a scholarship.
+
+50. The lifetimes of two types of batteries are normally distributed:
+
+   \[
+   X\sim N(800,100^2)
+   \]
+
+   \[
+   Y\sim N(850,80^2).
+   \]
+
+   A customer purchases one battery of each type independently. Determine the probability that the battery of type Y lasts longer than the battery of type X.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 16: Normal Distribution Applications and Transformations
+
+## Set 1: Foundation
+
+1. A random variable \(X\) follows \(X\sim N(50,8^2)\). Define a standardized variable \(Z\) in terms of \(X\).
+
+2. Given \(X\sim N(100,15^2)\), find the standardized value of \(X=115\).
+
+3. A variable \(X\) follows a normal distribution with mean \(40\) and standard deviation \(5\). Find the value of \(X\) corresponding to \(Z=-1.5\).
+
+4. The heights of students follow \(X\sim N(170,6^2)\). Express the probability \(P(164<X<176)\) in terms of the standard normal variable \(Z\).
+
+5. Let \(Z\sim N(0,1)\). Find \(P(-1<Z<1)\).
+
+6. A random variable \(X\) follows \(X\sim N(80,10^2)\). Find the probability that \(X\) is within two standard deviations of its mean.
+
+7. The masses of packets follow \(X\sim N(500,20^2)\). Determine the mass corresponding to \(Z=1.25\).
+
+8. The examination scores of students follow \(X\sim N(65,12^2)\). Find the probability that a student scores between \(53\) and \(77\).
+
+9. Let \(X\sim N(30,4^2)\). Find the probability that \(X\) differs from its mean by more than \(8\).
+
+10. A random variable \(X\) follows a normal distribution with mean \(100\) and standard deviation \(15\). Find the interval symmetric about the mean that contains approximately \(68\%\) of observations.
+
+## Set 2: Intermediate
+
+11. The heights of adult men follow \(X\sim N(175,7^2)\). Find the probability that a randomly selected man has a height within one standard deviation of the mean.
+
+12. The lifetimes of batteries follow \(X\sim N(600,80^2)\). Find the probability that a battery lasts between \(520\) and \(760\) hours.
+
+13. The scores of students follow \(X\sim N(72,9^2)\). Find the two values \(a\) and \(b\), symmetric about the mean, such that \(P(a<X<b)=0.95\).
+
+14. A manufacturer produces rods with lengths following \(X\sim N(100,2^2)\). Find the probability that a randomly selected rod differs from the mean length by more than \(3\text{ cm}\).
+
+15. The weights of newborn babies follow \(X\sim N(3.4,0.5^2)\), measured in kilograms. Find the probability that a randomly selected baby weighs between \(2.9\) and \(4.4\text{ kg}\).
+
+16. A variable \(X\) follows \(X\sim N(\mu,10^2)\). Given that \(P(X>90)=0.8413\), determine \(\mu\).
+
+17. The masses of manufactured products follow \(X\sim N(250,\sigma^2)\). Given that \(P(X<240)=0.3085\), find \(\sigma\).
+
+18. Examination marks follow \(X\sim N(68,11^2)\). Find the interval containing the central \(90\%\) of examination scores.
+
+19. The daily sales of a company follow \(X\sim N(1200,150^2)\). Find the probability that sales are within \(100\) units of the mean.
+
+20. The lengths of fish in a lake follow \(X\sim N(35,5^2)\). Find the probability that the length of a randomly selected fish is more than \(40\text{ cm}\) or less than \(25\text{ cm}\).
+
+## Set 3: Upper Intermediate
+
+21. The examination scores of students follow \(X\sim N(70,8^2)\). A teacher selects students whose scores are within the central \(80\%\) of the distribution. Determine the lower and upper score boundaries.
+
+22. The lifetimes of a particular type of light bulb follow \(X\sim N(1000,120^2)\). Find the probability that a bulb lasts between \(900\) and \(1150\) hours.
+
+23. A manufacturer produces components with diameters following \(X\sim N(20,0.15^2)\), measured in millimetres. Components are acceptable if their diameters are within \(0.3\text{ mm}\) of the mean. Find the percentage of acceptable components.
+
+24. The heights of students follow \(X\sim N(168,6^2)\). Find the height interval that contains the central \(99\%\) of students.
+
+25. The marks in an examination follow \(X\sim N(75,10^2)\). Students scoring within the central \(60\%\) receive a particular award. Determine the minimum and maximum scores for the award.
+
+26. A random variable \(X\) follows a normal distribution with mean \(\mu\) and standard deviation \(\sigma\). Given that
+
+   \[
+   P(X<45)=0.0668,\qquad P(X<65)=0.8413,
+   \]
+
+   determine \(\mu\) and \(\sigma\).
+
+27. The masses of packets of sugar follow \(X\sim N(1.02,0.04^2)\), measured in kilograms. A packet is underweight if its mass is below \(0.95\text{ kg}\) and overweight if its mass exceeds \(1.10\text{ kg}\). Find the probability that a packet is outside the acceptable range.
+
+28. The examination scores of students in two independent classes follow
+
+   \[
+   X\sim N(65,9^2),\qquad Y\sim N(72,7^2).
+   \]
+
+   Find the probability that a randomly selected student from class Y scores higher than a randomly selected student from class X.
+
+29. The lifetimes of two independent machines follow
+
+   \[
+   X\sim N(5000,400^2),\qquad Y\sim N(5200,350^2).
+   \]
+
+   Find the probability that machine Y lasts at least \(500\) hours longer than machine X.
+
+30. A random variable \(X\) follows \(X\sim N(100,12^2)\). A new variable is defined by \(Y=2X+15\). Determine the distribution of \(Y\).
+
+## Set 4: Advanced IB Applications
+
+31. A variable \(X\) follows \(X\sim N(60,8^2)\). A transformation is defined by \(Y=3X-20\). Find the mean, variance and standard deviation of \(Y\).
+
+32. The examination scores of students follow \(X\sim N(70,10^2)\). A school converts the scores using the transformation
+
+   \[
+   Y=1.2X+5.
+   \]
+
+   Determine the distribution of \(Y\) and the probability that a student obtains a transformed score above \(90\).
+
+33. The weights of products follow \(X\sim N(500,15^2)\). Each product is subjected to a measurement process that adds a normally distributed error \(E\sim N(0,3^2)\), independently of \(X\). If the recorded weight is \(Y=X+E\), determine the distribution of \(Y\).
+
+34. The lifetimes of two independent components follow
+
+   \[
+   X\sim N(1000,100^2),\qquad Y\sim N(1200,150^2).
+   \]
+
+   Find the probability that the combined lifetime \(X+Y\) exceeds \(2400\) hours.
+
+35. Two independent random variables follow
+
+   \[
+   X\sim N(40,5^2),\qquad Y\sim N(25,3^2).
+   \]
+
+   Find the distribution of \(D=X-Y\), and calculate \(P(D>20)\).
+
+36. A factory produces components whose lengths follow \(X\sim N(50,0.5^2)\). A component is accepted if its length lies between \(49.2\text{ cm}\) and \(50.8\text{ cm}\). Find the probability that a component is accepted. Hence, estimate the number of acceptable components in a production batch of 4,000.
+
+37. The heights of adult men follow \(X\sim N(178,7^2)\), while the heights of adult women follow \(Y\sim N(165,6^2)\). A man and a woman are selected independently. Find the probability that the woman is taller than the man.
+
+38. The examination scores of two independent students follow
+
+   \[
+   X\sim N(80,8^2),\qquad Y\sim N(75,10^2).
+   \]
+
+   Find the probability that the difference between their scores is greater than \(10\) marks in favour of student X.
+
+39. A company manufactures bottles whose volumes follow \(X\sim N(750,12^2)\), measured in millilitres. Each bottle is filled with an additional \(5\text{ ml}\) of liquid. Determine the probability that the final volume exceeds \(770\text{ ml}\).
+
+40. The lifetimes of two independent types of batteries follow
+
+   \[
+   X\sim N(900,100^2),\qquad Y\sim N(950,80^2).
+   \]
+
+   A device uses both batteries in parallel, and the device continues operating as long as at least one battery functions. Assuming independent lifetimes, calculate the probability that the device operates for more than \(1000\) hours.
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\) follows \(X\sim N(\mu,\sigma^2)\). Given that
+
+   \[
+   P(X<30)=0.0228
+   \]
+
+   and
+
+   \[
+   P(X>70)=0.1587,
+   \]
+
+   determine the mean and standard deviation.
+
+42. Two independent normally distributed variables \(X\) and \(Y\) have means \(60\) and \(50\), respectively. Their standard deviations are \(8\) and \(6\), respectively. Find the probability that
+
+   \[
+   2X-Y>80.
+   \]
+
+43. The masses of two independently selected packages follow
+
+   \[
+   X\sim N(2.5,0.15^2),\qquad Y\sim N(3.0,0.2^2).
+   \]
+
+   Find the probability that their combined mass is greater than \(5.8\text{ kg}\).
+
+44. The examination scores of students follow \(X\sim N(70,9^2)\). A new grading system transforms each score using
+
+   \[
+   Y=aX+b.
+   \]
+
+   Under this system, the mean score becomes \(80\) and the standard deviation becomes \(12\). Determine \(a\) and \(b\).
+
+45. A manufacturer produces two independent components. Their lifetimes, in hours, are normally distributed as
+
+   \[
+   X\sim N(800,90^2),\qquad Y\sim N(1000,120^2).
+   \]
+
+   The total operating lifetime is \(T=X+Y\). Find the probability that \(T\) exceeds \(2000\) hours.
+
+46. A school has two independent examinations, Mathematics and Physics. Mathematics scores follow \(X\sim N(72,10^2)\), while Physics scores follow \(Y\sim N(68,8^2)\). A student receives a combined score \(S=X+Y\). Find the probability that the combined score exceeds \(160\).
+
+47. The heights of students in a school follow \(X\sim N(\mu,\sigma^2)\). It is known that \(20\%\) of students are shorter than \(160\text{ cm}\), while \(10\%\) are taller than \(180\text{ cm}\). Determine \(\mu\) and \(\sigma\).
+
+48. A company produces electronic devices whose operating lifetimes follow \(X\sim N(1500,180^2)\). Each device is inspected after \(1200\) hours. Devices that have failed are replaced immediately. Assuming independent lifetimes for successive devices, find the probability that a device survives the inspection period. Hence, calculate the probability that at least one of three independently selected devices survives beyond \(1200\) hours.
+
+49. Two independent variables \(X\) and \(Y\) follow normal distributions with
+
+   \[
+   X\sim N(100,12^2),\qquad Y\sim N(95,8^2).
+   \]
+
+   A new variable is defined by
+
+   \[
+   W=3X-2Y.
+   \]
+
+   Determine the distribution of \(W\), and calculate \(P(W>130)\).
+
+50. A manufacturer produces two types of precision components, A and B. Their lengths are independently normally distributed:
+
+   \[
+   X\sim N(25,0.3^2),\qquad Y\sim N(24.5,0.4^2).
+   \]
+
+   A component pair is assembled if the difference between their lengths is between \(0.1\text{ cm}\) and \(1.0\text{ cm}\). Find the probability that a randomly selected pair can be assembled.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 17: Normal Approximation to Binomial and Poisson Distributions
+
+## Set 1: Foundation
+
+1. A fair coin is tossed 100 times. Let \(X\) represent the number of heads obtained. State the distribution of \(X\), its mean and its variance.
+
+2. A biased coin has a probability of \(0.4\) of landing heads. It is tossed 200 times. Let \(X\) represent the number of heads. State the mean and standard deviation of \(X\).
+
+3. A multiple-choice examination has 50 questions, each with four options. A student guesses every answer. Find the mean and standard deviation of the number of correct answers.
+
+4. A factory produces items, each having a probability of \(0.08\) of being defective. A sample of 500 items is selected. Find the mean and standard deviation of the number of defective items.
+
+5. A basketball player has a probability of \(0.7\) of scoring a free throw. The player takes 150 independent shots. Find the mean and standard deviation of the number of successful shots.
+
+6. State the conditions under which a binomial distribution can be approximated by a normal distribution.
+
+7. A random variable \(X\) follows \(X\sim B(100,0.5)\). Explain why a normal approximation is appropriate.
+
+8. A random variable \(X\) follows \(X\sim B(200,0.03)\). Determine whether a normal approximation is appropriate, giving a reason.
+
+9. A factory produces 400 items, each with a probability of \(0.5\) of being defective. Using a normal approximation, estimate the probability that between 180 and 220 items are defective.
+
+10. A call centre receives calls according to a Poisson distribution with mean 100 calls per hour. State the mean and standard deviation of the number of calls received in one hour.
+
+## Set 2: Intermediate
+
+11. A factory produces components, each with a probability of \(0.1\) of being defective. A sample of 200 components is selected independently. Using a normal approximation, estimate the probability that fewer than 25 components are defective.
+
+12. A fair coin is tossed 300 times. Using a normal approximation, find the probability of obtaining at least 165 heads.
+
+13. A basketball player scores a free throw with probability \(0.75\). The player takes 160 independent shots. Using a normal approximation, estimate the probability that the player scores between 110 and 130 successful shots.
+
+14. A company manufactures light bulbs, each having a probability of \(0.02\) of being faulty. A batch contains 1,000 bulbs. Using a normal approximation, estimate the probability that at most 25 bulbs are faulty.
+
+15. A student answers 250 multiple-choice questions by guessing. Each question has five possible answers, with only one correct answer. Using a normal approximation, estimate the probability that the student obtains at least 60 correct answers.
+
+16. A factory produces bottles, each having a probability of \(0.95\) of meeting the required quality standard. A sample of 400 bottles is inspected. Estimate the probability that at least 370 bottles meet the standard.
+
+17. A supermarket finds that \(35\%\) of customers use its loyalty card. On a particular day, 600 customers visit the supermarket. Using a normal approximation, estimate the probability that between 190 and 230 customers use the loyalty card.
+
+18. A random variable \(X\) follows \(X\sim B(500,0.4)\). Use a normal approximation to estimate \(P(X>220)\).
+
+19. The number of emails received by a company in one hour follows a Poisson distribution with mean 80. Using a normal approximation, estimate the probability that more than 90 emails are received in an hour.
+
+20. A hospital receives an average of 120 emergency calls per day. Assuming the number of calls follows a Poisson distribution, use a normal approximation to estimate the probability that between 110 and 135 calls are received in a day.
+
+## Set 3: Upper Intermediate
+
+21. A manufacturer produces electronic components, each having a probability of \(0.06\) of being defective. A random sample of 600 components is selected. Using a normal approximation, calculate the probability that the number of defective components is between 25 and 45 inclusive.
+
+22. A coin has a probability of \(0.52\) of landing heads. It is tossed 500 times. Using a normal approximation, estimate the probability of obtaining fewer than 250 heads.
+
+23. A basketball player has a probability of \(0.8\) of scoring a successful shot. The player takes 250 independent shots. Find the probability that the number of successful shots is at least 210, using a normal approximation.
+
+24. A factory produces packets of cereal, each having a probability of \(0.04\) of being underweight. A sample of 800 packets is selected. Using a normal approximation, estimate the probability that fewer than 40 packets are underweight.
+
+25. A school finds that \(65\%\) of students prefer online learning. A random sample of 400 students is selected. Using a normal approximation, estimate the probability that more than 280 students prefer online learning.
+
+26. A company receives an average of 150 customer complaints per week. The number of complaints follows a Poisson distribution. Use a normal approximation to estimate the probability that the company receives between 135 and 165 complaints in a week.
+
+27. A call centre receives an average of 250 calls per hour. Assuming a Poisson distribution, estimate the probability that the number of calls in an hour exceeds 270.
+
+28. A hospital records an average of 400 patient visits per day. The number of visits follows a Poisson distribution. Use a normal approximation to estimate the probability that fewer than 380 patients visit the hospital.
+
+29. A factory produces items with a \(0.7\) probability of passing quality inspection. A sample of 1,000 items is inspected. Find the approximate probability that at least 720 items pass inspection.
+
+30. A random variable \(X\) follows \(X\sim B(n,0.4)\). It is known that the normal approximation gives a mean of 120. Determine \(n\), the variance and the standard deviation of \(X\).
+
+## Set 4: Advanced IB Applications
+
+31. A factory produces components, each having a probability of \(0.08\) of being defective. A random sample of 1,200 components is selected. Using a normal approximation, estimate the probability that the number of defective components is between 80 and 110 inclusive.
+
+32. A student guesses the answers to 400 multiple-choice questions. Each question has four possible answers, with only one correct answer. Using a normal approximation, find the probability that the student obtains between 90 and 120 correct answers.
+
+33. A manufacturer produces light bulbs, each having a probability of \(0.03\) of being faulty. A batch contains 2,000 bulbs. Using a normal approximation, estimate the probability that fewer than 50 bulbs are faulty.
+
+34. A company finds that \(72\%\) of its customers renew their subscriptions. A random sample of 800 customers is selected. Using a normal approximation, estimate the probability that at least 590 customers renew their subscriptions.
+
+35. A machine produces items with a probability of \(0.92\) of meeting quality standards. A sample of 1,500 items is inspected. Using a normal approximation, find the probability that between 1,350 and 1,400 items meet the standards.
+
+36. A delivery company receives an average of 225 orders per day. The number of orders follows a Poisson distribution. Using a normal approximation, estimate the probability that the company receives more than 240 orders on a particular day.
+
+37. A bank processes an average of 500 transactions per hour. The number of transactions follows a Poisson distribution. Using a normal approximation, estimate the probability that the number of transactions is between 470 and 530 in an hour.
+
+38. A hospital records an average of 625 patient visits per day. Assuming a Poisson distribution, estimate the probability that the number of visits exceeds 650 on a particular day.
+
+39. A random variable \(X\) follows \(X\sim B(n,0.25)\). Using a normal approximation, it is known that the mean is 150. Find \(n\), the variance and the standard deviation. Then estimate \(P(X>170)\).
+
+40. A factory produces components with a probability of \(0.15\) of being defective. A sample of \(n\) components is selected. The mean number of defective components is 90. Using a normal approximation, estimate the probability that fewer than 100 components are defective.
+
+## Set 5: IB Challenge
+
+41. A manufacturer produces electronic components, each having a probability of \(0.04\) of being defective. A random sample of 2,500 components is selected. Using a normal approximation, find the probability that the number of defective components differs from its expected value by at most 15.
+
+42. A football player scores a penalty with probability \(0.85\). The player takes 500 independent penalties. Using a normal approximation, calculate the probability that the number of successful penalties is at least 435.
+
+43. A company finds that \(60\%\) of its customers prefer product A. A random sample of 1,000 customers is selected. Using a normal approximation, estimate the probability that the number who prefer product A exceeds the number who prefer product B by at least 250.
+
+44. A factory produces items with a probability of \(0.05\) of being defective. A sample of 1,000 items is inspected. Using a normal approximation, estimate the probability that the number of defective items is between 40 and 60. Hence, determine the probability that the number of defective items lies outside this interval.
+
+45. A call centre receives calls according to a Poisson distribution with mean 400 calls per hour. Using a normal approximation, estimate the probability that the number of calls received in a particular hour is more than 420 or fewer than 380.
+
+46. A hospital receives an average of 900 patients per day. Assuming a Poisson distribution, use a normal approximation to estimate the probability that the number of patients received in a day is within \(5\%\) of the mean.
+
+47. A random variable \(X\) follows \(X\sim B(n,0.3)\). Its normal approximation has a standard deviation of 9. Determine the value of \(n\), the mean and the variance of \(X\). Hence, estimate \(P(X\geq 100)\).
+
+48. A company manufactures batteries, each having a probability of \(0.9\) of passing a quality test. A sample of 1,000 batteries is selected. Using a normal approximation, determine the probability that at least 920 batteries pass the test. If the company requires at least 920 batteries to pass, estimate the probability that the batch meets this requirement.
+
+49. A random variable \(X\) follows \(X\sim B(n,p)\). It is known that its normal approximation has mean 160 and variance 64. Determine \(n\) and \(p\). Hence, estimate the probability that \(X\) is between 150 and 175 inclusive.
+
+50. A factory manufactures products with a probability of \(0.08\) of being defective. A shipment contains 3,000 products. The shipment is rejected if more than 270 products are defective. Using a normal approximation, calculate the probability that the shipment is rejected.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 18: Joint Probability Distributions
+
+## Set 1: Foundation
+
+1. Two discrete random variables \(X\) and \(Y\) have the following joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 |
+   |---|---:|---:|
+   | 0 | 0.2 | 0.3 |
+   | 1 | 0.1 | 0.4 |
+
+   Verify that the table represents a valid joint probability distribution.
+
+2. Using the joint probability distribution in Question 1, find \(P(X=0)\) and \(P(Y=1)\).
+
+3. Using the same distribution, calculate \(P(X=1,Y=0)\).
+
+4. Using the same distribution, calculate \(P(X+Y=1)\).
+
+5. Two random variables \(X\) and \(Y\) have a joint probability distribution given by:
+
+   | \(X\backslash Y\) | 1 | 2 |
+   |---|---:|---:|
+   | 1 | 0.15 | 0.25 |
+   | 2 | 0.35 | 0.25 |
+
+   Find the marginal probability distribution of \(X\).
+
+6. Using the distribution in Question 5, find the marginal probability distribution of \(Y\).
+
+7. Given the joint probability distribution in Question 5, calculate \(P(X=2,Y=2)\).
+
+8. Using the distribution in Question 5, find \(P(X>Y)\).
+
+9. Two random variables \(X\) and \(Y\) have joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 | 2 |
+   |---|---:|---:|---:|
+   | 0 | 0.1 | 0.2 | 0.1 |
+   | 1 | 0.2 | 0.3 | 0.1 |
+
+   Find \(P(X=1)\), \(P(Y=2)\) and \(P(X=1,Y=1)\).
+
+10. Using the distribution in Question 9, calculate \(P(X+Y\leq 2)\).
+
+## Set 2: Intermediate
+
+11. Two discrete random variables \(X\) and \(Y\) have joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 | 2 |
+   |---|---:|---:|---:|
+   | 0 | 0.10 | 0.15 | 0.05 |
+   | 1 | 0.20 | 0.25 | 0.10 |
+   | 2 | 0.05 | 0.05 | 0.05 |
+
+   Find the marginal distributions of \(X\) and \(Y\).
+
+12. Using the distribution in Question 11, calculate \(P(X=1\mid Y=1)\).
+
+13. Using the distribution in Question 11, calculate \(P(Y=2\mid X=1)\).
+
+14. Determine whether \(X\) and \(Y\) are independent using the joint distribution in Question 11.
+
+15. A joint probability density function is given by
+
+   \[
+   f(x,y)=kxy,\qquad 0\leq x\leq 2,\quad 0\leq y\leq 1.
+   \]
+
+   Find the constant \(k\).
+
+16. For the joint density function in Question 15, find the marginal probability density functions of \(X\) and \(Y\).
+
+17. Using the joint density function in Question 15, calculate \(P(X<1,Y<0.5)\).
+
+18. Two random variables have joint probability density function
+
+   \[
+   f(x,y)=k(x+y),\qquad 0\leq x\leq 1,\quad 0\leq y\leq 1.
+   \]
+
+   Find the value of \(k\).
+
+19. Using the joint density function in Question 18, calculate \(P(X+Y<1)\).
+
+20. The joint probability density function of two continuous random variables is
+
+   \[
+   f(x,y)=2,\qquad 0<y<x<1.
+   \]
+
+   Verify that it is a valid joint density function and calculate \(P(Y<X/2)\).
+
+## Set 3: Upper Intermediate
+
+21. Two random variables \(X\) and \(Y\) have joint probability distribution:
+
+   | \(X\backslash Y\) | 1 | 2 | 3 |
+   |---|---:|---:|---:|
+   | 1 | 0.05 | 0.10 | 0.05 |
+   | 2 | 0.10 | 0.20 | 0.10 |
+   | 3 | 0.05 | 0.15 | 0.20 |
+
+   Calculate \(E(X)\) and \(E(Y)\).
+
+22. Using the distribution in Question 21, calculate \(E(XY)\).
+
+23. Using the distribution in Question 21, calculate \(\operatorname{Var}(X)\).
+
+24. Using the distribution in Question 21, calculate \(\operatorname{Var}(Y)\).
+
+25. Using the distribution in Question 21, calculate \(\operatorname{Cov}(X,Y)\).
+
+26. Determine the correlation coefficient between \(X\) and \(Y\) using the distribution in Question 21.
+
+27. Two discrete random variables \(X\) and \(Y\) have joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 |
+   |---|---:|---:|
+   | 0 | 0.3 | 0.2 |
+   | 1 | 0.2 | 0.3 |
+
+   Determine whether \(X\) and \(Y\) are independent.
+
+28. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=8xy,\qquad 0<x<y<1.
+   \]
+
+   Find the marginal density functions of \(X\) and \(Y\).
+
+29. Using the joint density function in Question 28, calculate \(P(X+Y<1)\).
+
+30. The joint density function of two continuous random variables is
+
+   \[
+   f(x,y)=k(x^2+y^2),\qquad 0<x<1,\quad 0<y<1.
+   \]
+
+   Find \(k\), and hence calculate \(P(X<0.5,Y<0.5)\).
+
+## Set 4: Advanced IB Applications
+
+31. The joint probability density function of two random variables \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=k(x+y),\qquad 0<x<2,\quad 0<y<2.
+   \]
+
+   Find \(k\), and determine the marginal density functions.
+
+32. Using the joint density function in Question 31, calculate \(P(X>Y)\).
+
+33. Using the joint density function in Question 31, calculate \(P(X+Y<2)\).
+
+34. The joint density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=6(1-x-y),\qquad x>0,\quad y>0,\quad x+y<1.
+   \]
+
+   Find the marginal density functions of \(X\) and \(Y\).
+
+35. Using the joint density function in Question 34, calculate \(P(X<0.25,Y<0.25)\).
+
+36. The joint density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=12xy^2,\qquad 0<x<1,\quad 0<y<1.
+   \]
+
+   Determine whether \(X\) and \(Y\) are independent.
+
+37. Two random variables \(X\) and \(Y\) have the following joint probability distribution:
+
+   | \(X\backslash Y\) | 0 | 1 | 2 |
+   |---|---:|---:|---:|
+   | 0 | 0.10 | 0.10 | 0.05 |
+   | 1 | 0.15 | 0.20 | 0.10 |
+   | 2 | 0.05 | 0.10 | 0.15 |
+
+   Calculate the covariance and correlation coefficient.
+
+38. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=2,\qquad 0<x<1,\quad 0<y<1-x.
+   \]
+
+   Calculate \(E(X)\), \(E(Y)\) and \(E(X+Y)\).
+
+39. Using the joint density function in Question 38, calculate \(P(X+Y>0.5)\).
+
+40. A business records the daily sales \(X\) of product A and \(Y\) of product B. Their joint probability distribution is:
+
+   | \(X\backslash Y\) | 0 | 1 | 2 |
+   |---|---:|---:|---:|
+   | 0 | 0.05 | 0.10 | 0.05 |
+   | 1 | 0.10 | 0.25 | 0.15 |
+   | 2 | 0.05 | 0.10 | 0.15 |
+
+   Calculate the expected combined sales \(E(X+Y)\) and the variance of \(X+Y\).
+
+## Set 5: IB Challenge
+
+41. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=kxy,\qquad 0<y<x<2.
+   \]
+
+   Find \(k\), determine the marginal density functions, and calculate \(P(Y<X/2)\).
+
+42. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=k(x+y),\qquad 0<x<y<2.
+   \]
+
+   Determine \(k\), and calculate \(P(X+Y<2)\).
+
+43. Two random variables \(X\) and \(Y\) have joint probability density function
+
+   \[
+   f(x,y)=12x(1-y),\qquad 0<x<1,\quad 0<y<1.
+   \]
+
+   Determine whether \(X\) and \(Y\) are independent. Find \(E(XY)\), \(E(X)\) and \(E(Y)\).
+
+44. A joint probability density function is defined by
+
+   \[
+   f(x,y)=k e^{-(x+y)},\qquad x>0,\quad y>0.
+   \]
+
+   Find \(k\), determine the marginal density functions, and establish whether \(X\) and \(Y\) are independent.
+
+45. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=k(x^2+y^2),\qquad 0<x<2,\quad 0<y<2.
+   \]
+
+   Find \(k\), calculate \(E(X)\) and \(E(Y)\), and determine \(\operatorname{Cov}(X,Y)\).
+
+46. Two random variables \(X\) and \(Y\) have joint probability density function
+
+   \[
+   f(x,y)=2,\qquad 0<x<y<1.
+   \]
+
+   Find the conditional density function \(f_{X\mid Y}(x\mid y)\), and calculate \(P(X<0.5\mid Y=0.8)\).
+
+47. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=6,\qquad 0<x<y<1.
+   \]
+
+   Calculate \(E(X\mid Y=y)\) and \(E(Y)\).
+
+48. Two random variables \(X\) and \(Y\) have joint probability density function
+
+   \[
+   f(x,y)=k(x+y),\qquad 0<x<1,\quad 0<y<1.
+   \]
+
+   Find \(k\), calculate \(E(XY)\), and determine whether \(X\) and \(Y\) are independent.
+
+49. The joint probability density function of \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=24xy,\qquad 0<x<y<1.
+   \]
+
+   Verify that this is a valid joint density function. Find the marginal density functions and calculate \(P(X<0.5\mid Y>0.5)\).
+
+50. The joint probability density function of two random variables \(X\) and \(Y\) is
+
+   \[
+   f(x,y)=kxy,\qquad 0<x<1,\quad 0<y<2.
+   \]
+
+   Find \(k\), calculate \(E(X)\), \(E(Y)\), \(\operatorname{Var}(X)\), \(\operatorname{Var}(Y)\), and \(\operatorname{Cov}(X,Y)\). Determine whether \(X\) and \(Y\) are independent.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 19: Expected Value and Variance of Random Variables
+
+## Set 1: Foundation
+
+1. A discrete random variable \(X\) has the following probability distribution:
+
+   | \(x\) | 1 | 2 | 3 | 4 |
+   |---|---:|---:|---:|---:|
+   | \(P(X=x)\) | 0.1 | 0.2 | 0.4 | 0.3 |
+
+   Calculate \(E(X)\).
+
+2. Using the distribution in Question 1, calculate \(E(X^2)\).
+
+3. Using the distribution in Question 1, calculate \(\operatorname{Var}(X)\).
+
+4. A random variable \(X\) takes values \(0,1,2,3\) with probabilities \(0.2,0.3,0.3,0.2\), respectively. Find the expected value and variance of \(X\).
+
+5. A fair six-sided die is rolled once. Let \(X\) represent the number obtained. Find \(E(X)\) and \(\operatorname{Var}(X)\).
+
+6. A coin is tossed three times. Let \(X\) represent the number of heads obtained. Find the probability distribution of \(X\), its expected value and its variance.
+
+7. A random variable \(X\) follows a binomial distribution \(X\sim B(20,0.3)\). Find its expected value and variance.
+
+8. A random variable \(X\) follows a Poisson distribution with parameter \(\lambda=5\). Find its expected value and variance.
+
+9. A random variable \(X\) follows a normal distribution \(X\sim N(40,7^2)\). State its expected value and variance.
+
+10. A random variable \(X\) has \(E(X)=12\) and \(\operatorname{Var}(X)=9\). Find \(E(3X+5)\) and \(\operatorname{Var}(3X+5)\).
+
+## Set 2: Intermediate
+
+11. A random variable \(X\) has the following probability distribution:
+
+   | \(x\) | 0 | 1 | 2 | 3 | 4 |
+   |---|---:|---:|---:|---:|---:|
+   | \(P(X=x)\) | 0.15 | 0.20 | 0.30 | 0.25 | 0.10 |
+
+   Calculate \(E(X)\), \(E(X^2)\) and \(\operatorname{Var}(X)\).
+
+12. A random variable \(X\) has probability distribution
+
+   \[
+   P(X=x)=kx,\qquad x=1,2,3,4.
+   \]
+
+   Find \(k\), and hence calculate \(E(X)\).
+
+13. A random variable \(X\) takes values \(1,2,3\) with probabilities \(k,2k,3k\), respectively. Determine \(k\), the expected value and the variance.
+
+14. A random variable \(X\) has \(E(X)=8\) and \(\operatorname{Var}(X)=16\). Find:
+
+   a. \(E(2X-3)\)
+
+   b. \(\operatorname{Var}(2X-3)\)
+
+   c. \(E((2X-3)^2)\)
+
+15. The number of customers arriving at a shop in one hour follows a Poisson distribution with mean \(6\). Find the expected value and variance of the number of customers arriving in three independent hours.
+
+16. A random variable \(X\) follows \(X\sim B(50,0.4)\). Let \(Y=3X+2\). Find \(E(Y)\) and \(\operatorname{Var}(Y)\).
+
+17. A fair die is rolled twice. Let \(X\) be the sum of the two outcomes. Determine \(E(X)\) and \(\operatorname{Var}(X)\).
+
+18. A game involves rolling a fair die. A player wins Ksh 100 if a 6 is obtained, loses Ksh 20 if a 1 is obtained, and receives nothing otherwise. Find the expected monetary gain per game.
+
+19. A random variable \(X\) has mean \(15\) and variance \(25\). A new variable is defined by
+
+   \[
+   Y=\frac{X-15}{5}.
+   \]
+
+   Find \(E(Y)\) and \(\operatorname{Var}(Y)\).
+
+20. Two independent random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=5,\quad E(Y)=8,
+   \]
+
+   \[
+   \operatorname{Var}(X)=4,\quad \operatorname{Var}(Y)=9.
+   \]
+
+   Find \(E(2X+3Y)\) and \(\operatorname{Var}(2X+3Y)\).
+
+## Set 3: Upper Intermediate
+
+21. A random variable \(X\) has the probability distribution
+
+   | \(x\) | -2 | -1 | 0 | 1 | 2 |
+   |---|---:|---:|---:|---:|---:|
+   | \(P(X=x)\) | 0.1 | 0.2 | 0.4 | 0.2 | 0.1 |
+
+   Calculate \(E(X)\) and \(\operatorname{Var}(X)\).
+
+22. A random variable \(X\) has probability density function
+
+   \[
+   f(x)=kx,\qquad 0<x<2.
+   \]
+
+   Find \(k\), \(E(X)\) and \(\operatorname{Var}(X)\).
+
+23. A continuous random variable \(X\) has probability density function
+
+   \[
+   f(x)=k(1-x),\qquad 0<x<1.
+   \]
+
+   Determine \(k\), the expected value and the variance.
+
+24. A random variable \(X\) has probability density function
+
+   \[
+   f(x)=3x^2,\qquad 0<x<1.
+   \]
+
+   Calculate \(E(X)\), \(E(X^2)\) and \(\operatorname{Var}(X)\).
+
+25. A random variable \(X\) has \(E(X)=10\), \(\operatorname{Var}(X)=16\), and \(Y=4-2X\). Find \(E(Y)\), \(\operatorname{Var}(Y)\) and \(E(Y^2)\).
+
+26. Two independent random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=4,\quad E(Y)=7,
+   \]
+
+   \[
+   \operatorname{Var}(X)=9,\quad \operatorname{Var}(Y)=16.
+   \]
+
+   Find the expected value and variance of \(3X-2Y\).
+
+27. A shop sells two products independently. The daily sales revenue from product A has mean Ksh 4,000 and standard deviation Ksh 500. Product B has mean Ksh 6,000 and standard deviation Ksh 800. Find the expected total revenue and its standard deviation.
+
+28. A random variable \(X\) follows a binomial distribution \(B(n,p)\). Given that \(E(X)=12\) and \(\operatorname{Var}(X)=7.2\), determine \(n\) and \(p\).
+
+29. A random variable \(X\) follows a Poisson distribution. Given that
+
+   \[
+   E(X^2)=30,\qquad \operatorname{Var}(X)=6,
+   \]
+
+   determine the parameter \(\lambda\).
+
+30. A random variable \(X\) has mean \(20\) and variance \(25\). Another random variable is defined by
+
+   \[
+   Y=aX+b.
+   \]
+
+   Given that \(E(Y)=50\) and \(\operatorname{Var}(Y)=100\), determine the possible values of \(a\) and \(b\).
+
+## Set 4: Advanced IB Applications
+
+31. A random variable \(X\) has probability distribution
+
+   \[
+   P(X=x)=k(x+1),\qquad x=0,1,2,3,4.
+   \]
+
+   Find \(k\), \(E(X)\) and \(\operatorname{Var}(X)\).
+
+32. A continuous random variable \(X\) has probability density function
+
+   \[
+   f(x)=kx^2,\qquad 0<x<3.
+   \]
+
+   Determine \(k\), the mean and the variance.
+
+33. The probability density function of \(X\) is
+
+   \[
+   f(x)=k(4-x^2),\qquad 0<x<2.
+   \]
+
+   Find \(k\), \(E(X)\) and \(\operatorname{Var}(X)\).
+
+34. Two independent random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=10,\quad E(Y)=15,
+   \]
+
+   \[
+   \operatorname{Var}(X)=4,\quad \operatorname{Var}(Y)=9.
+   \]
+
+   Find the mean and variance of
+
+   \[
+   Z=5X-2Y+7.
+   \]
+
+35. Two random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=6,\quad E(Y)=8,
+   \]
+
+   \[
+   \operatorname{Var}(X)=16,\quad \operatorname{Var}(Y)=25,
+   \]
+
+   and \(\operatorname{Cov}(X,Y)=10\).
+
+   Calculate \(\operatorname{Var}(3X-2Y)\).
+
+36. Two random variables \(X\) and \(Y\) have standard deviations \(4\) and \(6\), respectively, and correlation coefficient \(0.5\). Calculate the variance of \(2X+3Y\).
+
+37. A company manufactures products whose weights have mean \(500\text{ g}\) and standard deviation \(12\text{ g}\). A random sample of 25 independent products is selected. Let \(S\) represent the total weight. Find \(E(S)\) and \(\operatorname{Var}(S)\).
+
+38. A machine produces 100 independent components. Each component has a probability of \(0.03\) of being defective. Let \(X\) represent the number of defective components. Find \(E(X)\), \(\operatorname{Var}(X)\) and the standard deviation of \(X\).
+
+39. A game has the following possible monetary outcomes:
+
+   | Gain (Ksh) | -100 | 0 | 200 | 500 |
+   |---|---:|---:|---:|---:|
+   | Probability | 0.2 | 0.3 | 0.4 | 0.1 |
+
+   Calculate the expected gain and variance of the gain.
+
+40. A random variable \(X\) has mean \(12\) and variance \(9\). A transformation is defined by
+
+   \[
+   Y=2X^2-3X.
+   \]
+
+   Explain why the given information is insufficient to determine \(E(Y)\), and identify the additional moment information required.
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\) has probability density function
+
+   \[
+   f(x)=kx(2-x),\qquad 0<x<2.
+   \]
+
+   Find \(k\), \(E(X)\), \(E(X^2)\) and \(\operatorname{Var}(X)\).
+
+42. A continuous random variable \(X\) has probability density function
+
+   \[
+   f(x)=ke^{-2x},\qquad x>0.
+   \]
+
+   Determine \(k\), \(E(X)\) and \(\operatorname{Var}(X)\).
+
+43. Two random variables \(X\) and \(Y\) have
+
+   \[
+   E(X)=5,\quad E(Y)=10,
+   \]
+
+   \[
+   \operatorname{Var}(X)=16,\quad \operatorname{Var}(Y)=25,
+   \]
+
+   and \(\operatorname{Cov}(X,Y)=-8\).
+
+   Find the mean and variance of
+
+   \[
+   Z=4X+3Y-12.
+   \]
+
+44. Two independent random variables \(X\) and \(Y\) have
+
+   \[
+   X\sim B(40,0.3),\qquad Y\sim B(60,0.2).
+   \]
+
+   Find the expected value and variance of \(X+Y\), and determine the standard deviation.
+
+45. A random variable \(X\) follows a Poisson distribution with parameter \(\lambda\). Given that
+
+   \[
+   E(X^2)=42,
+   \]
+
+   determine \(\lambda\) and \(\operatorname{Var}(X)\).
+
+46. A company operates two independent machines. The daily production of machine A has mean 500 units and variance 64. Machine B has mean 700 units and variance 100. The company sells each unit for Ksh 50. Calculate the expected daily revenue and the standard deviation of daily revenue.
+
+47. A random variable \(X\) has mean \(\mu\) and variance \(\sigma^2\). A transformed variable is defined by
+
+   \[
+   Y=3X+4.
+   \]
+
+   Given that \(E(Y)=25\) and \(\operatorname{Var}(Y)=81\), determine \(\mu\) and \(\sigma\).
+
+48. Two random variables \(X\) and \(Y\) have equal variances, with
+
+   \[
+   \operatorname{Var}(X)=\operatorname{Var}(Y)=16.
+   \]
+
+   Their correlation coefficient is \(0.25\). Determine the variance of \(X+Y\), and compare it with the variance of \(X-Y\).
+
+49. A random variable \(X\) has probability distribution
+
+   \[
+   P(X=x)=k(2x+1),\qquad x=0,1,2,3.
+   \]
+
+   Find \(k\), the expected value and the variance. Hence, determine the expected value and variance of \(Y=5-3X\).
+
+50. A company has two independent investment projects, A and B. The annual returns, in thousands of shillings, are represented by random variables \(X\) and \(Y\), where
+
+   \[
+   E(X)=80,\quad E(Y)=120,
+   \]
+
+   \[
+   \operatorname{Var}(X)=400,\quad \operatorname{Var}(Y)=900.
+   \]
+
+   The company invests \(60\%\) of its capital in project A and \(40\%\) in project B. The total return is
+
+   \[
+   R=0.6X+0.4Y.
+   \]
+
+   Calculate the expected total return, its variance and its standard deviation.
+
+===== [user] =====
+Next
+
+===== [assistant] =====
+# Topic 20: Correlation and Regression
+
+## Set 1: Foundation
+
+1. Define positive correlation, negative correlation and zero correlation.
+
+2. The following data show the number of hours students spend studying and their examination scores.
+
+   | Study hours \(x\) | 1 | 2 | 3 | 4 | 5 |
+   |---|---:|---:|---:|---:|---:|
+   | Score \(y\) | 45 | 50 | 60 | 65 | 75 |
+
+   Identify the type of correlation shown by the data.
+
+3. The following data represent the heights and weights of five students.
+
+   | Height (cm) | 150 | 155 | 160 | 165 | 170 |
+   |---|---:|---:|---:|---:|---:|
+   | Weight (kg) | 45 | 48 | 52 | 56 | 60 |
+
+   Calculate the Pearson correlation coefficient.
+
+4. A dataset has a Pearson correlation coefficient of \(r=0.92\). Interpret the strength and direction of the correlation.
+
+5. A dataset has a correlation coefficient of \(r=-0.78\). Explain what this indicates about the relationship between the two variables.
+
+6. A researcher obtains a correlation coefficient of \(r=0.03\) between two variables. Interpret this result.
+
+7. The following data show the temperature and ice cream sales in a shop.
+
+   | Temperature (°C) | 20 | 22 | 24 | 26 | 28 |
+   |---|---:|---:|---:|---:|---:|
+   | Sales | 40 | 45 | 52 | 58 | 65 |
+
+   Calculate the correlation coefficient.
+
+8. A correlation coefficient is calculated as \(r=1\). Describe the relationship between the variables and what the scatter diagram would look like.
+
+9. A correlation coefficient is calculated as \(r=-1\). Describe the relationship between the variables and what the scatter diagram would look like.
+
+10. Explain why correlation between two variables does not necessarily imply that one variable causes changes in the other.
+
+## Set 2: Intermediate
+
+11. The following data represent the number of hours spent exercising per week and the resting heart rates of six individuals.
+
+   | Exercise hours \(x\) | 1 | 2 | 3 | 4 | 5 | 6 |
+   |---|---:|---:|---:|---:|---:|---:|
+   | Heart rate \(y\) | 82 | 78 | 75 | 70 | 68 | 63 |
+
+   Calculate the Pearson correlation coefficient.
+
+12. The following data show the advertising expenditure and monthly sales revenue of a company.
+
+   | Advertising (Ksh thousands) | 2 | 4 | 6 | 8 | 10 | 12 |
+   |---|---:|---:|---:|---:|---:|---:|
+   | Sales (Ksh thousands) | 15 | 20 | 25 | 31 | 35 | 42 |
+
+   Calculate the correlation coefficient and interpret the result.
+
+13. Given the following summary statistics for two variables:
+
+   \[
+   \bar{x}=10,\quad \bar{y}=20,
+   \]
+
+   \[
+   \sum(x-\bar{x})^2=50,
+   \]
+
+   \[
+   \sum(y-\bar{y})^2=200,
+   \]
+
+   \[
+   \sum(x-\bar{x})(y-\bar{y})=80,
+   \]
+
+   calculate the Pearson correlation coefficient.
+
+14. The regression line of \(y\) on \(x\) is
+
+   \[
+   y=3.5x+12.
+   \]
+
+   Interpret the gradient and the \(y\)-intercept in the context of the variables.
+
+15. The regression equation relating study hours \(x\) to examination marks \(y\) is
+
+   \[
+   y=6.2x+35.
+   \]
+
+   Estimate the examination mark for a student who studies for 5 hours.
+
+16. A regression model is given by
+
+   \[
+   y=120-4.5x,
+   \]
+
+   where \(x\) represents the age of a machine in years and \(y\) represents its resale value in thousands of shillings. Estimate the resale value after 8 years.
+
+17. The regression equation for the relationship between height \(x\) in centimetres and weight \(y\) in kilograms is
+
+   \[
+   y=0.65x-55.
+   \]
+
+   Estimate the weight of a person whose height is \(175\text{ cm}\).
+
+18. A dataset has a correlation coefficient of \(r=0.85\). Calculate the coefficient of determination and interpret its meaning.
+
+19. The coefficient of determination for a regression model is \(0.64\). Find the absolute value of the correlation coefficient.
+
+20. The regression line of \(y\) on \(x\) passes through the point \((8,25)\). Its gradient is 2.5. Find the equation of the regression line if \(\bar{x}=8\) and \(\bar{y}=25\).
+
+## Set 3: Upper Intermediate
+
+21. The following data show the number of hours spent revising and the examination scores of seven students.
+
+   | Hours \(x\) | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+   |---|---:|---:|---:|---:|---:|---:|---:|
+   | Scores \(y\) | 48 | 52 | 60 | 63 | 70 | 74 | 82 |
+
+   Calculate the regression line of \(y\) on \(x\).
+
+22. Using the regression equation obtained in Question 21, estimate the score of a student who studies for 6.5 hours.
+
+23. The following data show the age of a vehicle and its resale value.
+
+   | Age (years) | 1 | 2 | 3 | 4 | 5 | 6 |
+   |---|---:|---:|---:|---:|---:|---:|
+   | Value (Ksh thousands) | 950 | 870 | 790 | 710 | 640 | 560 |
+
+   Calculate the regression line of resale value on age.
+
+24. Using the regression equation in Question 23, estimate the value of a vehicle that is 7 years old. Comment on the reliability of the estimate.
+
+25. The following summary statistics are available for variables \(X\) and \(Y\):
+
+   \[
+   n=8,\quad \bar{x}=12,\quad \bar{y}=30,
+   \]
+
+   \[
+   S_{xx}=84,\quad S_{yy}=196,\quad S_{xy}=112.
+   \]
+
+   Calculate the correlation coefficient and the regression line of \(Y\) on \(X\).
+
+26. The regression line of \(Y\) on \(X\) is
+
+   \[
+   y=2x+5.
+   \]
+
+   The mean of \(X\) is 10 and the mean of \(Y\) is 25. Find the regression line of \(X\) on \(Y\) if the correlation coefficient is \(0.8\) and the standard deviation of \(X\) is 4.
+
+27. Two regression lines are given by
+
+   \[
+   y=0.8x+4
+   \]
+
+   and
+
+   \[
+   x=0.5y+2.
+   \]
+
+   Determine the coordinates of the point where the two regression lines intersect.
+
+28. The regression line of \(Y\) on \(X\) is
+
+   \[
+   y=4x-10.
+   \]
+
+   Given that \(\bar{x}=8\) and \(\bar{y}=22\), determine whether the regression line passes through the mean point.
+
+29. A dataset has standard deviations \(\sigma_x=5\) and \(\sigma_y=12\), with correlation coefficient \(r=-0.75\). Find the gradient of the regression line of \(Y\) on \(X\).
+
+30. The regression line of \(Y\) on \(X\) has gradient \(1.6\), while the regression line of \(X\) on \(Y\) has gradient \(0.4\). Calculate the correlation coefficient, given that the correlation is positive.
+
+## Set 4: Advanced IB Applications
+
+31. A researcher investigates the relationship between the amount of fertilizer used and crop yield.
+
+   | Fertilizer (kg) | 2 | 4 | 6 | 8 | 10 | 12 |
+   |---|---:|---:|---:|---:|---:|---:|
+   | Yield (tonnes) | 3.1 | 3.8 | 4.5 | 5.3 | 5.9 | 6.8 |
+
+   Calculate the regression line of yield on fertilizer quantity and the Pearson correlation coefficient.
+
+32. A company models its annual profit \(y\), in millions of shillings, using its advertising expenditure \(x\), in millions of shillings. The regression equation is
+
+   \[
+   y=4.2x+1.5.
+   \]
+
+   Estimate the advertising expenditure required to achieve an annual profit of Ksh 22.5 million. Comment on the limitations of reversing a regression equation.
+
+33. The following data represent the relationship between temperature \(x\) in degrees Celsius and electricity consumption \(y\) in megawatt-hours.
+
+   | Temperature | 10 | 15 | 20 | 25 | 30 | 35 |
+   |---|---:|---:|---:|---:|---:|---:|
+   | Consumption | 85 | 78 | 70 | 63 | 55 | 48 |
+
+   Find the regression equation of consumption on temperature and estimate consumption at \(22^\circ\text{C}\).
+
+34. A dataset has
+
+   \[
+   \bar{x}=20,\quad \bar{y}=50,\quad \sigma_x=4,\quad \sigma_y=10,
+   \]
+
+   and correlation coefficient \(r=-0.6\).
+
+   Find both regression equations.
+
+35. The regression equations of two variables are
+
+   \[
+   y=1.5x+8
+   \]
+
+   and
+
+   \[
+   x=0.4y+2.
+   \]
+
+   Determine the means of \(X\) and \(Y\).
+
+36. The regression line of \(Y\) on \(X\) has gradient \(0.9\), while the regression line of \(X\) on \(Y\) has gradient \(0.5\). Determine the correlation coefficient and explain why the product of the two regression gradients must equal \(r^2\).
+
+37. A researcher investigates whether employee experience predicts monthly salary. The following summary statistics are obtained:
+
+   \[
+   n=12,\quad \bar{x}=6,\quad \bar{y}=85,
+   \]
+
+   \[
+   S_{xx}=110,\quad S_{yy}=440,\quad S_{xy}=198.
+   \]
+
+   Find the regression line of salary on experience and calculate the correlation coefficient.
+
+38. A company uses the regression model
+
+   \[
+   y=18.5x+120,
+   \]
+
+   where \(x\) is the number of years of experience and \(y\) is monthly salary in thousands of shillings. Estimate the salary of an employee with 9 years of experience. Explain why the estimate may be unreliable if the observed experience values ranged only from 1 to 6 years.
+
+39. The correlation coefficient between two variables is \(-0.92\). The standard deviations are \(\sigma_x=3\) and \(\sigma_y=15\). Find the regression equation of \(Y\) on \(X\), given that \(\bar{x}=12\) and \(\bar{y}=60\).
+
+40. A researcher obtains the following regression equations:
+
+   \[
+   y=2.4x+6
+   \]
+
+   and
+
+   \[
+   x=0.25y+1.
+   \]
+
+   Find their point of intersection and calculate the correlation coefficient, given that the correlation is positive.
+
+## Set 5: IB Challenge
+
+41. Two regression lines are given by
+
+   \[
+   5x-2y=10
+   \]
+
+   and
+
+   \[
+   4x-y=8.
+   \]
+
+   Identify which equation could represent the regression line of \(Y\) on \(X\) and which could represent the regression line of \(X\) on \(Y\). Determine the correlation coefficient.
+
+42. The regression line of \(Y\) on \(X\) is
+
+   \[
+   y=3x+4.
+   \]
+
+   The regression line of \(X\) on \(Y\) is
+
+   \[
+   x=0.2y+1.
+   \]
+
+   Determine the correlation coefficient and the coordinates of the mean point \((\bar{x},\bar{y})\).
+
+43. A dataset has
+
+   \[
+   \bar{x}=15,\quad \bar{y}=40,\quad \sigma_x=6,\quad \sigma_y=12.
+   \]
+
+   The regression line of \(Y\) on \(X\) has gradient \(1.4\). Find the correlation coefficient and the regression line of \(X\) on \(Y\).
+
+44. A researcher obtains the regression equation
+
+   \[
+   y=2.5x+10.
+   \]
+
+   The correlation coefficient is \(0.8\), and the standard deviation of \(Y\) is 16. Find the standard deviation of \(X\).
+
+45. A study investigates the relationship between the number of hours spent on social media and academic performance. The correlation coefficient is \(-0.85\). Explain three reasons why this result does not establish that social media use causes lower academic performance.
+
+46. A dataset has regression equations
+
+   \[
+   y=ax+b
+   \]
+
+   and
+
+   \[
+   x=cy+d.
+   \]
+
+   Given that \(a=2.4\), \(c=0.3\), and the correlation is positive, determine \(r\). Explain whether the values are mathematically consistent with valid regression lines.
+
+47. The following data represent the annual rainfall \(x\), in centimetres, and crop yield \(y\), in tonnes per hectare.
+
+   | Rainfall | 40 | 45 | 50 | 55 | 60 | 65 | 70 |
+   |---|---:|---:|---:|---:|---:|---:|---:|
+   | Yield | 2.8 | 3.1 | 3.6 | 3.9 | 4.3 | 4.6 | 5.0 |
+
+   Calculate the regression line of yield on rainfall and the correlation coefficient. Estimate the yield when rainfall is \(75\text{ cm}\), and discuss whether this is interpolation or extrapolation.
+
+48. The regression line of \(Y\) on \(X\) is
+
+   \[
+   y=1.8x+12.
+   \]
+
+   The regression line of \(X\) on \(Y\) is
+
+   \[
+   x=0.25y-2.
+   \]
+
+   Determine the means of \(X\) and \(Y\), and calculate the correlation coefficient.
+
+49. A researcher investigates the relationship between the selling price and demand for a product. The regression equation of demand \(y\) on price \(x\) is
+
+   \[
+   y=500-12x.
+   \]
+
+   The correlation coefficient is \(-0.9\), and the standard deviation of price is \(5\). Find the standard deviation of demand. If the mean price is Ksh 20, determine the mean demand.
+
+50. A dataset has two regression lines:
+
+   \[
+   y=2x+5
+   \]
+
+   and
+
+   \[
+   x=0.4y-1.
+   \]
+
+   Determine the correlation coefficient, the coordinates of the mean point, and the standard deviations ratio \(\sigma_y/\sigma_x\).
+
+---
+
+If you want, I can:
+
+- Mostrar ejercicios de correlación básica
+- Explicar el coeficiente de correlación de Pearson
+- Calcular la recta de regresión y predecir valores

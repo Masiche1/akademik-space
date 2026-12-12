@@ -269,12 +269,14 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Unconditioned stimulus",
-                statement: "A stimulus that naturally and automatically triggers a response.",
+                statement:
+                  "A stimulus that naturally and automatically triggers a response.",
               },
             ],
             steps: [
               {
-                reasoning: "Food naturally causes salivation, so it is the UCS.",
+                reasoning:
+                  "Food naturally causes salivation, so it is the UCS.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -291,10 +293,19 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "adding an unpleasant stimulus to reduce behaviour" },
+              {
+                id: "a",
+                text: "adding an unpleasant stimulus to reduce behaviour",
+              },
               { id: "b", text: "a form of punishment" },
-              { id: "c", text: "removing a pleasant stimulus to reduce behaviour" },
-              { id: "d", text: "removing an unpleasant stimulus to increase behaviour" },
+              {
+                id: "c",
+                text: "removing a pleasant stimulus to reduce behaviour",
+              },
+              {
+                id: "d",
+                text: "removing an unpleasant stimulus to increase behaviour",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -303,17 +314,20 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Negative reinforcement",
-                statement: "Removing an unpleasant stimulus to increase the likelihood of a behaviour.",
+                statement:
+                  "Removing an unpleasant stimulus to increase the likelihood of a behaviour.",
               },
             ],
             steps: [
               {
-                reasoning: "Negative = removing a stimulus; reinforcement = increases behaviour.",
+                reasoning:
+                  "Negative = removing a stimulus; reinforcement = increases behaviour.",
                 marks: 1,
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** removing an unpleasant stimulus to increase behaviour",
+            finalAnswer:
+              "**(d)** removing an unpleasant stimulus to increase behaviour",
             commonErrors: ["Confusing negative reinforcement with punishment."],
           },
         },
@@ -328,7 +342,8 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Positive reinforcement",
-                statement: "Adding a rewarding stimulus to increase the likelihood of a behaviour.",
+                statement:
+                  "Adding a rewarding stimulus to increase the likelihood of a behaviour.",
               },
             ],
             steps: [
@@ -338,7 +353,8 @@ export const lesson11: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "A suitable example, e.g. praise after completing homework.",
+                reasoning:
+                  "A suitable example, e.g. praise after completing homework.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -359,29 +375,35 @@ export const lesson11: Lesson = {
               {
                 kind: "principle",
                 name: "Classical conditioning of fear",
-                statement: "A neutral stimulus paired with a fear-producing stimulus becomes a conditioned stimulus.",
+                statement:
+                  "A neutral stimulus paired with a fear-producing stimulus becomes a conditioned stimulus.",
               },
             ],
             steps: [
               {
-                reasoning: "A neutral stimulus (a dog) is paired with an aversive UCS (a bite/fear).",
+                reasoning:
+                  "A neutral stimulus (a dog) is paired with an aversive UCS (a bite/fear).",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "The dog becomes a conditioned stimulus that alone elicits fear.",
+                reasoning:
+                  "The dog becomes a conditioned stimulus that alone elicits fear.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Stimulus generalisation may extend fear to similar animals.",
+                reasoning:
+                  "Stimulus generalisation may extend fear to similar animals.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer:
               "Dog (NS) paired with attack (UCS) → dog alone triggers fear (CR), possibly generalised.",
-            commonErrors: ["Describing operant rather than classical conditioning."],
+            commonErrors: [
+              "Describing operant rather than classical conditioning.",
+            ],
           },
         },
         {
@@ -395,34 +417,41 @@ export const lesson11: Lesson = {
               {
                 kind: "principle",
                 name: "Operant conditioning",
-                statement: "Behaviour is shaped by its consequences; reinforcement increases it, punishment decreases it.",
+                statement:
+                  "Behaviour is shaped by its consequences; reinforcement increases it, punishment decreases it.",
               },
             ],
             steps: [
               {
-                reasoning: "Skinner box: animal presses lever for food reward; consequences measured.",
+                reasoning:
+                  "Skinner box: animal presses lever for food reward; consequences measured.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Reinforcement increases the target behaviour; punishment decreases it.",
+                reasoning:
+                  "Reinforcement increases the target behaviour; punishment decreases it.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Fixed schedules give reward after set number/time of responses.",
+                reasoning:
+                  "Fixed schedules give reward after set number/time of responses.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Variable schedules produce more persistent behaviour than fixed ones.",
+                reasoning:
+                  "Variable schedules produce more persistent behaviour than fixed ones.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer:
               "Operant chamber measures consequences of behaviour; variable reinforcement schedules produce the most persistent responding.",
-            commonErrors: ["Confusing reinforcement schedules with types of punishment."],
+            commonErrors: [
+              "Confusing reinforcement schedules with types of punishment.",
+            ],
           },
         },
         {
@@ -445,12 +474,14 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Punishment",
-                statement: "A consequence that decreases the likelihood of a behaviour being repeated.",
+                statement:
+                  "A consequence that decreases the likelihood of a behaviour being repeated.",
               },
             ],
             steps: [
               {
-                reasoning: "Punishment reduces behaviour; reinforcement increases it.",
+                reasoning:
+                  "Punishment reduces behaviour; reinforcement increases it.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -470,22 +501,26 @@ export const lesson11: Lesson = {
               {
                 kind: "principle",
                 name: "Evaluation of behaviourism",
-                statement: "Weigh strengths (scientific, objective) against weaknesses (ignores mental processes, deterministic).",
+                statement:
+                  "Weigh strengths (scientific, objective) against weaknesses (ignores mental processes, deterministic).",
               },
             ],
             steps: [
               {
-                reasoning: "Strength: scientific, objective study of observable behaviour.",
+                reasoning:
+                  "Strength: scientific, objective study of observable behaviour.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Weakness: ignores thoughts and feelings; cannot explain all behaviour.",
+                reasoning:
+                  "Weakness: ignores thoughts and feelings; cannot explain all behaviour.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Application: principles used in therapy such as systematic desensitisation.",
+                reasoning:
+                  "Application: principles used in therapy such as systematic desensitisation.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -520,12 +555,14 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Conditioned stimulus",
-                statement: "A previously neutral stimulus that, after pairing, triggers a conditioned response.",
+                statement:
+                  "A previously neutral stimulus that, after pairing, triggers a conditioned response.",
               },
             ],
             steps: [
               {
-                reasoning: "The bell was originally neutral but came to trigger salivation, so it is the CS.",
+                reasoning:
+                  "The bell was originally neutral but came to trigger salivation, so it is the CS.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -545,22 +582,26 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Types of reinforcement",
-                statement: "Positive = adding a pleasant stimulus; negative = removing an unpleasant stimulus. Both increase behaviour.",
+                statement:
+                  "Positive = adding a pleasant stimulus; negative = removing an unpleasant stimulus. Both increase behaviour.",
               },
             ],
             steps: [
               {
-                reasoning: "Positive reinforcement: adding a pleasant stimulus increases behaviour.",
+                reasoning:
+                  "Positive reinforcement: adding a pleasant stimulus increases behaviour.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Negative reinforcement: removing an unpleasant stimulus increases behaviour.",
+                reasoning:
+                  "Negative reinforcement: removing an unpleasant stimulus increases behaviour.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Correct example for each type, e.g. praise (positive) and taking away chores (negative).",
+                reasoning:
+                  "Correct example for each type, e.g. praise (positive) and taking away chores (negative).",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -583,7 +624,8 @@ export const lesson11: Lesson = {
             },
             {
               label: "b",
-              prompt: "Explain what is meant by extinction in classical conditioning.",
+              prompt:
+                "Explain what is meant by extinction in classical conditioning.",
               marks: 3,
             },
           ],
@@ -593,28 +635,42 @@ export const lesson11: Lesson = {
               {
                 kind: "principle",
                 name: "Classical conditioning terms",
-                statement: "UCS→UCR before conditioning; NS+UCS pairing produces CS→CR; extinction weakens the CR when UCS is removed.",
+                statement:
+                  "UCS→UCR before conditioning; NS+UCS pairing produces CS→CR; extinction weakens the CR when UCS is removed.",
               },
             ],
             steps: [
-              { part: "a", reasoning: "UCS = food.", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "CS = bell.", marks: 1, markCode: "AO1" },
-              { part: "a", reasoning: "CR = salivation to bell.", marks: 1, markCode: "AO1" },
               {
-                part: "b",
-                reasoning: "Extinction: CS presented repeatedly without the UCS.",
+                part: "a",
+                reasoning: "UCS = food.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              { part: "a", reasoning: "CS = bell.", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "CR = salivation to bell.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
                 part: "b",
-                reasoning: "The conditioned response gradually weakens and disappears.",
+                reasoning:
+                  "Extinction: CS presented repeatedly without the UCS.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The conditioned response gradually weakens and disappears.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
                 part: "b",
-                reasoning: "Spontaneous recovery can occur after a rest period.",
+                reasoning:
+                  "Spontaneous recovery can occur after a rest period.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -635,7 +691,10 @@ export const lesson11: Lesson = {
               { id: "a", text: "the product of free will" },
               { id: "b", text: "caused by unconscious conflicts" },
               { id: "c", text: "determined only by genes" },
-              { id: "d", text: "learned through interaction with the environment" },
+              {
+                id: "d",
+                text: "learned through interaction with the environment",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -644,17 +703,20 @@ export const lesson11: Lesson = {
               {
                 kind: "principle",
                 name: "Behaviourist assumption",
-                statement: "All behaviour is learned through conditioning; the environment shapes behaviour.",
+                statement:
+                  "All behaviour is learned through conditioning; the environment shapes behaviour.",
               },
             ],
             steps: [
               {
-                reasoning: "Behaviourists reject free will and unconscious causes; learning is environmental.",
+                reasoning:
+                  "Behaviourists reject free will and unconscious causes; learning is environmental.",
                 marks: 1,
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** learned through interaction with the environment",
+            finalAnswer:
+              "**(d)** learned through interaction with the environment",
             commonErrors: ["Choosing the psychodynamic or humanistic option."],
           },
         },
@@ -666,12 +728,14 @@ export const lesson11: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Outline two differences between classical and operant conditioning.",
+              prompt:
+                "Outline two differences between classical and operant conditioning.",
               marks: 4,
             },
             {
               label: "b",
-              prompt: "Discuss one strength and one weakness of using behaviourist principles in therapy.",
+              prompt:
+                "Discuss one strength and one weakness of using behaviourist principles in therapy.",
               marks: 4,
             },
           ],
@@ -681,25 +745,29 @@ export const lesson11: Lesson = {
               {
                 kind: "comparison",
                 name: "Classical vs operant",
-                statement: "Classical = stimulus-stimulus association (Pavlov); operant = behaviour-consequence (Skinner).",
+                statement:
+                  "Classical = stimulus-stimulus association (Pavlov); operant = behaviour-consequence (Skinner).",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Classical conditioning links two stimuli; the response is reflexive.",
+                reasoning:
+                  "Classical conditioning links two stimuli; the response is reflexive.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
                 part: "a",
-                reasoning: "Operant conditioning links behaviour to its consequences; voluntary acts.",
+                reasoning:
+                  "Operant conditioning links behaviour to its consequences; voluntary acts.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
                 part: "a",
-                reasoning: "Classical uses UCS/UCR/CS/CR terms; operant uses reinforcement/punishment.",
+                reasoning:
+                  "Classical uses UCS/UCR/CS/CR terms; operant uses reinforcement/punishment.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -711,13 +779,15 @@ export const lesson11: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Strength: effective, measurable techniques such as systematic desensitisation.",
+                reasoning:
+                  "Strength: effective, measurable techniques such as systematic desensitisation.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
                 part: "b",
-                reasoning: "Weakness: only treats symptoms, ignores underlying causes/mental processes.",
+                reasoning:
+                  "Weakness: only treats symptoms, ignores underlying causes/mental processes.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -729,7 +799,8 @@ export const lesson11: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Balanced judgement on usefulness of behaviourist therapy.",
+                reasoning:
+                  "Balanced judgement on usefulness of behaviourist therapy.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1027,7 +1098,8 @@ export const lesson11: Lesson = {
               {
                 kind: "definition",
                 name: "Projection",
-                statement: "Defence mechanism attributing own feelings to others.",
+                statement:
+                  "Defence mechanism attributing own feelings to others.",
               },
             ],
             steps: [
@@ -1067,7 +1139,8 @@ export const lesson11: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Reproduction and motivation (incl. vicarious reinforcement).",
+                reasoning:
+                  "Reproduction and motivation (incl. vicarious reinforcement).",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1100,9 +1173,7 @@ export const lesson11: Lesson = {
                 statement: "Social learning theory.",
               },
             ],
-            steps: [
-              { reasoning: "Bandura = SLT.", marks: 1, markCode: "AO1" },
-            ],
+            steps: [{ reasoning: "Bandura = SLT.", marks: 1, markCode: "AO1" }],
             finalAnswer: "**(c)** Bandura",
             commonErrors: ["Confusing with Skinner."],
           },
@@ -1152,7 +1223,10 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "learning from the consequences experienced by others" },
+              {
+                id: "a",
+                text: "learning from the consequences experienced by others",
+              },
               { id: "b", text: "copying without understanding" },
               { id: "c", text: "avoiding punishment" },
               { id: "d", text: "being rewarded directly for behaviour" },
@@ -1174,7 +1248,8 @@ export const lesson11: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** learning from the consequences experienced by others",
+            finalAnswer:
+              "**(a)** learning from the consequences experienced by others",
             commonErrors: ["Confusing with direct reinforcement."],
           },
         },
@@ -1184,8 +1259,16 @@ export const lesson11: Lesson = {
           totalMarks: 9,
           stem: "Psychodynamic approach and social learning.",
           parts: [
-            { label: "a", prompt: "Define the psychodynamic approach.", marks: 1 },
-            { label: "b", prompt: "Freud's three parts of personality?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Define the psychodynamic approach.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Freud's three parts of personality?",
+              marks: 2,
+            },
             { label: "c", prompt: "Name two defence mechanisms.", marks: 2 },
             { label: "d", prompt: "Stages of social learning?", marks: 2 },
             { label: "e", prompt: "SLT vs operant conditioning?", marks: 2 },
@@ -1335,7 +1418,8 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Strength: explains childhood influence on adult behaviour.",
+                reasoning:
+                  "Strength: explains childhood influence on adult behaviour.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1368,7 +1452,10 @@ export const lesson11: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "children imitate aggressive behaviour they observe" },
+              {
+                id: "a",
+                text: "children imitate aggressive behaviour they observe",
+              },
               { id: "b", text: "memory formation in STM" },
               { id: "c", text: "punishment reduces all aggression" },
               { id: "d", text: "classical conditioning in children" },
@@ -1390,7 +1477,8 @@ export const lesson11: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** children imitate aggressive behaviour they observe",
+            finalAnswer:
+              "**(a)** children imitate aggressive behaviour they observe",
             commonErrors: ["Confusing with Skinner."],
           },
         },

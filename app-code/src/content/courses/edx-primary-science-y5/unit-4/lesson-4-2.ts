@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, dissolvingFigure, processFigure } from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "edps5-u4-lesson-4-2",
@@ -28,10 +29,12 @@ export const lesson42: Lesson = {
           {
             heading: "Matching display to data",
             body: "Bar charts compare categories (which material is strongest). Line graphs show change over time (temperature vs dissolving). Scatter graphs show relationships between two variables. Tables give exact values. Always label axes with units and give the chart a title.",
+            figure: dissolvingFigure({ caption: "Matching display to data" }),
           },
           {
             heading: "Accuracy in displays",
             body: "Graph scales must be even and start at zero where appropriate. A misleading graph might have a broken axis or uneven spacing that exaggerates differences. Check that your display tells the story honestly.",
+            figure: acctTable(["Key point"], [["Graph scales must be even and start at zero where appropriate."],["A misleading graph might have a broken axis or uneven spacing that exaggerates…"],["Check that your display tells the story honestly."]], { caption: "Accuracy in displays" }),
           },
         ],
         keyFormulas: [
@@ -44,6 +47,7 @@ export const lesson42: Lesson = {
           problem:
             "Which display for 'How does temperature change as ice melts over 10 minutes'?",
           solution: "Line graph — shows change over time.",
+          figure: acctTable(["Key point"], [["Line graph — shows change over time."]], { caption: "Which display for 'How does temperature change as ice melts over 10 m…" }),
         },
       },
       questions: [
@@ -192,10 +196,12 @@ export const lesson42: Lesson = {
           {
             heading: "Finding patterns",
             body: "Look for trends (as X increases, Y increases/decreases), comparisons (which is highest/lowest), and anomalies (results that don't fit). Patterns answer your question — describe them clearly: 'As ramp angle increased, distance increased' is more useful than 'it went up'.",
+            figure: acctTable(["Key point"], [["Look for trends (as X increases, Y increases/decreases), comparisons (which is…"],["Patterns answer your question — describe them clearly: 'As ramp angle increased…"]], { caption: "Finding patterns" }),
           },
           {
             heading: "Reliability and accuracy",
             body: "Reliability = consistent results when repeated. Accuracy = how close to the true value. More repeats improve reliability. Precise tools improve accuracy. Averages reduce the effect of anomalies. Both matter for trustworthy conclusions.",
+            figure: acctTable(["Key point"], [["Reliability = consistent results when repeated."],["Accuracy = how close to the true value."],["More repeats improve reliability."],["Precise tools improve accuracy."]], { caption: "Reliability and accuracy" }),
           },
         ],
         keyFormulas: [
@@ -206,6 +212,7 @@ export const lesson42: Lesson = {
             "Interpret: temperature 20°C→60s, 40°C→45s, 60°C→30s. What pattern?",
           solution:
             "Higher temperature = faster dissolving — negative relationship.",
+          figure: dissolvingFigure({ caption: "Interpret: temperature 20°C→60s, 40°C→45s, 60°C→30s. What pattern?" }),
         },
       },
       questions: [
@@ -349,10 +356,12 @@ export const lesson42: Lesson = {
           {
             heading: "Writing conclusions",
             body: "A strong conclusion answers the question directly, cites specific data, links to your hypothesis, and acknowledges limitations. If results were unexpected, explain honestly — 'The results didn't match my prediction because...' Good scientists report what they found, not what they hoped.",
+            figure: acctTable(["Key point"], [["A strong conclusion answers the question directly, cites specific data, links t…"],["If results were unexpected, explain honestly — 'The results didn't match my pre…"],["' Good scientists report what they found, not what they hoped."]], { caption: "Writing conclusions" }),
           },
           {
             heading: "Evaluating quality",
             body: "Evaluate: Was it fair? Variables controlled? Measurements accurate? Repeats done? What could be improved? Strong evaluations identify strengths AND weaknesses with specific improvements.",
+            figure: acctTable(["Key point"], [["Evaluate: Was it fair?"],["Variables controlled?"],["Measurements accurate?"],["Repeats done?"]], { caption: "Evaluating quality" }),
           },
         ],
         keyFormulas: [
@@ -366,6 +375,7 @@ export const lesson42: Lesson = {
             "Write a conclusion: 'Which insulator keeps drinks coldest?' Fabric 60min, foam 90min, plastic 30min.",
           solution:
             "Foam is best — kept coldest longest (90min vs 60, 30), matching prediction.",
+          figure: acctTable(["Key point"], [["Foam is best — kept coldest longest (90min vs 60, 30), matching prediction."]], { caption: "Write a conclusion: 'Which insulator keeps drinks coldest?' Fabric 60…" }),
         },
       },
       questions: [
@@ -510,10 +520,12 @@ export const lesson42: Lesson = {
           {
             heading: "Safety in investigations",
             body: "Assess risks before starting: identify hazards, plan controls, follow safety rules. Hot objects need gloves, chemicals need ventilation, electrical equipment needs care. Always have adult supervision for risky activities. Safety is part of good science.",
+            figure: acctTable(["Key point"], [["Assess risks before starting: identify hazards, plan controls, follow safety ru…"],["Hot objects need gloves, chemicals need ventilation, electrical equipment needs…"],["Always have adult supervision for risky activities."],["Safety is part of good science."]], { caption: "Safety in investigations" }),
           },
           {
             heading: "The scientific method",
             body: "Question → hypothesis → plan → test → record → analyse → conclude → evaluate. Each step builds on the last. Skipping steps weakens your investigation. The method ensures reliable, valid results.",
+            figure: processFigure([{"title":"Question → hypothesis → plan → test…","icon":"arrow-right"},{"title":"Each step builds on the last.","icon":"flask"},{"title":"Skipping steps weakens your investi…","icon":"check-circle"},{"title":"The method ensures reliable, valid…","icon":"book-open"}], { caption: "The scientific method" }),
           },
         ],
         keyFormulas: [
@@ -526,6 +538,7 @@ export const lesson42: Lesson = {
           problem: "List the 8 steps of the scientific method.",
           solution:
             "Question, hypothesis, plan, test, record, analyse, conclude, evaluate.",
+          figure: acctTable(["Key point"], [["Question, hypothesis, plan, test, record, analyse, conclude, evaluate."]], { caption: "List the 8 steps of the scientific method." }),
         },
       },
       questions: [
@@ -662,10 +675,12 @@ export const lesson42: Lesson = {
           {
             heading: "Everyday science",
             body: "Enquiry skills apply everywhere: cooking (why does bread rise?), sport (why do balls bounce?), medicine (testing treatments), weather forecasting, engineering. The same skills — question, predict, test, measure, analyse — work in all contexts.",
+            figure: acctTable(["Key point"], [["Enquiry skills apply everywhere: cooking (why does bread rise?"],["), sport (why do balls bounce?"],["), medicine (testing treatments), weather forecasting, engineering."],["The same skills — question, predict, test, measure, analyse — work in all conte…"]], { caption: "Everyday science" }),
           },
           {
             heading: "Science careers",
             body: "Doctors, engineers, farmers, chefs, sports scientists, forensic scientists, weather forecasters — all use scientific enquiry. Understanding how to investigate properly opens many career paths and helps you evaluate claims critically.",
+            figure: processFigure([{"title":"Doctors, engineers, farmers, chefs…","icon":"arrow-right"},{"title":"Understanding how to investigate pr…","icon":"flask"}], { caption: "Science careers" }),
           },
         ],
         keyFormulas: [
@@ -678,6 +693,7 @@ export const lesson42: Lesson = {
           problem: "How is baking bread a scientific investigation?",
           solution:
             "Testing variables (yeast, temperature, time) and measuring outcomes (rise, texture).",
+          figure: acctTable(["Key point"], [["Testing variables (yeast, temperature, time) and measuring outcomes (rise, text…"]], { caption: "How is baking bread a scientific investigation?" }),
         },
       },
       questions: [
@@ -813,6 +829,43 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "Two everyday examples",
             commonErrors: ["Only one example."],
+          },
+        },
+        {
+          id: "edx-primary-science-y5-lesson-4-2-q-q1",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Presenting and Interpreting Data — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

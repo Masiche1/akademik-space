@@ -7,18 +7,42 @@ export const lesson21: Lesson = {
   goal: "I CAN compare the nature of knowledge in mathematics and the natural sciences and evaluate their claims to certainty.",
   standards: ["TOK", "Areas of Knowledge", "Mathematics", "Natural Sciences"],
   vocabulary: [
-    { term: "Area of knowledge", definition: "A recognised domain in which knowledge is produced and evaluated by characteristic methods." },
-    { term: "Axiom", definition: "A statement accepted as true without proof, serving as a foundation for reasoning." },
-    { term: "Empirical", definition: "Based on observation and experiment rather than pure reason or authority." },
-    { term: "Hypothesis", definition: "A proposed explanation subject to testing against evidence." },
-    { term: "Falsifiability", definition: "The property of a claim that it could in principle be proven false by evidence." },
-    { term: "Paradigm", definition: "A dominant framework of assumptions and methods within a field of knowledge." },
+    {
+      term: "Area of knowledge",
+      definition:
+        "A recognised domain in which knowledge is produced and evaluated by characteristic methods.",
+    },
+    {
+      term: "Axiom",
+      definition:
+        "A statement accepted as true without proof, serving as a foundation for reasoning.",
+    },
+    {
+      term: "Empirical",
+      definition:
+        "Based on observation and experiment rather than pure reason or authority.",
+    },
+    {
+      term: "Hypothesis",
+      definition: "A proposed explanation subject to testing against evidence.",
+    },
+    {
+      term: "Falsifiability",
+      definition:
+        "The property of a claim that it could in principle be proven false by evidence.",
+    },
+    {
+      term: "Paradigm",
+      definition:
+        "A dominant framework of assumptions and methods within a field of knowledge.",
+    },
   ],
   concepts: [
     {
       id: "tok-u2-mathematics",
       title: "Mathematics as an area of knowledge",
-      skill: "Explain how mathematics produces certain knowledge and evaluate the role of intuition and proof.",
+      skill:
+        "Explain how mathematics produces certain knowledge and evaluate the role of intuition and proof.",
       lesson: {
         sections: [
           {
@@ -35,12 +59,22 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Mathematical certainty", statement: "Within accepted axioms, deductive proof guarantees truth" },
-          { name: "Key limit", statement: "Certainty is internal — applies to the system, not necessarily to reality" },
+          {
+            name: "Mathematical certainty",
+            statement:
+              "Within accepted axioms, deductive proof guarantees truth",
+          },
+          {
+            name: "Key limit",
+            statement:
+              "Certainty is internal — applies to the system, not necessarily to reality",
+          },
         ],
         workedExample: {
-          problem: "Is a mathematical theorem 'true' in the same way a scientific law is true?",
-          solution: "No. A theorem is certain relative to its axioms and definitions — it cannot be false without contradiction. A scientific law is an empirical generalisation that remains open to revision. Mathematics gives certainty about abstract structure; science gives probable knowledge about the world.",
+          problem:
+            "Is a mathematical theorem 'true' in the same way a scientific law is true?",
+          solution:
+            "No. A theorem is certain relative to its axioms and definitions — it cannot be false without contradiction. A scientific law is an empirical generalisation that remains open to revision. Mathematics gives certainty about abstract structure; science gives probable knowledge about the world.",
         },
       },
       questions: [
@@ -61,11 +95,25 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mathematical method", statement: "Mathematics builds knowledge through definitions, axioms and deductive proof." },
+              {
+                kind: "definition",
+                name: "Mathematical method",
+                statement:
+                  "Mathematics builds knowledge through definitions, axioms and deductive proof.",
+              },
             ],
             steps: [
-              { reasoning: "Mathematics proceeds by deduction from accepted axioms, not experiment.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Mathematics proceeds by deduction from accepted axioms, not experiment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Deductive proof from axioms",
             commonErrors: ["Confusing mathematics with empirical science."],
@@ -79,15 +127,38 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Certainty comparison", statement: "Mathematical theorems are certain within axioms; scientific laws are empirical generalisations open to revision." },
+              {
+                kind: "principle",
+                name: "Certainty comparison",
+                statement:
+                  "Mathematical theorems are certain within axioms; scientific laws are empirical generalisations open to revision.",
+              },
             ],
             steps: [
-              { reasoning: "Mathematics proves conclusions necessarily from axioms — no counterexample is possible.", marks: 1, markCode: "M" },
-              { reasoning: "Science relies on induction from finite observations, which remain revisable.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore mathematics is certain about abstract structure; science is probable about the world.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Mathematics proves conclusions necessarily from axioms — no counterexample is possible.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Science relies on induction from finite observations, which remain revisable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Therefore mathematics is certain about abstract structure; science is probable about the world.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Mathematical proofs are deductively necessary within their systems; scientific claims are inductive and open to falsification.",
-            commonErrors: ["Claiming mathematics is certain about physical reality — it is certain about its own structures."],
+            finalAnswer:
+              "Mathematical proofs are deductively necessary within their systems; scientific claims are inductive and open to falsification.",
+            commonErrors: [
+              "Claiming mathematics is certain about physical reality — it is certain about its own structures.",
+            ],
           },
         },
         {
@@ -98,15 +169,41 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Discovery vs invention", statement: "Mathematicians disagree: Platonists see discovery of independent truths; formalists see invention of useful systems." },
+              {
+                kind: "principle",
+                name: "Discovery vs invention",
+                statement:
+                  "Mathematicians disagree: Platonists see discovery of independent truths; formalists see invention of useful systems.",
+              },
             ],
             steps: [
-              { reasoning: "For discovery: theorems often surprise their discoverers, suggesting truths exist independently.", marks: 1, markCode: "M" },
-              { reasoning: "For invention: mathematicians choose axioms and definitions; different axioms yield different valid systems.", marks: 1, markCode: "M" },
-              { reasoning: "Pragmatic view: mathematics is invented as a system but discovers consequences within it.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: the question may be undecidable; what matters is that proofs guarantee internal truth.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For discovery: theorems often surprise their discoverers, suggesting truths exist independently.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "For invention: mathematicians choose axioms and definitions; different axioms yield different valid systems.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Pragmatic view: mathematics is invented as a system but discovers consequences within it.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: the question may be undecidable; what matters is that proofs guarantee internal truth.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Both views have merit; certainty comes from proof within a chosen system regardless of whether truths are discovered or invented.",
+            finalAnswer:
+              "Both views have merit; certainty comes from proof within a chosen system regardless of whether truths are discovered or invented.",
             commonErrors: ["Treating the debate as settled."],
           },
         },
@@ -116,27 +213,96 @@ export const lesson21: Lesson = {
           totalMarks: 8,
           stem: "Examine the claim that mathematics provides the most certain knowledge available.",
           parts: [
-            { label: "a", prompt: "Explain how mathematics achieves certainty.", marks: 2 },
-            { label: "b", prompt: "Explain two limits to mathematical certainty.", marks: 3 },
-            { label: "c", prompt: "Evaluate whether mathematical certainty equals knowledge of reality.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Explain how mathematics achieves certainty.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain two limits to mathematical certainty.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate whether mathematical certainty equals knowledge of reality.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Mathematical certainty", statement: "Proof guarantees truth within axioms; limits include unprovable truths and abstraction from reality." },
+              {
+                kind: "principle",
+                name: "Mathematical certainty",
+                statement:
+                  "Proof guarantees truth within axioms; limits include unprovable truths and abstraction from reality.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Deduction from accepted axioms produces conclusions that cannot be false without contradiction.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Verification is internal — proofs can be checked by anyone.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Gödel: some truths cannot be proved within the system.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Axioms themselves are chosen, not proved — certainty rests on accepted foundations.", marks: 1, markCode: "R" },
-              { part: "b", reasoning: "Mathematics describes abstract structures, not directly observable reality.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Mathematical certainty is about the system, not about the world.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Applied mathematics describes reality only approximately and through modelling choices.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Conclusion: most certain internally, but its relation to reality depends on the sciences.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Deduction from accepted axioms produces conclusions that cannot be false without contradiction.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Verification is internal — proofs can be checked by anyone.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Gödel: some truths cannot be proved within the system.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Axioms themselves are chosen, not proved — certainty rests on accepted foundations.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Mathematics describes abstract structures, not directly observable reality.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Mathematical certainty is about the system, not about the world.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Applied mathematics describes reality only approximately and through modelling choices.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Conclusion: most certain internally, but its relation to reality depends on the sciences.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Deduction from axioms. (b) Gödel limits, chosen axioms, abstraction. (c) Certain internally, approximate about reality.",
-            commonErrors: ["Assuming mathematical certainty automatically applies to the physical world."],
+            finalAnswer:
+              "(a) Deduction from axioms. (b) Gödel limits, chosen axioms, abstraction. (c) Certain internally, approximate about reality.",
+            commonErrors: [
+              "Assuming mathematical certainty automatically applies to the physical world.",
+            ],
           },
         },
         {
@@ -147,23 +313,46 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It guarantees truth within the accepted axioms" },
+              {
+                id: "a",
+                text: "It guarantees truth within the accepted axioms",
+              },
               { id: "b", text: "It depends on repeated observation" },
               { id: "c", text: "It cannot be checked by other people" },
-              { id: "d", text: "It is accepted because authorities endorse it" },
+              {
+                id: "d",
+                text: "It is accepted because authorities endorse it",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Deductive certainty", statement: "Within accepted axioms, a valid proof makes its conclusion necessarily true." },
+              {
+                kind: "principle",
+                name: "Deductive certainty",
+                statement:
+                  "Within accepted axioms, a valid proof makes its conclusion necessarily true.",
+              },
             ],
             steps: [
-              { reasoning: "A proof derives conclusions deductively rather than from observation alone.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A proof derives conclusions deductively rather than from observation alone.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** It guarantees truth within the accepted axioms",
-            commonErrors: ["Confusing deductive proof with inductive empirical support."],
+            finalAnswer:
+              "**(a)** It guarantees truth within the accepted axioms",
+            commonErrors: [
+              "Confusing deductive proof with inductive empirical support.",
+            ],
           },
         },
         {
@@ -174,22 +363,46 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "All mathematical truths are invented by convention" },
-              { id: "b", text: "Mathematics has no connection to abstract structure" },
+              {
+                id: "a",
+                text: "All mathematical truths are invented by convention",
+              },
+              {
+                id: "b",
+                text: "Mathematics has no connection to abstract structure",
+              },
               { id: "c", text: "Mathematics is only a useful notation" },
-              { id: "d", text: "Mathematical objects exist independently of human minds" },
+              {
+                id: "d",
+                text: "Mathematical objects exist independently of human minds",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mathematical Platonism", statement: "Mathematical objects and truths exist independently of human thought." },
+              {
+                kind: "definition",
+                name: "Mathematical Platonism",
+                statement:
+                  "Mathematical objects and truths exist independently of human thought.",
+              },
             ],
             steps: [
-              { reasoning: "Platonism treats mathematical entities as real and independent.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Platonism treats mathematical entities as real and independent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Mathematical objects exist independently of human minds",
+            finalAnswer:
+              "**(d)** Mathematical objects exist independently of human minds",
             commonErrors: ["Confusing Platonism with formalism."],
           },
         },
@@ -210,14 +423,30 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Mathematical formalism", statement: "Mathematics is a formal system of symbols and transformation rules." },
+              {
+                kind: "definition",
+                name: "Mathematical formalism",
+                statement:
+                  "Mathematics is a formal system of symbols and transformation rules.",
+              },
             ],
             steps: [
-              { reasoning: "Formalism emphasises symbols and rules rather than independent objects.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Formalism emphasises symbols and rules rather than independent objects.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** A game of symbols governed by rules",
-            commonErrors: ["Treating formalism as the claim that mathematics is unreal or useless."],
+            commonErrors: [
+              "Treating formalism as the claim that mathematics is unreal or useless.",
+            ],
           },
         },
         {
@@ -228,7 +457,10 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Some truths may be unprovable within a system" },
+              {
+                id: "a",
+                text: "Some truths may be unprovable within a system",
+              },
               { id: "b", text: "Proof is unnecessary in mathematics" },
               { id: "c", text: "Axioms can prove themselves" },
               { id: "d", text: "All mathematics is false" },
@@ -237,14 +469,31 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "theorem", name: "Gödel incompleteness", statement: "In sufficiently rich formal systems, some true statements cannot be proved within the system." },
+              {
+                kind: "theorem",
+                name: "Gödel incompleteness",
+                statement:
+                  "In sufficiently rich formal systems, some true statements cannot be proved within the system.",
+              },
             ],
             steps: [
-              { reasoning: "Incompleteness shows limits on what a system can prove about itself.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Incompleteness shows limits on what a system can prove about itself.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Some truths may be unprovable within a system",
-            commonErrors: ["Overstating Gödel as showing that mathematics is unreliable."],
+            finalAnswer:
+              "**(a)** Some truths may be unprovable within a system",
+            commonErrors: [
+              "Overstating Gödel as showing that mathematics is unreliable.",
+            ],
           },
         },
         {
@@ -255,7 +504,10 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A guide to discovery that still requires proof for certainty" },
+              {
+                id: "a",
+                text: "A guide to discovery that still requires proof for certainty",
+              },
               { id: "b", text: "A substitute for proof" },
               { id: "c", text: "An empirical testing method" },
               { id: "d", text: "An authority accepted by all mathematicians" },
@@ -264,13 +516,28 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Role of intuition", statement: "Intuition suggests possible truths, but deductive proof establishes certainty." },
+              {
+                kind: "principle",
+                name: "Role of intuition",
+                statement:
+                  "Intuition suggests possible truths, but deductive proof establishes certainty.",
+              },
             ],
             steps: [
-              { reasoning: "Intuition can suggest conjectures but does not itself confer certainty.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Intuition can suggest conjectures but does not itself confer certainty.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** A guide to discovery that still requires proof for certainty",
+            finalAnswer:
+              "**(a)** A guide to discovery that still requires proof for certainty",
             commonErrors: ["Confusing mathematical intuition with proof."],
           },
         },
@@ -284,21 +551,41 @@ export const lesson21: Lesson = {
             choices: [
               { id: "a", text: "A direct and perfect description of reality" },
               { id: "b", text: "Certain independently of observation" },
-              { id: "c", text: "An approximate model whose adequacy is tested empirically" },
+              {
+                id: "c",
+                text: "An approximate model whose adequacy is tested empirically",
+              },
               { id: "d", text: "Irrelevant to scientific knowledge" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Applied mathematics", statement: "Mathematical models describe reality approximately and must be tested against evidence." },
+              {
+                kind: "principle",
+                name: "Applied mathematics",
+                statement:
+                  "Mathematical models describe reality approximately and must be tested against evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Applied mathematics supplies models, but their fit to reality is empirical.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Applied mathematics supplies models, but their fit to reality is empirical.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** An approximate model whose adequacy is tested empirically",
-            commonErrors: ["Assuming mathematical certainty automatically transfers to the physical world."],
+            finalAnswer:
+              "**(c)** An approximate model whose adequacy is tested empirically",
+            commonErrors: [
+              "Assuming mathematical certainty automatically transfers to the physical world.",
+            ],
           },
         },
         {
@@ -309,16 +596,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Internal versus external certainty", statement: "Mathematical certainty is internal to a system; physical claims depend on evidence and can be revised." },
+              {
+                kind: "principle",
+                name: "Internal versus external certainty",
+                statement:
+                  "Mathematical certainty is internal to a system; physical claims depend on evidence and can be revised.",
+              },
             ],
             steps: [
-              { reasoning: "A theorem follows necessarily from accepted axioms and definitions.", marks: 1, markCode: "M" },
-              { reasoning: "Its truth does not depend on observation of the physical world.", marks: 1, markCode: "M" },
-              { reasoning: "Scientific claims are supported inductively and remain open to new evidence.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: certainty belongs to the system; empirical knowledge remains probable.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A theorem follows necessarily from accepted axioms and definitions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Its truth does not depend on observation of the physical world.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Scientific claims are supported inductively and remain open to new evidence.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: certainty belongs to the system; empirical knowledge remains probable.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Proof gives certainty within mathematics; empirical claims about the world remain revisable because they depend on evidence.",
-            commonErrors: ["Equating certainty about abstract structure with certainty about physical reality."],
+            finalAnswer:
+              "Proof gives certainty within mathematics; empirical claims about the world remain revisable because they depend on evidence.",
+            commonErrors: [
+              "Equating certainty about abstract structure with certainty about physical reality.",
+            ],
           },
         },
         {
@@ -329,15 +644,41 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Platonism versus formalism", statement: "Platonism sees independent mathematical objects; formalism sees a system of symbols and rules." },
+              {
+                kind: "comparison",
+                name: "Platonism versus formalism",
+                statement:
+                  "Platonism sees independent mathematical objects; formalism sees a system of symbols and rules.",
+              },
             ],
             steps: [
-              { reasoning: "Platonism treats mathematical truths as discovered from an independent realm.", marks: 1, markCode: "M" },
-              { reasoning: "Formalism treats mathematics as invented rules for manipulating symbols.", marks: 1, markCode: "M" },
-              { reasoning: "Both can agree that proof guarantees truth within a system.", marks: 1, markCode: "R" },
-              { reasoning: "The disagreement concerns the status of mathematical objects, not the reliability of proof.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Platonism treats mathematical truths as discovered from an independent realm.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Formalism treats mathematics as invented rules for manipulating symbols.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both can agree that proof guarantees truth within a system.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "The disagreement concerns the status of mathematical objects, not the reliability of proof.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Platonism sees discovery of independent truths; formalism sees invention of a consistent symbolic system.",
+            finalAnswer:
+              "Platonism sees discovery of independent truths; formalism sees invention of a consistent symbolic system.",
             commonErrors: ["Claiming one view makes mathematics unreliable."],
           },
         },
@@ -349,15 +690,41 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Axiom", statement: "A foundational statement accepted without proof within a system." },
+              {
+                kind: "definition",
+                name: "Axiom",
+                statement:
+                  "A foundational statement accepted without proof within a system.",
+              },
             ],
             steps: [
-              { reasoning: "Axioms provide starting points from which deductions can proceed.", marks: 1, markCode: "M" },
-              { reasoning: "Different axiom systems can generate different valid mathematics.", marks: 1, markCode: "M" },
-              { reasoning: "Because axioms are assumed rather than proved, certainty is conditional on them.", marks: 1, markCode: "R" },
-              { reasoning: "Nevertheless, within the chosen system, conclusions remain deductively secure.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Axioms provide starting points from which deductions can proceed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Different axiom systems can generate different valid mathematics.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Because axioms are assumed rather than proved, certainty is conditional on them.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Nevertheless, within the chosen system, conclusions remain deductively secure.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Axioms are accepted foundations; certainty is conditional on them but secure within the resulting system.",
+            finalAnswer:
+              "Axioms are accepted foundations; certainty is conditional on them but secure within the resulting system.",
             commonErrors: ["Claiming axioms are proven facts."],
           },
         },
@@ -369,17 +736,50 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Mathematics as language", statement: "Mathematics uses symbols and rules, but its applicability raises questions about representation." },
+              {
+                kind: "principle",
+                name: "Mathematics as language",
+                statement:
+                  "Mathematics uses symbols and rules, but its applicability raises questions about representation.",
+              },
             ],
             steps: [
-              { reasoning: "For the claim: mathematics has symbols, syntax and conventions like a language.", marks: 1, markCode: "M" },
-              { reasoning: "Its internal truths do not depend on referring to physical objects.", marks: 1, markCode: "M" },
-              { reasoning: "Against: applied mathematics predicts and explains the world with remarkable success.", marks: 1, markCode: "R" },
-              { reasoning: "A better view may be that mathematics is a formal system that can be mapped onto reality.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: language-like in form, but not merely decorative because models can fail or succeed.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For the claim: mathematics has symbols, syntax and conventions like a language.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Its internal truths do not depend on referring to physical objects.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: applied mathematics predicts and explains the world with remarkable success.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "A better view may be that mathematics is a formal system that can be mapped onto reality.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: language-like in form, but not merely decorative because models can fail or succeed.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Mathematics is language-like in structure, but its predictive power suggests it can represent aspects of reality.",
-            commonErrors: ["Dismissing mathematics as only notation without considering its empirical applications."],
+            finalAnswer:
+              "Mathematics is language-like in structure, but its predictive power suggests it can represent aspects of reality.",
+            commonErrors: [
+              "Dismissing mathematics as only notation without considering its empirical applications.",
+            ],
           },
         },
         {
@@ -390,18 +790,56 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Limits of mathematical certainty", statement: "Certainty is real within systems but limited by incompleteness, chosen axioms and abstraction." },
+              {
+                kind: "principle",
+                name: "Limits of mathematical certainty",
+                statement:
+                  "Certainty is real within systems but limited by incompleteness, chosen axioms and abstraction.",
+              },
             ],
             steps: [
-              { reasoning: "Within fixed axioms, proof gives certainty about theorems.", marks: 1, markCode: "M" },
-              { reasoning: "Gödel shows some systems cannot prove all their truths internally.", marks: 1, markCode: "M" },
-              { reasoning: "Axioms are chosen for usefulness or elegance, not proven.", marks: 1, markCode: "R" },
-              { reasoning: "Mathematical objects are abstract, so certainty does not directly describe the world.", marks: 1, markCode: "R" },
-              { reasoning: "Applied models remain approximate and empirically testable.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: mathematical certainty is powerful but bounded and not automatically about reality.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Within fixed axioms, proof gives certainty about theorems.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Gödel shows some systems cannot prove all their truths internally.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Axioms are chosen for usefulness or elegance, not proven.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Mathematical objects are abstract, so certainty does not directly describe the world.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Applied models remain approximate and empirically testable.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: mathematical certainty is powerful but bounded and not automatically about reality.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Mathematics is certain within chosen systems, but incompleteness, axiomatic choice and abstraction limit what that certainty covers.",
-            commonErrors: ["Treating mathematical certainty as unlimited or as direct knowledge of reality."],
+            finalAnswer:
+              "Mathematics is certain within chosen systems, but incompleteness, axiomatic choice and abstraction limit what that certainty covers.",
+            commonErrors: [
+              "Treating mathematical certainty as unlimited or as direct knowledge of reality.",
+            ],
           },
         },
         {
@@ -412,17 +850,50 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Pure versus applied mathematics", statement: "Pure mathematics is justified internally; applied mathematics also needs empirical adequacy." },
+              {
+                kind: "principle",
+                name: "Pure versus applied mathematics",
+                statement:
+                  "Pure mathematics is justified internally; applied mathematics also needs empirical adequacy.",
+              },
             ],
             steps: [
-              { reasoning: "Pure mathematical truths are established by proof, not experiment.", marks: 1, markCode: "M" },
-              { reasoning: "A theorem remains true within its system even if no physical case exists.", marks: 1, markCode: "R" },
-              { reasoning: "Applied mathematics must be tested against observations and predictions.", marks: 1, markCode: "M" },
-              { reasoning: "Empirical failure can show a model is inadequate even if the mathematics is valid.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: empirical confirmation matters for application, not for internal mathematical truth.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Pure mathematical truths are established by proof, not experiment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A theorem remains true within its system even if no physical case exists.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Applied mathematics must be tested against observations and predictions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Empirical failure can show a model is inadequate even if the mathematics is valid.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: empirical confirmation matters for application, not for internal mathematical truth.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Pure mathematics does not require empirical confirmation; applied mathematics does when it is used to describe the world.",
-            commonErrors: ["Claiming all mathematics must be experimentally verified or that applications need no testing."],
+            finalAnswer:
+              "Pure mathematics does not require empirical confirmation; applied mathematics does when it is used to describe the world.",
+            commonErrors: [
+              "Claiming all mathematics must be experimentally verified or that applications need no testing.",
+            ],
           },
         },
       ],
@@ -430,7 +901,8 @@ export const lesson21: Lesson = {
     {
       id: "tok-u2-natural-sciences",
       title: "The natural sciences as an area of knowledge",
-      skill: "Explain the scientific method and evaluate the status of scientific knowledge claims.",
+      skill:
+        "Explain the scientific method and evaluate the status of scientific knowledge claims.",
       lesson: {
         sections: [
           {
@@ -447,12 +919,21 @@ export const lesson21: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Scientific method", statement: "Observe → hypothesise → test → revise (self-correcting cycle)" },
-          { name: "Falsifiability", statement: "A claim is scientific only if evidence could in principle refute it" },
+          {
+            name: "Scientific method",
+            statement:
+              "Observe → hypothesise → test → revise (self-correcting cycle)",
+          },
+          {
+            name: "Falsifiability",
+            statement:
+              "A claim is scientific only if evidence could in principle refute it",
+          },
         ],
         workedExample: {
           problem: "Is scientific knowledge certain?",
-          solution: "No — it is probable and revisable. Theories are supported by evidence but remain open to refinement or replacement. However, well-established science (e.g. germ theory, evolution) is so strongly supported that doubt is unjustified for practical purposes.",
+          solution:
+            "No — it is probable and revisable. Theories are supported by evidence but remain open to refinement or replacement. However, well-established science (e.g. germ theory, evolution) is so strongly supported that doubt is unjustified for practical purposes.",
         },
       },
       questions: [
@@ -473,14 +954,29 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Empirical method", statement: "The natural sciences test claims against observation and experiment." },
+              {
+                kind: "definition",
+                name: "Empirical method",
+                statement:
+                  "The natural sciences test claims against observation and experiment.",
+              },
             ],
             steps: [
-              { reasoning: "Natural sciences are defined by empirical testing.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Natural sciences are defined by empirical testing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Empirical observation and experiment",
-            commonErrors: ["Confusing scientific knowledge with mathematical certainty."],
+            commonErrors: [
+              "Confusing scientific knowledge with mathematical certainty.",
+            ],
           },
         },
         {
@@ -491,15 +987,38 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Self-correction", statement: "Scientific claims are tested against evidence and revised when they fail." },
+              {
+                kind: "principle",
+                name: "Self-correction",
+                statement:
+                  "Scientific claims are tested against evidence and revised when they fail.",
+              },
             ],
             steps: [
-              { reasoning: "Hypotheses and theories must be falsifiable — evidence can refute them.", marks: 1, markCode: "M" },
-              { reasoning: "Peer review and replication expose errors and weak evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Paradigm shifts (e.g. Newton to Einstein) show theories are replaced when evidence demands.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Hypotheses and theories must be falsifiable — evidence can refute them.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Peer review and replication expose errors and weak evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Paradigm shifts (e.g. Newton to Einstein) show theories are replaced when evidence demands.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Science corrects itself through falsifiability, peer review, replication and willingness to revise theories.",
-            commonErrors: ["Claiming science is dogmatic — it is precisely anti-dogmatic by method."],
+            finalAnswer:
+              "Science corrects itself through falsifiability, peer review, replication and willingness to revise theories.",
+            commonErrors: [
+              "Claiming science is dogmatic — it is precisely anti-dogmatic by method.",
+            ],
           },
         },
         {
@@ -510,16 +1029,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Reliability of science", statement: "Science combines empirical testability with self-correction, giving it strong reliability about the natural world." },
+              {
+                kind: "principle",
+                name: "Reliability of science",
+                statement:
+                  "Science combines empirical testability with self-correction, giving it strong reliability about the natural world.",
+              },
             ],
             steps: [
-              { reasoning: "For: predictive success and technological achievement show science tracks reality.", marks: 1, markCode: "M" },
-              { reasoning: "Against: science is underdetermined by data and paradigm-dependent; consensus can be wrong.", marks: 1, markCode: "M" },
-              { reasoning: "Science answers 'what is' but not 'what ought to be' — normative questions need other areas.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: most reliable for empirical claims about nature, but not a complete guide to all knowledge.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For: predictive success and technological achievement show science tracks reality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: science is underdetermined by data and paradigm-dependent; consensus can be wrong.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Science answers 'what is' but not 'what ought to be' — normative questions need other areas.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: most reliable for empirical claims about nature, but not a complete guide to all knowledge.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Science is the most reliable guide to the natural world but cannot answer value questions or guarantee certainty.",
-            commonErrors: ["Claiming science can answer all questions or that it is infallible."],
+            finalAnswer:
+              "Science is the most reliable guide to the natural world but cannot answer value questions or guarantee certainty.",
+            commonErrors: [
+              "Claiming science can answer all questions or that it is infallible.",
+            ],
           },
         },
         {
@@ -529,25 +1076,87 @@ export const lesson21: Lesson = {
           stem: "Examine the status of knowledge in the natural sciences.",
           parts: [
             { label: "a", prompt: "Describe the scientific method.", marks: 2 },
-            { label: "b", prompt: "Explain two strengths of scientific knowledge.", marks: 3 },
-            { label: "c", prompt: "Evaluate whether scientific knowledge can ever be certain.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Explain two strengths of scientific knowledge.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate whether scientific knowledge can ever be certain.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Status of science", statement: "Science produces probable, self-correcting knowledge about the natural world." },
+              {
+                kind: "principle",
+                name: "Status of science",
+                statement:
+                  "Science produces probable, self-correcting knowledge about the natural world.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Observation → hypothesis → experimentation → induction/revision cycle.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Claims must be testable and falsifiable.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Predictive and technological success demonstrates correspondence with reality.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Self-correction through peer review and replication maintains reliability.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Falsifiability ensures claims remain accountable to evidence.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Scientific claims remain open to revision — new evidence can overturn them.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Underdetermination: multiple theories can fit the same data.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Conclusion: probable and revisable, but well-supported science is practically certain for use.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Observation → hypothesis → experimentation → induction/revision cycle.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Claims must be testable and falsifiable.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Predictive and technological success demonstrates correspondence with reality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Self-correction through peer review and replication maintains reliability.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Falsifiability ensures claims remain accountable to evidence.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Scientific claims remain open to revision — new evidence can overturn them.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Underdetermination: multiple theories can fit the same data.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Conclusion: probable and revisable, but well-supported science is practically certain for use.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Observe-hypothesise-test-revise. (b) Predictive power, self-correction. (c) Probable, not certain; practically reliable.",
+            finalAnswer:
+              "(a) Observe-hypothesise-test-revise. (b) Predictive power, self-correction. (c) Probable, not certain; practically reliable.",
             commonErrors: ["Equating scientific consensus with certainty."],
           },
         },
@@ -568,14 +1177,30 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Scientific knowledge", statement: "Knowledge produced through observation, testing and revision in light of evidence." },
+              {
+                kind: "definition",
+                name: "Scientific knowledge",
+                statement:
+                  "Knowledge produced through observation, testing and revision in light of evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Science depends on empirical evidence and remains open to revision.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Science depends on empirical evidence and remains open to revision.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** Empirical, testable and revisable",
-            commonErrors: ["Treating scientific claims as certain like mathematical proofs."],
+            commonErrors: [
+              "Treating scientific claims as certain like mathematical proofs.",
+            ],
           },
         },
         {
@@ -586,7 +1211,10 @@ export const lesson21: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It ensures evidence could in principle refute the claim" },
+              {
+                id: "a",
+                text: "It ensures evidence could in principle refute the claim",
+              },
               { id: "b", text: "It removes the need for observation" },
               { id: "c", text: "It proves every hypothesis true" },
               { id: "d", text: "It makes claims impossible to test" },
@@ -595,14 +1223,31 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Falsifiability", statement: "A scientific claim must be open to refutation by evidence." },
+              {
+                kind: "principle",
+                name: "Falsifiability",
+                statement:
+                  "A scientific claim must be open to refutation by evidence.",
+              },
             ],
             steps: [
-              { reasoning: "Falsifiability keeps claims accountable to possible counterevidence.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Falsifiability keeps claims accountable to possible counterevidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** It ensures evidence could in principle refute the claim",
-            commonErrors: ["Confusing falsifiability with proving claims false."],
+            finalAnswer:
+              "**(a)** It ensures evidence could in principle refute the claim",
+            commonErrors: [
+              "Confusing falsifiability with proving claims false.",
+            ],
           },
         },
         {
@@ -616,20 +1261,40 @@ export const lesson21: Lesson = {
               { id: "a", text: "A hypothesis is always false" },
               { id: "b", text: "A hypothesis is proven by one observation" },
               { id: "c", text: "A theory cannot be revised" },
-              { id: "d", text: "A theory has broader explanatory and predictive support than a hypothesis" },
+              {
+                id: "d",
+                text: "A theory has broader explanatory and predictive support than a hypothesis",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Hypothesis and theory", statement: "A hypothesis is a testable proposal; a theory is a well-supported explanatory framework." },
+              {
+                kind: "definition",
+                name: "Hypothesis and theory",
+                statement:
+                  "A hypothesis is a testable proposal; a theory is a well-supported explanatory framework.",
+              },
             ],
             steps: [
-              { reasoning: "Theories integrate many tested hypotheses and evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Theories integrate many tested hypotheses and evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** A theory has broader explanatory and predictive support than a hypothesis",
-            commonErrors: ["Treating 'theory' as a guess rather than supported explanation."],
+            finalAnswer:
+              "**(d)** A theory has broader explanatory and predictive support than a hypothesis",
+            commonErrors: [
+              "Treating 'theory' as a guess rather than supported explanation.",
+            ],
           },
         },
         {
@@ -641,7 +1306,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The rejection of all evidence" },
-              { id: "b", text: "A change in the dominant framework of assumptions and methods" },
+              {
+                id: "b",
+                text: "A change in the dominant framework of assumptions and methods",
+              },
               { id: "c", text: "The discovery of a new instrument" },
               { id: "d", text: "A minor correction to data" },
             ],
@@ -649,14 +1317,31 @@ export const lesson21: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Paradigm", statement: "A dominant framework of assumptions, methods and standards within a field." },
+              {
+                kind: "definition",
+                name: "Paradigm",
+                statement:
+                  "A dominant framework of assumptions, methods and standards within a field.",
+              },
             ],
             steps: [
-              { reasoning: "A paradigm shift changes the framework through which science interprets evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A paradigm shift changes the framework through which science interprets evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** A change in the dominant framework of assumptions and methods",
-            commonErrors: ["Reducing paradigm shifts to ordinary scientific correction."],
+            finalAnswer:
+              "**(b)** A change in the dominant framework of assumptions and methods",
+            commonErrors: [
+              "Reducing paradigm shifts to ordinary scientific correction.",
+            ],
           },
         },
         {
@@ -670,19 +1355,37 @@ export const lesson21: Lesson = {
               { id: "a", text: "Replacing the need for evidence" },
               { id: "b", text: "Making science independent of interpretation" },
               { id: "c", text: "Guaranteeing every result is correct" },
-              { id: "d", text: "Exposing errors and testing whether findings can be repeated" },
+              {
+                id: "d",
+                text: "Exposing errors and testing whether findings can be repeated",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Scientific self-correction", statement: "Peer review and replication help detect errors and confirm reliability." },
+              {
+                kind: "principle",
+                name: "Scientific self-correction",
+                statement:
+                  "Peer review and replication help detect errors and confirm reliability.",
+              },
             ],
             steps: [
-              { reasoning: "Review and replication test claims rather than guarantee truth.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Review and replication test claims rather than guarantee truth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Exposing errors and testing whether findings can be repeated",
+            finalAnswer:
+              "**(d)** Exposing errors and testing whether findings can be repeated",
             commonErrors: ["Assuming peer review makes science infallible."],
           },
         },
@@ -694,16 +1397,43 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "method", name: "Scientific method", statement: "Observation, hypothesis, testing and revision form a self-correcting cycle." },
+              {
+                kind: "method",
+                name: "Scientific method",
+                statement:
+                  "Observation, hypothesis, testing and revision form a self-correcting cycle.",
+              },
             ],
             steps: [
-              { reasoning: "Claims are framed as hypotheses open to testing.", marks: 1, markCode: "M" },
-              { reasoning: "Experiments and observations provide evidence for or against them.", marks: 1, markCode: "M" },
-              { reasoning: "Failed predictions force revision or rejection of theories.", marks: 1, markCode: "R" },
-              { reasoning: "Peer review and replication expose weaknesses and strengthen reliable findings.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Claims are framed as hypotheses open to testing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Experiments and observations provide evidence for or against them.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Failed predictions force revision or rejection of theories.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Peer review and replication expose weaknesses and strengthen reliable findings.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Science corrects itself because hypotheses must survive testing and can be revised when evidence demands.",
-            commonErrors: ["Describing science as a linear accumulation of proven facts."],
+            finalAnswer:
+              "Science corrects itself because hypotheses must survive testing and can be revised when evidence demands.",
+            commonErrors: [
+              "Describing science as a linear accumulation of proven facts.",
+            ],
           },
         },
         {
@@ -714,16 +1444,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Strengths of science", statement: "Predictive power, technological success and self-correction make science reliable about nature." },
+              {
+                kind: "principle",
+                name: "Strengths of science",
+                statement:
+                  "Predictive power, technological success and self-correction make science reliable about nature.",
+              },
             ],
             steps: [
-              { reasoning: "Scientific theories generate accurate predictions and technologies.", marks: 1, markCode: "M" },
-              { reasoning: "This success suggests models track real features of the world.", marks: 1, markCode: "R" },
-              { reasoning: "Falsifiability and replication allow errors to be detected and corrected.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore well-tested science provides dependable, though revisable, knowledge.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Scientific theories generate accurate predictions and technologies.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This success suggests models track real features of the world.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Falsifiability and replication allow errors to be detected and corrected.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Therefore well-tested science provides dependable, though revisable, knowledge.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Science is strong because it predicts successfully, produces useful technology and can correct itself through evidence.",
-            commonErrors: ["Listing strengths without explaining why they count as strengths."],
+            finalAnswer:
+              "Science is strong because it predicts successfully, produces useful technology and can correct itself through evidence.",
+            commonErrors: [
+              "Listing strengths without explaining why they count as strengths.",
+            ],
           },
         },
         {
@@ -734,16 +1492,44 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Underdetermination", statement: "The same evidence can be compatible with more than one theoretical explanation." },
+              {
+                kind: "principle",
+                name: "Underdetermination",
+                statement:
+                  "The same evidence can be compatible with more than one theoretical explanation.",
+              },
             ],
             steps: [
-              { reasoning: "Different theories may make the same observable predictions.", marks: 1, markCode: "M" },
-              { reasoning: "Background assumptions and models influence how data are interpreted.", marks: 1, markCode: "M" },
-              { reasoning: "New evidence or better explanatory power may be needed to choose between rivals.", marks: 1, markCode: "R" },
-              { reasoning: "This limits certainty but does not make science arbitrary.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Different theories may make the same observable predictions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Background assumptions and models influence how data are interpreted.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "New evidence or better explanatory power may be needed to choose between rivals.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "This limits certainty but does not make science arbitrary.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Evidence can underdetermine theory because rival explanations may fit the same data, requiring judgement and further testing.",
-            commonErrors: ["Claiming science simply reads facts directly from data."],
+            finalAnswer:
+              "Evidence can underdetermine theory because rival explanations may fit the same data, requiring judgement and further testing.",
+            commonErrors: [
+              "Claiming science simply reads facts directly from data.",
+            ],
           },
         },
         {
@@ -754,17 +1540,50 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Consensus and certainty", statement: "Consensus indicates strong support but does not eliminate revisability." },
+              {
+                kind: "principle",
+                name: "Consensus and certainty",
+                statement:
+                  "Consensus indicates strong support but does not eliminate revisability.",
+              },
             ],
             steps: [
-              { reasoning: "Consensus usually reflects convergent evidence and repeated testing.", marks: 1, markCode: "M" },
-              { reasoning: "Well-supported science, such as evolution or germ theory, is practically reliable.", marks: 1, markCode: "M" },
-              { reasoning: "However, consensus is not proof; new evidence can overturn even dominant theories.", marks: 1, markCode: "R" },
-              { reasoning: "Consensus can also reflect shared assumptions or institutional bias.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: consensus is strong evidence, not certainty.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Consensus usually reflects convergent evidence and repeated testing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Well-supported science, such as evolution or germ theory, is practically reliable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "However, consensus is not proof; new evidence can overturn even dominant theories.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Consensus can also reflect shared assumptions or institutional bias.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: consensus is strong evidence, not certainty.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Scientific consensus is powerful but remains revisable; it indicates strong support rather than absolute certainty.",
-            commonErrors: ["Treating consensus as infallible or dismissing it as irrelevant."],
+            finalAnswer:
+              "Scientific consensus is powerful but remains revisable; it indicates strong support rather than absolute certainty.",
+            commonErrors: [
+              "Treating consensus as infallible or dismissing it as irrelevant.",
+            ],
           },
         },
         {
@@ -775,17 +1594,50 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Mathematical versus scientific certainty", statement: "Mathematics is certain within systems; science is probable and evidence-dependent." },
+              {
+                kind: "comparison",
+                name: "Mathematical versus scientific certainty",
+                statement:
+                  "Mathematics is certain within systems; science is probable and evidence-dependent.",
+              },
             ],
             steps: [
-              { reasoning: "Mathematical proof gives certainty relative to axioms.", marks: 1, markCode: "M" },
-              { reasoning: "Scientific claims rely on induction from finite evidence.", marks: 1, markCode: "M" },
-              { reasoning: "Science can be revised by new observations; proofs cannot fail without contradiction.", marks: 1, markCode: "R" },
-              { reasoning: "Applied mathematics still needs empirical testing to describe reality.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: mathematics offers internal certainty; science offers reliable but revisable knowledge of the world.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Mathematical proof gives certainty relative to axioms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Scientific claims rely on induction from finite evidence.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Science can be revised by new observations; proofs cannot fail without contradiction.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Applied mathematics still needs empirical testing to describe reality.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: mathematics offers internal certainty; science offers reliable but revisable knowledge of the world.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Mathematics is certain about abstract systems; science is probable and revisable about the physical world.",
-            commonErrors: ["Claiming science is merely opinion or mathematics directly proves physical facts."],
+            finalAnswer:
+              "Mathematics is certain about abstract systems; science is probable and revisable about the physical world.",
+            commonErrors: [
+              "Claiming science is merely opinion or mathematics directly proves physical facts.",
+            ],
           },
         },
         {
@@ -796,18 +1648,56 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Limits of science", statement: "Science is bounded by evidence, interpretation, values and the questions it can test." },
+              {
+                kind: "principle",
+                name: "Limits of science",
+                statement:
+                  "Science is bounded by evidence, interpretation, values and the questions it can test.",
+              },
             ],
             steps: [
-              { reasoning: "Scientific knowledge depends on available observations and instruments.", marks: 1, markCode: "M" },
-              { reasoning: "Underdetermination means data may support more than one explanation.", marks: 1, markCode: "R" },
-              { reasoning: "Paradigm and disciplinary perspectives shape what counts as a valid question.", marks: 1, markCode: "R" },
-              { reasoning: "Science describes and explains but cannot by itself decide what ought to be done.", marks: 1, markCode: "M" },
-              { reasoning: "Values influence research priorities and interpretations of results.", marks: 1, markCode: "R" },
-              { reasoning: "Conclusion: science is powerful within its scope but not a complete account of all knowledge.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Scientific knowledge depends on available observations and instruments.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Underdetermination means data may support more than one explanation.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Paradigm and disciplinary perspectives shape what counts as a valid question.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Science describes and explains but cannot by itself decide what ought to be done.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Values influence research priorities and interpretations of results.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Conclusion: science is powerful within its scope but not a complete account of all knowledge.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Science is limited by evidence, interpretation and values, and it cannot answer normative questions alone.",
-            commonErrors: ["Either treating science as omniscient or dismissing it as arbitrary."],
+            finalAnswer:
+              "Science is limited by evidence, interpretation and values, and it cannot answer normative questions alone.",
+            commonErrors: [
+              "Either treating science as omniscient or dismissing it as arbitrary.",
+            ],
           },
         },
         {
@@ -818,18 +1708,56 @@ export const lesson21: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Reliability of science", statement: "Science is highly reliable for empirical claims but not for all kinds of knowledge." },
+              {
+                kind: "principle",
+                name: "Reliability of science",
+                statement:
+                  "Science is highly reliable for empirical claims but not for all kinds of knowledge.",
+              },
             ],
             steps: [
-              { reasoning: "For: testability, replication and predictive success make science dependable about nature.", marks: 1, markCode: "M" },
-              { reasoning: "For: self-correction reduces the risk of lasting error.", marks: 1, markCode: "M" },
-              { reasoning: "Against: science remains revisable and cannot answer value or meaning questions.", marks: 1, markCode: "R" },
-              { reasoning: "Other areas may be more reliable for their own kinds of claims, such as mathematics for internal structure.", marks: 1, markCode: "R" },
-              { reasoning: "Reliability must be judged relative to the type of knowledge claimed.", marks: 1, markCode: "R" },
-              { reasoning: "Judgement: science is the strongest guide to the natural world, but not the only or complete form of knowledge.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For: testability, replication and predictive success make science dependable about nature.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "For: self-correction reduces the risk of lasting error.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Against: science remains revisable and cannot answer value or meaning questions.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Other areas may be more reliable for their own kinds of claims, such as mathematics for internal structure.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Reliability must be judged relative to the type of knowledge claimed.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Judgement: science is the strongest guide to the natural world, but not the only or complete form of knowledge.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Science is highly reliable for empirical claims about nature, but reliability depends on the kind of knowledge being claimed.",
-            commonErrors: ["Declaring science universally superior without qualifying the type of knowledge."],
+            finalAnswer:
+              "Science is highly reliable for empirical claims about nature, but reliability depends on the kind of knowledge being claimed.",
+            commonErrors: [
+              "Declaring science universally superior without qualifying the type of knowledge.",
+            ],
           },
         },
       ],

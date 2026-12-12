@@ -363,7 +363,10 @@ export const lesson54: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Photographs where small quality loss is acceptable" },
+              {
+                id: "a",
+                text: "Photographs where small quality loss is acceptable",
+              },
               { id: "b", text: "Legal documents that must be exact" },
               { id: "c", text: "Icons needing transparency" },
               { id: "d", text: "Medical scans requiring full detail" },
@@ -440,15 +443,13 @@ export const lesson54: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "New width = 1200 × 2 = 2400 pixels.",
+                reasoning: "New width = 1200 × 2 = 2400 pixels.",
                 marks: 1,
                 markCode: "M",
                 part: "a",
               },
               {
-                reasoning:
-                  "New height = 800 × 2 = 1600 pixels.",
+                reasoning: "New height = 800 × 2 = 1600 pixels.",
                 marks: 1,
                 markCode: "A",
                 part: "b",
@@ -853,8 +854,7 @@ export const lesson54: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Total samples = 8000 × 10 = 80,000 samples.",
+                reasoning: "Total samples = 8000 × 10 = 80,000 samples.",
                 marks: 1,
                 markCode: "M",
                 part: "a",

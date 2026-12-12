@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  aLevelCsFirewallFigure,
+  acctTable,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson152: Lesson = {
   id: "ciealc-u4-lesson-4-2",
@@ -40,10 +46,28 @@ export const lesson152: Lesson = {
           {
             heading: "Threats",
             body: "Malware: viruses (attach to files), worms (self-replicate), trojans (disguised), ransomware (encrypts files). Phishing: fake emails/sites stealing credentials. Social engineering: manipulating people.",
+            figure: acctTable(
+              ["Threat", "How it works", "Typical harm"],
+              [
+                ["Virus", "Attaches to host files, needs user action", "Deletes/corrupts files"],
+                ["Worm", "Self-replicates across networks", "Consumes bandwidth/resources"],
+                ["Trojan", "Disguised as legitimate software", "Opens back door / steals data"],
+                ["Ransomware", "Encrypts victim's files", "Demands payment to release"],
+                ["Phishing", "Fake emails/sites harvest credentials", "Account takeover, fraud"],
+              ],
+              {
+                title: "Common threats",
+                caption: "Each threat has a distinct delivery mechanism and impact.",
+              },
+            ),
           },
           {
             heading: "Defences",
             body: "Firewall filters traffic. Antivirus detects malware. Encryption protects data. Authentication verifies identity (passwords, 2FA). Patches fix vulnerabilities. Education prevents social engineering.",
+            figure: aLevelCsFirewallFigure({
+              caption:
+                "Layered defence: the firewall filters inbound traffic, a DMZ isolates public services and the LAN stays protected.",
+            }),
           },
         ],
         keyFormulas: [
@@ -60,6 +84,34 @@ export const lesson152: Lesson = {
           problem: "Explain how ransomware works and how to defend against it.",
           solution:
             "Ransomware encrypts files, demands payment. Defences: backups, antivirus, patches, email filtering, user education.",
+          figure: processFigure(
+            [
+              {
+                title: "Delivery",
+                subtitle: "malicious attachment / link",
+                icon: "arrow-right",
+              },
+              {
+                title: "Execution",
+                subtitle: "payload runs on victim machine",
+                icon: "cpu",
+              },
+              {
+                title: "Encryption",
+                subtitle: "files locked with attacker's key",
+                icon: "zap",
+              },
+              {
+                title: "Extortion",
+                subtitle: "ransom demand shown",
+                icon: "clock",
+              },
+            ],
+            {
+              caption:
+                "Ransomware lifecycle — prevention targets delivery and execution; recovery relies on backups.",
+            },
+          ),
         },
       },
       questions: [
@@ -576,6 +628,32 @@ export const lesson152: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Compare viruses, worms, trojans and ransomware in terms of how they spread or operate and the harm they cause.",
+          figure: compareTables(
+            {
+              title: "Spread / operation",
+              columns: ["Malware", "Mechanism"],
+              rows: [
+                ["Virus", "Attaches to files; needs host action"],
+                ["Worm", "Self-replicates over networks"],
+                ["Trojan", "Disguised as legitimate program"],
+                ["Ransomware", "Encrypts files, then extorts"],
+              ],
+            },
+            {
+              title: "Harm",
+              columns: ["Malware", "Impact"],
+              rows: [
+                ["Virus", "File corruption / deletion"],
+                ["Worm", "Bandwidth & resource drain"],
+                ["Trojan", "Back door, data theft"],
+                ["Ransomware", "Loss of access until payment"],
+              ],
+            },
+            {
+              caption:
+                "Compare how each malware spreads and the damage it causes.",
+            },
+          ),
           response: {
             type: "open",
           },
@@ -616,6 +694,10 @@ export const lesson152: Lesson = {
           difficulty: "challenge",
           totalMarks: 5,
           stem: "Design a layered security plan for a small business that stores customer records online. Include technical controls, authentication, patching, backups and user awareness.",
+          figure: aLevelCsFirewallFigure({
+            caption:
+              "Layered plan: filter at the firewall, isolate public services in the DMZ and protect the internal LAN holding customer records.",
+          }),
           response: {
             type: "open",
           },
@@ -718,6 +800,66 @@ export const lesson152: Lesson = {
             ],
             finalAnswer:
               "Detect, isolate, restore backups, report, patch and train",
+          },
+        },
+        {
+          id: "ciealc-u4-sec-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure summarises four authentication methods used by a company. Staff currently log in with a password only. (a) Using the figure, state which method offers the strongest authentication and why. (b) Explain why adding a second factor protects accounts even if the password is stolen. (c) Give one way an attacker could bypass biometric authentication. (d) State one organisational measure that reduces the success of phishing attacks.",
+          figure: acctTable(
+            ["Method", "Factors used", "Main weakness"],
+            [
+              ["Password only", "Something you know", "Weak/reused passwords"],
+              ["PIN + bank card", "Something you know + have", "Card can be stolen"],
+              ["Fingerprint", "Something you are", "Can be spoofed; no revocation"],
+              ["Password + OTP", "Something you know + have", "OTP interception possible"],
+            ],
+            {
+              title: "Authentication methods",
+              caption:
+                "Stronger methods combine two different factor types.",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "comparison",
+                name: "Authentication factors",
+                statement: "Knowledge, possession, inherence — combine two.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) Password + OTP is strongest — it combines knowledge and possession, two different factor types.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) The second factor (e.g. a one-time code) is separate from the password, so a stolen password alone cannot log in.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(c) Biometric data can be copied/spoofed and cannot be changed if compromised.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(d) Staff training to recognise phishing, plus email filtering/reporting of suspicious messages.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Two-factor strongest; second factor independent; biometrics spoofable; training/filtering",
           },
         },
       ],

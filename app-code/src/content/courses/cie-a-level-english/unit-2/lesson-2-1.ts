@@ -314,40 +314,184 @@ export const lesson221: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What is the function of exposition in a narrative?",
-          response: { type: "mcq", choices: [ { id: "a", text: "It lists the ending" }, { id: "b", text: "It repeats the climax" }, { id: "c", text: "It resolves the conflict" }, { id: "d", text: "It introduces character, setting and situation" } ], correctChoiceId: "d" },
-          markscheme: { principles: [{ kind: "convention", name: "Exposition", statement: "Opening context establishes who, where and what is at stake." }], steps: [{ reasoning: "Exposition supplies initial context.", marks: 1, markCode: "AO1" }], finalAnswer: "**(d)** Introduces context", commonErrors: ["Confusing exposition with resolution."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "It lists the ending" },
+              { id: "b", text: "It repeats the climax" },
+              { id: "c", text: "It resolves the conflict" },
+              {
+                id: "d",
+                text: "It introduces character, setting and situation",
+              },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Exposition",
+                statement:
+                  "Opening context establishes who, where and what is at stake.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Exposition supplies initial context.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(d)** Introduces context",
+            commonErrors: ["Confusing exposition with resolution."],
+          },
         },
         {
           id: "cial-e-u2-nc-q6",
           difficulty: "foundation",
           totalMarks: 1,
           stem: "What happens during rising action?",
-          response: { type: "mcq", choices: [ { id: "a", text: "The conflict disappears" }, { id: "b", text: "Characters are introduced for the first time" }, { id: "c", text: "Tension and complications increase toward the climax" }, { id: "d", text: "The story ends quietly" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "convention", name: "Rising action", statement: "Complications build pressure before the climax." }], steps: [{ reasoning: "Rising action increases tension.", marks: 1, markCode: "AO1" }], finalAnswer: "**(c)** Tension increases", commonErrors: ["Thinking rising action is the opening."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The conflict disappears" },
+              { id: "b", text: "Characters are introduced for the first time" },
+              {
+                id: "c",
+                text: "Tension and complications increase toward the climax",
+              },
+              { id: "d", text: "The story ends quietly" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Rising action",
+                statement: "Complications build pressure before the climax.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Rising action increases tension.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(c)** Tension increases",
+            commonErrors: ["Thinking rising action is the opening."],
+          },
         },
         {
           id: "cial-e-u2-nc-q7",
           difficulty: "core",
           totalMarks: 1,
           stem: "Which point of view gives the narrator's private thoughts most directly?",
-          response: { type: "mcq", choices: [ { id: "a", text: "First person" }, { id: "b", text: "Third-person omniscient" }, { id: "c", text: "Objective report" }, { id: "d", text: "Second-person instructions" } ], correctChoiceId: "a" },
-          markscheme: { principles: [{ kind: "technique", name: "Point of view", statement: "First person gives direct access to one consciousness." }], steps: [{ reasoning: "First person most directly voices private thought.", marks: 1, markCode: "AO2" }], finalAnswer: "**(a)** First person", commonErrors: ["Confusing omniscient access with intimacy."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "First person" },
+              { id: "b", text: "Third-person omniscient" },
+              { id: "c", text: "Objective report" },
+              { id: "d", text: "Second-person instructions" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Point of view",
+                statement:
+                  "First person gives direct access to one consciousness.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "First person most directly voices private thought.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(a)** First person",
+            commonErrors: ["Confusing omniscient access with intimacy."],
+          },
         },
         {
           id: "cial-e-u2-nc-q8",
           difficulty: "core",
           totalMarks: 1,
           stem: "Why use short sentences at a crisis point?",
-          response: { type: "mcq", choices: [ { id: "a", text: "To introduce a new character" }, { id: "b", text: "To make the paragraph longer" }, { id: "c", text: "To quicken pace and heighten urgency" }, { id: "d", text: "To explain the backstory" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "technique", name: "Sentence pacing", statement: "Short sentences accelerate rhythm and focus attention." }], steps: [{ reasoning: "Short units create urgency at crisis moments.", marks: 1, markCode: "AO2" }], finalAnswer: "**(c)** Quicker pace and urgency", commonErrors: ["Treating sentence length as decorative."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "To introduce a new character" },
+              { id: "b", text: "To make the paragraph longer" },
+              { id: "c", text: "To quicken pace and heighten urgency" },
+              { id: "d", text: "To explain the backstory" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Sentence pacing",
+                statement:
+                  "Short sentences accelerate rhythm and focus attention.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Short units create urgency at crisis moments.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(c)** Quicker pace and urgency",
+            commonErrors: ["Treating sentence length as decorative."],
+          },
         },
         {
           id: "cial-e-u2-nc-q9",
           difficulty: "challenge",
           totalMarks: 1,
           stem: "What is the main risk of withholding too much information?",
-          response: { type: "mcq", choices: [ { id: "a", text: "The ending becomes circular" }, { id: "b", text: "The reader loses orientation and stops caring" }, { id: "c", text: "The climax arrives too early" }, { id: "d", text: "The reader becomes more suspenseful" } ], correctChoiceId: "b" },
-          markscheme: { principles: [{ kind: "technique", name: "Information control", statement: "Suspense needs enough context to keep the reader invested." }], steps: [{ reasoning: "Excessive withholding destroys orientation rather than creating tension.", marks: 1, markCode: "AO2" }], finalAnswer: "**(b)** Reader loses orientation", commonErrors: ["Assuming more secrecy always means more suspense."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The ending becomes circular" },
+              {
+                id: "b",
+                text: "The reader loses orientation and stops caring",
+              },
+              { id: "c", text: "The climax arrives too early" },
+              { id: "d", text: "The reader becomes more suspenseful" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Information control",
+                statement:
+                  "Suspense needs enough context to keep the reader invested.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Excessive withholding destroys orientation rather than creating tension.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(b)** Reader loses orientation",
+            commonErrors: ["Assuming more secrecy always means more suspense."],
+          },
         },
         {
           id: "cial-e-u2-nc-q10",
@@ -355,7 +499,25 @@ export const lesson221: Lesson = {
           totalMarks: 1,
           stem: "How many stages are included in the full narrative arc described in the lesson?",
           response: { type: "numeric", parts: [{ label: "a", answer: 5 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Narrative arc", statement: "Exposition, rising action, climax, falling action and resolution." }], steps: [{ reasoning: "Five stages are listed.", marks: 1, markCode: "AO1" }], finalAnswer: "5", commonErrors: ["Omitting falling action."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Narrative arc",
+                statement:
+                  "Exposition, rising action, climax, falling action and resolution.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Five stages are listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Omitting falling action."],
+          },
         },
         {
           id: "cial-e-u2-nc-q11",
@@ -363,7 +525,24 @@ export const lesson221: Lesson = {
           totalMarks: 1,
           stem: "How many elements are combined in the narrative formula: POV, character, conflict, arc and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 5 }] },
-          markscheme: { principles: [{ kind: "skill", name: "Narrative formula", statement: "POV + character + conflict + arc + pacing." }], steps: [{ reasoning: "Five elements form the formula.", marks: 1, markCode: "AO1" }], finalAnswer: "5", commonErrors: ["Leaving out pacing."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Narrative formula",
+                statement: "POV + character + conflict + arc + pacing.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Five elements form the formula.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Leaving out pacing."],
+          },
         },
         {
           id: "cial-e-u2-nc-q12",
@@ -371,7 +550,25 @@ export const lesson221: Lesson = {
           totalMarks: 1,
           stem: "How many main planning choices should be made before writing: point of view, character, conflict and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 4 }] },
-          markscheme: { principles: [{ kind: "skill", name: "Narrative planning", statement: "POV, character, conflict and arc are planned first." }], steps: [{ reasoning: "Four planning choices are identified.", marks: 1, markCode: "AO1" }], finalAnswer: "4", commonErrors: ["Planning only the plot outline."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Narrative planning",
+                statement:
+                  "POV, character, conflict and arc are planned first.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Four planning choices are identified.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Planning only the plot outline."],
+          },
         },
         {
           id: "cial-e-u2-nc-q13",
@@ -379,7 +576,25 @@ export const lesson221: Lesson = {
           totalMarks: 1,
           stem: "How many broad pacing directions are used in narrative control: slowing down and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 2 }] },
-          markscheme: { principles: [{ kind: "technique", name: "Pacing", statement: "Slow down for emphasis; speed up through transitions." }], steps: [{ reasoning: "Two pacing directions are used.", marks: 1, markCode: "AO2" }], finalAnswer: "2", commonErrors: ["Thinking pacing only means slowing down."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Pacing",
+                statement:
+                  "Slow down for emphasis; speed up through transitions.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Two pacing directions are used.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "2",
+            commonErrors: ["Thinking pacing only means slowing down."],
+          },
         },
         {
           id: "cial-e-u2-nc-q14",
@@ -387,7 +602,29 @@ export const lesson221: Lesson = {
           totalMarks: 2,
           stem: "Explain 'show don't tell' in narrative characterisation.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Show don't tell", statement: "Action and dialogue reveal character more convincingly than labels." }], steps: [{ reasoning: "A strong answer shows how concrete behaviour lets readers infer traits instead of being told them.", marks: 2, markCode: "AO2" }], finalAnswer: "Characters feel real when their actions, speech and choices demonstrate personality rather than direct description.", commonErrors: ["Listing adjectives as if they were characterisation."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Show don't tell",
+                statement:
+                  "Action and dialogue reveal character more convincingly than labels.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer shows how concrete behaviour lets readers infer traits instead of being told them.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Characters feel real when their actions, speech and choices demonstrate personality rather than direct description.",
+            commonErrors: [
+              "Listing adjectives as if they were characterisation.",
+            ],
+          },
         },
         {
           id: "cial-e-u2-nc-q15",
@@ -395,7 +632,27 @@ export const lesson221: Lesson = {
           totalMarks: 2,
           stem: "How can pacing sustain suspense without confusing the reader?",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Controlled suspense", statement: "Withhold some information while keeping orientation clear." }], steps: [{ reasoning: "A strong answer balances delayed revelation with enough context to guide the reader.", marks: 2, markCode: "AO2" }], finalAnswer: "Suspense works when key outcomes are withheld but enough context is given to keep the reader oriented and anticipating.", commonErrors: ["Equating suspense with total confusion."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Controlled suspense",
+                statement:
+                  "Withhold some information while keeping orientation clear.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer balances delayed revelation with enough context to guide the reader.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Suspense works when key outcomes are withheld but enough context is given to keep the reader oriented and anticipating.",
+            commonErrors: ["Equating suspense with total confusion."],
+          },
         },
         {
           id: "cial-e-u2-nc-q16",
@@ -403,7 +660,28 @@ export const lesson221: Lesson = {
           totalMarks: 2,
           stem: "Plan the key choices for a narrative opening called 'The Storm'.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "skill", name: "Narrative opening", statement: "Choose POV, character want, conflict and a hook." }], steps: [{ reasoning: "A strong plan names point of view, a motivated character, a storm-related conflict and an opening that raises tension.", marks: 2, markCode: "AO2" }], finalAnswer: "A strong plan fixes POV, character motivation, central conflict and a hook that immediately engages the storm scenario.", commonErrors: ["Writing a plot summary rather than planning narrative craft."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Narrative opening",
+                statement: "Choose POV, character want, conflict and a hook.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong plan names point of view, a motivated character, a storm-related conflict and an opening that raises tension.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "A strong plan fixes POV, character motivation, central conflict and a hook that immediately engages the storm scenario.",
+            commonErrors: [
+              "Writing a plot summary rather than planning narrative craft.",
+            ],
+          },
         },
       ],
     },
@@ -685,40 +963,175 @@ export const lesson221: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which detail best supports a 'menacing' dominant impression?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Sunlight dancing on water" }, { id: "b", text: "A shadow sliding across the wall" }, { id: "c", text: "A warm loaf cooling on a rack" }, { id: "d", text: "Children laughing in a field" } ], correctChoiceId: "b" },
-          markscheme: { principles: [{ kind: "technique", name: "Dominant impression", statement: "Details must reinforce one mood." }], steps: [{ reasoning: "The sliding shadow carries menace through connotation.", marks: 1, markCode: "AO2" }], finalAnswer: "**(b)** Shadow sliding across the wall", commonErrors: ["Choosing pleasant details for a menacing mood."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Sunlight dancing on water" },
+              { id: "b", text: "A shadow sliding across the wall" },
+              { id: "c", text: "A warm loaf cooling on a rack" },
+              { id: "d", text: "Children laughing in a field" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Dominant impression",
+                statement: "Details must reinforce one mood.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The sliding shadow carries menace through connotation.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(b)** Shadow sliding across the wall",
+            commonErrors: ["Choosing pleasant details for a menacing mood."],
+          },
         },
         {
           id: "cial-e-u2-dc-q6",
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Which sense is most often neglected in weak description?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Sound" }, { id: "b", text: "Touch" }, { id: "c", text: "Sight" }, { id: "d", text: "Smell" } ], correctChoiceId: "d" },
-          markscheme: { principles: [{ kind: "technique", name: "Multi-sensory description", statement: "Smell and touch often add the missing immersive layer." }], steps: [{ reasoning: "Sight is common; smell is frequently omitted.", marks: 1, markCode: "AO2" }], finalAnswer: "**(d)** Smell", commonErrors: ["Assuming visual detail alone creates immersion."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Sound" },
+              { id: "b", text: "Touch" },
+              { id: "c", text: "Sight" },
+              { id: "d", text: "Smell" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Multi-sensory description",
+                statement:
+                  "Smell and touch often add the missing immersive layer.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Sight is common; smell is frequently omitted.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(d)** Smell",
+            commonErrors: ["Assuming visual detail alone creates immersion."],
+          },
         },
         {
           id: "cial-e-u2-dc-q7",
           difficulty: "core",
           totalMarks: 1,
           stem: "What is the effect of inconsistent connotations?",
-          response: { type: "mcq", choices: [ { id: "a", text: "They strengthen the mood" }, { id: "b", text: "They add more facts" }, { id: "c", text: "They weaken the dominant impression" }, { id: "d", text: "They shorten the paragraph" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "technique", name: "Connotation consistency", statement: "Conflicting associations blur the intended mood." }], steps: [{ reasoning: "Mixed associations prevent a unified impression.", marks: 1, markCode: "AO2" }], finalAnswer: "**(c)** They weaken the mood", commonErrors: ["Thinking more detail always helps."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "They strengthen the mood" },
+              { id: "b", text: "They add more facts" },
+              { id: "c", text: "They weaken the dominant impression" },
+              { id: "d", text: "They shorten the paragraph" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Connotation consistency",
+                statement: "Conflicting associations blur the intended mood.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Mixed associations prevent a unified impression.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(c)** They weaken the mood",
+            commonErrors: ["Thinking more detail always helps."],
+          },
         },
         {
           id: "cial-e-u2-dc-q8",
           difficulty: "core",
           totalMarks: 1,
           stem: "Which organisational method suits a description that follows the eye moving through a room?",
-          response: { type: "mcq", choices: [ { id: "a", text: "Cause and effect" }, { id: "b", text: "Chronological summary" }, { id: "c", text: "Spatial" }, { id: "d", text: "Thematic" } ], correctChoiceId: "c" },
-          markscheme: { principles: [{ kind: "convention", name: "Spatial organisation", statement: "Description moves near to far or across locations." }], steps: [{ reasoning: "Eye movement through space fits spatial order.", marks: 1, markCode: "AO1" }], finalAnswer: "**(c)** Spatial", commonErrors: ["Choosing chronological order for a static scene."] },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Cause and effect" },
+              { id: "b", text: "Chronological summary" },
+              { id: "c", text: "Spatial" },
+              { id: "d", text: "Thematic" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Spatial organisation",
+                statement: "Description moves near to far or across locations.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Eye movement through space fits spatial order.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**(c)** Spatial",
+            commonErrors: ["Choosing chronological order for a static scene."],
+          },
         },
         {
           id: "cial-e-u2-dc-q9",
           difficulty: "challenge",
           totalMarks: 1,
           stem: "Why are precise verbs stronger than general verbs in description?",
-          response: { type: "mcq", choices: [ { id: "a", text: "They convey specific action and mood economically" }, { id: "b", text: "They make the text formal" }, { id: "c", text: "They remove the need for imagery" }, { id: "d", text: "They are always longer" } ], correctChoiceId: "a" },
-          markscheme: { principles: [{ kind: "technique", name: "Precise diction", statement: "Specific verbs carry action, tone and image." }], steps: [{ reasoning: "Precise verbs do more imaginative work per word.", marks: 1, markCode: "AO2" }], finalAnswer: "**(a)** Specific action and mood", commonErrors: ["Using vague verbs such as 'went' or 'got'."] },
+          response: {
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "They convey specific action and mood economically",
+              },
+              { id: "b", text: "They make the text formal" },
+              { id: "c", text: "They remove the need for imagery" },
+              { id: "d", text: "They are always longer" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Precise diction",
+                statement: "Specific verbs carry action, tone and image.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Precise verbs do more imaginative work per word.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer: "**(a)** Specific action and mood",
+            commonErrors: ["Using vague verbs such as 'went' or 'got'."],
+          },
         },
         {
           id: "cial-e-u2-dc-q10",
@@ -726,7 +1139,24 @@ export const lesson221: Lesson = {
           totalMarks: 1,
           stem: "How many senses does the lesson recommend engaging in description?",
           response: { type: "numeric", parts: [{ label: "a", answer: 5 }] },
-          markscheme: { principles: [{ kind: "technique", name: "Five senses", statement: "Sight, sound, smell, touch and taste." }], steps: [{ reasoning: "Five senses are listed.", marks: 1, markCode: "AO1" }], finalAnswer: "5", commonErrors: ["Using only sight and sound."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Five senses",
+                statement: "Sight, sound, smell, touch and taste.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Five senses are listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "5",
+            commonErrors: ["Using only sight and sound."],
+          },
         },
         {
           id: "cial-e-u2-dc-q11",
@@ -734,7 +1164,24 @@ export const lesson221: Lesson = {
           totalMarks: 1,
           stem: "How many dominant impressions should a controlled description usually sustain?",
           response: { type: "numeric", parts: [{ label: "a", answer: 1 }] },
-          markscheme: { principles: [{ kind: "definition", name: "Dominant impression", statement: "One unified mood." }], steps: [{ reasoning: "A dominant impression is singular.", marks: 1, markCode: "AO1" }], finalAnswer: "1", commonErrors: ["Trying to create several moods at once."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Dominant impression",
+                statement: "One unified mood.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "A dominant impression is singular.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "1",
+            commonErrors: ["Trying to create several moods at once."],
+          },
         },
         {
           id: "cial-e-u2-dc-q12",
@@ -742,7 +1189,24 @@ export const lesson221: Lesson = {
           totalMarks: 1,
           stem: "How many organisational structures are recommended for descriptive writing?",
           response: { type: "numeric", parts: [{ label: "a", answer: 3 }] },
-          markscheme: { principles: [{ kind: "convention", name: "Description structure", statement: "Spatial, chronological and thematic." }], steps: [{ reasoning: "Three organising structures are given.", marks: 1, markCode: "AO1" }], finalAnswer: "3", commonErrors: ["Listing random paragraph order as a structure."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "convention",
+                name: "Description structure",
+                statement: "Spatial, chronological and thematic.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Three organising structures are given.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "3",
+            commonErrors: ["Listing random paragraph order as a structure."],
+          },
         },
         {
           id: "cial-e-u2-dc-q13",
@@ -750,7 +1214,24 @@ export const lesson221: Lesson = {
           totalMarks: 1,
           stem: "How many word classes are highlighted for precise description: verbs and what else?",
           response: { type: "numeric", parts: [{ label: "a", answer: 2 }] },
-          markscheme: { principles: [{ kind: "technique", name: "Precise diction", statement: "Precise verbs and adjectives." }], steps: [{ reasoning: "Two word classes are emphasised.", marks: 1, markCode: "AO1" }], finalAnswer: "2", commonErrors: ["Focusing only on adjectives."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Precise diction",
+                statement: "Precise verbs and adjectives.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Two word classes are emphasised.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "2",
+            commonErrors: ["Focusing only on adjectives."],
+          },
         },
         {
           id: "cial-e-u2-dc-q14",
@@ -758,7 +1239,27 @@ export const lesson221: Lesson = {
           totalMarks: 2,
           stem: "Explain how varying the senses creates immersion.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Multi-sensory immersion", statement: "Sound, smell, touch and taste make a scene feel inhabited." }], steps: [{ reasoning: "A strong answer explains that non-visual senses make the reader feel present rather than merely observe.", marks: 2, markCode: "AO2" }], finalAnswer: "Using several senses makes description immersive by engaging the body and memory, not just the eye.", commonErrors: ["Listing senses without explaining immersion."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Multi-sensory immersion",
+                statement:
+                  "Sound, smell, touch and taste make a scene feel inhabited.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer explains that non-visual senses make the reader feel present rather than merely observe.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Using several senses makes description immersive by engaging the body and memory, not just the eye.",
+            commonErrors: ["Listing senses without explaining immersion."],
+          },
         },
         {
           id: "cial-e-u2-dc-q15",
@@ -766,7 +1267,27 @@ export const lesson221: Lesson = {
           totalMarks: 2,
           stem: "How do consistent connotations control the mood of a description?",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Connotation and mood", statement: "Word associations steer feeling; consistency reinforces one impression." }], steps: [{ reasoning: "A strong answer shows how choices such as 'slithered' or 'danced' align or conflict with the intended mood.", marks: 2, markCode: "AO2" }], finalAnswer: "Connotations carry emotional associations; keeping them aligned creates a unified mood, while contradictions weaken it.", commonErrors: ["Choosing words for literal meaning only."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Connotation and mood",
+                statement:
+                  "Word associations steer feeling; consistency reinforces one impression.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong answer shows how choices such as 'slithered' or 'danced' align or conflict with the intended mood.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Connotations carry emotional associations; keeping them aligned creates a unified mood, while contradictions weaken it.",
+            commonErrors: ["Choosing words for literal meaning only."],
+          },
         },
         {
           id: "cial-e-u2-dc-q16",
@@ -774,7 +1295,26 @@ export const lesson221: Lesson = {
           totalMarks: 2,
           stem: "Write and briefly justify one sentence describing a storm with menace.",
           response: { type: "open" },
-          markscheme: { principles: [{ kind: "technique", name: "Menacing description", statement: "Word choice and imagery should suggest threat." }], steps: [{ reasoning: "A strong sentence uses threatening verbs or images; justification links diction to menace.", marks: 2, markCode: "AO2" }], finalAnswer: "Any sentence where diction and imagery create threat, e.g. 'The storm crouched over the rooftops, breathing cold rain.'", commonErrors: ["Using neutral weather language without menace."] },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Menacing description",
+                statement: "Word choice and imagery should suggest threat.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "A strong sentence uses threatening verbs or images; justification links diction to menace.",
+                marks: 2,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "Any sentence where diction and imagery create threat, e.g. 'The storm crouched over the rooftops, breathing cold rain.'",
+            commonErrors: ["Using neutral weather language without menace."],
+          },
         },
       ],
     },

@@ -37,6 +37,22 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore factors, multiples and prime numbers as part of number, factors and multiples. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Factor pairs of 12",
+                  columns: ["Factor pair", "Product"],
+                  rows: [
+                    ["1 × 12", "12"],
+                    ["2 × 6", "12"],
+                    ["3 × 4", "12"],
+                  ],
+                },
+              ],
+              caption:
+                "A factor divides a number exactly, leaving no remainder.",
+            },
           },
           {
             heading: "How to succeed",
@@ -193,6 +209,44 @@ export const lesson51: Lesson = {
             finalAnswer: "60 cm",
           },
         },
+        {
+          id: "edpm4-u5-l1c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table lists all the factors of 18. How many factors does 18 have altogether?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Factors of 18",
+                columns: ["Factor"],
+                rows: [["1"], ["2"], ["3"], ["6"], ["9"], ["18"]],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number of factors", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Factor",
+                statement: "A factor divides exactly into the number.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the listed factors: 1, 2, 3, 6, 9, 18.",
+                working: "6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "6",
+          },
+        },
       ],
     },
     {
@@ -204,6 +258,26 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore factors, multiples and prime numbers as part of number, factors and multiples. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Prime numbers below 20",
+                  columns: ["Prime", "Why"],
+                  rows: [
+                    ["2", "only 1 × 2"],
+                    ["3", "only 1 × 3"],
+                    ["5", "only 1 × 5"],
+                    ["7", "only 1 × 7"],
+                    ["11", "only 1 × 11"],
+                    ["13", "only 1 × 13"],
+                    ["17", "only 1 × 17"],
+                    ["19", "only 1 × 19"],
+                  ],
+                },
+              ],
+              caption: "A prime number has exactly two factors: 1 and itself.",
+            },
           },
           {
             heading: "How to succeed",
@@ -359,6 +433,53 @@ export const lesson51: Lesson = {
               { reasoning: "Filter = select subset.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** Shows only matching items",
+          },
+        },
+        {
+          id: "edpm4-u5-l1c2q6",
+          difficulty: "challenge",
+          totalMarks: 1,
+          stem: "The table lists the prime numbers below 20. How many prime numbers are there below 20?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Primes below 20",
+                columns: ["Prime"],
+                rows: [
+                  ["2"],
+                  ["3"],
+                  ["5"],
+                  ["7"],
+                  ["11"],
+                  ["13"],
+                  ["17"],
+                  ["19"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number of primes", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Prime number",
+                statement: "Has exactly two factors: 1 and itself.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the listed primes.",
+                working: "8",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "8",
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { tenFrameFigure } from "../figures.ts";
 
 export const lesson51: Lesson = {
   id: "edpm1-u5-lesson-5-1",
@@ -37,6 +38,12 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore number bonds to 10 and 20 as part of number bonds and quick recall. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: tenFrameFigure({
+              filled: 7,
+              filled2: 3,
+              caption:
+                "Number bonds to 10: 7 + 3 = 10. Bonds to 20 work the same way.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -198,6 +205,37 @@ export const lesson51: Lesson = {
             finalAnswer: "**(d)** 6",
           },
         },
+        {
+          id: "edpm1-u5-l1c1q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The ten-frame shows 8 filled squares out of 10. How many more counters are needed to make 10?",
+          figure: tenFrameFigure({
+            filled: 8,
+            caption: "8 filled, 2 empty — a number bond to 10.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters needed", answer: 2 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Number bonds to 10",
+                statement: "8 + 2 = 10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the empty squares: 2. Check: 8 + 2 = 10.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "2",
+          },
+        },
       ],
     },
     {
@@ -209,6 +247,12 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore number bonds to 10 and 20 as part of number bonds and quick recall. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: tenFrameFigure({
+              filled: 7,
+              filled2: 3,
+              caption:
+                "Number bonds to 10: 7 + 3 = 10. Bonds to 20 work the same way.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -373,6 +417,38 @@ export const lesson51: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Put it in order",
+          },
+        },
+        {
+          id: "edpm1-u5-l1c2q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "Two ten-frames show 20 squares in total. 14 are filled. How many squares are empty?",
+          figure: tenFrameFigure({
+            filled: 10,
+            filled2: 4,
+            caption: "14 of the 20 squares are filled.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Empty squares", answer: 6 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Number bonds to 20",
+                statement: "14 + 6 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "20 - 14 = 6 empty squares. Check: 14 + 6 = 20.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "6",
           },
         },
       ],

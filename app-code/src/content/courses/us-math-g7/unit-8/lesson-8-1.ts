@@ -53,6 +53,21 @@ export const lesson81: Lesson = {
         sections: [
           {
             heading: "Mean (average)",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Finding the mean of $2, 5, 8, 11$",
+                  columns: ["Step", "Working"],
+                  rows: [
+                    ["Sum the values", "$2 + 5 + 8 + 11 = 26$"],
+                    ["Count the values", "$n = 4$"],
+                    ["Divide", "$26 \\div 4 = 6.5$"],
+                  ],
+                },
+              ],
+              caption: "Mean $= \\frac{\\text{sum}}{\\text{count}}$.",
+            },
             body: "Mean = sum of all values $\\div$ number of values. For $2, 5, 8, 11$: sum = $26$, count = $4$, mean = $6.5$. The mean is sensitive to outliers — one extreme value can shift it significantly.",
           },
           {
@@ -71,6 +86,22 @@ export const lesson81: Lesson = {
         ],
         workedExample: {
           problem: "Find the mean, median, and mode of $4, 7, 7, 9, 12$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Ordered data",
+                columns: ["Statistic", "Value"],
+                rows: [
+                  ["Ordered data", "$4, 7, 7, 9, 12$"],
+                  ["Mean", "$39 \\div 5 = 7.8$"],
+                  ["Median", "$7$"],
+                  ["Mode", "$7$"],
+                ],
+              },
+            ],
+            caption: "Order the data first, then find the middle value.",
+          },
           solution: "Mean = $39 \\div 5 = 7.8$; median = $7$; mode = $7$.",
         },
       },
@@ -260,6 +291,63 @@ export const lesson81: Lesson = {
               "(a) Mean $= 15$ (b) Median $= 8$ (c) Mode $= 8$ (d) Mean $= 5.5$",
           },
         },
+        {
+          id: "m7-u8-measures-center-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table lists the number of goals scored by a team in 6 games. What is the mean number of goals per game?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Goals per game",
+                columns: ["Game", "Goals"],
+                rows: [
+                  ["1", "$2$"],
+                  ["2", "$3$"],
+                  ["3", "$5$"],
+                  ["4", "$1$"],
+                  ["5", "$4$"],
+                  ["6", "$3$"],
+                ],
+              },
+            ],
+            caption: "Mean $=$ total goals $\\div$ number of games.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Mean goals", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Mean",
+                statement: "$\\bar{x} = \\frac{\\sum x}{n}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Sum $= 2+3+5+1+4+3 = 18$; count $= 6$; mean $= 18 \\div 6 = 3$.",
+                working: "18 \\div 6 = 3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$3$ goals per game",
+            commonErrors: [
+              "Forgetting to divide by the number of games.",
+              "Adding only some of the values.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -275,6 +363,22 @@ export const lesson81: Lesson = {
           },
           {
             heading: "Quartiles and IQR",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Quartiles of $1, 3, 5, 7, 9, 11, 13$",
+                  columns: ["Group", "Values", "Median"],
+                  rows: [
+                    ["Lower half", "$1, 3, 5$", "Q1 $= 3$"],
+                    ["All data", "$1, 3, 5, 7, 9, 11, 13$", "Q2 $= 7$"],
+                    ["Upper half", "$9, 11, 13$", "Q3 $= 11$"],
+                    ["IQR", "$Q3 - Q1$", "$11 - 3 = 8$"],
+                  ],
+                },
+              ],
+              caption: "Quartiles split ordered data into four equal parts.",
+            },
             body: "Quartiles divide data into four equal parts. Q1 = median of lower half, Q2 = median, Q3 = median of upper half. For $1, 3, 5, 7, 9, 11, 13$: Q1 = $3$, Q2 = $7$, Q3 = $11$; IQR = $11 - 3 = 8$. IQR measures spread of middle 50% and is resistant to outliers.",
           },
           {
@@ -289,6 +393,22 @@ export const lesson81: Lesson = {
         ],
         workedExample: {
           problem: "Find the range, IQR, and MAD of $4, 8, 10, 14$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Spread summary",
+                columns: ["Measure", "Working", "Value"],
+                rows: [
+                  ["Range", "$14 - 4$", "$10$"],
+                  ["Q1 / Q3", "median of halves", "$6, 12$"],
+                  ["IQR", "$12 - 6$", "$6$"],
+                  ["Mean", "$36 \\div 4$", "$9$"],
+                ],
+              },
+            ],
+            caption: "Ordered data: $4, 8, 10, 14$.",
+          },
           solution:
             "Range = $14 - 4 = 10$; Q1 = $6$, Q3 = $12$, IQR = $6$; mean = $9$, MAD = $3$.",
         },
@@ -466,6 +586,55 @@ export const lesson81: Lesson = {
             commonErrors: ["In (c), rounding mean too early."],
           },
         },
+        {
+          id: "m7-u8-measures-spread-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the five-number summary of a data set. What is the IQR?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Five-number summary",
+                columns: ["Min", "Q1", "Median", "Q3", "Max"],
+                rows: [["$2$", "$6$", "$11$", "$17$", "$25$"]],
+              },
+            ],
+            caption: "IQR $= Q3 - Q1$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "IQR", answer: 11 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "IQR",
+                statement: "$\\text{IQR} = Q3 - Q1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\text{IQR} = 17 - 6 = 11$.",
+                working: "17 - 6 = 11",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "11",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$11$",
+            commonErrors: [
+              "Subtracting median from Q3 instead of Q1.",
+              "Using range ($\\max - \\min$) instead of IQR.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -481,6 +650,65 @@ export const lesson81: Lesson = {
           },
           {
             heading: "Box plots",
+            figure: {
+              kind: "geometry",
+              view: { x: [0, 45], y: [-1, 2] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "segment", from: [4, 0], to: [41, 0] },
+                {
+                  t: "polygon",
+                  points: [
+                    [10, 0.4],
+                    [20, 0.4],
+                    [20, 1.0],
+                    [10, 1.0],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "segment", from: [5, 0.7], to: [10, 0.7] },
+                { t: "segment", from: [20, 0.7], to: [40, 0.7] },
+                {
+                  t: "segment",
+                  from: [15, 0.4],
+                  to: [15, 1.0],
+                  dashed: true,
+                },
+                {
+                  t: "label",
+                  at: [5, -0.5],
+                  text: "$5$",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [10, -0.5],
+                  text: "Q1",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [15, -0.5],
+                  text: "Med",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [20, -0.5],
+                  text: "Q3",
+                  anchor: "middle",
+                },
+                {
+                  t: "label",
+                  at: [40, -0.5],
+                  text: "$40$",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "The box spans Q1 to Q3; the dashed line marks the median; whiskers reach min and max.",
+            },
             body: "A box plot shows: minimum, Q1, median, Q3, maximum. The box represents IQR; whiskers extend to min/max (or 1.5×IQR). Outliers are plotted as individual points. Box plots compactly show center, spread, and outliers.",
           },
           {
@@ -499,6 +727,46 @@ export const lesson81: Lesson = {
         workedExample: {
           problem:
             "In a box plot, Q1 = 10, median = 15, Q3 = 20. What is the IQR?",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 30], y: [-1, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [4, 0], to: [26, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [10, 0.4],
+                  [20, 0.4],
+                  [20, 1.0],
+                  [10, 1.0],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "segment", from: [5, 0.7], to: [10, 0.7] },
+              { t: "segment", from: [20, 0.7], to: [25, 0.7] },
+              {
+                t: "segment",
+                from: [15, 0.4],
+                to: [15, 1.0],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [10, -0.5],
+                text: "Q1 $=10$",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [20, -0.5],
+                text: "Q3 $=20$",
+                anchor: "middle",
+              },
+            ],
+            caption: "IQR is the width of the box.",
+          },
           solution: "IQR = $20 - 10 = 10$.",
         },
       },
@@ -708,6 +976,83 @@ export const lesson81: Lesson = {
             ],
           },
         },
+        {
+          id: "m7-u8-distributions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The box plot shows a data set with min $= 0$, Q1 $= 8$, median $= 14$, Q3 $= 22$, max $= 30$. What is the IQR?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-2, 32], y: [-1, 2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "segment", from: [-1, 0], to: [31, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [8, 0.4],
+                  [22, 0.4],
+                  [22, 1.0],
+                  [8, 1.0],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "segment", from: [0, 0.7], to: [8, 0.7] },
+              { t: "segment", from: [22, 0.7], to: [30, 0.7] },
+              {
+                t: "segment",
+                from: [14, 0.4],
+                to: [14, 1.0],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [8, -0.5],
+                text: "Q1 $=8$",
+                anchor: "middle",
+              },
+              {
+                t: "label",
+                at: [22, -0.5],
+                text: "Q3 $=22$",
+                anchor: "middle",
+              },
+            ],
+            caption: "Read Q1 and Q3 from the box edges.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "IQR", answer: 14 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "IQR",
+                statement: "$\\text{IQR} = Q3 - Q1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\text{IQR} = 22 - 8 = 14$.",
+                working: "22 - 8 = 14",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "14",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$14$",
+            commonErrors: [
+              "Using $\\max - \\min$ (range) instead of $Q3 - Q1$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -719,6 +1064,22 @@ export const lesson81: Lesson = {
         sections: [
           {
             heading: "Choosing the right measure",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Which measure when?",
+                  columns: ["Situation", "Best measure", "Why"],
+                  rows: [
+                    ["Symmetric data, no outliers", "Mean", "Uses every value"],
+                    ["Skewed data / outliers", "Median", "Resists extremes"],
+                    ["Categories (favourite colour)", "Mode", "Most frequent"],
+                    ["Robust spread", "IQR", "Ignores outliers"],
+                  ],
+                },
+              ],
+              caption: "Match the measure to the shape of the data.",
+            },
             body: "Mean is best for symmetric distributions without outliers; median is better for skewed data or data with outliers. Mode is best for categorical data. Spread: range for quick comparison, IQR for robust comparison, MAD for typical deviation.",
           },
           {
@@ -738,6 +1099,21 @@ export const lesson81: Lesson = {
         workedExample: {
           problem:
             "Two classes have test scores: Class A median $80$, IQR $15$; Class B median $75$, IQR $10$. Which class performed better overall?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Class comparison",
+                columns: ["Class", "Median", "IQR"],
+                rows: [
+                  ["A", "$80$", "$15$"],
+                  ["B", "$75$", "$10$"],
+                ],
+              },
+            ],
+            caption:
+              "Higher median = better center; smaller IQR = more consistent.",
+          },
           solution:
             "Class A has higher median (better center) but larger IQR (more spread). Class B is more consistent. 'Better' depends on whether consistency or average matters more.",
         },
@@ -945,6 +1321,63 @@ export const lesson81: Lesson = {
             ],
             finalAnswer: "(a) Class A (b) Class A (c) Right skew (d) Median",
             commonErrors: ["Using mean for skewed data."],
+          },
+        },
+        {
+          id: "m7-u8-statistics-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table compares two battery brands. Which brand has more consistent battery life?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Battery life comparison",
+                columns: ["Brand", "Median life (h)", "IQR (h)"],
+                rows: [
+                  ["Brand X", "$12$", "$2$"],
+                  ["Brand Y", "$12$", "$7$"],
+                ],
+              },
+            ],
+            caption: "Smaller IQR means more consistent.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Brand X" },
+              { id: "b", text: "Brand Y" },
+              { id: "c", text: "Both equally consistent" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Spread comparison",
+                statement: "Smaller IQR = more consistent.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Both brands have the same median, but Brand X has IQR $2$ h vs Brand Y's $7$ h.",
+                working: "2 < 7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Smaller IQR means less variation, so Brand X is more consistent.",
+                working: "Brand X",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Brand X",
+            commonErrors: ["Choosing the brand with the larger IQR."],
           },
         },
       ],

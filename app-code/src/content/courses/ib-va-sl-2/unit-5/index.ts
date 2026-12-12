@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "va-u5",
   code: "5",
   title: "The Exhibition and Showcase",
-  description: "Curate and present artworks effectively, considering spatial, installation and audience-engagement factors for the exhibition component.",
+  description:
+    "Curate and present artworks effectively, considering spatial, installation and audience-engagement factors for the exhibition component.",
   lessons: [lesson51, lesson52, lesson53],
 };

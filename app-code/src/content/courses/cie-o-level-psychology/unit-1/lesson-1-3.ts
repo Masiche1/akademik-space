@@ -328,7 +328,8 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Comparing identical vs fraternal twins tests genes.",
+                reasoning:
+                  "Comparing identical vs fraternal twins tests genes.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -399,7 +400,8 @@ export const lesson13: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Identical twins share genes, not environment when apart.",
+                reasoning:
+                  "Identical twins share genes, not environment when apart.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -464,7 +466,11 @@ export const lesson13: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Percentage = 0.75 x 100 = 75%.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Percentage = 0.75 x 100 = 75%.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "75%",
           },
@@ -525,7 +531,11 @@ export const lesson13: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Percentage decrease = 25%.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Percentage decrease = 25%.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "25%",
           },
@@ -592,7 +602,8 @@ export const lesson13: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Greater identical-twin similarity suggests genes matter.",
+                reasoning:
+                  "Greater identical-twin similarity suggests genes matter.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -608,11 +619,23 @@ export const lesson13: Lesson = {
           totalMarks: 9,
           stem: "Humanistic and biological approaches.",
           parts: [
-            { label: "a", prompt: "Name the psychologist of the hierarchy of needs.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Name the psychologist of the hierarchy of needs.",
+              marks: 1,
+            },
             { label: "b", prompt: "Define the biological approach.", marks: 2 },
             { label: "c", prompt: "Describe a twin study.", marks: 2 },
-            { label: "d", prompt: "Give one piece of biological evidence.", marks: 2 },
-            { label: "e", prompt: "Evaluate the humanistic approach.", marks: 2 },
+            {
+              label: "d",
+              prompt: "Give one piece of biological evidence.",
+              marks: 2,
+            },
+            {
+              label: "e",
+              prompt: "Evaluate the humanistic approach.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -962,7 +985,10 @@ export const lesson13: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "an authority orders them" },
-              { id: "b", text: "they are unsure and treat others as a source of information" },
+              {
+                id: "b",
+                text: "they are unsure and treat others as a source of information",
+              },
               { id: "c", text: "they fear rejection" },
               { id: "d", text: "they want to be liked" },
             ],
@@ -1033,7 +1059,10 @@ export const lesson13: Lesson = {
               { id: "a", text: "are kept fully separate" },
               { id: "b", text: "compete for limited resources" },
               { id: "c", text: "meet only briefly and informally" },
-              { id: "d", text: "have equal-status contact and work together toward shared goals" },
+              {
+                id: "d",
+                text: "have equal-status contact and work together toward shared goals",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1052,8 +1081,7 @@ export const lesson13: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Equal-status contact toward shared goals",
+            finalAnswer: "**(d)** Equal-status contact toward shared goals",
             commonErrors: ["Thinking any contact reduces prejudice."],
           },
         },
@@ -1080,7 +1108,11 @@ export const lesson13: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Rate = 0.25 x 100 = 25%.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Rate = 0.25 x 100 = 25%.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "25%",
           },
@@ -1169,7 +1201,11 @@ export const lesson13: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Answer = 8 percentage points.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Answer = 8 percentage points.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "8 percentage points",
           },
@@ -1255,7 +1291,11 @@ export const lesson13: Lesson = {
             { label: "a", prompt: "Define obedience.", marks: 1 },
             { label: "b", prompt: "Asch's key finding?", marks: 2 },
             { label: "c", prompt: "Two types of conformity?", marks: 2 },
-            { label: "d", prompt: "Milgram result + one ethical issue?", marks: 2 },
+            {
+              label: "d",
+              prompt: "Milgram result + one ethical issue?",
+              marks: 2,
+            },
             { label: "e", prompt: "One way to reduce prejudice?", marks: 2 },
           ],
           response: { type: "open" },
@@ -1274,7 +1314,12 @@ export const lesson13: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { part: "b", reasoning: "~33-37% conformed.", marks: 1, markCode: "AO1" },
+              {
+                part: "b",
+                reasoning: "~33-37% conformed.",
+                marks: 1,
+                markCode: "AO1",
+              },
               {
                 part: "b",
                 reasoning: "Even to obviously wrong answers.",
@@ -1293,7 +1338,12 @@ export const lesson13: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { part: "d", reasoning: "65% to 450V.", marks: 1, markCode: "AO1" },
+              {
+                part: "d",
+                reasoning: "65% to 450V.",
+                marks: 1,
+                markCode: "AO1",
+              },
               {
                 part: "d",
                 reasoning: "Deception/distress issue.",

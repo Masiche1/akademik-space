@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "cieibs-u3-lesson-3-1",
@@ -42,10 +43,62 @@ export const lesson31: Lesson = {
           {
             heading: "Production methods",
             body: "Job production: one-off items (tailored suits, handmade furniture) — flexible but costly per unit. Batch production: groups of identical items (bakery loaves, school uniforms) — balances flexibility and efficiency. Flow production: continuous assembly lines (cars, electronics) — very efficient for standardised goods but inflexible and expensive to set up.",
+            figure: acctTable(
+              ["Method", "Volume", "Flexibility", "Cost/unit", "Example"],
+              [
+                [
+                  "Job",
+                  "Very low",
+                  "Total — unique items",
+                  "High",
+                  "Tailored suits, handmade furniture",
+                ],
+                [
+                  "Batch",
+                  "Medium",
+                  "Moderate",
+                  "Medium",
+                  "Bakery loaves, uniforms",
+                ],
+                [
+                  "Flow",
+                  "Very high",
+                  "Low — standardised",
+                  "Lowest at scale",
+                  "Cars, electronics",
+                ],
+              ],
+              {
+                title: "Production methods compared",
+                caption:
+                  "Volume vs flexibility — pick the method that fits the product.",
+              },
+            ),
           },
           {
             heading: "Quality",
             body: "Quality control inspects finished products and rejects faulty ones — faults are found late, wasting materials. Quality assurance builds quality into every stage of the process — prevention rather than detection, reducing waste overall.",
+            figure: compareTables(
+              {
+                title: "Quality control — inspect at the end",
+                columns: ["Aspect", "Position"],
+                rows: [
+                  ["When faults found", "Late — after production"],
+                  ["Cost of faults", "High — materials wasted"],
+                  ["Approach", "Detect & reject"],
+                ],
+              },
+              {
+                title: "Quality assurance — build it in",
+                columns: ["Aspect", "Position"],
+                rows: [
+                  ["When faults found", "Early — at each stage"],
+                  ["Cost of faults", "Lower — prevention saves waste"],
+                  ["Approach", "Prevent & monitor"],
+                ],
+              },
+              { caption: "Prevention beats inspection." },
+            ),
           },
         ],
         keyFormulas: [
@@ -65,6 +118,15 @@ export const lesson31: Lesson = {
             "A car manufacturer produces 500 identical vehicles per day on a moving line. Which method and why?",
           solution:
             "Flow production — high volume of standardised goods suits an assembly line.",
+          figure: acctTable(
+            ["Requirement", "Flow production fit"],
+            [
+              ["High volume (500/day)", "Designed for continuous output"],
+              ["Standardised vehicles", "No variation needed"],
+              ["Moving line", "Exactly what flow production is"],
+            ],
+            { title: "Why flow production fits", strongRows: [0] },
+          ),
         },
       },
       questions: [
@@ -662,6 +724,77 @@ export const lesson31: Lesson = {
             ],
             finalAnswer:
               "Production methods, quality, calculation, recommendation.",
+          },
+        },
+        {
+          id: "cieibs-u3-ops-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A furniture maker inspects each finished table and rejects about 15% as defective — wasting timber and labour. The owner asks whether switching to quality assurance would help. Using the figure, explain the difference and recommend an approach.",
+          response: { type: "open" },
+          figure: compareTables(
+            {
+              title: "Quality control (current)",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["When faults found", "At final inspection"],
+                ["Defect rate", "~15% rejected"],
+                ["Waste", "Timber + labour already spent"],
+              ],
+            },
+            {
+              title: "Quality assurance (proposed)",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["When faults found", "At each production stage"],
+                ["Defect rate", "Lower — prevented early"],
+                ["Waste", "Less material lost"],
+              ],
+            },
+            { caption: "Detect at the end vs prevent at every stage." },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Quality control",
+                statement: "Inspect finished output, reject defects.",
+              },
+              {
+                kind: "definition",
+                name: "Quality assurance",
+                statement: "Build quality into every stage.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Quality control finds faults only at the end — by then timber and labour are already wasted on 15% of output.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Quality assurance checks at each stage, so faults are caught before more resources are added — prevention not detection.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Switching should reduce the rejection rate and total waste, improving efficiency and profit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Recommendation: adopt QA — train staff, set standards at each stage, keep some final inspection as a safety net.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "QA prevents faults early, cutting the 15% waste — recommend switching with training and stage checks.",
+            commonErrors: ["Saying QC and QA are the same."],
           },
         },
       ],

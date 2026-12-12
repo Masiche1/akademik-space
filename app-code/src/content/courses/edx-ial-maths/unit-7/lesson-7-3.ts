@@ -44,10 +44,81 @@ export const lesson73: Lesson = {
           {
             heading: "Three-point estimates",
             body: "For each activity estimate optimistic $a$, most likely $m$, pessimistic $b$. Expected duration $t_e=\\frac{a+4m+b}{6}$ and variance $\\sigma^2=\\left(\\frac{b-a}{6}\\right)^2$. The project duration is the critical path using $t_e$ values.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Three-point estimates",
+                  columns: ["Activity", "$a$", "$m$", "$b$", "$t_e$"],
+                  rows: [
+                    ["$X$", "$2$", "$3$", "$8$", "$\\frac{22}{6}\\approx3.67$"],
+                    [
+                      "$Y$",
+                      "$4$",
+                      "$5$",
+                      "$10$",
+                      "$\\frac{34}{6}\\approx5.67$",
+                    ],
+                  ],
+                },
+              ],
+              caption: "$t_e$ weights the most likely estimate four times.",
+            },
           },
           {
             heading: "Crashing",
             body: "To reduce project duration, shorten activities **on the critical path** — shortening non-critical activities does not help (unless float is consumed). Cost per day saved varies; crash the cheapest critical activities first until the deadline is met.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 10], y: [-1.5, 4.5] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "point",
+                  at: [0, 1.5],
+                  label: "start",
+                  labelOffset: [-0.7, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [9, 1.5],
+                  label: "end",
+                  labelOffset: [0.7, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [2.5, 3.2],
+                  label: "$A$ ($6$)",
+                  labelOffset: [-0.9, 0.4],
+                },
+                {
+                  t: "point",
+                  at: [5.8, 3.2],
+                  label: "$B$ ($4$)",
+                  labelOffset: [0.2, 0.5],
+                },
+                {
+                  t: "point",
+                  at: [4.5, 0],
+                  label: "$C$ ($5$, float $5$)",
+                  labelOffset: [0.3, -1.1],
+                },
+                { t: "segment", from: [0, 1.5], to: [2.5, 3.2] },
+                { t: "segment", from: [2.5, 3.2], to: [5.8, 3.2] },
+                { t: "segment", from: [5.8, 3.2], to: [9, 1.5] },
+                { t: "segment", from: [0, 1.5], to: [4.5, 0] },
+                { t: "segment", from: [4.5, 0], to: [9, 1.5] },
+                {
+                  t: "label",
+                  at: [4.1, 3.6],
+                  text: "critical path ($10$ days)",
+                  offset: [0, 0.3],
+                },
+              ],
+              caption:
+                "The route through $A$ and $B$ is critical (total $10$ days); $C$ has $5$ days float, so crashing it saves no project time.",
+            },
           },
           {
             heading: "Limits of crashing",
@@ -66,6 +137,21 @@ export const lesson73: Lesson = {
             "Activity $X$: $a=2$, $m=3$, $b=8$. Find $t_e$ and $\\sigma^2$. Which activity to crash to save 1 day if $X$ costs £50/day and alternative $Y$ costs £30/day but has 2 days float?",
           solution:
             "$t_e=\\frac{2+12+8}{6}=\\frac{22}{6}\\approx3.67$; $\\sigma^2=\\left(\\frac{6}{6}\\right)^2=1$. Crash $X$ (critical) not $Y$ (float absorbs delay), even though $Y$ is cheaper per day — only critical activities reduce project time.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Activity estimates",
+                columns: ["", "$a$", "$m$", "$b$", "$t_e$", "$\\sigma^2$"],
+                rows: [
+                  ["$X$", "$2$", "$3$", "$8$", "$3.67$", "$1$"],
+                  ["$Y$", "$4$", "$5$", "$10$", "$5.67$", "$1$"],
+                ],
+              },
+            ],
+            caption:
+              "Only critical activities like $X$ affect project duration when crashed.",
+          },
         },
       },
       questions: [
@@ -299,6 +385,93 @@ export const lesson73: Lesson = {
             examinerNote: "Accept equivalent reasoning; £90 is the minimum.",
           },
         },
+        {
+          id: "edial-maths-u7-pert-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a project network. Activity $C$ costs £10 per day to crash and activities $A$ and $B$ cost £20 and £25 per day respectively. To reduce the project duration, which activity should be crashed first, and why?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 10], y: [-1.5, 4.5] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "point",
+                at: [0, 1.5],
+                label: "start",
+                labelOffset: [-0.7, -0.9],
+              },
+              {
+                t: "point",
+                at: [9, 1.5],
+                label: "end",
+                labelOffset: [0.7, -0.9],
+              },
+              {
+                t: "point",
+                at: [2.5, 3.2],
+                label: "$A$ ($6$)",
+                labelOffset: [-0.9, 0.4],
+              },
+              {
+                t: "point",
+                at: [5.8, 3.2],
+                label: "$B$ ($4$)",
+                labelOffset: [0.2, 0.5],
+              },
+              {
+                t: "point",
+                at: [4.5, 0],
+                label: "$C$ ($5$, float $5$)",
+                labelOffset: [0.3, -1.1],
+              },
+              { t: "segment", from: [0, 1.5], to: [2.5, 3.2] },
+              { t: "segment", from: [2.5, 3.2], to: [5.8, 3.2] },
+              { t: "segment", from: [5.8, 3.2], to: [9, 1.5] },
+              { t: "segment", from: [0, 1.5], to: [4.5, 0] },
+              { t: "segment", from: [4.5, 0], to: [9, 1.5] },
+              {
+                t: "label",
+                at: [4.1, 3.7],
+                text: "critical path ($10$ days)",
+                offset: [0, 0.2],
+              },
+            ],
+            caption:
+              "The top route through $A$ and $B$ is critical; the bottom route through $C$ has $5$ days float.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Critical path",
+                statement:
+                  "Only activities on the critical path determine project duration.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The critical path is $A\\to B$ with total $10$ days; $C$ has $5$ days float.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Crash $A$ or $B$ (the cheapest critical option is $A$ at £20/day); crashing $C$ does not reduce duration while float remains.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Crash $A$ first (£20/day on the critical path); $C$ is ineffective due to float",
+            commonErrors: [
+              "Choosing the cheapest activity $C$ without checking it is non-critical.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -311,6 +484,63 @@ export const lesson73: Lesson = {
           {
             heading: "Random sampling",
             body: "Generate random numbers $r\\in[0,1)$. For a discrete outcome with probabilities $p_1,p_2,\\ldots$, assign cumulative intervals: e.g. $r<0.3$ → outcome 1, $0.3\\le r<0.8$ → outcome 2, else outcome 3. Run many trials and count frequencies.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-0.2, 1.4], y: [-1.6, 1.6] },
+              grid: true,
+              axes: true,
+              elements: [
+                { t: "segment", from: [0, 0.4], to: [0.3, 0.4], arrow: true },
+                { t: "segment", from: [0.3, 0.4], to: [0.8, 0.4], arrow: true },
+                { t: "segment", from: [0.8, 0.4], to: [1, 0.4], arrow: true },
+                { t: "segment", from: [0, 0], to: [1, 0] },
+                {
+                  t: "label",
+                  at: [0.15, 0.9],
+                  text: "$p=0.3$",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [0.55, 0.9],
+                  text: "$p=0.5$",
+                  offset: [0, 0],
+                },
+                { t: "label", at: [0.9, 0.9], text: "$p=0.2$", offset: [0, 0] },
+                {
+                  t: "label",
+                  at: [0.15, -0.5],
+                  text: "outcome 1",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [0.55, -0.5],
+                  text: "outcome 2",
+                  offset: [0, 0],
+                },
+                {
+                  t: "label",
+                  at: [0.9, -0.5],
+                  text: "outcome 3",
+                  offset: [0, 0],
+                },
+                {
+                  t: "point",
+                  at: [0.65, 0.4],
+                  label: "$r=0.65$",
+                  labelOffset: [0, 0.8],
+                },
+                {
+                  t: "segment",
+                  from: [0.65, 0.4],
+                  to: [0.65, 0],
+                  dashed: true,
+                },
+              ],
+              caption:
+                "Cumulative intervals on $[0,1)$: each random number falls in exactly one outcome's interval.",
+            },
           },
           {
             heading: "Estimating probabilities",
@@ -575,6 +805,93 @@ export const lesson73: Lesson = {
             commonErrors: ["Overlapping intervals.", "Using too few runs."],
             examinerNote:
               "Accept any valid interval assignment preserving probabilities.",
+          },
+        },
+        {
+          id: "edial-maths-u7-mc-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows cumulative random-number intervals for three outcomes with probabilities $0.3$, $0.5$ and $0.2$. A trial generates the random number $r=0.65$. Which outcome occurs, and which interval does $r$ fall in?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.2, 1.4], y: [-1.6, 1.6] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "segment", from: [0, 0.4], to: [0.3, 0.4], arrow: true },
+              { t: "segment", from: [0.3, 0.4], to: [0.8, 0.4], arrow: true },
+              { t: "segment", from: [0.8, 0.4], to: [1, 0.4], arrow: true },
+              { t: "segment", from: [0, 0], to: [1, 0] },
+              { t: "label", at: [0.15, 0.9], text: "$p=0.3$", offset: [0, 0] },
+              { t: "label", at: [0.55, 0.9], text: "$p=0.5$", offset: [0, 0] },
+              { t: "label", at: [0.9, 0.9], text: "$p=0.2$", offset: [0, 0] },
+              {
+                t: "label",
+                at: [0.15, -0.5],
+                text: "outcome 1",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [0.55, -0.5],
+                text: "outcome 2",
+                offset: [0, 0],
+              },
+              {
+                t: "label",
+                at: [0.9, -0.5],
+                text: "outcome 3",
+                offset: [0, 0],
+              },
+              {
+                t: "point",
+                at: [0.65, 0.4],
+                label: "$r=0.65$",
+                labelOffset: [0, 0.8],
+              },
+              { t: "segment", from: [0.65, 0.4], to: [0.65, 0], dashed: true },
+            ],
+            caption:
+              "Cumulative intervals on $[0,1)$ map each random number to exactly one outcome.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Outcome 1 ($0\\le r<0.3$)" },
+              { id: "b", text: "Outcome 2 ($0.3\\le r<0.8$)" },
+              { id: "c", text: "Outcome 3 ($r\\ge0.8$)" },
+              { id: "d", text: "No outcome — $0.65$ is invalid" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Cumulative intervals",
+                statement:
+                  "Outcome $k$ occurs when $r$ lies in its cumulative probability interval.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$0.3\\le0.65<0.8$, so $r$ falls in outcome 2's interval.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Outcome 2 occurs; every $r\\in[0,1)$ maps to exactly one outcome.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Outcome 2",
+            commonErrors: [
+              "Comparing $r$ to a single probability instead of cumulative intervals.",
+              "Thinking $0.65$ is invalid — all values in $[0,1)$ are valid.",
+            ],
           },
         },
       ],

@@ -33,11 +33,16 @@ export const lesson74: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "New words", statement: "Use context + pictures to learn meaning; then use the word." },
+          {
+            name: "New words",
+            statement:
+              "Use context + pictures to learn meaning; then use the word.",
+          },
         ],
         workedExample: {
           problem: "Learn the word 'delicious'. What does it mean?",
-          solution: "'Delicious' means **tasting very good** — 'The cake is delicious.'",
+          solution:
+            "'Delicious' means **tasting very good** — 'The cake is delicious.'",
         },
       },
       questions: [
@@ -47,47 +52,45 @@ export const lesson74: Lesson = {
           totalMarks: 1,
           stem: "What does 'delicious' mean?",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "smelly"
-                    },
-                    {
-                              "id": "b",
-                              "text": "tasting very good"
-                    },
-                    {
-                              "id": "c",
-                              "text": "cold"
-                    },
-                    {
-                              "id": "d",
-                              "text": "loud"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "smelly",
+              },
+              {
+                id: "b",
+                text: "tasting very good",
+              },
+              {
+                id: "c",
+                text: "cold",
+              },
+              {
+                id: "d",
+                text: "loud",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "'Delicious' = tasting very good."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "'Delicious' = tasting very good.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**tasting very good**",
-          "commonErrors": [
-                    "Confuses with smelly."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "'Delicious' = tasting very good.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "'Delicious' = tasting very good.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**tasting very good**",
+            commonErrors: ["Confuses with smelly."],
+          },
         },
         {
           id: "ela3-u7-vocabulary-words-q2",
@@ -95,47 +98,45 @@ export const lesson74: Lesson = {
           totalMarks: 1,
           stem: "'Context' helps us learn new words by...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "ignoring them"
-                    },
-                    {
-                              "id": "b",
-                              "text": "the words around them that give clues"
-                    },
-                    {
-                              "id": "c",
-                              "text": "making them longer"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nothing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "ignoring them",
+              },
+              {
+                id: "b",
+                text: "the words around them that give clues",
+              },
+              {
+                id: "c",
+                text: "making them longer",
+              },
+              {
+                id: "d",
+                text: "nothing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Context = surrounding words giving clues."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Context = surrounding words giving clues.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**surrounding words**",
-          "commonErrors": [
-                    "Thinks context is unrelated."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Context = surrounding words giving clues.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Context = surrounding words giving clues.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**surrounding words**",
+            commonErrors: ["Thinks context is unrelated."],
+          },
         },
         {
           id: "ela3-u7-vocabulary-words-q3",
@@ -143,29 +144,27 @@ export const lesson74: Lesson = {
           totalMarks: 1,
           stem: "Use a new word in a sentence. What does it mean?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "New words",
-                              "statement": "Use word + meaning."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Uses new word + gives meaning.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Brave means not afraid; The firefighter is brave.'**",
-          "commonErrors": [
-                    "Wrong meaning.",
-                    "No sentence."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "New words",
+                statement: "Use word + meaning.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Uses new word + gives meaning.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Brave means not afraid; The firefighter is brave.'**",
+            commonErrors: ["Wrong meaning.", "No sentence."],
+          },
         },
         {
           id: "ela3-u7-vocabulary-words-q4",
@@ -173,47 +172,45 @@ export const lesson74: Lesson = {
           totalMarks: 1,
           stem: "A 'synonym' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "an opposite"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a word that means the same"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a picture"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a question"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "an opposite",
+              },
+              {
+                id: "b",
+                text: "a word that means the same",
+              },
+              {
+                id: "c",
+                text: "a picture",
+              },
+              {
+                id: "d",
+                text: "a question",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Synonym = same meaning."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Synonym = same meaning.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**same meaning**",
-          "commonErrors": [
-                    "Confuses with antonym."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Synonym = same meaning.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Synonym = same meaning.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**same meaning**",
+            commonErrors: ["Confuses with antonym."],
+          },
         },
         {
           id: "ela3-u7-vocabulary-words-q5",
@@ -221,178 +218,176 @@ export const lesson74: Lesson = {
           totalMarks: 2,
           stem: "Learn a new word today. Say what it means, then use it in a sentence.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "New words",
-                              "statement": "Meaning + use in sentence."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Defines word correctly.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Uses it in a correct sentence.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Brave = not afraid; The firefighter is brave.'**",
-          "commonErrors": [
-                    "Wrong meaning.",
-                    "No sentence."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "New words",
+                statement: "Meaning + use in sentence.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Defines word correctly.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Uses it in a correct sentence.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Brave = not afraid; The firefighter is brave.'**",
+            commonErrors: ["Wrong meaning.", "No sentence."],
+          },
         },
         {
           id: "ela3-u7-vocabulary-words-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Vocabulary\" mean?",
+          stem: 'What does the word "Vocabulary" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Word we just learned."
-                    },
-                    {
-                              "id": "b",
-                              "text": "The words we know."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What a word tells us."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Say word in sentence."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Word we just learned.",
+              },
+              {
+                id: "b",
+                text: "The words we know.",
+              },
+              {
+                id: "c",
+                text: "What a word tells us.",
+              },
+              {
+                id: "d",
+                text: "Say word in sentence.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Vocabulary\" means The words we know."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Vocabulary\" means The words we know.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Vocabulary** = The words we know.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Vocabulary" means The words we know.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Vocabulary" means The words we know.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Vocabulary** = The words we know.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela3-u7-vocabulary-words-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"New word\" mean?",
+          stem: 'What does the word "New word" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "What a word tells us."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Say word in sentence."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Words around a word that help."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Word we just learned."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "What a word tells us.",
+              },
+              {
+                id: "b",
+                text: "Say word in sentence.",
+              },
+              {
+                id: "c",
+                text: "Words around a word that help.",
+              },
+              {
+                id: "d",
+                text: "Word we just learned.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"New word\" means Word we just learned."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"New word\" means Word we just learned.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**New word** = Word we just learned.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"New word" means Word we just learned.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"New word" means Word we just learned.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**New word** = Word we just learned.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela3-u7-vocabulary-words-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Meaning\" mean?",
+          stem: 'What does the word "Meaning" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Say word in sentence."
-                    },
-                    {
-                              "id": "b",
-                              "text": "What a word tells us."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Words around a word that help."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Image that shows meaning."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Say word in sentence.",
+              },
+              {
+                id: "b",
+                text: "What a word tells us.",
+              },
+              {
+                id: "c",
+                text: "Words around a word that help.",
+              },
+              {
+                id: "d",
+                text: "Image that shows meaning.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Meaning\" means What a word tells us."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Meaning\" means What a word tells us.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Meaning** = What a word tells us.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Meaning" means What a word tells us.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Meaning" means What a word tells us.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Meaning** = What a word tells us.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

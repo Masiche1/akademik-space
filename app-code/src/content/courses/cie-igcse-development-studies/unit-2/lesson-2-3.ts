@@ -337,7 +337,8 @@ export const lesson23: Lesson = {
               {
                 kind: "formula",
                 name: "Emissions share",
-                statement: "Sector share = sector emissions ÷ total emissions × 100.",
+                statement:
+                  "Sector share = sector emissions ÷ total emissions × 100.",
               },
             ],
             steps: [
@@ -348,14 +349,15 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Convert to a percentage: $0.25 \\times 100 = 25$%.",
+                reasoning: "Convert to a percentage: $0.25 \\times 100 = 25$%.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "25%",
-            commonErrors: ["Dividing total emissions by transport emissions instead."],
+            commonErrors: [
+              "Dividing total emissions by transport emissions instead.",
+            ],
           },
         },
         {
@@ -403,7 +405,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They are only found in importing countries" },
-              { id: "b", text: "They cannot be replaced once they are used up" },
+              {
+                id: "b",
+                text: "They cannot be replaced once they are used up",
+              },
               { id: "c", text: "They cause air pollution when burned" },
               { id: "d", text: "They are very expensive to extract" },
             ],
@@ -426,8 +431,7 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer:
-              "(c) They cannot be replaced once they are used up.",
+            finalAnswer: "(c) They cannot be replaced once they are used up.",
             commonErrors: [
               "Confusing 'non-renewable' (cannot be replaced) with 'polluting' (emits emissions when used).",
             ],
@@ -440,14 +444,17 @@ export const lesson23: Lesson = {
           stem: "A country generates $20$% of its electricity from renewable sources. Total electricity generation is $500$ terawatt-hours. Calculate renewable electricity generation.",
           response: {
             type: "numeric",
-            parts: [{ label: "Renewable generation", answer: 100, unit: "TWh" }],
+            parts: [
+              { label: "Renewable generation", answer: 100, unit: "TWh" },
+            ],
           },
           markscheme: {
             principles: [
               {
                 kind: "formula",
                 name: "Renewable share",
-                statement: "Renewable output = total generation × renewable share.",
+                statement:
+                  "Renewable output = total generation × renewable share.",
               },
             ],
             steps: [
@@ -465,7 +472,9 @@ export const lesson23: Lesson = {
               },
             ],
             finalAnswer: "100 TWh",
-            commonErrors: ["Calculating the non-renewable share ($80$%) instead of renewables."],
+            commonErrors: [
+              "Calculating the non-renewable share ($80$%) instead of renewables.",
+            ],
           },
         },
         {
@@ -526,8 +535,14 @@ export const lesson23: Lesson = {
                 id: "b",
                 text: "They emit more greenhouse gases per person than rich countries",
               },
-              { id: "c", text: "They refuse to join international climate agreements" },
-              { id: "d", text: "Their emissions are higher than those of all other countries" },
+              {
+                id: "c",
+                text: "They refuse to join international climate agreements",
+              },
+              {
+                id: "d",
+                text: "Their emissions are higher than those of all other countries",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -562,7 +577,9 @@ export const lesson23: Lesson = {
           stem: "A household's carbon footprint is $12$ tonnes per year. A community of $250000$ people has the same average footprint. Calculate the community's total annual emissions.",
           response: {
             type: "numeric",
-            parts: [{ label: "Total emissions", answer: 3000000, unit: "tonnes" }],
+            parts: [
+              { label: "Total emissions", answer: 3000000, unit: "tonnes" },
+            ],
           },
           markscheme: {
             principles: [
@@ -580,8 +597,7 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Calculate: $12 \\times 250000 = 3000000$ tonnes.",
+                reasoning: "Calculate: $12 \\times 250000 = 3000000$ tonnes.",
                 marks: 1,
                 markCode: "A",
               },
@@ -642,7 +658,10 @@ export const lesson23: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Protect rainforests only, without touching energy use" },
+              {
+                id: "a",
+                text: "Protect rainforests only, without touching energy use",
+              },
               { id: "b", text: "Provide financial aid to poor countries" },
               {
                 id: "c",
@@ -684,12 +703,14 @@ export const lesson23: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Explain two green-growth strategies a developing country could use.",
+              prompt:
+                "Explain two green-growth strategies a developing country could use.",
               marks: 3,
             },
             {
               label: "b",
-              prompt: "Evaluate the obstacles to adopting them and reach a judgement.",
+              prompt:
+                "Evaluate the obstacles to adopting them and reach a judgement.",
               marks: 3,
             },
           ],

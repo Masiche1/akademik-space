@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure } from "../figures.ts";
 
 export const exam34: Lesson = {
   id: "edpm1-u3-exam4",
@@ -289,6 +290,79 @@ export const exam34: Lesson = {
               },
             ],
             finalAnswer: "32",
+          },
+        },
+        {
+          id: "edpm1-u3-x4-q9",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows equal groups of stars. How many stars are there altogether?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 5, label: "group 1" },
+              { count: 5, label: "group 2" },
+              { count: 5, label: "group 3" },
+            ],
+            perRow: 10,
+            caption: "3 equal groups of 5.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Altogether", answer: 15 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Multiplication",
+                statement: "3 × 5 = 15.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 groups of 5: 5 + 5 + 5 = 15.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "15",
+          },
+        },
+        {
+          id: "edpm1-u3-x4-q10",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The picture shows 12 counters shared equally between 3 children. How many counters are left over?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 4, label: "child 1" },
+              { count: 4, label: "child 2" },
+              { count: 4, label: "child 3" },
+            ],
+            perRow: 10,
+            caption: "12 counters shared equally — nothing is left over.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Left over", answer: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Remainder",
+                statement: "12 ÷ 3 = 4 exactly, so 0 left over.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The groups are equal with no extra counters: 0 left over.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "0",
           },
         },
       ],

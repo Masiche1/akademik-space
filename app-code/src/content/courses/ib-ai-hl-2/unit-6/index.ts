@@ -7,6 +7,7 @@ export const unit6: Unit = {
   id: "aihl-u6",
   code: "6",
   title: "Further Calculus and Differential Equations",
-  description: "Extend differentiation and integration, find volumes of revolution, and model change with kinematics, separable equations, Euler's method and coupled systems.",
+  description:
+    "Extend differentiation and integration, find volumes of revolution, and model change with kinematics, separable equations, Euler's method and coupled systems.",
   lessons: [lesson61, lesson62, lesson63],
 };

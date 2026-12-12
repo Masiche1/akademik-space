@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure, objectGroupsFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "edpm1-u4-lesson-4-1",
@@ -22,10 +23,23 @@ export const lesson41: Lesson = {
           {
             heading: "What is a pattern?",
             body: "A pattern repeats in a rule — like red, blue, red, blue. Number patterns work the same way: 2, 4, 6, 8, ? The rule is 'add 2 each time', so the next number is 10. Patterns can be shapes, colours, sounds, or numbers.",
+            figure: numberLineFigure({
+              from: 2,
+              to: 10,
+              step: 2,
+              labels: { 10: "?" },
+              caption: "2, 4, 6, 8, ? — the rule is 'add 2'.",
+            }),
           },
           {
             heading: "Finding the rule",
             body: "To find the rule, ask: what happens from one number to the next? Is it adding the same number? Subtracting? Doubling? In 5, 10, 15, 20 the rule is 'add 5'. In 2, 4, 8, 16 the rule is 'double each time'. Once you know the rule, you can continue the pattern.",
+            figure: numberLineFigure({
+              from: 5,
+              to: 20,
+              step: 5,
+              caption: "5, 10, 15, 20 — the rule is 'add 5'.",
+            }),
           },
         ],
         keyFormulas: [
@@ -37,6 +51,12 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Continue: 3, 6, 9, 12, ?",
           solution: "Rule = add 3. Next = 15.",
+          figure: numberLineFigure({
+            from: 3,
+            to: 15,
+            step: 3,
+            caption: "Add 3 each time: 3, 6, 9, 12, 15.",
+          }),
         },
       },
       questions: [
@@ -150,6 +170,41 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong numbers."],
           },
         },
+        {
+          id: "edpm1-u4-pat-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line shows a pattern with one number missing. What number should replace the ?",
+          figure: numberLineFigure({
+            from: 4,
+            to: 16,
+            step: 4,
+            labels: { 12: "?" },
+            caption: "4, 8, ?, 16",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 12, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Number patterns",
+                statement: "The rule is 'add 4': 8 + 4 = 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +4: 4, 8, 12, 16.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "12",
+            commonErrors: ["Answering 10 — adding 2 instead of 4."],
+          },
+        },
       ],
     },
     {
@@ -161,6 +216,14 @@ export const lesson41: Lesson = {
           {
             heading: "Missing numbers",
             body: "Number puzzles ask you to find a missing number. In 5 + ? = 9, the missing number is 4 — because 5 + 4 = 9. In ? + 3 = 8, the answer is 5. You can check by adding the numbers back. Missing numbers can be in any position — start, middle or end.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 5, label: "5" },
+                { count: 4, label: "4" },
+              ],
+              perRow: 10,
+              caption: "5 + 4 = 9, so in 5 + ? = 9 the missing number is 4.",
+            }),
           },
           {
             heading: "Puzzle types",
@@ -176,6 +239,14 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Find the missing number: ? + 6 = 11",
           solution: "11 - 6 = 5. Check: 5 + 6 = 11.",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 5, label: "5" },
+              { count: 6, label: "6" },
+            ],
+            perRow: 10,
+            caption: "5 + 6 = 11, so ? + 6 = 11 has ? = 5.",
+          }),
         },
       },
       questions: [
@@ -289,6 +360,42 @@ export const lesson41: Lesson = {
             commonErrors: ["Added instead of subtracted."],
           },
         },
+        {
+          id: "edpm1-u4-puz-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows two groups of counters that make 12. How many counters are in the second group?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 7, label: "group 1" },
+              { count: 5, label: "group 2" },
+            ],
+            perRow: 10,
+            caption: "Group 1 has 7 counters. Altogether there are 12.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters in group 2", answer: 5, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Missing numbers",
+                statement: "12 - 7 = 5.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "7 + 5 = 12, so the second group has 5 counters.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "5 counters",
+            commonErrors: ["Answering 7 — repeating the first group."],
+          },
+        },
       ],
     },
     {
@@ -304,6 +411,14 @@ export const lesson41: Lesson = {
           {
             heading: "Pairing objects",
             body: "To check if a number is odd or even, try to pair objects. 7 counters: 3 pairs with 1 left over = odd. 8 counters: 4 pairs, nothing left = even. Doubling gives even numbers — 2, 4, 6, 8, 10 are all even.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "4 pairs" },
+                { count: 1, label: "left over" },
+              ],
+              perRow: 10,
+              caption: "9 counters: 4 pairs with 1 left over, so 9 is odd.",
+            }),
           },
         ],
         keyFormulas: [
@@ -313,6 +428,11 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Is 15 odd or even?",
           solution: "Odd — ends in 5 and can't be paired exactly.",
+          figure: objectGroupsFigure({
+            groups: [{ count: 15, label: "15 counters" }],
+            perRow: 10,
+            caption: "15 counters cannot be paired exactly — one is left over.",
+          }),
         },
       },
       questions: [
@@ -428,6 +548,44 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Doubles always pair = even",
             commonErrors: ["No reasoning."],
+          },
+        },
+        {
+          id: "edpm1-u4-oe-q5",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The picture shows counters being paired up. How many counters are left over?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 2, label: "pair 1" },
+              { count: 2, label: "pair 2" },
+              { count: 2, label: "pair 3" },
+              { count: 1, label: "left over" },
+            ],
+            perRow: 10,
+            caption: "9 counters made into pairs.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Left over", answer: 1, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Odd and even",
+                statement: "9 = 4 pairs + 1, so 1 is left over.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 pairs use 6 counters; 9 - 6 = 1 left over.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "1 counter left over",
+            commonErrors: ["Counting the pairs instead of the leftover."],
           },
         },
       ],

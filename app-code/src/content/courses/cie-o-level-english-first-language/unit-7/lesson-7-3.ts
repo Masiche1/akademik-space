@@ -485,8 +485,7 @@ export const lesson173: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(a)** Add a transition or reorder the sentences",
+            finalAnswer: "**(a)** Add a transition or reorder the sentences",
             commonErrors: ["Adding detail instead of fixing the connection."],
           },
         },
@@ -647,12 +646,14 @@ export const lesson173: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Logical/importance order for argument or explanation.",
+                reasoning:
+                  "Logical/importance order for argument or explanation.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Spatial order for description — organised by place.",
+                reasoning:
+                  "Spatial order for description — organised by place.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -685,7 +686,8 @@ export const lesson173: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Transition signals cause/result relationship correctly.",
+                reasoning:
+                  "Transition signals cause/result relationship correctly.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -695,14 +697,17 @@ export const lesson173: Lesson = {
                 markCode: "AO3",
               },
               {
-                reasoning: "Explanation identifies the cause-effect relationship.",
+                reasoning:
+                  "Explanation identifies the cause-effect relationship.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer:
               "E.g. 'The match was cancelled because the pitch was flooded.' — 'because' signals cause.",
-            commonErrors: ["Choosing a transition that signals the wrong relationship."],
+            commonErrors: [
+              "Choosing a transition that signals the wrong relationship.",
+            ],
           },
         },
         {
@@ -784,7 +789,9 @@ export const lesson173: Lesson = {
             ],
             finalAnswer:
               "E.g. 'Regular exercise improves fitness and mood, so everyone should include it in their routine.'",
-            commonErrors: ["Identifying weaknesses without a coherent rewrite."],
+            commonErrors: [
+              "Identifying weaknesses without a coherent rewrite.",
+            ],
           },
         },
       ],
@@ -1207,7 +1214,9 @@ export const lesson173: Lesson = {
               },
             ],
             finalAnswer: "**(c)** The man strode into the room",
-            commonErrors: ["Choosing an option that adds words instead of removing them."],
+            commonErrors: [
+              "Choosing an option that adds words instead of removing them.",
+            ],
           },
         },
         {
@@ -1265,7 +1274,8 @@ export const lesson173: Lesson = {
               {
                 kind: "convention",
                 name: "Word limit",
-                statement: "Drafts must stay within the stated maximum word count.",
+                statement:
+                  "Drafts must stay within the stated maximum word count.",
               },
             ],
             steps: [
@@ -1306,7 +1316,8 @@ export const lesson173: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Remaining items must still be checked before submission.",
+                reasoning:
+                  "Remaining items must still be checked before submission.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1354,7 +1365,9 @@ export const lesson173: Lesson = {
               },
             ],
             finalAnswer: "15",
-            commonErrors: ["Forgetting the added quotation counts toward the limit."],
+            commonErrors: [
+              "Forgetting the added quotation counts toward the limit.",
+            ],
           },
         },
         {
@@ -1450,7 +1463,8 @@ export const lesson173: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "'their' → 'they're', 'too' → 'to', 'its' → 'it's', 'to late' → 'too late'.",
+                reasoning:
+                  "'their' → 'they're', 'too' → 'to', 'its' → 'it's', 'to late' → 'too late'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1467,7 +1481,9 @@ export const lesson173: Lesson = {
             ],
             finalAnswer:
               "'They're going to the park; it's too late to play football.'",
-            commonErrors: ["Correcting spelling but missing 'to/too' confusion."],
+            commonErrors: [
+              "Correcting spelling but missing 'to/too' confusion.",
+            ],
           },
         },
         {
@@ -1487,7 +1503,8 @@ export const lesson173: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Errors in spelling, punctuation and grammar cost marks.",
+                reasoning:
+                  "Errors in spelling, punctuation and grammar cost marks.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1537,7 +1554,8 @@ export const lesson173: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Example of editing, e.g. 'walked quickly' → 'strode'.",
+                reasoning:
+                  "Example of editing, e.g. 'walked quickly' → 'strode'.",
                 marks: 1,
                 markCode: "AO3",
               },

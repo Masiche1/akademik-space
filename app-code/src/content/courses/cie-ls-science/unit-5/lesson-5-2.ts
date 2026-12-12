@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { processFigure, acctTable, compareTables } from "../figures.ts";
 
 export const lesson52: Lesson = {
   id: "cils-u5-lesson-5-2",
@@ -7,39 +8,121 @@ export const lesson52: Lesson = {
   goal: "I CAN describe chemical reactions, word equations and indicators of chemical change.",
   standards: ["0893 Chemistry: chemical reactions"],
   vocabulary: [
-    { term: "Chemical reaction", definition: "Process where substances change into new substances." },
-    { term: "Reactant", definition: "Substance at start of reaction — gets used up." },
+    {
+      term: "Chemical reaction",
+      definition: "Process where substances change into new substances.",
+    },
+    {
+      term: "Reactant",
+      definition: "Substance at start of reaction — gets used up.",
+    },
     { term: "Product", definition: "New substance formed by reaction." },
-    { term: "Word equation", definition: "Names of reactants → products using symbols." },
-    { term: "Combustion", definition: "Reaction with oxygen producing heat and light." },
-    { term: "Rusting", definition: "Iron + oxygen + water → iron oxide (hydrated)." },
+    {
+      term: "Word equation",
+      definition: "Names of reactants → products using symbols.",
+    },
+    {
+      term: "Combustion",
+      definition: "Reaction with oxygen producing heat and light.",
+    },
+    {
+      term: "Rusting",
+      definition: "Iron + oxygen + water → iron oxide (hydrated).",
+    },
   ],
   concepts: [
     {
       id: "cils-u5-reactions",
       title: "Chemical reactions",
-      skill: "Describe reactions, write word equations and identify signs of chemical change.",
+      skill:
+        "Describe reactions, write word equations and identify signs of chemical change.",
       lesson: {
         sections: [
           {
             heading: "Signs of chemical change",
             body: "- New substance formed (colour change, gas given off, precipitate)\n- Temperature change (exothermic/endothermic)\n- Odour change",
+            figure: acctTable(
+              ["Sign", "Example"],
+              [
+                ["New substance", "Colour change, gas, precipitate"],
+                ["Temperature change", "Container gets hot or cold"],
+                ["Odour change", "New smell produced"],
+              ],
+              { caption: "A chemical change always makes a NEW substance." },
+            ),
           },
           {
             heading: "Word equations",
             body: "Reactants → products\n\nExample: hydrogen + oxygen → water\n\nCombustion: methane + oxygen → carbon dioxide + water",
+            figure: processFigure(
+              [
+                {
+                  title: "Reactants",
+                  subtitle: "what you start with",
+                  icon: "flask",
+                },
+                {
+                  title: "→",
+                  subtitle: "reaction happens",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Products",
+                  subtitle: "what you end with",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "hydrogen + oxygen → water: reactants on the left, products on the right.",
+              },
+            ),
           },
           {
             heading: "Common reactions",
             body: "- **Combustion**: fuel + O₂ → CO₂ + H₂O (+heat/light)\n- **Rusting**: iron + oxygen + water → hydrated iron oxide\n- **Neutralisation**: acid + alkali → salt + water",
+            figure: acctTable(
+              ["Reaction", "Word equation", "Extra"],
+              [
+                [
+                  "Combustion",
+                  "fuel + oxygen → carbon dioxide + water",
+                  "Releases heat/light",
+                ],
+                [
+                  "Rusting",
+                  "iron + oxygen + water → hydrated iron oxide",
+                  "Needs water",
+                ],
+                ["Neutralisation", "acid + alkali → salt + water", "pH → 7"],
+              ],
+              { caption: "Three reactions you'll meet often." },
+            ),
           },
         ],
         keyFormulas: [
-          { name: "Word equation", statement: "Reactants → products (e.g. hydrogen + oxygen → water)." },
+          {
+            name: "Word equation",
+            statement: "Reactants → products (e.g. hydrogen + oxygen → water).",
+          },
         ],
         workedExample: {
           problem: "Write the word equation for burning methane.",
           solution: "methane + oxygen → carbon dioxide + water",
+          figure: processFigure(
+            [
+              { title: "Methane", subtitle: "CH₄ fuel", icon: "zap" },
+              { title: "+ oxygen", subtitle: "O₂ from air", icon: "droplets" },
+              { title: "Carbon dioxide", subtitle: "CO₂ gas", icon: "atom" },
+              { title: "+ water", subtitle: "H₂O vapour", icon: "droplets" },
+            ],
+            {
+              layout: "row",
+              caption:
+                "methane + oxygen → carbon dioxide + water (+ heat + light)",
+            },
+          ),
         },
       },
       questions: [
@@ -60,10 +143,21 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chemical change", statement: "New substance formed — gas, colour change, precipitate." },
+              {
+                kind: "definition",
+                name: "Chemical change",
+                statement:
+                  "New substance formed — gas, colour change, precipitate.",
+              },
             ],
             steps: [
-              { reasoning: "Gas evolution indicates new substance; melting/boiling/dissolving are physical.", working: "gas", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Gas evolution indicates new substance; melting/boiling/dissolving are physical.",
+                working: "gas",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Gas given off",
             commonErrors: ["Choosing (c) — dissolving is physical change."],
@@ -77,11 +171,24 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word equation", statement: "hydrogen + oxygen → water" },
+              {
+                kind: "convention",
+                name: "Word equation",
+                statement: "hydrogen + oxygen → water",
+              },
             ],
             steps: [
-              { reasoning: "Correct reactants and products.", working: "H₂+O₂→H₂O", marks: 1, markCode: "M" },
-              { reasoning: "Arrow and format correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Correct reactants and products.",
+                working: "H₂+O₂→H₂O",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Arrow and format correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "hydrogen + oxygen → water",
             commonErrors: ["Writing H₂O as reactant — it's the product."],
@@ -95,16 +202,40 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Rusting", statement: "Iron + oxygen + water → hydrated iron oxide; prevent by excluding air/water." },
+              {
+                kind: "skill",
+                name: "Rusting",
+                statement:
+                  "Iron + oxygen + water → hydrated iron oxide; prevent by excluding air/water.",
+              },
             ],
             steps: [
-              { reasoning: "Rusting needs iron, oxygen AND water — all three.", working: "three factors", marks: 1, markCode: "M" },
-              { reasoning: "Forms hydrated iron oxide — reddish-brown.", working: "oxide", marks: 1, markCode: "M" },
-              { reasoning: "Prevention: paint, oil, galvanise, keep dry — exclude O₂ or water.", working: "prevention", marks: 1, markCode: "M" },
+              {
+                reasoning: "Rusting needs iron, oxygen AND water — all three.",
+                working: "three factors",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Forms hydrated iron oxide — reddish-brown.",
+                working: "oxide",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Prevention: paint, oil, galvanise, keep dry — exclude O₂ or water.",
+                working: "prevention",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Explanation complete.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Iron+O₂+water→rust; prevent by paint/oil/galvanising — exclude air or moisture.",
-            commonErrors: ["Saying 'just water causes rust' — needs oxygen too."],
+            finalAnswer:
+              "Iron+O₂+water→rust; prevent by paint/oil/galvanising — exclude air or moisture.",
+            commonErrors: [
+              "Saying 'just water causes rust' — needs oxygen too.",
+            ],
           },
         },
         {
@@ -113,39 +244,130 @@ export const lesson52: Lesson = {
           totalMarks: 9,
           stem: "Investigate a chemical reaction.",
           parts: [
-            { label: "a", prompt: "What are reactants and products?", marks: 2 },
-            { label: "b", prompt: "Write a word equation for a reaction you know.", marks: 2 },
-            { label: "c", prompt: "List three signs of chemical change.", marks: 2 },
-            { label: "d", prompt: "Explain why mass is conserved in reactions.", marks: 3 },
+            {
+              label: "a",
+              prompt: "What are reactants and products?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write a word equation for a reaction you know.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "List three signs of chemical change.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain why mass is conserved in reactions.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reactions", statement: "Reactants→products; signs of change; atoms rearrange but conserved." },
+              {
+                kind: "skill",
+                name: "Reactions",
+                statement:
+                  "Reactants→products; signs of change; atoms rearrange but conserved.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Reactants=starting substances; products=new substances formed.", working: "definitions", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning:
+                  "Reactants=starting substances; products=new substances formed.",
+                working: "definitions",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Any valid equation e.g. hydrogen+oxygen→water.", working: "equation", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Correct format.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Gas given off, colour change, temperature change, precipitate, odour.", working: "signs", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Three+ valid.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Atoms rearrange but aren't created/destroyed — same atoms before and after.", working: "conservation", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Mechanism explained.", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning: "Any valid equation e.g. hydrogen+oxygen→water.",
+                working: "equation",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Correct format.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Gas given off, colour change, temperature change, precipitate, odour.",
+                working: "signs",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Three+ valid.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Atoms rearrange but aren't created/destroyed — same atoms before and after.",
+                working: "conservation",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Mechanism explained.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "(a) reactants→products (b) e.g. H₂+O₂→H₂O (c) gas/colour/temp (d) atoms conserved, just rearranged",
+            finalAnswer:
+              "(a) reactants→products (b) e.g. H₂+O₂→H₂O (c) gas/colour/temp (d) atoms conserved, just rearranged",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Three+ valid.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Three+ valid.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Few.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Explained.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Explained.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Saying 'mass increases' — atoms conserved, mass same."],
+            commonErrors: [
+              "Saying 'mass increases' — atoms conserved, mass same.",
+            ],
           },
         },
         {
@@ -165,10 +387,21 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chemical change", statement: "Signs: new substance, gas, colour change, precipitate, temperature change — not melting." },
+              {
+                kind: "definition",
+                name: "Chemical change",
+                statement:
+                  "Signs: new substance, gas, colour change, precipitate, temperature change — not melting.",
+              },
             ],
             steps: [
-              { reasoning: "Melting is a physical change of state; the others indicate chemical change.", working: "melting physical", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Melting is a physical change of state; the others indicate chemical change.",
+                working: "melting physical",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Melting",
             commonErrors: ["Choosing (b) — gas evolution is a chemical sign."],
@@ -191,13 +424,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Reactants", statement: "Reactants are the starting substances on the left of the arrow." },
+              {
+                kind: "convention",
+                name: "Reactants",
+                statement:
+                  "Reactants are the starting substances on the left of the arrow.",
+              },
             ],
             steps: [
-              { reasoning: "Hydrogen and oxygen are the starting substances.", working: "H₂ + O₂", marks: 1, markCode: "B" },
+              {
+                reasoning: "Hydrogen and oxygen are the starting substances.",
+                working: "H₂ + O₂",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Hydrogen and oxygen",
-            commonErrors: ["Choosing (b) — water is the product, not a reactant."],
+            commonErrors: [
+              "Choosing (b) — water is the product, not a reactant.",
+            ],
           },
         },
         {
@@ -217,13 +462,24 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Combustion", statement: "A reaction with oxygen producing heat and light." },
+              {
+                kind: "definition",
+                name: "Combustion",
+                statement: "A reaction with oxygen producing heat and light.",
+              },
             ],
             steps: [
-              { reasoning: "Combustion requires oxygen as a reactant.", working: "O₂", marks: 1, markCode: "B" },
+              {
+                reasoning: "Combustion requires oxygen as a reactant.",
+                working: "O₂",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Oxygen",
-            commonErrors: ["Choosing (c) — CO₂ is a product of combustion, not a reactant."],
+            commonErrors: [
+              "Choosing (c) — CO₂ is a product of combustion, not a reactant.",
+            ],
           },
         },
         {
@@ -243,13 +499,24 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word equation", statement: "Metal + oxygen → metal oxide." },
+              {
+                kind: "convention",
+                name: "Word equation",
+                statement: "Metal + oxygen → metal oxide.",
+              },
             ],
             steps: [
-              { reasoning: "Burning magnesium gives magnesium oxide.", working: "MgO", marks: 1, markCode: "B" },
+              {
+                reasoning: "Burning magnesium gives magnesium oxide.",
+                working: "MgO",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** magnesium + oxygen → magnesium oxide",
-            commonErrors: ["Choosing (c) — that is the reverse (decomposition) equation."],
+            commonErrors: [
+              "Choosing (c) — that is the reverse (decomposition) equation.",
+            ],
           },
         },
         {
@@ -269,10 +536,21 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Chemical reaction", statement: "New substances form — e.g. combustion produces CO₂ and water." },
+              {
+                kind: "definition",
+                name: "Chemical reaction",
+                statement:
+                  "New substances form — e.g. combustion produces CO₂ and water.",
+              },
             ],
             steps: [
-              { reasoning: "Burning forms new substances; the others are physical changes.", working: "combustion", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Burning forms new substances; the others are physical changes.",
+                working: "combustion",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Burning a candle",
             commonErrors: ["Choosing (c) — dissolving is a physical change."],
@@ -287,7 +565,10 @@ export const lesson52: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The iron changes state" },
-              { id: "b", text: "A new substance, hydrated iron oxide, is formed" },
+              {
+                id: "b",
+                text: "A new substance, hydrated iron oxide, is formed",
+              },
               { id: "c", text: "No new substance is formed" },
               { id: "d", text: "Iron simply gets wet" },
             ],
@@ -295,13 +576,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Rusting", statement: "Iron + oxygen + water → hydrated iron oxide — a new substance." },
+              {
+                kind: "skill",
+                name: "Rusting",
+                statement:
+                  "Iron + oxygen + water → hydrated iron oxide — a new substance.",
+              },
             ],
             steps: [
-              { reasoning: "Iron oxide is a new substance — chemical change.", working: "Fe₂O₃·xH₂O", marks: 1, markCode: "B" },
+              {
+                reasoning: "Iron oxide is a new substance — chemical change.",
+                working: "Fe₂O₃·xH₂O",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** New substance (iron oxide) formed",
-            commonErrors: ["Choosing (d) — a new substance IS formed, so it is chemical."],
+            commonErrors: [
+              "Choosing (d) — a new substance IS formed, so it is chemical.",
+            ],
           },
         },
         {
@@ -321,13 +614,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Conservation of mass", statement: "Atoms are rearranged, not created or destroyed — mass stays the same." },
+              {
+                kind: "law",
+                name: "Conservation of mass",
+                statement:
+                  "Atoms are rearranged, not created or destroyed — mass stays the same.",
+              },
             ],
             steps: [
-              { reasoning: "Atoms conserved means total mass conserved.", working: "conserved", marks: 1, markCode: "B" },
+              {
+                reasoning: "Atoms conserved means total mass conserved.",
+                working: "conserved",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** The same — mass is conserved",
-            commonErrors: ["Choosing (b) — ignoring gases escaping in open containers."],
+            commonErrors: [
+              "Choosing (b) — ignoring gases escaping in open containers.",
+            ],
           },
         },
         {
@@ -341,10 +646,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word equation", statement: "Products appear after the arrow." },
+              {
+                kind: "convention",
+                name: "Word equation",
+                statement: "Products appear after the arrow.",
+              },
             ],
             steps: [
-              { reasoning: "Products are carbon dioxide and water — two substances.", working: "CO₂ + H₂O", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Products are carbon dioxide and water — two substances.",
+                working: "CO₂ + H₂O",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Count = 2.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$2$",
@@ -361,11 +676,26 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Conservation of mass", statement: "Mass of products = mass of reactants (in a closed system)." },
+              {
+                kind: "law",
+                name: "Conservation of mass",
+                statement:
+                  "Mass of products = mass of reactants (in a closed system).",
+              },
             ],
             steps: [
-              { reasoning: "Mass is conserved in reactions.", working: "same mass", marks: 1, markCode: "M" },
-              { reasoning: "Products = $10\\ \\text{g}$.", working: "10", marks: 1, markCode: "A" },
+              {
+                reasoning: "Mass is conserved in reactions.",
+                working: "same mass",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Products = $10\\ \\text{g}$.",
+                working: "10",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$10\\ \\text{g}$",
           },
@@ -381,10 +711,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Rusting conditions", statement: "Iron + oxygen + water are all required for rusting." },
+              {
+                kind: "skill",
+                name: "Rusting conditions",
+                statement:
+                  "Iron + oxygen + water are all required for rusting.",
+              },
             ],
             steps: [
-              { reasoning: "Count the substances needed: iron, oxygen, water.", working: "3", marks: 1, markCode: "M" },
+              {
+                reasoning: "Count the substances needed: iron, oxygen, water.",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Three reactants.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$3$",
@@ -401,10 +741,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word equation", statement: "Two reactants + one product = three substances." },
+              {
+                kind: "convention",
+                name: "Word equation",
+                statement: "Two reactants + one product = three substances.",
+              },
             ],
             steps: [
-              { reasoning: "Hydrogen, oxygen (reactants) + water (product).", working: "3", marks: 1, markCode: "M" },
+              {
+                reasoning: "Hydrogen, oxygen (reactants) + water (product).",
+                working: "3",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Total = 3 substances.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$3$",
@@ -418,16 +767,46 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Testing for chemical change", statement: "Look for new substance: gas, precipitate, colour change, temperature change." },
+              {
+                kind: "skill",
+                name: "Testing for chemical change",
+                statement:
+                  "Look for new substance: gas, precipitate, colour change, temperature change.",
+              },
             ],
             steps: [
-              { reasoning: "Check for gas given off or precipitate forming — indicates new substance.", working: "gas/precipitate", marks: 1, markCode: "M" },
-              { reasoning: "Check for colour change or temperature change — also indicates chemical change.", working: "colour/temp", marks: 1, markCode: "M" },
-              { reasoning: "If only state/shape changed and substance can be recovered, it is physical.", working: "physical test", marks: 1, markCode: "M" },
-              { reasoning: "Two valid tests described with interpretation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Check for gas given off or precipitate forming — indicates new substance.",
+                working: "gas/precipitate",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check for colour change or temperature change — also indicates chemical change.",
+                working: "colour/temp",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "If only state/shape changed and substance can be recovered, it is physical.",
+                working: "physical test",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Two valid tests described with interpretation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Look for gas/precipitate/colour/temp change → chemical; reversible state/shape change → physical.",
-            commonErrors: ["Using 'it looks different' alone — need evidence of new substance."],
+            finalAnswer:
+              "Look for gas/precipitate/colour/temp change → chemical; reversible state/shape change → physical.",
+            commonErrors: [
+              "Using 'it looks different' alone — need evidence of new substance.",
+            ],
           },
         },
       ],
@@ -435,28 +814,91 @@ export const lesson52: Lesson = {
     {
       id: "cils-u5-acids-bases",
       title: "Acids, alkalis and neutralisation",
-      skill: "Describe acids and alkalis, indicators and the neutralisation reaction.",
+      skill:
+        "Describe acids and alkalis, indicators and the neutralisation reaction.",
       lesson: {
         sections: [
           {
             heading: "Acids and alkalis",
             body: "Acids: pH < 7, sour taste, turn litmus red. Alkalis: pH > 7, bitter, soapy feel, turn litmus blue. Neutral: pH 7.",
+            figure: acctTable(
+              ["", "Acid", "Neutral", "Alkali"],
+              [
+                ["pH", "Below 7", "7", "Above 7"],
+                ["Litmus", "Red", "No change", "Blue"],
+                ["Taste", "Sour", "—", "Bitter"],
+              ],
+              { caption: "pH 7 is neutral; lower = acid, higher = alkali." },
+            ),
           },
           {
             heading: "Indicators",
             body: "Litmus: red in acid, blue in alkali. Universal indicator: full pH colour scale. pH paper for quick tests.",
+            figure: acctTable(
+              ["Indicator", "In acid", "In alkali"],
+              [
+                ["Litmus paper", "Red", "Blue"],
+                [
+                  "Universal indicator",
+                  "Red/orange/yellow",
+                  "Green/blue/purple",
+                ],
+                [
+                  "pH paper",
+                  "Colour matched to scale",
+                  "Colour matched to scale",
+                ],
+              ],
+              { caption: "Indicators change colour to reveal pH." },
+            ),
           },
           {
             heading: "Neutralisation",
             body: "Acid + alkali → salt + water. H⁺ + OH⁻ → H₂O. Used to treat acid reflux (antacids), soil treatment (lime).",
+            figure: processFigure(
+              [
+                { title: "Acid", subtitle: "H⁺ ions", icon: "flask-conical" },
+                {
+                  title: "+ alkali",
+                  subtitle: "OH⁻ ions",
+                  icon: "flask-conical",
+                },
+                {
+                  title: "Salt + water",
+                  subtitle: "pH → 7",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "acid + alkali → salt + water — the H⁺ and OH⁻ combine to form water.",
+              },
+            ),
           },
         ],
         keyFormulas: [
-          { name: "Neutralisation", statement: "Acid + alkali → salt + water (H⁺ + OH⁻ → H₂O)." },
+          {
+            name: "Neutralisation",
+            statement: "Acid + alkali → salt + water (H⁺ + OH⁻ → H₂O).",
+          },
         ],
         workedExample: {
-          problem: "What happens when hydrochloric acid reacts with sodium hydroxide?",
-          solution: "Hydrochloric acid + sodium hydroxide → sodium chloride + water (neutralisation).",
+          problem:
+            "What happens when hydrochloric acid reacts with sodium hydroxide?",
+          solution:
+            "Hydrochloric acid + sodium hydroxide → sodium chloride + water (neutralisation).",
+          figure: acctTable(
+            ["Reactant", "Type", "Product formed"],
+            [
+              ["Hydrochloric acid (HCl)", "Acid", "Sodium chloride (salt)"],
+              ["Sodium hydroxide (NaOH)", "Alkali", "Water (H₂O)"],
+            ],
+            {
+              caption:
+                "acid + alkali → salt + water — the solution becomes neutral.",
+            },
+          ),
         },
       },
       questions: [
@@ -477,10 +919,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Litmus", statement: "Red in acid, blue in alkali." },
+              {
+                kind: "convention",
+                name: "Litmus",
+                statement: "Red in acid, blue in alkali.",
+              },
             ],
             steps: [
-              { reasoning: "Litmus = red for acid.", working: "red", marks: 1, markCode: "B" },
+              {
+                reasoning: "Litmus = red for acid.",
+                working: "red",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Red",
             commonErrors: ["Choosing (b) — blue is for alkali."],
@@ -494,10 +945,19 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "pH scale", statement: "Acid <7, neutral =7, alkali >7." },
+              {
+                kind: "convention",
+                name: "pH scale",
+                statement: "Acid <7, neutral =7, alkali >7.",
+              },
             ],
             steps: [
-              { reasoning: "Neutral pH = 7.", working: "7", marks: 1, markCode: "M" },
+              {
+                reasoning: "Neutral pH = 7.",
+                working: "7",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "pH 7",
@@ -512,16 +972,33 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Neutralisation", statement: "Acid + alkali → salt + water." },
+              {
+                kind: "skill",
+                name: "Neutralisation",
+                statement: "Acid + alkali → salt + water.",
+              },
             ],
             steps: [
-              { reasoning: "hydrochloric acid + sodium hydroxide → sodium chloride + water.", working: "equation", marks: 1, markCode: "M" },
-              { reasoning: "Salt = sodium chloride (correct pairing).", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "hydrochloric acid + sodium hydroxide → sodium chloride + water.",
+                working: "equation",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Salt = sodium chloride (correct pairing).",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Water produced.", marks: 1, markCode: "M" },
               { reasoning: "Correct equation.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "hydrochloric acid + sodium hydroxide → sodium chloride + water",
-            commonErrors: ["Wrong salt name — acid+alkali gives salt named after both."],
+            finalAnswer:
+              "hydrochloric acid + sodium hydroxide → sodium chloride + water",
+            commonErrors: [
+              "Wrong salt name — acid+alkali gives salt named after both.",
+            ],
           },
         },
         {
@@ -532,34 +1009,94 @@ export const lesson52: Lesson = {
           parts: [
             { label: "a", prompt: "Define acid and alkali.", marks: 2 },
             { label: "b", prompt: "Describe how indicators work.", marks: 2 },
-            { label: "c", prompt: "Write a neutralisation equation.", marks: 2 },
-            { label: "d", prompt: "Give two everyday uses of neutralisation.", marks: 3 },
+            {
+              label: "c",
+              prompt: "Write a neutralisation equation.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Give two everyday uses of neutralisation.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Acids/bases", statement: "pH scale; indicators; neutralisation → salt+water; applications." },
+              {
+                kind: "skill",
+                name: "Acids/bases",
+                statement:
+                  "pH scale; indicators; neutralisation → salt+water; applications.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Acid pH<7 sour; alkali pH>7 bitter/soapy.", working: "definitions", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Acid pH<7 sour; alkali pH>7 bitter/soapy.",
+                working: "definitions",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Indicators change colour depending on pH — litmus red/blue.", working: "indicators", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning:
+                  "Indicators change colour depending on pH — litmus red/blue.",
+                working: "indicators",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Any valid: acid+alkali→salt+water.", working: "equation", marks: 1, markCode: "M" },
+              {
+                part: "c",
+                reasoning: "Any valid: acid+alkali→salt+water.",
+                working: "equation",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Antacids for indigestion; lime for acidic soil; toothpaste neutralises acid.", working: "uses", marks: 1, markCode: "M" },
+              {
+                part: "d",
+                reasoning:
+                  "Antacids for indigestion; lime for acidic soil; toothpaste neutralises acid.",
+                working: "uses",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Two+ valid.", marks: 1, markCode: "M" },
               { part: "d", reasoning: "Accurate.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "(a) acid<7, alkali>7 (b) colour change by pH (c) acid+alkali→salt+water (d) antacids/soil lime",
+            finalAnswer:
+              "(a) acid<7, alkali>7 (b) colour change by pH (c) acid+alkali→salt+water (d) antacids/soil lime",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Vague.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Two+ uses.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Two+ uses.",
+                part: "d",
+              },
               { level: "Level 2", marks: "1", descriptor: "One.", part: "d" },
             ],
             commonErrors: ["Neutralisation = salt+water, not just 'mixing'."],
@@ -582,10 +1119,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "pH scale", statement: "Acids have pH < 7; alkalis pH > 7; neutral = 7." },
+              {
+                kind: "convention",
+                name: "pH scale",
+                statement: "Acids have pH < 7; alkalis pH > 7; neutral = 7.",
+              },
             ],
             steps: [
-              { reasoning: "pH 3 is below 7 — acidic.", working: "pH 3", marks: 1, markCode: "B" },
+              {
+                reasoning: "pH 3 is below 7 — acidic.",
+                working: "pH 3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** 3",
             commonErrors: ["Choosing (b) — pH 7 is neutral."],
@@ -608,10 +1154,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Universal indicator", statement: "Red = strong acid; green = neutral; blue/purple = alkali." },
+              {
+                kind: "convention",
+                name: "Universal indicator",
+                statement:
+                  "Red = strong acid; green = neutral; blue/purple = alkali.",
+              },
             ],
             steps: [
-              { reasoning: "Strong acid gives red with universal indicator.", working: "red", marks: 1, markCode: "B" },
+              {
+                reasoning: "Strong acid gives red with universal indicator.",
+                working: "red",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Red",
             commonErrors: ["Choosing (c) — green is neutral."],
@@ -634,10 +1190,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Alkali", statement: "A soluble base — pH > 7, e.g. sodium hydroxide." },
+              {
+                kind: "definition",
+                name: "Alkali",
+                statement: "A soluble base — pH > 7, e.g. sodium hydroxide.",
+              },
             ],
             steps: [
-              { reasoning: "NaOH is an alkali; the others are acids.", working: "NaOH", marks: 1, markCode: "B" },
+              {
+                reasoning: "NaOH is an alkali; the others are acids.",
+                working: "NaOH",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Sodium hydroxide",
             commonErrors: ["Choosing (c) — vinegar is ethanoic acid."],
@@ -660,13 +1225,24 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "pH scale", statement: "pH 7 = neutral (e.g. pure water)." },
+              {
+                kind: "convention",
+                name: "pH scale",
+                statement: "pH 7 = neutral (e.g. pure water).",
+              },
             ],
             steps: [
-              { reasoning: "pH 7 is the neutral point of the scale.", working: "neutral", marks: 1, markCode: "B" },
+              {
+                reasoning: "pH 7 is the neutral point of the scale.",
+                working: "neutral",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Neutral",
-            commonErrors: ["Choosing (d) — a salt is a product, not a pH description."],
+            commonErrors: [
+              "Choosing (d) — a salt is a product, not a pH description.",
+            ],
           },
         },
         {
@@ -686,13 +1262,24 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Neutralisation", statement: "Acid + alkali → salt + water." },
+              {
+                kind: "law",
+                name: "Neutralisation",
+                statement: "Acid + alkali → salt + water.",
+              },
             ],
             steps: [
-              { reasoning: "The products are always a salt and water.", working: "salt + water", marks: 1, markCode: "B" },
+              {
+                reasoning: "The products are always a salt and water.",
+                working: "salt + water",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** A salt and water",
-            commonErrors: ["Choosing (b) — metals + acid gives hydrogen; acid + alkali gives water."],
+            commonErrors: [
+              "Choosing (b) — metals + acid gives hydrogen; acid + alkali gives water.",
+            ],
           },
         },
         {
@@ -703,7 +1290,10 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "They are alkalis that neutralise excess stomach acid" },
+              {
+                id: "a",
+                text: "They are alkalis that neutralise excess stomach acid",
+              },
               { id: "b", text: "They make the stomach produce water" },
               { id: "c", text: "They add more acid to the stomach" },
               { id: "d", text: "They kill all bacteria in the stomach" },
@@ -712,10 +1302,21 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Antacids", statement: "Indigestion = excess acid; antacids neutralise it → salt + water." },
+              {
+                kind: "context",
+                name: "Antacids",
+                statement:
+                  "Indigestion = excess acid; antacids neutralise it → salt + water.",
+              },
             ],
             steps: [
-              { reasoning: "Antacids are mild alkalis that neutralise stomach acid.", working: "neutralise", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Antacids are mild alkalis that neutralise stomach acid.",
+                working: "neutralise",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Alkalis neutralise stomach acid",
             commonErrors: ["Choosing (b) — adding acid would make it worse."],
@@ -738,13 +1339,25 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Soil treatment", statement: "Lime (calcium hydroxide) neutralises acidic soil → salt + water." },
+              {
+                kind: "context",
+                name: "Soil treatment",
+                statement:
+                  "Lime (calcium hydroxide) neutralises acidic soil → salt + water.",
+              },
             ],
             steps: [
-              { reasoning: "Lime is an alkali — neutralises acid in soil.", working: "neutralise", marks: 1, markCode: "B" },
+              {
+                reasoning: "Lime is an alkali — neutralises acid in soil.",
+                working: "neutralise",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Neutralise acid, raise pH",
-            commonErrors: ["Choosing (b) — lime reduces acidity, does not increase it."],
+            commonErrors: [
+              "Choosing (b) — lime reduces acidity, does not increase it.",
+            ],
           },
         },
         {
@@ -758,10 +1371,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "pH scale", statement: "Neutral = pH 7." },
+              {
+                kind: "convention",
+                name: "pH scale",
+                statement: "Neutral = pH 7.",
+              },
             ],
             steps: [
-              { reasoning: "Neutral point on pH scale.", working: "7", marks: 1, markCode: "M" },
+              {
+                reasoning: "Neutral point on pH scale.",
+                working: "7",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "pH = 7.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$7$",
@@ -778,11 +1400,26 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "pH scale", statement: "pH runs from 0 (strong acid) to 14 (strong alkali)." },
+              {
+                kind: "convention",
+                name: "pH scale",
+                statement:
+                  "pH runs from 0 (strong acid) to 14 (strong alkali).",
+              },
             ],
             steps: [
-              { reasoning: "Count integers 0 through 14 inclusive.", working: "14 - 0 + 1", marks: 1, markCode: "M" },
-              { reasoning: "$14 - 0 + 1 = 15$ values.", working: "15", marks: 1, markCode: "A" },
+              {
+                reasoning: "Count integers 0 through 14 inclusive.",
+                working: "14 - 0 + 1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$14 - 0 + 1 = 15$ values.",
+                working: "15",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$15$",
           },
@@ -798,10 +1435,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Neutralisation", statement: "Acid + alkali → salt + water — two products." },
+              {
+                kind: "law",
+                name: "Neutralisation",
+                statement: "Acid + alkali → salt + water — two products.",
+              },
             ],
             steps: [
-              { reasoning: "Products: sodium chloride and water.", working: "salt + water", marks: 1, markCode: "M" },
+              {
+                reasoning: "Products: sodium chloride and water.",
+                working: "salt + water",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Two products.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$2$",
@@ -818,11 +1464,26 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "pH scale", statement: "pH is a logarithmic scale — differences matter, not ratios." },
+              {
+                kind: "convention",
+                name: "pH scale",
+                statement:
+                  "pH is a logarithmic scale — differences matter, not ratios.",
+              },
             ],
             steps: [
-              { reasoning: "Subtract the pH values.", working: "5 - 2", marks: 1, markCode: "M" },
-              { reasoning: "$5 - 2 = 3$.", working: "3", marks: 1, markCode: "A" },
+              {
+                reasoning: "Subtract the pH values.",
+                working: "5 - 2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$5 - 2 = 3$.",
+                working: "3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$3$",
           },
@@ -835,16 +1496,46 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Testing pH", statement: "Use litmus or universal indicator; compare colour to the scale." },
+              {
+                kind: "skill",
+                name: "Testing pH",
+                statement:
+                  "Use litmus or universal indicator; compare colour to the scale.",
+              },
             ],
             steps: [
-              { reasoning: "Add a few drops of universal indicator (or litmus paper) to the liquid.", working: "indicator", marks: 1, markCode: "M" },
-              { reasoning: "Compare the colour to the pH colour chart — red/orange = acid, green = neutral, blue/purple = alkali.", working: "colour match", marks: 1, markCode: "M" },
-              { reasoning: "Read off approximate pH and state acid/alkali/neutral accordingly.", working: "pH read", marks: 1, markCode: "M" },
-              { reasoning: "Procedure is safe, clear and correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Add a few drops of universal indicator (or litmus paper) to the liquid.",
+                working: "indicator",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Compare the colour to the pH colour chart — red/orange = acid, green = neutral, blue/purple = alkali.",
+                working: "colour match",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Read off approximate pH and state acid/alkali/neutral accordingly.",
+                working: "pH read",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Procedure is safe, clear and correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Add indicator → match colour to chart → read pH → classify as acid/alkali/neutral.",
-            commonErrors: ["Using litmus alone cannot give exact pH — universal indicator is better."],
+            finalAnswer:
+              "Add indicator → match colour to chart → read pH → classify as acid/alkali/neutral.",
+            commonErrors: [
+              "Using litmus alone cannot give exact pH — universal indicator is better.",
+            ],
           },
         },
       ],
@@ -858,22 +1549,87 @@ export const lesson52: Lesson = {
           {
             heading: "Material properties",
             body: "Metals: shiny, malleable, good conductors. Plastics: light, insulating, mouldable. Ceramics: hard, brittle, heat resistant. Wood: natural, renewable, insulating.",
+            figure: acctTable(
+              ["Material", "Key properties", "Example use"],
+              [
+                ["Metal", "Shiny, strong, conducts", "Wires, pans"],
+                ["Plastic", "Light, insulating, mouldable", "Handles, bags"],
+                [
+                  "Ceramic",
+                  "Hard, brittle, heat resistant",
+                  "Tiles, insulators",
+                ],
+                [
+                  "Wood",
+                  "Natural, renewable, insulating",
+                  "Furniture, handles",
+                ],
+              ],
+              {
+                caption:
+                  "Each material class has a characteristic property set.",
+              },
+            ),
           },
           {
             heading: "Matching properties to uses",
             body: "Copper wires: good conductor. Glass windows: transparent. Rubber tyres: flexible + grip. Steel bridges: strong + hard.",
+            figure: acctTable(
+              ["Object", "Material", "Property that matters"],
+              [
+                ["Electrical wires", "Copper", "Conducts electricity"],
+                ["Windows", "Glass", "Transparent"],
+                ["Tyres", "Rubber", "Flexible + grip"],
+                ["Bridges", "Steel", "Strong + hard"],
+              ],
+              { caption: "The use follows from the best property." },
+            ),
           },
           {
             heading: "Everyday materials",
             body: "Cooking pots: metal (conductor). Handles: plastic/wood (insulator). Window glass: transparent. Bin bags: flexible plastic.",
+            figure: compareTables(
+              {
+                title: "Needs a conductor",
+                columns: ["Part"],
+                rows: [["Cooking pot base"], ["Electrical wiring"]],
+              },
+              {
+                title: "Needs an insulator",
+                columns: ["Part"],
+                rows: [
+                  ["Pot handles"],
+                  ["Wire coating"],
+                  ["Bin bags (flexible)"],
+                ],
+              },
+              {
+                caption:
+                  "Conductors carry heat/electricity; insulators protect us from it.",
+              },
+            ),
           },
         ],
         keyFormulas: [
-          { name: "Materials", statement: "Property determines use — conductivity, transparency, strength, flexibility." },
+          {
+            name: "Materials",
+            statement:
+              "Property determines use — conductivity, transparency, strength, flexibility.",
+          },
         ],
         workedExample: {
           problem: "Why are electrical wires made of copper?",
-          solution: "Copper is an excellent electrical conductor — allows current to flow with minimal resistance.",
+          solution:
+            "Copper is an excellent electrical conductor — allows current to flow with minimal resistance.",
+          figure: acctTable(
+            ["Requirement", "Copper provides"],
+            [
+              ["Carry electric current", "Excellent conductor"],
+              ["Bend into shape", "Malleable metal"],
+              ["Last a long time", "Doesn't corrode easily"],
+            ],
+            { caption: "Copper's conductivity makes it ideal for wiring." },
+          ),
         },
       },
       questions: [
@@ -894,10 +1650,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Conductors", statement: "Metals like copper conduct electricity well." },
+              {
+                kind: "definition",
+                name: "Conductors",
+                statement: "Metals like copper conduct electricity well.",
+              },
             ],
             steps: [
-              { reasoning: "Copper = excellent conductor.", working: "copper", marks: 1, markCode: "B" },
+              {
+                reasoning: "Copper = excellent conductor.",
+                working: "copper",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Copper",
             commonErrors: ["Choosing (b) — wood is insulator."],
@@ -911,13 +1676,25 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Metal properties", statement: "Shiny, malleable, ductile, good conductors, strong." },
+              {
+                kind: "convention",
+                name: "Metal properties",
+                statement:
+                  "Shiny, malleable, ductile, good conductors, strong.",
+              },
             ],
             steps: [
-              { reasoning: "Any two: shiny, malleable, ductile, conductive, strong.", working: "properties", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Any two: shiny, malleable, ductile, conductive, strong.",
+                working: "properties",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Shiny, malleable, ductile, good conductors, strong (any two)",
+            finalAnswer:
+              "Shiny, malleable, ductile, good conductors, strong (any two)",
             commonErrors: ["Saying 'soft' — metals are generally strong/hard."],
           },
         },
@@ -929,16 +1706,39 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Material selection", statement: "Glass: transparent, hard, weather-resistant — perfect for windows." },
+              {
+                kind: "skill",
+                name: "Material selection",
+                statement:
+                  "Glass: transparent, hard, weather-resistant — perfect for windows.",
+              },
             ],
             steps: [
-              { reasoning: "Transparent — lets light through.", working: "transparent", marks: 1, markCode: "M" },
-              { reasoning: "Hard + weather-resistant — durable, doesn't corrode.", working: "durable", marks: 1, markCode: "M" },
-              { reasoning: "Property-use match explained.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Transparent — lets light through.",
+                working: "transparent",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Hard + weather-resistant — durable, doesn't corrode.",
+                working: "durable",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Property-use match explained.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Clear.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "Glass is transparent (light passes), hard and weatherproof — ideal for windows.",
-            commonErrors: ["Saying 'because it's cheap' — focus on properties."],
+            finalAnswer:
+              "Glass is transparent (light passes), hard and weatherproof — ideal for windows.",
+            commonErrors: [
+              "Saying 'because it's cheap' — focus on properties.",
+            ],
           },
         },
         {
@@ -947,7 +1747,11 @@ export const lesson52: Lesson = {
           totalMarks: 9,
           stem: "Match materials to uses based on properties.",
           parts: [
-            { label: "a", prompt: "Why copper for electrical wires?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Why copper for electrical wires?",
+              marks: 2,
+            },
             { label: "b", prompt: "Why rubber for tyres?", marks: 2 },
             { label: "c", prompt: "Why steel for bridges?", marks: 2 },
             { label: "d", prompt: "Why wood for furniture?", marks: 3 },
@@ -955,29 +1759,90 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Material selection", statement: "Each material chosen for specific properties matching the use." },
+              {
+                kind: "skill",
+                name: "Material selection",
+                statement:
+                  "Each material chosen for specific properties matching the use.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Copper: excellent electrical conductor.", working: "conductor", marks: 1, markCode: "M" },
+              {
+                part: "a",
+                reasoning: "Copper: excellent electrical conductor.",
+                working: "conductor",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "a", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Rubber: flexible, waterproof, good grip.", working: "flexible+grip", marks: 1, markCode: "M" },
+              {
+                part: "b",
+                reasoning: "Rubber: flexible, waterproof, good grip.",
+                working: "flexible+grip",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "b", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Steel: strong, hard, durable — bears heavy loads.", working: "strong", marks: 1, markCode: "M" },
+              {
+                part: "c",
+                reasoning: "Steel: strong, hard, durable — bears heavy loads.",
+                working: "strong",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Wood: strong enough, warm to touch, renewable, easy to work.", working: "properties", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Multiple properties.", marks: 1, markCode: "M" },
+              {
+                part: "d",
+                reasoning:
+                  "Wood: strong enough, warm to touch, renewable, easy to work.",
+                working: "properties",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Multiple properties.",
+                marks: 1,
+                markCode: "M",
+              },
               { part: "d", reasoning: "Clear.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "(a) conductor (b) flexible/grip (c) strong/durable (d) strong/warm/renewable",
+            finalAnswer:
+              "(a) conductor (b) flexible/grip (c) strong/durable (d) strong/warm/renewable",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "b" },
-              { level: "Level 2", marks: "1-2", descriptor: "Correct.", part: "c" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Correct.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Multiple properties.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "One-two.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Multiple properties.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One-two.",
+                part: "d",
+              },
             ],
             commonErrors: ["Generic 'it's good' — need specific property."],
           },
@@ -999,10 +1864,21 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Thermal conductivity", statement: "Metals conduct heat well — ideal for cookware bases." },
+              {
+                kind: "property",
+                name: "Thermal conductivity",
+                statement:
+                  "Metals conduct heat well — ideal for cookware bases.",
+              },
             ],
             steps: [
-              { reasoning: "Copper/aluminium are metals — good heat conductors.", working: "metal", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Copper/aluminium are metals — good heat conductors.",
+                working: "metal",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Copper or aluminium",
             commonErrors: ["Choosing (c) — ceramics conduct heat poorly."],
@@ -1018,17 +1894,31 @@ export const lesson52: Lesson = {
             choices: [
               { id: "a", text: "Plastic is transparent" },
               { id: "b", text: "Plastic is magnetic" },
-              { id: "c", text: "Plastic is an electrical insulator — it does not conduct electricity" },
+              {
+                id: "c",
+                text: "Plastic is an electrical insulator — it does not conduct electricity",
+              },
               { id: "d", text: "Plastic is a good conductor of electricity" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Electrical insulation", statement: "Plastics insulate — they stop current reaching the user." },
+              {
+                kind: "property",
+                name: "Electrical insulation",
+                statement:
+                  "Plastics insulate — they stop current reaching the user.",
+              },
             ],
             steps: [
-              { reasoning: "Plug cases must insulate — plastic is a good insulator.", working: "insulator", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Plug cases must insulate — plastic is a good insulator.",
+                working: "insulator",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Plastic insulates — safe to touch",
             commonErrors: ["Choosing (b) — that would be dangerous."],
@@ -1051,10 +1941,19 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Transparency", statement: "Glass lets light through — essential for windows." },
+              {
+                kind: "property",
+                name: "Transparency",
+                statement: "Glass lets light through — essential for windows.",
+              },
             ],
             steps: [
-              { reasoning: "Only glass is transparent among the choices.", working: "glass", marks: 1, markCode: "B" },
+              {
+                reasoning: "Only glass is transparent among the choices.",
+                working: "glass",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Glass",
             commonErrors: ["Choosing (b) — wood is opaque."],
@@ -1069,18 +1968,34 @@ export const lesson52: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Metal cannot be shaped into handles" },
-              { id: "b", text: "Wood and plastic are better conductors than metal" },
+              {
+                id: "b",
+                text: "Wood and plastic are better conductors than metal",
+              },
               { id: "c", text: "Wood and plastic are magnetic" },
-              { id: "d", text: "Wood and plastic are poor heat conductors — they stay cool" },
+              {
+                id: "d",
+                text: "Wood and plastic are poor heat conductors — they stay cool",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Material selection", statement: "Handles need insulation — poor conductors stay cool while pan is hot." },
+              {
+                kind: "skill",
+                name: "Material selection",
+                statement:
+                  "Handles need insulation — poor conductors stay cool while pan is hot.",
+              },
             ],
             steps: [
-              { reasoning: "Insulators prevent heat reaching the hand.", working: "insulator", marks: 1, markCode: "B" },
+              {
+                reasoning: "Insulators prevent heat reaching the hand.",
+                working: "insulator",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Poor conductors — stay cool",
             commonErrors: ["Choosing (b) — opposite of the truth."],
@@ -1097,19 +2012,35 @@ export const lesson52: Lesson = {
               { id: "a", text: "Steel conducts electricity better" },
               { id: "b", text: "Steel is softer and cheaper to bend" },
               { id: "c", text: "Pure iron is too strong to use" },
-              { id: "d", text: "Steel is stronger and more resistant to rusting" },
+              {
+                id: "d",
+                text: "Steel is stronger and more resistant to rusting",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Alloys", statement: "Steel = iron + carbon — stronger and less rust-prone than pure iron." },
+              {
+                kind: "property",
+                name: "Alloys",
+                statement:
+                  "Steel = iron + carbon — stronger and less rust-prone than pure iron.",
+              },
             ],
             steps: [
-              { reasoning: "Alloying improves strength and corrosion resistance.", working: "steel", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Alloying improves strength and corrosion resistance.",
+                working: "steel",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Stronger and more rust-resistant",
-            commonErrors: ["Choosing (d) — conductivity is irrelevant for bridges."],
+            commonErrors: [
+              "Choosing (d) — conductivity is irrelevant for bridges.",
+            ],
           },
         },
         {
@@ -1120,7 +2051,10 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Weather-resistant, strong and not prone to rot" },
+              {
+                id: "a",
+                text: "Weather-resistant, strong and not prone to rot",
+              },
               { id: "b", text: "A good electrical conductor" },
               { id: "c", text: "Transparent and soft" },
               { id: "d", text: "Brittle and easily broken" },
@@ -1129,10 +2063,21 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Material selection", statement: "Outdoor furniture needs durability and weather resistance." },
+              {
+                kind: "skill",
+                name: "Material selection",
+                statement:
+                  "Outdoor furniture needs durability and weather resistance.",
+              },
             ],
             steps: [
-              { reasoning: "Outdoor use requires strength, weather resistance, no rot.", working: "durable", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Outdoor use requires strength, weather resistance, no rot.",
+                working: "durable",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Weather-resistant and strong",
             commonErrors: ["Choosing (d) — brittle materials fail outdoors."],
@@ -1147,7 +2092,10 @@ export const lesson52: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Rubber is transparent" },
-              { id: "b", text: "Rubber is flexible, absorbs shocks and grips the road" },
+              {
+                id: "b",
+                text: "Rubber is flexible, absorbs shocks and grips the road",
+              },
               { id: "c", text: "Rubber is rigid and unbending" },
               { id: "d", text: "Rubber conducts heat better than plastic" },
             ],
@@ -1155,10 +2103,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Elasticity and grip", statement: "Rubber flexes over bumps and grips surfaces — ideal for tyres." },
+              {
+                kind: "property",
+                name: "Elasticity and grip",
+                statement:
+                  "Rubber flexes over bumps and grips surfaces — ideal for tyres.",
+              },
             ],
             steps: [
-              { reasoning: "Flexibility + grip + shock absorption suit tyres.", working: "rubber", marks: 1, markCode: "B" },
+              {
+                reasoning: "Flexibility + grip + shock absorption suit tyres.",
+                working: "rubber",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Flexible, grippy, shock-absorbing",
             commonErrors: ["Choosing (b) — rigid tyres would not work."],
@@ -1175,10 +2133,20 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Conductors", statement: "Metals conduct; wood and glass insulate." },
+              {
+                kind: "property",
+                name: "Conductors",
+                statement: "Metals conduct; wood and glass insulate.",
+              },
             ],
             steps: [
-              { reasoning: "Copper and aluminium are metals — conductors; wood and glass insulate.", working: "Cu, Al", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Copper and aluminium are metals — conductors; wood and glass insulate.",
+                working: "Cu, Al",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Two conductors.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$2$",
@@ -1195,10 +2163,21 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Material selection", statement: "Metals are strong, hard-wearing and chemically resistant." },
+              {
+                kind: "skill",
+                name: "Material selection",
+                statement:
+                  "Metals are strong, hard-wearing and chemically resistant.",
+              },
             ],
             steps: [
-              { reasoning: "Metals best match strong + hard-wearing + chemical resistance.", working: "metal", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Metals best match strong + hard-wearing + chemical resistance.",
+                working: "metal",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Class 1 = metal.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$1$ (metal)",
@@ -1215,11 +2194,27 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Metal properties", statement: "Metals are shiny, malleable, ductile, conductive — not brittle." },
+              {
+                kind: "convention",
+                name: "Metal properties",
+                statement:
+                  "Metals are shiny, malleable, ductile, conductive — not brittle.",
+              },
             ],
             steps: [
-              { reasoning: "Count the valid metal properties: shiny, malleable, ductile, conductive.", working: "4", marks: 1, markCode: "M" },
-              { reasoning: "Brittle is wrong — metals are not brittle. Total = 4.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Count the valid metal properties: shiny, malleable, ductile, conductive.",
+                working: "4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Brittle is wrong — metals are not brittle. Total = 4.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$4$",
           },
@@ -1235,11 +2230,24 @@ export const lesson52: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "property", name: "Conductors vs insulators", statement: "Metals conduct; plastics insulate." },
+              {
+                kind: "property",
+                name: "Conductors vs insulators",
+                statement: "Metals conduct; plastics insulate.",
+              },
             ],
             steps: [
-              { reasoning: "Only the two metals should conduct.", working: "2 metals", marks: 1, markCode: "M" },
-              { reasoning: "Plastics are insulators — answer = 2.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Only the two metals should conduct.",
+                working: "2 metals",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Plastics are insulators — answer = 2.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$2$",
           },
@@ -1252,16 +2260,139 @@ export const lesson52: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Property-use matching", statement: "Each object uses a material whose properties suit the job." },
+              {
+                kind: "skill",
+                name: "Property-use matching",
+                statement:
+                  "Each object uses a material whose properties suit the job.",
+              },
             ],
             steps: [
-              { reasoning: "Example 1: e.g. copper wiring — chosen because copper is an excellent electrical conductor.", working: "example 1", marks: 1, markCode: "M" },
-              { reasoning: "Example 2: e.g. rubber tyres — chosen for flexibility, grip and waterproofing.", working: "example 2", marks: 1, markCode: "M" },
-              { reasoning: "States the general principle: property determines suitability for use.", working: "principle", marks: 1, markCode: "M" },
-              { reasoning: "Two valid examples with correct property links.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Example 1: e.g. copper wiring — chosen because copper is an excellent electrical conductor.",
+                working: "example 1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Example 2: e.g. rubber tyres — chosen for flexibility, grip and waterproofing.",
+                working: "example 2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "States the general principle: property determines suitability for use.",
+                working: "principle",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Two valid examples with correct property links.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Copper wires (conductor) and rubber tyres (flexible/grip) — properties match the use.",
-            commonErrors: ["Naming objects without linking a specific property."],
+            finalAnswer:
+              "Copper wires (conductor) and rubber tyres (flexible/grip) — properties match the use.",
+            commonErrors: [
+              "Naming objects without linking a specific property.",
+            ],
+          },
+        },
+        {
+          id: "cils-u5-mat-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table shows five materials tested for different properties. Use the table to answer the questions.",
+          figure: acctTable(
+            ["Material", "Conducts electricity?", "Transparent?", "Flexible?"],
+            [
+              ["Copper", "Yes", "No", "No"],
+              ["Glass", "No", "Yes", "No"],
+              ["Rubber", "No", "No", "Yes"],
+              ["Plastic", "No", "Some", "Yes"],
+              ["Aluminium", "Yes", "No", "No"],
+            ],
+            {
+              caption:
+                "Each material's properties decide what it can be used for.",
+            },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "How many materials conduct electricity?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "How many materials are fully transparent?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "How many materials are flexible?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Which single material is both flexible AND transparent? Enter the row number (1-5, counting from the top).",
+              marks: 1,
+            },
+          ],
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 2 },
+              { label: "b", answer: 1 },
+              { label: "c", answer: 2 },
+              { label: "d", answer: 4 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a table",
+                statement: "Count entries matching the stated property.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Copper and aluminium conduct — $2$ materials.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Only glass is fully transparent — $1$ material.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Rubber and plastic are flexible — $2$ materials.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Row 4 (Plastic): flexible Yes and transparent 'Some' — the only one that is both.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $2$ (b) $1$ (c) $2$ (d) row $4$ (plastic)",
+            commonErrors: [
+              "Counting 'Some' plastic as fully transparent for part (b).",
+              "Missing that plastic is flexible AND partially transparent in (d).",
+            ],
           },
         },
       ],
@@ -1271,7 +2402,8 @@ export const lesson52: Lesson = {
     {
       id: "cils-u5-reactions-notes",
       title: "Reactions, acids and materials — revision notes",
-      summary: "Chemical changes, word equations, pH, neutralisation, material properties.",
+      summary:
+        "Chemical changes, word equations, pH, neutralisation, material properties.",
       sections: [
         {
           heading: "Chemistry basics",

@@ -1,0 +1,558 @@
+
+=== cie-pre-u-maths/unit-1/lesson-1-1.ts | stage=undefined | Algebra: Equations, Inequalities and Modulus
+  CONCEPT cipum-u1-s1-algebra | Algebra foundations | skill: Solve equations, inequalities and modulus problems rigorously.
+    headings: Beyond IGCSE algebra || Modulus and inequalities
+    weProblem: Solve $|2x - 3| = 7$.
+    qIds(16): cipum-u1-al-q1,cipum-u1-al-q2,cipum-u1-al-q3,cipum-u1-al-q4,cipum-u1-al-q5,cipum-u1-al-q6,cipum-u1-al-q7,cipum-u1-al-q8,cipum-u1-al-q9,cipum-u1-al-q10,cipum-u1-al-q11,cipum-u1-al-q12,cipum-u1-al-q13,cipum-u1-al-q14,cipum-u1-al-q15,cipum-u1-al-q16
+  CONCEPT cipum-u1-algebra-notes | Algebra — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-1/lesson-1-2.ts | stage=undefined | Functions: Domain, Range and Composition
+  CONCEPT cipum-u1-s2-functions | Functions and composition | skill: Find domains, ranges and composite/inverse functions.
+    headings: Domain and range || Composition and inverse
+    weProblem: Find the domain of $f(x) = \\frac{1}{\\sqrt{x-2}}$.
+    qIds(16): cipum-u1-fn-q1,cipum-u1-fn-q2,cipum-u1-fn-q3,cipum-u1-fn-q4,cipum-u1-fn-q5,cipum-u1-fn-q6,cipum-u1-fn-q7,cipum-u1-fn-q8,cipum-u1-fn-q9,cipum-u1-fn-q10,cipum-u1-fn-q11,cipum-u1-fn-q12,cipum-u1-fn-q13,cipum-u1-fn-q14,cipum-u1-fn-q15,cipum-u1-fn-q16
+  CONCEPT cipum-u1-functions-notes | Functions — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-1/lesson-1-3.ts | stage=undefined | Sequences, Series and Binomial Expansion
+  CONCEPT cipum-u1-s3-series | Sequences, series and binomial theorem | skill: Sum series, use sigma notation and expand binomial expressions.
+    headings: Series and sigma || Binomial expansion
+    weProblem: (none)
+    qIds(16): cipum-u1-se-q1,cipum-u1-se-q2,cipum-u1-se-q3,cipum-u1-se-q4,cipum-u1-se-q5,cipum-u1-se-q6,cipum-u1-se-q7,cipum-u1-se-q8,cipum-u1-se-q9,cipum-u1-se-q10,cipum-u1-se-q11,cipum-u1-se-q12,cipum-u1-se-q13,cipum-u1-se-q14,cipum-u1-se-q15,cipum-u1-se-q16
+  CONCEPT cipum-u1-series-notes | Sequences and series — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-2/lesson-2-1.ts | stage=undefined | Coordinate Geometry and Conic Sections
+  CONCEPT cipum-u2-s1-conics | Conic sections | skill: undefined
+    headings: Conics at Pre-U || Key results
+    weProblem: Find the focus of the parabola $y^2 = 12x$.
+    qIds(16): cipum-u2-co-q1,cipum-u2-co-q2,cipum-u2-co-q3,cipum-u2-co-q4,cipum-u2-co-q5,cipum-u2-co-q6,cipum-u2-co-q7,cipum-u2-co-q8,cipum-u2-co-q9,cipum-u2-co-q10,cipum-u2-co-q11,cipum-u2-co-q12,cipum-u2-co-q13,cipum-u2-co-q14,cipum-u2-co-q15,cipum-u2-co-q16
+  CONCEPT cipum-u2-conics-notes | Conic sections — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-2/lesson-2-2.ts | stage=undefined | Trigonometry and Circular Measure
+  CONCEPT cipum-u2-s2-trig | Radians and trig equations | skill: Work in radians and solve trigonometric equations rigorously.
+    headings: Radians || Trig equations
+    weProblem: Solve $2\\sin\\theta = 1$ for $0 \\leq \\theta < 2\\pi$.
+    qIds(16): cipum-u2-tr-q1,cipum-u2-tr-q2,cipum-u2-tr-q3,cipum-u2-tr-q4,cipum-u2-tr-q5,cipum-u2-tr-q6,cipum-u2-tr-q7,cipum-u2-tr-q8,cipum-u2-tr-q9,cipum-u2-tr-q10,cipum-u2-tr-q11,cipum-u2-tr-q12,cipum-u2-tr-q13,cipum-u2-tr-q14,cipum-u2-tr-q15,cipum-u2-tr-q16
+  CONCEPT cipum-u2-trig-notes | Trigonometry — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-2/lesson-2-3.ts | stage=undefined | Vectors and Polar Coordinates
+  CONCEPT cipum-u2-s3-vectors | Vectors and polar form | skill: Convert between coordinate systems and apply vector operations.
+    headings: Polar coordinates || Vector operations
+    weProblem: (none)
+    qIds(16): cipum-u2-ve-q1,cipum-u2-ve-q2,cipum-u2-ve-q3,cipum-u2-ve-q4,cipum-u2-ve-q5,cipum-u2-ve-q6,cipum-u2-ve-q7,cipum-u2-ve-q8,cipum-u2-ve-q9,cipum-u2-ve-q10,cipum-u2-ve-q11,cipum-u2-ve-q12,cipum-u2-ve-q13,cipum-u2-ve-q14,cipum-u2-ve-q15,cipum-u2-ve-q16
+  CONCEPT cipum-u2-vectors-notes | Vectors and polar — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-3/lesson-3-1.ts | stage=undefined | Differentiation: Rules and Applications
+  CONCEPT cipum-u3-s1-diff | Differentiation techniques | skill: undefined
+    headings: Core rules || Stationary points
+    weProblem: Find and classify the stationary points of $y = x^3 - 3x$.
+    qIds(16): cipum-u3-dif-q1,cipum-u3-dif-q2,cipum-u3-dif-q3,cipum-u3-dif-q4,cipum-u3-dif-q5,cipum-u3-dif-q6,cipum-u3-dif-q7,cipum-u3-dif-q8,cipum-u3-dif-q9,cipum-u3-dif-q10,cipum-u3-dif-q11,cipum-u3-dif-q12,cipum-u3-dif-q13,cipum-u3-dif-q14,cipum-u3-dif-q15,cipum-u3-dif-q16
+  CONCEPT cipum-u3-diff-notes | Differentiation — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-3/lesson-3-2.ts | stage=undefined | Integration: Techniques and Applications
+  CONCEPT cipum-u3-s1-integral | Integration techniques | skill: undefined
+    headings: Standard integrals || Substitution || Definite integrals
+    weProblem: Evaluate $\\int_0^1 (3x^2 + 2x)\\,dx$.
+    qIds(16): cipum-u3-int-q1,cipum-u3-int-q2,cipum-u3-int-q3,cipum-u3-int-q4,cipum-u3-int-q5,cipum-u3-int-q6,cipum-u3-int-q7,cipum-u3-int-q8,cipum-u3-int-q9,cipum-u3-int-q10,cipum-u3-int-q11,cipum-u3-int-q12,cipum-u3-int-q13,cipum-u3-int-q14,cipum-u3-int-q15,cipum-u3-int-q16
+  CONCEPT cipum-u3-integral-notes | Integration — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-3/lesson-3-3.ts | stage=undefined | Applications of Calculus
+  CONCEPT cipum-u3-s1-apps | Calculus in context | skill: undefined
+    headings: Rates of change || Optimisation || Kinematics with integrals
+    weProblem: (none)
+    qIds(16): cipum-u3-app-q1,cipum-u3-app-q2,cipum-u3-app-q3,cipum-u3-app-q4,cipum-u3-app-q5,cipum-u3-app-q6,cipum-u3-app-q7,cipum-u3-app-q8,cipum-u3-app-q9,cipum-u3-app-q10,cipum-u3-app-q11,cipum-u3-app-q12,cipum-u3-app-q13,cipum-u3-app-q14,cipum-u3-app-q15,cipum-u3-app-q16
+  CONCEPT cipum-u3-apps-notes | Applications of calculus — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-4/lesson-4-1.ts | stage=undefined | Exponential and Logarithmic Functions
+  CONCEPT cipum-u4-s1-explog | Exponentials and logarithms | skill: undefined
+    headings: Logarithm laws || Exponential equations || Growth and decay models
+    weProblem: Solve $2^{x+1} = 5$.
+    qIds(16): cipum-u4-exp-q1,cipum-u4-exp-q2,cipum-u4-exp-q3,cipum-u4-exp-q4,cipum-u4-exp-q5,cipum-u4-exp-q6,cipum-u4-exp-q7,cipum-u4-exp-q8,cipum-u4-exp-q9,cipum-u4-exp-q10,cipum-u4-exp-q11,cipum-u4-exp-q12,cipum-u4-exp-q13,cipum-u4-exp-q14,cipum-u4-exp-q15,cipum-u4-exp-q16
+  CONCEPT cipum-u4-explog-notes | Exponentials and logarithms — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-4/lesson-4-2.ts | stage=undefined | Differential Equations
+  CONCEPT cipum-u4-s1-diffeq | First-order differential equations | skill: undefined
+    headings: Forming differential equations || Separation of variables || Exponential models
+    weProblem: Solve $\\frac{dy}{dx} = 2xy$ with $y(0) = 3$.
+    qIds(16): cipum-u4-de-q1,cipum-u4-de-q2,cipum-u4-de-q3,cipum-u4-de-q4,cipum-u4-de-q5,cipum-u4-de-q6,cipum-u4-de-q7,cipum-u4-de-q8,cipum-u4-de-q9,cipum-u4-de-q10,cipum-u4-de-q11,cipum-u4-de-q12,cipum-u4-de-q13,cipum-u4-de-q14,cipum-u4-de-q15,cipum-u4-de-q16
+  CONCEPT cipum-u4-diffeq-notes | Differential equations — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-4/lesson-4-3.ts | stage=undefined | Applications of Exponentials and Differential Equations
+  CONCEPT cipum-u4-s1-applications | Real-world models | skill: undefined
+    headings: Finance || Physics: cooling and decay || Population models
+    weProblem: (none)
+    qIds(16): cipum-u4-apl-q1,cipum-u4-apl-q2,cipum-u4-apl-q3,cipum-u4-apl-q4,cipum-u4-apl-q5,cipum-u4-apl-q6,cipum-u4-apl-q7,cipum-u4-apl-q8,cipum-u4-apl-q9,cipum-u4-apl-q10,cipum-u4-apl-q11,cipum-u4-apl-q12,cipum-u4-apl-q13,cipum-u4-apl-q14,cipum-u4-apl-q15,cipum-u4-apl-q16
+  CONCEPT cipum-u4-applications-notes | Applications — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-5/lesson-5-1.ts | stage=undefined | Probability: Conditional Probability and Distributions
+  CONCEPT cipum-u5-s1-probability | Advanced probability | skill: undefined
+    headings: Conditional probability and Bayes || Discrete distributions || Continuous distributions
+    weProblem: (none)
+    qIds(16): cipum-u5-prb-q1,cipum-u5-prb-q2,cipum-u5-prb-q3,cipum-u5-prb-q4,cipum-u5-prb-q5,cipum-u5-prb-q6,cipum-u5-prb-q7,cipum-u5-prb-q8,cipum-u5-prb-q9,cipum-u5-prb-q10,cipum-u5-prb-q11,cipum-u5-prb-q12,cipum-u5-prb-q13,cipum-u5-prb-q14,cipum-u5-prb-q15,cipum-u5-prb-q16
+  CONCEPT cipum-u5-probability-notes | Probability — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-5/lesson-5-2.ts | stage=undefined | Statistics: Normal Distribution and Hypothesis Testing
+  CONCEPT cipum-u5-s1-stats | Normal distribution and inference | skill: undefined
+    headings: Normal distribution || Hypothesis testing procedure || Types of errors
+    weProblem: X ~ N(50, 9). Find P(X < 45).
+    qIds(16): cipum-u5-sta-q1,cipum-u5-sta-q2,cipum-u5-sta-q3,cipum-u5-sta-q4,cipum-u5-sta-q5,cipum-u5-sta-q6,cipum-u5-sta-q7,cipum-u5-sta-q8,cipum-u5-sta-q9,cipum-u5-sta-q10,cipum-u5-sta-q11,cipum-u5-sta-q12,cipum-u5-sta-q13,cipum-u5-sta-q14,cipum-u5-sta-q15,cipum-u5-sta-q16
+  CONCEPT cipum-u5-stats-notes | Statistics — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-5/lesson-5-3.ts | stage=undefined | Mechanics: Forces, Moments and Motion
+  CONCEPT cipum-u5-s1-mechanics | Statics and dynamics | skill: undefined
+    headings: Force resolution and equilibrium || Moments || Projectile motion
+    weProblem: (none)
+    qIds(16): cipum-u5-mec-q1,cipum-u5-mec-q2,cipum-u5-mec-q3,cipum-u5-mec-q4,cipum-u5-mec-q5,cipum-u5-mec-q6,cipum-u5-mec-q7,cipum-u5-mec-q8,cipum-u5-mec-q9,cipum-u5-mec-q10,cipum-u5-mec-q11,cipum-u5-mec-q12,cipum-u5-mec-q13,cipum-u5-mec-q14,cipum-u5-mec-q15,cipum-u5-mec-q16
+  CONCEPT cipum-u5-mechanics-notes | Mechanics — revision notes | skill: undefined
+    headings: Key skills || Exam tips
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-pre-u-maths/unit-6/lesson-6-1.ts | stage=undefined | Complex Numbers: Cartesian and Polar Form
+  CONCEPT cipum-u6-cn-cartesian | Complex numbers in Cartesian form | skill: undefined
+    headings: Arithmetic || Modulus, argument, conjugate || Argand diagram
+    weProblem: Find modulus and argument of z = 3 + 4i.
+    qIds(30): cipum-u6-c1-q1,cipum-u6-c1-q2,cipum-u6-c1-q3,cipum-u6-c1-q4,cipum-u6-c1-q5,cipum-u6-c1-q6,cipum-u6-c1-q7,cipum-u6-c1-q8,cipum-u6-c1-q9,cipum-u6-c1-q10,cipum-u6-c1-q11,cipum-u6-c1-q12,cipum-u6-c1-q13,cipum-u6-c1-q14,cipum-u6-c1-q15,cipum-u6-c1-q16,cipum-u6-c1-q17,cipum-u6-c1-q18,cipum-u6-c1-q19,cipum-u6-c1-q20…
+  CONCEPT cipum-u6-cn-polar | Polar form and De Moivre's theorem | skill: undefined
+    headings: Polar form || Operations in polar form || Roots of unity
+    weProblem: Express z = 1 + i in polar form and find z⁴.
+    qIds(30): cipum-u6-c2-q1,cipum-u6-c2-q2,cipum-u6-c2-q3,cipum-u6-c2-q4,cipum-u6-c2-q5,cipum-u6-c2-q6,cipum-u6-c2-q7,cipum-u6-c2-q8,cipum-u6-c2-q9,cipum-u6-c2-q10,cipum-u6-c2-q11,cipum-u6-c2-q12,cipum-u6-c2-q13,cipum-u6-c2-q14,cipum-u6-c2-q15,cipum-u6-c2-q16,cipum-u6-c2-q17,cipum-u6-c2-q18,cipum-u6-c2-q19,cipum-u6-c2-q20…
+
+=== cie-pre-u-maths/unit-6/lesson-6-2.ts | stage=undefined | Hyperbolic Functions and Numerical Methods
+  CONCEPT cipum-u6-hyp | Hyperbolic functions | skill: Use definitions and identities of hyperbolic functions.
+    headings: Definitions || Key identities || Graphs and calculus
+    weProblem: Show cosh²x − sinh²x = 1.
+    qIds(30): cipum-u6-h1-q1,cipum-u6-h1-q2,cipum-u6-h1-q3,cipum-u6-h1-q4,cipum-u6-h1-q5,cipum-u6-h1-q6,cipum-u6-h1-q7,cipum-u6-h1-q8,cipum-u6-h1-q9,cipum-u6-h1-q10,cipum-u6-h1-q11,cipum-u6-h1-q12,cipum-u6-h1-q13,cipum-u6-h1-q14,cipum-u6-h1-q15,cipum-u6-h1-q16,cipum-u6-h1-q17,cipum-u6-h1-q18,cipum-u6-h1-q19,cipum-u6-h1-q20…
+  CONCEPT cipum-u6-num | Numerical methods | skill: Apply iteration, Newton-Raphson, and bisection to find roots.
+    headings: Iteration || Newton-Raphson || Sign change / bisection
+    weProblem: Find root of x² − 2 = 0 using Newton-Raphson from x₀ = 1.
+    qIds(30): cipum-u6-n1-q1,cipum-u6-n1-q2,cipum-u6-n1-q3,cipum-u6-n1-q4,cipum-u6-n1-q5,cipum-u6-n1-q6,cipum-u6-n1-q7,cipum-u6-n1-q8,cipum-u6-n1-q9,cipum-u6-n1-q10,cipum-u6-n1-q11,cipum-u6-n1-q12,cipum-u6-n1-q13,cipum-u6-n1-q14,cipum-u6-n1-q15,cipum-u6-n1-q16,cipum-u6-n1-q17,cipum-u6-n1-q18,cipum-u6-n1-q19,cipum-u6-n1-q20…
+
+=== cie-pre-u-maths/unit-6/lesson-6-3.ts | stage=undefined | Vectors and Further Coordinate Geometry
+  CONCEPT cipum-u6-vec | Vectors in 2D and 3D | skill: Perform vector operations and apply scalar/vector products.
+    headings: Vector operations || Geometric applications || Vector equations of lines
+    weProblem: Find angle between a = (1,2,0) and b = (0,1,1).
+    qIds(30): cipum-u6-v1-q1,cipum-u6-v1-q2,cipum-u6-v1-q3,cipum-u6-v1-q4,cipum-u6-v1-q5,cipum-u6-v1-q6,cipum-u6-v1-q7,cipum-u6-v1-q8,cipum-u6-v1-q9,cipum-u6-v1-q10,cipum-u6-v1-q11,cipum-u6-v1-q12,cipum-u6-v1-q13,cipum-u6-v1-q14,cipum-u6-v1-q15,cipum-u6-v1-q16,cipum-u6-v1-q17,cipum-u6-v1-q18,cipum-u6-v1-q19,cipum-u6-v1-q20…
+  CONCEPT cipum-u6-coord | Further coordinate geometry | skill: Apply polar coordinates, parametric equations and loci.
+    headings: Polar coordinates || Parametric equations || Loci
+    weProblem: Convert (x,y) = (1,1) to polar.
+    qIds(30): cipum-u6-cg1-q1,cipum-u6-cg1-q2,cipum-u6-cg1-q3,cipum-u6-cg1-q4,cipum-u6-cg1-q5,cipum-u6-cg1-q6,cipum-u6-cg1-q7,cipum-u6-cg1-q8,cipum-u6-cg1-q9,cipum-u6-cg1-q10,cipum-u6-cg1-q11,cipum-u6-cg1-q12,cipum-u6-cg1-q13,cipum-u6-cg1-q14,cipum-u6-cg1-q15,cipum-u6-cg1-q16,cipum-u6-cg1-q17,cipum-u6-cg1-q18,cipum-u6-cg1-q19,cipum-u6-cg1-q20…
+
+=== cie-pre-u-maths/unit-6/lesson-6-4.ts | stage=undefined | Series, Proof and Differential Equations
+  CONCEPT cipum-u6-series | Series and sequences | skill: Sum arithmetic and geometric series and apply sigma notation.
+    headings: Arithmetic series || Geometric series || Sigma notation
+    weProblem: Sum of 1 + 2 + 4 + ... + 256 (geometric, r=2).
+    qIds(30): cipum-u6-s1-q1,cipum-u6-s1-q2,cipum-u6-s1-q3,cipum-u6-s1-q4,cipum-u6-s1-q5,cipum-u6-s1-q6,cipum-u6-s1-q7,cipum-u6-s1-q8,cipum-u6-s1-q9,cipum-u6-s1-q10,cipum-u6-s1-q11,cipum-u6-s1-q12,cipum-u6-s1-q13,cipum-u6-s1-q14,cipum-u6-s1-q15,cipum-u6-s1-q16,cipum-u6-s1-q17,cipum-u6-s1-q18,cipum-u6-s1-q19,cipum-u6-s1-q20…
+  CONCEPT cipum-u6-proof | Mathematical proof | skill: Use proof by induction, contradiction and direct methods.
+    headings: Proof by induction || Proof by contradiction || Direct proof
+    weProblem: Prove 1+2+...+n = n(n+1)/2 by induction.
+    qIds(30): cipum-u6-p1-q1,cipum-u6-p1-q2,cipum-u6-p1-q3,cipum-u6-p1-q4,cipum-u6-p1-q5,cipum-u6-p1-q6,cipum-u6-p1-q7,cipum-u6-p1-q8,cipum-u6-p1-q9,cipum-u6-p1-q10,cipum-u6-p1-q11,cipum-u6-p1-q12,cipum-u6-p1-q13,cipum-u6-p1-q14,cipum-u6-p1-q15,cipum-u6-p1-q16,cipum-u6-p1-q17,cipum-u6-p1-q18,cipum-u6-p1-q19,cipum-u6-p1-q20…
+  CONCEPT cipum-u6-de | First-order differential equations | skill: Solve separable and linear first-order differential equations.
+    headings: Separable equations || Linear equations || Applications
+    weProblem: Solve dy/dx = 2x with y(0) = 1.
+    qIds(30): cipum-u6-d1-q1,cipum-u6-d1-q2,cipum-u6-d1-q3,cipum-u6-d1-q4,cipum-u6-d1-q5,cipum-u6-d1-q6,cipum-u6-d1-q7,cipum-u6-d1-q8,cipum-u6-d1-q9,cipum-u6-d1-q10,cipum-u6-d1-q11,cipum-u6-d1-q12,cipum-u6-d1-q13,cipum-u6-d1-q14,cipum-u6-d1-q15,cipum-u6-d1-q16,cipum-u6-d1-q17,cipum-u6-d1-q18,cipum-u6-d1-q19,cipum-u6-d1-q20…
+
+=== cie-primary-maths/unit-1/lesson-1-1.ts | stage=1 | Stage 1 — Counting and Addition
+  CONCEPT cipm-u1-s1-counting | Counting and comparing numbers | skill: Count to 100 and compare numbers at Stage 1 level.
+    headings: Counting || Comparing
+    weProblem: Which is greater: 56 or 65?
+    qIds(16): cipm-u1-s1-c-q1,cipm-u1-s1-c-q2,cipm-u1-s1-c-q3,cipm-u1-s1-c-q4,cipm-u1-s1-c-q5,cipm-u1-s1-c-q6,cipm-u1-s1-c-q7,cipm-u1-s1-c-q8,cipm-u1-s1-c-q9,cipm-u1-s1-c-q10,cipm-u1-s1-c-q11,cipm-u1-s1-c-q12,cipm-u1-s1-c-q13,cipm-u1-s1-c-q14,cipm-u1-s1-c-q15,cipm-u1-s1-c-q16
+  CONCEPT cipm-u1-s1-addition | Adding within 100 | skill: Add two-digit numbers at Stage 1 level.
+    headings: Adding || Number bonds
+    weProblem: Work out $36 + 42$.
+    qIds(16): cipm-u1-s1-a-q1,cipm-u1-s1-a-q2,cipm-u1-s1-a-q3,cipm-u1-s1-a-q4,cipm-u1-s1-a-q5,cipm-u1-s1-a-q6,cipm-u1-s1-a-q7,cipm-u1-s1-a-q8,cipm-u1-s1-a-q9,cipm-u1-s1-a-q10,cipm-u1-s1-a-q11,cipm-u1-s1-a-q12,cipm-u1-s1-a-q13,cipm-u1-s1-a-q14,cipm-u1-s1-a-q15,cipm-u1-s1-a-q16
+  CONCEPT cipm-u1-s1-counting-notes | Stage 1 counting and addition — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-10.ts | stage=2 | Stage 2 — Multiplication, Division and Simple Fractions
+  CONCEPT cipm-u1-s10-mult-div-frac | Multiplication, division and fraction names | skill: Use × and ÷ facts, arrays and name halves/quarters at Stage 2 level.
+    headings: Multiplication and division || Simple fractions
+    weProblem: Share 12 biscuits equally between 3 children. How many each?
+    qIds(16): cipm-u1-mf-q1,cipm-u1-mf-q2,cipm-u1-mf-q3,cipm-u1-mf-q4,cipm-u1-mf-q5,cipm-u1-mf-q6,cipm-u1-mf-q7,cipm-u1-mf-q8,cipm-u1-mf-q9,cipm-u1-mf-q10,cipm-u1-mf-q11,cipm-u1-mf-q12,cipm-u1-mf-q13,cipm-u1-mf-q14,cipm-u1-mf-q15,cipm-u1-mf-q16
+  CONCEPT cipm-u1-mf-notes | Multiplication, division, fractions — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-11.ts | stage=3 | Stage 3 — Written Multiplication and Data Handling
+  CONCEPT cipm-u1-s11-written-data | Written multiplication and charts | skill: Multiply two-digit numbers and read bar charts at Stage 3 level.
+    headings: Column multiplication || Reading charts
+    weProblem: Calculate 34 × 6 using the column method.
+    qIds(16): cipm-u1-wd-q1,cipm-u1-wd-q2,cipm-u1-wd-q3,cipm-u1-wd-q4,cipm-u1-wd-q5,cipm-u1-wd-q6,cipm-u1-wd-q7,cipm-u1-wd-q8,cipm-u1-wd-q9,cipm-u1-wd-q10,cipm-u1-wd-q11,cipm-u1-wd-q12,cipm-u1-wd-q13,cipm-u1-wd-q14,cipm-u1-wd-q15,cipm-u1-wd-q16
+  CONCEPT cipm-u1-wd-notes | Written multiplication and charts — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-12.ts | stage=1 | Stage 1 — Doubling, Halving, Sharing and Estimating
+  CONCEPT cipm-u1-s12-double-halve | Doubling, halving, sharing and estimating | skill: Use doubling and halving facts, share objects equally and estimate quantities at Stage 1 level.
+    headings: Doubling and halving || Sharing and estimating
+    weProblem: Share 14 grapes equally between 2 children. How many each?
+    qIds(16): cipm-u1-dh-q1,cipm-u1-dh-q2,cipm-u1-dh-q3,cipm-u1-dh-q4,cipm-u1-dh-q5,cipm-u1-dh-q6,cipm-u1-dh-q7,cipm-u1-dh-q8,cipm-u1-dh-q9,cipm-u1-dh-q10,cipm-u1-dh-q11,cipm-u1-dh-q12,cipm-u1-dh-q13,cipm-u1-dh-q14,cipm-u1-dh-q15,cipm-u1-dh-q16
+  CONCEPT cipm-u1-dh-notes | Doubling and halving — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-13.ts | stage=2 | Stage 2 — Money and Time
+  CONCEPT cipm-u1-s13-money-time | Money totals, change and telling the time | skill: Add coin and note values, calculate change and read analogue clocks at Stage 2 level.
+    headings: Money || Time
+    weProblem: A pencil costs 45p. You pay with a £1 coin. What is the change? Then write the time when the long hand is on 6 and the short hand is between 3 and 4.
+    qIds(16): cipm-u1-mny-q1,cipm-u1-mny-q2,cipm-u1-mny-q3,cipm-u1-mny-q4,cipm-u1-mny-q5,cipm-u1-mny-q6,cipm-u1-mny-q7,cipm-u1-mny-q8,cipm-u1-mny-q9,cipm-u1-mny-q10,cipm-u1-mny-q11,cipm-u1-mny-q12,cipm-u1-mny-q13,cipm-u1-mny-q14,cipm-u1-mny-q15,cipm-u1-mny-q16
+  CONCEPT cipm-u1-mt-notes | Money and time — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-14.ts | stage=2 | Stage 2 — Chance and Simple Probability
+  CONCEPT cipm-u1-s14-chance | Describing chance and recording experiments | skill: Use chance language, predict outcomes and tally results of simple experiments at Stage 2 level.
+    headings: Chance language || Chance experiments
+    weProblem: You roll a dice once. Is rolling a 4 impossible, unlikely, even chance, likely or certain? Then describe rolling an even number.
+    qIds(16): cipm-u1-ch-q1,cipm-u1-ch-q2,cipm-u1-ch-q3,cipm-u1-ch-q4,cipm-u1-ch-q5,cipm-u1-ch-q6,cipm-u1-ch-q7,cipm-u1-ch-q8,cipm-u1-ch-q9,cipm-u1-ch-q10,cipm-u1-ch-q11,cipm-u1-ch-q12,cipm-u1-ch-q13,cipm-u1-ch-q14,cipm-u1-ch-q15,cipm-u1-ch-q16
+  CONCEPT cipm-u1-ch-notes | Chance — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-2.ts | stage=2 | Stage 2 — Place Value and Subtraction
+  CONCEPT cipm-u1-s2-place-value | Place value to 1000 | skill: Read and write numbers to 1000 at Stage 2 level.
+    headings: Hundreds, tens and ones || Partitioning
+    weProblem: Partition 728.
+    qIds(16): cipm-u1-s2-pv-q1,cipm-u1-s2-pv-q2,cipm-u1-s2-pv-q3,cipm-u1-s2-pv-q4,cipm-u1-s2-pv-q5,cipm-u1-s2-pv-q6,cipm-u1-s2-pv-q7,cipm-u1-s2-pv-q8,cipm-u1-s2-pv-q9,cipm-u1-s2-pv-q10,cipm-u1-s2-pv-q11,cipm-u1-s2-pv-q12,cipm-u1-s2-pv-q13,cipm-u1-s2-pv-q14,cipm-u1-s2-pv-q15,cipm-u1-s2-pv-q16
+  CONCEPT cipm-u1-s2-subtraction | Subtracting two-digit numbers | skill: Subtract with and without exchanging at Stage 2 level.
+    headings: Subtracting || Exchange
+    weProblem: Work out $63 - 28$.
+    qIds(16): cipm-u1-s2-sub-q1,cipm-u1-s2-sub-q2,cipm-u1-s2-sub-q3,cipm-u1-s2-sub-q4,cipm-u1-s2-sub-q5,cipm-u1-s2-sub-q6,cipm-u1-s2-sub-q7,cipm-u1-s2-sub-q8,cipm-u1-s2-sub-q9,cipm-u1-s2-sub-q10,cipm-u1-s2-sub-q11,cipm-u1-s2-sub-q12,cipm-u1-s2-sub-q13,cipm-u1-s2-sub-q14,cipm-u1-s2-sub-q15,cipm-u1-s2-sub-q16
+  CONCEPT cipm-u1-s2-pv-notes | Stage 2 place value — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-3.ts | stage=3 | Stage 3 — Multiplication and Fractions
+  CONCEPT cipm-u1-s3-times-tables | Times tables and multiplication | skill: Recall times tables to 12x12 and multiply at Stage 3 level.
+    headings: Times tables || Arrays and groups
+    weProblem: Work out $7 \\times 8$.
+    qIds(16): cipm-u1-s3-tt-q1,cipm-u1-s3-tt-q2,cipm-u1-s3-tt-q3,cipm-u1-s3-tt-q4,cipm-u1-s3-tt-q5,cipm-u1-s3-tt-q6,cipm-u1-s3-tt-q7,cipm-u1-s3-tt-q8,cipm-u1-s3-tt-q9,cipm-u1-s3-tt-q10,cipm-u1-s3-tt-q11,cipm-u1-s3-tt-q12,cipm-u1-s3-tt-q13,cipm-u1-s3-tt-q14,cipm-u1-s3-tt-q15,cipm-u1-s3-tt-q16
+  CONCEPT cipm-u1-s3-fractions | Simple fractions | skill: Recognise and find halves, quarters and other simple fractions.
+    headings: What is a fraction? || Halves, thirds and quarters
+    weProblem: What is $\\frac{1}{3}$ of 12?
+    qIds(16): cipm-u1-s3-fr-q1,cipm-u1-s3-fr-q2,cipm-u1-s3-fr-q3,cipm-u1-s3-fr-q4,cipm-u1-s3-fr-q5,cipm-u1-s3-fr-q6,cipm-u1-s3-fr-q7,cipm-u1-s3-fr-q8,cipm-u1-s3-fr-q9,cipm-u1-s3-fr-q10,cipm-u1-s3-fr-q11,cipm-u1-s3-fr-q12,cipm-u1-s3-fr-q13,cipm-u1-s3-fr-q14,cipm-u1-s3-fr-q15,cipm-u1-s3-fr-q16
+  CONCEPT cipm-u1-s3-tt-notes | Stage 3 times tables and fractions — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-4.ts | stage=3 | Stage 3 — Geometry, Position and Data
+  CONCEPT cipm-u1-s4-geometry | Shapes, position and simple data | skill: Identify shapes, describe position and interpret simple data at Stage 3 level.
+    headings: Shapes and symmetry || Position and data
+    weProblem: How many lines of symmetry does a square have?
+    qIds(16): cipm-u1-gp-q1,cipm-u1-gp-q2,cipm-u1-gp-q3,cipm-u1-gp-q4,cipm-u1-gp-q5,cipm-u1-gp-q6,cipm-u1-gp-q7,cipm-u1-gp-q8,cipm-u1-gp-q9,cipm-u1-gp-q10,cipm-u1-gp-q11,cipm-u1-gp-q12,cipm-u1-gp-q13,cipm-u1-gp-q14,cipm-u1-gp-q15,cipm-u1-gp-q16
+  CONCEPT cipm-u1-gp-notes | Geometry, position and data — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-5.ts | stage=2 | Stage 2 — Times Tables and Measurement
+  CONCEPT cipm-u1-s5-times-measure | Times tables and measuring amounts | skill: Use ×2, ×5 and ×10 facts and compare measurements at Stage 2 level.
+    headings: Times tables || Measuring
+    weProblem: A pencil is 14 cm long. Is it longer or shorter than a 20 cm ruler?
+    qIds(16): cipm-u1-tm-q1,cipm-u1-tm-q2,cipm-u1-tm-q3,cipm-u1-tm-q4,cipm-u1-tm-q5,cipm-u1-tm-q6,cipm-u1-tm-q7,cipm-u1-tm-q8,cipm-u1-tm-q9,cipm-u1-tm-q10,cipm-u1-tm-q11,cipm-u1-tm-q12,cipm-u1-tm-q13,cipm-u1-tm-q14,cipm-u1-tm-q15,cipm-u1-tm-q16
+  CONCEPT cipm-u1-tm-notes | Times tables and measurement — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-6.ts | stage=1 | Stage 1 — Number Bonds, Subtraction and Shapes
+  CONCEPT cipm-u1-s6-bonds-shapes | Number bonds, subtraction and naming shapes | skill: Recall bonds to 10 and 20, subtract and identify shapes at Stage 1 level.
+    headings: Number bonds and subtraction || Naming shapes
+    weProblem: What is double 6, and what is half of 14?
+    qIds(16): cipm-u1-ns-q1,cipm-u1-ns-q2,cipm-u1-ns-q3,cipm-u1-ns-q4,cipm-u1-ns-q5,cipm-u1-ns-q6,cipm-u1-ns-q7,cipm-u1-ns-q8,cipm-u1-ns-q9,cipm-u1-ns-q10,cipm-u1-ns-q11,cipm-u1-ns-q12,cipm-u1-ns-q13,cipm-u1-ns-q14,cipm-u1-ns-q15,cipm-u1-ns-q16
+  CONCEPT cipm-u1-ns-notes | Number bonds and shapes — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-7.ts | stage=1 | Stage 1 — Measures, Money and Simple Data
+  CONCEPT cipm-u1-s7-measures-data | Comparing measures, money and sorting data | skill: Compare lengths/masses/capacities, recognise coins and sort data at Stage 1 level.
+    headings: Comparing measures and money || Sorting data
+    weProblem: You have a 10p, a 5p and a 2p coin. How much money is that?
+    qIds(16): cipm-u1-md-q1,cipm-u1-md-q2,cipm-u1-md-q3,cipm-u1-md-q4,cipm-u1-md-q5,cipm-u1-md-q6,cipm-u1-md-q7,cipm-u1-md-q8,cipm-u1-md-q9,cipm-u1-md-q10,cipm-u1-md-q11,cipm-u1-md-q12,cipm-u1-md-q13,cipm-u1-md-q14,cipm-u1-md-q15,cipm-u1-md-q16
+  CONCEPT cipm-u1-md-notes | Measures, money and data — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-8.ts | stage=2 | Stage 2 — Shapes, Position and Data Displays
+  CONCEPT cipm-u1-s8-shapes-data | Shape properties, position and pictograms | skill: Describe 2D/3D shapes, describe position and interpret pictograms at Stage 2 level.
+    headings: Shape properties || Position and pictograms
+    weProblem: A pictogram shows 4 whole stars and 1 half star for pets; key = 1 star means 2 pets. How many pets?
+    qIds(16): cipm-u1-sd-q1,cipm-u1-sd-q2,cipm-u1-sd-q3,cipm-u1-sd-q4,cipm-u1-sd-q5,cipm-u1-sd-q6,cipm-u1-sd-q7,cipm-u1-sd-q8,cipm-u1-sd-q9,cipm-u1-sd-q10,cipm-u1-sd-q11,cipm-u1-sd-q12,cipm-u1-sd-q13,cipm-u1-sd-q14,cipm-u1-sd-q15,cipm-u1-sd-q16
+  CONCEPT cipm-u1-sd-notes | Shapes, position, data — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-1/lesson-1-9.ts | stage=3 | Stage 3 — Money, Time and Measures
+  CONCEPT cipm-u1-s9-money-time | Money, time and measurement | skill: Calculate with money, read analogue/digital time and measure at Stage 3 level.
+    headings: Money || Time and measures
+    weProblem: A book costs £2.50 and you pay with £5. What is the change?
+    qIds(16): cipm-u1-mt-q1,cipm-u1-mt-q2,cipm-u1-mt-q3,cipm-u1-mt-q4,cipm-u1-mt-q5,cipm-u1-mt-q6,cipm-u1-mt-q7,cipm-u1-mt-q8,cipm-u1-mt-q9,cipm-u1-mt-q10,cipm-u1-mt-q11,cipm-u1-mt-q12,cipm-u1-mt-q13,cipm-u1-mt-q14,cipm-u1-mt-q15,cipm-u1-mt-q16
+  CONCEPT cipm-u1-mt-notes | Money, time, measures — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-1.ts | stage=4 | Stage 4 — Multiplication, Division and Decimals
+  CONCEPT cipm-u2-s4-multiply-divide | Multiplying and dividing larger numbers | skill: Multiply and divide at Stage 4 level using times tables and place value.
+    headings: Multiplying || Dividing with remainders
+    weProblem: Work out $34 \\times 6$.
+    qIds(16): cipm-u2-s4-md-q1,cipm-u2-s4-md-q2,cipm-u2-s4-md-q3,cipm-u2-s4-md-q4,cipm-u2-s4-md-q5,cipm-u2-s4-md-q6,cipm-u2-s4-md-q7,cipm-u2-s4-md-q8,cipm-u2-s4-md-q9,cipm-u2-s4-md-q10,cipm-u2-s4-md-q11,cipm-u2-s4-md-q12,cipm-u2-s4-md-q13,cipm-u2-s4-md-q14,cipm-u2-s4-md-q15,cipm-u2-s4-md-q16
+  CONCEPT cipm-u2-s4-decimals | Decimals — tenths and hundredths | skill: Recognise and order decimals at Stage 4 level.
+    headings: What are decimals? || Money and decimals
+    weProblem: Write $\\frac{3}{10}$ as a decimal.
+    qIds(16): cipm-u2-s4-dec-q1,cipm-u2-s4-dec-q2,cipm-u2-s4-dec-q3,cipm-u2-s4-dec-q4,cipm-u2-s4-dec-q5,cipm-u2-s4-dec-q6,cipm-u2-s4-dec-q7,cipm-u2-s4-dec-q8,cipm-u2-s4-dec-q9,cipm-u2-s4-dec-q10,cipm-u2-s4-dec-q11,cipm-u2-s4-dec-q12,cipm-u2-s4-dec-q13,cipm-u2-s4-dec-q14,cipm-u2-s4-dec-q15,cipm-u2-s4-dec-q16
+  CONCEPT cipm-u2-s4-mult-notes | Stage 4 multiplication and decimals — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-10.ts | stage=6 | Stage 6 — Speed, Density and Capacity
+  CONCEPT cipm-u2-s10-speed-density | Speed, density and rates | skill: Apply speed = distance/time and density = mass/volume at Stage 6 level.
+    headings: Speed || Density and rates
+    weProblem: A car travels 150 km in 2 hours. What is its average speed?
+    qIds(16): cipm-u2-sd2-q1,cipm-u2-sd2-q2,cipm-u2-sd2-q3,cipm-u2-sd2-q4,cipm-u2-sd2-q5,cipm-u2-sd2-q6,cipm-u2-sd2-q7,cipm-u2-sd2-q8,cipm-u2-sd2-q9,cipm-u2-sd2-q10,cipm-u2-sd2-q11,cipm-u2-sd2-q12,cipm-u2-sd2-q13,cipm-u2-sd2-q14,cipm-u2-sd2-q15,cipm-u2-sd2-q16
+  CONCEPT cipm-u2-sd2-notes | Speed, density, rates — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-11.ts | stage=4 | Stage 4 — Number Bonds, Patterns and Estimation
+  CONCEPT cipm-u2-s11-bonds-patterns | Bonds to 100, patterns and estimating | skill: Recall bonds to 100, extend patterns and round/estimate at Stage 4 level.
+    headings: Bonds and patterns || Estimating
+    weProblem: Estimate 297 + 408, then find the exact answer.
+    qIds(16): cipm-u2-ep-q1,cipm-u2-ep-q2,cipm-u2-ep-q3,cipm-u2-ep-q4,cipm-u2-ep-q5,cipm-u2-ep-q6,cipm-u2-ep-q7,cipm-u2-ep-q8,cipm-u2-ep-q9,cipm-u2-ep-q10,cipm-u2-ep-q11,cipm-u2-ep-q12,cipm-u2-ep-q13,cipm-u2-ep-q14,cipm-u2-ep-q15,cipm-u2-ep-q16
+  CONCEPT cipm-u2-ep-notes | Bonds, patterns, estimation — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-12.ts | stage=5 | Stage 5 — Ratio, Simple Algebra and Line Graphs
+  CONCEPT cipm-u2-s12-ratio-algebra | Ratio, simple algebra and line graphs | skill: Compare quantities by ratio, solve one-step equations and interpret line graphs at Stage 5 level.
+    headings: Ratio and algebra || Line graphs
+    weProblem: Share £24 between Sam and Jo in the ratio 1:3.
+    qIds(16): cipm-u2-ra-q1,cipm-u2-ra-q2,cipm-u2-ra-q3,cipm-u2-ra-q4,cipm-u2-ra-q5,cipm-u2-ra-q6,cipm-u2-ra-q7,cipm-u2-ra-q8,cipm-u2-ra-q9,cipm-u2-ra-q10,cipm-u2-ra-q11,cipm-u2-ra-q12,cipm-u2-ra-q13,cipm-u2-ra-q14,cipm-u2-ra-q15,cipm-u2-ra-q16
+  CONCEPT cipm-u2-ra-notes | Ratio, algebra, line graphs — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-13.ts | stage=6 | Stage 6 — Equations, Angles in Polygons and Averages
+  CONCEPT cipm-u2-s13-equations-averages | Equations, polygon angles and averages | skill: Solve simple equations, use angle sums for polygons and find averages at Stage 6 level.
+    headings: Equations || Polygon angles and averages
+    weProblem: A regular pentagon — find each interior angle.
+    qIds(16): cipm-u2-eq-q1,cipm-u2-eq-q2,cipm-u2-eq-q3,cipm-u2-eq-q4,cipm-u2-eq-q5,cipm-u2-eq-q6,cipm-u2-eq-q7,cipm-u2-eq-q8,cipm-u2-eq-q9,cipm-u2-eq-q10,cipm-u2-eq-q11,cipm-u2-eq-q12,cipm-u2-eq-q13,cipm-u2-eq-q14,cipm-u2-eq-q15,cipm-u2-eq-q16
+  CONCEPT cipm-u2-eq-notes | Equations, polygons, averages — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-14.ts | stage=2 | Stage 2 — Rounding, Halves and Turns
+  CONCEPT cipm-u2-s14-round-turn | Rounding, halves and turns | skill: Round two-digit numbers, find halves of shapes/numbers and identify turns at Stage 2 level.
+    headings: Rounding and halves || Turns
+    weProblem: Round 68 to the nearest 10. Then find half of 68.
+    qIds(16): cipm-u2-rt-q1,cipm-u2-rt-q2,cipm-u2-rt-q3,cipm-u2-rt-q4,cipm-u2-rt-q5,cipm-u2-rt-q6,cipm-u2-rt-q7,cipm-u2-rt-q8,cipm-u2-rt-q9,cipm-u2-rt-q10,cipm-u2-rt-q11,cipm-u2-rt-q12,cipm-u2-rt-q13,cipm-u2-rt-q14,cipm-u2-rt-q15,cipm-u2-rt-q16
+  CONCEPT cipm-u2-rt-notes | Rounding and turns — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-15.ts | stage=3 | Stage 3 — Complements, Three-Digit Numbers and Time
+  CONCEPT cipm-u2-s15-complement-time | Complements, three-digit numbers and time | skill: Find complements to 100, partition and calculate with three-digit numbers and time intervals at Stage 3 level.
+    headings: Complements and three-digit numbers || Time intervals
+    weProblem: Find the complement of 63 and partition 472.
+    qIds(16): cipm-u2-ct-q1,cipm-u2-ct-q2,cipm-u2-ct-q3,cipm-u2-ct-q4,cipm-u2-ct-q5,cipm-u2-ct-q6,cipm-u2-ct-q7,cipm-u2-ct-q8,cipm-u2-ct-q9,cipm-u2-ct-q10,cipm-u2-ct-q11,cipm-u2-ct-q12,cipm-u2-ct-q13,cipm-u2-ct-q14,cipm-u2-ct-q15,cipm-u2-ct-q16
+  CONCEPT cipm-u2-ct-notes | Complements and time — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-16.ts | stage=4 | Stage 4 — Decimals, Negatives and Angles
+  CONCEPT cipm-u2-s16-decimal-angle | Decimals, negatives and angles in degrees | skill: Read/write decimals to two places, use negative numbers and measure angles at Stage 4 level.
+    headings: Decimals and negatives || Angles in degrees
+    weProblem: Write 7/10 as a decimal and name the angle type for 120°.
+    qIds(16): cipm-u2-da-q1,cipm-u2-da-q2,cipm-u2-da-q3,cipm-u2-da-q4,cipm-u2-da-q5,cipm-u2-da-q6,cipm-u2-da-q7,cipm-u2-da-q8,cipm-u2-da-q9,cipm-u2-da-q10,cipm-u2-da-q11,cipm-u2-da-q12,cipm-u2-da-q13,cipm-u2-da-q14,cipm-u2-da-q15,cipm-u2-da-q16
+  CONCEPT cipm-u2-da-notes | Decimals and angles — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-17.ts | stage=5 | Stage 5 — Coordinates, Large Numbers and Fractions of Quantities
+  CONCEPT cipm-u2-s17-coord-fraction | Coordinates, large numbers and fractions of quantities | skill: Read and plot first-quadrant coordinates, handle large numbers and find fractions of amounts at Stage 5 level.
+    headings: Coordinates and large numbers || Fractions of quantities
+    weProblem: Plot (4, 3) and find 3/5 of 45.
+    qIds(16): cipm-u2-cf-q1,cipm-u2-cf-q2,cipm-u2-cf-q3,cipm-u2-cf-q4,cipm-u2-cf-q5,cipm-u2-cf-q6,cipm-u2-cf-q7,cipm-u2-cf-q8,cipm-u2-cf-q9,cipm-u2-cf-q10,cipm-u2-cf-q11,cipm-u2-cf-q12,cipm-u2-cf-q13,cipm-u2-cf-q14,cipm-u2-cf-q15,cipm-u2-cf-q16
+  CONCEPT cipm-u2-cf-notes | Coordinates and fractions — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-18.ts | stage=6 | Stage 6 — Prime Numbers, Percentages and Transformations
+  CONCEPT cipm-u2-s18-prime-percent | Prime numbers, percentages and transformations | skill: Identify prime numbers, find percentages of quantities and describe grid transformations at Stage 6 level.
+    headings: Primes and percentages || Transformations
+    weProblem: Is 91 prime? Find 15% of 80.
+    qIds(16): cipm-u2-pp-q1,cipm-u2-pp-q2,cipm-u2-pp-q3,cipm-u2-pp-q4,cipm-u2-pp-q5,cipm-u2-pp-q6,cipm-u2-pp-q7,cipm-u2-pp-q8,cipm-u2-pp-q9,cipm-u2-pp-q10,cipm-u2-pp-q11,cipm-u2-pp-q12,cipm-u2-pp-q13,cipm-u2-pp-q14,cipm-u2-pp-q15,cipm-u2-pp-q16
+  CONCEPT cipm-u2-pp-notes | Primes and transformations — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-19.ts | stage=4 | Stage 4 — Probability and Chance
+  CONCEPT cipm-u2-s19-probability | Probability as fractions and experiments | skill: Calculate theoretical probability, list sample spaces and compare with experimental results at Stage 4 level.
+    headings: Theoretical probability || Experimental probability
+    weProblem: A bag contains 4 green, 3 yellow and 3 red beads. Find P(green) and P(not red).
+    qIds(16): cipm-u2-pr2-q1,cipm-u2-pr2-q2,cipm-u2-pr2-q3,cipm-u2-pr2-q4,cipm-u2-pr2-q5,cipm-u2-pr2-q6,cipm-u2-pr2-q7,cipm-u2-pr2-q8,cipm-u2-pr2-q9,cipm-u2-pr2-q10,cipm-u2-pr2-q11,cipm-u2-pr2-q12,cipm-u2-pr2-q13,cipm-u2-pr2-q14,cipm-u2-pr2-q15,cipm-u2-pr2-q16
+  CONCEPT cipm-u2-pr2-notes | Probability — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-2.ts | stage=5 | Stage 5 — Fractions, Decimals and Percentages
+  CONCEPT cipm-u2-s5-convert | Fractions, decimals and percentages | skill: Convert between fractions, decimals and percentages at Stage 5 level.
+    headings: Converting || Percentages of amounts
+    weProblem: Write $\\frac{3}{5}$ as a percentage.
+    qIds(16): cipm-u2-s5-conv-q1,cipm-u2-s5-conv-q2,cipm-u2-s5-conv-q3,cipm-u2-s5-conv-q4,cipm-u2-s5-conv-q5,cipm-u2-s5-conv-q6,cipm-u2-s5-conv-q7,cipm-u2-s5-conv-q8,cipm-u2-s5-conv-q9,cipm-u2-s5-conv-q10,cipm-u2-s5-conv-q11,cipm-u2-s5-conv-q12,cipm-u2-s5-conv-q13,cipm-u2-s5-conv-q14,cipm-u2-s5-conv-q15,cipm-u2-s5-conv-q16
+  CONCEPT cipm-u2-s5-statistics | Mean and simple statistics | skill: Find the mean and read simple data at Stage 5 level.
+    headings: What is the mean? || Reading data
+    weProblem: Find the mean of 6, 8, 10, 12.
+    qIds(16): cipm-u2-s5-stat-q1,cipm-u2-s5-stat-q2,cipm-u2-s5-stat-q3,cipm-u2-s5-stat-q4,cipm-u2-s5-stat-q5,cipm-u2-s5-stat-q6,cipm-u2-s5-stat-q7,cipm-u2-s5-stat-q8,cipm-u2-s5-stat-q9,cipm-u2-s5-stat-q10,cipm-u2-s5-stat-q11,cipm-u2-s5-stat-q12,cipm-u2-s5-stat-q13,cipm-u2-s5-stat-q14,cipm-u2-s5-stat-q15,cipm-u2-s5-stat-q16
+  CONCEPT cipm-u2-s5-fdp-notes | Stage 5 fractions, decimals, percentages — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-20.ts | stage=6 | Stage 6 — Probability and Averages
+  CONCEPT cipm-u2-s20-prob-stats | Probability predictions and data averages | skill: Use probability to predict frequencies and calculate all three averages at Stage 6 level.
+    headings: Expected frequency || Averages
+    weProblem: Data: 4, 7, 7, 9, 12, 15. Find mean, median, mode and range. Then: P(even) on a dice = 1/2 — expected even results in 100 rolls?
+    qIds(16): cipm-u2-pa-q1,cipm-u2-pa-q2,cipm-u2-pa-q3,cipm-u2-pa-q4,cipm-u2-pa-q5,cipm-u2-pa-q6,cipm-u2-pa-q7,cipm-u2-pa-q8,cipm-u2-pa-q9,cipm-u2-pa-q10,cipm-u2-pa-q11,cipm-u2-pa-q12,cipm-u2-pa-q13,cipm-u2-pa-q14,cipm-u2-pa-q15,cipm-u2-pa-q16
+  CONCEPT cipm-u2-pa-notes | Probability and averages — notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-3.ts | stage=6 | Stage 6 — Ratio, Algebra and Geometry
+  CONCEPT cipm-u2-s6-ratio-algebra | Ratio and simple algebra | skill: Use simple ratios and write expressions at Stage 6 level.
+    headings: Ratio || Algebra
+    weProblem: Share $\\$20$ in the ratio $1:3$.
+    qIds(16): cipm-u2-s6-ra-q1,cipm-u2-s6-ra-q2,cipm-u2-s6-ra-q3,cipm-u2-s6-ra-q4,cipm-u2-s6-ra-q5,cipm-u2-s6-ra-q6,cipm-u2-s6-ra-q7,cipm-u2-s6-ra-q8,cipm-u2-s6-ra-q9,cipm-u2-s6-ra-q10,cipm-u2-s6-ra-q11,cipm-u2-s6-ra-q12,cipm-u2-s6-ra-q13,cipm-u2-s6-ra-q14,cipm-u2-s6-ra-q15,cipm-u2-s6-ra-q16
+  CONCEPT cipm-u2-s6-geometry | Perimeter, area and symmetry | skill: Find perimeter and area and identify symmetry at Stage 6 level.
+    headings: Perimeter || Area and symmetry
+    weProblem: Find the area of a rectangle 8 cm by 5 cm.
+    qIds(16): cipm-u2-s6-geo-q1,cipm-u2-s6-geo-q2,cipm-u2-s6-geo-q3,cipm-u2-s6-geo-q4,cipm-u2-s6-geo-q5,cipm-u2-s6-geo-q6,cipm-u2-s6-geo-q7,cipm-u2-s6-geo-q8,cipm-u2-s6-geo-q9,cipm-u2-s6-geo-q10,cipm-u2-s6-geo-q11,cipm-u2-s6-geo-q12,cipm-u2-s6-geo-q13,cipm-u2-s6-geo-q14,cipm-u2-s6-geo-q15,cipm-u2-s6-geo-q16
+  CONCEPT cipm-u2-s6-ratio-notes | Stage 6 ratio and algebra — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-4.ts | stage=6 | Stage 6 — Position, Direction and Handling Data
+  CONCEPT cipm-u2-s4-position | Position, direction and data at Stage 6 | skill: Use coordinates and transformations; interpret data displays.
+    headings: Coordinates and transformations || Handling data
+    weProblem: Find the mean of 12, 18, 15, 21.
+    qIds(16): cipm-u2-pd-q1,cipm-u2-pd-q2,cipm-u2-pd-q3,cipm-u2-pd-q4,cipm-u2-pd-q5,cipm-u2-pd-q6,cipm-u2-pd-q7,cipm-u2-pd-q8,cipm-u2-pd-q9,cipm-u2-pd-q10,cipm-u2-pd-q11,cipm-u2-pd-q12,cipm-u2-pd-q13,cipm-u2-pd-q14,cipm-u2-pd-q15,cipm-u2-pd-q16
+  CONCEPT cipm-u2-pd-notes | Position, direction and data — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-5.ts | stage=5 | Stage 5 — Algebra, Measures and Data
+  CONCEPT cipm-u2-s5-algebra-data | Formulae, measures and averages | skill: Substitute into formulae, find perimeter/area and compute mean/median at Stage 5 level.
+    headings: Formulae and measures || Averages
+    weProblem: Find the mean of 4, 7, 9, 10.
+    qIds(16): cipm-u2-am-q1,cipm-u2-am-q2,cipm-u2-am-q3,cipm-u2-am-q4,cipm-u2-am-q5,cipm-u2-am-q6,cipm-u2-am-q7,cipm-u2-am-q8,cipm-u2-am-q9,cipm-u2-am-q10,cipm-u2-am-q11,cipm-u2-am-q12,cipm-u2-am-q13,cipm-u2-am-q14,cipm-u2-am-q15,cipm-u2-am-q16
+  CONCEPT cipm-u2-am-notes | Algebra, measures and data — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-6.ts | stage=4 | Stage 4 — Perimeter, Area, Time and Data
+  CONCEPT cipm-u2-s6-measure-data | Perimeter, area, time and charts | skill: Calculate perimeter/area, tell time and interpret charts at Stage 4 level.
+    headings: Perimeter and area || Time and data
+    weProblem: A rectangle is 5 cm by 3 cm. Find its perimeter and area.
+    qIds(16): cipm-u2-me-q1,cipm-u2-me-q2,cipm-u2-me-q3,cipm-u2-me-q4,cipm-u2-me-q5,cipm-u2-me-q6,cipm-u2-me-q7,cipm-u2-me-q8,cipm-u2-me-q9,cipm-u2-me-q10,cipm-u2-me-q11,cipm-u2-me-q12,cipm-u2-me-q13,cipm-u2-me-q14,cipm-u2-me-q15,cipm-u2-me-q16
+  CONCEPT cipm-u2-me-notes | Measures and data — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-7.ts | stage=5 | Stage 5 — Probability and Equivalent Fractions
+  CONCEPT cipm-u2-s7-probability | Simple probability and equivalent fractions | skill: Calculate basic probabilities and convert between fractions, decimals and percentages.
+    headings: Probability || Equivalent fractions, decimals and percentages
+    weProblem: A bag has 3 red and 7 blue counters. What is P(red)?
+    qIds(16): cipm-u2-pr-q1,cipm-u2-pr-q2,cipm-u2-pr-q3,cipm-u2-pr-q4,cipm-u2-pr-q5,cipm-u2-pr-q6,cipm-u2-pr-q7,cipm-u2-pr-q8,cipm-u2-pr-q9,cipm-u2-pr-q10,cipm-u2-pr-q11,cipm-u2-pr-q12,cipm-u2-pr-q13,cipm-u2-pr-q14,cipm-u2-pr-q15,cipm-u2-pr-q16
+  CONCEPT cipm-u2-pr-notes | Probability and fractions — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-8.ts | stage=4 | Stage 4 — Fractions, Decimals and Angles
+  CONCEPT cipm-u2-s8-fractions-angles | Fractions, decimals and angles | skill: Compare/order fractions and decimals and classify angles at Stage 4 level.
+    headings: Fractions and decimals || Angles
+    weProblem: Classify a 120° angle.
+    qIds(16): cipm-u2-fa-q1,cipm-u2-fa-q2,cipm-u2-fa-q3,cipm-u2-fa-q4,cipm-u2-fa-q5,cipm-u2-fa-q6,cipm-u2-fa-q7,cipm-u2-fa-q8,cipm-u2-fa-q9,cipm-u2-fa-q10,cipm-u2-fa-q11,cipm-u2-fa-q12,cipm-u2-fa-q13,cipm-u2-fa-q14,cipm-u2-fa-q15,cipm-u2-fa-q16
+  CONCEPT cipm-u2-fa-notes | Fractions, decimals, angles — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 
+
+=== cie-primary-maths/unit-2/lesson-2-9.ts | stage=5 | Stage 5 — Angles, Area and Volume
+  CONCEPT cipm-u2-s9-angles-measures | Angles, areas and volumes | skill: Use angle facts, find areas and volumes at Stage 5 level.
+    headings: Angle facts || Area and volume
+    weProblem: A triangle has angles 50° and 60°. Find the third angle.
+    qIds(16): cipm-u2-av-q1,cipm-u2-av-q2,cipm-u2-av-q3,cipm-u2-av-q4,cipm-u2-av-q5,cipm-u2-av-q6,cipm-u2-av-q7,cipm-u2-av-q8,cipm-u2-av-q9,cipm-u2-av-q10,cipm-u2-av-q11,cipm-u2-av-q12,cipm-u2-av-q13,cipm-u2-av-q14,cipm-u2-av-q15,cipm-u2-av-q16
+  CONCEPT cipm-u2-av-notes | Angles, area, volume — revision notes | skill: undefined
+    headings: 
+    weProblem: (none)
+    qIds(0): 

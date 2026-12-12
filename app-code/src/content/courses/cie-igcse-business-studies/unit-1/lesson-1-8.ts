@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables, processFigure } from "../figures.ts";
 
 export const lesson258: Lesson = {
   id: "cieibs-u1-lesson-1-8",
@@ -34,10 +35,50 @@ export const lesson258: Lesson = {
           {
             heading: "HR functions",
             body: "Recruitment: attract/select candidates. Training: develop skills. Appraisal: evaluate performance. Discipline: manage conduct. Remuneration: pay/benefits. Motivation: encourage performance.",
+            figure: processFigure(
+              [
+                { title: "Recruit", subtitle: "attract & select" },
+                { title: "Train", subtitle: "develop skills" },
+                { title: "Appraise", subtitle: "evaluate performance" },
+                { title: "Reward", subtitle: "pay, motivate, retain" },
+              ],
+              { caption: "The HR cycle — from hiring to rewarding." },
+            ),
           },
           {
             heading: "Motivation theories",
             body: "Maslow: hierarchy of needs (physiological→safety→social→esteem→self-actualisation). Herzberg: hygiene factors (pay, conditions) prevent dissatisfaction; motivators (achievement, recognition) create satisfaction.",
+            figure: compareTables(
+              {
+                title: "Maslow — needs in order",
+                columns: ["Level", "Need"],
+                rows: [
+                  ["1", "Physiological — food, shelter"],
+                  ["2", "Safety — security, stability"],
+                  ["3", "Social — belonging, friendship"],
+                  ["4", "Esteem — respect, recognition"],
+                  ["5", "Self-actualisation — reaching potential"],
+                ],
+              },
+              {
+                title: "Herzberg — two factors",
+                columns: ["Type", "Examples"],
+                rows: [
+                  [
+                    "Hygiene (prevent dissatisfaction)",
+                    "Pay, conditions, job security",
+                  ],
+                  [
+                    "Motivators (create satisfaction)",
+                    "Achievement, recognition, growth",
+                  ],
+                ],
+              },
+              {
+                caption:
+                  "Maslow = climb the pyramid; Herzberg = fix basics, then motivate.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -53,6 +94,28 @@ export const lesson258: Lesson = {
             "An employee is paid well but feels unappreciated. What motivates them?",
           solution:
             "Herzberg: pay is hygiene factor (prevents dissatisfaction). Recognition/achievement are motivators — need praise, challenging work, growth opportunities.",
+          figure: compareTables(
+            {
+              title: "Hygiene — already satisfied",
+              columns: ["Factor", "Status"],
+              rows: [
+                ["Pay", "Good — no complaint"],
+                ["Conditions", "Fine"],
+              ],
+            },
+            {
+              title: "Motivators — missing",
+              columns: ["Factor", "Status"],
+              rows: [
+                ["Recognition", "Absent — feels unappreciated"],
+                ["Achievement", "No stretch goals"],
+              ],
+            },
+            {
+              caption:
+                "Pay removes dissatisfaction; only motivators create satisfaction.",
+            },
+          ),
         },
       },
       questions: [
@@ -674,6 +737,79 @@ export const lesson258: Lesson = {
               },
             ],
             finalAnswer: "HR functions and motivation theories.",
+          },
+        },
+        {
+          id: "cieibs-u1-hr-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "A retail chain must fill 30 seasonal cashier posts in six weeks. Its current staff are fully booked; last year's seasonal hires performed well. Using the figure, recommend internal or external recruitment and justify.",
+          response: { type: "open" },
+          figure: compareTables(
+            {
+              title: "Internal recruitment",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["Source", "Existing staff"],
+                ["Speed", "Fast — known people"],
+                ["Fit here?", "Poor — staff fully booked"],
+              ],
+            },
+            {
+              title: "External recruitment",
+              columns: ["Aspect", "Position"],
+              rows: [
+                ["Source", "Job ads, agencies"],
+                ["Speed", "Slower — advertise, select"],
+                ["Fit here?", "Good — brings new people"],
+              ],
+            },
+            { caption: "Promote from within or recruit outside." },
+          ),
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Internal recruitment",
+                statement: "Filling posts from existing staff.",
+              },
+              {
+                kind: "definition",
+                name: "External recruitment",
+                statement: "Hiring from outside the business.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Internal recruitment is impossible here — the current staff are fully booked, so there is no spare capacity to promote.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "External recruitment is needed: job adverts and agencies can reach the large numbers required for 30 posts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Six weeks is tight but feasible externally if advertising starts immediately; seasonal roles suit temporary contracts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Last year's successful seasonal hires show external recruitment works for this chain — repeat the approach with early induction training.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "External recruitment — internal pool is exhausted; advertise immediately for 30 temporary cashiers.",
+            commonErrors: [
+              "Recommending internal recruitment without checking capacity.",
+            ],
           },
         },
       ],

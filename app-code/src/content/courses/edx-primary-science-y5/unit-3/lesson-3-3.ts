@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, moonPhasesFigure, soundFigure } from "../figures.ts";
 
 export const lesson313: Lesson = {
   id: "edps5-u3-lesson-3-3",
@@ -22,10 +23,12 @@ export const lesson313: Lesson = {
           {
             heading: "Light sources",
             body: "**Luminous** objects make own light (sun, stars, fire, bulbs). Non-luminous objects reflect light (moon, planets, most things). Light travels in straight lines at ~300,000 km/s — fastest known.",
+            figure: moonPhasesFigure({ caption: "Light sources" }),
           },
           {
             heading: "Shadows",
             body: "**Umbra** = total shadow (no light); **penumbra** = partial shadow (some light). Shadow size depends on light source size and distance. Eclipses: **solar** = moon blocks sun; **lunar** = Earth's shadow on moon.",
+            figure: moonPhasesFigure({ caption: "Shadows" }),
           },
         ],
         keyFormulas: [
@@ -37,6 +40,7 @@ export const lesson313: Lesson = {
           problem: "Why is the moon not luminous?",
           solution:
             "It only reflects sunlight — doesn't produce its own light.",
+          figure: moonPhasesFigure({ caption: "Why is the moon not luminous?" }),
         },
       },
       questions: [
@@ -173,10 +177,12 @@ export const lesson313: Lesson = {
           {
             heading: "Sound production",
             body: "Sound = **vibrations** travelling through medium (air/water/solid). Pitch = frequency (high/low); volume = amplitude (loud/quiet). Sound can't travel through vacuum.",
+            figure: soundFigure({ caption: "Sound production" }),
           },
           {
             heading: "Hearing",
             body: "Ear: **outer ear** (collects), **middle ear** (ossicles amplify), **inner ear** (cochlea converts to nerve signals). **Echolocation** = animals (bats, dolphins) using echoes to navigate.",
+            figure: soundFigure({ caption: "Hearing" }),
           },
         ],
         keyFormulas: [
@@ -187,6 +193,7 @@ export const lesson313: Lesson = {
         workedExample: {
           problem: "Why can't we hear sound in space?",
           solution: "Space is vacuum — no medium for vibrations to travel.",
+          figure: soundFigure({ caption: "Why can't we hear sound in space?" }),
         },
       },
       questions: [
@@ -305,6 +312,42 @@ export const lesson313: Lesson = {
             finalAnswer:
               "Drum vibrates → vibrations travel through air as sound waves → ear detects and converts to nerve signals",
             commonErrors: ["Incomplete journey."],
+          },
+        },
+        {
+          id: "edps5-u3-so-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Light, Sound and Earth Space — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

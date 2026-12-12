@@ -359,12 +359,14 @@ export const lesson55: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Internal: within the firm (bulk buying, specialisation).",
+                reasoning:
+                  "Internal: within the firm (bulk buying, specialisation).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "External: industry-wide (labour pool, infrastructure).",
+                reasoning:
+                  "External: industry-wide (labour pool, infrastructure).",
                 marks: 1,
                 markCode: "M",
               },
@@ -421,12 +423,14 @@ export const lesson55: Lesson = {
             ],
             steps: [
               {
-                reasoning: "External economies (labour pool, suppliers, infrastructure) lower costs.",
+                reasoning:
+                  "External economies (labour pool, suppliers, infrastructure) lower costs.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Lower costs attract more firms → reinforcing cluster.",
+                reasoning:
+                  "Lower costs attract more firms → reinforcing cluster.",
                 marks: 1,
                 markCode: "M",
               },
@@ -488,13 +492,19 @@ export const lesson55: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Economies of scale can lower LRAC for larger firms.",
+                reasoning:
+                  "Economies of scale can lower LRAC for larger firms.",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Beyond MES, diseconomies may raise costs.", marks: 1, markCode: "M" },
               {
-                reasoning: "X-inefficiency: large firms may lack competitive pressure.",
+                reasoning: "Beyond MES, diseconomies may raise costs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "X-inefficiency: large firms may lack competitive pressure.",
                 marks: 1,
                 markCode: "A",
               },
@@ -852,7 +862,8 @@ export const lesson55: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Examples: economies of scale, patents, brand loyalty.",
+                reasoning:
+                  "Examples: economies of scale, patents, brand loyalty.",
                 marks: 1,
                 markCode: "A",
               },
@@ -976,12 +987,14 @@ export const lesson55: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Benefits: economies of scale, R&D capacity, global competitiveness.",
+                reasoning:
+                  "Benefits: economies of scale, R&D capacity, global competitiveness.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Costs: higher prices, reduced choice, X-inefficiency.",
+                reasoning:
+                  "Costs: higher prices, reduced choice, X-inefficiency.",
                 marks: 1,
                 markCode: "M",
               },
@@ -990,7 +1003,11 @@ export const lesson55: Lesson = {
                 marks: 1,
                 markCode: "A",
               },
-              { reasoning: "Regulation/remedies may be needed.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Regulation/remedies may be needed.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
             finalAnswer:

@@ -75,6 +75,21 @@ export const lesson51: Lesson = {
           problem: "Classify $\\sqrt{50}$ as rational or irrational.",
           solution:
             "$\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}$. Since $\\sqrt{2}$ is irrational, $5\\sqrt{2}$ is irrational.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Classification examples",
+                columns: ["Number", "Simplifies to", "Type"],
+                rows: [
+                  ["$\\sqrt{50}$", "$5\\sqrt{2}$", "Irrational"],
+                  ["$\\sqrt{49}$", "$7$", "Rational"],
+                  ["$0.\\overline{18}$", "$\\frac{2}{11}$", "Rational"],
+                ],
+              },
+            ],
+            caption: "Simplify first, then apply the rational test.",
+          },
         },
       },
       questions: [
@@ -266,6 +281,117 @@ export const lesson51: Lesson = {
             commonErrors: ["Thinking irrational + irrational = rational."],
           },
         },
+        {
+          id: "m8-u5-classify-numbers-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows four numbers. How many of them are irrational?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Classify each number",
+                columns: ["Number", "Why"],
+                rows: [
+                  ["$\\sqrt{9}$", "$= 3$, an integer"],
+                  ["$\\sqrt{11}$", "11 is not a perfect square"],
+                  ["$0.414141\\ldots$", "repeating decimal"],
+                  ["$\\sqrt{50}$", "$= 5\\sqrt{2}$"],
+                ],
+              },
+            ],
+            caption: "Rational: integers, fractions, terminating or repeating decimals.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Number of irrational numbers", answer: 2 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Irrational number",
+                statement:
+                  "Cannot be written as a fraction; its decimal never terminates or repeats.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sqrt{9} = 3$ is rational; $0.414141\\ldots$ repeats so it is rational. $\\sqrt{11}$ and $\\sqrt{50} = 5\\sqrt{2}$ are irrational.",
+                working: "\\sqrt{11},\\ \\sqrt{50}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Count the irrationals.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$2$",
+            commonErrors: [
+              "Counting the repeating decimal $0.414141\\ldots$ as irrational.",
+              "Thinking every square root is irrational, including $\\sqrt{9}$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u5-classify-numbers-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows four expressions. Which one is rational?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Which is rational?",
+                columns: ["Expression", "Simplifies to"],
+                rows: [
+                  ["$\\sqrt{50}$", "$5\\sqrt{2}$"],
+                  ["$\\sqrt{48}$", "$4\\sqrt{3}$"],
+                  ["$\\sqrt{2} \\times \\sqrt{8}$", "$\\sqrt{16} = 4$"],
+                  ["$0.123456789\\ldots$", "never repeats"],
+                ],
+              },
+            ],
+            caption: "Simplify each expression before deciding.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\sqrt{50}$" },
+              { id: "b", text: "$\\sqrt{48}$" },
+              { id: "c", text: "$\\sqrt{2} \\times \\sqrt{8}$" },
+              { id: "d", text: "$0.123456789\\ldots$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Rational number",
+                statement: "A number expressible as $\\frac{a}{b}$ with integers $a, b$, $b \\ne 0$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sqrt{2} \\times \\sqrt{8} = \\sqrt{16} = 4$, an integer, so it is rational. The others simplify to irrationals: $\\sqrt{50} = 5\\sqrt{2}$, $\\sqrt{48} = 4\\sqrt{3}$, and $0.123456789\\ldots$ never repeats.",
+                working: "\\sqrt{16} = 4",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $\\sqrt{2} \\times \\sqrt{8}$",
+            commonErrors: [
+              "Choosing $\\sqrt{48}$ because it 'looks like a fraction'.",
+              "Thinking a product of irrationals is always irrational; $\\sqrt{2}\\times\\sqrt{8}$ simplifies to $4$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -301,6 +427,22 @@ export const lesson51: Lesson = {
           problem: "Approximate $\\sqrt{50}$ to the nearest tenth.",
           solution:
             "$49 < 50 < 64$, so $7 < \\sqrt{50} < 8$. Try $7.07^2 = 49.98$ (close), $7.08^2 = 50.13$. So $\\sqrt{50} \\approx 7.07$ or $7.1$ to nearest tenth.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Bounding $\\sqrt{50}$",
+                columns: ["Candidate", "Square", "Compared to $50$"],
+                rows: [
+                  ["$7.0$", "$49.00$", "too low"],
+                  ["$7.07$", "$49.98$", "just below"],
+                  ["$7.08$", "$50.13$", "just above"],
+                  ["$7.1$", "$50.41$", "too high"],
+                ],
+              },
+            ],
+            caption: "$49 < 50 < 64$ gives $7 < \\sqrt{50} < 8$.",
+          },
         },
       },
       questions: [
@@ -503,6 +645,116 @@ export const lesson51: Lesson = {
             commonErrors: ["In (d), not comparing distances."],
           },
         },
+        {
+          id: "m8-u5-approximating-irrationals-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the squares of two candidate approximations for $\\sqrt{65}$. To the nearest tenth, what is $\\sqrt{65}$ approximately?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Candidates for $\\sqrt{65}$",
+                columns: ["Candidate", "Square", "Distance from $65$"],
+                rows: [
+                  ["$8.0$", "$64.00$", "$1.00$"],
+                  ["$8.1$", "$65.61$", "$0.61$"],
+                ],
+              },
+            ],
+            caption: "Choose the candidate whose square is closer to $65$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$\\sqrt{65}$ to nearest tenth", answer: 8.1 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Refining approximations",
+                statement:
+                  "Test squares of candidates and choose the closest.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$8.1^2 = 65.61$ is closer to $65$ than $8.0^2 = 64.00$ (distances $0.61$ vs $1.00$).",
+                working: "0.61 < 1.00",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the approximation.",
+                working: "8.1",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\sqrt{65} \\approx 8.1$",
+            commonErrors: [
+              "Choosing $8.0$ because $64$ is 'nicer' than $65.61$.",
+              "Rounding to the wrong tenth.",
+            ],
+          },
+        },
+        {
+          id: "m8-u5-approximating-irrationals-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table gives approximate values of four numbers. Which is the greatest?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Approximate values",
+                columns: ["Number", "Approximation"],
+                rows: [
+                  ["$\\sqrt{5}$", "$2.24$"],
+                  ["$\\sqrt{8}$", "$2.83$"],
+                  ["$\\pi$", "$3.14$"],
+                  ["$\\sqrt{10}$", "$3.16$"],
+                ],
+              },
+            ],
+            caption: "Compare the approximations, not the radicands.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\sqrt{8}$" },
+              { id: "b", text: "$\\pi$" },
+              { id: "c", text: "$\\sqrt{10}$" },
+              { id: "d", text: "$\\sqrt{5}$" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Ordering on the number line",
+                statement:
+                  "Compare approximate values; the larger approximation is the greater number.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sqrt{10} \\approx 3.16$ is larger than $\\pi \\approx 3.14$ and all the others.",
+                working: "3.16 > 3.14 > 2.83 > 2.24",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** $\\sqrt{10}$",
+            commonErrors: [
+              "Choosing $\\pi$ because it is 'famous', or $\\sqrt{8}$ because 8 is the largest radicand.",
+              "Comparing radicands: $10 > 8$ is true here, but the method fails in general.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -534,6 +786,25 @@ export const lesson51: Lesson = {
           problem: "Which is greater: $\\sqrt{10}$ or $\\pi$?",
           solution:
             "$\\sqrt{10} \\approx 3.162$, $\\pi \\approx 3.142$. Since $3.162 > 3.142$, $\\sqrt{10} > \\pi$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [2.5, 4], y: [-1, 1] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "point", at: [3.14, 0], label: "π ≈ 3.142" },
+              { t: "point", at: [3.16, 0], label: "√10 ≈ 3.162" },
+              {
+                t: "segment",
+                from: [3.14, 0],
+                to: [3.16, 0],
+                dashed: true,
+              },
+              { t: "label", at: [2.6, -0.6], text: "number line" },
+            ],
+            caption:
+              "$\\sqrt{10}$ sits just to the right of $\\pi$ on the number line.",
+          },
         },
       },
       questions: [
@@ -727,6 +998,115 @@ export const lesson51: Lesson = {
             finalAnswer:
               "(a) $\\sqrt{15}$ (b) $2\\sqrt{3} \\approx 3.46$ (c) $-\\sqrt{10} < -3 < 0 < \\sqrt{5}$ (d) $5$",
             commonErrors: ["In (d), not comparing distances."],
+          },
+        },
+        {
+          id: "m8-u5-number-line-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows the positions of $\\sqrt{2}$ and $\\sqrt{8}$ on a number line. Find the distance between them, to two decimal places.",
+          figure: {
+            kind: "geometry",
+            view: { x: [0.5, 3.5], y: [-1, 1] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "point", at: [1.41, 0], label: "√2 ≈ 1.414" },
+              { t: "point", at: [2.83, 0], label: "√8 ≈ 2.828" },
+              {
+                t: "segment",
+                from: [1.41, 0],
+                to: [2.83, 0],
+                dashed: true,
+              },
+              { t: "label", at: [2.1, 0.6], text: "distance = ?" },
+            ],
+            caption: "Distance $= |a - b|$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Distance", answer: 1.41, unit: "units" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Distance on the number line",
+                statement: "Distance $= |a - b|$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Subtract the approximations: $2.828 - 1.414$ (or use $\\sqrt{8} - \\sqrt{2} = 2\\sqrt{2} - \\sqrt{2} = \\sqrt{2}$).",
+                working: "2.828 - 1.414",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "1.414 \\approx 1.41",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\approx 1.41$ units",
+            commonErrors: [
+              "Adding the values instead of subtracting.",
+              "Answering $1.41$ without recognizing it equals $\\sqrt{2}$; either is acceptable.",
+            ],
+          },
+        },
+        {
+          id: "m8-u5-number-line-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The figure shows four points plotted on a number line. Which point represents the greatest number?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3, 4], y: [-1, 1] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "point", at: [-1.73, 0], label: "-√3" },
+              { t: "point", at: [0, 0], label: "0" },
+              { t: "point", at: [1.73, 0], label: "√3" },
+              { t: "point", at: [3, 0], label: "3" },
+            ],
+            caption: "Numbers increase from left to right.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$-\\sqrt{3}$" },
+              { id: "b", text: "$0$" },
+              { id: "c", text: "$\\sqrt{3}$" },
+              { id: "d", text: "$3$" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Order on the number line",
+                statement: "Numbers to the right are greater.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$3$ is plotted farthest to the right, so it is the greatest.",
+                working: "3 > \\sqrt{3} > 0 > -\\sqrt{3}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** $3$",
+            commonErrors: [
+              "Choosing $\\sqrt{3}$ because it 'looks bigger' than $3$; $\\sqrt{3} \\approx 1.73 < 3$.",
+              "Ignoring the negative point, which is smallest.",
+            ],
           },
         },
       ],

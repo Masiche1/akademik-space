@@ -18,6 +18,17 @@ export const edxBtecInformationTechnology: Course = {
   framework: "Pearson BTEC Level 3 National (AAQ) Extended Certificate",
   description:
     "Applied information technology study aligned to the Pearson BTEC National in Information Technology (Extended Certificate): IT systems and components, cyber security and incident management, website development, and relational database development.",
-  units: [ unit1, unit10, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9,],
+  units: [
+    unit1,
+    unit10,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+  ],
   edexcel: { stage: "btec", subject: "information-technology", year: 12 },
 };

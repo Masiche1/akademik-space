@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "apcbc-u2",
   code: "2",
   title: "Parametric, Polar, and Vector Functions",
-  description: "Work with parametric equations, polar coordinates, vector-valued functions, and motion in the plane.",
+  description:
+    "Work with parametric equations, polar coordinates, vector-valued functions, and motion in the plane.",
   lessons: [lesson21, lesson22, lesson23],
 };

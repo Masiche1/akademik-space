@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "ebi10-u2",
   code: "2",
   title: "Nutrition and Transport",
-  description: "Study photosynthesis and leaf structure, human diet, digestion and energy in food, and transport in the blood and in plants.",
+  description:
+    "Study photosynthesis and leaf structure, human diet, digestion and energy in food, and transport in the blood and in plants.",
   lessons: [lesson21, lesson22, lesson23],
 };

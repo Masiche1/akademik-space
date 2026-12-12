@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "myl2u3",
   code: "3",
   title: "Writing with Purpose",
-  description: "Write for a clear audience and purpose, use descriptive detail to create pictures, and edit drafts for clarity, variety and correctness.",
+  description:
+    "Write for a clear audience and purpose, use descriptive detail to create pictures, and edit drafts for clarity, variety and correctness.",
   lessons: [lesson31, lesson32, lesson33],
 };

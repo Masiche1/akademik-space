@@ -345,8 +345,7 @@ export const lesson71: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** A totem representing the group's identity",
+            finalAnswer: "**(d)** A totem representing the group's identity",
             commonErrors: ["Confusing sacred with profane."],
           },
         },
@@ -1333,8 +1332,7 @@ export const lesson71: Lesson = {
                 markCode: "AO3",
               },
             ],
-            finalAnswer:
-              "(a) opium (b) legitimise (c) feminist (d) evaluation",
+            finalAnswer: "(a) opium (b) legitimise (c) feminist (d) evaluation",
           },
         },
         {
@@ -1367,8 +1365,7 @@ export const lesson71: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(c)** Religion can inspire social change",
+            finalAnswer: "**(c)** Religion can inspire social change",
             commonErrors: ["Overgeneralising."],
           },
         },

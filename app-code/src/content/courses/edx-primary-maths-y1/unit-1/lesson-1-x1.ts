@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure, tenFrameFigure } from "../figures.ts";
 
 export const exam11: Lesson = {
   id: "edpm1-u1-exam1",
@@ -342,6 +343,70 @@ export const exam11: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u1-x1-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "How many counters are in the ten frame?",
+          figure: tenFrameFigure({
+            filled: 7,
+            caption: "Count the shaded counters.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Counters", answer: 7 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Counting",
+                statement: "Count each shaded counter once.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count the shaded cells: 7.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "7",
+          },
+        },
+        {
+          id: "edpm1-u1-x1-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The number line is missing one number. What number goes where the ? is?",
+          figure: numberLineFigure({
+            from: 20,
+            to: 30,
+            labels: { 25: "?" },
+            caption: "20, 21, 22, 23, 24, ?, 26, 27, 28, 29, 30",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 25 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Missing number",
+                statement: "Count on from 24: the next number is 25.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "24 then 25 then 26 — the missing number is 25.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "25",
           },
         },
       ],

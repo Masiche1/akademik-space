@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  journal,
+  processFigure,
+  statement,
+} from "../figures.ts";
 
 export const lesson34: Lesson = {
   id: "cieiacct-u3-lesson-3-4",
@@ -55,6 +62,19 @@ export const lesson34: Lesson = {
           {
             heading: "Appropriation account",
             body: "The appropriation account distributes net profit in this order: (1) **interest on capital** to each partner, (2) **partner's salary/commission**, (3) **interest on drawings** (credited as partnership income), (4) **residual profit** shared in the agreed ratio. Each partner's current account is credited with interest on capital + salary + residual share, and debited with drawings + interest on drawings.",
+            figure: statement({
+              title: "Appropriation account",
+              columns: ["", "A", "B", "Total"],
+              rows: [
+                ["Net profit", "", "", "20 000"],
+                ["Interest on capital", "600", "400", "1 000"],
+                ["Partner's salary", "3 000", "", "3 000"],
+                ["Interest on drawings", "—", "—", "0"],
+                ["Residual profit shared", "8 000", "8 000", "16 000"],
+              ],
+              caption:
+                "Profit waterfall: fixed returns first, residual shared in ratio.",
+            }),
           },
           {
             heading: "Key formulas",
@@ -583,11 +603,20 @@ export const lesson34: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Interest on capital, salaries/commission, interest on drawings, then residual profit"
+                text: "Interest on capital, salaries/commission, interest on drawings, then residual profit",
               },
-              { id: "b", text: "Residual profit first, then interest on capital" },
-              { id: "c", text: "Interest on drawings first, then everything else" },
-              { id: "d", text: "Salaries first, then residual profit, then interest" },
+              {
+                id: "b",
+                text: "Residual profit first, then interest on capital",
+              },
+              {
+                id: "c",
+                text: "Interest on drawings first, then everything else",
+              },
+              {
+                id: "d",
+                text: "Salaries first, then residual profit, then interest",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -608,7 +637,8 @@ export const lesson34: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(a) Interest on capital, salaries, interest on drawings, residual.",
+            finalAnswer:
+              "(a) Interest on capital, salaries, interest on drawings, residual.",
           },
         },
         {
@@ -697,13 +727,19 @@ export const lesson34: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Neither — it goes straight to the capital account" },
+              {
+                id: "a",
+                text: "Neither — it goes straight to the capital account",
+              },
               {
                 id: "b",
-                text: "A credit — it is income to the partnership"
+                text: "A credit — it is income to the partnership",
               },
               { id: "c", text: "A debit — it reduces residual profit" },
-              { id: "d", text: "A debit — it is an expense of the partnership" },
+              {
+                id: "d",
+                text: "A debit — it is an expense of the partnership",
+              },
             ],
             correctChoiceId: "b",
           },
@@ -732,6 +768,20 @@ export const lesson34: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "Net profit \\$30,000. Partners A and B share equally. Interest on capital: A \\$800, B \\$600. Salary A \\$4,000. Interest on drawings: A \\$300, B \\$200. Calculate each partner's profit share.",
+          figure: statement({
+            title: "Appropriation account",
+            columns: ["", "A", "B", "Total"],
+            rows: [
+              ["Net profit", "", "", "30 000"],
+              ["Interest on capital", "800", "600", "1 400"],
+              ["Partner's salary", "4 000", "", "4 000"],
+              ["Interest on drawings", "300", "200", "500"],
+              ["Residual profit", "?", "?", "?"],
+            ],
+            strongRows: [4],
+            caption:
+              "Work down to residual, share equally, then build each partner's share back up.",
+          }),
           response: {
             type: "numeric",
             parts: [
@@ -783,8 +833,7 @@ export const lesson34: Lesson = {
             },
             {
               label: "b",
-              prompt:
-                "Calculate each partner's total profit share.",
+              prompt: "Calculate each partner's total profit share.",
               marks: 2,
             },
           ],
@@ -839,6 +888,34 @@ export const lesson34: Lesson = {
           {
             heading: "Direction of entries",
             body: "Interest on capital: Dr appropriation, Cr partner's current account. Interest on drawings: Dr partner's current account, Cr appropriation. In the appropriation account both are credits; the difference is who bears them.",
+            figure: compareTables(
+              {
+                title: "Interest on capital — reward for investing",
+                columns: ["Account", "Entry"],
+                rows: [
+                  [
+                    "Appropriation account",
+                    "Debit (reduces distributable profit)",
+                  ],
+                  [
+                    "Partner's current account",
+                    "Credit (increases their share)",
+                  ],
+                ],
+              },
+              {
+                title: "Interest on drawings — penalty for withdrawing",
+                columns: ["Account", "Entry"],
+                rows: [
+                  ["Partner's current account", "Debit (reduces their share)"],
+                  ["Appropriation account", "Credit (adds back to profit)"],
+                ],
+              },
+              {
+                caption:
+                  "Opposite directions — capital interest rewards, drawings interest penalises.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -1130,7 +1207,8 @@ export const lesson34: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Net credit to current account = 750 − 600 = \\$150.",
+                reasoning:
+                  "Net credit to current account = 750 − 600 = \\$150.",
                 working: "750 - 600 = 150",
                 marks: 1,
                 markCode: "A",
@@ -1434,7 +1512,8 @@ export const lesson34: Lesson = {
               {
                 kind: "formula",
                 name: "Interest on drawings",
-                statement: "Drawings × rate — reduces the partner's net entitlement.",
+                statement:
+                  "Drawings × rate — reduces the partner's net entitlement.",
               },
             ],
             steps: [
@@ -1510,21 +1589,18 @@ export const lesson34: Lesson = {
               {
                 kind: "formula",
                 name: "Interest calculations",
-                statement:
-                  "IoC = capital × rate; IoD = drawings × rate.",
+                statement: "IoC = capital × rate; IoD = drawings × rate.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "IoC = 24,000 × 5% = \\$1,200.",
+                reasoning: "IoC = 24,000 × 5% = \\$1,200.",
                 working: "24000 × 0.05 = 1200",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "IoD = 6,000 × 10% = \\$600.",
+                reasoning: "IoD = 6,000 × 10% = \\$600.",
                 working: "6000 × 0.10 = 600",
                 marks: 1,
                 markCode: "M",
@@ -1563,8 +1639,7 @@ export const lesson34: Lesson = {
               {
                 kind: "formula",
                 name: "Interest calculations",
-                statement:
-                  "IoC = capital × rate; IoD = drawings × rate.",
+                statement: "IoC = capital × rate; IoD = drawings × rate.",
               },
             ],
             steps: [
@@ -1578,15 +1653,13 @@ export const lesson34: Lesson = {
               },
               {
                 part: "b",
-                reasoning:
-                  "A: 5,000 × 6% = \\$300; B: 3,000 × 6% = \\$180.",
+                reasoning: "A: 5,000 × 6% = \\$300; B: 3,000 × 6% = \\$180.",
                 working: "5000 × 0.06 = 300; 3000 × 0.06 = 180",
                 marks: 2,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) A \\$1,200; B \\$800. (b) A \\$300; B \\$180.",
+            finalAnswer: "(a) A \\$1,200; B \\$800. (b) A \\$300; B \\$180.",
           },
         },
       ],
@@ -1609,6 +1682,37 @@ export const lesson34: Lesson = {
           {
             heading: "Key distinction",
             body: "Employee salaries are expenses (P&L). Partner salaries are profit allocations (appropriation account) — partners cannot be employees of their own partnership.",
+            figure: compareTables(
+              {
+                title: "Employee salary",
+                columns: ["Where", "Effect"],
+                rows: [
+                  [
+                    "Profit & loss account",
+                    "Expense — deducted before net profit",
+                  ],
+                  ["Balance sheet", "Creditor (accrued wages) if unpaid"],
+                ],
+              },
+              {
+                title: "Partner's salary",
+                columns: ["Where", "Effect"],
+                rows: [
+                  [
+                    "Appropriation account",
+                    "Deducted from profit AFTER net profit",
+                  ],
+                  [
+                    "Partner's current account",
+                    "Credited — part of their share",
+                  ],
+                ],
+              },
+              {
+                caption:
+                  "Same word, different treatment — employees cost the business, partners share its profit.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -2132,7 +2236,7 @@ export const lesson34: Lesson = {
               { id: "c", text: "An expense in the profit and loss account" },
               {
                 id: "d",
-                text: "An appropriation of profit, deducted in the appropriation account"
+                text: "An appropriation of profit, deducted in the appropriation account",
               },
             ],
             correctChoiceId: "d",
@@ -2240,7 +2344,7 @@ export const lesson34: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Sales or profit, as agreed in the partnership agreement"
+                text: "Sales or profit, as agreed in the partnership agreement",
               },
               { id: "b", text: "Total assets" },
               { id: "c", text: "Always net profit" },
@@ -2285,8 +2389,7 @@ export const lesson34: Lesson = {
               {
                 kind: "formula",
                 name: "Residual profit",
-                statement:
-                  "Residual = NP − IoC − salary − commission.",
+                statement: "Residual = NP − IoC − salary − commission.",
               },
             ],
             steps: [
@@ -2342,8 +2445,7 @@ export const lesson34: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning:
-                  "Residual = 22,000 − 600 − 400 − 3,000 = \\$18,000.",
+                reasoning: "Residual = 22,000 − 600 − 400 − 3,000 = \\$18,000.",
                 working: "22000 - 4000 = 18000",
                 marks: 2,
                 markCode: "M",
@@ -2376,10 +2478,37 @@ export const lesson34: Lesson = {
           {
             heading: "Admission of a partner",
             body: "A new partner typically pays a **premium** for goodwill. The premium is credited to the OLD partners' current accounts in their profit-sharing ratio. The new partner's capital account is debited with their investment.",
+            figure: journal(
+              [
+                ["—", "Bank", "40 000", ""],
+                ["—", "C — capital a/c", "", "30 000"],
+                ["—", "C — premium (goodwill)", "", "10 000"],
+              ],
+              {
+                title: "Admission journal",
+                caption:
+                  "C pays \\$40 000 → \\$30 000 capital + \\$10 000 goodwill premium.",
+              },
+            ),
           },
           {
             heading: "Retirement",
             body: "A retiring partner is paid their capital + current balance PLUS their share of goodwill (if valued). Goodwill is removed from assets and the payment credited to the retiring partner's account.",
+            figure: processFigure(
+              [
+                { title: "Value goodwill", subtitle: "Agreed figure" },
+                { title: "Remove from assets", subtitle: "Write off" },
+                {
+                  title: "Pay retiring partner",
+                  subtitle: "Capital + current + goodwill share",
+                },
+                { title: "Redistribute", subtitle: "New ratio applies" },
+              ],
+              {
+                caption:
+                  "Goodwill leaves the business with the partner who earned it.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -2887,7 +3016,7 @@ export const lesson34: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "The value of the business's reputation and expected future profits"
+                text: "The value of the business's reputation and expected future profits",
               },
               { id: "b", text: "The partners' drawings for the year" },
               { id: "c", text: "The value of non-current assets" },
@@ -2938,8 +3067,7 @@ export const lesson34: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "3/5 × 12,000 = \\$7,200; 2/5 × 12,000 = \\$4,800.",
+                reasoning: "3/5 × 12,000 = \\$7,200; 2/5 × 12,000 = \\$4,800.",
                 working: "12000 × 3/5 = 7200; 12000 × 2/5 = 4800",
                 marks: 1,
                 markCode: "M",
@@ -3005,7 +3133,7 @@ export const lesson34: Lesson = {
               { id: "c", text: "A fixed amount agreed in advance" },
               {
                 id: "d",
-                text: "Capital balance + current account balance + share of goodwill"
+                text: "Capital balance + current account balance + share of goodwill",
               },
             ],
             correctChoiceId: "d",
@@ -3052,8 +3180,7 @@ export const lesson34: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "3/4 × 20,000 = \\$15,000; 1/4 × 20,000 = \\$5,000.",
+                reasoning: "3/4 × 20,000 = \\$15,000; 1/4 × 20,000 = \\$5,000.",
                 working: "20000 × 3/4 = 15000; 20000 × 1/4 = 5000",
                 marks: 1,
                 markCode: "M",
@@ -3641,15 +3768,13 @@ export const lesson34: Lesson = {
               },
               {
                 part: "c",
-                reasoning:
-                  "B share = 400 + 10,375 = \\$10,775.",
+                reasoning: "B share = 400 + 10,375 = \\$10,775.",
                 working: "400 + 10375 = 10775",
                 marks: 2,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Residual \\$20,750; A \\$12,975; B \\$10,775.",
+            finalAnswer: "Residual \\$20,750; A \\$12,975; B \\$10,775.",
           },
         },
         {
@@ -3711,8 +3836,7 @@ export const lesson34: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Residual \\$31,150; A \\$22,590; B \\$13,060.",
+            finalAnswer: "Residual \\$31,150; A \\$22,590; B \\$13,060.",
           },
         },
         {
@@ -3772,16 +3896,14 @@ export const lesson34: Lesson = {
               },
               {
                 part: "c",
-                reasoning:
-                  "B share = 400 + 14,700 = \\$15,100.",
+                reasoning: "B share = 400 + 14,700 = \\$15,100.",
                 working: "400 + 14700 = 15100",
                 marks: 2,
                 markCode: "A",
               },
               {
                 part: "d",
-                reasoning:
-                  "C share = 300 + 14,700 = \\$15,000.",
+                reasoning: "C share = 300 + 14,700 = \\$15,000.",
                 working: "300 + 14700 = 15000",
                 marks: 2,
                 markCode: "A",
@@ -3850,8 +3972,7 @@ export const lesson34: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Residual \\$26,100; A \\$23,400; B \\$21,200.",
+            finalAnswer: "Residual \\$26,100; A \\$23,400; B \\$21,200.",
           },
         },
         {
@@ -4016,8 +4137,7 @@ export const lesson34: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Residual \\$51,000; A \\$46,050; B \\$13,350.",
+            finalAnswer: "Residual \\$51,000; A \\$46,050; B \\$13,350.",
           },
         },
         {
@@ -4040,7 +4160,8 @@ export const lesson34: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Total deductions = 800 + 600 + 4,000 + 200 + 100 = \\$5,700.",
+                reasoning:
+                  "Total deductions = 800 + 600 + 4,000 + 200 + 100 = \\$5,700.",
                 working: "800+600+4000+200+100 = 5700",
                 marks: 1,
                 markCode: "M",
@@ -4107,15 +4228,13 @@ export const lesson34: Lesson = {
               },
               {
                 part: "b",
-                reasoning:
-                  "B share = 300 + 6,050 = \\$6,350.",
+                reasoning: "B share = 300 + 6,050 = \\$6,350.",
                 working: "300 + 6050 = 6350",
                 marks: 2,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Residual \\$12,100; A \\$8,450; B \\$6,350.",
+            finalAnswer: "Residual \\$12,100; A \\$8,450; B \\$6,350.",
           },
         },
         {
@@ -4182,6 +4301,77 @@ export const lesson34: Lesson = {
             ],
             finalAnswer:
               "Residual \\$24,900; A \\$25,950; B \\$6,825; C \\$6,625.",
+          },
+        },
+        {
+          id: "cieiacct-u3-part-exam-q17",
+          difficulty: "core",
+          totalMarks: 6,
+          parts: [
+            {
+              label: "a",
+              prompt: "Calculate the residual profit after all appropriations.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Calculate each partner's profit share.",
+              marks: 4,
+            },
+          ],
+          stem: "Partners P and Q share profits 3:1. Net profit is \\$32,000.",
+          figure: statement({
+            title: "Appropriation account",
+            columns: ["", "P", "Q", "Total"],
+            rows: [
+              ["Net profit", "", "", "32 000"],
+              ["Interest on capital", "900", "300", "1 200"],
+              ["Partner's salary", "4 000", "", "4 000"],
+              ["Interest on drawings", "150", "100", "250"],
+              ["Residual profit (3:1)", "?", "?", "?"],
+            ],
+            strongRows: [4],
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Appropriation",
+                statement:
+                  "Residual = NP − IoC − salary − IoD; shares = fixed items + residual × ratio.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Residual = 32,000 − 1,200 − 4,000 − 250 = \\$26,550.",
+                working: "32000 - 1200 - 4000 - 250 = 26550",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "P residual = 3/4 × 26,550 = \\$19,912.50; P share = 900 + 4,000 + 19,912.50 = \\$24,812.50.",
+                working: "26550 × 3/4 = 19912.50; 900+4000+19912.50 = 24812.50",
+                marks: 2,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Q residual = 1/4 × 26,550 = \\$6,637.50; Q share = 300 + 6,637.50 = \\$6,937.50.",
+                working: "26550/4 = 6637.50; 300+6637.50 = 6937.50",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Residual \\$26,550; P \\$24,812.50; Q \\$6,937.50.",
+            commonErrors: [
+              "Forgetting that interest on drawings reduces the residual but is debited separately to current accounts, not deducted from the partner's share again.",
+            ],
           },
         },
       ],

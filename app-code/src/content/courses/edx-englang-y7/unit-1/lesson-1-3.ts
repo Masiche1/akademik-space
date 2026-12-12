@@ -254,16 +254,59 @@ export const lesson13: Lesson = {
                 part: "c",
               },
             ],
-                        levels: [
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "a" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "a" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "a" },
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "b" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "b" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "b" },
-                          { level: "Level 2", marks: "1-2", descriptor: "Accurate response earning full credit for this part.", part: "c" },
-                          { level: "Level 1", marks: "0", descriptor: "Partial or no credit.", part: "c" },
-                        ],
+            levels: [
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "a",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor:
+                  "Accurate response earning full credit for this part.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial or no credit.",
+                part: "c",
+              },
+            ],
             finalAnswer:
               "(a) entertain/evaluate vs inform/instruct (b) subjective vs factual (c) fans vs attendees",
             commonErrors: ["Same purpose assumed.", "No audience analysis."],
@@ -501,16 +544,59 @@ export const lesson13: Lesson = {
                 part: "c",
               },
             ],
-                        levels: [
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "a" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "a" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "a" },
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "b" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "b" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "b" },
-                          { level: "Level 2", marks: "1-2", descriptor: "Accurate response earning full credit for this part.", part: "c" },
-                          { level: "Level 1", marks: "0", descriptor: "Partial or no credit.", part: "c" },
-                        ],
+            levels: [
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "a",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor:
+                  "Accurate response earning full credit for this part.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial or no credit.",
+                part: "c",
+              },
+            ],
             finalAnswer:
               "(a) reflects era's norms (b) historical accuracy + limited representation (c) understand + critique",
             commonErrors: ["Either excuse or condemn only.", "No balance."],

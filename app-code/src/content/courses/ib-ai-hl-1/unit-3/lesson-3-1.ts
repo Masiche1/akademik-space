@@ -48,10 +48,49 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Vectors between points",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 6], y: [-1, 7] },
+              grid: true,
+              axes: true,
+              elements: [
+                { t: "point", at: [1, 2], label: "$A$" },
+                { t: "point", at: [4, 5], label: "$B$" },
+                {
+                  t: "segment",
+                  from: [1, 2],
+                  to: [4, 5],
+                  arrow: true,
+                  label: "$\\overrightarrow{AB}$",
+                },
+              ],
+              caption:
+                "$\\overrightarrow{AB}=\\boldsymbol b-\\boldsymbol a$: end minus start.",
+            },
             body: "For points $A$ and $B$ the vector from $A$ to $B$ is $\\overrightarrow{AB}=\\boldsymbol b-\\boldsymbol a$: end minus start. Its magnitude is the distance between the points. Dividing a vector by its magnitude gives the unit vector in that direction, which is useful for describing a direction of travel.",
           },
           {
             heading: "The vector equation of a line",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 5], y: [-1, 3] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [-0.5, -0.25],
+                    [4.5, 2.25],
+                  ],
+                },
+                { t: "point", at: [0, 0], label: "$t=0$" },
+                { t: "point", at: [2, 1], label: "$t=1$" },
+                { t: "point", at: [4, 2], label: "$t=2$" },
+              ],
+              caption:
+                "$\\boldsymbol r=\\boldsymbol a+t\\boldsymbol d$: each $t$ gives one point on the line.",
+            },
             body: "A line through $A$ with direction $\\boldsymbol d$ is $\\boldsymbol r=\\boldsymbol a+t\\boldsymbol d$. Each value of $t$ gives one point. To test whether a point lies on the line, equate the components and check that one value of $t$ satisfies all of them. To find where a line meets a coordinate plane, set the relevant coordinate to zero, for example $z=0$ for the $xy$-plane.",
           },
         ],
@@ -74,6 +113,22 @@ export const lesson31: Lesson = {
             "Find a vector equation of the line through $A(1,2,3)$ and $B(3,2,7)$.",
           solution:
             "$\\overrightarrow{AB}=\\begin{pmatrix} 2 \\\\ 0 \\\\ 4 \\end{pmatrix}$. Using $A$ as the point, $\\boldsymbol r=\\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}+t\\begin{pmatrix} 2 \\\\ 0 \\\\ 4 \\end{pmatrix}$. Any multiple of the direction, such as $\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}$, is equally valid.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title:
+                  "$\\boldsymbol r=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+t\\begin{pmatrix}2\\\\0\\\\4\\end{pmatrix}$",
+                columns: ["$t$", "$x$", "$y$", "$z$"],
+                rows: [
+                  ["0", "1", "2", "3"],
+                  ["1", "3", "2", "7"],
+                  ["2", "5", "2", "11"],
+                ],
+              },
+            ],
+            caption: "Points on the line for different values of $t$.",
+          },
         },
       },
       questions: [
@@ -1128,6 +1183,141 @@ export const lesson31: Lesson = {
             ],
           },
         },
+        {
+          id: "aihl-u3-vectors-lines-q17",
+          difficulty: "core",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The diagram shows points $A(1,2)$ and $B(4,6)$ on a coordinate plane. Find the magnitude of $\\overrightarrow{AB}$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1, 8] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [1, 2], label: "$A$" },
+              { t: "point", at: [4, 6], label: "$B$" },
+              {
+                t: "segment",
+                from: [1, 2],
+                to: [4, 6],
+                arrow: true,
+                label: "$\\overrightarrow{AB}$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$|\\overrightarrow{AB}|$", answer: 5 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Magnitude",
+                statement: "$|\\boldsymbol v|=\\sqrt{v_1^2+v_2^2}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the diagram, $\\overrightarrow{AB}=\\begin{pmatrix}4-1\\\\6-2\\end{pmatrix}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+                working:
+                  "\\overrightarrow{AB}=\\begin{pmatrix}3\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Compute the magnitude.",
+                working: "|\\overrightarrow{AB}|=\\sqrt{9+16}=5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$5$",
+            commonErrors: [
+              "Subtracting in the wrong order ($\\boldsymbol a-\\boldsymbol b$).",
+            ],
+          },
+        },
+        {
+          id: "aihl-u3-vectors-lines-q18",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 3,
+          stem: "The diagram shows a line through the points with parameters $t=0$ and $t=2$. Find the direction vector $\\boldsymbol d$ and the vector equation of the line.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 6], y: [-1, 4] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [0.5, -0.25],
+                  [5.5, 2.75],
+                ],
+              },
+              { t: "point", at: [1, 0], label: "$t=0$" },
+              { t: "point", at: [5, 2], label: "$t=2$" },
+            ],
+            caption: "Points on the line at parameter values $t=0$ and $t=2$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "$d_1$ (first component of $\\boldsymbol d$)",
+                answer: 2,
+              },
+              {
+                label: "$d_2$ (second component of $\\boldsymbol d$)",
+                answer: 1,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Vector equation of a line",
+                statement:
+                  "$\\boldsymbol r=\\boldsymbol a+t\\boldsymbol d$; the displacement between two points is $\\Delta t\\,\\boldsymbol d$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Between $t=0$ and $t=2$ the point moves from $(1,0)$ to $(5,2)$, a displacement of $(4,2)$.",
+                working:
+                  "\\Delta\\boldsymbol r=\\begin{pmatrix}4\\\\2\\end{pmatrix}=2\\boldsymbol d",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Divide by $\\Delta t=2$ to get the direction vector.",
+                working: "\\boldsymbol d=\\begin{pmatrix}2\\\\1\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Using $\\boldsymbol a=\\begin{pmatrix}1\\\\0\\end{pmatrix}$, the line is $\\boldsymbol r=\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\1\\end{pmatrix}$.",
+                working:
+                  "\\boldsymbol r=\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\1\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$\\boldsymbol d=\\begin{pmatrix}2\\\\1\\end{pmatrix}$, $\\boldsymbol r=\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\1\\end{pmatrix}$",
+            commonErrors: [
+              "Giving $(4,2)$ as the direction vector instead of dividing by $\\Delta t=2$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -1139,10 +1329,72 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "Motion at constant velocity",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 11], y: [-1, 6] },
+              grid: true,
+              axes: true,
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [0, 0],
+                    [4, 3],
+                  ],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [4, 3],
+                  arrow: true,
+                  label: "$\\boldsymbol v_A$",
+                },
+                { t: "point", at: [0, 0], label: "$A_0$" },
+                {
+                  t: "line",
+                  through: [
+                    [10, 0],
+                    [10, 5],
+                  ],
+                },
+                {
+                  t: "segment",
+                  from: [10, 0],
+                  to: [10, 5],
+                  arrow: true,
+                  label: "$\\boldsymbol v_B$",
+                },
+                { t: "point", at: [10, 0], label: "$B_0$" },
+              ],
+              caption:
+                "Two objects moving at constant velocity; collision requires equal position vectors at the same $t$.",
+            },
             body: "An object at constant velocity $\\boldsymbol v$ has position $\\boldsymbol r=\\boldsymbol r_0+t\\boldsymbol v$. Its speed is $|\\boldsymbol v|$. Two objects collide only if their position vectors are equal at the same time $t$: solve the component equations and check that every component gives the same $t$. The paths can cross without a collision if the objects reach the crossing point at different times.",
           },
           {
             heading: "Closest approach",
+            figure: {
+              kind: "graph",
+              x: [0, 4],
+              y: [0, 30],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 25],
+                    [1, 10],
+                    [2, 5],
+                    [3, 10],
+                    [4, 25],
+                  ],
+                  label: "$d(t)$",
+                },
+              ],
+              caption:
+                "The distance $d(t)$ is minimised where the curve has its minimum (vertex of the quadratic).",
+            },
             body: "The vector from object $A$ to object $B$ is $\\boldsymbol r_B-\\boldsymbol r_A$, and the distance is its magnitude. Minimising $d^2$ gives the same time as minimising $d$ and avoids a square root. Write $d^2$ as a quadratic in $t$, then use its vertex or the GDC. Always check the time is within the period of motion, usually $t\\ge0$.",
           },
         ],
@@ -1165,6 +1417,24 @@ export const lesson31: Lesson = {
             "A ship has position $\\begin{pmatrix} 2 \\\\ 5 \\end{pmatrix}+t\\begin{pmatrix} 3 \\\\ -4 \\end{pmatrix}$ km, $t$ in hours. Find its speed and its position after 2 hours.",
           solution:
             "Speed $=\\sqrt{9+16}=5$ km per hour. At $t=2$: $\\begin{pmatrix} 2+6 \\\\ 5-8 \\end{pmatrix}=\\begin{pmatrix} 8 \\\\ -3 \\end{pmatrix}$.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 9], y: [-4, 7] },
+            grid: true,
+            axes: true,
+            elements: [
+              { t: "point", at: [2, 5], label: "$\\boldsymbol r_0$" },
+              {
+                t: "segment",
+                from: [2, 5],
+                to: [8, -3],
+                arrow: true,
+                label: "$2\\boldsymbol v$",
+              },
+              { t: "point", at: [8, -3], label: "$\\boldsymbol r(2)$" },
+            ],
+            caption: "After 2 hours the ship is at $(8,-3)$ km.",
+          },
         },
       },
       questions: [
@@ -2185,6 +2455,124 @@ export const lesson31: Lesson = {
             ],
             finalAnswer: "**(c)** $2$",
             commonErrors: ["Reporting $d^2=4$ as the distance."],
+          },
+        },
+        {
+          id: "aihl-u3-kinematics-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 2,
+          stem: "The graph shows the distance $d(t)$ between two moving objects. At what time are they closest, and what is that minimum distance?",
+          figure: {
+            kind: "graph",
+            x: [0, 4],
+            y: [0, 30],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 25],
+                  [1, 10],
+                  [2, 5],
+                  [3, 10],
+                  [4, 25],
+                ],
+                label: "$d(t)$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Time of closest approach", answer: 2, unit: "h" },
+              { label: "Minimum distance", answer: 5, unit: "km" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Closest approach",
+                statement:
+                  "The minimum of $d(t)$ (equivalently the vertex of $d^2(t)$) gives the time of closest approach.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the coordinates of the minimum point of the curve.",
+                working: "(2,5)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$t=2$ hours and $d_{\\min}=5$ km.",
+                working: "t=2,\\ d_{\\min}=5",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$t=2$ h, $d_{\\min}=5$ km",
+            commonErrors: [
+              "Reporting the time at which $d^2$ is minimum without checking units.",
+            ],
+          },
+        },
+        {
+          id: "aihl-u3-kinematics-q18",
+          difficulty: "foundation",
+          paper: "1",
+          totalMarks: 2,
+          stem: "The diagram shows the velocity vector of an object moving at constant velocity, drawn from the origin. Find the speed of the object.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 7] },
+            grid: true,
+            axes: true,
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [6, 8],
+                arrow: true,
+                label: "$\\boldsymbol v$",
+              },
+            ],
+            caption: "Velocity vector $\\boldsymbol v=(6,8)$ km per hour.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Speed", answer: 10, unit: "km/h" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Speed",
+                statement: "$|\\boldsymbol v|=\\sqrt{v_1^2+v_2^2}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the components from the diagram: $\\boldsymbol v=\\begin{pmatrix}6\\\\8\\end{pmatrix}$.",
+                working: "|\\boldsymbol v|=\\sqrt{6^2+8^2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate: $\\sqrt{36+64}=\\sqrt{100}=10$.",
+                working: "speed=10",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$10$ km per hour",
+            commonErrors: [
+              "Adding components $6+8=14$ instead of using Pythagoras.",
+            ],
           },
         },
       ],

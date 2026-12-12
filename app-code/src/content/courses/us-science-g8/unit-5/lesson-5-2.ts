@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, forceFigure } from "../figures.ts";
 
 export const lesson52: Lesson = {
   id: "s8-u5-lesson-5-2",
@@ -55,10 +56,12 @@ export const lesson52: Lesson = {
           {
             heading: "Contact forces",
             body: "Contact forces require physical contact:\n\n- **Friction**: opposes motion between surfaces.\n- **Tension**: pulls on ropes, strings, cables.\n- **Normal force**: support force from surfaces (prevents objects falling through floors).\n- **Applied force**: direct push or pull.",
+            figure: forceFigure({ forces: [{"name":"friction","direction":"left"},{"name":"push","direction":"right"},{"name":"pull","direction":"left"}], blockLabel: "object", caption: "Contact forces" }),
           },
           {
             heading: "Non-contact forces",
             body: "Non-contact forces act at a distance:\n\n- **Gravity**: pulls objects toward each other (Earth pulls objects down).\n- **Magnetic force**: attracts or repels magnetic materials.\n- **Electrical force**: attracts or repels charged particles.\n\nThese forces can act without touching.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"},{"name":"pull","direction":"left"}], blockLabel: "object", caption: "Non-contact forces" }),
           },
         ],
         keyFormulas: [
@@ -78,6 +81,7 @@ export const lesson52: Lesson = {
         workedExample: {
           problem: "Classify: a magnet picking up a paperclip.",
           solution: "Magnetic force — non-contact force acting at a distance.",
+          figure: forceFigure({ forces: [{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "Classify: a magnet picking up a paperclip." }),
         },
       },
       questions: [
@@ -270,10 +274,12 @@ export const lesson52: Lesson = {
           {
             heading: "Balanced forces",
             body: "**Balanced forces** are equal and opposite, resulting in **zero net force**. An object with balanced forces:\n\n- At rest stays at rest.\n- In motion continues at constant velocity.\n\nExample: a book on a table — gravity pulls down, normal force pushes up equally.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"},{"name":"push","direction":"right"},{"name":"pull","direction":"left"},{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "Balanced forces" }),
           },
           {
             heading: "Unbalanced forces",
             body: "**Unbalanced forces** have a net force in one direction, causing acceleration. Example: pushing a box harder than friction → box accelerates forward.\n\nThe **net force** is the vector sum of all forces. If forces are equal but in the same direction, they add; if opposite, they subtract.",
+            figure: forceFigure({ forces: [{"name":"friction","direction":"left"},{"name":"push","direction":"right"}], blockLabel: "object", caption: "Unbalanced forces" }),
           },
         ],
         keyFormulas: [
@@ -292,6 +298,7 @@ export const lesson52: Lesson = {
             "A box is pushed with 50 N right and 30 N left. What's the net force and motion?",
           solution:
             "Net force = 50 - 30 = 20 N right. Box accelerates right at $a = F/m$.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"}], blockLabel: "object", caption: "A box is pushed with 50 N right and 30 N left. What's the net force a…" }),
         },
       },
       questions: [
@@ -477,10 +484,12 @@ export const lesson52: Lesson = {
           {
             heading: "How forces affect motion",
             body: "Forces can change motion in several ways:\n\n- **Start motion**: unbalanced force on stationary object → accelerates.\n- **Stop motion**: unbalanced force opposing motion → decelerates to stop.\n- **Speed up**: net force in direction of motion → accelerates.\n- **Slow down**: net force opposite to motion → decelerates.\n- **Change direction**: force perpendicular to motion → changes direction (e.g., turning a car).",
+            figure: forceFigure({ forces: [{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "How forces affect motion" }),
           },
           {
             heading: "Force diagrams",
             body: "**Force diagrams** show all forces acting on an object as arrows. Arrow length represents force magnitude; arrow direction represents force direction. They help visualize net force and predict motion.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Force diagrams" }),
           },
         ],
         keyFormulas: [
@@ -501,6 +510,7 @@ export const lesson52: Lesson = {
           problem: "A ball is thrown upward. What forces act on it?",
           solution:
             "Gravity pulls down; air resistance opposes motion (down when rising, up when falling).",
+          figure: forceFigure({ forces: [{"name":"weight","direction":"down"},{"name":"friction","direction":"left"},{"name":"push","direction":"right"},{"name":"pull","direction":"left"},{"name":"upward force","direction":"up"}], blockLabel: "object", caption: "A ball is thrown upward. What forces act on it?" }),
         },
       },
       questions: [
@@ -671,6 +681,43 @@ export const lesson52: Lesson = {
             finalAnswer:
               "(a) Gravity, normal, friction (b) Arrows in correct directions (c) When gravity component > friction.",
             commonErrors: ["Missing friction or normal force."],
+          },
+        },
+        {
+          id: "s8-u5-motion-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Forces in Everyday Situations — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

@@ -222,7 +222,8 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Smelled of salt and diesel' appeals to the sense of smell — olfactory imagery.",
+                reasoning:
+                  "'Smelled of salt and diesel' appeals to the sense of smell — olfactory imagery.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -255,7 +256,8 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "He will not leave the cello behind merely because a signature is needed.",
+                reasoning:
+                  "He will not leave the cello behind merely because a signature is needed.",
                 working: "\\text{for want of = because of lack}",
                 marks: 1,
                 markCode: "AO2",
@@ -289,7 +291,8 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Yellow raincoat' is the only named colour in the extract.",
+                reasoning:
+                  "'Yellow raincoat' is the only named colour in the extract.",
                 working: "\\text{yellow}",
                 marks: 1,
                 markCode: "AO2",
@@ -323,7 +326,8 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Stamping twice repeats the action — emphasising Tomas's careful, official procedure.",
+                reasoning:
+                  "Stamping twice repeats the action — emphasising Tomas's careful, official procedure.",
                 working: "\\text{repetition}",
                 marks: 1,
                 markCode: "AO2",
@@ -352,12 +356,14 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Tone",
-                statement: "The quiet personal thought signals relief and calm.",
+                statement:
+                  "The quiet personal thought signals relief and calm.",
               },
             ],
             steps: [
               {
-                reasoning: "'Allowed himself' and 'think about sleep' create a peaceful, relieved close.",
+                reasoning:
+                  "'Allowed himself' and 'think about sleep' create a peaceful, relieved close.",
                 working: "\\text{relief}",
                 marks: 1,
                 markCode: "AO3",
@@ -385,7 +391,8 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Search for 'like'/'as': only 'rattled like dice in a cup' qualifies.",
+                reasoning:
+                  "Search for 'like'/'as': only 'rattled like dice in a cup' qualifies.",
                 working: "\\text{like dice}",
                 marks: 1,
                 markCode: "AO2",
@@ -430,7 +437,8 @@ export const lesson1021: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Sound images: 'horn sounded' and 'crates rattled' — 2.",
+                reasoning:
+                  "Sound images: 'horn sounded' and 'crates rattled' — 2.",
                 working: "\\text{horn; rattled}",
                 marks: 1,
                 markCode: "AO2",
@@ -463,13 +471,15 @@ export const lesson1021: Lesson = {
               {
                 kind: "skill",
                 name: "Close reading",
-                statement: "Count carefully — check each mention and each descriptor.",
+                statement:
+                  "Count carefully — check each mention and each descriptor.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "Cello mentions: 'a single cello' and 'that cello' — 2.",
+                reasoning:
+                  "Cello mentions: 'a single cello' and 'that cello' — 2.",
                 working: "\\text{single cello; that cello}",
                 marks: 1,
                 markCode: "AO2",
@@ -511,18 +521,21 @@ export const lesson1021: Lesson = {
               {
                 kind: "skill",
                 name: "PEE",
-                statement: "Evidence quotes the text; Point and Explanation analyse it.",
+                statement:
+                  "Evidence quotes the text; Point and Explanation analyse it.",
               },
             ],
             steps: [
               {
-                reasoning: "Evidence directly uses the writer's words; Point names the technique in them.",
+                reasoning:
+                  "Evidence directly uses the writer's words; Point names the technique in them.",
                 working: "\\text{2}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Explanation discusses effect — it is analysis, not quotation.",
+                reasoning:
+                  "Explanation discusses effect — it is analysis, not quotation.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -546,13 +559,15 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The idiom shows Tomas will not abandon the cello over a mere formality — determination.",
+                reasoning:
+                  "The idiom shows Tomas will not abandon the cello over a mere formality — determination.",
                 working: "\\text{determination}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "It hints at his character: the cello matters more than paperwork.",
+                reasoning:
+                  "It hints at his character: the cello matters more than paperwork.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -572,23 +587,27 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Colour and detail",
-                statement: "A bright colour spot against a grey scene draws the eye and warms the mood.",
+                statement:
+                  "A bright colour spot against a grey scene draws the eye and warms the mood.",
               },
             ],
             steps: [
               {
-                reasoning: "'Yellow' is the only strong colour — a bright spot against the muted harbour.",
+                reasoning:
+                  "'Yellow' is the only strong colour — a bright spot against the muted harbour.",
                 working: "\\text{yellow}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Effect: the girl visually stands out — she is the emotional focus of the scene.",
+                reasoning:
+                  "Effect: the girl visually stands out — she is the emotional focus of the scene.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "Warm colour suggests welcome and personal connection amid the cargo work.",
+                reasoning:
+                  "Warm colour suggests welcome and personal connection amid the cargo work.",
                 marks: 1,
                 markCode: "AO4",
               },
@@ -608,28 +627,33 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Sensory opening",
-                statement: "Smell and time-of-day details ground the scene and set mood.",
+                statement:
+                  "Smell and time-of-day details ground the scene and set mood.",
               },
             ],
             steps: [
               {
-                reasoning: "'Smelled of salt and diesel' — smell imagery makes the harbour vivid and working.",
+                reasoning:
+                  "'Smelled of salt and diesel' — smell imagery makes the harbour vivid and working.",
                 working: "\\text{olfactory}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "'Salt' suggests the sea; 'diesel' suggests industry — a working harbour.",
+                reasoning:
+                  "'Salt' suggests the sea; 'diesel' suggests industry — a working harbour.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "'At dusk' creates a transitional, in-between mood — departure time.",
+                reasoning:
+                  "'At dusk' creates a transitional, in-between mood — departure time.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "Together they establish a mood of quiet, industrious transition.",
+                reasoning:
+                  "Together they establish a mood of quiet, industrious transition.",
                 marks: 1,
                 markCode: "AO4",
               },
@@ -829,12 +853,14 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Paragraph function",
-                statement: "Each paragraph advances the chronology: harbour, jetty, boarding.",
+                statement:
+                  "Each paragraph advances the chronology: harbour, jetty, boarding.",
               },
             ],
             steps: [
               {
-                reasoning: "'He signed the last form... and climbed aboard' is in the third paragraph.",
+                reasoning:
+                  "'He signed the last form... and climbed aboard' is in the third paragraph.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -850,7 +876,10 @@ export const lesson1021: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "To establish his careful character and the work before the farewell" },
+              {
+                id: "a",
+                text: "To establish his careful character and the work before the farewell",
+              },
               { id: "b", text: "To describe a storm" },
               { id: "c", text: "To introduce the ferry timetable" },
               { id: "d", text: "To show he is lazy" },
@@ -862,17 +891,20 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Opening function",
-                statement: "The opening establishes character and context before the emotional beat.",
+                statement:
+                  "The opening establishes character and context before the emotional beat.",
               },
             ],
             steps: [
               {
-                reasoning: "Counting 'for the third time' shows diligence — his work must be finished before he can leave.",
+                reasoning:
+                  "Counting 'for the third time' shows diligence — his work must be finished before he can leave.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "**(a)** To establish his careful character and the work before the farewell",
+            finalAnswer:
+              "**(a)** To establish his careful character and the work before the farewell",
           },
         },
         {
@@ -885,7 +917,10 @@ export const lesson1021: Lesson = {
             choices: [
               { id: "a", text: "It confuses the reader about the timeline" },
               { id: "b", text: "It hides the ending" },
-              { id: "c", text: "It lets the reader experience the departure in real time" },
+              {
+                id: "c",
+                text: "It lets the reader experience the departure in real time",
+              },
               { id: "d", text: "It repeats the same events" },
             ],
             correctChoiceId: "c",
@@ -895,17 +930,20 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Chronology",
-                statement: "Time-order structure mirrors the journey's natural build.",
+                statement:
+                  "Time-order structure mirrors the journey's natural build.",
               },
             ],
             steps: [
               {
-                reasoning: "Dusk → horn → boarding → sea lets events unfold naturally, building anticipation.",
+                reasoning:
+                  "Dusk → horn → boarding → sea lets events unfold naturally, building anticipation.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "**(c)** It lets the reader experience the departure in real time",
+            finalAnswer:
+              "**(c)** It lets the reader experience the departure in real time",
           },
         },
         {
@@ -928,12 +966,14 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Thematic shift",
-                statement: "Paragraph 1 is work-focused; paragraph 2 introduces the personal stake.",
+                statement:
+                  "Paragraph 1 is work-focused; paragraph 2 introduces the personal stake.",
               },
             ],
             steps: [
               {
-                reasoning: "Crates and manifest → cello and grandmother → girl waving: the focus moves from labour to people.",
+                reasoning:
+                  "Crates and manifest → cello and grandmother → girl waving: the focus moves from labour to people.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -952,7 +992,10 @@ export const lesson1021: Lesson = {
               { id: "a", text: "It returns to the harbour" },
               { id: "b", text: "It introduces a new problem" },
               { id: "c", text: "It summarises the cargo list" },
-              { id: "d", text: "It gives quiet closure and releases the tension" },
+              {
+                id: "d",
+                text: "It gives quiet closure and releases the tension",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -961,17 +1004,20 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Ending",
-                statement: "A quiet final image resolves tension and signals transition.",
+                statement:
+                  "A quiet final image resolves tension and signals transition.",
               },
             ],
             steps: [
               {
-                reasoning: "The sleep thought is the calm after the busy departure — closure.",
+                reasoning:
+                  "The sleep thought is the calm after the busy departure — closure.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
-            finalAnswer: "**(d)** It gives quiet closure and releases the tension",
+            finalAnswer:
+              "**(d)** It gives quiet closure and releases the tension",
           },
         },
         {
@@ -988,7 +1034,8 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Structure",
-                statement: "Three paragraphs: harbour/work, jetty/farewell, boarding/departure.",
+                statement:
+                  "Three paragraphs: harbour/work, jetty/farewell, boarding/departure.",
               },
             ],
             steps: [
@@ -1070,7 +1117,8 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Stage 1: counting crates and manifest; stage 2: horn and girl; stage 3: boarding.",
+                reasoning:
+                  "Stage 1: counting crates and manifest; stage 2: horn and girl; stage 3: boarding.",
                 working: "\\text{3 stages}",
                 marks: 1,
                 markCode: "AO2",
@@ -1102,7 +1150,8 @@ export const lesson1021: Lesson = {
               {
                 kind: "skill",
                 name: "Structural counting",
-                statement: "Map the structure: paragraphs, locations, spatial sides.",
+                statement:
+                  "Map the structure: paragraphs, locations, spatial sides.",
               },
             ],
             steps: [
@@ -1121,12 +1170,14 @@ export const lesson1021: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Tomas on one side, the girl on the other — 2 sides.",
+                reasoning:
+                  "Tomas on one side, the girl on the other — 2 sides.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "The spatial divide mirrors the emotional separation.",
+                reasoning:
+                  "The spatial divide mirrors the emotional separation.",
                 marks: 1,
                 markCode: "AO4",
               },
@@ -1145,18 +1196,21 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Sensory opening",
-                statement: "Immediate sensory detail immerses the reader in place.",
+                statement:
+                  "Immediate sensory detail immerses the reader in place.",
               },
             ],
             steps: [
               {
-                reasoning: "Smell is the most evocative sense — 'salt and diesel' instantly places a working harbour.",
+                reasoning:
+                  "Smell is the most evocative sense — 'salt and diesel' instantly places a working harbour.",
                 working: "\\text{olfactory}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "It grounds the scene before any action — the reader is 'there' from line one.",
+                reasoning:
+                  "It grounds the scene before any action — the reader is 'there' from line one.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1176,22 +1230,26 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Structural arc",
-                statement: "Paragraphs move the reader through labour → emotion → release.",
+                statement:
+                  "Paragraphs move the reader through labour → emotion → release.",
               },
             ],
             steps: [
               {
-                reasoning: "Paragraph 1: methodical work — counting, manifest, cargo.",
+                reasoning:
+                  "Paragraph 1: methodical work — counting, manifest, cargo.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Paragraph 2: the emotional turn — cello's history, girl waving.",
+                reasoning:
+                  "Paragraph 2: the emotional turn — cello's history, girl waving.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Paragraph 3: release — boarding, glittering sea, thought of sleep.",
+                reasoning:
+                  "Paragraph 3: release — boarding, glittering sea, thought of sleep.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1211,27 +1269,32 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Structural alternatives",
-                statement: "Chronological build creates anticipation; flash-forward would create mystery.",
+                statement:
+                  "Chronological build creates anticipation; flash-forward would create mystery.",
               },
             ],
             steps: [
               {
-                reasoning: "Current order builds anticipation — reader experiences departure with Tomas.",
+                reasoning:
+                  "Current order builds anticipation — reader experiences departure with Tomas.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "Starting on the ferry would create mystery about what he left and why.",
+                reasoning:
+                  "Starting on the ferry would create mystery about what he left and why.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "But it would lose the emotional build — the cello and girl would arrive as explanation, not experience.",
+                reasoning:
+                  "But it would lose the emotional build — the cello and girl would arrive as explanation, not experience.",
                 marks: 1,
                 markCode: "AO4",
               },
               {
-                reasoning: "Chronology suits a journey story — events gain weight through sequence.",
+                reasoning:
+                  "Chronology suits a journey story — events gain weight through sequence.",
                 marks: 1,
                 markCode: "AO4",
               },
@@ -1427,7 +1490,10 @@ export const lesson1021: Lesson = {
               { id: "a", text: "Alliteration + list structure" },
               { id: "b", text: "Rhyme + flashback structure" },
               { id: "c", text: "Onomatopoeia + argument structure" },
-              { id: "d", text: "Simile 'like dice in a cup' + chronological structure" },
+              {
+                id: "d",
+                text: "Simile 'like dice in a cup' + chronological structure",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1436,17 +1502,20 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Mixed analysis",
-                statement: "Identify both language devices and structural organisation.",
+                statement:
+                  "Identify both language devices and structural organisation.",
               },
             ],
             steps: [
               {
-                reasoning: "The simile is a language device; the events unfold in time order — chronological structure.",
+                reasoning:
+                  "The simile is a language device; the events unfold in time order — chronological structure.",
                 marks: 1,
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(d)** Simile 'like dice in a cup' + chronological structure",
+            finalAnswer:
+              "**(d)** Simile 'like dice in a cup' + chronological structure",
           },
         },
         {
@@ -1457,7 +1526,10 @@ export const lesson1021: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Repetition — emphasises thorough, official procedure" },
+              {
+                id: "a",
+                text: "Repetition — emphasises thorough, official procedure",
+              },
               { id: "b", text: "Hyperbole — exaggerates the paperwork" },
               { id: "c", text: "Simile — shows speed" },
               { id: "d", text: "Personification — makes the form alive" },
@@ -1474,12 +1546,14 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Stamping twice repeats the action — emphasis on methodical work before departure.",
+                reasoning:
+                  "Stamping twice repeats the action — emphasis on methodical work before departure.",
                 marks: 1,
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(a)** Repetition — emphasises thorough, official procedure",
+            finalAnswer:
+              "**(a)** Repetition — emphasises thorough, official procedure",
           },
         },
         {
@@ -1493,7 +1567,10 @@ export const lesson1021: Lesson = {
               { id: "a", text: "To reveal the ending" },
               { id: "b", text: "To introduce the girl immediately" },
               { id: "c", text: "To describe the sea voyage" },
-              { id: "d", text: "To establish setting and Tomas's working routine" },
+              {
+                id: "d",
+                text: "To establish setting and Tomas's working routine",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1502,17 +1579,20 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Opening",
-                statement: "The opening grounds the reader in place and routine.",
+                statement:
+                  "The opening grounds the reader in place and routine.",
               },
             ],
             steps: [
               {
-                reasoning: "Paragraph 1 sets the harbour, the smell and Tomas's careful counting — routine before departure.",
+                reasoning:
+                  "Paragraph 1 sets the harbour, the smell and Tomas's careful counting — routine before departure.",
                 marks: 1,
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(d)** To establish setting and Tomas's working routine",
+            finalAnswer:
+              "**(d)** To establish setting and Tomas's working routine",
           },
         },
         {
@@ -1540,7 +1620,8 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Thinking about sleep for the first time in nine days signals the end of the work period — closure.",
+                reasoning:
+                  "Thinking about sleep for the first time in nine days signals the end of the work period — closure.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1568,12 +1649,14 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Imagery and mood",
-                statement: "'Dark' hints at danger; 'glittering' at beauty — combined, awe.",
+                statement:
+                  "'Dark' hints at danger; 'glittering' at beauty — combined, awe.",
               },
             ],
             steps: [
               {
-                reasoning: "The contrasting adjectives create a mood of wonder tinged with the unknown.",
+                reasoning:
+                  "The contrasting adjectives create a mood of wonder tinged with the unknown.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1595,12 +1678,14 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Structure",
-                statement: "Three paragraphs: harbour/work, jetty/farewell, boarding/departure.",
+                statement:
+                  "Three paragraphs: harbour/work, jetty/farewell, boarding/departure.",
               },
             ],
             steps: [
               {
-                reasoning: "Count the paragraph blocks separated by blank lines: 3.",
+                reasoning:
+                  "Count the paragraph blocks separated by blank lines: 3.",
                 working: "\\text{3}",
                 marks: 1,
                 markCode: "AO2",
@@ -1632,7 +1717,8 @@ export const lesson1021: Lesson = {
               {
                 kind: "skill",
                 name: "Mixed counting",
-                statement: "Count language devices and structural elements separately.",
+                statement:
+                  "Count language devices and structural elements separately.",
               },
             ],
             steps: [
@@ -1677,7 +1763,8 @@ export const lesson1021: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Counting/work, the jetty farewell, boarding — three stages.",
+                reasoning:
+                  "Counting/work, the jetty farewell, boarding — three stages.",
                 working: "\\text{3}",
                 marks: 1,
                 markCode: "AO2",
@@ -1753,18 +1840,21 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Simile and tension",
-                statement: "The simile makes the cargo seem randomly tumbling — unsettled.",
+                statement:
+                  "The simile makes the cargo seem randomly tumbling — unsettled.",
               },
             ],
             steps: [
               {
-                reasoning: "'Like dice in a cup' compares crates to tumbling dice — random, unstable motion.",
+                reasoning:
+                  "'Like dice in a cup' compares crates to tumbling dice — random, unstable motion.",
                 working: "\\text{simile}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Effect: suggests the precious cargo (and Tomas's situation) feels precarious — quiet tension.",
+                reasoning:
+                  "Effect: suggests the precious cargo (and Tomas's situation) feels precarious — quiet tension.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1784,23 +1874,27 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Structure and journey",
-                statement: "Time-order structure mirrors the voyage's progression.",
+                statement:
+                  "Time-order structure mirrors the voyage's progression.",
               },
             ],
             steps: [
               {
-                reasoning: "The extract moves forward in time: dusk counting → horn → boarding → open sea.",
+                reasoning:
+                  "The extract moves forward in time: dusk counting → horn → boarding → open sea.",
                 working: "\\text{chronology}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "This mirrors the voyage itself — departure, crossing, arrival.",
+                reasoning:
+                  "This mirrors the voyage itself — departure, crossing, arrival.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "Ending on the sea ahead makes the reader look forward with Tomas.",
+                reasoning:
+                  "Ending on the sea ahead makes the reader look forward with Tomas.",
                 marks: 1,
                 markCode: "AO4",
               },
@@ -1820,28 +1914,33 @@ export const lesson1021: Lesson = {
               {
                 kind: "technique",
                 name: "Integrated analysis",
-                statement: "PEE applied to both a language device and a structural feature.",
+                statement:
+                  "PEE applied to both a language device and a structural feature.",
               },
             ],
             steps: [
               {
-                reasoning: "Language: short action sentence 'signed... stamped... climbed aboard' gives brisk pace.",
+                reasoning:
+                  "Language: short action sentence 'signed... stamped... climbed aboard' gives brisk pace.",
                 working: "\\text{language}",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Language: 'dark and glittering' imagery creates awe and possibility.",
+                reasoning:
+                  "Language: 'dark and glittering' imagery creates awe and possibility.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Structure: the paragraph resolves the chronological build — work done, departure complete.",
+                reasoning:
+                  "Structure: the paragraph resolves the chronological build — work done, departure complete.",
                 marks: 1,
                 markCode: "AO3",
               },
               {
-                reasoning: "Together: brisk actions plus vast imagery plus quiet ending = relief and anticipation.",
+                reasoning:
+                  "Together: brisk actions plus vast imagery plus quiet ending = relief and anticipation.",
                 marks: 1,
                 markCode: "AO4",
               },

@@ -12,17 +12,37 @@ export const lesson32: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "Proofread", definition: "To check your writing carefully for mistakes after you finish." },
-    { term: "Spelling", definition: "The correct arrangement of letters in a word." },
-    { term: "Punctuation", definition: "Marks like full stops, commas and question marks that organise sentences." },
-    { term: "Homophone", definition: "Words that sound the same but have different meanings: their/there/they're." },
-    { term: "Capital letter", definition: "The large form of a letter, used at sentence starts and for names." },
+    {
+      term: "Proofread",
+      definition:
+        "To check your writing carefully for mistakes after you finish.",
+    },
+    {
+      term: "Spelling",
+      definition: "The correct arrangement of letters in a word.",
+    },
+    {
+      term: "Punctuation",
+      definition:
+        "Marks like full stops, commas and question marks that organise sentences.",
+    },
+    {
+      term: "Homophone",
+      definition:
+        "Words that sound the same but have different meanings: their/there/they're.",
+    },
+    {
+      term: "Capital letter",
+      definition:
+        "The large form of a letter, used at sentence starts and for names.",
+    },
   ],
   concepts: [
     {
       id: "mla2-u3-spelling-punctuation",
       title: "Spelling rules and punctuation basics",
-      skill: "Apply common spelling rules and punctuation marks correctly in writing.",
+      skill:
+        "Apply common spelling rules and punctuation marks correctly in writing.",
       lesson: {
         sections: [
           {
@@ -39,12 +59,21 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Spelling rules", statement: "i before e; double consonant; y→i before -ed/-es" },
-          { name: "Punctuation", statement: "Capital start; . ? ! endings; commas in lists; ' for possession/contractions" },
+          {
+            name: "Spelling rules",
+            statement: "i before e; double consonant; y→i before -ed/-es",
+          },
+          {
+            name: "Punctuation",
+            statement:
+              "Capital start; . ? ! endings; commas in lists; ' for possession/contractions",
+          },
         ],
         workedExample: {
-          problem: "Correct this sentence: 'on saturday i playd footbal with my freinds.'",
-          solution: "'On Saturday I played football with my friends.' — capital O, 'played' (double l), 'football' spelling, 'friends'.",
+          problem:
+            "Correct this sentence: 'on saturday i playd footbal with my freinds.'",
+          solution:
+            "'On Saturday I played football with my friends.' — capital O, 'played' (double l), 'football' spelling, 'friends'.",
         },
       },
       questions: [
@@ -65,10 +94,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question punctuation", statement: "Questions start with a capital and end with a question mark." },
+              {
+                kind: "convention",
+                name: "Question punctuation",
+                statement:
+                  "Questions start with a capital and end with a question mark.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — capital W + question mark is correct.", working: "Where are you going?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — capital W + question mark is correct.",
+                working: "Where are you going?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Where are you going?",
             commonErrors: ["Missing the question mark or capital."],
@@ -83,15 +123,37 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Spelling rules for -ed", statement: "y→i before -ed; double consonant after short vowel; otherwise +ed." },
+              {
+                kind: "convention",
+                name: "Spelling rules for -ed",
+                statement:
+                  "y→i before -ed; double consonant after short vowel; otherwise +ed.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'studied' (y→i).", working: "studied", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'stopped' (double p).", working: "stopped", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'planned' (double n).", working: "planned", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'studied' (y→i).",
+                working: "studied",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — 'stopped' (double p).",
+                working: "stopped",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — 'planned' (double n).",
+                working: "planned",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "studied; stopped; planned",
-            commonErrors: ["'studyed', 'stoped', 'planed' — missing spelling rules."],
+            commonErrors: [
+              "'studyed', 'stoped', 'planed' — missing spelling rules.",
+            ],
             examinerNote: "Each correct spelling earns 1 mark.",
           },
         },
@@ -103,16 +165,43 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Homophones", statement: "their = possession; there = place; they're = they are; your = possession; you're = you are." },
+              {
+                kind: "convention",
+                name: "Homophones",
+                statement:
+                  "their = possession; there = place; they're = they are; your = possession; you're = you are.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'They're going to the park' (they are).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'Is this your bag?' (possession).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — explains 'they're = they are' contraction.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains 'your' shows belonging.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'They're going to the park' (they are).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Is this your bag?' (possession).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains 'they're = they are' contraction.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains 'your' shows belonging.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "They're (they are); your (belonging).",
-            commonErrors: ["Choosing 'their' for 'they are' or 'you're' for possession."],
+            commonErrors: [
+              "Choosing 'their' for 'they are' or 'you're' for possession.",
+            ],
             examinerNote: "Both choices plus explanations needed.",
           },
         },
@@ -122,26 +211,89 @@ export const lesson32: Lesson = {
           totalMarks: 7,
           stem: "Proofread this paragraph and rewrite it correctly: 'on sunday me and my freind went to the park. we playd football and had a great time. it was funner then last week'",
           parts: [
-            { label: "a", prompt: "Rewrite the paragraph with correct spelling and punctuation.", marks: 3 },
-            { label: "b", prompt: "List three errors you found and fixed.", marks: 2 },
-            { label: "c", prompt: "Explain why 'funner' and 'then' were wrong.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Rewrite the paragraph with correct spelling and punctuation.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "List three errors you found and fixed.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why 'funner' and 'then' were wrong.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Proofreading", statement: "Spelling rules, punctuation, and correct adjective forms (more fun, than)." },
+              {
+                kind: "convention",
+                name: "Proofreading",
+                statement:
+                  "Spelling rules, punctuation, and correct adjective forms (more fun, than).",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — 'On Sunday my friend and I went to the park.' capitals + 'friend' + word order.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — 'We played football and had a great time. It was more fun than last week.' — 'played', 'more fun', 'than'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — full stops and capitals throughout.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — three real errors identified (spelling, punctuation, word choice).", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — errors correctly diagnosed.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion D: Writing — 'fun' is a long adjective → 'more fun' not 'funner'.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — 'than' for comparison, 'then' for time sequence.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'On Sunday my friend and I went to the park.' capitals + 'friend' + word order.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'We played football and had a great time. It was more fun than last week.' — 'played', 'more fun', 'than'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — full stops and capitals throughout.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — three real errors identified (spelling, punctuation, word choice).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — errors correctly diagnosed.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — 'fun' is a long adjective → 'more fun' not 'funner'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — 'than' for comparison, 'then' for time sequence.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Corrected paragraph: 'On Sunday my friend and I went to the park. We played football and had a great time. It was more fun than last week.' + 3 errors listed + explanations.",
-            commonErrors: ["Changing meaning while correcting.", "Missing 'my friend and I' word order."],
+            finalAnswer:
+              "Corrected paragraph: 'On Sunday my friend and I went to the park. We played football and had a great time. It was more fun than last week.' + 3 errors listed + explanations.",
+            commonErrors: [
+              "Changing meaning while correcting.",
+              "Missing 'my friend and I' word order.",
+            ],
             examinerNote: "Corrections must preserve the original meaning.",
           },
         },
@@ -162,10 +314,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Spelling patterns", statement: "Common irregular spellings like 'believe' must be learned." },
+              {
+                kind: "convention",
+                name: "Spelling patterns",
+                statement:
+                  "Common irregular spellings like 'believe' must be learned.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'believe' is the correct spelling.", working: "believe", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'believe' is the correct spelling.",
+                working: "believe",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** believe",
             commonErrors: ["'beleive' — the classic i/e swap."],
@@ -189,10 +352,21 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "End marks", statement: "Exclamation marks show strong feeling; full stops end statements." },
+              {
+                kind: "convention",
+                name: "End marks",
+                statement:
+                  "Exclamation marks show strong feeling; full stops end statements.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — '!' shows excitement correctly.", working: "What a fantastic goal!", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — '!' shows excitement correctly.",
+                working: "What a fantastic goal!",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** What a fantastic goal!",
             commonErrors: ["Using a full stop for an exclamation."],
@@ -216,10 +390,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Apostrophes", statement: "Apostrophe + s shows possession: Tom's bag." },
+              {
+                kind: "convention",
+                name: "Apostrophes",
+                statement: "Apostrophe + s shows possession: Tom's bag.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Tom's' is the correct possessive form.", working: "Tom's bag", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Tom's' is the correct possessive form.",
+                working: "Tom's bag",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** That is Tom's bag.",
             commonErrors: ["Missing the apostrophe."],
@@ -234,13 +418,31 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Common misspellings", statement: "'Friend' (i before e) and 'Wednesday' are common spelling traps." },
+              {
+                kind: "convention",
+                name: "Common misspellings",
+                statement:
+                  "'Friend' (i before e) and 'Wednesday' are common spelling traps.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct spellings: 'friend' and 'Wednesday'.", working: "friend; Wednesday", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — both used in correct sentences with capitals.", working: "My friend ... on Wednesday.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct spellings: 'friend' and 'Wednesday'.",
+                working: "friend; Wednesday",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — both used in correct sentences with capitals.",
+                working: "My friend ... on Wednesday.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "friend — e.g. 'My friend is kind.'; Wednesday — e.g. 'We have PE on Wednesday.'",
+            finalAnswer:
+              "friend — e.g. 'My friend is kind.'; Wednesday — e.g. 'We have PE on Wednesday.'",
             commonErrors: ["'freind' keeps the letters swapped."],
             examinerNote: "Both spellings and sentences needed.",
           },
@@ -252,17 +454,32 @@ export const lesson32: Lesson = {
           stem: "Here are five words: receive, beleive, people, definately, friend. How many are spelled CORRECTLY? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 2 },
-            ],
+            parts: [{ label: "a", answer: 2 }],
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Common spellings", statement: "receive, people, friend are correct; beleive and definately are wrong." },
+              {
+                kind: "convention",
+                name: "Common spellings",
+                statement:
+                  "receive, people, friend are correct; beleive and definately are wrong.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct: receive, people, friend (beleive and definately are wrong) = 3.", working: "3", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — recount confirms the answer.", working: "3", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct: receive, people, friend (beleive and definately are wrong) = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — recount confirms the answer.",
+                working: "3",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'beleive' or 'definately' as correct."],
@@ -277,16 +494,43 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Homophones", statement: "their = possession; there = place; they're = they are; your = possession; you're = you are." },
+              {
+                kind: "convention",
+                name: "Homophones",
+                statement:
+                  "their = possession; there = place; they're = they are; your = possession; you're = you are.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Their dog' (belonging to them).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'You're going to love this' (you are).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — explains 'their' shows belonging.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — explains 'you're' = you are.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Their dog' (belonging to them).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'You're going to love this' (you are).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains 'their' shows belonging.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explains 'you're' = you are.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Their (possession); You're (you are).",
-            commonErrors: ["Choosing 'there' for possession or 'your' for 'you are'."],
+            commonErrors: [
+              "Choosing 'there' for possession or 'your' for 'you are'.",
+            ],
             examinerNote: "Both choices plus explanations needed.",
           },
         },
@@ -296,25 +540,82 @@ export const lesson32: Lesson = {
           totalMarks: 6,
           stem: "Proofread this paragraph and rewrite it correctly: 'on my birthday i got a presant from my aunt. she is gratefull and kind. we had cake and played games all afternoon.'",
           parts: [
-            { label: "a", prompt: "Rewrite the paragraph with correct spelling and punctuation.", marks: 3 },
-            { label: "b", prompt: "List three errors you found and fixed.", marks: 2 },
-            { label: "c", prompt: "Explain why 'presant' and 'gratefull' were wrong.", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Rewrite the paragraph with correct spelling and punctuation.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "List three errors you found and fixed.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain why 'presant' and 'gratefull' were wrong.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Proofreading", statement: "Spelling rules and punctuation must be corrected while preserving meaning." },
+              {
+                kind: "convention",
+                name: "Proofreading",
+                statement:
+                  "Spelling rules and punctuation must be corrected while preserving meaning.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — 'On my birthday I got a present from my aunt.' — capitals + 'present'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — 'She is grateful and kind.' — 'grateful' one t.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — full stops and capitals throughout.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — three real errors identified.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — errors correctly diagnosed.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion D: Writing — 'present' (gift) and 'grateful' (thankful) are common traps.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'On my birthday I got a present from my aunt.' — capitals + 'present'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'She is grateful and kind.' — 'grateful' one t.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — full stops and capitals throughout.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — three real errors identified.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — errors correctly diagnosed.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — 'present' (gift) and 'grateful' (thankful) are common traps.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Corrected paragraph + three errors listed + explanation of the spelling traps.",
-            commonErrors: ["'gratefull' keeps double l — it is 'grateful'.", "Changing the meaning while correcting."],
+            finalAnswer:
+              "Corrected paragraph + three errors listed + explanation of the spelling traps.",
+            commonErrors: [
+              "'gratefull' keeps double l — it is 'grateful'.",
+              "Changing the meaning while correcting.",
+            ],
             examinerNote: "Corrections must preserve the original meaning.",
           },
         },
@@ -335,10 +636,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "its vs it's", statement: "'Its' = belonging to it; 'it's' = it is." },
+              {
+                kind: "convention",
+                name: "its vs it's",
+                statement: "'Its' = belonging to it; 'it's' = it is.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'its tail' shows possession, no apostrophe.", working: "its tail", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'its tail' shows possession, no apostrophe.",
+                working: "its tail",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** The dog wagged its tail.",
             commonErrors: ["Using 'it's' (it is) for possession."],
@@ -365,11 +676,26 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in notices", statement: "Dates and counts are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in notices",
+                statement:
+                  "Dates and counts are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — '20 May'.", working: "20", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'six races'.", working: "6", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — '20 May'.",
+                working: "20",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'six races'.",
+                working: "6",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 20 (b) 6",
             commonErrors: ["Answering 9 — that is start time, not races."],
@@ -393,10 +719,20 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Commas in lists", statement: "Commas separate items in a list." },
+              {
+                kind: "convention",
+                name: "Commas in lists",
+                statement: "Commas separate items in a list.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — commas between list items are correct.", working: "apples, oranges and bananas", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — commas between list items are correct.",
+                working: "apples, oranges and bananas",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** I bought apples, oranges and bananas.",
             commonErrors: ["Missing commas or comma in wrong place."],
@@ -416,16 +752,24 @@ export const lesson32: Lesson = {
           stem: "How many sentences are in this note? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 3 },
-            ],
+            parts: [{ label: "a", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sentence counting", statement: "Each full stop or end mark signals a new sentence." },
+              {
+                kind: "convention",
+                name: "Sentence counting",
+                statement: "Each full stop or end mark signals a new sentence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — three sentences end with . . !", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — three sentences end with . . !",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting clauses as sentences."],
@@ -438,26 +782,89 @@ export const lesson32: Lesson = {
           totalMarks: 7,
           stem: "Write a short note to a classmate about a change to today's lesson, then check it carefully.",
           parts: [
-            { label: "a", prompt: "Write three sentences with the change, the time and what to bring.", marks: 2 },
-            { label: "b", prompt: "Use a capital at each start and the correct end mark (including one exclamation if needed).", marks: 2 },
-            { label: "c", prompt: "Check spelling of three common trap words (because, friend, Wednesday, etc.).", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Write three sentences with the change, the time and what to bring.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Use a capital at each start and the correct end mark (including one exclamation if needed).",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Check spelling of three common trap words (because, friend, Wednesday, etc.).",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Note writing", statement: "Clear sentences + capitals + end marks + correct spelling." },
+              {
+                kind: "convention",
+                name: "Note writing",
+                statement:
+                  "Clear sentences + capitals + end marks + correct spelling.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — three clear sentences covering all details.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — correct grammar.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — capitals at sentence starts.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — correct end marks including !.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — three trap words spelled correctly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — note is clear and readable.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion D: Writing — final version error-free.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — three clear sentences covering all details.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — correct grammar.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — capitals at sentence starts.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct end marks including !.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — three trap words spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — note is clear and readable.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — final version error-free.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Three-sentence note + capitals/end marks + correct trap-word spelling.",
-            commonErrors: ["'becuase'/'freind' spelling errors.", "Missing capitals."],
+            finalAnswer:
+              "Three-sentence note + capitals/end marks + correct trap-word spelling.",
+            commonErrors: [
+              "'becuase'/'freind' spelling errors.",
+              "Missing capitals.",
+            ],
             examinerNote: "Note must be genuinely useful and error-free.",
           },
         },
@@ -466,7 +873,8 @@ export const lesson32: Lesson = {
     {
       id: "mla2-u3-proofreading",
       title: "Proofreading strategies",
-      skill: "Use systematic strategies to find and fix errors in your own writing.",
+      skill:
+        "Use systematic strategies to find and fix errors in your own writing.",
       lesson: {
         sections: [
           {
@@ -483,11 +891,17 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Proofreading routine", statement: "Read aloud → check sentences → check verbs → check spelling" },
+          {
+            name: "Proofreading routine",
+            statement:
+              "Read aloud → check sentences → check verbs → check spelling",
+          },
         ],
         workedExample: {
-          problem: "You wrote: 'She don't like apples.' What is the error and fix?",
-          solution: "Error: 'don't' with 'she' — third person needs 'doesn't'. Fix: 'She doesn't like apples.'",
+          problem:
+            "You wrote: 'She don't like apples.' What is the error and fix?",
+          solution:
+            "Error: 'don't' with 'she' — third person needs 'doesn't'. Fix: 'She doesn't like apples.'",
         },
       },
       questions: [
@@ -508,13 +922,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Proofreading", statement: "Checking writing for errors after finishing." },
+              {
+                kind: "definition",
+                name: "Proofreading",
+                statement: "Checking writing for errors after finishing.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — proofreading = finding and fixing mistakes.", working: "find and fix mistakes", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — proofreading = finding and fixing mistakes.",
+                working: "find and fix mistakes",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** To find and fix mistakes",
-            commonErrors: ["Thinking proofreading means rewriting the whole text."],
+            commonErrors: [
+              "Thinking proofreading means rewriting the whole text.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -526,11 +952,26 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Proofreading routine", statement: "Read aloud; check sentences; check verbs; check spelling." },
+              {
+                kind: "skill",
+                name: "Proofreading routine",
+                statement:
+                  "Read aloud; check sentences; check verbs; check spelling.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — first correct step (e.g. read aloud).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — second correct step (check sentences/verbs/spelling).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — first correct step (e.g. read aloud).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — second correct step (check sentences/verbs/spelling).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. read aloud + check verbs",
             commonErrors: ["Listing content ideas instead of checking steps."],
@@ -545,15 +986,41 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Auditory proofreading", statement: "Spoken English sounds wrong when grammar/word order is wrong." },
+              {
+                kind: "skill",
+                name: "Auditory proofreading",
+                statement:
+                  "Spoken English sounds wrong when grammar/word order is wrong.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — your ear detects unnatural phrasing that eyes skip.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — reading aloud slows you down and reveals missing words/punctuation.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — explanation is clear and accurate.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — relates to real spoken English accuracy.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — your ear detects unnatural phrasing that eyes skip.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — reading aloud slows you down and reveals missing words/punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explanation is clear and accurate.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — relates to real spoken English accuracy.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Reading aloud makes errors 'sound' wrong; your ear catches what your eyes miss.",
+            finalAnswer:
+              "Reading aloud makes errors 'sound' wrong; your ear catches what your eyes miss.",
             commonErrors: ["Saying only 'it helps' without explaining how."],
             examinerNote: "Must explain the mechanism (sound vs sight).",
           },
@@ -564,27 +1031,97 @@ export const lesson32: Lesson = {
           totalMarks: 8,
           stem: "Write a short paragraph, then proofread it using the four-step routine.",
           parts: [
-            { label: "a", prompt: "Write a 4-sentence paragraph about your weekend (past simple).", marks: 3 },
-            { label: "b", prompt: "Apply the routine: read aloud (note 2 issues), check sentences (note 1), check verbs (note 1), check spelling (note 1).", marks: 3 },
-            { label: "c", prompt: "Write the final corrected paragraph.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write a 4-sentence paragraph about your weekend (past simple).",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Apply the routine: read aloud (note 2 issues), check sentences (note 1), check verbs (note 1), check spelling (note 1).",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Write the final corrected paragraph.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Proofreading process", statement: "Systematic checking produces a cleaner final text." },
+              {
+                kind: "skill",
+                name: "Proofreading process",
+                statement: "Systematic checking produces a cleaner final text.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — four sentences about a real weekend.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — attempt in past simple with some errors for proofreading.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — coherent paragraph structure.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — routine applied systematically with notes at each step.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — identified issues are real errors or improvements.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion D: Writing — notes show understanding of each check.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final version has noticeably fewer errors.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — final paragraph is clean and readable.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — four sentences about a real weekend.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — attempt in past simple with some errors for proofreading.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — coherent paragraph structure.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — routine applied systematically with notes at each step.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — identified issues are real errors or improvements.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — notes show understanding of each check.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final version has noticeably fewer errors.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — final paragraph is clean and readable.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Paragraph + completed 4-step check + improved final version.",
-            commonErrors: ["Proofreading notes that don't match real errors.", "Final version identical to draft."],
+            finalAnswer:
+              "Paragraph + completed 4-step check + improved final version.",
+            commonErrors: [
+              "Proofreading notes that don't match real errors.",
+              "Final version identical to draft.",
+            ],
             examinerNote: "The final version should show improvement.",
           },
         },
@@ -605,13 +1142,26 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Proofreading routine", statement: "Step 1: read aloud — your ear catches errors your eye misses." },
+              {
+                kind: "skill",
+                name: "Proofreading routine",
+                statement:
+                  "Step 1: read aloud — your ear catches errors your eye misses.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — the routine starts with reading aloud.", working: "read aloud", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — the routine starts with reading aloud.",
+                working: "read aloud",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Read your writing aloud",
-            commonErrors: ["Starting with spelling — the routine has an order."],
+            commonErrors: [
+              "Starting with spelling — the routine has an order.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -623,7 +1173,10 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It stops your brain from auto-correcting, so wrong spellings stand out" },
+              {
+                id: "a",
+                text: "It stops your brain from auto-correcting, so wrong spellings stand out",
+              },
               { id: "b", text: "It changes the meaning" },
               { id: "c", text: "It makes the text shorter" },
               { id: "d", text: "It is faster than reading normally" },
@@ -632,12 +1185,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Backwards reading", statement: "Reading backwards prevents automatic correction and exposes misspellings." },
+              {
+                kind: "skill",
+                name: "Backwards reading",
+                statement:
+                  "Reading backwards prevents automatic correction and exposes misspellings.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — backwards reading breaks the 'auto-correct' habit.", working: "auto-correcting", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — backwards reading breaks the 'auto-correct' habit.",
+                working: "auto-correcting",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** It stops your brain from auto-correcting, so wrong spellings stand out",
+            finalAnswer:
+              "**(a)** It stops your brain from auto-correcting, so wrong spellings stand out",
             commonErrors: ["Thinking it is just a fun trick with no purpose."],
             examinerNote: "B1 for (b).",
           },
@@ -659,13 +1224,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Third-person -s", statement: "He/she/it + verb-s in present simple: 'She goes'." },
+              {
+                kind: "convention",
+                name: "Third-person -s",
+                statement: "He/she/it + verb-s in present simple: 'She goes'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she go' should be 'she goes' — agreement error.", working: "missing -s", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'she go' should be 'she goes' — agreement error.",
+                working: "missing -s",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** A verb agreement error (missing -s)",
-            commonErrors: ["Calling it a spelling error — the letters are fine, the form is wrong."],
+            commonErrors: [
+              "Calling it a spelling error — the letters are fine, the form is wrong.",
+            ],
             examinerNote: "D1 for (c).",
           },
         },
@@ -677,11 +1254,25 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Agreement and did + base", statement: "'We were' (be agreement); didn't + base verb 'go'." },
+              {
+                kind: "convention",
+                name: "Agreement and did + base",
+                statement: "'We were' (be agreement); didn't + base verb 'go'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'We were late for school.' (capital + were).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'I didn't go home.' (base form after didn't).", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'We were late for school.' (capital + were).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I didn't go home.' (base form after didn't).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "'We were late for school.' 'I didn't go home.'",
             commonErrors: ["Keeping 'went' after 'didn't'."],
@@ -701,21 +1292,37 @@ export const lesson32: Lesson = {
           stem: "How many errors can you find in this draft? Give the number of errors you identify (spelling, tense, agreement, punctuation).",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 7 },
-            ],
+            parts: [{ label: "a", answer: 7 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Error spotting", statement: "Check spelling (freind), tense (go→went, play→played), agreement (we was→were), capitals and punctuation." },
+              {
+                kind: "skill",
+                name: "Error spotting",
+                statement:
+                  "Check spelling (freind), tense (go→went, play→played), agreement (we was→were), capitals and punctuation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — errors: 'last' capital, 'i' capital, 'go'→'went', 'freind'→'friend', 'play'→'played', 'it' capital, 'we was'→'we were' = 7.", working: "7", marks: 1, markCode: "B" },
-              { reasoning: "Criterion D: Writing — recount confirms seven distinct errors.", working: "7", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion B: Reading — errors: 'last' capital, 'i' capital, 'go'→'went', 'freind'→'friend', 'play'→'played', 'it' capital, 'we was'→'we were' = 7.",
+                working: "7",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — recount confirms seven distinct errors.",
+                working: "7",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "7",
             commonErrors: ["Missing the tense errors or the lowercase 'i'."],
-            examinerNote: "Accept 7 (capitals x3, tense x2, spelling x1, agreement x1).",
+            examinerNote:
+              "Accept 7 (capitals x3, tense x2, spelling x1, agreement x1).",
           },
         },
         {
@@ -726,15 +1333,41 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Proofreading routine", statement: "Read aloud → check sentences → check verbs → check spelling." },
+              {
+                kind: "skill",
+                name: "Proofreading routine",
+                statement:
+                  "Read aloud → check sentences → check verbs → check spelling.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — names the four steps correctly.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion C: Speaking — explains why reading aloud helps (ear catches what eyes miss).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — explains checking sentences (capitals, end marks) and verbs (tense, agreement).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — explanation is clear and complete.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — names the four steps correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — explains why reading aloud helps (ear catches what eyes miss).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — explains checking sentences (capitals, end marks) and verbs (tense, agreement).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — explanation is clear and complete.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Read aloud (catch unnatural phrasing), check sentences (capitals/end marks), check verbs (tense/agreement), check spelling (homophones, -ed forms).",
+            finalAnswer:
+              "Read aloud (catch unnatural phrasing), check sentences (capitals/end marks), check verbs (tense/agreement), check spelling (homophones, -ed forms).",
             commonErrors: ["Listing steps without explaining why."],
             examinerNote: "All four steps plus purpose needed.",
           },
@@ -751,25 +1384,78 @@ export const lesson32: Lesson = {
           },
           stem: "Proofread this draft email and rewrite it correctly.",
           parts: [
-            { label: "a", prompt: "Rewrite the email with correct capitals, spelling and punctuation.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Rewrite the email with correct capitals, spelling and punctuation.",
+              marks: 3,
+            },
             { label: "b", prompt: "List three errors you fixed.", marks: 2 },
-            { label: "c", prompt: "Explain which proofreading step would catch each error type.", marks: 1 },
+            {
+              label: "c",
+              prompt:
+                "Explain which proofreading step would catch each error type.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Email proofreading", statement: "Systematic checking fixes capitals, spelling and punctuation." },
+              {
+                kind: "skill",
+                name: "Email proofreading",
+                statement:
+                  "Systematic checking fixes capitals, spelling and punctuation.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — 'Subject: Party' / 'Hi Tom,' — capitals.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — 'Saturday', 'friend' — spelling.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — end marks and paragraph breaks correct.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — three real errors listed.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — errors correctly identified.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion D: Writing — matches errors to steps (sentences → spelling).", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'Subject: Party' / 'Hi Tom,' — capitals.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'Saturday', 'friend' — spelling.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — end marks and paragraph breaks correct.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — three real errors listed.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — errors correctly identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — matches errors to steps (sentences → spelling).",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Corrected email + three errors + step mapping.",
-            commonErrors: ["Missing the name capitalization or 'freind'.", "Changing the friendly tone."],
+            commonErrors: [
+              "Missing the name capitalization or 'freind'.",
+              "Changing the friendly tone.",
+            ],
             examinerNote: "Informal tone must be preserved.",
           },
         },
@@ -790,13 +1476,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Proofreading routine", statement: "Step 2: check sentences — capitals and end marks." },
+              {
+                kind: "skill",
+                name: "Proofreading routine",
+                statement: "Step 2: check sentences — capitals and end marks.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — sentence-level punctuation is checked early in the routine.", working: "capitals + end marks", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — sentence-level punctuation is checked early in the routine.",
+                working: "capitals + end marks",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** Capitals at sentence starts and end marks",
-            commonErrors: ["Checking content ideas first — proofreading is about errors, not ideas."],
+            commonErrors: [
+              "Checking content ideas first — proofreading is about errors, not ideas.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -820,11 +1518,27 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Figures in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Figures in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'three–one' → our team scored 3.", working: "3", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'two hundred spectators'.", working: "200", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'three–one' → our team scored 3.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — 'two hundred spectators'.",
+                working: "200",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 3 (b) 200",
             commonErrors: ["Answering 1 — that is the losing score."],
@@ -848,10 +1562,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "doesn't + base form", statement: "Third person negative: doesn't + base verb." },
+              {
+                kind: "convention",
+                name: "doesn't + base form",
+                statement: "Third person negative: doesn't + base verb.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'doesn't like' is correct.", working: "doesn't like", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'doesn't like' is correct.",
+                working: "doesn't like",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** She doesn't like homework.",
             commonErrors: ["'don't' with 'she' — needs 'doesn't'."],
@@ -871,19 +1594,29 @@ export const lesson32: Lesson = {
           stem: "How many books may students borrow at one time? Give the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 2 },
-            ],
+            parts: [{ label: "a", answer: 2 }],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in context", statement: "Quantities in a text are key details to locate accurately." },
+              {
+                kind: "skill",
+                name: "Numbers in context",
+                statement:
+                  "Quantities in a text are key details to locate accurately.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'borrow two books'.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — 'borrow two books'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
-            commonErrors: ["Answering 8 or 4 — those are opening/closing hours."],
+            commonErrors: [
+              "Answering 8 or 4 — those are opening/closing hours.",
+            ],
             examinerNote: "Accept 2 only.",
           },
         },
@@ -893,26 +1626,86 @@ export const lesson32: Lesson = {
           totalMarks: 7,
           stem: "Write a short paragraph, then proofread it using the full four-step routine.",
           parts: [
-            { label: "a", prompt: "Write a four-sentence paragraph about your favourite food.", marks: 2 },
-            { label: "b", prompt: "Apply the routine: note one issue at each step (read aloud, sentences, verbs, spelling).", marks: 3 },
-            { label: "c", prompt: "Write the final corrected paragraph.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Write a four-sentence paragraph about your favourite food.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Apply the routine: note one issue at each step (read aloud, sentences, verbs, spelling).",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Write the final corrected paragraph.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Proofreading process", statement: "Systematic checking produces a cleaner final text." },
+              {
+                kind: "skill",
+                name: "Proofreading process",
+                statement: "Systematic checking produces a cleaner final text.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — four sentences about a real topic.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion D: Writing — coherent paragraph.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — routine applied at all four steps.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion B: Reading — identified issues are real.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion D: Writing — notes show understanding.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — final version noticeably cleaner.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion B: Reading — final paragraph reads well.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — four sentences about a real topic.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — coherent paragraph.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — routine applied at all four steps.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — identified issues are real.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion D: Writing — notes show understanding.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — final version noticeably cleaner.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — final paragraph reads well.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Paragraph + four-step check + improved final version.",
-            commonErrors: ["Notes that don't match real errors.", "Final identical to draft."],
+            finalAnswer:
+              "Paragraph + four-step check + improved final version.",
+            commonErrors: [
+              "Notes that don't match real errors.",
+              "Final identical to draft.",
+            ],
             examinerNote: "The final version should show improvement.",
           },
         },

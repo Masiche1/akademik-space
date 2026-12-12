@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, atomFigure, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "s8-u3-lesson-3-2",
@@ -63,10 +64,12 @@ export const lesson32: Lesson = {
           {
             heading: "The fossil record",
             body: "Fossils are the preserved remains or traces of organisms. Older fossils are found in deeper rock layers, so layers show the order in which organisms lived. The fossil record shows that:\n\n- Simple organisms appear in older layers and more complex ones in younger layers.\n- Many species that lived long ago are now extinct.\n- Some fossils show **transitional features** between groups, such as *Tiktaalik*, which had fish and limb-like features.\n\nGaps remain because few organisms become fossils, but new finds keep filling them in.",
+            figure: processFigure([{"title":"Simple organisms appear in older la…","icon":"arrow-right"},{"title":"Many species that lived long ago ar…","icon":"flask"},{"title":"Some fossils show transitional feat…","icon":"check-circle"}], { caption: "The fossil record" }),
           },
           {
             heading: "Anatomy and embryos",
             body: "**Homologous structures** have the same basic bone pattern but different uses. The arm of a human, the wing of a bat, and the flipper of a whale all have an upper arm bone, forearm bones, wrist and finger bones. The best explanation is that they inherited the pattern from a **common ancestor**.\n\nEmbryos of fish, chickens and humans look very alike in early development, and all have tail-like and throat-pouch structures. The more similar the embryos and anatomy, the more recently two species likely shared a common ancestor.\n\nStrong scientific conclusions use several lines of evidence together.",
+            figure: atomFigure({ caption: "Anatomy and embryos" }),
           },
         ],
         keyFormulas: [
@@ -89,6 +92,7 @@ export const lesson32: Lesson = {
             "Species X and Y have embryos that are almost identical until late in development. Species X and Z have embryos that differ early on. Which pair is more closely related, and why?",
           solution:
             "X and Y are more closely related. Their embryos stay similar for longer, which suggests they share a more recent common ancestor than X and Z.",
+          figure: acctTable(["Key point"], [["X and Y are more closely related."],["Their embryos stay similar for longer, which suggests they share a more recent…"]], { caption: "Species X and Y have embryos that are almost identical until late in…" }),
         },
       },
       questions: [
@@ -373,10 +377,12 @@ export const lesson32: Lesson = {
           {
             heading: "Natural selection",
             body: "Natural selection explains how populations adapt. It has four steps:\n\n- **Variation:** individuals in a population have different traits, caused by differences in their genes.\n- **Competition:** more offspring are born than the environment can support, so individuals compete for food, space and mates.\n- **Survival and reproduction:** individuals with traits better suited to the environment are more likely to survive and reproduce.\n- **Inheritance:** they pass the helpful genes to offspring, so over many generations the helpful trait becomes more common.\n\nIndividuals do not change during their lives to adapt. The **population** changes over generations. For example, if a few bacteria in a population carry a gene for resistance to an antibiotic, the antibiotic kills the others, and the resistant bacteria multiply.",
+            figure: processFigure([{"title":"Variation: individuals in a populat…","icon":"arrow-right"},{"title":"Competition: more offspring are bor…","icon":"flask"},{"title":"Survival and reproduction: individu…","icon":"check-circle"},{"title":"Inheritance: they pass the helpful…","icon":"book-open"}], { caption: "Natural selection" }),
           },
           {
             heading: "Artificial selection",
             body: "In **artificial selection**, humans choose which organisms breed, picking those with desired traits such as larger fruit, more milk or a calm temperament. Over many generations the desired trait becomes more common. Dogs, corn and cattle have been changed this way.\n\nThe key difference is the selecting agent: in natural selection the **environment** selects, while in artificial selection **humans** select. Humans can also use gene technologies, such as inserting a gene from one organism into another, to change traits directly.",
+            figure: acctTable(["Key point"], [["In artificial selection, humans choose which organisms breed, picking those wit…"],["Over many generations the desired trait becomes more common."],["Dogs, corn and cattle have been changed this way."],["The key difference is the selecting agent: in natural selection the environment…"]], { caption: "Artificial selection" }),
           },
         ],
         keyFormulas: [
@@ -400,6 +406,7 @@ export const lesson32: Lesson = {
             "In a population of 200 beetles, 20 are brown and the rest are green. Birds see brown beetles easily on green leaves. After many generations, brown beetles are 5 of 200. Explain the change.",
           solution:
             "Brown beetles are easier for birds to see, so fewer survive to reproduce. Green beetles survive more often and pass on their color genes, so the green trait becomes more common and brown becomes less common (from 10% to 2.5% of the population).",
+          figure: acctTable(["Key point"], [["Brown beetles are easier for birds to see, so fewer survive to reproduce."],["Green beetles survive more often and pass on their color genes, so the green tr…"],["5 of the population)."]], { caption: "In a population of 200 beetles, 20 are brown and the rest are green…" }),
         },
       },
       questions: [
@@ -696,6 +703,43 @@ export const lesson32: Lesson = {
             ],
             examinerNote:
               "(b) Allow 16.7 or 17 or 16.67 with or without %. Allow M1 for 1.5/9. (c) Reject 'finches changed their beaks to survive'. (d) Similarity and difference must be clearly stated.",
+          },
+        },
+        {
+          id: "s8-u3-natural-selection-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Evolution — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

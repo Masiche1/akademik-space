@@ -346,6 +346,58 @@ export const exam44: Lesson = {
             commonErrors: ["Adding denominators instead of multiplying them."],
           },
         },
+        {
+          id: "edpm6-u4-x4-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows values of y for different values of x. What is the value of y when x = 10?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "y values",
+                columns: ["x", "y"],
+                rows: [
+                  ["1", "5"],
+                  ["2", "7"],
+                  ["3", "9"],
+                  ["4", "11"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "y", answer: 23 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Linear rule",
+                statement:
+                  "y increases by 2 when x increases by 1, so y = 2x + 3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Find the rule from the table: y = 2x + 3.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "When x = 10: y = 2 × 10 + 3 = 23.",
+                working: "y = 2(10) + 3 = 23",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "23",
+            commonErrors: [
+              "Answering 20 or 13 — using the wrong rule or stopping at 2x.",
+            ],
+          },
+        },
       ],
     },
   ],

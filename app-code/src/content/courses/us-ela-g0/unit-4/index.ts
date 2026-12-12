@@ -9,6 +9,7 @@ export const unit4: Unit = {
   id: "ela0-u4",
   code: "4",
   title: "Writing: Opinion Pieces",
-  description: "Write opinion pieces that state a preference and give a reason.",
+  description:
+    "Write opinion pieces that state a preference and give a reason.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45],
 };

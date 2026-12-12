@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  geo,
+  graphFigure,
+  longitudinalWaveFigure,
+  pendulumFigure,
+  refractionFigure,
+  springFigure,
+  transverseWaveFigure,
+} from "../figures.ts";
 
 export const lesson12: Lesson = {
   id: "cipup-u1-lesson-1-2",
@@ -48,14 +57,44 @@ export const lesson12: Lesson = {
         sections: [
           {
             heading: "Simple harmonic motion",
+            figure: graphFigure({
+              x: [0, 6.4],
+              y: [-1.6, 1.6],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "sin", a: 1.2, b: 1, c: 0 },
+                  color: "#2563eb",
+                  label: "$x = A\\sin\\omega t$",
+                },
+              ],
+              points: [
+                { at: [3.14, 0], label: "equilibrium — max speed" },
+                { at: [1.57, 1.2], label: "max displacement" },
+              ],
+              caption:
+                "SHM: displacement is sinusoidal; velocity and acceleration are each $90^\\circ$ out of phase.",
+            }),
             body: "SHM occurs when restoring force is proportional to displacement: F = −kx, giving a = −(k/m)x = −ω²x with ω² = k/m. Solutions: displacement x = A cos(ωt + φ), velocity v = −Aω sin(ωt + φ), acceleration a = −Aω² cos(ωt + φ). Energy oscillates between kinetic (max at equilibrium) and potential (max at extremes); total E = ½kA². Pendulum: T = 2π√(L/g) — independent of mass and (for small angles) amplitude. Mass–spring: T = 2π√(m/k). Damped oscillations lose energy; driven oscillations reach resonance when driving frequency = natural frequency.",
           },
           {
             heading: "Wave properties",
+            figure: transverseWaveFigure({
+              wavelength: 4,
+              amplitude: 1.2,
+              caption:
+                "$v = f\\lambda$ — wave speed fixed by the medium; frequency set by the source.",
+            }),
             body: "All waves satisfy v = fλ. Wavefronts are perpendicular to propagation; rays are perpendicular to wavefronts. **Reflection**: angle in = angle out. **Refraction**: wave slows entering denser medium — bends toward normal; frequency unchanged, wavelength and speed change. **Diffraction**: significant when gap/obstacle ≈ wavelength. **Superposition**: waves add — interference produces constructive (in phase, amplitude adds) and destructive (antiphase, cancel) regions; stationary waves form from two identical waves travelling opposite directions with nodes (no displacement) and antinodes (max displacement). Standing wave on string: L = nλ/2.",
           },
           {
             heading: "Sound and the Doppler effect",
+            figure: longitudinalWaveFigure({
+              caption:
+                "Sound is longitudinal: compressions and rarefactions travel through the medium; a moving source bunches wavefronts ahead of it.",
+            }),
             body: "Sound is a longitudinal pressure wave needing a medium — cannot travel in vacuum. Speed depends on medium: faster in solids (elastic, dense), slower in gases; increases with temperature. Loudness ∝ amplitude² (intensity ∝ amplitude²); pitch = frequency. **Doppler effect**: moving source compresses wavefronts ahead → higher observed frequency; formula f′ = f × (v ± v₀)/(v ∓ vₛ) with signs depending on approach/recede. Applications: radar speed measurement, ultrasound blood-flow imaging, redshift of galaxies.",
           },
         ],
@@ -77,6 +116,12 @@ export const lesson12: Lesson = {
         workedExample: {
           problem:
             "A wave has frequency 500 Hz and wavelength 0.68 m. Find its speed.",
+          figure: transverseWaveFigure({
+            wavelength: 4,
+            amplitude: 1.2,
+            label: "$\\lambda = 0.68$ m",
+            caption: "$f = 500$ Hz, $\\lambda = 0.68$ m — use $v = f\\lambda$.",
+          }),
           solution: "v = fλ = 500 × 0.68 = 340 m/s.",
         },
       },
@@ -145,6 +190,67 @@ export const lesson12: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A string fixed at both ends vibrates in its third harmonic. The string is 1.2 m long. Calculate the wavelength.",
+          figure: geo({
+            view: { x: [-0.4, 1.6], y: [-1.2, 1.0] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-0.3, 0],
+                  [1.5, 0],
+                ],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 0],
+                  [0.05, 0.38],
+                  [0.1, 0.69],
+                  [0.15, 0.91],
+                  [0.2, 0.98],
+                  [0.25, 0.91],
+                  [0.3, 0.69],
+                  [0.35, 0.38],
+                  [0.4, 0],
+                  [0.45, -0.38],
+                  [0.5, -0.69],
+                  [0.55, -0.91],
+                  [0.6, -0.98],
+                  [0.65, -0.91],
+                  [0.7, -0.69],
+                  [0.75, -0.38],
+                  [0.8, 0],
+                  [0.85, 0.38],
+                  [0.9, 0.69],
+                  [0.95, 0.91],
+                  [1.0, 0.98],
+                  [1.05, 0.91],
+                  [1.1, 0.69],
+                  [1.15, 0.38],
+                  [1.2, 0],
+                ],
+                smooth: true,
+              },
+              { t: "point", at: [0.4, 0], label: "node" },
+              { t: "point", at: [0.8, 0], label: "node" },
+              { t: "point", at: [0.2, 0.98], label: "antinode" },
+              { t: "point", at: [1.0, 0.98], label: "antinode" },
+              {
+                t: "segment",
+                from: [0, -0.9],
+                to: [0.8, -0.9],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [0.4, -1.15],
+                text: "$\\lambda$ = ?",
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Third harmonic on a string fixed at both ends: $L = 3\\lambda/2$ — three half-wavelengths fit the length.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -254,6 +360,11 @@ export const lesson12: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "Sound travels at 340 m/s in air. A tuning fork produces a note of frequency 170 Hz. Calculate the wavelength of the sound.",
+          figure: longitudinalWaveFigure({
+            wavelength: 4,
+            caption:
+              "Sound in air: $v = 340$ m/s, $f = 170$ Hz — find $\\lambda = v/f$.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "Wavelength", answer: 2, unit: "m" }],
@@ -281,9 +392,15 @@ export const lesson12: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A mass of 0.25 kg oscillates on a spring of force constant 40 N/m. Calculate the period of oscillation.",
+          figure: springFigure({
+            caption:
+              "Mass–spring oscillator: $T = 2\\pi\\sqrt{m/k}$ with $m = 0.25$ kg, $k = 40$ N/m.",
+          }),
           response: {
             type: "numeric",
-            parts: [{ label: "Period", answer: 0.5, unit: "s", tolerance: 0.01 }],
+            parts: [
+              { label: "Period", answer: 0.5, unit: "s", tolerance: 0.01 },
+            ],
           },
           markscheme: {
             principles: [
@@ -295,8 +412,7 @@ export const lesson12: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "T = 2π√(m/k) = 2π√(0.25/40) = 2π√(0.00625).",
+                reasoning: "T = 2π√(m/k) = 2π√(0.25/40) = 2π√(0.00625).",
                 marks: 1,
                 markCode: "M",
               },
@@ -349,6 +465,73 @@ export const lesson12: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "A string of length 1.5 m fixed at both ends vibrates in its fifth harmonic. Calculate the wavelength of the standing wave.",
+          figure: geo({
+            view: { x: [-0.4, 1.9], y: [-1.0, 1.0] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-0.3, 0],
+                  [1.8, 0],
+                ],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 0],
+                  [0.05, 0.49],
+                  [0.1, 0.85],
+                  [0.15, 0.98],
+                  [0.2, 0.85],
+                  [0.25, 0.49],
+                  [0.3, 0],
+                  [0.35, -0.49],
+                  [0.4, -0.85],
+                  [0.45, -0.98],
+                  [0.5, -0.85],
+                  [0.55, -0.49],
+                  [0.6, 0],
+                  [0.65, 0.49],
+                  [0.7, 0.85],
+                  [0.75, 0.98],
+                  [0.8, 0.85],
+                  [0.85, 0.49],
+                  [0.9, 0],
+                  [0.95, -0.49],
+                  [1.0, -0.85],
+                  [1.05, -0.98],
+                  [1.1, -0.85],
+                  [1.15, -0.49],
+                  [1.2, 0],
+                  [1.25, 0.49],
+                  [1.3, 0.85],
+                  [1.35, 0.98],
+                  [1.4, 0.85],
+                  [1.45, 0.49],
+                  [1.5, 0],
+                ],
+                smooth: true,
+              },
+              { t: "point", at: [0.3, 0], label: "node" },
+              { t: "point", at: [0.6, 0], label: "node" },
+              { t: "point", at: [0.9, 0], label: "node" },
+              { t: "point", at: [1.2, 0], label: "node" },
+              { t: "point", at: [0.75, 0.98], label: "antinode" },
+              {
+                t: "segment",
+                from: [0, -0.85],
+                to: [0.6, -0.85],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [0.3, -1.1],
+                text: "$\\lambda$?",
+                anchor: "middle",
+              },
+            ],
+            caption: "Fifth harmonic: $L = 5\\lambda/2$ on a $1.5$ m string.",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "Wavelength", answer: 0.6, unit: "m" }],
@@ -376,6 +559,13 @@ export const lesson12: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "A wave travelling in air enters water in which its speed is lower. Explain, using the wave equation, why the wave changes direction towards the normal.",
+          figure: refractionFigure({
+            n1: 1,
+            n2: 1.33,
+            theta1Deg: 40,
+            caption:
+              "Wave slows on entering the denser medium — frequency stays fixed, wavelength shortens, wavefronts pivot towards the normal.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -501,13 +691,13 @@ export const lesson12: Lesson = {
               {
                 kind: "formula",
                 name: "SHM energy",
-                statement: "$E = \\tfrac{1}{2}kA^2$ — energy is proportional to amplitude squared.",
+                statement:
+                  "$E = \\tfrac{1}{2}kA^2$ — energy is proportional to amplitude squared.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "E = ½kA², so doubling A multiplies E by 2² = 4.",
+                reasoning: "E = ½kA², so doubling A multiplies E by 2² = 4.",
                 marks: 1,
                 markCode: "A",
               },
@@ -604,9 +794,15 @@ export const lesson12: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A simple pendulum has a period of 2.0 s. Calculate its length (g = 9.81 m/s²).",
+          figure: pendulumFigure({
+            caption:
+              "$T = 2\\pi\\sqrt{L/g}$ — small-angle pendulum, period independent of mass.",
+          }),
           response: {
             type: "numeric",
-            parts: [{ label: "Length", answer: 0.99, unit: "m", tolerance: 0.01 }],
+            parts: [
+              { label: "Length", answer: 0.99, unit: "m", tolerance: 0.01 },
+            ],
           },
           markscheme: {
             principles: [
@@ -618,8 +814,7 @@ export const lesson12: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "L = gT²/(4π²) = 9.81 × (2.0)²/(4π²) = 39.24/39.48.",
+                reasoning: "L = gT²/(4π²) = 9.81 × (2.0)²/(4π²) = 39.24/39.48.",
                 marks: 1,
                 markCode: "M",
               },
@@ -630,6 +825,103 @@ export const lesson12: Lesson = {
               },
             ],
             finalAnswer: "≈ 0.99 m",
+          },
+        },
+        {
+          id: "cipup-u1-wave-q17",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "A string of length 0.90 m, fixed at both ends, vibrates in its second harmonic as shown. The wave speed along the string is 180 m/s. Calculate the wavelength of the standing wave and the frequency of the note produced.",
+          figure: geo({
+            view: { x: [-0.4, 1.3], y: [-1.0, 1.0] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [-0.3, 0],
+                  [1.2, 0],
+                ],
+              },
+              {
+                t: "curve",
+                points: [
+                  [0, 0],
+                  [0.05, 0.49],
+                  [0.1, 0.85],
+                  [0.15, 0.98],
+                  [0.2, 0.85],
+                  [0.25, 0.49],
+                  [0.3, 0],
+                  [0.35, -0.49],
+                  [0.4, -0.85],
+                  [0.45, -0.98],
+                  [0.5, -0.85],
+                  [0.55, -0.49],
+                  [0.6, 0],
+                  [0.65, 0.49],
+                  [0.7, 0.85],
+                  [0.75, 0.98],
+                  [0.8, 0.85],
+                  [0.85, 0.49],
+                  [0.9, 0],
+                ],
+                smooth: true,
+              },
+              { t: "point", at: [0.3, 0], label: "node" },
+              { t: "point", at: [0.6, 0], label: "node" },
+              { t: "point", at: [0.45, -0.98], label: "antinode" },
+              {
+                t: "segment",
+                from: [0, -0.85],
+                to: [0.6, -0.85],
+                dashed: true,
+              },
+              {
+                t: "label",
+                at: [0.3, -1.15],
+                text: "$L = 0.90$ m; $v = 180$ m/s",
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Second harmonic: $L = \\lambda$ — one full wavelength fits the string length.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Standing waves",
+                statement:
+                  "$L = n\\lambda/2$; second harmonic $n = 2$ so $\\lambda = L$; $f = v/\\lambda$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Second harmonic: $L = 2\\lambda/2 = \\lambda$, so $\\lambda = 0.90$ m.",
+                working: "\\lambda = 0.90\\ \\text{m}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$f = v/\\lambda = 180/0.90$.",
+                working: "f = \\frac{180}{0.90}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$f = 200$ Hz.",
+                working: "f = 200\\ \\text{Hz}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\lambda = 0.90$ m; $f = 200$ Hz",
+            commonErrors: [
+              "Using $\\lambda = 2L/n$ with $n = 1$ (fundamental) instead of $n = 2$.",
+              "Dividing frequency by speed instead of wavelength.",
+            ],
           },
         },
       ],

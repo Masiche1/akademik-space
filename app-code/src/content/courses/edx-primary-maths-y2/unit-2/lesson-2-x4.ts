@@ -344,6 +344,72 @@ export const exam24: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u2-x4-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 4 equal parts and 1 part is shaded. What fraction is shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.6, 4.6], y: [-0.8, 2.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [4, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "none",
+              },
+              ...[1, 2, 3].map((i) => ({
+                t: "segment" as const,
+                from: [i, 0] as [number, number],
+                to: [i, 1.4] as [number, number],
+              })),
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [1, 0],
+                  [1, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "url(#g-amber)",
+              },
+            ],
+            caption: "One of four equal parts is shaded.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/4" },
+              { id: "b", text: "1/2" },
+              { id: "c", text: "3/4" },
+              { id: "d", text: "4/1" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Fraction",
+                statement: "Shaded parts / total equal parts = 1/4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "4 equal parts, 1 shaded → one quarter.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** 1/4",
+            commonErrors: ["Answering 1/2 — counting halves not quarters."],
+          },
+        },
       ],
     },
   ],

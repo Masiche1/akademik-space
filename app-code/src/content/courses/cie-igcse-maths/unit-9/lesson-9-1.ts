@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, vectorFigure } from "../figures.ts";
 
 export const lesson91: Lesson = {
   id: "ciem-u9-lesson-9-1",
@@ -7,17 +8,37 @@ export const lesson91: Lesson = {
   goal: "I CAN use column vector notation, add, subtract and scalar-multiply vectors, and find vectors between points.",
   standards: ["0580 9.1", "0580 9.2"],
   vocabulary: [
-    { term: "Vector", definition: "A quantity with magnitude and direction, written as a column vector $\\begin{pmatrix}a\\\\b\\end{pmatrix}$ or $\\overrightarrow{AB}$." },
-    { term: "Column vector", definition: "$\\begin{pmatrix}x\\\\y\\end{pmatrix}$ — horizontal and vertical components." },
-    { term: "Position vector", definition: "The vector from the origin to a point." },
-    { term: "Scalar multiple", definition: "$k\\mathbf{v}$ scales a vector by factor $k$; negative $k$ reverses direction." },
-    { term: "Equal vectors", definition: "Vectors with the same magnitude and direction; they need not start at the same point." },
+    {
+      term: "Vector",
+      definition:
+        "A quantity with magnitude and direction, written as a column vector $\\begin{pmatrix}a\\\\b\\end{pmatrix}$ or $\\overrightarrow{AB}$.",
+    },
+    {
+      term: "Column vector",
+      definition:
+        "$\\begin{pmatrix}x\\\\y\\end{pmatrix}$ — horizontal and vertical components.",
+    },
+    {
+      term: "Position vector",
+      definition: "The vector from the origin to a point.",
+    },
+    {
+      term: "Scalar multiple",
+      definition:
+        "$k\\mathbf{v}$ scales a vector by factor $k$; negative $k$ reverses direction.",
+    },
+    {
+      term: "Equal vectors",
+      definition:
+        "Vectors with the same magnitude and direction; they need not start at the same point.",
+    },
   ],
   concepts: [
     {
       id: "ciem-u9-vector-basics",
       title: "Vector notation and operations",
-      skill: "Add, subtract and scalar-multiply column vectors; find $\\overrightarrow{AB}$ from position vectors.",
+      skill:
+        "Add, subtract and scalar-multiply column vectors; find $\\overrightarrow{AB}$ from position vectors.",
       lesson: {
         sections: [
           {
@@ -34,12 +55,27 @@ export const lesson91: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "AB vector", statement: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$" },
-          { name: "Scalar multiple", statement: "$k\\begin{pmatrix}a\\\\b\\end{pmatrix}=\\begin{pmatrix}ka\\\\kb\\end{pmatrix}$" },
+          {
+            name: "AB vector",
+            statement: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$",
+          },
+          {
+            name: "Scalar multiple",
+            statement:
+              "$k\\begin{pmatrix}a\\\\b\\end{pmatrix}=\\begin{pmatrix}ka\\\\kb\\end{pmatrix}$",
+          },
         ],
         workedExample: {
           problem: "$A(1,2)$ and $B(4,6)$. Find $\\overrightarrow{AB}$.",
-          solution: "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\6\\end{pmatrix}-\\begin{pmatrix}1\\\\2\\end{pmatrix}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+          solution:
+            "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\6\\end{pmatrix}-\\begin{pmatrix}1\\\\2\\end{pmatrix}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+          figure: vectorFigure({
+            points: { A: [1, 2], B: [4, 6] },
+            arrows: [
+              { from: [1, 2], to: [4, 6], label: "$\\overrightarrow{AB}$" },
+            ],
+            caption: "$\\overrightarrow{AB}=\\vec{OB}-\\vec{OA}$.",
+          }),
         },
       },
       questions: [
@@ -60,10 +96,19 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Column vector", statement: "Top = $x$-component, bottom = $y$-component." },
+              {
+                kind: "definition",
+                name: "Column vector",
+                statement: "Top = $x$-component, bottom = $y$-component.",
+              },
             ],
             steps: [
-              { reasoning: "Read the components.", working: "(3,-2)", marks: 1, markCode: "B" },
+              {
+                reasoning: "Read the components.",
+                working: "(3,-2)",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** 3 right, 2 down",
             commonErrors: ["Swapping components."],
@@ -77,11 +122,25 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector addition", statement: "Add corresponding components." },
+              {
+                kind: "formula",
+                name: "Vector addition",
+                statement: "Add corresponding components.",
+              },
             ],
             steps: [
-              { reasoning: "Add components.", working: "\\begin{pmatrix}4-2\\\\1+5\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Simplify.", working: "=\\begin{pmatrix}2\\\\6\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Add components.",
+                working: "\\begin{pmatrix}4-2\\\\1+5\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Simplify.",
+                working: "=\\begin{pmatrix}2\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\begin{pmatrix}2\\\\6\\end{pmatrix}$",
             commonErrors: ["Subtracting instead of adding."],
@@ -95,15 +154,39 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$" },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}5\\\\7\\end{pmatrix}-\\begin{pmatrix}2\\\\1\\end{pmatrix}$.", working: "=\\begin{pmatrix}3\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "$\\overrightarrow{BA}$ is the negative.", working: "=-\\begin{pmatrix}3\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Write both vectors.", working: "\\overrightarrow{AB}=\\begin{pmatrix}3\\\\6\\end{pmatrix},\\ \\overrightarrow{BA}=\\begin{pmatrix}-3\\\\-6\\end{pmatrix}", marks: 2, markCode: "A" },
+              {
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}5\\\\7\\end{pmatrix}-\\begin{pmatrix}2\\\\1\\end{pmatrix}$.",
+                working: "=\\begin{pmatrix}3\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$\\overrightarrow{BA}$ is the negative.",
+                working: "=-\\begin{pmatrix}3\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Write both vectors.",
+                working:
+                  "\\overrightarrow{AB}=\\begin{pmatrix}3\\\\6\\end{pmatrix},\\ \\overrightarrow{BA}=\\begin{pmatrix}-3\\\\-6\\end{pmatrix}",
+                marks: 2,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\6\\end{pmatrix}$, $\\overrightarrow{BA}=\\begin{pmatrix}-3\\\\-6\\end{pmatrix}$",
-            commonErrors: ["Reversing the subtraction for $\\overrightarrow{AB}$."],
+            finalAnswer:
+              "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\6\\end{pmatrix}$, $\\overrightarrow{BA}=\\begin{pmatrix}-3\\\\-6\\end{pmatrix}$",
+            commonErrors: [
+              "Reversing the subtraction for $\\overrightarrow{AB}$.",
+            ],
           },
         },
         {
@@ -112,29 +195,111 @@ export const lesson91: Lesson = {
           totalMarks: 9,
           stem: "Points $A(1,2)$, $B(4,6)$, $C(7,2)$ form a triangle.",
           parts: [
-            { label: "a", prompt: "Find $\\overrightarrow{AB}$, $\\overrightarrow{BC}$ and $\\overrightarrow{CA}$.", marks: 4 },
-            { label: "b", prompt: "Verify that $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}=\\mathbf{0}$.", marks: 3 },
-            { label: "c", prompt: "Find the midpoint $M$ of $AB$ as a position vector.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Find $\\overrightarrow{AB}$, $\\overrightarrow{BC}$ and $\\overrightarrow{CA}$.",
+              marks: 4,
+            },
+            {
+              label: "b",
+              prompt:
+                "Verify that $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}=\\mathbf{0}$.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Find the midpoint $M$ of $AB$ as a position vector.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$" },
-              { kind: "formula", name: "Midpoint", statement: "$\\mathbf{m}=\\frac{\\mathbf{a}+\\mathbf{b}}{2}$" },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$",
+              },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement: "$\\mathbf{m}=\\frac{\\mathbf{a}+\\mathbf{b}}{2}$",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\6\\end{pmatrix}-\\begin{pmatrix}1\\\\2\\end{pmatrix}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$.", working: "\\begin{pmatrix}3\\\\4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "$\\overrightarrow{BC}=\\begin{pmatrix}7\\\\2\\end{pmatrix}-\\begin{pmatrix}4\\\\6\\end{pmatrix}=\\begin{pmatrix}3\\\\-4\\end{pmatrix}$.", working: "\\begin{pmatrix}3\\\\-4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "$\\overrightarrow{CA}=\\begin{pmatrix}1\\\\2\\end{pmatrix}-\\begin{pmatrix}7\\\\2\\end{pmatrix}=\\begin{pmatrix}-6\\\\0\\end{pmatrix}$.", working: "\\begin{pmatrix}-6\\\\0\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State all three.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Add the three vectors.", working: "\\begin{pmatrix}3+3-6\\\\4-4+0\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Simplify.", working: "=\\begin{pmatrix}0\\\\0\\end{pmatrix}=\\mathbf{0}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the result.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Midpoint $=\\frac12\\left(\\begin{pmatrix}1\\\\2\\end{pmatrix}+\\begin{pmatrix}4\\\\6\\end{pmatrix}\\right)$.", working: "=\\frac12\\begin{pmatrix}5\\\\8\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the position vector.", working: "=\\begin{pmatrix}2.5\\\\4\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\6\\end{pmatrix}-\\begin{pmatrix}1\\\\2\\end{pmatrix}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}3\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{BC}=\\begin{pmatrix}7\\\\2\\end{pmatrix}-\\begin{pmatrix}4\\\\6\\end{pmatrix}=\\begin{pmatrix}3\\\\-4\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}3\\\\-4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{CA}=\\begin{pmatrix}1\\\\2\\end{pmatrix}-\\begin{pmatrix}7\\\\2\\end{pmatrix}=\\begin{pmatrix}-6\\\\0\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}-6\\\\0\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State all three.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Add the three vectors.",
+                working: "\\begin{pmatrix}3+3-6\\\\4-4+0\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Simplify.",
+                working: "=\\begin{pmatrix}0\\\\0\\end{pmatrix}=\\mathbf{0}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the result.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Midpoint $=\\frac12\\left(\\begin{pmatrix}1\\\\2\\end{pmatrix}+\\begin{pmatrix}4\\\\6\\end{pmatrix}\\right)$.",
+                working: "=\\frac12\\begin{pmatrix}5\\\\8\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the position vector.",
+                working: "=\\begin{pmatrix}2.5\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $\\overrightarrow{AB}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix}3\\\\-4\\end{pmatrix}$, $\\overrightarrow{CA}=\\begin{pmatrix}-6\\\\0\\end{pmatrix}$ (b) $\\mathbf{0}$ (c) $\\begin{pmatrix}2.5\\\\4\\end{pmatrix}$",
-            commonErrors: ["In (b) sign errors producing nonzero sum.", "In (c) forgetting to halve."],
+            finalAnswer:
+              "(a) $\\overrightarrow{AB}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix}3\\\\-4\\end{pmatrix}$, $\\overrightarrow{CA}=\\begin{pmatrix}-6\\\\0\\end{pmatrix}$ (b) $\\mathbf{0}$ (c) $\\begin{pmatrix}2.5\\\\4\\end{pmatrix}$",
+            commonErrors: [
+              "In (b) sign errors producing nonzero sum.",
+              "In (c) forgetting to halve.",
+            ],
           },
         },
         {
@@ -154,10 +319,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector addition", statement: "Add corresponding components." },
+              {
+                kind: "formula",
+                name: "Vector addition",
+                statement: "Add corresponding components.",
+              },
             ],
             steps: [
-              { reasoning: "Add the components.", working: "\\begin{pmatrix}2+5\\\\-1+3\\end{pmatrix}=\\begin{pmatrix}7\\\\2\\end{pmatrix}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Add the components.",
+                working:
+                  "\\begin{pmatrix}2+5\\\\-1+3\\end{pmatrix}=\\begin{pmatrix}7\\\\2\\end{pmatrix}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** $\\begin{pmatrix}7\\\\2\\end{pmatrix}$",
             commonErrors: ["Adding all four numbers together."],
@@ -168,17 +343,37 @@ export const lesson91: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Find the value of $k$ such that $k\\begin{pmatrix}1\\\\4\\end{pmatrix}=\\begin{pmatrix}6\\\\24\\end{pmatrix}$.",
-          response: { type: "numeric", parts: [{ label: "k", answer: 6, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "k", answer: 6, tolerance: 0.001 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Scalar multiple", statement: "$k\\begin{pmatrix}a\\\\b\\end{pmatrix}=\\begin{pmatrix}ka\\\\kb\\end{pmatrix}$" },
+              {
+                kind: "formula",
+                name: "Scalar multiple",
+                statement:
+                  "$k\\begin{pmatrix}a\\\\b\\end{pmatrix}=\\begin{pmatrix}ka\\\\kb\\end{pmatrix}$",
+              },
             ],
             steps: [
-              { reasoning: "Compare $x$-components: $k\\times1=6$.", working: "k=6", marks: 1, markCode: "M" },
-              { reasoning: "Check $y$-components: $6\\times4=24$. Consistent.", working: "6\\times4=24", marks: 1, markCode: "A" },
+              {
+                reasoning: "Compare $x$-components: $k\\times1=6$.",
+                working: "k=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check $y$-components: $6\\times4=24$. Consistent.",
+                working: "6\\times4=24",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$k=6$",
-            commonErrors: ["Using only the $y$-components and getting $k=6$ by coincidence unchecked."],
+            commonErrors: [
+              "Using only the $y$-components and getting $k=6$ by coincidence unchecked.",
+            ],
           },
         },
         {
@@ -198,13 +393,26 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Vector subtraction", statement: "$\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$ — subtracting is adding the negative." },
+              {
+                kind: "definition",
+                name: "Vector subtraction",
+                statement:
+                  "$\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$ — subtracting is adding the negative.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the definition of subtraction.", working: "a-b=a+(-b)", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the definition of subtraction.",
+                working: "a-b=a+(-b)",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** $\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$",
-            commonErrors: ["Confusing $\\mathbf{a}-\\mathbf{b}$ with $\\mathbf{b}-\\mathbf{a}$."],
+            finalAnswer:
+              "**(d)** $\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$",
+            commonErrors: [
+              "Confusing $\\mathbf{a}-\\mathbf{b}$ with $\\mathbf{b}-\\mathbf{a}$.",
+            ],
           },
         },
         {
@@ -215,15 +423,40 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$" },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}=\\begin{pmatrix}5-1\\\\3-(-2)\\end{pmatrix}$.", working: "=\\begin{pmatrix}4\\\\5\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "$\\overrightarrow{QP}$ is the negative of $\\overrightarrow{PQ}$.", working: "=-\\begin{pmatrix}4\\\\5\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "State both vectors.", working: "\\overrightarrow{QP}=\\begin{pmatrix}-4\\\\-5\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}=\\begin{pmatrix}5-1\\\\3-(-2)\\end{pmatrix}$.",
+                working: "=\\begin{pmatrix}4\\\\5\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\overrightarrow{QP}$ is the negative of $\\overrightarrow{PQ}$.",
+                working: "=-\\begin{pmatrix}4\\\\5\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State both vectors.",
+                working:
+                  "\\overrightarrow{QP}=\\begin{pmatrix}-4\\\\-5\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "$\\overrightarrow{PQ}=\\begin{pmatrix}4\\\\5\\end{pmatrix}$, $\\overrightarrow{QP}=\\begin{pmatrix}-4\\\\-5\\end{pmatrix}$",
-            commonErrors: ["Subtracting in the wrong order for $\\overrightarrow{PQ}$."],
+            finalAnswer:
+              "$\\overrightarrow{PQ}=\\begin{pmatrix}4\\\\5\\end{pmatrix}$, $\\overrightarrow{QP}=\\begin{pmatrix}-4\\\\-5\\end{pmatrix}$",
+            commonErrors: [
+              "Subtracting in the wrong order for $\\overrightarrow{PQ}$.",
+            ],
           },
         },
         {
@@ -231,16 +464,39 @@ export const lesson91: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "$A(2,-3)$ and $B(6,1)$. Find the $x$-component and $y$-component of $\\overrightarrow{AB}$.",
-          response: { type: "numeric", unordered: true, parts: [{ label: "x", answer: 4, tolerance: 0.001 }, { label: "y", answer: 4, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x", answer: 4, tolerance: 0.001 },
+              { label: "y", answer: 4, tolerance: 0.001 },
+            ],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$" },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement: "$\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}6-2\\\\1-(-3)\\end{pmatrix}$.", working: "=\\begin{pmatrix}4\\\\4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Read off the components.", working: "x=4,\\ y=4", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}6-2\\\\1-(-3)\\end{pmatrix}$.",
+                working: "=\\begin{pmatrix}4\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Read off the components.",
+                working: "x=4,\\ y=4",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\4\\end{pmatrix}$",
+            finalAnswer:
+              "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\4\\end{pmatrix}$",
             commonErrors: ["Subtracting coordinates in the wrong order."],
           },
         },
@@ -261,10 +517,19 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Equal vectors", statement: "Same components — same magnitude and direction." },
+              {
+                kind: "definition",
+                name: "Equal vectors",
+                statement: "Same components — same magnitude and direction.",
+              },
             ],
             steps: [
-              { reasoning: "Match both components.", working: "(4,-2)", marks: 1, markCode: "B" },
+              {
+                reasoning: "Match both components.",
+                working: "(4,-2)",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** $\\begin{pmatrix}4\\\\-2\\end{pmatrix}$",
             commonErrors: ["Choosing the negative or the doubled vector."],
@@ -278,15 +543,39 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$" },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\2\\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix}3\\\\2\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}6\\\\4\\end{pmatrix}$.", working: "\\begin{pmatrix}3\\\\2\\end{pmatrix},\\ \\begin{pmatrix}3\\\\2\\end{pmatrix},\\ \\begin{pmatrix}6\\\\4\\end{pmatrix}", marks: 2, markCode: "M" },
-              { reasoning: "Add $\\overrightarrow{AB}+\\overrightarrow{BC}$.", working: "\\begin{pmatrix}3+3\\\\2+2\\end{pmatrix}=\\begin{pmatrix}6\\\\4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "This equals $\\overrightarrow{AC}$ — verified.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\2\\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix}3\\\\2\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}6\\\\4\\end{pmatrix}$.",
+                working:
+                  "\\begin{pmatrix}3\\\\2\\end{pmatrix},\\ \\begin{pmatrix}3\\\\2\\end{pmatrix},\\ \\begin{pmatrix}6\\\\4\\end{pmatrix}",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                reasoning: "Add $\\overrightarrow{AB}+\\overrightarrow{BC}$.",
+                working:
+                  "\\begin{pmatrix}3+3\\\\2+2\\end{pmatrix}=\\begin{pmatrix}6\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "This equals $\\overrightarrow{AC}$ — verified.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "$\\overrightarrow{AB}=\\overrightarrow{BC}=\\begin{pmatrix}3\\\\2\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}6\\\\4\\end{pmatrix}$; sum verified",
-            commonErrors: ["Computing $\\overrightarrow{CA}$ instead of $\\overrightarrow{AC}$."],
+            finalAnswer:
+              "$\\overrightarrow{AB}=\\overrightarrow{BC}=\\begin{pmatrix}3\\\\2\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}6\\\\4\\end{pmatrix}$; sum verified",
+            commonErrors: [
+              "Computing $\\overrightarrow{CA}$ instead of $\\overrightarrow{AC}$.",
+            ],
           },
         },
         {
@@ -306,10 +595,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Position vector", statement: "The vector from the origin to the point — coordinates in order $(x,y)$." },
+              {
+                kind: "definition",
+                name: "Position vector",
+                statement:
+                  "The vector from the origin to the point — coordinates in order $(x,y)$.",
+              },
             ],
             steps: [
-              { reasoning: "Write $x$ on top, $y$ below.", working: "(4,-3)", marks: 1, markCode: "B" },
+              {
+                reasoning: "Write $x$ on top, $y$ below.",
+                working: "(4,-3)",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** $\\begin{pmatrix}4\\\\-3\\end{pmatrix}$",
             commonErrors: ["Swapping the components or losing the sign."],
@@ -332,13 +631,25 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Scalar multiple", statement: "$k\\begin{pmatrix}a\\\\b\\end{pmatrix}=\\begin{pmatrix}ka\\\\kb\\end{pmatrix}$" },
+              {
+                kind: "formula",
+                name: "Scalar multiple",
+                statement:
+                  "$k\\begin{pmatrix}a\\\\b\\end{pmatrix}=\\begin{pmatrix}ka\\\\kb\\end{pmatrix}$",
+              },
             ],
             steps: [
-              { reasoning: "Multiply each component by 3.", working: "3\\times(2,-1)=(6,-3)", marks: 1, markCode: "B" },
+              {
+                reasoning: "Multiply each component by 3.",
+                working: "3\\times(2,-1)=(6,-3)",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** $\\begin{pmatrix}6\\\\-3\\end{pmatrix}$",
-            commonErrors: ["Adding 3 to each component instead of multiplying."],
+            commonErrors: [
+              "Adding 3 to each component instead of multiplying.",
+            ],
           },
         },
         {
@@ -346,18 +657,48 @@ export const lesson91: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "Given $\\mathbf{u}=\\begin{pmatrix}2\\\\-1\\end{pmatrix}$ and $\\mathbf{v}=\\begin{pmatrix}1\\\\3\\end{pmatrix}$, find $2\\mathbf{u}-\\mathbf{v}$.",
-          response: { type: "numeric", unordered: true, parts: [{ label: "x", answer: 3, tolerance: 0.001 }, { label: "y", answer: -5, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x", answer: 3, tolerance: 0.001 },
+              { label: "y", answer: -5, tolerance: 0.001 },
+            ],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Scalar multiple and subtraction", statement: "$2\\mathbf{u}-\\mathbf{v}$ — scale first, then subtract component-wise." },
+              {
+                kind: "formula",
+                name: "Scalar multiple and subtraction",
+                statement:
+                  "$2\\mathbf{u}-\\mathbf{v}$ — scale first, then subtract component-wise.",
+              },
             ],
             steps: [
-              { reasoning: "Compute $2\\mathbf{u}$.", working: "2\\begin{pmatrix}2\\\\-1\\end{pmatrix}=\\begin{pmatrix}4\\\\-2\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Subtract $\\mathbf{v}$.", working: "\\begin{pmatrix}4-1\\\\-2-3\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate.", working: "=\\begin{pmatrix}3\\\\-5\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Compute $2\\mathbf{u}$.",
+                working:
+                  "2\\begin{pmatrix}2\\\\-1\\end{pmatrix}=\\begin{pmatrix}4\\\\-2\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Subtract $\\mathbf{v}$.",
+                working: "\\begin{pmatrix}4-1\\\\-2-3\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "=\\begin{pmatrix}3\\\\-5\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\begin{pmatrix}3\\\\-5\\end{pmatrix}$",
-            commonErrors: ["Computing $2(\\mathbf{u}-\\mathbf{v})$ instead of $2\\mathbf{u}-\\mathbf{v}$."],
+            commonErrors: [
+              "Computing $2(\\mathbf{u}-\\mathbf{v})$ instead of $2\\mathbf{u}-\\mathbf{v}$.",
+            ],
           },
         },
         {
@@ -365,15 +706,44 @@ export const lesson91: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "$A(-1,2)$, $B(3,-4)$, $C(5,0)$. Find $\\overrightarrow{AB}+\\overrightarrow{BC}$.",
-          response: { type: "numeric", unordered: true, parts: [{ label: "x", answer: 6, tolerance: 0.001 }, { label: "y", answer: -2, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x", answer: 6, tolerance: 0.001 },
+              { label: "y", answer: -2, tolerance: 0.001 },
+            ],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$" },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement:
+                  "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}3-(-1)\\\\-4-2\\end{pmatrix}=\\begin{pmatrix}4\\\\-6\\end{pmatrix}$; $\\overrightarrow{BC}=\\begin{pmatrix}5-3\\\\0-(-4)\\end{pmatrix}=\\begin{pmatrix}2\\\\4\\end{pmatrix}$.", working: "\\begin{pmatrix}4\\\\-6\\end{pmatrix}+\\begin{pmatrix}2\\\\4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Add the components.", working: "=\\begin{pmatrix}6\\\\-2\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "State the result (equivalently $\\overrightarrow{AC}$).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}3-(-1)\\\\-4-2\\end{pmatrix}=\\begin{pmatrix}4\\\\-6\\end{pmatrix}$; $\\overrightarrow{BC}=\\begin{pmatrix}5-3\\\\0-(-4)\\end{pmatrix}=\\begin{pmatrix}2\\\\4\\end{pmatrix}$.",
+                working:
+                  "\\begin{pmatrix}4\\\\-6\\end{pmatrix}+\\begin{pmatrix}2\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Add the components.",
+                working: "=\\begin{pmatrix}6\\\\-2\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "State the result (equivalently $\\overrightarrow{AC}$).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\begin{pmatrix}6\\\\-2\\end{pmatrix}$",
             commonErrors: ["Sign error when subtracting negative coordinates."],
@@ -385,29 +755,114 @@ export const lesson91: Lesson = {
           totalMarks: 9,
           stem: "Points $A(0,0)$, $B(6,3)$, $C(2,9)$.",
           parts: [
-            { label: "a", prompt: "Find $\\overrightarrow{AB}$, $\\overrightarrow{BC}$ and $\\overrightarrow{CA}$.", marks: 3 },
-            { label: "b", prompt: "Find $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}$ and state what this shows.", marks: 3 },
-            { label: "c", prompt: "Find $\\overrightarrow{AB}-\\overrightarrow{BC}$.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Find $\\overrightarrow{AB}$, $\\overrightarrow{BC}$ and $\\overrightarrow{CA}$.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Find $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}$ and state what this shows.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Find $\\overrightarrow{AB}-\\overrightarrow{BC}$.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$" },
-              { kind: "property", name: "Closed path", statement: "Vectors around a closed loop sum to $\\mathbf{0}$." },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$",
+              },
+              {
+                kind: "property",
+                name: "Closed path",
+                statement: "Vectors around a closed loop sum to $\\mathbf{0}$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}6\\\\3\\end{pmatrix}$.", working: "\\begin{pmatrix}6\\\\3\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "$\\overrightarrow{BC}=\\begin{pmatrix}2-6\\\\9-3\\end{pmatrix}=\\begin{pmatrix}-4\\\\6\\end{pmatrix}$.", working: "\\begin{pmatrix}-4\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "$\\overrightarrow{CA}=\\begin{pmatrix}0-2\\\\0-9\\end{pmatrix}=\\begin{pmatrix}-2\\\\-9\\end{pmatrix}$.", working: "\\begin{pmatrix}-2\\\\-9\\end{pmatrix}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Add all three vectors.", working: "\\begin{pmatrix}6-4-2\\\\3+6-9\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Simplify.", working: "=\\begin{pmatrix}0\\\\0\\end{pmatrix}=\\mathbf{0}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State that the path $A\\to B\\to C\\to A$ is closed.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Subtract $\\overrightarrow{BC}$ from $\\overrightarrow{AB}$.", working: "\\begin{pmatrix}6\\\\3\\end{pmatrix}-\\begin{pmatrix}-4\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluate component-wise.", working: "=\\begin{pmatrix}6-(-4)\\\\3-6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the result.", working: "=\\begin{pmatrix}10\\\\-3\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}6\\\\3\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}6\\\\3\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{BC}=\\begin{pmatrix}2-6\\\\9-3\\end{pmatrix}=\\begin{pmatrix}-4\\\\6\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}-4\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{CA}=\\begin{pmatrix}0-2\\\\0-9\\end{pmatrix}=\\begin{pmatrix}-2\\\\-9\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}-2\\\\-9\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Add all three vectors.",
+                working: "\\begin{pmatrix}6-4-2\\\\3+6-9\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Simplify.",
+                working: "=\\begin{pmatrix}0\\\\0\\end{pmatrix}=\\mathbf{0}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "State that the path $A\\to B\\to C\\to A$ is closed.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Subtract $\\overrightarrow{BC}$ from $\\overrightarrow{AB}$.",
+                working:
+                  "\\begin{pmatrix}6\\\\3\\end{pmatrix}-\\begin{pmatrix}-4\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Evaluate component-wise.",
+                working: "=\\begin{pmatrix}6-(-4)\\\\3-6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the result.",
+                working: "=\\begin{pmatrix}10\\\\-3\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $\\overrightarrow{AB}=\\begin{pmatrix}6\\\\3\\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix}-4\\\\6\\end{pmatrix}$, $\\overrightarrow{CA}=\\begin{pmatrix}-2\\\\-9\\end{pmatrix}$ (b) $\\mathbf{0}$ — closed path (c) $\\begin{pmatrix}10\\\\-3\\end{pmatrix}$",
-            commonErrors: ["In (c) adding instead of subtracting.", "In (b) arithmetic slips in the negative components."],
+            finalAnswer:
+              "(a) $\\overrightarrow{AB}=\\begin{pmatrix}6\\\\3\\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix}-4\\\\6\\end{pmatrix}$, $\\overrightarrow{CA}=\\begin{pmatrix}-2\\\\-9\\end{pmatrix}$ (b) $\\mathbf{0}$ — closed path (c) $\\begin{pmatrix}10\\\\-3\\end{pmatrix}$",
+            commonErrors: [
+              "In (c) adding instead of subtracting.",
+              "In (b) arithmetic slips in the negative components.",
+            ],
           },
         },
       ],
@@ -415,7 +870,8 @@ export const lesson91: Lesson = {
     {
       id: "ciem-u9-parallel-vectors",
       title: "Parallel and equal vectors",
-      skill: "Use scalar multiples to prove lines are parallel and find ratios along a line.",
+      skill:
+        "Use scalar multiples to prove lines are parallel and find ratios along a line.",
       lesson: {
         sections: [
           {
@@ -432,12 +888,28 @@ export const lesson91: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Parallel test", statement: "$\\mathbf{u}=k\\mathbf{v}$ for some scalar $k$" },
-          { name: "Collinear", statement: "$\\overrightarrow{AB}=k\\overrightarrow{AC}$" },
+          {
+            name: "Parallel test",
+            statement: "$\\mathbf{u}=k\\mathbf{v}$ for some scalar $k$",
+          },
+          {
+            name: "Collinear",
+            statement: "$\\overrightarrow{AB}=k\\overrightarrow{AC}$",
+          },
         ],
         workedExample: {
-          problem: "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\6\\end{pmatrix}$ and $\\overrightarrow{CD}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$. Are they parallel?",
-          solution: "$\\begin{pmatrix}4\\\\6\\end{pmatrix}=2\\begin{pmatrix}2\\\\3\\end{pmatrix}$ — yes, parallel (same direction, double magnitude).",
+          problem:
+            "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\6\\end{pmatrix}$ and $\\overrightarrow{CD}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$. Are they parallel?",
+          solution:
+            "$\\begin{pmatrix}4\\\\6\\end{pmatrix}=2\\begin{pmatrix}2\\\\3\\end{pmatrix}$ — yes, parallel (same direction, double magnitude).",
+          figure: vectorFigure({
+            arrows: [
+              { from: [0, 0], to: [4, 6], label: "$\\vec{AB}$" },
+              { from: [0, 0], to: [2, 3], label: "$\\vec{CD}$" },
+            ],
+            caption:
+              "$\\vec{AB}=2\\vec{CD}$ — same direction, scalar multiple → parallel.",
+          }),
         },
       },
       questions: [
@@ -458,10 +930,19 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Parallel vectors", statement: "$\\mathbf{u}=k\\mathbf{v}$." },
+              {
+                kind: "definition",
+                name: "Parallel vectors",
+                statement: "$\\mathbf{u}=k\\mathbf{v}$.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the test.", working: "k\\mathbf{v}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the test.",
+                working: "k\\mathbf{v}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** A scalar multiple",
             commonErrors: ["Requiring equal magnitude."],
@@ -475,12 +956,27 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Parallel test", statement: "Check if one vector is a scalar multiple of the other." },
+              {
+                kind: "formula",
+                name: "Parallel test",
+                statement:
+                  "Check if one vector is a scalar multiple of the other.",
+              },
             ],
             steps: [
-              { reasoning: "Ratio of components: $\\frac63=2$, $\\frac94=2.25$ — not equal, so not parallel? Check: $6/4=1.5$, $9/6=1.5$ — equal!",
-                working: "\\frac64=\\frac96=1.5", marks: 1, markCode: "M" },
-              { reasoning: "Same ratio for both components → parallel.", working: "\\overrightarrow{AB}=1.5\\overrightarrow{CD}", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Ratio of components: $\\frac63=2$, $\\frac94=2.25$ — not equal, so not parallel? Check: $6/4=1.5$, $9/6=1.5$ — equal!",
+                working: "\\frac64=\\frac96=1.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Same ratio for both components → parallel.",
+                working: "\\overrightarrow{AB}=1.5\\overrightarrow{CD}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State the conclusion.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "Yes — $\\overrightarrow{AB}=1.5\\overrightarrow{CD}$",
@@ -495,16 +991,43 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Collinear test", statement: "$\\overrightarrow{AB}=k\\overrightarrow{AC}$" },
+              {
+                kind: "formula",
+                name: "Collinear test",
+                statement: "$\\overrightarrow{AB}=k\\overrightarrow{AC}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}6\\\\8\\end{pmatrix}=2\\begin{pmatrix}3\\\\4\\end{pmatrix}$.", working: "\\overrightarrow{AC}=2\\overrightarrow{AB}", marks: 1, markCode: "M" },
-              { reasoning: "Since $\\overrightarrow{AC}=2\\overrightarrow{AB}$, $B$ lies on $AC$ — collinear.", marks: 1, markCode: "M" },
-              { reasoning: "$AB$ is half of $AC$, so $AB:BC=1:1$.", working: "BC=AC-AB", marks: 1, markCode: "M" },
-              { reasoning: "State the ratio.", working: "1:1", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}6\\\\8\\end{pmatrix}=2\\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+                working: "\\overrightarrow{AC}=2\\overrightarrow{AB}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Since $\\overrightarrow{AC}=2\\overrightarrow{AB}$, $B$ lies on $AC$ — collinear.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$AB$ is half of $AC$, so $AB:BC=1:1$.",
+                working: "BC=AC-AB",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the ratio.",
+                working: "1:1",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Collinear; $AB:BC=1:1$",
-            commonErrors: ["Checking only that slopes match without vector reasoning."],
+            commonErrors: [
+              "Checking only that slopes match without vector reasoning.",
+            ],
           },
         },
         {
@@ -513,29 +1036,107 @@ export const lesson91: Lesson = {
           totalMarks: 9,
           stem: "$A(0,0)$, $B(4,2)$, $C(6,6)$, $D(2,4)$.",
           parts: [
-            { label: "a", prompt: "Find $\\overrightarrow{AB}$ and $\\overrightarrow{DC}$. Show $AB \\parallel DC$.", marks: 3 },
-            { label: "b", prompt: "Find $\\overrightarrow{AD}$ and $\\overrightarrow{BC}$. Show $AD \\parallel BC$.", marks: 3 },
-            { label: "c", prompt: "What type of quadrilateral is $ABCD$? Justify.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Find $\\overrightarrow{AB}$ and $\\overrightarrow{DC}$. Show $AB \\parallel DC$.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Find $\\overrightarrow{AD}$ and $\\overrightarrow{BC}$. Show $AD \\parallel BC$.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "What type of quadrilateral is $ABCD$? Justify.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$" },
-              { kind: "property", name: "Parallelogram", statement: "Both pairs of opposite sides parallel → parallelogram." },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$",
+              },
+              {
+                kind: "property",
+                name: "Parallelogram",
+                statement:
+                  "Both pairs of opposite sides parallel → parallelogram.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\2\\end{pmatrix}$; $\\overrightarrow{DC}=\\begin{pmatrix}6-2\\\\6-4\\end{pmatrix}=\\begin{pmatrix}4\\\\2\\end{pmatrix}$.", working: "\\begin{pmatrix}4\\\\2\\end{pmatrix},\\ \\begin{pmatrix}4\\\\2\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The vectors are equal, hence parallel (and equal in length).", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the conclusion.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "$\\overrightarrow{AD}=\\begin{pmatrix}2\\\\4\\end{pmatrix}$; $\\overrightarrow{BC}=\\begin{pmatrix}6-4\\\\6-2\\end{pmatrix}=\\begin{pmatrix}2\\\\4\\end{pmatrix}$.", working: "\\begin{pmatrix}2\\\\4\\end{pmatrix},\\ \\begin{pmatrix}2\\\\4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Equal vectors → parallel.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the conclusion.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Both pairs of opposite sides are equal and parallel.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Conclude the shape.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Justify as parallelogram.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\2\\end{pmatrix}$; $\\overrightarrow{DC}=\\begin{pmatrix}6-2\\\\6-4\\end{pmatrix}=\\begin{pmatrix}4\\\\2\\end{pmatrix}$.",
+                working:
+                  "\\begin{pmatrix}4\\\\2\\end{pmatrix},\\ \\begin{pmatrix}4\\\\2\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The vectors are equal, hence parallel (and equal in length).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$\\overrightarrow{AD}=\\begin{pmatrix}2\\\\4\\end{pmatrix}$; $\\overrightarrow{BC}=\\begin{pmatrix}6-4\\\\6-2\\end{pmatrix}=\\begin{pmatrix}2\\\\4\\end{pmatrix}$.",
+                working:
+                  "\\begin{pmatrix}2\\\\4\\end{pmatrix},\\ \\begin{pmatrix}2\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Equal vectors → parallel.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Both pairs of opposite sides are equal and parallel.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Conclude the shape.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Justify as parallelogram.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$ABCD$ is a parallelogram",
-            commonErrors: ["Using $\\overrightarrow{CD}$ instead of $\\overrightarrow{DC}$ and getting a sign error."],
+            commonErrors: [
+              "Using $\\overrightarrow{CD}$ instead of $\\overrightarrow{DC}$ and getting a sign error.",
+            ],
           },
         },
         {
@@ -555,10 +1156,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Parallel vectors", statement: "$\\mathbf{u}=k\\mathbf{v}$ for some scalar $k$." },
+              {
+                kind: "definition",
+                name: "Parallel vectors",
+                statement: "$\\mathbf{u}=k\\mathbf{v}$ for some scalar $k$.",
+              },
             ],
             steps: [
-              { reasoning: "$\\begin{pmatrix}2\\\\4\\end{pmatrix}=2\\begin{pmatrix}1\\\\2\\end{pmatrix}$ — scalar multiple.", working: "k=2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "$\\begin{pmatrix}2\\\\4\\end{pmatrix}=2\\begin{pmatrix}1\\\\2\\end{pmatrix}$ — scalar multiple.",
+                working: "k=2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Parallel",
             commonErrors: ["Thinking different lengths means not parallel."],
@@ -569,14 +1180,31 @@ export const lesson91: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "$\\overrightarrow{AB}=\\begin{pmatrix}6\\\\9\\end{pmatrix}$ and $\\overrightarrow{XY}=\\begin{pmatrix}4\\\\6\\end{pmatrix}$. Find the value of $k$ such that $\\overrightarrow{AB}=k\\overrightarrow{XY}$.",
-          response: { type: "numeric", parts: [{ label: "k", answer: 1.5, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "k", answer: 1.5, tolerance: 0.001 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Parallel test", statement: "$\\mathbf{u}=k\\mathbf{v}$" },
+              {
+                kind: "formula",
+                name: "Parallel test",
+                statement: "$\\mathbf{u}=k\\mathbf{v}$",
+              },
             ],
             steps: [
-              { reasoning: "Compare component ratios.", working: "\\frac64=\\frac96=1.5", marks: 1, markCode: "M" },
-              { reasoning: "State $k$.", working: "k=1.5", marks: 1, markCode: "A" },
+              {
+                reasoning: "Compare component ratios.",
+                working: "\\frac64=\\frac96=1.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State $k$.",
+                working: "k=1.5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$k=1.5$",
             commonErrors: ["Writing $k=\\frac23$ by inverting the ratio."],
@@ -599,10 +1227,21 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collinear", statement: "$\\overrightarrow{AC}=2\\overrightarrow{AB}$, so $B$ lies on $AC$." },
+              {
+                kind: "definition",
+                name: "Collinear",
+                statement:
+                  "$\\overrightarrow{AC}=2\\overrightarrow{AB}$, so $B$ lies on $AC$.",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}4\\\\6\\end{pmatrix}=2\\overrightarrow{AB}$.", working: "AC=2AB", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}4\\\\6\\end{pmatrix}=2\\overrightarrow{AB}$.",
+                working: "AC=2AB",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Collinear",
             commonErrors: ["Assuming three points always form a triangle."],
@@ -616,15 +1255,41 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collinear test", statement: "Show $\\overrightarrow{AC}=k\\overrightarrow{AB}$." },
+              {
+                kind: "definition",
+                name: "Collinear test",
+                statement: "Show $\\overrightarrow{AC}=k\\overrightarrow{AB}$.",
+              },
             ],
             steps: [
-              { reasoning: "Find $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$.", working: "\\overrightarrow{AB}=\\begin{pmatrix}3\\\\4\\end{pmatrix},\\ \\overrightarrow{AC}=\\begin{pmatrix}6\\\\8\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "$\\overrightarrow{AC}=2\\overrightarrow{AB}$ — a scalar multiple.", working: "\\begin{pmatrix}6\\\\8\\end{pmatrix}=2\\begin{pmatrix}3\\\\4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Since the vectors are parallel and share point $A$, the points are collinear.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Find $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$.",
+                working:
+                  "\\overrightarrow{AB}=\\begin{pmatrix}3\\\\4\\end{pmatrix},\\ \\overrightarrow{AC}=\\begin{pmatrix}6\\\\8\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\overrightarrow{AC}=2\\overrightarrow{AB}$ — a scalar multiple.",
+                working:
+                  "\\begin{pmatrix}6\\\\8\\end{pmatrix}=2\\begin{pmatrix}3\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Since the vectors are parallel and share point $A$, the points are collinear.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Collinear — $\\overrightarrow{AC}=2\\overrightarrow{AB}$",
-            commonErrors: ["Comparing gradients only without vector justification."],
+            finalAnswer:
+              "Collinear — $\\overrightarrow{AC}=2\\overrightarrow{AB}$",
+            commonErrors: [
+              "Comparing gradients only without vector justification.",
+            ],
           },
         },
         {
@@ -632,14 +1297,31 @@ export const lesson91: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "$\\overrightarrow{PQ}=\\begin{pmatrix}4\\\\6\\end{pmatrix}$ and $\\overrightarrow{RS}=\\begin{pmatrix}10\\\\15\\end{pmatrix}$. Find the value of $k$ such that $\\overrightarrow{RS}=k\\overrightarrow{PQ}$.",
-          response: { type: "numeric", parts: [{ label: "k", answer: 2.5, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "k", answer: 2.5, tolerance: 0.001 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Parallel test", statement: "$\\mathbf{u}=k\\mathbf{v}$" },
+              {
+                kind: "formula",
+                name: "Parallel test",
+                statement: "$\\mathbf{u}=k\\mathbf{v}$",
+              },
             ],
             steps: [
-              { reasoning: "Compare component ratios.", working: "\\frac{10}{4}=\\frac{15}{6}=2.5", marks: 1, markCode: "M" },
-              { reasoning: "State $k$.", working: "k=2.5", marks: 1, markCode: "A" },
+              {
+                reasoning: "Compare component ratios.",
+                working: "\\frac{10}{4}=\\frac{15}{6}=2.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State $k$.",
+                working: "k=2.5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$k=2.5$",
             commonErrors: ["Inverting the ratio to get $k=0.4$."],
@@ -654,7 +1336,10 @@ export const lesson91: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "No — the lengths are different" },
-              { id: "b", text: "Yes — $\\begin{pmatrix}-6\\\\4\\end{pmatrix}=-2\\begin{pmatrix}3\\\\-2\\end{pmatrix}$" },
+              {
+                id: "b",
+                text: "Yes — $\\begin{pmatrix}-6\\\\4\\end{pmatrix}=-2\\begin{pmatrix}3\\\\-2\\end{pmatrix}$",
+              },
               { id: "c", text: "No — the components have different signs" },
               { id: "d", text: "Yes — they are equal" },
             ],
@@ -662,10 +1347,21 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Parallel vectors", statement: "A negative scalar multiple still gives parallel (opposite) direction." },
+              {
+                kind: "definition",
+                name: "Parallel vectors",
+                statement:
+                  "A negative scalar multiple still gives parallel (opposite) direction.",
+              },
             ],
             steps: [
-              { reasoning: "$\\begin{pmatrix}-6\\\\4\\end{pmatrix}=-2\\begin{pmatrix}3\\\\-2\\end{pmatrix}$ — scalar multiple with $k=-2$.", working: "k=-2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "$\\begin{pmatrix}-6\\\\4\\end{pmatrix}=-2\\begin{pmatrix}3\\\\-2\\end{pmatrix}$ — scalar multiple with $k=-2$.",
+                working: "k=-2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Yes — parallel with $k=-2$",
             commonErrors: ["Thinking a negative scalar means not parallel."],
@@ -679,13 +1375,38 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collinear", statement: "$\\overrightarrow{AC}=k\\overrightarrow{AB}$" },
+              {
+                kind: "definition",
+                name: "Collinear",
+                statement: "$\\overrightarrow{AC}=k\\overrightarrow{AB}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}9\\\\3\\end{pmatrix}=3\\overrightarrow{AB}$.", working: "\\overrightarrow{AC}=3\\overrightarrow{AB}", marks: 1, markCode: "M" },
-              { reasoning: "Scalar multiple sharing point $A$ → collinear.", marks: 1, markCode: "M" },
-              { reasoning: "$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}=2\\overrightarrow{AB}$, so $BC=2\\,AB$.", working: "BC=2AB", marks: 1, markCode: "M" },
-              { reasoning: "State the ratio.", working: "AB:BC=1:2", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}9\\\\3\\end{pmatrix}=3\\overrightarrow{AB}$.",
+                working: "\\overrightarrow{AC}=3\\overrightarrow{AB}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Scalar multiple sharing point $A$ → collinear.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}=2\\overrightarrow{AB}$, so $BC=2\\,AB$.",
+                working: "BC=2AB",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the ratio.",
+                working: "AB:BC=1:2",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "Collinear; $AB:BC=1:2$",
             commonErrors: ["Finding $AB:AC$ instead of $AB:BC$."],
@@ -708,10 +1429,19 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Parallel test", statement: "$\\mathbf{u}=k\\mathbf{v}$." },
+              {
+                kind: "definition",
+                name: "Parallel test",
+                statement: "$\\mathbf{u}=k\\mathbf{v}$.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the parallel condition.", working: "u=kv", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the parallel condition.",
+                working: "u=kv",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Scalar multiples",
             commonErrors: ["Requiring equal magnitude."],
@@ -722,18 +1452,40 @@ export const lesson91: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "$A$, $B$, $C$ are collinear with $\\overrightarrow{AB}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$ and $\\overrightarrow{AC}=\\begin{pmatrix}8\\\\12\\end{pmatrix}$. Find $k$ such that $\\overrightarrow{BC}=k\\overrightarrow{AB}$.",
-          response: { type: "numeric", parts: [{ label: "k", answer: 3, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "k", answer: 3, tolerance: 0.001 }],
+          },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Collinear", statement: "$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}$" },
+              {
+                kind: "definition",
+                name: "Collinear",
+                statement:
+                  "$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\overrightarrow{BC}=\\begin{pmatrix}8\\\\12\\end{pmatrix}-\\begin{pmatrix}2\\\\3\\end{pmatrix}=\\begin{pmatrix}6\\\\9\\end{pmatrix}$.", working: "\\begin{pmatrix}6\\\\9\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Compare with $\\overrightarrow{AB}$: $\\begin{pmatrix}6\\\\9\\end{pmatrix}=3\\begin{pmatrix}2\\\\3\\end{pmatrix}$.", working: "k=3", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "$\\overrightarrow{BC}=\\begin{pmatrix}8\\\\12\\end{pmatrix}-\\begin{pmatrix}2\\\\3\\end{pmatrix}=\\begin{pmatrix}6\\\\9\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}6\\\\9\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Compare with $\\overrightarrow{AB}$: $\\begin{pmatrix}6\\\\9\\end{pmatrix}=3\\begin{pmatrix}2\\\\3\\end{pmatrix}$.",
+                working: "k=3",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State $k$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$k=3$",
-            commonErrors: ["Computing $\\overrightarrow{CB}$ instead of $\\overrightarrow{BC}$."],
+            commonErrors: [
+              "Computing $\\overrightarrow{CB}$ instead of $\\overrightarrow{BC}$.",
+            ],
           },
         },
         {
@@ -741,14 +1493,31 @@ export const lesson91: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "$\\overrightarrow{PQ}=\\begin{pmatrix}6\\\\9\\end{pmatrix}$ and $\\overrightarrow{RS}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$. Find the value of $k$ such that $\\overrightarrow{PQ}=k\\overrightarrow{RS}$.",
-          response: { type: "numeric", parts: [{ label: "k", answer: 3, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "k", answer: 3, tolerance: 0.001 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Parallel test", statement: "$\\mathbf{u}=k\\mathbf{v}$" },
+              {
+                kind: "formula",
+                name: "Parallel test",
+                statement: "$\\mathbf{u}=k\\mathbf{v}$",
+              },
             ],
             steps: [
-              { reasoning: "Compare component ratios.", working: "\\frac62=\\frac93=3", marks: 1, markCode: "M" },
-              { reasoning: "State $k$.", working: "k=3", marks: 1, markCode: "A" },
+              {
+                reasoning: "Compare component ratios.",
+                working: "\\frac62=\\frac93=3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State $k$.",
+                working: "k=3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$k=3$",
             commonErrors: ["Giving $k=\\frac13$ by reversing the ratio."],
@@ -771,10 +1540,21 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector addition", statement: "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}$" },
+              {
+                kind: "formula",
+                name: "Vector addition",
+                statement:
+                  "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}$",
+              },
             ],
             steps: [
-              { reasoning: "Add the vectors.", working: "\\begin{pmatrix}2+1\\\\4+2\\end{pmatrix}=\\begin{pmatrix}3\\\\6\\end{pmatrix}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Add the vectors.",
+                working:
+                  "\\begin{pmatrix}2+1\\\\4+2\\end{pmatrix}=\\begin{pmatrix}3\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** $\\begin{pmatrix}3\\\\6\\end{pmatrix}$",
             commonErrors: ["Subtracting instead of adding."],
@@ -786,27 +1566,97 @@ export const lesson91: Lesson = {
           totalMarks: 9,
           stem: "$A(0,0)$, $B(3,1)$, $C(5,4)$, $D(2,3)$.",
           parts: [
-            { label: "a", prompt: "Find $\\overrightarrow{AB}$ and $\\overrightarrow{DC}$. Show $AB \\parallel DC$.", marks: 3 },
-            { label: "b", prompt: "Find $\\overrightarrow{AD}$ and $\\overrightarrow{BC}$. Show $AD \\parallel BC$.", marks: 3 },
-            { label: "c", prompt: "State the type of quadrilateral $ABCD$ and find $\\overrightarrow{AC}$.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Find $\\overrightarrow{AB}$ and $\\overrightarrow{DC}$. Show $AB \\parallel DC$.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Find $\\overrightarrow{AD}$ and $\\overrightarrow{BC}$. Show $AD \\parallel BC$.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "State the type of quadrilateral $ABCD$ and find $\\overrightarrow{AC}$.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Vector between points", statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$" },
-              { kind: "property", name: "Parallelogram", statement: "Both pairs of opposite sides equal → parallelogram." },
+              {
+                kind: "formula",
+                name: "Vector between points",
+                statement: "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$",
+              },
+              {
+                kind: "property",
+                name: "Parallelogram",
+                statement:
+                  "Both pairs of opposite sides equal → parallelogram.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$; $\\overrightarrow{DC}=\\begin{pmatrix}5-2\\\\4-3\\end{pmatrix}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$ — equal, hence parallel.", working: "\\begin{pmatrix}3\\\\1\\end{pmatrix}", marks: 2, markCode: "M" },
-              { part: "a", reasoning: "State the conclusion.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "$\\overrightarrow{AD}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$; $\\overrightarrow{BC}=\\begin{pmatrix}5-3\\\\4-1\\end{pmatrix}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$ — equal, hence parallel.", working: "\\begin{pmatrix}2\\\\3\\end{pmatrix}", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "State the conclusion.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Both pairs of opposite sides are equal and parallel → parallelogram.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "$\\overrightarrow{AC}=\\begin{pmatrix}5\\\\4\\end{pmatrix}$.", working: "\\begin{pmatrix}5\\\\4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the type and the diagonal vector.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$; $\\overrightarrow{DC}=\\begin{pmatrix}5-2\\\\4-3\\end{pmatrix}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$ — equal, hence parallel.",
+                working: "\\begin{pmatrix}3\\\\1\\end{pmatrix}",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$\\overrightarrow{AD}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$; $\\overrightarrow{BC}=\\begin{pmatrix}5-3\\\\4-1\\end{pmatrix}=\\begin{pmatrix}2\\\\3\\end{pmatrix}$ — equal, hence parallel.",
+                working: "\\begin{pmatrix}2\\\\3\\end{pmatrix}",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Both pairs of opposite sides are equal and parallel → parallelogram.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "$\\overrightarrow{AC}=\\begin{pmatrix}5\\\\4\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}5\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the type and the diagonal vector.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "$ABCD$ is a parallelogram; $\\overrightarrow{AC}=\\begin{pmatrix}5\\\\4\\end{pmatrix}$",
-            commonErrors: ["Using $\\overrightarrow{CD}$ instead of $\\overrightarrow{DC}$.", "Forgetting to state the quadrilateral type."],
+            finalAnswer:
+              "$ABCD$ is a parallelogram; $\\overrightarrow{AC}=\\begin{pmatrix}5\\\\4\\end{pmatrix}$",
+            commonErrors: [
+              "Using $\\overrightarrow{CD}$ instead of $\\overrightarrow{DC}$.",
+              "Forgetting to state the quadrilateral type.",
+            ],
           },
         },
       ],
@@ -814,7 +1664,8 @@ export const lesson91: Lesson = {
     {
       id: "ciem-u9-vector-geometry",
       title: "Vectors in geometry",
-      skill: "Use position vectors to solve geometric problems: midpoints, ratios, and vector proofs.",
+      skill:
+        "Use position vectors to solve geometric problems: midpoints, ratios, and vector proofs.",
       lesson: {
         sections: [
           {
@@ -831,12 +1682,25 @@ export const lesson91: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Midpoint", statement: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$" },
-          { name: "Ratio m:n", statement: "$\\frac{n\\mathbf{a}+m\\mathbf{b}}{m+n}$" },
+          {
+            name: "Midpoint",
+            statement: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$",
+          },
+          {
+            name: "Ratio m:n",
+            statement: "$\\frac{n\\mathbf{a}+m\\mathbf{b}}{m+n}$",
+          },
         ],
         workedExample: {
-          problem: "$A$ and $B$ have position vectors $\\begin{pmatrix}2\\\\0\\end{pmatrix}$ and $\\begin{pmatrix}8\\\\6\\end{pmatrix}$. Find the midpoint.",
-          solution: "$\\frac12\\left(\\begin{pmatrix}2\\\\0\\end{pmatrix}+\\begin{pmatrix}8\\\\6\\end{pmatrix}\\right)=\\begin{pmatrix}5\\\\3\\end{pmatrix}$.",
+          problem:
+            "$A$ and $B$ have position vectors $\\begin{pmatrix}2\\\\0\\end{pmatrix}$ and $\\begin{pmatrix}8\\\\6\\end{pmatrix}$. Find the midpoint.",
+          solution:
+            "$\\frac12\\left(\\begin{pmatrix}2\\\\0\\end{pmatrix}+\\begin{pmatrix}8\\\\6\\end{pmatrix}\\right)=\\begin{pmatrix}5\\\\3\\end{pmatrix}$.",
+          figure: vectorFigure({
+            points: { A: [2, 0], B: [8, 6], M: [5, 3] },
+            arrows: [{ from: [2, 0], to: [8, 6], label: "$\\vec{AB}$" }],
+            caption: "Midpoint $M=\\frac{\\vec{OA}+\\vec{OB}}{2}$.",
+          }),
         },
       },
       questions: [
@@ -857,10 +1721,19 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$",
+              },
             ],
             steps: [
-              { reasoning: "Recall the formula.", working: "\\frac{a+b}{2}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the formula.",
+                working: "\\frac{a+b}{2}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** $\\frac{\\mathbf{a}+\\mathbf{b}}{2}$",
             commonErrors: ["Forgetting the factor $\\frac12$."],
@@ -874,12 +1747,31 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$",
+              },
             ],
             steps: [
-              { reasoning: "Add position vectors.", working: "\\begin{pmatrix}1+7\\\\3+9\\end{pmatrix}=\\begin{pmatrix}8\\\\12\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Halve.", working: "=\\begin{pmatrix}4\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "State the position vector.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Add position vectors.",
+                working:
+                  "\\begin{pmatrix}1+7\\\\3+9\\end{pmatrix}=\\begin{pmatrix}8\\\\12\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Halve.",
+                working: "=\\begin{pmatrix}4\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the position vector.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\begin{pmatrix}4\\\\6\\end{pmatrix}$",
             commonErrors: ["Adding without halving."],
@@ -893,16 +1785,44 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Section formula", statement: "$\\mathbf{p}=\\frac{n\\mathbf{a}+m\\mathbf{b}}{m+n}$ for ratio $m:n$" },
+              {
+                kind: "formula",
+                name: "Section formula",
+                statement:
+                  "$\\mathbf{p}=\\frac{n\\mathbf{a}+m\\mathbf{b}}{m+n}$ for ratio $m:n$",
+              },
             ],
             steps: [
-              { reasoning: "Ratio $1:3$ means $AP:PB=1:3$; $P$ is $\\frac14$ of the way from $A$ to $B$.", working: "\\frac{3\\mathbf{a}+1\\mathbf{b}}{4}", marks: 1, markCode: "M" },
-              { reasoning: "Substitute $\\mathbf{a}=\\begin{pmatrix}0\\\\0\\end{pmatrix}$, $\\mathbf{b}=\\begin{pmatrix}12\\\\8\\end{pmatrix}$.", working: "=\\frac14\\begin{pmatrix}12\\\\8\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate.", working: "=\\begin{pmatrix}3\\\\2\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "State the position vector.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ratio $1:3$ means $AP:PB=1:3$; $P$ is $\\frac14$ of the way from $A$ to $B$.",
+                working: "\\frac{3\\mathbf{a}+1\\mathbf{b}}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Substitute $\\mathbf{a}=\\begin{pmatrix}0\\\\0\\end{pmatrix}$, $\\mathbf{b}=\\begin{pmatrix}12\\\\8\\end{pmatrix}$.",
+                working: "=\\frac14\\begin{pmatrix}12\\\\8\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "=\\begin{pmatrix}3\\\\2\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the position vector.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\begin{pmatrix}3\\\\2\\end{pmatrix}$",
-            commonErrors: ["Using $\\frac13$ instead of $\\frac14$ — ratio $1:3$ divides into 4 parts."],
+            commonErrors: [
+              "Using $\\frac13$ instead of $\\frac14$ — ratio $1:3$ divides into 4 parts.",
+            ],
           },
         },
         {
@@ -911,29 +1831,114 @@ export const lesson91: Lesson = {
           totalMarks: 9,
           stem: "In triangle $ABC$, $D$ is the midpoint of $BC$. Position vectors: $\\mathbf{a}=\\begin{pmatrix}0\\\\0\\end{pmatrix}$, $\\mathbf{b}=\\begin{pmatrix}6\\\\0\\end{pmatrix}$, $\\mathbf{c}=\\begin{pmatrix}4\\\\6\\end{pmatrix}$.",
           parts: [
-            { label: "a", prompt: "Find the position vector of $D$.", marks: 2 },
-            { label: "b", prompt: "Show that $\\overrightarrow{AD}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$, i.e. the median from $A$ to $D$.", marks: 4 },
-            { label: "c", prompt: "Find the position vector of the centroid $G$ of the triangle.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Find the position vector of $D$.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Show that $\\overrightarrow{AD}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$, i.e. the median from $A$ to $D$.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt:
+                "Find the position vector of the centroid $G$ of the triangle.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\mathbf{d}=\\frac{\\mathbf{b}+\\mathbf{c}}{2}$" },
-              { kind: "formula", name: "Centroid", statement: "$\\mathbf{g}=\\frac{\\mathbf{a}+\\mathbf{b}+\\mathbf{c}}{3}$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement: "$\\mathbf{d}=\\frac{\\mathbf{b}+\\mathbf{c}}{2}$",
+              },
+              {
+                kind: "formula",
+                name: "Centroid",
+                statement:
+                  "$\\mathbf{g}=\\frac{\\mathbf{a}+\\mathbf{b}+\\mathbf{c}}{3}$",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$\\mathbf{d}=\\frac12\\left(\\begin{pmatrix}6\\\\0\\end{pmatrix}+\\begin{pmatrix}4\\\\6\\end{pmatrix}\\right)$.", working: "=\\frac12\\begin{pmatrix}10\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the position vector.", working: "=\\begin{pmatrix}5\\\\3\\end{pmatrix}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "$\\overrightarrow{AD}=\\mathbf{d}-\\mathbf{a}=\\begin{pmatrix}5\\\\3\\end{pmatrix}$.", working: "\\begin{pmatrix}5\\\\3\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "$\\overrightarrow{AB}=\\begin{pmatrix}6\\\\0\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}4\\\\6\\end{pmatrix}$; half-sum $=\\frac12\\begin{pmatrix}10\\\\6\\end{pmatrix}=\\begin{pmatrix}5\\\\3\\end{pmatrix}$.", working: "\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Both equal $\\begin{pmatrix}5\\\\3\\end{pmatrix}$ — the median vector from $A$.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the result.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Centroid $=\\frac13(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$.", working: "=\\frac13\\begin{pmatrix}0+6+4\\\\0+0+6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluate.", working: "=\\frac13\\begin{pmatrix}10\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the position vector.", working: "=\\begin{pmatrix}\\frac{10}{3}\\\\2\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "$\\mathbf{d}=\\frac12\\left(\\begin{pmatrix}6\\\\0\\end{pmatrix}+\\begin{pmatrix}4\\\\6\\end{pmatrix}\\right)$.",
+                working: "=\\frac12\\begin{pmatrix}10\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the position vector.",
+                working: "=\\begin{pmatrix}5\\\\3\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$\\overrightarrow{AD}=\\mathbf{d}-\\mathbf{a}=\\begin{pmatrix}5\\\\3\\end{pmatrix}$.",
+                working: "\\begin{pmatrix}5\\\\3\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$\\overrightarrow{AB}=\\begin{pmatrix}6\\\\0\\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix}4\\\\6\\end{pmatrix}$; half-sum $=\\frac12\\begin{pmatrix}10\\\\6\\end{pmatrix}=\\begin{pmatrix}5\\\\3\\end{pmatrix}$.",
+                working: "\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Both equal $\\begin{pmatrix}5\\\\3\\end{pmatrix}$ — the median vector from $A$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the result.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Centroid $=\\frac13(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$.",
+                working:
+                  "=\\frac13\\begin{pmatrix}0+6+4\\\\0+0+6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Evaluate.",
+                working: "=\\frac13\\begin{pmatrix}10\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the position vector.",
+                working: "=\\begin{pmatrix}\\frac{10}{3}\\\\2\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $\\begin{pmatrix}5\\\\3\\end{pmatrix}$ (b) $\\overrightarrow{AD}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})=\\begin{pmatrix}5\\\\3\\end{pmatrix}$ (c) $\\begin{pmatrix}10/3\\\\2\\end{pmatrix}$",
-            commonErrors: ["In (b) forgetting that $\\mathbf{a}=\\mathbf{0}$ simplifies things.", "In (c) dividing by 2 instead of 3."],
+            finalAnswer:
+              "(a) $\\begin{pmatrix}5\\\\3\\end{pmatrix}$ (b) $\\overrightarrow{AD}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})=\\begin{pmatrix}5\\\\3\\end{pmatrix}$ (c) $\\begin{pmatrix}10/3\\\\2\\end{pmatrix}$",
+            commonErrors: [
+              "In (b) forgetting that $\\mathbf{a}=\\mathbf{0}$ simplifies things.",
+              "In (c) dividing by 2 instead of 3.",
+            ],
           },
         },
         {
@@ -945,7 +1950,10 @@ export const lesson91: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$" },
-              { id: "b", text: "$\\mathbf{a}+\\frac{m}{n}(\\mathbf{b}-\\mathbf{a})$" },
+              {
+                id: "b",
+                text: "$\\mathbf{a}+\\frac{m}{n}(\\mathbf{b}-\\mathbf{a})$",
+              },
               { id: "c", text: "$\\frac{m\\mathbf{a}+n\\mathbf{b}}{m+n}$" },
               { id: "d", text: "$\\frac{n\\mathbf{a}+m\\mathbf{b}}{m+n}$" },
             ],
@@ -953,10 +1961,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Section formula", statement: "Ratio $m:n$ weights the endpoints oppositely: $n$ on $\\mathbf{a}$, $m$ on $\\mathbf{b}$." },
+              {
+                kind: "formula",
+                name: "Section formula",
+                statement:
+                  "Ratio $m:n$ weights the endpoints oppositely: $n$ on $\\mathbf{a}$, $m$ on $\\mathbf{b}$.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the section formula.", working: "\\frac{n a + m b}{m+n}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the section formula.",
+                working: "\\frac{n a + m b}{m+n}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** $\\frac{n\\mathbf{a}+m\\mathbf{b}}{m+n}$",
             commonErrors: ["Not reversing the weights."],
@@ -967,14 +1985,35 @@ export const lesson91: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "$A(0,0)$ and $B(8,8)$. $M$ is the midpoint of $AB$. Find the coordinates of $M$.",
-          response: { type: "numeric", unordered: true, parts: [{ label: "x", answer: 4, tolerance: 0.001 }, { label: "y", answer: 4, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x", answer: 4, tolerance: 0.001 },
+              { label: "y", answer: 4, tolerance: 0.001 },
+            ],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\mathbf{m}=\\frac{\\mathbf{a}+\\mathbf{b}}{2}$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement: "$\\mathbf{m}=\\frac{\\mathbf{a}+\\mathbf{b}}{2}$",
+              },
             ],
             steps: [
-              { reasoning: "Average the coordinates.", working: "\\left(\\frac{0+8}{2},\\frac{0+8}{2}\\right)", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate.", working: "(4,4)", marks: 1, markCode: "A" },
+              {
+                reasoning: "Average the coordinates.",
+                working: "\\left(\\frac{0+8}{2},\\frac{0+8}{2}\\right)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "(4,4)",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$M(4,4)$",
             commonErrors: ["Adding without halving."],
@@ -997,10 +2036,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement:
+                  "$\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$",
+              },
             ],
             steps: [
-              { reasoning: "Average each coordinate.", working: "\\left(\\frac{2+6}{2},\\frac{4+10}{2}\\right)=(4,7)", marks: 1, markCode: "B" },
+              {
+                reasoning: "Average each coordinate.",
+                working: "\\left(\\frac{2+6}{2},\\frac{4+10}{2}\\right)=(4,7)",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** $(4,7)$",
             commonErrors: ["Forgetting to halve the sum."],
@@ -1011,18 +2060,48 @@ export const lesson91: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "$A$ and $B$ have position vectors $\\begin{pmatrix}0\\\\0\\end{pmatrix}$ and $\\begin{pmatrix}9\\\\3\\end{pmatrix}$. Point $P$ divides $AB$ in the ratio $1:2$. Find the position vector of $P$.",
-          response: { type: "numeric", unordered: true, parts: [{ label: "x", answer: 3, tolerance: 0.001 }, { label: "y", answer: 1, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x", answer: 3, tolerance: 0.001 },
+              { label: "y", answer: 1, tolerance: 0.001 },
+            ],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Section formula", statement: "$\\mathbf{p}=\\frac{2\\mathbf{a}+\\mathbf{b}}{3}$" },
+              {
+                kind: "formula",
+                name: "Section formula",
+                statement: "$\\mathbf{p}=\\frac{2\\mathbf{a}+\\mathbf{b}}{3}$",
+              },
             ],
             steps: [
-              { reasoning: "Ratio $1:2$ → $\\mathbf{p}=\\frac{2\\mathbf{a}+\\mathbf{b}}{3}$.", working: "\\frac{2\\mathbf{a}+\\mathbf{b}}{3}", marks: 1, markCode: "M" },
-              { reasoning: "Substitute $\\mathbf{a}=\\begin{pmatrix}0\\\\0\\end{pmatrix}$, $\\mathbf{b}=\\begin{pmatrix}9\\\\3\\end{pmatrix}$.", working: "=\\frac13\\begin{pmatrix}9\\\\3\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate.", working: "=\\begin{pmatrix}3\\\\1\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ratio $1:2$ → $\\mathbf{p}=\\frac{2\\mathbf{a}+\\mathbf{b}}{3}$.",
+                working: "\\frac{2\\mathbf{a}+\\mathbf{b}}{3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Substitute $\\mathbf{a}=\\begin{pmatrix}0\\\\0\\end{pmatrix}$, $\\mathbf{b}=\\begin{pmatrix}9\\\\3\\end{pmatrix}$.",
+                working: "=\\frac13\\begin{pmatrix}9\\\\3\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "=\\begin{pmatrix}3\\\\1\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\begin{pmatrix}3\\\\1\\end{pmatrix}$",
-            commonErrors: ["Using $\\frac12$ (midpoint) instead of $\\frac13$."],
+            commonErrors: [
+              "Using $\\frac12$ (midpoint) instead of $\\frac13$.",
+            ],
           },
         },
         {
@@ -1030,17 +2109,42 @@ export const lesson91: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "$A$ and $B$ have position vectors $\\begin{pmatrix}0\\\\0\\end{pmatrix}$ and $\\begin{pmatrix}8\\\\4\\end{pmatrix}$. Point $P$ divides $AB$ in the ratio $3:1$. Find the position vector of $P$.",
-          response: { type: "numeric", unordered: true, parts: [{ label: "x", answer: 6, tolerance: 0.001 }, { label: "y", answer: 3, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x", answer: 6, tolerance: 0.001 },
+              { label: "y", answer: 3, tolerance: 0.001 },
+            ],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Section formula", statement: "$\\mathbf{p}=\\frac{\\mathbf{a}+3\\mathbf{b}}{4}$" },
+              {
+                kind: "formula",
+                name: "Section formula",
+                statement: "$\\mathbf{p}=\\frac{\\mathbf{a}+3\\mathbf{b}}{4}$",
+              },
             ],
             steps: [
-              { reasoning: "Ratio $3:1$ → $\\mathbf{p}=\\frac{\\mathbf{a}+3\\mathbf{b}}{4}=\\frac34\\mathbf{b}$.", working: "\\frac{a+3b}{4}", marks: 1, markCode: "M" },
-              { reasoning: "Substitute and evaluate.", working: "=\\frac34\\begin{pmatrix}8\\\\4\\end{pmatrix}=\\begin{pmatrix}6\\\\3\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Ratio $3:1$ → $\\mathbf{p}=\\frac{\\mathbf{a}+3\\mathbf{b}}{4}=\\frac34\\mathbf{b}$.",
+                working: "\\frac{a+3b}{4}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Substitute and evaluate.",
+                working:
+                  "=\\frac34\\begin{pmatrix}8\\\\4\\end{pmatrix}=\\begin{pmatrix}6\\\\3\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\begin{pmatrix}6\\\\3\\end{pmatrix}$",
-            commonErrors: ["Using $\\frac14$ of the way instead of $\\frac34$."],
+            commonErrors: [
+              "Using $\\frac14$ of the way instead of $\\frac34$.",
+            ],
           },
         },
         {
@@ -1060,10 +2164,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Section formula", statement: "Weights are reversed: the nearer endpoint gets the larger weight." },
+              {
+                kind: "definition",
+                name: "Section formula",
+                statement:
+                  "Weights are reversed: the nearer endpoint gets the larger weight.",
+              },
             ],
             steps: [
-              { reasoning: "Reason: closer to $A$ means more of $\\mathbf{a}$.", working: "n a + m b", marks: 1, markCode: "B" },
+              {
+                reasoning: "Reason: closer to $A$ means more of $\\mathbf{a}$.",
+                working: "n a + m b",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** $\\mathbf{a}$",
             commonErrors: ["Weighting the nearer endpoint less."],
@@ -1077,16 +2191,40 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\mathbf{d}=\\frac{\\mathbf{b}+\\mathbf{c}}{2}$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement: "$\\mathbf{d}=\\frac{\\mathbf{b}+\\mathbf{c}}{2}$",
+              },
             ],
             steps: [
-              { reasoning: "$\\mathbf{d}=\\frac12\\left(\\begin{pmatrix}6\\\\0\\end{pmatrix}+\\begin{pmatrix}3\\\\6\\end{pmatrix}\\right)$.", working: "=\\frac12\\begin{pmatrix}9\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate.", working: "=\\begin{pmatrix}4.5\\\\3\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "$\\overrightarrow{AD}=\\mathbf{d}-\\mathbf{a}=\\begin{pmatrix}4.5\\\\3\\end{pmatrix}$ (since $\\mathbf{a}=\\mathbf{0}$).", working: "\\begin{pmatrix}4.5\\\\3\\end{pmatrix}", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "$\\mathbf{d}=\\frac12\\left(\\begin{pmatrix}6\\\\0\\end{pmatrix}+\\begin{pmatrix}3\\\\6\\end{pmatrix}\\right)$.",
+                working: "=\\frac12\\begin{pmatrix}9\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "=\\begin{pmatrix}4.5\\\\3\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\overrightarrow{AD}=\\mathbf{d}-\\mathbf{a}=\\begin{pmatrix}4.5\\\\3\\end{pmatrix}$ (since $\\mathbf{a}=\\mathbf{0}$).",
+                working: "\\begin{pmatrix}4.5\\\\3\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State both answers.", marks: 1, markCode: "A" },
             ],
-            finalAnswer: "$\\mathbf{d}=\\begin{pmatrix}4.5\\\\3\\end{pmatrix}$, $\\overrightarrow{AD}=\\begin{pmatrix}4.5\\\\3\\end{pmatrix}$",
-            commonErrors: ["Forgetting $\\overrightarrow{AD}=\\mathbf{d}$ only because $\\mathbf{a}=\\mathbf{0}$ — stating without justification."],
+            finalAnswer:
+              "$\\mathbf{d}=\\begin{pmatrix}4.5\\\\3\\end{pmatrix}$, $\\overrightarrow{AD}=\\begin{pmatrix}4.5\\\\3\\end{pmatrix}$",
+            commonErrors: [
+              "Forgetting $\\overrightarrow{AD}=\\mathbf{d}$ only because $\\mathbf{a}=\\mathbf{0}$ — stating without justification.",
+            ],
           },
         },
         {
@@ -1106,10 +2244,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Centroid", statement: "Two-thirds of the way along each median from the vertex." },
+              {
+                kind: "definition",
+                name: "Centroid",
+                statement:
+                  "Two-thirds of the way along each median from the vertex.",
+              },
             ],
             steps: [
-              { reasoning: "Recall the centroid property.", working: "AG:GM=2:1", marks: 1, markCode: "B" },
+              {
+                reasoning: "Recall the centroid property.",
+                working: "AG:GM=2:1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** $2:1$ from the vertex",
             commonErrors: ["Reversing the ratio."],
@@ -1132,10 +2280,20 @@ export const lesson91: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Section formula", statement: "$\\overrightarrow{AP}=\\frac{m}{m+n}\\overrightarrow{AB}$" },
+              {
+                kind: "formula",
+                name: "Section formula",
+                statement:
+                  "$\\overrightarrow{AP}=\\frac{m}{m+n}\\overrightarrow{AB}$",
+              },
             ],
             steps: [
-              { reasoning: "Ratio $2:1$ → fraction $\\frac{2}{2+1}=\\frac23$.", working: "\\frac23", marks: 1, markCode: "B" },
+              {
+                reasoning: "Ratio $2:1$ → fraction $\\frac{2}{2+1}=\\frac23$.",
+                working: "\\frac23",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** $\\frac23$",
             commonErrors: ["Using $\\frac13$ — the wrong part of the ratio."],
@@ -1149,12 +2307,33 @@ export const lesson91: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Centroid", statement: "$\\mathbf{g}=\\frac{\\mathbf{a}+\\mathbf{b}+\\mathbf{c}}{3}$" },
+              {
+                kind: "formula",
+                name: "Centroid",
+                statement:
+                  "$\\mathbf{g}=\\frac{\\mathbf{a}+\\mathbf{b}+\\mathbf{c}}{3}$",
+              },
             ],
             steps: [
-              { reasoning: "Sum the position vectors.", working: "\\begin{pmatrix}0+6+0\\\\0+0+6\\end{pmatrix}=\\begin{pmatrix}6\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "Divide by 3.", working: "=\\frac13\\begin{pmatrix}6\\\\6\\end{pmatrix}", marks: 1, markCode: "M" },
-              { reasoning: "State the position vector.", working: "=\\begin{pmatrix}2\\\\2\\end{pmatrix}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Sum the position vectors.",
+                working:
+                  "\\begin{pmatrix}0+6+0\\\\0+0+6\\end{pmatrix}=\\begin{pmatrix}6\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Divide by 3.",
+                working: "=\\frac13\\begin{pmatrix}6\\\\6\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the position vector.",
+                working: "=\\begin{pmatrix}2\\\\2\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\begin{pmatrix}2\\\\2\\end{pmatrix}$",
             commonErrors: ["Dividing by 2 instead of 3."],
@@ -1165,18 +2344,46 @@ export const lesson91: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "Find the midpoint of $A(3,-2)$ and $B(9,4)$.",
-          response: { type: "numeric", unordered: true, parts: [{ label: "x", answer: 6, tolerance: 0.001 }, { label: "y", answer: 1, tolerance: 0.001 }] },
+          response: {
+            type: "numeric",
+            unordered: true,
+            parts: [
+              { label: "x", answer: 6, tolerance: 0.001 },
+              { label: "y", answer: 1, tolerance: 0.001 },
+            ],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement: "$\\frac{\\mathbf{a}+\\mathbf{b}}{2}$",
+              },
             ],
             steps: [
-              { reasoning: "Average each coordinate.", working: "\\left(\\frac{3+9}{2},\\frac{-2+4}{2}\\right)", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate $x$.", working: "x=6", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate $y$.", working: "y=1", marks: 1, markCode: "A" },
+              {
+                reasoning: "Average each coordinate.",
+                working: "\\left(\\frac{3+9}{2},\\frac{-2+4}{2}\\right)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate $x$.",
+                working: "x=6",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate $y$.",
+                working: "y=1",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$(6,1)$",
-            commonErrors: ["Sign error on the $y$-coordinate ($-2+4=2$, halved is 1)."],
+            commonErrors: [
+              "Sign error on the $y$-coordinate ($-2+4=2$, halved is 1).",
+            ],
           },
         },
         {
@@ -1185,29 +2392,208 @@ export const lesson91: Lesson = {
           totalMarks: 9,
           stem: "Triangle $ABC$ has $\\mathbf{a}=\\begin{pmatrix}0\\\\0\\end{pmatrix}$, $\\mathbf{b}=\\begin{pmatrix}10\\\\0\\end{pmatrix}$, $\\mathbf{c}=\\begin{pmatrix}4\\\\8\\end{pmatrix}$.",
           parts: [
-            { label: "a", prompt: "Find the centroid $G$ of the triangle.", marks: 2 },
-            { label: "b", prompt: "Find the position vector of $M$, the midpoint of $BC$.", marks: 2 },
-            { label: "c", prompt: "Show that $G$ divides the median $AM$ in the ratio $2:1$.", marks: 5 },
+            {
+              label: "a",
+              prompt: "Find the centroid $G$ of the triangle.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Find the position vector of $M$, the midpoint of $BC$.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Show that $G$ divides the median $AM$ in the ratio $2:1$.",
+              marks: 5,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Centroid", statement: "$\\mathbf{g}=\\frac{\\mathbf{a}+\\mathbf{b}+\\mathbf{c}}{3}$" },
-              { kind: "formula", name: "Median division", statement: "Centroid is $\\frac23$ of the way from vertex to midpoint." },
+              {
+                kind: "formula",
+                name: "Centroid",
+                statement:
+                  "$\\mathbf{g}=\\frac{\\mathbf{a}+\\mathbf{b}+\\mathbf{c}}{3}$",
+              },
+              {
+                kind: "formula",
+                name: "Median division",
+                statement:
+                  "Centroid is $\\frac23$ of the way from vertex to midpoint.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "$\\mathbf{g}=\\frac13\\left(\\begin{pmatrix}0\\\\0\\end{pmatrix}+\\begin{pmatrix}10\\\\0\\end{pmatrix}+\\begin{pmatrix}4\\\\8\\end{pmatrix}\\right)$.", working: "=\\frac13\\begin{pmatrix}14\\\\8\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Evaluate.", working: "=\\begin{pmatrix}14/3\\\\8/3\\end{pmatrix}", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "$\\mathbf{m}=\\frac12\\left(\\begin{pmatrix}10\\\\0\\end{pmatrix}+\\begin{pmatrix}4\\\\8\\end{pmatrix}\\right)$.", working: "=\\frac12\\begin{pmatrix}14\\\\8\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Evaluate.", working: "=\\begin{pmatrix}7\\\\4\\end{pmatrix}", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Point $\\frac23$ of the way from $A$ to $M$: $\\mathbf{a}+\\frac23(\\mathbf{m}-\\mathbf{a})=\\frac23\\mathbf{m}$.", working: "=\\frac23\\begin{pmatrix}7\\\\4\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluate.", working: "=\\begin{pmatrix}14/3\\\\8/3\\end{pmatrix}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "This equals $\\mathbf{g}$ from part (a), so $AG:GM=2:1$.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the conclusion.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Hence $G$ divides $AM$ in ratio $2:1$.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "$\\mathbf{g}=\\frac13\\left(\\begin{pmatrix}0\\\\0\\end{pmatrix}+\\begin{pmatrix}10\\\\0\\end{pmatrix}+\\begin{pmatrix}4\\\\8\\end{pmatrix}\\right)$.",
+                working: "=\\frac13\\begin{pmatrix}14\\\\8\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Evaluate.",
+                working: "=\\begin{pmatrix}14/3\\\\8/3\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$\\mathbf{m}=\\frac12\\left(\\begin{pmatrix}10\\\\0\\end{pmatrix}+\\begin{pmatrix}4\\\\8\\end{pmatrix}\\right)$.",
+                working: "=\\frac12\\begin{pmatrix}14\\\\8\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Evaluate.",
+                working: "=\\begin{pmatrix}7\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Point $\\frac23$ of the way from $A$ to $M$: $\\mathbf{a}+\\frac23(\\mathbf{m}-\\mathbf{a})=\\frac23\\mathbf{m}$.",
+                working: "=\\frac23\\begin{pmatrix}7\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Evaluate.",
+                working: "=\\begin{pmatrix}14/3\\\\8/3\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "This equals $\\mathbf{g}$ from part (a), so $AG:GM=2:1$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the conclusion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Hence $G$ divides $AM$ in ratio $2:1$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $\\mathbf{g}=\\begin{pmatrix}14/3\\\\8/3\\end{pmatrix}$ (b) $\\mathbf{m}=\\begin{pmatrix}7\\\\4\\end{pmatrix}$ (c) $AG:GM=2:1$ shown",
-            commonErrors: ["In (c) using $\\frac13$ instead of $\\frac23$ of the way.", "Confusing centroid with midpoint."],
+            finalAnswer:
+              "(a) $\\mathbf{g}=\\begin{pmatrix}14/3\\\\8/3\\end{pmatrix}$ (b) $\\mathbf{m}=\\begin{pmatrix}7\\\\4\\end{pmatrix}$ (c) $AG:GM=2:1$ shown",
+            commonErrors: [
+              "In (c) using $\\frac13$ instead of $\\frac23$ of the way.",
+              "Confusing centroid with midpoint.",
+            ],
+          },
+        },
+        {
+          id: "ciem-u9-vector-geometry-q17",
+          difficulty: "challenge",
+          totalMarks: 5,
+          stem: "Points $O(0,0)$, $P(3,1)$ and $Q(7,5)$ are shown. $M$ is the midpoint of $PQ$ and $N$ divides $OQ$ in the ratio $1:3$.",
+          parts: [
+            { label: "a", prompt: "Find $\\overrightarrow{PQ}$.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Find the position vector of $M$.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Find the position vector of $N$.",
+              marks: 1,
+            },
+          ],
+          figure: vectorFigure({
+            points: {
+              O: [0, 0],
+              P: [3, 1],
+              Q: [7, 5],
+              M: [5, 3],
+              N: [1.75, 1.25],
+            },
+            lines: [
+              { from: [3, 1], to: [7, 5] },
+              { from: [0, 0], to: [7, 5] },
+            ],
+            arrows: [
+              { from: [3, 1], to: [7, 5], label: "$\\overrightarrow{PQ}$" },
+            ],
+            caption:
+              "$M$ midpoint of $PQ$; $N$ is $\\frac14$ of the way from $O$ to $Q$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Displacement",
+                statement: "$\\overrightarrow{PQ}=\\vec{OQ}-\\vec{OP}$",
+              },
+              {
+                kind: "formula",
+                name: "Section formula",
+                statement:
+                  "$\\vec{ON}=\\frac{3\\vec{OO}+1\\vec{OQ}}{1+3}=\\frac14\\vec{OQ}$ for ratio $1:3$",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "$\\overrightarrow{PQ}=\\begin{pmatrix}7\\\\5\\end{pmatrix}-\\begin{pmatrix}3\\\\1\\end{pmatrix}$.",
+                working: "=\\begin{pmatrix}4\\\\4\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the vector.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$\\vec{OM}=\\frac12\\left(\\begin{pmatrix}3\\\\1\\end{pmatrix}+\\begin{pmatrix}7\\\\5\\end{pmatrix}\\right)=\\frac12\\begin{pmatrix}10\\\\6\\end{pmatrix}$.",
+                working: "=\\begin{pmatrix}5\\\\3\\end{pmatrix}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the position vector.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Ratio $1:3$ means $N=\\frac{1}{4}$ of the way: $\\vec{ON}=\\frac14\\begin{pmatrix}7\\\\5\\end{pmatrix}$.",
+                working: "=\\begin{pmatrix}7/4\\\\5/4\\end{pmatrix}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $\\begin{pmatrix}4\\\\4\\end{pmatrix}$ (b) $\\begin{pmatrix}5\\\\3\\end{pmatrix}$ (c) $\\begin{pmatrix}7/4\\\\5/4\\end{pmatrix}$",
+            commonErrors: [
+              "In (c) using $\\frac13$ or $\\frac{3}{4}$ instead of $\\frac14$ of the way.",
+              "In (b) averaging only one coordinate.",
+            ],
           },
         },
       ],
@@ -1217,7 +2603,8 @@ export const lesson91: Lesson = {
     {
       id: "ciem-u9-vectors-notes",
       title: "Vectors — revision notes",
-      summary: "Column vector notation, operations, parallel vectors and position vector geometry.",
+      summary:
+        "Column vector notation, operations, parallel vectors and position vector geometry.",
       sections: [
         {
           heading: "Basics",

@@ -337,6 +337,63 @@ export const exam42: Lesson = {
             finalAnswer: "10/12",
           },
         },
+        {
+          id: "edpm3-u4-x2-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows a number sequence. What is the rule?",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [0, 40],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 3],
+                  [2, 6],
+                  [3, 12],
+                  [4, 24],
+                ],
+                color: "#2563eb",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Add 3 each time" },
+              { id: "b", text: "Double each time" },
+              { id: "c", text: "Add 6 each time" },
+              { id: "d", text: "Multiply by 3 each time" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Sequence rule",
+                statement: "Each term is twice the previous: 3, 6, 12, 24.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3×2=6, 6×2=12, 12×2=24 — the rule is 'double'.",
+                working: "double",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: double each time.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**(b)** Double each time",
+            commonErrors: ["Assuming 'add a constant' when the gaps grow."],
+          },
+        },
       ],
     },
   ],

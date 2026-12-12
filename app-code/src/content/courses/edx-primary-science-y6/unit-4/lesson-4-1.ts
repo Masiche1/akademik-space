@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure, particleFigure, processFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "edps6-u4-lesson-4-1",
@@ -31,10 +32,12 @@ export const lesson41: Lesson = {
           {
             heading: "Advanced variable analysis",
             body: "Complex investigations may involve multiple potential variables. Identify the IV (what you change), DV (what you measure), and ALL CVs (what must stay the same). Some CVs are hidden — e.g. testing plant growth, temperature and humidity affect results too. List everything that could affect the outcome.",
+            figure: processFigure([{"title":"Complex investigations may involve…","icon":"arrow-right"},{"title":"Identify the IV (what you change)…","icon":"flask"},{"title":"Some CVs are hidden — e.","icon":"check-circle"},{"title":"testing plant growth, temperature a…","icon":"book-open"},{"title":"List everything that could affect t…","icon":"leaf"}], { caption: "Advanced variable analysis" }),
           },
           {
             heading: "Reliability and validity",
             body: "Reliability = consistent results when repeated. Validity = measuring what you intend to measure. An investigation can be reliable but not valid (consistent but measuring the wrong thing). Repeat tests 3+ times, use precise tools, and ensure your method actually tests your question.",
+            figure: processFigure([{"title":"Reliability = consistent results wh…","icon":"arrow-right"},{"title":"Validity = measuring what you inten…","icon":"flask"},{"title":"An investigation can be reliable bu…","icon":"check-circle"},{"title":"Repeat tests 3+ times, use precise…","icon":"book-open"}], { caption: "Reliability and validity" }),
           },
         ],
         keyFormulas: [
@@ -48,6 +51,7 @@ export const lesson41: Lesson = {
             "Identify variables: 'Does the type of liquid affect how fast it freezes?'",
           solution:
             "IV = liquid type; DV = freezing time; CVs = volume, starting temperature, container, freezer setting.",
+          figure: particleFigure("liquid", { caption: "Identify variables: 'Does the type of liquid affect how fast it freez…" }),
         },
       },
       questions: [
@@ -201,10 +205,12 @@ export const lesson41: Lesson = {
           {
             heading: "Complete investigation design",
             body: "A robust investigation includes: clear question, testable hypothesis, identified variables, equipment list, detailed method, data table, repeats (3+), and evaluation plan. Write it before starting — it keeps you organised and ensures fair testing.",
+            figure: processFigure([{"title":"A robust investigation includes: cl…","icon":"arrow-right"},{"title":"Write it before starting — it keeps…","icon":"flask"}], { caption: "Complete investigation design" }),
           },
           {
             heading: "Ensuring validity",
             body: "Validity means your test actually measures what you intend. Check: Does your method really test the question? Are you measuring the right thing? Could other factors affect results? A valid investigation controls variables AND measures the correct outcome.",
+            figure: processFigure([{"title":"Validity means your test actually m…","icon":"arrow-right"},{"title":"Check: Does your method really test…","icon":"flask"},{"title":"Are you measuring the right thing?","icon":"check-circle"},{"title":"Could other factors affect results?","icon":"book-open"},{"title":"A valid investigation controls vari…","icon":"leaf"}], { caption: "Ensuring validity" }),
           },
         ],
         keyFormulas: [
@@ -219,6 +225,7 @@ export const lesson41: Lesson = {
             "Design a valid test for 'Does the type of surface affect how far a ball rolls?'",
           solution:
             "IV=surface type, DV=distance, CVs=same ball/force/angle. Measure distance with ruler, repeat 3x, average.",
+          figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Design a valid test for 'Does the type of surface affect how far a ba…" }),
         },
       },
       questions: [
@@ -364,10 +371,12 @@ export const lesson41: Lesson = {
           {
             heading: "Advanced data analysis",
             body: "Record results in detailed tables with units. Repeat 3+ times and calculate averages. Identify anomalies and explain possible causes. Look for trends, patterns and relationships. Consider whether results support your hypothesis — and be honest if they don't.",
+            figure: acctTable(["Key point"], [["Record results in detailed tables with units."],["Repeat 3+ times and calculate averages."],["Identify anomalies and explain possible causes."],["Look for trends, patterns and relationships."]], { caption: "Advanced data analysis" }),
           },
           {
             heading: "Statistical thinking",
             body: "Mean = average of all results. Range = highest minus lowest. More repeats = more reliable averages. If results vary widely, note the uncertainty. Compare averages to find differences — but check if differences are meaningful or just random variation.",
+            figure: acctTable(["Key point"], [["Mean = average of all results."],["Range = highest minus lowest."],["More repeats = more reliable averages."],["If results vary widely, note the uncertainty."]], { caption: "Statistical thinking" }),
           },
         ],
         keyFormulas: [
@@ -377,6 +386,7 @@ export const lesson41: Lesson = {
           problem: "Calculate mean of 8, 10, 9, 11, 7. What does it tell you?",
           solution:
             "Mean = 45÷5 = 9. The typical value is 9, with range 4 (7-11).",
+          figure: acctTable(["Key point"], [["Mean = 45÷5 = 9."],["The typical value is 9, with range 4 (7-11)."]], { caption: "Calculate mean of 8, 10, 9, 11, 7. What does it tell you?" }),
         },
       },
       questions: [
@@ -502,10 +512,12 @@ export const lesson41: Lesson = {
           {
             heading: "Evidence-based conclusions",
             body: "A strong conclusion answers the question directly, cites specific data (means, ranges, trends), links to your hypothesis, and acknowledges limitations. If results were unexpected, explain honestly — good scientists report what they found, not what they hoped.",
+            figure: acctTable(["Key point"], [["A strong conclusion answers the question directly, cites specific data (means…"],["If results were unexpected, explain honestly — good scientists report what they…"]], { caption: "Evidence-based conclusions" }),
           },
           {
             heading: "Critical evaluation",
             body: "Evaluate: Was it fair? Variables controlled? Measurements accurate? Repeats sufficient? What could be improved? Strong evaluations identify strengths AND weaknesses with specific improvements. Consider validity — did you actually test what you intended?",
+            figure: acctTable(["Key point"], [["Evaluate: Was it fair?"],["Variables controlled?"],["Measurements accurate?"],["Repeats sufficient?"]], { caption: "Critical evaluation" }),
           },
         ],
         keyFormulas: [
@@ -519,6 +531,7 @@ export const lesson41: Lesson = {
             "Write a conclusion: 'Which insulator keeps drinks coldest?' Fabric 60min, foam 90min, plastic 30min.",
           solution:
             "Foam is best — kept coldest longest (90min vs 60, 30), matching prediction.",
+          figure: acctTable(["Key point"], [["Foam is best — kept coldest longest (90min vs 60, 30), matching prediction."]], { caption: "Write a conclusion: 'Which insulator keeps drinks coldest?' Fabric 60…" }),
         },
       },
       questions: [
@@ -659,10 +672,12 @@ export const lesson41: Lesson = {
           {
             heading: "Safety in advanced investigations",
             body: "Assess risks before starting: identify hazards, plan controls, follow safety rules. Complex investigations may involve electricity, chemicals, heat or sharp objects — extra precautions needed. Always have adult supervision for risky activities. Safety is part of good science.",
+            figure: acctTable(["Key point"], [["Assess risks before starting: identify hazards, plan controls, follow safety ru…"],["Complex investigations may involve electricity, chemicals, heat or sharp object…"],["Always have adult supervision for risky activities."],["Safety is part of good science."]], { caption: "Safety in advanced investigations" }),
           },
           {
             heading: "The scientific method",
             body: "Question → hypothesis → plan → test → record → analyse → conclude → evaluate. Each step builds on the last. Skipping steps weakens your investigation. The method ensures reliable, valid results — and prepares you for secondary school science.",
+            figure: processFigure([{"title":"Question → hypothesis → plan → test…","icon":"arrow-right"},{"title":"Each step builds on the last.","icon":"flask"},{"title":"Skipping steps weakens your investi…","icon":"check-circle"},{"title":"The method ensures reliable, valid…","icon":"book-open"}], { caption: "The scientific method" }),
           },
         ],
         keyFormulas: [
@@ -675,6 +690,7 @@ export const lesson41: Lesson = {
           problem: "List the 8 steps of the scientific method.",
           solution:
             "Question, hypothesis, plan, test, record, analyse, conclude, evaluate.",
+          figure: acctTable(["Key point"], [["Question, hypothesis, plan, test, record, analyse, conclude, evaluate."]], { caption: "List the 8 steps of the scientific method." }),
         },
       },
       questions: [
@@ -811,10 +827,12 @@ export const lesson41: Lesson = {
           {
             heading: "Everyday science",
             body: "Enquiry skills apply everywhere: cooking (why does bread rise?), sport (why do balls bounce?), medicine (testing treatments), weather forecasting, engineering. The same skills — question, predict, test, measure, analyse — work in all contexts.",
+            figure: acctTable(["Key point"], [["Enquiry skills apply everywhere: cooking (why does bread rise?"],["), sport (why do balls bounce?"],["), medicine (testing treatments), weather forecasting, engineering."],["The same skills — question, predict, test, measure, analyse — work in all conte…"]], { caption: "Everyday science" }),
           },
           {
             heading: "Science careers",
             body: "Doctors, engineers, farmers, chefs, sports scientists, forensic scientists, weather forecasters — all use scientific enquiry. Understanding how to investigate properly opens many career paths and helps you evaluate claims critically.",
+            figure: processFigure([{"title":"Doctors, engineers, farmers, chefs…","icon":"arrow-right"},{"title":"Understanding how to investigate pr…","icon":"flask"}], { caption: "Science careers" }),
           },
         ],
         keyFormulas: [
@@ -827,6 +845,7 @@ export const lesson41: Lesson = {
           problem: "How is baking bread a scientific investigation?",
           solution:
             "Testing variables (yeast, temperature, time) and measuring outcomes (rise, texture).",
+          figure: acctTable(["Key point"], [["Testing variables (yeast, temperature, time) and measuring outcomes (rise, text…"]], { caption: "How is baking bread a scientific investigation?" }),
         },
       },
       questions: [
@@ -975,10 +994,12 @@ export const lesson41: Lesson = {
           {
             heading: "Putting it all together",
             body: "A complete investigation uses all skills: question, hypothesis, plan variables, control CVs, choose equipment, record data, analyse patterns, conclude with evidence, evaluate quality. Each step builds on the last — skipping steps weakens your science.",
+            figure: processFigure([{"title":"A complete investigation uses all s…","icon":"arrow-right"},{"title":"Each step builds on the last — skip…","icon":"flask"}], { caption: "Putting it all together" }),
           },
           {
             heading: "Preparing for secondary science",
             body: "These enquiry skills prepare you for secondary school science where investigations become more complex. You'll encounter more variables, more precise measurements, and more critical evaluation. Mastering these skills now gives you a strong foundation.",
+            figure: processFigure([{"title":"These enquiry skills prepare you fo…","icon":"arrow-right"},{"title":"You'll encounter more variables, mo…","icon":"flask"},{"title":"Mastering these skills now gives yo…","icon":"check-circle"}], { caption: "Preparing for secondary science" }),
           },
         ],
         keyFormulas: [
@@ -992,6 +1013,7 @@ export const lesson41: Lesson = {
             "Plan a complete investigation: 'Does the type of material affect how much weight it can hold?'",
           solution:
             "Question + hypothesis + variables (material changes, weight measured) + method + data table + repeats + conclusion + evaluation.",
+          figure: forcesFigure({ forces: [{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Plan a complete investigation: 'Does the type of material affect how…" }),
         },
       },
       questions: [
@@ -1123,6 +1145,42 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Complete investigation plan",
             commonErrors: ["Missing elements."],
+          },
+        },
+        {
+          id: "edps6-u4-cn-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Advanced Investigation Planning — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

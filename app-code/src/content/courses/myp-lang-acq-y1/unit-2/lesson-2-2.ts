@@ -12,17 +12,35 @@ export const lesson22: Lesson = {
     "Language conventions and accuracy",
   ],
   vocabulary: [
-    { term: "Word order", definition: "The order in which words appear in a sentence — in English usually subject, verb, object." },
-    { term: "Adjective", definition: "A describing word such as 'big', 'red' or 'happy'." },
-    { term: "Note", definition: "A very short written message, often just a few words." },
-    { term: "Message", definition: "A short written text to pass information to someone." },
-    { term: "Capital letter", definition: "A large letter used at the start of a sentence, for names and for 'I'." },
+    {
+      term: "Word order",
+      definition:
+        "The order in which words appear in a sentence — in English usually subject, verb, object.",
+    },
+    {
+      term: "Adjective",
+      definition: "A describing word such as 'big', 'red' or 'happy'.",
+    },
+    {
+      term: "Note",
+      definition: "A very short written message, often just a few words.",
+    },
+    {
+      term: "Message",
+      definition: "A short written text to pass information to someone.",
+    },
+    {
+      term: "Capital letter",
+      definition:
+        "A large letter used at the start of a sentence, for names and for 'I'.",
+    },
   ],
   concepts: [
     {
       id: "mla1-u2-sentence-word-order",
       title: "Simple sentences and word order",
-      skill: "Build correct simple sentences using subject-verb-object order and describing words.",
+      skill:
+        "Build correct simple sentences using subject-verb-object order and describing words.",
       lesson: {
         sections: [
           {
@@ -39,12 +57,21 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Basic sentence", statement: "Subject + Verb + Object; adjective before noun" },
-          { name: "Punctuation", statement: "Capital at the start; . for statements, ? for questions" },
+          {
+            name: "Basic sentence",
+            statement: "Subject + Verb + Object; adjective before noun",
+          },
+          {
+            name: "Punctuation",
+            statement:
+              "Capital at the start; . for statements, ? for questions",
+          },
         ],
         workedExample: {
-          problem: "Put the words in order: 'dog / my / big / has / got / spots / black'",
-          solution: "'My big dog has got black spots.' — subject 'my big dog', verb 'has got', object 'black spots'.",
+          problem:
+            "Put the words in order: 'dog / my / big / has / got / spots / black'",
+          solution:
+            "'My big dog has got black spots.' — subject 'my big dog', verb 'has got', object 'black spots'.",
         },
       },
       questions: [
@@ -65,10 +92,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word order", statement: "English statements follow subject-verb-object order." },
+              {
+                kind: "convention",
+                name: "Word order",
+                statement:
+                  "English statements follow subject-verb-object order.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I' is the subject, 'like' the verb, 'cats' the object.", working: "I like cats.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I' is the subject, 'like' the verb, 'cats' the object.",
+                working: "I like cats.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** I like cats",
             commonErrors: ["Keeping the first-language word order."],
@@ -83,14 +121,33 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "have got", statement: "'Have got' expresses possession/features: subject + have/has got + noun/adjective." },
+              {
+                kind: "convention",
+                name: "have got",
+                statement:
+                  "'Have got' expresses possession/features: subject + have/has got + noun/adjective.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct 'have/has got' structure.", working: "It has got ... / I have got ...", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct word order, capitals and full stop.", working: "... .", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct 'have/has got' structure.",
+                working: "It has got ... / I have got ...",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct word order, capitals and full stop.",
+                working: "... .",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'My cat has got green eyes.'",
-            commonErrors: ["Writing 'has got' with 'I' — 'I have got', not 'I has got'."],
+            commonErrors: [
+              "Writing 'has got' with 'I' — 'I have got', not 'I has got'.",
+            ],
             examinerNote: "Accept 'have' or 'has' matching the subject.",
           },
         },
@@ -102,16 +159,45 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sentence construction", statement: "Subject + verb + place; capital start and full stop end." },
+              {
+                kind: "convention",
+                name: "Sentence construction",
+                statement:
+                  "Subject + verb + place; capital start and full stop end.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct order: 'She goes from school to the park' or 'She goes to the park from school'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — natural, idiomatic order preferred.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — capital 'S' and final full stop.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — the sentence is meaningful and uses all the words correctly.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct order: 'She goes from school to the park' or 'She goes to the park from school'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — natural, idiomatic order preferred.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — capital 'S' and final full stop.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — the sentence is meaningful and uses all the words correctly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "She goes from school to the park. / She goes to the park from school.",
-            commonErrors: ["'She goes the park to from school' — jumbled order.", "Forgetting the full stop."],
+            finalAnswer:
+              "She goes from school to the park. / She goes to the park from school.",
+            commonErrors: [
+              "'She goes the park to from school' — jumbled order.",
+              "Forgetting the full stop.",
+            ],
             examinerNote: "Either natural order accepted.",
           },
         },
@@ -127,27 +213,92 @@ export const lesson22: Lesson = {
           },
           stem: "Use the words to write about your own family member, then correct two beginner mistakes.",
           parts: [
-            { label: "a", prompt: "Order the given words into a correct sentence.", marks: 2 },
-            { label: "b", prompt: "Write your own two-sentence description of a family member.", marks: 3 },
-            { label: "c", prompt: "Write one common English beginner mistake and its correction.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Order the given words into a correct sentence.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write your own two-sentence description of a family member.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write one common English beginner mistake and its correction.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word order and punctuation", statement: "Subject-verb-object order, capital letters and full stops make correct sentences." },
+              {
+                kind: "convention",
+                name: "Word order and punctuation",
+                statement:
+                  "Subject-verb-object order, capital letters and full stops make correct sentences.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — 'My grandmother is very kind and helps me.'", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — correct punctuation and capitals.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — two sentences describing a real family member.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — correct grammar, word order and vocabulary.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — each sentence ends with a full stop.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — identifies a real common error, e.g. 'She are happy' -> 'She is happy'.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — correction is accurate.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'My grandmother is very kind and helps me.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct punctuation and capitals.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — two sentences describing a real family member.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct grammar, word order and vocabulary.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — each sentence ends with a full stop.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — identifies a real common error, e.g. 'She are happy' -> 'She is happy'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion D: Writing — correction is accurate.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) 'My grandmother is very kind and helps me.' (b) two correct descriptive sentences (c) a correct error + correction.",
-            commonErrors: ["'My grandmother very kind is' — adjective in wrong place.", "Correction that is also wrong."],
-            examinerNote: "(b) must describe a real person; (c) error must be a genuine English error.",
+            finalAnswer:
+              "(a) 'My grandmother is very kind and helps me.' (b) two correct descriptive sentences (c) a correct error + correction.",
+            commonErrors: [
+              "'My grandmother very kind is' — adjective in wrong place.",
+              "Correction that is also wrong.",
+            ],
+            examinerNote:
+              "(b) must describe a real person; (c) error must be a genuine English error.",
           },
         },
         {
@@ -167,10 +318,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Word order", statement: "English statements follow subject-verb-object (plus describing words)." },
+              {
+                kind: "convention",
+                name: "Word order",
+                statement:
+                  "English statements follow subject-verb-object (plus describing words).",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'The dog runs fast' is correct SVO order.", working: "The dog runs fast.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'The dog runs fast' is correct SVO order.",
+                working: "The dog runs fast.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** The dog runs fast.",
             commonErrors: ["Choosing a jumbled first-language order."],
@@ -194,13 +356,26 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Adjective position", statement: "Adjectives usually come before the noun: 'a red car', 'my big dog'." },
+              {
+                kind: "convention",
+                name: "Adjective position",
+                statement:
+                  "Adjectives usually come before the noun: 'a red car', 'my big dog'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'red car' shows adjective before noun.", working: "before the noun", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'red car' shows adjective before noun.",
+                working: "before the noun",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** Before the noun",
-            commonErrors: ["Choosing 'after' — some languages put adjectives after nouns."],
+            commonErrors: [
+              "Choosing 'after' — some languages put adjectives after nouns.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -211,16 +386,25 @@ export const lesson22: Lesson = {
           stem: "How many words are in the sentence 'My dog is small'? Write the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Number of words", answer: 4 },
-            ],
+            parts: [{ label: "(a) Number of words", answer: 4 }],
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word count", statement: "Count each separated word: My / dog / is / small = 4." },
+              {
+                kind: "definition",
+                name: "Word count",
+                statement:
+                  "Count each separated word: My / dog / is / small = 4.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — count the four words.", working: "4", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — count the four words.",
+                working: "4",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "(a) 4",
             commonErrors: ["Counting 'is small' as one word."],
@@ -235,14 +419,31 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "have got", statement: "'Has got/have got' expresses possession or features." },
+              {
+                kind: "convention",
+                name: "have got",
+                statement:
+                  "'Has got/have got' expresses possession or features.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — correct 'has/have got' structure with the bag as subject.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — correct word order, capitals and full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct 'has/have got' structure with the bag as subject.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct word order, capitals and full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'My school bag has got two pockets.'",
-            commonErrors: ["'My school bag have got' — 'bag' is singular, needs 'has'."],
+            commonErrors: [
+              "'My school bag have got' — 'bag' is singular, needs 'has'.",
+            ],
             examinerNote: "Accept any correct description.",
           },
         },
@@ -263,10 +464,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Be agreement", statement: "'She' takes 'is': I am, he/she/it is, you/we/they are." },
+              {
+                kind: "convention",
+                name: "Be agreement",
+                statement:
+                  "'She' takes 'is': I am, he/she/it is, you/we/they are.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'she' requires 'is'.", working: "She is tall.", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'she' requires 'is'.",
+                working: "She is tall.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** She is tall.",
             commonErrors: ["Choosing 'are' or 'am' — wrong agreement."],
@@ -290,10 +501,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Question punctuation", statement: "Questions end with a question mark; only the first word and 'I' need capitals." },
+              {
+                kind: "convention",
+                name: "Question punctuation",
+                statement:
+                  "Questions end with a question mark; only the first word and 'I' need capitals.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — question mark + capital 'D' + lowercase rest.", working: "Do you like cats?", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — question mark + capital 'D' + lowercase rest.",
+                working: "Do you like cats?",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Do you like cats?",
             commonErrors: ["Choosing (a) — a question needs '?', not '.'"],
@@ -320,11 +542,28 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in descriptions", statement: "Quantities in a description answer how-many questions." },
+              {
+                kind: "skill",
+                name: "Numbers in descriptions",
+                statement:
+                  "Quantities in a description answer how-many questions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'three pens on my desk'.", working: "3", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'two pencils'.", working: "2", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'three pens on my desk'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'two pencils'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 3 (b) 2",
             commonErrors: ["Writing 'one' — that is the ruler, not pencils."],
@@ -339,12 +578,32 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "have got word order", statement: "Subject + have/has got + describing word + noun: 'My dog has got big ears.'" },
+              {
+                kind: "convention",
+                name: "have got word order",
+                statement:
+                  "Subject + have/has got + describing word + noun: 'My dog has got big ears.'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'My dog has got big ears.' — correct order.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — 'has got' agrees with singular 'dog'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — capital 'M' and final full stop.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'My dog has got big ears.' — correct order.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'has got' agrees with singular 'dog'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — capital 'M' and final full stop.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "My dog has got big ears.",
             commonErrors: ["'My dog have got' — singular subject needs 'has'."],
@@ -368,10 +627,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Capital letters", statement: "Every sentence starts with a capital letter; 'I' is always capital." },
+              {
+                kind: "convention",
+                name: "Capital letters",
+                statement:
+                  "Every sentence starts with a capital letter; 'I' is always capital.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — (b) starts with lowercase 'my'.", working: "my -> My", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — (b) starts with lowercase 'my'.",
+                working: "my -> My",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** my dog is small.",
             commonErrors: ["Missing that (b) needs a capital 'M'."],
@@ -395,13 +665,26 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Adjective", statement: "An adjective describes a noun — here only 'happy' describes 'boy'." },
+              {
+                kind: "definition",
+                name: "Adjective",
+                statement:
+                  "An adjective describes a noun — here only 'happy' describes 'boy'.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'happy' is the only describing word.", working: "1", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'happy' is the only describing word.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** 1",
-            commonErrors: ["Counting 'plays' or 'football' as describing words."],
+            commonErrors: [
+              "Counting 'plays' or 'football' as describing words.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -411,24 +694,72 @@ export const lesson22: Lesson = {
           totalMarks: 4,
           stem: "Write about your favourite animal or thing.",
           parts: [
-            { label: "a", prompt: "Put these words in order: 'small / has / my / cat / got / eyes'", marks: 2 },
-            { label: "b", prompt: "Write your own sentence describing something using an adjective before the noun.", marks: 1 },
-            { label: "c", prompt: "Write one common beginner mistake and its correction.", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Put these words in order: 'small / has / my / cat / got / eyes'",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Write your own sentence describing something using an adjective before the noun.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Write one common beginner mistake and its correction.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sentence accuracy", statement: "Correct word order, adjective position, capitals and full stops." },
+              {
+                kind: "convention",
+                name: "Sentence accuracy",
+                statement:
+                  "Correct word order, adjective position, capitals and full stops.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — 'My cat has got small eyes.' — subject + has got + adjective + noun.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — capital 'M' and final full stop.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — a correct sentence with adjective before noun, e.g. 'I have got a small dog.'", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — a real error + correct fix, e.g. 'She are happy' -> 'She is happy'.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — 'My cat has got small eyes.' — subject + has got + adjective + noun.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — capital 'M' and final full stop.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — a correct sentence with adjective before noun, e.g. 'I have got a small dog.'",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — a real error + correct fix, e.g. 'She are happy' -> 'She is happy'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) 'My cat has got small eyes.' (b) correct adjective sentence (c) correct error + fix.",
-            commonErrors: ["Jumbled word order in (a).", "Error in (c) that is not a real English mistake."],
-            examinerNote: "(a) must use 'has got' with the singular subject 'cat'.",
+            finalAnswer:
+              "(a) 'My cat has got small eyes.' (b) correct adjective sentence (c) correct error + fix.",
+            commonErrors: [
+              "Jumbled word order in (a).",
+              "Error in (c) that is not a real English mistake.",
+            ],
+            examinerNote:
+              "(a) must use 'has got' with the singular subject 'cat'.",
           },
         },
         {
@@ -452,12 +783,34 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in descriptions", statement: "Quantities pair with their nouns." },
+              {
+                kind: "skill",
+                name: "Numbers in descriptions",
+                statement: "Quantities pair with their nouns.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'two windows'.", working: "2", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'one door'.", working: "1", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'three chairs'.", working: "3", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'two windows'.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'one door'.",
+                working: "1",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'three chairs'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 2 (b) 1 (c) 3",
             commonErrors: ["Swapping windows and chairs."],
@@ -486,11 +839,16 @@ export const lesson22: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Note pattern", statement: "Who + what + when, as short as possible" },
+          {
+            name: "Note pattern",
+            statement: "Who + what + when, as short as possible",
+          },
         ],
         workedExample: {
-          problem: "Write a note for your mum saying you will be home at four o'clock.",
-          solution: "'Back at 4. — Sam' or 'Hi Mum, I'll be home at 4. Love, Sam.'",
+          problem:
+            "Write a note for your mum saying you will be home at four o'clock.",
+          solution:
+            "'Back at 4. — Sam' or 'Hi Mum, I'll be home at 4. Love, Sam.'",
         },
       },
       questions: [
@@ -502,8 +860,14 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Dear valued friend, I am writing to inform you that I visited your residence this afternoon." },
-              { id: "b", text: "I went to your house and it was very nice there and I saw your dog which was big" },
+              {
+                id: "a",
+                text: "Dear valued friend, I am writing to inform you that I visited your residence this afternoon.",
+              },
+              {
+                id: "b",
+                text: "I went to your house and it was very nice there and I saw your dog which was big",
+              },
               { id: "c", text: "Back at 5. — Jo" },
               { id: "d", text: "Hello" },
             ],
@@ -511,13 +875,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Note conventions", statement: "Notes are short, clear and give who/what/when." },
+              {
+                kind: "convention",
+                name: "Note conventions",
+                statement: "Notes are short, clear and give who/what/when.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Back at 5. — Jo' is short, clear and signed.", working: "Back at 5. — Jo", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Back at 5. — Jo' is short, clear and signed.",
+                working: "Back at 5. — Jo",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** Back at 5. — Jo",
-            commonErrors: ["Choosing the long formal option — wrong register for a note to a friend."],
+            commonErrors: [
+              "Choosing the long formal option — wrong register for a note to a friend.",
+            ],
             examinerNote: "D1 for (b).",
           },
         },
@@ -529,15 +905,36 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Note essentials", statement: "A note says what is needed and when, as briefly as possible." },
+              {
+                kind: "convention",
+                name: "Note essentials",
+                statement:
+                  "A note says what is needed and when, as briefly as possible.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — note contains 'English book' and 'tomorrow'.", working: "Bring your English book tomorrow.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — brief note form with correct punctuation.", working: "Bring your English book tomorrow.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — note contains 'English book' and 'tomorrow'.",
+                working: "Bring your English book tomorrow.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — brief note form with correct punctuation.",
+                working: "Bring your English book tomorrow.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "Bring your English book tomorrow.",
-            commonErrors: ["Writing a full formal letter instead of a note.", "Missing 'tomorrow' (the when)."],
-            examinerNote: "Accept any brief correct version, e.g. 'English book tmrw pls.'",
+            commonErrors: [
+              "Writing a full formal letter instead of a note.",
+              "Missing 'tomorrow' (the when).",
+            ],
+            examinerNote:
+              "Accept any brief correct version, e.g. 'English book tmrw pls.'",
           },
         },
         {
@@ -548,17 +945,46 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register", statement: "Register = choosing language to fit the audience and situation; notes to friends use informal short style." },
+              {
+                kind: "convention",
+                name: "Register",
+                statement:
+                  "Register = choosing language to fit the audience and situation; notes to friends use informal short style.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Back at 5' is short, clear and natural for a friend.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — the long version uses formal words ('residence', 'seventeen hundred hours') that do not fit a friend.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion C: Speaking — register matching shows awareness of audience.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B: Reading — the reader understands a note faster when it is brief.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Back at 5' is short, clear and natural for a friend.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — the long version uses formal words ('residence', 'seventeen hundred hours') that do not fit a friend.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — register matching shows awareness of audience.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — the reader understands a note faster when it is brief.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Short informal notes fit friends; long formal language is confusing and unnatural for a note.",
-            commonErrors: ["Saying only 'the long one is too long' without mentioning register/audience."],
-            examinerNote: "Must mention audience/appropriateness, not just length.",
+            finalAnswer:
+              "Short informal notes fit friends; long formal language is confusing and unnatural for a note.",
+            commonErrors: [
+              "Saying only 'the long one is too long' without mentioning register/audience.",
+            ],
+            examinerNote:
+              "Must mention audience/appropriateness, not just length.",
           },
         },
         {
@@ -567,27 +993,92 @@ export const lesson22: Lesson = {
           totalMarks: 7,
           stem: "You cannot come to your friend's birthday party on Saturday. Write them a short message.",
           parts: [
-            { label: "a", prompt: "Write the message (3-4 lines) starting with a greeting.", marks: 3 },
-            { label: "b", prompt: "The message must say: you can't come, why (one reason), and an alternative plan.", marks: 2 },
-            { label: "c", prompt: "Sign the message and end it politely.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write the message (3-4 lines) starting with a greeting.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "The message must say: you can't come, why (one reason), and an alternative plan.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Sign the message and end it politely.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Message structure", statement: "Greeting, message, reason, alternative, sign-off — informal but complete." },
+              {
+                kind: "convention",
+                name: "Message structure",
+                statement:
+                  "Greeting, message, reason, alternative, sign-off — informal but complete.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — greeting such as 'Hi Tom,' and 3-4 lines of message.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — correct sentence structures and punctuation.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion C: Speaking — the message sounds like a natural friend writing.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — all three pieces of information present: can't come, reason, alternative.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — information is clear and unambiguous.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — polite sign-off such as 'Sorry!' / 'See you soon!' / 'Love,'.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion D: Writing — signature/name written correctly.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — greeting such as 'Hi Tom,' and 3-4 lines of message.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — correct sentence structures and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — the message sounds like a natural friend writing.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — all three pieces of information present: can't come, reason, alternative.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — information is clear and unambiguous.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — polite sign-off such as 'Sorry!' / 'See you soon!' / 'Love,'.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — signature/name written correctly.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "A 3-4 line informal message with greeting, can't-come + reason + alternative, and sign-off + name.",
-            commonErrors: ["Forgetting the reason or alternative.", "Using overly formal language for a friend."],
-            examinerNote: "All three required pieces of information must appear.",
+            finalAnswer:
+              "A 3-4 line informal message with greeting, can't-come + reason + alternative, and sign-off + name.",
+            commonErrors: [
+              "Forgetting the reason or alternative.",
+              "Using overly formal language for a friend.",
+            ],
+            examinerNote:
+              "All three required pieces of information must appear.",
           },
         },
         {
@@ -600,19 +1091,34 @@ export const lesson22: Lesson = {
             choices: [
               { id: "a", text: "A very long formal letter" },
               { id: "b", text: "A poem" },
-              { id: "c", text: "A very short message with one piece of information" },
+              {
+                id: "c",
+                text: "A very short message with one piece of information",
+              },
               { id: "d", text: "A list of questions" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Note", statement: "A note is very short — it tells someone one thing quickly." },
+              {
+                kind: "definition",
+                name: "Note",
+                statement:
+                  "A note is very short — it tells someone one thing quickly.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — a note is short and gives one piece of information.", working: "short message", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — a note is short and gives one piece of information.",
+                working: "short message",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(c)** A very short message with one piece of information",
+            finalAnswer:
+              "**(c)** A very short message with one piece of information",
             commonErrors: ["Thinking a note is a long formal text."],
             examinerNote: "D1 for (b).",
           },
@@ -625,19 +1131,35 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "I went to the shops and bought some things and it was nice" },
+              {
+                id: "a",
+                text: "I went to the shops and bought some things and it was nice",
+              },
               { id: "b", text: "Out at 5. — Kim" },
-              { id: "c", text: "To whom it may concern, please be advised that I departed your residence at approximately seventeen hundred hours." },
+              {
+                id: "c",
+                text: "To whom it may concern, please be advised that I departed your residence at approximately seventeen hundred hours.",
+              },
               { id: "d", text: "Hello" },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Note conventions", statement: "Notes to friends are short, informal and signed." },
+              {
+                kind: "convention",
+                name: "Note conventions",
+                statement: "Notes to friends are short, informal and signed.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Out at 5. — Kim' is short, clear and signed.", working: "Out at 5. — Kim", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Out at 5. — Kim' is short, clear and signed.",
+                working: "Out at 5. — Kim",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Out at 5. — Kim",
             commonErrors: ["Choosing the long formal option — wrong register."],
@@ -651,16 +1173,24 @@ export const lesson22: Lesson = {
           stem: "How many words are in the note 'Back at 5.'? Write the number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "(a) Number of words", answer: 3 },
-            ],
+            parts: [{ label: "(a) Number of words", answer: 3 }],
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Word count", statement: "Count each separated word: Back / at / 5 = 3." },
+              {
+                kind: "definition",
+                name: "Word count",
+                statement: "Count each separated word: Back / at / 5 = 3.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — count the three words.", working: "3", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning: "Criterion D: Writing — count the three words.",
+                working: "3",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "(a) 3",
             commonErrors: ["Not counting the number '5' as a word."],
@@ -675,14 +1205,31 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Note essentials", statement: "A note gives who/what/when as briefly as possible." },
+              {
+                kind: "convention",
+                name: "Note essentials",
+                statement: "A note gives who/what/when as briefly as possible.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — note says home at six (the when).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — brief note form with correct punctuation, e.g. 'Back at 6. — Sam'.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — note says home at six (the when).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — brief note form with correct punctuation, e.g. 'Back at 6. — Sam'.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "e.g. 'Back at 6. — Sam' or 'Hi Mum, home at 6.'",
-            commonErrors: ["Writing a full letter instead of a note.", "Missing the time."],
+            commonErrors: [
+              "Writing a full letter instead of a note.",
+              "Missing the time.",
+            ],
             examinerNote: "Any brief correct note accepted.",
           },
         },
@@ -703,10 +1250,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Message openings", statement: "Friendly messages start 'Hi Tom,' or 'Dear Anna,' — informal greetings." },
+              {
+                kind: "convention",
+                name: "Message openings",
+                statement:
+                  "Friendly messages start 'Hi Tom,' or 'Dear Anna,' — informal greetings.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'Hi/Dear + name' is the natural message opening.", working: "Hi / Dear + name", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'Hi/Dear + name' is the natural message opening.",
+                working: "Hi / Dear + name",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(d)** Hi or Dear + the friend's name",
             commonErrors: ["Choosing formal business openings."],
@@ -724,19 +1282,36 @@ export const lesson22: Lesson = {
               { id: "a", text: "Hi Tom," },
               { id: "b", text: "Hello," },
               { id: "c", text: "Dear Anna," },
-              { id: "d", text: "I am writing to respectfully inform you that..." },
+              {
+                id: "d",
+                text: "I am writing to respectfully inform you that...",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register", statement: "Register means matching language to the audience; friends get informal greetings." },
+              {
+                kind: "convention",
+                name: "Register",
+                statement:
+                  "Register means matching language to the audience; friends get informal greetings.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'I am writing to respectfully inform you' is formal business English, not friend language.", working: "too formal", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'I am writing to respectfully inform you' is formal business English, not friend language.",
+                working: "too formal",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(d)** I am writing to respectfully inform you that...",
-            commonErrors: ["Thinking all greetings are equal — register matters."],
+            finalAnswer:
+              "**(d)** I am writing to respectfully inform you that...",
+            commonErrors: [
+              "Thinking all greetings are equal — register matters.",
+            ],
             examinerNote: "D1 for (c).",
           },
         },
@@ -760,11 +1335,27 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in messages", statement: "Times and prices in messages are key details." },
+              {
+                kind: "skill",
+                name: "Numbers in messages",
+                statement: "Times and prices in messages are key details.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'at 3 o'clock'.", working: "3", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'it costs 5 euros'.", working: "5", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'at 3 o'clock'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'it costs 5 euros'.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 3 (b) 5",
             commonErrors: ["Writing the day instead of the hour for (a)."],
@@ -779,14 +1370,35 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Message structure", statement: "Greeting + message + reason + friendly close + name." },
+              {
+                kind: "convention",
+                name: "Message structure",
+                statement:
+                  "Greeting + message + reason + friendly close + name.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — natural, friendly tone for a friend.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — all three pieces of information: can't do homework, reason (ill), addressed to friend.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — greeting/sign-off and correct punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — natural, friendly tone for a friend.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — all three pieces of information: can't do homework, reason (ill), addressed to friend.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — greeting/sign-off and correct punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Hi Tom, I can't do my homework today — I am ill. Sorry! See you tomorrow. — Sam'",
+            finalAnswer:
+              "e.g. 'Hi Tom, I can't do my homework today — I am ill. Sorry! See you tomorrow. — Sam'",
             commonErrors: ["Missing the reason.", "Overly formal language."],
             examinerNote: "Must include can't + reason + sign-off.",
           },
@@ -800,21 +1412,44 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Saturday ill party" },
-              { id: "b", text: "To the esteemed recipient: I regret to inform you of my inability to attend the scheduled gathering." },
-              { id: "c", text: "hi tom cant come saterday sorry see u monday anna" },
-              { id: "d", text: "Hi Tom, I can't come on Saturday because I am ill. Sorry! See you Monday. — Anna" },
+              {
+                id: "b",
+                text: "To the esteemed recipient: I regret to inform you of my inability to attend the scheduled gathering.",
+              },
+              {
+                id: "c",
+                text: "hi tom cant come saterday sorry see u monday anna",
+              },
+              {
+                id: "d",
+                text: "Hi Tom, I can't come on Saturday because I am ill. Sorry! See you Monday. — Anna",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Clarity in messages", statement: "A clear message is short but complete: greeting, can't-come, reason, alternative, sign-off." },
+              {
+                kind: "skill",
+                name: "Clarity in messages",
+                statement:
+                  "A clear message is short but complete: greeting, can't-come, reason, alternative, sign-off.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — (b) has greeting, reason, alternative and sign-off in correct English.", working: "Hi Tom... See you Monday. — Anna", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — (b) has greeting, reason, alternative and sign-off in correct English.",
+                working: "Hi Tom... See you Monday. — Anna",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(d)** Hi Tom, I can't come on Saturday because I am ill. Sorry! See you Monday. — Anna",
-            commonErrors: ["Choosing (a) — no punctuation or capitals makes it hard to read."],
+            finalAnswer:
+              "**(d)** Hi Tom, I can't come on Saturday because I am ill. Sorry! See you Monday. — Anna",
+            commonErrors: [
+              "Choosing (a) — no punctuation or capitals makes it hard to read.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -835,10 +1470,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Register", statement: "Notes to friends use short informal language; Note B is overly formal." },
+              {
+                kind: "convention",
+                name: "Register",
+                statement:
+                  "Notes to friends use short informal language; Note B is overly formal.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — Note A is short, clear and friendly; Note B is formal.", working: "Note A", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — Note A is short, clear and friendly; Note B is formal.",
+                working: "Note A",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** Note A",
             commonErrors: ["Thinking longer = better; register matters more."],
@@ -851,22 +1497,64 @@ export const lesson22: Lesson = {
           totalMarks: 4,
           stem: "You will be at your grandmother's house after school today. Write first a note, then a longer message.",
           parts: [
-            { label: "a", prompt: "Write a one-line note for your mum (who/what/when).", marks: 2 },
-            { label: "b", prompt: "Rewrite it as a fuller message of 2-3 sentences with a greeting and sign-off.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Write a one-line note for your mum (who/what/when).",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Rewrite it as a fuller message of 2-3 sentences with a greeting and sign-off.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Note vs message", statement: "A note is one line; a message is 2-3 sentences with greeting and sign-off." },
+              {
+                kind: "convention",
+                name: "Note vs message",
+                statement:
+                  "A note is one line; a message is 2-3 sentences with greeting and sign-off.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — note gives where/when, e.g. 'At Gran's after school — back at 6. — Sam'.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — brief note form with correct punctuation.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — fuller message has a greeting and friendly sign-off.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — correct grammar, word order and punctuation throughout.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — note gives where/when, e.g. 'At Gran's after school — back at 6. — Sam'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — brief note form with correct punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — fuller message has a greeting and friendly sign-off.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — correct grammar, word order and punctuation throughout.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) one-line note (b) 2-3 sentence message with greeting and sign-off.",
-            commonErrors: ["Writing the same length for both — they must differ.", "Missing sign-off in (b)."],
+            finalAnswer:
+              "(a) one-line note (b) 2-3 sentence message with greeting and sign-off.",
+            commonErrors: [
+              "Writing the same length for both — they must differ.",
+              "Missing sign-off in (b).",
+            ],
             examinerNote: "(b) must be longer and friendlier than (a).",
           },
         },
@@ -885,18 +1573,45 @@ export const lesson22: Lesson = {
             type: "numeric",
             parts: [
               { label: "(a) Party hour", answer: 4 },
-              { label: "(b) Price per pizza (euros)", answer: 6, unit: "euros" },
+              {
+                label: "(b) Price per pizza (euros)",
+                answer: 6,
+                unit: "euros",
+              },
               { label: "(c) Pizzas needed", answer: 3 },
             ],
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Numbers in messages", statement: "Times, prices and quantities in a message are key details." },
+              {
+                kind: "skill",
+                name: "Numbers in messages",
+                statement:
+                  "Times, prices and quantities in a message are key details.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — 'at 4 o'clock'.", working: "4", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'Each pizza costs 6 euros.'", working: "6", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'We need 3 pizzas'.", working: "3", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning: "Criterion B: Reading — 'at 4 o'clock'.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning: "Criterion B: Reading — 'Each pizza costs 6 euros.'",
+                working: "6",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion B: Reading — 'We need 3 pizzas'.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "(a) 4 (b) 6 (c) 3",
             commonErrors: ["Confusing the price with the number of pizzas."],

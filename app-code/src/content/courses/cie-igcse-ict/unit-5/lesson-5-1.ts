@@ -360,7 +360,11 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "COUNTIF", statement: "Conditional count." },
+              {
+                kind: "fact",
+                name: "COUNTIF",
+                statement: "Conditional count.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(b)** COUNTIF",
@@ -385,7 +389,11 @@ export const lesson51: Lesson = {
               { reasoning: "E2 = lookup value.", marks: 1, markCode: "M" },
               { reasoning: "A2:D10 = table range.", marks: 1, markCode: "M" },
               { reasoning: "3 = return 3rd column.", marks: 1, markCode: "M" },
-              { reasoning: "FALSE = exact match required.", marks: 1, markCode: "A" },
+              {
+                reasoning: "FALSE = exact match required.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "E2 is the value to find in the first column of A2:D10; the function returns the value from column 3 of the matching row; FALSE requires an exact match (TRUE allows approximate).",
@@ -453,10 +461,14 @@ export const lesson51: Lesson = {
               { reasoning: "Thresholds correct.", marks: 1, markCode: "M" },
               { reasoning: "Valid formula given.", marks: 1, markCode: "A" },
               { reasoning: "Limitation identified.", marks: 1, markCode: "A" },
-              { reasoning: "Justified / alternative.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Justified / alternative.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
-              "=IF(B2>=70,\"Distinction\",IF(B2>=40,\"Pass\",\"Fail\")) — limitation: nesting becomes hard to read/audit with many categories and is error-prone; a VLOOKUP against a grade table is clearer and easier to update.",
+              '=IF(B2>=70,"Distinction",IF(B2>=40,"Pass","Fail")) — limitation: nesting becomes hard to read/audit with many categories and is error-prone; a VLOOKUP against a grade table is clearer and easier to update.',
             commonErrors: ["Wrong thresholds."],
           },
         },
@@ -868,8 +880,7 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Contribution = 65 - 40 = 25 per unit.",
+                reasoning: "Contribution = 65 - 40 = 25 per unit.",
                 marks: 1,
                 markCode: "M",
                 part: "a",

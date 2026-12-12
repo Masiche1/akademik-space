@@ -1,0 +1,175 @@
+# Similarity and Congruence of 2D Shapes – Question Sets
+
+## Set 1: Identifying Similar and Congruent Shapes
+
+1. Two triangles have corresponding angles of \(45^\circ\), \(65^\circ\), and \(70^\circ\). Are the triangles necessarily similar? Explain.
+2. Two rectangles measure \(6\text{ cm}\times4\text{ cm}\) and \(9\text{ cm}\times6\text{ cm}\). Determine whether they are similar.
+3. Two squares have side lengths of 7 cm and 12 cm. Are they similar or congruent?
+4. Two triangles have side lengths \(5, 7, 9\) and \(10, 14, 18\). Determine whether they are similar.
+5. Two quadrilaterals have equal corresponding angles but different side-length ratios. Can they be similar?
+6. Two circles have radii 4 cm and 11 cm. Determine whether they are similar or congruent.
+7. Two rhombuses have side lengths of 8 cm and 8 cm, but their interior angles are \(60^\circ\) and \(80^\circ\). Are they similar?
+8. Two equilateral triangles have side lengths of 9 cm and 15 cm. Determine their relationship.
+9. Two parallelograms have corresponding sides in the ratio \(2:3\), but their angles differ. Are they necessarily similar?
+10. Explain the difference between similarity and congruence using two examples of 2D shapes.
+
+## Set 2: Finding Missing Sides in Similar Shapes
+
+1. Two similar triangles have corresponding sides of 4 cm and 12 cm. If another side of the smaller triangle is 7 cm, find its corresponding side.
+2. Two similar rectangles have widths of 5 cm and 15 cm. If the smaller rectangle has a length of 8 cm, find the larger length.
+3. Two similar triangles have corresponding sides of 6 cm and 9 cm. Find the missing side corresponding to 14 cm in the smaller triangle.
+4. Two similar trapeziums have corresponding parallel sides of 8 cm and 12 cm. If another side of the smaller trapezium is 10 cm, find the corresponding larger side.
+5. A triangle has sides \(x, 12, 15\). Its similar triangle has corresponding sides \(10, 18, 25\). Find \(x\).
+6. Two similar pentagons have corresponding sides of 7 cm and 21 cm. Find the scale factor.
+7. A rectangle measuring \(12\text{ cm}\times8\text{ cm}\) is enlarged by a scale factor of 2.5. Find its new dimensions.
+8. Two similar triangles have corresponding sides \(x+2\) and 15, and \(x+6\) and 25 respectively. Find \(x\).
+9. A smaller hexagon has a side of 4.5 cm. Its corresponding side in a similar larger hexagon is 13.5 cm. If another smaller side is 6 cm, find its corresponding larger side.
+10. Two similar quadrilaterals have corresponding sides \(3x+2\) and 20, and \(2x+1\) and 15. Find \(x\).
+
+## Set 3: Congruent Triangles
+
+1. Triangle ABC has sides 5 cm, 7 cm and 9 cm. Triangle PQR has corresponding sides 5 cm, 7 cm and 9 cm. State the congruence criterion.
+2. Two triangles have two corresponding sides equal and the included angle equal. Identify the congruence condition.
+3. Two right-angled triangles have equal hypotenuses and one corresponding side equal. Determine the congruence condition.
+4. Triangle ABC is congruent to triangle DEF. If \(AB=8\) cm, \(BC=11\) cm and \(AC=13\) cm, find the three sides of DEF.
+5. Two triangles have equal corresponding angles but different side lengths. Are they necessarily congruent?
+6. In two congruent triangles, \(\angle A=48^\circ\) and \(\angle B=67^\circ\). Find the corresponding third angle.
+7. Triangle XYZ is congruent to triangle LMN. If \(XY=3x+2\) and \(LM=17\), find \(x\).
+8. Two isosceles triangles have equal bases and equal corresponding heights. Investigate whether this information guarantees congruence.
+9. Explain why AAA is a similarity test but not a sufficient congruence test.
+10. Construct two different triangles satisfying the same SSA measurements and investigate whether they must be congruent.
+
+## Set 4: Similarity and Area Ratios
+
+1. Two similar squares have side lengths in the ratio \(2:5\). Find their area ratio.
+2. Two similar triangles have corresponding sides in the ratio \(3:4\). Find the ratio of their areas.
+3. Two similar rectangles have areas of \(36\text{ cm}^2\) and \(144\text{ cm}^2\). Find the ratio of their corresponding sides.
+4. Two similar pentagons have a linear scale factor of 3. Find the ratio of their areas.
+5. Two similar triangles have an area ratio of \(25:49\). Find their corresponding side-length ratio.
+6. A square is enlarged by a scale factor of 4. Determine how many times its area increases.
+7. Two similar shapes have areas of \(72\text{ cm}^2\) and \(200\text{ cm}^2\). Find the linear scale factor from the smaller to the larger shape.
+8. A triangle is reduced by a scale factor of \(\frac{2}{3}\). Determine the fraction of its original area remaining.
+9. Two similar trapeziums have corresponding sides in the ratio \(5:8\). If the smaller area is \(75\text{ cm}^2\), calculate the larger area.
+10. Two similar shapes have an area ratio of \(81:121\). If the perimeter of the smaller shape is 54 cm, find the perimeter of the larger shape.
+
+## Set 5: Perimeters of Similar Shapes
+
+1. Two similar triangles have corresponding sides in the ratio \(2:3\). If the smaller perimeter is 24 cm, find the larger perimeter.
+2. Two similar rectangles have perimeters of 40 cm and 100 cm. Find their linear scale factor.
+3. A regular hexagon has a perimeter of 48 cm. A similar hexagon has sides twice as long. Find its perimeter.
+4. Two similar pentagons have corresponding sides of 6 cm and 9 cm. If the larger perimeter is 75 cm, find the smaller perimeter.
+5. Two similar shapes have perimeters of 36 cm and 60 cm. If a corresponding side of the smaller shape is 12 cm, find the larger corresponding side.
+6. A triangle with perimeter 45 cm is enlarged by a scale factor of 1.8. Calculate its new perimeter.
+7. Two similar quadrilaterals have perimeters in the ratio \(7:11\). If the smaller perimeter is 84 cm, find the larger perimeter.
+8. A regular octagon has side length 5 cm. A similar octagon has perimeter 120 cm. Find its side length.
+9. Two similar shapes have corresponding side lengths \(3x+1\) and \(5x-3\), with a scale factor of 2. Find \(x\).
+10. Explain why the ratio of the perimeters of two similar shapes equals their linear scale factor.
+
+## Set 6: Advanced Similarity and Congruence Challenges
+
+1. Two similar triangles have side lengths \(x+2,\ 2x,\ 3x-1\) and \(12,\ 20,\ 28\). Determine \(x\) and the scale factor.
+2. Two similar rectangles have dimensions \((x+2)\) cm by \((2x+1)\) cm and 15 cm by 25 cm. Find \(x\).
+3. Two similar triangles have areas of \(64\text{ cm}^2\) and \(121\text{ cm}^2\). Their corresponding perimeters differ by 21 cm. Find both perimeters.
+4. Two congruent triangles have corresponding angles \((3x+5)^\circ\) and \((5x-25)^\circ\). Find \(x\).
+5. A quadrilateral is enlarged by scale factor \(k\). Its original area is \(A\), and its new area is \(4A+36\). Express \(k\) in terms of \(A\).
+6. Two similar triangles have side lengths \(a,b,c\) and \(2a+3,2b+3,2c+3\). Determine the conditions under which they can be similar.
+7. Two similar shapes have corresponding side lengths \(2x-1\) and \(3x+2\). Their areas are in the ratio \(16:25\). Find \(x\).
+8. A triangle and its enlargement have areas differing by \(189\text{ cm}^2\). The enlargement factor is 2. Find the original and enlarged areas.
+9. Two congruent parallelograms have adjacent sides \(3x+4\) and \(5x-8\) in one shape, and 19 cm and 22 cm in the other. Find \(x\), considering the possible correspondence of sides.
+10. Prove that if two triangles are similar and have equal areas, then they are congruent.
+
+---
+
+I can continue with further sets covering **IB Diploma-level similarity proofs, intersecting lines, proportionality, circle similarity, and composite 2D shape challenges**.
+
+---MSG---
+
+# Similarity and Congruence of 2D Shapes – Question Sets
+
+## Set 7: Similar Triangles – Angle and Side Relationships
+
+1. Triangle ABC is similar to triangle PQR. If \(\angle A=42^\circ\), \(\angle B=73^\circ\), and \(PQ\) corresponds to \(AB\), find all the angles of PQR.
+2. Two similar triangles have corresponding sides \(AB=8\), \(DE=12\), \(BC=10\), and \(EF=x\). Find \(x\).
+3. Triangle ABC is similar to triangle DEF. Given \(AB=3x+1\), \(DE=16\), \(BC=2x+4\), and \(EF=12\), find \(x\).
+4. Two similar triangles have corresponding side ratios \(4:7\). If the difference between their corresponding sides is 15 cm, find both lengths.
+5. In triangle ABC, \(DE\parallel BC\), where D lies on AB and E lies on AC. If \(AD=4\), \(DB=6\), and \(AE=5\), find EC.
+6. In triangle PQR, \(ST\parallel QR\). Given \(PS=6\), \(SQ=4\), and \(PT=9\), find TR.
+7. Two similar triangles have perimeters of 45 cm and 75 cm. If one corresponding side of the smaller triangle is 12 cm, find its corresponding larger side.
+8. Two triangles have corresponding angles equal. Their corresponding sides are \(2x+3\) and \(3x-2\), and \(4x+1\) and \(6x-4\). Determine whether the side ratios establish similarity.
+9. Triangle ABC has sides 9 cm, 12 cm and 15 cm. Triangle DEF has sides 15 cm, 20 cm and 25 cm. Prove that the triangles are similar.
+10. Two triangles are similar. Their corresponding heights are 8 cm and 14 cm. If the smaller triangle has an area of \(48\text{ cm}^2\), calculate the larger triangle's area.
+
+## Set 8: Congruence Proofs
+
+1. Prove that the diagonals of a rectangle are equal using congruent triangles.
+2. Prove that the diagonal of a parallelogram divides it into two congruent triangles.
+3. Prove that the base angles of an isosceles triangle are equal.
+4. Prove that the diagonals of a rhombus bisect each other at right angles.
+5. Prove that the diagonals of a square are perpendicular and equal.
+6. In an isosceles triangle ABC, AB = AC. D is the midpoint of BC. Prove that triangle ABD is congruent to triangle ACD.
+7. ABCD is a parallelogram. Prove that triangles ABC and CDA are congruent.
+8. Two triangles share a common side. Their other two corresponding sides are equal. If the included angles are equal, prove congruence.
+9. Prove that the perpendicular bisector of a line segment contains points equidistant from its endpoints.
+10. Prove that the diagonals of a kite are perpendicular using congruent triangles.
+
+## Set 9: Similarity in Quadrilaterals
+
+1. Two similar rectangles have dimensions \(12\times8\) cm and \(x\times20\) cm. Find \(x\).
+2. Two similar trapeziums have corresponding parallel sides of 9 cm and 15 cm. If the height of the smaller trapezium is 6 cm, find the height of the larger one.
+3. Two similar parallelograms have corresponding sides of 14 cm and 21 cm. If the smaller area is \(84\text{ cm}^2\), find the larger area.
+4. Two similar rhombuses have diagonals of lengths 10 cm and 16 cm in the smaller shape. The corresponding larger diagonal is 24 cm. Find the other diagonal of the larger rhombus.
+5. Two similar quadrilaterals have side lengths \(4,6,8,10\) and \(6,9,x,15\). Find \(x\).
+6. A rectangle has length 18 cm and width 12 cm. It is enlarged to a similar rectangle with perimeter 90 cm. Find its new dimensions.
+7. Two similar trapeziums have areas in the ratio \(9:25\). The smaller has a height of 12 cm. Find the larger height.
+8. A parallelogram has sides 8 cm and 14 cm. A similar parallelogram has perimeter 132 cm. Find its side lengths.
+9. A rhombus has diagonals of 12 cm and 16 cm. A similar rhombus has an area of \(216\text{ cm}^2\). Find its diagonal lengths.
+10. Explain why two rectangles are not necessarily similar even when their corresponding angles are equal.
+
+## Set 10: Intersecting Lines and Similar Triangles
+
+1. Two straight lines intersect at O. If \(\triangle AOB\sim\triangle COD\), \(AO=6\), \(CO=9\), and \(BO=8\), find OD.
+2. Two triangles share vertically opposite angles. Their other corresponding angles are equal. Prove that they are similar.
+3. In a triangle ABC, D lies on AB and E lies on AC. If \(DE\parallel BC\), \(AD=5\), \(AB=12\), and \(AC=18\), find AE.
+4. Two intersecting lines create triangles with corresponding sides 4 cm and 10 cm. If another corresponding side is 6 cm, find its partner.
+5. In triangle ABC, a line parallel to BC cuts AB at D and AC at E. If \(AD:DB=3:2\) and \(AE=9\) cm, find AC.
+6. Two triangles have a common angle and their corresponding sides enclosing that angle are proportional. Prove that they are similar.
+7. In a triangle, the altitude from the right angle meets the hypotenuse and divides it into segments of 4 cm and 9 cm. Find the altitude.
+8. Two similar triangles have corresponding side lengths \(x+3\) and \(2x+1\), and \(2x+6\) and \(4x+2\). Investigate the relationship between the ratios.
+9. Two triangles are formed by intersecting diagonals of a trapezium. Prove that the triangles on opposite sides of the intersection are similar.
+10. In a trapezium ABCD, \(AB\parallel DC\), and diagonals AC and BD intersect at O. Prove that \(\triangle AOB\sim\triangle COD\).
+
+## Set 11: Advanced Area and Scale-Factor Problems
+
+1. Two similar triangles have an area ratio of \(16:81\). Their perimeter difference is 35 cm. Find their perimeters.
+2. A shape is enlarged by a scale factor \(k\). Its perimeter increases by 60%, while its area increases by 156%. Verify whether these changes are consistent.
+3. Two similar polygons have areas of \(98\text{ cm}^2\) and \(392\text{ cm}^2\). Their smaller perimeter is 35 cm. Find the larger perimeter.
+4. Two similar triangles have heights in the ratio \(5:8\). Their areas differ by \(117\text{ cm}^2\). Find their areas.
+5. A square is enlarged and its area increases by \(275\%\). Determine the linear scale factor.
+6. Two similar shapes have areas in the ratio \(x^2:49\). Their corresponding perimeters are 24 cm and 42 cm. Find \(x\).
+7. Two similar triangles have areas of \(54\text{ cm}^2\) and \(150\text{ cm}^2\). If a corresponding side of the larger triangle is 25 cm, find the corresponding smaller side.
+8. A triangle is enlarged by a scale factor of 3. The increase in its area is \(160\text{ cm}^2\). Find its original area.
+9. Two similar polygons have corresponding side lengths in the ratio \(3:5\). Their combined area is \(544\text{ cm}^2\). Find the area of each polygon.
+10. Prove that the ratio of the areas of two similar polygons is the square of their linear scale factor.
+
+## Set 12: IB-Style Challenge Problems
+
+1. Two triangles have sides \(x+2,\ 2x-1,\ 3x+1\) and \(2x+4,\ 4x-2,\ 6x+2\). Determine whether they are necessarily congruent or similar.
+2. Triangle ABC has AB = AC. Point D lies on BC such that BD:DC = 2:3. If the area of triangle ABC is \(100\text{ cm}^2\), determine the areas of triangles ABD and ACD.
+3. A rectangle has dimensions \(x+2\) and \(2x-1\). A similar rectangle has dimensions 15 and 25. Find all possible values of \(x\).
+4. Two similar triangles have areas \(3x+5\) and \(12x+20\). Determine their linear scale factor.
+5. A quadrilateral is divided by a diagonal into two triangles. The triangles are similar, with scale factor \(2:3\). If their areas sum to \(250\text{ cm}^2\), find each area.
+6. Prove that the angle bisector of an angle in a triangle divides the opposite side in the ratio of the adjacent sides.
+7. Two similar triangles have corresponding side lengths \(3x-2\) and \(2x+4\). Their areas are in the ratio \(9:16\). Find \(x\).
+8. In triangle ABC, D and E lie on AB and AC respectively, with DE parallel to BC. Prove that the ratio of the areas of triangles ADE and ABC equals \((AD/AB)^2\).
+9. A triangle is divided into four smaller triangles by joining the midpoints of its sides. Prove that all four triangles are congruent and determine the ratio of their areas to the original triangle.
+10. Two congruent triangles are reflected and rotated to form a composite quadrilateral. Prove that the resulting quadrilateral is a parallelogram under the appropriate arrangement.
+
+
+
+---
+
+If you want, I can:
+
+- Add Set 13: Circle Similarity Problems
+- Continue with Set 14: Composite Shape Challenges
+- Generate Set 15: IB Diploma Similarity Proofs

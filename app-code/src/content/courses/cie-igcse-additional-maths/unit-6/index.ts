@@ -8,6 +8,7 @@ export const unit6: Unit = {
   id: "ciam-u6",
   code: "6",
   title: "Calculus",
-  description: "Differentiation, integration, product/quotient/chain rules and implicit differentiation.",
+  description:
+    "Differentiation, integration, product/quotient/chain rules and implicit differentiation.",
   lessons: [lesson61, lesson62, lesson63, lesson64],
 };

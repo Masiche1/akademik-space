@@ -8,6 +8,7 @@ export const unit3: Unit = {
   id: "ela2-u3",
   code: "3",
   title: "Reading Informational Text",
-  description: "Ask questions, identify main topic, key details and text features in informational texts.",
+  description:
+    "Ask questions, identify main topic, key details and text features in informational texts.",
   lessons: [lesson31, lesson32, lesson33, lesson34],
 };

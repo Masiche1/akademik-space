@@ -310,9 +310,7 @@ export const lesson41: Lesson = {
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [
-              { kind: "fact", name: "CO2", statement: "Main GHG." },
-            ],
+            principles: [{ kind: "fact", name: "CO2", statement: "Main GHG." }],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Carbon dioxide",
             commonErrors: ["Oxygen confused with CO2."],
@@ -366,8 +364,7 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "(80 - 36) / 80 x 100 = 44/80 x 100 = 55%.",
+                reasoning: "(80 - 36) / 80 x 100 = 44/80 x 100 = 55%.",
                 marks: 1,
                 markCode: "A",
               },
@@ -440,8 +437,7 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Poorest countries contribute least to emissions.",
+                reasoning: "Poorest countries contribute least to emissions.",
                 marks: 1,
                 markCode: "M",
               },
@@ -781,7 +777,11 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "method", name: "Year gap", statement: "Subtract years." },
+              {
+                kind: "method",
+                name: "Year gap",
+                statement: "Subtract years.",
+              },
             ],
             steps: [
               { reasoning: "2015 - 1997 = 18 years.", marks: 1, markCode: "A" },
@@ -809,8 +809,7 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Reduction = 50 million tonnes; 50/200 x 100 = 25%.",
+                reasoning: "Reduction = 50 million tonnes; 50/200 x 100 = 25%.",
                 marks: 1,
                 markCode: "A",
               },
@@ -836,7 +835,11 @@ export const lesson41: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Adaptation", statement: "Cope with effects." },
+              {
+                kind: "fact",
+                name: "Adaptation",
+                statement: "Cope with effects.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Sea walls",

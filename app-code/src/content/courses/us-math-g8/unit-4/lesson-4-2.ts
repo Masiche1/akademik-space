@@ -78,6 +78,23 @@ export const lesson42: Lesson = {
           problem: "Solve $x + y = 10$ and $x - y = 4$.",
           solution:
             "Add equations: $2x = 14$ → $x = 7$; then $7 + y = 10$ → $y = 3$.",
+          figure: {
+            kind: "graph",
+            x: [0, 10],
+            y: [-5, 11],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -1, b: 10 },
+                label: "$y=-x+10$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: -4 },
+                label: "$y=x-4$",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -284,6 +301,117 @@ export const lesson42: Lesson = {
             examinerNote: "2+3+2+3 = 10.",
           },
         },
+        {
+          id: "m8-u4-systems-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows two linear functions $f$ and $g$. For what value of $x$ are $f(x)$ and $g(x)$ equal?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two functions",
+                columns: ["$x$", "0", "1", "2", "3", "4"],
+                rows: [
+                  ["$f(x)$", "1", "3", "5", "7", "9"],
+                  ["$g(x)$", "4", "5", "6", "7", "8"],
+                ],
+              },
+            ],
+            caption: "Find the row where the two outputs are equal.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$x$ where $f(x)=g(x)$", answer: 3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "System solution",
+                statement:
+                  "The solution of a system is the input where the outputs are equal.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Both functions give $7$ when $x = 3$, so $f(3) = g(3) = 7$.",
+                working: "f(3) = g(3) = 7",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the input.",
+                working: "x = 3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 3$",
+            commonErrors: [
+              "Answering $7$, the common output, instead of $x = 3$.",
+              "Looking for where $f$ and $g$ are both zero.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-systems-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The graph shows the lines for the system $y=2x+1$ and $y=2x+5$. How many solutions does the system have?",
+          figure: {
+            kind: "graph",
+            x: [0, 5],
+            y: [0, 16],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 1 },
+                label: "$y=2x+1$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 5 },
+                label: "$y=2x+5$",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "One solution" },
+              { id: "b", text: "No solution" },
+              { id: "c", text: "Infinitely many solutions" },
+              { id: "d", text: "Two solutions" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "property",
+                name: "Parallel lines",
+                statement:
+                  "Lines with equal slopes and different intercepts never intersect, so the system has no solution.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Both lines have slope $2$ but different intercepts, so they are parallel and never meet.",
+                working: "2 = 2,\\ 1 \\ne 5",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** No solution",
+            commonErrors: [
+              "Thinking each equation has solutions so the system must too.",
+              "Confusing parallel lines with identical lines (infinitely many solutions).",
+            ],
+          },
+        },
       ],
     },
     {
@@ -315,6 +443,25 @@ export const lesson42: Lesson = {
             "For $f(x) = -2x + 10$, find $f(3)$ and interpret the slope.",
           solution:
             "$f(3) = -6 + 10 = 4$; slope $-2$ means output decreases by 2 for each unit increase in input.",
+          figure: {
+            kind: "graph",
+            x: [-1, 6],
+            y: [-4, 14],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -2, b: 10 },
+                label: "$f(x)=-2x+10$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [3, 4],
+                  [5, 0],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -514,6 +661,119 @@ export const lesson42: Lesson = {
             examinerNote: "3+2+2+3 = 10.",
           },
         },
+        {
+          id: "m8-u4-functions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the function $f(x)=3x-2$. Find $f(4)$.",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [-4, 16],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 3, b: -2 },
+                label: "$f(x)=3x-2$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, -2],
+                  [2, 4],
+                  [4, 10],
+                  [6, 16],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$f(4)$", answer: 10 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Function evaluation",
+                statement: "$f(a)$ is the output when the input is $a$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the $y$-value at $x = 4$ on the graph: the point $(4, 10)$.",
+                working: "(4, 10)",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Check: $f(4) = 3(4) - 2 = 10$.",
+                working: "10",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$f(4) = 10$",
+            commonErrors: [
+              "Reading $f(6) = 16$ or another point instead of $x = 4$.",
+              "Substituting $4$ for $y$ instead of $x$.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-functions-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows two linear functions. Which has the greater rate of change?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Comparing functions",
+                columns: ["$x$", "0", "1", "2", "3"],
+                rows: [
+                  ["$f(x)$", "2", "6", "10", "14"],
+                  ["$g(x)$", "5", "7", "9", "11"],
+                ],
+              },
+            ],
+            caption: "Rate of change $= \\frac{\\Delta y}{\\Delta x}$.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Function $f$" },
+              { id: "b", text: "Function $g$" },
+              { id: "c", text: "They are equal" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rate of change",
+                statement: "$\\frac{\\Delta y}{\\Delta x}$; constant for a linear function.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$f$ rises by $4$ per step and $g$ by $2$ per step, so $f$ has the greater rate of change.",
+                working: "4 > 2",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Function $f$",
+            commonErrors: [
+              "Comparing the starting values $2$ and $5$ instead of the rates of change.",
+              "Thinking the function with larger outputs has the greater rate.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -547,6 +807,23 @@ export const lesson42: Lesson = {
           problem: "Review: Solve $2x + y = 7$ and $x - y = 2$.",
           solution:
             "Add: $3x = 9$ → $x = 3$; $3 - y = 2$ → $y = 1$. Solution: $(3, 1)$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 6],
+            y: [-3, 8],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -2, b: 7 },
+                label: "$y=-2x+7$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: -2 },
+                label: "$y=x-2$",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -754,6 +1031,126 @@ export const lesson42: Lesson = {
               "(a) Premium for 2 screens/4K (b) $84/year (c) $19/month (d) depends on usage value.",
             commonErrors: ["Choosing based only on price, not needs."],
             examinerNote: "3+2+2+3 = 10.",
+          },
+        },
+        {
+          id: "m8-u4-review-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The figure shows a right triangle with hypotenuse $25$ and one leg $7$. Find the length of the other leg.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 27], y: [-1, 27] },
+            grid: true,
+            axes: false,
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [7, 0],
+                  [7, 24],
+                ],
+                fill: "none",
+              },
+              { t: "label", at: [3.5, -1], text: "7" },
+              { t: "label", at: [8.2, 12], text: "b" },
+              { t: "label", at: [2.6, 13.5], text: "25" },
+              {
+                t: "rightAngle",
+                at: [7, 0],
+                from: [0, 0],
+                to: [7, 24],
+              },
+            ],
+            caption: "$7^2 + b^2 = 25^2$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Other leg $b$", answer: 24, unit: "units" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Pythagorean Theorem",
+                statement: "$a^2 + b^2 = c^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Subtract the square of the known leg from the square of the hypotenuse.",
+                working: "b^2 = 625 - 49 = 576",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Take the square root.",
+                working: "b = 24",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$24$ units",
+            commonErrors: [
+              "Subtracting $25 - 7 = 18$ without squaring.",
+              "Adding $49 + 625$ instead of subtracting.",
+            ],
+          },
+        },
+        {
+          id: "m8-u4-review-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The table shows the monthly cost of two phone plans at different data usages. At $15$ GB, which plan is cheaper?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Phone plan costs",
+                columns: ["Data used (GB)", "5", "10", "15"],
+                rows: [
+                  ["Plan A ($\\$12$/GB)", "60", "120", "180"],
+                  ["Plan B ($\\$8$/GB + $\\$40$ fee)", "80", "120", "160"],
+                ],
+              },
+            ],
+            caption: "Compare the costs in the $15$ GB column.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Plan A" },
+              { id: "b", text: "Plan B" },
+              { id: "c", text: "They cost the same" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing linear models",
+                statement:
+                  "Read each plan's cost at the given usage and compare.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "At $15$ GB, Plan A costs $\\$180$ and Plan B costs $\\$160$, so Plan B is cheaper.",
+                working: "160 < 180",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Plan B",
+            commonErrors: [
+              "Comparing at $10$ GB, where the plans are equal.",
+              "Comparing only the per-GB rates and ignoring the fee.",
+            ],
           },
         },
       ],

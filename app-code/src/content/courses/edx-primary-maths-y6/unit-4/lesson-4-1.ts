@@ -38,6 +38,23 @@ export const lesson41: Lesson = {
           {
             heading: "Prime factorisation",
             body: "Break a number into prime factors. 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. Use factor trees or repeated division. Prime factorisation helps find HCF and LCM efficiently.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Prime factorizations",
+                  columns: ["Number", "Prime factorization"],
+                  rows: [
+                    ["12", "$2^2 \\times 3$"],
+                    ["18", "$2 \\times 3^2$"],
+                    ["20", "$2^2 \\times 5$"],
+                    ["30", "$2 \\times 3 \\times 5$"],
+                    ["60", "$2^2 \\times 3 \\times 5$"],
+                  ],
+                },
+              ],
+              caption: "Every composite number is a unique product of primes.",
+            },
           },
         ],
         keyFormulas: [
@@ -49,6 +66,23 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Find the prime factorisation of 72",
           solution: "72 = 8 × 9 = 2³ × 3².",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Prime factorizations",
+                columns: ["Number", "Prime factorization"],
+                rows: [
+                  ["12", "$2^2 \\times 3$"],
+                  ["18", "$2 \\times 3^2$"],
+                  ["20", "$2^2 \\times 5$"],
+                  ["30", "$2 \\times 3 \\times 5$"],
+                  ["60", "$2^2 \\times 3 \\times 5$"],
+                ],
+              },
+            ],
+            caption: "72 = 2³ × 3² follows the same pattern.",
+          },
         },
       },
       questions: [
@@ -174,6 +208,59 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong conclusion."],
           },
         },
+        {
+          id: "edpm6-u4-pr-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows prime factorizations. Which number has prime factorization $2^2 \\times 5$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Prime factorizations",
+                columns: ["Number", "Prime factorization"],
+                rows: [
+                  ["12", "$2^2 \\times 3$"],
+                  ["18", "$2 \\times 3^2$"],
+                  ["20", "$2^2 \\times 5$"],
+                  ["30", "$2 \\times 3 \\times 5$"],
+                ],
+              },
+            ],
+            caption: "Match the prime factors, not the number itself.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "12" },
+              { id: "b", text: "18" },
+              { id: "c", text: "20" },
+              { id: "d", text: "30" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Prime factorization",
+                statement: "$2^2 \\times 5$ appears in the row for 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Find the row whose prime factorization is $2^2 \\times 5$ — that is 20.",
+                marks: 2,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 20",
+            commonErrors: [
+              "Matching on the number 2 or 5 appearing anywhere instead of the full factorization.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -185,6 +272,21 @@ export const lesson41: Lesson = {
           {
             heading: "HCF",
             body: "The HCF is the largest number that divides both numbers exactly. Find by listing factors or using prime factorisation — take the lowest power of each common prime factor. HCF of 12 and 18 = 6; HCF of 24 and 36 = 12.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Factors of 8 and 12",
+                  columns: ["Number", "Factors"],
+                  rows: [
+                    ["8", "1, 2, 4, 8"],
+                    ["12", "1, 2, 3, 4, 6, 12"],
+                  ],
+                },
+              ],
+              caption:
+                "Common factors of 8 and 12: 1, 2, 4 — the largest is the HCF, 4.",
+            },
           },
           {
             heading: "LCM",
@@ -198,6 +300,21 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Find HCF and LCM of 12 and 18",
           solution: "HCF = 6; LCM = 36.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Prime factorizations",
+                columns: ["Number", "Prime factorization"],
+                rows: [
+                  ["12", "$2^2 \\times 3$"],
+                  ["18", "$2 \\times 3^2$"],
+                ],
+              },
+            ],
+            caption:
+              "HCF uses lowest powers ($2^1 \\times 3^1 = 6$); LCM uses highest ($2^2 \\times 3^2 = 36$).",
+          },
         },
       },
       questions: [
@@ -322,6 +439,59 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong LCM."],
           },
         },
+        {
+          id: "edpm6-u4-hc-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table lists the factors of 24 and 36. What is the HCF of 24 and 36?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Factors",
+                columns: ["Number", "Factors"],
+                rows: [
+                  ["24", "1, 2, 3, 4, 6, 8, 12, 24"],
+                  ["36", "1, 2, 3, 4, 6, 9, 12, 18, 36"],
+                ],
+              },
+            ],
+            caption: "The HCF is the largest factor appearing in both lists.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "HCF", answer: 12, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "HCF",
+                statement:
+                  "Common factors of 24 and 36: 1, 2, 3, 4, 6, 12 — largest is 12.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read both factor lists from the table and find the common factors.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Common factors: 1, 2, 3, 4, 6, 12; the largest is 12.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: HCF = 12.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "12",
+            commonErrors: [
+              "Choosing 6 or 8 — 8 is not a factor of 36, and 6 is not the largest common factor.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -337,6 +507,24 @@ export const lesson41: Lesson = {
           {
             heading: "Ordering fractions",
             body: "Compare by converting to common denominator or decimals. For three or more fractions, find a common denominator for all. Benchmarks: 0, 1/2, 1 help estimate. Negative fractions: -1/4 > -1/2 (closer to zero).",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Equivalent fractions with denominator 12",
+                  columns: ["Fraction", "= /12"],
+                  rows: [
+                    ["1/4", "3/12"],
+                    ["1/3", "4/12"],
+                    ["1/2", "6/12"],
+                    ["5/12", "5/12"],
+                    ["2/3", "8/12"],
+                    ["3/4", "9/12"],
+                  ],
+                },
+              ],
+              caption: "With the same denominator, compare the numerators.",
+            },
           },
         ],
         keyFormulas: [
@@ -347,6 +535,21 @@ export const lesson41: Lesson = {
           problem: "Order: 2/3, 5/8, 1/2",
           solution:
             "Common denominator 24: 16/24, 15/24, 12/24. Order: 1/2 < 5/8 < 2/3.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fractions as twenty-fourths",
+                columns: ["Fraction", "= /24"],
+                rows: [
+                  ["2/3", "16/24"],
+                  ["5/8", "15/24"],
+                  ["1/2", "12/24"],
+                ],
+              },
+            ],
+            caption: "Order from smallest: 12/24 < 15/24 < 16/24.",
+          },
         },
       },
       questions: [
@@ -476,6 +679,59 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong order."],
           },
         },
+        {
+          id: "edpm6-u4-fr-q5",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The table shows fractions written with denominator 12. Which of these fractions is equivalent to 2/3?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fractions with denominator 12",
+                columns: ["Fraction", "= /12"],
+                rows: [
+                  ["1/4", "3/12"],
+                  ["1/3", "4/12"],
+                  ["1/2", "6/12"],
+                  ["2/3", "8/12"],
+                  ["3/4", "9/12"],
+                ],
+              },
+            ],
+            caption: "Find the row where the /12 value equals 8/12.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/2" },
+              { id: "b", text: "5/12" },
+              { id: "c", text: "2/3" },
+              { id: "d", text: "3/4" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Equivalent fractions",
+                statement: "$2/3 = 8/12$ appears in the table.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read across the row for 2/3: it equals 8/12.",
+                marks: 2,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 2/3",
+            commonErrors: [
+              "Confusing 2/3 (= 8/12) with 3/4 (= 9/12) — one twelfth apart.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -487,6 +743,23 @@ export const lesson41: Lesson = {
           {
             heading: "Percentages",
             body: "Percentage = out of 100. 15% = 15/100 = 0.15. Percentage change: (change ÷ original) × 100. Percentage increase: new = original × (1 + %/100). Reverse percentage: if £60 is 120% of original, original = 60 ÷ 1.2 = £50.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Percentages, fractions and decimals",
+                  columns: ["%", "Fraction", "Decimal"],
+                  rows: [
+                    ["10%", "1/10", "0.1"],
+                    ["20%", "1/5", "0.2"],
+                    ["25%", "1/4", "0.25"],
+                    ["50%", "1/2", "0.5"],
+                    ["75%", "3/4", "0.75"],
+                  ],
+                },
+              ],
+              caption: "25% = 1/4, so 25% of £80 is one quarter of £80.",
+            },
           },
           {
             heading: "Ratio",
@@ -500,6 +773,21 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "£80 increased by 15%",
           solution: "15% of 80 = 12; new = £92.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "£80 increased by 15%",
+                columns: ["Step", "Working", "Amount"],
+                rows: [
+                  ["Original", "—", "£80"],
+                  ["Increase", "15% of £80", "£12"],
+                  ["New price", "£80 + £12", "£92"],
+                ],
+              },
+            ],
+            caption: "Find the percentage first, then add it to the original.",
+          },
         },
       },
       questions: [
@@ -623,6 +911,60 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong scale use."],
           },
         },
+        {
+          id: "edpm6-u4-pe-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "A bike originally costs £80 and is reduced by 25%. Using the percentage equivalents table, what is the discount in pounds?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Percentages, fractions and decimals",
+                columns: ["%", "Fraction", "Decimal"],
+                rows: [
+                  ["10%", "1/10", "0.1"],
+                  ["20%", "1/5", "0.2"],
+                  ["25%", "1/4", "0.25"],
+                  ["50%", "1/2", "0.5"],
+                  ["75%", "3/4", "0.75"],
+                ],
+              },
+            ],
+            caption: "25% = 1/4, so the discount is one quarter of £80.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Discount", answer: 20, tolerance: 0, unit: "£" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Percentage of amount",
+                statement: "25% = 1/4; £80 ÷ 4 = £20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the table, 25% = 1/4, so find one quarter of £80.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "£80 ÷ 4 = £20 discount.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: £20.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "£20",
+            commonErrors: [
+              "Answering £60 — that is the sale price, not the discount asked for.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -645,6 +987,22 @@ export const lesson41: Lesson = {
           problem:
             "A number doubled and increased by 7 equals 25. Find the number.",
           solution: "2n + 7 = 25 → 2n = 18 → n = 9.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Trying values of n in 2n + 7",
+                columns: ["n", "2n + 7"],
+                rows: [
+                  ["5", "17"],
+                  ["8", "23"],
+                  ["9", "25"],
+                  ["10", "27"],
+                ],
+              },
+            ],
+            caption: "The table confirms n = 9 gives 25.",
+          },
         },
       },
       questions: [
@@ -770,6 +1128,73 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "£20, £30, £40",
             commonErrors: ["Wrong calculation."],
+          },
+        },
+        {
+          id: "edpm6-u4-ps-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "A shopkeeper buys 10 of each product shown in the table and sells them all. What is the total profit?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Products bought and sold",
+                columns: [
+                  "Product",
+                  "Cost each",
+                  "Selling price each",
+                  "Profit each",
+                ],
+                rows: [
+                  ["A", "£2.00", "£3.00", "£1.00"],
+                  ["B", "£3.00", "£4.50", "£1.50"],
+                  ["C", "£1.50", "£2.00", "£0.50"],
+                  ["D", "£4.00", "£5.00", "£1.00"],
+                ],
+              },
+            ],
+            caption:
+              "Profit = selling price − cost price, for each of 10 items.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Total profit", answer: 40, tolerance: 0, unit: "£" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Multi-step profit",
+                statement:
+                  "Profits per item: £1.00, £1.50, £0.50, £1.00; ×10 each; total £40.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the profit per item from the table: £1.00, £1.50, £0.50, £1.00.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Each product is sold 10 times: profits £10, £15, £5, £10.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total profit = £10 + £15 + £5 + £10 = £40.",
+                marks: 2,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "£40",
+            commonErrors: [
+              "Adding the selling prices instead of the profits, or forgetting the ×10 quantities.",
+            ],
           },
         },
       ],

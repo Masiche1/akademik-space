@@ -303,7 +303,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "(b) Cognition.",
-            commonErrors: ["Confusing cognition (mental) with behaviour (observable)."],
+            commonErrors: [
+              "Confusing cognition (mental) with behaviour (observable).",
+            ],
           },
         },
         {
@@ -332,7 +334,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "4",
-            commonErrors: ["Listing fewer aims or adding non-aims such as 'control'."],
+            commonErrors: [
+              "Listing fewer aims or adding non-aims such as 'control'.",
+            ],
           },
         },
         {
@@ -354,8 +358,7 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "45 / 180 = 0.25; 0.25 × 100 = 25%.",
+                reasoning: "45 / 180 = 0.25; 0.25 × 100 = 25%.",
                 marks: 1,
                 markCode: "M",
               },
@@ -480,7 +483,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "(a) 32  (b) 60%",
-            commonErrors: ["Answering 48/80 = 0.6 without converting to a percentage."],
+            commonErrors: [
+              "Answering 48/80 = 0.6 without converting to a percentage.",
+            ],
           },
         },
         {
@@ -516,7 +521,9 @@ export const lesson11: Lesson = {
               },
             ],
             finalAnswer: "(d) Change.",
-            commonErrors: ["Choosing 'predict' — predicting forecasts behaviour, it does not apply findings."],
+            commonErrors: [
+              "Choosing 'predict' — predicting forecasts behaviour, it does not apply findings.",
+            ],
           },
         },
         {
@@ -637,7 +644,8 @@ export const lesson11: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(c) Genes and environment interact to shape behaviour.",
+            finalAnswer:
+              "(c) Genes and environment interact to shape behaviour.",
             commonErrors: [
               "Thinking interactionism means 'half genes, half environment' as fixed proportions.",
             ],

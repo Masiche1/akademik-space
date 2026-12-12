@@ -333,6 +333,91 @@ export const exam32: Lesson = {
             finalAnswer: "8/12",
           },
         },
+        {
+          id: "edpm3-u3-x2-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar chart shows how many books four children read last month. How many more books did Alex read than Jo?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1.5, 9], y: [-2, 9] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [0, 8] },
+              { t: "segment", from: [0, 0], to: [8, 0] },
+              { t: "label", at: [-0.6, 0], text: "0", offset: [0, -0.3] },
+              { t: "label", at: [-0.6, 8], text: "8", offset: [0, -0.3] },
+              {
+                t: "polygon",
+                points: [
+                  [1, 0],
+                  [2, 0],
+                  [2, 7],
+                  [1, 7],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [1.5, 7.6], text: "Alex 7", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [3.5, 0],
+                  [4.5, 0],
+                  [4.5, 5],
+                  [3.5, 5],
+                ],
+                fill: "url(#g-green)",
+              },
+              { t: "label", at: [4, 5.6], text: "Sam 5", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [6, 0],
+                  [7, 0],
+                  [7, 6],
+                  [6, 6],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "label", at: [6.5, 6.6], text: "Tom 6", offset: [0, 0] },
+              {
+                t: "polygon",
+                points: [
+                  [8, 0],
+                  [9, 0],
+                  [9, 2],
+                  [8, 2],
+                ],
+                fill: "url(#g-violet)",
+              },
+              { t: "label", at: [8.5, 2.6], text: "Jo 2", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Difference", answer: 5, unit: "books" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Reading bar charts",
+                statement: "Read each bar value, then compare.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Alex read 7 books and Jo read 2 books; find the difference.",
+                working: "7 − 2 = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 5 more books.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "5 books",
+            commonErrors: ["Adding the values instead of subtracting."],
+          },
+        },
       ],
     },
   ],

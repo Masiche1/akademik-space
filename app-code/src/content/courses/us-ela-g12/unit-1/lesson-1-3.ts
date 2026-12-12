@@ -29,13 +29,39 @@ export const lesson123: Lesson = {
   goal: "I CAN analyze figurative language in modern American poetry and the use of memory, symbol, and music in drama.",
   standards: ["RL.11-12.2", "RL.11-12.4", "RL.11-12.5", "RL.11-12.7"],
   vocabulary: [
-    { term: "Extended metaphor", definition: "A metaphor sustained across multiple lines or an entire work." },
-    { term: "Symbol", definition: "A concrete image that carries abstract meaning (road, glass animals, house)." },
-    { term: "Ambiguity", definition: "Deliberate openness allowing multiple valid interpretations." },
-    { term: "Memory play", definition: "Drama structured by memory rather than chronological plot." },
-    { term: "Symbolic object", definition: "A physical item (glass menagerie, fire) representing inner states." },
-    { term: "Personification", definition: "Giving human qualities to nonhuman things ('124 was spiteful')." },
-    { term: "Subtext", definition: "What characters mean beneath what they say." },
+    {
+      term: "Extended metaphor",
+      definition:
+        "A metaphor sustained across multiple lines or an entire work.",
+    },
+    {
+      term: "Symbol",
+      definition:
+        "A concrete image that carries abstract meaning (road, glass animals, house).",
+    },
+    {
+      term: "Ambiguity",
+      definition:
+        "Deliberate openness allowing multiple valid interpretations.",
+    },
+    {
+      term: "Memory play",
+      definition: "Drama structured by memory rather than chronological plot.",
+    },
+    {
+      term: "Symbolic object",
+      definition:
+        "A physical item (glass menagerie, fire) representing inner states.",
+    },
+    {
+      term: "Personification",
+      definition:
+        "Giving human qualities to nonhuman things ('124 was spiteful').",
+    },
+    {
+      term: "Subtext",
+      definition: "What characters mean beneath what they say.",
+    },
   ],
   concepts: [
     {
@@ -58,12 +84,20 @@ export const lesson123: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Ambiguous symbol", statement: "A symbol that supports more than one valid reading." },
-          { name: "Understatement", statement: "Plain speech carrying weight the words don't state." },
+          {
+            name: "Ambiguous symbol",
+            statement: "A symbol that supports more than one valid reading.",
+          },
+          {
+            name: "Understatement",
+            statement: "Plain speech carrying weight the words don't state.",
+          },
         ],
         workedExample: {
-          problem: "Is the speaker of 'The Road Not Taken' sincere or self-deceiving at the end?",
-          solution: "The poem supports both readings: 'I shall be telling this with a sigh' could be proud nostalgia or ironic self-mythologizing. Frost leaves the question open — that openness is the poem's meaning.",
+          problem:
+            "Is the speaker of 'The Road Not Taken' sincere or self-deceiving at the end?",
+          solution:
+            "The poem supports both readings: 'I shall be telling this with a sigh' could be proud nostalgia or ironic self-mythologizing. Frost leaves the question open — that openness is the poem's meaning.",
         },
       },
       questions: [
@@ -77,17 +111,37 @@ export const lesson123: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A literal hiking trail in the woods." },
-              { id: "b", text: "Two equivalent life choices where the speaker cannot have both." },
+              {
+                id: "b",
+                text: "Two equivalent life choices where the speaker cannot have both.",
+              },
               { id: "c", text: "A right path and a wrong path." },
               { id: "d", text: "Youth and old age." },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "context", name: "Frost's ambiguity", statement: "The poem stresses the roads are 'really about the same,' so the symbol is choice itself, not a moral test." }],
-            steps: [{ reasoning: "The speaker cannot travel both roads, so they figure mutually exclusive options in life; Frost stresses their near-equivalence.", evidence: "had worn them really about the same", marks: 1, markCode: "AO1" }],
+            principles: [
+              {
+                kind: "context",
+                name: "Frost's ambiguity",
+                statement:
+                  "The poem stresses the roads are 'really about the same,' so the symbol is choice itself, not a moral test.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The speaker cannot travel both roads, so they figure mutually exclusive options in life; Frost stresses their near-equivalence.",
+                evidence: "had worn them really about the same",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(b)** Two equivalent life choices.",
-            commonErrors: ["Reading the poem as a simple 'choose wisely' moral."],
+            commonErrors: [
+              "Reading the poem as a simple 'choose wisely' moral.",
+            ],
           },
         },
         {
@@ -98,14 +152,45 @@ export const lesson123: Lesson = {
           stem: "Analyze how Frost creates ambiguity in the poem's ending. What evidence supports a reading of pride, and what supports regret?",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "technique", name: "Ambiguity", statement: "Conflicting signals in the ending sustain two readings." }],
-            steps: [
-              { reasoning: "Pride reading: 'I took the one less traveled by' — if sincere, it frames the choice as courageous individualism.", evidence: "I took the one less traveled by", marks: 1, markCode: "AO2" },
-              { reasoning: "Regret/self-deception reading: the earlier admission that both roads 'really about the same' undercuts the later claim — the difference may be invented.", evidence: "worn them really about the same", marks: 1, markCode: "AO2" },
-              { reasoning: "'With a sigh' is tonally unstable — a sigh can express relief, sorrow, or theatricality — and Frost refuses to specify.", evidence: "telling this with a sigh", marks: 1, markCode: "AO3" },
-              { reasoning: "Concludes that the ambiguity is the point: the speaker may be telling a story to himself, and Frost lets the reader judge which story is true.", marks: 1, markCode: "AO4" },
+            principles: [
+              {
+                kind: "technique",
+                name: "Ambiguity",
+                statement:
+                  "Conflicting signals in the ending sustain two readings.",
+              },
             ],
-            finalAnswer: "Both pride and regret are supported; Frost's conflicting signals make the poem about the stories we tell ourselves, not the choice itself.",
+            steps: [
+              {
+                reasoning:
+                  "Pride reading: 'I took the one less traveled by' — if sincere, it frames the choice as courageous individualism.",
+                evidence: "I took the one less traveled by",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Regret/self-deception reading: the earlier admission that both roads 'really about the same' undercuts the later claim — the difference may be invented.",
+                evidence: "worn them really about the same",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "'With a sigh' is tonally unstable — a sigh can express relief, sorrow, or theatricality — and Frost refuses to specify.",
+                evidence: "telling this with a sigh",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Concludes that the ambiguity is the point: the speaker may be telling a story to himself, and Frost lets the reader judge which story is true.",
+                marks: 1,
+                markCode: "AO4",
+              },
+            ],
+            finalAnswer:
+              "Both pride and regret are supported; Frost's conflicting signals make the poem about the stories we tell ourselves, not the choice itself.",
             commonErrors: ["Forcing a single 'correct' interpretation."],
           },
         },
@@ -119,19 +204,64 @@ export const lesson123: Lesson = {
           markscheme: {
             levels: levels(6),
             principles: [
-              { kind: "technique", name: "Diction and rhythm", statement: "Plain, spoken language with regular meter makes philosophical claims feel earned rather than asserted." },
-              { kind: "skill", name: "Concrete-to-abstract", statement: "Show how a physical detail (leaves, bend in the road) stands for an abstract problem." },
+              {
+                kind: "technique",
+                name: "Diction and rhythm",
+                statement:
+                  "Plain, spoken language with regular meter makes philosophical claims feel earned rather than asserted.",
+              },
+              {
+                kind: "skill",
+                name: "Concrete-to-abstract",
+                statement:
+                  "Show how a physical detail (leaves, bend in the road) stands for an abstract problem.",
+              },
             ],
             steps: [
-              { reasoning: "Conversational diction — 'sorry I could not travel both' — makes the speaker sound like a real person reasoning aloud, not a poet lecturing.", evidence: "sorry I could not travel both", marks: 1, markCode: "AO2" },
-              { reasoning: "Concrete details ('bent in the undergrowth,' 'leaves no step had trodden black') ground the abstract choice in a visible scene.", marks: 1, markCode: "AO2" },
-              { reasoning: "The regular four-beat lines give the musing a folk-song steadiness, so the poem feels like remembered speech.", marks: 1, markCode: "AO3" },
-              { reasoning: "Understatement carries the weight: 'way leads on to way' states an enormous truth in seven plain words.", evidence: "way leads on to way", marks: 1, markCode: "AO2" },
-              { reasoning: "The concrete scene functions as an extended metaphor for irreversible decisions — the abstraction stays tethered to the image.", marks: 1, markCode: "AO3" },
-              { reasoning: "Concludes that Frost's method is to make the universal feel local and spoken, which is why the poem is quoted for both inspiration and irony.", marks: 1, markCode: "AO4" },
+              {
+                reasoning:
+                  "Conversational diction — 'sorry I could not travel both' — makes the speaker sound like a real person reasoning aloud, not a poet lecturing.",
+                evidence: "sorry I could not travel both",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Concrete details ('bent in the undergrowth,' 'leaves no step had trodden black') ground the abstract choice in a visible scene.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The regular four-beat lines give the musing a folk-song steadiness, so the poem feels like remembered speech.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Understatement carries the weight: 'way leads on to way' states an enormous truth in seven plain words.",
+                evidence: "way leads on to way",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The concrete scene functions as an extended metaphor for irreversible decisions — the abstraction stays tethered to the image.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Concludes that Frost's method is to make the universal feel local and spoken, which is why the poem is quoted for both inspiration and irony.",
+                marks: 1,
+                markCode: "AO4",
+              },
             ],
-            finalAnswer: "Frost's plain speech, regular rhythm, and rural detail make an abstract meditation feel like honest testimony — which is what makes its ambiguity so powerful.",
-            commonErrors: ["Analyzing imagery without addressing how speech rhythm carries the theme."],
+            finalAnswer:
+              "Frost's plain speech, regular rhythm, and rural detail make an abstract meditation feel like honest testimony — which is what makes its ambiguity so powerful.",
+            commonErrors: [
+              "Analyzing imagery without addressing how speech rhythm carries the theme.",
+            ],
           },
         },
       ],
@@ -139,7 +269,8 @@ export const lesson123: Lesson = {
     {
       id: "ela12-u1-drama-poetry",
       title: "Drama: memory, symbol, and music",
-      skill: "Analyze how Williams's memory play and Morrison's personified house use symbol and structure to explore the past.",
+      skill:
+        "Analyze how Williams's memory play and Morrison's personified house use symbol and structure to explore the past.",
       lesson: {
         sections: [
           {
@@ -156,12 +287,22 @@ export const lesson123: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Symbol", statement: "A concrete object carrying abstract, often traumatic, meaning." },
-          { name: "Personification", statement: "Giving a place human qualities to make it a character in history." },
+          {
+            name: "Symbol",
+            statement:
+              "A concrete object carrying abstract, often traumatic, meaning.",
+          },
+          {
+            name: "Personification",
+            statement:
+              "Giving a place human qualities to make it a character in history.",
+          },
         ],
         workedExample: {
-          problem: "Why does Morrison begin Beloved with '124 was spiteful' instead of introducing a person?",
-          solution: "The house becomes the first character — a victim and container of violence. Personifying it makes the setting itself a witness to what happened inside, so the past is present before any human appears.",
+          problem:
+            "Why does Morrison begin Beloved with '124 was spiteful' instead of introducing a person?",
+          solution:
+            "The house becomes the first character — a victim and container of violence. Personifying it makes the setting itself a witness to what happened inside, so the past is present before any human appears.",
         },
       },
       questions: [
@@ -175,17 +316,38 @@ export const lesson123: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It makes the house seem friendly." },
-              { id: "b", text: "It turns the setting into a character that embodies the household's pain." },
+              {
+                id: "b",
+                text: "It turns the setting into a character that embodies the household's pain.",
+              },
               { id: "c", text: "It suggests the house is literally alive." },
               { id: "d", text: "It is a random stylistic choice." },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
-            principles: [{ kind: "technique", name: "Personification", statement: "The house becomes a witness and container of the family's trauma." }],
-            steps: [{ reasoning: "'Spiteful' and 'baby's venom' give the house a hostile consciousness; it is the first 'character' and carries the story's violence.", evidence: "124 was spiteful", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(b)** It turns the setting into a character embodying pain.",
-            commonErrors: ["Reading personification as fantasy rather than characterization of place."],
+            principles: [
+              {
+                kind: "technique",
+                name: "Personification",
+                statement:
+                  "The house becomes a witness and container of the family's trauma.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "'Spiteful' and 'baby's venom' give the house a hostile consciousness; it is the first 'character' and carries the story's violence.",
+                evidence: "124 was spiteful",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(b)** It turns the setting into a character embodying pain.",
+            commonErrors: [
+              "Reading personification as fantasy rather than characterization of place.",
+            ],
           },
         },
         {
@@ -197,17 +359,51 @@ export const lesson123: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Extended metaphor", statement: "The line extends the play's imagery of distance and escape into a meditation on time and memory." },
-              { kind: "skill", name: "Subtext", statement: "Tom's narrator-voice reveals what the character cannot say aloud." },
+              {
+                kind: "technique",
+                name: "Extended metaphor",
+                statement:
+                  "The line extends the play's imagery of distance and escape into a meditation on time and memory.",
+              },
+              {
+                kind: "skill",
+                name: "Subtext",
+                statement:
+                  "Tom's narrator-voice reveals what the character cannot say aloud.",
+              },
             ],
             steps: [
-              { reasoning: "'Time is the longest distance between two places' redefines distance as temporal, not spatial — the play is about a man trapped by memory.", evidence: "time is the longest distance between two places", marks: 1, markCode: "AO2" },
-              { reasoning: "The moon image connects to Tom's escape fantasies; 'much further' admits the escape was into memory, not adventure.", marks: 1, markCode: "AO3" },
-              { reasoning: "As narrator looking back, Tom's voice carries guilt — 'I went much further' confesses the cost of leaving.", marks: 1, markCode: "AO3" },
-              { reasoning: "The aphoristic compression gives the line the weight of a thesis: the play's whole structure is the distance between then and now.", marks: 1, markCode: "AO4" },
+              {
+                reasoning:
+                  "'Time is the longest distance between two places' redefines distance as temporal, not spatial — the play is about a man trapped by memory.",
+                evidence: "time is the longest distance between two places",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "The moon image connects to Tom's escape fantasies; 'much further' admits the escape was into memory, not adventure.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "As narrator looking back, Tom's voice carries guilt — 'I went much further' confesses the cost of leaving.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The aphoristic compression gives the line the weight of a thesis: the play's whole structure is the distance between then and now.",
+                marks: 1,
+                markCode: "AO4",
+              },
             ],
-            finalAnswer: "The line converts physical escape into temporal exile — Tom fled into memory, and the play measures the distance that created.",
-            commonErrors: ["Treating it as a pretty line rather than the play's thematic key."],
+            finalAnswer:
+              "The line converts physical escape into temporal exile — Tom fled into memory, and the play measures the distance that created.",
+            commonErrors: [
+              "Treating it as a pretty line rather than the play's thematic key.",
+            ],
           },
         },
         {
@@ -219,19 +415,62 @@ export const lesson123: Lesson = {
           markscheme: {
             levels: levels(6),
             principles: [
-              { kind: "skill", name: "Comparative analysis", statement: "Identify a shared function, then contrast how each work develops it." },
-              { kind: "technique", name: "Symbol", statement: "Both symbols embody fragility and the persistence of the past." },
+              {
+                kind: "skill",
+                name: "Comparative analysis",
+                statement:
+                  "Identify a shared function, then contrast how each work develops it.",
+              },
+              {
+                kind: "technique",
+                name: "Symbol",
+                statement:
+                  "Both symbols embody fragility and the persistence of the past.",
+              },
             ],
             steps: [
-              { reasoning: "Both symbols embody fragility under threat: glass animals shatter easily; 124 is 'spiteful' and haunted.", marks: 1, markCode: "AO2" },
-              { reasoning: "Both embody the persistence of the past: Laura's collection preserves a vanished gentility; 124 preserves slavery's violence.", marks: 1, markCode: "AO3" },
-              { reasoning: "Difference: Williams's symbol is a private, aesthetic object protecting one fragile person; Morrison's is a public, historical place embodying communal trauma.", marks: 1, markCode: "AO2" },
-              { reasoning: "Williams's symbol is fragile and breakable; Morrison's is malevolent and inescapable — different relations to the past.", marks: 1, markCode: "AO3" },
-              { reasoning: "The glass menagerie is escapist (Laura retreats into it); 124 is inescapable (Sethe cannot leave her history).", marks: 1, markCode: "AO4" },
-              { reasoning: "Concludes the symbols differ in scale and agency: personal sanctuary vs. historical prison.", marks: 1, markCode: "AO4" },
+              {
+                reasoning:
+                  "Both symbols embody fragility under threat: glass animals shatter easily; 124 is 'spiteful' and haunted.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Both embody the persistence of the past: Laura's collection preserves a vanished gentility; 124 preserves slavery's violence.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "Difference: Williams's symbol is a private, aesthetic object protecting one fragile person; Morrison's is a public, historical place embodying communal trauma.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "Williams's symbol is fragile and breakable; Morrison's is malevolent and inescapable — different relations to the past.",
+                marks: 1,
+                markCode: "AO3",
+              },
+              {
+                reasoning:
+                  "The glass menagerie is escapist (Laura retreats into it); 124 is inescapable (Sethe cannot leave her history).",
+                marks: 1,
+                markCode: "AO4",
+              },
+              {
+                reasoning:
+                  "Concludes the symbols differ in scale and agency: personal sanctuary vs. historical prison.",
+                marks: 1,
+                markCode: "AO4",
+              },
             ],
-            finalAnswer: "Both symbols carry trauma, but Williams's is a fragile private sanctuary while Morrison's is an inescapable historical prison.",
-            commonErrors: ["Listing similarities without developing a contrast."],
+            finalAnswer:
+              "Both symbols carry trauma, but Williams's is a fragile private sanctuary while Morrison's is an inescapable historical prison.",
+            commonErrors: [
+              "Listing similarities without developing a contrast.",
+            ],
           },
         },
       ],

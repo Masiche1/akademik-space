@@ -33,7 +33,11 @@ export const lesson82: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Life/ecosystems", statement: "Cells + cycles + ecosystems + food + interactions = all skills." },
+          {
+            name: "Life/ecosystems",
+            statement:
+              "Cells + cycles + ecosystems + food + interactions = all skills.",
+          },
         ],
         workedExample: {
           problem: "Use all life and ecosystem skills.",
@@ -47,47 +51,45 @@ export const lesson82: Lesson = {
           totalMarks: 1,
           stem: "Life/ecosystem skills include...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only cells"
-                    },
-                    {
-                              "id": "b",
-                              "text": "cells, cycles, ecosystems, food, interactions"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only ecosystems"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only cycles"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only cells",
+              },
+              {
+                id: "b",
+                text: "cells, cycles, ecosystems, food, interactions",
+              },
+              {
+                id: "c",
+                text: "only ecosystems",
+              },
+              {
+                id: "d",
+                text: "only cycles",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All skills."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All skills.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "cells, cycles, ecosystems, food, interactions",
-          "commonErrors": [
-                    "Lists one skill."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All skills.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All skills.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "cells, cycles, ecosystems, food, interactions",
+            commonErrors: ["Lists one skill."],
+          },
         },
         {
           id: "sci5-u8-review-life-ecosystems-q2",
@@ -95,46 +97,34 @@ export const lesson82: Lesson = {
           totalMarks: 1,
           stem: "Describe a cell, name a life cycle, draw a food chain, explain energy flow, and identify an interaction.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "All life/ecosystem",
-                                                  "All skills."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "All life/ecosystem",
-                                                  "All skills."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Does all skills.",
-                              "marks": 1,
-                              "markCode": "M"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Cell: nucleus/membrane; Cycle: egg->adult; Chain: grass->rabbit->fox; Energy: 10% rule; Interaction: mutualism.'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [["skill", "All life/ecosystem", "All skills."]],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [["skill", "All life/ecosystem", "All skills."]],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Does all skills.",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Cell: nucleus/membrane; Cycle: egg->adult; Chain: grass->rabbit->fox; Energy: 10% rule; Interaction: mutualism.'**",
+            ],
+          },
         },
         {
           id: "sci5-u8-review-life-ecosystems-q3",
@@ -142,287 +132,285 @@ export const lesson82: Lesson = {
           totalMarks: 1,
           stem: "Understanding life and ecosystems helps us...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only test"
-                    },
-                    {
-                              "id": "b",
-                              "text": "understand living things and their relationships"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only memorize"
-                    },
-                    {
-                              "id": "d",
-                              "text": "nothing"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only test",
+              },
+              {
+                id: "b",
+                text: "understand living things and their relationships",
+              },
+              {
+                id: "c",
+                text: "only memorize",
+              },
+              {
+                id: "d",
+                text: "nothing",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Understand life/relationships."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Understand life/relationships.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "understand living things and their relationships",
-          "commonErrors": [
-                    "Thinks it's useless."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Understand life/relationships.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Understand life/relationships.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "understand living things and their relationships",
+            commonErrors: ["Thinks it's useless."],
+          },
         },
         {
           id: "sci5-u8-review-life-ecosystems-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Cell\" mean?",
+          stem: 'What does the word "Cell" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Making food."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Basic unit."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Stages."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Community + environment."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Making food.",
+              },
+              {
+                id: "b",
+                text: "Basic unit.",
+              },
+              {
+                id: "c",
+                text: "Stages.",
+              },
+              {
+                id: "d",
+                text: "Community + environment.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Cell\" means Basic unit."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Cell\" means Basic unit.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Cell** = Basic unit.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Cell" means Basic unit.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Cell" means Basic unit.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Cell** = Basic unit.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u8-review-life-ecosystems-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Photosynthesis\" mean?",
+          stem: 'What does the word "Photosynthesis" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Stages."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Community + environment."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Who eats whom."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Making food."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Stages.",
+              },
+              {
+                id: "b",
+                text: "Community + environment.",
+              },
+              {
+                id: "c",
+                text: "Who eats whom.",
+              },
+              {
+                id: "d",
+                text: "Making food.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Photosynthesis\" means Making food."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Photosynthesis\" means Making food.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Photosynthesis** = Making food.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Photosynthesis" means Making food.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Photosynthesis" means Making food.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Photosynthesis** = Making food.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u8-review-life-ecosystems-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Life cycle\" mean?",
+          stem: 'What does the word "Life cycle" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Community + environment."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Stages."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Who eats whom."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Energy levels."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Community + environment.",
+              },
+              {
+                id: "b",
+                text: "Stages.",
+              },
+              {
+                id: "c",
+                text: "Who eats whom.",
+              },
+              {
+                id: "d",
+                text: "Energy levels.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Life cycle\" means Stages."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Life cycle\" means Stages.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Life cycle** = Stages.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Life cycle" means Stages.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Life cycle" means Stages.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Life cycle** = Stages.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u8-review-life-ecosystems-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Ecosystem\" mean?",
+          stem: 'What does the word "Ecosystem" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Who eats whom."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Energy levels."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Hunts."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Community + environment."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Who eats whom.",
+              },
+              {
+                id: "b",
+                text: "Energy levels.",
+              },
+              {
+                id: "c",
+                text: "Hunts.",
+              },
+              {
+                id: "d",
+                text: "Community + environment.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Ecosystem\" means Community + environment."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Ecosystem\" means Community + environment.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Ecosystem** = Community + environment.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Ecosystem" means Community + environment.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Ecosystem" means Community + environment.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Ecosystem** = Community + environment.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci5-u8-review-life-ecosystems-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Food chain\" mean?",
+          stem: 'What does the word "Food chain" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Energy levels."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Who eats whom."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Hunts."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Close relationship."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Energy levels.",
+              },
+              {
+                id: "b",
+                text: "Who eats whom.",
+              },
+              {
+                id: "c",
+                text: "Hunts.",
+              },
+              {
+                id: "d",
+                text: "Close relationship.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Food chain\" means Who eats whom."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Food chain\" means Who eats whom.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Food chain** = Who eats whom.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Food chain" means Who eats whom.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Food chain" means Who eats whom.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Food chain** = Who eats whom.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

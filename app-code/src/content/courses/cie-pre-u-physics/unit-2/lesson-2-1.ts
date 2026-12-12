@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  gasLawGraph,
+  gasPressureFigure,
+  graphFigure,
+  processFigure,
+  statesFigure,
+} from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "cipup-u2-lesson-2-1",
@@ -48,14 +55,49 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Gas laws and kinetic theory",
+            figure: gasLawGraph({
+              law: "boyle",
+              caption:
+                "Boyle's law ($PV$ = const at constant $T$): the $P$–$V$ curve is a rectangular hyperbola; pressure comes from molecular collisions with the walls.",
+            }),
             body: "Ideal gas equation: PV = nRT or PV = NkT where k = R/N_A = 1.38 × 10⁻²³ J/K. Pressure arises from molecular collisions with walls — P = (1/3)ρc² where c is rms speed. Temperature measures average KE: ½m⟨c²⟩ = (3/2)kT. Gas laws: Boyle's (PV const at const T), Charles's (V/T const at const P), Gay-Lussac's (P/T const at const V). Real gases deviate at high pressure/low temperature — van der Waals equation adds correction terms.",
           },
           {
             heading: "Thermodynamic processes and engines",
+            figure: processFigure(
+              [
+                {
+                  title: "Isothermal expansion",
+                  subtitle: "T constant — absorbs $Q_h$",
+                },
+                {
+                  title: "Adiabatic expansion",
+                  subtitle: "Q = 0 — cools to $T_c$",
+                },
+                {
+                  title: "Isothermal compression",
+                  subtitle: "T constant — rejects $Q_c$",
+                },
+                {
+                  title: "Adiabatic compression",
+                  subtitle: "Q = 0 — returns to start",
+                },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption:
+                  "Carnot cycle: maximum efficiency $\\eta = 1 - T_c/T_h$ depends only on the two absolute temperatures.",
+              },
+            ),
             body: "First law: ΔU = Q + W (W positive when done ON gas). Processes: isothermal (T const, ΔU = 0, Q = −W), isobaric (P const, W = PΔV), isochoric (V const, W = 0, Q = ΔU), adiabatic (Q = 0, TV^(γ−1) = const). Heat engines cycle through processes converting Q_h to work with waste heat Q_c rejected to cold reservoir. Carnot efficiency (maximum possible): η = 1 − T_c/T_h — depends only on absolute temperatures. Refrigerators reverse the cycle — work input moves heat from cold to hot.",
           },
           {
             heading: "Entropy and the second law",
+            figure: statesFigure({
+              caption:
+                "$S = k\\ln W$ — gases have far more microstates than solids, so entropy increases on melting, vaporising and free expansion.",
+            }),
             body: "Entropy S measures disorder/microstates — ΔS = Q_rev/T for reversible processes. Spontaneous processes always increase total entropy (second law). Examples: ice melting (solid→liquid increases S), gas expansion (more volume = more states), heat flow hot→cold. Entropy decreases locally only if compensated by greater increase elsewhere. Statistical interpretation: S = k ln W where W = number of microstates. Third law: perfect crystal at 0 K has S = 0.",
           },
         ],
@@ -76,6 +118,17 @@ export const lesson21: Lesson = {
         workedExample: {
           problem:
             "An engine operates between 600 K and 300 K. What is its maximum efficiency?",
+          figure: processFigure(
+            [
+              { title: "Hot reservoir", subtitle: "$T_h = 600$ K" },
+              { title: "Engine", subtitle: "work $W$ out" },
+              { title: "Cold reservoir", subtitle: "$T_c = 300$ K" },
+            ],
+            {
+              layout: "row",
+              caption: "Carnot limit: $\\eta_{max} = 1 - T_c/T_h$.",
+            },
+          ),
           solution: "η = 1 − 300/600 = 0.50 = 50%.",
         },
       },
@@ -118,6 +171,11 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A gas occupies 2.0 dm³ at 300 K and 100 kPa. Calculate its volume at 600 K and 200 kPa.",
+          figure: gasLawGraph({
+            law: "boyle",
+            caption:
+              "Combined gas law: $P_1V_1/T_1 = P_2V_2/T_2$ with $P_1 = 100$ kPa, $V_1 = 2.0$ dm³, $T_1 = 300$ K $\\rightarrow$ $P_2 = 200$ kPa, $T_2 = 600$ K.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -230,7 +288,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The gas constant per mole" },
-              { id: "b", text: "The Boltzmann constant — energy per molecule per kelvin" },
+              {
+                id: "b",
+                text: "The Boltzmann constant — energy per molecule per kelvin",
+              },
               { id: "c", text: "The Planck constant" },
               { id: "d", text: "The universal gravitational constant" },
             ],
@@ -261,9 +322,16 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A gas at constant pressure occupies 3.0 dm³ at 200 K. Calculate its volume at 500 K.",
+          figure: gasLawGraph({
+            law: "charles",
+            caption:
+              "Charles's law at constant $P$: $V \\propto T$ — $V_1 = 3.0$ dm³ at $T_1 = 200$ K, find $V_2$ at $T_2 = 500$ K.",
+          }),
           response: {
             type: "numeric",
-            parts: [{ label: "Volume", answer: 7.5, tolerance: 0.05, unit: "dm³" }],
+            parts: [
+              { label: "Volume", answer: 7.5, tolerance: 0.05, unit: "dm³" },
+            ],
           },
           markscheme: {
             principles: [
@@ -275,8 +343,7 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$V_2 = V_1 \\times T_2/T_1 = 3.0 \\times 500/200$.",
+                reasoning: "$V_2 = V_1 \\times T_2/T_1 = 3.0 \\times 500/200$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -312,8 +379,7 @@ export const lesson21: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$Q = \\Delta U - W = 150 - (-400)$.",
+                reasoning: "$Q = \\Delta U - W = 150 - (-400)$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -366,9 +432,15 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Calculate the rms speed of nitrogen molecules ($m = 4.7 \\times 10^{-26}$ kg) at 300 K. Use $\\tfrac{1}{2}mc^2 = \\tfrac{3}{2}kT$ with $k = 1.38 \\times 10^{-23}$ J/K.",
+          figure: gasPressureFigure({
+            caption:
+              "Temperature sets the mean kinetic energy: $\\tfrac{1}{2}mc^2 = \\tfrac{3}{2}kT$ at $T = 300$ K for $m = 4.7 \\times 10^{-26}$ kg.",
+          }),
           response: {
             type: "numeric",
-            parts: [{ label: "Rms speed", answer: 515, tolerance: 5, unit: "m/s" }],
+            parts: [
+              { label: "Rms speed", answer: 515, tolerance: 5, unit: "m/s" },
+            ],
           },
           markscheme: {
             principles: [
@@ -436,7 +508,8 @@ export const lesson21: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Entropy increases; the reverse would decrease entropy, which never happens spontaneously.",
+            finalAnswer:
+              "Entropy increases; the reverse would decrease entropy, which never happens spontaneously.",
           },
         },
         {
@@ -479,6 +552,17 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A heat engine absorbs 800 J from the hot reservoir and rejects 500 J to the cold reservoir. Calculate its efficiency.",
+          figure: processFigure(
+            [
+              { title: "Hot reservoir", subtitle: "$Q_h = 800$ J" },
+              { title: "Engine", subtitle: "work $W$ out" },
+              { title: "Cold reservoir", subtitle: "$Q_c = 500$ J" },
+            ],
+            {
+              layout: "row",
+              caption: "$\\eta = W/Q_h = (Q_h - Q_c)/Q_h = (800-500)/800$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "Efficiency", answer: 0.375, tolerance: 0.005 }],
@@ -493,8 +577,7 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$W = 800 - 500 = 300$ J; $\\eta = 300/800$.",
+                reasoning: "$W = 800 - 500 = 300$ J; $\\eta = 300/800$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -512,6 +595,15 @@ export const lesson21: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Describe the four processes that make up a Carnot cycle, stating what is held constant in each.",
+          figure: processFigure(
+            [
+              { title: "Isothermal expansion", subtitle: "$T = T_h$" },
+              { title: "Adiabatic expansion", subtitle: "$Q = 0$" },
+              { title: "Isothermal compression", subtitle: "$T = T_c$" },
+              { title: "Adiabatic compression", subtitle: "$Q = 0$" },
+            ],
+            { layout: "cycle", loop: true, caption: "Carnot cycle." },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -571,7 +663,8 @@ export const lesson21: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Adiabatic means no heat transfer; all energy change is via work.",
+                reasoning:
+                  "Adiabatic means no heat transfer; all energy change is via work.",
                 marks: 1,
                 markCode: "A",
               },
@@ -584,6 +677,17 @@ export const lesson21: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "A Carnot engine operates between reservoirs at 800 K and 320 K. Calculate its efficiency and the heat rejected to the cold reservoir per 1000 J absorbed.",
+          figure: processFigure(
+            [
+              { title: "Hot reservoir", subtitle: "$T_h = 800$ K" },
+              { title: "Carnot engine", subtitle: "$Q_h = 1000$ J in" },
+              { title: "Cold reservoir", subtitle: "$T_c = 320$ K" },
+            ],
+            {
+              layout: "row",
+              caption: "$\\eta = 1 - T_c/T_h$; $Q_c/Q_h = T_c/T_h$.",
+            },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -627,6 +731,18 @@ export const lesson21: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Heat of 1000 J flows spontaneously from a reservoir at 400 K to one at 300 K. Calculate the entropy change of the universe and explain the significance of the result.",
+          figure: processFigure(
+            [
+              { title: "Hot reservoir 400 K", subtitle: "loses 1000 J" },
+              { title: "Heat flow", subtitle: "spontaneous" },
+              { title: "Cold reservoir 300 K", subtitle: "gains 1000 J" },
+            ],
+            {
+              layout: "row",
+              caption:
+                "$\\Delta S = Q/T$ per reservoir: $-1000/400 + 1000/300$.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -663,6 +779,89 @@ export const lesson21: Lesson = {
               },
             ],
             finalAnswer: "≈ +0.83 J/K — universe entropy increases.",
+          },
+        },
+        {
+          id: "cipup-u2-therm-q17",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "A fixed mass of gas expands isobarically at a pressure of 150 kPa, its volume increasing from 2.0 dm³ to 5.0 dm³ as shown on the $p$–$V$ diagram. The internal energy increases by 600 J. Using $\\Delta U = Q + W$ with $W$ the work done ON the gas, calculate the heat supplied to the gas.",
+          figure: graphFigure({
+            x: [0, 6],
+            y: [0, 200],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 150],
+                  [2, 150],
+                  [5, 150],
+                  [5, 0],
+                  [2, 0],
+                  [2, 150],
+                ],
+                color: "#2563eb",
+                label: "cycle",
+              },
+              {
+                kind: "points",
+                points: [
+                  [2, 150],
+                  [5, 150],
+                ],
+                color: "#dc2626",
+                label: "expansion at $P = 150$ kPa",
+              },
+            ],
+            points: [
+              { at: [2, 150], label: "$V_1 = 2.0$" },
+              { at: [5, 150], label: "$V_2 = 5.0$" },
+              { at: [5, 75], label: "$W = -P\\Delta V$" },
+            ],
+            caption:
+              "Work done BY the gas = area of the rectangle $P\\Delta V$; work done ON the gas is negative.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "First law",
+                statement:
+                  "$\\Delta U = Q + W$; isobaric work $W_{on} = -P\\Delta V$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\Delta V = 5.0 - 2.0 = 3.0$ dm³ $= 3.0 \\times 10^{-3}$ m³.",
+                working: "\\Delta V = 3.0 \\times 10^{-3}\\ \\text{m}^3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Work done on gas $W = -P\\Delta V = -150 \\times 10^3 \\times 3.0 \\times 10^{-3} = -450$ J.",
+                working:
+                  "W = -150 \\times 10^3 \\times 3.0 \\times 10^{-3} = -450\\ \\text{J}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$Q = \\Delta U - W = 600 - (-450) = 1050$ J supplied.",
+                working: "Q = 600 + 450 = 1050\\ \\text{J}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$Q = 1050$ J supplied to the gas",
+            commonErrors: [
+              "Using $Q = \\Delta U + W$ with the wrong sign for $W$.",
+              "Forgetting to convert dm³ to m³ (factor of 1000).",
+            ],
           },
         },
       ],

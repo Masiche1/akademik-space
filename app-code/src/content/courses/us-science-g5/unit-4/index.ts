@@ -9,6 +9,7 @@ export const unit4: Unit = {
   id: "sci5-u4",
   code: "4",
   title: "Ecosystems and Interactions",
-  description: "Ecosystems, food chains/webs, energy flow, and organism interactions.",
+  description:
+    "Ecosystems, food chains/webs, energy flow, and organism interactions.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45],
 };

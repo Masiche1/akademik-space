@@ -1,4 +1,11 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  buoyancyFigure,
+  dataGraph,
+  fluidPressureFigure,
+  solarSystemFigure,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "esc11-u3-lesson-3-3",
@@ -32,10 +39,18 @@ export const lesson33: Lesson = {
           {
             heading: "Fluid pressure",
             body: "**Pressure in liquids**: P = ρgh — increases with depth (density × gravity × depth). Acts equally in all directions at a point. Deeper = more pressure — why dams thicker at bottom, why ears 'pop' diving.\n\n**Atmospheric pressure**: ~101 kPa at sea level — air weight pressing down. Decreases with altitude (less air above). Measured with barometer (mercury column ~760 mm). **Pascal's principle**: pressure applied to enclosed fluid transmitted equally — hydraulic systems multiply force (car brakes, lifts, cranes).",
+            figure: fluidPressureFigure({
+              caption:
+                "Pressure in a liquid increases with depth h: $P = \\rho gh$.",
+            }),
           },
           {
             heading: "Density and flotation",
             body: "**Density** = mass ÷ volume (kg/m³). Object floats if density < fluid; sinks if >; neutral if =. **Buoyancy** (Archimedes): upthrust = weight of displaced fluid — explains floating, swimming, hot-air balloons.\n\n**Applications**: ships (steel hulls with air pockets reduce average density), submarines (ballast tanks change density), hydrometers (measure liquid density), life jackets (low-density foam increases buoyancy).",
+            figure: buoyancyFigure({
+              caption:
+                "An object floats when the upthrust equals its weight.",
+            }),
           },
         ],
         keyFormulas: [
@@ -52,6 +67,19 @@ export const lesson33: Lesson = {
         workedExample: {
           problem: "Calculate pressure at 10 m depth in water (ρ=1000, g=10).",
           solution: "P = 1000 × 10 × 10 = 100,000 Pa = 100 kPa.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Density $\\rho$", "1000 kg/m³"],
+              ["Gravity $g$", "10 N/kg"],
+              ["Depth $h$", "10 m"],
+              ["Pressure", "$P = \\rho gh = 100\\,000$ Pa"],
+            ],
+            {
+              title: "Hydrostatic pressure",
+              caption: "Substitute depth, density and g into $P=\\rho gh$.",
+            },
+          ),
         },
       },
       questions: [
@@ -243,10 +271,29 @@ export const lesson33: Lesson = {
           {
             heading: "Braking and friction",
             body: "**Braking distance** = thinking distance + braking distance. Thinking = reaction time × speed; braking = speed² ÷ (2 × friction × g) — doubles with speed. **Friction** converts KE to heat — brake pads/discs, tyres.\n\n**Stopping factors**: speed (dominant), road surface (wet/ice reduces friction), tyres (tread, pressure), brakes (condition), vehicle mass. ABS prevents wheel lock → maintains steering control. **Air resistance** increases with speed² — significant at high speeds.",
+            figure: dataGraph(
+              [
+                [0, 0],
+                [10, 8],
+                [20, 32],
+                [30, 72],
+              ],
+              {
+                x: [-2, 32],
+                y: [-5, 80],
+                label: "braking distance (m)",
+                caption:
+                  "Braking distance rises much faster than speed because kinetic energy depends on speed squared.",
+              },
+            ),
           },
           {
             heading: "Circular motion and orbits",
             body: "**Circular motion**: needs centripetal force toward centre — gravity (orbits), tension (string), friction (car turning). Without it → object moves straight (tangent). Faster = more force needed.\n\n**Satellites**: orbit when velocity balances gravity — too slow falls, too fast escapes. Geostationary satellites stay over same point (weather, comms). **Gravitational field strength** g ≈ 9.8-10 N/kg varies with planet mass/distance. Weight = mg varies; mass constant.",
+            figure: solarSystemFigure({
+              caption:
+                "Gravity supplies the centripetal force that keeps satellites in orbit.",
+            }),
           },
         ],
         keyFormulas: [
@@ -262,6 +309,22 @@ export const lesson33: Lesson = {
         workedExample: {
           problem:
             "Why does braking distance increase dramatically with speed?",
+          figure: dataGraph(
+            [
+              [0, 0],
+              [10, 8],
+              [20, 32],
+              [30, 72],
+              [40, 128],
+            ],
+            {
+              x: [0, 42],
+              y: [0, 140],
+              label: "braking distance (m) vs speed (km/h)",
+              caption:
+                "Braking distance grows with the square of speed — doubling speed roughly quadruples it.",
+            },
+          ),
           solution:
             "KE ∝ v² — double speed = 4× energy to dissipate = much longer braking.",
         },
@@ -440,6 +503,67 @@ export const lesson33: Lesson = {
               "No gravity-velocity balance.",
               "Faster = tighter orbit assumed.",
             ],
+          },
+        },
+        {
+          id: "esc11-u3-forces-context-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The graph shows how braking distance varies with speed for a car on a dry road. Using the graph, state the braking distance at 20 km/h and explain why the braking distance at 40 km/h is much more than twice the value at 20 km/h.",
+          figure: dataGraph(
+            [
+              [0, 0],
+              [10, 8],
+              [20, 32],
+              [30, 72],
+              [40, 128],
+            ],
+            {
+              x: [0, 42],
+              y: [0, 140],
+              label: "braking distance (m)",
+              caption:
+                "Braking distance against speed — the curve rises faster than a straight line.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Kinetic energy",
+                statement:
+                  "Kinetic energy $= \\frac{1}{2}mv^2$ — the energy to be dissipated grows with the square of speed.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the graph: at 20 km/h the braking distance is about 32 m.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning:
+                  "Kinetic energy depends on speed squared, so doubling the speed quadruples the energy that must be dissipated by friction.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning:
+                  "At 40 km/h the braking distance is about 128 m — four times the 20 km/h value, not twice.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "About 32 m at 20 km/h; at 40 km/h it is about 128 m because braking distance is proportional to speed squared.",
+            commonErrors: [
+              "Assuming braking distance doubles when speed doubles.",
+              "Reading the graph inaccurately (accept 30–35 m at 20 km/h).",
+            ],
+            examinerNote:
+              "AO1 for the graph reading (accept 30–35 m). AO2 for the $v^2$ link. AO2 for ~128 m or 'four times'.",
           },
         },
       ],

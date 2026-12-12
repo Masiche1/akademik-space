@@ -360,7 +360,10 @@ export const lesson61: Lesson = {
             choices: [
               { id: "a", text: "Small independent bloggers" },
               { id: "b", text: "National governments" },
-              { id: "c", text: "Large technology companies like Google and Meta" },
+              {
+                id: "c",
+                text: "Large technology companies like Google and Meta",
+              },
               { id: "d", text: "Print newspaper conglomerates" },
             ],
             correctChoiceId: "c",
@@ -591,7 +594,8 @@ export const lesson61: Lesson = {
             ],
             steps: [
               {
-                reasoning: "User-generated content bypasses traditional gatekeepers.",
+                reasoning:
+                  "User-generated content bypasses traditional gatekeepers.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -988,8 +992,7 @@ export const lesson61: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(b)** What issues the public thinks are important",
+            finalAnswer: "**(b)** What issues the public thinks are important",
             commonErrors: ["Claiming media dictates opinions."],
           },
         },
@@ -1035,7 +1038,10 @@ export const lesson61: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A constraint on commercial and political pressures" },
+              {
+                id: "a",
+                text: "A constraint on commercial and political pressures",
+              },
               { id: "b", text: "A guarantee of objectivity" },
               { id: "c", text: "A reason to ignore accuracy" },
               { id: "d", text: "A source of advertising revenue" },

@@ -309,6 +309,55 @@ export const exam35: Lesson = {
             finalAnswer: "10",
           },
         },
+        {
+          id: "edpm4-u3-x5-q10",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a rectangle with two side lengths labelled. What is the perimeter of the rectangle?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1, 5] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [1, 0.5],
+                  [7, 0.5],
+                  [7, 3.5],
+                  [1, 3.5],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [4, 0], text: "6 cm", anchor: "middle" },
+              { t: "label", at: [7.6, 2], text: "4 cm", anchor: "middle" },
+            ],
+            caption: "A rectangle has two pairs of equal sides.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Perimeter", answer: 20, unit: "cm" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Perimeter",
+                statement: "2 × (6 + 4) = 20 cm.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add all four sides: 6 + 4 + 6 + 4 = 20.",
+                working: "20 cm",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 20 cm.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "20 cm",
+            commonErrors: ["Answering 10 — adding only one of each side."],
+          },
+        },
       ],
     },
   ],

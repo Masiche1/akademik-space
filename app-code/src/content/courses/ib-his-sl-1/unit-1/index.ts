@@ -8,6 +8,7 @@ export const unit1: Unit = {
   id: "his-u1",
   code: "1",
   title: "Early Societies to World War I",
-  description: "Explore the achievements of early American and European civilisations, the revolutions and nation-building of the 18th–19th centuries, and the imperial rivalries that produced World War I.",
+  description:
+    "Explore the achievements of early American and European civilisations, the revolutions and nation-building of the 18th–19th centuries, and the imperial rivalries that produced World War I.",
   lessons: [lesson11, lesson12, lesson13, lesson14],
 };

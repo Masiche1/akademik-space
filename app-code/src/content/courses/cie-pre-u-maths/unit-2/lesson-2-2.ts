@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure, sectorFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson22: Lesson = {
   id: "cipum-u2-lesson-2-2",
@@ -37,10 +38,48 @@ export const lesson22: Lesson = {
         sections: [
           {
             heading: "Radians",
+            figure: sectorFigure(5, 45, {
+              caption:
+                "Radian form: $\\theta=\\frac{\\pi}{4}$ rad, $s=r\\theta$, $A=\\frac12r^2\\theta$.",
+            }),
             body: "At Pre-U, all angle work is in radians: $180^\\circ = \\pi$ rad. Arc length $s = r\\theta$, sector area $A = \\frac{1}{2}r^2\\theta$, and the small-angle approximations $\\sin\\theta \\approx \\tan\\theta \\approx \\theta$ apply for small $\\theta$.",
           },
           {
             heading: "Trig equations",
+            figure: graphFigure({
+              x: [0, 6.4],
+              y: [-1.5, 1.5],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0],
+                    [1.5, 1],
+                    [3.1, 0],
+                    [4.6, -1],
+                    [6.2, 0],
+                  ],
+                  label: "$y=\\sin\\theta$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, 0.5],
+                    [6.4, 0.5],
+                  ],
+                  label: "$y=\\frac12$",
+                  dashed: true,
+                },
+              ],
+              points: [
+                { at: [0.52, 0.5], label: "$\\frac{\\pi}{6}$" },
+                { at: [2.62, 0.5], label: "$\\frac{5\\pi}{6}$" },
+              ],
+              caption:
+                "$\\sin\\theta=\\frac12$ has two solutions in $[0,2\\pi)$.",
+            }),
             body: "Solve by isolating the trig function then finding all angles in $[0, 2\\pi)$ satisfying it — not just the principal value. For $\\sin\\theta = k$, solutions are $\\theta = \\arcsin k$ and $\\pi - \\arcsin k$ in $[0, 2\\pi)$. Check the domain carefully.",
           },
         ],
@@ -56,9 +95,125 @@ export const lesson22: Lesson = {
           problem: "Solve $2\\sin\\theta = 1$ for $0 \\leq \\theta < 2\\pi$.",
           solution:
             "$\\sin\\theta = \\frac{1}{2}$; $\\theta = \\frac{\\pi}{6}$ or $\\frac{5\\pi}{6}$.",
+          figure: graphFigure({
+            x: [0, 6.4],
+            y: [-1.5, 1.5],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [1.5, 1],
+                  [3.1, 0],
+                  [4.6, -1],
+                  [6.2, 0],
+                ],
+                label: "$y=\\sin\\theta$",
+              },
+            ],
+            points: [
+              { at: [0.52, 0.5], label: "$\\frac{\\pi}{6}$" },
+              { at: [2.62, 0.5], label: "$\\frac{5\\pi}{6}$" },
+            ],
+            caption: "Both solutions in $[0,2\\pi)$.",
+          }),
         },
       },
       questions: [
+        {
+          id: "cipum-u2-tr-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "A sector of a circle has radius $6$ cm and angle $\\frac{\\pi}{3}$ rad. Find the arc length.",
+          figure: sectorFigure(6, 60, {
+            caption: "$\\theta=\\frac{\\pi}{3}$ rad $=60°$; $s=r\\theta$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Arc length $s$", answer: 6.28, tolerance: 0.01 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Arc length",
+                statement: "$s=r\\theta$ (radians).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$s=6\\times\\frac{\\pi}{3}=2\\pi\\approx6.28$ cm.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: $2\\pi$ cm.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$2\\pi$ cm",
+          },
+        },
+        {
+          id: "cipum-u2-tr-q18",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "Solve $\\cos\\theta = -\\frac{1}{2}$ for $0 \\le \\theta < 2\\pi$, giving answers in radians.",
+          figure: graphFigure({
+            x: [0, 6.4],
+            y: [-1.5, 1.5],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 1],
+                  [1.6, 0],
+                  [3.1, -1],
+                  [4.7, 0],
+                  [6.2, 1],
+                ],
+                label: "$y=\\cos\\theta$",
+              },
+            ],
+            points: [
+              { at: [2.09, -0.5], label: "$\\frac{2\\pi}{3}$" },
+              { at: [4.19, -0.5], label: "$\\frac{4\\pi}{3}$" },
+            ],
+            caption:
+              "$\\cos\\theta=-\\frac12$ in the second and third quadrants.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Trig equation",
+                statement: "Find all angles in the interval.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Principal value $\\frac{\\pi}{3}$; cosine negative in QII and QIII.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\theta=\\pi-\\frac{\\pi}{3}=\\frac{2\\pi}{3}$ and $\\pi+\\frac{\\pi}{3}=\\frac{4\\pi}{3}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: $\\frac{2\\pi}{3}, \\frac{4\\pi}{3}$.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\frac{2\\pi}{3}, \\frac{4\\pi}{3}$",
+          },
+        },
         {
           id: "cipum-u2-tr-q1",
           difficulty: "foundation",
@@ -210,7 +365,8 @@ export const lesson22: Lesson = {
               {
                 kind: "law",
                 name: "Sector area",
-                statement: "$A = \\frac{1}{2}r^2\\theta$ with $\\theta$ in radians.",
+                statement:
+                  "$A = \\frac{1}{2}r^2\\theta$ with $\\theta$ in radians.",
               },
             ],
             steps: [
@@ -266,7 +422,8 @@ export const lesson22: Lesson = {
               {
                 kind: "technique",
                 name: "Trig equations",
-                statement: "Find all angles in the interval, not just the principal value.",
+                statement:
+                  "Find all angles in the interval, not just the principal value.",
               },
             ],
             steps: [
@@ -299,7 +456,10 @@ export const lesson22: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "$\\theta = \\frac{\\pi}{2}, \\frac{3\\pi}{2}$" },
+              {
+                id: "a",
+                text: "$\\theta = \\frac{\\pi}{2}, \\frac{3\\pi}{2}$",
+              },
               { id: "b", text: "No solutions" },
               { id: "c", text: "$\\theta = 0, \\pi$" },
               { id: "d", text: "$\\theta = \\frac{\\pi}{2}$ only" },
@@ -344,7 +504,8 @@ export const lesson22: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\theta = \\arctan 1 = \\frac{\\pi}{4}$; next solution $+\\pi$ is outside the interval.",
+                reasoning:
+                  "$\\theta = \\arctan 1 = \\frac{\\pi}{4}$; next solution $+\\pi$ is outside the interval.",
                 marks: 1,
                 markCode: "M",
               },
@@ -368,7 +529,8 @@ export const lesson22: Lesson = {
               {
                 kind: "technique",
                 name: "Composite angle",
-                statement: "Solve for $2\\theta$ over the doubled interval, then halve.",
+                statement:
+                  "Solve for $2\\theta$ over the doubled interval, then halve.",
               },
             ],
             steps: [
@@ -425,7 +587,8 @@ export const lesson22: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$150^\\circ = \\frac{150}{180}\\pi = \\frac{5\\pi}{6}$.",
+                reasoning:
+                  "$150^\\circ = \\frac{150}{180}\\pi = \\frac{5\\pi}{6}$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -502,8 +665,7 @@ export const lesson22: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "$\\theta \\approx 3.6652, 5.7596$ rad.",
+                reasoning: "$\\theta \\approx 3.6652, 5.7596$ rad.",
                 marks: 1,
                 markCode: "A",
               },
@@ -569,7 +731,8 @@ export const lesson22: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$\\theta = \\frac{24}{18} = \\frac{4}{3} \\approx 1.333$ rad.",
+                reasoning:
+                  "$\\theta = \\frac{24}{18} = \\frac{4}{3} \\approx 1.333$ rad.",
                 marks: 1,
                 markCode: "A",
               },
@@ -588,7 +751,8 @@ export const lesson22: Lesson = {
               {
                 kind: "technique",
                 name: "Quadratic in trig function",
-                statement: "Treat $\\sin\\theta$ as the variable, solve, then solve each trig equation.",
+                statement:
+                  "Treat $\\sin\\theta$ as the variable, solve, then solve each trig equation.",
               },
             ],
             steps: [

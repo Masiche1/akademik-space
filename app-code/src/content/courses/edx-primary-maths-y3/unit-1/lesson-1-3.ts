@@ -43,6 +43,71 @@ export const lesson13: Lesson = {
           {
             heading: "Counting up method",
             body: "To find 634 − 217, count up from 217 to 634: 217 → 220 (+3), 220 → 300 (+80), 300 → 634 (+334). Total: 3 + 80 + 334 = 417. Counting up through friendly numbers is often quicker than borrowing.",
+            figure: {
+              kind: "geometry",
+              view: { x: [200, 660], y: [-2, 4] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [210, 0],
+                    [650, 0],
+                  ],
+                },
+                { t: "label", at: [210, 0], text: "210", offset: [0, -0.8] },
+                { t: "label", at: [310, 0], text: "310", offset: [0, -0.8] },
+                { t: "label", at: [410, 0], text: "410", offset: [0, -0.8] },
+                { t: "label", at: [510, 0], text: "510", offset: [0, -0.8] },
+                { t: "label", at: [610, 0], text: "610", offset: [0, -0.8] },
+                {
+                  t: "point",
+                  at: [217, 0],
+                  label: "217",
+                  labelOffset: [0, -0.9],
+                },
+                { t: "point", at: [220, 0] },
+                {
+                  t: "point",
+                  at: [300, 0],
+                  label: "300",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [634, 0],
+                  label: "634",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [217, 0.5],
+                    [218.5, 1.6],
+                    [220, 0.5],
+                  ],
+                  label: "+3",
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [220, 0.5],
+                    [260, 2.6],
+                    [300, 0.5],
+                  ],
+                  label: "+80",
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [300, 0.5],
+                    [467, 2.6],
+                    [634, 0.5],
+                  ],
+                  label: "+334",
+                },
+              ],
+              caption: "$634 - 217 = 3 + 80 + 334 = 417$.",
+            },
           },
           {
             heading: "Checking with addition",
@@ -63,6 +128,59 @@ export const lesson13: Lesson = {
           problem: "Work out 542 − 268.",
           solution:
             "Count up: 268 → 300 is 32, 300 → 542 is 242. Total: 32 + 242 = 274. Check: 274 + 268 = 542.",
+          figure: {
+            kind: "geometry",
+            view: { x: [250, 570], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [260, 0],
+                  [560, 0],
+                ],
+              },
+              { t: "label", at: [260, 0], text: "260", offset: [0, -0.8] },
+              { t: "label", at: [360, 0], text: "360", offset: [0, -0.8] },
+              { t: "label", at: [460, 0], text: "460", offset: [0, -0.8] },
+              { t: "label", at: [560, 0], text: "560", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [268, 0],
+                label: "268",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [300, 0],
+                label: "300",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [542, 0],
+                label: "542",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [268, 0.5],
+                  [284, 1.4],
+                  [300, 0.5],
+                ],
+                label: "+32",
+              },
+              {
+                t: "curve",
+                points: [
+                  [300, 0.5],
+                  [421, 2.4],
+                  [542, 0.5],
+                ],
+                label: "+242",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -258,6 +376,88 @@ export const lesson13: Lesson = {
             ],
           },
         },
+        {
+          id: "edpm3-u1-sub-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows counting up from 145 to 380, passing through 200. What is $380 - 145$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [130, 400], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [140, 0],
+                  [390, 0],
+                ],
+              },
+              { t: "label", at: [140, 0], text: "140", offset: [0, -0.8] },
+              { t: "label", at: [240, 0], text: "240", offset: [0, -0.8] },
+              { t: "label", at: [340, 0], text: "340", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [145, 0],
+                label: "145",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [200, 0],
+                label: "200",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [380, 0],
+                label: "380",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [145, 0.5],
+                  [172, 1.4],
+                  [200, 0.5],
+                ],
+                label: "+55",
+              },
+              {
+                t: "curve",
+                points: [
+                  [200, 0.5],
+                  [290, 2.4],
+                  [380, 0.5],
+                ],
+                label: "+180",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "380 - 145", answer: 235, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Count up",
+                statement: "380 − 145 = 55 + 180 = 235.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the jumps on the number line: 55 + 180.",
+                working: "55 + 180 = 235",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 235.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "235",
+            commonErrors: ["Subtracting 380 − 200 = 180 and stopping there."],
+          },
+        },
       ],
     },
     {
@@ -270,6 +470,19 @@ export const lesson13: Lesson = {
           {
             heading: "Subtraction with borrowing across places",
             body: "When multiple borrows are needed, work carefully. 503 − 178: can't do 3 − 8, borrow from tens — but tens is 0, so borrow from hundreds: 503 = 400 + 90 + 13. Then 13 − 8 = 5, 90 − 70 = 20, 400 − 100 = 300. Total: 300 + 20 + 5 = 325.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Borrowing in 503",
+                  columns: ["", "Hundreds", "Tens", "Ones"],
+                  rows: [
+                    ["503 as written", "5", "0", "3"],
+                    ["After borrowing", "4", "9", "13"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Subtraction near 1000",
@@ -294,6 +507,60 @@ export const lesson13: Lesson = {
           problem: "Work out 1000 − 347.",
           solution:
             "Count up: 347 → 400 is 53, 400 → 1000 is 600. Total: 53 + 600 = 653. Check: 653 + 347 = 1000.",
+          figure: {
+            kind: "geometry",
+            view: { x: [330, 1020], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [340, 0],
+                  [1010, 0],
+                ],
+              },
+              { t: "label", at: [340, 0], text: "340", offset: [0, -0.8] },
+              { t: "label", at: [500, 0], text: "500", offset: [0, -0.8] },
+              { t: "label", at: [700, 0], text: "700", offset: [0, -0.8] },
+              { t: "label", at: [900, 0], text: "900", offset: [0, -0.8] },
+              { t: "label", at: [1010, 0], text: "1010", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [347, 0],
+                label: "347",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [400, 0],
+                label: "400",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [1000, 0],
+                label: "1000",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [347, 0.5],
+                  [373, 1.4],
+                  [400, 0.5],
+                ],
+                label: "+53",
+              },
+              {
+                t: "curve",
+                points: [
+                  [400, 0.5],
+                  [700, 2.4],
+                  [1000, 0.5],
+                ],
+                label: "+600",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -482,6 +749,91 @@ export const lesson13: Lesson = {
             finalAnswer: "322; 72; 356 more packed",
             commonErrors: [
               "Using post-250 numbers for part (c) — it says 'before'.",
+            ],
+          },
+        },
+        {
+          id: "edpm3-u1-sm-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The number line shows counting up from 678 to 1005, passing through 700. What is $1005 - 678$?",
+          figure: {
+            kind: "geometry",
+            view: { x: [660, 1030], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [670, 0],
+                  [1020, 0],
+                ],
+              },
+              { t: "label", at: [670, 0], text: "670", offset: [0, -0.8] },
+              { t: "label", at: [770, 0], text: "770", offset: [0, -0.8] },
+              { t: "label", at: [870, 0], text: "870", offset: [0, -0.8] },
+              { t: "label", at: [970, 0], text: "970", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [678, 0],
+                label: "678",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [700, 0],
+                label: "700",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [1005, 0],
+                label: "1005",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [678, 0.5],
+                  [689, 1.4],
+                  [700, 0.5],
+                ],
+                label: "+22",
+              },
+              {
+                t: "curve",
+                points: [
+                  [700, 0.5],
+                  [852, 2.4],
+                  [1005, 0.5],
+                ],
+                label: "+305",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "1005 - 678", answer: 327, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Count up",
+                statement: "1005 − 678 = 22 + 305 = 327.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the jumps on the number line: 22 + 305.",
+                working: "22 + 305 = 327",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 327.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "327",
+            commonErrors: [
+              "Adding 678 + 305 = 983 and stopping — that is only part of the count up.",
             ],
           },
         },

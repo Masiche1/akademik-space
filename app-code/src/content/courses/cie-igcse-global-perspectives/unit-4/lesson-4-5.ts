@@ -451,7 +451,11 @@ export const lesson45: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Surveys measure prevalence across a sample.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Surveys measure prevalence across a sample.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Survey/questionnaire",
             commonErrors: ["Choosing interviews for a breadth question."],
@@ -481,8 +485,16 @@ export const lesson45: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Option A presumes the respondent agrees.", marks: 1, markCode: "M" },
-              { reasoning: "Correct option identified.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Option A presumes the respondent agrees.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct option identified.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** 'Don't you agree that X is harmful?'",
             commonErrors: ["Missing the presupposition in option A."],
@@ -562,7 +574,8 @@ export const lesson45: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "e.g. valid but unreliable: honest answers vary by day.",
+                reasoning:
+                  "e.g. valid but unreliable: honest answers vary by day.",
                 marks: 1,
                 markCode: "A",
               },
@@ -588,12 +601,14 @@ export const lesson45: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Surveys for breadth: how many farmers, which varieties.",
+                reasoning:
+                  "Surveys for breadth: how many farmers, which varieties.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Interviews for depth: motivations, barriers, context.",
+                reasoning:
+                  "Interviews for depth: motivations, barriers, context.",
                 marks: 1,
                 markCode: "M",
               },
@@ -603,14 +618,17 @@ export const lesson45: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Triangulation: cross-check findings across methods.",
+                reasoning:
+                  "Triangulation: cross-check findings across methods.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Survey for prevalence + interviews for motivations + triangulation to verify — matching methods to a 'why' question.",
-            commonErrors: ["Using only one method for a complex 'why' question."],
+            commonErrors: [
+              "Using only one method for a complex 'why' question.",
+            ],
           },
         },
       ],
@@ -1040,7 +1058,11 @@ export const lesson45: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Consent requires knowledge and voluntariness.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Consent requires knowledge and voluntariness.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Know purpose and freely agree",
             commonErrors: ["Confusing consent with payment."],
@@ -1057,7 +1079,8 @@ export const lesson45: Lesson = {
               {
                 kind: "principle",
                 name: "Vulnerable groups",
-                statement: "No harm takes priority for vulnerable participants.",
+                statement:
+                  "No harm takes priority for vulnerable participants.",
               },
             ],
             steps: [
@@ -1067,14 +1090,17 @@ export const lesson45: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Trauma from conflict means questions must avoid re-traumatisation.",
+                reasoning:
+                  "Trauma from conflict means questions must avoid re-traumatisation.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Vulnerability plus trauma risk — requires safeguarding, consent via guardians, and non-distressing methods.",
-            commonErrors: ["Treating all participants as equally able to consent."],
+            commonErrors: [
+              "Treating all participants as equally able to consent.",
+            ],
           },
         },
         {
@@ -1108,7 +1134,9 @@ export const lesson45: Lesson = {
           stem: "A project lists 6 ethical principles but the methodology section addresses only 4. What percentage are addressed?",
           response: {
             type: "numeric",
-            parts: [{ label: "Percentage addressed", answer: 66.7, tolerance: 0.1 }],
+            parts: [
+              { label: "Percentage addressed", answer: 66.7, tolerance: 0.1 },
+            ],
           },
           markscheme: {
             principles: [
@@ -1141,7 +1169,8 @@ export const lesson45: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Avoids putting vulnerable people through distressing questions.",
+                reasoning:
+                  "Avoids putting vulnerable people through distressing questions.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1151,7 +1180,8 @@ export const lesson45: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Trade-off: less control over data quality/relevance.",
+                reasoning:
+                  "Trade-off: less control over data quality/relevance.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1182,7 +1212,8 @@ export const lesson45: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Analysis: explains WHY — e.g. correlation with year group, comparison with secondary data.",
+                reasoning:
+                  "Analysis: explains WHY — e.g. correlation with year group, comparison with secondary data.",
                 marks: 1,
                 markCode: "M",
               },

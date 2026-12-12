@@ -8,6 +8,7 @@ export const unit3: Unit = {
   id: "satp-u3",
   code: "3",
   title: "Practice and Improvement",
-  description: "Study methods, error analysis, and continuous improvement strategies.",
+  description:
+    "Study methods, error analysis, and continuous improvement strategies.",
   lessons: [lesson31, lesson32, lesson33, lesson34],
 };

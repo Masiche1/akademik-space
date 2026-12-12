@@ -63,6 +63,21 @@ export const lesson73: Lesson = {
           problem:
             "In a table: 8 males own dogs, 12 females own dogs, total 30 students. What percent of dog owners are female?",
           solution: "Female dogs / total dogs = 12 / 20 = 60%.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pet ownership by gender",
+                columns: ["Gender \\ Pet", "Dog", "Cat", "None", "Total"],
+                rows: [
+                  ["Male", "8", "4", "3", "15"],
+                  ["Female", "12", "2", "1", "15"],
+                  ["Total", "20", "6", "4", "30"],
+                ],
+              },
+            ],
+            caption: "Dog owners: $8$ male and $12$ female.",
+          },
         },
       },
       questions: [
@@ -268,6 +283,114 @@ export const lesson73: Lesson = {
             commonErrors: ["Using wrong denominator."],
           },
         },
+        {
+          id: "m8-u7-two-way-tables-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "According to the table, what percent of female students own dogs?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pet ownership by gender",
+                columns: ["Gender \\ Pet", "Dog", "Cat", "None", "Total"],
+                rows: [
+                  ["Male", "8", "4", "3", "15"],
+                  ["Female", "12", "2", "1", "15"],
+                  ["Total", "20", "6", "4", "30"],
+                ],
+              },
+            ],
+            caption: "Conditional frequency uses the group total as denominator.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Percent", answer: 80 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conditional frequency",
+                statement: "$\\frac{\\text{cell}}{\\text{group total}} \\times 100\\%$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Female dog owners $= 12$ out of $15$ females: $\\frac{12}{15} = 0.8 = 80\\%$.",
+                working: "\\frac{12}{15} = 80\\%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "80",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$80\\%$",
+            commonErrors: ["Using the dog-owner total ($20$) instead of the female total."],
+          },
+        },
+        {
+          id: "m8-u7-two-way-tables-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "According to the table, which group is more likely to own a dog?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Pet ownership by gender",
+                columns: ["Gender \\ Pet", "Dog", "Cat", "None", "Total"],
+                rows: [
+                  ["Male", "8", "4", "3", "15"],
+                  ["Female", "12", "2", "1", "15"],
+                  ["Total", "20", "6", "4", "30"],
+                ],
+              },
+            ],
+            caption: "Compare within each group.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Males" },
+              { id: "b", text: "Females" },
+              { id: "c", text: "Both equally" },
+              { id: "d", text: "Cannot determine" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conditional frequency",
+                statement: "Compare $\\frac{\\text{cell}}{\\text{group total}}$ across groups.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Females: $\\frac{12}{15} = 80\\%$; males: $\\frac{8}{15} \\approx 53\\%$. Females have a higher rate.",
+                evidence: "females",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the group.",
+                evidence: "females",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Females",
+            commonErrors: ["Comparing raw counts ($12$ vs $8$) without normalizing — though here the conclusion is the same, the method matters."],
+          },
+        },
       ],
     },
     {
@@ -303,6 +426,22 @@ export const lesson73: Lesson = {
             "If 8/20 females and 4/20 males own dogs, is there an association?",
           solution:
             "Females: 40%, males: 20% → different → association exists.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Dog ownership survey",
+                columns: ["Gender", "Own dogs", "Don't own", "Total"],
+                rows: [
+                  ["Females", "8", "12", "20"],
+                  ["Males", "4", "16", "20"],
+                  ["Total", "12", "28", "40"],
+                ],
+              },
+            ],
+            caption:
+              "Conditional frequencies: females $\\frac{8}{20} = 40\\%$, males $\\frac{4}{20} = 20\\%$.",
+          },
         },
       },
       questions: [
@@ -514,6 +653,110 @@ export const lesson73: Lesson = {
             commonErrors: ["In (c), not recognizing equal frequencies."],
           },
         },
+        {
+          id: "m8-u7-relative-frequency-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "According to the table, what is the relative frequency of students who own dogs (as a decimal)?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Dog ownership survey",
+                columns: ["Gender", "Own dogs", "Don't own", "Total"],
+                rows: [
+                  ["Females", "8", "12", "20"],
+                  ["Males", "4", "16", "20"],
+                  ["Total", "12", "28", "40"],
+                ],
+              },
+            ],
+            caption: "Relative frequency = joint frequency / grand total.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Relative frequency", answer: 0.3 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Relative frequency",
+                statement: "$\\frac{\\text{joint frequency}}{\\text{grand total}}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Dog owners total $12$ out of $40$ students: $\\frac{12}{40} = 0.3$.",
+                working: "\\frac{12}{40} = 0.3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "0.3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$0.3$ (or $30\\%$)",
+            commonErrors: ["Dividing by a group total instead of the grand total."],
+          },
+        },
+        {
+          id: "m8-u7-relative-frequency-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "According to the table, is there an association between gender and dog ownership? Explain using conditional frequencies.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Dog ownership survey",
+                columns: ["Gender", "Own dogs", "Don't own", "Total"],
+                rows: [
+                  ["Females", "8", "12", "20"],
+                  ["Males", "4", "16", "20"],
+                  ["Total", "12", "28", "40"],
+                ],
+              },
+            ],
+            caption: "Compare percentages within each gender.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Association",
+                statement: "Conditional frequencies differ between groups.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Females: $\\frac{8}{20} = 40\\%$ own dogs.",
+                evidence: "40%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Males: $\\frac{4}{20} = 20\\%$ own dogs.",
+                evidence: "20%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$40\\% \\ne 20\\%$, so an association exists.",
+                evidence: "yes",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "Yes — $40\\%$ of females vs $20\\%$ of males own dogs",
+            commonErrors: ["Comparing joint counts $8$ vs $4$ without using group totals."],
+          },
+        },
       ],
     },
     {
@@ -545,6 +788,21 @@ export const lesson73: Lesson = {
             "A survey shows 70% of seniors prefer online classes vs 40% of freshmen. What does this mean?",
           solution:
             "Association between grade level and preference; seniors more likely to prefer online.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Class format preference",
+                columns: ["Grade", "Online", "In-person", "Total"],
+                rows: [
+                  ["Seniors", "70", "30", "100"],
+                  ["Freshmen", "40", "60", "100"],
+                  ["Total", "110", "90", "200"],
+                ],
+              },
+            ],
+            caption: "$70\\%$ of seniors vs $40\\%$ of freshmen prefer online.",
+          },
         },
       },
       questions: [
@@ -740,6 +998,111 @@ export const lesson73: Lesson = {
             ],
             finalAnswer: "(a) Yes (b) Group A (c) No (d) Age example",
             commonErrors: ["Assuming association implies causation."],
+          },
+        },
+        {
+          id: "m8-u7-bivariate-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "According to the table, what percent of freshmen prefer online learning?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Class format preference",
+                columns: ["Grade", "Online", "In-person", "Total"],
+                rows: [
+                  ["Seniors", "70", "30", "100"],
+                  ["Freshmen", "40", "60", "100"],
+                  ["Total", "110", "90", "200"],
+                ],
+              },
+            ],
+            caption: "Use the freshmen row total as the denominator.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Percent", answer: 40 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conditional frequency",
+                statement: "$\\frac{\\text{cell}}{\\text{group total}} \\times 100\\%$",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Freshmen preferring online $= 40$ out of $100$: $\\frac{40}{100} = 40\\%$.",
+                working: "\\frac{40}{100} = 40\\%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "40",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$40\\%$",
+            commonErrors: ["Using the online column total ($110$) as denominator."],
+          },
+        },
+        {
+          id: "m8-u7-bivariate-applications-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "According to the table, which group prefers in-person learning more, and by how many percentage points?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Class format preference",
+                columns: ["Grade", "Online", "In-person", "Total"],
+                rows: [
+                  ["Seniors", "70", "30", "100"],
+                  ["Freshmen", "40", "60", "100"],
+                  ["Total", "110", "90", "200"],
+                ],
+              },
+            ],
+            caption: "In-person: seniors $30\\%$, freshmen $60\\%$.",
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conditional frequency",
+                statement: "Compare percentages within each group.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Seniors in-person: $\\frac{30}{100} = 30\\%$; freshmen: $\\frac{60}{100} = 60\\%$.",
+                evidence: "30%, 60%",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Freshmen prefer in-person more.",
+                evidence: "freshmen",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Difference: $60\\% - 30\\% = 30$ percentage points.",
+                evidence: "30",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "Freshmen, by $30$ percentage points",
+            commonErrors: ["Comparing raw counts instead of percentages."],
           },
         },
       ],

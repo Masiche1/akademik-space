@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "langab-u2",
   code: "2",
   title: "Everyday Texts",
-  description: "Understand signs, labels and public notices, complete forms and messages, and read short narratives and descriptions.",
+  description:
+    "Understand signs, labels and public notices, complete forms and messages, and read short narratives and descriptions.",
   lessons: [lesson21, lesson22, lesson23],
 };

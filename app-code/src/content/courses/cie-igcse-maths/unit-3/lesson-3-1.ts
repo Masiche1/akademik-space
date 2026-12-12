@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  coordFigure,
+  coordLineEq,
+  coordPoint,
+  coordSegment,
+} from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "ciem-u3-lesson-3-1",
@@ -7,31 +15,96 @@ export const lesson31: Lesson = {
   goal: "I CAN find gradients, write equations of straight lines, and use parallel and perpendicular line relationships.",
   standards: ["0580 3.1", "0580 3.2"],
   vocabulary: [
-    { term: "Gradient", definition: "The measure of steepness of a line: $m=\\frac{\\text{change in }y}{\\text{change in }x}=\\frac{y_2-y_1}{x_2-x_1}$." },
-    { term: "Equation of a line", definition: "A relationship satisfied by every point $(x,y)$ on the line; common forms $y=mx+c$ and $ax+by=c$." },
-    { term: "Y-intercept", definition: "The point where a line crosses the $y$-axis, at $x=0$; equals $c$ in $y=mx+c$." },
-    { term: "X-intercept", definition: "The point where a line crosses the $x$-axis, at $y=0$." },
-    { term: "Parallel lines", definition: "Lines with the same gradient that never meet." },
-    { term: "Perpendicular lines", definition: "Lines meeting at $90^\\circ$; their gradients multiply to $-1$." },
-    { term: "Midpoint", definition: "The point halfway between two points: $\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$." },
+    {
+      term: "Gradient",
+      definition:
+        "The measure of steepness of a line: $m=\\frac{\\text{change in }y}{\\text{change in }x}=\\frac{y_2-y_1}{x_2-x_1}$.",
+    },
+    {
+      term: "Equation of a line",
+      definition:
+        "A relationship satisfied by every point $(x,y)$ on the line; common forms $y=mx+c$ and $ax+by=c$.",
+    },
+    {
+      term: "Y-intercept",
+      definition:
+        "The point where a line crosses the $y$-axis, at $x=0$; equals $c$ in $y=mx+c$.",
+    },
+    {
+      term: "X-intercept",
+      definition: "The point where a line crosses the $x$-axis, at $y=0$.",
+    },
+    {
+      term: "Parallel lines",
+      definition: "Lines with the same gradient that never meet.",
+    },
+    {
+      term: "Perpendicular lines",
+      definition:
+        "Lines meeting at $90^\\circ$; their gradients multiply to $-1$.",
+    },
+    {
+      term: "Midpoint",
+      definition:
+        "The point halfway between two points: $\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$.",
+    },
   ],
   concepts: [
     {
       id: "ciem-u3-gradient-equation",
       title: "Gradient and equation of a line",
-      skill: "Calculate gradients, write equations of lines, and find intercepts.",
+      skill:
+        "Calculate gradients, write equations of lines, and find intercepts.",
       lesson: {
         sections: [
           {
             heading: "Gradient",
+            figure: coordFigure({
+              view: { x: [-1, 5], y: [-5, 15] },
+              elements: [
+                coordLineEq(3, -1, { x: [-1, 5] }),
+                coordPoint([1, 2], "$(1,2)$"),
+                coordPoint([3, 8], "$(3,8)$"),
+                { t: "segment", from: [1, 2], to: [3, 2], dashed: true },
+                { t: "segment", from: [3, 2], to: [3, 8], dashed: true },
+                {
+                  t: "label",
+                  at: [2, 5.5],
+                  text: "$m = \\frac{8-2}{3-1} = 3$",
+                },
+              ],
+              caption: "Gradient = rise ÷ run between two points.",
+            }),
             body: "The gradient measures steepness: $m=\\frac{y_2-y_1}{x_2-x_1}$. For the line through $(1,2)$ and $(3,8)$: $m=\\frac{8-2}{3-1}=\\frac{6}{2}=3$.\n\nA positive gradient rises left-to-right; negative falls; zero is horizontal; undefined is vertical.",
           },
           {
             heading: "Equation y = mx + c",
+            figure: coordFigure({
+              view: { x: [-1, 4], y: [-7, 10] },
+              elements: [
+                coordLineEq(4, -5, { x: [-1, 4] }),
+                coordPoint([2, 3], "$(2,3)$"),
+                coordPoint([0, -5], "$(0,-5)$", [0.4, -0.4]),
+                coordPoint([1.25, 0], "", [0, -0.5]),
+              ],
+              caption:
+                "$y = 4x - 5$: $c$ is the $y$-intercept, set $y=0$ for the $x$-intercept.",
+            }),
             body: "Once you know the gradient $m$ and a point $(x_1,y_1)$ on the line, substitute into $y-y_1=m(x-x_1)$ and rearrange to $y=mx+c$.\n\nFor a line through $(2,3)$ with gradient 4: $y-3=4(x-2)$, so $y=4x-5$. The $y$-intercept is $-5$; the $x$-intercept is found by setting $y=0$: $x=\\frac{5}{4}$.",
           },
           {
             heading: "Checking points on a line",
+            figure: coordFigure({
+              view: { x: [0, 8], y: [0, 18] },
+              elements: [
+                coordLineEq(2, 2, { x: [0, 8] }),
+                coordPoint([7, 16], "$(7,16)$ ✓"),
+                coordPoint([3, 8], "$(3,8)$ ✓"),
+                coordPoint([4, 9], "$(4,9)$ ✗", [0.4, 0.4]),
+              ],
+              caption:
+                "Substitute $x$ — if $y$ matches, the point is on the line.",
+            }),
             body: "A point lies on a line exactly when its coordinates satisfy the equation. For $y=2x+2$, the point $(7,16)$ works because $2(7)+2=16$.",
           },
         ],
@@ -41,8 +114,20 @@ export const lesson31: Lesson = {
           { name: "Gradient-intercept form", statement: "$y=mx+c$" },
         ],
         workedExample: {
-          problem: "Find the equation of the line through $A(1,4)$ and $B(5,12)$.",
-          solution: "Gradient $m=\\frac{12-4}{5-1}=\\frac{8}{4}=2$. Using point $A$: $y-4=2(x-1)$, so $y=2x+2$. Check with $B$: $2(5)+2=12$ ✓",
+          problem:
+            "Find the equation of the line through $A(1,4)$ and $B(5,12)$.",
+          solution:
+            "Gradient $m=\\frac{12-4}{5-1}=\\frac{8}{4}=2$. Using point $A$: $y-4=2(x-1)$, so $y=2x+2$. Check with $B$: $2(5)+2=12$ ✓",
+          figure: coordFigure({
+            view: { x: [0, 6], y: [0, 14] },
+            elements: [
+              coordLineEq(2, 2, { x: [0, 6] }),
+              coordPoint([1, 4], "A $(1,4)$"),
+              coordPoint([5, 12], "B $(5,12)$"),
+            ],
+            caption:
+              "Two points fix the line — gradient then point-gradient form.",
+          }),
         },
       },
       questions: [
@@ -63,13 +148,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Gradient", statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$" },
+              {
+                kind: "formula",
+                name: "Gradient",
+                statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$",
+              },
             ],
             steps: [
-              { reasoning: "Apply the gradient formula.", working: "m=\\frac{8-2}{3-1}=\\frac{6}{2}=3", marks: 1, markCode: "B" },
+              {
+                reasoning: "Apply the gradient formula.",
+                working: "m=\\frac{8-2}{3-1}=\\frac{6}{2}=3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** $3$",
-            commonErrors: ["Inverting the ratio to get $\\frac{1}{3}$.", "Subtracting coordinates in the wrong order."],
+            commonErrors: [
+              "Inverting the ratio to get $\\frac{1}{3}$.",
+              "Subtracting coordinates in the wrong order.",
+            ],
           },
         },
         {
@@ -80,10 +177,19 @@ export const lesson31: Lesson = {
           response: { type: "numeric", parts: [{ label: "y", answer: 13 }] },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Equation of a line", statement: "Every point on the line satisfies $y=mx+c$." },
+              {
+                kind: "definition",
+                name: "Equation of a line",
+                statement: "Every point on the line satisfies $y=mx+c$.",
+              },
             ],
             steps: [
-              { reasoning: "Substitute $x=4$.", working: "y=2(4)+5=13", marks: 1, markCode: "M" },
+              {
+                reasoning: "Substitute $x=4$.",
+                working: "y=2(4)+5=13",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State the value.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$y=13$",
@@ -98,15 +204,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Point-gradient form", statement: "$y-y_1=m(x-x_1)$" },
+              {
+                kind: "formula",
+                name: "Point-gradient form",
+                statement: "$y-y_1=m(x-x_1)$",
+              },
             ],
             steps: [
-              { reasoning: "Substitute the point and gradient into point-gradient form.", working: "y-3=4(x-2)", marks: 1, markCode: "M" },
-              { reasoning: "Expand and collect into $y=mx+c$.", working: "y=4x-8+3=4x-5", marks: 1, markCode: "M" },
-              { reasoning: "State the equation.", working: "y=4x-5", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Substitute the point and gradient into point-gradient form.",
+                working: "y-3=4(x-2)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Expand and collect into $y=mx+c$.",
+                working: "y=4x-8+3=4x-5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the equation.",
+                working: "y=4x-5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$y=4x-5$",
-            commonErrors: ["Sign error on the constant: $y=4x+11$.", "Writing $y=4x-3$ by forgetting to expand."],
+            commonErrors: [
+              "Sign error on the constant: $y=4x+11$.",
+              "Writing $y=4x-3$ by forgetting to expand.",
+            ],
           },
         },
         {
@@ -116,30 +245,110 @@ export const lesson31: Lesson = {
           stem: "The line $L$ passes through the points $A(1,4)$ and $B(5,12)$.",
           parts: [
             { label: "a", prompt: "Find the gradient of $L$.", marks: 2 },
-            { label: "b", prompt: "Find the equation of $L$ in the form $y=mx+c$.", marks: 3 },
-            { label: "c", prompt: "Write down the coordinates of the points where $L$ crosses the $x$-axis and the $y$-axis.", marks: 2 },
-            { label: "d", prompt: "Show that the point $(7,16)$ lies on $L$.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Find the equation of $L$ in the form $y=mx+c$.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write down the coordinates of the points where $L$ crosses the $x$-axis and the $y$-axis.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Show that the point $(7,16)$ lies on $L$.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Gradient", statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$" },
-              { kind: "formula", name: "Point-gradient form", statement: "$y-y_1=m(x-x_1)$" },
+              {
+                kind: "formula",
+                name: "Gradient",
+                statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$",
+              },
+              {
+                kind: "formula",
+                name: "Point-gradient form",
+                statement: "$y-y_1=m(x-x_1)$",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Apply the gradient formula to $A$ and $B$.", working: "m=\\frac{12-4}{5-1}=\\frac{8}{4}=2", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the gradient.", working: "m=2", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Use point-gradient form with $A$.", working: "y-4=2(x-1)", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Expand and rearrange.", working: "y=2x-2+4=2x+2", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the equation.", working: "y=2x+2", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "$y$-intercept at $x=0$; $x$-intercept at $y=0$.", working: "x=0\\Rightarrow y=2;\\quad y=0\\Rightarrow x=-1", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State both intercepts.", working: "(0,2)\\text{ and }(-1,0)", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Substitute $x=7$ into the equation.", working: "y=2(7)+2=16", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Conclude the point satisfies the equation, so it lies on $L$.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Apply the gradient formula to $A$ and $B$.",
+                working: "m=\\frac{12-4}{5-1}=\\frac{8}{4}=2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the gradient.",
+                working: "m=2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Use point-gradient form with $A$.",
+                working: "y-4=2(x-1)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Expand and rearrange.",
+                working: "y=2x-2+4=2x+2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the equation.",
+                working: "y=2x+2",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "$y$-intercept at $x=0$; $x$-intercept at $y=0$.",
+                working: "x=0\\Rightarrow y=2;\\quad y=0\\Rightarrow x=-1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State both intercepts.",
+                working: "(0,2)\\text{ and }(-1,0)",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Substitute $x=7$ into the equation.",
+                working: "y=2(7)+2=16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Conclude the point satisfies the equation, so it lies on $L$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $m=2$ (b) $y=2x+2$ (c) $(0,2)$ and $(-1,0)$ (d) shown",
-            commonErrors: ["In (c) giving only one intercept.", "In (d) substituting into the wrong equation or only checking one coordinate."],
-            examinerNote: "Part (d) is a 'show that' — the substitution must be shown.",
+            finalAnswer:
+              "(a) $m=2$ (b) $y=2x+2$ (c) $(0,2)$ and $(-1,0)$ (d) shown",
+            commonErrors: [
+              "In (c) giving only one intercept.",
+              "In (d) substituting into the wrong equation or only checking one coordinate.",
+            ],
+            examinerNote:
+              "Part (d) is a 'show that' — the substitution must be shown.",
           },
         },
         {
@@ -159,13 +368,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Gradient", statement: "In $y=mx+c$, $m$ is the gradient." },
+              {
+                kind: "definition",
+                name: "Gradient",
+                statement: "In $y=mx+c$, $m$ is the gradient.",
+              },
             ],
             steps: [
-              { reasoning: "Read off the coefficient of $x$.", working: "m=5", marks: 1, markCode: "M" },
+              {
+                reasoning: "Read off the coefficient of $x$.",
+                working: "m=5",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(d)** $m=5$",
-            commonErrors: ["Reading the constant term $-2$ as the gradient.", "Taking the reciprocal to get $\\frac{1}{5}$."],
+            commonErrors: [
+              "Reading the constant term $-2$ as the gradient.",
+              "Taking the reciprocal to get $\\frac{1}{5}$.",
+            ],
           },
         },
         {
@@ -185,13 +406,27 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "y-intercept", statement: "In $y=mx+c$, $c$ is the value of $y$ when $x=0$ — the $y$-intercept." },
+              {
+                kind: "definition",
+                name: "y-intercept",
+                statement:
+                  "In $y=mx+c$, $c$ is the value of $y$ when $x=0$ — the $y$-intercept.",
+              },
             ],
             steps: [
-              { reasoning: "Set $x=0$: $y=3(0)+7=7$; the intercept value is $c=7$.", working: "c=7", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Set $x=0$: $y=3(0)+7=7$; the intercept value is $c=7$.",
+                working: "c=7",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(a)** $7$",
-            commonErrors: ["Confusing the gradient 3 with the intercept.", "Giving the point $(0,7)$ when asked for the value."],
+            commonErrors: [
+              "Confusing the gradient 3 with the intercept.",
+              "Giving the point $(0,7)$ when asked for the value.",
+            ],
           },
         },
         {
@@ -211,13 +446,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Gradient from general form", statement: "Rearrange $ax+by=c$ into $y=mx+c$ to read the gradient $m=-\\frac{a}{b}$." },
+              {
+                kind: "technique",
+                name: "Gradient from general form",
+                statement:
+                  "Rearrange $ax+by=c$ into $y=mx+c$ to read the gradient $m=-\\frac{a}{b}$.",
+              },
             ],
             steps: [
-              { reasoning: "Rearrange: $3y=12-2x$, so $y=-\\frac{2}{3}x+4$.", working: "m=-\\frac{2}{3}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Rearrange: $3y=12-2x$, so $y=-\\frac{2}{3}x+4$.",
+                working: "m=-\\frac{2}{3}",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(c)** $m=-\\frac{2}{3}$",
-            commonErrors: ["Writing $m=-\\frac{3}{2}$ by inverting the fraction.", "Forgetting the negative sign."],
+            commonErrors: [
+              "Writing $m=-\\frac{3}{2}$ by inverting the fraction.",
+              "Forgetting the negative sign.",
+            ],
           },
         },
         {
@@ -228,14 +476,31 @@ export const lesson31: Lesson = {
           response: { type: "numeric", parts: [{ label: "y", answer: -7 }] },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Evaluating a linear function", statement: "Substitute the $x$-value into $y=mx+c$." },
+              {
+                kind: "technique",
+                name: "Evaluating a linear function",
+                statement: "Substitute the $x$-value into $y=mx+c$.",
+              },
             ],
             steps: [
-              { reasoning: "Substitute $x=-1$.", working: "y=4(-1)-3", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate, taking care with the negative.", working: "=-4-3=-7", marks: 1, markCode: "A" },
+              {
+                reasoning: "Substitute $x=-1$.",
+                working: "y=4(-1)-3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate, taking care with the negative.",
+                working: "=-4-3=-7",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$y=-7$",
-            commonErrors: ["Computing $4(-1)-3=-1$ by sign error.", "Writing $y=4(-1)+3=-1$."],
+            commonErrors: [
+              "Computing $4(-1)-3=-1$ by sign error.",
+              "Writing $y=4(-1)+3=-1$.",
+            ],
           },
         },
         {
@@ -246,15 +511,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Point-gradient form", statement: "$y-y_1=m(x-x_1)$" },
+              {
+                kind: "formula",
+                name: "Point-gradient form",
+                statement: "$y-y_1=m(x-x_1)$",
+              },
             ],
             steps: [
-              { reasoning: "Substitute $m=-2$ and the point $(0,5)$ into point-gradient form.", working: "y-5=-2(x-0)", marks: 1, markCode: "M" },
-              { reasoning: "Simplify.", working: "y=-2x+5", marks: 1, markCode: "M" },
-              { reasoning: "State the equation.", working: "y=-2x+5", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Substitute $m=-2$ and the point $(0,5)$ into point-gradient form.",
+                working: "y-5=-2(x-0)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Simplify.",
+                working: "y=-2x+5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the equation.",
+                working: "y=-2x+5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$y=-2x+5$",
-            commonErrors: ["Writing $y=-2x-5$ — sign error on the constant.", "Using $y=mx+c$ and forgetting to use the point to find $c$."],
+            commonErrors: [
+              "Writing $y=-2x-5$ — sign error on the constant.",
+              "Using $y=mx+c$ and forgetting to use the point to find $c$.",
+            ],
           },
         },
         {
@@ -271,16 +559,42 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Gradient", statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$" },
-              { kind: "formula", name: "Point-gradient form", statement: "$y-y_1=m(x-x_1)$" },
+              {
+                kind: "formula",
+                name: "Gradient",
+                statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$",
+              },
+              {
+                kind: "formula",
+                name: "Point-gradient form",
+                statement: "$y-y_1=m(x-x_1)$",
+              },
             ],
             steps: [
-              { reasoning: "Compute the gradient.", working: "m=\\frac{9-1}{2-(-2)}=\\frac{8}{4}=2", marks: 1, markCode: "M" },
-              { reasoning: "Substitute a point to find $c$.", working: "1=2(-2)+c\\Rightarrow c=5", marks: 1, markCode: "M" },
-              { reasoning: "State $m$ and $c$.", working: "y=2x+5", marks: 1, markCode: "A" },
+              {
+                reasoning: "Compute the gradient.",
+                working: "m=\\frac{9-1}{2-(-2)}=\\frac{8}{4}=2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Substitute a point to find $c$.",
+                working: "1=2(-2)+c\\Rightarrow c=5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State $m$ and $c$.",
+                working: "y=2x+5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$y=2x+5$ ($m=2$, $c=5$)",
-            commonErrors: ["Gradient sign error: $\\frac{9-1}{-2-2}$ gives $-2$.", "Using only one point and guessing $c$."],
+            commonErrors: [
+              "Gradient sign error: $\\frac{9-1}{-2-2}$ gives $-2$.",
+              "Using only one point and guessing $c$.",
+            ],
           },
         },
         {
@@ -290,9 +604,22 @@ export const lesson31: Lesson = {
           stem: "The line $L$ passes through the points $P(2,-1)$ and $Q(6,3)$.",
           parts: [
             { label: "a", prompt: "Find the gradient of $L$.", marks: 2 },
-            { label: "b", prompt: "Find the equation of $L$ in the form $y=mx+c$.", marks: 3 },
-            { label: "c", prompt: "Write down the coordinates of the point where $L$ crosses the $x$-axis.", marks: 2 },
-            { label: "d", prompt: "Show that the point $(4,1)$ lies on $L$.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Find the equation of $L$ in the form $y=mx+c$.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write down the coordinates of the point where $L$ crosses the $x$-axis.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Show that the point $(4,1)$ lies on $L$.",
+              marks: 2,
+            },
           ],
           response: {
             type: "numeric",
@@ -303,22 +630,87 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Gradient", statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$" },
-              { kind: "formula", name: "Point-gradient form", statement: "$y-y_1=m(x-x_1)$" },
+              {
+                kind: "formula",
+                name: "Gradient",
+                statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$",
+              },
+              {
+                kind: "formula",
+                name: "Point-gradient form",
+                statement: "$y-y_1=m(x-x_1)$",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Apply the gradient formula.", working: "m=\\frac{3-(-1)}{6-2}=\\frac{4}{4}=1", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the gradient.", working: "m=1", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Use point-gradient form with $P$.", working: "y-(-1)=1(x-2)", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Simplify to $y=mx+c$.", working: "y=x-3", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the equation.", working: "y=x-3", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Set $y=0$ and solve for $x$.", working: "0=x-3\\Rightarrow x=3", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the intercept.", working: "(3,0)", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Substitute $x=4$ into the equation.", working: "y=4-3=1", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Since $y=1$ matches, the point lies on $L$.", working: "(4,1)\\text{ satisfies }y=x-3", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Apply the gradient formula.",
+                working: "m=\\frac{3-(-1)}{6-2}=\\frac{4}{4}=1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the gradient.",
+                working: "m=1",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Use point-gradient form with $P$.",
+                working: "y-(-1)=1(x-2)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Simplify to $y=mx+c$.",
+                working: "y=x-3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the equation.",
+                working: "y=x-3",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Set $y=0$ and solve for $x$.",
+                working: "0=x-3\\Rightarrow x=3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the intercept.",
+                working: "(3,0)",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning: "Substitute $x=4$ into the equation.",
+                working: "y=4-3=1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Since $y=1$ matches, the point lies on $L$.",
+                working: "(4,1)\\text{ satisfies }y=x-3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) $m=1$ (b) $y=x-3$ (c) $(3,0)$ (d) shown",
-            commonErrors: ["In (c) setting $x=0$ instead of $y=0$.", "In (d) only checking one coordinate."],
+            commonErrors: [
+              "In (c) setting $x=0$ instead of $y=0$.",
+              "In (d) only checking one coordinate.",
+            ],
           },
         },
         {
@@ -329,15 +721,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Gradient", statement: "The gradient measures steepness: change in $y$ per unit change in $x$." },
+              {
+                kind: "definition",
+                name: "Gradient",
+                statement:
+                  "The gradient measures steepness: change in $y$ per unit change in $x$.",
+              },
             ],
             steps: [
-              { reasoning: "Gradient is the ratio of vertical change to horizontal change between two points.", marks: 1, markCode: "M" },
-              { reasoning: "For points $(x_1,y_1)$ and $(x_2,y_2)$, $m=\\frac{y_2-y_1}{x_2-x_1}$.", marks: 1, markCode: "M" },
-              { reasoning: "A larger $|m|$ means a steeper line; negative $m$ means the line slopes downwards.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Gradient is the ratio of vertical change to horizontal change between two points.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "For points $(x_1,y_1)$ and $(x_2,y_2)$, $m=\\frac{y_2-y_1}{x_2-x_1}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A larger $|m|$ means a steeper line; negative $m$ means the line slopes downwards.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Gradient = $\\frac{\\text{rise}}{\\text{run}}=\\frac{y_2-y_1}{x_2-x_1}$, measuring steepness.",
-            commonErrors: ["Reversing the formula to $\\frac{x_2-x_1}{y_2-y_1}$."],
+            finalAnswer:
+              "Gradient = $\\frac{\\text{rise}}{\\text{run}}=\\frac{y_2-y_1}{x_2-x_1}$, measuring steepness.",
+            commonErrors: [
+              "Reversing the formula to $\\frac{x_2-x_1}{y_2-y_1}$.",
+            ],
           },
         },
         {
@@ -348,17 +763,49 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "law", name: "Perpendicular gradients", statement: "$m_1\\times m_2=-1$; perpendicular to $m=2$ means $m=-\\frac{1}{2}$." },
-              { kind: "formula", name: "Point-gradient form", statement: "$y-y_1=m(x-x_1)$" },
+              {
+                kind: "law",
+                name: "Perpendicular gradients",
+                statement:
+                  "$m_1\\times m_2=-1$; perpendicular to $m=2$ means $m=-\\frac{1}{2}$.",
+              },
+              {
+                kind: "formula",
+                name: "Point-gradient form",
+                statement: "$y-y_1=m(x-x_1)$",
+              },
             ],
             steps: [
-              { reasoning: "The given line has gradient 2, so the perpendicular gradient is $-\\frac{1}{2}$.", working: "m=-\\frac{1}{2}", marks: 1, markCode: "M" },
-              { reasoning: "Substitute the point and gradient.", working: "y-1=-\\frac{1}{2}(x-4)", marks: 1, markCode: "M" },
-              { reasoning: "Expand and rearrange.", working: "y=-\\frac{1}{2}x+3", marks: 1, markCode: "M" },
-              { reasoning: "State the equation.", working: "y=-\\frac{1}{2}x+3", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The given line has gradient 2, so the perpendicular gradient is $-\\frac{1}{2}$.",
+                working: "m=-\\frac{1}{2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Substitute the point and gradient.",
+                working: "y-1=-\\frac{1}{2}(x-4)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Expand and rearrange.",
+                working: "y=-\\frac{1}{2}x+3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the equation.",
+                working: "y=-\\frac{1}{2}x+3",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$y=-\\frac{1}{2}x+3$",
-            commonErrors: ["Using $m=2$ or $m=-2$ instead of the negative reciprocal $-\\frac{1}{2}$."],
+            commonErrors: [
+              "Using $m=2$ or $m=-2$ instead of the negative reciprocal $-\\frac{1}{2}$.",
+            ],
           },
         },
         {
@@ -368,25 +815,82 @@ export const lesson31: Lesson = {
           stem: "Line $L_1$ has equation $y=3x-2$. Line $L_2$ passes through $(0,4)$.",
           parts: [
             { label: "a", prompt: "Find the gradient of $L_1$.", marks: 1 },
-            { label: "b", prompt: "Given that $L_1$ and $L_2$ are parallel, find the gradient of $L_2$.", marks: 1 },
-            { label: "c", prompt: "Find the equation of $L_2$ in the form $y=mx+c$.", marks: 2 },
-            { label: "d", prompt: "Explain whether $L_1$ and $L_2$ intersect.", marks: 2 },
+            {
+              label: "b",
+              prompt:
+                "Given that $L_1$ and $L_2$ are parallel, find the gradient of $L_2$.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Find the equation of $L_2$ in the form $y=mx+c$.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Explain whether $L_1$ and $L_2$ intersect.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "law", name: "Parallel lines", statement: "Parallel lines have the same gradient." },
+              {
+                kind: "law",
+                name: "Parallel lines",
+                statement: "Parallel lines have the same gradient.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Read off the coefficient of $x$.", working: "m=3", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Parallel lines share the same gradient.", working: "m=3", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Use $y=mx+c$ with the point $(0,4)$.", working: "4=3(0)+c\\Rightarrow c=4", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "State the equation.", working: "y=3x+4", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Same gradient but different intercepts means the lines never meet.", working: "3x-2\\ne3x+4", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Conclude they are parallel and do not intersect.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Read off the coefficient of $x$.",
+                working: "m=3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Parallel lines share the same gradient.",
+                working: "m=3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Use $y=mx+c$ with the point $(0,4)$.",
+                working: "4=3(0)+c\\Rightarrow c=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "State the equation.",
+                working: "y=3x+4",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Same gradient but different intercepts means the lines never meet.",
+                working: "3x-2\\ne3x+4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Conclude they are parallel and do not intersect.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $m=3$ (b) $m=3$ (c) $y=3x+4$ (d) no — parallel lines do not intersect",
-            commonErrors: ["In (c) using the gradient of $L_1$ but the intercept of $L_1$.", "Claiming the lines intersect at $(0,4)$."],
+            finalAnswer:
+              "(a) $m=3$ (b) $m=3$ (c) $y=3x+4$ (d) no — parallel lines do not intersect",
+            commonErrors: [
+              "In (c) using the gradient of $L_1$ but the intercept of $L_1$.",
+              "Claiming the lines intersect at $(0,4)$.",
+            ],
           },
         },
         {
@@ -406,10 +910,20 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Gradient", statement: "In $y=mx+c$, $m$ is the gradient." },
+              {
+                kind: "definition",
+                name: "Gradient",
+                statement: "In $y=mx+c$, $m$ is the gradient.",
+              },
             ],
             steps: [
-              { reasoning: "Read off the coefficient of $x$, including its sign.", working: "m=-4", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Read off the coefficient of $x$, including its sign.",
+                working: "m=-4",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(c)** $m=-4$",
             commonErrors: ["Dropping the negative sign to get 4."],
@@ -432,13 +946,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Gradient", statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$" },
+              {
+                kind: "formula",
+                name: "Gradient",
+                statement: "$m=\\frac{y_2-y_1}{x_2-x_1}$",
+              },
             ],
             steps: [
-              { reasoning: "$m=\\frac{11-5}{3-1}=3$; then $5=3(1)+c$ gives $c=2$.", working: "c=2", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "$m=\\frac{11-5}{3-1}=3$; then $5=3(1)+c$ gives $c=2$.",
+                working: "c=2",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(d)** $c=2$",
-            commonErrors: ["Using $c=5$ — confusing the $y$-value with the intercept."],
+            commonErrors: [
+              "Using $c=5$ — confusing the $y$-value with the intercept.",
+            ],
           },
         },
       ],
@@ -446,31 +972,77 @@ export const lesson31: Lesson = {
     {
       id: "ciem-u3-parallel-perpendicular",
       title: "Parallel, perpendicular and midpoint",
-      skill: "Use gradient relationships for parallel and perpendicular lines, and find midpoints.",
+      skill:
+        "Use gradient relationships for parallel and perpendicular lines, and find midpoints.",
       lesson: {
         sections: [
           {
             heading: "Parallel lines",
+            figure: coordFigure({
+              view: { x: [-2, 5], y: [-4, 11] },
+              elements: [
+                coordLineEq(2, 0, { x: [-2, 5] }),
+                coordLineEq(2, 3, { x: [-2, 5] }, true),
+                { t: "label", at: [3.5, 10], text: "$y = 2x + 3$" },
+                { t: "label", at: [3.5, 7], text: "$y = 2x$" },
+              ],
+              caption: "Same gradient → parallel lines never meet.",
+            }),
             body: "Parallel lines have the **same gradient**. A line parallel to $y=3x+1$ has gradient 3; its equation is $y=3x+c$ for some $c$.",
           },
           {
             heading: "Perpendicular lines",
+            figure: coordFigure({
+              view: { x: [-3, 3], y: [-6, 10] },
+              elements: [
+                coordLineEq(3, 1, { x: [-3, 3] }),
+                coordLineEq(-1 / 3, 0, { x: [-3, 3] }, true),
+                { t: "rightAngle", at: [0, 1], from: [1, 4], to: [1, -0.33] },
+                { t: "label", at: [1.8, 7], text: "$m = 3$" },
+                { t: "label", at: [1.8, -3], text: "$m = -\\frac{1}{3}$" },
+              ],
+              caption: "Perpendicular gradients multiply to $-1$.",
+            }),
             body: "Perpendicular lines have gradients that are **negative reciprocals**: $m_1\\times m_2=-1$. A line perpendicular to gradient 3 has gradient $-\\frac{1}{3}$. A horizontal line is perpendicular to a vertical line.",
           },
           {
             heading: "Midpoint of a segment",
+            figure: coordFigure({
+              view: { x: [-1, 9], y: [-1, 7] },
+              elements: [
+                ...coordSegment([2, 1], [8, 5]),
+                coordPoint([2, 1], "A $(2,1)$", [0.3, -0.5]),
+                coordPoint([8, 5], "B $(8,5)$", [0.3, 0.3]),
+                coordPoint([5, 3], "M $(5,3)$", [0.3, 0.5]),
+                { t: "segment", from: [2, 1], to: [5, 3], dashed: true },
+                { t: "segment", from: [5, 3], to: [8, 5], dashed: true },
+              ],
+              caption: "Midpoint = average of the coordinates.",
+            }),
             body: "The midpoint averages the coordinates: $M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$. For $(2,4)$ and $(6,10)$: $M=(4,7)$.",
           },
         ],
         keyFormulas: [
           { name: "Parallel", statement: "$m_1=m_2$" },
           { name: "Perpendicular", statement: "$m_1\\times m_2=-1$" },
-          { name: "Midpoint", statement: "$\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$" },
+          {
+            name: "Midpoint",
+            statement: "$\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$",
+          },
           { name: "Distance", statement: "$\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$" },
         ],
         workedExample: {
           problem: "Find the gradient of the line perpendicular to $y=3x+1$.",
-          solution: "The given gradient is 3, so the perpendicular gradient is $-\\frac{1}{3}$ (negative reciprocal).",
+          solution:
+            "The given gradient is 3, so the perpendicular gradient is $-\\frac{1}{3}$ (negative reciprocal).",
+          figure: acctTable(
+            ["Step", "Working", "Result"],
+            [
+              ["Read gradient", "$y = 3x + 1$", "$m = 3$"],
+              ["Negative reciprocal", "$-\\frac{1}{m}$", "$-\\frac{1}{3}$"],
+            ],
+            { title: "Worked: perpendicular gradient" },
+          ),
         },
       },
       questions: [
@@ -491,13 +1063,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Perpendicular gradients", statement: "$m_1\\times m_2=-1$; perpendicular gradients are negative reciprocals." },
+              {
+                kind: "law",
+                name: "Perpendicular gradients",
+                statement:
+                  "$m_1\\times m_2=-1$; perpendicular gradients are negative reciprocals.",
+              },
             ],
             steps: [
-              { reasoning: "Take the negative reciprocal of 3.", working: "m=-\\frac{1}{3}", marks: 1, markCode: "B" },
+              {
+                reasoning: "Take the negative reciprocal of 3.",
+                working: "m=-\\frac{1}{3}",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** $-\\frac{1}{3}$",
-            commonErrors: ["Forgetting the negative sign.", "Inverting without negating."],
+            commonErrors: [
+              "Forgetting the negative sign.",
+              "Inverting without negating.",
+            ],
           },
         },
         {
@@ -514,14 +1099,27 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement:
+                  "$\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$",
+              },
             ],
             steps: [
-              { reasoning: "Average the coordinates.", working: "\\left(\\frac{2+6}{2},\\frac{4+10}{2}\\right)=(4,7)", marks: 1, markCode: "M" },
+              {
+                reasoning: "Average the coordinates.",
+                working: "\\left(\\frac{2+6}{2},\\frac{4+10}{2}\\right)=(4,7)",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "State both coordinates.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$(4,7)$",
-            commonErrors: ["Adding coordinates without dividing by 2.", "Swapping $x$ and $y$."],
+            commonErrors: [
+              "Adding coordinates without dividing by 2.",
+              "Swapping $x$ and $y$.",
+            ],
           },
         },
         {
@@ -529,18 +1127,44 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "Find the length of the line segment joining $(0,0)$ and $(3,4)$.",
-          response: { type: "numeric", parts: [{ label: "Length", answer: 5 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Length", answer: 5 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Distance formula", statement: "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$ (Pythagoras on the coordinate differences)." },
+              {
+                kind: "formula",
+                name: "Distance formula",
+                statement:
+                  "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$ (Pythagoras on the coordinate differences).",
+              },
             ],
             steps: [
-              { reasoning: "Apply the distance formula.", working: "d=\\sqrt{(3-0)^2+(4-0)^2}=\\sqrt{9+16}", marks: 1, markCode: "M" },
-              { reasoning: "Simplify under the root.", working: "=\\sqrt{25}", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate.", working: "=5", marks: 1, markCode: "A" },
+              {
+                reasoning: "Apply the distance formula.",
+                working: "d=\\sqrt{(3-0)^2+(4-0)^2}=\\sqrt{9+16}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Simplify under the root.",
+                working: "=\\sqrt{25}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "=5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$5$",
-            commonErrors: ["Computing $3+4=7$ instead of using Pythagoras.", "Forgetting the square root."],
+            commonErrors: [
+              "Computing $3+4=7$ instead of using Pythagoras.",
+              "Forgetting the square root.",
+            ],
           },
         },
         {
@@ -549,30 +1173,114 @@ export const lesson31: Lesson = {
           totalMarks: 9,
           stem: "The points $A(2,4)$ and $B(8,10)$ are joined by a line segment.",
           parts: [
-            { label: "a", prompt: "Find the coordinates of the midpoint of $AB$.", marks: 2 },
-            { label: "b", prompt: "Find the gradient of $AB$, and hence the gradient of the perpendicular bisector of $AB$.", marks: 3 },
-            { label: "c", prompt: "Find the equation of the perpendicular bisector of $AB$ in the form $y=mx+c$.", marks: 4 },
+            {
+              label: "a",
+              prompt: "Find the coordinates of the midpoint of $AB$.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Find the gradient of $AB$, and hence the gradient of the perpendicular bisector of $AB$.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Find the equation of the perpendicular bisector of $AB$ in the form $y=mx+c$.",
+              marks: 4,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$" },
-              { kind: "law", name: "Perpendicular gradients", statement: "$m_1\\times m_2=-1$; a perpendicular bisector passes through the midpoint." },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement:
+                  "$\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$",
+              },
+              {
+                kind: "law",
+                name: "Perpendicular gradients",
+                statement:
+                  "$m_1\\times m_2=-1$; a perpendicular bisector passes through the midpoint.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Average the coordinates.", working: "M=\\left(\\frac{2+8}{2},\\frac{4+10}{2}\\right)=(5,7)", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the midpoint.", working: "(5,7)", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Gradient of $AB$.", working: "m_{AB}=\\frac{10-4}{8-2}=1", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Perpendicular gradient is the negative reciprocal.", working: "m_{\\perp}=-1", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State both gradients.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Use point-gradient form with the midpoint $(5,7)$ and $m=-1$.", working: "y-7=-1(x-5)", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Expand.", working: "y=-x+5+7", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Simplify to $y=mx+c$.", working: "y=-x+12", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Verify it passes through the midpoint: $-5+12=7$ ✓.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Average the coordinates.",
+                working:
+                  "M=\\left(\\frac{2+8}{2},\\frac{4+10}{2}\\right)=(5,7)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the midpoint.",
+                working: "(5,7)",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Gradient of $AB$.",
+                working: "m_{AB}=\\frac{10-4}{8-2}=1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Perpendicular gradient is the negative reciprocal.",
+                working: "m_{\\perp}=-1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State both gradients.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Use point-gradient form with the midpoint $(5,7)$ and $m=-1$.",
+                working: "y-7=-1(x-5)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Expand.",
+                working: "y=-x+5+7",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Simplify to $y=mx+c$.",
+                working: "y=-x+12",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Verify it passes through the midpoint: $-5+12=7$ ✓.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $(5,7)$ (b) $m_{AB}=1$, perpendicular gradient $=-1$ (c) $y=-x+12$",
-            commonErrors: ["Using the same gradient for the perpendicular bisector.", "Using point $A$ or $B$ instead of the midpoint."],
-            examinerNote: "The perpendicular bisector must pass through the midpoint — check $y=-x+12$ gives 7 when $x=5$.",
+            finalAnswer:
+              "(a) $(5,7)$ (b) $m_{AB}=1$, perpendicular gradient $=-1$ (c) $y=-x+12$",
+            commonErrors: [
+              "Using the same gradient for the perpendicular bisector.",
+              "Using point $A$ or $B$ instead of the midpoint.",
+            ],
+            examinerNote:
+              "The perpendicular bisector must pass through the midpoint — check $y=-x+12$ gives 7 when $x=5$.",
           },
         },
         {
@@ -592,13 +1300,24 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Parallel lines", statement: "Parallel lines have the same gradient." },
+              {
+                kind: "law",
+                name: "Parallel lines",
+                statement: "Parallel lines have the same gradient.",
+              },
             ],
             steps: [
-              { reasoning: "Parallel lines share the gradient $m=-2$.", working: "m=-2", marks: 1, markCode: "M" },
+              {
+                reasoning: "Parallel lines share the gradient $m=-2$.",
+                working: "m=-2",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(d)** $m=-2$",
-            commonErrors: ["Taking the negative reciprocal — that gives the perpendicular gradient."],
+            commonErrors: [
+              "Taking the negative reciprocal — that gives the perpendicular gradient.",
+            ],
           },
         },
         {
@@ -618,13 +1337,25 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Perpendicular lines", statement: "$m_1\\times m_2=-1$; the perpendicular gradient is the negative reciprocal." },
+              {
+                kind: "law",
+                name: "Perpendicular lines",
+                statement:
+                  "$m_1\\times m_2=-1$; the perpendicular gradient is the negative reciprocal.",
+              },
             ],
             steps: [
-              { reasoning: "Negative reciprocal of 4 is $-\\frac{1}{4}$.", working: "m=-\\frac{1}{4}", marks: 1, markCode: "M" },
+              {
+                reasoning: "Negative reciprocal of 4 is $-\\frac{1}{4}$.",
+                working: "m=-\\frac{1}{4}",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(c)** $m=-\\frac{1}{4}$",
-            commonErrors: ["Writing $m=\\frac{1}{4}$ and forgetting the negative sign."],
+            commonErrors: [
+              "Writing $m=\\frac{1}{4}$ and forgetting the negative sign.",
+            ],
           },
         },
         {
@@ -644,10 +1375,21 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Parallel lines", statement: "Lines with equal gradients are parallel (or identical if intercepts also match)." },
+              {
+                kind: "law",
+                name: "Parallel lines",
+                statement:
+                  "Lines with equal gradients are parallel (or identical if intercepts also match).",
+              },
             ],
             steps: [
-              { reasoning: "Both gradients are 2; the intercepts differ ($1$ vs $-5$), so they are distinct parallel lines.", working: "m_1=m_2=2", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Both gradients are 2; the intercepts differ ($1$ vs $-5$), so they are distinct parallel lines.",
+                working: "m_1=m_2=2",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(a)** Parallel",
             commonErrors: ["Calling them identical — the intercepts differ."],
@@ -658,17 +1400,41 @@ export const lesson31: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Find the midpoint of the line segment joining $(1,3)$ and $(5,7)$. Enter the $x$-coordinate and the $y$-coordinate.",
-          response: { type: "numeric", parts: [{ label: "x", answer: 3 }, { label: "y", answer: 5 }] },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "x", answer: 3 },
+              { label: "y", answer: 5 },
+            ],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement:
+                  "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$",
+              },
             ],
             steps: [
-              { reasoning: "Average the coordinates.", working: "\\left(\\frac{1+5}{2},\\frac{3+7}{2}\\right)=(3,5)", marks: 1, markCode: "M" },
-              { reasoning: "State both coordinates.", working: "(3,5)", marks: 1, markCode: "A" },
+              {
+                reasoning: "Average the coordinates.",
+                working: "\\left(\\frac{1+5}{2},\\frac{3+7}{2}\\right)=(3,5)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State both coordinates.",
+                working: "(3,5)",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$(3,5)$",
-            commonErrors: ["Adding without dividing by 2.", "Swapping coordinates."],
+            commonErrors: [
+              "Adding without dividing by 2.",
+              "Swapping coordinates.",
+            ],
           },
         },
         {
@@ -676,18 +1442,44 @@ export const lesson31: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Find the length of the line segment joining $(1,1)$ and $(4,5)$. Enter the length.",
-          response: { type: "numeric", parts: [{ label: "Length", answer: 5 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Length", answer: 5 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Distance formula", statement: "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$" },
+              {
+                kind: "formula",
+                name: "Distance formula",
+                statement: "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$",
+              },
             ],
             steps: [
-              { reasoning: "Compute the differences: $\\Delta x=3$, $\\Delta y=4$.", working: "\\sqrt{3^2+4^2}", marks: 1, markCode: "M" },
-              { reasoning: "Apply Pythagoras inside the root.", working: "=\\sqrt{9+16}=\\sqrt{25}", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate.", working: "=5", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Compute the differences: $\\Delta x=3$, $\\Delta y=4$.",
+                working: "\\sqrt{3^2+4^2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Apply Pythagoras inside the root.",
+                working: "=\\sqrt{9+16}=\\sqrt{25}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "=5",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$5$",
-            commonErrors: ["Writing $\\sqrt{3^2+4^2}=3+4=7$.", "Forgetting to square the differences."],
+            commonErrors: [
+              "Writing $\\sqrt{3^2+4^2}=3+4=7$.",
+              "Forgetting to square the differences.",
+            ],
           },
         },
         {
@@ -695,18 +1487,44 @@ export const lesson31: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "Find the length of the line segment joining $(2,-1)$ and $(6,3)$. Enter the length, giving your answer to 2 decimal places if necessary.",
-          response: { type: "numeric", parts: [{ label: "Length", answer: 5.66, tolerance: 0.01 }] },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Length", answer: 5.66, tolerance: 0.01 }],
+          },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Distance formula", statement: "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$" },
+              {
+                kind: "formula",
+                name: "Distance formula",
+                statement: "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$",
+              },
             ],
             steps: [
-              { reasoning: "Compute the differences: $\\Delta x=4$, $\\Delta y=4$.", working: "\\sqrt{4^2+4^2}", marks: 1, markCode: "M" },
-              { reasoning: "Evaluate the root.", working: "=\\sqrt{32}=4\\sqrt{2}\\approx5.66", marks: 1, markCode: "M" },
-              { reasoning: "State the rounded value.", working: "5.66", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Compute the differences: $\\Delta x=4$, $\\Delta y=4$.",
+                working: "\\sqrt{4^2+4^2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate the root.",
+                working: "=\\sqrt{32}=4\\sqrt{2}\\approx5.66",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the rounded value.",
+                working: "5.66",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$4\\sqrt{2}\\approx5.66$",
-            commonErrors: ["Writing $\\sqrt{32}=16$ by halving instead of rooting.", "Computing $\\Delta y$ as $3-(-1)=2$."],
+            commonErrors: [
+              "Writing $\\sqrt{32}=16$ by halving instead of rooting.",
+              "Computing $\\Delta y$ as $3-(-1)=2$.",
+            ],
           },
         },
         {
@@ -718,7 +1536,11 @@ export const lesson31: Lesson = {
             { label: "a", prompt: "Find the midpoint of $AB$.", marks: 2 },
             { label: "b", prompt: "Find the midpoint of $BC$.", marks: 2 },
             { label: "c", prompt: "Find the length of $AC$.", marks: 2 },
-            { label: "d", prompt: "Find the area of triangle $ABC$.", marks: 3 },
+            {
+              label: "d",
+              prompt: "Find the area of triangle $ABC$.",
+              marks: 3,
+            },
           ],
           response: {
             type: "numeric",
@@ -733,22 +1555,91 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$" },
-              { kind: "formula", name: "Distance formula", statement: "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$" },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement:
+                  "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$",
+              },
+              {
+                kind: "formula",
+                name: "Distance formula",
+                statement: "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Average the coordinates of $A$ and $B$.", working: "\\left(\\frac{0+6}{2},\\frac{0+0}{2}\\right)=(3,0)", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the midpoint.", working: "(3,0)", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Average the coordinates of $B$ and $C$.", working: "\\left(\\frac{6+3}{2},\\frac{0+4}{2}\\right)=(4.5,2)", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "State the midpoint.", working: "(4.5,2)", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Apply the distance formula to $A$ and $C$.", working: "AC=\\sqrt{3^2+4^2}=\\sqrt{25}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluate.", working: "=5", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Take $AB$ as the base: length 6, height is the $y$-coordinate of $C$.", working: "\\text{base}=6,\\ \\text{height}=4", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Apply $\\frac{1}{2}\\times\\text{base}\\times\\text{height}$.", working: "A=\\frac{1}{2}\\times6\\times4", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Evaluate and state.", working: "=12\\text{ square units}", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Average the coordinates of $A$ and $B$.",
+                working: "\\left(\\frac{0+6}{2},\\frac{0+0}{2}\\right)=(3,0)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the midpoint.",
+                working: "(3,0)",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Average the coordinates of $B$ and $C$.",
+                working: "\\left(\\frac{6+3}{2},\\frac{0+4}{2}\\right)=(4.5,2)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the midpoint.",
+                working: "(4.5,2)",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "Apply the distance formula to $A$ and $C$.",
+                working: "AC=\\sqrt{3^2+4^2}=\\sqrt{25}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Evaluate.",
+                working: "=5",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Take $AB$ as the base: length 6, height is the $y$-coordinate of $C$.",
+                working: "\\text{base}=6,\\ \\text{height}=4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Apply $\\frac{1}{2}\\times\\text{base}\\times\\text{height}$.",
+                working: "A=\\frac{1}{2}\\times6\\times4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Evaluate and state.",
+                working: "=12\\text{ square units}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $(3,0)$ (b) $(4.5,2)$ (c) $5$ (d) $12$ square units",
-            commonErrors: ["In (d) using $AC$ as base without finding the corresponding height.", "In (c) computing $\\sqrt{3+4}=\\sqrt{7}$."],
+            finalAnswer:
+              "(a) $(3,0)$ (b) $(4.5,2)$ (c) $5$ (d) $12$ square units",
+            commonErrors: [
+              "In (d) using $AC$ as base without finding the corresponding height.",
+              "In (c) computing $\\sqrt{3+4}=\\sqrt{7}$.",
+            ],
           },
         },
         {
@@ -759,15 +1650,38 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "law", name: "Parallel lines", statement: "Parallel lines never meet, so they have identical steepness." },
+              {
+                kind: "law",
+                name: "Parallel lines",
+                statement:
+                  "Parallel lines never meet, so they have identical steepness.",
+              },
             ],
             steps: [
-              { reasoning: "Parallel lines have the same direction — neither rises faster than the other.", marks: 1, markCode: "M" },
-              { reasoning: "Gradient measures steepness ($\\frac{\\text{rise}}{\\text{run}}$), so equal steepness means equal gradient.", marks: 1, markCode: "M" },
-              { reasoning: "Conclude equal gradients; only the intercept $c$ differs.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Parallel lines have the same direction — neither rises faster than the other.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Gradient measures steepness ($\\frac{\\text{rise}}{\\text{run}}$), so equal steepness means equal gradient.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclude equal gradients; only the intercept $c$ differs.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Parallel lines have the same steepness, hence the same gradient.",
-            commonErrors: ["Claiming parallel lines have gradient 0 — only horizontal lines do."],
+            finalAnswer:
+              "Parallel lines have the same steepness, hence the same gradient.",
+            commonErrors: [
+              "Claiming parallel lines have gradient 0 — only horizontal lines do.",
+            ],
           },
         },
         {
@@ -778,14 +1692,43 @@ export const lesson31: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "law", name: "Perpendicular lines", statement: "$m_1\\times m_2=-1$; perpendicular to $m=3$ means $m=-\\frac{1}{3}$." },
-              { kind: "formula", name: "Point-gradient form", statement: "$y-y_1=m(x-x_1)$" },
+              {
+                kind: "law",
+                name: "Perpendicular lines",
+                statement:
+                  "$m_1\\times m_2=-1$; perpendicular to $m=3$ means $m=-\\frac{1}{3}$.",
+              },
+              {
+                kind: "formula",
+                name: "Point-gradient form",
+                statement: "$y-y_1=m(x-x_1)$",
+              },
             ],
             steps: [
-              { reasoning: "Find the perpendicular gradient.", working: "m=-\\frac{1}{3}", marks: 1, markCode: "M" },
-              { reasoning: "Substitute the point.", working: "y-2=-\\frac{1}{3}(x-1)", marks: 1, markCode: "M" },
-              { reasoning: "Expand and simplify.", working: "y=-\\frac{1}{3}x+\\frac{7}{3}", marks: 1, markCode: "M" },
-              { reasoning: "State the equation.", working: "y=-\\frac{1}{3}x+\\frac{7}{3}", marks: 1, markCode: "A" },
+              {
+                reasoning: "Find the perpendicular gradient.",
+                working: "m=-\\frac{1}{3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Substitute the point.",
+                working: "y-2=-\\frac{1}{3}(x-1)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Expand and simplify.",
+                working: "y=-\\frac{1}{3}x+\\frac{7}{3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the equation.",
+                working: "y=-\\frac{1}{3}x+\\frac{7}{3}",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$y=-\\frac{1}{3}x+\\frac{7}{3}$",
             commonErrors: ["Using $m=-3$ instead of $-\\frac{1}{3}$."],
@@ -799,25 +1742,85 @@ export const lesson31: Lesson = {
           parts: [
             { label: "a", prompt: "Find the midpoint of $AB$.", marks: 2 },
             { label: "b", prompt: "Find the gradient of $AB$.", marks: 1 },
-            { label: "c", prompt: "Find the gradient of the perpendicular bisector of $AB$.", marks: 1 },
-            { label: "d", prompt: "Find the equation of the perpendicular bisector of $AB$.", marks: 2 },
+            {
+              label: "c",
+              prompt:
+                "Find the gradient of the perpendicular bisector of $AB$.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "Find the equation of the perpendicular bisector of $AB$.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$" },
-              { kind: "law", name: "Perpendicular lines", statement: "$m_1\\times m_2=-1$." },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement:
+                  "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$",
+              },
+              {
+                kind: "law",
+                name: "Perpendicular lines",
+                statement: "$m_1\\times m_2=-1$.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Average the coordinates.", working: "\\left(\\frac{1+7}{2},\\frac{1+5}{2}\\right)=(4,3)", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "State the midpoint.", working: "(4,3)", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Apply the gradient formula.", working: "m=\\frac{5-1}{7-1}=\\frac{4}{6}=\\frac{2}{3}", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Negative reciprocal of $\\frac{2}{3}$.", working: "m=-\\frac{3}{2}", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Use point-gradient form through the midpoint $(4,3)$.", working: "y-3=-\\frac{3}{2}(x-4)", marks: 1, markCode: "M" },
-              { part: "d", reasoning: "Simplify to $y=mx+c$.", working: "y=-\\frac{3}{2}x+9", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Average the coordinates.",
+                working: "\\left(\\frac{1+7}{2},\\frac{1+5}{2}\\right)=(4,3)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "State the midpoint.",
+                working: "(4,3)",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Apply the gradient formula.",
+                working: "m=\\frac{5-1}{7-1}=\\frac{4}{6}=\\frac{2}{3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Negative reciprocal of $\\frac{2}{3}$.",
+                working: "m=-\\frac{3}{2}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Use point-gradient form through the midpoint $(4,3)$.",
+                working: "y-3=-\\frac{3}{2}(x-4)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning: "Simplify to $y=mx+c$.",
+                working: "y=-\\frac{3}{2}x+9",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) $(4,3)$ (b) $m=\\frac{2}{3}$ (c) $m=-\\frac{3}{2}$ (d) $y=-\\frac{3}{2}x+9$",
-            commonErrors: ["Using the midpoint of $AB$ but the gradient of $AB$ for the bisector — gradients must be perpendicular.", "Sign error in the negative reciprocal."],
+            finalAnswer:
+              "(a) $(4,3)$ (b) $m=\\frac{2}{3}$ (c) $m=-\\frac{3}{2}$ (d) $y=-\\frac{3}{2}x+9$",
+            commonErrors: [
+              "Using the midpoint of $AB$ but the gradient of $AB$ for the bisector — gradients must be perpendicular.",
+              "Sign error in the negative reciprocal.",
+            ],
           },
         },
         {
@@ -837,13 +1840,26 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "law", name: "Perpendicular lines", statement: "$m_1\\times m_2=-1$; the perpendicular gradient is the negative reciprocal." },
+              {
+                kind: "law",
+                name: "Perpendicular lines",
+                statement:
+                  "$m_1\\times m_2=-1$; the perpendicular gradient is the negative reciprocal.",
+              },
             ],
             steps: [
-              { reasoning: "Negative reciprocal of 5 is $-\\frac{1}{5}$; check $5\\times(-\\frac{1}{5})=-1$.", working: "m=-\\frac{1}{5}", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "Negative reciprocal of 5 is $-\\frac{1}{5}$; check $5\\times(-\\frac{1}{5})=-1$.",
+                working: "m=-\\frac{1}{5}",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(a)** $m=-\\frac{1}{5}$",
-            commonErrors: ["Writing $m=\\frac{1}{5}$ without the negative sign."],
+            commonErrors: [
+              "Writing $m=\\frac{1}{5}$ without the negative sign.",
+            ],
           },
         },
         {
@@ -863,13 +1879,105 @@ export const lesson31: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Midpoint", statement: "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$; rearrange to find the missing endpoint." },
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement:
+                  "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$; rearrange to find the missing endpoint.",
+              },
             ],
             steps: [
-              { reasoning: "$x_2=2\\times3-1=5$, $y_2=2\\times4-2=6$.", working: "(5,6)", marks: 1, markCode: "M" },
+              {
+                reasoning: "$x_2=2\\times3-1=5$, $y_2=2\\times4-2=6$.",
+                working: "(5,6)",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(d)** $(5,6)$",
-            commonErrors: ["Averaging again to get $(2,3)$ instead of doubling and subtracting."],
+            commonErrors: [
+              "Averaging again to get $(2,3)$ instead of doubling and subtracting.",
+            ],
+          },
+        },
+        {
+          id: "ciem-u3-parallel-perpendicular-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "Points $A(1,3)$ and $B(7,5)$ are shown. Find (a) the coordinates of the midpoint of $AB$ and (b) the equation of the perpendicular bisector of $AB$.",
+          parts: [
+            { label: "a", prompt: "Midpoint of $AB$.", marks: 1 },
+            {
+              label: "b",
+              prompt: "Equation of the perpendicular bisector.",
+              marks: 3,
+            },
+          ],
+          figure: coordFigure({
+            view: { x: [-1, 9], y: [-3, 10] },
+            elements: [
+              ...coordSegment([1, 3], [7, 5]),
+              coordPoint([1, 3], "A $(1,3)$", [0.3, -0.6]),
+              coordPoint([7, 5], "B $(7,5)$", [0.3, 0.4]),
+              coordLineEq(-3, 16, { x: [-1, 9] }, true),
+              coordPoint([4, 4], "midpoint", [0.4, 0.4]),
+              { t: "label", at: [6.5, 8.8], text: "perpendicular bisector" },
+            ],
+            caption:
+              "$AB$ has gradient $\\frac13$, so its bisector has gradient $-3$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Midpoint",
+                statement:
+                  "$M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)$",
+              },
+              {
+                kind: "law",
+                name: "Perpendicular bisector",
+                statement:
+                  "Passes through the midpoint with gradient = negative reciprocal of $AB$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Average the coordinates.",
+                working: "\\left(\\frac{1+7}{2},\\frac{3+5}{2}\\right)=(4,4)",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Gradient of $AB$ is $\\frac{5-3}{7-1}=\\frac13$.",
+                working: "m_{AB}=\\frac13",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Perpendicular gradient is $-3$; through $(4,4)$: $y-4=-3(x-4)$.",
+                working: "y=-3x+16",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "State the equation in a standard form.",
+                working: "y=-3x+16\\ \\checkmark",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "(a) $(4,4)$ (b) $y=-3x+16$",
+            commonErrors: [
+              "Using gradient $\\frac13$ for the bisector instead of the negative reciprocal $-3$.",
+              "Forgetting the bisector must pass through the midpoint.",
+            ],
           },
         },
       ],
@@ -879,7 +1987,8 @@ export const lesson31: Lesson = {
     {
       id: "ciem-u3-straight-lines-notes",
       title: "Straight lines — revision notes",
-      summary: "Gradients, equations of lines, parallel and perpendicular relationships, midpoints and distances.",
+      summary:
+        "Gradients, equations of lines, parallel and perpendicular relationships, midpoints and distances.",
       sections: [
         {
           heading: "Gradient",

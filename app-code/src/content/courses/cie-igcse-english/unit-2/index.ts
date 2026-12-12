@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "ciege-u2",
   code: "2",
   title: "Analysing Writers' Craft",
-  description: "Figurative language, tone and mood, structure and narrative technique for IGCSE comprehension questions.",
+  description:
+    "Figurative language, tone and mood, structure and narrative technique for IGCSE comprehension questions.",
   lessons: [lesson21, lesson22, lesson23],
 };

@@ -522,8 +522,7 @@ export const lesson11: Lesson = {
               },
               {
                 part: "b",
-                reasoning:
-                  "Gap suggests class-linked structural disadvantage.",
+                reasoning: "Gap suggests class-linked structural disadvantage.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -626,7 +625,8 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Common sense assumes crime = individual moral failure.",
+                reasoning:
+                  "Common sense assumes crime = individual moral failure.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -718,7 +718,8 @@ export const lesson11: Lesson = {
             },
             {
               label: "e",
-              prompt: "Apply the sociological imagination to a named social issue.",
+              prompt:
+                "Apply the sociological imagination to a named social issue.",
               marks: 3,
             },
           ],
@@ -1117,7 +1118,8 @@ export const lesson11: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "Society shaped by class conflict over economic resources.",
+            finalAnswer:
+              "Society shaped by class conflict over economic resources.",
             commonErrors: ["Defining as gender-focused."],
           },
         },
@@ -1216,7 +1218,8 @@ export const lesson11: Lesson = {
               },
               { reasoning: "Clear comparison.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Feminism=gender/patriarchy; interactionism=micro-level meaning.",
+            finalAnswer:
+              "Feminism=gender/patriarchy; interactionism=micro-level meaning.",
             commonErrors: ["Only describing one theory."],
           },
         },
@@ -1345,22 +1348,26 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Functionalist: crime as dysfunction/deviance from shared norms.",
+                reasoning:
+                  "Functionalist: crime as dysfunction/deviance from shared norms.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Marxist: crime linked to class inequality/exploitation.",
+                reasoning:
+                  "Marxist: crime linked to class inequality/exploitation.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Functionalist may see crime as inevitable/social control failure.",
+                reasoning:
+                  "Functionalist may see crime as inevitable/social control failure.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Marxist sees crime as response to capitalist structure.",
+                reasoning:
+                  "Marxist sees crime as response to capitalist structure.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1390,7 +1397,8 @@ export const lesson11: Lesson = {
             { label: "b", prompt: "Define feminism.", marks: 1 },
             {
               label: "c",
-              prompt: "Compare functionalism and Marxism in their view of society.",
+              prompt:
+                "Compare functionalism and Marxism in their view of society.",
               marks: 2,
             },
             {

@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "bio9-u1-lesson-1-3",
@@ -53,10 +59,42 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "Feedback loops",
+            figure: processFigure(
+              [
+                { title: "Stimulus", subtitle: "Change from set point", icon: "zap" },
+                { title: "Receptor", subtitle: "Detects the change", icon: "microscope" },
+                { title: "Control center", subtitle: "Compares with set point", icon: "brain" },
+                { title: "Effector", subtitle: "Produces a response", icon: "repeat" },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption: "A feedback loop: the response feeds back to reduce or amplify the stimulus",
+              },
+            ),
             body: "A feedback loop has a **stimulus**, a **receptor** that detects it, a **control center** (such as the brain or pancreas) that compares the value with the set point, and an **effector** that produces a response.\n\n- **Negative feedback** reverses the change. It keeps conditions stable, so most homeostatic systems use it.\n- **Positive feedback** amplifies the change. It is rare, for example the contractions of childbirth (oxytocin) and blood clotting, and it ends when the event is complete.",
           },
           {
             heading: "Body temperature and blood glucose",
+            figure: compareTables(
+              {
+                title: "Body temperature control",
+                columns: ["Condition", "Response"],
+                rows: [
+                  ["Too hot", "Sweating; vasodilation (lose heat)"],
+                  ["Too cold", "Shivering; vasoconstriction (keep heat)"],
+                ],
+              },
+              {
+                title: "Blood glucose control",
+                columns: ["Condition", "Hormone", "Effect"],
+                rows: [
+                  ["Glucose high", "Insulin", "Cells take up glucose; store as glycogen"],
+                  ["Glucose low", "Glucagon", "Liver breaks down glycogen to glucose"],
+                ],
+              },
+              { caption: "Two negative-feedback homeostatic systems" },
+            ),
             body: "**Temperature:** The brain (hypothalamus) detects a change from about $37^\\circ\\text{C}$. If too hot, sweating and vasodilation (widening of skin blood vessels) lose heat. If too cold, shivering and vasoconstriction conserve and produce heat.\n\n**Blood glucose:** After a meal, rising glucose causes the pancreas to release **insulin**, which causes cells and the liver to take up glucose and store it as glycogen, so blood glucose falls. When glucose falls, the pancreas releases **glucagon**, which causes the liver to break down glycogen and release glucose. In type 1 diabetes, the body makes too little insulin, so glucose stays high.",
           },
         ],
@@ -77,6 +115,16 @@ export const lesson13: Lesson = {
         workedExample: {
           problem:
             "Blood glucose is 140 mg/dL after a meal. The normal set point is 90 mg/dL. By what percent is it above the set point?",
+          figure: acctTable(
+            ["Quantity", "Value (mg/dL)", "Working"],
+            [
+              ["Measured glucose", "140", "—"],
+              ["Set point", "90", "—"],
+              ["Difference", "50", "$140-90$"],
+              ["Percent above", "?", "$\\dfrac{50}{90}\\times100$"],
+            ],
+            { caption: "Expressing a glucose reading as a percent above the set point" },
+          ),
           solution:
             "Difference: $140-90=50$. Percent: $\\dfrac{50}{90}\\times100=55.6\\%$ above the set point. Insulin release will start negative feedback to lower it.",
         },
@@ -125,6 +173,14 @@ export const lesson13: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A person's blood glucose is 126 mg/dL. The set point is 90 mg/dL.\n\nCalculate by what percent the blood glucose is above the set point.",
+          figure: acctTable(
+            ["Quantity", "Value (mg/dL)"],
+            [
+              ["Measured glucose", "126"],
+              ["Set point", "90"],
+            ],
+            { caption: "Blood glucose data for the percent calculation" },
+          ),
           response: {
             type: "numeric",
             parts: [
@@ -224,6 +280,23 @@ export const lesson13: Lesson = {
           difficulty: "challenge",
           totalMarks: 8,
           stem: "A person eats a meal rich in carbohydrates. Their blood glucose concentration rises from 90 mg/dL to 150 mg/dL, then returns to 90 mg/dL after two hours.",
+          figure: graphFigure({
+            x: [0, 2],
+            y: [0, 180],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 90],
+                  [0.5, 150],
+                  [2, 90],
+                ],
+                label: "blood glucose (mg/dL)",
+              },
+            ],
+            points: [{ at: [0.5, 150], label: "peak after meal" }],
+            caption: "Blood glucose concentration over two hours after a carbohydrate meal",
+          }),
           parts: [
             {
               label: "a",
@@ -348,10 +421,31 @@ export const lesson13: Lesson = {
         sections: [
           {
             heading: "From cells to organisms",
+            figure: processFigure(
+              [
+                { title: "Cell", subtitle: "Specialized by differentiation", icon: "circle-dot" },
+                { title: "Tissue", subtitle: "Similar cells, one function", icon: "network" },
+                { title: "Organ", subtitle: "Several tissues together", icon: "repeat" },
+                { title: "Organ system", subtitle: "Organs for a body function", icon: "globe" },
+                { title: "Organism", subtitle: "All systems integrated", icon: "check-circle" },
+              ],
+              { layout: "row", caption: "Levels of biological organization" },
+            ),
             body: "Multicellular organisms are organized in levels:\n\n**cell, tissue, organ, organ system, organism**\n\n- Cells specialize through differentiation, so they have shapes suited to their functions (for example, muscle cells with many mitochondria).\n- A **tissue** is a group of similar cells, such as muscle tissue.\n- An **organ** is made of several tissues. The stomach contains muscle, epithelial, glandular and nervous tissue.\n- An **organ system** is a group of organs working together, such as the digestive system.",
           },
           {
             heading: "Systems working together",
+            figure: acctTable(
+              ["Organ system", "Main job", "Supplies / removes"],
+              [
+                ["Digestive", "Breaks food into nutrients", "Nutrients to blood"],
+                ["Circulatory", "Transports materials", "O$_2$, glucose, CO$_2$"],
+                ["Respiratory", "Gas exchange in alveoli", "O$_2$ in, CO$_2$ out"],
+                ["Nervous + endocrine", "Coordinates responses", "Signals and hormones"],
+                ["Excretory", "Removes metabolic wastes", "Urea, excess water"],
+              ],
+              { caption: "How major organ systems interact" },
+            ),
             body: "Organ systems interact. The digestive system breaks food into nutrients, the circulatory system carries them to cells, and the respiratory system supplies oxygen for respiration. The nervous and endocrine systems coordinate everything, and the excretory system removes wastes.\n\nIf one system fails, others are affected. For example, if the heart cannot pump well, tissues receive less oxygen and glucose. This interdependence is why the whole organism's homeostasis depends on all levels working together.",
           },
         ],
@@ -372,6 +466,16 @@ export const lesson13: Lesson = {
         workedExample: {
           problem:
             "Classify the following levels from smallest to largest: heart, cardiac muscle cell, circulatory system, cardiac muscle tissue.",
+          figure: acctTable(
+            ["Structure", "Level to identify"],
+            [
+              ["heart", "?"],
+              ["cardiac muscle cell", "?"],
+              ["circulatory system", "?"],
+              ["cardiac muscle tissue", "?"],
+            ],
+            { caption: "Structures to place in order of biological organization" },
+          ),
           solution:
             "Cardiac muscle cell (cell), cardiac muscle tissue (tissue), heart (organ), circulatory system (organ system).",
         },
@@ -506,6 +610,15 @@ export const lesson13: Lesson = {
           difficulty: "challenge",
           totalMarks: 8,
           stem: "A student studies the stomach. It is an organ with an inner lining of epithelial tissue that secretes acid and enzymes, a layer of smooth muscle tissue, and nervous tissue.",
+          figure: acctTable(
+            ["Tissue in stomach", "Role"],
+            [
+              ["Epithelial (lining)", "Secretes acid and enzymes"],
+              ["Smooth muscle", "Churns and mixes food"],
+              ["Nervous", "Coordinates contraction and secretion"],
+            ],
+            { caption: "Tissues of the stomach and their roles" },
+          ),
           parts: [
             {
               label: "a",
@@ -621,6 +734,85 @@ export const lesson13: Lesson = {
             ],
             examinerNote:
               "(e) Allow any valid example, for example heart failure reducing oxygen delivery. Allow 'peristalsis' for churning.",
+          },
+        },
+        {
+          id: "bio9-u1-organization-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table lists five structures from a human. Use it to answer the questions.",
+          figure: acctTable(
+            ["Structure", "Description"],
+            [
+              ["Red blood cell", "Carries oxygen; no nucleus"],
+              ["Cardiac muscle", "Tissue that contracts the heart"],
+              ["Heart", "Pumps blood; several tissues"],
+              ["Circulatory system", "Heart, blood vessels and blood"],
+              ["Human body", "All organ systems integrated"],
+            ],
+            { caption: "Structures at different levels of biological organization" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "Arrange the five structures from the smallest level of organization to the largest.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why the heart is an organ and not a tissue.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Levels of organization",
+                statement:
+                  "Cell, tissue, organ, organ system, organism — each built from the level below.",
+              },
+              {
+                kind: "definition",
+                name: "Organ",
+                statement:
+                  "An organ contains several different tissues working together for one function.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Correct order: red blood cell, cardiac muscle, heart, circulatory system, human body.",
+                marks: 2,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The heart contains several different tissues (muscle, nervous, connective, epithelial).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Those tissues work together to pump blood — one organ-level function.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer:
+              "(a) Red blood cell → cardiac muscle → heart → circulatory system → human body (b) It is made of several different tissues working together to pump blood.",
+            commonErrors: [
+              "Placing the heart before cardiac muscle or calling cardiac muscle an organ.",
+              "Saying the heart is an organ because it is 'big'.",
+            ],
+            examinerNote:
+              "(a) Allow 1 mark if only one pair is swapped. (b) Accept 'more than one type of tissue' plus a function.",
           },
         },
       ],

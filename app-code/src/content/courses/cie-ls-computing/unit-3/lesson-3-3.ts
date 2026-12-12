@@ -299,8 +299,7 @@ export const lesson33: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "It retrieves, filters or updates selected data",
+            finalAnswer: "It retrieves, filters or updates selected data",
           },
         },
         {
@@ -393,7 +392,7 @@ export const lesson33: Lesson = {
               { id: "b", text: "It makes every field a number" },
               {
                 id: "c",
-                text: "It uniquely identifies each record"
+                text: "It uniquely identifies each record",
               },
               { id: "d", text: "It removes the need for queries" },
             ],
@@ -451,8 +450,7 @@ export const lesson33: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "SELECT name, email FROM members WHERE active = TRUE",
+            finalAnswer: "SELECT name, email FROM members WHERE active = TRUE",
           },
         },
         {
@@ -510,7 +508,7 @@ export const lesson33: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Filters records using a condition"
+                text: "Filters records using a condition",
               },
               { id: "b", text: "Deletes all fields" },
               { id: "c", text: "Sorts alphabetically every time" },
@@ -547,7 +545,8 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Database design",
-                statement: "Use atomic fields that identify each required attribute.",
+                statement:
+                  "Use atomic fields that identify each required attribute.",
               },
             ],
             steps: [
@@ -558,7 +557,8 @@ export const lesson33: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Include bookID or bookTitle to identify the borrowed item.",
+                reasoning:
+                  "Include bookID or bookTitle to identify the borrowed item.",
                 marks: 1,
                 markCode: "M",
               },
@@ -849,7 +849,10 @@ export const lesson33: Lesson = {
             choices: [
               { id: "a", text: "A network cable" },
               { id: "b", text: "A type of strong password" },
-              { id: "c", text: "Software designed to harm or disrupt a system" },
+              {
+                id: "c",
+                text: "Software designed to harm or disrupt a system",
+              },
               { id: "d", text: "A database field" },
             ],
             correctChoiceId: "c",
@@ -864,7 +867,8 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Malware includes viruses, worms and other harmful programs.",
+                reasoning:
+                  "Malware includes viruses, worms and other harmful programs.",
                 marks: 1,
                 markCode: "A",
               },
@@ -889,8 +893,7 @@ export const lesson33: Lesson = {
               {
                 kind: "technique",
                 name: "Password strength",
-                statement:
-                  "Length and mixed character types improve security.",
+                statement: "Length and mixed character types improve security.",
               },
             ],
             steps: [
@@ -901,7 +904,8 @@ export const lesson33: Lesson = {
                 part: "a",
               },
               {
-                reasoning: "Lowercase, uppercase, digits and symbols are four types.",
+                reasoning:
+                  "Lowercase, uppercase, digits and symbols are four types.",
                 marks: 1,
                 markCode: "A",
                 part: "b",
@@ -954,13 +958,13 @@ export const lesson33: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Verify the sender and avoid entering credentials on suspicious pages"
+                text: "Verify the sender and avoid entering credentials on suspicious pages",
               },
               { id: "b", text: "Disable all updates permanently" },
               { id: "c", text: "Share the password with friends" },
               {
                 id: "d",
-                text: "Click every link quickly before it expires"
+                text: "Click every link quickly before it expires",
               },
             ],
             correctChoiceId: "a",
@@ -1034,7 +1038,7 @@ export const lesson33: Lesson = {
               { id: "a", text: "It deletes the sender's account" },
               {
                 id: "b",
-                text: "The intercepted data appears scrambled without the decryption key"
+                text: "The intercepted data appears scrambled without the decryption key",
               },
               { id: "c", text: "It stops packets from being sent" },
               { id: "d", text: "It makes passwords unnecessary" },
@@ -1046,7 +1050,8 @@ export const lesson33: Lesson = {
               {
                 kind: "definition",
                 name: "Encryption",
-                statement: "Data is scrambled so only authorised parties can read it.",
+                statement:
+                  "Data is scrambled so only authorised parties can read it.",
               },
             ],
             steps: [
@@ -1156,7 +1161,7 @@ export const lesson33: Lesson = {
               { id: "b", text: "A network protocol" },
               {
                 id: "c",
-                text: "The permanent record of a person's online activity"
+                text: "The permanent record of a person's online activity",
               },
               { id: "d", text: "A type of computer virus" },
             ],
@@ -1172,13 +1177,13 @@ export const lesson33: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Posts, messages and uploads can remain available online.",
+                reasoning:
+                  "Posts, messages and uploads can remain available online.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "The permanent record of a person's online activity",
+            finalAnswer: "The permanent record of a person's online activity",
           },
         },
         {
@@ -1279,10 +1284,13 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Post the password publicly so others can check it" },
+              {
+                id: "a",
+                text: "Post the password publicly so others can check it",
+              },
               {
                 id: "b",
-                text: "Do not share it; verify through an official channel and report the message"
+                text: "Do not share it; verify through an official channel and report the message",
               },
               {
                 id: "c",
@@ -1290,7 +1298,7 @@ export const lesson33: Lesson = {
               },
               {
                 id: "d",
-                text: "Reply immediately with the password"
+                text: "Reply immediately with the password",
               },
             ],
             correctChoiceId: "b",

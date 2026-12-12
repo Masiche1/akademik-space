@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson102: Lesson = {
   id: "edps1-u1-lesson-1-2",
@@ -29,10 +30,37 @@ export const lesson102: Lesson = {
           {
             heading: "Main body parts",
             body: "**Head**: brain, eyes (see), ears (hear), nose (smell), mouth/tongue (taste, eat). **Body**: heart (pump blood), lungs (breathe), stomach (digest food), arms and legs (move).",
+            figure: acctTable(
+              ["Body part", "Its job"],
+              [
+                ["Eyes", "See"],
+                ["Ears", "Hear"],
+                ["Nose", "Smell"],
+                ["Heart", "Pump blood"],
+                ["Lungs", "Breathe"],
+              ],
+              {
+                title: "Body parts and their jobs",
+                caption: "Each part does a special job.",
+              },
+            ),
           },
           {
             heading: "Keeping healthy",
             body: "We keep our bodies healthy by: eating healthy food, drinking water, exercising, sleeping, washing, and visiting the doctor when sick.",
+            figure: acctTable(
+              ["Healthy habit", "Why it helps"],
+              [
+                ["Eat healthy food", "Gives us energy"],
+                ["Exercise", "Makes muscles strong"],
+                ["Sleep", "Helps us grow"],
+                ["Wash", "Keeps germs away"],
+              ],
+              {
+                title: "Keeping healthy",
+                caption: "Good habits keep our bodies healthy.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -44,6 +72,19 @@ export const lesson102: Lesson = {
           problem: "Which body parts help you taste food?",
           solution:
             "Tongue and mouth — taste buds detect sweet, salty, sour, bitter.",
+          figure: acctTable(
+            ["Taste", "Example"],
+            [
+              ["Sweet", "Apple"],
+              ["Salty", "Chips"],
+              ["Sour", "Lemon"],
+              ["Bitter", "Dark chocolate"],
+            ],
+            {
+              title: "What the tongue tastes",
+              caption: "Taste buds detect sweet, salty, sour and bitter.",
+            },
+          ),
         },
       },
       questions: [
@@ -176,10 +217,33 @@ export const lesson102: Lesson = {
           {
             heading: "Growing up",
             body: "Humans grow from babies to children to adults. We get taller, stronger, learn new skills. Growth happens over many years.",
+            figure: processFigure(
+              [
+                { title: "Baby", subtitle: "Crawls and learns" },
+                { title: "Child", subtitle: "Walks and talks" },
+                { title: "Adult", subtitle: "Fully grown" },
+              ],
+              {
+                layout: "row",
+                caption: "Humans grow through life stages.",
+              },
+            ),
           },
           {
             heading: "Changes over time",
             body: "We lose baby teeth and grow adult teeth. Our bodies change shape. We learn to walk, talk, read. Each stage has new abilities.",
+            figure: acctTable(
+              ["Change", "Example"],
+              [
+                ["Teeth", "Lose baby teeth, grow adult teeth"],
+                ["Skills", "Learn to walk, talk, read"],
+                ["Body", "Gets taller and stronger"],
+              ],
+              {
+                title: "Changes over time",
+                caption: "Each stage brings new abilities.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -190,6 +254,17 @@ export const lesson102: Lesson = {
         workedExample: {
           problem: "Name two things babies can't do that adults can.",
           solution: "Walk and talk — these develop over time.",
+          figure: acctTable(
+            ["Skill", "Baby", "Adult"],
+            [
+              ["Walk", "no", "yes"],
+              ["Talk", "no", "yes"],
+            ],
+            {
+              title: "New skills",
+              caption: "Babies cannot walk or talk yet; adults can.",
+            },
+          ),
         },
       },
       questions: [
@@ -317,6 +392,53 @@ export const lesson102: Lesson = {
             ],
             finalAnswer: "baby → child → teenager → adult",
             commonErrors: ["Wrong order."],
+          },
+        },
+        {
+          id: "edps1-u1-gr-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Look at the life stages in the table. Which stage is a 15-year-old in?",
+          figure: acctTable(
+            ["Stage", "Rough age"],
+            [
+              ["Baby", "0–2"],
+              ["Child", "3–12"],
+              ["Teenager", "13–19"],
+              ["Adult", "20+"],
+            ],
+            {
+              title: "Life stages",
+              caption: "Match the age to the stage.",
+            },
+          ),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Baby" },
+              { id: "b", text: "Child" },
+              { id: "c", text: "Teenager" },
+              { id: "d", text: "Adult" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Life stages",
+                statement: "13–19 years = teenager.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "15 is between 13 and 19, so teenager.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** Teenager",
+            commonErrors: ["Choosing child because 15 is still young."],
           },
         },
       ],

@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "edm9-u3",
   code: "3",
   title: "Geometry and Measures",
-  description: "Use Pythagoras' theorem and right-angled trigonometry, calculate with arcs, sectors and cylinders, and reason about congruent and similar shapes.",
+  description:
+    "Use Pythagoras' theorem and right-angled trigonometry, calculate with arcs, sectors and cylinders, and reason about congruent and similar shapes.",
   lessons: [lesson31, lesson32, lesson33],
 };

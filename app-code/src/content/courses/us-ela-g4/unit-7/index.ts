@@ -9,6 +9,7 @@ export const unit7: Unit = {
   id: "ela4-u7",
   code: "7",
   title: "Writing Informative",
-  description: "Introduce topics clearly, group related information, develop with facts and details.",
+  description:
+    "Introduce topics clearly, group related information, develop with facts and details.",
   lessons: [lesson71, lesson72, lesson73, lesson74, lesson75],
 };

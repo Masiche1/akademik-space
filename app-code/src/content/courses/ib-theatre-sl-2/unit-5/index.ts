@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "theatre-u5",
   code: "5",
   title: "Directing and Production",
-  description: "Develop directorial interpretation and rehearsal skills, and apply design elements — set, costume, lighting, sound — to create cohesive productions.",
+  description:
+    "Develop directorial interpretation and rehearsal skills, and apply design elements — set, costume, lighting, sound — to create cohesive productions.",
   lessons: [lesson51, lesson52, lesson53],
 };

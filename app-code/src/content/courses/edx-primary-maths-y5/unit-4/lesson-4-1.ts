@@ -34,6 +34,21 @@ export const lesson41: Lesson = {
           {
             heading: "Expressions",
             body: "An expression like '3 more than a number' is n + 3; '4 times a number' is 4n; 'half of a number' is n/2. Expressions have no equals sign. You can evaluate them by substituting a value: 3n + 2 when n = 5 gives 17.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Words to algebra",
+                  columns: ["Words", "Expression"],
+                  rows: [
+                    ["3 more than n", "$n + 3$"],
+                    ["4 times n", "$4n$"],
+                    ["half of n", "$\\frac{n}{2}$"],
+                    ["5 less than n", "$n - 5$"],
+                  ],
+                },
+              ],
+            },
           },
           {
             heading: "Simplifying",
@@ -49,6 +64,21 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Simplify 5n + 3n - 2n",
           solution: "5n + 3n = 8n; 8n - 2n = 6n.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Combining like terms",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Start", "$5n + 3n - 2n$", ""],
+                  ["Add n terms", "$5n + 3n$", "$8n - 2n$"],
+                  ["Subtract", "$8n - 2n$", "$6n$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -162,6 +192,53 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong factor."],
           },
         },
+        {
+          id: "edpm5-u4-ex-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows values of the expression $3n + 2$ for different values of $n$. What is the value of the expression when $n = 6$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Values of 3n + 2",
+                columns: ["n", "1", "2", "3", "4"],
+                rows: [["3n + 2", "5", "8", "11", "14"]],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Value", answer: 20, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Substitution",
+                statement: "Pattern increases by 3; $3 \\times 6 + 2 = 20$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The expression adds 3 each time n increases by 1, so for n = 6: 14 + 3 + 3 = 20 (or 3 × 6 + 2).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$3 \\times 6 + 2 = 20$.",
+                working: "3 × 6 + 2 = 20",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "20",
+            commonErrors: [
+              "Answering 18 (3 × 6, forgetting +2) or 23 (adding 3 nine times).",
+            ],
+          },
+        },
       ],
     },
     {
@@ -177,6 +254,24 @@ export const lesson41: Lesson = {
           {
             heading: "Two-step equations",
             body: "Solve 2x + 5 = 17: first subtract 5 → 2x = 12; then divide by 2 → x = 6. Work in reverse order of operations. For 4x - 3 = 13: add 3 → 4x = 16; divide by 4 → x = 4.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Solving 2x + 5 = 17",
+                  columns: ["Step", "Operation", "Equation"],
+                  rows: [
+                    ["Start", "", "$2x + 5 = 17$"],
+                    ["1", "Subtract 5", "$2x = 12$"],
+                    ["2", "Divide by 2", "$x = 6$"],
+                    ["Check", "Substitute", "$2(6) + 5 = 17$ ✓"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+              caption:
+                "Undo operations in reverse order: addition/subtraction first, then multiplication/division.",
+            },
           },
         ],
         keyFormulas: [
@@ -185,6 +280,21 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Solve 5x - 8 = 22",
           solution: "5x = 30; x = 6.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving 5x - 8 = 22",
+                columns: ["Step", "Operation", "Result"],
+                rows: [
+                  ["1", "Add 8", "$5x = 30$"],
+                  ["2", "Divide by 5", "$x = 6$"],
+                  ["Check", "$5(6) - 8$", "$= 22$ ✓"],
+                ],
+                strongRows: [1],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -290,6 +400,56 @@ export const lesson41: Lesson = {
             commonErrors: ["Wrong expansion."],
           },
         },
+        {
+          id: "edpm5-u4-eq-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the steps for solving $4x - 3 = 13$, but the final answer is missing. What is $x$?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Solving 4x - 3 = 13",
+                columns: ["Step", "Operation", "Equation"],
+                rows: [
+                  ["Start", "", "$4x - 3 = 13$"],
+                  ["1", "Add 3", "$4x = 16$"],
+                  ["2", "Divide by 4", "$x = ?$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "x", answer: 4, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Two-step equations",
+                statement: "$4x = 16 \\Rightarrow x = 16 \\div 4 = 4$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the last equation from the table: $4x = 16$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$x = 16 \\div 4 = 4$.",
+                working: "16 ÷ 4 = 4",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$x = 4$",
+            commonErrors: [
+              "Dividing 13 by 4 instead of using the rearranged equation.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -301,6 +461,52 @@ export const lesson41: Lesson = {
           {
             heading: "Ratio",
             body: "A ratio compares quantities: 'red to blue is 3:5' means 3 red for every 5 blue. Write as 3:5 or '3 parts red, 5 parts blue'. Total parts = 8. To find one part: divide total by total parts.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 20], y: [-1, 4] },
+              grid: false,
+              axes: false,
+              elements: [
+                {
+                  t: "region",
+                  points: [
+                    [0, 1.5],
+                    [6, 1.5],
+                    [6, 2.5],
+                    [0, 2.5],
+                  ],
+                  fill: "url(#g-rose)",
+                },
+                {
+                  t: "region",
+                  points: [
+                    [8, 1.5],
+                    [18, 1.5],
+                    [18, 2.5],
+                    [8, 2.5],
+                  ],
+                  fill: "url(#g-blue)",
+                },
+                { t: "segment", from: [2, 1.5], to: [2, 2.5] },
+                { t: "segment", from: [4, 1.5], to: [4, 2.5] },
+                { t: "segment", from: [10, 1.5], to: [10, 2.5] },
+                { t: "segment", from: [12, 1.5], to: [12, 2.5] },
+                { t: "segment", from: [14, 1.5], to: [14, 2.5] },
+                { t: "segment", from: [16, 1.5], to: [16, 2.5] },
+                { t: "label", at: [3, 1.1], text: "Red", offset: [0, 0] },
+                { t: "label", at: [13, 1.1], text: "Blue", offset: [0, 0] },
+                { t: "label", at: [3, 3.1], text: "3 parts", offset: [0, 0] },
+                { t: "label", at: [13, 3.1], text: "5 parts", offset: [0, 0] },
+                {
+                  t: "label",
+                  at: [9, 0.4],
+                  text: "Red : Blue = $3 : 5$",
+                  offset: [0, 0],
+                },
+              ],
+              caption:
+                "The bars are split into equal parts: red has 3 parts, blue has 5 parts.",
+            },
           },
           {
             heading: "Sharing in ratio",
@@ -316,6 +522,23 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Share 60 sweets in ratio 2:3",
           solution: "Total parts = 5; one part = 12; shares are 24 and 36.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Sharing 60 sweets in 2:3",
+                columns: ["Step", "Working", "Value"],
+                rows: [
+                  ["Total parts", "$2 + 3$", "5"],
+                  ["One part", "$60 \\div 5$", "12"],
+                  ["First share", "$2 \\times 12$", "24 sweets"],
+                  ["Second share", "$3 \\times 12$", "36 sweets"],
+                  ["Check", "$24 + 36$", "$= 60$ ✓"],
+                ],
+                strongRows: [2, 3],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -437,6 +660,86 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "140 g",
             commonErrors: ["Wrong scaling."],
+          },
+        },
+        {
+          id: "edpm5-u4-ra-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar model shows 50 counters shared between Jo and Sam in the ratio 2 : 3. How many counters does Sam get?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 24], y: [-1, 8] },
+            grid: false,
+            axes: false,
+            elements: [
+              {
+                t: "region",
+                points: [
+                  [0, 5.4],
+                  [8, 5.4],
+                  [8, 6.2],
+                  [0, 6.2],
+                ],
+                fill: "url(#g-blue)",
+              },
+              {
+                t: "region",
+                points: [
+                  [10, 5.4],
+                  [22, 5.4],
+                  [22, 6.2],
+                  [10, 6.2],
+                ],
+                fill: "url(#g-amber)",
+              },
+              { t: "segment", from: [4, 5.4], to: [4, 6.2] },
+              { t: "segment", from: [14, 5.4], to: [14, 6.2] },
+              { t: "segment", from: [18, 5.4], to: [18, 6.2] },
+              { t: "label", at: [4, 6.8], text: "Jo $?$", offset: [0, 0] },
+              { t: "label", at: [16, 6.8], text: "Sam $?$", offset: [0, 0] },
+              {
+                t: "label",
+                at: [11, 4.8],
+                text: "50 counters shared in the ratio $2 : 3$",
+                offset: [0, 0],
+              },
+              { t: "label", at: [4, 0.9], text: "2 parts", offset: [0, 0] },
+              { t: "label", at: [16, 0.9], text: "3 parts", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Sam's counters", answer: 30, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Ratio share",
+                statement:
+                  "Total parts $= 5$; one part $= 50 \\div 5 = 10$; Sam gets $3 \\times 10 = 30$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The figure shows Jo has 2 parts and Sam has 3 parts, so total parts = 5.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "One part $= 50 \\div 5 = 10$; Sam's share $= 3 \\times 10 = 30$ counters.",
+                working: "50 ÷ 5 = 10; 3 × 10 = 30",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "30 counters",
+            commonErrors: [
+              "Sharing equally (25 each) or using 2 parts for Sam.",
+            ],
           },
         },
       ],
@@ -590,6 +893,22 @@ export const lesson41: Lesson = {
           {
             heading: "Mean, range and mode",
             body: "Year 5 introduces the mean (average): add all values then divide by how many. Mode = most frequent; range = largest minus smallest. These help summarise data in one number.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Data: 4, 8, 6, 10, 2",
+                  columns: ["Statistic", "Working", "Value"],
+                  rows: [
+                    ["Sum", "$4+8+6+10+2$", "30"],
+                    ["Mean", "$30 \\div 5$", "6"],
+                    ["Range", "$10 - 2$", "8"],
+                    ["Mode", "no repeats", "none"],
+                  ],
+                  strongRows: [1],
+                },
+              ],
+            },
           },
         ],
         keyFormulas: [
@@ -599,6 +918,21 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Find the mean of 4, 8, 6, 10, 2",
           solution: "Sum = 30; count = 5; mean = 6.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Mean of 4, 8, 6, 10, 2",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Add all values", "$4+8+6+10+2$", "30"],
+                  ["Count values", "", "5"],
+                  ["Divide", "$30 \\div 5$", "6"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -710,6 +1044,68 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Rises then falls; range 6°C",
             commonErrors: ["Wrong trend or range."],
+          },
+        },
+        {
+          id: "edpm5-u4-st-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the temperature at six times during the day. What is the range of the temperatures recorded?",
+          figure: {
+            kind: "graph",
+            x: [0, 5],
+            y: [8, 18],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 10],
+                  [1, 12],
+                  [2, 14],
+                  [3, 16],
+                  [4, 14],
+                  [5, 12],
+                ],
+              },
+            ],
+            points: [
+              { at: [0, 10], label: "10" },
+              { at: [3, 16], label: "16" },
+              { at: [5, 12], label: "12" },
+            ],
+            caption: "Temperatures (°C) at six times of day, against time.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Range", answer: 6, tolerance: 0, unit: "°C" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Range",
+                statement:
+                  "Highest = 16°C, lowest = 10°C; range $= 16 - 10 = 6$°C.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "From the graph, the highest point is 16°C and the lowest is 10°C.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Range $= 16 - 10 = 6$°C.",
+                working: "16 − 10 = 6",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "6°C",
+            commonErrors: [
+              "Finding the mean instead of the range, or subtracting wrong values.",
+            ],
           },
         },
       ],

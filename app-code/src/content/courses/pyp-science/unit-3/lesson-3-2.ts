@@ -11,18 +11,42 @@ export const lesson32: Lesson = {
     "PYP transdisciplinary theme: How the World Works",
   ],
   vocabulary: [
-    { term: "Sun", definition: "A star that gives Earth light and heat; it is much bigger than Earth." },
-    { term: "Earth", definition: "Our planet — the third from the Sun, where we live." },
-    { term: "Moon", definition: "Earth's natural satellite — it orbits Earth and reflects sunlight." },
-    { term: "Day and night", definition: "Day is when our part of Earth faces the Sun; night is when it faces away." },
-    { term: "Orbit", definition: "The path an object takes around another — Earth orbits the Sun, Moon orbits Earth." },
-    { term: "Moon phases", definition: "The changing shapes of the Moon we see: new, crescent, half, full." },
+    {
+      term: "Sun",
+      definition:
+        "A star that gives Earth light and heat; it is much bigger than Earth.",
+    },
+    {
+      term: "Earth",
+      definition: "Our planet — the third from the Sun, where we live.",
+    },
+    {
+      term: "Moon",
+      definition:
+        "Earth's natural satellite — it orbits Earth and reflects sunlight.",
+    },
+    {
+      term: "Day and night",
+      definition:
+        "Day is when our part of Earth faces the Sun; night is when it faces away.",
+    },
+    {
+      term: "Orbit",
+      definition:
+        "The path an object takes around another — Earth orbits the Sun, Moon orbits Earth.",
+    },
+    {
+      term: "Moon phases",
+      definition:
+        "The changing shapes of the Moon we see: new, crescent, half, full.",
+    },
   ],
   concepts: [
     {
       id: "pypsc-u3l2-c1-sun-earth",
       title: "The Sun and Earth",
-      skill: "Explain day and night, seasons, and Earth's orbit around the Sun.",
+      skill:
+        "Explain day and night, seasons, and Earth's orbit around the Sun.",
       lesson: {
         sections: [
           {
@@ -35,13 +59,23 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Rotation", statement: "Earth spins on axis every $24$ hours → day and night" },
-          { name: "Revolution", statement: "Earth orbits Sun every $365$ days → one year" },
-          { name: "Seasons cause", statement: "Earth's tilted axis changes sunlight angle" },
+          {
+            name: "Rotation",
+            statement: "Earth spins on axis every $24$ hours → day and night",
+          },
+          {
+            name: "Revolution",
+            statement: "Earth orbits Sun every $365$ days → one year",
+          },
+          {
+            name: "Seasons cause",
+            statement: "Earth's tilted axis changes sunlight angle",
+          },
         ],
         workedExample: {
           problem: "Why do we have day and night?",
-          solution: "Earth rotates on its axis every $24$ hours. The side facing the Sun has day; the side facing away has night.",
+          solution:
+            "Earth rotates on its axis every $24$ hours. The side facing the Sun has day; the side facing away has night.",
         },
       },
       questions: [
@@ -62,13 +96,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Rotation and day/night", statement: "Earth's rotation on its axis causes day and night." },
+              {
+                kind: "definition",
+                name: "Rotation and day/night",
+                statement: "Earth's rotation on its axis causes day and night.",
+              },
             ],
             steps: [
-              { reasoning: "Earth spins every $24$ hours — day side faces Sun, night side faces away.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Earth spins every $24$ hours — day side faces Sun, night side faces away.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Earth spinning on its axis",
-            commonErrors: ["Choosing 'Sun moving around Earth' — the Sun stays still; Earth moves."],
+            commonErrors: [
+              "Choosing 'Sun moving around Earth' — the Sun stays still; Earth moves.",
+            ],
           },
         },
         {
@@ -88,14 +133,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Revolution period", statement: "Earth orbits the Sun once every $365$ days = one year." },
+              {
+                kind: "definition",
+                name: "Revolution period",
+                statement:
+                  "Earth orbits the Sun once every $365$ days = one year.",
+              },
             ],
             steps: [
-              { reasoning: "$365$ days is one year — Earth's orbital period.", marks: 1, markCode: "M" },
+              {
+                reasoning: "$365$ days is one year — Earth's orbital period.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Answer: $365$ days.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "**(c)** $365$ days",
-            commonErrors: ["Choosing $24$ hours — that is Earth's rotation (day/night), not orbit."],
+            commonErrors: [
+              "Choosing $24$ hours — that is Earth's rotation (day/night), not orbit.",
+            ],
           },
         },
         {
@@ -106,15 +162,36 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Seasons and tilt", statement: "Earth's tilted axis means different hemispheres get different sunlight at different times." },
+              {
+                kind: "principle",
+                name: "Seasons and tilt",
+                statement:
+                  "Earth's tilted axis means different hemispheres get different sunlight at different times.",
+              },
             ],
             steps: [
-              { reasoning: "Earth's axis is tilted, not straight up.", marks: 1, markCode: "M" },
-              { reasoning: "When Northern Hemisphere tilts towards Sun, it gets more direct sunlight = summer; Southern tilts away = winter.", marks: 1, markCode: "M" },
-              { reasoning: "Six months later the tilt reverses — seasons swap.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Earth's axis is tilted, not straight up.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "When Northern Hemisphere tilts towards Sun, it gets more direct sunlight = summer; Southern tilts away = winter.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Six months later the tilt reverses — seasons swap.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Earth's tilt means one hemisphere gets more direct sunlight while the other gets less — causing opposite seasons.",
-            commonErrors: ["Saying 'Earth is closer to Sun in summer' — distance is not the cause; tilt is."],
+            finalAnswer:
+              "Earth's tilt means one hemisphere gets more direct sunlight while the other gets less — causing opposite seasons.",
+            commonErrors: [
+              "Saying 'Earth is closer to Sun in summer' — distance is not the cause; tilt is.",
+            ],
           },
         },
         {
@@ -123,28 +200,87 @@ export const lesson32: Lesson = {
           totalMarks: 7,
           stem: "Earth has two motions: rotation and revolution.",
           parts: [
-            { label: "a", prompt: "What is rotation and what does it cause?", marks: 2 },
-            { label: "b", prompt: "What is revolution and what does it cause?", marks: 2 },
-            { label: "c", prompt: "How long does one rotation take?", marks: 1 },
-            { label: "d", prompt: "How long does one revolution take?", marks: 1 },
-            { label: "e", prompt: "Which motion causes seasons? Explain.", marks: 1 },
+            {
+              label: "a",
+              prompt: "What is rotation and what does it cause?",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What is revolution and what does it cause?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "How long does one rotation take?",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "How long does one revolution take?",
+              marks: 1,
+            },
+            {
+              label: "e",
+              prompt: "Which motion causes seasons? Explain.",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Rotation vs revolution", statement: "Rotation = spin on axis (24h, day/night); revolution = orbit Sun (365d, year/seasons)." },
+              {
+                kind: "definition",
+                name: "Rotation vs revolution",
+                statement:
+                  "Rotation = spin on axis (24h, day/night); revolution = orbit Sun (365d, year/seasons).",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Rotation = Earth spinning on its axis.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "It causes day and night every $24$ hours.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Revolution = Earth orbiting the Sun.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "It causes the change of seasons over the year.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Rotation = Earth spinning on its axis.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "It causes day and night every $24$ hours.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Revolution = Earth orbiting the Sun.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "It causes the change of seasons over the year.",
+                marks: 1,
+                markCode: "A",
+              },
               { part: "c", reasoning: "$24$ hours.", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "$365$ days (one year).", marks: 1, markCode: "A" },
-              { part: "e", reasoning: "Revolution — Earth's tilt changes which hemisphere gets more sun as it orbits.", marks: 1, markCode: "R" },
+              {
+                part: "d",
+                reasoning: "$365$ days (one year).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "Revolution — Earth's tilt changes which hemisphere gets more sun as it orbits.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) spin→day/night (b) orbit→seasons (c) 24h (d) 365d (e) revolution+tilt",
-            commonErrors: ["In (e), saying rotation causes seasons — it is revolution plus tilt."],
+            finalAnswer:
+              "(a) spin→day/night (b) orbit→seasons (c) 24h (d) 365d (e) revolution+tilt",
+            commonErrors: [
+              "In (e), saying rotation causes seasons — it is revolution plus tilt.",
+            ],
           },
         },
         {
@@ -164,13 +300,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Rotation", statement: "Earth's spin on its axis causes day and night." },
+              {
+                kind: "definition",
+                name: "Rotation",
+                statement: "Earth's spin on its axis causes day and night.",
+              },
             ],
             steps: [
-              { reasoning: "The side facing the Sun has day; the side away has night.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "The side facing the Sun has day; the side away has night.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Earth spinning on its axis",
-            commonErrors: ["Choosing the Moon — the Moon does not cause daily night."],
+            commonErrors: [
+              "Choosing the Moon — the Moon does not cause daily night.",
+            ],
           },
         },
         {
@@ -180,18 +327,30 @@ export const lesson32: Lesson = {
           stem: "How many hours does it take Earth to spin once on its axis?",
           response: {
             type: "numeric",
-            parts: [{ label: "Hours", answer: 24, tolerance: 0, unit: "hours" }],
+            parts: [
+              { label: "Hours", answer: 24, tolerance: 0, unit: "hours" },
+            ],
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Rotation period", statement: "Earth rotates once every 24 hours." },
+              {
+                kind: "definition",
+                name: "Rotation period",
+                statement: "Earth rotates once every 24 hours.",
+              },
             ],
             steps: [
-              { reasoning: "One full spin takes 24 hours.", marks: 1, markCode: "M" },
+              {
+                reasoning: "One full spin takes 24 hours.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "The answer is 24 hours.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "24 hours",
-            commonErrors: ["Answering 365 — that is Earth's orbit, not rotation."],
+            commonErrors: [
+              "Answering 365 — that is Earth's orbit, not rotation.",
+            ],
           },
         },
         {
@@ -202,14 +361,31 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Apparent Sun motion", statement: "Earth's rotation makes the Sun appear to move across the sky." },
+              {
+                kind: "principle",
+                name: "Apparent Sun motion",
+                statement:
+                  "Earth's rotation makes the Sun appear to move across the sky.",
+              },
             ],
             steps: [
-              { reasoning: "Earth spins on its axis every 24 hours.", marks: 1, markCode: "M" },
-              { reasoning: "As Earth turns, different parts face the Sun, making it look like sunrise and sunset.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Earth spins on its axis every 24 hours.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "As Earth turns, different parts face the Sun, making it look like sunrise and sunset.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Earth's rotation makes the Sun appear to rise and set.",
-            commonErrors: ["Saying the Sun moves around Earth — Earth is actually turning."],
+            finalAnswer:
+              "Earth's rotation makes the Sun appear to rise and set.",
+            commonErrors: [
+              "Saying the Sun moves around Earth — Earth is actually turning.",
+            ],
           },
         },
         {
@@ -229,10 +405,18 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Orbit", statement: "Earth orbits the Sun once every year." },
+              {
+                kind: "definition",
+                name: "Orbit",
+                statement: "Earth orbits the Sun once every year.",
+              },
             ],
             steps: [
-              { reasoning: "Earth follows an orbital path around the Sun.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Earth follows an orbital path around the Sun.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** An orbit",
             commonErrors: ["Choosing straight line — orbits are curved paths."],
@@ -249,11 +433,23 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Revolution period", statement: "Earth orbits the Sun once every 365 days." },
+              {
+                kind: "definition",
+                name: "Revolution period",
+                statement: "Earth orbits the Sun once every 365 days.",
+              },
             ],
             steps: [
-              { reasoning: "Earth's revolution around the Sun takes one year.", marks: 1, markCode: "M" },
-              { reasoning: "One year is about 365 days.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Earth's revolution around the Sun takes one year.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "One year is about 365 days.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "The answer is 365 days.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "365 days",
@@ -271,14 +467,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Earth motions", statement: "Earth rotates on its axis and revolves around the Sun." },
+              {
+                kind: "definition",
+                name: "Earth motions",
+                statement:
+                  "Earth rotates on its axis and revolves around the Sun.",
+              },
             ],
             steps: [
-              { reasoning: "Rotation and revolution are Earth's two motions.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Rotation and revolution are Earth's two motions.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are two motions.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "2",
-            commonErrors: ["Counting only rotation — revolution is also a motion."],
+            commonErrors: [
+              "Counting only rotation — revolution is also a motion.",
+            ],
           },
         },
         {
@@ -289,15 +496,37 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Seasons and tilt", statement: "Earth's tilted axis gives different hemispheres different sunlight." },
+              {
+                kind: "principle",
+                name: "Seasons and tilt",
+                statement:
+                  "Earth's tilted axis gives different hemispheres different sunlight.",
+              },
             ],
             steps: [
-              { reasoning: "Earth's axis is tilted, not straight up.", marks: 1, markCode: "M" },
-              { reasoning: "When one hemisphere tilts towards the Sun it gets more direct light = summer.", marks: 1, markCode: "M" },
-              { reasoning: "The other hemisphere tilts away and gets less light = winter.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Earth's axis is tilted, not straight up.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "When one hemisphere tilts towards the Sun it gets more direct light = summer.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The other hemisphere tilts away and gets less light = winter.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Tilt makes one hemisphere get more direct sunlight while the other gets less.",
-            commonErrors: ["Saying Earth is closer to the Sun — tilt is the cause."],
+            finalAnswer:
+              "Tilt makes one hemisphere get more direct sunlight while the other gets less.",
+            commonErrors: [
+              "Saying Earth is closer to the Sun — tilt is the cause.",
+            ],
           },
         },
         {
@@ -317,10 +546,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Seasons", statement: "A hemisphere has summer when it tilts towards the Sun." },
+              {
+                kind: "principle",
+                name: "Seasons",
+                statement:
+                  "A hemisphere has summer when it tilts towards the Sun.",
+              },
             ],
             steps: [
-              { reasoning: "Tilting towards the Sun gives more direct light.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Tilting towards the Sun gives more direct light.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** When it tilts towards the Sun",
             commonErrors: ["Choosing tilts away — that gives winter."],
@@ -337,10 +575,18 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Seasons", statement: "There are four seasons linked to Earth's tilt." },
+              {
+                kind: "definition",
+                name: "Seasons",
+                statement: "There are four seasons linked to Earth's tilt.",
+              },
             ],
             steps: [
-              { reasoning: "Spring, summer, autumn and winter are the seasons.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Spring, summer, autumn and winter are the seasons.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are four seasons.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "4",
@@ -364,10 +610,18 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Day and night", statement: "The side of Earth facing the Sun has daytime." },
+              {
+                kind: "definition",
+                name: "Day and night",
+                statement: "The side of Earth facing the Sun has daytime.",
+              },
             ],
             steps: [
-              { reasoning: "Sunlight reaches the side facing the Sun.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Sunlight reaches the side facing the Sun.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** The side facing the Sun",
             commonErrors: ["Choosing facing away — that side has night."],
@@ -380,19 +634,45 @@ export const lesson32: Lesson = {
           stem: "If Earth rotates once every 24 hours, how many rotations does it complete in 2 days?",
           response: {
             type: "numeric",
-            parts: [{ label: "Rotations", answer: 2, tolerance: 0, unit: "rotations" }],
+            parts: [
+              {
+                label: "Rotations",
+                answer: 2,
+                tolerance: 0,
+                unit: "rotations",
+              },
+            ],
           },
           markscheme: {
             principles: [
-              { kind: "method", name: "Rotation count", statement: "One rotation happens every 24 hours, so two days need two rotations." },
+              {
+                kind: "method",
+                name: "Rotation count",
+                statement:
+                  "One rotation happens every 24 hours, so two days need two rotations.",
+              },
             ],
             steps: [
-              { reasoning: "Each day has 24 hours, matching one rotation.", marks: 1, markCode: "M" },
-              { reasoning: "Two days contain two 24-hour periods.", marks: 1, markCode: "M" },
-              { reasoning: "Earth completes two rotations.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Each day has 24 hours, matching one rotation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Two days contain two 24-hour periods.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Earth completes two rotations.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2 rotations",
-            commonErrors: ["Multiplying by 365 — that is for orbit, not daily rotation."],
+            commonErrors: [
+              "Multiplying by 365 — that is for orbit, not daily rotation.",
+            ],
           },
         },
         {
@@ -404,7 +684,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Earth does not move at all" },
-              { id: "b", text: "Earth's rotation makes the Sun only appear to move" },
+              {
+                id: "b",
+                text: "Earth's rotation makes the Sun only appear to move",
+              },
               { id: "c", text: "Clouds stop the Sun" },
               { id: "d", text: "The Sun is too small to move" },
             ],
@@ -412,14 +695,31 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Apparent motion", statement: "Earth's spin creates the appearance of the Sun moving." },
+              {
+                kind: "principle",
+                name: "Apparent motion",
+                statement:
+                  "Earth's spin creates the appearance of the Sun moving.",
+              },
             ],
             steps: [
-              { reasoning: "Rotation changes which side faces the Sun.", marks: 1, markCode: "M" },
-              { reasoning: "This makes sunrise and sunset appear without the Sun orbiting Earth daily.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Rotation changes which side faces the Sun.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This makes sunrise and sunset appear without the Sun orbiting Earth daily.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Earth's rotation makes the Sun only appear to move",
-            commonErrors: ["Choosing Earth does not move — Earth both spins and orbits."],
+            finalAnswer:
+              "**(b)** Earth's rotation makes the Sun only appear to move",
+            commonErrors: [
+              "Choosing Earth does not move — Earth both spins and orbits.",
+            ],
           },
         },
       ],
@@ -440,12 +740,21 @@ export const lesson32: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Moon orbit", statement: "Moon orbits Earth ~$27$ days; phases cycle ~$29.5$ days" },
-          { name: "Why phases", statement: "We see different amounts of the Sun-lit half as Moon orbits Earth" },
+          {
+            name: "Moon orbit",
+            statement:
+              "Moon orbits Earth ~$27$ days; phases cycle ~$29.5$ days",
+          },
+          {
+            name: "Why phases",
+            statement:
+              "We see different amounts of the Sun-lit half as Moon orbits Earth",
+          },
         ],
         workedExample: {
           problem: "Why does the Moon appear to change shape?",
-          solution: "As the Moon orbits Earth, we see different amounts of its sunlit half — new, crescent, half, gibbous, full.",
+          solution:
+            "As the Moon orbits Earth, we see different amounts of its sunlit half — new, crescent, half, gibbous, full.",
         },
       },
       questions: [
@@ -458,7 +767,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It moves closer and further away" },
-              { id: "b", text: "We see different amounts of its sunlit side as it orbits Earth" },
+              {
+                id: "b",
+                text: "We see different amounts of its sunlit side as it orbits Earth",
+              },
               { id: "c", text: "Clouds cover parts of it" },
               { id: "d", text: "It grows and shrinks" },
             ],
@@ -466,13 +778,26 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Moon phases", statement: "Phases result from seeing different amounts of the sunlit half during orbit." },
+              {
+                kind: "principle",
+                name: "Moon phases",
+                statement:
+                  "Phases result from seeing different amounts of the sunlit half during orbit.",
+              },
             ],
             steps: [
-              { reasoning: "The Moon's shape appears to change because we see different parts of its lit side.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "The Moon's shape appears to change because we see different parts of its lit side.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** We see different amounts of its sunlit side as it orbits Earth",
-            commonErrors: ["Choosing 'it grows and shrinks' — the Moon's size never changes; only the visible lit part does."],
+            finalAnswer:
+              "**(b)** We see different amounts of its sunlit side as it orbits Earth",
+            commonErrors: [
+              "Choosing 'it grows and shrinks' — the Moon's size never changes; only the visible lit part does.",
+            ],
           },
         },
         {
@@ -483,14 +808,31 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Full Moon", statement: "Full Moon = we see the entire sunlit half of the Moon." },
+              {
+                kind: "definition",
+                name: "Full Moon",
+                statement:
+                  "Full Moon = we see the entire sunlit half of the Moon.",
+              },
             ],
             steps: [
-              { reasoning: "A full Moon is when the whole sunlit side faces Earth.", marks: 1, markCode: "M" },
-              { reasoning: "It looks like a complete circle — fully lit.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A full Moon is when the whole sunlit side faces Earth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It looks like a complete circle — fully lit.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Full Moon = the entire sunlit half of the Moon faces Earth, appearing as a complete circle.",
-            commonErrors: ["Saying 'the Moon is fully lit' — only half is lit; we just see all of the lit half."],
+            finalAnswer:
+              "Full Moon = the entire sunlit half of the Moon faces Earth, appearing as a complete circle.",
+            commonErrors: [
+              "Saying 'the Moon is fully lit' — only half is lit; we just see all of the lit half.",
+            ],
           },
         },
         {
@@ -501,15 +843,37 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "New Moon", statement: "At new Moon, the Moon is between Earth and Sun — the lit side faces away from us." },
+              {
+                kind: "principle",
+                name: "New Moon",
+                statement:
+                  "At new Moon, the Moon is between Earth and Sun — the lit side faces away from us.",
+              },
             ],
             steps: [
-              { reasoning: "At new Moon the Moon is between Earth and the Sun.", marks: 1, markCode: "M" },
-              { reasoning: "The sunlit side faces the Sun (away from Earth), so the dark side faces us.", marks: 1, markCode: "M" },
-              { reasoning: "We see almost none of the lit part — the Moon is effectively invisible.", marks: 1, markCode: "A" },
+              {
+                reasoning: "At new Moon the Moon is between Earth and the Sun.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The sunlit side faces the Sun (away from Earth), so the dark side faces us.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "We see almost none of the lit part — the Moon is effectively invisible.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The Moon is between Earth and Sun; the lit side faces away so we see the dark side.",
-            commonErrors: ["Saying 'the Moon is behind Earth' — that is full Moon position, not new Moon."],
+            finalAnswer:
+              "The Moon is between Earth and Sun; the lit side faces away so we see the dark side.",
+            commonErrors: [
+              "Saying 'the Moon is behind Earth' — that is full Moon position, not new Moon.",
+            ],
           },
         },
         {
@@ -518,28 +882,84 @@ export const lesson32: Lesson = {
           totalMarks: 7,
           stem: "The Moon orbits Earth and goes through phases.",
           parts: [
-            { label: "a", prompt: "How long does the Moon take to orbit Earth?", marks: 1 },
-            { label: "b", prompt: "Does the Moon make its own light? Explain.", marks: 2 },
-            { label: "c", prompt: "Name the phase when we see the whole lit side.", marks: 1 },
-            { label: "d", prompt: "Name the phase when the Moon is between Earth and Sun.", marks: 1 },
-            { label: "e", prompt: "Explain why the Moon's phases repeat in a cycle.", marks: 2 },
+            {
+              label: "a",
+              prompt: "How long does the Moon take to orbit Earth?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Does the Moon make its own light? Explain.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Name the phase when we see the whole lit side.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt: "Name the phase when the Moon is between Earth and Sun.",
+              marks: 1,
+            },
+            {
+              label: "e",
+              prompt: "Explain why the Moon's phases repeat in a cycle.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Moon orbit and phases", statement: "Moon orbits Earth ~27 days; phases repeat because of this orbit." },
+              {
+                kind: "definition",
+                name: "Moon orbit and phases",
+                statement:
+                  "Moon orbits Earth ~27 days; phases repeat because of this orbit.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "About $27$ days (roughly a month).", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "No — it reflects sunlight like a mirror.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The Moon has no light of its own; we see reflected sunlight.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "About $27$ days (roughly a month).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "No — it reflects sunlight like a mirror.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The Moon has no light of its own; we see reflected sunlight.",
+                marks: 1,
+                markCode: "A",
+              },
               { part: "c", reasoning: "Full Moon.", marks: 1, markCode: "A" },
               { part: "d", reasoning: "New Moon.", marks: 1, markCode: "A" },
-              { part: "e", reasoning: "As the Moon orbits Earth, the angle between Sun, Moon and Earth changes.", marks: 1, markCode: "R" },
-              { part: "e", reasoning: "This repeating geometry causes the same phases to cycle.", marks: 1, markCode: "A" },
+              {
+                part: "e",
+                reasoning:
+                  "As the Moon orbits Earth, the angle between Sun, Moon and Earth changes.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "e",
+                reasoning:
+                  "This repeating geometry causes the same phases to cycle.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) ~27 days (b) no, reflects sunlight (c) full Moon (d) new Moon (e) orbit changes viewing angle cyclically",
-            commonErrors: ["In (b), saying the Moon 'glows' — it only reflects sunlight."],
+            finalAnswer:
+              "(a) ~27 days (b) no, reflects sunlight (c) full Moon (d) new Moon (e) orbit changes viewing angle cyclically",
+            commonErrors: [
+              "In (b), saying the Moon 'glows' — it only reflects sunlight.",
+            ],
           },
         },
         {
@@ -559,13 +979,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Moon light", statement: "The Moon reflects sunlight; it does not make its own light." },
+              {
+                kind: "definition",
+                name: "Moon light",
+                statement:
+                  "The Moon reflects sunlight; it does not make its own light.",
+              },
             ],
             steps: [
-              { reasoning: "We see the Moon because it reflects sunlight.", marks: 1, markCode: "B" },
+              {
+                reasoning: "We see the Moon because it reflects sunlight.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** It reflects sunlight",
-            commonErrors: ["Choosing makes own light — the Moon only reflects sunlight."],
+            commonErrors: [
+              "Choosing makes own light — the Moon only reflects sunlight.",
+            ],
           },
         },
         {
@@ -579,14 +1010,28 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Moon orbit", statement: "The Moon orbits Earth about once every 27 days." },
+              {
+                kind: "definition",
+                name: "Moon orbit",
+                statement: "The Moon orbits Earth about once every 27 days.",
+              },
             ],
             steps: [
-              { reasoning: "The Moon's orbital period is about 27 days.", marks: 1, markCode: "M" },
-              { reasoning: "The answer is about 27 days.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The Moon's orbital period is about 27 days.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The answer is about 27 days.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "About 27 days",
-            commonErrors: ["Answering 365 — that is Earth's orbit around the Sun."],
+            commonErrors: [
+              "Answering 365 — that is Earth's orbit around the Sun.",
+            ],
           },
         },
         {
@@ -597,14 +1042,31 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Moon phases", statement: "As the Moon orbits Earth we see different amounts of its sunlit side." },
+              {
+                kind: "principle",
+                name: "Moon phases",
+                statement:
+                  "As the Moon orbits Earth we see different amounts of its sunlit side.",
+              },
             ],
             steps: [
-              { reasoning: "Half the Moon is always lit by the Sun.", marks: 1, markCode: "M" },
-              { reasoning: "Earth's view changes as the Moon orbits, so the lit part looks different.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Half the Moon is always lit by the Sun.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Earth's view changes as the Moon orbits, so the lit part looks different.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "We see different amounts of the sunlit half as the Moon orbits Earth.",
-            commonErrors: ["Saying the Moon changes size — only the visible lit amount changes."],
+            finalAnswer:
+              "We see different amounts of the sunlit half as the Moon orbits Earth.",
+            commonErrors: [
+              "Saying the Moon changes size — only the visible lit amount changes.",
+            ],
           },
         },
         {
@@ -616,7 +1078,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "When the Moon is between Earth and Sun" },
-              { id: "b", text: "When we see the whole sunlit half of the Moon" },
+              {
+                id: "b",
+                text: "When we see the whole sunlit half of the Moon",
+              },
               { id: "c", text: "When the Moon is closest to Earth" },
               { id: "d", text: "When the Moon is invisible" },
             ],
@@ -624,13 +1089,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Full Moon", statement: "Full Moon means the entire sunlit half faces Earth." },
+              {
+                kind: "definition",
+                name: "Full Moon",
+                statement:
+                  "Full Moon means the entire sunlit half faces Earth.",
+              },
             ],
             steps: [
-              { reasoning: "At full Moon we see all of the lit side.", marks: 1, markCode: "B" },
+              {
+                reasoning: "At full Moon we see all of the lit side.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** When we see the whole sunlit half of the Moon",
-            commonErrors: ["Choosing new Moon — that is when the lit side faces away."],
+            finalAnswer:
+              "**(b)** When we see the whole sunlit half of the Moon",
+            commonErrors: [
+              "Choosing new Moon — that is when the lit side faces away.",
+            ],
           },
         },
         {
@@ -640,19 +1117,39 @@ export const lesson32: Lesson = {
           stem: "About how many days does a full cycle of Moon phases take?",
           response: {
             type: "numeric",
-            parts: [{ label: "Days", answer: 29.5, tolerance: 0.1, unit: "days" }],
+            parts: [
+              { label: "Days", answer: 29.5, tolerance: 0.1, unit: "days" },
+            ],
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Phase cycle", statement: "The Moon's phase cycle takes about 29.5 days." },
+              {
+                kind: "definition",
+                name: "Phase cycle",
+                statement: "The Moon's phase cycle takes about 29.5 days.",
+              },
             ],
             steps: [
-              { reasoning: "The phase cycle is slightly longer than one orbit.", marks: 1, markCode: "M" },
-              { reasoning: "It takes about 29.5 days.", marks: 1, markCode: "M" },
-              { reasoning: "The answer is about 29.5 days.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The phase cycle is slightly longer than one orbit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "It takes about 29.5 days.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The answer is about 29.5 days.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "About 29.5 days",
-            commonErrors: ["Answering 27 — that is the orbit period; phases take about 29.5 days."],
+            commonErrors: [
+              "Answering 27 — that is the orbit period; phases take about 29.5 days.",
+            ],
           },
         },
         {
@@ -666,14 +1163,30 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Moon phases", statement: "The named phases are new, crescent, quarter, gibbous and full." },
+              {
+                kind: "definition",
+                name: "Moon phases",
+                statement:
+                  "The named phases are new, crescent, quarter, gibbous and full.",
+              },
             ],
             steps: [
-              { reasoning: "New, crescent, first quarter, gibbous and full are listed.", marks: 1, markCode: "M" },
-              { reasoning: "There are five named phases.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "New, crescent, first quarter, gibbous and full are listed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "There are five named phases.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "5",
-            commonErrors: ["Counting only three main shapes — the named phases are five."],
+            commonErrors: [
+              "Counting only three main shapes — the named phases are five.",
+            ],
           },
         },
         {
@@ -684,15 +1197,35 @@ export const lesson32: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "New Moon", statement: "At new Moon the lit side faces away from Earth." },
+              {
+                kind: "principle",
+                name: "New Moon",
+                statement: "At new Moon the lit side faces away from Earth.",
+              },
             ],
             steps: [
-              { reasoning: "At new Moon the Moon is between Earth and the Sun.", marks: 1, markCode: "M" },
-              { reasoning: "The sunlit side faces the Sun, away from Earth.", marks: 1, markCode: "M" },
-              { reasoning: "We see mostly the dark side, so the Moon is effectively invisible.", marks: 1, markCode: "A" },
+              {
+                reasoning: "At new Moon the Moon is between Earth and the Sun.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The sunlit side faces the Sun, away from Earth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "We see mostly the dark side, so the Moon is effectively invisible.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The lit side faces away from Earth, so we see the dark side.",
-            commonErrors: ["Saying the Moon disappears — it is still there, just not lit toward us."],
+            finalAnswer:
+              "The lit side faces away from Earth, so we see the dark side.",
+            commonErrors: [
+              "Saying the Moon disappears — it is still there, just not lit toward us.",
+            ],
           },
         },
         {
@@ -712,13 +1245,24 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Moon light", statement: "The Moon reflects sunlight and does not make its own light." },
+              {
+                kind: "definition",
+                name: "Moon light",
+                statement:
+                  "The Moon reflects sunlight and does not make its own light.",
+              },
             ],
             steps: [
-              { reasoning: "The Moon is not a light source.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The Moon is not a light source.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** No, it reflects sunlight",
-            commonErrors: ["Thinking full Moon means own light — it still reflects sunlight."],
+            commonErrors: [
+              "Thinking full Moon means own light — it still reflects sunlight.",
+            ],
           },
         },
         {
@@ -732,14 +1276,25 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Moon facts", statement: "The Moon orbits Earth, shows phases and has craters." },
+              {
+                kind: "context",
+                name: "Moon facts",
+                statement:
+                  "The Moon orbits Earth, shows phases and has craters.",
+              },
             ],
             steps: [
-              { reasoning: "Orbit, phases and craters are the ideas named.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Orbit, phases and craters are the ideas named.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are three ideas.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "3",
-            commonErrors: ["Counting only phases — orbit and craters are also named."],
+            commonErrors: [
+              "Counting only phases — orbit and craters are also named.",
+            ],
           },
         },
         {
@@ -759,10 +1314,19 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Crescent Moon", statement: "A crescent Moon shows only a thin sliver of the lit side." },
+              {
+                kind: "definition",
+                name: "Crescent Moon",
+                statement:
+                  "A crescent Moon shows only a thin sliver of the lit side.",
+              },
             ],
             steps: [
-              { reasoning: "Crescent means a thin lit sliver.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Crescent means a thin lit sliver.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** A thin sliver of light",
             commonErrors: ["Choosing complete circle — that is full Moon."],
@@ -779,15 +1343,30 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Moon phases", statement: "New, crescent, half, gibbous and full are phase names." },
+              {
+                kind: "definition",
+                name: "Moon phases",
+                statement:
+                  "New, crescent, half, gibbous and full are phase names.",
+              },
             ],
             steps: [
-              { reasoning: "Five phase names are listed.", marks: 1, markCode: "M" },
-              { reasoning: "They are all Moon phases.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Five phase names are listed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "They are all Moon phases.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "There are five phases.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "5",
-            commonErrors: ["Counting only three main shapes — five names are given."],
+            commonErrors: [
+              "Counting only three main shapes — five names are given.",
+            ],
           },
         },
         {
@@ -798,7 +1377,10 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The Moon's orbit repeats the same viewing angles" },
+              {
+                id: "a",
+                text: "The Moon's orbit repeats the same viewing angles",
+              },
               { id: "b", text: "Clouds always hide the Moon" },
               { id: "c", text: "The Moon stops moving" },
               { id: "d", text: "Earth has no seasons" },
@@ -807,13 +1389,29 @@ export const lesson32: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Phase cycle", statement: "The Moon's repeating orbit changes the Sun-Moon-Earth angle in a cycle." },
+              {
+                kind: "principle",
+                name: "Phase cycle",
+                statement:
+                  "The Moon's repeating orbit changes the Sun-Moon-Earth angle in a cycle.",
+              },
             ],
             steps: [
-              { reasoning: "The orbit repeats similar positions relative to Earth and Sun.", marks: 1, markCode: "M" },
-              { reasoning: "This repeating geometry causes the phases to cycle.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The orbit repeats similar positions relative to Earth and Sun.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This repeating geometry causes the phases to cycle.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The Moon's orbit repeats the same viewing angles",
+            finalAnswer:
+              "**(a)** The Moon's orbit repeats the same viewing angles",
             commonErrors: ["Choosing Moon stops moving — it keeps orbiting."],
           },
         },

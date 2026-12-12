@@ -10,6 +10,7 @@ const COLUMNS = [
     title: "Platform",
     links: [
       { to: "/", label: "Home" },
+      { to: "/search", label: "Search" },
       { to: "/progress", label: "My progress" },
       { to: "/account", label: "My account" },
       { to: "/sign-in", label: "Sign in" },

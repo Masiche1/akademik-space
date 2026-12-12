@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "alg1-u2",
   code: "2",
   title: "Systems of Equations and Inequalities",
-  description: "Solve linear systems using graphing, substitution, and elimination, then model constraints with linear inequalities and feasible regions.",
+  description:
+    "Solve linear systems using graphing, substitution, and elimination, then model constraints with linear inequalities and feasible regions.",
   lessons: [lesson21, lesson22, lesson23],
 };

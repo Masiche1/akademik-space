@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson103: Lesson = {
   id: "edps1-u1-lesson-1-3",
@@ -31,10 +32,35 @@ export const lesson103: Lesson = {
           {
             heading: "Living things",
             body: "Living things: animals, plants, humans, insects, fish. They grow, need food and water, breathe, reproduce, and respond to their environment.",
+            figure: acctTable(
+              ["Living thing", "Needs to live"],
+              [
+                ["Flower", "Sunlight, water, soil"],
+                ["Dog", "Food, water, air"],
+                ["Fish", "Water, food, oxygen"],
+              ],
+              {
+                title: "Living things",
+                caption: "They grow and need food and water.",
+              },
+            ),
           },
           {
             heading: "Non-living things",
             body: "Non-living: rocks, chairs, toys, water, air. They don't grow, don't need food, don't reproduce. Some were once living (wood from trees).",
+            figure: acctTable(
+              ["Thing", "Living or non-living?"],
+              [
+                ["Rock", "non-living"],
+                ["Chair", "non-living"],
+                ["Water", "non-living"],
+                ["Toy", "non-living"],
+              ],
+              {
+                title: "Non-living things",
+                caption: "They don't grow, eat or reproduce.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -46,6 +72,22 @@ export const lesson103: Lesson = {
           problem: "Is a teddy bear living or non-living?",
           solution:
             "Non-living — it doesn't grow, eat or breathe (though it represents a living bear).",
+          figure: compareTables(
+            {
+              title: "Living signs",
+              columns: ["Does it..."],
+              rows: [["grow?"], ["eat?"], ["breathe?"]],
+            },
+            {
+              title: "Teddy bear",
+              columns: ["Answer"],
+              rows: [["no"], ["no"], ["no"]],
+            },
+            {
+              caption:
+                "A teddy bear fails every living test — it is non-living.",
+            },
+          ),
         },
       },
       questions: [
@@ -191,10 +233,35 @@ export const lesson103: Lesson = {
           {
             heading: "Habitats",
             body: "Different animals live in different places: **forest** (deer, birds), **ocean** (fish, whales), **desert** (camels, lizards), **pond** (frogs, ducks). A habitat provides food, water, shelter and space.",
+            figure: acctTable(
+              ["Habitat", "Animals that live there"],
+              [
+                ["Forest", "Deer, birds"],
+                ["Ocean", "Fish, whales"],
+                ["Desert", "Camels, lizards"],
+                ["Pond", "Frogs, ducks"],
+              ],
+              {
+                title: "Habitats",
+                caption: "Each habitat is a natural home.",
+              },
+            ),
           },
           {
             heading: "Animal needs",
             body: "Animals need: food (what they eat), water, air, shelter (home), and space. Different animals have different diets: carnivore (meat), herbivore (plants), omnivore (both).",
+            figure: acctTable(
+              ["Diet", "Eats", "Example"],
+              [
+                ["Carnivore", "Meat", "Lion"],
+                ["Herbivore", "Plants", "Rabbit"],
+                ["Omnivore", "Both", "Bear"],
+              ],
+              {
+                title: "Animal diets",
+                caption: "What an animal eats depends on its diet.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -205,6 +272,18 @@ export const lesson103: Lesson = {
         workedExample: {
           problem: "Where does a fish live and what does it need?",
           solution: "Water (pond/sea/ocean); needs water, food, oxygen.",
+          figure: acctTable(
+            ["Fish need", "Why"],
+            [
+              ["Water", "It lives in water"],
+              ["Food", "Small animals and plants"],
+              ["Oxygen", "Breathes underwater"],
+            ],
+            {
+              title: "Where a fish lives",
+              caption: "A fish lives in water and needs water, food and oxygen.",
+            },
+          ),
         },
       },
       questions: [
@@ -337,6 +416,53 @@ export const lesson103: Lesson = {
             finalAnswer:
               "camel=desert, penguin=ice/ocean, frog=pond, eagle=mountains",
             commonErrors: ["Wrong habitat matches."],
+          },
+        },
+        {
+          id: "edps1-u1-ha-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Look at the habitats in the table. Which animal lives in the desert?",
+          figure: acctTable(
+            ["Habitat", "Animals"],
+            [
+              ["Desert", "Camel, lizard"],
+              ["Ocean", "Whale, shark"],
+              ["Forest", "Deer, owl"],
+              ["Pond", "Frog, duck"],
+            ],
+            {
+              title: "Habitats and their animals",
+              caption: "Find the desert row.",
+            },
+          ),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Whale" },
+              { id: "b", text: "Deer" },
+              { id: "c", text: "Frog" },
+              { id: "d", text: "Camel" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Habitats",
+                statement: "Desert row lists camel and lizard.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the Desert row: camel and lizard live there.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** Camel",
+            commonErrors: ["Choosing an animal from the wrong row."],
           },
         },
       ],

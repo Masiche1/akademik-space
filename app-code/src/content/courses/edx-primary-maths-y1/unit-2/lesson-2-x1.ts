@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { clockFigure, fractionBarFigure } from "../figures.ts";
 
 export const exam21: Lesson = {
   id: "edpm1-u2-exam1",
@@ -342,6 +343,79 @@ export const exam21: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u2-x1-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The bar is split into 2 equal parts and 1 part is shaded. What fraction is shaded?",
+          figure: fractionBarFigure({
+            parts: 2,
+            shaded: 1,
+            caption: "2 equal parts; 1 is shaded.",
+          }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "A half" },
+              { id: "b", text: "A quarter" },
+              { id: "c", text: "One whole" },
+              { id: "d", text: "Three quarters" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Half",
+                statement: "1 of 2 equal parts = a half.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "2 equal parts, 1 shaded → 1/2 = a half.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** A half",
+          },
+        },
+        {
+          id: "edpm1-u2-x1-q12",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "What time does the clock show?",
+          figure: clockFigure(9, 0, { label: "" }),
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "12 o'clock" },
+              { id: "b", text: "half past 9" },
+              { id: "c", text: "9 o'clock" },
+              { id: "d", text: "half past 12" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "O'clock",
+                statement: "Minute hand on 12, hour hand on 9 → 9 o'clock.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Minute hand on 12 means o'clock; hour hand on 9 → 9 o'clock.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** 9 o'clock",
           },
         },
       ],

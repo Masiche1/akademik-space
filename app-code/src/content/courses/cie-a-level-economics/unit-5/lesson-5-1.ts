@@ -396,7 +396,8 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Tacit collusion: firms follow a price leader without formal agreement.",
+                reasoning:
+                  "Tacit collusion: firms follow a price leader without formal agreement.",
                 marks: 1,
                 markCode: "M",
               },
@@ -459,7 +460,8 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A dominant strategy is optimal for each firm regardless of rivals.",
+                reasoning:
+                  "A dominant strategy is optimal for each firm regardless of rivals.",
                 marks: 1,
                 markCode: "M",
               },
@@ -524,10 +526,30 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Repeated interaction enables punishment for cheating.", marks: 1, markCode: "M" },
-              { reasoning: "Trigger strategies (e.g. grim trigger) deter defection.", marks: 1, markCode: "M" },
-              { reasoning: "Conditions: few firms, symmetric information, frequent contact.", marks: 1, markCode: "M" },
-              { reasoning: "Still unstable with many firms or asymmetric costs.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Repeated interaction enables punishment for cheating.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Trigger strategies (e.g. grim trigger) deter defection.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conditions: few firms, symmetric information, frequent contact.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Still unstable with many firms or asymmetric costs.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
             finalAnswer:
@@ -999,13 +1021,26 @@ export const lesson51: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Minimum wage legislation can raise wages toward competitive level.",
+                reasoning:
+                  "Minimum wage legislation can raise wages toward competitive level.",
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Support for collective bargaining/unions.", marks: 1, markCode: "M" },
-              { reasoning: "Competition policy for labour markets.", marks: 1, markCode: "A" },
-              { reasoning: "Limits: enforcement, informal markets, job losses.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Support for collective bargaining/unions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Competition policy for labour markets.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Limits: enforcement, informal markets, job losses.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
             finalAnswer:

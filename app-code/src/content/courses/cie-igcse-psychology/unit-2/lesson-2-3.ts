@@ -298,7 +298,8 @@ export const lesson23: Lesson = {
               {
                 kind: "context",
                 name: "Asch conformity",
-                statement: "People often conform to a wrong majority answer when unsure.",
+                statement:
+                  "People often conform to a wrong majority answer when unsure.",
               },
             ],
             steps: [
@@ -355,7 +356,7 @@ export const lesson23: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Publicly conforming while privately disagreeing"
+                text: "Publicly conforming while privately disagreeing",
               },
               { id: "b", text: "Following an authority figure's orders" },
               { id: "c", text: "Refusing to change behaviour under pressure" },
@@ -368,7 +369,8 @@ export const lesson23: Lesson = {
               {
                 kind: "definition",
                 name: "Compliance",
-                statement: "Public agreement with a group while privately disagreeing.",
+                statement:
+                  "Public agreement with a group while privately disagreeing.",
               },
             ],
             steps: [
@@ -396,7 +398,8 @@ export const lesson23: Lesson = {
               {
                 kind: "principle",
                 name: "Conformity factors",
-                statement: "Larger, unanimous groups and ambiguous tasks increase conformity.",
+                statement:
+                  "Larger, unanimous groups and ambiguous tasks increase conformity.",
               },
             ],
             steps: [
@@ -467,7 +470,8 @@ export const lesson23: Lesson = {
               {
                 kind: "principle",
                 name: "Diffusion of responsibility",
-                statement: "Responsibility for harmful actions is shared or shifted, reducing personal guilt.",
+                statement:
+                  "Responsibility for harmful actions is shared or shifted, reducing personal guilt.",
               },
             ],
             steps: [
@@ -507,19 +511,19 @@ export const lesson23: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "Several confederates urging the participant to continue"
+                text: "Several confederates urging the participant to continue",
               },
               {
                 id: "b",
-                text: "The learner being brought closer and visibly protesting"
+                text: "The learner being brought closer and visibly protesting",
               },
               {
                 id: "c",
-                text: "The participant being told the learner had agreed beforehand"
+                text: "The participant being told the learner had agreed beforehand",
               },
               {
                 id: "d",
-                text: "The experimenter remaining unseen in another room"
+                text: "The experimenter remaining unseen in another room",
               },
             ],
             correctChoiceId: "b",
@@ -529,7 +533,8 @@ export const lesson23: Lesson = {
               {
                 kind: "context",
                 name: "Milgram variations",
-                statement: "Obedience falls when the victim is closer or the authority is less immediate.",
+                statement:
+                  "Obedience falls when the victim is closer or the authority is less immediate.",
               },
             ],
             steps: [
@@ -540,7 +545,8 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(b) The learner being brought closer and visibly protesting.",
+            finalAnswer:
+              "(b) The learner being brought closer and visibly protesting.",
             commonErrors: [
               "Thinking an unseen experimenter increases obedience — proximity and legitimacy matter.",
             ],
@@ -563,29 +569,30 @@ export const lesson23: Lesson = {
               {
                 kind: "context",
                 name: "Conformity calculation",
-                statement: "Conformity percentage = conforming trials / total trials × 100; resistance = total − conforming.",
+                statement:
+                  "Conformity percentage = conforming trials / total trials × 100; resistance = total − conforming.",
               },
             ],
             steps: [
               {
                 part: "a",
-                reasoning: "18 / 30 = 0.60, so 60% of judgments showed conformity.",
+                reasoning:
+                  "18 / 30 = 0.60, so 60% of judgments showed conformity.",
                 working: "18 / 30 \\times 100 = 60",
                 marks: 1,
                 markCode: "M",
               },
               {
                 part: "b",
-                reasoning: "30 − 18 = 12 judgments showed resistance to conformity.",
+                reasoning:
+                  "30 − 18 = 12 judgments showed resistance to conformity.",
                 working: "30 - 18 = 12",
                 marks: 1,
                 markCode: "M",
               },
             ],
             finalAnswer: "(a) 60%  (b) 12 judgments",
-            commonErrors: [
-              "Using 30 as the conforming number instead of 18.",
-            ],
+            commonErrors: ["Using 30 as the conforming number instead of 18."],
           },
         },
         {
@@ -598,19 +605,19 @@ export const lesson23: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "The number of people in the room"
+                text: "The number of people in the room",
               },
               {
                 id: "b",
-                text: "How loudly the orders are given"
+                text: "How loudly the orders are given",
               },
               {
                 id: "c",
-                text: "The perceived right to give orders based on role or status"
+                text: "The perceived right to give orders based on role or status",
               },
               {
                 id: "d",
-                text: "The person's physical strength"
+                text: "The person's physical strength",
               },
             ],
             correctChoiceId: "c",
@@ -620,7 +627,8 @@ export const lesson23: Lesson = {
               {
                 kind: "definition",
                 name: "Legitimate authority",
-                statement: "Authority perceived as having a rightful role to give orders.",
+                statement:
+                  "Authority perceived as having a rightful role to give orders.",
               },
             ],
             steps: [
@@ -631,7 +639,8 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(b) The perceived right to give orders based on role or status.",
+            finalAnswer:
+              "(b) The perceived right to give orders based on role or status.",
             commonErrors: [
               "Confusing legitimacy with physical power or volume.",
             ],
@@ -687,7 +696,8 @@ export const lesson23: Lesson = {
               {
                 kind: "principle",
                 name: "Agentic state",
-                statement: "People obey when they see themselves as agents of a legitimate authority.",
+                statement:
+                  "People obey when they see themselves as agents of a legitimate authority.",
               },
             ],
             steps: [
@@ -714,19 +724,19 @@ export const lesson23: Lesson = {
             choices: [
               {
                 id: "a",
-                text: "The sample included too many cultures"
+                text: "The sample included too many cultures",
               },
               {
                 id: "b",
-                text: "The artificial laboratory setting may not reflect real-world obedience"
+                text: "The artificial laboratory setting may not reflect real-world obedience",
               },
               {
                 id: "c",
-                text: "The results were impossible to replicate"
+                text: "The results were impossible to replicate",
               },
               {
                 id: "d",
-                text: "Participants may have guessed the shocks were fake"
+                text: "Participants may have guessed the shocks were fake",
               },
             ],
             correctChoiceId: "b",
@@ -736,7 +746,8 @@ export const lesson23: Lesson = {
               {
                 kind: "principle",
                 name: "Ecological validity",
-                statement: "Findings should reflect real-world settings and behaviour.",
+                statement:
+                  "Findings should reflect real-world settings and behaviour.",
               },
             ],
             steps: [
@@ -747,7 +758,8 @@ export const lesson23: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "(b) The artificial laboratory setting may not reflect real-world obedience.",
+            finalAnswer:
+              "(b) The artificial laboratory setting may not reflect real-world obedience.",
             commonErrors: [
               "Choosing cultural bias or deception — those are separate criticisms.",
             ],

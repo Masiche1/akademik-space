@@ -370,13 +370,16 @@ export const lesson151: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Sight dominates weak description; smell is neglected.",
+                reasoning:
+                  "Sight dominates weak description; smell is neglected.",
                 marks: 1,
                 markCode: "AO1",
               },
             ],
             finalAnswer: "**(b)** Smell",
-            commonErrors: ["Choosing sight — it is the most used, not neglected."],
+            commonErrors: [
+              "Choosing sight — it is the most used, not neglected.",
+            ],
           },
         },
         {
@@ -410,7 +413,9 @@ export const lesson151: Lesson = {
               },
             ],
             finalAnswer: "**(b)** Simile",
-            commonErrors: ["Confusing with metaphor, which states the comparison directly."],
+            commonErrors: [
+              "Confusing with metaphor, which states the comparison directly.",
+            ],
           },
         },
         {
@@ -444,7 +449,9 @@ export const lesson151: Lesson = {
             ],
             finalAnswer:
               "It gives human qualities to the scene, making it feel alive and emotionally expressive.",
-            commonErrors: ["Identifying the device without explaining its effect."],
+            commonErrors: [
+              "Identifying the device without explaining its effect.",
+            ],
           },
         },
         {
@@ -484,7 +491,9 @@ export const lesson151: Lesson = {
             ],
             finalAnswer:
               "Smell and sound details make the market feel real, busy and immersive.",
-            commonErrors: ["Listing senses without linking them to atmosphere."],
+            commonErrors: [
+              "Listing senses without linking them to atmosphere.",
+            ],
           },
         },
         {
@@ -510,8 +519,7 @@ export const lesson151: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning:
-                  "Adjectives add texture, temperature or condition.",
+                reasoning: "Adjectives add texture, temperature or condition.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -529,7 +537,9 @@ export const lesson151: Lesson = {
             ],
             finalAnswer:
               "Precise words imply meaning through detail, so the reader infers rather than being told.",
-            commonErrors: ["Listing adjectives without explaining their effect."],
+            commonErrors: [
+              "Listing adjectives without explaining their effect.",
+            ],
           },
         },
         {
@@ -542,7 +552,10 @@ export const lesson151: Lesson = {
             choices: [
               { id: "a", text: "Yummy food" },
               { id: "b", text: "A good soup" },
-              { id: "c", text: "The soup steamed, fragrant with ginger and lemongrass" },
+              {
+                id: "c",
+                text: "The soup steamed, fragrant with ginger and lemongrass",
+              },
               { id: "d", text: "It was really nice" },
             ],
             correctChoiceId: "c",
@@ -563,7 +576,8 @@ export const lesson151: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(c)** The soup steamed, fragrant with ginger and lemongrass",
+            finalAnswer:
+              "**(c)** The soup steamed, fragrant with ginger and lemongrass",
             commonErrors: ["Choosing vague praise like 'really nice'."],
           },
         },
@@ -587,8 +601,7 @@ export const lesson151: Lesson = {
               {
                 kind: "technique",
                 name: "Multi-sensory description",
-                statement:
-                  "Several senses add layers that immerse the reader.",
+                statement: "Several senses add layers that immerse the reader.",
               },
             ],
             steps: [
@@ -599,7 +612,9 @@ export const lesson151: Lesson = {
               },
             ],
             finalAnswer: "**(a)** It creates a richer, more immersive picture",
-            commonErrors: ["Thinking more senses is always better — relevance matters."],
+            commonErrors: [
+              "Thinking more senses is always better — relevance matters.",
+            ],
           },
         },
         {
@@ -625,8 +640,7 @@ export const lesson151: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning:
-                  "Clichéd or overcrowded imagery feels artificial.",
+                reasoning: "Clichéd or overcrowded imagery feels artificial.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -673,7 +687,9 @@ export const lesson151: Lesson = {
             ],
             finalAnswer:
               "Opposing sensory details create dissonance that unsettles the reader and builds tension.",
-            commonErrors: ["Describing contrast without linking it to tension."],
+            commonErrors: [
+              "Describing contrast without linking it to tension.",
+            ],
           },
         },
         {
@@ -682,10 +698,26 @@ export const lesson151: Lesson = {
           totalMarks: 8,
           stem: "Describing a rainy day.",
           parts: [
-            { label: "a", prompt: "Name two non-visual senses you would use.", marks: 2 },
-            { label: "b", prompt: "Give one simile suitable for the rain.", marks: 1 },
-            { label: "c", prompt: "Explain how precise verbs would help.", marks: 3 },
-            { label: "d", prompt: "State the dominant impression you would create.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Name two non-visual senses you would use.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give one simile suitable for the rain.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Explain how precise verbs would help.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "State the dominant impression you would create.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -719,7 +751,8 @@ export const lesson151: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Verbs carry manner and pace (drummed, seeped, lashed).",
+                reasoning:
+                  "Verbs carry manner and pace (drummed, seeped, lashed).",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -751,15 +784,60 @@ export const lesson151: Lesson = {
             finalAnswer:
               "(a) two non-visual senses (b) fitting simile (c) verbs convey manner (d) one clear mood",
             levels: [
-              { level: "Level 2", marks: "1-2", descriptor: "Two senses named.", part: "a" },
-              { level: "Level 1", marks: "0-1", descriptor: "Fewer than two.", part: "a" },
-              { level: "Level 2", marks: "1", descriptor: "Image fits rain.", part: "b" },
-              { level: "Level 1", marks: "0", descriptor: "No image.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Verbs linked to effect.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
-              { level: "Level 1", marks: "0", descriptor: "No explanation.", part: "c" },
-              { level: "Level 2", marks: "1-2", descriptor: "Mood consistent.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "No impression.", part: "d" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two senses named.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0-1",
+                descriptor: "Fewer than two.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Image fits rain.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No image.",
+                part: "b",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Verbs linked to effect.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No explanation.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Mood consistent.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No impression.",
+                part: "d",
+              },
             ],
             commonErrors: ["Naming senses without tying them to the scene."],
           },
@@ -771,9 +849,21 @@ export const lesson151: Lesson = {
           stem: "Imagery practice.",
           parts: [
             { label: "a", prompt: "Define 'metaphor'.", marks: 1 },
-            { label: "b", prompt: "Give one example of imagery for a forest.", marks: 2 },
-            { label: "c", prompt: "Explain the effect of personification.", marks: 3 },
-            { label: "d", prompt: "Rewrite 'The room was cold' using two senses.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Give one example of imagery for a forest.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Explain the effect of personification.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Rewrite 'The room was cold' using two senses.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -781,7 +871,8 @@ export const lesson151: Lesson = {
               {
                 kind: "skill",
                 name: "Imagery",
-                statement: "Metaphor+example+personification+multi-sensory rewrite.",
+                statement:
+                  "Metaphor+example+personification+multi-sensory rewrite.",
               },
             ],
             steps: [
@@ -793,7 +884,8 @@ export const lesson151: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "A fitting image, e.g. 'the trees stood like silent sentries'.",
+                reasoning:
+                  "A fitting image, e.g. 'the trees stood like silent sentries'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -823,7 +915,8 @@ export const lesson151: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "A rewrite engaging two senses, e.g. 'A draught crept under the door; the air smelled of dust.'",
+                reasoning:
+                  "A rewrite engaging two senses, e.g. 'A draught crept under the door; the air smelled of dust.'",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -843,18 +936,55 @@ export const lesson151: Lesson = {
             finalAnswer:
               "(a) direct comparison (b) fitting image (c) animates scene+mirrors mood (d) two-sense rewrite",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Fitting image.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Fitting image.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Effect explained.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Effect explained.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Two senses shown.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "One sense.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "No rewrite.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Two senses shown.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One sense.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No rewrite.",
+                part: "d",
+              },
             ],
-            commonErrors: ["Rewriting with labels like 'cold' instead of sensory detail."],
+            commonErrors: [
+              "Rewriting with labels like 'cold' instead of sensory detail.",
+            ],
           },
         },
         {
@@ -879,7 +1009,8 @@ export const lesson151: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Long sentences allow flowing, reflective description.",
+                reasoning:
+                  "Long sentences allow flowing, reflective description.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1209,7 +1340,10 @@ export const lesson151: Lesson = {
             choices: [
               { id: "a", text: "Organising details randomly" },
               { id: "b", text: "Organising details alphabetically" },
-              { id: "c", text: "Organising details by place, e.g. near to far" },
+              {
+                id: "c",
+                text: "Organising details by place, e.g. near to far",
+              },
               { id: "d", text: "Organising details by time" },
             ],
             correctChoiceId: "c",
@@ -1230,7 +1364,8 @@ export const lesson151: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** Organising details by place, e.g. near to far",
+            finalAnswer:
+              "**(c)** Organising details by place, e.g. near to far",
             commonErrors: ["Confusing spatial with chronological ordering."],
           },
         },
@@ -1266,7 +1401,9 @@ export const lesson151: Lesson = {
               },
             ],
             finalAnswer: "**(b)** Faded roses and a broken swing",
-            commonErrors: ["Choosing cheerful details that contradict the mood."],
+            commonErrors: [
+              "Choosing cheerful details that contradict the mood.",
+            ],
           },
         },
         {
@@ -1299,7 +1436,9 @@ export const lesson151: Lesson = {
             ],
             finalAnswer:
               "It establishes place/time/focus so the detail that follows has context.",
-            commonErrors: ["Thinking it must be interesting rather than orienting."],
+            commonErrors: [
+              "Thinking it must be interesting rather than orienting.",
+            ],
           },
         },
         {
@@ -1339,7 +1478,9 @@ export const lesson151: Lesson = {
             ],
             finalAnswer:
               "Consistency reinforces the mood; contradictory details confuse and weaken it.",
-            commonErrors: ["Asserting consistency matters without explaining why."],
+            commonErrors: [
+              "Asserting consistency matters without explaining why.",
+            ],
           },
         },
         {
@@ -1433,7 +1574,10 @@ export const lesson151: Lesson = {
               { id: "a", text: "It makes the description more interesting" },
               { id: "b", text: "It has no effect on mood" },
               { id: "c", text: "It strengthens the mood" },
-              { id: "d", text: "It confuses or weakens the dominant impression" },
+              {
+                id: "d",
+                text: "It confuses or weakens the dominant impression",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1453,7 +1597,8 @@ export const lesson151: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(d)** It confuses or weakens the dominant impression",
+            finalAnswer:
+              "**(d)** It confuses or weakens the dominant impression",
             commonErrors: ["Thinking variety of mood is always good."],
           },
         },
@@ -1474,8 +1619,7 @@ export const lesson151: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Any two of spatial, chronological, thematic.",
+                reasoning: "Any two of spatial, chronological, thematic.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1486,7 +1630,9 @@ export const lesson151: Lesson = {
               },
             ],
             finalAnswer: "Spatial, chronological or thematic ordering.",
-            commonErrors: ["Saying 'random order' — description needs a guiding principle."],
+            commonErrors: [
+              "Saying 'random order' — description needs a guiding principle.",
+            ],
           },
         },
         {
@@ -1512,13 +1658,13 @@ export const lesson151: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning:
-                  "Dull or faded colours suggest decay or melancholy.",
+                reasoning: "Dull or faded colours suggest decay or melancholy.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Colour choice should match the dominant impression.",
+                reasoning:
+                  "Colour choice should match the dominant impression.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1534,10 +1680,26 @@ export const lesson151: Lesson = {
           totalMarks: 8,
           stem: "Describing a busy train station.",
           parts: [
-            { label: "a", prompt: "Choose a dominant impression for the scene.", marks: 1 },
-            { label: "b", prompt: "Name the ordering principle you would use.", marks: 1 },
-            { label: "c", prompt: "Give two sensory details that support the impression.", marks: 3 },
-            { label: "d", prompt: "Describe a closing line that deepens the mood.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Choose a dominant impression for the scene.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Name the ordering principle you would use.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Give two sensory details that support the impression.",
+              marks: 3,
+            },
+            {
+              label: "d",
+              prompt: "Describe a closing line that deepens the mood.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1564,7 +1726,8 @@ export const lesson151: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "First detail fitting the impression, e.g. shouted announcements.",
+                reasoning:
+                  "First detail fitting the impression, e.g. shouted announcements.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1582,7 +1745,8 @@ export const lesson151: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "A closing line that echoes or intensifies the mood.",
+                reasoning:
+                  "A closing line that echoes or intensifies the mood.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1602,15 +1766,45 @@ export const lesson151: Lesson = {
             finalAnswer:
               "(a) one mood (b) one ordering (c) two fitting details (d) mood-deepening closing line",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Mood named.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Mood named.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "a" },
-              { level: "Level 2", marks: "1", descriptor: "Principle named.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Principle named.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Details support mood.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "One detail.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Details support mood.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "One detail.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Deepening line.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Attempted.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Deepening line.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Attempted.",
+                part: "d",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "d" },
             ],
             commonErrors: ["Details that contradict the chosen impression."],
@@ -1623,9 +1817,18 @@ export const lesson151: Lesson = {
           stem: "Mood control.",
           parts: [
             { label: "a", prompt: "Define 'dominant impression'.", marks: 1 },
-            { label: "b", prompt: "Contrast two different moods for the same place.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Contrast two different moods for the same place.",
+              marks: 2,
+            },
             { label: "c", prompt: "Explain how verbs affect mood.", marks: 3 },
-            { label: "d", prompt: "Rewrite 'The garden was lovely' as a gloomy description.", marks: 3 },
+            {
+              label: "d",
+              prompt:
+                "Rewrite 'The garden was lovely' as a gloomy description.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1695,16 +1898,51 @@ export const lesson151: Lesson = {
             finalAnswer:
               "(a) unified mood (b) two contrasting moods (c) verbs carry pace/energy (d) gloomy rewrite",
             levels: [
-              { level: "Level 2", marks: "1", descriptor: "Correct.", part: "a" },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Correct.",
+                part: "a",
+              },
               { level: "Level 1", marks: "0", descriptor: "Wrong.", part: "a" },
-              { level: "Level 2", marks: "1-2", descriptor: "Two moods contrasted.", part: "b" },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor: "Two moods contrasted.",
+                part: "b",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "b" },
-              { level: "Level 3", marks: "2-3", descriptor: "Verb-mood link clear.", part: "c" },
-              { level: "Level 2", marks: "1", descriptor: "Partial.", part: "c" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Verb-mood link clear.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial.",
+                part: "c",
+              },
               { level: "Level 1", marks: "0", descriptor: "None.", part: "c" },
-              { level: "Level 3", marks: "2-3", descriptor: "Convincing rewrite.", part: "d" },
-              { level: "Level 2", marks: "1", descriptor: "Attempted.", part: "d" },
-              { level: "Level 1", marks: "0", descriptor: "Still cheerful.", part: "d" },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor: "Convincing rewrite.",
+                part: "d",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Attempted.",
+                part: "d",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Still cheerful.",
+                part: "d",
+              },
             ],
             commonErrors: ["Rewriting without changing the connotations."],
           },
@@ -1736,7 +1974,8 @@ export const lesson151: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "A mood-deepening closing line can end each paragraph.",
+                reasoning:
+                  "A mood-deepening closing line can end each paragraph.",
                 marks: 1,
                 markCode: "AO2",
               },

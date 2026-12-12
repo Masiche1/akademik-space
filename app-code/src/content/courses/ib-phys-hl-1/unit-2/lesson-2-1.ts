@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson21: Lesson = {
   id: "physhl-u2-lesson-2-1",
@@ -48,14 +54,78 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "The first law",
+            figure: processFigure(
+              [
+                {
+                  title: "Heat in",
+                  subtitle: "$Q$ added to the system",
+                  icon: "zap",
+                },
+                {
+                  title: "Work on gas",
+                  subtitle: "$W$ done on the system",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Internal energy",
+                  subtitle: "$\\Delta U = Q + W$",
+                  icon: "flask",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Energy entering as heat or work raises the internal energy $U$ of the gas.",
+              },
+            ),
             body: "The first law of thermodynamics is conservation of energy applied to thermal systems: $\\Delta U = Q + W$. Here $\\Delta U$ is the change in internal energy, $Q$ is heat ADDED to the system (positive when absorbed), and $W$ is work done ON the system (positive when done on it). Equivalent form: $\\Delta U = Q - W$ where $W$ is work done BY the system. For an ideal gas, internal energy depends only on temperature: $\\Delta U = nC_V\\Delta T$.",
           },
           {
             heading: "Work in gas processes",
+            figure: graphFigure({
+              x: [0, 6],
+              y: [0, 6],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [1.0, 4.0],
+                    [1.5, 2.67],
+                    [2.0, 2.0],
+                    [3.0, 1.33],
+                    [4.0, 1.0],
+                    [5.0, 0.8],
+                  ],
+                  color: "#2563eb",
+                  label: "$P = \\frac{nRT}{V}$ (isothermal)",
+                },
+              ],
+              points: [
+                { at: [2.0, 1.0], label: "area under curve = $W$" },
+              ],
+              caption:
+                "Work done by the gas equals the area under the P–V curve; compression means work done on the gas.",
+            }),
             body: "When a gas expands against pressure $P$ by volume change $\\Delta V$, work is done: $W = P\\Delta V$ (constant pressure) or $W = \\int P\\,dV$ (general). In a $P$–$V$ diagram, work done BY the gas equals the area under the curve. Compression ($\\Delta V < 0$) means work done ON the gas (positive $W$ in $\\Delta U = Q + W$).",
           },
           {
             heading: "The four processes",
+            figure: acctTable(
+              ["Process", "Held constant", "First-law result", "P–V shape"],
+              [
+                ["Isothermal", "$T$", "$\\Delta U = 0$, $Q = -W$", "hyperbola"],
+                ["Isobaric", "$P$", "$W = P\\Delta V$", "horizontal line"],
+                ["Isochoric", "$V$", "$W = 0$, $\\Delta U = Q$", "vertical line"],
+                ["Adiabatic", "$Q = 0$", "$\\Delta U = W$", "steeper than isothermal"],
+              ],
+              {
+                title: "The four thermodynamic processes",
+                caption:
+                  "Each process holds one quantity fixed (or zero) and simplifies the first law.",
+              },
+            ),
             body: "**Isothermal** ($T$ constant): $\\Delta U = 0$, $Q = -W$ — slow process, heat flows in/out. **Isobaric** ($P$ constant): $W = P\\Delta V$, heat changes both $U$ and does work. **Isochoric** ($V$ constant): $W = 0$, $\\Delta U = Q$ — heating in rigid container. **Adiabatic** ($Q = 0$): $\\Delta U = W$ — rapid process, no heat exchange; gas heats on compression, cools on expansion.",
           },
         ],
@@ -75,6 +145,18 @@ export const lesson21: Lesson = {
           },
         ],
         workedExample: {
+          figure: acctTable(
+            ["Quantity", "Value", "Sign"],
+            [
+              ["heat absorbed $Q$", "500 J", "+ (into system)"],
+              ["work done by gas $W_{by}$", "200 J", "− (out of system)"],
+              ["internal energy change $\\Delta U$", "$? = Q - W_{by}$", "state function"],
+            ],
+            {
+              title: "Energy balance for the gas",
+              caption: "$\\Delta U = Q - W_{by} = 500 - 200 = +300$ J.",
+            },
+          ),
           problem:
             "A gas absorbs 500 J of heat and does 200 J of work expanding. What is $\\Delta U$?",
           solution:
@@ -1044,14 +1126,89 @@ export const lesson21: Lesson = {
         sections: [
           {
             heading: "Isothermal ($T$ = constant)",
+            figure: graphFigure({
+              x: [0, 6],
+              y: [0, 6],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [1.0, 4.8],
+                    [1.5, 3.2],
+                    [2.0, 2.4],
+                    [3.0, 1.6],
+                    [4.0, 1.2],
+                    [5.0, 0.96],
+                  ],
+                  color: "#2563eb",
+                  label: "$PV = nRT$",
+                },
+              ],
+              points: [{ at: [2.0, 1.2], label: "$T$ constant" }],
+              caption:
+                "Isothermal expansion follows a rectangular hyperbola: $PV$ stays constant.",
+            }),
             body: "Slow processes where the system stays in thermal equilibrium with surroundings. For an ideal gas $\\Delta U = 0$ → $Q = W_{by}$. On a P–V diagram follows $PV = nRT$ = constant (hyperbola). Heat absorbed = work done by gas.",
           },
           {
             heading: "Isobaric ($P$ = constant)",
+            figure: graphFigure({
+              x: [0, 8],
+              y: [0, 6],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [1.0, 2.0],
+                    [8.0, 2.0],
+                  ],
+                  color: "#2563eb",
+                  label: "$P$ constant",
+                },
+              ],
+              points: [
+                { at: [4.5, 2.5], label: "$W = P\\Delta V$" },
+                { at: [1.0, 1.5], label: "$V_1$" },
+                { at: [8.0, 1.5], label: "$V_2$" },
+              ],
+              caption:
+                "Isobaric expansion is a horizontal line on the P–V diagram; work is the rectangular area $P\\Delta V$.",
+            }),
             body: "Expansion/compression at constant pressure. Work $W = P\\Delta V$. Heat changes both internal energy and does work: $Q = \\Delta U + P\\Delta V$. On P–V diagram a horizontal line.",
           },
           {
             heading: "Isochoric and adiabatic",
+            figure: compareTables(
+              {
+                title: "Isochoric ($V$ = const)",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["$\\Delta V$", "0"],
+                  ["work $W$", "0"],
+                  ["first law", "$\\Delta U = Q$"],
+                  ["P–V shape", "vertical line"],
+                ],
+              },
+              {
+                title: "Adiabatic ($Q$ = 0)",
+                columns: ["Quantity", "Value"],
+                rows: [
+                  ["heat $Q$", "0"],
+                  ["first law", "$\\Delta U = W$"],
+                  ["compression", "gas heats up"],
+                  ["expansion", "gas cools down"],
+                  ["P–V shape", "steeper than isothermal, $PV^\\gamma =$ const"],
+                ],
+              },
+              {
+                caption:
+                  "No work in isochoric; no heat in adiabatic — but both change $\\Delta U$.",
+              },
+            ),
             body: "**Isochoric** ($V$ constant): vertical line on P–V; $W = 0$, $\\Delta U = Q$. **Adiabatic** ($Q = 0$): no heat exchange — rapid compression heats gas (work done on it), rapid expansion cools it (work done by it). Adiabatic curve is steeper than isothermal on P–V diagram. Relation: $PV^\\gamma = $ constant, where $\\gamma = C_P/C_V$.",
           },
         ],
@@ -1071,6 +1228,19 @@ export const lesson21: Lesson = {
           },
         ],
         workedExample: {
+          figure: acctTable(
+            ["Clue in the description", "Process"],
+            [
+              ["slow expansion in thermal contact with large heat bath", "isothermal — $\\Delta U = 0$"],
+              ["quick compression in insulated cylinder", "adiabatic — $Q = 0$"],
+              ["heating gas in sealed rigid container", "isochoric — $W = 0$"],
+            ],
+            {
+              title: "Classifying processes",
+              caption:
+                "Ask: what is held constant? Slow → isothermal; insulated → adiabatic; sealed rigid → isochoric.",
+            },
+          ),
           problem:
             "Classify: (a) slow expansion in thermal contact with large heat bath; (b) quick compression in insulated cylinder; (c) heating gas in sealed rigid container.",
           solution: "(a) Isothermal. (b) Adiabatic. (c) Isochoric.",
@@ -1529,7 +1699,10 @@ export const lesson21: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Rises, because expansion creates heat" },
-              { id: "b", text: "Falls, because the gas does work using its internal energy" },
+              {
+                id: "b",
+                text: "Falls, because the gas does work using its internal energy",
+              },
               { id: "c", text: "Stays constant" },
               { id: "d", text: "Rises, because heat flows in" },
             ],
@@ -1570,8 +1743,16 @@ export const lesson21: Lesson = {
           totalMarks: 4,
           stem: "An ideal gas expands isobarically at $P = 150$ kPa from $V = 2.0$ dm³ to $V = 4.0$ dm³. Its internal energy increases by 900 J during the expansion.",
           parts: [
-            { label: "a", prompt: "Calculate the work done BY the gas.", marks: 2 },
-            { label: "b", prompt: "Calculate the heat supplied to the gas.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Calculate the work done BY the gas.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the heat supplied to the gas.",
+              marks: 2,
+            },
           ],
           response: {
             type: "numeric",
@@ -1593,7 +1774,8 @@ export const lesson21: Lesson = {
                 part: "a",
                 reasoning:
                   "Use $W_{by} = P\\Delta V$ with $\\Delta V = 2.0$ dm³ $= 2.0 \\times 10^{-3}$ m³.",
-                working: "W_{by} = 150 \\times 10^3 \\times 2.0 \\times 10^{-3}",
+                working:
+                  "W_{by} = 150 \\times 10^3 \\times 2.0 \\times 10^{-3}",
                 marks: 1,
                 markCode: "M",
               },
@@ -1631,9 +1813,21 @@ export const lesson21: Lesson = {
           totalMarks: 4,
           stem: "A fixed mass of ideal gas ($n = 2.0$ mol, $C_V = 12.5$ J mol$^{-1}$ K$^{-1}$) is heated in a rigid container by 500 J of heat.",
           parts: [
-            { label: "a", prompt: "Calculate the work done BY the gas.", marks: 1 },
-            { label: "b", prompt: "Calculate the change in internal energy $\\Delta U$.", marks: 1 },
-            { label: "c", prompt: "Calculate the change in temperature $\\Delta T$.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Calculate the work done BY the gas.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the change in internal energy $\\Delta U$.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Calculate the change in temperature $\\Delta T$.",
+              marks: 2,
+            },
           ],
           response: {
             type: "numeric",
@@ -1693,9 +1887,21 @@ export const lesson21: Lesson = {
           totalMarks: 5,
           stem: "An ideal gas ($n = 4.0$ mol, $C_V = 12.5$ J mol$^{-1}$ K$^{-1}$) is compressed adiabatically. During the compression, 800 J of work is done ON the gas.",
           parts: [
-            { label: "a", prompt: "Calculate the change in internal energy $\\Delta U$.", marks: 2 },
-            { label: "b", prompt: "Calculate the change in temperature $\\Delta T$.", marks: 2 },
-            { label: "c", prompt: "State the heat exchanged during the process.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Calculate the change in internal energy $\\Delta U$.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Calculate the change in temperature $\\Delta T$.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "State the heat exchanged during the process.",
+              marks: 1,
+            },
           ],
           response: {
             type: "numeric",
@@ -1737,7 +1943,8 @@ export const lesson21: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$\\Delta T = +16$ K — temperature rises on compression.",
+                reasoning:
+                  "$\\Delta T = +16$ K — temperature rises on compression.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1806,7 +2013,12 @@ export const lesson21: Lesson = {
           response: {
             type: "numeric",
             parts: [
-              { label: "Final pressure $P_2$", answer: 528, tolerance: 1, unit: "kPa" },
+              {
+                label: "Final pressure $P_2$",
+                answer: 528,
+                tolerance: 1,
+                unit: "kPa",
+              },
             ],
           },
           markscheme: {
@@ -1814,7 +2026,8 @@ export const lesson21: Lesson = {
               {
                 kind: "formula",
                 name: "Adiabatic relation",
-                statement: "$P_1V_1^\\gamma = P_2V_2^\\gamma$ (quasi-static adiabatic).",
+                statement:
+                  "$P_1V_1^\\gamma = P_2V_2^\\gamma$ (quasi-static adiabatic).",
               },
             ],
             steps: [
@@ -1832,7 +2045,8 @@ export const lesson21: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$P_2 = 200 \\times 2.64 = 527.8$ kPa $\\approx 528$ kPa.",
+                reasoning:
+                  "$P_2 = 200 \\times 2.64 = 527.8$ kPa $\\approx 528$ kPa.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1856,9 +2070,23 @@ export const lesson21: Lesson = {
           totalMarks: 8,
           stem: "A fixed mass of ideal gas undergoes a four-stage cycle: (i) isothermal expansion at 400 K absorbing 1000 J of heat; (ii) isochoric pressure rise; (iii) isothermal compression rejecting heat; (iv) isochoric return to the initial state.",
           parts: [
-            { label: "a", prompt: "For stage (i), state the constant quantity and calculate $\\Delta U$.", marks: 3 },
-            { label: "b", prompt: "For stage (i), calculate the work done BY the gas.", marks: 2 },
-            { label: "c", prompt: "Explain why the net $\\Delta U$ over the complete cycle is zero.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "For stage (i), state the constant quantity and calculate $\\Delta U$.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "For stage (i), calculate the work done BY the gas.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why the net $\\Delta U$ over the complete cycle is zero.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -1930,6 +2158,93 @@ export const lesson21: Lesson = {
               "(a) $T$ constant, $\\Delta U = 0$. (b) $1000$ J. (c) State function returns to initial state → net $\\Delta U = 0$.",
             commonErrors: [
               "Thinking internal energy accumulates over a cycle — it is a state function.",
+            ],
+          },
+        },
+        {
+          id: "physhl-u2-proc-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The figure shows a fixed mass of ideal gas completing one clockwise rectangular cycle on a $P$–$V$ diagram. $P$ is in kPa and $V$ in dm³. (a) Identify the process type for each side of the cycle. (b) Calculate the net work done BY the gas during the cycle.",
+          figure: graphFigure({
+            x: [0, 6],
+            y: [0, 5],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [1, 1],
+                  [5, 1],
+                  [5, 4],
+                  [1, 4],
+                  [1, 1],
+                ],
+                color: "#2563eb",
+                label: "cycle $1 \\to 2 \\to 3 \\to 4 \\to 1$",
+              },
+            ],
+            points: [
+              { at: [1, 1], label: "$(V_1, P_1) = (2, 100)$" },
+              { at: [5, 1], label: "$(5, 100)$" },
+              { at: [5, 4], label: "$(5, 300)$" },
+              { at: [1, 4], label: "$(2, 300)$" },
+            ],
+            caption:
+              "Clockwise rectangular cycle: net work = enclosed area; net $\\Delta U = 0$.",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt: "Identify the process type for each side of the cycle.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate the net work done BY the gas during the cycle.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "P–V cycle",
+                statement:
+                  "Clockwise cycle: net work done BY gas = area enclosed; state returns → $\\Delta U = 0$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Bottom and top edges are horizontal → constant pressure (isobaric); left and right edges are vertical → constant volume (isochoric).",
+                marks: 2,
+                markCode: "R",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Net work = area of rectangle $= \\Delta P \\times \\Delta V = 200$ kPa $\\times 3$ dm³.",
+                working: "W = 200 \\times 10^3 \\times 3 \\times 10^{-3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "$W = 600$ J done by the gas.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) Isobaric (top/bottom), isochoric (sides). (b) $W = 600$ J by the gas.",
+            commonErrors: [
+              "Using perimeter instead of enclosed area; or adding the four works with wrong signs.",
             ],
           },
         },

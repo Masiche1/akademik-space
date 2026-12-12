@@ -488,11 +488,16 @@ export const lesson44: Lesson = {
               {
                 kind: "fact",
                 name: "Per capita vs total",
-                statement: "Per capita shows living standards; total shows scale.",
+                statement:
+                  "Per capita shows living standards; total shows scale.",
               },
             ],
             steps: [
-              { reasoning: "Per capita normalises for population.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Per capita normalises for population.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Average living standards per person",
             commonErrors: ["Confusing total GDP with GDP per capita."],
@@ -575,10 +580,16 @@ export const lesson44: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "(110-100)/100 x 100 = 10%.", marks: 1, markCode: "A" },
+              {
+                reasoning: "(110-100)/100 x 100 = 10%.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "10%",
-            commonErrors: ["Reporting the absolute rise (10) as the percentage."],
+            commonErrors: [
+              "Reporting the absolute rise (10) as the percentage.",
+            ],
           },
         },
         {
@@ -597,12 +608,14 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Defines the bias: ignoring failures/invisible cases.",
+                reasoning:
+                  "Defines the bias: ignoring failures/invisible cases.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "e.g. studying only successful aid projects, ignoring failures.",
+                reasoning:
+                  "e.g. studying only successful aid projects, ignoring failures.",
                 marks: 1,
                 markCode: "M",
               },
@@ -643,7 +656,8 @@ export const lesson44: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Fix: start axis at zero or annotate the real scale.",
+                reasoning:
+                  "Fix: start axis at zero or annotate the real scale.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1089,7 +1103,11 @@ export const lesson44: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Virtual water travels with traded products.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Virtual water travels with traded products.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Water embedded in traded goods",
             commonErrors: ["Confusing with physical water trade."],
@@ -1111,7 +1129,8 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Defines unequal access by income, geography, gender.",
+                reasoning:
+                  "Defines unequal access by income, geography, gender.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1226,29 +1245,35 @@ export const lesson44: Lesson = {
             ],
             steps: [
               {
-                reasoning: "For: cheaper devices, mobile leapfrogging, remote services.",
+                reasoning:
+                  "For: cheaper devices, mobile leapfrogging, remote services.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Against: cost, infrastructure, skills gaps persist.",
+                reasoning:
+                  "Against: cost, infrastructure, skills gaps persist.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Complicating: automation may displace the unskilled further.",
+                reasoning:
+                  "Complicating: automation may displace the unskilled further.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Judgement: tech helps only with complementary investment in access and skills.",
+                reasoning:
+                  "Judgement: tech helps only with complementary investment in access and skills.",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer:
               "Technology can narrow the divide but is not self-correcting; access costs, infrastructure and skills gaps mean it may widen inequality without support.",
-            commonErrors: ["Techno-optimism without examining access barriers."],
+            commonErrors: [
+              "Techno-optimism without examining access barriers.",
+            ],
           },
         },
       ],

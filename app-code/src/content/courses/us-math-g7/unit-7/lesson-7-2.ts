@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { solidFigure } from "../../cie-igcse-maths/unit-4/figures.ts";
 
 export const lesson72: Lesson = {
   id: "m7-u7-lesson-7-2",
@@ -48,6 +49,11 @@ export const lesson72: Lesson = {
         sections: [
           {
             heading: "Volume of a prism",
+            figure: solidFigure({
+              shape: "cuboid",
+              dims: { w: "$l$", d: "$w$", h: "$h$" },
+              caption: "Rectangular prism: $V = lwh$.",
+            }),
             body: "Volume of a prism = area of base $\\times$ height: $V = Bh$. For a rectangular prism with length $l$, width $w$, height $h$: $V = lwh$. For a triangular prism, $B = \\frac{1}{2}bh_{triangle}$, so $V = \\frac{1}{2}bh_{triangle} \\times h_{prism}$.",
           },
           {
@@ -67,6 +73,11 @@ export const lesson72: Lesson = {
         workedExample: {
           problem:
             "Find the volume and surface area of a rectangular prism with $l = 5$, $w = 3$, $h = 2$.",
+          figure: solidFigure({
+            shape: "cuboid",
+            dims: { w: "$l = 5$", d: "$w = 3$", h: "$h = 2$" },
+            caption: "$V = lwh = 5 \\times 3 \\times 2 = 30$.",
+          }),
           solution:
             "$V = 5 \\times 3 \\times 2 = 30$. $SA = 2(15 + 10 + 6) = 62$.",
         },
@@ -276,6 +287,50 @@ export const lesson72: Lesson = {
             finalAnswer: "(a) $120$ cm³ (b) $52$ cm² (c) $96$ cm² (d) $84$ cm³",
           },
         },
+        {
+          id: "m7-u7-prisms-volume-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a rectangular prism with the dimensions labeled. What is its surface area?",
+          figure: solidFigure({
+            shape: "cuboid",
+            dims: { w: "$6$ cm", d: "$2$ cm", h: "$3$ cm" },
+            caption: "Surface area $= 2(lw + lh + wh)$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "SA (cm²)", answer: 72 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rectangular prism SA",
+                statement: "$SA = 2(lw + lh + wh)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the dimensions: $l = 6$, $w = 2$, $h = 3$; $SA = 2(12 + 18 + 6) = 2(36) = 72$ cm².",
+                working: "2(12+18+6)=72",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer with units.",
+                working: "72\\text{ cm}^2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$72$ cm²",
+            commonErrors: [
+              "Computing volume $6 \\times 2 \\times 3 = 36$ instead of surface area.",
+              "Forgetting to double the sum of face areas.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -286,6 +341,11 @@ export const lesson72: Lesson = {
         sections: [
           {
             heading: "Cylinder volume and surface area",
+            figure: solidFigure({
+              shape: "cylinder",
+              dims: { r: "$r$", h: "$h$" },
+              caption: "Cylinder: $V = \\pi r^2 h$.",
+            }),
             body: "Cylinder volume: $V = \\pi r^2 h$. Surface area: $SA = 2\\pi r^2 + 2\\pi rh = 2\\pi r(r + h)$. For $r = 3$, $h = 5$: $V = \\pi(9)(5) = 45\\pi$ cm³; $SA = 2\\pi(3)(3+5) = 48\\pi$ cm².",
           },
           {
@@ -306,6 +366,11 @@ export const lesson72: Lesson = {
         workedExample: {
           problem:
             "Find the volume of a cone with radius $6$ cm and height $10$ cm.",
+          figure: solidFigure({
+            shape: "cone",
+            dims: { r: "$r = 6$ cm", h: "$h = 10$ cm" },
+            caption: "$V = \\frac{1}{3}\\pi r^2 h$.",
+          }),
           solution:
             "$V = \\frac{1}{3}\\pi(36)(10) = 120\\pi \\approx 377$ cm³.",
         },
@@ -522,6 +587,50 @@ export const lesson72: Lesson = {
               "(a) $196\\pi$ cm³ (b) $108\\pi$ cm³ (c) $60\\pi$ cm³ (d) $150\\pi$ cm²",
           },
         },
+        {
+          id: "m7-u7-cylinders-cones-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a cylinder with radius $r = 5$ cm and height $h = 8$ cm. What is its volume?",
+          figure: solidFigure({
+            shape: "cylinder",
+            dims: { r: "$r = 5$ cm", h: "$h = 8$ cm" },
+            caption: "$V = \\pi r^2 h$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Volume ($\\pi$ cm³)", answer: 200 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Cylinder volume",
+                statement: "$V = \\pi r^2 h$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read $r = 5$ and $h = 8$: $V = \\pi(25)(8) = 200\\pi$ cm³.",
+                working: "\\pi \\times 25 \\times 8 = 200\\pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "200\\pi\\text{ cm}^3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$200\\pi$ cm³",
+            commonErrors: [
+              "Using $2\\pi rh = 80\\pi$ (lateral area) instead of volume.",
+              "Using diameter as radius.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -532,6 +641,11 @@ export const lesson72: Lesson = {
         sections: [
           {
             heading: "Sphere volume and surface area",
+            figure: solidFigure({
+              shape: "sphere",
+              dims: { r: "$r$" },
+              caption: "$V = \\frac{4}{3}\\pi r^3$,\\quad $SA = 4\\pi r^2$.",
+            }),
             body: "Sphere volume: $V = \\frac{4}{3}\\pi r^3$. Surface area: $SA = 4\\pi r^2$. For $r = 3$: $V = \\frac{4}{3}\\pi(27) = 36\\pi$ cm³; $SA = 4\\pi(9) = 36\\pi$ cm². Note that for $r = 3$, volume and surface area have the same numerical coefficient but different units.",
           },
           {
@@ -553,6 +667,11 @@ export const lesson72: Lesson = {
         ],
         workedExample: {
           problem: "Find the surface area of a sphere with radius $7$ cm.",
+          figure: solidFigure({
+            shape: "sphere",
+            dims: { r: "$r = 7$ cm" },
+            caption: "$SA = 4\\pi r^2$.",
+          }),
           solution: "$SA = 4\\pi(49) = 196\\pi \\approx 615.8$ cm².",
         },
       },
@@ -765,6 +884,50 @@ export const lesson72: Lesson = {
               "(a) $972\\pi$ cm³ (b) $196\\pi$ cm² (c) $1$ cm (d) $48\\pi$ cm²",
           },
         },
+        {
+          id: "m7-u7-spheres-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The diagram shows a sphere with radius $r = 6$ cm. What is its volume?",
+          figure: solidFigure({
+            shape: "sphere",
+            dims: { r: "$r = 6$ cm" },
+            caption: "$V = \\frac{4}{3}\\pi r^3$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Volume ($\\pi$ cm³)", answer: 288 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Sphere volume",
+                statement: "$V = \\frac{4}{3}\\pi r^3$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$V = \\frac{4}{3}\\pi(6^3) = \\frac{4}{3}\\pi(216) = 288\\pi$ cm³.",
+                working: "\\frac{4}{3} \\times 216 = 288",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the answer.",
+                working: "288\\pi\\text{ cm}^3",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$288\\pi$ cm³",
+            commonErrors: [
+              "Using $r^2$ instead of $r^3$.",
+              "Forgetting the $\\frac{4}{3}$ factor.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -776,6 +939,29 @@ export const lesson72: Lesson = {
         sections: [
           {
             heading: "Decomposition strategy",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Cylinder + cone silo",
+                  columns: ["Part", "Dimensions", "Volume"],
+                  rows: [
+                    [
+                      "Cylinder",
+                      "$r = 3$ m, $h = 10$ m",
+                      "$\\pi(9)(10) = 90\\pi$",
+                    ],
+                    [
+                      "Cone",
+                      "$r = 3$ m, $h = 4$ m",
+                      "$\\frac13\\pi(9)(4) = 12\\pi$",
+                    ],
+                    ["Total", "—", "$102\\pi$ m³"],
+                  ],
+                },
+              ],
+              caption: "Break the solid into parts; total volume is the sum.",
+            },
             body: "For composite solids, break the figure into simpler shapes (prisms, cylinders, cones, spheres) whose volumes you can calculate. Volume = sum of individual volumes. For surface area, identify all exposed surfaces — faces that are internal (where solids join) are not counted.",
           },
           {
@@ -798,6 +984,26 @@ export const lesson72: Lesson = {
         workedExample: {
           problem:
             "A silo consists of a cylinder (radius $3$ m, height $10$ m) topped by a cone (height $4$ m). Find the total volume.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Silo parts",
+                columns: ["Part", "Formula", "Value"],
+                rows: [
+                  ["Cylinder", "$\\pi r^2 h$", "$\\pi(9)(10) = 90\\pi$"],
+                  [
+                    "Cone",
+                    "$\\frac13\\pi r^2 h$",
+                    "$\\frac13\\pi(9)(4) = 12\\pi$",
+                  ],
+                  ["Total", "—", "$102\\pi \\approx 320.4$ m³"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption: "The cone and cylinder share the same radius $r = 3$ m.",
+          },
           solution:
             "Cylinder: $\\pi(9)(10) = 90\\pi$. Cone: $\\frac{1}{3}\\pi(9)(4) = 12\\pi$. Total: $102\\pi \\approx 320.4$ m³.",
         },
@@ -1034,6 +1240,59 @@ export const lesson72: Lesson = {
             finalAnswer:
               "(a) $102\\pi$ m³ (b) $240 - 16\\pi \\approx 189.73$ cm³ (c) $72\\pi$ cm³ (d) $170\\pi$ cm²",
             commonErrors: ["In (d), counting the shared base twice."],
+          },
+        },
+        {
+          id: "m7-u7-composite-solids-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table describes a grain silo made of a cylinder topped by a cone of the same radius. What is the total volume of the silo?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Silo dimensions",
+                columns: ["Part", "Radius", "Height", "Volume formula"],
+                rows: [
+                  ["Cylinder", "$r = 2$ m", "$h = 8$ m", "$\\pi r^2 h$"],
+                  ["Cone", "$r = 2$ m", "$h = 3$ m", "$\\frac13\\pi r^2 h$"],
+                ],
+              },
+            ],
+            caption: "Add the volumes of the two parts.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total volume ($\\pi$ m³)", answer: 36 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Composite volume",
+                statement: "Total volume = cylinder volume + cone volume.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Cylinder: $\\pi(4)(8) = 32\\pi$; cone: $\\frac13\\pi(4)(3) = 4\\pi$.",
+                working: "32\\pi + 4\\pi",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total $= 36\\pi$ m³.",
+                working: "36\\pi",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$36\\pi$ m³",
+            commonErrors: [
+              "Forgetting the $\\frac13$ factor in the cone volume.",
+              "Using different radii for the two parts.",
+            ],
           },
         },
       ],

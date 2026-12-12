@@ -303,7 +303,11 @@ export const lesson13: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Gorbachev leader from 1985.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Gorbachev leader from 1985.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1985",
           },
@@ -363,7 +367,11 @@ export const lesson13: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Solidarity was Polish.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Solidarity was Polish.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(b)** Poland",
             commonErrors: ["Confusing with other Eastern European movements."],
@@ -396,7 +404,8 @@ export const lesson13: Lesson = {
               },
               { reasoning: "Clear explanation.", marks: 1, markCode: "AO3" },
             ],
-            finalAnswer: "Military spending drained resources and left technology lagging.",
+            finalAnswer:
+              "Military spending drained resources and left technology lagging.",
             commonErrors: ["Only one way explained."],
           },
         },
@@ -471,7 +480,10 @@ export const lesson13: Lesson = {
             choices: [
               { id: "a", text: "It ended the Cold War immediately" },
               { id: "b", text: "It increased censorship" },
-              { id: "c", text: "It exposed corruption and encouraged demands for change" },
+              {
+                id: "c",
+                text: "It exposed corruption and encouraged demands for change",
+              },
               { id: "d", text: "It strengthened unity under the Party" },
             ],
             correctChoiceId: "c",
@@ -491,7 +503,8 @@ export const lesson13: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(c)** Exposed corruption and encouraged demands for change",
+            finalAnswer:
+              "**(c)** Exposed corruption and encouraged demands for change",
             commonErrors: ["Saying it strengthened control."],
           },
         },
@@ -548,7 +561,8 @@ export const lesson13: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "(a) glasnost (b) perestroika (c) problems (d) nationalism",
+            finalAnswer:
+              "(a) glasnost (b) perestroika (c) problems (d) nationalism",
           },
         },
         {
@@ -642,7 +656,8 @@ export const lesson13: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "(a) glasnost (b) perestroika (c) nationalism (d) collapse",
+            finalAnswer:
+              "(a) glasnost (b) perestroika (c) nationalism (d) collapse",
           },
         },
       ],
@@ -864,7 +879,10 @@ export const lesson13: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Peaceful overthrow of communism in Czechoslovakia" },
+              {
+                id: "a",
+                text: "Peaceful overthrow of communism in Czechoslovakia",
+              },
               { id: "b", text: "USSR coup attempt" },
               { id: "c", text: "Fall of the Berlin Wall" },
               { id: "d", text: "German reunification" },
@@ -886,7 +904,8 @@ export const lesson13: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** Peaceful overthrow of communism in Czechoslovakia",
+            finalAnswer:
+              "**(a)** Peaceful overthrow of communism in Czechoslovakia",
             commonErrors: ["Confusing with other 1989 revolutions."],
           },
         },
@@ -908,7 +927,11 @@ export const lesson13: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Reunification October 1990.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Reunification October 1990.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1990",
           },
@@ -934,7 +957,8 @@ export const lesson13: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Ceaușescu regime fell; unlike other peaceful revolutions.",
+                reasoning:
+                  "Ceaușescu regime fell; unlike other peaceful revolutions.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1126,7 +1150,8 @@ export const lesson13: Lesson = {
             steps: [
               {
                 part: "a",
-                reasoning: "Poland, Hungary, Czechoslovakia, Romania (any two).",
+                reasoning:
+                  "Poland, Hungary, Czechoslovakia, Romania (any two).",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1186,7 +1211,11 @@ export const lesson13: Lesson = {
           totalMarks: 9,
           stem: "Explain how the collapse of the USSR ended the Cold War.",
           parts: [
-            { label: "a", prompt: "1989 Eastern Europe revolutions?", marks: 2 },
+            {
+              label: "a",
+              prompt: "1989 Eastern Europe revolutions?",
+              marks: 2,
+            },
             { label: "b", prompt: "German reunification?", marks: 2 },
             { label: "c", prompt: "August 1991 coup?", marks: 2 },
             { label: "d", prompt: "December 1991 outcome?", marks: 3 },
@@ -1245,7 +1274,8 @@ export const lesson13: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "USSR dissolved into 15 states; Russia largest successor.",
+                reasoning:
+                  "USSR dissolved into 15 states; Russia largest successor.",
                 marks: 1,
                 markCode: "AO1",
               },

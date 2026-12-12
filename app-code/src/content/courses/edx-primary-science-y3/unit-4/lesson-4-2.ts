@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, processFigure } from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "edps3-u4-lesson-4-2",
@@ -25,10 +26,12 @@ export const lesson42: Lesson = {
           {
             heading: "Matching display to data",
             body: "Bar charts: comparing categories (which material absorbs most). Line graphs: change over time (temperature vs melting time). Pictograms: simple counts. Tables: exact numbers. Scatter graphs: relationships between two variables. Choose based on what story the data tells.",
+            figure: acctTable(["Key point"], [["Bar charts: comparing categories (which material absorbs most)."],["Line graphs: change over time (temperature vs melting time)."],["Pictograms: simple counts."],["Tables: exact numbers."]], { caption: "Matching display to data" }),
           },
           {
             heading: "Labelling correctly",
             body: "Every display needs: title, labelled axes with units, clear scale, legend if multiple series. A graph without labels is useless — 'Time (minutes)' not just 'x-axis'. Check your display tells the story clearly.",
+            figure: acctTable(["Key point"], [["Every display needs: title, labelled axes with units, clear scale, legend if mu…"],["A graph without labels is useless — 'Time (minutes)' not just 'x-axis'."],["Check your display tells the story clearly."]], { caption: "Labelling correctly" }),
           },
         ],
         keyFormulas: [
@@ -42,6 +45,7 @@ export const lesson42: Lesson = {
           problem:
             "Which display for 'How many birds seen each day for a week'?",
           solution: "Line graph or bar chart — shows daily counts over time.",
+          figure: acctTable(["Key point"], [["Line graph or bar chart — shows daily counts over time."]], { caption: "Which display for 'How many birds seen each day for a week'?" }),
         },
       },
       questions: [
@@ -190,10 +194,12 @@ export const lesson42: Lesson = {
           {
             heading: "Critical evaluation",
             body: "Evaluate: Was the test fair? Were variables controlled? Were measurements accurate? Were tests repeated? Could results be affected by other factors? Strong evaluations identify both strengths AND weaknesses, not just 'it was good'.",
+            figure: acctTable(["Key point"], [["Evaluate: Was the test fair?"],["Were variables controlled?"],["Were measurements accurate?"],["Were tests repeated?"]], { caption: "Critical evaluation" }),
           },
           {
             heading: "Limitations and improvements",
             body: "Every investigation has limitations: time constraints, equipment precision, sample size. Good scientists acknowledge these and suggest improvements: 'More repeats would make results more reliable; a digital timer would be more precise.'",
+            figure: processFigure([{"title":"Every investigation has limitations…","icon":"arrow-right"},{"title":"Good scientists acknowledge these a…","icon":"flask"}], { caption: "Limitations and improvements" }),
           },
         ],
         keyFormulas: [
@@ -207,6 +213,7 @@ export const lesson42: Lesson = {
             "Evaluate: 'I tested which material insulates best but only tried each once.'",
           solution:
             "Weakness: single tests may be unreliable. Improvement: repeat each test 3 times and average.",
+          figure: acctTable(["Key point"], [["Weakness: single tests may be unreliable."],["Improvement: repeat each test 3 times and average."]], { caption: "Evaluate: 'I tested which material insulates best but only tried each…" }),
         },
       },
       questions: [
@@ -355,10 +362,12 @@ export const lesson42: Lesson = {
           {
             heading: "Science everywhere",
             body: "Scientific enquiry isn't just in labs — it's in cooking (why does bread rise?), sport (why do balls bounce?), weather forecasts, medicine, engineering. The same skills apply: ask questions, test ideas, measure, analyse, conclude.",
+            figure: acctTable(["Key point"], [["Scientific enquiry isn't just in labs — it's in cooking (why does bread rise?"],["), sport (why do balls bounce?"],["), weather forecasts, medicine, engineering."],["The same skills apply: ask questions, test ideas, measure, analyse, conclude."]], { caption: "Science everywhere" }),
           },
           {
             heading: "Careers using science",
             body: "Doctors, engineers, farmers, chefs, sports scientists, weather forecasters, forensic scientists — all use scientific thinking. Understanding enquiry helps you see the science behind everyday things and opens many career paths.",
+            figure: acctTable(["Key point"], [["Doctors, engineers, farmers, chefs, sports scientists, weather forecasters, for…"],["Understanding enquiry helps you see the science behind everyday things and open…"]], { caption: "Careers using science" }),
           },
         ],
         keyFormulas: [
@@ -371,6 +380,7 @@ export const lesson42: Lesson = {
           problem: "How is baking bread a scientific investigation?",
           solution:
             "Testing variables (yeast, temperature, time) and measuring outcomes (rise, texture).",
+          figure: acctTable(["Key point"], [["Testing variables (yeast, temperature, time) and measuring outcomes (rise, text…"]], { caption: "How is baking bread a scientific investigation?" }),
         },
       },
       questions: [
@@ -506,6 +516,43 @@ export const lesson42: Lesson = {
             ],
             finalAnswer: "Two everyday enquiry examples",
             commonErrors: ["Only one example."],
+          },
+        },
+        {
+          id: "edps3-u4-rw-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Presenting Scientific Data — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

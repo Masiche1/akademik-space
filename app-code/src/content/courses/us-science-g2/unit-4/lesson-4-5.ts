@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  cycleFigure,
+  flowerFigure,
+} from "../figures.ts";
 
 export const lesson45: Lesson = {
   id: "sci2-u4-lesson-4-5",
@@ -25,18 +30,25 @@ export const lesson45: Lesson = {
         sections: [
           {
             heading: "All plant skills",
+            figure: flowerFigure({caption:"All plant skills"}),
             body: "Plants need **sunlight, water, soil, air**; have **parts** (roots, stem, leaves, flowers); go through **life cycles**; and we can **test** their needs.",
           },
           {
             heading: "Put it together",
+            figure: cycleFigure([{title:"ask",detail:"what is the problem?"},{title:"plan",detail:"how will we solve it?"},{title:"build",detail:"make a model"},{title:"test & improve",detail:"try it and fix it"}],{caption:"Put it together"}),
             body: "Describe needs, parts, cycle, and how to test them.",
           },
         ],
         keyFormulas: [
-          { name: "Plants review", statement: "Needs + parts + life cycle + tests = all plant skills." },
+          {
+            name: "Plants review",
+            statement: "Needs + parts + life cycle + tests = all plant skills.",
+          },
         ],
         workedExample: {
-          problem: "Describe everything about a plant: needs, parts, life cycle, and how to test one need.",
+          figure: cycleFigure([{title:"seed",detail:"rests in the soil"},{title:"sprout",detail:"root and shoot appear"},{title:"seedling",detail:"grows leaves"},{title:"adult plant",detail:"makes seeds"}],{caption:"Worked example — Plants Review"}),
+          problem:
+            "Describe everything about a plant: needs, parts, life cycle, and how to test one need.",
           solution: "All plant skills = complete understanding.",
         },
       },
@@ -47,47 +59,45 @@ export const lesson45: Lesson = {
           totalMarks: 1,
           stem: "Plant skills include...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "only watering"
-                    },
-                    {
-                              "id": "b",
-                              "text": "needs, parts, life cycle, tests"
-                    },
-                    {
-                              "id": "c",
-                              "text": "only parts"
-                    },
-                    {
-                              "id": "d",
-                              "text": "only cycles"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "only watering",
+              },
+              {
+                id: "b",
+                text: "needs, parts, life cycle, tests",
+              },
+              {
+                id: "c",
+                text: "only parts",
+              },
+              {
+                id: "d",
+                text: "only cycles",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "All plant skills."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "All plant skills.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**all skills**",
-          "commonErrors": [
-                    "Lists one skill."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "All plant skills.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "All plant skills.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**all skills**",
+            commonErrors: ["Lists one skill."],
+          },
         },
         {
           id: "sci2-u4-plants-review-q2",
@@ -95,46 +105,38 @@ export const lesson45: Lesson = {
           totalMarks: 1,
           stem: "Describe a plant's needs, name its parts, describe its life cycle, and design a test for one need.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": [
-                                        [
-                                                  "skill",
-                                                  "All plants",
-                                                  "Needs + parts + cycle + test."
-                                        ]
-                              ]
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": [
-                                        [
-                                                  "skill",
-                                                  "All plants",
-                                                  "Needs + parts + cycle + test."
-                                        ]
-                              ],
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": [
-                    {
-                              "reasoning": "Describes all four.",
-                              "marks": 1,
-                              "markCode": "M1"
-                    }
-          ],
-          "commonErrors": [
-                    "**e.g., 'Needs: sun/water/soil. Parts: roots/stem/leaves. Cycle: seed->adult. Test: no water.'**"
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: [
+                  ["skill", "All plants", "Needs + parts + cycle + test."],
+                ],
+              },
+            ],
+            steps: [
+              {
+                reasoning: [
+                  ["skill", "All plants", "Needs + parts + cycle + test."],
+                ],
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: [
+              {
+                reasoning: "Describes all four.",
+                marks: 1,
+                markCode: "M1",
+              },
+            ],
+            commonErrors: [
+              "**e.g., 'Needs: sun/water/soil. Parts: roots/stem/leaves. Cycle: seed->adult. Test: no water.'**",
+            ],
+          },
         },
         {
           id: "sci2-u4-plants-review-q3",
@@ -142,287 +144,321 @@ export const lesson45: Lesson = {
           totalMarks: 1,
           stem: "Plants reproduce through...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "leaves"
-                    },
-                    {
-                              "id": "b",
-                              "text": "flowers and seeds"
-                    },
-                    {
-                              "id": "c",
-                              "text": "roots"
-                    },
-                    {
-                              "id": "d",
-                              "text": "stems"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "leaves",
+              },
+              {
+                id: "b",
+                text: "flowers and seeds",
+              },
+              {
+                id: "c",
+                text: "roots",
+              },
+              {
+                id: "d",
+                text: "stems",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "Flowers make seeds."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Flowers make seeds.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**flowers + seeds**",
-          "commonErrors": [
-                    "Picks wrong part."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: "Flowers make seeds.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Flowers make seeds.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**flowers + seeds**",
+            commonErrors: ["Picks wrong part."],
+          },
         },
         {
           id: "sci2-u4-plants-review-q4",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Plant\" mean?",
+          stem: 'What does the word "Plant" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "What it requires."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Living thing."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Piece of plant."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Stages of growth."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "What it requires.",
+              },
+              {
+                id: "b",
+                text: "Living thing.",
+              },
+              {
+                id: "c",
+                text: "Piece of plant.",
+              },
+              {
+                id: "d",
+                text: "Stages of growth.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Plant\" means Living thing."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Plant\" means Living thing.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Plant** = Living thing.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Plant" means Living thing.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Plant" means Living thing.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Plant** = Living thing.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci2-u4-plants-review-q5",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Need\" mean?",
+          stem: 'What does the word "Need" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Piece of plant."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Stages of growth."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Starts new plant."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What it requires."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Piece of plant.",
+              },
+              {
+                id: "b",
+                text: "Stages of growth.",
+              },
+              {
+                id: "c",
+                text: "Starts new plant.",
+              },
+              {
+                id: "d",
+                text: "What it requires.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Need\" means What it requires."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Need\" means What it requires.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Need** = What it requires.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Need" means What it requires.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Need" means What it requires.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Need** = What it requires.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci2-u4-plants-review-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Part\" mean?",
+          stem: 'What does the word "Part" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Stages of growth."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Piece of plant."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Starts new plant."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Experiment."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Stages of growth.",
+              },
+              {
+                id: "b",
+                text: "Piece of plant.",
+              },
+              {
+                id: "c",
+                text: "Starts new plant.",
+              },
+              {
+                id: "d",
+                text: "Experiment.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Part\" means Piece of plant."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Part\" means Piece of plant.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Part** = Piece of plant.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Part" means Piece of plant.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Part" means Piece of plant.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Part** = Piece of plant.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci2-u4-plants-review-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Life cycle\" mean?",
+          stem: 'What does the word "Life cycle" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Starts new plant."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Experiment."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What you change."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Stages of growth."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Starts new plant.",
+              },
+              {
+                id: "b",
+                text: "Experiment.",
+              },
+              {
+                id: "c",
+                text: "What you change.",
+              },
+              {
+                id: "d",
+                text: "Stages of growth.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Life cycle\" means Stages of growth."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Life cycle\" means Stages of growth.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Life cycle** = Stages of growth.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Life cycle" means Stages of growth.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Life cycle" means Stages of growth.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Life cycle** = Stages of growth.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "sci2-u4-plants-review-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Seed\" mean?",
+          stem: 'What does the word "Seed" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Experiment."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Starts new plant."
-                    },
-                    {
-                              "id": "c",
-                              "text": "What you change."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Get bigger."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Experiment.",
+              },
+              {
+                id: "b",
+                text: "Starts new plant.",
+              },
+              {
+                id: "c",
+                text: "What you change.",
+              },
+              {
+                id: "d",
+                text: "Get bigger.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "method",
-                              "name": "Solve",
-                              "statement": "\"Seed\" means Starts new plant."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Seed\" means Starts new plant.",
-                              "marks": 1,
-                              "markCode": "A"
-                    }
-          ],
-          "finalAnswer": "**Seed** = Starts new plant.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "method",
+                name: "Solve",
+                statement: '"Seed" means Starts new plant.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Seed" means Starts new plant.',
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "**Seed** = Starts new plant.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
+        },
+        {
+          id: "sci2-u4-plants-review-q9",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table lists the key vocabulary for \"Plants Review\". Using the meanings given in the table, (i) state the meaning of \"Plant\"; and (ii) explain how \"Need\" is relevant to Plants review.",
+          figure: acctTable(["Term","Definition"],[["\"Plant\"","\"Living thing.\""],["\"Need\"","\"What it requires.\""],["\"Part\"","\"Piece of plant.\""],["\"Life cycle\"","\"Stages of growth.\""],["\"Seed\"","\"Starts new plant.\""],["\"Test\"","\"Experiment.\""]],{title:"Plants Review",caption:"Key vocabulary for Plants Review"}),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Table terms",
+                statement: "Each term's meaning is given in the figure table.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Recall the definition of \"Plant\" exactly as given in the table.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Apply the meaning of \"Plant\" to explain its role in Plants review.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Use the definition of \"Need\" from the table to explain its relevance to Plants review.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "\"Plant\" and \"Need\" defined and applied using the table.",
+            commonErrors: ["Answering from memory instead of using the table.","Confusing the two terms."],
+          },
         },
       ],
     },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forceFigure, processFigure, stabilityFigure } from "../figures.ts";
 
 export const lesson101: Lesson = {
   id: "s8-u10-lesson-10-1",
@@ -41,10 +42,12 @@ export const lesson101: Lesson = {
           {
             heading: "Experimental design",
             body: "A good investigation:\n\n1. **Question**: what are you trying to find out?\n2. **Hypothesis**: testable prediction.\n3. **Variables**: independent (changed), dependent (measured), controlled (kept same).\n4. **Procedure**: steps to follow.\n5. **Data collection**: measurements/observations.",
+            figure: stabilityFigure({ caption: "Experimental design" }),
           },
           {
             heading: "Controls and variables",
             body: "- **Independent variable**: what you change (e.g., light amount).\n- **Dependent variable**: what you measure (e.g., plant growth).\n- **Controls**: unchanged factors (temperature, water, soil).\n- **Control group**: baseline without experimental treatment.",
+            figure: acctTable(["Key point"], [["Independent variable: what you change (e.g., light amount)."],["Dependent variable: what you measure (e.g., plant growth)."],["Controls: unchanged factors (temperature, water, soil)."],["Control group: baseline without experimental treatment."]], { caption: "Controls and variables" }),
           },
         ],
         keyFormulas: [
@@ -61,6 +64,7 @@ export const lesson101: Lesson = {
             "Design an experiment testing if fertilizer affects plant growth.",
           solution:
             "Independent: fertilizer amount. Dependent: plant height. Controls: same light, water, soil. Two groups: with/without fertilizer.",
+          figure: acctTable(["Key point"], [["Independent: fertilizer amount."],["Dependent: plant height."],["Controls: same light, water, soil."],["Two groups: with/without fertilizer."]], { caption: "Design an experiment testing if fertilizer affects plant growth." }),
         },
       },
       questions: [
@@ -241,10 +245,12 @@ export const lesson101: Lesson = {
           {
             heading: "Data types",
             body: "**Quantitative**: numerical (measurements, counts).\n**Qualitative**: descriptive (observations, colors).\n\nData should be:\n- Accurate (measured correctly)\n- Precise (consistent)\n- Objective (not biased)",
+            figure: acctTable(["Key point"], [["Accurate (measured correctly)"],["Precise (consistent)"],["Objective (not biased)"]], { caption: "Data types" }),
           },
           {
             heading: "Analysis steps",
             body: "1. Organize data in tables/graphs.\n2. Look for patterns/trends.\n3. Compare to hypothesis.\n4. Draw conclusions supported by data.\n5. Consider sources of error.",
+            figure: processFigure([{"title":"Organize data in tables/graphs.","icon":"arrow-right"},{"title":"Look for patterns/trends.","icon":"flask"},{"title":"Compare to hypothesis.","icon":"check-circle"},{"title":"Draw conclusions supported by data.","icon":"book-open"},{"title":"Consider sources of error.","icon":"leaf"}], { caption: "Analysis steps" }),
           },
         ],
         keyFormulas: [
@@ -266,6 +272,7 @@ export const lesson101: Lesson = {
             "Plants with fertilizer grew 15 cm; without grew 10 cm. What conclusion?",
           solution:
             "Fertilizer increased growth by 5 cm (50% increase) — supports hypothesis.",
+          figure: acctTable(["Key point"], [["Fertilizer increased growth by 5 cm (50 increase) — supports hypothesis."]], { caption: "Plants with fertilizer grew 15 cm; without grew 10 cm. What conclusio…" }),
         },
       },
       questions: [
@@ -452,10 +459,12 @@ export const lesson101: Lesson = {
           {
             heading: "Cross-domain connections",
             body: "Science concepts connect across domains:\n\n- **Energy**: photosynthesis (life) → food → motion (physical).\n- **Matter**: atoms (physical) → molecules → cells (life).\n- **Forces**: gravity (physical) → orbits (Earth) → tides (Earth).\n- **Waves**: light (physical) → vision (life) → communication (technology).",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Cross-domain connections" }),
           },
           {
             heading: "Systems thinking",
             body: "Viewing phenomena as systems:\n\n- Ecosystems: energy flow + matter cycling.\n- Solar system: gravity + motion + energy.\n- Cells: chemistry + energy + information.\n- Climate: energy + matter + feedback loops.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Systems thinking" }),
           },
         ],
         keyFormulas: [
@@ -473,6 +482,7 @@ export const lesson101: Lesson = {
           problem: "How does photosynthesis connect life and physical science?",
           solution:
             "Converts light energy (physical) to chemical energy (life) — energy transformation.",
+          figure: acctTable(["Key point"], [["Converts light energy (physical) to chemical energy (life) — energy transformat…"]], { caption: "How does photosynthesis connect life and physical science?" }),
         },
       },
       questions: [
@@ -649,6 +659,43 @@ export const lesson101: Lesson = {
             finalAnswer:
               "(a) Sunlight (b) Chemical energy (c) Digestion/respiration (d) Heat losses.",
             commonErrors: ["Not tracing transformations."],
+          },
+        },
+        {
+          id: "s8-u10-synthesis-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Capstone: Scientific Investigation and Data Analysis — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

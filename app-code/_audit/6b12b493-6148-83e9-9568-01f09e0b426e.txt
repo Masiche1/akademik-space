@@ -1,0 +1,1367 @@
+
+===== [user] =====
+###
+
+Find the vertical asymptote of f(x) = (x - 1) / (x + 2).
+
+y = 1
+
+x = 1
+
+x = -2
+
+x = 2
+
+===== [assistant] =====
+<badge color="success">Correct answer: C</badge>
+
+**\(x=-2\)**
+
+**Explanation:**
+
+A vertical asymptote occurs where the denominator equals zero.
+
+\[
+x+2=0
+\]
+
+\[
+\boxed{x=-2}
+\]
+
+===== [user] =====
+###
+
+A table shows: (2, 18), (3, 12), (6, 6), (9, 4). Identify the model type.
+
+Quadratic
+
+Exponential
+
+Rational (inverse proportion)
+
+Linear
+
+===== [assistant] =====
+<badge color="success">Correct answer: C</badge>
+
+**Rational (inverse proportion)**
+
+The product of \(x\) and \(y\) is constant:
+
+- \(2 \times 18 = 36\)
+- \(3 \times 12 = 36\)
+- \(6 \times 6 = 36\)
+- \(9 \times 4 = 36\)
+
+Therefore, the model is:
+
+\[
+\boxed{y=\frac{36}{x}}
+\]
+
+This is an **inverse proportion** because \(xy=k\), where \(k\) is constant.
+
+<LearningViz type_id="DIRECT_INVERSE_PROPORTION"/>
+
+===== [user] =====
+**Drag the correct answers infront of the prompts to match the following**
+
+Prompts
+
+Answers
+
+Constant second differences
+
+quadratic
+
+svg
+
+Constant product
+
+linear
+
+svg
+
+Constant first differences
+
+exponential
+
+svg
+
+Constant ratio
+
+rational (inverse proportion)
+
+svg
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 57m 12s
+
+**1**
+
+===== [assistant] =====
+Correct matches:
+
+| Prompts | Correct answers |
+|---|---|
+| Constant second differences | **Quadratic** |
+| Constant product | **Rational (inverse proportion)** |
+| Constant first differences | **Linear** |
+| Constant ratio | **Exponential** |
+
+**Quick revision guide:**
+
+- **Quadratic:** Constant second differences.
+- **Rational (inverse proportion):** Constant product (\(xy=k\)).
+- **Linear:** Constant first differences.
+- **Exponential:** Constant ratio (common ratio).
+
+===== [user] =====
+###
+
+Let f(x) = x^2 - 2 and g(x) = sqrt(x + 3). Find f(g(x)) in simplified form.
+
+x - 1
+
+x^2 + 1
+
+sqrt(x + 3) - 2
+
+x + 1
+
+===== [assistant] =====
+<badge color="success">Correct answer: A</badge>
+
+**\(x+1\)**
+
+**Working:**
+
+Given:
+
+\[
+f(x)=x^2-2
+\]
+
+\[
+g(x)=\sqrt{x+3}
+\]
+
+Substitute \(g(x)\) into \(f(x)\):
+
+\[
+f(g(x))=(\sqrt{x+3})^2-2
+\]
+
+Simplify:
+
+\[
+=x+3-2
+\]
+
+\[
+\boxed{x+1}
+\]
+
+===== [user] =====
+###
+
+Swapping x and y, then solving for y, is the general method for finding the inverse of a function.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+To find the inverse of a function:
+
+1. Write \(y=f(x)\).
+2. Swap \(x\) and \(y\).
+3. Solve for \(y\).
+4. Write the result as \(f^{-1}(x)\).
+
+===== [user] =====
+**Find the inverse of f(x) = (2x + 3) / (x - 1).**
+
+===== [assistant] =====
+**Step 1: Write the function**
+
+\[
+y=\frac{2x+3}{x-1}
+\]
+
+**Step 2: Swap \(x\) and \(y\)**
+
+\[
+x=\frac{2y+3}{y-1}
+\]
+
+**Step 3: Cross multiply**
+
+\[
+x(y-1)=2y+3
+\]
+
+Expand:
+
+\[
+xy-x=2y+3
+\]
+
+**Step 4: Collect terms containing \(y\)**
+
+\[
+xy-2y=x+3
+\]
+
+Factor out \(y\):
+
+\[
+y(x-2)=x+3
+\]
+
+**Step 5: Make \(y\) the subject**
+
+\[
+y=\frac{x+3}{x-2}
+\]
+
+<badge color="success">Final answer</badge>
+
+\[
+\boxed{f^{-1}(x)=\frac{x+3}{x-2}}
+\]
+
+===== [user] =====
+**Find the horizontal asymptote of f(x) = (x - 1) / (x + 2).**
+
+===== [assistant] =====
+<badge color="success">Answer: \(y=1\)</badge>
+
+**Explanation:**
+
+Given:
+
+\[
+f(x)=\frac{x-1}{x+2}
+\]
+
+For a rational function where the numerator and denominator have the same degree, divide the leading coefficients.
+
+\[
+y=\frac{1}{1}=1
+\]
+
+Therefore, the horizontal asymptote is:
+
+\[
+\boxed{y=1}
+\]
+
+===== [user] =====
+**Find the inverse of f(x) = x^2 - 9, restricted to x >= 0.**
+
+===== [assistant] =====
+**Step 1: Write the function**
+
+\[
+y=x^2-9
+\]
+
+**Step 2: Swap \(x\) and \(y\)**
+
+\[
+x=y^2-9
+\]
+
+**Step 3: Make \(y\) the subject**
+
+\[
+x+9=y^2
+\]
+
+\[
+y=\pm\sqrt{x+9}
+\]
+
+**Step 4: Apply the restriction**
+
+Since the original function is restricted to \(x\geq 0\), we take the positive square root.
+
+<badge color="success">Final answer</badge>
+
+\[
+\boxed{f^{-1}(x)=\sqrt{x+9}}
+\]
+
+**Domain of inverse:** \(x\geq -9\)
+
+**Range of inverse:** \(y\geq 0\)
+
+===== [user] =====
+###
+
+Let f(x) = 1/x and g(x) = sqrt(x - 7). Find the domain of f(g(x)).
+
+x != 7
+
+x > 7
+
+All real numbers
+
+x >= 7
+
+===== [assistant] =====
+<badge color="success">Correct answer: B</badge>
+
+**\(x>7\)**
+
+**Explanation:**
+
+Given:
+
+\[
+f(x)=\frac{1}{x},\qquad g(x)=\sqrt{x-7}
+\]
+
+Compose the functions:
+
+\[
+f(g(x))=\frac{1}{\sqrt{x-7}}
+\]
+
+Apply two conditions:
+
+1. The square root requires \(x-7\geq 0\).
+2. The denominator cannot equal zero, so \(x-7\neq 0\).
+
+Therefore:
+
+\[
+x>7
+\]
+
+\[
+\boxed{(7,\infty)}
+\]
+
+===== [user] =====
+**Find the x-intercept of f(x) = 3x - 9.**
+
+===== [assistant] =====
+**Step 1: Set \(f(x)=0\)**
+
+\[
+3x-9=0
+\]
+
+**Step 2: Solve for \(x\)**
+
+\[
+3x=9
+\]
+
+\[
+x=3
+\]
+
+<badge color="success">Final answer</badge>
+
+\[
+\boxed{(3,0)}
+\]
+
+The x-intercept is **3**.
+
+===== [user] =====
+###
+
+Which type of function never has an asymptote?
+
+An exponential function
+
+A rational function
+
+A polynomial function
+
+A logarithmic function
+
+===== [assistant] =====
+<badge color="success">Correct answer: C</badge>
+
+**A polynomial function.**
+
+Polynomial functions do not have vertical, horizontal, or oblique asymptotes.
+
+Examples include:
+
+- Linear: \(f(x)=2x+3\)
+- Quadratic: \(f(x)=x^2-4\)
+- Cubic: \(f(x)=x^3+2x\)
+
+===== [user] =====
+###
+
+A quadratic function's domain is restricted to only the values near its vertex.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: False</badge>
+
+A quadratic function normally has a domain of **all real numbers**:
+
+\[
+\boxed{(-\infty,\infty)}
+\]
+
+Its graph (a parabola) extends indefinitely to the left and right, regardless of the vertex's position.
+
+===== [user] =====
+###
+
+A company's profit increases by exactly $500 every month. Which model fits?
+
+Linear
+
+Rational
+
+Exponential
+
+Quadratic
+
+===== [assistant] =====
+<badge color="success">Correct answer: A</badge>
+
+**Linear**
+
+**Explanation:** The profit increases by a constant amount ($500) every month.
+
+A constant first difference indicates a linear model.
+
+\[
+\boxed{P(x)=500x+C}
+\]
+
+Where \(C\) is the initial profit.
+
+===== [user] =====
+###
+
+Which specific region of the periodic table forms a diagonal staircase border and contains "hybrid" elements that are perfect for computer chips because they conduct electricity under special conditions?
+
+Lanthanides
+
+Alkaline Earth Metals
+
+Semimetals
+
+Halogens
+
+===== [assistant] =====
+<badge color="success">Correct answer: C</badge>
+
+**Semimetals (Metalloids).**
+
+**Explanation:** Metalloids lie along the diagonal staircase line separating metals and nonmetals on the periodic table.
+
+They are semiconductors, meaning they conduct electricity under certain conditions.
+
+Examples:
+- Silicon (Si)
+- Germanium (Ge)
+- Boron (B)
+- Arsenic (As)
+
+**Key application:** Silicon is widely used in computer chips and electronic devices.
+
+===== [user] =====
+accessibility_new
+
+# Module 1 Quiz
+
+###### Chemistry A EHS
+
+###### Question 6
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Which structural property of Methane (CH₄) allows it to twist, flex, wiggle, and trap heat energy far more intensely than a simple two-atom molecule?
+
+It contains massive rare earth elements that pull heat waves magnetically.
+
+It forms a perfectly rigid wooden paddle shape that reflects incoming light.
+
+It lacks a central nucleus, making its cloud highly unstable.
+
+It contains 5 total atoms bonded in multiple directions, giving it extra hinges or joints to flex.
+
+svg
+
+**Questions**
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+**5**
+
+svg
+
+**6**
+
+**7**
+
+**8**
+
+**9**
+
+**10**
+
+**11**
+
+**12**
+
+**13**
+
+svg
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: D</badge>
+
+**It contains 5 total atoms bonded in multiple directions, giving it extra hinges or joints to flex.**
+
+**Explanation:**
+
+Methane (CH₄) has:
+- 1 central carbon atom.
+- 4 hydrogen atoms bonded to carbon.
+- A tetrahedral molecular structure.
+
+Its multiple bonds allow different vibrational modes, including stretching and bending.
+
+These vibrations allow methane to absorb infrared radiation and trap heat in the atmosphere, making it a potent greenhouse gas.
+
+===== [user] =====
+###
+
+Select all of the gases below that were identified as flexible infrared energy absorbers in the simulation text.
+
+Oxygen (O₂)
+
+Water (H₂O)
+
+Methane (CH₄)
+
+Nitrogen (N₂)
+
+Carbon Dioxide (CO₂)
+
+===== [assistant] =====
+<badge color="success">Correct answers: B, C and E</badge>
+
+Select:
+
+- <text color="success" weight="semibold" inline>Water (H₂O)</text>
+- <text color="success" weight="semibold" inline>Methane (CH₄)</text>
+- <text color="success" weight="semibold" inline>Carbon Dioxide (CO₂)</text>
+
+**Explanation:** These molecules absorb infrared radiation through vibrational and rotational transitions.
+
+Oxygen (O₂) and nitrogen (N₂) are generally ineffective at absorbing infrared radiation because they are symmetrical diatomic molecules.
+
+===== [user] =====
+###
+
+True or False: Molecules like Water (H₂O) and Nitrous Oxide (N₂O) are naturally lopsided and asymmetric at rest, which allows them to easily capture passing infrared energy.
+
+True
+
+False
+
+===== [assistant] =====
+<badge color="success">Correct answer: True</badge>
+
+**Explanation:** Water (H₂O) and nitrous oxide (N₂O) have asymmetric molecular structures and vibrational modes that can absorb infrared radiation.
+
+This ability makes them greenhouse gases that contribute to atmospheric warming.
+
+===== [user] =====
+accessibility_new
+
+# Module 2 Quiz
+
+###### Chemistry A EHS
+
+###### Question 1
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+What occurs on an atomic level to cause a rigid, crystalline ionic solid to snap or shatter instantly when hit with a hammer?
+
+The mechanical energy completely converts the strong ionic bonds into weak, temporary dispersion forces.
+
+The mechanical impact forces the inner core electrons to fuse together, causing a localized microscopic detonation.
+
+The shifting layers align like charges together, resulting in sudden, violent electrostatic repulsion along the fracture plane.
+
+The applied force causes the negative anions to absorb all available positive charges, neutralizing the material.
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 56m 59s
+
+**1**
+
+**2**
+
+**3**
+
+**4**
+
+**5**
+
+**6**
+
+**7**
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+**12**
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: C</badge>
+
+**The shifting layers align like charges together, resulting in sudden, violent electrostatic repulsion along the fracture plane.**
+
+**Explanation:** When an ionic crystal is struck:
+1. The layers of ions shift out of position.
+2. Ions with the same charge become adjacent.
+3. Like charges repel strongly.
+4. The electrostatic repulsion causes the crystal to fracture or shatter.
+
+This explains why ionic solids are **hard but brittle**.
+
+===== [user] =====
+accessibility_new
+
+# Module 2 Quiz
+
+###### Chemistry A EHS
+
+###### Question 2
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Why do solid ionic compounds display exceptionally high melting and boiling points?
+
+They rely on heavy atomic nuclei that physically prevent heat from vibrating through the material.
+
+They contain highly pressurized pockets of air trapped inside their internal molecular cavities.
+
+They are composed of individual, lightweight molecules that absorb heat energy very slowly.
+
+They require immense thermal energy to disrupt the vast, multi-directional network of strong ionic bonds.
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 56m 18s
+
+**1**
+
+svg
+
+**2**
+
+**3**
+
+**4**
+
+**5**
+
+**6**
+
+**7**
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+**12**
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: D</badge>
+
+**They require immense thermal energy to disrupt the vast, multi-directional network of strong ionic bonds.**
+
+**Explanation:**
+
+Ionic compounds consist of positively charged cations and negatively charged anions held together by strong electrostatic attractions in a giant crystal lattice.
+
+A large amount of thermal energy is needed to overcome these attractions, resulting in:
+
+- High melting points.
+- High boiling points.
+- Strong crystalline structures.
+
+===== [user] =====
+accessibility_new
+
+# Module 2 Quiz
+
+###### Chemistry A EHS
+
+###### Question 3
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Which statement accurately describes the attractive forces holding an ionic crystal lattice together?
+
+The forces are highly localized, operating exclusively along a flat, two-dimensional atomic surface plane.
+
+The forces are highly directional, locking a single cation to only one specific anion partner.
+
+The forces are isotropic, meaning the electrostatic pull is entirely equal in all directions around a charged ion.
+
+The forces are volatile, routinely swapping between electrostatic attraction and covalent electron sharing.
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 55m 55s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+**4**
+
+**5**
+
+**6**
+
+**7**
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+**12**
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: C</badge>
+
+**The forces are isotropic, meaning the electrostatic pull is entirely equal in all directions around a charged ion.**
+
+**Explanation:** Ionic bonding is non-directional. Each positive ion attracts surrounding negative ions in all directions, and vice versa.
+
+This creates a stable, three-dimensional ionic crystal lattice.
+
+===== [user] =====
+accessibility_new
+
+# Module 2 Quiz
+
+###### Chemistry A EHS
+
+###### Question 4
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+A student is experimenting with a simulated Oxygen (O) atom, which has 6 valence electrons. The student argues: "It takes less energy for Oxygen to just lose its 6 valence electrons to empty the shell than it does to hunt down and gain 2 new electrons." Evaluate this student's argument.
+
+The student is incorrect; it is energetically favorable to gain 2 electrons because fewer total electronic movements are required, and it allows the positive nucleus to easily hold the full octet.
+
+The student is correct; losing electrons always requires less energy than gaining electrons for nonmetals.
+
+The student is incorrect; Oxygen cannot lose or gain electrons because it belongs to Group 16, which is completely unreactive.
+
+The student is correct; losing 6 electrons allows Oxygen to structurally match the noble gas Helium, which is more stable than Neon.
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 55m 30s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+**5**
+
+**6**
+
+**7**
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+**12**
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: A</badge>
+
+**The student is incorrect; it is energetically favorable to gain 2 electrons because fewer total electronic movements are required, and it allows the positive nucleus to easily hold the full octet.**
+
+**Explanation:**
+
+Oxygen has 6 valence electrons (electron configuration: 2,6).
+
+- Gaining 2 electrons gives it a stable octet (2,8), forming \(O^{2-}\).
+- Losing 6 electrons requires enormous ionisation energy.
+
+Therefore, oxygen generally gains 2 electrons rather than losing 6 to achieve a stable noble-gas electron configuration like Neon.
+
+===== [user] =====
+accessibility_new
+
+# Module 2 Quiz
+
+###### Chemistry A EHS
+
+###### Question 5
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+A student states: "Since the electronegativity difference (ΔEN) between Carbon and Hydrogen is 0.35, the electrons are shared slightly unequally. Therefore, breaking a C-H covalent bond must be an exothermic process because it rids the system of an unequal, unstable arrangement." Which option below best evaluates this statement?
+
+The statement is correct because only bonds with an electronegativity difference greater than 2.0 require an input of energy to break.
+
+The statement is incorrect because tearing any chemical bond apart always requires an input of energy (ΔH > 0), making bond breaking strictly endothermic regardless of polarity.
+
+The statement is incorrect because the sharing is perfectly equal, meaning no energy is involved when the bond is disrupted.
+
+The statement is correct because breaking polar bonds always sheds excess potential energy into the environment.
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 55m 02s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+**5**
+
+**6**
+
+**7**
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+**12**
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: B</badge>
+
+**The statement is incorrect because tearing any chemical bond apart always requires an input of energy (ΔH > 0), making bond breaking strictly endothermic regardless of polarity.**
+
+**Explanation:**
+
+- Breaking a covalent bond requires energy (endothermic).
+- Forming a covalent bond releases energy (exothermic).
+- Bond polarity does not change this fundamental principle.
+
+For a C–H bond, energy must be supplied to separate the bonded carbon and hydrogen atoms.
+
+<LearningViz type_id="BOND_POLARITY" initial_values={{"atom1":"C","atom2":"H"}}/>
+
+===== [user] =====
+accessibility_new
+
+# Module 2 Quiz
+
+###### Chemistry A EHS
+
+###### Question 6
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Consider the following claim: "Because both copper (Cu) and rock salt (NaCl) are highly organized solids at room temperature, hitting them with equal mechanical force will result in the same structural deformation." Evaluate the scientific accuracy of this claim based on bonding theory.
+
+The claim is correct because the electronegativity differences (ΔEN) for both samples are mathematically equivalent to zero during a physical strike.
+
+The claim is incorrect because Cu contains localized covalent bonds that snap easily, while NaCl contains free-roaming electrons that absorb impacts safely.
+
+The claim is correct because both materials contain rigid grids of particles that react identically to kinetic impacts.
+
+The claim is incorrect because hitting NaCl shifts its alternating layers, causing like-charges to align and violently repel each other, whereas hitting Cu allows its cations to slide smoothly through a flexible electron sea.
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 54m 38s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+**5**
+
+svg
+
+**6**
+
+**7**
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+**12**
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: D</badge>
+
+**The claim is incorrect because hitting NaCl shifts its alternating layers, causing like-charges to align and violently repel each other, whereas hitting Cu allows its cations to slide smoothly through a flexible electron sea.**
+
+**Explanation:**
+
+- **NaCl (ionic bonding):** When struck, its ionic layers shift, bringing like charges together. Strong electrostatic repulsion causes the crystal to fracture (brittleness).
+- **Copper (metallic bonding):** Its positive metal ions can slide past one another while remaining attracted to the delocalized electrons. This allows copper to deform without shattering (malleability).
+
+**Key distinction:** Ionic solids are generally brittle, while metals are generally malleable and ductile.
+
+===== [user] =====
+accessibility_new
+
+# Module 2 Quiz
+
+###### Chemistry A EHS
+
+###### Question 7
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Ammonia (NH3, boiling point -33°C) and water (H2O, boiling point 100°C) are both polar, asymmetrical molecules capable of forming intermolecular hydrogen bonds. Which of the following statements provides the correct molecular reasoning for why water's boiling point is significantly higher than ammonia's?
+
+Nitrogen is more electronegative than oxygen, which causes ammonia's temporary dipoles to cancel out completely.
+
+Ammonia behaves as a neutral unit with low specific heat capacity because its tetrahedral layout maximizes internal nuclear repulsion.
+
+Oxygen is more electronegative than nitrogen, creating more highly polarized bonds and stronger partial charges (δ+ / δ-) that optimize water's hydrogen-bonding network.
+
+Water forms a 3D network lattice held together by electron theft, whereas ammonia forms localized single bonds that repel light.
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 54m 18s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+**5**
+
+svg
+
+**6**
+
+svg
+
+**7**
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+**12**
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: C</badge>
+
+**Oxygen is more electronegative than nitrogen, creating more highly polarized bonds and stronger partial charges (δ+ / δ−) that optimize water's hydrogen-bonding network.**
+
+**Explanation:**
+
+- Oxygen is more electronegative than nitrogen.
+- Water therefore has strongly polarized O–H bonds.
+- Water molecules form an extensive three-dimensional hydrogen-bonding network.
+- More energy is required to separate water molecules during boiling.
+
+This explains why water boils at **100°C**, while ammonia boils at **−33°C**.
+
+<LearningViz type_id="BOND_POLARITY" initial_values={{"atom1":"O","atom2":"H"}}/>
+
+===== [user] =====
+accessibility_new
+
+# Module 2 Quiz
+
+###### Chemistry A EHS
+
+###### Question 11
+
+svg
+
+svg
+
+###### Points
+
+###### 1
+
+###
+
+Nitrogen gas (N2) makes up roughly 78% of Earth's atmosphere. The two nitrogen atoms are held together by a triple covalent bond sharing 6 valence electrons. Why does this triple bond configuration make nitrogen gas highly stable and unreactive under normal atmospheric conditions?
+
+Sharing 6 electrons causes the nitrogen atoms to mutate into noble gas core electrons.
+
+The 6 shared electrons create a massive electrical pull that tightly binds the positive nuclei together, requiring an immense amount of energy to break apart.
+
+The triple bond maximizes repulsion between the positive nuclei, pushing the atoms far apart.
+
+Triple bonds turn the gas molecules into an extended three-dimensional crystal lattice.
+
+svg
+
+**Questions**
+
+svg
+
+###### 01h 50m 25s
+
+**1**
+
+svg
+
+**2**
+
+svg
+
+**3**
+
+svg
+
+**4**
+
+svg
+
+**5**
+
+svg
+
+**6**
+
+svg
+
+**7**
+
+svg
+
+**8**
+
+svg
+
+**9**
+
+svg
+
+**10**
+
+svg
+
+**11**
+
+**12**
+
+**13**
+
+**14**
+
+**15**
+
+===== [assistant] =====
+<badge color="success">Correct answer: B</badge>
+
+**The 6 shared electrons create a massive electrical pull that tightly binds the positive nuclei together, requiring an immense amount of energy to break apart.**
+
+**Explanation:**
+
+- Each nitrogen atom contributes 3 electrons to the triple covalent bond.
+- The three shared electron pairs create a very strong attraction between the electrons and both positively charged nuclei.
+- Breaking this triple bond requires a large amount of energy (approximately 945 kJ/mol).
+
+This makes nitrogen gas (\(N_2\)) exceptionally stable and relatively unreactive under normal atmospheric conditions.

@@ -8,6 +8,7 @@ export const unit1: Unit = {
   id: "olam-u1",
   code: "1",
   title: "Quadratic Functions",
-  description: "Quadratic equations, inequalities, discriminant, completing the square and graphs.",
+  description:
+    "Quadratic equations, inequalities, discriminant, completing the square and graphs.",
   lessons: [lesson11, lesson12, lesson13, lesson14],
 };

@@ -9,6 +9,7 @@ export const unit8: Unit = {
   id: "sci2-u8",
   code: "8",
   title: "Engineering Design",
-  description: "Design solutions to problems using the engineering design process.",
+  description:
+    "Design solutions to problems using the engineering design process.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85],
 };

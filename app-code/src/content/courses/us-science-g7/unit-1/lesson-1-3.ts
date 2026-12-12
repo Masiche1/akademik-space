@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  dataGraph,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson13: Lesson = {
   id: "s7-u1-lesson-1-3",
@@ -59,10 +65,49 @@ export const lesson13: Lesson = {
           {
             heading: "Food chains and food webs",
             body: "A **food chain** shows how energy and matter move from one organism to the next. Arrows point in the direction of energy flow: from the organism that is eaten to the organism that eats it.\n\ngrass $\\rightarrow$ grasshopper $\\rightarrow$ frog $\\rightarrow$ snake\n\n**Producers** begin every chain. **Primary consumers** eat producers, **secondary consumers** eat primary consumers, and so on. **Decomposers** break down dead organisms and return nutrients to the soil. A **food web** joins many food chains together and shows that most organisms eat, and are eaten by, more than one species.",
+            figure: processFigure(
+              [
+                { title: "Producer", subtitle: "makes its own food", icon: "leaf" },
+                {
+                  title: "Primary consumer",
+                  subtitle: "eats producers",
+                  icon: "repeat",
+                },
+                {
+                  title: "Secondary consumer",
+                  subtitle: "eats primary consumers",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Decomposer",
+                  subtitle: "breaks down dead matter",
+                  icon: "database",
+                },
+              ],
+              {
+                layout: "row",
+                caption:
+                  "Energy flows along the arrows: from food to feeder. Producers start every chain.",
+              },
+            ),
           },
           {
             heading: "Energy pyramids and the 10% rule",
             body: "At each step, only about **10%** of the energy in one trophic level is stored in the bodies of organisms at the next level. The rest is used for life processes or lost as heat.\n\n$$\\text{energy at next level}\\approx0.10\\times\\text{energy at current level}$$\n\nBecause energy decreases at each level, an energy pyramid gets narrower toward the top, and food chains rarely have more than four or five levels.",
+            figure: acctTable(
+              ["Trophic level", "Example (meadow)", "Energy available"],
+              [
+                ["Producers", "Grass", "20 000 kJ"],
+                ["Primary consumers", "Grasshopper", "2 000 kJ"],
+                ["Secondary consumers", "Frog", "200 kJ"],
+                ["Tertiary consumers", "Snake", "20 kJ"],
+              ],
+              {
+                title: "Energy pyramid example",
+                caption:
+                  "Only about 10% of the energy passes to each next level.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -81,6 +126,18 @@ export const lesson13: Lesson = {
             "Producers in a meadow contain 20 000 kJ of energy. Estimate the energy available to secondary consumers.",
           solution:
             "Primary consumers receive $0.10\\times20\\,000=2000$ kJ. Secondary consumers receive $0.10\\times2000=200$ kJ.",
+          figure: acctTable(
+            ["Step", "Calculation", "Energy (kJ)"],
+            [
+              ["Producers", "given", "20 000"],
+              ["Primary consumers", "$0.10 \\times 20\\,000$", "2 000"],
+              ["Secondary consumers", "$0.10 \\times 2\\,000$", "200"],
+            ],
+            {
+              title: "Applying the 10% rule",
+              caption: "Each trophic level keeps only about one tenth.",
+            },
+          ),
         },
       },
       questions: [
@@ -354,10 +411,44 @@ export const lesson13: Lesson = {
           {
             heading: "Interactions between organisms",
             body: "- **Competition**: organisms use the same limited resource, such as food, water, light or space.\n- **Predation**: a predator hunts and eats prey. Predator and prey populations often rise and fall in linked cycles.\n- **Symbiosis**: a close relationship between species. In **mutualism** both benefit (bees and flowers). In **commensalism** one benefits and the other is unaffected. In **parasitism** one benefits and the other is harmed (ticks on a deer).",
+            figure: acctTable(
+              ["Interaction", "Type", "Who benefits / is harmed"],
+              [
+                ["Two species use same resource", "Competition", "Both harmed"],
+                ["Predator hunts prey", "Predation", "Predator benefits"],
+                ["Bees and flowers", "Mutualism", "Both benefit"],
+                ["Barnacles on a whale", "Commensalism", "One benefits"],
+                ["Tick on a deer", "Parasitism", "One harmed"],
+              ],
+              {
+                caption:
+                  "Symbiosis is a close, long-term relationship between two species.",
+              },
+            ),
           },
           {
             heading: "Limiting factors and carrying capacity",
             body: "A **limiting factor** such as food, water, space, predators or disease restricts the size of a population. The **carrying capacity** is the largest population the environment can support over time. If a population grows above it, resources run short and the population falls.\n\nWhen reading population graphs, look for the trend, the highest and lowest values, and whether the line levels off.",
+            figure: dataGraph(
+              [
+                [0, 20],
+                [1, 80],
+                [2, 200],
+                [3, 380],
+                [4, 500],
+                [5, 500],
+                [6, 490],
+                [7, 500],
+                [8, 500],
+              ],
+              {
+                x: [0, 9],
+                y: [0, 560],
+                label: "population",
+                caption:
+                  "Population rising then leveling off — the plateau is the carrying capacity.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -377,6 +468,19 @@ export const lesson13: Lesson = {
             "A flock of 40 birds shares a lake that can supply food for about 100 birds. After a new flock of 80 birds arrives, many birds starve. Explain why.",
           solution:
             "The lake's carrying capacity is about 100 birds. With 40 + 80 = 120 birds, the population is above this limit, so the food supply (the limiting factor) is not enough and competition causes some birds to starve.",
+          figure: acctTable(
+            ["Group", "Number of birds", "Food supply"],
+            [
+              ["Original flock", "40", "shared lake"],
+              ["New flock", "80", "same lake"],
+              ["Total", "120", "carrying capacity $\\approx$ 100"],
+            ],
+            {
+              title: "Carrying capacity exceeded",
+              caption:
+                "120 birds on a lake that supports about 100 — food becomes limiting.",
+            },
+          ),
         },
       },
       questions: [
@@ -424,6 +528,25 @@ export const lesson13: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "The graph of a rabbit population on an island shows it rising quickly, then leveling off at about 500 rabbits for many years.\n\nIdentify what the 500 value represents and state one limiting factor that could cause it.",
+          figure: dataGraph(
+            [
+              [0, 50],
+              [1, 120],
+              [2, 260],
+              [3, 420],
+              [4, 500],
+              [5, 500],
+              [6, 495],
+              [7, 500],
+            ],
+            {
+              x: [0, 8],
+              y: [0, 560],
+              label: "rabbits",
+              caption:
+                "Rabbit population rising then leveling off at about 500.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -513,6 +636,18 @@ export const lesson13: Lesson = {
           difficulty: "challenge",
           totalMarks: 9,
           stem: "A researcher studies a pond. The number of fish was about 200 for several years. A new species of larger fish was introduced. Over three years the original fish fell to 60 and the new species rose to 150, then leveled off.",
+          figure: acctTable(
+            ["Species", "Before", "After 3 years"],
+            [
+              ["Original fish", "200", "60"],
+              ["New fish species", "0", "150"],
+            ],
+            {
+              title: "Pond fish populations",
+              caption:
+                "The original fish fell while the new species rose and leveled off.",
+            },
+          ),
           parts: [
             {
               label: "a",
@@ -622,6 +757,91 @@ export const lesson13: Lesson = {
             ],
             examinerNote:
               "(b) Full marks for 70 or 70%. (d) Allow other valid designs, such as removing the new fish from one pond.",
+          },
+        },
+        {
+          id: "s7-u1-population-interactions-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the hare and lynx populations on a reserve over 8 years. Use the figure to answer the questions.",
+          figure: graphFigure({
+            x: [0, 8],
+            y: [0, 560],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 100],
+                  [1, 200],
+                  [2, 350],
+                  [3, 500],
+                  [4, 480],
+                  [5, 300],
+                  [6, 180],
+                  [7, 220],
+                  [8, 320],
+                ],
+                label: "hares",
+                color: "#16a34a",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, 20],
+                  [1, 40],
+                  [2, 90],
+                  [3, 160],
+                  [4, 240],
+                  [5, 300],
+                  [6, 260],
+                  [7, 170],
+                  [8, 140],
+                ],
+                label: "lynx",
+                color: "#dc2626",
+              },
+            ],
+            caption:
+              "Hare and lynx populations over 8 years — the predator-prey cycle.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 3, unit: "year" },
+              { label: "b", answer: 5, unit: "year" },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a population graph",
+                statement:
+                  "The peak is the highest point on each line; predator peaks follow prey peaks.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "The hare line reaches its highest value (500) at year 3.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The lynx line reaches its highest value (300) at year 5, two years after the hare peak.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "(a) Year 3 (b) Year 5",
+            commonErrors: [
+              "Reading the x-axis as population instead of time.",
+              "Giving the population value (500 or 300) instead of the year.",
+            ],
+            examinerNote: "B1 for each correct year read from the graph.",
           },
         },
       ],

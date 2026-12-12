@@ -872,7 +872,11 @@ export const lesson61: Lesson = {
             ],
             steps: [
               { reasoning: "Case for truth.", marks: 1, markCode: "M" },
-              { reasoning: "Case for interpretation.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Case for interpretation.",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Middle ground.", marks: 1, markCode: "A" },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },

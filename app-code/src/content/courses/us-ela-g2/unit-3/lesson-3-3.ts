@@ -20,7 +20,8 @@ export const lesson33: Lesson = {
     {
       id: "ela2-u3-text-features",
       title: "Text features",
-      skill: "Use headings, labels, captions, glossaries and illustrations to find information.",
+      skill:
+        "Use headings, labels, captions, glossaries and illustrations to find information.",
       lesson: {
         sections: [
           {
@@ -33,11 +34,17 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Text features", statement: "Headings, labels, captions, glossary, index, illustrations." },
+          {
+            name: "Text features",
+            statement:
+              "Headings, labels, captions, glossary, index, illustrations.",
+          },
         ],
         workedExample: {
-          problem: "You want to know what a big picture shows. Where do you look?",
-          solution: "Look at the **caption** or **label** — they explain the picture.",
+          problem:
+            "You want to know what a big picture shows. Where do you look?",
+          solution:
+            "Look at the **caption** or **label** — they explain the picture.",
         },
       },
       questions: [
@@ -47,47 +54,45 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "A 'heading' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a picture"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a title that tells what a section is about"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a word"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a number"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a picture",
+              },
+              {
+                id: "b",
+                text: "a title that tells what a section is about",
+              },
+              {
+                id: "c",
+                text: "a word",
+              },
+              {
+                id: "d",
+                text: "a number",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Heading = section title."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Heading = section title.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**section title**",
-          "commonErrors": [
-                    "Confuses with caption."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Heading = section title.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Heading = section title.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**section title**",
+            commonErrors: ["Confuses with caption."],
+          },
         },
         {
           id: "ela2-u3-text-features-q2",
@@ -95,47 +100,45 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "A 'caption' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a heading"
-                    },
-                    {
-                              "id": "b",
-                              "text": "words that explain a picture"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a glossary"
-                    },
-                    {
-                              "id": "d",
-                              "text": "an index"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a heading",
+              },
+              {
+                id: "b",
+                text: "words that explain a picture",
+              },
+              {
+                id: "c",
+                text: "a glossary",
+              },
+              {
+                id: "d",
+                text: "an index",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Caption = explains picture."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Caption = explains picture.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**explains picture**",
-          "commonErrors": [
-                    "Confuses with label."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Caption = explains picture.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Caption = explains picture.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**explains picture**",
+            commonErrors: ["Confuses with label."],
+          },
         },
         {
           id: "ela2-u3-text-features-q3",
@@ -143,29 +146,27 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "Look at an informational text. Name two text features and how each helps you.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Text features",
-                              "statement": "Name features + how they help."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Names 2 features + uses.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Heading tells section topic; caption explains picture.'**",
-          "commonErrors": [
-                    "Cannot name features.",
-                    "No uses."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Text features",
+                statement: "Name features + how they help.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Names 2 features + uses.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Heading tells section topic; caption explains picture.'**",
+            commonErrors: ["Cannot name features.", "No uses."],
+          },
         },
         {
           id: "ela2-u3-text-features-q4",
@@ -173,47 +174,45 @@ export const lesson33: Lesson = {
           totalMarks: 1,
           stem: "A 'glossary' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a list of words and meanings"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a picture"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a heading"
-                    },
-                    {
-                              "id": "d",
-                              "text": "an index"
-                    }
-          ],
-          "correctChoiceId": "a"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a list of words and meanings",
+              },
+              {
+                id: "b",
+                text: "a picture",
+              },
+              {
+                id: "c",
+                text: "a heading",
+              },
+              {
+                id: "d",
+                text: "an index",
+              },
+            ],
+            correctChoiceId: "a",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Glossary = words + meanings."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Glossary = words + meanings.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**words + meanings**",
-          "commonErrors": [
-                    "Confuses with index."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Glossary = words + meanings.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Glossary = words + meanings.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**words + meanings**",
+            commonErrors: ["Confuses with index."],
+          },
         },
         {
           id: "ela2-u3-text-features-q5",
@@ -221,178 +220,176 @@ export const lesson33: Lesson = {
           totalMarks: 2,
           stem: "Use a text feature to find information: look at index or glossary to find a topic or word meaning.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Text features",
-                              "statement": "Use index/glossary."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Uses a feature correctly.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Finds the information.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Used glossary to find nocturnal = active at night.'**",
-          "commonErrors": [
-                    "Cannot use feature.",
-                    "Cannot find info."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Text features",
+                statement: "Use index/glossary.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Uses a feature correctly.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Finds the information.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Used glossary to find nocturnal = active at night.'**",
+            commonErrors: ["Cannot use feature.", "Cannot find info."],
+          },
         },
         {
           id: "ela2-u3-text-features-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Text feature\" mean?",
+          stem: 'What does the word "Text feature" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Section title."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Part that helps find info."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Word naming picture."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Words explaining picture."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Section title.",
+              },
+              {
+                id: "b",
+                text: "Part that helps find info.",
+              },
+              {
+                id: "c",
+                text: "Word naming picture.",
+              },
+              {
+                id: "d",
+                text: "Words explaining picture.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Text feature\" means Part that helps find info."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Text feature\" means Part that helps find info.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Text feature** = Part that helps find info.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Text feature" means Part that helps find info.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Text feature" means Part that helps find info.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Text feature** = Part that helps find info.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela2-u3-text-features-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Heading\" mean?",
+          stem: 'What does the word "Heading" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Word naming picture."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Words explaining picture."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Words + meanings."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Section title."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Word naming picture.",
+              },
+              {
+                id: "b",
+                text: "Words explaining picture.",
+              },
+              {
+                id: "c",
+                text: "Words + meanings.",
+              },
+              {
+                id: "d",
+                text: "Section title.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Heading\" means Section title."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Heading\" means Section title.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Heading** = Section title.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Heading" means Section title.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Heading" means Section title.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Heading** = Section title.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela2-u3-text-features-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Label\" mean?",
+          stem: 'What does the word "Label" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Words explaining picture."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Word naming picture."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Words + meanings."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Topics + pages."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Words explaining picture.",
+              },
+              {
+                id: "b",
+                text: "Word naming picture.",
+              },
+              {
+                id: "c",
+                text: "Words + meanings.",
+              },
+              {
+                id: "d",
+                text: "Topics + pages.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Label\" means Word naming picture."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Label\" means Word naming picture.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Label** = Word naming picture.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Label" means Word naming picture.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Label" means Word naming picture.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Label** = Word naming picture.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, processFigure } from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "ciecs-u4-lesson-4-3",
@@ -40,10 +41,31 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Problem-solving",
+            figure: processFigure(
+              [
+                { title: "Understand", subtitle: "Read the requirement carefully", icon: "book-open" },
+                { title: "Decompose", subtitle: "Split into small steps", icon: "git-branch" },
+                { title: "Design", subtitle: "Write pseudocode / algorithm", icon: "code" },
+                { title: "Code", subtitle: "Translate to Python", icon: "cpu" },
+                { title: "Test", subtitle: "Check with test cases", icon: "check-circle" },
+              ],
+              { caption: "The Paper 2 method: understand → decompose → design → code → test." },
+            ),
             body: "Paper 2 rewards a method: understand the requirement → decompose into steps → design the algorithm → translate to code → test. Write pseudocode first if the task is complex — it earns method marks even if code has slips.",
           },
           {
             heading: "Testing",
+            figure: acctTable(
+              ["Case type", "Example input", "Expected output"],
+              [
+                ["Normal", "score = 55", "pass"],
+                ["Boundary", "score = 40", "pass"],
+                ["Boundary", "score = 39", "fail"],
+                ["Edge", "score = 0", "fail"],
+                ["Invalid", "score = -5", "error message"],
+              ],
+              { caption: "A complete test plan mixes normal, boundary, edge and invalid cases — each with input AND expected output." },
+            ),
             body: "A good test plan covers: normal cases (typical input), boundary cases (0, empty, max), and invalid cases where relevant. Each test should state input AND expected output. Bugs hide at boundaries — test them deliberately.",
           },
         ],
@@ -57,6 +79,18 @@ export const lesson43: Lesson = {
         workedExample: {
           problem:
             "Design a test plan for a function that returns 'pass' if score >= 40 else 'fail'.",
+          figure: acctTable(
+            ["Type", "Input", "Expected"],
+            [
+              ["Normal", "50", "pass"],
+              ["Normal", "30", "fail"],
+              ["Boundary", "40", "pass"],
+              ["Boundary", "39", "fail"],
+              ["Edge", "0", "fail"],
+              ["Edge", "100", "pass"],
+            ],
+            { strongRows: [2, 3], caption: "Boundary rows (highlighted) test the exact >= 40 threshold — where off-by-one bugs live." },
+          ),
           solution:
             "Normal: 50 → pass; 30 → fail. Boundary: 40 → pass; 39 → fail. Edge: 0 → fail; 100 → pass.",
         },
@@ -236,7 +270,8 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "A test case is only useful if it states both input and expected output.",
+                reasoning:
+                  "A test case is only useful if it states both input and expected output.",
                 marks: 1,
                 markCode: "A",
               },
@@ -263,7 +298,8 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The comparison changes at 50, so 50 (and just below it) are the boundary inputs.",
+                reasoning:
+                  "The comparison changes at 50, so 50 (and just below it) are the boundary inputs.",
                 marks: 1,
                 markCode: "A",
               },
@@ -287,17 +323,20 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Normal case, e.g. 2023 → 'Common' (non-multiple of 4).",
+                reasoning:
+                  "Normal case, e.g. 2023 → 'Common' (non-multiple of 4).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Normal/boundary case, e.g. 2024 → 'Leap' (multiple of 4).",
+                reasoning:
+                  "Normal/boundary case, e.g. 2024 → 'Leap' (multiple of 4).",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Edge case such as 0 → 'Leap' or a large year, with expected output stated.",
+                reasoning:
+                  "Edge case such as 0 → 'Leap' or a large year, with expected output stated.",
                 marks: 1,
                 markCode: "A",
               },
@@ -347,7 +386,10 @@ export const lesson43: Lesson = {
             choices: [
               { id: "a", text: "Removing all comments from code" },
               { id: "b", text: "Writing the program as quickly as possible" },
-              { id: "c", text: "Breaking a large problem into smaller sub-problems" },
+              {
+                id: "c",
+                text: "Breaking a large problem into smaller sub-problems",
+              },
               { id: "d", text: "Testing only the finished program" },
             ],
             correctChoiceId: "c",
@@ -362,12 +404,14 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Decomposition means dividing a complex task into smaller parts.",
+                reasoning:
+                  "Decomposition means dividing a complex task into smaller parts.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(c)** Breaking a large problem into smaller sub-problems",
+            finalAnswer:
+              "**(c)** Breaking a large problem into smaller sub-problems",
           },
         },
         {
@@ -386,22 +430,26 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Works' usually means only the inputs tried so far were tested.",
+                reasoning:
+                  "'Works' usually means only the inputs tried so far were tested.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Boundary and unusual inputs may still trigger hidden bugs.",
+                reasoning:
+                  "Boundary and unusual inputs may still trigger hidden bugs.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Testing also verifies requirements are fully met, not just the cases seen.",
+                reasoning:
+                  "Testing also verifies requirements are fully met, not just the cases seen.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Only some inputs tested; boundary cases may hide bugs; requirements may be unmet",
+            finalAnswer:
+              "Only some inputs tested; boundary cases may hide bugs; requirements may be unmet",
           },
         },
         {
@@ -420,12 +468,14 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Normal cases for each grade, e.g. 80→A, 60→B, 40→C, 10→F.",
+                reasoning:
+                  "Normal cases for each grade, e.g. 80→A, 60→B, 40→C, 10→F.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Boundary cases at each threshold: 69→B, 70→A, 49→C, 50→B, 29→F, 30→C.",
+                reasoning:
+                  "Boundary cases at each threshold: 69→B, 70→A, 49→C, 50→B, 29→F, 30→C.",
                 marks: 1,
                 markCode: "M",
               },
@@ -440,7 +490,8 @@ export const lesson43: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Normal per grade; boundaries 29/30, 49/50, 69/70; edges 0 and 100",
+            finalAnswer:
+              "Normal per grade; boundaries 29/30, 49/50, 69/70; edges 0 and 100",
           },
         },
         {
@@ -468,7 +519,8 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "-4 is negative, so it violates the 'positive' requirement.",
+                reasoning:
+                  "-4 is negative, so it violates the 'positive' requirement.",
                 marks: 1,
                 markCode: "A",
               },
@@ -492,22 +544,26 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The empty list is a boundary/edge case that was never tested — only non-empty inputs were used.",
+                reasoning:
+                  "The empty list is a boundary/edge case that was never tested — only non-empty inputs were used.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "The test plan lacked coverage of minimum/empty inputs.",
+                reasoning:
+                  "The test plan lacked coverage of minimum/empty inputs.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Add boundary tests: empty list, single item, maximum size.",
+                reasoning:
+                  "Add boundary tests: empty list, single item, maximum size.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Retest after the fix and confirm the edge case now behaves correctly.",
+                reasoning:
+                  "Retest after the fix and confirm the edge case now behaves correctly.",
                 marks: 1,
                 markCode: "A",
               },
@@ -526,7 +582,10 @@ export const lesson43: Lesson = {
               { id: "a", text: "A missing semicolon" },
               { id: "b", text: "A hardware fault" },
               { id: "c", text: "A program that will not run at all" },
-              { id: "d", text: "A program that runs but produces wrong results" },
+              {
+                id: "d",
+                text: "A program that runs but produces wrong results",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -540,12 +599,14 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Logic errors are mistakes in the algorithm — the program runs but gives wrong answers.",
+                reasoning:
+                  "Logic errors are mistakes in the algorithm — the program runs but gives wrong answers.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(d)** A program that runs but produces wrong results",
+            finalAnswer:
+              "**(d)** A program that runs but produces wrong results",
           },
         },
         {
@@ -605,12 +666,67 @@ export const lesson43: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The threshold 40 is untested — an off-by-one error would be caught by testing 40 (and 39).",
+                reasoning:
+                  "The threshold 40 is untested — an off-by-one error would be caught by testing 40 (and 39).",
                 marks: 1,
                 markCode: "A",
               },
             ],
             finalAnswer: "**(b)** 40 → Pass",
+          },
+        },
+        {
+          id: "ciecs-u4-ts-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The test plan below was written for a 'grade' function. (a) How many test cases does it contain in total? (b) How many of them are boundary cases? (c) How many additional tests are needed to cover the extreme scores 0 and 100?",
+          figure: acctTable(
+            ["Case type", "Input", "Expected"],
+            [
+              ["Normal", "score = 75", "A"],
+              ["Normal", "score = 20", "F"],
+              ["Boundary", "score = 70", "A"],
+              ["Boundary", "score = 69", "B"],
+            ],
+            { caption: "Existing test plan for the grade function." },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "a", answer: 4 },
+              { label: "b", answer: 2 },
+              { label: "c", answer: 2 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Test coverage",
+                statement: "Count case types; missing edge values need adding.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Four rows are listed → 4 test cases.",
+                marks: 1,
+                markCode: "A",
+                part: "a",
+              },
+              {
+                reasoning: "Two rows are labelled Boundary → 2 boundary cases.",
+                marks: 1,
+                markCode: "A",
+                part: "b",
+              },
+              {
+                reasoning: "Scores 0 and 100 are untested edge cases → 2 more tests needed.",
+                marks: 1,
+                markCode: "A",
+                part: "c",
+              },
+            ],
+            finalAnswer: "(a) 4; (b) 2; (c) 2",
           },
         },
       ],

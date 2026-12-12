@@ -7,6 +7,7 @@ export const unit5: Unit = {
   id: "olam-u5",
   code: "5",
   title: "Coordinate Geometry",
-  description: "Straight lines, circles, tangents, line-circle intersections and straight-line graphs.",
+  description:
+    "Straight lines, circles, tangents, line-circle intersections and straight-line graphs.",
   lessons: [lesson51, lesson52, lesson53],
 };

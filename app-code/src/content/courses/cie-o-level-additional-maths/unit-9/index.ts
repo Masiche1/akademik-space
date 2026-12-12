@@ -6,6 +6,7 @@ export const unit9: Unit = {
   id: "olam-u9",
   code: "9",
   title: "Permutations and Combinations",
-  description: "Permutations of distinct and repeated items, combinations, and counting principles.",
+  description:
+    "Permutations of distinct and repeated items, combinations, and counting principles.",
   lessons: [lesson91, lesson92],
 };

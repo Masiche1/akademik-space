@@ -339,6 +339,69 @@ export const exam13: Lesson = {
             finalAnswer: "6/20",
           },
         },
+        {
+          id: "edpm3-u1-x3-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The diagram shows a rectangle split into 6 equal parts. Two parts are shaded. What fraction of the rectangle is shaded?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 8], y: [-1.5, 3.5] },
+            elements: [
+              { t: "segment", from: [0, 0], to: [6, 0] },
+              { t: "segment", from: [6, 0], to: [6, 2] },
+              { t: "segment", from: [6, 2], to: [0, 2] },
+              { t: "segment", from: [0, 2], to: [0, 0] },
+              { t: "segment", from: [1, 0], to: [1, 2] },
+              { t: "segment", from: [2, 0], to: [2, 2] },
+              { t: "segment", from: [3, 0], to: [3, 2] },
+              { t: "segment", from: [4, 0], to: [4, 2] },
+              { t: "segment", from: [5, 0], to: [5, 2] },
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [2, 0],
+                  [2, 2],
+                  [0, 2],
+                ],
+                fill: "url(#g-blue)",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/6" },
+              { id: "b", text: "2/3" },
+              { id: "c", text: "1/2" },
+              { id: "d", text: "1/3" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Equivalent fractions",
+                statement: "2 shaded out of 6 equal parts = 2/6 = 1/3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Count shaded parts: 2 out of 6, so 2/6 which simplifies to 1/3.",
+                working: "2/6 = 1/3",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** 1/3",
+            commonErrors: [
+              "Answering 2/6 without simplifying — accept only if the choice offered it.",
+            ],
+          },
+        },
       ],
     },
   ],

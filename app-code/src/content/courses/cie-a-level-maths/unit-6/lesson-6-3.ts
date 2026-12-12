@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson613: Lesson = {
   id: "cial-m-u6-lesson-6-3",
@@ -36,6 +37,33 @@ export const lesson613: Lesson = {
           {
             heading: "Normal distribution",
             body: "$X \\sim N(\\mu, \\sigma^2)$: bell-shaped, symmetric about $\\mu$, spread $\\sigma$. $P(a < X < b)$ found using standard normal tables.",
+            figure: graphFigure({
+              x: [-3.4, 3.4],
+              y: [-0.2, 2.2],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [-3, 0.022],
+                    [-2.5, 0.089],
+                    [-2, 0.271],
+                    [-1.5, 0.649],
+                    [-1, 1.213],
+                    [-0.5, 1.764],
+                    [0, 2],
+                    [0.5, 1.764],
+                    [1, 1.213],
+                    [1.5, 0.649],
+                    [2, 0.271],
+                    [2.5, 0.089],
+                    [3, 0.022],
+                  ],
+                  label: "$y \\propto e^{-z^2/2}$",
+                },
+              ],
+              caption:
+                "The bell curve of $Z\\sim N(0,1)$: symmetric about $0$, with most mass within $z=\\pm1$.",
+            }),
           },
           {
             heading: "Standardisation",
@@ -59,6 +87,33 @@ export const lesson613: Lesson = {
         workedExample: {
           problem: "X~N(50, 25). Find P(X>60).",
           solution: "$Z = \\frac{60-50}{5} = 2$; $P(Z>2) \\approx 0.0228$.",
+          figure: graphFigure({
+            x: [-3.4, 3.4],
+            y: [-0.2, 2.2],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-3, 0.022],
+                  [-2.5, 0.089],
+                  [-2, 0.271],
+                  [-1.5, 0.649],
+                  [-1, 1.213],
+                  [-0.5, 1.764],
+                  [0, 2],
+                  [0.5, 1.764],
+                  [1, 1.213],
+                  [1.5, 0.649],
+                  [2, 0.271],
+                  [2.5, 0.089],
+                  [3, 0.022],
+                ],
+                label: "$Z \\sim N(0,1)$",
+              },
+            ],
+            caption:
+              "$X=60$ corresponds to $Z=2$; the upper tail $Z>2$ has area $\\approx0.0228$.",
+          }),
         },
       },
       questions: [
@@ -273,7 +328,11 @@ export const lesson613: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$P(Z<1) \\approx 0.8413$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$P(Z<1) \\approx 0.8413$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\approx 0.8413$",
             commonErrors: ["Using $\\sigma^2 = 9$ as $\\sigma$."],
@@ -304,7 +363,11 @@ export const lesson613: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$\\approx 0.8413 - 0.1587 = 0.6827$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$\\approx 0.8413 - 0.1587 = 0.6827$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\approx 0.6827$",
             commonErrors: ["Using 100 as standard deviation."],
@@ -334,7 +397,11 @@ export const lesson613: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "68/95/99.7 for 1/2/3 sigma.", marks: 1, markCode: "M" },
+              {
+                reasoning: "68/95/99.7 for 1/2/3 sigma.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(a)** $95\\%$",
             commonErrors: ["Confusing 1σ and 2σ percentages."],
@@ -354,7 +421,8 @@ export const lesson613: Lesson = {
               {
                 kind: "technique",
                 name: "Standardisation",
-                statement: "$Z = \\frac{X-\\mu}{\\sigma}$, then use upper tail.",
+                statement:
+                  "$Z = \\frac{X-\\mu}{\\sigma}$, then use upper tail.",
               },
             ],
             steps: [
@@ -395,7 +463,8 @@ export const lesson613: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$Z_1 = \\frac{-4}{2} = -2$, $Z_2 = \\frac{4}{2} = 2$.",
+                reasoning:
+                  "$Z_1 = \\frac{-4}{2} = -2$, $Z_2 = \\frac{4}{2} = 2$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -494,7 +563,8 @@ export const lesson613: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$Z_1 = \\frac{96-100}{8} = -0.5$, $Z_2 = \\frac{104-100}{8} = 0.5$.",
+                reasoning:
+                  "$Z_1 = \\frac{96-100}{8} = -0.5$, $Z_2 = \\frac{104-100}{8} = 0.5$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -594,7 +664,11 @@ export const lesson613: Lesson = {
           totalMarks: 10,
           stem: "Normal distribution.",
           parts: [
-            { label: "a", prompt: "What does $N(\\mu, \\sigma^2)$ mean?", marks: 1 },
+            {
+              label: "a",
+              prompt: "What does $N(\\mu, \\sigma^2)$ mean?",
+              marks: 1,
+            },
             {
               label: "b",
               prompt: "State the standardisation formula.",
@@ -622,7 +696,8 @@ export const lesson613: Lesson = {
               {
                 kind: "definition",
                 name: "Normal",
-                statement: "Notation+standardisation+calculation+empirical+symmetry.",
+                statement:
+                  "Notation+standardisation+calculation+empirical+symmetry.",
               },
             ],
             steps: [
@@ -638,7 +713,12 @@ export const lesson613: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { part: "b", reasoning: "$Z \\sim N(0,1)$.", marks: 1, markCode: "A" },
+              {
+                part: "b",
+                reasoning: "$Z \\sim N(0,1)$.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "c",
                 reasoning: "$\\sigma=4$; $Z_1=-1$, $Z_2=1$.",
@@ -686,6 +766,66 @@ export const lesson613: Lesson = {
               "(a) mean μ var σ² (b) Z formula (c) 0.6827 (d) 68/95/99.7 (e) symmetry",
           },
         },
+        {
+          id: "cial-m-u6-nd-q17",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The diagram shows the distribution of a normally distributed variable. Using the empirical rule, approximately what percentage of values lie between $\\mu - 2\\sigma$ and $\\mu + 2\\sigma$?",
+          figure: graphFigure({
+            x: [-3.4, 3.4],
+            y: [-0.2, 2.2],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [-3, 0.022],
+                  [-2.5, 0.089],
+                  [-2, 0.271],
+                  [-1.5, 0.649],
+                  [-1, 1.213],
+                  [-0.5, 1.764],
+                  [0, 2],
+                  [0.5, 1.764],
+                  [1, 1.213],
+                  [1.5, 0.649],
+                  [2, 0.271],
+                  [2.5, 0.089],
+                  [3, 0.022],
+                ],
+                label: "$X \\sim N(\\mu, \\sigma^2)$",
+              },
+            ],
+            caption:
+              "The empirical rule gives the percentages within $1$, $2$ and $3$ standard deviations.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "percentage", answer: 95, tolerance: 0.01 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "fact",
+                name: "Empirical rule",
+                statement:
+                  "~68% within $\\mu\\pm\\sigma$, ~95% within $\\mu\\pm2\\sigma$, ~99.7% within $\\mu\\pm3\\sigma$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\mu\\pm2\\sigma$ corresponds to $z=\\pm2$, which contains about $95\\%$ of the area.",
+                working: "95\\%",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "95%",
+            commonErrors: [
+              "Answering 68% — that is the interval $\\mu\\pm\\sigma$, not $\\mu\\pm2\\sigma$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -697,6 +837,28 @@ export const lesson613: Lesson = {
           {
             heading: "Finding probabilities",
             body: "Standardise bounds: $P(a<X<b) = P(\\frac{a-\\mu}{\\sigma} < Z < \\frac{b-\\mu}{\\sigma})$. Use symmetry for complements.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title:
+                    "Standard normal cumulative probabilities $\\Phi(z)=P(Z<z)$",
+                  columns: ["$z$", "0.0", "0.5", "1.0", "1.5", "2.0"],
+                  rows: [
+                    [
+                      "$\\Phi(z)$",
+                      "0.5000",
+                      "0.6915",
+                      "0.8413",
+                      "0.9332",
+                      "0.9772",
+                    ],
+                  ],
+                },
+              ],
+              caption:
+                "$P(Z<z)=\\Phi(z)$ — read off the value, then subtract for intervals.",
+            },
           },
           {
             heading: "Finding values from probabilities",
@@ -720,6 +882,27 @@ export const lesson613: Lesson = {
         workedExample: {
           problem: "X~N(100,400). Find x such that P(X<x)=0.95.",
           solution: "$z=\\Phi^{-1}(0.95)=1.645$; $x=100+1.645\\times20=132.9$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Reading $\\Phi(z)$ backwards",
+                columns: ["$z$", "1.0", "1.5", "1.6", "1.645", "2.0"],
+                rows: [
+                  [
+                    "$\\Phi(z)$",
+                    "0.8413",
+                    "0.9332",
+                    "0.9452",
+                    "0.95",
+                    "0.9772",
+                  ],
+                ],
+              },
+            ],
+            caption:
+              "$P(X<x)=0.95$ needs $\\Phi(z)=0.95$, i.e. $z=1.645$; then $x=\\mu+z\\sigma$.",
+          },
         },
       },
       questions: [
@@ -935,7 +1118,11 @@ export const lesson613: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$P(Z<1) \\approx 0.8413$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$P(Z<1) \\approx 0.8413$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\approx 0.8413$",
             commonErrors: ["Using $\\sigma^2=9$ as $\\sigma$."],
@@ -972,7 +1159,9 @@ export const lesson613: Lesson = {
               { reasoning: "$x = 100$.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "$100$",
-            commonErrors: ["Computing an unnecessary standard deviation step with errors."],
+            commonErrors: [
+              "Computing an unnecessary standard deviation step with errors.",
+            ],
           },
         },
         {
@@ -1031,7 +1220,8 @@ export const lesson613: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$P(X<x) = 0.95$, so $z = \\Phi^{-1}(0.95) = 1.645$.",
+                reasoning:
+                  "$P(X<x) = 0.95$, so $z = \\Phi^{-1}(0.95) = 1.645$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1067,7 +1257,8 @@ export const lesson613: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$Z_1 = \\frac{48-50}{4} = -0.5$, $Z_2 = \\frac{56-50}{4} = 1.5$.",
+                reasoning:
+                  "$Z_1 = \\frac{48-50}{4} = -0.5$, $Z_2 = \\frac{56-50}{4} = 1.5$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1166,7 +1357,8 @@ export const lesson613: Lesson = {
               {
                 kind: "technique",
                 name: "Inverse normal",
-                statement: "$z = \\Phi^{-1}(0.9) \\approx 1.282$; $x = \\mu + z\\sigma$.",
+                statement:
+                  "$z = \\Phi^{-1}(0.9) \\approx 1.282$; $x = \\mu + z\\sigma$.",
               },
             ],
             steps: [
@@ -1241,7 +1433,8 @@ export const lesson613: Lesson = {
               {
                 kind: "technique",
                 name: "Inverse normal",
-                statement: "$z = \\Phi^{-1}(0.975) \\approx 1.96$; $x = \\mu + z\\sigma$.",
+                statement:
+                  "$z = \\Phi^{-1}(0.975) \\approx 1.96$; $x = \\mu + z\\sigma$.",
               },
             ],
             steps: [
@@ -1274,7 +1467,8 @@ export const lesson613: Lesson = {
           parts: [
             {
               label: "a",
-              prompt: "Describe the process for finding x when $P(X<x)=p$ is given.",
+              prompt:
+                "Describe the process for finding x when $P(X<x)=p$ is given.",
               marks: 2,
             },
             {
@@ -1284,12 +1478,14 @@ export const lesson613: Lesson = {
             },
             {
               label: "c",
-              prompt: "Find the value of x such that $P(X > x) = 0.01$ for X ~ N(50, 100).",
+              prompt:
+                "Find the value of x such that $P(X > x) = 0.01$ for X ~ N(50, 100).",
               marks: 3,
             },
             {
               label: "d",
-              prompt: "State the conditions for approximating a binomial by a normal.",
+              prompt:
+                "State the conditions for approximating a binomial by a normal.",
               marks: 2,
             },
           ],
@@ -1359,8 +1555,65 @@ export const lesson613: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) z→x (b) 0.6827 (c) ~73.3 (d) np>5 and n(1−p)>5",
+            finalAnswer: "(a) z→x (b) 0.6827 (c) ~73.3 (d) np>5 and n(1−p)>5",
+          },
+        },
+        {
+          id: "cial-m-u6-na-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows values of $\\Phi(z)$ for $Z \\sim N(0,1)$. Find $P(0.5 < Z < 1.2)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Standard normal table",
+                columns: ["$z$", "0.0", "0.5", "1.0", "1.2"],
+                rows: [["$\\Phi(z)$", "0.5000", "0.6915", "0.8413", "0.8849"]],
+              },
+            ],
+            caption:
+              "$P(0.5<Z<1.2)=\\Phi(1.2)-\\Phi(0.5)$ — subtract the lower cumulative value.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$P(0.5<Z<1.2)$", answer: 0.1934, tolerance: 0.0001 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Normal interval probability",
+                statement: "$P(a<Z<b)=\\Phi(b)-\\Phi(a)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\Phi(1.2)=0.8849$ and $\\Phi(0.5)=0.6915$ from the table.",
+                working: "0.8849 - 0.6915",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$0.8849-0.6915=0.1934$.",
+                working: "0.1934",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct value.",
+                working: "0.1934",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$P(0.5<Z<1.2)=0.1934$",
+            commonErrors: [
+              "Reading $\\Phi$ at $z=1.2$ in the wrong row — remember $\\Phi(1.2)=0.8849$, not $0.1151$.",
+            ],
           },
         },
       ],

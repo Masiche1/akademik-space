@@ -1,0 +1,371 @@
+# Topic 15: Normal Distribution
+
+## Set 1: Foundation
+
+1. The random variable \(X\) follows a normal distribution with mean \(60\) and standard deviation \(8\). Write the distribution of \(X\) in the form \(X\sim N(\mu,\sigma^2)\).
+
+2. Let \(X\sim N(75,10^2)\). Find the mean, variance and standard deviation of \(X\).
+
+3. The heights of a population of students are normally distributed with mean \(170\text{ cm}\) and standard deviation \(6\text{ cm}\). Find the probability that a randomly selected student has a height below \(175\text{ cm}\).
+
+4. The examination scores of students follow \(X\sim N(68,12^2)\). Find \(P(X>80)\).
+
+5. A machine produces components whose lengths are normally distributed with mean \(25\text{ cm}\) and standard deviation \(0.4\text{ cm}\). Find the probability that a randomly selected component has a length between \(24.5\text{ cm}\) and \(25.5\text{ cm}\).
+
+6. The weights of apples are normally distributed with mean \(150\text{ g}\) and standard deviation \(18\text{ g}\). Find the probability that an apple weighs less than \(135\text{ g}\).
+
+7. Let \(X\sim N(100,15^2)\). Calculate the \(z\)-score corresponding to \(X=130\).
+
+8. The time taken by students to complete an examination is normally distributed with mean \(90\) minutes and standard deviation \(12\) minutes. Find the probability that a student takes more than \(105\) minutes.
+
+9. The diameters of ball bearings follow \(X\sim N(8,0.2^2)\), where measurements are in millimetres. Find the probability that a bearing has a diameter between \(7.8\text{ mm}\) and \(8.1\text{ mm}\).
+
+10. A population has normally distributed values with mean \(50\) and standard deviation \(5\). Find the value \(x\) such that \(P(X<x)=0.5\).
+
+## Set 2: Intermediate
+
+11. The heights of adult men in a certain population are normally distributed with mean \(175\text{ cm}\) and standard deviation \(7\text{ cm}\). Find the probability that a randomly selected man is taller than \(182\text{ cm}\).
+
+12. Examination marks follow \(X\sim N(72,9^2)\). Find the probability that a randomly selected student scores between \(60\) and \(85\).
+
+13. The lifetimes of a particular type of battery are normally distributed with mean \(40\) hours and standard deviation \(5\) hours. Find the probability that a battery lasts at least \(45\) hours.
+
+14. The masses of packets of rice are normally distributed with mean \(2.02\text{ kg}\) and standard deviation \(0.03\text{ kg}\). Find the probability that a randomly selected packet has a mass below \(1.97\text{ kg}\).
+
+15. Let \(X\sim N(120,16^2)\). Find the value of \(x\) such that \(P(X<x)=0.90\).
+
+16. The scores in a mathematics examination are normally distributed with mean \(65\) and standard deviation \(11\). Find the minimum mark required to be in the top \(10\%\) of candidates.
+
+17. The daily demand for a product is normally distributed with mean \(500\) units and standard deviation \(60\) units. Find the probability that daily demand exceeds \(600\) units.
+
+18. The lengths of metal rods are normally distributed with mean \(80\text{ cm}\) and standard deviation \(1.5\text{ cm}\). Find the interval containing the middle \(95\%\) of rod lengths.
+
+19. A variable \(X\) follows a normal distribution with mean \(\mu\) and standard deviation \(8\). Given that \(P(X<56)=0.8413\), determine \(\mu\).
+
+20. The masses of manufactured products are normally distributed with mean \(250\text{ g}\) and standard deviation \(\sigma\). Given that \(P(X<260)=0.8413\), find \(\sigma\).
+
+## Set 3: Upper Intermediate
+
+21. The marks obtained by students in an examination follow \(X\sim N(70,12^2)\). A student passes if they score at least \(55\). Find the probability that a randomly selected student fails.
+
+22. The heights of a population are normally distributed with mean \(168\text{ cm}\) and standard deviation \(5.5\text{ cm}\). Find the height exceeded by only \(5\%\) of the population.
+
+23. The lifetime of a particular electronic component follows a normal distribution with mean \(\mu\) and standard deviation \(120\) hours. Given that \(P(X<900)=0.1587\), determine \(\mu\).
+
+24. The weights of bags of flour are normally distributed with mean \(50\text{ kg}\) and standard deviation \(\sigma\). It is known that \(P(X>52)=0.0228\). Find \(\sigma\).
+
+25. A university admits students whose entrance examination scores are normally distributed with mean \(72\) and standard deviation \(10\). The university admits the top \(15\%\) of candidates. Determine the minimum admission score.
+
+26. The diameters of manufactured screws are normally distributed with mean \(12\text{ mm}\) and standard deviation \(0.15\text{ mm}\). A screw is rejected if its diameter is outside the interval \(11.7\text{ mm}\) to \(12.3\text{ mm}\). Find the probability that a randomly selected screw is rejected.
+
+27. The time taken to complete a task follows \(X\sim N(45,8^2)\), measured in minutes. Find the probability that the time taken is within \(10\%\) of the mean.
+
+28. The examination scores of students in two schools are normally distributed as follows:
+
+   - School A: \(X\sim N(68,8^2)\)
+   - School B: \(Y\sim N(72,12^2)\)
+
+   A student is randomly selected from each school. Determine which student is more likely to score above \(85\).
+
+29. The masses of a particular fruit are normally distributed with mean \(180\text{ g}\) and standard deviation \(15\text{ g}\). Find the probability that, among five independently selected fruits, at least one weighs more than \(200\text{ g}\).
+
+30. The examination scores of a group of students follow \(X\sim N(65,10^2)\). The highest-scoring \(20\%\) receive distinction. Find the minimum score required for distinction.
+
+## Set 4: Advanced IB Applications
+
+31. The heights of adult women in a population are normally distributed with mean \(\mu\) and standard deviation \(6\text{ cm}\). It is known that \(P(X>170)=0.1587\). Find the mean height.
+
+32. The lifetimes of a particular type of lamp are normally distributed with mean \(1200\) hours and unknown standard deviation \(\sigma\). Given that \(P(X<1100)=0.0228\), calculate \(\sigma\).
+
+33. A factory manufactures metal rods whose lengths are normally distributed with mean \(100\text{ cm}\) and standard deviation \(0.8\text{ cm}\). Rods are considered acceptable if their lengths lie between \(98.5\text{ cm}\) and \(101.5\text{ cm}\). Calculate the percentage of rods that are acceptable.
+
+34. The scores of students in an examination are normally distributed with mean \(70\) and standard deviation \(9\). The school awards certificates to the top \(12\%\) of candidates. Determine the minimum score required to receive a certificate.
+
+35. The weights of packages are normally distributed with mean \(5\text{ kg}\) and standard deviation \(0.25\text{ kg}\). A delivery company selects 200 packages at random. Estimate the expected number of packages weighing more than \(5.4\text{ kg}\).
+
+36. The lengths of a particular species of fish are normally distributed with mean \(32\text{ cm}\) and standard deviation \(4\text{ cm}\). Fish longer than \(38\text{ cm}\) are classified as large. Find the probability that a randomly selected fish is classified as large.
+
+37. A company produces batteries with lifetimes that follow \(X\sim N(\mu,\sigma^2)\). It is known that \(P(X<500)=0.1587\) and \(P(X>700)=0.0228\). Determine \(\mu\) and \(\sigma\).
+
+38. The marks in an examination follow a normal distribution with mean \(75\) and standard deviation \(8\). Students scoring below \(60\) receive additional tuition, while students scoring above \(90\) receive an award. Find the probability that a randomly selected student receives neither additional tuition nor an award.
+
+39. Two independent random variables follow the distributions
+
+   \[
+   X\sim N(50,6^2),\qquad Y\sim N(55,8^2).
+   \]
+
+   Calculate \(P(X>Y)\).
+
+40. The masses of manufactured containers follow a normal distribution with mean \(500\text{ g}\) and standard deviation \(12\text{ g}\). A container is classified as underweight if its mass is below \(480\text{ g}\). In a batch of 500 containers, estimate the number classified as underweight.
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\) follows a normal distribution with unknown mean \(\mu\) and standard deviation \(\sigma\). Given that
+
+   \[
+   P(X<40)=0.1587
+   \]
+
+   and
+
+   \[
+   P(X>70)=0.0228,
+   \]
+
+   determine the values of \(\mu\) and \(\sigma\).
+
+42. The examination scores of students are normally distributed with mean \(72\) and standard deviation \(s\). It is known that \(10\%\) of students score above \(85\). Find \(s\).
+
+43. A manufacturer produces cylindrical containers whose diameters are normally distributed with mean \(10\text{ cm}\) and standard deviation \(0.04\text{ cm}\). A container is rejected if its diameter differs from the mean by more than \(0.08\text{ cm}\). Calculate the probability that a randomly selected container is rejected. Hence, estimate the number rejected in a production run of 2,500 containers.
+
+44. The heights of students in a school are normally distributed with mean \(165\text{ cm}\) and standard deviation \(7\text{ cm}\). Students in the tallest \(2.5\%\) are selected for a sports programme. Determine the minimum height required for selection.
+
+45. Two examination boards use different grading systems. Scores from Board A follow \(X\sim N(68,10^2)\), while scores from Board B follow \(Y\sim N(72,8^2)\). A distinction is awarded to the top \(15\%\) of candidates in each board. Determine the distinction cutoff for each board and compare the cutoffs.
+
+46. The lifetime \(X\), in hours, of an electronic device follows a normal distribution with mean \(1200\) and standard deviation \(150\). A company offers a replacement guarantee for devices that fail within the first \(900\) hours. If 1,000 devices are sold, estimate the number expected to require replacement. Assume independent lifetimes.
+
+47. The masses of cereal packets are normally distributed with mean \(\mu\) and standard deviation \(\sigma\). It is known that \(P(X<490)=0.0668\) and \(P(X>530)=0.0228\). Determine \(\mu\) and \(\sigma\).
+
+48. Two independent variables \(X\) and \(Y\) are normally distributed such that
+
+   \[
+   X\sim N(100,15^2),\qquad Y\sim N(90,12^2).
+   \]
+
+   Find the probability that \(X\) exceeds \(Y\) by at least \(20\).
+
+49. The examination scores of a group of students follow \(X\sim N(70,9^2)\). A teacher selects the top \(25\%\) for an advanced mathematics programme. From the selected students, the top \(10\%\) are awarded scholarships. Determine the minimum original examination score required for a scholarship.
+
+50. The lifetimes of two types of batteries are normally distributed:
+
+   \[
+   X\sim N(800,100^2)
+   \]
+
+   \[
+   Y\sim N(850,80^2).
+   \]
+
+   A customer purchases one battery of each type independently. Determine the probability that the battery of type Y lasts longer than the battery of type X.
+
+### user
+Next
+
+### assistant
+# Topic 16: Normal Distribution Applications and Transformations
+
+## Set 1: Foundation
+
+1. A random variable \(X\) follows \(X\sim N(50,8^2)\). Define a standardized variable \(Z\) in terms of \(X\).
+
+2. Given \(X\sim N(100,15^2)\), find the standardized value of \(X=115\).
+
+3. A variable \(X\) follows a normal distribution with mean \(40\) and standard deviation \(5\). Find the value of \(X\) corresponding to \(Z=-1.5\).
+
+4. The heights of students follow \(X\sim N(170,6^2)\). Express the probability \(P(164<X<176)\) in terms of the standard normal variable \(Z\).
+
+5. Let \(Z\sim N(0,1)\). Find \(P(-1<Z<1)\).
+
+6. A random variable \(X\) follows \(X\sim N(80,10^2)\). Find the probability that \(X\) is within two standard deviations of its mean.
+
+7. The masses of packets follow \(X\sim N(500,20^2)\). Determine the mass corresponding to \(Z=1.25\).
+
+8. The examination scores of students follow \(X\sim N(65,12^2)\). Find the probability that a student scores between \(53\) and \(77\).
+
+9. Let \(X\sim N(30,4^2)\). Find the probability that \(X\) differs from its mean by more than \(8\).
+
+10. A random variable \(X\) follows a normal distribution with mean \(100\) and standard deviation \(15\). Find the interval symmetric about the mean that contains approximately \(68\%\) of observations.
+
+## Set 2: Intermediate
+
+11. The heights of adult men follow \(X\sim N(175,7^2)\). Find the probability that a randomly selected man has a height within one standard deviation of the mean.
+
+12. The lifetimes of batteries follow \(X\sim N(600,80^2)\). Find the probability that a battery lasts between \(520\) and \(760\) hours.
+
+13. The scores of students follow \(X\sim N(72,9^2)\). Find the two values \(a\) and \(b\), symmetric about the mean, such that \(P(a<X<b)=0.95\).
+
+14. A manufacturer produces rods with lengths following \(X\sim N(100,2^2)\). Find the probability that a randomly selected rod differs from the mean length by more than \(3\text{ cm}\).
+
+15. The weights of newborn babies follow \(X\sim N(3.4,0.5^2)\), measured in kilograms. Find the probability that a randomly selected baby weighs between \(2.9\) and \(4.4\text{ kg}\).
+
+16. A variable \(X\) follows \(X\sim N(\mu,10^2)\). Given that \(P(X>90)=0.8413\), determine \(\mu\).
+
+17. The masses of manufactured products follow \(X\sim N(250,\sigma^2)\). Given that \(P(X<240)=0.3085\), find \(\sigma\).
+
+18. Examination marks follow \(X\sim N(68,11^2)\). Find the interval containing the central \(90\%\) of examination scores.
+
+19. The daily sales of a company follow \(X\sim N(1200,150^2)\). Find the probability that sales are within \(100\) units of the mean.
+
+20. The lengths of fish in a lake follow \(X\sim N(35,5^2)\). Find the probability that the length of a randomly selected fish is more than \(40\text{ cm}\) or less than \(25\text{ cm}\).
+
+## Set 3: Upper Intermediate
+
+21. The examination scores of students follow \(X\sim N(70,8^2)\). A teacher selects students whose scores are within the central \(80\%\) of the distribution. Determine the lower and upper score boundaries.
+
+22. The lifetimes of a particular type of light bulb follow \(X\sim N(1000,120^2)\). Find the probability that a bulb lasts between \(900\) and \(1150\) hours.
+
+23. A manufacturer produces components with diameters following \(X\sim N(20,0.15^2)\), measured in millimetres. Components are acceptable if their diameters are within \(0.3\text{ mm}\) of the mean. Find the percentage of acceptable components.
+
+24. The heights of students follow \(X\sim N(168,6^2)\). Find the height interval that contains the central \(99\%\) of students.
+
+25. The marks in an examination follow \(X\sim N(75,10^2)\). Students scoring within the central \(60\%\) receive a particular award. Determine the minimum and maximum scores for the award.
+
+26. A random variable \(X\) follows a normal distribution with mean \(\mu\) and standard deviation \(\sigma\). Given that
+
+   \[
+   P(X<45)=0.0668,\qquad P(X<65)=0.8413,
+   \]
+
+   determine \(\mu\) and \(\sigma\).
+
+27. The masses of packets of sugar follow \(X\sim N(1.02,0.04^2)\), measured in kilograms. A packet is underweight if its mass is below \(0.95\text{ kg}\) and overweight if its mass exceeds \(1.10\text{ kg}\). Find the probability that a packet is outside the acceptable range.
+
+28. The examination scores of students in two independent classes follow
+
+   \[
+   X\sim N(65,9^2),\qquad Y\sim N(72,7^2).
+   \]
+
+   Find the probability that a randomly selected student from class Y scores higher than a randomly selected student from class X.
+
+29. The lifetimes of two independent machines follow
+
+   \[
+   X\sim N(5000,400^2),\qquad Y\sim N(5200,350^2).
+   \]
+
+   Find the probability that machine Y lasts at least \(500\) hours longer than machine X.
+
+30. A random variable \(X\) follows \(X\sim N(100,12^2)\). A new variable is defined by \(Y=2X+15\). Determine the distribution of \(Y\).
+
+## Set 4: Advanced IB Applications
+
+31. A variable \(X\) follows \(X\sim N(60,8^2)\). A transformation is defined by \(Y=3X-20\). Find the mean, variance and standard deviation of \(Y\).
+
+32. The examination scores of students follow \(X\sim N(70,10^2)\). A school converts the scores using the transformation
+
+   \[
+   Y=1.2X+5.
+   \]
+
+   Determine the distribution of \(Y\) and the probability that a student obtains a transformed score above \(90\).
+
+33. The weights of products follow \(X\sim N(500,15^2)\). Each product is subjected to a measurement process that adds a normally distributed error \(E\sim N(0,3^2)\), independently of \(X\). If the recorded weight is \(Y=X+E\), determine the distribution of \(Y\).
+
+34. The lifetimes of two independent components follow
+
+   \[
+   X\sim N(1000,100^2),\qquad Y\sim N(1200,150^2).
+   \]
+
+   Find the probability that the combined lifetime \(X+Y\) exceeds \(2400\) hours.
+
+35. Two independent random variables follow
+
+   \[
+   X\sim N(40,5^2),\qquad Y\sim N(25,3^2).
+   \]
+
+   Find the distribution of \(D=X-Y\), and calculate \(P(D>20)\).
+
+36. A factory produces components whose lengths follow \(X\sim N(50,0.5^2)\). A component is accepted if its length lies between \(49.2\text{ cm}\) and \(50.8\text{ cm}\). Find the probability that a component is accepted. Hence, estimate the number of acceptable components in a production batch of 4,000.
+
+37. The heights of adult men follow \(X\sim N(178,7^2)\), while the heights of adult women follow \(Y\sim N(165,6^2)\). A man and a woman are selected independently. Find the probability that the woman is taller than the man.
+
+38. The examination scores of two independent students follow
+
+   \[
+   X\sim N(80,8^2),\qquad Y\sim N(75,10^2).
+   \]
+
+   Find the probability that the difference between their scores is greater than \(10\) marks in favour of student X.
+
+39. A company manufactures bottles whose volumes follow \(X\sim N(750,12^2)\), measured in millilitres. Each bottle is filled with an additional \(5\text{ ml}\) of liquid. Determine the probability that the final volume exceeds \(770\text{ ml}\).
+
+40. The lifetimes of two independent types of batteries follow
+
+   \[
+   X\sim N(900,100^2),\qquad Y\sim N(950,80^2).
+   \]
+
+   A device uses both batteries in parallel, and the device continues operating as long as at least one battery functions. Assuming independent lifetimes, calculate the probability that the device operates for more than \(1000\) hours.
+
+## Set 5: IB Challenge
+
+41. A random variable \(X\) follows \(X\sim N(\mu,\sigma^2)\). Given that
+
+   \[
+   P(X<30)=0.0228
+   \]
+
+   and
+
+   \[
+   P(X>70)=0.1587,
+   \]
+
+   determine the mean and standard deviation.
+
+42. Two independent normally distributed variables \(X\) and \(Y\) have means \(60\) and \(50\), respectively. Their standard deviations are \(8\) and \(6\), respectively. Find the probability that
+
+   \[
+   2X-Y>80.
+   \]
+
+43. The masses of two independently selected packages follow
+
+   \[
+   X\sim N(2.5,0.15^2),\qquad Y\sim N(3.0,0.2^2).
+   \]
+
+   Find the probability that their combined mass is greater than \(5.8\text{ kg}\).
+
+44. The examination scores of students follow \(X\sim N(70,9^2)\). A new grading system transforms each score using
+
+   \[
+   Y=aX+b.
+   \]
+
+   Under this system, the mean score becomes \(80\) and the standard deviation becomes \(12\). Determine \(a\) and \(b\).
+
+45. A manufacturer produces two independent components. Their lifetimes, in hours, are normally distributed as
+
+   \[
+   X\sim N(800,90^2),\qquad Y\sim N(1000,120^2).
+   \]
+
+   The total operating lifetime is \(T=X+Y\). Find the probability that \(T\) exceeds \(2000\) hours.
+
+46. A school has two independent examinations, Mathematics and Physics. Mathematics scores follow \(X\sim N(72,10^2)\), while Physics scores follow \(Y\sim N(68,8^2)\). A student receives a combined score \(S=X+Y\). Find the probability that the combined score exceeds \(160\).
+
+47. The heights of students in a school follow \(X\sim N(\mu,\sigma^2)\). It is known that \(20\%\) of students are shorter than \(160\text{ cm}\), while \(10\%\) are taller than \(180\text{ cm}\). Determine \(\mu\) and \(\sigma\).
+
+48. A company produces electronic devices whose operating lifetimes follow \(X\sim N(1500,180^2)\). Each device is inspected after \(1200\) hours. Devices that have failed are replaced immediately. Assuming independent lifetimes for successive devices, find the probability that a device survives the inspection period. Hence, calculate the probability that at least one of three independently selected devices survives beyond \(1200\) hours.
+
+49. Two independent variables \(X\) and \(Y\) follow normal distributions with
+
+   \[
+   X\sim N(100,12^2),\qquad Y\sim N(95,8^2).
+   \]
+
+   A new variable is defined by
+
+   \[
+   W=3X-2Y.
+   \]
+
+   Determine the distribution of \(W\), and calculate \(P(W>130)\).
+
+50. A manufacturer produces two types of precision components, A and B. Their lengths are independently normally distributed:
+
+   \[
+   X\sim N(25,0.3^2),\qquad Y\sim N(24.5,0.4^2).
+   \]
+
+   A component pair is assembled if the difference between their lengths is between \(0.1\text{ cm}\) and \(1.0\text{ cm}\). Find the probability that a randomly selected pair can be assembled.
+
+### user
+Next
+
+### assistant

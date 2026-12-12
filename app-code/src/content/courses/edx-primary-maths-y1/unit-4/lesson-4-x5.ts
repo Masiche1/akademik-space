@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { numberLineFigure } from "../figures.ts";
 
 export const exam45: Lesson = {
   id: "edpm1-u4-exam5",
@@ -346,6 +347,81 @@ export const exam45: Lesson = {
               },
             ],
             finalAnswer: "**(a)** 1/2",
+          },
+        },
+        {
+          id: "edpm1-u4-x5-q11",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The number line counts in 2s but one number is missing. What number is missing?",
+          figure: numberLineFigure({
+            from: 2,
+            to: 16,
+            step: 2,
+            labels: { 10: "?" },
+            caption: "2, 4, 6, 8, ?, 12, 14, 16",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing number", answer: 10 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "2 times table",
+                statement: "Counting in 2s: 8 + 2 = 10.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Each jump is +2: 8, then 10, then 12.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "10",
+          },
+        },
+        {
+          id: "edpm1-u4-x5-q12",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows how children travel to school. How many children travel by bus?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Way to school", "Children"],
+                rows: [
+                  ["Walk", "12"],
+                  ["Bus", "8"],
+                  ["Car", "6"],
+                ],
+              },
+            ],
+            caption: "How children travel to school.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Children by bus", answer: 8 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading tables",
+                statement: "Find the Bus row.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The table shows 8 children travel by bus.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "8 children",
           },
         },
       ],

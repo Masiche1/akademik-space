@@ -333,6 +333,56 @@ export const exam33: Lesson = {
             finalAnswer: "6/10",
           },
         },
+        {
+          id: "edpm3-u3-x3-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The rectangle has a length of 7 cm and a width of 4 cm. Work out its perimeter.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-1, 10], y: [-1, 7] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [7, 0],
+                  [7, 4],
+                  [0, 4],
+                ],
+                fill: "url(#g-blue)",
+              },
+              { t: "label", at: [3.5, -0.7], text: "7 cm", offset: [0, -0.3] },
+              { t: "label", at: [7.6, 2], text: "4 cm", offset: [0, 0] },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Perimeter", answer: 22, unit: "cm" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Perimeter of a rectangle",
+                statement: "Add all four sides: 7 + 4 + 7 + 4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add the two lengths and two widths.",
+                working: "7 + 7 + 4 + 4 = 22",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 22 cm.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "22 cm",
+            commonErrors: [
+              "Using only two sides — that gives the semi-perimeter.",
+            ],
+          },
+        },
       ],
     },
   ],

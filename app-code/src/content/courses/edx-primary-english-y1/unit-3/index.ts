@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Writing and Composition",
   description:
     "Sentences with capitals and full stops, joining and describing words, spelling and handwriting, and writing about pictures.",
-  lessons: [lesson31, lesson32, lesson33, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson31,
+    lesson32,
+    lesson33,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

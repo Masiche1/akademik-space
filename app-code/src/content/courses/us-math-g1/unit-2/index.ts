@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "m1-u2",
   code: "2",
   title: "Addition within 20",
-  description: "Add within 20 using strategies like counting on, making ten and fact families.",
+  description:
+    "Add within 20 using strategies like counting on, making ten and fact families.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

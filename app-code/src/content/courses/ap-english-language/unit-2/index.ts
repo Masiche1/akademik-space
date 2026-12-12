@@ -6,6 +6,7 @@ export const unit2: Unit = {
   id: "apel-u2",
   code: "2",
   title: "Argumentative and Synthesis Writing",
-  description: "Building arguments with evidence and synthesizing multiple sources.",
+  description:
+    "Building arguments with evidence and synthesizing multiple sources.",
   lessons: [lesson21, lesson22],
 };

@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "geo-u2",
   code: "2",
   title: "Fluvial and Coastal Systems",
-  description: "River processes and landforms, coastal processes and landforms, and drainage basin management and flood control strategies.",
+  description:
+    "River processes and landforms, coastal processes and landforms, and drainage basin management and flood control strategies.",
   lessons: [lesson21, lesson22, lesson23],
 };

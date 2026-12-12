@@ -7,19 +7,48 @@ export const lesson112: Lesson = {
   goal: "I CAN use VSEPR theory to predict molecular shapes and bond angles, and explain how lone pairs distort geometry and how shape determines molecular polarity.",
   standards: ["HS-PS1-1", "HS-PS1-2", "CCC: Structure and Function"],
   vocabulary: [
-    { term: "VSEPR theory", definition: "Valence Shell Electron Pair Repulsion theory: electron domains around a central atom arrange themselves to be as far apart as possible." },
-    { term: "Electron domain", definition: "A region of electron density around an atom: a bonding pair, a lone pair, or a multiple bond counted as one domain." },
-    { term: "Molecular geometry", definition: "The three-dimensional arrangement of the atoms in a molecule, ignoring lone pairs." },
-    { term: "Electron geometry", definition: "The arrangement of all electron domains, including lone pairs." },
-    { term: "Bond angle", definition: "The angle between two bonds sharing a central atom, e.g. $109.5^\\circ$ in a tetrahedron." },
-    { term: "Polarity", definition: "Unequal sharing of electrons creating partial charges; a molecule is polar if bond polarities do not cancel." },
-    { term: "Trigonal planar", definition: "Electron geometry with three domains at $120^\\circ$, e.g. $\\text{BF}_3$; molecular shape is trigonal planar when no lone pairs are present." },
+    {
+      term: "VSEPR theory",
+      definition:
+        "Valence Shell Electron Pair Repulsion theory: electron domains around a central atom arrange themselves to be as far apart as possible.",
+    },
+    {
+      term: "Electron domain",
+      definition:
+        "A region of electron density around an atom: a bonding pair, a lone pair, or a multiple bond counted as one domain.",
+    },
+    {
+      term: "Molecular geometry",
+      definition:
+        "The three-dimensional arrangement of the atoms in a molecule, ignoring lone pairs.",
+    },
+    {
+      term: "Electron geometry",
+      definition:
+        "The arrangement of all electron domains, including lone pairs.",
+    },
+    {
+      term: "Bond angle",
+      definition:
+        "The angle between two bonds sharing a central atom, e.g. $109.5^\\circ$ in a tetrahedron.",
+    },
+    {
+      term: "Polarity",
+      definition:
+        "Unequal sharing of electrons creating partial charges; a molecule is polar if bond polarities do not cancel.",
+    },
+    {
+      term: "Trigonal planar",
+      definition:
+        "Electron geometry with three domains at $120^\\circ$, e.g. $\\text{BF}_3$; molecular shape is trigonal planar when no lone pairs are present.",
+    },
   ],
   concepts: [
     {
       id: "chem11-u1-vsepr-shapes",
       title: "VSEPR shapes and bond angles",
-      skill: "Predict electron and molecular geometry from the number of electron domains and lone pairs.",
+      skill:
+        "Predict electron and molecular geometry from the number of electron domains and lone pairs.",
       lesson: {
         sections: [
           {
@@ -36,12 +65,22 @@ export const lesson112: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Domain count", statement: "$\\text{domains} = \\text{sigma bonds} + \\text{lone pairs}$; multiple bonds count as one domain" },
-          { name: "Ideal angles", statement: "2: $180^\\circ$; 3: $120^\\circ$; 4: $109.5^\\circ$; 5: $90^\\circ$/$120^\\circ$; 6: $90^\\circ$" },
+          {
+            name: "Domain count",
+            statement:
+              "$\\text{domains} = \\text{sigma bonds} + \\text{lone pairs}$; multiple bonds count as one domain",
+          },
+          {
+            name: "Ideal angles",
+            statement:
+              "2: $180^\\circ$; 3: $120^\\circ$; 4: $109.5^\\circ$; 5: $90^\\circ$/$120^\\circ$; 6: $90^\\circ$",
+          },
         ],
         workedExample: {
-          problem: "Predict the electron and molecular geometry of $\\text{NH}_3$ and explain why its bond angle is less than $109.5^\\circ$.",
-          solution: "Nitrogen has 4 electron domains: 3 N-H bonding pairs and 1 lone pair. Electron geometry is tetrahedral. With one lone pair, the molecular geometry is trigonal pyramidal. The lone pair repels more strongly than bonding pairs, compressing the H-N-H angles to about $107^\\circ$, below the ideal tetrahedral $109.5^\\circ$.",
+          problem:
+            "Predict the electron and molecular geometry of $\\text{NH}_3$ and explain why its bond angle is less than $109.5^\\circ$.",
+          solution:
+            "Nitrogen has 4 electron domains: 3 N-H bonding pairs and 1 lone pair. Electron geometry is tetrahedral. With one lone pair, the molecular geometry is trigonal pyramidal. The lone pair repels more strongly than bonding pairs, compressing the H-N-H angles to about $107^\\circ$, below the ideal tetrahedral $109.5^\\circ$.",
         },
       },
       questions: [
@@ -61,10 +100,27 @@ export const lesson112: Lesson = {
             correctChoiceId: "a",
           },
           markscheme: {
-            principles: [{ kind: "method", name: "Domain counting", statement: "Each bond (single, double or triple) counts as one electron domain; lone pairs each count as one." }],
-            steps: [{ reasoning: "$\\text{CO}_2$ has two C=O double bonds and no lone pairs on carbon: 2 domains.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "method",
+                name: "Domain counting",
+                statement:
+                  "Each bond (single, double or triple) counts as one electron domain; lone pairs each count as one.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\text{CO}_2$ has two C=O double bonds and no lone pairs on carbon: 2 domains.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(a)** $2$",
-            commonErrors: ["Counting each line of the double bond separately, giving 4.", "Adding oxygen's lone pairs to carbon's domain count."],
+            commonErrors: [
+              "Counting each line of the double bond separately, giving 4.",
+              "Adding oxygen's lone pairs to carbon's domain count.",
+            ],
             examinerNote: "B1 for (a).",
           },
         },
@@ -75,13 +131,32 @@ export const lesson112: Lesson = {
           stem: "State the molecular geometry of $\\text{BF}_3$ and the approximate bond angle.",
           response: { type: "open" },
           markscheme: {
-            principles: [{ kind: "definition", name: "Trigonal planar", statement: "Three electron domains with no lone pairs give trigonal planar geometry with $120^\\circ$ bond angles." }],
+            principles: [
+              {
+                kind: "definition",
+                name: "Trigonal planar",
+                statement:
+                  "Three electron domains with no lone pairs give trigonal planar geometry with $120^\\circ$ bond angles.",
+              },
+            ],
             steps: [
-              { reasoning: "Boron has 3 bonding domains and no lone pairs, so electron and molecular geometry are both trigonal planar.", marks: 1, markCode: "B" },
-              { reasoning: "The bond angle is $120^\\circ$.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Boron has 3 bonding domains and no lone pairs, so electron and molecular geometry are both trigonal planar.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "The bond angle is $120^\\circ$.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Trigonal planar, $120^\\circ$",
-            commonErrors: ["Answering tetrahedral because boron 'should' have 4 bonds.", "Writing the angle as $109.5^\\circ$."],
+            commonErrors: [
+              "Answering tetrahedral because boron 'should' have 4 bonds.",
+              "Writing the angle as $109.5^\\circ$.",
+            ],
             examinerNote: "B1 geometry, B1 angle.",
           },
         },
@@ -93,17 +168,51 @@ export const lesson112: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Electron vs molecular geometry", statement: "Electron geometry includes lone pairs; molecular geometry counts atoms only." },
-              { kind: "principle", name: "Lone pair repulsion", statement: "Lone pairs occupy more space and repel bonding pairs more strongly, compressing bond angles." },
+              {
+                kind: "definition",
+                name: "Electron vs molecular geometry",
+                statement:
+                  "Electron geometry includes lone pairs; molecular geometry counts atoms only.",
+              },
+              {
+                kind: "principle",
+                name: "Lone pair repulsion",
+                statement:
+                  "Lone pairs occupy more space and repel bonding pairs more strongly, compressing bond angles.",
+              },
             ],
             steps: [
-              { reasoning: "$\\text{CH}_4$: 4 bonding domains, no lone pairs: tetrahedral, $109.5^\\circ$.", marks: 1, markCode: "B" },
-              { reasoning: "$\\text{NH}_3$: 4 domains, 1 lone pair: trigonal pyramidal, about $107^\\circ$.", marks: 1, markCode: "B" },
-              { reasoning: "$\\text{H}_2\\text{O}$: 4 domains, 2 lone pairs: bent, about $104.5^\\circ$.", marks: 1, markCode: "B" },
-              { reasoning: "Each added lone pair repels the bonding pairs more strongly, squeezing the bond angle progressively smaller: $109.5 > 107 > 104.5$.", marks: 1, markCode: "R" },
+              {
+                reasoning:
+                  "$\\text{CH}_4$: 4 bonding domains, no lone pairs: tetrahedral, $109.5^\\circ$.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "$\\text{NH}_3$: 4 domains, 1 lone pair: trigonal pyramidal, about $107^\\circ$.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "$\\text{H}_2\\text{O}$: 4 domains, 2 lone pairs: bent, about $104.5^\\circ$.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Each added lone pair repels the bonding pairs more strongly, squeezing the bond angle progressively smaller: $109.5 > 107 > 104.5$.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "$\\text{CH}_4$ tetrahedral $109.5^\\circ$; $\\text{NH}_3$ trigonal pyramidal $\\approx 107^\\circ$; $\\text{H}_2\\text{O}$ bent $\\approx 104.5^\\circ$. More lone pairs mean smaller bond angles.",
-            commonErrors: ["Calling $\\text{NH}_3$ tetrahedral; tetrahedral is the electron geometry, not the molecular shape.", "Saying lone pairs 'take up' bonding positions without explaining stronger repulsion."],
+            finalAnswer:
+              "$\\text{CH}_4$ tetrahedral $109.5^\\circ$; $\\text{NH}_3$ trigonal pyramidal $\\approx 107^\\circ$; $\\text{H}_2\\text{O}$ bent $\\approx 104.5^\\circ$. More lone pairs mean smaller bond angles.",
+            commonErrors: [
+              "Calling $\\text{NH}_3$ tetrahedral; tetrahedral is the electron geometry, not the molecular shape.",
+              "Saying lone pairs 'take up' bonding positions without explaining stronger repulsion.",
+            ],
             examinerNote: "B1 each geometry, R1 trend explanation.",
           },
         },
@@ -113,26 +222,85 @@ export const lesson112: Lesson = {
           totalMarks: 9,
           stem: "Consider three molecules: carbon dioxide ($\\text{CO}_2$), sulfur dioxide ($\\text{SO}_2$) and water ($\\text{H}_2\\text{O}$).",
           parts: [
-            { label: "a", prompt: "Predict the molecular geometry of each molecule.", marks: 3 },
-            { label: "b", prompt: "State the number of lone pairs on the central atom in each.", marks: 3 },
-            { label: "c", prompt: "Explain which molecule has the largest bond angle and which the smallest.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Predict the molecular geometry of each molecule.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "State the number of lone pairs on the central atom in each.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain which molecule has the largest bond angle and which the smallest.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "method", name: "VSEPR procedure", statement: "Count domains around the central atom; lone pairs distort molecular geometry and reduce bond angles." },
-              { kind: "principle", name: "Lone pair repulsion", statement: "Lone pair-lone pair > lone pair-bonding pair > bonding pair-bonding pair repulsion." },
+              {
+                kind: "method",
+                name: "VSEPR procedure",
+                statement:
+                  "Count domains around the central atom; lone pairs distort molecular geometry and reduce bond angles.",
+              },
+              {
+                kind: "principle",
+                name: "Lone pair repulsion",
+                statement:
+                  "Lone pair-lone pair > lone pair-bonding pair > bonding pair-bonding pair repulsion.",
+              },
             ],
             steps: [
-              { reasoning: "$\\text{CO}_2$: 2 domains, no lone pairs: linear. $\\text{SO}_2$: 3 domains, 1 lone pair: bent. $\\text{H}_2\\text{O}$: 4 domains, 2 lone pairs: bent.", marks: 3, markCode: "B", part: "a" },
-              { reasoning: "$\\text{CO}_2$: 0 lone pairs on C. $\\text{SO}_2$: 1 lone pair on S. $\\text{H}_2\\text{O}$: 2 lone pairs on O.", marks: 3, markCode: "B", part: "b" },
-              { reasoning: "Largest angle: $\\text{CO}_2$ at $180^\\circ$ (linear, no lone pairs).", marks: 1, markCode: "B", part: "c" },
-              { reasoning: "Smallest: $\\text{H}_2\\text{O}$ at about $104.5^\\circ$ because two lone pairs compress the angle most.", marks: 1, markCode: "B", part: "c" },
-              { reasoning: "$\\text{SO}_2$ is intermediate (about $119^\\circ$) because its single lone pair repels less than two lone pairs but still compresses below $120^\\circ$.", marks: 1, markCode: "R", part: "c" },
+              {
+                reasoning:
+                  "$\\text{CO}_2$: 2 domains, no lone pairs: linear. $\\text{SO}_2$: 3 domains, 1 lone pair: bent. $\\text{H}_2\\text{O}$: 4 domains, 2 lone pairs: bent.",
+                marks: 3,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning:
+                  "$\\text{CO}_2$: 0 lone pairs on C. $\\text{SO}_2$: 1 lone pair on S. $\\text{H}_2\\text{O}$: 2 lone pairs on O.",
+                marks: 3,
+                markCode: "B",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Largest angle: $\\text{CO}_2$ at $180^\\circ$ (linear, no lone pairs).",
+                marks: 1,
+                markCode: "B",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "Smallest: $\\text{H}_2\\text{O}$ at about $104.5^\\circ$ because two lone pairs compress the angle most.",
+                marks: 1,
+                markCode: "B",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "$\\text{SO}_2$ is intermediate (about $119^\\circ$) because its single lone pair repels less than two lone pairs but still compresses below $120^\\circ$.",
+                marks: 1,
+                markCode: "R",
+                part: "c",
+              },
             ],
-            finalAnswer: "(a) CO2 linear, SO2 bent, H2O bent (b) 0, 1, 2 lone pairs (c) CO2 largest at 180°, H2O smallest at ~104.5°, SO2 intermediate.",
-            commonErrors: ["Giving SO2 a trigonal planar molecular geometry; the lone pair makes it bent.", "Forgetting that multiple bonds count as one domain."],
-            examinerNote: "3+3+3 = 9. Accept angle values within reasonable ranges.",
+            finalAnswer:
+              "(a) CO2 linear, SO2 bent, H2O bent (b) 0, 1, 2 lone pairs (c) CO2 largest at 180°, H2O smallest at ~104.5°, SO2 intermediate.",
+            commonErrors: [
+              "Giving SO2 a trigonal planar molecular geometry; the lone pair makes it bent.",
+              "Forgetting that multiple bonds count as one domain.",
+            ],
+            examinerNote:
+              "3+3+3 = 9. Accept angle values within reasonable ranges.",
           },
         },
       ],
@@ -140,7 +308,8 @@ export const lesson112: Lesson = {
     {
       id: "chem11-u1-polarity-imf",
       title: "Polarity and intermolecular forces",
-      skill: "Determine whether a molecule is polar from its geometry and bond polarity, and relate intermolecular forces to physical properties.",
+      skill:
+        "Determine whether a molecule is polar from its geometry and bond polarity, and relate intermolecular forces to physical properties.",
       lesson: {
         sections: [
           {
@@ -157,12 +326,22 @@ export const lesson112: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Polarity test", statement: "Polar bonds + asymmetrical shape $\\rightarrow$ polar molecule; symmetrical shape $\\rightarrow$ nonpolar molecule" },
-          { name: "IMF strength", statement: "hydrogen bonding $>$ dipole-dipole $>$ London dispersion (for similar molar masses)" },
+          {
+            name: "Polarity test",
+            statement:
+              "Polar bonds + asymmetrical shape $\\rightarrow$ polar molecule; symmetrical shape $\\rightarrow$ nonpolar molecule",
+          },
+          {
+            name: "IMF strength",
+            statement:
+              "hydrogen bonding $>$ dipole-dipole $>$ London dispersion (for similar molar masses)",
+          },
         ],
         workedExample: {
-          problem: "Explain why ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$, b.p. $78^\\circ\\text{C}$) has a much higher boiling point than dimethyl ether ($\\text{CH}_3\\text{OCH}_3$, b.p. $-24^\\circ\\text{C}$) even though both have formula $\\text{C}_2\\text{H}_6\\text{O}$.",
-          solution: "Both molecules are polar and have the same molar mass, so London and dipole-dipole forces are similar. But ethanol has an O-H bond, so its molecules form hydrogen bonds with each other. Dimethyl ether has no O-H bond, so it cannot hydrogen bond. Hydrogen bonding is much stronger, so ethanol needs far more energy to boil.",
+          problem:
+            "Explain why ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$, b.p. $78^\\circ\\text{C}$) has a much higher boiling point than dimethyl ether ($\\text{CH}_3\\text{OCH}_3$, b.p. $-24^\\circ\\text{C}$) even though both have formula $\\text{C}_2\\text{H}_6\\text{O}$.",
+          solution:
+            "Both molecules are polar and have the same molar mass, so London and dipole-dipole forces are similar. But ethanol has an O-H bond, so its molecules form hydrogen bonds with each other. Dimethyl ether has no O-H bond, so it cannot hydrogen bond. Hydrogen bonding is much stronger, so ethanol needs far more energy to boil.",
         },
       },
       questions: [
@@ -182,10 +361,26 @@ export const lesson112: Lesson = {
             correctChoiceId: "c",
           },
           markscheme: {
-            principles: [{ kind: "principle", name: "Dipole cancellation", statement: "Symmetrical molecules cancel bond dipoles; asymmetrical molecules have a net dipole." }],
-            steps: [{ reasoning: "$\\text{H}_2\\text{O}$ is bent, so its polar O-H bonds do not cancel; the others are symmetrical.", marks: 1, markCode: "B" }],
+            principles: [
+              {
+                kind: "principle",
+                name: "Dipole cancellation",
+                statement:
+                  "Symmetrical molecules cancel bond dipoles; asymmetrical molecules have a net dipole.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\text{H}_2\\text{O}$ is bent, so its polar O-H bonds do not cancel; the others are symmetrical.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
             finalAnswer: "**(c)** $\\text{H}_2\\text{O}$",
-            commonErrors: ["Choosing $\\text{CO}_2$ because C=O bonds are polar; the linear shape cancels them."],
+            commonErrors: [
+              "Choosing $\\text{CO}_2$ because C=O bonds are polar; the linear shape cancels them.",
+            ],
             examinerNote: "B1 for (c).",
           },
         },
@@ -197,16 +392,45 @@ export const lesson112: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "IMF types", statement: "Hydrogen bonding is strongest, then dipole-dipole, then London dispersion for similar sizes." },
-              { kind: "property", name: "London dispersion scaling", statement: "London forces grow with molar mass and electron count." },
+              {
+                kind: "comparison",
+                name: "IMF types",
+                statement:
+                  "Hydrogen bonding is strongest, then dipole-dipole, then London dispersion for similar sizes.",
+              },
+              {
+                kind: "property",
+                name: "London dispersion scaling",
+                statement:
+                  "London forces grow with molar mass and electron count.",
+              },
             ],
             steps: [
-              { reasoning: "Hydrogen bonding in water is strongest because it involves H bonded to O with a strong dipole.", marks: 1, markCode: "B" },
-              { reasoning: "Dipole-dipole in HCl is next: permanent partial charges attract, but weaker than H-bonds.", marks: 1, markCode: "B" },
-              { reasoning: "$\\text{I}_2$ has only London forces, but its large molar mass ($254$ g/mol) makes them strong; still generally weaker than H-bonds here, so rank: H-bonding $>$ dipole-dipole $>$ London (I2). Accept justification that I2's London forces are large but the ranking holds for this comparison.", marks: 1, markCode: "R" },
+              {
+                reasoning:
+                  "Hydrogen bonding in water is strongest because it involves H bonded to O with a strong dipole.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Dipole-dipole in HCl is next: permanent partial charges attract, but weaker than H-bonds.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "$\\text{I}_2$ has only London forces, but its large molar mass ($254$ g/mol) makes them strong; still generally weaker than H-bonds here, so rank: H-bonding $>$ dipole-dipole $>$ London (I2). Accept justification that I2's London forces are large but the ranking holds for this comparison.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "Hydrogen bonding (water) $>$ dipole-dipole (HCl) $>$ London dispersion ($\\text{I}_2$), with the caveat that $\\text{I}_2$'s London forces are enhanced by its large size.",
-            commonErrors: ["Ranking London forces of I2 first because I2 is heavy; H-bonds still dominate for water.", "Treating all IMF as equal."],
+            finalAnswer:
+              "Hydrogen bonding (water) $>$ dipole-dipole (HCl) $>$ London dispersion ($\\text{I}_2$), with the caveat that $\\text{I}_2$'s London forces are enhanced by its large size.",
+            commonErrors: [
+              "Ranking London forces of I2 first because I2 is heavy; H-bonds still dominate for water.",
+              "Treating all IMF as equal.",
+            ],
             examinerNote: "B1 each comparison, R1 mass caveat.",
           },
         },
@@ -218,17 +442,47 @@ export const lesson112: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Hydrogen bonding in water", statement: "Water's H-bond network creates strong cohesion and adhesion to polar surfaces." },
-              { kind: "principle", name: "Like dissolves like", statement: "Polar solutes dissolve in polar solvents; nonpolar solutes in nonpolar solvents." },
+              {
+                kind: "principle",
+                name: "Hydrogen bonding in water",
+                statement:
+                  "Water's H-bond network creates strong cohesion and adhesion to polar surfaces.",
+              },
+              {
+                kind: "principle",
+                name: "Like dissolves like",
+                statement:
+                  "Polar solutes dissolve in polar solvents; nonpolar solutes in nonpolar solvents.",
+              },
             ],
             steps: [
-              { reasoning: "Water molecules hydrogen-bond to each other (cohesion) and to the polar glass surface (adhesion); the adhesive force pulls water up the narrow tube against gravity.", marks: 2, markCode: "B" },
-              { reasoning: "Water is polar and oil is nonpolar; water's strong H-bonds hold it together and exclude the nonpolar oil, so they separate.", marks: 1, markCode: "B" },
-              { reasoning: "Both $\\text{I}_2$ and $\\text{CCl}_4$ are nonpolar, so London forces allow them to mix; water is polar and cannot interact favorably with nonpolar $\\text{I}_2$.", marks: 1, markCode: "R" },
+              {
+                reasoning:
+                  "Water molecules hydrogen-bond to each other (cohesion) and to the polar glass surface (adhesion); the adhesive force pulls water up the narrow tube against gravity.",
+                marks: 2,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Water is polar and oil is nonpolar; water's strong H-bonds hold it together and exclude the nonpolar oil, so they separate.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Both $\\text{I}_2$ and $\\text{CCl}_4$ are nonpolar, so London forces allow them to mix; water is polar and cannot interact favorably with nonpolar $\\text{I}_2$.",
+                marks: 1,
+                markCode: "R",
+              },
             ],
-            finalAnswer: "(a) H-bonding adhesion/cohesion pulls water up narrow tubes (b) polar water and nonpolar oil are immiscible (c) nonpolar I2 dissolves in nonpolar CCl4 but not polar water.",
-            commonErrors: ["Attributing capillary action to gravity or air pressure.", "Saying oil is 'lighter' as the reason it doesn't mix; density affects layering, not miscibility."],
-            examinerNote: "B2 capillary, B1 miscibility, R1 solubility reasoning.",
+            finalAnswer:
+              "(a) H-bonding adhesion/cohesion pulls water up narrow tubes (b) polar water and nonpolar oil are immiscible (c) nonpolar I2 dissolves in nonpolar CCl4 but not polar water.",
+            commonErrors: [
+              "Attributing capillary action to gravity or air pressure.",
+              "Saying oil is 'lighter' as the reason it doesn't mix; density affects layering, not miscibility.",
+            ],
+            examinerNote:
+              "B2 capillary, B1 miscibility, R1 solubility reasoning.",
           },
         },
         {
@@ -237,28 +491,97 @@ export const lesson112: Lesson = {
           totalMarks: 10,
           stem: "Four substances are compared: ammonia ($\\text{NH}_3$), methane ($\\text{CH}_4$), hydrogen fluoride ($\\text{HF}$) and carbon tetrachloride ($\\text{CCl}_4$).",
           parts: [
-            { label: "a", prompt: "For each substance, state whether the molecule is polar or nonpolar and identify the strongest type of intermolecular force between its molecules.", marks: 4 },
-            { label: "b", prompt: "Predict which substance has the highest boiling point and which has the lowest. Justify using IMF strength.", marks: 3 },
-            { label: "c", prompt: "Explain why $\\text{NH}_3$ is soluble in water but $\\text{CH}_4$ is not.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "For each substance, state whether the molecule is polar or nonpolar and identify the strongest type of intermolecular force between its molecules.",
+              marks: 4,
+            },
+            {
+              label: "b",
+              prompt:
+                "Predict which substance has the highest boiling point and which has the lowest. Justify using IMF strength.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why $\\text{NH}_3$ is soluble in water but $\\text{CH}_4$ is not.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Polarity from geometry", statement: "Asymmetrical polar-bond molecules are polar; symmetrical ones are nonpolar." },
-              { kind: "comparison", name: "IMF ranking", statement: "H-bonding > dipole-dipole > London dispersion." },
-              { kind: "principle", name: "Like dissolves like", statement: "Polar solutes dissolve in polar solvents." },
+              {
+                kind: "principle",
+                name: "Polarity from geometry",
+                statement:
+                  "Asymmetrical polar-bond molecules are polar; symmetrical ones are nonpolar.",
+              },
+              {
+                kind: "comparison",
+                name: "IMF ranking",
+                statement: "H-bonding > dipole-dipole > London dispersion.",
+              },
+              {
+                kind: "principle",
+                name: "Like dissolves like",
+                statement: "Polar solutes dissolve in polar solvents.",
+              },
             ],
             steps: [
-              { reasoning: "$\\text{NH}_3$: polar (trigonal pyramidal), hydrogen bonding (N-H). $\\text{CH}_4$: nonpolar (tetrahedral, C-H nearly nonpolar), London only. $\\text{HF}$: polar, hydrogen bonding (F-H, strongest H-bond). $\\text{CCl}_4$: nonpolar (symmetric), London only.", marks: 4, markCode: "B", part: "a" },
-              { reasoning: "Highest boiling point: $\\text{CCl}_4$ (about $77^\\circ\\text{C}$). Although its molecules are nonpolar, four chlorine atoms give a large electron cloud, so London dispersion forces are very strong.", marks: 1, markCode: "B", part: "b" },
-              { reasoning: "Lowest: $\\text{CH}_4$ (about $-161^\\circ\\text{C}$), the smallest molecule with the weakest London forces.", marks: 1, markCode: "B", part: "b" },
-              { reasoning: "Hydrogen fluoride (b.p. about $20^\\circ\\text{C}$) beats ammonia (about $-33^\\circ\\text{C}$) because H-F hydrogen bonds are stronger than N-H hydrogen bonds.", marks: 1, markCode: "R", part: "b" },
-              { reasoning: "Water is polar; $\\text{NH}_3$ is polar and can H-bond/dipole-interact with water, so it dissolves. $\\text{CH}_4$ is nonpolar, so water's H-bond network excludes it.", marks: 2, markCode: "B", part: "c" },
-              { reasoning: "Like dissolves like: polar-polar interactions are favorable.", marks: 1, markCode: "R", part: "c" },
+              {
+                reasoning:
+                  "$\\text{NH}_3$: polar (trigonal pyramidal), hydrogen bonding (N-H). $\\text{CH}_4$: nonpolar (tetrahedral, C-H nearly nonpolar), London only. $\\text{HF}$: polar, hydrogen bonding (F-H, strongest H-bond). $\\text{CCl}_4$: nonpolar (symmetric), London only.",
+                marks: 4,
+                markCode: "B",
+                part: "a",
+              },
+              {
+                reasoning:
+                  "Highest boiling point: $\\text{CCl}_4$ (about $77^\\circ\\text{C}$). Although its molecules are nonpolar, four chlorine atoms give a large electron cloud, so London dispersion forces are very strong.",
+                marks: 1,
+                markCode: "B",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Lowest: $\\text{CH}_4$ (about $-161^\\circ\\text{C}$), the smallest molecule with the weakest London forces.",
+                marks: 1,
+                markCode: "B",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Hydrogen fluoride (b.p. about $20^\\circ\\text{C}$) beats ammonia (about $-33^\\circ\\text{C}$) because H-F hydrogen bonds are stronger than N-H hydrogen bonds.",
+                marks: 1,
+                markCode: "R",
+                part: "b",
+              },
+              {
+                reasoning:
+                  "Water is polar; $\\text{NH}_3$ is polar and can H-bond/dipole-interact with water, so it dissolves. $\\text{CH}_4$ is nonpolar, so water's H-bond network excludes it.",
+                marks: 2,
+                markCode: "B",
+                part: "c",
+              },
+              {
+                reasoning:
+                  "Like dissolves like: polar-polar interactions are favorable.",
+                marks: 1,
+                markCode: "R",
+                part: "c",
+              },
             ],
-            finalAnswer: "(a) NH3 polar/H-bond, CH4 nonpolar/London, HF polar/H-bond, CCl4 nonpolar/London (b) CCl4 highest (~77°C, strong London forces), CH4 lowest (~-161°C) (c) NH3 is polar and hydrogen-bonds with water; CH4 is nonpolar.",
-            commonErrors: ["Calling CCl4 polar because C-Cl bonds are polar; the symmetric tetrahedron cancels dipoles.", "Assuming hydrogen bonding always gives the highest boiling point; large nonpolar molecules can have stronger London forces."],
-            examinerNote: "4+3+3 = 10. CCl4 b.p. 76.7°C > HF 19.5°C > NH3 -33°C > CH4 -161°C.",
+            finalAnswer:
+              "(a) NH3 polar/H-bond, CH4 nonpolar/London, HF polar/H-bond, CCl4 nonpolar/London (b) CCl4 highest (~77°C, strong London forces), CH4 lowest (~-161°C) (c) NH3 is polar and hydrogen-bonds with water; CH4 is nonpolar.",
+            commonErrors: [
+              "Calling CCl4 polar because C-Cl bonds are polar; the symmetric tetrahedron cancels dipoles.",
+              "Assuming hydrogen bonding always gives the highest boiling point; large nonpolar molecules can have stronger London forces.",
+            ],
+            examinerNote:
+              "4+3+3 = 10. CCl4 b.p. 76.7°C > HF 19.5°C > NH3 -33°C > CH4 -161°C.",
           },
         },
       ],

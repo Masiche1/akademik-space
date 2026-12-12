@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "ela5-u3",
   code: "3",
   title: "Reading Literature: Integration of Knowledge",
-  description: "Compare and contrast texts in different formats, integrate knowledge from media and compare themes across genres.",
+  description:
+    "Compare and contrast texts in different formats, integrate knowledge from media and compare themes across genres.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

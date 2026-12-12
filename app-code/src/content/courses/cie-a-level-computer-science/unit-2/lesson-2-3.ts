@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, compareTables } from "../figures.ts";
 
 export const lesson133: Lesson = {
   id: "ciealc-u2-lesson-2-3",
@@ -30,10 +31,50 @@ export const lesson133: Lesson = {
         sections: [
           {
             heading: "I/O devices",
+            figure: acctTable(
+              ["Device", "Class", "Direction"],
+              [
+                ["Keyboard / mouse / scanner", "Input", "sends data to computer"],
+                ["Microphone / camera / sensor", "Input", "captures physical world"],
+                ["Monitor / printer / speakers", "Output", "receives data from computer"],
+                ["Motor / valve / actuator", "Actuator", "produces physical action"],
+                ["Touchscreen", "Both", "displays output + accepts touch"],
+              ],
+              {
+                title: "Common I/O devices",
+                caption: "Sensors detect; actuators act on the physical world.",
+              },
+            ),
             body: "Input: keyboard, mouse, scanner, microphone, sensors, camera. Output: monitor, printer, speakers, actuators. Some devices are both (touchscreen). Sensors detect physical world; actuators act on it.",
           },
           {
             heading: "Interfaces",
+            figure: compareTables(
+              {
+                title: "Serial (USB, RS-232)",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Transmission", "1 bit at a time"],
+                  ["Cable length", "longer cables OK"],
+                  ["Wiring", "simpler — fewer conductors"],
+                  ["Use", "USB devices, modern standard"],
+                ],
+              },
+              {
+                title: "Parallel (legacy port)",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Transmission", "multiple bits simultaneously"],
+                  ["Cable length", "short — signal skew"],
+                  ["Wiring", "many conductors, complex"],
+                  ["Use", "old printers — now obsolete"],
+                ],
+              },
+              {
+                caption:
+                  "Wireless interfaces (Bluetooth, Wi-Fi, NFC) send data by radio — no cable at all.",
+              },
+            ),
             body: "Serial: one bit at a time (USB, RS-232) — simpler, longer cables. Parallel: multiple bits simultaneously — faster but shorter cables. Wireless: Bluetooth (short range), Wi-Fi (network), NFC (touch).",
           },
         ],
@@ -45,6 +86,27 @@ export const lesson133: Lesson = {
         workedExample: {
           problem:
             "Compare USB (serial) vs old parallel port for printer connection.",
+          figure: compareTables(
+            {
+              title: "USB — serial",
+              columns: ["Criterion", "Assessment"],
+              rows: [
+                ["Bits per cycle", "1 (serial)"],
+                ["Cable length", "up to ~5 m, extensible"],
+                ["Adoption", "ubiquitous, hot-pluggable"],
+              ],
+            },
+            {
+              title: "Parallel port",
+              columns: ["Criterion", "Assessment"],
+              rows: [
+                ["Bits per cycle", "8 simultaneously"],
+                ["Cable length", "very short only"],
+                ["Adoption", "obsolete for printers"],
+              ],
+            },
+            { caption: "Same printer job — different interface trade-offs." },
+          ),
           solution:
             "USB: serial, one bit at a time, simpler, longer cable, ubiquitous. Parallel: multiple bits, faster theoretically but shorter range, obsolete.",
         },
@@ -424,6 +486,15 @@ export const lesson133: Lesson = {
           difficulty: "challenge",
           totalMarks: 1,
           stem: "A serial device transmits at 9600 bits per second. How many bytes does it transmit per second? (1 byte = 8 bits). Give your answer as a number.",
+          figure: acctTable(
+            ["Step", "Working"],
+            [
+              ["Bits per second", "9600"],
+              ["Bits per byte", "8"],
+              ["Bytes per second", "$9600 \\div 8 = 1200$"],
+            ],
+            { title: "Bit rate to byte rate", caption: "Serial link throughput." },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 1200 }],
@@ -618,6 +689,75 @@ export const lesson133: Lesson = {
             ],
             finalAnswer:
               "**(d)** Contactless payments and short-range transfer",
+          },
+        },
+        {
+          id: "ciealc-u2-io-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The figure lists the components of an automatic car park barrier system. (a) Classify each component as input device, output device or actuator. (b) State which interface type you would use to connect the barrier motor to the controller and justify your choice. (c) Explain why a serial interface is preferred over a parallel one for the wireless number-plate camera link.",
+          figure: acctTable(
+            ["Component", "Role in system"],
+            [
+              ["Number-plate camera", "captures vehicle image"],
+              ["Light sensor", "detects car approaching"],
+              ["Barrier motor", "raises/lowers the arm"],
+              ["Warning light", "signals barrier status"],
+              ["Payment terminal", "takes ticket payment"],
+            ],
+            {
+              title: "Car park barrier system",
+              caption: "Each component must be classified and interfaced.",
+            },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "I/O classification",
+                statement: "Input/output/actuator roles.",
+              },
+              {
+                kind: "principle",
+                name: "Interface choice",
+                statement: "Serial/wireless trade-offs.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "Input: camera, light sensor. Output: warning light, payment terminal display. Actuator: barrier motor.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Serial (e.g. USB or dedicated serial) or wireless link: simpler wiring, adequate speed for on/off control, longer cable runs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Serial is simpler and supports longer cables/wireless links; parallel suffers signal skew over distance and needs many conductors.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "NFC/Bluetooth/Wi-Fi chosen for short-range wireless; justified by no cabling and mobility of the camera.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Camera+sensor=input; light+terminal=output; motor=actuator; serial/wireless justified",
           },
         },
       ],

@@ -5,22 +5,39 @@ export const lesson12: Lesson = {
   code: "1-2",
   title: "Inference in Non-Fiction",
   goal: "I CAN read between the lines of articles and reports to understand what is really being said and why.",
-  standards: [
-    "MYP Language and Literature",
-    "Criterion A: Analysing",
-  ],
+  standards: ["MYP Language and Literature", "Criterion A: Analysing"],
   vocabulary: [
-    { term: "Inference", definition: "Working out meaning that is not stated directly, using clues." },
-    { term: "Bias", definition: "A slant or preference that shapes how information is presented." },
-    { term: "Loaded language", definition: "Words chosen to trigger emotion or judgment — 'regime' vs 'government', 'slashed' vs 'reduced'." },
-    { term: "Omission", definition: "Leaving out information that would change the picture." },
-    { term: "Spin", definition: "Presenting facts in a way that favors a particular interpretation." },
+    {
+      term: "Inference",
+      definition:
+        "Working out meaning that is not stated directly, using clues.",
+    },
+    {
+      term: "Bias",
+      definition:
+        "A slant or preference that shapes how information is presented.",
+    },
+    {
+      term: "Loaded language",
+      definition:
+        "Words chosen to trigger emotion or judgment — 'regime' vs 'government', 'slashed' vs 'reduced'.",
+    },
+    {
+      term: "Omission",
+      definition: "Leaving out information that would change the picture.",
+    },
+    {
+      term: "Spin",
+      definition:
+        "Presenting facts in a way that favors a particular interpretation.",
+    },
   ],
   concepts: [
     {
       id: "mll3-u1-reading-between-lines",
       title: "Reading between the lines",
-      skill: "Infer unstated meanings, biases and intentions in non-fiction texts.",
+      skill:
+        "Infer unstated meanings, biases and intentions in non-fiction texts.",
       lesson: {
         sections: [
           {
@@ -37,11 +54,17 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Critical reading", statement: "What's not said? Who benefits? What words carry emotion? What's missing?" },
+          {
+            name: "Critical reading",
+            statement:
+              "What's not said? Who benefits? What words carry emotion? What's missing?",
+          },
         ],
         workedExample: {
-          problem: "Headline: 'Council 'Wastes' Millions on Failed Project'. What can you infer?",
-          solution: "The headline is critical/negative — 'wastes' and 'failed' are loaded words. The writer (or source) opposes the project; the facts might be more complex.",
+          problem:
+            "Headline: 'Council 'Wastes' Millions on Failed Project'. What can you infer?",
+          solution:
+            "The headline is critical/negative — 'wastes' and 'failed' are loaded words. The writer (or source) opposes the project; the facts might be more complex.",
         },
       },
       questions: [
@@ -62,10 +85,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Loaded language", statement: "Words chosen to trigger emotion or judgment, not just inform." },
+              {
+                kind: "definition",
+                name: "Loaded language",
+                statement:
+                  "Words chosen to trigger emotion or judgment, not just inform.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): loaded language carries emotional weight — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): loaded language carries emotional weight — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Words chosen to carry emotion or judgment",
           },
@@ -83,13 +116,29 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Headline framing", statement: "Headlines choose which facts to highlight and which to omit." },
+              {
+                kind: "technique",
+                name: "Headline framing",
+                statement:
+                  "Headlines choose which facts to highlight and which to omit.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Headline A is neutral/factual — announces the plan; Headline B is critical — 'desperate', 'delays', 'left waiting' are loaded.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): A emphasizes the announcement; B emphasizes the delay and suffering — different framings of the same event.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Headline A is neutral/factual — announces the plan; Headline B is critical — 'desperate', 'delays', 'left waiting' are loaded.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): A emphasizes the announcement; B emphasizes the delay and suffering — different framings of the same event.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Headline A is neutral and focuses on the plan; Headline B is critical, emphasizing delay and families' suffering — same event, different framing.",
+            finalAnswer:
+              "Headline A is neutral and focuses on the plan; Headline B is critical, emphasizing delay and families' suffering — same event, different framing.",
           },
         },
         {
@@ -105,14 +154,37 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Hedging and sourcing", statement: "'Sources suggest' and 'may have' hedge claims; 'declined to comment' signals the other side isn't heard." },
+              {
+                kind: "technique",
+                name: "Hedging and sourcing",
+                statement:
+                  "'Sources suggest' and 'may have' hedge claims; 'declined to comment' signals the other side isn't heard.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'sources close to the investigation suggest' and 'may have known' are hedged — the claim isn't confirmed, so reliability is uncertain.", evidence: "may have known", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'declined to comment' means the minister's side isn't represented — the report is one-sided or incomplete.", evidence: "declined to comment", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the report is plausible but unverified — a critical reader would look for the minister's response or official confirmation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'sources close to the investigation suggest' and 'may have known' are hedged — the claim isn't confirmed, so reliability is uncertain.",
+                evidence: "may have known",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'declined to comment' means the minister's side isn't represented — the report is one-sided or incomplete.",
+                evidence: "declined to comment",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the report is plausible but unverified — a critical reader would look for the minister's response or official confirmation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The report is hedged ('suggest', 'may have') and one-sided (minister declined comment) — plausible but unverified; needs corroboration.",
+            finalAnswer:
+              "The report is hedged ('suggest', 'may have') and one-sided (minister declined comment) — plausible but unverified; needs corroboration.",
           },
         },
         {
@@ -126,24 +198,79 @@ export const lesson12: Lesson = {
             text: "The long-awaited cycle lane finally opened on Monday, much to the delight of cyclists who had campaigned for years. 'This is a victory for everyone who rides,' said campaigner Jo Hart.\n\nHowever, some residents complain the lane has reduced parking spaces. The council says it is monitoring the impact and may review the layout next year.",
           },
           parts: [
-            { label: "a", prompt: "Identify one word or phrase that shows the writer's positive attitude toward the cycle lane.", marks: 1 },
-            { label: "b", prompt: "Identify one word or phrase that shows a negative view.", marks: 1 },
-            { label: "c", prompt: "Explain how the writer balances different perspectives.", marks: 2 },
-            { label: "d", prompt: "What does 'the council says it is monitoring' suggest about the future of the lane?", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "Identify one word or phrase that shows the writer's positive attitude toward the cycle lane.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Identify one word or phrase that shows a negative view.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "Explain how the writer balances different perspectives.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "What does 'the council says it is monitoring' suggest about the future of the lane?",
+              marks: 1,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Balanced reporting", statement: "Good journalism presents multiple perspectives with attributed quotes." },
+              {
+                kind: "technique",
+                name: "Balanced reporting",
+                statement:
+                  "Good journalism presents multiple perspectives with attributed quotes.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'much to the delight of cyclists' or 'long-awaited' or 'victory' — positive language.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'complain', 'reduced parking spaces' — negative perspective from residents.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the writer gives cyclists' view first (delight, victory) then residents' complaints — both sides represented.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): 'However' signals the shift to the opposing view; the council's 'monitoring' adds a neutral third voice.", evidence: "However, some residents complain", marks: 1, markCode: "A" },
-              { part: "d", reasoning: "Criterion A (Analysing): 'monitoring' and 'may review' suggest the council hasn't decided — the lane's future is uncertain but being watched.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'much to the delight of cyclists' or 'long-awaited' or 'victory' — positive language.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'complain', 'reduced parking spaces' — negative perspective from residents.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the writer gives cyclists' view first (delight, victory) then residents' complaints — both sides represented.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): 'However' signals the shift to the opposing view; the council's 'monitoring' adds a neutral third voice.",
+                evidence: "However, some residents complain",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion A (Analysing): 'monitoring' and 'may review' suggest the council hasn't decided — the lane's future is uncertain but being watched.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 'long-awaited', 'delight', 'victory'. (b) 'complain', 'reduced'. (c) Cyclists' joy vs residents' complaints, balanced with 'However' and council's neutral monitoring. (d) Future uncertain — under review.",
+            finalAnswer:
+              "(a) 'long-awaited', 'delight', 'victory'. (b) 'complain', 'reduced'. (c) Cyclists' joy vs residents' complaints, balanced with 'However' and council's neutral monitoring. (d) Future uncertain — under review.",
           },
         },
         {
@@ -154,7 +281,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "To work out meanings and intentions that are not stated directly" },
+              {
+                id: "a",
+                text: "To work out meanings and intentions that are not stated directly",
+              },
               { id: "b", text: "To read very quickly" },
               { id: "c", text: "To skip the first paragraph" },
               { id: "d", text: "To read only the headlines" },
@@ -163,12 +293,23 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Reading between the lines", statement: "Inferring unstated meanings, omissions and intentions." },
+              {
+                kind: "definition",
+                name: "Reading between the lines",
+                statement:
+                  "Inferring unstated meanings, omissions and intentions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): reading between the lines = inferring what isn't stated — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): reading between the lines = inferring what isn't stated — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** To work out meanings and intentions that are not stated directly",
+            finalAnswer:
+              "**(a)** To work out meanings and intentions that are not stated directly",
           },
         },
         {
@@ -181,19 +322,33 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "The project is small and unimportant" },
               { id: "b", text: "The project is new and untested" },
-              { id: "c", text: "The mayor personally favours it, possibly beyond public interest" },
+              {
+                id: "c",
+                text: "The mayor personally favours it, possibly beyond public interest",
+              },
               { id: "d", text: "The project involves animals" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Loaded language", statement: "Phrases like 'pet project' carry judgment — here, suggesting personal favouritism." },
+              {
+                kind: "technique",
+                name: "Loaded language",
+                statement:
+                  "Phrases like 'pet project' carry judgment — here, suggesting personal favouritism.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'pet project' implies personal attachment and possible favouritism — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'pet project' implies personal attachment and possible favouritism — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** The mayor personally favours it, possibly beyond public interest",
+            finalAnswer:
+              "**(c)** The mayor personally favours it, possibly beyond public interest",
           },
         },
         {
@@ -218,10 +373,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Neutral vs loaded reporting", statement: "Neutral leads give facts; 'long-delayed' and 'finally' add emotional colour." },
+              {
+                kind: "technique",
+                name: "Neutral vs loaded reporting",
+                statement:
+                  "Neutral leads give facts; 'long-delayed' and 'finally' add emotional colour.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Lead A is factual (vote count, date); Lead B's 'long-delayed' and 'finally' add positive emphasis — (a).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Lead A is factual (vote count, date); Lead B's 'long-delayed' and 'finally' add positive emphasis — (a).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Lead A — it gives the vote count and facts",
           },
@@ -242,18 +407,32 @@ export const lesson12: Lesson = {
               { id: "a", text: "The ticket prices" },
               { id: "b", text: "The names of all the actors" },
               { id: "c", text: "The spelling of 'postponed'" },
-              { id: "d", text: "The real reason for the postponement and a new date — 'unforeseen circumstances' hides the cause" },
+              {
+                id: "d",
+                text: "The real reason for the postponement and a new date — 'unforeseen circumstances' hides the cause",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Omission", statement: "Vague phrases like 'unforeseen circumstances' hide information the writer chose not to give." },
+              {
+                kind: "technique",
+                name: "Omission",
+                statement:
+                  "Vague phrases like 'unforeseen circumstances' hide information the writer chose not to give.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'unforeseen circumstances' is vague — the real reason, new date and ticket details are withheld — readers can't plan — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'unforeseen circumstances' is vague — the real reason, new date and ticket details are withheld — readers can't plan — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** The real reason and a new date are missing — 'unforeseen circumstances' hides the cause",
+            finalAnswer:
+              "**(d)** The real reason and a new date are missing — 'unforeseen circumstances' hides the cause",
           },
         },
         {
@@ -269,14 +448,36 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Loaded language and generalization", statement: "'Everyone knows' and 'refreshing' reveal the writer's attitude, not neutral facts." },
+              {
+                kind: "technique",
+                name: "Loaded language and generalization",
+                statement:
+                  "'Everyone knows' and 'refreshing' reveal the writer's attitude, not neutral facts.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'Everyone knows' is a false generalization — it pressures readers to agree without evidence.", evidence: "Everyone knows", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'refreshing', 'real leadership', 'finally' are loaded — they praise one side and imply the previous leadership failed.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): the purpose is to build support for the new leadership; unsaid are specific achievements, evidence, or any problems remaining — the column asserts rather than proves.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Everyone knows' is a false generalization — it pressures readers to agree without evidence.",
+                evidence: "Everyone knows",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'refreshing', 'real leadership', 'finally' are loaded — they praise one side and imply the previous leadership failed.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): the purpose is to build support for the new leadership; unsaid are specific achievements, evidence, or any problems remaining — the column asserts rather than proves.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The column uses generalization ('Everyone knows') and loaded praise ('refreshing', 'real leadership') to rally support — it asserts virtue without evidence and leaves out specifics.",
+            finalAnswer:
+              "The column uses generalization ('Everyone knows') and loaded praise ('refreshing', 'real leadership') to rally support — it asserts virtue without evidence and leaves out specifics.",
           },
         },
         {
@@ -290,23 +491,72 @@ export const lesson12: Lesson = {
             text: "The new sports complex opened on Saturday to considerable fanfare, with the mayor cutting the ribbon before a crowd of supporters. 'This is a game-changer for our community,' she said.\n\nHowever, the project ran 18 months behind schedule and $4 million over budget. Taxpayer groups have called for a full accounting of the costs.",
           },
           parts: [
-            { label: "a", prompt: "Identify one positive and one negative piece of language.", marks: 2 },
-            { label: "b", prompt: "Explain what is left unsaid in the mayor's quote.", marks: 1 },
-            { label: "c", prompt: "How does the article balance celebration and criticism?", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify one positive and one negative piece of language.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain what is left unsaid in the mayor's quote.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt: "How does the article balance celebration and criticism?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Framing and balance", statement: "Positive language frames events; later paragraphs may introduce criticism and costs." },
+              {
+                kind: "technique",
+                name: "Framing and balance",
+                statement:
+                  "Positive language frames events; later paragraphs may introduce criticism and costs.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): positive — 'considerable fanfare', 'game-changer'; negative — '18 months behind schedule', '$4 million over budget', 'taxpayer groups'.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): the contrast shows celebration first, accountability second.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'game-changer' is vague praise — it says nothing about cost, delays or whether it delivers value; the reader must supply the evidence.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the first paragraph celebrates the opening; 'However' pivots to delays, costs and demands for accounting — both sides represented.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the balance lets readers celebrate the achievement while questioning the process — fairer than either extreme.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): positive — 'considerable fanfare', 'game-changer'; negative — '18 months behind schedule', '$4 million over budget', 'taxpayer groups'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): the contrast shows celebration first, accountability second.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'game-changer' is vague praise — it says nothing about cost, delays or whether it delivers value; the reader must supply the evidence.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the first paragraph celebrates the opening; 'However' pivots to delays, costs and demands for accounting — both sides represented.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the balance lets readers celebrate the achievement while questioning the process — fairer than either extreme.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Positive: 'fanfare', 'game-changer'; negative: 'over budget', 'behind schedule'. (b) The quote offers praise without evidence of benefit. (c) Celebration first, then 'However' introduces costs and criticism — balanced.",
+            finalAnswer:
+              "(a) Positive: 'fanfare', 'game-changer'; negative: 'over budget', 'behind schedule'. (b) The quote offers praise without evidence of benefit. (c) Celebration first, then 'However' introduces costs and criticism — balanced.",
           },
         },
         {
@@ -321,16 +571,24 @@ export const lesson12: Lesson = {
           stem: "How many of these two headlines use emotional or loaded language? Enter a number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 1 },
-            ],
+            parts: [{ label: "a", answer: 1 }],
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Loaded language", statement: "'Finally!' and 'long promised' carry emotion; version 1 is neutral." },
+              {
+                kind: "technique",
+                name: "Loaded language",
+                statement:
+                  "'Finally!' and 'long promised' carry emotion; version 1 is neutral.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): only Version 2 is loaded ('Finally!', 'long promised') — 1 headline.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): only Version 2 is loaded ('Finally!', 'long promised') — 1 headline.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "1",
           },
@@ -346,18 +604,32 @@ export const lesson12: Lesson = {
               { id: "a", text: "The cost" },
               { id: "b", text: "The destination" },
               { id: "c", text: "The date of the trip" },
-              { id: "d", text: "The students' or parents' views, especially any complaints" },
+              {
+                id: "d",
+                text: "The students' or parents' views, especially any complaints",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Omission and perspective", statement: "One-sided quoting omits the voices of those affected." },
+              {
+                kind: "technique",
+                name: "Omission and perspective",
+                statement:
+                  "One-sided quoting omits the voices of those affected.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): only the organiser is quoted — students' and parents' perspectives (especially critics) are missing — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): only the organiser is quoted — students' and parents' perspectives (especially critics) are missing — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** The students' or parents' views, especially any complaints",
+            finalAnswer:
+              "**(d)** The students' or parents' views, especially any complaints",
           },
         },
         {
@@ -371,8 +643,18 @@ export const lesson12: Lesson = {
           },
           stem: "Answer both parts with numbers only.",
           parts: [
-            { label: "a", prompt: "How many evaluative verbs ('revolutionise', 'transform') appear in the quote?", marks: 1 },
-            { label: "b", prompt: "How many numerical figures does the sentence provide to support those claims?", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "How many evaluative verbs ('revolutionise', 'transform') appear in the quote?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "How many numerical figures does the sentence provide to support those claims?",
+              marks: 1,
+            },
           ],
           response: {
             type: "numeric",
@@ -383,11 +665,28 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Claims without evidence", statement: "Big claims with no figures signal persuasive rather than informative writing." },
+              {
+                kind: "technique",
+                name: "Claims without evidence",
+                statement:
+                  "Big claims with no figures signal persuasive rather than informative writing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'revolutionise' and 'transform' — 2 evaluative verbs.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'no figures were provided' — 0 figures support the claims.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'revolutionise' and 'transform' — 2 evaluative verbs.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'no figures were provided' — 0 figures support the claims.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "(a) 2 (b) 0",
           },
@@ -402,19 +701,33 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "Because it sounds more formal" },
               { id: "b", text: "Because residents asked not to be named" },
-              { id: "c", text: "Because naming sources would weaken the appearance of support" },
+              {
+                id: "c",
+                text: "Because naming sources would weaken the appearance of support",
+              },
               { id: "d", text: "To save space" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Vague sourcing", statement: "Unnamed 'consultation' claims can hide weak or manufactured support." },
+              {
+                kind: "technique",
+                name: "Vague sourcing",
+                statement:
+                  "Unnamed 'consultation' claims can hide weak or manufactured support.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): vague claims avoid scrutiny — naming sources would reveal whether support was real — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): vague claims avoid scrutiny — naming sources would reveal whether support was real — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Because naming sources would weaken the appearance of support",
+            finalAnswer:
+              "**(c)** Because naming sources would weaken the appearance of support",
           },
         },
         {
@@ -434,10 +747,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Headline framing", statement: "One headline gives measurable fact; the other uses emotional language to dramatise." },
+              {
+                kind: "technique",
+                name: "Headline framing",
+                statement:
+                  "One headline gives measurable fact; the other uses emotional language to dramatise.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Headline A gives a checkable figure ($2 million); B dramatises with 'devastating' and 'ruins' — A is more informative — (a).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Headline A gives a checkable figure ($2 million); B dramatises with 'devastating' and 'ruins' — A is more informative — (a).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Headline A — it gives a checkable figure",
           },
@@ -453,23 +776,73 @@ export const lesson12: Lesson = {
             text: "It is frankly shocking that our beloved town hall is being sold off to developers. Generations of families have gathered in that building. Once it's gone, it's gone forever.",
           },
           parts: [
-            { label: "a", prompt: "Identify two pieces of loaded or emotional language.", marks: 2 },
-            { label: "b", prompt: "What does 'beloved' and 'frankly shocking' tell you about the writer's stance?", marks: 1 },
-            { label: "c", prompt: "What information might balance this letter but is missing?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two pieces of loaded or emotional language.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "What does 'beloved' and 'frankly shocking' tell you about the writer's stance?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "What information might balance this letter but is missing?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Emotive persuasion", statement: "Letters to editors use emotional language to sway opinion; missing facts reveal the bias." },
+              {
+                kind: "technique",
+                name: "Emotive persuasion",
+                statement:
+                  "Letters to editors use emotional language to sway opinion; missing facts reveal the bias.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'beloved', 'frankly shocking', 'gone forever' — all carry strong emotion.", marks: 1, markCode: "A" },
-              { part: "a", reasoning: "Criterion A (Analysing): 'Generations of families' adds nostalgia — an emotional rather than factual appeal.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): the writer is firmly opposed — 'shocking' frames the sale as a betrayal, 'beloved' personalises the building.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): missing — the sale price, what the money funds, the developers' plans, and whether the building is actually at risk.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): a balanced view would include the council's reasons and residents who support the sale.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'beloved', 'frankly shocking', 'gone forever' — all carry strong emotion.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'Generations of families' adds nostalgia — an emotional rather than factual appeal.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): the writer is firmly opposed — 'shocking' frames the sale as a betrayal, 'beloved' personalises the building.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): missing — the sale price, what the money funds, the developers' plans, and whether the building is actually at risk.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): a balanced view would include the council's reasons and residents who support the sale.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 'Beloved', 'frankly shocking', 'gone forever', nostalgia appeal. (b) Writer is firmly opposed and personalising the issue. (c) Missing: price, plans, council's reasons, supporters' views.",
+            finalAnswer:
+              "(a) 'Beloved', 'frankly shocking', 'gone forever', nostalgia appeal. (b) Writer is firmly opposed and personalising the issue. (c) Missing: price, plans, council's reasons, supporters' views.",
           },
         },
       ],
@@ -477,7 +850,8 @@ export const lesson12: Lesson = {
     {
       id: "mll3-u1-critical-reading",
       title: "Critical reading: bias and perspective",
-      skill: "Identify bias, perspective and missing information in non-fiction texts.",
+      skill:
+        "Identify bias, perspective and missing information in non-fiction texts.",
       lesson: {
         sections: [
           {
@@ -494,11 +868,17 @@ export const lesson12: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Bias checklist", statement: "Loaded words? One-sided quotes? Omissions? Generalizations? Emotional appeals?" },
+          {
+            name: "Bias checklist",
+            statement:
+              "Loaded words? One-sided quotes? Omissions? Generalizations? Emotional appeals?",
+          },
         ],
         workedExample: {
-          problem: "An article about a new skate park only quotes the mayor praising it. What's missing?",
-          solution: "The skateboarders' and neighbours' perspectives — especially anyone opposed (noise, safety). The article is biased by omission.",
+          problem:
+            "An article about a new skate park only quotes the mayor praising it. What's missing?",
+          solution:
+            "The skateboarders' and neighbours' perspectives — especially anyone opposed (noise, safety). The article is biased by omission.",
         },
       },
       questions: [
@@ -513,18 +893,32 @@ export const lesson12: Lesson = {
               { id: "a", text: "A long paragraph" },
               { id: "b", text: "A type of poem" },
               { id: "c", text: "A mistake in spelling" },
-              { id: "d", text: "A slant or preference that shapes the presentation of information" },
+              {
+                id: "d",
+                text: "A slant or preference that shapes the presentation of information",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Bias", statement: "Bias is a preference that shapes how information is presented." },
+              {
+                kind: "definition",
+                name: "Bias",
+                statement:
+                  "Bias is a preference that shapes how information is presented.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): bias = slant/preference in presentation — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): bias = slant/preference in presentation — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** A slant or preference that shapes the presentation of information",
+            finalAnswer:
+              "**(d)** A slant or preference that shapes the presentation of information",
           },
         },
         {
@@ -540,13 +934,31 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Bias signals", statement: "Generalizations ('everyone agrees') and loaded words ('disaster', 'chaos') reveal bias." },
+              {
+                kind: "technique",
+                name: "Bias signals",
+                statement:
+                  "Generalizations ('everyone agrees') and loaded words ('disaster', 'chaos') reveal bias.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'Everyone agrees' is a generalization — not everyone may actually agree.", evidence: "Everyone agrees", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'disaster', 'traffic chaos', 'only make it worse' are loaded negative words — no positive view presented.", evidence: "disaster ... traffic chaos", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'Everyone agrees' is a generalization — not everyone may actually agree.",
+                evidence: "Everyone agrees",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'disaster', 'traffic chaos', 'only make it worse' are loaded negative words — no positive view presented.",
+                evidence: "disaster ... traffic chaos",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "'Everyone agrees' (generalization) and loaded words 'disaster', 'chaos', 'worse' — one-sided negative presentation.",
+            finalAnswer:
+              "'Everyone agrees' (generalization) and loaded words 'disaster', 'chaos', 'worse' — one-sided negative presentation.",
           },
         },
         {
@@ -562,14 +974,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Persuasive language", statement: "Superlatives, absolutes and emotional language create bias." },
+              {
+                kind: "technique",
+                name: "Persuasive language",
+                statement:
+                  "Superlatives, absolutes and emotional language create bias.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'absolutely stunning', 'clearly the best ever' — superlatives and absolutes leave no room for criticism.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'revolutionary', 'cutting-edge' — buzzwords that sound impressive without specific evidence.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'it's a steal' — emotional/value judgment; no mention of drawbacks or comparisons.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'absolutely stunning', 'clearly the best ever' — superlatives and absolutes leave no room for criticism.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'revolutionary', 'cutting-edge' — buzzwords that sound impressive without specific evidence.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'it's a steal' — emotional/value judgment; no mention of drawbacks or comparisons.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Superlatives ('best ever'), buzzwords ('revolutionary', 'cutting-edge'), emotional appeal ('a steal') — persuasive but biased; no balanced view.",
+            finalAnswer:
+              "Superlatives ('best ever'), buzzwords ('revolutionary', 'cutting-edge'), emotional appeal ('a steal') — persuasive but biased; no balanced view.",
           },
         },
         {
@@ -583,23 +1016,74 @@ export const lesson12: Lesson = {
             text: "Students at Ridgeview School are thrilled with the new lunch menu, which features more fresh fruit and vegetables. 'It's so much better than before,' said Year 9 student Aisha.\n\nHowever, some parents worry about the cost. The school says the changes are funded by a government grant and denies any plans to raise meal prices.",
           },
           parts: [
-            { label: "a", prompt: "Identify which perspective gets more space in this article.", marks: 1 },
-            { label: "b", prompt: "Explain how the writer balances the two perspectives.", marks: 2 },
-            { label: "c", prompt: "What question would you ask to check if the article is fair?", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify which perspective gets more space in this article.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Explain how the writer balances the two perspectives.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "What question would you ask to check if the article is fair?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Perspective and balance", statement: "Fair reporting gives space to multiple views; checking means asking what's missing." },
+              {
+                kind: "technique",
+                name: "Perspective and balance",
+                statement:
+                  "Fair reporting gives space to multiple views; checking means asking what's missing.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): the positive view (students' delight, healthier menu) gets more space — 'thrilled', detailed quote, 'more fresh fruit'.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'However' introduces the opposing view — parents' cost worry and the school's denial.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): the school gets to respond ('funded by grant', 'denies plans to raise prices') — but parents' concerns are less developed.", evidence: "However, some parents worry", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): e.g. 'Are there students or parents who dislike the new menu? What do nutritionists say?' — checking for missing perspectives.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): a critical reader looks for voices not included and verifies claims independently.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): the positive view (students' delight, healthier menu) gets more space — 'thrilled', detailed quote, 'more fresh fruit'.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'However' introduces the opposing view — parents' cost worry and the school's denial.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): the school gets to respond ('funded by grant', 'denies plans to raise prices') — but parents' concerns are less developed.",
+                evidence: "However, some parents worry",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): e.g. 'Are there students or parents who dislike the new menu? What do nutritionists say?' — checking for missing perspectives.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): a critical reader looks for voices not included and verifies claims independently.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Positive/student view gets more space. (b) 'However' balances with parents' concerns and school's response, but opposition is thinner. (c) Ask about missing perspectives and verify claims.",
+            finalAnswer:
+              "(a) Positive/student view gets more space. (b) 'However' balances with parents' concerns and school's response, but opposition is thinner. (c) Ask about missing perspectives and verify claims.",
           },
         },
         {
@@ -610,7 +1094,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Information left out that would change the picture" },
+              {
+                id: "a",
+                text: "Information left out that would change the picture",
+              },
               { id: "b", text: "A very long paragraph" },
               { id: "c", text: "A spelling mistake" },
               { id: "d", text: "A quotation from an expert" },
@@ -619,12 +1106,23 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Omission", statement: "Leaving out information that would change the picture." },
+              {
+                kind: "definition",
+                name: "Omission",
+                statement:
+                  "Leaving out information that would change the picture.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): omission = leaving out information that would change the picture — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): omission = leaving out information that would change the picture — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Information left out that would change the picture",
+            finalAnswer:
+              "**(a)** Information left out that would change the picture",
           },
         },
         {
@@ -644,10 +1142,20 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "One-sided quoting", statement: "Quoting only supporters or only critics reveals bias." },
+              {
+                kind: "technique",
+                name: "One-sided quoting",
+                statement:
+                  "Quoting only supporters or only critics reveals bias.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): one-sided quotes are a classic bias signal — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): one-sided quotes are a classic bias signal — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** It only quotes people who support one side",
           },
@@ -666,7 +1174,10 @@ export const lesson12: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The source is describing a fact" },
-              { id: "b", text: "The source is strongly opposed to the supermarket" },
+              {
+                id: "b",
+                text: "The source is strongly opposed to the supermarket",
+              },
               { id: "c", text: "The source works for the supermarket" },
               { id: "d", text: "The source is neutral" },
             ],
@@ -674,12 +1185,24 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Loaded language", statement: "'Disgrace' and 'destroys' show strong opposition — this is a stakeholder's view, not neutral fact." },
+              {
+                kind: "technique",
+                name: "Loaded language",
+                statement:
+                  "'Disgrace' and 'destroys' show strong opposition — this is a stakeholder's view, not neutral fact.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'disgrace', 'destroys', 'overnight' are loaded — the source is strongly opposed — (b).", evidence: "destroys small businesses overnight", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'disgrace', 'destroys', 'overnight' are loaded — the source is strongly opposed — (b).",
+                evidence: "destroys small businesses overnight",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** The source is strongly opposed to the supermarket",
+            finalAnswer:
+              "**(b)** The source is strongly opposed to the supermarket",
           },
         },
         {
@@ -697,19 +1220,34 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "Because the sentence is too long" },
               { id: "b", text: "Because charities never help anyone" },
-              { id: "c", text: "Because the number is vague and unverifiable, and the charity refused to give figures" },
+              {
+                id: "c",
+                text: "Because the number is vague and unverifiable, and the charity refused to give figures",
+              },
               { id: "d", text: "Because 'thousands' is always false" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Vague claims", statement: "Rounding up to 'thousands' and refusing figures signals unverifiable persuasion." },
+              {
+                kind: "technique",
+                name: "Vague claims",
+                statement:
+                  "Rounding up to 'thousands' and refusing figures signals unverifiable persuasion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'thousands' is unverifiable — it could mean 2,000 or 200,000 — and refusing figures is a red flag — (b).", evidence: "thousands of families", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'thousands' is unverifiable — it could mean 2,000 or 200,000 — and refusing figures is a red flag — (b).",
+                evidence: "thousands of families",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** The number is vague and unverifiable, and the charity refused to give figures",
+            finalAnswer:
+              "**(c)** The number is vague and unverifiable, and the charity refused to give figures",
           },
         },
         {
@@ -725,14 +1263,35 @@ export const lesson12: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Persuasive bias", statement: "Superlatives, absolutes and pressure tactics reveal a biased or promotional review." },
+              {
+                kind: "technique",
+                name: "Persuasive bias",
+                statement:
+                  "Superlatives, absolutes and pressure tactics reveal a biased or promotional review.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'hands-down the best', 'nothing else comes close' — superlatives and absolutes leave no room for comparison or criticism.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): 'you're simply missing out' pressures the reader — an emotional appeal rather than evidence.", marks: 1, markCode: "A" },
-              { reasoning: "Criterion A (Analysing): there are no drawbacks, comparisons or criteria — the review tells you what to feel, not how it was judged; it reads as promotion, not evaluation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'hands-down the best', 'nothing else comes close' — superlatives and absolutes leave no room for comparison or criticism.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'you're simply missing out' pressures the reader — an emotional appeal rather than evidence.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "Criterion A (Analysing): there are no drawbacks, comparisons or criteria — the review tells you what to feel, not how it was judged; it reads as promotion, not evaluation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Superlatives ('best on the market'), absolutes ('nothing comes close'), pressure ('you're missing out'), and zero evidence — a biased/promotional review.",
+            finalAnswer:
+              "Superlatives ('best on the market'), absolutes ('nothing comes close'), pressure ('you're missing out'), and zero evidence — a biased/promotional review.",
           },
         },
         {
@@ -746,23 +1305,72 @@ export const lesson12: Lesson = {
             text: "Developer Greenfield Estates has proposed 400 new homes on the former Green Meadows site. The company says the development will bring 'much-needed' housing and 'hundreds of jobs'.\n\nLocal residents, however, have launched a petition citing loss of green space and increased traffic. 'We support growth, but not at any cost,' said petition organiser Maria Chen.",
           },
           parts: [
-            { label: "a", prompt: "Identify which voices are given space in this article.", marks: 1 },
-            { label: "b", prompt: "Explain how the writer balances the developer's and residents' views.", marks: 2 },
-            { label: "c", prompt: "What perspective is still missing from this article?", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify which voices are given space in this article.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain how the writer balances the developer's and residents' views.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What perspective is still missing from this article?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Multiple perspectives", statement: "Fair reporting includes competing voices; missing voices reveal the limits of balance." },
+              {
+                kind: "technique",
+                name: "Multiple perspectives",
+                statement:
+                  "Fair reporting includes competing voices; missing voices reveal the limits of balance.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): the developer (Greenfield) and residents (petition organiser Maria Chen) are quoted — two sides represented.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): 'however' pivots from the developer's claims to residents' opposition — the writer gives each side a voice.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): residents' view is softened by 'We support growth, but not at any cost' — showing nuance rather than pure opposition.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): missing — the council's position, environmental experts' views, and future residents who might benefit.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): also missing is evidence for claims like 'much-needed' and 'hundreds of jobs' — figures would test both sides.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): the developer (Greenfield) and residents (petition organiser Maria Chen) are quoted — two sides represented.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): 'however' pivots from the developer's claims to residents' opposition — the writer gives each side a voice.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): residents' view is softened by 'We support growth, but not at any cost' — showing nuance rather than pure opposition.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): missing — the council's position, environmental experts' views, and future residents who might benefit.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): also missing is evidence for claims like 'much-needed' and 'hundreds of jobs' — figures would test both sides.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Developer and residents quoted. (b) 'However' pivots; residents' quote shows nuance. (c) Missing: council, experts, beneficiaries, and evidence for both sides' claims.",
+            finalAnswer:
+              "(a) Developer and residents quoted. (b) 'However' pivots; residents' quote shows nuance. (c) Missing: council, experts, beneficiaries, and evidence for both sides' claims.",
           },
         },
         {
@@ -777,16 +1385,24 @@ export const lesson12: Lesson = {
           stem: "How many of these two leads contain loaded or emotional language? Enter a number.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "a", answer: 1 },
-            ],
+            parts: [{ label: "a", answer: 1 }],
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Loaded language", statement: "'Shocked', 'imposed' and 'controversial' are emotional; Lead A is neutral." },
+              {
+                kind: "technique",
+                name: "Loaded language",
+                statement:
+                  "'Shocked', 'imposed' and 'controversial' are emotional; Lead A is neutral.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): only Lead B is loaded — 1 lead.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): only Lead B is loaded — 1 lead.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "1",
           },
@@ -799,7 +1415,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "The rating contradicts the lukewarm description — something may be influencing the score" },
+              {
+                id: "a",
+                text: "The rating contradicts the lukewarm description — something may be influencing the score",
+              },
               { id: "b", text: "Five stars is always correct" },
               { id: "c", text: "The review is too short to judge" },
               { id: "d", text: "The reviewer is very honest" },
@@ -808,12 +1427,23 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Internal consistency", statement: "When language and ratings contradict, the review's reliability is questionable." },
+              {
+                kind: "technique",
+                name: "Internal consistency",
+                statement:
+                  "When language and ratings contradict, the review's reliability is questionable.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): 'okay, I guess' contradicts five stars — possible bias, sponsorship or error — (b).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): 'okay, I guess' contradicts five stars — possible bias, sponsorship or error — (b).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** The rating contradicts the lukewarm description — something may be influencing the score",
+            finalAnswer:
+              "**(a)** The rating contradicts the lukewarm description — something may be influencing the score",
           },
         },
         {
@@ -827,8 +1457,18 @@ export const lesson12: Lesson = {
           },
           stem: "Answer both parts with numbers only.",
           parts: [
-            { label: "a", prompt: "What fraction of residents does the survey claim support the plan?", marks: 1 },
-            { label: "b", prompt: "How many residents were actually surveyed, according to the text?", marks: 1 },
+            {
+              label: "a",
+              prompt:
+                "What fraction of residents does the survey claim support the plan?",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "How many residents were actually surveyed, according to the text?",
+              marks: 1,
+            },
           ],
           response: {
             type: "numeric",
@@ -839,13 +1479,30 @@ export const lesson12: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Sourcing and sample size", statement: "A survey by the interested party with no sample size given is hard to trust." },
+              {
+                kind: "technique",
+                name: "Sourcing and sample size",
+                statement:
+                  "A survey by the interested party with no sample size given is hard to trust.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 8 out of 10 = 0.8 or 80%.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): the text gives no number surveyed — answer 0 (none stated).", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "Criterion A (Analysing): 8 out of 10 = 0.8 or 80%.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): the text gives no number surveyed — answer 0 (none stated).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 0.8 (b) 0 — no sample size is given, a critical reader would ask",
+            finalAnswer:
+              "(a) 0.8 (b) 0 — no sample size is given, a critical reader would ask",
           },
         },
         {
@@ -859,18 +1516,32 @@ export const lesson12: Lesson = {
               { id: "a", text: "It is biased because it uses formal language" },
               { id: "b", text: "It is not biased at all" },
               { id: "c", text: "It is biased because it is too short" },
-              { id: "d", text: "It is biased by omission — critics' perspectives are missing" },
+              {
+                id: "d",
+                text: "It is biased by omission — critics' perspectives are missing",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Bias by omission", statement: "Quoting only supporters while omitting critics creates a one-sided picture." },
+              {
+                kind: "technique",
+                name: "Bias by omission",
+                statement:
+                  "Quoting only supporters while omitting critics creates a one-sided picture.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): only the minister is quoted — critics omitted — bias by omission — (a).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): only the minister is quoted — critics omitted — bias by omission — (a).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** It is biased by omission — critics' perspectives are missing",
+            finalAnswer:
+              "**(d)** It is biased by omission — critics' perspectives are missing",
           },
         },
         {
@@ -883,19 +1554,33 @@ export const lesson12: Lesson = {
             choices: [
               { id: "a", text: "Both are equally credible" },
               { id: "b", text: "Review B — praise is always better" },
-              { id: "c", text: "Review A — balanced evaluation seems more trustworthy" },
+              {
+                id: "c",
+                text: "Review A — balanced evaluation seems more trustworthy",
+              },
               { id: "d", text: "Neither is credible" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Credibility through balance", statement: "Reviews that weigh strengths and weaknesses with evidence seem more trustworthy than pure praise." },
+              {
+                kind: "technique",
+                name: "Credibility through balance",
+                statement:
+                  "Reviews that weigh strengths and weaknesses with evidence seem more trustworthy than pure praise.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion A (Analysing): Review A balances praise and criticism — genuine evaluation; Review B is pure promotion — (a).", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Criterion A (Analysing): Review A balances praise and criticism — genuine evaluation; Review B is pure promotion — (a).",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Review A — balanced evaluation seems more trustworthy",
+            finalAnswer:
+              "**(c)** Review A — balanced evaluation seems more trustworthy",
           },
         },
         {
@@ -909,23 +1594,74 @@ export const lesson12: Lesson = {
             text: "Ridgeview School's exam results have 'soared' this year, with pass rates up by 12%. Head teacher Dr Lane credited the new tutoring program, calling it 'transformative'.\n\nHowever, critics note the improvement coincides with a smaller, more selective cohort — and that the tutoring program cost $50,000, funded by a parent donation drive.",
           },
           parts: [
-            { label: "a", prompt: "Identify one loaded word or phrase and explain its effect.", marks: 1 },
-            { label: "b", prompt: "What alternative explanation for the rise do the critics offer?", marks: 1 },
-            { label: "c", prompt: "Evaluate whether the article presents a balanced picture of the results.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Identify one loaded word or phrase and explain its effect.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "What alternative explanation for the rise do the critics offer?",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate whether the article presents a balanced picture of the results.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Balance and alternative explanations", statement: "Fair analysis considers competing explanations for the same result." },
+              {
+                kind: "technique",
+                name: "Balance and alternative explanations",
+                statement:
+                  "Fair analysis considers competing explanations for the same result.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion A (Analysing): 'soared' and 'transformative' are loaded — they celebrate the result before evidence is weighed.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Criterion A (Analysing): critics suggest the rise may be due to a smaller, more selective cohort — not the tutoring program.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): the article gives both the school's claim and critics' counter — better than one-sided reporting.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): but the positive framing ('soared', 'transformative') gets more space and emotional language than the skeptical view.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Criterion A (Analysing): a fully balanced article would investigate whether the cohort explanation holds and who funded what — it gestures at balance without resolving it.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion A (Analysing): 'soared' and 'transformative' are loaded — they celebrate the result before evidence is weighed.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion A (Analysing): critics suggest the rise may be due to a smaller, more selective cohort — not the tutoring program.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): the article gives both the school's claim and critics' counter — better than one-sided reporting.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): but the positive framing ('soared', 'transformative') gets more space and emotional language than the skeptical view.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion A (Analysing): a fully balanced article would investigate whether the cohort explanation holds and who funded what — it gestures at balance without resolving it.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) 'Soared'/'transformative' — celebratory loading. (b) Smaller, more selective cohort may explain the rise. (c) Partially balanced — both sides appear, but positive framing dominates and the key question is left open.",
+            finalAnswer:
+              "(a) 'Soared'/'transformative' — celebratory loading. (b) Smaller, more selective cohort may explain the rise. (c) Partially balanced — both sides appear, but positive framing dominates and the key question is left open.",
           },
         },
       ],

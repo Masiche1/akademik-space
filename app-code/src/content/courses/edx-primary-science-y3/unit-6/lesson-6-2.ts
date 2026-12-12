@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, processFigure } from "../figures.ts";
 
 export const lesson62: Lesson = {
   id: "edps3-u6-lesson-6-2",
@@ -36,10 +37,12 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore plant reproduction and life cycles as part of plants, light and sound. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: processFigure([{"title":"In this lesson you will explore pla…","icon":"arrow-right"},{"title":"You will learn the key ideas, see w…","icon":"flask"}], { caption: "What you will learn" }),
           },
           {
             heading: "How to succeed",
             body: "Read each question carefully. For maths, show your working and give exact answers. For English, write in full sentences with accurate punctuation. For science and other subjects, use key vocabulary and explain your ideas clearly.",
+            figure: processFigure([{"title":"Read each question carefully.","icon":"arrow-right"},{"title":"For maths, show your working and gi…","icon":"flask"},{"title":"For English, write in full sentence…","icon":"check-circle"},{"title":"For science and other subjects, use…","icon":"book-open"}], { caption: "How to succeed" }),
           },
         ],
         keyFormulas: [
@@ -213,10 +216,12 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore plant reproduction and life cycles as part of plants, light and sound. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: processFigure([{"title":"In this lesson you will explore pla…","icon":"arrow-right"},{"title":"You will learn the key ideas, see w…","icon":"flask"}], { caption: "What you will learn" }),
           },
           {
             heading: "How to succeed",
             body: "Read each question carefully. For maths, show your working and give exact answers. For English, write in full sentences with accurate punctuation. For science and other subjects, use key vocabulary and explain your ideas clearly.",
+            figure: processFigure([{"title":"Read each question carefully.","icon":"arrow-right"},{"title":"For maths, show your working and gi…","icon":"flask"},{"title":"For English, write in full sentence…","icon":"check-circle"},{"title":"For science and other subjects, use…","icon":"book-open"}], { caption: "How to succeed" }),
           },
         ],
         keyFormulas: [
@@ -383,6 +388,42 @@ export const lesson62: Lesson = {
               { reasoning: "One variable only.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** Only the independent variable",
+          },
+        },
+        {
+          id: "edx-primary-science-y3-lesson-6-2-q-q1",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Plant Reproduction and Life Cycles — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

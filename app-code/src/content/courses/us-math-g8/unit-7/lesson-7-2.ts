@@ -63,6 +63,27 @@ export const lesson72: Lesson = {
         workedExample: {
           problem: "Interpret a scatter plot showing height vs weight.",
           solution: "Positive correlation: taller people tend to weigh more.",
+          figure: {
+            kind: "graph",
+            x: [55, 75],
+            y: [100, 165],
+            series: [
+              {
+                kind: "points",
+                label: "Height vs weight",
+                points: [
+                  [58, 108],
+                  [60, 115],
+                  [62, 120],
+                  [64, 128],
+                  [66, 135],
+                  [68, 142],
+                  [70, 150],
+                ],
+              },
+            ],
+            caption: "Points rise from left to right: positive correlation.",
+          },
         },
       },
       questions: [
@@ -245,6 +266,122 @@ export const lesson72: Lesson = {
             commonErrors: ["Assuming correlation implies causation."],
           },
         },
+        {
+          id: "m8-u7-scatter-plots-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The scatter plot shows the relationship between two variables. What type of correlation does it show?",
+          figure: {
+            kind: "graph",
+            x: [0, 6],
+            y: [0, 10],
+            series: [
+              {
+                kind: "points",
+                label: "Data",
+                points: [
+                  [1, 9],
+                  [2, 7],
+                  [3, 5],
+                  [4, 3],
+                  [5, 1],
+                ],
+              },
+            ],
+            caption: "Points fall from left to right.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Positive" },
+              { id: "b", text: "Negative" },
+              { id: "c", text: "None" },
+              { id: "d", text: "Cannot determine" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Negative correlation",
+                statement: "One variable increases while the other decreases.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "As $x$ increases, $y$ decreases — the points slope downward.",
+                evidence: "negative",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Negative",
+            commonErrors: ["Reading the direction backwards."],
+          },
+        },
+        {
+          id: "m8-u7-scatter-plots-q6",
+          difficulty: "challenge",
+          totalMarks: 2,
+          stem: "The scatter plot shows five data points that follow a clear upward trend, except for one point. Which point is the outlier?",
+          figure: {
+            kind: "graph",
+            x: [0, 7],
+            y: [0, 15],
+            series: [
+              {
+                kind: "points",
+                label: "Data",
+                points: [
+                  [1, 2],
+                  [2, 4],
+                  [3, 6],
+                  [4, 8],
+                  [5, 13],
+                ],
+              },
+            ],
+            caption: "Four points follow $y = 2x$; one does not.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$(1, 2)$" },
+              { id: "b", text: "$(2, 4)$" },
+              { id: "c", text: "$(4, 8)$" },
+              { id: "d", text: "$(5, 13)$" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Outlier",
+                statement: "A point that does not follow the general pattern.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The trend suggests $y = 2x$, so at $x = 5$ expect $y = 10$; $(5, 13)$ is far above the pattern.",
+                evidence: "(5,13)",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the outlier.",
+                evidence: "(5,13)",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** $(5, 13)$",
+            commonErrors: ["Choosing a point on the trend instead of off it."],
+          },
+        },
       ],
     },
     {
@@ -274,6 +411,31 @@ export const lesson72: Lesson = {
         workedExample: {
           problem: "A line of best fit is $y = 2x + 10$. Predict y when x = 5.",
           solution: "$y = 2(5) + 10 = 20$.",
+          figure: {
+            kind: "graph",
+            x: [0, 8],
+            y: [0, 30],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 10 },
+                label: "$y=2x+10$",
+              },
+              {
+                kind: "points",
+                label: "Data",
+                points: [
+                  [1, 12],
+                  [2, 14],
+                  [3, 15],
+                  [4, 17],
+                  [5, 19],
+                  [6, 22],
+                ],
+              },
+            ],
+            caption: "The line passes near all the data points.",
+          },
         },
       },
       questions: [
@@ -453,6 +615,139 @@ export const lesson72: Lesson = {
             commonErrors: ["In (d), same as intercept."],
           },
         },
+        {
+          id: "m8-u7-lines-best-fit-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows a scatter plot with its line of best fit. Use the line to predict the value of $y$ when $x = 4$.",
+          figure: {
+            kind: "graph",
+            x: [0, 8],
+            y: [0, 30],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 10 },
+                label: "$y=2x+10$",
+              },
+              {
+                kind: "points",
+                label: "Data",
+                points: [
+                  [1, 12],
+                  [2, 14],
+                  [3, 16],
+                  [5, 20],
+                  [6, 22],
+                  [7, 24],
+                ],
+              },
+            ],
+            caption: "Line of best fit: $y = 2x + 10$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$y$", answer: 18 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Using best fit",
+                statement: "Substitute into the line equation.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$y = 2(4) + 10 = 18$.",
+                working: "2(4) + 10 = 18",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the prediction.",
+                working: "18",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$y = 18$",
+            commonErrors: ["Using a nearby data point instead of the line."],
+          },
+        },
+        {
+          id: "m8-u7-lines-best-fit-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The graph shows hours of study ($x$) versus test score ($y$) with line of best fit $y = 5x + 60$. According to the graph, what does the slope represent?",
+          figure: {
+            kind: "graph",
+            x: [0, 8],
+            y: [40, 110],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 5, b: 60 },
+                label: "$y=5x+60$",
+              },
+              {
+                kind: "points",
+                label: "Scores",
+                points: [
+                  [1, 66],
+                  [2, 70],
+                  [3, 74],
+                  [4, 78],
+                  [5, 84],
+                  [6, 90],
+                ],
+              },
+            ],
+            caption: "Score rises by about $5$ points per hour of study.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "The score increase per hour of study" },
+              { id: "b", text: "The score when study time is zero" },
+              { id: "c", text: "The total number of hours studied" },
+              { id: "d", text: "The highest possible score" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Slope",
+                statement: "Rate of change in the relationship.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Slope $5$ means the predicted score increases by $5$ points for each additional hour of study; the intercept $60$ is the predicted score at $x = 0$.",
+                evidence: "score increase per hour",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Distinguish slope from intercept.",
+                evidence: "rate",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State interpretation.",
+                evidence: "score increase per hour",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** The score increase per hour of study",
+            commonErrors: ["Confusing slope with the y-intercept."],
+          },
+        },
       ],
     },
     {
@@ -491,6 +786,35 @@ export const lesson72: Lesson = {
             "A scatter plot shows positive correlation between study time and grades. Does this prove studying causes higher grades?",
           solution:
             "No — correlation doesn't prove causation; other factors may be involved.",
+          figure: {
+            kind: "graph",
+            x: [0, 40],
+            y: [0, 100],
+            series: [
+              {
+                kind: "points",
+                label: "Ice cream sales",
+                points: [
+                  [10, 20],
+                  [20, 45],
+                  [30, 70],
+                  [40, 90],
+                ],
+              },
+              {
+                kind: "points",
+                label: "Drowning incidents",
+                points: [
+                  [10, 5],
+                  [20, 15],
+                  [30, 25],
+                  [40, 35],
+                ],
+              },
+            ],
+            caption:
+              "Both rise with temperature — correlated, but neither causes the other.",
+          },
         },
       },
       questions: [
@@ -689,6 +1013,128 @@ export const lesson72: Lesson = {
             finalAnswer:
               "(a) Possibly causal (b) Predict within range (c) Trend may not continue (d) Temperature example",
             commonErrors: ["Assuming correlation proves causation."],
+          },
+        },
+        {
+          id: "m8-u7-scatter-applications-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table compares three variable pairs. According to the table, which pair shows a correlation that is NOT causal?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Variable pairs",
+                columns: ["Pair", "Correlated?", "Causal?"],
+                rows: [
+                  ["Ice cream sales / drowning", "Yes", "No (confounded)"],
+                  ["Exercise time / fitness", "Yes", "Yes"],
+                  ["Shoe size / test scores", "No", "No"],
+                ],
+              },
+            ],
+            caption: "Correlation does not always mean causation.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Ice cream sales / drowning" },
+              { id: "b", text: "Exercise time / fitness" },
+              { id: "c", text: "Shoe size / test scores" },
+              { id: "d", text: "None of them" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Correlation vs causation",
+                statement: "A correlation may be explained by a confounding variable.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Only the first row is correlated but not causal; temperature confounds it.",
+                evidence: "ice cream / drowning",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the pair.",
+                evidence: "ice cream / drowning",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(a)** Ice cream sales / drowning",
+            commonErrors: ["Picking a pair with no correlation at all."],
+          },
+        },
+        {
+          id: "m8-u7-scatter-applications-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The graph shows data for $x$ from $10$ to $50$ with line of best fit $y = 1.5x + 20$. Enter the predicted value of $y$ when $x = 30$, and state whether this prediction is interpolation or extrapolation.",
+          figure: {
+            kind: "graph",
+            x: [0, 60],
+            y: [0, 110],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1.5, b: 20 },
+                label: "$y=1.5x+20$",
+              },
+              {
+                kind: "points",
+                label: "Data",
+                points: [
+                  [10, 35],
+                  [20, 50],
+                  [40, 80],
+                  [50, 95],
+                ],
+              },
+            ],
+            caption: "Data range is $x = 10$ to $50$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Predicted $y$", answer: 65 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Interpolation",
+                statement: "Predicting within the observed data range.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$y = 1.5(30) + 20 = 45 + 20 = 65$.",
+                working: "1.5(30) + 20 = 65",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$x = 30$ lies inside the data range $10$ to $50$, so this is interpolation.",
+                working: "10 < 30 < 50",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the prediction.",
+                working: "65",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$y = 65$; interpolation",
+            commonErrors: ["Calling it extrapolation because $30$ is not a data point."],
           },
         },
       ],

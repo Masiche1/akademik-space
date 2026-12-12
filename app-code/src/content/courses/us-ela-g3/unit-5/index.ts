@@ -9,6 +9,7 @@ export const unit5: Unit = {
   id: "ela3-u5",
   code: "5",
   title: "Writing: Narrative Pieces",
-  description: "Write narratives with beginning, middle and end about real or imagined events.",
+  description:
+    "Write narratives with beginning, middle and end about real or imagined events.",
   lessons: [lesson51, lesson52, lesson53, lesson54, lesson55],
 };

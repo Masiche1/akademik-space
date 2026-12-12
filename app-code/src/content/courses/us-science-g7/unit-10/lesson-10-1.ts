@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, cycleFigure, dataGraph, plantFigure, processFigure } from "../figures.ts";
 
 export const lesson101: Lesson = {
   id: "s7-u10-lesson-10-1",
@@ -56,10 +57,12 @@ export const lesson101: Lesson = {
           {
             heading: "Types of resource use",
             body: "Humans use Earth's resources for:\n\n- **Energy**: fossil fuels (coal, oil, gas), solar, wind, hydroelectric, nuclear.\n- **Materials**: metals (construction), wood (building), plastics (from oil).\n- **Food**: agriculture, fishing, livestock.\n- **Water**: drinking, irrigation, industry.\n\nEach use has environmental impacts that must be managed.",
+            figure: acctTable(["Key point"], [["Energy: fossil fuels (coal, oil, gas), solar, wind, hydroelectric, nuclear."],["Materials: metals (construction), wood (building), plastics (from oil)."],["Food: agriculture, fishing, livestock."],["Water: drinking, irrigation, industry."]], { caption: "Types of resource use" }),
           },
           {
             heading: "Extraction methods",
             body: "- **Mining**: extracting minerals and metals from underground or surface deposits.\n- **Drilling**: extracting oil and natural gas.\n- **Logging**: cutting trees for timber.\n- **Fishing**: harvesting fish and other aquatic organisms.\n- **Agriculture**: growing crops and raising livestock.",
+            figure: processFigure([{"title":"Mining: extracting minerals and met…","icon":"arrow-right"},{"title":"Drilling: extracting oil and natura…","icon":"flask"},{"title":"Logging: cutting trees for timber.","icon":"check-circle"},{"title":"Fishing: harvesting fish and other…","icon":"book-open"},{"title":"Agriculture: growing crops and rais…","icon":"leaf"}], { caption: "Extraction methods" }),
           },
         ],
         keyFormulas: [
@@ -80,6 +83,7 @@ export const lesson101: Lesson = {
           problem: "How does mining affect the environment?",
           solution:
             "Mining can cause habitat destruction, water pollution, soil erosion, and landscape changes.",
+          figure: acctTable(["Key point"], [["Mining can cause habitat destruction, water pollution, soil erosion, and landsc…"]], { caption: "How does mining affect the environment?" }),
         },
       },
       questions: [
@@ -280,10 +284,12 @@ export const lesson101: Lesson = {
           {
             heading: "Sustainable vs unsustainable",
             body: "**Sustainable** resource use meets present needs without compromising future generations. **Unsustainable** use depletes resources faster than they can be replenished.\n\n- **Sustainable**: renewable energy, managed forestry, sustainable fishing.\n- **Unsustainable**: overfishing, deforestation, fossil fuel dependence.",
+            figure: acctTable(["Key point"], [["Sustainable: renewable energy, managed forestry, sustainable fishing."],["Unsustainable: overfishing, deforestation, fossil fuel dependence."]], { caption: "Sustainable vs unsustainable" }),
           },
           {
             heading: "Alternatives and solutions",
             body: "- **Energy**: solar, wind, geothermal instead of fossil fuels.\n- **Materials**: recycling, sustainable forestry, alternatives to plastics.\n- **Food**: sustainable agriculture, aquaculture, reduced food waste.\n- **Water**: conservation, recycling, pollution prevention.",
+            figure: acctTable(["Key point"], [["Energy: solar, wind, geothermal instead of fossil fuels."],["Materials: recycling, sustainable forestry, alternatives to plastics."],["Food: sustainable agriculture, aquaculture, reduced food waste."],["Water: conservation, recycling, pollution prevention."]], { caption: "Alternatives and solutions" }),
           },
         ],
         keyFormulas: [
@@ -304,6 +310,7 @@ export const lesson101: Lesson = {
           problem: "Is using solar energy sustainable? Why?",
           solution:
             "Yes — solar energy is renewable and doesn't deplete; it's sustainable if managed properly.",
+          figure: acctTable(["Key point"], [["Yes — solar energy is renewable and doesn't deplete; it's sustainable if manage…"]], { caption: "Is using solar energy sustainable? Why?" }),
         },
       },
       questions: [
@@ -500,10 +507,12 @@ export const lesson101: Lesson = {
           {
             heading: "Engineering for sustainability",
             body: "Engineers design solutions to environmental problems:\n\n- **Clean energy**: solar panels, wind turbines, geothermal systems.\n- **Water treatment**: filtration, desalination, recycling.\n- **Waste management**: recycling, composting, waste-to-energy.\n- **Sustainable buildings**: green roofs, energy-efficient design.\n- **Transportation**: electric vehicles, public transit, cycling infrastructure.",
+            figure: acctTable(["Key point"], [["Clean energy: solar panels, wind turbines, geothermal systems."],["Water treatment: filtration, desalination, recycling."],["Waste management: recycling, composting, waste-to-energy."],["Sustainable buildings: green roofs, energy-efficient design."]], { caption: "Engineering for sustainability" }),
           },
           {
             heading: "Design process",
             body: "Engineering solutions follow a design process:\n\n1. **Identify the problem** (e.g., air pollution).\n2. **Research** existing solutions and constraints.\n3. **Design** possible solutions.\n4. **Test** and evaluate.\n5. **Implement** the best solution.",
+            figure: processFigure([{"title":"Identify the problem (e.g., air pol…","icon":"arrow-right"},{"title":"Research existing solutions and con…","icon":"flask"},{"title":"Design possible solutions.","icon":"check-circle"},{"title":"Test and evaluate.","icon":"book-open"},{"title":"Implement the best solution.","icon":"leaf"}], { caption: "Design process" }),
           },
         ],
         keyFormulas: [
@@ -526,6 +535,7 @@ export const lesson101: Lesson = {
           problem: "How could engineering reduce plastic pollution?",
           solution:
             "Biodegradable plastics, better recycling systems, waste-to-energy, reduced packaging.",
+          figure: acctTable(["Key point"], [["Biodegradable plastics, better recycling systems, waste-to-energy, reduced pack…"]], { caption: "How could engineering reduce plastic pollution?" }),
         },
       },
       questions: [
@@ -705,10 +715,12 @@ export const lesson101: Lesson = {
           {
             heading: "Connecting the strands",
             body: "Grade 7 science integrates four strands:\n\n- **Life Science**: cells, body systems, ecosystems, matter cycling.\n- **Physical Science**: atoms, matter, mixtures, states of matter.\n- **Earth Science**: rocks, plate tectonics, water cycle, climate.\n- **Earth & Human Activity**: resources, sustainability, engineering solutions.",
+            figure: cycleFigure([{"title":"Evaporation"},{"title":"Condensation"},{"title":"Precipitation"},{"title":"Collection"}], { caption: "Connecting the strands" }),
           },
           {
             heading: "Science practices",
             body: "Throughout the year, you've practiced:\n\n- **Developing and using models** to explain phenomena.\n- **Planning and carrying out investigations** to answer questions.\n- **Analyzing and interpreting data** to draw conclusions.\n- **Constructing explanations** using evidence and reasoning.",
+            figure: processFigure([{"title":"Developing and using models to expl…","icon":"arrow-right"},{"title":"Planning and carrying out investiga…","icon":"flask"},{"title":"Analyzing and interpreting data to…","icon":"check-circle"},{"title":"Constructing explanations using evi…","icon":"book-open"}], { caption: "Science practices" }),
           },
         ],
         keyFormulas: [
@@ -729,6 +741,7 @@ export const lesson101: Lesson = {
           problem: "How do climate change and ecosystems connect?",
           solution:
             "Climate change affects ecosystems through temperature changes, habitat loss, and species migration — connecting Earth science and life science.",
+          figure: plantFigure({ caption: "How do climate change and ecosystems connect?" }),
         },
       },
       questions: [
@@ -917,6 +930,42 @@ export const lesson101: Lesson = {
             finalAnswer:
               "(a) All strands (b) Emissions, waste (c) Solar, recycling (d) Measure pollution/resources.",
             commonErrors: ["Using only one strand."],
+          },
+        },
+        {
+          id: "s7-u10-review-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Earth's Resources and Human Use — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

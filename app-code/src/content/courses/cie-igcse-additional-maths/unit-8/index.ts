@@ -5,6 +5,7 @@ export const unit8: Unit = {
   id: "ciam-u8",
   code: "8",
   title: "Simultaneous Equations",
-  description: "Solving simultaneous equations algebraically and graphically, including linear-quadratic systems.",
+  description:
+    "Solving simultaneous equations algebraically and graphically, including linear-quadratic systems.",
   lessons: [lesson81],
 };

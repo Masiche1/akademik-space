@@ -292,7 +292,10 @@ export const lesson42: Lesson = {
               { id: "a", text: "children imitate prejudiced parents" },
               { id: "b", text: "groups always cooperate" },
               { id: "c", text: "prejudice is genetically inherited" },
-              { id: "d", text: "frustrated or threatened people blame an out-group for their problems" },
+              {
+                id: "d",
+                text: "frustrated or threatened people blame an out-group for their problems",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -311,8 +314,7 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Frustrated people blame an out-group",
+            finalAnswer: "**(d)** Frustrated people blame an out-group",
             commonErrors: ["Confusing with realistic conflict."],
           },
         },
@@ -360,7 +362,10 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "genes directly code prejudice" },
               { id: "b", text: "groups are forced to compete" },
-              { id: "c", text: "children observe and imitate prejudiced attitudes from family or media" },
+              {
+                id: "c",
+                text: "children observe and imitate prejudiced attitudes from family or media",
+              },
               { id: "d", text: "authorities order discrimination" },
             ],
             correctChoiceId: "c",
@@ -380,8 +385,7 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(c)** Observing and imitating prejudiced models",
+            finalAnswer: "**(c)** Observing and imitating prejudiced models",
             commonErrors: ["Confusing with scapegoat theory."],
           },
         },
@@ -396,7 +400,10 @@ export const lesson42: Lesson = {
               { id: "a", text: "received harsher punishment" },
               { id: "b", text: "competed in more tournaments" },
               { id: "c", text: "were kept completely separate" },
-              { id: "d", text: "worked together on superordinate goals requiring cooperation" },
+              {
+                id: "d",
+                text: "worked together on superordinate goals requiring cooperation",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -420,8 +427,7 @@ export const lesson42: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(d)** Worked together on superordinate goals",
+            finalAnswer: "**(d)** Worked together on superordinate goals",
             commonErrors: ["Saying competition reduced hostility."],
           },
         },
@@ -566,12 +572,14 @@ export const lesson42: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Prejudice=negative attitude; stereotype=overgeneralised belief.",
+                reasoning:
+                  "Prejudice=negative attitude; stereotype=overgeneralised belief.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Discrimination=unfair behaviour based on prejudice.",
+                reasoning:
+                  "Discrimination=unfair behaviour based on prejudice.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -602,7 +610,8 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Competition creates hostility/out-group derogation.",
+                reasoning:
+                  "Competition creates hostility/out-group derogation.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -630,9 +639,17 @@ export const lesson42: Lesson = {
           parts: [
             { label: "a", prompt: "Define prejudice.", marks: 1 },
             { label: "b", prompt: "Two causes of prejudice?", marks: 2 },
-            { label: "c", prompt: "What was the Robbers Cave study?", marks: 2 },
+            {
+              label: "c",
+              prompt: "What was the Robbers Cave study?",
+              marks: 2,
+            },
             { label: "d", prompt: "What is the contact hypothesis?", marks: 2 },
-            { label: "e", prompt: "One way prejudice can be measured?", marks: 2 },
+            {
+              label: "e",
+              prompt: "One way prejudice can be measured?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -652,7 +669,8 @@ export const lesson42: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Any two: scapegoat, realistic conflict, social learning, social identity.",
+                reasoning:
+                  "Any two: scapegoat, realistic conflict, social learning, social identity.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -918,7 +936,10 @@ export const lesson42: Lesson = {
               { id: "a", text: "Group size has no effect" },
               { id: "b", text: "Conformity decreases with size" },
               { id: "c", text: "Conformity always increases with size" },
-              { id: "d", text: "Conformity increases up to about 3-4 members then plateaus" },
+              {
+                id: "d",
+                text: "Conformity increases up to about 3-4 members then plateaus",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -937,8 +958,7 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Increases then plateaus at ~3-4",
+            finalAnswer: "**(d)** Increases then plateaus at ~3-4",
             commonErrors: ["Saying it keeps rising forever."],
           },
         },
@@ -953,7 +973,10 @@ export const lesson42: Lesson = {
               { id: "a", text: "Unanimity has no effect" },
               { id: "b", text: "Unanimity reduces conformity" },
               { id: "c", text: "Disagreement increases conformity" },
-              { id: "d", text: "A unanimous group produces more conformity; one dissenter reduces it dramatically" },
+              {
+                id: "d",
+                text: "A unanimous group produces more conformity; one dissenter reduces it dramatically",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -972,8 +995,7 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Unanimity increases; dissenter reduces",
+            finalAnswer: "**(d)** Unanimity increases; dissenter reduces",
             commonErrors: ["Ignoring the dissenter effect."],
           },
         },
@@ -988,7 +1010,10 @@ export const lesson42: Lesson = {
               { id: "a", text: "Difficulty has no effect" },
               { id: "b", text: "Conformity only happens on easy tasks" },
               { id: "c", text: "Easy tasks produce more conformity" },
-              { id: "d", text: "Ambiguous/difficult tasks produce more conformity; clear tasks less" },
+              {
+                id: "d",
+                text: "Ambiguous/difficult tasks produce more conformity; clear tasks less",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1007,8 +1032,7 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Ambiguous tasks → more conformity",
+            finalAnswer: "**(d)** Ambiguous tasks → more conformity",
             commonErrors: ["Reversing the effect."],
           },
         },
@@ -1023,7 +1047,10 @@ export const lesson42: Lesson = {
               { id: "a", text: "The participant questioning authority" },
               { id: "b", text: "The setting being a run-down office" },
               { id: "c", text: "The learner being far away and unseen" },
-              { id: "d", text: "The authority figure being physically present and wearing a uniform" },
+              {
+                id: "d",
+                text: "The authority figure being physically present and wearing a uniform",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1042,8 +1069,7 @@ export const lesson42: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer:
-              "**(d)** Authority present + uniform",
+            finalAnswer: "**(d)** Authority present + uniform",
             commonErrors: ["Choosing factors that reduce obedience."],
           },
         },
@@ -1055,7 +1081,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It breaks the group's unanimity, giving social support to dissent" },
+              {
+                id: "a",
+                text: "It breaks the group's unanimity, giving social support to dissent",
+              },
               { id: "b", text: "It increases group size" },
               { id: "c", text: "It removes all social pressure" },
               { id: "d", text: "It makes the task harder" },
@@ -1082,8 +1111,7 @@ export const lesson42: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer:
-              "**(a)** Breaks unanimity, supports dissent",
+            finalAnswer: "**(a)** Breaks unanimity, supports dissent",
             commonErrors: ["Saying it increases pressure."],
           },
         },
@@ -1211,7 +1239,11 @@ export const lesson42: Lesson = {
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Answer = 35 percentage points.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Answer = 35 percentage points.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer: "35 percentage points",
           },
@@ -1269,7 +1301,8 @@ export const lesson42: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Second factor named (e.g. uniform/authority presence).",
+                reasoning:
+                  "Second factor named (e.g. uniform/authority presence).",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1292,8 +1325,16 @@ export const lesson42: Lesson = {
           parts: [
             { label: "a", prompt: "Two conformity factors?", marks: 2 },
             { label: "b", prompt: "Two obedience factors?", marks: 2 },
-            { label: "c", prompt: "How does a dissenter reduce conformity?", marks: 2 },
-            { label: "d", prompt: "How does questioning authority reduce obedience?", marks: 1 },
+            {
+              label: "c",
+              prompt: "How does a dissenter reduce conformity?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "How does questioning authority reduce obedience?",
+              marks: 1,
+            },
             { label: "e", prompt: "One disobedient-model effect?", marks: 2 },
           ],
           response: { type: "open" },
@@ -1320,7 +1361,8 @@ export const lesson42: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Any two: proximity, legitimacy, presence, escalation, setting.",
+                reasoning:
+                  "Any two: proximity, legitimacy, presence, escalation, setting.",
                 marks: 1,
                 markCode: "AO1",
               },

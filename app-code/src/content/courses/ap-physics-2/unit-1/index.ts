@@ -6,6 +6,7 @@ export const unit1: Unit = {
   id: "app2-u1",
   code: "1",
   title: "Fluids and Thermodynamics",
-  description: "Fluid statics and dynamics, heat transfer, ideal gas laws, and thermodynamic processes.",
+  description:
+    "Fluid statics and dynamics, heat transfer, ideal gas laws, and thermodynamic processes.",
   lessons: [lesson11, lesson12],
 };

@@ -620,8 +620,7 @@ export const lesson23: Lesson = {
                 id: "a",
                 text: "Positions are allocated by ability and effort rather than birth",
               },
-              { id: "b", text: "All members of society are equal",
-              },
+              { id: "b", text: "All members of society are equal" },
               {
                 id: "c",
                 text: "Positions are allocated by inherited wealth",
@@ -684,9 +683,7 @@ export const lesson23: Lesson = {
               },
             ],
             finalAnswer: "Class, status and power.",
-            commonErrors: [
-              "Listing only class and omitting status and power.",
-            ],
+            commonErrors: ["Listing only class and omitting status and power."],
           },
         },
         {

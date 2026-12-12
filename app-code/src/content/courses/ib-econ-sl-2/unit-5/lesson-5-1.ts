@@ -7,18 +7,42 @@ export const lesson51: Lesson = {
   goal: "I CAN explain how governments use spending and taxation to manage aggregate demand, and evaluate the effectiveness of fiscal policy.",
   standards: ["Paper 1", "Paper 2", "Topic 5"],
   vocabulary: [
-    { term: "Fiscal policy", definition: "Government use of taxation and spending to influence aggregate demand and the economy." },
-    { term: "Discretionary fiscal policy", definition: "Deliberate changes in government spending or tax rates to stimulate or cool the economy." },
-    { term: "Automatic stabilisers", definition: "Tax and benefit systems that automatically cushion economic fluctuations (e.g. progressive tax, unemployment benefit)." },
-    { term: "Expansionary fiscal policy", definition: "Increased government spending or tax cuts to boost AD — used in recessions." },
-    { term: "Contractionary fiscal policy", definition: "Reduced government spending or tax rises to lower AD — used to fight inflation." },
-    { term: "Budget deficit", definition: "When government spending exceeds tax revenue in a period." },
+    {
+      term: "Fiscal policy",
+      definition:
+        "Government use of taxation and spending to influence aggregate demand and the economy.",
+    },
+    {
+      term: "Discretionary fiscal policy",
+      definition:
+        "Deliberate changes in government spending or tax rates to stimulate or cool the economy.",
+    },
+    {
+      term: "Automatic stabilisers",
+      definition:
+        "Tax and benefit systems that automatically cushion economic fluctuations (e.g. progressive tax, unemployment benefit).",
+    },
+    {
+      term: "Expansionary fiscal policy",
+      definition:
+        "Increased government spending or tax cuts to boost AD — used in recessions.",
+    },
+    {
+      term: "Contractionary fiscal policy",
+      definition:
+        "Reduced government spending or tax rises to lower AD — used to fight inflation.",
+    },
+    {
+      term: "Budget deficit",
+      definition: "When government spending exceeds tax revenue in a period.",
+    },
   ],
   concepts: [
     {
       id: "econ-u5-fiscal-tools",
       title: "Fiscal Policy Tools",
-      skill: "Explain how government spending and taxation affect aggregate demand and the budget balance.",
+      skill:
+        "Explain how government spending and taxation affect aggregate demand and the budget balance.",
       lesson: {
         sections: [
           {
@@ -35,13 +59,22 @@ export const lesson51: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "AD and fiscal policy", statement: "G ↑ or T ↓ → AD ↑ (expansionary); G ↓ or T ↑ → AD ↓ (contractionary)" },
+          {
+            name: "AD and fiscal policy",
+            statement:
+              "G ↑ or T ↓ → AD ↑ (expansionary); G ↓ or T ↑ → AD ↓ (contractionary)",
+          },
           { name: "Multiplier", statement: "$k = \\frac{1}{1-MPC}$" },
-          { name: "Budget balance", statement: "Deficit = G > T; Surplus = T > G" },
+          {
+            name: "Budget balance",
+            statement: "Deficit = G > T; Surplus = T > G",
+          },
         ],
         workedExample: {
-          problem: "The government spends $10bn on infrastructure. If MPC = 0.8, what is the maximum increase in AD?",
-          solution: "Multiplier = 1/(1−0.8) = 5. Max increase in AD = 10 × 5 = $50bn (before leakages).",
+          problem:
+            "The government spends $10bn on infrastructure. If MPC = 0.8, what is the maximum increase in AD?",
+          solution:
+            "Multiplier = 1/(1−0.8) = 5. Max increase in AD = 10 × 5 = $50bn (before leakages).",
         },
       },
       questions: [
@@ -63,14 +96,29 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Expansionary fiscal policy", statement: "Tax cuts or increased spending to boost AD." },
+              {
+                kind: "definition",
+                name: "Expansionary fiscal policy",
+                statement: "Tax cuts or increased spending to boost AD.",
+              },
             ],
             steps: [
-              { reasoning: "Expansionary = tax cuts + spending increases → higher AD.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Expansionary = tax cuts + spending increases → higher AD.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Cutting taxes and increasing spending",
-            commonErrors: ["Confusing expansionary (boost AD) with contractionary (reduce AD)."],
+            commonErrors: [
+              "Confusing expansionary (boost AD) with contractionary (reduce AD).",
+            ],
           },
         },
         {
@@ -82,15 +130,38 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Automatic stabilisers", statement: "Tax and benefit systems that automatically cushion economic fluctuations." },
+              {
+                kind: "definition",
+                name: "Automatic stabilisers",
+                statement:
+                  "Tax and benefit systems that automatically cushion economic fluctuations.",
+              },
             ],
             steps: [
-              { reasoning: "Automatic stabilisers operate without new government action.", marks: 1, markCode: "M" },
-              { reasoning: "Example: in recession, tax revenues fall and unemployment benefit payments rise automatically.", marks: 1, markCode: "M" },
-              { reasoning: "This cushions the fall in AD — stabilising the economy without discretionary policy.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Automatic stabilisers operate without new government action.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Example: in recession, tax revenues fall and unemployment benefit payments rise automatically.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This cushions the fall in AD — stabilising the economy without discretionary policy.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Automatic stabilisers = tax/benefit systems cushioning AD fluctuations automatically (e.g. progressive tax, unemployment benefit).",
-            commonErrors: ["Confusing automatic stabilisers with discretionary fiscal policy."],
+            finalAnswer:
+              "Automatic stabilisers = tax/benefit systems cushioning AD fluctuations automatically (e.g. progressive tax, unemployment benefit).",
+            commonErrors: [
+              "Confusing automatic stabilisers with discretionary fiscal policy.",
+            ],
           },
         },
         {
@@ -105,13 +176,37 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Fiscal multiplier", statement: "$k = \\frac{1}{1-MPC}$" },
+              {
+                kind: "formula",
+                name: "Fiscal multiplier",
+                statement: "$k = \\frac{1}{1-MPC}$",
+              },
             ],
             steps: [
-              { reasoning: "Multiplier = 1/(1 − 0.75) = 1/0.25 = 4.", working: "k = \\frac{1}{1-0.75} = 4", marks: 1, markCode: "M" },
-              { reasoning: "Increase in AD = initial injection × multiplier = 20 × 4.", working: "20 \\times 4 = 80", marks: 1, markCode: "M" },
-              { reasoning: "Maximum increase in AD = $80bn.", working: "AD_{\\text{increase}} = 80", marks: 1, markCode: "A" },
-              { reasoning: "Answer stated with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Multiplier = 1/(1 − 0.75) = 1/0.25 = 4.",
+                working: "k = \\frac{1}{1-0.75} = 4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Increase in AD = initial injection × multiplier = 20 × 4.",
+                working: "20 \\times 4 = 80",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Maximum increase in AD = $80bn.",
+                working: "AD_{\\text{increase}} = 80",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Answer stated with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$80bn",
             commonErrors: ["Using MPC as the multiplier instead of 1/(1−MPC)."],
@@ -124,26 +219,88 @@ export const lesson51: Lesson = {
           totalMarks: 8,
           stem: "Examine the use of government spending as a tool of expansionary fiscal policy.",
           parts: [
-            { label: "a", prompt: "Explain how increased government spending raises AD.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Explain how increased government spending raises AD.",
+              marks: 3,
+            },
             { label: "b", prompt: "Explain the multiplier effect.", marks: 2 },
-            { label: "c", prompt: "Evaluate the limitations of using spending to stimulate the economy.", marks: 3 },
+            {
+              label: "c",
+              prompt:
+                "Evaluate the limitations of using spending to stimulate the economy.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Government spending and AD", statement: "G is a direct AD component; spending creates incomes and demand." },
+              {
+                kind: "principle",
+                name: "Government spending and AD",
+                statement:
+                  "G is a direct AD component; spending creates incomes and demand.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "G is a direct component of AD = C + I + G + (X−M).", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Government hires workers and buys goods — direct injection of demand.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Spending on infrastructure/health also raises long-run productive capacity.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Initial spending becomes income for households and firms.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "They re-spend part (MPC), generating further rounds of income and AD.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Crowding out: government borrowing may raise interest rates, reducing private investment.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Timing lags — spending may arrive after the recession ends.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement: effective in deep recessions but risks deficits and inefficiency if misallocated.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning: "G is a direct component of AD = C + I + G + (X−M).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Government hires workers and buys goods — direct injection of demand.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Spending on infrastructure/health also raises long-run productive capacity.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Initial spending becomes income for households and firms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "They re-spend part (MPC), generating further rounds of income and AD.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Crowding out: government borrowing may raise interest rates, reducing private investment.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Timing lags — spending may arrive after the recession ends.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Reasoned judgement: effective in deep recessions but risks deficits and inefficiency if misallocated.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) G directly adds to AD. (b) Multiplier amplifies via re-spending. (c) Crowding out, lags, deficit risks.",
+            finalAnswer:
+              "(a) G directly adds to AD. (b) Multiplier amplifies via re-spending. (c) Crowding out, lags, deficit risks.",
             commonErrors: ["Ignoring crowding out or timing lags."],
           },
         },
@@ -156,23 +313,45 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Government spending exceeds government revenue" },
+              {
+                id: "a",
+                text: "Government spending exceeds government revenue",
+              },
               { id: "b", text: "Exports exceed imports" },
-              { id: "c", text: "Government revenue exceeds government spending" },
+              {
+                id: "c",
+                text: "Government revenue exceeds government spending",
+              },
               { id: "d", text: "The price level is falling" },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Budget deficit", statement: "Government spending (G) exceeds tax revenue (T) in a period." },
+              {
+                kind: "definition",
+                name: "Budget deficit",
+                statement:
+                  "Government spending (G) exceeds tax revenue (T) in a period.",
+              },
             ],
             steps: [
-              { reasoning: "A deficit means spending is greater than revenue.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "A deficit means spending is greater than revenue.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Government spending exceeds government revenue",
-            commonErrors: ["Confusing a deficit (G > T) with a surplus (T > G)."],
+            finalAnswer:
+              "**(a)** Government spending exceeds government revenue",
+            commonErrors: [
+              "Confusing a deficit (G > T) with a surplus (T > G).",
+            ],
           },
         },
         {
@@ -185,22 +364,48 @@ export const lesson51: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Changes in the exchange rate" },
-              { id: "b", text: "Deliberate changes in government spending or tax rates" },
-              { id: "c", text: "Changes in interest rates set by the central bank" },
-              { id: "d", text: "Automatic changes in tax and benefit payments" },
+              {
+                id: "b",
+                text: "Deliberate changes in government spending or tax rates",
+              },
+              {
+                id: "c",
+                text: "Changes in interest rates set by the central bank",
+              },
+              {
+                id: "d",
+                text: "Automatic changes in tax and benefit payments",
+              },
             ],
             correctChoiceId: "b",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Discretionary fiscal policy", statement: "Deliberate changes in government spending or tax rates to manage the economy." },
+              {
+                kind: "definition",
+                name: "Discretionary fiscal policy",
+                statement:
+                  "Deliberate changes in government spending or tax rates to manage the economy.",
+              },
             ],
             steps: [
-              { reasoning: "Discretionary means deliberate policy decisions by government.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Discretionary means deliberate policy decisions by government.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Deliberate changes in government spending or tax rates",
-            commonErrors: ["Confusing discretionary policy with automatic stabilisers."],
+            finalAnswer:
+              "**(b)** Deliberate changes in government spending or tax rates",
+            commonErrors: [
+              "Confusing discretionary policy with automatic stabilisers.",
+            ],
           },
         },
         {
@@ -221,14 +426,30 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Fiscal multiplier", statement: "$k = \\frac{1}{1-MPC}$ — a higher MPC gives a larger multiplier." },
+              {
+                kind: "formula",
+                name: "Fiscal multiplier",
+                statement:
+                  "$k = \\frac{1}{1-MPC}$ — a higher MPC gives a larger multiplier.",
+              },
             ],
             steps: [
-              { reasoning: "At MPC = 0.6, k = 1/0.4 = 2.5; at MPC = 0.8, k = 1/0.2 = 5.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "At MPC = 0.6, k = 1/0.4 = 2.5; at MPC = 0.8, k = 1/0.2 = 5.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Rise from 2.5 to 5",
-            commonErrors: ["Thinking a higher MPC reduces the multiplier — it increases it."],
+            commonErrors: [
+              "Thinking a higher MPC reduces the multiplier — it increases it.",
+            ],
           },
         },
         {
@@ -243,16 +464,42 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Fiscal multiplier", statement: "$k = \\frac{1}{1-MPC}$" },
+              {
+                kind: "formula",
+                name: "Fiscal multiplier",
+                statement: "$k = \\frac{1}{1-MPC}$",
+              },
             ],
             steps: [
-              { reasoning: "Multiplier = 1/(1 − 0.6) = 2.5.", working: "k = \\frac{1}{1-0.6} = 2.5", marks: 1, markCode: "M" },
-              { reasoning: "Increase in AD = initial injection × multiplier = 40 × 2.5.", working: "40 \\times 2.5 = 100", marks: 1, markCode: "M" },
-              { reasoning: "Maximum increase in AD = $100bn.", working: "AD_{\\text{increase}} = 100", marks: 1, markCode: "A" },
-              { reasoning: "Answer stated with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Multiplier = 1/(1 − 0.6) = 2.5.",
+                working: "k = \\frac{1}{1-0.6} = 2.5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Increase in AD = initial injection × multiplier = 40 × 2.5.",
+                working: "40 \\times 2.5 = 100",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Maximum increase in AD = $100bn.",
+                working: "AD_{\\text{increase}} = 100",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Answer stated with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$100bn",
-            commonErrors: ["Forgetting to multiply the injection by the multiplier."],
+            commonErrors: [
+              "Forgetting to multiply the injection by the multiplier.",
+            ],
           },
         },
         {
@@ -267,16 +514,41 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Fiscal multiplier", statement: "$k = \\frac{1}{1-MPC}$" },
+              {
+                kind: "formula",
+                name: "Fiscal multiplier",
+                statement: "$k = \\frac{1}{1-MPC}$",
+              },
             ],
             steps: [
-              { reasoning: "Multiplier = 1/(1 − 0.9) = 10.", working: "k = \\frac{1}{1-0.9} = 10", marks: 1, markCode: "M" },
-              { reasoning: "Increase in AD = tax cut × multiplier = 20 × 10.", working: "20 \\times 10 = 200", marks: 1, markCode: "M" },
-              { reasoning: "Maximum increase in AD = $200bn.", working: "AD_{\\text{increase}} = 200", marks: 1, markCode: "A" },
-              { reasoning: "Answer stated with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Multiplier = 1/(1 − 0.9) = 10.",
+                working: "k = \\frac{1}{1-0.9} = 10",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Increase in AD = tax cut × multiplier = 20 × 10.",
+                working: "20 \\times 10 = 200",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Maximum increase in AD = $200bn.",
+                working: "AD_{\\text{increase}} = 200",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Answer stated with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$200bn",
-            commonErrors: ["Using 1/(1−MPC) incorrectly when MPC is very high."],
+            commonErrors: [
+              "Using 1/(1−MPC) incorrectly when MPC is very high.",
+            ],
           },
         },
         {
@@ -288,16 +560,43 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Tax cuts and AD", statement: "Lower direct taxes raise disposable income → higher consumption → higher AD." },
+              {
+                kind: "principle",
+                name: "Tax cuts and AD",
+                statement:
+                  "Lower direct taxes raise disposable income → higher consumption → higher AD.",
+              },
             ],
             steps: [
-              { reasoning: "Direct taxes (e.g. income tax) reduce disposable income.", marks: 1, markCode: "M" },
-              { reasoning: "A tax cut increases households' disposable income.", marks: 1, markCode: "M" },
-              { reasoning: "Higher disposable income raises consumption (C) via the MPC.", marks: 1, markCode: "M" },
-              { reasoning: "Higher C raises AD, amplified by the multiplier effect.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Direct taxes (e.g. income tax) reduce disposable income.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "A tax cut increases households' disposable income.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Higher disposable income raises consumption (C) via the MPC.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Higher C raises AD, amplified by the multiplier effect.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Tax cut → higher disposable income → higher consumption → higher AD (multiplier).",
-            commonErrors: ["Ignoring the multiplier — consumption rise is amplified."],
+            finalAnswer:
+              "Tax cut → higher disposable income → higher consumption → higher AD (multiplier).",
+            commonErrors: [
+              "Ignoring the multiplier — consumption rise is amplified.",
+            ],
           },
         },
         {
@@ -309,17 +608,50 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Progressive tax", statement: "Tax rate rises as income rises — takes a larger share of high earners' income." },
-              { kind: "definition", name: "Regressive tax", statement: "Takes a larger share of low-income households' income." },
+              {
+                kind: "definition",
+                name: "Progressive tax",
+                statement:
+                  "Tax rate rises as income rises — takes a larger share of high earners' income.",
+              },
+              {
+                kind: "definition",
+                name: "Regressive tax",
+                statement:
+                  "Takes a larger share of low-income households' income.",
+              },
             ],
             steps: [
-              { reasoning: "Progressive tax: rate increases with income — e.g. income tax bands.", marks: 1, markCode: "M" },
-              { reasoning: "Effect: redistributes income from rich to poor via the tax system.", marks: 1, markCode: "M" },
-              { reasoning: "Regressive tax: same rate for all — e.g. VAT or excise duties.", marks: 1, markCode: "M" },
-              { reasoning: "Effect: poorer households spend a larger share of income, so VAT hits them proportionally harder.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Progressive tax: rate increases with income — e.g. income tax bands.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Effect: redistributes income from rich to poor via the tax system.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Regressive tax: same rate for all — e.g. VAT or excise duties.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Effect: poorer households spend a larger share of income, so VAT hits them proportionally harder.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Progressive = rate rises with income (income tax); regressive = hits low earners proportionally harder (VAT).",
-            commonErrors: ["Confusing progressive (rate rises with income) with proportional."],
+            finalAnswer:
+              "Progressive = rate rises with income (income tax); regressive = hits low earners proportionally harder (VAT).",
+            commonErrors: [
+              "Confusing progressive (rate rises with income) with proportional.",
+            ],
           },
         },
         {
@@ -331,17 +663,49 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Automatic stabilisers", statement: "Tax and benefit systems automatically cushion AD in booms and recessions." },
+              {
+                kind: "principle",
+                name: "Automatic stabilisers",
+                statement:
+                  "Tax and benefit systems automatically cushion AD in booms and recessions.",
+              },
             ],
             steps: [
-              { reasoning: "In a recession, incomes and profits fall.", marks: 1, markCode: "M" },
-              { reasoning: "Tax revenues fall automatically (less income tax, corporation tax).", marks: 1, markCode: "M" },
-              { reasoning: "Benefit payments (unemployment benefit, welfare) rise automatically.", marks: 1, markCode: "M" },
-              { reasoning: "Net effect: disposable income and AD are cushioned — the fall is smaller.", marks: 1, markCode: "M" },
-              { reasoning: "In a boom the reverse happens — taxes rise and benefits fall, dampening overheating.", marks: 1, markCode: "A" },
+              {
+                reasoning: "In a recession, incomes and profits fall.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Tax revenues fall automatically (less income tax, corporation tax).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Benefit payments (unemployment benefit, welfare) rise automatically.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Net effect: disposable income and AD are cushioned — the fall is smaller.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "In a boom the reverse happens — taxes rise and benefits fall, dampening overheating.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Automatic stabilisers cushion AD automatically — revenues fall/benefits rise in recessions, and vice versa in booms.",
-            commonErrors: ["Describing discretionary policy instead of automatic responses."],
+            finalAnswer:
+              "Automatic stabilisers cushion AD automatically — revenues fall/benefits rise in recessions, and vice versa in booms.",
+            commonErrors: [
+              "Describing discretionary policy instead of automatic responses.",
+            ],
           },
         },
         {
@@ -351,27 +715,97 @@ export const lesson51: Lesson = {
           totalMarks: 8,
           stem: "Examine the use of taxation as a tool of fiscal policy.",
           parts: [
-            { label: "a", prompt: "Explain how changes in taxation affect aggregate demand.", marks: 3 },
-            { label: "b", prompt: "Explain how progressive taxation can redistribute income.", marks: 2 },
-            { label: "c", prompt: "Evaluate the limitations of using taxes to manage aggregate demand.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Explain how changes in taxation affect aggregate demand.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain how progressive taxation can redistribute income.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate the limitations of using taxes to manage aggregate demand.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Taxation as fiscal policy", statement: "Tax changes affect disposable income and AD; progressive taxes redistribute income." },
+              {
+                kind: "principle",
+                name: "Taxation as fiscal policy",
+                statement:
+                  "Tax changes affect disposable income and AD; progressive taxes redistribute income.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Direct tax cuts raise disposable income → higher consumption → higher AD.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Indirect tax rises increase prices → lower consumption → lower AD.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Changes are amplified by the multiplier effect.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Higher earners pay a larger proportion of income in tax.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Revenue funds transfers/benefits for lower-income groups → reduces inequality.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Tax changes may distort incentives — e.g. high tax rates reduce work/enterprise effort.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Political constraints: governments find tax rises unpopular; indirect taxes are regressive.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement: taxes are a blunt demand-management tool compared with targeted spending; useful mainly for redistribution.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Direct tax cuts raise disposable income → higher consumption → higher AD.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Indirect tax rises increase prices → lower consumption → lower AD.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Changes are amplified by the multiplier effect.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Higher earners pay a larger proportion of income in tax.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Revenue funds transfers/benefits for lower-income groups → reduces inequality.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Tax changes may distort incentives — e.g. high tax rates reduce work/enterprise effort.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Political constraints: governments find tax rises unpopular; indirect taxes are regressive.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Reasoned judgement: taxes are a blunt demand-management tool compared with targeted spending; useful mainly for redistribution.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Tax cuts raise C and AD via disposable income; tax rises do the opposite. (b) Progressive rates take more from high earners. (c) Distortion, politics, regressivity limit effectiveness.",
-            commonErrors: ["Ignoring the difference between direct and indirect tax effects on AD."],
+            finalAnswer:
+              "(a) Tax cuts raise C and AD via disposable income; tax rises do the opposite. (b) Progressive rates take more from high earners. (c) Distortion, politics, regressivity limit effectiveness.",
+            commonErrors: [
+              "Ignoring the difference between direct and indirect tax effects on AD.",
+            ],
           },
         },
         {
@@ -383,8 +817,14 @@ export const lesson51: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Unemployment benefit payments that rise automatically in a recession" },
-              { id: "b", text: "A cut in income tax announced by the finance minister" },
+              {
+                id: "a",
+                text: "Unemployment benefit payments that rise automatically in a recession",
+              },
+              {
+                id: "b",
+                text: "A cut in income tax announced by the finance minister",
+              },
               { id: "c", text: "A new government infrastructure programme" },
               { id: "d", text: "Central bank purchases of government bonds" },
             ],
@@ -392,14 +832,31 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Automatic stabiliser", statement: "Tax/benefit responses that operate without new government action." },
+              {
+                kind: "definition",
+                name: "Automatic stabiliser",
+                statement:
+                  "Tax/benefit responses that operate without new government action.",
+              },
             ],
             steps: [
-              { reasoning: "Unemployment benefit rises automatically when jobs are lost — no new policy needed.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Unemployment benefit rises automatically when jobs are lost — no new policy needed.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Unemployment benefit payments that rise automatically in a recession",
-            commonErrors: ["Confusing discretionary spending/tax changes with automatic stabilisers."],
+            finalAnswer:
+              "**(a)** Unemployment benefit payments that rise automatically in a recession",
+            commonErrors: [
+              "Confusing discretionary spending/tax changes with automatic stabilisers.",
+            ],
           },
         },
         {
@@ -412,7 +869,10 @@ export const lesson51: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A trade deficit with no inflation" },
-              { id: "b", text: "Demand-pull inflation and an overheating economy" },
+              {
+                id: "b",
+                text: "Demand-pull inflation and an overheating economy",
+              },
               { id: "c", text: "Deflation and rising unemployment" },
               { id: "d", text: "A deep recession with falling output" },
             ],
@@ -420,14 +880,31 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Contractionary fiscal policy", statement: "Reduced G or higher T to lower AD — used against inflation." },
+              {
+                kind: "principle",
+                name: "Contractionary fiscal policy",
+                statement:
+                  "Reduced G or higher T to lower AD — used against inflation.",
+              },
             ],
             steps: [
-              { reasoning: "Contractionary policy reduces AD, which is appropriate when AD is excessive (overheating/inflation).", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Contractionary policy reduces AD, which is appropriate when AD is excessive (overheating/inflation).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Demand-pull inflation and an overheating economy",
-            commonErrors: ["Using contractionary policy in a recession — it would deepen the slump."],
+            finalAnswer:
+              "**(b)** Demand-pull inflation and an overheating economy",
+            commonErrors: [
+              "Using contractionary policy in a recession — it would deepen the slump.",
+            ],
           },
         },
         {
@@ -442,15 +919,34 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Multiplier effect", statement: "Increase in AD = initial injection × multiplier." },
+              {
+                kind: "formula",
+                name: "Multiplier effect",
+                statement: "Increase in AD = initial injection × multiplier.",
+              },
             ],
             steps: [
-              { reasoning: "Multiply the injection by the multiplier: 15 × 4.", working: "15 \\times 4 = 60", marks: 1, markCode: "M" },
-              { reasoning: "Maximum increase in AD = $60bn.", marks: 1, markCode: "A" },
-              { reasoning: "Answer stated with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Multiply the injection by the multiplier: 15 × 4.",
+                working: "15 \\times 4 = 60",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Maximum increase in AD = $60bn.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Answer stated with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$60bn",
-            commonErrors: ["Adding the injection to the multiplier instead of multiplying."],
+            commonErrors: [
+              "Adding the injection to the multiplier instead of multiplying.",
+            ],
           },
         },
       ],
@@ -458,7 +954,8 @@ export const lesson51: Lesson = {
     {
       id: "econ-u5-fiscal-objectives-evaluation",
       title: "Fiscal Policy Objectives and Evaluation",
-      skill: "Explain the objectives of fiscal policy and evaluate its strengths and weaknesses as a demand-management tool.",
+      skill:
+        "Explain the objectives of fiscal policy and evaluate its strengths and weaknesses as a demand-management tool.",
       lesson: {
         sections: [
           {
@@ -475,12 +972,22 @@ export const lesson51: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Fiscal objectives", statement: "Growth + low unemployment + low inflation + redistribution + sustainability" },
-          { name: "Key weaknesses", statement: "Time lags + crowding out + deficits/debt + political constraints" },
+          {
+            name: "Fiscal objectives",
+            statement:
+              "Growth + low unemployment + low inflation + redistribution + sustainability",
+          },
+          {
+            name: "Key weaknesses",
+            statement:
+              "Time lags + crowding out + deficits/debt + political constraints",
+          },
         ],
         workedExample: {
-          problem: "Explain why expansionary fiscal policy might fail to reduce unemployment.",
-          solution: "If the economy is at full capacity, extra AD causes inflation not output. If multipliers are low (high MPC leakage), the effect is weak. If policy arrives late (lags), the recession may be over. Crowding out may reduce private investment.",
+          problem:
+            "Explain why expansionary fiscal policy might fail to reduce unemployment.",
+          solution:
+            "If the economy is at full capacity, extra AD causes inflation not output. If multipliers are low (high MPC leakage), the effect is weak. If policy arrives late (lags), the recession may be over. Crowding out may reduce private investment.",
         },
       },
       questions: [
@@ -502,14 +1009,30 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Fiscal policy objectives", statement: "Growth, unemployment, inflation, redistribution, sustainability." },
+              {
+                kind: "definition",
+                name: "Fiscal policy objectives",
+                statement:
+                  "Growth, unemployment, inflation, redistribution, sustainability.",
+              },
             ],
             steps: [
-              { reasoning: "Fiscal policy manages AD — it does not directly set the exchange rate (that's monetary policy/external).", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Fiscal policy manages AD — it does not directly set the exchange rate (that's monetary policy/external).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Setting the exchange rate directly",
-            commonErrors: ["Thinking fiscal policy directly controls the exchange rate — that's monetary policy."],
+            commonErrors: [
+              "Thinking fiscal policy directly controls the exchange rate — that's monetary policy.",
+            ],
           },
         },
         {
@@ -521,15 +1044,38 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Crowding out", statement: "Government borrowing raises interest rates, reducing private investment." },
+              {
+                kind: "definition",
+                name: "Crowding out",
+                statement:
+                  "Government borrowing raises interest rates, reducing private investment.",
+              },
             ],
             steps: [
-              { reasoning: "When government borrows to fund spending, demand for loanable funds rises.", marks: 1, markCode: "M" },
-              { reasoning: "This pushes up interest rates, making private borrowing more expensive.", marks: 1, markCode: "M" },
-              { reasoning: "Private investment (I) falls — partially offsetting the fiscal stimulus.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "When government borrows to fund spending, demand for loanable funds rises.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This pushes up interest rates, making private borrowing more expensive.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Private investment (I) falls — partially offsetting the fiscal stimulus.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Government borrowing → higher interest rates → lower private investment → offsets stimulus.",
-            commonErrors: ["Confusing crowding out with the multiplier — opposite effects on AD."],
+            finalAnswer:
+              "Government borrowing → higher interest rates → lower private investment → offsets stimulus.",
+            commonErrors: [
+              "Confusing crowding out with the multiplier — opposite effects on AD.",
+            ],
           },
         },
         {
@@ -541,16 +1087,44 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Fiscal policy limitations", statement: "Lags, crowding out, leakages, political constraints." },
+              {
+                kind: "principle",
+                name: "Fiscal policy limitations",
+                statement:
+                  "Lags, crowding out, leakages, political constraints.",
+              },
             ],
             steps: [
-              { reasoning: "Time lags: by the time spending takes effect, the recession may be over.", marks: 1, markCode: "M" },
-              { reasoning: "Crowding out: government borrowing raises interest rates, reducing private investment.", marks: 1, markCode: "M" },
-              { reasoning: "Low multiplier: high taxes and import leakage reduce the AD impact.", marks: 1, markCode: "R" },
-              { reasoning: "If the economy is at capacity, extra AD causes inflation not jobs.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Time lags: by the time spending takes effect, the recession may be over.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Crowding out: government borrowing raises interest rates, reducing private investment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Low multiplier: high taxes and import leakage reduce the AD impact.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "If the economy is at capacity, extra AD causes inflation not jobs.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Lags, crowding out, low multiplier, or capacity constraints can make fiscal policy ineffective.",
-            commonErrors: ["Ignoring timing lags — a major real-world problem."],
+            finalAnswer:
+              "Lags, crowding out, low multiplier, or capacity constraints can make fiscal policy ineffective.",
+            commonErrors: [
+              "Ignoring timing lags — a major real-world problem.",
+            ],
           },
         },
         {
@@ -560,27 +1134,95 @@ export const lesson51: Lesson = {
           totalMarks: 8,
           stem: "Evaluate the effectiveness of fiscal policy as a tool for managing aggregate demand.",
           parts: [
-            { label: "a", prompt: "Explain how fiscal policy influences AD.", marks: 2 },
-            { label: "b", prompt: "Explain two strengths of using fiscal policy.", marks: 3 },
-            { label: "c", prompt: "Evaluate the weaknesses of fiscal policy compared with monetary policy.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Explain how fiscal policy influences AD.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Explain two strengths of using fiscal policy.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate the weaknesses of fiscal policy compared with monetary policy.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Fiscal policy evaluation", statement: "Direct AD impact but subject to lags, deficits and crowding out." },
+              {
+                kind: "principle",
+                name: "Fiscal policy evaluation",
+                statement:
+                  "Direct AD impact but subject to lags, deficits and crowding out.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "G directly adds to AD; taxes affect disposable income and consumption.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Expansionary = more G/less T; contractionary = less G/more T.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Targeted: can direct spending to regions/sectors/groups.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Direct effect via multiplier; can fund public/merit goods.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Addresses distributional goals simultaneously.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Monetary policy is faster and more flexible — no legislative delays.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Fiscal policy creates deficits/debt; monetary policy does not directly.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement: fiscal policy better for targeted/distributional goals; monetary better for quick AD adjustment.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "G directly adds to AD; taxes affect disposable income and consumption.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Expansionary = more G/less T; contractionary = less G/more T.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Targeted: can direct spending to regions/sectors/groups.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Direct effect via multiplier; can fund public/merit goods.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Addresses distributional goals simultaneously.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Monetary policy is faster and more flexible — no legislative delays.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Fiscal policy creates deficits/debt; monetary policy does not directly.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Reasoned judgement: fiscal policy better for targeted/distributional goals; monetary better for quick AD adjustment.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) G and T affect AD directly. (b) Targeted, multiplier, distributional. (c) Slower, deficit-creating vs monetary's speed/flexibility.",
-            commonErrors: ["Comparing without acknowledging complementary roles."],
+            finalAnswer:
+              "(a) G and T affect AD directly. (b) Targeted, multiplier, distributional. (c) Slower, deficit-creating vs monetary's speed/flexibility.",
+            commonErrors: [
+              "Comparing without acknowledging complementary roles.",
+            ],
           },
         },
         {
@@ -601,14 +1243,30 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Fiscal policy objectives", statement: "Growth, unemployment, inflation, redistribution, sustainability — interest rates are monetary policy." },
+              {
+                kind: "principle",
+                name: "Fiscal policy objectives",
+                statement:
+                  "Growth, unemployment, inflation, redistribution, sustainability — interest rates are monetary policy.",
+              },
             ],
             steps: [
-              { reasoning: "Interest rates are set by the central bank (monetary policy), not by fiscal policy.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (d) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Interest rates are set by the central bank (monetary policy), not by fiscal policy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (d) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Setting interest rates directly",
-            commonErrors: ["Confusing fiscal policy with monetary policy tools."],
+            commonErrors: [
+              "Confusing fiscal policy with monetary policy tools.",
+            ],
           },
         },
         {
@@ -621,22 +1279,45 @@ export const lesson51: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Imports rising as incomes rise" },
-              { id: "b", text: "Government spending directly displacing private spending" },
+              {
+                id: "b",
+                text: "Government spending directly displacing private spending",
+              },
               { id: "c", text: "Higher taxes reducing consumption" },
-              { id: "d", text: "Government borrowing raising interest rates and reducing private investment" },
+              {
+                id: "d",
+                text: "Government borrowing raising interest rates and reducing private investment",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Crowding out", statement: "Government borrowing → higher interest rates → lower private investment." },
+              {
+                kind: "definition",
+                name: "Crowding out",
+                statement:
+                  "Government borrowing → higher interest rates → lower private investment.",
+              },
             ],
             steps: [
-              { reasoning: "Crowding out works through the interest rate channel, not directly.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Crowding out works through the interest rate channel, not directly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Government borrowing raising interest rates and reducing private investment",
-            commonErrors: ["Describing direct displacement rather than the interest-rate mechanism."],
+            finalAnswer:
+              "**(d)** Government borrowing raising interest rates and reducing private investment",
+            commonErrors: [
+              "Describing direct displacement rather than the interest-rate mechanism.",
+            ],
           },
         },
         {
@@ -650,21 +1331,41 @@ export const lesson51: Lesson = {
             choices: [
               { id: "a", text: "It requires no political decisions" },
               { id: "b", text: "It cannot be used to target specific sectors" },
-              { id: "c", text: "It can create budget deficits and suffers from time lags" },
+              {
+                id: "c",
+                text: "It can create budget deficits and suffers from time lags",
+              },
               { id: "d", text: "It is too fast to implement" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Fiscal policy weaknesses", statement: "Deficits/debt, time lags, crowding out, political constraints." },
+              {
+                kind: "principle",
+                name: "Fiscal policy weaknesses",
+                statement:
+                  "Deficits/debt, time lags, crowding out, political constraints.",
+              },
             ],
             steps: [
-              { reasoning: "Expansionary fiscal policy typically runs deficits and takes time to have effect.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Expansionary fiscal policy typically runs deficits and takes time to have effect.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** It can create budget deficits and suffers from time lags",
-            commonErrors: ["Thinking fiscal policy is fast — it is slower than monetary policy."],
+            finalAnswer:
+              "**(c)** It can create budget deficits and suffers from time lags",
+            commonErrors: [
+              "Thinking fiscal policy is fast — it is slower than monetary policy.",
+            ],
           },
         },
         {
@@ -678,21 +1379,41 @@ export const lesson51: Lesson = {
             choices: [
               { id: "a", text: "Faster and more flexible" },
               { id: "b", text: "Unable to affect aggregate demand" },
-              { id: "c", text: "Slower, but able to target spending and address distribution" },
+              {
+                id: "c",
+                text: "Slower, but able to target spending and address distribution",
+              },
               { id: "d", text: "Identical in its effects" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "comparison", name: "Fiscal vs monetary policy", statement: "Monetary is faster; fiscal is targeted but slower and deficit-creating." },
+              {
+                kind: "comparison",
+                name: "Fiscal vs monetary policy",
+                statement:
+                  "Monetary is faster; fiscal is targeted but slower and deficit-creating.",
+              },
             ],
             steps: [
-              { reasoning: "Fiscal policy requires legislation and implementation — slower but more targeted.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Fiscal policy requires legislation and implementation — slower but more targeted.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Slower, but able to target spending and address distribution",
-            commonErrors: ["Claiming fiscal policy is faster than monetary policy."],
+            finalAnswer:
+              "**(c)** Slower, but able to target spending and address distribution",
+            commonErrors: [
+              "Claiming fiscal policy is faster than monetary policy.",
+            ],
           },
         },
         {
@@ -704,15 +1425,41 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Policy time lags", statement: "Delay between identifying a problem, deciding policy and policy affecting the economy." },
+              {
+                kind: "principle",
+                name: "Policy time lags",
+                statement:
+                  "Delay between identifying a problem, deciding policy and policy affecting the economy.",
+              },
             ],
             steps: [
-              { reasoning: "Recognition lag: time to identify that the economy needs policy.", marks: 1, markCode: "M" },
-              { reasoning: "Decision lag: time for government/parliament to agree and legislate.", marks: 1, markCode: "M" },
-              { reasoning: "Implementation lag: time for spending/tax changes to take effect.", marks: 1, markCode: "M" },
-              { reasoning: "Impact lag: time for the policy to feed through to AD, output and prices — policy may arrive too late.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Recognition lag: time to identify that the economy needs policy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Decision lag: time for government/parliament to agree and legislate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Implementation lag: time for spending/tax changes to take effect.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Impact lag: time for the policy to feed through to AD, output and prices — policy may arrive too late.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Recognition + decision + implementation + impact lags mean fiscal policy may be mistimed.",
+            finalAnswer:
+              "Recognition + decision + implementation + impact lags mean fiscal policy may be mistimed.",
             commonErrors: ["Listing only one type of lag."],
           },
         },
@@ -725,16 +1472,44 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Redistribution", statement: "Progressive taxes take proportionally more from high earners; benefits support low earners." },
+              {
+                kind: "principle",
+                name: "Redistribution",
+                statement:
+                  "Progressive taxes take proportionally more from high earners; benefits support low earners.",
+              },
             ],
             steps: [
-              { reasoning: "Progressive direct taxes take a larger share of high incomes.", marks: 1, markCode: "M" },
-              { reasoning: "This revenue funds welfare payments and transfers to low-income groups.", marks: 1, markCode: "M" },
-              { reasoning: "Benefits such as unemployment benefit support those out of work.", marks: 1, markCode: "M" },
-              { reasoning: "Net effect: post-tax income distribution is more equal — reducing inequality.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Progressive direct taxes take a larger share of high incomes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This revenue funds welfare payments and transfers to low-income groups.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Benefits such as unemployment benefit support those out of work.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Net effect: post-tax income distribution is more equal — reducing inequality.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Progressive taxes + benefits transfer income from rich to poor, reducing inequality.",
-            commonErrors: ["Forgetting that regressive indirect taxes can undo redistribution."],
+            finalAnswer:
+              "Progressive taxes + benefits transfer income from rich to poor, reducing inequality.",
+            commonErrors: [
+              "Forgetting that regressive indirect taxes can undo redistribution.",
+            ],
           },
         },
         {
@@ -746,16 +1521,46 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Deficit-financed stimulus", statement: "Borrowing to fund spending/tax cuts raises AD when private demand is weak." },
+              {
+                kind: "principle",
+                name: "Deficit-financed stimulus",
+                statement:
+                  "Borrowing to fund spending/tax cuts raises AD when private demand is weak.",
+              },
             ],
             steps: [
-              { reasoning: "In recession, private C and I fall — AD is too low.", marks: 1, markCode: "M" },
-              { reasoning: "The government can borrow (run a deficit) to fund extra spending or tax cuts.", marks: 1, markCode: "M" },
-              { reasoning: "This injects demand directly into the economy.", marks: 1, markCode: "M" },
-              { reasoning: "The multiplier amplifies the stimulus, closing the recessionary gap.", marks: 1, markCode: "M" },
-              { reasoning: "Risk: deficits accumulate debt — justified only if growth returns to stabilise the debt ratio.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "In recession, private C and I fall — AD is too low.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The government can borrow (run a deficit) to fund extra spending or tax cuts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "This injects demand directly into the economy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The multiplier amplifies the stimulus, closing the recessionary gap.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Risk: deficits accumulate debt — justified only if growth returns to stabilise the debt ratio.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Deficit financing boosts AD via the multiplier when private demand is weak — at the cost of rising debt.",
+            finalAnswer:
+              "Deficit financing boosts AD via the multiplier when private demand is weak — at the cost of rising debt.",
             commonErrors: ["Ignoring the debt sustainability trade-off."],
           },
         },
@@ -766,27 +1571,97 @@ export const lesson51: Lesson = {
           totalMarks: 8,
           stem: "Evaluate the use of contractionary fiscal policy to reduce inflation.",
           parts: [
-            { label: "a", prompt: "Explain how contractionary fiscal policy reduces aggregate demand.", marks: 3 },
-            { label: "b", prompt: "Explain two limitations of contractionary fiscal policy.", marks: 2 },
-            { label: "c", prompt: "Evaluate whether contractionary fiscal policy is appropriate when inflation is caused by a supply-side shock.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Explain how contractionary fiscal policy reduces aggregate demand.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain two limitations of contractionary fiscal policy.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate whether contractionary fiscal policy is appropriate when inflation is caused by a supply-side shock.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Contractionary fiscal policy", statement: "Lower G or higher T reduces AD — effective against demand-pull inflation, harmful in supply shocks." },
+              {
+                kind: "principle",
+                name: "Contractionary fiscal policy",
+                statement:
+                  "Lower G or higher T reduces AD — effective against demand-pull inflation, harmful in supply shocks.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Reduced government spending or higher taxes lower AD directly.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Lower AD reduces demand-pull pressure on prices.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Lower AD also reduces output and employment — a cost.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "It reduces output and raises unemployment — may cause a recession.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "It is politically unpopular — governments face resistance to tax rises/spending cuts.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "With a supply shock (e.g. oil prices), AS has fallen — inflation is cost-push.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Contractionary policy would reduce AD further, worsening unemployment without fixing supply.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Reasoned judgement: appropriate only for demand-pull inflation; wrong tool for cost-push — supply-side policy or monetary tightening may be better.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Reduced government spending or higher taxes lower AD directly.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Lower AD reduces demand-pull pressure on prices.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Lower AD also reduces output and employment — a cost.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "It reduces output and raises unemployment — may cause a recession.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "It is politically unpopular — governments face resistance to tax rises/spending cuts.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "With a supply shock (e.g. oil prices), AS has fallen — inflation is cost-push.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Contractionary policy would reduce AD further, worsening unemployment without fixing supply.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Reasoned judgement: appropriate only for demand-pull inflation; wrong tool for cost-push — supply-side policy or monetary tightening may be better.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Cuts AD to fight demand-pull inflation but costs output/jobs. (b) Recession risk, unpopularity. (c) Wrong tool for cost-push inflation.",
-            commonErrors: ["Applying contractionary policy to cost-push inflation."],
+            finalAnswer:
+              "(a) Cuts AD to fight demand-pull inflation but costs output/jobs. (b) Recession risk, unpopularity. (c) Wrong tool for cost-push inflation.",
+            commonErrors: [
+              "Applying contractionary policy to cost-push inflation.",
+            ],
           },
         },
         {
@@ -801,16 +1676,36 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Budget balance", statement: "Deficit = G − T; Surplus = T − G." },
+              {
+                kind: "formula",
+                name: "Budget balance",
+                statement: "Deficit = G − T; Surplus = T − G.",
+              },
             ],
             steps: [
-              { reasoning: "G ($800bn) exceeds T ($720bn), so the government runs a deficit.", marks: 1, markCode: "M" },
-              { reasoning: "Deficit = 800 − 720 = $80bn.", working: "800 - 720 = 80", marks: 1, markCode: "M" },
+              {
+                reasoning:
+                  "G ($800bn) exceeds T ($720bn), so the government runs a deficit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Deficit = 800 − 720 = $80bn.",
+                working: "800 - 720 = 80",
+                marks: 1,
+                markCode: "M",
+              },
               { reasoning: "Budget deficit = $80bn.", marks: 1, markCode: "A" },
-              { reasoning: "Answer stated with units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Answer stated with units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$80bn deficit",
-            commonErrors: ["Reporting a surplus by subtracting in the wrong direction."],
+            commonErrors: [
+              "Reporting a surplus by subtracting in the wrong direction.",
+            ],
           },
         },
         {
@@ -822,16 +1717,44 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Fiscal constraints", statement: "Political unpopularity and economic harm constrain deficit reduction." },
+              {
+                kind: "principle",
+                name: "Fiscal constraints",
+                statement:
+                  "Political unpopularity and economic harm constrain deficit reduction.",
+              },
             ],
             steps: [
-              { reasoning: "Political constraint: tax rises and spending cuts are unpopular — governments fear losing elections.", marks: 1, markCode: "M" },
-              { reasoning: "Spending cuts may hit vulnerable groups (health, welfare) and worsen inequality.", marks: 1, markCode: "M" },
-              { reasoning: "Tax rises may reduce incentives to work and invest, slowing growth.", marks: 1, markCode: "M" },
-              { reasoning: "Higher taxes/cuts during a downturn can deepen recession — timing matters.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Political constraint: tax rises and spending cuts are unpopular — governments fear losing elections.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Spending cuts may hit vulnerable groups (health, welfare) and worsen inequality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Tax rises may reduce incentives to work and invest, slowing growth.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Higher taxes/cuts during a downturn can deepen recession — timing matters.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Politics (unpopularity, inequality) and economics (incentives, recession risk) make deficit reduction difficult.",
-            commonErrors: ["Listing only political reasons without economic ones."],
+            finalAnswer:
+              "Politics (unpopularity, inequality) and economics (incentives, recession risk) make deficit reduction difficult.",
+            commonErrors: [
+              "Listing only political reasons without economic ones.",
+            ],
           },
         },
         {
@@ -846,12 +1769,29 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "formula", name: "Multiplier effect", statement: "Change in AD = injection × multiplier." },
+              {
+                kind: "formula",
+                name: "Multiplier effect",
+                statement: "Change in AD = injection × multiplier.",
+              },
             ],
             steps: [
-              { reasoning: "Change in AD = 25 × 2 = 50, a decrease.", working: "25 \\times 2 = 50", marks: 1, markCode: "M" },
-              { reasoning: "Aggregate demand falls by $50bn.", marks: 1, markCode: "A" },
-              { reasoning: "Answer stated with units and direction.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Change in AD = 25 × 2 = 50, a decrease.",
+                working: "25 \\times 2 = 50",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Aggregate demand falls by $50bn.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Answer stated with units and direction.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "AD decreases by $50bn",
             commonErrors: ["Reporting a positive change when spending is cut."],
@@ -875,11 +1815,23 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Budget surplus", statement: "Tax revenue (T) exceeds government spending (G)." },
+              {
+                kind: "definition",
+                name: "Budget surplus",
+                statement: "Tax revenue (T) exceeds government spending (G).",
+              },
             ],
             steps: [
-              { reasoning: "A surplus means revenue is greater than spending.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning: "A surplus means revenue is greater than spending.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Tax revenue exceeds government spending",
             commonErrors: ["Confusing surplus with deficit."],

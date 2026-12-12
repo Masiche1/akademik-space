@@ -72,6 +72,19 @@ export const lesson63: Lesson = {
           problem: "Solve $y = 2x$ and $y = x + 3$ by graphing.",
           solution:
             "Lines intersect at $(3, 6)$: check $6 = 2(3)$ ✓ and $6 = 3 + 3$ ✓.",
+          figure: {
+            kind: "graph",
+            x: [-1, 8],
+            y: [-2, 10],
+            series: [
+              { kind: "fn", fn: { name: "linear", a: 2, b: 0 }, label: "$y=2x$" },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 3 },
+                label: "$y=x+3$",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -257,6 +270,115 @@ export const lesson63: Lesson = {
             commonErrors: ["In (d), not recognizing parallel lines."],
           },
         },
+        {
+          id: "m8-u6-systems-graphing-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The graph shows the lines $y = x + 2$ and $y = -x + 6$. What is the solution to the system?",
+          figure: {
+            kind: "graph",
+            x: [-1, 8],
+            y: [-2, 8],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 2 },
+                label: "$y=x+2$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -1, b: 6 },
+                label: "$y=-x+6$",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$(2, 4)$" },
+              { id: "b", text: "$(4, 2)$" },
+              { id: "c", text: "$(3, 3)$" },
+              { id: "d", text: "No solution" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Graphing",
+                statement: "The solution is the intersection point.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The lines cross at $(2, 4)$: $4 = 2 + 2$ and $4 = -2 + 6$.",
+                evidence: "(2,4)",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "**(a)** $(2, 4)$",
+            commonErrors: ["Reading the y-intercept instead of the intersection."],
+          },
+        },
+        {
+          id: "m8-u6-systems-graphing-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the lines $y = x - 2$ and $y = -x + 4$. Enter the coordinates of the solution.",
+          figure: {
+            kind: "graph",
+            x: [-1, 6],
+            y: [-4, 5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: -2 },
+                label: "$y=x-2$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -1, b: 4 },
+                label: "$y=-x+4$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$", answer: 3 },
+              { label: "$y$", answer: 1 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Graphing",
+                statement: "The solution is the intersection point.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Set the equations equal: $x - 2 = -x + 4$ gives $x = 3$, then $y = 1$.",
+                working: "x - 2 = -x + 4 \\Rightarrow x = 3,\\ y = 1",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the intersection point.",
+                working: "(3,1)",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(3, 1)$",
+            commonErrors: ["Swapping the coordinates."],
+          },
+        },
       ],
     },
     {
@@ -287,6 +409,24 @@ export const lesson63: Lesson = {
           problem: "Solve $y = 2x - 1$ and $x + y = 5$.",
           solution:
             "Substitute: $x + (2x - 1) = 5$ → $3x - 1 = 5$ → $3x = 6$ → $x = 2$; $y = 2(2) - 1 = 3$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 7],
+            y: [-4, 9],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: -1 },
+                label: "$y=2x-1$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -1, b: 5 },
+                label: "$y=5-x$",
+              },
+            ],
+            caption: "The intersection $(2, 3)$ is the solution.",
+          },
         },
       },
       questions: [
@@ -460,6 +600,111 @@ export const lesson63: Lesson = {
             commonErrors: ["In (d), not distributing correctly."],
           },
         },
+        {
+          id: "m8-u6-systems-substitution-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The graph shows the lines $y = 3x$ and $y = x + 4$. What is the solution to the system?",
+          figure: {
+            kind: "graph",
+            x: [-1, 6],
+            y: [-3, 10],
+            series: [
+              { kind: "fn", fn: { name: "linear", a: 3, b: 0 }, label: "$y=3x$" },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 4 },
+                label: "$y=x+4$",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$(2, 6)$" },
+              { id: "b", text: "$(4, 2)$" },
+              { id: "c", text: "$(1, 4)$" },
+              { id: "d", text: "$(3, 3)$" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Substitution",
+                statement: "The solution satisfies both equations.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$3x = x + 4$ gives $x = 2$, $y = 6$; check $6 = 3(2)$ ✓ and $6 = 2 + 4$ ✓.",
+                evidence: "(2,6)",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "**(a)** $(2, 6)$",
+            commonErrors: ["Reporting only the x-value."],
+          },
+        },
+        {
+          id: "m8-u6-systems-substitution-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows the lines $y = -x + 7$ and $y = 2x - 2$. Enter the coordinates of the solution.",
+          figure: {
+            kind: "graph",
+            x: [-1, 7],
+            y: [-4, 9],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -1, b: 7 },
+                label: "$y=-x+7$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: -2 },
+                label: "$y=2x-2$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$", answer: 3 },
+              { label: "$y$", answer: 4 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Substitution",
+                statement: "Set the expressions for $y$ equal.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$-x + 7 = 2x - 2$ gives $9 = 3x$, so $x = 3$ and $y = -3 + 7 = 4$.",
+                working: "-x + 7 = 2x - 2 \\Rightarrow x = 3,\\ y = 4",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the intersection point.",
+                working: "(3,4)",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(3, 4)$",
+            commonErrors: ["Using $y = 2x - 2$ with $x$ but forgetting to solve for $x$ first."],
+          },
+        },
       ],
     },
     {
@@ -496,6 +741,24 @@ export const lesson63: Lesson = {
         workedExample: {
           problem: "Solve $2x + y = 7$ and $x - y = 2$.",
           solution: "Add equations: $3x = 9$ → $x = 3$; substitute: $y = 1$.",
+          figure: {
+            kind: "graph",
+            x: [-1, 7],
+            y: [-4, 10],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -2, b: 7 },
+                label: "$y=-2x+7$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: -2 },
+                label: "$y=x-2$",
+              },
+            ],
+            caption: "Adding the equations eliminates $y$.",
+          },
         },
       },
       questions: [
@@ -677,6 +940,122 @@ export const lesson63: Lesson = {
             finalAnswer:
               "(a) $(3, 2)$ (b) $(2.8, 1.8)$ (c) $(3, 0.5)$ (d) $(1.9, 0.8)$",
             commonErrors: ["In (b) and (d), arithmetic errors."],
+          },
+        },
+        {
+          id: "m8-u6-systems-elimination-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The graph shows the lines $y = x + 1$ and $y = -2x + 10$. What is the solution to the system?",
+          figure: {
+            kind: "graph",
+            x: [-1, 8],
+            y: [-2, 11],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 1 },
+                label: "$y=x+1$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -2, b: 10 },
+                label: "$y=-2x+10$",
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$(3, 4)$" },
+              { id: "b", text: "$(4, 3)$" },
+              { id: "c", text: "$(2, 5)$" },
+              { id: "d", text: "No solution" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Elimination",
+                statement: "The solution is the point on both lines.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$x + 1 = -2x + 10$ gives $x = 3$, $y = 4$; check $4 = 3 + 1$ and $4 = -6 + 10$.",
+                evidence: "(3,4)",
+                marks: 1,
+                markCode: "M",
+              },
+            ],
+            finalAnswer: "**(a)** $(3, 4)$",
+            commonErrors: ["Not checking the point in both equations."],
+          },
+        },
+        {
+          id: "m8-u6-systems-elimination-q6",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The graph shows the lines $y = 2x + 1$ and $y = -x + 7$. Enter the coordinates of the solution, then verify it satisfies both equations.",
+          figure: {
+            kind: "graph",
+            x: [-1, 7],
+            y: [-3, 10],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 2, b: 1 },
+                label: "$y=2x+1$",
+              },
+              {
+                kind: "fn",
+                fn: { name: "linear", a: -1, b: 7 },
+                label: "$y=-x+7$",
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "$x$", answer: 2 },
+              { label: "$y$", answer: 5 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Elimination",
+                statement: "Solve one variable, then substitute back.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$2x + 1 = -x + 7$ gives $3x = 6$, so $x = 2$ and $y = 5$.",
+                working: "2x + 1 = -x + 7 \\Rightarrow x = 2,\\ y = 5",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Check: $2(2) + 1 = 5$ ✓ and $-2 + 7 = 5$ ✓.",
+                working: "5 = 5 \\text{ in both}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the intersection point.",
+                working: "(2,5)",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$(2, 5)$",
+            commonErrors: ["Stopping after finding $x$ without $y$."],
           },
         },
       ],

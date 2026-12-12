@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "pc-u2",
   code: "2",
   title: "Exponential, Logarithmic and Trigonometric Functions",
-  description: "Explore exponential growth and logarithms, measure angles in radians, use the unit circle to evaluate trigonometric functions, and apply identities to solve equations.",
+  description:
+    "Explore exponential growth and logarithms, measure angles in radians, use the unit circle to evaluate trigonometric functions, and apply identities to solve equations.",
   lessons: [lesson21, lesson22, lesson23],
 };

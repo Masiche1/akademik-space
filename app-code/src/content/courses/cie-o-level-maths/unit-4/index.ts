@@ -10,6 +10,7 @@ export const unit4: Unit = {
   id: "olm-u4",
   code: "4",
   title: "Geometry",
-  description: "Angles, polygons, congruence, similarity, Pythagoras, circle theorems, loci, constructions and symmetry.",
+  description:
+    "Angles, polygons, congruence, similarity, Pythagoras, circle theorems, loci, constructions and symmetry.",
   lessons: [lesson41, lesson42, lesson43, lesson44, lesson45, lesson46],
 };

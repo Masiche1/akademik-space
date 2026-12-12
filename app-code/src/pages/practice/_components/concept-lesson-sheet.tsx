@@ -2,6 +2,7 @@ import { Lightbulb } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet.tsx";
 import { ScrollArea } from "@/components/ui/scroll-area.tsx";
 import MathText from "@/components/math-text.tsx";
+import FigureView from "@/components/figure-view.tsx";
 import type { Concept, Lesson } from "@/content/types.ts";
 
 type Props = {
@@ -26,6 +27,7 @@ export default function ConceptLessonSheet({ open, onOpenChange, concept, lesson
               <section key={s.heading} className="space-y-2">
                 <h3 className="font-serif text-lg font-semibold">{s.heading}</h3>
                 <MathText className="text-sm" text={s.body} />
+                {s.figure && <FigureView figure={s.figure} />}
               </section>
             ))}
             {keyFormulas && keyFormulas.length > 0 && (
@@ -43,6 +45,7 @@ export default function ConceptLessonSheet({ open, onOpenChange, concept, lesson
               <section className="space-y-3 rounded-xl border-2 border-chart-1/30 p-4">
                 <h3 className="flex items-center gap-2 text-sm font-semibold"><Lightbulb className="size-4 text-chart-1" /> Worked example</h3>
                 <MathText className="text-sm font-medium" text={workedExample.problem} />
+                {workedExample.figure && <FigureView figure={workedExample.figure} />}
                 <div className="border-t pt-3"><MathText className="text-sm" text={workedExample.solution} /></div>
               </section>
             )}

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure } from "../figures.ts";
 
 export const lesson53: Lesson = {
   id: "edpm2-u5-lesson-5-3",
@@ -37,6 +38,17 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore arrays, groups and two-step problems as part of multiplication and division facts. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: objectGroupsFigure({
+              groups: [
+                { count: 4, label: "Row 1" },
+                { count: 4, label: "Row 2" },
+                { count: 4, label: "Row 3" },
+              ],
+              perRow: 4,
+              shape: "square",
+              caption:
+                "An array is equal rows and columns — 3 rows of 4 makes 12.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -198,6 +210,48 @@ export const lesson53: Lesson = {
             finalAnswer: "**(b)** 8",
           },
         },
+        {
+          id: "edpm2-u5-l3c1q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The picture shows counters in equal rows. How many counters are there altogether, and which multiplication does it show?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 5, label: "Row 1" },
+              { count: 5, label: "Row 2" },
+              { count: 5, label: "Row 3" },
+              { count: 5, label: "Row 4" },
+            ],
+            perRow: 5,
+            caption: "4 equal rows of counters.",
+          }),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Arrays",
+                statement: "4 rows of 5 → 4 × 5 = 20.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Count rows and columns: 4 rows, 5 in each.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "4 × 5 = 20 counters.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "4 × 5 = 20",
+            commonErrors: ["Counting columns as 4 instead of rows."],
+          },
+        },
       ],
     },
     {
@@ -209,6 +263,21 @@ export const lesson53: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore arrays, groups and two-step problems as part of multiplication and division facts. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Two-step problems",
+                  columns: ["Step", "Working", "Result"],
+                  rows: [
+                    ["1", "3 bags × 4 pens", "12 pens"],
+                    ["2", "12 pens + 6 pens", "18 pens"],
+                  ],
+                },
+              ],
+              caption:
+                "Two-step problems need two calculations — do them in order.",
+            },
           },
           {
             heading: "How to succeed",
@@ -373,6 +442,51 @@ export const lesson53: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Put it in order",
+          },
+        },
+        {
+          id: "edpm2-u5-l3c2q6",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The picture shows Amara's 3 packs of biscuits, 8 in each pack. She eats 5 biscuits. How many biscuits does she have left?",
+          figure: objectGroupsFigure({
+            groups: [
+              { count: 8, label: "Pack 1" },
+              { count: 8, label: "Pack 2" },
+              { count: 8, label: "Pack 3" },
+            ],
+            perRow: 8,
+            caption: "3 packs with 8 biscuits in each.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Biscuits left", answer: 19 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Two-step problem",
+                statement: "Step 1: 3 × 8 = 24. Step 2: 24 − 5 = 19.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "First find the total: 3 × 8 = 24.",
+                working: "24",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Then subtract: 24 − 5 = 19.",
+                working: "19",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 19 biscuits.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "19",
+            commonErrors: ["Doing 3 − 5 first — the steps must be in order."],
           },
         },
       ],

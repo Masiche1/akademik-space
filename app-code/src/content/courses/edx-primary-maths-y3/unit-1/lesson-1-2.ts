@@ -35,6 +35,20 @@ export const lesson12: Lesson = {
           {
             heading: "Partition method",
             body: "Split both numbers into hundreds, tens and ones. Add hundreds to hundreds, tens to tens, ones to ones, then combine. 356 + 243 = (300 + 200) + (50 + 40) + (6 + 3) = 500 + 90 + 9 = 599.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  columns: ["", "Hundreds", "Tens", "Ones"],
+                  rows: [
+                    ["356", "300", "50", "6"],
+                    ["243", "200", "40", "3"],
+                    ["Total", "500", "90", "9"],
+                  ],
+                  strongRows: [2],
+                },
+              ],
+            },
           },
           {
             heading: "Compensation method",
@@ -43,6 +57,59 @@ export const lesson12: Lesson = {
           {
             heading: "Adding near 1000",
             body: "For totals near 1000, use 1000 as a stepping stone: 956 + 78 = 956 + 44 = 1000, then 1000 + 34 = 1034. Or partition: 900 + 70 = 970, 56 + 8 = 64, 970 + 64 = 1034. Both methods check each other.",
+            figure: {
+              kind: "geometry",
+              view: { x: [945, 1050], y: [-2, 3.5] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [950, 0],
+                    [1040, 0],
+                  ],
+                },
+                { t: "label", at: [950, 0], text: "950", offset: [0, -0.8] },
+                { t: "label", at: [1000, 0], text: "1000", offset: [0, -0.8] },
+                { t: "label", at: [1040, 0], text: "1040", offset: [0, -0.8] },
+                {
+                  t: "point",
+                  at: [956, 0],
+                  label: "956",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [1000, 0],
+                  label: "1000",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [1034, 0],
+                  label: "1034",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [956, 0.5],
+                    [978, 1.4],
+                    [1000, 0.5],
+                  ],
+                  label: "+44",
+                },
+                {
+                  t: "curve",
+                  points: [
+                    [1000, 0.5],
+                    [1017, 1.4],
+                    [1034, 0.5],
+                  ],
+                  label: "+34",
+                },
+              ],
+              caption: "$956 + 44 = 1000$, then $1000 + 34 = 1034$.",
+            },
           },
         ],
         keyFormulas: [
@@ -56,6 +123,20 @@ export const lesson12: Lesson = {
           problem: "Work out 467 + 285.",
           solution:
             "467 = 400 + 60 + 7; 285 = 200 + 80 + 5. Hundreds: 600. Tens: 140. Ones: 12. Total: 600 + 140 + 12 = 752.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["", "Hundreds", "Tens", "Ones"],
+                rows: [
+                  ["467", "400", "60", "7"],
+                  ["285", "200", "80", "5"],
+                  ["Total", "600", "140", "12"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -253,6 +334,53 @@ export const lesson12: Lesson = {
             commonErrors: ["Estimating far off — rounding incorrectly."],
           },
         },
+        {
+          id: "edpm3-u1-add-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the part sums when two numbers are added by partitioning. What is the total?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["", "Hundreds", "Tens", "Ones"],
+                rows: [
+                  ["First number", "300", "60", "5"],
+                  ["Second number", "200", "70", "8"],
+                  ["Part sums", "500", "130", "13"],
+                ],
+                strongRows: [2],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total", answer: 643, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Partition add",
+                statement: "500 + 130 + 13 = 643.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Combine the part sums: 500 + 130 = 630, 630 + 13 = 643.",
+                working: "500 + 130 + 13 = 643",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Total = 643.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "643",
+            commonErrors: [
+              "Adding 500 + 130 + 13 as 5 + 13 + 13 — dropping the zeros.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -264,6 +392,41 @@ export const lesson12: Lesson = {
           {
             heading: "Totals over 1000",
             body: "When hundreds add past 900, you cross into four digits. 650 + 400 = 1050. 780 + 350 = 1130. The thousands digit appears — 1050 is one thousand, fifty.",
+            figure: {
+              kind: "geometry",
+              view: { x: [590, 1210], y: [-2, 3] },
+              elements: [
+                {
+                  t: "line",
+                  through: [
+                    [600, 0],
+                    [1200, 0],
+                  ],
+                },
+                { t: "label", at: [600, 0], text: "600", offset: [0, -0.8] },
+                { t: "label", at: [1000, 0], text: "1000", offset: [0, -0.8] },
+                { t: "label", at: [1200, 0], text: "1200", offset: [0, -0.8] },
+                {
+                  t: "point",
+                  at: [650, 0],
+                  label: "650",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [1050, 0],
+                  label: "1050",
+                  labelOffset: [0, -0.9],
+                },
+                {
+                  t: "point",
+                  at: [1130, 0],
+                  label: "1130",
+                  labelOffset: [0, -0.9],
+                },
+              ],
+              caption: "Totals past 1000 need a thousands digit.",
+            },
           },
           {
             heading: "Adding three numbers",
@@ -284,6 +447,58 @@ export const lesson12: Lesson = {
         workedExample: {
           problem: "Work out 640 + 380.",
           solution: "640 + 360 = 1000, then 1000 + 20 = 1020.",
+          figure: {
+            kind: "geometry",
+            view: { x: [590, 1090], y: [-2, 3.5] },
+            elements: [
+              {
+                t: "line",
+                through: [
+                  [600, 0],
+                  [1080, 0],
+                ],
+              },
+              { t: "label", at: [600, 0], text: "600", offset: [0, -0.8] },
+              { t: "label", at: [1000, 0], text: "1000", offset: [0, -0.8] },
+              { t: "label", at: [1080, 0], text: "1080", offset: [0, -0.8] },
+              {
+                t: "point",
+                at: [640, 0],
+                label: "640",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [1000, 0],
+                label: "1000",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "point",
+                at: [1020, 0],
+                label: "1020",
+                labelOffset: [0, -0.9],
+              },
+              {
+                t: "curve",
+                points: [
+                  [640, 0.5],
+                  [820, 1.4],
+                  [1000, 0.5],
+                ],
+                label: "+360",
+              },
+              {
+                t: "curve",
+                points: [
+                  [1000, 0.5],
+                  [1010, 1.4],
+                  [1020, 0.5],
+                ],
+                label: "+20",
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -485,6 +700,52 @@ export const lesson12: Lesson = {
             ],
             finalAnswer: "950; 450; estimate 900-1000 (actual 950)",
             commonErrors: ["Rounding 450 inconsistently."],
+          },
+        },
+        {
+          id: "edpm3-u1-am-q5",
+          difficulty: "foundation",
+          totalMarks: 2,
+          stem: "The table shows the items a school ordered. How many items are ordered altogether?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "School order",
+                columns: ["Item", "Number ordered"],
+                rows: [
+                  ["Exercise books", "450"],
+                  ["Pencils", "320"],
+                  ["Rulers", "180"],
+                ],
+                strongRows: [],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Total items", answer: 950, tolerance: 0 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Multi-step addition",
+                statement: "450 + 320 + 180 = 950.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Add in a friendly order: 450 + 180 = 630, then 630 + 320 = 950.",
+                working: "450 + 320 + 180 = 950",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Total = 950 items.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "950",
+            commonErrors: ["Adding only two of the three rows."],
           },
         },
       ],

@@ -236,16 +236,59 @@ export const lesson33: Lesson = {
                 part: "c",
               },
             ],
-                        levels: [
-                          { level: "Level 2", marks: "1-2", descriptor: "Accurate response earning full credit for this part.", part: "a" },
-                          { level: "Level 1", marks: "0", descriptor: "Partial or no credit.", part: "a" },
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "b" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "b" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "b" },
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "c" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "c" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "c" },
-                        ],
+            levels: [
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor:
+                  "Accurate response earning full credit for this part.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial or no credit.",
+                part: "a",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "b",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "c",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "c",
+              },
+            ],
             finalAnswer:
               "e.g. Hook: 'Every morning, millions of students wear outfits chosen by adults.' Points: self-expression, equality, comfort. Close: 'Sign the petition / talk to your headteacher.'",
             commonErrors: ["No hook.", "Points not distinct."],
@@ -465,16 +508,59 @@ export const lesson33: Lesson = {
                 part: "c",
               },
             ],
-                        levels: [
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "a" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "a" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "a" },
-                          { level: "Level 3", marks: "2-3", descriptor: "Secure, accurate and well-explained response for this part.", part: "b" },
-                          { level: "Level 2", marks: "1", descriptor: "Partial credit — incomplete or loosely explained.", part: "b" },
-                          { level: "Level 1", marks: "0", descriptor: "No creditable response.", part: "b" },
-                          { level: "Level 2", marks: "1-2", descriptor: "Accurate response earning full credit for this part.", part: "c" },
-                          { level: "Level 1", marks: "0", descriptor: "Partial or no credit.", part: "c" },
-                        ],
+            levels: [
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "a",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "a",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "a",
+              },
+              {
+                level: "Level 3",
+                marks: "2-3",
+                descriptor:
+                  "Secure, accurate and well-explained response for this part.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1",
+                descriptor: "Partial credit — incomplete or loosely explained.",
+                part: "b",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "No creditable response.",
+                part: "b",
+              },
+              {
+                level: "Level 2",
+                marks: "1-2",
+                descriptor:
+                  "Accurate response earning full credit for this part.",
+                part: "c",
+              },
+              {
+                level: "Level 1",
+                marks: "0",
+                descriptor: "Partial or no credit.",
+                part: "c",
+              },
+            ],
             finalAnswer:
               "e.g. 'Uniforms reduce bullying based on appearance (evidence: studies). Opposition may argue uniforms suppress individuality — rebuttal: individuality expressed through choices within uniform policy.'",
             commonErrors: ["No evidence.", "Weak rebuttal."],

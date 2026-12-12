@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { graphFigure } from "../../cie-igcse-maths/figures.ts";
 
 export const lesson141: Lesson = {
   id: "cial-m-u4-lesson-4-1",
@@ -42,6 +43,29 @@ export const lesson141: Lesson = {
           {
             heading: "Basic integration",
             body: "$\\int x^n\\,dx = \\frac{x^{n+1}}{n+1} + c$ for $n \\ne -1$. Special case: $\\int \\frac{1}{x}\\,dx = \\ln|x| + c$. Integration reverses differentiation.",
+            figure: graphFigure({
+              x: [-3, 3],
+              y: [-2, 11],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 2, b: 0 },
+                  label: "$f(x)=2x$",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 3 },
+                  dashed: true,
+                  label: "$F(x)=x^2+3$",
+                },
+              ],
+              points: [
+                { at: [2, 4], label: "$(2,4)$", labelOffset: [0.5, -0.7] },
+                { at: [2, 7], label: "$(2,7)$", labelOffset: [0.6, 0.3] },
+              ],
+              caption:
+                "$\\int 2x\\,dx = x^2 + c$: infinitely many curves $F(x)=x^2+c$ all have derivative $2x$ — hence $+c$.",
+            }),
           },
           {
             heading: "The constant of integration",
@@ -336,8 +360,7 @@ export const lesson141: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$x^6 - x^4 + x^2 + c$ by term-by-term integration.",
+                reasoning: "$x^6 - x^4 + x^2 + c$ by term-by-term integration.",
                 marks: 1,
                 markCode: "M",
               },
@@ -346,7 +369,11 @@ export const lesson141: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Correct answer with $+c$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Correct answer with $+c$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$x^6 - x^4 + x^2 + c$",
             commonErrors: ["Omitting $+c$."],
@@ -422,7 +449,8 @@ export const lesson141: Lesson = {
               {
                 kind: "technique",
                 name: "Reverse chain",
-                statement: "$\\int 9(x-2)^5 dx = 9\\cdot\\frac{(x-2)^6}{6} = \\frac{3}{2}(x-2)^6$.",
+                statement:
+                  "$\\int 9(x-2)^5 dx = 9\\cdot\\frac{(x-2)^6}{6} = \\frac{3}{2}(x-2)^6$.",
               },
             ],
             steps: [
@@ -495,7 +523,8 @@ export const lesson141: Lesson = {
               {
                 kind: "technique",
                 name: "Simplify first",
-                statement: "$\\frac{x^2-1}{x^2} = 1 - x^{-2}$, integrate term by term.",
+                statement:
+                  "$\\frac{x^2-1}{x^2} = 1 - x^{-2}$, integrate term by term.",
               },
             ],
             steps: [
@@ -507,7 +536,9 @@ export const lesson141: Lesson = {
               },
             ],
             finalAnswer: "**(b)** $x + \\frac{1}{x} + c$",
-            commonErrors: ["Integrating $x^{-2}$ as $-x^{-1}$ with wrong sign."],
+            commonErrors: [
+              "Integrating $x^{-2}$ as $-x^{-1}$ with wrong sign.",
+            ],
           },
         },
         {
@@ -607,8 +638,16 @@ export const lesson141: Lesson = {
           totalMarks: 9,
           stem: "Indefinite integration.",
           parts: [
-            { label: "a", prompt: "State the integral of $x^n$ for $n \\ne -1$.", marks: 1 },
-            { label: "b", prompt: "State the integral of $\\frac{1}{x}$.", marks: 1 },
+            {
+              label: "a",
+              prompt: "State the integral of $x^n$ for $n \\ne -1$.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "State the integral of $\\frac{1}{x}$.",
+              marks: 1,
+            },
             {
               label: "c",
               prompt: "Find $\\int (4x^3 - 6x^2 + 2)\\,dx$.",
@@ -679,6 +718,63 @@ export const lesson141: Lesson = {
               "(a) $\\frac{x^{n+1}}{n+1}+c$ (b) $\\ln|x|+c$ (c) $x^4-2x^3+2x+c$ (d) $2(x-1)^4+c$",
           },
         },
+        {
+          id: "cial-m-u4-ii-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows values of $f(x) = 2x + 1$ and $F(x) = \\int f(x)\\,dx$ with $c = 0$. Complete the table by finding $F(4)$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Values of $f$ and its integral $F$",
+                columns: ["$x$", "$f(x)=2x+1$", "$F(x)$"],
+                rows: [
+                  ["0", "1", "0"],
+                  ["1", "3", "2"],
+                  ["2", "5", "6"],
+                  ["3", "7", "12"],
+                  ["4", "9", "?"],
+                ],
+              },
+            ],
+            caption: "$F(x)=x^2+x$ — check by differentiating.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "F(4)", answer: 20 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Integration reverses differentiation",
+                statement:
+                  "$\\int(2x+1)\\,dx = x^2+x+c$; with $c=0$, $F(4)=20$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Integrate: $F(x)=x^2+x$ (constant zero since $F(0)=0$).",
+                working: "F(x) = x^2+x",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$F(4)=16+4=20$ — matches the pattern $0,2,6,12,20$.",
+                working: "F(4) = 20",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$F(4) = 20$",
+            commonErrors: [
+              "Writing $F(4)=8$ — must integrate $2x+1$, not just $2x$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -694,10 +790,65 @@ export const lesson141: Lesson = {
           {
             heading: "Area between curve and axis",
             body: "If f(x) ≥ 0 on [a,b], $\\int_a^b f(x)\\,dx$ gives area. If f changes sign, split at zeros and add absolute areas.",
+            figure: graphFigure({
+              x: [-1, 4],
+              y: [-1, 10],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                  label: "$y=x^2$",
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [0, -1],
+                    [0, 10],
+                  ],
+                  dashed: true,
+                },
+                {
+                  kind: "points",
+                  points: [
+                    [3, -1],
+                    [3, 10],
+                  ],
+                  dashed: true,
+                },
+              ],
+              points: [
+                { at: [0, 0], label: "$(0,0)$", labelOffset: [0.5, -0.7] },
+                { at: [3, 9], label: "$(3,9)$", labelOffset: [0.5, 0.3] },
+              ],
+              caption:
+                "Area under $y=x^2$ from $x=0$ to $x=3$ equals $\\int_0^3 x^2\\,dx$.",
+            }),
           },
           {
             heading: "Area between two curves",
             body: "Area between y = f(x) (top) and y = g(x) (bottom): $\\int_a^b [f(x) - g(x)]\\,dx$ where a, b are intersection x-coordinates.",
+            figure: graphFigure({
+              x: [-2, 2.5],
+              y: [-1, 2.5],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                  label: "$y=x^2$",
+                },
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 1, b: 0 },
+                  label: "$y=x$",
+                },
+              ],
+              points: [
+                { at: [0, 0], label: "$(0,0)$", labelOffset: [0.5, -0.7] },
+                { at: [1, 1], label: "$(1,1)$", labelOffset: [0.6, 0.4] },
+              ],
+              caption:
+                "Between $x=0$ and $x=1$, $x$ lies above $x^2$: area $=\\int_0^1(x-x^2)\\,dx$.",
+            }),
           },
         ],
         keyFormulas: [
@@ -711,6 +862,38 @@ export const lesson141: Lesson = {
           problem: "Find the area under $y = x^2$ from x = 0 to 3.",
           solution:
             "$\\int_0^3 x^2\\,dx = [\\frac{x^3}{3}]_0^3 = \\frac{27}{3} - 0 = 9$ square units.",
+          figure: graphFigure({
+            x: [-1, 4],
+            y: [-1, 10],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                label: "$y=x^2$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [0, -1],
+                  [0, 10],
+                ],
+                dashed: true,
+              },
+              {
+                kind: "points",
+                points: [
+                  [3, -1],
+                  [3, 10],
+                ],
+                dashed: true,
+              },
+            ],
+            points: [
+              { at: [0, 0], label: "$(0,0)$", labelOffset: [0.5, -0.7] },
+              { at: [3, 9], label: "$(3,9)$", labelOffset: [0.5, 0.3] },
+            ],
+            caption: "Shaded region: $\\int_0^3 x^2\\,dx = 9$.",
+          }),
         },
       },
       questions: [
@@ -927,7 +1110,9 @@ export const lesson141: Lesson = {
               },
             ],
             finalAnswer: "**(d)** $9$",
-            commonErrors: ["Using $2x$ antiderivative $2x^2$ without dividing."],
+            commonErrors: [
+              "Using $2x$ antiderivative $2x^2$ without dividing.",
+            ],
           },
         },
         {
@@ -946,8 +1131,7 @@ export const lesson141: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$[x^3+x]_1^2 = (8+2) - (1+1) = 8$.",
+                reasoning: "$[x^3+x]_1^2 = (8+2) - (1+1) = 8$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1029,7 +1213,8 @@ export const lesson141: Lesson = {
               {
                 kind: "technique",
                 name: "Area under curve",
-                statement: "$\\int_0^2 x^2 dx = [\\frac{x^3}{3}]_0^2 = \\frac{8}{3}$.",
+                statement:
+                  "$\\int_0^2 x^2 dx = [\\frac{x^3}{3}]_0^2 = \\frac{8}{3}$.",
               },
             ],
             steps: [
@@ -1040,7 +1225,9 @@ export const lesson141: Lesson = {
               },
             ],
             finalAnswer: "**(d)** $\\frac{8}{3}$",
-            commonErrors: ["Forgetting to subtract lower limit gives same here but method matters."],
+            commonErrors: [
+              "Forgetting to subtract lower limit gives same here but method matters.",
+            ],
           },
         },
         {
@@ -1102,7 +1289,11 @@ export const lesson141: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$= \\frac{4}{3}$ units².", marks: 1, markCode: "A" },
+              {
+                reasoning: "$= \\frac{4}{3}$ units².",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$\\frac{4}{3}$",
             commonErrors: ["Integrating without the negative sign."],
@@ -1128,13 +1319,13 @@ export const lesson141: Lesson = {
               {
                 kind: "technique",
                 name: "Area between curves",
-                statement: "On [0,1], $x \\ge x^2$ so integrate top minus bottom.",
+                statement:
+                  "On [0,1], $x \\ge x^2$ so integrate top minus bottom.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "Top minus bottom: $\\int_0^1 (x - x^2)\\,dx$.",
+                reasoning: "Top minus bottom: $\\int_0^1 (x - x^2)\\,dx$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1159,8 +1350,7 @@ export const lesson141: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$= (\\frac{8}{3} + 4) - 0 = \\frac{20}{3}$.",
+                reasoning: "$= (\\frac{8}{3} + 4) - 0 = \\frac{20}{3}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1189,7 +1379,11 @@ export const lesson141: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "$k^2 = 16 \\Rightarrow k = 4$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$k^2 = 16 \\Rightarrow k = 4$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$k = 4$",
             commonErrors: ["Taking the negative root."],
@@ -1218,7 +1412,8 @@ export const lesson141: Lesson = {
               {
                 kind: "definition",
                 name: "Signed area",
-                statement: "Definite integral gives signed area; negative parts subtract.",
+                statement:
+                  "Definite integral gives signed area; negative parts subtract.",
               },
             ],
             steps: [
@@ -1238,7 +1433,11 @@ export const lesson141: Lesson = {
           totalMarks: 10,
           stem: "Definite integrals and areas.",
           parts: [
-            { label: "a", prompt: "Evaluate $\\int_0^2 (3x^2 - 2x)\\,dx$.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Evaluate $\\int_0^2 (3x^2 - 2x)\\,dx$.",
+              marks: 3,
+            },
             {
               label: "b",
               prompt: "Find the area under $y = x^2$ from $x = 1$ to $x = 3$.",
@@ -1300,13 +1499,88 @@ export const lesson141: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$= [\\frac{x^2}{2} - \\frac{x^3}{3}]_0^1 = \\frac{1}{6}$.",
+                reasoning:
+                  "$= [\\frac{x^2}{2} - \\frac{x^3}{3}]_0^1 = \\frac{1}{6}$.",
                 marks: 1,
                 markCode: "M",
               },
               { part: "c", reasoning: "Correct.", marks: 1, markCode: "A" },
             ],
             finalAnswer: "(a) 4 (b) 26/3 (c) 1/6",
+          },
+        },
+        {
+          id: "cial-m-u4-di-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The diagram shows the region under $y = x^2$ between $x = 1$ and $x = 2$. Find the area of this region.",
+          figure: graphFigure({
+            x: [-0.5, 2.5],
+            y: [-0.5, 5],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 1, b: 0, c: 0 },
+                label: "$y=x^2$",
+              },
+              {
+                kind: "points",
+                points: [
+                  [1, -0.5],
+                  [1, 5],
+                ],
+                dashed: true,
+              },
+              {
+                kind: "points",
+                points: [
+                  [2, -0.5],
+                  [2, 5],
+                ],
+                dashed: true,
+              },
+            ],
+            points: [
+              { at: [1, 1], label: "$(1,1)$", labelOffset: [0.5, -0.7] },
+              { at: [2, 4], label: "$(2,4)$", labelOffset: [0.5, 0.3] },
+            ],
+            caption: "Area $=\\int_1^2 x^2\\,dx$.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "area", answer: 2.3333, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Definite integral as area",
+                statement: "$A=\\int_1^2 x^2\\,dx = [\\frac{x^3}{3}]_1^2$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Integrate: $[\\frac{x^3}{3}]_1^2 = \\frac{8}{3} - \\frac{1}{3}$.",
+                working: "\\frac{8}{3}-\\frac{1}{3}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$A = \\frac{7}{3} \\approx 2.33$.",
+                working: "A = \\frac73",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Correct numerical value.",
+                working: "2.333",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$\\frac{7}{3} \\approx 2.33$ square units",
+            commonErrors: ["Evaluating $[x^3]_1^2$ without dividing by 3."],
           },
         },
       ],
@@ -1325,6 +1599,23 @@ export const lesson141: Lesson = {
           {
             heading: "Applications",
             body: "If $a = \\frac{d^2s}{dt^2}$, integrate twice: $v = \\int a\\,dt + c_1$, $s = \\int v\\,dt + c_2$. Constants determined by initial conditions.",
+            figure: graphFigure({
+              x: [0, 2.2],
+              y: [0, 15],
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "quadratic", a: 3, b: 0, c: 2 },
+                  label: "$v(t)=3t^2+2$",
+                },
+              ],
+              points: [
+                { at: [0, 2], label: "$(0,2)$", labelOffset: [0.5, -0.7] },
+                { at: [2, 14], label: "$(2,14)$", labelOffset: [0.6, 0.3] },
+              ],
+              caption:
+                "The area under the $v$–$t$ graph gives displacement $s$.",
+            }),
           },
           {
             heading: "Checking answers",
@@ -1343,6 +1634,22 @@ export const lesson141: Lesson = {
             "A particle has acceleration $a = 6t$. If $v(0) = 2$ and $s(0) = 0$, find v and s.",
           solution:
             "$v = \\int 6t\\,dt + c_1 = 3t^2 + 2$. $s = \\int (3t^2+2)\\,dt = t^3 + 2t$.",
+          figure: graphFigure({
+            x: [0, 2.2],
+            y: [0, 15],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 3, b: 0, c: 2 },
+                label: "$v(t)=3t^2+2$",
+              },
+            ],
+            points: [
+              { at: [0, 2], label: "$(0,2)$", labelOffset: [0.5, -0.7] },
+              { at: [2, 14], label: "$(2,14)$", labelOffset: [0.6, 0.3] },
+            ],
+            caption: "$v(t)=3t^2+2$ from $v=\\int 6t\\,dt+c_1$ with $v(0)=2$.",
+          }),
         },
       },
       questions: [
@@ -1639,7 +1946,8 @@ export const lesson141: Lesson = {
               {
                 kind: "technique",
                 name: "Substitution",
-                statement: "$u = x^2+1$ gives $\\frac{1}{2}\\int u^3 du = \\frac{u^4}{8}$... wait, recheck: $\\frac{1}{2}\\cdot\\frac{u^4}{4} = \\frac{u^4}{8}$? No — $du=2xdx$ so integrand $= \\frac{1}{2}u^3 du$, integral $= \\frac{u^4}{8}$? $\\frac12 \\times \\frac{u^4}{4} = \\frac{u^4}{8}$.",
+                statement:
+                  "$u = x^2+1$ gives $\\frac{1}{2}\\int u^3 du = \\frac{u^4}{8}$... wait, recheck: $\\frac{1}{2}\\cdot\\frac{u^4}{4} = \\frac{u^4}{8}$? No — $du=2xdx$ so integrand $= \\frac{1}{2}u^3 du$, integral $= \\frac{u^4}{8}$? $\\frac12 \\times \\frac{u^4}{4} = \\frac{u^4}{8}$.",
               },
             ],
             steps: [
@@ -1670,8 +1978,7 @@ export const lesson141: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "$v = \\int -6t\\,dt + 10 = -3t^2 + 10$.",
+                reasoning: "$v = \\int -6t\\,dt + 10 = -3t^2 + 10$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1713,7 +2020,8 @@ export const lesson141: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$= \\frac{1}{2} \\cdot \\frac{u^4}{4} = \\frac{u^4}{8}$.",
+                reasoning:
+                  "$= \\frac{1}{2} \\cdot \\frac{u^4}{4} = \\frac{u^4}{8}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1736,7 +2044,10 @@ export const lesson141: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Displacement (signed); total distance needs splitting at zeros" },
+              {
+                id: "a",
+                text: "Displacement (signed); total distance needs splitting at zeros",
+              },
               { id: "b", text: "The acceleration" },
               { id: "c", text: "The speed at each instant" },
               { id: "d", text: "Always the total distance travelled" },
@@ -1759,7 +2070,8 @@ export const lesson141: Lesson = {
                 markCode: "M",
               },
             ],
-            finalAnswer: "**(a)** Signed displacement; split at zeros for distance",
+            finalAnswer:
+              "**(a)** Signed displacement; split at zeros for distance",
             commonErrors: ["Confusing displacement with distance."],
           },
         },
@@ -1832,7 +2144,11 @@ export const lesson141: Lesson = {
                 marks: 1,
                 markCode: "M",
               },
-              { reasoning: "Distance $= 6 + 6 = 12$ m.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Distance $= 6 + 6 = 12$ m.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$12$ m",
             commonErrors: ["Reporting displacement 0 instead of distance."],
@@ -1846,7 +2162,10 @@ export const lesson141: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Differentiate it — you should recover the integrand" },
+              {
+                id: "a",
+                text: "Differentiate it — you should recover the integrand",
+              },
               { id: "b", text: "Evaluate it at $x = 0$" },
               { id: "c", text: "Differentiate twice" },
               { id: "d", text: "Substitute $x = 1$ only" },
@@ -1895,7 +2214,8 @@ export const lesson141: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "$= \\frac{1}{3} \\cdot \\frac{2}{3}u^{3/2} = \\frac{2}{9}u^{3/2}$.",
+                reasoning:
+                  "$= \\frac{1}{3} \\cdot \\frac{2}{3}u^{3/2} = \\frac{2}{9}u^{3/2}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1928,7 +2248,8 @@ export const lesson141: Lesson = {
             },
             {
               label: "c",
-              prompt: "A particle has $a = 4t$, $v(0) = -1$, $s(0) = 0$. Find $v(2)$ and $s(2)$.",
+              prompt:
+                "A particle has $a = 4t$, $v(0) = -1$, $s(0) = 0$. Find $v(2)$ and $s(2)$.",
               marks: 3,
             },
             {
@@ -1974,11 +2295,17 @@ export const lesson141: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$s = \\frac{2t^3}{3} - t$, so $s(2) = \\frac{16}{3} - 2 = \\frac{10}{3}$.",
+                reasoning:
+                  "$s = \\frac{2t^3}{3} - t$, so $s(2) = \\frac{16}{3} - 2 = \\frac{10}{3}$.",
                 marks: 1,
                 markCode: "M",
               },
-              { part: "c", reasoning: "Both correct.", marks: 1, markCode: "A" },
+              {
+                part: "c",
+                reasoning: "Both correct.",
+                marks: 1,
+                markCode: "A",
+              },
               {
                 part: "d",
                 reasoning: "Differentiate the result.",
@@ -1994,6 +2321,66 @@ export const lesson141: Lesson = {
             ],
             finalAnswer:
               "(a) u=x²−3 (b) (x²−3)⁶/6+c (c) v(2)=7, s(2)=10/3 (d) differentiate",
+          },
+        },
+        {
+          id: "cial-m-u4-ia-q17",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The graph shows the velocity $v(t) = 3t^2 + 2$ of a particle, where $v$ is in m/s and $t$ in seconds. The distance travelled in the first 2 seconds equals the area under the graph. Find this distance.",
+          figure: graphFigure({
+            x: [0, 2.2],
+            y: [0, 15],
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "quadratic", a: 3, b: 0, c: 2 },
+                label: "$v(t)=3t^2+2$",
+              },
+            ],
+            points: [
+              { at: [0, 2], label: "$(0,2)$", labelOffset: [0.5, -0.7] },
+              { at: [2, 14], label: "$(2,14)$", labelOffset: [0.6, 0.3] },
+            ],
+            caption:
+              "Distance $=\\int_0^2 v(t)\\,dt$ — the area under the $v$–$t$ curve.",
+          }),
+          response: {
+            type: "numeric",
+            parts: [{ label: "distance", answer: 12, unit: "m" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Kinematics",
+                statement:
+                  "Displacement $s=\\int v\\,dt$; distance = area under $v$–$t$ graph.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Distance $=\\int_0^2 (3t^2+2)\\,dt = [t^3+2t]_0^2$.",
+                working: "[t^3+2t]_0^2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$= (8 + 4) - 0 = 12$.",
+                working: "8+4=12",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Distance $= 12$ m.",
+                working: "12 \\text{ m}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$12$ m",
+            commonErrors: ["Using $v(2)=14$ as the distance — must integrate."],
           },
         },
       ],

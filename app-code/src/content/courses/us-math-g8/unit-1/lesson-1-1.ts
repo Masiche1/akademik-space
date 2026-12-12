@@ -69,6 +69,20 @@ export const lesson11: Lesson = {
           problem: "Write $0.\\overline{7}$ as a fraction.",
           solution:
             "Let $x = 0.\\overline{7}$. Then $10x = 7.\\overline{7}$. Subtract: $10x - x = 7$, so $9x = 7$ and $x = \\frac{7}{9}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Real number classification",
+                columns: ["Type", "Examples"],
+                rows: [
+                  ["Rational", "$\\frac{3}{4}, -2, 0.5$"],
+                  ["Irrational", "$\\sqrt{2}, \\pi, \\sqrt{90}$"],
+                ],
+              },
+            ],
+            caption: "Irrationals cannot be written as a ratio of integers.",
+          },
         },
       },
       questions: [
@@ -337,6 +351,112 @@ export const lesson11: Lesson = {
               "In (d) the reason must mention that $12$ is not a perfect square.",
           },
         },
+        {
+          id: "m8-u1-classify-real-numbers-q5",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "According to the figure, which number is irrational?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Candidates",
+                columns: ["Number", "Type"],
+                rows: [
+                  ["$\\frac{7}{8}$", "Rational"],
+                  ["$\\sqrt{5}$", "Irrational"],
+                  ["$-3.25$", "Rational"],
+                  ["$0.\\overline{3}$", "Rational"],
+                ],
+              },
+            ],
+            caption:
+              "Irrationals have non-repeating, non-terminating decimals.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\frac{7}{8}$" },
+              { id: "b", text: "$\\sqrt{5}$" },
+              { id: "c", text: "$-3.25$" },
+              { id: "d", text: "$0.\\overline{3}$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Irrational number",
+                statement:
+                  "Cannot be expressed as $\\frac{a}{b}$ with integers $a, b$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sqrt{5}$ is irrational; the others are rational.",
+                working: "sqrt(5)",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $\\sqrt{5}$",
+            commonErrors: ["Thinking all decimals are irrational."],
+          },
+        },
+        {
+          id: "m8-u1-classify-real-numbers-q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table classifies four numbers. How many are rational?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Classification",
+                columns: ["Number", "Rational?"],
+                rows: [
+                  ["$\\sqrt{16}$", "Yes ($=4$)"],
+                  ["$\\pi$", "No"],
+                  ["$0.75$", "Yes"],
+                  ["$\\sqrt{2}$", "No"],
+                ],
+              },
+            ],
+            caption: "Perfect-square roots are rational.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Count", answer: 2 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Rational number",
+                statement: "Expressible as a ratio of integers.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$\\sqrt{16} = 4$ and $0.75$ are rational: $2$ total.",
+                working: "2",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State answer.",
+                working: "2",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$2$",
+            commonErrors: ["Counting $\\sqrt{16}$ as irrational."],
+          },
+        },
       ],
     },
     {
@@ -370,6 +490,21 @@ export const lesson11: Lesson = {
             "Between which two consecutive integers is $\\sqrt{58}$? Estimate it to the nearest tenth.",
           solution:
             "$7^2 = 49$ and $8^2 = 64$, so $7 < \\sqrt{58} < 8$. Try $7.6^2 = 57.76$ and $7.7^2 = 59.29$, so $\\sqrt{58}$ is between $7.6$ and $7.7$. Since $7.65^2 = 58.5225 > 58$, $\\sqrt{58} < 7.65$, so $\\sqrt{58} \\approx 7.6$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Bounding $\\sqrt{90}$",
+                columns: ["Check", "Result"],
+                rows: [
+                  ["$9^2$", "$81 < 90$"],
+                  ["$10^2$", "$100 > 90$"],
+                  ["$\\sqrt{90}$ lies between", "$9$ and $10$"],
+                ],
+              },
+            ],
+            caption: "Use perfect squares to bound a root.",
+          },
         },
       },
       questions: [
@@ -635,6 +770,109 @@ export const lesson11: Lesson = {
               "Rounding to $9.4$ because $9.4^2$ is closer to $90$ than expected.",
             ],
             examinerNote: "In (c) follow through from the answer to (b) (ft).",
+          },
+        },
+        {
+          id: "m8-u1-approximate-order-irrationals-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table bounds $\\sqrt{50}$. Between which two consecutive integers does $\\sqrt{50}$ lie?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Bounding $\\sqrt{50}$",
+                columns: ["Check", "Result"],
+                rows: [
+                  ["$7^2$", "$49 < 50$"],
+                  ["$8^2$", "$64 > 50$"],
+                  ["$\\sqrt{50}$ lies between", "$7$ and $8$"],
+                ],
+              },
+            ],
+            caption: "Compare with nearby perfect squares.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "Lower integer", answer: 7 },
+              { label: "Upper integer", answer: 8 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Bounding with perfect squares",
+                statement: "If $n^2 < p < (n+1)^2$ then $n < \\sqrt{p} < n+1$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$49 < 50 < 64$, so $7 < \\sqrt{50} < 8$.",
+                working: "7 and 8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State both integers.",
+                working: "7, 8",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Between $7$ and $8$",
+            commonErrors: ["Using $\\sqrt{50} \\approx 25$ by halving."],
+          },
+        },
+        {
+          id: "m8-u1-approximate-order-irrationals-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "Which ordering is correct according to the figure?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Approximate values",
+                columns: ["Number", "Approximation"],
+                rows: [
+                  ["$\\sqrt{10}$", "$3.16$"],
+                  ["$\\sqrt{17}$", "$4.12$"],
+                  ["$\\pi$", "$3.14$"],
+                ],
+              },
+            ],
+            caption: "Compare the approximations.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "$\\sqrt{10} < \\pi < \\sqrt{17}$" },
+              { id: "b", text: "$\\pi < \\sqrt{10} < \\sqrt{17}$" },
+              { id: "c", text: "$\\sqrt{17} < \\sqrt{10} < \\pi$" },
+              { id: "d", text: "$\\sqrt{10} < \\sqrt{17} < \\pi$" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Ordering irrationals",
+                statement: "Compare decimal approximations.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "$\\pi \\approx 3.14 < 3.16 < 4.12$.",
+                working: "3.14 < 3.16 < 4.12",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** $\\pi < \\sqrt{10} < \\sqrt{17}$",
+            commonErrors: ["Comparing radicands instead of roots."],
           },
         },
       ],

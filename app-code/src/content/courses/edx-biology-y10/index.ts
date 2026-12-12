@@ -18,6 +18,17 @@ export const edxBiologyY10: Course = {
   framework: "Pearson Edexcel International GCSE Biology (4BI1)",
   description:
     "International GCSE Biology, first year: cells, enzymes and transport across membranes; photosynthesis, digestion and circulation; and respiration, gas exchange and excretion.",
-  units: [ unit1, unit10, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9,],
+  units: [
+    unit1,
+    unit10,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+  ],
   edexcel: { stage: "igcse", subject: "biology", year: 10 },
 };

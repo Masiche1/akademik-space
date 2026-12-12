@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "m1-u3",
   code: "3",
   title: "Subtraction within 20",
-  description: "Subtract within 20 using strategies like counting back, fact families and take-away.",
+  description:
+    "Subtract within 20 using strategies like counting back, fact families and take-away.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

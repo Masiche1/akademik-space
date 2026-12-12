@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "apwh-u1",
   code: "1",
   title: "Foundations: Prehistory to c. 600 CE",
-  description: "Early humans, river civilizations, classical empires, and early networks.",
+  description:
+    "Early humans, river civilizations, classical empires, and early networks.",
   lessons: [lesson11, lesson12, lesson13],
 };

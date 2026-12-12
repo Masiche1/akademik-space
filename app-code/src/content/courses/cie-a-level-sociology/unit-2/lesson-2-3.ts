@@ -314,7 +314,10 @@ export const lesson23: Lesson = {
                 id: "a",
                 text: "Movement between generations, e.g. a worker's child becoming a manager",
               },
-              { id: "b", text: "Movement between social positions within a lifetime" },
+              {
+                id: "b",
+                text: "Movement between social positions within a lifetime",
+              },
               { id: "c", text: "Moving to a different country" },
               { id: "d", text: "Changing jobs at the same level" },
             ],
@@ -385,7 +388,10 @@ export const lesson23: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Modern class divisions" },
-              { id: "b", text: "The feudal hierarchy of lords, clergy and peasants" },
+              {
+                id: "b",
+                text: "The feudal hierarchy of lords, clergy and peasants",
+              },
               { id: "c", text: "A merit-based system" },
               { id: "d", text: "A system of equal status" },
             ],
@@ -595,7 +601,10 @@ export const lesson23: Lesson = {
             choices: [
               { id: "a", text: "A society ruled by the oldest family" },
               { id: "b", text: "A society based on birth status" },
-              { id: "c", text: "A society where rewards depend mainly on ability and effort" },
+              {
+                id: "c",
+                text: "A society where rewards depend mainly on ability and effort",
+              },
               { id: "d", text: "A society with no inequality" },
             ],
             correctChoiceId: "c",
@@ -629,13 +638,15 @@ export const lesson23: Lesson = {
             { label: "b", prompt: "Distinguish class from caste.", marks: 2 },
             {
               label: "c",
-              prompt: "Explain intergenerational and intragenerational mobility.",
+              prompt:
+                "Explain intergenerational and intragenerational mobility.",
               marks: 2,
             },
             { label: "d", prompt: "Define vertical mobility.", marks: 2 },
             {
               label: "e",
-              prompt: "Evaluate the claim that modern society is a meritocracy.",
+              prompt:
+                "Evaluate the claim that modern society is a meritocracy.",
               marks: 3,
             },
           ],
@@ -984,7 +995,10 @@ export const lesson23: Lesson = {
               { id: "a", text: "A type of family structure" },
               { id: "b", text: "A political party" },
               { id: "c", text: "A system of equal gender roles" },
-              { id: "d", text: "A system where men hold dominant power in institutions" },
+              {
+                id: "d",
+                text: "A system where men hold dominant power in institutions",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1301,7 +1315,11 @@ export const lesson23: Lesson = {
           stem: "Inequality.",
           parts: [
             { label: "a", prompt: "Define the gender pay gap.", marks: 1 },
-            { label: "b", prompt: "Explain what is meant by the glass ceiling.", marks: 2 },
+            {
+              label: "b",
+              prompt: "Explain what is meant by the glass ceiling.",
+              marks: 2,
+            },
             {
               label: "c",
               prompt: "Explain institutional racism.",
@@ -1309,12 +1327,14 @@ export const lesson23: Lesson = {
             },
             {
               label: "d",
-              prompt: "Explain how cultural capital reproduces class advantage.",
+              prompt:
+                "Explain how cultural capital reproduces class advantage.",
               marks: 2,
             },
             {
               label: "e",
-              prompt: "Suggest how inequalities of class, gender and ethnicity can combine.",
+              prompt:
+                "Suggest how inequalities of class, gender and ethnicity can combine.",
               marks: 3,
             },
           ],

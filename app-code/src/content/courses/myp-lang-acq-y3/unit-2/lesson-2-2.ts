@@ -321,10 +321,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Recount tense", statement: "Recounts tell what happened — past tense." },
+              {
+                kind: "convention",
+                name: "Recount tense",
+                statement: "Recounts tell what happened — past tense.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — recounts use past tense throughout.", working: "past tense", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — recounts use past tense throughout.",
+                working: "past tense",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Past tense",
             commonErrors: ["Using present tense."],
@@ -348,10 +358,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Orientation", statement: "Sets the scene: who, where, when." },
+              {
+                kind: "definition",
+                name: "Orientation",
+                statement: "Sets the scene: who, where, when.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — orientation answers who/where/when.", working: "who/where/when", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — orientation answers who/where/when.",
+                working: "who/where/when",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** Who, where and when the events happened",
             commonErrors: ["Thinking orientation is the conclusion."],
@@ -381,13 +401,25 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sequence words", statement: "First, then, after that, finally mark time order." },
+              {
+                kind: "convention",
+                name: "Sequence words",
+                statement: "First, then, after that, finally mark time order.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'finally' marks the last event.", working: "finally", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'finally' marks the last event.",
+                working: "finally",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** finally",
-            commonErrors: ["Choosing a describing word instead of sequence word."],
+            commonErrors: [
+              "Choosing a describing word instead of sequence word.",
+            ],
             examinerNote: "B1 for (b).",
           },
         },
@@ -414,10 +446,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Recount comment", statement: "The closing comment evaluates or reflects on the event." },
+              {
+                kind: "convention",
+                name: "Recount comment",
+                statement:
+                  "The closing comment evaluates or reflects on the event.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'I would love to go back' is the personal comment.", working: "I would love to go back", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'I would love to go back' is the personal comment.",
+                working: "I would love to go back",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** I would love to go back one day.",
             commonErrors: ["Choosing an event detail instead of the comment."],
@@ -439,7 +482,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It uses too many sequence words" },
-              { id: "b", text: "It uses the wrong tense — should be past tense" },
+              {
+                id: "b",
+                text: "It uses the wrong tense — should be past tense",
+              },
               { id: "c", text: "It has too many details" },
               { id: "d", text: "It is too short" },
             ],
@@ -447,12 +493,24 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Recount tense", statement: "Events that happened need past tense: went, played." },
+              {
+                kind: "convention",
+                name: "Recount tense",
+                statement:
+                  "Events that happened need past tense: went, played.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'yesterday' + present tense 'go/play' = tense error.", working: "past tense", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'yesterday' + present tense 'go/play' = tense error.",
+                working: "past tense",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** It uses the wrong tense — should be past tense",
+            finalAnswer:
+              "**(b)** It uses the wrong tense — should be past tense",
             commonErrors: ["Missing the tense error entirely."],
             examinerNote: "D1 for (a).",
           },
@@ -474,10 +532,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Past tense forms", statement: "go → went (irregular); regular verbs add -ed." },
+              {
+                kind: "convention",
+                name: "Past tense forms",
+                statement: "go → went (irregular); regular verbs add -ed.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'went' is the correct past of go.", working: "went", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'went' is the correct past of go.",
+                working: "went",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** We went to the museum.",
             commonErrors: ["Using 'goed' — go is irregular."],
@@ -501,10 +569,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sequence words", statement: "In the morning, then, after lunch mark time order." },
+              {
+                kind: "convention",
+                name: "Sequence words",
+                statement: "In the morning, then, after lunch mark time order.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'In the morning', 'Then', 'After lunch' = 3 time markers.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'In the morning', 'Then', 'After lunch' = 3 time markers.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Counting 'Last Saturday' as a sequence word."],
@@ -531,11 +609,26 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Recount features", statement: "Count sentences and check tense consistency." },
+              {
+                kind: "convention",
+                name: "Recount features",
+                statement: "Count sentences and check tense consistency.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — three sentences total.", working: "3", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — all three use past tense (went, saw, enjoyed).", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — three sentences total.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — all three use past tense (went, saw, enjoyed).",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3 sentences; all 3 in past tense.",
             commonErrors: ["Miscounting sentences with 'and'."],
@@ -550,13 +643,28 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Orientation", statement: "Who + when + where in one sentence." },
+              {
+                kind: "convention",
+                name: "Orientation",
+                statement: "Who + when + where in one sentence.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — orientation includes who/when/where.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — correct past tense and punctuation.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — orientation includes who/when/where.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — correct past tense and punctuation.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Last summer, my family and I went to the seaside.'",
+            finalAnswer:
+              "e.g. 'Last summer, my family and I went to the seaside.'",
             commonErrors: ["Missing when or where."],
             examinerNote: "All three elements needed.",
           },
@@ -575,12 +683,29 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Recount comprehension", statement: "Extract time, result and feeling from a recount." },
+              {
+                kind: "skill",
+                name: "Recount comprehension",
+                statement: "Extract time, result and feeling from a recount.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — when: Saturday.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — result: won 2-1.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — feeling: celebrated / happy.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — when: Saturday.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion B: Reading — result: won 2-1.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — feeling: celebrated / happy.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Saturday; won 2-1; everyone celebrated.",
             commonErrors: ["Missing the score or the celebration."],
@@ -601,15 +726,39 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Comparing recounts", statement: "Each recount has events + feeling; compare both." },
+              {
+                kind: "skill",
+                name: "Comparing recounts",
+                statement: "Each recount has events + feeling; compare both.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — A: stayed home, films/games; felt relaxing but boring.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — B: camping/hiking; felt it was the best weekend.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — comparison shows contrast clearly.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — explanation is clear.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — A: stayed home, films/games; felt relaxing but boring.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — B: camping/hiking; felt it was the best weekend.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — comparison shows contrast clearly.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "Criterion C: Speaking — explanation is clear.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "A: quiet weekend, mixed feelings; B: active weekend, very positive.",
+            finalAnswer:
+              "A: quiet weekend, mixed feelings; B: active weekend, very positive.",
             commonErrors: ["Only describing one recount."],
             examinerNote: "Both recounts needed.",
           },
@@ -620,25 +769,79 @@ export const lesson22: Lesson = {
           totalMarks: 6,
           stem: "Write a recount of a memorable day.",
           parts: [
-            { label: "a", prompt: "Write an orientation (who/when/where).", marks: 1 },
-            { label: "b", prompt: "Write three events in time order with sequence words.", marks: 2 },
-            { label: "c", prompt: "Add one describing detail and one feeling.", marks: 1 },
+            {
+              label: "a",
+              prompt: "Write an orientation (who/when/where).",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt: "Write three events in time order with sequence words.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Add one describing detail and one feeling.",
+              marks: 1,
+            },
             { label: "d", prompt: "Write a closing comment.", marks: 2 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Recount structure", statement: "Orientation + ordered events + detail/feeling + comment, all past tense." },
+              {
+                kind: "convention",
+                name: "Recount structure",
+                statement:
+                  "Orientation + ordered events + detail/feeling + comment, all past tense.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — orientation with who/when/where.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — three events in logical order.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — sequence words + past tense used.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion D: Writing — describing word + feeling included.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — closing comment evaluates the day.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion B: Reading — recount is coherent and readable.", marks: 1, markCode: "B" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — orientation with who/when/where.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — three events in logical order.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — sequence words + past tense used.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion D: Writing — describing word + feeling included.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — closing comment evaluates the day.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion B: Reading — recount is coherent and readable.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Orientation + 3 ordered events + detail/feeling + comment.",
+            finalAnswer:
+              "Orientation + 3 ordered events + detail/feeling + comment.",
             commonErrors: ["Events out of order.", "No sequence words."],
             examinerNote: "All recount elements required.",
           },
@@ -913,10 +1116,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Imperative", statement: "Base verb, no subject: 'Open the box.'" },
+              {
+                kind: "convention",
+                name: "Imperative",
+                statement: "Base verb, no subject: 'Open the box.'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'Open the box' is the imperative.", working: "Open the box.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'Open the box' is the imperative.",
+                working: "Open the box.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(b)** Open the box.",
             commonErrors: ["Keeping 'you should'."],
@@ -940,10 +1153,20 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Instruction clarity", statement: "One action per step prevents confusion." },
+              {
+                kind: "skill",
+                name: "Instruction clarity",
+                statement: "One action per step prevents confusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — single actions are easier to follow.", working: "one action per step", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — single actions are easier to follow.",
+                working: "one action per step",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(c)** It is easier for the reader to follow",
             commonErrors: ["Thinking length matters more than clarity."],
@@ -967,10 +1190,19 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Sequence words", statement: "'First' begins a sequence; 'finally' ends it." },
+              {
+                kind: "convention",
+                name: "Sequence words",
+                statement: "'First' begins a sequence; 'finally' ends it.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'First' opens the sequence.", working: "First", marks: 1, markCode: "D" },
+              {
+                reasoning: "Criterion D: Writing — 'First' opens the sequence.",
+                working: "First",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(d)** First",
             commonErrors: ["Choosing 'Finally' for the first step."],
@@ -1000,10 +1232,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Warnings in instructions", statement: "'Be careful' warns about danger; other steps tell actions." },
+              {
+                kind: "convention",
+                name: "Warnings in instructions",
+                statement:
+                  "'Be careful' warns about danger; other steps tell actions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — Step 3 'Be careful — the oven is hot' is a warning.", working: "Step 3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — Step 3 'Be careful — the oven is hot' is a warning.",
+                working: "Step 3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Step 3",
             commonErrors: ["Choosing a normal action step."],
@@ -1025,7 +1268,10 @@ export const lesson22: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "They are too short" },
-              { id: "b", text: "They use 'you' instead of imperatives, and combine actions" },
+              {
+                id: "b",
+                text: "They use 'you' instead of imperatives, and combine actions",
+              },
               { id: "c", text: "They use the wrong tense" },
               { id: "d", text: "They have too many steps" },
             ],
@@ -1033,12 +1279,23 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Instruction rules", statement: "Imperatives, no 'you', one action per step." },
+              {
+                kind: "convention",
+                name: "Instruction rules",
+                statement: "Imperatives, no 'you', one action per step.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — 'You should', 'You wait' break imperative rule; step 3 has two actions.", working: "you + combined actions", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — 'You should', 'You wait' break imperative rule; step 3 has two actions.",
+                working: "you + combined actions",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "**(b)** They use 'you' instead of imperatives, and combine actions",
+            finalAnswer:
+              "**(b)** They use 'you' instead of imperatives, and combine actions",
             commonErrors: ["Missing the 'you' problem."],
             examinerNote: "D1 for (b).",
           },
@@ -1066,10 +1323,21 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Instruction completeness", statement: "Good instructions list materials/ingredients first." },
+              {
+                kind: "convention",
+                name: "Instruction completeness",
+                statement:
+                  "Good instructions list materials/ingredients first.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — no ingredients/tools list given.", working: "ingredients list", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — no ingredients/tools list given.",
+                working: "ingredients list",
+                marks: 1,
+                markCode: "D",
+              },
             ],
             finalAnswer: "**(a)** A list of ingredients",
             commonErrors: ["Not noticing the missing materials."],
@@ -1093,10 +1361,19 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Counting steps", statement: "Each numbered line is one step." },
+              {
+                kind: "skill",
+                name: "Counting steps",
+                statement: "Each numbered line is one step.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — numbered steps 1-5 = 5.", working: "5", marks: 1, markCode: "B" },
+              {
+                reasoning: "Criterion B: Reading — numbered steps 1-5 = 5.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "5",
             commonErrors: ["Miscounting the last line."],
@@ -1123,11 +1400,27 @@ export const lesson22: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Imperatives and sequence", statement: "Base-verb commands + ordering words." },
+              {
+                kind: "convention",
+                name: "Imperatives and sequence",
+                statement: "Base-verb commands + ordering words.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — imperatives: wake, brush, have, pack, leave = 5.", working: "5", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — sequence words: First, Next, Then, Finally = 4.", working: "4", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — imperatives: wake, brush, have, pack, leave = 5.",
+                working: "5",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — sequence words: First, Next, Then, Finally = 4.",
+                working: "4",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "5 imperatives; 4 sequence words.",
             commonErrors: ["Counting 'your' or 'the' as verbs."],
@@ -1142,13 +1435,27 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Imperative steps", statement: "Base verb + object: 'Boil some water.'" },
+              {
+                kind: "convention",
+                name: "Imperative steps",
+                statement: "Base verb + object: 'Boil some water.'",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — logical first step for coffee.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — imperative form correct.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — logical first step for coffee.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning: "Criterion D: Writing — imperative form correct.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "e.g. 'Boil some water.' / 'Put a coffee bag in a cup.'",
+            finalAnswer:
+              "e.g. 'Boil some water.' / 'Put a coffee bag in a cup.'",
             commonErrors: ["Using 'you' or present tense."],
             examinerNote: "Must be imperative.",
           },
@@ -1167,14 +1474,33 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Instruction rewriting", statement: "Imperatives + numbering + single actions." },
+              {
+                kind: "convention",
+                name: "Instruction rewriting",
+                statement: "Imperatives + numbering + single actions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — steps converted to imperatives.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — numbered format used.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion B: Reading — meaning preserved (find charger, plug in, wait).", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — steps converted to imperatives.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion D: Writing — numbered format used.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — meaning preserved (find charger, plug in, wait).",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "1. Find the charger. 2. Plug it in. 3. Wait for the battery to charge.",
+            finalAnswer:
+              "1. Find the charger. 2. Plug it in. 3. Wait for the battery to charge.",
             commonErrors: ["Keeping 'you should'."],
             examinerNote: "All three rules must be applied.",
           },
@@ -1193,13 +1519,36 @@ export const lesson22: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Complete instructions", statement: "Title + ingredients + sequence + tip = complete." },
+              {
+                kind: "convention",
+                name: "Complete instructions",
+                statement: "Title + ingredients + sequence + tip = complete.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — title + ingredients list added.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — sequence words added (first, then, finally).", marks: 1, markCode: "D" },
-              { reasoning: "Criterion C: Speaking — useful tip included.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B: Reading — meaning preserved and clearer.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion D: Writing — title + ingredients list added.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — sequence words added (first, then, finally).",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning: "Criterion C: Speaking — useful tip included.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — meaning preserved and clearer.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "Title + ingredients + sequenced steps + tip.",
             commonErrors: ["Adding extras but losing the original steps."],
@@ -1212,24 +1561,73 @@ export const lesson22: Lesson = {
           totalMarks: 6,
           stem: "Write instructions for something you know well (a recipe, game rules or a craft).",
           parts: [
-            { label: "a", prompt: "Write a title and list what is needed.", marks: 2 },
-            { label: "b", prompt: "Write four steps as imperatives with sequence words.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Write a title and list what is needed.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Write four steps as imperatives with sequence words.",
+              marks: 3,
+            },
             { label: "c", prompt: "Add one warning or tip.", marks: 1 },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "convention", name: "Instruction writing", statement: "Title + materials + numbered imperatives + sequence + warning/tip." },
+              {
+                kind: "convention",
+                name: "Instruction writing",
+                statement:
+                  "Title + materials + numbered imperatives + sequence + warning/tip.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion D: Writing — clear title + complete materials list.", marks: 1, markCode: "D" },
-              { part: "a", reasoning: "Criterion D: Writing — materials spelled correctly.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion C: Speaking — four logical followable steps.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion D: Writing — all imperatives, one action each.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — sequence words used correctly.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — useful warning or tip.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — clear title + complete materials list.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion D: Writing — materials spelled correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — four logical followable steps.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — all imperatives, one action each.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — sequence words used correctly.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning: "Criterion C: Speaking — useful warning or tip.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Title + materials + 4 imperative steps + warning/tip.",
+            finalAnswer:
+              "Title + materials + 4 imperative steps + warning/tip.",
             commonErrors: ["Multiple actions per step.", "Missing materials."],
             examinerNote: "Must be genuinely followable.",
           },

@@ -389,8 +389,7 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Period is the reciprocal of frequency.",
+                reasoning: "Period is the reciprocal of frequency.",
                 working: "T = \\frac{1}{2.5} = 0.40 \\text{ s}",
                 marks: 1,
                 markCode: "M",
@@ -411,9 +410,7 @@ export const lesson41: Lesson = {
           stem: "A wave travels at $12$ m s$^{-1}$ with a frequency of $3.0$ Hz. Calculate the wavelength of the wave.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Wavelength", answer: 4.0, unit: "m" },
-            ],
+            parts: [{ label: "Wavelength", answer: 4.0, unit: "m" }],
           },
           markscheme: {
             principles: [
@@ -432,8 +429,7 @@ export const lesson41: Lesson = {
               },
               {
                 reasoning: "Substitute the values and evaluate.",
-                working:
-                  "\\lambda = \\frac{12}{3.0} = 4.0 \\text{ m}",
+                working: "\\lambda = \\frac{12}{3.0} = 4.0 \\text{ m}",
                 marks: 1,
                 markCode: "A",
               },
@@ -496,7 +492,8 @@ export const lesson41: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(c)** transverse wave, oscillations perpendicular to travel",
+            finalAnswer:
+              "**(c)** transverse wave, oscillations perpendicular to travel",
             commonErrors: [
               "Confusing transverse (light) and longitudinal (sound) waves.",
             ],
@@ -537,7 +534,8 @@ export const lesson41: Lesson = {
               },
               {
                 reasoning: "Apply the wave equation.",
-                working: "v = f\\lambda = 4.0 \\times 0.50 = 2.0 \\text{ m s}^{-1}",
+                working:
+                  "v = f\\lambda = 4.0 \\times 0.50 = 2.0 \\text{ m s}^{-1}",
                 marks: 1,
                 markCode: "M",
               },
@@ -686,9 +684,7 @@ export const lesson41: Lesson = {
           stem: "A wave oscillates with a frequency of $8.0$ Hz. Calculate its period.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Period", answer: 0.125, unit: "s" },
-            ],
+            parts: [{ label: "Period", answer: 0.125, unit: "s" }],
           },
           markscheme: {
             principles: [
@@ -769,14 +765,14 @@ export const lesson41: Lesson = {
                 part: "a",
                 reasoning:
                   "Wavelength is the distance between consecutive points oscillating in phase.",
-                working: "\\lambda = \\text{distance between successive in-phase points}",
+                working:
+                  "\\lambda = \\text{distance between successive in-phase points}",
                 marks: 1,
                 markCode: "A",
               },
               {
                 part: "a",
-                reasoning:
-                  "Accept reference to successive crests or troughs.",
+                reasoning: "Accept reference to successive crests or troughs.",
                 working: "\\text{e.g. successive crests}",
                 marks: 1,
                 markCode: "A",
@@ -807,7 +803,8 @@ export const lesson41: Lesson = {
                 part: "c",
                 reasoning:
                   "The wave speed changes because it depends on the properties of the medium (the rope), so the wavelength must change too since $\\lambda = v/f$.",
-                working: "v \\text{ changes} \\Rightarrow \\lambda \\text{ changes}",
+                working:
+                  "v \\text{ changes} \\Rightarrow \\lambda \\text{ changes}",
                 marks: 1,
                 markCode: "A",
               },
@@ -854,7 +851,8 @@ export const lesson41: Lesson = {
               {
                 reasoning:
                   "With the same medium, $v$ is constant, so $f = v/\\lambda$; halving $f$ requires doubling $\\lambda$.",
-                working: "f \\propto \\frac{1}{\\lambda} \\Rightarrow \\lambda' = 2\\lambda",
+                working:
+                  "f \\propto \\frac{1}{\\lambda} \\Rightarrow \\lambda' = 2\\lambda",
                 marks: 1,
                 markCode: "M",
               },
@@ -960,8 +958,7 @@ export const lesson41: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Frequency $= 2.0$ Hz; wavelength $= 5.0$ m",
+            finalAnswer: "Frequency $= 2.0$ Hz; wavelength $= 5.0$ m",
             commonErrors: [
               "Using $f = T$ instead of $f = 1/T$.",
               "Computing $\\lambda = vf$ instead of $\\lambda = v/f$.",
@@ -1068,8 +1065,7 @@ export const lesson41: Lesson = {
               },
               {
                 part: "d",
-                reasoning:
-                  "Sound (in air) is a longitudinal wave.",
+                reasoning: "Sound (in air) is a longitudinal wave.",
                 working: "\\text{e.g. sound}",
                 marks: 1,
                 markCode: "M",
@@ -1078,8 +1074,7 @@ export const lesson41: Lesson = {
                 part: "d",
                 reasoning:
                   "Its particles oscillate parallel to the direction of travel, unlike the transverse string wave where oscillations are perpendicular.",
-                working:
-                  "\\text{parallel vs perpendicular oscillations}",
+                working: "\\text{parallel vs perpendicular oscillations}",
                 marks: 1,
                 markCode: "A",
               },
@@ -1511,7 +1506,8 @@ export const lesson41: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(c)** bend towards the normal; wavelength decreases",
+            finalAnswer:
+              "**(c)** bend towards the normal; wavelength decreases",
             commonErrors: [
               "Thinking the frequency changes at the boundary.",
               "Thinking a slower medium always means bending away from the normal.",
@@ -1526,9 +1522,7 @@ export const lesson41: Lesson = {
           stem: "A wave of frequency $5.0$ Hz travels at $2.0$ m s$^{-1}$ in a medium. Calculate its wavelength in that medium.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Wavelength", answer: 0.40, unit: "m" },
-            ],
+            parts: [{ label: "Wavelength", answer: 0.4, unit: "m" }],
           },
           markscheme: {
             principles: [
@@ -1649,8 +1643,7 @@ export const lesson41: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Frequency is unchanged at $4.0$ Hz.",
+                reasoning: "Frequency is unchanged at $4.0$ Hz.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1678,8 +1671,8 @@ export const lesson41: Lesson = {
           response: {
             type: "numeric",
             parts: [
-              { label: "Wavelength in deep region", answer: 0.80, unit: "m" },
-              { label: "Wavelength in shallow region", answer: 0.40, unit: "m" },
+              { label: "Wavelength in deep region", answer: 0.8, unit: "m" },
+              { label: "Wavelength in shallow region", answer: 0.4, unit: "m" },
             ],
           },
           markscheme: {
@@ -1699,18 +1692,21 @@ export const lesson41: Lesson = {
             steps: [
               {
                 reasoning: "Apply $\\lambda = v/f$ in the deep region.",
-                working: "\\lambda_{\\text{deep}} = \\frac{3.2}{4.0} = 0.80 \\text{ m}",
+                working:
+                  "\\lambda_{\\text{deep}} = \\frac{3.2}{4.0} = 0.80 \\text{ m}",
                 marks: 1,
                 markCode: "M",
               },
               {
                 reasoning: "Apply $\\lambda = v/f$ in the shallow region.",
-                working: "\\lambda_{\\text{shallow}} = \\frac{1.6}{4.0} = 0.40 \\text{ m}",
+                working:
+                  "\\lambda_{\\text{shallow}} = \\frac{1.6}{4.0} = 0.40 \\text{ m}",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Frequency used is the same $4.0$ Hz in both regions.",
+                reasoning:
+                  "Frequency used is the same $4.0$ Hz in both regions.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1740,7 +1736,10 @@ export const lesson41: Lesson = {
               { id: "a", text: "not diffract at all" },
               { id: "b", text: "diffract less because the gap is too small" },
               { id: "c", text: "diffract the same amount" },
-              { id: "d", text: "diffract more because the gap is closer to the wavelength" },
+              {
+                id: "d",
+                text: "diffract more because the gap is closer to the wavelength",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1767,7 +1766,8 @@ export const lesson41: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(d)** diffract more because the gap is closer to the wavelength",
+            finalAnswer:
+              "**(d)** diffract more because the gap is closer to the wavelength",
             commonErrors: [
               "Thinking a gap smaller than the wavelength stops diffraction.",
             ],
@@ -1782,8 +1782,7 @@ export const lesson41: Lesson = {
           parts: [
             {
               label: "a",
-              prompt:
-                "State the law of reflection for the reflected wave.",
+              prompt: "State the law of reflection for the reflected wave.",
               marks: 2,
             },
             {
@@ -1929,7 +1928,8 @@ export const lesson41: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "**(b)** longer wavelengths comparable to the obstacle size",
+            finalAnswer:
+              "**(b)** longer wavelengths comparable to the obstacle size",
             commonErrors: [
               "Thinking diffraction depends on wave speed rather than wavelength.",
             ],
@@ -2021,14 +2021,12 @@ export const lesson41: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Frequency stays $4.0$ Hz in region B.",
+                reasoning: "Frequency stays $4.0$ Hz in region B.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Apply $\\lambda = v/f$ in region B.",
+                reasoning: "Apply $\\lambda = v/f$ in region B.",
                 working: "\\lambda_B = \\frac{3.0}{4.0} = 0.75 \\text{ m}",
                 marks: 1,
                 markCode: "M",
@@ -2125,7 +2123,8 @@ export const lesson41: Lesson = {
                 part: "c",
                 reasoning:
                   "Doubling $f$ with constant $v$ halves the wavelength: $\\lambda' = 0.20/2 = 0.10$ m.",
-                working: "\\lambda' = \\frac{v}{2f} = \\frac{\\lambda}{2} = 0.10 \\text{ m}",
+                working:
+                  "\\lambda' = \\frac{v}{2f} = \\frac{\\lambda}{2} = 0.10 \\text{ m}",
                 marks: 2,
                 markCode: "M",
               },
@@ -2133,7 +2132,8 @@ export const lesson41: Lesson = {
                 part: "c",
                 reasoning:
                   "The gap of $0.20$ m is now twice the wavelength, so diffraction through it becomes less pronounced.",
-                working: "\\frac{0.20}{0.10} = 2 \\Rightarrow \\text{less diffraction}",
+                working:
+                  "\\frac{0.20}{0.10} = 2 \\Rightarrow \\text{less diffraction}",
                 marks: 2,
                 markCode: "A",
               },

@@ -9,7 +9,8 @@ export const usBiologyG11: Course = {
   shortTitle: "Biology G11",
   grade: "Grade 11",
   framework: "Next Generation Science Standards (NGSS)",
-  description: "Explore cell structure and function, genetics and heredity, evolution, and ecology.",
+  description:
+    "Explore cell structure and function, genetics and heredity, evolution, and ecology.",
   units: [unit1, unit2, unit3],
   us: { subject: "biology", grade: 11 },
 };

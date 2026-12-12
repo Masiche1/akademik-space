@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, plantFigure, processFigure } from "../figures.ts";
 
 export const lesson213: Lesson = {
   id: "edps6-u2-lesson-2-3",
@@ -22,10 +23,12 @@ export const lesson213: Lesson = {
           {
             heading: "Nervous system",
             body: "**Brain** (processes), **spinal cord** (relay), **nerves** (carry signals). **Sensory neurons** carry to CNS; **motor neurons** carry away; **relay neurons** connect in spinal cord. **Synapses** transmit via chemicals.",
+            figure: plantFigure({ caption: "Nervous system" }),
           },
           {
             heading: "Reflexes",
             body: "**Reflex arc**: receptor → sensory neuron → relay neuron (spinal cord) → motor neuron → effector. Automatic, fast, protective (touch hot → withdraw). **Voluntary** responses go through brain — slower but controlled.",
+            figure: acctTable(["Key point"], [["Reflex arc: receptor → sensory neuron → relay neuron (spinal cord) → motor neur…"],["Automatic, fast, protective (touch hot → withdraw)."],["Voluntary responses go through brain — slower but controlled."]], { caption: "Reflexes" }),
           },
         ],
         keyFormulas: [
@@ -37,6 +40,7 @@ export const lesson213: Lesson = {
           problem: "Why do reflexes bypass the brain?",
           solution:
             "Spinal cord processes directly — faster response for protection.",
+          figure: acctTable(["Key point"], [["Spinal cord processes directly — faster response for protection."]], { caption: "Why do reflexes bypass the brain?" }),
         },
       },
       questions: [
@@ -175,10 +179,12 @@ export const lesson213: Lesson = {
           {
             heading: "Excretion",
             body: "**Kidneys** filter blood → urine (water, urea, salts). **Liver** breaks down toxins → bile. **Lungs** remove CO₂. **Skin** removes water/salts via sweat. Kidneys regulate water balance and blood pressure.",
+            figure: acctTable(["Key point"], [["Kidneys filter blood → urine (water, urea, salts)."],["Liver breaks down toxins → bile."],["Lungs remove CO₂."],["Skin removes water/salts via sweat."]], { caption: "Excretion" }),
           },
           {
             heading: "Reproduction",
             body: "**Puberty** = sexual development stage (~10-14 girls, ~12-16 boys). **Male**: testes produce sperm; **female**: ovaries produce eggs. Fertilisation → zygote → embryo → fetus. **Menstrual cycle** ~28 days prepares uterus monthly.",
+            figure: processFigure([{"title":"Puberty = sexual development stage…","icon":"arrow-right"},{"title":"Male: testes produce sperm; female…","icon":"flask"},{"title":"Fertilisation → zygote → embryo → f…","icon":"check-circle"},{"title":"Menstrual cycle ~28 days prepares u…","icon":"book-open"}], { caption: "Reproduction" }),
           },
         ],
         keyFormulas: [
@@ -190,6 +196,7 @@ export const lesson213: Lesson = {
           problem: "What do kidneys do?",
           solution:
             "Filter blood, remove urea/water/salts as urine, regulate blood pressure.",
+          figure: acctTable(["Key point"], [["Filter blood, remove urea/water/salts as urine, regulate blood pressure."]], { caption: "What do kidneys do?" }),
         },
       },
       questions: [
@@ -310,6 +317,42 @@ export const lesson213: Lesson = {
             finalAnswer:
               "Sperm fertilises egg → zygote → divides → embryo → fetus develops in uterus",
             commonErrors: ["Incomplete development."],
+          },
+        },
+        {
+          id: "edps6-u2-ex-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Nervous, Excretory and Reproductive Systems — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

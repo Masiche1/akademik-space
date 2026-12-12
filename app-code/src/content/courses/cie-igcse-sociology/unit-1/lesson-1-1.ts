@@ -605,9 +605,7 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "Sociology studies macro structures (class, institutions) and micro interactions (everyday behaviour), showing how they connect.",
-            commonErrors: [
-              "Describing only one level of analysis.",
-            ],
+            commonErrors: ["Describing only one level of analysis."],
           },
         },
         {
@@ -845,9 +843,7 @@ export const lesson11: Lesson = {
             ],
             finalAnswer:
               "(a) Patterns and structures explain group outcomes. (b) Individual choices matter but are socially constrained — both are needed.",
-            commonErrors: [
-              "Claiming sociology ignores individuals entirely.",
-            ],
+            commonErrors: ["Claiming sociology ignores individuals entirely."],
           },
         },
         {

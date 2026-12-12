@@ -7,18 +7,43 @@ export const lesson42: Lesson = {
   goal: "I CAN situate a text in its historical and cultural context and analyse its intertextual relationships.",
   standards: ["Context", "Intertextuality", "Analysis"],
   vocabulary: [
-    { term: "Historical context", definition: "The events, conditions and assumptions of the period in which a text was produced." },
-    { term: "Cultural context", definition: "The shared values, beliefs, symbols and practices of the text's society." },
-    { term: "Intertextuality", definition: "The relationships between texts — allusion, quotation, parody, echo, response." },
-    { term: "Allusion", definition: "An indirect reference to another text, person, event or cultural artefact." },
-    { term: "Reception", definition: "How a text is read and valued in different periods — a text's meaning can change over time." },
-    { term: "Dialogism", definition: "The idea that every text responds to and is responded to by other texts — meaning is a conversation." },
+    {
+      term: "Historical context",
+      definition:
+        "The events, conditions and assumptions of the period in which a text was produced.",
+    },
+    {
+      term: "Cultural context",
+      definition:
+        "The shared values, beliefs, symbols and practices of the text's society.",
+    },
+    {
+      term: "Intertextuality",
+      definition:
+        "The relationships between texts — allusion, quotation, parody, echo, response.",
+    },
+    {
+      term: "Allusion",
+      definition:
+        "An indirect reference to another text, person, event or cultural artefact.",
+    },
+    {
+      term: "Reception",
+      definition:
+        "How a text is read and valued in different periods — a text's meaning can change over time.",
+    },
+    {
+      term: "Dialogism",
+      definition:
+        "The idea that every text responds to and is responded to by other texts — meaning is a conversation.",
+    },
   ],
   concepts: [
     {
       id: "langa-u4-context-deep",
       title: "Context as active force",
-      skill: "Analyse how historical and cultural context actively shapes a text's meaning rather than merely backgrounding it.",
+      skill:
+        "Analyse how historical and cultural context actively shapes a text's meaning rather than merely backgrounding it.",
       lesson: {
         sections: [
           {
@@ -35,12 +60,22 @@ export const lesson42: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Context questions", statement: "What was sayable/unsayable? What assumptions are taken for granted? What does the text do with its moment?" },
-          { name: "Reception test", statement: "How would this text be read differently in another period? Why?" },
+          {
+            name: "Context questions",
+            statement:
+              "What was sayable/unsayable? What assumptions are taken for granted? What does the text do with its moment?",
+          },
+          {
+            name: "Reception test",
+            statement:
+              "How would this text be read differently in another period? Why?",
+          },
         ],
         workedExample: {
-          problem: "A 1950s advertisement shows a woman happily vacuuming in a pearl necklace. What does cultural context reveal?",
-          solution: "The image encodes postwar domestic ideology: women's fulfilment is figured through household labour performed with elegant leisure. The pearl necklace signals middle-class respectability — the ad sells both the vacuum and the role.",
+          problem:
+            "A 1950s advertisement shows a woman happily vacuuming in a pearl necklace. What does cultural context reveal?",
+          solution:
+            "The image encodes postwar domestic ideology: women's fulfilment is figured through household labour performed with elegant leisure. The pearl necklace signals middle-class respectability — the ad sells both the vacuum and the role.",
         },
       },
       questions: [
@@ -52,7 +87,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "How a text is read and valued across different periods" },
+              {
+                id: "a",
+                text: "How a text is read and valued across different periods",
+              },
               { id: "b", text: "How a text was written" },
               { id: "c", text: "The text's publication date" },
               { id: "d", text: "The author's first draft" },
@@ -61,11 +99,25 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Reception", statement: "How a text is read and valued in different historical periods." },
+              {
+                kind: "definition",
+                name: "Reception",
+                statement:
+                  "How a text is read and valued in different historical periods.",
+              },
             ],
             steps: [
-              { reasoning: "Reception concerns how texts are read over time, not how they were produced.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reception concerns how texts are read over time, not how they were produced.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(a)** How texts are read across periods",
           },
@@ -84,15 +136,38 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Context as meaning", statement: "The same words mean different things depending on the crisis they address." },
+              {
+                kind: "context",
+                name: "Context as meaning",
+                statement:
+                  "The same words mean different things depending on the crisis they address.",
+              },
             ],
             steps: [
-              { reasoning: "The 'crossroads' metaphor only has force in a moment of genuine historical uncertainty — in peacetime it would be empty rhetoric.", marks: 1, markCode: "M" },
-              { reasoning: "'Sacrifice' implies a recent cost — the speech is post-crisis, not pre-crisis; the audience has already paid.", marks: 1, markCode: "M" },
-              { reasoning: "'Better than our fears' is a specifically post-traumatic appeal — it addresses a population whose confidence has been damaged, not one facing a future threat.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The 'crossroads' metaphor only has force in a moment of genuine historical uncertainty — in peacetime it would be empty rhetoric.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Sacrifice' implies a recent cost — the speech is post-crisis, not pre-crisis; the audience has already paid.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Better than our fears' is a specifically post-traumatic appeal — it addresses a population whose confidence has been damaged, not one facing a future threat.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The speech's meaning depends on its moment: post-crisis rhetoric of sacrifice and restored faith, meaningless without the historical rupture it addresses.",
-            commonErrors: ["Analysing the speech's language without connecting it to its historical occasion."],
+            finalAnswer:
+              "The speech's meaning depends on its moment: post-crisis rhetoric of sacrifice and restored faith, meaningless without the historical rupture it addresses.",
+            commonErrors: [
+              "Analysing the speech's language without connecting it to its historical occasion.",
+            ],
           },
         },
         {
@@ -109,16 +184,44 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Context and emotion", statement: "War makes the ordinary devastating — feeding chickens after 'missing' is unbearable." },
+              {
+                kind: "context",
+                name: "Context and emotion",
+                statement:
+                  "War makes the ordinary devastating — feeding chickens after 'missing' is unbearable.",
+              },
             ],
             steps: [
-              { reasoning: "Without context, the extract is ambiguous — a mother receiving bad news. With war context, 'missing' means killed or captured; the stakes are absolute.", marks: 1, markCode: "M" },
-              { reasoning: "'Went to feed the chickens' — the domestic routine becomes tragic: grief expressed through labour, not tears; the body continues what the heart cannot.", marks: 1, markCode: "M" },
-              { reasoning: "The telegram's bureaucratic brevity ('Your son is missing. Come at once.') mirrors the state's indifference — war reduces a son to a status update.", marks: 1, markCode: "M" },
-              { reasoning: "Context transforms the extract from pathos to horror: the same words that seem merely sad become unbearable when 'missing' means dead.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Without context, the extract is ambiguous — a mother receiving bad news. With war context, 'missing' means killed or captured; the stakes are absolute.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Went to feed the chickens' — the domestic routine becomes tragic: grief expressed through labour, not tears; the body continues what the heart cannot.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The telegram's bureaucratic brevity ('Your son is missing. Come at once.') mirrors the state's indifference — war reduces a son to a status update.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Context transforms the extract from pathos to horror: the same words that seem merely sad become unbearable when 'missing' means dead.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "War context transforms ambiguity into horror: 'missing' means dead, routine becomes tragic endurance, bureaucratic brevity mirrors state indifference.",
-            commonErrors: ["Treating context as optional rather than transformative."],
+            finalAnswer:
+              "War context transforms ambiguity into horror: 'missing' means dead, routine becomes tragic endurance, bureaucratic brevity mirrors state indifference.",
+            commonErrors: [
+              "Treating context as optional rather than transformative.",
+            ],
           },
         },
         {
@@ -133,26 +236,90 @@ export const lesson42: Lesson = {
             text: "He had served twenty years in the colony and could quote the native poetry better than the poets themselves. 'They are a poetic people,' he wrote home, 'but poetry will not build railways.'",
           },
           parts: [
-            { label: "a", prompt: "Identify the historical context and its assumptions.", marks: 2 },
-            { label: "b", prompt: "Analyse how the extract's language reveals colonial ideology.", marks: 3 },
-            { label: "c", prompt: "Evaluate how a modern reader might misread or correctly read the extract.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the historical context and its assumptions.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Analyse how the extract's language reveals colonial ideology.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt:
+                "Evaluate how a modern reader might misread or correctly read the extract.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Colonial context", statement: "The extract assumes European cultural superiority and economic 'progress' as justification for rule." },
+              {
+                kind: "context",
+                name: "Colonial context",
+                statement:
+                  "The extract assumes European cultural superiority and economic 'progress' as justification for rule.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Context: British colonial administration, likely early-to-mid 20th century — the officer's 'service' and 'railways' mark the civilising mission.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Assumptions: European knowledge is universal ('better than the poets themselves'), economic development justifies rule, 'native' is a category of otherness.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "'Could quote... better than the poets themselves' — cultural mastery as colonial display; knowledge as possession.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "'A poetic people' — the noble-savage binary: aesthetic appreciation that does not grant equality.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "'Poetry will not build railways' — the utilitarian justification: culture is charming but economically worthless; the extract's logic is extractive.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Misreading: a reader might take the officer's appreciation at face value — 'he liked their poetry' — missing the power structure entirely.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Correct reading: the extract is a document of colonial ideology — its apparent tolerance is the mechanism of domination; 'understanding' is the first step of control.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Context: British colonial administration, likely early-to-mid 20th century — the officer's 'service' and 'railways' mark the civilising mission.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Assumptions: European knowledge is universal ('better than the poets themselves'), economic development justifies rule, 'native' is a category of otherness.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'Could quote... better than the poets themselves' — cultural mastery as colonial display; knowledge as possession.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'A poetic people' — the noble-savage binary: aesthetic appreciation that does not grant equality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'Poetry will not build railways' — the utilitarian justification: culture is charming but economically worthless; the extract's logic is extractive.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Misreading: a reader might take the officer's appreciation at face value — 'he liked their poetry' — missing the power structure entirely.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Correct reading: the extract is a document of colonial ideology — its apparent tolerance is the mechanism of domination; 'understanding' is the first step of control.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Colonial administration context, civilising mission assumptions. (b) Cultural mastery as possession, noble-savage binary, utilitarian justification. (c) Misreading = taking appreciation at face value; correct = seeing tolerance as domination's mechanism.",
-            commonErrors: ["Reading the officer's cultural appreciation as genuine respect without analysing the power structure."],
+            finalAnswer:
+              "(a) Colonial administration context, civilising mission assumptions. (b) Cultural mastery as possession, noble-savage binary, utilitarian justification. (c) Misreading = taking appreciation at face value; correct = seeing tolerance as domination's mechanism.",
+            commonErrors: [
+              "Reading the officer's cultural appreciation as genuine respect without analysing the power structure.",
+            ],
           },
         },
         {
@@ -164,7 +331,10 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The genre's conventions" },
-              { id: "b", text: "The events, conditions and assumptions of the period in which the text was produced" },
+              {
+                id: "b",
+                text: "The events, conditions and assumptions of the period in which the text was produced",
+              },
               { id: "c", text: "The book's sales figures" },
               { id: "d", text: "The author's birth date" },
             ],
@@ -172,13 +342,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Historical context", statement: "Events, conditions and assumptions of the production period." },
+              {
+                kind: "definition",
+                name: "Historical context",
+                statement:
+                  "Events, conditions and assumptions of the production period.",
+              },
             ],
             steps: [
-              { reasoning: "Historical context is the period's conditions and assumptions, not biographical or commercial facts.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Historical context is the period's conditions and assumptions, not biographical or commercial facts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Events, conditions and assumptions of the period",
+            finalAnswer:
+              "**(b)** Events, conditions and assumptions of the period",
           },
         },
         {
@@ -192,19 +377,37 @@ export const lesson42: Lesson = {
               { id: "a", text: "The author's nationality alone" },
               { id: "b", text: "The price of the book" },
               { id: "c", text: "The plot's physical setting" },
-              { id: "d", text: "The shared values, beliefs, symbols and practices of the text's society" },
+              {
+                id: "d",
+                text: "The shared values, beliefs, symbols and practices of the text's society",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Cultural context", statement: "Shared values, beliefs, symbols and practices of the society." },
+              {
+                kind: "definition",
+                name: "Cultural context",
+                statement:
+                  "Shared values, beliefs, symbols and practices of the society.",
+              },
             ],
             steps: [
-              { reasoning: "Cultural context is the society's shared system of meaning, not just setting or nationality.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Cultural context is the society's shared system of meaning, not just setting or nationality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Shared values, beliefs, symbols and practices",
+            finalAnswer:
+              "**(d)** Shared values, beliefs, symbols and practices",
           },
         },
         {
@@ -217,21 +420,44 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "What colour was the spa?" },
               { id: "b", text: "Was the author famous?" },
-              { id: "c", text: "What did 'taking the waters' assume about class, health and gender in that period?" },
+              {
+                id: "c",
+                text: "What did 'taking the waters' assume about class, health and gender in that period?",
+              },
               { id: "d", text: "How many pages is the novel?" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Context questions", statement: "Ask what the period's phrase assumed — class, gender, health." },
+              {
+                kind: "context",
+                name: "Context questions",
+                statement:
+                  "Ask what the period's phrase assumed — class, gender, health.",
+              },
             ],
             steps: [
-              { reasoning: "'Taking the waters' is a period-specific practice whose meaning depends on who could afford it and what it signified.", marks: 1, markCode: "M" },
-              { reasoning: "The phrase encodes class privilege and gendered leisure — the spa was a space of respectable female sociability.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'Taking the waters' is a period-specific practice whose meaning depends on who could afford it and what it signified.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The phrase encodes class privilege and gendered leisure — the spa was a space of respectable female sociability.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** What the phrase assumed about class, health and gender",
+            finalAnswer:
+              "**(c)** What the phrase assumed about class, health and gender",
           },
         },
         {
@@ -248,15 +474,38 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Context as meaning", statement: "Rationing makes small choices bear large meanings — a ribbon becomes a moral act." },
+              {
+                kind: "context",
+                name: "Context as meaning",
+                statement:
+                  "Rationing makes small choices bear large meanings — a ribbon becomes a moral act.",
+              },
             ],
             steps: [
-              { reasoning: "The coupons — sugar, tea, 'fats' — are the state's vocabulary of scarcity; context turns a household object into an instrument of war economy.", marks: 1, markCode: "M" },
-              { reasoning: "Trading tea for hair ribbons transgresses the rationing logic — she converts survival currency into beauty, and 'deserved to feel pretty' makes the trade a mother's ethics.", marks: 1, markCode: "M" },
-              { reasoning: "'The shopkeeper knew. Everyone knew.' — the community's shared knowledge makes her small rebellion both witnessed and tolerated; wartime context makes private choice public meaning.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The coupons — sugar, tea, 'fats' — are the state's vocabulary of scarcity; context turns a household object into an instrument of war economy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Trading tea for hair ribbons transgresses the rationing logic — she converts survival currency into beauty, and 'deserved to feel pretty' makes the trade a mother's ethics.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'The shopkeeper knew. Everyone knew.' — the community's shared knowledge makes her small rebellion both witnessed and tolerated; wartime context makes private choice public meaning.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Wartime context transforms the extract: ration coupons are state power, the ribbon trade is maternal ethics, and communal knowledge makes private choice public.",
-            commonErrors: ["Reading the trade as simple domestic detail without connecting it to the war economy it transgresses."],
+            finalAnswer:
+              "Wartime context transforms the extract: ration coupons are state power, the ribbon trade is maternal ethics, and communal knowledge makes private choice public.",
+            commonErrors: [
+              "Reading the trade as simple domestic detail without connecting it to the war economy it transgresses.",
+            ],
           },
         },
         {
@@ -273,16 +522,44 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Context in advertising", statement: "Postwar ads sell domestic ideology as much as products." },
+              {
+                kind: "context",
+                name: "Context in advertising",
+                statement:
+                  "Postwar ads sell domestic ideology as much as products.",
+              },
             ],
             steps: [
-              { reasoning: "'Tests on real housewives' — the housewife is the implied consumer and the test subject; postwar domestic ideology makes her labour the measure of the product's value.", marks: 1, markCode: "M" },
-              { reasoning: "'Removed grease in half the time' — the promise is measured in saved labour, encoding the postwar bargain: technology liberates women for domesticity more efficiently, not from it.", marks: 1, markCode: "M" },
-              { reasoning: "'Hygienic boxes' — hygiene discourse links cleanliness to moral order; the product sells not just detergent but respectable domesticity.", marks: 1, markCode: "M" },
-              { reasoning: "Context conclusion: the ad's meaning depends on postwar assumptions — female domesticity as natural, scientific progress as benevolent, consumption as civic duty.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'Tests on real housewives' — the housewife is the implied consumer and the test subject; postwar domestic ideology makes her labour the measure of the product's value.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Removed grease in half the time' — the promise is measured in saved labour, encoding the postwar bargain: technology liberates women for domesticity more efficiently, not from it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Hygienic boxes' — hygiene discourse links cleanliness to moral order; the product sells not just detergent but respectable domesticity.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Context conclusion: the ad's meaning depends on postwar assumptions — female domesticity as natural, scientific progress as benevolent, consumption as civic duty.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Postwar context: the ad sells domestic ideology — housewife as test subject, saved labour as liberation, hygiene as morality. Meaning is produced by the period's assumptions.",
-            commonErrors: ["Describing the ad's claims without connecting them to postwar gender ideology."],
+            finalAnswer:
+              "Postwar context: the ad sells domestic ideology — housewife as test subject, saved labour as liberation, hygiene as morality. Meaning is produced by the period's assumptions.",
+            commonErrors: [
+              "Describing the ad's claims without connecting them to postwar gender ideology.",
+            ],
           },
         },
         {
@@ -297,24 +574,77 @@ export const lesson42: Lesson = {
           },
           stem: "Analyse this extract in its historical context and evaluate how a modern reader might respond.",
           parts: [
-            { label: "a", prompt: "Identify the historical context and its assumptions.", marks: 3 },
-            { label: "b", prompt: "Evaluate how a modern reader might read the extract differently.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the historical context and its assumptions.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Evaluate how a modern reader might read the extract differently.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Context and reception", statement: "The same words mean differently as the period's assumptions change." },
+              {
+                kind: "context",
+                name: "Context and reception",
+                statement:
+                  "The same words mean differently as the period's assumptions change.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Context: likely a colonial or decolonising classroom — the phrase 'the Empire on which the sun never sets' is the standard patriotic description of British imperial reach.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Assumption: empire is glorious, eternal, a source of pride — the teacher's board presents imperial power as educational fact.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The girl's reply — 'Neither does the debt' — converts the empire's geographic reach into an economic obligation; she reads the slogan against its grain.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Modern misreading: a reader might see only a student's witty retort — missing that the 'debt' refers to colonial extraction, not school fees.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Modern correct reading: postcolonial readers recognise 'the debt' as the extraction that funded the empire — the girl's line is economic critique disguised as wordplay.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Reception evaluation: the extract's meaning has sharpened over time — what was a clever pupil's quip in its own moment reads today as anti-colonial economics; the text is stable, the context moved.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Context: likely a colonial or decolonising classroom — the phrase 'the Empire on which the sun never sets' is the standard patriotic description of British imperial reach.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Assumption: empire is glorious, eternal, a source of pride — the teacher's board presents imperial power as educational fact.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The girl's reply — 'Neither does the debt' — converts the empire's geographic reach into an economic obligation; she reads the slogan against its grain.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Modern misreading: a reader might see only a student's witty retort — missing that the 'debt' refers to colonial extraction, not school fees.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Modern correct reading: postcolonial readers recognise 'the debt' as the extraction that funded the empire — the girl's line is economic critique disguised as wordplay.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Reception evaluation: the extract's meaning has sharpened over time — what was a clever pupil's quip in its own moment reads today as anti-colonial economics; the text is stable, the context moved.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Colonial classroom context; empire as glory; girl's 'debt' converts reach into obligation. (b) Modern readers may miss the economic critique or, postcolonially, recognise it — reception has sharpened.",
-            commonErrors: ["Reading the girl's line as mere cheek without connecting 'debt' to colonial economics."],
+            finalAnswer:
+              "(a) Colonial classroom context; empire as glory; girl's 'debt' converts reach into obligation. (b) Modern readers may miss the economic critique or, postcolonially, recognise it — reception has sharpened.",
+            commonErrors: [
+              "Reading the girl's line as mere cheek without connecting 'debt' to colonial economics.",
+            ],
           },
         },
         {
@@ -331,17 +661,49 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Reception history", statement: "A text is stable; its valuation is historical." },
+              {
+                kind: "context",
+                name: "Reception history",
+                statement: "A text is stable; its valuation is historical.",
+              },
             ],
             steps: [
-              { reasoning: "1910: 'perfect poem of the age' — the poem matched its moment's ideals; praise is a measure of fit between text and period.", marks: 1, markCode: "M" },
-              { reasoning: "1950: 'museum piece' — postwar modernism redefined value; the poem's very perfection became evidence of irrelevance.", marks: 1, markCode: "M" },
-              { reasoning: "Today: 'Georgian nostalgia' — the poem is now read as a document of a lost sensibility; it is valued for what it records, not what it does.", marks: 1, markCode: "M" },
-              { reasoning: "The pattern: each period reads the poem through its own anxieties — perfection, obsolescence, heritage — revealing that reception tells us about the readers' moment as much as the text's.", marks: 1, markCode: "M" },
-              { reasoning: "The text did not change; what changed is what each era needed it to mean — reception is a mirror of context.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "1910: 'perfect poem of the age' — the poem matched its moment's ideals; praise is a measure of fit between text and period.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "1950: 'museum piece' — postwar modernism redefined value; the poem's very perfection became evidence of irrelevance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Today: 'Georgian nostalgia' — the poem is now read as a document of a lost sensibility; it is valued for what it records, not what it does.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The pattern: each period reads the poem through its own anxieties — perfection, obsolescence, heritage — revealing that reception tells us about the readers' moment as much as the text's.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The text did not change; what changed is what each era needed it to mean — reception is a mirror of context.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Reception shifts — 'perfect', 'museum piece', 'nostalgia' — track each era's values; the text is stable, the reading is historical.",
-            commonErrors: ["Treating reception shifts as proof the text is inconsistent rather than as evidence of changing contexts."],
+            finalAnswer:
+              "Reception shifts — 'perfect', 'museum piece', 'nostalgia' — track each era's values; the text is stable, the reading is historical.",
+            commonErrors: [
+              "Treating reception shifts as proof the text is inconsistent rather than as evidence of changing contexts.",
+            ],
           },
         },
         {
@@ -352,7 +714,10 @@ export const lesson42: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It actively produces meaning — the same words mean different things in different moments" },
+              {
+                id: "a",
+                text: "It actively produces meaning — the same words mean different things in different moments",
+              },
               { id: "b", text: "It dates the text" },
               { id: "c", text: "It makes texts longer" },
               { id: "d", text: "It explains the plot" },
@@ -361,13 +726,28 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Context as ingredient", statement: "Meaning is produced by the collision of words and moment." },
+              {
+                kind: "context",
+                name: "Context as ingredient",
+                statement:
+                  "Meaning is produced by the collision of words and moment.",
+              },
             ],
             steps: [
-              { reasoning: "'Active ingredient' means context changes what the words do — the same sentence means differently in different situations.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'Active ingredient' means context changes what the words do — the same sentence means differently in different situations.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** It produces meaning — same words, different moments",
+            finalAnswer:
+              "**(a)** It produces meaning — same words, different moments",
           },
         },
         {
@@ -379,7 +759,10 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Counts the words in the text" },
-              { id: "b", text: "Reveals what a period's assumptions permitted or forbade a text to say" },
+              {
+                id: "b",
+                text: "Reveals what a period's assumptions permitted or forbade a text to say",
+              },
               { id: "c", text: "Identifies grammar errors" },
               { id: "d", text: "Finds the theme" },
             ],
@@ -387,12 +770,31 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Sayable/unsayable", statement: "What a period forbids is as revealing as what it permits." },
+              {
+                kind: "context",
+                name: "Sayable/unsayable",
+                statement:
+                  "What a period forbids is as revealing as what it permits.",
+              },
             ],
             steps: [
-              { reasoning: "The boundaries of the sayable mark a period's taboos and assumptions.", marks: 1, markCode: "M" },
-              { reasoning: "A text's evasions, euphemisms and omissions are maps of what could not be said.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The boundaries of the sayable mark a period's taboos and assumptions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "A text's evasions, euphemisms and omissions are maps of what could not be said.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Reveals what the period permitted or forbade",
           },
@@ -411,16 +813,44 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Conflicting contexts", statement: "The same object is named differently by different worldviews." },
+              {
+                kind: "context",
+                name: "Conflicting contexts",
+                statement:
+                  "The same object is named differently by different worldviews.",
+              },
             ],
             steps: [
-              { reasoning: "The surveyor's 'chains' — an imperial unit — and 'underdeveloped' are the vocabulary of measurement and progress; his context sees the fields as raw material for improvement.", marks: 1, markCode: "M" },
-              { reasoning: "The elder's 'complete' comes from a context where the fields already fulfil their purpose — sustenance, continuity, sufficiency.", marks: 1, markCode: "M" },
-              { reasoning: "The quotation marks around 'underdeveloped' mark it as the surveyor's term — the extract distances itself from his judgement, exposing it as a position rather than a fact.", marks: 1, markCode: "M" },
-              { reasoning: "The extract's structure — two nouns for one object — dramatises how context is not background but a competing claim on reality.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The surveyor's 'chains' — an imperial unit — and 'underdeveloped' are the vocabulary of measurement and progress; his context sees the fields as raw material for improvement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The elder's 'complete' comes from a context where the fields already fulfil their purpose — sustenance, continuity, sufficiency.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The quotation marks around 'underdeveloped' mark it as the surveyor's term — the extract distances itself from his judgement, exposing it as a position rather than a fact.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The extract's structure — two nouns for one object — dramatises how context is not background but a competing claim on reality.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The extract dramatises two contexts: the surveyor's imperial-measurement frame ('chains', 'underdeveloped') versus the elder's sufficiency frame ('complete') — naming as cultural claim.",
-            commonErrors: ["Choosing one description as 'correct' instead of analysing the conflict between worldviews."],
+            finalAnswer:
+              "The extract dramatises two contexts: the surveyor's imperial-measurement frame ('chains', 'underdeveloped') versus the elder's sufficiency frame ('complete') — naming as cultural claim.",
+            commonErrors: [
+              "Choosing one description as 'correct' instead of analysing the conflict between worldviews.",
+            ],
           },
         },
         {
@@ -434,17 +864,33 @@ export const lesson42: Lesson = {
               { id: "a", text: "Paper deteriorates" },
               { id: "b", text: "Authors revise their work" },
               { id: "c", text: "Texts are rewritten over time" },
-              { id: "d", text: "Readers' assumptions and values change, so the same words produce different meanings" },
+              {
+                id: "d",
+                text: "Readers' assumptions and values change, so the same words produce different meanings",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Reception", statement: "The text is stable; the reading is historical." },
+              {
+                kind: "context",
+                name: "Reception",
+                statement: "The text is stable; the reading is historical.",
+              },
             ],
             steps: [
-              { reasoning: "Meaning shifts because each era brings different assumptions to the same stable words.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Meaning shifts because each era brings different assumptions to the same stable words.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Readers' assumptions change",
           },
@@ -461,27 +907,96 @@ export const lesson42: Lesson = {
           },
           stem: "Analyse this extract in its historical context and evaluate how a modern reader might respond.",
           parts: [
-            { label: "a", prompt: "Identify the historical context and its assumptions.", marks: 3 },
-            { label: "b", prompt: "Analyse how the extract's language reveals ideological work.", marks: 3 },
-            { label: "c", prompt: "Evaluate a modern reader's likely response.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the historical context and its assumptions.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt:
+                "Analyse how the extract's language reveals ideological work.",
+              marks: 3,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate a modern reader's likely response.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Context and ideology", statement: "Names are political; retaining an old name is an argument about legitimacy." },
+              {
+                kind: "context",
+                name: "Context and ideology",
+                statement:
+                  "Names are political; retaining an old name is an argument about legitimacy.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Context: a post-revolutionary or post-independence city — the renaming to 'Independence Avenue' marks a new political order.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Assumption: the stationmaster's loyalty to 'Regent Street' is loyalty to the old regime — the nameplate is a monument to displaced power.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The daily polishing ritualises the obsolete name — maintenance as devotion to a lost order.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "'More dignified' — his justification aestheticises politics: he converts loyalty into taste, making ideology sound like preference.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "'Brass' — the nameplate's material is the old regime's material; polishing it is polishing the past's shine.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The extract's quietness — commuters accept the wrong name — shows how ideology survives through habit, not argument.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Modern misreading: a reader might find the stationmaster merely quaint or stubborn — missing that his 'dignity' is counter-revolutionary sentiment.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Correct reading: the extract is about how power outlives its names — the new order renamed the street but not the hearts; reception today reads it as a study in residual loyalty.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Context: a post-revolutionary or post-independence city — the renaming to 'Independence Avenue' marks a new political order.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Assumption: the stationmaster's loyalty to 'Regent Street' is loyalty to the old regime — the nameplate is a monument to displaced power.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The daily polishing ritualises the obsolete name — maintenance as devotion to a lost order.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'More dignified' — his justification aestheticises politics: he converts loyalty into taste, making ideology sound like preference.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'Brass' — the nameplate's material is the old regime's material; polishing it is polishing the past's shine.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The extract's quietness — commuters accept the wrong name — shows how ideology survives through habit, not argument.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Modern misreading: a reader might find the stationmaster merely quaint or stubborn — missing that his 'dignity' is counter-revolutionary sentiment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Correct reading: the extract is about how power outlives its names — the new order renamed the street but not the hearts; reception today reads it as a study in residual loyalty.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Post-independence context; nameplate as monument to old regime; polishing as ritualised loyalty. (b) 'More dignified' aestheticises politics; brass is the old order's material; habit sustains ideology. (c) Misreading = quaintness; correct = residual loyalty to displaced power.",
-            commonErrors: ["Reading the stationmaster as merely eccentric rather than as an agent of ideological persistence."],
+            finalAnswer:
+              "(a) Post-independence context; nameplate as monument to old regime; polishing as ritualised loyalty. (b) 'More dignified' aestheticises politics; brass is the old order's material; habit sustains ideology. (c) Misreading = quaintness; correct = residual loyalty to displaced power.",
+            commonErrors: [
+              "Reading the stationmaster as merely eccentric rather than as an agent of ideological persistence.",
+            ],
           },
         },
       ],
@@ -506,12 +1021,22 @@ export const lesson42: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Intertextual types", statement: "Allusion + quotation + parody + response + genre memory" },
-          { name: "Transformation test", statement: "What does the new text do to the source — honour, ironise, reverse?" },
+          {
+            name: "Intertextual types",
+            statement:
+              "Allusion + quotation + parody + response + genre memory",
+          },
+          {
+            name: "Transformation test",
+            statement:
+              "What does the new text do to the source — honour, ironise, reverse?",
+          },
         ],
         workedExample: {
-          problem: "A modern poem describes 'the big bad wolf' as 'a mortgage broker'. What intertextual work is being done?",
-          solution: "The fairy-tale reference is parodied — the wolf's menace is relocated to financial exploitation. The allusion imports the tale's moral framework, then twists it: the 'predator' is now economic, not animal.",
+          problem:
+            "A modern poem describes 'the big bad wolf' as 'a mortgage broker'. What intertextual work is being done?",
+          solution:
+            "The fairy-tale reference is parodied — the wolf's menace is relocated to financial exploitation. The allusion imports the tale's moral framework, then twists it: the 'predator' is now economic, not animal.",
         },
       },
       questions: [
@@ -532,11 +1057,25 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Intertextual types", statement: "Allusion, parody, quotation, response, genre memory — not formal features like rhyme." },
+              {
+                kind: "definition",
+                name: "Intertextual types",
+                statement:
+                  "Allusion, parody, quotation, response, genre memory — not formal features like rhyme.",
+              },
             ],
             steps: [
-              { reasoning: "Rhyme scheme is a formal feature within a text, not a relationship between texts.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (c) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Rhyme scheme is a formal feature within a text, not a relationship between texts.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (c) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Rhyme scheme",
           },
@@ -555,15 +1094,38 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Fairy-tale subversion", statement: "The extract invokes the tale's expectations then overturns them." },
+              {
+                kind: "technique",
+                name: "Fairy-tale subversion",
+                statement:
+                  "The extract invokes the tale's expectations then overturns them.",
+              },
             ],
             steps: [
-              { reasoning: "The wolf 'as the tales promised' explicitly invokes the fairy-tale tradition — the reader's expectations are activated.", marks: 1, markCode: "M" },
-              { reasoning: "The subversion: 'instead of eating the grandmother, he asked for directions' — the predatory role is replaced by mundane need; the wolf is domesticated.", marks: 1, markCode: "M" },
-              { reasoning: "Effect: the intertextual reference creates irony — the tale's moral framework (stranger danger, woodland peril) is deflated by the wolf's ordinariness; the extract comments on how stories colonise our expectations.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The wolf 'as the tales promised' explicitly invokes the fairy-tale tradition — the reader's expectations are activated.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The subversion: 'instead of eating the grandmother, he asked for directions' — the predatory role is replaced by mundane need; the wolf is domesticated.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Effect: the intertextual reference creates irony — the tale's moral framework (stranger danger, woodland peril) is deflated by the wolf's ordinariness; the extract comments on how stories colonise our expectations.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The extract invokes Little Red Riding Hood then subverts it — the wolf's mundane request deflates the tale's menace, creating irony about inherited stories.",
-            commonErrors: ["Identifying the fairy tale without analysing the subversion's effect."],
+            finalAnswer:
+              "The extract invokes Little Red Riding Hood then subverts it — the wolf's mundane request deflates the tale's menace, creating irony about inherited stories.",
+            commonErrors: [
+              "Identifying the fairy tale without analysing the subversion's effect.",
+            ],
           },
         },
         {
@@ -580,16 +1142,44 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Genre memory and response", statement: "The extract echoes colonial pastoral while subverting its triumphalism." },
+              {
+                kind: "technique",
+                name: "Genre memory and response",
+                statement:
+                  "The extract echoes colonial pastoral while subverting its triumphalism.",
+              },
             ],
             steps: [
-              { reasoning: "The extract echoes the colonial pastoral tradition — the garden as symbol of imperial order and cultivation.", marks: 1, markCode: "M" },
-              { reasoning: "But it subverts: the gardener 'had never seen England' — the 'English way' is empty mimicry; the garden's beauty depends on a labourer who is not part of the display.", marks: 1, markCode: "M" },
-              { reasoning: "The imported elements ('roses from York', 'soil carried from home') expose the garden as extraction — the colony is made to resemble the metropole at cost.", marks: 1, markCode: "M" },
-              { reasoning: "The extract 'answers' the civilising mission narrative: what was celebrated as progress is revealed as appropriation — the intertextual relation is critical response, not imitation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The extract echoes the colonial pastoral tradition — the garden as symbol of imperial order and cultivation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "But it subverts: the gardener 'had never seen England' — the 'English way' is empty mimicry; the garden's beauty depends on a labourer who is not part of the display.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The imported elements ('roses from York', 'soil carried from home') expose the garden as extraction — the colony is made to resemble the metropole at cost.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The extract 'answers' the civilising mission narrative: what was celebrated as progress is revealed as appropriation — the intertextual relation is critical response, not imitation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The extract echoes colonial pastoral then subverts it — the garden's beauty is revealed as extraction, answering the civilising mission with critique.",
-            commonErrors: ["Describing the garden without recognising its intertextual engagement with colonial literature."],
+            finalAnswer:
+              "The extract echoes colonial pastoral then subverts it — the garden's beauty is revealed as extraction, answering the civilising mission with critique.",
+            commonErrors: [
+              "Describing the garden without recognising its intertextual engagement with colonial literature.",
+            ],
           },
         },
         {
@@ -604,26 +1194,87 @@ export const lesson42: Lesson = {
             text: "The letter arrived on a Tuesday, sealed with green wax. She knew the handwriting before she opened it — she had been copying it in her dreams for years, the same looping letters, the same pauses where a comma should be.\n\n'You will come home,' it said. 'We have need of you.' It was signed, as always, with a name she had never spoken aloud.",
           },
           parts: [
-            { label: "a", prompt: "Identify the source tradition(s) the extract invokes.", marks: 2 },
-            { label: "b", prompt: "Analyse how the extract transforms those traditions.", marks: 4 },
-            { label: "c", prompt: "Evaluate the effect of the transformation.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the source tradition(s) the extract invokes.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Analyse how the extract transforms those traditions.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate the effect of the transformation.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Intertextual transformation", statement: "Source tradition + transformation + effect." },
+              {
+                kind: "technique",
+                name: "Intertextual transformation",
+                statement: "Source tradition + transformation + effect.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Source traditions: fairy-tale summons ('You will come home'), Gothic letter (green wax, handwriting), taboo name (fairy-tale prohibition), dream-rehearsed destiny.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Transformation: the fairy-tale call is internalised — 'copying it in her dreams' makes destiny a psychological habit, not external magic.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The taboo name is psychological, not supernatural — 'never spoken aloud' suggests repression, not curse.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The Gothic letter becomes intimate — 'she knew the handwriting' makes the uncanny familiar; the summons is from someone known, not a stranger.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The dreams detail is the key transformation: fairy-tale destiny becomes rehearsed obedience — compulsion disguised as calling.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Effect: the extract gains psychological complexity by borrowing fairy-tale authority then relocating it inside the mind — the 'magic' is self-deception.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluation: the intertextual layering enriches the extract — the reader who knows the tales feels the subversion; the reader who doesn't still gets a story of compulsion.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Source traditions: fairy-tale summons ('You will come home'), Gothic letter (green wax, handwriting), taboo name (fairy-tale prohibition), dream-rehearsed destiny.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Transformation: the fairy-tale call is internalised — 'copying it in her dreams' makes destiny a psychological habit, not external magic.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The taboo name is psychological, not supernatural — 'never spoken aloud' suggests repression, not curse.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The Gothic letter becomes intimate — 'she knew the handwriting' makes the uncanny familiar; the summons is from someone known, not a stranger.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The dreams detail is the key transformation: fairy-tale destiny becomes rehearsed obedience — compulsion disguised as calling.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Effect: the extract gains psychological complexity by borrowing fairy-tale authority then relocating it inside the mind — the 'magic' is self-deception.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Evaluation: the intertextual layering enriches the extract — the reader who knows the tales feels the subversion; the reader who doesn't still gets a story of compulsion.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Fairy-tale summons, Gothic letter, taboo name. (b) Destiny internalised as dream-rehearsed compulsion; magic becomes psychology. (c) Intertextual layering adds depth — subversion rewards the knowing reader without excluding others.",
-            commonErrors: ["Listing fairy-tale elements without analysing the psychological transformation."],
+            finalAnswer:
+              "(a) Fairy-tale summons, Gothic letter, taboo name. (b) Destiny internalised as dream-rehearsed compulsion; magic becomes psychology. (c) Intertextual layering adds depth — subversion rewards the knowing reader without excluding others.",
+            commonErrors: [
+              "Listing fairy-tale elements without analysing the psychological transformation.",
+            ],
           },
         },
         {
@@ -635,7 +1286,10 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The plot's flashback structure" },
-              { id: "b", text: "A text invoking a genre's conventions to fulfil or subvert them" },
+              {
+                id: "b",
+                text: "A text invoking a genre's conventions to fulfil or subvert them",
+              },
               { id: "c", text: "A footnote about the author" },
               { id: "d", text: "A character remembering the past" },
             ],
@@ -643,11 +1297,25 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Genre memory", statement: "Texts carry the conventions of their genres; invoking them creates expectations." },
+              {
+                kind: "definition",
+                name: "Genre memory",
+                statement:
+                  "Texts carry the conventions of their genres; invoking them creates expectations.",
+              },
             ],
             steps: [
-              { reasoning: "Genre memory is a text's invocation of genre conventions — fulfilling or subverting them.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Genre memory is a text's invocation of genre conventions — fulfilling or subverting them.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** Invoking genre conventions",
           },
@@ -663,19 +1331,37 @@ export const lesson42: Lesson = {
               { id: "a", text: "Copies a source exactly" },
               { id: "b", text: "Summarises a famous plot" },
               { id: "c", text: "Ignores all earlier texts" },
-              { id: "d", text: "Answers, argues with or rewrites a predecessor text" },
+              {
+                id: "d",
+                text: "Answers, argues with or rewrites a predecessor text",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Response", statement: "A text that enters into dialogue with a predecessor." },
+              {
+                kind: "definition",
+                name: "Response",
+                statement:
+                  "A text that enters into dialogue with a predecessor.",
+              },
             ],
             steps: [
-              { reasoning: "A response text positions itself against an earlier text — answering, arguing or rewriting it.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "A response text positions itself against an earlier text — answering, arguing or rewriting it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Answers, argues with or rewrites a predecessor",
+            finalAnswer:
+              "**(d)** Answers, argues with or rewrites a predecessor",
           },
         },
         {
@@ -688,21 +1374,44 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "Parody of epic simile" },
               { id: "b", text: "Direct allusion to a specific poem" },
-              { id: "c", text: "Ironic transformation of the sea's conventional symbolism into environmental critique" },
+              {
+                id: "c",
+                text: "Ironic transformation of the sea's conventional symbolism into environmental critique",
+              },
               { id: "d", text: "Verbatim quotation of a source" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Symbolic transformation", statement: "Borrowed meanings are transformed — here, sea imagery becomes pollution critique." },
+              {
+                kind: "technique",
+                name: "Symbolic transformation",
+                statement:
+                  "Borrowed meanings are transformed — here, sea imagery becomes pollution critique.",
+              },
             ],
             steps: [
-              { reasoning: "The sea conventionally symbolises freedom, eternity, the sublime; 'a motorway for plastic' imports that charge and reverses it.", marks: 1, markCode: "M" },
-              { reasoning: "The relation is transformation, not quotation or direct allusion — no specific source is named.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The sea conventionally symbolises freedom, eternity, the sublime; 'a motorway for plastic' imports that charge and reverses it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The relation is transformation, not quotation or direct allusion — no specific source is named.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Ironic transformation into environmental critique",
+            finalAnswer:
+              "**(c)** Ironic transformation into environmental critique",
           },
         },
         {
@@ -719,15 +1428,38 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Genre memory and parody", statement: "The extract keeps the rhyme's form while replacing its meaning." },
+              {
+                kind: "technique",
+                name: "Genre memory and parody",
+                statement:
+                  "The extract keeps the rhyme's form while replacing its meaning.",
+              },
             ],
             steps: [
-              { reasoning: "The first three lines reproduce the nursery rhyme almost verbatim — the borrowed form activates the reader's memory of the tale.", marks: 1, markCode: "M" },
-              { reasoning: "The final line subverts: 'couldn't assemble a coalition' replaces 'couldn't put Humpty together again' — the rhyme's helplessness becomes political deadlock.", marks: 1, markCode: "M" },
-              { reasoning: "Effect: the nursery rhyme's moral world (accident, rescue, restoration) is replaced by modern political paralysis — the parody comments on governance through a child's verse.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The first three lines reproduce the nursery rhyme almost verbatim — the borrowed form activates the reader's memory of the tale.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The final line subverts: 'couldn't assemble a coalition' replaces 'couldn't put Humpty together again' — the rhyme's helplessness becomes political deadlock.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Effect: the nursery rhyme's moral world (accident, rescue, restoration) is replaced by modern political paralysis — the parody comments on governance through a child's verse.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The extract borrows the rhyme's form then replaces its conclusion — nursery-rhyme helplessness becomes political deadlock, parodying governance through a child's verse.",
-            commonErrors: ["Identifying the rhyme without analysing what the substitution adds."],
+            finalAnswer:
+              "The extract borrows the rhyme's form then replaces its conclusion — nursery-rhyme helplessness becomes political deadlock, parodying governance through a child's verse.",
+            commonErrors: [
+              "Identifying the rhyme without analysing what the substitution adds.",
+            ],
           },
         },
         {
@@ -744,16 +1476,44 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Intertextual echo", statement: "The extract borrows a famous opening's cadence then corrects and extends it." },
+              {
+                kind: "technique",
+                name: "Intertextual echo",
+                statement:
+                  "The extract borrows a famous opening's cadence then corrects and extends it.",
+              },
             ],
             steps: [
-              { reasoning: "The opening clause echoes Orwell's 'It was a bright cold day in April' — the borrowed cadence signals a dystopian register before the extract departs from it.", marks: 1, markCode: "M" },
-              { reasoning: "'The clocks were striking thirteen' reproduces the famous impossible detail — the intertextual echo imports Orwell's whole world of controlled unreality.", marks: 1, markCode: "M" },
-              { reasoning: "The dash and correction — 'which was wrong, because there were only twelve' — distinguishes this text from its source: here the impossibility is noticed, not normalised.", marks: 1, markCode: "M" },
-              { reasoning: "'Everyone knew it, and no one said so' extends the echo into new territory — the extract is a response text: it takes Orwell's premise and asks what happens when the anomaly is seen but unspoken.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The opening clause echoes Orwell's 'It was a bright cold day in April' — the borrowed cadence signals a dystopian register before the extract departs from it.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'The clocks were striking thirteen' reproduces the famous impossible detail — the intertextual echo imports Orwell's whole world of controlled unreality.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The dash and correction — 'which was wrong, because there were only twelve' — distinguishes this text from its source: here the impossibility is noticed, not normalised.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Everyone knew it, and no one said so' extends the echo into new territory — the extract is a response text: it takes Orwell's premise and asks what happens when the anomaly is seen but unspoken.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The extract echoes Orwell's opening then transforms it — where the source normalises the impossible clock, this text has everyone notice and stay silent; a response text about seen-but-unspoken wrongness.",
-            commonErrors: ["Naming Orwell without analysing how the extract transforms the borrowed opening."],
+            finalAnswer:
+              "The extract echoes Orwell's opening then transforms it — where the source normalises the impossible clock, this text has everyone notice and stay silent; a response text about seen-but-unspoken wrongness.",
+            commonErrors: [
+              "Naming Orwell without analysing how the extract transforms the borrowed opening.",
+            ],
           },
         },
         {
@@ -768,24 +1528,76 @@ export const lesson42: Lesson = {
           },
           stem: "Analyse this extract's intertextual relationship to classical myth.",
           parts: [
-            { label: "a", prompt: "Identify the mythic source and what it contributes.", marks: 3 },
-            { label: "b", prompt: "Analyse how the extract transforms that source.", marks: 3 },
+            {
+              label: "a",
+              prompt: "Identify the mythic source and what it contributes.",
+              marks: 3,
+            },
+            {
+              label: "b",
+              prompt: "Analyse how the extract transforms that source.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Mythic intertextuality", statement: "Myth supplies a narrative pattern; the new text reverses or relocates its meaning." },
+              {
+                kind: "technique",
+                name: "Mythic intertextuality",
+                statement:
+                  "Myth supplies a narrative pattern; the new text reverses or relocates its meaning.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Source: the Homeric sirens — fatal song that lures sailors onto rocks; the myth contributes the pattern of beauty-as-destruction and the hero's resistance.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "In the myth, the danger is the rocks the song conceals; the sailors' error is obeying beauty over knowledge.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "The extract imports this entire apparatus — siren, sailors, rocks — so the reader brings the myth's moral framework automatically.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Transformation: 'They steered toward the song' — the sailors are not victims but willing participants; the myth's passive seduction becomes active choice.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "'The rocks are a matter of interpretation' — the captain's log converts physical danger into a hermeneutic problem; the extract relocates the peril from the sea to language.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Effect: the extraction of the myth into a joke about interpretation comments on how modernity dissolves mythic certainty — the rocks exist only if someone interprets them as rocks.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Source: the Homeric sirens — fatal song that lures sailors onto rocks; the myth contributes the pattern of beauty-as-destruction and the hero's resistance.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "In the myth, the danger is the rocks the song conceals; the sailors' error is obeying beauty over knowledge.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "The extract imports this entire apparatus — siren, sailors, rocks — so the reader brings the myth's moral framework automatically.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Transformation: 'They steered toward the song' — the sailors are not victims but willing participants; the myth's passive seduction becomes active choice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "'The rocks are a matter of interpretation' — the captain's log converts physical danger into a hermeneutic problem; the extract relocates the peril from the sea to language.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Effect: the extraction of the myth into a joke about interpretation comments on how modernity dissolves mythic certainty — the rocks exist only if someone interprets them as rocks.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Homeric sirens supply beauty-as-destruction and the seduction pattern. (b) The extract reverses it: willing sailors, danger relocated into 'interpretation' — myth dissolved into hermeneutics.",
-            commonErrors: ["Summarising the myth without analysing how the extract reverses its terms."],
+            finalAnswer:
+              "(a) Homeric sirens supply beauty-as-destruction and the seduction pattern. (b) The extract reverses it: willing sailors, danger relocated into 'interpretation' — myth dissolved into hermeneutics.",
+            commonErrors: [
+              "Summarising the myth without analysing how the extract reverses its terms.",
+            ],
           },
         },
         {
@@ -802,17 +1614,50 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Pastiche", statement: "Pastiche imitates a style for effect — affectionate or critical." },
+              {
+                kind: "technique",
+                name: "Pastiche",
+                statement:
+                  "Pastiche imitates a style for effect — affectionate or critical.",
+              },
             ],
             steps: [
-              { reasoning: "'Call me Ishmael' reproduces Melville's famous first line verbatim — the extract borrows the authority of the canonical opening.", marks: 1, markCode: "M" },
-              { reasoning: "The cadence — 'Some years ago — never mind how long precisely' — imitates Melville's digressive, self-correcting narrator voice; the style is pastiche.", marks: 1, markCode: "M" },
-              { reasoning: "The ship 'whose name I shall not repeat' is 'Moby-Dick' approached obliquely — the extract knows the source and refuses to name it, making the reader complete the allusion.", marks: 1, markCode: "M" },
-              { reasoning: "'Rhymes with money / rhymes with freedom' — the ship's name is decoded as economic liberty; the extract quietly argues that Melville's voyage was about capital as much as fate.", marks: 1, markCode: "M" },
-              { reasoning: "Effect: the pastiche both honours and revises — it wears Melville's voice to say something Melville's narrator could not; intertextuality as critical argument.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'Call me Ishmael' reproduces Melville's famous first line verbatim — the extract borrows the authority of the canonical opening.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The cadence — 'Some years ago — never mind how long precisely' — imitates Melville's digressive, self-correcting narrator voice; the style is pastiche.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The ship 'whose name I shall not repeat' is 'Moby-Dick' approached obliquely — the extract knows the source and refuses to name it, making the reader complete the allusion.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Rhymes with money / rhymes with freedom' — the ship's name is decoded as economic liberty; the extract quietly argues that Melville's voyage was about capital as much as fate.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Effect: the pastiche both honours and revises — it wears Melville's voice to say something Melville's narrator could not; intertextuality as critical argument.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The extract pastiches Melville — verbatim opening, imitated cadence, oblique ship-name — then revises the source by decoding 'Moby-Dick' as 'money' and 'freedom': style borrowed, argument new.",
-            commonErrors: ["Identifying Melville without analysing how the extract uses his style to make a new claim."],
+            finalAnswer:
+              "The extract pastiches Melville — verbatim opening, imitated cadence, oblique ship-name — then revises the source by decoding 'Moby-Dick' as 'money' and 'freedom': style borrowed, argument new.",
+            commonErrors: [
+              "Identifying Melville without analysing how the extract uses his style to make a new claim.",
+            ],
           },
         },
         {
@@ -825,18 +1670,35 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "Has no source text" },
               { id: "b", text: "Is always serious" },
-              { id: "c", text: "Imitates for comic or critical effect, exaggerating the source's features" },
+              {
+                id: "c",
+                text: "Imitates for comic or critical effect, exaggerating the source's features",
+              },
               { id: "d", text: "Copies a source exactly" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Parody vs pastiche", statement: "Parody mocks by exaggeration; pastiche imitates affectionately." },
+              {
+                kind: "definition",
+                name: "Parody vs pastiche",
+                statement:
+                  "Parody mocks by exaggeration; pastiche imitates affectionately.",
+              },
             ],
             steps: [
-              { reasoning: "Parody imitates with critical or comic distortion — it targets the source's mannerisms.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Parody imitates with critical or comic distortion — it targets the source's mannerisms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Imitates for comic/critical effect",
           },
@@ -850,7 +1712,10 @@ export const lesson42: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The original author's intentions" },
-              { id: "b", text: "How the imported associations transform the new text's meaning" },
+              {
+                id: "b",
+                text: "How the imported associations transform the new text's meaning",
+              },
               { id: "c", text: "The price of the original work" },
               { id: "d", text: "Whether the student knows the source" },
             ],
@@ -858,12 +1723,31 @@ export const lesson42: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intertextual yield", statement: "The question is what the borrowing does for the new text." },
+              {
+                kind: "skill",
+                name: "Intertextual yield",
+                statement:
+                  "The question is what the borrowing does for the new text.",
+              },
             ],
             steps: [
-              { reasoning: "The analytical question is functional: what does the borrowed meaning contribute or transform?", marks: 1, markCode: "M" },
-              { reasoning: "Knowing the source is a precondition, not an answer — the answer must analyse the effect.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The analytical question is functional: what does the borrowed meaning contribute or transform?",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Knowing the source is a precondition, not an answer — the answer must analyse the effect.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(b)** How imported associations transform meaning",
           },
@@ -882,16 +1766,44 @@ export const lesson42: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Quotation and deflation", statement: "Borrowing a famous line then shrinking its context creates irony." },
+              {
+                kind: "technique",
+                name: "Quotation and deflation",
+                statement:
+                  "Borrowing a famous line then shrinking its context creates irony.",
+              },
             ],
             steps: [
-              { reasoning: "The extract quotes Hamlet's soliloquy opening verbatim — the most famous existential question in English drama.", marks: 1, markCode: "M" },
-              { reasoning: "It relocates the question from a prince's private agony to a committee's agenda — the cosmic is shrunk to the administrative.", marks: 1, markCode: "M" },
-              { reasoning: "'Debated for three hours without resolution' — the committee cannot answer what Hamlet's speech agonises over; the extract satirises institutional deliberation as incapable of the question's weight.", marks: 1, markCode: "M" },
-              { reasoning: "Effect: the intertextual borrowing makes the mundane committee absurd by contrast — Hamlet's question is life and death; theirs is a meeting that ran long.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The extract quotes Hamlet's soliloquy opening verbatim — the most famous existential question in English drama.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It relocates the question from a prince's private agony to a committee's agenda — the cosmic is shrunk to the administrative.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "'Debated for three hours without resolution' — the committee cannot answer what Hamlet's speech agonises over; the extract satirises institutional deliberation as incapable of the question's weight.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Effect: the intertextual borrowing makes the mundane committee absurd by contrast — Hamlet's question is life and death; theirs is a meeting that ran long.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "The extract quotes Hamlet then deflates it — a committee debates existence for three hours; the borrowed gravity makes bureaucratic paralysis absurd.",
-            commonErrors: ["Identifying the Shakespeare quote without analysing the deflationary effect of the new context."],
+            finalAnswer:
+              "The extract quotes Hamlet then deflates it — a committee debates existence for three hours; the borrowed gravity makes bureaucratic paralysis absurd.",
+            commonErrors: [
+              "Identifying the Shakespeare quote without analysing the deflationary effect of the new context.",
+            ],
           },
         },
         {
@@ -904,18 +1816,35 @@ export const lesson42: Lesson = {
             choices: [
               { id: "a", text: "Whether the source is famous" },
               { id: "b", text: "If the author plagiarised" },
-              { id: "c", text: "What the new text does to the source — honour, ironise or reverse it" },
+              {
+                id: "c",
+                text: "What the new text does to the source — honour, ironise or reverse it",
+              },
               { id: "d", text: "How long the source text is" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Transformation test", statement: "Analyse what the new text does to the borrowed material." },
+              {
+                kind: "skill",
+                name: "Transformation test",
+                statement:
+                  "Analyse what the new text does to the borrowed material.",
+              },
             ],
             steps: [
-              { reasoning: "The test asks for the relation's direction: does the new text honour, ironise, parody or reverse the source?", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "The test asks for the relation's direction: does the new text honour, ironise, parody or reverse the source?",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** What the new text does to the source",
           },
@@ -932,26 +1861,87 @@ export const lesson42: Lesson = {
           },
           stem: "Write an intertextual analysis paragraph on this extract, identifying its source tradition and analysing the transformation.",
           parts: [
-            { label: "a", prompt: "Identify the source tradition(s) the extract invokes.", marks: 2 },
-            { label: "b", prompt: "Analyse how the extract transforms those traditions.", marks: 4 },
-            { label: "c", prompt: "Evaluate the effect of the transformation.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify the source tradition(s) the extract invokes.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Analyse how the extract transforms those traditions.",
+              marks: 4,
+            },
+            {
+              label: "c",
+              prompt: "Evaluate the effect of the transformation.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "technique", name: "Intertextual transformation", statement: "Source tradition + transformation + effect." },
+              {
+                kind: "technique",
+                name: "Intertextual transformation",
+                statement: "Source tradition + transformation + effect.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Source: the Snow White 'magic mirror' — the fairy-tale object that answers the vain queen truthfully; also the corporate/bureaucratic register the extract imports.", marks: 2, markCode: "M" },
-              { part: "b", reasoning: "Transformation: the mirror's absolute verdict becomes hedged — 'within acceptable tolerances' replaces 'the fairest'; truth is now measured, not declared.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The mirror is bureaucratised — 'polished daily and consulted hourly' makes it an instrument of audit, not magic; fairy-tale wonder becomes quality control.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The queen's vanity is preserved but managed — the extract suggests modern power no longer needs flattery, only compliance metrics.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "The fairy tale's moral (vanity punished) is suspended — the mirror's answer is technically true, which is worse than a lie; the extract reverses the tale's judgement.", marks: 1, markCode: "R" },
-              { part: "c", reasoning: "Effect: the intertextual layering produces dark comedy — the fairy tale's magic survives but serves audit culture; the reader who knows Snow White feels the degradation.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Evaluation: the transformation is effective because it keeps the source's form (question, mirror, verdict) while replacing its values — form preserved, meaning inverted.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Source: the Snow White 'magic mirror' — the fairy-tale object that answers the vain queen truthfully; also the corporate/bureaucratic register the extract imports.",
+                marks: 2,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Transformation: the mirror's absolute verdict becomes hedged — 'within acceptable tolerances' replaces 'the fairest'; truth is now measured, not declared.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The mirror is bureaucratised — 'polished daily and consulted hourly' makes it an instrument of audit, not magic; fairy-tale wonder becomes quality control.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The queen's vanity is preserved but managed — the extract suggests modern power no longer needs flattery, only compliance metrics.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "The fairy tale's moral (vanity punished) is suspended — the mirror's answer is technically true, which is worse than a lie; the extract reverses the tale's judgement.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Effect: the intertextual layering produces dark comedy — the fairy tale's magic survives but serves audit culture; the reader who knows Snow White feels the degradation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Evaluation: the transformation is effective because it keeps the source's form (question, mirror, verdict) while replacing its values — form preserved, meaning inverted.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Snow White's magic mirror + bureaucratic register. (b) Absolute verdict becomes 'within acceptable tolerances'; magic becomes audit; tale's moral suspended. (c) Dark comedy — form preserved, values inverted; effective because the source's structure carries the critique.",
-            commonErrors: ["Identifying Snow White without analysing how 'acceptable tolerances' transforms the mirror's function."],
+            finalAnswer:
+              "(a) Snow White's magic mirror + bureaucratic register. (b) Absolute verdict becomes 'within acceptable tolerances'; magic becomes audit; tale's moral suspended. (c) Dark comedy — form preserved, values inverted; effective because the source's structure carries the critique.",
+            commonErrors: [
+              "Identifying Snow White without analysing how 'acceptable tolerances' transforms the mirror's function.",
+            ],
           },
         },
       ],

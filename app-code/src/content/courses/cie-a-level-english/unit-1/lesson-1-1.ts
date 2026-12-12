@@ -393,7 +393,8 @@ export const lesson211: Lesson = {
               {
                 kind: "technique",
                 name: "Sensory imagery",
-                statement: "Non-visual senses create immersion and unexpected effects.",
+                statement:
+                  "Non-visual senses create immersion and unexpected effects.",
               },
             ],
             steps: [
@@ -468,22 +469,26 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Bruised apples' — negative connotation suggests decay/waste.",
+                reasoning:
+                  "'Bruised apples' — negative connotation suggests decay/waste.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "'Shouting', 'thick', 'spilled' — energetic, chaotic word choices.",
+                reasoning:
+                  "'Shouting', 'thick', 'spilled' — energetic, chaotic word choices.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "'Like it owned the place' — simile giving the dog confidence.",
+                reasoning:
+                  "'Like it owned the place' — simile giving the dog confidence.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Overall effect: vivid, sensory, slightly grimy atmosphere.",
+                reasoning:
+                  "Overall effect: vivid, sensory, slightly grimy atmosphere.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -504,26 +509,34 @@ export const lesson211: Lesson = {
               {
                 kind: "skill",
                 name: "Connotation and irony",
-                statement: "Gap between literal meaning and implied attitude creates irony.",
+                statement:
+                  "Gap between literal meaning and implied attitude creates irony.",
               },
             ],
             steps: [
               {
-                reasoning: "Words carry associations opposite to surface meaning.",
+                reasoning:
+                  "Words carry associations opposite to surface meaning.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "E.g. 'efficient' for a brutal system — praise sounding like criticism.",
+                reasoning:
+                  "E.g. 'efficient' for a brutal system — praise sounding like criticism.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Reader must detect the gap between word and attitude.",
+                reasoning:
+                  "Reader must detect the gap between word and attitude.",
                 marks: 1,
                 markCode: "AO2",
               },
-              { reasoning: "Clear explanation with example.", marks: 1, markCode: "AO3" },
+              {
+                reasoning: "Clear explanation with example.",
+                marks: 1,
+                markCode: "AO3",
+              },
             ],
             finalAnswer:
               "Irony arises when connotations clash with the literal statement.",
@@ -546,12 +559,14 @@ export const lesson211: Lesson = {
               {
                 kind: "technique",
                 name: "Lexis and mood",
-                statement: "Word connotation + imagery = mood and reader response.",
+                statement:
+                  "Word connotation + imagery = mood and reader response.",
               },
             ],
             steps: [
               {
-                reasoning: "'Desperation' — strong negative connotation sets bleak mood.",
+                reasoning:
+                  "'Desperation' — strong negative connotation sets bleak mood.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -561,7 +576,8 @@ export const lesson211: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "'Cursor blinking like a metronome' — simile linking time pressure to routine.",
+                reasoning:
+                  "'Cursor blinking like a metronome' — simile linking time pressure to routine.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -601,7 +617,8 @@ export const lesson211: Lesson = {
               {
                 kind: "definition",
                 name: "Connotation",
-                statement: "'Skinny' implies unattractive thinness; 'slender' is positive.",
+                statement:
+                  "'Skinny' implies unattractive thinness; 'slender' is positive.",
               },
             ],
             steps: [
@@ -626,32 +643,38 @@ export const lesson211: Lesson = {
               {
                 kind: "skill",
                 name: "Word choice and emotion",
-                statement: "Connotation, imagery and sound steer reader feeling.",
+                statement:
+                  "Connotation, imagery and sound steer reader feeling.",
               },
             ],
             steps: [
               {
-                reasoning: "Emotive lexis ('devastating', 'triumphant') directs feeling.",
+                reasoning:
+                  "Emotive lexis ('devastating', 'triumphant') directs feeling.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Sensory imagery makes emotion physical for the reader.",
+                reasoning:
+                  "Sensory imagery makes emotion physical for the reader.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Sound (harsh vs soft) reinforces emotional register.",
+                reasoning:
+                  "Sound (harsh vs soft) reinforces emotional register.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Neutral lexis creates distance; loaded lexis creates involvement.",
+                reasoning:
+                  "Neutral lexis creates distance; loaded lexis creates involvement.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Repetition of key words reinforces the intended emotion.",
+                reasoning:
+                  "Repetition of key words reinforces the intended emotion.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -663,7 +686,9 @@ export const lesson211: Lesson = {
             ],
             finalAnswer:
               "Word choice, imagery, sound and repetition together steer the reader's emotion.",
-            commonErrors: ["Saying 'the writer uses emotive words' without specifics."],
+            commonErrors: [
+              "Saying 'the writer uses emotive words' without specifics.",
+            ],
           },
         },
         {
@@ -704,7 +729,8 @@ export const lesson211: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Any two: visual, auditory, tactile, olfactory, gustatory.",
+                reasoning:
+                  "Any two: visual, auditory, tactile, olfactory, gustatory.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -716,7 +742,8 @@ export const lesson211: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "'Swallowed', 'sighed' — personification gives the building life.",
+                reasoning:
+                  "'Swallowed', 'sighed' — personification gives the building life.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -734,7 +761,8 @@ export const lesson211: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Alliteration/assonance identified as sound devices.",
+                reasoning:
+                  "Alliteration/assonance identified as sound devices.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -855,12 +883,14 @@ export const lesson211: Lesson = {
               {
                 kind: "technique",
                 name: "Sound devices",
-                statement: "Alliteration, assonance, rhythm shape mood and pace.",
+                statement:
+                  "Alliteration, assonance, rhythm shape mood and pace.",
               },
             ],
             steps: [
               {
-                reasoning: "Harsh consonants create tension; soft sounds create calm.",
+                reasoning:
+                  "Harsh consonants create tension; soft sounds create calm.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -900,17 +930,20 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Rain stitched' — metaphor binding sky and platform, claustrophobic.",
+                reasoning:
+                  "'Rain stitched' — metaphor binding sky and platform, claustrophobic.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "'Huddled', 'solitary' — connotations of vulnerability and isolation.",
+                reasoning:
+                  "'Huddled', 'solitary' — connotations of vulnerability and isolation.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "'Counting seconds' — anxiety conveyed through action.",
+                reasoning:
+                  "'Counting seconds' — anxiety conveyed through action.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1273,7 +1306,8 @@ export const lesson211: Lesson = {
               {
                 kind: "technique",
                 name: "Tone analysis",
-                statement: "Word choice, hyperbole and register reveal attitude.",
+                statement:
+                  "Word choice, hyperbole and register reveal attitude.",
               },
             ],
             steps: [
@@ -1297,7 +1331,9 @@ export const lesson211: Lesson = {
             ],
             finalAnswer:
               "Playful, affectionate and mock-formal — humor through exaggerated apology.",
-            commonErrors: ["Missing the humor and reading it as genuinely apologetic."],
+            commonErrors: [
+              "Missing the humor and reading it as genuinely apologetic.",
+            ],
           },
         },
         {
@@ -1311,29 +1347,35 @@ export const lesson211: Lesson = {
               {
                 kind: "skill",
                 name: "Register and audience",
-                statement: "Formality level reveals who the writer is addressing.",
+                statement:
+                  "Formality level reveals who the writer is addressing.",
               },
             ],
             steps: [
               {
-                reasoning: "Formal register ('furthermore', 'one must') signals authority or officialdom.",
+                reasoning:
+                  "Formal register ('furthermore', 'one must') signals authority or officialdom.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Informal register ('stuff', 'gonna') signals peers or intimacy.",
+                reasoning:
+                  "Informal register ('stuff', 'gonna') signals peers or intimacy.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Register helps the reader infer purpose and audience.",
+                reasoning:
+                  "Register helps the reader infer purpose and audience.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer:
               "Register signals whether the audience is official, expert, or familiar.",
-            commonErrors: ["Describing register without linking it to audience."],
+            commonErrors: [
+              "Describing register without linking it to audience.",
+            ],
           },
         },
         {
@@ -1359,12 +1401,14 @@ export const lesson211: Lesson = {
               {
                 kind: "definition",
                 name: "Formal register",
-                statement: "Technical vocabulary, complete sentences, no contractions.",
+                statement:
+                  "Technical vocabulary, complete sentences, no contractions.",
               },
             ],
             steps: [
               {
-                reasoning: "'Statistically significant' is technical, formal lexis.",
+                reasoning:
+                  "'Statistically significant' is technical, formal lexis.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1389,7 +1433,8 @@ export const lesson211: Lesson = {
               {
                 kind: "skill",
                 name: "Tone shift",
-                statement: "Identify where tone changes and explain its effect.",
+                statement:
+                  "Identify where tone changes and explain its effect.",
               },
             ],
             steps: [
@@ -1400,24 +1445,29 @@ export const lesson211: Lesson = {
                 markCode: "AO2",
               },
               {
-                reasoning: "Middle grows sympathetic ('patience visibly thinning', detail of waiting in rain).",
+                reasoning:
+                  "Middle grows sympathetic ('patience visibly thinning', detail of waiting in rain).",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Final image — laugh 'not quite a laugh' — bitter, ironic, defeated.",
+                reasoning:
+                  "Final image — laugh 'not quite a laugh' — bitter, ironic, defeated.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Shift humanises the issue and conveys the residents' frustration.",
+                reasoning:
+                  "Shift humanises the issue and conveys the residents' frustration.",
                 marks: 1,
                 markCode: "AO3",
               },
             ],
             finalAnswer:
               "Tone moves from bureaucratic detachment to bitter, ironic sympathy.",
-            commonErrors: ["Describing events instead of tracking the tone change."],
+            commonErrors: [
+              "Describing events instead of tracking the tone change.",
+            ],
           },
         },
         {
@@ -1445,7 +1495,8 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Bold' and 'original' can imply eccentricity or pretension.",
+                reasoning:
+                  "'Bold' and 'original' can imply eccentricity or pretension.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1465,22 +1516,26 @@ export const lesson211: Lesson = {
               {
                 kind: "skill",
                 name: "Creating tone",
-                statement: "Lexis, imagery, rhythm and punctuation combine to signal menace.",
+                statement:
+                  "Lexis, imagery, rhythm and punctuation combine to signal menace.",
               },
             ],
             steps: [
               {
-                reasoning: "Dark imagery: shadows, cold, decay, approaching threat.",
+                reasoning:
+                  "Dark imagery: shadows, cold, decay, approaching threat.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Slow, heavy rhythm and long sentences create suspense.",
+                reasoning:
+                  "Slow, heavy rhythm and long sentences create suspense.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Lexis of threat or unease ('looming', 'hollow', 'watched').",
+                reasoning:
+                  "Lexis of threat or unease ('looming', 'hollow', 'watched').",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1492,7 +1547,9 @@ export const lesson211: Lesson = {
             ],
             finalAnswer:
               "Ominous tone arises from threatening imagery, slow rhythm and uneasy lexis.",
-            commonErrors: ["Listing devices without explaining their ominous effect."],
+            commonErrors: [
+              "Listing devices without explaining their ominous effect.",
+            ],
           },
         },
         {
@@ -1545,27 +1602,32 @@ export const lesson211: Lesson = {
               {
                 kind: "skill",
                 name: "Tone and register",
-                statement: "Formal register + bureaucratic tone = detached authority.",
+                statement:
+                  "Formal register + bureaucratic tone = detached authority.",
               },
             ],
             steps: [
               {
-                reasoning: "Highly formal register throughout ('pursuant to', 'it has been decided', 'Yours faithfully').",
+                reasoning:
+                  "Highly formal register throughout ('pursuant to', 'it has been decided', 'Yours faithfully').",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Passive constructions and committee voice distance the decision from individuals.",
+                reasoning:
+                  "Passive constructions and committee voice distance the decision from individuals.",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "Tone: impersonal, procedural, slightly defensive ('some parties expressed concerns').",
+                reasoning:
+                  "Tone: impersonal, procedural, slightly defensive ('some parties expressed concerns').",
                 marks: 1,
                 markCode: "AO2",
               },
               {
-                reasoning: "The pair signals institutional authority and minimal accountability.",
+                reasoning:
+                  "The pair signals institutional authority and minimal accountability.",
                 marks: 1,
                 markCode: "AO3",
               },
@@ -1577,7 +1639,9 @@ export const lesson211: Lesson = {
             ],
             finalAnswer:
               "Formal, impersonal register and bureaucratic tone convey detached institutional authority.",
-            commonErrors: ["Analysing tone and register separately without showing how they interact."],
+            commonErrors: [
+              "Analysing tone and register separately without showing how they interact.",
+            ],
           },
         },
         {
@@ -1605,7 +1669,8 @@ export const lesson211: Lesson = {
             ],
             steps: [
               {
-                reasoning: "'Peculiar' + rhetorical 'don't you think' signals scepticism.",
+                reasoning:
+                  "'Peculiar' + rhetorical 'don't you think' signals scepticism.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1625,7 +1690,8 @@ export const lesson211: Lesson = {
               {
                 kind: "skill",
                 name: "Identifying tone",
-                statement: "Multiple linguistic features combine to signal attitude.",
+                statement:
+                  "Multiple linguistic features combine to signal attitude.",
               },
             ],
             steps: [
@@ -1698,7 +1764,8 @@ export const lesson211: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "Supported by 'pursuant to', passive voice, 'Yours faithfully'.",
+                reasoning:
+                  "Supported by 'pursuant to', passive voice, 'Yours faithfully'.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1710,7 +1777,8 @@ export const lesson211: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Any two of: passive constructions, formal lexis, committee voice, formulaic closing.",
+                reasoning:
+                  "Any two of: passive constructions, formal lexis, committee voice, formulaic closing.",
                 marks: 1,
                 markCode: "AO1",
               },

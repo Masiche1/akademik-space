@@ -256,7 +256,13 @@ export const lesson52: Lesson = {
                 statement: "g = general factor; s = specific abilities.",
               },
             ],
-            steps: [{ reasoning: "s = specific abilities.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "s = specific abilities.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(d)** specific abilities in particular tasks",
             commonErrors: ["Confusing s with g."],
           },
@@ -281,10 +287,17 @@ export const lesson52: Lesson = {
               {
                 kind: "definition",
                 name: "Gardner MI",
-                statement: "Linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal, naturalistic.",
+                statement:
+                  "Linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal, naturalistic.",
               },
             ],
-            steps: [{ reasoning: "Mechanical is not in Gardner's list.", marks: 1, markCode: "AO1" }],
+            steps: [
+              {
+                reasoning: "Mechanical is not in Gardner's list.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
             finalAnswer: "**(b)** Mechanical",
             commonErrors: ["Assuming every practical skill is a separate MI."],
           },
@@ -306,7 +319,9 @@ export const lesson52: Lesson = {
                 statement: "Eight intelligences proposed by Gardner.",
               },
             ],
-            steps: [{ reasoning: "Eight MI types.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Eight MI types.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "8",
             commonErrors: ["Saying 'many' instead of the number."],
           },
@@ -332,8 +347,16 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Gardner proposes eight.", marks: 1, markCode: "AO1" },
-              { reasoning: "Sternberg proposes three aspects.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Gardner proposes eight.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Sternberg proposes three aspects.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 8 (b) 3",
             commonErrors: ["Swapping the theories."],
@@ -349,7 +372,10 @@ export const lesson52: Lesson = {
             choices: [
               { id: "a", text: "everyday street smarts and adaptation" },
               { id: "b", text: "coping with novel creative situations" },
-              { id: "c", text: "abstract problem-solving measured by IQ tests" },
+              {
+                id: "c",
+                text: "abstract problem-solving measured by IQ tests",
+              },
               { id: "d", text: "musical and spatial talent" },
             ],
             correctChoiceId: "c",
@@ -363,10 +389,15 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Analytical = problem-solving.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Analytical = problem-solving.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "Measured by IQ tests.", marks: 1, markCode: "AO2" },
             ],
-            finalAnswer: "**(c)** abstract problem-solving measured by IQ tests",
+            finalAnswer:
+              "**(c)** abstract problem-solving measured by IQ tests",
             commonErrors: ["Confusing with practical intelligence."],
           },
         },
@@ -391,7 +422,11 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Analytical, creative, practical.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Analytical, creative, practical.",
+                marks: 1,
+                markCode: "AO1",
+              },
               { reasoning: "g and s factors.", marks: 1, markCode: "AO1" },
             ],
             finalAnswer: "(a) 3 (b) 2",
@@ -409,7 +444,10 @@ export const lesson52: Lesson = {
               { id: "a", text: "memorise vocabulary lists" },
               { id: "b", text: "solve abstract problems in tests" },
               { id: "c", text: "produce creative original ideas" },
-              { id: "d", text: "adapt to everyday situations ('street smarts')" },
+              {
+                id: "d",
+                text: "adapt to everyday situations ('street smarts')",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -422,10 +460,19 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Practical = everyday adaptation.", marks: 1, markCode: "AO1" },
-              { reasoning: "Distinct from analytical/creative.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Practical = everyday adaptation.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Distinct from analytical/creative.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(d)** adapt to everyday situations ('street smarts')",
+            finalAnswer:
+              "**(d)** adapt to everyday situations ('street smarts')",
             commonErrors: ["Confusing with analytical intelligence."],
           },
         },
@@ -467,7 +514,10 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "the intelligences are hard to measure and may overlap with ordinary talents" },
+              {
+                id: "a",
+                text: "the intelligences are hard to measure and may overlap with ordinary talents",
+              },
               { id: "b", text: "it is based on clear, objective measurement" },
               { id: "c", text: "it denies that intelligence exists" },
               { id: "d", text: "it only applies to children" },
@@ -483,10 +533,19 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "MI lacks clear measurement.", marks: 1, markCode: "AO1" },
-              { reasoning: "Concepts may just be talents/skills.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "MI lacks clear measurement.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Concepts may just be talents/skills.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** the intelligences are hard to measure and may overlap with ordinary talents",
+            finalAnswer:
+              "**(a)** the intelligences are hard to measure and may overlap with ordinary talents",
             commonErrors: ["Confusing MI with Spearman's g."],
           },
         },
@@ -528,9 +587,15 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "adapting to everyday situations matters more for real life than abstract test problems" },
+              {
+                id: "a",
+                text: "adapting to everyday situations matters more for real life than abstract test problems",
+              },
               { id: "b", text: "analytical intelligence does not exist" },
-              { id: "c", text: "IQ tests already measure practical intelligence perfectly" },
+              {
+                id: "c",
+                text: "IQ tests already measure practical intelligence perfectly",
+              },
               { id: "d", text: "practical intelligence is inherited" },
             ],
             correctChoiceId: "a",
@@ -544,10 +609,19 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "IQ tests measure analytical ability.", marks: 1, markCode: "AO1" },
-              { reasoning: "Real-life success needs practical skills.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "IQ tests measure analytical ability.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Real-life success needs practical skills.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** adapting to everyday situations matters more for real life than abstract test problems",
+            finalAnswer:
+              "**(a)** adapting to everyday situations matters more for real life than abstract test problems",
             commonErrors: ["Saying IQ tests measure all intelligence."],
           },
         },
@@ -816,7 +890,10 @@ export const lesson52: Lesson = {
               { id: "a", text: "the highest scorer in the class" },
               { id: "b", text: "a fixed mental age in months" },
               { id: "c", text: "a random sample of adults" },
-              { id: "d", text: "the performance of their own age group (mean 100, SD 15)" },
+              {
+                id: "d",
+                text: "the performance of their own age group (mean 100, SD 15)",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -828,8 +905,15 @@ export const lesson52: Lesson = {
                 statement: "Score relative to age-group norms.",
               },
             ],
-            steps: [{ reasoning: "Wechsler deviation IQ uses norms.", marks: 1, markCode: "AO1" }],
-            finalAnswer: "**(d)** the performance of their own age group (mean 100, SD 15)",
+            steps: [
+              {
+                reasoning: "Wechsler deviation IQ uses norms.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**(d)** the performance of their own age group (mean 100, SD 15)",
             commonErrors: ["Confusing with mental age (Binet-Simon)."],
           },
         },
@@ -856,7 +940,9 @@ export const lesson52: Lesson = {
                 statement: "First intelligence test, 1905.",
               },
             ],
-            steps: [{ reasoning: "Binet and Simon.", marks: 1, markCode: "AO1" }],
+            steps: [
+              { reasoning: "Binet and Simon.", marks: 1, markCode: "AO1" },
+            ],
             finalAnswer: "**(d)** Alfred Binet and Theodore Simon",
             commonErrors: ["Confusing with Wechsler scales."],
           },
@@ -905,7 +991,11 @@ export const lesson52: Lesson = {
             ],
             steps: [
               { reasoning: "Mean is 100.", marks: 1, markCode: "AO1" },
-              { reasoning: "Standard deviation is 15.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Standard deviation is 15.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 100 (b) 15",
             commonErrors: ["Swapping mean and SD."],
@@ -922,7 +1012,10 @@ export const lesson52: Lesson = {
               { id: "a", text: "a significant genetic contribution to IQ" },
               { id: "b", text: "environment has no effect on IQ" },
               { id: "c", text: "IQ tests are invalid" },
-              { id: "d", text: "identical twins share the same environment only" },
+              {
+                id: "d",
+                text: "identical twins share the same environment only",
+              },
             ],
             correctChoiceId: "a",
           },
@@ -935,8 +1028,16 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "MZ twins share all genes.", marks: 1, markCode: "AO1" },
-              { reasoning: "Higher correlation implies heritability.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "MZ twins share all genes.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Higher correlation implies heritability.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(a)** a significant genetic contribution to IQ",
             commonErrors: ["Ignoring the shared environment of twins."],
@@ -963,8 +1064,16 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "About 3 points per decade.", marks: 1, markCode: "AO1" },
-              { reasoning: "Four environmental factors listed.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "About 3 points per decade.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Four environmental factors listed.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 3 (b) 4",
             commonErrors: ["Wrong rate or counting factors."],
@@ -994,8 +1103,16 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Adopted children share genes with birth parents.", marks: 1, markCode: "AO1" },
-              { reasoning: "Stronger correlation implies genetics.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Adopted children share genes with birth parents.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Stronger correlation implies genetics.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer: "**(d)** their biological parents",
             commonErrors: ["Ignoring shared genes with birth parents."],
@@ -1025,7 +1142,11 @@ export const lesson52: Lesson = {
             steps: [
               { reasoning: "MZ correlation ~0.85.", marks: 1, markCode: "AO1" },
               { reasoning: "DZ correlation ~0.60.", marks: 1, markCode: "AO1" },
-              { reasoning: "Flynn ~3 points/decade.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Flynn ~3 points/decade.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 0.85 (b) 0.60 (c) 3",
             commonErrors: ["Reversing MZ and DZ correlations."],
@@ -1039,7 +1160,10 @@ export const lesson52: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "environmental improvements have raised average measured IQ" },
+              {
+                id: "a",
+                text: "environmental improvements have raised average measured IQ",
+              },
               { id: "b", text: "genes have become more common" },
               { id: "c", text: "identical twins now score higher" },
               { id: "d", text: "IQ tests have become easier" },
@@ -1055,10 +1179,19 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "IQ rose ~3 points/decade.", marks: 1, markCode: "AO1" },
-              { reasoning: "Caused by nutrition/education improvements.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "IQ rose ~3 points/decade.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Caused by nutrition/education improvements.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(a)** environmental improvements have raised average measured IQ",
+            finalAnswer:
+              "**(a)** environmental improvements have raised average measured IQ",
             commonErrors: ["Ignoring environmental causes."],
           },
         },
@@ -1086,7 +1219,11 @@ export const lesson52: Lesson = {
             steps: [
               { reasoning: "Mean = 100.", marks: 1, markCode: "AO1" },
               { reasoning: "SD = 15.", marks: 1, markCode: "AO1" },
-              { reasoning: "Flynn ~3 points/decade.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Flynn ~3 points/decade.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 100 (b) 15 (c) 3",
             commonErrors: ["Confusing Flynn rate with IQ mean."],
@@ -1103,7 +1240,10 @@ export const lesson52: Lesson = {
               { id: "a", text: "environment has no effect on IQ" },
               { id: "b", text: "half of all people inherit high IQ" },
               { id: "c", text: "IQ is entirely genetic" },
-              { id: "d", text: "roughly half the variation in IQ scores is due to genetic differences" },
+              {
+                id: "d",
+                text: "roughly half the variation in IQ scores is due to genetic differences",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -1116,11 +1256,22 @@ export const lesson52: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Heritability = proportion of variance genetic.", marks: 1, markCode: "AO1" },
-              { reasoning: "Remaining variance is environmental/interaction.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Heritability = proportion of variance genetic.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                reasoning: "Remaining variance is environmental/interaction.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
-            finalAnswer: "**(d)** roughly half the variation in IQ scores is due to genetic differences",
-            commonErrors: ["Interpreting heritability as a fixed individual trait."],
+            finalAnswer:
+              "**(d)** roughly half the variation in IQ scores is due to genetic differences",
+            commonErrors: [
+              "Interpreting heritability as a fixed individual trait.",
+            ],
           },
         },
         {
@@ -1134,17 +1285,20 @@ export const lesson52: Lesson = {
               {
                 kind: "principle",
                 name: "Nature-nurture",
-                statement: "Genetics + environment interact (interactionist view).",
+                statement:
+                  "Genetics + environment interact (interactionist view).",
               },
             ],
             steps: [
               {
-                reasoning: "Genetic evidence: twin correlations, adoption studies.",
+                reasoning:
+                  "Genetic evidence: twin correlations, adoption studies.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Environmental evidence: Flynn effect, early stimulation.",
+                reasoning:
+                  "Environmental evidence: Flynn effect, early stimulation.",
                 marks: 1,
                 markCode: "AO1",
               },

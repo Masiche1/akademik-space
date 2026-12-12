@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "eph10-u4-lesson-4-2",
@@ -33,10 +38,49 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Ticker timer method",
+            figure: processFigure(
+              [
+                {
+                  icon: "arrow-right",
+                  title: "Release trolley",
+                  subtitle: "timer already running at 50 Hz",
+                },
+                {
+                  icon: "repeat",
+                  title: "Tape through timer",
+                  subtitle: "dot every $0.02\\text{ s}$",
+                },
+                {
+                  icon: "ruler",
+                  title: "Measure middle section",
+                  subtitle: "distance $\\div$ time $=$ speed",
+                },
+              ],
+              {
+                caption:
+                  "Use only the middle section of tape where acceleration is constant.",
+              },
+            ),
             body: "**Setup**: ticker timer (50 Hz → 0.02 s per dot), trolley, runway, masses. **Procedure**: start timer before release, use only middle section of tape (constant acceleration), measure distances between 5 dots, divide by time.\n\n**Calculations**: speed = distance ÷ time; acceleration from v-u/t using successive speeds. **Gradient method**: plot distance vs time² for constant acceleration — gradient = a/2.",
           },
           {
             heading: "Light gates",
+            figure: graphFigure({
+              x: [0, 4],
+              y: [0, 8],
+              grid: true,
+              axes: true,
+              series: [
+                {
+                  kind: "fn",
+                  fn: { name: "linear", a: 1.6, b: 0, c: 0 },
+                  color: "#2563eb",
+                  label: "$v$ vs $t$ — gradient $= a$",
+                },
+              ],
+              caption:
+                "Two light gates give velocities $v_1$, $v_2$ a distance $s$ apart: $a = \\frac{v_2^2 - v_1^2}{2s}$.",
+            }),
             body: "**Principle**: interrupt light beam — timer measures time object blocks beam. **Velocity** = card width ÷ blocking time. **Two gates**: measure v at two positions → acceleration = (v₂²−v₁²)/(2s) or (v₂−v₁)/t.\n\n**Pendulum**: time 20+ swings for period — divide by number, reduce timing error. **Data**: repeat 3+ times, mean ± uncertainty.",
           },
         ],
@@ -46,6 +90,14 @@ export const lesson42: Lesson = {
         ],
         workedExample: {
           problem: "Ticker: 10 dots in 0.2s covering 0.15m. Speed?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Distance", "$0.15\\text{ m}$"],
+              ["Time (10 dots $\\times$ 0.02 s)", "$0.20\\text{ s}$"],
+            ],
+            { caption: "$v = \\frac{0.15}{0.20} = 0.75\\text{ m/s}$." },
+          ),
           solution: "0.15 ÷ 0.2 = 0.75 m/s.",
         },
       },
@@ -208,10 +260,36 @@ export const lesson42: Lesson = {
         sections: [
           {
             heading: "Force experiments",
+            figure: acctTable(
+              ["Experiment", "Apparatus", "Quantity found"],
+              [
+                ["Hooke's law", "spring + ruler + masses", "spring constant $k$"],
+                ["Moments", "metre rule + pivot", "balance of moments"],
+                ["Friction", "block + spring balance", "frictional force"],
+                ["Terminal velocity", "falling object + timing", "max speed"],
+              ],
+              {
+                caption:
+                  "All need **repeats** and readings at eye level; keep springs within the elastic limit.",
+              },
+            ),
             body: "**Hooke's law**: spring balance + ruler — extend spring, plot force vs extension, gradient = spring constant. Stay within elastic limit.\n\n**Moments**: metre rule balanced on pivot, hang masses at distances — anticlockwise moment = clockwise moment. **Friction**: spring balance pulls block, reads force at constant speed.\n\n**Terminal velocity**: drop object, measure fall time/distance — velocity increases then constant when drag = weight.",
           },
           {
             heading: "Energy experiments",
+            figure: acctTable(
+              ["Energy store / measure", "Formula / method"],
+              [
+                ["Gravitational PE", "$PE = mgh$ — measure heights"],
+                ["Kinetic energy", "$KE = \\frac{1}{2}mv^2$ — measure speed"],
+                ["Efficiency", "$\\frac{\\text{useful energy out}}{\\text{total energy in}} \\times 100\\%$"],
+                ["Safety", "clear drop zones, eye protection, check insulation"],
+              ],
+              {
+                caption:
+                  "Track energy transfers; efficiency compares useful output with total input.",
+              },
+            ),
             body: "**PE/KE**: rollercoaster model — measure heights, calculate PE = mgh, KE = ½mv². **Efficiency**: useful energy out ÷ total energy in — e.g., electric motor lifting mass.\n\n**Safety**: heavy masses drop — clear area; springs under tension — wear eye protection; electrical — check insulation.",
           },
         ],
@@ -227,6 +305,14 @@ export const lesson42: Lesson = {
         ],
         workedExample: {
           problem: "Force 4N extends spring 0.08m. Spring constant?",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Force $F$", "$4\\text{ N}$"],
+              ["Extension $x$", "$0.08\\text{ m}$"],
+            ],
+            { caption: "$k = \\frac{F}{x} = \\frac{4}{0.08} = 50\\text{ N/m}$." },
+          ),
           solution: "k = F/x = 4/0.08 = 50 N/m.",
         },
       },
@@ -398,6 +484,59 @@ export const lesson42: Lesson = {
             finalAnswer:
               "(a) spring+masses+ruler (b) straight line, elastic limit (c) gradient = k",
             commonErrors: ["Beyond elastic limit.", "No graph."],
+          },
+        },
+        {
+          id: "eph10-u4-forces-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows force and extension readings for a spring. Use $F = kx$ to calculate the spring constant.",
+          figure: acctTable(
+            ["Quantity", "Value"],
+            [
+              ["Force $F$", "$6.0\\text{ N}$"],
+              ["Extension $x$", "$0.12\\text{ m}$"],
+            ],
+            { caption: "Stay within the elastic limit." },
+          ),
+          response: {
+            type: "numeric",
+            parts: [{ label: "Spring constant", answer: 50, unit: "N/m" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Hooke's law",
+                statement: "$F = kx$, so $k = \\frac{F}{x}$",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Rearrange for $k$ and substitute.",
+                working: "k = \\frac{6.0}{0.12}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate.",
+                working: "k = 50",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "State the unit.",
+                working: "k = 50\\text{ N/m}",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$50\\text{ N/m}$",
+            commonErrors: [
+              "Multiplying instead of dividing, giving $0.72$.",
+              "Forgetting the unit.",
+            ],
+            examinerNote: "Allow 50 N/m or 50 N m$^{-1}$.",
           },
         },
       ],

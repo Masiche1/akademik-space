@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "eph11-u2",
   code: "2",
   title: "Magnetism and Electromagnetism",
-  description: "Study magnetic fields and electromagnets, the motor effect, electromagnetic induction and generators, transformers and power transmission, and the generation and evaluation of energy resources.",
+  description:
+    "Study magnetic fields and electromagnets, the motor effect, electromagnetic induction and generators, transformers and power transmission, and the generation and evaluation of energy resources.",
   lessons: [lesson21, lesson22, lesson23],
 };

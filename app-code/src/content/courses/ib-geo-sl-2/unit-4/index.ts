@@ -8,6 +8,7 @@ export const unit4: Unit = {
   id: "geo-u4",
   code: "4",
   title: "Ecosystems and Ecosystem Services",
-  description: "Ecosystem structure and functioning, ecosystem services and their value, and biodiversity, its importance and conservation.",
+  description:
+    "Ecosystem structure and functioning, ecosystem services and their value, and biodiversity, its importance and conservation.",
   lessons: [lesson41, lesson42, lesson43, lesson44],
 };

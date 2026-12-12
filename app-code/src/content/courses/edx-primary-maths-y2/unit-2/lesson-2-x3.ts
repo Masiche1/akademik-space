@@ -348,6 +348,52 @@ export const exam23: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u2-x3-q11",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows division facts from the 6 times table. What is the missing answer?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Division facts",
+                columns: ["Division", "Answer"],
+                rows: [
+                  ["12 ÷ 6", "2"],
+                  ["18 ÷ 6", "3"],
+                  ["24 ÷ 6", "?"],
+                  ["30 ÷ 6", "5"],
+                  ["36 ÷ 6", "6"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing answer", answer: 4 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Division facts",
+                statement: "24 ÷ 6 = 4; answers count up in 1s.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "3 + 1 = 4, or 6 × 4 = 24.",
+                working: "4",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 4.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "4",
+            commonErrors: ["Answering 24 — repeating the dividend."],
+          },
+        },
       ],
     },
   ],

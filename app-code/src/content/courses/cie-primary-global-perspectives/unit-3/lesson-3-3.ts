@@ -300,7 +300,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Using resources without harming future generations" },
+              {
+                id: "a",
+                text: "Using resources without harming future generations",
+              },
               { id: "b", text: "Wasting water and energy" },
               { id: "c", text: "Ignoring the environment" },
               { id: "d", text: "Using everything as fast as possible" },
@@ -337,7 +340,11 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Tolerance", statement: "Accept differences." },
+              {
+                kind: "definition",
+                name: "Tolerance",
+                statement: "Accept differences.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(d)** Respecting differences",
@@ -773,7 +780,11 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Collective action", statement: "Group effort." },
+              {
+                kind: "fact",
+                name: "Collective action",
+                statement: "Group effort.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(a)** School programme",

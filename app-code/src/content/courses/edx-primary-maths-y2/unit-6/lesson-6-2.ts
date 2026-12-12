@@ -37,6 +37,43 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore position, direction and turns as part of fractions, position and data. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-4.5, 4.5], y: [-4.5, 4.5] },
+              elements: [
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [0, 3.2],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [3.2, 0],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [0, -3.2],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [-3.2, 0],
+                  arrow: true,
+                },
+                { t: "label", at: [0, 3.9], text: "N", anchor: "middle" },
+                { t: "label", at: [3.9, 0], text: "E", anchor: "middle" },
+                { t: "label", at: [0, -3.9], text: "S", anchor: "middle" },
+                { t: "label", at: [-3.9, 0], text: "W", anchor: "middle" },
+                { t: "point", at: [0, 0] },
+              ],
+              caption:
+                "The four directions — a quarter turn moves you to the next direction.",
+            },
           },
           {
             heading: "How to succeed",
@@ -198,6 +235,68 @@ export const lesson62: Lesson = {
             finalAnswer: "**(d)** 3",
           },
         },
+        {
+          id: "edpm2-u6-l2c1q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The diagram shows the four directions. Amy is facing North. She makes a quarter turn clockwise. Which direction is she facing now?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-4.5, 4.5], y: [-4.5, 4.5] },
+            elements: [
+              {
+                t: "segment",
+                from: [0, 0],
+                to: [0, 3.2],
+                arrow: true,
+              },
+              { t: "label", at: [0, 3.9], text: "N", anchor: "middle" },
+              { t: "label", at: [3.9, 0], text: "E", anchor: "middle" },
+              { t: "label", at: [0, -3.9], text: "S", anchor: "middle" },
+              { t: "label", at: [-3.9, 0], text: "W", anchor: "middle" },
+              { t: "point", at: [0, 0] },
+              {
+                t: "curve",
+                points: [
+                  [1.2, 1.2],
+                  [2.2, 0.4],
+                  [2.6, -0.8],
+                ],
+                label: "quarter turn",
+              },
+            ],
+            caption: "A quarter turn clockwise from North.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "North" },
+              { id: "b", text: "East" },
+              { id: "c", text: "South" },
+              { id: "d", text: "West" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Turn",
+                statement:
+                  "A quarter turn clockwise moves one direction: N → E → S → W.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Clockwise from North is East.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** East",
+            commonErrors: ["Turning anticlockwise — gives West."],
+          },
+        },
       ],
     },
     {
@@ -209,6 +308,36 @@ export const lesson62: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore position, direction and turns as part of fractions, position and data. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-1, 5], y: [-1, 5] },
+              grid: true,
+              elements: [
+                ...[0, 1, 2, 3, 4].flatMap((i) => [
+                  {
+                    t: "segment" as const,
+                    from: [i, 0] as [number, number],
+                    to: [i, 4] as [number, number],
+                  },
+                  {
+                    t: "segment" as const,
+                    from: [0, i] as [number, number],
+                    to: [4, i] as [number, number],
+                  },
+                ]),
+                { t: "point", at: [1, 1], label: "A", labelOffset: [0, -0.5] },
+                { t: "point", at: [3, 1], label: "B", labelOffset: [0, -0.5] },
+                { t: "point", at: [1, 3], label: "C", labelOffset: [0, 0.5] },
+                {
+                  t: "label",
+                  at: [2, -0.7],
+                  text: "position on a grid",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "We describe position by counting squares across and up.",
+            },
           },
           {
             heading: "How to succeed",
@@ -369,6 +498,63 @@ export const lesson62: Lesson = {
               { reasoning: "Data = information.", marks: 1, markCode: "B" },
             ],
             finalAnswer: "**(a)** A list of names",
+          },
+        },
+        {
+          id: "edpm2-u6-l2c2q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The grid shows three shops. Which shop is directly above shop A?",
+          figure: {
+            kind: "geometry",
+            view: { x: [0, 4], y: [0, 4] },
+            grid: true,
+            elements: [
+              ...[0, 1, 2, 3, 4].flatMap((i) => [
+                {
+                  t: "segment" as const,
+                  from: [i, 0] as [number, number],
+                  to: [i, 4] as [number, number],
+                },
+                {
+                  t: "segment" as const,
+                  from: [0, i] as [number, number],
+                  to: [4, i] as [number, number],
+                },
+              ]),
+              { t: "point", at: [1, 1], label: "A", labelOffset: [0, -0.5] },
+              { t: "point", at: [3, 1], label: "B", labelOffset: [0, -0.5] },
+              { t: "point", at: [1, 3], label: "C", labelOffset: [0, 0.5] },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Shop B" },
+              { id: "b", text: "Shop C" },
+              { id: "c", text: "No shop" },
+              { id: "d", text: "Shop A" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Position",
+                statement:
+                  "Directly above means the same column, higher up — C is above A.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "A and C are in the same column; C is higher.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** Shop C",
+            commonErrors: ["Choosing B — it is to the right, not above."],
           },
         },
       ],

@@ -352,6 +352,54 @@ export const exam44: Lesson = {
             finalAnswer: "**(a)** 1/2",
           },
         },
+        {
+          id: "edpm2-u4-x4-q11",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows four shapes and their number of sides. Which shape has the most sides?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                columns: ["Shape", "Number of sides"],
+                rows: [
+                  ["Triangle", "3"],
+                  ["Rectangle", "4"],
+                  ["Pentagon", "5"],
+                  ["Hexagon", "6"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Triangle" },
+              { id: "b", text: "Rectangle" },
+              { id: "c", text: "Pentagon" },
+              { id: "d", text: "Hexagon" },
+            ],
+            correctChoiceId: "d",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Comparing",
+                statement: "6 > 5 > 4 > 3 — the hexagon has the most sides.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The largest number of sides is 6 — the hexagon.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(d)** Hexagon",
+            commonErrors: ["Choosing pentagon — 5 is not the biggest."],
+          },
+        },
       ],
     },
   ],

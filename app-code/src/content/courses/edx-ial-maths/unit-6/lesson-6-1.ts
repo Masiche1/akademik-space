@@ -47,6 +47,35 @@ export const lesson61: Lesson = {
           {
             heading: "Cumulative frequency graphs",
             body: "Plot cumulative frequency against the upper class boundary and join with a smooth curve (or straight lines for grouped data). Read off: median at $\\frac{n}{2}$, lower quartile at $\\frac{n}{4}$, upper quartile at $\\frac{3n}{4}$; the interquartile range is $Q_3-Q_1$.",
+            figure: {
+              kind: "graph",
+              x: [0, 55],
+              y: [0, 85],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [10, 10],
+                    [20, 30],
+                    [30, 50],
+                    [40, 70],
+                    [50, 80],
+                  ],
+                  label: "cumulative frequency",
+                },
+              ],
+              points: [
+                {
+                  at: [25, 40],
+                  label: "$Q_2$ (median)",
+                  labelOffset: [0.8, 0.8],
+                },
+                { at: [15, 20], label: "$Q_1$", labelOffset: [-1.5, 0.6] },
+                { at: [35, 60], label: "$Q_3$", labelOffset: [0.8, -0.8] },
+              ],
+              caption:
+                "For $n=80$: read across at $20$, $40$ and $60$ on the cumulative frequency axis to find $Q_1$, the median and $Q_3$.",
+            },
           },
           {
             heading: "Choosing a measure",
@@ -304,6 +333,165 @@ export const lesson61: Lesson = {
               "In (a) accept variance $31.75$ min$^2$; standard deviation $\\approx5.64$ min if asked.",
           },
         },
+        {
+          id: "edial-maths-u6-data-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The cumulative frequency graph shows the times taken by $80$ students to complete a puzzle. Use the graph to estimate the median time.",
+          figure: {
+            kind: "graph",
+            x: [0, 55],
+            y: [0, 85],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [10, 10],
+                  [20, 30],
+                  [30, 50],
+                  [40, 70],
+                  [50, 80],
+                ],
+                label: "cumulative frequency",
+              },
+            ],
+            points: [
+              { at: [25, 40], label: "$n/2=40$", labelOffset: [0.8, 0.8] },
+            ],
+            caption:
+              "Read across from $\\frac{n}{2}=40$ on the cumulative frequency axis, then down to the time axis.",
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "median", answer: 25, unit: "min", tolerance: 0.5 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Median from ogive",
+                statement:
+                  "The median is the $x$-value where cumulative frequency $=\\frac{n}{2}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "With $n=80$, read across from cumulative frequency $40$ to the curve.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Read down to the time axis: median $\\approx25$ min.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Median $\\approx25$ minutes",
+            commonErrors: [
+              "Reading the median at cumulative frequency $n=80$ instead of $\\frac{n}{2}=40$.",
+              "Reading the upper class boundary rather than interpolating on the curve.",
+            ],
+            examinerNote:
+              "Accept answers in the range $24$–$26$ minutes from graphical reading.",
+          },
+        },
+        {
+          id: "edial-maths-u6-data-q6",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows the number of goals scored in each of $20$ hockey matches.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Goals per match",
+                columns: ["Goals $x$", "Frequency $f$"],
+                rows: [
+                  ["$0$", "$2$"],
+                  ["$1$", "$5$"],
+                  ["$2$", "$8$"],
+                  ["$3$", "$3$"],
+                  ["$4$", "$2$"],
+                ],
+              },
+            ],
+            caption: "$n=\\sum f=20$ matches.",
+          },
+          parts: [
+            {
+              label: "a",
+              prompt: "Find the mean number of goals per match.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Find the variance of the number of goals per match.",
+              marks: 2,
+            },
+          ],
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "mean", answer: 1.9 },
+              { label: "variance", answer: 1.19 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Mean from frequency table",
+                statement: "$\\bar{x}=\\frac{\\sum fx}{\\sum f}$.",
+              },
+              {
+                kind: "formula",
+                name: "Variance from frequency table",
+                statement:
+                  "$\\text{Var}(X)=\\frac{\\sum fx^2}{\\sum f}-\\bar{x}^2$.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "$\\sum fx=0(2)+1(5)+2(8)+3(3)+4(2)=38$.",
+                working: "\\sum fx=38",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "$\\bar{x}=\\frac{38}{20}=1.9$ goals.",
+                working: "\\bar{x}=1.9",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "$\\sum fx^2=0+5+32+27+32=96$, so $\\frac{96}{20}=4.8$.",
+                working: "\\frac{\\sum fx^2}{n}=4.8",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "$\\text{Var}=4.8-1.9^2=4.8-3.61=1.19$.",
+                working: "\\text{Var}=1.19",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Mean $=1.9$ goals, variance $=1.19$ goals$^2$",
+            commonErrors: [
+              "Using $\\sum f$ instead of $\\sum fx$ for the mean.",
+              "Forgetting to square $\\bar{x}$ when subtracting, or subtracting $\\bar{x}$ instead of $\\bar{x}^2$.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -324,6 +512,27 @@ export const lesson61: Lesson = {
           {
             heading: "Venn diagrams",
             body: "Two-set Venn diagrams show $A$, $B$ and $A\\cap B$ inside the universal set. Fill in known regions from the outside in: start with $P(A\\cap B)$, then $P(A\\cap B')$ and $P(A'\\cap B)$, then the outside.",
+            figure: {
+              kind: "geometry",
+              view: { x: [-3.2, 3.2], y: [-3.2, 3.2] },
+              grid: false,
+              axes: false,
+              elements: [
+                { t: "circle", center: [-0.9, 0], r: 1.7, label: "$A$" },
+                { t: "circle", center: [0.9, 0], r: 1.7, label: "$B$" },
+                { t: "label", at: [-1.6, 0.6], text: "$24$", anchor: "middle" },
+                { t: "label", at: [0, 0], text: "$16$", anchor: "middle" },
+                { t: "label", at: [1.6, 0.6], text: "$20$", anchor: "middle" },
+                {
+                  t: "label",
+                  at: [0, -2.5],
+                  text: "$20$ (neither)",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Region counts out of $80$ students: $A$ only $24$, $A\\cap B$ $16$, $B$ only $20$, neither $20$.",
+            },
           },
         ],
         keyFormulas: [
@@ -345,6 +554,24 @@ export const lesson61: Lesson = {
             "In a class, $P(\\text{art})=0.4$, $P(\\text{music})=0.3$ and $P(\\text{both})=0.1$. Find $P(\\text{art}|\\text{music})$.",
           solution:
             "$P(A|M)=\\frac{P(A\\cap M)}{P(M)}=\\frac{0.1}{0.3}=\\frac13$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Region probabilities",
+                columns: ["Region", "Probability"],
+                rows: [
+                  ["Art only", "$0.3$"],
+                  ["Music only", "$0.2$"],
+                  ["Both", "$0.1$"],
+                  ["Neither", "$0.4$"],
+                ],
+                strongRows: [2],
+              },
+            ],
+            caption:
+              "$P(A\\cap M)=0.1$ is the 'both' region; $P(M)=0.2+0.1=0.3$ is the whole music region.",
+          },
         },
       },
       questions: [
@@ -591,6 +818,129 @@ export const lesson61: Lesson = {
             ],
             examinerNote:
               "Accept $0.375$ or $\\frac38$; the tree in (a) can be described in words if not drawn.",
+          },
+        },
+        {
+          id: "edial-maths-u6-prob-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The Venn diagram shows $80$ students split by whether they study art ($A$) or music ($B$). A student is chosen at random. Find the probability that the student studies music given that they study art.",
+          figure: {
+            kind: "geometry",
+            view: { x: [-3.2, 3.2], y: [-3.2, 3.2] },
+            grid: false,
+            axes: false,
+            elements: [
+              { t: "circle", center: [-0.9, 0], r: 1.7, label: "$A$" },
+              { t: "circle", center: [0.9, 0], r: 1.7, label: "$B$" },
+              { t: "label", at: [-1.6, 0.6], text: "$24$", anchor: "middle" },
+              { t: "label", at: [0, 0], text: "$16$", anchor: "middle" },
+              { t: "label", at: [1.6, 0.6], text: "$20$", anchor: "middle" },
+              { t: "label", at: [0, -2.5], text: "$20$", anchor: "middle" },
+            ],
+            caption: "Region counts out of $80$ students.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "P(music | art)", answer: 0.4, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Conditional probability",
+                statement:
+                  "$P(B|A)=\\frac{P(A\\cap B)}{P(A)}$; from the diagram $P(A\\cap B)=\\frac{16}{80}$ and $P(A)=\\frac{24+16}{80}=\\frac{40}{80}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the regions: $A\\cap B=16$, $A$ only $=24$, so $P(A)=\\frac{40}{80}=0.5$.",
+                working: "P(A)=\\frac{40}{80}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Apply conditional probability.",
+                working: "P(B|A)=\\frac{16/80}{40/80}=\\frac{16}{40}=\\frac25",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "State the probability.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$P(B|A)=\\frac25=0.4$",
+            commonErrors: [
+              "Dividing by $P(B)$ instead of $P(A)$ — the condition is 'given art'.",
+              "Using $16$ alone as the answer without dividing by the size of $A$.",
+            ],
+            examinerNote: "Accept $0.4$ or $\\frac25$.",
+          },
+        },
+        {
+          id: "edial-maths-u6-prob-q6",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The table shows the output of two machines and their defective rates. A component is chosen at random and found to be defective. Find the probability that it was made by Machine A.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Machine output",
+                columns: [
+                  "Machine",
+                  "Proportion of output",
+                  "Proportion defective",
+                ],
+                rows: [
+                  ["A", "$0.6$", "$0.02$"],
+                  ["B", "$0.4$", "$0.05$"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [
+              { label: "P(A | defective)", answer: 0.375, tolerance: 0.001 },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Bayes' theorem",
+                statement:
+                  "$P(A|D)=\\frac{P(D|A)P(A)}{P(D)}$ where $P(D)=P(D|A)P(A)+P(D|B)P(B)$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Defective contribution from each machine.",
+                working:
+                  "P(D\\cap A)=0.6\\times0.02=0.012;\\ P(D\\cap B)=0.4\\times0.05=0.02",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Total probability of defective.",
+                working: "P(D)=0.012+0.02=0.032",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Apply Bayes.",
+                working: "P(A|D)=\\frac{0.012}{0.032}=\\frac{12}{32}=\\frac38",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "State the probability.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "$P(A|D)=\\frac38=0.375$",
+            commonErrors: [
+              "Answering $P(D|A)=0.02$ — that is not conditioned on the component being defective.",
+              "Using $0.6$ as the denominator instead of $P(D)=0.032$.",
+            ],
           },
         },
       ],

@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "ess12-u4",
   code: "4",
   title: "Space Science Applications",
-  description: "Explore how space science informs Earth science and technology.",
+  description:
+    "Explore how space science informs Earth science and technology.",
   lessons: [lesson41, lesson42, lesson43],
 };

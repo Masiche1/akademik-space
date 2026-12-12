@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson125: Lesson = {
   id: "ciealc-u1-lesson-1-5",
@@ -36,10 +41,45 @@ export const lesson125: Lesson = {
         sections: [
           {
             heading: "Symmetric encryption",
+            figure: processFigure(
+              [
+                { title: "Plaintext", subtitle: "original message", icon: "code" },
+                { title: "Encrypt with key K", subtitle: "same key both ways", icon: "cpu" },
+                { title: "Ciphertext", subtitle: "sent over insecure channel", icon: "arrow-right" },
+                { title: "Decrypt with key K", subtitle: "recipient uses same K", icon: "check-circle" },
+                { title: "Plaintext", subtitle: "message recovered", icon: "book-open" },
+              ],
+              {
+                caption: "Symmetric encryption — one shared secret key",
+              },
+            ),
             body: "Same key encrypts and decrypts — fast but key distribution problem: how to share key securely? Used for bulk data encryption.",
           },
           {
             heading: "Asymmetric encryption",
+            figure: compareTables(
+              {
+                title: "Symmetric",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Keys", "One shared secret key"],
+                  ["Speed", "Fast — bulk data"],
+                  ["Problem", "Key distribution"],
+                  ["Use", "Session data, files"],
+                ],
+              },
+              {
+                title: "Asymmetric",
+                columns: ["Aspect", "Detail"],
+                rows: [
+                  ["Keys", "Public + private pair"],
+                  ["Speed", "Slow — complex maths"],
+                  ["Advantage", "Solves key distribution"],
+                  ["Use", "Key exchange, signatures, HTTPS"],
+                ],
+              },
+              { caption: "Symmetric vs asymmetric encryption" },
+            ),
             body: "Public key encrypts, private key decrypts — solves key distribution. Slower but secure. Used for key exchange, digital signatures, HTTPS.",
           },
         ],
@@ -53,6 +93,17 @@ export const lesson125: Lesson = {
         workedExample: {
           problem:
             "Why does HTTPS use both symmetric and asymmetric encryption?",
+          figure: processFigure(
+            [
+              { title: "Browser requests site", subtitle: "sends supported ciphers", icon: "globe" },
+              { title: "Asymmetric handshake", subtitle: "server's public key encrypts a session key", icon: "cpu" },
+              { title: "Session key agreed", subtitle: "only the private key can read it", icon: "check-circle" },
+              { title: "Symmetric encryption", subtitle: "bulk data uses fast shared session key", icon: "zap" },
+            ],
+            {
+              caption: "HTTPS: asymmetric for key exchange, symmetric for data",
+            },
+          ),
           solution:
             "Asymmetric establishes secure connection (key exchange); symmetric encrypts bulk data (faster).",
         },
@@ -271,6 +322,15 @@ export const lesson125: Lesson = {
           difficulty: "foundation",
           totalMarks: 1,
           stem: "In a Caesar cipher with a shift of 3, the plaintext letter C (the 3rd letter of the alphabet) is encrypted. What is the position number of the ciphertext letter? Give your answer as a number.",
+          figure: acctTable(
+            ["Step", "Working", "Result"],
+            [
+              ["Plaintext", "C = 3rd letter", "3"],
+              ["Shift", "$+3$", "6"],
+              ["Ciphertext", "6th letter", "F"],
+            ],
+            { caption: "Caesar cipher, shift = 3" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 6 }],
@@ -336,6 +396,15 @@ export const lesson125: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "In a Caesar cipher with a shift of 5, the plaintext letter M (the 13th letter of the alphabet) is encrypted. What is the position number of the ciphertext letter? Give your answer as a number.",
+          figure: acctTable(
+            ["Step", "Working", "Result"],
+            [
+              ["Plaintext", "M = 13th letter", "13"],
+              ["Shift", "$+5$", "18"],
+              ["Ciphertext", "18th letter", "R"],
+            ],
+            { caption: "Caesar cipher, shift = 5" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 18 }],
@@ -430,6 +499,15 @@ export const lesson125: Lesson = {
           difficulty: "challenge",
           totalMarks: 1,
           stem: "In a Caesar cipher with a shift of 1, what is the position number of the ciphertext letter when the plaintext letter is Z (the 26th letter)? The alphabet wraps around after Z. Give your answer as a number.",
+          figure: acctTable(
+            ["Plaintext", "Position", "Ciphertext"],
+            [
+              ["X", "24", "Y (25)"],
+              ["Y", "25", "Z (26)"],
+              ["Z", "26", "? (wraps to 1)"],
+            ],
+            { caption: "Alphabet wrap-around, shift = 1" },
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 1 }],
@@ -531,6 +609,16 @@ export const lesson125: Lesson = {
           difficulty: "challenge",
           totalMarks: 3,
           stem: "Describe how HTTPS establishes a secure connection between a browser and a web server, naming the encryption types used at each stage.",
+          figure: processFigure(
+            [
+              { title: "Client hello", subtitle: "browser offers cipher suites", icon: "globe" },
+              { title: "Asymmetric exchange", subtitle: "session key encrypted with server's public key", icon: "cpu" },
+              { title: "Symmetric session", subtitle: "both sides encrypt data with session key", icon: "zap" },
+            ],
+            {
+              caption: "HTTPS handshake stages",
+            },
+          ),
           response: {
             type: "open",
           },
@@ -630,6 +718,65 @@ export const lesson125: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Encryption/decryption algorithm",
+          },
+        },
+        {
+          id: "ciealc-u1-en-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows part of the encryption mapping for a Caesar cipher. (a) State the shift (key) used by this cipher. (b) Encrypt the word CAT. (c) Decrypt the ciphertext KH. (d) State one reason why a Caesar cipher is weak for real security.",
+          figure: acctTable(
+            ["Plaintext", "Ciphertext"],
+            [
+              ["A", "D"],
+              ["B", "E"],
+              ["C", "F"],
+              ["M", "P"],
+            ],
+            { caption: "Caesar cipher mapping (excerpt)" },
+          ),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Caesar cipher",
+                statement: "Shift each letter by the key; wrap after Z.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Each letter shifts forward 3 positions → key = 3.",
+                working: "A \\rightarrow D \\Rightarrow +3",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "C→F, A→D, T→W → CAT encrypts to FDW.",
+                working: "C\\to F,\\ A\\to D,\\ T\\to W",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Decrypt by shifting back 3: K→H, H→E → HE.",
+                working: "K\\to H,\\ H\\to E",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Only 25 possible keys — brute force is trivial; frequency analysis also breaks it.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Shift 3; CAT→FDW; KH→HE; only 25 keys",
           },
         },
       ],

@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { objectGroupsFigure } from "../figures.ts";
 
 export const lesson51: Lesson = {
   id: "edpm2-u5-lesson-5-1",
@@ -37,6 +38,25 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore the 3, 4 and 8 times tables as part of multiplication and division facts. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "The 3, 4 and 8 times tables",
+                  columns: ["n", "3 × n", "4 × n", "8 × n"],
+                  rows: [
+                    ["1", "3", "4", "8"],
+                    ["2", "6", "8", "16"],
+                    ["3", "9", "12", "24"],
+                    ["4", "12", "16", "32"],
+                    ["5", "15", "20", "40"],
+                    ["6", "18", "24", "48"],
+                  ],
+                },
+              ],
+              caption:
+                "Each row counts on in 3s, 4s or 8s — division facts are the same tables read backwards.",
+            },
           },
           {
             heading: "How to succeed",
@@ -198,6 +218,52 @@ export const lesson51: Lesson = {
             finalAnswer: "**(d)** 6",
           },
         },
+        {
+          id: "edpm2-u5-l1c1q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows part of the 4 times table. What is the missing value?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "4 times table",
+                columns: ["n", "4 × n"],
+                rows: [
+                  ["4", "16"],
+                  ["5", "20"],
+                  ["6", "?"],
+                  ["7", "28"],
+                  ["8", "32"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Missing value", answer: 24 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Times tables",
+                statement: "4 × 6 = 24; each step adds 4.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "20 + 4 = 24.",
+                working: "24",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 24.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "24",
+            commonErrors: ["Adding 6 instead of 4 to the previous term."],
+          },
+        },
       ],
     },
     {
@@ -209,6 +275,13 @@ export const lesson51: Lesson = {
           {
             heading: "What you will learn",
             body: "In this lesson you will explore the 3, 4 and 8 times tables as part of multiplication and division facts. You will learn the key ideas, see worked examples and then answer questions to check your understanding.",
+            figure: objectGroupsFigure({
+              groups: [{ count: 12, label: "3 × 4" }],
+              perRow: 4,
+              shape: "square",
+              caption:
+                "3 rows of 4 squares = 12 — arrays show multiplication as equal rows and columns.",
+            }),
           },
           {
             heading: "How to succeed",
@@ -373,6 +446,43 @@ export const lesson51: Lesson = {
               },
             ],
             finalAnswer: "**(a)** Put it in order",
+          },
+        },
+        {
+          id: "edpm2-u5-l1c2q6",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The array shows 4 rows of 6 counters. Which multiplication does it represent, and what is the total?",
+          figure: objectGroupsFigure({
+            groups: [{ count: 24, label: "?" }],
+            perRow: 6,
+            caption: "Count the rows and columns to find the multiplication.",
+          }),
+          response: {
+            type: "open",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "method",
+                name: "Arrays",
+                statement: "4 rows of 6 → 4 × 6 = 24 (same as 6 × 4).",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "There are 4 rows with 6 counters in each row.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "4 × 6 = 24 counters.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "4 × 6 = 24",
+            commonErrors: ["Counting only one row instead of all four."],
           },
         },
       ],

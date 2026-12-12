@@ -7,7 +7,8 @@ export const apFrenchLanguageCulture: Course = {
   shortTitle: "AP French",
   grade: "AP",
   framework: "College Board Advanced Placement",
-  description: "French language proficiency — communication skills and cultural contexts for college credit.",
+  description:
+    "French language proficiency — communication skills and cultural contexts for college credit.",
   units: [unit1],
   ap: { exam: "french-language-culture" },
 };

@@ -9,6 +9,7 @@ export const unit1: Unit = {
   id: "ela1-u1",
   code: "1",
   title: "Reading Literature: Details and Stories",
-  description: "Ask questions, identify key details, retell stories and compare characters.",
+  description:
+    "Ask questions, identify key details, retell stories and compare characters.",
   lessons: [lesson11, lesson12, lesson13, lesson14, lesson15],
 };

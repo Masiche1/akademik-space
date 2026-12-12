@@ -1,4 +1,12 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  collisionFigure,
+  compareTables,
+  energyProfileFigure,
+  processFigure,
+  xyFigure,
+} from "../figures.ts";
 
 export const lesson33: Lesson = {
   id: "cipuc-u3-lesson-3-3",
@@ -69,14 +77,74 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Energy changes",
+            figure: compareTables(
+              {
+                title: "Exothermic (ΔH < 0)",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Energy flow", "released to surroundings"],
+                  ["Products vs reactants", "lower energy"],
+                  ["Examples", "combustion, neutralisation"],
+                ],
+              },
+              {
+                title: "Endothermic (ΔH > 0)",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Energy flow", "absorbed from surroundings"],
+                  ["Products vs reactants", "higher energy"],
+                  ["Examples", "photosynthesis, thermal decomposition"],
+                ],
+              },
+              {
+                caption:
+                  "Sign of ΔH: negative = exothermic, positive = endothermic.",
+              },
+            ),
             body: "**Exothermic**: releases energy — ΔH < 0 — products lower energy than reactants. **Endothermic**: absorbs energy — ΔH > 0 — products higher energy. **Enthalpy change (ΔH)**: heat at constant pressure. **Examples**: combustion (exothermic), photosynthesis (endothermic), neutralisation (exothermic).",
           },
           {
             heading: "Activation energy and catalysis",
+            figure: energyProfileFigure({
+              exo: true,
+              catalyst: true,
+              caption:
+                "Activation energy Ea is the barrier to reaction; a catalyst provides a lower-Ea pathway without changing ΔH.",
+            }),
             body: "**Activation energy (Ea)**: minimum energy for reaction — barrier to overcome. **Catalyst**: provides alternative pathway with lower Ea — speeds up reaction without being consumed. **Enzyme**: biological catalyst. **Heterogeneous**: different phase; **homogeneous**: same phase.",
           },
           {
             heading: "Hess's law and bond energies",
+            figure: processFigure(
+              [
+                {
+                  title: "Reactants",
+                  subtitle: "initial state",
+                  icon: "atom",
+                },
+                {
+                  title: "Direct route",
+                  subtitle: "ΔH direct",
+                  icon: "arrow-right",
+                },
+                {
+                  title: "Via intermediates",
+                  subtitle: "ΔH₁ + ΔH₂",
+                  icon: "git-branch",
+                },
+                {
+                  title: "Products",
+                  subtitle: "final state",
+                  icon: "check-circle",
+                },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption:
+                  "Hess's law: ΔH depends only on initial and final states — any route gives the same total enthalpy change.",
+              },
+            ),
             body: "**Hess's law**: ΔH depends only on initial/final states — not path. Allows calculation of ΔH from multiple steps. **Bond energies**: energy to break/form bonds. ΔH = bonds broken - bonds formed. Exothermic: more energy released forming bonds than breaking.",
           },
         ],
@@ -100,6 +168,11 @@ export const lesson33: Lesson = {
         ],
         workedExample: {
           problem: "Is combustion exothermic or endothermic?",
+          figure: energyProfileFigure({
+            exo: true,
+            caption:
+              "Combustion profile: products sit below reactants — heat is released (ΔH < 0), so combustion is exothermic.",
+          }),
           solution: "Exothermic — releases heat, ΔH < 0.",
         },
       },
@@ -990,6 +1063,19 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate ΔH if 2 mol bonds broken (400 kJ each) and 2 mol bonds formed (500 kJ each).",
+          figure: acctTable(
+            ["Process", "Moles", "Energy per mole (kJ)", "Total (kJ)"],
+            [
+              ["Bonds broken", "2", "400", "+800 (absorbed)"],
+              ["Bonds formed", "2", "500", "−1000 (released)"],
+              ["ΔH = broken − formed", "", "", "800 − 1000 = −200 kJ"],
+            ],
+            {
+              title: "Bond energy calculation",
+              caption:
+                "ΔH = total energy to break bonds − total energy released forming bonds.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1064,14 +1150,83 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Collision theory",
+            figure: collisionFigure({
+              caption:
+                "Collision theory: a reaction needs collisions with sufficient energy (≥ Ea) and correct orientation — rate depends on collision frequency and energy.",
+            }),
             body: "**Collision theory**: reactions occur when particles collide with sufficient energy (≥Ea) and correct orientation. **Factors**: temperature (more kinetic energy), concentration (more particles), surface area (more contact), catalyst (lower Ea). **Rate**: frequency of successful collisions per unit time.",
           },
           {
             heading: "Measuring reaction rate",
+            figure: xyFigure({
+              view: { x: [0, 10], y: [0, 10] },
+              curves: [
+                {
+                  points: [
+                    [0, 0],
+                    [1, 4],
+                    [2, 6.5],
+                    [3, 8],
+                    [4, 9],
+                    [5, 9.5],
+                    [6, 9.8],
+                    [7, 10],
+                    [8, 10],
+                    [9, 10],
+                    [10, 10],
+                  ],
+                  smooth: true,
+                  label: "amount of product",
+                },
+              ],
+              caption:
+                "Rate = gradient of the curve; it falls as reactants are used up and levels off at completion.",
+            }),
             body: "**Methods**: change in mass (gas evolved), volume of gas, colour change, precipitation, pH change. **Rate = change in amount ÷ time**. **Graph**: steep gradient = fast rate. **Initial rate**: gradient at start — most accurate.",
           },
           {
             heading: "Factors in detail",
+            figure: compareTables(
+              {
+                title: "Factor",
+                columns: ["Change", "Effect on rate"],
+                rows: [
+                  [
+                    "Temperature ↑",
+                    "more particles exceed Ea — large increase",
+                  ],
+                  [
+                    "Concentration ↑",
+                    "more frequent collisions — proportional",
+                  ],
+                  [
+                    "Surface area ↑",
+                    "more exposed particles — faster for solids",
+                  ],
+                  ["Pressure ↑ (gas)", "more frequent collisions — faster"],
+                  ["Catalyst", "lower Ea pathway — faster, unchanged yield"],
+                ],
+              },
+              {
+                title: "Remember",
+                columns: ["Point", "Why"],
+                rows: [
+                  [
+                    "Temperature is strongest",
+                    "affects both frequency and energy of collisions",
+                  ],
+                  [
+                    "Catalyst is not consumed",
+                    "provides alternative pathway only",
+                  ],
+                  ["Rate ≠ yield", "catalyst changes speed, not amount"],
+                ],
+              },
+              {
+                caption:
+                  "Every factor works by changing collision frequency or the fraction of collisions with E ≥ Ea.",
+              },
+            ),
             body: "**Temperature**: increases rate — more particles have Ea. **Concentration**: increases rate — more collisions. **Surface area**: increases rate — more contact (powder vs lump). **Pressure** (gases): increases rate — more collisions. **Catalyst**: increases rate — lower Ea.",
           },
         ],
@@ -1095,6 +1250,30 @@ export const lesson33: Lesson = {
         ],
         workedExample: {
           problem: "Why does powdered CaCO₃ react faster than lumps?",
+          figure: compareTables(
+            {
+              title: "Lumps of CaCO₃",
+              columns: ["Feature", "Description"],
+              rows: [
+                ["Surface area", "small — only outer surface exposed"],
+                ["Collisions per second", "few"],
+                ["Rate", "slow"],
+              ],
+            },
+            {
+              title: "Powdered CaCO₃",
+              columns: ["Feature", "Description"],
+              rows: [
+                ["Surface area", "large — many particles exposed"],
+                ["Collisions per second", "many more"],
+                ["Rate", "fast"],
+              ],
+            },
+            {
+              caption:
+                "Same mass, but powder exposes far more surface — more successful collisions per second.",
+            },
+          ),
           solution:
             "Powder has larger surface area — more collisions per second.",
         },
@@ -1968,6 +2147,37 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain why increasing concentration increases rate linearly but temperature increases it exponentially.",
+          figure: xyFigure({
+            view: { x: [0, 10], y: [0, 10] },
+            curves: [
+              {
+                points: [
+                  [0, 0],
+                  [2, 2],
+                  [4, 4],
+                  [6, 6],
+                  [8, 8],
+                  [10, 10],
+                ],
+                label: "rate vs concentration (linear)",
+              },
+              {
+                points: [
+                  [0, 1],
+                  [3, 1.5],
+                  [5, 2.5],
+                  [7, 5],
+                  [8, 7],
+                  [9, 9],
+                ],
+                smooth: true,
+                dashed: true,
+                label: "rate vs temperature (exponential)",
+              },
+            ],
+            caption:
+              "Concentration raises collision frequency linearly; temperature raises both frequency and the fraction exceeding Ea — exponential.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -2040,14 +2250,84 @@ export const lesson33: Lesson = {
         sections: [
           {
             heading: "Dynamic equilibrium",
+            figure: compareTables(
+              {
+                title: "Forward reaction",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Reactants → products", "rate = kf[reactants]"],
+                  ["At equilibrium", "continues at constant rate"],
+                ],
+              },
+              {
+                title: "Reverse reaction",
+                columns: ["Feature", "Description"],
+                rows: [
+                  ["Products → reactants", "rate = kr[products]"],
+                  ["At equilibrium", "rate equals forward rate"],
+                ],
+              },
+              {
+                caption:
+                  "Dynamic equilibrium: both reactions continue, but forward and reverse rates are equal so concentrations stay constant.",
+              },
+            ),
             body: "**Equilibrium**: forward and reverse reaction rates equal — concentrations constant but reactions continue. **Dynamic**: not static — molecules still react. **Reversible reactions**: ⇌ — can go both ways. **Equilibrium only in closed system**: no matter enters/leaves.",
           },
           {
             heading: "Le Chatelier's principle",
+            figure: acctTable(
+              ["Change applied", "System shifts to", "Example"],
+              [
+                [
+                  "↑ concentration of reactant",
+                  "forward (more product)",
+                  "add reactant",
+                ],
+                ["↑ concentration of product", "backward", "add product"],
+                [
+                  "↑ pressure (fewer gas moles side)",
+                  "side with fewer gas molecules",
+                  "N₂ + 3H₂ ⇌ 2NH₃",
+                ],
+                [
+                  "↑ temperature, exothermic",
+                  "backward (absorbs heat)",
+                  "contact process compromise",
+                ],
+              ],
+              {
+                title: "Le Chatelier shifts",
+                caption:
+                  "The system opposes the imposed change — equilibrium shifts to reduce the effect.",
+              },
+            ),
             body: "**Principle**: system shifts to oppose imposed change. **Concentration**: increase reactant → shift forward; increase product → shift backward. **Pressure** (gases): increase → shift toward fewer gas molecules. **Temperature**: increase exothermic → shift backward; increase endothermic → shift forward. **Catalyst**: no effect on position — speeds up both directions equally.",
           },
           {
             heading: "Equilibrium constant",
+            figure: acctTable(
+              ["Term", "Meaning", "For N₂ + 3H₂ ⇌ 2NH₃"],
+              [
+                [
+                  "Kc",
+                  "ratio of product to reactant concentrations at equilibrium",
+                  "Kc = [NH₃]² / ([N₂][H₂]³)",
+                ],
+                ["Large Kc", "products favoured", "Kc >> 1"],
+                ["Small Kc", "reactants favoured", "Kc << 1"],
+                [
+                  "Only temperature changes Kc",
+                  "Kc is fixed at a given T",
+                  "catalyst does not change Kc",
+                ],
+              ],
+              {
+                title: "Equilibrium constant Kc",
+                caption:
+                  "Kc = product of [products]ᵖʷʳ ÷ product of [reactants]ᵖʷʳ — powers come from the balanced equation.",
+              },
+            ),
             body: "**Kc**: ratio of product concentrations to reactant concentrations at equilibrium. **Expression**: Kc = [products] / [reactants] — each raised to power of coefficient. **Large Kc**: products favoured; **small Kc**: reactants favoured. **Kc constant at constant temperature** — changes only with temperature.",
           },
         ],
@@ -2071,6 +2351,19 @@ export const lesson33: Lesson = {
         ],
         workedExample: {
           problem: "For N₂ + 3H₂ ⇌ 2NH₃, what is Kc expression?",
+          figure: acctTable(
+            ["Species", "Role", "Power in Kc"],
+            [
+              ["N₂", "reactant", "1 (denominator)"],
+              ["H₂", "reactant", "3 (denominator)"],
+              ["NH₃", "product", "2 (numerator)"],
+            ],
+            {
+              title: "Writing Kc",
+              caption:
+                "Powers = coefficients in the balanced equation; products over reactants.",
+            },
+          ),
           solution: "Kc = [NH₃]² / ([N₂][H₂]³).",
         },
       },
@@ -2761,6 +3054,24 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "For N₂ + 3H₂ ⇌ 2NH₃, predict effect of increasing pressure.",
+          figure: acctTable(
+            ["Species", "Coefficient (gas moles)", "Side"],
+            [
+              ["N₂", "1", "reactants"],
+              ["H₂", "3", "reactants"],
+              ["NH₃", "2", "products"],
+              [
+                "Total gas moles",
+                "reactants 4 vs products 2",
+                "fewer on product side",
+              ],
+            ],
+            {
+              title: "Gas mole balance",
+              caption:
+                "Higher pressure favours the side with fewer gas molecules → forward shift.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -2954,6 +3265,19 @@ export const lesson33: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "For 2SO₂ + O₂ ⇌ 2SO₃ (exothermic), predict effects of: (a) increasing pressure, (b) increasing temperature.",
+          figure: acctTable(
+            ["Species", "Coefficient", "Total gas moles"],
+            [
+              ["SO₂", "2", "reactants: 2 + 1 = 3"],
+              ["O₂", "1", "products: 2"],
+              ["SO₃", "2", "fewer gas moles on product side"],
+            ],
+            {
+              title: "Contact process equilibrium",
+              caption:
+                "Pressure shift uses gas mole counts; temperature shift uses the exothermic sign.",
+            },
+          ),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -3017,6 +3341,65 @@ export const lesson33: Lesson = {
               },
             ],
             finalAnswer: "Kc = position; k = rate.",
+          },
+        },
+        {
+          id: "ciepuc-u3-eq-q17",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "For N₂ + 3H₂ ⇌ 2NH₃, the equilibrium concentrations are shown in the figure. (a) Write the expression for Kc. (b) Calculate the value of Kc and state whether products or reactants are favoured.",
+          figure: acctTable(
+            ["Species", "Equilibrium concentration / mol dm⁻³"],
+            [
+              ["N₂", "0.50"],
+              ["H₂", "0.80"],
+              ["NH₃", "1.20"],
+            ],
+            {
+              title: "Equilibrium concentrations",
+              caption:
+                "Kc = [NH₃]² ÷ ([N₂][H₂]³) — substitute the tabulated values.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Kc expression and calculation",
+                statement: "Kc = [products]ᵖʷʳ / [reactants]ᵖʷʳ.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Kc = [NH₃]² / ([N₂][H₂]³) — powers from the balanced equation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Substitute: Kc = (1.20)² / (0.50 × 0.80³) = 1.44 / (0.50 × 0.512).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Kc = 1.44 / 0.256 = 5.625 ≈ 5.6 (units cancel for this reaction).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Kc > 1 → products are favoured at equilibrium.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Kc ≈ 5.6; products favoured.",
+            commonErrors: [
+              "Using coefficients as concentrations instead of powers of concentration.",
+              "Forgetting that Kc > 1 favours products while Kc < 1 favours reactants.",
+            ],
           },
         },
       ],

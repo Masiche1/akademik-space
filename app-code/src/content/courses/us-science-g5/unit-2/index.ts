@@ -9,6 +9,7 @@ export const unit2: Unit = {
   id: "sci5-u2",
   code: "2",
   title: "Energy: Transfer and Conservation",
-  description: "Energy transfer, conservation, kinetic and potential energy, heat and sound.",
+  description:
+    "Energy transfer, conservation, kinetic and potential energy, heat and sound.",
   lessons: [lesson21, lesson22, lesson23, lesson24, lesson25],
 };

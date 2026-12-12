@@ -9,6 +9,7 @@ export const unit1: Unit = {
   id: "m1-u1",
   code: "1",
   title: "Counting and Place Value",
-  description: "Count to 120, read and write numbers, and understand tens and ones.",
+  description:
+    "Count to 120, read and write numbers, and understand tens and ones.",
   lessons: [lesson11, lesson12, lesson13, lesson14, lesson15],
 };

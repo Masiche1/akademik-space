@@ -14,5 +14,14 @@ export const unit3: Unit = {
   title: "Measurement, Statistics and Problem Solving",
   description:
     "Area of triangles, parallelograms and trapeziums, angles in triangles and quadrilaterals, mean/median/mode/range, and speed and money problems.",
-  lessons: [lesson81, lesson82, lesson83, exam31, exam32, exam33, exam34, exam35],
+  lessons: [
+    lesson81,
+    lesson82,
+    lesson83,
+    exam31,
+    exam32,
+    exam33,
+    exam34,
+    exam35,
+  ],
 };

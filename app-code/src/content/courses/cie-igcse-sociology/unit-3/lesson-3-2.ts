@@ -123,12 +123,14 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Primary socialisation",
-                statement: "First stage, in early childhood, mainly through family.",
+                statement:
+                  "First stage, in early childhood, mainly through family.",
               },
             ],
             steps: [
               {
-                reasoning: "Primary socialisation occurs in early childhood via family.",
+                reasoning:
+                  "Primary socialisation occurs in early childhood via family.",
                 marks: 1,
                 markCode: "M",
               },
@@ -147,7 +149,10 @@ export const lesson32: Lesson = {
               { id: "a", text: "Forgetting what you learned" },
               { id: "b", text: "Learning only from parents" },
               { id: "c", text: "The first stage of learning" },
-              { id: "d", text: "Learning norms through school, peers, media and work after childhood" },
+              {
+                id: "d",
+                text: "Learning norms through school, peers, media and work after childhood",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -156,7 +161,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Secondary socialisation",
-                statement: "Continued learning of norms through later institutions.",
+                statement:
+                  "Continued learning of norms through later institutions.",
               },
             ],
             steps: [
@@ -179,7 +185,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A type of punishment" },
-              { id: "b", text: "An institution or group that transmits norms and values" },
+              {
+                id: "b",
+                text: "An institution or group that transmits norms and values",
+              },
               { id: "c", text: "A sociological theory" },
               { id: "d", text: "A government department" },
             ],
@@ -190,7 +199,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Agency of socialisation",
-                statement: "Institution transmitting norms/values (family, school, peers, media).",
+                statement:
+                  "Institution transmitting norms/values (family, school, peers, media).",
               },
             ],
             steps: [
@@ -215,7 +225,10 @@ export const lesson32: Lesson = {
               { id: "a", text: "Teaching others" },
               { id: "b", text: "Forgetting social rules" },
               { id: "c", text: "Being forced to obey rules" },
-              { id: "d", text: "Accepting society's norms as part of one's own identity" },
+              {
+                id: "d",
+                text: "Accepting society's norms as part of one's own identity",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -224,7 +237,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Internalisation",
-                statement: "Norms become part of the self, guiding behaviour unconsciously.",
+                statement:
+                  "Norms become part of the self, guiding behaviour unconsciously.",
               },
             ],
             steps: [
@@ -247,7 +261,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Being born" },
-              { id: "b", text: "Entering an institution with very different norms, e.g. prison" },
+              {
+                id: "b",
+                text: "Entering an institution with very different norms, e.g. prison",
+              },
               { id: "c", text: "Learning to talk" },
               { id: "d", text: "Starting primary school" },
             ],
@@ -283,7 +300,10 @@ export const lesson32: Lesson = {
               { id: "a", text: "Rejecting all roles" },
               { id: "b", text: "Socialising before work" },
               { id: "c", text: "Forgetting old roles" },
-              { id: "d", text: "Adopting the norms of a future role before taking it on" },
+              {
+                id: "d",
+                text: "Adopting the norms of a future role before taking it on",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -292,7 +312,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Anticipatory socialisation",
-                statement: "Preparing for a future role by adopting its norms early.",
+                statement:
+                  "Preparing for a future role by adopting its norms early.",
               },
             ],
             steps: [
@@ -331,7 +352,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The family dominates early childhood socialisation.",
+                reasoning:
+                  "The family dominates early childhood socialisation.",
                 marks: 1,
                 markCode: "M",
               },
@@ -359,7 +381,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Total institution",
-                statement: "Institution controlling all aspects of life (prison, monastery).",
+                statement:
+                  "Institution controlling all aspects of life (prison, monastery).",
               },
             ],
             steps: [
@@ -382,7 +405,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The official exam syllabus" },
-              { id: "b", text: "Unofficial lessons and values pupils absorb at school" },
+              {
+                id: "b",
+                text: "Unofficial lessons and values pupils absorb at school",
+              },
               { id: "c", text: "A secret school timetable" },
               { id: "d", text: "Religious education" },
             ],
@@ -418,7 +444,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Primary socialisation",
-                statement: "First stage of learning norms, mainly via family in childhood.",
+                statement:
+                  "First stage of learning norms, mainly via family in childhood.",
               },
             ],
             steps: [
@@ -429,8 +456,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "The family is the main agency responsible.",
+                reasoning: "The family is the main agency responsible.",
                 marks: 1,
                 markCode: "A",
               },
@@ -481,7 +507,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Primary importance",
-                statement: "Core values learned early shape all later behaviour.",
+                statement:
+                  "Core values learned early shape all later behaviour.",
               },
             ],
             steps: [
@@ -561,7 +588,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Biological differences" },
-              { id: "b", text: "Learning the norms and expectations of being male or female" },
+              {
+                id: "b",
+                text: "Learning the norms and expectations of being male or female",
+              },
               { id: "c", text: "Choosing one's gender" },
               { id: "d", text: "A type of punishment" },
             ],
@@ -572,7 +602,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Gender socialisation",
-                statement: "Learning norms/expectations of masculinity/femininity.",
+                statement:
+                  "Learning norms/expectations of masculinity/femininity.",
               },
             ],
             steps: [
@@ -608,14 +639,12 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Core values (honesty, sharing) and gender roles.",
+                reasoning: "Core values (honesty, sharing) and gender roles.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Language/skills and core values/gender roles.",
+            finalAnswer: "Language/skills and core values/gender roles.",
           },
         },
         {
@@ -733,7 +762,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Agency comparison",
-                statement: "Family = primary/emotional; school = secondary/formal.",
+                statement:
+                  "Family = primary/emotional; school = secondary/formal.",
               },
             ],
             steps: [
@@ -744,8 +774,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Family transmits class, religion and basic norms.",
+                reasoning: "Family transmits class, religion and basic norms.",
                 marks: 1,
                 markCode: "M",
               },
@@ -791,7 +820,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Primary socialisation occurs in early childhood first.",
+                reasoning:
+                  "Primary socialisation occurs in early childhood first.",
                 marks: 1,
                 markCode: "M",
               },
@@ -842,7 +872,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Peer group socialisation",
-                statement: "Peers transmit norms through friendship and pressure.",
+                statement:
+                  "Peers transmit norms through friendship and pressure.",
               },
             ],
             steps: [
@@ -880,7 +911,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Multiple agencies",
-                statement: "Different agencies transmit different norms and resources.",
+                statement:
+                  "Different agencies transmit different norms and resources.",
               },
             ],
             steps: [
@@ -938,7 +970,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "The family is the primary agency in early childhood.",
+                reasoning:
+                  "The family is the primary agency in early childhood.",
                 marks: 1,
                 markCode: "M",
               },
@@ -968,8 +1001,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "We learn roles through socialisation.",
+                reasoning: "We learn roles through socialisation.",
                 marks: 1,
                 markCode: "A",
               },
@@ -994,8 +1026,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Formal curriculum teaches subjects and skills.",
+                reasoning: "Formal curriculum teaches subjects and skills.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1093,7 +1124,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Family importance debate",
-                statement: "Family dominates early but other agencies matter later.",
+                statement:
+                  "Family dominates early but other agencies matter later.",
               },
             ],
             steps: [
@@ -1171,7 +1203,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Prison code",
-                statement: "Informal rules prisoners follow — often anti-authority.",
+                statement:
+                  "Informal rules prisoners follow — often anti-authority.",
               },
             ],
             steps: [
@@ -1214,8 +1247,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Media and peers further reinforce gender norms.",
+                reasoning: "Media and peers further reinforce gender norms.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1283,7 +1315,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "An adult forgetting old habits" },
-              { id: "b", text: "A law student acting like a lawyer before qualifying" },
+              {
+                id: "b",
+                text: "A law student acting like a lawyer before qualifying",
+              },
               { id: "c", text: "A child learning to walk" },
               { id: "d", text: "A prisoner entering prison" },
             ],
@@ -1299,7 +1334,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Law students preparing for professional role = anticipatory.",
+                reasoning:
+                  "Law students preparing for professional role = anticipatory.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1514,8 +1550,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Include open question for reasons behind choices.",
+                reasoning: "Include open question for reasons behind choices.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1541,7 +1576,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Total institution power",
-                statement: "Control of all life aspects enables deep resocialisation.",
+                statement:
+                  "Control of all life aspects enables deep resocialisation.",
               },
             ],
             steps: [
@@ -1573,7 +1609,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Military resocialisation",
-                statement: "Institutions replace civilian norms with military ones.",
+                statement:
+                  "Institutions replace civilian norms with military ones.",
               },
             ],
             steps: [
@@ -1664,7 +1701,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Socialisation stages",
-                statement: "Primary, secondary, resocialisation — no 'tertiary'.",
+                statement:
+                  "Primary, secondary, resocialisation — no 'tertiary'.",
               },
             ],
             steps: [
@@ -1992,7 +2030,10 @@ export const lesson32: Lesson = {
               { id: "a", text: "Unrelated friends" },
               { id: "b", text: "Only parents and children" },
               { id: "c", text: "Only one parent" },
-              { id: "d", text: "Relatives beyond the nuclear family living together or nearby" },
+              {
+                id: "d",
+                text: "Relatives beyond the nuclear family living together or nearby",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -2006,7 +2047,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Extended families include grandparents, aunts, uncles etc.",
+                reasoning:
+                  "Extended families include grandparents, aunts, uncles etc.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2023,7 +2065,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Nothing beyond the syllabus" },
-              { id: "b", text: "Unofficial values like punctuality and obedience" },
+              {
+                id: "b",
+                text: "Unofficial values like punctuality and obedience",
+              },
               { id: "c", text: "Only academic subjects" },
               { id: "d", text: "Sports skills only" },
             ],
@@ -2039,7 +2084,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Hidden curriculum = informal lessons beyond subjects.",
+                reasoning:
+                  "Hidden curriculum = informal lessons beyond subjects.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2090,7 +2136,10 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "Only entertaining" },
               { id: "b", text: "Replacing all other agencies" },
-              { id: "c", text: "Presenting role models and normalising certain behaviours" },
+              {
+                id: "c",
+                text: "Presenting role models and normalising certain behaviours",
+              },
               { id: "d", text: "Forcing people to watch" },
             ],
             correctChoiceId: "c",
@@ -2100,17 +2149,20 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Media socialisation",
-                statement: "Media presents role models and normalises behaviours.",
+                statement:
+                  "Media presents role models and normalises behaviours.",
               },
             ],
             steps: [
               {
-                reasoning: "Media transmits norms through content and role models.",
+                reasoning:
+                  "Media transmits norms through content and role models.",
                 marks: 1,
                 markCode: "M",
               },
             ],
-            finalAnswer: "(a) Presenting role models and normalising behaviours.",
+            finalAnswer:
+              "(a) Presenting role models and normalising behaviours.",
           },
         },
         {
@@ -2138,7 +2190,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Functionalists see family as key to social stability.",
+                reasoning:
+                  "Functionalists see family as key to social stability.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2156,7 +2209,10 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "Eliminating inequality" },
               { id: "b", text: "Ignoring social class" },
-              { id: "c", text: "Transmitting class-based values and resources to children" },
+              {
+                id: "c",
+                text: "Transmitting class-based values and resources to children",
+              },
               { id: "d", text: "Being equally fair to all" },
             ],
             correctChoiceId: "c",
@@ -2189,7 +2245,10 @@ export const lesson32: Lesson = {
             choices: [
               { id: "a", text: "Children are identical" },
               { id: "b", text: "It has no effect" },
-              { id: "c", text: "There is only one parental role model and possibly fewer resources" },
+              {
+                id: "c",
+                text: "There is only one parental role model and possibly fewer resources",
+              },
               { id: "d", text: "It is always better" },
             ],
             correctChoiceId: "c",
@@ -2199,12 +2258,14 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Family structure effect",
-                statement: "Different structures transmit different experiences.",
+                statement:
+                  "Different structures transmit different experiences.",
               },
             ],
             steps: [
               {
-                reasoning: "One parent = one role model and possibly fewer resources.",
+                reasoning:
+                  "One parent = one role model and possibly fewer resources.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2416,7 +2477,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Extended families include grandparents, aunts, uncles.",
+                reasoning:
+                  "Extended families include grandparents, aunts, uncles.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2517,8 +2579,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Learning by imitating role models' behaviour.",
+            finalAnswer: "Learning by imitating role models' behaviour.",
           },
         },
         {
@@ -2717,13 +2778,13 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Agency influence",
-                statement: "Different agencies dominate at different life stages.",
+                statement:
+                  "Different agencies dominate at different life stages.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "Peers dominate in adolescence — plausible claim.",
+                reasoning: "Peers dominate in adolescence — plausible claim.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2740,8 +2801,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Influence varies by topic and individual.",
+                reasoning: "Influence varies by topic and individual.",
                 marks: 1,
                 markCode: "A",
               },
@@ -2770,12 +2830,14 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Family prevalence",
-                statement: "Nuclear family is most common in industrial societies.",
+                statement:
+                  "Nuclear family is most common in industrial societies.",
               },
             ],
             steps: [
               {
-                reasoning: "Nuclear families dominate modern industrial societies.",
+                reasoning:
+                  "Nuclear families dominate modern industrial societies.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2837,8 +2899,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Young people may imitate media role models.",
+                reasoning: "Young people may imitate media role models.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2908,8 +2969,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Peer approval is highly valued during adolescence.",
+                reasoning: "Peer approval is highly valued during adolescence.",
                 marks: 1,
                 markCode: "A",
               },
@@ -2940,8 +3000,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Stratified sample of teenagers by gender and age.",
+                reasoning: "Stratified sample of teenagers by gender and age.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3087,8 +3146,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Media and peers may rival family influence.",
+                reasoning: "Media and peers may rival family influence.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3185,7 +3243,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Family structure effect",
-                statement: "Different structures provide different role models.",
+                statement:
+                  "Different structures provide different role models.",
               },
             ],
             steps: [
@@ -3228,8 +3287,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Social media is highly influential for teenagers.",
+                reasoning: "Social media is highly influential for teenagers.",
                 marks: 1,
                 markCode: "M",
               },
@@ -3387,8 +3445,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "It shapes adult identity and social status.",
+                reasoning: "It shapes adult identity and social status.",
                 marks: 1,
                 markCode: "A",
               },
@@ -3463,8 +3520,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Ignores how family can reproduce inequality.",
+                reasoning: "Ignores how family can reproduce inequality.",
                 marks: 1,
                 markCode: "A",
               },
@@ -3593,7 +3649,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Agency decline debate",
-                statement: "Social media transforms but doesn't eliminate agencies.",
+                statement:
+                  "Social media transforms but doesn't eliminate agencies.",
               },
             ],
             steps: [
@@ -3616,8 +3673,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Agencies adapt rather than decline.",
+                reasoning: "Agencies adapt rather than decline.",
                 marks: 1,
                 markCode: "A",
               },
@@ -3740,8 +3796,7 @@ export const lesson32: Lesson = {
     {
       id: "cieisoc-u3-s-deviance",
       title: "Deviance, crime and social control",
-      skill:
-        "Explain theories of deviance and mechanisms of social control.",
+      skill: "Explain theories of deviance and mechanisms of social control.",
       lesson: {
         sections: [
           {
@@ -3760,7 +3815,8 @@ export const lesson32: Lesson = {
         keyFormulas: [
           {
             name: "Deviance",
-            statement: "Behaviour violating social norms — relative, not absolute",
+            statement:
+              "Behaviour violating social norms — relative, not absolute",
           },
           {
             name: "Labelling",
@@ -3920,7 +3976,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Biological defects" },
-              { id: "b", text: "Economic inequality and lack of legitimate opportunities" },
+              {
+                id: "b",
+                text: "Economic inequality and lack of legitimate opportunities",
+              },
               { id: "c", text: "Mental illness" },
               { id: "d", text: "Divine punishment" },
             ],
@@ -3953,7 +4012,10 @@ export const lesson32: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "People are born deviant" },
-              { id: "b", text: "Being labelled deviant leads the person to act deviantly" },
+              {
+                id: "b",
+                text: "Being labelled deviant leads the person to act deviantly",
+              },
               { id: "c", text: "Labels always prevent crime" },
               { id: "d", text: "Labels have no effect" },
             ],
@@ -3969,7 +4031,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Being labelled 'criminal' can produce criminal behaviour.",
+                reasoning:
+                  "Being labelled 'criminal' can produce criminal behaviour.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4002,7 +4065,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Internal control = conscience/guilt guiding behaviour.",
+                reasoning:
+                  "Internal control = conscience/guilt guiding behaviour.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4051,7 +4115,10 @@ export const lesson32: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "What counts as deviant varies by culture and time" },
+              {
+                id: "a",
+                text: "What counts as deviant varies by culture and time",
+              },
               { id: "b", text: "It is biologically fixed" },
               { id: "c", text: "It is always the same everywhere" },
               { id: "d", text: "It never changes" },
@@ -4098,8 +4165,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Example: dress code violation, graffiti, or crime.",
+                reasoning: "Example: dress code violation, graffiti, or crime.",
                 marks: 1,
                 markCode: "A",
               },
@@ -4156,8 +4222,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "A person commits a minor deviant act.",
+                reasoning: "A person commits a minor deviant act.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4212,8 +4277,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Some deviance is purely harmful, not functional.",
+                reasoning: "Some deviance is purely harmful, not functional.",
                 marks: 1,
                 markCode: "A",
               },
@@ -4331,7 +4395,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Deviant subculture",
-                statement: "Group with own values challenging mainstream norms.",
+                statement:
+                  "Group with own values challenging mainstream norms.",
               },
             ],
             steps: [
@@ -4374,8 +4439,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Ostracism threatens belonging — powerful sanction.",
+                reasoning: "Ostracism threatens belonging — powerful sanction.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4478,7 +4542,8 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Deviance vs crime",
-                statement: "Deviance = norm violation; crime = legal violation.",
+                statement:
+                  "Deviance = norm violation; crime = legal violation.",
               },
             ],
             steps: [
@@ -4515,8 +4580,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Formal: laws, police, courts — official, codified.",
+                reasoning: "Formal: laws, police, courts — official, codified.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4565,14 +4629,12 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Weakness: ignores why initial deviance occurs.",
+                reasoning: "Weakness: ignores why initial deviance occurs.",
                 marks: 1,
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Weakness: not all labelled people become deviant.",
+                reasoning: "Weakness: not all labelled people become deviant.",
                 marks: 1,
                 markCode: "A",
               },
@@ -4606,8 +4668,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Socialisation is learning; control is enforcement.",
+                reasoning: "Socialisation is learning; control is enforcement.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4637,8 +4698,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "It works through fear of consequences.",
+                reasoning: "It works through fear of consequences.",
                 marks: 1,
                 markCode: "A",
               },
@@ -4663,8 +4723,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Media amplifies fears about a deviant group.",
+                reasoning: "Media amplifies fears about a deviant group.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4734,8 +4793,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Labels can become self-fulfilling prophecies.",
+                reasoning: "Labels can become self-fulfilling prophecies.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4761,7 +4819,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Theory comparison",
-                statement: "Functionalist = social function; Marxist = economic cause.",
+                statement:
+                  "Functionalist = social function; Marxist = economic cause.",
               },
             ],
             steps: [
@@ -4849,14 +4908,12 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "It contrasts with pure punishment/deterrence.",
+                reasoning: "It contrasts with pure punishment/deterrence.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Reforming offenders to prevent reoffending.",
+            finalAnswer: "Reforming offenders to prevent reoffending.",
           },
         },
         {
@@ -4881,8 +4938,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "They develop own values and norms as alternatives.",
+                reasoning: "They develop own values and norms as alternatives.",
                 marks: 1,
                 markCode: "M",
               },
@@ -4893,8 +4949,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Exclusion → alternative values → deviant subculture.",
+            finalAnswer: "Exclusion → alternative values → deviant subculture.",
           },
         },
         {
@@ -4996,8 +5051,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Examples: fraud, embezzlement, insider trading.",
+                reasoning: "Examples: fraud, embezzlement, insider trading.",
                 marks: 1,
                 markCode: "A",
               },
@@ -5022,8 +5076,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Many crimes are never reported to police.",
+                reasoning: "Many crimes are never reported to police.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5132,13 +5185,13 @@ export const lesson32: Lesson = {
               {
                 kind: "definition",
                 name: "Social order",
-                statement: "Predictable patterns of behaviour maintained by norms.",
+                statement:
+                  "Predictable patterns of behaviour maintained by norms.",
               },
             ],
             steps: [
               {
-                reasoning:
-                  "Social order = stable, predictable social life.",
+                reasoning: "Social order = stable, predictable social life.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5175,14 +5228,12 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Strength: protects society from offenders.",
+                reasoning: "Strength: protects society from offenders.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Weakness: expensive and may not rehabilitate.",
+                reasoning: "Weakness: expensive and may not rehabilitate.",
                 marks: 1,
                 markCode: "A",
               },
@@ -5219,8 +5270,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Some turn to crime as alternative means.",
+                reasoning: "Some turn to crime as alternative means.",
                 marks: 1,
                 markCode: "A",
               },
@@ -5245,8 +5295,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Peer groups may provide status for deviant acts.",
+                reasoning: "Peer groups may provide status for deviant acts.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5283,20 +5332,17 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Individuals do make choices to commit crime.",
+                reasoning: "Individuals do make choices to commit crime.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "But choices are shaped by poverty, family, peers.",
+                reasoning: "But choices are shaped by poverty, family, peers.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Structural factors constrain available options.",
+                reasoning: "Structural factors constrain available options.",
                 marks: 1,
                 markCode: "A",
               },
@@ -5372,8 +5418,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Deviance depends on cultural and temporal context.",
+            finalAnswer: "Deviance depends on cultural and temporal context.",
           },
         },
         {
@@ -5392,8 +5437,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Informal control handles everyday minor deviance.",
+                reasoning: "Informal control handles everyday minor deviance.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5430,8 +5474,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Prisons do remove offenders and may deter some.",
+                reasoning: "Prisons do remove offenders and may deter some.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5448,8 +5491,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Alternative sanctions may be more effective.",
+                reasoning: "Alternative sanctions may be more effective.",
                 marks: 1,
                 markCode: "A",
               },
@@ -5507,8 +5549,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Conformity means matching expected behaviour.",
+                reasoning: "Conformity means matching expected behaviour.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5545,14 +5586,12 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Online anonymity reduces fear of sanctions.",
+                reasoning: "Online anonymity reduces fear of sanctions.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "But deviance existed before social media too.",
+                reasoning: "But deviance existed before social media too.",
                 marks: 1,
                 markCode: "A",
               },
@@ -5572,8 +5611,7 @@ export const lesson32: Lesson = {
     {
       id: "cieisoc-u3-s-control",
       title: "Social control mechanisms",
-      skill:
-        "Distinguish internal, informal and formal social control.",
+      skill: "Distinguish internal, informal and formal social control.",
       lesson: {
         sections: [
           {
@@ -5604,8 +5642,7 @@ export const lesson32: Lesson = {
           },
         ],
         workedExample: {
-          problem:
-            "Why do most people not steal even when they could?",
+          problem: "Why do most people not steal even when they could?",
           solution:
             "Internal control (conscience/guilt), informal control (fear of social disapproval), and formal control (fear of legal punishment) all deter theft.",
         },
@@ -5735,7 +5772,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Internal control is most effective for most people.",
+                reasoning:
+                  "Internal control is most effective for most people.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5787,7 +5825,10 @@ export const lesson32: Lesson = {
               { id: "a", text: "Only punishing" },
               { id: "b", text: "Maximum punishment" },
               { id: "c", text: "Ignoring victims" },
-              { id: "d", text: "Repairing harm and reconciling offender and victim" },
+              {
+                id: "d",
+                text: "Repairing harm and reconciling offender and victim",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -5801,7 +5842,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Restorative justice focuses on repair and reconciliation.",
+                reasoning:
+                  "Restorative justice focuses on repair and reconciliation.",
                 marks: 1,
                 markCode: "M",
               },
@@ -5930,8 +5972,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Purpose: maintain social order and conformity.",
+                reasoning: "Purpose: maintain social order and conformity.",
                 marks: 1,
                 markCode: "A",
               },
@@ -5968,8 +6009,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Positive (rewards) and negative (punishments).",
+            finalAnswer: "Positive (rewards) and negative (punishments).",
           },
         },
         {
@@ -5994,8 +6034,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "These become internalised — part of the self.",
+                reasoning: "These become internalised — part of the self.",
                 marks: 1,
                 markCode: "M",
               },
@@ -6021,7 +6060,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Control comparison",
-                statement: "Informal = constant but inconsistent; formal = consistent but costly.",
+                statement:
+                  "Informal = constant but inconsistent; formal = consistent but costly.",
               },
             ],
             steps: [
@@ -6044,8 +6084,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Both are needed — neither alone maintains order.",
+                reasoning: "Both are needed — neither alone maintains order.",
                 marks: 1,
                 markCode: "A",
               },
@@ -6074,7 +6113,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Control types",
-                statement: "Internal, informal, formal — education is separate.",
+                statement:
+                  "Internal, informal, formal — education is separate.",
               },
             ],
             steps: [
@@ -6103,20 +6143,17 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Deterrence — discouraging crime through fear.",
+                reasoning: "Deterrence — discouraging crime through fear.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Rehabilitation — reforming offenders.",
+                reasoning: "Rehabilitation — reforming offenders.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Deterrence and rehabilitation (also protection).",
+            finalAnswer: "Deterrence and rehabilitation (also protection).",
           },
         },
         {
@@ -6168,8 +6205,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "It focuses on repairing harm done to victims.",
+                reasoning: "It focuses on repairing harm done to victims.",
                 marks: 1,
                 markCode: "M",
               },
@@ -6200,8 +6236,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Most deviance is minor and handled informally.",
+                reasoning: "Most deviance is minor and handled informally.",
                 marks: 1,
                 markCode: "M",
               },
@@ -6291,7 +6326,8 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Internal control is most effective for most people.",
+                reasoning:
+                  "Internal control is most effective for most people.",
                 marks: 1,
                 markCode: "M",
               },
@@ -6342,7 +6378,8 @@ export const lesson32: Lesson = {
               {
                 kind: "principle",
                 name: "Peer pressure control",
-                statement: "Peers enforce conformity through acceptance/rejection.",
+                statement:
+                  "Peers enforce conformity through acceptance/rejection.",
               },
             ],
             steps: [
@@ -6353,14 +6390,12 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "They punish deviance with rejection or ridicule.",
+                reasoning: "They punish deviance with rejection or ridicule.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "This maintains group norms and social order.",
+                reasoning: "This maintains group norms and social order.",
                 marks: 1,
                 markCode: "A",
               },
@@ -6403,8 +6438,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "All three needed — they complement each other.",
+                reasoning: "All three needed — they complement each other.",
                 marks: 1,
                 markCode: "A",
               },
@@ -6462,20 +6496,17 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Rehabilitation aims to change offender behaviour.",
+                reasoning: "Rehabilitation aims to change offender behaviour.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "It contrasts with pure punishment.",
+                reasoning: "It contrasts with pure punishment.",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "Reforming offenders to prevent reoffending.",
+            finalAnswer: "Reforming offenders to prevent reoffending.",
           },
         },
         {
@@ -6565,8 +6596,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Informal control fails for serious crimes.",
+                reasoning: "Informal control fails for serious crimes.",
                 marks: 1,
                 markCode: "M",
               },
@@ -6674,14 +6704,12 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Social order = predictable, stable social life.",
+                reasoning: "Social order = predictable, stable social life.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Maintained through norms and social control.",
+                reasoning: "Maintained through norms and social control.",
                 marks: 1,
                 markCode: "A",
               },
@@ -6744,8 +6772,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Supporters argue it deters serious crime.",
+                reasoning: "Supporters argue it deters serious crime.",
                 marks: 1,
                 markCode: "M",
               },
@@ -6756,8 +6783,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Risk of executing innocent people — irreversible.",
+                reasoning: "Risk of executing innocent people — irreversible.",
                 marks: 1,
                 markCode: "A",
               },
@@ -6821,14 +6847,12 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Social order = stable, predictable social life.",
+                reasoning: "Social order = stable, predictable social life.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Maintained by norms and social control.",
+                reasoning: "Maintained by norms and social control.",
                 marks: 1,
                 markCode: "A",
               },
@@ -6853,8 +6877,7 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Media amplifies fears about deviant groups.",
+                reasoning: "Media amplifies fears about deviant groups.",
                 marks: 1,
                 markCode: "M",
               },
@@ -6897,8 +6920,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Stratified sample across different groups.",
+                reasoning: "Stratified sample across different groups.",
                 marks: 1,
                 markCode: "M",
               },
@@ -6968,14 +6990,12 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Conformity = matching expected behaviour.",
+                reasoning: "Conformity = matching expected behaviour.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Maintained by social control mechanisms.",
+                reasoning: "Maintained by social control mechanisms.",
                 marks: 1,
                 markCode: "A",
               },
@@ -7006,8 +7026,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "But crime rates suggest control may be necessary.",
+                reasoning: "But crime rates suggest control may be necessary.",
                 marks: 1,
                 markCode: "M",
               },
@@ -7082,14 +7101,12 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "This undermines analysis of control mechanisms.",
+                reasoning: "This undermines analysis of control mechanisms.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Researchers must maintain critical distance.",
+                reasoning: "Researchers must maintain critical distance.",
                 marks: 1,
                 markCode: "A",
               },
@@ -7132,8 +7149,7 @@ export const lesson32: Lesson = {
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Weakness: victims may not want to meet offenders.",
+                reasoning: "Weakness: victims may not want to meet offenders.",
                 marks: 1,
                 markCode: "A",
               },
@@ -7191,14 +7207,12 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Conformity = matching expected behaviour.",
+                reasoning: "Conformity = matching expected behaviour.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Maintained through social control.",
+                reasoning: "Maintained through social control.",
                 marks: 1,
                 markCode: "A",
               },
@@ -7223,14 +7237,12 @@ export const lesson32: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Media amplifies fears about deviant groups.",
+                reasoning: "Media amplifies fears about deviant groups.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Public demands action → stricter laws.",
+                reasoning: "Public demands action → stricter laws.",
                 marks: 1,
                 markCode: "M",
               },
@@ -7267,20 +7279,17 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "It helps police investigate and monitor offenders.",
+                reasoning: "It helps police investigate and monitor offenders.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "But threatens privacy and civil liberties.",
+                reasoning: "But threatens privacy and civil liberties.",
                 marks: 1,
                 markCode: "A",
               },
               {
-                reasoning:
-                  "Balance needed between security and freedom.",
+                reasoning: "Balance needed between security and freedom.",
                 marks: 1,
                 markCode: "A",
               },
@@ -7344,8 +7353,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Can be general (all) or specific (offender).",
+                reasoning: "Can be general (all) or specific (offender).",
                 marks: 1,
                 markCode: "A",
               },
@@ -7382,8 +7390,7 @@ export const lesson32: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Formal control adapts to new technologies.",
+                reasoning: "Formal control adapts to new technologies.",
                 marks: 1,
                 markCode: "A",
               },

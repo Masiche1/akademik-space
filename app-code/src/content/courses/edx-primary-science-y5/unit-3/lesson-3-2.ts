@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forcesFigure } from "../figures.ts";
 
 export const lesson312: Lesson = {
   id: "edps5-u3-lesson-3-2",
@@ -22,10 +23,12 @@ export const lesson312: Lesson = {
           {
             heading: "Forces",
             body: "**Gravity** pulls towards Earth. **Friction** opposes sliding — rougher = more. **Air resistance** slows objects through air; streamlined shapes reduce it. **Magnetic force** attracts/repels.",
+            figure: forcesFigure({ forces: [{"name":"weight","direction":"down"},{"name":"friction","direction":"left"},{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Forces" }),
           },
           {
             heading: "Balanced/unbalanced",
             body: "**Balanced forces** = no movement (equal opposite). **Unbalanced** = acceleration in force direction. Net force determines acceleration.",
+            figure: forcesFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Balanced/unbalanced" }),
           },
         ],
         keyFormulas: [
@@ -37,6 +40,7 @@ export const lesson312: Lesson = {
           problem: "Why do parachutes slow descent?",
           solution:
             "Large surface area creates air resistance opposing gravity.",
+          figure: forcesFigure({ forces: [{"name":"weight","direction":"down"},{"name":"friction","direction":"left"}], objectLabel: "object", caption: "Why do parachutes slow descent?" }),
         },
       },
       questions: [
@@ -180,10 +184,12 @@ export const lesson312: Lesson = {
           {
             heading: "Levers",
             body: "**Lever** = rigid bar + **fulcrum** (pivot). **Load** = weight moved; **effort** = force applied. Class 1: fulcrum between load+effort (seesaw). Class 2: load between fulcrum+effort (wheelbarrow). Class 3: effort between fulcrum+load (tweezers).",
+            figure: forcesFigure({ forces: [{"name":"weight","direction":"down"}], objectLabel: "object", caption: "Levers" }),
           },
           {
             heading: "Pulleys",
             body: "**Pulley** = wheel with rope — changes force direction. **Fixed pulley** changes direction; **movable pulley** halves force needed; **block and tackle** combines multiple pulleys for big loads.",
+            figure: forcesFigure({ forces: [{"name":"pull","direction":"left"}], objectLabel: "object", caption: "Pulleys" }),
           },
         ],
         keyFormulas: [
@@ -195,6 +201,7 @@ export const lesson312: Lesson = {
           problem: "Is a wheelbarrow a class 1 or 2 lever?",
           solution:
             "Class 2 — load between fulcrum (wheel) and effort (handles).",
+          figure: acctTable(["Key point"], [["Class 2 — load between fulcrum (wheel) and effort (handles)."]], { caption: "Is a wheelbarrow a class 1 or 2 lever?" }),
         },
       },
       questions: [
@@ -320,6 +327,43 @@ export const lesson312: Lesson = {
             finalAnswer:
               "Multiple pulleys share the load across several ropes, reducing force needed to lift heavy objects",
             commonErrors: ["No sharing link."],
+          },
+        },
+        {
+          id: "edps5-u3-sm-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Forces and Simple Machines — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

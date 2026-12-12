@@ -43,6 +43,25 @@ export const lesson132: Lesson = {
           {
             heading: "The expansion",
             body: "$(a+b)^n = \\sum_{r=0}^{n} \\binom{n}{r} a^{n-r} b^r$. For $(1+x)^n$: $(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\cdots$ — valid for $|x|<1$ when n is not a positive integer.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Pascal's triangle (rows $n=0$ to $5$)",
+                  columns: ["$n$", "coefficients of $(a+b)^n$"],
+                  rows: [
+                    ["0", "1"],
+                    ["1", "1 \\quad 1"],
+                    ["2", "1 \\quad 2 \\quad 1"],
+                    ["3", "1 \\quad 3 \\quad 3 \\quad 1"],
+                    ["4", "1 \\quad 4 \\quad 6 \\quad 4 \\quad 1"],
+                    ["5", "1 \\quad 5 \\quad 10 \\quad 10 \\quad 5 \\quad 1"],
+                  ],
+                },
+              ],
+              caption:
+                "Row $n$ of Pascal's triangle gives the coefficients $\\binom{n}{r}$.",
+            },
           },
           {
             heading: "General term",
@@ -67,6 +86,25 @@ export const lesson132: Lesson = {
           problem: "Find the coefficient of $x^3$ in $(2 + x)^6$.",
           solution:
             "$T_{r+1} = \\binom{6}{r} 2^{6-r} x^r$. For $x^3$: $r=3$. Coefficient $= \\binom{6}{3} 2^3 = 20 \\times 8 = 160$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Coefficients of $(2+x)^6$ by power of $x$",
+                columns: ["power $r$", "term $\\binom{6}{r}2^{6-r}$"],
+                rows: [
+                  ["0", "$64$"],
+                  ["1", "$192$"],
+                  ["2", "$240$"],
+                  ["3", "$160$"],
+                  ["4", "$60$"],
+                  ["5", "$12$"],
+                  ["6", "$1$"],
+                ],
+              },
+            ],
+            caption: "The $x^3$ coefficient is $160$ (row $r=3$).",
+          },
         },
       },
       questions: [
@@ -286,7 +324,8 @@ export const lesson132: Lesson = {
               {
                 kind: "technique",
                 name: "Coefficient",
-                statement: "Coefficient of $x^r$ is $\\binom{n}{r}$ for $(1+x)^n$.",
+                statement:
+                  "Coefficient of $x^r$ is $\\binom{n}{r}$ for $(1+x)^n$.",
               },
             ],
             steps: [
@@ -316,7 +355,8 @@ export const lesson132: Lesson = {
               {
                 kind: "technique",
                 name: "Coefficient",
-                statement: "Match power of $x$; coefficient is $\\binom{n}{r}$.",
+                statement:
+                  "Match power of $x$; coefficient is $\\binom{n}{r}$.",
               },
             ],
             steps: [
@@ -360,7 +400,9 @@ export const lesson132: Lesson = {
               },
             ],
             finalAnswer: "$3$",
-            commonErrors: ["Answering the whole coefficient with powers of 1 confused."],
+            commonErrors: [
+              "Answering the whole coefficient with powers of 1 confused.",
+            ],
           },
         },
         {
@@ -380,7 +422,8 @@ export const lesson132: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$r = 3$: $\\binom{4}{3}(2x)^3 = 4 \\times 8x^3 = 32x^3$.",
+                reasoning:
+                  "$r = 3$: $\\binom{4}{3}(2x)^3 = 4 \\times 8x^3 = 32x^3$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -419,8 +462,7 @@ export const lesson132: Lesson = {
               {
                 kind: "technique",
                 name: "Coefficient",
-                statement:
-                  "$T_{r+1} = \\binom{n}{r}a^{n-r}b^r$ with $r = 2$.",
+                statement: "$T_{r+1} = \\binom{n}{r}a^{n-r}b^r$ with $r = 2$.",
               },
             ],
             steps: [
@@ -544,7 +586,11 @@ export const lesson132: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Terms: $r = 0, 1, \\ldots, n$ — total $n + 1$.", marks: 1, markCode: "M" },
+              {
+                reasoning: "Terms: $r = 0, 1, \\ldots, n$ — total $n + 1$.",
+                marks: 1,
+                markCode: "M",
+              },
             ],
             finalAnswer: "**(a)** $n + 1$",
             commonErrors: ["Answering $n$ — forgetting the $r=0$ term."],
@@ -569,7 +615,8 @@ export const lesson132: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\binom{4}{3} \\times 2^1 \\times 3^3 = 4 \\times 2 \\times 27$.",
+                reasoning:
+                  "$\\binom{4}{3} \\times 2^1 \\times 3^3 = 4 \\times 2 \\times 27$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -613,12 +660,14 @@ export const lesson132: Lesson = {
               {
                 kind: "technique",
                 name: "Constant term",
-                statement: "Exponent of $x$: $2(9-r) - r = 18 - 3r = 0 \\Rightarrow r = 6$.",
+                statement:
+                  "Exponent of $x$: $2(9-r) - r = 18 - 3r = 0 \\Rightarrow r = 6$.",
               },
             ],
             steps: [
               {
-                reasoning: "$r = 6$: coefficient $\\binom{9}{6} = \\binom{9}{3} = 84$.",
+                reasoning:
+                  "$r = 6$: coefficient $\\binom{9}{6} = \\binom{9}{3} = 84$.",
                 working: "84",
                 marks: 1,
                 markCode: "M",
@@ -691,7 +740,8 @@ export const lesson132: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Exponent: $(6-r) - r = 6 - 2r = 0 \\Rightarrow r = 3$.",
+                reasoning:
+                  "Exponent: $(6-r) - r = 6 - 2r = 0 \\Rightarrow r = 3$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -750,7 +800,8 @@ export const lesson132: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$\\binom{5}{3}(1)^2(-2x)^3 = 10 \\times (-8)x^3 = -80x^3$.",
+                reasoning:
+                  "$\\binom{5}{3}(1)^2(-2x)^3 = 10 \\times (-8)x^3 = -80x^3$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -803,8 +854,62 @@ export const lesson132: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "(a) general term (b) $-80$ (c) $1215$ (d) $|x|<1$",
+            finalAnswer: "(a) general term (b) $-80$ (c) $1215$ (d) $|x|<1$",
+          },
+        },
+        {
+          id: "cial-m-u3-bn-q17",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the coefficients of the expansion of $(1 + 2x)^4$ in ascending powers of $x$. Use the table to write down the coefficient of $x^2$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Coefficients of $(1+2x)^4$",
+                columns: ["power of $x$", "coefficient"],
+                rows: [
+                  ["$x^0$", "$1$"],
+                  ["$x^1$", "$8$"],
+                  ["$x^2$", "$24$"],
+                  ["$x^3$", "$32$"],
+                  ["$x^4$", "$16$"],
+                ],
+              },
+            ],
+            caption: "Expansion: $(1+2x)^4 = 1 + 8x + 24x^2 + 32x^3 + 16x^4$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "coefficient", answer: 24 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "law",
+                name: "Binomial expansion",
+                statement:
+                  "Coefficient of $x^2$ is $\\binom{4}{2}2^2 = 6 \\times 4 = 24$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Read the $x^2$ row from the table.",
+                working: "24",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Check: $\\binom42 \\cdot 2^2 = 24$.",
+                working: "6 \\times 4 = 24",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$24$",
+            commonErrors: [
+              "Reading the $x^3$ row ($32$) — match the power carefully.",
+            ],
           },
         },
       ],
@@ -823,6 +928,23 @@ export const lesson132: Lesson = {
           {
             heading: "Method of differences",
             body: "If $u_r = f(r+1) - f(r)$, then $\\sum_{r=1}^{n} u_r = f(n+1) - f(1)$ — telescoping. Write the summand as a difference of consecutive terms.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title:
+                    "Telescoping sum of $\\frac{1}{r(r+1)}=\\frac1r-\\frac1{r+1}$",
+                  columns: ["$r$", "$u_r$", "partial sum $S_r$"],
+                  rows: [
+                    ["1", "$\\frac12$", "$\\frac12$"],
+                    ["2", "$\\frac16$", "$\\frac23$"],
+                    ["3", "$\\frac1{12}$", "$\\frac34$"],
+                    ["4", "$\\frac1{20}$", "$\\frac45$"],
+                  ],
+                },
+              ],
+              caption: "Intermediate terms cancel: $S_r=\\frac{r}{r+1}$.",
+            },
           },
           {
             heading: "Recurrence relations",
@@ -839,6 +961,22 @@ export const lesson132: Lesson = {
           problem: "Find $\\sum_{r=1}^{n} \\frac{1}{r(r+1)}$.",
           solution:
             "$\\frac{1}{r(r+1)} = \\frac{1}{r} - \\frac{1}{r+1}$. Sum telescopes: $1 - \\frac{1}{n+1} = \\frac{n}{n+1}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Telescoping sum of $\\frac{1}{r(r+1)}$",
+                columns: ["$r$", "$u_r$", "partial sum $S_r$"],
+                rows: [
+                  ["1", "$\\frac12$", "$\\frac12$"],
+                  ["2", "$\\frac16$", "$\\frac23$"],
+                  ["3", "$\\frac1{12}$", "$\\frac34$"],
+                  ["4", "$\\frac1{20}$", "$\\frac45$"],
+                ],
+              },
+            ],
+            caption: "$S_n=\\frac{n}{n+1}$ — only the ends survive.",
+          },
         },
       },
       questions: [
@@ -1125,7 +1263,8 @@ export const lesson132: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\frac{1}{r(r+1)} = \\frac{1}{r} - \\frac{1}{r+1}$.",
+                reasoning:
+                  "$\\frac{1}{r(r+1)} = \\frac{1}{r} - \\frac{1}{r+1}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1164,7 +1303,8 @@ export const lesson132: Lesson = {
               {
                 kind: "technique",
                 name: "Sigma",
-                statement: "$\\sum(2r-1) = 2\\sum r - \\sum 1 = n(n+1) - n = n^2$.",
+                statement:
+                  "$\\sum(2r-1) = 2\\sum r - \\sum 1 = n(n+1) - n = n^2$.",
               },
             ],
             steps: [
@@ -1238,17 +1378,20 @@ export const lesson132: Lesson = {
             ],
             steps: [
               {
-                reasoning: "$\\frac{3}{r(r+3)} = \\frac{1}{r} - \\frac{1}{r+3}$.",
+                reasoning:
+                  "$\\frac{3}{r(r+3)} = \\frac{1}{r} - \\frac{1}{r+3}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Telescopes leaving $1 + \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{n+1} - \\frac{1}{n+2} - \\frac{1}{n+3}$.",
+                reasoning:
+                  "Telescopes leaving $1 + \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{n+1} - \\frac{1}{n+2} - \\frac{1}{n+3}$.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "$= \\frac{11}{6} - \\frac{1}{n+1} - \\frac{1}{n+2} - \\frac{1}{n+3}$.",
+                reasoning:
+                  "$= \\frac{11}{6} - \\frac{1}{n+1} - \\frac{1}{n+2} - \\frac{1}{n+3}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1439,7 +1582,8 @@ export const lesson132: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "$\\frac{1}{r} - \\frac{1}{r+1}$ telescopes to $\\frac{n}{n+1}$.",
+                reasoning:
+                  "$\\frac{1}{r} - \\frac{1}{r+1}$ telescopes to $\\frac{n}{n+1}$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1466,7 +1610,8 @@ export const lesson132: Lesson = {
             },
             {
               label: "b",
-              prompt: "Write $\\frac{1}{r(r+2)}$ as a difference of two fractions.",
+              prompt:
+                "Write $\\frac{1}{r(r+2)}$ as a difference of two fractions.",
               marks: 2,
             },
             {
@@ -1486,7 +1631,8 @@ export const lesson132: Lesson = {
               {
                 kind: "technique",
                 name: "Series",
-                statement: "Evaluate + partial fractions + telescoping + recurrence.",
+                statement:
+                  "Evaluate + partial fractions + telescoping + recurrence.",
               },
             ],
             steps: [
@@ -1504,7 +1650,8 @@ export const lesson132: Lesson = {
               },
               {
                 part: "b",
-                reasoning: "$\\frac{1}{r(r+2)} = \\frac{1}{2}\\left(\\frac{1}{r} - \\frac{1}{r+2}\\right)$.",
+                reasoning:
+                  "$\\frac{1}{r(r+2)} = \\frac{1}{2}\\left(\\frac{1}{r} - \\frac{1}{r+2}\\right)$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1516,7 +1663,8 @@ export const lesson132: Lesson = {
               },
               {
                 part: "c",
-                reasoning: "Telescopes to $\\frac{3}{4} - \\frac{1}{2}\\left(\\frac{1}{n+1} + \\frac{1}{n+2}\\right)$.",
+                reasoning:
+                  "Telescopes to $\\frac{3}{4} - \\frac{1}{2}\\left(\\frac{1}{n+1} + \\frac{1}{n+2}\\right)$.",
                 marks: 1,
                 markCode: "M",
               },
@@ -1553,6 +1701,65 @@ export const lesson132: Lesson = {
             ],
             finalAnswer:
               "(a) $30$ (b) partial fractions (c) telescoped sum (d) recurrence defined",
+          },
+        },
+        {
+          id: "cial-m-u3-md-q17",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The table shows the first four partial sums $S_n$ of a series. The partial sums follow the pattern $S_n = \\frac{n}{n+1}$. Find $S_{10}$.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Partial sums",
+                columns: ["$n$", "$S_n$"],
+                rows: [
+                  ["1", "$\\frac12$"],
+                  ["2", "$\\frac23$"],
+                  ["3", "$\\frac34$"],
+                  ["4", "$\\frac45$"],
+                ],
+              },
+            ],
+            caption: "Each $S_n$ approaches $1$ as $n$ grows.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "S_10", answer: 0.9091, tolerance: 0.001 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "technique",
+                name: "Pattern from partial sums",
+                statement: "Substitute $n=10$ into $S_n=\\frac{n}{n+1}$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "The table confirms $S_n=\\frac{n}{n+1}$.",
+                working: "S_n = \\frac{n}{n+1}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$S_{10} = \\frac{10}{11}$.",
+                working: "S_{10} = \\frac{10}{11}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$S_{10} \\approx 0.909$.",
+                working: "0.909",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$S_{10} = \\frac{10}{11} \\approx 0.909$",
+            commonErrors: [
+              "Using $S_n=\\frac{n-1}{n}$ — check against the table.",
+            ],
           },
         },
       ],

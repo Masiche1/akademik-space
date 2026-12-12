@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  ibChemHlBarFigure,
+  ibChemHlOrbitalFigure,
+  ibChemHlSubshellEnergyFigure,
+} from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "chemhl-u1-lesson-1-1",
@@ -48,14 +54,38 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "Photoelectron spectroscopy",
+            figure: ibChemHlBarFigure({
+              bars: [
+                { label: "1s", value: 2, note: "2e⁻" },
+                { label: "2s", value: 2, note: "2e⁻" },
+                { label: "2p", value: 6, note: "6e⁻" },
+                { label: "3s", value: 2, note: "2e⁻" },
+              ],
+              yLabel: "relative intensity",
+              xLabel: "binding energy (increasing →)",
+              caption:
+                "A PES spectrum: one peak per subshell — position gives the ionization energy, height is proportional to the number of electrons.",
+            }),
             body: "In photoelectron spectroscopy (PES), a beam of photons of known energy strikes a sample and ejects electrons. The kinetic energy of each ejected electron is measured: $KE = hf - IE$, where $IE$ is the ionization energy of the orbital the electron came from. Electrons in different orbitals give peaks at different kinetic energies — lower kinetic energy means a more tightly held, lower-energy electron. The relative peak heights show the relative numbers of electrons in each subshell, so a PES spectrum can reveal the full electron configuration, including cases where simple aufbau order fails.",
           },
           {
             heading: "The fourth quantum number",
+            figure: ibChemHlOrbitalFigure({
+              rows: [
+                { label: "2s", boxes: ["↑↓"] },
+                { label: "2p", boxes: ["↑", "↑", "↑"] },
+              ],
+              caption:
+                "Nitrogen $2p^3$: the three degenerate $2p$ orbitals each hold one electron with parallel spins before any pairing (Hund's rule).",
+            }),
             body: "The spin quantum number $m_s$ is $+\\frac{1}{2}$ or $-\\frac{1}{2}$. The Pauli exclusion principle states that no two electrons in an atom can have the same four quantum numbers, so an orbital holds at most two electrons with opposite spins. Hund's rule states that when filling degenerate orbitals (e.g. the three $p$ orbitals), electrons occupy them singly with parallel spins before pairing, because electrons in separate orbitals repel each other less.",
           },
           {
             heading: "Orbital energy and filling order",
+            figure: ibChemHlSubshellEnergyFigure({
+              caption:
+                "Within a shell, penetration makes $s < p < d < f$ in energy; across shells the aufbau order interleaves $4s$ below $3d$.",
+            }),
             body: "Within a shell, $s$ orbitals penetrate closer to the nucleus than $p$ orbitals, which penetrate closer than $d$ orbitals, so for the same principal quantum number $s < p < d$ in energy. This explains why the $4s$ orbital fills before $3d$ (it penetrates more effectively) yet the $3d$ electrons are removed first on ionization — once $3d$ starts filling it drops below $4s$ in energy.",
           },
         ],
@@ -79,6 +109,20 @@ export const lesson11: Lesson = {
         workedExample: {
           problem:
             "In a PES experiment on calcium, photons of energy $8.0 \\times 10^{-19}$ J eject electrons with maximum kinetic energy $2.4 \\times 10^{-19}$ J from the highest occupied orbital. Calculate the ionization energy of that orbital in kJ mol$^{-1}$.",
+          figure: ibChemHlBarFigure({
+            bars: [
+              { label: "1s", value: 2, note: "2e⁻" },
+              { label: "2s", value: 2, note: "2e⁻" },
+              { label: "2p", value: 6, note: "6e⁻" },
+              { label: "3s", value: 2, note: "2e⁻" },
+              { label: "3p", value: 6, note: "6e⁻" },
+              { label: "4s", value: 2, note: "2e⁻" },
+            ],
+            yLabel: "relative intensity",
+            xLabel: "binding energy (increasing →)",
+            caption:
+              "Calcium PES: the rightmost (least bound) peak is the $4s$ subshell — its electrons have the smallest ionization energy and the largest kinetic energy.",
+          }),
           solution:
             "$IE = hf - KE = 8.0 \\times 10^{-19} - 2.4 \\times 10^{-19} = 5.6 \\times 10^{-19}$ J per electron. Per mole: $5.6 \\times 10^{-19} \\times 6.022 \\times 10^{23} = 337$ kJ mol$^{-1}$.",
         },
@@ -527,8 +571,7 @@ export const lesson11: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Convert to a molar quantity and change J to kJ.",
+                reasoning: "Convert to a molar quantity and change J to kJ.",
                 working:
                   "5.0 \\times 10^{-19} \\times 6.022 \\times 10^{23} \\div 1000",
                 marks: 1,
@@ -576,16 +619,14 @@ export const lesson11: Lesson = {
             ],
             steps: [
               {
-                reasoning:
-                  "Find the energy needed to remove each electron.",
+                reasoning: "Find the energy needed to remove each electron.",
                 working:
                   "1.5 \\times 10^{-18} - 3.0 \\times 10^{-19} = 1.2 \\times 10^{-18} \\text{ J}",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning:
-                  "Scale to one mole and convert to kJ.",
+                reasoning: "Scale to one mole and convert to kJ.",
                 working:
                   "1.2 \\times 10^{-18} \\times 6.022 \\times 10^{23} \\div 1000",
                 marks: 1,
@@ -670,7 +711,8 @@ export const lesson11: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer: "Peak A: $241$ kJ mol$^{-1}$; Peak B: $120$ kJ mol$^{-1}$.",
+            finalAnswer:
+              "Peak A: $241$ kJ mol$^{-1}$; Peak B: $120$ kJ mol$^{-1}$.",
             commonErrors: [
               "Assigning the higher kinetic energy peak the higher ionization energy — the relationship is inverse.",
             ],
@@ -722,9 +764,7 @@ export const lesson11: Lesson = {
           stem: "An element has the ground-state electron configuration $[Kr]\\,4d^5 5s^1$. Calculate the total number of electrons in one atom of this element.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Total electrons", answer: 42 },
-            ],
+            parts: [{ label: "Total electrons", answer: 42 }],
           },
           markscheme: {
             principles: [
@@ -971,17 +1011,14 @@ export const lesson11: Lesson = {
               },
               {
                 part: "c",
-                reasoning:
-                  "The ionization energy is $331$ kJ mol$^{-1}$.",
+                reasoning: "The ionization energy is $331$ kJ mol$^{-1}$.",
                 marks: 1,
                 markCode: "B",
               },
             ],
             finalAnswer:
               "(a) $KE = hf - IE$. (b) Outermost electrons have the smallest $IE$, hence the largest $KE$. (c) $331$ kJ mol$^{-1}$.",
-            commonErrors: [
-              "Reversing the KE–IE relationship in part (b).",
-            ],
+            commonErrors: ["Reversing the KE–IE relationship in part (b)."],
           },
         },
         {
@@ -1056,14 +1093,43 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "Building configurations",
+            figure: ibChemHlSubshellEnergyFigure({
+              caption:
+                "Aufbau order follows increasing subshell energy; Cr and Cu are exceptions where a half-filled or filled $3d$ subshell is stabilised.",
+            }),
             body: "The aufbau principle fills orbitals in order of increasing energy: $1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p$. Degenerate orbitals fill according to Hund's rule. Exceptions occur where a half-filled or completely filled subshell is energetically favoured: chromium is $[Ar]\\,4s^1 3d^5$ (not $4s^2 3d^4$) and copper is $[Ar]\\,4s^1 3d^{10}$ (not $4s^2 3d^9$), because the extra stability of half-filled and filled $d$ subshells outweighs the cost of promoting an electron.",
           },
           {
             heading: "Reading PES spectra",
+            figure: ibChemHlBarFigure({
+              bars: [
+                { label: "1s", value: 2, note: "2" },
+                { label: "2s", value: 2, note: "2" },
+                { label: "2p", value: 6, note: "6" },
+                { label: "3s", value: 2, note: "2" },
+                { label: "3p", value: 1, note: "1" },
+              ],
+              yLabel: "number of electrons",
+              xLabel: "binding energy (increasing →)",
+              caption:
+                "Peak heights give the subshell occupancies directly: $2:2:6:2:1$ → $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^1$ (aluminium).",
+            }),
             body: "A PES spectrum plots electron count (peak height) against ionization energy (or binding energy). Each subshell gives one peak whose position is its ionization energy and whose height is proportional to the number of electrons in that subshell. Comparing peak heights lets you count electrons per subshell — for example, an element with peaks in the ratio $2:2:6:2:1$ across successive energies reveals its configuration directly. PES data sometimes reveals that the 'expected' configuration is wrong, as in cases where inner-shell repulsion shifts subshell energies.",
           },
           {
             heading: "Successive ionization and stability",
+            figure: ibChemHlBarFigure({
+              bars: [
+                { label: "IE₁", value: 738, note: "738" },
+                { label: "IE₂", value: 1451, note: "1451" },
+                { label: "IE₃", value: 7733, note: "7733" },
+                { label: "IE₄", value: 10540, note: "10540" },
+              ],
+              yLabel: "IE / kJ mol⁻¹",
+              xLabel: "successive ionization",
+              caption:
+                "Magnesium: the large jump after IE₂ shows only two electrons ($3s^2$) occupy the outermost shell — the third electron comes from the $n = 2$ shell.",
+            }),
             body: "Removing electrons one at a time requires increasing energy. A large jump in successive ionization energies signals that a new, more tightly bound shell has been reached. For transition metals the jump appears only after the $4s$ electrons and the $3d$ electrons are removed, consistent with $4s$ being the outermost subshell in the neutral atom but $3d$ being more tightly bound in the ion.",
           },
         ],
@@ -1087,6 +1153,20 @@ export const lesson11: Lesson = {
         workedExample: {
           problem:
             "The first six successive ionization energies of an element (kJ mol$^{-1}$) are $590, 1140, 4900, 6500, 8100, 9700$. Deduce the electron configuration of the neutral atom.",
+          figure: ibChemHlBarFigure({
+            bars: [
+              { label: "IE₁", value: 590, note: "590" },
+              { label: "IE₂", value: 1140, note: "1140" },
+              { label: "IE₃", value: 4900, note: "4900" },
+              { label: "IE₄", value: 6500, note: "6500" },
+              { label: "IE₅", value: 8100, note: "8100" },
+              { label: "IE₆", value: 9700, note: "9700" },
+            ],
+            yLabel: "IE / kJ mol⁻¹",
+            xLabel: "successive ionization",
+            caption:
+              "The jump after IE₂ marks the boundary of the outermost shell — only two electrons were removed from it.",
+          }),
           solution:
             "The jump after the second ionization (from $1140$ to $4900$) shows only two electrons occupy the outermost shell. Two electrons in the outer shell with a jump to a closed inner shell indicates $ns^2$ — e.g. magnesium $[Ne]\\,3s^2$.",
         },
@@ -1470,9 +1550,7 @@ export const lesson11: Lesson = {
           stem: "The first three successive ionization energies of an element are $590$, $1145$ and $7480$ kJ mol$^{-1}$. How many electrons are removed before the large jump occurs?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Electrons removed", answer: 2 },
-            ],
+            parts: [{ label: "Electrons removed", answer: 2 }],
           },
           markscheme: {
             principles: [
@@ -1516,9 +1594,7 @@ export const lesson11: Lesson = {
           stem: "A PES spectrum shows five peaks with relative heights in the ratio $2 : 2 : 6 : 2 : 1$ at increasing binding energies. Calculate the total number of electrons in one atom of this element.",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Total electrons", answer: 13 },
-            ],
+            parts: [{ label: "Total electrons", answer: 13 }],
           },
           markscheme: {
             principles: [
@@ -1568,9 +1644,7 @@ export const lesson11: Lesson = {
           stem: "The successive ionization energies of magnesium are $738$, $1451$ and $7733$ kJ mol$^{-1}$. How many electrons occupy magnesium's outermost shell?",
           response: {
             type: "numeric",
-            parts: [
-              { label: "Outer-shell electrons", answer: 2 },
-            ],
+            parts: [{ label: "Outer-shell electrons", answer: 2 }],
           },
           markscheme: {
             principles: [
@@ -1650,8 +1724,7 @@ export const lesson11: Lesson = {
                 markCode: "A",
               },
             ],
-            finalAnswer:
-              "$1$ outer-shell electron; Group $1$.",
+            finalAnswer: "$1$ outer-shell electron; Group $1$.",
             commonErrors: [
               "Reading the jump as occurring later — the big gap is between IE1 and IE2.",
             ],
@@ -1887,8 +1960,7 @@ export const lesson11: Lesson = {
               },
               {
                 part: "a",
-                reasoning:
-                  "This is magnesium, $[Ne]\\,3s^2$.",
+                reasoning: "This is magnesium, $[Ne]\\,3s^2$.",
                 marks: 1,
                 markCode: "A",
               },
@@ -1908,8 +1980,7 @@ export const lesson11: Lesson = {
               },
               {
                 part: "c",
-                reasoning:
-                  "The element is magnesium, a Group 2 metal.",
+                reasoning: "The element is magnesium, a Group 2 metal.",
                 marks: 1,
                 markCode: "M",
               },
@@ -2000,6 +2071,98 @@ export const lesson11: Lesson = {
               "Na$^+$ is already [Ne], so Na's second IE removes an $n=2$ electron; Mg$^+$ still has a $3s$ electron, so Mg's second IE is much smaller.",
             commonErrors: [
               "Assuming higher nuclear charge always means a bigger second IE — shell occupancy matters more.",
+            ],
+          },
+        },
+        {
+          id: "chemhl-u1-aufbau-q17",
+          difficulty: "core",
+          paper: "2",
+          totalMarks: 4,
+          stem: "The table shows the first six successive ionization energies of element X. Study the figure, then answer the questions below. (All values in kJ mol$^{-1}$)",
+          figure: acctTable(
+            ["Ionization", "Energy / kJ mol⁻¹"],
+            [
+              ["1st", "578"],
+              ["2nd", "1817"],
+              ["3rd", "2745"],
+              ["4th", "11580"],
+              ["5th", "14850"],
+              ["6th", "18300"],
+            ],
+            {
+              caption:
+                "Successive ionization energies of element X: the large jump between the 3rd and 4th values signals entry into a completed inner shell.",
+            },
+          ),
+          response: {
+            type: "numeric",
+            parts: [
+              {
+                label: "(a) $n$ in the jump between IE$_n$ and IE$_{n+1}$",
+                answer: 3,
+              },
+              {
+                label: "(b) Number of electrons in the outermost shell",
+                answer: 3,
+              },
+              {
+                label: "(c) Group number of X",
+                answer: 13,
+              },
+              {
+                label: "(d) Number of electrons in the $n = 2$ shell of X",
+                answer: 8,
+              },
+            ],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Successive ionization energy",
+                statement:
+                  "Each successive IE removes the next electron; a large jump occurs when the next electron must come from a completed inner shell.",
+              },
+              {
+                kind: "principle",
+                name: "Noble-gas core",
+                statement:
+                  "Once the outer shell is emptied, further ionization breaks into a stable noble-gas configuration — a much larger energy is required.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "(a) The largest jump is between the 3rd and 4th ionizations, so $n = 3$.",
+                working: "IE_4 - IE_3 = 11580 - 2745 = 8835",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "(b) Three electrons are removed before the jump, so the outermost shell holds 3 electrons.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(c) Three outer-shell electrons → group 13.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning:
+                  "(d) With 3 valence electrons and the jump after the 3rd IE, the n = 2 shell is complete: 8 electrons.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "(a) $3$ (b) $3$ (c) $13$ (d) $8$ — element X is aluminium, $1s^2 2s^2 2p^6 3s^2 3p^1$.",
+            commonErrors: [
+              "Reading the jump position off by one — the jump follows IE$_3$, not IE$_4$.",
+              "Forgetting that a complete $n=2$ shell holds 8 electrons, not 6.",
             ],
           },
         },

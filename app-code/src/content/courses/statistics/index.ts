@@ -9,6 +9,7 @@ export const statistics: Course = {
   shortTitle: "Statistics",
   grade: "Grade 12",
   framework: "Common Core State Standards for Mathematics — Statistics",
-  description: "Summarize and interpret data, make inferences from samples, apply probability rules, and use probability for decision-making.",
+  description:
+    "Summarize and interpret data, make inferences from samples, apply probability rules, and use probability for decision-making.",
   units: [unit1, unit2, unit3],
 };

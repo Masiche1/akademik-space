@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  enzymeFigure,
+  graphFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson11: Lesson = {
   id: "bio9-u1-lesson-1-1",
@@ -53,10 +59,33 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "Four classes of biomolecules",
+            figure: acctTable(
+              ["Class", "Monomer", "Example", "Main role"],
+              [
+                ["Carbohydrate", "Monosaccharide", "Glucose, starch", "Energy store, cell-wall support"],
+                ["Lipid", "Fatty acids + glycerol", "Triglyceride, phospholipid", "Energy store, membranes"],
+                ["Protein", "Amino acid", "Enzyme, haemoglobin", "Catalysis, transport, structure"],
+                ["Nucleic acid", "Nucleotide", "DNA, RNA", "Store and transmit genetic information"],
+              ],
+              { caption: "The four classes of biomolecules" },
+            ),
             body: "Living things are built from four main classes of organic molecules. Three of them are polymers made of repeating monomers.\n\n- **Carbohydrates** contain C, H and O. The monomer is a monosaccharide such as glucose. Starch and glycogen store energy; cellulose gives plant cell walls strength.\n- **Lipids** (fats, oils, phospholipids, steroids) contain C, H and O with very little oxygen. They are not true polymers. A triglyceride is one glycerol joined to three fatty acids. Lipids store energy and form cell membranes.\n- **Proteins** are polymers of **amino acids** joined by peptide bonds. They act as enzymes, transport molecules, hormones and structural fibers.\n- **Nucleic acids** (DNA and RNA) are polymers of **nucleotides**. They store and transmit genetic information.",
           },
           {
             heading: "Structure determines function",
+            figure: processFigure(
+              [
+                { title: "Monomers", subtitle: "Amino acids / monosaccharides", icon: "atom" },
+                { title: "Dehydration synthesis", subtitle: "Bond forms, $-$H$_2$O released", icon: "droplets" },
+                { title: "Polymer", subtitle: "Protein / carbohydrate chain", icon: "dna" },
+                { title: "Hydrolysis", subtitle: "Bond broken, $+$H$_2$O added", icon: "repeat" },
+              ],
+              {
+                layout: "cycle",
+                loop: true,
+                caption: "Dehydration synthesis builds polymers; hydrolysis breaks them down",
+              },
+            ),
             body: "Each amino acid has an amino group, a carboxyl group and a variable **R group**. The order of amino acids (the primary structure) determines how the chain folds into a specific three-dimensional shape, and that shape determines the protein's job. Changing even one amino acid can change the shape and the function.\n\nMonomers join by **dehydration synthesis**, which releases one water molecule for every bond formed. Polymers are broken apart by **hydrolysis**, which uses a water molecule for every bond broken. A chain of $n$ monomers has $n-1$ bonds.\n\nEnergy content: carbohydrates and proteins release about 4 kcal per gram, lipids about 9 kcal per gram.",
           },
         ],
@@ -343,10 +372,35 @@ export const lesson11: Lesson = {
         sections: [
           {
             heading: "How enzymes work",
+            figure: enzymeFigure({
+              caption: "Enzyme-substrate complex: the substrate binds the active site",
+            }),
             body: "Enzymes are protein catalysts. They lower the **activation energy** of a reaction so it proceeds faster, and they are not used up.\n\nThe substrate binds to the enzyme's **active site**, forming an enzyme-substrate complex. The active site has a specific shape, so each enzyme acts on only one substrate or a small group of similar ones. This is **specificity**. After the reaction, the products leave and the enzyme can be used again.",
           },
           {
             heading: "Temperature and pH",
+            figure: graphFigure({
+              x: [0, 80],
+              y: [0, 12],
+              series: [
+                {
+                  kind: "points",
+                  points: [
+                    [10, 2],
+                    [20, 5],
+                    [30, 8],
+                    [37, 10],
+                    [45, 8],
+                    [55, 4],
+                    [65, 1],
+                    [70, 0],
+                  ],
+                  label: "rate",
+                },
+              ],
+              points: [{ at: [37, 10], label: "optimum" }],
+              caption: "Enzyme rate versus temperature: optimum near 37 °C, then denaturation",
+            }),
             body: "Rate rises with temperature because molecules move faster and collide more often with more energy. Above the **optimum** temperature, the bonds that hold the enzyme in shape break. The active site changes shape and the enzyme is **denatured**, so the rate falls sharply.\n\nEach enzyme also has an optimum pH. Pepsin works best near pH 2 in the stomach, while most cell enzymes work near pH 7. Extreme pH changes the charges on the amino acids, altering the shape of the active site.\n\nOn a rate graph, the peak is the optimum. Rate can be found as the amount of product divided by time.",
           },
         ],
@@ -370,6 +424,22 @@ export const lesson11: Lesson = {
         workedExample: {
           problem:
             "An enzyme produces 24 cm$^3$ of gas in 40 s. Calculate the rate in cm$^3$/s.",
+          figure: graphFigure({
+            x: [0, 50],
+            y: [0, 30],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [0, 0],
+                  [40, 24],
+                ],
+                label: "gas volume",
+              },
+            ],
+            points: [{ at: [40, 24], label: "24 cm³ in 40 s" }],
+            caption: "Gas volume against time: rate is the gradient",
+          }),
           solution:
             "$\\text{rate}=\\dfrac{24}{40}=0.6\\text{ cm}^3\\text{/s}$.",
         },
@@ -526,6 +596,24 @@ export const lesson11: Lesson = {
           difficulty: "challenge",
           totalMarks: 8,
           stem: "A student measures the volume of oxygen released by catalase in 60 s at four different pH values. Each trial uses the same temperature, enzyme concentration and substrate concentration.\n\n| pH | Oxygen released in 60 s (cm$^3$) |\n| --- | --- |\n| 3 | 2 |\n| 5 | 8 |\n| 7 | 15 |\n| 9 | 6 |",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 18],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [3, 2],
+                  [5, 8],
+                  [7, 15],
+                  [9, 6],
+                ],
+                label: "oxygen released (cm³)",
+              },
+            ],
+            points: [{ at: [7, 15], label: "optimum pH" }],
+            caption: "Oxygen released by catalase at four pH values",
+          }),
           parts: [
             {
               label: "a",
@@ -642,6 +730,112 @@ export const lesson11: Lesson = {
             ],
             examinerNote:
               "(b) Allow 0.25 only with unit. (c) Allow ecf if a wrong denominator is used consistently for M1 only. (e) Allow 'use more pH values near 7' only if repeats are not given.",
+          },
+        },
+        {
+          id: "bio9-u1-enzymes-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows the rate of an enzyme-catalysed reaction measured at different temperatures. Each trial used the same enzyme and substrate concentrations.",
+          figure: graphFigure({
+            x: [0, 80],
+            y: [0, 12],
+            series: [
+              {
+                kind: "points",
+                points: [
+                  [10, 2],
+                  [20, 5],
+                  [30, 8],
+                  [37, 10],
+                  [45, 8],
+                  [55, 4],
+                  [65, 1],
+                  [70, 0],
+                ],
+                label: "rate",
+              },
+            ],
+            points: [
+              { at: [37, 10], label: "peak" },
+              { at: [70, 0], label: "denatured" },
+            ],
+            caption: "Rate of reaction versus temperature",
+          }),
+          parts: [
+            {
+              label: "a",
+              prompt:
+                "State the temperature at which the rate is greatest.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why the rate increases between 10 and 37 degrees C.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why the rate falls to zero at 70 degrees C.",
+              marks: 2,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Collision theory",
+                statement:
+                  "Higher temperature increases the frequency and energy of enzyme-substrate collisions.",
+              },
+              {
+                kind: "definition",
+                name: "Denaturation",
+                statement:
+                  "High temperature permanently changes the enzyme's 3D shape, destroying the active site.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning:
+                  "The peak of the curve is at 37 degrees C.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Molecules move faster, so enzyme and substrate collide more often and with more energy, giving more successful collisions per second.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The bonds holding the enzyme's tertiary structure break at high temperature.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "The active site changes shape so the substrate no longer binds, so no product forms and the rate is zero.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer:
+              "(a) 37 degrees C (b) More frequent, higher-energy collisions (c) The enzyme denatures — the active site changes shape and the substrate cannot bind.",
+            commonErrors: [
+              "Saying the enzyme is 'killed' or 'used up'.",
+              "Describing the fall as a gradual decrease rather than denaturation.",
+            ],
+            examinerNote:
+              "M1 for denaturation, R1 for linking to the active site/substrate binding. Accept 36-38 degrees C for (a).",
           },
         },
       ],

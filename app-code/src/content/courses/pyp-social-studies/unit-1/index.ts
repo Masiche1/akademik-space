@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "pypss-u1",
   code: "1",
   title: "People and Identity",
-  description: "Explore who we are, families and communities, belonging and diversity through the transdisciplinary theme Who We Are.",
+  description:
+    "Explore who we are, families and communities, belonging and diversity through the transdisciplinary theme Who We Are.",
   lessons: [lesson11, lesson12, lesson13],
 };

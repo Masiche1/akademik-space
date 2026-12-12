@@ -9,6 +9,7 @@ export const unit3: Unit = {
   id: "ela4-u3",
   code: "3",
   title: "Reading Literature: Integration of Knowledge",
-  description: "Make connections, compare texts, analyze visual elements and summarize.",
+  description:
+    "Make connections, compare texts, analyze visual elements and summarize.",
   lessons: [lesson31, lesson32, lesson33, lesson34, lesson35],
 };

@@ -7,6 +7,7 @@ export const unit4: Unit = {
   id: "cialfm-u4",
   code: "4",
   title: "Further Trigonometry and Hyperbolic Functions",
-  description: "Trigonometric identities and equations, hyperbolic functions and their calculus.",
+  description:
+    "Trigonometric identities and equations, hyperbolic functions and their calculus.",
   lessons: [lesson41, lesson42, lesson43],
 };

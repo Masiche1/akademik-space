@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, shadowFigure, solarSystemFigure } from "../figures.ts";
 
 export const lesson122: Lesson = {
   id: "edps2-u3-lesson-3-2",
@@ -28,10 +29,12 @@ export const lesson122: Lesson = {
           {
             heading: "How shadows form",
             body: "A shadow forms when an **opaque** object blocks light from a source. The darker/closer the object to the light, the sharper the shadow. Transparent materials let light through (no shadow); translucent scatter it (fuzzy shadow).",
+            figure: shadowFigure({ lowSun: false, caption: "How shadows form" }),
           },
           {
             heading: "Shadow changes",
             body: "Shadows change size and direction as the light source moves: the sun's shadows are longest at sunrise/sunset and shortest at midday. We can make shadow puppets by blocking light.",
+            figure: solarSystemFigure({ caption: "Shadow changes" }),
           },
         ],
         keyFormulas: [
@@ -43,6 +46,7 @@ export const lesson122: Lesson = {
           problem: "Why is your shadow longest in the morning?",
           solution:
             "Sun is low — light hits at an angle, making a long shadow.",
+          figure: solarSystemFigure({ caption: "Why is your shadow longest in the morning?" }),
         },
       },
       questions: [
@@ -198,10 +202,12 @@ export const lesson122: Lesson = {
           {
             heading: "How reflection works",
             body: "Light **bounces** off surfaces — this is reflection. **Shiny/ smooth** surfaces (mirror, still water, polished metal) reflect clearly; **rough/matte** surfaces scatter light (we see them but not a clear image).",
+            figure: acctTable(["Key point"], [["Light bounces off surfaces — this is reflection."],["Shiny/ smooth surfaces (mirror, still water, polished metal) reflect clearly; r…"]], { caption: "How reflection works" }),
           },
           {
             heading: "Uses of reflection",
             body: "Mirrors let us see ourselves. Reflectors on bikes/cars make us visible. Periscopes use mirrors to see over obstacles. Water reflects the sky.",
+            figure: acctTable(["Key point"], [["Mirrors let us see ourselves."],["Reflectors on bikes/cars make us visible."],["Periscopes use mirrors to see over obstacles."],["Water reflects the sky."]], { caption: "Uses of reflection" }),
           },
         ],
         keyFormulas: [
@@ -213,6 +219,7 @@ export const lesson122: Lesson = {
           problem: "Why can't you see your reflection in a carpet?",
           solution:
             "Carpet is rough — it scatters light instead of reflecting it clearly.",
+          figure: acctTable(["Key point"], [["Carpet is rough — it scatters light instead of reflecting it clearly."]], { caption: "Why can't you see your reflection in a carpet?" }),
         },
       },
       questions: [
@@ -349,6 +356,42 @@ export const lesson122: Lesson = {
             finalAnswer:
               "Mirror gives clear image (smooth); wall scatters light (rough) so no clear image",
             commonErrors: ["No surface link."],
+          },
+        },
+        {
+          id: "edps2-u3-re-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Light, Shadows and Reflection — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

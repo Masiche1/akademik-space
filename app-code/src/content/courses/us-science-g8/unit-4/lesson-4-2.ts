@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, forceFigure, pendulumFigure, processFigure } from "../figures.ts";
 
 export const lesson42: Lesson = {
   id: "s8-u4-lesson-4-2",
@@ -58,14 +59,17 @@ export const lesson42: Lesson = {
           {
             heading: "Variables in physics",
             body: "Independent: what you change (mass, height, angle). Dependent: what you measure (speed, force, time). Controlled: what stays same (surface, temperature, equipment). Physics experiments need precise measurement and controlled conditions.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Variables in physics" }),
           },
           {
             heading: "Measurement precision",
             body: "Use appropriate instruments (ruler for cm, micrometer for mm, balance for mass). Record uncertainty. Repeat measurements and average. Calibrate instruments. Parallax errors occur when reading scales at an angle.",
+            figure: acctTable(["Key point"], [["Use appropriate instruments (ruler for cm, micrometer for mm, balance for mass)."],["Record uncertainty."],["Repeat measurements and average."],["Calibrate instruments."]], { caption: "Measurement precision" }),
           },
           {
             heading: "Physics lab safety",
             body: "Safety glasses always. Secure equipment. Know emergency procedures. Electrical safety for circuits. Don't look at bright lights or lasers. Report spills and breaks immediately.",
+            figure: acctTable(["Key point"], [["Safety glasses always."],["Secure equipment."],["Know emergency procedures."],["Electrical safety for circuits."]], { caption: "Physics lab safety" }),
           },
         ],
         keyFormulas: [
@@ -80,6 +84,7 @@ export const lesson42: Lesson = {
             "Design a test for 'Does mass affect acceleration down a ramp?'",
           solution:
             "Independent: cart mass; dependent: acceleration (from time/distance); controlled: ramp angle, surface, release method; repeat 3x with each mass.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Design a test for 'Does mass affect acceleration down a ramp?'" }),
         },
       },
       questions: [
@@ -326,14 +331,17 @@ export const lesson42: Lesson = {
           {
             heading: "Data processing",
             body: "Calculate averages for replicates. Report uncertainty. Look for trends and outliers. Graph data to visualize relationships. Check if results match theoretical predictions.",
+            figure: processFigure([{"title":"Calculate averages for replicates.","icon":"arrow-right"},{"title":"Report uncertainty.","icon":"flask"},{"title":"Look for trends and outliers.","icon":"check-circle"},{"title":"Graph data to visualize relationshi…","icon":"book-open"},{"title":"Check if results match theoretical…","icon":"leaf"}], { caption: "Data processing" }),
           },
           {
             heading: "Evidence quality",
             body: "Strong: precise measurements, controlled variables, consistent results, replicable. Weak: large uncertainty, uncontrolled variables, inconsistent results, single trial. Always consider limitations.",
+            figure: acctTable(["Key point"], [["Strong: precise measurements, controlled variables, consistent results, replica…"],["Weak: large uncertainty, uncontrolled variables, inconsistent results, single t…"],["Always consider limitations."]], { caption: "Evidence quality" }),
           },
           {
             heading: "Physics vs everyday claims",
             body: "Apply physics principles to evaluate claims: 'This device saves energy' — check efficiency claims; 'This material is stronger' — stronger how? at what cost? Physics provides quantitative tools for evaluation.",
+            figure: acctTable(["Key point"], [["Apply physics principles to evaluate claims: 'This device saves energy' — check…"],["at what cost?"],["Physics provides quantitative tools for evaluation."]], { caption: "Physics vs everyday claims" }),
           },
         ],
         keyFormulas: [
@@ -345,6 +353,7 @@ export const lesson42: Lesson = {
             "Pendulum periods: 1.02, 1.04, 1.01, 1.03, 1.02 s. Calculate mean and assess precision.",
           solution:
             "Mean = $5.12/5 = 1.024$ s; range $0.03$ s — precise measurements.",
+          figure: pendulumFigure({ caption: "Pendulum periods: 1.02, 1.04, 1.01, 1.03, 1.02 s. Calculate mean and…" }),
         },
       },
       questions: [
@@ -583,14 +592,17 @@ export const lesson42: Lesson = {
           {
             heading: "Evaluating claims",
             body: "Ask: What physics principle applies? Is there quantitative evidence? Are measurements precise? Is there a control? Could alternative explanations exist? Does the claim violate conservation laws?",
+            figure: acctTable(["Key point"], [["Ask: What physics principle applies?"],["Is there quantitative evidence?"],["Are measurements precise?"],["Is there a control?"]], { caption: "Evaluating claims" }),
           },
           {
             heading: "Common claim types",
             body: "- 'This device saves energy' → check efficiency vs alternatives\n- 'This material is stronger' → stronger how? at what cost?\n- 'This is safe' → safe under what conditions?\n- 'This is clean' → clean for whom? at what lifecycle stage?",
+            figure: processFigure([{"title":"'This device saves energy' → check…","icon":"arrow-right"},{"title":"'This material is stronger' → stron…","icon":"flask"},{"title":"'This is safe' → safe under what co…","icon":"check-circle"},{"title":"'This is clean' → clean for whom? a…","icon":"book-open"}], { caption: "Common claim types" }),
           },
           {
             heading: "Physics skepticism",
             body: "Conservation of energy forbids free energy. Perpetual motion violates physics. 'Miracle' devices usually hide energy inputs or measurement errors. Extraordinary claims need extraordinary evidence.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Physics skepticism" }),
           },
         ],
         keyFormulas: [
@@ -608,6 +620,7 @@ export const lesson42: Lesson = {
             "Evaluate: 'This magnetic motor generates electricity without input.'",
           solution:
             "Violates energy conservation — magnets don't create energy. Any output must come from hidden input or measurement error.",
+          figure: acctTable(["Key point"], [["Violates energy conservation — magnets don't create energy."],["Any output must come from hidden input or measurement error."]], { caption: "Evaluate: 'This magnetic motor generates electricity without input.'" }),
         },
       },
       questions: [
@@ -838,6 +851,42 @@ export const lesson42: Lesson = {
               "(a) efficient true; '100%/no heat' false (b) ~90% vs ~5%, still some heat (c) accurate claim acknowledges ~90%.",
             commonErrors: ["Accepting marketing exaggeration."],
             examinerNote: "3+3+4 = 10.",
+          },
+        },
+        {
+          id: "s8-u4-evaluation-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Capstone: Physics Investigation and Data Analysis — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

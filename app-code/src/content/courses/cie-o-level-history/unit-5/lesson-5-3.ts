@@ -318,7 +318,10 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "A type of collective farm" },
               { id: "b", text: "A kulak resistance organisation" },
-              { id: "c", text: "The Soviet state planning body that set Five-Year Plan targets" },
+              {
+                id: "c",
+                text: "The Soviet state planning body that set Five-Year Plan targets",
+              },
               { id: "d", text: "The Red Army general staff" },
             ],
             correctChoiceId: "c",
@@ -338,7 +341,8 @@ export const lesson53: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** The Soviet state planning body that set Five-Year Plan targets",
+            finalAnswer:
+              "**(c)** The Soviet state planning body that set Five-Year Plan targets",
             commonErrors: ["Confusing with kolkhoz."],
           },
         },
@@ -352,7 +356,10 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "Bolshevik party officials" },
               { id: "b", text: "Members of the secret police" },
-              { id: "c", text: "Record-breaking workers rewarded for exceeding targets" },
+              {
+                id: "c",
+                text: "Record-breaking workers rewarded for exceeding targets",
+              },
               { id: "d", text: "Peasants sent to labour camps" },
             ],
             correctChoiceId: "c",
@@ -372,7 +379,8 @@ export const lesson53: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** Record-breaking workers rewarded for exceeding targets",
+            finalAnswer:
+              "**(c)** Record-breaking workers rewarded for exceeding targets",
             commonErrors: ["Thinking they were officials."],
           },
         },
@@ -428,7 +436,11 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Industrialisation launched 1928.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Industrialisation launched 1928.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "1928",
           },
@@ -454,8 +466,18 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { part: "a", reasoning: "Collectivisation ended 1933.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Second Plan ran to 1937.", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Collectivisation ended 1933.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Second Plan ran to 1937.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 1933; (b) 1937",
           },
@@ -531,12 +553,14 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Rapid industrialisation — steel, coal, electricity.",
+                reasoning:
+                  "Rapid industrialisation — steel, coal, electricity.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Make USSR a self-sufficient military/industrial power.",
+                reasoning:
+                  "Make USSR a self-sufficient military/industrial power.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -562,12 +586,14 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Grain was requisitioned for cities/industry/export.",
+                reasoning:
+                  "Grain was requisitioned for cities/industry/export.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "Kulak resistance and slaughtered livestock cut output.",
+                reasoning:
+                  "Kulak resistance and slaughtered livestock cut output.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -589,9 +615,17 @@ export const lesson53: Lesson = {
           totalMarks: 9,
           stem: "Stalin's economic transformation.",
           parts: [
-            { label: "a", prompt: "What was 'socialism in one country'?", marks: 2 },
+            {
+              label: "a",
+              prompt: "What was 'socialism in one country'?",
+              marks: 2,
+            },
             { label: "b", prompt: "What happened to the kulaks?", marks: 3 },
-            { label: "c", prompt: "What did the Five-Year Plans achieve?", marks: 4 },
+            {
+              label: "c",
+              prompt: "What did the Five-Year Plans achieve?",
+              marks: 4,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -876,7 +910,10 @@ export const lesson53: Lesson = {
             choices: [
               { id: "a", text: "A White Army general" },
               { id: "b", text: "A Gulag camp commandant" },
-              { id: "c", text: "A senior Soviet official whose murder triggered the Great Purge" },
+              {
+                id: "c",
+                text: "A senior Soviet official whose murder triggered the Great Purge",
+              },
               { id: "d", text: "The head of the NKVD" },
             ],
             correctChoiceId: "c",
@@ -896,7 +933,8 @@ export const lesson53: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(c)** A senior Soviet official whose murder triggered the Great Purge",
+            finalAnswer:
+              "**(c)** A senior Soviet official whose murder triggered the Great Purge",
             commonErrors: ["Confusing with Trotsky."],
           },
         },
@@ -924,7 +962,11 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "NKVD organised purges and camps.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "NKVD organised purges and camps.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** The NKVD secret police",
             commonErrors: ["Confusing with Cheka (earlier police)."],
@@ -941,7 +983,10 @@ export const lesson53: Lesson = {
               { id: "a", text: "A workers' movement" },
               { id: "b", text: "A religion worshipping Lenin" },
               { id: "c", text: "Free elections for party posts" },
-              { id: "d", text: "Propaganda glorifying Stalin as 'Father of Nations'" },
+              {
+                id: "d",
+                text: "Propaganda glorifying Stalin as 'Father of Nations'",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -960,7 +1005,8 @@ export const lesson53: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** Propaganda glorifying Stalin as 'Father of Nations'",
+            finalAnswer:
+              "**(d)** Propaganda glorifying Stalin as 'Father of Nations'",
             commonErrors: ["Thinking it was a genuine popular movement."],
           },
         },
@@ -972,7 +1018,10 @@ export const lesson53: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "They were arrested and executed, weakening the army" },
+              {
+                id: "a",
+                text: "They were arrested and executed, weakening the army",
+              },
               { id: "b", text: "Nothing — the military was exempt" },
               { id: "c", text: "They were sent to fight in the civil war" },
               { id: "d", text: "They were promoted to command the Red Army" },
@@ -994,7 +1043,8 @@ export const lesson53: Lesson = {
                 markCode: "AO2",
               },
             ],
-            finalAnswer: "**(a)** They were arrested and executed, weakening the army",
+            finalAnswer:
+              "**(a)** They were arrested and executed, weakening the army",
             commonErrors: ["Thinking the army was spared."],
           },
         },
@@ -1107,8 +1157,18 @@ export const lesson53: Lesson = {
               },
             ],
             steps: [
-              { part: "a", reasoning: "Kirov killed 1934.", marks: 1, markCode: "AO1" },
-              { part: "b", reasoning: "Terror wound down by 1938.", marks: 1, markCode: "AO1" },
+              {
+                part: "a",
+                reasoning: "Kirov killed 1934.",
+                marks: 1,
+                markCode: "AO1",
+              },
+              {
+                part: "b",
+                reasoning: "Terror wound down by 1938.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "(a) 1934; (b) 1938",
           },
@@ -1156,12 +1216,14 @@ export const lesson53: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Portraits everywhere; Stalin called 'Father of Nations'.",
+                reasoning:
+                  "Portraits everywhere; Stalin called 'Father of Nations'.",
                 marks: 1,
                 markCode: "AO1",
               },
               {
-                reasoning: "History rewritten; Lenin's role diminished; education praised Stalin.",
+                reasoning:
+                  "History rewritten; Lenin's role diminished; education praised Stalin.",
                 marks: 1,
                 markCode: "AO2",
               },
@@ -1192,7 +1254,8 @@ export const lesson53: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Experienced commanders (e.g. Tukhachevsky) executed.",
+                reasoning:
+                  "Experienced commanders (e.g. Tukhachevsky) executed.",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1214,9 +1277,17 @@ export const lesson53: Lesson = {
           totalMarks: 9,
           stem: "The Great Purge and Stalin's image.",
           parts: [
-            { label: "a", prompt: "What happened at the show trials?", marks: 3 },
+            {
+              label: "a",
+              prompt: "What happened at the show trials?",
+              marks: 3,
+            },
             { label: "b", prompt: "What was the Gulag?", marks: 3 },
-            { label: "c", prompt: "How did Stalin's propaganda work?", marks: 3 },
+            {
+              label: "c",
+              prompt: "How did Stalin's propaganda work?",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {

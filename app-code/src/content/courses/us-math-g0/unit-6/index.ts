@@ -9,6 +9,7 @@ export const unit6: Unit = {
   id: "m0-u6",
   code: "6",
   title: "Measurement and Data",
-  description: "Compare lengths and weights, classify objects, and collect simple data.",
+  description:
+    "Compare lengths and weights, classify objects, and collect simple data.",
   lessons: [lesson61, lesson62, lesson63, lesson64, lesson65],
 };

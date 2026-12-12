@@ -290,10 +290,8 @@ export const lesson31: Lesson = {
                 id: "b",
                 text: "Is water a problem everywhere?",
               },
-              { id: "c",
-                text: "How many litres does a person drink?" },
-              { id: "d",
-                text: "What is water?" },
+              { id: "c", text: "How many litres does a person drink?" },
+              { id: "d", text: "What is water?" },
             ],
             correctChoiceId: "a",
           },
@@ -307,7 +305,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Option A names region, mechanism and evaluative frame.",
+                reasoning:
+                  "Option A names region, mechanism and evaluative frame.",
                 marks: 1,
                 markCode: "M",
               },
@@ -424,7 +423,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Add evaluative frame: 'to what extent' with weighing.",
+                reasoning:
+                  "Add evaluative frame: 'to what extent' with weighing.",
                 marks: 1,
                 markCode: "M",
               },
@@ -561,7 +561,8 @@ export const lesson31: Lesson = {
             ],
             steps: [
               {
-                reasoning: "Strength: names actors (companies) and a real tension (profit vs protection).",
+                reasoning:
+                  "Strength: names actors (companies) and a real tension (profit vs protection).",
                 marks: 1,
                 markCode: "M",
               },
@@ -571,17 +572,20 @@ export const lesson31: Lesson = {
                 markCode: "M",
               },
               {
-                reasoning: "Weaknesses: 'responsibility' undefined; no scope/geography.",
+                reasoning:
+                  "Weaknesses: 'responsibility' undefined; no scope/geography.",
                 marks: 1,
                 markCode: "M",
               },
               {
-                reasoning: "Improvement e.g.: 'To what extent should governments regulate social media to protect teenage users?'",
+                reasoning:
+                  "Improvement e.g.: 'To what extent should governments regulate social media to protect teenage users?'",
                 marks: 1,
                 markCode: "A",
               },
             ],
-            finalAnswer: "Arguable but undefined terms; add evaluative frame and scope",
+            finalAnswer:
+              "Arguable but undefined terms; add evaluative frame and scope",
           },
         },
         {

@@ -36,6 +36,23 @@ export const lesson52: Lesson = {
           {
             heading: "Finding equivalents",
             body: "Multiply numerator and denominator by the same number: 1/2 = 2/4 = 3/6 = 4/8. Or divide both by the same number: 8/12 = 4/6 = 2/3. The value never changes because you're multiplying by 1 (e.g. 2/2 = 1).",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Equivalent fractions to 1/2",
+                  columns: ["Fraction", "Multiply top and bottom by"],
+                  rows: [
+                    ["1/2", "× 1"],
+                    ["2/4", "× 2"],
+                    ["3/6", "× 3"],
+                    ["4/8", "× 4"],
+                  ],
+                },
+              ],
+              caption:
+                "The same amount shaded — only the number of equal parts changes.",
+            },
           },
           {
             heading: "Simplifying",
@@ -49,6 +66,19 @@ export const lesson52: Lesson = {
         workedExample: {
           problem: "Simplify 18/24.",
           solution: "HCF of 18 and 24 is 6. 18÷6=3, 24÷6=4 → 3/4.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Simplifying 18/24",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["HCF", "HCF of 18 and 24", "6"],
+                  ["Divide", "18 ÷ 6 and 24 ÷ 6", "3/4"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -198,6 +228,73 @@ export const lesson52: Lesson = {
             commonErrors: ["Stopping at 4/6 — not fully simplified."],
           },
         },
+        {
+          id: "edpm4-u2-fe-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The bar is split into 12 equal parts and 8 parts are shaded. Which fraction is equivalent to the shaded part in its simplest form?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.6, 12.6], y: [-0.8, 2.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [12, 0],
+                  [12, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "none",
+              },
+              ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => ({
+                t: "segment" as const,
+                from: [i, 0] as [number, number],
+                to: [i, 1.4] as [number, number],
+              })),
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [8, 0],
+                  [8, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "url(#g-amber)",
+              },
+            ],
+            caption: "Eight of twelve equal parts are shaded.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "2/3" },
+              { id: "b", text: "3/4" },
+              { id: "c", text: "5/6" },
+              { id: "d", text: "4/5" },
+            ],
+            correctChoiceId: "a",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Equivalent fractions",
+                statement: "8/12 = 2/3.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "8/12 simplifies to 2/3 (divide by 4).",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 2/3.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(a)** 2/3",
+            commonErrors: ["Answering 8/12 — not the simplest form."],
+          },
+        },
       ],
     },
     {
@@ -210,6 +307,21 @@ export const lesson52: Lesson = {
           {
             heading: "Common denominators",
             body: "To compare 2/3 and 3/4, rewrite both with the same denominator. 2/3 = 8/12, 3/4 = 9/12. Now compare numerators: 9 > 8, so 3/4 > 2/3. Find a common denominator by listing multiples.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Comparing 2/3 and 3/4",
+                  columns: ["Fraction", "As twelfths", "Value"],
+                  rows: [
+                    ["2/3", "8/12", "8 parts"],
+                    ["3/4", "9/12", "9 parts"],
+                    ["Bigger", "9/12", "3/4"],
+                  ],
+                },
+              ],
+              caption: "With the same denominator, the bigger numerator wins.",
+            },
           },
           {
             heading: "Ordering fractions",
@@ -227,6 +339,19 @@ export const lesson52: Lesson = {
           problem: "Which is bigger: 5/6 or 7/8?",
           solution:
             "Common denominator 24: 5/6 = 20/24, 7/8 = 21/24. 21 > 20 → 7/8 is bigger.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "5/6 and 7/8 as twenty-fourths",
+                columns: ["Fraction", "As twenty-fourths"],
+                rows: [
+                  ["5/6", "20/24"],
+                  ["7/8", "21/24"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -407,6 +532,57 @@ export const lesson52: Lesson = {
             commonErrors: ["Using denominator 20 — 5/8 can't convert."],
           },
         },
+        {
+          id: "edpm4-u2-co-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows three fractions written with denominator 12. Which fraction is the largest?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Fractions as twelfths",
+                columns: ["Fraction", "As twelfths"],
+                rows: [
+                  ["1/2", "6/12"],
+                  ["2/3", "8/12"],
+                  ["5/6", "10/12"],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/2" },
+              { id: "b", text: "2/3" },
+              { id: "c", text: "5/6" },
+              { id: "d", text: "They are equal" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Ordering",
+                statement: "10/12 is the biggest numerator → 5/6.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Compare numerators: 10 > 8 > 6.",
+                marks: 1,
+                markCode: "M",
+              },
+              { reasoning: "Answer: 5/6.", marks: 1, markCode: "A" },
+            ],
+            finalAnswer: "**(c)** 5/6",
+            commonErrors: [
+              "Thinking 1/2 is biggest because halves look large.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -423,6 +599,21 @@ export const lesson52: Lesson = {
           {
             heading: "Different denominators",
             body: "First make denominators the same (equivalent fractions), then add/subtract. 1/2 + 1/4 = 2/4 + 1/4 = 3/4. 2/3 − 1/4 = 8/12 − 3/12 = 5/12. Simplify answers when possible.",
+            figure: {
+              kind: "table",
+              panels: [
+                {
+                  title: "Adding 1/2 + 1/4",
+                  columns: ["Step", "Working", "Result"],
+                  rows: [
+                    ["Convert", "1/2 = 2/4", "quarters"],
+                    ["Add", "2/4 + 1/4", "3/4"],
+                  ],
+                },
+              ],
+              caption:
+                "Make the denominators match, then combine the numerators.",
+            },
           },
         ],
         keyFormulas: [
@@ -438,6 +629,20 @@ export const lesson52: Lesson = {
         workedExample: {
           problem: "Calculate 1/3 + 1/6.",
           solution: "1/3 = 2/6. 2/6 + 1/6 = 3/6 = 1/2.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "1/3 + 1/6 in sixths",
+                columns: ["Step", "Working", "Result"],
+                rows: [
+                  ["Convert", "1/3 = 2/6", "sixths"],
+                  ["Add", "2/6 + 1/6", "3/6"],
+                  ["Simplify", "3/6", "1/2"],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -605,6 +810,55 @@ export const lesson52: Lesson = {
             ],
             finalAnswer: "5/12; 2/3; 1/3",
             commonErrors: ["Forgetting to simplify 8/12 and 4/12."],
+          },
+        },
+        {
+          id: "edpm4-u2-as-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows additions of quarters. What is the missing result?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Adding quarters",
+                columns: ["Calculation", "Result"],
+                rows: [
+                  ["1/4 + 1/4", "2/4"],
+                  ["1/4 + 2/4", "3/4"],
+                  ["1/4 + 3/4", "?"],
+                ],
+              },
+            ],
+          },
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Same denominator",
+                statement: "1 + 3 = 4, denominator stays 4 → 4/4 = 1.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Add numerators: 1 + 3 = 4.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Answer: 4/4 = 1 (the whole).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                reasoning: "Recognises 4/4 makes one whole.",
+                marks: 1,
+                markCode: "R",
+              },
+            ],
+            finalAnswer: "1 (or 4/4)",
+            commonErrors: ["Answering 4/8 — adding denominators."],
           },
         },
       ],

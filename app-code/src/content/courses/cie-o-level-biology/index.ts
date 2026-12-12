@@ -19,6 +19,18 @@ export const cieOLevelBiology: Course = {
   framework: "Cambridge International Examinations — Biology 5090",
   description:
     "Cambridge O Level Biology 5090 covering cell biology, biological molecules, enzymes, nutrition, transport, respiration, homeostasis, coordination, reproduction, inheritance, evolution, ecology, biotechnology and human influences.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10, unit11],
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+    unit11,
+  ],
   cie: { qualification: "o-level", subject: "biology-5090" },
 };

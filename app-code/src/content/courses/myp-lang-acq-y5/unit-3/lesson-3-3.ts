@@ -12,17 +12,38 @@ export const lesson33: Lesson = {
     "Criterion D: Writing",
   ],
   vocabulary: [
-    { term: "Intercultural competence", definition: "The ability to communicate and interact effectively across cultural differences." },
-    { term: "Stereotype", definition: "An oversimplified and often inaccurate belief about a group." },
-    { term: "Global issue", definition: "A problem that affects people across countries, such as climate change or inequality." },
-    { term: "Perspective", definition: "A viewpoint shaped by culture, experience, position or evidence." },
-    { term: "Reflection", definition: "Thinking critically about one's own assumptions, actions and learning." },
+    {
+      term: "Intercultural competence",
+      definition:
+        "The ability to communicate and interact effectively across cultural differences.",
+    },
+    {
+      term: "Stereotype",
+      definition:
+        "An oversimplified and often inaccurate belief about a group.",
+    },
+    {
+      term: "Global issue",
+      definition:
+        "A problem that affects people across countries, such as climate change or inequality.",
+    },
+    {
+      term: "Perspective",
+      definition:
+        "A viewpoint shaped by culture, experience, position or evidence.",
+    },
+    {
+      term: "Reflection",
+      definition:
+        "Thinking critically about one's own assumptions, actions and learning.",
+    },
   ],
   concepts: [
     {
       id: "mla5-u3-intercultural-criticality",
       title: "Critical intercultural literacy",
-      skill: "Recognise stereotypes, power dynamics and cultural assumptions in texts and discussions.",
+      skill:
+        "Recognise stereotypes, power dynamics and cultural assumptions in texts and discussions.",
       lesson: {
         sections: [
           {
@@ -39,12 +60,22 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Critical questions", statement: "Who speaks? Whose experience? What is omitted? What do I assume?" },
-          { name: "Anti-stereotype check", statement: "Avoid 'all/always/every' generalisations; seek multiple perspectives" },
+          {
+            name: "Critical questions",
+            statement:
+              "Who speaks? Whose experience? What is omitted? What do I assume?",
+          },
+          {
+            name: "Anti-stereotype check",
+            statement:
+              "Avoid 'all/always/every' generalisations; seek multiple perspectives",
+          },
         ],
         workedExample: {
-          problem: "Article says 'In Country X, women do not work.' Is this interculturally responsible?",
-          solution: "No — it is an overgeneralisation. Better: 'In some regions or contexts, women's participation in paid work may be limited by social norms.'",
+          problem:
+            "Article says 'In Country X, women do not work.' Is this interculturally responsible?",
+          solution:
+            "No — it is an overgeneralisation. Better: 'In some regions or contexts, women's participation in paid work may be limited by social norms.'",
         },
       },
       questions: [
@@ -65,10 +96,20 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stereotype", statement: "Oversimplified belief about a group." },
+              {
+                kind: "definition",
+                name: "Stereotype",
+                statement: "Oversimplified belief about a group.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — stereotype = oversimplified belief.", working: "oversimplified", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — stereotype = oversimplified belief.",
+                working: "oversimplified",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** An oversimplified belief about a group",
             commonErrors: ["Confusing stereotype with cultural fact."],
@@ -89,15 +130,38 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Representation critique", statement: "Missing voices and deficit framing are intercultural problems." },
+              {
+                kind: "skill",
+                name: "Representation critique",
+                statement:
+                  "Missing voices and deficit framing are intercultural problems.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — problem 1: only officials/consultants interviewed; local voices absent.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — problem 2: 'backward' framing uses deficit language.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — narrator speaks for community rather than letting them speak.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — problem 1: only officials/consultants interviewed; local voices absent.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — problem 2: 'backward' framing uses deficit language.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — narrator speaks for community rather than letting them speak.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "Missing local voices and deficit framing; outsiders speak for the community.",
-            commonErrors: ["Focusing only on factual accuracy rather than representation."],
+            finalAnswer:
+              "Missing local voices and deficit framing; outsiders speak for the community.",
+            commonErrors: [
+              "Focusing only on factual accuracy rather than representation.",
+            ],
             examinerNote: "Must identify representation and framing issues.",
           },
         },
@@ -115,16 +179,43 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Intercultural argument critique", statement: "Avoid deficit framing and recognise agency." },
+              {
+                kind: "skill",
+                name: "Intercultural argument critique",
+                statement: "Avoid deficit framing and recognise agency.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — Student A uses deficit framing: poor vs developed.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion B: Reading — Student B challenges stereotype and adds nuance.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — Student B proposes shared responsibility and local agency.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — response is respectful but critical.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Student A uses deficit framing: poor vs developed.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — Student B challenges stereotype and adds nuance.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — Student B proposes shared responsibility and local agency.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — response is respectful but critical.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Student A's statement risks stereotyping; Student B challenges it respectfully by adding agency and shared responsibility.",
-            commonErrors: ["Agreeing with Student A without noticing deficit framing."],
+            finalAnswer:
+              "Student A's statement risks stereotyping; Student B challenges it respectfully by adding agency and shared responsibility.",
+            commonErrors: [
+              "Agreeing with Student A without noticing deficit framing.",
+            ],
             examinerNote: "Must evaluate intercultural sensitivity.",
           },
         },
@@ -140,27 +231,99 @@ export const lesson33: Lesson = {
           },
           stem: "Complete the critical reflection tasks.",
           parts: [
-            { label: "a", prompt: "Identify two intercultural problems in the claim.", marks: 2 },
-            { label: "b", prompt: "Rewrite the claim in a culturally responsible way.", marks: 2 },
-            { label: "c", prompt: "Write two questions you would ask to understand the context better.", marks: 2 },
-            { label: "d", prompt: "Explain what you personally might assume about time and punctuality.", marks: 2 },
+            {
+              label: "a",
+              prompt: "Identify two intercultural problems in the claim.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Rewrite the claim in a culturally responsible way.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Write two questions you would ask to understand the context better.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Explain what you personally might assume about time and punctuality.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical intercultural reflection", statement: "Question assumptions, seek context and reflect on self." },
+              {
+                kind: "skill",
+                name: "Critical intercultural reflection",
+                statement:
+                  "Question assumptions, seek context and reflect on self.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — problem 1: 'always' overgeneralises.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — problem 2: one-week tourist lacks deep cultural knowledge.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion D: Writing — rewrite uses cautious, specific language.", marks: 1, markCode: "D" },
-              { part: "b", reasoning: "Criterion D: Writing — avoids stereotype and absolute claim.", marks: 1, markCode: "D" },
-              { part: "c", reasoning: "Criterion C: Speaking — question 1 seeks local perspective or context.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — question 2 seeks evidence or variation.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion C: Speaking — identifies personal assumption about punctuality.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion C: Speaking — reflection acknowledges possible cultural bias.", marks: 1, markCode: "C" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — problem 1: 'always' overgeneralises.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — problem 2: one-week tourist lacks deep cultural knowledge.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — rewrite uses cautious, specific language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion D: Writing — avoids stereotype and absolute claim.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — question 1 seeks local perspective or context.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — question 2 seeks evidence or variation.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — identifies personal assumption about punctuality.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — reflection acknowledges possible cultural bias.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "(a) overgeneralisation + limited source (b) cautious rewrite (c) two context questions (d) self-reflection.",
+            finalAnswer:
+              "(a) overgeneralisation + limited source (b) cautious rewrite (c) two context questions (d) self-reflection.",
             commonErrors: ["Replacing one stereotype with another."],
             examinerNote: "(d) should show genuine self-awareness.",
           },
@@ -174,7 +337,10 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "A type of formal greeting" },
-              { id: "b", text: "A belief that treats a whole group as uniform" },
+              {
+                id: "b",
+                text: "A belief that treats a whole group as uniform",
+              },
               { id: "c", text: "A statistical finding" },
               { id: "d", text: "An accurate description of a group" },
             ],
@@ -182,12 +348,24 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stereotype", statement: "A belief treating a group as uniform, ignoring individual and contextual diversity." },
+              {
+                kind: "definition",
+                name: "Stereotype",
+                statement:
+                  "A belief treating a group as uniform, ignoring individual and contextual diversity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — stereotypes generalise groups.", working: "uniform", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — stereotypes generalise groups.",
+                working: "uniform",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(b)** A belief that treats a whole group as uniform",
+            finalAnswer:
+              "**(b)** A belief that treats a whole group as uniform",
             commonErrors: ["Thinking stereotypes are always negative."],
             examinerNote: "B1 for (b).",
           },
@@ -209,10 +387,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical questions", statement: "Ask whose experience is represented and what is omitted." },
+              {
+                kind: "skill",
+                name: "Critical questions",
+                statement:
+                  "Ask whose experience is represented and what is omitted.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'whose voice is absent' reveals omission.", working: "absent voice", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'whose voice is absent' reveals omission.",
+                working: "absent voice",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Whose voice is absent?",
             commonErrors: ["Focusing on surface features."],
@@ -242,10 +431,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Overgeneralisation", statement: "Country-wide claims ignore regional, class and individual diversity." },
+              {
+                kind: "skill",
+                name: "Overgeneralisation",
+                statement:
+                  "Country-wide claims ignore regional, class and individual diversity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'In Country X, women do not' treats a whole group uniformly.", working: "overgeneralisation", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'In Country X, women do not' treats a whole group uniformly.",
+                working: "overgeneralisation",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** It overgeneralises a whole country",
             commonErrors: ["Missing the absolute generalisation."],
@@ -269,10 +469,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Absolute language", statement: "'Always', 'everyone', 'all' signal overgeneralisation." },
+              {
+                kind: "skill",
+                name: "Absolute language",
+                statement:
+                  "'Always', 'everyone', 'all' signal overgeneralisation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'always', 'everyone', 'all' = 3.", working: "3", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'always', 'everyone', 'all' = 3.",
+                working: "3",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Missing 'everyone'."],
@@ -287,14 +498,35 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Cautious rewriting", statement: "Replace absolutes with hedged, context-specific language." },
+              {
+                kind: "skill",
+                name: "Cautious rewriting",
+                statement:
+                  "Replace absolutes with hedged, context-specific language.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion D: Writing — removes 'always' and 'people' as uniform group.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — adds 'in some contexts' or 'may'.", marks: 1, markCode: "D" },
-              { reasoning: "Criterion D: Writing — result acknowledges diversity.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion D: Writing — removes 'always' and 'people' as uniform group.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — adds 'in some contexts' or 'may'.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — result acknowledges diversity.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Example: 'In some formal contexts in Country X, people may use formal address.'",
+            finalAnswer:
+              "Example: 'In some formal contexts in Country X, people may use formal address.'",
             commonErrors: ["Keeping 'always' with minor changes."],
             examinerNote: "Must remove absolute generalisation.",
           },
@@ -313,7 +545,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It omits insider perspectives, privileging outsider voices" },
+              {
+                id: "a",
+                text: "It omits insider perspectives, privileging outsider voices",
+              },
               { id: "b", text: "It is too short" },
               { id: "c", text: "It uses too much technology" },
               { id: "d", text: "It is in the wrong language" },
@@ -322,12 +557,24 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Representation and power", statement: "Whose voice is absent reveals whose perspective dominates." },
+              {
+                kind: "skill",
+                name: "Representation and power",
+                statement:
+                  "Whose voice is absent reveals whose perspective dominates.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — only outsiders speak; community members are silenced.", working: "absent voice", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — only outsiders speak; community members are silenced.",
+                working: "absent voice",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** It omits insider perspectives, privileging outsider voices",
+            finalAnswer:
+              "**(a)** It omits insider perspectives, privileging outsider voices",
             commonErrors: ["Focusing on production quality."],
             examinerNote: "B1 for (b).",
           },
@@ -346,15 +593,41 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Power and representation", statement: "Outsider framing can exoticise and silence insider voices." },
+              {
+                kind: "skill",
+                name: "Power and representation",
+                statement:
+                  "Outsider framing can exoticise and silence insider voices.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — represented: visitor and tour guide (outsiders).", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — omitted: villagers' own voices and religious meaning.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 'exotic' and 'chaos' exoticise the culture.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion C: Speaking — consequence: reader gets outsider framing, not insider understanding.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion B: Reading — represented: visitor and tour guide (outsiders).",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — omitted: villagers' own voices and religious meaning.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'exotic' and 'chaos' exoticise the culture.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — consequence: reader gets outsider framing, not insider understanding.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Outsider perspectives dominate; villagers are described not heard, and religious meaning is omitted.",
+            finalAnswer:
+              "Outsider perspectives dominate; villagers are described not heard, and religious meaning is omitted.",
             commonErrors: ["Praising the article for being 'colourful'."],
             examinerNote: "Must identify represented and omitted voices.",
           },
@@ -379,11 +652,26 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Voice counting", statement: "Track whose voices are foregrounded versus marginalised." },
+              {
+                kind: "skill",
+                name: "Voice counting",
+                statement:
+                  "Track whose voices are foregrounded versus marginalised.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 3 outside experts in main text = prominent.", marks: 1, markCode: "B" },
-              { reasoning: "Criterion B: Reading — 1 elder in footnote = marginalised.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 3 outside experts in main text = prominent.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Criterion B: Reading — 1 elder in footnote = marginalised.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "3 outsiders prominent; 1 insider marginalised.",
             commonErrors: ["Counting footnote as equal prominence."],
@@ -407,10 +695,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Self-reflection", statement: "Ask what you take for granted and how your culture shapes interpretation." },
+              {
+                kind: "principle",
+                name: "Self-reflection",
+                statement:
+                  "Ask what you take for granted and how your culture shapes interpretation.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — two reflective areas: own assumptions + cultural shaping = 2.", working: "2", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — two reflective areas: own assumptions + cultural shaping = 2.",
+                working: "2",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'learning' as a question."],
@@ -425,7 +724,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "In some regions of Country X, people may maintain traditional practices, though this varies." },
+              {
+                id: "a",
+                text: "In some regions of Country X, people may maintain traditional practices, though this varies.",
+              },
               { id: "b", text: "All people in Country X are traditional." },
               { id: "c", text: "Country X has no diversity." },
               { id: "d", text: "Everyone in Country X is the same." },
@@ -434,12 +736,24 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Nuanced description", statement: "Cautious, context-specific language respects diversity." },
+              {
+                kind: "principle",
+                name: "Nuanced description",
+                statement:
+                  "Cautious, context-specific language respects diversity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — (b) uses 'some regions', 'may' and 'varies'.", working: "nuanced", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — (b) uses 'some regions', 'may' and 'varies'.",
+                working: "nuanced",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** In some regions of Country X, people may maintain traditional practices, though this varies.",
+            finalAnswer:
+              "**(a)** In some regions of Country X, people may maintain traditional practices, though this varies.",
             commonErrors: ["Choosing the simpler absolute statement."],
             examinerNote: "B1 for (b).",
           },
@@ -456,27 +770,98 @@ export const lesson33: Lesson = {
           },
           stem: "Read the excerpt and complete the tasks.",
           parts: [
-            { label: "a", prompt: "Identify whose voices are represented and whose are omitted.", marks: 2 },
-            { label: "b", prompt: "What does the word 'beneficiaries' imply about power?", marks: 2 },
-            { label: "c", prompt: "Why is the claim of 'empowerment' weakly supported?", marks: 2 },
-            { label: "d", prompt: "Write a 70-90 word critique showing intercultural awareness.", marks: 2 },
+            {
+              label: "a",
+              prompt:
+                "Identify whose voices are represented and whose are omitted.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "What does the word 'beneficiaries' imply about power?",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Why is the claim of 'empowerment' weakly supported?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt:
+                "Write a 70-90 word critique showing intercultural awareness.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Critical intercultural analysis", statement: "Representation, power and evidence." },
+              {
+                kind: "skill",
+                name: "Critical intercultural analysis",
+                statement: "Representation, power and evidence.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion B: Reading — represented: NGO director; omitted: villagers' own accounts.", marks: 1, markCode: "B" },
-              { part: "a", reasoning: "Criterion B: Reading — both sides of representation identified.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — 'beneficiaries' frames villagers as passive recipients.", marks: 1, markCode: "B" },
-              { part: "b", reasoning: "Criterion B: Reading — implies NGO holds power, community does not.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — 'empowered' is claimed but no community evidence given.", marks: 1, markCode: "B" },
-              { part: "c", reasoning: "Criterion B: Reading — absence of insider voices weakens the claim.", marks: 1, markCode: "B" },
-              { part: "d", reasoning: "Criterion D: Writing — critique identifies representation, power and evidence gaps.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — critique is respectful and within range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — represented: NGO director; omitted: villagers' own accounts.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion B: Reading — both sides of representation identified.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — 'beneficiaries' frames villagers as passive recipients.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion B: Reading — implies NGO holds power, community does not.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — 'empowered' is claimed but no community evidence given.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion B: Reading — absence of insider voices weakens the claim.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — critique identifies representation, power and evidence gaps.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — critique is respectful and within range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) NGO yes, villagers no (b) passive framing (c) no community evidence (d) aware critique.",
+            finalAnswer:
+              "(a) NGO yes, villagers no (b) passive framing (c) no community evidence (d) aware critique.",
             commonErrors: ["Accepting the NGO's claims uncritically."],
             examinerNote: "(d) should address power and voice, not just facts.",
           },
@@ -495,7 +880,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It avoids an absolute claim about a whole region" },
+              {
+                id: "a",
+                text: "It avoids an absolute claim about a whole region",
+              },
               { id: "b", text: "It uses harder vocabulary" },
               { id: "c", text: "It agrees with everyone" },
               { id: "d", text: "It is longer" },
@@ -504,12 +892,23 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Nuanced generalisation", statement: "Hedged language respects internal diversity." },
+              {
+                kind: "principle",
+                name: "Nuanced generalisation",
+                statement: "Hedged language respects internal diversity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion B: Reading — 'may vary' acknowledges diversity; 'always' essentialises.", working: "nuance", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Criterion B: Reading — 'may vary' acknowledges diversity; 'always' essentialises.",
+                working: "nuance",
+                marks: 1,
+                markCode: "B",
+              },
             ],
-            finalAnswer: "**(a)** It avoids an absolute claim about a whole region",
+            finalAnswer:
+              "**(a)** It avoids an absolute claim about a whole region",
             commonErrors: ["Choosing the simpler statement."],
             examinerNote: "B1 for (b).",
           },
@@ -519,7 +918,8 @@ export const lesson33: Lesson = {
     {
       id: "mla5-u3-global-issues",
       title: "Discussing global issues",
-      skill: "Discuss global issues with nuance, multiple perspectives and awareness of complexity and interconnectedness.",
+      skill:
+        "Discuss global issues with nuance, multiple perspectives and awareness of complexity and interconnectedness.",
       lesson: {
         sections: [
           {
@@ -536,12 +936,21 @@ export const lesson33: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Global issue analysis", statement: "Dimensions + stakeholders + trade-offs + evidence" },
-          { name: "Inclusive language", statement: "Multiple perspectives / reasonable disagreement / cautious evidence" },
+          {
+            name: "Global issue analysis",
+            statement: "Dimensions + stakeholders + trade-offs + evidence",
+          },
+          {
+            name: "Inclusive language",
+            statement:
+              "Multiple perspectives / reasonable disagreement / cautious evidence",
+          },
         ],
         workedExample: {
-          problem: "Discuss 'Should all students learn coding?' in one nuanced sentence.",
-          solution: "'Coding may offer valuable skills, but whether it should be compulsory depends on access, teacher capacity and whether it displaces other essential subjects.'",
+          problem:
+            "Discuss 'Should all students learn coding?' in one nuanced sentence.",
+          solution:
+            "'Coding may offer valuable skills, but whether it should be compulsory depends on access, teacher capacity and whether it displaces other essential subjects.'",
         },
       },
       questions: [
@@ -556,18 +965,32 @@ export const lesson33: Lesson = {
               { id: "a", text: "It can be solved immediately" },
               { id: "b", text: "It affects only one country" },
               { id: "c", text: "It has only one clear cause" },
-              { id: "d", text: "It involves multiple dimensions, stakeholders and trade-offs" },
+              {
+                id: "d",
+                text: "It involves multiple dimensions, stakeholders and trade-offs",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Complex global issue", statement: "Multiple dimensions, stakeholders and trade-offs." },
+              {
+                kind: "definition",
+                name: "Complex global issue",
+                statement: "Multiple dimensions, stakeholders and trade-offs.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — complexity = multiple dimensions/stakeholders/trade-offs.", working: "complexity", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — complexity = multiple dimensions/stakeholders/trade-offs.",
+                working: "complexity",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(d)** It involves multiple dimensions, stakeholders and trade-offs",
+            finalAnswer:
+              "**(d)** It involves multiple dimensions, stakeholders and trade-offs",
             commonErrors: ["Thinking complexity means only difficulty."],
             examinerNote: "C1 for (b).",
           },
@@ -586,14 +1009,35 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nuanced global discussion", statement: "Acknowledge benefit, consider stakeholders and propose alternative." },
+              {
+                kind: "skill",
+                name: "Nuanced global discussion",
+                statement:
+                  "Acknowledge benefit, consider stakeholders and propose alternative.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — acknowledges environmental benefit.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — identifies stakeholder impact: small businesses.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — proposes alternative: phased approach.", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — acknowledges environmental benefit.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — identifies stakeholder impact: small businesses.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — proposes alternative: phased approach.",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Student B acknowledges benefit, considers stakeholders and suggests a phased alternative.",
+            finalAnswer:
+              "Student B acknowledges benefit, considers stakeholders and suggests a phased alternative.",
             commonErrors: ["Missing the stakeholder dimension."],
             examinerNote: "Must identify nuance, not just disagreement.",
           },
@@ -612,15 +1056,41 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Contextual global analysis", statement: "Local conditions and equity affect appropriate solutions." },
+              {
+                kind: "skill",
+                name: "Contextual global analysis",
+                statement:
+                  "Local conditions and equity affect appropriate solutions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — different sectors affected differently: agriculture, industry, households.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — pricing may reduce waste but disadvantage poorer families.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — infrastructure may be more effective in some contexts.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — conclusion: solution depends on local conditions and equity.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — different sectors affected differently: agriculture, industry, households.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — pricing may reduce waste but disadvantage poorer families.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — infrastructure may be more effective in some contexts.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — conclusion: solution depends on local conditions and equity.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "A universal solution may ignore local conditions, sectoral differences and equity concerns.",
+            finalAnswer:
+              "A universal solution may ignore local conditions, sectoral differences and equity concerns.",
             commonErrors: ["Arguing one solution is always best."],
             examinerNote: "Must explain context-dependence.",
           },
@@ -637,28 +1107,95 @@ export const lesson33: Lesson = {
           },
           stem: "Write a balanced discussion contribution.",
           parts: [
-            { label: "a", prompt: "State a nuanced position in one sentence.", marks: 2 },
-            { label: "b", prompt: "Give one benefit and one concern.", marks: 2 },
-            { label: "c", prompt: "Acknowledge one cultural or contextual difference.", marks: 2 },
-            { label: "d", prompt: "Propose a fair implementation idea.", marks: 2 },
+            {
+              label: "a",
+              prompt: "State a nuanced position in one sentence.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt: "Give one benefit and one concern.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Acknowledge one cultural or contextual difference.",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Propose a fair implementation idea.",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Global issue discussion", statement: "Nuanced position, trade-offs, cultural awareness and feasible proposal." },
+              {
+                kind: "skill",
+                name: "Global issue discussion",
+                statement:
+                  "Nuanced position, trade-offs, cultural awareness and feasible proposal.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — position is qualified and balanced.", marks: 1, markCode: "C" },
-              { part: "a", reasoning: "Criterion C: Speaking — position acknowledges complexity.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — benefit is relevant and explained.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — concern is relevant and explained.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — cultural/contextual difference is accurate.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — difference is explained rather than asserted.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — proposal is fair, practical and justified.", marks: 2, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — position is qualified and balanced.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — position acknowledges complexity.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — benefit is relevant and explained.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — concern is relevant and explained.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — cultural/contextual difference is accurate.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — difference is explained rather than asserted.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — proposal is fair, practical and justified.",
+                marks: 2,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) nuanced position (b) benefit + concern (c) cultural difference (d) fair proposal.",
-            commonErrors: ["Taking an absolute position without acknowledging trade-offs."],
-            examinerNote: "Must show intercultural awareness and practical reasoning.",
+            finalAnswer:
+              "(a) nuanced position (b) benefit + concern (c) cultural difference (d) fair proposal.",
+            commonErrors: [
+              "Taking an absolute position without acknowledging trade-offs.",
+            ],
+            examinerNote:
+              "Must show intercultural awareness and practical reasoning.",
           },
         },
         {
@@ -670,20 +1207,38 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Because they have no causes" },
-              { id: "b", text: "Because they are too boring to discuss simply" },
-              { id: "c", text: "Because they are interconnected and involve trade-offs" },
+              {
+                id: "b",
+                text: "Because they are too boring to discuss simply",
+              },
+              {
+                id: "c",
+                text: "Because they are interconnected and involve trade-offs",
+              },
               { id: "d", text: "Because only experts can understand them" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Complexity of global issues", statement: "Interconnection and trade-offs resist simple solutions." },
+              {
+                kind: "principle",
+                name: "Complexity of global issues",
+                statement:
+                  "Interconnection and trade-offs resist simple solutions.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — interconnectedness and trade-offs require nuance.", working: "complexity", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — interconnectedness and trade-offs require nuance.",
+                working: "complexity",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(c)** Because they are interconnected and involve trade-offs",
+            finalAnswer:
+              "**(c)** Because they are interconnected and involve trade-offs",
             commonErrors: ["Thinking simplicity is always better."],
             examinerNote: "C1 for (b).",
           },
@@ -705,10 +1260,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Stakeholder", statement: "Any group affected by or able to influence an issue." },
+              {
+                kind: "definition",
+                name: "Stakeholder",
+                statement:
+                  "Any group affected by or able to influence an issue.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — local communities are key stakeholders.", working: "stakeholder", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — local communities are key stakeholders.",
+                working: "stakeholder",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Local communities affected by the issue",
             commonErrors: ["Limiting stakeholders to governments."],
@@ -729,7 +1295,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "It oversimplifies a complex issue with an absolute claim" },
+              {
+                id: "a",
+                text: "It oversimplifies a complex issue with an absolute claim",
+              },
               { id: "b", text: "It uses too many words" },
               { id: "c", text: "It is too short" },
               { id: "d", text: "It is too polite" },
@@ -738,12 +1307,23 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nuanced discussion", statement: "Absolute claims ignore trade-offs and uncertainty." },
+              {
+                kind: "skill",
+                name: "Nuanced discussion",
+                statement: "Absolute claims ignore trade-offs and uncertainty.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'definitely' and 'no need to worry' oversimplify.", working: "oversimplification", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'definitely' and 'no need to worry' oversimplify.",
+                working: "oversimplification",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** It oversimplifies a complex issue with an absolute claim",
+            finalAnswer:
+              "**(a)** It oversimplifies a complex issue with an absolute claim",
             commonErrors: ["Missing the absolute 'definitely'."],
             examinerNote: "C1 for (b).",
           },
@@ -765,10 +1345,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Stakeholder identification", statement: "Governments, businesses, NGOs, communities, individuals." },
+              {
+                kind: "skill",
+                name: "Stakeholder identification",
+                statement:
+                  "Governments, businesses, NGOs, communities, individuals.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — count the five named groups.", working: "5", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — count the five named groups.",
+                working: "5",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "5",
             commonErrors: ["Merging businesses and NGOs."],
@@ -783,14 +1374,34 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Trade-off analysis", statement: "Every solution creates winners and losers." },
+              {
+                kind: "skill",
+                name: "Trade-off analysis",
+                statement: "Every solution creates winners and losers.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — identifies a plausible trade-off (e.g., cost or convenience).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — identifies who benefits (environment, future generations).", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — identifies who may be burdened (consumers, small businesses).", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — identifies a plausible trade-off (e.g., cost or convenience).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — identifies who benefits (environment, future generations).",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — identifies who may be burdened (consumers, small businesses).",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "Example: plastic bans reduce pollution but may raise costs for small businesses and consumers.",
+            finalAnswer:
+              "Example: plastic bans reduce pollution but may raise costs for small businesses and consumers.",
             commonErrors: ["Listing only benefits, no trade-off."],
             examinerNote: "Must name both beneficiaries and burdens.",
           },
@@ -818,13 +1429,26 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nuanced position", statement: "Hedged, conditional positions acknowledge complexity." },
+              {
+                kind: "skill",
+                name: "Nuanced position",
+                statement:
+                  "Hedged, conditional positions acknowledge complexity.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — B uses 'may', 'could' and offers alternatives; A uses absolute 'must ban all'.", working: "nuanced", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — B uses 'may', 'could' and offers alternatives; A uses absolute 'must ban all'.",
+                working: "nuanced",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "**(c)** Speaker B",
-            commonErrors: ["Thinking the strongest language is the best position."],
+            commonErrors: [
+              "Thinking the strongest language is the best position.",
+            ],
             examinerNote: "C1 for (b).",
           },
         },
@@ -842,15 +1466,41 @@ export const lesson33: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Synthesis of perspectives", statement: "Validate multiple views, then offer a conditional conclusion." },
+              {
+                kind: "skill",
+                name: "Synthesis of perspectives",
+                statement:
+                  "Validate multiple views, then offer a conditional conclusion.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — acknowledges A's economic benefit point.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — acknowledges B's strain concern.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion C: Speaking — synthesises: outcomes depend on policy and integration.", marks: 1, markCode: "C" },
-              { reasoning: "Criterion D: Writing — stance is balanced and evidence-based.", marks: 1, markCode: "D" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — acknowledges A's economic benefit point.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — acknowledges B's strain concern.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion C: Speaking — synthesises: outcomes depend on policy and integration.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                reasoning:
+                  "Criterion D: Writing — stance is balanced and evidence-based.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "Teacher validates both views and concludes outcomes depend on policy design — a balanced, conditional stance.",
+            finalAnswer:
+              "Teacher validates both views and concludes outcomes depend on policy design — a balanced, conditional stance.",
             commonErrors: ["Siding with only one student."],
             examinerNote: "Must show synthesis, not just agreement.",
           },
@@ -872,10 +1522,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inclusive language", statement: "'Suggests', 'may vary', 'may prioritise', 'possible' soften claims." },
+              {
+                kind: "skill",
+                name: "Inclusive language",
+                statement:
+                  "'Suggests', 'may vary', 'may prioritise', 'possible' soften claims.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'suggests', 'may vary', 'may prioritise', 'possible' = at least 3.", working: "3", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'suggests', 'may vary', 'may prioritise', 'possible' = at least 3.",
+                working: "3",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "3",
             commonErrors: ["Missing 'possible'."],
@@ -899,10 +1560,21 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Trade-off", statement: "Benefit gained at the cost of another benefit or accepting a cost." },
+              {
+                kind: "definition",
+                name: "Trade-off",
+                statement:
+                  "Benefit gained at the cost of another benefit or accepting a cost.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — gaining benefit + accepting cost/losing benefit = 2 parts.", working: "2", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — gaining benefit + accepting cost/losing benefit = 2 parts.",
+                working: "2",
+                marks: 1,
+                markCode: "C",
+              },
             ],
             finalAnswer: "2",
             commonErrors: ["Counting 'situation' as a part."],
@@ -917,7 +1589,10 @@ export const lesson33: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Different stakeholders may prioritise different outcomes, and the evidence suggests trade-offs exist." },
+              {
+                id: "a",
+                text: "Different stakeholders may prioritise different outcomes, and the evidence suggests trade-offs exist.",
+              },
               { id: "b", text: "We must do X because they are wrong." },
               { id: "c", text: "Everyone agrees that X is the only answer." },
               { id: "d", text: "Only our country understands this issue." },
@@ -926,12 +1601,24 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Inclusive language", statement: "Acknowledge multiple perspectives and reasonable disagreement." },
+              {
+                kind: "skill",
+                name: "Inclusive language",
+                statement:
+                  "Acknowledge multiple perspectives and reasonable disagreement.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — (b) acknowledges stakeholders and uncertainty.", working: "inclusive", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — (b) acknowledges stakeholders and uncertainty.",
+                working: "inclusive",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(a)** Different stakeholders may prioritise different outcomes, and the evidence suggests trade-offs exist.",
+            finalAnswer:
+              "**(a)** Different stakeholders may prioritise different outcomes, and the evidence suggests trade-offs exist.",
             commonErrors: ["Choosing absolute or us-versus-them phrasing."],
             examinerNote: "C1 for (b).",
           },
@@ -949,28 +1636,95 @@ export const lesson33: Lesson = {
           stem: "Read the discussion and complete the tasks.",
           parts: [
             { label: "a", prompt: "State Student A's position.", marks: 1 },
-            { label: "b", prompt: "Give two conditions Student B mentions.", marks: 2 },
-            { label: "c", prompt: "What stance does the teacher adopt?", marks: 2 },
-            { label: "d", prompt: "Write a 70-90 word balanced discussion of the issue.", marks: 3 },
+            {
+              label: "b",
+              prompt: "Give two conditions Student B mentions.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "What stance does the teacher adopt?",
+              marks: 2,
+            },
+            {
+              label: "d",
+              prompt: "Write a 70-90 word balanced discussion of the issue.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Nuanced global discussion", statement: "Multiple perspectives, trade-offs and cautious language." },
+              {
+                kind: "skill",
+                name: "Nuanced global discussion",
+                statement:
+                  "Multiple perspectives, trade-offs and cautious language.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Criterion C: Speaking — all students should learn coding; guarantees jobs.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — condition 1: access and teacher capacity.", marks: 1, markCode: "C" },
-              { part: "b", reasoning: "Criterion C: Speaking — condition 2: whether it displaces essential subjects.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — teacher: benefits exist but implementation challenges are significant.", marks: 1, markCode: "C" },
-              { part: "c", reasoning: "Criterion C: Speaking — stance is balanced and evidence-based.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion C: Speaking — discussion acknowledges benefits, conditions and trade-offs.", marks: 1, markCode: "C" },
-              { part: "d", reasoning: "Criterion D: Writing — inclusive, cautious academic language.", marks: 1, markCode: "D" },
-              { part: "d", reasoning: "Criterion D: Writing — clear and within word range.", marks: 1, markCode: "D" },
+              {
+                part: "a",
+                reasoning:
+                  "Criterion C: Speaking — all students should learn coding; guarantees jobs.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — condition 1: access and teacher capacity.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Criterion C: Speaking — condition 2: whether it displaces essential subjects.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — teacher: benefits exist but implementation challenges are significant.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Criterion C: Speaking — stance is balanced and evidence-based.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion C: Speaking — discussion acknowledges benefits, conditions and trade-offs.",
+                marks: 1,
+                markCode: "C",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — inclusive, cautious academic language.",
+                marks: 1,
+                markCode: "D",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Criterion D: Writing — clear and within word range.",
+                marks: 1,
+                markCode: "D",
+              },
             ],
-            finalAnswer: "(a) compulsory coding (b) access/capacity; displacement (c) benefits with challenges (d) balanced discussion.",
+            finalAnswer:
+              "(a) compulsory coding (b) access/capacity; displacement (c) benefits with challenges (d) balanced discussion.",
             commonErrors: ["Choosing only one side of the issue."],
-            examinerNote: "(d) must include trade-offs and multiple perspectives.",
+            examinerNote:
+              "(d) must include trade-offs and multiple perspectives.",
           },
         },
         {
@@ -988,7 +1742,10 @@ export const lesson33: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It is more emotional" },
-              { id: "b", text: "It avoids us-versus-them framing and acknowledges multiple perspectives" },
+              {
+                id: "b",
+                text: "It avoids us-versus-them framing and acknowledges multiple perspectives",
+              },
               { id: "c", text: "It is shorter" },
               { id: "d", text: "It uses simpler words" },
             ],
@@ -996,12 +1753,24 @@ export const lesson33: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Inclusive framing", statement: "Avoid adversarial framing; acknowledge diverse priorities." },
+              {
+                kind: "principle",
+                name: "Inclusive framing",
+                statement:
+                  "Avoid adversarial framing; acknowledge diverse priorities.",
+              },
             ],
             steps: [
-              { reasoning: "Criterion C: Speaking — 'different stakeholders' includes all sides; 'we versus them' divides.", working: "inclusive", marks: 1, markCode: "C" },
+              {
+                reasoning:
+                  "Criterion C: Speaking — 'different stakeholders' includes all sides; 'we versus them' divides.",
+                working: "inclusive",
+                marks: 1,
+                markCode: "C",
+              },
             ],
-            finalAnswer: "**(b)** It avoids us-versus-them framing and acknowledges multiple perspectives",
+            finalAnswer:
+              "**(b)** It avoids us-versus-them framing and acknowledges multiple perspectives",
             commonErrors: ["Thinking conflict framing is more persuasive."],
             examinerNote: "C1 for (b).",
           },

@@ -7,6 +7,7 @@ export const unit3: Unit = {
   id: "pypss-u3",
   code: "3",
   title: "Time, Change and Connections",
-  description: "Sequence events through time, investigate how past and present connect, and explore how people and places are linked across the world.",
+  description:
+    "Sequence events through time, investigate how past and present connect, and explore how people and places are linked across the world.",
   lessons: [lesson31, lesson32, lesson33],
 };

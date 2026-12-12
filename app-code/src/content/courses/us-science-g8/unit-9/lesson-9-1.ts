@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { dataGraph, forceFigure, solarSystemFigure, starFigure } from "../figures.ts";
 
 export const lesson91: Lesson = {
   id: "s8-u9-lesson-9-1",
@@ -45,10 +46,12 @@ export const lesson91: Lesson = {
           {
             heading: "Universal gravitation",
             body: "Newton's law: $$F = G\\frac{m_1 m_2}{r^2}$$\n\nwhere $G = 6.67 \\times 10^{-11}$ N·m²/kg².\n\n- Force proportional to product of masses.\n- Force inversely proportional to distance squared.",
+            figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Universal gravitation" }),
           },
           {
             heading: "Key properties",
             body: "- Gravity is always attractive.\n- Every mass attracts every other mass.\n- Force acts along line connecting centers of mass.\n- Doubling distance → force becomes 1/4.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Key properties" }),
           },
         ],
         keyFormulas: [
@@ -70,6 +73,7 @@ export const lesson91: Lesson = {
             "Two 1 kg masses are 1 m apart. Calculate gravitational force.",
           solution:
             "$F = 6.67 \\times 10^{-11} \\times \\frac{1 \\times 1}{1^2} = 6.67 \\times 10^{-11}$ N.",
+          figure: forceFigure({ forces: [{"name":"push","direction":"right"},{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Two 1 kg masses are 1 m apart. Calculate gravitational force." }),
         },
       },
       questions: [
@@ -256,10 +260,12 @@ export const lesson91: Lesson = {
           {
             heading: "Orbital mechanics",
             body: "Orbits are elliptical paths around a central mass. Gravity provides centripetal force; object's inertia provides tendency to move straight.\n\n- **Faster orbit** = closer to planet = stronger gravity = higher speed.\n- **Slower orbit** = farther = weaker gravity = lower speed.",
+            figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Orbital mechanics" }),
           },
           {
             heading: "Kepler's laws",
             body: "1. **Law of ellipses**: planets orbit in ellipses with Sun at one focus.\n2. **Law of equal areas**: planets sweep equal areas in equal times (faster when closer).\n3. **Law of harmonics**: orbital period² ∝ distance³.",
+            figure: solarSystemFigure({ caption: "Kepler's laws" }),
           },
         ],
         keyFormulas: [
@@ -280,6 +286,7 @@ export const lesson91: Lesson = {
           problem: "Why does Mercury orbit faster than Neptune?",
           solution:
             "Mercury is closer to Sun → stronger gravity → higher orbital velocity.",
+          figure: forceFigure({ forces: [{"name":"weight","direction":"down"}], blockLabel: "object", caption: "Why does Mercury orbit faster than Neptune?" }),
         },
       },
       questions: [
@@ -470,10 +477,12 @@ export const lesson91: Lesson = {
           {
             heading: "Seasons",
             body: "Earth's seasons are caused by **axial tilt** (23.5°), not distance from Sun:\n\n- **Summer**: hemisphere tilted toward Sun → more direct sunlight + longer days.\n- **Winter**: hemisphere tilted away → less direct sunlight + shorter days.\n- **Equinoxes**: equal day/night (March, September).\n- **Solstices**: longest/shortest days (June, December).",
+            figure: starFigure({ caption: "Seasons" }),
           },
           {
             heading: "Moon phases and eclipses",
             body: "**Moon phases**: new → crescent → quarter → gibbous → full → gibbous → quarter → crescent → new.\n\n- **Lunar eclipse**: Earth's shadow on Moon (full moon).\n- **Solar eclipse**: Moon's shadow on Earth (new moon).",
+            figure: starFigure({ caption: "Moon phases and eclipses" }),
           },
         ],
         keyFormulas: [
@@ -493,6 +502,7 @@ export const lesson91: Lesson = {
             "Why is it summer in Northern Hemisphere when Earth is farthest from Sun?",
           solution:
             "Seasons depend on axial tilt, not distance — Northern Hemisphere tilted toward Sun gets more direct sunlight.",
+          figure: starFigure({ caption: "Why is it summer in Northern Hemisphere when Earth is farthest from S…" }),
         },
       },
       questions: [
@@ -666,6 +676,42 @@ export const lesson91: Lesson = {
             finalAnswer:
               "(a) Earth/Moon positions (b) Full/new moon (c) Moon/Earth shadowed (d) Solar.",
             commonErrors: ["Confusing the two eclipses."],
+          },
+        },
+        {
+          id: "s8-u9-seasons-q5",
+          difficulty: "challenge",
+          totalMarks: 3,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Gravity and Orbits — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads the overall trend correctly — the values rise from about 2 to 9 across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern as a steady/overall increase (allow 'goes up' with reference to the graph)", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation linked to the trend, e.g. the measured quantity increases over the trials", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

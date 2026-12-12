@@ -8,6 +8,7 @@ export const unit9: Unit = {
   code: "9",
   number: 9,
   title: "Purpose, Audience and Persuasion",
-  description: "Analyse how purpose, audience and context shape non-fiction writing, master the language of persuasion, and evaluate competing viewpoints with critical judgement.",
+  description:
+    "Analyse how purpose, audience and context shape non-fiction writing, master the language of persuasion, and evaluate competing viewpoints with critical judgement.",
   lessons: [lesson91, lesson92, lesson93],
 };

@@ -1,4 +1,10 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  halfLifeGraph,
+  processFigure,
+  transverseWaveFigure,
+} from "../figures.ts";
 
 export const lesson43: Lesson = {
   id: "eph10-u4-lesson-4-3",
@@ -33,10 +39,46 @@ export const lesson43: Lesson = {
         sections: [
           {
             heading: "Ripple tank",
+            figure: processFigure(
+              [
+                {
+                  icon: "zap",
+                  title: "Generate waves",
+                  subtitle: "dipper or lamp projects onto screen",
+                },
+                {
+                  icon: "repeat",
+                  title: "Freeze with strobe",
+                  subtitle: "measure crest spacing = $\\lambda$",
+                },
+                {
+                  icon: "arrow-right",
+                  title: "Test behaviour",
+                  subtitle: "reflection, refraction, diffraction, interference",
+                },
+              ],
+              {
+                caption:
+                  "Ripple tank: $v = f\\lambda$ — measure $\\lambda$ from crest spacing and $f$ from the source.",
+              },
+            ),
             body: "**Setup**: shallow water tray, lamp above, stroboscope for freezing motion. **Measurements**: wavelength from crest spacing, frequency from strobe rate or source frequency, speed = fλ.\n\n**Experiments**: refraction at depth change (speed changes), reflection at barrier, diffraction through gap (compare gap vs wavelength), interference with two sources.",
           },
           {
             heading: "Sound and light",
+            figure: acctTable(
+              ["Quantity", "Method"],
+              [
+                ["Speed of sound", "echo timing, or resonance tube"],
+                ["Frequency", "oscilloscope trace / cycles per second"],
+                ["Speed of light", "known value $3 \\times 10^8\\text{ m/s}$"],
+                ["Critical angle", "measure $i$ when $r = 90^\\circ$"],
+              ],
+              {
+                caption:
+                  "For echoes use $v = \\frac{2d}{t}$ — the sound travels there and back.",
+              },
+            ),
             body: "**Sound speed**: measure echo — distance ÷ time × 2 (round trip). Or resonance tube — find air column lengths for resonance, calculate speed.\n\n**Light speed**: very hard to measure directly at IGCSE — use known value 3×10⁸ m/s. **Frequency**: oscilloscope — measure time per division × frequency setting, count cycles. **Light experiments**: measure angle of incidence/reflection, critical angle for TIR.",
           },
         ],
@@ -49,6 +91,11 @@ export const lesson43: Lesson = {
         ],
         workedExample: {
           problem: "Wavelength 2cm, frequency 50Hz. Speed?",
+          figure: transverseWaveFigure({
+            wavelength: 4,
+            caption:
+              "$\\lambda = 2\\text{ cm} = 0.02\\text{ m}$, $f = 50\\text{ Hz}$ — convert $\\lambda$ to metres first.",
+          }),
           solution: "v = 50 × 0.02 = 1 m/s.",
         },
       },

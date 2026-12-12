@@ -259,6 +259,72 @@ export const exam45: Lesson = {
             finalAnswer: "5",
           },
         },
+        {
+          id: "edpm2-u4-x5-q8",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The bar is split into 4 equal parts and 2 parts are shaded. Which fraction is the same as the shaded part?",
+          figure: {
+            kind: "geometry",
+            view: { x: [-0.6, 4.6], y: [-0.8, 2.4] },
+            elements: [
+              {
+                t: "polygon",
+                points: [
+                  [0, 0],
+                  [4, 0],
+                  [4, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "none",
+              },
+              ...[1, 2, 3].map((i) => ({
+                t: "segment" as const,
+                from: [i, 0] as [number, number],
+                to: [i, 1.4] as [number, number],
+              })),
+              {
+                t: "region",
+                points: [
+                  [0, 0],
+                  [2, 0],
+                  [2, 1.4],
+                  [0, 1.4],
+                ],
+                fill: "url(#g-amber)",
+              },
+            ],
+            caption: "Two of four equal parts are shaded.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "1/4" },
+              { id: "b", text: "1/2" },
+              { id: "c", text: "2/3" },
+              { id: "d", text: "3/4" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Equivalent fractions",
+                statement: "2/4 is the same as 1/2 — half the bar is shaded.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "2 out of 4 parts is half → 1/2.",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** 1/2",
+            commonErrors: ["Answering 2/4 only — the simplest form is 1/2."],
+          },
+        },
       ],
     },
   ],

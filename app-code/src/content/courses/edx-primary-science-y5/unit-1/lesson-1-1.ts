@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, chainFigure, dataGraph } from "../figures.ts";
 
 export const lesson151: Lesson = {
   id: "edps5-u1-lesson-1-1",
@@ -28,10 +29,32 @@ export const lesson151: Lesson = {
           {
             heading: "Food chain structure",
             body: "**Producers** (plants/algae — make food via photosynthesis) → **primary consumers** (herbivores) → **secondary consumers** (carnivores eating herbivores) → **tertiary consumers** (top predators). **Decomposers** break down dead matter at every level.",
+            figure: chainFigure(
+              ["Producer", "Herbivore", "Carnivore", "Top predator"],
+              {
+                subs: ["makes food", "eats plants", "eats herbivores", "eats carnivores"],
+                caption:
+                  "Energy flows along the arrows — each level eats the one before it.",
+              },
+            ),
           },
           {
             heading: "Energy transfer",
             body: "Only ~10% of energy passes to the next level; 90% lost as heat/movement. This is why food chains rarely exceed 4-5 levels — not enough energy remains for top predators.",
+            figure: acctTable(
+              ["Level", "Energy available (%)"],
+              [
+                ["Producer (plants)", "100"],
+                ["Herbivore", "10"],
+                ["Carnivore", "1"],
+                ["Top predator", "0.1"],
+              ],
+              {
+                title: "Energy pyramid",
+                caption:
+                  "Only about one tenth of the energy is passed to the next level.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -43,6 +66,20 @@ export const lesson151: Lesson = {
           problem: "Why can't food chains be very long?",
           solution:
             "Each level loses ~90% energy, so very little reaches top predators.",
+          figure: acctTable(
+            ["Food chain level", "Energy received"],
+            [
+              ["Grass", "100 units"],
+              ["Grasshopper", "10 units"],
+              ["Frog", "1 unit"],
+              ["Snake", "0.1 units"],
+            ],
+            {
+              title: "Why chains stay short",
+              caption:
+                "By the fourth level almost no energy is left to support another predator.",
+            },
+          ),
         },
       },
       questions: [
@@ -187,10 +224,39 @@ export const lesson151: Lesson = {
           {
             heading: "Ecosystem components",
             body: "An **ecosystem** includes producers, consumers, decomposers plus abiotic factors (sunlight, water, soil, temperature). All interconnected — change one element and others are affected.",
+            figure: acctTable(
+              ["Component", "Examples", "Role"],
+              [
+                ["Producers", "Plants, algae", "Make food by photosynthesis"],
+                ["Consumers", "Animals", "Eat other organisms"],
+                ["Decomposers", "Fungi, bacteria", "Break down dead matter"],
+                ["Abiotic factors", "Sunlight, water, soil, temperature", "Non-living conditions"],
+              ],
+              {
+                title: "Ecosystem components",
+                caption:
+                  "Living parts and non-living conditions interact in every ecosystem.",
+              },
+            ),
           },
           {
             heading: "Human impact",
             body: "Humans affect ecosystems through **pollution**, **habitat destruction**, **overfishing/hunting**, **climate change**, **invasive species**. Conservation protects habitats, reduces pollution, restores populations.",
+            figure: acctTable(
+              ["Human activity", "Effect on ecosystem", "Conservation action"],
+              [
+                ["Pollution", "Kills organisms, poisons food chains", "Reduce waste, clean up"],
+                ["Habitat destruction", "Removes homes and food sources", "Protect habitats, replant"],
+                ["Overfishing/hunting", "Populations fall, chains unbalance", "Set quotas, breeding programmes"],
+                ["Climate change", "Habitats shift and shrink", "Reduce carbon emissions"],
+                ["Invasive species", "Outcompete native species", "Remove or control invasives"],
+              ],
+              {
+                title: "Human impact and response",
+                caption:
+                  "Each damaging activity has a matching conservation response.",
+              },
+            ),
           },
         ],
         keyFormulas: [
@@ -202,6 +268,13 @@ export const lesson151: Lesson = {
           problem: "How does deforestation affect an ecosystem?",
           solution:
             "Destroys habitat, reduces producers, disrupts food chains and increases erosion.",
+          figure: chainFigure(
+            ["Trees removed", "Less food/habitat", "Fewer herbivores", "Predators decline"],
+            {
+              caption:
+                "Deforestation removes the base of the food chain — every level above is affected.",
+            },
+          ),
         },
       },
       questions: [
@@ -329,6 +402,73 @@ export const lesson151: Lesson = {
             finalAnswer:
               "e.g. 'Create protected area; reduce pollution; reintroduce endangered species'",
             commonErrors: ["Ways don't protect."],
+          },
+        },
+        {
+          id: "edps5-u1-ec-q5",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The graph shows the number of otters recorded in a river over five years, before and after a conservation programme began in year 3. Use the graph to answer the questions.",
+          figure: dataGraph(
+            [
+              [1, 12],
+              [2, 10],
+              [3, 14],
+              [4, 22],
+              [5, 30],
+            ],
+            {
+              x: [0, 6],
+              y: [0, 35],
+              label: "otters counted",
+              caption:
+                "Otter numbers each year; the conservation programme started in year 3.",
+            },
+          ),
+          parts: [
+            { label: "a", prompt: "Describe the trend before year 3", marks: 1 },
+            { label: "b", prompt: "Describe the trend after year 3", marks: 1 },
+            { label: "c", prompt: "Link the change to the conservation programme", marks: 1 },
+            { label: "d", prompt: "Suggest one reason otter numbers might fall again", marks: 1 },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Data interpretation",
+                statement: "Read the graph, then link the trend to the intervention.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Numbers fell or stayed low before year 3 (12 → 10).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning: "Numbers rose steadily after year 3 (14 → 22 → 30).",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning: "The rise began when the programme started — it likely helped.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "d",
+                reasoning: "e.g. pollution returns, habitat destroyed, food supply drops.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "Numbers were low/falling before year 3, then rose steadily after the conservation programme began; a valid reason for a future fall",
+            commonErrors: ["No link to the programme.", "Trend described wrongly."],
           },
         },
       ],

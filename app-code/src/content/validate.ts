@@ -1,5 +1,6 @@
 import katex from "katex";
 import { MATH_PATTERN } from "@/components/math-text.tsx";
+import { diagramSpec } from "../explainer/schema.ts";
 import type { Question, Unit } from "./types.ts";
 
 /** Every LaTeX fragment in any text field must render, with no stray control characters. */
@@ -54,11 +55,44 @@ export function unitQuestions(unit: Unit): Question[] {
   return unit.lessons.flatMap((l) => l.concepts.flatMap((c) => c.questions));
 }
 
+/** Collect every `figure` field in the unit (questions, parts, sections, worked examples). */
+function collectFigures(value: unknown, path: string, out: [string, unknown][]): void {
+  if (Array.isArray(value)) {
+    value.forEach((v, i) => collectFigures(v, `${path}[${i}]`, out));
+  } else if (value && typeof value === "object") {
+    for (const [k, v] of Object.entries(value)) {
+      if (k === "figure" && v !== undefined) out.push([`${path}.${k}`, v]);
+      else collectFigures(v, `${path}.${k}`, out);
+    }
+  }
+}
+
+/** Every `figure` field must parse against the diagram schema. */
+export function findFigureErrors(unit: Unit): string[] {
+  const found: [string, unknown][] = [];
+  collectFigures(unit, "unit", found);
+  const errs: string[] = [];
+  for (const [path, fig] of found) {
+    const parsed = diagramSpec.safeParse(fig);
+    if (!parsed.success) {
+      errs.push(
+        `${path}: invalid figure — ${parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ")}`,
+      );
+    }
+  }
+  return errs;
+}
+
 /** All problems found in a unit. An empty array means the unit is valid. */
 export function validateUnit(unit: Unit): string[] {
   const ids = unitQuestions(unit).map((q) => q.id);
   const dupes = ids.filter((id, i) => ids.indexOf(id) !== i).map((id) => `duplicate id ${id}`);
-  return [...dupes, ...findLatexErrors(unit), ...unitQuestions(unit).flatMap(findQuestionErrors)];
+  return [
+    ...dupes,
+    ...findLatexErrors(unit),
+    ...findFigureErrors(unit),
+    ...unitQuestions(unit).flatMap(findQuestionErrors),
+  ];
 }
 
 /** Extra rules for IB units: every question names its exam paper, and Paper 3 is HL only. */

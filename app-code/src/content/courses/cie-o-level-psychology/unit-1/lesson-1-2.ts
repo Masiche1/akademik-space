@@ -248,7 +248,10 @@ export const lesson12: Lesson = {
               { id: "a", text: "poor memory" },
               { id: "b", text: "focus on oneself only" },
               { id: "c", text: "lack of language" },
-              { id: "d", text: "inability to see another person's perspective" },
+              {
+                id: "d",
+                text: "inability to see another person's perspective",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -267,7 +270,8 @@ export const lesson12: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(d)** inability to see another person's perspective",
+            finalAnswer:
+              "**(d)** inability to see another person's perspective",
             commonErrors: ["Thinking it means selfishness."],
           },
         },
@@ -310,7 +314,10 @@ export const lesson12: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "fitting new information into an existing schema" },
+              {
+                id: "a",
+                text: "fitting new information into an existing schema",
+              },
               { id: "b", text: "copying another's behaviour" },
               { id: "c", text: "forgetting old information" },
               { id: "d", text: "changing a schema to fit new information" },
@@ -332,7 +339,8 @@ export const lesson12: Lesson = {
                 markCode: "AO1",
               },
             ],
-            finalAnswer: "**(a)** fitting new information into an existing schema",
+            finalAnswer:
+              "**(a)** fitting new information into an existing schema",
             commonErrors: ["Confusing with accommodation."],
           },
         },
@@ -347,7 +355,8 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Concrete operational",
-                statement: "Logical thinking about concrete objects; conservation achieved.",
+                statement:
+                  "Logical thinking about concrete objects; conservation achieved.",
               },
             ],
             steps: [
@@ -392,7 +401,11 @@ export const lesson12: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Formal operational ~11+.", marks: 1, markCode: "AO1" },
+              {
+                reasoning: "Formal operational ~11+.",
+                marks: 1,
+                markCode: "AO1",
+              },
             ],
             finalAnswer: "**(a)** 11",
             commonErrors: ["Confusing stage ages."],
@@ -453,9 +466,7 @@ export const lesson12: Lesson = {
                 statement: "Cannot adopt another's viewpoint.",
               },
             ],
-            steps: [
-              { reasoning: "Egocentrism.", marks: 1, markCode: "AO1" },
-            ],
+            steps: [{ reasoning: "Egocentrism.", marks: 1, markCode: "AO1" }],
             finalAnswer: "**(d)** egocentrism",
             commonErrors: ["Confusing with centration."],
           },
@@ -470,7 +481,11 @@ export const lesson12: Lesson = {
             { label: "b", prompt: "Assimilation vs accommodation?", marks: 2 },
             { label: "c", prompt: "Conservation — what and when?", marks: 2 },
             { label: "d", prompt: "Two criticisms of Piaget?", marks: 2 },
-            { label: "e", prompt: "How has Piaget influenced education?", marks: 2 },
+            {
+              label: "e",
+              prompt: "How has Piaget influenced education?",
+              marks: 2,
+            },
           ],
           response: { type: "open" },
           markscheme: {
@@ -478,7 +493,8 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Piaget",
-                statement: "Concepts+processes+conservation+evaluation+application.",
+                statement:
+                  "Concepts+processes+conservation+evaluation+application.",
               },
             ],
             steps: [
@@ -494,7 +510,12 @@ export const lesson12: Lesson = {
                 marks: 1,
                 markCode: "AO1",
               },
-              { part: "b", reasoning: "Distinction clear.", marks: 1, markCode: "AO2" },
+              {
+                part: "b",
+                reasoning: "Distinction clear.",
+                marks: 1,
+                markCode: "AO2",
+              },
               {
                 part: "c",
                 reasoning: "Quantity unchanged despite appearance.",
@@ -509,7 +530,8 @@ export const lesson12: Lesson = {
               },
               {
                 part: "d",
-                reasoning: "Any two criticisms (fixed stages/cultural bias/underestimates).",
+                reasoning:
+                  "Any two criticisms (fixed stages/cultural bias/underestimates).",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -661,9 +683,7 @@ export const lesson12: Lesson = {
                 statement: "Achieved in sensorimotor stage (~8 months).",
               },
             ],
-            steps: [
-              { reasoning: "Sensorimotor.", marks: 1, markCode: "AO1" },
-            ],
+            steps: [{ reasoning: "Sensorimotor.", marks: 1, markCode: "AO1" }],
             finalAnswer: "**(c)** sensorimotor",
             commonErrors: ["Confusing stage ages."],
           },
@@ -979,7 +999,8 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Kohlberg levels",
-                statement: "Pre-conventional=self-interest; conventional=social rules.",
+                statement:
+                  "Pre-conventional=self-interest; conventional=social rules.",
               },
             ],
             steps: [
@@ -989,11 +1010,16 @@ export const lesson12: Lesson = {
                 markCode: "AO1",
               },
               {
-                reasoning: "Conventional: follow rules and expectations of others.",
+                reasoning:
+                  "Conventional: follow rules and expectations of others.",
                 marks: 1,
                 markCode: "AO1",
               },
-              { reasoning: "Contrast clearly explained.", marks: 1, markCode: "AO2" },
+              {
+                reasoning: "Contrast clearly explained.",
+                marks: 1,
+                markCode: "AO2",
+              },
             ],
             finalAnswer:
               "Pre-conventional reasoning focuses on self-interest (avoiding punishment, gaining rewards); conventional reasoning follows social rules and expectations.",
@@ -1045,12 +1071,14 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Secure attachment effects",
-                statement: "Confidence, independence, better relationships, emotional regulation.",
+                statement:
+                  "Confidence, independence, better relationships, emotional regulation.",
               },
             ],
             steps: [
               {
-                reasoning: "Any two effects (confidence/independence/better relationships).",
+                reasoning:
+                  "Any two effects (confidence/independence/better relationships).",
                 marks: 1,
                 markCode: "AO1",
               },
@@ -1226,7 +1254,8 @@ export const lesson12: Lesson = {
               {
                 kind: "principle",
                 name: "Caregiver role",
-                statement: "Consistent vs inconsistent care determines attachment style.",
+                statement:
+                  "Consistent vs inconsistent care determines attachment style.",
               },
             ],
             steps: [

@@ -7,6 +7,7 @@ export const unit2: Unit = {
   id: "myps2-u2",
   code: "2",
   title: "The Human Body",
-  description: "Investigate nutrition, food tests and digestion, breathing, gas exchange and the effects of smoking, the heart and circulation during exercise, human reproduction and puberty, and how microorganisms, the immune system, vaccination and antibiotics shape public health.",
+  description:
+    "Investigate nutrition, food tests and digestion, breathing, gas exchange and the effects of smoking, the heart and circulation during exercise, human reproduction and puberty, and how microorganisms, the immune system, vaccination and antibiotics shape public health.",
   lessons: [lesson21, lesson22, lesson23],
 };

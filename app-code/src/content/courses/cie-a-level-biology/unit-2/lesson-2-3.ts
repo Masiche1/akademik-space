@@ -1,4 +1,13 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  compareTables,
+  enzymeFigure,
+  enzymeRateFigure,
+  enzymeTempFigure,
+  processFigure,
+  waterFigure,
+} from "../figures.ts";
 
 export const lesson223b: Lesson = {
   id: "cial-b-u2-lesson-2-3",
@@ -41,14 +50,40 @@ export const lesson223b: Lesson = {
         sections: [
           {
             heading: "Hydrogen bonding",
+            figure: waterFigure(
+              "Polar water — hydrogen bonds between δ+ H and δ− O",
+            ),
             body: "Water is polar: O is δ−, H is δ+. Hydrogen bonds form between molecules — weak individually but numerous collectively. This gives water unusual properties.",
           },
           {
             heading: "Biological properties",
+            figure: waterFigure(
+              "High specific heat, latent heat, cohesion and ice floats",
+            ),
             body: "High specific heat capacity: buffers temperature (metabolism, climate). High latent heat of vaporisation: cooling by evaporation (sweating). Cohesion: water rises in xylem; surface tension. Ice floats: insulates water below. Universal solvent: dissolves ions/polar molecules.",
           },
           {
             heading: "Metabolic role",
+            figure: processFigure(
+              [
+                {
+                  title: "Reactant",
+                  subtitle: "Hydrolysis & photosynthesis consume water",
+                  icon: "droplets",
+                },
+                {
+                  title: "Product",
+                  subtitle: "Condensation & respiration release water",
+                  icon: "repeat",
+                },
+                {
+                  title: "Medium",
+                  subtitle: "Lubricates and transports substances",
+                  icon: "flask",
+                },
+              ],
+              { caption: "Water in metabolism" },
+            ),
             body: "Water is a reactant in hydrolysis and photosynthesis; a product of condensation and respiration. It also lubricates, transports substances and provides a medium for reactions.",
           },
         ],
@@ -61,6 +96,9 @@ export const lesson223b: Lesson = {
         ],
         workedExample: {
           problem: "Why does sweating cool the body?",
+          figure: waterFigure(
+            "Evaporation absorbs latent heat of vaporisation from the skin",
+          ),
           solution:
             "Water evaporates — needs latent heat of vaporisation drawn from skin → cooling.",
         },
@@ -246,8 +284,14 @@ export const lesson223b: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Only oxygen is charged" },
-              { id: "b", text: "$\\delta^-$ on hydrogen and $\\delta^+$ on oxygen" },
-              { id: "c", text: "$\\delta^-$ on oxygen and $\\delta^+$ on each hydrogen" },
+              {
+                id: "b",
+                text: "$\\delta^-$ on hydrogen and $\\delta^+$ on oxygen",
+              },
+              {
+                id: "c",
+                text: "$\\delta^-$ on oxygen and $\\delta^+$ on each hydrogen",
+              },
               { id: "d", text: "No partial charges" },
             ],
             correctChoiceId: "c",
@@ -257,11 +301,17 @@ export const lesson223b: Lesson = {
               {
                 kind: "definition",
                 name: "Water polarity",
-                statement: "Oxygen is $\\delta^-$ and each hydrogen is $\\delta^+$ because oxygen is more electronegative.",
+                statement:
+                  "Oxygen is $\\delta^-$ and each hydrogen is $\\delta^+$ because oxygen is more electronegative.",
               },
             ],
             steps: [
-              { reasoning: "Oxygen attracts bonding electrons, becoming slightly negative.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Oxygen attracts bonding electrons, becoming slightly negative.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** $\\delta^-$ oxygen, $\\delta^+$ hydrogen",
             commonErrors: ["Reversing the signs of the partial charges."],
@@ -287,11 +337,17 @@ export const lesson223b: Lesson = {
               {
                 kind: "definition",
                 name: "Specific heat capacity",
-                statement: "Water absorbs much heat before warming, buffering temperature changes.",
+                statement:
+                  "Water absorbs much heat before warming, buffering temperature changes.",
               },
             ],
             steps: [
-              { reasoning: "High specific heat capacity stabilises temperature.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "High specific heat capacity stabilises temperature.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** High specific heat capacity",
             commonErrors: ["Choosing low density, which relates to ice."],
@@ -305,7 +361,10 @@ export const lesson223b: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Water absorbs latent heat from the skin as it evaporates" },
+              {
+                id: "a",
+                text: "Water absorbs latent heat from the skin as it evaporates",
+              },
               { id: "b", text: "Hydrogen bonds release heat" },
               { id: "c", text: "Water freezes on the skin" },
               { id: "d", text: "Sweat releases oxygen onto the skin" },
@@ -317,11 +376,17 @@ export const lesson223b: Lesson = {
               {
                 kind: "principle",
                 name: "Latent heat of vaporisation",
-                statement: "Evaporation requires energy, drawn from surrounding tissues.",
+                statement:
+                  "Evaporation requires energy, drawn from surrounding tissues.",
               },
             ],
             steps: [
-              { reasoning: "Latent heat is taken from the skin during evaporation.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Latent heat is taken from the skin during evaporation.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Latent heat absorbed from skin",
             commonErrors: ["Saying sweat adds heat rather than absorbing it."],
@@ -347,11 +412,16 @@ export const lesson223b: Lesson = {
               {
                 kind: "principle",
                 name: "Cohesion",
-                statement: "Hydrogen bonds between water molecules allow continuous columns in xylem.",
+                statement:
+                  "Hydrogen bonds between water molecules allow continuous columns in xylem.",
               },
             ],
             steps: [
-              { reasoning: "Cohesion supports transpiration pull in plants.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Cohesion supports transpiration pull in plants.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Water movement in xylem",
             commonErrors: ["Confusing cohesion with adhesion alone."],
@@ -366,7 +436,10 @@ export const lesson223b: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "It removes all dissolved oxygen" },
-              { id: "b", text: "It insulates the water beneath and slows freezing" },
+              {
+                id: "b",
+                text: "It insulates the water beneath and slows freezing",
+              },
               { id: "c", text: "It prevents photosynthesis" },
               { id: "d", text: "It increases the density of water below" },
             ],
@@ -377,27 +450,37 @@ export const lesson223b: Lesson = {
               {
                 kind: "principle",
                 name: "Ice insulation",
-                statement: "Less-dense ice floats and insulates underlying water from cold air.",
+                statement:
+                  "Less-dense ice floats and insulates underlying water from cold air.",
               },
             ],
             steps: [
-              { reasoning: "Floating ice reduces heat loss from water below.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Floating ice reduces heat loss from water below.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Insulates water beneath",
-            commonErrors: ["Thinking ice sinks and freezes the whole water body."],
+            commonErrors: [
+              "Thinking ice sinks and freezes the whole water body.",
+            ],
           },
         },
         {
           id: "cial-b-u2-wp-q10",
           difficulty: "challenge",
-            totalMarks: 1,
+          totalMarks: 1,
           stem: "Why is water described as a universal solvent for biological reactions?",
           response: {
             type: "mcq",
             choices: [
               { id: "a", text: "It reacts with every substance" },
               { id: "b", text: "It has no dipole" },
-              { id: "c", text: "Its polarity dissolves ions and polar molecules" },
+              {
+                id: "c",
+                text: "Its polarity dissolves ions and polar molecules",
+              },
               { id: "d", text: "It cannot dissolve non-polar molecules" },
             ],
             correctChoiceId: "c",
@@ -407,11 +490,17 @@ export const lesson223b: Lesson = {
               {
                 kind: "definition",
                 name: "Solvent properties",
-                statement: "Polar water dissolves ions and polar solutes needed for metabolism.",
+                statement:
+                  "Polar water dissolves ions and polar solutes needed for metabolism.",
               },
             ],
             steps: [
-              { reasoning: "Polarity allows water to interact with charged and polar species.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Polarity allows water to interact with charged and polar species.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Dissolves ions and polar molecules",
             commonErrors: ["Claiming water dissolves everything equally."],
@@ -422,6 +511,9 @@ export const lesson223b: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Calculate the energy needed to raise the temperature of $50\\ \\text{g}$ of water by $10^\\circ\\text{C}$, using a specific heat capacity of 4.18 J g⁻¹ °C⁻¹.",
+          figure: waterFigure(
+            "Specific heat capacity — energy absorbed raises temperature slowly",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 2090 }],
@@ -435,8 +527,16 @@ export const lesson223b: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$E=50 \\times 4.18 \\times 10 = 2090$ J.", marks: 1, markCode: "M" },
-              { reasoning: "The required energy is 2090 J.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$E=50 \\times 4.18 \\times 10 = 2090$ J.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The required energy is 2090 J.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "2090 J",
             commonErrors: ["Using mass in kilograms without converting units."],
@@ -447,6 +547,9 @@ export const lesson223b: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "Using a latent heat of vaporisation of $2260\\ \\text{J g}^{-1}$, calculate the energy absorbed when $5\\ \\text{g}$ of water evaporates.",
+          figure: waterFigure(
+            "Latent heat of vaporisation — energy absorbed during evaporation",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 11300 }],
@@ -456,15 +559,26 @@ export const lesson223b: Lesson = {
               {
                 kind: "formula",
                 name: "Latent heat",
-                statement: "Energy $=$ mass $\\times$ latent heat of vaporisation.",
+                statement:
+                  "Energy $=$ mass $\\times$ latent heat of vaporisation.",
               },
             ],
             steps: [
-              { reasoning: "$E=5 \\times 2260 = 11300$ J.", marks: 1, markCode: "M" },
-              { reasoning: "The absorbed energy is 11300 J.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$E=5 \\times 2260 = 11300$ J.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The absorbed energy is 11300 J.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "11300 J",
-            commonErrors: ["Multiplying by specific heat capacity instead of latent heat."],
+            commonErrors: [
+              "Multiplying by specific heat capacity instead of latent heat.",
+            ],
           },
         },
         {
@@ -472,6 +586,9 @@ export const lesson223b: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "If $2090\\ \\text{J}$ of heat is added to $100\\ \\text{g}$ of water with specific heat capacity 4.18 J g⁻¹ °C⁻¹, calculate the temperature rise in °C.",
+          figure: waterFigure(
+            "Energy = mcΔT — rearranged to find the temperature rise",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 5 }],
@@ -485,8 +602,17 @@ export const lesson223b: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$\\Delta T=2090/(100 \\times 4.18)=5^\\circ\\text{C}$.", marks: 1, markCode: "M" },
-              { reasoning: "The temperature rise is $5^\\circ\\text{C}$.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "$\\Delta T=2090/(100 \\times 4.18)=5^\\circ\\text{C}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The temperature rise is $5^\\circ\\text{C}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "$5^\\circ\\text{C}$",
             commonErrors: ["Multiplying energy by mass instead of dividing."],
@@ -497,6 +623,9 @@ export const lesson223b: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "Calculate the energy absorbed when $10\\ \\text{g}$ of water evaporates, using a latent heat of vaporisation of $2260\\ \\text{J g}^{-1}$.",
+          figure: waterFigure(
+            "Latent heat of vaporisation applies per gram evaporated",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 22600 }],
@@ -506,12 +635,21 @@ export const lesson223b: Lesson = {
               {
                 kind: "formula",
                 name: "Latent heat",
-                statement: "Energy $=$ mass $\\times$ latent heat of vaporisation.",
+                statement:
+                  "Energy $=$ mass $\\times$ latent heat of vaporisation.",
               },
             ],
             steps: [
-              { reasoning: "$E=10 \\times 2260 = 22600$ J.", marks: 1, markCode: "M" },
-              { reasoning: "The absorbed energy is 22600 J.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$E=10 \\times 2260 = 22600$ J.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The absorbed energy is 22600 J.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "22600 J",
             commonErrors: ["Using 4.18 J/g/°C instead of latent heat."],
@@ -522,6 +660,9 @@ export const lesson223b: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "A student evaporates $2\\ \\text{g}$ of water from skin using a latent heat of vaporisation of $2260\\ \\text{J g}^{-1}$. Calculate the heat removed from the skin in joules.",
+          figure: waterFigure(
+            "Sweating — evaporation removes latent heat from the skin",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 4520 }],
@@ -531,12 +672,21 @@ export const lesson223b: Lesson = {
               {
                 kind: "formula",
                 name: "Latent heat",
-                statement: "Heat removed $=$ mass evaporated $\\times$ latent heat of vaporisation.",
+                statement:
+                  "Heat removed $=$ mass evaporated $\\times$ latent heat of vaporisation.",
               },
             ],
             steps: [
-              { reasoning: "$E=2 \\times 2260 = 4520$ J.", marks: 1, markCode: "M" },
-              { reasoning: "The heat removed is 4520 J.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$E=2 \\times 2260 = 4520$ J.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The heat removed is 4520 J.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4520 J",
             commonErrors: ["Treating evaporation as releasing heat."],
@@ -553,15 +703,31 @@ export const lesson223b: Lesson = {
               {
                 kind: "principle",
                 name: "Hydrogen bonding",
-                statement: "Extensive hydrogen bonds must be weakened or broken during warming and vaporisation.",
+                statement:
+                  "Extensive hydrogen bonds must be weakened or broken during warming and vaporisation.",
               },
             ],
             steps: [
-              { reasoning: "Water molecules are linked by many hydrogen bonds.", marks: 1, markCode: "M" },
-              { reasoning: "Energy is needed to weaken bonds for temperature rise and to break them fully for evaporation.", marks: 1, markCode: "M" },
-              { reasoning: "This gives high specific heat capacity and high latent heat.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Water molecules are linked by many hydrogen bonds.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Energy is needed to weaken bonds for temperature rise and to break them fully for evaporation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This gives high specific heat capacity and high latent heat.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Hydrogen bonds absorb energy during warming and evaporation, raising heat capacity and latent heat.",
+            finalAnswer:
+              "Hydrogen bonds absorb energy during warming and evaporation, raising heat capacity and latent heat.",
             commonErrors: ["Saying hydrogen bonds are strong covalent bonds."],
           },
         },
@@ -575,14 +741,41 @@ export const lesson223b: Lesson = {
         sections: [
           {
             heading: "Lock and key",
+            figure: enzymeFigure({
+              caption: "Lock and key — active site complementary to substrate",
+            }),
             body: "Enzymes are specific: active site shape complements substrate (lock and key model). Enzyme-substrate complex forms → reaction → products released; enzyme unchanged. Lower activation energy → faster reaction.",
           },
           {
             heading: "Rate factors",
+            figure: enzymeRateFigure(
+              "Rate rises with substrate concentration then plateaus at Vmax",
+            ),
             body: "Temperature: rate rises to optimum (~40°C human enzymes) then falls — denaturation. pH: optimum varies (pepsin ~2, trypsin ~8). Substrate concentration: rises then plateaus (saturation). Enzyme concentration: linear until substrate limits.",
           },
           {
             heading: "Inhibition",
+            figure: compareTables(
+              {
+                title: "Competitive inhibitor",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Binds", "Active site"],
+                  ["Resembles", "Substrate"],
+                  ["Overcome by", "More substrate"],
+                ],
+              },
+              {
+                title: "Non-competitive inhibitor",
+                columns: ["Feature", "Detail"],
+                rows: [
+                  ["Binds", "Site other than active site"],
+                  ["Effect", "Changes active site shape"],
+                  ["Overcome by", "Cannot be overcome"],
+                ],
+              },
+              { caption: "Types of enzyme inhibition" },
+            ),
             body: "Competitive inhibitor: resembles substrate, blocks active site — overcome by more substrate. Non-competitive: binds elsewhere, changes active site shape — cannot overcome. Control of metabolism.",
           },
         ],
@@ -596,6 +789,9 @@ export const lesson223b: Lesson = {
         workedExample: {
           problem:
             "Why does enzyme rate plateau at high substrate concentration?",
+          figure: enzymeRateFigure(
+            "All active sites occupied — rate limited by enzyme concentration (Vmax)",
+          ),
           solution:
             "All active sites occupied — enzyme saturated; rate limited by enzyme concentration.",
         },
@@ -811,11 +1007,16 @@ export const lesson223b: Lesson = {
               {
                 kind: "definition",
                 name: "Enzyme",
-                statement: "Enzymes are biological catalysts that are not consumed in the reaction.",
+                statement:
+                  "Enzymes are biological catalysts that are not consumed in the reaction.",
               },
             ],
             steps: [
-              { reasoning: "The enzyme is regenerated unchanged.", marks: 1, markCode: "B" },
+              {
+                reasoning: "The enzyme is regenerated unchanged.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Unchanged and reusable",
             commonErrors: ["Thinking enzymes are used up."],
@@ -841,11 +1042,16 @@ export const lesson223b: Lesson = {
               {
                 kind: "definition",
                 name: "Active site",
-                statement: "The active site is the region complementary to the substrate.",
+                statement:
+                  "The active site is the region complementary to the substrate.",
               },
             ],
             steps: [
-              { reasoning: "Substrate binding is specific to the active site.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Substrate binding is specific to the active site.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(a)** Active site",
             commonErrors: ["Saying enzymes bind substrates anywhere."],
@@ -862,7 +1068,10 @@ export const lesson223b: Lesson = {
               { id: "a", text: "Any substrate can enter any enzyme" },
               { id: "b", text: "Substrate shape is irrelevant" },
               { id: "c", text: "Enzymes change shape randomly" },
-              { id: "d", text: "The active site shape exactly fits the substrate" },
+              {
+                id: "d",
+                text: "The active site shape exactly fits the substrate",
+              },
             ],
             correctChoiceId: "d",
           },
@@ -871,11 +1080,16 @@ export const lesson223b: Lesson = {
               {
                 kind: "principle",
                 name: "Lock and key",
-                statement: "The active site is complementary to a specific substrate.",
+                statement:
+                  "The active site is complementary to a specific substrate.",
               },
             ],
             steps: [
-              { reasoning: "Complementary shapes give specificity.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Complementary shapes give specificity.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Active site fits substrate",
             commonErrors: ["Ignoring shape complementarity."],
@@ -891,7 +1105,10 @@ export const lesson223b: Lesson = {
             choices: [
               { id: "a", text: "The active site becomes larger" },
               { id: "b", text: "More product is formed" },
-              { id: "c", text: "Heat disrupts bonds maintaining the enzyme's 3D shape" },
+              {
+                id: "c",
+                text: "Heat disrupts bonds maintaining the enzyme's 3D shape",
+              },
               { id: "d", text: "Substrate molecules disappear" },
             ],
             correctChoiceId: "c",
@@ -901,14 +1118,22 @@ export const lesson223b: Lesson = {
               {
                 kind: "principle",
                 name: "Denaturation",
-                statement: "Above optimum, thermal disruption unfolds the enzyme and deforms the active site.",
+                statement:
+                  "Above optimum, thermal disruption unfolds the enzyme and deforms the active site.",
               },
             ],
             steps: [
-              { reasoning: "Loss of tertiary structure prevents substrate binding.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Loss of tertiary structure prevents substrate binding.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(c)** Bonds disrupted; shape lost",
-            commonErrors: ["Saying the enzyme is destroyed permanently in all cases."],
+            commonErrors: [
+              "Saying the enzyme is destroyed permanently in all cases.",
+            ],
           },
         },
         {
@@ -920,7 +1145,10 @@ export const lesson223b: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Higher pH always increases activity" },
-              { id: "b", text: "Each enzyme has an optimum pH and activity falls away from it" },
+              {
+                id: "b",
+                text: "Each enzyme has an optimum pH and activity falls away from it",
+              },
               { id: "c", text: "pH has no effect" },
               { id: "d", text: "All enzymes have optimum pH 7" },
             ],
@@ -931,11 +1159,16 @@ export const lesson223b: Lesson = {
               {
                 kind: "principle",
                 name: "pH optimum",
-                statement: "Enzymes have characteristic optimum pH values; extremes can denature them.",
+                statement:
+                  "Enzymes have characteristic optimum pH values; extremes can denature them.",
               },
             ],
             steps: [
-              { reasoning: "Activity is maximal near optimum pH.", marks: 1, markCode: "B" },
+              {
+                reasoning: "Activity is maximal near optimum pH.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(b)** Optimum pH varies by enzyme",
             commonErrors: ["Assuming all enzymes work best at pH 7."],
@@ -961,11 +1194,17 @@ export const lesson223b: Lesson = {
               {
                 kind: "definition",
                 name: "Non-competitive inhibition",
-                statement: "Non-competitive inhibitors bind away from the active site and alter enzyme shape.",
+                statement:
+                  "Non-competitive inhibitors bind away from the active site and alter enzyme shape.",
               },
             ],
             steps: [
-              { reasoning: "Non-competitive binding changes active-site shape indirectly.", marks: 1, markCode: "B" },
+              {
+                reasoning:
+                  "Non-competitive binding changes active-site shape indirectly.",
+                marks: 1,
+                markCode: "B",
+              },
             ],
             finalAnswer: "**(d)** Non-competitive inhibitor",
             commonErrors: ["Confusing it with competitive inhibition."],
@@ -976,6 +1215,9 @@ export const lesson223b: Lesson = {
           difficulty: "foundation",
           totalMarks: 2,
           stem: "Pepsin has an optimum pH of 2 and trypsin an optimum pH of 8. Calculate the difference between their optimum pH values.",
+          figure: enzymeFigure({
+            caption: "Each enzyme has its own optimum pH",
+          }),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 6 }],
@@ -990,7 +1232,11 @@ export const lesson223b: Lesson = {
             ],
             steps: [
               { reasoning: "$8-2=6$ pH units.", marks: 1, markCode: "M" },
-              { reasoning: "The difference is 6 pH units.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The difference is 6 pH units.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "6 pH units",
             commonErrors: ["Adding the pH values instead of subtracting."],
@@ -1001,6 +1247,9 @@ export const lesson223b: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "An enzyme-catalysed reaction has rate 10 units min$^{-1}$ at $20^\\circ\\text{C}$ and 30 units min$^{-1}$ at its optimum. Calculate the increase in rate at the optimum.",
+          figure: enzymeTempFigure(
+            "Rate rises to the optimum temperature then falls",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 20 }],
@@ -1010,12 +1259,21 @@ export const lesson223b: Lesson = {
               {
                 kind: "formula",
                 name: "Rate difference",
-                statement: "Increase $=$ optimum rate $-$ lower-temperature rate.",
+                statement:
+                  "Increase $=$ optimum rate $-$ lower-temperature rate.",
               },
             ],
             steps: [
-              { reasoning: "$30-10=20$ units min$^{-1}$.", marks: 1, markCode: "M" },
-              { reasoning: "The rate increases by 20 units min$^{-1}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$30-10=20$ units min$^{-1}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The rate increases by 20 units min$^{-1}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "20 units min$^{-1}$",
             commonErrors: ["Dividing rates instead of finding the increase."],
@@ -1026,6 +1284,7 @@ export const lesson223b: Lesson = {
           difficulty: "core",
           totalMarks: 2,
           stem: "A reaction produces $180\\ \\text{units}$ of product in 3 minutes. What is the average rate in units min$^{-1}$?",
+          figure: enzymeRateFigure("Rate = product formed per unit time"),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 60 }],
@@ -1035,12 +1294,21 @@ export const lesson223b: Lesson = {
               {
                 kind: "formula",
                 name: "Rate calculation",
-                statement: "Average rate $=$ total product formed $\\div$ time.",
+                statement:
+                  "Average rate $=$ total product formed $\\div$ time.",
               },
             ],
             steps: [
-              { reasoning: "$180 \\div 3 = 60$ units min$^{-1}$.", marks: 1, markCode: "M" },
-              { reasoning: "The average rate is 60 units min$^{-1}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$180 \\div 3 = 60$ units min$^{-1}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The average rate is 60 units min$^{-1}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "60 units min$^{-1}$",
             commonErrors: ["Multiplying product by time instead of dividing."],
@@ -1051,6 +1319,9 @@ export const lesson223b: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "At substrate concentration 2 mmol dm$^{-3}$, the reaction rate is half its maximum. If substrate concentration is doubled to 4 mmol dm$^{-3}$, what is the new substrate concentration in mmol dm$^{-3}$?",
+          figure: enzymeRateFigure(
+            "Half Vmax occurs at half-saturation substrate concentration",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 4 }],
@@ -1060,12 +1331,21 @@ export const lesson223b: Lesson = {
               {
                 kind: "formula",
                 name: "Concentration doubling",
-                statement: "New concentration $=$ original concentration $\\times 2$.",
+                statement:
+                  "New concentration $=$ original concentration $\\times 2$.",
               },
             ],
             steps: [
-              { reasoning: "The original concentration is 2 mmol dm$^{-3}$.", marks: 1, markCode: "M" },
-              { reasoning: "$2 \\times 2 = 4$ mmol dm$^{-3}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "The original concentration is 2 mmol dm$^{-3}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "$2 \\times 2 = 4$ mmol dm$^{-3}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "4 mmol dm$^{-3}$",
             commonErrors: ["Doubling twice and answering 8."],
@@ -1076,6 +1356,9 @@ export const lesson223b: Lesson = {
           difficulty: "challenge",
           totalMarks: 2,
           stem: "An enzyme rate rises from 25 units min$^{-1}$ to 50 units min$^{-1}$ when enzyme concentration is doubled. Calculate the absolute increase in rate.",
+          figure: enzymeRateFigure(
+            "Rate increases linearly with enzyme concentration while substrate is in excess",
+          ),
           response: {
             type: "numeric",
             parts: [{ label: "a", answer: 25 }],
@@ -1089,11 +1372,21 @@ export const lesson223b: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "$50-25=25$ units min$^{-1}$.", marks: 1, markCode: "M" },
-              { reasoning: "The increase is 25 units min$^{-1}$.", marks: 1, markCode: "A" },
+              {
+                reasoning: "$50-25=25$ units min$^{-1}$.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "The increase is 25 units min$^{-1}$.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "25 units min$^{-1}$",
-            commonErrors: ["Answering the final rate rather than the increase."],
+            commonErrors: [
+              "Answering the final rate rather than the increase.",
+            ],
           },
         },
         {
@@ -1107,16 +1400,123 @@ export const lesson223b: Lesson = {
               {
                 kind: "principle",
                 name: "Competitive inhibition",
-                statement: "A competitive inhibitor resembles substrate and competes for the active site.",
+                statement:
+                  "A competitive inhibitor resembles substrate and competes for the active site.",
               },
             ],
             steps: [
-              { reasoning: "Competitive inhibitors occupy active sites and block substrate binding.", marks: 1, markCode: "M" },
-              { reasoning: "Increasing substrate concentration makes substrate more likely to bind active sites.", marks: 1, markCode: "M" },
-              { reasoning: "At sufficiently high substrate concentration, inhibition is overcome.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Competitive inhibitors occupy active sites and block substrate binding.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Increasing substrate concentration makes substrate more likely to bind active sites.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "At sufficiently high substrate concentration, inhibition is overcome.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "More substrate outcompetes the inhibitor for active sites.",
+            finalAnswer:
+              "More substrate outcompetes the inhibitor for active sites.",
             commonErrors: ["Saying competitive inhibition cannot be overcome."],
+          },
+        },
+        {
+          id: "ciealb-u2-water-enzymes-q17",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The table shows how the rate of an enzyme-catalysed reaction changes with substrate concentration.",
+          figure: acctTable(
+            ["Substrate concentration (mmol dm⁻³)", "Rate (units min⁻¹)"],
+            [
+              ["1", "10"],
+              ["2", "15"],
+              ["4", "19"],
+              ["8", "20"],
+              ["16", "20"],
+            ],
+            { caption: "Rate vs substrate concentration" },
+          ),
+          parts: [
+            {
+              label: "a",
+              prompt: "State the maximum (Vmax) rate shown in the table.",
+              marks: 1,
+            },
+            {
+              label: "b",
+              prompt:
+                "Calculate the increase in rate when substrate concentration rises from 2 to 4 mmol dm⁻³.",
+              marks: 1,
+            },
+            {
+              label: "c",
+              prompt:
+                "Explain why the rate stops increasing at high substrate concentration.",
+              marks: 1,
+            },
+            {
+              label: "d",
+              prompt:
+                "A competitive inhibitor is added. State one change to the table that would be expected and explain your answer.",
+              marks: 1,
+            },
+          ],
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "principle",
+                name: "Enzyme kinetics",
+                statement:
+                  "Rate plateaus at Vmax when all active sites are saturated; competitive inhibitors compete for the active site.",
+              },
+            ],
+            steps: [
+              {
+                part: "a",
+                reasoning: "Rate levels off at 20 units min⁻¹.",
+                working: "\\text{V}_{\\max} = 20\\ \\text{units min}^{-1}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "$19-15=4$ units min⁻¹.",
+                working: "19-15 = 4\\ \\text{units min}^{-1}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "All active sites are occupied — the enzyme is saturated, so rate is limited by enzyme concentration.",
+                working: "\\text{saturation} \\to \\text{V}_{\\max}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "d",
+                reasoning:
+                  "Rates at each substrate concentration would be lower, but Vmax is unchanged because more substrate can outcompete the inhibitor.",
+                working: "\\text{lower rate at same [S]; same V}_{\\max}",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer:
+              "(a) 20 units min⁻¹ (b) 4 units min⁻¹ (c) all active sites occupied — enzyme saturated (d) lower rates at each substrate concentration, but Vmax unchanged",
+            commonErrors: [
+              "Saying competitive inhibition lowers Vmax — it does not.",
+            ],
           },
         },
       ],

@@ -7,6 +7,7 @@ export const unit1: Unit = {
   id: "myl3u1",
   code: "1",
   title: "Literary and Non-Literary Texts",
-  description: "Distinguish fiction from non-fiction, read articles and reports critically, and make deeper inferences from both.",
+  description:
+    "Distinguish fiction from non-fiction, read articles and reports critically, and make deeper inferences from both.",
   lessons: [lesson11, lesson12, lesson13],
 };

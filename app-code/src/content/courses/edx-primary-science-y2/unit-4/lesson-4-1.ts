@@ -1,4 +1,5 @@
 import type { Lesson } from "../../../types.ts";
+import { acctTable, dataGraph, plantFigure, processFigure, soundFigure } from "../figures.ts";
 
 export const lesson41: Lesson = {
   id: "edps2-u4-lesson-4-1",
@@ -31,10 +32,12 @@ export const lesson41: Lesson = {
           {
             heading: "Question to test",
             body: "Good investigations start with a clear question: 'Which material is the best insulator?' Not 'Is insulation good?' — that's too vague. Your question tells you what to measure and what to keep the same.",
+            figure: processFigure([{"title":"Good investigations start with a cl…","icon":"arrow-right"},{"title":"' Not 'Is insulation good?","icon":"flask"},{"title":"' — that's too vague.","icon":"check-circle"},{"title":"Your question tells you what to mea…","icon":"book-open"}], { caption: "Question to test" }),
           },
           {
             heading: "Variables",
             body: "There are three types: the variable you CHANGE (independent), what you MEASURE (dependent), and what you KEEP THE SAME (controlled). For 'Does temperature affect how fast ice melts?': change = temperature, measure = melting time, keep same = ice size, container.",
+            figure: acctTable(["Key point"], [["There are three types: the variable you CHANGE (independent), what you MEASURE…"],["For 'Does temperature affect how fast ice melts?"],["': change = temperature, measure = melting time, keep same = ice size, containe…"]], { caption: "Variables" }),
           },
         ],
         keyFormulas: [
@@ -46,6 +49,7 @@ export const lesson41: Lesson = {
         workedExample: {
           problem: "Turn 'Do plants like water?' into a testable question.",
           solution: "'Does the amount of water affect how much a plant grows?'",
+          figure: plantFigure({ caption: "Turn 'Do plants like water?' into a testable question." }),
         },
       },
       questions: [
@@ -186,10 +190,12 @@ export const lesson41: Lesson = {
           {
             heading: "Writing a method",
             body: "A method lists steps in order: what you need, what you do first, second, third. Be specific: 'Measure 100 ml of water' not 'add some water'. Someone else should be able to follow your method exactly.",
+            figure: processFigure([{"title":"A method lists steps in order: what…","icon":"arrow-right"},{"title":"Be specific: 'Measure 100 ml of wat…","icon":"flask"},{"title":"Someone else should be able to foll…","icon":"check-circle"}], { caption: "Writing a method" }),
           },
           {
             heading: "Choosing equipment",
             body: "Choose tools that measure what you need: rulers for length, scales for mass, measuring jugs for volume, timers for time, thermometers for temperature. Safety equipment: goggles, gloves. List everything before you start.",
+            figure: soundFigure({ caption: "Choosing equipment" }),
           },
         ],
         keyFormulas: [
@@ -203,6 +209,7 @@ export const lesson41: Lesson = {
             "Write the first step for testing which material insulates best.",
           solution:
             "Wrap each cup in a different material (foil, bubble wrap, newspaper) and secure with tape.",
+          figure: acctTable(["Key point"], [["Wrap each cup in a different material (foil, bubble wrap, newspaper) and secure…"]], { caption: "Write the first step for testing which material insulates best." }),
         },
       },
       questions: [
@@ -351,10 +358,12 @@ export const lesson41: Lesson = {
           {
             heading: "Accurate recording",
             body: "Record every measurement as you take it — don't rely on memory. Use tables with column headings: test, result 1, result 2, average. Repeat tests to check reliability. Note anything unusual that happens during the investigation.",
+            figure: processFigure([{"title":"Record every measurement as you tak…","icon":"arrow-right"},{"title":"Use tables with column headings: te…","icon":"flask"},{"title":"Repeat tests to check reliability.","icon":"check-circle"},{"title":"Note anything unusual that happens…","icon":"book-open"}], { caption: "Accurate recording" }),
           },
           {
             heading: "Analysing results",
             body: "Look for patterns: which is highest/lowest? Is there a trend? Calculate averages if you repeated tests. Compare results to your prediction. A pattern in data is evidence — use it to answer your question.",
+            figure: acctTable(["Key point"], [["Look for patterns: which is highest/lowest?"],["Is there a trend?"],["Calculate averages if you repeated tests."],["Compare results to your prediction."]], { caption: "Analysing results" }),
           },
         ],
         keyFormulas: [
@@ -365,6 +374,7 @@ export const lesson41: Lesson = {
             "Bounce heights: carpet 20cm, tile 45cm, grass 15cm. What's the pattern?",
           solution:
             "Tile is highest, grass lowest — hard surfaces bounce higher than soft.",
+          figure: acctTable(["Key point"], [["Tile is highest, grass lowest — hard surfaces bounce higher than soft."]], { caption: "Bounce heights: carpet 20cm, tile 45cm, grass 15cm. What's the patter…" }),
         },
       },
       questions: [
@@ -505,10 +515,12 @@ export const lesson41: Lesson = {
           {
             heading: "Checking fairness",
             body: "After testing, ask: Did I change only one thing? Did I keep everything else the same? Did I measure accurately? Were there any problems? If two things changed, results are unreliable — you can't tell which caused the outcome.",
+            figure: acctTable(["Key point"], [["After testing, ask: Did I change only one thing?"],["Did I keep everything else the same?"],["Did I measure accurately?"],["Were there any problems?"]], { caption: "Checking fairness" }),
           },
           {
             heading: "Improving investigations",
             body: "Good scientists improve their work: repeat tests, use more precise tools, control more variables, test edge cases. 'If I did it again, I would...' shows scientific thinking — every investigation can be better.",
+            figure: processFigure([{"title":"Good scientists improve their work…","icon":"arrow-right"},{"title":"'If I did it again, I would.","icon":"flask"},{"title":"' shows scientific thinking — every…","icon":"check-circle"}], { caption: "Improving investigations" }),
           },
         ],
         keyFormulas: [
@@ -522,6 +534,7 @@ export const lesson41: Lesson = {
             "You tested plant growth but one plant got more sunlight. Fair?",
           solution:
             "Unfair — two variables changed (plant type + light). Can't isolate cause.",
+          figure: plantFigure({ caption: "You tested plant growth but one plant got more sunlight. Fair?" }),
         },
       },
       questions: [
@@ -661,6 +674,43 @@ export const lesson41: Lesson = {
             ],
             finalAnswer: "Confirm + check errors",
             commonErrors: ["One-time testing."],
+          },
+        },
+        {
+          id: "edps2-u4-ev-q5",
+          difficulty: "core",
+          totalMarks: 4,
+          stem: "The figure shows a line graph of readings recorded in five trials. Describe the overall trend in the data and suggest one reason that could explain it.",
+          figure: dataGraph(
+            [[1, 2], [2, 4], [3, 5], [4, 7], [5, 9]],
+            {
+              x: [0, 6],
+              y: [0, 10],
+              label: "readings",
+              caption: "Planning Investigations — trial measurements.",
+            },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "skill",
+                name: "Reading a line graph",
+                statement: "A line graph shows how a measured quantity changes; describe the overall trend before interpreting what it means.",
+              },
+            ],
+            steps: [
+              { reasoning: "Reads individual values from the graph correctly (e.g. about 2 at trial 1 and 9 at trial 5)", marks: 1, markCode: "B" },
+              { reasoning: "Identifies the overall upward trend across the five trials", marks: 1, markCode: "B" },
+              { reasoning: "Describes the pattern precisely as an increase/steady rise rather than listing every point", marks: 1, markCode: "B" },
+              { reasoning: "Suggests a plausible explanation that links to the increasing pattern", marks: 1, markCode: "R" },
+            ],
+            finalAnswer: "The readings rise steadily from about 2 to 9 across the five trials, so the measured quantity increases over the trials.",
+            commonErrors: [
+              "Listing each point instead of describing the overall trend.",
+              "Suggesting an explanation that is not linked to the increasing pattern.",
+            ],
+            examinerNote: "B marks for reading the trend; R mark for a plausible linked explanation.",
           },
         },
       ],

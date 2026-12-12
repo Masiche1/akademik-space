@@ -72,6 +72,25 @@ export const lesson22: Lesson = {
             "Function $A$ is $y=5x-2$. Function $B$ is a line through $(1,4)$ and $(3,12)$. Which has the greater rate of change?",
           solution:
             "Function $A$: the rate of change is $5$. Function $B$: $\\frac{12-4}{3-1}=4$. Function $A$ has the greater rate of change.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Comparing functions",
+                columns: ["Function", "Given by", "Rate of change"],
+                rows: [
+                  ["$A$", "$y=5x-2$", "$5$"],
+                  [
+                    "$B$",
+                    "line through $(1,4)$ and $(3,12)$",
+                    "$\\frac{12-4}{3-1}=4$",
+                  ],
+                ],
+              },
+            ],
+            caption:
+              "The rate of change is the slope: $\\frac{\\Delta y}{\\Delta x}$.",
+          },
         },
       },
       questions: [
@@ -342,6 +361,121 @@ export const lesson22: Lesson = {
               "In (e) the explanation must refer to a single input having two outputs.",
           },
         },
+        {
+          id: "m8-u2-functions-evaluate-compare-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The graph shows function $h$. Find $h(3)$.",
+          figure: {
+            kind: "graph",
+            x: [0, 4],
+            y: [0, 20],
+            series: [
+              {
+                kind: "points",
+                label: "$h(x)$",
+                points: [
+                  [0, 1],
+                  [1, 4],
+                  [2, 9],
+                  [3, 16],
+                  [4, 25],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "$h(3)$", answer: 16 }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Function notation",
+                statement:
+                  "$h(a)$ is the output of the function when the input is $a$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read the $y$-value of the point on the graph with $x=3$.",
+                working: "(3,16)",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning: "State the output.",
+                working: "16",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$h(3)=16$",
+            commonErrors: [
+              "Reading $h(4)=25$ instead of the point with $x=3$.",
+              "Reading the $x$-coordinate as the answer.",
+            ],
+          },
+        },
+        {
+          id: "m8-u2-functions-evaluate-compare-q6",
+          difficulty: "core",
+          totalMarks: 1,
+          stem: "The table shows two functions in different forms. Which has the greater rate of change?",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Two functions",
+                columns: ["Function", "Form", "Rate of change"],
+                rows: [
+                  ["$C$", "$y=4x-1$", "$4$"],
+                  [
+                    "$D$",
+                    "table: $(0,-3),(1,1),(2,5)$",
+                    "$\\frac{1-(-3)}{1-0}=4$",
+                  ],
+                ],
+              },
+            ],
+            caption: "Compare rates of change, not initial values.",
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "Function $C$" },
+              { id: "b", text: "Function $D$" },
+              { id: "c", text: "They are equal" },
+              { id: "d", text: "Cannot tell" },
+            ],
+            correctChoiceId: "c",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rate of change",
+                statement: "$\\frac{\\Delta y}{\\Delta x}$, the slope.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Function $C$ has rate $4$ (the coefficient of $x$), and function $D$ has rate $\\frac{1-(-3)}{1-0}=4$.",
+                working: "4=4",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(c)** They are equal",
+            commonErrors: [
+              "Comparing the initial values $-1$ and $-3$ instead of the rates of change.",
+              "Thinking $D$ is greater because its $y$-values are larger.",
+            ],
+          },
+        },
       ],
     },
     {
@@ -379,6 +513,22 @@ export const lesson22: Lesson = {
             "A water tank holds $30$ gallons after $2$ minutes and $70$ gallons after $6$ minutes of filling at a constant rate. Write a model.",
           solution:
             "Rate: $\\frac{70-30}{6-2}=10$ gallons per minute. Substitute $(2,30)$: $30=10(2)+b$, so $b=10$. The model is $y=10x+10$: the tank started with $10$ gallons and fills at $10$ gallons per minute.",
+          figure: {
+            kind: "graph",
+            x: [0, 8],
+            y: [0, 90],
+            series: [
+              {
+                kind: "points",
+                label: "$y=10x+10$",
+                points: [
+                  [0, 10],
+                  [2, 30],
+                  [6, 70],
+                ],
+              },
+            ],
+          },
         },
       },
       questions: [
@@ -663,6 +813,114 @@ export const lesson22: Lesson = {
             ],
             examinerNote:
               "In (e) accept an equivalent description that mentions a straight, upward-sloping line with a positive vertical intercept.",
+          },
+        },
+        {
+          id: "m8-u2-linear-models-q5",
+          difficulty: "core",
+          totalMarks: 2,
+          stem: "The table shows the distance traveled by a cyclist at constant speed. Find the rate of change of distance with respect to time.",
+          figure: {
+            kind: "table",
+            panels: [
+              {
+                title: "Cycling",
+                columns: ["Time (hours)", "0", "1", "2", "3"],
+                rows: [["Distance (miles)", "0", "8", "16", "24"]],
+              },
+            ],
+            caption: "Rate of change $= \\frac{\\Delta d}{\\Delta t}$.",
+          },
+          response: {
+            type: "numeric",
+            parts: [{ label: "Rate of change", answer: 8, unit: "mph" }],
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "Rate of change",
+                statement:
+                  "$\\frac{\\Delta y}{\\Delta x}$; constant for a linear function.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Divide the change in distance by the change in time, e.g. $\\frac{16-8}{2-1}$.",
+                working: "\\frac{16-8}{2-1}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Evaluate. Every step of $1$ hour adds $8$ miles.",
+                working: "8",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "$8$ miles per hour",
+            commonErrors: [
+              "Giving $8$ miles instead of $8$ miles per hour.",
+              "Dividing miles by a single time instead of a change in time.",
+            ],
+          },
+        },
+        {
+          id: "m8-u2-linear-models-q6",
+          difficulty: "foundation",
+          totalMarks: 1,
+          stem: "The graph shows a function's values at $x=0,1,2,3$. Which statement describes the graph correctly?",
+          figure: {
+            kind: "graph",
+            x: [0, 4],
+            y: [0, 12],
+            series: [
+              {
+                kind: "points",
+                label: "$f(x)$",
+                points: [
+                  [0, 1],
+                  [1, 2],
+                  [2, 5],
+                  [3, 10],
+                ],
+              },
+            ],
+          },
+          response: {
+            type: "mcq",
+            choices: [
+              { id: "a", text: "It is a straight line through the origin" },
+              { id: "b", text: "It is a curve that rises faster and faster" },
+              { id: "c", text: "It is a horizontal line" },
+              { id: "d", text: "It falls as $x$ increases" },
+            ],
+            correctChoiceId: "b",
+          },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Nonlinear function",
+                statement:
+                  "A nonlinear function's graph is not a straight line; its rate of change is not constant.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "The outputs rise by $1$, then $3$, then $5$, so the rate of change is not constant and the graph is a curve that steepens.",
+                working: "1,\\ 3,\\ 5",
+                marks: 1,
+                markCode: "B",
+              },
+            ],
+            finalAnswer: "**(b)** It is a curve that rises faster and faster",
+            commonErrors: [
+              "Choosing (a) because the points rise; the points do not lie on a straight line.",
+              "Thinking any rising graph is linear.",
+            ],
           },
         },
       ],

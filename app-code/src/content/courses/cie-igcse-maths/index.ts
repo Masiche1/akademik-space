@@ -15,9 +15,25 @@ export const cieIgcseMaths: Course = {
   title: "Cambridge IGCSE Mathematics 0580",
   shortTitle: "IGCSE Maths 0580",
   grade: "Cambridge IGCSE",
-  framework: "Cambridge International Examinations — Mathematics 0580, Extended tier",
+  framework:
+    "Cambridge International Examinations — Mathematics 0580, Extended tier",
   description:
     "Cambridge IGCSE Mathematics (0580), Extended tier: number, algebra, coordinate geometry, geometry, mensuration, trigonometry, transformations, probability, vectors and statistics. Units 1-10 cover Number, Algebra and Graphs, Coordinate Geometry, Geometry, Mensuration, Trigonometry, Transformations, Probability, Vectors and Statistics.",
-  units: [unit1, unit2, unit3, unit4, unit5, unit6, unit7, unit8, unit9, unit10],
-  cie: { qualification: "igcse", subject: "mathematics-0580", tier: "extended" },
+  units: [
+    unit1,
+    unit2,
+    unit3,
+    unit4,
+    unit5,
+    unit6,
+    unit7,
+    unit8,
+    unit9,
+    unit10,
+  ],
+  cie: {
+    qualification: "igcse",
+    subject: "mathematics-0580",
+    tier: "extended",
+  },
 };

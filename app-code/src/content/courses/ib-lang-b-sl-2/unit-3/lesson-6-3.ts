@@ -5,20 +5,50 @@ export const lesson63: Lesson = {
   code: "6-3",
   title: "Reflecting on Language Learning Progress",
   goal: "I CAN evaluate my own progress, identify strengths and weaknesses, and set informed next steps for language learning.",
-  standards: ["Reflection", "Self-assessment", "Independent learning", "Language B SL"],
+  standards: [
+    "Reflection",
+    "Self-assessment",
+    "Independent learning",
+    "Language B SL",
+  ],
   vocabulary: [
-    { term: "Reflection", definition: "Thinking critically about your own learning — what worked, what didn't, why." },
-    { term: "Self-assessment", definition: "Judging your own work against criteria to identify strengths and gaps." },
-    { term: "Learning journal", definition: "A record of what you studied, struggled with and achieved over time." },
-    { term: "Strengths and weaknesses", definition: "The skills you do well versus those needing improvement — the basis of targeted practice." },
-    { term: "Feedback loop", definition: "Using assessment results or teacher feedback to adjust your learning strategy." },
-    { term: "Growth mindset", definition: "The belief that abilities improve through effort — errors are learning opportunities." },
+    {
+      term: "Reflection",
+      definition:
+        "Thinking critically about your own learning — what worked, what didn't, why.",
+    },
+    {
+      term: "Self-assessment",
+      definition:
+        "Judging your own work against criteria to identify strengths and gaps.",
+    },
+    {
+      term: "Learning journal",
+      definition:
+        "A record of what you studied, struggled with and achieved over time.",
+    },
+    {
+      term: "Strengths and weaknesses",
+      definition:
+        "The skills you do well versus those needing improvement — the basis of targeted practice.",
+    },
+    {
+      term: "Feedback loop",
+      definition:
+        "Using assessment results or teacher feedback to adjust your learning strategy.",
+    },
+    {
+      term: "Growth mindset",
+      definition:
+        "The belief that abilities improve through effort — errors are learning opportunities.",
+    },
   ],
   concepts: [
     {
       id: "langb-u6-self-assessment",
       title: "Self-assessing language skills",
-      skill: "Evaluate your own performance against Language B criteria and identify specific areas for improvement.",
+      skill:
+        "Evaluate your own performance against Language B criteria and identify specific areas for improvement.",
       lesson: {
         sections: [
           {
@@ -35,12 +65,21 @@ export const lesson63: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Assessment criteria", statement: "Task fulfilment + organisation + language + communication" },
-          { name: "Specific diagnosis", statement: "'I repeat adjectives' beats 'my vocabulary is weak'" },
+          {
+            name: "Assessment criteria",
+            statement:
+              "Task fulfilment + organisation + language + communication",
+          },
+          {
+            name: "Specific diagnosis",
+            statement: "'I repeat adjectives' beats 'my vocabulary is weak'",
+          },
         ],
         workedExample: {
-          problem: "Your essay scored well on organisation but poorly on language. What do you do?",
-          solution: "Keep the organisational strength; target language specifically — error log for grammar patterns, vocabulary expansion exercises, sentence-structure variety practice.",
+          problem:
+            "Your essay scored well on organisation but poorly on language. What do you do?",
+          solution:
+            "Keep the organisational strength; target language specifically — error log for grammar patterns, vocabulary expansion exercises, sentence-structure variety practice.",
         },
       },
       questions: [
@@ -53,7 +92,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "To impress the teacher" },
-              { id: "b", text: "To accurately identify strengths and weaknesses for targeted improvement" },
+              {
+                id: "b",
+                text: "To accurately identify strengths and weaknesses for targeted improvement",
+              },
               { id: "c", text: "To replace all teacher feedback" },
               { id: "d", text: "To avoid doing any practice" },
             ],
@@ -61,14 +103,31 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Self-assessment", statement: "Judging your own work against criteria to guide improvement." },
+              {
+                kind: "definition",
+                name: "Self-assessment",
+                statement:
+                  "Judging your own work against criteria to guide improvement.",
+              },
             ],
             steps: [
-              { reasoning: "Self-assessment diagnoses strengths and weaknesses accurately.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Self-assessment diagnoses strengths and weaknesses accurately.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** To accurately identify strengths and weaknesses for targeted improvement",
-            commonErrors: ["Self-assessing vaguely or only looking for praise."],
+            finalAnswer:
+              "**(b)** To accurately identify strengths and weaknesses for targeted improvement",
+            commonErrors: [
+              "Self-assessing vaguely or only looking for praise.",
+            ],
           },
         },
         {
@@ -79,15 +138,38 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Self-assessment questions", statement: "Task fulfilment, organisation, language range/accuracy." },
+              {
+                kind: "skill",
+                name: "Self-assessment questions",
+                statement:
+                  "Task fulfilment, organisation, language range/accuracy.",
+              },
             ],
             steps: [
-              { reasoning: "Did I answer the task fully in the right format and register?", marks: 1, markCode: "M" },
-              { reasoning: "Was my structure clear — intro, body, conclusion, logical order?", marks: 1, markCode: "M" },
-              { reasoning: "Did I use varied, accurate language — or repeat weak patterns?", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Did I answer the task fully in the right format and register?",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Was my structure clear — intro, body, conclusion, logical order?",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Did I use varied, accurate language — or repeat weak patterns?",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Task fulfilled? Structure clear? Language varied and accurate?",
-            commonErrors: ["Asking only 'was it good?' instead of criterion-specific questions."],
+            finalAnswer:
+              "Task fulfilled? Structure clear? Language varied and accurate?",
+            commonErrors: [
+              "Asking only 'was it good?' instead of criterion-specific questions.",
+            ],
           },
         },
         {
@@ -98,16 +180,44 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Specific diagnosis", statement: "Actionable weaknesses produce targeted practice; vague ones produce anxiety." },
+              {
+                kind: "skill",
+                name: "Specific diagnosis",
+                statement:
+                  "Actionable weaknesses produce targeted practice; vague ones produce anxiety.",
+              },
             ],
             steps: [
-              { reasoning: "'My vocabulary is weak' tells you nothing actionable — where? which words?", marks: 1, markCode: "R" },
-              { reasoning: "'I repeat the same 10 adjectives' identifies exactly what to fix.", marks: 1, markCode: "M" },
-              { reasoning: "Specific diagnosis enables targeted practice — the most efficient improvement path.", marks: 1, markCode: "M" },
-              { reasoning: "Vague weaknesses feel overwhelming; specific ones feel manageable.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "'My vocabulary is weak' tells you nothing actionable — where? which words?",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "'I repeat the same 10 adjectives' identifies exactly what to fix.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Specific diagnosis enables targeted practice — the most efficient improvement path.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Vague weaknesses feel overwhelming; specific ones feel manageable.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Specific weaknesses enable targeted practice; vague ones produce anxiety without direction.",
-            commonErrors: ["Writing 'I need to improve my English' — useless for planning."],
+            finalAnswer:
+              "Specific weaknesses enable targeted practice; vague ones produce anxiety without direction.",
+            commonErrors: [
+              "Writing 'I need to improve my English' — useless for planning.",
+            ],
           },
         },
         {
@@ -116,26 +226,90 @@ export const lesson63: Lesson = {
           totalMarks: 7,
           stem: "You receive feedback on an essay: 'Good structure, but tense errors throughout and limited vocabulary range.'",
           parts: [
-            { label: "a", prompt: "Identify your strength and your two weaknesses from this feedback.", marks: 2 },
-            { label: "b", prompt: "Explain why fixing one weakness at a time is more effective.", marks: 2 },
-            { label: "c", prompt: "Describe a specific action you would take for each weakness.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Identify your strength and your two weaknesses from this feedback.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain why fixing one weakness at a time is more effective.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Describe a specific action you would take for each weakness.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Feedback implementation", statement: "Strengths protected; weaknesses targeted one at a time with specific actions." },
+              {
+                kind: "skill",
+                name: "Feedback implementation",
+                statement:
+                  "Strengths protected; weaknesses targeted one at a time with specific actions.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Strength: good structure/organisation. Weaknesses: tense errors + limited vocabulary range.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "All three elements correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Fixing everything at once spreads attention thin — nothing gets fixed properly.", marks: 1, markCode: "R" },
-              { part: "b", reasoning: "One weakness at a time allows focused, measurable improvement.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Tense action: error log for tense patterns, drill past/present/future forms.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Vocabulary action: learn word families, replace repeated adjectives.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Both actions are specific and targeted, not vague resolutions.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Strength: good structure/organisation. Weaknesses: tense errors + limited vocabulary range.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "All three elements correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Fixing everything at once spreads attention thin — nothing gets fixed properly.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "One weakness at a time allows focused, measurable improvement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Tense action: error log for tense patterns, drill past/present/future forms.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Vocabulary action: learn word families, replace repeated adjectives.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Both actions are specific and targeted, not vague resolutions.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Strength: structure; weaknesses: tense + vocabulary. (b) One at a time = focused improvement. (c) Tense drills + vocabulary expansion.",
-            commonErrors: ["Trying to fix everything simultaneously and fixing nothing."],
+            finalAnswer:
+              "(a) Strength: structure; weaknesses: tense + vocabulary. (b) One at a time = focused improvement. (c) Tense drills + vocabulary expansion.",
+            commonErrors: [
+              "Trying to fix everything simultaneously and fixing nothing.",
+            ],
           },
         },
         {
@@ -146,7 +320,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Accurately identify strengths and weaknesses so practice targets real gaps" },
+              {
+                id: "a",
+                text: "Accurately identify strengths and weaknesses so practice targets real gaps",
+              },
               { id: "b", text: "Impress examiners" },
               { id: "c", text: "Avoid doing any practice" },
               { id: "d", text: "Replace all teacher feedback" },
@@ -155,14 +332,31 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Self-assessment", statement: "Honest judgement of work against criteria to guide targeted improvement." },
+              {
+                kind: "definition",
+                name: "Self-assessment",
+                statement:
+                  "Honest judgement of work against criteria to guide targeted improvement.",
+              },
             ],
             steps: [
-              { reasoning: "Self-assessment is diagnostic — it locates strengths and gaps for targeted practice.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Self-assessment is diagnostic — it locates strengths and gaps for targeted practice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Accurately identify strengths and weaknesses so practice targets real gaps",
-            commonErrors: ["Self-assessing only to feel good rather than to diagnose."],
+            finalAnswer:
+              "**(a)** Accurately identify strengths and weaknesses so practice targets real gaps",
+            commonErrors: [
+              "Self-assessing only to feel good rather than to diagnose.",
+            ],
           },
         },
         {
@@ -182,14 +376,30 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "context", name: "Language B criteria", statement: "Task fulfilment, organisation, language (accuracy/range), communication." },
+              {
+                kind: "context",
+                name: "Language B criteria",
+                statement:
+                  "Task fulfilment, organisation, language (accuracy/range), communication.",
+              },
             ],
             steps: [
-              { reasoning: "Language B productive criteria include task fulfilment, organisation, language and communication.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Language B productive criteria include task fulfilment, organisation, language and communication.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(c)** Task fulfilment and organisation",
-            commonErrors: ["Confusing assessment criteria with surface features like handwriting."],
+            commonErrors: [
+              "Confusing assessment criteria with surface features like handwriting.",
+            ],
           },
         },
         {
@@ -200,23 +410,46 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Because it identifies exactly what to fix, enabling targeted practice" },
+              {
+                id: "a",
+                text: "Because it identifies exactly what to fix, enabling targeted practice",
+              },
               { id: "b", text: "Because it is shorter" },
               { id: "c", text: "Because teachers prefer numbers" },
-              { id: "d", text: "Because adjectives are the only vocabulary that matters" },
+              {
+                id: "d",
+                text: "Because adjectives are the only vocabulary that matters",
+              },
             ],
             correctChoiceId: "a",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Specific diagnosis", statement: "Specific weaknesses are actionable; vague ones produce anxiety without direction." },
+              {
+                kind: "skill",
+                name: "Specific diagnosis",
+                statement:
+                  "Specific weaknesses are actionable; vague ones produce anxiety without direction.",
+              },
             ],
             steps: [
-              { reasoning: "Specific diagnosis names the exact pattern to fix — it can be drilled directly.", marks: 1, markCode: "R" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Specific diagnosis names the exact pattern to fix — it can be drilled directly.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Because it identifies exactly what to fix, enabling targeted practice",
-            commonErrors: ["Accepting vague weakness labels as sufficient diagnosis."],
+            finalAnswer:
+              "**(a)** Because it identifies exactly what to fix, enabling targeted practice",
+            commonErrors: [
+              "Accepting vague weakness labels as sufficient diagnosis.",
+            ],
           },
         },
         {
@@ -228,7 +461,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Replaces practice entirely" },
-              { id: "b", text: "Reveals recurring error patterns so you can target them specifically" },
+              {
+                id: "b",
+                text: "Reveals recurring error patterns so you can target them specifically",
+              },
               { id: "c", text: "Collects every mistake you ever made" },
               { id: "d", text: "Is required by the IB" },
             ],
@@ -236,14 +472,31 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Error log", statement: "Recording recurring mistakes reveals patterns for targeted correction." },
+              {
+                kind: "skill",
+                name: "Error log",
+                statement:
+                  "Recording recurring mistakes reveals patterns for targeted correction.",
+              },
             ],
             steps: [
-              { reasoning: "Error logs turn isolated mistakes into visible patterns — the basis of deliberate practice.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Error logs turn isolated mistakes into visible patterns — the basis of deliberate practice.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Reveals recurring error patterns so you can target them specifically",
-            commonErrors: ["Logging every trivial slip instead of tracking recurring patterns."],
+            finalAnswer:
+              "**(b)** Reveals recurring error patterns so you can target them specifically",
+            commonErrors: [
+              "Logging every trivial slip instead of tracking recurring patterns.",
+            ],
           },
         },
         {
@@ -263,11 +516,25 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Feedback as data", statement: "Comments point to patterns — use them to adjust strategy." },
+              {
+                kind: "definition",
+                name: "Feedback as data",
+                statement:
+                  "Comments point to patterns — use them to adjust strategy.",
+              },
             ],
             steps: [
-              { reasoning: "Feedback is information about performance, not a verdict on the person.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Feedback is information about performance, not a verdict on the person.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer: "**(d)** Data pointing to patterns you can act on",
             commonErrors: ["Taking feedback personally or dismissing it."],
@@ -282,7 +549,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "The comment was random" },
-              { id: "b", text: "It is a recurring pattern — your highest-priority area to fix" },
+              {
+                id: "b",
+                text: "It is a recurring pattern — your highest-priority area to fix",
+              },
               { id: "c", text: "The teacher is lazy" },
               { id: "d", text: "You should ignore it this time" },
             ],
@@ -290,14 +560,31 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Feedback patterns", statement: "Repeated comments signal recurring weaknesses — prioritise them." },
+              {
+                kind: "skill",
+                name: "Feedback patterns",
+                statement:
+                  "Repeated comments signal recurring weaknesses — prioritise them.",
+              },
             ],
             steps: [
-              { reasoning: "Repetition across assessments indicates a persistent, systematic weakness.", marks: 1, markCode: "R" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Repetition across assessments indicates a persistent, systematic weakness.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** It is a recurring pattern — your highest-priority area to fix",
-            commonErrors: ["Treating each comment as an isolated, one-off issue."],
+            finalAnswer:
+              "**(b)** It is a recurring pattern — your highest-priority area to fix",
+            commonErrors: [
+              "Treating each comment as an isolated, one-off issue.",
+            ],
           },
         },
         {
@@ -310,20 +597,38 @@ export const lesson63: Lesson = {
             choices: [
               { id: "a", text: "Because students can only remember one thing" },
               { id: "b", text: "Because teachers only allow one change" },
-              { id: "c", text: "Because focused change allows measurable improvement — fixing everything at once fixes nothing" },
+              {
+                id: "c",
+                text: "Because focused change allows measurable improvement — fixing everything at once fixes nothing",
+              },
               { id: "d", text: "Because it saves time" },
             ],
             correctChoiceId: "c",
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Focused improvement", statement: "One change at a time allows attention and measurable results." },
+              {
+                kind: "principle",
+                name: "Focused improvement",
+                statement:
+                  "One change at a time allows attention and measurable results.",
+              },
             ],
             steps: [
-              { reasoning: "Simultaneous changes split attention; single changes can be practised and verified.", marks: 1, markCode: "R" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Simultaneous changes split attention; single changes can be practised and verified.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(c)** Because focused change allows measurable improvement — fixing everything at once fixes nothing",
+            finalAnswer:
+              "**(c)** Because focused change allows measurable improvement — fixing everything at once fixes nothing",
             commonErrors: ["Trying to overhaul all weaknesses simultaneously."],
           },
         },
@@ -335,14 +640,31 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "context", name: "Assessment criteria", statement: "Task fulfilment, organisation, language accuracy/range, communication." },
+              {
+                kind: "context",
+                name: "Assessment criteria",
+                statement:
+                  "Task fulfilment, organisation, language accuracy/range, communication.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid: task fulfilment, organisation, language accuracy/range, communication.", marks: 1, markCode: "M" },
-              { reasoning: "Both are genuine Language B assessment criteria.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Any two valid: task fulfilment, organisation, language accuracy/range, communication.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Both are genuine Language B assessment criteria.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "E.g. task fulfilment and organisation (also: language accuracy/range, communication).",
-            commonErrors: ["Using vague criteria like 'was it good?' instead of exam criteria."],
+            finalAnswer:
+              "E.g. task fulfilment and organisation (also: language accuracy/range, communication).",
+            commonErrors: [
+              "Using vague criteria like 'was it good?' instead of exam criteria.",
+            ],
           },
         },
         {
@@ -353,15 +675,38 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Specific diagnosis", statement: "Actionable weaknesses name the exact pattern to fix." },
+              {
+                kind: "skill",
+                name: "Specific diagnosis",
+                statement:
+                  "Actionable weaknesses name the exact pattern to fix.",
+              },
             ],
             steps: [
-              { reasoning: "Vague version identifies nothing fixable — 'bad' could mean grammar, vocabulary, structure or register.", marks: 1, markCode: "R" },
-              { reasoning: "Specific version names the pattern, e.g. 'my paragraphs lack linking words' or 'I confuse past tenses'.", marks: 1, markCode: "M" },
-              { reasoning: "The specific version can be drilled; the vague version cannot.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Vague version identifies nothing fixable — 'bad' could mean grammar, vocabulary, structure or register.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Specific version names the pattern, e.g. 'my paragraphs lack linking words' or 'I confuse past tenses'.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The specific version can be drilled; the vague version cannot.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "E.g. 'My paragraphs lack linking devices' or 'I make tense errors in the past tense' — exact pattern named.",
-            commonErrors: ["Just adding detail words without identifying an actual fixable pattern."],
+            finalAnswer:
+              "E.g. 'My paragraphs lack linking devices' or 'I make tense errors in the past tense' — exact pattern named.",
+            commonErrors: [
+              "Just adding detail words without identifying an actual fixable pattern.",
+            ],
           },
         },
         {
@@ -372,15 +717,41 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Feedback implementation", statement: "Look for repeated patterns; prioritise them; fix one at a time." },
+              {
+                kind: "skill",
+                name: "Feedback implementation",
+                statement:
+                  "Look for repeated patterns; prioritise them; fix one at a time.",
+              },
             ],
             steps: [
-              { reasoning: "Read all comments and group them by criterion — language, organisation, task fulfilment.", marks: 1, markCode: "M" },
-              { reasoning: "Count repetitions — a comment appearing twice signals a persistent pattern.", marks: 1, markCode: "M" },
-              { reasoning: "Prioritise the repeated/pattern comments over one-off slips.", marks: 1, markCode: "R" },
-              { reasoning: "Choose ONE to fix first — focused correction beats scattered attempts.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Read all comments and group them by criterion — language, organisation, task fulfilment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Count repetitions — a comment appearing twice signals a persistent pattern.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Prioritise the repeated/pattern comments over one-off slips.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Choose ONE to fix first — focused correction beats scattered attempts.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Group comments by criterion, prioritise repeated patterns, and fix one at a time.",
+            finalAnswer:
+              "Group comments by criterion, prioritise repeated patterns, and fix one at a time.",
             commonErrors: ["Trying to address every comment at once."],
           },
         },
@@ -392,15 +763,41 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Progress evidence", statement: "Comparing old vs new work makes improvement visible." },
+              {
+                kind: "skill",
+                name: "Progress evidence",
+                statement:
+                  "Comparing old vs new work makes improvement visible.",
+              },
             ],
             steps: [
-              { reasoning: "Memory is unreliable — you may feel you've improved without evidence or vice versa.", marks: 1, markCode: "R" },
-              { reasoning: "Old work provides a baseline to compare against current performance objectively.", marks: 1, markCode: "M" },
-              { reasoning: "Side-by-side comparison reveals real gains in vocabulary, structure and accuracy.", marks: 1, markCode: "M" },
-              { reasoning: "It also reveals persistent weaknesses that feeling-based assessment would miss.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Memory is unreliable — you may feel you've improved without evidence or vice versa.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Old work provides a baseline to compare against current performance objectively.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Side-by-side comparison reveals real gains in vocabulary, structure and accuracy.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "It also reveals persistent weaknesses that feeling-based assessment would miss.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Old work provides objective baselines — comparison reveals real improvement and persistent gaps.",
+            finalAnswer:
+              "Old work provides objective baselines — comparison reveals real improvement and persistent gaps.",
             commonErrors: ["Assessing only from memory of recent performance."],
           },
         },
@@ -412,16 +809,44 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Targeted improvement", statement: "Protect strengths; target the diagnosed weakness specifically." },
+              {
+                kind: "skill",
+                name: "Targeted improvement",
+                statement:
+                  "Protect strengths; target the diagnosed weakness specifically.",
+              },
             ],
             steps: [
-              { reasoning: "Keep doing what worked — task fulfilment was strong, so maintain the same planning/format approach.", marks: 1, markCode: "M" },
-              { reasoning: "Target language accuracy specifically: error log for grammar patterns, tense drills, proofreading habit.", marks: 1, markCode: "M" },
-              { reasoning: "Add a final check pass specifically for the identified error patterns.", marks: 1, markCode: "R" },
-              { reasoning: "Next assessment will show whether the targeted fix worked — data to adjust further.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Keep doing what worked — task fulfilment was strong, so maintain the same planning/format approach.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Target language accuracy specifically: error log for grammar patterns, tense drills, proofreading habit.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Add a final check pass specifically for the identified error patterns.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Next assessment will show whether the targeted fix worked — data to adjust further.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Maintain task fulfilment strength; drill language accuracy with error log + proofreading pass.",
-            commonErrors: ["Changing everything instead of targeting the diagnosed weakness."],
+            finalAnswer:
+              "Maintain task fulfilment strength; drill language accuracy with error log + proofreading pass.",
+            commonErrors: [
+              "Changing everything instead of targeting the diagnosed weakness.",
+            ],
           },
         },
         {
@@ -430,26 +855,88 @@ export const lesson63: Lesson = {
           totalMarks: 7,
           stem: "After a speaking assessment you receive this feedback: 'Good pronunciation and confident delivery, but you spoke too fast to be fully understood and your answers were sometimes off-topic.'",
           parts: [
-            { label: "a", prompt: "Identify one strength and two weaknesses from this feedback.", marks: 2 },
-            { label: "b", prompt: "Explain which Language B criterion each weakness relates to.", marks: 2 },
-            { label: "c", prompt: "Suggest one specific action to improve each weakness.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Identify one strength and two weaknesses from this feedback.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain which Language B criterion each weakness relates to.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Suggest one specific action to improve each weakness.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Feedback implementation", statement: "Strengths protected; weaknesses mapped to criteria and targeted." },
+              {
+                kind: "skill",
+                name: "Feedback implementation",
+                statement:
+                  "Strengths protected; weaknesses mapped to criteria and targeted.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Strength: pronunciation/confident delivery. Weaknesses: speaking too fast; off-topic answers.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "All three elements correctly identified.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Speed/clarity relates to communication; off-topic answers relate to task fulfilment.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Correct criterion mapping for both weaknesses.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "Speed action: record yourself, practise pauses, consciously slow 20%.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Topic action: plan answers around the question before speaking; note key points.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Both actions are specific and trainable, not vague resolutions.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Strength: pronunciation/confident delivery. Weaknesses: speaking too fast; off-topic answers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "All three elements correctly identified.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Speed/clarity relates to communication; off-topic answers relate to task fulfilment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Correct criterion mapping for both weaknesses.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Speed action: record yourself, practise pauses, consciously slow 20%.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Topic action: plan answers around the question before speaking; note key points.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Both actions are specific and trainable, not vague resolutions.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Strength: pronunciation/delivery; weaknesses: speed + off-topic answers. (b) Communication + task fulfilment. (c) Slow-down practice + answer planning.",
-            commonErrors: ["Ignoring the strengths or treating both weaknesses identically."],
+            finalAnswer:
+              "(a) Strength: pronunciation/delivery; weaknesses: speed + off-topic answers. (b) Communication + task fulfilment. (c) Slow-down practice + answer planning.",
+            commonErrors: [
+              "Ignoring the strengths or treating both weaknesses identically.",
+            ],
           },
         },
       ],
@@ -457,7 +944,8 @@ export const lesson63: Lesson = {
     {
       id: "langb-u6-reflection",
       title: "Building a reflective learning practice",
-      skill: "Maintain a learning journal, track progress over time, and use reflection to set informed next steps.",
+      skill:
+        "Maintain a learning journal, track progress over time, and use reflection to set informed next steps.",
       lesson: {
         sections: [
           {
@@ -474,12 +962,22 @@ export const lesson63: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Journal cycle", statement: "Study -> record -> review patterns -> adjust strategy -> repeat" },
-          { name: "Growth mindset", statement: "Errors = data, not failure; effort produces improvement" },
+          {
+            name: "Journal cycle",
+            statement:
+              "Study -> record -> review patterns -> adjust strategy -> repeat",
+          },
+          {
+            name: "Growth mindset",
+            statement:
+              "Errors = data, not failure; effort produces improvement",
+          },
         ],
         workedExample: {
-          problem: "After a month of study, your journal shows vocabulary improved but speaking didn't. What next?",
-          solution: "Your input strategies worked; output lagged. Next goal: add speaking practice — record yourself, find conversation partners, do oral presentations. Adjust strategy to the diagnosed gap.",
+          problem:
+            "After a month of study, your journal shows vocabulary improved but speaking didn't. What next?",
+          solution:
+            "Your input strategies worked; output lagged. Next goal: add speaking practice — record yourself, find conversation partners, do oral presentations. Adjust strategy to the diagnosed gap.",
         },
       },
       questions: [
@@ -491,7 +989,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A record of what you studied, struggled with and achieved over time" },
+              {
+                id: "a",
+                text: "A record of what you studied, struggled with and achieved over time",
+              },
               { id: "b", text: "A diary of personal feelings only" },
               { id: "c", text: "A grammar textbook" },
               { id: "d", text: "A list of vocabulary words" },
@@ -500,14 +1001,31 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Learning journal", statement: "A record tracking study, struggles and achievements for reflection." },
+              {
+                kind: "definition",
+                name: "Learning journal",
+                statement:
+                  "A record tracking study, struggles and achievements for reflection.",
+              },
             ],
             steps: [
-              { reasoning: "Learning journals track the learning process over time.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Learning journals track the learning process over time.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** A record of what you studied, struggled with and achieved over time",
-            commonErrors: ["Confusing a learning journal with a personal diary."],
+            finalAnswer:
+              "**(a)** A record of what you studied, struggled with and achieved over time",
+            commonErrors: [
+              "Confusing a learning journal with a personal diary.",
+            ],
           },
         },
         {
@@ -518,15 +1036,37 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Journal content", statement: "Study activities, difficulties, progress and effective strategies." },
+              {
+                kind: "skill",
+                name: "Journal content",
+                statement:
+                  "Study activities, difficulties, progress and effective strategies.",
+              },
             ],
             steps: [
-              { reasoning: "What you studied — skills, materials, time spent.", marks: 1, markCode: "M" },
-              { reasoning: "What was difficult — specific struggles and errors.", marks: 1, markCode: "M" },
-              { reasoning: "What improved and which strategies worked — progress evidence.", marks: 1, markCode: "A" },
+              {
+                reasoning: "What you studied — skills, materials, time spent.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "What was difficult — specific struggles and errors.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "What improved and which strategies worked — progress evidence.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Study activities, difficulties, progress/working strategies.",
-            commonErrors: ["Recording only study time without reflecting on what worked."],
+            finalAnswer:
+              "Study activities, difficulties, progress/working strategies.",
+            commonErrors: [
+              "Recording only study time without reflecting on what worked.",
+            ],
           },
         },
         {
@@ -537,16 +1077,44 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Growth mindset", statement: "Errors are learning data, not evidence of fixed inability." },
+              {
+                kind: "definition",
+                name: "Growth mindset",
+                statement:
+                  "Errors are learning data, not evidence of fixed inability.",
+              },
             ],
             steps: [
-              { reasoning: "Fixed mindset: errors = 'I'm bad at languages' — discouraging, leads to avoidance.", marks: 1, markCode: "R" },
-              { reasoning: "Growth mindset: errors = 'I made this mistake, now I know to avoid it' — data for improvement.", marks: 1, markCode: "M" },
-              { reasoning: "This attitude sustains motivation through the long plateau periods of language learning.", marks: 1, markCode: "M" },
-              { reasoning: "Students who see errors as information progress faster and persist longer.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Fixed mindset: errors = 'I'm bad at languages' — discouraging, leads to avoidance.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Growth mindset: errors = 'I made this mistake, now I know to avoid it' — data for improvement.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This attitude sustains motivation through the long plateau periods of language learning.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Students who see errors as information progress faster and persist longer.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Growth mindset reframes errors as learning data — sustaining motivation and accelerating progress.",
-            commonErrors: ["Interpreting errors as proof of inability rather than information."],
+            finalAnswer:
+              "Growth mindset reframes errors as learning data — sustaining motivation and accelerating progress.",
+            commonErrors: [
+              "Interpreting errors as proof of inability rather than information.",
+            ],
           },
         },
         {
@@ -555,26 +1123,86 @@ export const lesson63: Lesson = {
           totalMarks: 7,
           stem: "Review your language learning so far and plan your next steps.",
           parts: [
-            { label: "a", prompt: "Identify one strength and one weakness in your current language skills.", marks: 2 },
-            { label: "b", prompt: "Explain what evidence (assessments, journal, feedback) supports your diagnosis.", marks: 2 },
-            { label: "c", prompt: "Set one SMART goal for your next improvement step.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Identify one strength and one weakness in your current language skills.",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain what evidence (assessments, journal, feedback) supports your diagnosis.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt: "Set one SMART goal for your next improvement step.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reflective goal-setting", statement: "Evidence-based diagnosis -> targeted SMART goal." },
+              {
+                kind: "skill",
+                name: "Reflective goal-setting",
+                statement: "Evidence-based diagnosis -> targeted SMART goal.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "One genuine strength + one genuine weakness identified specifically.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Both specific enough to act on.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Evidence cited: assessment scores, journal observations, teacher feedback.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Diagnosis is grounded in data, not guesswork.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "SMART goal targets the identified weakness specifically.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Goal is measurable and time-bound.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Goal is achievable and directly relevant to improvement.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "One genuine strength + one genuine weakness identified specifically.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning: "Both specific enough to act on.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Evidence cited: assessment scores, journal observations, teacher feedback.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning: "Diagnosis is grounded in data, not guesswork.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "SMART goal targets the identified weakness specifically.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning: "Goal is measurable and time-bound.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Goal is achievable and directly relevant to improvement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Specific strength + weakness. (b) Evidence-based. (c) SMART goal targeting the weakness.",
-            commonErrors: ["Setting goals without evidence or targeting strengths instead of weaknesses."],
+            finalAnswer:
+              "(a) Specific strength + weakness. (b) Evidence-based. (c) SMART goal targeting the weakness.",
+            commonErrors: [
+              "Setting goals without evidence or targeting strengths instead of weaknesses.",
+            ],
           },
         },
         {
@@ -585,7 +1213,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "A record of what you studied, struggled with and achieved over time" },
+              {
+                id: "a",
+                text: "A record of what you studied, struggled with and achieved over time",
+              },
               { id: "b", text: "A personal diary about your feelings" },
               { id: "c", text: "A vocabulary list" },
               { id: "d", text: "A grammar textbook" },
@@ -594,14 +1225,31 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Learning journal", statement: "A record tracking study, struggles and achievements for reflection." },
+              {
+                kind: "definition",
+                name: "Learning journal",
+                statement:
+                  "A record tracking study, struggles and achievements for reflection.",
+              },
             ],
             steps: [
-              { reasoning: "Learning journals track the learning process, not just emotions or word lists.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Learning journals track the learning process, not just emotions or word lists.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** A record of what you studied, struggled with and achieved over time",
-            commonErrors: ["Confusing a learning journal with a personal diary."],
+            finalAnswer:
+              "**(a)** A record of what you studied, struggled with and achieved over time",
+            commonErrors: [
+              "Confusing a learning journal with a personal diary.",
+            ],
           },
         },
         {
@@ -612,23 +1260,46 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Believing you are naturally talented at languages" },
+              {
+                id: "a",
+                text: "Believing you are naturally talented at languages",
+              },
               { id: "b", text: "Comparing yourself only to weaker students" },
               { id: "c", text: "Avoiding difficult tasks to prevent mistakes" },
-              { id: "d", text: "Treating errors as learning data — abilities improve through effort" },
+              {
+                id: "d",
+                text: "Treating errors as learning data — abilities improve through effort",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Growth mindset", statement: "Errors are learning data; effort produces improvement." },
+              {
+                kind: "definition",
+                name: "Growth mindset",
+                statement:
+                  "Errors are learning data; effort produces improvement.",
+              },
             ],
             steps: [
-              { reasoning: "Growth mindset reframes errors as information rather than proof of inability.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Growth mindset reframes errors as information rather than proof of inability.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Treating errors as learning data — abilities improve through effort",
-            commonErrors: ["Confusing growth mindset with fixed talent beliefs."],
+            finalAnswer:
+              "**(d)** Treating errors as learning data — abilities improve through effort",
+            commonErrors: [
+              "Confusing growth mindset with fixed talent beliefs.",
+            ],
           },
         },
         {
@@ -639,7 +1310,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Which study strategies actually work for you — and which don't" },
+              {
+                id: "a",
+                text: "Which study strategies actually work for you — and which don't",
+              },
               { id: "b", text: "Nothing useful" },
               { id: "c", text: "Your exact future exam score" },
               { id: "d", text: "That journaling replaces practice" },
@@ -648,14 +1322,31 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Journal patterns", statement: "Over time, journals reveal which methods genuinely help you." },
+              {
+                kind: "skill",
+                name: "Journal patterns",
+                statement:
+                  "Over time, journals reveal which methods genuinely help you.",
+              },
             ],
             steps: [
-              { reasoning: "Patterns in the journal show which strategies produced improvement vs wasted effort.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Patterns in the journal show which strategies produced improvement vs wasted effort.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Which study strategies actually work for you — and which don't",
-            commonErrors: ["Expecting the journal to predict scores rather than reveal effective methods."],
+            finalAnswer:
+              "**(a)** Which study strategies actually work for you — and which don't",
+            commonErrors: [
+              "Expecting the journal to predict scores rather than reveal effective methods.",
+            ],
           },
         },
         {
@@ -667,7 +1358,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "Read -> copy -> paste" },
-              { id: "b", text: "Study -> record -> review patterns -> adjust strategy -> repeat" },
+              {
+                id: "b",
+                text: "Study -> record -> review patterns -> adjust strategy -> repeat",
+              },
               { id: "c", text: "Study -> forget -> restart" },
               { id: "d", text: "Cram -> test -> forget" },
             ],
@@ -675,13 +1369,28 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Journal cycle", statement: "Study, record, review, adjust, repeat — the engine of independent learning." },
+              {
+                kind: "skill",
+                name: "Journal cycle",
+                statement:
+                  "Study, record, review, adjust, repeat — the engine of independent learning.",
+              },
             ],
             steps: [
-              { reasoning: "Reflection completes the loop: evidence from records drives strategy adjustment.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reflection completes the loop: evidence from records drives strategy adjustment.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Study -> record -> review patterns -> adjust strategy -> repeat",
+            finalAnswer:
+              "**(b)** Study -> record -> review patterns -> adjust strategy -> repeat",
             commonErrors: ["Studying without the record-review-adjust loop."],
           },
         },
@@ -694,7 +1403,10 @@ export const lesson63: Lesson = {
             type: "mcq",
             choices: [
               { id: "a", text: "What other students are doing" },
-              { id: "b", text: "Evidence — your journal, assessments and feedback" },
+              {
+                id: "b",
+                text: "Evidence — your journal, assessments and feedback",
+              },
               { id: "c", text: "Random choice" },
               { id: "d", text: "Whatever feels easiest" },
             ],
@@ -702,14 +1414,30 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Evidence-based next steps", statement: "Reflection ends with action informed by real data." },
+              {
+                kind: "principle",
+                name: "Evidence-based next steps",
+                statement: "Reflection ends with action informed by real data.",
+              },
             ],
             steps: [
-              { reasoning: "Informed next steps come from diagnosed evidence, not convenience or guessing.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Informed next steps come from diagnosed evidence, not convenience or guessing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(b)** Evidence — your journal, assessments and feedback",
-            commonErrors: ["Choosing next steps by guesswork rather than evidence."],
+            finalAnswer:
+              "**(b)** Evidence — your journal, assessments and feedback",
+            commonErrors: [
+              "Choosing next steps by guesswork rather than evidence.",
+            ],
           },
         },
         {
@@ -723,19 +1451,37 @@ export const lesson63: Lesson = {
               { id: "a", text: "Fill time productively" },
               { id: "b", text: "Prove you have a journal" },
               { id: "c", text: "Avoid studying" },
-              { id: "d", text: "Check whether you are progressing and which strategies need adjusting" },
+              {
+                id: "d",
+                text: "Check whether you are progressing and which strategies need adjusting",
+              },
             ],
             correctChoiceId: "d",
           },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Periodic review", statement: "Monthly review checks progress and triggers strategy adjustment." },
+              {
+                kind: "skill",
+                name: "Periodic review",
+                statement:
+                  "Monthly review checks progress and triggers strategy adjustment.",
+              },
             ],
             steps: [
-              { reasoning: "Periodic review converts records into decisions about what to keep or change.", marks: 1, markCode: "M" },
-              { reasoning: "Therefore choice (a) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Periodic review converts records into decisions about what to keep or change.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Therefore choice (a) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(d)** Check whether you are progressing and which strategies need adjusting",
+            finalAnswer:
+              "**(d)** Check whether you are progressing and which strategies need adjusting",
             commonErrors: ["Journaling without ever reviewing the entries."],
           },
         },
@@ -747,7 +1493,10 @@ export const lesson63: Lesson = {
           response: {
             type: "mcq",
             choices: [
-              { id: "a", text: "Turning diagnosis into a new informed goal — reflection ends with action" },
+              {
+                id: "a",
+                text: "Turning diagnosis into a new informed goal — reflection ends with action",
+              },
               { id: "b", text: "Copying someone else's plan" },
               { id: "c", text: "Reflection is complete — nothing follows" },
               { id: "d", text: "Stopping all language study" },
@@ -756,14 +1505,30 @@ export const lesson63: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Reflection ends with action", statement: "Diagnosis must convert into a new informed goal." },
+              {
+                kind: "principle",
+                name: "Reflection ends with action",
+                statement: "Diagnosis must convert into a new informed goal.",
+              },
             ],
             steps: [
-              { reasoning: "Reflection without action is just thinking — the cycle requires a new SMART goal.", marks: 1, markCode: "R" },
-              { reasoning: "Therefore choice (b) is correct.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Reflection without action is just thinking — the cycle requires a new SMART goal.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning: "Therefore choice (b) is correct.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "**(a)** Turning diagnosis into a new informed goal — reflection ends with action",
-            commonErrors: ["Treating reflection as an endpoint rather than a cycle."],
+            finalAnswer:
+              "**(a)** Turning diagnosis into a new informed goal — reflection ends with action",
+            commonErrors: [
+              "Treating reflection as an endpoint rather than a cycle.",
+            ],
           },
         },
         {
@@ -774,14 +1539,31 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Journal content", statement: "Study activities, difficulties, progress and working strategies." },
+              {
+                kind: "skill",
+                name: "Journal content",
+                statement:
+                  "Study activities, difficulties, progress and working strategies.",
+              },
             ],
             steps: [
-              { reasoning: "Any two valid: what you studied, what was difficult, what improved, which strategies worked.", marks: 1, markCode: "M" },
-              { reasoning: "Both entries relate to the learning process.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Any two valid: what you studied, what was difficult, what improved, which strategies worked.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Both entries relate to the learning process.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "E.g. what you studied and what you struggled with (also: improvements, effective strategies).",
-            commonErrors: ["Recording only emotions rather than study and progress data."],
+            finalAnswer:
+              "E.g. what you studied and what you struggled with (also: improvements, effective strategies).",
+            commonErrors: [
+              "Recording only emotions rather than study and progress data.",
+            ],
           },
         },
         {
@@ -792,15 +1574,38 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Long-term reflection", statement: "Patterns in the journal reveal effective methods and real progress." },
+              {
+                kind: "skill",
+                name: "Long-term reflection",
+                statement:
+                  "Patterns in the journal reveal effective methods and real progress.",
+              },
             ],
             steps: [
-              { reasoning: "Progress trajectory — which skills improved and how fast.", marks: 1, markCode: "M" },
-              { reasoning: "Strategy effectiveness — which methods produced gains vs wasted effort.", marks: 1, markCode: "M" },
-              { reasoning: "Persistent weaknesses — problems that recur across entries and need targeting.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Progress trajectory — which skills improved and how fast.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Strategy effectiveness — which methods produced gains vs wasted effort.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Persistent weaknesses — problems that recur across entries and need targeting.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Progress trajectory, effective vs ineffective strategies, and recurring weaknesses.",
-            commonErrors: ["Expecting the journal to show progress after only a few days."],
+            finalAnswer:
+              "Progress trajectory, effective vs ineffective strategies, and recurring weaknesses.",
+            commonErrors: [
+              "Expecting the journal to show progress after only a few days.",
+            ],
           },
         },
         {
@@ -811,16 +1616,44 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Growth mindset", statement: "Errors are learning data, not evidence of fixed inability." },
+              {
+                kind: "definition",
+                name: "Growth mindset",
+                statement:
+                  "Errors are learning data, not evidence of fixed inability.",
+              },
             ],
             steps: [
-              { reasoning: "Fixed response: 'I can't speak well' — shame, avoidance of future speaking practice.", marks: 1, markCode: "R" },
-              { reasoning: "Growth response: 'I made this mistake — now I know what to fix' — the error becomes specific data.", marks: 1, markCode: "M" },
-              { reasoning: "The error is logged, the pattern identified, and targeted practice planned.", marks: 1, markCode: "M" },
-              { reasoning: "This keeps motivation through the long plateau periods of language learning.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Fixed response: 'I can't speak well' — shame, avoidance of future speaking practice.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Growth response: 'I made this mistake — now I know what to fix' — the error becomes specific data.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "The error is logged, the pattern identified, and targeted practice planned.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "This keeps motivation through the long plateau periods of language learning.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Errors become specific data to fix rather than proof of inability — sustaining motivation and targeting practice.",
-            commonErrors: ["Describing growth mindset without applying it to a concrete error."],
+            finalAnswer:
+              "Errors become specific data to fix rather than proof of inability — sustaining motivation and targeting practice.",
+            commonErrors: [
+              "Describing growth mindset without applying it to a concrete error.",
+            ],
           },
         },
         {
@@ -831,16 +1664,44 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "principle", name: "Visible progress", statement: "Unrecorded improvement is imperceptible — records make it real." },
+              {
+                kind: "principle",
+                name: "Visible progress",
+                statement:
+                  "Unrecorded improvement is imperceptible — records make it real.",
+              },
             ],
             steps: [
-              { reasoning: "Language gains are gradual — day-to-day you can't feel vocabulary or fluency growing.", marks: 1, markCode: "M" },
-              { reasoning: "Without records, the accumulated improvement is invisible, so motivation drops.", marks: 1, markCode: "M" },
-              { reasoning: "Old work, journals and scores make the accumulated change visible and concrete.", marks: 1, markCode: "R" },
-              { reasoning: "Seen progress sustains effort — the journal is evidence against discouragement.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Language gains are gradual — day-to-day you can't feel vocabulary or fluency growing.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Without records, the accumulated improvement is invisible, so motivation drops.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Old work, journals and scores make the accumulated change visible and concrete.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Seen progress sustains effort — the journal is evidence against discouragement.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Gradual gains are imperceptible without records — tracking makes improvement visible and motivating.",
-            commonErrors: ["Quoting the phrase without explaining the mechanism."],
+            finalAnswer:
+              "Gradual gains are imperceptible without records — tracking makes improvement visible and motivating.",
+            commonErrors: [
+              "Quoting the phrase without explaining the mechanism.",
+            ],
           },
         },
         {
@@ -851,16 +1712,44 @@ export const lesson63: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Diagnosed adjustment", statement: "Journal evidence identifies which skills lag — adjust strategy to the gap." },
+              {
+                kind: "skill",
+                name: "Diagnosed adjustment",
+                statement:
+                  "Journal evidence identifies which skills lag — adjust strategy to the gap.",
+              },
             ],
             steps: [
-              { reasoning: "Diagnosis: your input strategies (reading) worked, but output practice (writing) is missing or ineffective.", marks: 1, markCode: "M" },
-              { reasoning: "Explanation: input builds recognition; output requires separate production practice.", marks: 1, markCode: "R" },
-              { reasoning: "Action: add writing tasks to the plan — essays, journals, rewriting, self-correction.", marks: 1, markCode: "M" },
-              { reasoning: "Then track writing in the journal to verify the adjustment works.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Diagnosis: your input strategies (reading) worked, but output practice (writing) is missing or ineffective.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Explanation: input builds recognition; output requires separate production practice.",
+                marks: 1,
+                markCode: "R",
+              },
+              {
+                reasoning:
+                  "Action: add writing tasks to the plan — essays, journals, rewriting, self-correction.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Then track writing in the journal to verify the adjustment works.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "Input strategies worked but output lags — add deliberate writing practice and track it.",
-            commonErrors: ["Doing more reading when the diagnosed gap is writing."],
+            finalAnswer:
+              "Input strategies worked but output lags — add deliberate writing practice and track it.",
+            commonErrors: [
+              "Doing more reading when the diagnosed gap is writing.",
+            ],
           },
         },
         {
@@ -869,26 +1758,91 @@ export const lesson63: Lesson = {
           totalMarks: 7,
           stem: "It is the end of term. Plan your reflective review and next steps for Language B.",
           parts: [
-            { label: "a", prompt: "Describe what evidence you would review (journal, assessments, feedback).", marks: 2 },
-            { label: "b", prompt: "Explain how you would identify one strength and one weakness from that evidence.", marks: 2 },
-            { label: "c", prompt: "Set one SMART goal for next term based on your diagnosis.", marks: 3 },
+            {
+              label: "a",
+              prompt:
+                "Describe what evidence you would review (journal, assessments, feedback).",
+              marks: 2,
+            },
+            {
+              label: "b",
+              prompt:
+                "Explain how you would identify one strength and one weakness from that evidence.",
+              marks: 2,
+            },
+            {
+              label: "c",
+              prompt:
+                "Set one SMART goal for next term based on your diagnosis.",
+              marks: 3,
+            },
           ],
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "skill", name: "Reflective planning", statement: "Evidence review -> specific diagnosis -> informed SMART goal." },
+              {
+                kind: "skill",
+                name: "Reflective planning",
+                statement:
+                  "Evidence review -> specific diagnosis -> informed SMART goal.",
+              },
             ],
             steps: [
-              { part: "a", reasoning: "Review journal entries, assessment scores, teacher comments — multiple evidence sources.", marks: 1, markCode: "M" },
-              { part: "a", reasoning: "Evidence sources are concrete, not vague impressions.", marks: 1, markCode: "A" },
-              { part: "b", reasoning: "Strength = criterion where scores/comments consistently high; weakness = repeated pattern of lost marks.", marks: 1, markCode: "M" },
-              { part: "b", reasoning: "Both identified specifically and grounded in the evidence.", marks: 1, markCode: "A" },
-              { part: "c", reasoning: "SMART goal targets the diagnosed weakness with measurable, time-bound action.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Goal is achievable for level and relevant to Language B needs.", marks: 1, markCode: "M" },
-              { part: "c", reasoning: "Goal explicitly follows from the diagnosis — not generic resolution.", marks: 1, markCode: "A" },
+              {
+                part: "a",
+                reasoning:
+                  "Review journal entries, assessment scores, teacher comments — multiple evidence sources.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "a",
+                reasoning:
+                  "Evidence sources are concrete, not vague impressions.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Strength = criterion where scores/comments consistently high; weakness = repeated pattern of lost marks.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "b",
+                reasoning:
+                  "Both identified specifically and grounded in the evidence.",
+                marks: 1,
+                markCode: "A",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "SMART goal targets the diagnosed weakness with measurable, time-bound action.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Goal is achievable for level and relevant to Language B needs.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                part: "c",
+                reasoning:
+                  "Goal explicitly follows from the diagnosis — not generic resolution.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
-            finalAnswer: "(a) Journal + assessments + feedback review. (b) Evidence-based strength/weakness. (c) SMART goal targeting the weakness.",
-            commonErrors: ["Setting a generic goal without evidence-based diagnosis."],
+            finalAnswer:
+              "(a) Journal + assessments + feedback review. (b) Evidence-based strength/weakness. (c) SMART goal targeting the weakness.",
+            commonErrors: [
+              "Setting a generic goal without evidence-based diagnosis.",
+            ],
           },
         },
       ],

@@ -320,7 +320,11 @@ export const lesson51: Lesson = {
           response: { type: "open" },
           markscheme: {
             principles: [
-              { kind: "definition", name: "Berlin Wall", statement: "1961 barrier." },
+              {
+                kind: "definition",
+                name: "Berlin Wall",
+                statement: "1961 barrier.",
+              },
             ],
             steps: [
               { reasoning: "Definition correct.", marks: 1, markCode: "M" },
@@ -346,9 +350,21 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Direct attack risked war with Western powers.", marks: 1, markCode: "M" },
-              { reasoning: "Blockade was reversible and deniable.", marks: 1, markCode: "M" },
-              { reasoning: "Tested Western commitment without firing shots.", marks: 1, markCode: "A" },
+              {
+                reasoning: "Direct attack risked war with Western powers.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Blockade was reversible and deniable.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Tested Western commitment without firing shots.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Military action risked open war; a blockade applied pressure while remaining below the war threshold and could be lifted without formal concession.",
@@ -370,10 +386,30 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Immediate: proved Western resolve without military clash.", marks: 1, markCode: "M" },
-              { reasoning: "Soviet response: lifted blockade, kept East Germany consolidated.", marks: 1, markCode: "M" },
-              { reasoning: "Long-term: established template — pressure short of war (blockade, wall, spies).", marks: 1, markCode: "M" },
-              { reasoning: "Conclusion: defined rules of engagement for 40 years.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Immediate: proved Western resolve without military clash.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Soviet response: lifted blockade, kept East Germany consolidated.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Long-term: established template — pressure short of war (blockade, wall, spies).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Conclusion: defined rules of engagement for 40 years.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Airlift showed both sides could compete intensely while avoiding direct war — set the 'cold' pattern of the whole conflict.",
@@ -395,10 +431,29 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Blockade: temporary closure of land routes, lifted after airlift.", marks: 1, markCode: "M" },
-              { reasoning: "Wall: permanent physical barrier sealing the city.", marks: 1, markCode: "M" },
-              { reasoning: "Common aim: force Western retreat / stop emigration.", marks: 1, markCode: "M" },
-              { reasoning: "Different outcomes: blockade failed, wall succeeded for 28 years.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Blockade: temporary closure of land routes, lifted after airlift.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Wall: permanent physical barrier sealing the city.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Common aim: force Western retreat / stop emigration.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Different outcomes: blockade failed, wall succeeded for 28 years.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Both aimed to isolate West Berlin; blockade was temporary and reversible, wall was permanent and effective — same goal, different methods and results.",
@@ -420,9 +475,23 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "For: unique status made it site of every major confrontation (blockade, wall).", marks: 1, markCode: "M" },
-              { reasoning: "Against: Cuba 1962 was far closer to nuclear war.", marks: 1, markCode: "M" },
-              { reasoning: "Evidence: Berlin crises tested and defined boundaries repeatedly.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "For: unique status made it site of every major confrontation (blockade, wall).",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Against: Cuba 1962 was far closer to nuclear war.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evidence: Berlin crises tested and defined boundaries repeatedly.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],
@@ -720,7 +789,11 @@ export const lesson51: Lesson = {
           },
           markscheme: {
             principles: [
-              { kind: "fact", name: "Quarantine", statement: "Naval blockade." },
+              {
+                kind: "fact",
+                name: "Quarantine",
+                statement: "Naval blockade.",
+              },
             ],
             steps: [{ reasoning: "Correct.", marks: 1, markCode: "B" }],
             finalAnswer: "**(c)** Naval blockade of Cuba",
@@ -765,9 +838,24 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Back-channel diplomacy allowed compromise without public loss of face.", marks: 1, markCode: "M" },
-              { reasoning: "Both leaders feared nuclear war and faced hardliner pressure.", marks: 1, markCode: "M" },
-              { reasoning: "Secret deal (Jupiter missiles) gave both sides an exit.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Back-channel diplomacy allowed compromise without public loss of face.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Both leaders feared nuclear war and faced hardliner pressure.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Secret deal (Jupiter missiles) gave both sides an exit.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Quiet diplomacy, mutual fear of escalation and a face-saving secret deal allowed both leaders to withdraw without appearing to concede.",
@@ -789,10 +877,30 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Definition: pushing confrontation to the edge to force concessions.", marks: 1, markCode: "M" },
-              { reasoning: "US example: quarantine + invasion planning signalled resolve.", marks: 1, markCode: "M" },
-              { reasoning: "Soviet example: missile deployment + submarine authorisation.", marks: 1, markCode: "M" },
-              { reasoning: "Assessment: brinkmanship produced resolution but nearly caused catastrophe.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Definition: pushing confrontation to the edge to force concessions.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "US example: quarantine + invasion planning signalled resolve.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Soviet example: missile deployment + submarine authorisation.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Assessment: brinkmanship produced resolution but nearly caused catastrophe.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Both sides used brinkmanship — blockade, invasion plans, submarine launch authority — which forced compromise but brought the world closest ever to nuclear war.",
@@ -814,10 +922,30 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Berlin: indirect pressure via blockade and wall — conventional means.", marks: 1, markCode: "M" },
-              { reasoning: "Cuba: direct nuclear brinkmanship — existential stakes.", marks: 1, markCode: "M" },
-              { reasoning: "Similarity: both avoided direct war through calculated risk.", marks: 1, markCode: "M" },
-              { reasoning: "Difference: Cuba showed how close confrontation could get to annihilation.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Berlin: indirect pressure via blockade and wall — conventional means.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Cuba: direct nuclear brinkmanship — existential stakes.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Similarity: both avoided direct war through calculated risk.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Difference: Cuba showed how close confrontation could get to annihilation.",
+                marks: 1,
+                markCode: "A",
+              },
             ],
             finalAnswer:
               "Berlin tested resolve through indirect pressure; Cuba risked nuclear exchange directly — same logic of controlled escalation, vastly different stakes.",
@@ -839,9 +967,24 @@ export const lesson51: Lesson = {
               },
             ],
             steps: [
-              { reasoning: "Less likely: MAD deterrence clarified; hotline and test ban reduced miscalculation risk.", marks: 1, markCode: "M" },
-              { reasoning: "More likely: crisis proved leaders might gamble; arms race continued and expanded.", marks: 1, markCode: "M" },
-              { reasoning: "Evidence: no direct superpower war followed for 40 years, but proxy wars continued.", marks: 1, markCode: "A" },
+              {
+                reasoning:
+                  "Less likely: MAD deterrence clarified; hotline and test ban reduced miscalculation risk.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "More likely: crisis proved leaders might gamble; arms race continued and expanded.",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Evidence: no direct superpower war followed for 40 years, but proxy wars continued.",
+                marks: 1,
+                markCode: "A",
+              },
               { reasoning: "Weighs both.", marks: 1, markCode: "R" },
               { reasoning: "Defensible conclusion.", marks: 1, markCode: "A" },
             ],

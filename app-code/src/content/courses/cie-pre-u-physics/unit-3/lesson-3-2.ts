@@ -1,4 +1,19 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  diffractionFigure,
+  electromagnetFigure,
+  emSpectrumFigure,
+  generatorFigure,
+  geo,
+  graphFigure,
+  labeledFigure,
+  motorEffectFigure,
+  parallelCircuit,
+  refractionFigure,
+  seriesCircuit,
+  transformerFigure,
+  transverseWaveFigure,
+} from "../figures.ts";
 
 export const lesson32: Lesson = {
   id: "cipup-u3-lesson-3-2",
@@ -53,14 +68,70 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Wave basics",
+            figure: transverseWaveFigure({
+              caption:
+                "Transverse wave: crest-to-crest $\\lambda$, amplitude $A$, and $v = f\\lambda$.",
+            }),
             body: "**Wavelength (λ)**: crest-to-crest distance. **Frequency (f)**: oscillations/second, Hz. **Amplitude (A)**: max displacement. **Wave speed**: v = fλ — all waves. **Period**: T = 1/f.",
           },
           {
             heading: "Wave types and phenomena",
+            figure: diffractionFigure({
+              caption:
+                "Diffraction spreads waves around obstacles; interference results from superposition.",
+            }),
             body: "**Transverse**: light, water — oscillation ⊥ propagation. **Longitudinal**: sound — oscillation ∥ propagation. **Refraction**: bends at boundary — Snell's law n₁sinθ₁ = n₂sinθ₂. **Diffraction**: spreads around obstacles — significant when gap ~ λ. **Interference**: superposition — path difference determines constructive/destructive.",
           },
           {
             heading: "Doppler effect",
+            figure: geo({
+              view: { x: [-6, 6], y: [-4, 4] },
+              elements: [
+                { t: "point", at: [0, 0], label: "moving source" },
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 0.8,
+                  label: "wavefronts bunched ahead",
+                },
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 1.6,
+                  dashed: true,
+                  label: "",
+                },
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 2.6,
+                  dashed: true,
+                },
+                {
+                  t: "circle",
+                  center: [0, 0],
+                  r: 3.8,
+                  dashed: true,
+                  label: "spread out behind",
+                },
+                {
+                  t: "segment",
+                  from: [-4.5, 0],
+                  to: [4.5, 0],
+                  arrow: true,
+                  label: "direction of motion",
+                  labelOffset: [0, 0.4],
+                },
+                {
+                  t: "label",
+                  at: [0, -4.4],
+                  text: "approaching → higher $f$; receding → lower $f$",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Doppler effect: wavefronts bunch up ahead of a moving source, raising the observed frequency.",
+            }),
             body: "Frequency observed changes when source/observer move. Approaching → higher frequency (blue shift); receding → lower (red shift). Used in radar, astronomy.",
           },
         ],
@@ -75,6 +146,11 @@ export const lesson32: Lesson = {
         ],
         workedExample: {
           problem: "Wave f=5 Hz, λ=0.4 m. Find speed.",
+          figure: transverseWaveFigure({
+            amplitude: 0.8,
+            label: "$\\lambda = 0.4$ m",
+            caption: "$v = f\\lambda = 5 \\times 0.4 = 2$ m/s.",
+          }),
           solution: "v = fλ = 5×0.4 = 2 m/s.",
         },
       },
@@ -92,7 +168,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "λ/f" },
               { id: "d", text: "f/λ" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -115,7 +191,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "m/s" },
               { id: "d", text: "metres" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -138,7 +214,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Distance between consecutive crests" },
               { id: "d", text: "Max displacement" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -167,7 +243,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Max displacement from equilibrium" },
               { id: "d", text: "Speed" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -196,7 +272,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Parallel to propagation" },
               { id: "d", text: "Circular only" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -223,7 +299,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "No direction" },
               { id: "d", text: "Parallel to propagation" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -252,7 +328,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Reflection" },
               { id: "d", text: "Spreading around obstacle" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -281,7 +357,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Bending" },
               { id: "d", text: "Spreading of wave around obstacle" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -314,7 +390,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Electromagnetic" },
               { id: "d", text: "Not a wave" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -339,7 +415,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Not a wave" },
               { id: "d", text: "Longitudinal" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -368,7 +444,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "2 m" },
               { id: "d", text: "1 m" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -395,7 +471,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "2 m/s" },
               { id: "d", text: "15 m/s" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -418,7 +494,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "f" },
               { id: "d", text: "1/f" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -441,7 +517,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "No gap" },
               { id: "d", text: "Gap << wavelength" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -470,7 +546,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Zero only" },
               { id: "d", text: "Any" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -495,7 +571,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Any" },
               { id: "d", text: "(n+½)λ" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -520,7 +596,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "f₁ = f₂" },
               { id: "d", text: "n₁cosθ₁ = n₂cosθ₂" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -547,7 +623,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Speeds up" },
               { id: "d", text: "Slows down and bends toward normal" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -574,7 +650,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Higher" },
               { id: "d", text: "Same" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -683,6 +759,70 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Two speakers 3 m apart emit 340 Hz sound (v=340 m/s). At what distances do constructive and first destructive interference occur on perpendicular bisector?",
+          figure: labeledFigure({
+            width: 440,
+            height: 220,
+            shapes: [
+              {
+                t: "circle",
+                cx: 90,
+                cy: 110,
+                r: 14,
+                fill: "url(#g-blue)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "circle",
+                cx: 150,
+                cy: 110,
+                r: 14,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 90,
+                y1: 110,
+                x2: 330,
+                y2: 60,
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 150,
+                y1: 110,
+                x2: 330,
+                y2: 60,
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 330,
+                y1: 20,
+                x2: 330,
+                y2: 190,
+                stroke: "#334155",
+                strokeWidth: 2,
+                opacity: 0.5,
+              },
+            ],
+            labels: [
+              { text: "speaker A", at: [90, 145], anchor: "middle" },
+              { text: "speaker B (3 m)", at: [150, 145], anchor: "middle" },
+              { text: "P on bisector", at: [330, 45], anchor: "middle" },
+              {
+                text: "path difference $= n\\lambda$ constructive",
+                at: [240, 175],
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Two-source interference: $\\lambda = v/f = 1$ m; constructive when path difference $= n\\lambda$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -732,7 +872,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "3 × 10⁸ m/s in vacuum" },
               { id: "d", text: "340 m/s" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -776,6 +916,13 @@ export const lesson32: Lesson = {
           difficulty: "core",
           totalMarks: 3,
           stem: "Explain why waves refract when entering a different medium.",
+          figure: refractionFigure({
+            n1: 1,
+            n2: 1.5,
+            theta1Deg: 30,
+            caption:
+              "Wave speed changes at the boundary, bending the wavefronts — Snell's law $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -821,7 +968,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Sound only" },
               { id: "d", text: "No waves" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -871,6 +1018,44 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate fundamental frequency of string length 1 m, wave speed 200 m/s.",
+          figure: geo({
+            view: { x: [-4.5, 4.5], y: [-2.2, 2.6] },
+            elements: [
+              {
+                t: "curve",
+                points: [
+                  [-4, 0],
+                  [-3, 1.2],
+                  [-2, 0],
+                  [-1, -1.2],
+                  [0, 0],
+                  [1, 1.2],
+                  [2, 0],
+                  [3, -1.2],
+                  [4, 0],
+                ],
+                smooth: true,
+              },
+              {
+                t: "segment",
+                from: [-4, 0],
+                to: [-4, -1.4],
+                label: "fixed end",
+              },
+              { t: "segment", from: [4, 0], to: [4, -1.4], label: "fixed end" },
+              { t: "point", at: [-4, 0], label: "node" },
+              { t: "point", at: [0, 0], label: "antinode" },
+              { t: "point", at: [4, 0], label: "node" },
+              {
+                t: "label",
+                at: [0, 2.3],
+                text: "fundamental: $\\lambda = 2L$",
+                anchor: "middle",
+              },
+            ],
+            caption:
+              "Fixed string: fundamental wavelength $\\lambda = 2L$; $f = v/\\lambda = v/2L$.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -939,14 +1124,86 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "Electric fields and circuits",
+            figure: geo({
+              view: { x: [-4.5, 4.5], y: [-4, 4] },
+              elements: [
+                { t: "point", at: [0, 0], label: "+q" },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [3.4, 0],
+                  arrow: true,
+                  label: "$E$",
+                  labelOffset: [0, 0.35],
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [0, 3.4],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [-3.4, 0],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [0, -3.4],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [2.4, 2.4],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [-2.4, 2.4],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [2.4, -2.4],
+                  arrow: true,
+                },
+                {
+                  t: "segment",
+                  from: [0, 0],
+                  to: [-2.4, -2.4],
+                  arrow: true,
+                },
+                {
+                  t: "label",
+                  at: [0, -4.4],
+                  text: "radial field lines: $E = F/q$; circuits obey $V = IR$",
+                  anchor: "middle",
+                },
+              ],
+              caption:
+                "Field lines radiate outward from a positive charge; field strength $E = F/q$ falls off with distance.",
+            }),
             body: "**Electric field**: E = F/q — force per unit charge. **Coulomb's law**: F = kq₁q₂/r². **Ohm's law**: V = IR. **Power**: P = VI = I²R = V²/R. **Series**: same current; **parallel**: same voltage.",
           },
           {
             heading: "Magnetic fields",
+            figure: electromagnetFigure({
+              caption:
+                "Current in a coil magnetises an iron core — field lines run N to S outside the magnet.",
+            }),
             body: "**Magnetic field**: region around magnet/current. **Force on charge**: F = qvB sin θ. **Force on wire**: F = BIL. **Field lines**: N to S outside magnet. **Solenoid**: current → magnetic field like bar magnet.",
           },
           {
             heading: "EM induction",
+            figure: generatorFigure({
+              caption:
+                "Faraday's law: rotating coil cuts flux → induced EMF; slip rings give a.c. output.",
+            }),
             body: "**Faraday's law**: induced EMF = rate of change of flux linkage. **Lenz's law**: induced current opposes change causing it. **Transformer**: Vp/Vs = Np/Ns. **AC generator**: rotating coil → alternating current. **DC motor**: current in field → force → rotation.",
           },
         ],
@@ -958,6 +1215,14 @@ export const lesson32: Lesson = {
         ],
         workedExample: {
           problem: "12 V across 4 Ω. Find current.",
+          figure: seriesCircuit({
+            top: [
+              { type: "cell", label: "12 V" },
+              { type: "resistor", label: "4 Ω" },
+            ],
+            ammeter: true,
+            caption: "$I = V/R = 12/4 = 3$ A through the single loop.",
+          }),
           solution: "I = V/R = 12/4 = 3 A.",
         },
       },
@@ -975,7 +1240,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "V = I/R" },
               { id: "d", text: "R = VI" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -998,7 +1263,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "V+I" },
               { id: "d", text: "V/I" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1021,7 +1286,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Different" },
               { id: "d", text: "Zero" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1044,7 +1309,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Zero" },
               { id: "d", text: "Different" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1069,7 +1334,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "qr" },
               { id: "d", text: "q/r" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1092,7 +1357,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "EMF = IR" },
               { id: "d", text: "EMF = rate of change of flux linkage" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1117,7 +1382,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Opposes the change causing it" },
               { id: "d", text: "Random" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1140,7 +1405,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Vp/Vs = Ns/Np" },
               { id: "d", text: "No equation" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1167,7 +1432,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "F = qE" },
               { id: "d", text: "F = qv" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1194,7 +1459,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Direct current" },
               { id: "d", text: "No current" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1221,7 +1486,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "16 A" },
               { id: "d", text: "3 A" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1244,7 +1509,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "12 W" },
               { id: "d", text: "24 W" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1267,7 +1532,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "8 Ω" },
               { id: "d", text: "2 Ω" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1286,6 +1551,14 @@ export const lesson32: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "Two 4 Ω resistors in parallel → total R =",
+          figure: parallelCircuit({
+            branches: [
+              { type: "resistor", label: "4 Ω" },
+              { type: "resistor", label: "4 Ω" },
+            ],
+            caption:
+              "Parallel: same voltage across each branch; $1/R = 1/R_1 + 1/R_2 = 1/4 + 1/4$.",
+          }),
           response: {
             type: "mcq",
             choices: [
@@ -1294,7 +1567,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "8 Ω" },
               { id: "d", text: "2 Ω" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1321,7 +1594,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Current" },
               { id: "d", text: "Nothing" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1348,7 +1621,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Flux constant" },
               { id: "d", text: "Static" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1365,6 +1638,7 @@ export const lesson32: Lesson = {
           difficulty: "core",
           totalMarks: 1,
           stem: "Force on current-carrying wire in field =:",
+          figure: motorEffectFigure(),
           response: {
             type: "mcq",
             choices: [
@@ -1373,7 +1647,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "BIL" },
               { id: "d", text: "VI" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1396,7 +1670,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "No magnet" },
               { id: "d", text: "Insulator" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1428,7 +1702,7 @@ export const lesson32: Lesson = {
               },
               { id: "d", text: "No force" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1541,6 +1815,10 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Step-down transformer: 240 V primary, 12 V secondary, 1000 turns primary. Find secondary turns and current ratio if input 2 A.",
+          figure: transformerFigure({
+            caption:
+              "Step-down: $V_p/V_s = N_p/N_s$ → $N_s = N_p V_s/V_p = 1000 \\times 12/240 = 50$ turns.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1580,7 +1858,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "q/F" },
               { id: "d", text: "V/d only" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -1659,7 +1937,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Increasing current" },
               { id: "d", text: "Melting when current too high" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1707,6 +1985,11 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate power dissipated in 8 Ω resistor with 4 A current, and voltage across it.",
+          figure: seriesCircuit({
+            top: [{ type: "resistor", label: "8 Ω" }],
+            ammeter: true,
+            caption: "$P = I^2R = 4^2 \\times 8 = 128$ W; $V = IR = 32$ V.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -1768,14 +2051,71 @@ export const lesson32: Lesson = {
         sections: [
           {
             heading: "EM spectrum",
+            figure: emSpectrumFigure(),
             body: "All EM waves travel at c = 3×10⁸ m/s in vacuum. **Spectrum** (increasing frequency/energy): radio → microwave → infrared → visible → ultraviolet → X-ray → gamma. **Wavelength decreases** as frequency increases: λ = c/f.",
           },
           {
             heading: "Uses and hazards",
+            figure: emSpectrumFigure({
+              caption:
+                "Higher frequency bands (UV, X-ray, gamma) are ionising and need shielding; lower bands power communication and heating.",
+            }),
             body: "**Radio**: communication. **Microwave**: cooking, satellite. **Infrared**: thermal imaging, remote controls. **Visible**: sight. **UV**: sterilisation, causes sunburn/cancer. **X-ray**: medical imaging. **Gamma**: cancer treatment, sterilisation — ionising.",
           },
           {
             heading: "Photon energy",
+            figure: labeledFigure({
+              width: 440,
+              height: 200,
+              shapes: [
+                {
+                  t: "line",
+                  x1: 80,
+                  y1: 100,
+                  x2: 140,
+                  y2: 100,
+                  stroke: "#2563eb",
+                  strokeWidth: 4,
+                },
+                {
+                  t: "line",
+                  x1: 80,
+                  y1: 88,
+                  x2: 80,
+                  y2: 112,
+                  stroke: "#2563eb",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "line",
+                  x1: 140,
+                  y1: 88,
+                  x2: 140,
+                  y2: 112,
+                  stroke: "#2563eb",
+                  strokeWidth: 2,
+                },
+                {
+                  t: "rect",
+                  x: 200,
+                  y: 80,
+                  w: 90,
+                  h: 40,
+                  rx: 6,
+                  fill: "url(#g-slate)",
+                  stroke: "#334155",
+                  strokeWidth: 2,
+                },
+              ],
+              labels: [
+                { text: "photon", at: [110, 120], anchor: "middle" },
+                { text: "$E = hf$", at: [110, 55], anchor: "middle" },
+                { text: "metal surface", at: [245, 135], anchor: "middle" },
+                { text: "ejected electron", at: [245, 50], anchor: "middle" },
+              ],
+              caption:
+                "Photon model: one photon of energy $E = hf$ can eject one electron (photoelectric effect).",
+            }),
             body: "EM waves are photons — E = hf = hc/λ. Higher frequency → higher energy → more ionising. Ionising radiation can damage cells/DNA.",
           },
         ],
@@ -1787,6 +2127,22 @@ export const lesson32: Lesson = {
         ],
         workedExample: {
           problem: "Photon f = 5×10¹⁴ Hz. Find E (h=6.63×10⁻³⁴).",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 10],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 0, c: 0 },
+                color: "#7c3aed",
+                label: "$E = hf$",
+              },
+            ],
+            points: [{ at: [5, 5], label: "$f = 5\\times10^{14}$ Hz → $E$" }],
+            caption: "Photon energy grows linearly with frequency: $E = hf$.",
+          }),
           solution: "E = hf = 6.63×10⁻³⁴×5×10¹⁴ = 3.3×10⁻¹⁹ J.",
         },
       },
@@ -1804,7 +2160,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Zero" },
               { id: "d", text: "340 m/s" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1830,7 +2186,7 @@ export const lesson32: Lesson = {
               },
               { id: "d", text: "Gamma → radio" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1857,7 +2213,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "hc" },
               { id: "d", text: "f/h" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1880,7 +2236,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Nothing" },
               { id: "d", text: "Cooking and satellite communication" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1913,7 +2269,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Nothing" },
               { id: "d", text: "Medical imaging" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -1940,7 +2296,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Cooling" },
               { id: "d", text: "Vision only" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -1967,7 +2323,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Cancer treatment and sterilisation" },
               { id: "d", text: "Nothing" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -1996,7 +2352,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Stays same" },
               { id: "d", text: "Increases" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2019,7 +2375,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Nothing" },
               { id: "d", text: "Light" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2042,7 +2398,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Damage cells and DNA" },
               { id: "d", text: "Nothing" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2071,7 +2427,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Shortest λ" },
               { id: "d", text: "No λ" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2100,7 +2456,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "No λ" },
               { id: "d", text: "Longest λ" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2129,7 +2485,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "10⁻¹⁵ m" },
               { id: "d", text: "400-700 nm" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2154,7 +2510,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Radio" },
               { id: "d", text: "Microwave" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2183,7 +2539,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "6.63 × 10⁻³⁴ J s" },
               { id: "d", text: "9.81" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2208,7 +2564,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Burning" },
               { id: "d", text: "No mechanism" },
             ],
-          correctChoiceId: "a",
+            correctChoiceId: "a",
           },
           markscheme: {
             principles: [
@@ -2241,7 +2597,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Radio waves from space" },
               { id: "d", text: "Sound" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2270,7 +2626,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Lower energy" },
               { id: "d", text: "Higher photon energy" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2293,7 +2649,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Same" },
               { id: "d", text: "No reason" },
             ],
-          correctChoiceId: "b",
+            correctChoiceId: "b",
           },
           markscheme: {
             principles: [
@@ -2400,6 +2756,23 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Calculate photon energy for f = 1×10¹⁵ Hz (h = 6.63×10⁻³⁴).",
+          figure: graphFigure({
+            x: [0, 10],
+            y: [0, 10],
+            grid: true,
+            axes: true,
+            series: [
+              {
+                kind: "fn",
+                fn: { name: "linear", a: 1, b: 0, c: 0 },
+                color: "#7c3aed",
+                label: "$E = hf$",
+              },
+            ],
+            points: [{ at: [1, 1], label: "$f = 10^{15}$ Hz" }],
+            caption:
+              "$E = hf = 6.63\\times10^{-34} \\times 10^{15}$ J — steeper $f$ means higher photon energy.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [{ kind: "skill", name: "E=hf", statement: "E = hf." }],
@@ -2437,7 +2810,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Cooking" },
               { id: "d", text: "Communication" },
             ],
-          correctChoiceId: "d",
+            correctChoiceId: "d",
           },
           markscheme: {
             principles: [
@@ -2531,7 +2904,7 @@ export const lesson32: Lesson = {
               { id: "c", text: "Thermal imaging and remote controls" },
               { id: "d", text: "Radio" },
             ],
-          correctChoiceId: "c",
+            correctChoiceId: "c",
           },
           markscheme: {
             principles: [
@@ -2581,6 +2954,75 @@ export const lesson32: Lesson = {
           difficulty: "challenge",
           totalMarks: 4,
           stem: "Explain the photoelectric effect using photon energy.",
+          figure: labeledFigure({
+            width: 440,
+            height: 200,
+            shapes: [
+              {
+                t: "line",
+                x1: 60,
+                y1: 100,
+                x2: 140,
+                y2: 100,
+                stroke: "#2563eb",
+                strokeWidth: 4,
+              },
+              {
+                t: "line",
+                x1: 60,
+                y1: 88,
+                x2: 60,
+                y2: 112,
+                stroke: "#2563eb",
+                strokeWidth: 2,
+              },
+              {
+                t: "line",
+                x1: 140,
+                y1: 88,
+                x2: 140,
+                y2: 112,
+                stroke: "#2563eb",
+                strokeWidth: 2,
+              },
+              {
+                t: "rect",
+                x: 200,
+                y: 70,
+                w: 100,
+                h: 60,
+                rx: 6,
+                fill: "url(#g-slate)",
+                stroke: "#334155",
+                strokeWidth: 2,
+              },
+              {
+                t: "circle",
+                cx: 250,
+                cy: 30,
+                r: 5,
+                fill: "url(#g-amber)",
+                stroke: "#334155",
+                strokeWidth: 1,
+              },
+              {
+                t: "line",
+                x1: 150,
+                y1: 115,
+                x2: 230,
+                y2: 35,
+                stroke: "#16a34a",
+                strokeWidth: 2,
+              },
+            ],
+            labels: [
+              { text: "photon $E = hf$", at: [100, 130], anchor: "middle" },
+              { text: "metal surface", at: [250, 145], anchor: "middle" },
+              { text: "ejected electron", at: [280, 40], anchor: "middle" },
+            ],
+            caption:
+              "Photon energy above the work function ejects an electron — intensity affects rate, frequency affects energy.",
+          }),
           response: { type: "open" },
           markscheme: {
             principles: [
@@ -2642,6 +3084,61 @@ export const lesson32: Lesson = {
               },
             ],
             finalAnswer: "Shielding + minimise exposure.",
+          },
+        },
+        {
+          id: "cipup-u3-spect-q31",
+          difficulty: "challenge",
+          totalMarks: 4,
+          stem: "The spectrum diagram orders EM waves by frequency. A radio station broadcasts at $1.0 \\times 10^{8}$ Hz and a satellite link uses $1.2 \\times 10^{10}$ Hz. (a) State the value of $c$ and write the relation between $f$ and $\\lambda$. (b) Calculate the wavelength of each signal. (c) Explain why the satellite signal has shorter wavelength and what this implies for its photon energy compared with the radio signal.",
+          figure: emSpectrumFigure({
+            caption:
+              "Both signals sit in the radio/microwave region — higher $f$ means shorter $\\lambda$ and higher photon energy $E = hf$.",
+          }),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "formula",
+                name: "EM wave relation",
+                statement: "$c = f\\lambda$, so $\\lambda = c/f$; $E = hf$.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "$c = 3 \\times 10^{8}$ m/s in vacuum; $\\lambda = c/f$ (from $c = f\\lambda$).",
+                working: "\\lambda = \\frac{c}{f}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning: "Radio: $\\lambda = 3\\times10^{8}/10^{8} = 3.0$ m.",
+                working: "\\lambda_{radio} = 3.0\\ \\text{m}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "Satellite: $\\lambda = 3\\times10^{8}/1.2\\times10^{10} = 0.025$ m $= 2.5$ cm.",
+                working: "\\lambda_{sat} = 2.5\\times10^{-2}\\ \\text{m}",
+                marks: 1,
+                markCode: "M",
+              },
+              {
+                reasoning:
+                  "$\\lambda \\propto 1/f$, so the higher-frequency satellite signal has much shorter wavelength; $E = hf$ means each photon carries $120\\times$ more energy.",
+                working: "E_{sat}/E_{radio} = f_{sat}/f_{radio} = 120",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer:
+              "$\\lambda_{radio} = 3.0$ m, $\\lambda_{sat} = 0.025$ m; higher $f$ → higher photon energy.",
+            commonErrors: [
+              "Inverting the relation and computing $f = c/\\lambda$ backwards.",
+              "Forgetting units — $\\lambda$ comes out in metres.",
+            ],
           },
         },
       ],

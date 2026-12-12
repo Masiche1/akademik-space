@@ -20,7 +20,8 @@ export const lesson54: Lesson = {
     {
       id: "ela4-u5-argument-conclusions",
       title: "Writing conclusions",
-      skill: "Write conclusions that restate the claim and summarize key reasons.",
+      skill:
+        "Write conclusions that restate the claim and summarize key reasons.",
       lesson: {
         sections: [
           {
@@ -33,11 +34,15 @@ export const lesson54: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Conclusion", statement: "Restate claim + summarize reasons + strong ending." },
+          {
+            name: "Conclusion",
+            statement: "Restate claim + summarize reasons + strong ending.",
+          },
         ],
         workedExample: {
           problem: "Write a conclusion for an argument about reading.",
-          solution: "'In conclusion, reading every day improves vocabulary, imagination and school success. Parents and teachers should encourage daily reading.'",
+          solution:
+            "'In conclusion, reading every day improves vocabulary, imagination and school success. Parents and teachers should encourage daily reading.'",
         },
       },
       questions: [
@@ -47,47 +52,45 @@ export const lesson54: Lesson = {
           totalMarks: 1,
           stem: "A 'conclusion' should...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "introduce new ideas"
-                    },
-                    {
-                              "id": "b",
-                              "text": "restate claim + summarize reasons"
-                    },
-                    {
-                              "id": "c",
-                              "text": "ask questions"
-                    },
-                    {
-                              "id": "d",
-                              "text": "skip the argument"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "introduce new ideas",
+              },
+              {
+                id: "b",
+                text: "restate claim + summarize reasons",
+              },
+              {
+                id: "c",
+                text: "ask questions",
+              },
+              {
+                id: "d",
+                text: "skip the argument",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Restate + summarize."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Restate + summarize.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**restate claim + summarize reasons**",
-          "commonErrors": [
-                    "Introduces new ideas."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Restate + summarize.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Restate + summarize.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**restate claim + summarize reasons**",
+            commonErrors: ["Introduces new ideas."],
+          },
         },
         {
           id: "ela4-u5-argument-conclusions-q2",
@@ -95,47 +98,45 @@ export const lesson54: Lesson = {
           totalMarks: 1,
           stem: "'In conclusion' signals...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "the beginning"
-                    },
-                    {
-                              "id": "b",
-                              "text": "the end of the argument"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a new topic"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a question"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "the beginning",
+              },
+              {
+                id: "b",
+                text: "the end of the argument",
+              },
+              {
+                id: "c",
+                text: "a new topic",
+              },
+              {
+                id: "d",
+                text: "a question",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Signals the end."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Signals the end.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**the end of the argument**",
-          "commonErrors": [
-                    "Wrong signal."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Signals the end.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Signals the end.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**the end of the argument**",
+            commonErrors: ["Wrong signal."],
+          },
         },
         {
           id: "ela4-u5-argument-conclusions-q3",
@@ -143,29 +144,27 @@ export const lesson54: Lesson = {
           totalMarks: 1,
           stem: "Write a 2-sentence conclusion that restates your claim and summarizes two reasons.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Conclusion",
-                              "statement": "Restate + summarize."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Writes complete conclusion.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'In conclusion, exercise is essential because it improves health and focus. Everyone should be active daily.'**",
-          "commonErrors": [
-                    "New ideas.",
-                    "No restatement."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Conclusion",
+                statement: "Restate + summarize.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Writes complete conclusion.",
+                marks: 1,
+                markCode: "AO2",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'In conclusion, exercise is essential because it improves health and focus. Everyone should be active daily.'**",
+            commonErrors: ["New ideas.", "No restatement."],
+          },
         },
         {
           id: "ela4-u5-argument-conclusions-q4",
@@ -173,47 +172,45 @@ export const lesson54: Lesson = {
           totalMarks: 1,
           stem: "A 'call to action' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a question"
-                    },
-                    {
-                              "id": "b",
-                              "text": "what you want readers to do"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a fact"
-                    },
-                    {
-                              "id": "d",
-                              "text": "an opinion"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a question",
+              },
+              {
+                id: "b",
+                text: "what you want readers to do",
+              },
+              {
+                id: "c",
+                text: "a fact",
+              },
+              {
+                id: "d",
+                text: "an opinion",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Call to action = what to do."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Call to action = what to do.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**what you want readers to do**",
-          "commonErrors": [
-                    "Confuses with other elements."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Call to action = what to do.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Call to action = what to do.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**what you want readers to do**",
+            commonErrors: ["Confuses with other elements."],
+          },
         },
         {
           id: "ela4-u5-argument-conclusions-q5",
@@ -221,178 +218,176 @@ export const lesson54: Lesson = {
           totalMarks: 2,
           stem: "Write two different conclusions for the same argument. Which is stronger? Why?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Conclusion",
-                              "statement": "Two conclusions + comparison."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Writes two conclusions.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Argues stronger.",
-                              "marks": 1,
-                              "markCode": "AO3"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Weak: 'That's my argument.' Strong: 'In conclusion... schools should act now.'**",
-          "commonErrors": [
-                    "One conclusion only.",
-                    "No argument."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Conclusion",
+                statement: "Two conclusions + comparison.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Writes two conclusions.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Argues stronger.",
+                marks: 1,
+                markCode: "AO3",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Weak: 'That's my argument.' Strong: 'In conclusion... schools should act now.'**",
+            commonErrors: ["One conclusion only.", "No argument."],
+          },
         },
         {
           id: "ela4-u5-argument-conclusions-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Conclusion\" mean?",
+          stem: 'What does the word "Conclusion" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Say again."
-                    },
-                    {
-                              "id": "b",
-                              "text": "End of argument."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Short version."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Position."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Say again.",
+              },
+              {
+                id: "b",
+                text: "End of argument.",
+              },
+              {
+                id: "c",
+                text: "Short version.",
+              },
+              {
+                id: "d",
+                text: "Position.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Conclusion\" means End of argument."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Conclusion\" means End of argument.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Conclusion** = End of argument.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Conclusion" means End of argument.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Conclusion" means End of argument.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Conclusion** = End of argument.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela4-u5-argument-conclusions-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Restate\" mean?",
+          stem: 'What does the word "Restate" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Short version."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Position."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Why."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Say again."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Short version.",
+              },
+              {
+                id: "b",
+                text: "Position.",
+              },
+              {
+                id: "c",
+                text: "Why.",
+              },
+              {
+                id: "d",
+                text: "Say again.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Restate\" means Say again."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Restate\" means Say again.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Restate** = Say again.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Restate" means Say again.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Restate" means Say again.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Restate** = Say again.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela4-u5-argument-conclusions-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Summarize\" mean?",
+          stem: 'What does the word "Summarize" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Position."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Short version."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Why."
-                    },
-                    {
-                              "id": "d",
-                              "text": "What to do."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Position.",
+              },
+              {
+                id: "b",
+                text: "Short version.",
+              },
+              {
+                id: "c",
+                text: "Why.",
+              },
+              {
+                id: "d",
+                text: "What to do.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Summarize\" means Short version."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Summarize\" means Short version.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Summarize** = Short version.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Summarize" means Short version.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Summarize" means Short version.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Summarize** = Short version.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

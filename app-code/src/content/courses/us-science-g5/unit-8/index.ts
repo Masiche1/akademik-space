@@ -9,6 +9,7 @@ export const unit8: Unit = {
   id: "sci5-u8",
   code: "8",
   title: "Grade 5 Science Review",
-  description: "Review all Grade 5 science topics: matter, energy, cells, ecosystems, Earth systems, Earth's history and engineering.",
+  description:
+    "Review all Grade 5 science topics: matter, energy, cells, ecosystems, Earth systems, Earth's history and engineering.",
   lessons: [lesson81, lesson82, lesson83, lesson84, lesson85],
 };

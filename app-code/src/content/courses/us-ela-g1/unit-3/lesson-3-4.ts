@@ -33,11 +33,16 @@ export const lesson34: Lesson = {
           },
         ],
         keyFormulas: [
-          { name: "Visuals", statement: "Picture + label + caption = extra information." },
+          {
+            name: "Visuals",
+            statement: "Picture + label + caption = extra information.",
+          },
         ],
         workedExample: {
-          problem: "A diagram of a plant shows roots, stem, leaves with labels. What does it teach?",
-          solution: "It teaches the **parts of a plant** — labels name each part.",
+          problem:
+            "A diagram of a plant shows roots, stem, leaves with labels. What does it teach?",
+          solution:
+            "It teaches the **parts of a plant** — labels name each part.",
         },
       },
       questions: [
@@ -47,47 +52,45 @@ export const lesson34: Lesson = {
           totalMarks: 1,
           stem: "A 'diagram' is...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "a picture only"
-                    },
-                    {
-                              "id": "b",
-                              "text": "a drawing that shows parts of something"
-                    },
-                    {
-                              "id": "c",
-                              "text": "a story"
-                    },
-                    {
-                              "id": "d",
-                              "text": "a question"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "a picture only",
+              },
+              {
+                id: "b",
+                text: "a drawing that shows parts of something",
+              },
+              {
+                id: "c",
+                text: "a story",
+              },
+              {
+                id: "d",
+                text: "a question",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Diagram = shows parts."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Diagram = shows parts.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**shows parts**",
-          "commonErrors": [
-                    "Thinks it's just a picture."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Diagram = shows parts.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Diagram = shows parts.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**shows parts**",
+            commonErrors: ["Thinks it's just a picture."],
+          },
         },
         {
           id: "ela1-u3-pictures-diagrams-q2",
@@ -95,47 +98,45 @@ export const lesson34: Lesson = {
           totalMarks: 1,
           stem: "A 'map' shows...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "animals"
-                    },
-                    {
-                              "id": "b",
-                              "text": "places"
-                    },
-                    {
-                              "id": "c",
-                              "text": "food"
-                    },
-                    {
-                              "id": "d",
-                              "text": "weather only"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "animals",
+              },
+              {
+                id: "b",
+                text: "places",
+              },
+              {
+                id: "c",
+                text: "food",
+              },
+              {
+                id: "d",
+                text: "weather only",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Map shows places."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Map shows places.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**places**",
-          "commonErrors": [
-                    "Picks wrong content."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Map shows places.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Map shows places.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**places**",
+            commonErrors: ["Picks wrong content."],
+          },
         },
         {
           id: "ela1-u3-pictures-diagrams-q3",
@@ -143,29 +144,27 @@ export const lesson34: Lesson = {
           totalMarks: 1,
           stem: "Look at a picture or diagram in a text. What does it show? How do labels or captions help?",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Visuals",
-                              "statement": "What picture shows + labels/captions."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Says what picture shows + how labels help.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Diagram shows frog parts; labels name each part.'**",
-          "commonErrors": [
-                    "Cannot describe.",
-                    "Ignores labels."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Visuals",
+                statement: "What picture shows + labels/captions.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Says what picture shows + how labels help.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Diagram shows frog parts; labels name each part.'**",
+            commonErrors: ["Cannot describe.", "Ignores labels."],
+          },
         },
         {
           id: "ela1-u3-pictures-diagrams-q4",
@@ -173,47 +172,45 @@ export const lesson34: Lesson = {
           totalMarks: 1,
           stem: "A 'label' in a diagram...",
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "is a caption"
-                    },
-                    {
-                              "id": "b",
-                              "text": "names a part of the picture"
-                    },
-                    {
-                              "id": "c",
-                              "text": "is the title"
-                    },
-                    {
-                              "id": "d",
-                              "text": "is a fact"
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "is a caption",
+              },
+              {
+                id: "b",
+                text: "names a part of the picture",
+              },
+              {
+                id: "c",
+                text: "is the title",
+              },
+              {
+                id: "d",
+                text: "is a fact",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "Label = names picture part."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Label = names picture part.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**names part**",
-          "commonErrors": [
-                    "Confuses with caption."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: "Label = names picture part.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Label = names picture part.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**names part**",
+            commonErrors: ["Confuses with caption."],
+          },
         },
         {
           id: "ela1-u3-pictures-diagrams-q5",
@@ -221,178 +218,176 @@ export const lesson34: Lesson = {
           totalMarks: 2,
           stem: "Look at a diagram or chart in an informational text. Describe what it shows and how it helps you understand the topic.",
           response: {
-          "type": "open"
-},
+            type: "open",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Visuals",
-                              "statement": "Describe + explain how helps."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "Describes what it shows.",
-                              "marks": 1,
-                              "markCode": "AO2"
-                    },
-                    {
-                              "reasoning": "Explains how it helps.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**e.g., 'Chart shows frog life cycle stages; helps see the order.'**",
-          "commonErrors": [
-                    "Cannot describe.",
-                    "No explanation."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Visuals",
+                statement: "Describe + explain how helps.",
+              },
+            ],
+            steps: [
+              {
+                reasoning: "Describes what it shows.",
+                marks: 1,
+                markCode: "AO2",
+              },
+              {
+                reasoning: "Explains how it helps.",
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer:
+              "**e.g., 'Chart shows frog life cycle stages; helps see the order.'**",
+            commonErrors: ["Cannot describe.", "No explanation."],
+          },
         },
         {
           id: "ela1-u3-pictures-diagrams-q6",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Picture\" mean?",
+          stem: 'What does the word "Picture" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Drawing that shows parts."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Image in text."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Picture in text."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Word naming picture part."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Drawing that shows parts.",
+              },
+              {
+                id: "b",
+                text: "Image in text.",
+              },
+              {
+                id: "c",
+                text: "Picture in text.",
+              },
+              {
+                id: "d",
+                text: "Word naming picture part.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Picture\" means Image in text."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Picture\" means Image in text.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Picture** = Image in text.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Picture" means Image in text.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Picture" means Image in text.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Picture** = Image in text.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela1-u3-pictures-diagrams-q7",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Diagram\" mean?",
+          stem: 'What does the word "Diagram" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Picture in text."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Word naming picture part."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Words explaining picture."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Drawing that shows parts."
-                    }
-          ],
-          "correctChoiceId": "d"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Picture in text.",
+              },
+              {
+                id: "b",
+                text: "Word naming picture part.",
+              },
+              {
+                id: "c",
+                text: "Words explaining picture.",
+              },
+              {
+                id: "d",
+                text: "Drawing that shows parts.",
+              },
+            ],
+            correctChoiceId: "d",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Diagram\" means Drawing that shows parts."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Diagram\" means Drawing that shows parts.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Diagram** = Drawing that shows parts.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Diagram" means Drawing that shows parts.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Diagram" means Drawing that shows parts.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Diagram** = Drawing that shows parts.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
         {
           id: "ela1-u3-pictures-diagrams-q8",
           difficulty: "core",
           totalMarks: 1,
-          stem: "What does the word \"Illustration\" mean?",
+          stem: 'What does the word "Illustration" mean?',
           response: {
-          "type": "mcq",
-          "choices": [
-                    {
-                              "id": "a",
-                              "text": "Word naming picture part."
-                    },
-                    {
-                              "id": "b",
-                              "text": "Picture in text."
-                    },
-                    {
-                              "id": "c",
-                              "text": "Words explaining picture."
-                    },
-                    {
-                              "id": "d",
-                              "text": "Real picture."
-                    }
-          ],
-          "correctChoiceId": "b"
-},
+            type: "mcq",
+            choices: [
+              {
+                id: "a",
+                text: "Word naming picture part.",
+              },
+              {
+                id: "b",
+                text: "Picture in text.",
+              },
+              {
+                id: "c",
+                text: "Words explaining picture.",
+              },
+              {
+                id: "d",
+                text: "Real picture.",
+              },
+            ],
+            correctChoiceId: "b",
+          },
           markscheme: {
-          "principles": [
-                    {
-                              "kind": "skill",
-                              "name": "Solve",
-                              "statement": "\"Illustration\" means Picture in text."
-                    }
-          ],
-          "steps": [
-                    {
-                              "reasoning": "\"Illustration\" means Picture in text.",
-                              "marks": 1,
-                              "markCode": "AO1"
-                    }
-          ],
-          "finalAnswer": "**Illustration** = Picture in text.",
-          "commonErrors": [
-                    "Picks a definition that sounds related but belongs to a different word."
-          ]
-},
+            principles: [
+              {
+                kind: "skill",
+                name: "Solve",
+                statement: '"Illustration" means Picture in text.',
+              },
+            ],
+            steps: [
+              {
+                reasoning: '"Illustration" means Picture in text.',
+                marks: 1,
+                markCode: "AO1",
+              },
+            ],
+            finalAnswer: "**Illustration** = Picture in text.",
+            commonErrors: [
+              "Picks a definition that sounds related but belongs to a different word.",
+            ],
+          },
         },
       ],
     },

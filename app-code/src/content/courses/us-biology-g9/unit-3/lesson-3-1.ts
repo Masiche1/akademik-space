@@ -1,4 +1,9 @@
 import type { Lesson } from "../../../types.ts";
+import {
+  acctTable,
+  dnaFigure,
+  processFigure,
+} from "../figures.ts";
 
 export const lesson31: Lesson = {
   id: "bio9-u3-lesson-3-1",
@@ -58,10 +63,22 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "The double helix",
+            figure: dnaFigure({
+              caption: "DNA is a double helix: two strands joined by complementary base pairs (A-T, G-C)",
+            }),
             body: "DNA is a double helix made of two strands. Each strand is a chain of **nucleotides**. A nucleotide has a deoxyribose sugar, a phosphate group and one of four nitrogenous bases: adenine (A), thymine (T), guanine (G) or cytosine (C). Sugars and phosphates alternate to form the **sugar-phosphate backbone** of each strand.\n\nThe two strands are held together by **hydrogen bonds** between bases. The bases follow the **complementary base-pairing rule**: A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). Because of this rule, in any double-stranded DNA the amount of A equals T and the amount of G equals C, so $\\%A + \\%G = 50\\%$.",
           },
           {
             heading: "Semiconservative replication",
+            figure: processFigure(
+              [
+                { title: "Unwind", subtitle: "Helicase breaks H bonds", icon: "repeat" },
+                { title: "Separate", subtitle: "Two template strands exposed", icon: "arrow-right" },
+                { title: "Base pairing", subtitle: "Free nucleotides match each strand", icon: "dna" },
+                { title: "Two new helices", subtitle: "Each keeps one old strand", icon: "check-circle" },
+              ],
+              { caption: "Semiconservative replication: each new DNA molecule keeps one original strand" },
+            ),
             body: "Before a cell divides, its DNA is copied. The enzyme **helicase** unwinds the helix and breaks the hydrogen bonds. Each original strand then acts as a **template**. **DNA polymerase** adds free nucleotides that pair with the template bases and joins them into a new strand.\n\nEach new DNA molecule contains one original strand and one new strand. This is **semiconservative replication**. It gives two identical copies, and the base-pairing rule is why the copies match the original. A mistake that is not repaired is a mutation. After $n$ rounds of replication one molecule becomes $2^n$ molecules, but only two of them still contain an original strand.",
           },
         ],
@@ -83,6 +100,16 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "One DNA strand reads 5'-ATGCCTA-3' (written here as ATGCCTA). Write the sequence of the complementary strand.",
+          figure: acctTable(
+            ["DNA base", "Pairs with"],
+            [
+              ["A", "T"],
+              ["T", "A"],
+              ["G", "C"],
+              ["C", "G"],
+            ],
+            { caption: "Chargaff's base-pairing rules" },
+          ),
           solution:
             "Pair each base: A with T, T with A, G with C, C with G, C with G, T with A, A with T. The complementary strand is TACGGAT.",
         },
@@ -370,10 +397,26 @@ export const lesson31: Lesson = {
         sections: [
           {
             heading: "From gene to mRNA: transcription",
+            figure: processFigure(
+              [
+                { title: "DNA gene", subtitle: "Template strand in nucleus", icon: "dna" },
+                { title: "RNA polymerase", subtitle: "Builds mRNA complementary to DNA", icon: "zap" },
+                { title: "mRNA", subtitle: "mRNA copy leaves the nucleus", icon: "arrow-right" },
+              ],
+              { caption: "Transcription: DNA is copied into messenger RNA" },
+            ),
             body: "A gene is a section of DNA that codes for a protein. **Transcription** happens in the nucleus. RNA polymerase unwinds the gene and builds a single strand of **messenger RNA (mRNA)** using one DNA strand as the **template**. The pairing rule is the same except that RNA contains **uracil (U)** instead of thymine: DNA A pairs with RNA U, T with A, G with C and C with G.\n\nFor example, the template TAC GGT is transcribed to the mRNA AUG CCA. The mRNA leaves the nucleus through a nuclear pore and travels to a ribosome in the cytoplasm.",
           },
           {
             heading: "From mRNA to protein: translation",
+            figure: processFigure(
+              [
+                { title: "mRNA", subtitle: "Codons read at the ribosome", icon: "book-open" },
+                { title: "tRNA", subtitle: "Anticodon carries the amino acid", icon: "repeat" },
+                { title: "Polypeptide", subtitle: "Amino acids joined in order", icon: "check-circle" },
+              ],
+              { caption: "Translation: mRNA codons are read to build a polypeptide" },
+            ),
             body: "At a ribosome, the mRNA is read in groups of three bases called **codons**. Each codon codes for one amino acid, or for a stop signal. **Transfer RNA (tRNA)** molecules carry amino acids. The three-base **anticodon** on each tRNA pairs with a codon on the mRNA, so the amino acids are lined up in the order the mRNA specifies and joined into a polypeptide.\n\nThe **genetic code** is universal and redundant: nearly all organisms use the same code, and most amino acids have more than one codon. AUG codes for methionine and is the start codon; UAA, UAG and UGA are stop codons. A protein with $n$ amino acids needs a coding sequence of at least $3n$ bases, plus 3 more for the stop codon.\n\nA change in one base (a substitution) can change one amino acid, which can change the protein's shape and function. Because the code is redundant, some substitutions change nothing.",
           },
         ],
@@ -393,6 +436,16 @@ export const lesson31: Lesson = {
         workedExample: {
           problem:
             "The DNA template strand reads TAC TTT ATT. Find the mRNA and the amino acids. Use: AUG = Met, AAA = Lys, UAA = stop.",
+          figure: acctTable(
+            ["DNA base", "mRNA base"],
+            [
+              ["A", "U"],
+              ["T", "A"],
+              ["C", "G"],
+              ["G", "C"],
+            ],
+            { caption: "Transcription base pairing: A-U and G-C (mRNA has U, not T)" },
+          ),
           solution:
             "Transcribe: T to A, A to U, C to G gives AUG; T to A, T to A, T to A gives AAA; A to U, T to A, T to A gives UAA. The mRNA is AUG AAA UAA. Translate: Met, Lys, then stop. The polypeptide is Met-Lys.",
         },
@@ -671,6 +724,61 @@ export const lesson31: Lesson = {
             ],
             examinerNote:
               "(a) Allow GAG only. (b) M1 GUG, A1 valine (ecf from their codon). (c) Allow point mutation or base substitution. (e) Allow ribosomes in the cytoplasm or on rough ER. Reject mRNA for the last mark.",
+          },
+        },
+        {
+          id: "bio9-u3-transcription-translation-q5",
+          difficulty: "core",
+          totalMarks: 3,
+          stem: "The table shows selected mRNA codons and the amino acids they code for.\n\nA gene's mRNA sequence is: AUG CCU GAA UAG.\n\nUsing the figure, write the sequence of amino acids in the polypeptide produced.",
+          figure: acctTable(
+            ["mRNA codon", "Amino acid"],
+            [
+              ["AUG", "Met (start)"],
+              ["CCU", "Pro"],
+              ["GAA", "Glu"],
+              ["UAG", "Stop"],
+              ["AAA", "Lys"],
+              ["GUG", "Val"],
+            ],
+            { caption: "Selected mRNA codons and their amino acids" },
+          ),
+          response: { type: "open" },
+          markscheme: {
+            principles: [
+              {
+                kind: "definition",
+                name: "Codon",
+                statement:
+                  "Each group of three mRNA bases (a codon) codes for one amino acid; AUG is the start codon and UAG is a stop codon.",
+              },
+            ],
+            steps: [
+              {
+                reasoning:
+                  "Read each codon from the figure: AUG = Met, CCU = Pro, GAA = Glu.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "Recognize UAG as a stop codon, which ends translation and is not an amino acid.",
+                marks: 1,
+                markCode: "B",
+              },
+              {
+                reasoning:
+                  "State the polypeptide sequence in order: Met-Pro-Glu.",
+                marks: 1,
+                markCode: "A",
+              },
+            ],
+            finalAnswer: "Met-Pro-Glu",
+            commonErrors: [
+              "Including the stop codon as an amino acid.",
+              "Writing the mRNA sequence instead of the amino acid sequence.",
+            ],
+            examinerNote: "B1 correct codon reading. B1 stop codon recognized. A1 correct sequence.",
           },
         },
       ],
